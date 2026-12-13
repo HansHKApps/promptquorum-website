@@ -1,0 +1,878 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Owners of AMD Ryzen AI PCs who want to build or run local AI agents on their own GPU or NPU
+- AMD GAIA Review: Local AI Agents for Ryzen AI PCs
+- AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) is AMD\'s free, open-source framework for building and running local AI agents on your own PC, tuned for AMD Ryzen AI processors. It runs models on the GPU by default, can use the NPU (neural processing unit) as an option, and ships a des
+- AMD GAIA is a free, open-source framework for local AI agents on Ryzen AI PCs, using the GPU or an optional NPU. Requirements, install steps and models.
+- **AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) is AMD's free, open-source (MIT-licensed) framework for building and running local AI agents on your own PC.** It is tuned for AMD Ryzen AI processors and runs on Windows 10/11, Linux and Apple Silicon Macs. Chat models run on the GPU b
+- AMD GAIA is a free, open-source framework for building and running local AI agents on your own PC. It is tuned for AMD Ryzen AI processors, with a Ryzen AI 300-series chip and 16GB RAM as the listed minimum (64GB recommended), and it also runs on Apple Silicon Macs. Models run on the GPU by default;
+- Listed minimum: AMD Ryzen AI 300-series processor with 16GB RAM; recommended: AMD Ryzen AI Max+ 395 with 64GB RAM
+- Install with the desktop installers from [amd-gaia.ai](https://amd-gaia.ai/#install) or [GitHub Releases](https://github.com/amd/gaia/releases), or with `pip install amd-gaia`
+- Desktop app and terminal app, document Q&A (RAG), voice (Whisper + Kokoro TTS), vision models and Model Context Protocol (MCP)
+- Uses AMD\'s Lemonade model server; cloud models (Fireworks AI, AMD LLM Gateway) are opt-in, local is the default
+- ${st.en('amd-gaia')} GitHub stars; latest release 0.28.0, December 10, 2026
+- AMD GAIA is a free, open-source (MIT-licensed) framework for local AI agents, tuned for AMD Ryzen AI PCs, that runs models on the GPU by default and on the NPU as an option.
+- GAIA is AMD\'s toolkit for running AI agents (chat, documents, voice, images) on your own computer instead of a cloud server. It is tuned for AMD Ryzen AI PCs. The NPU, a separate AI chip in newer Ryzen AI processors, saves power and frees the GPU, but it is slower, so GAIA does not use it for chat 
+- Tuned for AMD Ryzen AI PCs: the GPU is the default device, and the NPU (XDNA2, Ryzen AI 300/400/Max) is an optional power-saving path
+- Listed minimum: AMD Ryzen AI 300-series processor with 16GB RAM; recommended: Ryzen AI Max+ 395 with 64GB RAM. Apple Silicon Macs are supported too
+- Installers for Windows, macOS (Apple Silicon) and Linux on [GitHub Releases](https://github.com/amd/gaia/releases), plus `pip install amd-gaia` for developers
+- Desktop app and terminal app, document Q&A (RAG), voice (Whisper speech-to-text, Kokoro text-to-speech, not yet on macOS), vision and MCP
+- Uses AMD\'s [Lemonade](https://github.com/lemonade-sdk/lemonade) server to run models; the C++ agent framework also accepts other OpenAI-compatible servers such as Ollama
+- Cloud models (Fireworks AI, AMD LLM Gateway) are opt-in; you can block all cloud AI models with `gaia config set network_policy local_ai_only`
+- ${st.en('amd-gaia')} GitHub stars on [github.com/amd/gaia](https://github.com/amd/gaia); latest release 0.28.0 (December 10, 2026)
+- **AMD GAIA is an open-source framework and application for building and running local AI agents, developed by AMD and tuned for AMD Ryzen AI PCs.** AMD\'s [GitHub repository](https://github.com/amd/gaia) calls it an agent framework with Python and C++ SDKs. It is not only a chat app: there is a runt
+- Interfaces: a desktop app and a terminal app over the same agent; extra behaviour is added as "skills" (`SKILL.md` files) rather than separate per-task agents
+- Local inference: [Lemonade](https://github.com/lemonade-sdk/lemonade) runs the models, with llama.cpp on the GPU by default and FastFlowLM for the NPU
+- GAIA is local-first but not local-only: cloud chat through Fireworks AI, the AMD LLM Gateway or another OpenAI-compatible provider is opt-in and sends the conversation to that provider. AMD\'s [FAQ](https://amd-gaia.ai/docs/reference/faq) says GAIA sends no telemetry by default. Web search and other
+- The key point for buyers: **GAIA runs on the GPU by default, and the NPU is optional.** AMD tunes GAIA for Ryzen AI PCs, but the project also lists Apple Silicon Macs, and AMD documents default models for PCs with large discrete GPUs. If your machine is not a Ryzen AI PC, compare GAIA with [Ollama](
+- Ryzen AI 300 / 400 / Max (XDNA2)
+- The NPU path needs an XDNA2 NPU: AMD\'s [NPU guide](https://amd-gaia.ai/docs/guides/npu) lists Ryzen AI 300, 400 and Max processors, and says the XDNA1 NPUs in Ryzen AI 7000, 8000 and 200-series chips are not supported. AMD reports 7 tokens per second generation for its NPU model on a Ryzen AI Max+ 
+- GAIA added Whisper-based speech-to-text, Kokoro-based text-to-speech, and vision-model support such as Qwen3-VL-4B, moving the project beyond text-only chat into multimodal local agents.
+- October 18, 2026: version 0.25.0, one chat and one Windows installer
+- The desktop app now opens straight into a single GAIA agent chat, and one Windows installer covers the app and the terminal.
+- November 29, 2026: version 0.27.0, native agent gaiacpp
+- AMD added a native C++ version of the agent that runs without Python, and smaller default models for PCs with 16GB RAM or less.
+- December 10, 2026: version 0.28.0, Qwen4 35B A3B
+- The large default model changed to Qwen4 35B A3B on 64GB+ Strix Halo or 48GB GPU systems.
+- GAIA\'s features centre on one local agent plus the tools to build your own, per AMD\'s [GitHub README](https://github.com/amd/gaia).
+- **GAIA agent and skills**: one agent for conversation, files, data and web research, extended with `SKILL.md` skills instead of code
+- **Voice input and output**: speech-to-text with [Whisper](/power-local-llm/whisper-cpp-review) and text-to-speech with Kokoro TTS through Lemonade; AMD says Kokoro is not yet offered on macOS
+- **Apps and native agent**: a desktop app and terminal app, plus `gaiacpp`, a native version of the agent in one small program without Python (added in 0.27.0)
+- **Device choice**: GPU by default, CPU as a fallback, NPU on supported Ryzen AI chips (`gaia init --profile npu`)
+- **Your own model server**: GAIA sets up its own Lemonade, or connects to one you already run; the C++ framework also accepts servers such as [Ollama](/power-local-llm/ollama-review)
+- **Optional cloud models**: Fireworks AI, the AMD LLM Gateway or another OpenAI-compatible provider, chosen by you rather than used by default
+- Speed depends heavily on your processor, GPU and free memory. See the [hardware requirements section](#hardware-requirements) before choosing a model. PromptQuorum has not tested GAIA\'s speed.
+- These workflows follow GAIA\'s documented app and command line. PromptQuorum has not tested them.
+- Start with the GAIA agent
+- Install GAIA, pick where chat should run (on this PC or a cloud provider) in the setup screen, and start chatting in the desktop app or terminal. Add skills for specific jobs instead of installing separate agents.
+- Attach documents or a folder in the desktop app and ask questions about them. With a local model selected, the documents are indexed and answered on your PC.
+- Run `gaia talk` to speak a question: Whisper turns it into text, the model answers and Kokoro reads the reply aloud. On macOS use `gaia talk --no-tts`.
+- AMD GAIA has **installers for end users and a Python package for developers**. AMD\'s [install guide](https://amd-gaia.ai/docs/guides/install) is the starting point. You need about 1GB of disk space for the app, plus the model: about 2.5GB, 6GB or 44GB depending on your memory.
+- Windows 10/11 (x64): download the installer from [amd-gaia.ai](https://amd-gaia.ai/#install) and pick the desktop app, the terminal or both. Windows on Arm has no installer.
+- macOS 14+ (Apple Silicon) and Linux (glibc 2.38 or newer, for example Ubuntu 24.04+): download the DMG, `.deb` or AppImage from [GitHub Releases](https://github.com/amd/gaia/releases).
+- Developers: `pip install amd-gaia` (Python 3.10 or newer), then `gaia init` to set up the model server and a model that fits your PC.
+- On first launch choose "On this PC" for local models. GAIA picks Qwen3.5 2B on PCs with 16GB RAM or less, Gemma 4 E4B on most larger PCs, and Qwen4 35B A3B on 64GB+ Strix Halo or 48GB GPU systems.
+- Check the current version on [PyPI](https://pypi.org/project/amd-gaia/): 0.28.0 (December 10, 2026) is the latest release at review time, and the repository was last updated December 13, 2026.
+- AMD\'s guide says the Windows installer is unsigned (SmartScreen warning) and the macOS build is not notarized (Gatekeeper warning). GAIA is a version 0.x project that changes quickly.
+- **AMD GAIA and [Ollama](/power-local-llm/ollama-review) get compared, but they do different jobs.** GAIA is an agent with tools, documents and apps that runs on the Lemonade model server. Ollama is a general-purpose model runtime and API. AMD\'s C++ framework can use Ollama as its model server.
+- Windows, Linux, Apple Silicon Macs; tuned for Ryzen AI, NPU optional
+- Mac, Windows and Linux; no specific NPU required
+- AMD\'s Lemonade (C++ framework also accepts Ollama)
+- Built-in engine based on llama.cpp
+- GAIA agent with documents, web, data, memory and skills; MCP
+- Runtime and API first; agent tools often come from clients such as Open WebUI
+- If you own a Ryzen AI PC and want a ready-made agent with documents, voice and tools, GAIA is the more direct fit. If you want a minimal, scriptable model runtime with a large ecosystem, Ollama is simpler. See the full [Ollama review](/power-local-llm/ollama-review) for details.
+- You own an AMD Ryzen AI PC (300-series or newer), ideally a Ryzen AI Max+ 395 with 64GB RAM, and want a local agent tuned for it
+- You want a normal installer and app, or are comfortable with `pip install amd-gaia` and the terminal
+- Your PC is not one GAIA is tuned for, and you mainly want to run models: [Ollama](/power-local-llm/ollama-review) or [LM Studio](/power-local-llm/lm-studio-review) are likely a better general fit
+- You want a mature 1.0 product: GAIA is still version 0.x, and AMD says its community is much smaller than those of other agent projects
+- AMD GAIA sits in the local agent segment, next to general-purpose runtimes that readers often compare it with. See the [Local LLM Software Directory](/directory) for the full catalog.
+- **[Ollama](/power-local-llm/ollama-review)**: a general-purpose local model runtime and API for Mac, Windows and Linux, without a specific NPU requirement. Better if you want broad model and tool support. See the full [Ollama review](/power-local-llm/ollama-review).
+- **[LM Studio](/power-local-llm/lm-studio-review)**: a desktop app for local inference with a built-in model browser and document chat. A closer fit if you want to browse and test models rather than run an agent. See the full [LM Studio review](/power-local-llm/lm-studio-review).
+- Most confusion about GAIA is about which chip does the work, and about older descriptions of the project.
+- GAIA is tuned for Ryzen AI, but chat models run on the GPU by default. The NPU is optional, needs a Ryzen AI 300, 400 or Max chip, and is slower than the GPU in AMD\'s own figures.
+- GAIA is an agent that runs on a model server; Ollama is a model server and runtime. AMD ships Lemonade with GAIA, and its C++ framework can also point at [Ollama](/power-local-llm/ollama-review).
+- GAIA releases often. This review cites amd-gaia 0.28.0 (December 10, 2026) and ${st.en('amd-gaia')} GitHub stars; check [pypi.org/project/amd-gaia](https://pypi.org/project/amd-gaia/) and [github.com/amd/gaia](https://github.com/amd/gaia) for current figures.
+- AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) is AMD\'s free, open-source framework for building and running local AI agents on your own PC, tuned for AMD Ryzen AI processors.
+- Does AMD GAIA work without an NPU?
+- Yes. Chat models run on the GPU by default and the CPU is a fallback. The NPU is an optional path on Ryzen AI 300, 400 and Max processors. GAIA also lists Apple Silicon Macs as supported.
+- AMD\'s README lists a Ryzen AI 300-series processor (Apple Silicon on macOS) with 16GB RAM, and recommends a Ryzen AI Max+ 395 with 64GB RAM.
+- Download the installer for Windows, macOS or Linux from [amd-gaia.ai](https://amd-gaia.ai/#install) or [GitHub Releases](https://github.com/amd/gaia/releases). Developers can use `pip install amd-gaia` and then `gaia init`.
+- What local model server does AMD GAIA use?
+- GAIA uses AMD\'s [Lemonade](https://github.com/lemonade-sdk/lemonade) server, which it sets up itself, or connects to one you already run. The C++ framework also accepts other OpenAI-compatible servers, including [Ollama](/power-local-llm/ollama-review).
+- GAIA has voice input and output (Whisper and Kokoro TTS) and vision models such as Qwen3-VL-4B, besides text chat and document Q&A. Kokoro text-to-speech is not yet offered on macOS.
+- AMD GAIA's repository ([github.com/amd/gaia](https://github.com/amd/gaia)) shows ${st.en('amd-gaia')} stars. Check the repository for the current count.
+- Yes, if you opt in: Fireworks AI, the AMD LLM Gateway or another OpenAI-compatible provider. The conversation history then goes to that provider. To block all cloud AI models, run `gaia config set network_policy local_ai_only`.
+- No. GAIA is an agent framework and app that runs language models from other developers, such as Qwen3.5, Gemma 4 E4B and Qwen4 35B A3B, chosen to fit your memory.
+- Is the NPU used by default?
+- No. The GPU is the default device because AMD says it answers faster. To use the NPU, run `gaia init --profile npu` or pick the NPU model in the app. The NPU saves power and leaves the GPU free.
+- What is the latest version of AMD GAIA?
+- Version 0.28.0, released December 10, 2026, at review time. The repository was last updated December 13, 2026, so the project is active.
+- https://amd-gaia.ai/docs/guides/install
+- Platforms, installers, disk space and model defaults.
+- https://amd-gaia.ai/docs/guides/npu
+- Supported NPUs, FastFlowLM backend and AMD\'s NPU speed figures.
+- https://github.com/amd/gaia/releases/tag/v0.28.0
+- AMD GAIA 0.28.0 release notes
+- Release date and default models.
+- [Ollama Review](/power-local-llm/ollama-review): a hardware-agnostic local model runtime, also usable with GAIA\'s C++ framework.
+- [LM Studio Review](/power-local-llm/lm-studio-review): a desktop app for running and testing local models.
+- Besitzer von AMD-Ryzen-AI-PCs, die lokale KI-Agenten auf eigener GPU oder NPU bauen oder ausführen möchten
+- AMD GAIA Review: Lokale KI-Agenten für Ryzen-AI-PCs
+- AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) ist AMDs kostenloses, quelloffenes Framework, um lokale KI-Agenten auf dem eigenen PC zu bauen und auszuführen, abgestimmt auf AMD-Ryzen-AI-Prozessoren. Die Modelle laufen standardmäßig auf der GPU, die NPU (Neural Processing Unit) ist op
+- AMD GAIA ist ein kostenloses Open-Source-Framework für lokale KI-Agenten auf Ryzen-AI-PCs, mit GPU oder optionaler NPU. Anforderungen und Installation.
+- **AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) ist AMDs kostenloses, quelloffenes Framework (MIT-Lizenz) für lokale KI-Agenten auf dem eigenen PC.** Es ist auf AMD-Ryzen-AI-Prozessoren abgestimmt und läuft unter Windows 10/11, Linux und auf Macs mit Apple Silicon. Chatmodelle laufen
+- AMD GAIA ist ein kostenloses, quelloffenes Framework für lokale KI-Agenten auf dem eigenen PC. Es ist auf AMD-Ryzen-AI-Prozessoren abgestimmt, als Minimum gelten ein Ryzen AI der 300er-Serie und 16 GB RAM (empfohlen 64 GB), und es läuft auch auf Macs mit Apple Silicon. Die Modelle laufen standardmäß
+- Genanntes Minimum: AMD Ryzen AI der 300er-Serie mit 16 GB RAM; empfohlen: AMD Ryzen AI Max+ 395 mit 64 GB RAM
+- Installation über die Desktop-Installer von [amd-gaia.ai](https://amd-gaia.ai/#install) oder [GitHub Releases](https://github.com/amd/gaia/releases) oder mit `pip install amd-gaia`
+- Desktop- und Terminal-App, Fragen an Dokumente (RAG), Sprache (Whisper + Kokoro TTS), Vision-Modelle und Model Context Protocol (MCP)
+- Nutzt AMDs Modellserver Lemonade; Cloud-Modelle (Fireworks AI, AMD LLM Gateway) sind Opt-in, Standard ist lokal
+- ${st.de('amd-gaia')} GitHub-Sterne; neueste Version 0.28.0 vom 10. Dezember 2026
+- AMD GAIA ist ein kostenloses, quelloffenes Framework (MIT-Lizenz) für lokale KI-Agenten, abgestimmt auf Ryzen-AI-PCs, das Modelle standardmäßig auf der GPU und optional auf der NPU ausführt.
+- GAIA ist AMDs Werkzeugkasten, um KI-Agenten (Chat, Dokumente, Sprache, Bilder) auf dem eigenen Rechner statt auf einem Cloud-Server zu betreiben. Er ist auf Ryzen-AI-PCs abgestimmt. Die NPU, ein eigener KI-Chip in neueren Ryzen-AI-Prozessoren, spart Strom und entlastet die GPU, ist aber langsamer; G
+- Abgestimmt auf Ryzen-AI-PCs: Standardgerät ist die GPU, die NPU (XDNA2, Ryzen AI 300/400/Max) ist ein optionaler Stromsparweg
+- Genanntes Minimum: Ryzen AI der 300er-Serie mit 16 GB RAM; empfohlen: Ryzen AI Max+ 395 mit 64 GB RAM. Macs mit Apple Silicon werden ebenfalls unterstützt
+- Installer für Windows, macOS (Apple Silicon) und Linux auf [GitHub Releases](https://github.com/amd/gaia/releases), dazu `pip install amd-gaia` für Entwickler
+- Desktop- und Terminal-App, Fragen an Dokumente (RAG), Sprache (Whisper, Kokoro TTS, Letzteres noch nicht unter macOS), Vision und MCP
+- Nutzt AMDs Server [Lemonade](https://github.com/lemonade-sdk/lemonade); das C++-Agenten-Framework akzeptiert auch andere OpenAI-kompatible Server wie Ollama
+- Cloud-Modelle (Fireworks AI, AMD LLM Gateway) sind Opt-in; alle Cloud-KI-Modelle lassen sich mit `gaia config set network_policy local_ai_only` sperren
+- ${st.de('amd-gaia')} GitHub-Sterne auf [github.com/amd/gaia](https://github.com/amd/gaia); neueste Version 0.28.0 (10. Dezember 2026)
+- **AMD GAIA ist ein quelloffenes Framework samt Anwendung für lokale KI-Agenten, entwickelt von AMD und auf Ryzen-AI-PCs abgestimmt.** Das [GitHub-Repository](https://github.com/amd/gaia) beschreibt es als Agenten-Framework mit SDKs für Python und C++. Es ist mehr als eine Chat-App: Laufzeit, Kommand
+- Oberflächen: Desktop-App und Terminal-App über demselben Agenten; neues Verhalten kommt als „Skills" (`SKILL.md`-Dateien) statt als eigene Agenten je Aufgabe
+- Lokale Inferenz: [Lemonade](https://github.com/lemonade-sdk/lemonade) führt die Modelle aus, standardmäßig mit llama.cpp auf der GPU, für die NPU mit FastFlowLM
+- GAIA ist lokal ausgerichtet, aber nicht nur lokal: Cloud-Chat über Fireworks AI, das AMD LLM Gateway oder einen anderen OpenAI-kompatiblen Anbieter ist Opt-in und sendet das Gespräch an diesen Anbieter. Laut AMDs [FAQ](https://amd-gaia.ai/docs/reference/faq) sendet GAIA standardmäßig keine Telemetri
+- Das Wichtigste vorab: **GAIA rechnet standardmäßig auf der GPU, die NPU ist optional.** AMD stimmt GAIA auf Ryzen-AI-PCs ab, führt aber auch Macs mit Apple Silicon auf und dokumentiert Standardmodelle für PCs mit großen dedizierten GPUs. Wenn Ihr Rechner kein Ryzen-AI-PC ist, vergleichen Sie GAIA vo
+- Ryzen AI 300 / 400 / Max (XDNA2)
+- ab 12 GB für das NPU-Modell
+- Der NPU-Weg braucht eine XDNA2-NPU: Der [NPU-Leitfaden](https://amd-gaia.ai/docs/guides/npu) nennt Ryzen AI 300, 400 und Max und schließt die XDNA1-NPUs der Ryzen-AI-Serien 7000, 8000 und 200 aus. AMD gibt für sein NPU-Modell auf einem Ryzen AI Max+ 395 eine Generierung von 7 Token pro Sekunde an (H
+- GAIA wuchs um Whisper-basierte Spracherkennung, Kokoro-basierte Sprachsynthese und Vision-Modell-Unterstützung wie Qwen3-VL-4B, wodurch das Projekt über reinen Text-Chat hinaus zu multimodalen lokalen Agenten wurde.
+- 18. Oktober 2026: Version 0.25.0, ein Chat und ein Windows-Installer
+- Die Desktop-App öffnet direkt einen Chat mit dem GAIA-Agenten, und ein Windows-Installer deckt App und Terminal ab.
+- 29. November 2026: Version 0.27.0, nativer Agent gaiacpp
+- AMD ergänzte eine native C++-Version des Agenten ohne Python und kleinere Standardmodelle für PCs mit bis zu 16 GB RAM.
+- 10. Dezember 2026: Version 0.28.0, Qwen4 35B A3B
+- Das große Standardmodell ist nun Qwen4 35B A3B auf Strix-Halo-Systemen ab 64 GB oder mit 48-GB-GPU.
+- Im Mittelpunkt steht laut AMDs [GitHub-README](https://github.com/amd/gaia) ein lokaler Agent plus die Werkzeuge, um eigene zu bauen.
+- **GAIA-Agent und Skills**: ein Agent für Gespräche, Dateien, Daten und Webrecherche, erweitert über `SKILL.md`-Skills ohne Programmieren
+- **Spracheingabe und -ausgabe**: Sprache zu Text mit [Whisper](/de/power-local-llm/whisper-cpp-review), Text zu Sprache mit Kokoro TTS über Lemonade; unter macOS bietet AMD Kokoro noch nicht an
+- **Apps und nativer Agent**: Desktop- und Terminal-App sowie `gaiacpp`, eine native Version des Agenten als kleines Programm ohne Python (seit 0.27.0)
+- **Gerätewahl**: standardmäßig GPU, CPU als Ausweichweg, NPU auf unterstützten Ryzen-AI-Chips (`gaia init --profile npu`)
+- **Eigener Modellserver**: GAIA richtet sein Lemonade selbst ein oder verbindet sich mit Ihrem; das C++-Framework akzeptiert auch Server wie [Ollama](/de/power-local-llm/ollama-review)
+- **Optionale Cloud-Modelle**: Fireworks AI, AMD LLM Gateway oder ein anderer OpenAI-kompatibler Anbieter, von Ihnen gewählt und nicht voreingestellt
+- Das Tempo hängt stark von Prozessor, GPU und freiem Speicher ab. Prüfen Sie den [Abschnitt zu den Hardware-Anforderungen](#hardware-requirements), bevor Sie ein Modell wählen. PromptQuorum hat das Tempo von GAIA nicht getestet.
+- Diese Abläufe folgen der dokumentierten App und Kommandozeile von GAIA. PromptQuorum hat sie nicht getestet.
+- Mit dem GAIA-Agenten starten
+- Installieren Sie GAIA, wählen Sie im Einrichtungsbildschirm, wo der Chat laufen soll (auf diesem PC oder bei einem Cloud-Anbieter), und chatten Sie in der Desktop-App oder im Terminal. Für Spezialaufgaben ergänzen Sie Skills statt separater Agenten.
+- Hängen Sie in der Desktop-App Dokumente oder einen Ordner an und stellen Sie Fragen dazu. Mit einem lokalen Modell werden die Dokumente auf Ihrem PC indexiert und beantwortet.
+- Mit `gaia talk` sprechen Sie eine Frage ein: Whisper wandelt sie in Text um, das Modell antwortet und Kokoro liest die Antwort vor. Unter macOS nutzen Sie `gaia talk --no-tts`.
+- AMD GAIA bietet **Installer für Anwender und ein Python-Paket für Entwickler**. Ausgangspunkt ist AMDs [Installationsanleitung](https://amd-gaia.ai/docs/guides/install). Die App braucht etwa 1 GB Speicherplatz, dazu kommt das Modell: etwa 2,5 GB, 6 GB oder 44 GB je nach Arbeitsspeicher.
+- Windows 10/11 (x64): Laden Sie den Installer von [amd-gaia.ai](https://amd-gaia.ai/#install) und wählen Sie Desktop-App, Terminal oder beides. Für Windows on Arm gibt es keinen Installer.
+- macOS 14+ (Apple Silicon) und Linux (glibc 2.38 oder neuer, etwa Ubuntu 24.04+): DMG, `.deb` oder AppImage von [GitHub Releases](https://github.com/amd/gaia/releases) laden.
+- Entwickler: `pip install amd-gaia` (Python 3.10 oder neuer), danach richtet `gaia init` den Modellserver und ein passendes Modell ein.
+- Wählen Sie beim ersten Start „On this PC" für lokale Modelle. GAIA nimmt Qwen3.5 2B bei bis zu 16 GB RAM, Gemma 4 E4B auf den meisten größeren PCs und Qwen4 35B A3B auf Strix-Halo-Systemen ab 64 GB oder mit 48-GB-GPU.
+- Prüfen Sie die aktuelle Version auf [PyPI](https://pypi.org/project/amd-gaia/): 0.28.0 (10. Dezember 2026) ist zum Zeitpunkt des Reviews die neueste, das Repository wurde zuletzt am 13. Dezember 2026 aktualisiert.
+- Laut AMD ist der Windows-Installer unsigniert (SmartScreen-Warnung) und der macOS-Build nicht notarisiert (Gatekeeper-Warnung). GAIA ist ein 0.x-Projekt, das sich schnell ändert.
+- **AMD GAIA und [Ollama](/de/power-local-llm/ollama-review) werden verglichen, erledigen aber Verschiedenes.** GAIA ist ein Agent mit Werkzeugen, Dokumenten und Apps, der auf dem Modellserver Lemonade läuft. Ollama ist eine allgemeine Modell-Laufzeit mit API. AMDs C++-Framework kann Ollama als Modell
+- Windows, Linux, Apple-Silicon-Macs; auf Ryzen AI abgestimmt, NPU optional
+- Mac, Windows und Linux; keine besondere NPU nötig
+- AMDs Lemonade (C++-Framework akzeptiert auch Ollama)
+- Eingebaute Engine auf Basis von llama.cpp
+- GAIA-Agent mit Dokumenten, Web, Daten, Gedächtnis und Skills; MCP
+- Fokus auf Laufzeit und API; Agenten-Werkzeuge oft über Clients wie Open WebUI
+- Wenn Sie einen Ryzen-AI-PC haben und einen fertigen Agenten mit Dokumenten, Sprache und Werkzeugen wollen, passt GAIA direkter. Wenn Sie eine schlanke, skriptbare Modell-Laufzeit mit großem Ökosystem wollen, ist Ollama einfacher. Mehr im [Ollama-Review](/de/power-local-llm/ollama-review).
+- Sie besitzen einen Ryzen-AI-PC (300er-Serie oder neuer), idealerweise einen Ryzen AI Max+ 395 mit 64 GB RAM, und wollen einen darauf abgestimmten lokalen Agenten
+- Sie möchten einen normalen Installer mit App oder kommen mit `pip install amd-gaia` und dem Terminal zurecht
+- GAIA ist nicht auf Ihren PC abgestimmt und Sie wollen vor allem Modelle ausführen: [Ollama](/de/power-local-llm/ollama-review) oder [LM Studio](/de/power-local-llm/lm-studio-review) passen dann meist besser
+- Sie wollen ein ausgereiftes 1.0-Produkt: GAIA ist noch Version 0.x, und laut AMD ist die Community deutlich kleiner als bei anderen Agenten-Projekten
+- AMD GAIA gehört zu den lokalen Agenten und wird oft mit allgemeinen Laufzeiten verglichen. Den vollständigen Katalog finden Sie im [Local LLM Software Directory](/de/directory).
+- **[Ollama](/de/power-local-llm/ollama-review)**: eine allgemeine lokale Modell-Laufzeit mit API für Mac, Windows und Linux ohne besondere NPU-Anforderung. Besser für breite Modell- und Werkzeugunterstützung. Siehe das [Ollama-Review](/de/power-local-llm/ollama-review).
+- **[LM Studio](/de/power-local-llm/lm-studio-review)**: eine Desktop-App für lokale Inferenz mit Modellbrowser und Dokumenten-Chat. Passt besser, wenn Sie Modelle durchstöbern und testen statt einen Agenten betreiben wollen. Siehe das [LM-Studio-Review](/de/power-local-llm/lm-studio-review).
+- Missverständnisse betreffen meist die Frage, welcher Chip arbeitet, und veraltete Beschreibungen des Projekts.
+- GAIA ist auf Ryzen AI abgestimmt, Chatmodelle laufen aber standardmäßig auf der GPU. Die NPU ist optional, braucht Ryzen AI 300, 400 oder Max und ist laut AMDs eigenen Zahlen langsamer als die GPU.
+- GAIA ist ein Agent, der auf einem Modellserver läuft; Ollama ist ein Modellserver und eine Laufzeit. AMD liefert Lemonade mit, das C++-Framework kann auch [Ollama](/de/power-local-llm/ollama-review) ansprechen.
+- GAIA erscheint häufig in neuen Versionen. Dieses Review nennt amd-gaia 0.28.0 (10. Dezember 2026) und ${st.de('amd-gaia')} GitHub-Sterne; aktuelle Werte stehen auf [pypi.org/project/amd-gaia](https://pypi.org/project/amd-gaia/) und [github.com/amd/gaia](https://github.com/amd/gaia).
+- AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) ist AMDs kostenloses, quelloffenes Framework für lokale KI-Agenten auf dem eigenen PC, abgestimmt auf AMD-Ryzen-AI-Prozessoren.
+- Funktioniert AMD GAIA ohne NPU?
+- Ja. Chatmodelle laufen standardmäßig auf der GPU, die CPU ist der Ausweichweg. Die NPU ist ein optionaler Weg auf Ryzen AI 300, 400 und Max. Macs mit Apple Silicon werden ebenfalls als unterstützt geführt.
+- Welche Mindest-Hardware braucht AMD GAIA?
+- AMDs README nennt einen Ryzen AI der 300er-Serie (unter macOS Apple Silicon) mit 16 GB RAM und empfiehlt einen Ryzen AI Max+ 395 mit 64 GB RAM.
+- Laden Sie den Installer für Windows, macOS oder Linux von [amd-gaia.ai](https://amd-gaia.ai/#install) oder [GitHub Releases](https://github.com/amd/gaia/releases). Entwickler nutzen `pip install amd-gaia` und dann `gaia init`.
+- Welchen lokalen Modellserver nutzt AMD GAIA?
+- GAIA nutzt AMDs Server [Lemonade](https://github.com/lemonade-sdk/lemonade), den es selbst einrichtet, oder verbindet sich mit einem vorhandenen. Das C++-Framework akzeptiert auch andere OpenAI-kompatible Server, darunter [Ollama](/de/power-local-llm/ollama-review).
+- Unterstützt AMD GAIA Sprache und Bilder oder nur Text?
+- GAIA bietet Spracheingabe und -ausgabe (Whisper und Kokoro TTS) und Vision-Modelle wie Qwen3-VL-4B, neben Textchat und Dokumentenfragen. Die Kokoro-Sprachausgabe gibt es unter macOS noch nicht.
+- Das Repository von AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) zählt ${st.de('amd-gaia')} Sterne. Den aktuellen Stand sehen Sie im Repository.
+- Kann AMD GAIA Cloud-Modelle nutzen?
+- Ja, wenn Sie das aktivieren: Fireworks AI, AMD LLM Gateway oder einen anderen OpenAI-kompatiblen Anbieter. Der Gesprächsverlauf geht dann an diesen Anbieter. Alle Cloud-KI-Modelle sperrt `gaia config set network_policy local_ai_only`.
+- Nein. GAIA ist ein Agenten-Framework mit App, das Sprachmodelle anderer Entwickler ausführt, etwa Qwen3.5, Gemma 4 E4B und Qwen4 35B A3B, passend zu Ihrem Speicher gewählt.
+- Wird die NPU standardmäßig genutzt?
+- Nein. Standard ist die GPU, weil sie laut AMD schneller antwortet. Für die NPU führen Sie `gaia init --profile npu` aus oder wählen das NPU-Modell in der App. Sie spart Strom und hält die GPU frei.
+- Was ist die neueste Version von AMD GAIA?
+- Version 0.28.0 vom 10. Dezember 2026 zum Zeitpunkt des Reviews. Das Repository wurde zuletzt am 13. Dezember 2026 aktualisiert, das Projekt ist also aktiv.
+- https://amd-gaia.ai/docs/guides/install
+- AMD GAIA Installationsanleitung
+- Plattformen, Installer, Speicherplatz und Standardmodelle.
+- https://amd-gaia.ai/docs/guides/npu
+- Unterstützte NPUs, FastFlowLM-Backend und AMDs NPU-Tempowerte.
+- https://github.com/amd/gaia/releases/tag/v0.28.0
+- Versionshinweise AMD GAIA 0.28.0
+- Veröffentlichungsdatum und Standardmodelle.
+- [Ollama-Review](/de/power-local-llm/ollama-review): eine hardwareunabhängige lokale Modell-Laufzeit, auch mit GAIAs C++-Framework nutzbar.
+- [LM-Studio-Review](/de/power-local-llm/lm-studio-review): eine Desktop-App, um lokale Modelle auszuführen und zu testen.
+- Propriétaires de PC AMD Ryzen AI qui veulent créer ou exécuter des agents IA locaux sur leur GPU ou NPU
+- AMD GAIA Avis : agents IA locaux pour PC Ryzen AI
+- AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) est le framework gratuit et open source d\'AMD pour créer et exécuter des agents IA locaux sur votre PC, optimisé pour les processeurs AMD Ryzen AI. Les modèles tournent par défaut sur le GPU ; le NPU (unité de traitement neuronal) est un
+- AMD GAIA est un framework gratuit et open source d\'agents IA locaux pour PC Ryzen AI, sur GPU ou NPU en option. Configuration, installation et modèles.
+- **AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) est le framework gratuit et open source (licence MIT) d'AMD pour des agents IA locaux sur votre PC.** Optimisé pour les processeurs AMD Ryzen AI, il fonctionne sous Windows 10/11, Linux et sur les Mac Apple Silicon. Les modèles de chat 
+- AMD GAIA est un framework gratuit et open source pour créer et exécuter des agents IA locaux sur votre PC. Optimisé pour les processeurs AMD Ryzen AI, avec au minimum un Ryzen AI série 300 et 16 Go de RAM (64 Go recommandés), il fonctionne aussi sur les Mac Apple Silicon. Les modèles tournent par dé
+- Minimum annoncé : processeur AMD Ryzen AI série 300 avec 16 Go de RAM ; recommandé : AMD Ryzen AI Max+ 395 avec 64 Go
+- Installation via les programmes d\'[amd-gaia.ai](https://amd-gaia.ai/#install) ou des [GitHub Releases](https://github.com/amd/gaia/releases), ou avec `pip install amd-gaia`
+- Application de bureau et terminal, questions sur documents (RAG), voix (Whisper + Kokoro TTS), modèles de vision et MCP
+- Utilise le serveur de modèles Lemonade d\'AMD ; les modèles cloud (Fireworks AI, AMD LLM Gateway) sont facultatifs, le local est le défaut
+- ${st.fr('amd-gaia')} étoiles GitHub ; dernière version 0.28.0 du 10 décembre 2026
+- AMD GAIA est un framework gratuit et open source (licence MIT) d\'agents IA locaux, optimisé pour les PC Ryzen AI, qui exécute les modèles sur le GPU par défaut et sur le NPU en option.
+- GAIA est la boîte à outils d\'AMD pour faire tourner des agents IA (chat, documents, voix, images) sur votre ordinateur plutôt que sur un serveur cloud. Elle est optimisée pour les PC Ryzen AI. Le NPU, une puce IA distincte des Ryzen AI récents, économise de l\'énergie et libère le GPU, mais il est 
+- Optimisé pour les PC Ryzen AI : le GPU est l\'unité par défaut, le NPU (XDNA2, Ryzen AI 300/400/Max) est une voie économe facultative
+- Minimum annoncé : Ryzen AI série 300 avec 16 Go de RAM ; recommandé : Ryzen AI Max+ 395 avec 64 Go. Les Mac Apple Silicon sont aussi pris en charge
+- Programmes d\'installation Windows, macOS (Apple Silicon) et Linux sur [GitHub Releases](https://github.com/amd/gaia/releases), plus `pip install amd-gaia` pour les développeurs
+- Application de bureau et terminal, documents (RAG), voix (Whisper, Kokoro TTS, pas encore sous macOS), vision et MCP
+- Utilise le serveur [Lemonade](https://github.com/lemonade-sdk/lemonade) d\'AMD ; le framework C++ accepte aussi d\'autres serveurs compatibles OpenAI comme Ollama
+- Les modèles cloud (Fireworks AI, AMD LLM Gateway) sont facultatifs ; `gaia config set network_policy local_ai_only` bloque tous les modèles IA cloud
+- ${st.fr('amd-gaia')} étoiles GitHub sur [github.com/amd/gaia](https://github.com/amd/gaia) ; dernière version 0.28.0 (10 décembre 2026)
+- **AMD GAIA est un framework et une application open source pour créer et exécuter des agents IA locaux, développés par AMD et optimisés pour les PC Ryzen AI.** Le [dépôt GitHub](https://github.com/amd/gaia) le décrit comme un framework d\'agents avec des SDK Python et C++. C\'est plus qu\'une applic
+- Interfaces : application de bureau et terminal sur le même agent ; les nouveaux comportements passent par des « skills » (fichiers `SKILL.md`) et non par des agents séparés
+- Inférence locale : [Lemonade](https://github.com/lemonade-sdk/lemonade) exécute les modèles, avec llama.cpp sur le GPU par défaut et FastFlowLM pour le NPU
+- GAIA privilégie le local sans s\'y limiter : le chat cloud via Fireworks AI, AMD LLM Gateway ou un autre fournisseur compatible OpenAI est facultatif et envoie la conversation à ce fournisseur. Selon la [FAQ](https://amd-gaia.ai/docs/reference/faq) d\'AMD, GAIA n\'envoie aucune télémétrie par défaut
+- Le point clé : **GAIA calcule par défaut sur le GPU, le NPU est facultatif.** AMD optimise GAIA pour les PC Ryzen AI, mais le projet cite aussi les Mac Apple Silicon et documente des modèles par défaut pour les PC à gros GPU dédié. Si votre machine n\'est pas un PC Ryzen AI, comparez GAIA avec [Olla
+- Ryzen AI 300 / 400 / Max (XDNA2)
+- 12 Go+ pour le modèle NPU
+- La voie NPU exige un NPU XDNA2 : le [guide NPU](https://amd-gaia.ai/docs/guides/npu) cite les Ryzen AI 300, 400 et Max et précise que les NPU XDNA1 des séries 7000, 8000 et 200 ne sont pas pris en charge. AMD annonce 7 tokens par seconde en génération pour son modèle NPU sur un Ryzen AI Max+ 395 (do
+- GAIA a ajouté la reconnaissance vocale basée sur Whisper, la synthèse vocale basée sur Kokoro, et la prise en charge de modèles de vision comme Qwen3-VL-4B, faisant évoluer le projet au-delà du simple chat textuel vers des agents locaux multimodaux.
+- 18 octobre 2026 : version 0.25.0, un seul chat et un seul installateur Windows
+- L\'application ouvre directement un chat avec l\'agent GAIA, et un seul installateur Windows couvre l\'application et le terminal.
+- 29 novembre 2026 : version 0.27.0, agent natif gaiacpp
+- AMD a ajouté une version native C++ de l\'agent sans Python et des modèles par défaut plus petits pour les PC de 16 Go ou moins.
+- 10 décembre 2026 : version 0.28.0, Qwen4 35B A3B
+- Le grand modèle par défaut devient Qwen4 35B A3B sur Strix Halo 64 Go+ ou GPU de 48 Go.
+- Selon le [README GitHub](https://github.com/amd/gaia) d\'AMD, tout s\'articule autour d\'un agent local et des outils pour créer les vôtres.
+- **Agent GAIA et skills** : un agent pour la conversation, les fichiers, les données et le web, étendu par des skills `SKILL.md` sans code
+- **Voix en entrée et en sortie** : transcription avec [Whisper](/fr/power-local-llm/whisper-cpp-review), synthèse avec Kokoro TTS via Lemonade ; AMD ne propose pas encore Kokoro sous macOS
+- **Applications et agent natif** : application de bureau et terminal, plus `gaiacpp`, version native de l\'agent en un petit programme sans Python (depuis 0.27.0)
+- **Choix de l\'unité** : GPU par défaut, CPU en secours, NPU sur les puces Ryzen AI compatibles (`gaia init --profile npu`)
+- **Votre serveur de modèles** : GAIA installe son Lemonade ou se connecte au vôtre ; le framework C++ accepte aussi des serveurs comme [Ollama](/fr/power-local-llm/ollama-review)
+- **Modèles cloud facultatifs** : Fireworks AI, AMD LLM Gateway ou un autre fournisseur compatible OpenAI, choisi par vous et non par défaut
+- La vitesse dépend fortement du processeur, du GPU et de la mémoire libre. Consultez la [configuration matérielle](#hardware-requirements) avant de choisir un modèle. PromptQuorum n\'a pas testé la vitesse de GAIA.
+- Ces flux de travail suivent l\'application et la ligne de commande documentées de GAIA. PromptQuorum ne les a pas testés.
+- Démarrer avec l\'agent GAIA
+- Installez GAIA, choisissez dans l\'écran de configuration où le chat doit tourner (sur ce PC ou chez un fournisseur cloud), puis discutez dans l\'application ou le terminal. Pour des tâches précises, ajoutez des skills plutôt que d\'autres agents.
+- Joignez des documents ou un dossier dans l\'application et posez vos questions. Avec un modèle local, les documents sont indexés et traités sur votre PC.
+- Lancez `gaia talk` et posez une question à voix haute : Whisper la transcrit, le modèle répond et Kokoro lit la réponse. Sous macOS, utilisez `gaia talk --no-tts`.
+- AMD GAIA propose **des programmes d\'installation pour les utilisateurs et un paquet Python pour les développeurs**. Le point de départ est le [guide d\'installation](https://amd-gaia.ai/docs/guides/install) d\'AMD. Comptez environ 1 Go pour l\'application, plus le modèle : environ 2,5 Go, 6 Go ou 4
+- Windows 10/11 (x64) : téléchargez le programme sur [amd-gaia.ai](https://amd-gaia.ai/#install) et choisissez application, terminal ou les deux. Pas d\'installateur pour Windows on Arm.
+- macOS 14+ (Apple Silicon) et Linux (glibc 2.38 ou plus, par ex. Ubuntu 24.04+) : téléchargez le DMG, le `.deb` ou l\'AppImage sur [GitHub Releases](https://github.com/amd/gaia/releases).
+- Développeurs : `pip install amd-gaia` (Python 3.10 ou plus), puis `gaia init` pour installer le serveur et un modèle adapté à votre PC.
+- Au premier lancement, choisissez « On this PC » pour les modèles locaux. GAIA prend Qwen3.5 2B jusqu\'à 16 Go de RAM, Gemma 4 E4B sur la plupart des PC plus dotés et Qwen4 35B A3B sur Strix Halo 64 Go+ ou GPU de 48 Go.
+- Vérifiez la version actuelle sur [PyPI](https://pypi.org/project/amd-gaia/) : la 0.28.0 (10 décembre 2026) est la plus récente au moment de cet avis, et le dépôt a été mis à jour pour la dernière fois le 13 décembre 2026.
+- Selon AMD, l\'installateur Windows n\'est pas signé (alerte SmartScreen) et la version macOS n\'est pas notariée (alerte Gatekeeper). GAIA est un projet 0.x qui évolue vite.
+- **AMD GAIA et [Ollama](/fr/power-local-llm/ollama-review) sont souvent comparés mais n\'ont pas le même rôle.** GAIA est un agent avec outils, documents et applications, qui s\'appuie sur le serveur Lemonade. Ollama est un moteur de modèles généraliste avec API. Le framework C++ d\'AMD peut utiliser
+- Windows, Linux, Mac Apple Silicon ; optimisé Ryzen AI, NPU facultatif
+- Mac, Windows et Linux ; aucun NPU spécifique requis
+- Lemonade d\'AMD (le framework C++ accepte aussi Ollama)
+- Agent GAIA : documents, web, données, mémoire et skills ; MCP
+- Moteur et API d\'abord ; outils d\'agent souvent via Open WebUI, par ex.
+- Si vous avez un PC Ryzen AI et voulez un agent prêt à l\'emploi avec documents, voix et outils, GAIA convient plus directement. Pour un moteur minimal et scriptable avec un large écosystème, Ollama est plus simple. Voir l\'[avis Ollama](/fr/power-local-llm/ollama-review).
+- Vous possédez un PC Ryzen AI (série 300 ou plus récent), idéalement un Ryzen AI Max+ 395 avec 64 Go, et voulez un agent local optimisé pour lui
+- Vous voulez un installateur classique avec application, ou êtes à l\'aise avec `pip install amd-gaia` et le terminal
+- GAIA n\'est pas optimisé pour votre PC et vous voulez surtout exécuter des modèles : [Ollama](/fr/power-local-llm/ollama-review) ou [LM Studio](/fr/power-local-llm/lm-studio-review) conviendront sans doute mieux
+- Vous voulez un produit 1.0 mûr : GAIA reste en version 0.x et AMD indique que sa communauté est bien plus petite que celle d\'autres projets d\'agents
+- AMD GAIA fait partie des agents locaux, souvent comparés aux moteurs généralistes. Le catalogue complet se trouve dans le [Local LLM Software Directory](/fr/directory).
+- **[Ollama](/fr/power-local-llm/ollama-review)** : moteur de modèles local généraliste avec API pour Mac, Windows et Linux, sans exigence de NPU. Préférable pour un large choix de modèles et d\'outils. Voir l\'[avis Ollama](/fr/power-local-llm/ollama-review).
+- **[LM Studio](/fr/power-local-llm/lm-studio-review)** : application de bureau d\'inférence locale avec navigateur de modèles et chat sur documents. Plus adapté pour explorer des modèles que pour faire tourner un agent. Voir l\'[avis LM Studio](/fr/power-local-llm/lm-studio-review).
+- Les confusions portent surtout sur la puce qui calcule et sur d\'anciennes descriptions du projet.
+- GAIA est optimisé pour Ryzen AI, mais les modèles de chat tournent par défaut sur le GPU. Le NPU est facultatif, demande un Ryzen AI 300, 400 ou Max et, selon les chiffres d\'AMD, reste plus lent que le GPU.
+- GAIA est un agent qui s\'appuie sur un serveur de modèles ; Ollama est un serveur et un moteur. AMD fournit Lemonade, et le framework C++ peut aussi viser [Ollama](/fr/power-local-llm/ollama-review).
+- GAIA publie souvent de nouvelles versions. Cet avis cite amd-gaia 0.28.0 (10 décembre 2026) et ${st.fr('amd-gaia')} étoiles GitHub ; consultez [pypi.org/project/amd-gaia](https://pypi.org/project/amd-gaia/) et [github.com/amd/gaia](https://github.com/amd/gaia) pour les chiffres actuels.
+- AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) est le framework gratuit et open source d\'AMD pour des agents IA locaux sur votre PC, optimisé pour les processeurs AMD Ryzen AI.
+- AMD GAIA fonctionne-t-il sans NPU ?
+- Oui. Les modèles de chat tournent par défaut sur le GPU, le CPU sert de secours. Le NPU est une option sur les Ryzen AI 300, 400 et Max. Les Mac Apple Silicon sont aussi pris en charge.
+- Quelle configuration minimale faut-il pour AMD GAIA ?
+- Le README d\'AMD indique un Ryzen AI série 300 (Apple Silicon sous macOS) avec 16 Go de RAM et recommande un Ryzen AI Max+ 395 avec 64 Go.
+- Téléchargez l\'installateur Windows, macOS ou Linux sur [amd-gaia.ai](https://amd-gaia.ai/#install) ou [GitHub Releases](https://github.com/amd/gaia/releases). Les développeurs utilisent `pip install amd-gaia` puis `gaia init`.
+- Quel serveur de modèles AMD GAIA utilise-t-il ?
+- GAIA utilise le serveur [Lemonade](https://github.com/lemonade-sdk/lemonade) d\'AMD, qu\'il installe lui-même, ou se connecte à un serveur existant. Le framework C++ accepte aussi d\'autres serveurs compatibles OpenAI, dont [Ollama](/fr/power-local-llm/ollama-review).
+- AMD GAIA gère-t-il la voix et la vision ?
+- GAIA propose la voix en entrée et en sortie (Whisper et Kokoro TTS) et des modèles de vision comme Qwen3-VL-4B, en plus du chat et des documents. La synthèse Kokoro n\'est pas encore proposée sous macOS.
+- Combien d\'étoiles GitHub compte AMD GAIA ?
+- Le dépôt d'AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) affiche ${st.fr('amd-gaia')} étoiles. Consultez-le pour le total actuel.
+- AMD GAIA peut-il utiliser des modèles cloud ?
+- Oui, si vous l\'activez : Fireworks AI, AMD LLM Gateway ou un autre fournisseur compatible OpenAI. L\'historique de conversation est alors envoyé à ce fournisseur. Pour bloquer tous les modèles IA cloud : `gaia config set network_policy local_ai_only`.
+- Non. GAIA est un framework d\'agents avec application qui exécute des modèles d\'autres éditeurs, comme Qwen3.5, Gemma 4 E4B et Qwen4 35B A3B, choisis selon votre mémoire.
+- Le NPU est-il utilisé par défaut ?
+- Non. Le GPU est l\'unité par défaut, car il répond plus vite selon AMD. Pour le NPU, lancez `gaia init --profile npu` ou choisissez le modèle NPU dans l\'application. Il économise l\'énergie et laisse le GPU libre.
+- Quelle est la dernière version d\'AMD GAIA ?
+- La version 0.28.0 du 10 décembre 2026 au moment de cet avis. Le dépôt a été mis à jour pour la dernière fois le 13 décembre 2026 : le projet est actif.
+- https://amd-gaia.ai/docs/guides/install
+- Guide d\'installation AMD GAIA
+- Plateformes, installateurs, espace disque et modèles par défaut.
+- https://amd-gaia.ai/docs/guides/npu
+- NPU pris en charge, backend FastFlowLM et vitesses NPU annoncées par AMD.
+- https://github.com/amd/gaia/releases/tag/v0.28.0
+- Notes de version AMD GAIA 0.28.0
+- Date de sortie et modèles par défaut.
+- [Avis Ollama](/fr/power-local-llm/ollama-review) : un moteur de modèles local indépendant du matériel, utilisable aussi avec le framework C++ de GAIA.
+- [Avis LM Studio](/fr/power-local-llm/lm-studio-review) : une application de bureau pour exécuter et tester des modèles locaux.
+- Propietarios de PC AMD Ryzen AI que quieren crear o ejecutar agentes de IA locales en su GPU o NPU
+- AMD GAIA Reseña: agentes de IA locales para PC Ryzen AI
+- AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) es el framework gratuito y de código abierto de AMD para crear y ejecutar agentes de IA locales en tu PC, optimizado para procesadores AMD Ryzen AI. Los modelos se ejecutan por defecto en la GPU y la NPU (unidad de procesamiento neuronal)
+- AMD GAIA es un framework gratuito y de código abierto de agentes de IA locales para PC Ryzen AI, con GPU o NPU opcional. Requisitos e instalación.
+- **AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) es el framework gratuito y de código abierto (licencia MIT) de AMD para agentes de IA locales en tu PC.** Está optimizado para procesadores AMD Ryzen AI y funciona en Windows 10/11, Linux y Macs con Apple Silicon. Los modelos de chat se
+- AMD GAIA es un framework gratuito y de código abierto para crear y ejecutar agentes de IA locales en tu PC. Está optimizado para procesadores AMD Ryzen AI, con un Ryzen AI serie 300 y 16 GB de RAM como mínimo indicado (64 GB recomendados), y también funciona en Macs con Apple Silicon. Los modelos us
+- Mínimo indicado: procesador AMD Ryzen AI serie 300 con 16 GB de RAM; recomendado: AMD Ryzen AI Max+ 395 con 64 GB
+- Instálalo con los instaladores de [amd-gaia.ai](https://amd-gaia.ai/#install) o [GitHub Releases](https://github.com/amd/gaia/releases), o con `pip install amd-gaia`
+- App de escritorio y de terminal, preguntas sobre documentos (RAG), voz (Whisper + Kokoro TTS), modelos de visión y MCP
+- Usa el servidor de modelos Lemonade de AMD; los modelos en la nube (Fireworks AI, AMD LLM Gateway) son opcionales, lo local es el valor por defecto
+- ${st.es('amd-gaia')} estrellas en GitHub; última versión 0.28.0 del 10 de diciembre de 2026
+- AMD GAIA es un framework gratuito y de código abierto (licencia MIT) de agentes de IA locales, optimizado para PC Ryzen AI, que ejecuta los modelos en la GPU por defecto y en la NPU como opción.
+- GAIA es el kit de AMD para ejecutar agentes de IA (chat, documentos, voz, imágenes) en tu propio equipo en lugar de un servidor en la nube. Está optimizado para PC Ryzen AI. La NPU, un chip de IA aparte en los Ryzen AI recientes, ahorra energía y libera la GPU, pero es más lenta; GAIA solo la usa pa
+- Optimizado para PC Ryzen AI: la GPU es el dispositivo por defecto y la NPU (XDNA2, Ryzen AI 300/400/Max) es una vía opcional de bajo consumo
+- Mínimo indicado: Ryzen AI serie 300 con 16 GB de RAM; recomendado: Ryzen AI Max+ 395 con 64 GB. Los Macs con Apple Silicon también son compatibles
+- Instaladores para Windows, macOS (Apple Silicon) y Linux en [GitHub Releases](https://github.com/amd/gaia/releases), más `pip install amd-gaia` para desarrolladores
+- App de escritorio y de terminal, documentos (RAG), voz (Whisper, Kokoro TTS, aún no en macOS), visión y MCP
+- Usa el servidor [Lemonade](https://github.com/lemonade-sdk/lemonade) de AMD; el framework C++ también acepta otros servidores compatibles con OpenAI, como Ollama
+- Los modelos en la nube (Fireworks AI, AMD LLM Gateway) son opcionales; `gaia config set network_policy local_ai_only` bloquea todos los modelos de IA en la nube
+- ${st.es('amd-gaia')} estrellas en GitHub en [github.com/amd/gaia](https://github.com/amd/gaia); última versión 0.28.0 (10 de diciembre de 2026)
+- **AMD GAIA es un framework y aplicación de código abierto para crear y ejecutar agentes de IA locales, desarrollado por AMD y optimizado para PC Ryzen AI.** Su [repositorio de GitHub](https://github.com/amd/gaia) lo describe como un framework de agentes con SDK para Python y C++. Es más que una app 
+- Interfaces: app de escritorio y de terminal sobre el mismo agente; las capacidades nuevas se añaden como "skills" (archivos `SKILL.md`), no como agentes separados
+- Inferencia local: [Lemonade](https://github.com/lemonade-sdk/lemonade) ejecuta los modelos, con llama.cpp en la GPU por defecto y FastFlowLM para la NPU
+- GAIA prioriza lo local pero no se limita a ello: el chat en la nube con Fireworks AI, AMD LLM Gateway u otro proveedor compatible con OpenAI es opcional y envía la conversación a ese proveedor. Según las [preguntas frecuentes](https://amd-gaia.ai/docs/reference/faq) de AMD, GAIA no envía telemetría 
+- Lo más importante: **GAIA calcula por defecto en la GPU y la NPU es opcional.** AMD optimiza GAIA para PC Ryzen AI, pero el proyecto también incluye Macs con Apple Silicon y documenta modelos por defecto para PC con GPU dedicadas grandes. Si tu equipo no es un PC Ryzen AI, compara GAIA con [Ollama](
+- Ryzen AI 300 / 400 / Max (XDNA2)
+- 12 GB+ para el modelo NPU
+- La vía NPU requiere una NPU XDNA2: la [guía de NPU](https://amd-gaia.ai/docs/guides/npu) cita Ryzen AI 300, 400 y Max, y señala que las NPU XDNA1 de las series 7000, 8000 y 200 no son compatibles. AMD declara 7 tokens por segundo de generación para su modelo NPU en un Ryzen AI Max+ 395 (dato del des
+- GAIA añadió reconocimiento de voz basado en Whisper, síntesis de voz basada en Kokoro, y soporte de modelos de visión como Qwen3-VL-4B, llevando el proyecto más allá del chat solo de texto hacia agentes locales multimodales.
+- 18 de octubre de 2026: versión 0.25.0, un solo chat y un instalador de Windows
+- La app abre directamente un chat con el agente GAIA y un único instalador de Windows cubre la app y la terminal.
+- 29 de noviembre de 2026: versión 0.27.0, agente nativo gaiacpp
+- AMD añadió una versión nativa en C++ del agente sin Python y modelos por defecto más pequeños para PC con 16 GB o menos.
+- 10 de diciembre de 2026: versión 0.28.0, Qwen4 35B A3B
+- El modelo grande por defecto pasa a ser Qwen4 35B A3B en Strix Halo de 64 GB+ o GPU de 48 GB.
+- Según el [README de GitHub](https://github.com/amd/gaia) de AMD, todo gira en torno a un agente local y a las herramientas para crear los tuyos.
+- **Agente GAIA y skills**: un agente para conversación, archivos, datos y web, ampliable con skills `SKILL.md` sin programar
+- **Entrada y salida de voz**: voz a texto con [Whisper](/es/power-local-llm/whisper-cpp-review) y texto a voz con Kokoro TTS a través de Lemonade; AMD aún no ofrece Kokoro en macOS
+- **Apps y agente nativo**: app de escritorio y de terminal, y `gaiacpp`, versión nativa del agente en un programa pequeño sin Python (desde 0.27.0)
+- **Elección de dispositivo**: GPU por defecto, CPU como respaldo, NPU en chips Ryzen AI compatibles (`gaia init --profile npu`)
+- **Tu propio servidor de modelos**: GAIA instala su Lemonade o se conecta al tuyo; el framework C++ también acepta servidores como [Ollama](/es/power-local-llm/ollama-review)
+- **Modelos en la nube opcionales**: Fireworks AI, AMD LLM Gateway u otro proveedor compatible con OpenAI, elegido por ti y no por defecto
+- La velocidad depende mucho del procesador, la GPU y la memoria libre. Revisa los [requisitos de hardware](#hardware-requirements) antes de elegir un modelo. PromptQuorum no ha probado la velocidad de GAIA.
+- Estos flujos de trabajo siguen la aplicación y la línea de comandos documentadas de GAIA. PromptQuorum no los ha probado.
+- Empieza con el agente GAIA
+- Instala GAIA, elige en la pantalla de configuración dónde se ejecuta el chat (en este PC o en un proveedor en la nube) y chatea en la app o la terminal. Para tareas concretas, añade skills en vez de instalar otros agentes.
+- Adjunta documentos o una carpeta en la app de escritorio y pregunta sobre ellos. Con un modelo local, los documentos se indexan y responden en tu PC.
+- Ejecuta `gaia talk` y haz una pregunta hablando: Whisper la convierte en texto, el modelo responde y Kokoro lee la respuesta. En macOS usa `gaia talk --no-tts`.
+- AMD GAIA ofrece **instaladores para usuarios y un paquete de Python para desarrolladores**. El punto de partida es la [guía de instalación](https://amd-gaia.ai/docs/guides/install) de AMD. Necesitas cerca de 1 GB para la app, más el modelo: unos 2,5 GB, 6 GB o 44 GB según tu memoria.
+- Windows 10/11 (x64): descarga el instalador en [amd-gaia.ai](https://amd-gaia.ai/#install) y elige app, terminal o ambos. No hay instalador para Windows on Arm.
+- macOS 14+ (Apple Silicon) y Linux (glibc 2.38 o superior, p. ej. Ubuntu 24.04+): descarga el DMG, el `.deb` o el AppImage en [GitHub Releases](https://github.com/amd/gaia/releases).
+- Desarrolladores: `pip install amd-gaia` (Python 3.10 o superior) y luego `gaia init` para instalar el servidor y un modelo adecuado para tu PC.
+- En el primer arranque elige "On this PC" para modelos locales. GAIA usa Qwen3.5 2B con 16 GB de RAM o menos, Gemma 4 E4B en la mayoría de PC mayores y Qwen4 35B A3B en Strix Halo de 64 GB+ o GPU de 48 GB.
+- Comprueba la versión actual en [PyPI](https://pypi.org/project/amd-gaia/): la 0.28.0 (10 de diciembre de 2026) es la última al cierre de esta reseña y el repositorio se actualizó por última vez el 13 de diciembre de 2026.
+- Según AMD, el instalador de Windows no está firmado (aviso de SmartScreen) y la versión de macOS no está notarizada (aviso de Gatekeeper). GAIA es un proyecto 0.x que cambia rápido.
+- **AMD GAIA y [Ollama](/es/power-local-llm/ollama-review) se comparan, pero hacen cosas distintas.** GAIA es un agente con herramientas, documentos y apps que usa el servidor Lemonade. Ollama es un motor de modelos de uso general con API. El framework C++ de AMD puede usar Ollama como servidor.
+- Windows, Linux, Mac Apple Silicon; optimizado para Ryzen AI, NPU opcional
+- Mac, Windows y Linux; sin NPU específica
+- Lemonade de AMD (el framework C++ también acepta Ollama)
+- Agente GAIA: documentos, web, datos, memoria y skills; MCP
+- Motor y API ante todo; las herramientas de agente suelen venir de Open WebUI
+- Si tienes un PC Ryzen AI y quieres un agente listo con documentos, voz y herramientas, GAIA encaja mejor. Si quieres un motor mínimo y programable con un gran ecosistema, Ollama es más sencillo. Consulta la [reseña de Ollama](/es/power-local-llm/ollama-review).
+- Tienes un PC Ryzen AI (serie 300 o posterior), idealmente un Ryzen AI Max+ 395 con 64 GB, y quieres un agente local optimizado para él
+- Quieres un instalador normal con app o te manejas con `pip install amd-gaia` y la terminal
+- GAIA no está optimizado para tu PC y sobre todo quieres ejecutar modelos: [Ollama](/es/power-local-llm/ollama-review) o [LM Studio](/es/power-local-llm/lm-studio-review) probablemente encajen mejor
+- Quieres un producto 1.0 maduro: GAIA sigue en versión 0.x y AMD indica que su comunidad es mucho menor que la de otros proyectos de agentes
+- AMD GAIA está en el grupo de los agentes locales, que se suelen comparar con motores generales. El catálogo completo está en el [Local LLM Software Directory](/es/directory).
+- **[Ollama](/es/power-local-llm/ollama-review)**: motor local de modelos con API para Mac, Windows y Linux, sin requisito de NPU. Mejor si buscas una gran variedad de modelos y herramientas. Consulta la [reseña de Ollama](/es/power-local-llm/ollama-review).
+- **[LM Studio](/es/power-local-llm/lm-studio-review)**: app de escritorio para inferencia local con explorador de modelos y chat con documentos. Encaja mejor para explorar modelos que para usar un agente. Consulta la [reseña de LM Studio](/es/power-local-llm/lm-studio-review).
+- La mayoría de confusiones tiene que ver con qué chip hace el trabajo y con descripciones antiguas del proyecto.
+- GAIA está optimizado para Ryzen AI, pero los modelos de chat usan la GPU por defecto. La NPU es opcional, requiere Ryzen AI 300, 400 o Max y, según las cifras de AMD, es más lenta que la GPU.
+- GAIA es un agente que funciona sobre un servidor de modelos; Ollama es un servidor y motor. AMD incluye Lemonade, y el framework C++ también puede apuntar a [Ollama](/es/power-local-llm/ollama-review).
+- GAIA publica versiones con frecuencia. Esta reseña cita amd-gaia 0.28.0 (10 de diciembre de 2026) y ${st.es('amd-gaia')} estrellas; consulta [pypi.org/project/amd-gaia](https://pypi.org/project/amd-gaia/) y [github.com/amd/gaia](https://github.com/amd/gaia) para las cifras actuales.
+- AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) es el framework gratuito y de código abierto de AMD para agentes de IA locales en tu PC, optimizado para procesadores AMD Ryzen AI.
+- ¿Funciona AMD GAIA sin NPU?
+- Sí. Los modelos de chat usan la GPU por defecto y la CPU como respaldo. La NPU es opcional en Ryzen AI 300, 400 y Max. Los Macs con Apple Silicon también figuran como compatibles.
+- ¿Qué hardware mínimo necesita AMD GAIA?
+- El README de AMD indica un Ryzen AI serie 300 (Apple Silicon en macOS) con 16 GB de RAM y recomienda un Ryzen AI Max+ 395 con 64 GB.
+- Descarga el instalador para Windows, macOS o Linux en [amd-gaia.ai](https://amd-gaia.ai/#install) o [GitHub Releases](https://github.com/amd/gaia/releases). Los desarrolladores usan `pip install amd-gaia` y después `gaia init`.
+- ¿Qué servidor de modelos usa AMD GAIA?
+- GAIA usa el servidor [Lemonade](https://github.com/lemonade-sdk/lemonade) de AMD, que instala él mismo, o se conecta a uno existente. El framework C++ también acepta otros servidores compatibles con OpenAI, como [Ollama](/es/power-local-llm/ollama-review).
+- ¿AMD GAIA admite voz y visión?
+- GAIA ofrece entrada y salida de voz (Whisper y Kokoro TTS) y modelos de visión como Qwen3-VL-4B, además de chat y documentos. Kokoro aún no se ofrece en macOS.
+- ¿Cuántas estrellas en GitHub tiene AMD GAIA?
+- El repositorio de AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) muestra ${st.es('amd-gaia')} estrellas. Consúltalo para ver la cifra actual.
+- ¿Puede AMD GAIA usar modelos en la nube?
+- Sí, si lo activas: Fireworks AI, AMD LLM Gateway u otro proveedor compatible con OpenAI. El historial de la conversación se envía entonces a ese proveedor. Para bloquear todos los modelos de IA en la nube: `gaia config set network_policy local_ai_only`.
+- No. GAIA es un framework de agentes con app que ejecuta modelos de otros desarrolladores, como Qwen3.5, Gemma 4 E4B y Qwen4 35B A3B, elegidos según tu memoria.
+- ¿Se usa la NPU por defecto?
+- No. El dispositivo por defecto es la GPU porque, según AMD, responde más rápido. Para la NPU ejecuta `gaia init --profile npu` o elige el modelo NPU en la app. Ahorra energía y deja libre la GPU.
+- ¿Cuál es la última versión de AMD GAIA?
+- La 0.28.0, del 10 de diciembre de 2026, al cierre de esta reseña. El repositorio se actualizó por última vez el 13 de diciembre de 2026, así que el proyecto está activo.
+- https://amd-gaia.ai/docs/guides/install
+- Guía de instalación de AMD GAIA
+- Plataformas, instaladores, espacio en disco y modelos por defecto.
+- https://amd-gaia.ai/docs/guides/npu
+- NPU compatibles, backend FastFlowLM y cifras de velocidad de AMD.
+- https://github.com/amd/gaia/releases/tag/v0.28.0
+- Notas de la versión AMD GAIA 0.28.0
+- Fecha de lanzamiento y modelos por defecto.
+- [Reseña de Ollama](/es/power-local-llm/ollama-review): un motor local independiente del hardware, utilizable también con el framework C++ de GAIA.
+- [Reseña de LM Studio](/es/power-local-llm/lm-studio-review): una app de escritorio para ejecutar y probar modelos locales.
+- Donos de PCs AMD Ryzen AI que querem criar ou executar agentes de IA locais na própria GPU ou NPU
+- AMD GAIA Análise: agentes de IA locais para PCs Ryzen AI
+- O AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) é o framework gratuito e de código aberto da AMD para criar e executar agentes de IA locais no seu PC, otimizado para processadores AMD Ryzen AI. Os modelos rodam por padrão na GPU, e a NPU (unidade de processamento neural) é opcional. 
+- AMD GAIA é um framework gratuito e de código aberto de agentes de IA locais para PCs Ryzen AI, com GPU ou NPU opcional. Requisitos e instalação.
+- **O AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) é o framework gratuito e de código aberto (licença MIT) da AMD para agentes de IA locais no seu PC.** Ele é otimizado para processadores AMD Ryzen AI e roda no Windows 10/11, no Linux e em Macs com Apple Silicon. Os modelos de chat us
+- O AMD GAIA é um framework gratuito e de código aberto para criar e executar agentes de IA locais no seu PC. É otimizado para processadores AMD Ryzen AI, com um Ryzen AI série 300 e 16 GB de RAM como mínimo indicado (64 GB recomendados), e também roda em Macs com Apple Silicon. Os modelos usam a GPU 
+- Mínimo indicado: processador AMD Ryzen AI série 300 com 16 GB de RAM; recomendado: AMD Ryzen AI Max+ 395 com 64 GB
+- Instale com os instaladores de [amd-gaia.ai](https://amd-gaia.ai/#install) ou do [GitHub Releases](https://github.com/amd/gaia/releases), ou com `pip install amd-gaia`
+- App de desktop e de terminal, perguntas sobre documentos (RAG), voz (Whisper + Kokoro TTS), modelos de visão e MCP
+- Usa o servidor de modelos Lemonade da AMD; modelos em nuvem (Fireworks AI, AMD LLM Gateway) são opcionais, o padrão é local
+- ${st.pt('amd-gaia')} estrelas no GitHub; versão mais recente 0.28.0, de 10 de dezembro de 2026
+- O AMD GAIA é um framework gratuito e de código aberto (licença MIT) de agentes de IA locais, otimizado para PCs Ryzen AI, que roda os modelos na GPU por padrão e na NPU como opção.
+- O GAIA é o kit da AMD para rodar agentes de IA (chat, documentos, voz, imagens) no seu próprio computador em vez de um servidor na nuvem. É otimizado para PCs Ryzen AI. A NPU, um chip de IA separado nos Ryzen AI recentes, economiza energia e libera a GPU, mas é mais lenta; o GAIA só a usa no chat se
+- Otimizado para PCs Ryzen AI: a GPU é o dispositivo padrão e a NPU (XDNA2, Ryzen AI 300/400/Max) é um caminho opcional de baixo consumo
+- Mínimo indicado: Ryzen AI série 300 com 16 GB de RAM; recomendado: Ryzen AI Max+ 395 com 64 GB. Macs com Apple Silicon também são compatíveis
+- Instaladores para Windows, macOS (Apple Silicon) e Linux no [GitHub Releases](https://github.com/amd/gaia/releases), além de `pip install amd-gaia` para desenvolvedores
+- App de desktop e de terminal, documentos (RAG), voz (Whisper, Kokoro TTS, ainda não no macOS), visão e MCP
+- Usa o servidor [Lemonade](https://github.com/lemonade-sdk/lemonade) da AMD; o framework C++ também aceita outros servidores compatíveis com OpenAI, como o Ollama
+- Modelos em nuvem (Fireworks AI, AMD LLM Gateway) são opcionais; `gaia config set network_policy local_ai_only` bloqueia todos os modelos de IA em nuvem
+- ${st.pt('amd-gaia')} estrelas no GitHub em [github.com/amd/gaia](https://github.com/amd/gaia); versão mais recente 0.28.0 (10 de dezembro de 2026)
+- **O AMD GAIA é um framework e aplicativo de código aberto para criar e executar agentes de IA locais, desenvolvido pela AMD e otimizado para PCs Ryzen AI.** O [repositório no GitHub](https://github.com/amd/gaia) o descreve como um framework de agentes com SDKs em Python e C++. É mais que um app de c
+- Interfaces: app de desktop e de terminal sobre o mesmo agente; novos recursos entram como "skills" (arquivos `SKILL.md`), não como agentes separados
+- Inferência local: o [Lemonade](https://github.com/lemonade-sdk/lemonade) roda os modelos, com llama.cpp na GPU por padrão e FastFlowLM para a NPU
+- O GAIA prioriza o local, mas não se limita a ele: o chat em nuvem pela Fireworks AI, pelo AMD LLM Gateway ou outro provedor compatível com OpenAI é opcional e envia a conversa a esse provedor. Segundo o [FAQ](https://amd-gaia.ai/docs/reference/faq) da AMD, o GAIA não envia telemetria por padrão. A p
+- O ponto principal: **o GAIA calcula na GPU por padrão, e a NPU é opcional.** A AMD otimiza o GAIA para PCs Ryzen AI, mas o projeto também lista Macs com Apple Silicon e documenta modelos padrão para PCs com GPUs dedicadas grandes. Se a sua máquina não é um PC Ryzen AI, compare o GAIA com o [Ollama](
+- Ryzen AI 300 / 400 / Max (XDNA2)
+- O caminho NPU exige uma NPU XDNA2: o [guia de NPU](https://amd-gaia.ai/docs/guides/npu) cita Ryzen AI 300, 400 e Max e informa que as NPUs XDNA1 das séries 7000, 8000 e 200 não são compatíveis. A AMD informa 7 tokens por segundo de geração para o modelo NPU em um Ryzen AI Max+ 395 (dado do desenvolv
+- O GAIA ganhou reconhecimento de voz baseado em Whisper, síntese de voz baseada em Kokoro, e suporte a modelos de visão como o Qwen3-VL-4B, levando o projeto além do chat somente em texto para agentes locais multimodais.
+- 18 de outubro de 2026: versão 0.25.0, um único chat e um instalador de Windows
+- O app abre direto em um chat com o agente GAIA, e um único instalador de Windows cobre o app e o terminal.
+- 29 de novembro de 2026: versão 0.27.0, agente nativo gaiacpp
+- A AMD adicionou uma versão nativa em C++ do agente sem Python e modelos padrão menores para PCs com 16 GB ou menos.
+- 10 de dezembro de 2026: versão 0.28.0, Qwen4 35B A3B
+- O modelo grande padrão passou a ser o Qwen4 35B A3B em Strix Halo de 64 GB+ ou GPU de 48 GB.
+- Segundo o [README no GitHub](https://github.com/amd/gaia) da AMD, tudo gira em torno de um agente local e das ferramentas para criar os seus.
+- **Agente GAIA e skills**: um agente para conversa, arquivos, dados e web, ampliado com skills `SKILL.md` sem programar
+- **Entrada e saída de voz**: fala para texto com [Whisper](/pt/power-local-llm/whisper-cpp-review) e texto para fala com Kokoro TTS via Lemonade; a AMD ainda não oferece Kokoro no macOS
+- **Apps e agente nativo**: app de desktop e de terminal, além do `gaiacpp`, versão nativa do agente em um programa pequeno sem Python (desde a 0.27.0)
+- **Escolha do dispositivo**: GPU por padrão, CPU como reserva, NPU em chips Ryzen AI compatíveis (`gaia init --profile npu`)
+- **Seu servidor de modelos**: o GAIA instala o próprio Lemonade ou se conecta ao seu; o framework C++ também aceita servidores como o [Ollama](/pt/power-local-llm/ollama-review)
+- **Modelos em nuvem opcionais**: Fireworks AI, AMD LLM Gateway ou outro provedor compatível com OpenAI, escolhido por você e não por padrão
+- A velocidade depende muito do processador, da GPU e da memória livre. Veja os [requisitos de hardware](#hardware-requirements) antes de escolher um modelo. A PromptQuorum não testou a velocidade do GAIA.
+- Estes fluxos de trabalho seguem o aplicativo e a linha de comando documentados do GAIA. A PromptQuorum não os testou.
+- Instale o GAIA, escolha na tela de configuração onde o chat vai rodar (neste PC ou em um provedor em nuvem) e converse no app ou no terminal. Para tarefas específicas, adicione skills em vez de outros agentes.
+- Anexe documentos ou uma pasta no app de desktop e faça perguntas sobre eles. Com um modelo local, os documentos são indexados e respondidos no seu PC.
+- Execute `gaia talk` e faça uma pergunta falando: o Whisper transcreve, o modelo responde e o Kokoro lê a resposta. No macOS, use `gaia talk --no-tts`.
+- O AMD GAIA tem **instaladores para usuários e um pacote Python para desenvolvedores**. O ponto de partida é o [guia de instalação](https://amd-gaia.ai/docs/guides/install) da AMD. Reserve cerca de 1 GB para o app, mais o modelo: cerca de 2,5 GB, 6 GB ou 44 GB conforme a memória.
+- Windows 10/11 (x64): baixe o instalador em [amd-gaia.ai](https://amd-gaia.ai/#install) e escolha o app, o terminal ou ambos. Não há instalador para Windows on Arm.
+- macOS 14+ (Apple Silicon) e Linux (glibc 2.38 ou mais novo, como Ubuntu 24.04+): baixe o DMG, o `.deb` ou o AppImage no [GitHub Releases](https://github.com/amd/gaia/releases).
+- Desenvolvedores: `pip install amd-gaia` (Python 3.10 ou mais novo) e depois `gaia init` para instalar o servidor e um modelo adequado ao seu PC.
+- Na primeira abertura, escolha "On this PC" para modelos locais. O GAIA usa Qwen3.5 2B com 16 GB de RAM ou menos, Gemma 4 E4B na maioria dos PCs maiores e Qwen4 35B A3B em Strix Halo de 64 GB+ ou GPU de 48 GB.
+- Confira a versão atual no [PyPI](https://pypi.org/project/amd-gaia/): a 0.28.0 (10 de dezembro de 2026) é a mais recente nesta análise, e o repositório foi atualizado pela última vez em 13 de dezembro de 2026.
+- Segundo a AMD, o instalador do Windows não é assinado (alerta do SmartScreen) e a versão de macOS não é notarizada (alerta do Gatekeeper). O GAIA é um projeto 0.x que muda rápido.
+- **O AMD GAIA e o [Ollama](/pt/power-local-llm/ollama-review) são comparados, mas fazem coisas diferentes.** O GAIA é um agente com ferramentas, documentos e apps que usa o servidor Lemonade. O Ollama é um motor de modelos de uso geral com API. O framework C++ da AMD pode usar o Ollama como servidor.
+- Windows, Linux, Macs Apple Silicon; otimizado para Ryzen AI, NPU opcional
+- Mac, Windows e Linux; sem NPU específica
+- Lemonade da AMD (o framework C++ também aceita Ollama)
+- Agente GAIA: documentos, web, dados, memória e skills; MCP
+- Motor e API em primeiro lugar; ferramentas de agente costumam vir do Open WebUI
+- Se você tem um PC Ryzen AI e quer um agente pronto com documentos, voz e ferramentas, o GAIA se encaixa melhor. Se quer um motor enxuto e programável com grande ecossistema, o Ollama é mais simples. Veja a [análise do Ollama](/pt/power-local-llm/ollama-review).
+- Você tem um PC Ryzen AI (série 300 ou mais novo), de preferência um Ryzen AI Max+ 395 com 64 GB, e quer um agente local otimizado para ele
+- Você quer um instalador comum com app, ou se sente à vontade com `pip install amd-gaia` e o terminal
+- O GAIA não é otimizado para o seu PC e você quer principalmente rodar modelos: [Ollama](/pt/power-local-llm/ollama-review) ou [LM Studio](/pt/power-local-llm/lm-studio-review) provavelmente servem melhor
+- Você quer um produto 1.0 maduro: o GAIA ainda é versão 0.x, e a AMD diz que sua comunidade é bem menor que a de outros projetos de agentes
+- O AMD GAIA está no grupo dos agentes locais, muitas vezes comparados a motores gerais. O catálogo completo está no [Local LLM Software Directory](/pt/directory).
+- **[Ollama](/pt/power-local-llm/ollama-review)**: motor local de modelos com API para Mac, Windows e Linux, sem exigência de NPU. Melhor para quem quer uma grande variedade de modelos e ferramentas. Veja a [análise do Ollama](/pt/power-local-llm/ollama-review).
+- **[LM Studio](/pt/power-local-llm/lm-studio-review)**: app de desktop para inferência local com navegador de modelos e chat com documentos. Melhor para explorar modelos do que para usar um agente. Veja a [análise do LM Studio](/pt/power-local-llm/lm-studio-review).
+- A maior parte da confusão é sobre qual chip faz o trabalho e sobre descrições antigas do projeto.
+- O GAIA é otimizado para Ryzen AI, mas os modelos de chat usam a GPU por padrão. A NPU é opcional, exige Ryzen AI 300, 400 ou Max e, pelos números da própria AMD, é mais lenta que a GPU.
+- O GAIA é um agente que roda sobre um servidor de modelos; o Ollama é um servidor e motor. A AMD inclui o Lemonade, e o framework C++ também pode apontar para o [Ollama](/pt/power-local-llm/ollama-review).
+- O GAIA lança versões com frequência. Esta análise cita amd-gaia 0.28.0 (10 de dezembro de 2026) e ${st.pt('amd-gaia')} estrelas; confira [pypi.org/project/amd-gaia](https://pypi.org/project/amd-gaia/) e [github.com/amd/gaia](https://github.com/amd/gaia) para os números atuais.
+- O AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) é o framework gratuito e de código aberto da AMD para agentes de IA locais no seu PC, otimizado para processadores AMD Ryzen AI.
+- O AMD GAIA funciona sem NPU?
+- Sim. Os modelos de chat usam a GPU por padrão, com a CPU como reserva. A NPU é opcional nos Ryzen AI 300, 400 e Max. Macs com Apple Silicon também são listados como compatíveis.
+- Qual é o hardware mínimo para o AMD GAIA?
+- O README da AMD indica um Ryzen AI série 300 (Apple Silicon no macOS) com 16 GB de RAM e recomenda um Ryzen AI Max+ 395 com 64 GB.
+- Baixe o instalador para Windows, macOS ou Linux em [amd-gaia.ai](https://amd-gaia.ai/#install) ou no [GitHub Releases](https://github.com/amd/gaia/releases). Desenvolvedores usam `pip install amd-gaia` e depois `gaia init`.
+- Qual servidor de modelos o AMD GAIA usa?
+- O GAIA usa o servidor [Lemonade](https://github.com/lemonade-sdk/lemonade) da AMD, que ele mesmo instala, ou se conecta a um existente. O framework C++ também aceita outros servidores compatíveis com OpenAI, como o [Ollama](/pt/power-local-llm/ollama-review).
+- O AMD GAIA tem voz e visão?
+- O GAIA oferece entrada e saída de voz (Whisper e Kokoro TTS) e modelos de visão como Qwen3-VL-4B, além de chat e documentos. O Kokoro ainda não é oferecido no macOS.
+- O repositório do AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) mostra ${st.pt('amd-gaia')} estrelas. Consulte-o para o número atual.
+- O AMD GAIA pode usar modelos em nuvem?
+- Sim, se você ativar: Fireworks AI, AMD LLM Gateway ou outro provedor compatível com OpenAI. O histórico da conversa passa a ser enviado a esse provedor. Para bloquear todos os modelos de IA em nuvem: `gaia config set network_policy local_ai_only`.
+- Não. O GAIA é um framework de agentes com app que executa modelos de outros desenvolvedores, como Qwen3.5, Gemma 4 E4B e Qwen4 35B A3B, escolhidos conforme sua memória.
+- A NPU é usada por padrão?
+- Não. O padrão é a GPU porque, segundo a AMD, ela responde mais rápido. Para a NPU, execute `gaia init --profile npu` ou escolha o modelo NPU no app. Ela economiza energia e deixa a GPU livre.
+- Qual é a versão mais recente do AMD GAIA?
+- A 0.28.0, de 10 de dezembro de 2026, nesta análise. O repositório foi atualizado pela última vez em 13 de dezembro de 2026, então o projeto está ativo.
+- https://amd-gaia.ai/docs/guides/install
+- Guia de instalação do AMD GAIA
+- Plataformas, instaladores, espaço em disco e modelos padrão.
+- https://amd-gaia.ai/docs/guides/npu
+- NPUs compatíveis, backend FastFlowLM e números de velocidade da AMD.
+- https://github.com/amd/gaia/releases/tag/v0.28.0
+- Notas da versão AMD GAIA 0.28.0
+- Data de lançamento e modelos padrão.
+- [Análise do Ollama](/pt/power-local-llm/ollama-review): um motor local independente de hardware, utilizável também com o framework C++ do GAIA.
+- [Análise do LM Studio](/pt/power-local-llm/lm-studio-review): um app de desktop para rodar e testar modelos locais.
+- 自分のGPUやNPUでローカルAIエージェントを構築・実行したいAMD Ryzen AI PCのユーザー
+- AMD GAIAレビュー:Ryzen AI PC向けローカルAIエージェント
+- AMD GAIA([github.com/amd/gaia](https://github.com/amd/gaia))は、自分のPCでローカルAIエージェントを構築・実行するためのAMD製の無料・オープンソースフレームワークで、AMD Ryzen AIプロセッサ向けに最適化されています。モデルは既定でGPU上で動き、NPU(ニューラル処理ユニット)は任意の選択肢です。デスクトップアプリ、ターミナルアプリ、文書への質問(RAG)、音声、画像認識、Model Context Protocol(MCP)に対応し、モデルサーバーにはAMDのLemonadeを使います。本レビューでは機能、必要なハード
+- AMD GAIAはRyzen AI PC向けの無料オープンソースのローカルAIエージェント基盤です。GPUが既定でNPUは任意。要件、インストール手順、モデルを解説します。
+- **AMD GAIA([github.com/amd/gaia](https://github.com/amd/gaia))は、自分のPCでローカルAIエージェントを動かすためのAMD製の無料・オープンソース(MITライセンス)フレームワークです。** AMD Ryzen AIプロセッサ向けに最適化され、Windows 10/11、Linux、Apple Silicon搭載Macで動作します。チャットモデルは既定でGPU上で動き、NPUはRyzen AI 300・400・Maxで使える任意の省電力経路です。AMDが示す最小構成はRyzen AI 300シリーズと16GB RAM、推奨はRyze
+- AMD GAIAは自分のPCでローカルAIエージェントを構築・実行する無料のオープンソースフレームワークです。AMD Ryzen AI向けに最適化され、最小構成はRyzen AI 300シリーズと16GB RAM(推奨64GB)、Apple Silicon搭載Macでも動きます。モデルは既定でGPUを使い、NPUは任意です。
+- 示されている最小構成:AMD Ryzen AI 300シリーズと16GB RAM。推奨:AMD Ryzen AI Max+ 395と64GB RAM
+- [amd-gaia.ai](https://amd-gaia.ai/#install)または[GitHub Releases](https://github.com/amd/gaia/releases)のインストーラー、もしくは`pip install amd-gaia`で導入
+- デスクトップとターミナルのアプリ、文書への質問(RAG)、音声(Whisper + Kokoro TTS)、ビジョンモデル、MCP
+- AMDのモデルサーバーLemonadeを使用。クラウドモデル(Fireworks AI、AMD LLM Gateway)は任意で、既定はローカル
+- GitHubスター${st.ja('amd-gaia')}。最新版0.28.0(2026年12月10日)
+- AMD GAIAはRyzen AI PC向けに最適化された無料のオープンソース(MIT)ローカルAIエージェント基盤で、モデルは既定でGPU、任意でNPUで動きます。
+- GAIAは、AIエージェント(チャット、文書、音声、画像)をクラウドではなく自分のPCで動かすためのAMDのツール一式です。Ryzen AI PC向けに最適化されています。新しいRyzen AIに載る専用AIチップのNPUは省電力でGPUを空けられますが速度は遅く、自分で選ばない限りチャットには使われません。
+- Ryzen AI PC向けに最適化:既定のデバイスはGPUで、NPU(XDNA2、Ryzen AI 300/400/Max)は任意の省電力経路
+- 最小構成はRyzen AI 300シリーズと16GB RAM、推奨はRyzen AI Max+ 395と64GB RAM。Apple Silicon搭載Macにも対応
+- [GitHub Releases](https://github.com/amd/gaia/releases)にWindows、macOS(Apple Silicon)、Linux用インストーラー、開発者向けに`pip install amd-gaia`
+- デスクトップとターミナルのアプリ、RAG、音声(Whisper、Kokoro TTS。後者はmacOS未対応)、ビジョン、MCP
+- AMDの[Lemonade](https://github.com/lemonade-sdk/lemonade)サーバーでモデルを実行。C++フレームワークはOllamaなどのOpenAI互換サーバーも利用可能
+- クラウドモデル(Fireworks AI、AMD LLM Gateway)は任意。`gaia config set network_policy local_ai_only`ですべてのクラウドAIを遮断可能
+- [github.com/amd/gaia](https://github.com/amd/gaia)のGitHubスター${st.ja('amd-gaia')}。最新版0.28.0(2026年12月10日)
+- **AMD GAIAは、AMDが開発しRyzen AI PC向けに最適化した、ローカルAIエージェントのためのオープンソースのフレームワーク兼アプリです。** [GitHubリポジトリ](https://github.com/amd/gaia)はPythonとC++のSDKを持つエージェント基盤と説明しています。単なるチャットアプリではなく、実行環境、コマンドライン、デスクトップアプリ、会話・文書・データ・Web調査・記憶・スキルを扱う汎用のGAIAエージェントで構成されます。名称は[Hardware Busters](https://hwbusters.com/?p=125425)によると「
+- インターフェース:同じエージェントを使うデスクトップとターミナルのアプリ。機能追加はタスク別エージェントではなく「スキル」(`SKILL.md`)で行う
+- ローカル推論:[Lemonade](https://github.com/lemonade-sdk/lemonade)がモデルを実行。既定はGPU上のllama.cpp、NPUはFastFlowLM
+- GAIAはローカル優先ですがローカル専用ではありません。Fireworks AI、AMD LLM Gateway、その他のOpenAI互換プロバイダーのクラウドチャットは任意で、会話はそのプロバイダーに送られます。AMDの[FAQ](https://amd-gaia.ai/docs/reference/faq)は、既定ではテレメトリを送信しないと説明しています。Web検索などのオンライン機能を使うと通信が発生します。
+- 最も重要な点:**GAIAは既定でGPUで計算し、NPUは任意です。** AMDはRyzen AI PC向けに最適化していますが、Apple Silicon搭載Macも対象で、大容量の単体GPUを積むPC向けの既定モデルも示しています。Ryzen AI PCでない場合は、[Ollama](/ja/power-local-llm/ollama-review)や[LM Studio](/ja/power-local-llm/lm-studio-review)と比較してから選んでください。
+- Ryzen AI 300 / 400 / Max(XDNA2)
+- NPUを使うにはXDNA2 NPUが必要です。[NPUガイド](https://amd-gaia.ai/docs/guides/npu)はRyzen AI 300・400・Maxを挙げ、Ryzen AI 7000・8000・200シリーズのXDNA1は非対応としています。AMDはRyzen AI Max+ 395上のNPUモデルの生成速度を毎秒7トークンと公表しており(開発元の値)、NPUは速度より省電力を優先します。[インストールガイド](https://amd-gaia.ai/docs/guides/install)は小さなローカルモデルなら8GB RAMで足りるとし、READMEは最小1
+- GAIAには、Whisperベースの音声認識、Kokoroベースの音声合成、Qwen3-VL-4Bなどのビジョンモデル対応が追加され、プロジェクトはテキストのみのチャットを超えてマルチモーダルなローカルエージェントへと拡大した。
+- 2026年10月18日:バージョン0.25.0、チャットとWindowsインストーラーを一本化
+- デスクトップアプリはGAIAエージェントのチャットを直接開くようになり、1つのWindowsインストーラーでアプリとターミナルを導入できます。
+- 2026年11月29日:バージョン0.27.0、ネイティブ版gaiacpp
+- Python不要のC++版エージェントと、16GB以下のPC向けの小さな既定モデルが追加されました。
+- 2026年12月10日:バージョン0.28.0、Qwen4 35B A3B
+- 大型の既定モデルが、64GB以上のStrix Haloか48GB GPUではQwen4 35B A3Bになりました。
+- AMDの[GitHub README](https://github.com/amd/gaia)によると、中心はローカルで動く1つのエージェントと、独自エージェントを作る道具です。
+- **GAIAエージェントとスキル**:会話、ファイル、データ、Web調査を1つのエージェントで扱い、`SKILL.md`スキルでコードなしに拡張
+- **音声入出力**:[Whisper](/ja/power-local-llm/whisper-cpp-review)で文字起こし、Kokoro TTSで読み上げ(Lemonade経由)。macOSではKokoroは未提供
+- **アプリとネイティブエージェント**:デスクトップとターミナルのアプリに加え、Python不要の小さな単体プログラム`gaiacpp`(0.27.0から)
+- **デバイス選択**:既定はGPU、予備はCPU、対応Ryzen AIではNPU(`gaia init --profile npu`)
+- **モデルサーバー**:GAIAは専用のLemonadeを用意するか、既存のサーバーに接続。C++フレームワークは[Ollama](/ja/power-local-llm/ollama-review)なども利用可能
+- **任意のクラウドモデル**:Fireworks AI、AMD LLM Gateway、他のOpenAI互換プロバイダー。既定ではなく自分で選んだ場合のみ
+- 速度はプロセッサ、GPU、空きメモリに大きく左右されます。モデルを選ぶ前に[ハードウェア要件](#hardware-requirements)を確認してください。PromptQuorumはGAIAの速度をテストしていません。
+- 以下のワークフローは、GAIAの文書化されたアプリとコマンドラインに沿ったものです。PromptQuorumは未検証です。
+- GAIAをインストールし、設定画面でチャットの実行場所(このPCかクラウドプロバイダー)を選んで、アプリかターミナルで会話します。特定の作業には別エージェントではなくスキルを追加します。
+- デスクトップアプリに文書やフォルダーを添付して質問します。ローカルモデルを選んでいれば、索引作成と回答は自分のPC上で行われます。
+- `gaia talk`で話しかけると、Whisperが文字に変換し、モデルの回答をKokoroが読み上げます。macOSでは`gaia talk --no-tts`を使います。
+- AMD GAIAには**利用者向けインストーラーと開発者向けPythonパッケージ**があります。まずAMDの[インストールガイド](https://amd-gaia.ai/docs/guides/install)を参照してください。アプリに約1GB、モデルにメモリに応じて約2.5GB、6GB、44GBの空き容量が必要です。
+- Windows 10/11(x64):[amd-gaia.ai](https://amd-gaia.ai/#install)からインストーラーを取得し、アプリ、ターミナル、両方から選びます。Windows on Arm版はありません。
+- macOS 14以降(Apple Silicon)とLinux(glibc 2.38以降、例:Ubuntu 24.04+):[GitHub Releases](https://github.com/amd/gaia/releases)からDMG、`.deb`、AppImageを取得します。
+- 開発者:`pip install amd-gaia`(Python 3.10以降)の後、`gaia init`でモデルサーバーとPCに合うモデルを設定します。
+- 初回起動でローカル利用なら「On this PC」を選びます。GAIAは16GB以下でQwen3.5 2B、多くの大きめのPCでGemma 4 E4B、64GB以上のStrix Haloか48GB GPUでQwen4 35B A3Bを選びます。
+- 現在のバージョンは[PyPI](https://pypi.org/project/amd-gaia/)で確認してください。本レビュー時点の最新は0.28.0(2026年12月10日)、リポジトリの最終更新は2026年12月13日です。
+- AMDによると、Windowsインストーラーは未署名(SmartScreen警告)、macOS版は公証されていません(Gatekeeper警告)。GAIAは変化の速い0.x版のプロジェクトです。
+- **AMD GAIAと[Ollama](/ja/power-local-llm/ollama-review)は比較されがちですが役割が違います。** GAIAはツール、文書機能、アプリを持つエージェントでLemonadeサーバー上で動きます。Ollamaは汎用のモデル実行環境とAPIです。AMDのC++フレームワークはOllamaをモデルサーバーとして使えます。
+- Windows、Linux、Apple Silicon Mac。Ryzen AI向けに最適化、NPUは任意
+- Mac、Windows、Linux。特定のNPUは不要
+- AMDのLemonade(C++フレームワークはOllamaも可)
+- GAIAエージェント(文書、Web、データ、記憶、スキル)とMCP
+- 実行環境とAPIが中心。エージェント機能はOpen WebUIなどで補うことが多い
+- Ryzen AI PCがあり、文書・音声・ツールを備えた完成済みエージェントが欲しいならGAIAが直接的な選択です。大きなエコシステムを持つ軽量でスクリプト向きの実行環境が欲しいならOllamaが簡単です。詳しくは[Ollamaレビュー](/ja/power-local-llm/ollama-review)へ。
+- Ryzen AI PC(300シリーズ以降)、できればRyzen AI Max+ 395と64GBを持ち、それに最適化されたローカルエージェントが欲しい
+- 通常のインストーラーとアプリが欲しい、または`pip install amd-gaia`とターミナルに慣れている
+- GAIAが最適化していないPCで、主にモデルを動かしたい場合:[Ollama](/ja/power-local-llm/ollama-review)か[LM Studio](/ja/power-local-llm/lm-studio-review)のほうが合う可能性が高い
+- 成熟した1.0製品が欲しい場合:GAIAはまだ0.x版で、AMDは他のエージェント系プロジェクトよりコミュニティがかなり小さいと説明している
+- AMD GAIAはローカルエージェントに分類され、汎用の実行環境とよく比較されます。全一覧は[Local LLM Software Directory](/ja/directory)にあります。
+- **[Ollama](/ja/power-local-llm/ollama-review)**:Mac、Windows、Linux向けの汎用ローカル実行環境とAPI。特定のNPUは不要。モデルやツールの幅広さを重視するなら。[Ollamaレビュー](/ja/power-local-llm/ollama-review)参照。
+- **[LM Studio](/ja/power-local-llm/lm-studio-review)**:モデルブラウザーと文書チャットを備えたローカル推論のデスクトップアプリ。エージェント運用より、モデルを探して試す用途に向きます。[LM Studioレビュー](/ja/power-local-llm/lm-studio-review)参照。
+- 混乱の多くは、どのチップが処理するのか、そして古いプロジェクト説明に起因します。
+- GAIAはRyzen AI向けに最適化されていますが、チャットモデルは既定でGPUで動きます。NPUは任意でRyzen AI 300・400・Maxが必要、AMD自身の数値でもGPUより遅いです。
+- GAIAはモデルサーバー上で動くエージェント、Ollamaはモデルサーバー兼実行環境です。AMDはLemonadeを同梱し、C++フレームワークは[Ollama](/ja/power-local-llm/ollama-review)にも接続できます。
+- GAIAは頻繁に更新されます。本レビューはamd-gaia 0.28.0(2026年12月10日)、GitHubスター${st.ja('amd-gaia')}を記載しています。最新値は[pypi.org/project/amd-gaia](https://pypi.org/project/amd-gaia/)と[github.com/amd/gaia](https://github.com/amd/gaia)で確認してください。
+- AMD GAIA([github.com/amd/gaia](https://github.com/amd/gaia))は、自分のPCでローカルAIエージェントを構築・実行するAMD製の無料・オープンソースフレームワークで、AMD Ryzen AIプロセッサ向けに最適化されています。
+- はい。チャットモデルは既定でGPUで動き、CPUが予備になります。NPUはRyzen AI 300・400・Maxで選べる任意の経路です。Apple Silicon搭載Macも対応環境に挙げられています。
+- AMDのREADMEはRyzen AI 300シリーズ(macOSはApple Silicon)と16GB RAMを挙げ、Ryzen AI Max+ 395と64GB RAMを推奨しています。
+- [amd-gaia.ai](https://amd-gaia.ai/#install)か[GitHub Releases](https://github.com/amd/gaia/releases)からWindows、macOS、Linux用インストーラーを取得します。開発者は`pip install amd-gaia`の後に`gaia init`を実行します。
+- AMD GAIAはどのモデルサーバーを使いますか?
+- AMDの[Lemonade](https://github.com/lemonade-sdk/lemonade)サーバーを自動で用意するか、既存のものに接続します。C++フレームワークは[Ollama](/ja/power-local-llm/ollama-review)などのOpenAI互換サーバーも使えます。
+- テキストチャットと文書への質問に加え、音声入出力(WhisperとKokoro TTS)とQwen3-VL-4Bなどのビジョンモデルに対応します。KokoroはmacOSではまだ提供されていません。
+- AMD GAIAのリポジトリ([github.com/amd/gaia](https://github.com/amd/gaia))のスター数は${st.ja('amd-gaia')}です。最新の数はリポジトリで確認してください。
+- 有効にすれば使えます。Fireworks AI、AMD LLM Gateway、他のOpenAI互換プロバイダーです。その場合、会話履歴はそのプロバイダーに送られます。全クラウドAIを遮断するには`gaia config set network_policy local_ai_only`を実行します。
+- いいえ。GAIAはアプリ付きのエージェント基盤で、Qwen3.5、Gemma 4 E4B、Qwen4 35B A3Bなど他社のモデルをメモリに合わせて実行します。
+- いいえ。AMDによると応答が速いため既定はGPUです。NPUを使うには`gaia init --profile npu`を実行するか、アプリでNPUモデルを選びます。省電力でGPUを空けられます。
+- 本レビュー時点では2026年12月10日公開の0.28.0です。リポジトリの最終更新は2026年12月13日で、開発は継続しています。
+- https://amd-gaia.ai/docs/guides/install
+- https://amd-gaia.ai/docs/guides/npu
+- 対応NPU、FastFlowLMバックエンド、AMD公表のNPU速度。
+- https://github.com/amd/gaia/releases/tag/v0.28.0
+- [Ollamaレビュー](/ja/power-local-llm/ollama-review):ハードウェアを問わないローカル実行環境。GAIAのC++フレームワークからも利用できます。
+- [LM Studioレビュー](/ja/power-local-llm/lm-studio-review):ローカルモデルを実行して試せるデスクトップアプリ。
+- 希望在自己的GPU或NPU上构建和运行本地AI代理的AMD Ryzen AI电脑用户
+- AMD GAIA评测:面向Ryzen AI电脑的本地AI代理
+- AMD GAIA([github.com/amd/gaia](https://github.com/amd/gaia))是AMD推出的免费开源框架,用于在自己的电脑上构建和运行本地AI代理,针对AMD Ryzen AI处理器做了优化。模型默认在GPU上运行,NPU(神经网络处理单元)为可选项。它提供桌面应用、终端应用、文档问答(RAG)、语音、图像理解和Model Context Protocol(MCP),以AMD的Lemonade作为模型服务器。本评测介绍它的功能、硬件要求、安装方法,以及与其他本地AI工具的关系。PromptQuorum尚未测试GAIA,内容来自AMD的代码仓库和文档。
+- AMD GAIA是什么?它是面向Ryzen AI电脑的免费开源本地AI代理框架,默认使用GPU,NPU可选。本评测介绍硬件要求、安装步骤、默认模型、功能,以及与Ollama的区别。
+- **AMD GAIA([github.com/amd/gaia](https://github.com/amd/gaia))是AMD推出的免费开源(MIT许可)框架,用于在自己的电脑上运行本地AI代理。** 它针对AMD Ryzen AI处理器优化,可在Windows 10/11、Linux和Apple Silicon Mac上运行。聊天模型默认在GPU上运行;NPU是Ryzen AI 300、400和Max芯片上可选的省电路径。AMD列出的最低配置为Ryzen AI 300系列处理器加16GB内存,推荐Ryzen AI Max+ 395加64GB内存。最新版本为0.28.0(2026年12月
+- AMD GAIA是免费开源框架,用于在自己的电脑上构建和运行本地AI代理。它针对AMD Ryzen AI处理器优化,最低配置为Ryzen AI 300系列和16GB内存(推荐64GB),也支持Apple Silicon Mac。模型默认使用GPU,NPU为可选。
+- 官方列出的最低配置:AMD Ryzen AI 300系列处理器和16GB内存;推荐:AMD Ryzen AI Max+ 395和64GB内存
+- 通过[amd-gaia.ai](https://amd-gaia.ai/#install)或[GitHub Releases](https://github.com/amd/gaia/releases)的安装包安装,或使用`pip install amd-gaia`
+- 桌面应用和终端应用、文档问答(RAG)、语音(Whisper + Kokoro TTS)、视觉模型和MCP
+- 使用AMD的Lemonade模型服务器;云端模型(Fireworks AI、AMD LLM Gateway)为可选,默认本地运行
+- GitHub星标${st.zh('amd-gaia')};最新版本0.28.0(2026年12月10日)
+- AMD GAIA是面向Ryzen AI电脑优化的免费开源(MIT)本地AI代理框架,模型默认在GPU上运行,也可选用NPU。
+- GAIA是AMD的一套工具,让AI代理(聊天、文档、语音、图像)在你自己的电脑上运行,而不是云服务器上。它针对Ryzen AI电脑优化。NPU是较新Ryzen AI处理器里的独立AI芯片,省电并释放GPU,但速度更慢;只有你主动选择时,GAIA才用它聊天。
+- 针对Ryzen AI电脑优化:默认设备是GPU,NPU(XDNA2,Ryzen AI 300/400/Max)是可选的省电路径
+- 最低配置:Ryzen AI 300系列和16GB内存;推荐:Ryzen AI Max+ 395和64GB内存。同时支持Apple Silicon Mac
+- [GitHub Releases](https://github.com/amd/gaia/releases)提供Windows、macOS(Apple Silicon)和Linux安装包,开发者可用`pip install amd-gaia`
+- 桌面与终端应用、文档问答(RAG)、语音(Whisper识别、Kokoro合成,后者暂不支持macOS)、视觉和MCP
+- 使用AMD的[Lemonade](https://github.com/lemonade-sdk/lemonade)服务器运行模型;C++代理框架也支持Ollama等OpenAI兼容服务器
+- 云端模型(Fireworks AI、AMD LLM Gateway)为可选;运行`gaia config set network_policy local_ai_only`可禁用所有云端AI模型
+- [github.com/amd/gaia](https://github.com/amd/gaia)的GitHub星标${st.zh('amd-gaia')};最新版本0.28.0(2026年12月10日)
+- **AMD GAIA是AMD开发、针对Ryzen AI电脑优化的开源本地AI代理框架和应用。** 其[GitHub仓库](https://github.com/amd/gaia)称它是带Python和C++ SDK的代理框架。它不只是聊天应用:包含运行环境、命令行、桌面应用,以及一个处理对话、文档、数据、网页检索、记忆和技能的通用GAIA代理。据[Hardware Busters](https://hwbusters.com/?p=125425)报道,名称是"Generative AI Is Awesome"的缩写。
+- 界面:桌面应用和终端应用共用同一代理;新能力通过"技能"(`SKILL.md`文件)添加,而不是按任务拆分的代理
+- 本地推理:由[Lemonade](https://github.com/lemonade-sdk/lemonade)运行模型,默认用GPU上的llama.cpp,NPU使用FastFlowLM
+- GAIA以本地为主,但并非只能本地:通过Fireworks AI、AMD LLM Gateway或其他OpenAI兼容服务商的云端聊天为可选,对话会发送给该服务商。AMD的[常见问题](https://amd-gaia.ai/docs/reference/faq)称GAIA默认不发送遥测数据。代理使用网页搜索等联网工具时会产生网络请求。
+- 最关键的一点:**GAIA默认用GPU计算,NPU是可选项。** AMD针对Ryzen AI电脑优化GAIA,但项目也支持Apple Silicon Mac,并为配有大显存独立显卡的电脑提供默认模型。如果你的电脑不是Ryzen AI机型,选择前请与[Ollama](/zh/power-local-llm/ollama-review)或[LM Studio](/zh/power-local-llm/lm-studio-review)对比。
+- Ryzen AI 300 / 400 / Max(XDNA2)
+- 使用NPU需要XDNA2 NPU:[NPU指南](https://amd-gaia.ai/docs/guides/npu)列出Ryzen AI 300、400和Max,并说明Ryzen AI 7000、8000、200系列的XDNA1不受支持。AMD公布其NPU模型在Ryzen AI Max+ 395上生成速度为每秒7个token(开发方数据),即用速度换功耗。[安装指南](https://amd-gaia.ai/docs/guides/install)称8GB内存即可运行小型本地模型;README列出的最低值为16GB。
+- GAIA新增了基于Whisper的语音识别、基于Kokoro的语音合成,以及Qwen3-VL-4B等视觉模型支持,使该项目从纯文本聊天扩展到多模态本地代理。
+- 2026年10月18日:0.25.0版,统一聊天界面与Windows安装包
+- 桌面应用直接进入GAIA代理对话,一个Windows安装包同时覆盖应用和终端。
+- 2026年11月29日:0.27.0版,原生代理gaiacpp
+- AMD新增无需Python的C++原生代理,并为16GB及以下内存的电脑换用更小的默认模型。
+- 2026年12月10日:0.28.0版,Qwen4 35B A3B
+- 在64GB以上Strix Halo或48GB显卡上,大型默认模型改为Qwen4 35B A3B。
+- 根据AMD的[GitHub README](https://github.com/amd/gaia),核心是一个本地代理,以及构建自定义代理的工具。
+- **GAIA代理与技能**:一个代理处理对话、文件、数据和网页检索,用`SKILL.md`技能扩展,无需写代码
+- **语音输入输出**:用[Whisper](/zh/power-local-llm/whisper-cpp-review)转文字,经Lemonade用Kokoro TTS朗读;macOS暂不提供Kokoro
+- **应用与原生代理**:桌面与终端应用,以及无需Python的小型单文件原生代理`gaiacpp`(自0.27.0起)
+- **设备选择**:默认GPU,CPU作后备,支持的Ryzen AI芯片可用NPU(`gaia init --profile npu`)
+- **模型服务器**:GAIA自带配置Lemonade,也可连接现有服务器;C++框架还支持[Ollama](/zh/power-local-llm/ollama-review)等
+- **可选云端模型**:Fireworks AI、AMD LLM Gateway或其他OpenAI兼容服务商,由你选择,并非默认
+- 速度很大程度取决于处理器、GPU和可用内存。选模型前请查看[硬件要求](#hardware-requirements)。PromptQuorum尚未测试GAIA的速度。
+- 以下工作流依据GAIA官方文档中的应用和命令行整理。PromptQuorum未对其进行测试。
+- 安装GAIA,在设置界面选择聊天在哪里运行(本机或云服务商),然后在桌面应用或终端中对话。特定任务通过添加技能完成,无需另装代理。
+- 在桌面应用中附加文档或文件夹并提问。选择本地模型时,文档在本机建立索引并回答。
+- 运行`gaia talk`语音提问:Whisper转成文字,模型作答,Kokoro朗读。macOS请使用`gaia talk --no-tts`。
+- AMD GAIA提供**面向用户的安装包和面向开发者的Python包**。请从AMD的[安装指南](https://amd-gaia.ai/docs/guides/install)开始。应用约需1GB磁盘空间,模型按内存不同约需2.5GB、6GB或44GB。
+- Windows 10/11(x64):从[amd-gaia.ai](https://amd-gaia.ai/#install)下载安装包,选择桌面应用、终端或两者。Windows on Arm没有安装包。
+- macOS 14+(Apple Silicon)和Linux(glibc 2.38及以上,如Ubuntu 24.04+):从[GitHub Releases](https://github.com/amd/gaia/releases)下载DMG、`.deb`或AppImage。
+- 开发者:`pip install amd-gaia`(Python 3.10及以上),再运行`gaia init`配置模型服务器和适合本机的模型。
+- 首次启动要用本地模型请选"On this PC"。16GB及以下内存用Qwen3.5 2B,多数更大配置用Gemma 4 E4B,64GB以上Strix Halo或48GB显卡用Qwen4 35B A3B。
+- 请在[PyPI](https://pypi.org/project/amd-gaia/)核对当前版本:评测时最新为0.28.0(2026年12月10日),代码仓库最近更新于2026年12月13日。
+- AMD称Windows安装包未签名(会有SmartScreen提示),macOS版本未公证(会有Gatekeeper提示)。GAIA仍是变化很快的0.x项目。
+- **AMD GAIA与[Ollama](/zh/power-local-llm/ollama-review)常被比较,但分工不同。** GAIA是带工具、文档功能和应用的代理,运行在Lemonade服务器上。Ollama是通用模型运行时和API。AMD的C++框架可以把Ollama当作模型服务器。
+- Windows、Linux、Apple Silicon Mac;针对Ryzen AI优化,NPU可选
+- Mac、Windows、Linux;无需特定NPU
+- AMD的Lemonade(C++框架也支持Ollama)
+- GAIA代理(文档、网页、数据、记忆、技能)及MCP
+- 以运行时和API为主;代理功能常由Open WebUI等客户端提供
+- 如果你有Ryzen AI电脑,想要自带文档、语音和工具的现成代理,GAIA更直接。如果想要生态丰富、轻量可脚本化的模型运行时,Ollama更简单。详见[Ollama评测](/zh/power-local-llm/ollama-review)。
+- 你拥有Ryzen AI电脑(300系列或更新),最好是配64GB内存的Ryzen AI Max+ 395,想要为它优化的本地代理
+- 想要常规安装包和应用,或熟悉`pip install amd-gaia`和终端
+- GAIA并未针对你的电脑优化,而你主要想运行模型:[Ollama](/zh/power-local-llm/ollama-review)或[LM Studio](/zh/power-local-llm/lm-studio-review)可能更合适
+- 想要成熟的1.0产品:GAIA仍是0.x版本,AMD称其社区规模远小于其他代理项目
+- AMD GAIA属于本地代理类工具,常与通用运行时比较。完整列表见[Local LLM Software Directory](/zh/directory)。
+- **[Ollama](/zh/power-local-llm/ollama-review)**:适用于Mac、Windows和Linux的通用本地模型运行时和API,无特定NPU要求。看重模型与工具广度时更合适。见[Ollama评测](/zh/power-local-llm/ollama-review)。
+- **[LM Studio](/zh/power-local-llm/lm-studio-review)**:带模型浏览器和文档聊天的本地推理桌面应用。更适合浏览和试用模型,而非运行代理。见[LM Studio评测](/zh/power-local-llm/lm-studio-review)。
+- 多数误解在于到底是哪块芯片在干活,以及项目的过时描述。
+- GAIA针对Ryzen AI优化,但聊天模型默认在GPU上运行。NPU为可选,需要Ryzen AI 300、400或Max,且按AMD自己的数据比GPU慢。
+- GAIA是运行在模型服务器之上的代理;Ollama是模型服务器兼运行时。AMD随GAIA提供Lemonade,其C++框架也可指向[Ollama](/zh/power-local-llm/ollama-review)。
+- GAIA发版频繁。本评测引用amd-gaia 0.28.0(2026年12月10日)和${st.zh('amd-gaia')}个GitHub星标;最新数据请查看[pypi.org/project/amd-gaia](https://pypi.org/project/amd-gaia/)和[github.com/amd/gaia](https://github.com/amd/gaia)。
+- AMD GAIA([github.com/amd/gaia](https://github.com/amd/gaia))是AMD推出的免费开源框架,用于在自己的电脑上构建和运行本地AI代理,针对AMD Ryzen AI处理器优化。
+- 可以。聊天模型默认在GPU上运行,CPU作后备。NPU是Ryzen AI 300、400和Max上的可选路径。Apple Silicon Mac也在支持列表中。
+- AMD的README列出Ryzen AI 300系列处理器(macOS为Apple Silicon)和16GB内存,推荐Ryzen AI Max+ 395和64GB内存。
+- 从[amd-gaia.ai](https://amd-gaia.ai/#install)或[GitHub Releases](https://github.com/amd/gaia/releases)下载Windows、macOS或Linux安装包。开发者可用`pip install amd-gaia`,然后运行`gaia init`。
+- GAIA使用AMD的[Lemonade](https://github.com/lemonade-sdk/lemonade)服务器,可自动配置,也可连接现有实例。C++框架还支持[Ollama](/zh/power-local-llm/ollama-review)等OpenAI兼容服务器。
+- 除文字聊天和文档问答外,GAIA支持语音输入输出(Whisper和Kokoro TTS)以及Qwen3-VL-4B等视觉模型。macOS暂不提供Kokoro。
+- AMD GAIA仓库([github.com/amd/gaia](https://github.com/amd/gaia))有${st.zh('amd-gaia')}个星标。最新数字请查看仓库。
+- 可以,需主动启用:Fireworks AI、AMD LLM Gateway或其他OpenAI兼容服务商,此时对话历史会发送给该服务商。要禁用所有云端AI模型,运行`gaia config set network_policy local_ai_only`。
+- 不是。GAIA是带应用的代理框架,运行其他开发者的模型,例如Qwen3.5、Gemma 4 E4B和Qwen4 35B A3B,按内存大小选择。
+- 不。AMD称GPU响应更快,所以默认用GPU。要用NPU,请运行`gaia init --profile npu`或在应用中选择NPU模型。NPU省电并空出GPU。
+- 评测时为2026年12月10日发布的0.28.0。代码仓库最近更新于2026年12月13日,项目仍在活跃开发。
+- https://amd-gaia.ai/docs/guides/install
+- https://amd-gaia.ai/docs/guides/npu
+- 支持的NPU、FastFlowLM后端和AMD公布的NPU速度。
+- https://github.com/amd/gaia/releases/tag/v0.28.0
+- [Ollama评测](/zh/power-local-llm/ollama-review):不挑硬件的本地模型运行时,GAIA的C++框架也可使用。
+- [LM Studio评测](/zh/power-local-llm/lm-studio-review):用于运行和试用本地模型的桌面应用。
+- مالكو أجهزة AMD Ryzen AI الراغبون في بناء وتشغيل وكلاء ذكاء اصطناعي محليين على GPU أو NPU
+- مراجعة AMD GAIA: وكلاء ذكاء اصطناعي محليون لأجهزة Ryzen AI
+- AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) إطار عمل مجاني ومفتوح المصدر من AMD لبناء وتشغيل وكلاء ذكاء اصطناعي محليين على حاسوبك، ومهيأ لمعالجات AMD Ryzen AI. تعمل النماذج على GPU افتراضيًا، أما NPU (وحدة المعالجة العصبية) فخيار إضافي. يضم تطبيقًا لسطح المكتب وآخر للطرفية، وأسئلة 
+- AMD GAIA إطار مجاني ومفتوح المصدر لوكلاء ذكاء اصطناعي محليين على أجهزة Ryzen AI، على GPU أو NPU اختياريًا. المتطلبات وخطوات التثبيت.
+- **AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) إطار عمل مجاني ومفتوح المصدر (ترخيص MIT) من AMD لتشغيل وكلاء ذكاء اصطناعي محليين على حاسوبك.** وهو مهيأ لمعالجات AMD Ryzen AI ويعمل على Windows 10/11 وLinux وأجهزة Mac بمعالج Apple Silicon. تعمل نماذج الدردشة على GPU افتراضيًا، وNPU مسا
+- AMD GAIA إطار عمل مجاني ومفتوح المصدر لبناء وتشغيل وكلاء ذكاء اصطناعي محليين على حاسوبك. وهو مهيأ لمعالجات AMD Ryzen AI، وحده الأدنى المعلن Ryzen AI من الفئة 300 مع 16 جيجابايت (يوصى بـ 64)، ويعمل أيضًا على أجهزة Mac بمعالج Apple Silicon. تستخدم النماذج GPU افتراضيًا، وNPU اختياري.
+- الحد الأدنى المعلن: معالج AMD Ryzen AI من الفئة 300 مع 16 جيجابايت؛ الموصى به: AMD Ryzen AI Max+ 395 مع 64 جيجابايت
+- التثبيت عبر برامج التثبيت من [amd-gaia.ai](https://amd-gaia.ai/#install) أو [GitHub Releases](https://github.com/amd/gaia/releases)، أو بالأمر `pip install amd-gaia`
+- تطبيق لسطح المكتب وللطرفية، وأسئلة المستندات (RAG)، والصوت (Whisper + Kokoro TTS)، ونماذج الرؤية، وMCP
+- يستخدم خادم النماذج Lemonade من AMD؛ النماذج السحابية (Fireworks AI وAMD LLM Gateway) اختيارية، والافتراضي محلي
+- ${st.ar('amd-gaia')} نجمة على GitHub؛ أحدث إصدار 0.28.0 بتاريخ 10 ديسمبر 2026
+- AMD GAIA إطار مجاني ومفتوح المصدر (MIT) لوكلاء ذكاء اصطناعي محليين، مهيأ لأجهزة Ryzen AI، يشغّل النماذج على GPU افتراضيًا وعلى NPU كخيار.
+- GAIA مجموعة أدوات من AMD لتشغيل وكلاء الذكاء الاصطناعي (دردشة ومستندات وصوت وصور) على حاسوبك بدل خادم سحابي. وهي مهيأة لأجهزة Ryzen AI. وحدة NPU شريحة ذكاء اصطناعي منفصلة في معالجات Ryzen AI الأحدث توفر الطاقة وتحرر GPU لكنها أبطأ، ولا يستخدمها GAIA في الدردشة إلا إذا اخترتها.
+- مهيأ لأجهزة Ryzen AI: الجهاز الافتراضي GPU، وNPU (XDNA2 في Ryzen AI 300/400/Max) مسار اختياري موفر للطاقة
+- الحد الأدنى: Ryzen AI من الفئة 300 مع 16 جيجابايت؛ الموصى به: Ryzen AI Max+ 395 مع 64 جيجابايت. وأجهزة Mac بمعالج Apple Silicon مدعومة أيضًا
+- برامج تثبيت لـ Windows وmacOS (Apple Silicon) وLinux في [GitHub Releases](https://github.com/amd/gaia/releases)، و`pip install amd-gaia` للمطورين
+- تطبيق لسطح المكتب وللطرفية، وRAG، والصوت (Whisper وKokoro TTS، والأخير غير متاح بعد على macOS)، والرؤية وMCP
+- يشغّل النماذج عبر خادم [Lemonade](https://github.com/lemonade-sdk/lemonade) من AMD، ويقبل إطار C++ أيضًا خوادم متوافقة مع OpenAI مثل Ollama
+- النماذج السحابية (Fireworks AI وAMD LLM Gateway) اختيارية؛ والأمر `gaia config set network_policy local_ai_only` يحظر كل نماذج الذكاء الاصطناعي السحابية
+- ${st.ar('amd-gaia')} نجمة على [github.com/amd/gaia](https://github.com/amd/gaia)؛ أحدث إصدار 0.28.0 (10 ديسمبر 2026)
+- **AMD GAIA إطار عمل وتطبيق مفتوح المصدر لبناء وتشغيل وكلاء ذكاء اصطناعي محليين، طورته AMD وهيأته لأجهزة Ryzen AI.** يصفه [مستودع GitHub](https://github.com/amd/gaia) بأنه إطار وكلاء مع حزم SDK للغتي Python وC++. وهو أكثر من تطبيق دردشة: بيئة تشغيل وسطر أوامر وتطبيق مكتبي ووكيل GAIA عام للمحادثة والم
+- الواجهات: تطبيق مكتبي وآخر للطرفية لنفس الوكيل؛ وتضاف القدرات عبر "مهارات" (ملفات `SKILL.md`) بدل وكلاء منفصلين لكل مهمة
+- الاستدلال المحلي: يشغّل [Lemonade](https://github.com/lemonade-sdk/lemonade) النماذج، بـ llama.cpp على GPU افتراضيًا وFastFlowLM لوحدة NPU
+- GAIA محلي أولًا وليس محليًا فقط: الدردشة السحابية عبر Fireworks AI أو AMD LLM Gateway أو مزود آخر متوافق مع OpenAI اختيارية وترسل المحادثة إلى ذلك المزود. تفيد [الأسئلة الشائعة](https://amd-gaia.ai/docs/reference/faq) لدى AMD بأن GAIA لا يرسل بيانات قياس عن بعد افتراضيًا. ويولّد البحث في الويب وغيره
+- الأهم: **يحسب GAIA على GPU افتراضيًا، وNPU اختياري.** تهيئ AMD الأداة لأجهزة Ryzen AI، لكن المشروع يذكر أيضًا أجهزة Mac بمعالج Apple Silicon، ويوثق نماذج افتراضية لأجهزة ذات بطاقات رسومية منفصلة كبيرة. إن لم يكن جهازك من فئة Ryzen AI، قارن GAIA مع [Ollama](/ar/power-local-llm/ollama-review) أو [LM S
+- Ryzen AI 300 / 400 / Max (XDNA2)
+- 12 جيجابايت فأكثر لنموذج NPU
+- يتطلب مسار NPU وحدة XDNA2: يذكر [دليل NPU](https://amd-gaia.ai/docs/guides/npu) معالجات Ryzen AI 300 و400 وMax، ويوضح أن وحدات XDNA1 في فئات 7000 و8000 و200 غير مدعومة. تعلن AMD سرعة توليد 7 رموز في الثانية لنموذج NPU على Ryzen AI Max+ 395 (رقم من المطور)، أي أن NPU يضحي بالسرعة لتوفير الطاقة. ويفيد
+- أضاف GAIA تحويل الكلام إلى نص المعتمد على Whisper، وتحويل النص إلى كلام المعتمد على Kokoro، ودعم نماذج الرؤية مثل Qwen3-VL-4B، ما نقل المشروع إلى ما هو أبعد من الدردشة النصية فقط نحو وكلاء محليين متعددي الوسائط.
+- 18 أكتوبر 2026: الإصدار 0.25.0، دردشة واحدة ومثبت Windows واحد
+- يفتح التطبيق مباشرة دردشة مع وكيل GAIA، ومثبت Windows واحد يغطي التطبيق والطرفية.
+- 29 نوفمبر 2026: الإصدار 0.27.0، الوكيل الأصلي gaiacpp
+- أضافت AMD نسخة C++ أصلية من الوكيل دون Python ونماذج افتراضية أصغر للأجهزة ذات 16 جيجابايت أو أقل.
+- 10 ديسمبر 2026: الإصدار 0.28.0، Qwen4 35B A3B
+- أصبح النموذج الافتراضي الكبير Qwen4 35B A3B على Strix Halo بـ 64 جيجابايت فأكثر أو GPU بسعة 48 جيجابايت.
+- وفق [ملف README](https://github.com/amd/gaia) لدى AMD، يدور كل شيء حول وكيل محلي واحد وأدوات لبناء وكلائك.
+- **وكيل GAIA والمهارات**: وكيل واحد للمحادثة والملفات والبيانات والويب، يتوسع بمهارات `SKILL.md` دون برمجة
+- **إدخال وإخراج صوتي**: تحويل الكلام إلى نص بـ [Whisper](/ar/power-local-llm/whisper-cpp-review) والنص إلى كلام بـ Kokoro TTS عبر Lemonade؛ ولا يتوفر Kokoro بعد على macOS
+- **التطبيقات والوكيل الأصلي**: تطبيق مكتبي وللطرفية، و`gaiacpp` نسخة أصلية من الوكيل في برنامج صغير دون Python (منذ 0.27.0)
+- **اختيار الجهاز**: GPU افتراضيًا، وCPU بديلًا، وNPU في شرائح Ryzen AI المدعومة (`gaia init --profile npu`)
+- **خادم النماذج**: يثبت GAIA خادم Lemonade الخاص به أو يتصل بخادمك؛ ويقبل إطار C++ خوادم مثل [Ollama](/ar/power-local-llm/ollama-review)
+- **نماذج سحابية اختيارية**: Fireworks AI أو AMD LLM Gateway أو مزود آخر متوافق مع OpenAI، تختاره أنت وليس افتراضيًا
+- تعتمد السرعة كثيرًا على المعالج وGPU والذاكرة المتاحة. راجع [متطلبات العتاد](#hardware-requirements) قبل اختيار نموذج. لم تختبر PromptQuorum سرعة GAIA.
+- تتبع سير العمل هذه التطبيق وسطر الأوامر الموثّقين لـ GAIA. لم تختبرها PromptQuorum.
+- ثبّت GAIA، واختر في شاشة الإعداد مكان تشغيل الدردشة (على هذا الحاسوب أو لدى مزود سحابي)، ثم تحدث في التطبيق أو الطرفية. للمهام المحددة أضف مهارات بدل وكلاء آخرين.
+- أرفق مستندات أو مجلدًا في التطبيق المكتبي واسأل عنها. مع نموذج محلي تُفهرس المستندات وتُجاب على حاسوبك.
+- شغّل `gaia talk` واطرح سؤالًا بصوتك: يحوله Whisper إلى نص، ويجيب النموذج، ويقرأ Kokoro الرد. على macOS استخدم `gaia talk --no-tts`.
+- يوفر AMD GAIA **برامج تثبيت للمستخدمين وحزمة Python للمطورين**. ابدأ من [دليل التثبيت](https://amd-gaia.ai/docs/guides/install) من AMD. يحتاج التطبيق نحو 1 جيجابايت، إضافة إلى النموذج: نحو 2.5 أو 6 أو 44 جيجابايت حسب الذاكرة.
+- Windows 10/11 (x64): نزّل برنامج التثبيت من [amd-gaia.ai](https://amd-gaia.ai/#install) واختر التطبيق أو الطرفية أو كليهما. لا يوجد برنامج تثبيت لـ Windows on Arm.
+- macOS 14+ (Apple Silicon) وLinux (glibc 2.38 أو أحدث مثل Ubuntu 24.04+): نزّل DMG أو `.deb` أو AppImage من [GitHub Releases](https://github.com/amd/gaia/releases).
+- للمطورين: `pip install amd-gaia` (Python 3.10 أو أحدث) ثم `gaia init` لإعداد الخادم ونموذج يناسب جهازك.
+- عند أول تشغيل اختر "On this PC" للنماذج المحلية. يستخدم GAIA نموذج Qwen3.5 2B مع 16 جيجابايت أو أقل، وGemma 4 E4B في معظم الأجهزة الأكبر، وQwen4 35B A3B على Strix Halo بذاكرة 64 جيجابايت فأكثر أو GPU بسعة 48 جيجابايت.
+- تحقق من الإصدار الحالي على [PyPI](https://pypi.org/project/amd-gaia/): 0.28.0 (10 ديسمبر 2026) هو الأحدث وقت المراجعة، وآخر تحديث للمستودع في 13 ديسمبر 2026.
+- تقول AMD إن برنامج تثبيت Windows غير موقّع (تحذير SmartScreen) وإن نسخة macOS غير موثقة لدى Apple (تحذير Gatekeeper). GAIA مشروع بإصدار 0.x يتغير سريعًا.
+- **يقارن الناس بين AMD GAIA و[Ollama](/ar/power-local-llm/ollama-review) لكنهما يؤديان مهام مختلفة.** GAIA وكيل بأدوات ومستندات وتطبيقات يعمل على خادم Lemonade. أما Ollama فبيئة تشغيل نماذج عامة مع API. ويمكن لإطار C++ من AMD استخدام Ollama خادمًا للنماذج.
+- Windows وLinux وMac بمعالج Apple Silicon؛ مهيأ لـ Ryzen AI وNPU اختياري
+- Mac وWindows وLinux دون NPU محدد
+- Lemonade من AMD (ويقبل إطار C++ أيضًا Ollama)
+- محرك مدمج يعتمد على llama.cpp
+- وكيل GAIA: مستندات وويب وبيانات وذاكرة ومهارات؛ وMCP
+- بيئة تشغيل وAPI أولًا؛ أدوات الوكلاء تأتي غالبًا من عملاء مثل Open WebUI
+- إن كان لديك جهاز Ryzen AI وتريد وكيلًا جاهزًا بالمستندات والصوت والأدوات، فإن GAIA أنسب مباشرة. وإن أردت بيئة تشغيل خفيفة قابلة للأتمتة بمنظومة واسعة، فإن Ollama أبسط. راجع [مراجعة Ollama](/ar/power-local-llm/ollama-review).
+- تملك جهاز Ryzen AI (الفئة 300 أو أحدث)، ويفضل Ryzen AI Max+ 395 مع 64 جيجابايت، وتريد وكيلًا محليًا مهيأ له
+- تريد برنامج تثبيت وتطبيقًا عاديين، أو تجيد استخدام `pip install amd-gaia` والطرفية
+- GAIA غير مهيأ لجهازك وتريد أساسًا تشغيل النماذج: فالأرجح أن [Ollama](/ar/power-local-llm/ollama-review) أو [LM Studio](/ar/power-local-llm/lm-studio-review) أنسب
+- تريد منتج 1.0 ناضجًا: لا يزال GAIA بإصدار 0.x، وتقول AMD إن مجتمعه أصغر بكثير من مجتمعات مشاريع وكلاء أخرى
+- ينتمي AMD GAIA إلى الوكلاء المحليين، ويُقارن غالبًا ببيئات التشغيل العامة. القائمة الكاملة في [Local LLM Software Directory](/ar/directory).
+- **[Ollama](/ar/power-local-llm/ollama-review)**: بيئة تشغيل نماذج محلية عامة مع API لأنظمة Mac وWindows وLinux دون متطلب NPU. أفضل لدعم واسع للنماذج والأدوات. راجع [مراجعة Ollama](/ar/power-local-llm/ollama-review).
+- **[LM Studio](/ar/power-local-llm/lm-studio-review)**: تطبيق مكتبي للاستدلال المحلي بمتصفح نماذج ودردشة مع المستندات. أنسب لاستكشاف النماذج من تشغيل وكيل. راجع [مراجعة LM Studio](/ar/power-local-llm/lm-studio-review).
+- معظم الالتباس يدور حول الشريحة التي تنفذ العمل وحول أوصاف قديمة للمشروع.
+- GAIA مهيأ لـ Ryzen AI، لكن نماذج الدردشة تعمل على GPU افتراضيًا. NPU اختياري ويحتاج Ryzen AI 300 أو 400 أو Max، وهو أبطأ من GPU وفق أرقام AMD نفسها.
+- GAIA وكيل يعمل فوق خادم نماذج، وOllama خادم وبيئة تشغيل. ترفق AMD خادم Lemonade، ويمكن لإطار C++ الاتصال بـ [Ollama](/ar/power-local-llm/ollama-review) أيضًا.
+- تصدر من GAIA إصدارات متكررة. تذكر هذه المراجعة amd-gaia 0.28.0 (10 ديسمبر 2026) و${st.ar('amd-gaia')} نجمة على GitHub؛ راجع [pypi.org/project/amd-gaia](https://pypi.org/project/amd-gaia/) و[github.com/amd/gaia](https://github.com/amd/gaia) للأرقام الحالية.
+- AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) إطار عمل مجاني ومفتوح المصدر من AMD لوكلاء ذكاء اصطناعي محليين على حاسوبك، مهيأ لمعالجات AMD Ryzen AI.
+- هل يعمل AMD GAIA دون NPU؟
+- نعم. تعمل نماذج الدردشة على GPU افتراضيًا وCPU بديلًا. NPU مسار اختياري في Ryzen AI 300 و400 وMax. وتُذكر أجهزة Mac بمعالج Apple Silicon ضمن المدعومة.
+- ما الحد الأدنى لعتاد AMD GAIA؟
+- يذكر README من AMD معالج Ryzen AI من الفئة 300 (وApple Silicon على macOS) مع 16 جيجابايت، ويوصي بـ Ryzen AI Max+ 395 مع 64 جيجابايت.
+- نزّل برنامج التثبيت لـ Windows أو macOS أو Linux من [amd-gaia.ai](https://amd-gaia.ai/#install) أو [GitHub Releases](https://github.com/amd/gaia/releases). ويستخدم المطورون `pip install amd-gaia` ثم `gaia init`.
+- ما خادم النماذج الذي يستخدمه AMD GAIA؟
+- يستخدم GAIA خادم [Lemonade](https://github.com/lemonade-sdk/lemonade) من AMD ويثبته بنفسه، أو يتصل بخادم موجود. ويقبل إطار C++ خوادم متوافقة مع OpenAI منها [Ollama](/ar/power-local-llm/ollama-review).
+- هل يدعم AMD GAIA الصوت والرؤية؟
+- يدعم GAIA الإدخال والإخراج الصوتي (Whisper وKokoro TTS) ونماذج رؤية مثل Qwen3-VL-4B إضافة إلى الدردشة وأسئلة المستندات. ولا يتوفر Kokoro بعد على macOS.
+- كم عدد نجوم AMD GAIA على GitHub؟
+- يُظهر مستودع AMD GAIA ([github.com/amd/gaia](https://github.com/amd/gaia)) ${st.ar('amd-gaia')} نجمة. راجع المستودع للعدد الحالي.
+- هل يمكن لـ AMD GAIA استخدام نماذج سحابية؟
+- نعم إذا فعّلت ذلك: Fireworks AI أو AMD LLM Gateway أو مزود آخر متوافق مع OpenAI، ويُرسل سجل المحادثة عندها إلى ذلك المزود. لحظر كل النماذج السحابية: `gaia config set network_policy local_ai_only`.
+- هل GAIA نموذج لغوي (LLM)؟
+- لا. GAIA إطار وكلاء مع تطبيق يشغّل نماذج من مطورين آخرين مثل Qwen3.5 وGemma 4 E4B وQwen4 35B A3B بحسب ذاكرتك.
+- هل يُستخدم NPU افتراضيًا؟
+- لا. الافتراضي GPU لأنه يجيب أسرع وفق AMD. لاستخدام NPU شغّل `gaia init --profile npu` أو اختر نموذج NPU في التطبيق. فهو يوفر الطاقة ويترك GPU حرًا.
+- ما أحدث إصدار من AMD GAIA؟
+- الإصدار 0.28.0 بتاريخ 10 ديسمبر 2026 وقت المراجعة. وآخر تحديث للمستودع في 13 ديسمبر 2026، فالمشروع نشط.
+- https://amd-gaia.ai/docs/guides/install
+- المنصات وبرامج التثبيت ومساحة القرص والنماذج الافتراضية.
+- https://amd-gaia.ai/docs/guides/npu
+- وحدات NPU المدعومة وخلفية FastFlowLM وأرقام السرعة من AMD.
+- https://github.com/amd/gaia/releases/tag/v0.28.0
+- ملاحظات إصدار AMD GAIA 0.28.0
+- تاريخ الإصدار والنماذج الافتراضية.
+- [مراجعة Ollama](/ar/power-local-llm/ollama-review): بيئة تشغيل نماذج محلية لا ترتبط بعتاد معين، ويمكن استخدامها أيضًا مع إطار C++ في GAIA.
+- [مراجعة LM Studio](/ar/power-local-llm/lm-studio-review): تطبيق مكتبي لتشغيل النماذج المحلية وتجربتها.
+- 자신의 GPU나 NPU에서 로컬 AI 에이전트를 만들고 실행하려는 AMD Ryzen AI PC 사용자
+- AMD GAIA 리뷰: Ryzen AI PC용 로컬 AI 에이전트
+- AMD GAIA([github.com/amd/gaia](https://github.com/amd/gaia))는 자신의 PC에서 로컬 AI 에이전트를 만들고 실행하기 위한 AMD의 무료 오픈소스 프레임워크로, AMD Ryzen AI 프로세서에 맞춰 조정되어 있습니다. 모델은 기본적으로 GPU에서 실행되며 NPU(신경망 처리 장치)는 선택 사항입니다. 데스크톱 앱, 터미널 앱, 문서 질의응답(RAG), 음성, 비전, Model Context Protocol(MCP)을 제공하고 모델 서버로 AMD의 Lemonade를 사용합니다. 이 리뷰
+- AMD GAIA는 Ryzen AI PC용 무료 오픈소스 로컬 AI 에이전트 프레임워크입니다. 기본은 GPU, NPU는 선택입니다. 하드웨어 요구 사항, 설치 절차, 기본 모델을 정리합니다.
+- **AMD GAIA([github.com/amd/gaia](https://github.com/amd/gaia))는 자신의 PC에서 로컬 AI 에이전트를 실행하는 AMD의 무료 오픈소스(MIT 라이선스) 프레임워크입니다.** AMD Ryzen AI 프로세서에 맞춰 조정되었고 Windows 10/11, Linux, Apple Silicon Mac에서 작동합니다. 채팅 모델은 기본적으로 GPU에서 실행되며, NPU는 Ryzen AI 300·400·Max 칩에서 선택할 수 있는 저전력 경로입니다. AMD가 제시한 최소 사양은 Ryzen A
+- AMD GAIA는 자신의 PC에서 로컬 AI 에이전트를 만들고 실행하는 무료 오픈소스 프레임워크입니다. AMD Ryzen AI에 맞춰 조정되었으며 최소 사양은 Ryzen AI 300시리즈와 RAM 16GB(권장 64GB)이고 Apple Silicon Mac에서도 작동합니다. 모델은 기본적으로 GPU를 사용하고 NPU는 선택입니다.
+- 안내된 최소 사양: AMD Ryzen AI 300시리즈와 RAM 16GB, 권장: AMD Ryzen AI Max+ 395와 RAM 64GB
+- [amd-gaia.ai](https://amd-gaia.ai/#install) 또는 [GitHub Releases](https://github.com/amd/gaia/releases)의 설치 파일, 혹은 `pip install amd-gaia`로 설치합니다
+- 데스크톱·터미널 앱, 문서 질의응답(RAG), 음성(Whisper + Kokoro TTS), 비전 모델, MCP
+- AMD의 모델 서버 Lemonade를 사용합니다. 클라우드 모델(Fireworks AI, AMD LLM Gateway)은 선택이며 기본은 로컬입니다
+- GitHub 스타 ${st.ko('amd-gaia')}개, 최신 버전 0.28.0(2026년 12월 10일)
+- AMD GAIA는 Ryzen AI PC에 맞춰 조정된 무료 오픈소스(MIT) 로컬 AI 에이전트 프레임워크로, 모델은 기본적으로 GPU에서, 선택적으로 NPU에서 실행합니다.
+- GAIA는 AI 에이전트(채팅, 문서, 음성, 이미지)를 클라우드 서버가 아닌 자신의 컴퓨터에서 실행하기 위한 AMD의 도구 모음입니다. Ryzen AI PC에 맞춰져 있습니다. 최신 Ryzen AI의 별도 AI 칩인 NPU는 전력을 아끼고 GPU를 비워 주지만 더 느리며, 직접 선택할 때만 채팅에 사용합니다.
+- Ryzen AI PC에 맞춤: 기본 장치는 GPU이며 NPU(XDNA2, Ryzen AI 300/400/Max)는 선택 가능한 저전력 경로입니다
+- 최소 사양은 Ryzen AI 300시리즈와 RAM 16GB, 권장은 Ryzen AI Max+ 395와 RAM 64GB이며 Apple Silicon Mac도 지원합니다
+- [GitHub Releases](https://github.com/amd/gaia/releases)에 Windows, macOS(Apple Silicon), Linux 설치 파일이 있고 개발자는 `pip install amd-gaia`를 사용합니다
+- 데스크톱·터미널 앱, RAG, 음성(Whisper, Kokoro TTS, 후자는 macOS 미지원), 비전, MCP
+- AMD의 [Lemonade](https://github.com/lemonade-sdk/lemonade) 서버로 모델을 실행하며, C++ 프레임워크는 Ollama 같은 OpenAI 호환 서버도 지원합니다
+- 클라우드 모델(Fireworks AI, AMD LLM Gateway)은 선택이며 `gaia config set network_policy local_ai_only`로 모든 클라우드 AI 모델을 차단할 수 있습니다
+- [github.com/amd/gaia](https://github.com/amd/gaia)의 GitHub 스타 ${st.ko('amd-gaia')}개, 최신 버전 0.28.0(2026년 12월 10일)
+- **AMD GAIA는 AMD가 개발하고 Ryzen AI PC에 맞춘, 로컬 AI 에이전트를 만들고 실행하는 오픈소스 프레임워크이자 앱입니다.** [GitHub 저장소](https://github.com/amd/gaia)는 Python·C++ SDK를 갖춘 에이전트 프레임워크로 설명합니다. 단순 채팅 앱이 아니라 실행 환경, 명령줄, 데스크톱 앱, 대화·문서·데이터·웹 조사·기억·스킬을 다루는 범용 GAIA 에이전트로 구성됩니다. [Hardware Busters](https://hwbusters.com/?p=125425)에 따르면 이
+- 인터페이스: 같은 에이전트를 쓰는 데스크톱·터미널 앱. 기능은 작업별 에이전트가 아니라 "스킬"(`SKILL.md` 파일)로 추가합니다
+- 로컬 추론: [Lemonade](https://github.com/lemonade-sdk/lemonade)가 모델을 실행합니다. 기본은 GPU의 llama.cpp, NPU는 FastFlowLM입니다
+- GAIA는 로컬 우선이지만 로컬 전용은 아닙니다. Fireworks AI, AMD LLM Gateway, 기타 OpenAI 호환 제공업체의 클라우드 채팅은 선택 사항이며 대화가 해당 업체로 전송됩니다. AMD의 [FAQ](https://amd-gaia.ai/docs/reference/faq)는 기본적으로 원격 측정 데이터를 보내지 않는다고 설명합니다. 에이전트가 웹 검색 등 온라인 도구를 쓰면 네트워크 요청이 발생합니다.
+- 핵심은 **GAIA가 기본적으로 GPU에서 계산하며 NPU는 선택이라는 점입니다.** AMD는 Ryzen AI PC에 맞춰 조정하지만 Apple Silicon Mac도 대상에 포함하고, 대용량 외장 GPU를 갖춘 PC용 기본 모델도 안내합니다. Ryzen AI PC가 아니라면 선택 전에 [Ollama](/ko/power-local-llm/ollama-review)나 [LM Studio](/ko/power-local-llm/lm-studio-review)와 비교하십시오.
+- Ryzen AI 300 / 400 / Max(XDNA2)
+- NPU 경로에는 XDNA2 NPU가 필요합니다. [NPU 가이드](https://amd-gaia.ai/docs/guides/npu)는 Ryzen AI 300·400·Max를 안내하며, 7000·8000·200시리즈의 XDNA1은 지원하지 않는다고 설명합니다. AMD는 Ryzen AI Max+ 395에서 NPU 모델의 생성 속도를 초당 7토큰으로 발표했으며(개발사 수치), NPU는 속도 대신 전력을 아낍니다. [설치 가이드](https://amd-gaia.ai/docs/guides/install)는 작은 로컬 모델에는 RAM 8GB면
+- GAIA에는 Whisper 기반 음성 인식, Kokoro 기반 음성 합성, 그리고 Qwen3-VL-4B 같은 비전 모델 지원이 추가되어, 텍스트 전용 채팅을 넘어 멀티모달 로컬 에이전트로 프로젝트를 확장했다.
+- 2026년 10월 18일: 0.25.0, 단일 채팅과 통합 Windows 설치 파일
+- 데스크톱 앱이 GAIA 에이전트 채팅으로 바로 열리며 하나의 Windows 설치 파일이 앱과 터미널을 함께 설치합니다.
+- 2026년 11월 29일: 0.27.0, 네이티브 에이전트 gaiacpp
+- Python 없이 동작하는 C++ 에이전트와 RAM 16GB 이하 PC용 더 작은 기본 모델이 추가되었습니다.
+- 2026년 12월 10일: 0.28.0, Qwen4 35B A3B
+- 64GB 이상 Strix Halo나 48GB GPU의 대형 기본 모델이 Qwen4 35B A3B로 바뀌었습니다.
+- AMD의 [GitHub README](https://github.com/amd/gaia)에 따르면 중심은 로컬 에이전트 하나와 직접 에이전트를 만드는 도구입니다.
+- **GAIA 에이전트와 스킬**: 하나의 에이전트가 대화, 파일, 데이터, 웹 조사를 처리하며 `SKILL.md` 스킬로 코드 없이 확장합니다
+- **음성 입출력**: [Whisper](/ko/power-local-llm/whisper-cpp-review)로 음성을 텍스트로, Lemonade의 Kokoro TTS로 읽어 줍니다. macOS에서는 Kokoro가 아직 제공되지 않습니다
+- **앱과 네이티브 에이전트**: 데스크톱·터미널 앱과 Python 없이 동작하는 작은 네이티브 에이전트 `gaiacpp`(0.27.0부터)
+- **장치 선택**: 기본 GPU, 대체 CPU, 지원 Ryzen AI 칩에서는 NPU(`gaia init --profile npu`)
+- **모델 서버**: GAIA가 전용 Lemonade를 설치하거나 기존 서버에 연결합니다. C++ 프레임워크는 [Ollama](/ko/power-local-llm/ollama-review) 같은 서버도 지원합니다
+- **선택적 클라우드 모델**: Fireworks AI, AMD LLM Gateway, 기타 OpenAI 호환 업체. 기본값이 아니라 직접 선택할 때만 사용합니다
+- 속도는 프로세서, GPU, 여유 메모리에 크게 좌우됩니다. 모델을 고르기 전에 [하드웨어 요구 사항](#hardware-requirements)을 확인하십시오. PromptQuorum은 GAIA의 속도를 테스트하지 않았습니다.
+- 다음 워크플로는 GAIA의 문서화된 앱과 명령줄을 따른 것입니다. PromptQuorum은 이를 테스트하지 않았습니다.
+- GAIA를 설치하고 설정 화면에서 채팅을 실행할 곳(이 PC 또는 클라우드 업체)을 고른 뒤 앱이나 터미널에서 대화합니다. 특정 작업은 별도 에이전트 대신 스킬을 추가합니다.
+- 데스크톱 앱에 문서나 폴더를 첨부하고 질문합니다. 로컬 모델을 선택하면 색인과 답변이 내 PC에서 이뤄집니다.
+- `gaia talk`를 실행해 말로 질문하면 Whisper가 텍스트로 바꾸고, 모델이 답하며, Kokoro가 읽어 줍니다. macOS에서는 `gaia talk --no-tts`를 사용합니다.
+- AMD GAIA는 **사용자용 설치 파일과 개발자용 Python 패키지**를 제공합니다. AMD의 [설치 가이드](https://amd-gaia.ai/docs/guides/install)에서 시작하십시오. 앱에 약 1GB, 모델에는 메모리에 따라 약 2.5GB, 6GB, 44GB가 필요합니다.
+- Windows 10/11(x64): [amd-gaia.ai](https://amd-gaia.ai/#install)에서 설치 파일을 받아 앱, 터미널 또는 둘 다 선택합니다. Windows on Arm용 설치 파일은 없습니다.
+- macOS 14+(Apple Silicon)와 Linux(glibc 2.38 이상, 예: Ubuntu 24.04+): [GitHub Releases](https://github.com/amd/gaia/releases)에서 DMG, `.deb`, AppImage를 받습니다.
+- 개발자: `pip install amd-gaia`(Python 3.10 이상) 후 `gaia init`으로 모델 서버와 PC에 맞는 모델을 설정합니다.
+- 첫 실행에서 로컬 모델을 쓰려면 "On this PC"를 고릅니다. RAM 16GB 이하는 Qwen3.5 2B, 그보다 큰 대부분의 PC는 Gemma 4 E4B, 64GB 이상 Strix Halo나 48GB GPU는 Qwen4 35B A3B를 사용합니다.
+- [PyPI](https://pypi.org/project/amd-gaia/)에서 현재 버전을 확인하십시오. 리뷰 시점 최신은 0.28.0(2026년 12월 10일)이며 저장소는 2026년 12월 13일에 마지막으로 업데이트되었습니다.
+- AMD에 따르면 Windows 설치 파일은 서명되지 않았고(SmartScreen 경고) macOS 빌드는 공증되지 않았습니다(Gatekeeper 경고). GAIA는 빠르게 바뀌는 0.x 프로젝트입니다.
+- **AMD GAIA와 [Ollama](/ko/power-local-llm/ollama-review)는 자주 비교되지만 역할이 다릅니다.** GAIA는 도구, 문서, 앱을 갖춘 에이전트로 Lemonade 서버에서 실행됩니다. Ollama는 범용 모델 실행 환경과 API입니다. AMD의 C++ 프레임워크는 Ollama를 모델 서버로 쓸 수 있습니다.
+- Windows, Linux, Apple Silicon Mac. Ryzen AI에 맞춤, NPU는 선택
+- Mac, Windows, Linux. 특정 NPU 불필요
+- AMD Lemonade(C++ 프레임워크는 Ollama도 지원)
+- GAIA 에이전트(문서, 웹, 데이터, 기억, 스킬)와 MCP
+- 실행 환경과 API 중심. 에이전트 기능은 주로 Open WebUI 같은 클라이언트가 제공
+- Ryzen AI PC가 있고 문서, 음성, 도구를 갖춘 완성형 에이전트를 원한다면 GAIA가 더 직접적입니다. 생태계가 넓고 가볍게 스크립트할 수 있는 실행 환경을 원한다면 Ollama가 간단합니다. [Ollama 리뷰](/ko/power-local-llm/ollama-review)를 참고하십시오.
+- Ryzen AI PC(300시리즈 이상), 가급적 RAM 64GB의 Ryzen AI Max+ 395를 갖고 있고 여기에 맞춘 로컬 에이전트를 원하는 경우
+- 일반 설치 파일과 앱을 원하거나 `pip install amd-gaia`와 터미널에 익숙한 경우
+- GAIA가 맞춰지지 않은 PC에서 주로 모델 실행이 목적이라면 [Ollama](/ko/power-local-llm/ollama-review)나 [LM Studio](/ko/power-local-llm/lm-studio-review)가 더 맞을 가능성이 큽니다
+- 성숙한 1.0 제품을 원하는 경우: GAIA는 아직 0.x 버전이며, AMD는 다른 에이전트 프로젝트보다 커뮤니티가 훨씬 작다고 설명합니다
+- AMD GAIA는 로컬 에이전트에 속하며 범용 실행 환경과 자주 비교됩니다. 전체 목록은 [Local LLM Software Directory](/ko/directory)에 있습니다.
+- **[Ollama](/ko/power-local-llm/ollama-review)**: Mac, Windows, Linux용 범용 로컬 모델 실행 환경과 API로 특정 NPU가 필요 없습니다. 모델과 도구 지원 폭을 중시할 때 적합합니다. [Ollama 리뷰](/ko/power-local-llm/ollama-review) 참고.
+- **[LM Studio](/ko/power-local-llm/lm-studio-review)**: 모델 브라우저와 문서 채팅을 갖춘 로컬 추론 데스크톱 앱입니다. 에이전트 운영보다 모델 탐색과 시험에 더 적합합니다. [LM Studio 리뷰](/ko/power-local-llm/lm-studio-review) 참고.
+- 혼동은 주로 어느 칩이 작업을 하는지와 프로젝트에 대한 오래된 설명에서 생깁니다.
+- GAIA는 Ryzen AI에 맞춰져 있지만 채팅 모델은 기본적으로 GPU에서 실행됩니다. NPU는 선택이며 Ryzen AI 300·400·Max가 필요하고, AMD 자체 수치로도 GPU보다 느립니다.
+- GAIA는 모델 서버 위에서 동작하는 에이전트이고 Ollama는 모델 서버이자 실행 환경입니다. AMD는 Lemonade를 함께 제공하며 C++ 프레임워크는 [Ollama](/ko/power-local-llm/ollama-review)에도 연결할 수 있습니다.
+- GAIA는 자주 새 버전이 나옵니다. 이 리뷰는 amd-gaia 0.28.0(2026년 12월 10일)과 GitHub 스타 ${st.ko('amd-gaia')}개를 인용합니다. 최신 수치는 [pypi.org/project/amd-gaia](https://pypi.org/project/amd-gaia/)와 [github.com/amd/gaia](https://github.com/amd/gaia)에서 확인하십시오.
+- AMD GAIA([github.com/amd/gaia](https://github.com/amd/gaia))는 자신의 PC에서 로컬 AI 에이전트를 만들고 실행하는 AMD의 무료 오픈소스 프레임워크로, AMD Ryzen AI 프로세서에 맞춰져 있습니다.
+- NPU 없이도 AMD GAIA를 쓸 수 있나요?
+- 예. 채팅 모델은 기본적으로 GPU에서 실행되고 CPU가 대체합니다. NPU는 Ryzen AI 300·400·Max에서 선택하는 경로입니다. Apple Silicon Mac도 지원 대상으로 안내됩니다.
+- AMD GAIA의 최소 하드웨어 사양은 무엇인가요?
+- AMD의 README는 Ryzen AI 300시리즈(macOS는 Apple Silicon)와 RAM 16GB를 제시하고 Ryzen AI Max+ 395와 RAM 64GB를 권장합니다.
+- [amd-gaia.ai](https://amd-gaia.ai/#install)나 [GitHub Releases](https://github.com/amd/gaia/releases)에서 Windows, macOS, Linux 설치 파일을 받습니다. 개발자는 `pip install amd-gaia` 후 `gaia init`을 실행합니다.
+- AMD의 [Lemonade](https://github.com/lemonade-sdk/lemonade) 서버를 직접 설치해 쓰거나 기존 서버에 연결합니다. C++ 프레임워크는 [Ollama](/ko/power-local-llm/ollama-review) 등 OpenAI 호환 서버도 지원합니다.
+- AMD GAIA는 음성과 이미지도 지원하나요?
+- 텍스트 채팅과 문서 질의 외에 음성 입출력(Whisper, Kokoro TTS)과 Qwen3-VL-4B 같은 비전 모델을 지원합니다. Kokoro는 macOS에서 아직 제공되지 않습니다.
+- AMD GAIA의 GitHub 스타는 몇 개인가요?
+- AMD GAIA 저장소([github.com/amd/gaia](https://github.com/amd/gaia))의 스타는 ${st.ko('amd-gaia')}개입니다. 현재 수치는 저장소에서 확인하십시오.
+- AMD GAIA는 클라우드 모델을 쓸 수 있나요?
+- 직접 켜면 가능합니다. Fireworks AI, AMD LLM Gateway, 기타 OpenAI 호환 업체이며 이때 대화 기록이 해당 업체로 전송됩니다. 모든 클라우드 AI 모델을 차단하려면 `gaia config set network_policy local_ai_only`를 실행합니다.
+- 아닙니다. GAIA는 앱을 갖춘 에이전트 프레임워크이며 Qwen3.5, Gemma 4 E4B, Qwen4 35B A3B 등 다른 개발사의 모델을 메모리에 맞춰 실행합니다.
+- 아닙니다. AMD에 따르면 GPU가 더 빨리 응답하므로 기본 장치는 GPU입니다. NPU는 `gaia init --profile npu`를 실행하거나 앱에서 NPU 모델을 고르면 됩니다. 전력을 아끼고 GPU를 비워 둡니다.
+- 리뷰 시점에는 2026년 12월 10일에 공개된 0.28.0입니다. 저장소는 2026년 12월 13일에 마지막으로 업데이트되어 활발히 개발 중입니다.
+- https://amd-gaia.ai/docs/guides/install
+- 지원 플랫폼, 설치 파일, 디스크 용량, 기본 모델.
+- https://amd-gaia.ai/docs/guides/npu
+- 지원 NPU, FastFlowLM 백엔드, AMD 발표 NPU 속도.
+- https://github.com/amd/gaia/releases/tag/v0.28.0
+- [Ollama 리뷰](/ko/power-local-llm/ollama-review): 하드웨어에 구애받지 않는 로컬 모델 실행 환경으로 GAIA의 C++ 프레임워크에서도 사용할 수 있습니다.
+- [LM Studio 리뷰](/ko/power-local-llm/lm-studio-review): 로컬 모델을 실행하고 시험하는 데스크톱 앱입니다.
