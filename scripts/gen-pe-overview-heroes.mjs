@@ -87,6 +87,7 @@ const PAGES = [
   { slug: 'single-prompt-method', image: 'single-prompt-method-overview', quote: true },
   { slug: 'best-prompt-optimization-tools-teams', image: 'best-prompt-optimization-tools-teams-overview', quote: true },
   { slug: 'best-tools-structured-output', image: 'best-tools-structured-output-overview', quote: true },
+  { slug: 'chain-of-thought-prompting', image: 'chain-of-thought-prompting-overview', quote: true },
 ]
 
 // Short table cells for the building-blocks quick reference (only these four locales use this image).
@@ -136,7 +137,7 @@ footer{position:relative;display:flex;justify-content:space-between;padding:0 60
 const footer = (left) => `<footer><span><bdi>${esc(left)}</bdi></span><span dir="ltr">promptquorum.com</span></footer>`
 const head = (title, sub) => `<header><h1><span class="mark"><i></i><i></i><i></i><i></i></span><span>${esc(title)}</span></h1>${sub ? `<p class="sub">${esc(sub)}</p>` : ''}</header>`
 
-const browser = await chromium.launch()
+const browser = await chromium.launch(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {})
 const page = await browser.newPage({ viewport: { width: 1200, height: 675 } })
 const problems = []
 
