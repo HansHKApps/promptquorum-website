@@ -1,0 +1,286 @@
+
+## 2026-12-13 (vs HEAD)
+- Get faster AI answers by prompting well: set a length limit, name the format, ask one task at a time and cut padding. Examples and a copy-ready template.
+- Two types of slowness plague AI responses: token generation latency (set mainly by the model, its settings and the servers) and answer bloat (set by your prompt design and entirely in your hands).
+- **Explicit length instructions work better than asking the model to be "concise."** State the length upfront, in the first or second sentence of your prompt, not buried at the end.
+- The word ranges are rough illustrations, not measurements; results vary by model and task. [Anthropic advises](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) sentence or paragraph limits over exact word counts.
+- **Output format controls answer length more powerfully than almost anything else.** The right format eliminates entire categories of padding. AI models generate introductions, conclusions, and hedging language automatically unless you suppress them explicitly. Structured output such as JSON leaves l
+- **Multi-task prompts produce longer, slower, less focused answers.** After testing this across dozens of projects, splitting complex work into a prompt chain—one focused prompt per step—cuts total tokens by 30–50%. Single-task prompts are 40% shorter. Learn more about chaining complex work in [Promp
+- Without role context, models often explain fundamentals you already know, burning tokens on beginner-level content. See [The 5 Building Blocks Every Prompt Needs](/prompt-engineering/5-building-blocks-every-prompt-needs) for full context-building patterns.
+- These cut output tokens; how much depends on the model and the task. Learn the full technique in [Negative Prompting: Tell the AI What NOT to Do](/prompt-engineering/negative-prompting).
+- Faster constraints (strict format, length limits, no caveats) produce shorter answers but occasionally miss nuance. Longer, exploratory prompts catch edge cases but often take considerably more tokens. **Rule of thumb:** If the answer informs an immediate decision, optimise for speed. If the answer 
+- Faster Without Losing Accuracy: Find Where the Wait Is
+- **A short prompt is not enough: first check whether the wait comes before the first word or while the answer is being written.** Then change one thing at a time and compare the results on the same test questions, so you notice if accuracy drops.
+- **Long wait before the first word:** send only the context the question needs. Long pasted documents take time to read.
+- **Long answer:** set a sentence, bullet or field limit. An API cap such as `max_tokens` can cut the answer off mid-sentence.
+- **Slow on simple tasks:** try a smaller model or a lower reasoning or effort setting, where your provider offers one.
+- **Same instructions every time:** put them at the start and keep them unchanged, so prompt caching can reuse them where supported.
+- **Waiting feels long:** turn on streaming. The text appears while it is generated, although the total time stays about the same.
+- **Local models:** Ollama unloads a model after 5 minutes without requests by default; a longer [keep_alive](https://docs.ollama.com/faq) avoids the reload.
+- **Multi-model dispatch:** Instead of testing your speed prompt across GPT-5.6, Claude, and Gemini separately (copying and pasting three times), PromptQuorum sends one prompt to 25+ models at once and displays all responses side-by-side. You immediately see which model answers most concisely for your
+- **Consensus view:** When testing speed across models, you need to compare not just length but accuracy. PromptQuorum\'s Quorum analysis scores which model answered most directly and accurately simultaneously—which helps you choose a model for speed.
+- **Local LLM support:** For users running Ollama, LM Studio, or Jan AI locally, PromptQuorum can send the same prompt to your local models, so you can compare answer length and speed on your own hardware.
+- Yes. PromptQuorum lets you build, name, and store speed prompt templates alongside the built-in frameworks.
+- Yes, but only if your prompt is optimized. Local models run on your hardware—no network round trip. But if your prompt generates 500 tokens instead of 100, latency improvement doesn\'t matter. Optimise the prompt first; local inference amplifies that advantage.
+- How can I make AI answers faster without sacrificing accuracy?
+- Change one setting at a time and test it on the same questions. Start with a clear length limit and only the context the question needs, then try a faster model or lower reasoning effort. Keep the fastest setup that still answers your hard cases correctly.
+- How do I increase prompt processing speed?
+- Prompt processing is the time a model needs to read your input before it writes the first word. Send less input: remove boilerplate and pages the question does not need. Keep repeated instructions at the start so prompt caching can reuse them. Locally, keep the model loaded so you do not also wait f
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models" (arXiv:2201.11903)](https://arxiv.org/abs/2201.11903) — shows that step-by-step reasoning prompts improve results on reasoning tasks, which also makes answers longer
+- [Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques" (arXiv:2406.06608)](https://arxiv.org/abs/2406.06608) — surveys prompting techniques, including 58 for language models
+- [OpenAI. "Latency optimization"](https://developers.openai.com/api/docs/guides/latency-optimization) — separates time to first token from total time and lists ways to reduce both
+- [Anthropic. "Reducing latency"](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) — model choice, shorter prompts and answers, streaming
+- [Ollama. "FAQ"](https://docs.ollama.com/faq) — how long a local model stays loaded
+- Schnellere KI-Antworten durch bessere Prompts: Länge vorgeben, Format nennen, eine Aufgabe pro Prompt, Füllsätze streichen. Mit Beispielen und Vorlage.
+- Zwei Arten von Langsamkeit plagen KI-Antworten: die Latenz der Token-Generierung (bestimmt vor allem durch Modell, Einstellungen und Server) und aufgeblähte Antworten (bestimmt durch Ihr Prompt-Design und damit in Ihrer Hand).
+- **Explizite Längenvorgaben wirken besser als die Bitte, "prägnant" zu sein.** Nennen Sie die Länge gleich im ersten oder zweiten Satz des Prompts, nicht versteckt am Ende.
+- Die Wortspannen sind grobe Beispiele, keine Messwerte; Ergebnisse hängen von Modell und Aufgabe ab. [Anthropic empfiehlt](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency), Sätze oder Absätze statt exakter Wortzahlen zu begrenzen.
+- **Ausgabeformat kontrolliert die Antwortlänge stärker als fast alles andere.** Das richtige Format eliminiert ganze Kategorien von Aufblähtheit. KI-Modelle generieren automatisch Einleitungen, Schlussfolgerungen und Heckensprache, es sei denn, du unterdrückst sie explizit. Strukturierte Ausgaben wie
+- **Multi-Task-Prompts erzeugen längere, langsamere, weniger fokussierte Antworten.** Nach dem Testen über Dutzende von Projekten hinweg reduziert das Aufteilen komplexer Arbeiten in eine Prompt-Kette—einen fokussierten Prompt pro Schritt—die Gesamttoken um 30–50%. Single-Task-Prompts sind 40% kürzer.
+- Ohne Rollkontext erklären Modelle oft Grundlagen, die du bereits kennst, und verschwenden Token für anfängerniveaue Inhalte. Siehe [Die 5 Bausteine, die jeder Prompt braucht](/de/prompt-engineering/5-building-blocks-every-prompt-needs) für vollständige Context-Building-Muster.
+- Das spart Ausgabe-Token; wie viele, hängt von Modell und Aufgabe ab. Die ganze Technik erklärt [Negative Prompting: Sagen Sie der KI, was sie NICHT tun soll](/de/prompt-engineering/negative-prompting).
+- Schnellere Einschränkungen (strikte Formatierung, Längenlimits, keine Vorbehalte) erzeugen kürzere Antworten, aber manchmal fehlt Nuance. Längere, explorative Prompts erfassen Sonderfälle, benötigen aber oft deutlich mehr Token. **Faustregel:** Wenn die Antwort eine unmittelbare Entscheidung informi
+- Komplexe Analyse, kreative Arbeiten, Reasoning-Ketten
+- Schneller ohne Genauigkeitsverlust: Wo entsteht die Wartezeit?
+- **Ein kurzer Prompt reicht nicht: Prüfen Sie zuerst, ob die Wartezeit vor dem ersten Wort oder während des Schreibens entsteht.** Ändern Sie dann jeweils nur eine Sache und vergleichen Sie mit denselben Testfragen, damit ein Genauigkeitsverlust auffällt.
+- **Langes Warten vor dem ersten Wort:** Senden Sie nur den Kontext, den die Frage braucht. Lange eingefügte Dokumente kosten Lesezeit.
+- **Lange Antwort:** Begrenzen Sie Sätze, Stichpunkte oder Felder. Ein API-Limit wie `max_tokens` kann die Antwort mitten im Satz abschneiden.
+- **Langsam bei einfachen Aufgaben:** Testen Sie ein kleineres Modell oder eine niedrigere Reasoning- bzw. Effort-Stufe, sofern der Anbieter sie bietet.
+- **Immer dieselben Anweisungen:** Stellen Sie sie unverändert an den Anfang, damit Prompt-Caching sie dort, wo es unterstützt wird, wiederverwenden kann.
+- **Gefühlt langes Warten:** Aktivieren Sie Streaming. Der Text erscheint schon während der Erzeugung, die Gesamtzeit bleibt etwa gleich.
+- **Lokale Modelle:** Ollama entlädt ein Modell standardmäßig nach 5 Minuten ohne Anfragen; ein längeres [keep_alive](https://docs.ollama.com/faq) erspart das Neuladen.
+- **Multi-Model-Versand:** Anstatt deinen Speed-Prompt separat über GPT-5.6, Claude und Gemini zu testen (dreimal copy-paste), sendet PromptQuorum einen Prompt an 25+ Modelle gleichzeitig und zeigt alle Antworten nebeneinander. Du siehst sofort, welches Modell die prägnanteste Antwort für deine Aufgab
+- **Eingebaute Frameworks:** PromptQuorums 9 Frameworks (CO-STAR, CRAFT, SPECS, RISEN, TRACE und andere) betten Rolle, Aufgabe, Format und Einschränkungen automatisch in einer einzelnen Schnittstelle ein. Keine manuelle Prompt-Zusammenstellung—Frameworks eliminieren die Setup-Reibung, die zu vagen Pro
+- **Konsensus-Ansicht:** Bei Geschwindigkeitstests über Modelle hinweg musst du nicht nur Länge, sondern auch Genauigkeit vergleichen. PromptQuorums Quorum-Analyse bewertet, welches Modell am direktesten und am genauesten antwortet—das hilft dir, ein Modell für geschwindigkeitsempfindliche Aufgaben au
+- **Lokale LLM-Unterstützung:** Wenn Sie Ollama, LM Studio oder Jan AI lokal ausführen, kann PromptQuorum denselben Prompt an Ihre lokalen Modelle senden. So vergleichen Sie Antwortlänge und Tempo auf Ihrer eigenen Hardware.
+- Du bist ein Produktmanager mit Expertise in B2B-SaaS-Metriken.\n\nFasse die 3 wichtigsten Treiber von Kundenabwanderung in unserem Abonnement-Segment zusammen.\n\nFormat: Bullet Points, eine Zeile jeder.\n\nLänge: maximal 3 Bullets.\n\nNicht: Wiederhole die bereitgestellten Daten, füge Einleitung hi
+- Ja. PromptQuorum lässt dich Speed-Prompt-Templates neben den eingebauten Frameworks erstellen, benennen und speichern.
+- Ja, aber nur wenn dein Prompt optimiert ist. Lokale Modelle laufen auf deiner Hardware—kein Umweg über das Netzwerk. Aber wenn dein Prompt 500 statt 100 Token generiert, hilft eine bessere Latenz nicht. Optimiere den Prompt zuerst; lokale Inferenz verstärkt diesen Vorteil.
+- Wie werden KI-Antworten schneller, ohne an Genauigkeit zu verlieren?
+- Ändern Sie jeweils eine Einstellung und testen Sie mit denselben Fragen. Beginnen Sie mit einer klaren Längenvorgabe und nur dem nötigen Kontext, dann testen Sie ein schnelleres Modell oder weniger Reasoning-Aufwand. Behalten Sie die schnellste Variante, die auch schwierige Fälle richtig beantwortet
+- Wie beschleunige ich die Prompt-Verarbeitung?
+- Die Prompt-Verarbeitung ist die Zeit, in der das Modell Ihre Eingabe liest, bevor es das erste Wort schreibt. Senden Sie weniger Eingabe: Streichen Sie Floskeln und Seiten, die die Frage nicht braucht. Stellen Sie wiederkehrende Anweisungen an den Anfang, damit Prompt-Caching greifen kann. Lokal sol
+- [Was ist Prompt Engineering?](/de/prompt-engineering/what-is-prompt-engineering) — die Grundlage aller Prompt-Gestaltung
+- [Die 5 Bausteine, die jeder Prompt braucht](/de/prompt-engineering/5-building-blocks-every-prompt-needs) — Rolle, Aufgabe, Beispiele, Einschränkungen, Format
+- [Prompt Chaining: Große Aufgaben in Schritte zerlegen](/de/prompt-engineering/prompt-chaining) — komplexe Arbeit in fokussierte Schritte teilen
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models" (arXiv:2201.11903)](https://arxiv.org/abs/2201.11903) — zeigt, dass schrittweises Schlussfolgern die Ergebnisse bei Denkaufgaben verbessert und zugleich die Antworten verlängert
+- [Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques" (arXiv:2406.06608)](https://arxiv.org/abs/2406.06608) — Überblick über Prompting-Techniken, davon 58 für Sprachmodelle
+- [OpenAI. "Latency optimization"](https://developers.openai.com/api/docs/guides/latency-optimization) — trennt die Zeit bis zum ersten Token von der Gesamtzeit und zeigt Wege, beide zu senken
+- [Anthropic. "Reducing latency"](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) — Modellwahl, kürzere Prompts und Antworten, Streaming
+- [Ollama. "FAQ"](https://docs.ollama.com/faq) — wie lange ein lokales Modell geladen bleibt
+- Dos tipos de lentitud afectan a las respuestas de IA: la latencia de generación de tokens (depende sobre todo del modelo, sus ajustes y los servidores) y la inflación de la respuesta (depende del diseño de tu prompt y está en tus manos).
+- **Las instrucciones de longitud explícitas funcionan mejor que pedirle al modelo que sea "conciso".** Indica la longitud en la primera o segunda frase del prompt, no escondida al final.
+- Los rangos de palabras son ejemplos orientativos, no mediciones; varían según el modelo y la tarea. [Anthropic recomienda](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) limitar frases o párrafos antes que un número exacto de palabras.
+- **El formato de output controla la longitud de la respuesta más que casi cualquier otra cosa.** El formato correcto elimina categorías enteras de relleno. Los modelos de IA generan introducciones, conclusiones y lenguaje de cobertura automáticamente a menos que los suprimas explícitamente. El output
+- **Los prompts multi-tarea producen respuestas más largas, más lentas y menos enfocadas.** Tras probar esto en decenas de proyectos, dividir el trabajo complejo en una cadena de prompts — un prompt enfocado por paso — reduce el total de tokens un 30–50%. Los prompts de una sola tarea son un 40% más c
+- Sin contexto de rol, los modelos suelen explicar conceptos básicos que ya conoces, gastando tokens en contenido de nivel principiante. Consulta [Los 5 bloques de construcción que todo prompt necesita](/es/prompt-engineering/5-building-blocks-every-prompt-needs) para patrones completos de construcció
+- Esto reduce los tokens de output; cuánto depende del modelo y la tarea. Aprende la técnica completa en [Negative prompting: dile a la IA lo que NO debe hacer](/es/prompt-engineering/negative-prompting).
+- Las restricciones que priorizan la velocidad (formato estricto, límites de longitud, sin advertencias) producen respuestas más cortas pero ocasionalmente pierden matices. Los prompts más largos y exploratorios capturan casos límite pero suelen usar bastantes más tokens. **Regla general:** si la resp
+- Más rápido sin perder precisión: localiza la espera
+- **Un prompt corto no basta: comprueba primero si la espera ocurre antes de la primera palabra o mientras se escribe la respuesta.** Después cambia una sola cosa cada vez y compara con las mismas preguntas de prueba para detectar si baja la precisión.
+- **Mucha espera antes de la primera palabra:** envía solo el contexto que la pregunta necesita. Los documentos largos tardan en leerse.
+- **Respuesta larga:** limita frases, puntos o campos. Un tope de la API como `max_tokens` puede cortar la respuesta a media frase.
+- **Lento en tareas sencillas:** prueba un modelo más pequeño o un nivel de razonamiento o esfuerzo más bajo, si tu proveedor lo ofrece.
+- **Siempre las mismas instrucciones:** ponlas al principio sin cambiarlas para que la caché de prompts las reutilice donde esté disponible.
+- **La espera se hace larga:** activa el streaming. El texto aparece mientras se genera, aunque el tiempo total es casi el mismo.
+- **Modelos locales:** Ollama descarga de memoria un modelo tras 5 minutos sin peticiones por defecto; un [keep_alive](https://docs.ollama.com/faq) mayor evita recargarlo.
+- **Dispatch multi-modelo:** En lugar de probar tu speed prompt por separado en GPT-5.6, Claude y Gemini (tres copias y pegados), PromptQuorum envía un prompt a 25+ modelos simultáneamente y muestra todas las respuestas en paralelo. Ves inmediatamente qué modelo da la respuesta más concisa para tu tar
+- **Vista de consenso:** Al hacer pruebas de velocidad en varios modelos, necesitas comparar no solo la longitud sino también la precisión. El análisis Quorum de PromptQuorum evalúa qué modelo responde de forma más directa y precisa a la vez, lo que te ayuda a elegir un modelo.
+- **Soporte para LLM locales:** Si ejecutas Ollama, LM Studio o Jan AI en local, PromptQuorum puede enviar el mismo prompt a tus modelos locales para que compares longitud y velocidad en tu propio hardware.
+- Sí. PromptQuorum te permite crear, nombrar y guardar plantillas de speed prompt junto a los frameworks integrados.
+- Sí, pero solo cuando tu prompt está optimizado. Los modelos locales se ejecutan en tu hardware — sin viaje de ida y vuelta por la red. Pero si tu prompt genera 500 en lugar de 100 tokens, la mejora de latencia no ayuda. Optimiza el prompt primero; la inferencia local amplifica esa ventaja.
+- ¿Cómo consigo respuestas de IA más rápidas sin perder precisión?
+- Cambia un ajuste cada vez y pruébalo con las mismas preguntas. Empieza con un límite de longitud claro y solo el contexto necesario; después prueba un modelo más rápido o menos esfuerzo de razonamiento. Quédate con la opción más rápida que siga acertando los casos difíciles.
+- ¿Cómo acelero el procesamiento del prompt?
+- El procesamiento del prompt es el tiempo que tarda el modelo en leer tu entrada antes de escribir la primera palabra. Envía menos texto: quita el relleno y las páginas que la pregunta no necesita. Deja las instrucciones repetidas al principio para aprovechar la caché. En local, mantén el modelo carg
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models" (arXiv:2201.11903)](https://arxiv.org/abs/2201.11903) — muestra que razonar paso a paso mejora los resultados en tareas de razonamiento y también alarga las respuestas
+- [Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques" (arXiv:2406.06608)](https://arxiv.org/abs/2406.06608) — revisión de técnicas de prompting, 58 de ellas para modelos de lenguaje
+- [OpenAI. "Latency optimization"](https://developers.openai.com/api/docs/guides/latency-optimization) — distingue el tiempo hasta el primer token del tiempo total y explica cómo reducir ambos
+- [Anthropic. "Reducing latency"](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) — elección de modelo, prompts y respuestas más cortos, streaming
+- [Ollama. "FAQ"](https://docs.ollama.com/faq) — cuánto tiempo permanece cargado un modelo local
+- هناك نوعان من البطء في إجابات الذكاء الاصطناعي: زمن توليد الرموز (يحدده أساسًا النموذج وإعداداته والخوادم) وتضخّم الإجابة (يحدده تصميم برومبتك، وهو بين يديك).
+- **تعليمات الطول الصريحة أنجع من مطالبة النموذج بأن يكون "موجزًا".** اذكر الطول في الجملة الأولى أو الثانية من البرومبت، لا في آخره.
+- نطاقات الكلمات أمثلة تقريبية وليست قياسات، وتختلف حسب النموذج والمهمة. [تنصح Anthropic](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) بتحديد عدد الجمل أو الفقرات بدلًا من عدد دقيق للكلمات.
+- **تنسيق المخرجات يتحكم في طول الإجابة أكثر من أي شيء آخر تقريبًا.** التنسيق الصحيح يُزيل فئات كاملة من الحشو. تُولّد نماذج الذكاء الاصطناعي مقدمات وخاتمات ولغة تحوّط تلقائيًا ما لم تُقمعها صراحةً. المخرجات المنظّمة مثل JSON لا تترك مجالًا كبيرًا للحشو؛ اطلب فقط الحقول التي ستستخدمها.
+- **البرومبتات متعددة المهام تُنتج إجابات أطول وأبطأ وأقل تركيزًا.** بعد اختبار هذا عبر عشرات المشاريع، فإن تقسيم العمل المعقد إلى سلسلة برومبتات — برومبت واحد مُركّز لكل خطوة — يُقلّل إجمالي الرموز بنسبة 30–50%. البرومبتات ذات المهمة الواحدة أقصر بنسبة 40%. تعرّف على المزيد حول ربط العمل المعقد في [ر
+- بدون سياق الدور، غالبًا ما تشرح النماذج أساسيات تعرفها بالفعل، مُهدرة رموزًا على محتوى بمستوى المبتدئين. راجع [المكونات الخمسة التي يحتاجها كل برومبت](/ar/prompt-engineering/5-building-blocks-every-prompt-needs) لأنماط بناء السياق الكاملة.
+- هذه التعليمات تقلّل رموز المخرجات، ويعتمد المقدار على النموذج والمهمة. تعرّف على التقنية الكاملة في [البرومبت السلبي: قل للذكاء الاصطناعي ما لا يجب فعله](/ar/prompt-engineering/negative-prompting).
+- القيود الأسرع (تنسيق صارم، حدود طول، بدون تحفظات) تُنتج إجابات أقصر لكنها أحيانًا تُفوّت الفروق الدقيقة. البرومبتات الأطول والاستكشافية تلتقط الحالات الحدّية لكنها تستهلك غالبًا رموزًا أكثر بكثير. **قاعدة عامة:** إذا كانت الإجابة تُغذّي قرارًا فوريًا، حسّن للسرعة. إذا كانت تُغذّي تقريرًا أو تحليلًا،
+- أسرع دون خسارة الدقة: اعرف أين يحدث الانتظار
+- **البرومبت القصير وحده لا يكفي: تحقّق أولًا هل يحدث الانتظار قبل ظهور الكلمة الأولى أم أثناء كتابة الإجابة.** ثم غيّر شيئًا واحدًا في كل مرة وقارن بأسئلة الاختبار نفسها حتى تلاحظ أي تراجع في الدقة.
+- **انتظار طويل قبل الكلمة الأولى:** أرسل فقط السياق الذي يحتاجه السؤال. المستندات الطويلة تستغرق وقتًا في القراءة.
+- **إجابة طويلة:** حدّد عدد الجمل أو النقاط أو الحقول. قد يقطع حدّ في API مثل `max_tokens` الإجابة في منتصف الجملة.
+- **بطء في المهام البسيطة:** جرّب نموذجًا أصغر أو مستوى استدلال أو جهد أقل إن كان مزوّدك يتيحه.
+- **التعليمات نفسها كل مرة:** ضعها في البداية دون تغيير ليعيد التخزين المؤقت للبرومبت استخدامها حيث يكون مدعومًا.
+- **الانتظار يبدو طويلًا:** فعّل البث. يظهر النص أثناء توليده، مع بقاء الوقت الإجمالي متقاربًا.
+- **النماذج المحلية:** يُفرغ Ollama النموذج من الذاكرة افتراضيًا بعد 5 دقائق دون طلبات؛ وزيادة [keep_alive](https://docs.ollama.com/faq) تغنيك عن إعادة التحميل.
+- **إرسال متعدد النماذج:** بدلًا من اختبار برومبت السرعة بشكل منفصل على GPT-5.6 وClaude وGemini (ثلاث نسخ ولصق)، يُرسل PromptQuorum برومبتًا واحدًا إلى 25+ نموذجًا في آنٍ واحد ويعرض جميع الإجابات جنبًا إلى جنب. ترى فورًا أي نموذج يُعطي الإجابة الأكثر إيجازًا لمهمتك.
+- **عرض الإجماع:** عند اختبار السرعة عبر نماذج متعددة، تحتاج إلى مقارنة ليس الطول فحسب، بل الدقة أيضًا في آنٍ واحد. يُقيّم تحليل Quorum في PromptQuorum أي نموذج يُجيب بشكل أكثر مباشرةً ودقةً، مما يساعدك على اختيار النموذج.
+- **دعم LLM المحلية:** إذا كنت تشغّل Ollama أو LM Studio أو Jan AI محليًا، يمكن لـPromptQuorum إرسال البرومبت نفسه إلى نماذجك المحلية لتقارن طول الإجابة وسرعتها على عتادك.
+- نعم. PromptQuorum يتيح لك إنشاء وتسمية وحفظ قوالب برومبت السرعة جنبًا إلى جنب مع أطر العمل المدمجة.
+- نعم، لكن فقط حين يكون برومبتك مُحسَّنًا. النماذج المحلية تعمل على جهازك — لا رحلة ذهاب وإياب عبر الشبكة. لكن إذا كان برومبتك يُولّد 500 بدلًا من 100 رمز، لا تُساعد تحسينات زمن الاستجابة. حسّن البرومبت أولًا؛ الاستدلال المحلي يُضاعف هذه الميزة.
+- كيف أسرّع إجابات الذكاء الاصطناعي دون التضحية بالدقة؟
+- غيّر إعدادًا واحدًا في كل مرة واختبره على الأسئلة نفسها. ابدأ بحدّ واضح للطول وبالسياق الضروري فقط، ثم جرّب نموذجًا أسرع أو جهد استدلال أقل. احتفظ بأسرع إعداد ما زال يجيب عن الحالات الصعبة بشكل صحيح.
+- كيف أزيد سرعة معالجة البرومبت؟
+- معالجة البرومبت هي الوقت الذي يقرأ فيه النموذج مدخلاتك قبل أن يكتب الكلمة الأولى. قلّل المدخلات: احذف العبارات الزائدة والصفحات التي لا يحتاجها السؤال. ضع التعليمات المتكررة في البداية للاستفادة من التخزين المؤقت. ومحليًا أبقِ النموذج محمّلًا حتى لا تنتظر إعادة تحميله أيضًا.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models" (arXiv:2201.11903)](https://arxiv.org/abs/2201.11903) — يبيّن أن الاستدلال خطوة بخطوة يحسّن نتائج مهام الاستدلال ويطيل الإجابات أيضًا
+- [Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques" (arXiv:2406.06608)](https://arxiv.org/abs/2406.06608) — مسح لتقنيات البرومبت، منها 58 تقنية للنماذج اللغوية
+- [OpenAI. "Latency optimization"](https://developers.openai.com/api/docs/guides/latency-optimization) — يفصل بين زمن أول رمز والزمن الإجمالي ويشرح كيف تقلّلهما
+- [Anthropic. "Reducing latency"](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) — اختيار النموذج، برومبتات وإجابات أقصر، البث
+- [Ollama. "FAQ"](https://docs.ollama.com/faq) — مدة بقاء النموذج المحلي محمّلًا
+- Dois tipos de lentidão afetam as respostas de IA: a latência de geração de tokens (depende principalmente do modelo, das configurações e dos servidores) e a inflação da resposta (depende do design do seu prompt e está nas suas mãos).
+- **Instruções de comprimento explícitas funcionam melhor do que pedir ao modelo para ser "conciso".** Informe o comprimento na primeira ou segunda frase do prompt, não escondido no final.
+- As faixas de palavras são exemplos aproximados, não medições; variam conforme o modelo e a tarefa. [A Anthropic recomenda](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) limitar frases ou parágrafos em vez de um número exato de palavras.
+- **O formato do output controla o comprimento da resposta mais do que quase qualquer outra coisa.** O formato certo elimina categorias inteiras de enchimento. Os modelos de IA geram introduções, conclusões e linguagem de ressalva automaticamente, a menos que você as suprima explicitamente. O output e
+- **Prompts multitarefa produzem respostas mais longas, mais lentas e menos focadas.** Depois de testar isso em dezenas de projetos, dividir o trabalho complexo em uma cadeia de prompts — um prompt focado por etapa — reduz o total de tokens em 30–50%. Prompts de tarefa única são 40% mais curtos. Saiba
+- Sem contexto de papel, os modelos costumam explicar conceitos básicos que você já conhece, gastando tokens em conteúdo de nível básico. Veja [Os 5 blocos de construção que todo prompt precisa](/pt/prompt-engineering/5-building-blocks-every-prompt-needs) para padrões completos de construção de contex
+- Isso reduz os tokens de output; o quanto depende do modelo e da tarefa. Aprenda a técnica completa em [Negative Prompting: diga à IA o que ela NÃO deve fazer](/pt/prompt-engineering/negative-prompting).
+- Restrições voltadas para velocidade (formato rígido, limites de comprimento, sem ressalvas) produzem respostas mais curtas, mas ocasionalmente perdem nuances. Prompts mais longos e exploratórios capturam casos extremos, mas costumam usar bem mais tokens. **Regra geral:** se a resposta informa uma de
+- Mais rápido sem perder precisão: descubra onde está a espera
+- **Um prompt curto não basta: verifique primeiro se a espera acontece antes da primeira palavra ou enquanto a resposta é escrita.** Depois mude uma coisa de cada vez e compare com as mesmas perguntas de teste para perceber se a precisão cai.
+- **Muita espera antes da primeira palavra:** envie só o contexto que a pergunta exige. Documentos longos demoram para ser lidos.
+- **Resposta longa:** limite frases, tópicos ou campos. Um teto da API como `max_tokens` pode cortar a resposta no meio de uma frase.
+- **Lento em tarefas simples:** teste um modelo menor ou um nível de raciocínio ou esforço mais baixo, se o provedor oferecer.
+- **Sempre as mesmas instruções:** coloque-as no início, sem alterar, para o cache de prompts reaproveitá-las onde houver suporte.
+- **A espera parece longa:** ative o streaming. O texto aparece enquanto é gerado, embora o tempo total seja quase o mesmo.
+- **Modelos locais:** por padrão, o Ollama descarrega um modelo após 5 minutos sem requisições; um [keep_alive](https://docs.ollama.com/faq) maior evita a recarga.
+- **Dispatch multi-modelo:** Em vez de testar seu speed prompt separadamente no GPT-5.6, Claude e Gemini (três copiar e colar), o PromptQuorum envia um prompt para 25+ modelos simultaneamente e exibe todas as respostas lado a lado. Você vê imediatamente qual modelo dá a resposta mais concisa para sua 
+- **Visualização de consenso:** Ao testar velocidade em vários modelos, você precisa comparar não apenas o comprimento, mas também a precisão. A análise Quorum do PromptQuorum avalia qual modelo responde de forma mais direta e precisa ao mesmo tempo, o que ajuda você a escolher um modelo.
+- **Suporte a LLM local:** Se você executa Ollama, LM Studio ou Jan AI localmente, o PromptQuorum pode enviar o mesmo prompt aos seus modelos locais para comparar comprimento e velocidade no seu próprio hardware.
+- Sim. O PromptQuorum permite criar, nomear e salvar templates de speed prompt ao lado dos frameworks integrados.
+- Sim, mas apenas quando seu prompt está otimizado. Modelos locais são executados em seu hardware — sem ida e volta pela rede. Mas se seu prompt gera 500 em vez de 100 tokens, a melhoria de latência não ajuda. Otimize o prompt primeiro; a inferência local amplifica essa vantagem.
+- Como ter respostas de IA mais rápidas sem perder precisão?
+- Mude um ajuste por vez e teste com as mesmas perguntas. Comece com um limite de comprimento claro e apenas o contexto necessário; depois teste um modelo mais rápido ou menos esforço de raciocínio. Fique com a opção mais rápida que ainda acerte os casos difíceis.
+- Como acelerar o processamento do prompt?
+- Processamento do prompt é o tempo que o modelo leva para ler sua entrada antes de escrever a primeira palavra. Envie menos texto: tire o enchimento e as páginas que a pergunta não exige. Deixe instruções repetidas no início para aproveitar o cache. No uso local, mantenha o modelo carregado para não 
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models" (arXiv:2201.11903)](https://arxiv.org/abs/2201.11903) — mostra que o raciocínio passo a passo melhora resultados em tarefas de raciocínio e também alonga as respostas
+- [Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques" (arXiv:2406.06608)](https://arxiv.org/abs/2406.06608) — levantamento de técnicas de prompting, 58 delas para modelos de linguagem
+- [OpenAI. "Latency optimization"](https://developers.openai.com/api/docs/guides/latency-optimization) — separa o tempo até o primeiro token do tempo total e mostra como reduzir os dois
+- [Anthropic. "Reducing latency"](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) — escolha do modelo, prompts e respostas mais curtos, streaming
+- [Ollama. "FAQ"](https://docs.ollama.com/faq) — por quanto tempo um modelo local permanece carregado
+- Deux types de lenteur affectent les réponses IA : la latence de génération des tokens (déterminée surtout par le modèle, ses réglages et les serveurs) et le gonflement de la réponse (déterminé par votre prompt, donc entre vos mains).
+- **Une consigne de longueur explicite fonctionne mieux que de demander au modèle d\'être « bref ».** Indiquez la longueur dans la première ou la deuxième phrase du prompt, pas cachée à la fin.
+- Les fourchettes de mots sont des exemples indicatifs, pas des mesures ; elles varient selon le modèle et la tâche. [Anthropic conseille](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) de limiter les phrases ou les paragraphes plutôt qu\'un nombre exact de
+- **Le format de sortie contrôle la longueur de réponse plus puissamment que presque tout.** Le bon format élimine des catégories entières de gonflement. Les modèles IA génèrent automatiquement introductions, conclusions et langage de couverture à moins que vous ne les supprimiez explicitement. Une so
+- **Les prompts multi-tâches produisent des réponses plus longues, plus lentes et moins concentrées.** Après avoir testé cela sur des dizaines de projets, diviser le travail complexe en chaîne de prompts—un prompt concentré par étape—réduit les tokens totaux de 30–50 %. Les prompts à tâche unique sont
+- Sans contexte de rôle, les modèles expliquent souvent les bases que vous connaissez déjà, gaspillant des tokens sur du contenu au niveau débutant. Voir [Les 5 briques dont chaque prompt a besoin](/fr/prompt-engineering/5-building-blocks-every-prompt-needs) pour les modèles complets de création de co
+- Ces consignes réduisent les tokens de sortie ; l\'ampleur dépend du modèle et de la tâche. La technique complète est expliquée dans [Negative prompting : dire à l\'IA ce qu\'il ne faut PAS faire](/fr/prompt-engineering/negative-prompting).
+- Des contraintes plus rapides (formatage strict, limites de longueur, pas de mise en garde) produisent des réponses plus courtes mais parfois perdent de la nuance. Les prompts plus longs et exploratoires capturent les cas limites mais prennent souvent bien plus de tokens. **Règle empirique :** Si la 
+- Plus vite sans perdre en précision : trouvez où se situe l\'attente
+- **Un prompt court ne suffit pas : vérifiez d\'abord si l\'attente survient avant le premier mot ou pendant la rédaction de la réponse.** Modifiez ensuite une seule chose à la fois et comparez sur les mêmes questions de test pour repérer une baisse de précision.
+- **Longue attente avant le premier mot :** n\'envoyez que le contexte utile à la question. Les longs documents collés prennent du temps à lire.
+- **Réponse longue :** limitez les phrases, les puces ou les champs. Un plafond d\'API comme `max_tokens` peut couper la réponse en pleine phrase.
+- **Lent sur des tâches simples :** essayez un modèle plus petit ou un niveau de raisonnement ou d\'effort plus bas, si le fournisseur le propose.
+- **Toujours les mêmes consignes :** placez-les au début sans les modifier pour que le cache de prompts les réutilise quand il est pris en charge.
+- **L\'attente paraît longue :** activez le streaming. Le texte s\'affiche pendant la génération, même si la durée totale reste proche.
+- **Modèles locaux :** par défaut, Ollama décharge un modèle après 5 minutes sans requête ; un [keep_alive](https://docs.ollama.com/faq) plus long évite le rechargement.
+- **Dispatch multi-modèle :** Au lieu de tester votre prompt de vitesse séparément sur GPT-5.6, Claude et Gemini (trois fois copier-coller), PromptQuorum envoie un prompt à 25+ modèles à la fois et affiche toutes les réponses côte à côte. Vous voyez immédiatement quel modèle répond de la manière la pl
+- **Affichage du consensus :** Lors du test de vitesse sur les modèles, vous devez comparer non seulement la longueur mais aussi la précision. L\'analyse Quorum de PromptQuorum évalue quel modèle a répondu de la manière la plus directe et la plus précise simultanément—ce qui vous aide à choisir un mod
+- **Support LLM local :** si vous exécutez Ollama, LM Studio ou Jan AI en local, PromptQuorum peut envoyer le même prompt à vos modèles locaux pour comparer longueur et vitesse sur votre propre matériel.
+- Oui. PromptQuorum vous permet de créer, nommer et enregistrer des modèles de prompt de vitesse aux côtés des frameworks intégrés.
+- Oui, mais seulement si votre prompt est optimisé. Les modèles locaux s\'exécutent sur votre matériel—aucun aller-retour réseau. Mais si votre prompt génère 500 au lieu de 100 tokens, l\'amélioration de la latence n\'a pas d\'importance. Optimisez d\'abord le prompt ; l\'inférence locale amplifie cet
+- Comment obtenir des réponses IA plus rapides sans perdre en précision ?
+- Modifiez un réglage à la fois et testez-le sur les mêmes questions. Commencez par une limite de longueur claire et le seul contexte nécessaire, puis essayez un modèle plus rapide ou moins d\'effort de raisonnement. Gardez la configuration la plus rapide qui réussit encore les cas difficiles.
+- Comment accélérer le traitement du prompt ?
+- Le traitement du prompt est le temps que met le modèle à lire votre entrée avant d\'écrire le premier mot. Envoyez moins de texte : retirez le superflu et les pages inutiles à la question. Placez les consignes répétées au début pour profiter du cache. En local, gardez le modèle chargé pour éviter d\
+- [Qu\'est-ce que le prompt engineering ?](/fr/prompt-engineering/what-is-prompt-engineering) — la base de toute conception de prompt
+- [Les 5 briques dont chaque prompt a besoin](/fr/prompt-engineering/5-building-blocks-every-prompt-needs) — rôle, tâche, exemples, contraintes, format
+- [Prompt chaining : découper les grandes tâches en étapes](/fr/prompt-engineering/prompt-chaining) — diviser le travail complexe en étapes ciblées
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models" (arXiv:2201.11903)](https://arxiv.org/abs/2201.11903) — montre que le raisonnement étape par étape améliore les résultats sur les tâches de raisonnement et allonge aussi les réponses
+- [Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques" (arXiv:2406.06608)](https://arxiv.org/abs/2406.06608) — panorama des techniques de prompting, dont 58 pour les modèles de langage
+- [OpenAI. "Latency optimization"](https://developers.openai.com/api/docs/guides/latency-optimization) — distingue le délai avant le premier token de la durée totale et indique comment réduire les deux
+- [Anthropic. "Reducing latency"](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) — choix du modèle, prompts et réponses plus courts, streaming
+- [Ollama. "FAQ"](https://docs.ollama.com/faq) — durée pendant laquelle un modèle local reste chargé
+- 放っておくと、モデルは字数を稼ぐために文章を引き伸ばす学生のように書きます。不親切なのではなく、学習時は長いほうが良いとされたのです。望む長さと形を伝えれば、水増しは消えます。
+- AI回答の遅さには2つのタイプがあります。トークン生成の待ち時間（主にモデル、その設定、サーバーで決まる）と、回答の膨張（プロンプト設計で決まり、自分で直せる）です。
+- **明示的な長さ制限は一般的な簡潔性要求より効果的です。** 「簡潔にして」ではなく「3箇条で」または「50ワード以下で」と指定します。
+- **長さを明示する指示は、「簡潔に」と頼むより効果があります。** 長さは末尾に埋もれさせず、プロンプトの最初の1〜2文で伝えてください。
+- 語数の範囲は目安の例であり、測定値ではありません。モデルやタスクで変わります。[Anthropicは](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency)、正確な語数より文や段落の数で制限することを勧めています。
+- **出力フォーマットはほぼすべてのものより回答長をより強力に制御します。** 正しいフォーマットは膨張の全カテゴリーを排除します。AIモデルは明示的に抑制しない限り、自動的に導入、結論、ヘッジ言語を生成します。JSONなどの構造化出力は余分な文章が入りにくい形式です。実際に使う項目だけを要求してください。
+- **マルチタスクプロンプトはより長く、遅く、焦点の絞られていない回答を生成します。** 数十個のプロジェクトでこれをテストした結果、複雑な作業をプロンプトチェーンに分割—ステップごとに焦点を絞ったプロンプト—は総トークンを30～50％削減します。シングルタスクプロンプトは40％短いです。複雑な作業のチェーニングについて詳しくは[プロンプトチェーン：大きな作業をステップに分ける](/ja/prompt-engineering/prompt-chaining)を参照してください。
+- ロールコンテキストなしで、モデルは既に知っている基礎を説明することが多く、初級レベルのコンテンツでトークンを浪費します。完全なコンテキスト構築パターンについては[すべてのプロンプトに必要な5つの要素](/ja/prompt-engineering/5-building-blocks-every-prompt-needs)を参照してください。
+- これらは出力トークンを減らします。削減量はモデルとタスクによります。詳しい方法は[ネガティブプロンプト：AIにやってほしくないことを伝える](/ja/prompt-engineering/negative-prompting)を参照してください。
+- 高速制約（厳密なフォーマット、長さ制限、注釈なし）はより短い回答を生成しますが、時々ニュアンスを失います。長く、探索的なプロンプトはエッジケースをキャッチしますが、多くの場合かなり多くのトークンを使います。 **経験則：** 回答が即座な決定を示す場合、スピードを最適化します。回答がレポートまたは分析を示す場合、深さを最適化します。
+- 精度を落とさず速くする：どこで待っているかを確認する
+- **短いプロンプトだけでは足りません。まず、待ち時間が最初の一語が出る前なのか、回答を書いている間なのかを確認します。** そのうえで一度に一つだけ変え、同じテスト質問で比べて、精度の低下を見逃さないようにします。
+- **最初の一語まで長い：** 質問に必要な文脈だけを送ります。長い文書を貼ると読み込みに時間がかかります。
+- **回答が長い：** 文、箇条書き、項目の数を制限します。`max_tokens`のようなAPIの上限は、文の途中で切れることがあります。
+- **簡単な作業なのに遅い：** 提供されていれば、小さめのモデルや低い推論（effort）設定を試します。
+- **毎回同じ指示を使う：** 指示は先頭に置いて変えないでおくと、対応環境ではプロンプトキャッシュで再利用できます。
+- **待ち時間が長く感じる：** ストリーミングを有効にします。生成中から文章が表示されますが、合計時間はほぼ変わりません。
+- **ローカルモデル：** Ollamaは既定では5分間リクエストがないとモデルをメモリから外します。[keep_alive](https://docs.ollama.com/faq)を長くすると再読み込みを避けられます。
+- **マルチモデルディスパッチ：** スピードプロンプトをGPT-5.6、Claude、Geminiで個別にテストする代わりに(3回のコピー貼り付け)、PromptQuorumは1つのプロンプトを25以上のモデルに一度に送信し、すべての応答を並べて表示します。タスクのどのモデルが最も簡潔な回答を出すかをすぐに確認できます。
+- **コンセンサスビュー：** モデル間でスピードをテストするときは、長さだけでなく精度も比較する必要があります。PromptQuorumのQuorum分析は、どのモデルが最も直接的かつ正確に回答したかを同時にスコアリングします。スピードが重要なタスクのモデル選びに役立ちます。
+- **ローカルLLMサポート：** Ollama、LM Studio、Jan AIをローカルで使っている場合、PromptQuorumは同じプロンプトをローカルモデルに送れます。手元のハードウェアで回答の長さと速さを比べられます。
+- はい。PromptQuorumを使用すると、組み込みフレームワークの横にあるスピードプロンプトテンプレートを作成、名前付け、保存できます。
+- はい、ただしプロンプトが最適化されている場合のみです。ローカルモデルはハードウェア上で実行されます—ネットワークの往復がありません。ただし、プロンプトが100ではなく500トークンを生成する場合、レイテンシー改善は関係ありません。最初にプロンプトを最適化します。ローカル推論はその利点を増幅します。
+- 設定は一度に一つずつ変え、同じ質問で試します。まず長さの上限を明示して必要な文脈だけを渡し、次に速いモデルや低い推論設定を試します。難しい質問にも正しく答えられる範囲で、最も速い設定を残します。
+- プロンプト処理とは、モデルが最初の一語を書く前に入力を読み込む時間です。入力を減らします。定型文や質問に不要なページは外してください。繰り返し使う指示は先頭に置くとキャッシュを活かせます。ローカル利用ではモデルを読み込んだままにすると、再読み込みの待ち時間がなくなります。
+- [プロンプトエンジニアリングとは](/ja/prompt-engineering/what-is-prompt-engineering) — すべてのプロンプト設計の基礎
+- [すべてのプロンプトに必要な5つの要素](/ja/prompt-engineering/5-building-blocks-every-prompt-needs) — ロール、タスク、例、制約、フォーマット
+- [プロンプトチェーン：大きな作業をステップに分ける](/ja/prompt-engineering/prompt-chaining) — 複雑な作業を焦点を絞ったステップに分割
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models" (arXiv:2201.11903)](https://arxiv.org/abs/2201.11903) — 段階的に推論させるプロンプトは推論タスクの結果を改善し、同時に回答を長くすることを示す
+- [Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques" (arXiv:2406.06608)](https://arxiv.org/abs/2406.06608) — プロンプト技法の調査。言語モデル向けは58種類
+- [OpenAI. "Latency optimization"](https://developers.openai.com/api/docs/guides/latency-optimization) — 最初のトークンまでの時間と全体の時間を分け、両方を短くする方法を説明
+- [Anthropic. "Reducing latency"](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) — モデル選び、短いプロンプトと回答、ストリーミング
+- [Ollama. "FAQ"](https://docs.ollama.com/faq) — ローカルモデルが読み込まれたままになる時間
+- AI回答慢有两类原因：令牌生成延迟（主要取决于模型、模型设置和服务器），以及回答臃肿（取决于你的提示词设计，完全由你掌控）。
+- **明确的长度限制比一般的简洁性要求更有效。** 使用"3条要点"或"少于50个词"，而不是"要简洁"。
+- **明确给出长度要求，比让模型"简洁一点"更有效。** 在提示词的第一或第二句就说明长度，不要藏在末尾。
+- 表中的字数范围只是大致示例，并非实测数据，会因模型和任务而异。[Anthropic建议](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency)限制句数或段落数，而不是精确的词数。
+- **输出格式控制回答长度的能力比几乎任何其他因素都强大。** 正确的格式消除了整个臃肿类别。AI模型自动生成导言、结论和套话，除非你明确抑制它们。JSON等结构化输出几乎不留废话空间；只要求你真正会用到的字段。
+- **多任务提示词产生更长、更慢、焦点更分散的回答。** 在数十个项目上测试后，将复杂工作分解为提示词链—每步一个焦点提示词—总令牌减少30–50%。单任务提示词缩短40%。在[提示链：把大任务拆成步骤](/zh/prompt-engineering/prompt-chaining)中了解更多关于链接复杂工作的信息。
+- 没有角色上下文，模型经常解释你已经知道的基础知识，浪费初级级内容上的令牌。完整的上下文构建模式见[每个提示词都需要的5个要素](/zh/prompt-engineering/5-building-blocks-every-prompt-needs)。
+- 这些指示能减少输出令牌，减少多少取决于模型和任务。完整技巧见[负面提示：告诉AI不要做什么](/zh/prompt-engineering/negative-prompting)。
+- 更快的约束（严格格式、长度限制、无注意事项）产生更短的回答，但有时会失去细微差别。更长的、探索性的提示词捕捉边缘情况但往往占用多得多的令牌。 **经验法则：** 如果答案告知即时决定，优化速度。如果答案告知报告或分析，优化深度。
+- **只缩短提示词还不够：先确认等待是发生在第一个字出现之前，还是在回答生成的过程中。** 然后每次只改一项，用同一组测试问题对比，以便发现准确性是否下降。
+- **第一个字出现前等很久：** 只发送问题需要的上下文。粘贴的长文档读取起来很费时间。
+- **回答太长：** 限制句数、要点数或字段数。`max_tokens`之类的API上限可能让回答在句子中间被截断。
+- **简单任务也慢：** 如果服务商提供，试试更小的模型或更低的推理（effort）档位。
+- **每次都用相同指令：** 把它们放在开头并保持不变，在支持的平台上可由提示词缓存复用。
+- **感觉等得久：** 开启流式输出。文字会边生成边显示，但总耗时基本不变。
+- **本地模型：** Ollama默认在5分钟没有请求后卸载模型；调长[keep_alive](https://docs.ollama.com/faq)可避免重新加载。
+- **多模型分发：** 与其在GPT-5.6、Claude和Gemini上分别测试你的速度提示词（三次复制粘贴），PromptQuorum同时将一个提示词发送到25个以上的模型并并排显示所有响应。你立即看到哪个模型为你的任务给出最简洁的答案。
+- **共识视图：** 在模型间测试速度时，你需要比较不仅长度还有准确性。PromptQuorum的Quorum分析同时评分哪个模型回答最直接和准确，帮助你为速度敏感的任务挑选模型。
+- **本地LLM支持：** 如果你在本地运行Ollama、LM Studio或Jan AI，PromptQuorum可以把同一个提示词发给本地模型，让你在自己的硬件上比较回答长度和速度。
+- 能。PromptQuorum让你在内置框架旁创建、命名和存储速度提示词模板。
+- 能，但仅当你的提示词优化时。本地模型在你的硬件上运行—没有网络往返。但如果你的提示词生成500而不是100令牌，延迟改善无关。先优化提示词；本地推理放大了这一优势。
+- 每次只改一个设置，并用相同的问题测试。先给出明确的长度限制、只提供必要的上下文，再尝试更快的模型或更低的推理强度。保留仍能答对难题的最快方案。
+- 提示词处理指模型在写出第一个字之前读取输入所花的时间。减少输入：去掉套话和问题用不到的页面。把重复使用的指令放在开头，便于缓存复用。本地运行时让模型保持加载，就不必再等待重新加载。
+- [什么是提示词工程](/zh/prompt-engineering/what-is-prompt-engineering) — 所有提示词设计的基础
+- [每个提示词都需要的5个要素](/zh/prompt-engineering/5-building-blocks-every-prompt-needs) — 角色、任务、示例、约束、格式
+- [提示链：把大任务拆成步骤](/zh/prompt-engineering/prompt-chaining) — 将复杂工作分解为焦点步骤
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models" (arXiv:2201.11903)](https://arxiv.org/abs/2201.11903) — 表明逐步推理的提示能改善推理任务的结果，同时也会让回答变长
+- [Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques" (arXiv:2406.06608)](https://arxiv.org/abs/2406.06608) — 提示技巧综述，其中58种面向语言模型
+- [OpenAI. "Latency optimization"](https://developers.openai.com/api/docs/guides/latency-optimization) — 区分首个令牌时间与总耗时，并说明如何缩短两者
+- [Anthropic. "Reducing latency"](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) — 模型选择、更短的提示与回答、流式输出
+- [Ollama. "FAQ"](https://docs.ollama.com/faq) — 本地模型保持加载的时长
+- AI 답변이 느린 원인은 두 가지입니다: 토큰 생성 지연(주로 모델, 설정, 서버에 따라 결정됨)과 답변 부풀리기(prompt 설계에 따라 결정되며 직접 바꿀 수 있음).
+- **길이를 명시하는 지시는 "간결하게"라고 요청하는 것보다 효과적입니다.** 길이는 끝에 숨기지 말고 prompt의 첫 번째 또는 두 번째 문장에서 밝히십시오.
+- 단어 수 범위는 대략적인 예시이며 측정값이 아닙니다. 모델과 작업에 따라 달라집니다. [Anthropic은](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) 정확한 단어 수보다 문장이나 단락 수를 제한하도록 권장합니다.
+- **출력 형식은 거의 다른 무엇보다 답변 길이를 더 많이 좌우합니다.** 올바른 형식은 채우기의 전체 범주를 제거합니다. AI 모델은 명시적으로 억제하지 않는 한 자동으로 도입부, 결론, 유보 표현을 생성합니다. JSON 같은 구조화된 출력은 불필요한 문장이 들어갈 여지가 적습니다. 실제로 사용할 필드만 요청하십시오.
+- **다중 작업 prompt는 더 길고, 더 느리고, 덜 집중된 답변을 생성합니다.** 수십 개의 프로젝트에서 테스트한 결과, 복잡한 작업을 prompt 체인 — 단계별로 하나의 집중된 prompt — 으로 나누면 총 토큰을 30-50% 줄입니다. 단일 작업 prompt는 40% 더 짧습니다. 복잡한 작업을 체이닝하는 방법은 [프롬프트 체이닝: 복잡한 작업을 성공적인 단계로 분해하는 방법](/ko/prompt-engineering/prompt-chaining)에서 자세히 알아보십시오.
+- 역할 컨텍스트가 없으면 모델은 종종 이미 알고 있는 기본 사항을 설명하며, 초급 수준의 콘텐츠에 토큰을 낭비합니다. 컨텍스트 구성 패턴 전체는 [모든 Prompt에 필요한 5가지 구성 요소](/ko/prompt-engineering/5-building-blocks-every-prompt-needs)를 참조하십시오.
+- 이러한 지시는 출력 토큰을 줄입니다. 줄어드는 양은 모델과 작업에 따라 다릅니다. 전체 기법은 [네거티브 프롬프팅 가이드](/ko/prompt-engineering/negative-prompting)에서 확인하십시오.
+- 속도 중심 제약(엄격한 형식, 길이 제한, 유보 조건 없음)은 더 짧은 답변을 생성하지만 가끔 세부적인 뉘앙스를 놓칩니다. 더 길고 탐색적인 prompt는 예외 사례를 포착하지만 흔히 토큰을 훨씬 더 사용합니다. **기본 원칙:** 답변이 즉각적인 결정에 정보를 제공한다면 속도를 최적화하십시오. 답변이 보고서나 분석에 정보를 제공한다면 깊이를 최적화하십시오.
+- 정확성을 지키며 더 빠르게: 어디에서 기다리는지 확인
+- **짧은 prompt만으로는 충분하지 않습니다. 먼저 첫 단어가 나오기 전에 기다리는지, 답변이 작성되는 동안 기다리는지 확인하십시오.** 그런 다음 한 번에 하나만 바꾸고 같은 테스트 질문으로 비교하여 정확도가 떨어지는지 살펴보십시오.
+- **첫 단어까지 오래 걸림:** 질문에 필요한 컨텍스트만 보내십시오. 긴 문서를 붙여 넣으면 읽는 데 시간이 걸립니다.
+- **답변이 김:** 문장, 항목, 필드 수를 제한하십시오. `max_tokens` 같은 API 상한은 문장 중간에서 답변을 끊을 수 있습니다.
+- **간단한 작업인데 느림:** 제공된다면 더 작은 모델이나 낮은 추론(effort) 설정을 시도하십시오.
+- **매번 같은 지시 사용:** 지시를 맨 앞에 두고 바꾸지 않으면, 지원되는 환경에서 prompt 캐싱으로 재사용할 수 있습니다.
+- **기다림이 길게 느껴짐:** 스트리밍을 켜십시오. 생성되는 동안 글이 표시되지만 전체 시간은 거의 같습니다.
+- **로컬 모델:** Ollama는 기본적으로 5분간 요청이 없으면 모델을 메모리에서 내립니다. [keep_alive](https://docs.ollama.com/faq)를 늘리면 다시 불러오지 않아도 됩니다.
+- **멀티 모델 디스패치:** GPT-5.6, Claude, Gemini에서 속도 prompt를 별도로 테스트하는 대신(세 번 복사 붙여넣기), PromptQuorum은 하나의 prompt를 25개 이상의 모델에 동시에 전송하고 모든 응답을 나란히 표시합니다. 어떤 모델이 작업에 가장 간결한 답변을 제공하는지 즉시 확인할 수 있으며.
+- **합의 보기:** 모델에 걸쳐 속도를 테스트할 때는 길이만이 아니라 정확도도 동시에 비교해야 합니다. PromptQuorum의 Quorum 분석은 어떤 모델이 가장 직접적이고 정확하게 답변하는지 평가하여, 모델 선택에 도움을 줍니다.
+- **로컬 LLM 지원:** Ollama, LM Studio, Jan AI를 로컬에서 실행한다면 PromptQuorum이 같은 prompt를 로컬 모델에 보낼 수 있어, 사용 중인 하드웨어에서 답변 길이와 속도를 비교할 수 있습니다.
+- 네. PromptQuorum에서 내장 프레임워크 옆에 속도 prompt 템플릿을 만들고, 이름을 붙이고, 저장할 수 있습니다.
+- 네, 하지만 prompt가 최적화된 경우에만 그렇습니다. 로컬 모델이 하드웨어에서 실행됩니다 — 네트워크 왕복이 없습니다. 하지만 prompt가 100개 대신 500개 토큰을 생성한다면 지연 시간 개선이 중요하지 않습니다. 먼저 prompt를 최적화하십시오; 로컬 추론이 그 이점을 증폭시킵니다.
+- 정확성을 떨어뜨리지 않고 AI 답변을 빠르게 하려면?
+- 한 번에 하나의 설정만 바꾸고 같은 질문으로 시험하십시오. 먼저 길이 제한을 분명히 하고 필요한 컨텍스트만 제공한 뒤, 더 빠른 모델이나 낮은 추론 설정을 시도하십시오. 어려운 사례도 맞히는 가장 빠른 구성을 유지하십시오.
+- prompt 처리란 모델이 첫 단어를 쓰기 전에 입력을 읽는 시간입니다. 입력을 줄이십시오. 상투적인 문구와 질문에 필요 없는 페이지를 빼십시오. 반복되는 지시는 앞에 두어 캐시를 활용하십시오. 로컬에서는 모델을 계속 불러 둔 상태로 두면 재로딩 대기가 없습니다.
+- [Wei et al., 2022. "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models" (arXiv:2201.11903)](https://arxiv.org/abs/2201.11903) — 단계별 추론 prompt가 추론 작업의 결과를 개선하면서 답변도 길어지게 함을 보여줌
+- [Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompt Engineering Techniques" (arXiv:2406.06608)](https://arxiv.org/abs/2406.06608) — 프롬프팅 기법 조사 연구로, 언어 모델용 기법은 58가지
+- [OpenAI. "Latency optimization"](https://developers.openai.com/api/docs/guides/latency-optimization) — 첫 토큰까지의 시간과 전체 시간을 구분하고 둘 다 줄이는 방법을 설명
+- [Anthropic. "Reducing latency"](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-latency) — 모델 선택, 더 짧은 prompt와 답변, 스트리밍
+- [Ollama. "FAQ"](https://docs.ollama.com/faq) — 로컬 모델이 메모리에 남아 있는 시간
