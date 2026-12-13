@@ -160,7 +160,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'Did You Know', text: 'APE\'s three-stage structure maps directly to how human experts approach complex problems: understand the problem (Analyze), design the approach (Plan), then produce the deliverable (Execute). Cognitive science research shows this separation reduces errors in both human and AI reasoning.' },
+            { type: 'info', label: 'Did You Know', text: 'APE\'s three-stage structure maps directly to how human experts approach complex problems: understand the problem (Analyze), design the approach (Plan), then produce the deliverable (Execute). Keeping these steps separate makes it easier to see where the reasoning went wrong.' },
           ],
         },
 
@@ -386,7 +386,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'Wussten Sie schon?', text: 'Die dreistufige Struktur von APE bildet genau ab, wie menschliche Fachleute an komplexe Probleme herangehen: das Problem verstehen (Analyse), das Vorgehen entwerfen (Plan) und dann das Ergebnis erstellen (Ausführung). Kognitionswissenschaftliche Forschung zeigt, dass diese Trennung Fehler sowohl beim menschlichen als auch beim maschinellen Denken reduziert.' },
+            { type: 'info', label: 'Wussten Sie schon?', text: 'Die dreistufige Struktur von APE bildet genau ab, wie menschliche Fachleute an komplexe Probleme herangehen: das Problem verstehen (Analyse), das Vorgehen entwerfen (Plan) und dann das Ergebnis erstellen (Ausführung). Werden diese Schritte getrennt, lässt sich leichter erkennen, wo die Argumentation schiefgelaufen ist.' },
           ],
         },
 
@@ -612,7 +612,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: '¿Sabías que?', text: 'La estructura de tres etapas de APE corresponde directamente a cómo los expertos humanos abordan problemas complejos: entender el problema (Analizar), diseñar el enfoque (Planificar), luego producir el resultado (Ejecutar). La investigación en ciencias cognitivas muestra que esta separación reduce errores tanto en el razonamiento humano como en el de la IA.' },
+            { type: 'info', label: '¿Sabías que?', text: 'La estructura de tres etapas de APE corresponde directamente a cómo los expertos humanos abordan problemas complejos: entender el problema (Analizar), diseñar el enfoque (Planificar), luego producir el resultado (Ejecutar). Separar estos pasos facilita ver dónde ha fallado el razonamiento.' },
           ],
         },
 
@@ -839,7 +839,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'هل تعلم؟', text: 'يتوافق هيكل APE الثلاثي مباشرةً مع كيفية تعامل الخبراء البشريين مع المشكلات المعقدة: فهم المشكلة (التحليل)، تصميم النهج (التخطيط)، ثم إنتاج النتيجة (التنفيذ). تُظهر الأبحاث في علم الإدراك أن هذا الفصل يُقلِّل الأخطاء في كل من الاستدلال البشري واستدلال الذكاء الاصطناعي.' },
+            { type: 'info', label: 'هل تعلم؟', text: 'يتوافق هيكل APE الثلاثي مباشرةً مع كيفية تعامل الخبراء البشريين مع المشكلات المعقدة: فهم المشكلة (التحليل)، تصميم النهج (التخطيط)، ثم إنتاج النتيجة (التنفيذ). والفصل بين هذه الخطوات يسهّل اكتشاف موضع الخلل في الاستدلال.' },
           ],
         },
 
@@ -1065,7 +1065,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'Você sabia?', text: 'A estrutura de três etapas do APE corresponde diretamente a como especialistas humanos abordam problemas complexos: entender o problema (Analisar), projetar a abordagem (Planejar), depois produzir o resultado (Executar). A pesquisa em ciências cognitivas mostra que essa separação reduz erros tanto no raciocínio humano quanto no da IA.' },
+            { type: 'info', label: 'Você sabia?', text: 'A estrutura de três etapas do APE corresponde diretamente a como especialistas humanos abordam problemas complexos: entender o problema (Analisar), projetar a abordagem (Planejar), depois produzir o resultado (Executar). Separar essas etapas facilita ver onde o raciocínio falhou.' },
           ],
         },
 
@@ -1292,7 +1292,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: 'Le saviez-vous ?', text: 'La structure en trois étapes d\'APE reproduit la façon dont les experts humains abordent un problème complexe : comprendre le problème (Analyser), concevoir l\'approche (Planifier), puis produire le livrable (Exécuter). Les recherches en sciences cognitives montrent que cette séparation réduit les erreurs, chez l\'humain comme dans le raisonnement des IA.' },
+            { type: 'info', label: 'Le saviez-vous ?', text: 'La structure en trois étapes d\'APE reproduit la façon dont les experts humains abordent un problème complexe : comprendre le problème (Analyser), concevoir l\'approche (Planifier), puis produire le livrable (Exécuter). Séparer ces étapes permet de repérer plus facilement où le raisonnement a dévié.' },
           ],
         },
 
@@ -1518,7 +1518,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: '豆知識', text: 'APEの3段階構造は、人間の専門家が複雑な問題に取り組む方法と直接対応しています。問題を理解し（分析）、アプローチを設計し（計画）、成果物を生成する（実行）という流れです。認知科学の研究では、この分離が人間とAIの双方で推論エラーを減らすことが示されています。' },
+            { type: 'info', label: '豆知識', text: 'APEの3段階構造は、人間の専門家が複雑な問題に取り組む方法と直接対応しています。問題を理解し（分析）、アプローチを設計し（計画）、成果物を生成する（実行）という流れです。これらの段階を分けると、推論のどこで誤ったかを見つけやすくなります。' },
           ],
         },
 
@@ -1744,7 +1744,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           tableFormat: true,
           callouts: [
-            { type: 'info', label: '你知道吗', text: 'APE的三阶段结构直接对应人类专家处理复杂问题的方式：理解问题（分析）、设计方案（规划）、产出交付物（执行）。认知科学研究表明，这种分离能同时降低人类推理和AI推理中的错误率。' },
+            { type: 'info', label: '你知道吗', text: 'APE的三阶段结构直接对应人类专家处理复杂问题的方式：理解问题（分析）、设计方案（规划）、产出交付物（执行）。把这些步骤分开，更容易发现推理在哪一步出了问题。' },
           ],
         },
 
@@ -1970,7 +1970,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         tableFormat: true,
         callouts: [
-          { type: 'info', label: '알고 계셨나요?', text: 'APE의 세 단계 구조는 전문가가 복잡한 문제를 접근하는 방식과 직접적으로 대응합니다: 문제 이해(분석), 접근 방식 설계(계획), 결과물 생성(실행). 인지 과학 연구에 따르면 이러한 분리는 인간과 AI 추론 모두에서 오류를 줄입니다.' },
+          { type: 'info', label: '알고 계셨나요?', text: 'APE의 세 단계 구조는 전문가가 복잡한 문제를 접근하는 방식과 직접적으로 대응합니다: 문제 이해(분석), 접근 방식 설계(계획), 결과물 생성(실행). 이 단계를 분리하면 추론이 어디에서 잘못되었는지 더 쉽게 확인할 수 있습니다.' },
         ],
       },
 

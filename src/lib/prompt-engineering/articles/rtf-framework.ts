@@ -1242,7 +1242,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Escenario': 'Contenido de cara al cliente donde el tono y la audiencia son críticos', 'Limitación de RTF': 'Sin campo explícito de Audiencia o Tono', 'Usa en su lugar': 'CO-STAR (incluye Estilo, Audiencia, Tono) o CRAFT (Restricciones, Rol, Audiencia, Formato, Tono)' },
             { 'Escenario': 'Imposición estricta de estructura o esquema de datos necesaria', 'Limitación de RTF': 'El campo Formato puede solicitar JSON pero no ofrece sintaxis de restricciones', 'Usa en su lugar': 'SPECS (incluye campo de Restricciones explícito)' },
-            { 'Escenario': 'Razonamiento multi-paso o lógica de decisión necesaria', 'Limitación de RTF': 'Sin campo de razonamiento paso a paso explícito', 'Usa en su lugar': 'TRACE (incluye Disparador, Respuesta, Acción, Consecuencia, Evaluación)' },
+            { 'Escenario': 'Razonamiento multi-paso o lógica de decisión necesaria', 'Limitación de RTF': 'Sin campo de razonamiento paso a paso explícito', 'Usa en su lugar': 'TRACE (incluye Think, Reason, Analyze, Conclude, Explain)' },
             { 'Escenario': 'Flujos de trabajo complejos con lógica condicional', 'Limitación de RTF': 'Único Rol/Tarea/Formato por prompt', 'Usa en su lugar': 'APE (Analyze, Plan, Execute) o flujos de trabajo multi-turno personalizados' },
           ],
         },
@@ -1258,7 +1258,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           tableFormat: true,
           columns: ['Dimensión', 'RTF', 'CO-STAR', 'SPECS', 'TRACE'],
           rows: [
-            { 'Dimensión': 'Número de campos', 'RTF': '3 (Rol, Tarea, Formato)', 'CO-STAR': '6 (Contexto, Objetivo, Estilo, Audiencia, Respuesta, Tono)', 'SPECS': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'TRACE': '5 (Disparador, Respuesta, Acción, Consecuencia, Evaluación)' },
+            { 'Dimensión': 'Número de campos', 'RTF': '3 (Rol, Tarea, Formato)', 'CO-STAR': '6 (Contexto, Objetivo, Estilo, Audiencia, Respuesta, Tono)', 'SPECS': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'TRACE': '5 (Think, Reason, Analyze, Conclude, Explain)' },
             { 'Dimensión': 'Tiempo de configuración', 'RTF': '30 segundos', 'CO-STAR': '2-3 minutos', 'SPECS': '3-5 minutos', 'TRACE': '2-3 minutos' },
             { 'Dimensión': 'Mejor para', 'RTF': 'Tareas rutinarias y repetibles', 'CO-STAR': 'Control de tono y audiencia', 'SPECS': 'Esquemas y restricciones estrictas', 'TRACE': 'Pasos de razonamiento explícitos' },
             { 'Dimensión': 'Consistencia del output', 'RTF': 'Buena', 'CO-STAR': 'Excelente', 'SPECS': 'Excelente', 'TRACE': 'Buena' },
@@ -1273,7 +1273,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Comparación': 'RTF vs CO-STAR', 'Ganador': 'CO-STAR (si la audiencia importa)', 'Por qué': 'CO-STAR incluye campos explícitos de Audiencia y Tono. RTF fuerza el tono en Rol o Formato, lo que se vuelve complicado. Si no te importa la voz, RTF es más rápido.' },
             { 'Comparación': 'RTF vs SPECS', 'Ganador': 'SPECS (si se necesitan restricciones estrictas)', 'Por qué': 'SPECS incluye un campo de Restricciones dedicado y espera ejemplos. RTF puede solicitar restricciones en Formato pero carece de sintaxis estructurada. SPECS gana para JSON, CSV o datos estructurados.' },
-            { 'Comparación': 'RTF vs TRACE', 'Ganador': 'TRACE (si el razonamiento importa)', 'Por qué': 'TRACE modela explícitamente causa y efecto (Disparador → Respuesta → Acción → Consecuencia). RTF no tiene campo de paso de razonamiento. Usa TRACE para lógica compleja, RTF para output simple.' },
+            { 'Comparación': 'RTF vs TRACE', 'Ganador': 'TRACE (si el razonamiento importa)', 'Por qué': 'TRACE modela explícitamente causa y efecto (Think → Reason → Analyze → Conclude → Explain). RTF no tiene campo de paso de razonamiento. Usa TRACE para lógica compleja, RTF para output simple.' },
             { 'Comparación': 'RTF vs Chain-of-Thought', 'Ganador': 'Complementarios', 'Por qué': 'RTF define el rol y el formato del output. CoT mejora el razonamiento. Combínalos: usa RTF para estructurar el prompt, añade "piensa paso a paso" para matemáticas o lógica complejas.' },
           ],
         },
@@ -1603,8 +1603,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'السيناريو': 'محتوى موجّه للعملاء حيث النبرة والجمهور حاسمان', 'قيود RTF': 'بدون حقل صريح للجمهور أو النبرة', 'استخدم بدلاً منه': 'CO-STAR (يتضمن الأسلوب والجمهور والنبرة) أو CRAFT (القيود والدور والجمهور والتنسيق والنبرة)' },
             { 'السيناريو': 'فرض بنية صارمة أو مخطط بيانات ضروري', 'قيود RTF': 'حقل التنسيق يمكنه طلب JSON لكنه لا يُوفر صيغة قيود', 'استخدم بدلاً منه': 'SPECS (يتضمن حقل قيود صريح)' },
-            { 'السيناريو': 'استدلال متعدد الخطوات أو منطق قرار ضروري', 'قيود RTF': 'بدون حقل استدلال خطوة بخطوة صريح', 'استخدم بدلاً منه': 'TRACE (يتضمن المُحفّز والاستجابة والإجراء والنتيجة والتقييم)' },
-            { 'السيناريو': 'سير عمل معقدة بمنطق شرطي', 'قيود RTF': 'دور/مهمة/تنسيق واحد لكل برومبت', 'استخدم بدلاً منه': 'APE (الإجراء والعملية والأمثلة) أو سير عمل متعدد الأدوار مخصص' },
+            { 'السيناريو': 'استدلال متعدد الخطوات أو منطق قرار ضروري', 'قيود RTF': 'بدون حقل استدلال خطوة بخطوة صريح', 'استخدم بدلاً منه': 'TRACE (يتضمن Think، Reason، Analyze، Conclude، Explain)' },
+            { 'السيناريو': 'سير عمل معقدة بمنطق شرطي', 'قيود RTF': 'دور/مهمة/تنسيق واحد لكل برومبت', 'استخدم بدلاً منه': 'APE (تحليل، تخطيط، تنفيذ) أو سير عمل متعدد الأدوار مخصص' },
           ],
         },
         comparisonTables: {
@@ -1619,7 +1619,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           tableFormat: true,
           columns: ['البُعد', 'RTF', 'CO-STAR', 'SPECS', 'TRACE'],
           rows: [
-            { 'البُعد': 'عدد الحقول', 'RTF': '3 (الدور والمهمة والتنسيق)', 'CO-STAR': '6 (السياق والهدف والأسلوب والجمهور والاستجابة والنبرة)', 'SPECS': '5 (Scope، Purpose، Examples، Constraints، Steps)', 'TRACE': '5 (المُحفّز والاستجابة والإجراء والنتيجة والتقييم)' },
+            { 'البُعد': 'عدد الحقول', 'RTF': '3 (الدور والمهمة والتنسيق)', 'CO-STAR': '6 (السياق والهدف والأسلوب والجمهور والاستجابة والنبرة)', 'SPECS': '5 (Scope، Purpose، Examples، Constraints، Steps)', 'TRACE': '5 (Think، Reason، Analyze، Conclude، Explain)' },
             { 'البُعد': 'وقت الإعداد', 'RTF': '30 ثانية', 'CO-STAR': '2-3 دقائق', 'SPECS': '3-5 دقائق', 'TRACE': '2-3 دقائق' },
             { 'البُعد': 'الأفضل لـ', 'RTF': 'المهام الروتينية القابلة للتكرار', 'CO-STAR': 'التحكم في النبرة والجمهور', 'SPECS': 'المخططات والقيود الصارمة', 'TRACE': 'خطوات الاستدلال الصريحة' },
             { 'البُعد': 'اتساق المخرج', 'RTF': 'جيد', 'CO-STAR': 'ممتاز', 'SPECS': 'ممتاز', 'TRACE': 'جيد' },
@@ -1634,7 +1634,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'المقارنة': 'RTF مقابل CO-STAR', 'الفائز': 'CO-STAR (إذا كان الجمهور مهماً)', 'السبب': 'CO-STAR يتضمن حقول صريحة للجمهور والنبرة. RTF يُدمج النبرة في الدور أو التنسيق، مما يُصبح معقداً. إذا كانت الصوت لا يهمك، RTF أسرع.' },
             { 'المقارنة': 'RTF مقابل SPECS', 'الفائز': 'SPECS (إذا كانت قيود صارمة مطلوبة)', 'السبب': 'SPECS يتضمن حقل قيود مخصص ويتوقع أمثلة. RTF يمكنه طلب القيود في التنسيق لكنه يفتقر إلى صيغة منظمة. SPECS يفوز لـ JSON أو CSV أو البيانات المنظمة.' },
-            { 'المقارنة': 'RTF مقابل TRACE', 'الفائز': 'TRACE (إذا كان الاستدلال مهماً)', 'السبب': 'TRACE يُنمذج السبب والنتيجة صراحةً (المُحفّز → الاستجابة → الإجراء → النتيجة). RTF لا يحتوي على حقل خطوة استدلال. استخدم TRACE للمنطق المعقد، RTF للمخرج البسيط.' },
+            { 'المقارنة': 'RTF مقابل TRACE', 'الفائز': 'TRACE (إذا كان الاستدلال مهماً)', 'السبب': 'TRACE يُنمذج السبب والنتيجة صراحةً (Think → Reason → Analyze → Conclude → Explain). RTF لا يحتوي على حقل خطوة استدلال. استخدم TRACE للمنطق المعقد، RTF للمخرج البسيط.' },
             { 'المقارنة': 'RTF مقابل Chain-of-Thought', 'الفائز': 'متكاملان', 'السبب': 'RTF يُحدد الدور وتنسيق المخرج. CoT يُحسّن الاستدلال. ادمجهما: استخدم RTF لهيكلة البرومبت، وأضف "فكّر خطوة بخطوة" للرياضيات أو المنطق المعقد.' },
           ],
         },
@@ -1961,7 +1961,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Cenário': 'Conteúdo voltado ao cliente onde tom e audiência são críticos', 'Limitação do RTF': 'Sem campo explícito de Audiência ou Tom', 'Use em vez disso': 'CO-STAR (inclui Estilo, Audiência, Tom) ou CRAFT (Restrições, Papel, Audiência, Formato, Tom)' },
             { 'Cenário': 'Imposição estrita de estrutura ou schema de dados necessária', 'Limitação do RTF': 'Campo Formato pode solicitar JSON mas não oferece sintaxe de restrições', 'Use em vez disso': 'SPECS (inclui campo de Restrições explícito)' },
-            { 'Cenário': 'Raciocínio de múltiplos passos ou lógica de decisão necessária', 'Limitação do RTF': 'Sem campo de raciocínio passo a passo explícito', 'Use em vez disso': 'TRACE (inclui Gatilho, Resposta, Ação, Consequência, Avaliação)' },
+            { 'Cenário': 'Raciocínio de múltiplos passos ou lógica de decisão necessária', 'Limitação do RTF': 'Sem campo de raciocínio passo a passo explícito', 'Use em vez disso': 'TRACE (inclui Think, Reason, Analyze, Conclude, Explain)' },
             { 'Cenário': 'Fluxos de trabalho complexos com lógica condicional', 'Limitação do RTF': 'Único Papel/Tarefa/Formato por prompt', 'Use em vez disso': 'APE (Analyze, Plan, Execute) ou fluxos de trabalho multi-turno personalizados' },
           ],
         },
@@ -1977,7 +1977,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           tableFormat: true,
           columns: ['Dimensão', 'RTF', 'CO-STAR', 'SPECS', 'TRACE'],
           rows: [
-            { 'Dimensão': 'Número de campos', 'RTF': '3 (Papel, Tarefa, Formato)', 'CO-STAR': '6 (Contexto, Objetivo, Estilo, Audiência, Resposta, Tom)', 'SPECS': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'TRACE': '5 (Gatilho, Resposta, Ação, Consequência, Avaliação)' },
+            { 'Dimensão': 'Número de campos', 'RTF': '3 (Papel, Tarefa, Formato)', 'CO-STAR': '6 (Contexto, Objetivo, Estilo, Audiência, Resposta, Tom)', 'SPECS': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'TRACE': '5 (Think, Reason, Analyze, Conclude, Explain)' },
             { 'Dimensão': 'Tempo de configuração', 'RTF': '30 segundos', 'CO-STAR': '2-3 minutos', 'SPECS': '3-5 minutos', 'TRACE': '2-3 minutos' },
             { 'Dimensão': 'Melhor para', 'RTF': 'Tarefas rotineiras e repetíveis', 'CO-STAR': 'Controle de tom e audiência', 'SPECS': 'Schemas e restrições rígidas', 'TRACE': 'Passos de raciocínio explícitos' },
             { 'Dimensão': 'Consistência da saída', 'RTF': 'Boa', 'CO-STAR': 'Excelente', 'SPECS': 'Excelente', 'TRACE': 'Boa' },
@@ -1992,7 +1992,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Comparação': 'RTF vs CO-STAR', 'Vencedor': 'CO-STAR (se audiência importa)', 'Por quê': 'CO-STAR inclui campos explícitos de Audiência e Tom. RTF força o tom no Papel ou Formato, o que fica complicado. Se você não se importa com voz, RTF é mais rápido.' },
             { 'Comparação': 'RTF vs SPECS', 'Vencedor': 'SPECS (se restrições rígidas são necessárias)', 'Por quê': 'SPECS inclui um campo de Restrições dedicado e espera exemplos. RTF pode solicitar restrições no Formato mas carece de sintaxe estruturada. SPECS vence para JSON, CSV ou dados estruturados.' },
-            { 'Comparação': 'RTF vs TRACE', 'Vencedor': 'TRACE (se raciocínio importa)', 'Por quê': 'TRACE modela explicitamente causa e efeito (Gatilho → Resposta → Ação → Consequência). RTF não tem campo de passos de raciocínio. Use TRACE para lógica complexa, RTF para saída simples.' },
+            { 'Comparação': 'RTF vs TRACE', 'Vencedor': 'TRACE (se raciocínio importa)', 'Por quê': 'TRACE modela explicitamente causa e efeito (Think → Reason → Analyze → Conclude → Explain). RTF não tem campo de passos de raciocínio. Use TRACE para lógica complexa, RTF para saída simples.' },
             { 'Comparação': 'RTF vs Chain-of-Thought', 'Vencedor': 'Complementares', 'Por quê': 'RTF define papel e formato de saída. CoT melhora o raciocínio. Combine-os: use RTF para estruturar o prompt, adicione "pense passo a passo" para matemática ou lógica complexas.' },
           ],
         },

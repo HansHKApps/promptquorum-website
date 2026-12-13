@@ -802,7 +802,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         wieManSieAnwendet: {
           title: 'Wie man das CO-STAR-Framework anwendet',
           numberedItems: [
-            '**Context:** Bieten Sie relevante Hintergrundsinformationen, die das Modell benötigt. Beispiel: „Überprüfen Sie einen Pull-Request für eine React-Komponentenbibliothek. Das Projekt erzwingt TypeScript-Strikethrough-Modus, unveränderliche Zustand und nur funktionale Komponenten."',
+            '**Context:** Bieten Sie relevante Hintergrundsinformationen, die das Modell benötigt. Beispiel: „Überprüfen Sie einen Pull-Request für eine React-Komponentenbibliothek. Das Projekt erzwingt TypeScript-Strict-Modus, unveränderliche Zustand und nur funktionale Komponenten."',
             '**Objective:** Sagen Sie in einem Satz, was Sie möchten. Beispiel: „Überprüfen Sie diesen Code auf Typsicherheit und Verstöße gegen funktionale Programmierung."',
             '**Style:** Spezifizieren Sie Ton und Format. Beispiel: „Seien Sie direkt und kritisch. Geben Sie Feedback als Aufzählungsliste zurück. Verwenden Sie technische Sprache."',
             '**Tone:** Definieren Sie die Stimme und emotionalen Charakter. Beispiel: „Formal, präzise und sachlich."',
@@ -3458,8 +3458,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'CO-STAR与其他提示框架对比',
           items: [
             '**CO-STAR vs CRAFT** — CO-STAR有6个维度，更细致地分离了风格、语调和受众。CRAFT只有5个，更简洁。两者都有效，选择取决于复杂度需求。',
-            '**CO-STAR vs SPECS** — SPECS关注输出规范，CO-STAR关注提示完整性。SPECS适合需要精确输出格式的任务（代码、JSON）。CO-STAR更适合创意或多步骤任务。',
-            '**CO-STAR vs APE** — APE（Agent, Persona, Example）更简约，关注代理行为。CO-STAR更结构化，适合需要详细控制的任务。',
+            '**CO-STAR vs SPECS** — SPECS（Scope、Purpose、Examples、Constraints、Steps）面向问题解决，CO-STAR面向沟通。SPECS适合分析和解决问题的任务，CO-STAR适合内容创作和沟通任务。',
+            '**CO-STAR vs APE** — APE（Analyze、Plan、Execute）更简洁，重在让推理过程可见。CO-STAR更结构化，适合需要详细控制背景、风格和受众的任务。',
             '**CO-STAR vs RTF** — RTF（Role, Task, Format）只有3个维度，适合简单任务。CO-STAR更详细，适合复杂任务。',
           ],
         },
