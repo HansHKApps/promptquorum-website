@@ -54,7 +54,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '"Open-weight" only guarantees downloadable weights, not any specific license freedom',
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Permissive licenses like Apache 2.0 and MIT allow unrestricted commercial use of open-weight models, while some vendors attach custom licenses with usage limits.' },
+          { type: 'one-sentence', text: 'Permissive licenses like Apache 2.0 and MIT allow commercial use of open-weight models without license fees or user caps (keeping the license notices), while some vendors attach custom licenses with usage limits.' },
           { type: 'plain-terms', text: 'In plain terms: not every downloadable model is free to use commercially without conditions — always check the specific license file, not just the marketing description.' },
         ],
       },
@@ -220,7 +220,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '„Open-Weight" garantiert nur herunterladbare Gewichte, keine bestimmte Lizenzfreiheit',
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Freizügige Lizenzen wie Apache 2.0 und MIT erlauben die uneingeschränkte kommerzielle Nutzung von Open-Weight-Modellen, während manche Anbieter individuelle Lizenzen mit Nutzungsgrenzen verwenden.' },
+          { type: 'one-sentence', text: 'Freizügige Lizenzen wie Apache 2.0 und MIT erlauben die kommerzielle Nutzung von Open-Weight-Modellen ohne Lizenzgebühren und Nutzergrenzen (Lizenzhinweise sind beizubehalten), während manche Anbieter individuelle Lizenzen mit Nutzungsgrenzen verwenden.' },
           { type: 'plain-terms', text: 'Einfach gesagt: Nicht jedes herunterladbare Modell darf ohne Bedingungen kommerziell genutzt werden — prüfen Sie immer die konkrete Lizenzdatei und nicht nur die Marketingbeschreibung.' },
         ],
       },
@@ -386,7 +386,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '« Open-Weight » garantit uniquement des poids téléchargeables, pas une liberté de licence particulière',
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: "Les licences permissives comme Apache 2.0 et MIT autorisent un usage commercial illimité des modèles Open-Weight, tandis que certains éditeurs utilisent des licences personnalisées avec des limites d'utilisation." },
+          { type: 'one-sentence', text: "Les licences permissives comme Apache 2.0 et MIT autorisent l’usage commercial des modèles Open-Weight sans redevance ni plafond d’utilisateurs (en conservant les mentions de licence), tandis que certains éditeurs utilisent des licences personnalisées avec des limites d'utilisation." },
           { type: 'plain-terms', text: "En clair : tout modèle téléchargeable n'est pas forcément utilisable commercialement sans condition — vérifiez toujours le fichier de licence exact, pas seulement la description marketing." },
         ],
       },
@@ -552,7 +552,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '「Open-Weight」は重みがダウンロード可能であることのみを保証し、特定のライセンス上の自由を保証するものではありません',
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Apache 2.0やMITのような寛容なライセンスはOpen-Weightモデルの無制限な商用利用を許可しますが、一部のベンダーは利用制限を伴う独自のカスタムライセンスを採用しています。' },
+          { type: 'one-sentence', text: 'Apache 2.0やMITのような寛容なライセンスは、ライセンス表示を保持すれば、使用料やユーザー数の上限なしにOpen-Weightモデルの商用利用を認めますが、一部のベンダーは利用制限を伴う独自のカスタムライセンスを採用しています。' },
           { type: 'plain-terms', text: '簡単に言うと、ダウンロード可能なモデルすべてが無条件で商用利用できるわけではありません——マーケティング上の説明だけでなく、必ず個別のライセンスファイルを確認してください。' },
         ],
       },
@@ -718,7 +718,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '「开放权重」只保证权重可下载,不保证任何特定的许可自由度',
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Apache 2.0 和 MIT 等宽松许可证允许开放权重模型无限制商用,而部分厂商采用带使用限制的自定义许可证。' },
+          { type: 'one-sentence', text: 'Apache 2.0 和 MIT 等宽松许可证允许在保留许可声明的前提下商用开放权重模型,且无授权费和用户数上限,而部分厂商采用带使用限制的自定义许可证。' },
           { type: 'plain-terms', text: '简单来说:并非所有可下载的模型都能无条件商用——务必查看具体许可证文件,而不只是营销说明。' },
         ],
       },
@@ -884,7 +884,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '"Open-Weight" solo garantiza pesos descargables, no ninguna libertad de licencia en concreto',
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Las licencias permisivas como Apache 2.0 y MIT permiten el uso comercial sin restricciones de modelos Open-Weight, mientras que algunos proveedores usan licencias personalizadas con límites de uso.' },
+          { type: 'one-sentence', text: 'Las licencias permisivas como Apache 2.0 y MIT permiten el uso comercial de modelos Open-Weight sin cuotas de licencia ni límites de usuarios (conservando los avisos de licencia), mientras que algunos proveedores usan licencias personalizadas con límites de uso.' },
           { type: 'plain-terms', text: 'En términos simples: no todos los modelos descargables se pueden usar comercialmente sin condiciones — revisa siempre el archivo de licencia concreto, no solo la descripción de marketing.' },
         ],
       },
@@ -1050,7 +1050,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '"Open-Weight" garante apenas pesos disponíveis para download, não nenhuma liberdade de licença específica',
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Licenças permissivas como Apache 2.0 e MIT permitem uso comercial irrestrito de modelos Open-Weight, enquanto alguns fornecedores usam licenças personalizadas com limites de uso.' },
+          { type: 'one-sentence', text: 'Licenças permissivas como Apache 2.0 e MIT permitem o uso comercial de modelos Open-Weight sem taxas de licença nem limite de usuários (mantendo os avisos de licença), enquanto alguns fornecedores usam licenças personalizadas com limites de uso.' },
           { type: 'plain-terms', text: 'Em termos simples: nem todo modelo disponível para download pode ser usado comercialmente sem condições — sempre verifique o arquivo de licença específico, não apenas a descrição de marketing.' },
         ],
       },
@@ -1216,7 +1216,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '"Open-Weight" تضمن فقط أن الأوزان قابلة للتنزيل، وليس أي حرية ترخيص محددة',
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'تسمح التراخيص المتساهلة مثل Apache 2.0 وMIT بالاستخدام التجاري غير المقيّد لنماذج Open-Weight، بينما يستخدم بعض الموردين تراخيص مخصصة تتضمن حدود استخدام.' },
+          { type: 'one-sentence', text: 'تسمح التراخيص المتساهلة مثل Apache 2.0 وMIT بالاستخدام التجاري لنماذج Open-Weight دون رسوم ترخيص أو حد لعدد المستخدمين (مع الإبقاء على إشعارات الترخيص)، بينما يستخدم بعض الموردين تراخيص مخصصة تتضمن حدود استخدام.' },
           { type: 'plain-terms', text: 'بعبارة بسيطة: ليس كل نموذج قابل للتنزيل مجانيًا للاستخدام التجاري دون شروط — تحقق دائمًا من ملف الترخيص المحدد، لا من الوصف التسويقي فقط.' },
         ],
       },
@@ -1382,7 +1382,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           '"Open-Weight"는 가중치를 다운로드할 수 있다는 것만 보장하며, 특정 라이선스상의 자유를 보장하지는 않습니다',
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: 'Apache 2.0과 MIT 같은 허용적 라이선스는 Open-Weight 모델의 무제한 상업적 이용을 허용하지만, 일부 벤더는 사용 제한이 있는 맞춤형 라이선스를 사용합니다.' },
+          { type: 'one-sentence', text: 'Apache 2.0과 MIT 같은 허용적 라이선스는 라이선스 고지를 유지하면 라이선스 비용이나 사용자 수 제한 없이 Open-Weight 모델의 상업적 이용을 허용하지만, 일부 벤더는 사용 제한이 있는 맞춤형 라이선스를 사용합니다.' },
           { type: 'plain-terms', text: '쉽게 말해, 다운로드 가능한 모델이라고 해서 모두 조건 없이 상업적으로 이용할 수 있는 것은 아닙니다 — 마케팅 설명만이 아니라 항상 구체적인 라이선스 파일을 확인해야 합니다.' },
         ],
       },

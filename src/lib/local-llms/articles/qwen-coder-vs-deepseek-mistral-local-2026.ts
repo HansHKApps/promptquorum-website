@@ -15,7 +15,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     metaDescription: 'Qwen3.6 27B (77.2% SWE-bench Verified, local), DeepSeek V4 Flash (API from $0.15/1M) and Devstral Small 2 compared: cost, context, hardware, licenses.',
     heroImage: '/images/qwen-coder-deepseek-mistral-swe-bench-hero-en.webp',
     publishDate: '2026-05-16',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-10-17',
     next_seo_review_due: '2026-10-01',
     last_seo_review: '2026-08-27',
@@ -110,15 +110,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Related Reading', anchor: '#related-reading' },
       { label: 'FAQ', anchor: '#faq' },
     ],
-    comparisonTable: {
-      columns: ['Model', 'SWE-bench Verified', 'Deployment', 'Context', 'Input Cost ($/1M)', 'Download (local)'],
-      rows: [
-        { Model: 'Qwen3.6 27B', 'SWE-bench Verified': '77.2% (Qwen)', Deployment: 'Local (Ollama)', Context: '256K', 'Input Cost ($/1M)': '$0 after hardware', 'Download (local)': '18–19 GB' },
-        { Model: 'DeepSeek V4 Flash', 'SWE-bench Verified': '78.6% (High mode)', Deployment: 'Cloud API', Context: '1M', 'Input Cost ($/1M)': '$0.15–0.30', 'Download (local)': 'N/A (284B MoE)' },
-        { Model: 'Devstral Small 2 24B', 'SWE-bench Verified': '65.8%', Deployment: 'Local (Ollama)', Context: '384K', 'Input Cost ($/1M)': '$0 after hardware', 'Download (local)': '15 GB' },
-        { Model: 'Codestral 22B', 'SWE-bench Verified': 'Not published', Deployment: 'Local (Ollama)', Context: '32K', 'Input Cost ($/1M)': '$0 after hardware', 'Download (local)': '13 GB' },
-      ],
-    },
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -143,6 +134,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { type: 'one-sentence', text: 'Qwen3.6 27B reports 77.2% on SWE-bench Verified and runs locally from an 18–19 GB download.' },
           { type: 'plain-terms', text: 'SWE-bench Verified tests whether an AI can resolve real GitHub issues in open-source projects such as Django, Flask and scikit-learn. A score of 77.2% means the model resolved about 77 of every 100 test issues, measured with the vendor\'s own agent setup.' },
         ],
+        columns: [
+'Model',
+'SWE-bench Verified',
+'Deployment',
+'Context',
+'Input Cost ($/1M)',
+'Download (local)'],
+        rows: [
+{ Model: 'Qwen3.6 27B', 'SWE-bench Verified': '77.2% (Qwen)', Deployment: 'Local (Ollama)', Context: '256K', 'Input Cost ($/1M)': '$0 after hardware', 'Download (local)': '18–19 GB' },
+{ Model: 'DeepSeek V4 Flash', 'SWE-bench Verified': '78.6% (High mode)', Deployment: 'Cloud API', Context: '1M', 'Input Cost ($/1M)': '$0.15–0.30', 'Download (local)': 'N/A (284B MoE)' },
+{ Model: 'Devstral Small 2 24B', 'SWE-bench Verified': '65.8%', Deployment: 'Local (Ollama)', Context: '384K', 'Input Cost ($/1M)': '$0 after hardware', 'Download (local)': '15 GB' },
+{ Model: 'Codestral 22B', 'SWE-bench Verified': 'Not published', Deployment: 'Local (Ollama)', Context: '32K', 'Input Cost ($/1M)': '$0 after hardware', 'Download (local)': '13 GB' }],
       },
       benchmarkTable: {
         id: 'benchmark-table',
@@ -308,7 +311,7 @@ DEEPSEEK_MODEL=deepseek-flash
       metaDescription: 'Qwen3.6 27B (77,2 % SWE-bench Verified, lokal), DeepSeek V4 Flash (API ab 0,15 $/1 Mio.) und Devstral Small 2: Kosten, Kontext, Hardware, Lizenzen.',
       heroImage: '/images/qwen-coder-deepseek-mistral-swe-bench-hero-de.webp',
       publishDate: '2026-05-16',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-13',
       readTime: '9 min Lesezeit',
       educationalLevel: 'Intermediate',
       audience: 'Softwareentwickler, die ein lokales Coding-LLM für ihren täglichen Entwicklungsworkflow auswählen',
@@ -326,15 +329,6 @@ DEEPSEEK_MODEL=deepseek-flash
         { label: 'Weiterführende Artikel', anchor: '#related-reading' },
         { label: 'FAQ', anchor: '#faq' },
       ],
-      comparisonTable: {
-        columns: ['Modell', 'SWE-bench Verified', 'Betrieb', 'Kontext', 'Input-Kosten ($/1M)', 'Download (lokal)'],
-        rows: [
-          { Modell: 'Qwen3.6 27B', 'SWE-bench Verified': '77,2 % (Qwen)', Betrieb: 'Lokal (Ollama)', Kontext: '256K', 'Input-Kosten ($/1M)': '0 $ nach Hardware', 'Download (lokal)': '18–19 GB' },
-          { Modell: 'DeepSeek V4 Flash', 'SWE-bench Verified': '78,6 % (High-Modus)', Betrieb: 'Cloud-API', Kontext: '1M', 'Input-Kosten ($/1M)': '0,15–0,30 $', 'Download (lokal)': 'k. A. (MoE 284B)' },
-          { Modell: 'Devstral Small 2 24B', 'SWE-bench Verified': '65,8 %', Betrieb: 'Lokal (Ollama)', Kontext: '384K', 'Input-Kosten ($/1M)': '0 $ nach Hardware', 'Download (lokal)': '15 GB' },
-          { Modell: 'Codestral 22B', 'SWE-bench Verified': 'Nicht veröffentlicht', Betrieb: 'Lokal (Ollama)', Kontext: '32K', 'Input-Kosten ($/1M)': '0 $ nach Hardware', 'Download (lokal)': '13 GB' },
-        ],
-      },
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -359,6 +353,18 @@ DEEPSEEK_MODEL=deepseek-flash
             { type: 'one-sentence', text: 'Qwen3.6 27B gibt 77,2 % auf SWE-bench Verified an und läuft lokal mit einem Download von 18–19 GB.' },
             { type: 'plain-terms', text: 'SWE-bench Verified prüft, ob eine KI echte GitHub-Issues in Open-Source-Projekten wie Django, Flask und scikit-learn lösen kann. 77,2 % bedeutet: Das Modell löste etwa 77 von 100 Testaufgaben, gemessen mit dem eigenen Agenten-Aufbau des Herstellers.' },
           ],
+        columns: [
+'Modell',
+'SWE-bench Verified',
+'Betrieb',
+'Kontext',
+'Input-Kosten ($/1M)',
+'Download (lokal)'],
+        rows: [
+{ Modell: 'Qwen3.6 27B', 'SWE-bench Verified': '77,2 % (Qwen)', Betrieb: 'Lokal (Ollama)', Kontext: '256K', 'Input-Kosten ($/1M)': '0 $ nach Hardware', 'Download (lokal)': '18–19 GB' },
+{ Modell: 'DeepSeek V4 Flash', 'SWE-bench Verified': '78,6 % (High-Modus)', Betrieb: 'Cloud-API', Kontext: '1M', 'Input-Kosten ($/1M)': '0,15–0,30 $', 'Download (lokal)': 'k. A. (MoE 284B)' },
+{ Modell: 'Devstral Small 2 24B', 'SWE-bench Verified': '65,8 %', Betrieb: 'Lokal (Ollama)', Kontext: '384K', 'Input-Kosten ($/1M)': '0 $ nach Hardware', 'Download (lokal)': '15 GB' },
+{ Modell: 'Codestral 22B', 'SWE-bench Verified': 'Nicht veröffentlicht', Betrieb: 'Lokal (Ollama)', Kontext: '32K', 'Input-Kosten ($/1M)': '0 $ nach Hardware', 'Download (lokal)': '13 GB' }],
         },
         benchmarkTable: {
           id: 'benchmark-table',
@@ -524,7 +530,7 @@ DEEPSEEK_MODEL=deepseek-flash
     metaDescription: 'Qwen3.6 27B (77,2 % SWE-bench Verified, local), DeepSeek V4 Flash (API dès 0,15 $/1M) et Devstral Small 2 comparés : coût, contexte, matériel, licences.',
     heroImage: '/images/qwen-coder-deepseek-mistral-swe-bench-hero-fr.webp',
     publishDate: '2026-05-16',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '9 min de lecture',
     educationalLevel: 'Intermediate',
     audience: 'Développeurs logiciel choisissant un LLM de code local pour leurs workflows de développement quotidien',
@@ -542,15 +548,6 @@ DEEPSEEK_MODEL=deepseek-flash
       { label: 'Lectures complémentaires', anchor: '#related-reading' },
       { label: 'FAQ', anchor: '#faq' },
     ],
-    comparisonTable: {
-      columns: ['Modèle', 'SWE-bench Verified', 'Déploiement', 'Contexte', 'Coût entrée ($/1M)', 'Téléchargement (local)'],
-      rows: [
-        { 'Modèle': 'Qwen3.6 27B', 'SWE-bench Verified': '77,2 % (Qwen)', 'Déploiement': 'Local (Ollama)', Contexte: '256K', 'Coût entrée ($/1M)': '0 $ après achat', 'Téléchargement (local)': '18–19 Go' },
-        { 'Modèle': 'DeepSeek V4 Flash', 'SWE-bench Verified': '78,6 % (mode High)', 'Déploiement': 'API cloud', Contexte: '1M', 'Coût entrée ($/1M)': '0,15–0,30 $', 'Téléchargement (local)': 'N/A (MoE 284B)' },
-        { 'Modèle': 'Devstral Small 2 24B', 'SWE-bench Verified': '65,8 %', 'Déploiement': 'Local (Ollama)', Contexte: '384K', 'Coût entrée ($/1M)': '0 $ après achat', 'Téléchargement (local)': '15 Go' },
-        { 'Modèle': 'Codestral 22B', 'SWE-bench Verified': 'Non publié', 'Déploiement': 'Local (Ollama)', Contexte: '32K', 'Coût entrée ($/1M)': '0 $ après achat', 'Téléchargement (local)': '13 Go' },
-      ],
-    },
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -575,6 +572,18 @@ DEEPSEEK_MODEL=deepseek-flash
           { type: 'one-sentence', text: 'Qwen3.6 27B annonce 77,2 % sur SWE-bench Verified et tourne en local avec un téléchargement de 18–19 Go.' },
           { type: 'plain-terms', text: 'SWE-bench Verified teste si une IA peut résoudre de vraies issues GitHub de projets open source comme Django, Flask et scikit-learn. Un score de 77,2 % signifie que le modèle a résolu environ 77 tâches de test sur 100, mesuré avec le dispositif d\'agent de l\'éditeur.' },
         ],
+        columns: [
+'Modèle',
+'SWE-bench Verified',
+'Déploiement',
+'Contexte',
+'Coût entrée ($/1M)',
+'Téléchargement (local)'],
+        rows: [
+{ 'Modèle': 'Qwen3.6 27B', 'SWE-bench Verified': '77,2 % (Qwen)', 'Déploiement': 'Local (Ollama)', Contexte: '256K', 'Coût entrée ($/1M)': '0 $ après achat', 'Téléchargement (local)': '18–19 Go' },
+{ 'Modèle': 'DeepSeek V4 Flash', 'SWE-bench Verified': '78,6 % (mode High)', 'Déploiement': 'API cloud', Contexte: '1M', 'Coût entrée ($/1M)': '0,15–0,30 $', 'Téléchargement (local)': 'N/A (MoE 284B)' },
+{ 'Modèle': 'Devstral Small 2 24B', 'SWE-bench Verified': '65,8 %', 'Déploiement': 'Local (Ollama)', Contexte: '384K', 'Coût entrée ($/1M)': '0 $ après achat', 'Téléchargement (local)': '15 Go' },
+{ 'Modèle': 'Codestral 22B', 'SWE-bench Verified': 'Non publié', 'Déploiement': 'Local (Ollama)', Contexte: '32K', 'Coût entrée ($/1M)': '0 $ après achat', 'Téléchargement (local)': '13 Go' }],
       },
       benchmarkTable: {
         id: 'benchmark-table',
@@ -740,7 +749,7 @@ DEEPSEEK_MODEL=deepseek-flash
       metaDescription: 'Qwen3.6 27B（SWE-bench Verified 77.2%）、DeepSeek V4 Flash（API $0.15/1M〜）、Devstral Small 2を比較：コスト、コンテキスト、ライセンス。',
       heroImage: '/images/qwen-coder-deepseek-mistral-swe-bench-hero-ja.webp',
       publishDate: '2026-05-16',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-13',
       readTime: '9分で読めます',
       educationalLevel: 'Intermediate',
       audience: '日常の開発ワークフロー向けにローカルのコーディングLLMを選ぶソフトウェア開発者',
@@ -758,15 +767,6 @@ DEEPSEEK_MODEL=deepseek-flash
         { label: '関連記事', anchor: '#related-reading' },
         { label: 'FAQ', anchor: '#faq' },
       ],
-      comparisonTable: {
-        columns: ['モデル', 'SWE-bench Verified', '提供形態', 'コンテキスト', '入力コスト ($/1M)', 'ダウンロード（ローカル）'],
-        rows: [
-          { 'モデル': 'Qwen3.6 27B', 'SWE-bench Verified': '77.2%（Qwen）', '提供形態': 'ローカル（Ollama）', 'コンテキスト': '256K', '入力コスト ($/1M)': 'ハードウェア後 $0', 'ダウンロード（ローカル）': '18～19 GB' },
-          { 'モデル': 'DeepSeek V4 Flash', 'SWE-bench Verified': '78.6%（Highモード）', '提供形態': 'クラウドAPI', 'コンテキスト': '1M', '入力コスト ($/1M)': '$0.15～0.30', 'ダウンロード（ローカル）': '該当なし（MoE 284B）' },
-          { 'モデル': 'Devstral Small 2 24B', 'SWE-bench Verified': '65.8%', '提供形態': 'ローカル（Ollama）', 'コンテキスト': '384K', '入力コスト ($/1M)': 'ハードウェア後 $0', 'ダウンロード（ローカル）': '15 GB' },
-          { 'モデル': 'Codestral 22B', 'SWE-bench Verified': '未公開', '提供形態': 'ローカル（Ollama）', 'コンテキスト': '32K', '入力コスト ($/1M)': 'ハードウェア後 $0', 'ダウンロード（ローカル）': '13 GB' },
-        ],
-      },
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -791,6 +791,18 @@ DEEPSEEK_MODEL=deepseek-flash
             { type: 'one-sentence', text: 'Qwen3.6 27BはSWE-bench Verifiedで77.2%と公表され、18～19 GBのダウンロードでローカル実行できます。' },
             { type: 'plain-terms', text: 'SWE-bench Verifiedは、AIがDjango、Flask、scikit-learnなど実在のオープンソースプロジェクトのGitHub issueを解決できるかを測ります。77.2%は、ベンダー独自のエージェント環境で測定した場合、テスト課題100件のうち約77件を解決したという意味です。' },
           ],
+        columns: [
+'モデル',
+'SWE-bench Verified',
+'提供形態',
+'コンテキスト',
+'入力コスト ($/1M)',
+'ダウンロード（ローカル）'],
+        rows: [
+{ 'モデル': 'Qwen3.6 27B', 'SWE-bench Verified': '77.2%（Qwen）', '提供形態': 'ローカル（Ollama）', 'コンテキスト': '256K', '入力コスト ($/1M)': 'ハードウェア後 $0', 'ダウンロード（ローカル）': '18～19 GB' },
+{ 'モデル': 'DeepSeek V4 Flash', 'SWE-bench Verified': '78.6%（Highモード）', '提供形態': 'クラウドAPI', 'コンテキスト': '1M', '入力コスト ($/1M)': '$0.15～0.30', 'ダウンロード（ローカル）': '該当なし（MoE 284B）' },
+{ 'モデル': 'Devstral Small 2 24B', 'SWE-bench Verified': '65.8%', '提供形態': 'ローカル（Ollama）', 'コンテキスト': '384K', '入力コスト ($/1M)': 'ハードウェア後 $0', 'ダウンロード（ローカル）': '15 GB' },
+{ 'モデル': 'Codestral 22B', 'SWE-bench Verified': '未公開', '提供形態': 'ローカル（Ollama）', 'コンテキスト': '32K', '入力コスト ($/1M)': 'ハードウェア後 $0', 'ダウンロード（ローカル）': '13 GB' }],
         },
         benchmarkTable: {
           id: 'benchmark-table',
@@ -956,7 +968,7 @@ DEEPSEEK_MODEL=deepseek-flash
       metaDescription: '对比 Qwen3.6 27B（SWE-bench Verified 77.2%）、DeepSeek V4 Flash（API $0.15/百万起）与 Devstral Small 2：成本、上下文、许可证。',
       heroImage: '/images/qwen-coder-deepseek-mistral-swe-bench-hero-zh.webp',
       publishDate: '2026-05-16',
-      dateModified: '2026-11-06',
+      dateModified: '2026-12-13',
       readTime: '9分钟阅读',
       educationalLevel: 'Intermediate',
       audience: '为日常开发工作流选择本地编程 LLM 的软件开发者',
@@ -974,15 +986,6 @@ DEEPSEEK_MODEL=deepseek-flash
         { label: '相关阅读', anchor: '#related-reading' },
         { label: '常见问题', anchor: '#faq' },
       ],
-      comparisonTable: {
-        columns: ['模型', 'SWE-bench Verified', '部署方式', '上下文', '输入成本 ($/1M)', '下载（本地）'],
-        rows: [
-          { '模型': 'Qwen3.6 27B', 'SWE-bench Verified': '77.2%（Qwen）', '部署方式': '本地（Ollama）', '上下文': '256K', '输入成本 ($/1M)': '购买硬件后 $0', '下载（本地）': '18–19 GB' },
-          { '模型': 'DeepSeek V4 Flash', 'SWE-bench Verified': '78.6%（High 模式）', '部署方式': '云 API', '上下文': '1M', '输入成本 ($/1M)': '$0.15–0.30', '下载（本地）': '不适用（MoE 284B）' },
-          { '模型': 'Devstral Small 2 24B', 'SWE-bench Verified': '65.8%', '部署方式': '本地（Ollama）', '上下文': '384K', '输入成本 ($/1M)': '购买硬件后 $0', '下载（本地）': '15 GB' },
-          { '模型': 'Codestral 22B', 'SWE-bench Verified': '未公布', '部署方式': '本地（Ollama）', '上下文': '32K', '输入成本 ($/1M)': '购买硬件后 $0', '下载（本地）': '13 GB' },
-        ],
-      },
       sections: {
         tldr: {
           id: 'key-takeaways',
@@ -1007,6 +1010,18 @@ DEEPSEEK_MODEL=deepseek-flash
             { type: 'one-sentence', text: 'Qwen3.6 27B 公布的 SWE-bench Verified 得分为 77.2%，以 18–19 GB 的下载量在本地运行。' },
             { type: 'plain-terms', text: 'SWE-bench Verified 测试 AI 能否解决 Django、Flask、scikit-learn 等真实开源项目中的 GitHub issue。77.2% 表示在厂商自己的智能体环境下，模型解决了约 77% 的测试任务。' },
           ],
+        columns: [
+'模型',
+'SWE-bench Verified',
+'部署方式',
+'上下文',
+'输入成本 ($/1M)',
+'下载（本地）'],
+        rows: [
+{ '模型': 'Qwen3.6 27B', 'SWE-bench Verified': '77.2%（Qwen）', '部署方式': '本地（Ollama）', '上下文': '256K', '输入成本 ($/1M)': '购买硬件后 $0', '下载（本地）': '18–19 GB' },
+{ '模型': 'DeepSeek V4 Flash', 'SWE-bench Verified': '78.6%（High 模式）', '部署方式': '云 API', '上下文': '1M', '输入成本 ($/1M)': '$0.15–0.30', '下载（本地）': '不适用（MoE 284B）' },
+{ '模型': 'Devstral Small 2 24B', 'SWE-bench Verified': '65.8%', '部署方式': '本地（Ollama）', '上下文': '384K', '输入成本 ($/1M)': '购买硬件后 $0', '下载（本地）': '15 GB' },
+{ '模型': 'Codestral 22B', 'SWE-bench Verified': '未公布', '部署方式': '本地（Ollama）', '上下文': '32K', '输入成本 ($/1M)': '购买硬件后 $0', '下载（本地）': '13 GB' }],
         },
         benchmarkTable: {
           id: 'benchmark-table',
@@ -1172,7 +1187,7 @@ DEEPSEEK_MODEL=deepseek-flash
     metaDescription: 'Qwen3.6 27B (77,2 % SWE-bench Verified, local), DeepSeek V4 Flash (API desde 0,15 $/1M) y Devstral Small 2: coste, contexto, hardware, licencias.',
     heroImage: '/images/qwen-coder-deepseek-mistral-swe-bench-hero-es.webp',
     publishDate: '2026-05-16',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '9 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Desarrolladores de software eligiendo un LLM local de código para sus flujos de trabajo diarios',
@@ -1190,15 +1205,6 @@ DEEPSEEK_MODEL=deepseek-flash
       { label: 'Lecturas relacionadas', anchor: '#related-reading' },
       { label: 'FAQ', anchor: '#faq' },
     ],
-    comparisonTable: {
-      columns: ['Modelo', 'SWE-bench Verified', 'Despliegue', 'Contexto', 'Coste entrada ($/1M)', 'Descarga (local)'],
-      rows: [
-        { Modelo: 'Qwen3.6 27B', 'SWE-bench Verified': '77,2 % (Qwen)', Despliegue: 'Local (Ollama)', Contexto: '256K', 'Coste entrada ($/1M)': '0 $ tras hardware', 'Descarga (local)': '18–19 GB' },
-        { Modelo: 'DeepSeek V4 Flash', 'SWE-bench Verified': '78,6 % (modo High)', Despliegue: 'API cloud', Contexto: '1M', 'Coste entrada ($/1M)': '0,15–0,30 $', 'Descarga (local)': 'N/A (MoE 284B)' },
-        { Modelo: 'Devstral Small 2 24B', 'SWE-bench Verified': '65,8 %', Despliegue: 'Local (Ollama)', Contexto: '384K', 'Coste entrada ($/1M)': '0 $ tras hardware', 'Descarga (local)': '15 GB' },
-        { Modelo: 'Codestral 22B', 'SWE-bench Verified': 'No publicado', Despliegue: 'Local (Ollama)', Contexto: '32K', 'Coste entrada ($/1M)': '0 $ tras hardware', 'Descarga (local)': '13 GB' },
-      ],
-    },
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -1223,6 +1229,18 @@ DEEPSEEK_MODEL=deepseek-flash
           { type: 'one-sentence', text: 'Qwen3.6 27B informa un 77,2 % en SWE-bench Verified y se ejecuta en local desde una descarga de 18–19 GB.' },
           { type: 'plain-terms', text: 'SWE-bench Verified prueba si una IA puede resolver issues reales de GitHub en proyectos de código abierto como Django, Flask y scikit-learn. Una puntuación del 77,2 % significa que el modelo resolvió unas 77 de cada 100 tareas de prueba, medido con el andamiaje de agente del propio fabricante.' },
         ],
+        columns: [
+'Modelo',
+'SWE-bench Verified',
+'Despliegue',
+'Contexto',
+'Coste entrada ($/1M)',
+'Descarga (local)'],
+        rows: [
+{ Modelo: 'Qwen3.6 27B', 'SWE-bench Verified': '77,2 % (Qwen)', Despliegue: 'Local (Ollama)', Contexto: '256K', 'Coste entrada ($/1M)': '0 $ tras hardware', 'Descarga (local)': '18–19 GB' },
+{ Modelo: 'DeepSeek V4 Flash', 'SWE-bench Verified': '78,6 % (modo High)', Despliegue: 'API cloud', Contexto: '1M', 'Coste entrada ($/1M)': '0,15–0,30 $', 'Descarga (local)': 'N/A (MoE 284B)' },
+{ Modelo: 'Devstral Small 2 24B', 'SWE-bench Verified': '65,8 %', Despliegue: 'Local (Ollama)', Contexto: '384K', 'Coste entrada ($/1M)': '0 $ tras hardware', 'Descarga (local)': '15 GB' },
+{ Modelo: 'Codestral 22B', 'SWE-bench Verified': 'No publicado', Despliegue: 'Local (Ollama)', Contexto: '32K', 'Coste entrada ($/1M)': '0 $ tras hardware', 'Descarga (local)': '13 GB' }],
       },
       benchmarkTable: {
         id: 'benchmark-table',
@@ -1388,7 +1406,7 @@ DEEPSEEK_MODEL=deepseek-flash
     metaDescription: 'مقارنة Qwen3.6 27B (77.2% في SWE-bench Verified، محلي) وDeepSeek V4 Flash (API من 0.15 دولار/مليون) وDevstral Small 2: التكلفة والسياق والعتاد والتراخيص.',
     heroImage: '/images/qwen-coder-deepseek-mistral-swe-bench-hero-ar.webp',
     publishDate: '2026-05-16',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '9 دقائق قراءة',
     educationalLevel: 'Intermediate',
     audience: 'مطورو البرمجيات الذين يختارون نموذج LLM محلي للكود لسير عملهم اليومي',
@@ -1406,15 +1424,6 @@ DEEPSEEK_MODEL=deepseek-flash
       { label: 'قراءات ذات صلة', anchor: '#related-reading' },
       { label: 'الأسئلة الشائعة', anchor: '#faq' },
     ],
-    comparisonTable: {
-      columns: ['النموذج', 'SWE-bench Verified', 'النشر', 'السياق', 'تكلفة الإدخال ($/1M)', 'التنزيل (محلي)'],
-      rows: [
-        { 'النموذج': 'Qwen3.6 27B', 'SWE-bench Verified': '77.2% (Qwen)', 'النشر': 'محلي (Ollama)', 'السياق': '256K', 'تكلفة الإدخال ($/1M)': '0 دولار بعد العتاد', 'التنزيل (محلي)': '18–19 GB' },
-        { 'النموذج': 'DeepSeek V4 Flash', 'SWE-bench Verified': '78.6% (وضع High)', 'النشر': 'API سحابية', 'السياق': '1M', 'تكلفة الإدخال ($/1M)': '0.15–0.30 دولار', 'التنزيل (محلي)': 'غير متاح (MoE ‏284B)' },
-        { 'النموذج': 'Devstral Small 2 24B', 'SWE-bench Verified': '65.8%', 'النشر': 'محلي (Ollama)', 'السياق': '384K', 'تكلفة الإدخال ($/1M)': '0 دولار بعد العتاد', 'التنزيل (محلي)': '15 GB' },
-        { 'النموذج': 'Codestral 22B', 'SWE-bench Verified': 'غير منشور', 'النشر': 'محلي (Ollama)', 'السياق': '32K', 'تكلفة الإدخال ($/1M)': '0 دولار بعد العتاد', 'التنزيل (محلي)': '13 GB' },
-      ],
-    },
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -1439,6 +1448,18 @@ DEEPSEEK_MODEL=deepseek-flash
           { type: 'one-sentence', text: 'يُعلن Qwen3.6 27B عن 77.2% في SWE-bench Verified ويعمل محليًا من تنزيل بحجم 18–19 GB.' },
           { type: 'plain-terms', text: 'يختبر SWE-bench Verified ما إذا كان الذكاء الاصطناعي قادرًا على حل مشكلات GitHub حقيقية في مشاريع مفتوحة المصدر مثل Django وFlask وscikit-learn. تعني درجة 77.2% أن النموذج حلّ نحو 77 من كل 100 مهمة اختبار، مقيسة بإطار الوكيل الخاص بالجهة المطوّرة.' },
         ],
+        columns: [
+'النموذج',
+'SWE-bench Verified',
+'النشر',
+'السياق',
+'تكلفة الإدخال ($/1M)',
+'التنزيل (محلي)'],
+        rows: [
+{ 'النموذج': 'Qwen3.6 27B', 'SWE-bench Verified': '77.2% (Qwen)', 'النشر': 'محلي (Ollama)', 'السياق': '256K', 'تكلفة الإدخال ($/1M)': '0 دولار بعد العتاد', 'التنزيل (محلي)': '18–19 GB' },
+{ 'النموذج': 'DeepSeek V4 Flash', 'SWE-bench Verified': '78.6% (وضع High)', 'النشر': 'API سحابية', 'السياق': '1M', 'تكلفة الإدخال ($/1M)': '0.15–0.30 دولار', 'التنزيل (محلي)': 'غير متاح (MoE ‏284B)' },
+{ 'النموذج': 'Devstral Small 2 24B', 'SWE-bench Verified': '65.8%', 'النشر': 'محلي (Ollama)', 'السياق': '384K', 'تكلفة الإدخال ($/1M)': '0 دولار بعد العتاد', 'التنزيل (محلي)': '15 GB' },
+{ 'النموذج': 'Codestral 22B', 'SWE-bench Verified': 'غير منشور', 'النشر': 'محلي (Ollama)', 'السياق': '32K', 'تكلفة الإدخال ($/1M)': '0 دولار بعد العتاد', 'التنزيل (محلي)': '13 GB' }],
       },
       benchmarkTable: {
         id: 'benchmark-table',
@@ -1605,7 +1626,7 @@ DEEPSEEK_MODEL=deepseek-flash
     metaDescription: 'Qwen3.6 27B (77,2% SWE-bench Verified, local), DeepSeek V4 Flash (API desde US$ 0,15/1M) e Devstral Small 2: custo, contexto, hardware, licenças.',
     heroImage: '/images/qwen-coder-deepseek-mistral-swe-bench-hero-pt.webp',
     publishDate: '2026-05-16',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '9 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Desenvolvedores de software que escolhem um LLM local de código para seus fluxos de trabalho diários',
@@ -1637,15 +1658,6 @@ DEEPSEEK_MODEL=deepseek-flash
       { label: 'Leituras relacionadas', anchor: '#related-reading' },
       { label: 'Perguntas frequentes', anchor: '#faq' },
     ],
-    comparisonTable: {
-      columns: ['Modelo', 'SWE-bench Verified', 'Implantação', 'Contexto', 'Custo de entrada ($/1M)', 'Download (local)'],
-      rows: [
-        { Modelo: 'Qwen3.6 27B', 'SWE-bench Verified': '77,2% (Qwen)', 'Implantação': 'Local (Ollama)', Contexto: '256K', 'Custo de entrada ($/1M)': 'US$ 0 após hardware', 'Download (local)': '18–19 GB' },
-        { Modelo: 'DeepSeek V4 Flash', 'SWE-bench Verified': '78,6% (modo High)', 'Implantação': 'API na nuvem', Contexto: '1M', 'Custo de entrada ($/1M)': 'US$ 0,15–0,30', 'Download (local)': 'N/A (MoE 284B)' },
-        { Modelo: 'Devstral Small 2 24B', 'SWE-bench Verified': '65,8%', 'Implantação': 'Local (Ollama)', Contexto: '384K', 'Custo de entrada ($/1M)': 'US$ 0 após hardware', 'Download (local)': '15 GB' },
-        { Modelo: 'Codestral 22B', 'SWE-bench Verified': 'Não publicado', 'Implantação': 'Local (Ollama)', Contexto: '32K', 'Custo de entrada ($/1M)': 'US$ 0 após hardware', 'Download (local)': '13 GB' },
-      ],
-    },
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -1670,6 +1682,18 @@ DEEPSEEK_MODEL=deepseek-flash
           { type: 'one-sentence', text: 'O Qwen3.6 27B informa 77,2% no SWE-bench Verified e roda localmente a partir de um download de 18–19 GB.' },
           { type: 'plain-terms', text: 'O SWE-bench Verified testa se uma IA consegue resolver issues reais do GitHub em projetos de código aberto como Django, Flask e scikit-learn. Uma pontuação de 77,2% significa que o modelo resolveu cerca de 77 de cada 100 tarefas de teste, medido com o arcabouço de agente do próprio fabricante.' },
         ],
+        columns: [
+'Modelo',
+'SWE-bench Verified',
+'Implantação',
+'Contexto',
+'Custo de entrada ($/1M)',
+'Download (local)'],
+        rows: [
+{ Modelo: 'Qwen3.6 27B', 'SWE-bench Verified': '77,2% (Qwen)', 'Implantação': 'Local (Ollama)', Contexto: '256K', 'Custo de entrada ($/1M)': 'US$ 0 após hardware', 'Download (local)': '18–19 GB' },
+{ Modelo: 'DeepSeek V4 Flash', 'SWE-bench Verified': '78,6% (modo High)', 'Implantação': 'API na nuvem', Contexto: '1M', 'Custo de entrada ($/1M)': 'US$ 0,15–0,30', 'Download (local)': 'N/A (MoE 284B)' },
+{ Modelo: 'Devstral Small 2 24B', 'SWE-bench Verified': '65,8%', 'Implantação': 'Local (Ollama)', Contexto: '384K', 'Custo de entrada ($/1M)': 'US$ 0 após hardware', 'Download (local)': '15 GB' },
+{ Modelo: 'Codestral 22B', 'SWE-bench Verified': 'Não publicado', 'Implantação': 'Local (Ollama)', Contexto: '32K', 'Custo de entrada ($/1M)': 'US$ 0 após hardware', 'Download (local)': '13 GB' }],
       },
       benchmarkTable: {
         id: 'benchmark-table',
@@ -1835,7 +1859,7 @@ DEEPSEEK_MODEL=deepseek-flash
     metaDescription: 'Qwen3.6 27B(SWE-bench Verified 77.2%), DeepSeek V4 Flash(API $0.15/1M~), Devstral Small 2 비교: 비용, 컨텍스트, 라이선스.',
     heroImage: '/images/qwen-coder-deepseek-mistral-swe-bench-hero-ko.webp',
     publishDate: '2026-05-16',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '9분 읽기',
     educationalLevel: 'Intermediate',
     audience: '일상적인 개발 워크플로우에서 사용할 로컬 코딩 LLM을 선택하는 소프트웨어 개발자',
@@ -1867,15 +1891,6 @@ DEEPSEEK_MODEL=deepseek-flash
       { label: '관련 자료', anchor: '#related-reading' },
       { label: '자주 묻는 질문', anchor: '#faq' },
     ],
-    comparisonTable: {
-      columns: ['모델', 'SWE-bench Verified', '배포 방식', '컨텍스트', '입력 비용 ($/1M)', '다운로드 (로컬)'],
-      rows: [
-        { '모델': 'Qwen3.6 27B', 'SWE-bench Verified': '77.2% (Qwen)', '배포 방식': '로컬 (Ollama)', '컨텍스트': '256K', '입력 비용 ($/1M)': '하드웨어 후 $0', '다운로드 (로컬)': '18–19 GB' },
-        { '모델': 'DeepSeek V4 Flash', 'SWE-bench Verified': '78.6% (High 모드)', '배포 방식': '클라우드 API', '컨텍스트': '1M', '입력 비용 ($/1M)': '$0.15–0.30', '다운로드 (로컬)': '해당 없음 (MoE 284B)' },
-        { '모델': 'Devstral Small 2 24B', 'SWE-bench Verified': '65.8%', '배포 방식': '로컬 (Ollama)', '컨텍스트': '384K', '입력 비용 ($/1M)': '하드웨어 후 $0', '다운로드 (로컬)': '15 GB' },
-        { '모델': 'Codestral 22B', 'SWE-bench Verified': '미공개', '배포 방식': '로컬 (Ollama)', '컨텍스트': '32K', '입력 비용 ($/1M)': '하드웨어 후 $0', '다운로드 (로컬)': '13 GB' },
-      ],
-    },
     sections: {
       tldr: {
         id: 'key-takeaways',
@@ -1900,6 +1915,18 @@ DEEPSEEK_MODEL=deepseek-flash
           { type: 'one-sentence', text: 'Qwen3.6 27B는 SWE-bench Verified 77.2%를 보고했으며 18–19 GB 다운로드로 로컬 실행됩니다.' },
           { type: 'plain-terms', text: 'SWE-bench Verified는 AI가 Django, Flask, scikit-learn 같은 오픈소스 프로젝트의 실제 GitHub 이슈를 해결할 수 있는지 시험합니다. 77.2%는 벤더 자체 에이전트 환경으로 측정했을 때 테스트 과제 100개 중 약 77개를 해결했다는 뜻입니다.' },
         ],
+        columns: [
+'모델',
+'SWE-bench Verified',
+'배포 방식',
+'컨텍스트',
+'입력 비용 ($/1M)',
+'다운로드 (로컬)'],
+        rows: [
+{ '모델': 'Qwen3.6 27B', 'SWE-bench Verified': '77.2% (Qwen)', '배포 방식': '로컬 (Ollama)', '컨텍스트': '256K', '입력 비용 ($/1M)': '하드웨어 후 $0', '다운로드 (로컬)': '18–19 GB' },
+{ '모델': 'DeepSeek V4 Flash', 'SWE-bench Verified': '78.6% (High 모드)', '배포 방식': '클라우드 API', '컨텍스트': '1M', '입력 비용 ($/1M)': '$0.15–0.30', '다운로드 (로컬)': '해당 없음 (MoE 284B)' },
+{ '모델': 'Devstral Small 2 24B', 'SWE-bench Verified': '65.8%', '배포 방식': '로컬 (Ollama)', '컨텍스트': '384K', '입력 비용 ($/1M)': '하드웨어 후 $0', '다운로드 (로컬)': '15 GB' },
+{ '모델': 'Codestral 22B', 'SWE-bench Verified': '미공개', '배포 방식': '로컬 (Ollama)', '컨텍스트': '32K', '입력 비용 ($/1M)': '하드웨어 후 $0', '다운로드 (로컬)': '13 GB' }],
       },
       benchmarkTable: {
         id: 'benchmark-table',

@@ -13,7 +13,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'DeepSeek-R1 Distill VRAM Cheatsheet 2026: Every Quant',
     metaDescription: 'DeepSeek-R1 14B needs ~9.5 GB VRAM at Q4_K_M and fits a 16 GB card. Every distill (1.5B–70B) by quant: Q8_0, FP16, file size and minimum GPU.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Local LLM users sizing a GPU for a DeepSeek-R1 distill across quantization levels',
     affiliateDisclosure: true,
@@ -76,12 +76,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', 'Min GPU (Q4_K_M)': 'RTX 4090 24GB (tight)' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', 'Min GPU (Q4_K_M)': 'Dual-GPU / 48 GB' },
         ],
-        note: 'Files install at Q4_K_M by default: `ollama run deepseek-r1:14b`. The full 671B R1 is excluded — it requires ~376–404 GB at Q4 and is datacenter-only.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB on Amazon (product link · disclosed)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB on Amazon (product link · disclosed)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB on Amazon (product link · disclosed)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Files install at Q4_K_M by default: <code>ollama run deepseek-r1:14b</code>. The full 671B R1 is excluded — it requires ~376–404 GB at Q4 and is datacenter-only.' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -159,7 +160,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'DeepSeek-R1 Distill VRAM-Tabelle 2026: Jede Quant',
     metaDescription: 'DeepSeek-R1 14B braucht ~9.5 GB VRAM bei Q4_K_M und passt auf eine 16-GB-Karte. Jeder Distill (1.5B–70B) je Quant: Q8_0, FP16, Dateigröße, Mindest-GPU.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Lokale-LLM-Nutzer, die eine GPU für einen DeepSeek-R1 Distill über mehrere Quantisierungsstufen hinweg dimensionieren',
     affiliateDisclosure: true,
@@ -221,12 +222,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', 'Mindest-GPU (Q4_K_M)': 'RTX 4090 24GB (knapp)' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', 'Mindest-GPU (Q4_K_M)': 'Zwei GPUs / 48 GB' },
         ],
-        note: 'Dateien installieren standardmäßig mit Q4_K_M: `ollama run deepseek-r1:14b`. Der volle 671B R1 ist ausgenommen — er benötigt ~376–404 GB bei Q4 und ist nur für Rechenzentren geeignet.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB bei Amazon (Produktlink · offengelegt)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB bei Amazon (Produktlink · offengelegt)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB bei Amazon (Produktlink · offengelegt)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Dateien installieren standardmäßig mit Q4_K_M: <code>ollama run deepseek-r1:14b</code>. Der volle 671B R1 ist ausgenommen — er benötigt ~376–404 GB bei Q4 und ist nur für Rechenzentren geeignet.' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -304,7 +306,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'VRAM DeepSeek-R1 Distill 2026 : chaque quant',
     metaDescription: 'DeepSeek-R1 14B demande ~9.5 GB de VRAM en Q4_K_M et tient sur une carte 16 GB. Chaque distillation (1.5B–70B) par quant : Q8_0, FP16, fichier, GPU minimum.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Utilisateurs de LLM locaux dimensionnant un GPU pour une distillation DeepSeek-R1 selon les niveaux de quantification',
     affiliateDisclosure: true,
@@ -366,12 +368,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distillation': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', 'GPU minimum (Q4_K_M)': 'RTX 4090 24GB (juste)' },
           { 'Distillation': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', 'GPU minimum (Q4_K_M)': 'Deux GPU / 48 GB' },
         ],
-        note: 'Les fichiers s\'installent en Q4_K_M par défaut : `ollama run deepseek-r1:14b`. Le R1 complet 671B est exclu — il requiert ~376–404 GB en Q4 et est réservé aux centres de données.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB sur Amazon (lien produit · divulgué)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB sur Amazon (lien produit · divulgué)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB sur Amazon (lien produit · divulgué)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Les fichiers s\'installent en Q4_K_M par défaut : <code>ollama run deepseek-r1:14b</code>. Le R1 complet 671B est exclu — il requiert ~376–404 GB en Q4 et est réservé aux centres de données.' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -449,7 +452,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'DeepSeek-R1 Distill VRAM早見表 2026：全量子化',
     metaDescription: 'DeepSeek-R1 14BはQ4_K_Mで約9.5 GBのVRAMを使い、16 GBカードに収まります。全Distill（1.5B〜70B）の量子化別VRAM・ファイルサイズ・最小GPUを掲載。',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: '量子化レベルを横断してDeepSeek-R1 Distill向けにGPUをサイジングするローカルLLMユーザー',
     affiliateDisclosure: true,
@@ -511,12 +514,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', '最小GPU (Q4_K_M)': 'RTX 4090 24GB（ギリギリ）' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', '最小GPU (Q4_K_M)': 'デュアルGPU / 48 GB' },
         ],
-        note: 'ファイルはデフォルトでQ4_K_Mでインストールされます：`ollama run deepseek-r1:14b`。フルの671B R1は除外されています — Q4で~376–404 GBが必要で、データセンター専用です。',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'AmazonでRTX 3060 12GB（製品リンク・開示済み）', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'AmazonでRTX 4060 Ti 16GB（製品リンク・開示済み）', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'AmazonでRTX 4090 24GB（製品リンク・開示済み）', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'ファイルはデフォルトでQ4_K_Mでインストールされます：<code>ollama run deepseek-r1:14b</code>。フルの671B R1は除外されています — Q4で~376–404 GBが必要で、データセンター専用です。' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -594,7 +598,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'DeepSeek-R1 Distill 显存速查表 2026：全量化',
     metaDescription: 'DeepSeek-R1 14B 在 Q4_K_M 下约需 9.5 GB 显存，可装入 16 GB 显卡。按量化等级列出全部 distill（1.5B–70B）的显存、文件大小和最低 GPU。',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: '需要为跨量化等级的 DeepSeek-R1 distill 选配 GPU 的本地 LLM 用户',
     affiliateDisclosure: true,
@@ -656,12 +660,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (显存)': '~20.5 GB', 'Q8_0 (显存)': '~36 GB', 'FP16 (显存)': '~67 GB', '最低 GPU (Q4_K_M)': 'RTX 4090 24GB（紧张）' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (显存)': '~44 GB', 'Q8_0 (显存)': '~76 GB', 'FP16 (显存)': '~142 GB', '最低 GPU (Q4_K_M)': '双 GPU / 48 GB' },
         ],
-        note: '文件默认以 Q4_K_M 安装：`ollama run deepseek-r1:14b`。完整的 671B R1 不在此列——它在 Q4 下需要 ~376–404 GB，仅限数据中心。',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: '在亚马逊购买 RTX 3060 12GB（产品链接 · 已披露）', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: '在亚马逊购买 RTX 4060 Ti 16GB（产品链接 · 已披露）', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: '在亚马逊购买 RTX 4090 24GB（产品链接 · 已披露）', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: '文件默认以 Q4_K_M 安装：<code>ollama run deepseek-r1:14b</code>。完整的 671B R1 不在此列——它在 Q4 下需要 ~376–404 GB，仅限数据中心。' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -739,7 +744,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'VRAM de DeepSeek-R1 Distill 2026: cada cuant.',
     metaDescription: 'DeepSeek-R1 14B necesita ~9.5 GB de VRAM en Q4_K_M y cabe en una tarjeta de 16 GB. Cada distill (1.5B–70B) por cuantización: Q8_0, FP16, archivo y GPU mínima.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Usuarios de LLM locales que dimensionan una GPU para un distill de DeepSeek-R1 según los niveles de cuantización',
     affiliateDisclosure: true,
@@ -801,12 +806,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', 'GPU mínima (Q4_K_M)': 'RTX 4090 24GB (ajustado)' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', 'GPU mínima (Q4_K_M)': 'Doble GPU / 48 GB' },
         ],
-        note: 'Los archivos se instalan en Q4_K_M de forma predeterminada: `ollama run deepseek-r1:14b`. El R1 completo de 671B queda excluido: requiere ~376–404 GB en Q4 y es solo para centros de datos.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB en Amazon (enlace de producto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB en Amazon (enlace de producto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB en Amazon (enlace de producto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Los archivos se instalan en Q4_K_M de forma predeterminada: <code>ollama run deepseek-r1:14b</code>. El R1 completo de 671B queda excluido: requiere ~376–404 GB en Q4 y es solo para centros de datos.' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -884,7 +890,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'VRAM do DeepSeek-R1 Distill 2026: cada quant.',
     metaDescription: 'DeepSeek-R1 14B precisa de ~9.5 GB de VRAM no Q4_K_M e cabe em uma placa de 16 GB. Cada distill (1.5B–70B) por quant: Q8_0, FP16, arquivo e GPU mínima.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Usuários de LLMs locais dimensionando uma GPU para um distill do DeepSeek-R1 entre níveis de quantização',
     affiliateDisclosure: true,
@@ -946,12 +952,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', 'GPU mínima (Q4_K_M)': 'RTX 4090 24GB (apertado)' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', 'GPU mínima (Q4_K_M)': 'Duas GPUs / 48 GB' },
         ],
-        note: 'Os arquivos são instalados em Q4_K_M por padrão: `ollama run deepseek-r1:14b`. O R1 completo de 671B está excluído — ele exige ~376–404 GB no Q4 e é apenas para data center.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB na Amazon (link de produto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB na Amazon (link de produto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB na Amazon (link de produto · divulgado)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'Os arquivos são instalados em Q4_K_M por padrão: <code>ollama run deepseek-r1:14b</code>. O R1 completo de 671B está excluído — ele exige ~376–404 GB no Q4 e é apenas para data center.' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -1029,7 +1036,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'جدول ⁨VRAM⁩ لـ ⁨DeepSeek-R1 Distill 2026⁩',
     metaDescription: 'يحتاج ⁨DeepSeek-R1 14B⁩ إلى نحو ⁨9.5 GB⁩ من ⁨VRAM⁩ عند ⁨Q4_K_M⁩ ويتسع في بطاقة ⁨16 GB⁩. كل نماذج ⁨distill⁩ (من ⁨1.5B⁩ إلى ⁨70B⁩) حسب التكميم: ⁨VRAM⁩ وحجم الملف وأدنى ⁨GPU⁩.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'مستخدمو نماذج LLM المحلية الذين يحددون حجم GPU لنموذج DeepSeek-R1 distill عبر مستويات التكميم',
     affiliateDisclosure: true,
@@ -1091,12 +1098,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', 'أدنى GPU (Q4_K_M)': 'RTX 4090 24GB (على الحد)' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', 'أدنى GPU (Q4_K_M)': 'GPU مزدوج / 48 GB' },
         ],
-        note: 'تُثبّت الملفات بصيغة Q4_K_M افتراضيًا: `ollama run deepseek-r1:14b`. نموذج R1 الكامل بحجم 671B مستبعد — فهو يتطلب ~376–404 GB عند Q4 وهو مخصص لمراكز البيانات فقط.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'RTX 3060 12GB على Amazon (رابط منتج · مُفصح عنه)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'RTX 4060 Ti 16GB على Amazon (رابط منتج · مُفصح عنه)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'RTX 4090 24GB على Amazon (رابط منتج · مُفصح عنه)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: 'تُثبّت الملفات بصيغة Q4_K_M افتراضيًا: <code>ollama run deepseek-r1:14b</code>. نموذج R1 الكامل بحجم 671B مستبعد — فهو يتطلب ~376–404 GB عند Q4 وهو مخصص لمراكز البيانات فقط.' }],
       },
       whichQuant: {
         id: 'which-quant',
@@ -1174,7 +1182,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'DeepSeek-R1 Distill VRAM 치트시트 2026',
     metaDescription: 'DeepSeek-R1 14B는 Q4_K_M에서 약 9.5 GB VRAM이 필요해 16 GB 카드에 들어갑니다. 모든 distill(1.5B–70B)의 양자화별 VRAM, 파일 크기, 최소 GPU를 정리했습니다.',
     publishDate: '2026-06-19',
-    dateModified: '2026-11-22',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: '양자화 수준 전반에 걸쳐 DeepSeek-R1 distill용 GPU를 산정하는 로컬 LLM 사용자',
     affiliateDisclosure: true,
@@ -1236,12 +1244,13 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           { 'Distill': '32B (Qwen2.5)', 'Q4_K_M (VRAM)': '~20.5 GB', 'Q8_0 (VRAM)': '~36 GB', 'FP16 (VRAM)': '~67 GB', '최소 GPU (Q4_K_M)': 'RTX 4090 24GB(빠듯함)' },
           { 'Distill': '70B (Llama 3)', 'Q4_K_M (VRAM)': '~44 GB', 'Q8_0 (VRAM)': '~76 GB', 'FP16 (VRAM)': '~142 GB', '최소 GPU (Q4_K_M)': '듀얼 GPU / 48 GB' },
         ],
-        note: '파일은 기본적으로 Q4_K_M으로 설치됩니다: `ollama run deepseek-r1:14b`. 전체 671B R1은 제외됩니다 — Q4에서 ~376–404 GB가 필요하며 데이터센터 전용입니다.',
         affiliateLinks: [
           { productName: 'NVIDIA RTX 3060 12GB', productCategory: 'GPU', label: 'Amazon에서 RTX 3060 12GB (제품 링크 · 공개됨)', url: 'https://www.amazon.com/s?k=RTX+3060+12GB' },
           { productName: 'NVIDIA RTX 4060 Ti 16GB', productCategory: 'GPU', label: 'Amazon에서 RTX 4060 Ti 16GB (제품 링크 · 공개됨)', url: 'https://www.amazon.com/s?k=RTX+4060+Ti+16GB' },
           { productName: 'NVIDIA RTX 4090 24GB', productCategory: 'GPU', label: 'Amazon에서 RTX 4090 24GB (제품 링크 · 공개됨)', url: 'https://www.amazon.com/s?k=RTX+4090+24GB' },
         ],
+        callouts: [
+{ type: 'note', text: '파일은 기본적으로 Q4_K_M으로 설치됩니다: <code>ollama run deepseek-r1:14b</code>. 전체 671B R1은 제외됩니다 — Q4에서 ~376–404 GB가 필요하며 데이터센터 전용입니다.' }],
       },
       whichQuant: {
         id: 'which-quant',

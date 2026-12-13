@@ -11,7 +11,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/deepseek-local-china-data-privacy-2026-overview-hero-en.webp',
     title: 'Does Local DeepSeek Solve the China Data Problem? 2026',
     seoTitle: 'Does Local DeepSeek Solve the China Data Problem? 2026',
-    intro: 'The hosted DeepSeek app stores user data in China, which is a genuine GDPR concern. Self-hosting the open weights eliminates the cross-border data flow entirely. This is an evenhanded breakdown of the two surfaces — hosted service versus open weights — what changes when you run locally, and the honest caveats on both sides. (DeepSeek has since published newer open weights, DeepSeek-V4.1-Flash and DeepSeek-V4-Pro, under an MIT license. They are far larger than the R1 distills, so hardware decides which one you can actually run.)',
+    intro: 'The hosted DeepSeek app stores user data in China, which is a genuine GDPR concern. Self-hosting the open weights removes that cross-border data flow, as long as the software that runs them has no cloud features switched on. This is an evenhanded breakdown of the two surfaces — hosted service versus open weights — what changes when you run locally, and the honest caveats on both sides. (DeepSeek has since published newer open weights, DeepSeek-V4.1-Flash and DeepSeek-V4-Pro, under an MIT license. They are far larger than the R1 distills, so hardware decides which one you can actually run.)',
     metaDescription: 'The hosted DeepSeek app stores data in China — a real GDPR problem. Self-hosting the open weights removes the cross-border flow. An evenhanded breakdown.',
     twitterDescription: 'Hosted DeepSeek stores data in China; self-hosted open weights run on your own machine. The difference between the two surfaces — and the honest caveats — explained.',
     publishDate: '2026-06-19',
@@ -27,7 +27,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       en: {
         question: 'Does running DeepSeek locally solve the China data privacy problem?',
-        answer: 'Yes for the data-flow problem. The hosted DeepSeek app and API store user data in China; self-hosting the open weights keeps all data on your machine, which you can verify with traffic monitoring. The honest caveat is separate: some researchers raise model-weight-level concerns (jailbreak susceptibility, output alignment), which exist whether you run locally or not.',
+        answer: 'Yes for the data-flow problem. The hosted DeepSeek app and API store user data in China; self-hosting the open weights keeps your prompts and outputs on your machine when cloud features are off, which you can verify with traffic monitoring. The honest caveat is separate: some researchers raise model-weight-level concerns (jailbreak susceptibility, output alignment), which exist whether you run locally or not.',
         bullets: [
           'Two surfaces: the hosted service (data → China) vs the open weights (data stays local)',
           'DeepSeek\'s privacy policy (updated 2026-02-10) confirms PRC storage and direct collection',
@@ -266,7 +266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/deepseek-local-china-data-privacy-2026-overview-hero-de.webp',
     title: 'Löst lokales DeepSeek das China-Datenproblem? 2026',
     seoTitle: 'Löst lokales DeepSeek das China-Datenproblem? 2026',
-    intro: 'Die gehostete DeepSeek-App speichert Nutzerdaten in China, was ein echtes DSGVO-Problem darstellt. Wenn Sie die offenen Gewichte selbst betreiben, entfällt der grenzüberschreitende Datenfluss vollständig. Dies ist eine ausgewogene Analyse der beiden Oberflächen – gehosteter Dienst gegenüber offenen Gewichten –, was sich beim lokalen Betrieb ändert und welche ehrlichen Einschränkungen auf beiden Seiten bestehen. (DeepSeek hat inzwischen neuere offene Gewichte unter MIT-Lizenz veröffentlicht: DeepSeek-V4.1-Flash und DeepSeek-V4-Pro. Sie sind weit größer als die R1-Distillationen, daher entscheidet die Hardware, was Sie tatsächlich betreiben können.)',
+    intro: 'Die gehostete DeepSeek-App speichert Nutzerdaten in China, was ein echtes DSGVO-Problem darstellt. Wenn Sie die offenen Gewichte selbst betreiben, entfällt dieser grenzüberschreitende Datenfluss, sofern in der ausführenden Software keine Cloud-Funktionen aktiviert sind. Dies ist eine ausgewogene Analyse der beiden Oberflächen – gehosteter Dienst gegenüber offenen Gewichten –, was sich beim lokalen Betrieb ändert und welche ehrlichen Einschränkungen auf beiden Seiten bestehen. (DeepSeek hat inzwischen neuere offene Gewichte unter MIT-Lizenz veröffentlicht: DeepSeek-V4.1-Flash und DeepSeek-V4-Pro. Sie sind weit größer als die R1-Distillationen, daher entscheidet die Hardware, was Sie tatsächlich betreiben können.)',
     metaDescription: 'Die gehostete DeepSeek-App speichert Daten in China – ein echtes DSGVO-Problem. Der Selbstbetrieb der offenen Gewichte beseitigt den grenzüberschreitenden Fluss. Die ehrliche, ausgewogene Analyse.',
     twitterDescription: 'Gehostetes DeepSeek speichert Daten in China; selbst betriebene offene Gewichte laufen auf Ihrem eigenen Rechner. Der Unterschied zwischen beiden – und die ehrlichen Einschränkungen – erklärt.',
     publishDate: '2026-06-19',
@@ -282,7 +282,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       de: {
         question: 'Löst der lokale Betrieb von DeepSeek das China-Datenschutzproblem?',
-        answer: 'Ja, für das Datenfluss-Problem. Die gehostete DeepSeek-App und API speichern Nutzerdaten in China; der Selbstbetrieb der offenen Gewichte hält alle Daten auf Ihrem Rechner, was Sie per Datenverkehrsüberwachung überprüfen können. Die ehrliche Einschränkung ist davon getrennt: Manche Forschende benennen Bedenken auf Ebene der Modellgewichte (Jailbreak-Anfälligkeit, Ausgabeausrichtung), die unabhängig davon bestehen, ob Sie lokal betreiben oder nicht.',
+        answer: 'Ja, für das Datenfluss-Problem. Die gehostete DeepSeek-App und API speichern Nutzerdaten in China; der Selbstbetrieb der offenen Gewichte hält bei abgeschalteten Cloud-Funktionen Ihre Prompts und Ausgaben auf Ihrem Rechner, was Sie per Datenverkehrsüberwachung überprüfen können. Die ehrliche Einschränkung ist davon getrennt: Manche Forschende benennen Bedenken auf Ebene der Modellgewichte (Jailbreak-Anfälligkeit, Ausgabeausrichtung), die unabhängig davon bestehen, ob Sie lokal betreiben oder nicht.',
         bullets: [
           'Zwei Oberflächen: der gehostete Dienst (Daten → China) gegenüber den offenen Gewichten (Daten bleiben lokal)',
           'Die Datenschutzrichtlinie von DeepSeek (aktualisiert am 2026-02-10) bestätigt die Speicherung in der VR China und die direkte Erhebung',
@@ -521,7 +521,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/deepseek-local-china-data-privacy-2026-overview-hero-fr.webp',
     title: 'DeepSeek en local résout-il le problème des données en Chine ? 2026',
     seoTitle: 'DeepSeek local résout-il le problème des données ? 2026',
-    intro: 'L\'application DeepSeek hébergée stocke les données des utilisateurs en Chine, ce qui constitue une véritable préoccupation au regard du RGPD. Exécuter vous-même les poids ouverts élimine entièrement le flux de données transfrontalier. Voici une analyse impartiale des deux surfaces — service hébergé contre poids ouverts —, ce qui change lorsque vous exécutez en local, et les réserves honnêtes des deux côtés. (DeepSeek a depuis publié des poids ouverts plus récents sous licence MIT, DeepSeek-V4.1-Flash et DeepSeek-V4-Pro. Bien plus volumineux que les distillations R1, ils exigent un matériel qui détermine ce que vous pouvez réellement exécuter.)',
+    intro: 'L\'application DeepSeek hébergée stocke les données des utilisateurs en Chine, ce qui constitue une véritable préoccupation au regard du RGPD. Exécuter vous-même les poids ouverts supprime ce flux de données transfrontalier, à condition que le logiciel qui les exécute n\'ait aucune fonction cloud activée. Voici une analyse impartiale des deux surfaces — service hébergé contre poids ouverts —, ce qui change lorsque vous exécutez en local, et les réserves honnêtes des deux côtés. (DeepSeek a depuis publié des poids ouverts plus récents sous licence MIT, DeepSeek-V4.1-Flash et DeepSeek-V4-Pro. Bien plus volumineux que les distillations R1, ils exigent un matériel qui détermine ce que vous pouvez réellement exécuter.)',
     metaDescription: 'L\'application DeepSeek hébergée stocke les données en Chine — un vrai problème RGPD. Exécuter soi-même les poids ouverts élimine le flux transfrontalier. L\'analyse honnête et impartiale.',
     twitterDescription: 'DeepSeek hébergé stocke les données en Chine ; les poids ouverts auto-hébergés tournent sur votre machine. La différence entre les deux, et les réserves honnêtes, expliquées.',
     publishDate: '2026-06-19',
@@ -537,7 +537,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       fr: {
         question: 'Exécuter DeepSeek en local résout-il le problème de confidentialité des données en Chine ?',
-        answer: 'Oui pour le problème de flux de données. L\'application et l\'API DeepSeek hébergées stockent les données des utilisateurs en Chine ; auto-héberger les poids ouverts garde toutes les données sur votre machine, ce que vous pouvez vérifier par surveillance du trafic. La réserve honnête est distincte : certains chercheurs soulèvent des préoccupations au niveau des poids du modèle (vulnérabilité aux jailbreaks, alignement des sorties), qui existent que vous exécutiez en local ou non.',
+        answer: 'Oui pour le problème de flux de données. L\'application et l\'API DeepSeek hébergées stockent les données des utilisateurs en Chine ; auto-héberger les poids ouverts garde vos prompts et les réponses sur votre machine quand les fonctions cloud sont désactivées, ce que vous pouvez vérifier par surveillance du trafic. La réserve honnête est distincte : certains chercheurs soulèvent des préoccupations au niveau des poids du modèle (vulnérabilité aux jailbreaks, alignement des sorties), qui existent que vous exécutiez en local ou non.',
         bullets: [
           'Deux surfaces : le service hébergé (données → Chine) contre les poids ouverts (les données restent locales)',
           'La politique de confidentialité de DeepSeek (mise à jour le 2026-02-10) confirme le stockage en RPC et la collecte directe',
@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/deepseek-local-china-data-privacy-2026-overview-hero-ja.webp',
     title: 'ローカルのDeepSeekは中国のデータ問題を解決するか？2026',
     seoTitle: 'ローカルDeepSeekは中国データ問題を解決？2026',
-    intro: 'ホスト型のDeepSeekアプリはユーザーデータを中国に保存しており、これはGDPR上の本当の懸念です。オープンウェイトを自分で動かせば、国境を越えるデータの流れは完全になくなります。本記事は、ホスト型サービスとオープンウェイトという2つの側面を公平に整理し、ローカルで動かすと何が変わるのか、そして双方の正直な注意点を解説します。 （その後DeepSeekは、より新しいオープンウェイトのDeepSeek-V4.1-FlashとDeepSeek-V4-ProをMITライセンスで公開しました。R1蒸留モデルよりはるかに大きいため、実際に動かせるかはハードウェア次第です。）',
+    intro: 'ホスト型のDeepSeekアプリはユーザーデータを中国に保存しており、これはGDPR上の本当の懸念です。オープンウェイトを自分で動かせば、実行ソフトのクラウド機能を無効にしていれば、この国境を越えるデータの流れはなくなります。本記事は、ホスト型サービスとオープンウェイトという2つの側面を公平に整理し、ローカルで動かすと何が変わるのか、そして双方の正直な注意点を解説します。 （その後DeepSeekは、より新しいオープンウェイトのDeepSeek-V4.1-FlashとDeepSeek-V4-ProをMITライセンスで公開しました。R1蒸留モデルよりはるかに大きいため、実際に動かせるかはハードウェア次第です。）',
     metaDescription: 'ホスト型DeepSeekアプリはデータを中国に保存しており、これは本当のGDPR問題です。オープンウェイトの自己ホストで国境を越える流れはなくなります。正直で公平な解説。',
     twitterDescription: 'ホスト型DeepSeekはデータを中国に保存し、自己ホストのオープンウェイトは自分のマシンで動きます。両者の違いと注意点を解説します。',
     publishDate: '2026-06-19',
@@ -792,7 +792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ja: {
         question: 'DeepSeekをローカルで動かせば中国のデータプライバシー問題は解決しますか？',
-        answer: 'データの流れの問題については「はい」です。ホスト型のDeepSeekアプリとAPIはユーザーデータを中国に保存しますが、オープンウェイトを自己ホストすればすべてのデータがお使いのマシンにとどまり、トラフィック監視で確認できます。正直な注意点はこれとは別です。一部の研究者は、モデルウェイトのレベルでの懸念（ジェイルブレイクへの脆弱性、出力の方向性）を指摘しており、これはローカルで動かすかどうかに関係なく存在します。',
+        answer: 'データの流れの問題については「はい」です。ホスト型のDeepSeekアプリとAPIはユーザーデータを中国に保存しますが、オープンウェイトを自己ホストすればクラウド機能を無効にしていればプロンプトと出力はお使いのマシンにとどまり、トラフィック監視で確認できます。正直な注意点はこれとは別です。一部の研究者は、モデルウェイトのレベルでの懸念（ジェイルブレイクへの脆弱性、出力の方向性）を指摘しており、これはローカルで動かすかどうかに関係なく存在します。',
         bullets: [
           '2つの側面：ホスト型サービス（データ→中国）対オープンウェイト（データはローカルにとどまる）',
           'DeepSeekのプライバシーポリシー（2026-02-10更新）は中国本土での保存と直接収集を確認',
@@ -1031,7 +1031,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/deepseek-local-china-data-privacy-2026-overview-hero-zh.webp',
     title: '本地运行 DeepSeek 能解决中国数据问题吗？2026',
     seoTitle: '本地 DeepSeek 能解决中国数据问题吗？2026',
-    intro: '托管版 DeepSeek 应用将用户数据存储在中国，这构成了真实的 GDPR 顾虑。自行运行开放权重则可完全消除跨境数据流动。本文公正地拆解两个层面——托管服务与开放权重——说明本地运行会改变什么，以及双方各自诚实的注意事项。 （此后 DeepSeek 又以 MIT 许可发布了更新的开放权重 DeepSeek-V4.1-Flash 和 DeepSeek-V4-Pro。它们远大于 R1 蒸馏模型，能否实际运行取决于硬件。）',
+    intro: '托管版 DeepSeek 应用将用户数据存储在中国，这构成了真实的 GDPR 顾虑。自行运行开放权重且运行软件未开启任何云功能时，即可消除这一跨境数据流动。本文公正地拆解两个层面——托管服务与开放权重——说明本地运行会改变什么，以及双方各自诚实的注意事项。 （此后 DeepSeek 又以 MIT 许可发布了更新的开放权重 DeepSeek-V4.1-Flash 和 DeepSeek-V4-Pro。它们远大于 R1 蒸馏模型，能否实际运行取决于硬件。）',
     metaDescription: '托管版 DeepSeek 应用将数据存储在中国，这是真实的 GDPR 问题。自行托管开放权重可消除跨境流动。诚实、公正的拆解。',
     twitterDescription: '托管版 DeepSeek 将数据存储在中国；自托管的开放权重在你自己的电脑上运行。本文解释两者的区别和应注意的问题。',
     publishDate: '2026-06-19',
@@ -1047,7 +1047,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       zh: {
         question: '本地运行 DeepSeek 能解决中国数据隐私问题吗？',
-        answer: '就数据流动问题而言，能。托管版 DeepSeek 应用和 API 将用户数据存储在中国；自托管开放权重则将所有数据保留在你的机器上，可通过流量监控加以验证。诚实的注意事项是另一回事：部分研究者提出模型权重层面的顾虑（越狱易感性、输出取向），无论你是否本地运行，这些都存在。',
+        answer: '就数据流动问题而言，能。托管版 DeepSeek 应用和 API 将用户数据存储在中国；自托管开放权重在关闭云功能时会将你的提示词和输出保留在你的机器上，可通过流量监控加以验证。诚实的注意事项是另一回事：部分研究者提出模型权重层面的顾虑（越狱易感性、输出取向），无论你是否本地运行，这些都存在。',
         bullets: [
           '两个层面：托管服务（数据→中国）对比开放权重（数据留在本地）',
           'DeepSeek 隐私政策（2026-02-10 更新）确认在中国境内存储并直接收集',
@@ -1286,7 +1286,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/deepseek-local-china-data-privacy-2026-overview-hero-es.webp',
     title: '¿Resuelve DeepSeek local el problema de los datos en China? 2026',
     seoTitle: '¿DeepSeek local resuelve el problema de datos? 2026',
-    intro: 'La app alojada de DeepSeek almacena los datos de los usuarios en China, lo que supone una preocupación real de cara al RGPD. Ejecutar tú mismo los pesos abiertos elimina por completo el flujo de datos transfronterizo. Este es un análisis imparcial de las dos superficies —servicio alojado frente a pesos abiertos—, qué cambia cuando ejecutas en local y las salvedades honestas de ambos lados. (DeepSeek ha publicado desde entonces pesos abiertos más recientes con licencia MIT, DeepSeek-V4.1-Flash y DeepSeek-V4-Pro. Son mucho más grandes que las destilaciones de R1, así que el hardware decide cuál puedes ejecutar de verdad.)',
+    intro: 'La app alojada de DeepSeek almacena los datos de los usuarios en China, lo que supone una preocupación real de cara al RGPD. Ejecutar tú mismo los pesos abiertos elimina ese flujo de datos transfronterizo, siempre que el software que los ejecuta no tenga funciones en la nube activadas. Este es un análisis imparcial de las dos superficies —servicio alojado frente a pesos abiertos—, qué cambia cuando ejecutas en local y las salvedades honestas de ambos lados. (DeepSeek ha publicado desde entonces pesos abiertos más recientes con licencia MIT, DeepSeek-V4.1-Flash y DeepSeek-V4-Pro. Son mucho más grandes que las destilaciones de R1, así que el hardware decide cuál puedes ejecutar de verdad.)',
     metaDescription: 'La app alojada de DeepSeek almacena datos en China: un problema real de RGPD. Autohospedar los pesos abiertos elimina el flujo transfronterizo. El análisis honesto e imparcial.',
     twitterDescription: 'DeepSeek alojado guarda datos en China; los pesos abiertos autohospedados funcionan en tu equipo. La diferencia entre ambos y las salvedades honestas, explicadas.',
     publishDate: '2026-06-19',
@@ -1302,7 +1302,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       es: {
         question: '¿Ejecutar DeepSeek en local resuelve el problema de privacidad de datos en China?',
-        answer: 'Sí para el problema del flujo de datos. La app y la API alojadas de DeepSeek almacenan los datos de los usuarios en China; autohospedar los pesos abiertos mantiene todos los datos en tu máquina, lo que puedes verificar con monitoreo de tráfico. La salvedad honesta es aparte: algunos investigadores plantean preocupaciones a nivel de los pesos del modelo (susceptibilidad a jailbreaks, orientación de las salidas), que existen ejecutes en local o no.',
+        answer: 'Sí para el problema del flujo de datos. La app y la API alojadas de DeepSeek almacenan los datos de los usuarios en China; autohospedar los pesos abiertos mantiene tus prompts y respuestas en tu máquina con las funciones en la nube desactivadas, lo que puedes verificar con monitoreo de tráfico. La salvedad honesta es aparte: algunos investigadores plantean preocupaciones a nivel de los pesos del modelo (susceptibilidad a jailbreaks, orientación de las salidas), que existen ejecutes en local o no.',
         bullets: [
           'Dos superficies: el servicio alojado (datos → China) frente a los pesos abiertos (los datos se quedan en local)',
           'La política de privacidad de DeepSeek (actualizada el 2026-02-10) confirma el almacenamiento en la RPC y la recopilación directa',
@@ -1541,7 +1541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/deepseek-local-china-data-privacy-2026-overview-hero-pt.webp',
     title: 'DeepSeek local resolve o problema de dados da China? 2026',
     seoTitle: 'DeepSeek local resolve o problema de dados? 2026',
-    intro: 'O app DeepSeek hospedado armazena dados de usuários na China, o que é uma preocupação real de privacidade. Rodar você mesmo os pesos abertos elimina por completo o fluxo de dados transfronteiriço. Esta é uma análise imparcial das duas superfícies — serviço hospedado versus pesos abertos —, o que muda quando você roda localmente e as ressalvas honestas dos dois lados. (A DeepSeek publicou depois pesos abertos mais novos sob licença MIT, DeepSeek-V4.1-Flash e DeepSeek-V4-Pro. Eles são muito maiores que as destilações do R1, então o hardware decide qual você consegue rodar de fato.)',
+    intro: 'O app DeepSeek hospedado armazena dados de usuários na China, o que é uma preocupação real de privacidade. Rodar você mesmo os pesos abertos elimina esse fluxo de dados transfronteiriço, desde que o software que os executa não tenha recursos de nuvem ativados. Esta é uma análise imparcial das duas superfícies — serviço hospedado versus pesos abertos —, o que muda quando você roda localmente e as ressalvas honestas dos dois lados. (A DeepSeek publicou depois pesos abertos mais novos sob licença MIT, DeepSeek-V4.1-Flash e DeepSeek-V4-Pro. Eles são muito maiores que as destilações do R1, então o hardware decide qual você consegue rodar de fato.)',
     metaDescription: 'O app DeepSeek hospedado armazena dados na China — um problema real de privacidade. Rodar você mesmo os pesos abertos elimina o fluxo transfronteiriço. A análise honesta e imparcial.',
     twitterDescription: 'O DeepSeek hospedado armazena dados na China; os pesos abertos auto-hospedados rodam na sua máquina. A diferença entre os dois e as ressalvas honestas, explicadas.',
     publishDate: '2026-06-19',
@@ -1557,7 +1557,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       pt: {
         question: 'Rodar o DeepSeek localmente resolve o problema de privacidade de dados da China?',
-        answer: 'Sim, para o problema de fluxo de dados. O app e a API hospedados do DeepSeek armazenam dados de usuários na China; auto-hospedar os pesos abertos mantém todos os dados na sua máquina, o que você pode verificar com monitoramento de tráfego. A ressalva honesta é separada: alguns pesquisadores levantam preocupações no nível dos pesos do modelo (suscetibilidade a jailbreak, alinhamento das saídas), que existem quer você rode localmente ou não.',
+        answer: 'Sim, para o problema de fluxo de dados. O app e a API hospedados do DeepSeek armazenam dados de usuários na China; auto-hospedar os pesos abertos mantém seus prompts e respostas na sua máquina com os recursos de nuvem desativados, o que você pode verificar com monitoramento de tráfego. A ressalva honesta é separada: alguns pesquisadores levantam preocupações no nível dos pesos do modelo (suscetibilidade a jailbreak, alinhamento das saídas), que existem quer você rode localmente ou não.',
         bullets: [
           'Duas superfícies: o serviço hospedado (dados → China) versus os pesos abertos (os dados ficam locais)',
           'A política de privacidade do DeepSeek (atualizada em 2026-02-10) confirma o armazenamento na RPC e a coleta direta',
@@ -1796,7 +1796,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/deepseek-local-china-data-privacy-2026-overview-hero-ar.webp',
     title: 'هل يحل ⁨DeepSeek⁩ المحلي مشكلة بيانات الصين؟ ⁨2026⁩',
     seoTitle: 'هل يحل ⁨DeepSeek⁩ المحلي مشكلة بيانات الصين؟',
-    intro: 'يخزّن تطبيق DeepSeek المستضاف بيانات المستخدمين في الصين، وهو مصدر قلق حقيقي للخصوصية. وتشغيل الأوزان المفتوحة بنفسك يلغي تدفق البيانات عبر الحدود تمامًا. هذا تحليل محايد للسطحين — الخدمة المستضافة مقابل الأوزان المفتوحة — وما الذي يتغير عند التشغيل محليًا، والتحفظات الصادقة على كلا الجانبين. (نشرت DeepSeek لاحقًا أوزانًا مفتوحة أحدث بترخيص MIT هي DeepSeek-V4.1-Flash وDeepSeek-V4-Pro. وهي أكبر بكثير من نماذج R1 المقطّرة، لذا يحدد العتاد ما يمكنك تشغيله فعلًا.)',
+    intro: 'يخزّن تطبيق DeepSeek المستضاف بيانات المستخدمين في الصين، وهو مصدر قلق حقيقي للخصوصية. وتشغيل الأوزان المفتوحة بنفسك يلغي هذا التدفق للبيانات عبر الحدود، ما دامت البرمجية التي تشغّلها لا تفعّل أي ميزات سحابية. هذا تحليل محايد للسطحين — الخدمة المستضافة مقابل الأوزان المفتوحة — وما الذي يتغير عند التشغيل محليًا، والتحفظات الصادقة على كلا الجانبين. (نشرت DeepSeek لاحقًا أوزانًا مفتوحة أحدث بترخيص MIT هي DeepSeek-V4.1-Flash وDeepSeek-V4-Pro. وهي أكبر بكثير من نماذج R1 المقطّرة، لذا يحدد العتاد ما يمكنك تشغيله فعلًا.)',
     metaDescription: 'يخزّن تطبيق ⁨DeepSeek⁩ المستضاف البيانات في الصين — مشكلة خصوصية حقيقية. تشغيل الأوزان المفتوحة بنفسك يلغي التدفق عبر الحدود. التحليل الصادق والمحايد.',
     twitterDescription: 'يخزّن DeepSeek المستضاف البيانات في الصين، أما الأوزان المفتوحة المستضافة ذاتيًا فتعمل على جهازك. نشرح الفرق بينهما والتحفظات بصدق.',
     publishDate: '2026-06-19',
@@ -1812,7 +1812,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ar: {
         question: 'هل يحل تشغيل DeepSeek محليًا مشكلة خصوصية بيانات الصين؟',
-        answer: 'نعم بالنسبة لمشكلة تدفق البيانات. يخزّن تطبيق DeepSeek وواجهة API المستضافان بيانات المستخدمين في الصين؛ أما الاستضافة الذاتية للأوزان المفتوحة فتبقي جميع البيانات على جهازك، وهو ما يمكنك التحقق منه بمراقبة حركة المرور. التحفظ الصادق منفصل: يثير بعض الباحثين مخاوف على مستوى أوزان النموذج (القابلية لتجاوز القيود، محاذاة المخرجات)، وهي موجودة سواء شغّلت محليًا أم لا.',
+        answer: 'نعم بالنسبة لمشكلة تدفق البيانات. يخزّن تطبيق DeepSeek وواجهة API المستضافان بيانات المستخدمين في الصين؛ أما الاستضافة الذاتية للأوزان المفتوحة فتبقي مطالباتك ومخرجاتك على جهازك عند إيقاف الميزات السحابية، وهو ما يمكنك التحقق منه بمراقبة حركة المرور. التحفظ الصادق منفصل: يثير بعض الباحثين مخاوف على مستوى أوزان النموذج (القابلية لتجاوز القيود، محاذاة المخرجات)، وهي موجودة سواء شغّلت محليًا أم لا.',
         bullets: [
           'سطحان: الخدمة المستضافة (البيانات ← الصين) مقابل الأوزان المفتوحة (البيانات تبقى محلية)',
           'تؤكد سياسة خصوصية DeepSeek (المحدّثة في 2026-02-10) التخزين في جمهورية الصين الشعبية والجمع المباشر',
@@ -2051,7 +2051,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     heroImage: '/images/deepseek-local-china-data-privacy-2026-overview-hero-ko.webp',
     title: '로컬 DeepSeek는 중국 데이터 문제를 해결할까요? 2026',
     seoTitle: '로컬 DeepSeek는 중국 데이터 문제를 해결할까요?',
-    intro: '호스팅형 DeepSeek 앱은 사용자 데이터를 중국에 저장하며, 이는 실제 개인정보 우려입니다. 오픈 가중치를 직접 실행하면 국경 간 데이터 흐름이 완전히 사라집니다. 이 글은 두 가지 표면 — 호스팅 서비스와 오픈 가중치 — 을 공정하게 분석하고, 로컬 실행 시 무엇이 달라지는지와 양쪽의 솔직한 유의점을 다룹니다. (이후 DeepSeek는 MIT 라이선스로 더 새로운 오픈 가중치인 DeepSeek-V4.1-Flash와 DeepSeek-V4-Pro를 공개했습니다. R1 디스틸보다 훨씬 크므로 실제로 실행할 수 있는지는 하드웨어에 달려 있습니다.)',
+    intro: '호스팅형 DeepSeek 앱은 사용자 데이터를 중국에 저장하며, 이는 실제 개인정보 우려입니다. 오픈 가중치를 직접 실행하면 실행 소프트웨어의 클라우드 기능이 꺼져 있는 한 이 국경 간 데이터 흐름은 사라집니다. 이 글은 두 가지 표면 — 호스팅 서비스와 오픈 가중치 — 을 공정하게 분석하고, 로컬 실행 시 무엇이 달라지는지와 양쪽의 솔직한 유의점을 다룹니다. (이후 DeepSeek는 MIT 라이선스로 더 새로운 오픈 가중치인 DeepSeek-V4.1-Flash와 DeepSeek-V4-Pro를 공개했습니다. R1 디스틸보다 훨씬 크므로 실제로 실행할 수 있는지는 하드웨어에 달려 있습니다.)',
     metaDescription: '호스팅형 DeepSeek 앱은 데이터를 중국에 저장합니다 — 실제 개인정보 문제입니다. 오픈 가중치를 직접 실행하면 국경 간 흐름이 사라집니다. 솔직하고 공정한 분석입니다.',
     twitterDescription: '호스팅형 DeepSeek는 데이터를 중국에 저장하고, 자체 호스팅한 오픈 가중치는 내 컴퓨터에서 실행됩니다. 두 방식의 차이와 유의점을 설명합니다.',
     publishDate: '2026-06-19',
@@ -2067,7 +2067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     quickAnswerTop: {
       ko: {
         question: 'DeepSeek를 로컬에서 실행하면 중국 데이터 개인정보 문제가 해결됩니까?',
-        answer: '데이터 흐름 문제에 대해서는 그렇습니다. 호스팅형 DeepSeek 앱과 API는 사용자 데이터를 중국에 저장하지만, 오픈 가중치를 자체 호스팅하면 모든 데이터가 사용자의 기기에 남으며 이는 트래픽 모니터링으로 검증할 수 있습니다. 솔직한 유의점은 별개입니다. 일부 연구자는 모델 가중치 수준의 우려(탈옥 취약성, 출력 정렬)를 제기하며, 이는 로컬 실행 여부와 무관하게 존재합니다.',
+        answer: '데이터 흐름 문제에 대해서는 그렇습니다. 호스팅형 DeepSeek 앱과 API는 사용자 데이터를 중국에 저장하지만, 오픈 가중치를 자체 호스팅하면 클라우드 기능을 끄면 프롬프트와 출력이 사용자의 기기에 남으며 이는 트래픽 모니터링으로 검증할 수 있습니다. 솔직한 유의점은 별개입니다. 일부 연구자는 모델 가중치 수준의 우려(탈옥 취약성, 출력 정렬)를 제기하며, 이는 로컬 실행 여부와 무관하게 존재합니다.',
         bullets: [
           '두 표면: 호스팅 서비스(데이터 → 중국)와 오픈 가중치(데이터는 로컬에 유지)',
           'DeepSeek 개인정보 처리방침(2026-02-10 업데이트)은 중국 내 저장과 직접 수집을 확인합니다',

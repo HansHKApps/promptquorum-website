@@ -282,22 +282,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'AI Code Review in the EU, Japan and China',
-        content: 'A review bot reads your source code. That makes vendor choice a data-governance question in three major markets, not only a feature comparison.',
-        subsections: [
-          {
-            title: 'European Union',
-            content: 'Source code containing personal data, credentials or customer identifiers falls under GDPR like any other processing, and a SaaS review bot that sends diffs to a US-hosted model is a cross-border transfer under Articles 44–49 unless the vendor\'s terms and infrastructure say otherwise. You need a data-processing agreement under Article 28 with whichever vendor you pick, and German organisations answering to BSI cloud-security guidance generally need to show where the code actually goes. A self-hosted or on-premises reviewer, such as Qodo Enterprise with your own key, can keep the code and the model call inside your boundary, provided the model you connect is hosted there too.',
-          },
-          {
-            title: 'Japan',
-            content: 'METI\'s AI governance programme pushes Japanese enterprises toward auditable data paths and, for regulated work, on-premises inference. For code review that translates into a preference for self-hosted or single-tenant deployment over a shared SaaS reviewer, and into keeping a record of which model saw which diff. Qodo\'s single-tenant and on-prem options fit that posture directly; CodeRabbit and Greptile both offer self-hosting only at their Enterprise tiers, so confirm the specifics before assuming they clear an internal review.',
-          },
-          {
-            title: 'China',
-            content: 'Under the Data Security Law (数据安全法) and CAC cross-border data rules, sending proprietary source code to an overseas model provider is the compliance problem rather than the review bot itself. Deployments serving mainland teams generally require the review to run on domestic infrastructure against a compliant domestic model, which none of these three SaaS products offers by default. A self-hosted reviewer running against a local model is the workable pattern — see [best local LLMs for code review](/local-llms/best-local-llms-code-review) for that approach.',
-          },
-        ],
-        note: 'Use an on-premises or single-tenant deployment in any market where you must be able to state where your source code went and which model processed it. A shared SaaS reviewer is fine where no such restriction applies. This is general information, not legal advice; check your own case with a data-protection specialist.',
+        content: [
+'A review bot reads your source code. That makes vendor choice a data-governance question in three major markets, not only a feature comparison.',
+'**European Union**: Source code containing personal data, credentials or customer identifiers falls under GDPR like any other processing, and a SaaS review bot that sends diffs to a US-hosted model is a cross-border transfer under Articles 44–49 unless the vendor\'s terms and infrastructure say otherwise. You need a data-processing agreement under Article 28 with whichever vendor you pick, and German organisations answering to BSI cloud-security guidance generally need to show where the code actually goes. A self-hosted or on-premises reviewer, such as Qodo Enterprise with your own key, can keep the code and the model call inside your boundary, provided the model you connect is hosted there too.',
+'**Japan**: Japan\'s AI guidance for businesses puts weight on knowing where data goes, so some teams prefer on-premises inference for regulated work. For code review that translates into a preference for self-hosted or single-tenant deployment over a shared SaaS reviewer, and into keeping a record of which model saw which diff. Qodo\'s single-tenant and on-prem options fit that posture directly; CodeRabbit and Greptile both offer self-hosting only at their Enterprise tiers, so confirm the specifics before assuming they clear an internal review.',
+'**China**: China\'s Data Security Law (数据安全法) and CAC cross-border data rules can apply when proprietary source code is sent to an overseas model provider. Teams in mainland China may need the review to run on domestic infrastructure against a compliant model; check what each vendor offers. A self-hosted reviewer running against a local model is one workable pattern — see [best local LLMs for code review](/local-llms/best-local-llms-code-review).',
+'Use an on-premises or single-tenant deployment in any market where you must be able to state where your source code went and which model processed it. A shared SaaS reviewer is fine where no such restriction applies. This is general information, not legal advice; check your own case with a data-protection specialist.'],
       },
       commonMistakes: {
         id: 'common-mistakes',
@@ -397,21 +387,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'CodeRabbit pricing', description: 'Per-review prices, file allowances, legacy seat prices and the 14-day trial.' },
-          { url: 'https://docs.coderabbit.ai/management/plans', title: 'CodeRabbit plans documentation', description: 'Free plan, open-source limits and how paying per review works.' },
-          { url: 'https://www.greptile.com/pricing', title: 'Greptile pricing', description: 'Free Starter tier, credit price, discounts and Enterprise features.' },
-          { url: 'https://www.greptile.com/docs/account/billing-seats', title: 'Greptile billing documentation', description: 'Credits per review tier and per TREX run.' },
-          { url: 'https://www.greptile.com/docs/integrations/code-providers', title: 'Greptile code providers', description: 'Which Git hosts are available on which plan.' },
-          { url: 'https://www.greptile.com/docs/security-review/setup', title: 'Greptile Security Review setup', description: 'Security Review can be enabled without Code Review.' },
-          { url: 'https://www.greptile.com/docs/trex/overview', title: 'Greptile TREX documentation', description: 'How the end-to-end testing agent works and what it costs.' },
-          { url: 'https://www.greptile.com/greptile-vs-coderabbit', title: 'Greptile vs CodeRabbit (Greptile)', description: 'Vendor comparison with the benchmark figures quoted above.' },
-          { url: 'https://www.qodo.ai/pricing/', title: 'Qodo pricing', description: 'Pro Team price, credits, trial and Enterprise features.' },
-          { url: 'https://docs.qodo.ai/install-qodo/deployment-model-support', title: 'Qodo deployment models', description: 'Deployment options by Git provider.' },
-          { url: 'https://docs.qodo.ai/qodo-ide-plugin-deprecation', title: 'Qodo IDE plugin retirement', description: 'Notice that the IDE plugin was retired and what replaces it.' },
-          { url: 'https://partners.dub.co/coderabbit', title: 'CodeRabbit affiliate programme (via Dub)', description: 'Confirms the $30-per-lead payout.' },
-          { url: 'https://www.greptile.com/partners', title: 'Greptile Partners page', description: 'Confirms it is a technology-integration page, not an affiliate scheme.' },
-        ],
+        items: [
+'[CodeRabbit pricing](https://www.coderabbit.ai/pricing) — Per-review prices, file allowances, legacy seat prices and the 14-day trial.',
+'[CodeRabbit plans documentation](https://docs.coderabbit.ai/management/plans) — Free plan, open-source limits and how paying per review works.',
+'[Greptile pricing](https://www.greptile.com/pricing) — Free Starter tier, credit price, discounts and Enterprise features.',
+'[Greptile billing documentation](https://www.greptile.com/docs/account/billing-seats) — Credits per review tier and per TREX run.',
+'[Greptile code providers](https://www.greptile.com/docs/integrations/code-providers) — Which Git hosts are available on which plan.',
+'[Greptile Security Review setup](https://www.greptile.com/docs/security-review/setup) — Security Review can be enabled without Code Review.',
+'[Greptile TREX documentation](https://www.greptile.com/docs/trex/overview) — How the end-to-end testing agent works and what it costs.',
+'[Greptile vs CodeRabbit (Greptile)](https://www.greptile.com/greptile-vs-coderabbit) — Vendor comparison with the benchmark figures quoted above.',
+'[Qodo pricing](https://www.qodo.ai/pricing/) — Pro Team price, credits, trial and Enterprise features.',
+'[Qodo deployment models](https://docs.qodo.ai/install-qodo/deployment-model-support) — Deployment options by Git provider.',
+'[Qodo IDE plugin retirement](https://docs.qodo.ai/qodo-ide-plugin-deprecation) — Notice that the IDE plugin was retired and what replaces it.',
+'[CodeRabbit affiliate programme (via Dub)](https://partners.dub.co/coderabbit) — Confirms the $30-per-lead payout.',
+'[Greptile Partners page](https://www.greptile.com/partners) — Confirms it is a technology-integration page, not an affiliate scheme.'],
       },
       relatedReading: {
         id: 'related-reading',
@@ -832,22 +821,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'KI-Code-Review in der EU, Japan und China',
-        content: 'Ein Review-Bot liest Ihren Quellcode. Damit wird die Anbieterwahl in drei großen Märkten zu einer Frage der Datenverwaltung, nicht nur zu einem Funktionsvergleich.',
-        subsections: [
-          {
-            title: 'Europäische Union und DACH',
-            content: 'Quellcode, der personenbezogene Daten, Zugangsdaten oder Kundenkennungen enthält, fällt wie jede andere Verarbeitung unter die DSGVO, und ein SaaS-Review-Bot, der Diffs an ein in den USA gehostetes Modell sendet, ist eine Drittlandübermittlung nach Art. 44–49, sofern die Bedingungen und die Infrastruktur des Anbieters nichts anderes vorsehen. Sie brauchen mit dem gewählten Anbieter einen Auftragsverarbeitungsvertrag nach Art. 28, und deutsche Organisationen, die sich an den BSI-Empfehlungen zur Cloud-Nutzung orientieren, müssen in der Regel belegen können, wohin der Code tatsächlich geht. Ein selbst betriebener Reviewer, etwa Qodo Enterprise mit eigenem Schlüssel, kann Code und Modellaufruf innerhalb Ihrer Grenze halten, sofern auch das angebundene Modell dort läuft.',
-          },
-          {
-            title: 'Japan',
-            content: 'Das METI-Programm zur KI-Governance drängt japanische Unternehmen zu nachvollziehbaren Datenwegen und, bei regulierter Arbeit, zu Inferenz im eigenen Haus. Für Code-Review heißt das: Vorrang für Single-Tenant- oder On-Premises-Betrieb gegenüber einem geteilten SaaS-Reviewer, und eine Aufzeichnung darüber, welches Modell welchen Diff gesehen hat. Qodos Single-Tenant- und On-Prem-Optionen passen direkt zu dieser Haltung; CodeRabbit und Greptile bieten Selbstbetrieb nur in ihren Enterprise-Stufen — prüfen Sie die Details, bevor Sie annehmen, dass sie eine interne Prüfung bestehen.',
-          },
-          {
-            title: 'China',
-            content: 'Nach dem Datensicherheitsgesetz (数据安全法) und den CAC-Regeln zur grenzüberschreitenden Datenübermittlung ist das Senden von proprietärem Quellcode an einen ausländischen Modellanbieter das Compliance-Problem, nicht der Review-Bot selbst. Deployments für Teams auf dem Festland erfordern in der Regel, dass die Review auf inländischer Infrastruktur gegen ein konformes inländisches Modell läuft — das bietet keines dieser drei SaaS-Produkte standardmäßig. Ein selbst betriebener Reviewer gegen ein lokales Modell ist das praktikable Muster; siehe [beste lokale LLMs für Code-Review](/de/local-llms/best-local-llms-code-review).',
-          },
-        ],
-        note: 'Setzen Sie in jedem Markt, in dem Sie belegen müssen, wohin Ihr Quellcode ging und welches Modell ihn verarbeitet hat, auf On-Premises- oder Single-Tenant-Betrieb. Ein geteilter SaaS-Reviewer genügt dort, wo keine solche Beschränkung gilt. Dies sind allgemeine Informationen, keine Rechtsberatung; klären Sie Ihren Fall mit einer Datenschutzfachperson.',
+        content: [
+'Ein Review-Bot liest Ihren Quellcode. Damit wird die Anbieterwahl in drei großen Märkten zu einer Frage der Datenverwaltung, nicht nur zu einem Funktionsvergleich.',
+'**Europäische Union und DACH**: Quellcode, der personenbezogene Daten, Zugangsdaten oder Kundenkennungen enthält, fällt wie jede andere Verarbeitung unter die DSGVO, und ein SaaS-Review-Bot, der Diffs an ein in den USA gehostetes Modell sendet, ist eine Drittlandübermittlung nach Art. 44–49, sofern die Bedingungen und die Infrastruktur des Anbieters nichts anderes vorsehen. Sie brauchen mit dem gewählten Anbieter einen Auftragsverarbeitungsvertrag nach Art. 28, und deutsche Organisationen, die sich an den BSI-Empfehlungen zur Cloud-Nutzung orientieren, müssen in der Regel belegen können, wohin der Code tatsächlich geht. Ein selbst betriebener Reviewer, etwa Qodo Enterprise mit eigenem Schlüssel, kann Code und Modellaufruf innerhalb Ihrer Grenze halten, sofern auch das angebundene Modell dort läuft.',
+'**Japan**: Japans KI-Leitlinien für Unternehmen legen Wert darauf, zu wissen, wohin Daten gehen; manche Teams bevorzugen deshalb bei regulierter Arbeit Inferenz im eigenen Haus. Für Code-Review heißt das: Vorrang für Single-Tenant- oder On-Premises-Betrieb gegenüber einem geteilten SaaS-Reviewer, und eine Aufzeichnung darüber, welches Modell welchen Diff gesehen hat. Qodos Single-Tenant- und On-Prem-Optionen passen direkt zu dieser Haltung; CodeRabbit und Greptile bieten Selbstbetrieb nur in ihren Enterprise-Stufen — prüfen Sie die Details, bevor Sie annehmen, dass sie eine interne Prüfung bestehen.',
+'**China**: Das Datensicherheitsgesetz (数据安全法) und die CAC-Regeln zur grenzüberschreitenden Datenübermittlung können greifen, wenn proprietärer Quellcode an einen ausländischen Modellanbieter geht. Teams auf dem Festland müssen die Review womöglich auf inländischer Infrastruktur mit einem konformen Modell betreiben; prüfen Sie, was der jeweilige Anbieter bietet. Ein selbst betriebener Reviewer mit lokalem Modell ist ein praktikables Muster; siehe [beste lokale LLMs für Code-Review](/de/local-llms/best-local-llms-code-review).',
+'Setzen Sie in jedem Markt, in dem Sie belegen müssen, wohin Ihr Quellcode ging und welches Modell ihn verarbeitet hat, auf On-Premises- oder Single-Tenant-Betrieb. Ein geteilter SaaS-Reviewer genügt dort, wo keine solche Beschränkung gilt. Dies sind allgemeine Informationen, keine Rechtsberatung; klären Sie Ihren Fall mit einer Datenschutzfachperson.'],
       },
       commonMistakes: {
         id: 'common-mistakes',
@@ -955,21 +934,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Quellen',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'CodeRabbit-Preise', description: 'Preise je Review, Dateigrenzen, alte Platzpreise und 14-Tage-Test.' },
-          { url: 'https://docs.coderabbit.ai/management/plans', title: 'CodeRabbit-Dokumentation zu Tarifen', description: 'Free-Plan, Open-Source-Grenzen und Abrechnung pro Review.' },
-          { url: 'https://www.greptile.com/pricing', title: 'Greptile-Preise', description: 'Starter-Stufe, Credit-Preis, Rabatte und Enterprise-Funktionen.' },
-          { url: 'https://www.greptile.com/docs/account/billing-seats', title: 'Greptile-Dokumentation zur Abrechnung', description: 'Credits je Prüfstufe und TREX-Lauf.' },
-          { url: 'https://www.greptile.com/docs/integrations/code-providers', title: 'Greptile-Code-Anbieter', description: 'Welche Git-Hosts in welchem Tarif verfügbar sind.' },
-          { url: 'https://www.greptile.com/docs/security-review/setup', title: 'Greptile Security Review einrichten', description: 'Security Review geht auch ohne Code Review.' },
-          { url: 'https://www.greptile.com/docs/trex/overview', title: 'Greptile-Dokumentation zu TREX', description: 'Funktionsweise und Kosten des Test-Agenten.' },
-          { url: 'https://www.greptile.com/greptile-vs-coderabbit', title: 'Greptile vs CodeRabbit (Greptile)', description: 'Anbietervergleich mit den genannten Benchmarkzahlen.' },
-          { url: 'https://www.qodo.ai/pricing/', title: 'Qodo-Preise', description: 'Pro-Team-Preis, Credits, Test und Enterprise-Funktionen.' },
-          { url: 'https://docs.qodo.ai/install-qodo/deployment-model-support', title: 'Qodo-Betriebsmodelle', description: 'Betriebsoptionen je Git-Anbieter.' },
-          { url: 'https://docs.qodo.ai/qodo-ide-plugin-deprecation', title: 'Einstellung des Qodo-IDE-Plugins', description: 'Hinweis zur Einstellung und zum Ersatz.' },
-          { url: 'https://partners.dub.co/coderabbit', title: 'CodeRabbit-Partnerprogramm (über Dub)', description: 'Bestätigt 30 $ je Lead.' },
-          { url: 'https://www.greptile.com/partners', title: 'Greptile-Partnerseite', description: 'Bestätigt: technische Integrationen, kein Affiliate-Programm.' },
-        ],
+        items: [
+'[CodeRabbit-Preise](https://www.coderabbit.ai/pricing) — Preise je Review, Dateigrenzen, alte Platzpreise und 14-Tage-Test.',
+'[CodeRabbit-Dokumentation zu Tarifen](https://docs.coderabbit.ai/management/plans) — Free-Plan, Open-Source-Grenzen und Abrechnung pro Review.',
+'[Greptile-Preise](https://www.greptile.com/pricing) — Starter-Stufe, Credit-Preis, Rabatte und Enterprise-Funktionen.',
+'[Greptile-Dokumentation zur Abrechnung](https://www.greptile.com/docs/account/billing-seats) — Credits je Prüfstufe und TREX-Lauf.',
+'[Greptile-Code-Anbieter](https://www.greptile.com/docs/integrations/code-providers) — Welche Git-Hosts in welchem Tarif verfügbar sind.',
+'[Greptile Security Review einrichten](https://www.greptile.com/docs/security-review/setup) — Security Review geht auch ohne Code Review.',
+'[Greptile-Dokumentation zu TREX](https://www.greptile.com/docs/trex/overview) — Funktionsweise und Kosten des Test-Agenten.',
+'[Greptile vs CodeRabbit (Greptile)](https://www.greptile.com/greptile-vs-coderabbit) — Anbietervergleich mit den genannten Benchmarkzahlen.',
+'[Qodo-Preise](https://www.qodo.ai/pricing/) — Pro-Team-Preis, Credits, Test und Enterprise-Funktionen.',
+'[Qodo-Betriebsmodelle](https://docs.qodo.ai/install-qodo/deployment-model-support) — Betriebsoptionen je Git-Anbieter.',
+'[Einstellung des Qodo-IDE-Plugins](https://docs.qodo.ai/qodo-ide-plugin-deprecation) — Hinweis zur Einstellung und zum Ersatz.',
+'[CodeRabbit-Partnerprogramm (über Dub)](https://partners.dub.co/coderabbit) — Bestätigt 30 $ je Lead.',
+'[Greptile-Partnerseite](https://www.greptile.com/partners) — Bestätigt: technische Integrationen, kein Affiliate-Programm.'],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1404,22 +1382,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'Revisión de código con IA en la UE, Japón y China',
-        content: 'Un bot de revisión lee tu código fuente. Eso convierte la elección de proveedor en una cuestión de gobernanza de datos en tres mercados importantes, no solo en una comparativa de funciones.',
-        subsections: [
-          {
-            title: 'Unión Europea',
-            content: 'El código fuente que contiene datos personales, credenciales o identificadores de clientes queda bajo el RGPD como cualquier otro tratamiento, y un bot SaaS que envía diffs a un modelo alojado en EE. UU. constituye una transferencia internacional según los artículos 44 a 49, salvo que las condiciones e infraestructura del proveedor digan otra cosa. Necesitas un contrato de encargo del tratamiento conforme al artículo 28 con el proveedor que elijas, y en España la AEPD espera poder ver dónde acaba realmente el código. Un revisor autoalojado u on-premise, como Qodo Enterprise con tu propia clave, puede mantener el código y la llamada al modelo dentro de tu perímetro, siempre que el modelo conectado también esté alojado allí.',
-          },
-          {
-            title: 'Japón',
-            content: 'El programa de gobernanza de IA del METI empuja a las empresas japonesas hacia rutas de datos auditables y, para trabajo regulado, hacia la inferencia on-premise. Para la revisión de código eso se traduce en preferir despliegues autoalojados o single-tenant frente a un revisor SaaS compartido, y en conservar registro de qué modelo vio qué diff. Las opciones single-tenant y on-premise de Qodo encajan directamente con esa postura; CodeRabbit y Greptile ofrecen autoalojamiento solo en sus planes Enterprise, así que confirma los detalles antes de dar por hecho que superan una revisión interna.',
-          },
-          {
-            title: 'China',
-            content: 'Bajo la Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencia transfronteriza, el problema de cumplimiento es enviar código fuente propietario a un proveedor de modelos extranjero, no el bot de revisión en sí. Los despliegues que atienden a equipos de China continental normalmente exigen que la revisión se ejecute en infraestructura doméstica contra un modelo local conforme, algo que ninguno de estos tres productos SaaS ofrece por defecto. Un revisor autoalojado contra un modelo local es el patrón viable: consulta [mejores LLM locales para revisión de código](/es/local-llms/best-local-llms-code-review).',
-          },
-        ],
-        note: 'Usa un despliegue on-premise o single-tenant en cualquier mercado donde tengas que poder declarar adónde fue tu código fuente y qué modelo lo procesó. Un revisor SaaS compartido vale donde no se aplique esa restricción. Esto es información general, no asesoramiento legal; consulta tu caso con un especialista en protección de datos.',
+        content: [
+'Un bot de revisión lee tu código fuente. Eso convierte la elección de proveedor en una cuestión de gobernanza de datos en tres mercados importantes, no solo en una comparativa de funciones.',
+'**Unión Europea**: El código fuente que contiene datos personales, credenciales o identificadores de clientes queda bajo el RGPD como cualquier otro tratamiento, y un bot SaaS que envía diffs a un modelo alojado en EE. UU. constituye una transferencia internacional según los artículos 44 a 49, salvo que las condiciones e infraestructura del proveedor digan otra cosa. Necesitas un contrato de encargo del tratamiento conforme al artículo 28 con el proveedor que elijas, y en España la AEPD espera poder ver dónde acaba realmente el código. Un revisor autoalojado u on-premise, como Qodo Enterprise con tu propia clave, puede mantener el código y la llamada al modelo dentro de tu perímetro, siempre que el modelo conectado también esté alojado allí.',
+'**Japón**: La guía japonesa de IA para empresas da importancia a saber adónde van los datos, por lo que algunos equipos prefieren inferencia on-premise para trabajo regulado. Para la revisión de código eso se traduce en preferir despliegues autoalojados o single-tenant frente a un revisor SaaS compartido, y en conservar registro de qué modelo vio qué diff. Las opciones single-tenant y on-premise de Qodo encajan directamente con esa postura; CodeRabbit y Greptile ofrecen autoalojamiento solo en sus planes Enterprise, así que confirma los detalles antes de dar por hecho que superan una revisión interna.',
+'**China**: La Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencia transfronteriza pueden aplicarse al enviar código propietario a un proveedor de modelos extranjero. Los equipos de China continental pueden necesitar que la revisión se ejecute en infraestructura nacional con un modelo conforme; comprueba qué ofrece cada proveedor. Un revisor autoalojado con un modelo local es un patrón viable: consulta [mejores LLM locales para revisión de código](/es/local-llms/best-local-llms-code-review).',
+'Usa un despliegue on-premise o single-tenant en cualquier mercado donde tengas que poder declarar adónde fue tu código fuente y qué modelo lo procesó. Un revisor SaaS compartido vale donde no se aplique esa restricción. Esto es información general, no asesoramiento legal; consulta tu caso con un especialista en protección de datos.'],
       },
       commonMistakes: {
         id: 'common-mistakes',
@@ -1519,21 +1487,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fuentes',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'Precios de CodeRabbit', description: 'Precio por revisión, límites de archivos, precios antiguos por puesto y prueba.' },
-          { url: 'https://docs.coderabbit.ai/management/plans', title: 'Documentación de planes de CodeRabbit', description: 'Plan Free, límites open source y pago por revisión.' },
-          { url: 'https://www.greptile.com/pricing', title: 'Precios de Greptile', description: 'Plan Starter, precio del crédito, descuentos y Enterprise.' },
-          { url: 'https://www.greptile.com/docs/account/billing-seats', title: 'Facturación de Greptile', description: 'Créditos por nivel de revisión y por TREX.' },
-          { url: 'https://www.greptile.com/docs/integrations/code-providers', title: 'Proveedores de código de Greptile', description: 'Qué hosts Git hay en cada plan.' },
-          { url: 'https://www.greptile.com/docs/security-review/setup', title: 'Activar Greptile Security Review', description: 'Se puede activar sin Code Review.' },
-          { url: 'https://www.greptile.com/docs/trex/overview', title: 'Documentación de TREX', description: 'Cómo funciona el agente de pruebas y cuánto cuesta.' },
-          { url: 'https://www.greptile.com/greptile-vs-coderabbit', title: 'Greptile vs CodeRabbit (Greptile)', description: 'Comparativa del proveedor con las cifras citadas.' },
-          { url: 'https://www.qodo.ai/pricing/', title: 'Precios de Qodo', description: 'Precio de Pro Team, créditos, prueba y Enterprise.' },
-          { url: 'https://docs.qodo.ai/install-qodo/deployment-model-support', title: 'Modelos de despliegue de Qodo', description: 'Opciones por proveedor Git.' },
-          { url: 'https://docs.qodo.ai/qodo-ide-plugin-deprecation', title: 'Retirada del plugin de IDE de Qodo', description: 'Aviso de retirada y sustituto.' },
-          { url: 'https://partners.dub.co/coderabbit', title: 'Programa de afiliados de CodeRabbit (Dub)', description: 'Confirma los 30 $ por lead.' },
-          { url: 'https://www.greptile.com/partners', title: 'Página Partners de Greptile', description: 'Confirma que son integraciones, no afiliados.' },
-        ],
+        items: [
+'[Precios de CodeRabbit](https://www.coderabbit.ai/pricing) — Precio por revisión, límites de archivos, precios antiguos por puesto y prueba.',
+'[Documentación de planes de CodeRabbit](https://docs.coderabbit.ai/management/plans) — Plan Free, límites open source y pago por revisión.',
+'[Precios de Greptile](https://www.greptile.com/pricing) — Plan Starter, precio del crédito, descuentos y Enterprise.',
+'[Facturación de Greptile](https://www.greptile.com/docs/account/billing-seats) — Créditos por nivel de revisión y por TREX.',
+'[Proveedores de código de Greptile](https://www.greptile.com/docs/integrations/code-providers) — Qué hosts Git hay en cada plan.',
+'[Activar Greptile Security Review](https://www.greptile.com/docs/security-review/setup) — Se puede activar sin Code Review.',
+'[Documentación de TREX](https://www.greptile.com/docs/trex/overview) — Cómo funciona el agente de pruebas y cuánto cuesta.',
+'[Greptile vs CodeRabbit (Greptile)](https://www.greptile.com/greptile-vs-coderabbit) — Comparativa del proveedor con las cifras citadas.',
+'[Precios de Qodo](https://www.qodo.ai/pricing/) — Precio de Pro Team, créditos, prueba y Enterprise.',
+'[Modelos de despliegue de Qodo](https://docs.qodo.ai/install-qodo/deployment-model-support) — Opciones por proveedor Git.',
+'[Retirada del plugin de IDE de Qodo](https://docs.qodo.ai/qodo-ide-plugin-deprecation) — Aviso de retirada y sustituto.',
+'[Programa de afiliados de CodeRabbit (Dub)](https://partners.dub.co/coderabbit) — Confirma los 30 $ por lead.',
+'[Página Partners de Greptile](https://www.greptile.com/partners) — Confirma que son integraciones, no afiliados.'],
       },
       relatedReading: {
         id: 'related-reading',
@@ -1952,22 +1919,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'La revue de code IA dans l\'UE, au Japon et en Chine',
-        content: 'Un bot de revue lit votre code source. Cela fait du choix du fournisseur une question de gouvernance des données sur trois marchés majeurs, et pas seulement un comparatif de fonctionnalités.',
-        subsections: [
-          {
-            title: 'Union européenne',
-            content: 'Un code source contenant des données personnelles, des identifiants ou des références clients relève du RGPD comme tout autre traitement, et un bot SaaS qui envoie des diffs vers un modèle hébergé aux Etats-Unis constitue un transfert hors UE au sens des articles 44 à 49, sauf mention contraire dans les conditions et l\'infrastructure du fournisseur. Il vous faut un contrat de sous-traitance au titre de l\'article 28 avec le fournisseur retenu, et la CNIL attend que vous puissiez montrer où part réellement le code ; sa recommandation d\'une IA locale pour les données professionnelles sensibles va dans le même sens. Un relecteur auto-hébergé ou on-premise, comme Qodo Enterprise avec votre propre clé, peut garder le code et l’appel au modèle dans votre périmètre, à condition que le modèle connecté y soit aussi hébergé.',
-          },
-          {
-            title: 'Japon',
-            content: 'Le programme de gouvernance de l\'IA du METI pousse les entreprises japonaises vers des chemins de données auditables et, pour les travaux régulés, vers l\'inférence on-premise. Pour la revue de code, cela se traduit par une préférence pour un déploiement auto-hébergé ou single-tenant plutôt qu\'un relecteur SaaS mutualisé, et par la conservation d\'une trace indiquant quel modèle a vu quel diff. Les options single-tenant et on-premise de Qodo correspondent directement à cette posture ; CodeRabbit et Greptile ne proposent l\'auto-hébergément qu\'à leurs offres Enterprise, vérifiez donc les détails avant de supposer qu\'ils passeront une revue interne.',
-          },
-          {
-            title: 'Chine',
-            content: 'Sous la loi sur la sécurité des données (数据安全法) et les règles de la CAC sur les transferts transfrontaliers, le problème de conformité consiste à envoyer du code source propriétaire à un fournisseur de modèles étranger, et non le bot de revue lui-même. Les déploiements servant des équipes en Chine continentale exigent généralement que la revue s\'exécute sur une infrastructure domestique face à un modèle local conforme, ce qu\'aucun de ces trois produits SaaS n\'offre par défaut. Un relecteur auto-hébergé face à un modèle local est le schéma viable — voir [les meilleurs LLM locaux pour la revue de code](/fr/local-llms/best-local-llms-code-review).',
-          },
-        ],
-        note: 'Utilisez un déploiement on-premise ou single-tenant sur tout marché où vous devez pouvoir déclarer où est parti votre code source et quel modèle l\'a traité. Un relecteur SaaS mutualisé convient là où aucune restriction de ce type ne s\'applique. Il s’agit d’informations générales et non d’un conseil juridique ; faites vérifier votre situation par un spécialiste de la protection des données.',
+        content: [
+'Un bot de revue lit votre code source. Cela fait du choix du fournisseur une question de gouvernance des données sur trois marchés majeurs, et pas seulement un comparatif de fonctionnalités.',
+'**Union européenne**: Un code source contenant des données personnelles, des identifiants ou des références clients relève du RGPD comme tout autre traitement, et un bot SaaS qui envoie des diffs vers un modèle hébergé aux Etats-Unis constitue un transfert hors UE au sens des articles 44 à 49, sauf mention contraire dans les conditions et l\'infrastructure du fournisseur. Il vous faut un contrat de sous-traitance au titre de l\'article 28 avec le fournisseur retenu, et la CNIL attend que vous puissiez montrer où part réellement le code ; sa recommandation d\'une IA locale pour les données professionnelles sensibles va dans le même sens. Un relecteur auto-hébergé ou on-premise, comme Qodo Enterprise avec votre propre clé, peut garder le code et l’appel au modèle dans votre périmètre, à condition que le modèle connecté y soit aussi hébergé.',
+'**Japon**: Les lignes directrices japonaises sur l\'IA pour les entreprises insistent sur la connaissance du trajet des données ; certaines équipes préfèrent donc l\'inférence on-premise pour les travaux régulés. Pour la revue de code, cela se traduit par une préférence pour un déploiement auto-hébergé ou single-tenant plutôt qu\'un relecteur SaaS mutualisé, et par la conservation d\'une trace indiquant quel modèle a vu quel diff. Les options single-tenant et on-premise de Qodo correspondent directement à cette posture ; CodeRabbit et Greptile ne proposent l\'auto-hébergément qu\'à leurs offres Enterprise, vérifiez donc les détails avant de supposer qu\'ils passeront une revue interne.',
+'**Chine**: La loi sur la sécurité des données (数据安全法) et les règles de la CAC sur les transferts transfrontaliers peuvent s\'appliquer quand du code propriétaire est envoyé à un fournisseur de modèles étranger. Les équipes en Chine continentale peuvent devoir exécuter la revue sur une infrastructure nationale avec un modèle conforme ; vérifiez ce que propose chaque fournisseur. Un relecteur auto-hébergé avec un modèle local est un schéma viable — voir [les meilleurs LLM locaux pour la revue de code](/fr/local-llms/best-local-llms-code-review).',
+'Utilisez un déploiement on-premise ou single-tenant sur tout marché où vous devez pouvoir déclarer où est parti votre code source et quel modèle l\'a traité. Un relecteur SaaS mutualisé convient là où aucune restriction de ce type ne s\'applique. Il s’agit d’informations générales et non d’un conseil juridique ; faites vérifier votre situation par un spécialiste de la protection des données.'],
       },
       commonMistakes: {
         id: 'common-mistakes',
@@ -2067,21 +2024,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Sources',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'Tarifs CodeRabbit', description: 'Prix à la revue, limites de fichiers, anciens prix au poste et essai.' },
-          { url: 'https://docs.coderabbit.ai/management/plans', title: 'Documentation des offres CodeRabbit', description: 'Offre Free, limites open source et paiement à la revue.' },
-          { url: 'https://www.greptile.com/pricing', title: 'Tarifs Greptile', description: 'Offre Starter, prix du crédit, remises et Enterprise.' },
-          { url: 'https://www.greptile.com/docs/account/billing-seats', title: 'Facturation Greptile', description: 'Crédits par niveau de revue et par TREX.' },
-          { url: 'https://www.greptile.com/docs/integrations/code-providers', title: 'Fournisseurs de code Greptile', description: 'Hébergeurs Git disponibles selon l’offre.' },
-          { url: 'https://www.greptile.com/docs/security-review/setup', title: 'Activer Greptile Security Review', description: 'Activable sans Code Review.' },
-          { url: 'https://www.greptile.com/docs/trex/overview', title: 'Documentation TREX', description: 'Fonctionnement et coût de l’agent de test.' },
-          { url: 'https://www.greptile.com/greptile-vs-coderabbit', title: 'Greptile vs CodeRabbit (Greptile)', description: 'Comparatif de l’éditeur avec les chiffres cités.' },
-          { url: 'https://www.qodo.ai/pricing/', title: 'Tarifs Qodo', description: 'Prix Pro Team, crédits, essai et Enterprise.' },
-          { url: 'https://docs.qodo.ai/install-qodo/deployment-model-support', title: 'Modèles de déploiement Qodo', description: 'Options selon le fournisseur Git.' },
-          { url: 'https://docs.qodo.ai/qodo-ide-plugin-deprecation', title: 'Retrait du plugin IDE de Qodo', description: 'Avis de retrait et remplacement.' },
-          { url: 'https://partners.dub.co/coderabbit', title: 'Programme d’affiliation CodeRabbit (Dub)', description: 'Confirme les 30 $ par lead.' },
-          { url: 'https://www.greptile.com/partners', title: 'Page Partners de Greptile', description: 'Confirme qu’il s’agit d’intégrations, pas d’affiliation.' },
-        ],
+        items: [
+'[Tarifs CodeRabbit](https://www.coderabbit.ai/pricing) — Prix à la revue, limites de fichiers, anciens prix au poste et essai.',
+'[Documentation des offres CodeRabbit](https://docs.coderabbit.ai/management/plans) — Offre Free, limites open source et paiement à la revue.',
+'[Tarifs Greptile](https://www.greptile.com/pricing) — Offre Starter, prix du crédit, remises et Enterprise.',
+'[Facturation Greptile](https://www.greptile.com/docs/account/billing-seats) — Crédits par niveau de revue et par TREX.',
+'[Fournisseurs de code Greptile](https://www.greptile.com/docs/integrations/code-providers) — Hébergeurs Git disponibles selon l’offre.',
+'[Activer Greptile Security Review](https://www.greptile.com/docs/security-review/setup) — Activable sans Code Review.',
+'[Documentation TREX](https://www.greptile.com/docs/trex/overview) — Fonctionnement et coût de l’agent de test.',
+'[Greptile vs CodeRabbit (Greptile)](https://www.greptile.com/greptile-vs-coderabbit) — Comparatif de l’éditeur avec les chiffres cités.',
+'[Tarifs Qodo](https://www.qodo.ai/pricing/) — Prix Pro Team, crédits, essai et Enterprise.',
+'[Modèles de déploiement Qodo](https://docs.qodo.ai/install-qodo/deployment-model-support) — Options selon le fournisseur Git.',
+'[Retrait du plugin IDE de Qodo](https://docs.qodo.ai/qodo-ide-plugin-deprecation) — Avis de retrait et remplacement.',
+'[Programme d’affiliation CodeRabbit (Dub)](https://partners.dub.co/coderabbit) — Confirme les 30 $ par lead.',
+'[Page Partners de Greptile](https://www.greptile.com/partners) — Confirme qu’il s’agit d’intégrations, pas d’affiliation.'],
       },
       relatedReading: {
         id: 'related-reading',
@@ -2508,22 +2464,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'Revisão de código com IA na UE, no Japão e na China',
-        content: 'Um bot de revisão le seu código-fonte. Isso torna a escolha do fornecedor uma questão de governança de dados em três mercados importantes, e não apenas uma comparação de recursos.',
-        subsections: [
-          {
-            title: 'União Europeia',
-            content: 'Codigo-fonte que contém dados pessoais, credenciais ou referências a clientes recai sob o GDPR como qualquer outro tratamento, e um bot SaaS que envia diffs para um modelo hospedado nos EUA constitui transferência para fora da UE nos termos dos artigos 44 a 49, salvo indicação em contrário nos termos e na infraestrutura do fornecedor. Você precisa de um contrato de operador nos termos do artigo 28 com o fornecedor escolhido, e a CNIL espera que você consiga mostrar para onde o código realmente vai; a recomendação dela de IA local para dados empresariais sensíveis aponta na mesma direção. Um revisor auto-hospedado ou on-premise, como o Qodo Enterprise com chave própria, pode manter o código e a chamada ao modelo dentro do seu perímetro, desde que o modelo conectado também esteja hospedado ali.',
-          },
-          {
-            title: 'Japao',
-            content: 'O programa de governança de IA do METI empurra empresas japonesas para caminhos de dados auditáveis e, em trabalho regulado, para inferência on-premise. Para revisão de código, isso se traduz em preferir implantação auto-hospedada ou single-tenant a um revisor SaaS compartilhado, e em manter um registro de qual modelo viu qual diff. As opções single-tenant e on-premise do Qodo se encaixam diretamente nessa postura; CodeRabbit e Greptile só oferecem auto-hospedagem nos planos Enterprise, então verifique os detalhes antes de supor que passarão numa revisão interna.',
-          },
-          {
-            title: 'China',
-            content: 'Sob a Lei de Segurança de Dados (数据安全法) e as regras da CAC para transferências transfronteiriças, o problema de conformidade é enviar código-fonte proprietário a um fornecedor de modelos estrangeiro, não o bot de revisão em si. Implantações que atendem times na China continental normalmente exigem que a revisão rode em infraestrutura doméstica contra um modelo local em conformidade, o que nenhum desses três produtos SaaS oferece por padrão. Um revisor auto-hospedado contra um modelo local e o padrão viável — veja [melhores LLMs locais para revisão de código](/pt/local-llms/best-local-llms-code-review).',
-          },
-        ],
-        note: 'Use implantação on-premise ou single-tenant em qualquer mercado onde você precise declarar para onde seu código-fonte foi e qual modelo o processou. Um revisor SaaS compartilhado serve onde nenhuma restrição dessas se aplica. Estas são informações gerais, não aconselhamento jurídico; avalie o seu caso com um especialista em proteção de dados.',
+        content: [
+'Um bot de revisão le seu código-fonte. Isso torna a escolha do fornecedor uma questão de governança de dados em três mercados importantes, e não apenas uma comparação de recursos.',
+'**União Europeia**: Codigo-fonte que contém dados pessoais, credenciais ou referências a clientes recai sob o GDPR como qualquer outro tratamento, e um bot SaaS que envia diffs para um modelo hospedado nos EUA constitui transferência para fora da UE nos termos dos artigos 44 a 49, salvo indicação em contrário nos termos e na infraestrutura do fornecedor. Você precisa de um contrato de operador nos termos do artigo 28 com o fornecedor escolhido, e a CNIL espera que você consiga mostrar para onde o código realmente vai; a recomendação dela de IA local para dados empresariais sensíveis aponta na mesma direção. Um revisor auto-hospedado ou on-premise, como o Qodo Enterprise com chave própria, pode manter o código e a chamada ao modelo dentro do seu perímetro, desde que o modelo conectado também esteja hospedado ali.',
+'**Japao**: As diretrizes de IA do Japão para empresas dão peso a saber para onde os dados vão, por isso algumas equipes preferem inferência on-premise em trabalho regulado. Para revisão de código, isso se traduz em preferir implantação auto-hospedada ou single-tenant a um revisor SaaS compartilhado, e em manter um registro de qual modelo viu qual diff. As opções single-tenant e on-premise do Qodo se encaixam diretamente nessa postura; CodeRabbit e Greptile só oferecem auto-hospedagem nos planos Enterprise, então verifique os detalhes antes de supor que passarão numa revisão interna.',
+'**China**: A Lei de Segurança de Dados (数据安全法) e as regras da CAC para transferências transfronteiriças podem se aplicar quando código proprietário é enviado a um fornecedor de modelos estrangeiro. Times na China continental podem precisar rodar a revisão em infraestrutura doméstica com um modelo em conformidade; verifique o que cada fornecedor oferece. Um revisor auto-hospedado com um modelo local é um padrão viável — veja [melhores LLMs locais para revisão de código](/pt/local-llms/best-local-llms-code-review).',
+'Use implantação on-premise ou single-tenant em qualquer mercado onde você precise declarar para onde seu código-fonte foi e qual modelo o processou. Um revisor SaaS compartilhado serve onde nenhuma restrição dessas se aplica. Estas são informações gerais, não aconselhamento jurídico; avalie o seu caso com um especialista em proteção de dados.'],
       },
       commonMistakes: {
         id: 'common-mistakes',
@@ -2623,21 +2569,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'Fontes',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'Preços do CodeRabbit', description: 'Preço por revisão, limites de arquivos, preços antigos por assento e teste.' },
-          { url: 'https://docs.coderabbit.ai/management/plans', title: 'Documentação de planos do CodeRabbit', description: 'Plano Free, limites open source e pagamento por revisão.' },
-          { url: 'https://www.greptile.com/pricing', title: 'Preços do Greptile', description: 'Plano Starter, preço do crédito, descontos e Enterprise.' },
-          { url: 'https://www.greptile.com/docs/account/billing-seats', title: 'Cobrança do Greptile', description: 'Créditos por nível de revisão e por TREX.' },
-          { url: 'https://www.greptile.com/docs/integrations/code-providers', title: 'Provedores de código do Greptile', description: 'Quais hosts Git há em cada plano.' },
-          { url: 'https://www.greptile.com/docs/security-review/setup', title: 'Ativar o Greptile Security Review', description: 'Pode ser ativado sem Code Review.' },
-          { url: 'https://www.greptile.com/docs/trex/overview', title: 'Documentação do TREX', description: 'Como funciona o agente de testes e quanto custa.' },
-          { url: 'https://www.greptile.com/greptile-vs-coderabbit', title: 'Greptile vs CodeRabbit (Greptile)', description: 'Comparativo do fornecedor com os números citados.' },
-          { url: 'https://www.qodo.ai/pricing/', title: 'Preços do Qodo', description: 'Preço do Pro Team, créditos, teste e Enterprise.' },
-          { url: 'https://docs.qodo.ai/install-qodo/deployment-model-support', title: 'Modelos de implantação do Qodo', description: 'Opções por provedor Git.' },
-          { url: 'https://docs.qodo.ai/qodo-ide-plugin-deprecation', title: 'Fim do plugin de IDE do Qodo', description: 'Aviso de descontinuação e substituto.' },
-          { url: 'https://partners.dub.co/coderabbit', title: 'Programa de afiliados do CodeRabbit (Dub)', description: 'Confirma US$ 30 por lead.' },
-          { url: 'https://www.greptile.com/partners', title: 'Página Partners do Greptile', description: 'Confirma que são integrações, não afiliados.' },
-        ],
+        items: [
+'[Preços do CodeRabbit](https://www.coderabbit.ai/pricing) — Preço por revisão, limites de arquivos, preços antigos por assento e teste.',
+'[Documentação de planos do CodeRabbit](https://docs.coderabbit.ai/management/plans) — Plano Free, limites open source e pagamento por revisão.',
+'[Preços do Greptile](https://www.greptile.com/pricing) — Plano Starter, preço do crédito, descontos e Enterprise.',
+'[Cobrança do Greptile](https://www.greptile.com/docs/account/billing-seats) — Créditos por nível de revisão e por TREX.',
+'[Provedores de código do Greptile](https://www.greptile.com/docs/integrations/code-providers) — Quais hosts Git há em cada plano.',
+'[Ativar o Greptile Security Review](https://www.greptile.com/docs/security-review/setup) — Pode ser ativado sem Code Review.',
+'[Documentação do TREX](https://www.greptile.com/docs/trex/overview) — Como funciona o agente de testes e quanto custa.',
+'[Greptile vs CodeRabbit (Greptile)](https://www.greptile.com/greptile-vs-coderabbit) — Comparativo do fornecedor com os números citados.',
+'[Preços do Qodo](https://www.qodo.ai/pricing/) — Preço do Pro Team, créditos, teste e Enterprise.',
+'[Modelos de implantação do Qodo](https://docs.qodo.ai/install-qodo/deployment-model-support) — Opções por provedor Git.',
+'[Fim do plugin de IDE do Qodo](https://docs.qodo.ai/qodo-ide-plugin-deprecation) — Aviso de descontinuação e substituto.',
+'[Programa de afiliados do CodeRabbit (Dub)](https://partners.dub.co/coderabbit) — Confirma US$ 30 por lead.',
+'[Página Partners do Greptile](https://www.greptile.com/partners) — Confirma que são integrações, não afiliados.'],
       },
       relatedReading: {
         id: 'related-reading',
@@ -3039,22 +2984,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'EU・日本・中国におけるAIコードレビュー',
-        content: 'レビューボットはあなたのソースコードを読みます。そのためベンダー選定は主要3市場においてデータガバナンスの問題となり、単なる機能比較では済みません。',
-        subsections: [
-          {
-            title: '欧州連合',
-            content: '個人データ、認証情報、顧客への言及を含むソースコードは他の処理と同様にGDPRの対象であり、差分を米国ホストのモデルへ送るSaaSボットは、ベンダーの契約条件とインフラに別段の定めがない限り、第44条から第49条にいうEU域外移転にあたります。選定したベンダーとは第28条に基づく処理者契約が必要で、CNILはコードが実際にどこへ行くのかを示せることを求めています。機微な業務データにはローカルAIをという同機関の推奨も同じ方向を指しています。自社鍵を使うQodo Enterpriseのような自社運用やオンプレミスのレビュー環境なら、接続するモデルも同じ境界内で動かす場合に、コードとモデル呼び出しを境界内にとどめられます。',
-          },
-          {
-            title: '日本',
-            content: '経済産業省のAIガバナンス関連の取り組みは、日本企業を監査可能なデータ経路へ、そして規制対象の業務ではオンプレミス推論へと向かわせています。コードレビューでこれは、共有型のSaaSレビューアーよりも自社運用またはシングルテナント導入を選ぶこと、そしてどのモデルがどの差分を見たかの記録を残すことを意味します。Qodoのシングルテナントおよびオンプレミスの選択肢はこの姿勢に直接合致します。CodeRabbitとGreptileが自社運用を提供するのはEnterpriseプランのみなので、社内レビューを通ると決めてかからず詳細を確認してください。',
-          },
-          {
-            title: '中国',
-            content: 'データセキュリティ法（数据安全法）とCACの越境移転規則の下で、コンプライアンス上の問題はレビューボットそのものではなく、自社のソースコードを外国のモデルベンダーへ送ることにあります。中国本土のチームに提供する場合、通常はレビューを国内インフラ上で適合するローカルモデルに対して実行することが求められますが、これら3つのSaaS製品はいずれも標準では提供していません。ローカルモデルに対して自社運用のレビューアーを動かすのが実行可能な形です。[コードレビュー向けの最適なローカルLLM](/ja/local-llms/best-local-llms-code-review)をご覧ください。',
-          },
-        ],
-        note: 'ソースコードがどこへ行き、どのモデルが処理したかを申告できる必要がある市場では、オンプレミスまたはシングルテナント導入を使ってください。そうした制約がない場所では共有型SaaSレビューアーで問題ありません。これは一般的な情報であり、法的助言ではありません。個別の事情は専門家に確認してください。',
+        content: [
+'レビューボットはあなたのソースコードを読みます。そのためベンダー選定は主要3市場においてデータガバナンスの問題となり、単なる機能比較では済みません。',
+'**欧州連合**：個人データ、認証情報、顧客への言及を含むソースコードは他の処理と同様にGDPRの対象であり、差分を米国ホストのモデルへ送るSaaSボットは、ベンダーの契約条件とインフラに別段の定めがない限り、第44条から第49条にいうEU域外移転にあたります。選定したベンダーとは第28条に基づく処理者契約が必要で、CNILはコードが実際にどこへ行くのかを示せることを求めています。機微な業務データにはローカルAIをという同機関の推奨も同じ方向を指しています。自社鍵を使うQodo Enterpriseのような自社運用やオンプレミスのレビュー環境なら、接続するモデルも同じ境界内で動かす場合に、コードとモデル呼び出しを境界内にとどめられます。',
+'**日本**：日本の事業者向けAIガイドラインはデータの行き先を把握することを重視しており、規制対象の業務ではオンプレミス推論を選ぶチームもあります。コードレビューでこれは、共有型のSaaSレビューアーよりも自社運用またはシングルテナント導入を選ぶこと、そしてどのモデルがどの差分を見たかの記録を残すことを意味します。Qodoのシングルテナントおよびオンプレミスの選択肢はこの姿勢に直接合致します。CodeRabbitとGreptileが自社運用を提供するのはEnterpriseプランのみなので、社内レビューを通ると決めてかからず詳細を確認してください。',
+'**中国**：自社のソースコードを外国のモデルベンダーへ送る場合、データセキュリティ法（数据安全法）とCACの越境移転規則が適用されることがあります。中国本土のチームは、国内インフラ上の適合モデルでレビューを実行する必要が生じる場合があるため、各ベンダーの提供内容を確認してください。ローカルモデルに対して自社運用のレビューアーを動かすのは実行可能な形の一つです。[コードレビュー向けの最適なローカルLLM](/ja/local-llms/best-local-llms-code-review)をご覧ください。',
+'ソースコードがどこへ行き、どのモデルが処理したかを申告できる必要がある市場では、オンプレミスまたはシングルテナント導入を使ってください。そうした制約がない場所では共有型SaaSレビューアーで問題ありません。これは一般的な情報であり、法的助言ではありません。個別の事情は専門家に確認してください。'],
       },
       commonMistakes: {
         id: 'common-mistakes',
@@ -3118,21 +3053,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '出典',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'CodeRabbit料金', description: 'レビュー単価、ファイル上限、旧席料金、14日試用。' },
-          { url: 'https://docs.coderabbit.ai/management/plans', title: 'CodeRabbitプランの文書', description: 'Freeプラン、OSS上限、レビュー課金の仕組み。' },
-          { url: 'https://www.greptile.com/pricing', title: 'Greptile料金', description: 'Starter、クレジット価格、割引、Enterprise。' },
-          { url: 'https://www.greptile.com/docs/account/billing-seats', title: 'Greptile課金の文書', description: 'レビュー段階とTREXのクレジット数。' },
-          { url: 'https://www.greptile.com/docs/integrations/code-providers', title: 'Greptileのコードホスト', description: 'プラン別の対応Gitホスト。' },
-          { url: 'https://www.greptile.com/docs/security-review/setup', title: 'Greptile Security Reviewの設定', description: 'Code Reviewなしで有効化できます。' },
-          { url: 'https://www.greptile.com/docs/trex/overview', title: 'TREXの文書', description: 'テストエージェントの仕組みと費用。' },
-          { url: 'https://www.greptile.com/greptile-vs-coderabbit', title: 'Greptile vs CodeRabbit（Greptile）', description: '引用した数値を含むベンダーの比較。' },
-          { url: 'https://www.qodo.ai/pricing/', title: 'Qodo料金', description: 'Pro Teamの価格、クレジット、試用、Enterprise。' },
-          { url: 'https://docs.qodo.ai/install-qodo/deployment-model-support', title: 'Qodoの導入形態', description: 'Git基盤ごとの選択肢。' },
-          { url: 'https://docs.qodo.ai/qodo-ide-plugin-deprecation', title: 'Qodo IDEプラグインの廃止', description: '廃止と代替の案内。' },
-          { url: 'https://partners.dub.co/coderabbit', title: 'CodeRabbitアフィリエイト制度（Dub）', description: '1リード30ドルを確認。' },
-          { url: 'https://www.greptile.com/partners', title: 'GreptileのPartnersページ', description: '技術連携でありアフィリエイトではないことを確認。' },
-        ],
+        items: [
+'[CodeRabbit料金](https://www.coderabbit.ai/pricing)：レビュー単価、ファイル上限、旧席料金、14日試用。',
+'[CodeRabbitプランの文書](https://docs.coderabbit.ai/management/plans)：Freeプラン、OSS上限、レビュー課金の仕組み。',
+'[Greptile料金](https://www.greptile.com/pricing)：Starter、クレジット価格、割引、Enterprise。',
+'[Greptile課金の文書](https://www.greptile.com/docs/account/billing-seats)：レビュー段階とTREXのクレジット数。',
+'[Greptileのコードホスト](https://www.greptile.com/docs/integrations/code-providers)：プラン別の対応Gitホスト。',
+'[Greptile Security Reviewの設定](https://www.greptile.com/docs/security-review/setup)：Code Reviewなしで有効化できます。',
+'[TREXの文書](https://www.greptile.com/docs/trex/overview)：テストエージェントの仕組みと費用。',
+'[Greptile vs CodeRabbit（Greptile）](https://www.greptile.com/greptile-vs-coderabbit)：引用した数値を含むベンダーの比較。',
+'[Qodo料金](https://www.qodo.ai/pricing/)：Pro Teamの価格、クレジット、試用、Enterprise。',
+'[Qodoの導入形態](https://docs.qodo.ai/install-qodo/deployment-model-support)：Git基盤ごとの選択肢。',
+'[Qodo IDEプラグインの廃止](https://docs.qodo.ai/qodo-ide-plugin-deprecation)：廃止と代替の案内。',
+'[CodeRabbitアフィリエイト制度（Dub）](https://partners.dub.co/coderabbit)：1リード30ドルを確認。',
+'[GreptileのPartnersページ](https://www.greptile.com/partners)：技術連携でありアフィリエイトではないことを確認。'],
       },
       relatedReading: {
         id: 'related-reading',
@@ -3501,22 +3435,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: '欧盟、日本与中国的 AI 代码审查',
-        content: '审查机器人会读取你的源代码。因此在三个主要市场，选择供应商是数据治理问题，而不只是功能比较。',
-        subsections: [
-          {
-            title: '欧盟',
-            content: '包含个人数据、凭据或客户信息的源代码与其他处理活动一样受 GDPR 约束，而把差异发送到美国托管模型的 SaaS 机器人，除非供应商条款与基础设施另有说明，否则构成第 44 至 49 条意义上的欧盟境外传输。你需要与所选供应商签订第 28 条下的处理者协议，法国数据保护机构 CNIL 期望你能说明代码实际去了哪里；其关于敏感业务数据宜用本地 AI 的建议也指向同一方向。使用自有密钥的 Qodo Enterprise 等自托管或本地部署方案，只要所接模型也部署在同一边界内，就可以让代码和模型调用不出该边界。',
-          },
-          {
-            title: '日本',
-            content: '日本经济产业省的 AI 治理举措推动企业走向可审计的数据路径，并在受监管的业务中转向本地推理。就代码审查而言，这意味着优先选择自托管或单租户部署而非共享式 SaaS 审查者，并保留哪个模型看过哪份差异的记录。Qodo 的单租户与本地部署选项直接契合这一取向；CodeRabbit 与 Greptile 仅在企业版套餐中提供自托管，因此不要想当然地认为它们能通过内部评审，请先核实细节。',
-          },
-          {
-            title: '中国',
-            content: '在《数据安全法》与国家网信办的跨境数据传输规则之下，合规问题在于把自有源代码发送给境外模型供应商，而不在审查机器人本身。面向中国大陆团队的部署通常要求审查在境内基础设施上、针对合规的本地模型运行，而这三款 SaaS 产品默认都不提供。可行的做法是让自托管的审查者对接本地模型——参见[用于代码审查的最佳本地 LLM](/zh/local-llms/best-local-llms-code-review)。',
-          },
-        ],
-        note: '在任何你必须说明源代码去向以及由哪个模型处理的市场，都应采用本地或单租户部署。在不存在此类限制的地方，共享式 SaaS 审查者完全够用。以上为一般信息，不构成法律建议；请就具体情况咨询数据保护专业人士。',
+        content: [
+'审查机器人会读取你的源代码。因此在三个主要市场，选择供应商是数据治理问题，而不只是功能比较。',
+'**欧盟**：包含个人数据、凭据或客户信息的源代码与其他处理活动一样受 GDPR 约束，而把差异发送到美国托管模型的 SaaS 机器人，除非供应商条款与基础设施另有说明，否则构成第 44 至 49 条意义上的欧盟境外传输。你需要与所选供应商签订第 28 条下的处理者协议，法国数据保护机构 CNIL 期望你能说明代码实际去了哪里；其关于敏感业务数据宜用本地 AI 的建议也指向同一方向。使用自有密钥的 Qodo Enterprise 等自托管或本地部署方案，只要所接模型也部署在同一边界内，就可以让代码和模型调用不出该边界。',
+'**日本**：日本面向企业的 AI 指南重视掌握数据去向，因此部分团队在受监管业务中倾向于本地部署推理。就代码审查而言，这意味着优先选择自托管或单租户部署而非共享式 SaaS 审查者，并保留哪个模型看过哪份差异的记录。Qodo 的单租户与本地部署选项直接契合这一取向；CodeRabbit 与 Greptile 仅在企业版套餐中提供自托管，因此不要想当然地认为它们能通过内部评审，请先核实细节。',
+'**中国**：把自有源代码发送给境外模型供应商时，《数据安全法》和国家网信办的跨境数据传输规则可能适用。中国大陆团队可能需要在境内基础设施上、使用合规模型运行审查；请核实各供应商的实际支持情况。让自托管的审查者对接本地模型是一种可行做法——参见[用于代码审查的最佳本地 LLM](/zh/local-llms/best-local-llms-code-review)。',
+'在任何你必须说明源代码去向以及由哪个模型处理的市场，都应采用本地或单租户部署。在不存在此类限制的地方，共享式 SaaS 审查者完全够用。以上为一般信息，不构成法律建议；请就具体情况咨询数据保护专业人士。'],
       },
       commonMistakes: {
         id: 'common-mistakes',
@@ -3577,21 +3501,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '来源',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'CodeRabbit 价格', description: '按次价格、文件额度、旧席位价格与 14 天试用。' },
-          { url: 'https://docs.coderabbit.ai/management/plans', title: 'CodeRabbit 套餐文档', description: 'Free 套餐、开源限额与按次计费方式。' },
-          { url: 'https://www.greptile.com/pricing', title: 'Greptile 价格', description: 'Starter 层、额度价格、折扣与 Enterprise 功能。' },
-          { url: 'https://www.greptile.com/docs/account/billing-seats', title: 'Greptile 计费文档', description: '各审查档位与 TREX 的额度。' },
-          { url: 'https://www.greptile.com/docs/integrations/code-providers', title: 'Greptile 代码平台', description: '各套餐可用的 Git 平台。' },
-          { url: 'https://www.greptile.com/docs/security-review/setup', title: '开启 Greptile Security Review', description: '无需 Code Review 即可开启。' },
-          { url: 'https://www.greptile.com/docs/trex/overview', title: 'TREX 文档', description: '测试智能体的工作方式与费用。' },
-          { url: 'https://www.greptile.com/greptile-vs-coderabbit', title: 'Greptile vs CodeRabbit（Greptile）', description: '含所引数据的厂商对比页。' },
-          { url: 'https://www.qodo.ai/pricing/', title: 'Qodo 价格', description: 'Pro Team 价格、额度、试用与 Enterprise。' },
-          { url: 'https://docs.qodo.ai/install-qodo/deployment-model-support', title: 'Qodo 部署模式', description: '各 Git 平台的部署选项。' },
-          { url: 'https://docs.qodo.ai/qodo-ide-plugin-deprecation', title: 'Qodo IDE 插件停用说明', description: '停用通知与替代方案。' },
-          { url: 'https://partners.dub.co/coderabbit', title: 'CodeRabbit 联盟计划（Dub）', description: '确认每条线索 30 美元。' },
-          { url: 'https://www.greptile.com/partners', title: 'Greptile Partners 页面', description: '确认为技术集成页而非联盟计划。' },
-        ],
+        items: [
+'[CodeRabbit 价格](https://www.coderabbit.ai/pricing)：按次价格、文件额度、旧席位价格与 14 天试用。',
+'[CodeRabbit 套餐文档](https://docs.coderabbit.ai/management/plans)：Free 套餐、开源限额与按次计费方式。',
+'[Greptile 价格](https://www.greptile.com/pricing)：Starter 层、额度价格、折扣与 Enterprise 功能。',
+'[Greptile 计费文档](https://www.greptile.com/docs/account/billing-seats)：各审查档位与 TREX 的额度。',
+'[Greptile 代码平台](https://www.greptile.com/docs/integrations/code-providers)：各套餐可用的 Git 平台。',
+'[开启 Greptile Security Review](https://www.greptile.com/docs/security-review/setup)：无需 Code Review 即可开启。',
+'[TREX 文档](https://www.greptile.com/docs/trex/overview)：测试智能体的工作方式与费用。',
+'[Greptile vs CodeRabbit（Greptile）](https://www.greptile.com/greptile-vs-coderabbit)：含所引数据的厂商对比页。',
+'[Qodo 价格](https://www.qodo.ai/pricing/)：Pro Team 价格、额度、试用与 Enterprise。',
+'[Qodo 部署模式](https://docs.qodo.ai/install-qodo/deployment-model-support)：各 Git 平台的部署选项。',
+'[Qodo IDE 插件停用说明](https://docs.qodo.ai/qodo-ide-plugin-deprecation)：停用通知与替代方案。',
+'[CodeRabbit 联盟计划（Dub）](https://partners.dub.co/coderabbit)：确认每条线索 30 美元。',
+'[Greptile Partners 页面](https://www.greptile.com/partners)：确认为技术集成页而非联盟计划。'],
       },
       relatedReading: {
         id: 'related-reading',
@@ -3956,22 +3879,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'مراجعة الكود بالذكاء الاصطناعي في الاتحاد الأوروبي واليابان والصين',
-        content: 'روبوت المراجعة يقرأ شفرتك المصدرية. وهذا يجعل اختيار المورّد مسألة حوكمة بيانات في ثلاث أسواق كبرى، لا مجرد مقارنة ميزات.',
-        subsections: [
-          {
-            title: 'الاتحاد الأوروبي',
-            content: 'الشفرة المصدرية التي تتضمن بيانات شخصية أو بيانات اعتماد أو إشارات إلى عملاء تخضع للائحة العامة لحماية البيانات شأنها شأن أي معالجة أخرى، والروبوت السحابي الذي يرسل الفروق إلى نموذج مستضاف في الولايات المتحدة يشكّل نقلًا خارج الاتحاد بمفهوم المواد من 44 إلى 49، ما لم تنص شروط المورّد وبنيته التحتية على خلاف ذلك. وتحتاج إلى عقد معالجة بموجب المادة 28 مع المورّد الذي تختاره، وتتوقع الهيئة الفرنسية لحماية البيانات أن تكون قادرًا على بيان أين تذهب الشفرة فعليًا؛ وتوصيتها باستخدام ذكاء اصطناعي محلي للبيانات التجارية الحساسة تشير إلى الاتجاه نفسه. يمكن لمراجع مستضاف ذاتيًا أو محلي، مثل Qodo Enterprise بمفتاحك الخاص، أن يُبقي الكود واستدعاء النموذج داخل نطاقك، بشرط أن يكون النموذج المتصل مستضافًا فيه أيضًا.',
-          },
-          {
-            title: 'اليابان',
-            content: 'يدفع برنامج حوكمة الذكاء الاصطناعي التابع لوزارة الاقتصاد والتجارة والصناعة الشركات اليابانية نحو مسارات بيانات قابلة للتدقيق، ونحو الاستدلال المحلي في الأعمال الخاضعة للتنظيم. وفي مراجعة الكود يترجم هذا إلى تفضيل النشر ذاتي الاستضافة أو أحادي المستأجر على مراجع سحابي مشترك، وإلى الاحتفاظ بسجل يبيّن أي نموذج اطلع على أي ملف فروق. وخيارا Qodo أحادي المستأجر والمحلي يتوافقان مباشرة مع هذا التوجه؛ أما CodeRabbit وGreptile فلا تقدمان الاستضافة الذاتية إلا في خطط المؤسسات، لذا تحقق من التفاصيل قبل افتراض اجتيازها مراجعة داخلية.',
-          },
-          {
-            title: 'الصين',
-            content: 'بموجب قانون أمن البيانات (数据安全法) وقواعد إدارة الفضاء الإلكتروني بشأن النقل العابر للحدود، تكمن مشكلة الامتثال في إرسال شفرة مصدرية مملوكة إلى مورّد نماذج أجنبي، لا في روبوت المراجعة نفسه. وعمليات النشر التي تخدم فرقًا في البر الرئيسي تتطلب عادةً تشغيل المراجعة على بنية تحتية محلية مقابل نموذج محلي ممتثل، وهو ما لا يوفره أي من هذه المنتجات السحابية الثلاثة افتراضيًا. والنمط العملي هو مراجع ذاتي الاستضافة مقابل نموذج محلي — راجع [أفضل النماذج اللغوية المحلية لمراجعة الكود](/ar/local-llms/best-local-llms-code-review).',
-          },
-        ],
-        note: 'استخدم نشرًا محليًا أو أحادي المستأجر في أي سوق تحتاج فيه إلى إثبات أين ذهبت شفرتك المصدرية وأي نموذج عالجها. أما المراجع السحابي المشترك فيفي بالغرض حيث لا تنطبق قيود كهذه. هذه معلومات عامة وليست استشارة قانونية؛ راجع حالتك مع مختص في حماية البيانات.',
+        content: [
+'روبوت المراجعة يقرأ شفرتك المصدرية. وهذا يجعل اختيار المورّد مسألة حوكمة بيانات في ثلاث أسواق كبرى، لا مجرد مقارنة ميزات.',
+'**الاتحاد الأوروبي**: الشفرة المصدرية التي تتضمن بيانات شخصية أو بيانات اعتماد أو إشارات إلى عملاء تخضع للائحة العامة لحماية البيانات شأنها شأن أي معالجة أخرى، والروبوت السحابي الذي يرسل الفروق إلى نموذج مستضاف في الولايات المتحدة يشكّل نقلًا خارج الاتحاد بمفهوم المواد من 44 إلى 49، ما لم تنص شروط المورّد وبنيته التحتية على خلاف ذلك. وتحتاج إلى عقد معالجة بموجب المادة 28 مع المورّد الذي تختاره، وتتوقع الهيئة الفرنسية لحماية البيانات أن تكون قادرًا على بيان أين تذهب الشفرة فعليًا؛ وتوصيتها باستخدام ذكاء اصطناعي محلي للبيانات التجارية الحساسة تشير إلى الاتجاه نفسه. يمكن لمراجع مستضاف ذاتيًا أو محلي، مثل Qodo Enterprise بمفتاحك الخاص، أن يُبقي الكود واستدعاء النموذج داخل نطاقك، بشرط أن يكون النموذج المتصل مستضافًا فيه أيضًا.',
+'**اليابان**: تولي إرشادات الذكاء الاصطناعي اليابانية للشركات أهمية لمعرفة وجهة البيانات، لذا تفضّل بعض الفرق الاستدلال المحلي في الأعمال الخاضعة للتنظيم. وفي مراجعة الكود يترجم هذا إلى تفضيل النشر ذاتي الاستضافة أو أحادي المستأجر على مراجع سحابي مشترك، وإلى الاحتفاظ بسجل يبيّن أي نموذج اطلع على أي ملف فروق. وخيارا Qodo أحادي المستأجر والمحلي يتوافقان مباشرة مع هذا التوجه؛ أما CodeRabbit وGreptile فلا تقدمان الاستضافة الذاتية إلا في خطط المؤسسات، لذا تحقق من التفاصيل قبل افتراض اجتيازها مراجعة داخلية.',
+'**الصين**: قد ينطبق قانون أمن البيانات (数据安全法) وقواعد إدارة الفضاء الإلكتروني للنقل العابر للحدود عند إرسال شفرة مملوكة إلى مورّد نماذج أجنبي. وقد تحتاج الفرق في البر الرئيسي إلى تشغيل المراجعة على بنية تحتية محلية بنموذج ممتثل؛ تحقق مما يقدمه كل مورّد. والمراجع ذاتي الاستضافة مع نموذج محلي نمط عملي — راجع [أفضل النماذج اللغوية المحلية لمراجعة الكود](/ar/local-llms/best-local-llms-code-review).',
+'استخدم نشرًا محليًا أو أحادي المستأجر في أي سوق تحتاج فيه إلى إثبات أين ذهبت شفرتك المصدرية وأي نموذج عالجها. أما المراجع السحابي المشترك فيفي بالغرض حيث لا تنطبق قيود كهذه. هذه معلومات عامة وليست استشارة قانونية؛ راجع حالتك مع مختص في حماية البيانات.'],
       },
       commonMistakes: {
         id: 'common-mistakes',
@@ -4068,21 +3981,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: 'المصادر',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'أسعار CodeRabbit', description: 'سعر المراجعة وحدود الملفات وأسعار المقاعد القديمة والتجربة.' },
-          { url: 'https://docs.coderabbit.ai/management/plans', title: 'وثائق خطط CodeRabbit', description: 'خطة Free وحدود المصادر المفتوحة والدفع لكل مراجعة.' },
-          { url: 'https://www.greptile.com/pricing', title: 'أسعار Greptile', description: 'خطة Starter وسعر الرصيد والخصومات ومزايا Enterprise.' },
-          { url: 'https://www.greptile.com/docs/account/billing-seats', title: 'وثائق فوترة Greptile', description: 'أرصدة كل مستوى مراجعة وTREX.' },
-          { url: 'https://www.greptile.com/docs/integrations/code-providers', title: 'مزودو الكود لدى Greptile', description: 'منصات Git المتاحة في كل خطة.' },
-          { url: 'https://www.greptile.com/docs/security-review/setup', title: 'تفعيل Greptile Security Review', description: 'يمكن تفعيلها دون Code Review.' },
-          { url: 'https://www.greptile.com/docs/trex/overview', title: 'وثائق TREX', description: 'طريقة عمل وكيل الاختبار وتكلفته.' },
-          { url: 'https://www.greptile.com/greptile-vs-coderabbit', title: 'Greptile vs CodeRabbit (من Greptile)', description: 'مقارنة المورّد بالأرقام المذكورة.' },
-          { url: 'https://www.qodo.ai/pricing/', title: 'أسعار Qodo', description: 'سعر Pro Team والأرصدة والتجربة وEnterprise.' },
-          { url: 'https://docs.qodo.ai/install-qodo/deployment-model-support', title: 'نماذج نشر Qodo', description: 'خيارات النشر حسب مزود Git.' },
-          { url: 'https://docs.qodo.ai/qodo-ide-plugin-deprecation', title: 'إيقاف إضافة Qodo لبيئات التطوير', description: 'إشعار الإيقاف والبديل.' },
-          { url: 'https://partners.dub.co/coderabbit', title: 'برنامج إحالة CodeRabbit (عبر Dub)', description: 'يؤكد 30 دولارًا للعميل المحتمل.' },
-          { url: 'https://www.greptile.com/partners', title: 'صفحة الشركاء لدى Greptile', description: 'تؤكد أنها تكاملات لا برنامج إحالة.' },
-        ],
+        items: [
+'[أسعار CodeRabbit](https://www.coderabbit.ai/pricing) — سعر المراجعة وحدود الملفات وأسعار المقاعد القديمة والتجربة.',
+'[وثائق خطط CodeRabbit](https://docs.coderabbit.ai/management/plans) — خطة Free وحدود المصادر المفتوحة والدفع لكل مراجعة.',
+'[أسعار Greptile](https://www.greptile.com/pricing) — خطة Starter وسعر الرصيد والخصومات ومزايا Enterprise.',
+'[وثائق فوترة Greptile](https://www.greptile.com/docs/account/billing-seats) — أرصدة كل مستوى مراجعة وTREX.',
+'[مزودو الكود لدى Greptile](https://www.greptile.com/docs/integrations/code-providers) — منصات Git المتاحة في كل خطة.',
+'[تفعيل Greptile Security Review](https://www.greptile.com/docs/security-review/setup) — يمكن تفعيلها دون Code Review.',
+'[وثائق TREX](https://www.greptile.com/docs/trex/overview) — طريقة عمل وكيل الاختبار وتكلفته.',
+'[Greptile vs CodeRabbit (من Greptile)](https://www.greptile.com/greptile-vs-coderabbit) — مقارنة المورّد بالأرقام المذكورة.',
+'[أسعار Qodo](https://www.qodo.ai/pricing/) — سعر Pro Team والأرصدة والتجربة وEnterprise.',
+'[نماذج نشر Qodo](https://docs.qodo.ai/install-qodo/deployment-model-support) — خيارات النشر حسب مزود Git.',
+'[إيقاف إضافة Qodo لبيئات التطوير](https://docs.qodo.ai/qodo-ide-plugin-deprecation) — إشعار الإيقاف والبديل.',
+'[برنامج إحالة CodeRabbit (عبر Dub)](https://partners.dub.co/coderabbit) — يؤكد 30 دولارًا للعميل المحتمل.',
+'[صفحة الشركاء لدى Greptile](https://www.greptile.com/partners) — تؤكد أنها تكاملات لا برنامج إحالة.'],
       },
       relatedReading: {
         id: 'related-reading',
@@ -4483,22 +4395,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       regionalContext: {
         id: 'regional-context',
         title: 'EU·일본·중국에서의 AI 코드 리뷰',
-        content: '리뷰 봇은 여러분의 소스 코드를 읽습니다. 그래서 벤더 선택은 세 주요 시장에서 단순한 기능 비교가 아니라 데이터 거버넌스 문제가 됩니다.',
-        subsections: [
-          {
-            title: '유럽연합',
-            content: '개인정보, 자격 증명, 고객 관련 내용을 담은 소스 코드는 다른 처리와 마찬가지로 GDPR의 적용을 받으며, diff를 미국에 호스팅된 모델로 보내는 SaaS 봇은 벤더의 약관과 인프라에 별도 명시가 없는 한 제44조부터 제49조가 말하는 역외 이전에 해당합니다. 선택한 벤더와 제28조에 따른 처리자 계약이 필요하고, 프랑스 데이터보호 기관 CNIL은 코드가 실제로 어디로 가는지 설명할 수 있기를 기대합니다. 민감한 업무 데이터에는 로컬 AI를 권하는 이 기관의 권고도 같은 방향을 가리킵니다. 자체 키를 쓰는 Qodo Enterprise 같은 자체 호스팅·온프레미스 리뷰 환경은 연결하는 모델도 같은 경계 안에서 구동할 때 코드와 모델 호출을 경계 안에 둘 수 있습니다.',
-          },
-          {
-            title: '일본',
-            content: '경제산업성의 AI 거버넌스 관련 정책은 일본 기업을 감사 가능한 데이터 경로로, 규제 대상 업무에서는 온프레미스 추론으로 이끌고 있습니다. 코드 리뷰에서는 공유형 SaaS 리뷰어보다 자체 호스팅 또는 싱글 테넌트 배포를 선호하고, 어떤 모델이 어떤 diff를 봤는지 기록을 남기는 것으로 이어집니다. Qodo의 싱글 테넌트·온프레미스 선택지는 이 기조에 곧바로 부합합니다. CodeRabbit과 Greptile은 엔터프라이즈 플랜에서만 자체 호스팅을 제공하므로, 내부 검토를 통과하리라 단정하지 말고 세부 사항을 확인하세요.',
-          },
-          {
-            title: '중국',
-            content: '데이터보안법(数据安全法)과 국가인터넷정보판공실의 국경 간 이전 규정 아래에서 컴플라이언스 문제는 리뷰 봇 자체가 아니라 자사 소스 코드를 해외 모델 벤더에 보내는 데 있습니다. 중국 본토 팀을 대상으로 하는 배포는 대개 국내 인프라에서 규정을 준수하는 로컬 모델을 상대로 리뷰를 실행할 것을 요구하는데, 이 세 SaaS 제품 중 어느 것도 기본으로 제공하지 않습니다. 자체 호스팅 리뷰어를 로컬 모델에 붙이는 것이 실행 가능한 방식입니다. [코드 리뷰에 가장 좋은 로컬 LLM](/ko/local-llms/best-local-llms-code-review)을 참고하세요.',
-          },
-        ],
-        note: '소스 코드가 어디로 갔고 어떤 모델이 처리했는지 밝혀야 하는 시장이라면 온프레미스 또는 싱글 테넌트 배포를 쓰세요. 그런 제약이 없는 곳에서는 공유형 SaaS 리뷰어로 충분합니다. 이는 일반 정보이며 법률 자문이 아닙니다. 개별 상황은 개인정보 보호 전문가에게 확인하십시오.',
+        content: [
+'리뷰 봇은 여러분의 소스 코드를 읽습니다. 그래서 벤더 선택은 세 주요 시장에서 단순한 기능 비교가 아니라 데이터 거버넌스 문제가 됩니다.',
+'**유럽연합**: 개인정보, 자격 증명, 고객 관련 내용을 담은 소스 코드는 다른 처리와 마찬가지로 GDPR의 적용을 받으며, diff를 미국에 호스팅된 모델로 보내는 SaaS 봇은 벤더의 약관과 인프라에 별도 명시가 없는 한 제44조부터 제49조가 말하는 역외 이전에 해당합니다. 선택한 벤더와 제28조에 따른 처리자 계약이 필요하고, 프랑스 데이터보호 기관 CNIL은 코드가 실제로 어디로 가는지 설명할 수 있기를 기대합니다. 민감한 업무 데이터에는 로컬 AI를 권하는 이 기관의 권고도 같은 방향을 가리킵니다. 자체 키를 쓰는 Qodo Enterprise 같은 자체 호스팅·온프레미스 리뷰 환경은 연결하는 모델도 같은 경계 안에서 구동할 때 코드와 모델 호출을 경계 안에 둘 수 있습니다.',
+'**일본**: 일본의 기업용 AI 지침은 데이터가 어디로 가는지 파악하는 것을 중시하므로, 일부 팀은 규제 대상 업무에 온프레미스 추론을 선호합니다. 코드 리뷰에서는 공유형 SaaS 리뷰어보다 자체 호스팅 또는 싱글 테넌트 배포를 선호하고, 어떤 모델이 어떤 diff를 봤는지 기록을 남기는 것으로 이어집니다. Qodo의 싱글 테넌트·온프레미스 선택지는 이 기조에 곧바로 부합합니다. CodeRabbit과 Greptile은 엔터프라이즈 플랜에서만 자체 호스팅을 제공하므로, 내부 검토를 통과하리라 단정하지 말고 세부 사항을 확인하세요.',
+'**중국**: 자사 소스 코드를 해외 모델 벤더에 보내는 경우 데이터보안법(数据安全法)과 국가인터넷정보판공실의 국경 간 이전 규정이 적용될 수 있습니다. 중국 본토 팀은 국내 인프라에서 규정을 준수하는 모델로 리뷰를 실행해야 할 수 있으므로 각 벤더의 제공 내용을 확인하십시오. 로컬 모델에 자체 호스팅 리뷰어를 붙이는 것이 실행 가능한 한 방식입니다. [코드 리뷰에 가장 좋은 로컬 LLM](/ko/local-llms/best-local-llms-code-review)을 참고하세요.',
+'소스 코드가 어디로 갔고 어떤 모델이 처리했는지 밝혀야 하는 시장이라면 온프레미스 또는 싱글 테넌트 배포를 쓰세요. 그런 제약이 없는 곳에서는 공유형 SaaS 리뷰어로 충분합니다. 이는 일반 정보이며 법률 자문이 아닙니다. 개별 상황은 개인정보 보호 전문가에게 확인하십시오.'],
       },
       commonMistakes: {
         id: 'common-mistakes',
@@ -4571,21 +4473,20 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       sources: {
         id: 'sources',
         title: '출처',
-        links: [
-          { url: 'https://www.coderabbit.ai/pricing', title: 'CodeRabbit 가격', description: '리뷰당 가격, 파일 한도, 기존 좌석 가격, 14일 체험.' },
-          { url: 'https://docs.coderabbit.ai/management/plans', title: 'CodeRabbit 플랜 문서', description: 'Free 플랜, 오픈소스 한도, 리뷰당 과금 방식.' },
-          { url: 'https://www.greptile.com/pricing', title: 'Greptile 가격', description: 'Starter 등급, 크레딧 가격, 할인, Enterprise 기능.' },
-          { url: 'https://www.greptile.com/docs/account/billing-seats', title: 'Greptile 과금 문서', description: '리뷰 등급과 TREX의 크레딧.' },
-          { url: 'https://www.greptile.com/docs/integrations/code-providers', title: 'Greptile 코드 제공자', description: '플랜별 지원 Git 호스트.' },
-          { url: 'https://www.greptile.com/docs/security-review/setup', title: 'Greptile Security Review 설정', description: 'Code Review 없이 켤 수 있습니다.' },
-          { url: 'https://www.greptile.com/docs/trex/overview', title: 'TREX 문서', description: '테스트 에이전트의 동작과 비용.' },
-          { url: 'https://www.greptile.com/greptile-vs-coderabbit', title: 'Greptile vs CodeRabbit (Greptile)', description: '인용 수치가 있는 벤더 비교 페이지.' },
-          { url: 'https://www.qodo.ai/pricing/', title: 'Qodo 가격', description: 'Pro Team 가격, 크레딧, 체험, Enterprise.' },
-          { url: 'https://docs.qodo.ai/install-qodo/deployment-model-support', title: 'Qodo 배포 모델', description: 'Git 제공자별 배포 옵션.' },
-          { url: 'https://docs.qodo.ai/qodo-ide-plugin-deprecation', title: 'Qodo IDE 플러그인 종료', description: '종료 안내와 대체 수단.' },
-          { url: 'https://partners.dub.co/coderabbit', title: 'CodeRabbit 제휴 프로그램(Dub)', description: '리드당 30달러 확인.' },
-          { url: 'https://www.greptile.com/partners', title: 'Greptile Partners 페이지', description: '제휴가 아닌 기술 연동 페이지임을 확인.' },
-        ],
+        items: [
+'[CodeRabbit 가격](https://www.coderabbit.ai/pricing) — 리뷰당 가격, 파일 한도, 기존 좌석 가격, 14일 체험.',
+'[CodeRabbit 플랜 문서](https://docs.coderabbit.ai/management/plans) — Free 플랜, 오픈소스 한도, 리뷰당 과금 방식.',
+'[Greptile 가격](https://www.greptile.com/pricing) — Starter 등급, 크레딧 가격, 할인, Enterprise 기능.',
+'[Greptile 과금 문서](https://www.greptile.com/docs/account/billing-seats) — 리뷰 등급과 TREX의 크레딧.',
+'[Greptile 코드 제공자](https://www.greptile.com/docs/integrations/code-providers) — 플랜별 지원 Git 호스트.',
+'[Greptile Security Review 설정](https://www.greptile.com/docs/security-review/setup) — Code Review 없이 켤 수 있습니다.',
+'[TREX 문서](https://www.greptile.com/docs/trex/overview) — 테스트 에이전트의 동작과 비용.',
+'[Greptile vs CodeRabbit (Greptile)](https://www.greptile.com/greptile-vs-coderabbit) — 인용 수치가 있는 벤더 비교 페이지.',
+'[Qodo 가격](https://www.qodo.ai/pricing/) — Pro Team 가격, 크레딧, 체험, Enterprise.',
+'[Qodo 배포 모델](https://docs.qodo.ai/install-qodo/deployment-model-support) — Git 제공자별 배포 옵션.',
+'[Qodo IDE 플러그인 종료](https://docs.qodo.ai/qodo-ide-plugin-deprecation) — 종료 안내와 대체 수단.',
+'[CodeRabbit 제휴 프로그램(Dub)](https://partners.dub.co/coderabbit) — 리드당 30달러 확인.',
+'[Greptile Partners 페이지](https://www.greptile.com/partners) — 제휴가 아닌 기술 연동 페이지임을 확인.'],
       },
       relatedReading: {
         id: 'related-reading',

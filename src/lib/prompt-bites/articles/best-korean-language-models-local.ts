@@ -10,7 +10,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Best Korean LLMs to Run Locally 2026 | Prompt Bites',
     metaDescription: 'Best Korean LLM models to run locally: EXAONE 4.5, Qwen3.8, HyperCLOVA X SEED and Solar Open compared on license, size and Korean fit.',
     publishDate: '2026-07-14',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['EXAONE 4.5 33B', 'Qwen3.8-27B', 'HyperCLOVA X SEED Think 14B', 'Solar Open 100B', 'K-EXAONE 2.0'],
@@ -72,7 +72,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             { 'Model': 'HyperCLOVA X SEED Think 14B', 'Size': '14.7B', 'License': 'HyperCLOVA X SEED', 'Best fit': 'Mid-range hardware' },
             { 'Model': 'Solar Open 100B', 'Size': '102.6B, 12B active', 'License': 'Upstage Solar', 'Best fit': 'Large-memory workstations' },
         ],
-        note: 'Korean-first models are trained with substantial Korean data and tend to handle Korean idioms and formality better. Qwen3.8 is the better choice when one model must serve many languages, because it avoids running a separate model per language.',
+        callouts: [
+{ type: 'note', text: 'Korean-first models are trained with substantial Korean data and tend to handle Korean idioms and formality better. Qwen3.8 is the better choice when one model must serve many languages, because it avoids running a separate model per language.' }],
       },
       faq: {
         id: 'faq',
@@ -132,7 +133,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'أفضل نماذج LLM كورية محلية 2026 | Prompt Bites',
     metaDescription: 'أفضل نماذج LLM الكورية للتشغيل محليًا: مقارنة EXAONE 4.5 وQwen3.8 وHyperCLOVA X SEED وSolar Open حسب الترخيص والحجم وملاءمة الكورية.',
     publishDate: '2026-07-14',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['EXAONE 4.5 33B', 'Qwen3.8-27B', 'HyperCLOVA X SEED Think 14B', 'Solar Open 100B', 'K-EXAONE 2.0'],
@@ -194,7 +195,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             { 'النموذج': 'HyperCLOVA X SEED Think 14B', 'الحجم': '14.7B', 'الترخيص': 'HyperCLOVA X SEED', 'الأنسب لـ': 'عتاد متوسط' },
             { 'النموذج': 'Solar Open 100B', 'الحجم': '102.6B، 12B نشط', 'الترخيص': 'Upstage Solar', 'الأنسب لـ': 'محطات بذاكرة كبيرة' },
         ],
-        note: 'تُدرَّب النماذج المتمحورة حول الكورية على بيانات كورية كثيفة وتتعامل غالبًا بشكل أفضل مع التعابير الاصطلاحية ومستويات الرسمية. يكون Qwen3.8 أفضل عندما يجب أن يخدم نموذج واحد لغات كثيرة، لأنه يغني عن تشغيل نموذج منفصل لكل لغة.',
+        callouts: [
+{ type: 'note', text: 'تُدرَّب النماذج المتمحورة حول الكورية على بيانات كورية كثيفة وتتعامل غالبًا بشكل أفضل مع التعابير الاصطلاحية ومستويات الرسمية. يكون Qwen3.8 أفضل عندما يجب أن يخدم نموذج واحد لغات كثيرة، لأنه يغني عن تشغيل نموذج منفصل لكل لغة.' }],
       },
       faq: {
         id: 'faq',
@@ -254,7 +256,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Beste koreanische LLMs lokal betreiben 2026 | Prompt Bites',
     metaDescription: 'Beste koreanische LLM-Modelle für den lokalen Betrieb: EXAONE 4.5, Qwen3.8, HyperCLOVA X SEED und Solar Open im Vergleich nach Lizenz und Größe.',
     publishDate: '2026-07-14',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['EXAONE 4.5 33B', 'Qwen3.8-27B', 'HyperCLOVA X SEED Think 14B', 'Solar Open 100B', 'K-EXAONE 2.0'],
@@ -316,7 +318,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             { 'Modell': 'HyperCLOVA X SEED Think 14B', 'Größe': '14,7B', 'Lizenz': 'HyperCLOVA X SEED', 'Eignung': 'Mittelklasse-Hardware' },
             { 'Modell': 'Solar Open 100B', 'Größe': '102,6B, 12B aktiv', 'Lizenz': 'Upstage Solar', 'Eignung': 'Workstations mit viel Speicher' },
         ],
-        note: 'Koreanisch-zentrierte Modelle sind mit umfangreichen koreanischen Daten trainiert und gehen tendenziell besser mit Redewendungen und Höflichkeitsstufen um. Qwen3.8 ist die bessere Wahl, wenn ein Modell viele Sprachen bedienen muss, weil sich getrennte Modelle pro Sprache erübrigen.',
+        callouts: [
+{ type: 'note', text: 'Koreanisch-zentrierte Modelle sind mit umfangreichen koreanischen Daten trainiert und gehen tendenziell besser mit Redewendungen und Höflichkeitsstufen um. Qwen3.8 ist die bessere Wahl, wenn ein Modell viele Sprachen bedienen muss, weil sich getrennte Modelle pro Sprache erübrigen.' }],
       },
       faq: {
         id: 'faq',
@@ -376,7 +379,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Mejores LLM coreanos en local 2026 | Prompt Bites',
     metaDescription: 'Mejores modelos LLM coreanos en local: EXAONE 4.5, Qwen3.8, HyperCLOVA X SEED y Solar Open comparados por licencia, tamaño y ajuste al coreano.',
     publishDate: '2026-07-14',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['EXAONE 4.5 33B', 'Qwen3.8-27B', 'HyperCLOVA X SEED Think 14B', 'Solar Open 100B', 'K-EXAONE 2.0'],
@@ -438,7 +441,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             { 'Modelo': 'HyperCLOVA X SEED Think 14B', 'Tamaño': '14,7B', 'Licencia': 'HyperCLOVA X SEED', 'Mejor uso': 'Hardware de gama media' },
             { 'Modelo': 'Solar Open 100B', 'Tamaño': '102,6B, 12B activos', 'Licencia': 'Upstage Solar', 'Mejor uso': 'Estaciones de mucha memoria' },
         ],
-        note: 'Los modelos centrados en coreano se entrenan con muchos datos en coreano y suelen manejar mejor los modismos y los niveles de formalidad. Qwen3.8 es mejor cuando un solo modelo debe atender muchos idiomas, porque evita ejecutar un modelo distinto por idioma.',
+        callouts: [
+{ type: 'note', text: 'Los modelos centrados en coreano se entrenan con muchos datos en coreano y suelen manejar mejor los modismos y los niveles de formalidad. Qwen3.8 es mejor cuando un solo modelo debe atender muchos idiomas, porque evita ejecutar un modelo distinto por idioma.' }],
       },
       faq: {
         id: 'faq',
@@ -498,7 +502,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Meilleurs LLM coréens en local 2026 | Prompt Bites',
     metaDescription: 'Meilleurs modèles LLM coréens en local : EXAONE 4.5, Qwen3.8, HyperCLOVA X SEED et Solar Open comparés selon licence, taille et adéquation au coréen.',
     publishDate: '2026-07-14',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['EXAONE 4.5 33B', 'Qwen3.8-27B', 'HyperCLOVA X SEED Think 14B', 'Solar Open 100B', 'K-EXAONE 2.0'],
@@ -560,7 +564,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             { 'Modèle': 'HyperCLOVA X SEED Think 14B', 'Taille': '14,7B', 'Licence': 'HyperCLOVA X SEED', 'Usage idéal': 'Matériel milieu de gamme' },
             { 'Modèle': 'Solar Open 100B', 'Taille': '102,6B, 12B actifs', 'Licence': 'Upstage Solar', 'Usage idéal': 'Stations à grande mémoire' },
         ],
-        note: 'Les modèles centrés sur le coréen sont entraînés sur beaucoup de données coréennes et gèrent en général mieux les expressions idiomatiques et les niveaux de politesse. Qwen3.8 est préférable quand un seul modèle doit servir de nombreuses langues, car il évite de faire tourner un modèle distinct par langue.',
+        callouts: [
+{ type: 'note', text: 'Les modèles centrés sur le coréen sont entraînés sur beaucoup de données coréennes et gèrent en général mieux les expressions idiomatiques et les niveaux de politesse. Qwen3.8 est préférable quand un seul modèle doit servir de nombreuses langues, car il évite de faire tourner un modèle distinct par langue.' }],
       },
       faq: {
         id: 'faq',
@@ -620,7 +625,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'ローカル韓国語LLMおすすめ2026 | Prompt Bites',
     metaDescription: '韓国語に強いローカルLLMを比較。EXAONE 4.5、Qwen3.8、HyperCLOVA X SEED、Solar Openをライセンス、サイズ、韓国語適性で整理します。',
     publishDate: '2026-07-14',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['EXAONE 4.5 33B', 'Qwen3.8-27B', 'HyperCLOVA X SEED Think 14B', 'Solar Open 100B', 'K-EXAONE 2.0'],
@@ -682,7 +687,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             { 'モデル': 'HyperCLOVA X SEED Think 14B', 'サイズ': '14.7B', 'ライセンス': 'HyperCLOVA X SEED', '向いている用途': '中程度のハードウェア' },
             { 'モデル': 'Solar Open 100B', 'サイズ': '102.6B、12Bアクティブ', 'ライセンス': 'Upstage Solar', '向いている用途': '大容量メモリの機材' },
         ],
-        note: '韓国語中心のモデルは大量の韓国語データで学習されており、慣用句や敬語レベルの扱いに強い傾向があります。1つのモデルで多くの言語を扱う必要があるなら、言語ごとに別モデルを動かさずに済むQwen3.8が向いています。',
+        callouts: [
+{ type: 'note', text: '韓国語中心のモデルは大量の韓国語データで学習されており、慣用句や敬語レベルの扱いに強い傾向があります。1つのモデルで多くの言語を扱う必要があるなら、言語ごとに別モデルを動かさずに済むQwen3.8が向いています。' }],
       },
       faq: {
         id: 'faq',
@@ -742,7 +748,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '로컬 한국어 LLM 추천 2026 | Prompt Bites',
     metaDescription: '로컬에서 실행하는 한국어 LLM 비교: EXAONE 4.5, Qwen3.8, HyperCLOVA X SEED, Solar Open을 라이선스, 크기, 한국어 적합도로 정리했습니다.',
     publishDate: '2026-07-14',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['EXAONE 4.5 33B', 'Qwen3.8-27B', 'HyperCLOVA X SEED Think 14B', 'Solar Open 100B', 'K-EXAONE 2.0'],
@@ -804,7 +810,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             { '모델': 'HyperCLOVA X SEED Think 14B', '크기': '14.7B', '라이선스': 'HyperCLOVA X SEED', '적합한 용도': '중급 하드웨어' },
             { '모델': 'Solar Open 100B', '크기': '102.6B, 활성 12B', '라이선스': 'Upstage Solar', '적합한 용도': '대용량 메모리 장비' },
         ],
-        note: '한국어 중심 모델은 방대한 한국어 데이터로 학습되어 관용구와 존댓말 수준을 더 잘 다루는 경향이 있습니다. 하나의 모델로 여러 언어를 서비스해야 한다면 언어별로 모델을 따로 돌릴 필요가 없는 Qwen3.8이 더 적합합니다.',
+        callouts: [
+{ type: 'note', text: '한국어 중심 모델은 방대한 한국어 데이터로 학습되어 관용구와 존댓말 수준을 더 잘 다루는 경향이 있습니다. 하나의 모델로 여러 언어를 서비스해야 한다면 언어별로 모델을 따로 돌릴 필요가 없는 Qwen3.8이 더 적합합니다.' }],
       },
       faq: {
         id: 'faq',
@@ -864,7 +871,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: 'Melhores LLMs coreanos locais 2026 | Prompt Bites',
     metaDescription: 'Melhores modelos LLM coreanos para rodar localmente: EXAONE 4.5, Qwen3.8, HyperCLOVA X SEED e Solar Open comparados por licença, tamanho e adequação ao coreano.',
     publishDate: '2026-07-14',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['EXAONE 4.5 33B', 'Qwen3.8-27B', 'HyperCLOVA X SEED Think 14B', 'Solar Open 100B', 'K-EXAONE 2.0'],
@@ -926,7 +933,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             { 'Modelo': 'HyperCLOVA X SEED Think 14B', 'Tamanho': '14,7B', 'Licença': 'HyperCLOVA X SEED', 'Melhor uso': 'Hardware intermediário' },
             { 'Modelo': 'Solar Open 100B', 'Tamanho': '102,6B, 12B ativos', 'Licença': 'Upstage Solar', 'Melhor uso': 'Estações de muita memória' },
         ],
-        note: 'Modelos focados em coreano são treinados com muitos dados em coreano e tendem a lidar melhor com expressões idiomáticas e níveis de formalidade. O Qwen3.8 é melhor quando um único modelo precisa atender muitos idiomas, pois evita manter um modelo separado por idioma.',
+        callouts: [
+{ type: 'note', text: 'Modelos focados em coreano são treinados com muitos dados em coreano e tendem a lidar melhor com expressões idiomáticas e níveis de formalidade. O Qwen3.8 é melhor quando um único modelo precisa atender muitos idiomas, pois evita manter um modelo separado por idioma.' }],
       },
       faq: {
         id: 'faq',
@@ -986,7 +994,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     seoTitle: '本地韩语 LLM 推荐 2026 | Prompt Bites',
     metaDescription: '本地运行的韩语 LLM 对比：EXAONE 4.5、Qwen3.8、HyperCLOVA X SEED 与 Solar Open，按许可证、规模和韩语适配度整理。',
     publishDate: '2026-07-14',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-04-17',
     current_models_mentioned: ['EXAONE 4.5 33B', 'Qwen3.8-27B', 'HyperCLOVA X SEED Think 14B', 'Solar Open 100B', 'K-EXAONE 2.0'],
@@ -1048,7 +1056,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             { '模型': 'HyperCLOVA X SEED Think 14B', '规模': '14.7B', '许可证': 'HyperCLOVA X SEED', '适用场景': '中端硬件' },
             { '模型': 'Solar Open 100B', '规模': '102.6B，激活 12B', '许可证': 'Upstage Solar', '适用场景': '大内存工作站' },
         ],
-        note: '以韩语为核心的模型使用大量韩语数据训练，通常更擅长处理习语和敬语层级。当一个模型需要服务多种语言时，Qwen3.8 更合适，因为无需为每种语言单独运行一个模型。',
+        callouts: [
+{ type: 'note', text: '以韩语为核心的模型使用大量韩语数据训练，通常更擅长处理习语和敬语层级。当一个模型需要服务多种语言时，Qwen3.8 更合适，因为无需为每种语言单独运行一个模型。' }],
       },
       faq: {
         id: 'faq',

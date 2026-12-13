@@ -120,7 +120,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Japanese model route': 'Ollama library incl. qwen3.5:9b',
           },
         ],
-        note: 'Decision guide: Use PocketPal AI for most users. Use MLC Chat only if you accept a GitHub APK and a fixed model list. Use Termux + Ollama with 8 GB RAM or more and some terminal comfort.',
+        callouts: [
+{ type: 'note', text: 'Decision guide: Use PocketPal AI for most users. Use MLC Chat only if you accept a GitHub APK and a fixed model list. Use Termux + Ollama with 8 GB RAM or more and some terminal comfort.' }],
       },
       body2: {
         title: 'How to Choose the Right Japanese Model',
@@ -269,7 +270,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Japanische Modelle': 'Ollama-Bibliothek, z. B. qwen3.5:9b',
           },
         ],
-        note: 'Entscheidungshilfe: PocketPal AI für die meisten Nutzer. MLC Chat nur, wenn eine GitHub-APK und eine feste Modellliste akzeptabel sind. Termux + Ollama mit 8 GB RAM oder mehr und etwas Terminal-Erfahrung.',
+        callouts: [
+{ type: 'note', text: 'Entscheidungshilfe: PocketPal AI für die meisten Nutzer. MLC Chat nur, wenn eine GitHub-APK und eine feste Modellliste akzeptabel sind. Termux + Ollama mit 8 GB RAM oder mehr und etwas Terminal-Erfahrung.' }],
       },
       body2: {
         title: 'So wählen Sie das richtige japanische Modell',
@@ -418,7 +420,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Modèles japonais': 'Bibliothèque Ollama, ex. qwen3.5:9b',
           },
         ],
-        note: 'Guide de décision : PocketPal AI pour la plupart des utilisateurs. MLC Chat seulement si un APK GitHub et une liste de modèles figée vous conviennent. Termux + Ollama avec 8 Go de RAM ou plus et un peu d\'aisance avec le terminal.',
+        callouts: [
+{ type: 'note', text: 'Guide de décision : PocketPal AI pour la plupart des utilisateurs. MLC Chat seulement si un APK GitHub et une liste de modèles figée vous conviennent. Termux + Ollama avec 8 Go de RAM ou plus et un peu d\'aisance avec le terminal.' }],
       },
       body2: {
         title: 'Comment choisir le bon modèle japonais',
@@ -563,7 +566,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '日本語モデル': 'Ollamaライブラリ（例：qwen3.5:9b）',
           },
         ],
-        note: '選び方：ほとんどの人にはPocketPal AI。MLC ChatはGitHubのAPKと固定のモデル一覧を許容できる場合のみ。Termux + Ollamaは8 GB以上のRAMとターミナル操作に慣れている場合に。',
+        callouts: [
+{ type: 'note', text: '選び方：ほとんどの人にはPocketPal AI。MLC ChatはGitHubのAPKと固定のモデル一覧を許容できる場合のみ。Termux + Ollamaは8 GB以上のRAMとターミナル操作に慣れている場合に。' }],
       },
       body2: {
         title: '日本語モデルの選び方',
@@ -712,7 +716,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Modelos en japonés': 'Biblioteca Ollama, p. ej. qwen3.5:9b',
           },
         ],
-        note: 'Guía de decisión: PocketPal AI para la mayoría de usuarios. MLC Chat solo si aceptas un APK de GitHub y una lista fija de modelos. Termux + Ollama con 8 GB de RAM o más y algo de soltura con la terminal.',
+        callouts: [
+{ type: 'note', text: 'Guía de decisión: PocketPal AI para la mayoría de usuarios. MLC Chat solo si aceptas un APK de GitHub y una lista fija de modelos. Termux + Ollama con 8 GB de RAM o más y algo de soltura con la terminal.' }],
       },
       body2: {
         title: 'Cómo elegir el modelo japonés adecuado',
@@ -861,7 +866,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'Modelos em japonês': 'Biblioteca Ollama, ex.: qwen3.5:9b',
           },
         ],
-        note: 'Guia de decisão: PocketPal AI para a maioria dos usuários. MLC Chat só se você aceitar um APK do GitHub e uma lista fixa de modelos. Termux + Ollama com 8 GB de RAM ou mais e alguma familiaridade com o terminal.',
+        callouts: [
+{ type: 'note', text: 'Guia de decisão: PocketPal AI para a maioria dos usuários. MLC Chat só se você aceitar um APK do GitHub e uma lista fixa de modelos. Termux + Ollama com 8 GB de RAM ou mais e alguma familiaridade com o terminal.' }],
       },
       body2: {
         title: 'Como escolher o modelo japonês certo',
@@ -1010,7 +1016,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             'النماذج اليابانية': 'مكتبة Ollama مثل qwen3.5:9b',
           },
         ],
-        note: 'دليل القرار: PocketPal AI لمعظم المستخدمين. MLC Chat فقط إذا قبلت ملف APK من GitHub وقائمة نماذج ثابتة. Termux + Ollama مع 8 جيجابايت RAM أو أكثر وبعض الإلمام بالطرفية.',
+        callouts: [
+{ type: 'note', text: 'دليل القرار: PocketPal AI لمعظم المستخدمين. MLC Chat فقط إذا قبلت ملف APK من GitHub وقائمة نماذج ثابتة. Termux + Ollama مع 8 جيجابايت RAM أو أكثر وبعض الإلمام بالطرفية.' }],
       },
       body2: {
         title: 'كيف تختار النموذج الياباني المناسب',
@@ -1148,7 +1155,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
           },
           { '应用': 'Termux + Ollama', '安装方式': 'F-Droid/GitHub + pkg', '日语模型': 'Ollama库，如qwen3.5:9b' },
         ],
-        note: '选择建议：大多数用户选PocketPal AI。仅在能接受GitHub的APK和固定模型列表时选MLC Chat。拥有8 GB或更多内存且熟悉终端时选Termux + Ollama。',
+        callouts: [
+{ type: 'note', text: '选择建议：大多数用户选PocketPal AI。仅在能接受GitHub的APK和固定模型列表时选MLC Chat。拥有8 GB或更多内存且熟悉终端时选Termux + Ollama。' }],
       },
       body2: {
         title: '如何选择合适的日语模型',
@@ -1265,7 +1273,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
       description: 'PocketPal AI, MLC Chat, Termux + Ollama로 Android에서 일본어 LLM을 오프라인 실행합니다. Qwen3.5 4B/9B와 Llama-3-ELYZA-JP-8B를 RAM, 설치 방법, APPI 기준으로 비교합니다.',
       url: 'https://www.promptquorum.com/ko/prompt-bites/best-local-llm-apps-japan-android',
       datePublished: '2026-05-27',
-      dateModified: '2026-10-17',
+      dateModified: '2026-12-13',
       proficiencyLevel: 'Intermediate',
     },
     breadcrumbSchema: {
@@ -1336,7 +1344,8 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
             '일본어 모델': 'Ollama 라이브러리(예: qwen3.5:9b)',
           },
         ],
-        note: '결정 가이드: 대부분의 사용자는 PocketPal AI를 선택하십시오. MLC Chat은 GitHub APK와 고정된 모델 목록을 감수할 때만 선택하십시오. Termux + Ollama는 RAM 8 GB 이상이고 터미널에 익숙할 때 선택하십시오.',
+        callouts: [
+{ type: 'note', text: '결정 가이드: 대부분의 사용자는 PocketPal AI를 선택하십시오. MLC Chat은 GitHub APK와 고정된 모델 목록을 감수할 때만 선택하십시오. Termux + Ollama는 RAM 8 GB 이상이고 터미널에 익숙할 때 선택하십시오.' }],
       },
       body2: {
         title: '올바른 일본어 모델 선택 방법',
