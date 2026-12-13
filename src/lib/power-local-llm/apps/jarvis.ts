@@ -30,15 +30,15 @@ export const app: ToolRecord = {
     web: 'https://jarvis-mac.lovable.app',
   },
   tagline: {
-    en: 'macOS voice assistant, fully offline (Llama, Whisper, Kokoro)',
-    de: 'macOS-Sprachassistent, komplett offline (Llama, Whisper, Kokoro)',
-    fr: 'Assistant vocal macOS, 100% hors ligne (Llama, Whisper, Kokoro)',
-    ja: 'macOS音声アシスタント、完全オフライン（Llama、Whisper、Kokoro）',
-    zh: 'macOS 语音助手，完全离线运行（Llama、Whisper、Kokoro）',
-    es: 'Asistente de voz para macOS, totalmente sin conexión (Llama, Whisper, Kokoro)',
-    pt: 'Assistente de voz para macOS, totalmente offline (Llama, Whisper, Kokoro)',
-    ar: 'مساعد صوتي لـmacOS، يعمل بلا اتصال بالكامل (Llama وWhisper وKokoro)',
-    ko: 'macOS 음성 어시스턴트, 완전 오프라인(Llama, Whisper, Kokoro)',
+    en: 'macOS voice assistant, local speech and LLM (Llama, Whisper, Kokoro)',
+    de: 'macOS-Sprachassistent, Sprache und LLM lokal (Llama, Whisper, Kokoro)',
+    fr: 'Assistant vocal macOS, voix et LLM en local (Llama, Whisper, Kokoro)',
+    ja: 'macOS音声アシスタント、音声とLLMをローカル処理（Llama、Whisper、Kokoro）',
+    zh: 'macOS 语音助手，语音与模型本地运行（Llama、Whisper、Kokoro）',
+    es: 'Asistente de voz para macOS, voz y LLM en local (Llama, Whisper, Kokoro)',
+    pt: 'Assistente de voz para macOS, voz e LLM locais (Llama, Whisper, Kokoro)',
+    ar: 'مساعد صوتي لـmacOS، الصوت والنموذج محليًا (Llama وWhisper وKokoro)',
+    ko: 'macOS 음성 어시스턴트, 음성과 LLM 로컬 처리(Llama, Whisper, Kokoro)',
   },
   reviewSlug: 'jarvis-mac-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-11-20; a missing key = not stated there, never false.
@@ -46,6 +46,6 @@ export const app: ToolRecord = {
   // (fullyLocal; weights download once on first run), `barge_in.enabled` "Let the user interrupt Jarvis mid-sentence" (bargeIn), `llm.repo_id` / `filename` "Which GGUF model to load" in config.json (customLlm). Telephony not stated.
   compare: { localLlm: true, voice: true, toolUse: true, fullyLocal: true, bargeIn: true, customLlm: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-08-27', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-08-27', // GitHub API (latest release or push, whichever is newer), re-read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/Reezxy/Jarvis---Local-Voice-assistant',
 }

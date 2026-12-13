@@ -1,0 +1,758 @@
+
+## 2026-12-13 (vs origin/main)
+- Jarvis (Mac) is a free, open-source (MIT) voice assistant for macOS, published on [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) by the developer Reezxy, with a website at [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/). It listens with Whisper, answers with a local Lla
+- Jarvis (Mac) review: free, open-source voice assistant for macOS with Whisper, Llama 3.2 3B and Kokoro. Setup, network calls, maintenance status.
+- macOS users deciding whether to install a free, open-source local voice assistant, and what its setup and maintenance status mean for them.
+- **Warning: the Jarvis project has had no update since 27 August 2026, so it may be unmaintained. Check that it still installs and works before relying on it.** **Jarvis (Mac) is a free, MIT-licensed voice assistant for macOS 13 or later that runs Whisper speech recognition, a local Llama 3.2 3B mode
+- Try it if you want a free, open-source local voice assistant on a Mac and do not mind a setup that installs Python packages. Skip it if you need a maintained product with support, a fully self-contained installer, or Windows or Linux.
+- Free and open source under the MIT license.
+- Whisper, Llama 3.2 3B and Kokoro run on the Mac; the language model uses Apple Metal.
+- First launch needs Python 3 and internet to install packages and download models.
+- Weather and the morning briefing contact online services.
+- Last project update: 27 August 2026.
+- How to Install Jarvis on a Mac
+- Project Status and Maintenance
+- Jarvis (Mac) is an MIT-licensed, no-cost Mac voice assistant from the developer Reezxy.
+- It combines Whisper, a local Llama 3.2 3B model and Kokoro text-to-speech.
+- Latest release v1.0.0 (7 April 2026); last project update 27 August 2026.
+- First launch needs Python 3 and internet; the voice loop then runs on your Mac.
+- Weather requests and the 8:00 morning briefing go to online services.
+- PromptQuorum has not tested Jarvis; speed and accuracy are unmeasured here.
+- The Jarvis project has had no update since 27 August 2026, so it may be unmaintained. Check that it still installs and works before relying on it.
+- **Jarvis (Mac) is an open-source voice assistant made of a Python voice loop and a native macOS app window.** The app shows an animated orb and starts the Python backend for you.
+- The source code is on [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) under the MIT license. The website [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/) is hosted on Lovable, a website and app builder; that does not mean the assistant itself was built with it.
+- Many unrelated products share the name "Jarvis", including the open-source assistant [isair/jarvis](https://github.com/isair/jarvis). This page covers only the Reezxy project.
+- Jarvis (Mac) is an open-source macOS voice assistant that pairs Whisper speech recognition with a local Llama 3.2 3B model and Kokoro speech output.
+- You talk to your Mac and it answers aloud; the speech recognition and the language model run on the Mac itself, not on a cloud server.
+- **Jarvis (Mac) chains three local models: it listens, thinks and speaks on your Mac.**
+- **Speech-to-text:** Whisper through faster-whisper, with the small model and English as the default setting.
+- **Language model:** Llama 3.2 3B Instruct (Q4_K_M) through llama-cpp-python, using the Apple Metal GPU. The model name is set in `config.json`, so the source version can load another GGUF model.
+- **Text-to-speech:** Kokoro, with the voice `am_fenrir` by default. The website lists English and German.
+- **Mac commands:** open and quit apps, volume, screenshots, timers, Maps directions and clipboard rewriting, handled through AppleScript and system tools.
+- **Extras:** local memory for facts you tell it, calendar reminders, weather and a morning briefing.
+- Network use: the source code shows that weather requests contact ip-api.com (for your approximate location, over plain HTTP) and open-meteo.com. A morning briefing at 8:00 does the same while the app is running. Do not treat the app as fully offline.
+- How to Install Jarvis on a Mac
+- **The download is a small app file that sets up Python packages and models on first launch.** The website download button pointed to a file name that returned an error, so take the file from the GitHub release page.
+- Download [Jarvis.dmg](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0) from the v1.0.0 release, open it and move Jarvis to Applications.
+- Make sure Python 3 is installed; the app asks for Python 3.11 or newer if it finds none.
+- Open Jarvis and allow microphone access when macOS asks.
+- Stay online while it installs the Python packages (the app states 2–5 minutes) and downloads the Llama, Whisper and Kokoro files.
+- Speak to it; you can also say "Hey Jarvis" after a period of silence.
+- The source code on [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) is newer than the v1.0.0 release: interrupting Jarvis while it speaks (barge-in) and the lighter openWakeWord wake-word detector are in the source, not in the release file. To use them, run the project from source 
+- Project Status and Maintenance
+- **Jarvis is a small open-source project, not a commercial product, and it has been quiet since 27 August 2026.**
+- **Releases:** one release, v1.0.0, published on 7 April 2026.
+- **Last update:** commits on 27 August 2026 added barge-in, a new wake-word detector and fixes, but no new release followed.
+- **Support:** there is no published support channel or service commitment; problems go to GitHub.
+- Ventura or newer is required.
+- The developer recommends an M-series chip for the local model.
+- Needed on first launch to create the app environment.
+- Packages and model files are downloaded once; several gigabytes of free space help.
+- **Mac users who want to try local voice control for free.** No account or API key is needed for the voice loop.
+- **People comfortable with Python.** Running the newer source version means using the terminal.
+- **Tinkerers.** The MIT code lets you change the model, voice and commands.
+- **Windows or Linux users.** Look at [Loci](/power-local-llm/loci-ai-review-offline-local-ai) or build your own pipeline.
+- **Anyone who needs a maintained, supported product.** The project has had no update since 27 August 2026.
+- **Anyone who needs strict offline operation.** Check or remove the weather and briefing functions first.
+- **Users who want strong reasoning.** Llama 3.2 3B is a small model.
+- Free local voice control on a Mac
+- Whisper, Llama 3.2 3B, Kokoro; MIT
+- A cross-platform open-source assistant
+- Separate project; uses Ollama or a compatible server
+- [Loci](/power-local-llm/loci-ai-review-offline-local-ai)
+- Private on-device chat on phones and computers
+- Chat app, not mainly voice control
+- [Own voice pipeline](/power-local-llm/build-local-voice-assistant-2026)
+- Full control of models and code
+- No. It is an independent open-source project by the developer Reezxy. We found no affiliation with Marvel, Apple or Amazon.
+- Whisper for speech recognition, Llama 3.2 3B Instruct for answers and Kokoro for speech output. All three run on the Mac.
+- Does Jarvis (Mac) work offline?
+- The voice conversation runs offline once packages and models are installed. Weather requests and the morning briefing need the internet.
+- No. The language model runs locally, so no cloud AI account or key is needed.
+- Does Jarvis work on a MacBook?
+- Yes, if it runs macOS 13 or later. The developer recommends Apple Silicon, such as an M-series MacBook Air or Pro. PromptQuorum has not tested it on any MacBook.
+- The GitHub account Reezxy publishes the project. No company is named in the repository.
+- It is free and open source under the MIT license.
+- Can Jarvis (Mac) replace Siri?
+- Only partly. It handles a set of Mac commands and local chat, but a 3B model is weaker than large cloud assistants and has no built-in web search.
+- How is it different from Loci or your own build?
+- Jarvis is a ready-made Mac voice assistant. [Loci](/power-local-llm/loci-ai-review-offline-local-ai) is a chat app for more platforms, and a [custom pipeline](/power-local-llm/build-local-voice-assistant-2026) gives you full control at more effort.
+- How do I download and install Jarvis on a Mac?
+- Get Jarvis.dmg from the [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) v1.0.0 release, move the app to Applications, have Python 3 installed and stay online for the first launch.
+- Is Jarvis still maintained?
+- The last update was on 27 August 2026 and the only release is from 7 April 2026. Treat it as possibly unmaintained.
+- Is Jarvis for Mac any good?
+- We cannot rate its speed or accuracy because PromptQuorum has not tested it. On paper it is a free, readable local assistant with a developer-level setup and no recent updates.
+- Jarvis (Mac) is an option for Mac users who want a free, open-source voice assistant with local speech recognition and a local language model, and who accept a Python-based setup. The main drawbacks are that the project has had no update since 27 August 2026, the release file is older than the sourc
+- [Jarvis on GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant): README, source code, license, commit history.
+- [Release v1.0.0](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0): release date and app file.
+- [Jarvis website](https://jarvis-mac.lovable.app/): features, requirements and price.
+- [isair/jarvis](https://github.com/isair/jarvis): the separate cross-platform project named in the comparison.
+- Jarvis (Mac) ist ein kostenloser Open-Source-Sprachassistent (MIT) für macOS, veröffentlicht auf [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) vom Entwickler Reezxy, mit Website unter [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/). Er hört mit Whisper zu, antwortet mi
+- Jarvis (Mac) Review: kostenlose Open-Source-macOS-App mit Whisper, lokalem Llama 3.2 3B und Kokoro auf Apple Metal. Anforderungen und Eignung.
+- Jarvis (Mac) Review: kostenloser Open-Source-Sprachassistent für macOS mit Whisper, Llama 3.2 3B und Kokoro. Einrichtung, Netzwerkzugriffe, Pflegestand.
+- macOS-Nutzer, die entscheiden möchten, ob sie einen kostenlosen lokalen Open-Source-Sprachassistenten installieren, und was Einrichtung und Pflegestand für sie bedeuten.
+- **Warnung: Das Jarvis-Projekt wurde seit dem 27. August 2026 nicht aktualisiert und wird möglicherweise nicht mehr gepflegt. Prüfen Sie, ob es sich noch installieren lässt und funktioniert, bevor Sie sich darauf verlassen.** **Jarvis (Mac) ist ein kostenloser Sprachassistent unter MIT-Lizenz für mac
+- Sollte ich Jarvis (Mac) zur Offline-Sprachsteuerung meines Macs nutzen?
+- Probieren Sie ihn aus, wenn Sie einen kostenlosen lokalen Open-Source-Sprachassistenten für den Mac wollen und eine Einrichtung mit Python-Paketen Sie nicht stört. Verzichten Sie, wenn Sie ein gepflegtes Produkt mit Support, ein vollständig eigenständiges Installationspaket oder Windows bzw. Linux b
+- Kostenlos und quelloffen unter MIT-Lizenz.
+- Whisper, Llama 3.2 3B und Kokoro laufen auf dem Mac; das Sprachmodell nutzt Apple Metal.
+- Der erste Start braucht Python 3 und Internet für Pakete und Modelle.
+- Wetter und Morgenbriefing kontaktieren Online-Dienste.
+- Letztes Projekt-Update: 27. August 2026.
+- Jarvis auf dem Mac installieren
+- Jarvis (Mac) ist ein kostenloser Open-Source-Sprachassistent für macOS vom Entwickler Reezxy.
+- Er kombiniert Whisper, ein lokales Llama-3.2-3B-Modell und Kokoro-Sprachausgabe.
+- Neuestes Release v1.0.0 (7. April 2026); letztes Projekt-Update am 27. August 2026.
+- Der erste Start braucht Python 3 und Internet; danach läuft die Sprachschleife auf Ihrem Mac.
+- Wetterabfragen und das Morgenbriefing um 8:00 Uhr gehen an Online-Dienste.
+- PromptQuorum hat Jarvis nicht getestet; Tempo und Genauigkeit sind hier nicht gemessen.
+- Das Jarvis-Projekt wurde seit dem 27. August 2026 nicht aktualisiert und wird möglicherweise nicht mehr gepflegt. Prüfen Sie, ob es sich noch installieren lässt und funktioniert, bevor Sie sich darauf verlassen.
+- **Jarvis (Mac) ist ein Open-Source-Sprachassistent aus einer Python-Sprachschleife und einem nativen macOS-Fenster.** Die App zeigt eine animierte Kugel und startet das Python-Backend für Sie.
+- Der Quellcode liegt auf [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) unter MIT-Lizenz. Die Website [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/) wird bei Lovable gehostet, einem Baukasten für Websites und Apps; das heißt nicht, dass der Assistent selbst damit gebaut
+- Viele unabhängige Produkte heißen „Jarvis", darunter der Open-Source-Assistent [isair/jarvis](https://github.com/isair/jarvis). Diese Seite behandelt nur das Projekt von Reezxy.
+- Jarvis (Mac) ist ein Open-Source-Sprachassistent für macOS, der Whisper-Spracherkennung mit einem lokalen Llama-3.2-3B-Modell und Kokoro-Sprachausgabe verbindet.
+- Sie sprechen mit Ihrem Mac und er antwortet laut; Spracherkennung und Sprachmodell laufen auf dem Mac selbst, nicht auf einem Cloud-Server.
+- **Jarvis (Mac) verkettet drei lokale Modelle: Zuhören, Denken und Sprechen passieren auf Ihrem Mac.**
+- **Spracherkennung:** Whisper über faster-whisper, standardmäßig mit dem Modell small und Englisch.
+- **Sprachmodell:** Llama 3.2 3B Instruct (Q4_K_M) über llama-cpp-python auf der Apple-Metal-GPU. Der Modellname steht in `config.json`, sodass die Quellcode-Version auch ein anderes GGUF-Modell laden kann.
+- **Sprachausgabe:** Kokoro, standardmäßig mit der Stimme `am_fenrir`. Die Website nennt Englisch und Deutsch.
+- **Mac-Befehle:** Apps öffnen und beenden, Lautstärke, Screenshots, Timer, Routen in Karten und Umschreiben der Zwischenablage über AppleScript und Systemwerkzeuge.
+- **Extras:** lokales Gedächtnis für genannte Fakten, Kalendererinnerungen, Wetter und ein Morgenbriefing.
+- Netzwerknutzung: Laut Quellcode kontaktieren Wetterabfragen ip-api.com (für Ihren ungefähren Standort, unverschlüsseltes HTTP) und open-meteo.com. Ein Morgenbriefing um 8:00 Uhr tut dasselbe, solange die App läuft. Behandeln Sie die App nicht als vollständig offline.
+- Jarvis auf dem Mac installieren
+- **Der Download ist eine kleine App-Datei, die beim ersten Start Python-Pakete und Modelle einrichtet.** Der Download-Button der Website verwies auf einen Dateinamen, der einen Fehler lieferte; laden Sie die Datei daher von der GitHub-Release-Seite.
+- Laden Sie [Jarvis.dmg](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0) aus dem Release v1.0.0, öffnen Sie die Datei und ziehen Sie Jarvis in den Programme-Ordner.
+- Stellen Sie sicher, dass Python 3 installiert ist; findet die App keines, verlangt sie Python 3.11 oder neuer.
+- Öffnen Sie Jarvis und erlauben Sie den Mikrofonzugriff, wenn macOS fragt.
+- Bleiben Sie online, während Python-Pakete installiert (laut App 2–5 Minuten) und Llama-, Whisper- und Kokoro-Dateien geladen werden.
+- Sprechen Sie mit der App; nach längerer Stille können Sie auch „Hey Jarvis" sagen.
+- Der Quellcode auf [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) ist neuer als das Release v1.0.0: Das Unterbrechen beim Sprechen (Barge-in) und die sparsamere Weckworterkennung openWakeWord stecken im Quellcode, nicht in der Release-Datei. Dafür starten Sie das Projekt wie im RE
+- **Jarvis ist ein kleines Open-Source-Projekt, kein kommerzielles Produkt, und seit dem 27. August 2026 ruhig.**
+- **Releases:** ein Release, v1.0.0, veröffentlicht am 7. April 2026.
+- **Letztes Update:** Commits vom 27. August 2026 brachten Barge-in, eine neue Weckworterkennung und Korrekturen, aber kein neues Release.
+- **Support:** Es gibt keinen veröffentlichten Support-Kanal und keine Zusagen; Probleme meldet man auf GitHub.
+- Ventura oder neuer ist erforderlich.
+- Der Entwickler empfiehlt einen M-Chip für das lokale Modell.
+- Beim ersten Start für die App-Umgebung nötig.
+- Pakete und Modelle werden einmal geladen; einige GB freier Platz helfen.
+- **Mac-Nutzer, die lokale Sprachsteuerung kostenlos ausprobieren wollen.** Für die Sprachschleife braucht es weder Konto noch API-Key.
+- **Wer mit Python zurechtkommt.** Die neuere Quellcode-Version verlangt das Terminal.
+- **Bastler.** Der MIT-Code erlaubt, Modell, Stimme und Befehle zu ändern.
+- **Windows- oder Linux-Nutzer.** Sehen Sie sich [Loci](/de/power-local-llm/loci-ai-review-offline-local-ai) an oder bauen Sie eine eigene Pipeline.
+- **Wer ein gepflegtes Produkt mit Support braucht.** Das Projekt wurde seit dem 27. August 2026 nicht aktualisiert.
+- **Wer strikt offline arbeiten muss.** Prüfen oder entfernen Sie zuerst Wetter- und Briefing-Funktionen.
+- **Wer starkes Reasoning braucht.** Llama 3.2 3B ist ein kleines Modell.
+- Kostenlose lokale Sprachsteuerung am Mac
+- Whisper, Llama 3.2 3B, Kokoro; MIT
+- Plattformübergreifender Open-Source-Assistent
+- Eigenes Projekt; nutzt Ollama oder kompatiblen Server
+- [Loci](/de/power-local-llm/loci-ai-review-offline-local-ai)
+- Privater lokaler Chat auf Handy und Rechner
+- Chat-App, nicht primär Sprachsteuerung
+- [Eigene Pipeline](/de/power-local-llm/build-local-voice-assistant-2026)
+- Volle Kontrolle über Modelle und Code
+- Hat Jarvis (Mac) etwas mit Marvels J.A.R.V.I.S., Apple oder Alexa zu tun?
+- Nein. Es ist ein unabhängiges Open-Source-Projekt des Entwicklers Reezxy. Wir haben keine Verbindung zu Marvel, Apple oder Amazon gefunden.
+- Whisper zur Spracherkennung, Llama 3.2 3B Instruct für Antworten und Kokoro zur Sprachausgabe. Alle drei laufen auf dem Mac.
+- Funktioniert Jarvis (Mac) offline?
+- Das Sprachgespräch läuft offline, sobald Pakete und Modelle installiert sind. Wetterabfragen und Morgenbriefing brauchen Internet.
+- Brauche ich einen API-Key?
+- Nein. Das Sprachmodell läuft lokal, ein Cloud-KI-Konto ist nicht nötig.
+- Läuft Jarvis auf einem MacBook?
+- Ja, wenn macOS 13 oder neuer läuft. Der Entwickler empfiehlt Apple Silicon, etwa ein MacBook Air oder Pro mit M-Chip. PromptQuorum hat die App auf keinem MacBook getestet.
+- Das GitHub-Konto Reezxy veröffentlicht das Projekt. Im Repository ist kein Unternehmen genannt.
+- Es ist kostenlos und quelloffen unter MIT-Lizenz.
+- Kann Jarvis (Mac) Siri ersetzen?
+- Nur teilweise. Es kann einige Mac-Befehle und lokales Chatten, doch ein 3B-Modell ist schwächer als große Cloud-Assistenten und hat keine eingebaute Websuche.
+- Worin unterscheidet es sich von Loci oder einem Eigenbau?
+- Jarvis ist ein fertiger Sprachassistent für den Mac. [Loci](/de/power-local-llm/loci-ai-review-offline-local-ai) ist eine Chat-App für mehr Plattformen, eine [eigene Pipeline](/de/power-local-llm/build-local-voice-assistant-2026) gibt volle Kontrolle bei mehr Aufwand.
+- Wie lade und installiere ich Jarvis auf dem Mac?
+- Laden Sie Jarvis.dmg aus dem Release v1.0.0 auf [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant), ziehen Sie die App in den Programme-Ordner, halten Sie Python 3 bereit und bleiben Sie beim ersten Start online.
+- Wird Jarvis noch gepflegt?
+- Das letzte Update war am 27. August 2026, das einzige Release stammt vom 7. April 2026. Gehen Sie davon aus, dass es möglicherweise nicht mehr gepflegt wird.
+- Gibt es Erfahrungen mit Jarvis für Mac?
+- PromptQuorum hat die App nicht getestet und kann Tempo oder Genauigkeit nicht bewerten. Auf dem Papier ist sie ein kostenloser, einsehbarer lokaler Assistent mit Einrichtung auf Entwicklerniveau und ohne neue Updates.
+- Muss ich bei Jarvis (Mac) die DSGVO beachten?
+- Die Sprachverarbeitung läuft laut Quellcode auf Ihrem Mac, Wetterabfragen gehen jedoch an externe Dienste und übermitteln dabei Ihre IP-Adresse. Wer Daten Dritter verarbeitet, bleibt selbst verantwortlich. Diese Review ist keine Rechtsberatung.
+- Ist Jarvis (Mac) für den Mittelstand geeignet?
+- Zum Ausprobieren durch einzelne Mitarbeitende ja, falls die IT zustimmt. Für den unternehmensweiten Einsatz fehlen veröffentlichte Support-Zusagen, und das Projekt ruht seit dem 27. August 2026.
+- Jarvis (Mac) ist eine Option für Mac-Nutzer, die einen kostenlosen Open-Source-Sprachassistenten mit lokaler Spracherkennung und lokalem Sprachmodell wollen und eine Python-basierte Einrichtung akzeptieren. Die größten Nachteile: Seit dem 27. August 2026 gab es kein Update, die Release-Datei ist ält
+- [Jarvis auf GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant): README, Quellcode, Lizenz, Commit-Verlauf.
+- [Release v1.0.0](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0): Release-Datum und App-Datei.
+- [Jarvis-Website](https://jarvis-mac.lovable.app/): Funktionen, Voraussetzungen, Preis.
+- [isair/jarvis](https://github.com/isair/jarvis): das separate plattformübergreifende Projekt aus dem Vergleich.
+- Jarvis (Mac) es un asistente de voz gratuito y de código abierto (MIT) para macOS, publicado en [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) por el desarrollador Reezxy, con web en [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/). Escucha con Whisper, responde con un m
+- Reseña de Jarvis (Mac): asistente de voz gratuito y abierto para macOS con Whisper, Llama 3.2 3B y Kokoro. Instalación, conexiones y mantenimiento.
+- Usuarios de macOS que quieren decidir si instalar un asistente de voz local, gratuito y abierto, y qué implican su instalación y su estado de mantenimiento.
+- **Advertencia: el proyecto Jarvis no se actualiza desde el 27 de agosto de 2026, así que puede estar sin mantenimiento. Comprueba que se instala y funciona antes de depender de él.** **Jarvis (Mac) es un asistente de voz gratuito con licencia MIT para macOS 13 o posterior que ejecuta en tu propio or
+- ¿Conviene usar Jarvis (Mac) para controlar el Mac por voz sin conexión?
+- Pruébalo si quieres un asistente de voz local, gratuito y abierto para Mac y no te molesta una instalación con paquetes de Python. Descártalo si necesitas un producto mantenido y con soporte, un instalador totalmente autónomo, o Windows o Linux.
+- Gratis y de código abierto con licencia MIT.
+- Whisper, Llama 3.2 3B y Kokoro se ejecutan en el Mac; el modelo usa Apple Metal.
+- El primer arranque requiere Python 3 e internet para paquetes y modelos.
+- El tiempo y el informe matinal contactan con servicios en línea.
+- Última actualización del proyecto: 27 de agosto de 2026.
+- Cómo instalar Jarvis en un Mac
+- Estado del proyecto y mantenimiento
+- Jarvis (Mac) es un asistente de voz para macOS, gratuito y abierto, del desarrollador Reezxy.
+- Combina Whisper, un modelo local Llama 3.2 3B y la voz de Kokoro.
+- Última versión v1.0.0 (7 de abril de 2026); última actualización del proyecto el 27 de agosto de 2026.
+- El primer arranque requiere Python 3 e internet; después la conversación ocurre en tu Mac.
+- Las consultas del tiempo y el informe de las 8:00 van a servicios en línea.
+- PromptQuorum no ha probado Jarvis; aquí no hay medidas de velocidad ni precisión.
+- El proyecto Jarvis no se actualiza desde el 27 de agosto de 2026, así que puede estar sin mantenimiento. Comprueba que se instala y funciona antes de depender de él.
+- **Jarvis (Mac) es un asistente de voz abierto formado por un bucle de voz en Python y una ventana nativa de macOS.** La app muestra una esfera animada y arranca el backend de Python por ti.
+- El código está en [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) con licencia MIT. La web [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/) está alojada en Lovable, un creador de webs y apps; eso no significa que el asistente se haya hecho con él.
+- Muchos productos sin relación se llaman «Jarvis», como el asistente abierto [isair/jarvis](https://github.com/isair/jarvis). Esta página trata solo del proyecto de Reezxy.
+- Jarvis (Mac) es un asistente de voz abierto para macOS que une el reconocimiento de Whisper con un modelo local Llama 3.2 3B y la voz de Kokoro.
+- Le hablas a tu Mac y responde en voz alta; el reconocimiento de voz y el modelo de lenguaje funcionan en el propio Mac, no en un servidor en la nube.
+- **Jarvis (Mac) encadena tres modelos locales: escucha, piensa y habla en tu Mac.**
+- **Voz a texto:** Whisper mediante faster-whisper, por defecto con el modelo small y en inglés.
+- **Modelo de lenguaje:** Llama 3.2 3B Instruct (Q4_K_M) con llama-cpp-python sobre la GPU Apple Metal. El nombre del modelo está en `config.json`, así que la versión de código puede cargar otro modelo GGUF.
+- **Texto a voz:** Kokoro, con la voz `am_fenrir` por defecto. La web indica inglés y alemán.
+- **Órdenes del Mac:** abrir y cerrar apps, volumen, capturas, temporizadores, rutas en Mapas y reescritura del portapapeles mediante AppleScript y herramientas del sistema.
+- **Extras:** memoria local de lo que le cuentes, avisos del calendario, tiempo e informe matinal.
+- Uso de la red: según el código, las consultas del tiempo contactan con ip-api.com (para tu ubicación aproximada, por HTTP sin cifrar) y open-meteo.com. El informe de las 8:00 hace lo mismo si la app está abierta. No la consideres totalmente sin conexión.
+- Cómo instalar Jarvis en un Mac
+- **La descarga es un pequeño archivo de app que instala paquetes de Python y modelos en el primer arranque.** El botón de descarga de la web apuntaba a un archivo que devolvía un error, así que usa la página de la versión en GitHub.
+- Descarga [Jarvis.dmg](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0) de la versión v1.0.0, ábrelo y mueve Jarvis a Aplicaciones.
+- Asegúrate de tener Python 3; si no lo encuentra, la app pide Python 3.11 o posterior.
+- Abre Jarvis y permite el acceso al micrófono cuando macOS lo pida.
+- Mantén la conexión mientras instala los paquetes de Python (la app indica de 2 a 5 minutos) y descarga los archivos de Llama, Whisper y Kokoro.
+- Háblale; tras un rato de silencio también puedes decir «Hey Jarvis».
+- El código de [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) es más nuevo que la versión v1.0.0: interrumpirle mientras habla (barge-in) y el detector de palabra de activación openWakeWord están en el código, no en el archivo publicado. Para usarlos, ejecuta el proyecto desde el c
+- Estado del proyecto y mantenimiento
+- **Jarvis es un proyecto abierto pequeño, no un producto comercial, y está parado desde el 27 de agosto de 2026.**
+- **Versiones:** una sola, v1.0.0, publicada el 7 de abril de 2026.
+- **Última actualización:** los cambios del 27 de agosto de 2026 añadieron barge-in, un nuevo detector de activación y correcciones, sin nueva versión.
+- **Soporte:** no hay canal de soporte publicado ni compromisos; los problemas se notifican en GitHub.
+- Se necesita Ventura o más reciente.
+- El desarrollador recomienda un chip M para el modelo local.
+- Necesario en el primer arranque para el entorno de la app.
+- Paquetes y modelos se descargan una vez; conviene tener varios GB libres.
+- **Usuarios de Mac que quieren probar gratis el control por voz local.** La conversación no necesita cuenta ni clave API.
+- **Quien se maneja con Python.** La versión más nueva del código exige usar la terminal.
+- **Personas curiosas.** El código MIT permite cambiar modelo, voz y órdenes.
+- **Usuarios de Windows o Linux.** Mira [Loci](/es/power-local-llm/loci-ai-review-offline-local-ai) o crea tu propia cadena.
+- **Quien necesite un producto mantenido y con soporte.** El proyecto no se actualiza desde el 27 de agosto de 2026.
+- **Quien necesite funcionamiento estrictamente sin conexión.** Revisa o elimina antes el tiempo y el informe.
+- **Quien necesite razonamiento avanzado.** Llama 3.2 3B es un modelo pequeño.
+- Control por voz local y gratis en Mac
+- Whisper, Llama 3.2 3B, Kokoro; MIT
+- Un asistente abierto multiplataforma
+- Proyecto distinto; usa Ollama o servidor compatible
+- [Loci](/es/power-local-llm/loci-ai-review-offline-local-ai)
+- Chat privado local en móvil y ordenador
+- App de chat, no centrada en la voz
+- [Cadena propia](/es/power-local-llm/build-local-voice-assistant-2026)
+- Control total de modelos y código
+- Más trabajo de instalación
+- ¿Tiene Jarvis (Mac) relación con J.A.R.V.I.S. de Marvel, Apple o Alexa?
+- No. Es un proyecto abierto independiente del desarrollador Reezxy. No hemos encontrado vínculo con Marvel, Apple ni Amazon.
+- Whisper para reconocer la voz, Llama 3.2 3B Instruct para responder y Kokoro para hablar. Los tres se ejecutan en el Mac.
+- ¿Funciona Jarvis (Mac) sin conexión?
+- La conversación funciona sin conexión una vez instalados paquetes y modelos. El tiempo y el informe matinal necesitan internet.
+- No. El modelo de lenguaje es local, así que no hace falta cuenta de IA en la nube.
+- ¿Funciona Jarvis en un MacBook?
+- Sí, con macOS 13 o posterior. El desarrollador recomienda Apple Silicon, como un MacBook Air o Pro con chip M. PromptQuorum no la ha probado en ningún MacBook.
+- ¿Quién hace Jarvis (Mac)?
+- La cuenta de GitHub Reezxy publica el proyecto. El repositorio no nombra ninguna empresa.
+- Es gratuito y de código abierto con licencia MIT.
+- ¿Puede Jarvis (Mac) sustituir a Siri?
+- Solo en parte. Ejecuta algunas órdenes del Mac y chat local, pero un modelo de 3B es más débil que los grandes asistentes en la nube y no tiene búsqueda web integrada.
+- ¿En qué se diferencia de Loci o de crear el tuyo?
+- Jarvis es un asistente de voz ya hecho para Mac. [Loci](/es/power-local-llm/loci-ai-review-offline-local-ai) es una app de chat para más plataformas y una [cadena propia](/es/power-local-llm/build-local-voice-assistant-2026) da control total con más esfuerzo.
+- ¿Cómo descargo e instalo Jarvis para Mac?
+- Descarga Jarvis.dmg de la versión v1.0.0 en [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant), muévela a Aplicaciones, ten Python 3 instalado y mantén internet en el primer arranque.
+- ¿Se sigue manteniendo Jarvis?
+- La última actualización fue el 27 de agosto de 2026 y la única versión es del 7 de abril de 2026. Considéralo posiblemente sin mantenimiento.
+- ¿Es bueno Jarvis para Mac?
+- PromptQuorum no lo ha probado y no puede valorar velocidad ni precisión. Sobre el papel es un asistente local gratuito y revisable, con instalación de nivel desarrollador y sin novedades recientes.
+- Jarvis (Mac) es una opción para usuarios de Mac que quieran un asistente de voz gratuito y abierto, con reconocimiento y modelo locales, y acepten una instalación basada en Python. Sus principales inconvenientes: no se actualiza desde el 27 de agosto de 2026, el archivo publicado es más antiguo que 
+- [Jarvis en GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant): README, código, licencia e historial.
+- [Versión v1.0.0](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0): fecha y archivo de la app.
+- [Web de Jarvis](https://jarvis-mac.lovable.app/): funciones, requisitos y precio.
+- [isair/jarvis](https://github.com/isair/jarvis): el proyecto multiplataforma distinto de la comparación.
+- Jarvis (Mac) est un assistant vocal gratuit et open source (MIT) pour macOS, publié sur [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) par le développeur Reezxy, avec un site sur [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/). Il écoute avec Whisper, répond avec un mod
+- Jarvis pour Mac, notre avis : assistant vocal gratuit et open source avec Whisper, Llama 3.2 3B et Kokoro. Installation, accès réseau, maintenance.
+- Utilisateurs de macOS qui veulent décider s\'ils installent un assistant vocal local, gratuit et open source, et ce que son installation et sa maintenance impliquent.
+- **Attention : le projet Jarvis n\'a plus été mis à jour depuis le 27 août 2026 et n\'est peut-être plus maintenu. Vérifiez qu\'il s\'installe et fonctionne avant de vous y fier.** **Jarvis (Mac) est un assistant vocal gratuit sous licence MIT pour macOS 13 ou plus récent, qui exécute sur votre ordin
+- Faut-il utiliser Jarvis (Mac) pour piloter son Mac à la voix hors ligne ?
+- Essayez-le si vous voulez un assistant vocal local, gratuit et open source pour Mac et qu\'une installation avec des paquets Python ne vous gêne pas. Passez votre chemin s\'il vous faut un produit maintenu avec assistance, un installateur entièrement autonome, ou Windows ou Linux.
+- Gratuit et open source sous licence MIT.
+- Whisper, Llama 3.2 3B et Kokoro tournent sur le Mac ; le modèle utilise Apple Metal.
+- Le premier lancement demande Python 3 et internet pour les paquets et modèles.
+- La météo et le point du matin contactent des services en ligne.
+- Dernière mise à jour du projet : 27 août 2026.
+- Installer Jarvis sur un Mac
+- État du projet et maintenance
+- Jarvis (Mac) est un assistant vocal pour macOS, gratuit et open source, du développeur Reezxy.
+- Il associe Whisper, un modèle local Llama 3.2 3B et la voix Kokoro.
+- Dernière version v1.0.0 (7 avril 2026) ; dernière mise à jour du projet le 27 août 2026.
+- Le premier lancement demande Python 3 et internet ; la conversation se déroule ensuite sur votre Mac.
+- La météo et le point de 8 h passent par des services en ligne.
+- PromptQuorum n\'a pas testé Jarvis ; ni vitesse ni précision ne sont mesurées ici.
+- Le projet Jarvis n\'a plus été mis à jour depuis le 27 août 2026 et n\'est peut-être plus maintenu. Vérifiez qu\'il s\'installe et fonctionne avant de vous y fier.
+- **Jarvis (Mac) est un assistant vocal open source composé d\'une boucle vocale en Python et d\'une fenêtre macOS native.** L\'application affiche une sphère animée et lance le backend Python pour vous.
+- Le code est sur [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) sous licence MIT. Le site [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/) est hébergé chez Lovable, un créateur de sites et d\'applications ; cela ne signifie pas que l\'assistant a été conçu avec lui.
+- De nombreux produits sans lien s\'appellent « Jarvis », dont l\'assistant open source [isair/jarvis](https://github.com/isair/jarvis). Cette page traite uniquement du projet de Reezxy.
+- Jarvis (Mac) est un assistant vocal open source pour macOS qui associe la reconnaissance Whisper à un modèle local Llama 3.2 3B et à la voix Kokoro.
+- Vous parlez à votre Mac et il répond à voix haute ; la reconnaissance vocale et le modèle de langage tournent sur le Mac, pas sur un serveur cloud.
+- **Jarvis (Mac) enchaîne trois modèles locaux : il écoute, réfléchit et parle sur votre Mac.**
+- **Voix vers texte :** Whisper via faster-whisper, par défaut avec le modèle small et en anglais.
+- **Modèle de langage :** Llama 3.2 3B Instruct (Q4_K_M) via llama-cpp-python sur le GPU Apple Metal. Le nom du modèle figure dans `config.json` : la version source peut charger un autre modèle GGUF.
+- **Texte vers voix :** Kokoro, avec la voix `am_fenrir` par défaut. Le site annonce l\'anglais et l\'allemand.
+- **Commandes Mac :** ouvrir et quitter des apps, volume, captures, minuteurs, itinéraires dans Plans et réécriture du presse-papiers via AppleScript et les outils système.
+- **Extras :** mémoire locale des informations confiées, rappels du calendrier, météo et point du matin.
+- Accès réseau : selon le code, les demandes météo contactent ip-api.com (position approximative, en HTTP non chiffré) et open-meteo.com. Le point de 8 h fait de même si l\'application est ouverte. Ne la considérez pas comme entièrement hors ligne.
+- Installer Jarvis sur un Mac
+- **Le téléchargement est un petit fichier d\'application qui installe paquets Python et modèles au premier lancement.** Le bouton de téléchargement du site visait un fichier qui renvoyait une erreur ; passez par la page de version GitHub.
+- Téléchargez [Jarvis.dmg](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0) depuis la version v1.0.0, ouvrez-le et placez Jarvis dans Applications.
+- Vérifiez que Python 3 est installé ; sinon l\'application demande Python 3.11 ou plus récent.
+- Ouvrez Jarvis et autorisez le micro quand macOS le demande.
+- Restez en ligne pendant l\'installation des paquets Python (2 à 5 minutes selon l\'application) et le téléchargement des fichiers Llama, Whisper et Kokoro.
+- Parlez-lui ; après un silence, vous pouvez aussi dire « Hey Jarvis ».
+- Le code sur [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) est plus récent que la version v1.0.0 : l\'interruption pendant qu\'il parle (barge-in) et le détecteur de mot d\'activation openWakeWord sont dans le code, pas dans le fichier publié. Pour en profiter, lancez le projet d
+- État du projet et maintenance
+- **Jarvis est un petit projet open source, pas un produit commercial, et il est à l\'arrêt depuis le 27 août 2026.**
+- **Versions :** une seule, v1.0.0, publiée le 7 avril 2026.
+- **Dernière mise à jour :** les commits du 27 août 2026 ont ajouté le barge-in, un nouveau détecteur d\'activation et des correctifs, sans nouvelle version.
+- **Assistance :** aucun canal publié ni engagement ; les problèmes se signalent sur GitHub.
+- Ventura ou ultérieur est requis.
+- Le développeur conseille une puce M pour le modèle local.
+- Nécessaire au premier lancement pour l\'environnement.
+- Paquets et modèles téléchargés une fois ; prévoyez quelques Go libres.
+- **Utilisateurs de Mac qui veulent essayer gratuitement la commande vocale locale.** Ni compte ni clé API pour la conversation.
+- **Personnes à l\'aise avec Python.** La version source plus récente passe par le terminal.
+- **Bidouilleurs.** Le code MIT permet de changer modèle, voix et commandes.
+- **Utilisateurs de Windows ou Linux.** Regardez [Loci](/fr/power-local-llm/loci-ai-review-offline-local-ai) ou construisez votre chaîne.
+- **Qui a besoin d\'un produit maintenu avec assistance.** Aucune mise à jour depuis le 27 août 2026.
+- **Qui exige un fonctionnement strictement hors ligne.** Vérifiez ou retirez d\'abord la météo et le point du matin.
+- **Qui attend un raisonnement poussé.** Llama 3.2 3B est un petit modèle.
+- Commande vocale locale gratuite sur Mac
+- Whisper, Llama 3.2 3B, Kokoro ; MIT
+- Un assistant open source multiplateforme
+- Projet distinct ; Ollama ou serveur compatible
+- [Loci](/fr/power-local-llm/loci-ai-review-offline-local-ai)
+- Chat privé local sur mobile et ordinateur
+- App de chat, peu centrée sur la voix
+- [Chaîne maison](/fr/power-local-llm/build-local-voice-assistant-2026)
+- Contrôle total des modèles et du code
+- Jarvis (Mac) a-t-il un lien avec J.A.R.V.I.S. de Marvel, Apple ou Alexa ?
+- Non. C\'est un projet open source indépendant du développeur Reezxy. Nous n\'avons trouvé aucun lien avec Marvel, Apple ou Amazon.
+- Quels modèles utilise Jarvis (Mac) ?
+- Whisper pour la reconnaissance vocale, Llama 3.2 3B Instruct pour les réponses et Kokoro pour la voix. Les trois tournent sur le Mac.
+- Jarvis (Mac) fonctionne-t-il hors ligne ?
+- La conversation fonctionne hors ligne une fois paquets et modèles installés. La météo et le point du matin demandent internet.
+- Non. Le modèle de langage est local, aucun compte d\'IA cloud n\'est nécessaire.
+- Jarvis fonctionne-t-il sur un MacBook ?
+- Oui, avec macOS 13 ou plus récent. Le développeur recommande Apple Silicon, par exemple un MacBook Air ou Pro à puce M. PromptQuorum ne l\'a testé sur aucun MacBook.
+- Le compte GitHub Reezxy publie le projet. Le dépôt ne nomme aucune entreprise.
+- Il est gratuit et open source sous licence MIT.
+- Jarvis (Mac) peut-il remplacer Siri ?
+- En partie seulement. Il exécute quelques commandes Mac et du chat local, mais un modèle 3B est plus faible que les grands assistants cloud et n\'a pas de recherche web intégrée.
+- Quelle différence avec Loci ou une solution maison ?
+- Jarvis est un assistant vocal prêt à l\'emploi pour Mac. [Loci](/fr/power-local-llm/loci-ai-review-offline-local-ai) est une app de chat pour plus de plateformes, et une [chaîne maison](/fr/power-local-llm/build-local-voice-assistant-2026) offre un contrôle total avec plus d\'efforts.
+- Comment télécharger et installer Jarvis pour Mac ?
+- Récupérez Jarvis.dmg dans la version v1.0.0 sur [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant), placez l\'app dans Applications, installez Python 3 et restez en ligne au premier lancement.
+- Jarvis est-il encore maintenu ?
+- La dernière mise à jour date du 27 août 2026 et l\'unique version du 7 avril 2026. Considérez-le comme possiblement abandonné.
+- Logiciel Jarvis : quel avis ?
+- PromptQuorum ne l\'a pas testé et ne peut juger ni sa vitesse ni sa précision. Sur le papier, c\'est un assistant local gratuit et consultable, avec une installation de niveau développeur et sans nouveauté récente.
+- Jarvis (Mac) est une option pour les utilisateurs de Mac qui veulent un assistant vocal gratuit et open source, avec reconnaissance et modèle locaux, et qui acceptent une installation basée sur Python. Ses principaux défauts : aucune mise à jour depuis le 27 août 2026, un fichier publié plus ancien 
+- [Jarvis sur GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) : README, code, licence, historique.
+- [Version v1.0.0](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0) : date et fichier de l\'app.
+- [Site de Jarvis](https://jarvis-mac.lovable.app/) : fonctions, prérequis, prix.
+- [isair/jarvis](https://github.com/isair/jarvis) : le projet multiplateforme distinct du comparatif.
+- Jarvis（Mac）は、開発者Reezxyが[GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)で公開しているmacOS向けの無料オープンソース（MIT）音声アシスタントで、サイトは[jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/)です。Whisperで聞き取り、ローカルのLlama 3.2 3Bで応答し、Kokoroで読み上げます。本レビューはサイト、README、リリースファイル、ソースコードに基づいており、PromptQuorumはこのアプリを
+- Jarvis（Mac）レビュー：Whisper、Llama 3.2 3B、Kokoroを使うmacOS向け無料オープンソース音声アシスタント。導入手順、通信、保守状況。
+- 無料のオープンソースのローカル音声アシスタントを導入するか判断したいmacOSユーザー。導入の手間と保守状況の影響を知りたい人。
+- **警告：Jarvisのプロジェクトは2026年8月27日以降更新がなく、メンテナンスが止まっている可能性があります。利用する前に、インストールと動作を確認してください。** **Jarvis（Mac）は、macOS 13以降向けのMITライセンスの無料音声アシスタントで、Whisperの音声認識、ローカルのLlama 3.2 3Bモデル、Kokoroの音声合成を手元のコンピューターで実行します。**プロジェクトの最終更新は2026年8月27日、最新リリースv1.0.0は2026年4月7日です。初回導入にはPython 3とインターネット接続が必要で、天気などの一部機能はその後もネットワークを
+- Macのオフライン音声操作にJarvis（Mac）を使うべきですか。
+- Mac向けの無料オープンソースのローカル音声アシスタントが欲しく、Pythonパッケージの導入が苦にならなければ試す価値があります。サポート付きで保守されている製品、完全に自己完結するインストーラー、WindowsやLinux版が必要な場合は向きません。
+- Whisper、Llama 3.2 3B、KokoroはMac上で動作し、モデルはApple Metalを使用。
+- 初回起動にはPython 3と、パッケージとモデル取得の通信が必要。
+- Jarvis（Mac）は開発者Reezxyによる、macOS向け無料オープンソース音声アシスタントです。
+- Whisper、ローカルのLlama 3.2 3B、Kokoroの読み上げを組み合わせています。
+- 最新リリースはv1.0.0（2026年4月7日）、プロジェクトの最終更新は2026年8月27日です。
+- 初回起動にはPython 3と通信が必要で、その後の会話はMac内で処理されます。
+- 天気の問い合わせと8時の朝の要約はオンラインサービスに送られます。
+- PromptQuorumはJarvisをテストしておらず、速度や精度は測定していません。
+- Jarvisのプロジェクトは2026年8月27日以降更新がなく、メンテナンスが止まっている可能性があります。利用する前に、インストールと動作を確認してください。
+- **Jarvis（Mac）は、Pythonの音声ループとネイティブのmacOSウィンドウからなるオープンソース音声アシスタントです。**アプリはアニメーションする球体を表示し、Pythonのバックエンドを起動します。
+- ソースコードはMITライセンスで[GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)にあります。サイト[jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/)はWeb・アプリ作成サービスLovableでホストされていますが、アシスタント自体がそれで作られたという意味ではありません。
+- 「Jarvis」という名の無関係な製品は多数あり、オープンソースの[isair/jarvis](https://github.com/isair/jarvis)もその一つです。このページはReezxyのプロジェクトのみを扱います。
+- Jarvis（Mac）は、Whisperの音声認識、ローカルのLlama 3.2 3B、Kokoroの読み上げを組み合わせたmacOS向けオープンソース音声アシスタントです。
+- Macに話しかけると声で返事があり、音声認識と言語モデルはクラウドではなくMac上で動きます。
+- **Jarvis（Mac）は3つのローカルモデルをつなぎ、聞く・考える・話すをMac上で行います。**
+- **音声認識：**faster-whisper経由のWhisper。既定はsmallモデルと英語です。
+- **言語モデル：**Llama 3.2 3B Instruct（Q4_K_M）をllama-cpp-pythonでApple MetalのGPU上で実行します。モデル名は`config.json`で指定するため、ソース版では別のGGUFモデルも読み込めます。
+- **音声合成：**Kokoro。既定の声は`am_fenrir`です。サイトは英語とドイツ語を挙げています。
+- **Mac操作：**アプリの起動と終了、音量、スクリーンショット、タイマー、マップの経路、クリップボードの書き換えをAppleScriptなどで行います。
+- **追加機能：**伝えた内容を覚えるローカル記憶、カレンダーの通知、天気、朝の要約。
+- 通信について：ソースコードによると、天気の問い合わせはip-api.com（おおよその位置取得、暗号化されないHTTP）とopen-meteo.comに接続します。8時の朝の要約もアプリ起動中は同様です。完全なオフライン動作とは考えないでください。
+- **ダウンロードするのは小さなアプリファイルで、初回起動時にPythonパッケージとモデルを準備します。**サイトのダウンロードボタンはエラーになるファイル名を指していたため、GitHubのリリースページから取得してください。
+- v1.0.0リリースから[Jarvis.dmg](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0)をダウンロードして開き、Jarvisをアプリケーションフォルダに移します。
+- Python 3が入っているか確認します。見つからない場合、アプリはPython 3.11以降を求めます。
+- Jarvisを開き、macOSの確認でマイクへのアクセスを許可します。
+- Pythonパッケージの導入（アプリの表示では2〜5分）とLlama、Whisper、Kokoroのファイル取得が終わるまで接続を保ちます。
+- 話しかけます。しばらく無音が続いた後は「Hey Jarvis」でも呼び出せます。
+- [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)のソースコードはv1.0.0より新しく、読み上げ中の割り込み（バージイン）と軽量な起動ワード検出openWakeWordはソースにのみあり、リリースファイルには含まれません。使うにはREADMEに沿ってソースから実行します。
+- **Jarvisは商用製品ではない小規模なオープンソースプロジェクトで、2026年8月27日以降動きがありません。**
+- **リリース：**2026年4月7日公開のv1.0.0のみです。
+- **最終更新：**2026年8月27日のコミットでバージイン、新しい起動ワード検出、修正が追加されましたが、新リリースはありません。
+- **サポート：**公開された窓口や保証はなく、問題はGitHubで報告します。
+- 開発者はローカルモデルにMシリーズを推奨しています。
+- パッケージとモデルは一度取得します。数GBの空きがあると安心です。
+- **無料でローカル音声操作を試したいMacユーザー。**会話にアカウントやAPIキーは不要です。
+- **Pythonに抵抗がない人。**新しいソース版はターミナルが必要です。
+- **改造を楽しみたい人。**MITのコードでモデル、声、コマンドを変更できます。
+- **WindowsやLinuxのユーザー。**[Loci](/ja/power-local-llm/loci-ai-review-offline-local-ai)を検討するか、独自のパイプラインを組んでください。
+- **保守とサポートが必要な人。**2026年8月27日以降更新がありません。
+- **厳密なオフライン動作が必要な人。**先に天気と朝の要約の機能を確認または削除してください。
+- **高度な推論が必要な人。**Llama 3.2 3Bは小型モデルです。
+- Whisper、Llama 3.2 3B、Kokoro、MIT
+- [Loci](/ja/power-local-llm/loci-ai-review-offline-local-ai)
+- [自作パイプライン](/ja/power-local-llm/build-local-voice-assistant-2026)
+- Jarvis（Mac）はMarvelのJ.A.R.V.I.S.、Apple、Alexaと関係がありますか。
+- ありません。開発者Reezxyの独立したオープンソースプロジェクトで、Marvel、Apple、Amazonとの関係は確認できませんでした。
+- 音声認識にWhisper、応答にLlama 3.2 3B Instruct、読み上げにKokoroを使い、3つともMac上で動きます。
+- パッケージとモデルの導入後、音声会話はオフラインで動きます。天気と朝の要約には通信が必要です。
+- 不要です。言語モデルはローカルで動くため、クラウドAIのアカウントは要りません。
+- macOS 13以降なら動作要件を満たします。開発者はMシリーズのMacBook AirやProなどApple Siliconを推奨しています。PromptQuorumはMacBookでテストしていません。
+- GitHubアカウントのReezxyが公開しています。リポジトリに会社名の記載はありません。
+- Jarvis（Mac）はSiriの代わりになりますか。
+- 一部のみです。Macの操作とローカル会話はできますが、3Bモデルは大型のクラウドアシスタントより弱く、Web検索も内蔵していません。
+- Jarvisは完成済みのMac向け音声アシスタントです。[Loci](/ja/power-local-llm/loci-ai-review-offline-local-ai)は対応OSが多いチャットアプリで、[自作パイプライン](/ja/power-local-llm/build-local-voice-assistant-2026)は手間の代わりに自由度が高くなります。
+- MacでJarvisをダウンロードしてインストールするには。
+- [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)のv1.0.0リリースからJarvis.dmgを取得し、アプリケーションフォルダに移し、Python 3を用意して初回起動はオンラインで行います。
+- 最終更新は2026年8月27日、唯一のリリースは2026年4月7日です。保守が止まっている可能性があると考えてください。
+- Jarvis for Macは使えるアプリですか。
+- PromptQuorumはテストしておらず、速度や精度は評価できません。仕様上は、コードを確認できる無料のローカルアシスタントですが、導入は開発者向けで最近の更新がありません。
+- Jarvis（Mac）は、ローカル音声認識とローカル言語モデルを持つ無料オープンソース音声アシスタントを求め、Pythonを使う導入を受け入れられるMacユーザー向けの選択肢です。主な弱点は、2026年8月27日以降更新がないこと、リリースファイルがソースより古いこと、一部機能が通信を使うことです。導入前に[GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)のページを確認してください。
+- [GitHubのJarvis](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)：README、ソースコード、ライセンス、履歴。
+- [リリースv1.0.0](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0)：公開日とアプリファイル。
+- [Jarvisのサイト](https://jarvis-mac.lovable.app/)：機能、要件、価格。
+- [isair/jarvis](https://github.com/isair/jarvis)：比較表の別の複数OS対応プロジェクト。
+- Jarvis（Mac）是开发者 Reezxy 在[GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)发布的一款免费开源（MIT）macOS 语音助手，官网为[jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/)。它用 Whisper 听取语音，用本地 Llama 3.2 3B 模型回答，用 Kokoro 朗读。本评测依据官网、README、发布文件和源代码，PromptQuorum 未测试过该应用。它与漫威的 J.A.R.V.I.S. 及其他名为“Jarv
+- Jarvis（Mac）评测：基于 Whisper、Llama 3.2 3B 和 Kokoro 的免费开源 macOS 语音助手。安装、联网行为与维护状态。
+- 想决定是否安装一款免费开源本地语音助手，并了解安装步骤和维护状态影响的 macOS 用户。
+- **警告：Jarvis 项目自2026年8月27日起没有任何更新，可能已停止维护。依赖它之前，请确认它仍能安装并正常运行。** **Jarvis（Mac）是一款采用 MIT 许可证的免费语音助手，适用于 macOS 13 或更高版本，在你自己的电脑上运行 Whisper 语音识别、本地 Llama 3.2 3B 模型和 Kokoro 语音合成。**项目最后一次更新是2026年8月27日，最新版本 v1.0.0 发布于2026年4月7日。首次安装需要 Python 3 和网络，天气等部分功能之后仍会联网。
+- 想在 Mac 上离线语音控制，应该用 Jarvis（Mac）吗？
+- 如果你想要一款免费开源的 Mac 本地语音助手，且不介意安装 Python 软件包，可以试试。如果你需要有维护和支持的产品、完全自带依赖的安装包，或 Windows、Linux 版本，就不适合。
+- Whisper、Llama 3.2 3B 和 Kokoro 在 Mac 上运行，模型使用 Apple Metal。
+- 首次启动需要 Python 3 和网络来安装软件包、下载模型。
+- Jarvis（Mac）是开发者 Reezxy 的免费开源 macOS 语音助手。
+- 它结合了 Whisper、本地 Llama 3.2 3B 模型和 Kokoro 语音。
+- 最新版本 v1.0.0（2026年4月7日）；项目最后更新于2026年8月27日。
+- 首次启动需要 Python 3 和网络，之后的语音对话在你的 Mac 上处理。
+- PromptQuorum 未测试 Jarvis，速度和准确度未经测量。
+- Jarvis 项目自2026年8月27日起没有任何更新，可能已停止维护。依赖它之前，请确认它仍能安装并正常运行。
+- **Jarvis（Mac）是一款开源语音助手，由 Python 语音循环和原生 macOS 窗口组成。**应用显示一个动态光球，并替你启动 Python 后端。
+- 源代码以 MIT 许可证发布在[GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)。官网[jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/)托管在网站与应用搭建平台 Lovable 上，但这并不代表助手本身用它开发。
+- 许多无关产品都叫“Jarvis”，例如开源助手 [isair/jarvis](https://github.com/isair/jarvis)。本页只介绍 Reezxy 的项目。
+- Jarvis（Mac）是一款开源 macOS 语音助手，把 Whisper 语音识别、本地 Llama 3.2 3B 模型和 Kokoro 语音结合在一起。
+- 你对 Mac 说话，它用声音回答；语音识别和语言模型运行在 Mac 本机，而不是云服务器上。
+- **Jarvis（Mac）串联三个本地模型：听、想、说都在你的 Mac 上完成。**
+- **语音转文字：**通过 faster-whisper 运行 Whisper，默认使用 small 模型和英语。
+- **语言模型：**Llama 3.2 3B Instruct（Q4_K_M），经 llama-cpp-python 使用 Apple Metal GPU。模型名写在 `config.json` 中，因此源码版可以加载其他 GGUF 模型。
+- **文字转语音：**Kokoro，默认声音为 `am_fenrir`。官网列出英语和德语。
+- **Mac 指令：**打开和退出应用、音量、截图、计时器、地图路线、改写剪贴板内容，通过 AppleScript 和系统工具完成。
+- **附加功能：**记住你告诉它的信息（本地记忆）、日历提醒、天气和晨间简报。
+- 联网情况：源代码显示，天气查询会连接 ip-api.com（获取大致位置，使用未加密的 HTTP）和 open-meteo.com。应用运行时，早上8点的晨间简报也会如此。不要把它当作完全离线的应用。
+- **下载的是一个小型应用文件，首次启动时安装 Python 软件包并下载模型。**官网下载按钮指向的文件名会返回错误，请从 GitHub 发布页下载。
+- 从 v1.0.0 版本下载[Jarvis.dmg](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0)，打开后把 Jarvis 拖到“应用程序”。
+- 确认已安装 Python 3；如果找不到，应用会要求安装 Python 3.11 或更高版本。
+- 打开 Jarvis，在 macOS 询问时允许使用麦克风。
+- 保持联网，等待安装 Python 软件包（应用提示需2至5分钟）并下载 Llama、Whisper 和 Kokoro 文件。
+- 开始说话；静默一段时间后也可以说“Hey Jarvis”唤醒。
+- [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)上的源代码比 v1.0.0 更新：说话中打断（barge-in）和更省资源的 openWakeWord 唤醒词检测只在源码中，不在发布文件里。要使用它们，请按 README 从源码运行。
+- **Jarvis 是一个小型开源项目而非商业产品，自2026年8月27日起没有动静。**
+- **版本：**只有一个版本 v1.0.0，发布于2026年4月7日。
+- **最后更新：**2026年8月27日的提交加入了打断功能、新的唤醒词检测和若干修复，但没有发布新版本。
+- **支持：**没有公开的支持渠道或承诺，问题只能在 GitHub 提交。
+- **想免费尝试本地语音控制的 Mac 用户。**对话无需账号或 API 密钥。
+- **熟悉 Python 的人。**较新的源码版需要使用终端。
+- **喜欢折腾的人。**MIT 代码允许更换模型、声音和指令。
+- **Windows 或 Linux 用户。**可看 [Loci](/zh/power-local-llm/loci-ai-review-offline-local-ai)，或自建流程。
+- **需要有维护和支持产品的人。**项目自2026年8月27日起未更新。
+- **要求严格离线的人。**请先检查或移除天气和简报功能。
+- **需要强推理能力的人。**Llama 3.2 3B 是小模型。
+- Whisper、Llama 3.2 3B、Kokoro，MIT
+- [Loci](/zh/power-local-llm/loci-ai-review-offline-local-ai)
+- [自建语音流程](/zh/power-local-llm/build-local-voice-assistant-2026)
+- Jarvis（Mac）与漫威 J.A.R.V.I.S.、苹果或 Alexa 有关吗？
+- 没有。它是开发者 Reezxy 的独立开源项目，我们没有发现与漫威、苹果或亚马逊的任何关联。
+- Whisper 做语音识别，Llama 3.2 3B Instruct 生成回答，Kokoro 朗读，三者都在 Mac 上运行。
+- 软件包和模型安装完成后，语音对话可离线进行。天气和晨间简报需要网络。
+- 不需要。语言模型在本地运行，无需云端 AI 账号。
+- macOS 13 或更高即可满足要求。开发者建议使用 Apple Silicon，例如 M 系列 MacBook Air 或 Pro。PromptQuorum 未在任何 MacBook 上测试。
+- 由 GitHub 账号 Reezxy 发布，代码仓库未注明任何公司。
+- 只能部分取代。它能执行一些 Mac 指令和本地对话，但 3B 模型弱于大型云端助手，且没有内置网页搜索。
+- Jarvis 是现成的 Mac 语音助手。[Loci](/zh/power-local-llm/loci-ai-review-offline-local-ai) 是支持更多平台的聊天应用，[自建流程](/zh/power-local-llm/build-local-voice-assistant-2026)掌控度更高但更费力。
+- 在[GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)的 v1.0.0 版本下载 Jarvis.dmg，拖到“应用程序”，准备好 Python 3，首次启动时保持联网。
+- 最后更新是2026年8月27日，唯一的版本发布于2026年4月7日。请视为可能已停止维护。
+- PromptQuorum 没有测试过，无法评价速度和准确度。从资料看，它是代码公开的免费本地助手，但安装偏开发者向，且近期没有更新。
+- 如果你想要一款免费开源、语音识别和语言模型都在本地的语音助手，并能接受基于 Python 的安装，Jarvis（Mac）是一个选项。主要缺点是：自2026年8月27日起没有更新，发布文件旧于源代码，部分功能需要联网。安装前请查看[GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)页面。
+- [GitHub 上的 Jarvis](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)：README、源代码、许可证、提交记录。
+- [版本 v1.0.0](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0)：发布日期与应用文件。
+- [Jarvis 官网](https://jarvis-mac.lovable.app/)：功能、要求与价格。
+- [isair/jarvis](https://github.com/isair/jarvis)：对比表中的另一个跨平台项目。
+- O Jarvis (Mac) é um assistente de voz gratuito e de código aberto (MIT) para macOS, publicado no [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) pelo desenvolvedor Reezxy, com site em [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/). Ele ouve com o Whisper, responde com u
+- Análise do Jarvis (Mac): assistente de voz gratuito e aberto para macOS com Whisper, Llama 3.2 3B e Kokoro. Instalação, rede e manutenção.
+- Usuários de macOS que querem decidir se instalam um assistente de voz local, gratuito e aberto, e o que a instalação e a manutenção significam.
+- **Aviso: o projeto Jarvis não recebe atualizações desde 27 de agosto de 2026 e pode estar sem manutenção. Confirme que ele ainda instala e funciona antes de depender dele.** **O Jarvis (Mac) é um assistente de voz gratuito, com licença MIT, para macOS 13 ou mais recente, que roda no seu computador o
+- Vale a pena usar o Jarvis (Mac) para controlar o Mac por voz offline?
+- Experimente se você quer um assistente de voz local, gratuito e aberto para Mac e não se incomoda com uma instalação de pacotes Python. Deixe de lado se precisa de um produto mantido e com suporte, de um instalador totalmente autônomo, ou de Windows ou Linux.
+- Gratuito e de código aberto sob licença MIT.
+- Whisper, Llama 3.2 3B e Kokoro rodam no Mac; o modelo usa Apple Metal.
+- A primeira execução exige Python 3 e internet para pacotes e modelos.
+- O clima e o resumo matinal acessam serviços on-line.
+- Última atualização do projeto: 27 de agosto de 2026.
+- Como instalar o Jarvis no Mac
+- Situação do projeto e manutenção
+- O Jarvis (Mac) é um assistente de voz para macOS, gratuito e aberto, do desenvolvedor Reezxy.
+- Combina Whisper, um modelo local Llama 3.2 3B e a voz do Kokoro.
+- Versão mais recente v1.0.0 (7 de abril de 2026); última atualização do projeto em 27 de agosto de 2026.
+- A primeira execução exige Python 3 e internet; depois a conversa acontece no seu Mac.
+- Consultas de clima e o resumo das 8h vão para serviços on-line.
+- A PromptQuorum não testou o Jarvis; velocidade e precisão não foram medidas aqui.
+- O projeto Jarvis não recebe atualizações desde 27 de agosto de 2026 e pode estar sem manutenção. Confirme que ele ainda instala e funciona antes de depender dele.
+- **O Jarvis (Mac) é um assistente de voz aberto formado por um loop de voz em Python e uma janela nativa do macOS.** O app mostra uma esfera animada e inicia o backend em Python para você.
+- O código está no [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) sob licença MIT. O site [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/) é hospedado na Lovable, um criador de sites e apps; isso não significa que o assistente foi feito com ela.
+- Muitos produtos sem relação se chamam "Jarvis", como o assistente aberto [isair/jarvis](https://github.com/isair/jarvis). Esta página trata apenas do projeto do Reezxy.
+- O Jarvis (Mac) é um assistente de voz aberto para macOS que une o reconhecimento do Whisper a um modelo local Llama 3.2 3B e à voz do Kokoro.
+- Você fala com o Mac e ele responde em voz alta; o reconhecimento de fala e o modelo de linguagem rodam no próprio Mac, não em um servidor na nuvem.
+- **O Jarvis (Mac) encadeia três modelos locais: ele ouve, pensa e fala no seu Mac.**
+- **Voz para texto:** Whisper via faster-whisper, por padrão com o modelo small e em inglês.
+- **Modelo de linguagem:** Llama 3.2 3B Instruct (Q4_K_M) com llama-cpp-python na GPU Apple Metal. O nome do modelo fica no `config.json`, então a versão do código pode carregar outro modelo GGUF.
+- **Texto para voz:** Kokoro, com a voz `am_fenrir` por padrão. O site cita inglês e alemão.
+- **Comandos do Mac:** abrir e fechar apps, volume, capturas de tela, timers, rotas no Mapas e reescrita da área de transferência via AppleScript e ferramentas do sistema.
+- **Extras:** memória local do que você conta, lembretes do calendário, clima e resumo matinal.
+- Uso de rede: segundo o código, pedidos de clima acessam ip-api.com (para sua localização aproximada, por HTTP sem criptografia) e open-meteo.com. O resumo das 8h faz o mesmo com o app aberto. Não o considere totalmente offline.
+- Como instalar o Jarvis no Mac
+- **O download é um pequeno arquivo de app que instala pacotes Python e modelos na primeira execução.** O botão de download do site apontava para um arquivo que retornava erro, então use a página de versões no GitHub.
+- Baixe [Jarvis.dmg](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0) da versão v1.0.0, abra e mova o Jarvis para Aplicativos.
+- Confirme que o Python 3 está instalado; se não encontrar, o app pede o Python 3.11 ou mais recente.
+- Abra o Jarvis e permita o acesso ao microfone quando o macOS pedir.
+- Fique on-line enquanto ele instala os pacotes Python (o app indica de 2 a 5 minutos) e baixa os arquivos do Llama, Whisper e Kokoro.
+- Fale com ele; após um período de silêncio, você também pode dizer "Hey Jarvis".
+- O código no [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) é mais novo que a versão v1.0.0: interromper enquanto ele fala (barge-in) e o detector de palavra de ativação openWakeWord estão no código, não no arquivo publicado. Para usá-los, rode o projeto pelo código como explica o
+- Situação do projeto e manutenção
+- **O Jarvis é um pequeno projeto aberto, não um produto comercial, e está parado desde 27 de agosto de 2026.**
+- **Versões:** apenas uma, a v1.0.0, publicada em 7 de abril de 2026.
+- **Última atualização:** commits de 27 de agosto de 2026 trouxeram barge-in, um novo detector de ativação e correções, sem nova versão.
+- **Suporte:** não há canal de suporte publicado nem compromissos; problemas são relatados no GitHub.
+- O que significa para você
+- O que significa para você
+- É preciso Ventura ou posterior.
+- O que significa para você
+- O desenvolvedor recomenda um chip M para o modelo local.
+- O que significa para você
+- Necessário na primeira execução para o ambiente do app.
+- O que significa para você
+- Pacotes e modelos são baixados uma vez; reserve alguns GB.
+- **Usuários de Mac que querem testar de graça o controle por voz local.** A conversa não exige conta nem chave de API.
+- **Quem se vira com Python.** A versão mais nova do código exige o terminal.
+- **Curiosos.** O código MIT permite trocar modelo, voz e comandos.
+- **Usuários de Windows ou Linux.** Veja o [Loci](/pt/power-local-llm/loci-ai-review-offline-local-ai) ou monte seu próprio pipeline.
+- **Quem precisa de um produto mantido e com suporte.** Sem atualizações desde 27 de agosto de 2026.
+- **Quem exige operação estritamente offline.** Verifique ou remova antes as funções de clima e resumo.
+- **Quem precisa de raciocínio avançado.** O Llama 3.2 3B é um modelo pequeno.
+- Controle por voz local e grátis no Mac
+- Whisper, Llama 3.2 3B, Kokoro; MIT
+- Um assistente aberto multiplataforma
+- Projeto separado; usa Ollama ou servidor compatível
+- [Loci](/pt/power-local-llm/loci-ai-review-offline-local-ai)
+- Chat local privado no celular e no computador
+- App de chat, sem foco em voz
+- [Pipeline próprio](/pt/power-local-llm/build-local-voice-assistant-2026)
+- Controle total de modelos e código
+- Mais trabalho de montagem
+- O Jarvis (Mac) tem relação com o J.A.R.V.I.S. da Marvel, a Apple ou a Alexa?
+- Não. É um projeto aberto independente do desenvolvedor Reezxy. Não encontramos vínculo com Marvel, Apple ou Amazon.
+- Whisper para reconhecer a fala, Llama 3.2 3B Instruct para responder e Kokoro para falar. Os três rodam no Mac.
+- O Jarvis (Mac) funciona offline?
+- A conversa funciona offline depois de instalados pacotes e modelos. O clima e o resumo matinal precisam de internet.
+- Não. O modelo de linguagem é local, sem conta de IA na nuvem.
+- O Jarvis funciona no MacBook?
+- Sim, com macOS 13 ou mais recente. O desenvolvedor recomenda Apple Silicon, como um MacBook Air ou Pro com chip M. A PromptQuorum não o testou em nenhum MacBook.
+- A conta Reezxy no GitHub publica o projeto. O repositório não cita nenhuma empresa.
+- É gratuito e de código aberto sob licença MIT.
+- O Jarvis (Mac) substitui a Siri?
+- Só em parte. Ele executa alguns comandos do Mac e bate-papo local, mas um modelo de 3B é mais fraco que os grandes assistentes na nuvem e não tem busca na web integrada.
+- Qual a diferença para o Loci ou um projeto próprio?
+- O Jarvis é um assistente de voz pronto para Mac. O [Loci](/pt/power-local-llm/loci-ai-review-offline-local-ai) é um app de chat para mais plataformas, e um [pipeline próprio](/pt/power-local-llm/build-local-voice-assistant-2026) dá controle total com mais esforço.
+- Como baixar e instalar o Jarvis para Mac?
+- Baixe o Jarvis.dmg da versão v1.0.0 no [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant), mova o app para Aplicativos, tenha o Python 3 instalado e fique on-line na primeira execução.
+- O Jarvis ainda é mantido?
+- A última atualização foi em 27 de agosto de 2026 e a única versão é de 7 de abril de 2026. Considere que pode estar sem manutenção.
+- A PromptQuorum não o testou e não pode avaliar velocidade nem precisão. No papel, é um assistente local gratuito e auditável, com instalação de nível desenvolvedor e sem novidades recentes.
+- O Jarvis (Mac) é uma opção para usuários de Mac que querem um assistente de voz gratuito e aberto, com reconhecimento e modelo locais, e aceitam uma instalação baseada em Python. Os principais problemas: sem atualizações desde 27 de agosto de 2026, arquivo publicado mais antigo que o código e alguma
+- [Jarvis no GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant): README, código, licença e histórico.
+- [Versão v1.0.0](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0): data e arquivo do app.
+- [Site do Jarvis](https://jarvis-mac.lovable.app/): funções, requisitos e preço.
+- [isair/jarvis](https://github.com/isair/jarvis): o projeto multiplataforma separado da comparação.
+- Jarvis (Mac) مساعد صوتي مجاني ومفتوح المصدر (MIT) لنظام macOS، ينشره المطوّر Reezxy على [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)، وله موقع على [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/). يستمع عبر Whisper، ويجيب بنموذج Llama 3.2 3B محلي، وينطق عبر Kokoro. تست
+- مراجعة Jarvis (Mac): مساعد صوتي مجاني ومفتوح المصدر لنظام macOS يستخدم Whisper وLlama 3.2 3B وKokoro. الإعداد والاتصال بالشبكة والصيانة.
+- مستخدمو macOS الذين يريدون تقرير ما إذا كانوا سيثبّتون مساعدًا صوتيًا محليًا مجانيًا ومفتوح المصدر، وما يعنيه إعداده وحالة صيانته.
+- **تحذير: لم يُحدَّث مشروع Jarvis منذ 27 أغسطس 2026، وقد يكون بلا صيانة. تأكد من أنه ما زال يُثبَّت ويعمل قبل الاعتماد عليه.** **Jarvis (Mac) مساعد صوتي مجاني برخصة MIT لنظام macOS 13 أو أحدث، يشغّل على حاسوبك التعرّف الصوتي Whisper ونموذج Llama 3.2 3B المحلي والنطق عبر Kokoro.** كان آخر تحديث للمشرو
+- هل أستخدم Jarvis (Mac) للتحكم الصوتي بجهاز Mac دون إنترنت؟
+- جرّبه إن أردت مساعدًا صوتيًا محليًا مجانيًا ومفتوح المصدر على Mac ولا يزعجك تثبيت حزم Python. تجنّبه إن احتجت إلى منتج مُصان مع دعم، أو مثبّت مكتفٍ بذاته تمامًا، أو إلى Windows أو Linux.
+- مجاني ومفتوح المصدر برخصة MIT.
+- تعمل Whisper وLlama 3.2 3B وKokoro على الجهاز، ويستخدم النموذج Apple Metal.
+- يتطلب التشغيل الأول Python 3 وإنترنت لتثبيت الحزم وتنزيل النماذج.
+- الطقس وملخص الصباح يتصلان بخدمات على الإنترنت.
+- آخر تحديث للمشروع: 27 أغسطس 2026.
+- طريقة تثبيت Jarvis على Mac
+- Jarvis (Mac) مساعد صوتي مجاني ومفتوح المصدر لنظام macOS من المطوّر Reezxy.
+- يجمع بين Whisper ونموذج Llama 3.2 3B المحلي وصوت Kokoro.
+- أحدث إصدار v1.0.0 (7 أبريل 2026)؛ وآخر تحديث للمشروع 27 أغسطس 2026.
+- يتطلب التشغيل الأول Python 3 والإنترنت، ثم تجري المحادثة على جهازك.
+- طلبات الطقس وملخص الساعة 8 صباحًا تُرسل إلى خدمات على الإنترنت.
+- لم تختبر PromptQuorum تطبيق Jarvis، ولم تُقَس سرعته أو دقته هنا.
+- لم يُحدَّث مشروع Jarvis منذ 27 أغسطس 2026، وقد يكون بلا صيانة. تأكد من أنه ما زال يُثبَّت ويعمل قبل الاعتماد عليه.
+- **Jarvis (Mac) مساعد صوتي مفتوح المصدر يتكون من حلقة صوتية بلغة Python ونافذة أصلية لنظام macOS.** يعرض التطبيق كرة متحركة ويشغّل خلفية Python نيابة عنك.
+- الشيفرة منشورة على [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) برخصة MIT. والموقع [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/) مستضاف على Lovable، وهي أداة لبناء المواقع والتطبيقات؛ وهذا لا يعني أن المساعد نفسه بُني بها.
+- تحمل منتجات كثيرة غير مرتبطة اسم "Jarvis"، منها المساعد المفتوح [isair/jarvis](https://github.com/isair/jarvis). تتناول هذه الصفحة مشروع Reezxy فقط.
+- Jarvis (Mac) مساعد صوتي مفتوح المصدر لنظام macOS يجمع تعرّف Whisper الصوتي مع نموذج Llama 3.2 3B المحلي وصوت Kokoro.
+- تتحدث إلى جهاز Mac فيجيبك بصوت مسموع؛ ويعمل التعرّف على الكلام ونموذج اللغة على الجهاز نفسه لا على خادم سحابي.
+- **يربط Jarvis (Mac) بين ثلاثة نماذج محلية: يستمع ويفكر ويتكلم على جهازك.**
+- **تحويل الكلام إلى نص:** Whisper عبر faster-whisper، والإعداد الافتراضي النموذج small واللغة الإنجليزية.
+- **نموذج اللغة:** Llama 3.2 3B Instruct (Q4_K_M) عبر llama-cpp-python على معالج Apple Metal الرسومي. اسم النموذج محدد في `config.json`، لذا يمكن لنسخة الشيفرة تحميل نموذج GGUF آخر.
+- **تحويل النص إلى كلام:** Kokoro بالصوت `am_fenrir` افتراضيًا. ويذكر الموقع الإنجليزية والألمانية.
+- **أوامر Mac:** فتح التطبيقات وإغلاقها، ومستوى الصوت، ولقطات الشاشة، والمؤقتات، واتجاهات الخرائط، وإعادة صياغة الحافظة عبر AppleScript وأدوات النظام.
+- **إضافات:** ذاكرة محلية لما تخبره به، وتذكيرات التقويم، والطقس، وملخص صباحي.
+- استخدام الشبكة: تُظهر الشيفرة أن طلبات الطقس تتصل بـ ip-api.com (لتحديد موقعك التقريبي عبر HTTP غير مشفّر) وopen-meteo.com. ويفعل ملخص الساعة 8 صباحًا الشيء نفسه ما دام التطبيق يعمل. فلا تعتبره غير متصل بالكامل.
+- طريقة تثبيت Jarvis على Mac
+- **التنزيل ملف تطبيق صغير يثبّت حزم Python والنماذج عند التشغيل الأول.** كان زر التنزيل في الموقع يشير إلى ملف يعيد خطأ، فاستخدم صفحة الإصدار على GitHub.
+- نزّل [Jarvis.dmg](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0) من الإصدار v1.0.0 وافتحه وانقل Jarvis إلى مجلد التطبيقات.
+- تأكد من تثبيت Python 3؛ وإن لم يجده التطبيق فسيطلب Python 3.11 أو أحدث.
+- افتح Jarvis واسمح باستخدام الميكروفون عندما يطلب macOS ذلك.
+- ابقَ متصلًا أثناء تثبيت حزم Python (يذكر التطبيق من دقيقتين إلى 5) وتنزيل ملفات Llama وWhisper وKokoro.
+- تحدث إليه؛ وبعد فترة صمت يمكنك أيضًا قول "Hey Jarvis".
+- الشيفرة على [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) أحدث من الإصدار v1.0.0: مقاطعته أثناء كلامه (barge-in) وكاشف كلمة التنبيه openWakeWord موجودان في الشيفرة لا في ملف الإصدار. لاستخدامهما شغّل المشروع من الشيفرة كما يوضح README.
+- **Jarvis مشروع صغير مفتوح المصدر لا منتج تجاري، وهو متوقف منذ 27 أغسطس 2026.**
+- **الإصدارات:** إصدار واحد v1.0.0 نُشر في 7 أبريل 2026.
+- **آخر تحديث:** أضافت تعديلات 27 أغسطس 2026 المقاطعة وكاشفًا جديدًا لكلمة التنبيه وإصلاحات، دون إصدار جديد.
+- **الدعم:** لا توجد قناة دعم أو التزامات منشورة؛ تُبلَّغ المشكلات على GitHub.
+- يلزم Ventura أو إصدار أحدث.
+- يوصي المطوّر بشريحة M لتشغيل النموذج المحلي.
+- مطلوب عند التشغيل الأول لإنشاء بيئة التطبيق.
+- تُنزَّل الحزم والنماذج مرة واحدة؛ خصّص عدة GB.
+- **مستخدمو Mac الراغبون بتجربة التحكم الصوتي المحلي مجانًا.** لا حاجة إلى حساب أو مفتاح API للمحادثة.
+- **من يجيد التعامل مع Python.** النسخة الأحدث من الشيفرة تتطلب الطرفية.
+- **محبو التعديل.** تتيح رخصة MIT تغيير النموذج والصوت والأوامر.
+- **مستخدمو Windows أو Linux.** اطّلع على [Loci](/ar/power-local-llm/loci-ai-review-offline-local-ai) أو ابنِ مسارك الخاص.
+- **من يحتاج إلى منتج مُصان مع دعم.** لا تحديثات منذ 27 أغسطس 2026.
+- **من يحتاج إلى عمل دون اتصال تمامًا.** افحص وظيفتي الطقس والملخص أو أزلهما أولًا.
+- **من يحتاج إلى استدلال قوي.** Llama 3.2 3B نموذج صغير.
+- تحكم صوتي محلي مجاني على Mac
+- Whisper وLlama 3.2 3B وKokoro، MIT
+- مساعد مفتوح متعدد المنصات
+- مشروع مستقل يستخدم Ollama أو خادمًا متوافقًا
+- [Loci](/ar/power-local-llm/loci-ai-review-offline-local-ai)
+- دردشة محلية خاصة على الهاتف والحاسوب
+- iPhone وiPad وAndroid وMac وWindows
+- تطبيق دردشة لا يركز على الصوت
+- [مسار خاص](/ar/power-local-llm/build-local-voice-assistant-2026)
+- تحكم كامل بالنماذج والشيفرة
+- هل لـ Jarvis (Mac) علاقة بشخصية J.A.R.V.I.S. أو Apple أو Alexa؟
+- لا. إنه مشروع مفتوح مستقل للمطوّر Reezxy، ولم نجد أي ارتباط بـ Marvel أو Apple أو Amazon.
+- Whisper للتعرّف على الكلام، وLlama 3.2 3B Instruct للإجابة، وKokoro للنطق، وتعمل الثلاثة على الجهاز.
+- هل يعمل Jarvis (Mac) دون إنترنت؟
+- تعمل المحادثة الصوتية دون اتصال بعد تثبيت الحزم والنماذج. أما الطقس وملخص الصباح فيحتاجان إلى الإنترنت.
+- لا. نموذج اللغة محلي، فلا حاجة إلى حساب ذكاء اصطناعي سحابي.
+- هل يعمل Jarvis على MacBook؟
+- نعم مع macOS 13 أو أحدث. يوصي المطوّر بـ Apple Silicon مثل MacBook Air أو Pro بشريحة M. لم تختبره PromptQuorum على أي MacBook.
+- ينشر المشروع حساب Reezxy على GitHub، ولا يذكر المستودع أي شركة.
+- مجاني ومفتوح المصدر برخصة MIT.
+- هل يحل Jarvis (Mac) محل Siri؟
+- جزئيًا فقط. ينفّذ بعض أوامر Mac ودردشة محلية، لكن نموذج 3B أضعف من المساعدات السحابية الكبيرة ولا يتضمن بحثًا في الويب.
+- ما الفرق بينه وبين Loci أو بنائك الخاص؟
+- Jarvis مساعد صوتي جاهز لجهاز Mac. أما [Loci](/ar/power-local-llm/loci-ai-review-offline-local-ai) فتطبيق دردشة لمنصات أكثر، ويمنحك [المسار الخاص](/ar/power-local-llm/build-local-voice-assistant-2026) تحكمًا كاملًا بجهد أكبر.
+- كيف أنزّل Jarvis وأثبّته على Mac؟
+- نزّل Jarvis.dmg من الإصدار v1.0.0 على [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)، وانقل التطبيق إلى مجلد التطبيقات، وثبّت Python 3، وابقَ متصلًا عند التشغيل الأول.
+- آخر تحديث كان في 27 أغسطس 2026، والإصدار الوحيد في 7 أبريل 2026. اعتبره ربما بلا صيانة.
+- لم تختبره PromptQuorum ولا يمكنها تقييم سرعته أو دقته. نظريًا هو مساعد محلي مجاني يمكن فحص شيفرته، لكن إعداده بمستوى المطوّرين ولا تحديثات حديثة له.
+- Jarvis (Mac) خيار لمستخدمي Mac الذين يريدون مساعدًا صوتيًا مجانيًا ومفتوح المصدر بتعرّف ونموذج محليين ويقبلون إعدادًا يعتمد على Python. أبرز عيوبه: لا تحديثات منذ 27 أغسطس 2026، وملف الإصدار أقدم من الشيفرة، وبعض الوظائف تستخدم الإنترنت. راجع صفحة [GitHub](https://github.com/Reezxy/Jarvis---Local-Vo
+- [Jarvis على GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant): ملف README والشيفرة والرخصة والسجل.
+- [الإصدار v1.0.0](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0): تاريخ الإصدار وملف التطبيق.
+- [موقع Jarvis](https://jarvis-mac.lovable.app/): الوظائف والمتطلبات والسعر.
+- [isair/jarvis](https://github.com/isair/jarvis): المشروع المستقل متعدد المنصات في المقارنة.
+- Jarvis(Mac)는 개발자 Reezxy가 [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)에 공개한 macOS용 무료 오픈 소스(MIT) 음성 어시스턴트이며, 웹사이트는 [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/)입니다. Whisper로 듣고, 로컬 Llama 3.2 3B 모델로 답하고, Kokoro로 말합니다. 이 리뷰는 웹사이트, README, 릴리스 파일, 소스 코드를 바탕으로 하며 PromptQ
+- Jarvis(Mac) 리뷰: Whisper STT, 로컬 Llama 3.2 3B, Kokoro TTS를 Apple Metal에서 실행하는 무료 macOS 앱. 요구 사항과 적합한 사용자.
+- Jarvis(Mac) 리뷰: Whisper, Llama 3.2 3B, Kokoro를 쓰는 macOS용 무료 오픈 소스 음성 어시스턴트. 설치, 네트워크, 유지 관리 상태.
+- 무료 오픈 소스 로컬 음성 어시스턴트를 설치할지 판단하려는 macOS 사용자. 설치 과정과 유지 관리 상태의 의미를 알고 싶은 사람.
+- **경고: Jarvis 프로젝트는 2026년 8월 27일 이후 업데이트가 없어 유지 관리가 중단되었을 수 있습니다. 의존하기 전에 설치와 작동을 확인하세요.** **Jarvis(Mac)는 macOS 13 이상용 MIT 라이선스 무료 음성 어시스턴트로, Whisper 음성 인식, 로컬 Llama 3.2 3B 모델, Kokoro 음성 합성을 사용자의 컴퓨터에서 실행합니다.** 프로젝트의 마지막 업데이트는 2026년 8월 27일이고, 최신 릴리스 v1.0.0은 2026년 4월 7일에 나왔습니다. 첫 설치에는 Python 3과 인터넷이 필
+- Mac의 오프라인 음성 제어에 Jarvis(Mac)를 사용해야 할까요?
+- Mac용 무료 오픈 소스 로컬 음성 어시스턴트를 원하고 Python 패키지 설치가 괜찮다면 사용해 볼 만합니다. 유지 관리와 지원이 있는 제품, 완전히 자체 포함된 설치 파일, Windows나 Linux가 필요하면 맞지 않습니다.
+- Whisper, Llama 3.2 3B, Kokoro는 Mac에서 실행되며 모델은 Apple Metal을 사용.
+- 첫 실행에는 Python 3과 패키지·모델 다운로드용 인터넷 필요.
+- 프로젝트 마지막 업데이트: 2026년 8월 27일.
+- Jarvis(Mac)는 개발자 Reezxy의 macOS용 무료 오픈 소스 음성 어시스턴트입니다.
+- Whisper, 로컬 Llama 3.2 3B 모델, Kokoro 음성을 결합합니다.
+- 최신 릴리스는 v1.0.0(2026년 4월 7일), 프로젝트 마지막 업데이트는 2026년 8월 27일입니다.
+- 첫 실행에는 Python 3과 인터넷이 필요하고, 이후 대화는 Mac에서 처리됩니다.
+- 날씨 요청과 오전 8시 브리핑은 온라인 서비스로 전송됩니다.
+- PromptQuorum은 Jarvis를 테스트하지 않았으며 속도와 정확도는 측정하지 않았습니다.
+- Jarvis 프로젝트는 2026년 8월 27일 이후 업데이트가 없어 유지 관리가 중단되었을 수 있습니다. 의존하기 전에 설치와 작동을 확인하세요.
+- **Jarvis(Mac)는 Python 음성 루프와 네이티브 macOS 창으로 구성된 오픈 소스 음성 어시스턴트입니다.** 앱은 움직이는 구체를 보여주고 Python 백엔드를 대신 실행합니다.
+- 소스 코드는 MIT 라이선스로 [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)에 있습니다. 웹사이트 [jarvis-mac.lovable.app](https://jarvis-mac.lovable.app/)는 웹·앱 제작 도구 Lovable에서 호스팅되지만, 어시스턴트 자체가 이를 사용해 만들어졌다는 뜻은 아닙니다.
+- "Jarvis"라는 이름의 무관한 제품이 많으며 오픈 소스 [isair/jarvis](https://github.com/isair/jarvis)도 그중 하나입니다. 이 페이지는 Reezxy의 프로젝트만 다룹니다.
+- Jarvis(Mac)는 Whisper 음성 인식, 로컬 Llama 3.2 3B 모델, Kokoro 음성을 결합한 macOS용 오픈 소스 음성 어시스턴트입니다.
+- Mac에 말하면 소리로 답하며, 음성 인식과 언어 모델은 클라우드 서버가 아닌 Mac에서 실행됩니다.
+- **Jarvis(Mac)는 세 개의 로컬 모델을 연결해 Mac에서 듣고, 생각하고, 말합니다.**
+- **음성 인식:** faster-whisper를 통한 Whisper. 기본값은 small 모델과 영어입니다.
+- **언어 모델:** Llama 3.2 3B Instruct(Q4_K_M)를 llama-cpp-python으로 Apple Metal GPU에서 실행합니다. 모델 이름은 `config.json`에 지정되어 있어 소스 버전에서는 다른 GGUF 모델도 불러올 수 있습니다.
+- **음성 합성:** Kokoro, 기본 음성은 `am_fenrir`입니다. 웹사이트는 영어와 독일어를 안내합니다.
+- **Mac 명령:** 앱 열기와 종료, 음량, 스크린샷, 타이머, 지도 길 안내, 클립보드 다시 쓰기를 AppleScript와 시스템 도구로 처리합니다.
+- **부가 기능:** 알려 준 내용을 기억하는 로컬 메모리, 캘린더 알림, 날씨, 아침 브리핑.
+- 네트워크 사용: 소스 코드에 따르면 날씨 요청은 ip-api.com(대략적인 위치 확인, 암호화되지 않은 HTTP)과 open-meteo.com에 접속합니다. 앱이 실행 중이면 오전 8시 브리핑도 같습니다. 완전한 오프라인 앱으로 보지 마세요.
+- **내려받는 것은 작은 앱 파일이며 첫 실행 때 Python 패키지와 모델을 준비합니다.** 웹사이트의 다운로드 버튼은 오류가 나는 파일 이름을 가리켰으므로 GitHub 릴리스 페이지에서 받으세요.
+- v1.0.0 릴리스에서 [Jarvis.dmg](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0)를 내려받아 열고 Jarvis를 응용 프로그램 폴더로 옮깁니다.
+- Python 3이 설치되어 있는지 확인합니다. 찾지 못하면 앱이 Python 3.11 이상을 요구합니다.
+- Jarvis를 열고 macOS가 물으면 마이크 사용을 허용합니다.
+- Python 패키지 설치(앱 안내 2~5분)와 Llama, Whisper, Kokoro 파일 다운로드가 끝날 때까지 인터넷 연결을 유지합니다.
+- 말을 걸어 보세요. 한동안 조용한 뒤에는 "Hey Jarvis"로 부를 수도 있습니다.
+- [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)의 소스 코드는 v1.0.0보다 새롭습니다. 말하는 중 끼어들기(barge-in)와 가벼운 openWakeWord 호출어 감지는 소스에만 있고 릴리스 파일에는 없습니다. 사용하려면 README에 따라 소스에서 실행하세요.
+- **Jarvis는 상용 제품이 아닌 작은 오픈 소스 프로젝트이며 2026년 8월 27일 이후 조용합니다.**
+- **릴리스:** 2026년 4월 7일에 공개된 v1.0.0 하나뿐입니다.
+- **마지막 업데이트:** 2026년 8월 27일 커밋에서 끼어들기, 새 호출어 감지, 수정 사항이 추가됐지만 새 릴리스는 없습니다.
+- **지원:** 공개된 지원 창구나 약속이 없으며 문제는 GitHub에 올립니다.
+- 개발자는 로컬 모델에 M 시리즈를 권장합니다.
+- 첫 실행 때 앱 환경을 만드는 데 필요합니다.
+- 패키지와 모델은 한 번 받습니다. 몇 GB 여유 공간을 두세요.
+- **로컬 음성 제어를 무료로 써 보려는 Mac 사용자.** 대화에는 계정이나 API 키가 필요 없습니다.
+- **Python에 익숙한 사람.** 최신 소스 버전은 터미널이 필요합니다.
+- **직접 고쳐 쓰는 사람.** MIT 코드라 모델, 음성, 명령을 바꿀 수 있습니다.
+- **Windows나 Linux 사용자.** [Loci](/ko/power-local-llm/loci-ai-review-offline-local-ai)를 살펴보거나 직접 파이프라인을 만드세요.
+- **유지 관리와 지원이 필요한 사람.** 2026년 8월 27일 이후 업데이트가 없습니다.
+- **완전한 오프라인 동작이 필요한 사람.** 먼저 날씨와 브리핑 기능을 확인하거나 제거하세요.
+- **높은 추론 능력이 필요한 사람.** Llama 3.2 3B는 작은 모델입니다.
+- Whisper, Llama 3.2 3B, Kokoro; MIT
+- 별개 프로젝트, Ollama나 호환 서버 사용
+- [Loci](/ko/power-local-llm/loci-ai-review-offline-local-ai)
+- [직접 만든 파이프라인](/ko/power-local-llm/build-local-voice-assistant-2026)
+- Jarvis (Mac)는 Marvel의 J.A.R.V.I.S., Apple, Alexa와 관련이 있나요?
+- 아니요. 개발자 Reezxy의 독립 오픈 소스 프로젝트이며 Marvel, Apple, Amazon과의 관계는 확인되지 않았습니다.
+- Jarvis (Mac)는 어떤 모델을 사용하나요?
+- 음성 인식에 Whisper, 답변에 Llama 3.2 3B Instruct, 음성 출력에 Kokoro를 쓰며 셋 다 Mac에서 실행됩니다.
+- Jarvis (Mac)는 오프라인에서 작동하나요?
+- 패키지와 모델 설치 후 음성 대화는 오프라인에서 됩니다. 날씨와 아침 브리핑은 인터넷이 필요합니다.
+- 아니요. 언어 모델이 로컬에서 실행되어 클라우드 AI 계정이 필요 없습니다.
+- macOS 13 이상이면 요구 사항을 충족합니다. 개발자는 M 시리즈 MacBook Air나 Pro 같은 Apple Silicon을 권장합니다. PromptQuorum은 어떤 MacBook에서도 테스트하지 않았습니다.
+- GitHub 계정 Reezxy가 공개합니다. 저장소에는 회사 이름이 없습니다.
+- Jarvis (Mac)가 Siri를 대체할 수 있나요?
+- 일부만 가능합니다. Mac 명령과 로컬 대화를 처리하지만 3B 모델은 대형 클라우드 어시스턴트보다 약하고 웹 검색이 내장되어 있지 않습니다.
+- Jarvis는 완성된 Mac용 음성 어시스턴트입니다. [Loci](/ko/power-local-llm/loci-ai-review-offline-local-ai)는 더 많은 플랫폼의 채팅 앱이고, [직접 만든 파이프라인](/ko/power-local-llm/build-local-voice-assistant-2026)은 노력이 더 들지만 통제권이 큽니다.
+- Mac에서 Jarvis를 내려받아 설치하려면?
+- [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant)의 v1.0.0 릴리스에서 Jarvis.dmg를 받아 응용 프로그램 폴더로 옮기고, Python 3을 준비한 뒤 첫 실행은 온라인에서 하세요.
+- 마지막 업데이트는 2026년 8월 27일이고 유일한 릴리스는 2026년 4월 7일입니다. 중단되었을 수 있다고 보세요.
+- PromptQuorum은 테스트하지 않아 속도와 정확도를 평가할 수 없습니다. 문서상으로는 코드를 확인할 수 있는 무료 로컬 어시스턴트지만 설치가 개발자 수준이고 최근 업데이트가 없습니다.
+- Jarvis(Mac)는 로컬 음성 인식과 로컬 언어 모델을 갖춘 무료 오픈 소스 음성 어시스턴트를 원하고 Python 기반 설치를 받아들일 수 있는 Mac 사용자를 위한 선택지입니다. 주요 단점은 2026년 8월 27일 이후 업데이트가 없고, 릴리스 파일이 소스보다 오래됐으며, 일부 기능이 인터넷을 사용한다는 점입니다. 설치 전에 [GitHub](https://github.com/Reezxy/Jarvis---Local-Voice-assistant) 페이지를 확인하세요.
+- [GitHub의 Jarvis](https://github.com/Reezxy/Jarvis---Local-Voice-assistant): README, 소스 코드, 라이선스, 커밋 기록.
+- [릴리스 v1.0.0](https://github.com/Reezxy/Jarvis---Local-Voice-assistant/releases/tag/v1.0.0): 공개일과 앱 파일.
+- [Jarvis 웹사이트](https://jarvis-mac.lovable.app/): 기능, 요구 사항, 가격.
+- [isair/jarvis](https://github.com/isair/jarvis): 비교표의 별개 다중 플랫폼 프로젝트.
