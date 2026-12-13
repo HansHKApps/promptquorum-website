@@ -1,0 +1,1686 @@
+
+## 2026-12-13 (vs origin/main)
+- The Beelink EQ14 (Intel N150, 16 GB DDR4, dual 2.5GbE on the mainstream SKU) is a compact mini PC built for a local-first smart home. The official Beelink store lists the 16 GB / 500 GB configuration at $389 (compare-at $479, Pre-order; official store list price, checked 2026-12-13). It runs Home As
+- Beelink EQ14 N150 review 2026: official store list price ($389, pre-order), scorecard, LAN-variant warning, G3 Plus comparison. Dual 2.5GbE HA box.
+- Beelink EQ14 (2026): Intel N150, 16 GB DDR4, dual 2.5GbE, $389 official store list price (Pre-order). Scorecard, configuration picks, and why its networking — not its AI — is the reason to buy it.
+- **The Beelink EQ14 (Intel N150, 16 GB DDR4, dual 2.5GbE) is a compact mini PC that runs Home Assistant and a small 1B–3B local model well; the official Beelink store lists the 16 GB / 500 GB configuration at $389 (compare-at $479, Pre-order; official store list price, checked 2026-12-13).** PromptQu
+- Yes for Home Assistant and networking, with real limits for AI. The Intel N150 (4 cores), Intel UHD graphics, and 16 GB of single-channel DDR4 run Home Assistant, add-ons, and a small 1B–3B local model comfortably. A 7B model will load but runs slowly because of single-channel DDR4 bandwidth and the
+- Official store list price $389 (compare-at $479, Pre-order) for 16 GB / 500 GB, checked 2026-12-13 — networking-first Home Assistant box
+- You want a low idle draw for a 24/7 box (independent reviewers measured about 8–10 W)
+- $389 official list price (16GB/500GB, dual 2.5GbE SKU)
+- About 8–10 W idle measured by independent reviewers; low in absolute terms, higher than some N-series boxes
+- Dual 2.5GbE plus a capable Home Assistant hub; judge value against the current official list price ($389, Pre-order)
+- The EQ14 runs Home Assistant and a small 1B–3B local model well; official store list price $389 (16 GB / 500 GB, compare-at $479, Pre-order, checked 2026-12-13)
+- Made in China — Beelink says US, EU and UK orders ship from local warehouses with no import fees
+- **Buy the Beelink EQ14 if you want an efficient box to run Home Assistant plus a small local model, and you value real dual-Ethernet networking.** It is an entry point to a local-first smart home at the official store list price of $389 (compare-at $479, Pre-order; checked 2026-12-13) — check the cu
+- **The official Beelink store currently lists the EQ14 N150 in one configuration only: 16 GB RAM, 500 GB SSD, dual 2.5GbE — there is no 8 GB or 32 GB SKU, and RAM cannot be expanded beyond 16 GB on this platform.** Prices below are official store list prices in USD (checked 2026-12-13); third-party r
+- $389 (compare-at $479), Pre-order
+- The official Beelink store currently lists the 16 GB / 500 GB SKU at $389 (compare-at $479) and labels it Pre-order (checked 2026-12-13). Third-party retailer prices (for example Amazon) were not verified and can differ — check the current listing.
+- **Both use the same Intel N150 — the decision comes down to networking versus RAM ceiling and price; official store list prices are in the table below.**
+- **Manufacturer specifications below, checked against Beelink\'s own listing and independent reviews.** The RAM is DDR4, single-channel, and hard-capped at 16 GB — a real constraint for AI work with no upgrade path. Both storage and LAN hardware differ between EQ14 versions, so check the exact listin
+- 500 GB M.2 SATA III SSD on the official store; 2× M.2 2280 slots; up to 8 TB combined
+- ~6 W base; 20–25 W power limits; about 8–10 W idle measured by reviewers
+- Built into the case — only a mains cable is needed (per independent reviewers)
+- $389 official store list price (compare-at $479, Pre-order; checked 2026-12-13 — volatile, verify before buying)
+- What Independent Reviewers Measured
+- **Three outside sources measured or opened an EQ14; PromptQuorum has not tested one.** The units differ by version: Notebookcheck\'s had two Gigabit ports, not 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W average, ~32 W maximum
+- 23.5 dB(A) idle, 24.4 dB(A) max load
+- M.2 SATA III, about 500 MB/s
+- The included drive is SATA, so sequential speed is around 500 MB/s; the slots also take NVMe drives.
+- Read the reviews: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone (German)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor](https://hostbor.com/beelink-eq14-review/).
+- **A Home Assistant server typically runs all 8,760 hours of a year, so idle draw is a real purchasing criterion.** Independent reviewers measured the EQ14 at about 8–10 W idle: Notebookcheck recorded 7.9–9.1 W and SmartZone 8–10 W. That is low in absolute terms, although Notebookcheck called it more
+- EQ14, mostly idle (~9 W avg.)
+- ~$20–28 at $0.25–0.35/kWh (varies by region and tariff)
+- No same-method measurement
+- Ryzen mini PC (SER8 class)
+- The calculation: 9 W × 24 hours × 365 days ÷ 1000 = 78.8 kWh/year. Multiply by your local electricity price; the $/kWh figures above are illustrative only.
+- Peak draw is higher than idle: Notebookcheck measured about 21 W average and 32 W maximum under load.
+- A capable Home Assistant + networking hub at the official store list price of $389 (compare-at $479, Pre-order)
+- Low power for a 24/7 box: about 8–10 W idle in independent measurements
+- Power supply built into the case, so there is no external power brick
+- **Prices move week to week — check the live price rather than trusting a fixed figure.** Price checked: 2026-12-13 (official Beelink store list price). Configuration listed: 16 GB RAM / 500 GB SSD, dual 2.5GbE — the only configuration on the official store, labelled Pre-order.
+- $389 for 16 GB / 500 GB, dual 2.5GbE (Pre-order, checked 2026-12-13)
+- $479 shown as the struck-through reference — a reference price, not a guaranteed market price
+- $389 is Beelink\'s own official store list price (compare-at $479). Third-party retailer prices (for example Amazon) were not verified and can differ — check the current listing.
+- Shipping & availability: Beelink states that US, EU and UK orders ship from local warehouses with no import fees; other regions ship from China. Power-plug options were marked Pre-order on 2026-12-13.
+- **In the roughly $330–$390 list-price range, the EQ14 and GMKtec G3 Plus are two N150 picks. Above that, the decision changes.**
+- **Need dual Ethernet or USB-C →** the Beelink EQ14 (this page; official store list price $389, Pre-order).
+- **Need upgradeable RAM →** [GMKtec G3 Plus](/smart-home/gmktec-g3-plus-local-ai-review) — same N150 CPU, up to 32 GB (official store: $329.99 for 16 GB / 512 GB, compare-at $439.99, on 2026-12-13; check stock).
+- **Want fast 7B local AI →** [Beelink SER8](/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS; the official store listed 24 GB DDR5 / 1 TB at $799 (compare-at $959) on 2026-10-25, a real step up in AI speed.
+- The official Beelink store lists the 16 GB / 500 GB dual-2.5GbE configuration at $389 (compare-at $479) and labels it Pre-order (checked 2026-12-13). It is the only configuration listed there. Third-party retailer prices (for example Amazon) were not verified and can differ — check the current listi
+- Independent reviewers measured about 8–10 W at idle; Notebookcheck saw about 21 W average and 32 W maximum under load. At 9 W left on all year that is about 79 kWh.
+- Both use the Intel N150. On 2026-12-13 the official stores listed the EQ14 at $389 (16 GB / 500 GB) and the G3 Plus at $329.99 (16 GB / 512 GB), so the G3 Plus was cheaper. The EQ14 has dual 2.5GbE and a USB-C port, which suits a networking-heavy hub; the G3 Plus has one 2.5GbE port but supports up 
+- Its low idle draw of about 8–10 W makes it inexpensive to leave running, and Notebookcheck reported low surface temperatures and a quiet fan. No long-term durability data is available since PromptQuorum has not run one continuously itself.
+- It is manufactured in China. Beelink states that orders to the US, EU and UK ship from local warehouses with no import fees, while other regions ship from China and may face local duties or taxes. Check the checkout total.
+- Is the Beelink EQ14 quiet, and does it need a power brick?
+- Notebookcheck measured 23.5 dB(A) at idle and 24.4 dB(A) at maximum load from 15 cm on its test unit, which is barely audible. Its power supply is built into the case, so only a mains cable is needed. PromptQuorum has not measured this.
+- Beelink EQ14 or Mini S13: what is the difference?
+- Both use the Intel N150 with 16 GB of DDR4. Most listings, including [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), show the Mini S13 with a single Gigabit port, while the EQ14 on Beelink\'s store has two 2.5GbE ports. Some retailer listings differ, so check the port spec. PromptQuorum has
+- Do I have to consider data protection law when using the Beelink EQ14?
+- If you process personal data, data protection rules can apply. Running Home Assistant and the model on the box keeps that processing on your network unless an add-on or integration sends data out. That can simplify compliance work, but it does not replace it.
+- Is the Beelink EQ14 suitable for a small business?
+- For light tasks. It can act as a local automation hub, a network box with two 2.5GbE ports, or host a 1B–3B model for classification and summaries. It is too weak for a multi-user 7B assistant. PromptQuorum has not tested it in a business setting.
+- The Beelink EQ14 is a compact Intel N150 mini PC with 16 GB DDR4 (hard-capped, no upgrade path) and dual 2.5GbE on its mainstream SKU. It runs Home Assistant and a small 1B–3B local model; the official store list price is $389 (16 GB/500 GB, compare-at $479, Pre-order, checked 2026-12-13). A network
+- Der Beelink EQ14 (Intel N150, 16 GB DDR4, zwei 2.5GbE beim Standard-SKU) ist ein kompakter Mini-PC für ein lokal-first Smart Home. Der offizielle Beelink-Shop listet die Konfiguration 16 GB / 500 GB für 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbestellung; offizieller Shop-Listenpreis, geprüft a
+- Beelink EQ14 N150 Test 2026: Shop-Listenpreis (389 US-Dollar, Vorbestellung), Scorecard, LAN-Varianten-Warnung, G3-Plus-Vergleich. HA-Box, zwei 2.5GbE.
+- Beelink EQ14 (2026): Intel N150, 16 GB DDR4, zwei 2.5GbE, 389 US-Dollar offizieller Listenpreis (Vorbestellung). Scorecard, Konfigurationsempfehlung und warum sein Netzwerk — nicht seine KI — der Kaufgrund ist.
+- **Der Beelink EQ14 (Intel N150, 16 GB DDR4, zwei 2.5GbE) ist ein kompakter Mini-PC, der Home Assistant und ein kleines 1B–3B-Modell gut betreibt; der offizielle Beelink-Shop listet 16 GB / 500 GB für 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbestellung; offizieller Shop-Listenpreis, geprüft am 2
+- Ja für Home Assistant und Netzwerk, mit echten Grenzen bei KI. Der Intel N150 (4 Kerne), die Intel-UHD-Grafik und 16 GB Single-Channel-DDR4 betreiben Home Assistant, Add-ons und ein kleines 1B–3B-Modell bequem. Ein 7B-Modell lädt zwar, läuft aber langsam wegen der Single-Channel-DDR4-Bandbreite und 
+- Offizieller Shop-Listenpreis 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbestellung) für 16 GB / 500 GB, geprüft am 2026-12-13 — netzwerkorientierte Home-Assistant-Box
+- Sie auf einem Dauerläufer niedrigen Leerlaufverbrauch wollen (unabhängige Tester maßen etwa 8–10 W)
+- 389 US-Dollar Listenpreis (16GB/500GB, Dual-2.5GbE-SKU)
+- Etwa 8–10 W Leerlauf laut unabhängigen Tests; absolut wenig, mehr als bei manchen N-Serie-Boxen
+- Doppeltes 2.5GbE plus ein fähiger Home-Assistant-Hub; Wert am aktuellen offiziellen Listenpreis messen (389 US-Dollar, Vorbestellung)
+- Der EQ14 betreibt Home Assistant und ein kleines 1B–3B-Modell gut; offizieller Shop-Listenpreis: 389 US-Dollar (16 GB / 500 GB, Streichpreis 479 US-Dollar, Vorbestellung, geprüft am 2026-12-13)
+- Made in China — laut Beelink werden US-, EU- und UK-Bestellungen ohne Importgebühren aus lokalen Lagern versendet
+- **Kaufen Sie den Beelink EQ14, wenn Sie eine effiziente Box für Home Assistant plus ein kleines lokales Modell wollen und echtes Dual-Ethernet-Netzwerk schätzen.** Er ist ein Einstieg in ein lokal-first Smart Home zum offiziellen Shop-Listenpreis von 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbes
+- 389 US-Dollar Listenpreis
+- **Der offizielle Beelink-Shop listet den EQ14 N150 derzeit nur in einer Konfiguration: 16 GB RAM, 500 GB SSD, zwei 2.5GbE — es gibt keine 8-GB- oder 32-GB-SKU, und der RAM lässt sich auf dieser Plattform nicht über 16 GB hinaus erweitern.** Die Preise unten sind offizielle Shop-Listenpreise in US-Do
+- 389 US-Dollar (Streichpreis 479 US-Dollar), Vorbestellung
+- Der offizielle Beelink-Shop listet die 16-GB/500-GB-SKU derzeit für 389 US-Dollar (Streichpreis 479 US-Dollar) mit dem Status Vorbestellung (geprüft am 2026-12-13). Preise von Drittanbietern (z. B. Amazon) wurden nicht geprüft und können abweichen — aktuelles Angebot prüfen.
+- 389 US-Dollar Listenpreis
+- **Beide nutzen denselben Intel N150 — die Entscheidung läuft auf Netzwerk gegen RAM-Obergrenze und Preis hinaus; die offiziellen Listenpreise stehen in der Tabelle unten.**
+- 389 US-Dollar (16 GB / 500 GB)
+- 329,99 US-Dollar (16 GB / 512 GB)
+- **Herstellerspezifikationen, abgeglichen mit Beelinks eigenem Angebot und unabhängigen Tests.** Der RAM ist DDR4, Single-Channel und hart bei 16 GB gedeckelt — eine echte Einschränkung für KI-Aufgaben ohne Aufrüstpfad. Speicher- und LAN-Hardware unterscheiden sich je nach EQ14-Version, prüfen Sie al
+- 500 GB M.2-SATA-III-SSD im offiziellen Shop; 2× M.2-2280-Slots; bis zu 8 TB kombiniert
+- ~6 W Basis; Leistungsgrenzen 20–25 W; etwa 8–10 W Leerlauf laut Testern
+- Im Gehäuse integriert — nötig ist nur ein Netzkabel (laut unabhängigen Tests)
+- 389 US-Dollar offizieller Shop-Listenpreis (Streichpreis 479 US-Dollar, Vorbestellung; geprüft am 2026-12-13 — schwankend, vor dem Kauf prüfen)
+- Was unabhängige Tester gemessen haben
+- **Drei externe Quellen haben einen EQ14 gemessen oder geöffnet; PromptQuorum hat keinen getestet.** Die Geräte unterscheiden sich je Version: Das Notebookcheck-Gerät hatte zwei Gigabit-Ports statt 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W im Mittel, ~32 W maximal
+- 23,5 dB(A) Leerlauf, 24,4 dB(A) Volllast
+- M.2 SATA III, etwa 500 MB/s
+- Das mitgelieferte Laufwerk ist SATA, sequenziell also rund 500 MB/s; die Slots nehmen auch NVMe-Laufwerke auf.
+- Die Tests: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor (Englisch)](https://hostbor.com/beelink-eq14-review/).
+- **Ein Home-Assistant-Server läuft meist alle 8.760 Stunden im Jahr, der Leerlaufverbrauch ist also ein echtes Kaufkriterium.** Unabhängige Tester maßen beim EQ14 etwa 8–10 W im Leerlauf: Notebookcheck 7,9–9,1 W, SmartZone 8–10 W. Das ist absolut wenig, auch wenn Notebookcheck es als mehr bezeichnete
+- EQ14, meist im Leerlauf (~9 W im Schnitt)
+- ~24–32 € bei 0,30–0,40 €/kWh (je nach Region und Tarif)
+- Keine Messung nach gleicher Methode
+- Ryzen-Mini-PC (SER8-Klasse)
+- Die Rechnung: 9 W × 24 Stunden × 365 Tage ÷ 1000 = 78,8 kWh/Jahr. Multiplizieren Sie mit Ihrem Strompreis; die €/kWh-Werte oben sind nur illustrativ.
+- Unter Last liegt der Verbrauch höher: Notebookcheck maß im Mittel rund 21 W und maximal 32 W.
+- Fähiger Home-Assistant- und Netzwerk-Hub zum offiziellen Shop-Listenpreis von 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbestellung)
+- Sparsam im Dauerbetrieb: etwa 8–10 W Leerlauf in unabhängigen Messungen
+- Netzteil im Gehäuse, also kein externer Netzteilklotz
+- **Preise ändern sich von Woche zu Woche — prüfen Sie den Live-Preis, statt einem festen Wert zu vertrauen.** Preis geprüft: 2026-12-13 (offizieller Listenpreis im Beelink-Shop, US-Dollar). Gelistete Konfiguration: 16 GB RAM / 500 GB SSD, zwei 2.5GbE — die einzige Konfiguration im offiziellen Shop, S
+- 389 US-Dollar für 16 GB / 500 GB, zwei 2.5GbE (Vorbestellung, geprüft am 2026-12-13)
+- 479 US-Dollar als durchgestrichener Referenzpreis — ein Referenzwert, kein garantierter Marktpreis
+- 389 US-Dollar ist Beelinks eigener offizieller Shop-Listenpreis (Streichpreis 479 US-Dollar). Preise von Drittanbietern (z. B. Amazon) wurden nicht geprüft und können abweichen — aktuelles Angebot prüfen.
+- Versand & Verfügbarkeit: Laut Beelink werden US-, EU- und UK-Bestellungen ohne Importgebühren aus lokalen Lagern versendet, andere Regionen aus China. Die Netzstecker-Varianten waren am 2026-12-13 als Vorbestellung markiert.
+- 389 US-Dollar Listenpreis
+- **Im Listenpreisbereich von rund 330 bis 390 US-Dollar sind der EQ14 und der GMKtec G3 Plus zwei N150-Optionen. Darüber ändert sich die Entscheidung.**
+- **Brauchen doppeltes Ethernet oder USB-C →** der Beelink EQ14 (diese Seite; offizieller Shop-Listenpreis 389 US-Dollar, Vorbestellung).
+- **Brauchen aufrüstbaren RAM →** [GMKtec G3 Plus](/de/smart-home/gmktec-g3-plus-local-ai-review) — gleiche N150-CPU, bis zu 32 GB (offizieller Shop am 2026-12-13: 329,99 US-Dollar für 16 GB / 512 GB, Streichpreis 439,99 US-Dollar; Verfügbarkeit prüfen).
+- **Wollen schnelle lokale 7B-KI →** [Beelink SER8](/de/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS; der offizielle Shop listete am 2026-10-25 24 GB DDR5 / 1 TB für 799 US-Dollar (Streichpreis 959 US-Dollar), ein echter Schritt bei der KI-Geschwindigkeit.
+- Der offizielle Beelink-Shop listet die Konfiguration 16 GB / 500 GB mit doppeltem 2.5GbE für 389 US-Dollar (Streichpreis 479 US-Dollar) und kennzeichnet sie als Vorbestellung (geprüft am 2026-12-13). Es ist die einzige dort gelistete Konfiguration. Preise von Drittanbietern (z. B. Amazon) wurden nic
+- Unabhängige Tester maßen etwa 8–10 W im Leerlauf; Notebookcheck kam unter Last auf rund 21 W im Mittel und 32 W maximal. Bei 9 W rund um die Uhr sind das etwa 79 kWh im Jahr.
+- Beide nutzen den Intel N150. Am 2026-12-13 listeten die offiziellen Shops den EQ14 für 389 US-Dollar (16 GB / 500 GB) und den G3 Plus für 329,99 US-Dollar (16 GB / 512 GB), der G3 Plus war also günstiger. Der EQ14 hat doppeltes 2.5GbE und einen USB-C-Port, passend für einen netzwerklastigen Hub; der
+- Der niedrige Leerlaufverbrauch von etwa 8–10 W macht den Dauerbetrieb günstig, und Notebookcheck berichtete von niedrigen Oberflächentemperaturen und einem leisen Lüfter. Langzeitdaten zur Haltbarkeit liegen nicht vor, da PromptQuorum keinen selbst dauerhaft betrieben hat.
+- Er wird in China gefertigt. Laut Beelink werden Bestellungen in die USA, die EU und nach Großbritannien ohne Importgebühren aus lokalen Lagern versendet; andere Regionen werden aus China beliefert und können Zölle oder Steuern zahlen. Prüfen Sie den Endbetrag an der Kasse.
+- Ist der Beelink EQ14 leise, und braucht er ein externes Netzteil?
+- Notebookcheck maß am Testgerät aus 15 cm 23,5 dB(A) im Leerlauf und 24,4 dB(A) unter Volllast, also kaum hörbar. Das Netzteil sitzt im Gehäuse, nötig ist nur ein Netzkabel. PromptQuorum hat das nicht selbst gemessen.
+- Beelink EQ14 oder Mini S13: Was ist der Unterschied?
+- Beide nutzen den Intel N150 mit 16 GB DDR4. Die meisten Angaben, auch [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), nennen beim Mini S13 einen einzelnen Gigabit-Port, der EQ14 im Beelink-Shop hat zwei 2.5GbE-Ports. Manche Händlerangaben weichen ab, prüfen Sie also die Port-Spezifikation. 
+- Der Beelink EQ14 ist ein kompakter Intel-N150-Mini-PC mit 16 GB DDR4 (hart gedeckelt, kein Aufrüstpfad) und doppeltem 2.5GbE beim Standard-SKU. Er betreibt Home Assistant und ein kleines 1B–3B-Modell; offizieller Shop-Listenpreis 389 US-Dollar (16 GB/500 GB, Vorbestellung, geprüft am 2026-12-13). Ei
+- Le Beelink EQ14 (Intel N150, 16 Go de DDR4, deux ports 2.5GbE sur le SKU grand public) est un mini-PC compact conçu pour une maison connectée locale. La boutique officielle Beelink liste la configuration 16 Go / 500 Go à 389 $ (prix barré 479 $, précommande ; prix catalogue de la boutique officielle
+- Test Beelink EQ14 2026 : prix catalogue officiel (389 $, précommande), notation, alerte variantes LAN, vs G3 Plus. Box Home Assistant, double 2.5GbE.
+- Beelink EQ14 (2026) : Intel N150, 16 Go DDR4, deux 2.5GbE, 389 $ prix catalogue officiel (précommande). Notation, choix de configuration, et pourquoi son réseau — pas son IA — justifie l\'achat.
+- **Le Beelink EQ14 (Intel N150, 16 Go de DDR4, deux 2.5GbE) est un mini-PC compact qui fait bien tourner Home Assistant et un petit modèle 1B–3B ; la boutique officielle Beelink liste la configuration 16 Go / 500 Go à 389 $ (prix barré 479 $, précommande ; prix catalogue de la boutique officielle, vé
+- Oui pour Home Assistant et le réseau, avec de vraies limites pour l\'IA. L\'Intel N150 (4 cœurs), le GPU Intel UHD et 16 Go de DDR4 mono-canal font tourner Home Assistant, les modules et un petit modèle 1B–3B confortablement. Un modèle 7B se charge mais reste lent, à cause de la bande passante DDR4 
+- Prix catalogue officiel 389 $ (prix barré 479 $, précommande) pour 16 Go / 500 Go, vérifié le 2026-12-13 — box Home Assistant orientée réseau
+- Vous voulez une faible consommation au repos pour une machine allumée 24h/24 (environ 8–10 W selon des testeurs indépendants)
+- 389 $ prix catalogue officiel (16 Go/500 Go, SKU double 2.5GbE)
+- Environ 8–10 W au repos selon des testeurs ; faible en absolu, plus que certains boîtiers série N
+- Double 2.5GbE et hub Home Assistant capable ; à juger par rapport au prix catalogue officiel actuel (389 $, précommande)
+- L\'EQ14 fait bien tourner Home Assistant et un petit modèle local 1B–3B ; prix catalogue officiel de la boutique : 389 $ (16 Go / 500 Go, prix barré 479 $, précommande, vérifié le 2026-12-13)
+- Fabriqué en Chine — selon Beelink, les commandes US, UE et UK partent d’entrepôts locaux sans frais d’importation
+- **Achetez le Beelink EQ14 si vous voulez une box efficace pour Home Assistant et un petit modèle local, et que vous appréciez un vrai double réseau Ethernet.** C\'est une porte d\'entrée vers une maison connectée locale au prix catalogue officiel de 389 $ (prix barré 479 $, précommande ; vérifié le 
+- 389 $ prix catalogue officiel
+- **La boutique officielle Beelink ne liste actuellement l\'EQ14 N150 que dans une seule configuration : 16 Go de RAM, 500 Go SSD, double 2.5GbE — il n\'existe pas de SKU en 8 Go ni en 32 Go, et la RAM ne peut pas dépasser 16 Go sur cette plateforme.** Les prix ci-dessous sont les prix catalogue de la
+- 389 $ (prix barré 479 $), précommande
+- La boutique officielle Beelink liste actuellement le SKU 16 Go/500 Go à 389 $ (prix barré 479 $) avec le statut Précommande (vérifié le 2026-12-13). Les prix des revendeurs tiers (par exemple Amazon) n\'ont pas été vérifiés et peuvent différer — consultez l\'annonce actuelle.
+- 389 $ prix catalogue officiel
+- **Les deux utilisent le même Intel N150 — le choix se joue entre réseau, plafond de RAM et prix ; les prix catalogue officiels figurent dans le tableau.**
+- 329,99 $ (16 Go / 512 Go)
+- G3 Plus au prix catalogue
+- **Spécifications du fabricant, vérifiées avec la fiche officielle Beelink et des tests indépendants.** La RAM est en DDR4 monocanal, plafonnée à 16 Go — une vraie limite pour l’IA, sans évolution possible. Le stockage et le réseau diffèrent selon les versions de l’EQ14 : vérifiez l’annonce exacte.
+- SSD M.2 SATA III de 500 Go sur la boutique officielle ; 2× M.2 2280 ; jusqu’à 8 To au total
+- ~6 W de base ; limites de puissance 20–25 W ; environ 8–10 W au repos selon des testeurs
+- Intégrée au boîtier — un simple câble secteur suffit (selon des testeurs indépendants)
+- 389 $ prix catalogue officiel (prix barré 479 $, précommande ; vérifié le 2026-12-13 — volatil, à confirmer avant l\'achat)
+- Ce que des testeurs indépendants ont mesuré
+- **Trois sources externes ont mesuré ou ouvert un EQ14 ; PromptQuorum n’en a testé aucun.** Les versions diffèrent : l’exemplaire de Notebookcheck avait deux ports Gigabit, pas 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W en moyenne, ~32 W maximum
+- 23,5 dB(A) repos, 24,4 dB(A) charge max
+- M.2 SATA III, environ 500 Mo/s
+- Le disque fourni est en SATA, soit environ 500 Mo/s en séquentiel ; les slots acceptent aussi des disques NVMe.
+- Les tests : [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone (allemand)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor (anglais)](https://hostbor.com/beelink-eq14-review/).
+- **Un serveur Home Assistant tourne en général les 8 760 heures de l’année : la consommation au repos est un vrai critère d’achat.** Des testeurs indépendants ont mesuré environ 8–10 W au repos : Notebookcheck 7,9–9,1 W et SmartZone 8–10 W. C’est faible en valeur absolue, même si Notebookcheck juge c
+- EQ14, surtout au repos (~9 W moy.)
+- ~16–22 € à 0,20–0,28 €/kWh (selon région et tarif)
+- Pas de mesure par la même méthode
+- Mini-PC Ryzen (classe SER8)
+- Le calcul : 9 W × 24 heures × 365 jours ÷ 1000 = 78,8 kWh/an. Multipliez par votre prix de l’électricité ; les tarifs ci-dessus sont seulement indicatifs.
+- La consommation monte en charge : Notebookcheck a mesuré environ 21 W en moyenne et 32 W au maximum.
+- Un hub Home Assistant et réseau capable au prix catalogue officiel de 389 $ (prix barré 479 $, précommande)
+- Sobre pour un fonctionnement 24h/24 : environ 8–10 W au repos selon des mesures indépendantes
+- Alimentation intégrée au boîtier, sans bloc externe
+- **Les prix bougent d\'une semaine à l\'autre — vérifiez le prix en direct plutôt que de vous fier à un chiffre fixe.** Prix vérifié : 2026-12-13 (prix catalogue de la boutique officielle Beelink). Configuration listée : 16 Go de RAM / 500 Go SSD, double 2.5GbE — la seule configuration de la boutique
+- 389 $ pour 16 Go / 500 Go, double 2.5GbE (précommande, vérifié le 2026-12-13)
+- 479 $ affiché comme prix de référence barré — une référence, pas un prix de marché garanti
+- 389 $ est le prix catalogue de la boutique officielle Beelink (prix barré 479 $). Les prix des revendeurs tiers (par exemple Amazon) n\'ont pas été vérifiés et peuvent différer — consultez l\'annonce actuelle.
+- Livraison et disponibilité : Beelink indique que les commandes US, UE et UK partent d’entrepôts locaux sans frais d’importation ; les autres régions sont livrées depuis la Chine. Les options de prise étaient marquées en précommande le 2026-12-13.
+- 389 $ prix catalogue officiel
+- **Entre environ 330 et 390 $ au prix catalogue, l’EQ14 et le GMKtec G3 Plus sont deux choix N150. Au-delà, la décision change.**
+- **Besoin du double Ethernet ou d\'USB-C →** le Beelink EQ14 (cette page ; prix catalogue officiel 389 $, précommande).
+- **Besoin de RAM évolutive →** [GMKtec G3 Plus](/fr/smart-home/gmktec-g3-plus-local-ai-review) — même CPU N150, jusqu’à 32 Go (boutique officielle le 2026-12-13 : 329,99 $ en 16 Go / 512 Go, prix barré 439,99 $ ; vérifiez le stock).
+- **Envie d’une IA 7B locale rapide →** [Beelink SER8](/fr/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS ; la boutique officielle affichait le 2026-10-25 la version 24 Go DDR5 / 1 To à 799 $ (prix barré 959 $), un vrai cap en vitesse d’IA.
+- La boutique officielle Beelink liste la configuration 16 Go / 500 Go double 2.5GbE à 389 $ (prix barré 479 $) avec le statut Précommande (vérifié le 2026-12-13). C\'est la seule configuration listée. Les prix des revendeurs tiers (par exemple Amazon) n\'ont pas été vérifiés et peuvent différer — con
+- Des testeurs indépendants ont mesuré environ 8–10 W au repos ; Notebookcheck a relevé environ 21 W en moyenne et 32 W au maximum en charge. À 9 W toute l’année, cela fait environ 79 kWh.
+- Les deux utilisent l’Intel N150. Le 2026-12-13, les boutiques officielles affichaient l’EQ14 à 389 $ (16 Go / 500 Go) et le G3 Plus à 329,99 $ (16 Go / 512 Go) : le G3 Plus était moins cher. L’EQ14 offre deux ports 2.5GbE et un USB-C, pour un hub orienté réseau ; le G3 Plus n’a qu’un port 2.5GbE mai
+- Sa faible consommation au repos, environ 8–10 W, rend le fonctionnement continu peu coûteux, et Notebookcheck signale des températures de surface basses et un ventilateur discret. Aucune donnée de durabilité à long terme : PromptQuorum n’en a pas fait tourner en continu.
+- Il est fabriqué en Chine. Beelink indique que les commandes vers les États-Unis, l’UE et le Royaume-Uni partent d’entrepôts locaux sans frais d’importation ; les autres régions sont livrées depuis la Chine et peuvent devoir des droits ou taxes. Vérifiez le total au paiement.
+- Le Beelink EQ14 est-il silencieux, et a-t-il un bloc d’alimentation externe ?
+- Sur son exemplaire, Notebookcheck a mesuré à 15 cm 23,5 dB(A) au repos et 24,4 dB(A) en charge maximale, soit à peine audible. L’alimentation est intégrée au boîtier : un câble secteur suffit. PromptQuorum ne l’a pas mesuré.
+- Beelink EQ14 ou Mini S13 : quelle différence ?
+- Les deux utilisent l’Intel N150 avec 16 Go de DDR4. La plupart des fiches, dont [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), indiquent un seul port Gigabit pour le Mini S13, alors que l’EQ14 de la boutique Beelink a deux ports 2.5GbE. Certaines annonces diffèrent : vérifiez. PromptQuorum
+- Faut-il tenir compte du RGPD avec le Beelink EQ14 ?
+- Si vous traitez des données personnelles, les règles de protection des données peuvent s’appliquer. Home Assistant et le modèle tournant sur le boîtier, le traitement reste sur votre réseau tant qu’aucune extension n’envoie de données à l’extérieur. Cela peut simplifier la conformité sans la remplac
+- Le Beelink EQ14 convient-il à une petite entreprise ?
+- Pour des tâches légères : hub d’automatisation local, boîtier réseau avec deux ports 2.5GbE, ou modèle 1B–3B pour classer et résumer. Il est trop faible pour un assistant 7B à plusieurs utilisateurs. PromptQuorum ne l’a pas testé en entreprise.
+- Le Beelink EQ14 est un mini-PC Intel N150 compact avec 16 Go de DDR4 (plafonné, sans évolution) et un double 2.5GbE sur son SKU grand public. Il fait tourner Home Assistant et un petit modèle local 1B–3B ; le prix catalogue officiel de la boutique est de 389 $ (16 Go/500 Go, prix barré 479 $, précom
+- El Beelink EQ14 (Intel N150, 16 GB DDR4, doble 2.5GbE en el SKU habitual) es una mini PC compacta pensada para un hogar inteligente local-first. La tienda oficial de Beelink lista la configuración de 16 GB / 500 GB a $389 (precio tachado $479, reserva; precio de lista de la tienda oficial, comprobad
+- Análisis Beelink EQ14 2026: precio oficial de lista ($389, reserva), puntuación, aviso variante LAN, vs. G3 Plus. Caja Home Assistant, doble 2.5GbE.
+- Beelink EQ14 (2026): Intel N150, 16 GB DDR4, doble 2.5GbE, $389 precio de lista oficial (reserva). Puntuación, configuración recomendada y por qué su red — no su IA — es la razón para comprarlo.
+- **El Beelink EQ14 (Intel N150, 16 GB DDR4, doble 2.5GbE) es una mini PC compacta que ejecuta bien Home Assistant y un modelo local pequeño de 1B–3B; la tienda oficial de Beelink lista la configuración de 16 GB / 500 GB a $389 (precio tachado $479, reserva; precio de lista de la tienda oficial, compr
+- Sí para Home Assistant y redes, con límites reales para la IA. El Intel N150 (4 núcleos), los gráficos Intel UHD y 16 GB de DDR4 de un solo canal ejecutan con comodidad Home Assistant, los complementos y un modelo local pequeño de 1B–3B. Un modelo 7B carga pero funciona lento por el ancho de banda d
+- Precio de lista oficial $389 (precio tachado $479, reserva) para 16 GB / 500 GB, comprobado el 2026-12-13 — caja para Home Assistant centrada en redes
+- Mediciones independientes
+- Quieres un consumo en reposo bajo para un equipo encendido 24/7 (probadores independientes midieron unos 8–10 W)
+- $389 precio de lista oficial (16GB/500GB, SKU doble 2.5GbE)
+- Unos 8–10 W en reposo según probadores; poco en términos absolutos, más que algunos equipos serie N
+- Doble 2.5GbE más un hub de Home Assistant capaz; valóralo frente al precio de lista oficial actual ($389, reserva)
+- El EQ14 ejecuta bien Home Assistant y un modelo local pequeño de 1B–3B; precio de lista oficial de la tienda $389 (16 GB / 500 GB, precio tachado $479, reserva, comprobado el 2026-12-13)
+- Fabricado en China — según Beelink, los pedidos de EE. UU., UE y Reino Unido salen de almacenes locales sin tasas de importación
+- **Compra el Beelink EQ14 si quieres un equipo eficiente para ejecutar Home Assistant más un modelo local pequeño, y valoras una red doble Ethernet real.** Es un punto de entrada a un hogar inteligente local al precio de lista oficial de $389 (precio tachado $479, reserva; comprobado el 2026-12-13) —
+- $389 precio de lista oficial
+- **La tienda oficial de Beelink lista actualmente el EQ14 N150 en una sola configuración: 16 GB de RAM, 500 GB SSD, doble 2.5GbE — no existe un SKU de 8 GB ni de 32 GB, y la RAM no se puede ampliar más allá de 16 GB en esta plataforma.** Los precios de abajo son precios de lista de la tienda oficial 
+- $389 (precio tachado $479), reserva
+- La tienda oficial de Beelink lista actualmente el SKU de 16 GB/500 GB a $389 (precio tachado $479) con el estado de reserva (Pre-order), comprobado el 2026-12-13. Los precios de minoristas externos (por ejemplo Amazon) no se han verificado y pueden variar — consulta el anuncio actual.
+- $389 precio de lista oficial
+- **Ambos usan el mismo Intel N150: la decisión está entre la red, el límite de RAM y el precio; los precios de lista oficiales están en la tabla.**
+- G3 Plus en precio de lista
+- **Especificaciones del fabricante, contrastadas con la ficha oficial de Beelink y pruebas independientes.** La RAM es DDR4 de un canal y está limitada a 16 GB: una restricción real para la IA, sin vía de ampliación. El almacenamiento y la red varían según la versión del EQ14, así que revisa el anunc
+- SSD M.2 SATA III de 500 GB en la tienda oficial; 2× M.2 2280; hasta 8 TB en total
+- ~6 W base; límites de potencia 20–25 W; unos 8–10 W en reposo según probadores
+- Integrada en la carcasa: solo hace falta un cable de red (según probadores)
+- $389 precio de lista oficial de la tienda (precio tachado $479, reserva; comprobado el 2026-12-13 — volátil, verifica antes de comprar)
+- Qué midieron probadores independientes
+- **Tres fuentes externas midieron o abrieron un EQ14; PromptQuorum no ha probado ninguno.** Las versiones difieren: la unidad de Notebookcheck tenía dos puertos Gigabit, no 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W de media, ~32 W máximo
+- 23,5 dB(A) reposo, 24,4 dB(A) carga máx.
+- M.2 SATA III, unos 500 MB/s
+- La unidad incluida es SATA, unos 500 MB/s en secuencial; las ranuras también admiten discos NVMe.
+- Las pruebas: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone (alemán)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor (inglés)](https://hostbor.com/beelink-eq14-review/).
+- **Un servidor Home Assistant suele funcionar las 8.760 horas del año, así que el consumo en reposo es un criterio de compra real.** Probadores independientes midieron unos 8–10 W en reposo: Notebookcheck 7,9–9,1 W y SmartZone 8–10 W. Es poco en términos absolutos, aunque Notebookcheck lo consideró m
+- EQ14, casi siempre en reposo (~9 W de media)
+- ~$20–28 a $0.25–0.35/kWh (según región y tarifa)
+- Sin medición con el mismo método
+- Mini PC Ryzen (clase SER8)
+- Consulta el análisis del SER8
+- El cálculo: 9 W × 24 horas × 365 días ÷ 1000 = 78,8 kWh/año. Multiplica por tu precio de la electricidad; las tarifas de arriba son solo orientativas.
+- Con carga el consumo sube: Notebookcheck midió unos 21 W de media y 32 W como máximo.
+- Un hub capaz para Home Assistant y red al precio de lista oficial de $389 (precio tachado $479, reserva)
+- Bajo consumo para un equipo 24/7: unos 8–10 W en reposo según mediciones independientes
+- Fuente integrada en la carcasa, sin adaptador externo
+- **Los precios cambian de una semana a otra — consulta el precio en vivo en lugar de fiarte de una cifra fija.** Precio comprobado: 2026-12-13 (precio de lista de la tienda oficial de Beelink, en dólares). Configuración listada: 16 GB RAM / 500 GB SSD, doble 2.5GbE — la única configuración de la tien
+- $389 para 16 GB / 500 GB, doble 2.5GbE (reserva, comprobado el 2026-12-13)
+- $479 mostrado como precio de referencia tachado — una referencia, no un precio de mercado garantizado
+- $389 es el precio de lista de la propia tienda oficial de Beelink (precio tachado $479). Los precios de minoristas externos (por ejemplo Amazon) no se han verificado y pueden variar — consulta el anuncio actual.
+- Envío y disponibilidad: Beelink indica que los pedidos de EE. UU., UE y Reino Unido salen de almacenes locales sin tasas de importación; el resto se envía desde China. Las opciones de enchufe figuraban como reserva el 2026-12-13.
+- $389 precio de lista oficial
+- **En el rango de unos $330–$390 de precio de lista, el EQ14 y el GMKtec G3 Plus son dos opciones N150. Por encima, la decisión cambia.**
+- **Necesitas doble Ethernet o USB-C →** el Beelink EQ14 (esta página; precio de lista oficial $389, reserva).
+- **¿Necesitas RAM ampliable? →** [GMKtec G3 Plus](/es/smart-home/gmktec-g3-plus-local-ai-review) — la misma CPU N150, hasta 32 GB (tienda oficial el 2026-12-13: $329.99 por 16 GB / 512 GB, precio tachado $439.99; comprueba el stock).
+- **¿Quieres IA local 7B rápida? →** [Beelink SER8](/es/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS; la tienda oficial mostraba el 2026-10-25 la versión 24 GB DDR5 / 1 TB a $799 (precio tachado $959), un salto real en velocidad de IA.
+- La tienda oficial de Beelink lista la configuración de 16 GB / 500 GB con doble 2.5GbE a $389 (precio tachado $479) con el estado de reserva (Pre-order), comprobado el 2026-12-13. Es la única configuración listada allí. Los precios de minoristas externos (por ejemplo Amazon) no se han verificado y p
+- Probadores independientes midieron unos 8–10 W en reposo; Notebookcheck registró unos 21 W de media y 32 W como máximo con carga. A 9 W todo el año son unos 79 kWh.
+- Ambos usan el Intel N150. El 2026-12-13 las tiendas oficiales mostraban el EQ14 a $389 (16 GB / 500 GB) y el G3 Plus a $329.99 (16 GB / 512 GB), así que el G3 Plus era más barato. El EQ14 tiene doble 2.5GbE y un puerto USB-C, ideal para un hub centrado en la red; el G3 Plus tiene un puerto 2.5GbE pe
+- Su bajo consumo en reposo, unos 8–10 W, abarata tenerlo siempre encendido, y Notebookcheck señaló temperaturas de superficie bajas y un ventilador silencioso. No hay datos de durabilidad a largo plazo porque PromptQuorum no ha tenido uno funcionando de forma continua.
+- Se fabrica en China. Beelink indica que los pedidos a EE. UU., la UE y Reino Unido salen de almacenes locales sin tasas de importación; otras regiones reciben envíos desde China y pueden pagar aranceles o impuestos. Revisa el total al pagar.
+- ¿Es silencioso el Beelink EQ14 y necesita adaptador externo?
+- En su unidad de prueba, Notebookcheck midió a 15 cm 23,5 dB(A) en reposo y 24,4 dB(A) con carga máxima, apenas audible. La fuente está integrada en la carcasa: basta un cable de red. PromptQuorum no lo ha medido.
+- Beelink EQ14 o Mini S13: ¿en qué se diferencian?
+- Ambos usan el Intel N150 con 16 GB de DDR4. La mayoría de las fichas, incluida [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), indican un solo puerto Gigabit en el Mini S13, mientras que el EQ14 de la tienda Beelink tiene dos puertos 2.5GbE. Algunos anuncios difieren, así que compruébalo. P
+- ¿Debo tener en cuenta el RGPD al usar el Beelink EQ14?
+- Si tratas datos personales, pueden aplicarse las normas de protección de datos. Al ejecutar Home Assistant y el modelo en el equipo, el tratamiento se queda en tu red salvo que un complemento envíe datos fuera. Puede simplificar el cumplimiento, pero no lo sustituye.
+- ¿Sirve el Beelink EQ14 para una pequeña empresa?
+- Para tareas ligeras: hub de automatización local, equipo de red con dos puertos 2.5GbE o un modelo 1B–3B para clasificar y resumir. Se queda corto para un asistente 7B con varios usuarios. PromptQuorum no lo ha probado en una empresa.
+- El Beelink EQ14 es una mini PC compacta con Intel N150, 16 GB DDR4 (tope duro, sin vía de ampliación) y doble 2.5GbE en su SKU habitual. Ejecuta Home Assistant y un modelo local pequeño de 1B–3B; el precio de lista oficial de la tienda es $389 (16 GB/500 GB, precio tachado $479, reserva, comprobado 
+- Beelink EQ14（Intel N150、16GB DDR4、主流SKUはデュアル2.5GbE）は、ローカル優先のスマートホーム向けに作られたコンパクトなミニPCです。Beelink公式ストアは16GB／500GB構成を389ドル（比較価格479ドル、予約注文。公式ストアの表示価格、2026-12-13確認。米国価格のため日本での価格は異なります）で掲載しています。Home Assistantと小型ローカルモデルを快適に動かせますが、本当の強みは2つの2.5GbEイーサネットポートです — GMKtec G3 Plusはポート1つです。このレビューではメーカーおよび独立系情報源に照らして
+- Beelink EQ14 N150 レビュー2026：公式ストア表示価格（389ドル、予約注文）、スコアカード、LAN仕様の注意点、G3 Plusとの直接比較。デュアル2.5GbEを備えたHome Assistant機。
+- Beelink EQ14（2026）：Intel N150、16GB DDR4、デュアル2.5GbE、公式ストア表示価格389ドル（予約注文）。スコアカード、構成の選び方、AIではなくネットワークが「買い」の理由を解説。
+- **Beelink EQ14（Intel N150、16GB DDR4、デュアル2.5GbE）は、Home Assistantと小型の1B〜3Bローカルモデルを快適に動かすコンパクトなミニPCです。Beelink公式ストアは16GB／500GB構成を389ドル（比較価格479ドル、予約注文。公式ストアの表示価格、2026-12-13確認）で掲載しています。** PromptQuorumの評価（メーカー仕様と独立系レビューソースに基づく）：総合8.4/10。際立つ特長はこのクラスでは珍しいデュアル2.5GbEネットワークですが、RAMは16GBが上限で増設経路はなく、Beelinkはほぼ同じ見た
+- Home Assistantとネットワークには向いていますが、AIには現実的な制約があります。Intel N150（4コア）、Intel UHDグラフィックス、16GBのシングルチャネルDDR4は、Home Assistant、アドオン、小型の1B〜3Bローカルモデルを快適に動かします。7Bモデルは読み込めますが、シングルチャネルDDR4の帯域とAIアクセラレータの不在により動作は遅くなります。真の強みはデュアル2.5GbEネットワーク（主流SKUのみ — デュアル1GbE版も別に存在するため購入前に要確認）で、低消費電力の強力なハブになります。公式ストアは16GB／500GBを389ドル（比
+- 公式ストア表示価格389ドル（比較価格479ドル、予約注文）16GB／500GB、2026-12-13確認 — ネットワーク重視のHome Assistant機
+- 24時間稼働させる機器としてアイドル消費電力を抑えたい（第三者テストでは約8〜10W）
+- 389ドル 公式ストア表示価格（16GB/500GB、デュアル2.5GbE SKU）
+- 第三者テストでアイドル約8〜10W。絶対値は小さいが、一部のNシリーズ機より多め
+- デュアル2.5GbEと有能なHome Assistantハブ。価値は現在の公式ストア表示価格（389ドル、予約注文）に照らして判断してください
+- EQ14はHome Assistantと小型の1B〜3Bローカルモデルを、快適に動かします。公式ストア表示価格は389ドル（16GB／500GB、比較価格479ドル、予約注文、2026-12-13確認）
+- 中国製。Beelinkによれば米国・EU・英国向けは現地倉庫から輸入手数料なしで発送
+- **Home Assistantと小型ローカルモデルを動かす効率的な機体が欲しく、本格的なデュアルイーサネットのネットワークを重視するなら、Beelink EQ14を購入してください。** 公式ストア表示価格389ドル（比較価格479ドル、予約注文、2026-12-13確認）で、ローカル優先のスマートホームへの入り口になります — 購入前に現在のリスティングを確認し、GMKtec G3 Plusと比較してください。高速なローカルアシスタントを期待して買ってはいけません — シングルチャネルDDR4のIntel N150は1B〜3Bモデルには十分ですが、それより大きいモデルには遅く、16GBのR
+- **Beelink公式ストアは現在、EQ14 N150を1つの構成のみで掲載しています：16GB RAM、500GB SSD、デュアル2.5GbE — 8GBや32GBのSKUは存在せず、このプラットフォームではRAMを16GB以上に増設することはできません。** 以下の価格は公式ストアの表示価格（米ドル、2026-12-13確認、米国価格のため日本での価格は異なります）です。第三者小売店（Amazonなど）の価格は未確認で、異なる場合があります — 購入前には必ず現在のリスティングとLAN仕様の両方を確認してください。
+- Beelink公式ストアは現在、16GB/500GB SKUを389ドル（比較価格479ドル）で掲載し、予約注文（Pre-order）と表示しています（2026-12-13確認）。第三者小売店（Amazonなど）の価格は未確認で、異なる場合があります — 現在のリスティングを確認してください。
+- **どちらもIntel N150を採用。判断の分かれ目はネットワーク、RAM上限、価格です。公式ストアの表示価格は下の表をご覧ください。**
+- **以下はメーカー仕様を、Beelink公式の掲載内容と第三者テストで確認したものです。** RAMはDDR4シングルチャネルで上限16GB。増設の余地がなく、AI用途では実際の制約になります。ストレージとLANの構成はEQ14の版によって異なるため、販売ページを確認してください。
+- 公式ストア版は500GB M.2 SATA III SSD。M.2 2280スロット×2、合計最大8TB
+- 基本約6W、電力上限20〜25W。第三者テストのアイドルは約8〜10W
+- 本体内蔵。必要なのは電源ケーブルのみ（第三者テストによる）
+- 389ドル 公式ストア表示価格（比較価格479ドル、予約注文、2026-12-13確認 — 変動あり、購入前に要確認）
+- **外部の3つの情報源がEQ14を測定または分解しました。PromptQuorumはテストしていません。** 個体の版は異なり、Notebookcheckの機体は2.5GbEではなくギガビットLAN×2でした。
+- アイドル23.5dB(A)、最大負荷24.4dB(A)
+- 付属ドライブはSATA接続のため順次速度は約500MB/sです。スロットはNVMeドライブにも対応します。
+- テスト記事：[Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html)、[SmartZone（ドイツ語）](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/)、[Hostbor（英語）](https://hostbor.com/beelink-eq14-review/)。
+- **Home Assistantサーバーは通常、年間8,760時間動き続けるため、アイドル消費電力は購入時の重要な基準です。** 第三者テストではアイドル約8〜10Wで、Notebookcheckは7.9〜9.1W、SmartZoneは8〜10Wでした。絶対値は小さいものの、NotebookcheckはNシリーズとしては予想より多いと評価しています。
+- 1kWhあたり25〜35円換算で約2,000〜2,750円（地域や契約で異なる）
+- 計算式は9W×24時間×365日÷1000＝78.8kWh/年です。お使いの電気料金を掛けてください。上の単価はあくまで参考値です。
+- 負荷時はさらに増えます。Notebookcheckの測定では平均約21W、最大約32Wでした。
+- Home Assistantとネットワークのハブとして十分な性能で、公式ストアの表示価格は389ドル（通常価格479ドル、予約販売）
+- 24時間稼働向きの低消費電力：第三者測定でアイドル約8〜10W
+- **価格は週ごとに変動するため、固定の数値を信用せず、リアルタイムの価格を確認してください。** 価格確認日：2026-12-13（Beelink公式ストアの表示価格）。掲載構成：16GB RAM／500GB SSD、デュアル2.5GbE — 公式ストアで唯一の構成で、予約注文と表示されています。
+- 16GB／500GB、デュアル2.5GbEで389ドル（予約注文、2026-12-13確認）
+- 479ドルが取り消し線付きの参考価格として表示 — 参考値であり、実勢価格を保証するものではありません
+- 389ドルはBeelink公式ストアの表示価格です（比較価格479ドル）。第三者小売店（Amazonなど）の価格は未確認で、異なる場合があります — 現在のリスティングを確認してください。
+- 配送と在庫：Beelinkによれば米国・EU・英国向けは現地倉庫から輸入手数料なしで発送し、その他の地域は中国から発送します。2026-12-13時点で電源プラグの各選択肢は予約販売の表示でした。
+- **表示価格が約330〜390ドルの帯では、EQ14とGMKtec G3 PlusがN150の2つの候補です。それより上では判断が変わります。**
+- **デュアルイーサネットまたはUSB-Cが必要 →** Beelink EQ14（本ページ。公式ストア表示価格389ドル、予約注文）。
+- **RAMを増やしたい →** [GMKtec G3 Plus](/ja/smart-home/gmktec-g3-plus-local-ai-review) — 同じN150で最大32GB（2026-12-13の公式ストア：16GB／512GBが329.99ドル、通常価格439.99ドル。在庫は要確認）。
+- **7BローカルAIを速く動かしたい →** [Beelink SER8](/ja/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS。2026-10-25時点の公式ストアでは24GB DDR5／1TBが799ドル（通常価格959ドル）で、AI速度は大きく向上します。
+- Beelink公式ストアは16GB／500GBのデュアル2.5GbE構成を389ドル（比較価格479ドル）で掲載し、予約注文（Pre-order）と表示しています（2026-12-13確認）。掲載されている構成はこれのみです。第三者小売店（Amazonなど）の価格は未確認で、異なる場合があります — 購入前に現在のリスティングを確認してください。米国の表示価格のため、日本での価格は異なります。
+- 第三者テストではアイドル約8〜10W、Notebookcheckの負荷時測定は平均約21W、最大約32Wです。9Wで1年中動かすと約79kWhになります。
+- どちらもIntel N150です。2026-12-13の公式ストアではEQ14が389ドル（16GB／500GB）、G3 Plusが329.99ドル（16GB／512GB）で、G3 Plusのほうが安価でした。EQ14はデュアル2.5GbEとUSB-Cを備え、ネットワーク重視のハブに向きます。G3 Plusは2.5GbEが1ポートですがRAMを32GBまで増やせます。ネットワークか、価格とメモリの余裕かで選んでください。
+- アイドル約8〜10Wと低いため常時稼働の費用は抑えられ、Notebookcheckは表面温度の低さと静かなファンを報告しています。PromptQuorumは連続運用していないため、長期耐久性のデータはありません。
+- 製造は中国です。Beelinkによれば米国・EU・英国への注文は現地倉庫から輸入手数料なしで発送されます。その他の地域は中国からの発送となり、関税や税がかかる場合があります。購入画面の総額を確認してください。
+- Beelink EQ14は静かですか。外付け電源は必要ですか。
+- Notebookcheckがテスト機を15cmの距離で測定した値は、アイドル23.5dB(A)、最大負荷24.4dB(A)で、ほとんど聞こえません。電源は本体内蔵で、電源ケーブルだけで使えます。PromptQuorumは測定していません。
+- Beelink EQ14とMini S13の違いは何ですか。
+- どちらもIntel N150と16GBのDDR4を搭載します。[iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13)を含む多くの情報ではMini S13はギガビットLANが1ポートで、Beelinkストアで販売中のEQ14は2.5GbEが2ポートです。販売店の表記が異なる場合もあるため確認してください。PromptQuorumはどちらもテストしていません。
+- Beelink EQ14の利用で個人情報保護の法令を考慮する必要はありますか。
+- 個人データを扱う場合は、個人情報保護の規則が適用されることがあります。Home Assistantとモデルを本体で動かせば、アドオンが外部に送信しない限り処理はネットワーク内にとどまります。対応を簡単にする助けにはなりますが、対応そのものの代わりにはなりません。
+- Beelink EQ14は小規模事業に向いていますか。
+- 軽い用途には向きます。ローカルの自動化ハブ、2.5GbE×2のネットワーク機器、分類や要約用の1B〜3Bモデルの実行などです。複数人で使う7Bアシスタントには力不足です。PromptQuorumは業務環境でのテストをしていません。
+- Beelink EQ14は、16GB DDR4（上限固定、増設経路なし）と、主流SKUでデュアル2.5GbEを備えたコンパクトなIntel N150ミニPCです。Home Assistantと小型の1B〜3Bローカルモデルを動かします。公式ストア表示価格は389ドル（16GB／500GB、比較価格479ドル、予約注文、2026-12-13確認）です。ローカルLLM専用マシンではなく、ネットワーク重視のハブです — PromptQuorumの評価はメーカー仕様と独立系レビューソースに基づき、総合8.4/10（実機のハンズオンテストではありません）。
+- Beelink EQ14（Intel N150、16GB DDR4、主流 SKU 配双 2.5GbE）是一款为本地优先智能家居打造的紧凑型迷你主机。Beelink 官方商店将 16 GB / 500 GB 版本标价为 $389（划线价 $479，预购；官方商店标价，核实于 2026-12-13；为美国标价，各地价格会有差异）。它可流畅运行 Home Assistant 和一个小型本地模型，但真正的优势在于两个 2.5GbE 以太网口——GMKtec G3 Plus 只有一个。本评测对照厂商和独立来源核实其规格，对本地 LLM 速度给出务实预期，并直接与 GMKtec G3 Plus 以及 Ry
+- Beelink EQ14 N150 评测 2026：官方商店标价（$389，预购）、评分卡、LAN 版本提醒，以及与 G3 Plus 的直接对比。配双 2.5GbE 的 Home Assistant 主机。
+- Beelink EQ14（2026）：Intel N150，16GB DDR4，双 2.5GbE，官方商店标价 $389（预购）。评分卡、配置建议，以及为什么它的胜负点是网络而非 AI。
+- **Beelink EQ14（Intel N150、16GB DDR4、双 2.5GbE）是一款紧凑型迷你主机，可流畅运行 Home Assistant 和一个 1B–3B 小型本地模型；Beelink 官方商店将 16 GB / 500 GB 版本标价为 $389（划线价 $479，预购；官方商店标价，核实于 2026-12-13）。** PromptQuorum 基于厂商规格和独立评测来源的评估：综合 8.4/10。它的亮点是双 2.5GbE 网络——在同类产品中罕见——但内存上限固定为 16 GB，没有升级路径，而且 Beelink 还出售外观几乎相同的双 1GbE 版本，购买前请务必确
+- 适合 Home Assistant 和网络用途，但 AI 方面有明确限制。Intel N150（4 核）、Intel UHD 核显以及 16GB 单通道 DDR4 能从容运行 Home Assistant、插件以及一个 1B–3B 小型本地模型。7B 模型能加载，但由于单通道 DDR4 带宽和缺少 AI 加速器而运行缓慢。它真正的亮点是双 2.5GbE 网络（主流 SKU 配备，也存在单独的双 1GbE 版本，购买前请核实），这让它成为强大的低功耗枢纽。官方商店将 16 GB / 500 GB 版本标价为 $389（划线价 $479，预购；核实于 2026-12-13）——它是网络优先之选，而
+- 官方商店标价 $389（划线价 $479，预购），16 GB / 500 GB，核实于 2026-12-13 — 网络优先的 Home Assistant 主机
+- 你希望 24/7 常开设备的空载功耗低（独立评测实测约 8–10W）
+- $389 官方商店标价（16GB/500GB，双 2.5GbE 版本）
+- 独立评测实测空载约 8–10W；绝对值低，但高于部分 N 系列小主机
+- 双 2.5GbE 加上称职的 Home Assistant 主机；性价比请对照当前官方商店标价（$389，预购）判断
+- EQ14 可流畅运行 Home Assistant 和一个 1B–3B 小型本地模型；官方商店标价 $389（16 GB / 500 GB，划线价 $479，预购，核实于 2026-12-13）
+- 中国制造——Beelink 表示美国、欧盟和英国订单从当地仓库发货，不收进口费用
+- **如果你想要一台高效的主机来运行 Home Assistant 加一个小型本地模型，并且看重真正的双以太网网络，就买 Beelink EQ14。** 官方商店标价 $389（划线价 $479，预购；核实于 2026-12-13），它是进入本地优先智能家居的起点——购买前请查看当前商品页并与 GMKtec G3 Plus 对比。不要指望它是快速的本地助手——搭配单通道 DDR4 的 Intel N150 处理 1B–3B 模型没问题，但更大的模型就会变慢，而且 16GB 的内存上限完全没有升级路径。\n\n**Beelink EQ14 并非因为搭载 N150 而成为最佳迷你主机——许多主机都用
+- **Beelink 官方商店目前只列出一种 EQ14 N150 配置：16GB 内存、500GB 固态硬盘、双 2.5GbE——没有 8GB 或 32GB 版本，且该平台的内存无法扩展至 16GB 以上。** 以下价格为官方商店的美元标价（核实于 2026-12-13；为美国标价，各地价格会有差异）；第三方零售商（如 Amazon）的价格未经核实，可能不同——购买前请务必确认当前商品页和 LAN 版本。
+- Beelink 官方商店目前将 16GB/500GB 版本标价为 $389（划线价 $479），状态为预购（Pre-order）（核实于 2026-12-13）。第三方零售商（如 Amazon）的价格未经核实，可能不同——请查看当前商品页。
+- **两者都使用 Intel N150——取舍在于网络、内存上限和价格；官方商店标价见下表。**
+- **以下为厂商规格，并与 Beelink 官方页面和独立评测核对。** 内存为单通道 DDR4，上限 16GB，对 AI 任务是实打实的限制且无法升级。不同版本的 EQ14 在存储和网口硬件上有差异，请核对具体商品页。
+- 官方商店版本为 500GB M.2 SATA III SSD；2× M.2 2280 插槽；合计最高 8TB
+- 基础约 6W；功耗上限 20–25W；评测实测空载约 8–10W
+- $389 官方商店标价（划线价 $479，预购；核实于 2026-12-13——价格波动，购买前请核实）
+- **三个外部来源对 EQ14 做了实测或拆解；PromptQuorum 未测试过。** 各版本不同：Notebookcheck 的样机是两个千兆网口，而非 2.5GbE。
+- Notebookcheck / SmartZone
+- 空载 23.5 dB(A)，满载 24.4 dB(A)
+- 随机硬盘为 SATA，连续读写约 500MB/s；插槽也支持 NVMe 硬盘。
+- 评测原文：[Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html)、[SmartZone（德语）](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/)、[Hostbor（英语）](https://hostbor.com/beelink-eq14-review/)。
+- **Home Assistant 服务器通常全年 8,760 小时运行，因此空载功耗是实实在在的选购标准。** 独立评测实测 EQ14 空载约 8–10W：Notebookcheck 为 7.9–9.1W，SmartZone 为 8–10W。绝对值不高，不过 Notebookcheck 认为对 N 系列芯片来说高于预期。
+- 按 $0.25–0.35/kWh 计算约 $20–28（因地区和电价而异）
+- 计算方式：9W × 24 小时 × 365 天 ÷ 1000 = 78.8 kWh/年。再乘以你当地的电价；上面的单价仅为示意。
+- 负载下功耗更高：Notebookcheck 实测平均约 21W，最高约 32W。
+- 以官方商店标价 $389（划线价 $479，预订）获得一台能胜任 Home Assistant 与网络中枢的设备
+- 适合 24/7 运行的低功耗：独立实测空载约 8–10W
+- **价格每周都在变动——请查看实时价格，而非相信一个固定数字。** 价格核实日期：2026-12-13（Beelink 官方商店标价）。列出的配置：16GB 内存 / 500GB 固态硬盘，双 2.5GbE——官方商店唯一的配置，状态为预购。
+- 16GB / 500GB 双 2.5GbE 为 $389（预购，核实于 2026-12-13）
+- $479 为划线参考价——仅为参考，并非保证的市场价
+- $389 是 Beelink 官方商店的标价（划线价 $479）。第三方零售商（如 Amazon）的价格未经核实，可能不同——请查看当前商品页。
+- 配送与供货：Beelink 表示美国、欧盟和英国订单从当地仓库发货且不收进口费用，其他地区从中国发货。2026-12-13 时各插头选项均标为预订。
+- **在约 $330–390 的标价区间，EQ14 与 GMKtec G3 Plus 是两款 N150 之选。价位更高时，取舍就不同了。**
+- **需要双以太网或 USB-C →** Beelink EQ14（本页；官方商店标价 $389，预购）。
+- **需要可升级内存 →** [GMKtec G3 Plus](/zh/smart-home/gmktec-g3-plus-local-ai-review)——同款 N150，最高 32GB（2026-12-13 官方商店：16GB / 512GB 为 $329.99，划线价 $439.99；请确认库存）。
+- **想要更快的本地 7B AI →** [Beelink SER8](/zh/smart-home/beelink-ser8-local-ai-review)——Ryzen 7 8845HS；2026-10-25 官方商店 24GB DDR5 / 1TB 标价 $799（划线价 $959），AI 速度明显提升。
+- Beelink 官方商店将 16GB / 500GB 双 2.5GbE 版本标价为 $389（划线价 $479），状态为预购（Pre-order）（核实于 2026-12-13）。这是该店列出的唯一配置。第三方零售商（如 Amazon）的价格未经核实，可能不同——购买前请查看当前商品页。以上为美国标价，各地价格会有差异。
+- 独立评测实测空载约 8–10W；Notebookcheck 测得负载下平均约 21W、最高约 32W。按 9W 全年运行，约耗电 79 kWh。
+- 两者都是 Intel N150。2026-12-13 官方商店中 EQ14 标价 $389（16GB / 500GB），G3 Plus 为 $329.99（16GB / 512GB），G3 Plus 更便宜。EQ14 有双 2.5GbE 和 USB-C，适合以网络为重的中枢；G3 Plus 只有一个 2.5GbE 网口，但内存可扩到 32GB。按你更看重网络还是价格与内存余量来选。
+- 空载约 8–10W，长期开机花费不高，Notebookcheck 还报告机身表面温度低、风扇安静。PromptQuorum 未长期连续运行过，因此没有耐久性数据。
+- 它在中国制造。Beelink 表示发往美国、欧盟和英国的订单从当地仓库发货且不收进口费用；其他地区从中国发货，可能需缴纳关税或税费。请以结算总额为准。
+- Beelink EQ14 安静吗？需要外置电源适配器吗？
+- Notebookcheck 在 15 厘米处实测其样机空载 23.5 dB(A)、满载 24.4 dB(A)，几乎听不到。电源内置于机身，只需一根电源线。PromptQuorum 未做过测量。
+- Beelink EQ14 和 Mini S13 有什么区别？
+- 两者都使用 Intel N150 和 16GB DDR4。包括 [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13) 在内的多数资料显示 Mini S13 只有一个千兆网口，而 Beelink 商店在售的 EQ14 有两个 2.5GbE 网口。部分零售页面说法不同，请核对。PromptQuorum 两款都未测试。
+- 使用 Beelink EQ14 需要考虑数据保护法规吗？
+- 如果处理个人数据，数据保护规则可能适用。在本机运行 Home Assistant 和模型，只要没有插件向外发送数据，处理过程就留在你的网络内。这能简化合规工作，但不能替代合规。
+- 适合轻量任务：本地自动化中枢、带两个 2.5GbE 网口的网络设备，或运行 1B–3B 模型做分类和摘要。要给多人用 7B 助手则性能不足。PromptQuorum 未在企业环境中测试过。
+- Beelink EQ14 是一款紧凑型 Intel N150 迷你主机，配 16GB DDR4（上限固定，无升级路径）和主流 SKU 配备的双 2.5GbE。可运行 Home Assistant 和一个 1B–3B 小型本地模型；官方商店标价 $389（16GB/500GB，划线价 $479，预购，核实于 2026-12-13）。这是一台网络优先的枢纽主机，而非本地 LLM 机器——PromptQuorum 基于厂商规格和独立评测来源的评估，综合评分 8.4/10，并非对实体样机的动手测试。
+- Beelink EQ14(Intel N150, 16GB DDR4, 주류 SKU 기준 듀얼 2.5GbE)는 로컬 우선 스마트홈을 위해 설계된 소형 미니 PC입니다. Beelink 공식 스토어는 16GB/500GB 구성을 $389(취소선 가격 $479, 예약 주문, 공식 스토어 표시 가격, 2026-12-13 확인, 미국 가격이므로 국내 가격은 다를 수 있음)로 표시합니다. Home Assistant와 소형 로컬 모델을 잘 구동하지만, 진짜 강점은 GMKtec G3 Plus가 포트 하나인 데 비해 2.5GbE 이더넷 포트 두 개를 제공한
+- Beelink EQ14 N150 리뷰 2026: 공식 스토어 가격($389, 예약 주문), 점수표, LAN 버전 주의사항, G3 Plus 비교. 듀얼 2.5GbE Home Assistant 박스.
+- Beelink EQ14(2026): Intel N150, 16GB DDR4, 듀얼 2.5GbE, 공식 스토어 표시 가격 $389(예약 주문). 평가 점수표, 구성 선택 가이드, 그리고 AI가 아니라 네트워킹이 구매 이유인 까닭.
+- **Beelink EQ14(Intel N150, 16GB DDR4, 듀얼 2.5GbE)는 Home Assistant와 소형 1B–3B 로컬 모델을 잘 구동하는 소형 미니 PC이며, Beelink 공식 스토어는 16GB/500GB 구성을 $389(취소선 가격 $479, 예약 주문, 공식 스토어 표시 가격, 2026-12-13 확인)로 표시합니다.** PromptQuorum의 평가는 제조사 사양과 독립 리뷰 출처를 근거로 하며, 종합 8.4/10점입니다. 이 제품의 강점은 이 등급에서는 드문 듀얼 2.5GbE 네트워킹이지만, RAM은 
+- 네트워킹과 Home Assistant에는 적합하지만 AI에는 실질적인 한계가 있습니다. Intel N150(4코어), Intel UHD 그래픽, 16GB 싱글 채널 DDR4는 Home Assistant, 애드온, 소형 1B–3B 로컬 모델을 무리 없이 구동합니다. 7B 모델은 로드는 되지만 싱글 채널 DDR4 대역폭과 AI 가속기 부재로 인해 느리게 동작합니다. 진짜 강점은 듀얼 2.5GbE 네트워킹(주류 SKU 기준 — 별도의 듀얼 1GbE 버전도 존재하므로 구매 전 확인 필요)으로, 강력한 저전력 허브가 됩니다. 공식 스토어는 
+- 공식 스토어 표시 가격 $389(취소선 가격 $479, 예약 주문), 16GB/500GB 기준, 2026-12-13 확인 — 네트워킹 중심 Home Assistant 박스
+- 24시간 켜 두는 기기의 낮은 유휴 전력을 원한다(외부 리뷰 측정 약 8–10W)
+- $389 공식 스토어 표시 가격 (16GB/500GB, 듀얼 2.5GbE SKU)
+- 외부 리뷰 측정 유휴 약 8–10W. 절대값은 낮지만 일부 N 시리즈 기기보다 높음
+- 듀얼 2.5GbE와 유능한 Home Assistant 허브를 갖췄으며, 가치는 현재 공식 스토어 표시 가격($389, 예약 주문)과 비교해 판단하십시오
+- EQ14는 Home Assistant와 소형 1B–3B 로컬 모델을 잘 구동하며, 공식 스토어 표시 가격은 $389입니다(16GB/500GB, 취소선 가격 $479, 예약 주문, 2026-12-13 확인)
+- 중국 생산 — Beelink에 따르면 미국, EU, 영국 주문은 현지 창고에서 수입 수수료 없이 발송
+- **Home Assistant와 소형 로컬 모델을 구동할 효율적인 장비를 원하고 실제 듀얼 이더넷 네트워킹을 중시한다면 Beelink EQ14를 구매하십시오.** 공식 스토어 표시 가격 $389(취소선 가격 $479, 예약 주문, 2026-12-13 확인)로 로컬 우선 스마트홈에 입문하는 시작점입니다 — 구매 전 현재 목록을 확인하고 GMKtec G3 Plus와 비교하십시오. 빠른 로컬 어시스턴트를 기대하고 구매하지는 마십시오 — 싱글 채널 DDR4를 쓰는 Intel N150은 1B–3B 모델에는 적합하지만 그보다 큰 모델에서는 느
+- **Beelink 공식 스토어는 현재 EQ14 N150을 한 가지 구성으로만 판매합니다: 16GB RAM, 500GB SSD, 듀얼 2.5GbE — 8GB나 32GB SKU는 없으며, 이 플랫폼에서는 RAM을 16GB 이상으로 확장할 수 없습니다.** 아래 가격은 공식 스토어의 표시 가격(미국 달러, 2026-12-13 확인)이며 미국 가격이므로 국내 가격은 다를 수 있습니다. 외부 판매처(예: Amazon)의 가격은 확인하지 않았으며 다를 수 있으므로, 구매 전 항상 현재 목록과 LAN 버전을 확인하십시오.
+- Beelink 공식 스토어는 현재 16GB/500GB SKU를 $389(취소선 가격 $479)로 표시하며 예약 주문(Pre-order) 상태입니다(2026-12-13 확인). 외부 판매처(예: Amazon)의 가격은 확인하지 않았으며 다를 수 있으므로 현재 목록을 확인하십시오.
+- **두 제품 모두 Intel N150입니다. 네트워크, RAM 상한, 가격이 선택 기준이며 공식 스토어 표시 가격은 아래 표에 있습니다.**
+- **아래는 제조사 사양이며 Beelink 공식 페이지와 외부 리뷰로 확인했습니다.** RAM은 싱글 채널 DDR4이고 16GB가 상한이라 AI 작업에서 실제 제약이 되며 업그레이드할 수 없습니다. 저장장치와 LAN 구성은 EQ14 버전마다 다르니 판매 페이지를 확인하세요.
+- 공식 스토어 모델은 500GB M.2 SATA III SSD, M.2 2280 슬롯 2개, 합계 최대 8TB
+- 기본 약 6W, 전력 한도 20–25W, 외부 리뷰 측정 유휴 약 8–10W
+- 본체 내장 — 전원 케이블만 있으면 됨(외부 리뷰 기준)
+- $389 공식 스토어 표시 가격(취소선 가격 $479, 예약 주문, 2026-12-13 확인 — 변동 가능, 구매 전 확인 필요)
+- **외부 매체 세 곳이 EQ14를 측정하거나 분해했으며 PromptQuorum은 테스트하지 않았습니다.** 버전마다 다르며 Notebookcheck의 기기는 2.5GbE가 아닌 기가비트 포트 2개였습니다.
+- Notebookcheck / SmartZone
+- 유휴 23.5dB(A), 최대 부하 24.4dB(A)
+- 기본 드라이브는 SATA라 순차 속도는 약 500MB/s입니다. 슬롯은 NVMe 드라이브도 지원합니다.
+- 리뷰 원문: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone(독일어)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor(영어)](https://hostbor.com/beelink-eq14-review/).
+- **Home Assistant 서버는 보통 1년 8,760시간 내내 켜져 있어 유휴 전력은 실제 구매 기준입니다.** 외부 리뷰에서는 유휴 약 8–10W가 측정되었습니다. Notebookcheck는 7.9–9.1W, SmartZone은 8–10W였습니다. 절대값은 낮지만 Notebookcheck는 N 시리즈 칩치고는 예상보다 높다고 평가했습니다.
+- $0.25–0.35/kWh 기준 약 $20–28(지역과 요금제에 따라 다름)
+- 계산식: 9W × 24시간 × 365일 ÷ 1000 = 78.8kWh/년. 현지 전기 요금을 곱하세요. 위 단가는 참고용입니다.
+- 부하 시에는 더 높아집니다. Notebookcheck 측정은 평균 약 21W, 최대 약 32W였습니다.
+- 공식 스토어 표시 가격 $389(정가 $479, 예약 주문)에 Home Assistant와 네트워크 허브 역할을 충분히 수행
+- 24시간 운용에 적합한 저전력: 외부 측정 유휴 약 8–10W
+- 전원 공급 장치가 본체에 내장되어 외장 어댑터가 없음
+- **가격은 주마다 변동하므로 고정된 수치를 믿기보다 실시간 가격을 확인하십시오.** 가격 확인일: 2026-12-13(Beelink 공식 스토어 표시 가격). 표시된 구성: 16GB RAM / 500GB SSD, 듀얼 2.5GbE — 공식 스토어의 유일한 구성이며 예약 주문 상태입니다.
+- 16GB/500GB, 듀얼 2.5GbE 기준 $389(예약 주문, 2026-12-13 확인)
+- $479가 취소선 참고 가격으로 표시됨 — 참고용일 뿐 실제 시장 가격을 보장하지 않음
+- $389는 Beelink 공식 스토어의 표시 가격입니다(취소선 가격 $479). 외부 판매처(예: Amazon)의 가격은 확인하지 않았으며 다를 수 있으므로 현재 목록을 확인하십시오.
+- 배송 및 재고: Beelink에 따르면 미국, EU, 영국 주문은 현지 창고에서 수입 수수료 없이 발송되고 그 외 지역은 중국에서 발송됩니다. 2026-12-13 기준 전원 플러그 옵션은 모두 예약 주문으로 표시되었습니다.
+- **표시 가격 약 $330–390 구간에서는 EQ14와 GMKtec G3 Plus가 N150 선택지입니다. 그 이상에서는 판단이 달라집니다.**
+- **듀얼 이더넷이나 USB-C가 필요하다면 →** Beelink EQ14(이 페이지, 공식 스토어 표시 가격 $389, 예약 주문).
+- **RAM 업그레이드가 필요하다면 →** [GMKtec G3 Plus](/ko/smart-home/gmktec-g3-plus-local-ai-review) — 같은 N150, 최대 32GB(2026-12-13 공식 스토어: 16GB/512GB $329.99, 정가 $439.99. 재고 확인 필요).
+- **더 빠른 로컬 7B AI를 원한다면 →** [Beelink SER8](/ko/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS. 2026-10-25 공식 스토어에서 24GB DDR5 / 1TB는 $799(정가 $959)였고 AI 속도가 확실히 올라갑니다.
+- Beelink 공식 스토어는 16GB/500GB 듀얼 2.5GbE 구성을 $389(취소선 가격 $479)로 표시하며 예약 주문(Pre-order) 상태입니다(2026-12-13 확인). 해당 스토어에 표시된 유일한 구성입니다. 외부 판매처(예: Amazon)의 가격은 확인하지 않았으며 다를 수 있으므로 구매 전 현재 목록을 확인하십시오. 미국 표시 가격이므로 국내 가격은 다를 수 있습니다.
+- 외부 리뷰 측정은 유휴 약 8–10W이며 Notebookcheck의 부하 측정은 평균 약 21W, 최대 약 32W입니다. 9W로 1년 내내 켜 두면 약 79kWh입니다.
+- 두 제품 모두 Intel N150입니다. 2026-12-13 공식 스토어에서 EQ14는 $389(16GB/500GB), G3 Plus는 $329.99(16GB/512GB)로 G3 Plus가 더 저렴했습니다. EQ14는 듀얼 2.5GbE와 USB-C가 있어 네트워크 중심 허브에 맞고, G3 Plus는 2.5GbE가 1개지만 RAM을 32GB까지 늘릴 수 있습니다. 네트워크와 가격·메모리 여유 중 무엇이 중요한지로 고르세요.
+- 유휴 약 8–10W라 상시 가동 비용이 낮고, Notebookcheck는 낮은 표면 온도와 조용한 팬을 보고했습니다. PromptQuorum은 연속 가동해 본 적이 없어 장기 내구성 데이터는 없습니다.
+- 중국에서 생산됩니다. Beelink에 따르면 미국, EU, 영국 주문은 현지 창고에서 수입 수수료 없이 발송되고, 다른 지역은 중국에서 발송되어 관세나 세금이 붙을 수 있습니다. 결제 총액을 확인하세요.
+- Beelink EQ14는 조용한가요? 외장 전원 어댑터가 필요한가요?
+- Notebookcheck가 테스트 기기를 15cm 거리에서 측정한 값은 유휴 23.5dB(A), 최대 부하 24.4dB(A)로 거의 들리지 않습니다. 전원 공급 장치가 내장되어 전원 케이블만 있으면 됩니다. PromptQuorum은 측정하지 않았습니다.
+- Beelink EQ14와 Mini S13의 차이는 무엇인가요?
+- 둘 다 Intel N150과 16GB DDR4를 씁니다. [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13)을 포함한 대부분의 자료는 Mini S13이 기가비트 포트 1개라고 하고, Beelink 스토어의 EQ14는 2.5GbE 포트 2개입니다. 판매처 표기가 다를 수 있으니 확인하세요. PromptQuorum은 두 제품 모두 테스트하지 않았습니다.
+- Beelink EQ14를 사용할 때 개인정보 보호법을 고려해야 하나요?
+- 개인정보를 처리한다면 보호 규정이 적용될 수 있습니다. Home Assistant와 모델을 기기에서 실행하면 애드온이 외부로 데이터를 보내지 않는 한 처리는 내 네트워크에 머뭅니다. 준수 작업을 단순화할 수는 있지만 대신해 주지는 않습니다.
+- Beelink EQ14는 소규모 사업장에 적합한가요?
+- 가벼운 작업에는 적합합니다. 로컬 자동화 허브, 2.5GbE 포트 2개를 갖춘 네트워크 기기, 분류·요약용 1B–3B 모델 실행 등입니다. 여러 사용자를 위한 7B 어시스턴트에는 부족합니다. PromptQuorum은 업무 환경에서 테스트하지 않았습니다.
+- Beelink EQ14는 16GB DDR4(고정, 업그레이드 경로 없음)와 주류 SKU 기준 듀얼 2.5GbE를 갖춘 소형 Intel N150 미니 PC입니다. Home Assistant와 소형 1B–3B 로컬 모델을 구동하며, 공식 스토어 표시 가격은 $389입니다(16GB/500GB, 취소선 가격 $479, 예약 주문, 2026-12-13 확인). 로컬 LLM 머신이 아니라 네트워킹 중심 허브이며 — PromptQuorum의 평가는 제조사 사양과 독립 리뷰 출처를 근거로 종합 8.4/10점을 매겼으며, 실물 장비를 직접 테스트한
+- O Beelink EQ14 (Intel N150, 16 GB DDR4, dois 2.5GbE na SKU principal) é um mini PC compacto feito para uma casa inteligente com IA local. A loja oficial da Beelink lista a configuração de 16 GB / 500 GB por US$ 389 (preço riscado de US$ 479, pré-venda; preço de tabela da loja oficial, conferido em 2
+- Análise Beelink EQ14 2026: preço de tabela oficial (US$ 389, pré-venda), scorecard, aviso da variante de rede, vs G3 Plus. Hub Home Assistant, dois 2.5GbE.
+- Beelink EQ14 (2026): Intel N150, 16 GB DDR4, dois 2.5GbE, US$ 389 preço de tabela oficial (pré-venda). Scorecard, escolha de configuração e por que a rede — não a IA — é o motivo para comprar.
+- **O Beelink EQ14 (Intel N150, 16 GB DDR4, dois 2.5GbE) é um mini PC compacto que roda bem o Home Assistant e um modelo local pequeno de 1B–3B; a loja oficial da Beelink lista a configuração de 16 GB / 500 GB por US$ 389 (preço riscado de US$ 479, pré-venda; preço de tabela da loja oficial, conferido
+- Sim para Home Assistant e rede, com limites reais para IA. O Intel N150 (4 núcleos), os gráficos Intel UHD e 16 GB de DDR4 de canal único rodam o Home Assistant, os complementos e um modelo local pequeno de 1B–3B com folga. Um modelo 7B carrega, mas roda devagar por causa da banda da DDR4 de canal ú
+- Preço de tabela oficial US$ 389 (preço riscado de US$ 479, pré-venda) para 16 GB / 500 GB, conferido em 2026-12-13 — hub para Home Assistant focado em rede
+- Você quer baixo consumo em repouso num equipamento ligado 24/7 (testadores independentes mediram cerca de 8–10 W)
+- US$ 389 preço de tabela oficial (16GB/500GB, SKU dual 2.5GbE)
+- Cerca de 8–10 W em repouso segundo testadores; baixo em termos absolutos, acima de alguns série N
+- Rede dupla 2.5GbE mais um hub capaz de Home Assistant; avalie o valor frente ao preço de tabela oficial atual (US$ 389, pré-venda)
+- O EQ14 roda bem o Home Assistant e um modelo local pequeno de 1B–3B ; preço de tabela oficial da loja US$ 389 (16 GB / 500 GB, preço riscado de US$ 479, pré-venda, conferido em 2026-12-13)
+- Fabricado na China — segundo a Beelink, pedidos dos EUA, UE e Reino Unido saem de armazéns locais sem taxas de importação
+- **Compre o Beelink EQ14 se você quer uma caixa eficiente para rodar o Home Assistant mais um modelo local pequeno, e valoriza rede dupla de verdade.** É uma porta de entrada para uma casa inteligente local ao preço de tabela oficial de US$ 389 (preço riscado de US$ 479, pré-venda; conferido em 2026-
+- US$ 389 preço de tabela oficial
+- **A loja oficial da Beelink lista atualmente o EQ14 N150 em uma única configuração: 16 GB de RAM, 500 GB SSD, dual 2.5GbE — não existe SKU de 8 GB ou 32 GB, e a RAM não pode ser expandida além de 16 GB nessa plataforma.** Os preços abaixo são preços de tabela da loja oficial em dólares americanos (c
+- US$ 389 (preço riscado de US$ 479), pré-venda
+- A loja oficial da Beelink lista atualmente a SKU de 16 GB/500 GB por US$ 389 (preço riscado de US$ 479) com o status de pré-venda (Pre-order), conferido em 2026-12-13. Preços de revendedores terceiros (por exemplo, Amazon) não foram verificados e podem diferir — confira o anúncio atual.
+- US$ 389 preço de tabela oficial
+- **Ambos usam o mesmo Intel N150 — a decisão fica entre rede, limite de RAM e preço; os preços de tabela oficiais estão na tabela abaixo.**
+- US$ 329,99 (16 GB / 512 GB)
+- G3 Plus no preço de tabela
+- **Especificações do fabricante, conferidas com a página oficial da Beelink e testes independentes.** A RAM é DDR4 em canal único, limitada a 16 GB — uma restrição real para IA, sem caminho de upgrade. Armazenamento e rede variam conforme a versão do EQ14, então confira o anúncio exato.
+- SSD M.2 SATA III de 500 GB na loja oficial; 2× M.2 2280; até 8 TB no total
+- ~6 W base; limites de potência de 20–25 W; cerca de 8–10 W em repouso segundo testadores
+- Embutida no gabinete — basta um cabo de energia (segundo testadores)
+- US$ 389 preço de tabela oficial da loja (preço riscado de US$ 479, pré-venda; conferido em 2026-12-13 — volátil, confirme antes de comprar)
+- O que testadores independentes mediram
+- **Três fontes externas mediram ou abriram um EQ14; o PromptQuorum não testou nenhum.** As versões variam: a unidade do Notebookcheck tinha duas portas Gigabit, não 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W em média, ~32 W no máximo
+- 23,5 dB(A) repouso, 24,4 dB(A) carga máx.
+- M.2 SATA III, cerca de 500 MB/s
+- O disco incluído é SATA, cerca de 500 MB/s sequenciais; os slots também aceitam discos NVMe.
+- Os testes: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone (alemão)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor (inglês)](https://hostbor.com/beelink-eq14-review/).
+- **Um servidor Home Assistant costuma rodar as 8.760 horas do ano, então o consumo em repouso é um critério de compra real.** Testadores independentes mediram cerca de 8–10 W em repouso: Notebookcheck 7,9–9,1 W e SmartZone 8–10 W. É pouco em termos absolutos, embora o Notebookcheck tenha considerado 
+- EQ14, quase sempre em repouso (~9 W média)
+- ~R$ 59–79 a R$ 0,75–1,00/kWh (varia por região e tarifa)
+- Sem medição pelo mesmo método
+- Mini PC Ryzen (classe SER8)
+- O cálculo: 9 W × 24 horas × 365 dias ÷ 1000 = 78,8 kWh/ano. Multiplique pelo seu preço de energia; as tarifas acima são apenas ilustrativas.
+- Sob carga o consumo sobe: o Notebookcheck mediu cerca de 21 W em média e 32 W no máximo.
+- Um hub capaz para Home Assistant e rede pelo preço de tabela oficial de US$ 389 (preço riscado US$ 479, pré-venda)
+- Econômico para uso 24/7: cerca de 8–10 W em repouso em medições independentes
+- Fonte embutida no gabinete, sem adaptador externo
+- **Os preços mudam de semana para semana — confira o preço ao vivo em vez de confiar num valor fixo.** Preço conferido em: 2026-12-13 (preço de tabela da loja oficial da Beelink, em dólares). Configuração listada: 16 GB de RAM / 500 GB SSD, dual 2.5GbE — a única configuração da loja oficial, com o st
+- US$ 389 para 16 GB / 500 GB, dual 2.5GbE (pré-venda, conferido em 2026-12-13)
+- US$ 479 exibido como preço de referência riscado — uma referência, não um preço de mercado garantido
+- US$ 389 é o preço de tabela da própria loja oficial da Beelink (preço riscado de US$ 479). Preços de revendedores terceiros (por exemplo, Amazon) não foram verificados e podem diferir — confira o anúncio atual.
+- Envio e disponibilidade: a Beelink informa que pedidos dos EUA, UE e Reino Unido saem de armazéns locais sem taxas de importação; outras regiões recebem da China, onde podem incidir impostos como os do Brasil. As opções de plugue estavam como pré-venda em 2026-12-13.
+- US$ 389 preço de tabela oficial
+- **Na faixa de cerca de US$ 330–390 de preço de tabela, o EQ14 e o GMKtec G3 Plus são duas opções N150. Acima disso, a decisão muda.**
+- **Precisa de Ethernet dupla ou USB-C →** o Beelink EQ14 (esta página; preço de tabela oficial de US$ 389, pré-venda).
+- **Precisa de RAM expansível →** [GMKtec G3 Plus](/pt/smart-home/gmktec-g3-plus-local-ai-review) — a mesma CPU N150, até 32 GB (loja oficial em 2026-12-13: US$ 329,99 por 16 GB / 512 GB, preço riscado US$ 439,99; confira o estoque).
+- **Quer IA local 7B rápida →** [Beelink SER8](/pt/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS; a loja oficial listava em 2026-10-25 a versão 24 GB DDR5 / 1 TB por US$ 799 (preço riscado US$ 959), um salto real em velocidade de IA.
+- A loja oficial da Beelink lista a configuração de 16 GB / 500 GB com dual 2.5GbE por US$ 389 (preço riscado de US$ 479) e a marca como pré-venda (Pre-order), conferido em 2026-12-13. É a única configuração listada lá. Preços de revendedores terceiros (por exemplo, Amazon) não foram verificados e pod
+- Testadores independentes mediram cerca de 8–10 W em repouso; o Notebookcheck registrou cerca de 21 W em média e 32 W no máximo sob carga. A 9 W o ano inteiro são cerca de 79 kWh.
+- Ambos usam o Intel N150. Em 2026-12-13 as lojas oficiais listavam o EQ14 por US$ 389 (16 GB / 500 GB) e o G3 Plus por US$ 329,99 (16 GB / 512 GB), ou seja, o G3 Plus estava mais barato. O EQ14 tem 2.5GbE duplo e porta USB-C, bom para um hub voltado à rede; o G3 Plus tem uma porta 2.5GbE, mas aceita 
+- O baixo consumo em repouso, cerca de 8–10 W, torna barato mantê-lo ligado, e o Notebookcheck relatou temperaturas de superfície baixas e ventoinha silenciosa. Não há dados de durabilidade de longo prazo, pois o PromptQuorum não manteve um em operação contínua.
+- É fabricado na China. A Beelink informa que pedidos para EUA, UE e Reino Unido saem de armazéns locais sem taxas de importação; outras regiões, como o Brasil, recebem da China e podem pagar impostos. Confira o total na finalização da compra.
+- O Beelink EQ14 é silencioso e precisa de fonte externa?
+- Na unidade testada, o Notebookcheck mediu a 15 cm 23,5 dB(A) em repouso e 24,4 dB(A) em carga máxima, quase inaudível. A fonte fica dentro do gabinete: basta um cabo de energia. O PromptQuorum não fez essa medição.
+- Beelink EQ14 ou Mini S13: qual a diferença?
+- Ambos usam o Intel N150 com 16 GB de DDR4. A maioria das fichas, incluindo o [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), indica uma única porta Gigabit no Mini S13, enquanto o EQ14 da loja Beelink tem duas portas 2.5GbE. Alguns anúncios divergem, então confira. O PromptQuorum não testou
+- Preciso considerar a LGPD ao usar o Beelink EQ14?
+- Se você trata dados pessoais, a LGPD pode se aplicar. Rodando o Home Assistant e o modelo no próprio aparelho, o tratamento fica na sua rede, a menos que um complemento envie dados para fora. Isso pode simplificar a adequação, mas não a substitui.
+- O Beelink EQ14 serve para uma pequena empresa?
+- Para tarefas leves: hub local de automação, equipamento de rede com duas portas 2.5GbE ou um modelo 1B–3B para classificar e resumir. É fraco demais para um assistente 7B com vários usuários. O PromptQuorum não o testou em empresa.
+- O Beelink EQ14 é um mini PC compacto com Intel N150 e 16 GB de DDR4 (teto rígido, sem upgrade) e dual 2.5GbE na SKU principal. Ele roda o Home Assistant e um modelo local pequeno de 1B–3B ; o preço de tabela oficial da loja é US$ 389 (16 GB/500 GB, preço riscado de US$ 479, pré-venda, conferido em 2
+- يُعد Beelink EQ14 (بمعالج Intel N150، و16 GB من ذاكرة DDR4، ومنفذي 2.5GbE مزدوجين في الإصدار الرئيسي) حاسوبًا صغيرًا مدمجًا مصمَّمًا لمنزل ذكي يعتمد على المعالجة المحلية أولًا. يُدرج متجر Beelink الرسمي إصدار 16 GB / 500 GB بسعر $389 (السعر المشطوب $479، طلب مسبق؛ سعر القائمة في المتجر الرسمي، مُتحق
+- مراجعة Beelink EQ14 N150 2026: سعر القائمة الرسمي ($389، طلب مسبق)، بطاقة تقييم، تحذير إصدار الشبكة، مقارنة مع G3 Plus. Home Assistant بمنفذي 2.5GbE.
+- Beelink EQ14 (2026): Intel N150، و16 GB DDR4، ومنفذا 2.5GbE مزدوجان، بسعر قائمة رسمي $389 (طلب مسبق). بطاقة تقييم، واختيارات التكوين، ولماذا شبكته — لا ذكاؤه الاصطناعي — هي سبب شرائه.
+- **يُعد Beelink EQ14 (بمعالج Intel N150، و16 GB DDR4، ومنفذي 2.5GbE مزدوجين) حاسوبًا صغيرًا مدمجًا يُشغّل Home Assistant ونموذجًا محليًا صغيرًا من فئة 1B–3B بشكل جيد؛ ويُدرج متجر Beelink الرسمي إصدار 16 GB / 500 GB بسعر $389 (السعر المشطوب $479، طلب مسبق؛ سعر القائمة في المتجر الرسمي، مُتحقَّق منه بت
+- نعم لـ Home Assistant والشبكة، مع حدود حقيقية للذكاء الاصطناعي. يُشغّل معالج Intel N150 (4 أنوية)، ورسوميات Intel UHD، و16 GB من ذاكرة DDR4 أحادية القناة، كلًّا من Home Assistant والإضافات ونموذجًا محليًا صغيرًا من فئة 1B–3B بأريحية. أما نموذج 7B فيُحمَّل لكنه يعمل ببطء بسبب عرض نطاق DDR4 أحادية الق
+- سعر القائمة الرسمي $389 (السعر المشطوب $479، طلب مسبق) لإصدار 16 GB / 500 GB، مُتحقَّق منه بتاريخ 2026-12-13 — حاسوب Home Assistant يُقدِّم الشبكة أولًا
+- تريد استهلاكًا منخفضًا في الخمول لجهاز يعمل 24/7 (قاس مراجعون مستقلون نحو 8–10 W)
+- $389 سعر القائمة الرسمي (16GB/500GB, dual 2.5GbE SKU)
+- نحو 8–10 W في الخمول وفق مراجعين مستقلين؛ منخفض مطلقًا لكنه أعلى من بعض أجهزة الفئة N
+- منفذا 2.5GbE مزدوجان ومحور Home Assistant قادر؛ قيِّم القيمة قياسًا إلى سعر القائمة الرسمي الحالي ($389، طلب مسبق)
+- يُشغّل EQ14 كلًّا من Home Assistant ونموذج محلي صغير من فئة 1B–3B بشكل جيد؛ سعر القائمة الرسمي في المتجر $389 (إصدار 16 GB / 500 GB، السعر المشطوب $479، طلب مسبق، مُتحقَّق منه بتاريخ 2026-12-13)
+- صُنع في الصين — وفق Beelink تُشحن طلبات أمريكا والاتحاد الأوروبي وبريطانيا من مستودعات محلية دون رسوم استيراد
+- **اشترِ Beelink EQ14 إذا أردت جهازًا فعّالًا لتشغيل Home Assistant مع نموذج محلي صغير، وكنت تقدِّر شبكة إيثرنت مزدوجة حقيقية.** إنه نقطة دخول إلى منزل ذكي يعتمد على المعالجة المحلية أولًا بسعر القائمة الرسمي $389 (السعر المشطوب $479، طلب مسبق؛ مُتحقَّق منه بتاريخ 2026-12-13) — راجع القائمة الحالية و
+- **يُدرج متجر Beelink الرسمي حاليًا جهاز EQ14 N150 بتكوين واحد فقط: ذاكرة 16 GB، وقرص SSD بسعة 500 GB، ومنفذا 2.5GbE مزدوجان — لا يوجد إصدار بـ 8 GB أو 32 GB، ولا يمكن توسيع الذاكرة إلى ما بعد 16 GB على هذه المنصة.** الأسعار أدناه هي أسعار القائمة في المتجر الرسمي بالدولار الأمريكي (مُتحقَّق منها بتا
+- $389 (السعر المشطوب $479)، طلب مسبق
+- يُدرج متجر Beelink الرسمي حاليًا إصدار 16 GB/500 GB بسعر $389 (السعر المشطوب $479) بحالة الطلب المسبق (Pre-order)، مُتحقَّق منه بتاريخ 2026-12-13. أسعار تجار التجزئة الآخرين (مثل Amazon) لم يُتحقَّق منها وقد تختلف — راجع القائمة الحالية.
+- **كلاهما يستخدم Intel N150 نفسه؛ القرار بين الشبكة وسقف الذاكرة والسعر، وأسعار القائمة الرسمية في الجدول أدناه.**
+- G3 Plus من حيث سعر القائمة
+- **المواصفات أدناه من الشركة المصنعة، وقورنت بصفحة Beelink الرسمية ومراجعات مستقلة.** الذاكرة DDR4 أحادية القناة وبحد أقصى 16 GB، وهو قيد حقيقي لمهام الذكاء الاصطناعي دون إمكانية ترقية. يختلف التخزين وعتاد الشبكة بين إصدارات EQ14، لذا راجع صفحة العرض نفسها.
+- قرص M.2 SATA III بسعة 500 GB في المتجر الرسمي؛ فتحتا M.2 2280؛ حتى 8 TB إجمالًا
+- نحو 6 W أساسي؛ حدود الطاقة 20–25 W؛ ونحو 8–10 W خمولًا بقياس المراجعين
+- مدمج داخل الهيكل — يكفي كابل كهرباء فقط (وفق مراجعين مستقلين)
+- $389 سعر القائمة الرسمي في المتجر (السعر المشطوب $479، طلب مسبق؛ مُتحقَّق منه بتاريخ 2026-12-13 — متقلب، تحقَّق قبل الشراء)
+- **قاست ثلاثة مصادر خارجية جهاز EQ14 أو فتحته، ولم يختبره PromptQuorum.** تختلف الإصدارات: كان جهاز Notebookcheck بمنفذين جيجابت لا 2.5GbE.
+- Notebookcheck / SmartZone
+- نحو 21 W متوسطًا و32 W كحد أقصى
+- 23.5 dB(A) خمولًا و24.4 dB(A) أقصى حمل
+- M.2 SATA III بنحو 500 MB/s
+- القرص المرفق من نوع SATA بسرعة تسلسلية نحو 500 MB/s، وتقبل الفتحتان أقراص NVMe أيضًا.
+- المراجعات: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html)، [SmartZone (بالألمانية)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/)، [Hostbor (بالإنجليزية)](https://hostbor.com/beelink-eq14-review/).
+- **يعمل خادم Home Assistant عادةً طوال 8,760 ساعة في السنة، لذا فاستهلاك الخمول معيار شراء حقيقي.** قاس مراجعون مستقلون نحو 8–10 W في الخمول: سجّل Notebookcheck من 7.9 إلى 9.1 W وSmartZone من 8 إلى 10 W. هذا منخفض بالقيمة المطلقة، وإن رأى Notebookcheck أنه أعلى من المتوقع لشريحة من الفئة N.
+- EQ14، خمول في الغالب (نحو 9 W متوسط)
+- ~$20–28 عند $0.25–0.35/kWh (تختلف حسب المنطقة والتعرفة)
+- لا يوجد قياس بالطريقة نفسها
+- حاسوب صغير Ryzen (فئة SER8)
+- الحساب: 9 W × 24 ساعة × 365 يومًا ÷ 1000 = 78.8 kWh سنويًا. اضرب في سعر الكهرباء لديك؛ الأسعار أعلاه للإرشاد فقط.
+- يرتفع الاستهلاك تحت الحمل: قاس Notebookcheck نحو 21 W في المتوسط و32 W كحد أقصى.
+- مركز قادر على تشغيل Home Assistant والشبكة بسعر القائمة الرسمي $389 (السعر قبل الخصم $479، طلب مسبق)
+- استهلاك منخفض للعمل 24/7: نحو 8–10 W خمولًا في قياسات مستقلة
+- مزود الطاقة مدمج داخل الهيكل دون محوّل خارجي
+- **تتحرك الأسعار أسبوعًا بأسبوع، لذا تحقَّق من السعر المباشر بدلًا من الوثوق برقم ثابت.** تاريخ التحقق من السعر: 2026-12-13 (سعر القائمة في متجر Beelink الرسمي، بالدولار). التكوين المُدرَج: ذاكرة 16 GB / قرص SSD بسعة 500 GB، منفذا 2.5GbE مزدوجان — وهو التكوين الوحيد في المتجر الرسمي، بحالة الطلب المس
+- $389 لإصدار 16 GB / 500 GB بمنفذي 2.5GbE مزدوجين (طلب مسبق، مُتحقَّق منه بتاريخ 2026-12-13)
+- يظهر $479 بوصفه سعرًا مرجعيًا مشطوبًا — مرجع فقط، وليس سعر سوق مضمونًا
+- $389 هو سعر القائمة في متجر Beelink الرسمي (السعر المشطوب $479). أسعار تجار التجزئة الآخرين (مثل Amazon) لم يُتحقَّق منها وقد تختلف — راجع القائمة الحالية.
+- الشحن والتوفر: تقول Beelink إن طلبات أمريكا والاتحاد الأوروبي وبريطانيا تُشحن من مستودعات محلية دون رسوم استيراد، وتُشحن بقية المناطق من الصين. كانت خيارات القابس معلّمة بأنها طلب مسبق في 2026-12-13.
+- **في نطاق سعر قائمة يقارب $330–390 يُعد EQ14 وGMKtec G3 Plus خيارين بمعالج N150. وفوق ذلك يتغير القرار.**
+- **تحتاج إيثرنت مزدوجًا أو USB-C ←** Beelink EQ14 (هذه الصفحة؛ سعر القائمة الرسمي $389، طلب مسبق).
+- **تحتاج ذاكرة قابلة للترقية ←** [GMKtec G3 Plus](/ar/smart-home/gmktec-g3-plus-local-ai-review) — معالج N150 نفسه وحتى 32 GB (المتجر الرسمي في 2026-12-13: ‏$329.99 لنسخة 16 GB / 512 GB، والسعر قبل الخصم $439.99؛ تحقق من التوفر).
+- **تريد ذكاءً اصطناعيًا محليًا 7B سريعًا ←** [Beelink SER8](/ar/smart-home/beelink-ser8-local-ai-review) — بمعالج Ryzen 7 8845HS؛ كان المتجر الرسمي يعرض في 2026-10-25 نسخة 24 GB DDR5 / 1 TB بسعر $799 (قبل الخصم $959)، وهي قفزة حقيقية في السرعة.
+- يُدرج متجر Beelink الرسمي إصدار 16 GB / 500 GB بمنفذي 2.5GbE مزدوجين بسعر $389 (السعر المشطوب $479) بحالة الطلب المسبق (Pre-order)، مُتحقَّق منه بتاريخ 2026-12-13. وهو التكوين الوحيد المُدرَج هناك. أسعار تجار التجزئة الآخرين (مثل Amazon) لم يُتحقَّق منها وقد تختلف — راجع القائمة الحالية قبل الشراء. 
+- قاس مراجعون مستقلون نحو 8–10 W في الخمول، وسجّل Notebookcheck نحو 21 W متوسطًا و32 W كحد أقصى تحت الحمل. وعند 9 W طوال العام يبلغ ذلك نحو 79 kWh.
+- كلاهما بمعالج Intel N150. في 2026-12-13 كان المتجران الرسميان يعرضان EQ14 بسعر $389 (16 GB / 500 GB) وG3 Plus بسعر $329.99 (16 GB / 512 GB)، أي أن G3 Plus كان أرخص. يملك EQ14 منفذين 2.5GbE ومنفذ USB-C فيناسب مركزًا يعتمد على الشبكة، بينما يملك G3 Plus منفذ 2.5GbE واحدًا ويدعم حتى 32 GB من الذاكرة. ا
+- استهلاكه المنخفض في الخمول، نحو 8–10 W، يجعل تشغيله المستمر رخيصًا، وأفاد Notebookcheck بحرارة سطح منخفضة ومروحة هادئة. لا توجد بيانات متانة طويلة الأمد لأن PromptQuorum لم يشغّل جهازًا باستمرار.
+- يُصنع في الصين. تقول Beelink إن الطلبات إلى أمريكا والاتحاد الأوروبي وبريطانيا تُشحن من مستودعات محلية دون رسوم استيراد، أما المناطق الأخرى فتُشحن من الصين وقد تخضع لرسوم أو ضرائب. تحقق من الإجمالي عند الدفع.
+- هل Beelink EQ14 هادئ، وهل يحتاج محوّل طاقة خارجيًا؟
+- قاس Notebookcheck على جهازه من مسافة 15 سم ‏23.5 dB(A) في الخمول و24.4 dB(A) عند أقصى حمل، وهو بالكاد مسموع. مزود الطاقة داخل الهيكل ويكفي كابل كهرباء. لم يقس PromptQuorum ذلك.
+- ما الفرق بين Beelink EQ14 وMini S13؟
+- كلاهما بمعالج Intel N150 و16 GB من DDR4. تشير معظم المصادر، ومنها [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13)، إلى منفذ جيجابت واحد في Mini S13، بينما يملك EQ14 في متجر Beelink منفذين 2.5GbE. تختلف بعض عروض البائعين فتحقق من المواصفة. لم يختبر PromptQuorum أيًّا منهما.
+- هل يجب مراعاة قوانين حماية البيانات عند استخدام Beelink EQ14؟
+- إذا كنت تعالج بيانات شخصية فقد تنطبق قواعد حماية البيانات. تشغيل Home Assistant والنموذج على الجهاز يُبقي المعالجة داخل شبكتك ما لم ترسل إضافة ما البيانات إلى الخارج. قد يسهّل ذلك الامتثال لكنه لا يغني عنه.
+- هل يناسب Beelink EQ14 منشأة صغيرة؟
+- للمهام الخفيفة نعم: مركز أتمتة محلي، أو جهاز شبكة بمنفذين 2.5GbE، أو تشغيل نموذج 1B–3B للتصنيف والتلخيص. وهو أضعف من أن يشغّل مساعد 7B لعدة مستخدمين. لم يختبره PromptQuorum في بيئة عمل.
+- Beelink EQ14 حاسوب صغير مدمج بمعالج Intel N150 و16 GB DDR4 (سقف صارم، بلا مسار ترقية) ومنفذي 2.5GbE مزدوجين في إصداره الرئيسي. يُشغّل Home Assistant ونموذجًا محليًا صغيرًا من فئة 1B–3B؛ وسعر القائمة الرسمي في المتجر $389 (إصدار 16 GB/500 GB، السعر المشطوب $479، طلب مسبق، مُتحقَّق منه بتاريخ 2026-12-
+
+## 2026-12-13 (vs origin/main)
+- The Beelink EQ14 (Intel N150, 16 GB DDR4, dual 2.5GbE on the mainstream SKU) is a compact mini PC built for a local-first smart home. The official Beelink store lists the 16 GB / 500 GB configuration at $389 (compare-at $479, Pre-order; official store list price, checked 2026-12-13). It runs Home As
+- Beelink EQ14 N150 review 2026: official store list price ($389, pre-order), scorecard, LAN-variant warning, G3 Plus comparison. Dual 2.5GbE HA box.
+- Beelink EQ14 (2026): Intel N150, 16 GB DDR4, dual 2.5GbE, $389 official store list price (Pre-order). Scorecard, configuration picks, and why its networking — not its AI — is the reason to buy it.
+- **The Beelink EQ14 (Intel N150, 16 GB DDR4, dual 2.5GbE) is a compact mini PC that runs Home Assistant and a small 1B–3B local model well; the official Beelink store lists the 16 GB / 500 GB configuration at $389 (compare-at $479, Pre-order; official store list price, checked 2026-12-13).** PromptQu
+- Yes for Home Assistant and networking, with real limits for AI. The Intel N150 (4 cores), Intel UHD graphics, and 16 GB of single-channel DDR4 run Home Assistant, add-ons, and a small 1B–3B local model comfortably. A 7B model will load but runs slowly because of single-channel DDR4 bandwidth and the
+- Official store list price $389 (compare-at $479, Pre-order) for 16 GB / 500 GB, checked 2026-12-13 — networking-first Home Assistant box
+- You want a low idle draw for a 24/7 box (independent reviewers measured about 8–10 W)
+- $389 official list price (16GB/500GB, dual 2.5GbE SKU)
+- About 8–10 W idle measured by independent reviewers; low in absolute terms, higher than some N-series boxes
+- Dual 2.5GbE plus a capable Home Assistant hub; judge value against the current official list price ($389, Pre-order)
+- The EQ14 runs Home Assistant and a small 1B–3B local model well; official store list price $389 (16 GB / 500 GB, compare-at $479, Pre-order, checked 2026-12-13)
+- Made in China — Beelink says US, EU and UK orders ship from local warehouses with no import fees
+- **Buy the Beelink EQ14 if you want an efficient box to run Home Assistant plus a small local model, and you value real dual-Ethernet networking.** It is an entry point to a local-first smart home at the official store list price of $389 (compare-at $479, Pre-order; checked 2026-12-13) — check the cu
+- **The official Beelink store currently lists the EQ14 N150 in one configuration only: 16 GB RAM, 500 GB SSD, dual 2.5GbE — there is no 8 GB or 32 GB SKU, and RAM cannot be expanded beyond 16 GB on this platform.** Prices below are official store list prices in USD (checked 2026-12-13); third-party r
+- $389 (compare-at $479), Pre-order
+- The official Beelink store currently lists the 16 GB / 500 GB SKU at $389 (compare-at $479) and labels it Pre-order (checked 2026-12-13). Third-party retailer prices (for example Amazon) were not verified and can differ — check the current listing.
+- **Both use the same Intel N150 — the decision comes down to networking versus RAM ceiling and price; official store list prices are in the table below.**
+- **Manufacturer specifications below, checked against Beelink\'s own listing and independent reviews.** The RAM is DDR4, single-channel, and hard-capped at 16 GB — a real constraint for AI work with no upgrade path. Both storage and LAN hardware differ between EQ14 versions, so check the exact listin
+- 500 GB M.2 SATA III SSD on the official store; 2× M.2 2280 slots; up to 8 TB combined
+- ~6 W base; 20–25 W power limits; about 8–10 W idle measured by reviewers
+- Built into the case — only a mains cable is needed (per independent reviewers)
+- $389 official store list price (compare-at $479, Pre-order; checked 2026-12-13 — volatile, verify before buying)
+- What Independent Reviewers Measured
+- **Three outside sources measured or opened an EQ14; PromptQuorum has not tested one.** The units differ by version: Notebookcheck\'s had two Gigabit ports, not 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W average, ~32 W maximum
+- 23.5 dB(A) idle, 24.4 dB(A) max load
+- M.2 SATA III, about 500 MB/s
+- The included drive is SATA, so sequential speed is around 500 MB/s; the slots also take NVMe drives.
+- Read the reviews: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone (German)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor](https://hostbor.com/beelink-eq14-review/).
+- **A Home Assistant server typically runs all 8,760 hours of a year, so idle draw is a real purchasing criterion.** Independent reviewers measured the EQ14 at about 8–10 W idle: Notebookcheck recorded 7.9–9.1 W and SmartZone 8–10 W. That is low in absolute terms, although Notebookcheck called it more
+- EQ14, mostly idle (~9 W avg.)
+- ~$20–28 at $0.25–0.35/kWh (varies by region and tariff)
+- No same-method measurement
+- Ryzen mini PC (SER8 class)
+- The calculation: 9 W × 24 hours × 365 days ÷ 1000 = 78.8 kWh/year. Multiply by your local electricity price; the $/kWh figures above are illustrative only.
+- Peak draw is higher than idle: Notebookcheck measured about 21 W average and 32 W maximum under load.
+- A capable Home Assistant + networking hub at the official store list price of $389 (compare-at $479, Pre-order)
+- Low power for a 24/7 box: about 8–10 W idle in independent measurements
+- Power supply built into the case, so there is no external power brick
+- **Prices move week to week — check the live price rather than trusting a fixed figure.** Price checked: 2026-12-13 (official Beelink store list price). Configuration listed: 16 GB RAM / 500 GB SSD, dual 2.5GbE — the only configuration on the official store, labelled Pre-order.
+- $389 for 16 GB / 500 GB, dual 2.5GbE (Pre-order, checked 2026-12-13)
+- $479 shown as the struck-through reference — a reference price, not a guaranteed market price
+- $389 is Beelink\'s own official store list price (compare-at $479). Third-party retailer prices (for example Amazon) were not verified and can differ — check the current listing.
+- Shipping & availability: Beelink states that US, EU and UK orders ship from local warehouses with no import fees; other regions ship from China. Power-plug options were marked Pre-order on 2026-12-13.
+- **In the roughly $330–$390 list-price range, the EQ14 and GMKtec G3 Plus are two N150 picks. Above that, the decision changes.**
+- **Need dual Ethernet or USB-C →** the Beelink EQ14 (this page; official store list price $389, Pre-order).
+- **Need upgradeable RAM →** [GMKtec G3 Plus](/smart-home/gmktec-g3-plus-local-ai-review) — same N150 CPU, up to 32 GB (official store: $329.99 for 16 GB / 512 GB, compare-at $439.99, on 2026-12-13; check stock).
+- **Want fast 7B local AI →** [Beelink SER8](/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS; the official store listed 24 GB DDR5 / 1 TB at $799 (compare-at $959) on 2026-10-25, a real step up in AI speed.
+- The official Beelink store lists the 16 GB / 500 GB dual-2.5GbE configuration at $389 (compare-at $479) and labels it Pre-order (checked 2026-12-13). It is the only configuration listed there. Third-party retailer prices (for example Amazon) were not verified and can differ — check the current listi
+- Independent reviewers measured about 8–10 W at idle; Notebookcheck saw about 21 W average and 32 W maximum under load. At 9 W left on all year that is about 79 kWh.
+- Both use the Intel N150. On 2026-12-13 the official stores listed the EQ14 at $389 (16 GB / 500 GB) and the G3 Plus at $329.99 (16 GB / 512 GB), so the G3 Plus was cheaper. The EQ14 has dual 2.5GbE and a USB-C port, which suits a networking-heavy hub; the G3 Plus has one 2.5GbE port but supports up 
+- Its low idle draw of about 8–10 W makes it inexpensive to leave running, and Notebookcheck reported low surface temperatures and a quiet fan. No long-term durability data is available since PromptQuorum has not run one continuously itself.
+- It is manufactured in China. Beelink states that orders to the US, EU and UK ship from local warehouses with no import fees, while other regions ship from China and may face local duties or taxes. Check the checkout total.
+- Is the Beelink EQ14 quiet, and does it need a power brick?
+- Notebookcheck measured 23.5 dB(A) at idle and 24.4 dB(A) at maximum load from 15 cm on its test unit, which is barely audible. Its power supply is built into the case, so only a mains cable is needed. PromptQuorum has not measured this.
+- Beelink EQ14 or Mini S13: what is the difference?
+- Both use the Intel N150 with 16 GB of DDR4. Most listings, including [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), show the Mini S13 with a single Gigabit port, while the EQ14 on Beelink\'s store has two 2.5GbE ports. Some retailer listings differ, so check the port spec. PromptQuorum has
+- Do I have to consider data protection law when using the Beelink EQ14?
+- If you process personal data, data protection rules can apply. Running Home Assistant and the model on the box keeps that processing on your network unless an add-on or integration sends data out. That can simplify compliance work, but it does not replace it.
+- Is the Beelink EQ14 suitable for a small business?
+- For light tasks. It can act as a local automation hub, a network box with two 2.5GbE ports, or host a 1B–3B model for classification and summaries. It is too weak for a multi-user 7B assistant. PromptQuorum has not tested it in a business setting.
+- The Beelink EQ14 is a compact Intel N150 mini PC with 16 GB DDR4 (hard-capped, no upgrade path) and dual 2.5GbE on its mainstream SKU. It runs Home Assistant and a small 1B–3B local model; the official store list price is $389 (16 GB/500 GB, compare-at $479, Pre-order, checked 2026-12-13). A network
+- Der Beelink EQ14 (Intel N150, 16 GB DDR4, zwei 2.5GbE beim Standard-SKU) ist ein kompakter Mini-PC für ein lokal-first Smart Home. Der offizielle Beelink-Shop listet die Konfiguration 16 GB / 500 GB für 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbestellung; offizieller Shop-Listenpreis, geprüft a
+- Beelink EQ14 N150 Test 2026: Shop-Listenpreis (389 US-Dollar, Vorbestellung), Scorecard, LAN-Varianten-Warnung, G3-Plus-Vergleich. HA-Box, zwei 2.5GbE.
+- Beelink EQ14 (2026): Intel N150, 16 GB DDR4, zwei 2.5GbE, 389 US-Dollar offizieller Listenpreis (Vorbestellung). Scorecard, Konfigurationsempfehlung und warum sein Netzwerk — nicht seine KI — der Kaufgrund ist.
+- **Der Beelink EQ14 (Intel N150, 16 GB DDR4, zwei 2.5GbE) ist ein kompakter Mini-PC, der Home Assistant und ein kleines 1B–3B-Modell gut betreibt; der offizielle Beelink-Shop listet 16 GB / 500 GB für 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbestellung; offizieller Shop-Listenpreis, geprüft am 2
+- Ja für Home Assistant und Netzwerk, mit echten Grenzen bei KI. Der Intel N150 (4 Kerne), die Intel-UHD-Grafik und 16 GB Single-Channel-DDR4 betreiben Home Assistant, Add-ons und ein kleines 1B–3B-Modell bequem. Ein 7B-Modell lädt zwar, läuft aber langsam wegen der Single-Channel-DDR4-Bandbreite und 
+- Offizieller Shop-Listenpreis 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbestellung) für 16 GB / 500 GB, geprüft am 2026-12-13 — netzwerkorientierte Home-Assistant-Box
+- Sie auf einem Dauerläufer niedrigen Leerlaufverbrauch wollen (unabhängige Tester maßen etwa 8–10 W)
+- 389 US-Dollar Listenpreis (16GB/500GB, Dual-2.5GbE-SKU)
+- Etwa 8–10 W Leerlauf laut unabhängigen Tests; absolut wenig, mehr als bei manchen N-Serie-Boxen
+- Doppeltes 2.5GbE plus ein fähiger Home-Assistant-Hub; Wert am aktuellen offiziellen Listenpreis messen (389 US-Dollar, Vorbestellung)
+- Der EQ14 betreibt Home Assistant und ein kleines 1B–3B-Modell gut; offizieller Shop-Listenpreis: 389 US-Dollar (16 GB / 500 GB, Streichpreis 479 US-Dollar, Vorbestellung, geprüft am 2026-12-13)
+- Made in China — laut Beelink werden US-, EU- und UK-Bestellungen ohne Importgebühren aus lokalen Lagern versendet
+- **Kaufen Sie den Beelink EQ14, wenn Sie eine effiziente Box für Home Assistant plus ein kleines lokales Modell wollen und echtes Dual-Ethernet-Netzwerk schätzen.** Er ist ein Einstieg in ein lokal-first Smart Home zum offiziellen Shop-Listenpreis von 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbes
+- 389 US-Dollar Listenpreis
+- **Der offizielle Beelink-Shop listet den EQ14 N150 derzeit nur in einer Konfiguration: 16 GB RAM, 500 GB SSD, zwei 2.5GbE — es gibt keine 8-GB- oder 32-GB-SKU, und der RAM lässt sich auf dieser Plattform nicht über 16 GB hinaus erweitern.** Die Preise unten sind offizielle Shop-Listenpreise in US-Do
+- 389 US-Dollar (Streichpreis 479 US-Dollar), Vorbestellung
+- Der offizielle Beelink-Shop listet die 16-GB/500-GB-SKU derzeit für 389 US-Dollar (Streichpreis 479 US-Dollar) mit dem Status Vorbestellung (geprüft am 2026-12-13). Preise von Drittanbietern (z. B. Amazon) wurden nicht geprüft und können abweichen — aktuelles Angebot prüfen.
+- 389 US-Dollar Listenpreis
+- **Beide nutzen denselben Intel N150 — die Entscheidung läuft auf Netzwerk gegen RAM-Obergrenze und Preis hinaus; die offiziellen Listenpreise stehen in der Tabelle unten.**
+- 389 US-Dollar (16 GB / 500 GB)
+- 329,99 US-Dollar (16 GB / 512 GB)
+- **Herstellerspezifikationen, abgeglichen mit Beelinks eigenem Angebot und unabhängigen Tests.** Der RAM ist DDR4, Single-Channel und hart bei 16 GB gedeckelt — eine echte Einschränkung für KI-Aufgaben ohne Aufrüstpfad. Speicher- und LAN-Hardware unterscheiden sich je nach EQ14-Version, prüfen Sie al
+- 500 GB M.2-SATA-III-SSD im offiziellen Shop; 2× M.2-2280-Slots; bis zu 8 TB kombiniert
+- ~6 W Basis; Leistungsgrenzen 20–25 W; etwa 8–10 W Leerlauf laut Testern
+- Im Gehäuse integriert — nötig ist nur ein Netzkabel (laut unabhängigen Tests)
+- 389 US-Dollar offizieller Shop-Listenpreis (Streichpreis 479 US-Dollar, Vorbestellung; geprüft am 2026-12-13 — schwankend, vor dem Kauf prüfen)
+- Was unabhängige Tester gemessen haben
+- **Drei externe Quellen haben einen EQ14 gemessen oder geöffnet; PromptQuorum hat keinen getestet.** Die Geräte unterscheiden sich je Version: Das Notebookcheck-Gerät hatte zwei Gigabit-Ports statt 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W im Mittel, ~32 W maximal
+- 23,5 dB(A) Leerlauf, 24,4 dB(A) Volllast
+- M.2 SATA III, etwa 500 MB/s
+- Das mitgelieferte Laufwerk ist SATA, sequenziell also rund 500 MB/s; die Slots nehmen auch NVMe-Laufwerke auf.
+- Die Tests: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor (Englisch)](https://hostbor.com/beelink-eq14-review/).
+- **Ein Home-Assistant-Server läuft meist alle 8.760 Stunden im Jahr, der Leerlaufverbrauch ist also ein echtes Kaufkriterium.** Unabhängige Tester maßen beim EQ14 etwa 8–10 W im Leerlauf: Notebookcheck 7,9–9,1 W, SmartZone 8–10 W. Das ist absolut wenig, auch wenn Notebookcheck es als mehr bezeichnete
+- EQ14, meist im Leerlauf (~9 W im Schnitt)
+- ~24–32 € bei 0,30–0,40 €/kWh (je nach Region und Tarif)
+- Keine Messung nach gleicher Methode
+- Ryzen-Mini-PC (SER8-Klasse)
+- Die Rechnung: 9 W × 24 Stunden × 365 Tage ÷ 1000 = 78,8 kWh/Jahr. Multiplizieren Sie mit Ihrem Strompreis; die €/kWh-Werte oben sind nur illustrativ.
+- Unter Last liegt der Verbrauch höher: Notebookcheck maß im Mittel rund 21 W und maximal 32 W.
+- Fähiger Home-Assistant- und Netzwerk-Hub zum offiziellen Shop-Listenpreis von 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbestellung)
+- Sparsam im Dauerbetrieb: etwa 8–10 W Leerlauf in unabhängigen Messungen
+- Netzteil im Gehäuse, also kein externer Netzteilklotz
+- **Preise ändern sich von Woche zu Woche — prüfen Sie den Live-Preis, statt einem festen Wert zu vertrauen.** Preis geprüft: 2026-12-13 (offizieller Listenpreis im Beelink-Shop, US-Dollar). Gelistete Konfiguration: 16 GB RAM / 500 GB SSD, zwei 2.5GbE — die einzige Konfiguration im offiziellen Shop, S
+- 389 US-Dollar für 16 GB / 500 GB, zwei 2.5GbE (Vorbestellung, geprüft am 2026-12-13)
+- 479 US-Dollar als durchgestrichener Referenzpreis — ein Referenzwert, kein garantierter Marktpreis
+- 389 US-Dollar ist Beelinks eigener offizieller Shop-Listenpreis (Streichpreis 479 US-Dollar). Preise von Drittanbietern (z. B. Amazon) wurden nicht geprüft und können abweichen — aktuelles Angebot prüfen.
+- Versand & Verfügbarkeit: Laut Beelink werden US-, EU- und UK-Bestellungen ohne Importgebühren aus lokalen Lagern versendet, andere Regionen aus China. Die Netzstecker-Varianten waren am 2026-12-13 als Vorbestellung markiert.
+- 389 US-Dollar Listenpreis
+- **Im Listenpreisbereich von rund 330 bis 390 US-Dollar sind der EQ14 und der GMKtec G3 Plus zwei N150-Optionen. Darüber ändert sich die Entscheidung.**
+- **Brauchen doppeltes Ethernet oder USB-C →** der Beelink EQ14 (diese Seite; offizieller Shop-Listenpreis 389 US-Dollar, Vorbestellung).
+- **Brauchen aufrüstbaren RAM →** [GMKtec G3 Plus](/de/smart-home/gmktec-g3-plus-local-ai-review) — gleiche N150-CPU, bis zu 32 GB (offizieller Shop am 2026-12-13: 329,99 US-Dollar für 16 GB / 512 GB, Streichpreis 439,99 US-Dollar; Verfügbarkeit prüfen).
+- **Wollen schnelle lokale 7B-KI →** [Beelink SER8](/de/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS; der offizielle Shop listete am 2026-10-25 24 GB DDR5 / 1 TB für 799 US-Dollar (Streichpreis 959 US-Dollar), ein echter Schritt bei der KI-Geschwindigkeit.
+- **Diese Rezension wurde nicht von PromptQuorum an einem physischen Gerät durchgeführt.** Sie basiert auf herstellerseitig veröffentlichten Spezifikationen und unabhängigen Tests Dritter, unten klar getrennt, damit Sie wissen, was bestätigt und was geschätzt ist.
+- Der offizielle Beelink-Shop listet die Konfiguration 16 GB / 500 GB mit doppeltem 2.5GbE für 389 US-Dollar (Streichpreis 479 US-Dollar) und kennzeichnet sie als Vorbestellung (geprüft am 2026-12-13). Es ist die einzige dort gelistete Konfiguration. Preise von Drittanbietern (z. B. Amazon) wurden nic
+- Unabhängige Tester maßen etwa 8–10 W im Leerlauf; Notebookcheck kam unter Last auf rund 21 W im Mittel und 32 W maximal. Bei 9 W rund um die Uhr sind das etwa 79 kWh im Jahr.
+- Beide nutzen den Intel N150. Am 2026-12-13 listeten die offiziellen Shops den EQ14 für 389 US-Dollar (16 GB / 500 GB) und den G3 Plus für 329,99 US-Dollar (16 GB / 512 GB), der G3 Plus war also günstiger. Der EQ14 hat doppeltes 2.5GbE und einen USB-C-Port, passend für einen netzwerklastigen Hub; der
+- Der niedrige Leerlaufverbrauch von etwa 8–10 W macht den Dauerbetrieb günstig, und Notebookcheck berichtete von niedrigen Oberflächentemperaturen und einem leisen Lüfter. Langzeitdaten zur Haltbarkeit liegen nicht vor, da PromptQuorum keinen selbst dauerhaft betrieben hat.
+- Er wird in China gefertigt. Laut Beelink werden Bestellungen in die USA, die EU und nach Großbritannien ohne Importgebühren aus lokalen Lagern versendet; andere Regionen werden aus China beliefert und können Zölle oder Steuern zahlen. Prüfen Sie den Endbetrag an der Kasse.
+- Wenn Sie personenbezogene Daten verarbeiten, können die Datenschutzregeln gelten. Laufen Home Assistant und das lokale Modell auf dem Gerät, bleibt die Verarbeitung in Ihrem Netzwerk, solange kein Add-on und keine Integration Daten nach außen sendet. Das kann die Dokumentation vereinfachen, ersetzt 
+- Für leichte Aufgaben ja. Als stromsparender Dauerläufer eignet sich der EQ14 im Mittelstand als lokaler Home-Assistant- bzw. Automatisierungs-Hub, als Netzwerk-Box (doppeltes 2.5GbE für VLAN-Segmentierung oder NAS-Anbindung) oder für ein kleines 1B–3B-Modell zur Klassifikation und Zusammenfassung oh
+- Ist der Beelink EQ14 leise, und braucht er ein externes Netzteil?
+- Notebookcheck maß am Testgerät aus 15 cm 23,5 dB(A) im Leerlauf und 24,4 dB(A) unter Volllast, also kaum hörbar. Das Netzteil sitzt im Gehäuse, nötig ist nur ein Netzkabel. PromptQuorum hat das nicht selbst gemessen.
+- Beelink EQ14 oder Mini S13: Was ist der Unterschied?
+- Beide nutzen den Intel N150 mit 16 GB DDR4. Die meisten Angaben, auch [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), nennen beim Mini S13 einen einzelnen Gigabit-Port, der EQ14 im Beelink-Shop hat zwei 2.5GbE-Ports. Manche Händlerangaben weichen ab, prüfen Sie also die Port-Spezifikation. 
+- Der Beelink EQ14 ist ein kompakter Intel-N150-Mini-PC mit 16 GB DDR4 (hart gedeckelt, kein Aufrüstpfad) und doppeltem 2.5GbE beim Standard-SKU. Er betreibt Home Assistant und ein kleines 1B–3B-Modell; offizieller Shop-Listenpreis 389 US-Dollar (16 GB/500 GB, Vorbestellung, geprüft am 2026-12-13). Ei
+- Le Beelink EQ14 (Intel N150, 16 Go de DDR4, deux ports 2.5GbE sur le SKU grand public) est un mini-PC compact conçu pour une maison connectée locale. La boutique officielle Beelink liste la configuration 16 Go / 500 Go à 389 $ (prix barré 479 $, précommande ; prix catalogue de la boutique officielle
+- Test Beelink EQ14 2026 : prix catalogue officiel (389 $, précommande), notation, alerte variantes LAN, vs G3 Plus. Box Home Assistant, double 2.5GbE.
+- Beelink EQ14 (2026) : Intel N150, 16 Go DDR4, deux 2.5GbE, 389 $ prix catalogue officiel (précommande). Notation, choix de configuration, et pourquoi son réseau — pas son IA — justifie l\'achat.
+- **Le Beelink EQ14 (Intel N150, 16 Go de DDR4, deux 2.5GbE) est un mini-PC compact qui fait bien tourner Home Assistant et un petit modèle 1B–3B ; la boutique officielle Beelink liste la configuration 16 Go / 500 Go à 389 $ (prix barré 479 $, précommande ; prix catalogue de la boutique officielle, vé
+- Oui pour Home Assistant et le réseau, avec de vraies limites pour l\'IA. L\'Intel N150 (4 cœurs), le GPU Intel UHD et 16 Go de DDR4 mono-canal font tourner Home Assistant, les modules et un petit modèle 1B–3B confortablement. Un modèle 7B se charge mais reste lent, à cause de la bande passante DDR4 
+- Prix catalogue officiel 389 $ (prix barré 479 $, précommande) pour 16 Go / 500 Go, vérifié le 2026-12-13 — box Home Assistant orientée réseau
+- Vous voulez une faible consommation au repos pour une machine allumée 24h/24 (environ 8–10 W selon des testeurs indépendants)
+- 389 $ prix catalogue officiel (16 Go/500 Go, SKU double 2.5GbE)
+- Environ 8–10 W au repos selon des testeurs ; faible en absolu, plus que certains boîtiers série N
+- Double 2.5GbE et hub Home Assistant capable ; à juger par rapport au prix catalogue officiel actuel (389 $, précommande)
+- L\'EQ14 fait bien tourner Home Assistant et un petit modèle local 1B–3B ; prix catalogue officiel de la boutique : 389 $ (16 Go / 500 Go, prix barré 479 $, précommande, vérifié le 2026-12-13)
+- Fabriqué en Chine — selon Beelink, les commandes US, UE et UK partent d’entrepôts locaux sans frais d’importation
+- **Achetez le Beelink EQ14 si vous voulez une box efficace pour Home Assistant et un petit modèle local, et que vous appréciez un vrai double réseau Ethernet.** C\'est une porte d\'entrée vers une maison connectée locale au prix catalogue officiel de 389 $ (prix barré 479 $, précommande ; vérifié le 
+- 389 $ prix catalogue officiel
+- **La boutique officielle Beelink ne liste actuellement l\'EQ14 N150 que dans une seule configuration : 16 Go de RAM, 500 Go SSD, double 2.5GbE — il n\'existe pas de SKU en 8 Go ni en 32 Go, et la RAM ne peut pas dépasser 16 Go sur cette plateforme.** Les prix ci-dessous sont les prix catalogue de la
+- 389 $ (prix barré 479 $), précommande
+- La boutique officielle Beelink liste actuellement le SKU 16 Go/500 Go à 389 $ (prix barré 479 $) avec le statut Précommande (vérifié le 2026-12-13). Les prix des revendeurs tiers (par exemple Amazon) n\'ont pas été vérifiés et peuvent différer — consultez l\'annonce actuelle.
+- 389 $ prix catalogue officiel
+- **Les deux utilisent le même Intel N150 — le choix se joue entre réseau, plafond de RAM et prix ; les prix catalogue officiels figurent dans le tableau.**
+- 329,99 $ (16 Go / 512 Go)
+- G3 Plus au prix catalogue
+- **Spécifications du fabricant, vérifiées avec la fiche officielle Beelink et des tests indépendants.** La RAM est en DDR4 monocanal, plafonnée à 16 Go — une vraie limite pour l’IA, sans évolution possible. Le stockage et le réseau diffèrent selon les versions de l’EQ14 : vérifiez l’annonce exacte.
+- SSD M.2 SATA III de 500 Go sur la boutique officielle ; 2× M.2 2280 ; jusqu’à 8 To au total
+- ~6 W de base ; limites de puissance 20–25 W ; environ 8–10 W au repos selon des testeurs
+- Intégrée au boîtier — un simple câble secteur suffit (selon des testeurs indépendants)
+- 389 $ prix catalogue officiel (prix barré 479 $, précommande ; vérifié le 2026-12-13 — volatil, à confirmer avant l\'achat)
+- Ce que des testeurs indépendants ont mesuré
+- **Trois sources externes ont mesuré ou ouvert un EQ14 ; PromptQuorum n’en a testé aucun.** Les versions diffèrent : l’exemplaire de Notebookcheck avait deux ports Gigabit, pas 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W en moyenne, ~32 W maximum
+- 23,5 dB(A) repos, 24,4 dB(A) charge max
+- M.2 SATA III, environ 500 Mo/s
+- Le disque fourni est en SATA, soit environ 500 Mo/s en séquentiel ; les slots acceptent aussi des disques NVMe.
+- Les tests : [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone (allemand)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor (anglais)](https://hostbor.com/beelink-eq14-review/).
+- **Un serveur Home Assistant tourne en général les 8 760 heures de l’année : la consommation au repos est un vrai critère d’achat.** Des testeurs indépendants ont mesuré environ 8–10 W au repos : Notebookcheck 7,9–9,1 W et SmartZone 8–10 W. C’est faible en valeur absolue, même si Notebookcheck juge c
+- EQ14, surtout au repos (~9 W moy.)
+- ~16–22 € à 0,20–0,28 €/kWh (selon région et tarif)
+- Pas de mesure par la même méthode
+- Mini-PC Ryzen (classe SER8)
+- Le calcul : 9 W × 24 heures × 365 jours ÷ 1000 = 78,8 kWh/an. Multipliez par votre prix de l’électricité ; les tarifs ci-dessus sont seulement indicatifs.
+- La consommation monte en charge : Notebookcheck a mesuré environ 21 W en moyenne et 32 W au maximum.
+- Un hub Home Assistant et réseau capable au prix catalogue officiel de 389 $ (prix barré 479 $, précommande)
+- Sobre pour un fonctionnement 24h/24 : environ 8–10 W au repos selon des mesures indépendantes
+- Alimentation intégrée au boîtier, sans bloc externe
+- **Les prix bougent d\'une semaine à l\'autre — vérifiez le prix en direct plutôt que de vous fier à un chiffre fixe.** Prix vérifié : 2026-12-13 (prix catalogue de la boutique officielle Beelink). Configuration listée : 16 Go de RAM / 500 Go SSD, double 2.5GbE — la seule configuration de la boutique
+- 389 $ pour 16 Go / 500 Go, double 2.5GbE (précommande, vérifié le 2026-12-13)
+- 479 $ affiché comme prix de référence barré — une référence, pas un prix de marché garanti
+- 389 $ est le prix catalogue de la boutique officielle Beelink (prix barré 479 $). Les prix des revendeurs tiers (par exemple Amazon) n\'ont pas été vérifiés et peuvent différer — consultez l\'annonce actuelle.
+- Livraison et disponibilité : Beelink indique que les commandes US, UE et UK partent d’entrepôts locaux sans frais d’importation ; les autres régions sont livrées depuis la Chine. Les options de prise étaient marquées en précommande le 2026-12-13.
+- 389 $ prix catalogue officiel
+- **Entre environ 330 et 390 $ au prix catalogue, l’EQ14 et le GMKtec G3 Plus sont deux choix N150. Au-delà, la décision change.**
+- **Besoin du double Ethernet ou d\'USB-C →** le Beelink EQ14 (cette page ; prix catalogue officiel 389 $, précommande).
+- **Besoin de RAM évolutive →** [GMKtec G3 Plus](/fr/smart-home/gmktec-g3-plus-local-ai-review) — même CPU N150, jusqu’à 32 Go (boutique officielle le 2026-12-13 : 329,99 $ en 16 Go / 512 Go, prix barré 439,99 $ ; vérifiez le stock).
+- **Envie d’une IA 7B locale rapide →** [Beelink SER8](/fr/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS ; la boutique officielle affichait le 2026-10-25 la version 24 Go DDR5 / 1 To à 799 $ (prix barré 959 $), un vrai cap en vitesse d’IA.
+- La boutique officielle Beelink liste la configuration 16 Go / 500 Go double 2.5GbE à 389 $ (prix barré 479 $) avec le statut Précommande (vérifié le 2026-12-13). C\'est la seule configuration listée. Les prix des revendeurs tiers (par exemple Amazon) n\'ont pas été vérifiés et peuvent différer — con
+- Des testeurs indépendants ont mesuré environ 8–10 W au repos ; Notebookcheck a relevé environ 21 W en moyenne et 32 W au maximum en charge. À 9 W toute l’année, cela fait environ 79 kWh.
+- Les deux utilisent l’Intel N150. Le 2026-12-13, les boutiques officielles affichaient l’EQ14 à 389 $ (16 Go / 500 Go) et le G3 Plus à 329,99 $ (16 Go / 512 Go) : le G3 Plus était moins cher. L’EQ14 offre deux ports 2.5GbE et un USB-C, pour un hub orienté réseau ; le G3 Plus n’a qu’un port 2.5GbE mai
+- Sa faible consommation au repos, environ 8–10 W, rend le fonctionnement continu peu coûteux, et Notebookcheck signale des températures de surface basses et un ventilateur discret. Aucune donnée de durabilité à long terme : PromptQuorum n’en a pas fait tourner en continu.
+- Il est fabriqué en Chine. Beelink indique que les commandes vers les États-Unis, l’UE et le Royaume-Uni partent d’entrepôts locaux sans frais d’importation ; les autres régions sont livrées depuis la Chine et peuvent devoir des droits ou taxes. Vérifiez le total au paiement.
+- Le Beelink EQ14 est-il silencieux, et a-t-il un bloc d’alimentation externe ?
+- Sur son exemplaire, Notebookcheck a mesuré à 15 cm 23,5 dB(A) au repos et 24,4 dB(A) en charge maximale, soit à peine audible. L’alimentation est intégrée au boîtier : un câble secteur suffit. PromptQuorum ne l’a pas mesuré.
+- Beelink EQ14 ou Mini S13 : quelle différence ?
+- Les deux utilisent l’Intel N150 avec 16 Go de DDR4. La plupart des fiches, dont [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), indiquent un seul port Gigabit pour le Mini S13, alors que l’EQ14 de la boutique Beelink a deux ports 2.5GbE. Certaines annonces diffèrent : vérifiez. PromptQuorum
+- Faut-il tenir compte du RGPD avec le Beelink EQ14 ?
+- Si vous traitez des données personnelles, les règles de protection des données peuvent s’appliquer. Home Assistant et le modèle tournant sur le boîtier, le traitement reste sur votre réseau tant qu’aucune extension n’envoie de données à l’extérieur. Cela peut simplifier la conformité sans la remplac
+- Le Beelink EQ14 convient-il à une petite entreprise ?
+- Pour des tâches légères : hub d’automatisation local, boîtier réseau avec deux ports 2.5GbE, ou modèle 1B–3B pour classer et résumer. Il est trop faible pour un assistant 7B à plusieurs utilisateurs. PromptQuorum ne l’a pas testé en entreprise.
+- Le Beelink EQ14 est un mini-PC Intel N150 compact avec 16 Go de DDR4 (plafonné, sans évolution) et un double 2.5GbE sur son SKU grand public. Il fait tourner Home Assistant et un petit modèle local 1B–3B ; le prix catalogue officiel de la boutique est de 389 $ (16 Go/500 Go, prix barré 479 $, précom
+- El Beelink EQ14 (Intel N150, 16 GB DDR4, doble 2.5GbE en el SKU habitual) es una mini PC compacta pensada para un hogar inteligente local-first. La tienda oficial de Beelink lista la configuración de 16 GB / 500 GB a $389 (precio tachado $479, reserva; precio de lista de la tienda oficial, comprobad
+- Análisis Beelink EQ14 2026: precio oficial de lista ($389, reserva), puntuación, aviso variante LAN, vs. G3 Plus. Caja Home Assistant, doble 2.5GbE.
+- Beelink EQ14 (2026): Intel N150, 16 GB DDR4, doble 2.5GbE, $389 precio de lista oficial (reserva). Puntuación, configuración recomendada y por qué su red — no su IA — es la razón para comprarlo.
+- **El Beelink EQ14 (Intel N150, 16 GB DDR4, doble 2.5GbE) es una mini PC compacta que ejecuta bien Home Assistant y un modelo local pequeño de 1B–3B; la tienda oficial de Beelink lista la configuración de 16 GB / 500 GB a $389 (precio tachado $479, reserva; precio de lista de la tienda oficial, compr
+- Sí para Home Assistant y redes, con límites reales para la IA. El Intel N150 (4 núcleos), los gráficos Intel UHD y 16 GB de DDR4 de un solo canal ejecutan con comodidad Home Assistant, los complementos y un modelo local pequeño de 1B–3B. Un modelo 7B carga pero funciona lento por el ancho de banda d
+- Precio de lista oficial $389 (precio tachado $479, reserva) para 16 GB / 500 GB, comprobado el 2026-12-13 — caja para Home Assistant centrada en redes
+- Mediciones independientes
+- Quieres un consumo en reposo bajo para un equipo encendido 24/7 (probadores independientes midieron unos 8–10 W)
+- $389 precio de lista oficial (16GB/500GB, SKU doble 2.5GbE)
+- Unos 8–10 W en reposo según probadores; poco en términos absolutos, más que algunos equipos serie N
+- Doble 2.5GbE más un hub de Home Assistant capaz; valóralo frente al precio de lista oficial actual ($389, reserva)
+- El EQ14 ejecuta bien Home Assistant y un modelo local pequeño de 1B–3B; precio de lista oficial de la tienda $389 (16 GB / 500 GB, precio tachado $479, reserva, comprobado el 2026-12-13)
+- Fabricado en China — según Beelink, los pedidos de EE. UU., UE y Reino Unido salen de almacenes locales sin tasas de importación
+- **Compra el Beelink EQ14 si quieres un equipo eficiente para ejecutar Home Assistant más un modelo local pequeño, y valoras una red doble Ethernet real.** Es un punto de entrada a un hogar inteligente local al precio de lista oficial de $389 (precio tachado $479, reserva; comprobado el 2026-12-13) —
+- $389 precio de lista oficial
+- **La tienda oficial de Beelink lista actualmente el EQ14 N150 en una sola configuración: 16 GB de RAM, 500 GB SSD, doble 2.5GbE — no existe un SKU de 8 GB ni de 32 GB, y la RAM no se puede ampliar más allá de 16 GB en esta plataforma.** Los precios de abajo son precios de lista de la tienda oficial 
+- $389 (precio tachado $479), reserva
+- La tienda oficial de Beelink lista actualmente el SKU de 16 GB/500 GB a $389 (precio tachado $479) con el estado de reserva (Pre-order), comprobado el 2026-12-13. Los precios de minoristas externos (por ejemplo Amazon) no se han verificado y pueden variar — consulta el anuncio actual.
+- $389 precio de lista oficial
+- **Ambos usan el mismo Intel N150: la decisión está entre la red, el límite de RAM y el precio; los precios de lista oficiales están en la tabla.**
+- G3 Plus en precio de lista
+- **Especificaciones del fabricante, contrastadas con la ficha oficial de Beelink y pruebas independientes.** La RAM es DDR4 de un canal y está limitada a 16 GB: una restricción real para la IA, sin vía de ampliación. El almacenamiento y la red varían según la versión del EQ14, así que revisa el anunc
+- SSD M.2 SATA III de 500 GB en la tienda oficial; 2× M.2 2280; hasta 8 TB en total
+- ~6 W base; límites de potencia 20–25 W; unos 8–10 W en reposo según probadores
+- Integrada en la carcasa: solo hace falta un cable de red (según probadores)
+- $389 precio de lista oficial de la tienda (precio tachado $479, reserva; comprobado el 2026-12-13 — volátil, verifica antes de comprar)
+- Qué midieron probadores independientes
+- **Tres fuentes externas midieron o abrieron un EQ14; PromptQuorum no ha probado ninguno.** Las versiones difieren: la unidad de Notebookcheck tenía dos puertos Gigabit, no 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W de media, ~32 W máximo
+- 23,5 dB(A) reposo, 24,4 dB(A) carga máx.
+- M.2 SATA III, unos 500 MB/s
+- La unidad incluida es SATA, unos 500 MB/s en secuencial; las ranuras también admiten discos NVMe.
+- Las pruebas: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone (alemán)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor (inglés)](https://hostbor.com/beelink-eq14-review/).
+- **Un servidor Home Assistant suele funcionar las 8.760 horas del año, así que el consumo en reposo es un criterio de compra real.** Probadores independientes midieron unos 8–10 W en reposo: Notebookcheck 7,9–9,1 W y SmartZone 8–10 W. Es poco en términos absolutos, aunque Notebookcheck lo consideró m
+- EQ14, casi siempre en reposo (~9 W de media)
+- ~$20–28 a $0.25–0.35/kWh (según región y tarifa)
+- Sin medición con el mismo método
+- Mini PC Ryzen (clase SER8)
+- Consulta el análisis del SER8
+- El cálculo: 9 W × 24 horas × 365 días ÷ 1000 = 78,8 kWh/año. Multiplica por tu precio de la electricidad; las tarifas de arriba son solo orientativas.
+- Con carga el consumo sube: Notebookcheck midió unos 21 W de media y 32 W como máximo.
+- Un hub capaz para Home Assistant y red al precio de lista oficial de $389 (precio tachado $479, reserva)
+- Bajo consumo para un equipo 24/7: unos 8–10 W en reposo según mediciones independientes
+- Fuente integrada en la carcasa, sin adaptador externo
+- **Los precios cambian de una semana a otra — consulta el precio en vivo en lugar de fiarte de una cifra fija.** Precio comprobado: 2026-12-13 (precio de lista de la tienda oficial de Beelink, en dólares). Configuración listada: 16 GB RAM / 500 GB SSD, doble 2.5GbE — la única configuración de la tien
+- $389 para 16 GB / 500 GB, doble 2.5GbE (reserva, comprobado el 2026-12-13)
+- $479 mostrado como precio de referencia tachado — una referencia, no un precio de mercado garantizado
+- $389 es el precio de lista de la propia tienda oficial de Beelink (precio tachado $479). Los precios de minoristas externos (por ejemplo Amazon) no se han verificado y pueden variar — consulta el anuncio actual.
+- Envío y disponibilidad: Beelink indica que los pedidos de EE. UU., UE y Reino Unido salen de almacenes locales sin tasas de importación; el resto se envía desde China. Las opciones de enchufe figuraban como reserva el 2026-12-13.
+- $389 precio de lista oficial
+- **En el rango de unos $330–$390 de precio de lista, el EQ14 y el GMKtec G3 Plus son dos opciones N150. Por encima, la decisión cambia.**
+- **Necesitas doble Ethernet o USB-C →** el Beelink EQ14 (esta página; precio de lista oficial $389, reserva).
+- **¿Necesitas RAM ampliable? →** [GMKtec G3 Plus](/es/smart-home/gmktec-g3-plus-local-ai-review) — la misma CPU N150, hasta 32 GB (tienda oficial el 2026-12-13: $329.99 por 16 GB / 512 GB, precio tachado $439.99; comprueba el stock).
+- **¿Quieres IA local 7B rápida? →** [Beelink SER8](/es/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS; la tienda oficial mostraba el 2026-10-25 la versión 24 GB DDR5 / 1 TB a $799 (precio tachado $959), un salto real en velocidad de IA.
+- La tienda oficial de Beelink lista la configuración de 16 GB / 500 GB con doble 2.5GbE a $389 (precio tachado $479) con el estado de reserva (Pre-order), comprobado el 2026-12-13. Es la única configuración listada allí. Los precios de minoristas externos (por ejemplo Amazon) no se han verificado y p
+- Probadores independientes midieron unos 8–10 W en reposo; Notebookcheck registró unos 21 W de media y 32 W como máximo con carga. A 9 W todo el año son unos 79 kWh.
+- Ambos usan el Intel N150. El 2026-12-13 las tiendas oficiales mostraban el EQ14 a $389 (16 GB / 500 GB) y el G3 Plus a $329.99 (16 GB / 512 GB), así que el G3 Plus era más barato. El EQ14 tiene doble 2.5GbE y un puerto USB-C, ideal para un hub centrado en la red; el G3 Plus tiene un puerto 2.5GbE pe
+- Su bajo consumo en reposo, unos 8–10 W, abarata tenerlo siempre encendido, y Notebookcheck señaló temperaturas de superficie bajas y un ventilador silencioso. No hay datos de durabilidad a largo plazo porque PromptQuorum no ha tenido uno funcionando de forma continua.
+- Se fabrica en China. Beelink indica que los pedidos a EE. UU., la UE y Reino Unido salen de almacenes locales sin tasas de importación; otras regiones reciben envíos desde China y pueden pagar aranceles o impuestos. Revisa el total al pagar.
+- ¿Es silencioso el Beelink EQ14 y necesita adaptador externo?
+- En su unidad de prueba, Notebookcheck midió a 15 cm 23,5 dB(A) en reposo y 24,4 dB(A) con carga máxima, apenas audible. La fuente está integrada en la carcasa: basta un cable de red. PromptQuorum no lo ha medido.
+- Beelink EQ14 o Mini S13: ¿en qué se diferencian?
+- Ambos usan el Intel N150 con 16 GB de DDR4. La mayoría de las fichas, incluida [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), indican un solo puerto Gigabit en el Mini S13, mientras que el EQ14 de la tienda Beelink tiene dos puertos 2.5GbE. Algunos anuncios difieren, así que compruébalo. P
+- ¿Debo tener en cuenta el RGPD al usar el Beelink EQ14?
+- Si tratas datos personales, pueden aplicarse las normas de protección de datos. Al ejecutar Home Assistant y el modelo en el equipo, el tratamiento se queda en tu red salvo que un complemento envíe datos fuera. Puede simplificar el cumplimiento, pero no lo sustituye.
+- ¿Sirve el Beelink EQ14 para una pequeña empresa?
+- Para tareas ligeras: hub de automatización local, equipo de red con dos puertos 2.5GbE o un modelo 1B–3B para clasificar y resumir. Se queda corto para un asistente 7B con varios usuarios. PromptQuorum no lo ha probado en una empresa.
+- El Beelink EQ14 es una mini PC compacta con Intel N150, 16 GB DDR4 (tope duro, sin vía de ampliación) y doble 2.5GbE en su SKU habitual. Ejecuta Home Assistant y un modelo local pequeño de 1B–3B; el precio de lista oficial de la tienda es $389 (16 GB/500 GB, precio tachado $479, reserva, comprobado 
+- Beelink EQ14（Intel N150、16GB DDR4、主流SKUはデュアル2.5GbE）は、ローカル優先のスマートホーム向けに作られたコンパクトなミニPCです。Beelink公式ストアは16GB／500GB構成を389ドル（比較価格479ドル、予約注文。公式ストアの表示価格、2026-12-13確認。米国価格のため日本での価格は異なります）で掲載しています。Home Assistantと小型ローカルモデルを快適に動かせますが、本当の強みは2つの2.5GbEイーサネットポートです — GMKtec G3 Plusはポート1つです。このレビューではメーカーおよび独立系情報源に照らして
+- Beelink EQ14 N150 レビュー2026：公式ストア表示価格（389ドル、予約注文）、スコアカード、LAN仕様の注意点、G3 Plusとの直接比較。デュアル2.5GbEを備えたHome Assistant機。
+- Beelink EQ14（2026）：Intel N150、16GB DDR4、デュアル2.5GbE、公式ストア表示価格389ドル（予約注文）。スコアカード、構成の選び方、AIではなくネットワークが「買い」の理由を解説。
+- **Beelink EQ14（Intel N150、16GB DDR4、デュアル2.5GbE）は、Home Assistantと小型の1B〜3Bローカルモデルを快適に動かすコンパクトなミニPCです。Beelink公式ストアは16GB／500GB構成を389ドル（比較価格479ドル、予約注文。公式ストアの表示価格、2026-12-13確認）で掲載しています。** PromptQuorumの評価（メーカー仕様と独立系レビューソースに基づく）：総合8.4/10。際立つ特長はこのクラスでは珍しいデュアル2.5GbEネットワークですが、RAMは16GBが上限で増設経路はなく、Beelinkはほぼ同じ見た
+- Home Assistantとネットワークには向いていますが、AIには現実的な制約があります。Intel N150（4コア）、Intel UHDグラフィックス、16GBのシングルチャネルDDR4は、Home Assistant、アドオン、小型の1B〜3Bローカルモデルを快適に動かします。7Bモデルは読み込めますが、シングルチャネルDDR4の帯域とAIアクセラレータの不在により動作は遅くなります。真の強みはデュアル2.5GbEネットワーク（主流SKUのみ — デュアル1GbE版も別に存在するため購入前に要確認）で、低消費電力の強力なハブになります。公式ストアは16GB／500GBを389ドル（比
+- 公式ストア表示価格389ドル（比較価格479ドル、予約注文）16GB／500GB、2026-12-13確認 — ネットワーク重視のHome Assistant機
+- 24時間稼働させる機器としてアイドル消費電力を抑えたい（第三者テストでは約8〜10W）
+- 389ドル 公式ストア表示価格（16GB/500GB、デュアル2.5GbE SKU）
+- 第三者テストでアイドル約8〜10W。絶対値は小さいが、一部のNシリーズ機より多め
+- デュアル2.5GbEと有能なHome Assistantハブ。価値は現在の公式ストア表示価格（389ドル、予約注文）に照らして判断してください
+- EQ14はHome Assistantと小型の1B〜3Bローカルモデルを、快適に動かします。公式ストア表示価格は389ドル（16GB／500GB、比較価格479ドル、予約注文、2026-12-13確認）
+- 中国製。Beelinkによれば米国・EU・英国向けは現地倉庫から輸入手数料なしで発送
+- **Home Assistantと小型ローカルモデルを動かす効率的な機体が欲しく、本格的なデュアルイーサネットのネットワークを重視するなら、Beelink EQ14を購入してください。** 公式ストア表示価格389ドル（比較価格479ドル、予約注文、2026-12-13確認）で、ローカル優先のスマートホームへの入り口になります — 購入前に現在のリスティングを確認し、GMKtec G3 Plusと比較してください。高速なローカルアシスタントを期待して買ってはいけません — シングルチャネルDDR4のIntel N150は1B〜3Bモデルには十分ですが、それより大きいモデルには遅く、16GBのR
+- **Beelink公式ストアは現在、EQ14 N150を1つの構成のみで掲載しています：16GB RAM、500GB SSD、デュアル2.5GbE — 8GBや32GBのSKUは存在せず、このプラットフォームではRAMを16GB以上に増設することはできません。** 以下の価格は公式ストアの表示価格（米ドル、2026-12-13確認、米国価格のため日本での価格は異なります）です。第三者小売店（Amazonなど）の価格は未確認で、異なる場合があります — 購入前には必ず現在のリスティングとLAN仕様の両方を確認してください。
+- Beelink公式ストアは現在、16GB/500GB SKUを389ドル（比較価格479ドル）で掲載し、予約注文（Pre-order）と表示しています（2026-12-13確認）。第三者小売店（Amazonなど）の価格は未確認で、異なる場合があります — 現在のリスティングを確認してください。
+- **どちらもIntel N150を採用。判断の分かれ目はネットワーク、RAM上限、価格です。公式ストアの表示価格は下の表をご覧ください。**
+- **以下はメーカー仕様を、Beelink公式の掲載内容と第三者テストで確認したものです。** RAMはDDR4シングルチャネルで上限16GB。増設の余地がなく、AI用途では実際の制約になります。ストレージとLANの構成はEQ14の版によって異なるため、販売ページを確認してください。
+- 公式ストア版は500GB M.2 SATA III SSD。M.2 2280スロット×2、合計最大8TB
+- 基本約6W、電力上限20〜25W。第三者テストのアイドルは約8〜10W
+- 本体内蔵。必要なのは電源ケーブルのみ（第三者テストによる）
+- 389ドル 公式ストア表示価格（比較価格479ドル、予約注文、2026-12-13確認 — 変動あり、購入前に要確認）
+- **外部の3つの情報源がEQ14を測定または分解しました。PromptQuorumはテストしていません。** 個体の版は異なり、Notebookcheckの機体は2.5GbEではなくギガビットLAN×2でした。
+- アイドル23.5dB(A)、最大負荷24.4dB(A)
+- 付属ドライブはSATA接続のため順次速度は約500MB/sです。スロットはNVMeドライブにも対応します。
+- テスト記事：[Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html)、[SmartZone（ドイツ語）](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/)、[Hostbor（英語）](https://hostbor.com/beelink-eq14-review/)。
+- **Home Assistantサーバーは通常、年間8,760時間動き続けるため、アイドル消費電力は購入時の重要な基準です。** 第三者テストではアイドル約8〜10Wで、Notebookcheckは7.9〜9.1W、SmartZoneは8〜10Wでした。絶対値は小さいものの、NotebookcheckはNシリーズとしては予想より多いと評価しています。
+- 1kWhあたり25〜35円換算で約2,000〜2,750円（地域や契約で異なる）
+- 計算式は9W×24時間×365日÷1000＝78.8kWh/年です。お使いの電気料金を掛けてください。上の単価はあくまで参考値です。
+- 負荷時はさらに増えます。Notebookcheckの測定では平均約21W、最大約32Wでした。
+- Home Assistantとネットワークのハブとして十分な性能で、公式ストアの表示価格は389ドル（通常価格479ドル、予約販売）
+- 24時間稼働向きの低消費電力：第三者測定でアイドル約8〜10W
+- **価格は週ごとに変動するため、固定の数値を信用せず、リアルタイムの価格を確認してください。** 価格確認日：2026-12-13（Beelink公式ストアの表示価格）。掲載構成：16GB RAM／500GB SSD、デュアル2.5GbE — 公式ストアで唯一の構成で、予約注文と表示されています。
+- 16GB／500GB、デュアル2.5GbEで389ドル（予約注文、2026-12-13確認）
+- 479ドルが取り消し線付きの参考価格として表示 — 参考値であり、実勢価格を保証するものではありません
+- 389ドルはBeelink公式ストアの表示価格です（比較価格479ドル）。第三者小売店（Amazonなど）の価格は未確認で、異なる場合があります — 現在のリスティングを確認してください。
+- 配送と在庫：Beelinkによれば米国・EU・英国向けは現地倉庫から輸入手数料なしで発送し、その他の地域は中国から発送します。2026-12-13時点で電源プラグの各選択肢は予約販売の表示でした。
+- **表示価格が約330〜390ドルの帯では、EQ14とGMKtec G3 PlusがN150の2つの候補です。それより上では判断が変わります。**
+- **デュアルイーサネットまたはUSB-Cが必要 →** Beelink EQ14（本ページ。公式ストア表示価格389ドル、予約注文）。
+- **RAMを増やしたい →** [GMKtec G3 Plus](/ja/smart-home/gmktec-g3-plus-local-ai-review) — 同じN150で最大32GB（2026-12-13の公式ストア：16GB／512GBが329.99ドル、通常価格439.99ドル。在庫は要確認）。
+- **7BローカルAIを速く動かしたい →** [Beelink SER8](/ja/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS。2026-10-25時点の公式ストアでは24GB DDR5／1TBが799ドル（通常価格959ドル）で、AI速度は大きく向上します。
+- Beelink公式ストアは16GB／500GBのデュアル2.5GbE構成を389ドル（比較価格479ドル）で掲載し、予約注文（Pre-order）と表示しています（2026-12-13確認）。掲載されている構成はこれのみです。第三者小売店（Amazonなど）の価格は未確認で、異なる場合があります — 購入前に現在のリスティングを確認してください。米国の表示価格のため、日本での価格は異なります。
+- 第三者テストではアイドル約8〜10W、Notebookcheckの負荷時測定は平均約21W、最大約32Wです。9Wで1年中動かすと約79kWhになります。
+- どちらもIntel N150です。2026-12-13の公式ストアではEQ14が389ドル（16GB／500GB）、G3 Plusが329.99ドル（16GB／512GB）で、G3 Plusのほうが安価でした。EQ14はデュアル2.5GbEとUSB-Cを備え、ネットワーク重視のハブに向きます。G3 Plusは2.5GbEが1ポートですがRAMを32GBまで増やせます。ネットワークか、価格とメモリの余裕かで選んでください。
+- アイドル約8〜10Wと低いため常時稼働の費用は抑えられ、Notebookcheckは表面温度の低さと静かなファンを報告しています。PromptQuorumは連続運用していないため、長期耐久性のデータはありません。
+- 製造は中国です。Beelinkによれば米国・EU・英国への注文は現地倉庫から輸入手数料なしで発送されます。その他の地域は中国からの発送となり、関税や税がかかる場合があります。購入画面の総額を確認してください。
+- Beelink EQ14は静かですか。外付け電源は必要ですか。
+- Notebookcheckがテスト機を15cmの距離で測定した値は、アイドル23.5dB(A)、最大負荷24.4dB(A)で、ほとんど聞こえません。電源は本体内蔵で、電源ケーブルだけで使えます。PromptQuorumは測定していません。
+- Beelink EQ14とMini S13の違いは何ですか。
+- どちらもIntel N150と16GBのDDR4を搭載します。[iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13)を含む多くの情報ではMini S13はギガビットLANが1ポートで、Beelinkストアで販売中のEQ14は2.5GbEが2ポートです。販売店の表記が異なる場合もあるため確認してください。PromptQuorumはどちらもテストしていません。
+- Beelink EQ14の利用で個人情報保護の法令を考慮する必要はありますか。
+- 個人データを扱う場合は、個人情報保護の規則が適用されることがあります。Home Assistantとモデルを本体で動かせば、アドオンが外部に送信しない限り処理はネットワーク内にとどまります。対応を簡単にする助けにはなりますが、対応そのものの代わりにはなりません。
+- Beelink EQ14は小規模事業に向いていますか。
+- 軽い用途には向きます。ローカルの自動化ハブ、2.5GbE×2のネットワーク機器、分類や要約用の1B〜3Bモデルの実行などです。複数人で使う7Bアシスタントには力不足です。PromptQuorumは業務環境でのテストをしていません。
+- Beelink EQ14は、16GB DDR4（上限固定、増設経路なし）と、主流SKUでデュアル2.5GbEを備えたコンパクトなIntel N150ミニPCです。Home Assistantと小型の1B〜3Bローカルモデルを動かします。公式ストア表示価格は389ドル（16GB／500GB、比較価格479ドル、予約注文、2026-12-13確認）です。ローカルLLM専用マシンではなく、ネットワーク重視のハブです — PromptQuorumの評価はメーカー仕様と独立系レビューソースに基づき、総合8.4/10（実機のハンズオンテストではありません）。
+- Beelink EQ14（Intel N150、16GB DDR4、主流 SKU 配双 2.5GbE）是一款为本地优先智能家居打造的紧凑型迷你主机。Beelink 官方商店将 16 GB / 500 GB 版本标价为 $389（划线价 $479，预购；官方商店标价，核实于 2026-12-13；为美国标价，各地价格会有差异）。它可流畅运行 Home Assistant 和一个小型本地模型，但真正的优势在于两个 2.5GbE 以太网口——GMKtec G3 Plus 只有一个。本评测对照厂商和独立来源核实其规格，对本地 LLM 速度给出务实预期，并直接与 GMKtec G3 Plus 以及 Ry
+- Beelink EQ14 N150 评测 2026：官方商店标价（$389，预购）、评分卡、LAN 版本提醒，以及与 G3 Plus 的直接对比。配双 2.5GbE 的 Home Assistant 主机。
+- Beelink EQ14（2026）：Intel N150，16GB DDR4，双 2.5GbE，官方商店标价 $389（预购）。评分卡、配置建议，以及为什么它的胜负点是网络而非 AI。
+- **Beelink EQ14（Intel N150、16GB DDR4、双 2.5GbE）是一款紧凑型迷你主机，可流畅运行 Home Assistant 和一个 1B–3B 小型本地模型；Beelink 官方商店将 16 GB / 500 GB 版本标价为 $389（划线价 $479，预购；官方商店标价，核实于 2026-12-13）。** PromptQuorum 基于厂商规格和独立评测来源的评估：综合 8.4/10。它的亮点是双 2.5GbE 网络——在同类产品中罕见——但内存上限固定为 16 GB，没有升级路径，而且 Beelink 还出售外观几乎相同的双 1GbE 版本，购买前请务必确
+- 适合 Home Assistant 和网络用途，但 AI 方面有明确限制。Intel N150（4 核）、Intel UHD 核显以及 16GB 单通道 DDR4 能从容运行 Home Assistant、插件以及一个 1B–3B 小型本地模型。7B 模型能加载，但由于单通道 DDR4 带宽和缺少 AI 加速器而运行缓慢。它真正的亮点是双 2.5GbE 网络（主流 SKU 配备，也存在单独的双 1GbE 版本，购买前请核实），这让它成为强大的低功耗枢纽。官方商店将 16 GB / 500 GB 版本标价为 $389（划线价 $479，预购；核实于 2026-12-13）——它是网络优先之选，而
+- 官方商店标价 $389（划线价 $479，预购），16 GB / 500 GB，核实于 2026-12-13 — 网络优先的 Home Assistant 主机
+- 你希望 24/7 常开设备的空载功耗低（独立评测实测约 8–10W）
+- $389 官方商店标价（16GB/500GB，双 2.5GbE 版本）
+- 独立评测实测空载约 8–10W；绝对值低，但高于部分 N 系列小主机
+- 双 2.5GbE 加上称职的 Home Assistant 主机；性价比请对照当前官方商店标价（$389，预购）判断
+- EQ14 可流畅运行 Home Assistant 和一个 1B–3B 小型本地模型；官方商店标价 $389（16 GB / 500 GB，划线价 $479，预购，核实于 2026-12-13）
+- 中国制造——Beelink 表示美国、欧盟和英国订单从当地仓库发货，不收进口费用
+- **如果你想要一台高效的主机来运行 Home Assistant 加一个小型本地模型，并且看重真正的双以太网网络，就买 Beelink EQ14。** 官方商店标价 $389（划线价 $479，预购；核实于 2026-12-13），它是进入本地优先智能家居的起点——购买前请查看当前商品页并与 GMKtec G3 Plus 对比。不要指望它是快速的本地助手——搭配单通道 DDR4 的 Intel N150 处理 1B–3B 模型没问题，但更大的模型就会变慢，而且 16GB 的内存上限完全没有升级路径。\n\n**Beelink EQ14 并非因为搭载 N150 而成为最佳迷你主机——许多主机都用
+- **Beelink 官方商店目前只列出一种 EQ14 N150 配置：16GB 内存、500GB 固态硬盘、双 2.5GbE——没有 8GB 或 32GB 版本，且该平台的内存无法扩展至 16GB 以上。** 以下价格为官方商店的美元标价（核实于 2026-12-13；为美国标价，各地价格会有差异）；第三方零售商（如 Amazon）的价格未经核实，可能不同——购买前请务必确认当前商品页和 LAN 版本。
+- Beelink 官方商店目前将 16GB/500GB 版本标价为 $389（划线价 $479），状态为预购（Pre-order）（核实于 2026-12-13）。第三方零售商（如 Amazon）的价格未经核实，可能不同——请查看当前商品页。
+- **两者都使用 Intel N150——取舍在于网络、内存上限和价格；官方商店标价见下表。**
+- **以下为厂商规格，并与 Beelink 官方页面和独立评测核对。** 内存为单通道 DDR4，上限 16GB，对 AI 任务是实打实的限制且无法升级。不同版本的 EQ14 在存储和网口硬件上有差异，请核对具体商品页。
+- 官方商店版本为 500GB M.2 SATA III SSD；2× M.2 2280 插槽；合计最高 8TB
+- 基础约 6W；功耗上限 20–25W；评测实测空载约 8–10W
+- $389 官方商店标价（划线价 $479，预购；核实于 2026-12-13——价格波动，购买前请核实）
+- **三个外部来源对 EQ14 做了实测或拆解；PromptQuorum 未测试过。** 各版本不同：Notebookcheck 的样机是两个千兆网口，而非 2.5GbE。
+- Notebookcheck / SmartZone
+- 空载 23.5 dB(A)，满载 24.4 dB(A)
+- 随机硬盘为 SATA，连续读写约 500MB/s；插槽也支持 NVMe 硬盘。
+- 评测原文：[Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html)、[SmartZone（德语）](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/)、[Hostbor（英语）](https://hostbor.com/beelink-eq14-review/)。
+- **Home Assistant 服务器通常全年 8,760 小时运行，因此空载功耗是实实在在的选购标准。** 独立评测实测 EQ14 空载约 8–10W：Notebookcheck 为 7.9–9.1W，SmartZone 为 8–10W。绝对值不高，不过 Notebookcheck 认为对 N 系列芯片来说高于预期。
+- 按 $0.25–0.35/kWh 计算约 $20–28（因地区和电价而异）
+- 计算方式：9W × 24 小时 × 365 天 ÷ 1000 = 78.8 kWh/年。再乘以你当地的电价；上面的单价仅为示意。
+- 负载下功耗更高：Notebookcheck 实测平均约 21W，最高约 32W。
+- 以官方商店标价 $389（划线价 $479，预订）获得一台能胜任 Home Assistant 与网络中枢的设备
+- 适合 24/7 运行的低功耗：独立实测空载约 8–10W
+- **价格每周都在变动——请查看实时价格，而非相信一个固定数字。** 价格核实日期：2026-12-13（Beelink 官方商店标价）。列出的配置：16GB 内存 / 500GB 固态硬盘，双 2.5GbE——官方商店唯一的配置，状态为预购。
+- 16GB / 500GB 双 2.5GbE 为 $389（预购，核实于 2026-12-13）
+- $479 为划线参考价——仅为参考，并非保证的市场价
+- $389 是 Beelink 官方商店的标价（划线价 $479）。第三方零售商（如 Amazon）的价格未经核实，可能不同——请查看当前商品页。
+- 配送与供货：Beelink 表示美国、欧盟和英国订单从当地仓库发货且不收进口费用，其他地区从中国发货。2026-12-13 时各插头选项均标为预订。
+- **在约 $330–390 的标价区间，EQ14 与 GMKtec G3 Plus 是两款 N150 之选。价位更高时，取舍就不同了。**
+- **需要双以太网或 USB-C →** Beelink EQ14（本页；官方商店标价 $389，预购）。
+- **需要可升级内存 →** [GMKtec G3 Plus](/zh/smart-home/gmktec-g3-plus-local-ai-review)——同款 N150，最高 32GB（2026-12-13 官方商店：16GB / 512GB 为 $329.99，划线价 $439.99；请确认库存）。
+- **想要更快的本地 7B AI →** [Beelink SER8](/zh/smart-home/beelink-ser8-local-ai-review)——Ryzen 7 8845HS；2026-10-25 官方商店 24GB DDR5 / 1TB 标价 $799（划线价 $959），AI 速度明显提升。
+- Beelink 官方商店将 16GB / 500GB 双 2.5GbE 版本标价为 $389（划线价 $479），状态为预购（Pre-order）（核实于 2026-12-13）。这是该店列出的唯一配置。第三方零售商（如 Amazon）的价格未经核实，可能不同——购买前请查看当前商品页。以上为美国标价，各地价格会有差异。
+- 独立评测实测空载约 8–10W；Notebookcheck 测得负载下平均约 21W、最高约 32W。按 9W 全年运行，约耗电 79 kWh。
+- 两者都是 Intel N150。2026-12-13 官方商店中 EQ14 标价 $389（16GB / 500GB），G3 Plus 为 $329.99（16GB / 512GB），G3 Plus 更便宜。EQ14 有双 2.5GbE 和 USB-C，适合以网络为重的中枢；G3 Plus 只有一个 2.5GbE 网口，但内存可扩到 32GB。按你更看重网络还是价格与内存余量来选。
+- 空载约 8–10W，长期开机花费不高，Notebookcheck 还报告机身表面温度低、风扇安静。PromptQuorum 未长期连续运行过，因此没有耐久性数据。
+- 它在中国制造。Beelink 表示发往美国、欧盟和英国的订单从当地仓库发货且不收进口费用；其他地区从中国发货，可能需缴纳关税或税费。请以结算总额为准。
+- Beelink EQ14 安静吗？需要外置电源适配器吗？
+- Notebookcheck 在 15 厘米处实测其样机空载 23.5 dB(A)、满载 24.4 dB(A)，几乎听不到。电源内置于机身，只需一根电源线。PromptQuorum 未做过测量。
+- Beelink EQ14 和 Mini S13 有什么区别？
+- 两者都使用 Intel N150 和 16GB DDR4。包括 [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13) 在内的多数资料显示 Mini S13 只有一个千兆网口，而 Beelink 商店在售的 EQ14 有两个 2.5GbE 网口。部分零售页面说法不同，请核对。PromptQuorum 两款都未测试。
+- 使用 Beelink EQ14 需要考虑数据保护法规吗？
+- 如果处理个人数据，数据保护规则可能适用。在本机运行 Home Assistant 和模型，只要没有插件向外发送数据，处理过程就留在你的网络内。这能简化合规工作，但不能替代合规。
+- 适合轻量任务：本地自动化中枢、带两个 2.5GbE 网口的网络设备，或运行 1B–3B 模型做分类和摘要。要给多人用 7B 助手则性能不足。PromptQuorum 未在企业环境中测试过。
+- Beelink EQ14 是一款紧凑型 Intel N150 迷你主机，配 16GB DDR4（上限固定，无升级路径）和主流 SKU 配备的双 2.5GbE。可运行 Home Assistant 和一个 1B–3B 小型本地模型；官方商店标价 $389（16GB/500GB，划线价 $479，预购，核实于 2026-12-13）。这是一台网络优先的枢纽主机，而非本地 LLM 机器——PromptQuorum 基于厂商规格和独立评测来源的评估，综合评分 8.4/10，并非对实体样机的动手测试。
+- Beelink EQ14(Intel N150, 16GB DDR4, 주류 SKU 기준 듀얼 2.5GbE)는 로컬 우선 스마트홈을 위해 설계된 소형 미니 PC입니다. Beelink 공식 스토어는 16GB/500GB 구성을 $389(취소선 가격 $479, 예약 주문, 공식 스토어 표시 가격, 2026-12-13 확인, 미국 가격이므로 국내 가격은 다를 수 있음)로 표시합니다. Home Assistant와 소형 로컬 모델을 잘 구동하지만, 진짜 강점은 GMKtec G3 Plus가 포트 하나인 데 비해 2.5GbE 이더넷 포트 두 개를 제공한
+- Beelink EQ14 N150 리뷰 2026: 공식 스토어 가격($389, 예약 주문), 점수표, LAN 버전 주의사항, G3 Plus 비교. 듀얼 2.5GbE Home Assistant 박스.
+- Beelink EQ14(2026): Intel N150, 16GB DDR4, 듀얼 2.5GbE, 공식 스토어 표시 가격 $389(예약 주문). 평가 점수표, 구성 선택 가이드, 그리고 AI가 아니라 네트워킹이 구매 이유인 까닭.
+- **Beelink EQ14(Intel N150, 16GB DDR4, 듀얼 2.5GbE)는 Home Assistant와 소형 1B–3B 로컬 모델을 잘 구동하는 소형 미니 PC이며, Beelink 공식 스토어는 16GB/500GB 구성을 $389(취소선 가격 $479, 예약 주문, 공식 스토어 표시 가격, 2026-12-13 확인)로 표시합니다.** PromptQuorum의 평가는 제조사 사양과 독립 리뷰 출처를 근거로 하며, 종합 8.4/10점입니다. 이 제품의 강점은 이 등급에서는 드문 듀얼 2.5GbE 네트워킹이지만, RAM은 
+- 네트워킹과 Home Assistant에는 적합하지만 AI에는 실질적인 한계가 있습니다. Intel N150(4코어), Intel UHD 그래픽, 16GB 싱글 채널 DDR4는 Home Assistant, 애드온, 소형 1B–3B 로컬 모델을 무리 없이 구동합니다. 7B 모델은 로드는 되지만 싱글 채널 DDR4 대역폭과 AI 가속기 부재로 인해 느리게 동작합니다. 진짜 강점은 듀얼 2.5GbE 네트워킹(주류 SKU 기준 — 별도의 듀얼 1GbE 버전도 존재하므로 구매 전 확인 필요)으로, 강력한 저전력 허브가 됩니다. 공식 스토어는 
+- 공식 스토어 표시 가격 $389(취소선 가격 $479, 예약 주문), 16GB/500GB 기준, 2026-12-13 확인 — 네트워킹 중심 Home Assistant 박스
+- 24시간 켜 두는 기기의 낮은 유휴 전력을 원한다(외부 리뷰 측정 약 8–10W)
+- $389 공식 스토어 표시 가격 (16GB/500GB, 듀얼 2.5GbE SKU)
+- 외부 리뷰 측정 유휴 약 8–10W. 절대값은 낮지만 일부 N 시리즈 기기보다 높음
+- 듀얼 2.5GbE와 유능한 Home Assistant 허브를 갖췄으며, 가치는 현재 공식 스토어 표시 가격($389, 예약 주문)과 비교해 판단하십시오
+- EQ14는 Home Assistant와 소형 1B–3B 로컬 모델을 잘 구동하며, 공식 스토어 표시 가격은 $389입니다(16GB/500GB, 취소선 가격 $479, 예약 주문, 2026-12-13 확인)
+- 중국 생산 — Beelink에 따르면 미국, EU, 영국 주문은 현지 창고에서 수입 수수료 없이 발송
+- **Home Assistant와 소형 로컬 모델을 구동할 효율적인 장비를 원하고 실제 듀얼 이더넷 네트워킹을 중시한다면 Beelink EQ14를 구매하십시오.** 공식 스토어 표시 가격 $389(취소선 가격 $479, 예약 주문, 2026-12-13 확인)로 로컬 우선 스마트홈에 입문하는 시작점입니다 — 구매 전 현재 목록을 확인하고 GMKtec G3 Plus와 비교하십시오. 빠른 로컬 어시스턴트를 기대하고 구매하지는 마십시오 — 싱글 채널 DDR4를 쓰는 Intel N150은 1B–3B 모델에는 적합하지만 그보다 큰 모델에서는 느
+- **Beelink 공식 스토어는 현재 EQ14 N150을 한 가지 구성으로만 판매합니다: 16GB RAM, 500GB SSD, 듀얼 2.5GbE — 8GB나 32GB SKU는 없으며, 이 플랫폼에서는 RAM을 16GB 이상으로 확장할 수 없습니다.** 아래 가격은 공식 스토어의 표시 가격(미국 달러, 2026-12-13 확인)이며 미국 가격이므로 국내 가격은 다를 수 있습니다. 외부 판매처(예: Amazon)의 가격은 확인하지 않았으며 다를 수 있으므로, 구매 전 항상 현재 목록과 LAN 버전을 확인하십시오.
+- Beelink 공식 스토어는 현재 16GB/500GB SKU를 $389(취소선 가격 $479)로 표시하며 예약 주문(Pre-order) 상태입니다(2026-12-13 확인). 외부 판매처(예: Amazon)의 가격은 확인하지 않았으며 다를 수 있으므로 현재 목록을 확인하십시오.
+- **두 제품 모두 Intel N150입니다. 네트워크, RAM 상한, 가격이 선택 기준이며 공식 스토어 표시 가격은 아래 표에 있습니다.**
+- **아래는 제조사 사양이며 Beelink 공식 페이지와 외부 리뷰로 확인했습니다.** RAM은 싱글 채널 DDR4이고 16GB가 상한이라 AI 작업에서 실제 제약이 되며 업그레이드할 수 없습니다. 저장장치와 LAN 구성은 EQ14 버전마다 다르니 판매 페이지를 확인하세요.
+- 공식 스토어 모델은 500GB M.2 SATA III SSD, M.2 2280 슬롯 2개, 합계 최대 8TB
+- 기본 약 6W, 전력 한도 20–25W, 외부 리뷰 측정 유휴 약 8–10W
+- 본체 내장 — 전원 케이블만 있으면 됨(외부 리뷰 기준)
+- $389 공식 스토어 표시 가격(취소선 가격 $479, 예약 주문, 2026-12-13 확인 — 변동 가능, 구매 전 확인 필요)
+- **외부 매체 세 곳이 EQ14를 측정하거나 분해했으며 PromptQuorum은 테스트하지 않았습니다.** 버전마다 다르며 Notebookcheck의 기기는 2.5GbE가 아닌 기가비트 포트 2개였습니다.
+- Notebookcheck / SmartZone
+- 유휴 23.5dB(A), 최대 부하 24.4dB(A)
+- 기본 드라이브는 SATA라 순차 속도는 약 500MB/s입니다. 슬롯은 NVMe 드라이브도 지원합니다.
+- 리뷰 원문: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone(독일어)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor(영어)](https://hostbor.com/beelink-eq14-review/).
+- **Home Assistant 서버는 보통 1년 8,760시간 내내 켜져 있어 유휴 전력은 실제 구매 기준입니다.** 외부 리뷰에서는 유휴 약 8–10W가 측정되었습니다. Notebookcheck는 7.9–9.1W, SmartZone은 8–10W였습니다. 절대값은 낮지만 Notebookcheck는 N 시리즈 칩치고는 예상보다 높다고 평가했습니다.
+- $0.25–0.35/kWh 기준 약 $20–28(지역과 요금제에 따라 다름)
+- 계산식: 9W × 24시간 × 365일 ÷ 1000 = 78.8kWh/년. 현지 전기 요금을 곱하세요. 위 단가는 참고용입니다.
+- 부하 시에는 더 높아집니다. Notebookcheck 측정은 평균 약 21W, 최대 약 32W였습니다.
+- 공식 스토어 표시 가격 $389(정가 $479, 예약 주문)에 Home Assistant와 네트워크 허브 역할을 충분히 수행
+- 24시간 운용에 적합한 저전력: 외부 측정 유휴 약 8–10W
+- 전원 공급 장치가 본체에 내장되어 외장 어댑터가 없음
+- **가격은 주마다 변동하므로 고정된 수치를 믿기보다 실시간 가격을 확인하십시오.** 가격 확인일: 2026-12-13(Beelink 공식 스토어 표시 가격). 표시된 구성: 16GB RAM / 500GB SSD, 듀얼 2.5GbE — 공식 스토어의 유일한 구성이며 예약 주문 상태입니다.
+- 16GB/500GB, 듀얼 2.5GbE 기준 $389(예약 주문, 2026-12-13 확인)
+- $479가 취소선 참고 가격으로 표시됨 — 참고용일 뿐 실제 시장 가격을 보장하지 않음
+- $389는 Beelink 공식 스토어의 표시 가격입니다(취소선 가격 $479). 외부 판매처(예: Amazon)의 가격은 확인하지 않았으며 다를 수 있으므로 현재 목록을 확인하십시오.
+- 배송 및 재고: Beelink에 따르면 미국, EU, 영국 주문은 현지 창고에서 수입 수수료 없이 발송되고 그 외 지역은 중국에서 발송됩니다. 2026-12-13 기준 전원 플러그 옵션은 모두 예약 주문으로 표시되었습니다.
+- **표시 가격 약 $330–390 구간에서는 EQ14와 GMKtec G3 Plus가 N150 선택지입니다. 그 이상에서는 판단이 달라집니다.**
+- **듀얼 이더넷이나 USB-C가 필요하다면 →** Beelink EQ14(이 페이지, 공식 스토어 표시 가격 $389, 예약 주문).
+- **RAM 업그레이드가 필요하다면 →** [GMKtec G3 Plus](/ko/smart-home/gmktec-g3-plus-local-ai-review) — 같은 N150, 최대 32GB(2026-12-13 공식 스토어: 16GB/512GB $329.99, 정가 $439.99. 재고 확인 필요).
+- **더 빠른 로컬 7B AI를 원한다면 →** [Beelink SER8](/ko/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS. 2026-10-25 공식 스토어에서 24GB DDR5 / 1TB는 $799(정가 $959)였고 AI 속도가 확실히 올라갑니다.
+- Beelink 공식 스토어는 16GB/500GB 듀얼 2.5GbE 구성을 $389(취소선 가격 $479)로 표시하며 예약 주문(Pre-order) 상태입니다(2026-12-13 확인). 해당 스토어에 표시된 유일한 구성입니다. 외부 판매처(예: Amazon)의 가격은 확인하지 않았으며 다를 수 있으므로 구매 전 현재 목록을 확인하십시오. 미국 표시 가격이므로 국내 가격은 다를 수 있습니다.
+- 외부 리뷰 측정은 유휴 약 8–10W이며 Notebookcheck의 부하 측정은 평균 약 21W, 최대 약 32W입니다. 9W로 1년 내내 켜 두면 약 79kWh입니다.
+- 두 제품 모두 Intel N150입니다. 2026-12-13 공식 스토어에서 EQ14는 $389(16GB/500GB), G3 Plus는 $329.99(16GB/512GB)로 G3 Plus가 더 저렴했습니다. EQ14는 듀얼 2.5GbE와 USB-C가 있어 네트워크 중심 허브에 맞고, G3 Plus는 2.5GbE가 1개지만 RAM을 32GB까지 늘릴 수 있습니다. 네트워크와 가격·메모리 여유 중 무엇이 중요한지로 고르세요.
+- 유휴 약 8–10W라 상시 가동 비용이 낮고, Notebookcheck는 낮은 표면 온도와 조용한 팬을 보고했습니다. PromptQuorum은 연속 가동해 본 적이 없어 장기 내구성 데이터는 없습니다.
+- 중국에서 생산됩니다. Beelink에 따르면 미국, EU, 영국 주문은 현지 창고에서 수입 수수료 없이 발송되고, 다른 지역은 중국에서 발송되어 관세나 세금이 붙을 수 있습니다. 결제 총액을 확인하세요.
+- Beelink EQ14는 조용한가요? 외장 전원 어댑터가 필요한가요?
+- Notebookcheck가 테스트 기기를 15cm 거리에서 측정한 값은 유휴 23.5dB(A), 최대 부하 24.4dB(A)로 거의 들리지 않습니다. 전원 공급 장치가 내장되어 전원 케이블만 있으면 됩니다. PromptQuorum은 측정하지 않았습니다.
+- Beelink EQ14와 Mini S13의 차이는 무엇인가요?
+- 둘 다 Intel N150과 16GB DDR4를 씁니다. [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13)을 포함한 대부분의 자료는 Mini S13이 기가비트 포트 1개라고 하고, Beelink 스토어의 EQ14는 2.5GbE 포트 2개입니다. 판매처 표기가 다를 수 있으니 확인하세요. PromptQuorum은 두 제품 모두 테스트하지 않았습니다.
+- Beelink EQ14를 사용할 때 개인정보 보호법을 고려해야 하나요?
+- 개인정보를 처리한다면 보호 규정이 적용될 수 있습니다. Home Assistant와 모델을 기기에서 실행하면 애드온이 외부로 데이터를 보내지 않는 한 처리는 내 네트워크에 머뭅니다. 준수 작업을 단순화할 수는 있지만 대신해 주지는 않습니다.
+- Beelink EQ14는 소규모 사업장에 적합한가요?
+- 가벼운 작업에는 적합합니다. 로컬 자동화 허브, 2.5GbE 포트 2개를 갖춘 네트워크 기기, 분류·요약용 1B–3B 모델 실행 등입니다. 여러 사용자를 위한 7B 어시스턴트에는 부족합니다. PromptQuorum은 업무 환경에서 테스트하지 않았습니다.
+- Beelink EQ14는 16GB DDR4(고정, 업그레이드 경로 없음)와 주류 SKU 기준 듀얼 2.5GbE를 갖춘 소형 Intel N150 미니 PC입니다. Home Assistant와 소형 1B–3B 로컬 모델을 구동하며, 공식 스토어 표시 가격은 $389입니다(16GB/500GB, 취소선 가격 $479, 예약 주문, 2026-12-13 확인). 로컬 LLM 머신이 아니라 네트워킹 중심 허브이며 — PromptQuorum의 평가는 제조사 사양과 독립 리뷰 출처를 근거로 종합 8.4/10점을 매겼으며, 실물 장비를 직접 테스트한
+- O Beelink EQ14 (Intel N150, 16 GB DDR4, dois 2.5GbE na SKU principal) é um mini PC compacto feito para uma casa inteligente com IA local. A loja oficial da Beelink lista a configuração de 16 GB / 500 GB por US$ 389 (preço riscado de US$ 479, pré-venda; preço de tabela da loja oficial, conferido em 2
+- Análise Beelink EQ14 2026: preço de tabela oficial (US$ 389, pré-venda), scorecard, aviso da variante de rede, vs G3 Plus. Hub Home Assistant, dois 2.5GbE.
+- Beelink EQ14 (2026): Intel N150, 16 GB DDR4, dois 2.5GbE, US$ 389 preço de tabela oficial (pré-venda). Scorecard, escolha de configuração e por que a rede — não a IA — é o motivo para comprar.
+- **O Beelink EQ14 (Intel N150, 16 GB DDR4, dois 2.5GbE) é um mini PC compacto que roda bem o Home Assistant e um modelo local pequeno de 1B–3B; a loja oficial da Beelink lista a configuração de 16 GB / 500 GB por US$ 389 (preço riscado de US$ 479, pré-venda; preço de tabela da loja oficial, conferido
+- Sim para Home Assistant e rede, com limites reais para IA. O Intel N150 (4 núcleos), os gráficos Intel UHD e 16 GB de DDR4 de canal único rodam o Home Assistant, os complementos e um modelo local pequeno de 1B–3B com folga. Um modelo 7B carrega, mas roda devagar por causa da banda da DDR4 de canal ú
+- Preço de tabela oficial US$ 389 (preço riscado de US$ 479, pré-venda) para 16 GB / 500 GB, conferido em 2026-12-13 — hub para Home Assistant focado em rede
+- Você quer baixo consumo em repouso num equipamento ligado 24/7 (testadores independentes mediram cerca de 8–10 W)
+- US$ 389 preço de tabela oficial (16GB/500GB, SKU dual 2.5GbE)
+- Cerca de 8–10 W em repouso segundo testadores; baixo em termos absolutos, acima de alguns série N
+- Rede dupla 2.5GbE mais um hub capaz de Home Assistant; avalie o valor frente ao preço de tabela oficial atual (US$ 389, pré-venda)
+- O EQ14 roda bem o Home Assistant e um modelo local pequeno de 1B–3B ; preço de tabela oficial da loja US$ 389 (16 GB / 500 GB, preço riscado de US$ 479, pré-venda, conferido em 2026-12-13)
+- Fabricado na China — segundo a Beelink, pedidos dos EUA, UE e Reino Unido saem de armazéns locais sem taxas de importação
+- **Compre o Beelink EQ14 se você quer uma caixa eficiente para rodar o Home Assistant mais um modelo local pequeno, e valoriza rede dupla de verdade.** É uma porta de entrada para uma casa inteligente local ao preço de tabela oficial de US$ 389 (preço riscado de US$ 479, pré-venda; conferido em 2026-
+- US$ 389 preço de tabela oficial
+- **A loja oficial da Beelink lista atualmente o EQ14 N150 em uma única configuração: 16 GB de RAM, 500 GB SSD, dual 2.5GbE — não existe SKU de 8 GB ou 32 GB, e a RAM não pode ser expandida além de 16 GB nessa plataforma.** Os preços abaixo são preços de tabela da loja oficial em dólares americanos (c
+- US$ 389 (preço riscado de US$ 479), pré-venda
+- A loja oficial da Beelink lista atualmente a SKU de 16 GB/500 GB por US$ 389 (preço riscado de US$ 479) com o status de pré-venda (Pre-order), conferido em 2026-12-13. Preços de revendedores terceiros (por exemplo, Amazon) não foram verificados e podem diferir — confira o anúncio atual.
+- US$ 389 preço de tabela oficial
+- **Ambos usam o mesmo Intel N150 — a decisão fica entre rede, limite de RAM e preço; os preços de tabela oficiais estão na tabela abaixo.**
+- US$ 329,99 (16 GB / 512 GB)
+- G3 Plus no preço de tabela
+- **Especificações do fabricante, conferidas com a página oficial da Beelink e testes independentes.** A RAM é DDR4 em canal único, limitada a 16 GB — uma restrição real para IA, sem caminho de upgrade. Armazenamento e rede variam conforme a versão do EQ14, então confira o anúncio exato.
+- SSD M.2 SATA III de 500 GB na loja oficial; 2× M.2 2280; até 8 TB no total
+- ~6 W base; limites de potência de 20–25 W; cerca de 8–10 W em repouso segundo testadores
+- Embutida no gabinete — basta um cabo de energia (segundo testadores)
+- US$ 389 preço de tabela oficial da loja (preço riscado de US$ 479, pré-venda; conferido em 2026-12-13 — volátil, confirme antes de comprar)
+- O que testadores independentes mediram
+- **Três fontes externas mediram ou abriram um EQ14; o PromptQuorum não testou nenhum.** As versões variam: a unidade do Notebookcheck tinha duas portas Gigabit, não 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W em média, ~32 W no máximo
+- 23,5 dB(A) repouso, 24,4 dB(A) carga máx.
+- M.2 SATA III, cerca de 500 MB/s
+- O disco incluído é SATA, cerca de 500 MB/s sequenciais; os slots também aceitam discos NVMe.
+- Os testes: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone (alemão)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor (inglês)](https://hostbor.com/beelink-eq14-review/).
+- **Um servidor Home Assistant costuma rodar as 8.760 horas do ano, então o consumo em repouso é um critério de compra real.** Testadores independentes mediram cerca de 8–10 W em repouso: Notebookcheck 7,9–9,1 W e SmartZone 8–10 W. É pouco em termos absolutos, embora o Notebookcheck tenha considerado 
+- EQ14, quase sempre em repouso (~9 W média)
+- ~R$ 59–79 a R$ 0,75–1,00/kWh (varia por região e tarifa)
+- Sem medição pelo mesmo método
+- Mini PC Ryzen (classe SER8)
+- O cálculo: 9 W × 24 horas × 365 dias ÷ 1000 = 78,8 kWh/ano. Multiplique pelo seu preço de energia; as tarifas acima são apenas ilustrativas.
+- Sob carga o consumo sobe: o Notebookcheck mediu cerca de 21 W em média e 32 W no máximo.
+- Um hub capaz para Home Assistant e rede pelo preço de tabela oficial de US$ 389 (preço riscado US$ 479, pré-venda)
+- Econômico para uso 24/7: cerca de 8–10 W em repouso em medições independentes
+- Fonte embutida no gabinete, sem adaptador externo
+- **Os preços mudam de semana para semana — confira o preço ao vivo em vez de confiar num valor fixo.** Preço conferido em: 2026-12-13 (preço de tabela da loja oficial da Beelink, em dólares). Configuração listada: 16 GB de RAM / 500 GB SSD, dual 2.5GbE — a única configuração da loja oficial, com o st
+- US$ 389 para 16 GB / 500 GB, dual 2.5GbE (pré-venda, conferido em 2026-12-13)
+- US$ 479 exibido como preço de referência riscado — uma referência, não um preço de mercado garantido
+- US$ 389 é o preço de tabela da própria loja oficial da Beelink (preço riscado de US$ 479). Preços de revendedores terceiros (por exemplo, Amazon) não foram verificados e podem diferir — confira o anúncio atual.
+- Envio e disponibilidade: a Beelink informa que pedidos dos EUA, UE e Reino Unido saem de armazéns locais sem taxas de importação; outras regiões recebem da China, onde podem incidir impostos como os do Brasil. As opções de plugue estavam como pré-venda em 2026-12-13.
+- US$ 389 preço de tabela oficial
+- **Na faixa de cerca de US$ 330–390 de preço de tabela, o EQ14 e o GMKtec G3 Plus são duas opções N150. Acima disso, a decisão muda.**
+- **Precisa de Ethernet dupla ou USB-C →** o Beelink EQ14 (esta página; preço de tabela oficial de US$ 389, pré-venda).
+- **Precisa de RAM expansível →** [GMKtec G3 Plus](/pt/smart-home/gmktec-g3-plus-local-ai-review) — a mesma CPU N150, até 32 GB (loja oficial em 2026-12-13: US$ 329,99 por 16 GB / 512 GB, preço riscado US$ 439,99; confira o estoque).
+- **Quer IA local 7B rápida →** [Beelink SER8](/pt/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS; a loja oficial listava em 2026-10-25 a versão 24 GB DDR5 / 1 TB por US$ 799 (preço riscado US$ 959), um salto real em velocidade de IA.
+- A loja oficial da Beelink lista a configuração de 16 GB / 500 GB com dual 2.5GbE por US$ 389 (preço riscado de US$ 479) e a marca como pré-venda (Pre-order), conferido em 2026-12-13. É a única configuração listada lá. Preços de revendedores terceiros (por exemplo, Amazon) não foram verificados e pod
+- Testadores independentes mediram cerca de 8–10 W em repouso; o Notebookcheck registrou cerca de 21 W em média e 32 W no máximo sob carga. A 9 W o ano inteiro são cerca de 79 kWh.
+- Ambos usam o Intel N150. Em 2026-12-13 as lojas oficiais listavam o EQ14 por US$ 389 (16 GB / 500 GB) e o G3 Plus por US$ 329,99 (16 GB / 512 GB), ou seja, o G3 Plus estava mais barato. O EQ14 tem 2.5GbE duplo e porta USB-C, bom para um hub voltado à rede; o G3 Plus tem uma porta 2.5GbE, mas aceita 
+- O baixo consumo em repouso, cerca de 8–10 W, torna barato mantê-lo ligado, e o Notebookcheck relatou temperaturas de superfície baixas e ventoinha silenciosa. Não há dados de durabilidade de longo prazo, pois o PromptQuorum não manteve um em operação contínua.
+- É fabricado na China. A Beelink informa que pedidos para EUA, UE e Reino Unido saem de armazéns locais sem taxas de importação; outras regiões, como o Brasil, recebem da China e podem pagar impostos. Confira o total na finalização da compra.
+- O Beelink EQ14 é silencioso e precisa de fonte externa?
+- Na unidade testada, o Notebookcheck mediu a 15 cm 23,5 dB(A) em repouso e 24,4 dB(A) em carga máxima, quase inaudível. A fonte fica dentro do gabinete: basta um cabo de energia. O PromptQuorum não fez essa medição.
+- Beelink EQ14 ou Mini S13: qual a diferença?
+- Ambos usam o Intel N150 com 16 GB de DDR4. A maioria das fichas, incluindo o [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), indica uma única porta Gigabit no Mini S13, enquanto o EQ14 da loja Beelink tem duas portas 2.5GbE. Alguns anúncios divergem, então confira. O PromptQuorum não testou
+- Preciso considerar a LGPD ao usar o Beelink EQ14?
+- Se você trata dados pessoais, a LGPD pode se aplicar. Rodando o Home Assistant e o modelo no próprio aparelho, o tratamento fica na sua rede, a menos que um complemento envie dados para fora. Isso pode simplificar a adequação, mas não a substitui.
+- O Beelink EQ14 serve para uma pequena empresa?
+- Para tarefas leves: hub local de automação, equipamento de rede com duas portas 2.5GbE ou um modelo 1B–3B para classificar e resumir. É fraco demais para um assistente 7B com vários usuários. O PromptQuorum não o testou em empresa.
+- O Beelink EQ14 é um mini PC compacto com Intel N150 e 16 GB de DDR4 (teto rígido, sem upgrade) e dual 2.5GbE na SKU principal. Ele roda o Home Assistant e um modelo local pequeno de 1B–3B ; o preço de tabela oficial da loja é US$ 389 (16 GB/500 GB, preço riscado de US$ 479, pré-venda, conferido em 2
+- يُعد Beelink EQ14 (بمعالج Intel N150، و16 GB من ذاكرة DDR4، ومنفذي 2.5GbE مزدوجين في الإصدار الرئيسي) حاسوبًا صغيرًا مدمجًا مصمَّمًا لمنزل ذكي يعتمد على المعالجة المحلية أولًا. يُدرج متجر Beelink الرسمي إصدار 16 GB / 500 GB بسعر $389 (السعر المشطوب $479، طلب مسبق؛ سعر القائمة في المتجر الرسمي، مُتحق
+- مراجعة Beelink EQ14 N150 2026: سعر القائمة الرسمي ($389، طلب مسبق)، بطاقة تقييم، تحذير إصدار الشبكة، مقارنة مع G3 Plus. Home Assistant بمنفذي 2.5GbE.
+- Beelink EQ14 (2026): Intel N150، و16 GB DDR4، ومنفذا 2.5GbE مزدوجان، بسعر قائمة رسمي $389 (طلب مسبق). بطاقة تقييم، واختيارات التكوين، ولماذا شبكته — لا ذكاؤه الاصطناعي — هي سبب شرائه.
+- **يُعد Beelink EQ14 (بمعالج Intel N150، و16 GB DDR4، ومنفذي 2.5GbE مزدوجين) حاسوبًا صغيرًا مدمجًا يُشغّل Home Assistant ونموذجًا محليًا صغيرًا من فئة 1B–3B بشكل جيد؛ ويُدرج متجر Beelink الرسمي إصدار 16 GB / 500 GB بسعر $389 (السعر المشطوب $479، طلب مسبق؛ سعر القائمة في المتجر الرسمي، مُتحقَّق منه بت
+- نعم لـ Home Assistant والشبكة، مع حدود حقيقية للذكاء الاصطناعي. يُشغّل معالج Intel N150 (4 أنوية)، ورسوميات Intel UHD، و16 GB من ذاكرة DDR4 أحادية القناة، كلًّا من Home Assistant والإضافات ونموذجًا محليًا صغيرًا من فئة 1B–3B بأريحية. أما نموذج 7B فيُحمَّل لكنه يعمل ببطء بسبب عرض نطاق DDR4 أحادية الق
+- سعر القائمة الرسمي $389 (السعر المشطوب $479، طلب مسبق) لإصدار 16 GB / 500 GB، مُتحقَّق منه بتاريخ 2026-12-13 — حاسوب Home Assistant يُقدِّم الشبكة أولًا
+- تريد استهلاكًا منخفضًا في الخمول لجهاز يعمل 24/7 (قاس مراجعون مستقلون نحو 8–10 W)
+- $389 سعر القائمة الرسمي (16GB/500GB, dual 2.5GbE SKU)
+- نحو 8–10 W في الخمول وفق مراجعين مستقلين؛ منخفض مطلقًا لكنه أعلى من بعض أجهزة الفئة N
+- منفذا 2.5GbE مزدوجان ومحور Home Assistant قادر؛ قيِّم القيمة قياسًا إلى سعر القائمة الرسمي الحالي ($389، طلب مسبق)
+- يُشغّل EQ14 كلًّا من Home Assistant ونموذج محلي صغير من فئة 1B–3B بشكل جيد؛ سعر القائمة الرسمي في المتجر $389 (إصدار 16 GB / 500 GB، السعر المشطوب $479، طلب مسبق، مُتحقَّق منه بتاريخ 2026-12-13)
+- صُنع في الصين — وفق Beelink تُشحن طلبات أمريكا والاتحاد الأوروبي وبريطانيا من مستودعات محلية دون رسوم استيراد
+- **اشترِ Beelink EQ14 إذا أردت جهازًا فعّالًا لتشغيل Home Assistant مع نموذج محلي صغير، وكنت تقدِّر شبكة إيثرنت مزدوجة حقيقية.** إنه نقطة دخول إلى منزل ذكي يعتمد على المعالجة المحلية أولًا بسعر القائمة الرسمي $389 (السعر المشطوب $479، طلب مسبق؛ مُتحقَّق منه بتاريخ 2026-12-13) — راجع القائمة الحالية و
+- **يُدرج متجر Beelink الرسمي حاليًا جهاز EQ14 N150 بتكوين واحد فقط: ذاكرة 16 GB، وقرص SSD بسعة 500 GB، ومنفذا 2.5GbE مزدوجان — لا يوجد إصدار بـ 8 GB أو 32 GB، ولا يمكن توسيع الذاكرة إلى ما بعد 16 GB على هذه المنصة.** الأسعار أدناه هي أسعار القائمة في المتجر الرسمي بالدولار الأمريكي (مُتحقَّق منها بتا
+- $389 (السعر المشطوب $479)، طلب مسبق
+- يُدرج متجر Beelink الرسمي حاليًا إصدار 16 GB/500 GB بسعر $389 (السعر المشطوب $479) بحالة الطلب المسبق (Pre-order)، مُتحقَّق منه بتاريخ 2026-12-13. أسعار تجار التجزئة الآخرين (مثل Amazon) لم يُتحقَّق منها وقد تختلف — راجع القائمة الحالية.
+- **كلاهما يستخدم Intel N150 نفسه؛ القرار بين الشبكة وسقف الذاكرة والسعر، وأسعار القائمة الرسمية في الجدول أدناه.**
+- G3 Plus من حيث سعر القائمة
+- **المواصفات أدناه من الشركة المصنعة، وقورنت بصفحة Beelink الرسمية ومراجعات مستقلة.** الذاكرة DDR4 أحادية القناة وبحد أقصى 16 GB، وهو قيد حقيقي لمهام الذكاء الاصطناعي دون إمكانية ترقية. يختلف التخزين وعتاد الشبكة بين إصدارات EQ14، لذا راجع صفحة العرض نفسها.
+- قرص M.2 SATA III بسعة 500 GB في المتجر الرسمي؛ فتحتا M.2 2280؛ حتى 8 TB إجمالًا
+- نحو 6 W أساسي؛ حدود الطاقة 20–25 W؛ ونحو 8–10 W خمولًا بقياس المراجعين
+- مدمج داخل الهيكل — يكفي كابل كهرباء فقط (وفق مراجعين مستقلين)
+- $389 سعر القائمة الرسمي في المتجر (السعر المشطوب $479، طلب مسبق؛ مُتحقَّق منه بتاريخ 2026-12-13 — متقلب، تحقَّق قبل الشراء)
+- **قاست ثلاثة مصادر خارجية جهاز EQ14 أو فتحته، ولم يختبره PromptQuorum.** تختلف الإصدارات: كان جهاز Notebookcheck بمنفذين جيجابت لا 2.5GbE.
+- Notebookcheck / SmartZone
+- نحو 21 W متوسطًا و32 W كحد أقصى
+- 23.5 dB(A) خمولًا و24.4 dB(A) أقصى حمل
+- M.2 SATA III بنحو 500 MB/s
+- القرص المرفق من نوع SATA بسرعة تسلسلية نحو 500 MB/s، وتقبل الفتحتان أقراص NVMe أيضًا.
+- المراجعات: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html)، [SmartZone (بالألمانية)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/)، [Hostbor (بالإنجليزية)](https://hostbor.com/beelink-eq14-review/).
+- **يعمل خادم Home Assistant عادةً طوال 8,760 ساعة في السنة، لذا فاستهلاك الخمول معيار شراء حقيقي.** قاس مراجعون مستقلون نحو 8–10 W في الخمول: سجّل Notebookcheck من 7.9 إلى 9.1 W وSmartZone من 8 إلى 10 W. هذا منخفض بالقيمة المطلقة، وإن رأى Notebookcheck أنه أعلى من المتوقع لشريحة من الفئة N.
+- EQ14، خمول في الغالب (نحو 9 W متوسط)
+- ~$20–28 عند $0.25–0.35/kWh (تختلف حسب المنطقة والتعرفة)
+- لا يوجد قياس بالطريقة نفسها
+- حاسوب صغير Ryzen (فئة SER8)
+- الحساب: 9 W × 24 ساعة × 365 يومًا ÷ 1000 = 78.8 kWh سنويًا. اضرب في سعر الكهرباء لديك؛ الأسعار أعلاه للإرشاد فقط.
+- يرتفع الاستهلاك تحت الحمل: قاس Notebookcheck نحو 21 W في المتوسط و32 W كحد أقصى.
+- مركز قادر على تشغيل Home Assistant والشبكة بسعر القائمة الرسمي $389 (السعر قبل الخصم $479، طلب مسبق)
+- استهلاك منخفض للعمل 24/7: نحو 8–10 W خمولًا في قياسات مستقلة
+- مزود الطاقة مدمج داخل الهيكل دون محوّل خارجي
+- **تتحرك الأسعار أسبوعًا بأسبوع، لذا تحقَّق من السعر المباشر بدلًا من الوثوق برقم ثابت.** تاريخ التحقق من السعر: 2026-12-13 (سعر القائمة في متجر Beelink الرسمي، بالدولار). التكوين المُدرَج: ذاكرة 16 GB / قرص SSD بسعة 500 GB، منفذا 2.5GbE مزدوجان — وهو التكوين الوحيد في المتجر الرسمي، بحالة الطلب المس
+- $389 لإصدار 16 GB / 500 GB بمنفذي 2.5GbE مزدوجين (طلب مسبق، مُتحقَّق منه بتاريخ 2026-12-13)
+- يظهر $479 بوصفه سعرًا مرجعيًا مشطوبًا — مرجع فقط، وليس سعر سوق مضمونًا
+- $389 هو سعر القائمة في متجر Beelink الرسمي (السعر المشطوب $479). أسعار تجار التجزئة الآخرين (مثل Amazon) لم يُتحقَّق منها وقد تختلف — راجع القائمة الحالية.
+- الشحن والتوفر: تقول Beelink إن طلبات أمريكا والاتحاد الأوروبي وبريطانيا تُشحن من مستودعات محلية دون رسوم استيراد، وتُشحن بقية المناطق من الصين. كانت خيارات القابس معلّمة بأنها طلب مسبق في 2026-12-13.
+- **في نطاق سعر قائمة يقارب $330–390 يُعد EQ14 وGMKtec G3 Plus خيارين بمعالج N150. وفوق ذلك يتغير القرار.**
+- **تحتاج إيثرنت مزدوجًا أو USB-C ←** Beelink EQ14 (هذه الصفحة؛ سعر القائمة الرسمي $389، طلب مسبق).
+- **تحتاج ذاكرة قابلة للترقية ←** [GMKtec G3 Plus](/ar/smart-home/gmktec-g3-plus-local-ai-review) — معالج N150 نفسه وحتى 32 GB (المتجر الرسمي في 2026-12-13: ‏$329.99 لنسخة 16 GB / 512 GB، والسعر قبل الخصم $439.99؛ تحقق من التوفر).
+- **تريد ذكاءً اصطناعيًا محليًا 7B سريعًا ←** [Beelink SER8](/ar/smart-home/beelink-ser8-local-ai-review) — بمعالج Ryzen 7 8845HS؛ كان المتجر الرسمي يعرض في 2026-10-25 نسخة 24 GB DDR5 / 1 TB بسعر $799 (قبل الخصم $959)، وهي قفزة حقيقية في السرعة.
+- يُدرج متجر Beelink الرسمي إصدار 16 GB / 500 GB بمنفذي 2.5GbE مزدوجين بسعر $389 (السعر المشطوب $479) بحالة الطلب المسبق (Pre-order)، مُتحقَّق منه بتاريخ 2026-12-13. وهو التكوين الوحيد المُدرَج هناك. أسعار تجار التجزئة الآخرين (مثل Amazon) لم يُتحقَّق منها وقد تختلف — راجع القائمة الحالية قبل الشراء. 
+- قاس مراجعون مستقلون نحو 8–10 W في الخمول، وسجّل Notebookcheck نحو 21 W متوسطًا و32 W كحد أقصى تحت الحمل. وعند 9 W طوال العام يبلغ ذلك نحو 79 kWh.
+- كلاهما بمعالج Intel N150. في 2026-12-13 كان المتجران الرسميان يعرضان EQ14 بسعر $389 (16 GB / 500 GB) وG3 Plus بسعر $329.99 (16 GB / 512 GB)، أي أن G3 Plus كان أرخص. يملك EQ14 منفذين 2.5GbE ومنفذ USB-C فيناسب مركزًا يعتمد على الشبكة، بينما يملك G3 Plus منفذ 2.5GbE واحدًا ويدعم حتى 32 GB من الذاكرة. ا
+- استهلاكه المنخفض في الخمول، نحو 8–10 W، يجعل تشغيله المستمر رخيصًا، وأفاد Notebookcheck بحرارة سطح منخفضة ومروحة هادئة. لا توجد بيانات متانة طويلة الأمد لأن PromptQuorum لم يشغّل جهازًا باستمرار.
+- يُصنع في الصين. تقول Beelink إن الطلبات إلى أمريكا والاتحاد الأوروبي وبريطانيا تُشحن من مستودعات محلية دون رسوم استيراد، أما المناطق الأخرى فتُشحن من الصين وقد تخضع لرسوم أو ضرائب. تحقق من الإجمالي عند الدفع.
+- هل Beelink EQ14 هادئ، وهل يحتاج محوّل طاقة خارجيًا؟
+- قاس Notebookcheck على جهازه من مسافة 15 سم ‏23.5 dB(A) في الخمول و24.4 dB(A) عند أقصى حمل، وهو بالكاد مسموع. مزود الطاقة داخل الهيكل ويكفي كابل كهرباء. لم يقس PromptQuorum ذلك.
+- ما الفرق بين Beelink EQ14 وMini S13؟
+- كلاهما بمعالج Intel N150 و16 GB من DDR4. تشير معظم المصادر، ومنها [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13)، إلى منفذ جيجابت واحد في Mini S13، بينما يملك EQ14 في متجر Beelink منفذين 2.5GbE. تختلف بعض عروض البائعين فتحقق من المواصفة. لم يختبر PromptQuorum أيًّا منهما.
+- هل يجب مراعاة قوانين حماية البيانات عند استخدام Beelink EQ14؟
+- إذا كنت تعالج بيانات شخصية فقد تنطبق قواعد حماية البيانات. تشغيل Home Assistant والنموذج على الجهاز يُبقي المعالجة داخل شبكتك ما لم ترسل إضافة ما البيانات إلى الخارج. قد يسهّل ذلك الامتثال لكنه لا يغني عنه.
+- هل يناسب Beelink EQ14 منشأة صغيرة؟
+- للمهام الخفيفة نعم: مركز أتمتة محلي، أو جهاز شبكة بمنفذين 2.5GbE، أو تشغيل نموذج 1B–3B للتصنيف والتلخيص. وهو أضعف من أن يشغّل مساعد 7B لعدة مستخدمين. لم يختبره PromptQuorum في بيئة عمل.
+- Beelink EQ14 حاسوب صغير مدمج بمعالج Intel N150 و16 GB DDR4 (سقف صارم، بلا مسار ترقية) ومنفذي 2.5GbE مزدوجين في إصداره الرئيسي. يُشغّل Home Assistant ونموذجًا محليًا صغيرًا من فئة 1B–3B؛ وسعر القائمة الرسمي في المتجر $389 (إصدار 16 GB/500 GB، السعر المشطوب $479، طلب مسبق، مُتحقَّق منه بتاريخ 2026-12-
+
+## 2026-12-13 (vs origin/main)
+- The Beelink EQ14 (Intel N150, 16 GB DDR4, dual 2.5GbE on the mainstream SKU) is a compact mini PC built for a local-first smart home. The official Beelink store lists the 16 GB / 500 GB configuration at $389 (compare-at $479, Pre-order; official store list price, checked 2026-12-13). It runs Home As
+- Beelink EQ14 N150 review 2026: official store list price ($389, pre-order), scorecard, LAN-variant warning, G3 Plus comparison. Dual 2.5GbE HA box.
+- Beelink EQ14 (2026): Intel N150, 16 GB DDR4, dual 2.5GbE, $389 official store list price (Pre-order). Scorecard, configuration picks, and why its networking — not its AI — is the reason to buy it.
+- **The Beelink EQ14 (Intel N150, 16 GB DDR4, dual 2.5GbE) is a compact mini PC that runs Home Assistant and a small 1B–3B local model well; the official Beelink store lists the 16 GB / 500 GB configuration at $389 (compare-at $479, Pre-order; official store list price, checked 2026-12-13).** PromptQu
+- Yes for Home Assistant and networking, with real limits for AI. The Intel N150 (4 cores), Intel UHD graphics, and 16 GB of single-channel DDR4 run Home Assistant, add-ons, and a small 1B–3B local model comfortably. A 7B model will load but runs slowly because of single-channel DDR4 bandwidth and the
+- Official store list price $389 (compare-at $479, Pre-order) for 16 GB / 500 GB, checked 2026-12-13 — networking-first Home Assistant box
+- You want a low idle draw for a 24/7 box (independent reviewers measured about 8–10 W)
+- $389 official list price (16GB/500GB, dual 2.5GbE SKU)
+- About 8–10 W idle measured by independent reviewers; low in absolute terms, higher than some N-series boxes
+- Dual 2.5GbE plus a capable Home Assistant hub; judge value against the current official list price ($389, Pre-order)
+- The EQ14 runs Home Assistant and a small 1B–3B local model well; official store list price $389 (16 GB / 500 GB, compare-at $479, Pre-order, checked 2026-12-13)
+- Made in China — Beelink says US, EU and UK orders ship from local warehouses with no import fees
+- **Buy the Beelink EQ14 if you want an efficient box to run Home Assistant plus a small local model, and you value real dual-Ethernet networking.** It is an entry point to a local-first smart home at the official store list price of $389 (compare-at $479, Pre-order; checked 2026-12-13) — check the cu
+- **The official Beelink store currently lists the EQ14 N150 in one configuration only: 16 GB RAM, 500 GB SSD, dual 2.5GbE — there is no 8 GB or 32 GB SKU, and RAM cannot be expanded beyond 16 GB on this platform.** Prices below are official store list prices in USD (checked 2026-12-13); third-party r
+- $389 (compare-at $479), Pre-order
+- The official Beelink store currently lists the 16 GB / 500 GB SKU at $389 (compare-at $479) and labels it Pre-order (checked 2026-12-13). Third-party retailer prices (for example Amazon) were not verified and can differ — check the current listing.
+- **Both use the same Intel N150 — the decision comes down to networking versus RAM ceiling and price; official store list prices are in the table below.**
+- **Manufacturer specifications below, checked against Beelink\'s own listing and independent reviews.** The RAM is DDR4, single-channel, and hard-capped at 16 GB — a real constraint for AI work with no upgrade path. Both storage and LAN hardware differ between EQ14 versions, so check the exact listin
+- 500 GB M.2 SATA III SSD on the official store; 2× M.2 2280 slots; up to 8 TB combined
+- ~6 W base; 20–25 W power limits; about 8–10 W idle measured by reviewers
+- Built into the case — only a mains cable is needed (per independent reviewers)
+- $389 official store list price (compare-at $479, Pre-order; checked 2026-12-13 — volatile, verify before buying)
+- What Independent Reviewers Measured
+- **Three outside sources measured or opened an EQ14; PromptQuorum has not tested one.** The units differ by version: Notebookcheck\'s had two Gigabit ports, not 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W average, ~32 W maximum
+- 23.5 dB(A) idle, 24.4 dB(A) max load
+- M.2 SATA III, about 500 MB/s
+- The included drive is SATA, so sequential speed is around 500 MB/s; the slots also take NVMe drives.
+- Read the reviews: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone (German)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor](https://hostbor.com/beelink-eq14-review/).
+- **A Home Assistant server typically runs all 8,760 hours of a year, so idle draw is a real purchasing criterion.** Independent reviewers measured the EQ14 at about 8–10 W idle: Notebookcheck recorded 7.9–9.1 W and SmartZone 8–10 W. That is low in absolute terms, although Notebookcheck called it more
+- EQ14, mostly idle (~9 W avg.)
+- ~$20–28 at $0.25–0.35/kWh (varies by region and tariff)
+- No same-method measurement
+- Ryzen mini PC (SER8 class)
+- The calculation: 9 W × 24 hours × 365 days ÷ 1000 = 78.8 kWh/year. Multiply by your local electricity price; the $/kWh figures above are illustrative only.
+- Peak draw is higher than idle: Notebookcheck measured about 21 W average and 32 W maximum under load.
+- A capable Home Assistant + networking hub at the official store list price of $389 (compare-at $479, Pre-order)
+- Low power for a 24/7 box: about 8–10 W idle in independent measurements
+- Power supply built into the case, so there is no external power brick
+- **Prices move week to week — check the live price rather than trusting a fixed figure.** Price checked: 2026-12-13 (official Beelink store list price). Configuration listed: 16 GB RAM / 500 GB SSD, dual 2.5GbE — the only configuration on the official store, labelled Pre-order.
+- $389 for 16 GB / 500 GB, dual 2.5GbE (Pre-order, checked 2026-12-13)
+- $479 shown as the struck-through reference — a reference price, not a guaranteed market price
+- $389 is Beelink\'s own official store list price (compare-at $479). Third-party retailer prices (for example Amazon) were not verified and can differ — check the current listing.
+- Shipping & availability: Beelink states that US, EU and UK orders ship from local warehouses with no import fees; other regions ship from China. Power-plug options were marked Pre-order on 2026-12-13.
+- **In the roughly $330–$390 list-price range, the EQ14 and GMKtec G3 Plus are two N150 picks. Above that, the decision changes.**
+- **Need dual Ethernet or USB-C →** the Beelink EQ14 (this page; official store list price $389, Pre-order).
+- **Need upgradeable RAM →** [GMKtec G3 Plus](/smart-home/gmktec-g3-plus-local-ai-review) — same N150 CPU, up to 32 GB (official store: $329.99 for 16 GB / 512 GB, compare-at $439.99, on 2026-12-13; check stock).
+- **Want fast 7B local AI →** [Beelink SER8](/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS; the official store listed 24 GB DDR5 / 1 TB at $799 (compare-at $959) on 2026-10-25, a real step up in AI speed.
+- The official Beelink store lists the 16 GB / 500 GB dual-2.5GbE configuration at $389 (compare-at $479) and labels it Pre-order (checked 2026-12-13). It is the only configuration listed there. Third-party retailer prices (for example Amazon) were not verified and can differ — check the current listi
+- Independent reviewers measured about 8–10 W at idle; Notebookcheck saw about 21 W average and 32 W maximum under load. At 9 W left on all year that is about 79 kWh.
+- Both use the Intel N150. On 2026-12-13 the official stores listed the EQ14 at $389 (16 GB / 500 GB) and the G3 Plus at $329.99 (16 GB / 512 GB), so the G3 Plus was cheaper. The EQ14 has dual 2.5GbE and a USB-C port, which suits a networking-heavy hub; the G3 Plus has one 2.5GbE port but supports up 
+- Its low idle draw of about 8–10 W makes it inexpensive to leave running, and Notebookcheck reported low surface temperatures and a quiet fan. No long-term durability data is available since PromptQuorum has not run one continuously itself.
+- It is manufactured in China. Beelink states that orders to the US, EU and UK ship from local warehouses with no import fees, while other regions ship from China and may face local duties or taxes. Check the checkout total.
+- Is the Beelink EQ14 quiet, and does it need a power brick?
+- Notebookcheck measured 23.5 dB(A) at idle and 24.4 dB(A) at maximum load from 15 cm on its test unit, which is barely audible. Its power supply is built into the case, so only a mains cable is needed. PromptQuorum has not measured this.
+- Beelink EQ14 or Mini S13: what is the difference?
+- Both use the Intel N150 with 16 GB of DDR4. Most listings, including [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), show the Mini S13 with a single Gigabit port, while the EQ14 on Beelink\'s store has two 2.5GbE ports. Some retailer listings differ, so check the port spec. PromptQuorum has
+- Do I have to consider data protection law when using the Beelink EQ14?
+- If you process personal data, data protection rules can apply. Running Home Assistant and the model on the box keeps that processing on your network unless an add-on or integration sends data out. That can simplify compliance work, but it does not replace it.
+- Is the Beelink EQ14 suitable for a small business?
+- For light tasks. It can act as a local automation hub, a network box with two 2.5GbE ports, or host a 1B–3B model for classification and summaries. It is too weak for a multi-user 7B assistant. PromptQuorum has not tested it in a business setting.
+- The Beelink EQ14 is a compact Intel N150 mini PC with 16 GB DDR4 (hard-capped, no upgrade path) and dual 2.5GbE on its mainstream SKU. It runs Home Assistant and a small 1B–3B local model; the official store list price is $389 (16 GB/500 GB, compare-at $479, Pre-order, checked 2026-12-13). A network
+- Der Beelink EQ14 (Intel N150, 16 GB DDR4, zwei 2.5GbE beim Standard-SKU) ist ein kompakter Mini-PC für ein lokal-first Smart Home. Der offizielle Beelink-Shop listet die Konfiguration 16 GB / 500 GB für 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbestellung; offizieller Shop-Listenpreis, geprüft a
+- Beelink EQ14 N150 Test 2026: Shop-Listenpreis (389 US-Dollar, Vorbestellung), Scorecard, LAN-Varianten-Warnung, G3-Plus-Vergleich. HA-Box, zwei 2.5GbE.
+- Beelink EQ14 (2026): Intel N150, 16 GB DDR4, zwei 2.5GbE, 389 US-Dollar offizieller Listenpreis (Vorbestellung). Scorecard, Konfigurationsempfehlung und warum sein Netzwerk — nicht seine KI — der Kaufgrund ist.
+- **Der Beelink EQ14 (Intel N150, 16 GB DDR4, zwei 2.5GbE) ist ein kompakter Mini-PC, der Home Assistant und ein kleines 1B–3B-Modell gut betreibt; der offizielle Beelink-Shop listet 16 GB / 500 GB für 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbestellung; offizieller Shop-Listenpreis, geprüft am 2
+- Ja für Home Assistant und Netzwerk, mit echten Grenzen bei KI. Der Intel N150 (4 Kerne), die Intel-UHD-Grafik und 16 GB Single-Channel-DDR4 betreiben Home Assistant, Add-ons und ein kleines 1B–3B-Modell bequem. Ein 7B-Modell lädt zwar, läuft aber langsam wegen der Single-Channel-DDR4-Bandbreite und 
+- Offizieller Shop-Listenpreis 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbestellung) für 16 GB / 500 GB, geprüft am 2026-12-13 — netzwerkorientierte Home-Assistant-Box
+- Sie auf einem Dauerläufer niedrigen Leerlaufverbrauch wollen (unabhängige Tester maßen etwa 8–10 W)
+- 389 US-Dollar Listenpreis (16GB/500GB, Dual-2.5GbE-SKU)
+- Etwa 8–10 W Leerlauf laut unabhängigen Tests; absolut wenig, mehr als bei manchen N-Serie-Boxen
+- Doppeltes 2.5GbE plus ein fähiger Home-Assistant-Hub; Wert am aktuellen offiziellen Listenpreis messen (389 US-Dollar, Vorbestellung)
+- Der EQ14 betreibt Home Assistant und ein kleines 1B–3B-Modell gut; offizieller Shop-Listenpreis: 389 US-Dollar (16 GB / 500 GB, Streichpreis 479 US-Dollar, Vorbestellung, geprüft am 2026-12-13)
+- Made in China — laut Beelink werden US-, EU- und UK-Bestellungen ohne Importgebühren aus lokalen Lagern versendet
+- **Kaufen Sie den Beelink EQ14, wenn Sie eine effiziente Box für Home Assistant plus ein kleines lokales Modell wollen und echtes Dual-Ethernet-Netzwerk schätzen.** Er ist ein Einstieg in ein lokal-first Smart Home zum offiziellen Shop-Listenpreis von 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbes
+- 389 US-Dollar Listenpreis
+- **Der offizielle Beelink-Shop listet den EQ14 N150 derzeit nur in einer Konfiguration: 16 GB RAM, 500 GB SSD, zwei 2.5GbE — es gibt keine 8-GB- oder 32-GB-SKU, und der RAM lässt sich auf dieser Plattform nicht über 16 GB hinaus erweitern.** Die Preise unten sind offizielle Shop-Listenpreise in US-Do
+- 389 US-Dollar (Streichpreis 479 US-Dollar), Vorbestellung
+- Der offizielle Beelink-Shop listet die 16-GB/500-GB-SKU derzeit für 389 US-Dollar (Streichpreis 479 US-Dollar) mit dem Status Vorbestellung (geprüft am 2026-12-13). Preise von Drittanbietern (z. B. Amazon) wurden nicht geprüft und können abweichen — aktuelles Angebot prüfen.
+- 389 US-Dollar Listenpreis
+- **Beide nutzen denselben Intel N150 — die Entscheidung läuft auf Netzwerk gegen RAM-Obergrenze und Preis hinaus; die offiziellen Listenpreise stehen in der Tabelle unten.**
+- 389 US-Dollar (16 GB / 500 GB)
+- 329,99 US-Dollar (16 GB / 512 GB)
+- **Herstellerspezifikationen, abgeglichen mit Beelinks eigenem Angebot und unabhängigen Tests.** Der RAM ist DDR4, Single-Channel und hart bei 16 GB gedeckelt — eine echte Einschränkung für KI-Aufgaben ohne Aufrüstpfad. Speicher- und LAN-Hardware unterscheiden sich je nach EQ14-Version, prüfen Sie al
+- 500 GB M.2-SATA-III-SSD im offiziellen Shop; 2× M.2-2280-Slots; bis zu 8 TB kombiniert
+- ~6 W Basis; Leistungsgrenzen 20–25 W; etwa 8–10 W Leerlauf laut Testern
+- Im Gehäuse integriert — nötig ist nur ein Netzkabel (laut unabhängigen Tests)
+- 389 US-Dollar offizieller Shop-Listenpreis (Streichpreis 479 US-Dollar, Vorbestellung; geprüft am 2026-12-13 — schwankend, vor dem Kauf prüfen)
+- Was unabhängige Tester gemessen haben
+- **Drei externe Quellen haben einen EQ14 gemessen oder geöffnet; PromptQuorum hat keinen getestet.** Die Geräte unterscheiden sich je Version: Das Notebookcheck-Gerät hatte zwei Gigabit-Ports statt 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W im Mittel, ~32 W maximal
+- 23,5 dB(A) Leerlauf, 24,4 dB(A) Volllast
+- M.2 SATA III, etwa 500 MB/s
+- Das mitgelieferte Laufwerk ist SATA, sequenziell also rund 500 MB/s; die Slots nehmen auch NVMe-Laufwerke auf.
+- Die Tests: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor (Englisch)](https://hostbor.com/beelink-eq14-review/).
+- **Ein Home-Assistant-Server läuft meist alle 8.760 Stunden im Jahr, der Leerlaufverbrauch ist also ein echtes Kaufkriterium.** Unabhängige Tester maßen beim EQ14 etwa 8–10 W im Leerlauf: Notebookcheck 7,9–9,1 W, SmartZone 8–10 W. Das ist absolut wenig, auch wenn Notebookcheck es als mehr bezeichnete
+- EQ14, meist im Leerlauf (~9 W im Schnitt)
+- ~24–32 € bei 0,30–0,40 €/kWh (je nach Region und Tarif)
+- Keine Messung nach gleicher Methode
+- Ryzen-Mini-PC (SER8-Klasse)
+- Die Rechnung: 9 W × 24 Stunden × 365 Tage ÷ 1000 = 78,8 kWh/Jahr. Multiplizieren Sie mit Ihrem Strompreis; die €/kWh-Werte oben sind nur illustrativ.
+- Unter Last liegt der Verbrauch höher: Notebookcheck maß im Mittel rund 21 W und maximal 32 W.
+- Fähiger Home-Assistant- und Netzwerk-Hub zum offiziellen Shop-Listenpreis von 389 US-Dollar (Streichpreis 479 US-Dollar, Vorbestellung)
+- Sparsam im Dauerbetrieb: etwa 8–10 W Leerlauf in unabhängigen Messungen
+- Netzteil im Gehäuse, also kein externer Netzteilklotz
+- **Preise ändern sich von Woche zu Woche — prüfen Sie den Live-Preis, statt einem festen Wert zu vertrauen.** Preis geprüft: 2026-12-13 (offizieller Listenpreis im Beelink-Shop, US-Dollar). Gelistete Konfiguration: 16 GB RAM / 500 GB SSD, zwei 2.5GbE — die einzige Konfiguration im offiziellen Shop, S
+- 389 US-Dollar für 16 GB / 500 GB, zwei 2.5GbE (Vorbestellung, geprüft am 2026-12-13)
+- 479 US-Dollar als durchgestrichener Referenzpreis — ein Referenzwert, kein garantierter Marktpreis
+- 389 US-Dollar ist Beelinks eigener offizieller Shop-Listenpreis (Streichpreis 479 US-Dollar). Preise von Drittanbietern (z. B. Amazon) wurden nicht geprüft und können abweichen — aktuelles Angebot prüfen.
+- Versand & Verfügbarkeit: Laut Beelink werden US-, EU- und UK-Bestellungen ohne Importgebühren aus lokalen Lagern versendet, andere Regionen aus China. Die Netzstecker-Varianten waren am 2026-12-13 als Vorbestellung markiert.
+- 389 US-Dollar Listenpreis
+- **Im Listenpreisbereich von rund 330 bis 390 US-Dollar sind der EQ14 und der GMKtec G3 Plus zwei N150-Optionen. Darüber ändert sich die Entscheidung.**
+- **Brauchen doppeltes Ethernet oder USB-C →** der Beelink EQ14 (diese Seite; offizieller Shop-Listenpreis 389 US-Dollar, Vorbestellung).
+- **Brauchen aufrüstbaren RAM →** [GMKtec G3 Plus](/de/smart-home/gmktec-g3-plus-local-ai-review) — gleiche N150-CPU, bis zu 32 GB (offizieller Shop am 2026-12-13: 329,99 US-Dollar für 16 GB / 512 GB, Streichpreis 439,99 US-Dollar; Verfügbarkeit prüfen).
+- **Wollen schnelle lokale 7B-KI →** [Beelink SER8](/de/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS; der offizielle Shop listete am 2026-10-25 24 GB DDR5 / 1 TB für 799 US-Dollar (Streichpreis 959 US-Dollar), ein echter Schritt bei der KI-Geschwindigkeit.
+- **Diese Rezension wurde nicht von PromptQuorum an einem physischen Gerät durchgeführt.** Sie basiert auf herstellerseitig veröffentlichten Spezifikationen und unabhängigen Tests Dritter, unten klar getrennt, damit Sie wissen, was bestätigt und was geschätzt ist.
+- Der offizielle Beelink-Shop listet die Konfiguration 16 GB / 500 GB mit doppeltem 2.5GbE für 389 US-Dollar (Streichpreis 479 US-Dollar) und kennzeichnet sie als Vorbestellung (geprüft am 2026-12-13). Es ist die einzige dort gelistete Konfiguration. Preise von Drittanbietern (z. B. Amazon) wurden nic
+- Unabhängige Tester maßen etwa 8–10 W im Leerlauf; Notebookcheck kam unter Last auf rund 21 W im Mittel und 32 W maximal. Bei 9 W rund um die Uhr sind das etwa 79 kWh im Jahr.
+- Beide nutzen den Intel N150. Am 2026-12-13 listeten die offiziellen Shops den EQ14 für 389 US-Dollar (16 GB / 500 GB) und den G3 Plus für 329,99 US-Dollar (16 GB / 512 GB), der G3 Plus war also günstiger. Der EQ14 hat doppeltes 2.5GbE und einen USB-C-Port, passend für einen netzwerklastigen Hub; der
+- Der niedrige Leerlaufverbrauch von etwa 8–10 W macht den Dauerbetrieb günstig, und Notebookcheck berichtete von niedrigen Oberflächentemperaturen und einem leisen Lüfter. Langzeitdaten zur Haltbarkeit liegen nicht vor, da PromptQuorum keinen selbst dauerhaft betrieben hat.
+- Er wird in China gefertigt. Laut Beelink werden Bestellungen in die USA, die EU und nach Großbritannien ohne Importgebühren aus lokalen Lagern versendet; andere Regionen werden aus China beliefert und können Zölle oder Steuern zahlen. Prüfen Sie den Endbetrag an der Kasse.
+- Wenn Sie personenbezogene Daten verarbeiten, können die Datenschutzregeln gelten. Laufen Home Assistant und das lokale Modell auf dem Gerät, bleibt die Verarbeitung in Ihrem Netzwerk, solange kein Add-on und keine Integration Daten nach außen sendet. Das kann die Dokumentation vereinfachen, ersetzt 
+- Für leichte Aufgaben ja. Als stromsparender Dauerläufer eignet sich der EQ14 im Mittelstand als lokaler Home-Assistant- bzw. Automatisierungs-Hub, als Netzwerk-Box (doppeltes 2.5GbE für VLAN-Segmentierung oder NAS-Anbindung) oder für ein kleines 1B–3B-Modell zur Klassifikation und Zusammenfassung oh
+- Ist der Beelink EQ14 leise, und braucht er ein externes Netzteil?
+- Notebookcheck maß am Testgerät aus 15 cm 23,5 dB(A) im Leerlauf und 24,4 dB(A) unter Volllast, also kaum hörbar. Das Netzteil sitzt im Gehäuse, nötig ist nur ein Netzkabel. PromptQuorum hat das nicht selbst gemessen.
+- Beelink EQ14 oder Mini S13: Was ist der Unterschied?
+- Beide nutzen den Intel N150 mit 16 GB DDR4. Die meisten Angaben, auch [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), nennen beim Mini S13 einen einzelnen Gigabit-Port, der EQ14 im Beelink-Shop hat zwei 2.5GbE-Ports. Manche Händlerangaben weichen ab, prüfen Sie also die Port-Spezifikation. 
+- Der Beelink EQ14 ist ein kompakter Intel-N150-Mini-PC mit 16 GB DDR4 (hart gedeckelt, kein Aufrüstpfad) und doppeltem 2.5GbE beim Standard-SKU. Er betreibt Home Assistant und ein kleines 1B–3B-Modell; offizieller Shop-Listenpreis 389 US-Dollar (16 GB/500 GB, Vorbestellung, geprüft am 2026-12-13). Ei
+- Le Beelink EQ14 (Intel N150, 16 Go de DDR4, deux ports 2.5GbE sur le SKU grand public) est un mini-PC compact conçu pour une maison connectée locale. La boutique officielle Beelink liste la configuration 16 Go / 500 Go à 389 $ (prix barré 479 $, précommande ; prix catalogue de la boutique officielle
+- Test Beelink EQ14 2026 : prix catalogue officiel (389 $, précommande), notation, alerte variantes LAN, vs G3 Plus. Box Home Assistant, double 2.5GbE.
+- Beelink EQ14 (2026) : Intel N150, 16 Go DDR4, deux 2.5GbE, 389 $ prix catalogue officiel (précommande). Notation, choix de configuration, et pourquoi son réseau — pas son IA — justifie l\'achat.
+- **Le Beelink EQ14 (Intel N150, 16 Go de DDR4, deux 2.5GbE) est un mini-PC compact qui fait bien tourner Home Assistant et un petit modèle 1B–3B ; la boutique officielle Beelink liste la configuration 16 Go / 500 Go à 389 $ (prix barré 479 $, précommande ; prix catalogue de la boutique officielle, vé
+- Oui pour Home Assistant et le réseau, avec de vraies limites pour l\'IA. L\'Intel N150 (4 cœurs), le GPU Intel UHD et 16 Go de DDR4 mono-canal font tourner Home Assistant, les modules et un petit modèle 1B–3B confortablement. Un modèle 7B se charge mais reste lent, à cause de la bande passante DDR4 
+- Prix catalogue officiel 389 $ (prix barré 479 $, précommande) pour 16 Go / 500 Go, vérifié le 2026-12-13 — box Home Assistant orientée réseau
+- Vous voulez une faible consommation au repos pour une machine allumée 24h/24 (environ 8–10 W selon des testeurs indépendants)
+- 389 $ prix catalogue officiel (16 Go/500 Go, SKU double 2.5GbE)
+- Environ 8–10 W au repos selon des testeurs ; faible en absolu, plus que certains boîtiers série N
+- Double 2.5GbE et hub Home Assistant capable ; à juger par rapport au prix catalogue officiel actuel (389 $, précommande)
+- L\'EQ14 fait bien tourner Home Assistant et un petit modèle local 1B–3B ; prix catalogue officiel de la boutique : 389 $ (16 Go / 500 Go, prix barré 479 $, précommande, vérifié le 2026-12-13)
+- Fabriqué en Chine — selon Beelink, les commandes US, UE et UK partent d’entrepôts locaux sans frais d’importation
+- **Achetez le Beelink EQ14 si vous voulez une box efficace pour Home Assistant et un petit modèle local, et que vous appréciez un vrai double réseau Ethernet.** C\'est une porte d\'entrée vers une maison connectée locale au prix catalogue officiel de 389 $ (prix barré 479 $, précommande ; vérifié le 
+- 389 $ prix catalogue officiel
+- **La boutique officielle Beelink ne liste actuellement l\'EQ14 N150 que dans une seule configuration : 16 Go de RAM, 500 Go SSD, double 2.5GbE — il n\'existe pas de SKU en 8 Go ni en 32 Go, et la RAM ne peut pas dépasser 16 Go sur cette plateforme.** Les prix ci-dessous sont les prix catalogue de la
+- 389 $ (prix barré 479 $), précommande
+- La boutique officielle Beelink liste actuellement le SKU 16 Go/500 Go à 389 $ (prix barré 479 $) avec le statut Précommande (vérifié le 2026-12-13). Les prix des revendeurs tiers (par exemple Amazon) n\'ont pas été vérifiés et peuvent différer — consultez l\'annonce actuelle.
+- 389 $ prix catalogue officiel
+- **Les deux utilisent le même Intel N150 — le choix se joue entre réseau, plafond de RAM et prix ; les prix catalogue officiels figurent dans le tableau.**
+- 329,99 $ (16 Go / 512 Go)
+- G3 Plus au prix catalogue
+- **Spécifications du fabricant, vérifiées avec la fiche officielle Beelink et des tests indépendants.** La RAM est en DDR4 monocanal, plafonnée à 16 Go — une vraie limite pour l’IA, sans évolution possible. Le stockage et le réseau diffèrent selon les versions de l’EQ14 : vérifiez l’annonce exacte.
+- SSD M.2 SATA III de 500 Go sur la boutique officielle ; 2× M.2 2280 ; jusqu’à 8 To au total
+- ~6 W de base ; limites de puissance 20–25 W ; environ 8–10 W au repos selon des testeurs
+- Intégrée au boîtier — un simple câble secteur suffit (selon des testeurs indépendants)
+- 389 $ prix catalogue officiel (prix barré 479 $, précommande ; vérifié le 2026-12-13 — volatil, à confirmer avant l\'achat)
+- Ce que des testeurs indépendants ont mesuré
+- **Trois sources externes ont mesuré ou ouvert un EQ14 ; PromptQuorum n’en a testé aucun.** Les versions diffèrent : l’exemplaire de Notebookcheck avait deux ports Gigabit, pas 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W en moyenne, ~32 W maximum
+- 23,5 dB(A) repos, 24,4 dB(A) charge max
+- M.2 SATA III, environ 500 Mo/s
+- Le disque fourni est en SATA, soit environ 500 Mo/s en séquentiel ; les slots acceptent aussi des disques NVMe.
+- Les tests : [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone (allemand)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor (anglais)](https://hostbor.com/beelink-eq14-review/).
+- **Un serveur Home Assistant tourne en général les 8 760 heures de l’année : la consommation au repos est un vrai critère d’achat.** Des testeurs indépendants ont mesuré environ 8–10 W au repos : Notebookcheck 7,9–9,1 W et SmartZone 8–10 W. C’est faible en valeur absolue, même si Notebookcheck juge c
+- EQ14, surtout au repos (~9 W moy.)
+- ~16–22 € à 0,20–0,28 €/kWh (selon région et tarif)
+- Pas de mesure par la même méthode
+- Mini-PC Ryzen (classe SER8)
+- Le calcul : 9 W × 24 heures × 365 jours ÷ 1000 = 78,8 kWh/an. Multipliez par votre prix de l’électricité ; les tarifs ci-dessus sont seulement indicatifs.
+- La consommation monte en charge : Notebookcheck a mesuré environ 21 W en moyenne et 32 W au maximum.
+- Un hub Home Assistant et réseau capable au prix catalogue officiel de 389 $ (prix barré 479 $, précommande)
+- Sobre pour un fonctionnement 24h/24 : environ 8–10 W au repos selon des mesures indépendantes
+- Alimentation intégrée au boîtier, sans bloc externe
+- **Les prix bougent d\'une semaine à l\'autre — vérifiez le prix en direct plutôt que de vous fier à un chiffre fixe.** Prix vérifié : 2026-12-13 (prix catalogue de la boutique officielle Beelink). Configuration listée : 16 Go de RAM / 500 Go SSD, double 2.5GbE — la seule configuration de la boutique
+- 389 $ pour 16 Go / 500 Go, double 2.5GbE (précommande, vérifié le 2026-12-13)
+- 479 $ affiché comme prix de référence barré — une référence, pas un prix de marché garanti
+- 389 $ est le prix catalogue de la boutique officielle Beelink (prix barré 479 $). Les prix des revendeurs tiers (par exemple Amazon) n\'ont pas été vérifiés et peuvent différer — consultez l\'annonce actuelle.
+- Livraison et disponibilité : Beelink indique que les commandes US, UE et UK partent d’entrepôts locaux sans frais d’importation ; les autres régions sont livrées depuis la Chine. Les options de prise étaient marquées en précommande le 2026-12-13.
+- 389 $ prix catalogue officiel
+- **Entre environ 330 et 390 $ au prix catalogue, l’EQ14 et le GMKtec G3 Plus sont deux choix N150. Au-delà, la décision change.**
+- **Besoin du double Ethernet ou d\'USB-C →** le Beelink EQ14 (cette page ; prix catalogue officiel 389 $, précommande).
+- **Besoin de RAM évolutive →** [GMKtec G3 Plus](/fr/smart-home/gmktec-g3-plus-local-ai-review) — même CPU N150, jusqu’à 32 Go (boutique officielle le 2026-12-13 : 329,99 $ en 16 Go / 512 Go, prix barré 439,99 $ ; vérifiez le stock).
+- **Envie d’une IA 7B locale rapide →** [Beelink SER8](/fr/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS ; la boutique officielle affichait le 2026-10-25 la version 24 Go DDR5 / 1 To à 799 $ (prix barré 959 $), un vrai cap en vitesse d’IA.
+- La boutique officielle Beelink liste la configuration 16 Go / 500 Go double 2.5GbE à 389 $ (prix barré 479 $) avec le statut Précommande (vérifié le 2026-12-13). C\'est la seule configuration listée. Les prix des revendeurs tiers (par exemple Amazon) n\'ont pas été vérifiés et peuvent différer — con
+- Des testeurs indépendants ont mesuré environ 8–10 W au repos ; Notebookcheck a relevé environ 21 W en moyenne et 32 W au maximum en charge. À 9 W toute l’année, cela fait environ 79 kWh.
+- Les deux utilisent l’Intel N150. Le 2026-12-13, les boutiques officielles affichaient l’EQ14 à 389 $ (16 Go / 500 Go) et le G3 Plus à 329,99 $ (16 Go / 512 Go) : le G3 Plus était moins cher. L’EQ14 offre deux ports 2.5GbE et un USB-C, pour un hub orienté réseau ; le G3 Plus n’a qu’un port 2.5GbE mai
+- Sa faible consommation au repos, environ 8–10 W, rend le fonctionnement continu peu coûteux, et Notebookcheck signale des températures de surface basses et un ventilateur discret. Aucune donnée de durabilité à long terme : PromptQuorum n’en a pas fait tourner en continu.
+- Il est fabriqué en Chine. Beelink indique que les commandes vers les États-Unis, l’UE et le Royaume-Uni partent d’entrepôts locaux sans frais d’importation ; les autres régions sont livrées depuis la Chine et peuvent devoir des droits ou taxes. Vérifiez le total au paiement.
+- Le Beelink EQ14 est-il silencieux, et a-t-il un bloc d’alimentation externe ?
+- Sur son exemplaire, Notebookcheck a mesuré à 15 cm 23,5 dB(A) au repos et 24,4 dB(A) en charge maximale, soit à peine audible. L’alimentation est intégrée au boîtier : un câble secteur suffit. PromptQuorum ne l’a pas mesuré.
+- Beelink EQ14 ou Mini S13 : quelle différence ?
+- Les deux utilisent l’Intel N150 avec 16 Go de DDR4. La plupart des fiches, dont [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), indiquent un seul port Gigabit pour le Mini S13, alors que l’EQ14 de la boutique Beelink a deux ports 2.5GbE. Certaines annonces diffèrent : vérifiez. PromptQuorum
+- Faut-il tenir compte du RGPD avec le Beelink EQ14 ?
+- Si vous traitez des données personnelles, les règles de protection des données peuvent s’appliquer. Home Assistant et le modèle tournant sur le boîtier, le traitement reste sur votre réseau tant qu’aucune extension n’envoie de données à l’extérieur. Cela peut simplifier la conformité sans la remplac
+- Le Beelink EQ14 convient-il à une petite entreprise ?
+- Pour des tâches légères : hub d’automatisation local, boîtier réseau avec deux ports 2.5GbE, ou modèle 1B–3B pour classer et résumer. Il est trop faible pour un assistant 7B à plusieurs utilisateurs. PromptQuorum ne l’a pas testé en entreprise.
+- Le Beelink EQ14 est un mini-PC Intel N150 compact avec 16 Go de DDR4 (plafonné, sans évolution) et un double 2.5GbE sur son SKU grand public. Il fait tourner Home Assistant et un petit modèle local 1B–3B ; le prix catalogue officiel de la boutique est de 389 $ (16 Go/500 Go, prix barré 479 $, précom
+- El Beelink EQ14 (Intel N150, 16 GB DDR4, doble 2.5GbE en el SKU habitual) es una mini PC compacta pensada para un hogar inteligente local-first. La tienda oficial de Beelink lista la configuración de 16 GB / 500 GB a $389 (precio tachado $479, reserva; precio de lista de la tienda oficial, comprobad
+- Análisis Beelink EQ14 2026: precio oficial de lista ($389, reserva), puntuación, aviso variante LAN, vs. G3 Plus. Caja Home Assistant, doble 2.5GbE.
+- Beelink EQ14 (2026): Intel N150, 16 GB DDR4, doble 2.5GbE, $389 precio de lista oficial (reserva). Puntuación, configuración recomendada y por qué su red — no su IA — es la razón para comprarlo.
+- **El Beelink EQ14 (Intel N150, 16 GB DDR4, doble 2.5GbE) es una mini PC compacta que ejecuta bien Home Assistant y un modelo local pequeño de 1B–3B; la tienda oficial de Beelink lista la configuración de 16 GB / 500 GB a $389 (precio tachado $479, reserva; precio de lista de la tienda oficial, compr
+- Sí para Home Assistant y redes, con límites reales para la IA. El Intel N150 (4 núcleos), los gráficos Intel UHD y 16 GB de DDR4 de un solo canal ejecutan con comodidad Home Assistant, los complementos y un modelo local pequeño de 1B–3B. Un modelo 7B carga pero funciona lento por el ancho de banda d
+- Precio de lista oficial $389 (precio tachado $479, reserva) para 16 GB / 500 GB, comprobado el 2026-12-13 — caja para Home Assistant centrada en redes
+- Mediciones independientes
+- Quieres un consumo en reposo bajo para un equipo encendido 24/7 (probadores independientes midieron unos 8–10 W)
+- $389 precio de lista oficial (16GB/500GB, SKU doble 2.5GbE)
+- Unos 8–10 W en reposo según probadores; poco en términos absolutos, más que algunos equipos serie N
+- Doble 2.5GbE más un hub de Home Assistant capaz; valóralo frente al precio de lista oficial actual ($389, reserva)
+- El EQ14 ejecuta bien Home Assistant y un modelo local pequeño de 1B–3B; precio de lista oficial de la tienda $389 (16 GB / 500 GB, precio tachado $479, reserva, comprobado el 2026-12-13)
+- Fabricado en China — según Beelink, los pedidos de EE. UU., UE y Reino Unido salen de almacenes locales sin tasas de importación
+- **Compra el Beelink EQ14 si quieres un equipo eficiente para ejecutar Home Assistant más un modelo local pequeño, y valoras una red doble Ethernet real.** Es un punto de entrada a un hogar inteligente local al precio de lista oficial de $389 (precio tachado $479, reserva; comprobado el 2026-12-13) —
+- $389 precio de lista oficial
+- **La tienda oficial de Beelink lista actualmente el EQ14 N150 en una sola configuración: 16 GB de RAM, 500 GB SSD, doble 2.5GbE — no existe un SKU de 8 GB ni de 32 GB, y la RAM no se puede ampliar más allá de 16 GB en esta plataforma.** Los precios de abajo son precios de lista de la tienda oficial 
+- $389 (precio tachado $479), reserva
+- La tienda oficial de Beelink lista actualmente el SKU de 16 GB/500 GB a $389 (precio tachado $479) con el estado de reserva (Pre-order), comprobado el 2026-12-13. Los precios de minoristas externos (por ejemplo Amazon) no se han verificado y pueden variar — consulta el anuncio actual.
+- $389 precio de lista oficial
+- **Ambos usan el mismo Intel N150: la decisión está entre la red, el límite de RAM y el precio; los precios de lista oficiales están en la tabla.**
+- G3 Plus en precio de lista
+- **Especificaciones del fabricante, contrastadas con la ficha oficial de Beelink y pruebas independientes.** La RAM es DDR4 de un canal y está limitada a 16 GB: una restricción real para la IA, sin vía de ampliación. El almacenamiento y la red varían según la versión del EQ14, así que revisa el anunc
+- SSD M.2 SATA III de 500 GB en la tienda oficial; 2× M.2 2280; hasta 8 TB en total
+- ~6 W base; límites de potencia 20–25 W; unos 8–10 W en reposo según probadores
+- Integrada en la carcasa: solo hace falta un cable de red (según probadores)
+- $389 precio de lista oficial de la tienda (precio tachado $479, reserva; comprobado el 2026-12-13 — volátil, verifica antes de comprar)
+- Qué midieron probadores independientes
+- **Tres fuentes externas midieron o abrieron un EQ14; PromptQuorum no ha probado ninguno.** Las versiones difieren: la unidad de Notebookcheck tenía dos puertos Gigabit, no 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W de media, ~32 W máximo
+- 23,5 dB(A) reposo, 24,4 dB(A) carga máx.
+- M.2 SATA III, unos 500 MB/s
+- La unidad incluida es SATA, unos 500 MB/s en secuencial; las ranuras también admiten discos NVMe.
+- Las pruebas: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone (alemán)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor (inglés)](https://hostbor.com/beelink-eq14-review/).
+- **Un servidor Home Assistant suele funcionar las 8.760 horas del año, así que el consumo en reposo es un criterio de compra real.** Probadores independientes midieron unos 8–10 W en reposo: Notebookcheck 7,9–9,1 W y SmartZone 8–10 W. Es poco en términos absolutos, aunque Notebookcheck lo consideró m
+- EQ14, casi siempre en reposo (~9 W de media)
+- ~$20–28 a $0.25–0.35/kWh (según región y tarifa)
+- Sin medición con el mismo método
+- Mini PC Ryzen (clase SER8)
+- Consulta el análisis del SER8
+- El cálculo: 9 W × 24 horas × 365 días ÷ 1000 = 78,8 kWh/año. Multiplica por tu precio de la electricidad; las tarifas de arriba son solo orientativas.
+- Con carga el consumo sube: Notebookcheck midió unos 21 W de media y 32 W como máximo.
+- Un hub capaz para Home Assistant y red al precio de lista oficial de $389 (precio tachado $479, reserva)
+- Bajo consumo para un equipo 24/7: unos 8–10 W en reposo según mediciones independientes
+- Fuente integrada en la carcasa, sin adaptador externo
+- **Los precios cambian de una semana a otra — consulta el precio en vivo en lugar de fiarte de una cifra fija.** Precio comprobado: 2026-12-13 (precio de lista de la tienda oficial de Beelink, en dólares). Configuración listada: 16 GB RAM / 500 GB SSD, doble 2.5GbE — la única configuración de la tien
+- $389 para 16 GB / 500 GB, doble 2.5GbE (reserva, comprobado el 2026-12-13)
+- $479 mostrado como precio de referencia tachado — una referencia, no un precio de mercado garantizado
+- $389 es el precio de lista de la propia tienda oficial de Beelink (precio tachado $479). Los precios de minoristas externos (por ejemplo Amazon) no se han verificado y pueden variar — consulta el anuncio actual.
+- Envío y disponibilidad: Beelink indica que los pedidos de EE. UU., UE y Reino Unido salen de almacenes locales sin tasas de importación; el resto se envía desde China. Las opciones de enchufe figuraban como reserva el 2026-12-13.
+- $389 precio de lista oficial
+- **En el rango de unos $330–$390 de precio de lista, el EQ14 y el GMKtec G3 Plus son dos opciones N150. Por encima, la decisión cambia.**
+- **Necesitas doble Ethernet o USB-C →** el Beelink EQ14 (esta página; precio de lista oficial $389, reserva).
+- **¿Necesitas RAM ampliable? →** [GMKtec G3 Plus](/es/smart-home/gmktec-g3-plus-local-ai-review) — la misma CPU N150, hasta 32 GB (tienda oficial el 2026-12-13: $329.99 por 16 GB / 512 GB, precio tachado $439.99; comprueba el stock).
+- **¿Quieres IA local 7B rápida? →** [Beelink SER8](/es/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS; la tienda oficial mostraba el 2026-10-25 la versión 24 GB DDR5 / 1 TB a $799 (precio tachado $959), un salto real en velocidad de IA.
+- La tienda oficial de Beelink lista la configuración de 16 GB / 500 GB con doble 2.5GbE a $389 (precio tachado $479) con el estado de reserva (Pre-order), comprobado el 2026-12-13. Es la única configuración listada allí. Los precios de minoristas externos (por ejemplo Amazon) no se han verificado y p
+- Probadores independientes midieron unos 8–10 W en reposo; Notebookcheck registró unos 21 W de media y 32 W como máximo con carga. A 9 W todo el año son unos 79 kWh.
+- Ambos usan el Intel N150. El 2026-12-13 las tiendas oficiales mostraban el EQ14 a $389 (16 GB / 500 GB) y el G3 Plus a $329.99 (16 GB / 512 GB), así que el G3 Plus era más barato. El EQ14 tiene doble 2.5GbE y un puerto USB-C, ideal para un hub centrado en la red; el G3 Plus tiene un puerto 2.5GbE pe
+- Su bajo consumo en reposo, unos 8–10 W, abarata tenerlo siempre encendido, y Notebookcheck señaló temperaturas de superficie bajas y un ventilador silencioso. No hay datos de durabilidad a largo plazo porque PromptQuorum no ha tenido uno funcionando de forma continua.
+- Se fabrica en China. Beelink indica que los pedidos a EE. UU., la UE y Reino Unido salen de almacenes locales sin tasas de importación; otras regiones reciben envíos desde China y pueden pagar aranceles o impuestos. Revisa el total al pagar.
+- ¿Es silencioso el Beelink EQ14 y necesita adaptador externo?
+- En su unidad de prueba, Notebookcheck midió a 15 cm 23,5 dB(A) en reposo y 24,4 dB(A) con carga máxima, apenas audible. La fuente está integrada en la carcasa: basta un cable de red. PromptQuorum no lo ha medido.
+- Beelink EQ14 o Mini S13: ¿en qué se diferencian?
+- Ambos usan el Intel N150 con 16 GB de DDR4. La mayoría de las fichas, incluida [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), indican un solo puerto Gigabit en el Mini S13, mientras que el EQ14 de la tienda Beelink tiene dos puertos 2.5GbE. Algunos anuncios difieren, así que compruébalo. P
+- ¿Debo tener en cuenta el RGPD al usar el Beelink EQ14?
+- Si tratas datos personales, pueden aplicarse las normas de protección de datos. Al ejecutar Home Assistant y el modelo en el equipo, el tratamiento se queda en tu red salvo que un complemento envíe datos fuera. Puede simplificar el cumplimiento, pero no lo sustituye.
+- ¿Sirve el Beelink EQ14 para una pequeña empresa?
+- Para tareas ligeras: hub de automatización local, equipo de red con dos puertos 2.5GbE o un modelo 1B–3B para clasificar y resumir. Se queda corto para un asistente 7B con varios usuarios. PromptQuorum no lo ha probado en una empresa.
+- El Beelink EQ14 es una mini PC compacta con Intel N150, 16 GB DDR4 (tope duro, sin vía de ampliación) y doble 2.5GbE en su SKU habitual. Ejecuta Home Assistant y un modelo local pequeño de 1B–3B; el precio de lista oficial de la tienda es $389 (16 GB/500 GB, precio tachado $479, reserva, comprobado 
+- Beelink EQ14（Intel N150、16GB DDR4、主流SKUはデュアル2.5GbE）は、ローカル優先のスマートホーム向けに作られたコンパクトなミニPCです。Beelink公式ストアは16GB／500GB構成を389ドル（比較価格479ドル、予約注文。公式ストアの表示価格、2026-12-13確認。米国価格のため日本での価格は異なります）で掲載しています。Home Assistantと小型ローカルモデルを快適に動かせますが、本当の強みは2つの2.5GbEイーサネットポートです — GMKtec G3 Plusはポート1つです。このレビューではメーカーおよび独立系情報源に照らして
+- Beelink EQ14 N150 レビュー2026：公式ストア表示価格（389ドル、予約注文）、スコアカード、LAN仕様の注意点、G3 Plusとの直接比較。デュアル2.5GbEを備えたHome Assistant機。
+- Beelink EQ14（2026）：Intel N150、16GB DDR4、デュアル2.5GbE、公式ストア表示価格389ドル（予約注文）。スコアカード、構成の選び方、AIではなくネットワークが「買い」の理由を解説。
+- **Beelink EQ14（Intel N150、16GB DDR4、デュアル2.5GbE）は、Home Assistantと小型の1B〜3Bローカルモデルを快適に動かすコンパクトなミニPCです。Beelink公式ストアは16GB／500GB構成を389ドル（比較価格479ドル、予約注文。公式ストアの表示価格、2026-12-13確認）で掲載しています。** PromptQuorumの評価（メーカー仕様と独立系レビューソースに基づく）：総合8.4/10。際立つ特長はこのクラスでは珍しいデュアル2.5GbEネットワークですが、RAMは16GBが上限で増設経路はなく、Beelinkはほぼ同じ見た
+- Home Assistantとネットワークには向いていますが、AIには現実的な制約があります。Intel N150（4コア）、Intel UHDグラフィックス、16GBのシングルチャネルDDR4は、Home Assistant、アドオン、小型の1B〜3Bローカルモデルを快適に動かします。7Bモデルは読み込めますが、シングルチャネルDDR4の帯域とAIアクセラレータの不在により動作は遅くなります。真の強みはデュアル2.5GbEネットワーク（主流SKUのみ — デュアル1GbE版も別に存在するため購入前に要確認）で、低消費電力の強力なハブになります。公式ストアは16GB／500GBを389ドル（比
+- 公式ストア表示価格389ドル（比較価格479ドル、予約注文）16GB／500GB、2026-12-13確認 — ネットワーク重視のHome Assistant機
+- 24時間稼働させる機器としてアイドル消費電力を抑えたい（第三者テストでは約8〜10W）
+- 389ドル 公式ストア表示価格（16GB/500GB、デュアル2.5GbE SKU）
+- 第三者テストでアイドル約8〜10W。絶対値は小さいが、一部のNシリーズ機より多め
+- デュアル2.5GbEと有能なHome Assistantハブ。価値は現在の公式ストア表示価格（389ドル、予約注文）に照らして判断してください
+- EQ14はHome Assistantと小型の1B〜3Bローカルモデルを、快適に動かします。公式ストア表示価格は389ドル（16GB／500GB、比較価格479ドル、予約注文、2026-12-13確認）
+- 中国製。Beelinkによれば米国・EU・英国向けは現地倉庫から輸入手数料なしで発送
+- **Home Assistantと小型ローカルモデルを動かす効率的な機体が欲しく、本格的なデュアルイーサネットのネットワークを重視するなら、Beelink EQ14を購入してください。** 公式ストア表示価格389ドル（比較価格479ドル、予約注文、2026-12-13確認）で、ローカル優先のスマートホームへの入り口になります — 購入前に現在のリスティングを確認し、GMKtec G3 Plusと比較してください。高速なローカルアシスタントを期待して買ってはいけません — シングルチャネルDDR4のIntel N150は1B〜3Bモデルには十分ですが、それより大きいモデルには遅く、16GBのR
+- **Beelink公式ストアは現在、EQ14 N150を1つの構成のみで掲載しています：16GB RAM、500GB SSD、デュアル2.5GbE — 8GBや32GBのSKUは存在せず、このプラットフォームではRAMを16GB以上に増設することはできません。** 以下の価格は公式ストアの表示価格（米ドル、2026-12-13確認、米国価格のため日本での価格は異なります）です。第三者小売店（Amazonなど）の価格は未確認で、異なる場合があります — 購入前には必ず現在のリスティングとLAN仕様の両方を確認してください。
+- Beelink公式ストアは現在、16GB/500GB SKUを389ドル（比較価格479ドル）で掲載し、予約注文（Pre-order）と表示しています（2026-12-13確認）。第三者小売店（Amazonなど）の価格は未確認で、異なる場合があります — 現在のリスティングを確認してください。
+- **どちらもIntel N150を採用。判断の分かれ目はネットワーク、RAM上限、価格です。公式ストアの表示価格は下の表をご覧ください。**
+- **以下はメーカー仕様を、Beelink公式の掲載内容と第三者テストで確認したものです。** RAMはDDR4シングルチャネルで上限16GB。増設の余地がなく、AI用途では実際の制約になります。ストレージとLANの構成はEQ14の版によって異なるため、販売ページを確認してください。
+- 公式ストア版は500GB M.2 SATA III SSD。M.2 2280スロット×2、合計最大8TB
+- 基本約6W、電力上限20〜25W。第三者テストのアイドルは約8〜10W
+- 本体内蔵。必要なのは電源ケーブルのみ（第三者テストによる）
+- 389ドル 公式ストア表示価格（比較価格479ドル、予約注文、2026-12-13確認 — 変動あり、購入前に要確認）
+- **外部の3つの情報源がEQ14を測定または分解しました。PromptQuorumはテストしていません。** 個体の版は異なり、Notebookcheckの機体は2.5GbEではなくギガビットLAN×2でした。
+- アイドル23.5dB(A)、最大負荷24.4dB(A)
+- 付属ドライブはSATA接続のため順次速度は約500MB/sです。スロットはNVMeドライブにも対応します。
+- テスト記事：[Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html)、[SmartZone（ドイツ語）](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/)、[Hostbor（英語）](https://hostbor.com/beelink-eq14-review/)。
+- **Home Assistantサーバーは通常、年間8,760時間動き続けるため、アイドル消費電力は購入時の重要な基準です。** 第三者テストではアイドル約8〜10Wで、Notebookcheckは7.9〜9.1W、SmartZoneは8〜10Wでした。絶対値は小さいものの、NotebookcheckはNシリーズとしては予想より多いと評価しています。
+- 1kWhあたり25〜35円換算で約2,000〜2,750円（地域や契約で異なる）
+- 計算式は9W×24時間×365日÷1000＝78.8kWh/年です。お使いの電気料金を掛けてください。上の単価はあくまで参考値です。
+- 負荷時はさらに増えます。Notebookcheckの測定では平均約21W、最大約32Wでした。
+- Home Assistantとネットワークのハブとして十分な性能で、公式ストアの表示価格は389ドル（通常価格479ドル、予約販売）
+- 24時間稼働向きの低消費電力：第三者測定でアイドル約8〜10W
+- **価格は週ごとに変動するため、固定の数値を信用せず、リアルタイムの価格を確認してください。** 価格確認日：2026-12-13（Beelink公式ストアの表示価格）。掲載構成：16GB RAM／500GB SSD、デュアル2.5GbE — 公式ストアで唯一の構成で、予約注文と表示されています。
+- 16GB／500GB、デュアル2.5GbEで389ドル（予約注文、2026-12-13確認）
+- 479ドルが取り消し線付きの参考価格として表示 — 参考値であり、実勢価格を保証するものではありません
+- 389ドルはBeelink公式ストアの表示価格です（比較価格479ドル）。第三者小売店（Amazonなど）の価格は未確認で、異なる場合があります — 現在のリスティングを確認してください。
+- 配送と在庫：Beelinkによれば米国・EU・英国向けは現地倉庫から輸入手数料なしで発送し、その他の地域は中国から発送します。2026-12-13時点で電源プラグの各選択肢は予約販売の表示でした。
+- **表示価格が約330〜390ドルの帯では、EQ14とGMKtec G3 PlusがN150の2つの候補です。それより上では判断が変わります。**
+- **デュアルイーサネットまたはUSB-Cが必要 →** Beelink EQ14（本ページ。公式ストア表示価格389ドル、予約注文）。
+- **RAMを増やしたい →** [GMKtec G3 Plus](/ja/smart-home/gmktec-g3-plus-local-ai-review) — 同じN150で最大32GB（2026-12-13の公式ストア：16GB／512GBが329.99ドル、通常価格439.99ドル。在庫は要確認）。
+- **7BローカルAIを速く動かしたい →** [Beelink SER8](/ja/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS。2026-10-25時点の公式ストアでは24GB DDR5／1TBが799ドル（通常価格959ドル）で、AI速度は大きく向上します。
+- Beelink公式ストアは16GB／500GBのデュアル2.5GbE構成を389ドル（比較価格479ドル）で掲載し、予約注文（Pre-order）と表示しています（2026-12-13確認）。掲載されている構成はこれのみです。第三者小売店（Amazonなど）の価格は未確認で、異なる場合があります — 購入前に現在のリスティングを確認してください。米国の表示価格のため、日本での価格は異なります。
+- 第三者テストではアイドル約8〜10W、Notebookcheckの負荷時測定は平均約21W、最大約32Wです。9Wで1年中動かすと約79kWhになります。
+- どちらもIntel N150です。2026-12-13の公式ストアではEQ14が389ドル（16GB／500GB）、G3 Plusが329.99ドル（16GB／512GB）で、G3 Plusのほうが安価でした。EQ14はデュアル2.5GbEとUSB-Cを備え、ネットワーク重視のハブに向きます。G3 Plusは2.5GbEが1ポートですがRAMを32GBまで増やせます。ネットワークか、価格とメモリの余裕かで選んでください。
+- アイドル約8〜10Wと低いため常時稼働の費用は抑えられ、Notebookcheckは表面温度の低さと静かなファンを報告しています。PromptQuorumは連続運用していないため、長期耐久性のデータはありません。
+- 製造は中国です。Beelinkによれば米国・EU・英国への注文は現地倉庫から輸入手数料なしで発送されます。その他の地域は中国からの発送となり、関税や税がかかる場合があります。購入画面の総額を確認してください。
+- Beelink EQ14は静かですか。外付け電源は必要ですか。
+- Notebookcheckがテスト機を15cmの距離で測定した値は、アイドル23.5dB(A)、最大負荷24.4dB(A)で、ほとんど聞こえません。電源は本体内蔵で、電源ケーブルだけで使えます。PromptQuorumは測定していません。
+- Beelink EQ14とMini S13の違いは何ですか。
+- どちらもIntel N150と16GBのDDR4を搭載します。[iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13)を含む多くの情報ではMini S13はギガビットLANが1ポートで、Beelinkストアで販売中のEQ14は2.5GbEが2ポートです。販売店の表記が異なる場合もあるため確認してください。PromptQuorumはどちらもテストしていません。
+- Beelink EQ14の利用で個人情報保護の法令を考慮する必要はありますか。
+- 個人データを扱う場合は、個人情報保護の規則が適用されることがあります。Home Assistantとモデルを本体で動かせば、アドオンが外部に送信しない限り処理はネットワーク内にとどまります。対応を簡単にする助けにはなりますが、対応そのものの代わりにはなりません。
+- Beelink EQ14は小規模事業に向いていますか。
+- 軽い用途には向きます。ローカルの自動化ハブ、2.5GbE×2のネットワーク機器、分類や要約用の1B〜3Bモデルの実行などです。複数人で使う7Bアシスタントには力不足です。PromptQuorumは業務環境でのテストをしていません。
+- Beelink EQ14は、16GB DDR4（上限固定、増設経路なし）と、主流SKUでデュアル2.5GbEを備えたコンパクトなIntel N150ミニPCです。Home Assistantと小型の1B〜3Bローカルモデルを動かします。公式ストア表示価格は389ドル（16GB／500GB、比較価格479ドル、予約注文、2026-12-13確認）です。ローカルLLM専用マシンではなく、ネットワーク重視のハブです — PromptQuorumの評価はメーカー仕様と独立系レビューソースに基づき、総合8.4/10（実機のハンズオンテストではありません）。
+- Beelink EQ14（Intel N150、16GB DDR4、主流 SKU 配双 2.5GbE）是一款为本地优先智能家居打造的紧凑型迷你主机。Beelink 官方商店将 16 GB / 500 GB 版本标价为 $389（划线价 $479，预购；官方商店标价，核实于 2026-12-13；为美国标价，各地价格会有差异）。它可流畅运行 Home Assistant 和一个小型本地模型，但真正的优势在于两个 2.5GbE 以太网口——GMKtec G3 Plus 只有一个。本评测对照厂商和独立来源核实其规格，对本地 LLM 速度给出务实预期，并直接与 GMKtec G3 Plus 以及 Ry
+- Beelink EQ14 N150 评测 2026：官方商店标价（$389，预购）、评分卡、LAN 版本提醒，以及与 G3 Plus 的直接对比。配双 2.5GbE 的 Home Assistant 主机。
+- Beelink EQ14（2026）：Intel N150，16GB DDR4，双 2.5GbE，官方商店标价 $389（预购）。评分卡、配置建议，以及为什么它的胜负点是网络而非 AI。
+- **Beelink EQ14（Intel N150、16GB DDR4、双 2.5GbE）是一款紧凑型迷你主机，可流畅运行 Home Assistant 和一个 1B–3B 小型本地模型；Beelink 官方商店将 16 GB / 500 GB 版本标价为 $389（划线价 $479，预购；官方商店标价，核实于 2026-12-13）。** PromptQuorum 基于厂商规格和独立评测来源的评估：综合 8.4/10。它的亮点是双 2.5GbE 网络——在同类产品中罕见——但内存上限固定为 16 GB，没有升级路径，而且 Beelink 还出售外观几乎相同的双 1GbE 版本，购买前请务必确
+- 适合 Home Assistant 和网络用途，但 AI 方面有明确限制。Intel N150（4 核）、Intel UHD 核显以及 16GB 单通道 DDR4 能从容运行 Home Assistant、插件以及一个 1B–3B 小型本地模型。7B 模型能加载，但由于单通道 DDR4 带宽和缺少 AI 加速器而运行缓慢。它真正的亮点是双 2.5GbE 网络（主流 SKU 配备，也存在单独的双 1GbE 版本，购买前请核实），这让它成为强大的低功耗枢纽。官方商店将 16 GB / 500 GB 版本标价为 $389（划线价 $479，预购；核实于 2026-12-13）——它是网络优先之选，而
+- 官方商店标价 $389（划线价 $479，预购），16 GB / 500 GB，核实于 2026-12-13 — 网络优先的 Home Assistant 主机
+- 你希望 24/7 常开设备的空载功耗低（独立评测实测约 8–10W）
+- $389 官方商店标价（16GB/500GB，双 2.5GbE 版本）
+- 独立评测实测空载约 8–10W；绝对值低，但高于部分 N 系列小主机
+- 双 2.5GbE 加上称职的 Home Assistant 主机；性价比请对照当前官方商店标价（$389，预购）判断
+- EQ14 可流畅运行 Home Assistant 和一个 1B–3B 小型本地模型；官方商店标价 $389（16 GB / 500 GB，划线价 $479，预购，核实于 2026-12-13）
+- 中国制造——Beelink 表示美国、欧盟和英国订单从当地仓库发货，不收进口费用
+- **如果你想要一台高效的主机来运行 Home Assistant 加一个小型本地模型，并且看重真正的双以太网网络，就买 Beelink EQ14。** 官方商店标价 $389（划线价 $479，预购；核实于 2026-12-13），它是进入本地优先智能家居的起点——购买前请查看当前商品页并与 GMKtec G3 Plus 对比。不要指望它是快速的本地助手——搭配单通道 DDR4 的 Intel N150 处理 1B–3B 模型没问题，但更大的模型就会变慢，而且 16GB 的内存上限完全没有升级路径。\n\n**Beelink EQ14 并非因为搭载 N150 而成为最佳迷你主机——许多主机都用
+- **Beelink 官方商店目前只列出一种 EQ14 N150 配置：16GB 内存、500GB 固态硬盘、双 2.5GbE——没有 8GB 或 32GB 版本，且该平台的内存无法扩展至 16GB 以上。** 以下价格为官方商店的美元标价（核实于 2026-12-13；为美国标价，各地价格会有差异）；第三方零售商（如 Amazon）的价格未经核实，可能不同——购买前请务必确认当前商品页和 LAN 版本。
+- Beelink 官方商店目前将 16GB/500GB 版本标价为 $389（划线价 $479），状态为预购（Pre-order）（核实于 2026-12-13）。第三方零售商（如 Amazon）的价格未经核实，可能不同——请查看当前商品页。
+- **两者都使用 Intel N150——取舍在于网络、内存上限和价格；官方商店标价见下表。**
+- **以下为厂商规格，并与 Beelink 官方页面和独立评测核对。** 内存为单通道 DDR4，上限 16GB，对 AI 任务是实打实的限制且无法升级。不同版本的 EQ14 在存储和网口硬件上有差异，请核对具体商品页。
+- 官方商店版本为 500GB M.2 SATA III SSD；2× M.2 2280 插槽；合计最高 8TB
+- 基础约 6W；功耗上限 20–25W；评测实测空载约 8–10W
+- $389 官方商店标价（划线价 $479，预购；核实于 2026-12-13——价格波动，购买前请核实）
+- **三个外部来源对 EQ14 做了实测或拆解；PromptQuorum 未测试过。** 各版本不同：Notebookcheck 的样机是两个千兆网口，而非 2.5GbE。
+- Notebookcheck / SmartZone
+- 空载 23.5 dB(A)，满载 24.4 dB(A)
+- 随机硬盘为 SATA，连续读写约 500MB/s；插槽也支持 NVMe 硬盘。
+- 评测原文：[Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html)、[SmartZone（德语）](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/)、[Hostbor（英语）](https://hostbor.com/beelink-eq14-review/)。
+- **Home Assistant 服务器通常全年 8,760 小时运行，因此空载功耗是实实在在的选购标准。** 独立评测实测 EQ14 空载约 8–10W：Notebookcheck 为 7.9–9.1W，SmartZone 为 8–10W。绝对值不高，不过 Notebookcheck 认为对 N 系列芯片来说高于预期。
+- 按 $0.25–0.35/kWh 计算约 $20–28（因地区和电价而异）
+- 计算方式：9W × 24 小时 × 365 天 ÷ 1000 = 78.8 kWh/年。再乘以你当地的电价；上面的单价仅为示意。
+- 负载下功耗更高：Notebookcheck 实测平均约 21W，最高约 32W。
+- 以官方商店标价 $389（划线价 $479，预订）获得一台能胜任 Home Assistant 与网络中枢的设备
+- 适合 24/7 运行的低功耗：独立实测空载约 8–10W
+- **价格每周都在变动——请查看实时价格，而非相信一个固定数字。** 价格核实日期：2026-12-13（Beelink 官方商店标价）。列出的配置：16GB 内存 / 500GB 固态硬盘，双 2.5GbE——官方商店唯一的配置，状态为预购。
+- 16GB / 500GB 双 2.5GbE 为 $389（预购，核实于 2026-12-13）
+- $479 为划线参考价——仅为参考，并非保证的市场价
+- $389 是 Beelink 官方商店的标价（划线价 $479）。第三方零售商（如 Amazon）的价格未经核实，可能不同——请查看当前商品页。
+- 配送与供货：Beelink 表示美国、欧盟和英国订单从当地仓库发货且不收进口费用，其他地区从中国发货。2026-12-13 时各插头选项均标为预订。
+- **在约 $330–390 的标价区间，EQ14 与 GMKtec G3 Plus 是两款 N150 之选。价位更高时，取舍就不同了。**
+- **需要双以太网或 USB-C →** Beelink EQ14（本页；官方商店标价 $389，预购）。
+- **需要可升级内存 →** [GMKtec G3 Plus](/zh/smart-home/gmktec-g3-plus-local-ai-review)——同款 N150，最高 32GB（2026-12-13 官方商店：16GB / 512GB 为 $329.99，划线价 $439.99；请确认库存）。
+- **想要更快的本地 7B AI →** [Beelink SER8](/zh/smart-home/beelink-ser8-local-ai-review)——Ryzen 7 8845HS；2026-10-25 官方商店 24GB DDR5 / 1TB 标价 $799（划线价 $959），AI 速度明显提升。
+- Beelink 官方商店将 16GB / 500GB 双 2.5GbE 版本标价为 $389（划线价 $479），状态为预购（Pre-order）（核实于 2026-12-13）。这是该店列出的唯一配置。第三方零售商（如 Amazon）的价格未经核实，可能不同——购买前请查看当前商品页。以上为美国标价，各地价格会有差异。
+- 独立评测实测空载约 8–10W；Notebookcheck 测得负载下平均约 21W、最高约 32W。按 9W 全年运行，约耗电 79 kWh。
+- 两者都是 Intel N150。2026-12-13 官方商店中 EQ14 标价 $389（16GB / 500GB），G3 Plus 为 $329.99（16GB / 512GB），G3 Plus 更便宜。EQ14 有双 2.5GbE 和 USB-C，适合以网络为重的中枢；G3 Plus 只有一个 2.5GbE 网口，但内存可扩到 32GB。按你更看重网络还是价格与内存余量来选。
+- 空载约 8–10W，长期开机花费不高，Notebookcheck 还报告机身表面温度低、风扇安静。PromptQuorum 未长期连续运行过，因此没有耐久性数据。
+- 它在中国制造。Beelink 表示发往美国、欧盟和英国的订单从当地仓库发货且不收进口费用；其他地区从中国发货，可能需缴纳关税或税费。请以结算总额为准。
+- Beelink EQ14 安静吗？需要外置电源适配器吗？
+- Notebookcheck 在 15 厘米处实测其样机空载 23.5 dB(A)、满载 24.4 dB(A)，几乎听不到。电源内置于机身，只需一根电源线。PromptQuorum 未做过测量。
+- Beelink EQ14 和 Mini S13 有什么区别？
+- 两者都使用 Intel N150 和 16GB DDR4。包括 [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13) 在内的多数资料显示 Mini S13 只有一个千兆网口，而 Beelink 商店在售的 EQ14 有两个 2.5GbE 网口。部分零售页面说法不同，请核对。PromptQuorum 两款都未测试。
+- 使用 Beelink EQ14 需要考虑数据保护法规吗？
+- 如果处理个人数据，数据保护规则可能适用。在本机运行 Home Assistant 和模型，只要没有插件向外发送数据，处理过程就留在你的网络内。这能简化合规工作，但不能替代合规。
+- 适合轻量任务：本地自动化中枢、带两个 2.5GbE 网口的网络设备，或运行 1B–3B 模型做分类和摘要。要给多人用 7B 助手则性能不足。PromptQuorum 未在企业环境中测试过。
+- Beelink EQ14 是一款紧凑型 Intel N150 迷你主机，配 16GB DDR4（上限固定，无升级路径）和主流 SKU 配备的双 2.5GbE。可运行 Home Assistant 和一个 1B–3B 小型本地模型；官方商店标价 $389（16GB/500GB，划线价 $479，预购，核实于 2026-12-13）。这是一台网络优先的枢纽主机，而非本地 LLM 机器——PromptQuorum 基于厂商规格和独立评测来源的评估，综合评分 8.4/10，并非对实体样机的动手测试。
+- Beelink EQ14(Intel N150, 16GB DDR4, 주류 SKU 기준 듀얼 2.5GbE)는 로컬 우선 스마트홈을 위해 설계된 소형 미니 PC입니다. Beelink 공식 스토어는 16GB/500GB 구성을 $389(취소선 가격 $479, 예약 주문, 공식 스토어 표시 가격, 2026-12-13 확인, 미국 가격이므로 국내 가격은 다를 수 있음)로 표시합니다. Home Assistant와 소형 로컬 모델을 잘 구동하지만, 진짜 강점은 GMKtec G3 Plus가 포트 하나인 데 비해 2.5GbE 이더넷 포트 두 개를 제공한
+- Beelink EQ14 N150 리뷰 2026: 공식 스토어 가격($389, 예약 주문), 점수표, LAN 버전 주의사항, G3 Plus 비교. 듀얼 2.5GbE Home Assistant 박스.
+- Beelink EQ14(2026): Intel N150, 16GB DDR4, 듀얼 2.5GbE, 공식 스토어 표시 가격 $389(예약 주문). 평가 점수표, 구성 선택 가이드, 그리고 AI가 아니라 네트워킹이 구매 이유인 까닭.
+- **Beelink EQ14(Intel N150, 16GB DDR4, 듀얼 2.5GbE)는 Home Assistant와 소형 1B–3B 로컬 모델을 잘 구동하는 소형 미니 PC이며, Beelink 공식 스토어는 16GB/500GB 구성을 $389(취소선 가격 $479, 예약 주문, 공식 스토어 표시 가격, 2026-12-13 확인)로 표시합니다.** PromptQuorum의 평가는 제조사 사양과 독립 리뷰 출처를 근거로 하며, 종합 8.4/10점입니다. 이 제품의 강점은 이 등급에서는 드문 듀얼 2.5GbE 네트워킹이지만, RAM은 
+- 네트워킹과 Home Assistant에는 적합하지만 AI에는 실질적인 한계가 있습니다. Intel N150(4코어), Intel UHD 그래픽, 16GB 싱글 채널 DDR4는 Home Assistant, 애드온, 소형 1B–3B 로컬 모델을 무리 없이 구동합니다. 7B 모델은 로드는 되지만 싱글 채널 DDR4 대역폭과 AI 가속기 부재로 인해 느리게 동작합니다. 진짜 강점은 듀얼 2.5GbE 네트워킹(주류 SKU 기준 — 별도의 듀얼 1GbE 버전도 존재하므로 구매 전 확인 필요)으로, 강력한 저전력 허브가 됩니다. 공식 스토어는 
+- 공식 스토어 표시 가격 $389(취소선 가격 $479, 예약 주문), 16GB/500GB 기준, 2026-12-13 확인 — 네트워킹 중심 Home Assistant 박스
+- 24시간 켜 두는 기기의 낮은 유휴 전력을 원한다(외부 리뷰 측정 약 8–10W)
+- $389 공식 스토어 표시 가격 (16GB/500GB, 듀얼 2.5GbE SKU)
+- 외부 리뷰 측정 유휴 약 8–10W. 절대값은 낮지만 일부 N 시리즈 기기보다 높음
+- 듀얼 2.5GbE와 유능한 Home Assistant 허브를 갖췄으며, 가치는 현재 공식 스토어 표시 가격($389, 예약 주문)과 비교해 판단하십시오
+- EQ14는 Home Assistant와 소형 1B–3B 로컬 모델을 잘 구동하며, 공식 스토어 표시 가격은 $389입니다(16GB/500GB, 취소선 가격 $479, 예약 주문, 2026-12-13 확인)
+- 중국 생산 — Beelink에 따르면 미국, EU, 영국 주문은 현지 창고에서 수입 수수료 없이 발송
+- **Home Assistant와 소형 로컬 모델을 구동할 효율적인 장비를 원하고 실제 듀얼 이더넷 네트워킹을 중시한다면 Beelink EQ14를 구매하십시오.** 공식 스토어 표시 가격 $389(취소선 가격 $479, 예약 주문, 2026-12-13 확인)로 로컬 우선 스마트홈에 입문하는 시작점입니다 — 구매 전 현재 목록을 확인하고 GMKtec G3 Plus와 비교하십시오. 빠른 로컬 어시스턴트를 기대하고 구매하지는 마십시오 — 싱글 채널 DDR4를 쓰는 Intel N150은 1B–3B 모델에는 적합하지만 그보다 큰 모델에서는 느
+- **Beelink 공식 스토어는 현재 EQ14 N150을 한 가지 구성으로만 판매합니다: 16GB RAM, 500GB SSD, 듀얼 2.5GbE — 8GB나 32GB SKU는 없으며, 이 플랫폼에서는 RAM을 16GB 이상으로 확장할 수 없습니다.** 아래 가격은 공식 스토어의 표시 가격(미국 달러, 2026-12-13 확인)이며 미국 가격이므로 국내 가격은 다를 수 있습니다. 외부 판매처(예: Amazon)의 가격은 확인하지 않았으며 다를 수 있으므로, 구매 전 항상 현재 목록과 LAN 버전을 확인하십시오.
+- Beelink 공식 스토어는 현재 16GB/500GB SKU를 $389(취소선 가격 $479)로 표시하며 예약 주문(Pre-order) 상태입니다(2026-12-13 확인). 외부 판매처(예: Amazon)의 가격은 확인하지 않았으며 다를 수 있으므로 현재 목록을 확인하십시오.
+- **두 제품 모두 Intel N150입니다. 네트워크, RAM 상한, 가격이 선택 기준이며 공식 스토어 표시 가격은 아래 표에 있습니다.**
+- **아래는 제조사 사양이며 Beelink 공식 페이지와 외부 리뷰로 확인했습니다.** RAM은 싱글 채널 DDR4이고 16GB가 상한이라 AI 작업에서 실제 제약이 되며 업그레이드할 수 없습니다. 저장장치와 LAN 구성은 EQ14 버전마다 다르니 판매 페이지를 확인하세요.
+- 공식 스토어 모델은 500GB M.2 SATA III SSD, M.2 2280 슬롯 2개, 합계 최대 8TB
+- 기본 약 6W, 전력 한도 20–25W, 외부 리뷰 측정 유휴 약 8–10W
+- 본체 내장 — 전원 케이블만 있으면 됨(외부 리뷰 기준)
+- $389 공식 스토어 표시 가격(취소선 가격 $479, 예약 주문, 2026-12-13 확인 — 변동 가능, 구매 전 확인 필요)
+- **외부 매체 세 곳이 EQ14를 측정하거나 분해했으며 PromptQuorum은 테스트하지 않았습니다.** 버전마다 다르며 Notebookcheck의 기기는 2.5GbE가 아닌 기가비트 포트 2개였습니다.
+- Notebookcheck / SmartZone
+- 유휴 23.5dB(A), 최대 부하 24.4dB(A)
+- 기본 드라이브는 SATA라 순차 속도는 약 500MB/s입니다. 슬롯은 NVMe 드라이브도 지원합니다.
+- 리뷰 원문: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone(독일어)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor(영어)](https://hostbor.com/beelink-eq14-review/).
+- **Home Assistant 서버는 보통 1년 8,760시간 내내 켜져 있어 유휴 전력은 실제 구매 기준입니다.** 외부 리뷰에서는 유휴 약 8–10W가 측정되었습니다. Notebookcheck는 7.9–9.1W, SmartZone은 8–10W였습니다. 절대값은 낮지만 Notebookcheck는 N 시리즈 칩치고는 예상보다 높다고 평가했습니다.
+- $0.25–0.35/kWh 기준 약 $20–28(지역과 요금제에 따라 다름)
+- 계산식: 9W × 24시간 × 365일 ÷ 1000 = 78.8kWh/년. 현지 전기 요금을 곱하세요. 위 단가는 참고용입니다.
+- 부하 시에는 더 높아집니다. Notebookcheck 측정은 평균 약 21W, 최대 약 32W였습니다.
+- 공식 스토어 표시 가격 $389(정가 $479, 예약 주문)에 Home Assistant와 네트워크 허브 역할을 충분히 수행
+- 24시간 운용에 적합한 저전력: 외부 측정 유휴 약 8–10W
+- 전원 공급 장치가 본체에 내장되어 외장 어댑터가 없음
+- **가격은 주마다 변동하므로 고정된 수치를 믿기보다 실시간 가격을 확인하십시오.** 가격 확인일: 2026-12-13(Beelink 공식 스토어 표시 가격). 표시된 구성: 16GB RAM / 500GB SSD, 듀얼 2.5GbE — 공식 스토어의 유일한 구성이며 예약 주문 상태입니다.
+- 16GB/500GB, 듀얼 2.5GbE 기준 $389(예약 주문, 2026-12-13 확인)
+- $479가 취소선 참고 가격으로 표시됨 — 참고용일 뿐 실제 시장 가격을 보장하지 않음
+- $389는 Beelink 공식 스토어의 표시 가격입니다(취소선 가격 $479). 외부 판매처(예: Amazon)의 가격은 확인하지 않았으며 다를 수 있으므로 현재 목록을 확인하십시오.
+- 배송 및 재고: Beelink에 따르면 미국, EU, 영국 주문은 현지 창고에서 수입 수수료 없이 발송되고 그 외 지역은 중국에서 발송됩니다. 2026-12-13 기준 전원 플러그 옵션은 모두 예약 주문으로 표시되었습니다.
+- **표시 가격 약 $330–390 구간에서는 EQ14와 GMKtec G3 Plus가 N150 선택지입니다. 그 이상에서는 판단이 달라집니다.**
+- **듀얼 이더넷이나 USB-C가 필요하다면 →** Beelink EQ14(이 페이지, 공식 스토어 표시 가격 $389, 예약 주문).
+- **RAM 업그레이드가 필요하다면 →** [GMKtec G3 Plus](/ko/smart-home/gmktec-g3-plus-local-ai-review) — 같은 N150, 최대 32GB(2026-12-13 공식 스토어: 16GB/512GB $329.99, 정가 $439.99. 재고 확인 필요).
+- **더 빠른 로컬 7B AI를 원한다면 →** [Beelink SER8](/ko/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS. 2026-10-25 공식 스토어에서 24GB DDR5 / 1TB는 $799(정가 $959)였고 AI 속도가 확실히 올라갑니다.
+- Beelink 공식 스토어는 16GB/500GB 듀얼 2.5GbE 구성을 $389(취소선 가격 $479)로 표시하며 예약 주문(Pre-order) 상태입니다(2026-12-13 확인). 해당 스토어에 표시된 유일한 구성입니다. 외부 판매처(예: Amazon)의 가격은 확인하지 않았으며 다를 수 있으므로 구매 전 현재 목록을 확인하십시오. 미국 표시 가격이므로 국내 가격은 다를 수 있습니다.
+- 외부 리뷰 측정은 유휴 약 8–10W이며 Notebookcheck의 부하 측정은 평균 약 21W, 최대 약 32W입니다. 9W로 1년 내내 켜 두면 약 79kWh입니다.
+- 두 제품 모두 Intel N150입니다. 2026-12-13 공식 스토어에서 EQ14는 $389(16GB/500GB), G3 Plus는 $329.99(16GB/512GB)로 G3 Plus가 더 저렴했습니다. EQ14는 듀얼 2.5GbE와 USB-C가 있어 네트워크 중심 허브에 맞고, G3 Plus는 2.5GbE가 1개지만 RAM을 32GB까지 늘릴 수 있습니다. 네트워크와 가격·메모리 여유 중 무엇이 중요한지로 고르세요.
+- 유휴 약 8–10W라 상시 가동 비용이 낮고, Notebookcheck는 낮은 표면 온도와 조용한 팬을 보고했습니다. PromptQuorum은 연속 가동해 본 적이 없어 장기 내구성 데이터는 없습니다.
+- 중국에서 생산됩니다. Beelink에 따르면 미국, EU, 영국 주문은 현지 창고에서 수입 수수료 없이 발송되고, 다른 지역은 중국에서 발송되어 관세나 세금이 붙을 수 있습니다. 결제 총액을 확인하세요.
+- Beelink EQ14는 조용한가요? 외장 전원 어댑터가 필요한가요?
+- Notebookcheck가 테스트 기기를 15cm 거리에서 측정한 값은 유휴 23.5dB(A), 최대 부하 24.4dB(A)로 거의 들리지 않습니다. 전원 공급 장치가 내장되어 전원 케이블만 있으면 됩니다. PromptQuorum은 측정하지 않았습니다.
+- Beelink EQ14와 Mini S13의 차이는 무엇인가요?
+- 둘 다 Intel N150과 16GB DDR4를 씁니다. [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13)을 포함한 대부분의 자료는 Mini S13이 기가비트 포트 1개라고 하고, Beelink 스토어의 EQ14는 2.5GbE 포트 2개입니다. 판매처 표기가 다를 수 있으니 확인하세요. PromptQuorum은 두 제품 모두 테스트하지 않았습니다.
+- Beelink EQ14를 사용할 때 개인정보 보호법을 고려해야 하나요?
+- 개인정보를 처리한다면 보호 규정이 적용될 수 있습니다. Home Assistant와 모델을 기기에서 실행하면 애드온이 외부로 데이터를 보내지 않는 한 처리는 내 네트워크에 머뭅니다. 준수 작업을 단순화할 수는 있지만 대신해 주지는 않습니다.
+- Beelink EQ14는 소규모 사업장에 적합한가요?
+- 가벼운 작업에는 적합합니다. 로컬 자동화 허브, 2.5GbE 포트 2개를 갖춘 네트워크 기기, 분류·요약용 1B–3B 모델 실행 등입니다. 여러 사용자를 위한 7B 어시스턴트에는 부족합니다. PromptQuorum은 업무 환경에서 테스트하지 않았습니다.
+- Beelink EQ14는 16GB DDR4(고정, 업그레이드 경로 없음)와 주류 SKU 기준 듀얼 2.5GbE를 갖춘 소형 Intel N150 미니 PC입니다. Home Assistant와 소형 1B–3B 로컬 모델을 구동하며, 공식 스토어 표시 가격은 $389입니다(16GB/500GB, 취소선 가격 $479, 예약 주문, 2026-12-13 확인). 로컬 LLM 머신이 아니라 네트워킹 중심 허브이며 — PromptQuorum의 평가는 제조사 사양과 독립 리뷰 출처를 근거로 종합 8.4/10점을 매겼으며, 실물 장비를 직접 테스트한
+- O Beelink EQ14 (Intel N150, 16 GB DDR4, dois 2.5GbE na SKU principal) é um mini PC compacto feito para uma casa inteligente com IA local. A loja oficial da Beelink lista a configuração de 16 GB / 500 GB por US$ 389 (preço riscado de US$ 479, pré-venda; preço de tabela da loja oficial, conferido em 2
+- Análise Beelink EQ14 2026: preço de tabela oficial (US$ 389, pré-venda), scorecard, aviso da variante de rede, vs G3 Plus. Hub Home Assistant, dois 2.5GbE.
+- Beelink EQ14 (2026): Intel N150, 16 GB DDR4, dois 2.5GbE, US$ 389 preço de tabela oficial (pré-venda). Scorecard, escolha de configuração e por que a rede — não a IA — é o motivo para comprar.
+- **O Beelink EQ14 (Intel N150, 16 GB DDR4, dois 2.5GbE) é um mini PC compacto que roda bem o Home Assistant e um modelo local pequeno de 1B–3B; a loja oficial da Beelink lista a configuração de 16 GB / 500 GB por US$ 389 (preço riscado de US$ 479, pré-venda; preço de tabela da loja oficial, conferido
+- Sim para Home Assistant e rede, com limites reais para IA. O Intel N150 (4 núcleos), os gráficos Intel UHD e 16 GB de DDR4 de canal único rodam o Home Assistant, os complementos e um modelo local pequeno de 1B–3B com folga. Um modelo 7B carrega, mas roda devagar por causa da banda da DDR4 de canal ú
+- Preço de tabela oficial US$ 389 (preço riscado de US$ 479, pré-venda) para 16 GB / 500 GB, conferido em 2026-12-13 — hub para Home Assistant focado em rede
+- Você quer baixo consumo em repouso num equipamento ligado 24/7 (testadores independentes mediram cerca de 8–10 W)
+- US$ 389 preço de tabela oficial (16GB/500GB, SKU dual 2.5GbE)
+- Cerca de 8–10 W em repouso segundo testadores; baixo em termos absolutos, acima de alguns série N
+- Rede dupla 2.5GbE mais um hub capaz de Home Assistant; avalie o valor frente ao preço de tabela oficial atual (US$ 389, pré-venda)
+- O EQ14 roda bem o Home Assistant e um modelo local pequeno de 1B–3B ; preço de tabela oficial da loja US$ 389 (16 GB / 500 GB, preço riscado de US$ 479, pré-venda, conferido em 2026-12-13)
+- Fabricado na China — segundo a Beelink, pedidos dos EUA, UE e Reino Unido saem de armazéns locais sem taxas de importação
+- **Compre o Beelink EQ14 se você quer uma caixa eficiente para rodar o Home Assistant mais um modelo local pequeno, e valoriza rede dupla de verdade.** É uma porta de entrada para uma casa inteligente local ao preço de tabela oficial de US$ 389 (preço riscado de US$ 479, pré-venda; conferido em 2026-
+- US$ 389 preço de tabela oficial
+- **A loja oficial da Beelink lista atualmente o EQ14 N150 em uma única configuração: 16 GB de RAM, 500 GB SSD, dual 2.5GbE — não existe SKU de 8 GB ou 32 GB, e a RAM não pode ser expandida além de 16 GB nessa plataforma.** Os preços abaixo são preços de tabela da loja oficial em dólares americanos (c
+- US$ 389 (preço riscado de US$ 479), pré-venda
+- A loja oficial da Beelink lista atualmente a SKU de 16 GB/500 GB por US$ 389 (preço riscado de US$ 479) com o status de pré-venda (Pre-order), conferido em 2026-12-13. Preços de revendedores terceiros (por exemplo, Amazon) não foram verificados e podem diferir — confira o anúncio atual.
+- US$ 389 preço de tabela oficial
+- **Ambos usam o mesmo Intel N150 — a decisão fica entre rede, limite de RAM e preço; os preços de tabela oficiais estão na tabela abaixo.**
+- US$ 329,99 (16 GB / 512 GB)
+- G3 Plus no preço de tabela
+- **Especificações do fabricante, conferidas com a página oficial da Beelink e testes independentes.** A RAM é DDR4 em canal único, limitada a 16 GB — uma restrição real para IA, sem caminho de upgrade. Armazenamento e rede variam conforme a versão do EQ14, então confira o anúncio exato.
+- SSD M.2 SATA III de 500 GB na loja oficial; 2× M.2 2280; até 8 TB no total
+- ~6 W base; limites de potência de 20–25 W; cerca de 8–10 W em repouso segundo testadores
+- Embutida no gabinete — basta um cabo de energia (segundo testadores)
+- US$ 389 preço de tabela oficial da loja (preço riscado de US$ 479, pré-venda; conferido em 2026-12-13 — volátil, confirme antes de comprar)
+- O que testadores independentes mediram
+- **Três fontes externas mediram ou abriram um EQ14; o PromptQuorum não testou nenhum.** As versões variam: a unidade do Notebookcheck tinha duas portas Gigabit, não 2.5GbE.
+- Notebookcheck / SmartZone
+- ~21 W em média, ~32 W no máximo
+- 23,5 dB(A) repouso, 24,4 dB(A) carga máx.
+- M.2 SATA III, cerca de 500 MB/s
+- O disco incluído é SATA, cerca de 500 MB/s sequenciais; os slots também aceitam discos NVMe.
+- Os testes: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html), [SmartZone (alemão)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/), [Hostbor (inglês)](https://hostbor.com/beelink-eq14-review/).
+- **Um servidor Home Assistant costuma rodar as 8.760 horas do ano, então o consumo em repouso é um critério de compra real.** Testadores independentes mediram cerca de 8–10 W em repouso: Notebookcheck 7,9–9,1 W e SmartZone 8–10 W. É pouco em termos absolutos, embora o Notebookcheck tenha considerado 
+- EQ14, quase sempre em repouso (~9 W média)
+- ~R$ 59–79 a R$ 0,75–1,00/kWh (varia por região e tarifa)
+- Sem medição pelo mesmo método
+- Mini PC Ryzen (classe SER8)
+- O cálculo: 9 W × 24 horas × 365 dias ÷ 1000 = 78,8 kWh/ano. Multiplique pelo seu preço de energia; as tarifas acima são apenas ilustrativas.
+- Sob carga o consumo sobe: o Notebookcheck mediu cerca de 21 W em média e 32 W no máximo.
+- Um hub capaz para Home Assistant e rede pelo preço de tabela oficial de US$ 389 (preço riscado US$ 479, pré-venda)
+- Econômico para uso 24/7: cerca de 8–10 W em repouso em medições independentes
+- Fonte embutida no gabinete, sem adaptador externo
+- **Os preços mudam de semana para semana — confira o preço ao vivo em vez de confiar num valor fixo.** Preço conferido em: 2026-12-13 (preço de tabela da loja oficial da Beelink, em dólares). Configuração listada: 16 GB de RAM / 500 GB SSD, dual 2.5GbE — a única configuração da loja oficial, com o st
+- US$ 389 para 16 GB / 500 GB, dual 2.5GbE (pré-venda, conferido em 2026-12-13)
+- US$ 479 exibido como preço de referência riscado — uma referência, não um preço de mercado garantido
+- US$ 389 é o preço de tabela da própria loja oficial da Beelink (preço riscado de US$ 479). Preços de revendedores terceiros (por exemplo, Amazon) não foram verificados e podem diferir — confira o anúncio atual.
+- Envio e disponibilidade: a Beelink informa que pedidos dos EUA, UE e Reino Unido saem de armazéns locais sem taxas de importação; outras regiões recebem da China, onde podem incidir impostos como os do Brasil. As opções de plugue estavam como pré-venda em 2026-12-13.
+- US$ 389 preço de tabela oficial
+- **Na faixa de cerca de US$ 330–390 de preço de tabela, o EQ14 e o GMKtec G3 Plus são duas opções N150. Acima disso, a decisão muda.**
+- **Precisa de Ethernet dupla ou USB-C →** o Beelink EQ14 (esta página; preço de tabela oficial de US$ 389, pré-venda).
+- **Precisa de RAM expansível →** [GMKtec G3 Plus](/pt/smart-home/gmktec-g3-plus-local-ai-review) — a mesma CPU N150, até 32 GB (loja oficial em 2026-12-13: US$ 329,99 por 16 GB / 512 GB, preço riscado US$ 439,99; confira o estoque).
+- **Quer IA local 7B rápida →** [Beelink SER8](/pt/smart-home/beelink-ser8-local-ai-review) — Ryzen 7 8845HS; a loja oficial listava em 2026-10-25 a versão 24 GB DDR5 / 1 TB por US$ 799 (preço riscado US$ 959), um salto real em velocidade de IA.
+- A loja oficial da Beelink lista a configuração de 16 GB / 500 GB com dual 2.5GbE por US$ 389 (preço riscado de US$ 479) e a marca como pré-venda (Pre-order), conferido em 2026-12-13. É a única configuração listada lá. Preços de revendedores terceiros (por exemplo, Amazon) não foram verificados e pod
+- Testadores independentes mediram cerca de 8–10 W em repouso; o Notebookcheck registrou cerca de 21 W em média e 32 W no máximo sob carga. A 9 W o ano inteiro são cerca de 79 kWh.
+- Ambos usam o Intel N150. Em 2026-12-13 as lojas oficiais listavam o EQ14 por US$ 389 (16 GB / 500 GB) e o G3 Plus por US$ 329,99 (16 GB / 512 GB), ou seja, o G3 Plus estava mais barato. O EQ14 tem 2.5GbE duplo e porta USB-C, bom para um hub voltado à rede; o G3 Plus tem uma porta 2.5GbE, mas aceita 
+- O baixo consumo em repouso, cerca de 8–10 W, torna barato mantê-lo ligado, e o Notebookcheck relatou temperaturas de superfície baixas e ventoinha silenciosa. Não há dados de durabilidade de longo prazo, pois o PromptQuorum não manteve um em operação contínua.
+- É fabricado na China. A Beelink informa que pedidos para EUA, UE e Reino Unido saem de armazéns locais sem taxas de importação; outras regiões, como o Brasil, recebem da China e podem pagar impostos. Confira o total na finalização da compra.
+- O Beelink EQ14 é silencioso e precisa de fonte externa?
+- Na unidade testada, o Notebookcheck mediu a 15 cm 23,5 dB(A) em repouso e 24,4 dB(A) em carga máxima, quase inaudível. A fonte fica dentro do gabinete: basta um cabo de energia. O PromptQuorum não fez essa medição.
+- Beelink EQ14 ou Mini S13: qual a diferença?
+- Ambos usam o Intel N150 com 16 GB de DDR4. A maioria das fichas, incluindo o [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13), indica uma única porta Gigabit no Mini S13, enquanto o EQ14 da loja Beelink tem duas portas 2.5GbE. Alguns anúncios divergem, então confira. O PromptQuorum não testou
+- Preciso considerar a LGPD ao usar o Beelink EQ14?
+- Se você trata dados pessoais, a LGPD pode se aplicar. Rodando o Home Assistant e o modelo no próprio aparelho, o tratamento fica na sua rede, a menos que um complemento envie dados para fora. Isso pode simplificar a adequação, mas não a substitui.
+- O Beelink EQ14 serve para uma pequena empresa?
+- Para tarefas leves: hub local de automação, equipamento de rede com duas portas 2.5GbE ou um modelo 1B–3B para classificar e resumir. É fraco demais para um assistente 7B com vários usuários. O PromptQuorum não o testou em empresa.
+- O Beelink EQ14 é um mini PC compacto com Intel N150 e 16 GB de DDR4 (teto rígido, sem upgrade) e dual 2.5GbE na SKU principal. Ele roda o Home Assistant e um modelo local pequeno de 1B–3B ; o preço de tabela oficial da loja é US$ 389 (16 GB/500 GB, preço riscado de US$ 479, pré-venda, conferido em 2
+- يُعد Beelink EQ14 (بمعالج Intel N150، و16 GB من ذاكرة DDR4، ومنفذي 2.5GbE مزدوجين في الإصدار الرئيسي) حاسوبًا صغيرًا مدمجًا مصمَّمًا لمنزل ذكي يعتمد على المعالجة المحلية أولًا. يُدرج متجر Beelink الرسمي إصدار 16 GB / 500 GB بسعر $389 (السعر المشطوب $479، طلب مسبق؛ سعر القائمة في المتجر الرسمي، مُتحق
+- مراجعة Beelink EQ14 N150 2026: سعر القائمة الرسمي ($389، طلب مسبق)، بطاقة تقييم، تحذير إصدار الشبكة، مقارنة مع G3 Plus. Home Assistant بمنفذي 2.5GbE.
+- Beelink EQ14 (2026): Intel N150، و16 GB DDR4، ومنفذا 2.5GbE مزدوجان، بسعر قائمة رسمي $389 (طلب مسبق). بطاقة تقييم، واختيارات التكوين، ولماذا شبكته — لا ذكاؤه الاصطناعي — هي سبب شرائه.
+- **يُعد Beelink EQ14 (بمعالج Intel N150، و16 GB DDR4، ومنفذي 2.5GbE مزدوجين) حاسوبًا صغيرًا مدمجًا يُشغّل Home Assistant ونموذجًا محليًا صغيرًا من فئة 1B–3B بشكل جيد؛ ويُدرج متجر Beelink الرسمي إصدار 16 GB / 500 GB بسعر $389 (السعر المشطوب $479، طلب مسبق؛ سعر القائمة في المتجر الرسمي، مُتحقَّق منه بت
+- نعم لـ Home Assistant والشبكة، مع حدود حقيقية للذكاء الاصطناعي. يُشغّل معالج Intel N150 (4 أنوية)، ورسوميات Intel UHD، و16 GB من ذاكرة DDR4 أحادية القناة، كلًّا من Home Assistant والإضافات ونموذجًا محليًا صغيرًا من فئة 1B–3B بأريحية. أما نموذج 7B فيُحمَّل لكنه يعمل ببطء بسبب عرض نطاق DDR4 أحادية الق
+- سعر القائمة الرسمي $389 (السعر المشطوب $479، طلب مسبق) لإصدار 16 GB / 500 GB، مُتحقَّق منه بتاريخ 2026-12-13 — حاسوب Home Assistant يُقدِّم الشبكة أولًا
+- تريد استهلاكًا منخفضًا في الخمول لجهاز يعمل 24/7 (قاس مراجعون مستقلون نحو 8–10 W)
+- $389 سعر القائمة الرسمي (16GB/500GB, dual 2.5GbE SKU)
+- نحو 8–10 W في الخمول وفق مراجعين مستقلين؛ منخفض مطلقًا لكنه أعلى من بعض أجهزة الفئة N
+- منفذا 2.5GbE مزدوجان ومحور Home Assistant قادر؛ قيِّم القيمة قياسًا إلى سعر القائمة الرسمي الحالي ($389، طلب مسبق)
+- يُشغّل EQ14 كلًّا من Home Assistant ونموذج محلي صغير من فئة 1B–3B بشكل جيد؛ سعر القائمة الرسمي في المتجر $389 (إصدار 16 GB / 500 GB، السعر المشطوب $479، طلب مسبق، مُتحقَّق منه بتاريخ 2026-12-13)
+- صُنع في الصين — وفق Beelink تُشحن طلبات أمريكا والاتحاد الأوروبي وبريطانيا من مستودعات محلية دون رسوم استيراد
+- **اشترِ Beelink EQ14 إذا أردت جهازًا فعّالًا لتشغيل Home Assistant مع نموذج محلي صغير، وكنت تقدِّر شبكة إيثرنت مزدوجة حقيقية.** إنه نقطة دخول إلى منزل ذكي يعتمد على المعالجة المحلية أولًا بسعر القائمة الرسمي $389 (السعر المشطوب $479، طلب مسبق؛ مُتحقَّق منه بتاريخ 2026-12-13) — راجع القائمة الحالية و
+- **يُدرج متجر Beelink الرسمي حاليًا جهاز EQ14 N150 بتكوين واحد فقط: ذاكرة 16 GB، وقرص SSD بسعة 500 GB، ومنفذا 2.5GbE مزدوجان — لا يوجد إصدار بـ 8 GB أو 32 GB، ولا يمكن توسيع الذاكرة إلى ما بعد 16 GB على هذه المنصة.** الأسعار أدناه هي أسعار القائمة في المتجر الرسمي بالدولار الأمريكي (مُتحقَّق منها بتا
+- $389 (السعر المشطوب $479)، طلب مسبق
+- يُدرج متجر Beelink الرسمي حاليًا إصدار 16 GB/500 GB بسعر $389 (السعر المشطوب $479) بحالة الطلب المسبق (Pre-order)، مُتحقَّق منه بتاريخ 2026-12-13. أسعار تجار التجزئة الآخرين (مثل Amazon) لم يُتحقَّق منها وقد تختلف — راجع القائمة الحالية.
+- **كلاهما يستخدم Intel N150 نفسه؛ القرار بين الشبكة وسقف الذاكرة والسعر، وأسعار القائمة الرسمية في الجدول أدناه.**
+- G3 Plus من حيث سعر القائمة
+- **المواصفات أدناه من الشركة المصنعة، وقورنت بصفحة Beelink الرسمية ومراجعات مستقلة.** الذاكرة DDR4 أحادية القناة وبحد أقصى 16 GB، وهو قيد حقيقي لمهام الذكاء الاصطناعي دون إمكانية ترقية. يختلف التخزين وعتاد الشبكة بين إصدارات EQ14، لذا راجع صفحة العرض نفسها.
+- قرص M.2 SATA III بسعة 500 GB في المتجر الرسمي؛ فتحتا M.2 2280؛ حتى 8 TB إجمالًا
+- نحو 6 W أساسي؛ حدود الطاقة 20–25 W؛ ونحو 8–10 W خمولًا بقياس المراجعين
+- مدمج داخل الهيكل — يكفي كابل كهرباء فقط (وفق مراجعين مستقلين)
+- $389 سعر القائمة الرسمي في المتجر (السعر المشطوب $479، طلب مسبق؛ مُتحقَّق منه بتاريخ 2026-12-13 — متقلب، تحقَّق قبل الشراء)
+- **قاست ثلاثة مصادر خارجية جهاز EQ14 أو فتحته، ولم يختبره PromptQuorum.** تختلف الإصدارات: كان جهاز Notebookcheck بمنفذين جيجابت لا 2.5GbE.
+- Notebookcheck / SmartZone
+- نحو 21 W متوسطًا و32 W كحد أقصى
+- 23.5 dB(A) خمولًا و24.4 dB(A) أقصى حمل
+- M.2 SATA III بنحو 500 MB/s
+- القرص المرفق من نوع SATA بسرعة تسلسلية نحو 500 MB/s، وتقبل الفتحتان أقراص NVMe أيضًا.
+- المراجعات: [Notebookcheck](https://www.notebookcheck.net/Beelink-EQ14-mini-PC-review-Ready-to-go-HTPC-for-under-200.939127.0.html)، [SmartZone (بالألمانية)](https://www.smartzone.de/beelink-eq14-mini-pc-im-test/)، [Hostbor (بالإنجليزية)](https://hostbor.com/beelink-eq14-review/).
+- **يعمل خادم Home Assistant عادةً طوال 8,760 ساعة في السنة، لذا فاستهلاك الخمول معيار شراء حقيقي.** قاس مراجعون مستقلون نحو 8–10 W في الخمول: سجّل Notebookcheck من 7.9 إلى 9.1 W وSmartZone من 8 إلى 10 W. هذا منخفض بالقيمة المطلقة، وإن رأى Notebookcheck أنه أعلى من المتوقع لشريحة من الفئة N.
+- EQ14، خمول في الغالب (نحو 9 W متوسط)
+- ~$20–28 عند $0.25–0.35/kWh (تختلف حسب المنطقة والتعرفة)
+- لا يوجد قياس بالطريقة نفسها
+- حاسوب صغير Ryzen (فئة SER8)
+- الحساب: 9 W × 24 ساعة × 365 يومًا ÷ 1000 = 78.8 kWh سنويًا. اضرب في سعر الكهرباء لديك؛ الأسعار أعلاه للإرشاد فقط.
+- يرتفع الاستهلاك تحت الحمل: قاس Notebookcheck نحو 21 W في المتوسط و32 W كحد أقصى.
+- مركز قادر على تشغيل Home Assistant والشبكة بسعر القائمة الرسمي $389 (السعر قبل الخصم $479، طلب مسبق)
+- استهلاك منخفض للعمل 24/7: نحو 8–10 W خمولًا في قياسات مستقلة
+- مزود الطاقة مدمج داخل الهيكل دون محوّل خارجي
+- **تتحرك الأسعار أسبوعًا بأسبوع، لذا تحقَّق من السعر المباشر بدلًا من الوثوق برقم ثابت.** تاريخ التحقق من السعر: 2026-12-13 (سعر القائمة في متجر Beelink الرسمي، بالدولار). التكوين المُدرَج: ذاكرة 16 GB / قرص SSD بسعة 500 GB، منفذا 2.5GbE مزدوجان — وهو التكوين الوحيد في المتجر الرسمي، بحالة الطلب المس
+- $389 لإصدار 16 GB / 500 GB بمنفذي 2.5GbE مزدوجين (طلب مسبق، مُتحقَّق منه بتاريخ 2026-12-13)
+- يظهر $479 بوصفه سعرًا مرجعيًا مشطوبًا — مرجع فقط، وليس سعر سوق مضمونًا
+- $389 هو سعر القائمة في متجر Beelink الرسمي (السعر المشطوب $479). أسعار تجار التجزئة الآخرين (مثل Amazon) لم يُتحقَّق منها وقد تختلف — راجع القائمة الحالية.
+- الشحن والتوفر: تقول Beelink إن طلبات أمريكا والاتحاد الأوروبي وبريطانيا تُشحن من مستودعات محلية دون رسوم استيراد، وتُشحن بقية المناطق من الصين. كانت خيارات القابس معلّمة بأنها طلب مسبق في 2026-12-13.
+- **في نطاق سعر قائمة يقارب $330–390 يُعد EQ14 وGMKtec G3 Plus خيارين بمعالج N150. وفوق ذلك يتغير القرار.**
+- **تحتاج إيثرنت مزدوجًا أو USB-C ←** Beelink EQ14 (هذه الصفحة؛ سعر القائمة الرسمي $389، طلب مسبق).
+- **تحتاج ذاكرة قابلة للترقية ←** [GMKtec G3 Plus](/ar/smart-home/gmktec-g3-plus-local-ai-review) — معالج N150 نفسه وحتى 32 GB (المتجر الرسمي في 2026-12-13: ‏$329.99 لنسخة 16 GB / 512 GB، والسعر قبل الخصم $439.99؛ تحقق من التوفر).
+- **تريد ذكاءً اصطناعيًا محليًا 7B سريعًا ←** [Beelink SER8](/ar/smart-home/beelink-ser8-local-ai-review) — بمعالج Ryzen 7 8845HS؛ كان المتجر الرسمي يعرض في 2026-10-25 نسخة 24 GB DDR5 / 1 TB بسعر $799 (قبل الخصم $959)، وهي قفزة حقيقية في السرعة.
+- يُدرج متجر Beelink الرسمي إصدار 16 GB / 500 GB بمنفذي 2.5GbE مزدوجين بسعر $389 (السعر المشطوب $479) بحالة الطلب المسبق (Pre-order)، مُتحقَّق منه بتاريخ 2026-12-13. وهو التكوين الوحيد المُدرَج هناك. أسعار تجار التجزئة الآخرين (مثل Amazon) لم يُتحقَّق منها وقد تختلف — راجع القائمة الحالية قبل الشراء. 
+- قاس مراجعون مستقلون نحو 8–10 W في الخمول، وسجّل Notebookcheck نحو 21 W متوسطًا و32 W كحد أقصى تحت الحمل. وعند 9 W طوال العام يبلغ ذلك نحو 79 kWh.
+- كلاهما بمعالج Intel N150. في 2026-12-13 كان المتجران الرسميان يعرضان EQ14 بسعر $389 (16 GB / 500 GB) وG3 Plus بسعر $329.99 (16 GB / 512 GB)، أي أن G3 Plus كان أرخص. يملك EQ14 منفذين 2.5GbE ومنفذ USB-C فيناسب مركزًا يعتمد على الشبكة، بينما يملك G3 Plus منفذ 2.5GbE واحدًا ويدعم حتى 32 GB من الذاكرة. ا
+- استهلاكه المنخفض في الخمول، نحو 8–10 W، يجعل تشغيله المستمر رخيصًا، وأفاد Notebookcheck بحرارة سطح منخفضة ومروحة هادئة. لا توجد بيانات متانة طويلة الأمد لأن PromptQuorum لم يشغّل جهازًا باستمرار.
+- يُصنع في الصين. تقول Beelink إن الطلبات إلى أمريكا والاتحاد الأوروبي وبريطانيا تُشحن من مستودعات محلية دون رسوم استيراد، أما المناطق الأخرى فتُشحن من الصين وقد تخضع لرسوم أو ضرائب. تحقق من الإجمالي عند الدفع.
+- هل Beelink EQ14 هادئ، وهل يحتاج محوّل طاقة خارجيًا؟
+- قاس Notebookcheck على جهازه من مسافة 15 سم ‏23.5 dB(A) في الخمول و24.4 dB(A) عند أقصى حمل، وهو بالكاد مسموع. مزود الطاقة داخل الهيكل ويكفي كابل كهرباء. لم يقس PromptQuorum ذلك.
+- ما الفرق بين Beelink EQ14 وMini S13؟
+- كلاهما بمعالج Intel N150 و16 GB من DDR4. تشير معظم المصادر، ومنها [iFixit](https://ts.ifixit.com/Device/Beelink_Mini_S13)، إلى منفذ جيجابت واحد في Mini S13، بينما يملك EQ14 في متجر Beelink منفذين 2.5GbE. تختلف بعض عروض البائعين فتحقق من المواصفة. لم يختبر PromptQuorum أيًّا منهما.
+- هل يجب مراعاة قوانين حماية البيانات عند استخدام Beelink EQ14؟
+- إذا كنت تعالج بيانات شخصية فقد تنطبق قواعد حماية البيانات. تشغيل Home Assistant والنموذج على الجهاز يُبقي المعالجة داخل شبكتك ما لم ترسل إضافة ما البيانات إلى الخارج. قد يسهّل ذلك الامتثال لكنه لا يغني عنه.
+- هل يناسب Beelink EQ14 منشأة صغيرة؟
+- للمهام الخفيفة نعم: مركز أتمتة محلي، أو جهاز شبكة بمنفذين 2.5GbE، أو تشغيل نموذج 1B–3B للتصنيف والتلخيص. وهو أضعف من أن يشغّل مساعد 7B لعدة مستخدمين. لم يختبره PromptQuorum في بيئة عمل.
+- Beelink EQ14 حاسوب صغير مدمج بمعالج Intel N150 و16 GB DDR4 (سقف صارم، بلا مسار ترقية) ومنفذي 2.5GbE مزدوجين في إصداره الرئيسي. يُشغّل Home Assistant ونموذجًا محليًا صغيرًا من فئة 1B–3B؛ وسعر القائمة الرسمي في المتجر $389 (إصدار 16 GB/500 GB، السعر المشطوب $479، طلب مسبق، مُتحقَّق منه بتاريخ 2026-12-
