@@ -74,10 +74,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'Who created the CO-STAR framework?',
+            'name': 'Where does the CO-STAR framework come from?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR was popularized by Sheila Teo, a public officer at GovTech Singapore, who used it to win GovTech\'s internal prompt engineering competition. It has since spread widely as one of the most-cited structured prompting frameworks, independent of any specific AI vendor or product.',
+              'text': 'GovTech Singapore says that its officers follow the CO-STAR Framework, featured in its Prompt Engineering Playbook, to craft better prompts. The framework is a prompt structure and is not tied to a specific AI vendor or product.',
             },
           },
           {
@@ -286,7 +286,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Best for:** Multi-constraint communication tasks (documentation, explainers, onboarding, memos)',
             '**Components:** 6 — more than APE (3), comparable to CRAFT (5) and SPECS (5)',
             '**Minimum viable:** Context + Objective + Response (3 of 6)',
-            '**Key strength:** Audience and Tone awareness — CO-STAR is the most audience-centric framework',
+            '**Key strength:** Audience and Tone awareness — audience and tone each have their own field',
             '**Works on:** All language models — cloud and local',
           ],
         },
@@ -318,7 +318,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Frequently Asked Questions',
           faqs: [
             { q: 'What does CO-STAR stand for?', a: 'CO-STAR stands for Context, Objective, Style, Tone, Audience, and Response. Each letter represents one component of a structured AI prompt. Together, the six components give the model a complete brief — equivalent to what a human writer would need to produce the right output on the first attempt.' },
-            { q: 'Who created the CO-STAR framework?', a: 'CO-STAR was popularized by Sheila Teo, a public officer at GovTech Singapore, who used it to win GovTech\'s internal prompt engineering competition. It has since spread widely as one of the most-cited structured prompting frameworks, independent of any specific AI vendor or product.' },
+            { q: 'Where does the CO-STAR framework come from?', a: 'GovTech Singapore says that its officers follow the CO-STAR Framework, featured in its Prompt Engineering Playbook, to craft better prompts. The framework is a prompt structure and is not tied to a specific AI vendor or product.' },
             { q: 'When should I use CO-STAR instead of a simpler prompt?', a: 'Use CO-STAR when multiple dimensions matter at once — when the output needs a specific structure AND tone AND must be calibrated for a particular audience. If you only need a factual answer or a simple format, a shorter prompt or single-step approach is sufficient. CO-STAR shines on documentation, customer-facing content, onboarding materials, and multi-stakeholder communications.' },
             { q: 'How is CO-STAR different from CRAFT?', a: 'Both are structured prompt frameworks but with different emphases. CO-STAR (Context, Objective, Style, Tone, Audience, Response) focuses on communication dimensions — who reads it, how it should feel. CRAFT (Context, Role, Audience, Format, Tone) has five fields and asks for a role for the model, while CO-STAR states the objective and separates style from tone. CO-STAR is better for audience-centric content; CRAFT suits marketing and communication writing where the role, the reader and the voice matter.' },
             { q: 'How is CO-STAR different from SPECS?', a: 'SPECS (Scope, Purpose, Examples, Constraints, Steps) is problem-solving oriented — it starts from a problem and works toward a solution. CO-STAR is communication-oriented — it starts from an audience and works toward the right message. Use SPECS for analytical and problem-solving tasks; use CO-STAR for content creation and communication tasks.' },
@@ -334,6 +334,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           title: 'Sources',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — the CO-STAR fields as GovTech describes them',
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — prompt pattern taxonomy including structured communication patterns',
             '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — structured prompting best practices applicable to CO-STAR',
             '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — role, context, and format specification guidance',
@@ -419,10 +420,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'Wer hat das CO-STAR-Framework entwickelt?',
+            'name': 'Woher stammt das CO-STAR-Framework?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR wurde von Sheila Teo bekannt gemacht, einer Beamtin bei GovTech Singapore, die es nutzte, um den internen Prompt-Engineering-Wettbewerb von GovTech zu gewinnen. Seitdem hat es sich als eines der meistzitierten strukturierten Prompting-Frameworks verbreitet, unabhängig von einem bestimmten KI-Anbieter oder Produkt.',
+              'text': 'GovTech Singapore schreibt, dass seine Mitarbeitenden das CO-STAR-Framework aus dem hauseigenen Prompt Engineering Playbook nutzen, um bessere Prompts zu formulieren. Das Framework ist eine Prompt-Struktur und an keinen bestimmten KI-Anbieter und kein Produkt gebunden.',
             },
           },
           {
@@ -709,7 +710,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Best für:** Multi-Constraint-Kommunikationsaufgaben (Dokumentation, Erklärungen, Onboarding, Memos)',
             '**Komponenten:** 6 — mehr als APE (3), vergleichbar mit CRAFT (5) und SPECS (5)',
             '**Minimal lebensfähig:** Context + Objective + Response (3 von 6)',
-            '**Kernstärke:** Zielgruppen- und Ton-Bewusstsein — CO-STAR ist das zielgruppenzentrierteste Framework',
+            '**Kernstärke:** Zielgruppen- und Ton-Bewusstsein — Zielgruppe und Ton haben je ein eigenes Feld',
             '**Funktioniert auf:** Alle Sprachmodelle — Cloud und lokal',
           ],
         },
@@ -742,8 +743,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'CO-STAR steht für Context (Kontext), Objective (Ziel), Style (Stil), Tone (Ton), Audience (Zielgruppe) und Response (Antwort). Jeder Buchstabe repräsentiert eine Komponente eines strukturierten KI-Prompts. Zusammen bilden die sechs Komponenten ein vollständiges Briefing — entsprechend dem, was ein menschlicher Autor benötigen würde, um beim ersten Versuch die richtige Ausgabe zu produzieren.'
             },
             {
-              q: 'Wer hat das CO-STAR-Framework entwickelt?',
-              a: 'CO-STAR wurde von Sheila Teo bekannt gemacht, einer Beamtin bei GovTech Singapore, die es nutzte, um den internen Prompt-Engineering-Wettbewerb von GovTech zu gewinnen. Seitdem hat es sich als eines der meistzitierten strukturierten Prompting-Frameworks verbreitet, unabhängig von einem bestimmten KI-Anbieter oder Produkt.'
+              q: 'Woher stammt das CO-STAR-Framework?',
+              a: 'GovTech Singapore schreibt, dass seine Mitarbeitenden das CO-STAR-Framework aus dem hauseigenen Prompt Engineering Playbook nutzen, um bessere Prompts zu formulieren. Das Framework ist eine Prompt-Struktur und an keinen bestimmten KI-Anbieter und kein Produkt gebunden.'
             },
             {
               q: 'Wann sollte ich CO-STAR anstelle eines einfacheren Prompts verwenden?',
@@ -782,6 +783,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         quellen: {
           title: 'Quellen',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — die CO-STAR-Felder in der Beschreibung von GovTech (englisch)',
             '[White et al. (2023). „A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — Taxonomie von Prompt-Mustern, einschließlich strukturierter Kommunikationsmuster',
             '[Anthropic. „Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — Best Practices für strukturierte Prompting, anwendbar auf CO-STAR',
             '[OpenAI. „Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — Anleitung zu Rolle, Kontext und Format-Spezifikation',
@@ -885,10 +887,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': '¿Quién creó el framework CO-STAR?',
+            'name': '¿De dónde procede el framework CO-STAR?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR fue popularizado por Sheila Teo, funcionaria pública de GovTech Singapur, quien lo usó para ganar la competencia interna de ingeniería de prompts de GovTech. Desde entonces se ha difundido ampliamente como uno de los frameworks de prompting estructurado más citados, independiente de cualquier proveedor o producto de IA específico.',
+              'text': 'GovTech Singapur indica que su personal sigue el framework CO-STAR, incluido en su Prompt Engineering Playbook, para redactar mejores prompts. El framework es una estructura de prompt y no está ligado a ningún proveedor ni producto de IA concreto.',
             },
           },
           {
@@ -1177,7 +1179,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Mejor para:** Tareas de comunicación con múltiples restricciones (documentación, explicadores, onboarding, memos)',
             '**Componentes:** 6 — más que APE (3), comparable a CRAFT (5) y SPECS (5)',
             '**Mínimo viable:** Contexto + Objetivo + Respuesta (3 de 6)',
-            '**Fortaleza clave:** Conciencia de Audiencia y Tono — CO-STAR es el framework más centrado en la audiencia',
+            '**Fortaleza clave:** Conciencia de Audiencia y Tono — la audiencia y el tono tienen cada uno su propio campo',
             '**Funciona en:** Todos los modelos de lenguaje — nube y local',
           ],
         },
@@ -1213,8 +1215,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'CO-STAR significa Contexto, Objetivo, Estilo, Tono, Audiencia y Respuesta. Cada letra representa un componente de un prompt de IA estructurado. Juntos, los seis componentes le dan al modelo un brief completo — equivalente a lo que un escritor humano necesitaría para producir el output correcto en el primer intento.'
             },
             {
-              q: '¿Quién creó el framework CO-STAR?',
-              a: 'CO-STAR fue popularizado por Sheila Teo, funcionaria pública de GovTech Singapur, quien lo usó para ganar la competencia interna de ingeniería de prompts de GovTech. Desde entonces se ha difundido ampliamente como uno de los frameworks de prompting estructurado más citados, independiente de cualquier proveedor o producto de IA específico.'
+              q: '¿De dónde procede el framework CO-STAR?',
+              a: 'GovTech Singapur indica que su personal sigue el framework CO-STAR, incluido en su Prompt Engineering Playbook, para redactar mejores prompts. El framework es una estructura de prompt y no está ligado a ningún proveedor ni producto de IA concreto.'
             },
             {
               q: '¿Cuándo debo usar CO-STAR en lugar de un prompt más simple?',
@@ -1246,6 +1248,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           title: 'Fuentes',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — los campos de CO-STAR según GovTech (en inglés)',
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — taxonomía de patrones de prompt incluyendo patrones de comunicación estructurados',
             '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — mejores prácticas de prompting estructurado aplicables a CO-STAR',
             '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — orientación de especificación de rol, contexto y formato',
@@ -1354,10 +1357,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'من ابتكر إطار CO-STAR؟',
+            'name': 'ما مصدر إطار CO-STAR؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'اشتُهر إطار CO-STAR على يد شيلا تيو، موظفة حكومية في GovTech سنغافورة، التي استخدمته للفوز بمسابقة هندسة الموجّهات الداخلية في GovTech. ومنذ ذلك الحين انتشر على نطاق واسع كواحد من أكثر أطر الموجّهات المنظمة استشهاداً، بمعزل عن أي مزود أو منتج ذكاء اصطناعي محدد.',
+              'text': 'تذكر GovTech سنغافورة أن موظفيها يتبعون إطار CO-STAR الوارد في دليلها Prompt Engineering Playbook لصياغة موجّهات أفضل. الإطار بنية للموجّهات ولا يرتبط بمزود أو منتج ذكاء اصطناعي محدد.',
             },
           },
           {
@@ -1652,7 +1655,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**الأفضل لـ:** مهام التواصل ذات القيود المتعددة (التوثيق، الشروح، الإعداد، المذكرات)',
             '**المكوّنات:** 6 — أكثر من APE (3)، ومقارب لـ CRAFT (5) وSPECS (5)',
             '**الحد الأدنى القابل للتطبيق:** السياق + الهدف + الاستجابة (3 من 6)',
-            '**الميزة الرئيسية:** الوعي بالجمهور والنبرة — CO-STAR هو الإطار الأكثر تركيزًا على الجمهور',
+            '**الميزة الرئيسية:** الوعي بالجمهور والنبرة — لكل من الجمهور والنبرة حقل خاص',
             '**يعمل مع:** جميع نماذج اللغة — سحابية ومحلية',
           ],
         },
@@ -1685,8 +1688,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'CO-STAR اختصار للسياق والهدف والأسلوب والنبرة والجمهور والاستجابة. يمثّل كل حرف مكوّنًا في موجّه الذكاء الاصطناعي المنظّم. تمنح المكوّنات الست مجتمعةً النموذجَ نبذةً كاملة تعادل ما يحتاجه كاتب بشري لإنتاج المخرجات الصحيحة من المحاولة الأولى.'
             },
             {
-              q: 'من ابتكر إطار CO-STAR؟',
-              a: 'اشتُهر إطار CO-STAR على يد شيلا تيو، موظفة حكومية في GovTech سنغافورة، التي استخدمته للفوز بمسابقة هندسة الموجّهات الداخلية في GovTech. ومنذ ذلك الحين انتشر على نطاق واسع كواحد من أكثر أطر الموجّهات المنظمة استشهاداً، بمعزل عن أي مزود أو منتج ذكاء اصطناعي محدد.'
+              q: 'ما مصدر إطار CO-STAR؟',
+              a: 'تذكر GovTech سنغافورة أن موظفيها يتبعون إطار CO-STAR الوارد في دليلها Prompt Engineering Playbook لصياغة موجّهات أفضل. الإطار بنية للموجّهات ولا يرتبط بمزود أو منتج ذكاء اصطناعي محدد.'
             },
             {
               q: 'متى أستخدم CO-STAR بدلًا من موجّه أبسط؟',
@@ -1717,6 +1720,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           title: 'المصادر',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — حقول CO-STAR كما تصفها GovTech (بالإنجليزية)',
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — تصنيف لأنماط الموجّهات يتضمن أنماط التواصل المنظّم',
             '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — أفضل ممارسات الموجّهات المنظّمة القابلة للتطبيق على CO-STAR',
             '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — إرشادات تحديد الدور والسياق والتنسيق',
@@ -1823,10 +1827,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'Quem criou o framework CO-STAR?',
+            'name': 'De onde vem o framework CO-STAR?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'O CO-STAR foi popularizado por Sheila Teo, funcionária pública do GovTech Singapura, que o usou para vencer a competição interna de engenharia de prompts do GovTech. Desde então, se espalhou amplamente como um dos frameworks de prompting estruturado mais citados, independente de qualquer fornecedor ou produto de IA específico.',
+              'text': 'A GovTech Singapura informa que seus funcionários seguem o framework CO-STAR, apresentado no seu Prompt Engineering Playbook, para escrever prompts melhores. O framework é uma estrutura de prompt e não está ligado a um fornecedor ou produto de IA específico.',
             },
           },
           {
@@ -2122,7 +2126,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Melhor para:** Tarefas de comunicação com múltiplas restrições (documentação, explicadores, integração, memorandos)',
             '**Componentes:** 6 — mais que APE (3), comparável a CRAFT (5) e SPECS (5)',
             '**Mínimo viável:** Contexto + Objetivo + Resposta (3 de 6)',
-            '**Ponto forte:** Consciência de Audiência e Tom — CO-STAR é o framework mais centrado na audiência',
+            '**Ponto forte:** Consciência de Audiência e Tom — audiência e tom têm cada um seu próprio campo',
             '**Funciona em:** Todos os modelos de linguagem — nuvem e local',
           ],
         },
@@ -2158,8 +2162,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'CO-STAR significa Contexto, Objetivo, Estilo, Tom, Audiência e Resposta. Cada letra representa um componente de um prompt de IA estruturado. Juntos, os seis componentes dão ao modelo um briefing completo — equivalente ao que um escritor humano precisaria para produzir a saída correta na primeira tentativa.'
             },
             {
-              q: 'Quem criou o framework CO-STAR?',
-              a: 'O CO-STAR foi popularizado por Sheila Teo, funcionária pública do GovTech Singapura, que o usou para vencer a competição interna de engenharia de prompts do GovTech. Desde então, se espalhou amplamente como um dos frameworks de prompting estruturado mais citados, independente de qualquer fornecedor ou produto de IA específico.'
+              q: 'De onde vem o framework CO-STAR?',
+              a: 'A GovTech Singapura informa que seus funcionários seguem o framework CO-STAR, apresentado no seu Prompt Engineering Playbook, para escrever prompts melhores. O framework é uma estrutura de prompt e não está ligado a um fornecedor ou produto de IA específico.'
             },
             {
               q: 'Quando devo usar CO-STAR em vez de um prompt mais simples?',
@@ -2191,6 +2195,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           title: 'Fontes',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — os campos do CO-STAR segundo a GovTech (em inglês)',
             '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382)',
             '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com)',
             '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering)',
@@ -2296,10 +2301,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'Qui a créé le framework CO-STAR ?',
+            'name': 'D\'où vient le framework CO-STAR ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': "CO-STAR a été popularisé par Sheila Teo, une fonctionnaire de GovTech Singapour, qui l'a utilisé pour remporter le concours interne d'ingénierie de prompts de GovTech. Il s'est depuis largement répandu comme l'un des frameworks de prompting structuré les plus cités, indépendamment de tout fournisseur ou produit IA spécifique.",
+              'text': 'GovTech Singapour indique que ses agents suivent le framework CO-STAR, présenté dans son Prompt Engineering Playbook, pour rédiger de meilleurs prompts. Le framework est une structure de prompt et n\'est lié à aucun fournisseur ni produit IA particulier.',
             },
           },
           {
@@ -2594,7 +2599,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Meilleur pour :** Tâches de communication multi-contraintes (documentation, explications, intégration, memos)',
             '**Composants :** 6 — plus que APE (3), comparable à CRAFT (5) et SPECS (5)',
             '**Minimal viable :** Context + Objective + Response (3 sur 6)',
-            '**Force clé :** Sensibilisation audience et tone — CO-STAR est le framework le plus centré sur l\'audience',
+            '**Force clé :** Sensibilisation audience et tone — l\'audience et le ton ont chacun leur champ',
             '**Fonctionne sur :** Tous les modèles de langage — cloud et local',
           ],
         },
@@ -2627,8 +2632,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'CO-STAR signifie Context (Contexte), Objective (Objectif), Style (Style), Tone (Ton), Audience (Audience) et Response (Réponse). Chaque lettre représente un composant d\'un prompt IA structuré. Ensemble, les six composants forment un brief complet — équivalent à ce qu\'un auteur humain aurait besoin pour produire la bonne sortie au premier essai.'
             },
             {
-              q: 'Qui a créé le framework CO-STAR ?',
-              a: "CO-STAR a été popularisé par Sheila Teo, une fonctionnaire de GovTech Singapour, qui l'a utilisé pour remporter le concours interne d'ingénierie de prompts de GovTech. Il s'est depuis largement répandu comme l'un des frameworks de prompting structuré les plus cités, indépendamment de tout fournisseur ou produit IA spécifique."
+              q: 'D\'où vient le framework CO-STAR ?',
+              a: 'GovTech Singapour indique que ses agents suivent le framework CO-STAR, présenté dans son Prompt Engineering Playbook, pour rédiger de meilleurs prompts. Le framework est une structure de prompt et n\'est lié à aucun fournisseur ni produit IA particulier.'
             },
             {
               q: 'Quand devrais-je utiliser CO-STAR au lieu d\'un prompt plus simple ?',
@@ -2671,6 +2676,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         quelles: {
           title: 'Sources',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — les champs CO-STAR décrits par GovTech (en anglais)',
             '[White et al. (2023). « A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT. » arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — taxonomie de patterns de prompts, y compris patterns de communication structurés',
             '[Anthropic. « Prompt Engineering Guide. » docs.anthropic.com](https://docs.anthropic.com) — best practices structurées du prompting applicables à CO-STAR',
             '[OpenAI. « Prompt Engineering Guide. » platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — guidance rôle, contexte et spécification de format',
@@ -2770,10 +2776,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'CO-STARフレームワークを作ったのは誰ですか？',
+            'name': 'CO-STARフレームワークはどこから来たものですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STARは、GovTechシンガポールの公務員であるシーラ・テオ氏によって広められました。彼女はこのフレームワークを使ってGovTech社内のプロンプトエンジニアリングコンテストで優勝しました。以来、特定のAIベンダーや製品に依存しない、最も広く引用される構造化プロンプトフレームワークの一つとして広まっています。',
+              'text': 'GovTechシンガポールは、同庁の職員がより良いプロンプトを作成するために、Prompt Engineering Playbookで紹介しているCO-STARフレームワークを使っていると述べています。このフレームワークはプロンプトの構成方法であり、特定のAIベンダーや製品に依存しません。',
             },
           },
           {
@@ -3061,7 +3067,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**最適なタスク：** 複数制約のコミュニケーションタスク（ドキュメント、説明、オンボーディング、メモ）',
             '**コンポーネント数：** 6 — APE（3）より多く、CRAFT（5）およびSPECS（5）と同等',
             '**最小限必要な構成：** Context + Objective + Response（6つ中3つ）',
-            '**中核的な強み：** 対象者とトーン認識 — CO-STARは最も対象者中心のフレームワーク',
+            '**中核的な強み：** 対象者とトーン認識 — 対象者とトーンにそれぞれ専用の項目があります',
             '**動作対象：** すべての言語モデル — クラウドとローカルの両方',
           ],
         },
@@ -3094,8 +3100,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'CO-STARは Context（コンテキスト）、Objective（目的）、Style（スタイル）、Tone（トーン）、Audience（対象者）、Response（レスポンス）の略です。各文字は構造化されたAIプロンプトの1つの要素を表します。6つの要素全体で、完全なブリーフが形成されます。'
             },
             {
-              q: 'CO-STARフレームワークを作ったのは誰ですか？',
-              a: 'CO-STARは、GovTechシンガポールの公務員であるシーラ・テオ氏によって広められました。彼女はこのフレームワークを使ってGovTech社内のプロンプトエンジニアリングコンテストで優勝しました。以来、特定のAIベンダーや製品に依存しない、最も広く引用される構造化プロンプトフレームワークの一つとして広まっています。'
+              q: 'CO-STARフレームワークはどこから来たものですか？',
+              a: 'GovTechシンガポールは、同庁の職員がより良いプロンプトを作成するために、Prompt Engineering Playbookで紹介しているCO-STARフレームワークを使っていると述べています。このフレームワークはプロンプトの構成方法であり、特定のAIベンダーや製品に依存しません。'
             },
             {
               q: 'CO-STARはいつ使うべきですか？',
@@ -3138,6 +3144,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           title: 'ソース',
           items: [
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — GovTechによるCO-STARの各項目の説明（英語）',
             '[White et al. (2023). 「A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT.」 arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — プロンプトパターン分類法、構造化コミュニケーションパターンを含む',
             '[Anthropic. 「Prompt Engineering Guide.」 docs.anthropic.com](https://docs.anthropic.com) — CO-STARに適用可能な構造化プロンプティングのベストプラクティス',
             '[OpenAI. 「Prompt Engineering Guide.」 platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — 役割、コンテキスト、フォーマット仕様ガイダンス',
@@ -3236,10 +3243,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'CO-STAR框架是谁创建的？',
+            'name': 'CO-STAR框架来自哪里？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR由新加坡政府科技局（GovTech Singapore）的公务员Sheila Teo推广开来，她凭借该框架赢得了GovTech内部的提示工程比赛。此后，它已广泛传播，成为被引用最多的结构化提示框架之一，且不依赖于任何特定的AI供应商或产品。',
+              'text': '新加坡政府科技局（GovTech Singapore）表示，其工作人员使用收录在其《Prompt Engineering Playbook》中的CO-STAR框架来编写更好的提示。该框架是一种提示结构，不依赖于任何特定的AI供应商或产品。',
             },
           },
           {
@@ -3380,7 +3387,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**最适合：** 多重约束的沟通类任务（文档、说明性内容、上手引导、备忘录）',
             '**要素数量：** 6个——多于APE（3个），与CRAFT（5个）和SPECS（5个）相当',
             '**最小可用组合：** 背景 + 目标 + 回应（6选3）',
-            '**核心优势：** 对受众和语调的把控——CO-STAR是最以受众为中心的框架',
+            '**核心优势：** 对受众和语调的把控——受众和语调各有单独的要素',
             '**适用于：** 所有语言模型——云端和本地均可',
           ],
         },
@@ -3554,7 +3561,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'sources': {
           title: '来源和资料',
           items: [
-            '数据来自May 2026年AI提示工程最佳实践和行业标准',
+            '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — GovTech对CO-STAR各要素的说明（英文）',
           ],
         },
         'relatedReading': {
@@ -3573,7 +3580,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '常见问题',
           faqs: [
             { q: 'CO-STAR代表什么？', a: 'CO-STAR代表Context（背景）、Objective（目标）、Style（风格）、Tone（语调）、Audience（受众）、Response（回应）。这是一个六要素框架，通过明确定义影响模型如何生成输出的每个因素，帮助您编写清晰、结构化的提示。' },
-            { q: 'CO-STAR框架是谁创建的？', a: 'CO-STAR由新加坡政府科技局（GovTech Singapore）的公务员Sheila Teo推广开来，她凭借该框架赢得了GovTech内部的提示工程比赛。此后，它已广泛传播，成为被引用最多的结构化提示框架之一，且不依赖于任何特定的AI供应商或产品。' },
+            { q: 'CO-STAR框架来自哪里？', a: '新加坡政府科技局（GovTech Singapore）表示，其工作人员使用收录在其《Prompt Engineering Playbook》中的CO-STAR框架来编写更好的提示。该框架是一种提示结构，不依赖于任何特定的AI供应商或产品。' },
             { q: 'CO-STAR与Chain-of-Thought有何区别？', a: 'Chain-of-Thought要求模型"逐步思考"。CO-STAR定义输出应该是什么以及应该如何感觉。它们解决不同的问题：CoT改进推理；CO-STAR改进输出一致性和受众适应。您可以将两者结合。' },
             { q: '我什么时候应该使用CO-STAR而不是更简单的提示？', a: '当输出质量取决于受众适应、语调、风格或格式时，使用CO-STAR。例如：为非技术读者写作、创建营销内容、生成正式文档。对于简单的事实性问题，更简单的提示就足够了。' },
             { q: 'CO-STAR能与任何语言模型一起使用吗？', a: '是的。CO-STAR适用于所有大型语言模型：专有API、开源模型和本地模型如Ollama。该框架与模型无关；它只是清晰地组织您的输入，使每个模型都能理解您的期望。' },
@@ -3650,10 +3657,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             '@type': 'Question',
-            'name': 'CO-STAR 프레임워크는 누가 만들었습니까?',
+            'name': 'CO-STAR 프레임워크는 어디에서 나왔습니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'CO-STAR는 GovTech 싱가포르의 공무원인 실라 테오(Sheila Teo)가 대중화했습니다. 그녀는 이 프레임워크를 사용해 GovTech 내부 프롬프트 엔지니어링 경진대회에서 우승했습니다. 이후 특정 AI 공급업체나 제품에 종속되지 않는, 가장 많이 인용되는 구조화된 프롬프팅 프레임워크 중 하나로 널리 퍼졌습니다.',
+              'text': 'GovTech 싱가포르는 직원들이 더 나은 프롬프트를 작성하기 위해 자체 Prompt Engineering Playbook에 소개된 CO-STAR 프레임워크를 사용한다고 밝히고 있습니다. 이 프레임워크는 프롬프트 구조이며 특정 AI 공급업체나 제품에 종속되지 않습니다.',
             },
           },
           {
@@ -3949,7 +3956,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**최적 사용 사례:** 여러 제약이 있는 커뮤니케이션 작업(문서화, 설명서, 온보딩, 메모)',
           '**구성 요소:** 6개 — APE(3개)보다 많고, CRAFT(5개) 및 SPECS(5개)와 비슷',
           '**최소 실행 가능:** 컨텍스트 + 목표 + 응답(6개 중 3개)',
-          '**핵심 강점:** 대상 및 어조 인식 — CO-STAR는 가장 대상 중심적인 프레임워크',
+          '**핵심 강점:** 대상 및 어조 인식 — 대상과 어조에 각각 별도의 항목이 있습니다',
           '**작동 대상:** 모든 언어 모델 — 클라우드 및 로컬',
         ],
       },
@@ -3982,8 +3989,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
             a: 'CO-STAR는 컨텍스트(Context), 목표(Objective), 스타일(Style), 어조(Tone), 대상(Audience), 응답(Response)의 약어입니다. 각 글자는 구조화된 AI 프롬프트의 구성 요소를 나타냅니다. 6개의 구성 요소가 함께 모델에게 완전한 브리프를 제공합니다.'
           },
           {
-            q: 'CO-STAR 프레임워크는 누가 만들었습니까?',
-            a: 'CO-STAR는 GovTech 싱가포르의 공무원인 실라 테오(Sheila Teo)가 대중화했습니다. 그녀는 이 프레임워크를 사용해 GovTech 내부 프롬프트 엔지니어링 경진대회에서 우승했습니다. 이후 특정 AI 공급업체나 제품에 종속되지 않는, 가장 많이 인용되는 구조화된 프롬프팅 프레임워크 중 하나로 널리 퍼졌습니다.',
+            q: 'CO-STAR 프레임워크는 어디에서 나왔습니까?',
+            a: 'GovTech 싱가포르는 직원들이 더 나은 프롬프트를 작성하기 위해 자체 Prompt Engineering Playbook에 소개된 CO-STAR 프레임워크를 사용한다고 밝히고 있습니다. 이 프레임워크는 프롬프트 구조이며 특정 AI 공급업체나 제품에 종속되지 않습니다.',
           },
           {
             q: '더 간단한 프롬프트 대신 CO-STAR를 언제 사용해야 합니까?',
@@ -4014,6 +4021,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       sources: {
         title: '출처',
         items: [
+          '[GovTech Singapore: "Mastering the art of prompt engineering with Empower"](https://www.tech.gov.sg/technews/mastering-the-art-of-prompt-engineering-with-empower/) — GovTech가 설명하는 CO-STAR 항목(영어)',
           '[White et al. (2023). "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." arXiv:2302.11382](https://arxiv.org/abs/2302.11382) — 구조화된 커뮤니케이션 패턴을 포함한 프롬프트 패턴 분류법',
           '[Anthropic. "Prompt Engineering Guide." docs.anthropic.com](https://docs.anthropic.com) — CO-STAR에 적용 가능한 구조화된 프롬프팅 모범 사례',
           '[OpenAI. "Prompt Engineering Guide." platform.openai.com](https://platform.openai.com/docs/guides/prompt-engineering) — 역할, 컨텍스트, 형식 사양 지침',
