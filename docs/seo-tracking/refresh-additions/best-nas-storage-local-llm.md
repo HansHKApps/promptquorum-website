@@ -1,0 +1,940 @@
+
+## 2026-12-13 (vs origin/main)
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **A NAS (Network-Attached Storage) keeps your model library organized, backed up, and accessible across machines.** A 4-bay NAS in RAID 6 (two drives can fail) plus an offsite backup is a solid setup for a team that shares local LLM models. Budget: about $1,630–1,780 for 8 TB usable (US prices).
+- **A NAS (Network-Attached Storage) keeps your model library organized, backed up, and accessible across machines. RAID 6 (two drives can fail) with automated offsite backups is a solid setup for teams that share local LLM models.**
+- Can a NAS run a local LLM?
+- **Best budget:** Synology DS425+ 4-bay, about $430–580 without drives, plus 4× 4TB WD Red Pro (about $300 each). Total about $1,630–1,780 for 8TB usable.
+- **More network options:** QNAP TS-464 (two 2.5GbE ports, PCIe slot for a 10GbE card), about $630–650 without drives, or TrueNAS on your own hardware.
+- **Model storage:** Keep quantized models (.gguf files) on the NAS. A 70B model at Q4_K_M is about 43GB, so 8TB holds more than 100 such files.
+- **Backup:** Daily backup to cloud (Backblaze B2 = $6.95 per TB per month, about $28 a month for 4TB). Or external USB drives kept offline.
+- **Network:** On the same LAN, a 43GB model copies in about 6–7 minutes over 1GbE and under 3 minutes over 2.5GbE. Copy it to a local SSD before running it.
+- **Cost comparison:** 8TB NAS = about $1,630–1,780 once, plus offsite backup. 8TB in AWS S3 Standard = about $184 a month for storage alone.
+- Prices are US retail or list prices as of December 13, 2026, before tax. Retail prices move quickly and differ by country.
+- **Small team (5-10 users):** Synology DS425+ (4-bay, one 2.5GbE port) with 4× 4TB drives: about $1,630–1,780 for 8TB usable.
+- **Medium team (10-50):** Synology DS925+ (two 2.5GbE ports, RAM up to 32GB) or QNAP TS-464 (PCIe slot for 10GbE). A TS-464 with four 4TB drives is about $1,850 before the 10GbE card.
+- **Large team (50+):** TrueNAS (formerly TrueNAS SCALE) on server hardware as a custom build. The budget depends on drives and redundancy.
+- **For teams with compliance needs (healthcare, finance):** check access control, encryption and audit logs on the exact system. TrueNAS is open source; the Synology and QNAP systems are proprietary. A NAS alone does not make a setup compliant.
+- Can a NAS Run a Local LLM by Itself?
+- Yes, for small models. An x86 NAS can run Ollama in a container, but on the CPU only unless you add a supported GPU. PromptQuorum has not tested any NAS as an inference host.
+- - **Model size:** [QNAP\'s Ollama guide](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station) says to start with 1B or 3B models and asks for at least 8GB of RAM for 3B and 16GB for 7B.
+- - **Speed:** expect a few tokens per second at best. The same guide treats 1–3 tokens per second as a very slow result that points to CPU-only inference or too little RAM.
+- - **Setup:** install Container Manager (Synology) or Container Station (QNAP), run the ollama/ollama image, publish port 11434 and keep models on an SSD volume if you can. TrueNAS lists an Ollama app in its community catalog.
+- - **Security:** keep port 11434 on your LAN or behind a VPN. Do not forward it to the internet.
+- - **Shared load:** backups and other NAS jobs use the same CPU and RAM.
+- For daily use of 7B models and larger, run them on a separate mini PC or GPU machine that reads files from the NAS. See the [local LLM hardware guide](/local-llms/local-llm-hardware-guide).
+- On the 2025 Synology Plus models, DSM 7.3 allows third-party hard drives again. Check the compatibility list before buying, especially for M.2 SSDs.
+- **RAID 6 (dual parity):** 4+ drives. Any 2 can fail without data loss. Usable = 50% with 4 drives (4× 4TB = 8TB usable); the share rises with more drives. Recommended for shared storage.
+- RAID 5 on large drives. A rebuild can take many hours or days, and a second failure in that time destroys the array. Use RAID 6.
+- Opening the NAS or the Ollama port to the internet. Use a VPN for remote access.
+- Mostly storage. Run the model on a machine with a GPU, because a NAS CPU is far slower. Small 1B–3B models on an x86 NAS can work for light tasks.
+- For a small setup, yes. A laptop has few drive bays and usually no RAID 6, so it is weaker than a dedicated NAS for protecting a model library.
+- Turn encryption on. Server-side encryption (AES-256) on Backblaze B2 is optional, and with SSE-B2 Backblaze manages the keys. If the provider must not be able to read the files, encrypt them before upload.
+- It depends on drive size and load. Writing 4TB at about 200MB/s already takes more than 5 hours, and a rebuild during normal use takes longer. After one failed drive, RAID 6 can still survive a second failure.
+- Yes. They are separate machines on the same network, for example one as the main store and one as a second backup copy. For most small teams one NAS plus an offsite copy is enough.
+- Usually not. Over 1GbE a 43GB model file takes about 6–7 minutes, over 2.5GbE under 3 minutes. 10GbE helps if several machines copy large files often.
+- A NAS (Network-Attached Storage) is storage on your network. It helps when several machines or people share the same models and you want one backed-up copy. A single computer usually does not need one.
+- RAID 6 stores two sets of parity, so any two drives can fail without data loss. It needs at least four drives and gives up the capacity of two.
+- There is no single best one. Synology DS425+ is a simple storage box, QNAP TS-464 adds a PCIe slot and more RAM, and TrueNAS gives you ZFS on your own hardware. PromptQuorum has not tested these units.
+- Which NAS can run a local LLM on the device itself, without a separate GPU server?
+- An x86 NAS with enough RAM, such as the Synology DS925+ (up to 32GB) or QNAP TS-464 (up to 16GB), can run Ollama in a container with 1B–3B models, and 7B with 16GB or more. Expect slow, CPU-only answers.
+- Is RAID 6 a backup, and what does it cost?
+- No. Deletion, ransomware, theft or fire hit all drives at once, so keep an offsite copy. For 8TB usable, a DS425+ with four 4TB WD Red Pro drives costs about $1,630–1,780, plus backup such as Backblaze B2 at $6.95 per TB per month.
+- [NAS and NVMe storage compared for local AI models](/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Synology DS425+ specifications](https://www.synology.com/en-us/products/DS425+) and [DS925+ specifications](https://www.synology.com/en-us/products/DS925+)
+- [QNAP TS-464 hardware specifications](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP: deploy Ollama with Container Station](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware: DSM 7.3 and third-party drives](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Backblaze B2 pricing](https://www.backblaze.com/cloud-storage/pricing) and [server-side encryption](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Amazon S3 pricing](https://aws.amazon.com/s3/pricing/)
+- [Ollama: Llama 3.3 model sizes](https://ollama.com/library/llama3.3/tags)
+- Retail prices: [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https://
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **Un NAS (Network-Attached Storage) mantiene tu biblioteca de modelos organizada, respaldada y accesible desde cualquier máquina.** Un NAS de 4 bahías en RAID 6 (pueden fallar dos discos) más una copia externa es una buena configuración para equipos que comparten modelos LLM locales. Presupuesto: un
+- **Un NAS (Network-Attached Storage) mantiene tu biblioteca de modelos organizada, respaldada y accesible desde cualquier máquina. RAID 6 (pueden fallar dos discos) con copias externas automatizadas es una buena configuración para equipos que comparten modelos LLM locales.**
+- ¿Puede un NAS ejecutar un LLM local?
+- **Mejor opción económica:** Synology DS425+ de 4 bahías, unos 430–580 US$ sin discos, más 4× 4TB WD Red Pro (unos 300 US$ cada uno). Total: unos 1.630–1.780 US$ para 8TB utilizables.
+- **Más opciones de red:** QNAP TS-464 (dos puertos 2,5GbE y ranura PCIe para una tarjeta 10GbE), unos 630–650 US$ sin discos, o TrueNAS en tu propio hardware.
+- **Almacenamiento de modelos:** guarda los modelos cuantizados (archivos .gguf) en el NAS. Un modelo 70B en Q4_K_M ocupa unos 43GB, así que en 8TB caben más de 100.
+- **Backup:** copia diaria a la nube (Backblaze B2 = 6,95 US$ por TB al mes, unos 28 US$ al mes por 4TB). O discos USB externos que se guardan desconectados.
+- **Red:** en la misma LAN, un modelo de 43GB se copia en unos 6–7 minutos por 1GbE y en menos de 3 minutos por 2,5GbE. Cópialo a un SSD local antes de ejecutarlo.
+- **Comparativa de costes:** NAS de 8TB = unos 1.630–1.780 US$ de pago único, más la copia externa. 8TB en AWS S3 Standard = unos 184 US$ al mes solo por almacenamiento.
+- Precios minoristas o de lista en EE. UU. a 13 de diciembre de 2026, sin impuestos. Cambian rápido y varían según el país.
+- **Equipo pequeño (5-10 usuarios):** Synology DS425+ (4 bahías, un puerto 2,5GbE) con 4× 4TB: unos 1.630–1.780 US$ para 8TB utilizables.
+- **Equipo mediano (10-50):** Synology DS925+ (dos puertos 2,5GbE, hasta 32GB de RAM) o QNAP TS-464 (ranura PCIe para 10GbE). Un TS-464 con cuatro discos de 4TB cuesta unos 1.850 US$ sin la tarjeta 10GbE.
+- **Equipo grande (50+):** TrueNAS (antes TrueNAS SCALE) en hardware de servidor, montado a medida. El presupuesto depende de los discos y la redundancia.
+- **Equipos con requisitos de cumplimiento (salud, finanzas):** revisa control de acceso, cifrado y registros de auditoría del sistema concreto. TrueNAS es de código abierto; los sistemas de Synology y QNAP son propietarios. Un NAS por sí solo no garantiza el cumplimiento.
+- ¿Puede un NAS ejecutar un LLM local por sí solo?
+- Sí, con modelos pequeños. Un NAS x86 puede ejecutar Ollama en un contenedor, pero solo con la CPU si no añades una GPU compatible. PromptQuorum no ha probado ningún NAS como equipo de inferencia.
+- - **Tamaño del modelo:** la [guía de Ollama de QNAP](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station) aconseja empezar con modelos 1B o 3B y pide al menos 8GB de RAM para 3B y 16GB para 7B.
+- - **Velocidad:** espera como mucho unos pocos tokens por segundo. La misma guía considera muy lento un resultado de 1–3 tokens por segundo, señal de inferencia solo por CPU o de poca RAM.
+- - **Instalación:** instala Container Manager (Synology) o Container Station (QNAP), ejecuta la imagen ollama/ollama, publica el puerto 11434 y guarda los modelos en un volumen SSD si puedes. TrueNAS ofrece una app de Ollama en su catálogo comunitario.
+- - **Seguridad:** deja el puerto 11434 en tu LAN o detrás de una VPN. No lo redirijas a internet.
+- - **Carga compartida:** las copias y otras tareas del NAS usan la misma CPU y RAM.
+- Para usar a diario modelos de 7B o más, ejecútalos en un mini PC o un equipo con GPU que lea los archivos del NAS. Consulta la [guía de hardware para LLM local](/es/local-llms/local-llm-hardware-guide).
+- En los modelos Plus de 2025 de Synology, DSM 7.3 vuelve a admitir discos duros de terceros. Revisa la lista de compatibilidad antes de comprar, sobre todo para SSD M.2.
+- **RAID 6 (doble paridad):** 4+ discos. Pueden fallar 2 cualesquiera sin perder datos. Utilizable = 50% con 4 discos (4× 4TB = 8TB); con más discos la proporción sube. Recomendado para almacenamiento compartido.
+- RAID 5 con discos grandes. La reconstrucción puede tardar muchas horas o días, y un segundo fallo en ese tiempo destruye el conjunto. Usa RAID 6.
+- Abrir el NAS o el puerto de Ollama a internet. Usa una VPN para el acceso remoto.
+- Sobre todo para almacenamiento. Ejecuta el modelo en un equipo con GPU, porque la CPU de un NAS es mucho más lenta. Modelos pequeños de 1B–3B en un NAS x86 sirven para tareas ligeras.
+- Para un montaje pequeño, sí. Un portátil tiene pocas bahías y normalmente no ofrece RAID 6, así que protege peor la biblioteca que un NAS dedicado.
+- Activa el cifrado. El cifrado del lado del servidor (AES-256) en Backblaze B2 es opcional, y con SSE-B2 las claves las gestiona Backblaze. Si el proveedor no debe poder leer los archivos, cífralos antes de subirlos.
+- Depende del tamaño del disco y de la carga. Solo escribir 4TB a unos 200MB/s ya supera las 5 horas, y en uso normal tarda más. Tras un fallo, RAID 6 aún resiste un segundo.
+- Sí. Son equipos separados en la misma red, por ejemplo uno como almacén principal y otro como segunda copia. A la mayoría de equipos pequeños les basta un NAS más una copia externa.
+- Normalmente no. Por 1GbE un modelo de 43GB tarda unos 6–7 minutos, por 2,5GbE menos de 3. 10GbE ayuda si varios equipos copian archivos grandes a menudo.
+- Un NAS (Network-Attached Storage) es almacenamiento en tu red. Ayuda cuando varias máquinas o personas comparten los mismos modelos y quieres una copia respaldada. Un solo ordenador no suele necesitarlo.
+- RAID 6 guarda dos conjuntos de paridad, así que pueden fallar dos discos cualesquiera sin perder datos. Necesita al menos cuatro discos y sacrifica la capacidad de dos.
+- No hay uno único. El Synology DS425+ es un almacén sencillo, el QNAP TS-464 añade PCIe y más RAM, y TrueNAS ofrece ZFS en tu propio hardware. PromptQuorum no ha probado estos equipos.
+- ¿Qué NAS puede ejecutar un LLM local en el propio equipo, sin un servidor con GPU aparte?
+- Un NAS x86 con RAM suficiente, como el Synology DS925+ (hasta 32GB) o el QNAP TS-464 (hasta 16GB), puede ejecutar Ollama en contenedor con modelos 1B–3B, y 7B con 16GB o más. Las respuestas serán lentas, solo por CPU.
+- ¿RAID 6 es una copia de seguridad y cuánto cuesta?
+- No. Un borrado, un ransomware, un robo o un incendio afectan a todos los discos, así que guarda una copia externa. Para 8TB utilizables, un DS425+ con cuatro WD Red Pro de 4TB cuesta unos 1.630–1.780 US$, más una copia como Backblaze B2 a 6,95 US$ por TB al mes.
+- [Comparativa de almacenamiento NAS y NVMe para modelos de IA local](/es/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Especificaciones del Synology DS425+](https://www.synology.com/en-us/products/DS425+) y [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [Especificaciones de hardware del QNAP TS-464](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP: desplegar Ollama con Container Station](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware: DSM 7.3 y discos de terceros](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Precios de Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) y [cifrado del lado del servidor](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Precios de Amazon S3](https://aws.amazon.com/s3/pricing/)
+- [Ollama: tamaños de Llama 3.3](https://ollama.com/library/llama3.3/tags)
+- Precios de tienda: [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](http
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **يُبقي NAS (التخزين المتصل بالشبكة) مكتبة النماذج منظمة ومنسوخة احتياطيًا ومتاحة من عدة أجهزة.** يُعد NAS بأربع فتحات بتهيئة RAID 6 (يتحمّل عطل قرصين) مع نسخة خارج الموقع إعدادًا مناسبًا للفرق التي تتشارك نماذج LLM المحلية. الميزانية: نحو 1,630–1,780 دولارًا لسعة 8TB قابلة للاستخدام (أسعار الولايات
+- ⁨RAID 6⁩ يتحمّل عطل قرصين. قارن ⁨Synology⁩ و⁨QNAP⁩ و⁨TrueNAS⁩ وتعرّف على النسخ الاحتياطي وتنظيم مكتبة نماذج ⁨LLM⁩ المحلية.
+- **يُبقي NAS (التخزين المتصل بالشبكة) مكتبة النماذج منظمة ومنسوخة احتياطيًا ومتاحة من عدة أجهزة. يُعد RAID 6 (يتحمّل عطل قرصين) مع نسخ احتياطي خارجي آلي إعدادًا مناسبًا للفرق التي تتشارك نماذج LLM المحلية.**
+- هل يشغّل NAS نموذج LLM محليًا؟
+- **أفضل خيار اقتصادي:** Synology DS425+ بأربع فتحات بنحو 430–580 دولارًا دون أقراص، إضافة إلى 4× 4TB من WD Red Pro (نحو 300 دولار للقرص). الإجمالي نحو 1,630–1,780 دولارًا لسعة 8TB.
+- **خيارات شبكة أوسع:** QNAP TS-464 (منفذان 2.5GbE وفتحة PCIe لبطاقة 10GbE) بنحو 630–650 دولارًا دون أقراص، أو TrueNAS على عتادك الخاص.
+- **تخزين النماذج:** احفظ النماذج المكمّمة (ملفات .gguf) على NAS. حجم نموذج 70B بصيغة Q4_K_M نحو 43GB، لذا تتسع 8TB لأكثر من 100 ملف.
+- **النسخ الاحتياطي:** نسخ يومي إلى السحابة (Backblaze B2 = 6.95 دولارًا لكل TB شهريًا، أي نحو 28 دولارًا شهريًا لـ 4TB). أو أقراص USB خارجية تُحفظ غير متصلة.
+- **الشبكة:** داخل الشبكة المحلية يُنسخ نموذج 43GB في نحو 6–7 دقائق عبر 1GbE وفي أقل من 3 دقائق عبر 2.5GbE. انسخه إلى SSD محلي قبل تشغيله.
+- **مقارنة التكلفة:** NAS بسعة 8TB = نحو 1,630–1,780 دولارًا مرة واحدة مع تكلفة النسخ الخارجي. تخزين 8TB في AWS S3 Standard = نحو 184 دولارًا شهريًا للتخزين وحده.
+- الأسعار هي أسعار التجزئة أو القائمة في الولايات المتحدة بتاريخ 13 ديسمبر 2026 دون ضرائب. تتغير بسرعة وتختلف من بلد إلى آخر.
+- نحو 184 دولارًا/شهر لـ 8TB
+- **مطوّر منفرد (1-5 أجهزة):** استغنِ عن NAS. استخدم SSD محليًا مع نسخة على قرص USB خارجي.
+- **فريق صغير (5-10 مستخدمين):** Synology DS425+ (أربع فتحات ومنفذ 2.5GbE واحد) مع 4× 4TB: نحو 1,630–1,780 دولارًا لسعة 8TB.
+- **فريق متوسط (10-50):** Synology DS925+ (منفذان 2.5GbE وذاكرة حتى 32GB) أو QNAP TS-464 (فتحة PCIe لـ 10GbE). يكلف TS-464 مع أربعة أقراص 4TB نحو 1,850 دولارًا دون بطاقة 10GbE.
+- **فريق كبير (50+):** TrueNAS (المعروف سابقًا بـ TrueNAS SCALE) على عتاد خوادم بتجميع مخصص. تعتمد الميزانية على الأقراص ومستوى الاحتياط.
+- **للفرق ذات متطلبات الامتثال (الصحة، المالية):** تحقّق من التحكم في الوصول والتشفير وسجلات التدقيق في النظام المحدد. TrueNAS مفتوح المصدر، أما أنظمة Synology وQNAP فمملوكة. وجود NAS وحده لا يحقق الامتثال.
+- هل يستطيع NAS تشغيل نموذج LLM محلي وحده؟
+- نعم مع النماذج الصغيرة. يمكن لـ NAS بمعالج x86 تشغيل Ollama داخل حاوية، لكن على المعالج المركزي فقط ما لم تُضف GPU مدعومة. لم تختبر PromptQuorum أي NAS كجهاز استدلال.
+- - **حجم النموذج:** ينصح [دليل QNAP لـ Ollama](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station) بالبدء بنماذج 1B أو 3B، ويطلب 8GB على الأقل من الذاكرة لـ 3B و16GB لـ 7B.
+- - **السرعة:** توقّع بضعة رموز في الثانية على الأكثر. ويعدّ الدليل نفسه 1–3 رموز في الثانية نتيجة بطيئة جدًا تدل على الاستدلال بالمعالج فقط أو قلة الذاكرة.
+- - **الإعداد:** ثبّت Container Manager (Synology) أو Container Station (QNAP)، وشغّل صورة ollama/ollama، وانشر المنفذ 11434، واحفظ النماذج على وحدة SSD إن أمكن. يضم كتالوج مجتمع TrueNAS تطبيق Ollama.
+- - **الأمان:** أبقِ المنفذ 11434 داخل الشبكة المحلية أو خلف VPN، ولا تُعد توجيهه إلى الإنترنت.
+- - **الحمل المشترك:** تستخدم النسخ الاحتياطية ومهام NAS الأخرى المعالج والذاكرة نفسيهما.
+- للاستخدام اليومي لنماذج 7B فأكبر، شغّلها على حاسوب صغير أو جهاز بـ GPU يقرأ الملفات من NAS. راجع [دليل عتاد LLM المحلي](/ar/local-llms/local-llm-hardware-guide).
+- الذاكرة الأساسية / القصوى
+- في طرازات Synology Plus لعام 2025 يسمح DSM 7.3 مجددًا بأقراص صلبة من شركات أخرى. راجع قائمة التوافق قبل الشراء، خاصةً لأقراص M.2 SSD.
+- **RAID 6 (تكافؤ مزدوج):** 4 أقراص فأكثر. يتحمّل عطل أي قرصين دون فقدان البيانات. السعة القابلة للاستخدام 50% مع 4 أقراص (4× 4TB = 8TB)، وترتفع النسبة مع زيادة الأقراص. موصى به للتخزين المشترك.
+- استخدام RAID 5 مع أقراص كبيرة. قد تستغرق إعادة البناء ساعات كثيرة أو أيامًا، وعطل ثانٍ خلالها يدمّر المصفوفة. استخدم RAID 6.
+- فتح NAS أو منفذ Ollama على الإنترنت. استخدم VPN للوصول عن بُعد.
+- هل أستخدم NAS للاستدلال أم للتخزين فقط؟
+- للتخزين أساسًا. شغّل النموذج على جهاز مزوّد بـ GPU لأن معالج NAS أبطأ بكثير. يمكن لنماذج 1B–3B الصغيرة على NAS بمعالج x86 أداء مهام خفيفة.
+- هل يمكن استخدام حاسوب محمول قديم كـ NAS؟
+- لإعداد صغير نعم. لكن فتحات الأقراص فيه قليلة ولا يدعم RAID 6 عادةً، فحمايته للمكتبة أضعف من NAS مخصص.
+- فعّل التشفير. التشفير من جهة الخادم (AES-256) في Backblaze B2 اختياري، وفي SSE-B2 تدير Backblaze المفاتيح. إذا وجب ألا يقرأ المزوّد الملفات فشفّرها قبل رفعها.
+- يعتمد ذلك على حجم القرص والحمل. مجرد كتابة 4TB بسرعة نحو 200MB/s تتجاوز 5 ساعات، وأثناء الاستخدام أطول. وبعد عطل قرص واحد يتحمّل RAID 6 عطلًا ثانيًا.
+- هل يمكن استخدام Synology وTrueNAS معًا؟
+- نعم. جهازان منفصلان على الشبكة نفسها، أحدهما مثلًا للتخزين الرئيسي والآخر لنسخة ثانية. يكفي معظم الفرق الصغيرة NAS واحد مع نسخة خارجية.
+- هل أحتاج إلى شبكة 10Gbps لـ NAS؟
+- غالبًا لا. عبر 1GbE يستغرق ملف نموذج 43GB نحو 6–7 دقائق، وعبر 2.5GbE أقل من 3 دقائق. تفيد 10GbE عندما تنسخ عدة أجهزة ملفات كبيرة كثيرًا.
+- NAS تخزين على شبكتك. يفيد عندما تتشارك عدة أجهزة أو أشخاص النماذج نفسها وتريد نسخة منسوخة احتياطيًا. الحاسوب الواحد لا يحتاجه عادةً.
+- يخزّن RAID 6 مجموعتين من بيانات التكافؤ، فيتحمّل عطل أي قرصين دون فقدان بيانات. يحتاج إلى أربعة أقراص على الأقل ويستهلك سعة قرصين.
+- لا يوجد أفضل واحد. Synology DS425+ صندوق تخزين بسيط، وQNAP TS-464 يضيف PCIe وذاكرة أكبر، وTrueNAS يوفر ZFS على عتادك. لم تختبر PromptQuorum هذه الأجهزة.
+- أي NAS يشغّل نموذج LLM محليًا على الجهاز نفسه دون خادم GPU منفصل؟
+- NAS بمعالج x86 وذاكرة كافية، مثل Synology DS925+ (حتى 32GB) أو QNAP TS-464 (حتى 16GB)، يشغّل Ollama داخل حاوية بنماذج 1B–3B، و7B مع 16GB أو أكثر. الردود بطيئة لأنها بالمعالج فقط.
+- هل RAID 6 نسخة احتياطية، وكم تكلفته؟
+- لا. الحذف وبرامج الفدية والسرقة والحريق تصيب كل الأقراص معًا، فاحتفظ بنسخة خارج الموقع. لسعة 8TB يكلف DS425+ مع أربعة أقراص WD Red Pro بسعة 4TB نحو 1,630–1,780 دولارًا، إضافة إلى نسخ مثل Backblaze B2 بسعر 6.95 دولارًا لكل TB شهريًا.
+- [مقارنة تخزين NAS وNVMe لنماذج الذكاء الاصطناعي المحلية](/ar/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [مواصفات Synology DS425+](https://www.synology.com/en-us/products/DS425+) و [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [مواصفات عتاد QNAP TS-464](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP: نشر Ollama عبر Container Station](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware: ‏DSM 7.3 وأقراص الأطراف الأخرى](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [أسعار Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) و [التشفير من جهة الخادم](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [أسعار Amazon S3](https://aws.amazon.com/s3/pricing/)
+- [Ollama: أحجام Llama 3.3](https://ollama.com/library/llama3.3/tags)
+- أسعار المتاجر: [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https://
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **Ein NAS (Network-Attached Storage) hält Ihre Modellbibliothek organisiert, gesichert und über mehrere Rechner hinweg zugänglich.** Ein NAS mit 4 Einschüben im RAID 6 (zwei Laufwerke dürfen ausfallen) plus externes Backup ist eine solide Lösung für Teams, die lokale LLM-Modelle teilen. Budget: rund
+- **Ein NAS (Network-Attached Storage) hält Ihre Modellbibliothek organisiert, gesichert und über mehrere Rechner hinweg zugänglich. RAID 6 (zwei Laufwerke dürfen ausfallen) mit automatisierten externen Backups ist eine solide Einrichtung für Teams, die lokale LLM-Modelle teilen.**
+- Kann ein NAS ein lokales LLM ausführen?
+- **Bestes Budget:** Synology DS425+ mit 4 Einschüben, ca. 430–580 US-$ ohne Laufwerke, plus 4× 4TB WD Red Pro (je ca. 300 US-$). Gesamt ca. 1.630–1.780 US-$ für 8TB nutzbar.
+- **Mehr Netzwerkoptionen:** QNAP TS-464 (zwei 2,5GbE-Ports, PCIe-Steckplatz für eine 10GbE-Karte), ca. 630–650 US-$ ohne Laufwerke, oder TrueNAS auf eigener Hardware.
+- **Modellspeicherung:** Bewahren Sie quantisierte Modelle (.gguf-Dateien) auf dem NAS auf. Ein 70B-Modell in Q4_K_M ist rund 43GB groß, 8TB fassen also über 100 solche Dateien.
+- **Backup:** Tägliches Backup in die Cloud (Backblaze B2 = 6,95 US-$ pro TB und Monat, für 4TB ca. 28 US-$ monatlich). Oder externe USB-Festplatten, die offline bleiben.
+- **Netzwerk:** Im selben LAN ist ein 43-GB-Modell über 1GbE in ca. 6–7 Minuten kopiert, über 2,5GbE in unter 3 Minuten. Kopieren Sie es vor dem Ausführen auf eine lokale SSD.
+- **Kostenvergleich:** 8TB NAS = ca. 1.630–1.780 US-$ einmalig plus externes Backup. 8TB in AWS S3 Standard = ca. 184 US-$ pro Monat allein für den Speicher.
+- Preise sind US-Handels- bzw. Listenpreise mit Stand 13. Dezember 2026, ohne Steuern. Sie ändern sich schnell und weichen je nach Land ab.
+- ca. 184 US-$/Monat für 8TB
+- **Kleines Team (5-10 Nutzer):** Synology DS425+ (4 Einschübe, ein 2,5GbE-Port) mit 4× 4TB: ca. 1.630–1.780 US-$ für 8TB nutzbar.
+- **Mittleres Team (10-50):** Synology DS925+ (zwei 2,5GbE-Ports, bis 32GB RAM) oder QNAP TS-464 (PCIe-Steckplatz für 10GbE). Ein TS-464 mit vier 4-TB-Laufwerken kostet ca. 1.850 US-$ ohne 10GbE-Karte.
+- **Großes Team (50+):** TrueNAS (früher TrueNAS SCALE) auf Server-Hardware als individueller Aufbau. Das Budget hängt von Laufwerken und Redundanz ab.
+- **Für Teams mit Compliance-Anforderungen (Gesundheit, Finanzen):** Prüfen Sie Zugriffskontrolle, Verschlüsselung und Protokolle am konkreten System. TrueNAS ist Open Source, die Systeme von Synology und QNAP sind proprietär. Ein NAS allein macht ein Setup nicht konform.
+- Kann ein NAS selbst ein lokales LLM ausführen?
+- Ja, bei kleinen Modellen. Ein x86-NAS kann Ollama im Container ausführen, ohne unterstützte Grafikkarte aber nur auf der CPU. PromptQuorum hat kein NAS als Inferenzrechner getestet.
+- - **Modellgröße:** Die [Ollama-Anleitung von QNAP](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station) rät, mit 1B- oder 3B-Modellen zu beginnen, und nennt mindestens 8GB RAM für 3B und 16GB für 7B.
+- - **Tempo:** Rechnen Sie bestenfalls mit wenigen Token pro Sekunde. Dieselbe Anleitung wertet 1–3 Token pro Sekunde als sehr langsames Ergebnis, das auf reine CPU-Inferenz oder zu wenig RAM hinweist.
+- - **Einrichtung:** Container Manager (Synology) oder Container Station (QNAP) installieren, das Image ollama/ollama starten, Port 11434 freigeben und Modelle möglichst auf einem SSD-Volume ablegen. TrueNAS führt eine Ollama-App im Community-Katalog.
+- - **Sicherheit:** Port 11434 nur im LAN oder hinter einem VPN nutzen. Nicht ins Internet weiterleiten.
+- - **Geteilte Last:** Backups und andere NAS-Aufgaben nutzen dieselbe CPU und denselben RAM.
+- Für den täglichen Einsatz ab 7B eignet sich ein separater Mini-PC oder GPU-Rechner, der die Dateien vom NAS liest. Siehe den [Hardware-Leitfaden für lokale LLMs](/de/local-llms/local-llm-hardware-guide).
+- Bei den 2025er Plus-Modellen von Synology erlaubt DSM 7.3 wieder Festplatten anderer Hersteller. Prüfen Sie vor dem Kauf die Kompatibilitätsliste, besonders bei M.2-SSDs.
+- **RAID 6 (doppelte Parität):** 4+ Laufwerke. 2 beliebige dürfen ohne Datenverlust ausfallen. Nutzbar = 50 % bei 4 Laufwerken (4× 4TB = 8TB); mit mehr Laufwerken steigt der Anteil. Empfohlen für gemeinsamen Speicher.
+- RAID 5 mit großen Laufwerken. Der Wiederaufbau kann viele Stunden oder Tage dauern, und ein zweiter Ausfall in dieser Zeit zerstört den Verbund. Nutzen Sie RAID 6.
+- NAS oder Ollama-Port ins Internet öffnen. Nutzen Sie für den Fernzugriff ein VPN.
+- Vor allem zur Speicherung. Führen Sie das Modell auf einem Rechner mit Grafikkarte aus, denn die CPU eines NAS ist viel langsamer. Kleine 1B–3B-Modelle auf einem x86-NAS reichen für leichte Aufgaben.
+- Für ein kleines Setup ja. Ein Laptop hat wenige Laufwerksplätze und meist kein RAID 6, schützt eine Modellbibliothek also schlechter als ein echtes NAS.
+- Schalten Sie die Verschlüsselung ein. Die serverseitige Verschlüsselung (AES-256) bei Backblaze B2 ist optional, und bei SSE-B2 verwaltet Backblaze die Schlüssel. Soll der Anbieter die Dateien nicht lesen können, verschlüsseln Sie vor dem Upload.
+- Das hängt von Laufwerksgröße und Last ab. Schon das Schreiben von 4TB bei rund 200MB/s dauert über 5 Stunden, im laufenden Betrieb länger. Nach einem Ausfall übersteht RAID 6 noch einen zweiten.
+- Ja. Es sind getrennte Geräte im selben Netz, etwa eines als Hauptspeicher und eines als zweite Sicherung. Den meisten kleinen Teams reicht ein NAS plus externe Kopie.
+- Meist nicht. Über 1GbE braucht eine 43-GB-Modelldatei ca. 6–7 Minuten, über 2,5GbE unter 3 Minuten. 10GbE lohnt sich, wenn mehrere Rechner oft große Dateien kopieren.
+- Ein NAS (Network-Attached Storage) ist Speicher im Netzwerk. Es hilft, wenn mehrere Rechner oder Personen dieselben Modelle nutzen und eine gesicherte Kopie gewünscht ist. Ein einzelner PC braucht meist keines.
+- RAID 6 speichert zwei Paritätssätze, sodass zwei beliebige Laufwerke ohne Datenverlust ausfallen können. Es braucht mindestens vier Laufwerke und kostet die Kapazität von zweien.
+- Ein einzelnes bestes gibt es nicht. Das Synology DS425+ ist ein einfacher Speicher, das QNAP TS-464 bietet PCIe und mehr RAM, TrueNAS bringt ZFS auf eigener Hardware. PromptQuorum hat diese Geräte nicht getestet.
+- Welches NAS kann ein lokales LLM selbst ausführen, ohne separaten GPU-Server?
+- Ein x86-NAS mit genug RAM, etwa Synology DS925+ (bis 32GB) oder QNAP TS-464 (bis 16GB), kann Ollama im Container mit 1B–3B-Modellen ausführen, mit 16GB oder mehr auch 7B. Die Antworten kommen langsam, da nur die CPU rechnet.
+- Ist RAID 6 ein Backup, und was kostet es?
+- Nein. Löschen, Ransomware, Diebstahl oder Feuer treffen alle Laufwerke zugleich, daher braucht es eine externe Kopie. Für 8TB nutzbar kostet ein DS425+ mit vier 4-TB-WD-Red-Pro ca. 1.630–1.780 US-$, dazu etwa Backblaze B2 für 6,95 US-$ pro TB und Monat.
+- [NAS- und NVMe-Speicher für lokale KI-Modelle im Vergleich](/de/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Technische Daten Synology DS425+](https://www.synology.com/en-us/products/DS425+) und [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [Hardware-Daten QNAP TS-464](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP: Ollama mit Container Station bereitstellen](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware: DSM 7.3 und Fremdlaufwerke](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Preise Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) und [serverseitige Verschlüsselung](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Preise Amazon S3](https://aws.amazon.com/s3/pricing/)
+- [Ollama: Modellgrößen Llama 3.3](https://ollama.com/library/llama3.3/tags)
+- Handelspreise: [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https://
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **Un NAS (stockage en réseau) garde votre bibliothèque de modèles organisée, sauvegardée et accessible depuis plusieurs machines.** Un NAS 4 baies en RAID 6 (deux disques peuvent tomber en panne) avec une sauvegarde hors site convient bien aux équipes qui partagent des modèles LLM locaux. Budget : e
+- **Un NAS (stockage en réseau) garde votre bibliothèque de modèles organisée, sauvegardée et accessible depuis plusieurs machines. Le RAID 6 (deux disques peuvent tomber en panne) avec des sauvegardes hors site automatisées est une bonne configuration pour les équipes qui partagent des modèles LLM lo
+- Un NAS peut-il exécuter un LLM local ?
+- **Meilleur budget :** Synology DS425+ 4 baies, environ 430–580 $ US sans disques, plus 4× 4 To WD Red Pro (environ 300 $ US chacun). Total : environ 1 630–1 780 $ US pour 8 To utilisables.
+- **Plus d\'options réseau :** QNAP TS-464 (deux ports 2,5GbE, emplacement PCIe pour une carte 10GbE), environ 630–650 $ US sans disques, ou TrueNAS sur votre propre matériel.
+- **Stockage des modèles :** conservez les modèles quantifiés (.gguf) sur le NAS. Un modèle 70B en Q4_K_M pèse environ 43 Go : 8 To en contiennent plus de 100.
+- **Sauvegarde :** sauvegarde quotidienne vers le cloud (Backblaze B2 = 6,95 $ US par To et par mois, environ 28 $ US par mois pour 4 To). Ou disques USB externes gardés hors ligne.
+- **Réseau :** sur le même LAN, un modèle de 43 Go se copie en 6 à 7 minutes en 1GbE et en moins de 3 minutes en 2,5GbE. Copiez-le sur un SSD local avant de l\'exécuter.
+- **Comparaison des coûts :** NAS 8 To = environ 1 630–1 780 $ US une fois, plus la sauvegarde hors site. 8 To sur AWS S3 Standard = environ 184 $ US par mois rien que pour le stockage.
+- Prix de détail ou catalogue aux États-Unis au 13 décembre 2026, hors taxes. Ils évoluent vite et diffèrent selon le pays.
+- env. 184 $ US/mois pour 8 To
+- **Petite équipe (5-10 utilisateurs) :** Synology DS425+ (4 baies, un port 2,5GbE) avec 4× 4 To : environ 1 630–1 780 $ US pour 8 To utilisables.
+- **Équipe moyenne (10-50) :** Synology DS925+ (deux ports 2,5GbE, jusqu\'à 32 Go de RAM) ou QNAP TS-464 (PCIe pour 10GbE). Un TS-464 avec quatre disques de 4 To coûte environ 1 850 $ US sans la carte 10GbE.
+- **Grande équipe (50+) :** TrueNAS (anciennement TrueNAS SCALE) sur matériel serveur, en configuration sur mesure. Le budget dépend des disques et de la redondance.
+- **Équipes avec exigences de conformité (santé, finance) :** vérifiez le contrôle d\'accès, le chiffrement et les journaux d\'audit du système choisi. TrueNAS est open source ; les systèmes Synology et QNAP sont propriétaires. Un NAS seul ne rend pas une installation conforme.
+- Un NAS peut-il exécuter seul un LLM local ?
+- Oui, avec de petits modèles. Un NAS x86 peut exécuter Ollama dans un conteneur, mais sur le processeur seul sans GPU compatible. PromptQuorum n\'a testé aucun NAS comme machine d\'inférence.
+- - **Taille du modèle :** le [guide Ollama de QNAP](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station) conseille de commencer par des modèles 1B ou 3B et demande au moins 8 Go de RAM pour 3B et 16 Go pour 7B.
+- - **Vitesse :** attendez au mieux quelques tokens par seconde. Ce même guide juge très lent un résultat de 1 à 3 tokens par seconde, signe d\'une inférence sur CPU ou d\'un manque de RAM.
+- - **Installation :** installez Container Manager (Synology) ou Container Station (QNAP), lancez l\'image ollama/ollama, publiez le port 11434 et placez les modèles sur un volume SSD si possible. TrueNAS propose une application Ollama dans son catalogue communautaire.
+- - **Sécurité :** gardez le port 11434 sur votre LAN ou derrière un VPN. Ne le redirigez pas vers internet.
+- - **Charge partagée :** les sauvegardes et autres tâches du NAS utilisent le même processeur et la même RAM.
+- Pour un usage quotidien de modèles 7B et plus, exécutez-les sur un mini PC ou une machine avec GPU qui lit les fichiers sur le NAS. Voir le [guide matériel pour LLM locaux](/fr/local-llms/local-llm-hardware-guide).
+- Sur les modèles Plus 2025 de Synology, DSM 7.3 accepte de nouveau les disques durs tiers. Consultez la liste de compatibilité avant d\'acheter, surtout pour les SSD M.2.
+- **RAID 6 (double parité) :** 4+ disques. Deux disques quelconques peuvent tomber en panne sans perte. Utilisable = 50 % avec 4 disques (4× 4 To = 8 To) ; la part augmente avec plus de disques. Recommandé pour le stockage partagé.
+- RAID 5 sur de grands disques. La reconstruction peut durer des heures, voire des jours, et une seconde panne pendant ce temps détruit la grappe. Utilisez le RAID 6.
+- Ouvrir le NAS ou le port d\'Ollama sur internet. Passez par un VPN pour l\'accès distant.
+- Surtout pour le stockage. Exécutez le modèle sur une machine avec GPU, car le processeur d\'un NAS est bien plus lent. De petits modèles 1B–3B sur un NAS x86 suffisent pour des tâches légères.
+- Pour une petite installation, oui. Un portable a peu de baies et généralement pas de RAID 6 : il protège moins bien la bibliothèque qu\'un NAS dédié.
+- Activez le chiffrement. Le chiffrement côté serveur (AES-256) de Backblaze B2 est facultatif, et avec SSE-B2 Backblaze gère les clés. Si le fournisseur ne doit pas pouvoir lire les fichiers, chiffrez-les avant l\'envoi.
+- Cela dépend de la taille du disque et de la charge. Écrire 4 To à environ 200 Mo/s prend déjà plus de 5 heures, et davantage en utilisation. Après une panne, le RAID 6 en supporte encore une.
+- Oui. Ce sont deux machines distinctes sur le même réseau, par exemple l\'une en stockage principal et l\'autre en seconde copie. Pour la plupart des petites équipes, un NAS plus une copie hors site suffit.
+- En général non. En 1GbE, un modèle de 43 Go prend 6 à 7 minutes, en 2,5GbE moins de 3. Le 10GbE aide si plusieurs machines copient souvent de gros fichiers.
+- Qu\'est-ce qu\'un NAS et pourquoi en faut-il un pour les LLM locaux ?
+- Un NAS (stockage en réseau) est un espace de stockage sur votre réseau. Il sert quand plusieurs machines ou personnes partagent les mêmes modèles et qu\'une copie sauvegardée est souhaitée. Un seul ordinateur n\'en a généralement pas besoin.
+- Qu\'est-ce que le RAID 6 et pourquoi le recommander pour un NAS ?
+- Le RAID 6 stocke deux jeux de parité : deux disques quelconques peuvent tomber en panne sans perte de données. Il faut au moins quatre disques et l\'on perd la capacité de deux.
+- Meilleur NAS pour LLM locaux : Synology, QNAP ou TrueNAS ?
+- Aucun n\'est le meilleur dans tous les cas. Le Synology DS425+ est un stockage simple, le QNAP TS-464 ajoute le PCIe et plus de RAM, TrueNAS apporte ZFS sur votre matériel. PromptQuorum n\'a pas testé ces appareils.
+- Quel NAS peut exécuter un LLM local sur l\'appareil, sans serveur GPU séparé ?
+- Un NAS x86 avec assez de RAM, comme le Synology DS925+ (jusqu\'à 32 Go) ou le QNAP TS-464 (jusqu\'à 16 Go), peut lancer Ollama en conteneur avec des modèles 1B–3B, et 7B avec 16 Go ou plus. Les réponses seront lentes, sur CPU.
+- Le RAID 6 est-il une sauvegarde, et combien coûte-t-il ?
+- Non. Suppression, rançongiciel, vol ou incendie touchent tous les disques : gardez une copie hors site. Pour 8 To utilisables, un DS425+ avec quatre WD Red Pro 4 To coûte environ 1 630–1 780 $ US, plus par exemple Backblaze B2 à 6,95 $ US par To et par mois.
+- [Comparatif des stockages NAS et NVMe pour modèles d\'IA locaux](/fr/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Caractéristiques du Synology DS425+](https://www.synology.com/en-us/products/DS425+) et [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [Caractéristiques matérielles du QNAP TS-464](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP : déployer Ollama avec Container Station](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware : DSM 7.3 et disques tiers](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Tarifs Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) et [chiffrement côté serveur](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Tarifs Amazon S3](https://aws.amazon.com/s3/pricing/)
+- [Ollama : tailles de Llama 3.3](https://ollama.com/library/llama3.3/tags)
+- Prix de détail : [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https:
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **NAS（ネットワーク接続ストレージ）はモデルライブラリを整理し、バックアップし、複数のマシンからアクセス可能にします。** 4ベイNASをRAID 6（ドライブ2台の故障に耐える）で組み、外部バックアップを加える構成は、ローカルLLMのモデルを共有するチームに適しています。予算：使用可能8TBで約1,630〜1,780米ドル（米国価格）。
+- **NAS（ネットワーク接続ストレージ）はモデルライブラリを整理し、バックアップし、複数のマシンからアクセス可能にします。RAID 6（ドライブ2台の故障に耐える）と自動の外部バックアップは、ローカルLLMのモデルを共有するチームに適した構成です。**
+- **予算重視：** Synology DS425+ 4ベイ、ドライブなしで約430〜580米ドル。4TB WD Red Pro 4台（1台約300米ドル）を加え、使用可能8TBで合計約1,630〜1,780米ドル。
+- **ネットワークの拡張性：** QNAP TS-464（2.5GbEポート2基、10GbEカード用PCIeスロット）はドライブなしで約630〜650米ドル。自作機にTrueNASを入れる方法もあります。
+- **モデルストレージ：** 量子化モデル（.ggufファイル）はNASに保存します。70BのQ4_K_Mは約43GBなので、8TBに100個以上入ります。
+- **バックアップ：** クラウドへ毎日バックアップ（Backblaze B2は1TBあたり月6.95米ドル、4TBで月約28米ドル）。またはオフラインで保管する外付けUSBドライブ。
+- **ネットワーク：** 同じLAN内なら43GBのモデルのコピーは1GbEで約6〜7分、2.5GbEで3分未満です。実行前にローカルSSDへコピーしてください。
+- **コスト比較：** 8TBのNASは約1,630〜1,780米ドルの初期費用と外部バックアップ費用。AWS S3 Standardの8TBは保存料だけで月約184米ドルです。
+- 価格は2026年12月13日時点の米国の小売・定価で、税別です。変動が早く、国によって異なります。
+- **小規模チーム（5〜10人）：** Synology DS425+（4ベイ、2.5GbE 1基）に4TB×4台。使用可能8TBで約1,630〜1,780米ドル。
+- **中規模チーム（10〜50名）：** Synology DS925+（2.5GbE 2基、RAM最大32GB）またはQNAP TS-464（10GbE用PCIe）。TS-464に4TB×4台で、10GbEカード別で約1,850米ドル。
+- **大規模チーム（50名以上）：** サーバーハードウェアにTrueNAS（旧TrueNAS SCALE）を入れた独自構成。予算はドライブと冗長構成で変わります。
+- **コンプライアンス要件のあるチーム（医療、金融）：** 使う機器でアクセス制御、暗号化、監査ログを確認してください。TrueNASはオープンソース、SynologyとQNAPのOSはプロプライエタリです。NASだけで準拠になるわけではありません。
+- 小さなモデルなら動きます。x86のNASはコンテナでOllamaを実行できますが、対応GPUを追加しない限りCPUのみです。PromptQuorumはNASを推論機としてテストしていません。
+- - **モデルサイズ：** [QNAPのOllamaガイド](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)は1Bか3Bから始めることを勧め、3Bには8GB以上、7Bには16GB以上のRAMを挙げています。
+- - **速度：** 毎秒数トークン程度までと考えてください。同ガイドは毎秒1〜3トークンを、CPUのみの推論やRAM不足を示す非常に遅い状態としています。
+- - **導入：** Container Manager（Synology）かContainer Station（QNAP）を入れ、ollama/ollamaイメージを起動してポート11434を公開し、可能ならモデルをSSDボリュームに置きます。TrueNASはコミュニティカタログにOllamaアプリがあります。
+- - **セキュリティ：** ポート11434はLAN内かVPN経由にし、インターネットへは転送しないでください。
+- - **負荷の共有：** バックアップなどのNAS処理は同じCPUとRAMを使います。
+- 7B以上を日常的に使うなら、NAS上のファイルを読むミニPCやGPU搭載機で実行するのが現実的です。[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide)を参照してください。
+- Synologyの2025年版Plusモデルは、DSM 7.3で他社製HDDを再び使えます。特にM.2 SSDは購入前に互換性リストを確認してください。
+- **RAID 6（デュアルパリティ）：** 4台以上。任意の2台が故障してもデータは失われません。4台では使用可能50%（4TB×4台で8TB）、台数が多いほど割合は上がります。共有ストレージに推奨。
+- 大容量ドライブでのRAID 5。再構築に何時間も、場合によっては数日かかり、その間に2台目が故障するとアレイが失われます。RAID 6を使ってください。
+- RAIDの容量不足。4TBで十分と思っても、8TBを購入する。モデルはすぐに増える。
+- NASやOllamaのポートをインターネットに公開する。外部からはVPNで接続してください。
+- 主にストレージです。NASのCPUはかなり遅いため、モデルはGPU搭載機で実行してください。x86のNASで1B〜3Bの小型モデルを軽い用途に使うことは可能です。
+- 小規模なら可能です。ただしドライブベイが少なく、通常RAID 6に対応しないため、専用NASよりモデルの保護は弱くなります。
+- 暗号化を有効にしてください。Backblaze B2のサーバー側暗号化（AES-256）は任意で、SSE-B2では鍵をBackblazeが管理します。事業者に読まれたくない場合は、アップロード前に暗号化してください。
+- ドライブ容量と負荷によります。約200MB/sで4TBを書くだけで5時間以上かかり、利用中はさらに長くなります。1台故障後でも、RAID 6はもう1台の故障に耐えます。
+- はい。同じネットワーク上の別々の機器として、主保存先と第2のバックアップ先に使えます。多くの小規模チームはNAS1台と外部コピーで十分です。
+- 通常は不要です。43GBのモデルは1GbEで約6〜7分、2.5GbEで3分未満です。複数の端末が大きなファイルを頻繁にコピーするなら10GbEが役立ちます。
+- NAS（ネットワーク接続ストレージ）はネットワーク上の保存装置です。複数の端末や人が同じモデルを使い、バックアップされた1つの保管先がほしいときに役立ちます。PC1台なら通常は不要です。
+- RAID 6とは何で、なぜNASに推奨されますか？
+- RAID 6はパリティを2組持つため、任意の2台が故障してもデータを失いません。最低4台が必要で、2台分の容量がパリティに使われます。
+- ローカルLLM向けのNASはSynology、QNAP、TrueNASのどれ？
+- 一つに決まりません。Synology DS425+はシンプルな保存用、QNAP TS-464はPCIeと多めのRAM、TrueNASは自前の機器でZFSを使えます。PromptQuorumはこれらをテストしていません。
+- GPUサーバーなしで、本体だけでローカルLLMを動かせるNASは？
+- 十分なRAMを持つx86のNAS、たとえばSynology DS925+（最大32GB）やQNAP TS-464（最大16GB）なら、コンテナのOllamaで1B〜3B、16GB以上なら7Bも動かせます。CPU処理のため応答は遅めです。
+- なりません。削除、ランサムウェア、盗難、火災は全ドライブに及ぶため、外部コピーが必要です。使用可能8TBならDS425+と4TBのWD Red Pro 4台で約1,630〜1,780米ドル、加えてBackblaze B2なら1TBあたり月6.95米ドルです。
+- [ローカルAIモデル向けNAS・NVMeストレージの比較](/ja/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Synology DS425+の仕様](https://www.synology.com/en-us/products/DS425+) と [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [QNAP TS-464のハードウェア仕様](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP：Container StationでOllamaを導入](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware：DSM 7.3と他社製ドライブ](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Backblaze B2の料金](https://www.backblaze.com/cloud-storage/pricing) と [サーバー側暗号化](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Amazon S3の料金](https://aws.amazon.com/s3/pricing/)
+- [Ollama：Llama 3.3のモデルサイズ](https://ollama.com/library/llama3.3/tags)
+- 小売価格： [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https://shopsavvy
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **NAS（网络附加存储）让你的模型库保持有序、有备份，并可在多台设备上访问。** 4盘位NAS组RAID 6（可容忍两块硬盘故障）再加一份异地备份，适合需要共享本地LLM模型的团队。预算：8TB可用容量约1,630–1,780美元（美国价格）。
+- **NAS（网络附加存储）让你的模型库保持有序、有备份，并可在多台设备上访问。对共享本地LLM模型的团队来说，RAID 6（可容忍两块硬盘故障）加自动异地备份是稳妥的配置。**
+- **预算之选：** Synology DS425+ 4盘位，不含硬盘约430–580美元，另加4块4TB WD Red Pro（每块约300美元）。8TB可用容量合计约1,630–1,780美元。
+- **网络扩展更强：** QNAP TS-464（两个2.5GbE网口，PCIe插槽可装10GbE网卡），不含硬盘约630–650美元；也可在自备硬件上运行TrueNAS。
+- **模型存储：** 将量化模型（.gguf文件）放在NAS上。70B模型的Q4_K_M版本约43GB，8TB可存100个以上。
+- **备份：** 每日备份到云端（Backblaze B2每TB每月6.95美元，4TB约每月28美元），或用离线保存的USB外置硬盘。
+- **网络：** 同一局域网内，复制43GB模型在1GbE下约6–7分钟，2.5GbE下不到3分钟。运行前先复制到本地SSD。
+- **成本对比：** 8TB NAS约一次性1,630–1,780美元，另加异地备份。AWS S3 Standard存8TB仅存储费就约每月184美元。
+- 价格为截至2026年12月13日的美国零售价或标价，不含税。价格变化快，各国不同。
+- **小型团队（5–10人）：** Synology DS425+（4盘位，一个2.5GbE网口）配4块4TB硬盘：8TB可用约1,630–1,780美元。
+- **中型团队（10–50人）：** Synology DS925+（两个2.5GbE网口，内存最高32GB）或QNAP TS-464（PCIe可装10GbE）。TS-464配四块4TB硬盘约1,850美元，不含10GbE网卡。
+- **大型团队（50人以上）：** 在服务器硬件上定制运行TrueNAS（原TrueNAS SCALE）。预算取决于硬盘和冗余方式。
+- **有合规要求的团队（医疗、金融）：** 在所选系统上核查访问控制、加密和审计日志。TrueNAS为开源，Synology和QNAP的系统为专有。仅靠NAS并不等于合规。
+- 小模型可以。x86 NAS能在容器中运行Ollama，但不加受支持的GPU就只能靠CPU。PromptQuorum未测试过任何NAS作为推理主机。
+- - **模型大小：** [QNAP的Ollama指南](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)建议从1B或3B模型起步，3B至少需8GB内存，7B需16GB。
+- - **速度：** 最多按每秒几个token估计。该指南把每秒1–3个token视为非常慢，通常说明只用CPU推理或内存不足。
+- - **安装：** 安装Container Manager（Synology）或Container Station（QNAP），运行ollama/ollama镜像，发布11434端口，尽量把模型放在SSD卷上。TrueNAS的社区应用目录中有Ollama应用。
+- - **安全：** 11434端口只留在局域网内或走VPN，不要转发到互联网。
+- - **资源共享：** 备份等NAS任务与推理共用CPU和内存。
+- 若日常使用7B及以上模型，建议在读取NAS文件的迷你主机或GPU电脑上运行。参见[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide)。
+- 在Synology 2025款Plus机型上，DSM 7.3已重新支持第三方机械硬盘。购买前请查兼容列表，尤其是M.2 SSD。
+- **RAID 6（双奇偶校验）：** 4块以上。任意两块硬盘故障不丢数据。4块盘时可用50%（4× 4TB = 8TB可用），盘越多比例越高。推荐用于共享存储。
+- 在大容量硬盘上使用RAID 5。重建可能需要很多小时甚至数天，期间第二块盘故障会导致阵列丢失。请用RAID 6。
+- 把NAS或Ollama端口暴露到互联网。远程访问请用VPN。
+- 主要用于存储。NAS的CPU慢很多，模型应在带GPU的电脑上运行。x86 NAS跑1B–3B小模型处理轻量任务是可行的。
+- 小规模可以。但笔记本盘位少，通常没有RAID 6，保护模型库不如专用NAS。
+- 请开启加密。Backblaze B2的服务器端加密（AES-256）是可选的，SSE-B2的密钥由Backblaze管理。若不希望服务商能读取文件，请在上传前自行加密。
+- 取决于硬盘容量和负载。以约200MB/s写满4TB就要5小时以上，使用中重建更久。一块盘故障后，RAID 6仍能再承受一块。
+- 可以。它们是同一网络中的两台独立设备，例如一台做主存储、一台做第二份备份。多数小团队一台NAS加一份异地副本就够了。
+- 通常不需要。43GB模型文件经1GbE约6–7分钟，经2.5GbE不到3分钟。多台设备频繁复制大文件时10GbE才有帮助。
+- NAS（网络附加存储）是网络上的存储设备。当多台设备或多人共享同一批模型、希望有一份可备份的副本时很有用。单台电脑通常不需要。
+- RAID 6保存两组校验数据，任意两块硬盘故障都不丢数据。至少需要四块盘，并占用两块盘的容量。
+- 本地LLM选Synology、QNAP还是TrueNAS？
+- 没有唯一最佳。Synology DS425+是简单的存储盒，QNAP TS-464多了PCIe和更大内存，TrueNAS让你在自己的硬件上用ZFS。PromptQuorum未测试过这些设备。
+- 哪种NAS能不靠独立GPU服务器、在本机运行本地LLM？
+- 内存足够的x86 NAS，如Synology DS925+（最高32GB）或QNAP TS-464（最高16GB），可在容器中用Ollama运行1B–3B模型，16GB以上可运行7B。仅用CPU，回答较慢。
+- 不算。误删、勒索软件、盗窃或火灾会同时影响所有硬盘，需要异地副本。8TB可用容量用DS425+加四块4TB WD Red Pro约1,630–1,780美元，另加如Backblaze B2每TB每月6.95美元的备份。
+- [本地AI模型的NAS与NVMe存储对比](/zh/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Synology DS425+规格](https://www.synology.com/en-us/products/DS425+) 和 [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [QNAP TS-464硬件规格](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP：用Container Station部署Ollama](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware：DSM 7.3与第三方硬盘](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Backblaze B2定价](https://www.backblaze.com/cloud-storage/pricing) 和 [服务器端加密](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Amazon S3定价](https://aws.amazon.com/s3/pricing/)
+- [Ollama：Llama 3.3模型大小](https://ollama.com/library/llama3.3/tags)
+- 零售价格： [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https://shopsavvy
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **Um NAS (armazenamento conectado à rede) mantém sua biblioteca de modelos organizada, com backup e acessível de várias máquinas.** Um NAS de 4 baias em RAID 6 (dois discos podem falhar) com um backup externo é uma boa configuração para equipes que compartilham modelos LLM locais. Orçamento: cerca d
+- **Um NAS (armazenamento conectado à rede) mantém sua biblioteca de modelos organizada, com backup e acessível de várias máquinas. O RAID 6 (dois discos podem falhar) com backups externos automatizados é uma boa configuração para equipes que compartilham modelos LLM locais.**
+- Um NAS roda um LLM local sozinho?
+- **Melhor custo:** Synology DS425+ de 4 baias, cerca de US$ 430–580 sem discos, mais 4× 4TB WD Red Pro (cerca de US$ 300 cada). Total: cerca de US$ 1.630–1.780 para 8TB úteis.
+- **Mais opções de rede:** QNAP TS-464 (duas portas 2,5GbE e slot PCIe para placa 10GbE), cerca de US$ 630–650 sem discos, ou TrueNAS no seu próprio hardware.
+- **Armazenamento de modelos:** guarde os modelos quantizados (arquivos .gguf) no NAS. Um modelo 70B em Q4_K_M tem cerca de 43GB, então 8TB guardam mais de 100.
+- **Backup:** backup diário na nuvem (Backblaze B2 = US$ 6,95 por TB por mês, cerca de US$ 28 por mês para 4TB). Ou discos USB externos mantidos offline.
+- **Rede:** na mesma LAN, um modelo de 43GB é copiado em cerca de 6–7 minutos por 1GbE e em menos de 3 minutos por 2,5GbE. Copie-o para um SSD local antes de executar.
+- **Comparação de custos:** NAS de 8TB = cerca de US$ 1.630–1.780 uma vez, mais o backup externo. 8TB no AWS S3 Standard = cerca de US$ 184 por mês só de armazenamento.
+- Preços de varejo ou de tabela nos EUA em 13 de dezembro de 2026, sem impostos. Mudam rápido e variam no Brasil e em outros países.
+- Uma só máquina, acesso rápido
+- Equipe, acesso compartilhado
+- cerca de US$ 184/mês por 8TB
+- **Desenvolvedor solo (1-5 máquinas):** dispense o NAS. Use SSD local + backup em USB externo.
+- **Equipe pequena (5-10 usuários):** Synology DS425+ (4 baias, uma porta 2,5GbE) com 4× 4TB: cerca de US$ 1.630–1.780 para 8TB úteis.
+- **Equipe média (10-50):** Synology DS925+ (duas portas 2,5GbE, até 32GB de RAM) ou QNAP TS-464 (slot PCIe para 10GbE). Um TS-464 com quatro discos de 4TB custa cerca de US$ 1.850 sem a placa 10GbE.
+- **Equipe grande (50+):** TrueNAS (antes TrueNAS SCALE) em hardware de servidor, montado sob medida. O orçamento depende dos discos e da redundância.
+- **Equipes com exigências de conformidade (saúde, finanças):** verifique controle de acesso, criptografia e logs de auditoria no sistema escolhido. O TrueNAS é de código aberto; os sistemas da Synology e da QNAP são proprietários. Um NAS sozinho não garante conformidade com a LGPD.
+- Um NAS consegue rodar um LLM local sozinho?
+- Sim, com modelos pequenos. Um NAS x86 pode rodar o Ollama em um contêiner, mas só na CPU se não houver uma GPU compatível. A PromptQuorum não testou nenhum NAS como máquina de inferência.
+- - **Tamanho do modelo:** o [guia de Ollama da QNAP](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station) aconselha começar com modelos 1B ou 3B e pede ao menos 8GB de RAM para 3B e 16GB para 7B.
+- - **Velocidade:** espere no máximo poucos tokens por segundo. O mesmo guia trata 1–3 tokens por segundo como resultado muito lento, sinal de inferência só na CPU ou de pouca RAM.
+- - **Instalação:** instale o Container Manager (Synology) ou o Container Station (QNAP), rode a imagem ollama/ollama, publique a porta 11434 e, se puder, guarde os modelos em um volume SSD. O TrueNAS lista um app do Ollama no catálogo da comunidade.
+- - **Segurança:** mantenha a porta 11434 na LAN ou atrás de uma VPN. Não a redirecione para a internet.
+- - **Carga compartilhada:** backups e outras tarefas do NAS usam a mesma CPU e RAM.
+- Para uso diário de modelos 7B ou maiores, rode-os em um mini PC ou máquina com GPU que leia os arquivos do NAS. Veja o [guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide).
+- Nos modelos Plus 2025 da Synology, o DSM 7.3 voltou a aceitar discos rígidos de terceiros. Confira a lista de compatibilidade antes de comprar, sobretudo para SSDs M.2.
+- **RAID 6 (paridade dupla):** 4+ discos. Quaisquer 2 podem falhar sem perda de dados. Útil = 50% com 4 discos (4× 4TB = 8TB); com mais discos a proporção sobe. Recomendado para armazenamento compartilhado.
+- RAID 5 com discos grandes. A reconstrução pode levar muitas horas ou dias, e uma segunda falha nesse período destrói o conjunto. Use RAID 6.
+- Abrir o NAS ou a porta do Ollama para a internet. Use VPN para acesso remoto.
+- Principalmente para armazenamento. Rode o modelo em uma máquina com GPU, pois a CPU de um NAS é bem mais lenta. Modelos pequenos de 1B–3B em um NAS x86 servem para tarefas leves.
+- Para um arranjo pequeno, sim. Um notebook tem poucas baias e em geral não oferece RAID 6, protegendo pior a biblioteca que um NAS dedicado.
+- O backup na nuvem (Backblaze) é seguro para arquivos de modelo?
+- Ative a criptografia. A criptografia no servidor (AES-256) do Backblaze B2 é opcional, e no SSE-B2 as chaves são geridas pela Backblaze. Se o provedor não puder ler os arquivos, criptografe antes de enviar.
+- Quanto tempo leva a reconstrução de RAID 6?
+- Depende do tamanho do disco e da carga. Só gravar 4TB a cerca de 200MB/s já passa de 5 horas, e em uso demora mais. Após uma falha, o RAID 6 ainda aguenta outra.
+- Sim. São equipamentos separados na mesma rede, por exemplo um como armazenamento principal e outro como segunda cópia. Para a maioria das equipes pequenas, um NAS mais uma cópia externa basta.
+- Preciso de rede de 10Gbps para o NAS?
+- Em geral não. Por 1GbE um modelo de 43GB leva cerca de 6–7 minutos, por 2,5GbE menos de 3. O 10GbE ajuda se várias máquinas copiam arquivos grandes com frequência.
+- O que é um NAS e por que preciso de um para LLMs locais?
+- Um NAS é armazenamento na sua rede. Ajuda quando várias máquinas ou pessoas compartilham os mesmos modelos e você quer uma cópia com backup. Um único computador normalmente não precisa.
+- O RAID 6 guarda dois conjuntos de paridade, então quaisquer dois discos podem falhar sem perda. Precisa de pelo menos quatro discos e usa a capacidade de dois.
+- Não há um único melhor. O Synology DS425+ é um armazenamento simples, o QNAP TS-464 adiciona PCIe e mais RAM, e o TrueNAS traz ZFS ao seu próprio hardware. A PromptQuorum não testou esses aparelhos.
+- Qual NAS roda um LLM local no próprio aparelho, sem servidor com GPU separado?
+- Um NAS x86 com RAM suficiente, como o Synology DS925+ (até 32GB) ou o QNAP TS-464 (até 16GB), roda o Ollama em contêiner com modelos 1B–3B, e 7B com 16GB ou mais. As respostas são lentas, só na CPU.
+- RAID 6 é backup? E quanto custa?
+- Não. Exclusão, ransomware, roubo ou incêndio atingem todos os discos, então mantenha uma cópia externa. Para 8TB úteis, um DS425+ com quatro WD Red Pro de 4TB custa cerca de US$ 1.630–1.780, mais backup como o Backblaze B2 a US$ 6,95 por TB por mês.
+- [Comparativo de armazenamento NAS e NVMe para modelos de IA local](/pt/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Especificações do Synology DS425+](https://www.synology.com/en-us/products/DS425+) e [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [Especificações de hardware do QNAP TS-464](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP: implantar o Ollama com Container Station](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware: DSM 7.3 e discos de terceiros](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Preços do Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) e [criptografia no servidor](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Preços do Amazon S3](https://aws.amazon.com/s3/pricing/)
+- [Ollama: tamanhos do Llama 3.3](https://ollama.com/library/llama3.3/tags)
+- Preços de loja: [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https:/
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **NAS(네트워크 결합 스토리지)는 모델 라이브러리를 체계적으로 구성하고, 백업하며, 여러 머신에서 접근할 수 있게 해 줍니다.** 4베이 NAS를 RAID 6(드라이브 2개 장애 허용)으로 구성하고 외부 백업을 더하면 로컬 LLM 모델을 공유하는 팀에 적합합니다. 예산: 사용 가능 8TB 기준 약 1,630~1,780달러(미국 가격).
+- **NAS(네트워크 결합 스토리지)는 모델 라이브러리를 체계적으로 구성하고, 백업하며, 여러 머신에서 접근할 수 있게 해 줍니다. RAID 6(드라이브 2개 장애 허용)과 자동 외부 백업은 로컬 LLM 모델을 공유하는 팀에 좋은 구성입니다.**
+- **최고의 예산형:** Synology DS425+ 4베이, 드라이브 제외 약 430~580달러에 4TB WD Red Pro 4개(개당 약 300달러)를 더합니다. 사용 가능 8TB에 총 약 1,630~1,780달러입니다.
+- **네트워크 확장성:** QNAP TS-464(2.5GbE 포트 2개, 10GbE 카드용 PCIe 슬롯)는 드라이브 제외 약 630~650달러이며, 직접 구성한 하드웨어에 TrueNAS를 설치할 수도 있습니다.
+- **모델 스토리지:** 양자화 모델(.gguf 파일)을 NAS에 보관하십시오. 70B 모델의 Q4_K_M은 약 43GB이므로 8TB에 100개 넘게 저장할 수 있습니다.
+- **백업:** 클라우드에 매일 백업합니다(Backblaze B2는 TB당 월 6.95달러, 4TB는 월 약 28달러). 또는 오프라인으로 보관하는 외장 USB 드라이브를 사용합니다.
+- **네트워크:** 같은 LAN에서 43GB 모델 복사는 1GbE에서 약 6~7분, 2.5GbE에서 3분 미만입니다. 실행 전에 로컬 SSD로 복사하십시오.
+- **비용 비교:** 8TB NAS는 일회성 약 1,630~1,780달러와 외부 백업 비용이 듭니다. AWS S3 Standard의 8TB는 저장 비용만 월 약 184달러입니다.
+- 가격은 2026년 12월 13일 기준 미국 소매가 또는 정가이며 세금 별도입니다. 변동이 빠르고 국가마다 다릅니다.
+- **소규모 팀(사용자 5~10명):** Synology DS425+(4베이, 2.5GbE 포트 1개)에 4TB 4개: 사용 가능 8TB에 약 1,630~1,780달러.
+- **중간 규모 팀(10~50명):** Synology DS925+(2.5GbE 포트 2개, RAM 최대 32GB) 또는 QNAP TS-464(10GbE용 PCIe). TS-464에 4TB 4개를 넣으면 10GbE 카드 제외 약 1,850달러입니다.
+- **대규모 팀(50명 이상):** 서버 하드웨어에 TrueNAS(구 TrueNAS SCALE)를 맞춤 구성합니다. 예산은 드라이브와 이중화 방식에 따라 다릅니다.
+- **컴플라이언스 요구가 있는 팀(의료, 금융):** 선택한 시스템의 접근 제어, 암호화, 감사 로그를 확인하십시오. TrueNAS는 오픈소스이고 Synology와 QNAP 시스템은 독점 소프트웨어입니다. NAS만으로 규정 준수가 되지는 않습니다.
+- NAS만으로 로컬 LLM을 실행할 수 있습니까?
+- 작은 모델은 가능합니다. x86 NAS는 컨테이너에서 Ollama를 실행할 수 있지만 지원 GPU를 추가하지 않으면 CPU만 사용합니다. PromptQuorum은 NAS를 추론 장비로 테스트하지 않았습니다.
+- - **모델 크기:** [QNAP의 Ollama 가이드](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)는 1B 또는 3B 모델부터 시작하라고 하며, 3B에는 8GB 이상, 7B에는 16GB의 RAM을 요구합니다.
+- - **속도:** 초당 몇 토큰 수준을 예상하십시오. 같은 가이드는 초당 1~3토큰을 CPU 전용 추론이나 RAM 부족을 뜻하는 매우 느린 상태로 봅니다.
+- - **설치:** Container Manager(Synology) 또는 Container Station(QNAP)을 설치하고 ollama/ollama 이미지를 실행한 뒤 11434 포트를 게시합니다. 가능하면 모델을 SSD 볼륨에 둡니다. TrueNAS 커뮤니티 카탈로그에는 Ollama 앱이 있습니다.
+- - **보안:** 11434 포트는 LAN 안이나 VPN 뒤에 두고 인터넷으로 전달하지 마십시오.
+- - **자원 공유:** 백업 등 NAS 작업이 같은 CPU와 RAM을 사용합니다.
+- 7B 이상 모델을 매일 쓴다면 NAS의 파일을 읽는 미니 PC나 GPU 장비에서 실행하는 것이 좋습니다. [로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide)를 참고하십시오.
+- Synology 2025년형 Plus 모델은 DSM 7.3부터 타사 하드 드라이브를 다시 지원합니다. 구매 전, 특히 M.2 SSD는 호환 목록을 확인하십시오.
+- **RAID 6(이중 패리티):** 드라이브 4개 이상. 임의의 2개가 고장 나도 데이터가 유지됩니다. 4개 구성에서 사용 가능 50%(4× 4TB = 8TB)이며 드라이브가 많을수록 비율이 높아집니다. 공유 스토리지에 권장합니다.
+- 대용량 드라이브에 RAID 5 사용. 재구성에 여러 시간에서 며칠이 걸릴 수 있고, 그사이 두 번째 장애가 나면 배열이 손실됩니다. RAID 6을 사용하십시오.
+- NAS나 Ollama 포트를 인터넷에 공개하는 것. 원격 접속에는 VPN을 사용하십시오.
+- 주로 스토리지입니다. NAS의 CPU는 훨씬 느리므로 모델은 GPU가 있는 장비에서 실행하십시오. x86 NAS에서 1B~3B 소형 모델로 가벼운 작업은 가능합니다.
+- 소규모라면 가능합니다. 다만 노트북은 드라이브 베이가 적고 보통 RAID 6이 없어 전용 NAS보다 라이브러리 보호가 약합니다.
+- 암호화를 켜십시오. Backblaze B2의 서버 측 암호화(AES-256)는 선택 사항이며 SSE-B2에서는 Backblaze가 키를 관리합니다. 제공업체가 읽을 수 없어야 한다면 업로드 전에 직접 암호화하십시오.
+- 드라이브 용량과 부하에 따라 다릅니다. 약 200MB/s로 4TB를 쓰는 데만 5시간 넘게 걸리고 사용 중에는 더 걸립니다. 드라이브 1개가 고장 난 뒤에도 RAID 6은 추가 장애 1개를 견딥니다.
+- 사용할 수 있습니다. 같은 네트워크의 별도 장비로, 예를 들어 하나는 주 저장소, 하나는 두 번째 백업으로 씁니다. 대부분의 소규모 팀은 NAS 1대와 외부 사본으로 충분합니다.
+- 대개 필요 없습니다. 43GB 모델은 1GbE에서 약 6~7분, 2.5GbE에서 3분 미만입니다. 여러 장비가 큰 파일을 자주 복사한다면 10GbE가 도움이 됩니다.
+- NAS는 네트워크에 연결된 저장 장치입니다. 여러 장비나 사람이 같은 모델을 쓰고 백업된 사본 하나를 원할 때 유용합니다. 컴퓨터 한 대라면 보통 필요하지 않습니다.
+- RAID 6은 패리티 두 세트를 저장하므로 임의의 두 드라이브가 고장 나도 데이터가 유지됩니다. 최소 4개가 필요하며 2개 분량의 용량을 사용합니다.
+- 하나로 정해지지 않습니다. Synology DS425+는 단순한 저장용, QNAP TS-464는 PCIe와 더 많은 RAM, TrueNAS는 직접 구성한 하드웨어의 ZFS를 제공합니다. PromptQuorum은 이 장비들을 테스트하지 않았습니다.
+- 별도 GPU 서버 없이 장비 자체에서 로컬 LLM을 실행할 수 있는 NAS는 무엇입니까?
+- RAM이 충분한 x86 NAS, 예를 들어 Synology DS925+(최대 32GB)나 QNAP TS-464(최대 16GB)는 컨테이너의 Ollama로 1B~3B 모델을, 16GB 이상이면 7B도 실행할 수 있습니다. CPU만 쓰므로 응답은 느립니다.
+- RAID 6은 백업입니까? 비용은 얼마입니까?
+- 아닙니다. 삭제, 랜섬웨어, 도난, 화재는 모든 드라이브에 영향을 주므로 외부 사본이 필요합니다. 사용 가능 8TB는 DS425+와 4TB WD Red Pro 4개로 약 1,630~1,780달러이며, Backblaze B2 같은 백업은 TB당 월 6.95달러가 추가됩니다.
+- [로컬 AI 모델용 NAS·NVMe 스토리지 비교](/ko/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Synology DS425+ 사양](https://www.synology.com/en-us/products/DS425+) 및 [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [QNAP TS-464 하드웨어 사양](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP: Container Station으로 Ollama 배포](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware: DSM 7.3과 타사 드라이브](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Backblaze B2 요금](https://www.backblaze.com/cloud-storage/pricing) 및 [서버 측 암호화](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Amazon S3 요금](https://aws.amazon.com/s3/pricing/)
+- [Ollama: Llama 3.3 모델 크기](https://ollama.com/library/llama3.3/tags)
+- 소매 가격: [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https://shopsavv
+
+## 2026-12-13 (vs origin/main)
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **A NAS (Network-Attached Storage) keeps your model library organized, backed up, and accessible across machines.** A 4-bay NAS in RAID 6 (two drives can fail) plus an offsite backup is a solid setup for a team that shares local LLM models. Budget: about $1,630–1,780 for 8 TB usable (US prices).
+- **A NAS (Network-Attached Storage) keeps your model library organized, backed up, and accessible across machines. RAID 6 (two drives can fail) with automated offsite backups is a solid setup for teams that share local LLM models.**
+- Can a NAS run a local LLM?
+- **Best budget:** Synology DS425+ 4-bay, about $430–580 without drives, plus 4× 4TB WD Red Pro (about $300 each). Total about $1,630–1,780 for 8TB usable.
+- **More network options:** QNAP TS-464 (two 2.5GbE ports, PCIe slot for a 10GbE card), about $630–650 without drives, or TrueNAS on your own hardware.
+- **Model storage:** Keep quantized models (.gguf files) on the NAS. A 70B model at Q4_K_M is about 43GB, so 8TB holds more than 100 such files.
+- **Backup:** Daily backup to cloud (Backblaze B2 = $6.95 per TB per month, about $28 a month for 4TB). Or external USB drives kept offline.
+- **Network:** On the same LAN, a 43GB model copies in about 6–7 minutes over 1GbE and under 3 minutes over 2.5GbE. Copy it to a local SSD before running it.
+- **Cost comparison:** 8TB NAS = about $1,630–1,780 once, plus offsite backup. 8TB in AWS S3 Standard = about $184 a month for storage alone.
+- Prices are US retail or list prices as of December 13, 2026, before tax. Retail prices move quickly and differ by country.
+- **Small team (5-10 users):** Synology DS425+ (4-bay, one 2.5GbE port) with 4× 4TB drives: about $1,630–1,780 for 8TB usable.
+- **Medium team (10-50):** Synology DS925+ (two 2.5GbE ports, RAM up to 32GB) or QNAP TS-464 (PCIe slot for 10GbE). A TS-464 with four 4TB drives is about $1,850 before the 10GbE card.
+- **Large team (50+):** TrueNAS (formerly TrueNAS SCALE) on server hardware as a custom build. The budget depends on drives and redundancy.
+- **For teams with compliance needs (healthcare, finance):** check access control, encryption and audit logs on the exact system. TrueNAS is open source; the Synology and QNAP systems are proprietary. A NAS alone does not make a setup compliant.
+- Can a NAS Run a Local LLM by Itself?
+- Yes, for small models. An x86 NAS can run Ollama in a container, but on the CPU only unless you add a supported GPU. PromptQuorum has not tested any NAS as an inference host.
+- - **Model size:** [QNAP\'s Ollama guide](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station) says to start with 1B or 3B models and asks for at least 8GB of RAM for 3B and 16GB for 7B.
+- - **Speed:** expect a few tokens per second at best. The same guide treats 1–3 tokens per second as a very slow result that points to CPU-only inference or too little RAM.
+- - **Setup:** install Container Manager (Synology) or Container Station (QNAP), run the ollama/ollama image, publish port 11434 and keep models on an SSD volume if you can. TrueNAS lists an Ollama app in its community catalog.
+- - **Security:** keep port 11434 on your LAN or behind a VPN. Do not forward it to the internet.
+- - **Shared load:** backups and other NAS jobs use the same CPU and RAM.
+- For daily use of 7B models and larger, run them on a separate mini PC or GPU machine that reads files from the NAS. See the [local LLM hardware guide](/local-llms/local-llm-hardware-guide).
+- On the 2025 Synology Plus models, DSM 7.3 allows third-party hard drives again. Check the compatibility list before buying, especially for M.2 SSDs.
+- **RAID 6 (dual parity):** 4+ drives. Any 2 can fail without data loss. Usable = 50% with 4 drives (4× 4TB = 8TB usable); the share rises with more drives. Recommended for shared storage.
+-     /llama3-8b-instruct-q4.gguf
+-     /llama3.1-8b-instruct-q4.gguf
+- RAID 5 on large drives. A rebuild can take many hours or days, and a second failure in that time destroys the array. Use RAID 6.
+- Opening the NAS or the Ollama port to the internet. Use a VPN for remote access.
+- Mostly storage. Run the model on a machine with a GPU, because a NAS CPU is far slower. Small 1B–3B models on an x86 NAS can work for light tasks.
+- For a small setup, yes. A laptop has few drive bays and usually no RAID 6, so it is weaker than a dedicated NAS for protecting a model library.
+- Turn encryption on. Server-side encryption (AES-256) on Backblaze B2 is optional, and with SSE-B2 Backblaze manages the keys. If the provider must not be able to read the files, encrypt them before upload.
+- It depends on drive size and load. Writing 4TB at about 200MB/s already takes more than 5 hours, and a rebuild during normal use takes longer. After one failed drive, RAID 6 can still survive a second failure.
+- Yes. They are separate machines on the same network, for example one as the main store and one as a second backup copy. For most small teams one NAS plus an offsite copy is enough.
+- Usually not. Over 1GbE a 43GB model file takes about 6–7 minutes, over 2.5GbE under 3 minutes. 10GbE helps if several machines copy large files often.
+- A NAS (Network-Attached Storage) is storage on your network. It helps when several machines or people share the same models and you want one backed-up copy. A single computer usually does not need one.
+- RAID 6 stores two sets of parity, so any two drives can fail without data loss. It needs at least four drives and gives up the capacity of two.
+- There is no single best one. Synology DS425+ is a simple storage box, QNAP TS-464 adds a PCIe slot and more RAM, and TrueNAS gives you ZFS on your own hardware. PromptQuorum has not tested these units.
+- Which NAS can run a local LLM on the device itself, without a separate GPU server?
+- An x86 NAS with enough RAM, such as the Synology DS925+ (up to 32GB) or QNAP TS-464 (up to 16GB), can run Ollama in a container with 1B–3B models, and 7B with 16GB or more. Expect slow, CPU-only answers.
+- Is RAID 6 a backup, and what does it cost?
+- No. Deletion, ransomware, theft or fire hit all drives at once, so keep an offsite copy. For 8TB usable, a DS425+ with four 4TB WD Red Pro drives costs about $1,630–1,780, plus backup such as Backblaze B2 at $6.95 per TB per month.
+- [NAS and NVMe storage compared for local AI models](/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Synology DS425+ specifications](https://www.synology.com/en-us/products/DS425+) and [DS925+ specifications](https://www.synology.com/en-us/products/DS925+)
+- [QNAP TS-464 hardware specifications](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP: deploy Ollama with Container Station](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware: DSM 7.3 and third-party drives](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Backblaze B2 pricing](https://www.backblaze.com/cloud-storage/pricing) and [server-side encryption](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Amazon S3 pricing](https://aws.amazon.com/s3/pricing/)
+- [Ollama: Llama 3.3 model sizes](https://ollama.com/library/llama3.3/tags)
+- Retail prices: [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https://
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **Un NAS (Network-Attached Storage) mantiene tu biblioteca de modelos organizada, respaldada y accesible desde cualquier máquina.** Un NAS de 4 bahías en RAID 6 (pueden fallar dos discos) más una copia externa es una buena configuración para equipos que comparten modelos LLM locales. Presupuesto: un
+- **Un NAS (Network-Attached Storage) mantiene tu biblioteca de modelos organizada, respaldada y accesible desde cualquier máquina. RAID 6 (pueden fallar dos discos) con copias externas automatizadas es una buena configuración para equipos que comparten modelos LLM locales.**
+- ¿Puede un NAS ejecutar un LLM local?
+- **Mejor opción económica:** Synology DS425+ de 4 bahías, unos 430–580 US$ sin discos, más 4× 4TB WD Red Pro (unos 300 US$ cada uno). Total: unos 1.630–1.780 US$ para 8TB utilizables.
+- **Más opciones de red:** QNAP TS-464 (dos puertos 2,5GbE y ranura PCIe para una tarjeta 10GbE), unos 630–650 US$ sin discos, o TrueNAS en tu propio hardware.
+- **Almacenamiento de modelos:** guarda los modelos cuantizados (archivos .gguf) en el NAS. Un modelo 70B en Q4_K_M ocupa unos 43GB, así que en 8TB caben más de 100.
+- **Backup:** copia diaria a la nube (Backblaze B2 = 6,95 US$ por TB al mes, unos 28 US$ al mes por 4TB). O discos USB externos que se guardan desconectados.
+- **Red:** en la misma LAN, un modelo de 43GB se copia en unos 6–7 minutos por 1GbE y en menos de 3 minutos por 2,5GbE. Cópialo a un SSD local antes de ejecutarlo.
+- **Comparativa de costes:** NAS de 8TB = unos 1.630–1.780 US$ de pago único, más la copia externa. 8TB en AWS S3 Standard = unos 184 US$ al mes solo por almacenamiento.
+- Precios minoristas o de lista en EE. UU. a 13 de diciembre de 2026, sin impuestos. Cambian rápido y varían según el país.
+- **Equipo pequeño (5-10 usuarios):** Synology DS425+ (4 bahías, un puerto 2,5GbE) con 4× 4TB: unos 1.630–1.780 US$ para 8TB utilizables.
+- **Equipo mediano (10-50):** Synology DS925+ (dos puertos 2,5GbE, hasta 32GB de RAM) o QNAP TS-464 (ranura PCIe para 10GbE). Un TS-464 con cuatro discos de 4TB cuesta unos 1.850 US$ sin la tarjeta 10GbE.
+- **Equipo grande (50+):** TrueNAS (antes TrueNAS SCALE) en hardware de servidor, montado a medida. El presupuesto depende de los discos y la redundancia.
+- **Equipos con requisitos de cumplimiento (salud, finanzas):** revisa control de acceso, cifrado y registros de auditoría del sistema concreto. TrueNAS es de código abierto; los sistemas de Synology y QNAP son propietarios. Un NAS por sí solo no garantiza el cumplimiento.
+- ¿Puede un NAS ejecutar un LLM local por sí solo?
+- Sí, con modelos pequeños. Un NAS x86 puede ejecutar Ollama en un contenedor, pero solo con la CPU si no añades una GPU compatible. PromptQuorum no ha probado ningún NAS como equipo de inferencia.
+- - **Tamaño del modelo:** la [guía de Ollama de QNAP](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station) aconseja empezar con modelos 1B o 3B y pide al menos 8GB de RAM para 3B y 16GB para 7B.
+- - **Velocidad:** espera como mucho unos pocos tokens por segundo. La misma guía considera muy lento un resultado de 1–3 tokens por segundo, señal de inferencia solo por CPU o de poca RAM.
+- - **Instalación:** instala Container Manager (Synology) o Container Station (QNAP), ejecuta la imagen ollama/ollama, publica el puerto 11434 y guarda los modelos en un volumen SSD si puedes. TrueNAS ofrece una app de Ollama en su catálogo comunitario.
+- - **Seguridad:** deja el puerto 11434 en tu LAN o detrás de una VPN. No lo redirijas a internet.
+- - **Carga compartida:** las copias y otras tareas del NAS usan la misma CPU y RAM.
+- Para usar a diario modelos de 7B o más, ejecútalos en un mini PC o un equipo con GPU que lea los archivos del NAS. Consulta la [guía de hardware para LLM local](/es/local-llms/local-llm-hardware-guide).
+- En los modelos Plus de 2025 de Synology, DSM 7.3 vuelve a admitir discos duros de terceros. Revisa la lista de compatibilidad antes de comprar, sobre todo para SSD M.2.
+- **RAID 6 (doble paridad):** 4+ discos. Pueden fallar 2 cualesquiera sin perder datos. Utilizable = 50% con 4 discos (4× 4TB = 8TB); con más discos la proporción sube. Recomendado para almacenamiento compartido.
+-     /llama3-8b-instruct-q4.gguf
+-     /llama3.1-8b-instruct-q4.gguf
+- RAID 5 con discos grandes. La reconstrucción puede tardar muchas horas o días, y un segundo fallo en ese tiempo destruye el conjunto. Usa RAID 6.
+- Abrir el NAS o el puerto de Ollama a internet. Usa una VPN para el acceso remoto.
+- Sobre todo para almacenamiento. Ejecuta el modelo en un equipo con GPU, porque la CPU de un NAS es mucho más lenta. Modelos pequeños de 1B–3B en un NAS x86 sirven para tareas ligeras.
+- Para un montaje pequeño, sí. Un portátil tiene pocas bahías y normalmente no ofrece RAID 6, así que protege peor la biblioteca que un NAS dedicado.
+- Activa el cifrado. El cifrado del lado del servidor (AES-256) en Backblaze B2 es opcional, y con SSE-B2 las claves las gestiona Backblaze. Si el proveedor no debe poder leer los archivos, cífralos antes de subirlos.
+- Depende del tamaño del disco y de la carga. Solo escribir 4TB a unos 200MB/s ya supera las 5 horas, y en uso normal tarda más. Tras un fallo, RAID 6 aún resiste un segundo.
+- Sí. Son equipos separados en la misma red, por ejemplo uno como almacén principal y otro como segunda copia. A la mayoría de equipos pequeños les basta un NAS más una copia externa.
+- Normalmente no. Por 1GbE un modelo de 43GB tarda unos 6–7 minutos, por 2,5GbE menos de 3. 10GbE ayuda si varios equipos copian archivos grandes a menudo.
+- Un NAS (Network-Attached Storage) es almacenamiento en tu red. Ayuda cuando varias máquinas o personas comparten los mismos modelos y quieres una copia respaldada. Un solo ordenador no suele necesitarlo.
+- RAID 6 guarda dos conjuntos de paridad, así que pueden fallar dos discos cualesquiera sin perder datos. Necesita al menos cuatro discos y sacrifica la capacidad de dos.
+- No hay uno único. El Synology DS425+ es un almacén sencillo, el QNAP TS-464 añade PCIe y más RAM, y TrueNAS ofrece ZFS en tu propio hardware. PromptQuorum no ha probado estos equipos.
+- ¿Qué NAS puede ejecutar un LLM local en el propio equipo, sin un servidor con GPU aparte?
+- Un NAS x86 con RAM suficiente, como el Synology DS925+ (hasta 32GB) o el QNAP TS-464 (hasta 16GB), puede ejecutar Ollama en contenedor con modelos 1B–3B, y 7B con 16GB o más. Las respuestas serán lentas, solo por CPU.
+- ¿RAID 6 es una copia de seguridad y cuánto cuesta?
+- No. Un borrado, un ransomware, un robo o un incendio afectan a todos los discos, así que guarda una copia externa. Para 8TB utilizables, un DS425+ con cuatro WD Red Pro de 4TB cuesta unos 1.630–1.780 US$, más una copia como Backblaze B2 a 6,95 US$ por TB al mes.
+- [Comparativa de almacenamiento NAS y NVMe para modelos de IA local](/es/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Especificaciones del Synology DS425+](https://www.synology.com/en-us/products/DS425+) y [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [Especificaciones de hardware del QNAP TS-464](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP: desplegar Ollama con Container Station](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware: DSM 7.3 y discos de terceros](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Precios de Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) y [cifrado del lado del servidor](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Precios de Amazon S3](https://aws.amazon.com/s3/pricing/)
+- [Ollama: tamaños de Llama 3.3](https://ollama.com/library/llama3.3/tags)
+- Precios de tienda: [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](http
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **يُبقي NAS (التخزين المتصل بالشبكة) مكتبة النماذج منظمة ومنسوخة احتياطيًا ومتاحة من عدة أجهزة.** يُعد NAS بأربع فتحات بتهيئة RAID 6 (يتحمّل عطل قرصين) مع نسخة خارج الموقع إعدادًا مناسبًا للفرق التي تتشارك نماذج LLM المحلية. الميزانية: نحو 1,630–1,780 دولارًا لسعة 8TB قابلة للاستخدام (أسعار الولايات
+- ⁨RAID 6⁩ يتحمّل عطل قرصين. قارن ⁨Synology⁩ و⁨QNAP⁩ و⁨TrueNAS⁩ وتعرّف على النسخ الاحتياطي وتنظيم مكتبة نماذج ⁨LLM⁩ المحلية.
+- **يُبقي NAS (التخزين المتصل بالشبكة) مكتبة النماذج منظمة ومنسوخة احتياطيًا ومتاحة من عدة أجهزة. يُعد RAID 6 (يتحمّل عطل قرصين) مع نسخ احتياطي خارجي آلي إعدادًا مناسبًا للفرق التي تتشارك نماذج LLM المحلية.**
+- هل يشغّل NAS نموذج LLM محليًا؟
+- **أفضل خيار اقتصادي:** Synology DS425+ بأربع فتحات بنحو 430–580 دولارًا دون أقراص، إضافة إلى 4× 4TB من WD Red Pro (نحو 300 دولار للقرص). الإجمالي نحو 1,630–1,780 دولارًا لسعة 8TB.
+- **خيارات شبكة أوسع:** QNAP TS-464 (منفذان 2.5GbE وفتحة PCIe لبطاقة 10GbE) بنحو 630–650 دولارًا دون أقراص، أو TrueNAS على عتادك الخاص.
+- **تخزين النماذج:** احفظ النماذج المكمّمة (ملفات .gguf) على NAS. حجم نموذج 70B بصيغة Q4_K_M نحو 43GB، لذا تتسع 8TB لأكثر من 100 ملف.
+- **النسخ الاحتياطي:** نسخ يومي إلى السحابة (Backblaze B2 = 6.95 دولارًا لكل TB شهريًا، أي نحو 28 دولارًا شهريًا لـ 4TB). أو أقراص USB خارجية تُحفظ غير متصلة.
+- **الشبكة:** داخل الشبكة المحلية يُنسخ نموذج 43GB في نحو 6–7 دقائق عبر 1GbE وفي أقل من 3 دقائق عبر 2.5GbE. انسخه إلى SSD محلي قبل تشغيله.
+- **مقارنة التكلفة:** NAS بسعة 8TB = نحو 1,630–1,780 دولارًا مرة واحدة مع تكلفة النسخ الخارجي. تخزين 8TB في AWS S3 Standard = نحو 184 دولارًا شهريًا للتخزين وحده.
+- الأسعار هي أسعار التجزئة أو القائمة في الولايات المتحدة بتاريخ 13 ديسمبر 2026 دون ضرائب. تتغير بسرعة وتختلف من بلد إلى آخر.
+- نحو 184 دولارًا/شهر لـ 8TB
+- **مطوّر منفرد (1-5 أجهزة):** استغنِ عن NAS. استخدم SSD محليًا مع نسخة على قرص USB خارجي.
+- **فريق صغير (5-10 مستخدمين):** Synology DS425+ (أربع فتحات ومنفذ 2.5GbE واحد) مع 4× 4TB: نحو 1,630–1,780 دولارًا لسعة 8TB.
+- **فريق متوسط (10-50):** Synology DS925+ (منفذان 2.5GbE وذاكرة حتى 32GB) أو QNAP TS-464 (فتحة PCIe لـ 10GbE). يكلف TS-464 مع أربعة أقراص 4TB نحو 1,850 دولارًا دون بطاقة 10GbE.
+- **فريق كبير (50+):** TrueNAS (المعروف سابقًا بـ TrueNAS SCALE) على عتاد خوادم بتجميع مخصص. تعتمد الميزانية على الأقراص ومستوى الاحتياط.
+- **للفرق ذات متطلبات الامتثال (الصحة، المالية):** تحقّق من التحكم في الوصول والتشفير وسجلات التدقيق في النظام المحدد. TrueNAS مفتوح المصدر، أما أنظمة Synology وQNAP فمملوكة. وجود NAS وحده لا يحقق الامتثال.
+- هل يستطيع NAS تشغيل نموذج LLM محلي وحده؟
+- نعم مع النماذج الصغيرة. يمكن لـ NAS بمعالج x86 تشغيل Ollama داخل حاوية، لكن على المعالج المركزي فقط ما لم تُضف GPU مدعومة. لم تختبر PromptQuorum أي NAS كجهاز استدلال.
+- - **حجم النموذج:** ينصح [دليل QNAP لـ Ollama](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station) بالبدء بنماذج 1B أو 3B، ويطلب 8GB على الأقل من الذاكرة لـ 3B و16GB لـ 7B.
+- - **السرعة:** توقّع بضعة رموز في الثانية على الأكثر. ويعدّ الدليل نفسه 1–3 رموز في الثانية نتيجة بطيئة جدًا تدل على الاستدلال بالمعالج فقط أو قلة الذاكرة.
+- - **الإعداد:** ثبّت Container Manager (Synology) أو Container Station (QNAP)، وشغّل صورة ollama/ollama، وانشر المنفذ 11434، واحفظ النماذج على وحدة SSD إن أمكن. يضم كتالوج مجتمع TrueNAS تطبيق Ollama.
+- - **الأمان:** أبقِ المنفذ 11434 داخل الشبكة المحلية أو خلف VPN، ولا تُعد توجيهه إلى الإنترنت.
+- - **الحمل المشترك:** تستخدم النسخ الاحتياطية ومهام NAS الأخرى المعالج والذاكرة نفسيهما.
+- للاستخدام اليومي لنماذج 7B فأكبر، شغّلها على حاسوب صغير أو جهاز بـ GPU يقرأ الملفات من NAS. راجع [دليل عتاد LLM المحلي](/ar/local-llms/local-llm-hardware-guide).
+- الذاكرة الأساسية / القصوى
+- في طرازات Synology Plus لعام 2025 يسمح DSM 7.3 مجددًا بأقراص صلبة من شركات أخرى. راجع قائمة التوافق قبل الشراء، خاصةً لأقراص M.2 SSD.
+- **RAID 6 (تكافؤ مزدوج):** 4 أقراص فأكثر. يتحمّل عطل أي قرصين دون فقدان البيانات. السعة القابلة للاستخدام 50% مع 4 أقراص (4× 4TB = 8TB)، وترتفع النسبة مع زيادة الأقراص. موصى به للتخزين المشترك.
+-     /llama3-8b-instruct-q4.gguf
+-     /llama3.1-8b-instruct-q4.gguf
+- استخدام RAID 5 مع أقراص كبيرة. قد تستغرق إعادة البناء ساعات كثيرة أو أيامًا، وعطل ثانٍ خلالها يدمّر المصفوفة. استخدم RAID 6.
+- فتح NAS أو منفذ Ollama على الإنترنت. استخدم VPN للوصول عن بُعد.
+- هل أستخدم NAS للاستدلال أم للتخزين فقط؟
+- للتخزين أساسًا. شغّل النموذج على جهاز مزوّد بـ GPU لأن معالج NAS أبطأ بكثير. يمكن لنماذج 1B–3B الصغيرة على NAS بمعالج x86 أداء مهام خفيفة.
+- هل يمكن استخدام حاسوب محمول قديم كـ NAS؟
+- لإعداد صغير نعم. لكن فتحات الأقراص فيه قليلة ولا يدعم RAID 6 عادةً، فحمايته للمكتبة أضعف من NAS مخصص.
+- فعّل التشفير. التشفير من جهة الخادم (AES-256) في Backblaze B2 اختياري، وفي SSE-B2 تدير Backblaze المفاتيح. إذا وجب ألا يقرأ المزوّد الملفات فشفّرها قبل رفعها.
+- يعتمد ذلك على حجم القرص والحمل. مجرد كتابة 4TB بسرعة نحو 200MB/s تتجاوز 5 ساعات، وأثناء الاستخدام أطول. وبعد عطل قرص واحد يتحمّل RAID 6 عطلًا ثانيًا.
+- هل يمكن استخدام Synology وTrueNAS معًا؟
+- نعم. جهازان منفصلان على الشبكة نفسها، أحدهما مثلًا للتخزين الرئيسي والآخر لنسخة ثانية. يكفي معظم الفرق الصغيرة NAS واحد مع نسخة خارجية.
+- هل أحتاج إلى شبكة 10Gbps لـ NAS؟
+- غالبًا لا. عبر 1GbE يستغرق ملف نموذج 43GB نحو 6–7 دقائق، وعبر 2.5GbE أقل من 3 دقائق. تفيد 10GbE عندما تنسخ عدة أجهزة ملفات كبيرة كثيرًا.
+- NAS تخزين على شبكتك. يفيد عندما تتشارك عدة أجهزة أو أشخاص النماذج نفسها وتريد نسخة منسوخة احتياطيًا. الحاسوب الواحد لا يحتاجه عادةً.
+- يخزّن RAID 6 مجموعتين من بيانات التكافؤ، فيتحمّل عطل أي قرصين دون فقدان بيانات. يحتاج إلى أربعة أقراص على الأقل ويستهلك سعة قرصين.
+- لا يوجد أفضل واحد. Synology DS425+ صندوق تخزين بسيط، وQNAP TS-464 يضيف PCIe وذاكرة أكبر، وTrueNAS يوفر ZFS على عتادك. لم تختبر PromptQuorum هذه الأجهزة.
+- أي NAS يشغّل نموذج LLM محليًا على الجهاز نفسه دون خادم GPU منفصل؟
+- NAS بمعالج x86 وذاكرة كافية، مثل Synology DS925+ (حتى 32GB) أو QNAP TS-464 (حتى 16GB)، يشغّل Ollama داخل حاوية بنماذج 1B–3B، و7B مع 16GB أو أكثر. الردود بطيئة لأنها بالمعالج فقط.
+- هل RAID 6 نسخة احتياطية، وكم تكلفته؟
+- لا. الحذف وبرامج الفدية والسرقة والحريق تصيب كل الأقراص معًا، فاحتفظ بنسخة خارج الموقع. لسعة 8TB يكلف DS425+ مع أربعة أقراص WD Red Pro بسعة 4TB نحو 1,630–1,780 دولارًا، إضافة إلى نسخ مثل Backblaze B2 بسعر 6.95 دولارًا لكل TB شهريًا.
+- [مقارنة تخزين NAS وNVMe لنماذج الذكاء الاصطناعي المحلية](/ar/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [مواصفات Synology DS425+](https://www.synology.com/en-us/products/DS425+) و [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [مواصفات عتاد QNAP TS-464](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP: نشر Ollama عبر Container Station](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware: ‏DSM 7.3 وأقراص الأطراف الأخرى](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [أسعار Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) و [التشفير من جهة الخادم](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [أسعار Amazon S3](https://aws.amazon.com/s3/pricing/)
+- [Ollama: أحجام Llama 3.3](https://ollama.com/library/llama3.3/tags)
+- أسعار المتاجر: [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https://
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **Ein NAS (Network-Attached Storage) hält Ihre Modellbibliothek organisiert, gesichert und über mehrere Rechner hinweg zugänglich.** Ein NAS mit 4 Einschüben im RAID 6 (zwei Laufwerke dürfen ausfallen) plus externes Backup ist eine solide Lösung für Teams, die lokale LLM-Modelle teilen. Budget: rund
+- **Ein NAS (Network-Attached Storage) hält Ihre Modellbibliothek organisiert, gesichert und über mehrere Rechner hinweg zugänglich. RAID 6 (zwei Laufwerke dürfen ausfallen) mit automatisierten externen Backups ist eine solide Einrichtung für Teams, die lokale LLM-Modelle teilen.**
+- Kann ein NAS ein lokales LLM ausführen?
+- **Bestes Budget:** Synology DS425+ mit 4 Einschüben, ca. 430–580 US-$ ohne Laufwerke, plus 4× 4TB WD Red Pro (je ca. 300 US-$). Gesamt ca. 1.630–1.780 US-$ für 8TB nutzbar.
+- **Mehr Netzwerkoptionen:** QNAP TS-464 (zwei 2,5GbE-Ports, PCIe-Steckplatz für eine 10GbE-Karte), ca. 630–650 US-$ ohne Laufwerke, oder TrueNAS auf eigener Hardware.
+- **Modellspeicherung:** Bewahren Sie quantisierte Modelle (.gguf-Dateien) auf dem NAS auf. Ein 70B-Modell in Q4_K_M ist rund 43GB groß, 8TB fassen also über 100 solche Dateien.
+- **Backup:** Tägliches Backup in die Cloud (Backblaze B2 = 6,95 US-$ pro TB und Monat, für 4TB ca. 28 US-$ monatlich). Oder externe USB-Festplatten, die offline bleiben.
+- **Netzwerk:** Im selben LAN ist ein 43-GB-Modell über 1GbE in ca. 6–7 Minuten kopiert, über 2,5GbE in unter 3 Minuten. Kopieren Sie es vor dem Ausführen auf eine lokale SSD.
+- **Kostenvergleich:** 8TB NAS = ca. 1.630–1.780 US-$ einmalig plus externes Backup. 8TB in AWS S3 Standard = ca. 184 US-$ pro Monat allein für den Speicher.
+- Preise sind US-Handels- bzw. Listenpreise mit Stand 13. Dezember 2026, ohne Steuern. Sie ändern sich schnell und weichen je nach Land ab.
+- ca. 184 US-$/Monat für 8TB
+- **Kleines Team (5-10 Nutzer):** Synology DS425+ (4 Einschübe, ein 2,5GbE-Port) mit 4× 4TB: ca. 1.630–1.780 US-$ für 8TB nutzbar.
+- **Mittleres Team (10-50):** Synology DS925+ (zwei 2,5GbE-Ports, bis 32GB RAM) oder QNAP TS-464 (PCIe-Steckplatz für 10GbE). Ein TS-464 mit vier 4-TB-Laufwerken kostet ca. 1.850 US-$ ohne 10GbE-Karte.
+- **Großes Team (50+):** TrueNAS (früher TrueNAS SCALE) auf Server-Hardware als individueller Aufbau. Das Budget hängt von Laufwerken und Redundanz ab.
+- **Für Teams mit Compliance-Anforderungen (Gesundheit, Finanzen):** Prüfen Sie Zugriffskontrolle, Verschlüsselung und Protokolle am konkreten System. TrueNAS ist Open Source, die Systeme von Synology und QNAP sind proprietär. Ein NAS allein macht ein Setup nicht konform.
+- Kann ein NAS selbst ein lokales LLM ausführen?
+- Ja, bei kleinen Modellen. Ein x86-NAS kann Ollama im Container ausführen, ohne unterstützte Grafikkarte aber nur auf der CPU. PromptQuorum hat kein NAS als Inferenzrechner getestet.
+- - **Modellgröße:** Die [Ollama-Anleitung von QNAP](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station) rät, mit 1B- oder 3B-Modellen zu beginnen, und nennt mindestens 8GB RAM für 3B und 16GB für 7B.
+- - **Tempo:** Rechnen Sie bestenfalls mit wenigen Token pro Sekunde. Dieselbe Anleitung wertet 1–3 Token pro Sekunde als sehr langsames Ergebnis, das auf reine CPU-Inferenz oder zu wenig RAM hinweist.
+- - **Einrichtung:** Container Manager (Synology) oder Container Station (QNAP) installieren, das Image ollama/ollama starten, Port 11434 freigeben und Modelle möglichst auf einem SSD-Volume ablegen. TrueNAS führt eine Ollama-App im Community-Katalog.
+- - **Sicherheit:** Port 11434 nur im LAN oder hinter einem VPN nutzen. Nicht ins Internet weiterleiten.
+- - **Geteilte Last:** Backups und andere NAS-Aufgaben nutzen dieselbe CPU und denselben RAM.
+- Für den täglichen Einsatz ab 7B eignet sich ein separater Mini-PC oder GPU-Rechner, der die Dateien vom NAS liest. Siehe den [Hardware-Leitfaden für lokale LLMs](/de/local-llms/local-llm-hardware-guide).
+- Bei den 2025er Plus-Modellen von Synology erlaubt DSM 7.3 wieder Festplatten anderer Hersteller. Prüfen Sie vor dem Kauf die Kompatibilitätsliste, besonders bei M.2-SSDs.
+- **RAID 6 (doppelte Parität):** 4+ Laufwerke. 2 beliebige dürfen ohne Datenverlust ausfallen. Nutzbar = 50 % bei 4 Laufwerken (4× 4TB = 8TB); mit mehr Laufwerken steigt der Anteil. Empfohlen für gemeinsamen Speicher.
+-     /llama3-8b-instruct-q4.gguf
+-     /llama3.1-8b-instruct-q4.gguf
+- RAID 5 mit großen Laufwerken. Der Wiederaufbau kann viele Stunden oder Tage dauern, und ein zweiter Ausfall in dieser Zeit zerstört den Verbund. Nutzen Sie RAID 6.
+- NAS oder Ollama-Port ins Internet öffnen. Nutzen Sie für den Fernzugriff ein VPN.
+- Vor allem zur Speicherung. Führen Sie das Modell auf einem Rechner mit Grafikkarte aus, denn die CPU eines NAS ist viel langsamer. Kleine 1B–3B-Modelle auf einem x86-NAS reichen für leichte Aufgaben.
+- Für ein kleines Setup ja. Ein Laptop hat wenige Laufwerksplätze und meist kein RAID 6, schützt eine Modellbibliothek also schlechter als ein echtes NAS.
+- Schalten Sie die Verschlüsselung ein. Die serverseitige Verschlüsselung (AES-256) bei Backblaze B2 ist optional, und bei SSE-B2 verwaltet Backblaze die Schlüssel. Soll der Anbieter die Dateien nicht lesen können, verschlüsseln Sie vor dem Upload.
+- Das hängt von Laufwerksgröße und Last ab. Schon das Schreiben von 4TB bei rund 200MB/s dauert über 5 Stunden, im laufenden Betrieb länger. Nach einem Ausfall übersteht RAID 6 noch einen zweiten.
+- Ja. Es sind getrennte Geräte im selben Netz, etwa eines als Hauptspeicher und eines als zweite Sicherung. Den meisten kleinen Teams reicht ein NAS plus externe Kopie.
+- Meist nicht. Über 1GbE braucht eine 43-GB-Modelldatei ca. 6–7 Minuten, über 2,5GbE unter 3 Minuten. 10GbE lohnt sich, wenn mehrere Rechner oft große Dateien kopieren.
+- Ein NAS (Network-Attached Storage) ist Speicher im Netzwerk. Es hilft, wenn mehrere Rechner oder Personen dieselben Modelle nutzen und eine gesicherte Kopie gewünscht ist. Ein einzelner PC braucht meist keines.
+- RAID 6 speichert zwei Paritätssätze, sodass zwei beliebige Laufwerke ohne Datenverlust ausfallen können. Es braucht mindestens vier Laufwerke und kostet die Kapazität von zweien.
+- Ein einzelnes bestes gibt es nicht. Das Synology DS425+ ist ein einfacher Speicher, das QNAP TS-464 bietet PCIe und mehr RAM, TrueNAS bringt ZFS auf eigener Hardware. PromptQuorum hat diese Geräte nicht getestet.
+- Welches NAS kann ein lokales LLM selbst ausführen, ohne separaten GPU-Server?
+- Ein x86-NAS mit genug RAM, etwa Synology DS925+ (bis 32GB) oder QNAP TS-464 (bis 16GB), kann Ollama im Container mit 1B–3B-Modellen ausführen, mit 16GB oder mehr auch 7B. Die Antworten kommen langsam, da nur die CPU rechnet.
+- Ist RAID 6 ein Backup, und was kostet es?
+- Nein. Löschen, Ransomware, Diebstahl oder Feuer treffen alle Laufwerke zugleich, daher braucht es eine externe Kopie. Für 8TB nutzbar kostet ein DS425+ mit vier 4-TB-WD-Red-Pro ca. 1.630–1.780 US-$, dazu etwa Backblaze B2 für 6,95 US-$ pro TB und Monat.
+- [NAS- und NVMe-Speicher für lokale KI-Modelle im Vergleich](/de/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Technische Daten Synology DS425+](https://www.synology.com/en-us/products/DS425+) und [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [Hardware-Daten QNAP TS-464](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP: Ollama mit Container Station bereitstellen](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware: DSM 7.3 und Fremdlaufwerke](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Preise Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) und [serverseitige Verschlüsselung](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Preise Amazon S3](https://aws.amazon.com/s3/pricing/)
+- [Ollama: Modellgrößen Llama 3.3](https://ollama.com/library/llama3.3/tags)
+- Handelspreise: [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https://
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **Un NAS (stockage en réseau) garde votre bibliothèque de modèles organisée, sauvegardée et accessible depuis plusieurs machines.** Un NAS 4 baies en RAID 6 (deux disques peuvent tomber en panne) avec une sauvegarde hors site convient bien aux équipes qui partagent des modèles LLM locaux. Budget : e
+- **Un NAS (stockage en réseau) garde votre bibliothèque de modèles organisée, sauvegardée et accessible depuis plusieurs machines. Le RAID 6 (deux disques peuvent tomber en panne) avec des sauvegardes hors site automatisées est une bonne configuration pour les équipes qui partagent des modèles LLM lo
+- Un NAS peut-il exécuter un LLM local ?
+- **Meilleur budget :** Synology DS425+ 4 baies, environ 430–580 $ US sans disques, plus 4× 4 To WD Red Pro (environ 300 $ US chacun). Total : environ 1 630–1 780 $ US pour 8 To utilisables.
+- **Plus d\'options réseau :** QNAP TS-464 (deux ports 2,5GbE, emplacement PCIe pour une carte 10GbE), environ 630–650 $ US sans disques, ou TrueNAS sur votre propre matériel.
+- **Stockage des modèles :** conservez les modèles quantifiés (.gguf) sur le NAS. Un modèle 70B en Q4_K_M pèse environ 43 Go : 8 To en contiennent plus de 100.
+- **Sauvegarde :** sauvegarde quotidienne vers le cloud (Backblaze B2 = 6,95 $ US par To et par mois, environ 28 $ US par mois pour 4 To). Ou disques USB externes gardés hors ligne.
+- **Réseau :** sur le même LAN, un modèle de 43 Go se copie en 6 à 7 minutes en 1GbE et en moins de 3 minutes en 2,5GbE. Copiez-le sur un SSD local avant de l\'exécuter.
+- **Comparaison des coûts :** NAS 8 To = environ 1 630–1 780 $ US une fois, plus la sauvegarde hors site. 8 To sur AWS S3 Standard = environ 184 $ US par mois rien que pour le stockage.
+- Prix de détail ou catalogue aux États-Unis au 13 décembre 2026, hors taxes. Ils évoluent vite et diffèrent selon le pays.
+- env. 184 $ US/mois pour 8 To
+- **Petite équipe (5-10 utilisateurs) :** Synology DS425+ (4 baies, un port 2,5GbE) avec 4× 4 To : environ 1 630–1 780 $ US pour 8 To utilisables.
+- **Équipe moyenne (10-50) :** Synology DS925+ (deux ports 2,5GbE, jusqu\'à 32 Go de RAM) ou QNAP TS-464 (PCIe pour 10GbE). Un TS-464 avec quatre disques de 4 To coûte environ 1 850 $ US sans la carte 10GbE.
+- **Grande équipe (50+) :** TrueNAS (anciennement TrueNAS SCALE) sur matériel serveur, en configuration sur mesure. Le budget dépend des disques et de la redondance.
+- **Équipes avec exigences de conformité (santé, finance) :** vérifiez le contrôle d\'accès, le chiffrement et les journaux d\'audit du système choisi. TrueNAS est open source ; les systèmes Synology et QNAP sont propriétaires. Un NAS seul ne rend pas une installation conforme.
+- Un NAS peut-il exécuter seul un LLM local ?
+- Oui, avec de petits modèles. Un NAS x86 peut exécuter Ollama dans un conteneur, mais sur le processeur seul sans GPU compatible. PromptQuorum n\'a testé aucun NAS comme machine d\'inférence.
+- - **Taille du modèle :** le [guide Ollama de QNAP](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station) conseille de commencer par des modèles 1B ou 3B et demande au moins 8 Go de RAM pour 3B et 16 Go pour 7B.
+- - **Vitesse :** attendez au mieux quelques tokens par seconde. Ce même guide juge très lent un résultat de 1 à 3 tokens par seconde, signe d\'une inférence sur CPU ou d\'un manque de RAM.
+- - **Installation :** installez Container Manager (Synology) ou Container Station (QNAP), lancez l\'image ollama/ollama, publiez le port 11434 et placez les modèles sur un volume SSD si possible. TrueNAS propose une application Ollama dans son catalogue communautaire.
+- - **Sécurité :** gardez le port 11434 sur votre LAN ou derrière un VPN. Ne le redirigez pas vers internet.
+- - **Charge partagée :** les sauvegardes et autres tâches du NAS utilisent le même processeur et la même RAM.
+- Pour un usage quotidien de modèles 7B et plus, exécutez-les sur un mini PC ou une machine avec GPU qui lit les fichiers sur le NAS. Voir le [guide matériel pour LLM locaux](/fr/local-llms/local-llm-hardware-guide).
+- Sur les modèles Plus 2025 de Synology, DSM 7.3 accepte de nouveau les disques durs tiers. Consultez la liste de compatibilité avant d\'acheter, surtout pour les SSD M.2.
+- **RAID 6 (double parité) :** 4+ disques. Deux disques quelconques peuvent tomber en panne sans perte. Utilisable = 50 % avec 4 disques (4× 4 To = 8 To) ; la part augmente avec plus de disques. Recommandé pour le stockage partagé.
+-     /llama3-8b-instruct-q4.gguf
+-     /llama3.1-8b-instruct-q4.gguf
+- RAID 5 sur de grands disques. La reconstruction peut durer des heures, voire des jours, et une seconde panne pendant ce temps détruit la grappe. Utilisez le RAID 6.
+- Ouvrir le NAS ou le port d\'Ollama sur internet. Passez par un VPN pour l\'accès distant.
+- Surtout pour le stockage. Exécutez le modèle sur une machine avec GPU, car le processeur d\'un NAS est bien plus lent. De petits modèles 1B–3B sur un NAS x86 suffisent pour des tâches légères.
+- Pour une petite installation, oui. Un portable a peu de baies et généralement pas de RAID 6 : il protège moins bien la bibliothèque qu\'un NAS dédié.
+- Activez le chiffrement. Le chiffrement côté serveur (AES-256) de Backblaze B2 est facultatif, et avec SSE-B2 Backblaze gère les clés. Si le fournisseur ne doit pas pouvoir lire les fichiers, chiffrez-les avant l\'envoi.
+- Cela dépend de la taille du disque et de la charge. Écrire 4 To à environ 200 Mo/s prend déjà plus de 5 heures, et davantage en utilisation. Après une panne, le RAID 6 en supporte encore une.
+- Oui. Ce sont deux machines distinctes sur le même réseau, par exemple l\'une en stockage principal et l\'autre en seconde copie. Pour la plupart des petites équipes, un NAS plus une copie hors site suffit.
+- En général non. En 1GbE, un modèle de 43 Go prend 6 à 7 minutes, en 2,5GbE moins de 3. Le 10GbE aide si plusieurs machines copient souvent de gros fichiers.
+- Qu\'est-ce qu\'un NAS et pourquoi en faut-il un pour les LLM locaux ?
+- Un NAS (stockage en réseau) est un espace de stockage sur votre réseau. Il sert quand plusieurs machines ou personnes partagent les mêmes modèles et qu\'une copie sauvegardée est souhaitée. Un seul ordinateur n\'en a généralement pas besoin.
+- Qu\'est-ce que le RAID 6 et pourquoi le recommander pour un NAS ?
+- Le RAID 6 stocke deux jeux de parité : deux disques quelconques peuvent tomber en panne sans perte de données. Il faut au moins quatre disques et l\'on perd la capacité de deux.
+- Meilleur NAS pour LLM locaux : Synology, QNAP ou TrueNAS ?
+- Aucun n\'est le meilleur dans tous les cas. Le Synology DS425+ est un stockage simple, le QNAP TS-464 ajoute le PCIe et plus de RAM, TrueNAS apporte ZFS sur votre matériel. PromptQuorum n\'a pas testé ces appareils.
+- Quel NAS peut exécuter un LLM local sur l\'appareil, sans serveur GPU séparé ?
+- Un NAS x86 avec assez de RAM, comme le Synology DS925+ (jusqu\'à 32 Go) ou le QNAP TS-464 (jusqu\'à 16 Go), peut lancer Ollama en conteneur avec des modèles 1B–3B, et 7B avec 16 Go ou plus. Les réponses seront lentes, sur CPU.
+- Le RAID 6 est-il une sauvegarde, et combien coûte-t-il ?
+- Non. Suppression, rançongiciel, vol ou incendie touchent tous les disques : gardez une copie hors site. Pour 8 To utilisables, un DS425+ avec quatre WD Red Pro 4 To coûte environ 1 630–1 780 $ US, plus par exemple Backblaze B2 à 6,95 $ US par To et par mois.
+- [Comparatif des stockages NAS et NVMe pour modèles d\'IA locaux](/fr/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Caractéristiques du Synology DS425+](https://www.synology.com/en-us/products/DS425+) et [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [Caractéristiques matérielles du QNAP TS-464](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP : déployer Ollama avec Container Station](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware : DSM 7.3 et disques tiers](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Tarifs Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) et [chiffrement côté serveur](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Tarifs Amazon S3](https://aws.amazon.com/s3/pricing/)
+- [Ollama : tailles de Llama 3.3](https://ollama.com/library/llama3.3/tags)
+- Prix de détail : [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https:
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **NAS（ネットワーク接続ストレージ）はモデルライブラリを整理し、バックアップし、複数のマシンからアクセス可能にします。** 4ベイNASをRAID 6（ドライブ2台の故障に耐える）で組み、外部バックアップを加える構成は、ローカルLLMのモデルを共有するチームに適しています。予算：使用可能8TBで約1,630〜1,780米ドル（米国価格）。
+- **NAS（ネットワーク接続ストレージ）はモデルライブラリを整理し、バックアップし、複数のマシンからアクセス可能にします。RAID 6（ドライブ2台の故障に耐える）と自動の外部バックアップは、ローカルLLMのモデルを共有するチームに適した構成です。**
+- **予算重視：** Synology DS425+ 4ベイ、ドライブなしで約430〜580米ドル。4TB WD Red Pro 4台（1台約300米ドル）を加え、使用可能8TBで合計約1,630〜1,780米ドル。
+- **ネットワークの拡張性：** QNAP TS-464（2.5GbEポート2基、10GbEカード用PCIeスロット）はドライブなしで約630〜650米ドル。自作機にTrueNASを入れる方法もあります。
+- **モデルストレージ：** 量子化モデル（.ggufファイル）はNASに保存します。70BのQ4_K_Mは約43GBなので、8TBに100個以上入ります。
+- **バックアップ：** クラウドへ毎日バックアップ（Backblaze B2は1TBあたり月6.95米ドル、4TBで月約28米ドル）。またはオフラインで保管する外付けUSBドライブ。
+- **ネットワーク：** 同じLAN内なら43GBのモデルのコピーは1GbEで約6〜7分、2.5GbEで3分未満です。実行前にローカルSSDへコピーしてください。
+- **コスト比較：** 8TBのNASは約1,630〜1,780米ドルの初期費用と外部バックアップ費用。AWS S3 Standardの8TBは保存料だけで月約184米ドルです。
+- 価格は2026年12月13日時点の米国の小売・定価で、税別です。変動が早く、国によって異なります。
+- **小規模チーム（5〜10人）：** Synology DS425+（4ベイ、2.5GbE 1基）に4TB×4台。使用可能8TBで約1,630〜1,780米ドル。
+- **中規模チーム（10〜50名）：** Synology DS925+（2.5GbE 2基、RAM最大32GB）またはQNAP TS-464（10GbE用PCIe）。TS-464に4TB×4台で、10GbEカード別で約1,850米ドル。
+- **大規模チーム（50名以上）：** サーバーハードウェアにTrueNAS（旧TrueNAS SCALE）を入れた独自構成。予算はドライブと冗長構成で変わります。
+- **コンプライアンス要件のあるチーム（医療、金融）：** 使う機器でアクセス制御、暗号化、監査ログを確認してください。TrueNASはオープンソース、SynologyとQNAPのOSはプロプライエタリです。NASだけで準拠になるわけではありません。
+- 小さなモデルなら動きます。x86のNASはコンテナでOllamaを実行できますが、対応GPUを追加しない限りCPUのみです。PromptQuorumはNASを推論機としてテストしていません。
+- - **モデルサイズ：** [QNAPのOllamaガイド](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)は1Bか3Bから始めることを勧め、3Bには8GB以上、7Bには16GB以上のRAMを挙げています。
+- - **速度：** 毎秒数トークン程度までと考えてください。同ガイドは毎秒1〜3トークンを、CPUのみの推論やRAM不足を示す非常に遅い状態としています。
+- - **導入：** Container Manager（Synology）かContainer Station（QNAP）を入れ、ollama/ollamaイメージを起動してポート11434を公開し、可能ならモデルをSSDボリュームに置きます。TrueNASはコミュニティカタログにOllamaアプリがあります。
+- - **セキュリティ：** ポート11434はLAN内かVPN経由にし、インターネットへは転送しないでください。
+- - **負荷の共有：** バックアップなどのNAS処理は同じCPUとRAMを使います。
+- 7B以上を日常的に使うなら、NAS上のファイルを読むミニPCやGPU搭載機で実行するのが現実的です。[ローカルLLMハードウェアガイド](/ja/local-llms/local-llm-hardware-guide)を参照してください。
+- Synologyの2025年版Plusモデルは、DSM 7.3で他社製HDDを再び使えます。特にM.2 SSDは購入前に互換性リストを確認してください。
+- **RAID 6（デュアルパリティ）：** 4台以上。任意の2台が故障してもデータは失われません。4台では使用可能50%（4TB×4台で8TB）、台数が多いほど割合は上がります。共有ストレージに推奨。
+-     /llama3-8b-instruct-q4.gguf
+-     /llama3.1-8b-instruct-q4.gguf
+- 大容量ドライブでのRAID 5。再構築に何時間も、場合によっては数日かかり、その間に2台目が故障するとアレイが失われます。RAID 6を使ってください。
+- RAIDの容量不足。4TBで十分と思っても、8TBを購入する。モデルはすぐに増える。
+- NASやOllamaのポートをインターネットに公開する。外部からはVPNで接続してください。
+- 主にストレージです。NASのCPUはかなり遅いため、モデルはGPU搭載機で実行してください。x86のNASで1B〜3Bの小型モデルを軽い用途に使うことは可能です。
+- 小規模なら可能です。ただしドライブベイが少なく、通常RAID 6に対応しないため、専用NASよりモデルの保護は弱くなります。
+- 暗号化を有効にしてください。Backblaze B2のサーバー側暗号化（AES-256）は任意で、SSE-B2では鍵をBackblazeが管理します。事業者に読まれたくない場合は、アップロード前に暗号化してください。
+- ドライブ容量と負荷によります。約200MB/sで4TBを書くだけで5時間以上かかり、利用中はさらに長くなります。1台故障後でも、RAID 6はもう1台の故障に耐えます。
+- はい。同じネットワーク上の別々の機器として、主保存先と第2のバックアップ先に使えます。多くの小規模チームはNAS1台と外部コピーで十分です。
+- 通常は不要です。43GBのモデルは1GbEで約6〜7分、2.5GbEで3分未満です。複数の端末が大きなファイルを頻繁にコピーするなら10GbEが役立ちます。
+- NAS（ネットワーク接続ストレージ）はネットワーク上の保存装置です。複数の端末や人が同じモデルを使い、バックアップされた1つの保管先がほしいときに役立ちます。PC1台なら通常は不要です。
+- RAID 6とは何で、なぜNASに推奨されますか？
+- RAID 6はパリティを2組持つため、任意の2台が故障してもデータを失いません。最低4台が必要で、2台分の容量がパリティに使われます。
+- ローカルLLM向けのNASはSynology、QNAP、TrueNASのどれ？
+- 一つに決まりません。Synology DS425+はシンプルな保存用、QNAP TS-464はPCIeと多めのRAM、TrueNASは自前の機器でZFSを使えます。PromptQuorumはこれらをテストしていません。
+- GPUサーバーなしで、本体だけでローカルLLMを動かせるNASは？
+- 十分なRAMを持つx86のNAS、たとえばSynology DS925+（最大32GB）やQNAP TS-464（最大16GB）なら、コンテナのOllamaで1B〜3B、16GB以上なら7Bも動かせます。CPU処理のため応答は遅めです。
+- なりません。削除、ランサムウェア、盗難、火災は全ドライブに及ぶため、外部コピーが必要です。使用可能8TBならDS425+と4TBのWD Red Pro 4台で約1,630〜1,780米ドル、加えてBackblaze B2なら1TBあたり月6.95米ドルです。
+- [ローカルAIモデル向けNAS・NVMeストレージの比較](/ja/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Synology DS425+の仕様](https://www.synology.com/en-us/products/DS425+) と [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [QNAP TS-464のハードウェア仕様](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP：Container StationでOllamaを導入](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware：DSM 7.3と他社製ドライブ](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Backblaze B2の料金](https://www.backblaze.com/cloud-storage/pricing) と [サーバー側暗号化](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Amazon S3の料金](https://aws.amazon.com/s3/pricing/)
+- [Ollama：Llama 3.3のモデルサイズ](https://ollama.com/library/llama3.3/tags)
+- 小売価格： [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https://shopsavvy
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **NAS（网络附加存储）让你的模型库保持有序、有备份，并可在多台设备上访问。** 4盘位NAS组RAID 6（可容忍两块硬盘故障）再加一份异地备份，适合需要共享本地LLM模型的团队。预算：8TB可用容量约1,630–1,780美元（美国价格）。
+- **NAS（网络附加存储）让你的模型库保持有序、有备份，并可在多台设备上访问。对共享本地LLM模型的团队来说，RAID 6（可容忍两块硬盘故障）加自动异地备份是稳妥的配置。**
+- **预算之选：** Synology DS425+ 4盘位，不含硬盘约430–580美元，另加4块4TB WD Red Pro（每块约300美元）。8TB可用容量合计约1,630–1,780美元。
+- **网络扩展更强：** QNAP TS-464（两个2.5GbE网口，PCIe插槽可装10GbE网卡），不含硬盘约630–650美元；也可在自备硬件上运行TrueNAS。
+- **模型存储：** 将量化模型（.gguf文件）放在NAS上。70B模型的Q4_K_M版本约43GB，8TB可存100个以上。
+- **备份：** 每日备份到云端（Backblaze B2每TB每月6.95美元，4TB约每月28美元），或用离线保存的USB外置硬盘。
+- **网络：** 同一局域网内，复制43GB模型在1GbE下约6–7分钟，2.5GbE下不到3分钟。运行前先复制到本地SSD。
+- **成本对比：** 8TB NAS约一次性1,630–1,780美元，另加异地备份。AWS S3 Standard存8TB仅存储费就约每月184美元。
+- 价格为截至2026年12月13日的美国零售价或标价，不含税。价格变化快，各国不同。
+- **小型团队（5–10人）：** Synology DS425+（4盘位，一个2.5GbE网口）配4块4TB硬盘：8TB可用约1,630–1,780美元。
+- **中型团队（10–50人）：** Synology DS925+（两个2.5GbE网口，内存最高32GB）或QNAP TS-464（PCIe可装10GbE）。TS-464配四块4TB硬盘约1,850美元，不含10GbE网卡。
+- **大型团队（50人以上）：** 在服务器硬件上定制运行TrueNAS（原TrueNAS SCALE）。预算取决于硬盘和冗余方式。
+- **有合规要求的团队（医疗、金融）：** 在所选系统上核查访问控制、加密和审计日志。TrueNAS为开源，Synology和QNAP的系统为专有。仅靠NAS并不等于合规。
+- 小模型可以。x86 NAS能在容器中运行Ollama，但不加受支持的GPU就只能靠CPU。PromptQuorum未测试过任何NAS作为推理主机。
+- - **模型大小：** [QNAP的Ollama指南](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)建议从1B或3B模型起步，3B至少需8GB内存，7B需16GB。
+- - **速度：** 最多按每秒几个token估计。该指南把每秒1–3个token视为非常慢，通常说明只用CPU推理或内存不足。
+- - **安装：** 安装Container Manager（Synology）或Container Station（QNAP），运行ollama/ollama镜像，发布11434端口，尽量把模型放在SSD卷上。TrueNAS的社区应用目录中有Ollama应用。
+- - **安全：** 11434端口只留在局域网内或走VPN，不要转发到互联网。
+- - **资源共享：** 备份等NAS任务与推理共用CPU和内存。
+- 若日常使用7B及以上模型，建议在读取NAS文件的迷你主机或GPU电脑上运行。参见[本地LLM硬件指南](/zh/local-llms/local-llm-hardware-guide)。
+- 在Synology 2025款Plus机型上，DSM 7.3已重新支持第三方机械硬盘。购买前请查兼容列表，尤其是M.2 SSD。
+- **RAID 6（双奇偶校验）：** 4块以上。任意两块硬盘故障不丢数据。4块盘时可用50%（4× 4TB = 8TB可用），盘越多比例越高。推荐用于共享存储。
+-     /llama3-8b-instruct-q4.gguf
+-     /llama3.1-8b-instruct-q4.gguf
+- 在大容量硬盘上使用RAID 5。重建可能需要很多小时甚至数天，期间第二块盘故障会导致阵列丢失。请用RAID 6。
+- 把NAS或Ollama端口暴露到互联网。远程访问请用VPN。
+- 主要用于存储。NAS的CPU慢很多，模型应在带GPU的电脑上运行。x86 NAS跑1B–3B小模型处理轻量任务是可行的。
+- 小规模可以。但笔记本盘位少，通常没有RAID 6，保护模型库不如专用NAS。
+- 请开启加密。Backblaze B2的服务器端加密（AES-256）是可选的，SSE-B2的密钥由Backblaze管理。若不希望服务商能读取文件，请在上传前自行加密。
+- 取决于硬盘容量和负载。以约200MB/s写满4TB就要5小时以上，使用中重建更久。一块盘故障后，RAID 6仍能再承受一块。
+- 可以。它们是同一网络中的两台独立设备，例如一台做主存储、一台做第二份备份。多数小团队一台NAS加一份异地副本就够了。
+- 通常不需要。43GB模型文件经1GbE约6–7分钟，经2.5GbE不到3分钟。多台设备频繁复制大文件时10GbE才有帮助。
+- NAS（网络附加存储）是网络上的存储设备。当多台设备或多人共享同一批模型、希望有一份可备份的副本时很有用。单台电脑通常不需要。
+- RAID 6保存两组校验数据，任意两块硬盘故障都不丢数据。至少需要四块盘，并占用两块盘的容量。
+- 本地LLM选Synology、QNAP还是TrueNAS？
+- 没有唯一最佳。Synology DS425+是简单的存储盒，QNAP TS-464多了PCIe和更大内存，TrueNAS让你在自己的硬件上用ZFS。PromptQuorum未测试过这些设备。
+- 哪种NAS能不靠独立GPU服务器、在本机运行本地LLM？
+- 内存足够的x86 NAS，如Synology DS925+（最高32GB）或QNAP TS-464（最高16GB），可在容器中用Ollama运行1B–3B模型，16GB以上可运行7B。仅用CPU，回答较慢。
+- 不算。误删、勒索软件、盗窃或火灾会同时影响所有硬盘，需要异地副本。8TB可用容量用DS425+加四块4TB WD Red Pro约1,630–1,780美元，另加如Backblaze B2每TB每月6.95美元的备份。
+- [本地AI模型的NAS与NVMe存储对比](/zh/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Synology DS425+规格](https://www.synology.com/en-us/products/DS425+) 和 [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [QNAP TS-464硬件规格](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP：用Container Station部署Ollama](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware：DSM 7.3与第三方硬盘](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Backblaze B2定价](https://www.backblaze.com/cloud-storage/pricing) 和 [服务器端加密](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Amazon S3定价](https://aws.amazon.com/s3/pricing/)
+- [Ollama：Llama 3.3模型大小](https://ollama.com/library/llama3.3/tags)
+- 零售价格： [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https://shopsavvy
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **Um NAS (armazenamento conectado à rede) mantém sua biblioteca de modelos organizada, com backup e acessível de várias máquinas.** Um NAS de 4 baias em RAID 6 (dois discos podem falhar) com um backup externo é uma boa configuração para equipes que compartilham modelos LLM locais. Orçamento: cerca d
+- **Um NAS (armazenamento conectado à rede) mantém sua biblioteca de modelos organizada, com backup e acessível de várias máquinas. O RAID 6 (dois discos podem falhar) com backups externos automatizados é uma boa configuração para equipes que compartilham modelos LLM locais.**
+- Um NAS roda um LLM local sozinho?
+- **Melhor custo:** Synology DS425+ de 4 baias, cerca de US$ 430–580 sem discos, mais 4× 4TB WD Red Pro (cerca de US$ 300 cada). Total: cerca de US$ 1.630–1.780 para 8TB úteis.
+- **Mais opções de rede:** QNAP TS-464 (duas portas 2,5GbE e slot PCIe para placa 10GbE), cerca de US$ 630–650 sem discos, ou TrueNAS no seu próprio hardware.
+- **Armazenamento de modelos:** guarde os modelos quantizados (arquivos .gguf) no NAS. Um modelo 70B em Q4_K_M tem cerca de 43GB, então 8TB guardam mais de 100.
+- **Backup:** backup diário na nuvem (Backblaze B2 = US$ 6,95 por TB por mês, cerca de US$ 28 por mês para 4TB). Ou discos USB externos mantidos offline.
+- **Rede:** na mesma LAN, um modelo de 43GB é copiado em cerca de 6–7 minutos por 1GbE e em menos de 3 minutos por 2,5GbE. Copie-o para um SSD local antes de executar.
+- **Comparação de custos:** NAS de 8TB = cerca de US$ 1.630–1.780 uma vez, mais o backup externo. 8TB no AWS S3 Standard = cerca de US$ 184 por mês só de armazenamento.
+- Preços de varejo ou de tabela nos EUA em 13 de dezembro de 2026, sem impostos. Mudam rápido e variam no Brasil e em outros países.
+- Uma só máquina, acesso rápido
+- Equipe, acesso compartilhado
+- cerca de US$ 184/mês por 8TB
+- **Desenvolvedor solo (1-5 máquinas):** dispense o NAS. Use SSD local + backup em USB externo.
+- **Equipe pequena (5-10 usuários):** Synology DS425+ (4 baias, uma porta 2,5GbE) com 4× 4TB: cerca de US$ 1.630–1.780 para 8TB úteis.
+- **Equipe média (10-50):** Synology DS925+ (duas portas 2,5GbE, até 32GB de RAM) ou QNAP TS-464 (slot PCIe para 10GbE). Um TS-464 com quatro discos de 4TB custa cerca de US$ 1.850 sem a placa 10GbE.
+- **Equipe grande (50+):** TrueNAS (antes TrueNAS SCALE) em hardware de servidor, montado sob medida. O orçamento depende dos discos e da redundância.
+- **Equipes com exigências de conformidade (saúde, finanças):** verifique controle de acesso, criptografia e logs de auditoria no sistema escolhido. O TrueNAS é de código aberto; os sistemas da Synology e da QNAP são proprietários. Um NAS sozinho não garante conformidade com a LGPD.
+- Um NAS consegue rodar um LLM local sozinho?
+- Sim, com modelos pequenos. Um NAS x86 pode rodar o Ollama em um contêiner, mas só na CPU se não houver uma GPU compatível. A PromptQuorum não testou nenhum NAS como máquina de inferência.
+- - **Tamanho do modelo:** o [guia de Ollama da QNAP](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station) aconselha começar com modelos 1B ou 3B e pede ao menos 8GB de RAM para 3B e 16GB para 7B.
+- - **Velocidade:** espere no máximo poucos tokens por segundo. O mesmo guia trata 1–3 tokens por segundo como resultado muito lento, sinal de inferência só na CPU ou de pouca RAM.
+- - **Instalação:** instale o Container Manager (Synology) ou o Container Station (QNAP), rode a imagem ollama/ollama, publique a porta 11434 e, se puder, guarde os modelos em um volume SSD. O TrueNAS lista um app do Ollama no catálogo da comunidade.
+- - **Segurança:** mantenha a porta 11434 na LAN ou atrás de uma VPN. Não a redirecione para a internet.
+- - **Carga compartilhada:** backups e outras tarefas do NAS usam a mesma CPU e RAM.
+- Para uso diário de modelos 7B ou maiores, rode-os em um mini PC ou máquina com GPU que leia os arquivos do NAS. Veja o [guia de hardware para LLM local](/pt/local-llms/local-llm-hardware-guide).
+- Nos modelos Plus 2025 da Synology, o DSM 7.3 voltou a aceitar discos rígidos de terceiros. Confira a lista de compatibilidade antes de comprar, sobretudo para SSDs M.2.
+- **RAID 6 (paridade dupla):** 4+ discos. Quaisquer 2 podem falhar sem perda de dados. Útil = 50% com 4 discos (4× 4TB = 8TB); com mais discos a proporção sobe. Recomendado para armazenamento compartilhado.
+-     /llama3-8b-instruct-q4.gguf
+-     /llama3.1-8b-instruct-q4.gguf
+- RAID 5 com discos grandes. A reconstrução pode levar muitas horas ou dias, e uma segunda falha nesse período destrói o conjunto. Use RAID 6.
+- Abrir o NAS ou a porta do Ollama para a internet. Use VPN para acesso remoto.
+- Principalmente para armazenamento. Rode o modelo em uma máquina com GPU, pois a CPU de um NAS é bem mais lenta. Modelos pequenos de 1B–3B em um NAS x86 servem para tarefas leves.
+- Para um arranjo pequeno, sim. Um notebook tem poucas baias e em geral não oferece RAID 6, protegendo pior a biblioteca que um NAS dedicado.
+- O backup na nuvem (Backblaze) é seguro para arquivos de modelo?
+- Ative a criptografia. A criptografia no servidor (AES-256) do Backblaze B2 é opcional, e no SSE-B2 as chaves são geridas pela Backblaze. Se o provedor não puder ler os arquivos, criptografe antes de enviar.
+- Quanto tempo leva a reconstrução de RAID 6?
+- Depende do tamanho do disco e da carga. Só gravar 4TB a cerca de 200MB/s já passa de 5 horas, e em uso demora mais. Após uma falha, o RAID 6 ainda aguenta outra.
+- Sim. São equipamentos separados na mesma rede, por exemplo um como armazenamento principal e outro como segunda cópia. Para a maioria das equipes pequenas, um NAS mais uma cópia externa basta.
+- Preciso de rede de 10Gbps para o NAS?
+- Em geral não. Por 1GbE um modelo de 43GB leva cerca de 6–7 minutos, por 2,5GbE menos de 3. O 10GbE ajuda se várias máquinas copiam arquivos grandes com frequência.
+- O que é um NAS e por que preciso de um para LLMs locais?
+- Um NAS é armazenamento na sua rede. Ajuda quando várias máquinas ou pessoas compartilham os mesmos modelos e você quer uma cópia com backup. Um único computador normalmente não precisa.
+- O RAID 6 guarda dois conjuntos de paridade, então quaisquer dois discos podem falhar sem perda. Precisa de pelo menos quatro discos e usa a capacidade de dois.
+- Não há um único melhor. O Synology DS425+ é um armazenamento simples, o QNAP TS-464 adiciona PCIe e mais RAM, e o TrueNAS traz ZFS ao seu próprio hardware. A PromptQuorum não testou esses aparelhos.
+- Qual NAS roda um LLM local no próprio aparelho, sem servidor com GPU separado?
+- Um NAS x86 com RAM suficiente, como o Synology DS925+ (até 32GB) ou o QNAP TS-464 (até 16GB), roda o Ollama em contêiner com modelos 1B–3B, e 7B com 16GB ou mais. As respostas são lentas, só na CPU.
+- RAID 6 é backup? E quanto custa?
+- Não. Exclusão, ransomware, roubo ou incêndio atingem todos os discos, então mantenha uma cópia externa. Para 8TB úteis, um DS425+ com quatro WD Red Pro de 4TB custa cerca de US$ 1.630–1.780, mais backup como o Backblaze B2 a US$ 6,95 por TB por mês.
+- [Comparativo de armazenamento NAS e NVMe para modelos de IA local](/pt/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Especificações do Synology DS425+](https://www.synology.com/en-us/products/DS425+) e [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [Especificações de hardware do QNAP TS-464](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP: implantar o Ollama com Container Station](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware: DSM 7.3 e discos de terceiros](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Preços do Backblaze B2](https://www.backblaze.com/cloud-storage/pricing) e [criptografia no servidor](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Preços do Amazon S3](https://aws.amazon.com/s3/pricing/)
+- [Ollama: tamanhos do Llama 3.3](https://ollama.com/library/llama3.3/tags)
+- Preços de loja: [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https:/
+- https://www.amazon.com/s?k=QNAP+TS-464
+- **NAS(네트워크 결합 스토리지)는 모델 라이브러리를 체계적으로 구성하고, 백업하며, 여러 머신에서 접근할 수 있게 해 줍니다.** 4베이 NAS를 RAID 6(드라이브 2개 장애 허용)으로 구성하고 외부 백업을 더하면 로컬 LLM 모델을 공유하는 팀에 적합합니다. 예산: 사용 가능 8TB 기준 약 1,630~1,780달러(미국 가격).
+- **NAS(네트워크 결합 스토리지)는 모델 라이브러리를 체계적으로 구성하고, 백업하며, 여러 머신에서 접근할 수 있게 해 줍니다. RAID 6(드라이브 2개 장애 허용)과 자동 외부 백업은 로컬 LLM 모델을 공유하는 팀에 좋은 구성입니다.**
+- **최고의 예산형:** Synology DS425+ 4베이, 드라이브 제외 약 430~580달러에 4TB WD Red Pro 4개(개당 약 300달러)를 더합니다. 사용 가능 8TB에 총 약 1,630~1,780달러입니다.
+- **네트워크 확장성:** QNAP TS-464(2.5GbE 포트 2개, 10GbE 카드용 PCIe 슬롯)는 드라이브 제외 약 630~650달러이며, 직접 구성한 하드웨어에 TrueNAS를 설치할 수도 있습니다.
+- **모델 스토리지:** 양자화 모델(.gguf 파일)을 NAS에 보관하십시오. 70B 모델의 Q4_K_M은 약 43GB이므로 8TB에 100개 넘게 저장할 수 있습니다.
+- **백업:** 클라우드에 매일 백업합니다(Backblaze B2는 TB당 월 6.95달러, 4TB는 월 약 28달러). 또는 오프라인으로 보관하는 외장 USB 드라이브를 사용합니다.
+- **네트워크:** 같은 LAN에서 43GB 모델 복사는 1GbE에서 약 6~7분, 2.5GbE에서 3분 미만입니다. 실행 전에 로컬 SSD로 복사하십시오.
+- **비용 비교:** 8TB NAS는 일회성 약 1,630~1,780달러와 외부 백업 비용이 듭니다. AWS S3 Standard의 8TB는 저장 비용만 월 약 184달러입니다.
+- 가격은 2026년 12월 13일 기준 미국 소매가 또는 정가이며 세금 별도입니다. 변동이 빠르고 국가마다 다릅니다.
+- **소규모 팀(사용자 5~10명):** Synology DS425+(4베이, 2.5GbE 포트 1개)에 4TB 4개: 사용 가능 8TB에 약 1,630~1,780달러.
+- **중간 규모 팀(10~50명):** Synology DS925+(2.5GbE 포트 2개, RAM 최대 32GB) 또는 QNAP TS-464(10GbE용 PCIe). TS-464에 4TB 4개를 넣으면 10GbE 카드 제외 약 1,850달러입니다.
+- **대규모 팀(50명 이상):** 서버 하드웨어에 TrueNAS(구 TrueNAS SCALE)를 맞춤 구성합니다. 예산은 드라이브와 이중화 방식에 따라 다릅니다.
+- **컴플라이언스 요구가 있는 팀(의료, 금융):** 선택한 시스템의 접근 제어, 암호화, 감사 로그를 확인하십시오. TrueNAS는 오픈소스이고 Synology와 QNAP 시스템은 독점 소프트웨어입니다. NAS만으로 규정 준수가 되지는 않습니다.
+- NAS만으로 로컬 LLM을 실행할 수 있습니까?
+- 작은 모델은 가능합니다. x86 NAS는 컨테이너에서 Ollama를 실행할 수 있지만 지원 GPU를 추가하지 않으면 CPU만 사용합니다. PromptQuorum은 NAS를 추론 장비로 테스트하지 않았습니다.
+- - **모델 크기:** [QNAP의 Ollama 가이드](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)는 1B 또는 3B 모델부터 시작하라고 하며, 3B에는 8GB 이상, 7B에는 16GB의 RAM을 요구합니다.
+- - **속도:** 초당 몇 토큰 수준을 예상하십시오. 같은 가이드는 초당 1~3토큰을 CPU 전용 추론이나 RAM 부족을 뜻하는 매우 느린 상태로 봅니다.
+- - **설치:** Container Manager(Synology) 또는 Container Station(QNAP)을 설치하고 ollama/ollama 이미지를 실행한 뒤 11434 포트를 게시합니다. 가능하면 모델을 SSD 볼륨에 둡니다. TrueNAS 커뮤니티 카탈로그에는 Ollama 앱이 있습니다.
+- - **보안:** 11434 포트는 LAN 안이나 VPN 뒤에 두고 인터넷으로 전달하지 마십시오.
+- - **자원 공유:** 백업 등 NAS 작업이 같은 CPU와 RAM을 사용합니다.
+- 7B 이상 모델을 매일 쓴다면 NAS의 파일을 읽는 미니 PC나 GPU 장비에서 실행하는 것이 좋습니다. [로컬 LLM 하드웨어 가이드](/ko/local-llms/local-llm-hardware-guide)를 참고하십시오.
+- Synology 2025년형 Plus 모델은 DSM 7.3부터 타사 하드 드라이브를 다시 지원합니다. 구매 전, 특히 M.2 SSD는 호환 목록을 확인하십시오.
+- **RAID 6(이중 패리티):** 드라이브 4개 이상. 임의의 2개가 고장 나도 데이터가 유지됩니다. 4개 구성에서 사용 가능 50%(4× 4TB = 8TB)이며 드라이브가 많을수록 비율이 높아집니다. 공유 스토리지에 권장합니다.
+-     /llama3-8b-instruct-q4.gguf
+-     /llama3.1-8b-instruct-q4.gguf
+- 대용량 드라이브에 RAID 5 사용. 재구성에 여러 시간에서 며칠이 걸릴 수 있고, 그사이 두 번째 장애가 나면 배열이 손실됩니다. RAID 6을 사용하십시오.
+- NAS나 Ollama 포트를 인터넷에 공개하는 것. 원격 접속에는 VPN을 사용하십시오.
+- 주로 스토리지입니다. NAS의 CPU는 훨씬 느리므로 모델은 GPU가 있는 장비에서 실행하십시오. x86 NAS에서 1B~3B 소형 모델로 가벼운 작업은 가능합니다.
+- 소규모라면 가능합니다. 다만 노트북은 드라이브 베이가 적고 보통 RAID 6이 없어 전용 NAS보다 라이브러리 보호가 약합니다.
+- 암호화를 켜십시오. Backblaze B2의 서버 측 암호화(AES-256)는 선택 사항이며 SSE-B2에서는 Backblaze가 키를 관리합니다. 제공업체가 읽을 수 없어야 한다면 업로드 전에 직접 암호화하십시오.
+- 드라이브 용량과 부하에 따라 다릅니다. 약 200MB/s로 4TB를 쓰는 데만 5시간 넘게 걸리고 사용 중에는 더 걸립니다. 드라이브 1개가 고장 난 뒤에도 RAID 6은 추가 장애 1개를 견딥니다.
+- 사용할 수 있습니다. 같은 네트워크의 별도 장비로, 예를 들어 하나는 주 저장소, 하나는 두 번째 백업으로 씁니다. 대부분의 소규모 팀은 NAS 1대와 외부 사본으로 충분합니다.
+- 대개 필요 없습니다. 43GB 모델은 1GbE에서 약 6~7분, 2.5GbE에서 3분 미만입니다. 여러 장비가 큰 파일을 자주 복사한다면 10GbE가 도움이 됩니다.
+- NAS는 네트워크에 연결된 저장 장치입니다. 여러 장비나 사람이 같은 모델을 쓰고 백업된 사본 하나를 원할 때 유용합니다. 컴퓨터 한 대라면 보통 필요하지 않습니다.
+- RAID 6은 패리티 두 세트를 저장하므로 임의의 두 드라이브가 고장 나도 데이터가 유지됩니다. 최소 4개가 필요하며 2개 분량의 용량을 사용합니다.
+- 하나로 정해지지 않습니다. Synology DS425+는 단순한 저장용, QNAP TS-464는 PCIe와 더 많은 RAM, TrueNAS는 직접 구성한 하드웨어의 ZFS를 제공합니다. PromptQuorum은 이 장비들을 테스트하지 않았습니다.
+- 별도 GPU 서버 없이 장비 자체에서 로컬 LLM을 실행할 수 있는 NAS는 무엇입니까?
+- RAM이 충분한 x86 NAS, 예를 들어 Synology DS925+(최대 32GB)나 QNAP TS-464(최대 16GB)는 컨테이너의 Ollama로 1B~3B 모델을, 16GB 이상이면 7B도 실행할 수 있습니다. CPU만 쓰므로 응답은 느립니다.
+- RAID 6은 백업입니까? 비용은 얼마입니까?
+- 아닙니다. 삭제, 랜섬웨어, 도난, 화재는 모든 드라이브에 영향을 주므로 외부 사본이 필요합니다. 사용 가능 8TB는 DS425+와 4TB WD Red Pro 4개로 약 1,630~1,780달러이며, Backblaze B2 같은 백업은 TB당 월 6.95달러가 추가됩니다.
+- [로컬 AI 모델용 NAS·NVMe 스토리지 비교](/ko/power-local-llm/best-nas-storage-local-ai-models-2026)
+- [Synology DS425+ 사양](https://www.synology.com/en-us/products/DS425+) 및 [DS925+](https://www.synology.com/en-us/products/DS925+)
+- [QNAP TS-464 하드웨어 사양](https://www.qnap.com/en-us/product/ts-464/specs/hardware)
+- [QNAP: Container Station으로 Ollama 배포](https://www.qnap.com/en/how-to/tutorial/article/how-to-deploy-ollama-on-the-qnap-nas-using-container-station)
+- [Tom\'s Hardware: DSM 7.3과 타사 드라이브](https://www.tomshardware.com/pc-components/nas/synology-walks-back-controversial-compatibility-policy-for-2025-nas-units-third-party-hdd-and-ssd-support-returns-with-diskstation-manager-7-3-update)
+- [Backblaze B2 요금](https://www.backblaze.com/cloud-storage/pricing) 및 [서버 측 암호화](https://www.backblaze.com/docs/cloud-storage-server-side-encryption)
+- [Amazon S3 요금](https://aws.amazon.com/s3/pricing/)
+- [Ollama: Llama 3.3 모델 크기](https://ollama.com/library/llama3.3/tags)
+- 소매 가격: [DS425+](https://www.newegg.com/p/22-108-849), [TS-464](https://computingforgeeks.com/best-4-bay-nas/), [WD Red Pro 4TB](https://pangoly.com/en/price-history/western-digital-wd-red-pro-4tb-nas), [990 PRO 2TB](https://games.gg/news/samsung-990-pro-2tb-amazon-price/), [USB 4TB](https://shopsavv
