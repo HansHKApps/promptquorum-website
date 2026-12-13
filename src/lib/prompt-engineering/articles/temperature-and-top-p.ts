@@ -14,15 +14,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
     en: {
       freshness_tier: 'semi_annual',
       next_refresh_due: '2027-03-01',
-      last_full_refresh: '2026-10-19',
-      current_models_mentioned: ['GPT-6.2 Astra', 'GPT-6.2 Sol', 'GPT-6 Luna', 'Claude Opus 5.5', 'Claude Sonnet 5.5', 'Gemini 4 Argon'],
+      last_full_refresh: '2026-12-13',
+      current_models_mentioned: ['GPT-6.3 Astra', 'GPT-6.2 Sol', 'GPT-6 Luna', 'Claude Opus 5.5', 'Claude Sonnet 5.5', 'Gemini 4 Carbon'],
       theme: 'Fundamentals',
       designSkin: 'hub',
       heroImage: '/images/temperature-and-top-p-overview-hero-en.webp',
       title: 'Temperature and Top-P: Control AI Creativity',
       intro: 'Temperature and top-p control how adventurous or conservative an AI\'s word choices are. By tuning these settings, you trade off creativity versus reliability—higher values produce surprising, varied outputs; lower values produce safe, predictable ones.',
       publishDate: '2026-03-22',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-13',
       seoTitle: 'Temperature & Top-P 2026: Tune AI Creativity and Accuracy',
       metaDescription: 'Temperature 0–2, Top-P 0.1–1.0: set AI randomness for code, summaries and brainstorming — plus which frontier models now refuse a custom temperature.',
       readTime: '10 min read',
@@ -33,19 +33,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         headline: 'Temperature and Top-P: Control AI Creativity',
-        description: 'Learn how temperature and top-p control AI randomness. Practical settings for coding, summaries, brainstorming, and balancing creativity with reliability across GPT-6.2 Astra, Claude, Gemini.',
+        description: 'Learn how temperature and top-p control AI randomness. Practical settings for coding, summaries, brainstorming, and balancing creativity with reliability across GPT-6.3 Astra, Claude, Gemini.',
         datePublished: '2026-03-22',
-        dateModified: '2026-10-19',
+        dateModified: '2026-12-13',
         url: 'https://www.promptquorum.com/prompt-engineering/temperature-and-top-p-control-ai-creativity',
         inLanguage: 'en',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
         image: buildOgImageObject(OG_SLUG, 'en'),
-        keywords: ['temperature', 'top-p', 'nucleus sampling', 'AI randomness', 'LLM settings', 'creativity', 'GPT-6.2 Astra', 'Claude', 'Gemini', 'prompt tuning'],
+        keywords: ['temperature', 'top-p', 'nucleus sampling', 'AI randomness', 'LLM settings', 'creativity', 'GPT-6.3 Astra', 'Claude', 'Gemini', 'prompt tuning'],
         mentions: [
-          { '@type': 'SoftwareApplication', name: 'GPT-6.2 Astra' },
+          { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra' },
           { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5' },
-          { '@type': 'SoftwareApplication', name: 'Gemini 4 Argon' },
+          { '@type': 'SoftwareApplication', name: 'Gemini 4 Carbon' },
           { '@type': 'SoftwareApplication', name: 'PromptQuorum' },
         ],
         'proficiencyLevel': 'Intermediate',
@@ -82,7 +82,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Most users should tune one and keep the other at default.** Adjusting both at once makes it impossible to know which setting helped.',
             '**Prompt design still matters more than slider settings.** Fix vague instructions first, then adjust parameters if needed.',
             '**Different use cases need different settings:** code demands low temperature, brainstorming rewards higher values.',
-            '**Check that the knob still exists before you tune it:** Anthropic’s current Claude models and OpenAI’s reasoning models reject any non-default temperature or top-p with an error.',
+            '**Check that the knob still works before you tune it:** current Claude models and OpenAI’s reasoning models return an error for non-default values, and Gemini 3.6 and newer ignore them.',
           ],
         },
 
@@ -120,29 +120,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         toppBehavior: {
-          content: '**Top-p effects:** Low (0.1–0.3) creates very narrow option sets and highly conservative output. Medium (0.5–0.7) balances diversity with stability. High (0.8–1.0) broadens option set and encourages creativity, similar to high temperature. **Important:** Many providers link or cap these settings. OpenAI\'s GPT models often ignore top-p if temperature is explicitly set. On Anthropic’s current models, both parameters are locked at their defaults entirely (see below). Always check your provider\'s documentation—the same numbers don\'t mean the same thing across all models.',
+          content: '**Top-p effects:** Low (0.1–0.3) creates very narrow option sets and highly conservative output. Medium (0.5–0.7) balances diversity with stability. High (0.8–1.0) broadens option set and encourages creativity, similar to high temperature. **Important:** providers treat these settings differently. OpenAI’s API reference recommends altering temperature or top_p, not both, and current Claude models lock both at their defaults (see below). The same numbers do not mean the same thing across models.',
         },
 
 
         providerLimits: {
           title: 'Not Every Model Still Accepts a Temperature Value',
           snippets: [
-            { type: 'in-one-sentence', text: 'Several frontier models now reject any non-default temperature or top-p with an error, so confirm the parameter still exists before you tune it.' },
-            { type: 'in-plain-terms', text: 'On some of the newest models the sliders are simply gone. If your request fails, the setting was refused — not ignored.' },
+            { type: 'in-one-sentence', text: 'Several current models reject or ignore custom temperature and top-p values, so confirm the parameter still works before you tune it.' },
+            { type: 'in-plain-terms', text: 'On some of the newest models the sliders no longer do anything: some return an error, others silently drop the value.' },
           ],
           content: [
-            '**A growing number of frontier models no longer accept a temperature or top-p value at all — they return an error instead of an adjusted output.** Reasoning-mode models build their answer over several internal rounds of drafting and checking, and providers lock the sampling parameters so that process stays calibrated. Check whether the knob still exists on the model you are calling before you spend time tuning it.',
-            '**Anthropic:** on Claude Opus 5.5 and Claude Sonnet 5.5 (and on Claude Opus 4.7 and 4.8), a non-default temperature, top_p or top_k returns a 400 error on every request — not only when thinking is switched on. On older Claude models the restriction applies only while thinking is active, where top_p is accepted between 0.95 and 1.0.',
-            '**OpenAI:** OpenAI\'s GPT-6 guide says to remove temperature, top_p and top_logprobs whenever reasoning effort is not "none". GPT-6.2 Astra and GPT-6.2 Sol do not support "none", so for them the advice applies to every request; GPT-6 Luna does support "none". Earlier GPT-5-family reasoning models refused non-default values with "Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported."',
-            '**Google:** Gemini still exposes temperature and topP through generationConfig, so the ranges in this guide apply to Gemini models directly.',
-            '**Local models:** Ollama, LM Studio and llama.cpp expose both parameters on every model, with no provider-side lock. If you want to feel the difference between 0.2 and 0.9 on the same prompt, a [local model](https://www.promptquorum.com/local-llms) is the cheapest place to test it.',
-            'When the parameters are locked, you steer with the prompt instead: ask for one canonical answer in an exact output format where you would have lowered temperature, and ask explicitly for several distinct alternatives where you would have raised it. Where the provider offers a reasoning-effort control, that is the setting that has replaced temperature.',
+            '**A growing number of models no longer act on a temperature or top-p value: some return an error, others ignore it.** Check what the model you are calling does with the parameter before you spend time tuning it.',
+            '**Anthropic:** on current Claude models, including Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 and Fable 5.2 (and on Opus 4.7 and 4.8), a non-default temperature, top_p or top_k returns a 400 error on every request. Their top_p default is 0.99, and sending temperature and top_p together fails even at the defaults. From API version 2026-10-21, sending any of the three at any value returns a 400 error on every model. On older models with earlier API versions, the restriction applies only while thinking is on (top_p is then accepted between 0.95 and 1.0).',
+            '**OpenAI:** OpenAI’s GPT-6 Astra guide says to remove temperature, top_p and top_logprobs whenever reasoning effort is not "none". GPT-6.3 Astra and GPT-6.2 Sol do not support "none", so for them the advice applies to every request; GPT-6 Luna does support "none". Earlier GPT-5-family reasoning models refused non-default values with "Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported."',
+            '**Google:** Google’s docs say Gemini 4 and Gemini 3.6 or newer models ignore custom temperature, top_p and top_k values, return deprecation warning headers, and advise removing these parameters. The ranges in this guide do not steer those models.',
+            '**Local models:** Ollama, LM Studio and llama.cpp let you set both parameters, with no provider-side lock. Ollama’s Modelfile defaults are temperature 0.8, top_p 0.9 and top_k 40. To feel the difference between 0.2 and 0.9 on the same prompt, run a [local model](https://www.promptquorum.com/local-llms).',
+            'When the parameters are locked or ignored, you steer with the prompt instead: ask for one canonical answer in an exact output format where you would have lowered temperature, and ask explicitly for several distinct alternatives where you would have raised it. Where the provider offers a reasoning-effort control, use that to set how much the model works on a request.',
           ],
           callouts: [
             {
               type: 'warning',
-              label: 'A refusal is not a no-op',
-              text: 'A rejected request is easy to misread as "the setting had no effect". A 400 error means the parameter was refused, so the run never happened at the value you chose.'
+              label: 'An error and a silent ignore look different',
+              text: 'A 400 error means the run never happened at your value. A silent ignore is harder to spot: the request succeeds, but your setting had no effect. Check the model’s documentation and the response headers.'
             }
           ],
         },
@@ -164,7 +164,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         useCases: {
           title: 'Recommended Settings by Use Case',
           items: [
-            '**Coding, refactoring, bug fixing:** Temperature 0.1–0.3, top-p 0.95. Syntax must be correct, creativity gets in the way. Lower settings prevent hallucinated function names or logic errors.',
+            '**Coding, refactoring, bug fixing:** Temperature 0.1–0.3, top-p 0.95. Syntax must be correct, creativity gets in the way. Lower settings reduce random variation, but they do not rule out invented function names or logic errors.',
             '**Summaries and explanations:** Temperature 0.4–0.6, top-p 0.9. You want clarity and consistency, but some variation in phrasing is fine. Low temperature can make summaries mechanical.',
             '**Brainstorming ideas, marketing copy, creative variations:** Temperature 0.7–1.0, top-p 1.0. Higher settings encourage unexpected combinations and novel phrasings. You\'ll need to filter more outputs, but you\'ll get wilder ideas.',
             '**Data extraction and structured output:** Temperature 0.0–0.2, top-p 0.95. Format must be exact. Higher randomness invites parsing errors and missing fields.',
@@ -209,7 +209,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'How PromptQuorum Helps You Tune Temperature and Top-P',
           content: [
             'Normally, testing temperature and top-p settings means running the same prompt many times across multiple models, manually logging outputs, and comparing—time-consuming and hard to track. PromptQuorum streamlines this workflow.',
-            '**Multi-model comparisons:** Send one prompt at different temperature/top-p settings across the 25+ models that accept them (Gemini models, GPT-6 Luna with reasoning effort set to "none", Mistral, local Ollama models) in a single dispatch. See instantly which model stays stable at higher temperature and which one gives the best creative output at your target setting.',
+            '**Multi-model comparisons:** Send one prompt to several models in a single dispatch, with your temperature and top-p settings on the models that accept them (for example GPT-6 Luna with reasoning effort "none", Mistral and local Ollama models). See which model stays stable at a higher temperature and which gives the best creative output at your target setting.',
             '**Framework-based structure:** PromptQuorum\'s frameworks ensure your instructions, format, and constraints are well-structured before you touch any sliders. This isolates the effect of temperature/top-p from other variables—you\'re not mixing a bad prompt with parameter tuning.',
             '**Consensus and scoring:** View all outputs side-by-side with Quorum analysis that scores hallucination risk, style consistency, and relevance. Pick the model + settings combination that best fits your task\'s creativity-reliability tradeoff.',
             '**Automatic temperature recommendations:** PromptQuorum analyzes your task description and prompt structure, then suggests optimal temperature ranges based on your use case (coding, summarisation, brainstorming, etc.). Available both in the app and Chrome extension, PromptQuorum proposes temperature values beyond the standard defaults, tailored to your specific task and the models you\'re using. Instead of guessing "should I use 0.2 or 0.7?", the tool recommends concrete values based on task analysis—helping you skip manual trial-and-error.',
@@ -224,10 +224,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
         recipeSafe: {
           items: [
-            '**Safe Factual Mode:** Temperature 0.2, top-p 0.95 | Best for Q&A, summaries, data extraction, fact-based tasks | Output: Reliable, consistent, minimal hallucination',
+            '**Safe Factual Mode:** Temperature 0.2, top-p 0.95 | Best for Q&A, summaries, data extraction, fact-based tasks | Output: Reliable, consistent, less variation',
             '**Default Balanced Mode:** Temperature 0.5, top-p 0.9 | Best for most general tasks, explanations, general writing | Output: Natural, stable, but with some variation',
             '**Creative Brainstorming Mode:** Temperature 0.8, top-p 1.0 | Best for ideation, marketing copy, storytelling, variations | Output: Diverse, surprising, lots of options to filter',
-            '**Short-Answer Mode:** Temperature 0.3, top-p 0.95 (pairs with [Fundamentals: Faster AI Answers: How to Prompt for Speed]) | Best for direct responses, quick decisions, concise output | Output: Fast, direct, minimal elaboration',
+            '**Short-Answer Mode:** Temperature 0.3, top-p 0.95 (pairs with [Fundamentals: Faster AI Answers: How to Prompt for Speed]) | Best for direct responses, quick decisions, concise output | Output: Direct, to the point, minimal elaboration',
             '**Experimental Mode:** Temperature 1.0, top-p 1.0 | Best for exploring model behaviour, understanding limits, research | Output: Unpredictable, highest variation',
           ],
         },
@@ -238,7 +238,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Cranking both to max and expecting reliability.** High temperature + high top-p = maximum randomness. Only do this if you\'re brainstorming or experimenting.',
             '**Changing both knobs at once.** You won\'t know which setting helped or hurt. Change one, observe, then change the other if needed.',
             '**Trying to fix a bad prompt with sliders.** A vague instruction at any temperature still produces bad outputs. Fix the prompt first.',
-            '**Assuming every model still has a temperature knob.** Anthropic\'s current Claude models reject non-default values outright, OpenAI\'s GPT-6 guide tells you to remove them for reasoning models, and among the models that do accept them the same number means different things — temperature 0.7 on a Gemini model does not feel like 0.7 on a local Llama build, and Google\'s Gemini 3 guide recommends leaving temperature at its default of 1.0. Test the exact model you are calling.',
+            '**Assuming every model still has a temperature knob.** Current Claude models reject non-default values, OpenAI’s GPT-6 Astra guide tells you to remove them when reasoning is on, and Google says Gemini 4 and 3.6 or newer ignore them. Among the models that do apply the value, the same number can behave differently. Test the exact model you are calling.',
             '**Not testing enough runs.** One output at temperature 0.5 might be an outlier. Run at least 3–5 times to see the typical behaviour.',
             '**Setting temperature to 0 and expecting perfect correctness.** Low temperature reduces randomness but doesn\'t eliminate hallucinations. Hallucinations come from training data gaps, not random sampling.',
             '**Ignoring top-p entirely because your provider ignores it.** Some models do; some don\'t. Check documentation to avoid wasting time adjusting a disabled knob.',
@@ -264,7 +264,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Why does one model ignore my temperature setting?',
-              a: 'Usually it is not ignoring it — it is refusing it. Anthropic’s current Claude models and OpenAI’s reasoning models return a 400 error when temperature or top-p is set to anything but the default, and some older configurations silently cap one parameter when the other is set explicitly. Check your provider’s documentation, and read a failed request as a refusal rather than as a setting that had no effect.',
+              a: 'It is either refusing it or ignoring it. Current Claude models and OpenAI’s reasoning models return an error when temperature or top-p is set to a non-default value, while Gemini 4 and Gemini 3.6 or newer accept the request and ignore the value. Check your provider’s documentation and the response headers.',
             },
             {
               q: 'Can I set temperature to 0 for guaranteed correctness?',
@@ -275,14 +275,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'Hallucinations happen when the model\'s training data has gaps or the task is ambiguous—not just because of random sampling. A low-temperature setting will be consistent about its hallucinations, but it won\'t eliminate them. Use RAG or explicit source constraints to reduce them.',
             },
             {
-              q: 'Do recommended settings differ between GPT-6.2 Astra, Claude Opus 5.5, and Gemini 4 Argon?',
-              a: 'More than slightly — the flagship models now expect you to leave the setting alone. Claude Opus 5.5 (like Claude Sonnet 5.5) rejects any non-default temperature or top-p outright. OpenAI\'s GPT-6 guide says to remove temperature and top_p whenever reasoning effort is not "none", which for GPT-6.2 Astra means every request, since it does not support "none". Google\'s Gemini 3 guide strongly recommends keeping temperature at its default of 1.0; for Gemini 4 Argon, check Google\'s current docs before changing it. Test the exact model and mode you are calling.',
+              q: 'Do recommended settings differ between GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Carbon?',
+              a: 'More than slightly: on all three you should leave the setting out. Claude Opus 5.5 rejects any non-default temperature or top-p. GPT-6.3 Astra does not support reasoning effort "none", and OpenAI’s guidance is to remove temperature and top_p in that case. Gemini 4 Carbon ignores custom values. Steer these models with the prompt.',
             },
             {
               q: 'How many runs do I need to compare settings fairly?',
-              a: 'At least 3–5 per setting to see the typical behaviour. More if you\'re working with higher temperatures where output variance is high. PromptQuorum\'s multi-run feature handles this automatically across all models.',
+              a: 'At least 3–5 per setting to see the typical behaviour, and more at higher temperatures, where output varies more. PromptQuorum’s multi-run feature can send the repeats for you.',
             },
-            { q: 'What do I do if my model rejects the temperature parameter?', a: 'Steer with the prompt instead. Where you would have lowered temperature, ask for a single canonical answer in an exact output format; where you would have raised it, ask explicitly for several clearly distinct alternatives. If the provider exposes a reasoning-effort control, that is the setting that replaces temperature. Anthropic’s current Claude models and OpenAI’s reasoning models return an error rather than silently ignoring the value.' },
+            { q: 'What do I do if my model rejects the temperature parameter?', a: 'Steer with the prompt instead. Where you would have lowered temperature, ask for a single canonical answer in an exact output format; where you would have raised it, ask explicitly for several clearly distinct alternatives. If the provider exposes a reasoning-effort control, use it to set how hard the model works. Current Claude models and OpenAI’s reasoning models return an error for the value, while newer Gemini models ignore it.' },
+            { q: 'What is top-p (nucleus sampling)?', a: 'Top-p keeps the smallest set of most likely next tokens whose probabilities add up to p, and samples only from that set. Example: if four candidates have probabilities 0.60, 0.25, 0.10 and 0.05 and top-p is 0.9, the first three are kept (0.95 together) and the fourth is dropped. When the model is confident, the set is small; when it is unsure, the set grows.' },
+            { q: 'How does temperature differ from top-p, and which one is applied first?', a: 'Temperature changes how probabilities are spread across candidate tokens; top-p cuts off the unlikely end of the list. The order depends on the software: by default, llama.cpp applies temperature after top-k and top-p, and other libraries can apply it earlier. Do not assume a combination of values behaves the same everywhere.' },
+            { q: 'What is top-k, and how does it compare with top-p?', a: 'Top-k keeps a fixed number of the most likely tokens, for example 40. Top-p keeps a variable number based on cumulative probability, so it adapts to how confident the model is. Local tools such as Ollama offer both; current Claude models reject non-default top_k values.' },
+            { q: 'What temperature should you use with Claude for factual answers, data extraction or creative stories?', a: 'On Claude models and API versions that still accept it, the choice is close to 0 for factual Q&A and data extraction, and the top of Claude’s range, 1.0, for unpredictable creative writing. Current Claude models reject non-default values, so ask in the prompt for one exact answer in a fixed format, or for several clearly different story ideas.' },
+            { q: 'Why do I get identical outputs at temperature 0.7?', a: 'Check whether the value reaches the model at all: some models ignore it, and libraries such as Hugging Face Transformers use greedy decoding unless sampling is switched on. A fixed seed with an identical request, a response cache in your application, a very narrow top-p or top-k, or a prompt with one obvious answer can also repeat the same text.' },
           ],
         },
 
@@ -299,7 +304,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[OpenAI. "API reference: Chat Completions"](https://platform.openai.com/docs/api-reference/chat/create) — official parameter ranges and defaults for temperature and top_p',
             '[Holtzman et al., 2020. "The Curious Case of Neural Text Degeneration"](https://arxiv.org/abs/1904.09751) — research on nucleus sampling (top-p) and its effects on text quality',
             '[Anthropic. "Thinking"](https://platform.claude.com/docs/en/build-with-claude/thinking) — lists the Claude models that reject non-default temperature, top_p and top_k',
-            '[Google. "Gemini API: Text generation"](https://ai.google.dev/gemini-api/docs/text-generation) — Gemini generation config, including temperature',
+            '[Google. "Gemini API: Text generation"](https://aistudio.google.com/docs/text-generation) — Gemini generation config, including temperature',
+            '[OpenAI. "Using GPT-6 Astra"](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — when to remove temperature, top_p and top_logprobs',
+            '[Anthropic. "Migrating to API version 2026-10-21"](https://platform.claude.com/docs/en/api/migration-2026-10-21) — sampling parameters under the newer API version',
+            '[Ollama. "Modelfile reference"](https://docs.ollama.com/modelfile) — default sampling values for local models',
+            '[llama.cpp server documentation](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — default sampler order',
+            '[Hugging Face. "Generation strategies"](https://huggingface.co/docs/transformers/generation_strategies) — greedy decoding and sampling',
           ],
         },
       },
@@ -312,9 +322,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Temperatur und Top-P: Kontrolliere die KI-Kreativität',
       seoTitle: 'Temperatur und Top-P: KI-Kreativität steuern 2026',
       intro: 'Temperatur und Top-P kontrollieren, wie abenteuerlich oder konservativ ein KI-Modell Wortwahlentscheidungen trifft. Durch Anpassung dieser Einstellungen wechselst du zwischen Kreativität und Zuverlässigkeit – höhere Werte erzeugen überraschende, vielfältige Ausgaben; niedrigere Werte erzeugen sichere, vorhersagbare Ausgaben.',
-      metaDescription: 'Temperatur 0–2 und Top-P 0,1–1,0 kontrollieren KI-Zufälligkeit direkt. Optimale Werte für Code, Zusammenfassungen, Brainstorming. GPT-6.2 Astra, Claude, Gemini.',
+      metaDescription: 'Temperatur 0–2 und Top-P 0,1–1,0 steuern die KI-Zufälligkeit: Werte für Code, Zusammenfassungen und Brainstorming – und welche Modelle sie ignorieren.',
       publishDate: '2026-03-22',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-13',
       readTime: '10 Min. Lesezeit',
       educationalLevel: 'Intermediate',
       primaryTerm: 'Temperatur und Top-P Sampling',
@@ -325,10 +335,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Temperatur und Top-P: Kontrolliere die KI-Kreativität',
         description: 'Erfahren Sie, wie Temperatur und Top-P die KI-Zufälligkeit steuern. Praktische Einstellungen für Code, Zusammenfassungen, Brainstorming und Balance zwischen Kreativität und Zuverlässigkeit.',
         datePublished: '2026-03-22',
-        dateModified: '2026-10-19',
+        dateModified: '2026-12-13',
         url: 'https://www.promptquorum.com/de/prompt-engineering/temperature-and-top-p-control-ai-creativity',
         inLanguage: 'de',
-        keywords: ['Temperatur', 'Top-P', 'Nucleus Sampling', 'KI-Zufälligkeit', 'LLM-Einstellungen', 'Kreativität', 'GPT-6.2 Astra', 'Claude', 'Gemini', 'Prompt-Tuning'],
+        keywords: ['Temperatur', 'Top-P', 'Nucleus Sampling', 'KI-Zufälligkeit', 'LLM-Einstellungen', 'Kreativität', 'GPT-6.3 Astra', 'Claude', 'Gemini', 'Prompt-Tuning'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
         'proficiencyLevel': 'Intermediate',
@@ -364,7 +374,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Die meisten Benutzer sollten eine Einstellung anpassen und die andere im Standard lassen.** Die Anpassung beider gleichzeitig macht es unmöglich zu wissen, welche Einstellung geholfen hat.',
             '**Prompt-Design ist immer noch wichtiger als Schieberegler-Einstellungen.** Behebe zuerst ungenaue Anweisungen, dann passe die Parameter an, falls nötig.',
             '**Unterschiedliche Anwendungsfälle benötigen unterschiedliche Einstellungen:** Code erfordert niedrige Temperatur, Ideenfindung belohnt höhere Werte.',
-            '**Prüfe erst, ob der Regler überhaupt existiert:** Die aktuellen Claude-Modelle von Anthropic und die Reasoning-Modelle von OpenAI weisen jeden Nicht-Standardwert für Temperatur oder Top-P mit einem Fehler zurück.',
+            '**Prüfe erst, ob der Regler überhaupt wirkt:** Aktuelle Claude-Modelle und die Reasoning-Modelle von OpenAI liefern bei abweichenden Werten einen Fehler, Gemini 3.6 und neuer ignorieren sie.',
           ],
         },
         promptExample: {
@@ -397,28 +407,28 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         toppBehavior: {
-          content: '**Top-P-Effekte:** Niedrig (0.1–0.3) erzeugt sehr enge Optionsmengen und hochgradig konservative Ausgaben. Mittel (0.5–0.7) balanciert Vielfalt mit Stabilität. Hoch (0.8–1.0) erweitert die Optionsmenge und fördert Kreativität, ähnlich wie hohe Temperatur. **Wichtig:** Viele Anbieter verbinden oder begrenzen diese Einstellungen. OpenAI-Modelle ignorieren oft Top-P, wenn Temperatur explizit gesetzt ist. Bei den aktuellen Anthropic-Modellen sind dagegen beide Parameter vollständig auf ihren Standardwerten gesperrt (siehe unten). Überprüfe immer die Dokumentation deines Anbieters – die gleichen Zahlen bedeuten nicht das Gleiche bei allen Modellen.',
+          content: '**Top-P-Effekte:** Niedrig (0.1–0.3) erzeugt sehr enge Optionsmengen und hochgradig konservative Ausgaben. Mittel (0.5–0.7) balanciert Vielfalt mit Stabilität. Hoch (0.8–1.0) erweitert die Optionsmenge und fördert Kreativität, ähnlich wie hohe Temperatur. **Wichtig:** Die Anbieter behandeln diese Einstellungen unterschiedlich. Die API-Referenz von OpenAI empfiehlt, temperature oder top_p zu ändern, nicht beide, und aktuelle Claude-Modelle sperren beide auf den Standardwerten (siehe unten). Dieselben Zahlen bedeuten nicht bei jedem Modell dasselbe.',
         },
 
         providerLimits: {
           title: 'Nicht jedes Modell akzeptiert noch einen Temperaturwert',
           snippets: [
-            { type: 'in-one-sentence', text: 'Mehrere Frontier-Modelle weisen inzwischen jeden Nicht-Standardwert für Temperatur oder Top-P mit einem Fehler zurück – prüfe also zuerst, ob der Parameter überhaupt noch existiert.' },
-            { type: 'in-plain-terms', text: 'Bei einigen der neuesten Modelle gibt es die Regler schlicht nicht mehr. Schlägt deine Anfrage fehl, wurde die Einstellung abgelehnt – nicht ignoriert.' },
+            { type: 'in-one-sentence', text: 'Mehrere aktuelle Modelle weisen eigene Werte für Temperatur und Top-P zurück oder ignorieren sie – prüfe also zuerst, ob der Parameter noch wirkt.' },
+            { type: 'in-plain-terms', text: 'Bei einigen der neuesten Modelle bewirken die Regler nichts mehr: Manche liefern einen Fehler, andere verwerfen den Wert stillschweigend.' },
           ],
           content: [
-            '**Immer mehr Frontier-Modelle akzeptieren überhaupt keinen Temperatur- oder Top-P-Wert mehr – sie liefern einen Fehler statt einer angepassten Ausgabe.** Modelle im Reasoning-Modus erzeugen ihre Antwort über mehrere interne Runden aus Entwurf und Prüfung, und die Anbieter sperren die Sampling-Parameter, damit dieser Ablauf kalibriert bleibt. Prüfe deshalb zuerst, ob der Regler bei deinem Modell existiert, bevor du Zeit in die Feinabstimmung steckst.',
-            '**Anthropic:** Bei Claude Opus 5.5 und Claude Sonnet 5.5 (sowie bei Claude Opus 4.7 und 4.8) führt ein von der Voreinstellung abweichender Wert für temperature, top_p oder top_k bei jeder Anfrage zu einem 400-Fehler – nicht nur bei aktiviertem Thinking. Bei älteren Claude-Modellen gilt die Einschränkung nur während Thinking aktiv ist; dort wird top_p zwischen 0.95 und 1.0 akzeptiert.',
-            '**OpenAI:** Der GPT-6-Leitfaden von OpenAI sagt, dass du temperature, top_p und top_logprobs entfernen sollst, sobald der Reasoning-Aufwand nicht „none“ ist. GPT-6.2 Astra und GPT-6.2 Sol unterstützen „none“ nicht, daher gilt das bei ihnen für jede Anfrage; GPT-6 Luna unterstützt „none“. Frühere Reasoning-Modelle der GPT-5-Familie lehnten abweichende Werte mit „Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported“ ab.',
-            '**Google:** Gemini stellt temperature und topP weiterhin über generationConfig bereit – die Bereiche aus diesem Leitfaden gelten für Gemini-Modelle also unverändert.',
-            '**Lokale Modelle:** Ollama, LM Studio und llama.cpp geben beide Parameter bei jedem Modell frei, ohne Sperre auf Anbieterseite. Wenn du den Unterschied zwischen 0.2 und 0.9 am selben Prompt selbst spüren willst, ist ein [lokales Modell](https://www.promptquorum.com/local-llms) der günstigste Ort zum Testen.',
-            'Sind die Parameter gesperrt, steuerst du stattdessen über den Prompt: Verlange eine einzige verbindliche Antwort in einem exakten Ausgabeformat, wo du sonst die Temperatur gesenkt hättest – und fordere ausdrücklich mehrere deutlich verschiedene Varianten, wo du sie erhöht hättest. Bietet der Anbieter eine Steuerung des Reasoning-Aufwands, ist das die Einstellung, die die Temperatur ersetzt hat.',
+            '**Immer mehr Modelle richten sich nicht mehr nach Temperatur oder Top-P: Manche liefern einen Fehler, andere ignorieren den Wert.** Prüfe, was dein Modell mit dem Parameter macht, bevor du Zeit in die Feinabstimmung steckst.',
+            '**Anthropic:** Bei aktuellen Claude-Modellen, darunter Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 und Fable 5.2 (sowie Opus 4.7 und 4.8), führt ein abweichender Wert für temperature, top_p oder top_k bei jeder Anfrage zu einem 400-Fehler. Ihr Standardwert für top_p ist 0.99, und temperature zusammen mit top_p schlägt selbst mit Standardwerten fehl. Ab der API-Version 2026-10-21 liefert jeder der drei Parameter bei jedem Wert und jedem Modell einen 400-Fehler. Bei älteren Modellen mit früheren API-Versionen gilt die Einschränkung nur bei aktiviertem Thinking (top_p ist dann zwischen 0.95 und 1.0 erlaubt).',
+            '**OpenAI:** Der Leitfaden von OpenAI zu GPT-6 Astra sagt, dass du temperature, top_p und top_logprobs entfernen sollst, sobald der Reasoning-Aufwand nicht „none“ ist. GPT-6.3 Astra und GPT-6.2 Sol unterstützen „none“ nicht, daher gilt das bei ihnen für jede Anfrage; GPT-6 Luna unterstützt „none“. Frühere Reasoning-Modelle der GPT-5-Familie lehnten abweichende Werte mit „Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported“ ab.',
+            '**Google:** Laut der Dokumentation von Google ignorieren Gemini 4 sowie Gemini 3.6 und neuer eigene Werte für temperature, top_p und top_k, senden Warn-Header zur Abkündigung und raten, die Parameter zu entfernen. Die Bereiche aus diesem Leitfaden steuern diese Modelle nicht.',
+            '**Lokale Modelle:** Bei Ollama, LM Studio und llama.cpp kannst du beide Parameter setzen, ohne Sperre auf Anbieterseite. Die Modelfile-Standardwerte von Ollama sind temperature 0.8, top_p 0.9 und top_k 40. Den Unterschied zwischen 0.2 und 0.9 am selben Prompt erlebst du mit einem [lokalen Modell](https://www.promptquorum.com/local-llms).',
+            'Sind die Parameter gesperrt oder werden sie ignoriert, steuerst du über den Prompt: Verlange eine einzige verbindliche Antwort in einem exakten Ausgabeformat, wo du sonst die Temperatur gesenkt hättest, und fordere ausdrücklich mehrere deutlich verschiedene Varianten, wo du sie erhöht hättest. Bietet der Anbieter eine Steuerung des Reasoning-Aufwands, legst du damit fest, wie viel das Modell an einer Anfrage arbeitet.',
           ],
           callouts: [
             {
               type: 'warning',
-              label: 'Eine Ablehnung ist kein Nulleffekt',
-              text: 'Eine abgelehnte Anfrage wird leicht als „die Einstellung hatte keinen Effekt“ missverstanden. Ein 400-Fehler bedeutet, dass der Parameter zurückgewiesen wurde – der Durchlauf hat mit deinem Wert also nie stattgefunden.'
+              label: 'Fehler und stilles Ignorieren sind nicht dasselbe',
+              text: 'Bei einem 400-Fehler hat der Durchlauf mit deinem Wert nie stattgefunden. Stilles Ignorieren fällt schwerer auf: Die Anfrage gelingt, aber deine Einstellung hatte keine Wirkung. Prüfe die Modelldokumentation und die Antwort-Header.'
             }
           ],
         },
@@ -438,7 +448,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         useCases: {
           title: 'Empfohlene Einstellungen nach Anwendungsfall',
           items: [
-            '**Coding, Refactoring, Bugfixing:** Temperatur 0.1–0.3, Top-P 0.95. Syntax muss korrekt sein, Kreativität lenkt ab. Niedrigere Einstellungen verhindern halluzinierte Funktionsnamen oder Logikmängel.',
+            '**Coding, Refactoring, Bugfixing:** Temperatur 0.1–0.3, Top-P 0.95. Syntax muss korrekt sein, Kreativität lenkt ab. Niedrigere Einstellungen verringern zufällige Abweichungen, schließen erfundene Funktionsnamen oder Logikfehler aber nicht aus.',
             '**Zusammenfassungen und Erklärungen:** Temperatur 0.4–0.6, Top-P 0.9. Du möchtest Klarheit und Konsistenz, aber etwas Variation in der Formulierung ist ok. Niedrige Temperatur kann Zusammenfassungen mechanisch wirken lassen.',
             '**Ideenfindung, Marketing-Text, kreative Variationen:** Temperatur 0.7–1.0, Top-P 1.0. Höhere Einstellungen fördern unerwartete Kombinationen und neuartige Formulierungen. Du musst mehr Ausgaben filtern, aber du bekommst wildere Ideen.',
             '**Datenextraktion und strukturierte Ausgabe:** Temperatur 0.0–0.2, Top-P 0.95. Das Format muss exakt sein. Höhere Zufälligkeit lädt zu Parsing-Fehlern und fehlenden Feldern ein.',
@@ -477,7 +487,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Wie PromptQuorum dir hilft, Temperatur und Top-P abzustimmen',
           content: [
             'Normalerweise bedeutet das Testen von Temperatur und Top-P-Einstellungen, den gleichen Prompt viele Male über mehrere Modelle auszuführen, Ausgaben manuell zu protokollieren und zu vergleichen – zeitaufwendig und schwer zu verfolgen. PromptQuorum optimiert diesen Workflow.',
-            '**Multi-Modell-Vergleiche:** Sende einen Prompt mit verschiedenen Temperatur-/Top-P-Einstellungen über die 25+ Modelle, die sie annehmen (Gemini-Modelle, GPT-6 Luna mit Reasoning-Aufwand „none“, Mistral, lokale Ollama-Modelle) in einem einzigen Versand. Sieh sofort, welches Modell bei höherer Temperatur stabil bleibt und welches die beste kreative Ausgabe bei deiner Zieleinstellung erzeugt.',
+            '**Multi-Modell-Vergleiche:** Sende einen Prompt in einem Versand an mehrere Modelle, mit deinen Temperatur- und Top-P-Werten bei den Modellen, die sie annehmen (etwa GPT-6 Luna mit Reasoning-Aufwand „none“, Mistral und lokale Ollama-Modelle). So siehst du, welches Modell bei höherer Temperatur stabil bleibt und welches bei deiner Zieleinstellung die beste kreative Ausgabe liefert.',
             '**Framework-basierte Struktur:** PromptQuorum-Frameworks stellen sicher, dass deine Anweisungen, Format und Einschränkungen gut strukturiert sind, bevor du einen Regler berührst. Dies isoliert die Wirkung von Temperatur/Top-P von anderen Variablen – du mischst keinen schlechten Prompt mit Parameter-Abstimmung.',
             '**Konsens und Scoring:** Zeige alle Ausgaben nebeneinander mit Quorum-Analyse an, die Halluzinationsrisiko, Stilkonsistenz und Relevanz bewertet. Wähle die Modell + Einstellungskombination, die den Kreativitäts-Zuverlässigkeits-Tradeoff deiner Aufgabe am besten passt.',
             '**Automatische Temperaturempfehlungen:** PromptQuorum analysiert deine Aufgabenbeschreibung und Prompt-Struktur und schlägt dann optimale Temperaturbereiche basierend auf deinem Anwendungsfall vor (Coding, Zusammenfassung, Ideenfindung, usw.). Verfügbar sowohl in der App als auch in der Chrome-Erweiterung, PromptQuorum schlägt Temperaturwerte über den Standarddefaults vor, die auf deine spezifische Aufgabe und die Modelle, die du verwendest, zugeschnitten sind. Statt zu raten „sollte ich 0.2 oder 0.7 verwenden?", empfiehlt das Tool konkrete Werte basierend auf Aufgabenanalyse – und hilft dir, manuelles Trial-and-Error zu überspringen.',
@@ -490,10 +500,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         recipeSafe: {
           items: [
-            '**Sicherer faktischer Modus:** Temperatur 0.2, Top-P 0.95 | Am besten für Q&A, Zusammenfassungen, Datenextraktion, faktenbasierte Aufgaben | Ausgabe: Zuverlässig, konsistent, minimale Halluzination',
+            '**Sicherer faktischer Modus:** Temperatur 0.2, Top-P 0.95 | Am besten für Q&A, Zusammenfassungen, Datenextraktion, faktenbasierte Aufgaben | Ausgabe: Zuverlässig, konsistent, weniger Schwankung',
             '**Standardmäßig ausgewogener Modus:** Temperatur 0.5, Top-P 0.9 | Am besten für die meisten allgemeinen Aufgaben, Erklärungen, allgemeine Texterstellung | Ausgabe: Natürlich, stabil, aber mit etwas Variation',
             '**Kreativer Ideenfindungsmodus:** Temperatur 0.8, Top-P 1.0 | Am besten für Ideation, Marketing-Text, Geschichtenerzählen, Variationen | Ausgabe: Vielfältig, überraschend, viele Optionen zum Filtern',
-            '**Kurz-Antwort-Modus:** Temperatur 0.3, Top-P 0.95 (paart sich mit [Grundlagen: Schnellere KI-Antworten: Wie man für Geschwindigkeit promptet]) | Am besten für direkte Antworten, schnelle Entscheidungen, prägnante Ausgaben | Ausgabe: Schnell, direkt, minimale Ausarbeitung',
+            '**Kurz-Antwort-Modus:** Temperatur 0.3, Top-P 0.95 (paart sich mit [Grundlagen: Schnellere KI-Antworten: Wie man für Geschwindigkeit promptet]) | Am besten für direkte Antworten, schnelle Entscheidungen, prägnante Ausgaben | Ausgabe: Direkt, auf den Punkt, minimale Ausarbeitung',
             '**Experimenteller Modus:** Temperatur 1.0, Top-P 1.0 | Am besten zum Erkunden von Modellverhalten, zum Verstehen von Grenzen, zur Forschung | Ausgabe: Unvorhersehbar, maximale Variation',
           ],
         },
@@ -503,7 +513,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Beide auf Maximum drehen und Zuverlässigkeit erwarten.** Hohe Temperatur + hohes Top-P = maximale Zufälligkeit. Mache dies nur, wenn du Brainstorming oder Experimentieren betreibst.',
             '**Beide Regler gleichzeitig ändern.** Du wirst nicht wissen, welche Einstellung geholfen oder geschadet hat. Ändere eine, beobachte, dann ändere die andere, falls nötig.',
             '**Versuchen, einen schlechten Prompt mit Schiebereglern zu beheben.** Eine ungenaue Anweisung bei jeder Temperatur erzeugt immer noch schlechte Ausgaben. Behebe zuerst den Prompt.',
-            '**Annehmen, dass jedes Modell noch einen Temperaturregler hat.** Die aktuellen Claude-Modelle von Anthropic weisen abweichende Werte rundweg zurück, der GPT-6-Leitfaden von OpenAI rät bei Reasoning-Modellen, sie zu entfernen, und bei den Modellen, die sie annehmen, bedeutet dieselbe Zahl Unterschiedliches – Temperatur 0.7 bei einem Gemini-Modell fühlt sich anders an als 0.7 auf einem lokalen Llama-Build, und Googles Gemini-3-Leitfaden empfiehlt, die Temperatur auf dem Standardwert 1.0 zu lassen. Teste immer genau das Modell, das du aufrufst.',
+            '**Annehmen, dass jedes Modell noch einen Temperaturregler hat.** Aktuelle Claude-Modelle weisen abweichende Werte zurück, der Leitfaden zu GPT-6 Astra rät, sie bei aktivem Reasoning zu entfernen, und laut Google ignorieren Gemini 4 sowie 3.6 und neuer sie. Auch wo der Wert wirkt, kann dieselbe Zahl Unterschiedliches bewirken. Teste genau das Modell, das du aufrufst.',
             '**Nicht genug Durchläufe testen.** Eine Ausgabe bei Temperatur 0.5 könnte ein Ausreißer sein. Führe mindestens 3–5 Mal aus, um das typische Verhalten zu sehen.',
             '**Temperatur auf 0 setzen und perfekte Richtigkeit erwarten.** Niedrige Temperatur reduziert Zufälligkeit, aber beseitigt Halluzinationen nicht. Halluzinationen stammen aus Trainingsdatenlücken, nicht aus zufälligem Sampling.',
             '**Vollständig ignorieren, dass dein Anbieter Top-P ignoriert.** Einige Modelle tun es; einige nicht. Überprüfe die Dokumentation, um zu vermeiden, dass Zeit mit der Anpassung eines deaktivierten Reglers verschwendet wird.',
@@ -524,12 +534,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: {
           faqs: [
             { q: 'Sollte ich zuerst die Temperatur oder Top-P anpassen?', a: 'Temperatur. Sie hat einen offensicheren Effekt. Halte Top-P bei einem Standard (0.9–1.0), bis du ein Gefühl dafür hast, was Temperatur für deine Aufgabe tut, dann fine-tune Top-P nur bei Bedarf.' },
-            { q: 'Warum ignoriert ein Modell meine Temperatureinstellung?', a: 'Meist ignoriert es die Einstellung nicht, sondern lehnt sie ab. Die aktuellen Claude-Modelle von Anthropic und die Reasoning-Modelle von OpenAI liefern einen 400-Fehler, sobald Temperatur oder Top-P von der Voreinstellung abweichen; ältere Konfigurationen begrenzen still den einen Parameter, wenn der andere explizit gesetzt ist. Prüfe die Dokumentation deines Anbieters und lies eine fehlgeschlagene Anfrage als Ablehnung, nicht als wirkungslose Einstellung.' },
+            { q: 'Warum ignoriert ein Modell meine Temperatureinstellung?', a: 'Es lehnt sie ab oder ignoriert sie. Aktuelle Claude-Modelle und die Reasoning-Modelle von OpenAI liefern bei abweichender Temperatur oder Top-P einen Fehler, während Gemini 4 sowie Gemini 3.6 und neuer die Anfrage annehmen und den Wert ignorieren. Prüfe die Dokumentation deines Anbieters und die Antwort-Header.' },
             { q: 'Kann ich die Temperatur auf 0 setzen, um Korrektheit zu garantieren?', a: 'Nein. Temperatur 0.0 bedeutet „wähle immer das wahrscheinlichste Wort", was nahezu deterministisch, aber nicht immer korrekt ist. Halluzinationen handeln von Trainingsdatenlücken und Aufgabenklarheit, nicht von zufälligem Sampling. Kombiniere niedrige Temperatur mit klaren Prompts und Grounding für bessere Zuverlässigkeit.' },
             { q: 'Warum sehe ich bei niedriger Temperatur immer noch Halluzinationen?', a: 'Halluzinationen treten auf, wenn die Trainingsdaten des Modells Lücken haben oder die Aufgabe mehrdeutig ist – nicht nur wegen zufälligem Sampling. Eine niedrig-Temperatur-Einstellung wird über ihre Halluzinationen konsistent sein, aber sie werden sie nicht beseitigen. Verwende RAG oder explizite Quelleneinschränkungen, um sie zu reduzieren.' },
-            { q: 'Unterscheiden sich die empfohlenen Einstellungen zwischen GPT-6.2 Astra, Claude Opus 5.5 und Gemini 4 Argon?', a: 'Mehr als nur leicht – bei den Flaggschiff-Modellen sollst du die Einstellung inzwischen in Ruhe lassen. Claude Opus 5.5 (ebenso Claude Sonnet 5.5) weist jede von der Voreinstellung abweichende Temperatur oder Top-P rundweg zurück. Der GPT-6-Leitfaden von OpenAI sagt, dass du temperature und top_p entfernen sollst, sobald der Reasoning-Aufwand nicht „none“ ist – bei GPT-6.2 Astra also bei jeder Anfrage, da es „none“ nicht unterstützt. Googles Gemini-3-Leitfaden empfiehlt dringend, die Temperatur auf dem Standardwert 1.0 zu lassen; prüfe bei Gemini 4 Argon die aktuelle Google-Dokumentation, bevor du sie änderst. Teste genau das Modell und den Modus, den du aufrufst.' },
-            { q: 'Wie viele Durchläufe brauche ich, um Einstellungen fair zu vergleichen?', a: 'Mindestens 3–5 pro Einstellung, um das typische Verhalten zu sehen. Mehr, wenn du mit höheren Temperaturen arbeitest, wo die Output-Varianz hoch ist. PromptQuorum\'s Multi-Run-Feature handhabt dies automatisch über alle Modelle.' },
-            { q: 'Was mache ich, wenn mein Modell den Temperatur-Parameter ablehnt?', a: 'Steuere stattdessen über den Prompt. Wo du die Temperatur gesenkt hättest, verlange eine einzige verbindliche Antwort in einem exakt vorgegebenen Ausgabeformat; wo du sie erhöht hättest, fordere ausdrücklich mehrere deutlich verschiedene Varianten an. Bietet der Anbieter eine Steuerung des Reasoning-Aufwands, ist das die Einstellung, die die Temperatur ersetzt. Die aktuellen Claude-Modelle von Anthropic und die Reasoning-Modelle von OpenAI liefern einen Fehler, statt den Wert stillschweigend zu ignorieren.' },
+            { q: 'Unterscheiden sich die empfohlenen Einstellungen zwischen GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon?', a: 'Mehr als nur leicht: Bei allen dreien lässt du die Einstellung weg. Claude Opus 5.5 weist jede abweichende Temperatur oder Top-P zurück. GPT-6.3 Astra unterstützt den Reasoning-Aufwand „none“ nicht, und OpenAI rät in diesem Fall, temperature und top_p zu entfernen. Gemini 4 Carbon ignoriert eigene Werte. Steuere diese Modelle über den Prompt.' },
+            { q: 'Wie viele Durchläufe brauche ich, um Einstellungen fair zu vergleichen?', a: 'Mindestens 3–5 pro Einstellung, um das typische Verhalten zu sehen, bei höheren Temperaturen mehr, weil die Ausgaben stärker schwanken. Die Multi-Run-Funktion von PromptQuorum kann die Wiederholungen für dich senden.' },
+            { q: 'Was mache ich, wenn mein Modell den Temperatur-Parameter ablehnt?', a: 'Steuere stattdessen über den Prompt. Wo du die Temperatur gesenkt hättest, verlange eine einzige verbindliche Antwort in einem exakten Ausgabeformat; wo du sie erhöht hättest, fordere mehrere deutlich verschiedene Varianten an. Bietet der Anbieter eine Steuerung des Reasoning-Aufwands, legst du damit fest, wie intensiv das Modell arbeitet. Aktuelle Claude-Modelle und die Reasoning-Modelle von OpenAI liefern für den Wert einen Fehler, neuere Gemini-Modelle ignorieren ihn.' },
+            { q: 'Was ist Top-P (Nucleus Sampling)?', a: 'Top-P behält die kleinste Menge der wahrscheinlichsten nächsten Tokens, deren Wahrscheinlichkeiten zusammen p erreichen, und zieht nur daraus. Beispiel: Haben vier Kandidaten die Wahrscheinlichkeiten 0,60, 0,25, 0,10 und 0,05 und ist Top-P 0,9, bleiben die ersten drei (zusammen 0,95) und der vierte entfällt. Ist das Modell sicher, ist die Menge klein, bei Unsicherheit wächst sie.' },
+            { q: 'Was ist der Unterschied zwischen Temperatur und Top-P, und was wird zuerst angewendet?', a: 'Die Temperatur verändert die Verteilung der Wahrscheinlichkeiten auf die Kandidaten, Top-P schneidet das unwahrscheinliche Ende der Liste ab. Die Reihenfolge hängt von der Software ab: llama.cpp wendet die Temperatur standardmäßig nach Top-K und Top-P an, andere Bibliotheken können sie früher anwenden. Eine Wertekombination verhält sich also nicht überall gleich.' },
+            { q: 'Was ist Top-K im Vergleich zu Top-P?', a: 'Top-K behält eine feste Anzahl der wahrscheinlichsten Tokens, zum Beispiel 40. Top-P behält je nach kumulierter Wahrscheinlichkeit eine variable Anzahl und passt sich so an die Sicherheit des Modells an. Lokale Werkzeuge wie Ollama bieten beides; aktuelle Claude-Modelle weisen abweichende top_k-Werte zurück.' },
+            { q: 'Welche Temperatur passt bei Claude für Fakten, Datenextraktion oder kreative Geschichten?', a: 'Bei Claude-Modellen und API-Versionen, die den Wert noch annehmen, liegt er für Faktenfragen und Datenextraktion nahe 0 und für unberechenbares kreatives Schreiben am oberen Ende von Claudes Bereich, bei 1,0. Aktuelle Claude-Modelle weisen abweichende Werte zurück; verlange dort im Prompt eine exakte Antwort in festem Format oder mehrere deutlich verschiedene Ideen.' },
+            { q: 'Warum erhalte ich bei Temperatur 0,7 identische Ausgaben?', a: 'Prüfe zuerst, ob der Wert das Modell überhaupt erreicht: Manche Modelle ignorieren ihn, und Bibliotheken wie Hugging Face Transformers dekodieren greedy, solange Sampling nicht eingeschaltet ist. Auch ein fester Seed bei identischer Anfrage, ein Antwort-Cache in deiner Anwendung, ein sehr enges Top-P oder Top-K oder ein Prompt mit nur einer naheliegenden Antwort wiederholen denselben Text.' },
           ],
         },
         relatedReading: {
@@ -544,7 +559,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[OpenAI. "API reference: Chat Completions"](https://platform.openai.com/docs/api-reference/chat/create) – offizielle Parameterbereiche und Standardwerte für temperature und top_p',
             '[Holtzman et al., 2020. "The Curious Case of Neural Text Degeneration"](https://arxiv.org/abs/1904.09751) – Forschung zu Nucleus Sampling (Top-P) und dessen Auswirkungen auf die Textqualität',
             '[Anthropic. "Thinking"](https://platform.claude.com/docs/en/build-with-claude/thinking) – listet die Claude-Modelle, die abweichende Werte für temperature, top_p und top_k zurückweisen',
-            '[Google. "Gemini API: Text generation"](https://ai.google.dev/gemini-api/docs/text-generation) – Generation-Config von Gemini, inklusive temperature',
+            '[Google. "Gemini API: Text generation"](https://aistudio.google.com/docs/text-generation) – Generation-Config von Gemini, inklusive temperature',
+            '[OpenAI. „Using GPT-6 Astra“](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) – wann temperature, top_p und top_logprobs zu entfernen sind',
+            '[Anthropic. „Migrating to API version 2026-10-21“](https://platform.claude.com/docs/en/api/migration-2026-10-21) – Sampling-Parameter in der neueren API-Version',
+            '[Ollama. „Modelfile reference“](https://docs.ollama.com/modelfile) – Standardwerte für das Sampling lokaler Modelle',
+            '[Dokumentation zum llama.cpp-Server](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) – Standardreihenfolge der Sampler',
+            '[Hugging Face. „Generation strategies“](https://huggingface.co/docs/transformers/generation_strategies) – Greedy Decoding und Sampling',
           ],
         },
       },
@@ -557,9 +577,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Temperatura y Top-P: Controla la creatividad de la IA',
       intro: 'La temperatura y el top-p controlan lo aventureras o conservadoras que son las elecciones de palabras de la IA. Ajustando estos parámetros, equilibras creatividad versus fiabilidad — los valores más altos producen outputs sorprendentes y variados; los más bajos producen outputs seguros y predecibles.',
       publishDate: '2026-03-22',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-13',
       seoTitle: 'Temperatura y Top-P 2026: ajusta creatividad y precisión',
-      metaDescription: 'Temperatura 0–2 y Top-P 0.1–1.0: define la aleatoriedad de la IA para código, resúmenes o brainstorming. Rangos prácticos para ChatGPT, Claude y Gemini.',
+      metaDescription: 'Temperatura 0–2 y Top-P 0.1–1.0: ajusta la aleatoriedad de la IA para código, resúmenes o brainstorming, y mira qué modelos rechazan o ignoran el valor.',
       readTime: '10 min de lectura',
       educationalLevel: 'Intermediate',
       primaryTerm: 'Muestreo de Temperatura y Top-P',
@@ -570,12 +590,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Temperatura y Top-P: Controla la creatividad de la IA',
         description: 'Aprende cómo la temperatura y el top-p controlan la aleatoriedad de la IA. Configuraciones prácticas para codificación, resúmenes, brainstorming y equilibrar creatividad con fiabilidad.',
         datePublished: '2026-03-22',
-        dateModified: '2026-10-19',
+        dateModified: '2026-12-13',
         url: 'https://www.promptquorum.com/es/prompt-engineering/temperature-and-top-p-control-ai-creativity',
         inLanguage: 'es',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
-        keywords: ['temperatura', 'top-p', 'nucleus sampling', 'aleatoriedad de IA', 'configuración LLM', 'creatividad', 'GPT-6.2 Astra', 'Claude', 'Gemini'],
+        keywords: ['temperatura', 'top-p', 'nucleus sampling', 'aleatoriedad de IA', 'configuración LLM', 'creatividad', 'GPT-6.3 Astra', 'Claude', 'Gemini'],
       },
       gammaEmbedUrl: '/presentations/temperature-and-top-p-static.html',
       gammaDescription: 'El deck cubre: cómo la temperatura controla el muestreo de probabilidad (rango 0.0–2.0), cómo el nucleus sampling top-p limita la selección de tokens, configuraciones específicas para 6 casos de uso (código, creativo, factual, chat) y una tabla de referencia rápida. Descarga el PDF como tarjeta de referencia de parámetros de temperatura y top-p.',
@@ -609,7 +629,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**La mayoría de usuarios debería ajustar uno y mantener el otro en el valor predeterminado.** Ajustar ambos a la vez hace imposible saber qué configuración ayudó.',
             '**El diseño del prompt sigue siendo más importante que los ajustes de deslizadores.** Corrige primero las instrucciones vagas, luego ajusta los parámetros si es necesario.',
             '**Los diferentes casos de uso necesitan distintas configuraciones:** el código exige temperatura baja, el brainstorming recompensa valores más altos.',
-            '**Comprueba que el control existe antes de ajustarlo:** los modelos Claude actuales de Anthropic y los modelos de razonamiento de OpenAI rechazan con un error cualquier temperatura o top-p distinto del predeterminado.',
+            '**Comprueba que el control sigue funcionando antes de ajustarlo:** los modelos Claude actuales y los de razonamiento de OpenAI devuelven un error con valores no predeterminados, y Gemini 3.6 o posterior los ignora.',
           ],
         },
 
@@ -647,29 +667,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         toppBehavior: {
-          content: '**Efectos del top-p:** Bajo (0.1–0.3) crea conjuntos de opciones muy estrechos y outputs muy conservadores. Medio (0.5–0.7) equilibra diversidad con estabilidad. Alto (0.8–1.0) amplía el conjunto de opciones y fomenta la creatividad, similar a la temperatura alta. **Importante:** Muchos proveedores vinculan o limitan estos ajustes. Los modelos GPT de OpenAI a menudo ignoran el top-p si la temperatura está explícitamente establecida. En los modelos actuales de Anthropic, en cambio, ambos parámetros están bloqueados en sus valores predeterminados (ver más abajo). Siempre revisa la documentación de tu proveedor — los mismos números no significan lo mismo en todos los modelos.',
+          content: '**Efectos del top-p:** Bajo (0.1–0.3) crea conjuntos de opciones muy estrechos y outputs muy conservadores. Medio (0.5–0.7) equilibra diversidad con estabilidad. Alto (0.8–1.0) amplía el conjunto de opciones y fomenta la creatividad, similar a la temperatura alta. **Importante:** los proveedores tratan estos ajustes de forma distinta. La referencia de la API de OpenAI recomienda cambiar temperature o top_p, no ambos, y los modelos Claude actuales bloquean los dos en sus valores predeterminados (ver más abajo). Los mismos números no significan lo mismo en todos los modelos.',
         },
 
 
         providerLimits: {
           title: 'No todos los modelos siguen aceptando un valor de temperatura',
           snippets: [
-            { type: 'in-one-sentence', text: 'Varios modelos de frontera ya rechazan con un error cualquier temperatura o top-p distinto del predeterminado, así que comprueba primero si el parámetro sigue existiendo.' },
-            { type: 'in-plain-terms', text: 'En algunos de los modelos más nuevos los deslizadores han desaparecido. Si tu petición falla, el ajuste fue rechazado, no ignorado.' },
+            { type: 'in-one-sentence', text: 'Varios modelos actuales rechazan o ignoran los valores propios de temperatura y top-p, así que comprueba primero que el parámetro siga funcionando.' },
+            { type: 'in-plain-terms', text: 'En algunos de los modelos más nuevos los controles ya no hacen nada: unos devuelven un error y otros descartan el valor sin avisar.' },
           ],
           content: [
-            '**Cada vez más modelos de frontera no aceptan ningún valor de temperatura o top-p: devuelven un error en lugar de una salida ajustada.** Los modelos en modo razonamiento construyen su respuesta en varias rondas internas de borrador y verificación, y los proveedores bloquean los parámetros de muestreo para que ese proceso siga calibrado. Comprueba si el control existe en el modelo que vas a llamar antes de dedicar tiempo a ajustarlo.',
-            '**Anthropic:** en Claude Opus 5.5 y Claude Sonnet 5.5 (y en Claude Opus 4.7 y 4.8), un valor de temperature, top_p o top_k distinto del predeterminado devuelve un error 400 en cada petición, no solo con el razonamiento activado. En los modelos Claude anteriores la restricción se aplica solo mientras el razonamiento está activo, donde top_p se acepta entre 0.95 y 1.0.',
-            '**OpenAI:** la guía de GPT-6 de OpenAI indica quitar temperature, top_p y top_logprobs siempre que el esfuerzo de razonamiento no sea "none". GPT-6.2 Astra y GPT-6.2 Sol no admiten "none", así que en ellos la indicación vale para cada petición; GPT-6 Luna sí admite "none". Los modelos de razonamiento anteriores de la familia GPT-5 rechazaban los valores no predeterminados con "Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported."',
-            '**Google:** Gemini sigue exponiendo temperature y topP a través de generationConfig, así que los rangos de esta guía se aplican directamente a los modelos Gemini.',
-            '**Modelos locales:** Ollama, LM Studio y llama.cpp exponen ambos parámetros en todos los modelos, sin bloqueo del proveedor. Si quieres notar la diferencia entre 0.2 y 0.9 con el mismo prompt, un [modelo local](https://www.promptquorum.com/local-llms) es el sitio más barato para probarlo.',
-            'Cuando los parámetros están bloqueados, diriges con el prompt: pide una única respuesta canónica en un formato de salida exacto donde habrías bajado la temperatura, y pide explícitamente varias alternativas claramente distintas donde la habrías subido. Si el proveedor ofrece un control de esfuerzo de razonamiento, ese es el ajuste que ha sustituido a la temperatura.',
+            '**Cada vez más modelos dejan de aplicar la temperatura o el top-p: unos devuelven un error y otros ignoran el valor.** Comprueba qué hace tu modelo con el parámetro antes de dedicar tiempo a ajustarlo.',
+            '**Anthropic:** en los modelos Claude actuales, incluidos Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 y Fable 5.2 (y en Opus 4.7 y 4.8), un valor no predeterminado de temperature, top_p o top_k devuelve un error 400 en cada petición. Su top_p predeterminado es 0.99, y enviar temperature y top_p juntos falla incluso con los valores por defecto. Desde la versión de API 2026-10-21, enviar cualquiera de los tres con cualquier valor devuelve un error 400 en todos los modelos. En modelos anteriores con versiones de API previas, la restricción solo se aplica con el razonamiento activado (top_p se acepta entonces entre 0.95 y 1.0).',
+            '**OpenAI:** la guía de GPT-6 Astra de OpenAI indica quitar temperature, top_p y top_logprobs siempre que el esfuerzo de razonamiento no sea "none". GPT-6.3 Astra y GPT-6.2 Sol no admiten "none", así que en ellos vale para cada petición; GPT-6 Luna sí admite "none". Los modelos de razonamiento anteriores de la familia GPT-5 rechazaban los valores no predeterminados con "Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported."',
+            '**Google:** la documentación de Google indica que Gemini 4 y Gemini 3.6 o posterior ignoran los valores propios de temperature, top_p y top_k, devuelven cabeceras de aviso de obsolescencia y recomiendan quitar esos parámetros. Los rangos de esta guía no dirigen esos modelos.',
+            '**Modelos locales:** Ollama, LM Studio y llama.cpp permiten fijar ambos parámetros, sin bloqueo del proveedor. Los valores por defecto del Modelfile de Ollama son temperature 0.8, top_p 0.9 y top_k 40. Para notar la diferencia entre 0.2 y 0.9 con el mismo prompt, usa un [modelo local](https://www.promptquorum.com/local-llms).',
+            'Cuando los parámetros están bloqueados o se ignoran, diriges con el prompt: pide una única respuesta canónica en un formato de salida exacto donde habrías bajado la temperatura, y pide varias alternativas claramente distintas donde la habrías subido. Si el proveedor ofrece un control de esfuerzo de razonamiento, úsalo para fijar cuánto trabaja el modelo en una petición.',
           ],
           callouts: [
             {
               type: 'warning',
-              label: 'Un rechazo no es un efecto nulo',
-              text: 'Es fácil leer una petición rechazada como "el ajuste no hizo nada". Un error 400 significa que el parámetro fue rechazado, así que la ejecución nunca llegó a producirse con tu valor.'
+              label: 'Un error y un descarte silencioso no son lo mismo',
+              text: 'Un error 400 significa que la ejecución nunca se produjo con tu valor. El descarte silencioso es más difícil de ver: la petición funciona, pero tu ajuste no tuvo efecto. Revisa la documentación del modelo y las cabeceras de la respuesta.'
             }
           ],
         },
@@ -691,7 +711,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         useCases: {
           title: 'Configuraciones recomendadas por caso de uso',
           items: [
-            '**Codificación, refactoring, corrección de errores:** Temperatura 0.1–0.3, Top-P 0.95. La sintaxis debe ser correcta, la creatividad distrae. Las configuraciones más bajas evitan nombres de funciones alucinados o defectos lógicos.',
+            '**Codificación, refactoring, corrección de errores:** Temperatura 0.1–0.3, Top-P 0.95. La sintaxis debe ser correcta, la creatividad distrae. Las configuraciones más bajas reducen la variación aleatoria, pero no descartan nombres de funciones inventados ni errores de lógica.',
             '**Resúmenes y explicaciones:** Temperatura 0.4–0.6, Top-P 0.9. Quieres claridad y consistencia, pero algo de variación en la formulación está bien. La temperatura baja puede hacer los resúmenes mecánicos.',
             '**Brainstorming, copy de marketing, variaciones creativas:** Temperatura 0.7–1.0, Top-P 1.0. Las configuraciones más altas fomentan combinaciones inesperadas y formulaciones novedosas. Necesitas filtrar más outputs, pero obtienes ideas más originales.',
             '**Extracción de datos y output estructurado:** Temperatura 0.0–0.2, Top-P 0.95. El formato debe ser exacto. La mayor aleatoriedad invita a errores de parsing y campos faltantes.',
@@ -736,7 +756,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Cómo PromptQuorum te ayuda a ajustar temperatura y top-p',
           content: [
             'Normalmente, probar configuraciones de temperatura y top-p significa ejecutar el mismo prompt muchas veces en varios modelos, registrando y comparando outputs manualmente — tedioso y difícil de rastrear. PromptQuorum optimiza este flujo de trabajo.',
-            '**Comparaciones multi-modelo:** Envía un prompt con diferentes configuraciones de temperatura/top-p a los más de 25 modelos que los aceptan (modelos Gemini, GPT-6 Luna con esfuerzo de razonamiento "none", Mistral, modelos Ollama locales) en un solo envío. Ve inmediatamente qué modelo permanece estable a mayor temperatura y cuál produce el mejor output creativo en tu configuración objetivo.',
+            '**Comparaciones multi-modelo:** Envía un prompt a varios modelos de una sola vez, con tus valores de temperatura y top-p en los modelos que los aceptan (por ejemplo GPT-6 Luna con esfuerzo de razonamiento "none", Mistral y modelos locales de Ollama). Verás qué modelo se mantiene estable con temperatura alta y cuál da la mejor salida creativa con tu ajuste.',
             '**Consenso y puntuación:** Visualiza todos los outputs lado a lado con análisis Quorum que evalúa el riesgo de alucinación, la consistencia de estilo y la relevancia. Elige la combinación de modelo + configuración que mejor se adapte al equilibrio creatividad-fiabilidad de tu tarea.',
           ],
         },
@@ -748,7 +768,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
         recipeSafe: {
           items: [
-            '**Modo factual seguro:** Temperatura 0.2, Top-P 0.95 | Ideal para Q&A, resúmenes, extracción de datos, tareas basadas en hechos | Output: Fiable, consistente, mínima alucinación',
+            '**Modo factual seguro:** Temperatura 0.2, Top-P 0.95 | Ideal para Q&A, resúmenes, extracción de datos, tareas basadas en hechos | Output: Fiable, consistente, menos variación',
             '**Modo equilibrado predeterminado:** Temperatura 0.5, Top-P 0.9 | Ideal para la mayoría de tareas generales, explicaciones, escritura general | Output: Natural, estable, pero con algo de variación',
             '**Modo creativo de brainstorming:** Temperatura 0.8, Top-P 1.0 | Ideal para ideación, copy de marketing, storytelling, variaciones | Output: Diverso, sorprendente, muchas opciones para filtrar',
             '**Modo de respuesta breve:** Temperatura 0.3, Top-P 0.95 | Ideal para respuestas directas, decisiones rápidas, outputs concisos | Output: Rápido, directo, mínima elaboración',
@@ -762,7 +782,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Girar ambos al máximo y esperar fiabilidad.** Temperatura alta + top-p alto = máxima aleatoriedad. Solo haz esto si estás haciendo brainstorming o experimentando.',
             '**Cambiar ambos diales al mismo tiempo.** No sabrás qué ajuste ayudó o dañó. Cambia uno, observa, luego cambia el otro si es necesario.',
             '**Intentar arreglar un prompt deficiente con deslizadores.** Una instrucción imprecisa a cualquier temperatura todavía produce outputs deficientes. Arregla primero el prompt.',
-            '**Dar por hecho que todos los modelos siguen teniendo un control de temperatura.** Los modelos Claude actuales de Anthropic rechazan de plano los valores no predeterminados, la guía de GPT-6 de OpenAI indica quitarlos en los modelos de razonamiento, y entre los que sí los aceptan el mismo número significa cosas distintas: temperatura 0.7 en un modelo Gemini no se siente como 0.7 en una compilación local de Llama, y la guía de Gemini 3 de Google recomienda dejar la temperatura en su valor predeterminado de 1.0. Prueba el modelo exacto que vas a llamar.',
+            '**Dar por hecho que todos los modelos siguen teniendo un control de temperatura.** Los modelos Claude actuales rechazan los valores no predeterminados, la guía de GPT-6 Astra indica quitarlos con el razonamiento activo y, según Google, Gemini 4 y 3.6 o posterior los ignoran. Donde el valor sí actúa, el mismo número puede comportarse de forma distinta. Prueba el modelo exacto que vas a llamar.',
             '**No probar suficientes ejecuciones.** Un output a temperatura 0.5 podría ser un valor atípico. Ejecuta al menos 3–5 veces para ver el comportamiento típico.',
             '**Poner temperatura en 0 y esperar precisión perfecta.** La temperatura baja reduce la aleatoriedad, pero no elimina las alucinaciones. Las alucinaciones provienen de lagunas en los datos de entrenamiento, no del muestreo aleatorio.',
             '**Ignorar por completo que tu proveedor puede ignorar el top-p.** Algunos modelos lo hacen; otros no. Revisa la documentación para evitar desperdiciar tiempo ajustando un dial deshabilitado.',
@@ -783,12 +803,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: {
           faqs: [
             { q: '¿Debo ajustar primero la temperatura o el top-p?', a: 'La temperatura. Tiene un efecto más obvio. Mantén el top-p en un valor predeterminado (0.9–1.0) hasta que tengas una idea de lo que la temperatura hace para tu tarea, luego ajusta el top-p solo si es necesario.' },
-            { q: '¿Por qué un modelo ignora mi configuración de temperatura?', a: 'Normalmente no la ignora: la rechaza. Los modelos Claude actuales de Anthropic y los modelos de razonamiento de OpenAI devuelven un error 400 cuando la temperatura o el top-p difieren del valor predeterminado, y algunas configuraciones antiguas limitan en silencio un parámetro cuando el otro se establece de forma explícita. Revisa la documentación de tu proveedor y lee una petición fallida como un rechazo, no como un ajuste sin efecto.' },
+            { q: '¿Por qué un modelo ignora mi configuración de temperatura?', a: 'O la rechaza o la ignora. Los modelos Claude actuales y los de razonamiento de OpenAI devuelven un error si la temperatura o el top-p no son los predeterminados, mientras que Gemini 4 y Gemini 3.6 o posterior aceptan la petición e ignoran el valor. Revisa la documentación de tu proveedor y las cabeceras de la respuesta.' },
             { q: '¿Puedo establecer la temperatura en 0 para garantizar la corrección?', a: 'No. Temperatura 0.0 significa "elegir siempre la palabra más probable", lo que es casi determinista pero no siempre correcto. Las alucinaciones tratan de lagunas en los datos de entrenamiento y claridad de la tarea, no del muestreo aleatorio. Combina temperatura baja con prompts claros y grounding para mejor fiabilidad.' },
             { q: '¿Por qué sigo viendo alucinaciones con temperatura baja?', a: 'Las alucinaciones ocurren cuando los datos de entrenamiento del modelo tienen lagunas o la tarea es ambigua — no solo por el muestreo aleatorio. Una configuración de temperatura baja será consistente en sus alucinaciones, pero no las eliminará. Usa RAG o restricciones de fuente explícitas para reducirlas.' },
-            { q: '¿Difieren las configuraciones recomendadas entre GPT-6.2 Astra, Claude Opus 5.5 y Gemini 4 Argon?', a: 'Más que ligeramente: los modelos de gama alta ya esperan que no toques el ajuste. Claude Opus 5.5 (igual que Claude Sonnet 5.5) rechaza de plano cualquier temperatura o top-p distinto del predeterminado. La guía de GPT-6 de OpenAI indica quitar temperature y top_p siempre que el esfuerzo de razonamiento no sea "none", lo que en GPT-6.2 Astra significa cada petición, porque no admite "none". La guía de Gemini 3 de Google recomienda encarecidamente mantener la temperatura en su valor predeterminado de 1.0; con Gemini 4 Argon, consulta la documentación actual de Google antes de cambiarla. Prueba el modelo y el modo exactos que vas a llamar.' },
-            { q: '¿Cuántas ejecuciones necesito para comparar configuraciones de forma justa?', a: 'Al menos 3–5 por configuración para ver el comportamiento típico. Más si trabajas con temperaturas más altas donde la varianza del output es alta.' },
-            { q: '¿Qué hago si mi modelo rechaza el parámetro de temperatura?', a: 'Dirige con el prompt. Donde habrías bajado la temperatura, pide una única respuesta canónica en un formato de salida exacto; donde la habrías subido, pide explícitamente varias alternativas claramente distintas. Si el proveedor expone un control de esfuerzo de razonamiento, ese es el ajuste que sustituye a la temperatura. Los modelos Claude actuales de Anthropic y los de razonamiento de OpenAI devuelven un error en lugar de ignorar el valor en silencio.' },
+            { q: '¿Difieren las configuraciones recomendadas entre GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Carbon?', a: 'Más que ligeramente: en los tres conviene no enviar el ajuste. Claude Opus 5.5 rechaza cualquier temperatura o top-p no predeterminado. GPT-6.3 Astra no admite el esfuerzo de razonamiento "none", y en ese caso OpenAI indica quitar temperature y top_p. Gemini 4 Carbon ignora los valores propios. Dirige estos modelos con el prompt.' },
+            { q: '¿Cuántas ejecuciones necesito para comparar configuraciones de forma justa?', a: 'Al menos 3–5 por configuración para ver el comportamiento típico, y más con temperaturas altas, donde la salida varía más. La función de múltiples ejecuciones de PromptQuorum puede enviar las repeticiones por ti.' },
+            { q: '¿Qué hago si mi modelo rechaza el parámetro de temperatura?', a: 'Dirige con el prompt. Donde habrías bajado la temperatura, pide una única respuesta canónica en un formato de salida exacto; donde la habrías subido, pide varias alternativas claramente distintas. Si el proveedor ofrece un control de esfuerzo de razonamiento, úsalo para fijar cuánto trabaja el modelo. Los modelos Claude actuales y los de razonamiento de OpenAI devuelven un error ante el valor, y los Gemini más nuevos lo ignoran.' },
+            { q: '¿Qué es el top-p (nucleus sampling)?', a: 'El top-p conserva el conjunto más pequeño de siguientes tokens más probables cuyas probabilidades suman p, y muestrea solo de ese conjunto. Ejemplo: si cuatro candidatos tienen probabilidades 0.60, 0.25, 0.10 y 0.05 y el top-p es 0.9, se conservan los tres primeros (0.95 en total) y se descarta el cuarto. Si el modelo está seguro, el conjunto es pequeño; si duda, crece.' },
+            { q: '¿Qué diferencia hay entre temperatura y top-p, y cuál se aplica primero?', a: 'La temperatura cambia cómo se reparten las probabilidades entre los candidatos; el top-p recorta el extremo improbable de la lista. El orden depende del software: por defecto, llama.cpp aplica la temperatura después de top-k y top-p, y otras bibliotecas pueden aplicarla antes. Una misma combinación de valores no se comporta igual en todas partes.' },
+            { q: '¿Qué es el top-k y en qué se distingue del top-p?', a: 'El top-k conserva un número fijo de los tokens más probables, por ejemplo 40. El top-p conserva un número variable según la probabilidad acumulada, así que se adapta a la seguridad del modelo. Herramientas locales como Ollama ofrecen ambos; los modelos Claude actuales rechazan valores no predeterminados de top_k.' },
+            { q: '¿Qué temperatura usar con Claude para datos, extracción o historias creativas?', a: 'En los modelos Claude y versiones de API que aún la aceptan, se usa cerca de 0 para preguntas factuales y extracción de datos, y el máximo del rango de Claude, 1.0, para escritura creativa impredecible. Los modelos Claude actuales rechazan valores no predeterminados: pide en el prompt una respuesta exacta con formato fijo, o varias ideas claramente distintas.' },
+            { q: '¿Por qué obtengo salidas idénticas con temperatura 0.7?', a: 'Comprueba primero que el valor llegue al modelo: algunos lo ignoran, y bibliotecas como Hugging Face Transformers usan decodificación voraz si no se activa el muestreo. Una semilla fija con una petición idéntica, una caché de respuestas en tu aplicación, un top-p o top-k muy estrecho o un prompt con una única respuesta evidente también repiten el mismo texto.' },
           ],
         },
 
@@ -805,7 +830,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[OpenAI. "API reference: Chat Completions"](https://platform.openai.com/docs/api-reference/chat/create) — rangos y valores predeterminados oficiales de temperature y top_p',
             '[Holtzman et al., 2020. "The Curious Case of Neural Text Degeneration"](https://arxiv.org/abs/1904.09751) — investigación sobre nucleus sampling (top-p) y sus efectos en la calidad del texto',
             '[Anthropic. "Thinking"](https://platform.claude.com/docs/en/build-with-claude/thinking) — enumera los modelos Claude que rechazan valores no predeterminados de temperature, top_p y top_k',
-            '[Google. "Gemini API: Text generation"](https://ai.google.dev/gemini-api/docs/text-generation) — configuración de generación de Gemini, incluida temperature',
+            '[Google. "Gemini API: Text generation"](https://aistudio.google.com/docs/text-generation) — configuración de generación de Gemini, incluida temperature',
+            '[OpenAI. "Using GPT-6 Astra"](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — cuándo quitar temperature, top_p y top_logprobs',
+            '[Anthropic. "Migrating to API version 2026-10-21"](https://platform.claude.com/docs/en/api/migration-2026-10-21) — parámetros de muestreo en la versión de API más nueva',
+            '[Ollama. "Modelfile reference"](https://docs.ollama.com/modelfile) — valores de muestreo por defecto en modelos locales',
+            '[Documentación del servidor llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — orden por defecto de los samplers',
+            '[Hugging Face. "Generation strategies"](https://huggingface.co/docs/transformers/generation_strategies) — decodificación voraz y muestreo',
           ],
         },
       },
@@ -818,7 +848,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'درجة الحرارة و⁨Top-P⁩: تحكّم في إبداع الذكاء الاصطناعي',
       intro: 'تتحكم درجة الحرارة وTop-P في مدى المجازفة أو التحفظ في اختيار الكلمات لدى الذكاء الاصطناعي. بضبط هذين المعاملَين، توازن بين الإبداع والموثوقية — فالقيم المرتفعة تُنتج مخرجات مفاجئة ومتنوعة، بينما تُنتج القيم المنخفضة مخرجات آمنة ومتوقعة.',
       publishDate: '2026-03-22',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-13',
       seoTitle: '⁨Temperature⁩ و⁨Top-P 2026⁩: اضبط الإبداع والدقة',
       metaDescription: '⁨Temperature⁩ من ⁨0⁩ إلى ⁨2⁩ و⁨Top-P⁩ من ⁨0.1⁩ إلى ⁨1.0⁩: تحكم في عشوائية ⁨LLMs⁩ للكود والملخصات والعصف الذهني. نطاقات مُختبرة على ⁨ChatGPT⁩ و⁨Claude⁩ و⁨Gemini⁩.',
       readTime: '١٠ دقائق للقراءة',
@@ -831,12 +861,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'درجة الحرارة وTop-P: تحكّم في إبداع الذكاء الاصطناعي',
         description: 'تعلّم كيف تتحكم درجة الحرارة وTop-P في عشوائية الذكاء الاصطناعي. إعدادات عملية للترميز والملخصات والعصف الذهني والتوازن بين الإبداع والموثوقية.',
         datePublished: '2026-03-22',
-        dateModified: '2026-10-19',
+        dateModified: '2026-12-13',
         url: 'https://www.promptquorum.com/ar/prompt-engineering/temperature-and-top-p-control-ai-creativity',
         inLanguage: 'ar',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
-        keywords: ['درجة الحرارة', 'top-p', 'nucleus sampling', 'عشوائية الذكاء الاصطناعي', 'إعداد LLM', 'الإبداع', 'GPT-6.2 Astra', 'Claude', 'Gemini'],
+        keywords: ['درجة الحرارة', 'top-p', 'nucleus sampling', 'عشوائية الذكاء الاصطناعي', 'إعداد LLM', 'الإبداع', 'GPT-6.3 Astra', 'Claude', 'Gemini'],
       },
       gammaEmbedUrl: '/presentations/temperature-and-top-p-static.html',
       gammaDescription: 'يتناول العرض التقديمي: كيف تتحكم درجة الحرارة في عينات الاحتمالية (النطاق 0.0–2.0)، وكيف يحدّ nucleus sampling لـ top-p من اختيار الرموز، وإعدادات محددة لستة حالات استخدام (كود، إبداعي، واقعي، محادثة) وجدول مرجعي سريع. نزّل PDF كبطاقة مرجعية لمعاملات درجة الحرارة وTop-P.',
@@ -870,7 +900,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**يجب على معظم المستخدمين ضبط أحدهما والإبقاء على الآخر عند قيمته الافتراضية.** ضبط كليهما في آنٍ واحد يجعل من المستحيل معرفة أيٍّ من الإعدادات أفاد.',
             '**تصميم الطلب لا يزال أهم من ضبط الأشرطة.** صحّح أولًا التعليمات المبهمة، ثم اضبط المعاملات إذا لزم.',
             '**تتطلب حالات الاستخدام المختلفة إعدادات مختلفة:** الكود يتطلب درجة حرارة منخفضة، والعصف الذهني يكافئ القيم المرتفعة.',
-            '**تأكد من وجود المقبض قبل أن تضبطه:** نماذج Claude الحالية من Anthropic ونماذج الاستدلال من OpenAI ترفض بخطأ أي قيمة لدرجة الحرارة أو top-p تختلف عن الافتراضية.',
+            '**تأكد من أن الإعداد ما زال يعمل قبل ضبطه:** نماذج Claude الحالية ونماذج الاستدلال من OpenAI تُرجع خطأ للقيم غير الافتراضية، وGemini 3.6 والأحدث يتجاهلها.',
           ],
         },
 
@@ -908,29 +938,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         toppBehavior: {
-          content: '**تأثيرات Top-P:** المنخفض (0.1–0.3) يُنشئ مجموعات خيارات ضيقة جدًا ومخرجات متحفظة جدًا. المتوسط (0.5–0.7) يوازن التنوع مع الاستقرار. المرتفع (0.8–1.0) يوسّع مجموعة الخيارات ويشجع على الإبداع، مشابهًا لدرجة الحرارة المرتفعة. **مهم:** يربط كثير من مزودي الخدمة هذه الإعدادات أو يقيّدونها. تتجاهل نماذج GPT من OpenAI في الغالب top-p إذا تم تعيين درجة الحرارة صراحةً. أما في نماذج Anthropic الحالية فكلا المعاملين مقفلان تمامًا على قيمهما الافتراضية (انظر أدناه). تحقق دائمًا من توثيق مزودك — نفس الأرقام لا تعني الشيء ذاته عبر جميع النماذج.',
+          content: '**تأثيرات Top-P:** المنخفض (0.1–0.3) يُنشئ مجموعات خيارات ضيقة جدًا ومخرجات متحفظة جدًا. المتوسط (0.5–0.7) يوازن التنوع مع الاستقرار. المرتفع (0.8–1.0) يوسّع مجموعة الخيارات ويشجع على الإبداع، مشابهًا لدرجة الحرارة المرتفعة. **مهم:** يتعامل المزودون مع هذه الإعدادات بطرق مختلفة. يوصي مرجع API من OpenAI بتغيير temperature أو top_p لا كليهما، وتقفل نماذج Claude الحالية الاثنين عند القيم الافتراضية (انظر أدناه). والأرقام نفسها لا تعني الشيء ذاته في كل النماذج.',
         },
 
 
         providerLimits: {
           title: 'ليست كل النماذج تقبل قيمة لدرجة الحرارة بعد الآن',
           snippets: [
-            { type: 'in-one-sentence', text: 'ترفض عدة نماذج متقدمة الآن أي قيمة لدرجة الحرارة أو top-p تختلف عن الافتراضية وتُرجع خطأ، لذا تحقق أولًا من أن المعامل ما زال موجودًا.' },
-            { type: 'in-plain-terms', text: 'في بعض أحدث النماذج اختفت المقابض تمامًا. إذا فشل طلبك فهذا يعني أن الإعداد رُفض، لا أنه تم تجاهله.' },
+            { type: 'in-one-sentence', text: 'ترفض عدة نماذج حالية قيم temperature وtop-p المخصصة أو تتجاهلها، لذا تأكد أولًا من أن المعامل ما زال يعمل.' },
+            { type: 'in-plain-terms', text: 'في بعض أحدث النماذج لم تعد المنزلقات تفعل شيئًا: بعضها يُرجع خطأ وبعضها يُسقط القيمة بصمت.' },
           ],
           content: [
-            '**عدد متزايد من النماذج المتقدمة لم يعد يقبل أي قيمة لدرجة الحرارة أو top-p على الإطلاق — فهي تُرجع خطأ بدلًا من مخرجات معدَّلة.** النماذج العاملة بوضع الاستدلال تبني إجابتها عبر جولات داخلية متعددة من الصياغة والتحقق، ويقفل المزودون معاملات العينات حتى تبقى هذه العملية معايَرة. تحقق من وجود المقبض في النموذج الذي تستدعيه قبل أن تنفق وقتًا في ضبطه.',
-            '**Anthropic:** في Claude Opus 5.5 وClaude Sonnet 5.5 (وكذلك Claude Opus 4.7 و4.8)، تؤدي أي قيمة غير افتراضية لـ temperature أو top_p أو top_k إلى خطأ 400 في كل طلب — وليس فقط عند تفعيل التفكير. أما في نماذج Claude الأقدم فيسري القيد أثناء التفكير فقط، ويُقبل فيه top_p بين 0.95 و1.0.',
-            '**OpenAI:** يوصي دليل GPT-6 من OpenAI بإزالة temperature وtop_p وtop_logprobs كلما كان جهد الاستدلال غير "none". لا يدعم GPT-6.2 Astra وGPT-6.2 Sol القيمة "none"، لذا تنطبق التوصية على كل طلب فيهما؛ أما GPT-6 Luna فيدعم "none". وكانت نماذج الاستدلال الأقدم من عائلة GPT-5 ترفض القيم غير الافتراضية برسالة "Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported."',
-            '**Google:** لا يزال Gemini يتيح temperature وtopP عبر generationConfig، لذا تنطبق النطاقات الواردة في هذا الدليل على نماذج Gemini مباشرةً.',
-            '**النماذج المحلية:** تتيح Ollama وLM Studio وllama.cpp كلا المعاملين في كل نموذج، دون أي قفل من جهة المزود. إذا أردت أن تلمس الفرق بين 0.2 و0.9 على الطلب نفسه، فإن [النموذج المحلي](https://www.promptquorum.com/local-llms) هو أرخص مكان للاختبار.',
-            'عندما تكون المعاملات مقفلة، توجّه النموذج عبر الطلب نفسه: اطلب إجابة واحدة قاطعة بصيغة مخرجات محددة بدقة حيث كنت ستخفض درجة الحرارة، واطلب صراحةً عدة بدائل مختلفة بوضوح حيث كنت سترفعها. وإذا وفّر المزود تحكمًا في مستوى جهد الاستدلال، فهذا هو الإعداد الذي حلّ محل درجة الحرارة.',
+            '**يتزايد عدد النماذج التي لم تعد تطبق temperature أو top-p: بعضها يُرجع خطأ وبعضها يتجاهل القيمة.** تحقق مما يفعله نموذجك بالمعامل قبل أن تنفق وقتًا في ضبطه.',
+            '**Anthropic:** في نماذج Claude الحالية، ومنها Claude Opus 5.5 وSonnet 5.5 وHaiku 5.5 وFable 5.2 (وكذلك Opus 4.7 و4.8)، تؤدي أي قيمة غير افتراضية لـ temperature أو top_p أو top_k إلى خطأ 400 في كل طلب. القيمة الافتراضية لـ top_p فيها 0.99، وإرسال temperature وtop_p معًا يفشل حتى بالقيم الافتراضية. ابتداءً من إصدار API 2026-10-21 يؤدي إرسال أي من الثلاثة بأي قيمة إلى خطأ 400 في كل النماذج. وفي النماذج الأقدم مع إصدارات API السابقة ينطبق القيد فقط أثناء تفعيل التفكير (ويُقبل top_p حينها بين 0.95 و1.0).',
+            '**OpenAI:** يوصي دليل GPT-6 Astra من OpenAI بإزالة temperature وtop_p وtop_logprobs كلما كان جهد الاستدلال غير "none". لا يدعم GPT-6.3 Astra وGPT-6.2 Sol القيمة "none"، فينطبق ذلك عليهما في كل طلب، بينما يدعمها GPT-6 Luna. وكانت نماذج الاستدلال السابقة من عائلة GPT-5 ترفض القيم غير الافتراضية برسالة "Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported."',
+            '**Google:** تذكر وثائق Google أن Gemini 4 وGemini 3.6 والأحدث تتجاهل القيم المخصصة لـ temperature وtop_p وtop_k، وتُرجع ترويسات تحذير بالإيقاف، وتنصح بإزالة هذه المعاملات. لذلك لا توجّه النطاقات في هذا الدليل تلك النماذج.',
+            '**النماذج المحلية:** يتيح Ollama وLM Studio وllama.cpp ضبط المعاملين دون قفل من المزود. القيم الافتراضية في Modelfile الخاص بـ Ollama هي temperature 0.8 وtop_p 0.9 وtop_k 40. ولتلمس الفرق بين 0.2 و0.9 على الطلب نفسه استخدم [نموذجًا محليًا](https://www.promptquorum.com/local-llms).',
+            'عندما تكون المعاملات مقفلة أو مُتجاهَلة، وجّه النموذج عبر الطلب: اطلب إجابة واحدة معتمدة بتنسيق إخراج دقيق حيث كنت ستخفض درجة الحرارة، واطلب عدة بدائل متمايزة بوضوح حيث كنت سترفعها. وإذا وفّر المزود تحكمًا في جهد الاستدلال فاستخدمه لتحديد مقدار العمل الذي يبذله النموذج في الطلب.',
           ],
           callouts: [
             {
               type: 'warning',
-              label: 'الرفض ليس انعدام أثر',
-              text: 'من السهل قراءة الطلب المرفوض على أنه "الإعداد لم يُحدث فرقًا". لكن خطأ 400 يعني أن المعامل رُفض، أي أن التشغيل لم يحدث أصلًا بالقيمة التي اخترتها.'
+              label: 'الخطأ يختلف عن التجاهل الصامت',
+              text: 'خطأ 400 يعني أن التشغيل لم يحدث أصلًا بقيمتك. أما التجاهل الصامت فأصعب في الملاحظة: ينجح الطلب لكن إعدادك لا أثر له. راجع وثائق النموذج وترويسات الاستجابة.'
             }
           ],
         },
@@ -952,7 +982,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         useCases: {
           title: 'الإعدادات الموصى بها حسب حالة الاستخدام',
           items: [
-            '**الترميز، إعادة الهيكلة، تصحيح الأخطاء:** درجة الحرارة 0.1–0.3، Top-P 0.95. يجب أن تكون بناء الجملة صحيحة، والإبداع مشتِّت. الإعدادات المنخفضة تمنع أسماء الدوال الهلوسية أو العيوب المنطقية.',
+            '**الترميز، إعادة الهيكلة، تصحيح الأخطاء:** درجة الحرارة 0.1–0.3، Top-P 0.95. يجب أن تكون بناء الجملة صحيحة، والإبداع مشتِّت. الإعدادات المنخفضة تقلل التباين العشوائي، لكنها لا تستبعد أسماء دوال مختلقة أو أخطاء منطقية.',
             '**الملخصات والشرح:** درجة الحرارة 0.4–0.6، Top-P 0.9. تريد الوضوح والاتساق، لكن بعض التنوع في الصياغة مقبول. درجة الحرارة المنخفضة جدًا قد تجعل الملخصات آلية.',
             '**العصف الذهني، نسخ التسويق، التنويعات الإبداعية:** درجة الحرارة 0.7–1.0، Top-P 1.0. الإعدادات المرتفعة تشجع على التوليفات غير المتوقعة والصياغات الجديدة. ستحتاج إلى تصفية مخرجات أكثر، لكنك تحصل على أفكار أكثر أصالة.',
             '**استخراج البيانات والمخرجات المنظمة:** درجة الحرارة 0.0–0.2، Top-P 0.95. يجب أن يكون التنسيق دقيقًا. العشوائية الأعلى تدعو إلى أخطاء في التحليل والحقول المفقودة.',
@@ -997,7 +1027,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'كيف يساعدك PromptQuorum في ضبط درجة الحرارة وTop-P',
           content: [
             'عادةً، اختبار إعدادات درجة الحرارة وTop-P يعني تشغيل نفس الطلب مرات عديدة عبر نماذج متعددة، مع تسجيل المخرجات ومقارنتها يدويًا — مضنٍ وصعب التتبع. PromptQuorum يُبسّط هذه العملية.',
-            '**مقارنات متعددة النماذج:** أرسل طلبًا بإعدادات درجة حرارة/top-p مختلفة إلى أكثر من 25 نموذجًا مما يقبلها (نماذج Gemini، وGPT-6 Luna بجهد استدلال "none"، وMistral، ونماذج Ollama المحلية) في إرسال واحد. شاهد فورًا أيٌّ من النماذج يبقى مستقرًا عند درجة حرارة أعلى وأيٌّها يُنتج أفضل مخرجات إبداعية عند إعدادك المستهدف.',
+            '**مقارنات متعددة النماذج:** أرسل طلبًا واحدًا إلى عدة نماذج دفعة واحدة، مع تطبيق قيم درجة الحرارة وtop-p على النماذج التي تقبلها (مثل GPT-6 Luna بجهد استدلال "none" وMistral ونماذج Ollama المحلية). ستعرف أي نموذج يبقى مستقرًا عند حرارة أعلى وأيها يقدم أفضل ناتج إبداعي بإعدادك المستهدف.',
             '**الإجماع والتسجيل:** شاهد جميع المخرجات جنبًا إلى جنب مع تحليل Quorum الذي يُقيّم خطر الهلوسة واتساق الأسلوب والملاءمة. اختر التوليفة النموذج + الإعداد الأنسب لتوازن الإبداع-الموثوقية في مهمتك.',
           ],
         },
@@ -1009,7 +1039,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
         recipeSafe: {
           items: [
-            '**وضع واقعي آمن:** درجة الحرارة 0.2، Top-P 0.95 | مثالي لـ Q&A، الملخصات، استخراج البيانات، المهام المبنية على الحقائق | المخرجات: موثوقة، متسقة، أدنى هلوسة',
+            '**وضع واقعي آمن:** درجة الحرارة 0.2، Top-P 0.95 | مثالي لـ Q&A، الملخصات، استخراج البيانات، المهام المبنية على الحقائق | المخرجات: موثوقة، متسقة، تباين أقل',
             '**الوضع الافتراضي المتوازن:** درجة الحرارة 0.5، Top-P 0.9 | مثالي لمعظم المهام العامة، الشرح، الكتابة العامة | المخرجات: طبيعية، مستقرة، مع بعض التنوع',
             '**وضع العصف الذهني الإبداعي:** درجة الحرارة 0.8، Top-P 1.0 | مثالي لتوليد الأفكار، نسخ التسويق، السرد القصصي، التنويعات | المخرجات: متنوعة، مفاجئة، خيارات كثيرة للتصفية',
             '**وضع الإجابة المختصرة:** درجة الحرارة 0.3، Top-P 0.95 | مثالي للإجابات المباشرة، القرارات السريعة، المخرجات الموجزة | المخرجات: سريعة، مباشرة، توسّع أدنى',
@@ -1023,7 +1053,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**ضبط كليهما على الحد الأقصى وتوقّع الموثوقية.** درجة حرارة مرتفعة + top-p مرتفع = أقصى عشوائية. افعل هذا فقط إذا كنت تقوم بعصف ذهني أو تجارب.',
             '**تغيير كلا المقبضين في آنٍ واحد.** لن تعرف أيٌّ من الإعدادات أفاد أو أضر. غيّر واحدًا، لاحظ، ثم غيّر الآخر إذا لزم.',
             '**محاولة إصلاح طلب رديء بالأشرطة.** تعليمة غير دقيقة عند أي درجة حرارة لا تزال تُنتج مخرجات رديئة. أصلح الطلب أولًا.',
-            '**افتراض أن كل نموذج لا يزال لديه مقبض لدرجة الحرارة.** نماذج Claude الحالية من Anthropic ترفض القيم غير الافتراضية رفضًا تامًا، ودليل GPT-6 من OpenAI يوصي بإزالتها في نماذج الاستدلال، وحتى بين النماذج التي تقبلها لا يعني الرقم نفسه الشيء ذاته — فدرجة الحرارة 0.7 على نموذج Gemini ليست كـ 0.7 على بناء Llama محلي، ودليل Gemini 3 من Google يوصي بترك درجة الحرارة عند قيمتها الافتراضية 1.0. اختبر النموذج الذي تستدعيه بالضبط.',
+            '**افتراض أن كل نموذج ما زال يملك إعدادًا لدرجة الحرارة.** نماذج Claude الحالية ترفض القيم غير الافتراضية، ودليل GPT-6 Astra يوصي بإزالتها عند تفعيل الاستدلال، وتقول Google إن Gemini 4 و3.6 والأحدث تتجاهلها. وحيث تُطبَّق القيمة قد يختلف سلوك الرقم نفسه. اختبر النموذج الذي تستدعيه بالضبط.',
             '**عدم اختبار عدد كافٍ من التشغيلات.** مخرجة واحدة عند درجة الحرارة 0.5 قد تكون قيمة شاذة. شغّل على الأقل 3–5 مرات لرؤية السلوك النموذجي.',
             '**ضبط درجة الحرارة على 0 وتوقّع الدقة المثالية.** درجة الحرارة المنخفضة تقلل العشوائية، لكنها لا تلغي الهلوسات. الهلوسات تأتي من ثغرات في بيانات التدريب، وليس من العينات العشوائية.',
             '**تجاهل كليًا أن مزودك قد يتجاهل top-p.** بعض النماذج تفعل ذلك؛ وبعضها لا. راجع التوثيق لتجنّب إضاعة الوقت في ضبط مقبض معطّل.',
@@ -1044,12 +1074,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: {
           faqs: [
             { q: 'هل يجب أن أضبط درجة الحرارة أولًا أم Top-P؟', a: 'درجة الحرارة. لها تأثير أوضح. أبقِ على top-p عند قيمة افتراضية (0.9–1.0) حتى تتضح لك تأثيرات درجة الحرارة على مهمتك، ثم اضبط top-p إذا لزم.' },
-            { q: 'لماذا يتجاهل نموذجٌ ما إعداد درجة الحرارة الخاص بي؟', a: 'في الغالب هو لا يتجاهله بل يرفضه. نماذج Claude الحالية من Anthropic ونماذج الاستدلال من OpenAI تُرجع خطأ 400 عند ضبط درجة الحرارة أو top-p على قيمة غير افتراضية، وبعض الإعدادات الأقدم تقيّد أحد المعاملين بصمت عند ضبط الآخر صراحةً. راجع توثيق مزودك، واقرأ الطلب الفاشل على أنه رفض لا على أنه إعداد بلا أثر.' },
+            { q: 'لماذا يتجاهل نموذجٌ ما إعداد درجة الحرارة الخاص بي؟', a: 'إما أنه يرفضه أو يتجاهله. نماذج Claude الحالية ونماذج الاستدلال من OpenAI تُرجع خطأ عندما تكون درجة الحرارة أو top-p غير افتراضية، بينما يقبل Gemini 4 وGemini 3.6 والأحدث الطلب ويتجاهل القيمة. راجع وثائق المزود وترويسات الاستجابة.' },
             { q: 'هل يمكنني ضبط درجة الحرارة على 0 لضمان الصحة؟', a: 'لا. درجة الحرارة 0.0 تعني "اختر دائمًا الكلمة الأكثر احتمالًا"، وهو شبه حتمي لكنه ليس دائمًا صحيحًا. الهلوسات تتعلق بثغرات في بيانات التدريب ووضوح المهمة، وليس بالعينات العشوائية. ادمج درجة الحرارة المنخفضة مع طلبات واضحة وربط بمصادر للحصول على موثوقية أفضل.' },
             { q: 'لماذا لا أزال أرى هلوسات مع درجة الحرارة المنخفضة؟', a: 'تحدث الهلوسات عندما تكون لدى بيانات تدريب النموذج ثغرات أو المهمة غامضة — وليس فقط بسبب العينات العشوائية. إعداد درجة الحرارة المنخفض سيكون متسقًا في هلوساته، لكنه لن يلغيها. استخدم RAG أو قيود مصدر صريحة لتقليلها.' },
-            { q: 'هل تختلف الإعدادات الموصى بها بين GPT-6.2 Astra وClaude Opus 5.5 وGemini 4 Argon؟', a: 'الفرق أكبر من "قليلًا" — فالنماذج الرائدة صارت تتوقع منك ألا تعبث بهذا الإعداد. يرفض Claude Opus 5.5 (وكذلك Claude Sonnet 5.5) أي درجة حرارة أو top-p غير افتراضية رفضًا تامًا. ويوصي دليل GPT-6 من OpenAI بإزالة temperature وtop_p كلما كان جهد الاستدلال غير "none"، وهذا يعني في GPT-6.2 Astra كل طلب لأنه لا يدعم "none". ويوصي دليل Gemini 3 من Google بشدة بإبقاء درجة الحرارة عند قيمتها الافتراضية 1.0؛ وفي Gemini 4 Argon راجع وثائق Google الحالية قبل تغييرها. اختبر النموذج والوضع اللذين تستدعيهما بالضبط.' },
-            { q: 'كم عدد التشغيلات الذي أحتاجه لمقارنة الإعدادات بشكل عادل؟', a: 'على الأقل 3–5 لكل إعداد لرؤية السلوك النموذجي. أكثر إذا كنت تعمل بدرجات حرارة مرتفعة حيث يكون التباين في المخرجات عاليًا.' },
-            { q: 'ماذا أفعل إذا رفض نموذجي معامل درجة الحرارة؟', a: 'وجّه النموذج عبر الطلب بدلًا من ذلك. حيث كنت ستخفض درجة الحرارة، اطلب إجابة واحدة قاطعة بصيغة مخرجات محددة بدقة؛ وحيث كنت سترفعها، اطلب صراحةً عدة بدائل مختلفة بوضوح. وإذا أتاح المزود تحكمًا في مستوى جهد الاستدلال، فهذا هو الإعداد الذي يحل محل درجة الحرارة. نماذج Claude الحالية من Anthropic ونماذج الاستدلال من OpenAI تُرجع خطأ بدل تجاهل القيمة بصمت.' },
+            { q: 'هل تختلف الإعدادات الموصى بها بين GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Carbon؟', a: 'الفرق ليس بسيطًا: الأفضل في الثلاثة عدم إرسال الإعداد. يرفض Claude Opus 5.5 أي قيمة غير افتراضية لدرجة الحرارة أو top-p. ولا يدعم GPT-6.3 Astra جهد الاستدلال "none"، وفي هذه الحالة توصي OpenAI بإزالة temperature وtop_p. ويتجاهل Gemini 4 Carbon القيم المخصصة. وجّه هذه النماذج عبر الطلب.' },
+            { q: 'كم عدد التشغيلات الذي أحتاجه لمقارنة الإعدادات بشكل عادل؟', a: 'من 3 إلى 5 مرات على الأقل لكل إعداد لرؤية السلوك المعتاد، وأكثر عند درجات الحرارة العالية حيث يزداد تباين المخرجات. ويمكن لميزة التشغيل المتعدد في PromptQuorum إرسال التكرارات نيابة عنك.' },
+            { q: 'ماذا أفعل إذا رفض نموذجي معامل درجة الحرارة؟', a: 'وجّه النموذج عبر الطلب. حيث كنت ستخفض درجة الحرارة اطلب إجابة واحدة معتمدة بتنسيق دقيق، وحيث كنت سترفعها اطلب عدة بدائل متمايزة بوضوح. وإذا وفّر المزود تحكمًا في جهد الاستدلال فاستخدمه لتحديد مقدار عمل النموذج. تُرجع نماذج Claude الحالية ونماذج الاستدلال من OpenAI خطأ لهذه القيمة، بينما تتجاهلها نماذج Gemini الأحدث.' },
+            { q: 'ما هو top-p (nucleus sampling)؟', a: 'يُبقي top-p أصغر مجموعة من الرموز التالية الأكثر احتمالًا التي يبلغ مجموع احتمالاتها p، ثم يختار من داخلها فقط. مثال: إذا كانت احتمالات أربعة مرشحين 0.60 و0.25 و0.10 و0.05 وكانت قيمة top-p تساوي 0.9، تبقى الثلاثة الأولى (مجموعها 0.95) ويُستبعد الرابع. تصغر المجموعة حين يكون النموذج واثقًا وتكبر حين يتردد.' },
+            { q: 'ما الفرق بين temperature وtop-p، وأيهما يُطبَّق أولًا؟', a: 'تغيّر temperature توزيع الاحتمالات بين الرموز المرشحة، ويقطع top-p الطرف غير المحتمل من القائمة. يعتمد الترتيب على البرنامج: يطبق llama.cpp افتراضيًا temperature بعد top-k وtop-p، وقد تطبقها مكتبات أخرى قبلهما. لذلك لا يتصرف الجمع نفسه من القيم بالطريقة ذاتها في كل مكان.' },
+            { q: 'ما هو top-k وكيف يختلف عن top-p؟', a: 'يُبقي top-k عددًا ثابتًا من الرموز الأكثر احتمالًا، مثل 40. أما top-p فيُبقي عددًا متغيرًا بحسب الاحتمال التراكمي، فيتكيف مع مدى ثقة النموذج. توفر الأدوات المحلية مثل Ollama الاثنين، وترفض نماذج Claude الحالية قيم top_k غير الافتراضية.' },
+            { q: 'ما درجة الحرارة المناسبة مع Claude للحقائق أو استخراج البيانات أو القصص الإبداعية؟', a: 'في نماذج Claude وإصدارات API التي ما زالت تقبلها، تُختار قيمة قريبة من 0 للأسئلة الواقعية واستخراج البيانات، وأعلى نطاق Claude أي 1.0 للكتابة الإبداعية غير المتوقعة. ترفض نماذج Claude الحالية القيم غير الافتراضية، فاطلب في الطلب إجابة دقيقة بتنسيق ثابت أو عدة أفكار قصصية متمايزة.' },
+            { q: 'لماذا أحصل على مخرجات متطابقة عند درجة حرارة 0.7؟', a: 'تأكد أولًا من وصول القيمة إلى النموذج: بعض النماذج تتجاهلها، ومكتبات مثل Hugging Face Transformers تستخدم الاختيار الجشع ما لم يُفعَّل أخذ العينات. كما أن البذرة الثابتة مع طلب متطابق، أو ذاكرة استجابات في تطبيقك، أو top-p أو top-k ضيقًا جدًا، أو طلبًا له إجابة واحدة واضحة، تكرر النص نفسه.' },
           ],
         },
 
@@ -1066,7 +1101,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[OpenAI. "API reference: Chat Completions"](https://platform.openai.com/docs/api-reference/chat/create) — النطاقات والقيم الافتراضية الرسمية لـ temperature وtop_p',
             '[Holtzman et al., 2020. "The Curious Case of Neural Text Degeneration"](https://arxiv.org/abs/1904.09751) — بحث حول nucleus sampling (top-p) وتأثيره على جودة النص',
             '[Anthropic. "Thinking"](https://platform.claude.com/docs/en/build-with-claude/thinking) — يسرد نماذج Claude التي ترفض القيم غير الافتراضية لـ temperature وtop_p وtop_k',
-            '[Google. "Gemini API: Text generation"](https://ai.google.dev/gemini-api/docs/text-generation) — إعدادات التوليد في Gemini بما فيها temperature',
+            '[Google. "Gemini API: Text generation"](https://aistudio.google.com/docs/text-generation) — إعدادات التوليد في Gemini بما فيها temperature',
+            '[OpenAI. "Using GPT-6 Astra"](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — متى تُزال temperature وtop_p وtop_logprobs',
+            '[Anthropic. "Migrating to API version 2026-10-21"](https://platform.claude.com/docs/en/api/migration-2026-10-21) — معاملات أخذ العينات في إصدار API الأحدث',
+            '[Ollama. "Modelfile reference"](https://docs.ollama.com/modelfile) — القيم الافتراضية لأخذ العينات في النماذج المحلية',
+            '[وثائق خادم llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — الترتيب الافتراضي للمُعاينات',
+            '[Hugging Face. "Generation strategies"](https://huggingface.co/docs/transformers/generation_strategies) — الاختيار الجشع وأخذ العينات',
           ],
         },
       },
@@ -1079,7 +1119,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Temperatura e Top-P: Controle a Criatividade da IA',
       intro: 'Temperatura e top-p controlam quão aventureiras ou conservadoras são as escolhas de palavras da IA. Ajustando esses parâmetros, você equilibra criatividade versus confiabilidade — valores mais altos produzem saídas surpreendentes e variadas; valores mais baixos produzem saídas seguras e previsíveis.',
       publishDate: '2026-03-22',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-13',
       seoTitle: 'Temperatura e Top-P 2026: ajuste criatividade e precisão',
       metaDescription: 'Temperatura 0–2 e Top-P 0,1–1,0: defina criatividade e precisão da IA. Guia prático com valores ideais para escrita criativa, código e chat.',
       readTime: '9 min de leitura',
@@ -1092,7 +1132,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Temperatura e Top-P: Controle a Criatividade da IA',
         description: 'Temperatura e top-p controlam a aleatoriedade das saídas de LLM. Aprenda os valores ideais para cada caso de uso e como ajustar esses parâmetros.',
         datePublished: '2026-03-22',
-        dateModified: '2026-10-19',
+        dateModified: '2026-12-13',
         url: 'https://www.promptquorum.com/pt/prompt-engineering/temperature-and-top-p-control-ai-creativity',
         inLanguage: 'pt-BR',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
@@ -1131,7 +1171,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**A maioria dos usuários deve ajustar um e manter o outro no padrão.** Mexer nos dois ao mesmo tempo torna impossível saber qual deles ajudou.',
             '**Temperatura 0 não é 100% determinística** — variações de hardware e de ponto flutuante ainda podem alterar um token. É o mais próximo que dá para chegar, não uma garantia.',
             '**O design do prompt ainda pesa mais do que os controles.** Corrija instruções vagas primeiro, depois ajuste os parâmetros se ainda for necessário.',
-            '**Confirme que o controle existe antes de ajustá-lo:** os modelos Claude atuais da Anthropic e os modelos de raciocínio da OpenAI rejeitam com erro qualquer temperatura ou top-p fora do padrão.',
+            '**Confira se o controle ainda funciona antes de ajustá-lo:** os modelos Claude atuais e os de raciocínio da OpenAI retornam erro para valores fora do padrão, e o Gemini 3.6 ou mais novo os ignora.',
           ],
         },
 
@@ -1172,29 +1212,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         toppBehavior: {
-          content: '**Efeitos do top-p:** Baixo (0,1–0,3) cria conjuntos de opções muito estreitos e saídas altamente conservadoras. Médio (0,5–0,7) equilibra diversidade com estabilidade. Alto (0,8–1,0) amplia o conjunto de opções e incentiva a criatividade, de forma semelhante à temperatura alta. **Importante:** muitos provedores vinculam ou limitam essas configurações. Os modelos GPT da OpenAI costumam ignorar o top-p quando a temperatura é definida explicitamente. Já nos modelos atuais da Anthropic, os dois parâmetros ficam travados nos valores padrão (veja abaixo). Sempre verifique a documentação do seu provedor — os mesmos números não significam a mesma coisa em todos os modelos.',
+          content: '**Efeitos do top-p:** Baixo (0,1–0,3) cria conjuntos de opções muito estreitos e saídas altamente conservadoras. Médio (0,5–0,7) equilibra diversidade com estabilidade. Alto (0,8–1,0) amplia o conjunto de opções e incentiva a criatividade, de forma semelhante à temperatura alta. **Importante:** os provedores tratam esses ajustes de formas diferentes. A referência da API da OpenAI recomenda alterar temperature ou top_p, não os dois, e os modelos Claude atuais travam ambos nos valores padrão (veja abaixo). Os mesmos números não significam a mesma coisa em todos os modelos.',
         },
 
 
         providerLimits: {
           title: 'Nem Todo Modelo Ainda Aceita um Valor de Temperatura',
           snippets: [
-            { type: 'in-one-sentence', text: 'Vários modelos de fronteira agora rejeitam com erro qualquer temperatura ou top-p fora do padrão, então confirme se o parâmetro ainda existe antes de ajustá-lo.' },
-            { type: 'in-plain-terms', text: 'Em alguns dos modelos mais novos os controles simplesmente sumiram. Se a sua requisição falhar, o ajuste foi recusado — não ignorado.' },
+            { type: 'in-one-sentence', text: 'Vários modelos atuais rejeitam ou ignoram valores próprios de temperatura e top-p, então confira primeiro se o parâmetro ainda funciona.' },
+            { type: 'in-plain-terms', text: 'Em alguns dos modelos mais novos os controles não fazem mais nada: uns retornam erro, outros descartam o valor sem avisar.' },
           ],
           content: [
-            '**Um número crescente de modelos de fronteira não aceita mais nenhum valor de temperatura ou top-p: eles retornam um erro em vez de uma saída ajustada.** Modelos em modo de raciocínio constroem a resposta em várias rodadas internas de rascunho e verificação, e os provedores travam os parâmetros de amostragem para manter esse processo calibrado. Confirme se o controle ainda existe no modelo que você vai chamar antes de gastar tempo ajustando.',
-            '**Anthropic:** no Claude Opus 5.5 e Claude Sonnet 5.5 (e no Claude Opus 4.7 e 4.8), um valor de temperature, top_p ou top_k diferente do padrão retorna erro 400 em toda requisição — não apenas quando o raciocínio está ligado. Em modelos Claude mais antigos a restrição vale só enquanto o raciocínio está ativo, e nesse caso top_p é aceito entre 0,95 e 1,0.',
-            '**OpenAI:** o guia do GPT-6 da OpenAI diz para remover temperature, top_p e top_logprobs sempre que o esforço de raciocínio não for "none". O GPT-6.2 Astra e o GPT-6.2 Sol não aceitam "none", então nesses modelos a orientação vale para toda requisição; o GPT-6 Luna aceita "none". Os modelos de raciocínio anteriores da família GPT-5 recusavam valores fora do padrão com "Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported."',
-            '**Google:** o Gemini continua expondo temperature e topP pelo generationConfig, então as faixas deste guia valem diretamente para os modelos Gemini.',
-            '**Modelos locais:** Ollama, LM Studio e llama.cpp expõem os dois parâmetros em todos os modelos, sem trava do provedor. Se você quiser sentir a diferença entre 0,2 e 0,9 no mesmo prompt, um [modelo local](https://www.promptquorum.com/pt/local-llms) é o lugar mais barato para testar.',
-            'Quando os parâmetros estão travados, você direciona pelo prompt: peça uma única resposta canônica em um formato de saída exato onde você teria baixado a temperatura, e peça explicitamente várias alternativas bem distintas onde você a teria aumentado. Se o provedor oferecer um controle de esforço de raciocínio, é esse ajuste que substituiu a temperatura.',
+            '**Cada vez mais modelos deixam de aplicar temperatura ou top-p: uns retornam erro, outros ignoram o valor.** Veja o que o seu modelo faz com o parâmetro antes de gastar tempo no ajuste.',
+            '**Anthropic:** nos modelos Claude atuais, incluindo Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 e Fable 5.2 (e no Opus 4.7 e 4.8), um valor de temperature, top_p ou top_k fora do padrão retorna erro 400 em toda requisição. O top_p padrão deles é 0.99, e enviar temperature junto com top_p falha mesmo nos valores padrão. A partir da versão de API 2026-10-21, enviar qualquer um dos três, com qualquer valor, retorna erro 400 em todos os modelos. Em modelos anteriores com versões de API antigas, a restrição vale apenas com o raciocínio ativado (top_p é aceito então entre 0.95 e 1.0).',
+            '**OpenAI:** o guia do GPT-6 Astra da OpenAI manda remover temperature, top_p e top_logprobs sempre que o esforço de raciocínio não for "none". GPT-6.3 Astra e GPT-6.2 Sol não aceitam "none", então neles isso vale para toda requisição; o GPT-6 Luna aceita "none". Os modelos de raciocínio anteriores da família GPT-5 recusavam valores fora do padrão com "Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported."',
+            '**Google:** a documentação do Google diz que o Gemini 4 e o Gemini 3.6 ou mais novo ignoram valores próprios de temperature, top_p e top_k, retornam cabeçalhos de aviso de descontinuação e recomendam remover esses parâmetros. As faixas deste guia não controlam esses modelos.',
+            '**Modelos locais:** Ollama, LM Studio e llama.cpp permitem definir os dois parâmetros, sem bloqueio do provedor. Os padrões do Modelfile do Ollama são temperature 0.8, top_p 0.9 e top_k 40. Para sentir a diferença entre 0.2 e 0.9 no mesmo prompt, rode um [modelo local](https://www.promptquorum.com/local-llms).',
+            'Quando os parâmetros estão bloqueados ou são ignorados, conduza pelo prompt: peça uma única resposta canônica em um formato de saída exato onde você baixaria a temperatura, e peça várias alternativas bem diferentes onde a aumentaria. Se o provedor oferece um controle de esforço de raciocínio, use-o para definir quanto o modelo trabalha em uma requisição.',
           ],
           callouts: [
             {
               type: 'warning',
-              label: 'Recusa não é efeito zero',
-              text: 'É fácil ler uma requisição recusada como "o ajuste não fez nada". Um erro 400 significa que o parâmetro foi recusado, ou seja, a execução nunca aconteceu com o seu valor.'
+              label: 'Erro e descarte silencioso não são iguais',
+              text: 'Um erro 400 significa que a execução nunca aconteceu com o seu valor. O descarte silencioso é mais difícil de notar: a requisição funciona, mas o ajuste não teve efeito. Confira a documentação do modelo e os cabeçalhos da resposta.'
             }
           ],
         },
@@ -1229,7 +1269,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         useCases: {
           title: 'Configurações Recomendadas por Caso de Uso',
           items: [
-            '**Codificação, refatoração, correção de bugs:** Temperatura 0,1–0,3, top-p 0,95. A sintaxe precisa estar correta, a criatividade atrapalha. Configurações mais baixas evitam nomes de funções alucinados ou erros de lógica.',
+            '**Codificação, refatoração, correção de bugs:** Temperatura 0,1–0,3, top-p 0,95. A sintaxe precisa estar correta, a criatividade atrapalha. Configurações mais baixas reduzem a variação aleatória, mas não descartam nomes de funções inventados nem erros de lógica.',
             '**Resumos e explicações:** Temperatura 0,4–0,6, top-p 0,9. Você quer clareza e consistência, mas alguma variação na formulação é aceitável. Temperatura baixa pode deixar os resumos mecânicos.',
             '**Brainstorming, copy de marketing, variações criativas:** Temperatura 0,7–1,0, top-p 1,0. Configurações mais altas incentivam combinações inesperadas e formulações inéditas. Você vai precisar filtrar mais saídas, mas obterá ideias mais ousadas.',
             '**Extração de dados e saída estruturada:** Temperatura 0,0–0,2, top-p 0,95. O formato precisa ser exato. Maior aleatoriedade convida a erros de parsing e campos ausentes.',
@@ -1274,7 +1314,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Como o PromptQuorum Ajuda Você a Ajustar Temperatura e Top-P',
           content: [
             'Normalmente, testar configurações de temperatura e top-p significa executar o mesmo prompt várias vezes em vários modelos, registrando e comparando saídas manualmente — demorado e difícil de rastrear. O PromptQuorum simplifica esse fluxo de trabalho.',
-            '**Comparações multi-modelo:** Envie um prompt com diferentes configurações de temperatura/top-p para mais de 25 modelos que os aceitam (modelos Gemini, GPT-6 Luna com esforço de raciocínio "none", Mistral, modelos Ollama locais) em um único envio. Veja instantaneamente qual modelo permanece estável em temperaturas mais altas e qual produz a melhor saída criativa na sua configuração-alvo.',
+            '**Comparações multimodelo:** Envie um prompt a vários modelos de uma só vez, com seus valores de temperatura e top-p nos modelos que os aceitam (por exemplo, GPT-6 Luna com esforço de raciocínio "none", Mistral e modelos Ollama locais). Veja qual modelo se mantém estável em temperatura alta e qual entrega a melhor saída criativa no seu ajuste.',
             '**Estrutura baseada em frameworks:** Os frameworks do PromptQuorum garantem que suas instruções, formato e restrições estejam bem estruturados antes de você tocar em qualquer controle. Isso isola o efeito da temperatura/top-p das demais variáveis — você não mistura um prompt ruim com ajuste de parâmetros.',
             '**Consenso e pontuação:** Visualize todas as saídas lado a lado com a análise Quorum, que avalia o risco de alucinação, a consistência de estilo e a relevância. Escolha a combinação de modelo + configuração que melhor se adapta ao equilíbrio entre criatividade e confiabilidade da sua tarefa.',
             '**Recomendações automáticas de temperatura:** O PromptQuorum analisa a descrição da sua tarefa e a estrutura do prompt e então sugere faixas ideais de temperatura conforme o caso de uso (código, resumo, brainstorming etc.). Disponível tanto no app quanto na extensão do Chrome, o PromptQuorum propõe valores de temperatura além dos padrões, ajustados à sua tarefa específica e aos modelos que você usa. Em vez de adivinhar "devo usar 0,2 ou 0,7?", a ferramenta recomenda valores concretos com base na análise da tarefa — poupando você da tentativa e erro manual.',
@@ -1289,7 +1329,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
         recipeSafe: {
           items: [
-            '**Modo Factual Seguro:** Temperatura 0,2, top-p 0,95 | Ideal para Q&A, resumos, extração de dados, tarefas baseadas em fatos | Saída: Confiável, consistente, alucinação mínima',
+            '**Modo Factual Seguro:** Temperatura 0,2, top-p 0,95 | Ideal para Q&A, resumos, extração de dados, tarefas baseadas em fatos | Saída: Confiável, consistente, menos variação',
             '**Modo Equilibrado Padrão:** Temperatura 0,5, top-p 0,9 | Ideal para a maioria das tarefas gerais, explicações, escrita geral | Saída: Natural, estável, mas com alguma variação',
             '**Modo Brainstorming Criativo:** Temperatura 0,8, top-p 1,0 | Ideal para geração de ideias, copy de marketing, storytelling, variações | Saída: Diversa, surpreendente, muitas opções para filtrar',
             '**Modo de Resposta Curta:** Temperatura 0,3, top-p 0,95 (combina com [Fundamentals: Faster AI Answers: How to Prompt for Speed]) | Ideal para respostas diretas, decisões rápidas, saídas concisas | Saída: Rápida, direta, elaboração mínima',
@@ -1303,7 +1343,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Colocar ambos no máximo e esperar confiabilidade.** Temperatura alta + top-p alto = aleatoriedade máxima. Só faça isso se estiver fazendo brainstorming ou experimentando.',
             '**Mudar os dois parâmetros ao mesmo tempo.** Você não vai saber qual ajuste ajudou ou prejudicou. Mude um, observe, depois mude o outro se necessário.',
             '**Tentar corrigir um prompt ruim com os controles deslizantes.** Uma instrução vaga em qualquer temperatura ainda produz saídas ruins. Corrija o prompt primeiro.',
-            '**Presumir que todo modelo ainda tem um controle de temperatura.** Os modelos Claude atuais da Anthropic recusam de imediato valores fora do padrão, o guia do GPT-6 da OpenAI manda removê-los nos modelos de raciocínio, e entre os que aceitam, o mesmo número significa coisas diferentes: temperatura 0,7 em um modelo Gemini não é a mesma coisa que 0,7 em um build local de Llama, e o guia do Gemini 3 do Google recomenda deixar a temperatura no valor padrão de 1,0. Teste exatamente o modelo que você vai chamar.',
+            '**Presumir que todo modelo ainda tem um controle de temperatura.** Os modelos Claude atuais rejeitam valores fora do padrão, o guia do GPT-6 Astra manda removê-los com o raciocínio ativo e, segundo o Google, Gemini 4 e 3.6 ou mais novo os ignoram. Onde o valor atua, o mesmo número pode se comportar de modo diferente. Teste exatamente o modelo que você chama.',
             '**Não testar execuções suficientes.** Uma saída na temperatura 0,5 pode ser um valor atípico. Execute pelo menos 3–5 vezes para ver o comportamento típico.',
             '**Definir a temperatura como 0 e esperar correção perfeita.** Temperatura baixa reduz a aleatoriedade, mas não elimina alucinações. Alucinações vêm de lacunas nos dados de treinamento, não da amostragem aleatória.',
             '**Ignorar completamente o top-p porque seu provedor o ignora.** Alguns modelos ignoram; outros não. Verifique a documentação para evitar perder tempo ajustando um controle desativado.',
@@ -1329,7 +1369,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Por que um modelo ignora a minha configuração de temperatura?',
-              a: 'Normalmente ele não está ignorando: está recusando. Os modelos Claude atuais da Anthropic e os modelos de raciocínio da OpenAI retornam erro 400 quando a temperatura ou o top-p saem do padrão, e algumas configurações mais antigas limitam silenciosamente um parâmetro quando o outro é definido de forma explícita. Verifique a documentação do seu provedor e leia uma requisição que falhou como recusa, não como um ajuste sem efeito.',
+              a: 'Ou ele recusa ou ignora. Os modelos Claude atuais e os de raciocínio da OpenAI retornam erro quando temperatura ou top-p saem do padrão, enquanto o Gemini 4 e o Gemini 3.6 ou mais novo aceitam a requisição e ignoram o valor. Confira a documentação do provedor e os cabeçalhos da resposta.',
             },
             {
               q: 'Posso definir a temperatura como 0 para garantir a correção?',
@@ -1340,14 +1380,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: 'Alucinações acontecem quando os dados de treinamento do modelo têm lacunas ou a tarefa é ambígua — não apenas por causa da amostragem aleatória. Uma configuração de temperatura baixa será consistente em suas alucinações, mas não vai eliminá-las. Use RAG ou restrições explícitas de fonte para reduzi-las.',
             },
             {
-              q: 'As configurações recomendadas mudam entre GPT-6.2 Astra, Claude Opus 5.5 e Gemini 4 Argon?',
-              a: 'Mais do que um pouco: os modelos de ponta agora esperam que você não mexa nesse ajuste. O Claude Opus 5.5 (assim como o Claude Sonnet 5.5) rejeita de imediato qualquer temperatura ou top-p fora do padrão. O guia do GPT-6 da OpenAI diz para remover temperature e top_p sempre que o esforço de raciocínio não for "none", o que no GPT-6.2 Astra vale para toda requisição, já que ele não aceita "none". O guia do Gemini 3 do Google recomenda fortemente manter a temperatura no valor padrão de 1,0; no Gemini 4 Argon, consulte a documentação atual do Google antes de alterá-la. Teste exatamente o modelo e o modo que você vai chamar.',
+              q: 'As configurações recomendadas diferem entre GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Carbon?',
+              a: 'Mais do que um pouco: nos três, o melhor é não enviar o ajuste. O Claude Opus 5.5 rejeita qualquer temperatura ou top-p fora do padrão. O GPT-6.3 Astra não aceita o esforço de raciocínio "none", e nesse caso a OpenAI manda remover temperature e top_p. O Gemini 4 Carbon ignora valores próprios. Conduza esses modelos pelo prompt.',
             },
             {
               q: 'Quantas execuções eu preciso para comparar configurações de forma justa?',
-              a: 'Pelo menos 3–5 por configuração para ver o comportamento típico. Mais, se você estiver trabalhando com temperaturas mais altas, onde a variância da saída é maior. O recurso de múltiplas execuções do PromptQuorum lida com isso automaticamente em todos os modelos.',
+              a: 'Pelo menos 3–5 por configuração para ver o comportamento típico, e mais em temperaturas altas, onde a saída varia mais. O recurso de múltiplas execuções do PromptQuorum pode enviar as repetições para você.',
             },
-            { q: 'O que eu faço se o meu modelo recusar o parâmetro de temperatura?', a: 'Direcione pelo prompt. Onde você teria baixado a temperatura, peça uma única resposta canônica em um formato de saída exato; onde a teria aumentado, peça explicitamente várias alternativas bem distintas. Se o provedor oferecer um controle de esforço de raciocínio, é esse ajuste que substitui a temperatura. Os modelos Claude atuais da Anthropic e os modelos de raciocínio da OpenAI retornam erro em vez de ignorar o valor em silêncio.' },
+            { q: 'O que eu faço se o meu modelo recusar o parâmetro de temperatura?', a: 'Conduza pelo prompt. Onde você baixaria a temperatura, peça uma única resposta canônica em um formato de saída exato; onde a aumentaria, peça várias alternativas bem diferentes. Se o provedor oferece controle de esforço de raciocínio, use-o para definir quanto o modelo trabalha. Os modelos Claude atuais e os de raciocínio da OpenAI retornam erro para o valor, e os Gemini mais novos o ignoram.' },
+            { q: 'O que é top-p (nucleus sampling)?', a: 'O top-p mantém o menor conjunto dos próximos tokens mais prováveis cujas probabilidades somam p e sorteia apenas dentro dele. Exemplo: se quatro candidatos têm probabilidades 0,60, 0,25, 0,10 e 0,05 e o top-p é 0,9, os três primeiros ficam (0,95 no total) e o quarto é descartado. Se o modelo está seguro, o conjunto é pequeno; se hesita, ele cresce.' },
+            { q: 'Qual a diferença entre temperature e top-p, e qual é aplicado primeiro?', a: 'A temperature muda como as probabilidades se distribuem entre os candidatos; o top-p corta a ponta improvável da lista. A ordem depende do software: por padrão, o llama.cpp aplica a temperature depois de top-k e top-p, e outras bibliotecas podem aplicá-la antes. A mesma combinação de valores não se comporta igual em todo lugar.' },
+            { q: 'O que é top-k em comparação com top-p?', a: 'O top-k mantém um número fixo dos tokens mais prováveis, por exemplo 40. O top-p mantém um número variável conforme a probabilidade acumulada e se adapta à segurança do modelo. Ferramentas locais como o Ollama oferecem os dois; os modelos Claude atuais rejeitam valores de top_k fora do padrão.' },
+            { q: 'Que temperatura usar no Claude para fatos, extração ou histórias criativas?', a: 'Nos modelos Claude e versões de API que ainda a aceitam, usa-se perto de 0 para perguntas factuais e extração de dados, e o topo da faixa do Claude, 1,0, para escrita criativa imprevisível. Os modelos Claude atuais rejeitam valores fora do padrão: peça no prompt uma resposta exata em formato fixo, ou várias ideias bem diferentes.' },
+            { q: 'Por que recebo saídas idênticas com temperatura 0,7?', a: 'Primeiro veja se o valor chega ao modelo: alguns o ignoram, e bibliotecas como Hugging Face Transformers usam decodificação gulosa se a amostragem não for ativada. Uma seed fixa com a mesma requisição, um cache de respostas na sua aplicação, um top-p ou top-k muito estreito ou um prompt com uma resposta óbvia também repetem o texto.' },
           ],
         },
 
@@ -1364,7 +1409,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[OpenAI. "API reference: Chat Completions"](https://platform.openai.com/docs/api-reference/chat/create) — faixas e valores padrão oficiais de temperature e top_p',
             '[Holtzman et al., 2020. "The Curious Case of Neural Text Degeneration"](https://arxiv.org/abs/1904.09751) — pesquisa sobre nucleus sampling (top-p) e seus efeitos na qualidade do texto',
             '[Anthropic. "Thinking"](https://platform.claude.com/docs/en/build-with-claude/thinking) — lista os modelos Claude que recusam valores fora do padrão de temperature, top_p e top_k',
-            '[Google. "Gemini API: Text generation"](https://ai.google.dev/gemini-api/docs/text-generation) — configuração de geração do Gemini, incluindo temperature',
+            '[Google. "Gemini API: Text generation"](https://aistudio.google.com/docs/text-generation) — configuração de geração do Gemini, incluindo temperature',
+            '[OpenAI. "Using GPT-6 Astra"](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — quando remover temperature, top_p e top_logprobs',
+            '[Anthropic. "Migrating to API version 2026-10-21"](https://platform.claude.com/docs/en/api/migration-2026-10-21) — parâmetros de amostragem na versão de API mais nova',
+            '[Ollama. "Modelfile reference"](https://docs.ollama.com/modelfile) — valores padrão de amostragem em modelos locais',
+            '[Documentação do servidor llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — ordem padrão dos samplers',
+            '[Hugging Face. "Generation strategies"](https://huggingface.co/docs/transformers/generation_strategies) — decodificação gulosa e amostragem',
           ],
         },
       },
@@ -1377,9 +1427,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Température et Top-P : Contrôle la créativité de l\'IA',
       seoTitle: 'Température et Top-P: Contrôler la créativité IA 2026',
       intro: 'La température et le top-p contrôlent comment une IA fait des choix de mots aventureux ou conservateurs. En réglant ces paramètres, tu fais un compromis entre créativité et fiabilité — les valeurs élevées produisent des sorties surprenantes et variées ; les valeurs basses produisent des sorties sûres et prévisibles.',
-      metaDescription: 'Maîtrisez la température et les paramètres top-p. Équilibrez créativité vs précision pour le codage, résumés, brainstorming. Avec ChatGPT, Claude, Gemini.',
+      metaDescription: 'Température et top-p : dosez créativité et précision pour le code, les résumés et le brainstorming, et voyez quels modèles refusent ou ignorent le réglage.',
       publishDate: '2026-03-22',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-13',
       readTime: '10 min de lecture',
       educationalLevel: 'Intermediate',
       primaryTerm: 'Échantillonnage par température et top-p',
@@ -1390,10 +1440,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'Température et Top-P : Contrôle la créativité de l\'IA',
         description: 'Découvrez comment la température et top-p contrôlent le caractère aléatoire de l\'IA. Paramètres pratiques pour le codage, les résumés, le brainstorming et l\'équilibre entre créativité et fiabilité.',
         datePublished: '2026-03-22',
-        dateModified: '2026-10-19',
+        dateModified: '2026-12-13',
         url: 'https://www.promptquorum.com/fr/prompt-engineering/temperature-and-top-p-control-ai-creativity',
         inLanguage: 'fr',
-        keywords: ['température', 'top-p', 'nucleus sampling', 'aléatoire IA', 'paramètres LLM', 'créativité', 'GPT-6.2 Astra', 'Claude', 'Gemini', 'ajustement prompt'],
+        keywords: ['température', 'top-p', 'nucleus sampling', 'aléatoire IA', 'paramètres LLM', 'créativité', 'GPT-6.3 Astra', 'Claude', 'Gemini', 'ajustement prompt'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
         'proficiencyLevel': 'Intermediate',
@@ -1429,7 +1479,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**La plupart des utilisateurs doivent régler l\'un et garder l\'autre par défaut.** Ajuster les deux à la fois rend impossible de savoir quel paramètre a aidé.',
             '**La conception de prompt importe toujours plus que les paramètres.** Corrige d\'abord les instructions vagues, puis ajuste les paramètres si nécessaire.',
             '**Différents cas d\'usage nécessitent différents paramètres :** le code demande une température basse, le brainstorming récompense les valeurs supérieures.',
-            '**Vérifie que le curseur existe avant de le régler :** les modèles Claude actuels d’Anthropic et les modèles de raisonnement d’OpenAI refusent avec une erreur toute température ou tout top-p non par défaut.',
+            '**Vérifiez que le réglage agit encore avant de l’ajuster :** les modèles Claude actuels et les modèles de raisonnement d’OpenAI renvoient une erreur pour toute valeur non par défaut, et Gemini 3.6 ou plus récent l’ignore.',
           ],
         },
         promptExample: {
@@ -1462,28 +1512,28 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         toppBehavior: {
-          content: '**Effets Top-P :** Bas (0.1–0.3) crée des ensembles d\'options très étroits et une sortie très conservatrice. Moyen (0.5–0.7) équilibre la diversité et la stabilité. Haut (0.8–1.0) élargit l\'ensemble d\'options et encourage la créativité, similaire à une température élevée. **Important :** De nombreux fournisseurs lient ou limitent ces paramètres. Les modèles GPT d\'OpenAI ignorent souvent top-p si la température est définie explicitement. Sur les modèles Anthropic actuels, les deux paramètres sont au contraire verrouillés sur leurs valeurs par défaut (voir plus bas). Vérifie toujours la documentation de ton fournisseur — les mêmes chiffres ne signifient pas la même chose sur tous les modèles.',
+          content: '**Effets Top-P :** Bas (0.1–0.3) crée des ensembles d\'options très étroits et une sortie très conservatrice. Moyen (0.5–0.7) équilibre la diversité et la stabilité. Haut (0.8–1.0) élargit l\'ensemble d\'options et encourage la créativité, similaire à une température élevée. **Important :** les fournisseurs traitent ces réglages différemment. La référence d’API d’OpenAI recommande de modifier temperature ou top_p, pas les deux, et les modèles Claude actuels verrouillent les deux sur leurs valeurs par défaut (voir plus bas). Les mêmes chiffres n’ont pas le même sens d’un modèle à l’autre.',
         },
 
         providerLimits: {
           title: 'Tous les modèles n’acceptent plus une valeur de température',
           snippets: [
-            { type: 'in-one-sentence', text: 'Plusieurs modèles de pointe refusent désormais avec une erreur toute valeur de température ou de top-p autre que celle par défaut : vérifie d’abord que le paramètre existe encore.' },
-            { type: 'in-plain-terms', text: 'Sur certains des modèles les plus récents, les curseurs ont disparu. Si ta requête échoue, le paramètre a été refusé, pas ignoré.' },
+            { type: 'in-one-sentence', text: 'Plusieurs modèles actuels rejettent ou ignorent les valeurs personnalisées de température et de top-p : vérifiez d’abord que le paramètre agit encore.' },
+            { type: 'in-plain-terms', text: 'Sur certains des modèles les plus récents, les réglages ne font plus rien : les uns renvoient une erreur, les autres écartent la valeur sans le dire.' },
           ],
           content: [
-            '**De plus en plus de modèles de pointe n’acceptent plus aucune valeur de température ou de top-p : ils renvoient une erreur au lieu d’une sortie ajustée.** Les modèles en mode raisonnement construisent leur réponse en plusieurs tours internes de rédaction et de vérification, et les fournisseurs verrouillent les paramètres d’échantillonnage pour que ce processus reste calibré. Vérifie que le curseur existe encore sur le modèle que tu appelles avant d’y consacrer du temps.',
-            '**Anthropic :** sur Claude Opus 5.5 et Claude Sonnet 5.5 (ainsi que sur Claude Opus 4.7 et 4.8), une valeur de temperature, top_p ou top_k différente de la valeur par défaut renvoie une erreur 400 à chaque requête, et pas seulement lorsque le raisonnement est activé. Sur les modèles Claude plus anciens, la restriction ne s’applique que pendant le raisonnement, où top_p est accepté entre 0.95 et 1.0.',
-            '**OpenAI :** le guide GPT-6 d’OpenAI indique de retirer temperature, top_p et top_logprobs dès que l’effort de raisonnement n’est pas « none ». GPT-6.2 Astra et GPT-6.2 Sol ne prennent pas en charge « none », donc la consigne s’applique à chaque requête ; GPT-6 Luna le prend en charge. Les modèles de raisonnement antérieurs de la famille GPT-5 refusaient les valeurs non par défaut avec « Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported ».',
-            '**Google :** Gemini expose toujours temperature et topP via generationConfig ; les plages de ce guide s’appliquent donc directement aux modèles Gemini.',
-            '**Modèles locaux :** Ollama, LM Studio et llama.cpp exposent les deux paramètres sur tous les modèles, sans verrou côté fournisseur. Pour sentir la différence entre 0.2 et 0.9 sur le même prompt, un [modèle local](https://www.promptquorum.com/local-llms) est l’endroit le moins cher pour tester.',
-            'Quand les paramètres sont verrouillés, tu pilotes par le prompt : demande une réponse unique et canonique dans un format de sortie exact là où tu aurais baissé la température, et demande explicitement plusieurs variantes nettement différentes là où tu l’aurais montée. Si le fournisseur propose un contrôle de l’effort de raisonnement, c’est ce réglage qui remplace désormais la température.',
+            '**De plus en plus de modèles n’appliquent plus la température ni le top-p : certains renvoient une erreur, d’autres ignorent la valeur.** Vérifiez ce que fait votre modèle avec le paramètre avant de passer du temps à l’ajuster.',
+            '**Anthropic :** sur les modèles Claude actuels, dont Claude Opus 5.5, Sonnet 5.5, Haiku 5.5 et Fable 5.2 (ainsi qu’Opus 4.7 et 4.8), une valeur non par défaut de temperature, top_p ou top_k renvoie une erreur 400 à chaque requête. Leur top_p par défaut est 0.99, et envoyer temperature avec top_p échoue même aux valeurs par défaut. À partir de la version d’API 2026-10-21, envoyer l’un des trois, quelle que soit la valeur, renvoie une erreur 400 sur tous les modèles. Sur les anciens modèles avec des versions d’API antérieures, la restriction ne vaut que si le raisonnement est activé (top_p est alors accepté entre 0.95 et 1.0).',
+            '**OpenAI :** le guide GPT-6 Astra d’OpenAI demande de retirer temperature, top_p et top_logprobs dès que l’effort de raisonnement n’est pas « none ». GPT-6.3 Astra et GPT-6.2 Sol ne prennent pas en charge « none » : la consigne vaut donc pour chaque requête ; GPT-6 Luna prend en charge « none ». Les anciens modèles de raisonnement de la famille GPT-5 refusaient les valeurs non par défaut avec « Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported ».',
+            '**Google :** la documentation de Google indique que Gemini 4 et Gemini 3.6 ou plus récent ignorent les valeurs personnalisées de temperature, top_p et top_k, renvoient des en-têtes d’avertissement d’obsolescence et conseillent de retirer ces paramètres. Les plages de ce guide ne pilotent pas ces modèles.',
+            '**Modèles locaux :** Ollama, LM Studio et llama.cpp permettent de régler les deux paramètres, sans verrou du fournisseur. Les valeurs par défaut du Modelfile d’Ollama sont temperature 0.8, top_p 0.9 et top_k 40. Pour sentir la différence entre 0.2 et 0.9 sur le même prompt, utilisez un [modèle local](https://www.promptquorum.com/local-llms).',
+            'Quand les paramètres sont verrouillés ou ignorés, pilotez par le prompt : demandez une seule réponse canonique dans un format de sortie exact là où vous auriez baissé la température, et plusieurs variantes nettement différentes là où vous l’auriez montée. Si le fournisseur propose un réglage de l’effort de raisonnement, utilisez-le pour fixer le travail consacré à une requête.',
           ],
           callouts: [
             {
               type: 'warning',
-              label: 'Un refus n’est pas une absence d’effet',
-              text: 'Une requête refusée se lit facilement comme « le réglage n’a rien changé ». Une erreur 400 signifie que le paramètre a été rejeté : l’exécution n’a jamais eu lieu avec ta valeur.'
+              label: 'Erreur et oubli silencieux sont différents',
+              text: 'Une erreur 400 signifie que l’exécution n’a jamais eu lieu avec votre valeur. L’oubli silencieux se repère moins : la requête réussit, mais votre réglage n’a eu aucun effet. Consultez la documentation du modèle et les en-têtes de réponse.'
             }
           ],
         },
@@ -1503,7 +1553,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         useCases: {
           title: 'Paramètres recommandés par cas d\'utilisation',
           items: [
-            '**Codage, refactorisation, débogage :** Température 0.1–0.3, top-p 0.95. La syntaxe doit être correcte, la créativité interfère. Les paramètres bas préviennent les noms de fonctions hallucinations ou les erreurs de logique.',
+            '**Codage, refactorisation, débogage :** Température 0.1–0.3, top-p 0.95. La syntaxe doit être correcte, la créativité interfère. Des réglages plus bas réduisent la variation aléatoire, sans exclure des noms de fonctions inventés ou des erreurs de logique.',
             '**Résumés et explications :** Température 0.4–0.6, top-p 0.9. Tu veux de la clarté et de la cohérence, mais une variation de formulation est ok. Une température basse peut rendre les résumés mécaniques.',
             '**Brainstorming d\'idées, texte marketing, variations créatives :** Température 0.7–1.0, top-p 1.0. Les paramètres supérieurs encouragent des combinaisons inattendues et des formulations nouvelles. Tu devras filtrer davantage de sorties, mais tu obtiendras des idées plus sauvages.',
             '**Extraction de données et sortie structurée :** Température 0.0–0.2, top-p 0.95. Le format doit être exact. L\'aléatoire supérieure invite les erreurs d\'analyse et les champs manquants.',
@@ -1542,7 +1592,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Comment PromptQuorum t\'aide à ajuster la température et le Top-P',
           content: [
             'Normalement, tester les paramètres de température et top-p signifie exécuter le même prompt plusieurs fois sur plusieurs modèles, enregistrer manuellement les sorties et comparer — fastidieux et difficile à suivre. PromptQuorum rationalise ce workflow.',
-            '**Comparaisons multi-modèles :** Envoie un prompt à différents paramètres de température/top-p sur les 25+ modèles qui les acceptent (modèles Gemini, GPT-6 Luna avec un effort de raisonnement « none », Mistral, modèles locaux Ollama) en une seule expédition. Vois instantanément quel modèle reste stable à une température plus élevée et quel modèle offre le meilleur résultat créatif à ton paramètre cible.',
+            '**Comparaisons multi-modèles :** Envoyez un prompt à plusieurs modèles en une seule fois, avec vos valeurs de température et de top-p sur les modèles qui les acceptent (par exemple GPT-6 Luna avec l’effort de raisonnement « none », Mistral et les modèles Ollama locaux). Vous voyez quel modèle reste stable à température élevée et lequel donne la meilleure sortie créative avec votre réglage.',
             '**Structure basée sur un framework :** Les frameworks de PromptQuorum s\'assurent que tes instructions, format et contraintes sont bien structurés avant de toucher des curseurs. Cela isole l\'effet de la température/top-p d\'autres variables — tu ne mélanges pas un mauvais prompt avec l\'ajustement des paramètres.',
             '**Consensus et notation :** Affiche tous les résultats côte à côte avec une analyse Quorum qui note le risque d\'hallucination, la cohérence de style et la pertinence. Choisis la combinaison modèle + paramètres qui correspond le mieux au compromis créativité-fiabilité de ta tâche.',
             '**Recommandations de température automatiques :** PromptQuorum analyse ta description de tâche et ta structure de prompt, puis suggère des plages de température optimales basées sur ton cas d\'utilisation (codage, résumé, brainstorming, etc.). Disponible à la fois dans l\'application et l\'extension Chrome, PromptQuorum propose des valeurs de température au-delà des défauts standards, adaptées à ta tâche spécifique et aux modèles que tu utilises. Au lieu de deviner « devrais-je utiliser 0.2 ou 0.7 ? », l\'outil recommande des valeurs concrètes basées sur l\'analyse des tâches — t\'aidant à ignorer essai-erreur manuel.',
@@ -1555,7 +1605,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         recipeSafe: {
           items: [
-            '**Mode factuel sûr :** Température 0.2, top-p 0.95 | Meilleur pour Q&A, résumés, extraction de données, tâches factuelles | Sortie : Fiable, cohérente, hallucination minimale',
+            '**Mode factuel sûr :** Température 0.2, top-p 0.95 | Meilleur pour Q&A, résumés, extraction de données, tâches factuelles | Sortie : Fiable, cohérente, moins de variation',
             '**Mode équilibré par défaut :** Température 0.5, top-p 0.9 | Meilleur pour la plupart des tâches générales, explications, rédaction générale | Sortie : Naturel, stable, mais avec une variation',
             '**Mode brainstorming créatif :** Température 0.8, top-p 1.0 | Meilleur pour l\'idéation, le texte marketing, la narration, les variations | Sortie : Divers, surprenant, beaucoup d\'options à filtrer',
             '**Mode réponse courte :** Température 0.3, top-p 0.95 (s\'apparie avec [Fondamentaux : Réponses IA plus rapides : Comment faire des prompts pour la vitesse]) | Meilleur pour les réponses directes, les décisions rapides, les sorties concises | Sortie : Rapide, direct, élaboration minimale',
@@ -1568,7 +1618,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Augmenter les deux au maximum et s\'attendre à la fiabilité.** Température haute + top-p élevé = aléatoire maximum. Ne fais ceci que si tu fais du brainstorming ou de l\'expérimentation.',
             '**Changer les deux curseurs à la fois.** Tu ne saura pas quel paramètre a aidé ou nui. Change un, observe, puis change l\'autre si nécessaire.',
             '**Essayer de corriger un mauvais prompt avec des curseurs.** Une instruction vague à n\'importe quelle température produit quand même une mauvaise sortie. Corrige d\'abord le prompt.',
-            '**Supposer que tous les modèles ont encore un curseur de température.** Les modèles Claude actuels d’Anthropic refusent catégoriquement les valeurs non par défaut, le guide GPT-6 d’OpenAI conseille de les retirer pour les modèles de raisonnement, et parmi ceux qui les acceptent, le même chiffre ne veut pas dire la même chose : une température de 0.7 sur un modèle Gemini ne ressemble pas à 0.7 sur une build Llama locale, et le guide Gemini 3 de Google recommande de laisser la température à sa valeur par défaut de 1.0. Teste exactement le modèle que tu appelles.',
+            '**Supposer que chaque modèle a encore un réglage de température.** Les modèles Claude actuels rejettent les valeurs non par défaut, le guide GPT-6 Astra demande de les retirer quand le raisonnement est actif et, selon Google, Gemini 4 et 3.6 ou plus récent les ignorent. Là où la valeur agit, le même chiffre peut se comporter différemment. Testez le modèle exact que vous appelez.',
             '**Ne pas tester assez de courses.** Une sortie à température 0.5 pourrait être une valeur aberrante. Exécute au moins 3–5 fois pour voir le comportement typique.',
             '**Définir la température à 0 et s\'attendre à une correction parfaite.** La température basse réduit l\'aléatoire mais ne supprime pas les hallucinations. Les hallucinations proviennent de lacunes dans les données d\'entraînement, pas d\'échantillonnage aléatoire.',
             '**Ignorer complètement parce que ton fournisseur l\'ignore.** Certains modèles le font ; d\'autres non. Vérifie la documentation pour éviter de gaspiller du temps à ajuster un curseur désactivé.',
@@ -1589,12 +1639,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: {
           faqs: [
             { q: 'Dois-je d\'abord ajuster la température ou le top-p ?', a: 'La température. Il a un effet plus évident. Garde top-p par défaut (0.9–1.0) jusqu\'à ce que tu aies une idée de ce que la température fait pour ta tâche, puis affine uniquement le top-p si nécessaire.' },
-            { q: 'Pourquoi un modèle ignore-t-il mon paramètre de température ?', a: 'En général, il ne l’ignore pas : il le refuse. Les modèles Claude actuels d’Anthropic et les modèles de raisonnement d’OpenAI renvoient une erreur 400 dès que la température ou le top-p s’écarte de la valeur par défaut, et certaines configurations plus anciennes plafonnent silencieusement un paramètre quand l’autre est défini explicitement. Vérifie la documentation de ton fournisseur et lis une requête en échec comme un refus, pas comme un réglage sans effet.' },
+            { q: 'Pourquoi un modèle ignore-t-il mon paramètre de température ?', a: 'Soit il le refuse, soit il l’ignore. Les modèles Claude actuels et les modèles de raisonnement d’OpenAI renvoient une erreur si la température ou le top-p diffère de la valeur par défaut, tandis que Gemini 4 et Gemini 3.6 ou plus récent acceptent la requête et ignorent la valeur. Consultez la documentation du fournisseur et les en-têtes de réponse.' },
             { q: 'Puis-je définir la température à 0 pour une correction garantie ?', a: 'Non. Température 0.0 signifie « choisissez toujours le mot le plus probable », ce qui est quasi déterministe mais pas toujours correct. Les hallucinations concernent les lacunes des données d\'entraînement et l\'ambiguïté des tâches, pas l\'échantillonnage aléatoire. Combine une température basse avec des prompts clairs et un grounding pour une meilleure fiabilité.' },
             { q: 'Pourquoi je vois toujours les hallucinations à basse température ?', a: 'Les hallucinations se produisent quand les données d\'entraînement du modèle ont des lacunes ou quand la tâche est ambiguë — pas seulement à cause de l\'échantillonnage aléatoire. Un paramètre de basse température sera cohérent à propos de ses hallucinations, mais ne les éliminera pas. Utilise RAG ou des contraintes de source explicites pour les réduire.' },
-            { q: 'Les paramètres recommandés diffèrent-ils entre GPT-6.2 Astra, Claude Opus 5.5 et Gemini 4 Argon ?', a: 'Plus que légèrement : les modèles phares attendent désormais que tu ne touches plus au réglage. Claude Opus 5.5 (comme Claude Sonnet 5.5) refuse catégoriquement toute température ou tout top-p non par défaut. Le guide GPT-6 d’OpenAI indique de retirer temperature et top_p dès que l’effort de raisonnement n’est pas « none », ce qui, pour GPT-6.2 Astra, vaut pour chaque requête puisqu’il ne prend pas en charge « none ». Le guide Gemini 3 de Google recommande vivement de garder la température à sa valeur par défaut de 1.0 ; pour Gemini 4 Argon, consulte la documentation actuelle de Google avant de la modifier. Teste exactement le modèle et le mode que tu appelles.' },
-            { q: 'Combien de courses ai-je besoin pour comparer les paramètres équitablement ?', a: 'Au moins 3–5 par paramètre pour voir le comportement typique. Plus si tu travailles avec des températures plus élevées où la variance de sortie est élevée. La fonction multi-run de PromptQuorum gère ceci automatiquement sur tous les modèles.' },
-            { q: 'Que faire si mon modèle refuse le paramètre de température ?', a: 'Pilote par le prompt. Là où tu aurais baissé la température, demande une réponse unique et canonique dans un format de sortie exact ; là où tu l’aurais montée, demande explicitement plusieurs variantes nettement différentes. Si le fournisseur expose un contrôle de l’effort de raisonnement, c’est ce réglage qui remplace la température. Les modèles Claude actuels d’Anthropic et les modèles de raisonnement d’OpenAI renvoient une erreur au lieu d’ignorer silencieusement la valeur.' },
+            { q: 'Les réglages recommandés diffèrent-ils entre GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon ?', a: 'Plus qu’un peu : sur les trois, mieux vaut ne pas envoyer le réglage. Claude Opus 5.5 rejette toute température ou tout top-p non par défaut. GPT-6.3 Astra ne prend pas en charge l’effort de raisonnement « none », et OpenAI demande alors de retirer temperature et top_p. Gemini 4 Carbon ignore les valeurs personnalisées. Pilotez ces modèles par le prompt.' },
+            { q: 'Combien de courses ai-je besoin pour comparer les paramètres équitablement ?', a: 'Au moins 3 à 5 par réglage pour voir le comportement habituel, davantage à température élevée, où la sortie varie plus. La fonction d’exécutions multiples de PromptQuorum peut envoyer les répétitions à votre place.' },
+            { q: 'Que faire si mon modèle refuse le paramètre de température ?', a: 'Pilotez par le prompt. Là où vous auriez baissé la température, demandez une seule réponse canonique dans un format de sortie exact ; là où vous l’auriez montée, demandez plusieurs variantes nettement différentes. Si le fournisseur propose un réglage de l’effort de raisonnement, utilisez-le pour fixer le travail du modèle. Les modèles Claude actuels et les modèles de raisonnement d’OpenAI renvoient une erreur, les Gemini récents ignorent la valeur.' },
+            { q: 'Qu’est-ce que le top-p (nucleus sampling) ?', a: 'Le top-p garde le plus petit ensemble des tokens suivants les plus probables dont les probabilités atteignent p, et ne tire que dans cet ensemble. Exemple : si quatre candidats ont les probabilités 0,60, 0,25, 0,10 et 0,05 et que top-p vaut 0,9, les trois premiers sont gardés (0,95 au total) et le quatrième est écarté. Si le modèle est sûr, l’ensemble est petit ; s’il hésite, il grandit.' },
+            { q: 'Quelle différence entre température et top-p, et lequel s’applique en premier ?', a: 'La température modifie la répartition des probabilités entre les candidats ; le top-p coupe la queue improbable de la liste. L’ordre dépend du logiciel : par défaut, llama.cpp applique la température après top-k et top-p, d’autres bibliothèques peuvent l’appliquer avant. Une même combinaison ne se comporte donc pas partout pareil.' },
+            { q: 'Qu’est-ce que le top-k, comparé au top-p ?', a: 'Le top-k garde un nombre fixe de tokens les plus probables, par exemple 40. Le top-p en garde un nombre variable selon la probabilité cumulée, et s’adapte ainsi à la certitude du modèle. Des outils locaux comme Ollama proposent les deux ; les modèles Claude actuels rejettent les valeurs de top_k non par défaut.' },
+            { q: 'Quelle température utiliser avec Claude : faits, extraction ou récits créatifs ?', a: 'Sur les modèles Claude et versions d’API qui l’acceptent encore, on choisit près de 0 pour les questions factuelles et l’extraction de données, et le haut de la plage de Claude, 1,0, pour une écriture créative imprévisible. Les modèles Claude actuels rejettent les valeurs non par défaut : demandez dans le prompt une réponse exacte au format fixe, ou plusieurs idées nettement différentes.' },
+            { q: 'Pourquoi les sorties sont-elles identiques à température 0,7 ?', a: 'Vérifiez d’abord que la valeur atteint le modèle : certains l’ignorent, et des bibliothèques comme Hugging Face Transformers décodent en mode glouton tant que l’échantillonnage n’est pas activé. Une graine fixe avec une requête identique, un cache de réponses dans votre application, un top-p ou top-k très étroit ou un prompt à réponse évidente répètent aussi le même texte.' },
           ],
         },
         relatedReading: {
@@ -1609,7 +1664,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[OpenAI. "API reference: Chat Completions"](https://platform.openai.com/docs/api-reference/chat/create) – plages et valeurs par défaut officielles de temperature et top_p',
             '[Holtzman et al., 2020. "The Curious Case of Neural Text Degeneration"](https://arxiv.org/abs/1904.09751) – recherche sur l’échantillonnage nucléaire (top-p) et ses effets sur la qualité du texte',
             '[Anthropic. "Thinking"](https://platform.claude.com/docs/en/build-with-claude/thinking) – liste les modèles Claude qui refusent les valeurs non par défaut de temperature, top_p et top_k',
-            '[Google. "Gemini API: Text generation"](https://ai.google.dev/gemini-api/docs/text-generation) – configuration de génération de Gemini, dont temperature',
+            '[Google. "Gemini API: Text generation"](https://aistudio.google.com/docs/text-generation) – configuration de génération de Gemini, dont temperature',
+            '[OpenAI. « Using GPT-6 Astra »](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — quand retirer temperature, top_p et top_logprobs',
+            '[Anthropic. « Migrating to API version 2026-10-21 »](https://platform.claude.com/docs/en/api/migration-2026-10-21) — paramètres d’échantillonnage dans la version d’API récente',
+            '[Ollama. « Modelfile reference »](https://docs.ollama.com/modelfile) — valeurs d’échantillonnage par défaut des modèles locaux',
+            '[Documentation du serveur llama.cpp](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — ordre par défaut des samplers',
+            '[Hugging Face. « Generation strategies »](https://huggingface.co/docs/transformers/generation_strategies) — décodage glouton et échantillonnage',
           ],
         },
       },
@@ -1620,11 +1680,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       heroImage: '/images/temperature-and-top-p-overview-hero-ja.webp',
       title: '温度とTop-P：AI創造性を制御する',
-      seoTitle: '温度とTop-P 2026：GPT-6.2 AstraとClaudeでAI創造性と精度を制御するパラメータ完全解説',
+      seoTitle: '温度とTop-P 2026：GPT-6.3 AstraとClaudeでAI創造性と精度を制御するパラメータ完全解説',
       intro: '温度とTop-Pは、AIモデルがどの程度冒険的または保守的な単語選択をするかを制御します。これらの設定を調整することで、創造性と信頼性のバランスを取ることができます。高い値は驚くべき多様な出力を生成し、低い値は安全で予測可能な出力を生成します。',
       metaDescription: '温度は0.0〜2.0でAI出力のランダム性を制御し、Top-Pは0.1〜1.0で語彙選択の幅を調整します。コードには低温度（0.1〜0.3）、ブレーンストーミングには高温度（0.8以上）を推奨します。GPT-6.2 Astra、Claude Opus 5.5、Gemini 4 Argonで確認済みの設定値を提供します。',
       publishDate: '2026-03-22',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-13',
       readTime: '10分で読める',
       educationalLevel: 'Intermediate',
       primaryTerm: '温度とTop-Pサンプリング',
@@ -1635,10 +1695,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: '温度とTop-P：AI創造性を制御する',
         description: '温度とTop-Pがどのように人工知能のランダム性を制御するかを学びます。コード、要約、ブレーンストーミング、創造性と信頼性のバランスのための実践的な設定。',
         datePublished: '2026-03-22',
-        dateModified: '2026-10-19',
+        dateModified: '2026-12-13',
         url: 'https://www.promptquorum.com/ja/prompt-engineering/temperature-and-top-p-control-ai-creativity',
         inLanguage: 'ja',
-        keywords: ['温度', 'Top-P', 'ニュークレウスサンプリング', 'AI乱数', 'LLM設定', '創造性', 'GPT-6.2 Astra', 'Claude', 'Gemini', 'プロンプト調整'],
+        keywords: ['温度', 'Top-P', 'ニュークレウスサンプリング', 'AI乱数', 'LLM設定', '創造性', 'GPT-6.3 Astra', 'Claude', 'Gemini', 'プロンプト調整'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
         'proficiencyLevel': 'Intermediate',
@@ -1674,7 +1734,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**ほとんどのユーザーは1つを調整し、もう1つをデフォルトのままにすべきです。** 両方同時に調整するとどちらが効果を生み出したか知ることができません。',
             '**プロンプト設計はスライダー設定よりも常に重要です。** まず曖昧な指示を修正し、必要に応じてパラメータを調整してください。',
             '**異なるユースケースは異なる設定が必要です：** コードは低い温度を必要とし、ブレーンストーミングはより高い値から利益を得ます。',
-            '**調整する前に、つまみが残っているかを確認する：** Anthropicの現行Claudeモデルと OpenAIの推論モデルは、既定値以外の温度・Top-Pをエラーで拒否します。',
+            '**調整する前に、その設定がまだ効くかを確認してください：** 現行のClaudeモデルとOpenAIの推論モデルは既定値以外にエラーを返し、Gemini 3.6以降は値を無視します。',
           ],
         },
         promptExample: {
@@ -1707,28 +1767,28 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         toppBehavior: {
-          content: '**Top-Pの効果：** 低い（0.1–0.3）は非常に狭いオプションセットと非常に保守的な出力を作成します。中程度（0.5–0.7）は多様性と安定性のバランスを取ります。高い（0.8–1.0）はオプションセットを広げ、高温度に似た創造性を促進します。**重要：** 多くのプロバイダーはこれらの設定をリンクまたは制限しています。OpenAIのGPTモデルは、温度が明示的に設定されている場合、しばしばTop-Pを無視します。一方、Anthropicの現行モデルでは両方のパラメータが既定値に完全に固定されています（後述）。常にあなたのプロバイダーのドキュメンテーションをチェックしてください—同じ数字はすべてのモデル間で同じ意味ではありません。',
+          content: '**Top-Pの効果：** 低い（0.1–0.3）は非常に狭いオプションセットと非常に保守的な出力を作成します。中程度（0.5–0.7）は多様性と安定性のバランスを取ります。高い（0.8–1.0）はオプションセットを広げ、高温度に似た創造性を促進します。**重要：** 提供元によってこれらの設定の扱いは異なります。OpenAIのAPIリファレンスはtemperatureかtop_pのどちらか一方の変更を勧めており、現行のClaudeモデルは両方を既定値に固定しています（下記参照）。同じ数値でもモデルによって意味は異なります。',
         },
 
         providerLimits: {
           title: 'すべてのモデルが温度値を受け付けるわけではありません',
           snippets: [
-            { type: 'in-one-sentence', text: '複数のフロンティアモデルは既定値以外の温度・Top-Pをエラーで拒否するようになったため、まずパラメータが残っているかを確認してください。' },
-            { type: 'in-plain-terms', text: '最新のモデルの一部では、つまみ自体がなくなっています。リクエストが失敗した場合、設定は無視されたのではなく拒否されています。' },
+            { type: 'in-one-sentence', text: '現行の複数のモデルは独自の温度やTop-Pの値を拒否または無視するため、パラメータがまだ効くかを先に確認してください。' },
+            { type: 'in-plain-terms', text: '最新モデルの一部では、スライダーはもう何も変えません。エラーを返すモデルもあれば、値を黙って捨てるモデルもあります。' },
           ],
           content: [
-            '**温度やTop-Pの値をまったく受け付けないフロンティアモデルが増えています。調整された出力ではなく、エラーが返ります。** 推論モードのモデルは、内部で下書きと検証を何度も繰り返して回答を組み立てるため、その工程の較正を保つ目的でプロバイダーがサンプリングパラメータを固定しています。調整に時間をかける前に、呼び出すモデルにつまみが残っているかを確認してください。',
-            '**Anthropic：** Claude Opus 5.5とClaude Sonnet 5.5（およびClaude Opus 4.7と4.8）では、既定値以外のtemperature、top_p、top_kはすべてのリクエストで400エラーになります。思考が有効なときだけではありません。それ以前のClaudeモデルでは、この制限は思考が有効な間だけ適用され、その場合のtop_pは0.95〜1.0の範囲で受け付けられます。',
-            '**OpenAI：** OpenAIのGPT-6ガイドは、推論の強度（reasoning effort）が「none」でないときは temperature、top_p、top_logprobs を削除するよう案内しています。GPT-6.2 AstraとGPT-6.2 Solは「none」に対応していないため、すべてのリクエストでこの案内が当てはまります。GPT-6 Lunaは「none」に対応しています。以前のGPT-5ファミリーの推論モデルは、既定値以外を「Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported.」というエラーで拒否していました。',
-            '**Google：** Geminiは引き続きgenerationConfig経由でtemperatureとtopPを公開しているため、本ガイドの数値範囲はGeminiモデルにそのまま当てはまります。',
-            '**ローカルモデル：** Ollama、LM Studio、llama.cppはどのモデルでも両方のパラメータを公開しており、プロバイダー側のロックはありません。同じプロンプトで0.2と0.9の違いを体感したいなら、[ローカルモデル](https://www.promptquorum.com/local-llms)が最も安価な検証環境です。',
-            'パラメータが固定されている場合は、プロンプトで制御します。温度を下げたい場面では、出力形式を厳密に指定して唯一の確定的な回答を求めます。温度を上げたい場面では、明確に異なる複数の案を明示的に要求します。プロバイダーが推論の強度を指定できる場合は、それが温度に代わる設定です。',
+            '**温度やTop-Pの値に従わないモデルが増えています。エラーを返すものもあれば、無視するものもあります。** 調整に時間をかける前に、使うモデルがパラメータをどう扱うかを確認してください。',
+            '**Anthropic：** Claude Opus 5.5、Sonnet 5.5、Haiku 5.5、Fable 5.2など現行のClaudeモデル（およびOpus 4.7と4.8）では、temperature、top_p、top_kに既定値以外を指定すると、すべてのリクエストで400エラーになります。これらのtop_pの既定値は0.99で、temperatureとtop_pを同時に送ると既定値でも失敗します。APIバージョン2026-10-21以降は、3つのいずれかを任意の値で送ると、すべてのモデルで400エラーになります。それ以前のAPIバージョンで古いモデルを使う場合、制限は思考が有効なときだけです（その場合top_pは0.95〜1.0を指定できます）。',
+            '**OpenAI：** OpenAIのGPT-6 Astraガイドは、推論の労力（reasoning effort）が「none」でない場合はtemperature、top_p、top_logprobsを削除するよう案内しています。GPT-6.3 AstraとGPT-6.2 Solは「none」に対応していないため、すべてのリクエストに当てはまります。GPT-6 Lunaは「none」に対応しています。以前のGPT-5系の推論モデルは、既定値以外を「Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported」というエラーで拒否していました。',
+            '**Google：** Googleのドキュメントによると、Gemini 4とGemini 3.6以降のモデルはtemperature、top_p、top_kの独自の値を無視し、非推奨の警告ヘッダーを返し、これらのパラメータの削除を勧めています。このガイドの範囲ではこれらのモデルを制御できません。',
+            '**ローカルモデル：** Ollama、LM Studio、llama.cppでは、提供側のロックなしで両方のパラメータを設定できます。OllamaのModelfileの既定値はtemperature 0.8、top_p 0.9、top_k 40です。同じプロンプトで0.2と0.9の違いを体感するには、[ローカルモデル](https://www.promptquorum.com/local-llms)を使ってください。',
+            'パラメータがロックまたは無視される場合は、プロンプトで制御します。温度を下げたい場面では正確な出力形式で唯一の回答を求め、上げたい場面では明確に異なる複数の案を求めてください。推論の労力を指定できる提供元では、それでモデルがリクエストにかける作業量を決めます。',
           ],
           callouts: [
             {
               type: 'warning',
-              label: '拒否は「効果なし」ではありません',
-              text: '拒否されたリクエストは「設定が効かなかった」と誤読されがちです。400エラーはパラメータが拒否されたという意味であり、指定した値での実行自体が行われていません。'
+              label: 'エラーと黙って無視するのは別物です',
+              text: '400エラーなら、指定した値での実行は一度も行われていません。黙って無視される場合は気づきにくく、リクエストは成功しても設定は効いていません。モデルのドキュメントとレスポンスヘッダーを確認してください。'
             }
           ],
         },
@@ -1748,7 +1808,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         useCases: {
           title: 'ユースケース別の推奨設定',
           items: [
-            '**コーディング、リファクタリング、バグ修正：** 温度0.1–0.3、Top-P 0.95。構文は正確でなければならず、創造性は邪魔です。低い設定は幻覚関数名やロジックエラーを防ぎます。',
+            '**コーディング、リファクタリング、バグ修正：** 温度0.1–0.3、Top-P 0.95。構文は正確でなければならず、創造性は邪魔です。低い設定はランダムなばらつきを抑えますが、架空の関数名や論理の誤りを防ぎきれるわけではありません。',
             '**要約と説明：** 温度0.4–0.6、Top-P 0.9。明確さと一貫性が必要ですが、フレーズの変動は問題ありません。低い温度は要約を機械的に見せることができます。',
             '**アイデーのブレーンストーミング、マーケティングコピー、創造的なバリエーション：** 温度0.7–1.0、Top-P 1.0。高い設定は予期しない組み合わせと新しいフレーズングを促進します。より多くの出力をフィルタリングする必要がありますが、より野性的なアイデアが得られます。',
             '**データ抽出と構造化出力：** 温度0.0–0.2、Top-P 0.95。フォーマットは正確でなければなりません。高い無作為性はパース不可能やフィールド欠落を招きます。',
@@ -1787,7 +1847,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'PromptQuorumが温度とTop-Pの調整を支援する方法',
           content: [
             '通常、温度とTop-Pの設定をテストすることは、複数のモデル全体で同じプロンプトを何度も実行し、出力を手動で記録して比較することを意味します—時間がかかり、追跡が困難です。PromptQuorumはこのワークフローを効率化します。',
-            '**マルチモデル比較：** 1つのプロンプトを異なる温度/Top-P設定でパラメータを受け付ける25以上のモデル（Geminiモデル、推論の強度を「none」にしたGPT-6 Luna、Mistral、ローカルOllamaモデル）に送信します。どのモデルが高温度でも安定しているか、ターゲット設定で最適な創造的出力を提供するかをすぐに確認できます。',
+            '**複数モデルの比較：** 1回の送信で同じプロンプトを複数のモデルに送り、温度とTop-Pは受け付けるモデル（推論の労力を「none」にしたGPT-6 Luna、Mistral、ローカルのOllamaモデルなど）に適用します。高い温度でも安定するモデルや、目標の設定で最も創造的な出力を出すモデルがわかります。',
             '**フレームワークベースの構造：** PromptQuorumのフレームワークは、スライダーに触れる前に、指示、フォーマット、制約が適切に構成されていることを確認します。これにより、温度/Top-Pの効果が他の変数から分離されます。悪いプロンプトとパラメータ調整を混ぜていません。',
             '**コンセンサスと採点：** Quorum分析で幻覚リスク、スタイル一貫性、関連性をスコアリングしながら、すべての出力を並べて表示します。タスクの創造性と信頼性のトレードオフに最適なモデル+設定の組み合わせを選択します。',
             '**自動温度推奨：** PromptQuorumはタスク説明とプロンプト構造を分析し、ユースケース（コーディング、要約、ブレーンストーミング等）に基づいて最適な温度範囲を提案します。アプリとChromeエクステンションの両方で利用でき、PromptQuorumは標準デフォルトを超えた温度値を提案し、特定のタスクと使用しているモデルに合わせています。「0.2または0.7を使用すべきか？」と推測する代わりに、ツールはタスク分析に基づいて具体的な値を推奨します—手動のトライアルアンドエラーをスキップするのに役立ちます。',
@@ -1800,7 +1860,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         recipeSafe: {
           items: [
-            '**安全な事実モード：** 温度0.2、Top-P 0.95 | 最適な用途：Q&A、要約、データ抽出、事実ベースのタスク | 出力：信頼できる、一貫性のある、最小限の幻覚',
+            '**安全な事実モード：** 温度0.2、Top-P 0.95 | 最適な用途：Q&A、要約、データ抽出、事実ベースのタスク | 出力：信頼できる、一貫性のある、ばらつきが少ない',
             '**デフォルトバランスモード：** 温度0.5、Top-P 0.9 | 最適な用途：ほとんどの一般的なタスク、説明、一般的な執筆 | 出力：自然、安定、しかし変動あり',
             '**創造的ブレーンストーミングモード：** 温度0.8、Top-P 1.0 | 最適な用途：アイデーション、マーケティングコピー、ストーリーテリング、バリエーション | 出力：多様、驚くべき、フィルタリング対象のオプションが多くあります',
             '**短答モード：** 温度0.3、Top-P 0.95（[基礎：より速いAI回答：速度のためにプロンプトする方法]とペアリング）| 最適な用途：直接的な回答、迅速な決定、簡潔な出力 | 出力：速い、直接的、最小限の詳細',
@@ -1813,7 +1873,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**両方を最大に上げて信頼性を期待します。** 高い温度+高いTop-P=最大無作為性。ブレーンストーミングまたは実験をしているときだけこれをしてください。',
             '**同時に両方のノブを変更します。** どちらの設定が役立つまたは傷つけたかはわかりません。1つを変更し、観察し、必要に応じてもう1つを変更します。',
             '**スライダーで悪いプロンプトを修正しようとしてください。** 曖昧な指示はあらゆる温度で依然として悪い出力を生成します。最初にプロンプトを修正してください。',
-            '**どのモデルにも温度のつまみがまだあると思い込む。** Anthropicの現行Claudeモデルは既定値以外を明確に拒否し、OpenAIのGPT-6ガイドは推論モデルでそれらを削除するよう案内しています。受け付けるモデル同士でも同じ数値の意味は異なり、Geminiモデルの温度0.7はローカルのLlamaビルドの0.7とは別物です。GoogleのGemini 3ガイドは、温度を既定値の1.0のままにするよう推奨しています。実際に呼び出すモデルをそのままテストしてください。',
+            '**どのモデルにも温度の設定がまだあると思い込むこと。** 現行のClaudeモデルは既定値以外を拒否し、GPT-6 Astraのガイドは推論が有効なら削除するよう案内し、GoogleによるとGemini 4と3.6以降は無視します。値が効くモデルでも、同じ数値の挙動は異なる場合があります。実際に呼び出すモデルでテストしてください。',
             '**十分な実行をテストしません。** 温度0.5での1つの出力は外れ値かもしれません。典型的な動作を見るために少なくとも3～5回実行してください。',
             '**温度を0に設定し、完璧な正確性を期待します。** 低い温度は無作為性を減らしますが、幻覚を排除しません。幻覚は無作為なサンプリングからではなく、トレーニングデータギャップから来ます。',
             '**プロバイダーが無視するため完全に無視します。** 一部のモデルはそうしますが、そうではないものもあります。ドキュメントをチェックして、無効になっているノブを調整するための時間を無駄にしないでください。',
@@ -1834,12 +1894,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: {
           faqs: [
             { q: 'まず温度またはTop-Pを調整すべきですか？', a: '温度。より明らかな効果があります。タスクが温度を実行するかについて感覚を得るまでTop-Pをデフォルト（0.9–1.0）に保ち、必要に応じてのみTop-Pを微調整します。' },
-            { q: '1つのモデルがなぜ温度設定を無視しますか？', a: '多くの場合、無視しているのではなく拒否しています。Anthropicの現行Claudeモデルと OpenAIの推論モデルは、温度やTop-Pが既定値と異なると400エラーを返します。古い構成では、一方を明示的に設定するともう一方が黙って制限されることもあります。プロバイダーのドキュメントを確認し、失敗したリクエストは「効果がなかった設定」ではなく「拒否」として読んでください。' },
+            { q: '1つのモデルがなぜ温度設定を無視しますか？', a: '拒否しているか、無視しているかのどちらかです。現行のClaudeモデルとOpenAIの推論モデルは、温度やTop-Pが既定値以外だとエラーを返します。Gemini 4とGemini 3.6以降はリクエストを受け付けたうえで値を無視します。提供元のドキュメントとレスポンスヘッダーを確認してください。' },
             { q: '保証された正確性のために温度を0に設定できますか？', a: 'いいえ。温度0.0は「常に最も可能性の高い単語を選ぶ」を意味し、これはほぼ決定的ですが、常に正確とは限りません。幻覚は無作為なサンプリングではなく、トレーニングデータギャップとタスク曖昧性についてです。より良い信頼性のために低い温度を明確なプロンプトとグラウンドと組み合わせます。' },
             { q: 'なぜ低い温度でまだ幻覚が見られますか？', a: 'モデルのトレーニングデータにギャップがあるか、タスクが曖昧な場合、幻覚は発生します—無作為サンプリングだけではなく。低温設定は幻覚に関して一貫性がありますが、それらを排除しません。RAGまたは明示的なソース制約を使用してそれらを減らします。' },
-            { q: 'GPT-6.2 Astra、Claude Opus 5.5、Gemini 4 Argonで推奨設定が異なりますか？', a: '「わずかに」どころではありません。主要モデルは、この設定に手を触れないことを前提にし始めています。Claude Opus 5.5（Claude Sonnet 5.5も同様）は、既定値以外の温度やTop-Pを一切拒否します。OpenAIのGPT-6ガイドは、推論の強度が「none」でないときは temperature と top_p を削除するよう案内しており、「none」に対応しないGPT-6.2 Astraではすべてのリクエストが該当します。GoogleのGemini 3ガイドは、温度を既定値の1.0のままにするよう強く推奨しています。Gemini 4 Argonについては、変更する前にGoogleの最新ドキュメントを確認してください。実際に呼び出すモデルとモードをそのままテストしてください。' },
-            { q: '設定を公平に比較するのに何回実行が必要ですか？', a: '典型的な動作を見るために、設定あたり少なくとも3～5。出力分散が高い高い温度で作業する場合はさらに多く。PromptQuorumのマルチラン機能はこれをすべてのモデルで自動的に処理します。' },
-            { q: 'モデルが温度パラメータを拒否する場合はどうすればよいですか？', a: '代わりにプロンプトで制御します。温度を下げたい場面では、出力形式を厳密に指定して唯一の確定的な回答を求めます。温度を上げたい場面では、明確に異なる複数の案を明示的に要求します。プロバイダーが推論の強度を指定できる場合は、それが温度に代わる設定です。Anthropicの現行Claudeモデルと OpenAIの推論モデルは、値を黙って無視するのではなくエラーを返します。' },
+            { q: 'GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonで推奨設定は異なりますか？', a: '大きく異なります。3つとも設定を送らないのが基本です。Claude Opus 5.5は既定値以外の温度やTop-Pを拒否します。GPT-6.3 Astraは推論の労力「none」に対応しておらず、その場合OpenAIはtemperatureとtop_pの削除を案内しています。Gemini 4 Carbonは独自の値を無視します。これらのモデルはプロンプトで制御してください。' },
+            { q: '設定を公平に比較するのに何回実行が必要ですか？', a: '典型的な動作を見るには設定ごとに最低3〜5回、出力のばらつきが大きい高い温度ではさらに多く実行してください。PromptQuorumの複数回実行機能で繰り返しを送ることもできます。' },
+            { q: 'モデルが温度パラメータを拒否する場合はどうすればよいですか？', a: 'プロンプトで制御してください。温度を下げたい場面では正確な出力形式で唯一の回答を求め、上げたい場面では明確に異なる複数の案を求めます。推論の労力を指定できる場合は、それでモデルの作業量を決めます。現行のClaudeモデルとOpenAIの推論モデルは値に対してエラーを返し、新しいGeminiモデルは無視します。' },
+            { q: 'Top-P（nucleus sampling）とは何ですか？', a: 'Top-Pは、確率の合計がpに達するまでの、最も確率の高い次トークンの最小の集合を残し、その中からだけサンプリングします。例：4つの候補の確率が0.60、0.25、0.10、0.05でTop-Pが0.9の場合、上位3つ（合計0.95）が残り、4つ目は除外されます。モデルに確信があれば集合は小さく、迷っていれば大きくなります。' },
+            { q: 'temperatureとTop-Pの違いは何ですか？どちらが先に適用されますか？', a: 'temperatureは候補トークン間の確率の配分を変え、Top-Pは確率の低い末尾を切り捨てます。適用順はソフトウェアによって異なります。llama.cppは既定でtop-kとtop-pの後にtemperatureを適用し、先に適用するライブラリもあります。同じ値の組み合わせがどこでも同じ挙動になるとは限りません。' },
+            { q: 'Top-KとTop-Pはどう違いますか？', a: 'Top-Kは確率の高いトークンを固定の個数（例：40）だけ残します。Top-Pは累積確率に基づいて個数が変わるため、モデルの確信度に合わせて調整されます。Ollamaなどのローカルツールは両方に対応します。現行のClaudeモデルは既定値以外のtop_kを拒否します。' },
+            { q: 'Claudeのtemperatureは、事実回答、データ抽出、創作でどう設定しますか？', a: 'temperatureを受け付けるClaudeモデルとAPIバージョンでは、事実のQ&Aやデータ抽出は0付近、予測しにくい創作はClaudeの範囲の上限である1.0を選びます。現行のClaudeモデルは既定値以外を拒否するため、プロンプトで固定形式の正確な回答や、明確に異なる複数の物語案を指定してください。' },
+            { q: 'temperatureを0.7にしても同じ出力になるのはなぜですか？', a: 'まず値がモデルに届いているかを確認してください。無視するモデルがあり、Hugging Face Transformersなどのライブラリはサンプリングを有効にしない限り貪欲法で生成します。同一リクエストでの固定シード、アプリ側の応答キャッシュ、非常に狭いTop-PやTop-K、答えが一つに決まるプロンプトでも同じ文章が繰り返されます。' },
           ],
         },
         relatedReading: {
@@ -1854,7 +1919,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[OpenAI. "API reference: Chat Completions"](https://platform.openai.com/docs/api-reference/chat/create) – temperatureとtop_pの公式なパラメータ範囲と既定値',
             '[Holtzman et al., 2020. "The Curious Case of Neural Text Degeneration"](https://arxiv.org/abs/1904.09751) – 核サンプリング（Top-P）とテキスト品質への影響に関する研究',
             '[Anthropic. "Thinking"](https://platform.claude.com/docs/en/build-with-claude/thinking) – 既定値以外のtemperature、top_p、top_kを拒否するClaudeモデルの一覧',
-            '[Google. "Gemini API: Text generation"](https://ai.google.dev/gemini-api/docs/text-generation) – temperatureを含むGeminiの生成設定',
+            '[Google. "Gemini API: Text generation"](https://aistudio.google.com/docs/text-generation) – temperatureを含むGeminiの生成設定',
+            '[OpenAI「Using GPT-6 Astra」](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) – temperature、top_p、top_logprobsを削除する条件',
+            '[Anthropic「Migrating to API version 2026-10-21」](https://platform.claude.com/docs/en/api/migration-2026-10-21) – 新しいAPIバージョンでのサンプリングパラメータ',
+            '[Ollama「Modelfile reference」](https://docs.ollama.com/modelfile) – ローカルモデルのサンプリング既定値',
+            '[llama.cppサーバーのドキュメント](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) – サンプラーの既定の順序',
+            '[Hugging Face「Generation strategies」](https://huggingface.co/docs/transformers/generation_strategies) – 貪欲法とサンプリング',
           ],
         },
       },
@@ -1865,11 +1935,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       heroImage: '/images/temperature-and-top-p-overview-hero-zh.webp',
       title: '温度和Top-P：控制AI创造力',
-      seoTitle: '2026年温度与Top-P参数完整解析：如何设置AI创造力与精确度以提升GPT-6.2 Astra和Claude输出质量',
+      seoTitle: '2026年温度与Top-P参数完整解析：如何设置AI创造力与精确度以提升GPT-6.3 Astra和Claude输出质量',
       intro: '温度和Top-P控制AI模型在选择单词时的冒险程度或保守程度。通过调整这些设置，您可以在创造力和可靠性之间权衡——更高的值产生令人惊讶的多样化输出；较低的值产生安全的、可预测的输出。',
       metaDescription: '温度参数范围0至2控制AI输出的随机程度，Top-P参数范围0.1至1.0决定模型考虑的词汇选项范围。代码生成推荐低温度（0.1至0.3），头脑风暴推荐高温度（0.8以上）。GPT-6.2 Astra、Claude Opus 5.5和Gemini 4 Argon均已完整验证以上参数设置效果。',
       publishDate: '2026-03-22',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-13',
       readTime: '阅读约10分钟',
       educationalLevel: 'Intermediate',
       primaryTerm: '温度与Top-P采样',
@@ -1880,10 +1950,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: '温度和Top-P：控制AI创造力',
         description: '了解温度和Top-P如何控制AI的随机性。用于编码、摘要、头脑风暴的实用设置以及创造力和可靠性之间的平衡。',
         datePublished: '2026-03-22',
-        dateModified: '2026-10-19',
+        dateModified: '2026-12-13',
         url: 'https://www.promptquorum.com/zh/prompt-engineering/temperature-and-top-p-control-ai-creativity',
         inLanguage: 'zh',
-        keywords: ['温度', 'Top-P', '核心采样', 'AI随机性', 'LLM设置', '创造力', 'GPT-6.2 Astra', 'Claude', 'Gemini', '提示调整'],
+        keywords: ['温度', 'Top-P', '核心采样', 'AI随机性', 'LLM设置', '创造力', 'GPT-6.3 Astra', 'Claude', 'Gemini', '提示调整'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
         'proficiencyLevel': 'Intermediate',
@@ -1919,7 +1989,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**大多数用户应该调整一个参数，保持另一个为默认值。** 同时调整两个会使不知道哪个设置有效。',
             '**提示设计总比滑块设置更重要。** 先修复模糊的说明，然后在必要时调整参数。',
             '**不同的用例需要不同的设置：** 代码需要低温度，头脑风暴从较高值中获益。',
-            '**调参之前先确认旋钮是否还在：** Anthropic 当前的 Claude 模型和 OpenAI 的推理模型会以错误拒绝任何非默认的温度或 Top-P 值。',
+            '**调参之前先确认参数是否仍然生效：** 当前的 Claude 模型和 OpenAI 推理模型会对非默认值返回错误，Gemini 3.6 及更新版本则直接忽略。',
           ],
         },
         promptExample: {
@@ -1952,28 +2022,28 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
         },
         toppBehavior: {
-          content: '**Top-P效果：** 低（0.1–0.3）创建非常狭隘的选项集和高度保守的输出。中等（0.5–0.7）平衡多样性和稳定性。高（0.8–1.0）扩展选项集并鼓励创意，类似于高温度。**重要：** 许多提供商链接或限制这些设置。OpenAI的GPT模型在明确设置温度时经常忽略Top-P。而在 Anthropic 的当前模型上，这两个参数被完全锁定为默认值（见下文）。始终检查您提供商的文档——相同的数字在所有模型中的含义不同。',
+          content: '**Top-P效果：** 低（0.1–0.3）创建非常狭隘的选项集和高度保守的输出。中等（0.5–0.7）平衡多样性和稳定性。高（0.8–1.0）扩展选项集并鼓励创意，类似于高温度。**重要：** 各服务商对这些设置的处理方式不同。OpenAI 的 API 参考建议只修改 temperature 或 top_p 其中之一，当前的 Claude 模型则把两者锁定在默认值（见下文）。同样的数值在不同模型上含义并不相同。',
         },
 
         providerLimits: {
           title: '并非所有模型仍然接受温度值',
           snippets: [
-            { type: 'in-one-sentence', text: '多个前沿模型现在会以错误拒绝任何非默认的温度或 Top-P 值，因此请先确认该参数是否还存在。' },
-            { type: 'in-plain-terms', text: '在部分最新模型上，这些旋钮已经消失。如果请求失败，说明设置被拒绝了，而不是被忽略了。' },
+            { type: 'in-one-sentence', text: '当前多个模型会拒绝或忽略自定义的温度和 Top-P 值，调参之前请先确认该参数仍然生效。' },
+            { type: 'in-plain-terms', text: '在一些最新模型上，滑块已经不起作用：有的返回错误，有的悄悄丢弃你设置的值。' },
           ],
           content: [
-            '**越来越多的前沿模型完全不再接受温度或 Top-P 值——它们返回错误，而不是调整后的输出。** 推理模式的模型会在内部经过多轮起草与校验来构建回答，提供商锁定采样参数以保持该过程的校准。在花时间调参之前，先确认你要调用的模型上这个旋钮是否还存在。',
-            '**Anthropic：** 在 Claude Opus 5.5 和 Claude Sonnet 5.5（以及 Claude Opus 4.7 和 4.8）上，非默认的 temperature、top_p 或 top_k 会让每一次请求都返回 400 错误——不仅仅是在开启思考时。在更早的 Claude 模型上，该限制只在思考开启期间生效，此时 top_p 可接受 0.95 到 1.0 之间的值。',
-            '**OpenAI：** OpenAI 的 GPT-6 指南建议，只要推理强度（reasoning effort）不是“none”，就移除 temperature、top_p 和 top_logprobs。GPT-6.2 Astra 和 GPT-6.2 Sol 不支持“none”，因此对它们而言每次请求都适用这一建议；GPT-6 Luna 支持“none”。此前 GPT-5 系列的推理模型会以“Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported.”拒绝非默认值。',
-            '**Google：** Gemini 仍然通过 generationConfig 开放 temperature 和 topP，因此本指南中的取值范围可直接用于 Gemini 模型。',
-            '**本地模型：** Ollama、LM Studio 和 llama.cpp 在每个模型上都开放这两个参数，没有提供商侧的锁定。如果你想在同一个提示上感受 0.2 与 0.9 的差别，[本地模型](https://www.promptquorum.com/local-llms)是成本最低的试验场。',
-            '当参数被锁定时，改用提示来控制：在原本会调低温度的场景，要求以精确的输出格式给出唯一确定的答案；在原本会调高温度的场景，明确要求给出若干个明显不同的方案。如果提供商提供推理强度控制，那就是取代温度的那个设置。',
+            '**越来越多的模型不再执行温度或 Top-P 设置：有的返回错误，有的直接忽略。** 花时间调参之前，先确认你调用的模型如何处理该参数。',
+            '**Anthropic：** 在当前的 Claude 模型上，包括 Claude Opus 5.5、Sonnet 5.5、Haiku 5.5 和 Fable 5.2（以及 Opus 4.7 和 4.8），非默认的 temperature、top_p 或 top_k 会让每一次请求返回 400 错误。这些模型的 top_p 默认值为 0.99，同时发送 temperature 和 top_p 即使都是默认值也会失败。自 API 版本 2026-10-21 起，这三个参数无论取何值，在所有模型上都会返回 400 错误。使用更早 API 版本调用旧模型时，限制仅在开启思考时生效（此时 top_p 可取 0.95 到 1.0）。',
+            '**OpenAI：** OpenAI 的 GPT-6 Astra 指南要求，只要推理强度（reasoning effort）不是“none”，就移除 temperature、top_p 和 top_logprobs。GPT-6.3 Astra 和 GPT-6.2 Sol 不支持“none”，因此对它们的每个请求都适用；GPT-6 Luna 支持“none”。更早的 GPT-5 系列推理模型会用“Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported”拒绝非默认值。',
+            '**Google：** Google 文档称，Gemini 4 以及 Gemini 3.6 及更新模型会忽略自定义的 temperature、top_p 和 top_k，返回弃用警告响应头，并建议移除这些参数。本指南中的取值范围无法控制这些模型。',
+            '**本地模型：** Ollama、LM Studio 和 llama.cpp 都允许设置这两个参数，没有服务商侧的锁定。Ollama 的 Modelfile 默认值为 temperature 0.8、top_p 0.9、top_k 40。想用同一提示体会 0.2 与 0.9 的差别，可以运行[本地模型](https://www.promptquorum.com/local-llms)。',
+            '当参数被锁定或忽略时，改用提示来控制：原本想调低温度时，要求以精确的输出格式给出唯一确定的答案；原本想调高温度时，明确要求给出多个差异明显的方案。如果服务商提供推理强度控制，就用它决定模型在一次请求上投入多少。',
           ],
           callouts: [
             {
               type: 'warning',
-              label: '被拒绝不等于没有效果',
-              text: '被拒绝的请求很容易被误读成“设置没起作用”。400 错误意味着参数被拒绝，也就是说这次运行根本没有按你设定的值执行。'
+              label: '报错和悄悄忽略并不一样',
+              text: '400 错误说明这次运行从未按你的值执行。悄悄忽略更难发现：请求成功了，但你的设置没有任何效果。请查看模型文档和响应头。'
             }
           ],
         },
@@ -1993,7 +2063,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         useCases: {
           title: '按用例推荐的设置',
           items: [
-            '**编码、重构、错误修复：** 温度0.1–0.3，Top-P 0.95。语法必须正确，创意会干扰。较低的设置可防止幻觉函数名称或逻辑错误。',
+            '**编码、重构、错误修复：** 温度0.1–0.3，Top-P 0.95。语法必须正确，创意会干扰。较低的设置能减少随机波动，但不能排除虚构的函数名或逻辑错误。',
             '**摘要和解释：** 温度0.4–0.6，Top-P 0.9。您需要清晰度和一致性，但措辞的某些差异是可以的。低温度会使摘要显得机械化。',
             '**头脑风暴想法、市场营销文案、创意变体：** 温度0.7–1.0，Top-P 1.0。较高的设置鼓励出乎意料的组合和新的措辞。您需要过滤更多输出，但您会得到更野性的想法。',
             '**数据提取和结构化输出：** 温度0.0–0.2，Top-P 0.95。格式必须完全正确。更高的随机性会导致解析错误和缺失字段。',
@@ -2032,7 +2102,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'PromptQuorum如何帮助您调整温度和Top-P',
           content: [
             '通常，测试温度和Top-P设置意味着在多个模型上多次运行相同的提示，手动记录输出并比较——耗时且难以跟踪。PromptQuorum简化了此工作流。',
-            '**多模型比较：** 在一次分发中跨接受这些参数的 25+ 个模型（Gemini 模型、推理强度设为“none”的 GPT-6 Luna、Mistral、本地 Ollama 模型）发送一个不同温度/Top-P设置的提示。立即看到哪个模型在较高温度下保持稳定，哪个在您的目标设置下提供最佳创意输出。',
+            '**多模型比较：** 一次分发即可把同一提示发给多个模型，并在接受这些参数的模型上应用你的温度和 Top-P 设置（例如推理强度设为“none”的 GPT-6 Luna、Mistral 和本地 Ollama 模型）。看看哪个模型在较高温度下保持稳定，哪个在目标设置下给出最好的创意输出。',
             '**基于框架的结构：** PromptQuorum的框架在您接触任何滑块之前，确保您的指令、格式和约束得到充分结构化。这从其他变量中隔离温度/Top-P的效果——您不是在混合不良提示和参数调整。',
             '**共识和评分：** 使用幻觉风险、风格一致性和相关性评分的Quorum分析将所有输出并排查看。选择最适合您任务的创造力与可靠性权衡的模型+设置组合。',
             '**自动温度建议：** PromptQuorum分析您的任务描述和提示结构，然后根据您的用例（编码、摘要、头脑风暴等）建议最佳温度范围。在应用和Chrome扩展程序中可用，PromptQuorum提议超出标准默认值的温度值，针对您的特定任务和使用的模型进行定制。无需猜测"我应该使用0.2还是0.7？"，该工具根据任务分析建议具体值——帮助您跳过手动试错。',
@@ -2045,7 +2115,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         recipeSafe: {
           items: [
-            '**安全事实模式：** 温度0.2，Top-P 0.95 | 最适用于问答、摘要、数据提取、事实型任务 | 输出：可靠、一致、最少幻觉',
+            '**安全事实模式：** 温度0.2，Top-P 0.95 | 最适用于问答、摘要、数据提取、事实型任务 | 输出：可靠、一致、波动更小',
             '**默认平衡模式：** 温度0.5，Top-P 0.9 | 最适用于大多数常见任务、解释、常见写作 | 输出：自然、稳定但有一些变化',
             '**创意头脑风暴模式：** 温度0.8，Top-P 1.0 | 最适用于想法生成、市场营销文案、讲故事、变体 | 输出：多样化、令人惊讶，需要过滤的许多选项',
             '**简短答案模式：** 温度0.3，Top-P 0.95（与[基础：更快的AI答案：如何为速度提示]配对）| 最适用于直接答案、快速决定、简明输出 | 输出：快速、直接、最少详细信息',
@@ -2058,7 +2128,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**将两者都调到最大并期望可靠性。** 高温度+高Top-P=最大随机性。只有在进行头脑风暴或实验时才这样做。',
             '**同时更改两个旋钮。** 您不会知道哪个设置产生了效果。更改一个、观察，然后根据需要更改另一个。',
             '**尝试用滑块修复不良提示。** 模糊的指令在任何温度下仍会产生不良输出。首先修复提示。',
-            '**以为每个模型都还有温度旋钮。** Anthropic 当前的 Claude 模型会直接拒绝非默认值，OpenAI 的 GPT-6 指南建议在推理模型上移除这些参数；而在接受它们的模型之间，同一个数字的含义也不同——Gemini 模型上的温度 0.7 与本地 Llama 构建上的 0.7 并不一样，Google 的 Gemini 3 指南也建议把温度保持在默认值 1.0。请按你实际调用的模型来测试。',
+            '**以为每个模型都还有温度旋钮。** 当前的 Claude 模型拒绝非默认值，GPT-6 Astra 指南要求在开启推理时移除，Google 表示 Gemini 4 和 3.6 及更新版本会忽略。即使数值生效，同一个数字的表现也可能不同。请测试你实际调用的那个模型。',
             '**没有测试足够的运行。** 温度0.5下的一个输出可能是离群值。运行至少3–5次以查看典型行为。',
             '**将温度设置为0并期望完美正确性。** 低温度会降低随机性，但不会消除幻觉。幻觉来自训练数据差距，而不是随机抽样。',
             '**完全忽略，因为您的提供商忽略了它。** 一些模型这样做；有些则不。检查文档以避免浪费时间调整禁用的旋钮。',
@@ -2079,12 +2149,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: {
           faqs: [
             { q: '我应该先调整温度还是Top-P？', a: '温度。它有更明显的效果。保持Top-P为默认值（0.9–1.0），直到您感受到温度对您的任务的影响，然后仅在需要时微调Top-P。' },
-            { q: '为什么一个模型会忽略我的温度设置？', a: '多数情况下它不是在忽略，而是在拒绝。Anthropic 当前的 Claude 模型和 OpenAI 的推理模型在温度或 Top-P 非默认时会返回 400 错误；一些较早的配置则会在你显式设置其中一个参数时静默地限制另一个。查阅你的提供商文档，并把失败的请求读作拒绝，而不是“设置没起作用”。' },
+            { q: '为什么一个模型会忽略我的温度设置？', a: '它要么是在拒绝，要么是在忽略。当前的 Claude 模型和 OpenAI 推理模型在温度或 Top-P 非默认时返回错误，而 Gemini 4 以及 Gemini 3.6 及更新版本会接受请求并忽略该值。请查看服务商文档和响应头。' },
             { q: '我可以将温度设置为0以获得保证的正确性吗？', a: '不能。温度0.0意味着"总是选择最有可能的单词"，这几乎是确定性的，但不总是正确的。幻觉是关于训练数据差距和任务歧义，而不是随机抽样。结合低温度与清晰的提示和基础以获得更好的可靠性。' },
             { q: '为什么我在低温度下仍然看到幻觉？', a: '当模型的训练数据有差距或任务有歧义时，幻觉就会发生——不仅仅是由于随机抽样。低温设置关于其幻觉是一致的，但不会消除它们。使用RAG或显式源约束来减少它们。' },
-            { q: 'GPT-6.2 Astra、Claude Opus 5.5和Gemini 4 Argon之间的推荐设置是否不同？', a: '不止是“略有不同”——主流旗舰模型现在都希望你别去动这个设置。Claude Opus 5.5（以及 Claude Sonnet 5.5）会直接拒绝任何非默认的温度或 Top-P。OpenAI 的 GPT-6 指南建议，只要推理强度不是“none”，就移除 temperature 和 top_p；GPT-6.2 Astra 不支持“none”，所以每次请求都适用。Google 的 Gemini 3 指南强烈建议把温度保持在默认值 1.0；使用 Gemini 4 Argon 时，请先查阅 Google 的最新文档再修改。请按你实际调用的模型和模式来测试。' },
-            { q: '公平地比较设置需要多少次运行？', a: '至少每个设置3–5次以查看典型行为。如果您在输出变异高的较高温度下工作，则更多。PromptQuorum的多运行功能会自动为所有模型处理此。' },
-            { q: '如果我的模型拒绝温度参数，该怎么办？', a: '改用提示来控制。在原本会调低温度的场景，要求以精确的输出格式给出唯一确定的答案；在原本会调高温度的场景，明确要求给出若干个明显不同的方案。如果提供商开放了推理强度控制，那就是取代温度的设置。Anthropic 当前的 Claude 模型和 OpenAI 的推理模型会返回错误，而不是默默忽略该值。' },
+            { q: 'GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Carbon 的推荐设置是否不同？', a: '差别不小：这三者都建议不要发送该设置。Claude Opus 5.5 拒绝任何非默认的温度或 Top-P。GPT-6.3 Astra 不支持推理强度“none”，此时 OpenAI 要求移除 temperature 和 top_p。Gemini 4 Carbon 忽略自定义值。请用提示来控制这些模型。' },
+            { q: '公平地比较设置需要多少次运行？', a: '每个设置至少运行 3–5 次以观察典型表现；温度越高输出波动越大，需要更多次。PromptQuorum 的多次运行功能可以替你发送这些重复请求。' },
+            { q: '如果我的模型拒绝温度参数，该怎么办？', a: '改用提示来控制。原本会调低温度的场景，要求以精确的输出格式给出唯一确定的答案；原本会调高温度的场景，明确要求多个差异明显的方案。如果服务商提供推理强度控制，可用它决定模型投入多少。当前的 Claude 模型和 OpenAI 推理模型会对该值返回错误，较新的 Gemini 模型则忽略它。' },
+            { q: '什么是 Top-P（核采样）？', a: 'Top-P 保留概率累加达到 p 所需的最小一组最可能的下一个词元，并只在这组里抽样。例如：四个候选的概率为 0.60、0.25、0.10、0.05，Top-P 为 0.9 时保留前三个（合计 0.95），第四个被舍弃。模型很确定时这组很小，犹豫时则变大。' },
+            { q: '温度和 Top-P 有什么区别？哪个先执行？', a: '温度改变候选词元之间的概率分配，Top-P 截掉列表中可能性低的尾部。执行顺序取决于软件：llama.cpp 默认在 top-k 和 top-p 之后应用温度，其他库可能更早应用。因此同一组数值在不同环境下未必表现一致。' },
+            { q: '什么是 Top-K？和 Top-P 有何不同？', a: 'Top-K 固定保留概率最高的若干个词元，例如 40 个。Top-P 按累积概率决定数量，会随模型的确定程度而变化。Ollama 等本地工具两者都支持；当前的 Claude 模型拒绝非默认的 top_k。' },
+            { q: '用 Claude 做事实问答、数据提取或创意写作时温度怎么设？', a: '在仍接受该参数的 Claude 模型和 API 版本上，事实问答和数据提取取接近 0，需要出人意料的创意写作取 Claude 取值范围的上限 1.0。当前的 Claude 模型拒绝非默认值，请在提示中要求固定格式的唯一答案，或要求多个差异明显的故事构思。' },
+            { q: '为什么温度设为 0.7 时输出完全相同？', a: '先确认该值是否真的传到了模型：有些模型会忽略它，而 Hugging Face Transformers 等库在未开启采样时使用贪心解码。相同请求加固定随机种子、应用里的响应缓存、很窄的 Top-P 或 Top-K，或答案显而易见的提示，也会重复同样的文本。' },
           ],
         },
         relatedReading: {
@@ -2099,7 +2174,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[OpenAI. "API reference: Chat Completions"](https://platform.openai.com/docs/api-reference/chat/create) — temperature 与 top_p 的官方参数范围和默认值',
             '[Holtzman et al., 2020. "The Curious Case of Neural Text Degeneration"](https://arxiv.org/abs/1904.09751) — 关于核采样（Top-P）及其对文本质量影响的研究',
             '[Anthropic. "Thinking"](https://platform.claude.com/docs/en/build-with-claude/thinking) — 列出拒绝非默认 temperature、top_p 和 top_k 的 Claude 模型',
-            '[Google. "Gemini API: Text generation"](https://ai.google.dev/gemini-api/docs/text-generation) — Gemini 的生成配置，包括 temperature',
+            '[Google. "Gemini API: Text generation"](https://aistudio.google.com/docs/text-generation) — Gemini 的生成配置，包括 temperature',
+            '[OpenAI《Using GPT-6 Astra》](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — 何时移除 temperature、top_p 和 top_logprobs',
+            '[Anthropic《Migrating to API version 2026-10-21》](https://platform.claude.com/docs/en/api/migration-2026-10-21) — 新版 API 中的采样参数',
+            '[Ollama《Modelfile reference》](https://docs.ollama.com/modelfile) — 本地模型的采样默认值',
+            '[llama.cpp 服务器文档](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — 默认采样器顺序',
+            '[Hugging Face《Generation strategies》](https://huggingface.co/docs/transformers/generation_strategies) — 贪心解码与采样',
           ],
         },
       },
@@ -2112,7 +2192,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Temperature와 Top-P: AI 창의성 제어하기',
       intro: 'Temperature와 top-p는 AI의 단어 선택이 얼마나 모험적이거나 보수적인지를 제어합니다. 이 설정을 조정하면 창의성과 신뢰성 사이의 균형을 맞출 수 있습니다. 높은 값은 놀랍고 다양한 출력을 생성하고, 낮은 값은 안전하고 예측 가능한 출력을 생성합니다.',
       publishDate: '2026-03-22',
-      dateModified: '2026-10-19',
+      dateModified: '2026-12-13',
       seoTitle: 'Temperature & Top-P 2026: AI 창의성과 정확도 조정하기',
       metaDescription: 'Temperature 0–2, Top-P 0.1–1.0: 코딩, 요약, 브레인스토밍에 맞게 AI 무작위성을 설정하고, 어떤 최신 모델이 사용자 지정 temperature를 거부하는지 확인하세요.',
       readTime: '10분 읽기',
@@ -2123,19 +2203,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         headline: 'Temperature와 Top-P: AI 창의성 제어하기',
-        description: 'Temperature와 top-p가 AI의 무작위성을 어떻게 제어하는지 알아보세요. 코딩, 요약, 브레인스토밍에 맞는 실용적인 설정과 GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon에서 창의성과 신뢰성의 균형을 잡는 방법을 다룹니다.',
+        description: 'Temperature와 top-p가 AI의 무작위성을 어떻게 제어하는지 알아보세요. 코딩, 요약, 브레인스토밍에 맞는 실용적인 설정과 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon에서 창의성과 신뢰성의 균형을 잡는 방법을 다룹니다.',
         datePublished: '2026-03-22',
-        dateModified: '2026-10-19',
+        dateModified: '2026-12-13',
         url: 'https://www.promptquorum.com/ko/prompt-engineering/temperature-and-top-p-control-ai-creativity',
         inLanguage: 'ko',
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
         image: buildOgImageObject(OG_SLUG, 'ko'),
-        keywords: ['temperature', 'top-p', 'nucleus sampling', 'AI 무작위성', 'LLM 설정', '창의성', 'GPT-6.2 Astra', 'Claude', 'Gemini', '프롬프트 튜닝'],
+        keywords: ['temperature', 'top-p', 'nucleus sampling', 'AI 무작위성', 'LLM 설정', '창의성', 'GPT-6.3 Astra', 'Claude', 'Gemini', '프롬프트 튜닝'],
         mentions: [
-          { '@type': 'SoftwareApplication', name: 'GPT-6.2 Astra' },
+          { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra' },
           { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5' },
-          { '@type': 'SoftwareApplication', name: 'Gemini 4 Argon' },
+          { '@type': 'SoftwareApplication', name: 'Gemini 4 Carbon' },
           { '@type': 'SoftwareApplication', name: 'PromptQuorum' },
         ],
         'proficiencyLevel': 'Intermediate',
@@ -2172,7 +2252,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**대부분의 사용자는 하나만 조정하고 나머지는 기본값으로 유지해야 합니다.** 둘 다 동시에 조정하면 어떤 설정이 도움이 되었는지 알 수 없습니다.',
             '**프롬프트 설계가 슬라이더 설정보다 훨씬 중요합니다.** 먼저 모호한 지침을 수정하고, 그 후에 필요한 경우 파라미터를 조정하십시오.',
             '**사용 사례마다 다른 설정이 필요합니다:** 코딩은 낮은 temperature가 필요하고, 브레인스토밍은 높은 값이 도움이 됩니다.',
-            '**조정하기 전에 조절 장치가 남아 있는지 확인하십시오:** Anthropic의 현행 Claude 모델과 OpenAI의 추론 모델은 기본값이 아닌 temperature나 top-p를 오류로 거부합니다.',
+            '**조정하기 전에 해당 설정이 아직 작동하는지 확인하십시오:** 현행 Claude 모델과 OpenAI 추론 모델은 기본값이 아닌 값에 오류를 반환하고, Gemini 3.6 이상은 값을 무시합니다.',
           ],
         },
 
@@ -2210,29 +2290,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
 
         toppBehavior: {
-          content: '**Top-p 효과:** 낮음 (0.1–0.3)은 매우 좁은 선택지 집합과 매우 보수적인 출력을 생성합니다. 중간 (0.5–0.7)은 다양성과 안정성의 균형을 맞춥니다. 높음 (0.8–1.0)은 선택지 집합을 넓히고 창의성을 장려하며, 높은 temperature와 유사합니다. **중요:** 많은 제공업체가 이 설정을 연동하거나 제한합니다. OpenAI의 GPT 모델은 temperature를 명시적으로 설정하면 top-p를 무시하는 경우가 많습니다. 반면 Anthropic의 현행 모델에서는 두 파라미터가 모두 기본값으로 완전히 잠겨 있습니다(아래 참조). 항상 제공업체의 문서를 확인하십시오—동일한 숫자가 모든 모델에서 동일한 의미를 갖지는 않습니다.',
+          content: '**Top-p 효과:** 낮음 (0.1–0.3)은 매우 좁은 선택지 집합과 매우 보수적인 출력을 생성합니다. 중간 (0.5–0.7)은 다양성과 안정성의 균형을 맞춥니다. 높음 (0.8–1.0)은 선택지 집합을 넓히고 창의성을 장려하며, 높은 temperature와 유사합니다. **중요:** 제공업체마다 이 설정을 다르게 다룹니다. OpenAI API 레퍼런스는 temperature와 top_p 중 하나만 바꾸라고 권하며, 현행 Claude 모델은 둘 다 기본값으로 고정합니다(아래 참조). 같은 숫자라도 모델마다 의미가 다릅니다.',
         },
 
 
         providerLimits: {
           title: '모든 모델이 여전히 temperature 값을 받아들이는 것은 아닙니다',
           snippets: [
-            { type: 'in-one-sentence', text: '여러 프런티어 모델이 이제 기본값이 아닌 temperature나 top-p를 오류로 거부하므로, 파라미터가 아직 남아 있는지부터 확인하십시오.' },
-            { type: 'in-plain-terms', text: '최신 모델 중 일부에서는 조절 장치 자체가 사라졌습니다. 요청이 실패했다면 설정이 무시된 것이 아니라 거부된 것입니다.' },
+            { type: 'in-one-sentence', text: '현행 여러 모델은 사용자 지정 temperature와 top-p 값을 거부하거나 무시하므로, 파라미터가 아직 작동하는지 먼저 확인하십시오.' },
+            { type: 'in-plain-terms', text: '일부 최신 모델에서는 슬라이더가 더 이상 아무 일도 하지 않습니다. 오류를 반환하는 모델도 있고, 값을 조용히 버리는 모델도 있습니다.' },
           ],
           content: [
-            '**점점 더 많은 프런티어 모델이 temperature나 top-p 값을 아예 받아들이지 않습니다. 조정된 출력 대신 오류를 반환합니다.** 추론 모드 모델은 초안 작성과 검증을 여러 차례 내부적으로 거쳐 답변을 구성하며, 제공업체는 그 과정의 보정을 유지하기 위해 샘플링 파라미터를 잠급니다. 조정에 시간을 쓰기 전에 호출할 모델에 해당 조절 장치가 남아 있는지 확인하십시오.',
-            '**Anthropic:** Claude Opus 5.5와 Claude Sonnet 5.5(그리고 Claude Opus 4.7과 4.8)에서는 기본값이 아닌 temperature, top_p, top_k가 모든 요청에서 400 오류를 반환합니다. 사고 기능이 켜져 있을 때만이 아닙니다. 이전 Claude 모델에서는 이 제한이 사고가 활성화된 동안에만 적용되며, 이때 top_p는 0.95에서 1.0 사이에서 허용됩니다.',
-            '**OpenAI:** OpenAI의 GPT-6 가이드는 추론 강도(reasoning effort)가 "none"이 아닐 때마다 temperature, top_p, top_logprobs를 제거하라고 안내합니다. GPT-6.2 Astra와 GPT-6.2 Sol은 "none"을 지원하지 않으므로 모든 요청에 이 안내가 적용되며, GPT-6 Luna는 "none"을 지원합니다. 이전 GPT-5 계열 추론 모델은 기본값이 아닌 값을 "Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported."라는 오류로 거부했습니다.',
-            '**Google:** Gemini는 여전히 generationConfig를 통해 temperature와 topP를 제공하므로, 이 가이드의 범위는 Gemini 모델에 그대로 적용됩니다.',
-            '**로컬 모델:** Ollama, LM Studio, llama.cpp는 모든 모델에서 두 파라미터를 제공하며 제공업체 측 잠금이 없습니다. 같은 프롬프트에서 0.2와 0.9의 차이를 직접 느껴 보고 싶다면 [로컬 모델](https://www.promptquorum.com/local-llms)이 가장 저렴한 실험 장소입니다.',
-            '파라미터가 잠겨 있을 때는 프롬프트로 방향을 잡습니다. temperature를 낮췄을 상황에서는 정확한 출력 형식으로 하나의 확정적인 답을 요구하고, 높였을 상황에서는 뚜렷이 다른 여러 대안을 명시적으로 요구하십시오. 제공업체가 추론 강도 조절을 제공한다면, 그것이 temperature를 대체한 설정입니다.',
+            '**temperature나 top-p 값을 더 이상 적용하지 않는 모델이 늘고 있습니다. 오류를 반환하기도 하고 무시하기도 합니다.** 조정에 시간을 쓰기 전에 호출하는 모델이 파라미터를 어떻게 처리하는지 확인하십시오.',
+            '**Anthropic:** Claude Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.2 등 현행 Claude 모델(그리고 Opus 4.7과 4.8)에서는 기본값이 아닌 temperature, top_p, top_k가 모든 요청에서 400 오류를 반환합니다. 이 모델들의 top_p 기본값은 0.99이며, temperature와 top_p를 함께 보내면 기본값이어도 실패합니다. API 버전 2026-10-21부터는 세 파라미터 중 어느 것을 어떤 값으로 보내도 모든 모델에서 400 오류가 납니다. 이전 API 버전에서 구형 모델을 쓸 때는 사고 기능이 켜져 있을 때만 제한이 적용됩니다(이때 top_p는 0.95~1.0 허용).',
+            '**OpenAI:** OpenAI의 GPT-6 Astra 가이드는 추론 강도(reasoning effort)가 "none"이 아닐 때 temperature, top_p, top_logprobs를 제거하라고 안내합니다. GPT-6.3 Astra와 GPT-6.2 Sol은 "none"을 지원하지 않으므로 모든 요청에 해당하며, GPT-6 Luna는 "none"을 지원합니다. 이전 GPT-5 계열 추론 모델은 기본값이 아닌 값을 "Unsupported value: temperature does not support 0.2 with this model. Only the default (1) value is supported."라는 오류로 거부했습니다.',
+            '**Google:** Google 문서에 따르면 Gemini 4와 Gemini 3.6 이상 모델은 사용자 지정 temperature, top_p, top_k 값을 무시하고 지원 중단 경고 헤더를 반환하며, 이 파라미터를 제거하라고 권합니다. 이 가이드의 범위로는 해당 모델을 제어할 수 없습니다.',
+            '**로컬 모델:** Ollama, LM Studio, llama.cpp에서는 제공업체의 잠금 없이 두 파라미터를 모두 설정할 수 있습니다. Ollama Modelfile의 기본값은 temperature 0.8, top_p 0.9, top_k 40입니다. 같은 프롬프트에서 0.2와 0.9의 차이를 체감하려면 [로컬 모델](https://www.promptquorum.com/local-llms)을 사용하십시오.',
+            '파라미터가 잠겨 있거나 무시될 때는 프롬프트로 방향을 잡으십시오. temperature를 낮췄을 상황에서는 정확한 출력 형식의 단일 정답을 요청하고, 높였을 상황에서는 뚜렷하게 다른 여러 대안을 요청합니다. 제공업체가 추론 강도 설정을 제공하면 모델이 요청에 들이는 작업량을 그것으로 정합니다.',
           ],
           callouts: [
             {
               type: 'warning',
-              label: '거부는 무효과가 아닙니다',
-              text: '거부된 요청은 "설정이 아무 효과도 없었다"로 오해하기 쉽습니다. 400 오류는 파라미터가 거부되었다는 뜻이며, 지정한 값으로는 실행 자체가 이루어지지 않았습니다.'
+              label: '오류와 조용한 무시는 다릅니다',
+              text: '400 오류는 지정한 값으로 실행된 적이 없다는 뜻입니다. 조용한 무시는 알아차리기 더 어렵습니다. 요청은 성공하지만 설정은 아무 효과가 없었습니다. 모델 문서와 응답 헤더를 확인하십시오.'
             }
           ],
         },
@@ -2254,7 +2334,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         useCases: {
           title: '사용 사례별 권장 설정',
           items: [
-            '**코딩, 리팩토링, 버그 수정:** Temperature 0.1–0.3, top-p 0.95. 구문이 정확해야 하며 창의성은 방해가 됩니다. 낮은 설정은 환각된 함수 이름이나 논리 오류를 방지합니다.',
+            '**코딩, 리팩토링, 버그 수정:** Temperature 0.1–0.3, top-p 0.95. 구문이 정확해야 하며 창의성은 방해가 됩니다. 낮은 설정은 무작위 편차를 줄이지만, 지어낸 함수 이름이나 논리 오류를 막아 주지는 않습니다.',
             '**요약 및 설명:** Temperature 0.4–0.6, top-p 0.9. 명확성과 일관성이 필요하지만 표현의 약간의 변형은 괜찮습니다. 낮은 temperature는 요약을 기계적으로 만들 수 있습니다.',
             '**아이디어 브레인스토밍, 마케팅 카피, 창의적 변형:** Temperature 0.7–1.0, top-p 1.0. 높은 설정은 예상치 못한 조합과 새로운 표현을 장려합니다. 더 많은 출력을 필터링해야 하지만 더 독창적인 아이디어를 얻을 수 있습니다.',
             '**데이터 추출 및 구조화된 출력:** Temperature 0.0–0.2, top-p 0.95. 형식이 정확해야 합니다. 높은 무작위성은 파싱 오류와 누락된 필드를 유발합니다.',
@@ -2299,7 +2379,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'PromptQuorum으로 Temperature와 Top-P 조정하기',
           content: [
             '일반적으로 temperature와 top-p 설정을 테스트하려면 동일한 프롬프트를 여러 모델에 걸쳐 여러 번 실행하고, 수동으로 출력을 기록하고 비교해야 합니다—시간이 많이 걸리고 추적하기 어렵습니다. PromptQuorum은 이 워크플로우를 간소화합니다.',
-            '**멀티 모델 비교:** 단일 디스패치에서 파라미터를 받아들이는 25개 이상의 모델(Gemini 모델, 추론 강도를 "none"으로 설정한 GPT-6 Luna, Mistral, 로컬 Ollama 모델)에 걸쳐 다른 temperature/top-p 설정으로 하나의 프롬프트를 전송합니다. 어떤 모델이 높은 temperature에서도 안정적이고, 어떤 모델이 목표 설정에서 최고의 창의적 출력을 제공하는지 즉시 확인할 수 있습니다.',
+            '**멀티 모델 비교:** 한 번의 디스패치로 같은 프롬프트를 여러 모델에 보내고, temperature와 top-p는 이를 받아들이는 모델(추론 강도를 "none"으로 설정한 GPT-6 Luna, Mistral, 로컬 Ollama 모델 등)에 적용합니다. 높은 temperature에서도 안정적인 모델과 목표 설정에서 가장 창의적인 출력을 내는 모델을 확인할 수 있습니다.',
             '**프레임워크 기반 구조:** PromptQuorum의 프레임워크는 슬라이더를 건드리기 전에 지침, 형식, 제약 조건이 잘 구조화되어 있는지 확인합니다. 이를 통해 다른 변수들로부터 temperature/top-p의 효과를 격리합니다—나쁜 프롬프트와 파라미터 조정을 혼합하지 않게 됩니다.',
             '**컨센서스 및 점수:** 환각 위험, 스타일 일관성, 관련성을 점수로 매기는 Quorum 분석과 함께 모든 출력을 나란히 볼 수 있습니다. 작업의 창의성-신뢰성 트레이드오프에 가장 적합한 모델 + 설정 조합을 선택하십시오.',
             '**자동 temperature 권장:** PromptQuorum은 작업 설명과 프롬프트 구조를 분석한 후, 사용 사례(코딩, 요약, 브레인스토밍 등)를 기반으로 최적의 temperature 범위를 제안합니다. 앱과 Chrome 확장 프로그램 모두에서 사용 가능하며, PromptQuorum은 사용 중인 특정 작업 및 모델에 맞춰 표준 기본값을 넘어서는 temperature 값을 제안합니다. "0.2를 써야 할까, 0.7을 써야 할까?" 대신, 도구가 작업 분석을 기반으로 구체적인 값을 추천하여 수동 시행착오를 건너뛸 수 있게 합니다.',
@@ -2314,7 +2394,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
         recipeSafe: {
           items: [
-            '**안전 사실 모드:** Temperature 0.2, top-p 0.95 | Q&A, 요약, 데이터 추출, 사실 기반 작업에 최적 | 출력: 신뢰할 수 있고, 일관되며, 환각 최소화',
+            '**안전 사실 모드:** Temperature 0.2, top-p 0.95 | Q&A, 요약, 데이터 추출, 사실 기반 작업에 최적 | 출력: 신뢰할 수 있고, 일관되며, 편차가 적음',
             '**기본 균형 모드:** Temperature 0.5, top-p 0.9 | 대부분의 일반 작업, 설명, 일반 글쓰기에 최적 | 출력: 자연스럽고, 안정적이며, 약간의 변형 포함',
             '**창의적 브레인스토밍 모드:** Temperature 0.8, top-p 1.0 | 아이디어 발굴, 마케팅 카피, 스토리텔링, 변형에 최적 | 출력: 다양하고, 놀라우며, 필터링할 옵션이 많음',
             '**단답형 모드:** Temperature 0.3, top-p 0.95 ([기초: 더 빠른 AI 답변: 속도를 위한 프롬프트 작성법]과 함께 사용) | 직접적인 응답, 빠른 결정, 간결한 출력에 최적 | 출력: 빠르고, 직접적이며, 자세한 설명 최소화',
@@ -2328,7 +2408,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**둘 다 최대로 높이고 신뢰성을 기대하는 것.** 높은 temperature + 높은 top-p = 최대 무작위성. 브레인스토밍이나 실험하는 경우에만 이렇게 하십시오.',
             '**두 개의 조절 장치를 동시에 변경하는 것.** 어떤 설정이 도움이 되었거나 해가 되었는지 알 수 없습니다. 하나를 변경하고 관찰한 후, 필요하다면 다른 것을 변경하십시오.',
             '**슬라이더로 나쁜 프롬프트를 수정하려는 것.** 어떤 temperature에서든 모호한 지침은 여전히 나쁜 출력을 생성합니다. 프롬프트를 먼저 수정하십시오.',
-            '**모든 모델에 여전히 temperature 조절 장치가 있다고 가정하는 것.** Anthropic의 현행 Claude 모델은 기본값이 아닌 값을 곧바로 거부하고, OpenAI의 GPT-6 가이드는 추론 모델에서 이를 제거하라고 안내하며, 값을 받아들이는 모델들 사이에서도 같은 숫자의 의미는 다릅니다. Gemini 모델의 temperature 0.7은 로컬 Llama 빌드의 0.7과 같지 않으며, Google의 Gemini 3 가이드는 temperature를 기본값 1.0으로 유지하라고 권장합니다. 실제로 호출할 모델을 그대로 테스트하십시오.',
+            '**모든 모델에 아직 temperature 설정이 있다고 가정하는 것.** 현행 Claude 모델은 기본값이 아닌 값을 거부하고, GPT-6 Astra 가이드는 추론이 켜져 있으면 제거하라고 하며, Google에 따르면 Gemini 4와 3.6 이상은 무시합니다. 값이 적용되는 모델에서도 같은 숫자의 동작은 다를 수 있습니다. 실제로 호출하는 모델에서 테스트하십시오.',
             '**충분히 많은 실행을 테스트하지 않는 것.** Temperature 0.5에서의 하나의 출력은 예외값일 수 있습니다. 일반적인 동작을 파악하기 위해 최소 3–5회 실행하십시오.',
             '**Temperature를 0으로 설정하고 완벽한 정확성을 기대하는 것.** 낮은 temperature는 무작위성을 줄이지만 환각을 제거하지는 않습니다. 환각은 무작위 샘플링이 아니라 학습 데이터의 공백에서 비롯됩니다.',
             '**제공업체가 무시한다고 해서 top-p를 완전히 무시하는 것.** 일부 모델은 무시하고, 일부는 그렇지 않습니다. 비활성화된 조절 장치를 조정하는 데 시간을 낭비하지 않으려면 문서를 확인하십시오.',
@@ -2354,7 +2434,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '모델이 내 temperature 설정을 무시하는 이유는 무엇입니까?',
-              a: '대개는 무시하는 것이 아니라 거부하는 것입니다. Anthropic의 현행 Claude 모델과 OpenAI의 추론 모델은 temperature나 top-p가 기본값이 아니면 400 오류를 반환하며, 일부 이전 구성에서는 한쪽을 명시적으로 설정하면 다른 쪽이 조용히 제한됩니다. 제공업체 문서를 확인하고, 실패한 요청은 효과 없는 설정이 아니라 거부로 읽으십시오.',
+              a: '거부하거나 무시하는 것입니다. 현행 Claude 모델과 OpenAI 추론 모델은 temperature나 top-p가 기본값이 아니면 오류를 반환하고, Gemini 4와 Gemini 3.6 이상은 요청을 받은 뒤 값을 무시합니다. 제공업체 문서와 응답 헤더를 확인하십시오.',
             },
             {
               q: 'temperature를 0으로 설정하면 완벽한 정확성이 보장됩니까?',
@@ -2365,14 +2445,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
               a: '환각은 모델의 학습 데이터에 공백이 있거나 작업이 모호할 때 발생합니다—단순히 무작위 샘플링 때문만은 아닙니다. 낮은 temperature 설정은 환각에 대해 일관성을 유지하지만 제거하지는 않습니다. 환각을 줄이기 위해 RAG 또는 명시적 출처 제약을 사용하십시오.',
             },
             {
-              q: 'GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 Argon 간에 권장 설정이 다릅니까?',
-              a: '약간이 아니라, 주력 모델들은 이제 이 설정을 건드리지 않기를 기대합니다. Claude Opus 5.5(그리고 Claude Sonnet 5.5)는 기본값이 아닌 temperature나 top-p를 그대로 거부합니다. OpenAI의 GPT-6 가이드는 추론 강도가 "none"이 아닐 때마다 temperature와 top_p를 제거하라고 안내하며, "none"을 지원하지 않는 GPT-6.2 Astra에서는 모든 요청에 해당합니다. Google의 Gemini 3 가이드는 temperature를 기본값 1.0으로 유지할 것을 강하게 권장합니다. Gemini 4 Argon은 변경하기 전에 Google의 최신 문서를 확인하십시오. 실제로 호출할 모델과 모드를 그대로 테스트하십시오.',
+              q: 'GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon 간에 권장 설정이 다릅니까?',
+              a: '상당히 다릅니다. 세 모델 모두 설정을 보내지 않는 것이 좋습니다. Claude Opus 5.5는 기본값이 아닌 temperature나 top-p를 거부합니다. GPT-6.3 Astra는 추론 강도 "none"을 지원하지 않으며, 이 경우 OpenAI는 temperature와 top_p를 제거하라고 안내합니다. Gemini 4 Carbon은 사용자 지정 값을 무시합니다. 이 모델들은 프롬프트로 제어하십시오.',
             },
             {
               q: '설정을 공정하게 비교하려면 몇 번이나 실행해야 합니까?',
-              a: '일반적인 동작을 파악하기 위해 설정당 최소 3–5번. 출력 분산이 높은 높은 temperature에서 작업하는 경우 더 많이 필요합니다. PromptQuorum의 멀티 실행 기능은 모든 모델에 걸쳐 이를 자동으로 처리합니다.',
+              a: '일반적인 동작을 보려면 설정마다 최소 3~5회, 출력 편차가 큰 높은 temperature에서는 더 많이 실행하십시오. PromptQuorum의 다중 실행 기능으로 반복 요청을 보낼 수 있습니다.',
             },
-            { q: '모델이 temperature 파라미터를 거부하면 어떻게 해야 합니까?', a: '대신 프롬프트로 방향을 잡으십시오. temperature를 낮췄을 상황에서는 정확한 출력 형식으로 하나의 확정적인 답을 요구하고, 높였을 상황에서는 뚜렷이 다른 여러 대안을 명시적으로 요구하십시오. 제공업체가 추론 강도 조절을 제공한다면 그것이 temperature를 대체하는 설정입니다. Anthropic의 현행 Claude 모델과 OpenAI의 추론 모델은 값을 조용히 무시하지 않고 오류를 반환합니다.' },
+            { q: '모델이 temperature 파라미터를 거부하면 어떻게 해야 합니까?', a: '프롬프트로 방향을 잡으십시오. temperature를 낮췄을 상황에서는 정확한 출력 형식의 단일 정답을, 높였을 상황에서는 뚜렷하게 다른 여러 대안을 요청합니다. 추론 강도 설정이 있으면 모델의 작업량을 그것으로 정하십시오. 현행 Claude 모델과 OpenAI 추론 모델은 해당 값에 오류를 반환하고, 최신 Gemini 모델은 무시합니다.' },
+            { q: 'top-p(nucleus sampling)란 무엇입니까?', a: 'top-p는 확률 합이 p에 도달하는, 가능성이 가장 높은 다음 토큰의 최소 집합만 남기고 그 안에서만 샘플링합니다. 예를 들어 네 후보의 확률이 0.60, 0.25, 0.10, 0.05이고 top-p가 0.9이면 앞의 세 개(합 0.95)가 남고 네 번째는 제외됩니다. 모델이 확신하면 집합이 작고, 망설이면 커집니다.' },
+            { q: 'temperature와 top-p의 차이는 무엇이며, 어느 것이 먼저 적용됩니까?', a: 'temperature는 후보 토큰 사이의 확률 분포를 바꾸고, top-p는 가능성이 낮은 꼬리를 잘라냅니다. 적용 순서는 소프트웨어에 따라 다릅니다. llama.cpp는 기본적으로 top-k와 top-p 다음에 temperature를 적용하며, 더 먼저 적용하는 라이브러리도 있습니다. 같은 값 조합이 어디서나 똑같이 동작하지는 않습니다.' },
+            { q: 'top-k는 top-p와 어떻게 다릅니까?', a: 'top-k는 확률이 높은 토큰을 고정된 개수(예: 40개)만 남깁니다. top-p는 누적 확률에 따라 개수가 달라지므로 모델의 확신 정도에 맞춰집니다. Ollama 같은 로컬 도구는 둘 다 지원하며, 현행 Claude 모델은 기본값이 아닌 top_k를 거부합니다.' },
+            { q: 'Claude에서 사실 답변, 데이터 추출, 창작에는 temperature를 어떻게 설정합니까?', a: 'temperature를 아직 받아들이는 Claude 모델과 API 버전에서는 사실 Q&A와 데이터 추출에는 0에 가깝게, 예측하기 어려운 창작에는 Claude 범위의 상한인 1.0을 선택합니다. 현행 Claude 모델은 기본값이 아닌 값을 거부하므로, 프롬프트에서 고정 형식의 정확한 답이나 뚜렷하게 다른 여러 이야기 아이디어를 요청하십시오.' },
+            { q: 'temperature가 0.7인데 출력이 똑같은 이유는 무엇입니까?', a: '먼저 값이 모델에 전달되는지 확인하십시오. 무시하는 모델도 있고, Hugging Face Transformers 같은 라이브러리는 샘플링을 켜지 않으면 탐욕적 디코딩을 사용합니다. 동일한 요청에 고정 시드, 애플리케이션의 응답 캐시, 매우 좁은 top-p나 top-k, 답이 하나로 뻔한 프롬프트도 같은 글을 반복시킵니다.' },
           ],
         },
 
@@ -2389,7 +2474,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[OpenAI. "API reference: Chat Completions"](https://platform.openai.com/docs/api-reference/chat/create) — temperature와 top_p의 공식 파라미터 범위 및 기본값',
             '[Holtzman et al., 2020. "The Curious Case of Neural Text Degeneration"](https://arxiv.org/abs/1904.09751) — nucleus sampling(top-p)과 텍스트 품질에 미치는 영향에 관한 연구',
             '[Anthropic. "Thinking"](https://platform.claude.com/docs/en/build-with-claude/thinking) — 기본값이 아닌 temperature, top_p, top_k를 거부하는 Claude 모델 목록',
-            '[Google. "Gemini API: Text generation"](https://ai.google.dev/gemini-api/docs/text-generation) — temperature를 포함한 Gemini 생성 설정',
+            '[Google. "Gemini API: Text generation"](https://aistudio.google.com/docs/text-generation) — temperature를 포함한 Gemini 생성 설정',
+            '[OpenAI. "Using GPT-6 Astra"](https://developers.openai.com/api/docs/guides/latest-model/gpt-6-astra) — temperature, top_p, top_logprobs를 제거해야 하는 경우',
+            '[Anthropic. "Migrating to API version 2026-10-21"](https://platform.claude.com/docs/en/api/migration-2026-10-21) — 최신 API 버전의 샘플링 파라미터',
+            '[Ollama. "Modelfile reference"](https://docs.ollama.com/modelfile) — 로컬 모델의 샘플링 기본값',
+            '[llama.cpp 서버 문서](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) — 샘플러 기본 순서',
+            '[Hugging Face. "Generation strategies"](https://huggingface.co/docs/transformers/generation_strategies) — 탐욕적 디코딩과 샘플링',
           ],
         },
       },
