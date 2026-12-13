@@ -1,0 +1,656 @@
+
+## 2026-12-13 (vs origin/main)
+- Master constrained prompting to force AI into JSON, XML, and structured formats. 5 techniques with real-world examples for GPT, Claude, and Gemini.
+- When Do Constraints Fail?
+- GPT-6.3 Astra, Claude Sonnet 5.5, and Gemini 4 all support constrained prompting — plus API-level enforcement via structured outputs — but respond differently to prompt-level constraints. Test across models.
+- **Model behaviour:** Results differ by model, version and task, so measure constraint adherence on your own prompts
+- **How many constraints:** Keep the list short and ordered; compliance falls as the number of instructions grows
+- **JSON output consistency:** Without a schema example, key names can differ across runs
+- **Validation:** Parse and check every output in code; a prompt rule alone is not a guarantee
+- Unconstrained outputs can vary widely: same prompt, different structures, lengths and tone. Constraints reduce that variance and make output easier to reuse.
+- For JSON output, provide the exact key names and value types in the prompt. "Return JSON" without a schema can produce inconsistent key naming across models.
+- No single adherence rate applies to all models and constraint types. Schema-based API features control the JSON structure; content, tone and safety rules still need testing. PromptQuorum has not published measured adherence rates for this.
+- Added constraints can reduce the variance in model output. Start with 1–2 constraints, test, then add more. Stacking many constraints at once increases the risk of the model violating one silently. For production use, test on edge cases (ambiguous clauses, missing fields, boundary conditions).
+- Test constrained prompts across multiple models side by side to see which provider adheres best to your specifications. For example, dispatch the same JSON extraction constraint to GPT-6.3 Astra, Claude Sonnet 5.5, and Gemini 4 simultaneously — then compare which model most reliably respects your sc
+- Identify which model works best for your use case, then use that model for the task.
+- Test a constrained prompt on at least 2 models before deploying. Models can read the same constraint differently, so a prompt that passes on one may fail on another.
+- State format rules in the prompt and, where your provider offers it, also pass a JSON Schema through the API. Then validate the parsed output in code, because a valid structure can still contain wrong values.
+- **OpenAI, Anthropic and Google offer API-level structured output, which is stricter than asking for a format in the prompt.** You pass a JSON Schema with the request and the provider constrains the response to it.
+- **OpenAI:** `text.format` with `type: "json_schema"` and `strict: true` in the Responses API (`response_format` in Chat Completions).
+- **Anthropic:** `output_config.format` with `type: "json_schema"`; `strict: true` on a tool definition covers tool inputs.
+- **Google Gemini:** a `response_format` object with `mime_type: "application/json"` and the JSON Schema in `schema`.
+- **Limits:** each provider supports only a subset of JSON Schema. A refusal or a response cut off at the token limit may not match the schema, and correct structure does not mean correct values. Check these cases in code.
+- Use the API schema for structure and the prompt for content, tone and safety rules. Validate the result before another system uses it.
+- **In regulated work, constrained prompting can support your controls, but it does not make a system compliant.** A prompt rule can be ignored or bypassed, so legal duties need technical and organisational measures as well.
+- Points to check with your legal or privacy team:
+- **EU (GDPR):** Keep personal data out of prompts where you can. If a provider processes personal data for you, Article 28 requires a data processing agreement.
+- **US (HIPAA/SOX):** A fixed output format can make logs easier to review. It does not replace access controls, audit trails or signed vendor agreements.
+- **Japan (APPI) and China (Data Security Law):** Where data may be processed or sent is decided by your architecture and contracts, not by a sentence in the prompt.
+- Not legal advice. Record which constraints you use, test them and keep the results, and have a qualified person review the outputs that matter.
+- When Do Constraints Fail?
+- **Constraints fail when they are unclear, impossible to meet together or checked by nobody.** A requirement says what must appear; a constraint limits how it may appear. Both work better when you can test them.
+- Common causes and what to do:
+- **Conflict:** "Explain in detail" and "under 50 words" cannot both hold. State which rule wins.
+- **Unrealistic limits:** A plan with no budget, no staff and a one-day deadline invites invented answers. Let the model say it cannot be done.
+- **Only "do not" rules:** Also say what to do instead, for example "if the data is missing, write null".
+- **Real-world constraints:** Put budget, deadline, team size or tech stack in the prompt, and ask the model to name any limit it could not respect.
+- **Constrained decoding:** This is a different method that restricts which tokens the model can produce. A prompt rule is only an instruction.
+- Models can treat soft directives as suggestions, not rules. "Try to keep it under 200 words" leaves the real limit open, so lengths can vary widely.
+- With many or conflicting constraints, the model may drop or weaken some of them without saying so.
+- "Return as JSON" can produce inconsistent key names and nesting across models and runs.
+- GPT-6.3 Astra, Claude Sonnet 5.5, and Gemini 4 can interpret the same constraint differently. A prompt that works on one may fail on another.
+- "Return valid JSON" without a schema example can produce inconsistent keys and structures, because the model has to guess the field names.
+- Put the exact schema in the prompt ("Return JSON exactly matching: { \\"finding\\": \\"...\\" }") and add "Output only JSON". Where available, use the provider\'s structured output feature with a JSON Schema, then validate the result in code.
+- Does constrained prompting work on GPT-6.3 Astra, Claude, and Gemini?
+- Yes. GPT, Claude and Gemini all follow explicit constraints and offer API-level structured output. How reliably they follow content, length or tone rules differs by model and version, so test your own prompts on each model you plan to use.
+- There is no fixed limit. A handful of clear rules is usually easier to follow and test than a long list, and research shows compliance falls as the number of instructions grows. State the priority order: "If constraints conflict, apply safety first, then format, then length."
+- When is adding constraints to a prompt most useful?
+- When you need to control the boundaries of the response: a fixed format that software will parse, a length limit, allowed or banned content, or a safety rule. For open brainstorming, fewer constraints usually give more varied ideas.
+- What is the difference between prompt constraints and constrained decoding?
+- A prompt constraint is an instruction in text that the model may or may not follow. Constrained decoding, including schema-based structured output, limits the tokens the model can generate, so the structure is enforced while the values still need checking.
+- What is the difference between a requirement and a constraint?
+- A requirement states what the response must include, such as a summary and three risks. A constraint limits how it may look, such as 150 words or no competitor names. Write both as statements you can check.
+- Should constraints go in the system prompt or the user prompt?
+- Put rules that apply to every request, such as format, tone and safety, in the system prompt. Put limits that depend on the task or data in the user prompt. Avoid contradictions between the two.
+- What should you do if the model ignores a constraint?
+- Make the rule specific and testable, move it to a visible constraint list, add one example of correct output and remove conflicting rules. For formats, use the API schema feature. If it still fails, validate in code and retry with the error message, or test another model.
+- Do constraints slow down model responses?
+- Sometimes, and it depends on the model, the schema size and the API. A new JSON Schema can add delay on its first request. Measure response time on your own use case.
+- Do constraints affect output quality?
+- They can help by removing ambiguity, but rules that are too tight can cut useful detail or make creative text formulaic. Compare outputs with and without each rule.
+- Can you combine constrained prompting with fine-tuning?
+- Yes. Fine-tuning can teach a model your domain and style, while constraints state the rules for each request. Validate the output in both cases.
+- Which privacy rules matter for constrained prompts?
+- If prompts contain personal data, data protection law applies, for example GDPR in the EU or CCPA in California. A constraint does not change that. Get legal advice for your case.
+- How would you constrain prompts for financial data?
+- Keep account numbers and names out of the prompt, list the allowed categories, and require null when data is missing. Pair this with access controls and audit logs.
+- What is an example of a constraint for medical content?
+- "Do not give a diagnosis or treatment advice; tell the reader to consult a doctor." A rule like this can be missed, so qualified review is still needed.
+- Do constraints protect against prompt injection?
+- Only partly. A fixed output format and code validation can catch some effects, but an attacker can get around prompt rules. Also check inputs, limit permissions and require human approval for critical actions.
+- How can PromptQuorum help test constraints?
+- PromptQuorum sends the same prompt to several models so you can compare which rules each one follows. Run schema validation and production monitoring in your own code.
+- **OpenAI.** "Structured model outputs." [developers.openai.com/api/docs/guides/structured-outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- **Anthropic.** "Structured outputs." [platform.claude.com/docs/en/build-with-claude/structured-outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- **Google.** "Structured output," Gemini API. [aistudio.google.com/docs/structured-output](https://aistudio.google.com/docs/structured-output)
+- **Jaroslawicz et al. (2025).** "How Many Instructions Can LLMs Follow at Once?" [arxiv.org/abs/2507.11538](https://arxiv.org/abs/2507.11538)
+- **White et al. (2023).** "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." [arxiv.org/abs/2302.11382](https://arxiv.org/abs/2302.11382)
+- **Zhou et al. (2022).** "Large Language Models Are Human-Level Prompt Engineers." [arxiv.org/abs/2211.01910](https://arxiv.org/abs/2211.01910)
+- Constrained Prompting für strukturierte KI-Ausgaben: Regeln, Formate und Inhaltsrichtlinien direkt im Prompt definieren. Für GPT, Claude und Gemini.
+- Wann versagen Constraints?
+- GPT-6.3 Astra, Claude Sonnet 5.5 und Gemini 4 unterstützen alle Constrained Prompting — sowie API-Ebenen-Durchsetzung via Structured Outputs — reagieren aber unterschiedlich auf Prompt-Level-Constraints. Testen Sie über Modelle hinweg.
+- **Modellverhalten:** Die Ergebnisse hängen von Modell, Version und Aufgabe ab; messen Sie die Regeltreue mit Ihren eigenen Prompts
+- **Anzahl der Constraints:** Halten Sie die Liste kurz und nach Priorität geordnet; mit mehr Anweisungen sinkt die Befolgung
+- **JSON-Output-Konsistenz:** Ohne Schema-Beispiel können sich Schlüsselnamen zwischen Durchläufen unterscheiden
+- **Validierung:** Jede Ausgabe im Code parsen und prüfen; eine Regel im Prompt allein ist keine Garantie
+- Geben Sie für JSON-Ausgaben die genauen Schlüsselnamen und Werttypen im Prompt an. „Geben Sie JSON zurück" ohne Schema kann zu uneinheitlichen Schlüsselnamen führen.
+- Zusätzliche Constraints können die Varianz der Modellausgabe verringern. Beginnen Sie mit 1–2 Constraints, testen Sie, dann fügen Sie mehr hinzu. Das Stapeln vieler Constraints auf einmal erhöht das Risiko, dass das Modell einen stillschweigend verletzt.
+- Nennen Sie die Formatregeln im Prompt und übergeben Sie, wo Ihr Anbieter es unterstützt, zusätzlich ein JSON Schema über die API. Prüfen Sie dann die Ausgabe im Code, denn auch eine gültige Struktur kann falsche Werte enthalten.
+- Wann versagen Constraints?
+- **Constraints versagen, wenn sie unklar sind, sich nicht gemeinsam erfüllen lassen oder niemand sie prüft.** Eine Anforderung sagt, was vorkommen muss; ein Constraint begrenzt, wie es vorkommen darf. Beides wirkt besser, wenn man es testen kann.
+- Häufige Ursachen und Abhilfe:
+- **Widerspruch:** „Ausführlich erklären" und „unter 50 Wörtern" gehen nicht zusammen. Legen Sie fest, welche Regel gewinnt.
+- **Unrealistische Grenzen:** Ein Plan ohne Budget, ohne Personal und mit einem Tag Frist lädt zu erfundenen Antworten ein. Erlauben Sie dem Modell zu sagen, dass es nicht geht.
+- **Nur Verbote:** Sagen Sie auch, was stattdessen zu tun ist, zum Beispiel „fehlen Daten, schreibe null".
+- **Reale Rahmenbedingungen:** Nennen Sie Budget, Termin, Teamgröße oder Tech-Stack im Prompt und lassen Sie das Modell jede Grenze benennen, die es nicht einhalten konnte.
+- **Constrained Decoding:** Das ist eine andere Methode, die einschränkt, welche Tokens das Modell erzeugen kann. Eine Prompt-Regel ist nur eine Anweisung.
+- Modelle können weiche Direktiven als Vorschläge statt als Regeln behandeln. „Versuche, es unter 200 Wörtern zu halten" lässt die Grenze offen, sodass die Längen stark schwanken können.
+- Bei vielen oder widersprüchlichen Constraints lässt das Modell manche weg oder schwächt sie ab, ohne darauf hinzuweisen.
+- Ordnen Sie die Constraints nach Priorität. Fügen Sie hinzu: „Bei Konflikten gelten sie in dieser Reihenfolge: (1) Sicherheit, (2) Format, (3) Länge."
+- „Geben Sie JSON zurück" kann über Modelle und Durchläufe hinweg inkonsistente Schlüsselnamen erzeugen.
+- GPT-6.3 Astra, Claude Sonnet 5.5 und Gemini 4 können dieselbe Constraint unterschiedlich interpretieren. Ein Prompt, der auf einem funktioniert, kann auf einem anderen fehlschlagen.
+- „Geben Sie gültiges JSON zurück" ohne Schema-Beispiel kann inkonsistente Schlüssel und Strukturen erzeugen, weil das Modell Feldnamen raten muss.
+- API-Level Constraint-Durchsetzung (über den Prompt-Text hinaus)
+- **OpenAI, Anthropic und Google bieten strukturierte Ausgaben auf API-Ebene, die strenger sind als eine Formatbitte im Prompt.** Sie übergeben ein JSON Schema mit der Anfrage, und der Anbieter beschränkt die Antwort darauf.
+- **OpenAI:** `text.format` mit `type: "json_schema"` und `strict: true` in der Responses API (`response_format` in Chat Completions).
+- **Anthropic:** `output_config.format` mit `type: "json_schema"`; `strict: true` an einer Tool-Definition gilt für Tool-Eingaben.
+- **Google Gemini:** ein `response_format`-Objekt mit `mime_type: "application/json"` und dem JSON Schema in `schema`.
+- **Grenzen:** Jeder Anbieter unterstützt nur einen Teil von JSON Schema. Eine Ablehnung oder eine am Token-Limit abgebrochene Antwort passt eventuell nicht zum Schema, und richtige Struktur heißt nicht richtige Werte. Prüfen Sie diese Fälle im Code.
+- Nutzen Sie das API-Schema für die Struktur und den Prompt für Inhalt, Ton und Sicherheit. Validieren Sie das Ergebnis, bevor ein anderes System es verwendet.
+- **In regulierten Bereichen kann Constrained Prompting Ihre Kontrollen unterstützen, macht ein System aber nicht konform.** Eine Regel im Prompt kann ignoriert oder umgangen werden; rechtliche Pflichten brauchen auch technische und organisatorische Maßnahmen.
+- Punkte für Ihre Rechts- oder Datenschutzstelle:
+- **EU (DSGVO):** Halten Sie personenbezogene Daten möglichst aus Prompts heraus. Verarbeitet ein Anbieter solche Daten in Ihrem Auftrag, verlangt Artikel 28 einen Auftragsverarbeitungsvertrag.
+- **DACH:** Der BSI IT-Grundschutz liefert einen Rahmen für Schutzmaßnahmen; ein lokal betriebenes Modell kann Datenflüsse zu externen APIs vermeiden.
+- **US (HIPAA/SOX):** Ein festes Ausgabeformat kann Protokolle leichter prüfbar machen. Zugriffskontrollen, Audit-Trails und Verträge ersetzt es nicht.
+- **Japan (APPI) und China (Datensicherheitsgesetz):** Wo Daten verarbeitet oder wohin sie übertragen werden, entscheiden Architektur und Verträge, nicht ein Satz im Prompt.
+- Keine Rechtsberatung. Halten Sie fest, welche Constraints Sie nutzen, testen Sie sie, bewahren Sie die Ergebnisse auf und lassen Sie wichtige Ausgaben von einer fachkundigen Person prüfen.
+- Geben Sie das genaue Schema im Prompt vor („Geben Sie JSON genau in diesem Format zurück: { \\"finding\\": \\"...\\" }") und ergänzen Sie „Nur JSON ausgeben". Nutzen Sie, wo verfügbar, die strukturierte Ausgabe des Anbieters mit JSON Schema und prüfen Sie das Ergebnis im Code.
+- Funktioniert Constrained Prompting auf GPT-6.3 Astra, Claude und Gemini?
+- Ja. GPT, Claude und Gemini befolgen explizite Constraints und bieten strukturierte Ausgaben auf API-Ebene. Wie zuverlässig sie Inhalts-, Längen- oder Tonregeln einhalten, unterscheidet sich je nach Modell und Version. Testen Sie Ihre Prompts mit jedem Modell, das Sie einsetzen wollen.
+- Eine feste Obergrenze gibt es nicht. Wenige klare Regeln lassen sich meist leichter befolgen und testen als eine lange Liste, und Forschung zeigt, dass die Befolgung mit mehr Anweisungen sinkt. Nennen Sie die Priorität: „Bei Konflikten gilt zuerst Sicherheit, dann Format, dann Länge."
+- Ja, sobald Sie personenbezogene Daten verarbeiten, gilt die DSGVO, mit oder ohne Constraints. Verarbeitet ein Anbieter die Daten in Ihrem Auftrag, verlangt Artikel 28 einen Auftragsverarbeitungsvertrag. Halten Sie personenbezogene Daten möglichst aus Prompts heraus. Dies ist keine Rechtsberatung.
+- Ja, wiederverwendbare Prompt-Vorlagen mit klaren Regeln helfen auch kleinen Teams. Mit PromptQuorum können Sie dieselbe Vorlage in mehreren Modellen vergleichen. In regulierten Branchen ergänzen Constraints die Schutzmaßnahmen, ersetzen sie aber nicht.
+- Nur begrenzt. Ein festes Ausgabeformat und Validierung im Code können manche Folgen einer Prompt-Injection abfangen, ein Angreifer kann Prompt-Regeln aber umgehen. Kombinieren Sie Constraints mit Eingabeprüfung, eng begrenzten Rechten und menschlicher Freigabe für kritische Aktionen.
+- Ja. Lokale Modelle wie Llama, Mistral und Qwen folgen Constraints im Prompt, wie gut, hängt von Modell, Größe und Aufgabe ab. Viele lokale Laufzeiten bieten auch JSON-Schema- oder Grammatik-Beschränkungen; prüfen Sie die Dokumentation Ihrer Laufzeit.
+- Wann ist es am nützlichsten, einem Prompt Constraints hinzuzufügen?
+- Wenn Sie die Grenzen der Antwort steuern müssen: ein festes Format für die Weiterverarbeitung, ein Längenlimit, erlaubte oder verbotene Inhalte oder eine Sicherheitsregel. Beim offenen Brainstorming liefern weniger Constraints meist vielfältigere Ideen.
+- Was ist der Unterschied zwischen Prompt-Constraints und Constrained Decoding?
+- Ein Prompt-Constraint ist eine Anweisung in Textform, die das Modell befolgen kann oder auch nicht. Constrained Decoding, etwa schemabasierte strukturierte Ausgabe, begrenzt die erzeugbaren Tokens. Die Struktur wird erzwungen, die Werte müssen Sie trotzdem prüfen.
+- Was ist der Unterschied zwischen Anforderung und Constraint?
+- Eine Anforderung legt fest, was die Antwort enthalten muss, etwa eine Zusammenfassung und drei Risiken. Ein Constraint begrenzt die Form, etwa 150 Wörter oder keine Konkurrentennamen. Formulieren Sie beides prüfbar.
+- Gehören Constraints in den System-Prompt oder den User-Prompt?
+- Regeln für jede Anfrage, etwa Format, Ton und Sicherheit, gehören in den System-Prompt. Grenzen, die von Aufgabe oder Daten abhängen, gehören in den User-Prompt. Vermeiden Sie Widersprüche zwischen beiden.
+- Was tun, wenn das Modell einen Constraint ignoriert?
+- Formulieren Sie die Regel konkret und prüfbar, setzen Sie sie in eine sichtbare Liste, ergänzen Sie ein Beispiel und entfernen Sie widersprüchliche Regeln. Für Formate nutzen Sie das API-Schema. Hilft das nicht, validieren Sie im Code, wiederholen Sie mit der Fehlermeldung oder testen Sie ein andere
+- Verlangsamen Constraints die Antworten?
+- Manchmal, je nach Modell, Schemagröße und API. Ein neues JSON Schema kann die erste Anfrage verzögern. Messen Sie die Antwortzeit in Ihrem Anwendungsfall.
+- Beeinflussen Constraints die Qualität der Ausgabe?
+- Sie können helfen, weil sie Mehrdeutigkeit abbauen. Zu enge Regeln kosten aber nützliche Details oder machen kreative Texte formelhaft. Vergleichen Sie Ausgaben mit und ohne die Regel.
+- Lässt sich Constrained Prompting mit Fine-Tuning kombinieren?
+- Ja. Fine-Tuning kann dem Modell Ihr Fachgebiet und Ihren Stil vermitteln, Constraints legen die Regeln je Anfrage fest. Prüfen Sie die Ausgabe in beiden Fällen.
+- Wie testet man Constraints mit PromptQuorum?
+- PromptQuorum sendet denselben Prompt an mehrere Modelle, sodass Sie vergleichen können, welche Regeln jedes befolgt. Schema-Prüfung und Überwachung im Betrieb erledigt Ihr eigener Code.
+- **OpenAI.** "Structured model outputs." [developers.openai.com/api/docs/guides/structured-outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- **Anthropic.** "Structured outputs." [platform.claude.com/docs/en/build-with-claude/structured-outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- **Google.** "Structured output," Gemini API. [aistudio.google.com/docs/structured-output](https://aistudio.google.com/docs/structured-output)
+- **Jaroslawicz et al. (2025).** "How Many Instructions Can LLMs Follow at Once?" [arxiv.org/abs/2507.11538](https://arxiv.org/abs/2507.11538)
+- **White et al. (2023).** "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." [arxiv.org/abs/2302.11382](https://arxiv.org/abs/2302.11382)
+- **Zhou et al. (2022).** "Large Language Models Are Human-Level Prompt Engineers." [arxiv.org/abs/2211.01910](https://arxiv.org/abs/2211.01910)
+- Domina el constrained prompting para que la IA produzca JSON, XML y formatos estructurados. 5 técnicas con ejemplos reales para GPT, Claude y Gemini.
+- ¿Cuándo fallan las restricciones?
+- GPT-6.3 Astra, Claude Sonnet 5.5 y Gemini 4 soportan constrained prompting — además de la aplicación a nivel de API vía structured outputs — pero responden de forma diferente a las constraints a nivel de prompt. Prueba entre modelos.
+- **Comportamiento del modelo:** los resultados varían según modelo, versión y tarea; mide el cumplimiento con tus propios prompts
+- **Cuántas restricciones:** mantén la lista corta y ordenada; el cumplimiento baja al aumentar las instrucciones
+- **Consistencia de salida JSON:** sin un ejemplo de esquema, los nombres de claves pueden cambiar entre ejecuciones
+- **Validación:** analiza y comprueba cada salida con código; una regla en el prompt no es una garantía
+- Las salidas sin restricciones pueden variar mucho en estructura, longitud y tono. Las restricciones reducen esa variación y facilitan reutilizar la salida.
+- Para salidas JSON, indica en el prompt los nombres exactos de las claves y los tipos. "Devuelve JSON" sin esquema puede dar nombres inconsistentes entre modelos.
+- No existe una tasa única de cumplimiento para todos los modelos y tipos de restricción. Las funciones de esquema de la API controlan la estructura JSON; las reglas de contenido, tono y seguridad hay que probarlas. PromptQuorum no ha publicado tasas medidas sobre esto.
+- Añadir constraints puede reducir la varianza en la salida del modelo. Comienza con 1–2 constraints, prueba, luego añade más. Apilar muchas constraints a la vez aumenta el riesgo de que el modelo viole una silenciosamente. Para uso en producción, prueba en casos límite (cláusulas ambiguas, campos fal
+- Probar prompts con constraints en múltiples modelos lado a lado para ver qué proveedor se adhiere mejor a tus especificaciones. Por ejemplo, despacha la misma constraint de extracción JSON a GPT-6.3 Astra, Claude Sonnet 5.5 y Gemini 4 simultáneamente — luego compara qué modelo respeta más fiablement
+- Identificar qué modelo funciona mejor en tu caso y usarlo para esa tarea.
+- Prueba un prompt con restricciones en al menos 2 modelos antes de desplegarlo. Cada modelo puede interpretar la misma regla de otra manera.
+- Indica las reglas de formato en el prompt y, si tu proveedor lo permite, pasa además un JSON Schema por la API. Después valida la salida con código, porque una estructura válida puede tener valores erróneos.
+- Restricciones a nivel de API (más allá del texto del prompt)
+- **OpenAI, Anthropic y Google ofrecen salidas estructuradas a nivel de API, más estrictas que pedir un formato en el prompt.** Envías un JSON Schema con la solicitud y el proveedor limita la respuesta a ese esquema.
+- **OpenAI:** `text.format` con `type: "json_schema"` y `strict: true` en la Responses API (`response_format` en Chat Completions).
+- **Anthropic:** `output_config.format` con `type: "json_schema"`; `strict: true` en la definición de una herramienta cubre sus entradas.
+- **Google Gemini:** un objeto `response_format` con `mime_type: "application/json"` y el JSON Schema en `schema`.
+- **Límites:** cada proveedor admite solo una parte de JSON Schema. Un rechazo o una respuesta cortada por el límite de tokens puede no cumplir el esquema, y una estructura correcta no implica valores correctos. Compruébalo con código.
+- Usa el esquema de la API para la estructura y el prompt para contenido, tono y seguridad. Valida el resultado antes de que otro sistema lo use.
+- **En trabajos regulados, las restricciones en el prompt pueden apoyar tus controles, pero no hacen que un sistema cumpla la ley.** Una regla puede ignorarse o eludirse, así que las obligaciones legales exigen también medidas técnicas y organizativas.
+- Puntos para revisar con tu equipo legal o de privacidad:
+- **UE (RGPD):** evita datos personales en los prompts siempre que puedas. Si un proveedor trata datos personales por encargo tuyo, el artículo 28 exige un contrato de encargo.
+- **EE. UU. (HIPAA/SOX):** un formato de salida fijo facilita revisar registros, pero no sustituye controles de acceso, auditorías ni acuerdos firmados.
+- **Japón (APPI) y China (Ley de Seguridad de Datos):** dónde se tratan o adónde se envían los datos lo deciden la arquitectura y los contratos, no una frase del prompt.
+- No es asesoramiento legal. Anota las restricciones que usas, pruébalas, guarda los resultados y haz revisar por una persona cualificada las salidas importantes.
+- ¿Cuándo fallan las restricciones?
+- **Las restricciones fallan cuando son ambiguas, imposibles de cumplir a la vez o nadie las comprueba.** Un requisito dice qué debe aparecer; una restricción limita cómo puede aparecer. Ambos funcionan mejor si se pueden probar.
+- Causas habituales y qué hacer:
+- **Conflicto:** "explica en detalle" y "menos de 50 palabras" no pueden cumplirse a la vez. Indica qué regla manda.
+- **Límites irreales:** un plan sin presupuesto, sin personal y con un día de plazo invita a inventar. Permite que el modelo diga que no es posible.
+- **Solo prohibiciones:** di también qué hacer en su lugar, por ejemplo "si falta el dato, escribe null".
+- **Restricciones reales:** incluye presupuesto, plazo, tamaño del equipo o tecnología, y pide al modelo que señale lo que no pudo respetar.
+- **Decodificación restringida:** es otro método que limita qué tokens puede generar el modelo. Una regla en el prompt es solo una instrucción.
+- Los modelos pueden tratar las directivas suaves como sugerencias. "Intenta mantenerlo en menos de 200 palabras" deja el límite abierto y la longitud puede variar mucho.
+- Con muchas restricciones o restricciones contradictorias, el modelo puede omitir o relajar algunas sin avisar.
+- "Devuelve como JSON" puede producir claves y anidamiento inconsistentes entre modelos y ejecuciones.
+- GPT-6.3 Astra, Claude Sonnet 5.5 y Gemini 4 pueden interpretar la misma constraint de forma diferente. Un prompt que funciona en uno puede fallar en otro.
+- "Devuelve JSON válido" sin un ejemplo de esquema puede producir claves y estructuras inconsistentes, porque el modelo tiene que adivinar los campos.
+- Incluye el esquema exacto en el prompt ("Devuelve JSON exactamente así: { \\"finding\\": \\"...\\" }") y añade "Responde solo con JSON". Si está disponible, usa la salida estructurada del proveedor con JSON Schema y valida el resultado con código.
+- ¿Funciona el constrained prompting en GPT-6.3 Astra, Claude y Gemini?
+- Sí. GPT, Claude y Gemini siguen restricciones explícitas y ofrecen salida estructurada a nivel de API. La fiabilidad con reglas de contenido, longitud o tono varía según modelo y versión, así que prueba tus prompts en cada modelo que vayas a usar.
+- No hay un límite fijo. Unas pocas reglas claras suelen ser más fáciles de cumplir y probar que una lista larga, y la investigación muestra que el cumplimiento baja al aumentar las instrucciones. Indica la prioridad: "Si hay conflicto, primero seguridad, luego formato y después longitud".
+- ¿Cuándo es más útil añadir restricciones a un prompt?
+- Cuando necesitas controlar los límites de la respuesta: un formato fijo que procesará un programa, un límite de longitud, contenido permitido o prohibido o una regla de seguridad. Para lluvia de ideas abierta, menos restricciones suelen dar más variedad.
+- ¿Qué diferencia hay entre una restricción en el prompt y la decodificación restringida?
+- La restricción en el prompt es una instrucción de texto que el modelo puede seguir o no. La decodificación restringida, incluida la salida estructurada con esquema, limita los tokens que se pueden generar: la estructura queda forzada, pero los valores hay que revisarlos.
+- ¿Qué diferencia hay entre requisito y restricción?
+- Un requisito indica qué debe incluir la respuesta, como un resumen y tres riesgos. Una restricción limita la forma, como 150 palabras o sin nombres de competidores. Redacta ambos de modo que se puedan comprobar.
+- ¿Las restricciones van en el prompt de sistema o en el de usuario?
+- Las reglas que valen para todas las solicitudes, como formato, tono y seguridad, van en el prompt de sistema. Los límites que dependen de la tarea o los datos van en el de usuario. Evita contradicciones entre ambos.
+- ¿Qué hacer si el modelo ignora una restricción?
+- Haz la regla concreta y comprobable, ponla en una lista visible, añade un ejemplo correcto y elimina reglas contradictorias. Para formatos, usa el esquema de la API. Si sigue fallando, valida con código y reintenta con el mensaje de error, o prueba otro modelo.
+- ¿Las restricciones ralentizan las respuestas?
+- A veces; depende del modelo, del tamaño del esquema y de la API. Un JSON Schema nuevo puede retrasar la primera solicitud. Mide el tiempo en tu propio caso.
+- ¿Afectan las restricciones a la calidad?
+- Pueden ayudar al quitar ambigüedad, pero reglas demasiado estrictas recortan detalles útiles o vuelven repetitivo el texto creativo. Compara salidas con y sin cada regla.
+- ¿Se puede combinar con el fine-tuning?
+- Sí. El fine-tuning puede enseñar tu dominio y estilo, y las restricciones fijan las reglas de cada solicitud. Valida la salida en ambos casos.
+- ¿Qué normas de privacidad importan?
+- Si los prompts contienen datos personales, se aplica la ley de protección de datos, por ejemplo el RGPD en la UE o las leyes nacionales de Latinoamérica. Una restricción no cambia eso.
+- ¿Cómo restringir prompts con datos financieros?
+- No incluyas números de cuenta ni nombres, enumera las categorías permitidas y exige null si faltan datos. Combínalo con control de acceso y registros de auditoría.
+- ¿Un ejemplo de restricción para contenido médico?
+- "No des diagnósticos ni tratamientos; indica que se consulte a un médico." El modelo puede saltarse la regla, así que hace falta revisión profesional.
+- ¿Protegen contra la inyección de prompts?
+- Solo en parte. Un formato fijo y la validación por código detectan algunos efectos, pero un atacante puede eludir las reglas. Filtra entradas, limita permisos y exige aprobación humana en acciones críticas.
+- ¿Cómo ayuda PromptQuorum a probarlas?
+- PromptQuorum envía el mismo prompt a varios modelos para comparar qué reglas sigue cada uno. La validación de esquemas y la supervisión en producción van en tu propio código.
+- **OpenAI.** "Structured model outputs." [developers.openai.com/api/docs/guides/structured-outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- **Anthropic.** "Structured outputs." [platform.claude.com/docs/en/build-with-claude/structured-outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- **Google.** "Structured output," Gemini API. [aistudio.google.com/docs/structured-output](https://aistudio.google.com/docs/structured-output)
+- **Jaroslawicz et al. (2025).** "How Many Instructions Can LLMs Follow at Once?" [arxiv.org/abs/2507.11538](https://arxiv.org/abs/2507.11538)
+- **White et al. (2023).** "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." [arxiv.org/abs/2302.11382](https://arxiv.org/abs/2302.11382)
+- **Zhou et al. (2022).** "Large Language Models Are Human-Level Prompt Engineers." [arxiv.org/abs/2211.01910](https://arxiv.org/abs/2211.01910)
+- ⁨5⁩ تقنيات للموجّهات المقيّدة تُجبر الذكاء الاصطناعي على إنتاج ⁨JSON⁩ و⁨XML⁩ وتنسيقات منظّمة. أمثلة حقيقية لـ⁨GPT⁩ و⁨Claude⁩ و⁨Gemini⁩.
+- يدعم GPT-6.3 Astra وClaude Sonnet 5.5 وGemini 4 الموجّهات المقيّدة — بالإضافة إلى التطبيق على مستوى API — لكنها تستجيب بشكل مختلف. اختبر عبر النماذج.
+- **سلوك النماذج:** تختلف النتائج حسب النموذج والإصدار والمهمة، فقِس الالتزام بالقيود على موجّهاتك أنت
+- **عدد القيود:** اجعل القائمة قصيرة ومرتّبة حسب الأولوية؛ يتراجع الالتزام كلما زادت التعليمات
+- **اتساق مخرجات JSON:** بدون مثال على المخطط قد تختلف أسماء المفاتيح بين مرة وأخرى
+- **التحقق:** حلّل كل مخرج وافحصه برمجيًا؛ القاعدة في الموجّه وحدها ليست ضمانًا
+- قد تتباين المخرجات بلا قيود كثيرًا في البنية والطول والنبرة. القيود تقلل هذا التباين وتسهّل إعادة استخدام المخرجات.
+- في مخرجات JSON اذكر أسماء المفاتيح وأنواع القيم بدقة. طلب JSON بلا مخطط قد ينتج أسماء غير متسقة عبر النماذج.
+- لا توجد نسبة التزام واحدة لكل النماذج وأنواع القيود. ميزات المخطط في API تضبط بنية JSON، أما قواعد المحتوى والنبرة والسلامة فيجب اختبارها. لم تنشر PromptQuorum نسبًا مقاسة لذلك.
+- قد تقلل القيود المضافة التباين في مخرجات النموذج. ابدأ بـ1-2 قيود، اختبر، ثم أضف المزيد. تكديس قيود كثيرة في آنٍ واحد يزيد من خطر تجاهل النموذج لأحدها بصمت.
+- تحديد النموذج الأنسب لحالتك ثم استخدامه لتلك المهمة.
+- اختبر الموجّه المقيّد على نموذجين على الأقل قبل النشر، فقد يفسّر كل نموذج القاعدة نفسها بطريقة مختلفة.
+- اذكر قواعد التنسيق في الموجّه، ومرّر أيضًا JSON Schema عبر API إن كان مزوّدك يدعم ذلك. ثم تحقق من المخرج برمجيًا، فالبنية الصحيحة قد تحمل قيمًا خاطئة.
+- فرض القيود على مستوى API (بعيدًا عن نص الموجّه)
+- **توفّر OpenAI وAnthropic وGoogle مخرجات منظّمة على مستوى API، وهي أكثر صرامة من طلب التنسيق داخل الموجّه.** ترسل JSON Schema مع الطلب فيقيّد المزوّد الاستجابة به.
+- **OpenAI:** الحقل `text.format` مع `type: "json_schema"` و`strict: true` في Responses API (و`response_format` في Chat Completions).
+- **Anthropic:** الحقل `output_config.format` مع `type: "json_schema"`، أما `strict: true` في تعريف الأداة فيخص مدخلاتها.
+- **Google Gemini:** كائن `response_format` مع `mime_type: "application/json"` ووضع JSON Schema في `schema`.
+- **الحدود:** يدعم كل مزوّد جزءًا فقط من JSON Schema. قد لا تطابق المخططَ استجابةٌ مرفوضة أو مقطوعة عند حد الرموز، والبنية الصحيحة لا تعني قيمًا صحيحة. افحص هذه الحالات برمجيًا.
+- استخدم مخطط API للبنية، والموجّه للمحتوى والنبرة والسلامة، وتحقق من النتيجة قبل أن يستخدمها نظام آخر.
+- **في الأعمال الخاضعة للتنظيم قد تدعم القيودُ ضوابطَك، لكنها لا تجعل النظام ممتثلًا للقانون.** قد تُتجاهل القاعدة أو يُلتف عليها، لذا تحتاج الالتزامات القانونية أيضًا إلى تدابير تقنية وتنظيمية.
+- نقاط تراجعها مع الفريق القانوني أو مسؤول الخصوصية:
+- **الخليج (مثل نظام حماية البيانات الشخصية السعودي):** تجنّب وضع البيانات الشخصية في الموجّهات قدر الإمكان، وحدّد مكان معالجتها.
+- **الاتحاد الأوروبي (GDPR):** إذا عالج مزوّد بيانات شخصية نيابة عنك، تشترط المادة 28 اتفاقية معالجة بيانات.
+- **الولايات المتحدة (HIPAA/SOX):** يسهّل التنسيق الثابت مراجعة السجلات، لكنه لا يغني عن ضبط الوصول وسجلات التدقيق والعقود.
+- **اليابان (APPI) والصين (قانون أمن البيانات):** مكان المعالجة ونقل البيانات تحدده البنية والعقود، لا جملة في الموجّه.
+- ليست هذه استشارة قانونية. دوّن القيود التي تستخدمها واختبرها واحتفظ بالنتائج، واطلب من شخص مؤهل مراجعة المخرجات المهمة.
+- **تفشل القيود حين تكون غامضة أو يستحيل تحقيقها معًا أو لا يتحقق منها أحد.** المتطلب يحدد ما يجب أن يظهر، والقيد يحدد كيف يجوز أن يظهر، وكلاهما أفضل حين يمكن اختباره.
+- أسباب شائعة وما يمكن فعله:
+- **التعارض:** «اشرح بالتفصيل» و«أقل من 50 كلمة» لا يجتمعان. حدّد القاعدة الغالبة.
+- **حدود غير واقعية:** خطة بلا ميزانية ولا فريق وبمهلة يوم واحد تدفع إلى الاختلاق. اسمح للنموذج بأن يقول إن ذلك غير ممكن.
+- **المنع فقط:** اذكر أيضًا البديل المطلوب، مثل «إذا غابت المعلومة فاكتب null».
+- **قيود الواقع:** اذكر الميزانية والمهلة وحجم الفريق أو التقنيات، واطلب من النموذج ذكر ما لم يستطع مراعاته.
+- **فك الترميز المقيَّد:** أسلوب مختلف يحدد الرموز التي يمكن للنموذج إنتاجها. أما قاعدة الموجّه فمجرد تعليمة.
+- قد تتعامل النماذج مع التوجيهات اللينة كاقتراحات. عبارة «حاول إبقاءه أقل من 200 كلمة» تترك الحد مفتوحًا، فيتفاوت الطول كثيرًا.
+- عند كثرة القيود أو تعارضها قد يهمل النموذج بعضها أو يخففه دون أن يشير إلى ذلك.
+- «أعِد JSON» قد ينتج أسماء مفاتيح وتداخلًا غير متسق عبر النماذج والمرات.
+- قد يفسّر GPT-6.3 Astra وClaude Sonnet 5.5 وGemini 4 نفس القيد بشكل مختلف. موجّه يعمل في أحدها قد يفشل في آخر.
+- «أعِد JSON صالحًا» بلا مثال مخطط قد ينتج مفاتيح وبنى غير متسقة لأن النموذج يخمّن أسماء الحقول.
+- ضع المخطط الدقيق في الموجّه («أعد JSON بهذا الشكل تمامًا: { \\"finding\\": \\"...\\" }») وأضف «أخرج JSON فقط». استخدم المخرجات المنظّمة من المزوّد مع JSON Schema إن توفرت، ثم تحقق برمجيًا.
+- هل تعمل الموجّهات المقيّدة مع GPT-6.3 Astra وClaude وGemini؟
+- نعم. تتبع GPT وClaude وGemini القيود الصريحة وتوفر مخرجات منظّمة على مستوى API. تختلف موثوقية قواعد المحتوى أو الطول أو النبرة حسب النموذج والإصدار، فاختبر موجّهاتك على كل نموذج تنوي استخدامه.
+- لا يوجد حد ثابت. القواعد القليلة الواضحة أسهل تنفيذًا واختبارًا من قائمة طويلة، وتُظهر الأبحاث تراجع الالتزام مع زيادة التعليمات. حدّد الأولوية: «عند التعارض: السلامة ثم التنسيق ثم الطول».
+- متى تكون إضافة القيود إلى الموجّه أكثر فائدة؟
+- حين تحتاج إلى ضبط حدود الإجابة: تنسيق ثابت يقرؤه برنامج، أو حد للطول، أو محتوى مسموح أو ممنوع، أو قاعدة سلامة. في العصف الذهني المفتوح تعطي القيود الأقل أفكارًا أكثر تنوعًا.
+- ما الفرق بين قيود الموجّه وفك الترميز المقيَّد؟
+- قيد الموجّه تعليمة نصية قد يتبعها النموذج أو لا. أما فك الترميز المقيَّد، ومنه المخرجات المنظّمة بالمخطط، فيحد الرموز القابلة للإنتاج، فتُفرض البنية وتبقى القيم بحاجة إلى فحص.
+- ما الفرق بين المتطلب والقيد؟
+- المتطلب يحدد ما يجب أن تتضمنه الإجابة، مثل ملخص وثلاثة مخاطر. والقيد يحدد الشكل، مثل 150 كلمة أو دون أسماء المنافسين. اكتب كليهما بصيغة يمكن التحقق منها.
+- هل توضع القيود في موجّه النظام أم موجّه المستخدم؟
+- القواعد التي تسري على كل طلب، مثل التنسيق والنبرة والسلامة، توضع في موجّه النظام. والحدود المرتبطة بالمهمة أو البيانات توضع في موجّه المستخدم. تجنّب التناقض بينهما.
+- ماذا تفعل إذا تجاهل النموذج قيدًا؟
+- اجعل القاعدة محددة وقابلة للفحص، وضعها في قائمة واضحة، وأضف مثالًا صحيحًا، واحذف القواعد المتعارضة. للتنسيق استخدم مخطط API. وإن استمر الفشل فتحقق برمجيًا وأعد المحاولة مع رسالة الخطأ أو جرّب نموذجًا آخر.
+- هل تبطئ القيود استجابة النماذج؟
+- أحيانًا، بحسب النموذج وحجم المخطط وواجهة API. وقد يؤخر JSON Schema جديد الطلب الأول. قِس زمن الاستجابة في حالتك.
+- هل تؤثر القيود في جودة المخرجات؟
+- قد تساعد بإزالة الغموض، لكن القواعد المشددة قد تحذف تفاصيل مفيدة أو تجعل النص الإبداعي نمطيًا. قارن المخرجات مع القاعدة ودونها.
+- هل يمكن الجمع بينها وبين fine-tuning؟
+- نعم. يعلّم fine-tuning النموذج مجالك وأسلوبك، وتحدد القيود قواعد كل طلب. تحقق من المخرج في الحالتين.
+- ما قواعد الخصوصية المهمة؟
+- إذا احتوت الموجّهات على بيانات شخصية انطبق قانون حماية البيانات، مثل نظام حماية البيانات الشخصية السعودي أو GDPR. القيد لا يغير ذلك.
+- كيف تقيّد موجّهات البيانات المالية؟
+- لا تضع أرقام الحسابات أو الأسماء، وحدّد الفئات المسموحة، واطلب null عند غياب البيانات. ادعم ذلك بضبط الوصول وسجلات التدقيق.
+- ما مثال على قيد للمحتوى الطبي؟
+- «لا تقدم تشخيصًا أو علاجًا، وانصح بمراجعة الطبيب». قد يخالف النموذج القاعدة، لذا تبقى مراجعة المختصين ضرورية.
+- هل تحمي القيود من حقن الموجّهات؟
+- جزئيًا فقط. قد يكشف التنسيق الثابت والتحقق البرمجي بعض الآثار، لكن المهاجم قد يلتف على القواعد. افحص المدخلات وقيّد الصلاحيات واشترط موافقة بشرية للإجراءات الحساسة.
+- كيف تساعد PromptQuorum في الاختبار؟
+- ترسل PromptQuorum الموجّه نفسه إلى عدة نماذج لتقارن القواعد التي يتبعها كل منها. أما التحقق من المخطط ومراقبة الإنتاج ففي شيفرتك.
+- **OpenAI.** "Structured model outputs." [developers.openai.com/api/docs/guides/structured-outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- **Anthropic.** "Structured outputs." [platform.claude.com/docs/en/build-with-claude/structured-outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- **Google.** "Structured output," Gemini API. [aistudio.google.com/docs/structured-output](https://aistudio.google.com/docs/structured-output)
+- **Jaroslawicz et al. (2025).** "How Many Instructions Can LLMs Follow at Once?" [arxiv.org/abs/2507.11538](https://arxiv.org/abs/2507.11538)
+- **Zhou et al. (2022).** "Large Language Models Are Human-Level Prompt Engineers." [arxiv.org/abs/2211.01910](https://arxiv.org/abs/2211.01910)
+- Domine o constrained prompting para forçar a IA a produzir JSON, XML e formatos estruturados. 5 técnicas com exemplos reais para GPT, Claude e Gemini.
+- Quando as restrições falham?
+- GPT-6.3 Astra, Claude Sonnet 5.5 e Gemini 4 suportam constrained prompting — além da aplicação no nível da API via structured outputs — mas respondem de forma diferente às restrições no nível do prompt. Teste entre modelos.
+- **Comportamento do modelo:** os resultados variam por modelo, versão e tarefa; meça a aderência com os seus próprios prompts
+- **Quantas restrições:** mantenha a lista curta e priorizada; a aderência cai quando as instruções aumentam
+- **Consistência de saída JSON:** sem um exemplo de esquema, os nomes de chaves podem mudar entre execuções
+- **Validação:** analise e confira cada saída com código; uma regra no prompt não é garantia
+- Saídas sem restrições podem variar muito em estrutura, tamanho e tom. As restrições reduzem essa variação e facilitam o reuso.
+- Para saída JSON, informe no prompt os nomes exatos das chaves e os tipos. "Retorne JSON" sem esquema pode gerar nomes inconsistentes entre modelos.
+- Não existe uma taxa única de aderência para todos os modelos e tipos de restrição. Os recursos de esquema da API controlam a estrutura JSON; regras de conteúdo, tom e segurança precisam ser testadas. A PromptQuorum não publicou taxas medidas sobre isso.
+- Restrições adicionais podem reduzir a variância na saída do modelo. Comece com 1–2 restrições, teste, depois adicione mais. Empilhar muitas restrições de uma vez aumenta o risco de o modelo violar uma silenciosamente.
+- Identificar qual modelo funciona melhor no seu caso e usá-lo nessa tarefa.
+- Teste um prompt com restrições em pelo menos 2 modelos antes de colocá-lo em produção. Cada modelo pode interpretar a mesma regra de um jeito.
+- Informe as regras de formato no prompt e, se o provedor permitir, envie também um JSON Schema pela API. Depois valide a saída com código, pois uma estrutura válida pode ter valores errados.
+- Restrições no nível da API (além do texto do prompt)
+- **OpenAI, Anthropic e Google oferecem saídas estruturadas na API, mais rígidas do que pedir um formato no prompt.** Você envia um JSON Schema na requisição e o provedor limita a resposta a ele.
+- **OpenAI:** `text.format` com `type: "json_schema"` e `strict: true` na Responses API (`response_format` no Chat Completions).
+- **Anthropic:** `output_config.format` com `type: "json_schema"`; `strict: true` na definição de uma ferramenta vale para as entradas dela.
+- **Google Gemini:** um objeto `response_format` com `mime_type: "application/json"` e o JSON Schema em `schema`.
+- **Limites:** cada provedor aceita só uma parte do JSON Schema. Uma recusa ou uma resposta cortada no limite de tokens pode não seguir o esquema, e estrutura correta não significa valores corretos. Verifique com código.
+- Use o esquema da API para a estrutura e o prompt para conteúdo, tom e segurança. Valide o resultado antes que outro sistema o use.
+- Constrained prompting em ambientes regulados
+- **Em trabalhos regulados, as restrições podem apoiar seus controles, mas não tornam um sistema conforme à lei.** Uma regra pode ser ignorada ou contornada; as obrigações legais exigem também medidas técnicas e organizacionais.
+- Pontos para revisar com o jurídico ou o encarregado de dados:
+- **Brasil (LGPD):** evite dados pessoais nos prompts sempre que possível e defina quem é controlador e operador ao usar um provedor.
+- **UE (GDPR):** se um provedor trata dados pessoais por sua conta, o artigo 28 exige um contrato de tratamento.
+- **EUA (HIPAA/SOX):** um formato fixo facilita revisar registros, mas não substitui controle de acesso, trilhas de auditoria nem contratos assinados.
+- **Japão (APPI) e China (Lei de Segurança de Dados):** onde os dados são tratados depende da arquitetura e dos contratos, não de uma frase no prompt.
+- Não é aconselhamento jurídico. Registre as restrições usadas, teste-as, guarde os resultados e peça a uma pessoa qualificada que revise as saídas importantes.
+- Quando as restrições falham?
+- **Restrições falham quando são vagas, impossíveis de cumprir juntas ou ninguém as confere.** Um requisito diz o que deve aparecer; uma restrição limita como pode aparecer. Os dois funcionam melhor quando dá para testar.
+- Causas comuns e o que fazer:
+- **Conflito:** "explique em detalhes" e "menos de 50 palavras" não cabem juntos. Diga qual regra vence.
+- **Limites irreais:** um plano sem orçamento, sem equipe e com um dia de prazo convida à invenção. Permita que o modelo diga que não dá.
+- **Só proibições:** diga também o que fazer, por exemplo "se faltar o dado, escreva null".
+- **Restrições do mundo real:** informe orçamento, prazo, tamanho da equipe ou tecnologias e peça ao modelo que aponte o que não conseguiu respeitar.
+- **Decodificação restrita:** é outro método, que limita quais tokens o modelo pode gerar. Uma regra no prompt é só uma instrução.
+- Os modelos podem tratar diretivas suaves como sugestões. "Tente manter abaixo de 200 palavras" deixa o limite aberto, e o tamanho pode variar muito.
+- Com muitas restrições ou restrições conflitantes, o modelo pode ignorar ou afrouxar algumas sem avisar.
+- "Retorne como JSON" pode gerar chaves e aninhamento inconsistentes entre modelos e execuções.
+- GPT-6.3 Astra, Claude Sonnet 5.5 e Gemini 4 podem interpretar a mesma restrição de forma diferente.
+- "Retorne JSON válido" sem um exemplo de esquema pode gerar chaves e estruturas inconsistentes, pois o modelo precisa adivinhar os campos.
+- Coloque o esquema exato no prompt ("Retorne JSON exatamente assim: { \\"finding\\": \\"...\\" }") e acrescente "Responda somente com JSON". Se houver, use a saída estruturada do provedor com JSON Schema e valide o resultado com código.
+- O constrained prompting funciona no GPT-6.3 Astra, Claude e Gemini?
+- Sim. GPT, Claude e Gemini seguem restrições explícitas e oferecem saída estruturada na API. A confiabilidade em regras de conteúdo, tamanho ou tom varia por modelo e versão, então teste seus prompts em cada modelo que pretende usar.
+- Não há limite fixo. Poucas regras claras costumam ser mais fáceis de cumprir e testar que uma lista longa, e pesquisas mostram que a aderência cai quando as instruções aumentam. Defina a prioridade: "Em caso de conflito, segurança, depois formato, depois tamanho".
+- Quando é mais útil adicionar restrições a um prompt?
+- Quando você precisa controlar os limites da resposta: um formato fixo que um programa vai ler, um limite de tamanho, conteúdo permitido ou proibido ou uma regra de segurança. Em brainstorming aberto, menos restrições costumam gerar mais variedade.
+- Qual a diferença entre restrição no prompt e decodificação restrita?
+- A restrição no prompt é uma instrução em texto que o modelo pode seguir ou não. A decodificação restrita, incluindo a saída estruturada por esquema, limita os tokens gerados: a estrutura é imposta, mas os valores ainda precisam de conferência.
+- Qual a diferença entre requisito e restrição?
+- Um requisito diz o que a resposta deve conter, como um resumo e três riscos. Uma restrição limita a forma, como 150 palavras ou sem nomes de concorrentes. Escreva os dois de forma verificável.
+- As restrições vão no prompt de sistema ou no de usuário?
+- Regras válidas para toda requisição, como formato, tom e segurança, vão no prompt de sistema. Limites que dependem da tarefa ou dos dados vão no de usuário. Evite contradições entre os dois.
+- O que fazer se o modelo ignorar uma restrição?
+- Torne a regra específica e verificável, coloque-a numa lista visível, acrescente um exemplo correto e remova regras conflitantes. Para formatos, use o esquema da API. Se ainda falhar, valide com código e tente de novo com a mensagem de erro, ou teste outro modelo.
+- Restrições deixam as respostas mais lentas?
+- Às vezes; depende do modelo, do tamanho do esquema e da API. Um JSON Schema novo pode atrasar a primeira requisição. Meça no seu caso.
+- Restrições afetam a qualidade?
+- Podem ajudar ao reduzir ambiguidades, mas regras rígidas demais cortam detalhes úteis ou deixam o texto criativo repetitivo. Compare saídas com e sem cada regra.
+- Dá para combinar com fine-tuning?
+- Sim. O fine-tuning pode ensinar seu domínio e estilo, e as restrições definem as regras de cada requisição. Valide a saída nos dois casos.
+- Quais regras de privacidade importam?
+- Se os prompts contêm dados pessoais, aplica-se a lei de proteção de dados, como a LGPD no Brasil. Uma restrição não muda isso. Consulte o jurídico.
+- Como restringir prompts com dados financeiros?
+- Não inclua números de conta nem nomes, liste as categorias permitidas e exija null quando faltar dado. Combine com controle de acesso e trilhas de auditoria.
+- Qual um exemplo de restrição para conteúdo médico?
+- "Não dê diagnóstico nem tratamento; oriente a procurar um médico." O modelo pode falhar nessa regra, então ainda é preciso revisão profissional.
+- Restrições protegem contra injeção de prompt?
+- Só em parte. Formato fixo e validação em código pegam alguns efeitos, mas um atacante pode contornar as regras. Filtre entradas, limite permissões e exija aprovação humana em ações críticas.
+- Como a PromptQuorum ajuda a testar?
+- A PromptQuorum envia o mesmo prompt a vários modelos para comparar quais regras cada um segue. Validação de esquema e monitoramento ficam no seu código.
+- **OpenAI.** "Structured model outputs." [developers.openai.com/api/docs/guides/structured-outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- **Anthropic.** "Structured outputs." [platform.claude.com/docs/en/build-with-claude/structured-outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- **Google.** "Structured output," Gemini API. [aistudio.google.com/docs/structured-output](https://aistudio.google.com/docs/structured-output)
+- **Jaroslawicz et al. (2025).** "How Many Instructions Can LLMs Follow at Once?" [arxiv.org/abs/2507.11538](https://arxiv.org/abs/2507.11538)
+- **Zhou et al. (2022).** "Large Language Models Are Human-Level Prompt Engineers." [arxiv.org/abs/2211.01910](https://arxiv.org/abs/2211.01910)
+- Prompting avec Contraintes : Structures Fiables pour Modèles de Langage
+- Prompting avec contraintes pour outputs LLM prévisibles. Formats stricts, validation de schémas JSON, API-level enforcement avec GPT, Claude, Gemini.
+- Contraintes au niveau de l’API (au-delà du prompt)
+- #api-level-constraint-enforcement
+- Le prompting avec contraintes en environnement réglementé
+- #constrained-prompting-in-regulated-environments
+- Quand les contraintes échouent-elles ?
+- GPT-6.3 Astra, Claude Sonnet 5.5 et Gemini 4 supportent tous le prompting avec contraintes — y compris l\'enforcement au niveau API via Structured Outputs — mais réagissent différemment aux contraintes au niveau prompt. Testez sur plusieurs modèles.
+- **Comportement des modèles :** les résultats varient selon le modèle, la version et la tâche ; mesurez le respect des contraintes sur vos prompts
+- **Nombre de contraintes :** gardez une liste courte et hiérarchisée ; le respect baisse quand les instructions se multiplient
+- **Validation :** analysez et vérifiez chaque sortie par code ; une règle dans le prompt n’est pas une garantie
+- Au lieu de gérer du texte libre, vous obtenez des réponses plus faciles à analyser, que vous validez ensuite.
+- • **Fiabilité** : chaque réponse vise le même schéma. Vérifiez quand même les champs manquants par code.
+- • **Reproductibilité** : les mêmes contraintes donnent des formats plus homogènes, sans garantir des réponses identiques.
+- • **Moins de dérives** : des contraintes strictes limitent les écarts, sans supprimer les erreurs.
+- PromptQuorum envoie un même prompt à plusieurs modèles pour comparer leur respect des contraintes :
+- **Envoi multi-modèle** : le même prompt contraint part vers plusieurs modèles
+- **Comparaison côte à côte** : repérez quel modèle a ignoré quelle contrainte
+- **Nouveau test** : après correction du prompt, comparez dans les mêmes conditions
+- **Validation à part** : la vérification du JSON Schema et la surveillance en production relèvent de votre code
+- **Définissez votre schéma** : Avant d\'écrire le prompt, clarifiez la structure : quels champs ? Types ? Champs obligatoires vs optionnels ? Énumérés fermés ou ouverts ?
+- **Écrivez le prompt avec la contrainte explicite** : Dites au modèle exactement comment structurer la réponse. Exemple : « Réponds toujours en JSON valide avec : { "classe": "urgent"|"normal"|"faible", "raison": string, "actions": string[] } »
+- **Testez avec plusieurs modèles** : Llama, Mistral, GPT-6.3 Astra, Claude réagissent différemment aux contraintes. Testez chacun. Mesurez le taux de compliance (combien de réponses sont valides ?)
+- **Validez chaque réponse en production** : Parsez le JSON. Si invalide, loguez l\'erreur, re-invoquez le modèle avec feedback (« Votre réponse n\'était pas du JSON valide : ... »), ou basculez sur un modèle plus fiable
+- **Monitez les violations** : Trackez les réponses qui violent le schéma. Ajustez le prompt, le modèle, ou la contrainte basé sur les patterns de violation réels
+- api-level-constraint-enforcement
+- Contraintes au niveau de l’API (au-delà du prompt)
+- **OpenAI, Anthropic et Google proposent des sorties structurées au niveau de l’API, plus strictes qu’une demande de format dans le prompt.** Vous joignez un JSON Schema à la requête et le fournisseur limite la réponse à ce schéma.
+- **OpenAI :** `text.format` avec `type: "json_schema"` et `strict: true` dans la Responses API (`response_format` dans Chat Completions).
+- **Anthropic :** `output_config.format` avec `type: "json_schema"` ; `strict: true` sur une définition d’outil couvre ses entrées.
+- **Google Gemini :** un objet `response_format` avec `mime_type: "application/json"` et le JSON Schema dans `schema`.
+- **Limites :** chaque fournisseur ne prend en charge qu’une partie de JSON Schema. Un refus ou une réponse tronquée à la limite de tokens peut ne pas respecter le schéma, et une structure correcte ne garantit pas des valeurs correctes. Vérifiez ces cas par code.
+- Utilisez le schéma de l’API pour la structure et le prompt pour le contenu, le ton et la sécurité. Validez le résultat avant qu’un autre système ne l’utilise.
+- constrained-prompting-in-regulated-environments
+- Le prompting avec contraintes en environnement réglementé
+- **Dans les activités réglementées, les contraintes peuvent appuyer vos contrôles, mais elles ne rendent pas un système conforme.** Une règle peut être ignorée ou contournée ; les obligations légales exigent aussi des mesures techniques et organisationnelles.
+- Points à vérifier avec votre équipe juridique ou DPO :
+- **UE (RGPD) :** évitez autant que possible les données personnelles dans les prompts. Si un fournisseur les traite pour votre compte, l’article 28 impose un contrat de sous-traitance.
+- **France (CNIL) :** la CNIL publie des recommandations sur l’usage de l’IA ; consultez-les avant de traiter des données sensibles.
+- **États-Unis (HIPAA/SOX) :** un format de sortie fixe facilite la relecture des journaux, sans remplacer les contrôles d’accès, les audits ni les accords signés.
+- **Japon (APPI) et Chine (loi sur la sécurité des données) :** le lieu de traitement et les transferts dépendent de l’architecture et des contrats, pas d’une phrase du prompt.
+- Ceci n’est pas un conseil juridique. Notez les contraintes utilisées, testez-les, conservez les résultats et faites relire les sorties importantes par une personne qualifiée.
+- Quand les contraintes échouent-elles ?
+- **Les contraintes échouent quand elles sont floues, impossibles à satisfaire ensemble ou jamais vérifiées.** Une exigence dit ce qui doit figurer ; une contrainte limite la manière. Les deux fonctionnent mieux quand on peut les tester.
+- Causes fréquentes et remèdes :
+- **Conflit :** « explique en détail » et « moins de 50 mots » sont incompatibles. Indiquez la règle qui l’emporte.
+- **Limites irréalistes :** un plan sans budget, sans équipe et à rendre en un jour pousse à inventer. Autorisez le modèle à dire que c’est impossible.
+- **Uniquement des interdictions :** précisez aussi quoi faire à la place, par exemple « si la donnée manque, écrire null ».
+- **Contraintes réelles :** indiquez budget, délai, taille de l’équipe ou technologies, et demandez au modèle de signaler ce qu’il n’a pas pu respecter.
+- **Décodage contraint :** c’est une autre méthode qui limite les tokens que le modèle peut produire. Une règle de prompt n’est qu’une instruction.
+- Avec des contraintes nombreuses ou contradictoires, le modèle peut en oublier ou en assouplir sans le signaler.
+- Un modèle renvoie uniquement du JSON, un autre ajoute des commentaires ou des balises de bloc de code.
+- [Sortie structurée et mode JSON](/fr/prompt-engineering/structured-output-and-json-mode) — imposer un format au niveau de l’API
+- [Framework RTF](/fr/prompt-engineering/rtf-framework) — rôle, tâche, format
+- [Zero-shot et few-shot](/fr/prompt-engineering/zero-shot-vs-few-shot) — les exemples comme contraintes implicites
+- Légèrement ou pas du tout selon le cas : l’effet dépend du modèle, de la complexité du schéma et de l’API. Mesurez le temps de réponse sur votre cas d’usage.
+- La plupart des modèles récents gèrent les formats et les énumérations, à des degrés différents selon la complexité de la contrainte. Testez en particulier les petits modèles sur votre tâche.
+- Procédez par étapes : 1) rendez la règle précise et vérifiable ; 2) ajoutez un exemple correct ; 3) supprimez les règles contradictoires ; 4) utilisez le schéma de l’API pour les formats ; 5) validez par code puis relancez avec le message d’erreur, ou testez un autre modèle.
+- La CNIL publie des recommandations sur l’usage de l’IA et des données personnelles. Les contraintes peuvent limiter les données reproduites en sortie, mais ne remplacent pas une protection des données complète. Ceci n’est pas un conseil juridique.
+- Indiquez le schéma exact dans le prompt (« Retournez un JSON exactement sous cette forme : { \\"finding\\": \\"...\\" } ») et ajoutez « Uniquement du JSON ». Si possible, utilisez la sortie structurée du fournisseur avec un JSON Schema, puis validez par code.
+- Le prompting avec contraintes fonctionne-t-il sur GPT-6.3 Astra, Claude et Gemini ?
+- Oui. GPT, Claude et Gemini suivent des contraintes explicites et proposent des sorties structurées au niveau de l’API. La fiabilité sur le contenu, la longueur ou le ton varie selon le modèle et la version : testez vos prompts sur chaque modèle prévu.
+- Il n’y a pas de limite fixe. Quelques règles claires sont en général plus faciles à respecter et à tester qu’une longue liste, et la recherche montre que le respect baisse quand les instructions se multiplient. Fixez la priorité : « En cas de conflit, sécurité, puis format, puis longueur ».
+- Quand l’ajout de contraintes à un prompt est-il le plus utile ?
+- Quand il faut maîtriser les limites de la réponse : un format fixe lu par un programme, une longueur maximale, des contenus autorisés ou interdits ou une règle de sécurité. Pour un brainstorming ouvert, moins de contraintes donnent souvent plus de variété.
+- Quelle différence entre contrainte dans le prompt et décodage contraint ?
+- La contrainte dans le prompt est une instruction écrite que le modèle peut suivre ou non. Le décodage contraint, dont la sortie structurée par schéma, limite les tokens générables : la structure est imposée, mais les valeurs restent à vérifier.
+- Quelle différence entre exigence et contrainte ?
+- Une exigence précise ce que la réponse doit contenir, par exemple un résumé et trois risques. Une contrainte limite la forme, par exemple 150 mots ou aucun nom de concurrent. Formulez les deux de façon vérifiable.
+- Comment contraindre des prompts sur des données financières ?
+- N’incluez ni numéros de compte ni noms, listez les catégories autorisées et exigez null si la donnée manque. Ajoutez contrôle d’accès et journaux d’audit.
+- Quel exemple de contrainte pour un contenu médical ?
+- « Ne pose pas de diagnostic et ne propose pas de traitement ; conseille de consulter un médecin. » Le modèle peut enfreindre la règle : une relecture qualifiée reste nécessaire.
+- Comment PromptQuorum aide-t-il à tester les contraintes ?
+- PromptQuorum envoie le même prompt à plusieurs modèles pour comparer les règles que chacun respecte. La validation de schéma et la surveillance relèvent de votre code.
+- **OpenAI.** "Structured model outputs." [developers.openai.com/api/docs/guides/structured-outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- **Anthropic.** "Structured outputs." [platform.claude.com/docs/en/build-with-claude/structured-outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- **Google.** "Structured output," Gemini API. [aistudio.google.com/docs/structured-output](https://aistudio.google.com/docs/structured-output)
+- **Jaroslawicz et al. (2025).** "How Many Instructions Can LLMs Follow at Once?" [arxiv.org/abs/2507.11538](https://arxiv.org/abs/2507.11538)
+- **White et al. (2023).** "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." [arxiv.org/abs/2302.11382](https://arxiv.org/abs/2302.11382)
+- **Zhou et al. (2022).** "Large Language Models Are Human-Level Prompt Engineers." [arxiv.org/abs/2211.01910](https://arxiv.org/abs/2211.01910)
+- 制約付きプロンプティングでLLM出力を制御。JSONフォーマット強制、スキーマ検証、本番環境での信頼性確保。GPT、Claude、Geminiに対応。
+- 制約付きプロンプティングは、LLMに形式・内容・長さのルールを指定して応答させる技法です。JSONスキーマを指定すると解析しやすく予測しやすい出力が得られます。規制のある業務でも役立ちますが、法令適合や安全性を保証するものではないため、検証と人の確認を組み合わせてください。
+- LlamaやMistral Smallなどのオープンソース、GPT-6.3 AstraやClaudeなどの商用モデルが制約に対応しており、対応レベルに違いがあります
+- モデルの対応：GPT-6.3 Astra、Claude Sonnet 5.5、Llama、Mistral はすべて制約に対応。対応レベルは異なる
+- 制約の数：短く優先順位を付ける。指示が増えるほど遵守は下がる
+- モデルの挙動：結果はモデル・バージョン・タスクで異なるため、自分のプロンプトで遵守状況を測定する
+- 検証：すべての出力をコードで解析・確認する。プロンプトの指示だけでは保証にならない
+- フリーテキストを扱う代わりに、解析しやすい応答を得て、コードで検証します。
+- • **信頼性**：各レスポンスが同じスキーマに沿いやすくなります。欠落フィールドはコードで確認します
+- • **再現性**：同じ制約で出力形式がそろいやすくなります（同一の回答を保証するものではありません）
+- • **逸脱の抑制**：厳格な制約は脱線を減らしますが、誤りがなくなるわけではありません
+- PromptQuorumは複数のモデルに同じプロンプトを送り、制約の守り方を比較できます。
+- **複数モデルへの送信**：同じ制約付きプロンプトを複数のモデルに送ります
+- **並べて比較**：どのモデルがどの制約を外したかを確認します
+- **再テスト**：プロンプトを直したら同じ条件で比べ直します
+- **検証は別途**：JSON Schemaの検証や本番監視は自分のコードで行います
+- **スキーマを定義**：プロンプトを書く前に、構造を明確に。フィールド？型？必須vs オプション？クローズド or オープン列挙？
+- **制約を明確に指定**：モデルに正確に構造化方法を伝えます。例：「JSON形式で返してください。必須フィールド：{ "class": "urgent"|"normal"|"low", "reason": string, "actions": string[] }」
+- **複数モデルでテスト**：Llama、Mistral、GPT-6.3 Astra、Claudeは制約に異なる反応。各モデルをテスト。準拠率を測定。
+- **本番で各レスポンスを検証**：JSONをパース。無効な場合、エラーをログして再実行（フィードバック付き）。または信頼性の高いモデルに切り替え。
+- **違反を監視**：スキーマ違反をトラッキング。実際の違反パターンに基づいてプロンプト、モデル、制約を調整。
+- **OpenAI、Anthropic、GoogleはAPIレベルの構造化出力を提供しており、プロンプトで形式を頼むより厳格です。** リクエストにJSON Schemaを渡すと、応答がそのスキーマに制限されます。
+- **OpenAI：** Responses APIでは `text.format` に `type: "json_schema"` と `strict: true`（Chat Completionsでは `response_format`）。
+- **Anthropic：** `output_config.format` に `type: "json_schema"`。ツール定義の `strict: true` はツール入力が対象です。
+- **Google Gemini：** `response_format` オブジェクトに `mime_type: "application/json"` と `schema` でJSON Schemaを指定。
+- **限界：** 対応するJSON Schemaは各社とも一部です。拒否やトークン上限で途切れた応答はスキーマに合わない場合があり、構造が正しくても値が正しいとは限りません。コードで確認してください。
+- 構造はAPIのスキーマ、内容・トーン・安全性はプロンプトで指定し、他のシステムに渡す前に検証します。
+- **規制のある業務では、制約は管理策を補助できますが、それだけでシステムが法令に適合するわけではありません。** 指示は無視や回避があり得るため、技術的・組織的な対策も必要です。
+- **日本（個人情報保護法）：** プロンプトに個人情報をできるだけ含めないこと。データの処理場所や移転は、プロンプトではなく構成と契約で決まります。
+- **日本（AI事業者ガイドライン）：** 経済産業省と総務省のガイドラインがあります。AI導入時の社内ルールづくりの参考にしてください。
+- **EU（GDPR）：** 事業者が個人データを委託処理する場合、第28条により処理契約が必要です。
+- **米国（HIPAA/SOX）：** 出力形式を固定するとログの確認は楽になりますが、アクセス管理、監査証跡、契約の代わりにはなりません。
+- 法的助言ではありません。使用した制約を記録してテストし、重要な出力は資格のある担当者が確認してください。
+- **制約は、曖昧な場合、同時に満たせない場合、誰も検証しない場合に失敗します。** 要件は「何を含めるか」、制約は「どう含めてよいか」を定めます。どちらもテストできる形が有効です。
+- **矛盾：**「詳しく説明」と「50語以内」は両立しません。どちらを優先するか明記します。
+- **非現実的な条件：** 予算も人員もなく期限が1日の計画を求めると、作り話を招きます。「できない」と答えてよいと伝えます。
+- **禁止だけの指示：** 代わりに何をするかも書きます。例：「データがなければnull」。
+- **現実の条件：** 予算、期限、人数、技術構成を書き、守れなかった条件はモデルに報告させます。
+- **制約付きデコーディング：** モデルが生成できるトークン自体を制限する別の手法です。プロンプトの制約は指示にすぎません。
+- あるモデルはJSONだけを返し、別のモデルはコメントやコードブロックの記号を付けることがあります。
+- [構造化出力とJSONモード](/ja/prompt-engineering/structured-output-and-json-mode) — APIレベルでの出力形式の指定
+- [RTFフレームワーク](/ja/prompt-engineering/rtf-framework) — 役割・タスク・形式の型
+- [Zero-shotとFew-shot](/ja/prompt-engineering/zero-shot-vs-few-shot) — 例による暗黙の制約
+- 形式、長さ、内容、安全性のルールをプロンプトに明示し、出力を予測しやすく再利用できるようにする手法です。
+- 構造（見出し、表、指定キーのJSON）、内容（必須項目、禁止トピック）、スタイル（トーン、用語）、長さ（語数や文字数の上限）、安全性（医療助言や個人情報を避ける）の5つです。
+- 正確なスキーマをプロンプトに示し、「JSONのみ出力」と指定します。利用できる場合はJSON Schemaによる構造化出力を使い、結果をコードで検証します。
+- 制約付きプロンプティングはGPT、Claude、Geminiで使えますか？
+- 使えます。3社とも明示的な制約に従い、APIレベルの構造化出力を提供しています。内容・長さ・トーンの守り方はモデルやバージョンで異なるため、使うモデルごとにテストしてください。
+- 制約付きはルールを文章で明示し、few-shotは例で暗黙に示します。例で型を示し、制約で厳密にする併用が有効です。
+- ブレインストーミングや創作など自由度の高い作業への構造的な制約は避けます。制約しすぎると型どおりの出力になります。
+- 1つのプロンプトに制約はいくつまで入れられますか？
+- 決まった上限はありません。指示が増えるほど遵守が下がるという研究があるため、少数の明確なルールにし、矛盾時の優先順位（安全、形式、長さ）を示します。
+- 若干変わることがあります。影響はモデル、スキーマの複雑さ、APIによって異なるため、自分のユースケースで応答時間を測定してください。
+- 多くの最新モデルは形式指定や列挙型に対応していますが、対応の度合いはモデルと制約の複雑さで異なります。特に小型モデルは自分のタスクで必ずテストしてください。
+- 段階的に対応します。1）ルールを具体的で確認できる形にする。2）正しい出力例を1つ加える。3）矛盾するルールを削る。4）形式はAPIのスキーマ機能を使う。5）コードで検証してエラーを添えて再試行するか、別のモデルを試します。
+- 日本では個人情報保護法に注意し、AI利用については経済産業省と総務省のAI事業者ガイドラインも参考になります。制約は対策の一部にすぎません。個別の判断は法務担当に確認してください。
+- プロンプトと出力に個人情報や機密情報を入れないことが基本です。制約例：「顧客名、口座番号、取引額は出力しない」。制約だけに頼らず、アクセス管理や監査ログと組み合わせます。
+- 例：「診断や治療の提案はしない。医師への相談を勧める」。制約は安全を保証しないため、専門家による確認が必要です。
+- PromptQuorumは同じプロンプトを複数のモデルに送り、回答を並べて比較する用途に使えます。スキーマの検証や本番監視は、ご自身のコードや監視ツールで行ってください。
+- プロンプトに制約を加えるのが最も役立つのはどんなときですか？
+- 応答の範囲を管理したいときです。プログラムが読み取る固定形式、長さの上限、許可・禁止する内容、安全ルールなどです。自由なアイデア出しでは、制約が少ないほど多様な案が出やすくなります。
+- プロンプトの制約と制約付きデコーディングの違いは何ですか？
+- プロンプトの制約は文章による指示で、モデルが従わないこともあります。制約付きデコーディング（スキーマによる構造化出力を含む）は生成できるトークンを制限するため構造は守られますが、値の確認は必要です。
+- 要件は応答に含めるべきもの（要約と3つのリスクなど）、制約は形の上限や禁止事項（150語、競合名を出さないなど）です。どちらも確認できる形で書きます。
+- **OpenAI.** "Structured model outputs." [developers.openai.com/api/docs/guides/structured-outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- **Anthropic.** "Structured outputs." [platform.claude.com/docs/en/build-with-claude/structured-outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- **Google.** "Structured output," Gemini API. [aistudio.google.com/docs/structured-output](https://aistudio.google.com/docs/structured-output)
+- **Jaroslawicz et al. (2025).** "How Many Instructions Can LLMs Follow at Once?" [arxiv.org/abs/2507.11538](https://arxiv.org/abs/2507.11538)
+- **White et al. (2023).** "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." [arxiv.org/abs/2302.11382](https://arxiv.org/abs/2302.11382)
+- **Zhou et al. (2022).** "Large Language Models Are Human-Level Prompt Engineers." [arxiv.org/abs/2211.01910](https://arxiv.org/abs/2211.01910)
+- 学习受限提示强制LLM输出为JSON、XML等结构化格式。5种约束技术、API级别强制、生产环境实例。适配GPT、Claude、Gemini。
+- 受限提示是指给LLM写明格式、内容和长度规则的技术。指定JSON架构能让输出更易解析、更可预测。它在受监管行业同样有用，但不能保证合规或数据安全，应配合验证和人工复核。
+- 开源模型（Llama、Mistral Small）和商用模型（GPT-6.3 Astra、Claude）均支持约束，但对应程度有差异
+- 模型支持：GPT-6.3 Astra、Claude Sonnet 5.5、Llama、Mistral 均支持约束。支持程度各异
+- 约束数量：保持简短并排好优先级；指令越多，遵守程度越低
+- 模型表现：结果因模型、版本和任务而异，请用自己的提示词测量约束遵守情况
+- 验证：用代码解析并检查每个输出；仅靠提示词规则并不构成保证
+- 与其处理自由文本，你得到更易解析的响应，再用代码验证。
+- • **可靠性**：响应更容易遵循同一架构，缺失字段仍需用代码检查
+- • **可重现性**：相同约束让输出格式更一致（不保证回答完全相同）
+- • **减少跑题**：严格约束可减少偏离主题，但不能消除错误
+- PromptQuorum可以把同一提示词发给多个模型，比较它们如何遵守约束。
+- **另行验证**：JSON Schema验证和生产监控需用自己的代码完成
+- **定义架构**：编写提示前，明确结构。哪些字段？什么类型？必需vs可选？封闭或开放枚举？
+- **明确陈述约束**：准确告诉模型如何结构化响应。示例："始终以有效JSON返回：{ "class": "urgent"|"normal"|"low", "reason": string, "actions": string[] }"
+- **在多个模型上测试**：Llama、Mistral、GPT-6.3 Astra、Claude对约束反应不同。测试每个。测量遵守率。
+- **在生产中验证每个响应**：解析JSON。若无效，记录错误、带反馈重试（"你的响应不是有效JSON：..."），或切换到更可靠的模型。
+- **监控违规**：跟踪架构违规。基于实际违规模式调整提示、模型或约束。
+- **OpenAI、Anthropic和Google提供API级别的结构化输出，比在提示词里要求格式更严格。** 请求时传入JSON Schema，响应会被限制在该架构内。
+- **OpenAI：** Responses API中使用 `text.format`，设置 `type: "json_schema"` 和 `strict: true`（Chat Completions中为 `response_format`）。
+- **Anthropic：** 使用 `output_config.format`，设置 `type: "json_schema"`；工具定义上的 `strict: true` 针对工具输入。
+- **Google Gemini：** `response_format` 对象，设置 `mime_type: "application/json"`，并在 `schema` 中给出JSON Schema。
+- **限制：** 各家只支持JSON Schema的一部分。拒答或因令牌上限被截断的响应可能不符合架构，结构正确也不代表数值正确。请用代码检查这些情况。
+- 用API架构控制结构，用提示词控制内容、语气和安全规则，并在交给其他系统前验证结果。
+- **在受监管的工作中，约束可以辅助管控措施，但不能让系统自动合规。** 提示词规则可能被忽略或绕过，还需要技术和组织措施。
+- **中国（《数据安全法》《个人信息保护法》）：** 尽量不要在提示词中放入个人信息；数据在哪里处理、是否出境，取决于系统架构和合同，而不是提示词里的一句话。
+- **欧盟（GDPR）：** 供应商代为处理个人数据时，第28条要求签订数据处理协议。
+- **美国（HIPAA/SOX）：** 固定输出格式便于审阅日志，但不能替代访问控制、审计记录和签署的协议。
+- 本内容不构成法律意见。记录并测试所用约束，重要输出应由具备资质的人员复核。
+- **当约束含糊、无法同时满足或无人检查时，就会失效。** 要求说明必须包含什么，约束限定可以怎样包含；两者都应可测试。
+- **冲突：**“详细解释”与“少于50字”无法同时满足，应说明哪条优先。
+- **不现实的限制：** 要求零预算、零人手、一天完成的计划，容易诱发编造。允许模型回答“做不到”。
+- **只有禁止项：** 还要说明应当怎么做，例如“缺少数据时写null”。
+- **现实条件：** 写明预算、期限、团队规模或技术栈，并让模型指出无法遵守的限制。
+- **受限解码：** 这是另一种方法，直接限制模型能生成的令牌。提示词约束只是指令。
+- 有的模型只返回JSON，有的会附加说明或代码块标记。
+- [结构化输出与JSON模式](/zh/prompt-engineering/structured-output-and-json-mode) — API层面的格式约束
+- [RTF框架](/zh/prompt-engineering/rtf-framework) — 角色、任务、格式
+- [零样本与少样本](/zh/prompt-engineering/zero-shot-vs-few-shot) — 示例带来的隐性约束
+- 在提示词中明确写出格式、长度、内容和安全规则，使输出更可预测、可复用。
+- 结构（标题、表格、指定键的JSON）、内容（必需部分、禁止话题）、风格（语气、术语）、长度（字数上限）和安全（避免医疗建议、个人信息）。
+- 在提示词中给出准确的架构并要求“只输出JSON”。如可用，使用带JSON Schema的结构化输出，并用代码验证结果。
+- 受限提示适用于GPT、Claude和Gemini吗？
+- 适用。三家都能遵循明确的约束，并提供API级结构化输出。对内容、长度或语气规则的遵守因模型和版本而异，请对每个要用的模型进行测试。
+- 受限提示用文字写明规则，少样本提示用示例隐含地展示。用示例展示样式，再用约束收紧，两者配合很好。
+- 头脑风暴、创意写作等开放任务应避免结构约束。约束过度会让输出千篇一律。
+- 没有固定上限。研究显示指令越多遵守程度越低，因此应保持少而清晰，并写明冲突时的优先级（安全、格式、长度）。
+- 可能略有影响。具体取决于模型、架构复杂度和API，请在自己的用例上测量响应时间。
+- 多数新模型支持格式和枚举约束，但程度因模型和约束复杂度而异。小模型尤其要在自己的任务上测试。
+- 分步处理：1）把规则写得具体可检查；2）加一个正确输出示例；3）删除冲突规则；4）格式问题使用API架构功能；5）用代码验证并附错误信息重试，或换一个模型测试。
+- 需关注《数据安全法》（2021）和《个人信息保护法》。约束只是措施之一，不能代替合规评估，请咨询法务。
+- 基本原则是提示词和输出中不放个人信息和机密数据。示例约束：“不输出客户姓名、账号、交易金额”。还需配合访问控制和审计日志。
+- 示例：“不给出诊断或治疗建议，建议咨询医生”。约束不能保证安全，仍需专业人员审核。
+- PromptQuorum可以把同一提示词发给多个模型并并排比较回答。架构验证和生产监控请用自己的代码或监控工具完成。
+- 当你需要控制回答边界时：供程序解析的固定格式、长度上限、允许或禁止的内容以及安全规则。开放式头脑风暴时，约束越少，想法通常越丰富。
+- 提示词约束是文字指令，模型可能不遵守。受限解码（包括基于架构的结构化输出）限制可生成的令牌，结构得到强制，但数值仍需检查。
+- 要求指回答必须包含的内容，如摘要和三项风险；约束限定形式，如150字以内或不提竞争对手。两者都应写成可检查的形式。
+- **OpenAI.** "Structured model outputs." [developers.openai.com/api/docs/guides/structured-outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- **Anthropic.** "Structured outputs." [platform.claude.com/docs/en/build-with-claude/structured-outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- **Google.** "Structured output," Gemini API. [aistudio.google.com/docs/structured-output](https://aistudio.google.com/docs/structured-output)
+- **Jaroslawicz et al. (2025).** "How Many Instructions Can LLMs Follow at Once?" [arxiv.org/abs/2507.11538](https://arxiv.org/abs/2507.11538)
+- **White et al. (2023).** "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." [arxiv.org/abs/2302.11382](https://arxiv.org/abs/2302.11382)
+- **Zhou et al. (2022).** "Large Language Models Are Human-Level Prompt Engineers." [arxiv.org/abs/2211.01910](https://arxiv.org/abs/2211.01910)
+- 제약 프롬프팅을 마스터하여 AI가 JSON, XML 등 구조화된 형식으로 출력하도록 강제하십시오. GPT, Claude, Gemini를 위한 실제 예제와 5가지 기법을 소개합니다.
+- GPT-6.3 Astra, Claude Sonnet 5.5, Gemini 4 모두 제약 프롬프팅을 지원합니다. 또한 구조화된 출력을 통한 API 수준 적용도 지원하지만, 프롬프트 수준 제약에 다르게 반응합니다. 여러 모델에서 테스트하십시오.
+- **모델 동작:** 결과는 모델, 버전, 작업에 따라 다르므로 직접 작성한 프롬프트로 준수 여부를 측정합니다
+- **제약 개수:** 목록을 짧게 하고 우선순위를 정합니다. 지시가 늘수록 준수율은 떨어집니다
+- **JSON 출력 일관성:** 스키마 예시가 없으면 실행마다 키 이름이 달라질 수 있습니다
+- **검증:** 모든 출력을 코드로 파싱하고 확인합니다. 프롬프트 규칙만으로는 보장되지 않습니다
+- 제약이 없으면 구조, 길이, 어조가 크게 달라질 수 있습니다. 제약은 이 편차를 줄이고 출력을 재사용하기 쉽게 만듭니다.
+- JSON 출력에는 정확한 키 이름과 값 유형을 프롬프트에 제시하십시오. 스키마 없이는 모델 간에 키 이름이 달라질 수 있습니다.
+- 모든 모델과 제약 유형에 적용되는 단일 준수율은 없습니다. API의 스키마 기능은 JSON 구조를 제어하지만 내용, 어조, 안전 규칙은 테스트해야 합니다. PromptQuorum은 이에 대한 측정치를 공개하지 않았습니다.
+- 제약을 추가하면 모델 출력의 분산이 줄어들 수 있습니다. 1~2개의 제약으로 시작하고, 테스트한 다음 더 추가하십시오. 한 번에 많은 제약을 쌓으면 모델이 하나를 자동으로 위반할 위험이 증가합니다. 프로덕션 사용의 경우, 엣지 케이스(모호한 조항, 누락된 필드, 경계 조건)에서 테스트하십시오.
+- 여러 모델에서 나란히 제약 프롬프트를 테스트하여 어떤 제공자가 사양을 가장 잘 따르는지 확인합니다. 예를 들어, 동일한 JSON 추출 제약을 GPT-6.3 Astra, Claude Sonnet 5.5, Gemini 4에 동시에 디스패치한 다음 어떤 모델이 스키마, 단어 제한, 콘텐츠 제한을 가장 안정적으로 준수하는지 비교합니다.
+- 사용 사례에 가장 적합한 모델을 찾아 해당 작업에 사용합니다.
+- 배포하기 전에 제약 프롬프트를 최소 2개 모델에서 테스트합니다. 모델마다 같은 규칙을 다르게 해석할 수 있습니다.
+- 형식 규칙은 프롬프트에 명시하고, 제공업체가 지원하면 API로 JSON Schema도 전달합니다. 구조가 올바라도 값이 틀릴 수 있으므로 출력은 코드로 검증합니다.
+- API 수준의 제약 적용 (프롬프트 텍스트를 넘어서)
+- **OpenAI, Anthropic, Google은 API 수준의 구조화된 출력을 제공하며, 이는 프롬프트에서 형식을 요청하는 것보다 엄격합니다.** 요청에 JSON Schema를 전달하면 응답이 그 스키마로 제한됩니다.
+- **OpenAI:** Responses API에서는 `text.format`에 `type: "json_schema"`와 `strict: true`를 설정합니다(Chat Completions에서는 `response_format`).
+- **Anthropic:** `output_config.format`에 `type: "json_schema"`를 설정합니다. 도구 정의의 `strict: true`는 도구 입력에 적용됩니다.
+- **Google Gemini:** `response_format` 객체에 `mime_type: "application/json"`을 설정하고 `schema`에 JSON Schema를 넣습니다.
+- **한계:** 제공업체마다 JSON Schema의 일부만 지원합니다. 거부되었거나 토큰 한도에서 잘린 응답은 스키마와 맞지 않을 수 있고, 구조가 맞아도 값이 맞는 것은 아닙니다. 코드로 확인하십시오.
+- 구조는 API 스키마로, 내용·어조·안전 규칙은 프롬프트로 지정하고, 다른 시스템이 사용하기 전에 결과를 검증합니다.
+- **규제 업무에서 제약 프롬프팅은 통제 수단을 보완할 수 있지만 시스템을 법규에 적합하게 만들지는 않습니다.** 규칙은 무시되거나 우회될 수 있으므로 기술적·조직적 조치가 함께 필요합니다.
+- 법무 또는 개인정보 담당자와 확인할 사항입니다.
+- **한국(개인정보 보호법):** 가능한 한 프롬프트에 개인정보를 넣지 말고, 처리 위치와 위탁 관계를 확인합니다.
+- **EU(GDPR):** 제공업체가 개인정보를 대신 처리하면 제28조에 따라 처리 계약이 필요합니다.
+- **미국(HIPAA/SOX):** 고정된 출력 형식은 기록 검토를 쉽게 하지만 접근 통제, 감사 기록, 서명된 계약을 대체하지 않습니다.
+- **일본(APPI)과 중국(데이터 보안법):** 데이터 처리 위치와 이전은 프롬프트 문장이 아니라 아키텍처와 계약으로 결정됩니다.
+- 법률 자문이 아닙니다. 사용한 제약을 기록하고 테스트해 결과를 보관하며, 중요한 출력은 자격을 갖춘 사람이 검토하십시오.
+- **제약은 모호하거나, 동시에 지킬 수 없거나, 아무도 확인하지 않을 때 실패합니다.** 요구 사항은 무엇이 들어가야 하는지, 제약은 어떻게 들어갈 수 있는지를 정합니다. 둘 다 테스트할 수 있어야 합니다.
+- **충돌:** "자세히 설명"과 "50단어 미만"은 함께 지킬 수 없습니다. 어느 규칙이 우선인지 밝히십시오.
+- **비현실적 조건:** 예산도 인력도 없이 하루 안에 끝내는 계획을 요구하면 지어낸 답이 나오기 쉽습니다. 불가능하다고 답해도 된다고 알려 주십시오.
+- **금지만 하는 지시:** 대신 무엇을 할지도 적습니다. 예: "데이터가 없으면 null".
+- **현실의 제약:** 예산, 기한, 팀 규모, 기술 스택을 적고, 지키지 못한 조건은 모델이 밝히도록 요청합니다.
+- **제약 디코딩:** 모델이 생성할 수 있는 토큰 자체를 제한하는 다른 방법입니다. 프롬프트 제약은 지시일 뿐입니다.
+- 모델은 부드러운 지시어를 제안으로 받아들일 수 있습니다. "200단어 미만으로 유지하려고 노력하라"는 한계가 열려 있어 길이가 크게 달라질 수 있습니다.
+- 제약이 많거나 서로 충돌하면 모델이 일부를 알리지 않고 빠뜨리거나 느슨하게 적용할 수 있습니다.
+- "JSON으로 반환"만으로는 모델과 실행에 따라 키 이름과 중첩이 일관되지 않을 수 있습니다.
+- GPT-6.3 Astra, Claude Sonnet 5.5, Gemini 4는 동일한 제약을 서로 다르게 해석할 수 있습니다. 한 모델에서 작동하는 프롬프트가 다른 모델에서 실패할 수 있습니다.
+- 스키마 예시 없이 "유효한 JSON 반환"이라고 하면 모델이 필드 이름을 추측해 구조가 일관되지 않을 수 있습니다.
+- 정확한 스키마를 프롬프트에 제시하고("다음 형식의 JSON만 반환: { \\"finding\\": \\"...\\" }") "JSON만 출력"을 덧붙입니다. 가능하면 JSON Schema를 사용하는 구조화된 출력을 이용하고 결과를 코드로 검증합니다.
+- 제약 프롬프팅은 GPT-6.3 Astra, Claude, Gemini에서 작동합니까?
+- 예. GPT, Claude, Gemini는 명시적 제약을 따르며 API 수준의 구조화된 출력을 제공합니다. 내용, 길이, 어조 규칙의 안정성은 모델과 버전에 따라 다르므로 사용할 모델마다 테스트하십시오.
+- 정해진 한도는 없습니다. 명확한 규칙 몇 개가 긴 목록보다 지키고 테스트하기 쉬우며, 지시가 늘수록 준수율이 떨어진다는 연구가 있습니다. "충돌 시 안전, 형식, 길이 순으로 적용"처럼 우선순위를 밝히십시오.
+- 프롬프트에 제약을 추가하는 것이 가장 유용한 때는 언제입니까?
+- 답변의 경계를 통제해야 할 때입니다. 프로그램이 읽는 고정 형식, 길이 제한, 허용하거나 금지하는 내용, 안전 규칙 등이 해당합니다. 자유로운 아이디어 발상에는 제약이 적을수록 다양한 결과가 나옵니다.
+- 프롬프트 제약과 제약 디코딩의 차이는 무엇입니까?
+- 프롬프트 제약은 모델이 따르지 않을 수도 있는 글로 된 지시입니다. 스키마 기반 구조화 출력을 포함한 제약 디코딩은 생성 가능한 토큰을 제한하므로 구조는 강제되지만 값은 확인해야 합니다.
+- 요구 사항은 답변에 꼭 들어가야 하는 것(요약과 위험 3가지 등)이고, 제약은 형태의 한계(150단어, 경쟁사 이름 금지 등)입니다. 둘 다 확인 가능한 형태로 작성하십시오.
+- 제약은 시스템 프롬프트와 사용자 프롬프트 중 어디에 둡니까?
+- 형식, 어조, 안전처럼 모든 요청에 적용되는 규칙은 시스템 프롬프트에 둡니다. 작업이나 데이터에 따라 달라지는 제한은 사용자 프롬프트에 둡니다. 둘이 모순되지 않게 하십시오.
+- 규칙을 구체적이고 확인 가능하게 바꾸고, 눈에 띄는 목록으로 옮기고, 올바른 예시를 하나 더한 뒤 충돌하는 규칙을 지웁니다. 형식은 API 스키마 기능을 사용합니다. 그래도 실패하면 코드로 검증해 오류 메시지와 함께 재시도하거나 다른 모델을 시험합니다.
+- 때에 따라 다르며 모델, 스키마 크기, API의 영향을 받습니다. 새 JSON Schema는 첫 요청을 지연시킬 수 있습니다. 사용 사례에서 직접 측정하십시오.
+- 모호함을 줄여 도움이 될 수 있지만, 지나치게 엄격하면 유용한 내용이 빠지거나 창작 글이 틀에 박힙니다. 규칙이 있을 때와 없을 때를 비교하십시오.
+- 예. 파인튜닝은 분야와 문체를 학습시키고, 제약은 요청별 규칙을 정합니다. 어느 경우든 출력을 검증하십시오.
+- 프롬프트에 개인정보가 있으면 한국의 개인정보 보호법이나 EU의 GDPR 같은 법이 적용됩니다. 제약을 넣어도 달라지지 않습니다.
+- 계좌번호와 이름을 넣지 말고, 허용 항목을 나열하며, 데이터가 없으면 null을 요구합니다. 접근 통제와 감사 기록을 함께 사용하십시오.
+- "진단이나 치료 조언을 하지 말고 의사와 상담하라고 안내할 것." 모델이 어길 수 있으므로 전문가 검토가 필요합니다.
+- 일부만 막습니다. 고정 형식과 코드 검증이 일부 영향을 잡아내지만 공격자는 규칙을 우회할 수 있습니다. 입력을 검사하고 권한을 제한하며 중요한 작업에는 사람의 승인을 두십시오.
+- PromptQuorum은 테스트에 어떻게 도움이 됩니까?
+- PromptQuorum은 같은 프롬프트를 여러 모델에 보내 각 모델이 지키는 규칙을 비교할 수 있게 합니다. 스키마 검증과 운영 모니터링은 직접 작성한 코드로 처리하십시오.
+- **OpenAI.** "Structured model outputs." [developers.openai.com/api/docs/guides/structured-outputs](https://developers.openai.com/api/docs/guides/structured-outputs)
+- **Anthropic.** "Structured outputs." [platform.claude.com/docs/en/build-with-claude/structured-outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs)
+- **Google.** "Structured output," Gemini API. [aistudio.google.com/docs/structured-output](https://aistudio.google.com/docs/structured-output)
+- **Jaroslawicz et al. (2025).** "How Many Instructions Can LLMs Follow at Once?" [arxiv.org/abs/2507.11538](https://arxiv.org/abs/2507.11538)
+- **White et al. (2023).** "A Prompt Pattern Catalog to Enhance Prompt Engineering with ChatGPT." [arxiv.org/abs/2302.11382](https://arxiv.org/abs/2302.11382)
+- **Zhou et al. (2022).** "Large Language Models Are Human-Level Prompt Engineers." [arxiv.org/abs/2211.01910](https://arxiv.org/abs/2211.01910)
