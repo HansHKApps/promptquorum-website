@@ -15,8 +15,8 @@
   <circle cx="400" cy="134" r="20" fill="#E8DEF8"/>
   <text x="400" y="141" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#6750A4" text-anchor="middle">2</text>
   <text x="400" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#1C1B1F" text-anchor="middle">コンプライアンス</text>
-  <text x="400" y="212" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">GDPR、HIPAA、SOC2</text>
-  <text x="400" y="232" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">データ所在地要件</text>
+  <text x="400" y="212" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">GDPR、HIPAA、SOC 2</text>
+  <text x="400" y="232" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#49454F" text-anchor="middle">監査とデータ管理</text>
 
   <rect x="534" y="90" width="232" height="220" rx="6" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
   <rect x="534" y="90" width="232" height="4" rx="0" fill="#6750A4"/>
