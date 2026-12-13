@@ -9,7 +9,7 @@ export const app: ToolRecord = {
   categories: ['general-chat-clients'],
   interfaces: ['mobile'],
   locality: 'hybrid',
-  platforms: ['ios'],
+  platforms: ['ios', 'ipados', 'mac', 'watchos'],
   worksWith: ['OpenAI API', 'Anthropic API'],
   engine: 'both',
   license: 'Closed source',

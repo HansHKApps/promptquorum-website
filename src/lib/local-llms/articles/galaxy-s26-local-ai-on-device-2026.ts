@@ -202,18 +202,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'run-own-llm',
         title: 'Running Your Own LLM on the Galaxy S26',
         image: '/images/galaxy-s26-7b-model-throughput-en.svg',
-        imageCaption: 'Galaxy S26 7B model decode speed by quantization on LPDDR5X ~85 GB/s: FP16 (~14 GB) caps at 6 tokens/sec, Q4 4-bit (~3.5 GB) reaches a 24 tokens/sec theoretical ceiling, with 8-15 tokens/sec realistic in practice.',
+        imageCaption: 'Galaxy S26 7B model decode speed by quantization on LPDDR5X ~85 GB/s: FP16 (~14 GB) caps at 6 tokens/sec, Q4 4-bit (~3.5 GB) reaches a 24 tokens/sec theoretical ceiling, lower in practice (8-15 tokens/sec is a rough, unverified estimate).',
         content: [
           'The Galaxy S26\'s memory bandwidth is the limiting factor. LPDDR5X at ~85 GB/s means token generation (the "decode phase" of LLM inference) maxes out at roughly memory_bandwidth / model_size_in_bytes tokens per second.',
           'Math: A 7B parameter model in FP16 (16-bit floats) weighs ~14 GB. At ~85 GB/s ÷ 14 GB ≈ 6 tokens/sec theoretical maximum. But quantization changes this dramatically.',
-          'Quantized at Q4 (4-bit, storing 2 parameters per byte), the same 7B model shrinks to ~3.5 GB. Throughput scales: ~85 GB/s ÷ 3.5 GB ≈ 24 tokens/sec theoretical max. Real-world is lower due to compute overhead, but realistic targets are 8–15 tokens/sec on Galaxy S26 for a quantized 7B model.',
+          'Quantized at Q4 (4-bit, storing 2 parameters per byte), the same 7B model shrinks to ~3.5 GB. Throughput scales: ~85 GB/s ÷ 3.5 GB ≈ 24 tokens/sec theoretical max. Real-world is lower due to compute overhead; a rough, unverified estimate for a quantized 7B model on the Galaxy S26 is 8–15 tokens/sec.',
           'Best tools: MLC Chat (cross-platform, community models), Google AI Edge Gallery, and Ollama running inside Termux. All support quantized models. Start with a 3B–8B model (Qwen3 4B, Gemma 3 4B, Llama 3.2 3B, Phi-4-mini) at Q4 or Q5; a 7B–8B model fits in 12 GB RAM but leaves less room for Android itself.'
         ],
         items: [
           'Use Q4 (4-bit) quantization for 7B models; Q3 (3-bit) fits larger models but loses quality',
           'Avoid FP16 full-precision models; they\'re too large for practical throughput',
           'Best open-weight models for mobile: Qwen3 4B, Gemma 3 4B, Llama 3.2 3B, Phi-4-mini',
-          'Expected speed: 8–15 tokens/sec for 7B Q4; an unquantized FP16 7B (~14 GB) does not fit in 12 GB RAM',
+          'Rough estimate, not measured: 8–15 tokens/sec for 7B Q4; an unquantized FP16 7B (~14 GB) does not fit in 12 GB RAM',
           'Use MLC Chat, Google AI Edge Gallery or Ollama in Termux; check each app for NPU support, since many run on CPU/GPU only',
           'Test offline: if Ollama caches the model, inference works entirely without internet'
         ]
@@ -222,14 +222,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Galaxy S26 Privacy: What Leaves Your Device?',
         content: [
-          'Knox Vault is Samsung\'s hardware security module: a separate processor isolated from the main CPU and Android OS. Sensitive data—payment methods, fingerprints, health records, passwords—lives in Knox Vault and is never exposed to apps or Samsung\'s servers without explicit user action.',
+          'Knox Vault is Samsung\'s hardware security module: a separate processor isolated from the main CPU and Android OS. Samsung describes Knox Vault as isolated secure storage for sensitive data such as credentials and biometrics; no security system is absolute.',
           'Personal Data Engine (PDE) learns locally: on-device machine learning models train on your usage patterns, calendar, messages, photos, and contacts. Samsung says the PDE is on-device. You control the boundary with the "Process data only on device" toggle in Galaxy AI settings.',
           'Cloud features need a network connection: Creative Studio requires a Samsung Account login, and Circle to Search requires internet. Each feature has its own privacy policy; review them before use.',
           'Cross-device privacy: Knox Matrix synchronizes security settings and encrypted data across your Galaxy devices using end-to-end encryption. Samsung describes Knox Enhanced Encrypted Protection (KEEP) as encrypting each app\'s data.',
           'Verify rather than assume: Samsung does not publish a per-feature map of what runs locally, so check the \"Process data only on device\" setting and each feature\'s privacy notice on your phone.'
         ],
         items: [
-          'Knox Vault = hardware-isolated enclave for secrets; separate processor, separate OS, never synced to cloud',
+          'Knox Vault = isolated hardware store for secrets, as Samsung describes it',
           'PDE = local learning engine; on-device per Samsung',
           '"Process data only on device" toggle = blocks all cloud fallback for supported features',
           'Creative Studio = cloud-dependent; disabling it prevents image gen data transmission',
@@ -263,7 +263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I run a large language model on Galaxy S26?',
-            a: 'Yes, but with limits. LPDDR5X bandwidth (~85 GB/s) caps decode throughput. A quantized 7B model at Q4 reaches ~24 tokens/sec theoretical max (~8–15 realistic). Use MLC Chat, Google AI Edge Gallery or Ollama in Termux. Larger models (13B, 70B) are impractical due to memory and bandwidth constraints.'
+            a: 'Yes, but with limits. LPDDR5X bandwidth (~85 GB/s) caps decode throughput. A quantized 7B model at Q4 reaches ~24 tokens/sec theoretical max (lower in practice; 8–15 is an unverified estimate). Use MLC Chat, Google AI Edge Gallery or Ollama in Termux. Larger models (13B, 70B) are impractical due to memory and bandwidth constraints.'
           },
           {
             q: 'Does Galaxy AI work offline?',
@@ -279,7 +279,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does Knox Vault protect my data from Samsung?',
-            a: 'Yes. Knox Vault is a separate hardware processor isolated from the main OS. Sensitive data (biometrics, payment info, health) stored in Knox Vault cannot be accessed by Android apps or Samsung software without explicit unlock. Samsung describes Knox Vault as a physical layer that isolates sensitive data inside its own secure hardware; no security system is absolute.'
+            a: 'It is designed to. Knox Vault is a separate hardware processor isolated from the main OS. Samsung describes Knox Vault as a physical layer that isolates sensitive data inside its own secure hardware; no security system is absolute.'
           },
           {
             q: 'Can I disable Galaxy AI cloud features entirely?',
@@ -558,18 +558,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'run-own-llm',
         title: '갤럭시 S26에서 자신의 LLM 실행',
         image: '/images/galaxy-s26-7b-model-throughput-en.svg',
-        imageCaption: 'LPDDR5X ~85 GB/s 기준 갤럭시 S26의 양자화별 7B 모델 디코드 속도: FP16(~14 GB)은 6 tokens/sec에 그치고, Q4 4비트(~3.5 GB)는 이론상 24 tokens/sec, 실제로는 8–15 tokens/sec에 도달합니다.',
+        imageCaption: 'LPDDR5X ~85 GB/s 기준 갤럭시 S26의 양자화별 7B 모델 디코드 속도: FP16(~14 GB)은 6 tokens/sec에 그치고, Q4 4비트(~3.5 GB)는 이론상 24 tokens/sec, 실제 속도는 더 낮습니다(8–15 tokens/sec는 검증되지 않은 대략적 추정치).',
         content: [
           '갤럭시 S26의 메모리 대역폭은 제한 요소입니다. LPDDR5X ~85 GB/s는 토큰 생성("디코드 단계")을 대략 memory_bandwidth / model_size_in_bytes tokens/sec로 제한합니다.',
           '계산: 7B 매개변수 모델(FP16, 16비트 부동소수점)은 ~14 GB입니다. ~85 GB/s ÷ 14 GB ≈ 6 tokens/sec 이론적 최대치. 하지만 양자화는 이를 급격하게 변경합니다.',
-          'Q4(4비트, 바이트당 2개 매개변수)로 양자화하면 동일한 7B 모델은 ~3.5 GB로 축소됩니다. 처리량은 다음과 같이 확장됩니다: ~85 GB/s ÷ 3.5 GB ≈ 24 tokens/sec 이론적 최대치. 실제 세계는 계산 오버헤드로 인해 더 낮지만, 갤럭시 S26의 양자화된 7B 모델에 대한 현실적인 목표는 8–15 tokens/sec입니다.',
+          'Q4(4비트, 바이트당 2개 매개변수)로 양자화하면 동일한 7B 모델은 ~3.5 GB로 축소됩니다. 처리량은 다음과 같이 확장됩니다: ~85 GB/s ÷ 3.5 GB ≈ 24 tokens/sec 이론적 최대치. 실제 세계는 계산 오버헤드로 인해 더 낮지만, 갤럭시 S26의 양자화된 7B 모델에 대한 대략적 추정치는 8–15 tokens/sec이며 검증된 값이 아닙니다.',
           '최적 도구: MLC Chat(크로스 플랫폼, 커뮤니티 모델), Google AI Edge Gallery, Termux에서 실행하는 Ollama. 모두 양자화 모델을 지원합니다. 3B–8B 모델(Qwen3 4B, Gemma 3 4B, Llama 3.2 3B, Phi-4-mini)을 Q4 또는 Q5 양자화로 시작하세요. 7B–8B 모델은 12 GB RAM에 들어가지만 Android 자체를 위한 여유가 줄어듭니다.'
         ],
         items: [
           '7B 모델의 경우 Q4(4비트) 양자화 사용; Q3(3비트)은 더 큰 모델에 맞지만 품질 손실',
           'FP16 완전 정밀도 모델을 피하세요. 실질적인 처리량에 너무 큼',
           '모바일에 최적의 오픈웨이트 모델: Qwen3 4B, Gemma 3 4B, Llama 3.2 3B, Phi-4-mini',
-          '예상 속도: 7B Q4의 경우 8–15 tokens/sec; 양자화되지 않은 FP16 7B(~14 GB)는 12 GB RAM에 들어가지 않습니다',
+          '대략적 추정치(실측 아님): 7B Q4의 경우 8–15 tokens/sec; 양자화되지 않은 FP16 7B(~14 GB)는 12 GB RAM에 들어가지 않습니다',
           'MLC Chat, Google AI Edge Gallery 또는 Termux의 Ollama 사용; 많은 앱이 CPU/GPU에서만 실행되므로 앱별 NPU 지원을 확인하세요',
           '오프라인 테스트: Ollama가 모델을 캐시하면 추론이 인터넷 없이 완전히 작동'
         ]
@@ -578,14 +578,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: '갤럭시 S26 프라이버시: 어떤 데이터가 디바이스를 떠나나?',
         content: [
-          'Knox Vault는 삼성의 하드웨어 보안 모듈입니다: 기본 CPU 및 Android OS와 격리된 별도의 프로세서. 민감한 데이터(결제 방법, 지문, 건강 기록, 비밀번호)는 Knox Vault에 저장되며 명시적인 사용자 조치 없이는 앱이나 삼성 서버에 노출되지 않습니다.',
+          'Knox Vault는 삼성의 하드웨어 보안 모듈입니다: 기본 CPU 및 Android OS와 격리된 별도의 프로세서. 삼성은 Knox Vault를 자격 증명, 생체 정보 같은 민감한 데이터를 위한 격리된 보안 저장소로 설명합니다. 어떤 보안 시스템도 절대적이지는 않습니다.',
           'Personal Data Engine(PDE)은 로컬에서 학습합니다: 온디바이스 머신러닝 모델은 사용 패턴, 캘린더, 메시지, 사진, 연락처에 대해 학습합니다. 삼성은 PDE가 온디바이스라고 밝힙니다. Galaxy AI 설정의 "디바이스에서만 데이터 처리" 토글로 경계를 제어합니다.',
           '클라우드 기능은 네트워크 연결이 필요합니다: Creative Studio는 삼성 계정 로그인이, Circle to Search는 인터넷이 필요합니다. 각 기능에는 고유한 프라이버시 정책이 있으므로 사용 전에 확인하세요.',
           '크로스 디바이스 프라이버시: Knox Matrix는 엔드-투-엔드 암호화를 사용하여 Galaxy 디바이스 간에 보안 설정 및 암호화된 데이터를 동기화합니다. 삼성은 Knox Enhanced Encrypted Protection(KEEP)이 앱별 데이터를 암호화한다고 설명합니다.',
           '가정하지 말고 확인하세요: 삼성은 기능별로 무엇이 로컬에서 실행되는지 공개하지 않으므로, 휴대폰에서 "디바이스에서만 데이터 처리" 설정과 각 기능의 개인정보 안내를 직접 확인하세요.'
         ],
         items: [
-          'Knox Vault = 비밀용 하드웨어 격리 암호화 저장소; 별도 프로세서, 별도 OS, 클라우드에 절대 동기화 안 됨',
+          'Knox Vault = 삼성이 설명하는 비밀용 격리 하드웨어 저장소',
           'PDE = 로컬 학습 엔진; 업로드하지 않고 데이터에서 학습',
           '"디바이스에서만 데이터 처리" 토글 = 지원 기능의 모든 클라우드 폴백 차단',
           'Creative Studio = 클라우드 의존; 비활성화하면 이미지 생성 데이터 전송 방지',
@@ -619,7 +619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '갤럭시 S26에서 대규모 언어 모델을 실행할 수 있나요?',
-            a: '예, 하지만 제한이 있습니다. LPDDR5X 대역폭(~85 GB/s)은 디코드 처리량을 제한합니다. Q4에서 양자화된 7B 모델은 이론적 최대 ~24 tokens/sec에 도달합니다(현실적으로 ~8–15). MLC Chat, Google AI Edge Gallery 또는 Termux의 Ollama를 사용하세요. 더 큰 모델(13B, 70B)은 메모리 및 대역폭 제약으로 인해 비실용적입니다.'
+            a: '예, 하지만 제한이 있습니다. LPDDR5X 대역폭(~85 GB/s)은 디코드 처리량을 제한합니다. Q4에서 양자화된 7B 모델은 이론적 최대 ~24 tokens/sec에 도달합니다(실제로는 더 낮으며, 8–15는 검증되지 않은 추정치). MLC Chat, Google AI Edge Gallery 또는 Termux의 Ollama를 사용하세요. 더 큰 모델(13B, 70B)은 메모리 및 대역폭 제약으로 인해 비실용적입니다.'
           },
           {
             q: 'Galaxy AI가 오프라인으로 작동하나요?',
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Knox Vault이 내 데이터를 삼성으로부터 보호하나요?',
-            a: '예. Knox Vault는 기본 OS에서 격리된 별도의 하드웨어 프로세서입니다. Knox Vault에 저장된 민감한 데이터(생체 인식, 결제 정보, 건강)는 명시적인 잠금 해제 없이 Android 앱이나 삼성 소프트웨어로 액세스할 수 없습니다. 삼성은 Knox Vault를 민감한 데이터를 자체 보안 하드웨어 안에 격리하는 물리적 계층으로 설명하며, 어떤 보안 시스템도 절대적이지는 않습니다.'
+            a: '그렇게 설계되었습니다. Knox Vault는 기본 OS에서 격리된 별도의 하드웨어 프로세서입니다. 삼성은 Knox Vault를 민감한 데이터를 자체 보안 하드웨어 안에 격리하는 물리적 계층으로 설명하며, 어떤 보안 시스템도 절대적이지는 않습니다.'
           },
           {
             q: 'Galaxy AI 클라우드 기능을 완전히 비활성화할 수 있나요?',
@@ -715,7 +715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     theme: 'Hardware & Performance',
     heroImage: '/images/galaxy-s26-local-ai-on-device-2026-overview-hero-de.webp',
-    title: 'Galaxy S26 Lokale KI Leitfaden: Galaxy AI & NPU erklär (2026)',
+    title: 'Galaxy S26 Lokale KI Leitfaden: Galaxy AI & NPU erklärt (2026)',
     seoTitle: 'Galaxy S26 Lokale KI: Galaxy AI & NPU Funktionsweise',
     intro: 'Das Galaxy S26, das am 25. Februar 2026 eingeführt wurde, bringt Samsungs Hybrid-Plattform für lokale und Cloud-KI — Galaxy AI — in Ihre Tasche. Im Gegensatz zu Apples Ansatz mit lokaler KI konzentriert sich Samsung auf den Ausgleich zwischen lokaler Verarbeitung und Cloud-Funktionen, sodass Sie entscheiden können, wo Ihre Daten verarbeitet werden. Dieser Leitfaden erklärt, was Galaxy AI tatsächlich lokal auf dem Gerät tut, welche Funktionen Cloud benötigen, und wie Sie Ihre eigenen Open-Weight-LLMs auf der S26-Hardware ausführen.',
     metaDescription: 'Galaxy S26 Lokale KI erklärt: Was die Samsung Personal Data Engine leistet, welche Galaxy-AI-Funktionen die Cloud brauchen und wie Sie lokale LLMs ausführen.',
@@ -905,18 +905,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'run-own-llm',
         title: 'Ihre eigenen LLMs auf dem Galaxy S26 ausführen',
         image: '/images/galaxy-s26-7b-model-throughput-en.svg',
-        imageCaption: 'Decodier-Geschwindigkeit eines 7B-Modells nach Quantisierung auf dem Galaxy S26 (LPDDR5X ~85 GB/s): FP16 (~14 GB) erreicht nur 6 tokens/sec, Q4 4-Bit (~3,5 GB) theoretisch 24 tokens/sec, real 8–15 tokens/sec.',
+        imageCaption: 'Decodier-Geschwindigkeit eines 7B-Modells nach Quantisierung auf dem Galaxy S26 (LPDDR5X ~85 GB/s): FP16 (~14 GB) erreicht nur 6 tokens/sec, Q4 4-Bit (~3,5 GB) theoretisch 24 tokens/sec, in der Praxis weniger (8–15 tokens/sec ist eine grobe, ungeprüfte Schätzung).',
         content: [
           'Die Speicherbandbreite des Galaxy S26 ist der begrenzende Faktor. LPDDR5X bei ~85 GB/s bedeutet Token-Generierung (die "Dekodier-Phase" der LLM-Inferenz) maxes rund memory_bandwidth / model_size_in_bytes tokens pro Sekunde aus.',
           'Mathematik: Ein 7B-Parameter-Modell in FP16 (16-Bit Floats) wiegt ~14 GB. Bei ~85 GB/s ÷ 14 GB ≈ 6 tokens/sec theoretisches Maximum. Aber Quantisierung ändert das dramatisch.',
-          'Bei Q4 (4-Bit, 2 Parameter pro Byte gespeichert), das gleiche 7B-Modell schrumpft auf ~3,5 GB. Durchsatz skaliert: ~85 GB/s ÷ 3,5 GB ≈ 24 tokens/sec theoretisches Max. Real-world ist niedriger wegen Rechnung-Overhead, aber realistisch sind 8–15 tokens/sec auf Galaxy S26 für quantisiertes 7B.',
+          'Bei Q4 (4-Bit, 2 Parameter pro Byte gespeichert), das gleiche 7B-Modell schrumpft auf ~3,5 GB. Durchsatz skaliert: ~85 GB/s ÷ 3,5 GB ≈ 24 tokens/sec theoretisches Max. Real-world ist niedriger wegen Rechnung-Overhead; eine grobe, ungeprüfte Schätzung für quantisiertes 7B auf dem Galaxy S26 sind 8–15 tokens/sec.',
           'Beste Tools: MLC Chat (plattformübergreifend, Community-Modelle), Google AI Edge Gallery und Ollama in Termux. Alle unterstützen quantisierte Modelle. Beginnen Sie mit einem 3B–8B-Modell (Qwen3 4B, Gemma 3 4B, Llama 3.2 3B, Phi-4-mini) bei Q4 oder Q5; ein 7B–8B-Modell passt in 12 GB RAM, lässt aber weniger Platz für Android selbst.'
         ],
         items: [
           'Q4 (4-Bit) Quantisierung für 7B-Modelle verwenden; Q3 passt größere aber mit Qualitätsverlust',
           'Vermeiden Sie FP16 Voll-Präzisions-Modelle; zu groß für praktischen Durchsatz',
           'Beste Open-Weight-Modelle für Mobile: Qwen3 4B, Gemma 3 4B, Llama 3.2 3B, Phi-4-mini',
-          'Erwartete Geschwindigkeit: 8–15 tokens/sec für 7B Q4; ein unquantisiertes FP16-7B (~14 GB) passt nicht in 12 GB RAM',
+          'Grobe Schätzung, nicht gemessen: 8–15 tokens/sec für 7B Q4; ein unquantisiertes FP16-7B (~14 GB) passt nicht in 12 GB RAM',
           'MLC Chat, Google AI Edge Gallery oder Ollama in Termux verwenden; NPU-Unterstützung je App prüfen, da viele nur auf CPU/GPU laufen',
           'Offline testen: wenn Ollama das Modell cached, funktioniert Inferenz völlig ohne Internet'
         ]
@@ -925,14 +925,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Galaxy S26 Datenschutz: Was verlässt Ihr Gerät?',
         content: [
-          'Knox Vault ist Samsungs Hardware-Sicherheitsmodul: ein separater Prozessor, isoliert vom Haupt-CPU und Android OS. Sensitive Daten — Zahlungsmethoden, Fingerabdrücke, Gesundheitsdaten, Passwörter — lebt in Knox Vault und wird niemals Apps oder Samsungs Servern ohne explizite Nutzer-Aktion ausgesetzt.',
+          'Knox Vault ist Samsungs Hardware-Sicherheitsmodul: ein separater Prozessor, isoliert vom Haupt-CPU und Android OS. Samsung beschreibt Knox Vault als isolierten, gesicherten Speicher für sensible Daten wie Anmeldedaten und biometrische Daten; kein Sicherheitssystem ist absolut.',
           'Personal Data Engine (PDE) lernt lokal: On-Device Machine Learning-Modelle trainieren auf Ihrem Nutzungsmuster, Kalender, Nachrichten, Fotos, und Kontakten. Laut Samsung läuft die PDE auf dem Gerät. Sie steuern die Grenze mit dem "Daten nur auf dem Gerät verarbeiten"-Toggle in Galaxy AI Einstellungen.',
           'Cloud-Funktionen benötigen eine Netzwerkverbindung: Creative Studio erfordert eine Samsung-Konto-Anmeldung, Circle to Search erfordert Internet. Jede Funktion hat ihre eigene Datenschutzrichtlinie; lesen Sie diese vor der Nutzung.',
           'Cross-Device Datenschutz: Knox Matrix synchronisiert Sicherheits-Einstellungen und verschlüsselte Daten über Galaxy-Geräte mit End-zu-End-Verschlüsselung. Samsung beschreibt Knox Enhanced Encrypted Protection (KEEP) als Verschlüsselung der Daten jeder App.',
           'Prüfen statt annehmen: Samsung veröffentlicht keine Aufstellung pro Funktion, was lokal läuft. Prüfen Sie daher die Einstellung "Daten nur auf dem Gerät verarbeiten" und den Datenschutzhinweis jeder Funktion auf Ihrem Telefon.'
         ],
         items: [
-          'Knox Vault = Hardware-isolierte Aufbewahrung für Geheimnisse; separater Prozessor, separates OS, nie zu Cloud gesynct',
+          'Knox Vault = laut Samsung ein isolierter Hardware-Speicher für Geheimnisse',
           'PDE = lokale Lern-Engine; laut Samsung auf dem Gerät',
           '"Daten nur auf dem Gerät verarbeiten"-Toggle = blockiert alle Cloud-Fallbacks für unterstützte Funktionen',
           'Creative Studio = Cloud-abhängig; das Deaktivieren verhindert Bildgen-Daten-Übertragung',
@@ -966,7 +966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Kann ich ein großes Sprachmodell auf Galaxy S26 ausführen?',
-            a: 'Ja, aber mit Limits. LPDDR5X-Bandbreite (~85 GB/s) capped Dekodedurchsatz. Ein quantisiertes 7B-Modell bei Q4 erreicht ~24 tokens/sec theoretisches Maximum (~8–15 realistisch). Verwenden Sie MLC Chat, Google AI Edge Gallery oder Ollama in Termux. Größere Modelle (13B, 70B) sind unpraktisch wegen Speicher und Bandbreite-Constraints.'
+            a: 'Ja, aber mit Limits. LPDDR5X-Bandbreite (~85 GB/s) capped Dekodedurchsatz. Ein quantisiertes 7B-Modell bei Q4 erreicht ~24 tokens/sec theoretisches Maximum (in der Praxis weniger; 8–15 ist eine ungeprüfte Schätzung). Verwenden Sie MLC Chat, Google AI Edge Gallery oder Ollama in Termux. Größere Modelle (13B, 70B) sind unpraktisch wegen Speicher und Bandbreite-Constraints.'
           },
           {
             q: 'Funktioniert Galaxy AI offline?',
@@ -982,7 +982,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Schützt Knox Vault meine Daten vor Samsung?',
-            a: 'Ja. Knox Vault ist ein separater Hardware-Prozessor, isoliert vom Haupt-OS. Sensitive Daten (Biometrie, Zahlungsinfo, Gesundheit) in Knox Vault können nicht von Android-Apps oder Samsung-Software ohne explizites Unlock zugegriffen werden. Samsung beschreibt Knox Vault als physische Schicht, die sensible Daten in eigener sicherer Hardware isoliert; kein Sicherheitssystem ist absolut.'
+            a: 'Dafür ist er ausgelegt. Knox Vault ist ein separater Hardware-Prozessor, isoliert vom Haupt-OS. Samsung beschreibt Knox Vault als physische Schicht, die sensible Daten in eigener sicherer Hardware isoliert; kein Sicherheitssystem ist absolut.'
           },
           {
             q: 'Kann ich Galaxy AI Cloud-Funktionen komplett deaktivieren?',
@@ -1016,7 +1016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
-      'headline': 'Galaxy S26 Lokale KI Leitfaden: Galaxy AI & NPU erklär (2026)',
+      'headline': 'Galaxy S26 Lokale KI Leitfaden: Galaxy AI & NPU erklärt (2026)',
       'description': 'Galaxy S26 Lokale KI erklärt: Was die Samsung Personal Data Engine leistet, welche Galaxy-AI-Funktionen die Cloud brauchen und wie Sie lokale LLMs ausführen.',
       'image': 'https://www.promptquorum.com/og-images/galaxy-s26-local-ai-on-device-2026.png',
       'datePublished': '2026-06-15',
@@ -1245,18 +1245,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'run-own-llm',
         title: 'Exécuter Vos Propres LLM sur le Galaxy S26',
         image: '/images/galaxy-s26-7b-model-throughput-en.svg',
-        imageCaption: 'Vitesse de décodage d\'un modèle 7B par quantification sur Galaxy S26 (LPDDR5X ~85 GB/s) : FP16 (~14 GB) plafonne à 6 tokens/sec, Q4 4-bit (~3,5 GB) atteint 24 tokens/sec en théorie, 8–15 tokens/sec en pratique.',
+        imageCaption: 'Vitesse de décodage d\'un modèle 7B par quantification sur Galaxy S26 (LPDDR5X ~85 GB/s) : FP16 (~14 GB) plafonne à 6 tokens/sec, Q4 4-bit (~3,5 GB) atteint 24 tokens/sec en théorie, moins en pratique (8–15 tokens/sec est une estimation grossière non vérifiée).',
         content: [
           'La bande passante mémoire du Galaxy S26 est le facteur limitant. LPDDR5X à ~85 GB/s signifie génération de tokens (la "phase de décodage" de l\'inférence LLM) plafonne à environ memory_bandwidth / model_size_in_bytes tokens par seconde.',
           'Mathématiques: Un modèle 7B paramètres en FP16 (floats 16-bit) pèse ~14 GB. À ~85 GB/s ÷ 14 GB ≈ 6 tokens/sec maximum théorique. Mais la quantification change cela drastiquement.',
-          'Quantifiée à Q4 (4-bit, 2 paramètres par byte stockés), le même modèle 7B rétrécit à ~3,5 GB. Le débit s\'adapte: ~85 GB/s ÷ 3,5 GB ≈ 24 tokens/sec max théorique. Le monde réel est inférieur en raison de surcharge calcul, mais réalistes cibles sont 8–15 tokens/sec sur Galaxy S26 pour 7B quantifié.',
+          'Quantifiée à Q4 (4-bit, 2 paramètres par byte stockés), le même modèle 7B rétrécit à ~3,5 GB. Le débit s\'adapte: ~85 GB/s ÷ 3,5 GB ≈ 24 tokens/sec max théorique. Le monde réel est inférieur en raison de surcharge calcul; une estimation grossière, non vérifiée, pour un 7B quantifié sur Galaxy S26 est de 8–15 tokens/sec.',
           'Meilleurs outils: MLC Chat (multi-plateforme, modèles communautaires), Google AI Edge Gallery et Ollama dans Termux. Tous supportent les modèles quantifiés. Débutez avec un modèle 3B–8B (Qwen3 4B, Gemma 3 4B, Llama 3.2 3B, Phi-4-mini) en Q4 ou Q5; un modèle 7B–8B tient dans 12 Go de RAM mais laisse moins de place à Android lui-même.'
         ],
         items: [
           'Utiliser quantification Q4 (4-bit) pour modèles 7B; Q3 (3-bit) s\'ajuste plus grandes mais perte qualité',
           'Éviter modèles FP16 précision-complète; trop volumineux pour débit pratique',
           'Meilleurs modèles open-weight pour mobile: Qwen3 4B, Gemma 3 4B, Llama 3.2 3B, Phi-4-mini',
-          'Vitesse attendue: 8–15 tokens/sec pour 7B Q4; un 7B FP16 non quantifié (~14 GB) ne tient pas dans 12 GB de RAM',
+          'Estimation grossière, non mesurée : 8–15 tokens/sec pour 7B Q4; un 7B FP16 non quantifié (~14 GB) ne tient pas dans 12 GB de RAM',
           'Utiliser MLC Chat, Google AI Edge Gallery ou Ollama dans Termux; vérifiez le support NPU de chaque app, beaucoup tournent sur CPU/GPU seulement',
           'Tester hors ligne: si Ollama cache le modèle, l\'inférence fonctionne entièrement sans internet'
         ]
@@ -1265,14 +1265,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Confidentialité Galaxy S26: Quelles Données Quittent Votre Appareil?',
         content: [
-          'Knox Vault est le module de sécurité matériel de Samsung: un processeur séparé isolé du CPU principal et Android OS. Les données sensibles — méthodes paiement, empreintes, dossiers santé, mots de passe — vivent dans Knox Vault et ne sont jamais exposées aux apps ou serveurs Samsung sans action utilisateur explicite.',
+          'Knox Vault est le module de sécurité matériel de Samsung: un processeur séparé isolé du CPU principal et Android OS. Samsung décrit Knox Vault comme un stockage sécurisé isolé pour des données sensibles telles que les identifiants et la biométrie ; aucun système de sécurité n\'est absolu.',
           'Personal Data Engine (PDE) apprend localement: les modèles machine learning on-device s\'entraînent sur vos motifs usage, calendrier, messages, photos, et contacts. Samsung indique que le PDE fonctionne sur l\'appareil. Vous contrôlez la limite avec le toggle "Traiter les données uniquement sur l\'appareil" dans paramètres Galaxy AI.',
           'Les fonctionnalités cloud exigent une connexion réseau: Creative Studio exige une connexion à un compte Samsung, et Circle to Search exige internet. Chaque fonctionnalité a sa propre politique de confidentialité; lisez-les avant usage.',
           'Confidentialité multi-appareil: Knox Matrix synchronise paramètres sécurité et données chiffrées entre appareils Galaxy en utilisant chiffrement end-to-end. Samsung décrit Knox Enhanced Encrypted Protection (KEEP) comme le chiffrement des données de chaque app.',
           'Vérifiez plutôt que de supposer: Samsung ne publie pas de carte par fonction de ce qui s\'exécute localement; contrôlez donc le réglage "Traiter les données uniquement sur l\'appareil" et l\'avis de confidentialité de chaque fonction sur votre téléphone.'
         ],
         items: [
-          'Knox Vault = stockage isolé matériel pour secrets; processeur séparé, OS séparé, jamais synced cloud',
+          'Knox Vault = selon Samsung, un stockage matériel isolé pour les secrets',
           'PDE = moteur d\'apprentissage local ; sur l\'appareil selon Samsung',
           'Toggle "Traiter données uniquement appareil" = bloque tous retours cloud pour fonctionnalités supportées',
           'Creative Studio = dépendant cloud; désactiver prévient transmission données génération images',
@@ -1306,7 +1306,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Puis-je exécuter un grand modèle de langage sur Galaxy S26?',
-            a: 'Oui, mais avec des limites. La bande passante LPDDR5X (~85 GB/s) plafonne le débit de décodage. Un modèle 7B quantifié à Q4 atteint ~24 tokens/sec maximum théorique (~8–15 réaliste). Utilisez MLC Chat, Google AI Edge Gallery ou Ollama dans Termux. Les modèles plus grands (13B, 70B) sont impractiques en raison de contraintes mémoire et bande passante.'
+            a: 'Oui, mais avec des limites. La bande passante LPDDR5X (~85 GB/s) plafonne le débit de décodage. Un modèle 7B quantifié à Q4 atteint ~24 tokens/sec maximum théorique (moins en pratique ; 8–15 est une estimation non vérifiée). Utilisez MLC Chat, Google AI Edge Gallery ou Ollama dans Termux. Les modèles plus grands (13B, 70B) sont impractiques en raison de contraintes mémoire et bande passante.'
           },
           {
             q: 'Galaxy AI fonctionne-t-il hors ligne?',
@@ -1322,7 +1322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Knox Vault protège-t-il mes données de Samsung?',
-            a: 'Oui. Knox Vault est un processeur matériel séparé, isolé du OS principal. Les données sensibles (biométrie, info paiement, santé) stockées dans Knox Vault ne peuvent être accédées par apps Android ou logiciel Samsung sans déverrouillage explicite. Samsung décrit Knox Vault comme une couche physique qui isole les données sensibles dans son propre matériel sécurisé; aucun système de sécurité n\'est absolu.'
+            a: 'Il est conçu pour cela. Knox Vault est un processeur matériel séparé, isolé du OS principal. Samsung décrit Knox Vault comme une couche physique qui isole les données sensibles dans son propre matériel sécurisé; aucun système de sécurité n\'est absolu.'
           },
           {
             q: 'Puis-je désactiver complètement les fonctionnalités cloud Galaxy AI?',
@@ -1519,18 +1519,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'run-own-llm',
         title: 'Ejecutar tu Propio LLM en el Galaxy S26',
         image: '/images/galaxy-s26-7b-model-throughput-en.svg',
-        imageCaption: 'Velocidad de decodificación de un modelo 7B en el Galaxy S26 según cuantificación en LPDDR5X ~85 GB/s: FP16 (~14 GB) se limita a 6 tokens/seg, Q4 4-bit (~3,5 GB) alcanza un techo teórico de 24 tokens/seg, con 8-15 tokens/seg realistas en la práctica.',
+        imageCaption: 'Velocidad de decodificación de un modelo 7B en el Galaxy S26 según cuantificación en LPDDR5X ~85 GB/s: FP16 (~14 GB) se limita a 6 tokens/seg, Q4 4-bit (~3,5 GB) alcanza un techo teórico de 24 tokens/seg, menos en la práctica (8-15 tokens/seg es una estimación aproximada sin verificar).',
         content: [
           'El ancho de banda de memoria del Galaxy S26 es el factor limitante. LPDDR5X a ~85 GB/s significa que la generación de tokens (la "fase de decodificación" de la inferencia LLM) se limita aproximadamente a ancho_de_banda_de_memoria / tamaño_del_modelo_en_bytes tokens por segundo.',
           'Matemática: un modelo de 7B parámetros en FP16 (floats de 16-bit) pesa ~14 GB. A ~85 GB/s ÷ 14 GB ≈ 6 tokens/seg como máximo teórico. Pero la cuantificación cambia esto drásticamente.',
-          'Cuantificado a Q4 (4-bit, almacenando 2 parámetros por byte), el mismo modelo de 7B se reduce a ~3,5 GB. El rendimiento escala: ~85 GB/s ÷ 3,5 GB ≈ 24 tokens/seg como máximo teórico. En el mundo real es menor por la sobrecarga de cómputo, pero los objetivos realistas son 8-15 tokens/seg en el Galaxy S26 para un modelo 7B cuantificado.',
+          'Cuantificado a Q4 (4-bit, almacenando 2 parámetros por byte), el mismo modelo de 7B se reduce a ~3,5 GB. El rendimiento escala: ~85 GB/s ÷ 3,5 GB ≈ 24 tokens/seg como máximo teórico. En el mundo real es menor por la sobrecarga de cómputo; una estimación aproximada y sin verificar para un 7B cuantificado en el Galaxy S26 es de 8-15 tokens/seg.',
           'Mejores herramientas: MLC Chat (multiplataforma, modelos de la comunidad), Google AI Edge Gallery y Ollama dentro de Termux. Todas soportan modelos cuantificados. Empieza con un modelo de 3B-8B (Qwen3 4B, Gemma 3 4B, Llama 3.2 3B, Phi-4-mini) en Q4 o Q5; un modelo de 7B-8B cabe en 12 GB de RAM, pero deja menos margen para Android.'
         ],
         items: [
           'Usa cuantificación Q4 (4-bit) para modelos 7B; Q3 (3-bit) cabe en modelos más grandes pero pierde calidad',
           'Evita los modelos de precisión completa FP16; son demasiado grandes para un rendimiento práctico',
           'Mejores modelos de peso abierto para móvil: Qwen3 4B, Gemma 3 4B, Llama 3.2 3B, Phi-4-mini',
-          'Velocidad esperada: 8-15 tokens/seg para 7B Q4; un 7B FP16 sin cuantificar (~14 GB) no cabe en 12 GB de RAM',
+          'Estimación aproximada, no medida: 8-15 tokens/seg para 7B Q4; un 7B FP16 sin cuantificar (~14 GB) no cabe en 12 GB de RAM',
           'Usa MLC Chat, Google AI Edge Gallery u Ollama en Termux; comprueba en cada app si soporta NPU, ya que muchas usan solo CPU/GPU',
           'Prueba sin conexión: si Ollama cachea el modelo, la inferencia funciona completamente sin internet'
         ]
@@ -1539,14 +1539,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidad en el Galaxy S26: ¿Qué Sale de tu Dispositivo?',
         content: [
-          'Knox Vault es el módulo de seguridad por hardware de Samsung: un procesador separado aislado de la CPU principal y del sistema operativo Android. Los datos sensibles — métodos de pago, huellas dactilares, historial médico, contraseñas — viven en Knox Vault y nunca se exponen a las apps ni a los servidores de Samsung sin una acción explícita del usuario.',
+          'Knox Vault es el módulo de seguridad por hardware de Samsung: un procesador separado aislado de la CPU principal y del sistema operativo Android. Samsung describe Knox Vault como un almacenamiento seguro aislado para datos sensibles como credenciales y biometría; ningún sistema de seguridad es absoluto.',
           'El Personal Data Engine (PDE) aprende localmente: los modelos de machine learning en el dispositivo se entrenan con tus patrones de uso, calendario, mensajes, fotos y contactos. Samsung afirma que el PDE funciona en el dispositivo. Controlas el límite con el toggle "Procesar datos solo en el dispositivo" en los ajustes de Galaxy AI.',
           'Las funciones cloud necesitan conexión de red: Creative Studio requiere iniciar sesión con cuenta Samsung y Circle to Search requiere internet. Cada función tiene su propia política de privacidad; revísala antes de usarla.',
           'Privacidad entre dispositivos: Knox Matrix sincroniza los ajustes de seguridad y los datos cifrados entre tus dispositivos Galaxy usando cifrado de extremo a extremo. Samsung describe Knox Enhanced Encrypted Protection (KEEP) como el cifrado de los datos de cada app.',
           'Verifica en lugar de suponer: Samsung no publica un mapa por función de lo que se ejecuta localmente, así que revisa el ajuste "Procesar datos solo en el dispositivo" y el aviso de privacidad de cada función en tu teléfono.'
         ],
         items: [
-          'Knox Vault = enclave aislado por hardware para secretos; procesador separado, SO separado, nunca sincronizado a la nube',
+          'Knox Vault = según Samsung, un almacén de hardware aislado para secretos',
           'PDE = motor de aprendizaje que Samsung describe como local (en el dispositivo)',
           'Toggle "Procesar datos solo en el dispositivo" = bloquea todo el fallback en cloud para funciones compatibles',
           'Creative Studio = depende de la nube; desactivarlo evita la transmisión de datos de generación de imágenes',
@@ -1563,11 +1563,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 { q: '¿Es seguro usar IA en el Galaxy S26?', a: 'Más seguro cuando el procesamiento se queda en el teléfono, pero no de forma uniforme. Creative Studio necesita conexión de red e inicio de sesión con cuenta Samsung, y Circle to Search necesita internet, así que esas funciones envían datos fuera del dispositivo. El ajuste "Procesar datos solo en el dispositivo" limita Galaxy AI al procesamiento local; las guías de versiones anteriores de One UI lo describen como un ajuste que activas tú mismo y señalan que las ediciones de fotos en la nube dejan de funcionar. Su ubicación en el menú varía según el firmware, así que confírmalo en tu teléfono y lee el aviso de privacidad de Samsung.' },
 { q: '¿Basta el Galaxy S26 base para la IA en el dispositivo o necesito el Ultra?', a: 'Para las funciones de Galaxy AI basta el S26 base: Samsung ofrece la misma suite Galaxy AI en los tres modelos. Para ejecutar tus propios modelos, lo que más importa es la RAM: el S26 y el S26+ tienen 12 GB, el Ultra 12 GB o 16 GB. Un teléfono de 12 GB maneja modelos de 3B-8B en Q4; elige el Ultra de 16 GB solo para modelos mayores. Las pruebas independientes de IA muestran al Exynos 2600 y al Snapdragon 8 Elite Gen 5 más o menos igualados.' },
 { q: '¿Cuál es la diferencia entre el Exynos 2600 y el Snapdragon 8 Elite Gen 5?', a: 'Samsung afirma que el Exynos 2600 (2nm, Samsung Foundry) es +113% más rápido en IA que el Exynos 2500. El Snapdragon 8 Elite Gen 5 for Galaxy da al S26 Ultra +39% de NPU sobre el S25 Ultra (cifra de Samsung). En los resultados de MLPerf Mobile, el Exynos gana en clasificación, detección y lenguaje, y el Snapdragon gana en segmentación, superresolución y Stable Diffusion, así que ninguno es un ganador claro para la IA local.' },
-          { q: '¿Puedo ejecutar un modelo de lenguaje grande en el Galaxy S26?', a: 'Sí, pero con límites. El ancho de banda LPDDR5X (~85 GB/s) limita el rendimiento de decodificación. Un modelo 7B cuantificado a Q4 alcanza ~24 tokens/seg como máximo teórico (~8-15 realistas). Usa MLC Chat, Google AI Edge Gallery u Ollama en Termux. Los modelos más grandes (13B, 70B) son poco prácticos por las limitaciones de memoria y ancho de banda.' },
+          { q: '¿Puedo ejecutar un modelo de lenguaje grande en el Galaxy S26?', a: 'Sí, pero con límites. El ancho de banda LPDDR5X (~85 GB/s) limita el rendimiento de decodificación. Un modelo 7B cuantificado a Q4 alcanza ~24 tokens/seg como máximo teórico (menos en la práctica; 8-15 es una estimación sin verificar). Usa MLC Chat, Google AI Edge Gallery u Ollama en Termux. Los modelos más grandes (13B, 70B) son poco prácticos por las limitaciones de memoria y ancho de banda.' },
           { q: '¿Galaxy AI funciona sin conexión?', a: 'Parcialmente. Los LLM locales que ejecutas tú mismo (por ejemplo Ollama en Termux) funcionan completamente sin conexión una vez descargado el modelo. Creative Studio, los agentes Gemini y Circle to Search requieren internet. Samsung no indica dónde se ejecutan Filtrado de Llamadas, Now Nudge, Now Brief y Detección de Fraude; pruébalos en modo avión. Activa "Procesar datos solo en el dispositivo" para asegurarte de que las funciones compatibles no intenten el fallback en cloud.' },
           { q: '¿Qué es EdgeFusion y llega al Galaxy S26?', a: 'EdgeFusion es la versión optimizada de Stable Diffusion de Nota AI para NPU móviles, que genera imágenes de 512×512 en menos de 1 segundo en el Exynos 2600. Samsung se asoció oficialmente con Nota AI, pero "EdgeFusion" nunca se nombró en los materiales oficiales de Galaxy Unpacked. Creative Studio (la app de generación de imágenes que realmente se distribuye) requiere red + cuenta Samsung, así que el estado exacto de EdgeFusion en el lanzamiento no está claro.' },
           { q: '¿Qué datos recopila Samsung mediante Galaxy AI?', a: 'Samsung afirma que el Personal Data Engine funciona en el dispositivo. Las funciones cloud como Creative Studio (requiere red y cuenta Samsung) y Circle to Search (requiere internet) sí envían datos. Cuando activas funciones cloud — Creative Studio, agentes Gemini — se envían datos a Samsung (para Galaxy AI) o a Google (para Gemini). Desactiva estas funciones para evitar la transmisión. Revisa Ajustes > Privacidad > Galaxy AI para ver un desglose de qué está activado.' },
-          { q: '¿Knox Vault protege mis datos incluso de Samsung?', a: 'Sí. Knox Vault es un procesador de hardware separado, aislado del sistema operativo principal. Los datos sensibles (biometría, información de pago, historial médico) almacenados en Knox Vault no pueden ser accedidos por apps de Android ni por el software de Samsung sin un desbloqueo explícito. Samsung describe Knox Vault como una capa física que aísla los datos sensibles en su propio hardware seguro; ningún sistema de seguridad es absoluto.' },
+          { q: '¿Knox Vault protege mis datos incluso de Samsung?', a: 'Está diseñado para ello. Knox Vault es un procesador de hardware separado, aislado del sistema operativo principal. Samsung describe Knox Vault como una capa física que aísla los datos sensibles en su propio hardware seguro; ningún sistema de seguridad es absoluto.' },
           { q: '¿Puedo desactivar por completo las funciones cloud de Galaxy AI?', a: 'Sí. Desactiva funciones individuales en Ajustes > Galaxy AI. Puedes alternar Creative Studio, los agentes Gemini y Circle to Search de forma independiente. Activa "Procesar datos solo en el dispositivo" para bloquear el fallback en cloud en las funciones compatibles. Samsung no indica qué funciones siguen activas; compruébalo en tu teléfono.' },
           { q: '¿Es el Galaxy S26 mejor que el iPhone para ejecutar IA local?', a: 'Para ejecutar tus propios LLM cuantificados, sí. Android soporta más herramientas de modelos de peso abierto (MLC Chat, Google AI Edge Gallery, Ollama en Termux). Pero la filosofía on-device-first de Apple y su PCC criptográficamente auditable lo hacen más fuerte en privacidad si confías más en la infraestructura de Apple que en la de Samsung.' },
           { q: '¿Con qué frecuencia se actualizarán las funciones de Galaxy AI?', a: 'Las funciones de Galaxy AI se despliegan mediante actualizaciones de One UI (normalmente parches de seguridad mensuales + actualizaciones de funciones trimestrales). Samsung indica siete años de actualizaciones de seguridad para el Galaxy S26; consulta las páginas de soporte de Samsung para el compromiso de actualizaciones del SO.' }
@@ -1720,18 +1720,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'run-own-llm',
         title: 'Galaxy S26で独自のLLMを実行する',
         image: '/images/galaxy-s26-7b-model-throughput-en.svg',
-        imageCaption: 'LPDDR5X ~85 GB/sにおける量子化別Galaxy S26 7Bモデルのデコード速度：FP16（約14 GB）は6トークン/秒が上限、Q4 4ビット（約3.5 GB）は理論上の上限24トークン/秒に達し、実際には8-15トークン/秒が現実的。',
+        imageCaption: 'LPDDR5X ~85 GB/sにおける量子化別Galaxy S26 7Bモデルのデコード速度：FP16（約14 GB）は6トークン/秒が上限、Q4 4ビット（約3.5 GB）は理論上の上限24トークン/秒に達し、実際はこれより低くなります（8-15トークン/秒は未検証の大まかな推定）。',
         content: [
           'Galaxy S26のメモリ帯域幅が制限要因です。LPDDR5X ~85 GB/sでは、トークン生成（LLM推論の「デコードフェーズ」）はおよそメモリ帯域幅÷モデルサイズ（バイト）トークン/秒で頭打ちになります。',
           '計算：FP16（16ビット浮動小数点）の7Bパラメータモデルは約14 GBです。~85 GB/s ÷ 14 GB ≈ 理論上最大6トークン/秒です。しかし量子化がこれを劇的に変えます。',
-          'Q4（4ビット、1バイトあたり2パラメータを格納）で量子化すると、同じ7Bモデルは約3.5 GBに縮小します。スループットはスケールします：~85 GB/s ÷ 3.5 GB ≈ 理論上最大24トークン/秒。実際には計算オーバーヘッドのためこれより低くなりますが、Galaxy S26で量子化された7Bモデルの現実的な目標は8-15トークン/秒です。',
+          'Q4（4ビット、1バイトあたり2パラメータを格納）で量子化すると、同じ7Bモデルは約3.5 GBに縮小します。スループットはスケールします：~85 GB/s ÷ 3.5 GB ≈ 理論上最大24トークン/秒。実際には計算オーバーヘッドのためこれより低くなりますが、Galaxy S26で量子化された7Bモデルの大まかな推定は8-15トークン/秒で、検証した値ではありません。',
           '推奨ツール：MLC Chat（クロスプラットフォーム、コミュニティモデル）、Google AI Edge Gallery、Termux上で動かすOllama。いずれも量子化モデルをサポートします。Q4またはQ5量子化の3B〜8Bモデル（Qwen3 4B、Gemma 3 4B、Llama 3.2 3B、Phi-4-mini）から始めてください。7B〜8Bモデルは12 GB RAMに収まりますが、Android本体の余裕は少なくなります。'
         ],
         items: [
           '7BモデルにはQ4（4ビット）量子化を使用。Q3（3ビット）はより大きなモデルに対応できますが品質が低下します',
           'FP16フル精度モデルは避けてください。実用的なスループットには大きすぎます',
           'モバイル向けの最良のオープンウェイトモデル：Qwen3 4B、Gemma 3 4B、Llama 3.2 3B、Phi-4-mini',
-          '予想速度：7B Q4で8-15トークン/秒、非量子化7Bで3-5トークン/秒',
+          '大まかな推定（実測ではありません）：7B Q4で8-15トークン/秒、非量子化のFP16 7B（約14 GB）は12 GBのRAMに収まりません',
           'MLC Chat、Google AI Edge Gallery、またはTermux上のOllamaを使用してください。NPU対応はアプリごとに確認が必要で、多くはCPU/GPUのみで動作します',
           'オフラインでテスト：Ollamaがモデルをキャッシュしていれば、推論は完全にインターネットなしで動作します'
         ]
@@ -1740,14 +1740,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Galaxy S26のプライバシー：デバイスから出るものは？',
         content: [
-          'Knox Vaultは、Samsungのハードウェアセキュリティモジュールです：メインCPUとAndroid OSから隔離された独立したプロセッサです。決済情報、指紋、健康記録、パスワードなどの機密データはKnox Vault内に保存され、ユーザーの明示的な操作なしにアプリやSamsungのサーバーに公開されない設計です。',
+          'Knox Vaultは、Samsungのハードウェアセキュリティモジュールです：メインCPUとAndroid OSから隔離された独立したプロセッサです。Samsungは、Knox Vaultを認証情報や生体情報などの機密データ向けの隔離されたセキュアストレージと説明していますが、絶対的に安全なセキュリティシステムはありません。',
           'Personal Data Engine（PDE）はローカルで学習します：オンデバイスの機械学習モデルが、利用パターン、カレンダー、メッセージ、写真、連絡先を学習します。Samsungはこれをオンデバイスと説明しています。Galaxy AI設定内の「デバイスのみでデータを処理」トグルで境界を制御できます。',
           'クラウド機能にはネットワーク接続が必要です：Creative StudioにはSamsungアカウントでのログインが、Circle to Searchにはインターネットが必要です。各機能には独自のプライバシーポリシーがあるため、利用前に確認してください。',
           'デバイス間のプライバシー：Knox Matrixはエンドツーエンド暗号化を使用して、Galaxyデバイス間でセキュリティ設定と暗号化データを同期します。SamsungはKnox Enhanced Encrypted Protection（KEEP）がアプリごとのデータを暗号化すると説明しています。',
           '想定せずに確認を：Samsungはローカルで動作する機能の一覧を機能ごとには公表していないため、端末の「デバイスのみでデータを処理」設定と各機能のプライバシー通知を確認してください。'
         ],
         items: [
-          'Knox Vault = 機密情報のためのハードウェア隔離エンクレーブ。独立したプロセッサ、独立したOS、クラウドとは決して同期されない',
+          'Knox Vault = Samsungの説明では、機密情報のためのハードウェア隔離ストレージ',
           'PDE = ローカル学習エンジン。データをアップロードせずにあなたのデータから学習',
           '「デバイスのみでデータを処理」トグル = 対応機能のすべてのクラウドフォールバックをブロック',
           'Creative Studio = クラウド依存。無効にすると画像生成データの送信を防止',
@@ -1764,11 +1764,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'Galaxy S26でAIを使うのは安全ですか？', a: '処理が端末内に留まる場合はより安全ですが、一律ではありません。Creative StudioにはネットワークとSamsungアカウントのログインが、Circle to Searchにはインターネットが必要で、これらはデータを端末外に送信します。「デバイスのみでデータを処理」設定はGalaxy AIをローカル処理に制限します。以前のOne UI向けのガイドでは、自分でオンにする設定であり、有効にするとクラウドベースの写真編集が使えなくなると説明されています。メニューの場所はファームウェアにより異なるため、端末で確認し、Samsungのプライバシー通知をお読みください。' },
           { q: '標準のGalaxy S26でオンデバイスAIには十分ですか、それともUltraが必要ですか？', a: 'Galaxy AI機能であれば標準のS26で十分です。Samsungは3機種に同じGalaxy AIスイートを提供しています。独自のモデルを動かす場合はRAMが最も重要で、S26とS26+は12 GB、Ultraは12 GBまたは16 GBです。12 GBの端末でも3B〜8BのQ4モデルは動作し、より大きなモデルを使う場合のみ16 GBのUltraを選んでください。独立したAIベンチマークでは、Exynos 2600とSnapdragon 8 Elite Gen 5はほぼ互角です。' },
           { q: 'Exynos 2600とSnapdragon 8 Elite Gen 5の違いは何ですか？', a: 'Exynos 2600（2nm、Samsung Foundry）は、SamsungによるとExynos 2500よりAI性能が+113%高速です。Snapdragon 8 Elite Gen 5 for Galaxyは、S26 UltraにS25 Ultra比でNPU +39%をもたらします（Samsungの数値）。MLPerf Mobileの結果では、Exynosが分類・検出・言語テストで、Snapdragonがセグメンテーション・超解像・Stable Diffusionで優位であり、ローカルAIで明確な勝者はありません。' },
-          { q: 'Galaxy S26で大規模言語モデルを実行できますか？', a: 'はい、ただし制限があります。LPDDR5X帯域幅（~85 GB/s）がデコードスループットの上限となります。Q4で量子化された7Bモデルは理論上最大約24トークン/秒（現実的には約8-15トークン/秒）に達します。MLC Chat、Google AI Edge Gallery、またはTermux上のOllamaを使用してください。13Bや70Bなどの大規模モデルは、メモリと帯域幅の制約により実用的ではありません。' },
+          { q: 'Galaxy S26で大規模言語モデルを実行できますか？', a: 'はい、ただし制限があります。LPDDR5X帯域幅（~85 GB/s）がデコードスループットの上限となります。Q4で量子化された7Bモデルは理論上最大約24トークン/秒（実際はより低く、約8-15トークン/秒は未検証の推定）に達します。MLC Chat、Google AI Edge Gallery、またはTermux上のOllamaを使用してください。13Bや70Bなどの大規模モデルは、メモリと帯域幅の制約により実用的ではありません。' },
           { q: 'Galaxy AIはオフラインで動作しますか？', a: '部分的に動作します。自分で実行するオンデバイスLLM（例：TermuxのOllama）は、モデルをダウンロードした後は完全にオフラインで動作します。Creative Studio、Geminiエージェント、Circle to Searchはインターネットを必要とします。Samsungは通話フィルタリング、Now Nudge、Now Brief、詐欺検出の処理場所を明示していないため、機内モードで試してください。対応機能がクラウドフォールバックを試みないようにするには、「デバイスのみでデータを処理」を有効にしてください。' },
           { q: 'EdgeFusionとは何ですか？Galaxy S26に搭載されていますか？', a: 'EdgeFusionは、モバイルNPU向けに最適化されたNota AIのStable Diffusionで、Exynos 2600上で512×512画像を1秒未満で生成します。Samsungは公式にNota AIと提携していますが、「EdgeFusion」という名称は公式のGalaxy Unpacked資料で一度も使用されていません。実際に出荷されている画像生成アプリCreative Studioはネットワークとサムスンアカウントを必要とするため、発売時点でのEdgeFusionの正確な状況は不明です。' },
           { q: 'Samsungは Galaxy AIを通じてどのようなデータを収集しますか？', a: 'SamsungはPersonal Data Engineがオンデバイスであると説明しています。Creative Studio（ネットワークとSamsungアカウントが必要）やCircle to Search（インターネットが必要）などのクラウド機能はデータを送信します。クラウド機能（Creative Studio、Geminiエージェント）を有効にすると、データはSamsung（Galaxy AI用）またはGoogle（Gemini用）に送信されます。送信を防ぐにはこれらの機能を無効にしてください。有効になっている内容の内訳は設定 > プライバシー > Galaxy AIで確認できます。' },
-          { q: 'Knox VaultはSamsungからもデータを保護しますか？', a: 'はい。Knox Vaultは、メインOSから隔離された独立したハードウェアプロセッサです。Knox Vaultに保存された機密データ（生体認証、決済情報、健康情報）は、明示的な解除なしにAndroidアプリやSamsungのソフトウェアからアクセスできません。SamsungはKnox Vaultを、機密データを専用のセキュアハードウェア内に隔離する物理レイヤーと説明していますが、絶対的に安全なセキュリティシステムはありません。' },
+          { q: 'Knox VaultはSamsungからもデータを保護しますか？', a: 'そのように設計されています。Knox Vaultは、メインOSから隔離された独立したハードウェアプロセッサです。SamsungはKnox Vaultを、機密データを専用のセキュアハードウェア内に隔離する物理レイヤーと説明していますが、絶対的に安全なセキュリティシステムはありません。' },
           { q: 'Galaxy AIのクラウド機能を完全に無効にできますか？', a: 'はい。設定 > Galaxy AIで個別の機能を無効にできます。Creative Studio、Geminiエージェント、Circle to Searchをそれぞれ独立して切り替えられます。「デバイスのみでデータを処理」を有効にすると、対応機能のクラウドフォールバックをブロックできます。どの機能が引き続き動作するかはSamsungが明示していないため、端末で確認してください。' },
           { q: 'ローカルAIの実行にはGalaxy S26はiPhoneより優れていますか？', a: '独自の量子化LLMを実行する場合はイエスです。Androidはより多くのオープンウェイトモデルツール（MLC Chat、Google AI Edge Gallery、Termux上のOllama）をサポートします。ただし、AppleのオンデバイスファーストのフィロソフィーとPCCの暗号学的監査可能性は、SamsungよりもAppleのインフラを信頼する場合にはプライバシー面でより強力です。' },
           { q: 'Galaxy AIの機能はどのくらいの頻度で更新されますか？', a: 'Galaxy AIの機能はOne UIアップデート（通常は月次のセキュリティパッチと四半期ごとの機能アップデート）を通じて展開されます。SamsungはGalaxy S26に7年間のセキュリティアップデートを提供するとしています。OSアップデートの保証期間はSamsungのサポートページで確認してください。' }
@@ -1921,18 +1921,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'run-own-llm',
         title: '在Galaxy S26上运行你自己的LLM',
         image: '/images/galaxy-s26-7b-model-throughput-en.svg',
-        imageCaption: '在LPDDR5X ~85 GB/s下，Galaxy S26按量化方式划分的7B模型解码速度：FP16（约14 GB）上限为6 tokens/秒，Q4 4位（约3.5 GB）理论上限达到24 tokens/秒，实际中8-15 tokens/秒较为现实。',
+        imageCaption: '在LPDDR5X ~85 GB/s下，Galaxy S26按量化方式划分的7B模型解码速度：FP16（约14 GB）上限为6 tokens/秒，Q4 4位（约3.5 GB）理论上限达到24 tokens/秒，实际速度更低（8-15 tokens/秒为未经验证的粗略估计）。',
         content: [
           'Galaxy S26的内存带宽是限制因素。LPDDR5X为~85 GB/s，意味着token生成（LLM推理的"解码阶段"）的速度大致以内存带宽÷模型字节大小（tokens/秒）为上限。',
           '计算方式：一个7B参数模型在FP16（16位浮点数）下约为14 GB。~85 GB/s ÷ 14 GB ≈ 理论最大值6 tokens/秒。但量化会极大改变这一情况。',
-          '经Q4（4位，每字节存储2个参数）量化后，同一个7B模型缩小到约3.5 GB。吞吐量随之提升：~85 GB/s ÷ 3.5 GB ≈ 理论最大值24 tokens/秒。由于计算开销，实际数值会更低，但在Galaxy S26上，量化后的7B模型的现实目标是8-15 tokens/秒。',
+          '经Q4（4位，每字节存储2个参数）量化后，同一个7B模型缩小到约3.5 GB。吞吐量随之提升：~85 GB/s ÷ 3.5 GB ≈ 理论最大值24 tokens/秒。由于计算开销，实际数值会更低，但在Galaxy S26上，量化后的7B模型的粗略估计为8-15 tokens/秒，未经验证。',
           '最佳工具：MLC Chat（跨平台，社区模型）、Google AI Edge Gallery和Termux中的Ollama。它们都支持量化模型。建议从3B–8B模型（Qwen3 4B、Gemma 3 4B、Llama 3.2 3B、Phi-4-mini）以Q4或Q5量化开始；7B–8B模型可装入12 GB内存，但会给Android本身留下较少空间。'
         ],
         items: [
           '7B模型使用Q4（4位）量化；Q3（3位）可容纳更大模型但会损失质量',
           '避免使用FP16全精度模型；对实际吞吐量而言体积过大',
           '移动端最佳开源模型：Qwen3 4B、Gemma 3 4B、Llama 3.2 3B、Phi-4-mini',
-          '预期速度：7B Q4约为8-15 tokens/秒；未量化的FP16 7B（约14 GB）无法装入12 GB内存',
+          '粗略估计（非实测）：7B Q4约为8-15 tokens/秒；未量化的FP16 7B（约14 GB）无法装入12 GB内存',
           '使用MLC Chat、Google AI Edge Gallery或Termux中的Ollama；请逐个应用确认是否支持NPU，因为许多应用只在CPU/GPU上运行',
           '离线测试：如果Ollama缓存了模型，推理可以完全在无网络的情况下运行'
         ]
@@ -1948,7 +1948,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '核实而不是假设：三星没有公布每项功能在本地运行的明细。因此请在你的手机上检查"仅在设备上处理数据"设置以及各项功能的隐私声明。'
         ],
         items: [
-          'Knox Vault = 用于机密信息的硬件隔离区；独立处理器、独立系统，不同步到云端',
+          'Knox Vault = 按三星的说明，是用于机密信息的硬件隔离存储',
           'PDE = 三星称其在设备上运行的学习引擎',
           '"仅在设备上处理数据"开关 = 阻止支持功能的云端回退',
           'Creative Studio = 依赖云端；禁用它可阻止图像生成数据的传输',
@@ -1965,11 +1965,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 { q: '在Galaxy S26上使用AI安全吗？', a: '处理留在手机上时更安全，但并非处处如此。Creative Studio需要网络连接和三星账户登录，Circle to Search需要联网；这两者会让数据离开设备。"仅在设备上处理数据"设置将Galaxy AI限制为本地处理；针对早期One UI版本的指南称这是需要你自己开启的设置，并称开启后云端照片编辑将无法使用。菜单位置因固件而异，请在你的手机上确认，并阅读三星的隐私声明。' },
 { q: '基础版Galaxy S26够用于设备端AI，还是需要Ultra？', a: '对于Galaxy AI功能，基础版S26就够了：三星为三款机型提供同一套Galaxy AI功能。运行自己的模型时，关键是内存：S26和S26+为12 GB，Ultra为12 GB或16 GB。12 GB的手机可运行Q4量化的3B–8B模型；16 GB的Ultra只有在需要更大模型时才值得。独立AI测试显示Exynos 2600与Snapdragon 8 Elite Gen 5大致持平。' },
           { q: 'Exynos 2600和Snapdragon 8 Elite Gen 5有什么区别？', a: '三星称Exynos 2600（2nm，三星代工）的AI性能比Exynos 2500提升+113%。用于S26 Ultra的Snapdragon 8 Elite Gen 5 for Galaxy，据三星称NPU比S25 Ultra提升+39%。在MLPerf Mobile结果中，Exynos赢得分类、检测和语言测试，Snapdragon赢得分割、超分辨率和Stable Diffusion测试；因此没有哪款是本地AI的明确赢家。' },
-          { q: '我能在Galaxy S26上运行大语言模型吗？', a: '可以，但有限制。LPDDR5X带宽（~85 GB/s）限制了解码吞吐量。经Q4量化的7B模型理论最大速度约为24 tokens/秒（实际约8-15 tokens/秒）。使用MLC Chat、Google AI Edge Gallery或Termux中的Ollama。更大的模型（13B、70B）由于内存和带宽限制并不实用。' },
+          { q: '我能在Galaxy S26上运行大语言模型吗？', a: '可以，但有限制。LPDDR5X带宽（~85 GB/s）限制了解码吞吐量。经Q4量化的7B模型理论最大速度约为24 tokens/秒（实际更低；8-15为未经验证的估计）。使用MLC Chat、Google AI Edge Gallery或Termux中的Ollama。更大的模型（13B、70B）由于内存和带宽限制并不实用。' },
           { q: 'Galaxy AI能离线使用吗？', a: '部分可以。你自己运行的本地LLM（例如通过Termux中的Ollama）可在下载模型后完全离线工作。Creative Studio、Gemini智能体和Circle to Search需要联网；三星没有说明通话过滤、Now Nudge、Now Brief和欺诈检测是否离线可用。启用"仅在设备上处理数据"旨在限制支持的功能使用云端回退。' },
           { q: '什么是EdgeFusion，Galaxy S26上有吗？', a: 'EdgeFusion是Nota AI针对移动NPU优化的Stable Diffusion，可在Exynos 2600上不到1秒生成512×512图像。三星官方与Nota AI合作，但官方Galaxy Unpacked资料中从未提及"EdgeFusion"这个名称。实际发布的图像生成应用Creative Studio需要网络和三星账户，因此EdgeFusion在发布时的确切状态尚不清楚。' },
           { q: '三星通过Galaxy AI收集了哪些数据？', a: '三星表示Personal Data Engine在设备上运行。Creative Studio（需要网络和三星账户）和Circle to Search（需要联网）等云端功能会发送数据。当你启用云端功能——Creative Studio、Gemini智能体——数据会被发送至三星（用于Galaxy AI）或Google（用于Gemini）。禁用这些功能可防止数据传输。前往设置 > 隐私 > Galaxy AI查看概览。' },
-          { q: 'Knox Vault能保护我的数据不被三星获取吗？', a: '可以。Knox Vault是与主系统隔离的独立硬件处理器。存储在Knox Vault中的敏感数据（生物识别、支付信息、健康信息）在没有明确解锁的情况下，无法被Android应用或三星软件访问。三星将Knox Vault描述为将敏感数据隔离在自有安全硬件中的物理层；没有任何安全系统是绝对的。' },
+          { q: 'Knox Vault能保护我的数据不被三星获取吗？', a: '它正是为此设计的。Knox Vault是与主系统隔离的独立硬件处理器。三星将Knox Vault描述为将敏感数据隔离在自有安全硬件中的物理层；没有任何安全系统是绝对的。' },
           { q: '我能完全禁用Galaxy AI的云端功能吗？', a: '可以。在设置 > Galaxy AI中禁用单个功能。你可以独立开关Creative Studio、Gemini智能体和Circle to Search。启用"仅在设备上处理数据"可阻止支持功能的云端回退。三星没有说明哪些功能会继续工作，请在你的手机上确认。' },
           { q: '在运行本地AI方面，Galaxy S26比iPhone更好吗？', a: '如果是运行你自己的量化LLM，答案是肯定的。Android支持更多开源模型工具（MLC Chat、Google AI Edge Gallery、Termux中的Ollama）。但如果你更信任苹果的基础设施而非三星，苹果的本地优先理念和可加密审计的PCC在隐私方面更具优势。' },
           { q: 'Galaxy AI功能多久更新一次？', a: 'Galaxy AI功能通过One UI更新推出（通常为月度安全补丁+季度功能更新）。三星为Galaxy S26承诺七年安全更新；操作系统更新的承诺请查看三星的支持页面。' }
@@ -2122,18 +2122,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'run-own-llm',
         title: 'Executando Seu Próprio LLM no Galaxy S26',
         image: '/images/galaxy-s26-7b-model-throughput-en.svg',
-        imageCaption: 'Velocidade de decodificação de um modelo 7B no Galaxy S26 por quantização em LPDDR5X ~85 GB/s: FP16 (~14 GB) limita-se a 6 tokens/seg, Q4 4-bit (~3,5 GB) atinge um teto teórico de 24 tokens/seg, com 8-15 tokens/seg realistas na prática.',
+        imageCaption: 'Velocidade de decodificação de um modelo 7B no Galaxy S26 por quantização em LPDDR5X ~85 GB/s: FP16 (~14 GB) limita-se a 6 tokens/seg, Q4 4-bit (~3,5 GB) atinge um teto teórico de 24 tokens/seg, menos na prática (8-15 tokens/seg é uma estimativa aproximada não verificada).',
         content: [
           'A banda de memória do Galaxy S26 é o fator limitante. LPDDR5X a ~85 GB/s significa que a geração de tokens (a "fase de decodificação" da inferência de LLM) tem um teto de aproximadamente banda_de_memória / tamanho_do_modelo_em_bytes tokens por segundo.',
           'Matemática: um modelo de 7B parâmetros em FP16 (floats de 16 bits) pesa ~14 GB. A ~85 GB/s ÷ 14 GB ≈ 6 tokens/seg como máximo teórico. Mas a quantização muda isso drasticamente.',
-          'Quantizado em Q4 (4-bit, armazenando 2 parâmetros por byte), o mesmo modelo 7B reduz para ~3,5 GB. O throughput escala: ~85 GB/s ÷ 3,5 GB ≈ 24 tokens/seg como máximo teórico. No mundo real é menor devido à sobrecarga computacional, mas as metas realistas são de 8-15 tokens/seg no Galaxy S26 para um modelo 7B quantizado.',
+          'Quantizado em Q4 (4-bit, armazenando 2 parâmetros por byte), o mesmo modelo 7B reduz para ~3,5 GB. O throughput escala: ~85 GB/s ÷ 3,5 GB ≈ 24 tokens/seg como máximo teórico. No mundo real é menor devido à sobrecarga computacional; uma estimativa aproximada e não verificada para um 7B quantizado no Galaxy S26 é de 8-15 tokens/seg.',
           'Melhores ferramentas: o MLC Chat (multiplataforma, modelos da comunidade), o Google AI Edge Gallery e o Ollama rodando dentro do Termux. Todos suportam modelos quantizados. Comece com um modelo de 3B a 8B (Qwen3 4B, Gemma 3 4B, Llama 3.2 3B, Phi-4-mini) em Q4 ou Q5; um modelo de 7B a 8B cabe em 12 GB de RAM, mas deixa menos espaço para o próprio Android.'
         ],
         items: [
           'Use quantização Q4 (4-bit) para modelos 7B; Q3 (3-bit) comporta modelos maiores, mas perde qualidade',
           'Evite modelos de precisão total FP16; eles são grandes demais para um throughput prático',
           'Melhores modelos open-weight para celular: Qwen3 4B, Gemma 3 4B, Llama 3.2 3B, Phi-4-mini',
-          'Velocidade esperada: 8-15 tokens/seg para 7B Q4; um 7B FP16 não quantizado (~14 GB) não cabe em 12 GB de RAM',
+          'Estimativa aproximada, não medida: 8-15 tokens/seg para 7B Q4; um 7B FP16 não quantizado (~14 GB) não cabe em 12 GB de RAM',
           'Use o MLC Chat, o Google AI Edge Gallery ou o Ollama no Termux; verifique em cada app o suporte a NPU, pois muitos rodam apenas em CPU/GPU',
           'Teste offline: se o Ollama fizer cache do modelo, a inferência funciona totalmente sem internet'
         ]
@@ -2142,14 +2142,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'Privacidade no Galaxy S26: O Que Sai do Seu Dispositivo?',
         content: [
-          'O Knox Vault é o módulo de segurança em hardware da Samsung: um processador separado, isolado da CPU principal e do sistema operacional Android. Dados sensíveis — métodos de pagamento, impressões digitais, registros de saúde, senhas — ficam no Knox Vault e nunca são expostos a apps ou aos servidores da Samsung sem ação explícita do usuário.',
+          'O Knox Vault é o módulo de segurança em hardware da Samsung: um processador separado, isolado da CPU principal e do sistema operacional Android. A Samsung descreve o Knox Vault como um armazenamento seguro isolado para dados sensíveis, como credenciais e biometria; nenhum sistema de segurança é absoluto.',
           'O Personal Data Engine (PDE) aprende localmente: modelos de machine learning no dispositivo treinam com seus padrões de uso, calendário, mensagens, fotos e contatos. A Samsung afirma que o PDE roda no dispositivo. Você controla esse limite com o toggle "Processar dados apenas no dispositivo" nas configurações do Galaxy AI.',
           'Recursos em nuvem exigem conexão de rede: o Creative Studio exige login em uma conta Samsung e o Circle to Search exige internet. Cada recurso tem sua própria política de privacidade; leia-as antes de usar.',
           'Privacidade entre dispositivos: o Knox Matrix sincroniza configurações de segurança e dados criptografados entre seus dispositivos Galaxy usando criptografia de ponta a ponta. A Samsung descreve o Knox Enhanced Encrypted Protection (KEEP) como a criptografia dos dados de cada app.',
           'Verifique em vez de presumir: a Samsung não publica um mapa por recurso do que roda localmente, então confira a configuração "Processar dados apenas no dispositivo" e o aviso de privacidade de cada recurso no seu celular.'
         ],
         items: [
-          'Knox Vault = enclave isolado por hardware para segredos; processador separado, SO separado, nunca sincronizado com a nuvem',
+          'Knox Vault = segundo a Samsung, um armazenamento de hardware isolado para segredos',
           'PDE = mecanismo de aprendizado local; treina com seus dados sem fazer upload',
           'Toggle "Processar dados apenas no dispositivo" = bloqueia todo fallback para a nuvem em recursos compatíveis',
           'Creative Studio = depende da nuvem; desativá-lo impede a transmissão de dados de geração de imagens',
@@ -2166,11 +2166,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
 { q: 'É seguro usar IA no Galaxy S26?', a: 'Mais seguro quando o processamento fica no celular, mas não de forma uniforme. O Creative Studio exige conexão de rede e login em uma conta Samsung, e o Circle to Search exige internet, então esses recursos enviam dados para fora do aparelho. A configuração "Processar dados apenas no dispositivo" limita o Galaxy AI ao processamento local; guias de versões anteriores do One UI a descrevem como uma configuração que você mesmo ativa e relatam que as edições de foto baseadas em nuvem deixam de funcionar. O local do menu varia conforme o firmware, então confirme no seu celular e leia o aviso de privacidade da Samsung.' },
 { q: 'O Galaxy S26 base basta para IA no dispositivo ou preciso do Ultra?', a: 'Para os recursos do Galaxy AI, o S26 base basta: a Samsung oferece o mesmo conjunto do Galaxy AI nos três modelos. Para rodar seus próprios modelos, a RAM é o que mais importa: o S26 e o S26+ têm 12 GB, o Ultra 12 GB ou 16 GB. Um celular de 12 GB lida com modelos de 3B a 8B em Q4; escolha o Ultra de 16 GB apenas para modelos maiores. Testes independentes de IA mostram o Exynos 2600 e o Snapdragon 8 Elite Gen 5 praticamente empatados.' },
 { q: 'Qual é a diferença entre o Exynos 2600 e o Snapdragon 8 Elite Gen 5?', a: 'A Samsung afirma que o Exynos 2600 (2nm, Samsung Foundry) é +113% mais rápido em IA do que o Exynos 2500. O Snapdragon 8 Elite Gen 5 for Galaxy dá ao S26 Ultra +39% de NPU sobre o S25 Ultra (número da Samsung). Nos resultados do MLPerf Mobile, o Exynos vence os testes de classificação, detecção e linguagem, e o Snapdragon vence segmentação, super-resolução e Stable Diffusion, então nenhum é vencedor claro para IA local.' },
-          { q: 'Posso rodar um modelo de linguagem grande no Galaxy S26?', a: 'Sim, mas com limites. A banda LPDDR5X (~85 GB/s) limita o throughput de decodificação. Um modelo 7B quantizado em Q4 atinge ~24 tokens/seg como máximo teórico (~8-15 realistas). Use o MLC Chat, o Google AI Edge Gallery ou o Ollama no Termux. Modelos maiores (13B, 70B) são impraticáveis devido às restrições de memória e banda.' },
+          { q: 'Posso rodar um modelo de linguagem grande no Galaxy S26?', a: 'Sim, mas com limites. A banda LPDDR5X (~85 GB/s) limita o throughput de decodificação. Um modelo 7B quantizado em Q4 atinge ~24 tokens/seg como máximo teórico (menos na prática; 8-15 é uma estimativa não verificada). Use o MLC Chat, o Google AI Edge Gallery ou o Ollama no Termux. Modelos maiores (13B, 70B) são impraticáveis devido às restrições de memória e banda.' },
           { q: 'O Galaxy AI funciona offline?', a: 'Parcialmente. LLMs que você mesmo roda (por exemplo via Ollama) funcionam offline; a Samsung não informa onde Bloqueio de Chamadas, Now Nudge, Now Brief e Detecção de Fraude são processados. Creative Studio, agentes Gemini e Circle to Search exigem internet. Ative "Processar dados apenas no dispositivo" para garantir que os recursos compatíveis não tentem fallback para a nuvem.' },
           { q: 'O que é o EdgeFusion e ele está disponível no Galaxy S26?', a: 'O EdgeFusion é o Stable Diffusion otimizado da Nota AI para NPUs móveis, gerando imagens de 512×512 em menos de 1 segundo no Exynos 2600. A Samsung fez parceria oficial com a Nota AI, mas "EdgeFusion" nunca foi mencionado pelo nome nos materiais oficiais do Galaxy Unpacked. O Creative Studio (o app de geração de imagens efetivamente distribuído) exige rede + conta Samsung, então o status exato do EdgeFusion no lançamento não é claro.' },
           { q: 'Quais dados a Samsung coleta via Galaxy AI?', a: 'A Samsung afirma que o Personal Data Engine roda no dispositivo. Recursos em nuvem como o Creative Studio (rede e conta Samsung necessárias) e o Circle to Search (internet necessária) enviam dados. Quando você ativa recursos em nuvem — Creative Studio, agentes Gemini — os dados são enviados para a Samsung (no caso do Galaxy AI) ou para o Google (no caso do Gemini). Desative esses recursos para impedir a transmissão. Confira Configurações > Privacidade > Galaxy AI para ver o que está ativado.' },
-          { q: 'O Knox Vault protege meus dados até mesmo da Samsung?', a: 'Sim. O Knox Vault é um processador de hardware separado, isolado do sistema operacional principal. Dados sensíveis (biometria, informações de pagamento, saúde) armazenados no Knox Vault não podem ser acessados por apps Android ou pelo software da Samsung sem um desbloqueio explícito. A Samsung descreve o Knox Vault como uma camada física que isola dados sensíveis dentro de seu próprio hardware seguro; nenhum sistema de segurança é absoluto.' },
+          { q: 'O Knox Vault protege meus dados até mesmo da Samsung?', a: 'Ele foi projetado para isso. O Knox Vault é um processador de hardware separado, isolado do sistema operacional principal. A Samsung descreve o Knox Vault como uma camada física que isola dados sensíveis dentro de seu próprio hardware seguro; nenhum sistema de segurança é absoluto.' },
           { q: 'Posso desativar totalmente os recursos em nuvem do Galaxy AI?', a: 'Sim. Desative recursos individuais em Configurações > Galaxy AI. Você pode alternar Creative Studio, agentes Gemini e Circle to Search de forma independente. Ative "Processar dados apenas no dispositivo" para bloquear o fallback para a nuvem em recursos compatíveis. A Samsung não informa quais recursos continuam funcionando; confira no seu aparelho.' },
           { q: 'O Galaxy S26 é melhor que o iPhone para rodar IA local?', a: 'Para rodar seus próprios LLMs quantizados, sim. O Android suporta mais ferramentas de modelos open-weight (MLC Chat, Google AI Edge Gallery, Ollama no Termux). Mas a filosofia on-device-first da Apple e o PCC criptograficamente auditável tornam-na mais forte em privacidade se você confia mais na infraestrutura da Apple do que na da Samsung.' },
           { q: 'Com que frequência os recursos do Galaxy AI serão atualizados?', a: 'Os recursos do Galaxy AI são lançados via atualizações do One UI (geralmente patches de segurança mensais + atualizações de recursos trimestrais). A Samsung afirma sete anos de atualizações de segurança para o Galaxy S26; consulte as páginas de suporte da Samsung para o compromisso de atualizações do SO.' }
@@ -2323,18 +2323,18 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'run-own-llm',
         title: 'تشغيل نموذج LLM الخاص بك على Galaxy S26',
         image: '/images/galaxy-s26-7b-model-throughput-en.svg',
-        imageCaption: 'سرعة فك ترميز نموذج 7B على Galaxy S26 حسب التكميم على LPDDR5X ~85 GB/s: يبلغ حد FP16 (~14 GB) 6 رموز/ثانية، ويصل Q4 4-بت (~3.5 GB) إلى سقف نظري قدره 24 رمزًا/ثانية، مع 8-15 رمزًا/ثانية واقعيًا في الممارسة العملية.',
+        imageCaption: 'سرعة فك ترميز نموذج 7B على Galaxy S26 حسب التكميم على LPDDR5X ~85 GB/s: يبلغ حد FP16 (~14 GB) 6 رموز/ثانية، ويصل Q4 4-بت (~3.5 GB) إلى سقف نظري قدره 24 رمزًا/ثانية، ويكون أقل في الممارسة (8-15 رمزًا/ثانية تقدير تقريبي غير متحقق منه).',
         content: [
           'يمثّل عرض نطاق ذاكرة Galaxy S26 العامل المحدِّد. يعني LPDDR5X عند ~85 GB/s أن توليد الرموز (مرحلة "فك الترميز" في استدلال LLM) يبلغ حده الأقصى تقريبًا عند عرض_نطاق_الذاكرة / حجم_النموذج_بالبايت رمزًا في الثانية.',
           'الحساب: يزن نموذج بحجم 7B معلمة بصيغة FP16 (أرقام عائمة 16-بت) نحو 14 GB. عند ~85 GB/s ÷ 14 GB ≈ 6 رموز/ثانية كحد أقصى نظري. لكن التكميم يغيّر هذا بشكل كبير.',
-          'عند التكميم بـ Q4 (4-بت، بتخزين معلمتين لكل بايت)، يتقلّص نفس نموذج 7B إلى نحو 3.5 GB. تتوسع الإنتاجية: ~85 GB/s ÷ 3.5 GB ≈ 24 رمزًا/ثانية كحد أقصى نظري. يكون الرقم الفعلي أقل بسبب عبء الحوسبة، لكن الأهداف الواقعية هي 8-15 رمزًا/ثانية على Galaxy S26 لنموذج 7B مكمَّم.',
+          'عند التكميم بـ Q4 (4-بت، بتخزين معلمتين لكل بايت)، يتقلّص نفس نموذج 7B إلى نحو 3.5 GB. تتوسع الإنتاجية: ~85 GB/s ÷ 3.5 GB ≈ 24 رمزًا/ثانية كحد أقصى نظري. يكون الرقم الفعلي أقل بسبب عبء الحوسبة، والتقدير التقريبي غير المتحقق منه لنموذج 7B مكمَّم على Galaxy S26 هو 8-15 رمزًا/ثانية.',
           'أفضل الأدوات: MLC Chat (متعدد المنصات، نماذج المجتمع) وGoogle AI Edge Gallery وOllama داخل Termux. تدعم جميعها النماذج المكمَّمة. ابدأ بنموذج 3B–8B (Qwen3 4B، Gemma 3 4B، Llama 3.2 3B، Phi-4-mini) بتكميم Q4 أو Q5؛ يتسع نموذج 7B–8B في ذاكرة 12 GB لكنه يترك مساحة أقل لنظام Android نفسه.'
         ],
         items: [
           'استخدم تكميم Q4 (4-بت) لنماذج 7B؛ يستوعب Q3 (3-بت) نماذج أكبر لكن مع فقدان الجودة',
           'تجنّب نماذج الدقة الكاملة FP16؛ فهي كبيرة جدًا للحصول على إنتاجية عملية',
           'أفضل النماذج مفتوحة الوزن للهواتف: Qwen3 4B، Gemma 3 4B، Llama 3.2 3B، Phi-4-mini',
-          'السرعة المتوقعة: 8-15 رمزًا/ثانية لـ7B Q4؛ أما نموذج 7B بصيغة FP16 غير المكمَّم (~14 GB) فلا تتسع له ذاكرة 12 GB',
+          'تقدير تقريبي غير مقاس: 8-15 رمزًا/ثانية لـ7B Q4؛ أما نموذج 7B بصيغة FP16 غير المكمَّم (~14 GB) فلا تتسع له ذاكرة 12 GB',
           'استخدم MLC Chat أو Google AI Edge Gallery أو Ollama في Termux؛ وتحقق من دعم NPU في كل تطبيق، فكثير منها يعمل على CPU/GPU فقط',
           'اختبر دون اتصال: إذا خزّن Ollama النموذج مؤقتًا، يعمل الاستدلال بالكامل دون إنترنت'
         ]
@@ -2343,14 +2343,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'privacy',
         title: 'خصوصية Galaxy S26: ما الذي يغادر جهازك؟',
         content: [
-          'Knox Vault هو وحدة الأمان بالأجهزة من Samsung: معالج منفصل ومعزول عن المعالج الرئيسي ونظام Android. تعيش البيانات الحساسة - وسائل الدفع، بصمات الأصابع، السجلات الصحية، كلمات المرور - في Knox Vault ولا تُكشَف أبدًا للتطبيقات أو خوادم Samsung دون إجراء صريح من المستخدم.',
+          'Knox Vault هو وحدة الأمان بالأجهزة من Samsung: معالج منفصل ومعزول عن المعالج الرئيسي ونظام Android. تصف Samsung Knox Vault بأنه تخزين آمن ومعزول للبيانات الحساسة مثل بيانات الاعتماد والقياسات الحيوية؛ ولا يوجد نظام أمان مطلق.',
           'يتعلّم Personal Data Engine (PDE) محليًا: تتدرّب نماذج تعلّم الآلة على الجهاز على أنماط استخدامك، تقويمك، رسائلك، صورك، وجهات اتصالك. تذكر Samsung أن PDE يعمل على الجهاز، لكنها لا تنشر تفاصيل بنيته. تتحكم في الحد عبر مفتاح "معالجة البيانات على الجهاز فقط" في إعدادات Galaxy AI.',
           'ميزات السحابة تحتاج إلى اتصال شبكة: يتطلب Creative Studio تسجيل الدخول بحساب Samsung، ويتطلب Circle to Search الإنترنت. لكل ميزة سياسة خصوصية خاصة بها؛ راجعها قبل الاستخدام.',
           'الخصوصية عبر الأجهزة: يزامن Knox Matrix إعدادات الأمان والبيانات المشفرة عبر أجهزة Galaxy الخاصة بك باستخدام التشفير من طرف إلى طرف. تصف Samsung حماية Knox Enhanced Encrypted Protection (KEEP) بأنها تشفّر بيانات كل تطبيق.',
           'تحقق بدل أن تفترض: لا تنشر Samsung خريطة لما يعمل محليًا لكل ميزة، لذا راجع إعداد "معالجة البيانات على الجهاز فقط" وإشعار الخصوصية لكل ميزة على هاتفك.'
         ],
         items: [
-          'Knox Vault = حاوية معزولة بالأجهزة للأسرار؛ معالج منفصل، نظام تشغيل منفصل، لا يُزامن أبدًا مع السحابة',
+          'Knox Vault = بحسب Samsung، مخزن أجهزة معزول للأسرار',
           'PDE = محرك تعلّم محلي؛ يتدرّب على بياناتك دون رفعها',
           'مفتاح "معالجة البيانات على الجهاز فقط" = يحظر كل رجوع إلى السحابة للميزات المتوافقة',
           'Creative Studio = يعتمد على السحابة؛ تعطيله يمنع نقل بيانات توليد الصور',
@@ -2367,11 +2367,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { q: 'هل استخدام الذكاء الاصطناعي على Galaxy S26 آمن؟', a: 'أكثر أمانًا عندما تبقى المعالجة على الهاتف، لكن ليس بشكل موحّد. يتطلب Creative Studio اتصال شبكة وتسجيل الدخول بحساب Samsung، ويتطلب Circle to Search الإنترنت، لذا ترسل هاتان الميزتان بيانات خارج الجهاز. يحدّ إعداد "معالجة البيانات على الجهاز فقط" من Galaxy AI إلى المعالجة المحلية؛ وتصفه أدلة إصدارات One UI السابقة بأنه إعداد تفعّله بنفسك وتذكر أن تعديلات الصور السحابية تتوقف عندئذٍ. يختلف موقعه في القوائم بحسب البرنامج الثابت، فتحقق على هاتفك واقرأ إشعار الخصوصية من Samsung.' },
           { q: 'هل يكفي S26 الأساسي للذكاء الاصطناعي على الجهاز أم أحتاج إلى Ultra؟', a: 'لميزات Galaxy AI يكفي S26 الأساسي: تمنح Samsung الطرازات الثلاثة مجموعة Galaxy AI نفسها. أما لتشغيل نماذجك الخاصة فالذاكرة هي الأهم: يأتي S26 وS26+ بذاكرة 12 GB، وUltra بذاكرة 12 GB أو 16 GB. يتعامل هاتف بذاكرة 12 GB مع نماذج 3B–8B بتكميم Q4؛ اختر Ultra بذاكرة 16 GB فقط للنماذج الأكبر. وتُظهر اختبارات الذكاء الاصطناعي المستقلة أن Exynos 2600 وSnapdragon 8 Elite Gen 5 متقاربان تقريبًا.' },
           { q: 'ما الفرق بين Exynos 2600 وSnapdragon 8 Elite Gen 5؟', a: 'تزعم Samsung أن شريحة Exynos 2600 (2nm، من مصنع Samsung) أسرع بنسبة +113% في الذكاء الاصطناعي من Exynos 2500. وتمنح Snapdragon 8 Elite Gen 5 for Galaxy طراز S26 Ultra تحسّنًا بنسبة +39% في NPU مقارنة بـ S25 Ultra (رقم من Samsung). في نتائج MLPerf Mobile يفوز Exynos في اختبارات التصنيف والكشف واللغة، ويفوز Snapdragon في التجزئة والدقة الفائقة وStable Diffusion، لذا لا فائز واضحًا للذكاء الاصطناعي المحلي.' },
-          { q: 'هل يمكنني تشغيل نموذج لغوي كبير على Galaxy S26؟', a: 'نعم، لكن بحدود. يحدّ عرض نطاق LPDDR5X (~85 GB/s) من إنتاجية فك الترميز. يصل نموذج 7B مكمَّم عند Q4 إلى حد أقصى نظري يبلغ ~24 رمزًا/ثانية (~8-15 واقعيًا). استخدم MLC Chat أو Google AI Edge Gallery أو Ollama في Termux. النماذج الأكبر (13B، 70B) غير عملية بسبب قيود الذاكرة وعرض النطاق.' },
+          { q: 'هل يمكنني تشغيل نموذج لغوي كبير على Galaxy S26؟', a: 'نعم، لكن بحدود. يحدّ عرض نطاق LPDDR5X (~85 GB/s) من إنتاجية فك الترميز. يصل نموذج 7B مكمَّم عند Q4 إلى حد أقصى نظري يبلغ ~24 رمزًا/ثانية (أقل في الممارسة؛ 8-15 تقدير غير متحقق منه). استخدم MLC Chat أو Google AI Edge Gallery أو Ollama في Termux. النماذج الأكبر (13B، 70B) غير عملية بسبب قيود الذاكرة وعرض النطاق.' },
           { q: 'هل يعمل Galaxy AI دون اتصال؟', a: 'جزئيًا. تعمل نماذج LLM التي تشغّلها بنفسك (مثلًا عبر Ollama) دون اتصال؛ ولا تذكر Samsung مكان معالجة تصفية المكالمات وNow Nudge وNow Brief وكشف الاحتيال. تتطلب Creative Studio وعملاء Gemini وCircle to Search إنترنت. فعّل "معالجة البيانات على الجهاز فقط" للتأكد من أن الميزات المتوافقة لن تحاول الرجوع إلى السحابة.' },
           { q: 'ما هو EdgeFusion وهل يُطرح على Galaxy S26؟', a: 'EdgeFusion هو نسخة Nota AI المحسَّنة من Stable Diffusion لوحدات NPU المحمولة، وتولّد صورًا بدقة 512×512 في أقل من ثانية واحدة على Exynos 2600. تشاركت Samsung رسميًا مع Nota AI، لكن اسم "EdgeFusion" لم يُذكَر أبدًا في مواد Galaxy Unpacked الرسمية. يتطلب Creative Studio (تطبيق توليد الصور المطروح فعليًا) شبكة وحساب Samsung، لذا فإن الحالة الدقيقة لـEdgeFusion عند الإطلاق غير واضحة.' },
           { q: 'ما البيانات التي تجمعها Samsung عبر Galaxy AI؟', a: 'تذكر Samsung أن Personal Data Engine يعمل على الجهاز. أما ميزات السحابة مثل Creative Studio (تتطلب شبكة وحساب Samsung) وCircle to Search (يتطلب الإنترنت) فترسل بيانات فعلًا. عند تفعيل ميزات السحابة - Creative Studio، عملاء Gemini - تُرسَل البيانات إلى Samsung (لـGalaxy AI) أو Google (لـGemini). عطّل هذه الميزات لمنع النقل. راجع الإعدادات > الخصوصية > Galaxy AI لمعرفة تفاصيل ما هو مفعّل.' },
-          { q: 'هل يحمي Knox Vault بياناتي حتى من Samsung؟', a: 'نعم. Knox Vault معالج أجهزة منفصل معزول عن نظام التشغيل الرئيسي. لا يمكن لتطبيقات Android أو برمجيات Samsung الوصول إلى البيانات الحساسة (القياسات الحيوية، معلومات الدفع، الصحة) المخزّنة في Knox Vault دون فتح صريح. تصف Samsung Knox Vault بأنه طبقة مادية تعزل البيانات الحساسة داخل عتاد آمن خاص بها؛ ولا يوجد نظام أمان مطلق.' },
+          { q: 'هل يحمي Knox Vault بياناتي حتى من Samsung؟', a: 'صُمِّم لذلك. Knox Vault معالج أجهزة منفصل معزول عن نظام التشغيل الرئيسي. تصف Samsung Knox Vault بأنه طبقة مادية تعزل البيانات الحساسة داخل عتاد آمن خاص بها؛ ولا يوجد نظام أمان مطلق.' },
           { q: 'هل يمكنني تعطيل ميزات Galaxy AI السحابية بالكامل؟', a: 'نعم. عطّل الميزات الفردية في الإعدادات > Galaxy AI. يمكنك تبديل Creative Studio وعملاء Gemini وCircle to Search بشكل مستقل. فعّل "معالجة البيانات على الجهاز فقط" لحظر الرجوع إلى السحابة للميزات المتوافقة. لا تذكر Samsung أي الميزات تستمر في العمل، فتحقق من ذلك على هاتفك.' },
           { q: 'هل Galaxy S26 أفضل من iPhone لتشغيل الذكاء الاصطناعي المحلي؟', a: 'لتشغيل نماذج LLM المكمَّمة الخاصة بك، نعم. يدعم Android أدوات أكثر للنماذج مفتوحة الوزن (MLC Chat، Google AI Edge Gallery، Ollama في Termux). لكن فلسفة Apple التي تركّز أولًا على الجهاز وPCC القابل للتدقيق تشفيريًا تجعلها أقوى في الخصوصية إذا كنت تثق ببنية Apple التحتية أكثر من Samsung.' },
           { q: 'كم مرة سيتم تحديث ميزات Galaxy AI؟', a: 'تُطرح ميزات Galaxy AI عبر تحديثات One UI (عادةً تصحيحات أمان شهرية + تحديثات ميزات ربع سنوية). تذكر Samsung سبع سنوات من تحديثات الأمان لـGalaxy S26؛ راجع صفحات دعم Samsung لمعرفة التزام تحديثات نظام التشغيل.' }
