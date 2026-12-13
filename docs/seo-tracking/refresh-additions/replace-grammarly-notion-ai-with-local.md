@@ -1,0 +1,619 @@
+
+## 2026-12-13 (vs origin/main)
+- **A local LLM running through Ollama replaces the core of Grammarly and Notion AI without sending your text to a cloud service. For Grammarly: grammar and style correction through a prompt template ("Correct the grammar and improve the style of this paragraph. Return only the corrected text.") on an
+- Notion AI replacement: Obsidian + Copilot plugin pointed at Ollama — AI Q&A over notes, document drafting, content expansion.
+- **Notion AI replacement is more complete, but it means leaving Notion\'s AI.** Notion does not document a way to point Notion AI at a local model. Obsidian with the Copilot plugin pointed at a local Ollama instance matches document drafting, content expansion, and AI Q&A over notes — with all proces
+- **For inline underlines, add a rule-based checker.** Harper (local, English only) and a self-hosted LanguageTool server underline errors as you type in supported editors. Harper\'s contributor documentation describes Google Docs support in its Chrome extension, which the project still calls early-st
+- **Setup is a one-time job.** Ollama installation + model download + Obsidian plugin configuration is a one-time setup.
+- **Notion AI cost:** included in the Business plan (about $20/user/month billed annually); Free and Plus plans get a trial only. Billed monthly, Business costs $24 per user.
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop) (beta)
+- Rule-based, on-device, no LLM
+- Text fields in most macOS apps
+- macOS 14+ only; English only; beta
+- **Harper in Google Docs:** Harper\'s Chrome Web Store listing names Google Docs among the supported sites. Its contributor documentation explains that this relies on a workaround, because Docs draws text on a canvas, and calls the extension early-stage. PromptQuorum has not tested it in Docs, so try
+- **Underlines across Mac apps:** Harper Desktop is a free beta for macOS 14 and later that underlines errors in text fields, with Gmail, Notion, Slack and Obsidian among the apps it names. It runs on the Mac without an LLM and checks English only. PromptQuorum has not tested it.
+- Notion AI replacement setup in Obsidian: install Ollama and pull a model, install Obsidian, add the Copilot plugin with Ollama as provider, optionally add Miyo for meaning-based vault search, then draft and query notes on your own machine.
+- **Install the Copilot plugin** (Community Plugins → search "Copilot"; see the [Copilot for Obsidian review](/power-local-llm/copilot-for-obsidian-review)). Under Settings → Copilot → BYOK, choose Add a provider → Ollama; the local address is `http://localhost:11434/v1`. Then pick your model in the c
+- **Add vault search for questions about your notes.** Copilot version 4 moved meaning-based search to [Miyo](https://miyo.md), a separate local search app: connect it under Settings → Copilot → Miyo, then ask what you wrote about a topic, and matching excerpts go to your model. The Smart Connections 
+- **Document drafting:** in the Copilot chat, type "Draft a [document type] about [topic] based on these notes: [paste key points]". Attach or name the current note so it is included as context, then copy the result into the note.
+- **Content expansion:** select a bullet-point outline and ask the chat to turn it into prose in the same register, or save that instruction as a custom Copilot command so you can reuse it.
+- **Weekly review:** "Summarise these notes from this week as wins, blockers, and next actions." Name the notes or folder to include, and check which notes the answer used before you rely on it.
+- Obsidian with the Copilot plugin pointed at a local Ollama instance replaces Notion AI for document drafting, content expansion, and AI Q&A over your notes — with all processing local and no content transmitted to any external server.
+- Free and Plus: trial only; $24/user if billed monthly
+- **A browser extension gets error 403 from Ollama.** By default Ollama accepts cross-origin requests only from 127.0.0.1 and 0.0.0.0. Add the extension\'s own origin to `OLLAMA_ORIGINS`; a wildcard such as `chrome-extension://*` lets every installed extension reach your model.
+- Harper Desktop (beta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Harper in the Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot for Obsidian: vault search and Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- Ollama FAQ (allowed origins) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- inline-scribe browser extension — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents and credits — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- Not when configured to use a local Ollama instance. The plugin supports both cloud LLMs (OpenAI, Anthropic) and local Ollama. When you select Ollama as the LLM provider and enter the localhost URL, all AI processing is done locally. No note content is transmitted externally. Confirm this by monitori
+- Not directly — we did not find a local LLM browser extension that matches Grammarly\'s integration in browser text fields. The workaround options are: (1) select text in Google Docs, copy, paste into your local AI app, copy the corrected version, paste back; (2) a hotkey tool that processes selected
+- How can I clean up grammar in journal entries without uploading them?
+- Run a small model in Ollama or LM Studio on your own computer, for example Qwen3.5 4B on an 8 GB machine, with the instruction "Fix grammar and spelling only. Keep my wording and voice. Return only the corrected text." Keep any cloud features of the app switched off, paste one entry at a time, and c
+- What changed for Grammarly and Notion AI in 2026?
+- Grammarly is now part of Superhuman, a change announced in late 2025; its Terms name Superhuman Platform Inc. (formerly Grammarly, Inc.) as the provider. Grammarly Pro is listed at $12 per month billed annually or $30 month to month. At Notion, Custom Agents have used paid Notion credits since 4 May
+- **Un LLM local ejecutado mediante Ollama reemplaza el núcleo de Grammarly y Notion AI sin enviar tu texto a un servicio en la nube. Para Grammarly: corrección gramatical y de estilo mediante una plantilla de prompt ("Corrige la gramática y mejora el estilo de este párrafo. Devuelve solo el texto cor
+- Reemplazo de Notion AI: Obsidian + plugin Copilot apuntando a Ollama — preguntas y respuestas sobre notas, redacción de documentos, expansión de contenido.
+- **El reemplazo de Notion AI es más completo, pero implica dejar la IA de Notion.** Notion no documenta ninguna forma de apuntar Notion AI a un modelo local. Obsidian con el plugin Copilot apuntando a una instancia local de Ollama iguala la redacción de documentos, la expansión de contenido y las pre
+- **Para subrayados en línea, añade un corrector basado en reglas.** Harper (local, solo inglés) y un servidor LanguageTool autoalojado subrayan errores mientras escribes en los editores compatibles. La documentación para colaboradores de Harper describe compatibilidad con Google Docs en su extensión 
+- **La configuración se hace una sola vez.** Instalar Ollama, descargar el modelo y configurar el plugin de Obsidian es una configuración única.
+- **Coste de Notion AI:** incluido en el plan Business (unos $20/usuario/mes facturado anualmente); los planes Free y Plus solo tienen una prueba. Con pago mensual, Business cuesta $24 por usuario.
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop) (beta)
+- Basado en reglas, en el dispositivo, sin LLM
+- Campos de texto de la mayoría de apps de macOS
+- Solo macOS 14+; solo inglés; beta
+- **Harper en Google Docs:** la ficha de Harper en Chrome Web Store incluye Google Docs entre los sitios compatibles. Su documentación para colaboradores explica que se apoya en una solución alternativa, porque Docs dibuja el texto en un lienzo, y describe la extensión como en fase inicial. PromptQuor
+- **Subrayados en las apps del Mac:** Harper Desktop es una beta gratuita para macOS 14 o posterior que subraya errores en campos de texto; entre las apps que cita están Gmail, Notion, Slack y Obsidian. Funciona en el Mac sin LLM y solo revisa inglés. PromptQuorum no la ha probado.
+- Cómo reemplazar Notion AI en Obsidian: instala Ollama y descarga un modelo, instala Obsidian, añade el plugin Copilot con Ollama como proveedor, añade Miyo si quieres búsqueda por significado en todo el vault, y redacta y consulta tus notas en tu propio equipo.
+- **Instala el plugin Copilot** (Plugins de la comunidad → busca "Copilot"; consulta la [reseña de Copilot para Obsidian](/es/power-local-llm/copilot-for-obsidian-review)). En Settings → Copilot → BYOK, elige Add a provider → Ollama; la dirección local es `http://localhost:11434/v1`. Después seleccion
+- **Añade búsqueda en el vault para preguntar sobre tus notas.** Copilot 4 trasladó la búsqueda por significado a [Miyo](https://miyo.md), una app de búsqueda local independiente: conéctala en Settings → Copilot → Miyo y pregunta qué escribiste sobre un tema; los fragmentos relacionados se envían a tu
+- **Redacción de documentos:** en el chat de Copilot, escribe "Redacta un [tipo de documento] sobre [tema] a partir de estas notas: [pega los puntos clave]". Adjunta o nombra la nota actual para que se use como contexto y copia el resultado en la nota.
+- **Expansión de contenido:** selecciona un esquema con viñetas y pide al chat que lo convierta en prosa con el mismo registro, o guarda esa instrucción como comando personalizado de Copilot para reutilizarla.
+- **Revisión semanal:** "Resume estas notas de la semana en logros, bloqueos y próximas acciones." Indica las notas o la carpeta y comprueba qué notas usó la respuesta antes de fiarte de ella.
+- Obsidian con el plugin Copilot apuntando a una instancia local de Ollama reemplaza a Notion AI para redacción de documentos, expansión de contenido y preguntas y respuestas sobre notas con IA — con todo el procesamiento en local y sin contenido transmitido a ningún servidor externo.
+- **Reemplazar ambas herramientas elimina la suscripción de Grammarly y la parte de IA del plan de Notion.** La configuración del LLM local es gratuita en software; el único coste continuo es la electricidad. La vista en euros de las páginas de precios muestra 12 € para Grammarly Pro y 19,50 € por pue
+- Free y Plus: solo prueba; $24/usuario con pago mensual
+- **Una extensión del navegador recibe el error 403 de Ollama.** Por defecto Ollama solo acepta peticiones de origen cruzado desde 127.0.0.1 y 0.0.0.0. Añade el origen de la extensión a `OLLAMA_ORIGINS`; un comodín como `chrome-extension://*` permite que cualquier extensión instalada acceda a tu model
+- Harper Desktop (beta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Harper en Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot para Obsidian: búsqueda en el vault y Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- Preguntas frecuentes de Ollama (orígenes permitidos) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- Extensión de navegador inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents y créditos — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- No cuando está configurado para usar una instancia local de Ollama. El plugin admite tanto LLM en la nube (OpenAI, Anthropic) como Ollama local. Cuando seleccionas Ollama como proveedor de LLM e introduces la URL de localhost, todo el procesamiento de IA se realiza en local. No se transmite ningún c
+- No directamente — no encontramos una extensión de navegador con LLM local que iguale la integración de Grammarly en los campos de texto del navegador. Las soluciones alternativas son: (1) seleccionar texto en Google Docs, copiar, pegar en tu app de IA local, copiar la versión corregida y pegarla de 
+- ¿Cómo corrijo la gramática de mi diario sin subirlo a ningún servidor?
+- Ejecuta un modelo pequeño en Ollama o LM Studio en tu propio equipo, por ejemplo Qwen3.5 4B en una máquina de 8 GB, con la instrucción "Corrige solo gramática y ortografía. Conserva mis palabras y mi voz. Devuelve solo el texto corregido." Mantén desactivadas las funciones en la nube de la app, pega
+- ¿Qué cambió en Grammarly y Notion AI en 2026?
+- Grammarly forma ahora parte de Superhuman, un cambio anunciado a finales de 2025; sus Términos nombran a Superhuman Platform Inc. (antes Grammarly, Inc.) como proveedor. Grammarly Pro figura a $12 al mes con facturación anual o $30 mes a mes. En Notion, los Custom Agents consumen créditos de Notion 
+- **Um LLM local executado via Ollama substitui o núcleo do Grammarly e do Notion AI sem enviar seu texto a um serviço na nuvem. Para o Grammarly: correção gramatical e de estilo por meio de um template de prompt ("Corrija a gramática e melhore o estilo deste parágrafo. Retorne apenas o texto corrigid
+- Substituição do Notion AI: Obsidian + plugin Copilot apontando para o Ollama — perguntas e respostas sobre anotações, redação de documentos, expansão de conteúdo.
+- **A substituição do Notion AI é mais completa, mas exige abandonar a IA do Notion.** O Notion não documenta uma forma de apontar o Notion AI para um modelo local. Obsidian com o plugin Copilot apontando para uma instância local do Ollama iguala a redação de documentos, a expansão de conteúdo e as pe
+- **Para sublinhados inline, adicione um verificador baseado em regras.** O Harper (local, apenas inglês) e um servidor LanguageTool auto-hospedado sublinham erros enquanto você digita nos editores compatíveis. A documentação para colaboradores do Harper descreve suporte ao Google Docs na extensão par
+- **A configuração é feita uma única vez.** Instalação do Ollama + download do modelo + configuração do plugin do Obsidian é um processo único.
+- **Custo do Notion AI:** incluído no plano Business (cerca de $20/usuário/mês com cobrança anual); os planos Free e Plus têm apenas um período de teste. Na cobrança mensal, o Business custa $24 por usuário.
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop) (beta)
+- Baseado em regras, no dispositivo, sem LLM
+- Campos de texto da maioria dos apps do macOS
+- Só macOS 14+; só inglês; beta
+- **Harper no Google Docs:** a página do Harper na Chrome Web Store cita o Google Docs entre os sites compatíveis. A documentação para colaboradores explica que isso depende de um contorno técnico, porque o Docs desenha o texto em um canvas, e descreve a extensão como em estágio inicial. A PromptQuoru
+- **Sublinhados nos apps do Mac:** o Harper Desktop é um beta gratuito para macOS 14 ou superior que sublinha erros em campos de texto; entre os apps citados estão Gmail, Notion, Slack e Obsidian. Roda no Mac sem LLM e revisa apenas inglês. A PromptQuorum não o testou.
+- Como substituir o Notion AI no Obsidian: instale o Ollama e baixe um modelo, instale o Obsidian, adicione o plugin Copilot com o Ollama como provedor, adicione o Miyo se quiser busca por significado em todo o vault e redija e consulte suas notas no seu próprio computador.
+- **Instale o plugin Copilot** (Plugins da comunidade → busque "Copilot"; veja a [análise do Copilot para Obsidian](/pt/power-local-llm/copilot-for-obsidian-review)). Em Settings → Copilot → BYOK, escolha Add a provider → Ollama; o endereço local é `http://localhost:11434/v1`. Depois selecione seu mod
+- **Adicione busca no vault para perguntar sobre suas notas.** O Copilot 4 transferiu a busca por significado para o [Miyo](https://miyo.md), um app de busca local separado: conecte-o em Settings → Copilot → Miyo e pergunte o que você escreveu sobre um tema; os trechos correspondentes vão para o seu m
+- **Redação de documentos:** no chat do Copilot, digite "Redija um [tipo de documento] sobre [tema] com base nestas notas: [cole os pontos principais]". Anexe ou cite a nota atual para que entre como contexto e copie o resultado para a nota.
+- **Expansão de conteúdo:** selecione um esboço em tópicos e peça ao chat que o transforme em texto corrido no mesmo registro, ou salve essa instrução como comando personalizado do Copilot para reutilizar.
+- **Revisão semanal:** "Resuma estas notas da semana em conquistas, bloqueios e próximas ações." Indique as notas ou a pasta e confira quais notas a resposta usou antes de confiar nela.
+- Obsidian com o plugin Copilot apontando para uma instância local do Ollama substitui o Notion AI para redação de documentos, expansão de conteúdo e perguntas e respostas sobre anotações com IA — com todo o processamento local e sem conteúdo transmitido a nenhum servidor externo.
+- Free e Plus: só teste; $24/usuário na cobrança mensal
+- **Uma extensão do navegador recebe o erro 403 do Ollama.** Por padrão, o Ollama só aceita requisições de origem cruzada de 127.0.0.1 e 0.0.0.0. Adicione a origem da extensão em `OLLAMA_ORIGINS`; um curinga como `chrome-extension://*` permite que qualquer extensão instalada acesse seu modelo.
+- Harper Desktop (beta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Harper na Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot para Obsidian: busca no vault e Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- FAQ do Ollama (origens permitidas) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- Extensão de navegador inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents e créditos — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- Não quando configurado para usar uma instância local do Ollama. O plugin suporta tanto LLMs na nuvem (OpenAI, Anthropic) quanto o Ollama local. Quando você seleciona o Ollama como provedor de LLM e insere a URL do localhost, todo o processamento de IA é feito localmente. Nenhum conteúdo das anotaçõe
+- Não diretamente — não encontramos uma extensão de navegador de LLM local que iguale a integração do Grammarly nos campos de texto do navegador. As soluções alternativas são: (1) selecionar o texto no Google Docs, copiar, colar no seu app de IA local, copiar a versão corrigida e colar de volta; (2) u
+- Como corrigir a gramática do meu diário sem enviá-lo para a nuvem?
+- Rode um modelo pequeno no Ollama ou no LM Studio no seu próprio computador, por exemplo o Qwen3.5 4B em uma máquina de 8 GB, com a instrução "Corrija apenas gramática e ortografia. Mantenha minhas palavras e meu tom. Devolva somente o texto corrigido." Deixe desligados os recursos de nuvem do app, c
+- O que mudou no Grammarly e no Notion AI em 2026?
+- O Grammarly agora faz parte da Superhuman, mudança anunciada no fim de 2025; os Termos citam a Superhuman Platform Inc. (antiga Grammarly, Inc.) como fornecedora. O Grammarly Pro é listado a $12 por mês com cobrança anual ou $30 no plano mensal. No Notion, os Custom Agents consomem créditos pagos do
+- **Ein lokales LLM, das über Ollama läuft, ersetzt den Kern von Grammarly und Notion AI, ohne Ihren Text an einen Cloud-Dienst zu senden. Für Grammarly: Grammatik- und Stilkorrektur über eine Prompt-Vorlage ("Korrigiere die Grammatik und verbessere den Stil dieses Absatzes. Gib nur den korrigierten T
+- Notion-AI-Ersatz: Obsidian + Copilot-Plugin auf Ollama — KI-Q&A über Notizen, Dokumentenentwurf, Inhaltsausbau.
+- **Der Notion-AI-Ersatz ist vollständiger, bedeutet aber, Notions KI zu verlassen.** Notion dokumentiert keine Möglichkeit, Notion AI auf ein lokales Modell umzustellen. Obsidian mit dem Copilot-Plugin auf einer lokalen Ollama-Instanz bildet Dokumentenentwurf, Inhaltsausbau und KI-Q&A über Notizen ab
+- **Für Unterstreichungen beim Tippen ergänzen Sie einen regelbasierten Prüfer.** Harper (lokal, nur Englisch) und ein selbst gehosteter LanguageTool-Server unterstreichen Fehler beim Tippen in unterstützten Editoren. Harpers Contributor-Dokumentation beschreibt Google-Docs-Unterstützung in der Chrome
+- **Die Einrichtung ist einmalig.** Ollama-Installation + Modell-Download + Obsidian-Plugin-Konfiguration sind eine einmalige Einrichtung.
+- **Notion-AI-Kosten:** im Business-Tarif enthalten (rund 20 $/Nutzer/Monat bei jährlicher Abrechnung); Free- und Plus-Tarif erhalten nur eine Testphase. Bei monatlicher Zahlung kostet Business 24 $ pro Nutzer.
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop) (Beta)
+- Regelbasiert, auf dem Gerät, ohne LLM
+- Textfelder in den meisten macOS-Apps
+- Nur macOS 14+; nur Englisch; Beta
+- **Harper in Google Docs:** Der Eintrag im Chrome Web Store nennt Google Docs unter den unterstützten Seiten. Die Entwicklerdokumentation erklärt, dass dies auf einem Umweg beruht, weil Docs den Text auf ein Canvas zeichnet, und bezeichnet die Erweiterung als frühes Stadium. PromptQuorum hat sie in D
+- **Unterstreichungen in Mac-Apps:** Harper Desktop ist eine kostenlose Beta ab macOS 14, die Fehler in Textfeldern unterstreicht; unter den genannten Apps sind Gmail, Notion, Slack und Obsidian. Sie läuft ohne LLM auf dem Mac und prüft nur Englisch. PromptQuorum hat sie nicht getestet.
+- Notion-AI-Ersatz in Obsidian einrichten: Ollama installieren und ein Modell laden, Obsidian installieren, das Copilot-Plugin mit Ollama als Anbieter hinzufügen, optional Miyo für die bedeutungsbasierte Vault-Suche ergänzen und dann Notizen auf dem eigenen Rechner entwerfen und abfragen.
+- **Copilot-Plugin installieren** (Community-Plugins → nach „Copilot“ suchen; siehe den [Testbericht zu Copilot für Obsidian](/de/power-local-llm/copilot-for-obsidian-review)). Wählen Sie unter Settings → Copilot → BYOK „Add a provider“ → Ollama; die lokale Adresse ist `http://localhost:11434/v1`. Dan
+- **Vault-Suche für Fragen zu Ihren Notizen ergänzen.** Copilot hat in Version 4 die bedeutungsbasierte Suche nach [Miyo](https://miyo.md) verlagert, eine separate lokale Such-App: Verbinden Sie sie unter Settings → Copilot → Miyo und fragen Sie, was Sie zu einem Thema geschrieben haben; passende Ausz
+- **Dokumente entwerfen:** Schreiben Sie im Copilot-Chat: „Entwirf ein [Dokumenttyp] über [Thema] auf Basis dieser Notizen: [Stichpunkte einfügen]“. Hängen Sie die aktuelle Notiz an oder nennen Sie sie, damit sie als Kontext dient, und kopieren Sie das Ergebnis in die Notiz.
+- **Inhalte ausbauen:** Markieren Sie eine Stichpunktgliederung und bitten Sie den Chat, daraus Fließtext im selben Stil zu machen, oder speichern Sie diese Anweisung als eigenen Copilot-Befehl zur Wiederverwendung.
+- **Wochenrückblick:** „Fasse diese Notizen der Woche als Erfolge, Blockaden und nächste Schritte zusammen.“ Nennen Sie die Notizen oder den Ordner und prüfen Sie, welche Notizen in die Antwort eingeflossen sind, bevor Sie sich darauf verlassen.
+- Obsidian mit dem Copilot-Plugin auf einer lokalen Ollama-Instanz ersetzt Notion AI für Dokumentenentwurf, Inhaltsausbau und KI-Q&A über Notizen — bei vollständig lokaler Verarbeitung und ohne Übertragung von Inhalten an externe Server.
+- **Wer beide Tools ersetzt, spart das Grammarly-Abo und den KI-Anteil des Notion-Tarifs.** Die lokale LLM-Einrichtung ist softwareseitig kostenlos; laufende Kosten entstehen nur durch Strom. Die Euro-Ansicht der Preisseiten zeigt 12 € für Grammarly Pro und 19,50 € pro Platz und Monat für Notion Busin
+- Free und Plus: nur Testversion; 24 $/Nutzer bei monatlicher Zahlung
+- **Eine Browser-Erweiterung erhält von Ollama den Fehler 403.** Standardmäßig akzeptiert Ollama Cross-Origin-Anfragen nur von 127.0.0.1 und 0.0.0.0. Tragen Sie die Origin der Erweiterung in `OLLAMA_ORIGINS` ein; ein Platzhalter wie `chrome-extension://*` gibt jeder installierten Erweiterung Zugriff a
+- Harper Desktop (Beta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Harper im Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot für Obsidian: Vault-Suche und Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- Ollama-FAQ (erlaubte Origins) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- Browser-Erweiterung inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents und Credits — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- Nicht, wenn es auf eine lokale Ollama-Instanz konfiguriert ist. Das Plugin unterstützt sowohl Cloud-LLMs (OpenAI, Anthropic) als auch lokales Ollama. Wenn Sie Ollama als LLM-Anbieter wählen und die localhost-URL eintragen, läuft die gesamte KI-Verarbeitung lokal. Keine Notiz wird extern übertragen. 
+- Nicht direkt — wir haben keine lokale-LLM-Browser-Erweiterung gefunden, die an die Integration von Grammarly in Browser-Textfelder heranreicht. Workarounds: (1) Text in Google Docs markieren, kopieren, in die lokale KI-App einfügen, korrigierte Version kopieren, zurück einfügen; (2) ein Hotkey-Tool,
+- Wie korrigiere ich die Grammatik in Tagebucheinträgen, ohne sie hochzuladen?
+- Lassen Sie ein kleines Modell in Ollama oder LM Studio auf dem eigenen Rechner laufen, etwa Qwen3.5 4B auf einem 8-GB-Gerät, mit der Anweisung „Korrigiere nur Grammatik und Rechtschreibung. Behalte Wortwahl und Ton bei. Gib nur den korrigierten Text zurück.“ Lassen Sie Cloud-Funktionen der App ausge
+- Was hat sich 2026 bei Grammarly und Notion AI geändert?
+- Grammarly gehört inzwischen zu Superhuman, angekündigt Ende 2025; die Nutzungsbedingungen nennen Superhuman Platform Inc. (früher Grammarly, Inc.) als Anbieter. Grammarly Pro kostet laut Liste 12 $ pro Monat bei jährlicher Abrechnung oder 30 $ bei monatlicher Zahlung. Bei Notion verbrauchen Custom A
+- **Un LLM local exécuté via Ollama remplace le cœur de Grammarly et de Notion AI sans envoyer votre texte à un service cloud. Pour Grammarly : correction grammaticale et stylistique via un modèle de prompt ("Corrige la grammaire et améliore le style de ce paragraphe. Renvoie uniquement le texte corri
+- Remplacement de Notion AI : Obsidian + plugin Copilot pointé sur Ollama — Q&R sur les notes, rédaction de documents, expansion de contenu.
+- **Remplacer Notion AI est plus complet, mais cela implique de quitter l\'IA de Notion.** Notion ne documente aucun moyen de pointer Notion AI sur un modèle local. Obsidian avec le plugin Copilot pointé sur une instance Ollama locale égale la rédaction, l\'expansion de contenu et les Q&R sur les note
+- **Pour des soulignements inline, ajoutez un correcteur à règles.** Harper (local, anglais uniquement) et un serveur LanguageTool auto-hébergé soulignent les erreurs pendant la frappe dans les éditeurs pris en charge. La documentation contributeurs de Harper décrit une prise en charge de Google Docs 
+- **La mise en place ne se fait qu’une fois.** Installation d\'Ollama + téléchargement du modèle + configuration du plugin Obsidian : une configuration ponctuelle.
+- **Coût Notion AI :** inclus dans l\'offre Business (environ 20 $/utilisateur/mois, facturation annuelle) ; les offres Free et Plus n\'ont qu\'un essai. En facturation mensuelle, Business coûte 24 $ par utilisateur.
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop) (bêta)
+- À règles, sur l\'appareil, sans LLM
+- Champs de texte de la plupart des apps macOS
+- macOS 14+ uniquement ; anglais seul ; bêta
+- **Harper dans Google Docs :** la fiche Harper du Chrome Web Store cite Google Docs parmi les sites pris en charge. La documentation des contributeurs explique que cela repose sur un contournement, car Docs dessine le texte sur un canevas, et qualifie l\'extension de balbutiante. PromptQuorum ne l\'a
+- **Soulignements dans les apps Mac :** Harper Desktop est une bêta gratuite pour macOS 14 et plus qui souligne les erreurs dans les champs de texte ; Gmail, Notion, Slack et Obsidian figurent parmi les apps citées. Elle fonctionne sur le Mac sans LLM et ne vérifie que l\'anglais. PromptQuorum ne l\'a
+- Remplacer Notion AI dans Obsidian : installez Ollama et téléchargez un modèle, installez Obsidian, ajoutez le plugin Copilot avec Ollama comme fournisseur, ajoutez au besoin Miyo pour la recherche sémantique dans le coffre, puis rédigez et interrogez vos notes sur votre machine.
+- **Installer le plugin Copilot** (Modules complémentaires → rechercher « Copilot » ; voir le [test de Copilot pour Obsidian](/fr/power-local-llm/copilot-for-obsidian-review)). Dans Settings → Copilot → BYOK, choisissez Add a provider → Ollama ; l\'adresse locale est `http://localhost:11434/v1`. Sélec
+- **Ajouter la recherche dans le coffre pour interroger vos notes.** Copilot 4 a déplacé la recherche sémantique vers [Miyo](https://miyo.md), une application de recherche locale distincte : connectez-la dans Settings → Copilot → Miyo, puis demandez ce que vous avez écrit sur un sujet ; les extraits c
+- **Rédaction de documents :** dans la discussion Copilot, écrivez « Rédige un [type de document] sur [sujet] à partir de ces notes : [collez les points clés] ». Joignez ou nommez la note courante pour qu\'elle serve de contexte, puis copiez le résultat dans la note.
+- **Développement du contenu :** sélectionnez un plan à puces et demandez à la discussion d\'en faire un texte suivi dans le même registre, ou enregistrez cette consigne comme commande Copilot personnalisée.
+- **Bilan hebdomadaire :** « Résume ces notes de la semaine en réussites, blocages et prochaines actions. » Indiquez les notes ou le dossier et vérifiez quelles notes la réponse a utilisées avant de vous y fier.
+- Obsidian avec le plugin Copilot pointé sur une instance Ollama locale remplace Notion AI pour la rédaction, l\'expansion de contenu et les Q&R sur les notes — avec un traitement entièrement local et sans transmission de contenu à un serveur externe.
+- **Remplacer les deux outils supprime l\'abonnement Grammarly et la part IA de l\'offre Notion.** La mise en place du LLM local est gratuite côté logiciel ; le seul coût récurrent est l\'électricité. La version en euros des pages de tarifs affiche 12 € pour Grammarly Pro et 19,50 € par poste et par m
+- Free et Plus : essai seul ; 24 $/util. en facturation mensuelle
+- **Une extension de navigateur reçoit l\'erreur 403 d\'Ollama.** Par défaut, Ollama n\'accepte les requêtes inter-origines que depuis 127.0.0.1 et 0.0.0.0. Ajoutez l\'origine de l\'extension à `OLLAMA_ORIGINS` ; un joker comme `chrome-extension://*` ouvre votre modèle à toutes les extensions installé
+- Harper Desktop (bêta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Harper sur le Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot pour Obsidian : recherche dans le coffre et Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- FAQ Ollama (origines autorisées) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- Extension de navigateur inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents et crédits — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- Non, lorsqu\'il est configuré pour utiliser une instance Ollama locale. Le plugin prend en charge les LLM cloud (OpenAI, Anthropic) et Ollama local. Quand vous sélectionnez Ollama comme fournisseur LLM et indiquez l\'URL localhost, tout le traitement IA est local. Aucun contenu de note n\'est transm
+- Pas directement — nous n\'avons pas trouvé d\'extension navigateur LLM locale qui égale l\'intégration de Grammarly dans les champs de texte du navigateur. Les contournements : (1) sélectionner le texte dans Google Docs, copier, coller dans l\'app IA locale, copier la version corrigée, recoller ; (2
+- Comment corriger la grammaire d\'un journal intime sans l\'envoyer en ligne ?
+- Faites tourner un petit modèle dans Ollama ou LM Studio sur votre ordinateur, par exemple Qwen3.5 4B sur une machine de 8 Go, avec la consigne « Corrige uniquement la grammaire et l\'orthographe. Garde mes mots et mon ton. Ne renvoie que le texte corrigé. » Laissez désactivées les fonctions cloud de
+- Qu\'est-ce qui a changé pour Grammarly et Notion AI en 2026 ?
+- Grammarly fait désormais partie de Superhuman, un changement annoncé fin 2025 ; ses conditions désignent Superhuman Platform Inc. (anciennement Grammarly, Inc.) comme fournisseur. Grammarly Pro est affiché à 12 $ par mois en facturation annuelle ou 30 $ au mois. Chez Notion, les Custom Agents consom
+- **Ollamaで動かすローカルLLMは、GrammarlyとNotion AIの中核機能を、テキストをクラウドに送らずに置き換えます。Grammarlyの代替には、プロンプトテンプレート（「次の段落の文法を修正し、文体を改善してください。修正後の本文のみを返してください。」）をQwen3.5 4B以上のモデルに送るだけです。Notion AIの代替には、CopilotプラグインをOllamaに接続したObsidianで、文書のドラフト作成とメモへのQ&Aを行います。プライバシー上の違いは具体的です。Grammarlyの利用規約（第7.2条）は、サービスの運用と改善のためにコンテンツを使用する
+- Notion AI代替：Obsidian + CopilotプラグインをOllamaに接続 — メモへのAI Q&A、文書ドラフト、内容拡張。
+- **Notion AIの置き換えはより完全ですが、Notion AIから離れることを意味します。** Notion AIをローカルモデルに向ける方法は、Notionの公式ドキュメントには記載されていません。Copilotプラグインを入れたObsidianをローカルのOllamaに向けると、文書ドラフト、内容拡張、メモへのAI Q&Aを再現でき、処理はすべてローカルです。Notionに留まる場合は、Notion APIを通じてAIの工程を自分で実行するしかありません。
+- **インライン下線にはルールベースのチェッカーを追加します。** Harper（ローカル、英語のみ）とセルフホストのLanguageToolサーバーは、対応エディタで入力中にエラーへ下線を引きます。Harperのコントリビューター向けドキュメントは、Chrome拡張でのGoogle Docs対応を説明していますが、プロジェクト自身はまだ初期段階としており（当サイトでは未検証）、DocsでのLLMによる書き直しは「選択 → 書き直し → 貼り付け」のままです。Macでは、ベータ版のHarper Desktopで他のアプリの入力欄にも下線表示を広げられます。
+- **セットアップは一度だけです。** Ollamaのインストール、モデルのダウンロード、Obsidianプラグインの設定は1回きりです。
+- **Notion AI料金：** Businessプランに含まれます（年払いで約$20/ユーザー/月）。FreeプランとPlusプランはトライアルのみ。月払いの場合、Businessは1ユーザー$24です。
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop)（ベータ）
+- **Google DocsでのHarper：**Chrome ウェブストアの掲載ページは対応サイトとしてGoogle Docsを挙げています。一方、開発者向け文書によると、Docsは文字をcanvasに描画するため回避策で対応しており、拡張機能は初期段階と説明されています。PromptQuorumはDocsで検証していません。まず文書のコピーで試してください。
+- **Macの各アプリで下線表示：**Harper DesktopはmacOS 14以降向けの無料ベータ版で、入力欄の誤りに下線を引きます。対応アプリとしてGmail、Notion、Slack、Obsidianなどを挙げています。LLMを使わずMac上で動作し、対象は英語のみです。PromptQuorumは検証していません。
+- ObsidianでのNotion AI代替手順：Ollamaをインストールしてモデルを取得し、Obsidianを導入、Ollamaをプロバイダーにした Copilot プラグインを追加します。Vault全体を意味で検索したい場合はMiyoを追加し、自分のマシン上で文書作成とメモ検索を行います。
+- **Copilotプラグインをインストール**（コミュニティプラグインで「Copilot」を検索。[Copilot for Obsidianのレビュー](/ja/power-local-llm/copilot-for-obsidian-review)も参照）。Settings → Copilot → BYOK で Add a provider → Ollama を選びます。ローカルのアドレスは `http://localhost:11434/v1` です。その後、チャットのサイドバーでモデルを選択します。ローカルモデルにCopilotのライセンスは不要です。Copilotがホストするモデルや有
+- **メモについて質問するためのVault検索を追加する。** Copilot 4では意味検索が別アプリのローカル検索ツール [Miyo](https://miyo.md) に移りました。Settings → Copilot → Miyo で接続し、「このテーマについて何を書いたか」と尋ねると、該当箇所がモデルに渡されます。Smart Connectionsプラグインは内蔵のローカル埋め込みモデルで関連メモを探せますが、無料の本体にはチャット機能がなくなりました。
+- **文書のドラフト作成：**Copilotのチャットに「次のメモをもとに［テーマ］の［文書の種類］を作成してください：［要点を貼り付け］」と入力します。現在のメモを添付するか名前を指定して文脈に含め、結果をメモにコピーします。
+- **内容の拡張：**箇条書きのアウトラインを選択し、同じ文体の文章にするようチャットに依頼します。この指示をCopilotのカスタムコマンドとして保存すると再利用できます。
+- **週次レビュー：**「今週のメモを成果、障害、次の行動にまとめてください」。対象のメモやフォルダーを指定し、回答がどのメモを使ったかを確認してから利用してください。
+- ローカルOllamaに接続したObsidian + Copilotプラグインで、Notion AIの文書ドラフト、内容拡張、メモQ&Aを置き換えられます — すべての処理はローカルで、外部サーバーへの送信はありません。
+- Free・Plusはトライアルのみ。月払いは$24/ユーザー
+- **ブラウザ拡張がOllamaから403エラーを受ける。** Ollamaは既定で127.0.0.1と0.0.0.0からのクロスオリジン要求のみを受け付けます。拡張機能のオリジンを `OLLAMA_ORIGINS` に追加してください。`chrome-extension://*` のようなワイルドカードは、インストール済みのすべての拡張機能にモデルへの接続を許可します。
+- Harper Desktop（ベータ版） — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Chrome ウェブストアの Harper — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot for Obsidian：Vault検索とMiyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- Ollama FAQ（許可するオリジン） — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- ブラウザ拡張 inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents とクレジット — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- ローカルOllamaインスタンスを使うよう設定すれば送りません。プラグインはクラウドLLM（OpenAI、Anthropic）とローカルOllamaの両方に対応します。LLMプロバイダにOllamaを選び、localhost URLを入力すると、AI処理はすべてローカルで行われます。メモ内容は外部に送信されません。監査レベルの確認が必要なら、Little Snitch（macOS）やWiresharkでネットワークトラフィックを観察して検証できます。Copilotがホストするモデルや有料のクラウド機能は別で、入力はBrevilabsに送信されます。
+- 直接は使えません — ブラウザのテキストフィールドにおけるGrammarlyの統合に匹敵するローカルLLMブラウザ拡張は見つかりませんでした。回避策：（1）Google Docsでテキストを選択しコピー、ローカルAIアプリに貼り付け、修正版をコピーしGoogle Docsに戻す；（2）選択テキストを処理して置換するホットキーツール（Raycastでローカルモデルを使うにはProが必要。Ollama APIを呼ぶAutoHotkeyスクリプトは無料）；（3）選択テキストを読み取りローカルOllama APIを呼ぶカスタムChrome拡張（GitHubにオープンソーステンプレートあり）。いずれもG
+- 自分のパソコンのOllamaやLM Studioで小型モデル（8 GB機ならQwen3.5 4Bなど）を動かし、「文法と綴りだけを直し、言葉づかいと語り口は保って、修正後の本文のみを返してください」と指示します。アプリのクラウド機能はオフにし、1件ずつ貼り付け、置き換える前に原文と比較してください。誤字の下線表示で十分なら、Harperがモデルなしで端末内チェックします。ただし、同期やバックアップのサービスが日記を端末の外へコピーする可能性は残ります。
+- 2026年にGrammarlyとNotion AIは何が変わりましたか？
+- Grammarlyは現在Superhumanの一部です（2025年後半に発表）。利用規約はSuperhuman Platform Inc.（旧Grammarly, Inc.）を提供者としています。Grammarly Proの表示価格は年払いで月額$12、月払いは$30です。Notionでは2026年5月4日からCustom Agentsが有料のNotionクレジットを消費し、BusinessとEnterpriseの席には月次クレジットが含まれます。どちらの製品も、自分のローカルモデルに接続する方法は確認した文書に見当たりませんでした。
+- **通过 Ollama 运行的本地 LLM 可替代 Grammarly 与 Notion AI 的核心功能，而无需把文本发往云服务。Grammarly 替代：用一条提示词模板（"请修正以下段落的语法并改进文风。仅返回修正后的正文。"）配合 Qwen3.5 4B 及以上的任一模型，即可完成语法与文风修改。Notion AI 替代：在 Obsidian 中安装 Copilot 插件并指向 Ollama，实现文档起草与笔记问答。隐私差异是具体的：Grammarly 服务条款（第 7.2 条）授予其为运营和改进服务而使用您内容的许可，Notion AI 会把请求转发给第三方模型提供方，而本地模型在您自
+- Notion AI 替代：Obsidian + Copilot 插件指向 Ollama — 笔记 AI 问答、文档起草、内容扩写。
+- **Notion AI 的替代更完整，但意味着要离开 Notion 的 AI。** Notion 未记载将 Notion AI 指向本地模型的方法。Obsidian 加 Copilot 插件指向本地 Ollama，可对齐文档起草、内容扩写与笔记 AI 问答 — 全部本地处理。若想留在 Notion 中，只能通过 Notion API 自行运行 AI 这一步。
+- **想要内联划线，就再加一个规则型检查器。** Harper（本地运行，仅限英文）和自托管的 LanguageTool 服务器可在受支持的编辑器中边打字边划线标错。Harper 的贡献者文档称其 Chrome 扩展支持 Google Docs，但项目仍称该扩展处于早期阶段（我们未测试）；在 Docs 中，LLM 改写仍是"选中 → 改写 → 粘贴"的流程。在 Mac 上，测试版 Harper Desktop 可把下划线提示扩展到其他应用的文本框。
+- **只需部署一次。** 安装 Ollama、下载模型、配置 Obsidian 插件是一次性工作。
+- **Notion AI 价格：** 包含在 Business 套餐中（约 $20/用户/月，年付）；Free 与 Plus 套餐仅有试用。按月付费时，Business 为每用户 $24。
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop)（测试版）
+- **在 Google Docs 中使用 Harper：**其 Chrome 应用商店页面把 Google Docs 列为受支持的网站。贡献者文档则说明，由于 Docs 在画布上绘制文字，这依赖变通方案，并称该扩展仍处于早期阶段。PromptQuorum 未在 Docs 中测试过，请先在文档副本上试用。
+- **Mac 应用中的下划线提示：**Harper Desktop 是面向 macOS 14 及以上版本的免费测试版，会在文本框中标出错误，官方列出的应用包括 Gmail、Notion、Slack 和 Obsidian。它不使用 LLM，在 Mac 本机运行，仅检查英语。PromptQuorum 未测试过。
+- 在 Obsidian 中替代 Notion AI：安装 Ollama 并拉取模型，安装 Obsidian，添加 Copilot 插件并以 Ollama 作为提供方；如需按语义搜索整个仓库，可再添加 Miyo，然后在自己的电脑上起草和查询笔记。
+- **安装 Copilot 插件**（社区插件中搜索“Copilot”；参见 [Copilot for Obsidian 评测](/zh/power-local-llm/copilot-for-obsidian-review)）。在 Settings → Copilot → BYOK 中选择 Add a provider → Ollama，本地地址为 `http://localhost:11434/v1`，然后在聊天侧栏选择模型。使用本地模型无需 Copilot 许可证；Copilot 托管的模型和付费工具会把输入发送给开发商 Brevilabs。
+- **添加仓库搜索以便就笔记提问。** Copilot 4 已把语义搜索移至独立的本地搜索应用 [Miyo](https://miyo.md)：在 Settings → Copilot → Miyo 中连接后，询问“我写过哪些关于某主题的内容”，匹配的片段会交给你的模型。Smart Connections 插件仍可用内置的本地嵌入模型查找相关笔记，但其免费核心版本不再包含聊天功能。
+- **文档起草：**在 Copilot 聊天中输入“根据以下笔记起草一份关于［主题］的［文档类型］：［粘贴要点］”。附上或指明当前笔记作为上下文，再把结果复制到笔记中。
+- **内容扩写：**选中项目符号提纲，让聊天把它改写为同一文风的段落，也可把该指令保存为 Copilot 自定义命令反复使用。
+- **每周回顾：**“把本周这些笔记归纳为成果、阻碍和下一步行动。”指明笔记或文件夹，采用前先核对回答实际用了哪些笔记。
+- Obsidian 配合 Copilot 插件并指向本地 Ollama 实例，可替代 Notion AI 的文档起草、内容扩写与笔记问答 — 全部本地处理，不向任何外部服务器发送内容。
+- Free 与 Plus 仅试用；按月付费 $24/用户
+- **浏览器扩展从 Ollama 收到 403 错误。** Ollama 默认只接受来自 127.0.0.1 和 0.0.0.0 的跨域请求。请把该扩展的来源加入 `OLLAMA_ORIGINS`；使用 `chrome-extension://*` 之类的通配符会让所有已安装的扩展都能访问你的模型。
+- Harper Desktop（测试版） — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Chrome 应用商店中的 Harper — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot for Obsidian：仓库搜索与 Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- Ollama 常见问题（允许的来源） — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- 浏览器扩展 inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents 与积分 — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- 配置为使用本地 Ollama 实例时不会。该插件同时支持云端 LLM（OpenAI、Anthropic）与本地 Ollama。当您把 LLM 提供方选为 Ollama 并填入 localhost URL，所有 AI 处理都在本地完成。任何笔记内容都不会被外发。需要审计级验证时，可在 macOS 用 Little Snitch、或用 Wireshark 监控网络流量加以确认。Copilot 托管的模型和付费云功能则不同：它们会把输入发送给 Brevilabs。
+- 不能直接使用 — 我们没有找到能与 Grammarly 在浏览器文本框中的集成相媲美的本地 LLM 浏览器扩展。变通方案：（1）在 Google Docs 中选中文本、复制、粘贴到本地 AI 应用、复制修改版、再粘回 Google Docs；（2）用热键工具处理所选文本并替换（Raycast 使用本地模型需要 Pro；调用 Ollama API 的 AutoHotkey 脚本则免费）；（3）自研 Chrome 扩展，读取所选文本并调用本地 Ollama API（GitHub 上有开源模板）。这些都比不上 Grammarly 无缝的内联体验。可以尝试的开源选项是 inline-scribe（MI
+- 在自己的电脑上用 Ollama 或 LM Studio 运行小型模型（例如 8 GB 机器用 Qwen3.5 4B），并给出指令：“只修正语法和拼写，保留我的用词和语气，仅返回修改后的正文。”关闭应用的云端功能，一次粘贴一篇，替换前与原文对照。如果只需标出错别字，Harper 无需模型即可在本机检查。但同步或备份服务仍可能把日记复制到电脑之外。
+- 2026 年 Grammarly 和 Notion AI 有什么变化？
+- Grammarly 现已归入 Superhuman（2025 年末宣布），其服务条款将 Superhuman Platform Inc.（原 Grammarly, Inc.）列为服务提供方。Grammarly Pro 标价为年付每月 $12，按月付费 $30。Notion 方面，自 2026 年 5 月 4 日起 Custom Agents 消耗付费的 Notion 积分，Business 和 Enterprise 席位含每月积分额度。在我们查阅的文档中，两款产品均未提供连接你自己的本地模型的选项。
+- **نموذج LLM محلي يعمل عبر Ollama يحل محل الوظائف الأساسية لـ Grammarly وNotion AI دون إرسال نصك إلى أي خدمة سحابية. لاستبدال Grammarly: التصحيح النحوي والأسلوبي عبر قالب موجّه ("صحّح النحو وحسّن أسلوب هذه الفقرة. أعد النص المصحح فقط.") في أي نموذج من Qwen3.5 4B فصاعدًا. لاستبدال Notion AI: صياغة الو
+- بديل Notion AI: Obsidian + إضافة Copilot مُوجَّهة إلى Ollama — أسئلة وأجوبة عن الملاحظات، وصياغة الوثائق، وتوسيع المحتوى.
+- **استبدال Notion AI أكثر اكتمالًا، لكنه يعني ترك ميزات الذكاء الاصطناعي في Notion.** لا توثّق Notion طريقة لتوجيه Notion AI إلى نموذج محلي. أما Obsidian مع إضافة Copilot المُوجَّهة إلى نسخة Ollama محلية فيضاهي صياغة الوثائق وتوسيع المحتوى والأسئلة والأجوبة عن الملاحظات — مع معالجة محلية بالكامل. الب
+- **للتسطير المباشر، أضف مدققًا قائمًا على القواعد.** يضع Harper (محلي، للإنجليزية فقط) وخادم LanguageTool مستضاف ذاتيًا خطوطًا تحت الأخطاء أثناء الكتابة في المحررات المدعومة. تصف وثائق المساهمين في Harper دعم Google Docs في امتداد Chrome الخاص به، وما زال المشروع يعدّه في مرحلة مبكرة (لم نجرّبه)؛ أما
+- **الإعداد مهمة لمرة واحدة.** تثبيت Ollama وتنزيل النموذج وضبط إضافة Obsidian إعداد يتم مرة واحدة.
+- **تكلفة Notion AI:** ضمن خطة Business (نحو $20 للمستخدم شهريًا بفوترة سنوية)؛ تحصل خطتا Free وPlus على تجربة فقط. عند الدفع شهريًا تبلغ تكلفة Business ‏$24 للمستخدم.
+- Obsidian Copilot + Miyo ← Ollama
+- [Harper Desktop](https://writewithharper.com/desktop) (تجريبي)
+- قائم على القواعد، على الجهاز، بلا LLM
+- حقول النص في معظم تطبيقات macOS
+- macOS 14+ فقط؛ الإنجليزية فقط؛ تجريبي
+- **Harper في Google Docs:** تذكر صفحة Harper في متجر Chrome الإلكتروني Google Docs ضمن المواقع المدعومة. وتوضح وثائق المساهمين أن ذلك يعتمد على حلّ التفافي لأن Docs يرسم النص على canvas، وتصف الإضافة بأنها في مرحلة مبكرة. لم تختبرها PromptQuorum في Docs، فجرّبها أولًا على نسخة من المستند.
+- **التسطير في تطبيقات Mac:** ‏Harper Desktop نسخة تجريبية مجانية لنظام macOS 14 فأحدث تسطّر الأخطاء في حقول النص، ومن التطبيقات التي تذكرها Gmail وNotion وSlack وObsidian. تعمل على الجهاز من دون LLM وتدقق الإنجليزية فقط. لم تختبرها PromptQuorum.
+- استبدال Notion AI داخل Obsidian: ثبّت Ollama واسحب نموذجًا، وثبّت Obsidian، وأضف إضافة Copilot مع Ollama مزوّدًا، وأضف Miyo إن أردت بحثًا دلاليًا في المخزن كله، ثم اكتب ملاحظاتك واستعلم عنها على جهازك.
+- **ثبّت إضافة Copilot** (إضافات المجتمع ← ابحث عن "Copilot"؛ راجع [مراجعة Copilot لـ Obsidian](/ar/power-local-llm/copilot-for-obsidian-review)). من Settings ← Copilot ← BYOK اختر Add a provider ثم Ollama؛ العنوان المحلي هو `http://localhost:11434/v1`. بعد ذلك اختر نموذجك في الشريط الجانبي للمحادثة. 
+- **أضف البحث في المخزن للسؤال عن ملاحظاتك.** نقل Copilot 4 البحث الدلالي إلى [Miyo](https://miyo.md)، وهو تطبيق بحث محلي منفصل: اربطه من Settings ← Copilot ← Miyo ثم اسأل عمّا كتبته حول موضوع ما، فتُرسل المقاطع المطابقة إلى نموذجك. ما زالت إضافة Smart Connections تعثر على الملاحظات المترابطة بنموذج ت
+- **صياغة المستندات:** اكتب في محادثة Copilot: "صغ [نوع المستند] عن [الموضوع] استنادًا إلى هذه الملاحظات: [الصق النقاط الرئيسية]". أرفق الملاحظة الحالية أو سمّها لتدخل في السياق، ثم انسخ الناتج إلى الملاحظة.
+- **توسيع المحتوى:** حدّد مخططًا على شكل نقاط واطلب من المحادثة تحويله إلى نص متصل بالأسلوب نفسه، أو احفظ هذا التوجيه أمرًا مخصصًا في Copilot لإعادة استخدامه.
+- **المراجعة الأسبوعية:** "لخّص ملاحظات هذا الأسبوع في الإنجازات والعوائق والخطوات التالية." حدّد الملاحظات أو المجلد، وتحقّق من الملاحظات التي استخدمتها الإجابة قبل الاعتماد عليها.
+- يستبدل Obsidian مع إضافة Copilot المُوجَّهة إلى نسخة Ollama محلية ميزة Notion AI في صياغة الوثائق وتوسيع المحتوى والأسئلة والأجوبة عن ملاحظاتك — مع معالجة محلية بالكامل ودون إرسال أي محتوى إلى خادم خارجي.
+- Free وPlus: تجربة فقط؛ $24 للمستخدم عند الدفع الشهري
+- **إضافة متصفح تتلقى الخطأ 403 من Ollama.** يقبل Ollama افتراضيًا الطلبات عابرة المصدر من 127.0.0.1 و0.0.0.0 فقط. أضف مصدر الإضافة إلى `OLLAMA_ORIGINS`؛ أما الرمز الشامل مثل `chrome-extension://*` فيتيح لكل الإضافات المثبتة الوصول إلى نموذجك.
+- Harper Desktop (نسخة تجريبية) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Harper في متجر Chrome الإلكتروني — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot لـ Obsidian: البحث في المخزن وMiyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- الأسئلة الشائعة في Ollama (المصادر المسموح بها) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- إضافة المتصفح inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- وكلاء Notion المخصصون والأرصدة — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- لا، عند ضبطها لاستخدام نسخة Ollama محلية. تدعم الإضافة نماذج LLM السحابية (OpenAI وAnthropic) ونماذج Ollama المحلية. عند اختيار Ollama مزوّدًا للنموذج وإدخال عنوان localhost، تتم كل معالجة الذكاء الاصطناعي محليًا. لا يُرسل أي محتوى من الملاحظات إلى الخارج. تحقق من ذلك بمراقبة حركة الشبكة بأداة مثل L
+- ليس مباشرةً — لم نعثر على امتداد متصفح لنموذج LLM محلي يضاهي تكامل Grammarly في حقول النص بالمتصفح. الحلول البديلة: (1) حدّد النص في Google Docs، وانسخه، والصقه في تطبيق الذكاء الاصطناعي المحلي، وانسخ النسخة المصححة، والصقها في مكانها؛ (2) أداة اختصار تعالج النص المحدد وتستبدله (يتطلب Raycast مع الن
+- كيف أصحّح القواعد في يومياتي من دون رفعها إلى الإنترنت؟
+- شغّل نموذجًا صغيرًا في Ollama أو LM Studio على حاسوبك، مثل Qwen3.5 4B على جهاز بذاكرة 8 GB، مع التوجيه: "صحّح القواعد والإملاء فقط. حافظ على كلماتي ونبرتي. أعد النص المصحَّح فقط." أبقِ الميزات السحابية في التطبيق متوقفة، والصق تدوينة واحدة في كل مرة، وقارنها بالأصل قبل استبداله. وإذا كان تسطير الأخط
+- ما الذي تغيّر في Grammarly وNotion AI خلال 2026؟
+- أصبحت Grammarly جزءًا من Superhuman، وقد أُعلن ذلك أواخر 2025، وتذكر شروطها أن المزوّد هو Superhuman Platform Inc. (‏Grammarly, Inc. سابقًا). ويُعرض Grammarly Pro بسعر $12 شهريًا بفوترة سنوية أو $30 شهرًا بشهر. وفي Notion، تستهلك الوكلاء المخصصة (Custom Agents) أرصدة Notion مدفوعة منذ 4 مايو 2026، و
+- **Ollama로 실행하는 로컬 LLM은 텍스트를 클라우드 서비스로 보내지 않고도 Grammarly와 Notion AI의 핵심 기능을 대체합니다. Grammarly 대체: Qwen3.5 4B 이상의 모든 모델에서 프롬프트 템플릿("이 단락의 문법을 교정하고 문체를 개선하세요. 교정된 텍스트만 반환하세요.")으로 문법 및 문체 교정. Notion AI 대체: Copilot 플러그인을 Ollama에 연결한 Obsidian으로 문서 초안 작성과 메모 Q&A. 프라이버시 근거는 구체적입니다: Grammarly 서비스 약관(Section 7
+- Notion AI 대체: Obsidian + Copilot 플러그인을 Ollama에 연결 — 메모 Q&A, 문서 초안 작성, 콘텐츠 확장.
+- **Notion AI 대체는 더 완전하지만, Notion의 AI를 떠난다는 뜻입니다.** Notion은 Notion AI를 로컬 모델에 연결하는 방법을 문서화하지 않았습니다. 로컬 Ollama 인스턴스에 연결한 Copilot 플러그인이 있는 Obsidian은 문서 초안 작성, 콘텐츠 확장, 메모 Q&A에서 대등한 기능을 제공하며 모든 처리가 로컬에서 이루어집니다. Notion에 머무르려면 Notion API를 통해 AI 단계를 직접 실행하는 방법뿐입니다.
+- **인라인 밑줄이 필요하면 규칙 기반 검사기를 추가하세요.** Harper(로컬, 영어 전용)와 자체 호스팅 LanguageTool 서버는 지원되는 편집기에서 입력 중 오류에 밑줄을 긋습니다. Harper의 기여자 문서는 Chrome 확장에서의 Google Docs 지원을 설명하지만 프로젝트는 아직 초기 단계라고 밝히고 있으며(저희는 테스트하지 않았습니다), Docs에서 LLM 재작성은 선택 → 재작성 → 붙여넣기 워크플로우로 남습니다. Mac에서는 베타 버전인 Harper Desktop으로 다른 앱의 입력란에도 밑줄 표시를 넓힐 
+- **설정은 한 번이면 됩니다.** Ollama 설치 + 모델 다운로드 + Obsidian 플러그인 구성은 일회성 설정입니다.
+- **Notion AI 비용:** Business 플랜에 포함(연간 결제 시 사용자당 월 약 $20); Free와 Plus 플랜은 체험만 제공. 월 단위 결제 시 Business는 사용자당 $24입니다.
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop)(베타)
+- **Google Docs에서 Harper:** Chrome 웹 스토어 소개 페이지는 지원 사이트로 Google Docs를 명시합니다. 기여자 문서에 따르면 Docs가 텍스트를 canvas에 그리기 때문에 우회 방식에 의존하며, 확장 프로그램은 초기 단계라고 설명합니다. PromptQuorum은 Docs에서 테스트하지 않았으므로 문서 사본에서 먼저 써 보십시오.
+- **Mac 앱 전반의 밑줄 표시:** Harper Desktop은 macOS 14 이상용 무료 베타로 입력란의 오류에 밑줄을 긋습니다. 명시된 앱에는 Gmail, Notion, Slack, Obsidian이 포함됩니다. LLM 없이 Mac에서 실행되며 영어만 검사합니다. PromptQuorum은 테스트하지 않았습니다.
+- Obsidian에서 Notion AI 대체하기: Ollama를 설치해 모델을 받고, Obsidian을 설치한 뒤 Ollama를 제공자로 지정한 Copilot 플러그인을 추가합니다. vault 전체를 의미 기반으로 검색하려면 Miyo를 더한 다음, 내 컴퓨터에서 문서를 작성하고 메모를 조회합니다.
+- **Copilot 플러그인을 설치합니다**(커뮤니티 플러그인에서 "Copilot" 검색, [Copilot for Obsidian 리뷰](/ko/power-local-llm/copilot-for-obsidian-review) 참고). Settings → Copilot → BYOK에서 Add a provider → Ollama를 선택합니다. 로컬 주소는 `http://localhost:11434/v1`입니다. 이후 채팅 사이드바에서 모델을 고릅니다. 로컬 모델에는 Copilot 라이선스가 필요 없으며, Copilot이 호스팅하는 모델과
+- **메모에 관해 질문할 수 있도록 vault 검색을 추가합니다.** Copilot 4는 의미 기반 검색을 별도의 로컬 검색 앱 [Miyo](https://miyo.md)로 옮겼습니다. Settings → Copilot → Miyo에서 연결한 뒤 특정 주제에 대해 무엇을 적었는지 물으면 관련 발췌가 모델에 전달됩니다. Smart Connections 플러그인은 내장 로컬 임베딩 모델로 관련 메모를 계속 찾아 주지만, 무료 핵심 버전에는 더 이상 채팅이 없습니다.
+- **문서 초안 작성:** Copilot 채팅에 "다음 메모를 바탕으로 [주제]에 대한 [문서 유형] 초안을 작성해 주세요: [핵심 내용 붙여넣기]"라고 입력합니다. 현재 메모를 첨부하거나 이름을 지정해 맥락에 포함한 뒤 결과를 메모에 복사합니다.
+- **콘텐츠 확장:** 글머리 기호 개요를 선택해 같은 문체의 글로 바꿔 달라고 요청하거나, 이 지시를 Copilot 사용자 명령으로 저장해 재사용합니다.
+- **주간 검토:** "이번 주 메모를 성과, 장애물, 다음 행동으로 정리해 주세요." 대상 메모나 폴더를 지정하고, 답변이 어떤 메모를 사용했는지 확인한 뒤 활용하세요.
+- 로컬 Ollama 인스턴스에 연결한 Copilot 플러그인이 있는 Obsidian은 문서 초안 작성, 콘텐츠 확장, 메모 Q&A에서 Notion AI를 대체합니다 — 모든 처리가 로컬에서 이루어지고 어떤 외부 서버로도 콘텐츠가 전송되지 않습니다.
+- Free·Plus: 체험만; 월 결제 시 사용자당 $24
+- **브라우저 확장이 Ollama에서 403 오류를 받습니다.** Ollama는 기본적으로 127.0.0.1과 0.0.0.0의 교차 출처 요청만 허용합니다. 확장 프로그램의 오리진을 `OLLAMA_ORIGINS`에 추가하십시오. `chrome-extension://*` 같은 와일드카드는 설치된 모든 확장 프로그램이 모델에 접근하도록 허용합니다.
+- Harper Desktop(베타) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Chrome 웹 스토어의 Harper — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot for Obsidian: vault 검색과 Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- Ollama FAQ(허용 오리진) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- 브라우저 확장 inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents와 크레딧 — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- 로컬 Ollama 인스턴스를 사용하도록 구성된 경우에는 그렇지 않습니다. 플러그인은 클라우드 LLM(OpenAI, Anthropic)과 로컬 Ollama를 모두 지원합니다. Ollama를 LLM 제공자로 선택하고 localhost URL을 입력하면 모든 AI 처리가 로컬에서 이루어집니다. 어떤 메모 콘텐츠도 외부로 전송되지 않습니다. 감사 수준의 검증이 필요하다면 Little Snitch(macOS)나 Wireshark 같은 도구로 네트워크 트래픽을 모니터링하여 확인하세요. Copilot이 호스팅하는 모델과 유료 클라우드 기능은 다
+- 직접은 불가능합니다 — 브라우저 텍스트 필드에서 Grammarly의 통합에 필적하는 로컬 LLM 브라우저 확장은 찾지 못했습니다. 우회 방법: (1) Google Docs에서 텍스트를 선택해 복사하고, 로컬 AI 앱에 붙여넣고, 교정된 버전을 복사해 다시 붙여넣기; (2) 선택한 텍스트를 처리해 대체하는 단축키 도구(로컬 모델을 쓰는 Raycast는 Pro가 필요하고, Ollama API를 호출하는 AutoHotkey 스크립트는 무료); (3) 선택한 텍스트를 읽고 로컬 Ollama API를 호출하는 커스텀 Chrome 확장(Git
+- 일기를 업로드하지 않고 문법을 다듬으려면 어떻게 합니까?
+- 내 컴퓨터의 Ollama나 LM Studio에서 소형 모델(8 GB 기기라면 Qwen3.5 4B 등)을 실행하고 "문법과 맞춤법만 고치고, 내 표현과 어조는 유지하며, 교정된 본문만 반환하세요"라고 지시합니다. 앱의 클라우드 기능은 끄고, 한 편씩 붙여넣은 뒤 바꾸기 전에 원문과 비교하십시오. 오타 밑줄 표시로 충분하다면 Harper가 모델 없이 기기에서 검사합니다. 다만 동기화나 백업 서비스는 여전히 일기를 기기 밖으로 복사할 수 있습니다.
+- 2026년에 Grammarly와 Notion AI는 무엇이 달라졌습니까?
+- Grammarly는 2025년 말 발표에 따라 현재 Superhuman에 속하며, 약관은 Superhuman Platform Inc.(구 Grammarly, Inc.)를 제공자로 명시합니다. Grammarly Pro의 표시 가격은 연간 결제 시 월 $12, 월 단위 결제 시 $30입니다. Notion에서는 2026년 5월 4일부터 Custom Agents가 유료 Notion 크레딧을 사용하며, Business와 Enterprise 좌석에는 월간 크레딧이 포함됩니다. 확인한 문서에서는 두 제품 모두 자체 로컬 모델에 연결하는 옵션을 
+
+## 2026-12-13 (vs origin/main)
+- **A local LLM running through Ollama replaces the core of Grammarly and Notion AI without sending your text to a cloud service. For Grammarly: grammar and style correction through a prompt template ("Correct the grammar and improve the style of this paragraph. Return only the corrected text.") on an
+- Notion AI replacement: Obsidian + Copilot plugin pointed at Ollama — AI Q&A over notes, document drafting, content expansion.
+- **Notion AI replacement is more complete, but it means leaving Notion\'s AI.** Notion does not document a way to point Notion AI at a local model. Obsidian with the Copilot plugin pointed at a local Ollama instance matches document drafting, content expansion, and AI Q&A over notes — with all proces
+- **For inline underlines, add a rule-based checker.** Harper (local, English only) and a self-hosted LanguageTool server underline errors as you type in supported editors. Harper\'s contributor documentation describes Google Docs support in its Chrome extension, which the project still calls early-st
+- **Setup is a one-time job.** Ollama installation + model download + Obsidian plugin configuration is a one-time setup.
+- **Notion AI cost:** included in the Business plan (about $20/user/month billed annually); Free and Plus plans get a trial only. Billed monthly, Business costs $24 per user.
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop) (beta)
+- Rule-based, on-device, no LLM
+- Text fields in most macOS apps
+- macOS 14+ only; English only; beta
+- **Harper in Google Docs:** Harper\'s Chrome Web Store listing names Google Docs among the supported sites. Its contributor documentation explains that this relies on a workaround, because Docs draws text on a canvas, and calls the extension early-stage. PromptQuorum has not tested it in Docs, so try
+- **Gmail:** PromptQuorum has not tested Harper in Gmail. If no underlines appear, try turning off Gmail\'s built-in grammar check, or use the select-and-rewrite workflow for drafts.
+- **Underlines across Mac apps:** Harper Desktop is a free beta for macOS 14 and later that underlines errors in text fields, with Gmail, Notion, Slack and Obsidian among the apps it names. It runs on the Mac without an LLM and checks English only. PromptQuorum has not tested it.
+- Notion AI replacement setup in Obsidian: install Ollama and pull a model, install Obsidian, add the Copilot plugin with Ollama as provider, optionally add Miyo for meaning-based vault search, then draft and query notes on your own machine.
+- **Install the Copilot plugin** (Community Plugins → search "Copilot"; see the [Copilot for Obsidian review](/power-local-llm/copilot-for-obsidian-review)). Under Settings → Copilot → BYOK, choose Add a provider → Ollama; the local address is `http://localhost:11434/v1`. Then pick your model in the c
+- **Add vault search for questions about your notes.** Copilot version 4 moved meaning-based search to [Miyo](https://miyo.md), a separate local search app: connect it under Settings → Copilot → Miyo, then ask what you wrote about a topic, and matching excerpts go to your model. The Smart Connections 
+- **Document drafting:** in the Copilot chat, type "Draft a [document type] about [topic] based on these notes: [paste key points]". Attach or name the current note so it is included as context, then copy the result into the note.
+- **Content expansion:** select a bullet-point outline and ask the chat to turn it into prose in the same register, or save that instruction as a custom Copilot command so you can reuse it.
+- **Weekly review:** "Summarise these notes from this week as wins, blockers, and next actions." Name the notes or folder to include, and check which notes the answer used before you rely on it.
+- Obsidian with the Copilot plugin pointed at a local Ollama instance replaces Notion AI for document drafting, content expansion, and AI Q&A over your notes — with all processing local and no content transmitted to any external server.
+- **Local LLM data flow:** no external transmission. Ollama listens on localhost by default and inference makes no outbound connection. The model weights are static files on disk; your text is processed in memory. Ollama also offers cloud-hosted models (tags marked cloud), which send prompts to Ollama
+- Free and Plus: trial only; $24/user if billed monthly
+- **A browser extension gets error 403 from Ollama.** By default Ollama accepts cross-origin requests only from 127.0.0.1 and 0.0.0.0. Add the extension\'s own origin to `OLLAMA_ORIGINS`; a wildcard such as `chrome-extension://*` lets every installed extension reach your model.
+- Harper Desktop (beta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Harper in the Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot for Obsidian: vault search and Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- Ollama FAQ (allowed origins) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- inline-scribe browser extension — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents and credits — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- Not when configured to use a local Ollama instance. The plugin supports both cloud LLMs (OpenAI, Anthropic) and local Ollama. When you select Ollama as the LLM provider and enter the localhost URL, all AI processing is done locally. No note content is transmitted externally. Confirm this by monitori
+- Not directly — we did not find a local LLM browser extension that matches Grammarly\'s integration in browser text fields. The workaround options are: (1) select text in Google Docs, copy, paste into your local AI app, copy the corrected version, paste back; (2) a hotkey tool that processes selected
+- How can I clean up grammar in journal entries without uploading them?
+- Run a small model in Ollama or LM Studio on your own computer, for example Qwen3.5 4B on an 8 GB machine, with the instruction "Fix grammar and spelling only. Keep my wording and voice. Return only the corrected text." Keep any cloud features of the app switched off, paste one entry at a time, and c
+- What changed for Grammarly and Notion AI in 2026?
+- Grammarly is now part of Superhuman, a change announced in late 2025; its Terms name Superhuman Platform Inc. (formerly Grammarly, Inc.) as the provider. Grammarly Pro is listed at $12 per month billed annually or $30 month to month. At Notion, Custom Agents have used paid Notion credits since 4 May
+- **Un LLM local ejecutado mediante Ollama reemplaza el núcleo de Grammarly y Notion AI sin enviar tu texto a un servicio en la nube. Para Grammarly: corrección gramatical y de estilo mediante una plantilla de prompt ("Corrige la gramática y mejora el estilo de este párrafo. Devuelve solo el texto cor
+- Reemplazo de Notion AI: Obsidian + plugin Copilot apuntando a Ollama — preguntas y respuestas sobre notas, redacción de documentos, expansión de contenido.
+- **El reemplazo de Notion AI es más completo, pero implica dejar la IA de Notion.** Notion no documenta ninguna forma de apuntar Notion AI a un modelo local. Obsidian con el plugin Copilot apuntando a una instancia local de Ollama iguala la redacción de documentos, la expansión de contenido y las pre
+- **Para subrayados en línea, añade un corrector basado en reglas.** Harper (local, solo inglés) y un servidor LanguageTool autoalojado subrayan errores mientras escribes en los editores compatibles. La documentación para colaboradores de Harper describe compatibilidad con Google Docs en su extensión 
+- **La configuración se hace una sola vez.** Instalar Ollama, descargar el modelo y configurar el plugin de Obsidian es una configuración única.
+- **Coste de Notion AI:** incluido en el plan Business (unos $20/usuario/mes facturado anualmente); los planes Free y Plus solo tienen una prueba. Con pago mensual, Business cuesta $24 por usuario.
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop) (beta)
+- Basado en reglas, en el dispositivo, sin LLM
+- Campos de texto de la mayoría de apps de macOS
+- Solo macOS 14+; solo inglés; beta
+- **Harper en Google Docs:** la ficha de Harper en Chrome Web Store incluye Google Docs entre los sitios compatibles. Su documentación para colaboradores explica que se apoya en una solución alternativa, porque Docs dibuja el texto en un lienzo, y describe la extensión como en fase inicial. PromptQuor
+- **Gmail:** PromptQuorum no ha probado Harper en Gmail. Si no aparecen subrayados, prueba a desactivar el corrector integrado de Gmail o usa el flujo de seleccionar y reescribir.
+- **Subrayados en las apps del Mac:** Harper Desktop es una beta gratuita para macOS 14 o posterior que subraya errores en campos de texto; entre las apps que cita están Gmail, Notion, Slack y Obsidian. Funciona en el Mac sin LLM y solo revisa inglés. PromptQuorum no la ha probado.
+- Cómo reemplazar Notion AI en Obsidian: instala Ollama y descarga un modelo, instala Obsidian, añade el plugin Copilot con Ollama como proveedor, añade Miyo si quieres búsqueda por significado en todo el vault, y redacta y consulta tus notas en tu propio equipo.
+- **Instala el plugin Copilot** (Plugins de la comunidad → busca "Copilot"; consulta la [reseña de Copilot para Obsidian](/es/power-local-llm/copilot-for-obsidian-review)). En Settings → Copilot → BYOK, elige Add a provider → Ollama; la dirección local es `http://localhost:11434/v1`. Después seleccion
+- **Añade búsqueda en el vault para preguntar sobre tus notas.** Copilot 4 trasladó la búsqueda por significado a [Miyo](https://miyo.md), una app de búsqueda local independiente: conéctala en Settings → Copilot → Miyo y pregunta qué escribiste sobre un tema; los fragmentos relacionados se envían a tu
+- **Redacción de documentos:** en el chat de Copilot, escribe "Redacta un [tipo de documento] sobre [tema] a partir de estas notas: [pega los puntos clave]". Adjunta o nombra la nota actual para que se use como contexto y copia el resultado en la nota.
+- **Expansión de contenido:** selecciona un esquema con viñetas y pide al chat que lo convierta en prosa con el mismo registro, o guarda esa instrucción como comando personalizado de Copilot para reutilizarla.
+- **Revisión semanal:** "Resume estas notas de la semana en logros, bloqueos y próximas acciones." Indica las notas o la carpeta y comprueba qué notas usó la respuesta antes de fiarte de ella.
+- Obsidian con el plugin Copilot apuntando a una instancia local de Ollama reemplaza a Notion AI para redacción de documentos, expansión de contenido y preguntas y respuestas sobre notas con IA — con todo el procesamiento en local y sin contenido transmitido a ningún servidor externo.
+- **Flujo de datos de LLM local:** sin transmisión externa. Ollama escucha en localhost por defecto y la inferencia no realiza ninguna conexión saliente. Los pesos del modelo son archivos estáticos en el disco; tu texto se procesa en memoria. Ollama también ofrece modelos alojados en la nube (etiqueta
+- **Reemplazar ambas herramientas elimina la suscripción de Grammarly y la parte de IA del plan de Notion.** La configuración del LLM local es gratuita en software; el único coste continuo es la electricidad. La vista en euros de las páginas de precios muestra 12 € para Grammarly Pro y 19,50 € por pue
+- Free y Plus: solo prueba; $24/usuario con pago mensual
+- **Una extensión del navegador recibe el error 403 de Ollama.** Por defecto Ollama solo acepta peticiones de origen cruzado desde 127.0.0.1 y 0.0.0.0. Añade el origen de la extensión a `OLLAMA_ORIGINS`; un comodín como `chrome-extension://*` permite que cualquier extensión instalada acceda a tu model
+- Harper Desktop (beta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Harper en Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot para Obsidian: búsqueda en el vault y Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- Preguntas frecuentes de Ollama (orígenes permitidos) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- Extensión de navegador inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents y créditos — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- No cuando está configurado para usar una instancia local de Ollama. El plugin admite tanto LLM en la nube (OpenAI, Anthropic) como Ollama local. Cuando seleccionas Ollama como proveedor de LLM e introduces la URL de localhost, todo el procesamiento de IA se realiza en local. No se transmite ningún c
+- No directamente — no encontramos una extensión de navegador con LLM local que iguale la integración de Grammarly en los campos de texto del navegador. Las soluciones alternativas son: (1) seleccionar texto en Google Docs, copiar, pegar en tu app de IA local, copiar la versión corregida y pegarla de 
+- ¿Cómo corrijo la gramática de mi diario sin subirlo a ningún servidor?
+- Ejecuta un modelo pequeño en Ollama o LM Studio en tu propio equipo, por ejemplo Qwen3.5 4B en una máquina de 8 GB, con la instrucción "Corrige solo gramática y ortografía. Conserva mis palabras y mi voz. Devuelve solo el texto corregido." Mantén desactivadas las funciones en la nube de la app, pega
+- ¿Qué cambió en Grammarly y Notion AI en 2026?
+- Grammarly forma ahora parte de Superhuman, un cambio anunciado a finales de 2025; sus Términos nombran a Superhuman Platform Inc. (antes Grammarly, Inc.) como proveedor. Grammarly Pro figura a $12 al mes con facturación anual o $30 mes a mes. En Notion, los Custom Agents consumen créditos de Notion 
+- **Um LLM local executado via Ollama substitui o núcleo do Grammarly e do Notion AI sem enviar seu texto a um serviço na nuvem. Para o Grammarly: correção gramatical e de estilo por meio de um template de prompt ("Corrija a gramática e melhore o estilo deste parágrafo. Retorne apenas o texto corrigid
+- Substituição do Notion AI: Obsidian + plugin Copilot apontando para o Ollama — perguntas e respostas sobre anotações, redação de documentos, expansão de conteúdo.
+- **A substituição do Notion AI é mais completa, mas exige abandonar a IA do Notion.** O Notion não documenta uma forma de apontar o Notion AI para um modelo local. Obsidian com o plugin Copilot apontando para uma instância local do Ollama iguala a redação de documentos, a expansão de conteúdo e as pe
+- **Para sublinhados inline, adicione um verificador baseado em regras.** O Harper (local, apenas inglês) e um servidor LanguageTool auto-hospedado sublinham erros enquanto você digita nos editores compatíveis. A documentação para colaboradores do Harper descreve suporte ao Google Docs na extensão par
+- **A configuração é feita uma única vez.** Instalação do Ollama + download do modelo + configuração do plugin do Obsidian é um processo único.
+- **Custo do Notion AI:** incluído no plano Business (cerca de $20/usuário/mês com cobrança anual); os planos Free e Plus têm apenas um período de teste. Na cobrança mensal, o Business custa $24 por usuário.
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop) (beta)
+- Baseado em regras, no dispositivo, sem LLM
+- Campos de texto da maioria dos apps do macOS
+- Só macOS 14+; só inglês; beta
+- **Harper no Google Docs:** a página do Harper na Chrome Web Store cita o Google Docs entre os sites compatíveis. A documentação para colaboradores explica que isso depende de um contorno técnico, porque o Docs desenha o texto em um canvas, e descreve a extensão como em estágio inicial. A PromptQuoru
+- **Gmail:** a PromptQuorum não testou o Harper no Gmail. Se não aparecerem sublinhados, tente desativar o corretor embutido do Gmail ou use o fluxo de selecionar e reescrever.
+- **Sublinhados nos apps do Mac:** o Harper Desktop é um beta gratuito para macOS 14 ou superior que sublinha erros em campos de texto; entre os apps citados estão Gmail, Notion, Slack e Obsidian. Roda no Mac sem LLM e revisa apenas inglês. A PromptQuorum não o testou.
+- Como substituir o Notion AI no Obsidian: instale o Ollama e baixe um modelo, instale o Obsidian, adicione o plugin Copilot com o Ollama como provedor, adicione o Miyo se quiser busca por significado em todo o vault e redija e consulte suas notas no seu próprio computador.
+- **Instale o plugin Copilot** (Plugins da comunidade → busque "Copilot"; veja a [análise do Copilot para Obsidian](/pt/power-local-llm/copilot-for-obsidian-review)). Em Settings → Copilot → BYOK, escolha Add a provider → Ollama; o endereço local é `http://localhost:11434/v1`. Depois selecione seu mod
+- **Adicione busca no vault para perguntar sobre suas notas.** O Copilot 4 transferiu a busca por significado para o [Miyo](https://miyo.md), um app de busca local separado: conecte-o em Settings → Copilot → Miyo e pergunte o que você escreveu sobre um tema; os trechos correspondentes vão para o seu m
+- **Redação de documentos:** no chat do Copilot, digite "Redija um [tipo de documento] sobre [tema] com base nestas notas: [cole os pontos principais]". Anexe ou cite a nota atual para que entre como contexto e copie o resultado para a nota.
+- **Expansão de conteúdo:** selecione um esboço em tópicos e peça ao chat que o transforme em texto corrido no mesmo registro, ou salve essa instrução como comando personalizado do Copilot para reutilizar.
+- **Revisão semanal:** "Resuma estas notas da semana em conquistas, bloqueios e próximas ações." Indique as notas ou a pasta e confira quais notas a resposta usou antes de confiar nela.
+- Obsidian com o plugin Copilot apontando para uma instância local do Ollama substitui o Notion AI para redação de documentos, expansão de conteúdo e perguntas e respostas sobre anotações com IA — com todo o processamento local e sem conteúdo transmitido a nenhum servidor externo.
+- **Fluxo de dados do LLM local:** nenhuma transmissão externa. O Ollama escuta no localhost por padrão e a inferência não faz conexão de saída. Os pesos do modelo são arquivos estáticos no disco; seu texto é processado em memória. O Ollama também oferece modelos hospedados na nuvem (tags marcadas com
+- Free e Plus: só teste; $24/usuário na cobrança mensal
+- **Uma extensão do navegador recebe o erro 403 do Ollama.** Por padrão, o Ollama só aceita requisições de origem cruzada de 127.0.0.1 e 0.0.0.0. Adicione a origem da extensão em `OLLAMA_ORIGINS`; um curinga como `chrome-extension://*` permite que qualquer extensão instalada acesse seu modelo.
+- Harper Desktop (beta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Harper na Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot para Obsidian: busca no vault e Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- FAQ do Ollama (origens permitidas) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- Extensão de navegador inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents e créditos — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- Não quando configurado para usar uma instância local do Ollama. O plugin suporta tanto LLMs na nuvem (OpenAI, Anthropic) quanto o Ollama local. Quando você seleciona o Ollama como provedor de LLM e insere a URL do localhost, todo o processamento de IA é feito localmente. Nenhum conteúdo das anotaçõe
+- Não diretamente — não encontramos uma extensão de navegador de LLM local que iguale a integração do Grammarly nos campos de texto do navegador. As soluções alternativas são: (1) selecionar o texto no Google Docs, copiar, colar no seu app de IA local, copiar a versão corrigida e colar de volta; (2) u
+- Como corrigir a gramática do meu diário sem enviá-lo para a nuvem?
+- Rode um modelo pequeno no Ollama ou no LM Studio no seu próprio computador, por exemplo o Qwen3.5 4B em uma máquina de 8 GB, com a instrução "Corrija apenas gramática e ortografia. Mantenha minhas palavras e meu tom. Devolva somente o texto corrigido." Deixe desligados os recursos de nuvem do app, c
+- O que mudou no Grammarly e no Notion AI em 2026?
+- O Grammarly agora faz parte da Superhuman, mudança anunciada no fim de 2025; os Termos citam a Superhuman Platform Inc. (antiga Grammarly, Inc.) como fornecedora. O Grammarly Pro é listado a $12 por mês com cobrança anual ou $30 no plano mensal. No Notion, os Custom Agents consomem créditos pagos do
+- **Ein lokales LLM, das über Ollama läuft, ersetzt den Kern von Grammarly und Notion AI, ohne Ihren Text an einen Cloud-Dienst zu senden. Für Grammarly: Grammatik- und Stilkorrektur über eine Prompt-Vorlage ("Korrigiere die Grammatik und verbessere den Stil dieses Absatzes. Gib nur den korrigierten T
+- Notion-AI-Ersatz: Obsidian + Copilot-Plugin auf Ollama — KI-Q&A über Notizen, Dokumentenentwurf, Inhaltsausbau.
+- **Der Notion-AI-Ersatz ist vollständiger, bedeutet aber, Notions KI zu verlassen.** Notion dokumentiert keine Möglichkeit, Notion AI auf ein lokales Modell umzustellen. Obsidian mit dem Copilot-Plugin auf einer lokalen Ollama-Instanz bildet Dokumentenentwurf, Inhaltsausbau und KI-Q&A über Notizen ab
+- **Für Unterstreichungen beim Tippen ergänzen Sie einen regelbasierten Prüfer.** Harper (lokal, nur Englisch) und ein selbst gehosteter LanguageTool-Server unterstreichen Fehler beim Tippen in unterstützten Editoren. Harpers Contributor-Dokumentation beschreibt Google-Docs-Unterstützung in der Chrome
+- **Die Einrichtung ist einmalig.** Ollama-Installation + Modell-Download + Obsidian-Plugin-Konfiguration sind eine einmalige Einrichtung.
+- **Notion-AI-Kosten:** im Business-Tarif enthalten (rund 20 $/Nutzer/Monat bei jährlicher Abrechnung); Free- und Plus-Tarif erhalten nur eine Testphase. Bei monatlicher Zahlung kostet Business 24 $ pro Nutzer.
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop) (Beta)
+- Regelbasiert, auf dem Gerät, ohne LLM
+- Textfelder in den meisten macOS-Apps
+- Nur macOS 14+; nur Englisch; Beta
+- **Harper in Google Docs:** Der Eintrag im Chrome Web Store nennt Google Docs unter den unterstützten Seiten. Die Entwicklerdokumentation erklärt, dass dies auf einem Umweg beruht, weil Docs den Text auf ein Canvas zeichnet, und bezeichnet die Erweiterung als frühes Stadium. PromptQuorum hat sie in D
+- **Gmail:** PromptQuorum hat Harper in Gmail nicht getestet. Erscheinen keine Unterstreichungen, schalten Sie testweise Gmails eingebaute Grammatikprüfung aus oder nutzen Sie den Ablauf markieren und umschreiben.
+- **Unterstreichungen in Mac-Apps:** Harper Desktop ist eine kostenlose Beta ab macOS 14, die Fehler in Textfeldern unterstreicht; unter den genannten Apps sind Gmail, Notion, Slack und Obsidian. Sie läuft ohne LLM auf dem Mac und prüft nur Englisch. PromptQuorum hat sie nicht getestet.
+- Notion-AI-Ersatz in Obsidian einrichten: Ollama installieren und ein Modell laden, Obsidian installieren, das Copilot-Plugin mit Ollama als Anbieter hinzufügen, optional Miyo für die bedeutungsbasierte Vault-Suche ergänzen und dann Notizen auf dem eigenen Rechner entwerfen und abfragen.
+- **Copilot-Plugin installieren** (Community-Plugins → nach „Copilot“ suchen; siehe den [Testbericht zu Copilot für Obsidian](/de/power-local-llm/copilot-for-obsidian-review)). Wählen Sie unter Settings → Copilot → BYOK „Add a provider“ → Ollama; die lokale Adresse ist `http://localhost:11434/v1`. Dan
+- **Vault-Suche für Fragen zu Ihren Notizen ergänzen.** Copilot hat in Version 4 die bedeutungsbasierte Suche nach [Miyo](https://miyo.md) verlagert, eine separate lokale Such-App: Verbinden Sie sie unter Settings → Copilot → Miyo und fragen Sie, was Sie zu einem Thema geschrieben haben; passende Ausz
+- **Dokumente entwerfen:** Schreiben Sie im Copilot-Chat: „Entwirf ein [Dokumenttyp] über [Thema] auf Basis dieser Notizen: [Stichpunkte einfügen]“. Hängen Sie die aktuelle Notiz an oder nennen Sie sie, damit sie als Kontext dient, und kopieren Sie das Ergebnis in die Notiz.
+- **Inhalte ausbauen:** Markieren Sie eine Stichpunktgliederung und bitten Sie den Chat, daraus Fließtext im selben Stil zu machen, oder speichern Sie diese Anweisung als eigenen Copilot-Befehl zur Wiederverwendung.
+- **Wochenrückblick:** „Fasse diese Notizen der Woche als Erfolge, Blockaden und nächste Schritte zusammen.“ Nennen Sie die Notizen oder den Ordner und prüfen Sie, welche Notizen in die Antwort eingeflossen sind, bevor Sie sich darauf verlassen.
+- Obsidian mit dem Copilot-Plugin auf einer lokalen Ollama-Instanz ersetzt Notion AI für Dokumentenentwurf, Inhaltsausbau und KI-Q&A über Notizen — bei vollständig lokaler Verarbeitung und ohne Übertragung von Inhalten an externe Server.
+- **Lokales-LLM-Datenfluss:** keine externe Übertragung. Ollama lauscht standardmäßig auf localhost, und die Inferenz baut keine ausgehende Verbindung auf. Modellgewichte sind statische Dateien auf der Festplatte; Ihr Text wird im Speicher verarbeitet. Ollama bietet außerdem Cloud-Modelle an (Tags mit
+- **Wer beide Tools ersetzt, spart das Grammarly-Abo und den KI-Anteil des Notion-Tarifs.** Die lokale LLM-Einrichtung ist softwareseitig kostenlos; laufende Kosten entstehen nur durch Strom. Die Euro-Ansicht der Preisseiten zeigt 12 € für Grammarly Pro und 19,50 € pro Platz und Monat für Notion Busin
+- Free und Plus: nur Testversion; 24 $/Nutzer bei monatlicher Zahlung
+- **Eine Browser-Erweiterung erhält von Ollama den Fehler 403.** Standardmäßig akzeptiert Ollama Cross-Origin-Anfragen nur von 127.0.0.1 und 0.0.0.0. Tragen Sie die Origin der Erweiterung in `OLLAMA_ORIGINS` ein; ein Platzhalter wie `chrome-extension://*` gibt jeder installierten Erweiterung Zugriff a
+- Harper Desktop (Beta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Harper im Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot für Obsidian: Vault-Suche und Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- Ollama-FAQ (erlaubte Origins) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- Browser-Erweiterung inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents und Credits — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- Nicht, wenn es auf eine lokale Ollama-Instanz konfiguriert ist. Das Plugin unterstützt sowohl Cloud-LLMs (OpenAI, Anthropic) als auch lokales Ollama. Wenn Sie Ollama als LLM-Anbieter wählen und die localhost-URL eintragen, läuft die gesamte KI-Verarbeitung lokal. Keine Notiz wird extern übertragen. 
+- Nicht direkt — wir haben keine lokale-LLM-Browser-Erweiterung gefunden, die an die Integration von Grammarly in Browser-Textfelder heranreicht. Workarounds: (1) Text in Google Docs markieren, kopieren, in die lokale KI-App einfügen, korrigierte Version kopieren, zurück einfügen; (2) ein Hotkey-Tool,
+- Lokale LLMs verarbeiten personenbezogene Daten weiterhin im Sinne der DSGVO — der entscheidende Punkt ist jedoch, dass keine Übermittlung an einen Auftragsverarbeiter (Art. 28 DSGVO) stattfindet, weil die Daten den Rechner nicht verlassen. Für diesen Verarbeitungsschritt ist dann in der Regel kein A
+- Wie korrigiere ich die Grammatik in Tagebucheinträgen, ohne sie hochzuladen?
+- Lassen Sie ein kleines Modell in Ollama oder LM Studio auf dem eigenen Rechner laufen, etwa Qwen3.5 4B auf einem 8-GB-Gerät, mit der Anweisung „Korrigiere nur Grammatik und Rechtschreibung. Behalte Wortwahl und Ton bei. Gib nur den korrigierten Text zurück.“ Lassen Sie Cloud-Funktionen der App ausge
+- Was hat sich 2026 bei Grammarly und Notion AI geändert?
+- Grammarly gehört inzwischen zu Superhuman, angekündigt Ende 2025; die Nutzungsbedingungen nennen Superhuman Platform Inc. (früher Grammarly, Inc.) als Anbieter. Grammarly Pro kostet laut Liste 12 $ pro Monat bei jährlicher Abrechnung oder 30 $ bei monatlicher Zahlung. Bei Notion verbrauchen Custom A
+- **Un LLM local exécuté via Ollama remplace le cœur de Grammarly et de Notion AI sans envoyer votre texte à un service cloud. Pour Grammarly : correction grammaticale et stylistique via un modèle de prompt ("Corrige la grammaire et améliore le style de ce paragraphe. Renvoie uniquement le texte corri
+- Remplacement de Notion AI : Obsidian + plugin Copilot pointé sur Ollama — Q&R sur les notes, rédaction de documents, expansion de contenu.
+- **Remplacer Notion AI est plus complet, mais cela implique de quitter l\'IA de Notion.** Notion ne documente aucun moyen de pointer Notion AI sur un modèle local. Obsidian avec le plugin Copilot pointé sur une instance Ollama locale égale la rédaction, l\'expansion de contenu et les Q&R sur les note
+- **Pour des soulignements inline, ajoutez un correcteur à règles.** Harper (local, anglais uniquement) et un serveur LanguageTool auto-hébergé soulignent les erreurs pendant la frappe dans les éditeurs pris en charge. La documentation contributeurs de Harper décrit une prise en charge de Google Docs 
+- **La mise en place ne se fait qu’une fois.** Installation d\'Ollama + téléchargement du modèle + configuration du plugin Obsidian : une configuration ponctuelle.
+- **Coût Notion AI :** inclus dans l\'offre Business (environ 20 $/utilisateur/mois, facturation annuelle) ; les offres Free et Plus n\'ont qu\'un essai. En facturation mensuelle, Business coûte 24 $ par utilisateur.
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop) (bêta)
+- À règles, sur l\'appareil, sans LLM
+- Champs de texte de la plupart des apps macOS
+- macOS 14+ uniquement ; anglais seul ; bêta
+- **Harper dans Google Docs :** la fiche Harper du Chrome Web Store cite Google Docs parmi les sites pris en charge. La documentation des contributeurs explique que cela repose sur un contournement, car Docs dessine le texte sur un canevas, et qualifie l\'extension de balbutiante. PromptQuorum ne l\'a
+- **Gmail :** PromptQuorum n’a pas testé Harper dans Gmail. Si aucun soulignement n’apparaît, essayez de désactiver le correcteur intégré de Gmail ou passez par sélection et réécriture.
+- **Soulignements dans les apps Mac :** Harper Desktop est une bêta gratuite pour macOS 14 et plus qui souligne les erreurs dans les champs de texte ; Gmail, Notion, Slack et Obsidian figurent parmi les apps citées. Elle fonctionne sur le Mac sans LLM et ne vérifie que l\'anglais. PromptQuorum ne l\'a
+- Remplacer Notion AI dans Obsidian : installez Ollama et téléchargez un modèle, installez Obsidian, ajoutez le plugin Copilot avec Ollama comme fournisseur, ajoutez au besoin Miyo pour la recherche sémantique dans le coffre, puis rédigez et interrogez vos notes sur votre machine.
+- **Installer le plugin Copilot** (Modules complémentaires → rechercher « Copilot » ; voir le [test de Copilot pour Obsidian](/fr/power-local-llm/copilot-for-obsidian-review)). Dans Settings → Copilot → BYOK, choisissez Add a provider → Ollama ; l\'adresse locale est `http://localhost:11434/v1`. Sélec
+- **Ajouter la recherche dans le coffre pour interroger vos notes.** Copilot 4 a déplacé la recherche sémantique vers [Miyo](https://miyo.md), une application de recherche locale distincte : connectez-la dans Settings → Copilot → Miyo, puis demandez ce que vous avez écrit sur un sujet ; les extraits c
+- **Rédaction de documents :** dans la discussion Copilot, écrivez « Rédige un [type de document] sur [sujet] à partir de ces notes : [collez les points clés] ». Joignez ou nommez la note courante pour qu\'elle serve de contexte, puis copiez le résultat dans la note.
+- **Développement du contenu :** sélectionnez un plan à puces et demandez à la discussion d\'en faire un texte suivi dans le même registre, ou enregistrez cette consigne comme commande Copilot personnalisée.
+- **Bilan hebdomadaire :** « Résume ces notes de la semaine en réussites, blocages et prochaines actions. » Indiquez les notes ou le dossier et vérifiez quelles notes la réponse a utilisées avant de vous y fier.
+- Obsidian avec le plugin Copilot pointé sur une instance Ollama locale remplace Notion AI pour la rédaction, l\'expansion de contenu et les Q&R sur les notes — avec un traitement entièrement local et sans transmission de contenu à un serveur externe.
+- **Flux de données LLM local :** aucune transmission externe. Ollama écoute sur localhost par défaut et l\'inférence n\'établit aucune connexion sortante. Les poids du modèle sont des fichiers statiques sur disque ; votre texte est traité en mémoire. Ollama propose aussi des modèles hébergés en ligne
+- **Remplacer les deux outils supprime l\'abonnement Grammarly et la part IA de l\'offre Notion.** La mise en place du LLM local est gratuite côté logiciel ; le seul coût récurrent est l\'électricité. La version en euros des pages de tarifs affiche 12 € pour Grammarly Pro et 19,50 € par poste et par m
+- Free et Plus : essai seul ; 24 $/util. en facturation mensuelle
+- **Une extension de navigateur reçoit l\'erreur 403 d\'Ollama.** Par défaut, Ollama n\'accepte les requêtes inter-origines que depuis 127.0.0.1 et 0.0.0.0. Ajoutez l\'origine de l\'extension à `OLLAMA_ORIGINS` ; un joker comme `chrome-extension://*` ouvre votre modèle à toutes les extensions installé
+- Harper Desktop (bêta) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Harper sur le Chrome Web Store — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot pour Obsidian : recherche dans le coffre et Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- FAQ Ollama (origines autorisées) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- Extension de navigateur inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents et crédits — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- Non, lorsqu\'il est configuré pour utiliser une instance Ollama locale. Le plugin prend en charge les LLM cloud (OpenAI, Anthropic) et Ollama local. Quand vous sélectionnez Ollama comme fournisseur LLM et indiquez l\'URL localhost, tout le traitement IA est local. Aucun contenu de note n\'est transm
+- Pas directement — nous n\'avons pas trouvé d\'extension navigateur LLM locale qui égale l\'intégration de Grammarly dans les champs de texte du navigateur. Les contournements : (1) sélectionner le texte dans Google Docs, copier, coller dans l\'app IA locale, copier la version corrigée, recoller ; (2
+- Comment corriger la grammaire d\'un journal intime sans l\'envoyer en ligne ?
+- Faites tourner un petit modèle dans Ollama ou LM Studio sur votre ordinateur, par exemple Qwen3.5 4B sur une machine de 8 Go, avec la consigne « Corrige uniquement la grammaire et l\'orthographe. Garde mes mots et mon ton. Ne renvoie que le texte corrigé. » Laissez désactivées les fonctions cloud de
+- Qu\'est-ce qui a changé pour Grammarly et Notion AI en 2026 ?
+- Grammarly fait désormais partie de Superhuman, un changement annoncé fin 2025 ; ses conditions désignent Superhuman Platform Inc. (anciennement Grammarly, Inc.) comme fournisseur. Grammarly Pro est affiché à 12 $ par mois en facturation annuelle ou 30 $ au mois. Chez Notion, les Custom Agents consom
+- **Ollamaで動かすローカルLLMは、GrammarlyとNotion AIの中核機能を、テキストをクラウドに送らずに置き換えます。Grammarlyの代替には、プロンプトテンプレート（「次の段落の文法を修正し、文体を改善してください。修正後の本文のみを返してください。」）をQwen3.5 4B以上のモデルに送るだけです。Notion AIの代替には、CopilotプラグインをOllamaに接続したObsidianで、文書のドラフト作成とメモへのQ&Aを行います。プライバシー上の違いは具体的です。Grammarlyの利用規約（第7.2条）は、サービスの運用と改善のためにコンテンツを使用する
+- Notion AI代替：Obsidian + CopilotプラグインをOllamaに接続 — メモへのAI Q&A、文書ドラフト、内容拡張。
+- **Notion AIの置き換えはより完全ですが、Notion AIから離れることを意味します。** Notion AIをローカルモデルに向ける方法は、Notionの公式ドキュメントには記載されていません。Copilotプラグインを入れたObsidianをローカルのOllamaに向けると、文書ドラフト、内容拡張、メモへのAI Q&Aを再現でき、処理はすべてローカルです。Notionに留まる場合は、Notion APIを通じてAIの工程を自分で実行するしかありません。
+- **インライン下線にはルールベースのチェッカーを追加します。** Harper（ローカル、英語のみ）とセルフホストのLanguageToolサーバーは、対応エディタで入力中にエラーへ下線を引きます。Harperのコントリビューター向けドキュメントは、Chrome拡張でのGoogle Docs対応を説明していますが、プロジェクト自身はまだ初期段階としており（当サイトでは未検証）、DocsでのLLMによる書き直しは「選択 → 書き直し → 貼り付け」のままです。Macでは、ベータ版のHarper Desktopで他のアプリの入力欄にも下線表示を広げられます。
+- **セットアップは一度だけです。** Ollamaのインストール、モデルのダウンロード、Obsidianプラグインの設定は1回きりです。
+- **Notion AI料金：** Businessプランに含まれます（年払いで約$20/ユーザー/月）。FreeプランとPlusプランはトライアルのみ。月払いの場合、Businessは1ユーザー$24です。
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop)（ベータ）
+- **Google DocsでのHarper：**Chrome ウェブストアの掲載ページは対応サイトとしてGoogle Docsを挙げています。一方、開発者向け文書によると、Docsは文字をcanvasに描画するため回避策で対応しており、拡張機能は初期段階と説明されています。PromptQuorumはDocsで検証していません。まず文書のコピーで試してください。
+- **Gmail：**PromptQuorumはGmailでのHarperを検証していません。下線が表示されない場合は、Gmail内蔵の文法チェックをオフにするか、選択して書き換える方法を使ってください。
+- **Macの各アプリで下線表示：**Harper DesktopはmacOS 14以降向けの無料ベータ版で、入力欄の誤りに下線を引きます。対応アプリとしてGmail、Notion、Slack、Obsidianなどを挙げています。LLMを使わずMac上で動作し、対象は英語のみです。PromptQuorumは検証していません。
+- ObsidianでのNotion AI代替手順：Ollamaをインストールしてモデルを取得し、Obsidianを導入、Ollamaをプロバイダーにした Copilot プラグインを追加します。Vault全体を意味で検索したい場合はMiyoを追加し、自分のマシン上で文書作成とメモ検索を行います。
+- **Copilotプラグインをインストール**（コミュニティプラグインで「Copilot」を検索。[Copilot for Obsidianのレビュー](/ja/power-local-llm/copilot-for-obsidian-review)も参照）。Settings → Copilot → BYOK で Add a provider → Ollama を選びます。ローカルのアドレスは `http://localhost:11434/v1` です。その後、チャットのサイドバーでモデルを選択します。ローカルモデルにCopilotのライセンスは不要です。Copilotがホストするモデルや有
+- **メモについて質問するためのVault検索を追加する。** Copilot 4では意味検索が別アプリのローカル検索ツール [Miyo](https://miyo.md) に移りました。Settings → Copilot → Miyo で接続し、「このテーマについて何を書いたか」と尋ねると、該当箇所がモデルに渡されます。Smart Connectionsプラグインは内蔵のローカル埋め込みモデルで関連メモを探せますが、無料の本体にはチャット機能がなくなりました。
+- **文書のドラフト作成：**Copilotのチャットに「次のメモをもとに［テーマ］の［文書の種類］を作成してください：［要点を貼り付け］」と入力します。現在のメモを添付するか名前を指定して文脈に含め、結果をメモにコピーします。
+- **内容の拡張：**箇条書きのアウトラインを選択し、同じ文体の文章にするようチャットに依頼します。この指示をCopilotのカスタムコマンドとして保存すると再利用できます。
+- **週次レビュー：**「今週のメモを成果、障害、次の行動にまとめてください」。対象のメモやフォルダーを指定し、回答がどのメモを使ったかを確認してから利用してください。
+- ローカルOllamaに接続したObsidian + Copilotプラグインで、Notion AIの文書ドラフト、内容拡張、メモQ&Aを置き換えられます — すべての処理はローカルで、外部サーバーへの送信はありません。
+- **ローカルLLMのデータフロー：** 外部送信なし。Ollamaはデフォルトでlocalhostで待ち受け、推論中に外部への接続は発生しません。モデルの重みはディスク上の静的ファイルで、テキストはメモリ内で処理されます。Ollamaにはクラウドで動くモデル（cloudと付くタグ）もあり、入力はOllamaのサービスに送られます。文章を端末内に留める必要がある場合は選ばないでください。
+- Free・Plusはトライアルのみ。月払いは$24/ユーザー
+- **ブラウザ拡張がOllamaから403エラーを受ける。** Ollamaは既定で127.0.0.1と0.0.0.0からのクロスオリジン要求のみを受け付けます。拡張機能のオリジンを `OLLAMA_ORIGINS` に追加してください。`chrome-extension://*` のようなワイルドカードは、インストール済みのすべての拡張機能にモデルへの接続を許可します。
+- Harper Desktop（ベータ版） — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Chrome ウェブストアの Harper — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot for Obsidian：Vault検索とMiyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- Ollama FAQ（許可するオリジン） — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- ブラウザ拡張 inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents とクレジット — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- ローカルOllamaインスタンスを使うよう設定すれば送りません。プラグインはクラウドLLM（OpenAI、Anthropic）とローカルOllamaの両方に対応します。LLMプロバイダにOllamaを選び、localhost URLを入力すると、AI処理はすべてローカルで行われます。メモ内容は外部に送信されません。監査レベルの確認が必要なら、Little Snitch（macOS）やWiresharkでネットワークトラフィックを観察して検証できます。Copilotがホストするモデルや有料のクラウド機能は別で、入力はBrevilabsに送信されます。モデル選択欄も確認してください。Copilot
+- 直接は使えません — ブラウザのテキストフィールドにおけるGrammarlyの統合に匹敵するローカルLLMブラウザ拡張は見つかりませんでした。回避策：（1）Google Docsでテキストを選択しコピー、ローカルAIアプリに貼り付け、修正版をコピーしGoogle Docsに戻す；（2）選択テキストを処理して置換するホットキーツール（Raycastでローカルモデルを使うにはProが必要。Ollama APIを呼ぶAutoHotkeyスクリプトは無料）；（3）選択テキストを読み取りローカルOllama APIを呼ぶカスタムChrome拡張（GitHubにオープンソーステンプレートあり）。いずれもG
+- 自分のパソコンのOllamaやLM Studioで小型モデル（8 GB機ならQwen3.5 4Bなど）を動かし、「文法と綴りだけを直し、言葉づかいと語り口は保って、修正後の本文のみを返してください」と指示します。アプリのクラウド機能はオフにし、1件ずつ貼り付け、置き換える前に原文と比較してください。誤字の下線表示で十分なら、Harperがモデルなしで端末内チェックします。ただし、同期やバックアップのサービスが日記を端末の外へコピーする可能性は残ります。
+- 2026年にGrammarlyとNotion AIは何が変わりましたか？
+- Grammarlyは現在Superhumanの一部です（2025年後半に発表）。利用規約はSuperhuman Platform Inc.（旧Grammarly, Inc.）を提供者としています。Grammarly Proの表示価格は年払いで月額$12、月払いは$30です。Notionでは2026年5月4日からCustom Agentsが有料のNotionクレジットを消費し、BusinessとEnterpriseの席には月次クレジットが含まれます。どちらの製品も、自分のローカルモデルに接続する方法は確認した文書に見当たりませんでした。
+- **通过 Ollama 运行的本地 LLM 可替代 Grammarly 与 Notion AI 的核心功能，而无需把文本发往云服务。Grammarly 替代：用一条提示词模板（"请修正以下段落的语法并改进文风。仅返回修正后的正文。"）配合 Qwen3.5 4B 及以上的任一模型，即可完成语法与文风修改。Notion AI 替代：在 Obsidian 中安装 Copilot 插件并指向 Ollama，实现文档起草与笔记问答。隐私差异是具体的：Grammarly 服务条款（第 7.2 条）授予其为运营和改进服务而使用您内容的许可，Notion AI 会把请求转发给第三方模型提供方，而本地模型在您自
+- Notion AI 替代：Obsidian + Copilot 插件指向 Ollama — 笔记 AI 问答、文档起草、内容扩写。
+- **Notion AI 的替代更完整，但意味着要离开 Notion 的 AI。** Notion 未记载将 Notion AI 指向本地模型的方法。Obsidian 加 Copilot 插件指向本地 Ollama，可对齐文档起草、内容扩写与笔记 AI 问答 — 全部本地处理。若想留在 Notion 中，只能通过 Notion API 自行运行 AI 这一步。
+- **想要内联划线，就再加一个规则型检查器。** Harper（本地运行，仅限英文）和自托管的 LanguageTool 服务器可在受支持的编辑器中边打字边划线标错。Harper 的贡献者文档称其 Chrome 扩展支持 Google Docs，但项目仍称该扩展处于早期阶段（我们未测试）；在 Docs 中，LLM 改写仍是"选中 → 改写 → 粘贴"的流程。在 Mac 上，测试版 Harper Desktop 可把下划线提示扩展到其他应用的文本框。
+- **只需部署一次。** 安装 Ollama、下载模型、配置 Obsidian 插件是一次性工作。
+- **Notion AI 价格：** 包含在 Business 套餐中（约 $20/用户/月，年付）；Free 与 Plus 套餐仅有试用。按月付费时，Business 为每用户 $24。
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop)（测试版）
+- **在 Google Docs 中使用 Harper：**其 Chrome 应用商店页面把 Google Docs 列为受支持的网站。贡献者文档则说明，由于 Docs 在画布上绘制文字，这依赖变通方案，并称该扩展仍处于早期阶段。PromptQuorum 未在 Docs 中测试过，请先在文档副本上试用。
+- **Gmail：**PromptQuorum 未在 Gmail 中测试过 Harper。如果没有出现下划线，可尝试关闭 Gmail 自带的语法检查，或改用“选中后改写”的流程。
+- **Mac 应用中的下划线提示：**Harper Desktop 是面向 macOS 14 及以上版本的免费测试版，会在文本框中标出错误，官方列出的应用包括 Gmail、Notion、Slack 和 Obsidian。它不使用 LLM，在 Mac 本机运行，仅检查英语。PromptQuorum 未测试过。
+- 在 Obsidian 中替代 Notion AI：安装 Ollama 并拉取模型，安装 Obsidian，添加 Copilot 插件并以 Ollama 作为提供方；如需按语义搜索整个仓库，可再添加 Miyo，然后在自己的电脑上起草和查询笔记。
+- **安装 Copilot 插件**（社区插件中搜索“Copilot”；参见 [Copilot for Obsidian 评测](/zh/power-local-llm/copilot-for-obsidian-review)）。在 Settings → Copilot → BYOK 中选择 Add a provider → Ollama，本地地址为 `http://localhost:11434/v1`，然后在聊天侧栏选择模型。使用本地模型无需 Copilot 许可证；Copilot 托管的模型和付费工具会把输入发送给开发商 Brevilabs。
+- **添加仓库搜索以便就笔记提问。** Copilot 4 已把语义搜索移至独立的本地搜索应用 [Miyo](https://miyo.md)：在 Settings → Copilot → Miyo 中连接后，询问“我写过哪些关于某主题的内容”，匹配的片段会交给你的模型。Smart Connections 插件仍可用内置的本地嵌入模型查找相关笔记，但其免费核心版本不再包含聊天功能。
+- **文档起草：**在 Copilot 聊天中输入“根据以下笔记起草一份关于［主题］的［文档类型］：［粘贴要点］”。附上或指明当前笔记作为上下文，再把结果复制到笔记中。
+- **内容扩写：**选中项目符号提纲，让聊天把它改写为同一文风的段落，也可把该指令保存为 Copilot 自定义命令反复使用。
+- **每周回顾：**“把本周这些笔记归纳为成果、阻碍和下一步行动。”指明笔记或文件夹，采用前先核对回答实际用了哪些笔记。
+- Obsidian 配合 Copilot 插件并指向本地 Ollama 实例，可替代 Notion AI 的文档起草、内容扩写与笔记问答 — 全部本地处理，不向任何外部服务器发送内容。
+- **本地 LLM 数据流：** 无外部传输。Ollama 默认监听 localhost，推理过程不建立任何出站连接。模型权重是磁盘上的静态文件；您的文本在内存中处理。Ollama 还提供云端托管模型（标签带 cloud），它们会把提示发送到 Ollama 的服务；如果文本必须留在本机，请不要选用。
+- Free 与 Plus 仅试用；按月付费 $24/用户
+- **浏览器扩展从 Ollama 收到 403 错误。** Ollama 默认只接受来自 127.0.0.1 和 0.0.0.0 的跨域请求。请把该扩展的来源加入 `OLLAMA_ORIGINS`；使用 `chrome-extension://*` 之类的通配符会让所有已安装的扩展都能访问你的模型。
+- Harper Desktop（测试版） — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Chrome 应用商店中的 Harper — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot for Obsidian：仓库搜索与 Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- Ollama 常见问题（允许的来源） — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- 浏览器扩展 inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents 与积分 — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- 配置为使用本地 Ollama 实例时不会。该插件同时支持云端 LLM（OpenAI、Anthropic）与本地 Ollama。当您把 LLM 提供方选为 Ollama 并填入 localhost URL，所有 AI 处理都在本地完成。任何笔记内容都不会被外发。需要审计级验证时，可在 macOS 用 Little Snitch、或用 Wireshark 监控网络流量加以确认。Copilot 托管的模型和付费云功能则不同：它们会把输入发送给 Brevilabs。还要检查模型选择器：Copilot Chat 可能列出免费的托管模型，其文档提醒这些模型的提供方可能记录提示内容。
+- 不能直接使用 — 我们没有找到能与 Grammarly 在浏览器文本框中的集成相媲美的本地 LLM 浏览器扩展。变通方案：（1）在 Google Docs 中选中文本、复制、粘贴到本地 AI 应用、复制修改版、再粘回 Google Docs；（2）用热键工具处理所选文本并替换（Raycast 使用本地模型需要 Pro；调用 Ollama API 的 AutoHotkey 脚本则免费）；（3）自研 Chrome 扩展，读取所选文本并调用本地 Ollama API（GitHub 上有开源模板）。这些都比不上 Grammarly 无缝的内联体验。可以尝试的开源选项是 inline-scribe（MI
+- 在自己的电脑上用 Ollama 或 LM Studio 运行小型模型（例如 8 GB 机器用 Qwen3.5 4B），并给出指令：“只修正语法和拼写，保留我的用词和语气，仅返回修改后的正文。”关闭应用的云端功能，一次粘贴一篇，替换前与原文对照。如果只需标出错别字，Harper 无需模型即可在本机检查。但同步或备份服务仍可能把日记复制到电脑之外。
+- 2026 年 Grammarly 和 Notion AI 有什么变化？
+- Grammarly 现已归入 Superhuman（2025 年末宣布），其服务条款将 Superhuman Platform Inc.（原 Grammarly, Inc.）列为服务提供方。Grammarly Pro 标价为年付每月 $12，按月付费 $30。Notion 方面，自 2026 年 5 月 4 日起 Custom Agents 消耗付费的 Notion 积分，Business 和 Enterprise 席位含每月积分额度。在我们查阅的文档中，两款产品均未提供连接你自己的本地模型的选项。
+- **نموذج LLM محلي يعمل عبر Ollama يحل محل الوظائف الأساسية لـ Grammarly وNotion AI دون إرسال نصك إلى أي خدمة سحابية. لاستبدال Grammarly: التصحيح النحوي والأسلوبي عبر قالب موجّه ("صحّح النحو وحسّن أسلوب هذه الفقرة. أعد النص المصحح فقط.") في أي نموذج من Qwen3.5 4B فصاعدًا. لاستبدال Notion AI: صياغة الو
+- بديل Notion AI: Obsidian + إضافة Copilot مُوجَّهة إلى Ollama — أسئلة وأجوبة عن الملاحظات، وصياغة الوثائق، وتوسيع المحتوى.
+- **استبدال Notion AI أكثر اكتمالًا، لكنه يعني ترك ميزات الذكاء الاصطناعي في Notion.** لا توثّق Notion طريقة لتوجيه Notion AI إلى نموذج محلي. أما Obsidian مع إضافة Copilot المُوجَّهة إلى نسخة Ollama محلية فيضاهي صياغة الوثائق وتوسيع المحتوى والأسئلة والأجوبة عن الملاحظات — مع معالجة محلية بالكامل. الب
+- **للتسطير المباشر، أضف مدققًا قائمًا على القواعد.** يضع Harper (محلي، للإنجليزية فقط) وخادم LanguageTool مستضاف ذاتيًا خطوطًا تحت الأخطاء أثناء الكتابة في المحررات المدعومة. تصف وثائق المساهمين في Harper دعم Google Docs في امتداد Chrome الخاص به، وما زال المشروع يعدّه في مرحلة مبكرة (لم نجرّبه)؛ أما
+- **الإعداد مهمة لمرة واحدة.** تثبيت Ollama وتنزيل النموذج وضبط إضافة Obsidian إعداد يتم مرة واحدة.
+- **تكلفة Notion AI:** ضمن خطة Business (نحو $20 للمستخدم شهريًا بفوترة سنوية)؛ تحصل خطتا Free وPlus على تجربة فقط. عند الدفع شهريًا تبلغ تكلفة Business ‏$24 للمستخدم.
+- Obsidian Copilot + Miyo ← Ollama
+- [Harper Desktop](https://writewithharper.com/desktop) (تجريبي)
+- قائم على القواعد، على الجهاز، بلا LLM
+- حقول النص في معظم تطبيقات macOS
+- macOS 14+ فقط؛ الإنجليزية فقط؛ تجريبي
+- **Harper في Google Docs:** تذكر صفحة Harper في متجر Chrome الإلكتروني Google Docs ضمن المواقع المدعومة. وتوضح وثائق المساهمين أن ذلك يعتمد على حلّ التفافي لأن Docs يرسم النص على canvas، وتصف الإضافة بأنها في مرحلة مبكرة. لم تختبرها PromptQuorum في Docs، فجرّبها أولًا على نسخة من المستند.
+- **Gmail:** لم تختبر PromptQuorum أداة Harper في Gmail. إذا لم يظهر التسطير، جرّب إيقاف المدقق المدمج في Gmail، أو استخدم أسلوب التحديد ثم إعادة الصياغة.
+- **التسطير في تطبيقات Mac:** ‏Harper Desktop نسخة تجريبية مجانية لنظام macOS 14 فأحدث تسطّر الأخطاء في حقول النص، ومن التطبيقات التي تذكرها Gmail وNotion وSlack وObsidian. تعمل على الجهاز من دون LLM وتدقق الإنجليزية فقط. لم تختبرها PromptQuorum.
+- استبدال Notion AI داخل Obsidian: ثبّت Ollama واسحب نموذجًا، وثبّت Obsidian، وأضف إضافة Copilot مع Ollama مزوّدًا، وأضف Miyo إن أردت بحثًا دلاليًا في المخزن كله، ثم اكتب ملاحظاتك واستعلم عنها على جهازك.
+- **ثبّت إضافة Copilot** (إضافات المجتمع ← ابحث عن "Copilot"؛ راجع [مراجعة Copilot لـ Obsidian](/ar/power-local-llm/copilot-for-obsidian-review)). من Settings ← Copilot ← BYOK اختر Add a provider ثم Ollama؛ العنوان المحلي هو `http://localhost:11434/v1`. بعد ذلك اختر نموذجك في الشريط الجانبي للمحادثة. 
+- **أضف البحث في المخزن للسؤال عن ملاحظاتك.** نقل Copilot 4 البحث الدلالي إلى [Miyo](https://miyo.md)، وهو تطبيق بحث محلي منفصل: اربطه من Settings ← Copilot ← Miyo ثم اسأل عمّا كتبته حول موضوع ما، فتُرسل المقاطع المطابقة إلى نموذجك. ما زالت إضافة Smart Connections تعثر على الملاحظات المترابطة بنموذج ت
+- **صياغة المستندات:** اكتب في محادثة Copilot: "صغ [نوع المستند] عن [الموضوع] استنادًا إلى هذه الملاحظات: [الصق النقاط الرئيسية]". أرفق الملاحظة الحالية أو سمّها لتدخل في السياق، ثم انسخ الناتج إلى الملاحظة.
+- **توسيع المحتوى:** حدّد مخططًا على شكل نقاط واطلب من المحادثة تحويله إلى نص متصل بالأسلوب نفسه، أو احفظ هذا التوجيه أمرًا مخصصًا في Copilot لإعادة استخدامه.
+- **المراجعة الأسبوعية:** "لخّص ملاحظات هذا الأسبوع في الإنجازات والعوائق والخطوات التالية." حدّد الملاحظات أو المجلد، وتحقّق من الملاحظات التي استخدمتها الإجابة قبل الاعتماد عليها.
+- يستبدل Obsidian مع إضافة Copilot المُوجَّهة إلى نسخة Ollama محلية ميزة Notion AI في صياغة الوثائق وتوسيع المحتوى والأسئلة والأجوبة عن ملاحظاتك — مع معالجة محلية بالكامل ودون إرسال أي محتوى إلى خادم خارجي.
+- **مسار بيانات نموذج LLM المحلي:** لا إرسال خارجي. يستمع Ollama على localhost افتراضيًا ولا يُجري الاستدلال أي اتصال صادر. أوزان النموذج ملفات ثابتة على القرص؛ ويُعالج نصك في الذاكرة. يقدّم Ollama أيضًا نماذج مستضافة سحابيًا (وسوم تحمل cloud) ترسل الموجّهات إلى خدمته؛ تجنّبها إذا وجب أن يبقى النص على
+- Free وPlus: تجربة فقط؛ $24 للمستخدم عند الدفع الشهري
+- **إضافة متصفح تتلقى الخطأ 403 من Ollama.** يقبل Ollama افتراضيًا الطلبات عابرة المصدر من 127.0.0.1 و0.0.0.0 فقط. أضف مصدر الإضافة إلى `OLLAMA_ORIGINS`؛ أما الرمز الشامل مثل `chrome-extension://*` فيتيح لكل الإضافات المثبتة الوصول إلى نموذجك.
+- Harper Desktop (نسخة تجريبية) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Harper في متجر Chrome الإلكتروني — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot لـ Obsidian: البحث في المخزن وMiyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- الأسئلة الشائعة في Ollama (المصادر المسموح بها) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- إضافة المتصفح inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- وكلاء Notion المخصصون والأرصدة — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- لا، عند ضبطها لاستخدام نسخة Ollama محلية. تدعم الإضافة نماذج LLM السحابية (OpenAI وAnthropic) ونماذج Ollama المحلية. عند اختيار Ollama مزوّدًا للنموذج وإدخال عنوان localhost، تتم كل معالجة الذكاء الاصطناعي محليًا. لا يُرسل أي محتوى من الملاحظات إلى الخارج. تحقق من ذلك بمراقبة حركة الشبكة بأداة مثل L
+- ليس مباشرةً — لم نعثر على امتداد متصفح لنموذج LLM محلي يضاهي تكامل Grammarly في حقول النص بالمتصفح. الحلول البديلة: (1) حدّد النص في Google Docs، وانسخه، والصقه في تطبيق الذكاء الاصطناعي المحلي، وانسخ النسخة المصححة، والصقها في مكانها؛ (2) أداة اختصار تعالج النص المحدد وتستبدله (يتطلب Raycast مع الن
+- كيف أصحّح القواعد في يومياتي من دون رفعها إلى الإنترنت؟
+- شغّل نموذجًا صغيرًا في Ollama أو LM Studio على حاسوبك، مثل Qwen3.5 4B على جهاز بذاكرة 8 GB، مع التوجيه: "صحّح القواعد والإملاء فقط. حافظ على كلماتي ونبرتي. أعد النص المصحَّح فقط." أبقِ الميزات السحابية في التطبيق متوقفة، والصق تدوينة واحدة في كل مرة، وقارنها بالأصل قبل استبداله. وإذا كان تسطير الأخط
+- ما الذي تغيّر في Grammarly وNotion AI خلال 2026؟
+- أصبحت Grammarly جزءًا من Superhuman، وقد أُعلن ذلك أواخر 2025، وتذكر شروطها أن المزوّد هو Superhuman Platform Inc. (‏Grammarly, Inc. سابقًا). ويُعرض Grammarly Pro بسعر $12 شهريًا بفوترة سنوية أو $30 شهرًا بشهر. وفي Notion، تستهلك الوكلاء المخصصة (Custom Agents) أرصدة Notion مدفوعة منذ 4 مايو 2026، و
+- **Ollama로 실행하는 로컬 LLM은 텍스트를 클라우드 서비스로 보내지 않고도 Grammarly와 Notion AI의 핵심 기능을 대체합니다. Grammarly 대체: Qwen3.5 4B 이상의 모든 모델에서 프롬프트 템플릿("이 단락의 문법을 교정하고 문체를 개선하세요. 교정된 텍스트만 반환하세요.")으로 문법 및 문체 교정. Notion AI 대체: Copilot 플러그인을 Ollama에 연결한 Obsidian으로 문서 초안 작성과 메모 Q&A. 프라이버시 근거는 구체적입니다: Grammarly 서비스 약관(Section 7
+- Notion AI 대체: Obsidian + Copilot 플러그인을 Ollama에 연결 — 메모 Q&A, 문서 초안 작성, 콘텐츠 확장.
+- **Notion AI 대체는 더 완전하지만, Notion의 AI를 떠난다는 뜻입니다.** Notion은 Notion AI를 로컬 모델에 연결하는 방법을 문서화하지 않았습니다. 로컬 Ollama 인스턴스에 연결한 Copilot 플러그인이 있는 Obsidian은 문서 초안 작성, 콘텐츠 확장, 메모 Q&A에서 대등한 기능을 제공하며 모든 처리가 로컬에서 이루어집니다. Notion에 머무르려면 Notion API를 통해 AI 단계를 직접 실행하는 방법뿐입니다.
+- **인라인 밑줄이 필요하면 규칙 기반 검사기를 추가하세요.** Harper(로컬, 영어 전용)와 자체 호스팅 LanguageTool 서버는 지원되는 편집기에서 입력 중 오류에 밑줄을 긋습니다. Harper의 기여자 문서는 Chrome 확장에서의 Google Docs 지원을 설명하지만 프로젝트는 아직 초기 단계라고 밝히고 있으며(저희는 테스트하지 않았습니다), Docs에서 LLM 재작성은 선택 → 재작성 → 붙여넣기 워크플로우로 남습니다. Mac에서는 베타 버전인 Harper Desktop으로 다른 앱의 입력란에도 밑줄 표시를 넓힐 
+- **설정은 한 번이면 됩니다.** Ollama 설치 + 모델 다운로드 + Obsidian 플러그인 구성은 일회성 설정입니다.
+- **Notion AI 비용:** Business 플랜에 포함(연간 결제 시 사용자당 월 약 $20); Free와 Plus 플랜은 체험만 제공. 월 단위 결제 시 Business는 사용자당 $24입니다.
+- Obsidian Copilot + Miyo → Ollama
+- [Harper Desktop](https://writewithharper.com/desktop)(베타)
+- **Google Docs에서 Harper:** Chrome 웹 스토어 소개 페이지는 지원 사이트로 Google Docs를 명시합니다. 기여자 문서에 따르면 Docs가 텍스트를 canvas에 그리기 때문에 우회 방식에 의존하며, 확장 프로그램은 초기 단계라고 설명합니다. PromptQuorum은 Docs에서 테스트하지 않았으므로 문서 사본에서 먼저 써 보십시오.
+- **Gmail:** PromptQuorum은 Gmail에서 Harper를 테스트하지 않았습니다. 밑줄이 나타나지 않으면 Gmail 내장 문법 검사를 꺼 보거나, 선택 후 다시 쓰는 방식을 사용하십시오.
+- **Mac 앱 전반의 밑줄 표시:** Harper Desktop은 macOS 14 이상용 무료 베타로 입력란의 오류에 밑줄을 긋습니다. 명시된 앱에는 Gmail, Notion, Slack, Obsidian이 포함됩니다. LLM 없이 Mac에서 실행되며 영어만 검사합니다. PromptQuorum은 테스트하지 않았습니다.
+- Obsidian에서 Notion AI 대체하기: Ollama를 설치해 모델을 받고, Obsidian을 설치한 뒤 Ollama를 제공자로 지정한 Copilot 플러그인을 추가합니다. vault 전체를 의미 기반으로 검색하려면 Miyo를 더한 다음, 내 컴퓨터에서 문서를 작성하고 메모를 조회합니다.
+- **Copilot 플러그인을 설치합니다**(커뮤니티 플러그인에서 "Copilot" 검색, [Copilot for Obsidian 리뷰](/ko/power-local-llm/copilot-for-obsidian-review) 참고). Settings → Copilot → BYOK에서 Add a provider → Ollama를 선택합니다. 로컬 주소는 `http://localhost:11434/v1`입니다. 이후 채팅 사이드바에서 모델을 고릅니다. 로컬 모델에는 Copilot 라이선스가 필요 없으며, Copilot이 호스팅하는 모델과
+- **메모에 관해 질문할 수 있도록 vault 검색을 추가합니다.** Copilot 4는 의미 기반 검색을 별도의 로컬 검색 앱 [Miyo](https://miyo.md)로 옮겼습니다. Settings → Copilot → Miyo에서 연결한 뒤 특정 주제에 대해 무엇을 적었는지 물으면 관련 발췌가 모델에 전달됩니다. Smart Connections 플러그인은 내장 로컬 임베딩 모델로 관련 메모를 계속 찾아 주지만, 무료 핵심 버전에는 더 이상 채팅이 없습니다.
+- **문서 초안 작성:** Copilot 채팅에 "다음 메모를 바탕으로 [주제]에 대한 [문서 유형] 초안을 작성해 주세요: [핵심 내용 붙여넣기]"라고 입력합니다. 현재 메모를 첨부하거나 이름을 지정해 맥락에 포함한 뒤 결과를 메모에 복사합니다.
+- **콘텐츠 확장:** 글머리 기호 개요를 선택해 같은 문체의 글로 바꿔 달라고 요청하거나, 이 지시를 Copilot 사용자 명령으로 저장해 재사용합니다.
+- **주간 검토:** "이번 주 메모를 성과, 장애물, 다음 행동으로 정리해 주세요." 대상 메모나 폴더를 지정하고, 답변이 어떤 메모를 사용했는지 확인한 뒤 활용하세요.
+- 로컬 Ollama 인스턴스에 연결한 Copilot 플러그인이 있는 Obsidian은 문서 초안 작성, 콘텐츠 확장, 메모 Q&A에서 Notion AI를 대체합니다 — 모든 처리가 로컬에서 이루어지고 어떤 외부 서버로도 콘텐츠가 전송되지 않습니다.
+- **로컬 LLM 데이터 흐름:** 외부 전송 없음. Ollama는 기본적으로 localhost에서 수신하며 추론은 아웃바운드 연결을 만들지 않습니다. 모델 가중치는 디스크의 정적 파일이고, 텍스트는 메모리에서 처리됩니다. Ollama는 클라우드 호스팅 모델(cloud 표시 태그)도 제공하며, 이 모델은 프롬프트를 Ollama 서비스로 전송합니다. 텍스트가 기기에 남아야 한다면 선택하지 마십시오.
+- Free·Plus: 체험만; 월 결제 시 사용자당 $24
+- **브라우저 확장이 Ollama에서 403 오류를 받습니다.** Ollama는 기본적으로 127.0.0.1과 0.0.0.0의 교차 출처 요청만 허용합니다. 확장 프로그램의 오리진을 `OLLAMA_ORIGINS`에 추가하십시오. `chrome-extension://*` 같은 와일드카드는 설치된 모든 확장 프로그램이 모델에 접근하도록 허용합니다.
+- Harper Desktop(베타) — [writewithharper.com/desktop](https://writewithharper.com/desktop)
+- Chrome 웹 스토어의 Harper — [chromewebstore.google.com](https://chromewebstore.google.com/detail/lodbfhdipoipcjmlebjbgmmgekckhpfb)
+- Copilot for Obsidian: vault 검색과 Miyo — [GitHub: obsidian-copilot/docs](https://github.com/logancyang/obsidian-copilot/blob/master/docs/vault-search-and-indexing.md)
+- Ollama FAQ(허용 오리진) — [docs.ollama.com/faq](https://docs.ollama.com/faq)
+- 브라우저 확장 inline-scribe — [GitHub: mk668a/inline-scribe](https://github.com/mk668a/inline-scribe)
+- Notion Custom Agents와 크레딧 — [notion.com/blog/introducing-custom-agents](https://www.notion.com/blog/introducing-custom-agents)
+- 로컬 Ollama 인스턴스를 사용하도록 구성된 경우에는 그렇지 않습니다. 플러그인은 클라우드 LLM(OpenAI, Anthropic)과 로컬 Ollama를 모두 지원합니다. Ollama를 LLM 제공자로 선택하고 localhost URL을 입력하면 모든 AI 처리가 로컬에서 이루어집니다. 어떤 메모 콘텐츠도 외부로 전송되지 않습니다. 감사 수준의 검증이 필요하다면 Little Snitch(macOS)나 Wireshark 같은 도구로 네트워크 트래픽을 모니터링하여 확인하세요. Copilot이 호스팅하는 모델과 유료 클라우드 기능은 다
+- 직접은 불가능합니다 — 브라우저 텍스트 필드에서 Grammarly의 통합에 필적하는 로컬 LLM 브라우저 확장은 찾지 못했습니다. 우회 방법: (1) Google Docs에서 텍스트를 선택해 복사하고, 로컬 AI 앱에 붙여넣고, 교정된 버전을 복사해 다시 붙여넣기; (2) 선택한 텍스트를 처리해 대체하는 단축키 도구(로컬 모델을 쓰는 Raycast는 Pro가 필요하고, Ollama API를 호출하는 AutoHotkey 스크립트는 무료); (3) 선택한 텍스트를 읽고 로컬 Ollama API를 호출하는 커스텀 Chrome 확장(Git
+- 일기를 업로드하지 않고 문법을 다듬으려면 어떻게 합니까?
+- 내 컴퓨터의 Ollama나 LM Studio에서 소형 모델(8 GB 기기라면 Qwen3.5 4B 등)을 실행하고 "문법과 맞춤법만 고치고, 내 표현과 어조는 유지하며, 교정된 본문만 반환하세요"라고 지시합니다. 앱의 클라우드 기능은 끄고, 한 편씩 붙여넣은 뒤 바꾸기 전에 원문과 비교하십시오. 오타 밑줄 표시로 충분하다면 Harper가 모델 없이 기기에서 검사합니다. 다만 동기화나 백업 서비스는 여전히 일기를 기기 밖으로 복사할 수 있습니다.
+- 2026년에 Grammarly와 Notion AI는 무엇이 달라졌습니까?
+- Grammarly는 2025년 말 발표에 따라 현재 Superhuman에 속하며, 약관은 Superhuman Platform Inc.(구 Grammarly, Inc.)를 제공자로 명시합니다. Grammarly Pro의 표시 가격은 연간 결제 시 월 $12, 월 단위 결제 시 $30입니다. Notion에서는 2026년 5월 4일부터 Custom Agents가 유료 Notion 크레딧을 사용하며, Business와 Enterprise 좌석에는 월간 크레딧이 포함됩니다. 확인한 문서에서는 두 제품 모두 자체 로컬 모델에 연결하는 옵션을 

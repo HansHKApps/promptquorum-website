@@ -46,9 +46,9 @@
   <text x="380" y="187" font-family="'SF Mono',Monaco,monospace" font-size="9.5" fill="#49454F" text-anchor="middle">&#8594; localhost:11434</text>
 
   <!-- Step 4 label + subtext -->
-  <text x="525" y="158" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="middle">Add Smart Connections</text>
-  <text x="525" y="174" font-family="'SF Mono',Monaco,monospace" font-size="9.5" fill="#49454F" text-anchor="middle">Full-vault Q&amp;A</text>
-  <text x="525" y="187" font-family="'SF Mono',Monaco,monospace" font-size="9.5" fill="#49454F" text-anchor="middle">nomic-embed-text</text>
+  <text x="525" y="158" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="middle">Add Miyo (optional)</text>
+  <text x="525" y="174" font-family="'SF Mono',Monaco,monospace" font-size="9.5" fill="#49454F" text-anchor="middle">Vault search</text>
+  <text x="525" y="187" font-family="'SF Mono',Monaco,monospace" font-size="9.5" fill="#49454F" text-anchor="middle">on your machine</text>
 
   <!-- Step 5 label + subtext -->
   <text x="670" y="158" font-family="system-ui,-apple-system,sans-serif" font-size="12" font-weight="700" fill="#1C1B1F" text-anchor="middle">Draft &amp; Ask</text>
