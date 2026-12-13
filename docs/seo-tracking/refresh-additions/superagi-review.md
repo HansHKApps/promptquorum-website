@@ -1,0 +1,496 @@
+
+## 2026-12-13 (vs origin/main)
+- SuperAGI is a free, open-source (MIT license) framework for building autonomous AI agents in a web console, self-hosted with Docker. Check two things before you use it: the last tagged release is v0.0.14 (January 16, 2024), the last code push was January 22, 2025, and the US National Vulnerability D
+- The SuperAGI framework is free under the MIT license: you can clone, self-host and modify it. The GitHub repository is not archived, but the last tagged release is v0.0.14 (January 16, 2024) and the last code push was January 22, 2025. Its issue tracker holds more than 180 open issues. The company, 
+- GitHub: TransformerOptimus/SuperAGI, more than ${starsFor('en')('superagi', 'bare')} stars, more than 2,200 forks, 185 open issues
+- Last tagged release: v0.0.14, January 16, 2024; last code push: January 22, 2025
+- GitHub repository (TransformerOptimus/SuperAGI) has more than ${starsFor('en')('superagi', 'bare')} stars and 2,200 forks and is not archived
+- No tagged release since v0.0.14 on January 16, 2024; 185 issues and 84 pull requests are open
+- The old SuperAGI Cloud address (app.superagi.com) returns a 404 error; self-hosting with Docker is the way to run the framework
+- Security: the National Vulnerability Database lists code execution and access control flaws for SuperAGI up to 0.0.14, the latest release. Do not expose an instance to the internet or an untrusted network. See the security section below.
+- The most recent tagged GitHub release, almost three years old
+- app.superagi.com, the former hosted version of the framework, returns a 404 error
+- Action Console: a human-in-the-loop panel for approvals. The agent form defaults to \"God Mode\", which does not ask; choose \"Restricted\" to approve tool use
+- Toolkits: web search, web scraping, GitHub, Jira, Google services, Notion, image generation and coding; marketplace.superagi.com now redirects to the company's sales product
+- SuperAGI is mainly used through the console: open the GUI, click \"Create new agent\", type a goal (\"Research three competitors and summarize their pricing\"), switch on the web search and web scraping toolkits, set a maximum number of steps and run it. The step limit also caps model costs. Python 
+- The most recent tagged release is v0.0.14, published January 16, 2024; no newer version has shipped in almost three years
+- The last code push was January 22, 2025, a security fix merged after the last release; nothing has been pushed since
+- 185 issues and 84 pull requests are open on the repository
+- The README links to superagi.com/docs, which now redirects to web.superagi.com; docs.superagi.com documents a marketing product, not the framework
+- app.superagi.com, offered in the README as \"SuperAGI Cloud\", returns a 404 error
+- marketplace.superagi.com, the toolkit marketplace named in the README, now redirects to sales.superagi.com
+- Is SuperAGI Safe to Run? Known Vulnerabilities
+- **Not on an open network.** The National Vulnerability Database (NVD) lists more than 20 entries that name SuperAGI, several of them for version 0.0.14, the latest release. We found no tagged release that fixes the entries published since January 2024.
+- [CVE-2024-21552](https://nvd.nist.gov/vuln/detail/CVE-2024-21552) (NVD score 9.8): unsafe use of `eval` lets crafted model output run code on the server
+- [CVE-2024-9439](https://nvd.nist.gov/vuln/detail/CVE-2024-9439) (8.8): the agent template update API passes user input to `eval`, allowing remote code execution
+- [CVE-2026-51904](https://nvd.nist.gov/vuln/detail/CVE-2026-51904) (9.8): missing access control in the agent execution endpoints across organizations
+- The shipped configuration uses `ENV: 'DEV'`, which requires no login, plus placeholder values for `JWT_SECRET_KEY` and `ENCRYPTION_KEY` and the database password `password`
+- Before any use: keep port 3000 on localhost or behind a VPN with authentication, replace every default secret, and run agents in Restricted mode
+- For long-running hosting: the Compose file sets no restart policy, so add `restart: unless-stopped`, back up the database volume and watch the logs
+- These points come from NVD records and the repository files. PromptQuorum has not reproduced the vulnerabilities. Setting ENV to PROD turns on GitHub sign-in but does not fix flaws that signed-in users can abuse.
+- SuperAGI Cloud (the former hosted version of the framework): returns a 404 error, so there is no working official hosted option
+- The company SuperAGI now sells an AI sales platform. Third-party trackers disagree on its paid prices (about $30 and $100 per user per month as reported in September 2026, other figures elsewhere); check superagi.com/pricing. None of this applies to self-hosting
+- Free tier; ~$30–100/user/mo (Sept 2026)
+- The sales-platform prices come from third-party trackers, date from September 2026 and conflict with other trackers. The official pricing page did not show readable figures when we checked, so confirm with SuperAGI before you buy.
+- Open `http://localhost:3000` once the containers have started and create your first agent. Do not open this port to the internet (see the security section).
+- Add the toolkits your agent needs (web search, GitHub, Jira and similar) in the console.
+- Yes. The release notes for v0.0.14 describe it: add your model folder to the celery and backend volumes in docker-compose-gpu.yml, start that file, then add the local model in the console. The code has had no release since January 2024, so test your setup first.
+- A production deployment where you need security patches: NVD lists open flaws for 0.0.14 and there has been no tagged release since January 2024
+- A project that needs a current ecosystem of integrations and tutorials: [LangChain](/power-local-llm/langchain-review), [CrewAI](/power-local-llm/crewai-review) or [AutoGPT](/power-local-llm/autogpt-local-review) still ship releases
+- The GitHub repository is not archived, but it has had no tagged release since v0.0.14 on January 16, 2024 and no code push since January 22, 2025. 185 issues are open. Treat it as unmaintained for planning purposes.
+- No working version was found. app.superagi.com, offered in the README as SuperAGI Cloud, returns a 404 error. Self-host with Docker instead.
+- The TransformerOptimus/SuperAGI repository has more than ${starsFor('en')('superagi', 'bare')} stars and 2,200 forks. Stars reflect interest, not current maintenance.
+- We would not. With no release since January 2024 and open entries in the vulnerability database, you would have to patch it yourself. LangChain or CrewAI are actively released alternatives.
+- Does SuperAGI have known security vulnerabilities?
+- Yes. The National Vulnerability Database lists code execution and access control flaws, for example CVE-2024-21552, CVE-2024-9439 and CVE-2026-51904. Keep any instance off the public internet and change all default secrets.
+- Can a company rely on SuperAGI to replace several tools with autonomous agents?
+- Not as it stands. Agents can call many tools, but the open-source project has no release since January 2024 and has listed security flaws. Use it for isolated experiments, and pick a maintained framework for business processes.
+- How do I host SuperAGI in containers without constant babysitting?
+- It already ships as Docker Compose containers, but the file sets no restart policy. Add restart: unless-stopped, back up the PostgreSQL volume, monitor logs and limit agent steps. It still needs someone to own patching.
+- PromptQuorum has not tested it hands-on, so we give no rating. The console means a basic agent needs no code, but setup requires Docker, a YAML configuration file and a model API key. Check which product a review-site rating describes: the name now also covers a sales platform.
+- Address named in the README; it now redirects to the company's sales product.
+- https://nvd.nist.gov/vuln/search/results?query=SuperAGI
+- NVD: SuperAGI vulnerability records
+- CVE entries with severity scores.
+- https://github.com/TransformerOptimus/SuperAGI/blob/main/config_template.yaml
+- SuperAGI config_template.yaml
+- Default login mode and placeholder secrets.
+- [AutoGen Review](/power-local-llm/autogen-review): Microsoft's multi-agent framework, which Microsoft has archived in favor of Microsoft Agent Framework.
+- SuperAGI ist ein kostenloses Open-Source-Framework (MIT-Lizenz), mit dem Sie autonome KI-Agenten in einer Weboberfläche bauen und per Docker selbst hosten. Prüfen Sie vor dem Einsatz zweierlei: Das letzte getaggte Release ist v0.0.14 (16. Januar 2024), der letzte Code-Push war am 22. Januar 2025, un
+- Das SuperAGI-Framework ist unter der MIT-Lizenz kostenlos: Sie können es klonen, selbst hosten und ändern. Das GitHub-Repository ist nicht archiviert, das letzte getaggte Release ist aber v0.0.14 (16. Januar 2024), der letzte Code-Push war am 22. Januar 2025. Im Issue-Tracker sind mehr als 180 Issue
+- GitHub: TransformerOptimus/SuperAGI, mehr als ${starsFor('de')('superagi', 'bare')} Sterne, über 2.200 Forks, 185 offene Issues
+- Letztes getaggtes Release: v0.0.14, 16. Januar 2024; letzter Code-Push: 22. Januar 2025
+- Das GitHub-Repository (TransformerOptimus/SuperAGI) hat mehr als ${starsFor('de')('superagi', 'bare')} Sterne und 2.200 Forks und ist nicht archiviert
+- Kein getaggtes Release seit v0.0.14 am 16. Januar 2024; 185 Issues und 84 Pull Requests sind offen
+- Die frühere Adresse der SuperAGI Cloud (app.superagi.com) liefert einen 404-Fehler; das Framework betreiben Sie per Docker selbst
+- Sicherheit: Die National Vulnerability Database führt für SuperAGI bis 0.0.14, das neueste Release, Lücken zur Codeausführung und Zugriffskontrolle. Machen Sie keine Instanz aus dem Internet oder einem nicht vertrauenswürdigen Netz erreichbar. Siehe Abschnitt Sicherheit.
+- Das neueste getaggte GitHub-Release, fast drei Jahre alt
+- app.superagi.com, die frühere gehostete Version des Frameworks, liefert einen 404-Fehler
+- Action Console: ein Freigabe-Panel mit Mensch in der Schleife. Das Agentenformular ist auf „God Mode“ voreingestellt, der nicht nachfragt; wählen Sie „Restricted“, um Tool-Aufrufe freizugeben
+- Toolkits: Websuche, Web-Scraping, GitHub, Jira, Google-Dienste, Notion, Bildgenerierung und Coding; marketplace.superagi.com leitet heute auf das Vertriebsprodukt des Unternehmens weiter
+- SuperAGI wird vor allem über die Konsole bedient: GUI öffnen, „Create new agent“ anklicken, ein Ziel eingeben („Recherchiere drei Wettbewerber und fasse ihre Preise zusammen“), Websuche und Web-Scraping aktivieren, eine maximale Schrittzahl setzen und starten. Das Schrittlimit begrenzt auch die Mode
+- Das neueste getaggte Release ist v0.0.14 vom 16. Januar 2024; seit fast drei Jahren ist keine neuere Version erschienen
+- Der letzte Code-Push war am 22. Januar 2025, ein nach dem letzten Release gemergter Sicherheitsfix; seitdem wurde nichts mehr gepusht
+- Im Repository sind 185 Issues und 84 Pull Requests offen
+- Das README verlinkt auf superagi.com/docs, das jetzt auf web.superagi.com weiterleitet; docs.superagi.com dokumentiert ein Marketing-Produkt, nicht das Framework
+- app.superagi.com, im README als „SuperAGI Cloud“ angeboten, liefert einen 404-Fehler
+- marketplace.superagi.com, der im README genannte Toolkit-Marktplatz, leitet heute auf sales.superagi.com weiter
+- Ist SuperAGI sicher? Bekannte Schwachstellen
+- **Nicht in einem offenen Netz.** Die National Vulnerability Database (NVD) führt mehr als 20 Einträge, die SuperAGI nennen, mehrere davon für Version 0.0.14, das neueste Release. Wir haben kein getaggtes Release gefunden, das die seit Januar 2024 veröffentlichten Einträge behebt.
+- [CVE-2024-21552](https://nvd.nist.gov/vuln/detail/CVE-2024-21552) (NVD-Wert 9.8): unsichere Nutzung von `eval` erlaubt es präpariertem Modell-Output, Code auf dem Server auszuführen
+- [CVE-2024-9439](https://nvd.nist.gov/vuln/detail/CVE-2024-9439) (8.8): die API zum Ändern von Agentenvorlagen reicht Nutzereingaben an `eval` weiter und ermöglicht Remote-Codeausführung
+- [CVE-2026-51904](https://nvd.nist.gov/vuln/detail/CVE-2026-51904) (9.8): fehlende Zugriffskontrolle bei den Endpunkten zur Agentenausführung über Organisationsgrenzen hinweg
+- Die mitgelieferte Konfiguration nutzt `ENV: 'DEV'`, das keine Anmeldung verlangt, dazu Platzhalter für `JWT_SECRET_KEY` und `ENCRYPTION_KEY` und das Datenbankpasswort `password`
+- Vor jeder Nutzung: Port 3000 nur lokal oder hinter einem VPN mit Authentifizierung betreiben, alle Standard-Geheimnisse ersetzen und Agenten im Restricted-Modus ausführen
+- Für Dauerbetrieb: Die Compose-Datei setzt keine Restart-Policy, ergänzen Sie `restart: unless-stopped`, sichern Sie das Datenbank-Volume und beobachten Sie die Logs
+- Diese Punkte stammen aus NVD-Einträgen und Repository-Dateien. PromptQuorum hat die Schwachstellen nicht nachgestellt. ENV auf PROD aktiviert die GitHub-Anmeldung, behebt aber keine Lücken, die angemeldete Nutzer ausnutzen können.
+- SuperAGI Cloud (die frühere gehostete Version des Frameworks): liefert einen 404-Fehler, es gibt also kein funktionierendes offizielles Hosting
+- Das Unternehmen SuperAGI verkauft heute eine KI-Vertriebsplattform. Drittanbieter-Tracker sind sich bei den Preisen uneinig (im September 2026 gemeldet: ca. 30 $ und 100 $ pro Nutzer und Monat, anderswo andere Werte); prüfen Sie superagi.com/pricing. Für das Self-Hosting gilt nichts davon
+- Gratisstufe; ca. 30–100 $/Nutzer/Monat (Sept. 2026)
+- Die Preise der Vertriebsplattform stammen von Drittanbieter-Trackern, Stand September 2026, und widersprechen anderen Trackern. Die offizielle Preisseite zeigte bei unserer Prüfung keine lesbaren Zahlen; bestätigen Sie den Preis vor dem Kauf bei SuperAGI.
+- Öffnen Sie `http://localhost:3000`, sobald die Container laufen, und erstellen Sie Ihren ersten Agenten. Geben Sie diesen Port nicht ins Internet frei (siehe Abschnitt Sicherheit).
+- Fügen Sie in der Konsole die benötigten Toolkits hinzu (Websuche, GitHub, Jira und ähnliche).
+- Ja. Die Release Notes zu v0.0.14 beschreiben es: Modellordner in den Volumes von celery und backend in docker-compose-gpu.yml eintragen, diese Datei starten und das lokale Modell in der Konsole hinzufügen. Seit Januar 2024 gab es kein Release, testen Sie Ihr Setup also zuerst.
+- Ein Produktivsystem, das Sicherheitspatches braucht: NVD führt offene Lücken für 0.0.14, und seit Januar 2024 gibt es kein getaggtes Release
+- Ein Projekt, das aktuelle Integrationen und Tutorials braucht: [LangChain](/de/power-local-llm/langchain-review), [CrewAI](/de/power-local-llm/crewai-review) oder [AutoGPT](/de/power-local-llm/autogpt-local-review) veröffentlichen weiterhin Releases
+- Das GitHub-Repository ist nicht archiviert, hat aber seit v0.0.14 am 16. Januar 2024 kein getaggtes Release und seit dem 22. Januar 2025 keinen Code-Push mehr erhalten. 185 Issues sind offen. Planen Sie es als nicht gepflegt ein.
+- Wir haben keine funktionierende Version gefunden. app.superagi.com, im README als SuperAGI Cloud angeboten, liefert einen 404-Fehler. Hosten Sie selbst per Docker.
+- Das Repository TransformerOptimus/SuperAGI hat mehr als ${starsFor('de')('superagi', 'bare')} Sterne und 2.200 Forks. Sterne zeigen Interesse, nicht den aktuellen Pflegestand.
+- Wir würden es nicht tun. Ohne Release seit Januar 2024 und mit offenen Einträgen in der Schwachstellendatenbank müssten Sie selbst patchen. LangChain oder CrewAI sind Alternativen mit laufenden Releases.
+- Hat SuperAGI bekannte Sicherheitslücken?
+- Ja. Die National Vulnerability Database führt Lücken zur Codeausführung und Zugriffskontrolle, etwa CVE-2024-21552, CVE-2024-9439 und CVE-2026-51904. Halten Sie jede Instanz vom öffentlichen Internet fern und ändern Sie alle Standard-Geheimnisse.
+- Kann ein Unternehmen mit SuperAGI mehrere Tools durch autonome Agenten ersetzen?
+- Im jetzigen Zustand nicht. Die Agenten können viele Tools aufrufen, doch das Open-Source-Projekt hat seit Januar 2024 kein Release und gelistete Sicherheitslücken. Nutzen Sie es für isolierte Experimente und für Geschäftsprozesse ein gepflegtes Framework.
+- Wie hoste ich SuperAGI in Containern, ohne ständig eingreifen zu müssen?
+- Es läuft bereits als Docker-Compose-Container, die Datei setzt aber keine Restart-Policy. Ergänzen Sie restart: unless-stopped, sichern Sie das PostgreSQL-Volume, überwachen Sie die Logs und begrenzen Sie die Agentenschritte. Jemand muss weiterhin das Patchen verantworten.
+- Ist SuperAGI einfach zu bedienen?
+- PromptQuorum hat es nicht praktisch getestet und vergibt keine Bewertung. Dank der Konsole braucht ein einfacher Agent keinen Code, die Einrichtung erfordert aber Docker, eine YAML-Datei und einen API-Schlüssel. Prüfen Sie, welches Produkt eine Bewertung auf Portalen meint: Der Name steht auch für e
+- Im README genannte Adresse; leitet heute auf das Vertriebsprodukt weiter.
+- https://nvd.nist.gov/vuln/search/results?query=SuperAGI
+- NVD: Schwachstelleneinträge zu SuperAGI
+- CVE-Einträge mit Schweregrad.
+- https://github.com/TransformerOptimus/SuperAGI/blob/main/config_template.yaml
+- SuperAGI config_template.yaml
+- Standard-Anmeldemodus und Platzhalter-Geheimnisse.
+- [AutoGen-Test](/de/power-local-llm/autogen-review): Microsofts Multi-Agenten-Framework, das Microsoft zugunsten des Microsoft Agent Framework archiviert hat.
+- SuperAGI est un framework open source gratuit (licence MIT) pour créer des agents IA autonomes dans une console web, auto-hébergé avec Docker. Vérifiez deux points avant de l'utiliser : la dernière version taguée est la v0.0.14 (16 janvier 2024), le dernier push de code date du 22 janvier 2025, et l
+- Le framework SuperAGI est gratuit sous licence MIT : vous pouvez le cloner, l'auto-héberger et le modifier. Le dépôt GitHub n'est pas archivé, mais la dernière version taguée est la v0.0.14 (16 janvier 2024) et le dernier push date du 22 janvier 2025. Plus de 180 tickets sont ouverts. L'entreprise, 
+- GitHub : TransformerOptimus/SuperAGI, plus de ${starsFor('fr')('superagi', 'bare')} étoiles, plus de 2 200 forks, 185 tickets ouverts
+- Dernière version taguée : v0.0.14, 16 janvier 2024 ; dernier push de code : 22 janvier 2025
+- Le dépôt GitHub (TransformerOptimus/SuperAGI) compte plus de ${starsFor('fr')('superagi', 'bare')} étoiles et 2 200 forks et n'est pas archivé
+- Aucune version taguée depuis la v0.0.14 du 16 janvier 2024 ; 185 tickets et 84 pull requests sont ouverts
+- L'ancienne adresse de SuperAGI Cloud (app.superagi.com) renvoie une erreur 404 ; le framework s'auto-héberge avec Docker
+- Sécurité : la National Vulnerability Database répertorie des failles d'exécution de code et de contrôle d'accès pour SuperAGI jusqu'à 0.0.14, la dernière version. N'exposez aucune instance à Internet ou à un réseau non fiable. Voir la section Sécurité.
+- La version GitHub taguée la plus récente, vieille de près de trois ans
+- app.superagi.com, l'ancienne version hébergée du framework, renvoie une erreur 404
+- Action Console : un panneau de validation humaine. Le formulaire d'agent est réglé par défaut sur « God Mode », qui ne demande rien ; choisissez « Restricted » pour approuver l'usage des outils
+- Boîtes à outils : recherche web, scraping, GitHub, Jira, services Google, Notion, génération d'images et code ; marketplace.superagi.com redirige désormais vers le produit commercial de l'entreprise
+- SuperAGI s'utilise surtout via la console : ouvrez l'interface, cliquez sur « Create new agent », saisissez un objectif (« Analyse trois concurrents et résume leurs tarifs »), activez la recherche web et le scraping, fixez un nombre maximal d'étapes et lancez. Cette limite plafonne aussi le coût des
+- La version taguée la plus récente est la v0.0.14 du 16 janvier 2024 ; rien de plus récent depuis près de trois ans
+- Le dernier push de code date du 22 janvier 2025, un correctif de sécurité fusionné après la dernière version ; rien n'a été poussé depuis
+- 185 tickets et 84 pull requests sont ouverts sur le dépôt
+- Le README renvoie vers superagi.com/docs, qui redirige désormais vers web.superagi.com ; docs.superagi.com documente un produit marketing, pas le framework
+- app.superagi.com, proposé dans le README comme « SuperAGI Cloud », renvoie une erreur 404
+- marketplace.superagi.com, la place de marché citée dans le README, redirige désormais vers sales.superagi.com
+- SuperAGI est-il sûr ? Failles connues
+- **Pas sur un réseau ouvert.** La National Vulnerability Database (NVD) répertorie plus de 20 entrées citant SuperAGI, dont plusieurs pour la version 0.0.14, la dernière. Nous n'avons trouvé aucune version taguée corrigeant les entrées publiées depuis janvier 2024.
+- [CVE-2024-21552](https://nvd.nist.gov/vuln/detail/CVE-2024-21552) (score NVD 9.8) : un usage non sûr de `eval` permet à une sortie de modèle piégée d'exécuter du code sur le serveur
+- [CVE-2024-9439](https://nvd.nist.gov/vuln/detail/CVE-2024-9439) (8.8) : l'API de mise à jour des modèles d'agents transmet la saisie utilisateur à `eval`, d'où une exécution de code à distance
+- [CVE-2026-51904](https://nvd.nist.gov/vuln/detail/CVE-2026-51904) (9.8) : contrôle d'accès absent sur les points d'exécution d'agents entre organisations
+- La configuration fournie utilise `ENV: 'DEV'`, sans connexion requise, avec des valeurs factices pour `JWT_SECRET_KEY` et `ENCRYPTION_KEY` et le mot de passe de base de données `password`
+- Avant tout usage : gardez le port 3000 en local ou derrière un VPN avec authentification, remplacez tous les secrets par défaut et exécutez les agents en mode Restricted
+- Pour un hébergement durable : le fichier Compose ne définit aucune politique de redémarrage ; ajoutez `restart: unless-stopped`, sauvegardez le volume de base de données et surveillez les journaux
+- Ces points proviennent des fiches NVD et des fichiers du dépôt. PromptQuorum n'a pas reproduit les failles. Passer ENV sur PROD active la connexion GitHub mais ne corrige pas les failles exploitables par des utilisateurs connectés.
+- SuperAGI Cloud (l'ancienne version hébergée du framework) : renvoie une erreur 404, aucune offre hébergée officielle ne fonctionne donc
+- L'entreprise SuperAGI vend désormais une plateforme de vente par IA. Les comparateurs tiers divergent sur ses tarifs (environ 30 $ et 100 $ par utilisateur et par mois rapportés en septembre 2026, d'autres chiffres ailleurs) ; consultez superagi.com/pricing. Rien de cela ne concerne l'auto-hébergeme
+- Offre gratuite ; env. 30–100 $/util./mois (sept. 2026)
+- Les tarifs de la plateforme de vente viennent de comparateurs tiers, datent de septembre 2026 et contredisent d'autres comparateurs. La page tarifaire officielle n'affichait aucun chiffre lisible lors de notre contrôle ; confirmez auprès de SuperAGI avant d'acheter.
+- Ouvrez `http://localhost:3000` une fois les conteneurs démarrés et créez votre premier agent. N'ouvrez pas ce port sur Internet (voir la section Sécurité).
+- Ajoutez dans la console les boîtes à outils nécessaires (recherche web, GitHub, Jira, etc.).
+- Oui. Les notes de version de la v0.0.14 le décrivent : ajoutez le dossier de modèles aux volumes celery et backend de docker-compose-gpu.yml, lancez ce fichier, puis ajoutez le modèle local dans la console. Aucune version depuis janvier 2024 : testez d'abord votre configuration.
+- Un déploiement en production qui exige des correctifs de sécurité : la NVD répertorie des failles ouvertes pour la 0.0.14 et aucune version taguée n'est sortie depuis janvier 2024
+- Un projet qui a besoin d'intégrations et de tutoriels à jour : [LangChain](/fr/power-local-llm/langchain-review), [CrewAI](/fr/power-local-llm/crewai-review) ou [AutoGPT](/fr/power-local-llm/autogpt-local-review) publient toujours des versions
+- Le dépôt GitHub n'est pas archivé, mais aucune version taguée depuis la v0.0.14 du 16 janvier 2024 et aucun push depuis le 22 janvier 2025. 185 tickets sont ouverts. Considérez-le comme non maintenu dans vos plans.
+- Aucune version fonctionnelle trouvée. app.superagi.com, proposé dans le README comme SuperAGI Cloud, renvoie une erreur 404. Auto-hébergez avec Docker.
+- Le dépôt TransformerOptimus/SuperAGI compte plus de ${starsFor('fr')('superagi', 'bare')} étoiles et 2 200 forks. Les étoiles reflètent l'intérêt, pas la maintenance actuelle.
+- Nous ne le ferions pas. Sans version depuis janvier 2024 et avec des entrées ouvertes dans la base de vulnérabilités, vous devriez corriger vous-même. LangChain ou CrewAI publient activement des versions.
+- SuperAGI a-t-il des failles de sécurité connues ?
+- Oui. La National Vulnerability Database répertorie des failles d'exécution de code et de contrôle d'accès, par exemple CVE-2024-21552, CVE-2024-9439 et CVE-2026-51904. Gardez toute instance hors d'Internet et changez tous les secrets par défaut.
+- Une entreprise peut-elle compter sur SuperAGI pour remplacer plusieurs outils par des agents autonomes ?
+- Pas en l'état. Les agents peuvent appeler de nombreux outils, mais le projet open source n'a pas publié de version depuis janvier 2024 et des failles sont répertoriées. Réservez-le à des essais isolés et prenez un framework maintenu pour vos processus.
+- Comment héberger SuperAGI en conteneurs sans surveillance permanente ?
+- Il tourne déjà en conteneurs Docker Compose, mais le fichier ne définit aucune politique de redémarrage. Ajoutez restart: unless-stopped, sauvegardez le volume PostgreSQL, surveillez les journaux et limitez les étapes des agents. Quelqu'un doit toujours gérer les correctifs.
+- SuperAGI est-il facile à utiliser ?
+- PromptQuorum ne l'a pas testé en pratique et ne donne pas de note. La console permet un agent simple sans code, mais l'installation demande Docker, un fichier YAML et une clé d'API. Vérifiez quel produit note un site d'avis : le nom désigne aussi une plateforme de vente.
+- Adresse citée dans le README ; redirige désormais vers le produit commercial.
+- https://nvd.nist.gov/vuln/search/results?query=SuperAGI
+- NVD : fiches de vulnérabilités SuperAGI
+- Entrées CVE avec scores de gravité.
+- https://github.com/TransformerOptimus/SuperAGI/blob/main/config_template.yaml
+- SuperAGI config_template.yaml
+- Mode de connexion par défaut et secrets factices.
+- [Avis AutoGen](/fr/power-local-llm/autogen-review) : le framework multi-agents de Microsoft, que Microsoft a archivé au profit de Microsoft Agent Framework.
+- SuperAGIは、ブラウザのコンソールで自律型AIエージェントを構築し、Dockerでセルフホストする無料のオープンソースフレームワーク（MITライセンス）です。利用前に2点を確認してください。最後のタグ付きリリースはv0.0.14（2024年1月16日）、最後のコードのpushは2025年1月22日です。米国の脆弱性データベースNVDには、コード実行を含め、修正リリースのない欠陥が登録されています。開発元の企業は現在、別の営業向けプラットフォームを販売しています。
+- SuperAGIフレームワークはMITライセンスで無料です。クローンしてセルフホストし、改変できます。GitHubリポジトリはアーカイブされていませんが、最後のタグ付きリリースはv0.0.14（2024年1月16日）、最後のpushは2025年1月22日です。未解決のissueは180件を超えます。同じくSuperAGIという名の企業は、商用製品をAI営業プラットフォームに切り替えています。
+- GitHub：TransformerOptimus/SuperAGI、スター${starsFor('ja')('superagi', 'bare')}超、フォーク2,200超、未解決issue185件
+- 最後のタグ付きリリース：v0.0.14（2024年1月16日）。最後のコードpush：2025年1月22日
+- GitHubリポジトリ（TransformerOptimus/SuperAGI）はスター${starsFor('ja')('superagi', 'bare')}超、フォーク約2,200で、アーカイブされていません
+- 2024年1月16日のv0.0.14以降、タグ付きリリースはありません。issue185件とプルリクエスト84件が未対応です
+- 旧SuperAGI Cloudのアドレス（app.superagi.com）は404エラーになります。フレームワークはDockerでセルフホストします
+- セキュリティ：National Vulnerability Databaseには、最新版0.0.14までのSuperAGIにコード実行とアクセス制御の欠陥が登録されています。インターネットや信頼できないネットワークに公開しないでください。下のセキュリティの項を参照してください。
+- 最新のタグ付きGitHubリリースで、ほぼ3年前のものです
+- フレームワークの旧ホスティング版app.superagi.comは404エラーになります
+- Action Console：人が承認するためのパネルです。エージェント作成画面の初期値は確認を求めない「God Mode」です。ツール使用を承認するには「Restricted」を選びます
+- ツールキット：Web検索、スクレイピング、GitHub、Jira、Googleサービス、Notion、画像生成、コーディング。marketplace.superagi.comは現在、同社の営業製品へ転送されます
+- SuperAGIは主にコンソールから使います。GUIを開き「Create new agent」を押し、目標（「競合3社を調べて料金をまとめて」）を入力し、Web検索とスクレイピングを有効にして、最大ステップ数を設定して実行します。この上限はモデル費用の抑制にもなります。PythonとNode.jsのクライアントライブラリもありますが、どちらのリポジトリも最終pushは2023年9月です。
+- 最新のタグ付きリリースは2024年1月16日のv0.0.14で、ほぼ3年間新しい版は出ていません
+- 最後のコードpushは2025年1月22日で、最終リリース後に取り込まれたセキュリティ修正です。それ以降のpushはありません
+- リポジトリには未対応のissueが185件、プルリクエストが84件あります
+- READMEのリンク先superagi.com/docsは現在web.superagi.comへ転送されます。docs.superagi.comはマーケティング製品の文書で、フレームワークのものではありません
+- READMEで「SuperAGI Cloud」として案内されるapp.superagi.comは404エラーになります
+- READMEに記載のツールキット市場marketplace.superagi.comは、現在sales.superagi.comへ転送されます
+- **開かれたネットワークでは安全とはいえません。** National Vulnerability Database（NVD）にはSuperAGIに言及する項目が20件超あり、複数が最新版0.0.14を対象としています。2024年1月以降に公開された項目を修正するタグ付きリリースは見つかりませんでした。
+- [CVE-2024-21552](https://nvd.nist.gov/vuln/detail/CVE-2024-21552)（NVDスコア9.8）：`eval`の安全でない使用により、細工されたモデル出力がサーバー上でコードを実行できます
+- [CVE-2024-9439](https://nvd.nist.gov/vuln/detail/CVE-2024-9439)（8.8）：エージェントテンプレート更新APIがユーザー入力を`eval`に渡し、リモートコード実行が可能です
+- [CVE-2026-51904](https://nvd.nist.gov/vuln/detail/CVE-2026-51904)（9.8）：エージェント実行エンドポイントで組織をまたぐアクセス制御が欠けています
+- 同梱の設定はログイン不要の`ENV: 'DEV'`で、`JWT_SECRET_KEY`と`ENCRYPTION_KEY`は仮の値、データベースのパスワードは`password`です
+- 利用前に：ポート3000はローカル限定か認証付きVPNの内側に置き、初期の秘密情報をすべて変更し、エージェントはRestrictedモードで実行してください
+- 長期運用の場合：Composeファイルに再起動ポリシーがないため、`restart: unless-stopped`を追加し、データベースのボリュームをバックアップしてログを監視してください
+- これらはNVDの記録とリポジトリのファイルに基づきます。PromptQuorumは脆弱性を再現していません。ENVをPRODにするとGitHubログインが有効になりますが、ログイン済みユーザーが悪用できる欠陥は直りません。
+- SuperAGI Cloud（フレームワークの旧ホスティング版）：404エラーになるため、動作する公式ホスティングはありません
+- SuperAGI社は現在AI営業プラットフォームを販売しています。有料料金は第三者の集計サイトで一致せず（2026年9月の報告は1ユーザーあたり月約30ドルと100ドル、他サイトは別の数値）、superagi.com/pricingで確認してください。セルフホストには関係ありません
+- 無料枠あり、約30～100ドル/ユーザー/月（2026年9月）
+- 営業プラットフォームの料金は第三者サイトの2026年9月時点の情報で、他の情報と食い違います。公式料金ページは確認時に読み取れる数値がなかったため、購入前にSuperAGIへ確認してください。
+- コンテナが起動したら`http://localhost:3000`を開き、最初のエージェントを作成します。このポートはインターネットに公開しないでください（セキュリティの項を参照）。
+- 必要なツールキット（Web検索、GitHub、Jiraなど）をコンソールで追加します。
+- はい。v0.0.14のリリースノートに手順があります。docker-compose-gpu.ymlのceleryとbackendのvolumesにモデルフォルダを追加し、このファイルで起動してコンソールでローカルモデルを登録します。2024年1月以降リリースがないため、先に動作確認してください。
+- セキュリティ修正が必要な本番環境。NVDには0.0.14の未修正の欠陥があり、2024年1月以降タグ付きリリースはありません
+- 最新の連携機能やチュートリアルが必要なプロジェクト。[LangChain](/ja/power-local-llm/langchain-review)、[CrewAI](/ja/power-local-llm/crewai-review)、[AutoGPT](/ja/power-local-llm/autogpt-local-review)は今もリリースしています
+- GitHubリポジトリはアーカイブされていませんが、2024年1月16日のv0.0.14以降タグ付きリリースがなく、2025年1月22日以降pushもありません。issueは185件が未解決です。保守されていないものとして計画してください。
+- 動作する版は確認できませんでした。READMEでSuperAGI Cloudと案内されるapp.superagi.comは404エラーになります。Dockerでセルフホストしてください。
+- TransformerOptimus/SuperAGIリポジトリはスター${starsFor('ja')('superagi', 'bare')}超、フォーク約2,200です。スター数は関心の高さを示すもので、現在の保守状況ではありません。
+- おすすめしません。2024年1月以降リリースがなく、脆弱性データベースに未修正の項目があるため、自分で修正する必要があります。LangChainやCrewAIはリリースを続けています。
+- あります。National Vulnerability Databaseにはコード実行やアクセス制御の欠陥が登録されています（例：CVE-2024-21552、CVE-2024-9439、CVE-2026-51904）。公開インターネットに出さず、初期の秘密情報をすべて変更してください。
+- 企業はSuperAGIの自律エージェントで複数のツールを置き換えられますか？
+- 現状では難しいです。エージェントは多くのツールを呼び出せますが、2024年1月以降リリースがなく、欠陥も登録されています。隔離した実験にとどめ、業務には保守されているフレームワークを選んでください。
+- 常に面倒を見ずにSuperAGIをコンテナで運用するには？
+- すでにDocker Composeのコンテナとして動きますが、再起動ポリシーがありません。restart: unless-stoppedを追加し、PostgreSQLのボリュームをバックアップし、ログを監視してステップ数を制限してください。修正対応の担当者は必要です。
+- PromptQuorumは実機で試していないため評価しません。コンソールがあるので簡単なエージェントはコード不要ですが、DockerとYAML設定、モデルのAPIキーが必要です。レビューサイトの評価がどの製品を指すか確認してください。名称は営業プラットフォームも指します。
+- READMEに記載のアドレス。現在は同社の営業製品へ転送されます。
+- https://nvd.nist.gov/vuln/search/results?query=SuperAGI
+- https://github.com/TransformerOptimus/SuperAGI/blob/main/config_template.yaml
+- SuperAGI config_template.yaml
+- [AutoGenレビュー](/ja/power-local-llm/autogen-review)：MicrosoftがMicrosoft Agent Frameworkに移行するためアーカイブしたマルチエージェントフレームワーク。
+- SuperAGI 是一个免费开源（MIT 许可证）的框架，可在网页控制台中构建自主 AI 智能体，并用 Docker 自行托管。使用前请确认两点：最后一个带标签的版本是 v0.0.14（2024年1月16日），最后一次代码推送是2025年1月22日；美国国家漏洞数据库 NVD 收录了尚无修复版本的安全缺陷，包括代码执行。开发公司现在销售的是另一款销售平台。
+- SuperAGI 框架采用 MIT 许可证，免费使用，可以克隆、自行托管和修改。GitHub 仓库没有归档，但最后一个带标签的版本是 v0.0.14（2024年1月16日），最后一次推送是2025年1月22日，未解决的 issue 超过180个。同名公司 SuperAGI 已把商业产品转向 AI 销售平台。
+- GitHub：TransformerOptimus/SuperAGI，超过 ${starsFor('zh')('superagi', 'bare')} 颗星、2,200 多个 fork、185 个未解决 issue
+- 最后一个带标签的版本：v0.0.14，2024年1月16日；最后一次代码推送：2025年1月22日
+- GitHub 仓库（TransformerOptimus/SuperAGI）超过 ${starsFor('zh')('superagi', 'bare')} 颗星、约 2,200 个 fork，未归档
+- 自2024年1月16日的 v0.0.14 以来没有带标签的版本；185 个 issue 和 84 个拉取请求未处理
+- 旧的 SuperAGI Cloud 地址（app.superagi.com）返回 404 错误；框架需用 Docker 自行托管
+- 安全提示：National Vulnerability Database 记录了 SuperAGI（截至最新版 0.0.14）的代码执行与访问控制缺陷。请勿将实例暴露到互联网或不受信任的网络。详见下文安全部分。
+- app.superagi.com（框架原来的托管版）返回 404 错误
+- Action Console：人工审批面板。智能体表单默认是不询问的“God Mode”；如需审批工具调用，请选择“Restricted”
+- 工具包：网页搜索、抓取、GitHub、Jira、Google 服务、Notion、图像生成和编程；marketplace.superagi.com 现在跳转到该公司的销售产品
+- SuperAGI 主要通过控制台使用：打开界面，点击“Create new agent”，输入目标（“调研三家竞争对手并汇总其价格”），开启网页搜索和抓取工具包，设置最大步数后运行。步数上限也能控制模型费用。官方有 Python 和 Node.js 客户端库，但两个仓库最后一次推送都在2023年9月。
+- 最新的带标签版本是2024年1月16日发布的 v0.0.14，近三年没有更新版本
+- 最后一次代码推送是2025年1月22日，是最后一个版本之后合并的安全修复；此后再无推送
+- 仓库中有 185 个未处理的 issue 和 84 个拉取请求
+- README 链接到 superagi.com/docs，现在跳转到 web.superagi.com；docs.superagi.com 是营销产品文档，不是框架文档
+- README 中称为“SuperAGI Cloud”的 app.superagi.com 返回 404 错误
+- README 提到的工具包市场 marketplace.superagi.com 现在跳转到 sales.superagi.com
+- **不适合放在开放网络中。** National Vulnerability Database（NVD）中有20多条提及 SuperAGI 的记录，其中多条针对最新版 0.0.14。我们没有发现任何带标签的版本修复2024年1月之后公开的记录。
+- [CVE-2024-21552](https://nvd.nist.gov/vuln/detail/CVE-2024-21552)（NVD 评分 9.8）：不安全地使用 `eval`，使精心构造的模型输出能在服务器上执行代码
+- [CVE-2024-9439](https://nvd.nist.gov/vuln/detail/CVE-2024-9439)（8.8）：智能体模板更新 API 把用户输入传给 `eval`，可导致远程代码执行
+- [CVE-2026-51904](https://nvd.nist.gov/vuln/detail/CVE-2026-51904)（9.8）：智能体执行接口缺少跨组织的访问控制
+- 自带配置使用无需登录的 `ENV: 'DEV'`，`JWT_SECRET_KEY` 和 `ENCRYPTION_KEY` 是占位值，数据库密码是 `password`
+- 使用前：端口 3000 只在本机开放或放在带认证的 VPN 之后，更换所有默认密钥，并以 Restricted 模式运行智能体
+- 长期托管：Compose 文件没有重启策略，请添加 `restart: unless-stopped`，备份数据库卷并查看日志
+- 以上内容来自 NVD 记录和仓库文件。PromptQuorum 未复现这些漏洞。把 ENV 设为 PROD 会启用 GitHub 登录，但无法修复已登录用户可利用的缺陷。
+- SuperAGI Cloud（框架原来的托管版）：返回 404 错误，因此没有可用的官方托管
+- SuperAGI 公司现在销售 AI 销售平台。第三方价格网站对付费价格说法不一（2026年9月报道约为每用户每月 30 美元和 100 美元，其他网站数字不同），请查看 superagi.com/pricing。这与自行托管无关
+- 免费版；约 30–100 美元/用户/月（2026年9月）
+- 销售平台价格来自第三方网站，截至2026年9月，且与其他来源不一致。我们查看时官方价格页没有可读的数字，购买前请向 SuperAGI 确认。
+- 容器启动后打开 `http://localhost:3000`，创建第一个智能体。请勿将此端口开放到互联网（见安全部分）。
+- 在控制台中添加智能体需要的工具包（网页搜索、GitHub、Jira 等）。
+- 可以。v0.0.14 的发行说明给出了方法：在 docker-compose-gpu.yml 中为 celery 和 backend 的 volumes 添加模型文件夹，启动该文件，再在控制台添加本地模型。2024年1月以来没有新版本，请先测试你的配置。
+- 需要安全补丁的生产部署：NVD 记录了 0.0.14 的未修复缺陷，且2024年1月以来没有带标签的版本
+- 需要最新集成和教程的项目：[LangChain](/zh/power-local-llm/langchain-review)、[CrewAI](/zh/power-local-llm/crewai-review) 或 [AutoGPT](/zh/power-local-llm/autogpt-local-review) 仍在发布版本
+- GitHub 仓库没有归档，但自2024年1月16日的 v0.0.14 以来没有带标签的版本，自2025年1月22日以来没有代码推送，185 个 issue 未解决。做规划时应视其为无人维护。
+- 没有找到可用的版本。README 中称为 SuperAGI Cloud 的 app.superagi.com 返回 404 错误。请改用 Docker 自行托管。
+- TransformerOptimus/SuperAGI 仓库超过 ${starsFor('zh')('superagi', 'bare')} 颗星、约 2,200 个 fork。星标反映关注度，不代表当前维护状态。
+- 我们不建议。2024年1月以来没有发布，漏洞数据库中还有未修复记录，你必须自己打补丁。LangChain 或 CrewAI 是仍在积极发布的替代方案。
+- 有。National Vulnerability Database 收录了代码执行和访问控制缺陷，例如 CVE-2024-21552、CVE-2024-9439 和 CVE-2026-51904。请勿让实例暴露在公网，并更换所有默认密钥。
+- 企业能依靠 SuperAGI 用自主智能体替代多个工具吗？
+- 就目前状态而言不行。智能体可以调用很多工具，但开源项目自2024年1月以来没有发布，且有登记在案的缺陷。只用于隔离的实验，业务流程请选用仍在维护的框架。
+- 如何用容器托管 SuperAGI 而不必一直盯着？
+- 它本身就以 Docker Compose 容器运行，但文件没有重启策略。添加 restart: unless-stopped，备份 PostgreSQL 卷，监控日志并限制智能体步数。仍需有人负责打补丁。
+- PromptQuorum 没有实际测试过，因此不做评分。借助控制台，简单智能体无需写代码，但安装需要 Docker、YAML 配置文件和模型 API 密钥。请确认评分网站评价的是哪个产品：这个名称现在也指一个销售平台。
+- README 中给出的地址；现在跳转到该公司的销售产品。
+- https://nvd.nist.gov/vuln/search/results?query=SuperAGI
+- https://github.com/TransformerOptimus/SuperAGI/blob/main/config_template.yaml
+- SuperAGI config_template.yaml
+- [AutoGen 评测](/zh/power-local-llm/autogen-review)：Microsoft 的多智能体框架，Microsoft 已将其归档，改推 Microsoft Agent Framework。
+- SuperAGI es un framework de código abierto y gratuito (licencia MIT) para crear agentes de IA autónomos en una consola web, autoalojado con Docker. Revisa dos cosas antes de usarlo: la última versión etiquetada es la v0.0.14 (16 de enero de 2024), el último push de código fue el 22 de enero de 2025 
+- El framework SuperAGI es gratuito con licencia MIT: puedes clonarlo, autoalojarlo y modificarlo. El repositorio de GitHub no está archivado, pero la última versión etiquetada es la v0.0.14 (16 de enero de 2024) y el último push fue el 22 de enero de 2025. Hay más de 180 issues abiertos. La empresa, 
+- GitHub: TransformerOptimus/SuperAGI, más de ${starsFor('es')('superagi', 'bare')} estrellas, más de 2.200 forks, 185 issues abiertos
+- Última versión etiquetada: v0.0.14, 16 de enero de 2024; último push de código: 22 de enero de 2025
+- El repositorio de GitHub (TransformerOptimus/SuperAGI) tiene más de ${starsFor('es')('superagi', 'bare')} estrellas y 2.200 forks y no está archivado
+- Sin versión etiquetada desde la v0.0.14 del 16 de enero de 2024; hay 185 issues y 84 pull requests abiertos
+- La antigua dirección de SuperAGI Cloud (app.superagi.com) devuelve un error 404; el framework se autoaloja con Docker
+- Seguridad: la National Vulnerability Database registra fallos de ejecución de código y de control de acceso en SuperAGI hasta la 0.0.14, la última versión. No expongas ninguna instancia a Internet ni a una red no confiable. Consulta la sección de seguridad.
+- La versión etiquetada más reciente en GitHub, de hace casi tres años
+- app.superagi.com, la antigua versión alojada del framework, devuelve un error 404
+- Action Console: un panel de aprobación humana. El formulario del agente viene en \"God Mode\", que no pregunta; elige \"Restricted\" para aprobar el uso de herramientas
+- Toolkits: búsqueda web, scraping, GitHub, Jira, servicios de Google, Notion, generación de imágenes y código; marketplace.superagi.com redirige ahora al producto de ventas de la empresa
+- SuperAGI se usa sobre todo desde la consola: abre la interfaz, pulsa \"Create new agent\", escribe un objetivo (\"Investiga tres competidores y resume sus precios\"), activa la búsqueda web y el scraping, fija un máximo de pasos y ejecútalo. Ese límite también acota el coste del modelo. Existen bibl
+- La versión etiquetada más reciente es la v0.0.14 del 16 de enero de 2024; no hay otra más nueva desde hace casi tres años
+- El último push de código fue el 22 de enero de 2025, una corrección de seguridad fusionada tras la última versión; desde entonces no hay nada
+- El repositorio tiene 185 issues y 84 pull requests abiertos
+- El README enlaza a superagi.com/docs, que ahora redirige a web.superagi.com; docs.superagi.com documenta un producto de marketing, no el framework
+- app.superagi.com, ofrecido en el README como \"SuperAGI Cloud\", devuelve un error 404
+- marketplace.superagi.com, el mercado de toolkits que cita el README, redirige ahora a sales.superagi.com
+- ¿Es seguro SuperAGI? Vulnerabilidades conocidas
+- **No en una red abierta.** La National Vulnerability Database (NVD) registra más de 20 entradas que mencionan SuperAGI, varias para la versión 0.0.14, la última. No encontramos ninguna versión etiquetada que corrija las publicadas desde enero de 2024.
+- [CVE-2024-21552](https://nvd.nist.gov/vuln/detail/CVE-2024-21552) (puntuación NVD 9.8): un uso inseguro de `eval` permite que una salida manipulada del modelo ejecute código en el servidor
+- [CVE-2024-9439](https://nvd.nist.gov/vuln/detail/CVE-2024-9439) (8.8): la API de actualización de plantillas de agente pasa datos del usuario a `eval`, lo que permite ejecución remota de código
+- [CVE-2026-51904](https://nvd.nist.gov/vuln/detail/CVE-2026-51904) (9.8): falta control de acceso entre organizaciones en los endpoints de ejecución de agentes
+- La configuración incluida usa `ENV: 'DEV'`, que no exige inicio de sesión, con valores de ejemplo en `JWT_SECRET_KEY` y `ENCRYPTION_KEY` y la contraseña de base de datos `password`
+- Antes de usarlo: deja el puerto 3000 en local o detrás de una VPN con autenticación, cambia todos los secretos por defecto y ejecuta los agentes en modo Restricted
+- Para alojarlo a largo plazo: el archivo Compose no define política de reinicio; añade `restart: unless-stopped`, haz copias del volumen de la base de datos y revisa los registros
+- Estos puntos proceden de fichas de la NVD y de archivos del repositorio. PromptQuorum no ha reproducido las vulnerabilidades. Poner ENV en PROD activa el acceso con GitHub, pero no corrige fallos que puedan explotar usuarios autenticados.
+- SuperAGI Cloud (la antigua versión alojada del framework): devuelve un error 404, así que no hay alojamiento oficial que funcione
+- La empresa SuperAGI vende ahora una plataforma de ventas con IA. Los comparadores externos no coinciden en sus precios (unos 30 $ y 100 $ por usuario al mes según datos de septiembre de 2026, otras cifras en otros sitios); consulta superagi.com/pricing. Nada de esto afecta al autoalojamiento
+- Plan gratis; ~30–100 $/usuario/mes (sept. 2026)
+- Los precios de la plataforma de ventas proceden de comparadores externos, son de septiembre de 2026 y contradicen a otros. La página oficial de precios no mostraba cifras legibles cuando la revisamos; confírmalo con SuperAGI antes de comprar.
+- Abre `http://localhost:3000` cuando arranquen los contenedores y crea tu primer agente. No abras ese puerto a Internet (mira la sección de seguridad).
+- Añade en la consola los toolkits que necesite tu agente (búsqueda web, GitHub, Jira y similares).
+- Sí. Las notas de la v0.0.14 lo describen: añade la carpeta de modelos a los volúmenes de celery y backend en docker-compose-gpu.yml, arranca ese archivo y añade el modelo local en la consola. No hay versiones desde enero de 2024, así que prueba antes tu configuración.
+- Un despliegue en producción que necesite parches de seguridad: la NVD registra fallos abiertos en la 0.0.14 y no hay versión etiquetada desde enero de 2024
+- Un proyecto que necesite integraciones y tutoriales al día: [LangChain](/es/power-local-llm/langchain-review), [CrewAI](/es/power-local-llm/crewai-review) o [AutoGPT](/es/power-local-llm/autogpt-local-review) siguen publicando versiones
+- El repositorio de GitHub no está archivado, pero no hay versión etiquetada desde la v0.0.14 del 16 de enero de 2024 ni push desde el 22 de enero de 2025. Hay 185 issues abiertos. Trátalo como sin mantenimiento al planificar.
+- No encontramos ninguna versión que funcione. app.superagi.com, ofrecido en el README como SuperAGI Cloud, devuelve un error 404. Autoalójalo con Docker.
+- El repositorio TransformerOptimus/SuperAGI tiene más de ${starsFor('es')('superagi', 'bare')} estrellas y 2.200 forks. Las estrellas reflejan interés, no el mantenimiento actual.
+- Nosotros no lo haríamos. Sin versiones desde enero de 2024 y con entradas abiertas en la base de vulnerabilidades, tendrías que parchearlo tú. LangChain o CrewAI publican versiones de forma activa.
+- ¿Tiene SuperAGI vulnerabilidades de seguridad conocidas?
+- Sí. La National Vulnerability Database registra fallos de ejecución de código y de control de acceso, por ejemplo CVE-2024-21552, CVE-2024-9439 y CVE-2026-51904. Mantén cualquier instancia fuera de Internet y cambia todos los secretos por defecto.
+- ¿Puede una empresa confiar en SuperAGI para sustituir varias herramientas con agentes autónomos?
+- No tal como está. Los agentes pueden llamar a muchas herramientas, pero el proyecto no publica versiones desde enero de 2024 y tiene fallos registrados. Úsalo en pruebas aisladas y elige un framework mantenido para procesos de negocio.
+- ¿Cómo alojo SuperAGI en contenedores sin estar pendiente todo el tiempo?
+- Ya se ejecuta como contenedores de Docker Compose, pero el archivo no define política de reinicio. Añade restart: unless-stopped, haz copias del volumen de PostgreSQL, vigila los registros y limita los pasos. Alguien debe seguir encargándose de los parches.
+- ¿Es fácil de usar SuperAGI?
+- PromptQuorum no lo ha probado en la práctica y no le pone nota. Con la consola un agente básico no requiere código, pero la instalación exige Docker, un archivo YAML y una clave de API. Comprueba qué producto valora cada web de reseñas: el nombre también designa una plataforma de ventas.
+- Dirección citada en el README; ahora redirige al producto de ventas.
+- https://nvd.nist.gov/vuln/search/results?query=SuperAGI
+- NVD: fichas de vulnerabilidades de SuperAGI
+- Entradas CVE con puntuación de gravedad.
+- https://github.com/TransformerOptimus/SuperAGI/blob/main/config_template.yaml
+- SuperAGI config_template.yaml
+- Modo de acceso por defecto y secretos de ejemplo.
+- [Reseña de AutoGen](/es/power-local-llm/autogen-review): el framework multiagente de Microsoft, que Microsoft ha archivado en favor de Microsoft Agent Framework.
+- O SuperAGI é um framework open source gratuito (licença MIT) para criar agentes de IA autônomos em um console web, auto-hospedado com Docker. Confira duas coisas antes de usar: a última versão com tag é a v0.0.14 (16 de janeiro de 2024), o último push de código foi em 22 de janeiro de 2025 e a base 
+- O framework SuperAGI é gratuito sob a licença MIT: você pode clonar, auto-hospedar e modificar. O repositório no GitHub não está arquivado, mas a última versão com tag é a v0.0.14 (16 de janeiro de 2024) e o último push foi em 22 de janeiro de 2025. Há mais de 180 issues abertas. A empresa, também c
+- GitHub: TransformerOptimus/SuperAGI, mais de ${starsFor('pt')('superagi', 'bare')} estrelas, mais de 2.200 forks, 185 issues abertas
+- Última versão com tag: v0.0.14, 16 de janeiro de 2024; último push de código: 22 de janeiro de 2025
+- O repositório no GitHub (TransformerOptimus/SuperAGI) tem mais de ${starsFor('pt')('superagi', 'bare')} estrelas e 2.200 forks e não está arquivado
+- Nenhuma versão com tag desde a v0.0.14 de 16 de janeiro de 2024; há 185 issues e 84 pull requests abertas
+- O antigo endereço do SuperAGI Cloud (app.superagi.com) retorna erro 404; o framework é auto-hospedado com Docker
+- Segurança: a National Vulnerability Database registra falhas de execução de código e de controle de acesso no SuperAGI até a 0.0.14, a versão mais recente. Não exponha nenhuma instância à internet ou a uma rede não confiável. Veja a seção de segurança.
+- A versão com tag mais recente no GitHub, de quase três anos atrás
+- app.superagi.com, a antiga versão hospedada do framework, retorna erro 404
+- Action Console: um painel de aprovação humana. O formulário do agente vem em \"God Mode\", que não pergunta; escolha \"Restricted\" para aprovar o uso de ferramentas
+- Toolkits: busca na web, scraping, GitHub, Jira, serviços do Google, Notion, geração de imagens e código; marketplace.superagi.com agora redireciona para o produto de vendas da empresa
+- O SuperAGI é usado principalmente pelo console: abra a interface, clique em \"Create new agent\", escreva um objetivo (\"Pesquise três concorrentes e resuma os preços\"), ative a busca na web e o scraping, defina um máximo de etapas e execute. Esse limite também contém o custo do modelo. Existem bib
+- A versão com tag mais recente é a v0.0.14, de 16 de janeiro de 2024; nada mais novo saiu em quase três anos
+- O último push de código foi em 22 de janeiro de 2025, uma correção de segurança incorporada depois da última versão; desde então nada foi enviado
+- O repositório tem 185 issues e 84 pull requests abertas
+- O README aponta para superagi.com/docs, que agora redireciona para web.superagi.com; docs.superagi.com documenta um produto de marketing, não o framework
+- app.superagi.com, oferecido no README como \"SuperAGI Cloud\", retorna erro 404
+- marketplace.superagi.com, o mercado de toolkits citado no README, agora redireciona para sales.superagi.com
+- O SuperAGI é seguro? Vulnerabilidades conhecidas
+- **Não em uma rede aberta.** A National Vulnerability Database (NVD) registra mais de 20 entradas que citam o SuperAGI, várias para a versão 0.0.14, a mais recente. Não encontramos versão com tag que corrija as publicadas desde janeiro de 2024.
+- [CVE-2024-21552](https://nvd.nist.gov/vuln/detail/CVE-2024-21552) (nota NVD 9.8): uso inseguro de `eval` permite que uma saída manipulada do modelo execute código no servidor
+- [CVE-2024-9439](https://nvd.nist.gov/vuln/detail/CVE-2024-9439) (8.8): a API de atualização de modelos de agente repassa dados do usuário ao `eval`, permitindo execução remota de código
+- [CVE-2026-51904](https://nvd.nist.gov/vuln/detail/CVE-2026-51904) (9.8): falta de controle de acesso entre organizações nos endpoints de execução de agentes
+- A configuração fornecida usa `ENV: 'DEV'`, que não exige login, com valores de exemplo em `JWT_SECRET_KEY` e `ENCRYPTION_KEY` e a senha de banco `password`
+- Antes de usar: mantenha a porta 3000 local ou atrás de uma VPN com autenticação, troque todos os segredos padrão e rode os agentes no modo Restricted
+- Para hospedagem prolongada: o arquivo Compose não define política de reinício; adicione `restart: unless-stopped`, faça backup do volume do banco e acompanhe os logs
+- Esses pontos vêm de registros da NVD e de arquivos do repositório. A PromptQuorum não reproduziu as vulnerabilidades. Definir ENV como PROD ativa o login com GitHub, mas não corrige falhas que usuários autenticados possam explorar.
+- SuperAGI Cloud (a antiga versão hospedada do framework): retorna erro 404, então não há hospedagem oficial funcionando
+- A empresa SuperAGI hoje vende uma plataforma de vendas com IA. Comparadores de terceiros divergem sobre os preços (cerca de US$ 30 e US$ 100 por usuário por mês segundo dados de setembro de 2026, outros valores em outros sites); confira superagi.com/pricing. Nada disso vale para a auto-hospedagem
+- Plano grátis; ~US$ 30–100/usuário/mês (set. 2026)
+- Os preços da plataforma de vendas vêm de comparadores de terceiros, são de setembro de 2026 e conflitam com outros. A página oficial de preços não mostrava valores legíveis quando verificamos; confirme com a SuperAGI antes de comprar.
+- Abra `http://localhost:3000` quando os contêineres iniciarem e crie seu primeiro agente. Não abra essa porta para a internet (veja a seção de segurança).
+- Adicione no console os toolkits de que o agente precisa (busca na web, GitHub, Jira e similares).
+- Sim. As notas da v0.0.14 descrevem: adicione a pasta de modelos aos volumes de celery e backend no docker-compose-gpu.yml, suba esse arquivo e cadastre o modelo local no console. Não há versão desde janeiro de 2024, então teste sua configuração antes.
+- Uma implantação em produção que precise de correções de segurança: a NVD registra falhas abertas na 0.0.14 e não há versão com tag desde janeiro de 2024
+- Um projeto que precise de integrações e tutoriais atuais: [LangChain](/pt/power-local-llm/langchain-review), [CrewAI](/pt/power-local-llm/crewai-review) ou [AutoGPT](/pt/power-local-llm/autogpt-local-review) continuam lançando versões
+- O repositório no GitHub não está arquivado, mas não há versão com tag desde a v0.0.14 de 16 de janeiro de 2024 nem push desde 22 de janeiro de 2025. Há 185 issues abertas. Ao planejar, considere que não há manutenção.
+- Não encontramos versão funcionando. app.superagi.com, oferecido no README como SuperAGI Cloud, retorna erro 404. Auto-hospede com Docker.
+- O repositório TransformerOptimus/SuperAGI tem mais de ${starsFor('pt')('superagi', 'bare')} estrelas e 2.200 forks. Estrelas mostram interesse, não a manutenção atual.
+- Nós não faríamos isso. Sem versões desde janeiro de 2024 e com entradas abertas na base de vulnerabilidades, você teria de corrigir por conta própria. LangChain ou CrewAI lançam versões ativamente.
+- O SuperAGI tem vulnerabilidades de segurança conhecidas?
+- Sim. A National Vulnerability Database registra falhas de execução de código e de controle de acesso, por exemplo CVE-2024-21552, CVE-2024-9439 e CVE-2026-51904. Mantenha qualquer instância fora da internet e troque todos os segredos padrão.
+- Uma empresa pode contar com o SuperAGI para substituir várias ferramentas por agentes autônomos?
+- Não no estado atual. Os agentes chamam muitas ferramentas, mas o projeto não lança versão desde janeiro de 2024 e há falhas registradas. Use em experimentos isolados e escolha um framework mantido para processos de negócio.
+- Como hospedar o SuperAGI em contêineres sem ficar cuidando o tempo todo?
+- Ele já roda como contêineres Docker Compose, mas o arquivo não define política de reinício. Adicione restart: unless-stopped, faça backup do volume do PostgreSQL, monitore os logs e limite as etapas. Alguém ainda precisa cuidar das correções.
+- O SuperAGI é fácil de usar?
+- A PromptQuorum não o testou na prática e não dá nota. Com o console, um agente básico não exige código, mas a instalação pede Docker, um arquivo YAML e uma chave de API. Veja qual produto cada site de avaliações descreve: o nome também designa uma plataforma de vendas.
+- Endereço citado no README; agora redireciona para o produto de vendas.
+- https://nvd.nist.gov/vuln/search/results?query=SuperAGI
+- NVD: registros de vulnerabilidades do SuperAGI
+- Entradas CVE com nota de gravidade.
+- https://github.com/TransformerOptimus/SuperAGI/blob/main/config_template.yaml
+- SuperAGI config_template.yaml
+- Modo de login padrão e segredos de exemplo.
+- [Análise do AutoGen](/pt/power-local-llm/autogen-review): o framework multiagente da Microsoft, que a Microsoft arquivou em favor do Microsoft Agent Framework.
+- SuperAGI إطار عمل مجاني مفتوح المصدر (رخصة MIT) لبناء وكلاء ذكاء اصطناعي مستقلين عبر وحدة تحكم في المتصفح، ويُستضاف ذاتيًا باستخدام Docker. تحقّق من أمرين قبل استخدامه: آخر إصدار موسوم هو v0.0.14 (16 يناير 2024)، وآخر دفع للشيفرة كان في 22 يناير 2025، وتسجّل قاعدة الثغرات الأمريكية NVD عيوبًا أمنية 
+- إطار SuperAGI مجاني بموجب رخصة MIT: يمكنك نسخه واستضافته وتعديله. مستودع GitHub غير مؤرشف، لكن آخر إصدار موسوم هو v0.0.14 (16 يناير 2024) وآخر دفع كان في 22 يناير 2025، وتوجد أكثر من 180 مشكلة مفتوحة. وقد وجّهت الشركة، واسمها SuperAGI أيضًا، منتجها التجاري نحو منصة مبيعات بالذكاء الاصطناعي.
+- GitHub: TransformerOptimus/SuperAGI، أكثر من ${starsFor('ar')('superagi', 'bare')} نجمة، وأكثر من 2,200 تفرّع، و185 مشكلة مفتوحة
+- آخر إصدار موسوم: v0.0.14 في 16 يناير 2024؛ آخر دفع للشيفرة: 22 يناير 2025
+- مستودع GitHub (TransformerOptimus/SuperAGI) لديه أكثر من ${starsFor('ar')('superagi', 'bare')} نجمة ونحو 2,200 تفرّع وهو غير مؤرشف
+- لا إصدار موسوم منذ v0.0.14 في 16 يناير 2024؛ وهناك 185 مشكلة و84 طلب دمج مفتوحة
+- عنوان SuperAGI Cloud القديم (app.superagi.com) يعيد خطأ 404؛ ويُشغَّل الإطار بالاستضافة الذاتية عبر Docker
+- تنبيه أمني: تسجّل National Vulnerability Database عيوب تنفيذ شيفرة وتحكم بالوصول في SuperAGI حتى 0.0.14، وهو أحدث إصدار. لا تعرّض أي نسخة للإنترنت أو لشبكة غير موثوقة. انظر قسم الأمان أدناه.
+- أحدث إصدار موسوم على GitHub، وعمره نحو ثلاث سنوات
+- app.superagi.com، النسخة المستضافة السابقة من الإطار، يعيد خطأ 404
+- Action Console: لوحة موافقة بشرية. نموذج الوكيل مضبوط افتراضيًا على \"God Mode\" الذي لا يسأل؛ اختر \"Restricted\" للموافقة على استخدام الأدوات
+- حزم الأدوات: بحث الويب وكشط الصفحات وGitHub وJira وخدمات Google وNotion وتوليد الصور والبرمجة؛ ويحوّل marketplace.superagi.com الآن إلى منتج المبيعات لدى الشركة
+- يُستخدم SuperAGI أساسًا من وحدة التحكم: افتح الواجهة واضغط \"Create new agent\" واكتب هدفًا (\"ابحث في ثلاثة منافسين ولخّص أسعارهم\") وفعّل بحث الويب والكشط وحدّد حدًا أقصى للخطوات ثم شغّل. ويحدّ هذا السقف أيضًا من تكلفة النموذج. توجد مكتبات عميل لـ Python وNode.js، لكن آخر دفع لمستودعيها كان في سبت
+- أحدث إصدار موسوم هو v0.0.14 بتاريخ 16 يناير 2024، ولم يصدر أحدث منه منذ نحو ثلاث سنوات
+- آخر دفع للشيفرة في 22 يناير 2025، وهو إصلاح أمني دُمج بعد آخر إصدار، ولم يُدفع شيء منذ ذلك
+- في المستودع 185 مشكلة و84 طلب دمج مفتوحة
+- يشير ملف README إلى superagi.com/docs الذي يحوّل الآن إلى web.superagi.com؛ أما docs.superagi.com فيوثّق منتجًا تسويقيًا لا الإطار
+- app.superagi.com المقدَّم في README باسم \"SuperAGI Cloud\" يعيد خطأ 404
+- marketplace.superagi.com، سوق الأدوات المذكور في README، يحوّل الآن إلى sales.superagi.com
+- هل SuperAGI آمن؟ الثغرات المعروفة
+- **ليس على شبكة مفتوحة.** تضم National Vulnerability Database (NVD) أكثر من 20 مدخلًا يذكر SuperAGI، عدة منها للإصدار 0.0.14 وهو الأحدث. ولم نجد إصدارًا موسومًا يصلح المدخلات المنشورة منذ يناير 2024.
+- [CVE-2024-21552](https://nvd.nist.gov/vuln/detail/CVE-2024-21552) (درجة NVD‏ 9.8): استخدام غير آمن لـ `eval` يتيح لمخرجات نموذج مصوغة أن تنفّذ شيفرة على الخادم
+- [CVE-2024-9439](https://nvd.nist.gov/vuln/detail/CVE-2024-9439) (8.8): واجهة تحديث قوالب الوكلاء تمرّر مدخلات المستخدم إلى `eval` فيمكن تنفيذ شيفرة عن بُعد
+- [CVE-2026-51904](https://nvd.nist.gov/vuln/detail/CVE-2026-51904) (9.8): غياب التحكم بالوصول بين المؤسسات في نقاط تشغيل الوكلاء
+- الإعداد المرفق يستخدم `ENV: 'DEV'` بلا تسجيل دخول، مع قيم مؤقتة لـ `JWT_SECRET_KEY` و`ENCRYPTION_KEY` وكلمة مرور قاعدة البيانات `password`
+- قبل أي استخدام: أبقِ المنفذ 3000 محليًا أو خلف VPN بمصادقة، وغيّر كل الأسرار الافتراضية، وشغّل الوكلاء في وضع Restricted
+- للاستضافة المستمرة: لا يضبط ملف Compose سياسة إعادة تشغيل؛ أضف `restart: unless-stopped` وانسخ مجلد قاعدة البيانات احتياطيًا وراقب السجلات
+- هذه النقاط مأخوذة من سجلات NVD وملفات المستودع. لم تُعِد PromptQuorum إنتاج الثغرات. ضبط ENV على PROD يفعّل تسجيل الدخول عبر GitHub لكنه لا يصلح العيوب التي يستغلها مستخدمون مسجّلون.
+- SuperAGI Cloud (النسخة المستضافة السابقة من الإطار): يعيد خطأ 404، فلا توجد استضافة رسمية عاملة
+- تبيع شركة SuperAGI الآن منصة مبيعات بالذكاء الاصطناعي. تختلف مواقع تتبّع الأسعار في المبالغ المدفوعة (نحو 30$ و100$ لكل مستخدم شهريًا بحسب ما ذُكر في سبتمبر 2026، وأرقام أخرى في غيرها)، فراجع superagi.com/pricing. ولا ينطبق شيء من ذلك على الاستضافة الذاتية
+- فئة مجانية؛ ~30–100$/مستخدم/شهر (سبتمبر 2026)
+- أسعار منصة المبيعات من مواقع خارجية بتاريخ سبتمبر 2026 وتتعارض مع مصادر أخرى. لم تعرض صفحة الأسعار الرسمية أرقامًا مقروءة عند فحصنا، فتأكّد من SuperAGI قبل الشراء.
+- افتح `http://localhost:3000` بعد تشغيل الحاويات وأنشئ وكيلك الأول. لا تفتح هذا المنفذ للإنترنت (انظر قسم الأمان).
+- أضف من وحدة التحكم حزم الأدوات التي يحتاجها وكيلك (بحث الويب وGitHub وJira وما شابه).
+- نعم. تشرح ملاحظات الإصدار v0.0.14 ذلك: أضف مجلد النماذج إلى volumes الخاصة بـ celery وbackend في docker-compose-gpu.yml، وشغّل الملف، ثم أضف النموذج المحلي من وحدة التحكم. لا إصدار منذ يناير 2024، فاختبر إعدادك أولًا.
+- نشر إنتاجي يحتاج إلى تصحيحات أمنية: تسجّل NVD عيوبًا مفتوحة للإصدار 0.0.14 ولا إصدار موسوم منذ يناير 2024
+- مشروع يحتاج إلى تكاملات ودروس حديثة: لا تزال [LangChain](/ar/power-local-llm/langchain-review) و[CrewAI](/ar/power-local-llm/crewai-review) و[AutoGPT](/ar/power-local-llm/autogpt-local-review) تنشر إصدارات
+- المستودع على GitHub غير مؤرشف، لكن لا إصدار موسوم منذ v0.0.14 في 16 يناير 2024 ولا دفع للشيفرة منذ 22 يناير 2025، وهناك 185 مشكلة مفتوحة. اعتبره بلا صيانة عند التخطيط.
+- لم نجد نسخة عاملة. app.superagi.com المقدَّم في README باسم SuperAGI Cloud يعيد خطأ 404. استضفه ذاتيًا عبر Docker.
+- لدى مستودع TransformerOptimus/SuperAGI أكثر من ${starsFor('ar')('superagi', 'bare')} نجمة ونحو 2,200 تفرّع. النجوم تعكس الاهتمام لا حالة الصيانة.
+- لا ننصح بذلك. بلا إصدار منذ يناير 2024 ومع مدخلات مفتوحة في قاعدة الثغرات ستضطر إلى التصحيح بنفسك. LangChain أو CrewAI بدائل تنشر إصدارات بنشاط.
+- هل لدى SuperAGI ثغرات أمنية معروفة؟
+- نعم. تسجّل National Vulnerability Database عيوب تنفيذ شيفرة وتحكم بالوصول، منها CVE-2024-21552 وCVE-2024-9439 وCVE-2026-51904. أبعِد أي نسخة عن الإنترنت العام وغيّر كل الأسرار الافتراضية.
+- هل يمكن لشركة الاعتماد على SuperAGI لاستبدال عدة أدوات بوكلاء مستقلين؟
+- ليس بوضعه الحالي. يستطيع الوكلاء استدعاء أدوات كثيرة، لكن المشروع بلا إصدار منذ يناير 2024 ولديه عيوب مسجّلة. استخدمه في تجارب معزولة، واختر إطارًا يُصان للعمليات التجارية.
+- كيف أستضيف SuperAGI في حاويات دون متابعة دائمة؟
+- يعمل أصلًا بحاويات Docker Compose، لكن الملف بلا سياسة إعادة تشغيل. أضف restart: unless-stopped وانسخ مجلد PostgreSQL احتياطيًا وراقب السجلات وحدّد خطوات الوكيل. ويبقى التصحيح مسؤولية شخص ما.
+- هل SuperAGI سهل الاستخدام؟
+- لم تختبره PromptQuorum عمليًا فلا نمنحه تقييمًا. وحدة التحكم تتيح وكيلًا بسيطًا بلا شيفرة، لكن الإعداد يتطلب Docker وملف YAML ومفتاح API. تحقّق من المنتج الذي يقيّمه موقع المراجعات: فالاسم يشير أيضًا إلى منصة مبيعات.
+- العنوان المذكور في README؛ يحوّل الآن إلى منتج المبيعات.
+- https://nvd.nist.gov/vuln/search/results?query=SuperAGI
+- NVD: سجلات ثغرات SuperAGI
+- مدخلات CVE مع درجات الخطورة.
+- https://github.com/TransformerOptimus/SuperAGI/blob/main/config_template.yaml
+- SuperAGI config_template.yaml
+- وضع الدخول الافتراضي والأسرار المؤقتة.
+- [مراجعة AutoGen](/ar/power-local-llm/autogen-review): إطار Microsoft متعدد الوكلاء الذي أرشفته Microsoft لصالح Microsoft Agent Framework.
+- SuperAGI는 웹 콘솔에서 자율 AI 에이전트를 만들고 Docker로 직접 호스팅하는 무료 오픈소스 프레임워크(MIT 라이선스)입니다. 사용 전에 두 가지를 확인해야 합니다. 마지막 태그 릴리스는 v0.0.14(2024년 1월 16일)이고 마지막 코드 푸시는 2025년 1월 22일이며, 미국 취약점 데이터베이스 NVD에는 코드 실행을 포함해 수정 릴리스가 없는 결함이 등록돼 있습니다. 개발사는 현재 다른 영업용 플랫폼을 판매합니다.
+- SuperAGI 프레임워크는 MIT 라이선스로 무료이며 복제, 직접 호스팅, 수정이 가능합니다. GitHub 저장소는 보관 처리되지 않았지만 마지막 태그 릴리스는 v0.0.14(2024년 1월 16일)이고 마지막 푸시는 2025년 1월 22일입니다. 열린 이슈가 180건을 넘습니다. 같은 이름의 회사 SuperAGI는 상용 제품을 AI 영업 플랫폼 중심으로 전환했습니다.
+- GitHub: TransformerOptimus/SuperAGI, 스타 ${starsFor('ko')('superagi', 'bare')}개 이상, 포크 2,200개 이상, 열린 이슈 185건
+- 마지막 태그 릴리스: v0.0.14(2024년 1월 16일), 마지막 코드 푸시: 2025년 1월 22일
+- GitHub 저장소(TransformerOptimus/SuperAGI)는 스타 ${starsFor('ko')('superagi', 'bare')}개 이상, 포크 약 2,200개이며 보관 처리되지 않았습니다
+- 2024년 1월 16일 v0.0.14 이후 태그 릴리스가 없고, 이슈 185건과 풀 리퀘스트 84건이 열려 있습니다
+- 예전 SuperAGI Cloud 주소(app.superagi.com)는 404 오류를 반환합니다. 프레임워크는 Docker로 직접 호스팅해야 합니다
+- 보안 주의: National Vulnerability Database에는 최신판 0.0.14까지의 SuperAGI에 코드 실행 및 접근 제어 결함이 등록돼 있습니다. 인터넷이나 신뢰할 수 없는 네트워크에 노출하지 마십시오. 아래 보안 항목을 확인하십시오.
+- 가장 최근의 태그 GitHub 릴리스로, 거의 3년이 지났습니다
+- 프레임워크의 예전 호스팅판 app.superagi.com은 404 오류를 반환합니다
+- Action Console: 사람이 승인하는 패널입니다. 에이전트 입력 양식의 기본값은 묻지 않는 \"God Mode\"이므로, 도구 사용을 승인하려면 \"Restricted\"를 선택합니다
+- 툴킷: 웹 검색, 스크래핑, GitHub, Jira, Google 서비스, Notion, 이미지 생성, 코딩. marketplace.superagi.com은 이제 회사의 영업 제품으로 이동합니다
+- SuperAGI는 주로 콘솔에서 사용합니다. GUI를 열고 \"Create new agent\"를 눌러 목표(\"경쟁사 세 곳을 조사해 가격을 요약해 줘\")를 입력하고, 웹 검색과 스크래핑 툴킷을 켠 뒤 최대 단계 수를 정해 실행합니다. 이 한도는 모델 비용도 제한합니다. Python과 Node.js 클라이언트 라이브러리가 있지만 두 저장소의 마지막 푸시는 2023년 9월입니다.
+- 가장 최근 태그 릴리스는 2024년 1월 16일의 v0.0.14이며 거의 3년간 새 버전이 없습니다
+- 마지막 코드 푸시는 2025년 1월 22일로, 마지막 릴리스 이후 병합된 보안 수정입니다. 그 뒤로는 푸시가 없습니다
+- 저장소에는 열린 이슈 185건과 풀 리퀘스트 84건이 있습니다
+- README가 연결하는 superagi.com/docs는 이제 web.superagi.com으로 이동하며, docs.superagi.com은 프레임워크가 아닌 마케팅 제품 문서입니다
+- README에서 \"SuperAGI Cloud\"로 안내하는 app.superagi.com은 404 오류를 반환합니다
+- README에 나오는 툴킷 마켓플레이스 marketplace.superagi.com은 이제 sales.superagi.com으로 이동합니다
+- **열린 네트워크에서는 안전하지 않습니다.** National Vulnerability Database(NVD)에는 SuperAGI를 언급하는 항목이 20건 넘게 있고, 여러 건이 최신판 0.0.14를 대상으로 합니다. 2024년 1월 이후 공개된 항목을 고친 태그 릴리스는 찾지 못했습니다.
+- [CVE-2024-21552](https://nvd.nist.gov/vuln/detail/CVE-2024-21552)(NVD 점수 9.8): 안전하지 않은 `eval` 사용으로 조작된 모델 출력이 서버에서 코드를 실행할 수 있습니다
+- [CVE-2024-9439](https://nvd.nist.gov/vuln/detail/CVE-2024-9439)(8.8): 에이전트 템플릿 업데이트 API가 사용자 입력을 `eval`에 넘겨 원격 코드 실행이 가능합니다
+- [CVE-2026-51904](https://nvd.nist.gov/vuln/detail/CVE-2026-51904)(9.8): 에이전트 실행 엔드포인트에 조직 간 접근 제어가 없습니다
+- 기본 설정은 로그인이 필요 없는 `ENV: 'DEV'`이며 `JWT_SECRET_KEY`와 `ENCRYPTION_KEY`는 임시 값이고 데이터베이스 비밀번호는 `password`입니다
+- 사용 전에 포트 3000은 로컬이나 인증이 있는 VPN 뒤에 두고, 기본 비밀값을 모두 바꾸고, 에이전트는 Restricted 모드로 실행하십시오
+- 장기 운영 시: Compose 파일에 재시작 정책이 없으므로 `restart: unless-stopped`를 추가하고 데이터베이스 볼륨을 백업하며 로그를 확인하십시오
+- 이 내용은 NVD 기록과 저장소 파일에 근거합니다. PromptQuorum은 취약점을 재현하지 않았습니다. ENV를 PROD로 바꾸면 GitHub 로그인이 켜지지만 로그인한 사용자가 악용할 수 있는 결함은 고쳐지지 않습니다.
+- SuperAGI Cloud(프레임워크의 예전 호스팅판): 404 오류를 반환하므로 작동하는 공식 호스팅이 없습니다
+- SuperAGI 회사는 현재 AI 영업 플랫폼을 판매합니다. 유료 가격은 외부 가격 추적 사이트마다 다릅니다(2026년 9월 보도 기준 사용자당 월 약 30달러와 100달러, 다른 곳은 다른 수치). superagi.com/pricing을 확인하십시오. 직접 호스팅에는 해당하지 않습니다
+- 무료 등급, 약 30–100달러/사용자/월(2026년 9월)
+- 영업 플랫폼 가격은 외부 사이트의 2026년 9월 자료이며 다른 자료와 어긋납니다. 확인 당시 공식 가격 페이지에는 읽을 수 있는 수치가 없었으므로 구매 전에 SuperAGI에 확인하십시오.
+- 컨테이너가 시작되면 `http://localhost:3000`을 열고 첫 에이전트를 만듭니다. 이 포트를 인터넷에 열지 마십시오(보안 항목 참조).
+- 콘솔에서 에이전트에 필요한 툴킷(웹 검색, GitHub, Jira 등)을 추가합니다.
+- 가능합니다. v0.0.14 릴리스 노트에 방법이 있습니다. docker-compose-gpu.yml의 celery와 backend volumes에 모델 폴더를 추가하고 해당 파일로 시작한 뒤 콘솔에서 로컬 모델을 등록합니다. 2024년 1월 이후 릴리스가 없으므로 먼저 시험해 보십시오.
+- 보안 패치가 필요한 운영 배포: NVD에 0.0.14의 미해결 결함이 있고 2024년 1월 이후 태그 릴리스가 없습니다
+- 최신 연동과 튜토리얼이 필요한 프로젝트: [LangChain](/ko/power-local-llm/langchain-review), [CrewAI](/ko/power-local-llm/crewai-review), [AutoGPT](/ko/power-local-llm/autogpt-local-review)는 지금도 릴리스를 냅니다
+- GitHub 저장소는 보관 처리되지 않았지만 2024년 1월 16일 v0.0.14 이후 태그 릴리스가 없고 2025년 1월 22일 이후 푸시도 없습니다. 이슈 185건이 열려 있습니다. 계획을 세울 때는 유지보수가 없는 것으로 간주하십시오.
+- 작동하는 버전을 찾지 못했습니다. README에서 SuperAGI Cloud로 안내하는 app.superagi.com은 404 오류를 반환합니다. Docker로 직접 호스팅하십시오.
+- TransformerOptimus/SuperAGI 저장소는 스타 ${starsFor('ko')('superagi', 'bare')}개 이상, 포크 약 2,200개입니다. 스타는 관심을 보여줄 뿐 현재 유지보수 상태를 뜻하지 않습니다.
+- 권하지 않습니다. 2024년 1월 이후 릴리스가 없고 취약점 데이터베이스에 미해결 항목이 있어 직접 패치해야 합니다. LangChain이나 CrewAI는 활발히 릴리스하는 대안입니다.
+- SuperAGI에 알려진 보안 취약점이 있습니까?
+- 있습니다. National Vulnerability Database에 코드 실행과 접근 제어 결함이 등록돼 있습니다(예: CVE-2024-21552, CVE-2024-9439, CVE-2026-51904). 인스턴스를 공개 인터넷에 노출하지 말고 기본 비밀값을 모두 바꾸십시오.
+- 기업이 SuperAGI의 자율 에이전트로 여러 도구를 대체할 수 있습니까?
+- 현재 상태로는 어렵습니다. 에이전트는 많은 도구를 호출할 수 있지만 2024년 1월 이후 릴리스가 없고 등록된 결함이 있습니다. 격리된 실험에만 쓰고 업무에는 유지보수되는 프레임워크를 선택하십시오.
+- 계속 돌보지 않고 SuperAGI를 컨테이너로 운영하려면 어떻게 합니까?
+- 이미 Docker Compose 컨테이너로 실행되지만 재시작 정책이 없습니다. restart: unless-stopped를 추가하고 PostgreSQL 볼륨을 백업하며 로그를 감시하고 에이전트 단계를 제한하십시오. 패치 담당자는 여전히 필요합니다.
+- PromptQuorum은 직접 테스트하지 않아 평점을 매기지 않습니다. 콘솔 덕분에 간단한 에이전트는 코드가 필요 없지만 설치에는 Docker, YAML 설정 파일, 모델 API 키가 필요합니다. 리뷰 사이트 평점이 어느 제품인지 확인하십시오. 이 이름은 영업 플랫폼도 가리킵니다.
+- README에 적힌 주소이며, 지금은 영업 제품으로 이동합니다.
+- https://nvd.nist.gov/vuln/search/results?query=SuperAGI
+- https://github.com/TransformerOptimus/SuperAGI/blob/main/config_template.yaml
+- SuperAGI config_template.yaml
+- [AutoGen 리뷰](/ko/power-local-llm/autogen-review): Microsoft가 Microsoft Agent Framework로 전환하며 보관 처리한 멀티 에이전트 프레임워크입니다.
