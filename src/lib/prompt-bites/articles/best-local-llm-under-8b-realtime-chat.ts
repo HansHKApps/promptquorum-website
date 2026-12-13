@@ -328,7 +328,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
     heroImage: '/images/best-local-llm-under-8b-realtime-chat-overview-hero-de.webp',
     title: 'Das beste lokale 8B-Modell für Echtzeit-Chat?',
     seoTitle: 'Bestes lokales 8B-LLM für Echtzeit-Chat 2026',
-    metaDescription: 'Unsere Wahl für Echtzeit-Chat in der 8B-Klasse ist Qwen 3.5 9B, die schnellere Wahl Qwen 3.5 4B. Die Ollama-Größen im Vergleich mit Gemma 4 und Llama 3.1 8B.',
+    metaDescription: 'Unsere Wahl für Echtzeit-Chat in der 8B-Klasse ist Qwen 3.5 9B, die schnellere Wahl Qwen 3.5 4B. Ollama-Größen im Vergleich mit Gemma 4 und Llama 3.1 8B.',
     publishDate: '2026-07-14',
     dateModified: '2026-12-13',
     freshness_tier: 'semi_annual',

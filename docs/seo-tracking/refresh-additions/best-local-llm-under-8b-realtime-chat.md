@@ -52,7 +52,7 @@
 - [Gemma 4 12B — بطاقة النموذج](https://huggingface.co/google/gemma-4-12B-it)
 - [Llama 3.1 8B — بطاقة النموذج](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct)
 - [Ollama: التحكم في thinking](https://ollama.com/blog/thinking)
-- Unsere Wahl für Echtzeit-Chat in der 8B-Klasse ist Qwen 3.5 9B, die schnellere Wahl Qwen 3.5 4B. Die Ollama-Größen im Vergleich mit Gemma 4 und Llama 3.1 8B.
+- Unsere Wahl für Echtzeit-Chat in der 8B-Klasse ist Qwen 3.5 9B, die schnellere Wahl Qwen 3.5 4B. Ollama-Größen im Vergleich mit Gemma 4 und Llama 3.1 8B.
 - <strong>Qwen 3.5 9B ist das beste lokale Modell der 8B-Klasse für Echtzeit-Chat in diesem Vergleich</strong> — es hat starke, vom Hersteller veröffentlichte Benchmark-Werte und ist bei Ollama 6,6–7,6 GB groß. Qwen 3.5 hat keine 8B-Größe; die 9B-Variante kommt ihr am nächsten. Schalten Sie für Chat d
 - Alternativen: Gemma 4 E4B und 12B, Llama 3.1 8B (4,9 GB), Qwen3 8B, Ministral 3 8B und Granite 4.1 8B
 - <strong>Qwen 3.5 9B ist das beste Modell der 8B-Klasse für Echtzeit-Chat in diesem Vergleich, weil es starke, vom Hersteller veröffentlichte Benchmark-Werte mit einem Download verbindet, der in etwa 8 GB Speicher passt.</strong> Die Modellkarte von Alibaba nennt MMLU-Pro 82,5, GPQA Diamond 81,7 und 
