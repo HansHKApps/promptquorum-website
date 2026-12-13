@@ -1,0 +1,549 @@
+
+## 2026-12-13 (vs origin/main)
+- The four major smart home ecosystems — Amazon Alexa, Google Home, Apple Home, and Home Assistant — differ most on privacy and local control. This comparison covers device support, privacy, local control, voice, cost, and lock-in, and recommends a platform by user type, with Home Assistant as the loc
+- **Home Assistant runs on your own hardware, so in our assessment it is the most private and local of the four major ecosystems; Amazon Alexa and Google Home are cloud-first and easiest to start; Apple Home sits in between with more privacy and some local control.** Choose on the trade-off between co
+- Choose Home Assistant for privacy and full local control, Amazon Alexa or Google Home for the easiest cloud-first setup and very broad voice support, and Apple Home if you want a balance of privacy and simplicity within the Apple world. The decision hinges mostly on how much you value privacy and lo
+- Home Assistant: runs on your own hardware, most effort
+- Alexa / Google Home: easiest, cloud-first, very broad device support
+- Home Assistant runs on your own hardware, which in our view makes it the strongest for privacy and local control; Alexa and Google Home are easiest and cloud-first; Apple Home balances the two.
+- There are four big smart home platforms. Alexa and Google Home are easiest to set up but run through company clouds. Apple Home is more privacy-minded. Home Assistant takes the most effort but can keep control and data on your own hardware. Your choice mostly comes down to privacy versus convenience
+- Home Assistant: runs on your own hardware, built for privacy and local control; very broad device support via integrations; most setup effort
+- Amazon Alexa: easiest start, very broad voice device support, cloud-first
+- **Amazon Alexa:** Amazon\'s assistant (not Google\'s or Apple\'s), with very broad third-party device support. The generative AI version, Alexa+, runs in the cloud; in the US it is [included with Prime, or $19.99 a month without](https://www.aboutamazon.com/news/devices/alexa-plus-available-free-pri
+- **Google Home:** Google\'s platform, now built around the [Gemini for Home voice assistant](https://support.google.com/googlehome/answer/16618650) (early access, country by country). Basic features are free; Google Home Premium costs [$10 or $20 a month](https://store.google.com/us/product/google_ho
+- **Apple Home:** Apple\'s platform, run through a home hub (HomePod, Apple TV or the HomeView display). [HomeView costs $299 and is not sold in the European Union](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/), because Siri AI is not available in iOS there.
+- **Home Assistant:** open-source and local-first — see [the complete local smart home guide](/smart-home/local-smart-home-complete-guide). The ready-made [Home Assistant Green](https://www.home-assistant.io/green/) hub lists at $199. Keep it updated: [version 2026.12.2 fixes critical vulnerabilities]
+- Very broad (integrations)
+- Alexa+: Prime or $19.99/mo
+- Hub: HomePod, TV, HomeView
+- **In our assessment, Home Assistant suits privacy best because control and automations can run entirely on your own hardware.** Of the three vendor platforms, Apple publishes the most restrictive voice-data defaults.
+- What Each Platform Does With Your Voice Data
+- **Going by the vendors\' own published settings, Apple keeps the least of the three by default, Google saves activity under conditions you control, and Amazon sends Echo voice requests to its cloud.** PromptQuorum has not audited how any vendor handles data internally.
+- [Requests go to the cloud](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28); no on-device option
+- [Choose "Don\'t save recordings"](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3) or delete history
+- [Home History kept 18 months](https://support.google.com/googlehome/answer/16613583) if Voice Match is on
+- Change the period or turn it off; audio sharing is off by default
+- [Audio not stored unless you opt in](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- Delete Siri transcripts in Settings
+- [Voice can run fully on your hardware](https://www.home-assistant.io/voice_control/)
+- Cloud voice and cloud AI are optional add-ons
+- Use Alexa for very broad device and skill support, with the Alexa+ generative AI assistant where it is available.
+- Use Google Home if you prefer Google services and the Gemini assistant.
+- **Cloud ecosystems carry higher lock-in; in our view Home Assistant\'s open design has the lowest exit cost and can even bridge the others.** Consider how hard it is to leave before you commit.
+- How to Compare Ecosystems Before You Buy
+- **Check six things in this order: your phone, your devices, offline behavior, data handling, running cost and how you would leave.** The first two usually narrow the choice.
+- **Phone and household:** Apple Home needs an iPhone or iPad; Alexa and Google Home work from Android and iOS apps.
+- **Devices:** check each device you own or want. A Matter device can join more than one platform, and [Google says Matter commands at home go straight over your local network](https://support.google.com/googlehome/answer/13127223).
+- **Offline behavior:** ask what still works when the internet is down — lights, switches, automations, voice.
+- **Data:** find the voice-history, retention and deletion settings before you set up the first speaker.
+- **Running cost:** add subscriptions for assistants and camera history to the hardware price.
+- **Growth and exit:** with many devices, rooms and automations matter more than speaker features; prefer devices that also work outside one brand.
+- In our assessment, Home Assistant, because control and automations can run locally on your own hardware, without a vendor cloud. Among the three vendor platforms, Apple publishes the most restrictive voice-data defaults.
+- Home Assistant works offline for local devices and automations. Alexa and Google Home depend on the cloud for voice and most routines, although some Matter devices can still be controlled locally. Alexa+ is processed in Amazon\'s cloud. Apple Home keeps some local control through a home hub.
+- Yes, to a degree. Home Assistant can integrate devices and even bridge Alexa, Google, and Apple, which we consider a very flexible way to mix ecosystems. Mixing cloud ecosystems directly is more limited.
+- Is Alexa or Google more private?
+- Neither is a local system. Amazon sends Echo voice requests to its cloud and offers a setting that does not save recordings. Google saves Home activity for 18 months by default when Voice Match and Home History are on, and you can shorten or turn that off. Check both settings.
+- Is Apple Home or HomePod better for privacy than Alexa or Google Assistant?
+- On published defaults, yes: Apple says audio is not stored unless you opt in, and Siri AI requests run on the device or on Private Cloud Compute, which Apple says does not retain data. It is still a vendor platform; Home Assistant can keep voice processing on your own hardware.
+- Does Matter mean I no longer have to choose an ecosystem?
+- No. Matter lets a supported device join several platforms, so buying devices is less binding. You still choose which app, assistant and automation engine you rely on, and platform-only features stay with that platform.
+- Do the smart home AI assistants cost extra?
+- Partly. In the US, Alexa+ is included with Prime or costs $19.99 a month. Gemini for Home basics are free, and Google Home Premium costs $10 or $20 a month. Apple HomeView is a $299 device and is not sold in the EU. Home Assistant software is free.
+- [Apple: HomeView available today](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple: Siri and Dictation privacy](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [Amazon: Alexa+ for Prime members in the US](https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us)
+- [Amazon: Alexa+ international rollout](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Amazon help: Alexa voice recording settings](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3)
+- [TechCrunch: Echo voice recordings go to the cloud](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- [Google help: Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Google help: Gemini for Home activity](https://support.google.com/googlehome/answer/16613583)
+- [Google Store: Home Premium prices](https://store.google.com/us/product/google_home_premium?hl=en-US)
+- [Google help: Matter devices](https://support.google.com/googlehome/answer/13127223)
+- [Home Assistant: voice control](https://www.home-assistant.io/voice_control/)
+- [Home Assistant Green](https://www.home-assistant.io/green/)
+- [Home Assistant: 2026.12.2 security update](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- **يعمل Home Assistant على أجهزتك، لذا نراه الأكثر خصوصية وتحكمًا محليًا بين المنظومات الأربع الكبرى؛ Amazon Alexa وGoogle Home تعتمدان السحابة أولًا وأسهلهما للبدء؛ Apple Home يقع بينهما مع مزيد من الخصوصية وبعض التحكم المحلي.** اختر بناءً على الموازنة بين الراحة والخصوصية/التحكم.
+- اختر Home Assistant للخصوصية والتحكم المحلي الكامل، واختر Amazon Alexa أو Google Home للإعداد السحابي الأسهل ودعم صوتي واسع جدًا، واختر Apple Home إذا أردت توازنًا بين الخصوصية والبساطة ضمن عالم Apple. يعتمد القرار في الغالب على مدى تقديرك للخصوصية والتحكم المحلي مقارنةً بسهولة التوصيل والتشغيل.
+- Home Assistant: يعمل على أجهزتك، الأكثر جهدًا
+- Alexa / Google Home: الأسهل، سحابة أولًا، دعم واسع جدًا للأجهزة
+- يعمل Home Assistant على أجهزتك، وهو في رأينا الأقوى في الخصوصية والتحكم المحلي؛ Alexa وGoogle Home الأسهل وتعتمدان السحابة أولًا؛ Apple Home يوازن بين الاثنين.
+- توجد أربع منصات كبرى للمنزل الذكي. Alexa وGoogle Home الأسهل في الإعداد لكنهما تعملان عبر سحب الشركات. Apple Home أكثر اهتمامًا بالخصوصية. Home Assistant يتطلب أكبر جهد لكنه يتيح إبقاء التحكم والبيانات على أجهزتك. يختزل اختيارك في الغالب إلى الخصوصية في مقابل الراحة.
+- Home Assistant: يعمل على أجهزتك ومصمم للخصوصية والتحكم المحلي، ودعم واسع جدًا للأجهزة عبر التكاملات، وأكبر جهد في الإعداد
+- Amazon Alexa: أسهل بداية، دعم واسع جدًا للأجهزة الصوتية، سحابة أولًا
+- **Amazon Alexa:** مساعد أمازون (وليس تابعًا لـ Google أو Apple)، مع دعم واسع جدًا لأجهزة الأطراف الثالثة. النسخة التوليدية Alexa+ تعمل في السحابة، وفي الولايات المتحدة [تأتي ضمن Prime دون رسوم إضافية أو بسعر $19.99 شهريًا بدونه](https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prim
+- **Google Home:** منصة Google التي تقوم الآن على [المساعد الصوتي Gemini for Home](https://support.google.com/googlehome/answer/16618650) (وصول مبكر على مراحل حسب البلد). الميزات الأساسية مجانية، ويكلف Google Home Premium في الولايات المتحدة [$10 أو $20 شهريًا](https://store.google.com/us/product/goog
+- **Apple Home:** منصة Apple وتعمل عبر مركز منزلي (HomePod أو Apple TV أو شاشة HomeView). [يبلغ سعر HomeView $299 ولا يُباع في الاتحاد الأوروبي](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)، ولا ترد دول الخليج في قائمة دول البيع.
+- **Home Assistant:** مفتوح المصدر ومحلي أولًا — انظر [الدليل الكامل للمنزل الذكي المحلي](/ar/smart-home/local-smart-home-complete-guide). السعر المقترح للمركز الجاهز [Home Assistant Green](https://www.home-assistant.io/green/) هو $199. حدّثه باستمرار: [الإصدار 2026.12.2 يعالج ثغرات حرجة](https://www.
+- Alexa+: ‏Prime أو $19.99/شهر
+- المركز: HomePod أو Apple TV
+- **في تقديرنا Home Assistant هو الأنسب للخصوصية لأن التحكم والأتمتة يمكن أن يعملا بالكامل على أجهزتك.** ومن بين منصات الشركات الثلاث، تنشر Apple أكثر الإعدادات الافتراضية تقييدًا لبيانات الصوت.
+- ماذا تفعل كل منصة ببيانات صوتك
+- **بحسب الإعدادات التي تنشرها الشركات، تحتفظ Apple، من بين الشركات الثلاث، بأقل قدر افتراضيًا، وتحفظ Google النشاط وفق شروط تتحكم فيها، وترسل Amazon طلبات Echo الصوتية إلى سحابتها.** لم تدقق PromptQuorum المعالجة الداخلية لأي شركة.
+- [تُرسل الطلبات إلى السحابة](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28) دون خيار محلي
+- [اختيار عدم حفظ التسجيلات](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3) أو حذف السجل
+- [يُحفظ Home History لمدة 18 شهرًا](https://support.google.com/googlehome/answer/16613583) مع تفعيل Voice Match
+- تغيير المدة أو الإيقاف؛ مشاركة الصوت متوقفة افتراضيًا
+- [لا يُحفظ الصوت إلا بموافقتك](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- حذف نصوص Siri من الإعدادات
+- [يمكن أن يبقى الصوت على أجهزتك](https://www.home-assistant.io/voice_control/)
+- الصوت والذكاء الاصطناعي السحابيان اختياريان
+- اختر Alexa لدعم واسع جدًا للأجهزة والمهارات، مع المساعد التوليدي Alexa+ حيث يتوفر.
+- اختر Google Home إذا كنت تفضل خدمات Google ومساعد Gemini.
+- **المنظومات السحابية تحمل تقيدًا أعلى؛ ونرى أن التصميم المفتوح لـ Home Assistant له أدنى تكلفة خروج ويمكنه حتى ربط الأخرى.** فكر في صعوبة المغادرة قبل الالتزام.
+- كيف تقارن المنظومات قبل الشراء
+- **تحقق من ستة أمور بالترتيب: هاتفك، وأجهزتك، والعمل دون إنترنت، ومعالجة البيانات، والتكلفة المستمرة، وسهولة المغادرة.** وغالبًا ما يكفي الأولان لتضييق الخيارات.
+- **الهاتف والأسرة:** يتطلب Apple Home جهاز iPhone أو iPad، ولدى Alexa وGoogle Home تطبيقات لنظامي Android وiOS.
+- **الأجهزة:** افحص كل جهاز تملكه أو تنوي شراءه. يمكن لجهاز Matter الانضمام إلى أكثر من منصة، و[تقول Google إن أوامر Matter داخل المنزل تمر مباشرة عبر الشبكة المحلية](https://support.google.com/googlehome/answer/13127223).
+- **دون إنترنت:** اسأل عما يظل يعمل: الإضاءة والمفاتيح والأتمتة والصوت.
+- **البيانات:** اعثر على إعدادات سجل الصوت ومدة الاحتفاظ والحذف قبل إعداد أول مكبر صوت.
+- **التكلفة المستمرة:** أضف إلى سعر العتاد اشتراكات المساعد وسجل الكاميرات.
+- **التوسع والمغادرة:** مع كثرة الأجهزة تصبح الغرف والأتمتة أهم من ميزات مكبر الصوت؛ فضّل أجهزة تعمل خارج علامة واحدة.
+- في تقديرنا Home Assistant، لأن التحكم والأتمتة يمكن أن تعمل محليًا على أجهزتك الخاصة دون سحابة المورد. ومن بين منصات الشركات الثلاث، تنشر Apple أكثر الإعدادات الافتراضية تقييدًا لبيانات الصوت.
+- يعمل Home Assistant دون إنترنت مع الأجهزة والأتمتة المحلية. تعتمد Alexa وGoogle Home على السحابة للصوت ومعظم الروتينات، وإن كانت بعض أجهزة Matter تبقى قابلة للتحكم محليًا. وتُعالج Alexa+ في سحابة أمازون. ويحتفظ Apple Home ببعض التحكم المحلي عبر مركز منزلي.
+- نعم، إلى حد ما. يمكن لـ Home Assistant دمج الأجهزة وحتى ربط Alexa وGoogle وApple، ونعده أسلوبًا مرنًا جدًا لمزج المنظومات. المزج المباشر بين المنظومات السحابية أكثر محدودية.
+- أيهما أكثر خصوصية: Alexa أم Google؟
+- لا يعد أي منهما نظامًا محليًا. ترسل أمازون طلبات Echo الصوتية إلى سحابتها وتوفر إعدادًا لعدم حفظ التسجيلات. وتحفظ Google نشاط Home لمدة 18 شهرًا افتراضيًا عند تفعيل Voice Match وHome History، ويمكنك تقصيرها أو إيقافها. راجع الإعدادين.
+- هل Apple Home أو HomePod أفضل للخصوصية من Alexa أو Google Assistant؟
+- وفق الإعدادات المنشورة نعم: تقول Apple إن الصوت لا يُحفظ إلا بموافقتك، وإن طلبات Siri AI تُعالج على الجهاز أو على Private Cloud Compute الذي لا يحتفظ بالبيانات بحسب Apple. لكنها تظل منصة شركة، بينما يمكن لـ Home Assistant إبقاء معالجة الصوت على أجهزتك.
+- هل يغنيني Matter عن اختيار منظومة؟
+- لا. يتيح Matter للجهاز المدعوم الانضمام إلى عدة منصات فيقل ارتباطك عند الشراء، لكنك لا تزال تختار التطبيق والمساعد ومحرك الأتمتة، وتبقى الميزات الخاصة بكل منصة داخلها.
+- هل تكلف مساعدات الذكاء الاصطناعي المنزلية رسومًا إضافية؟
+- جزئيًا. في الولايات المتحدة تأتي Alexa+ ضمن Prime أو بسعر $19.99 شهريًا بدونه. أساسيات Gemini for Home مجانية، وسعر Google Home Premium $10 أو $20 شهريًا. وHomeView جهاز من Apple بسعر $299 ولا يُباع في الاتحاد الأوروبي. وبرنامج Home Assistant مجاني.
+- [Apple: طرح HomeView (بالإنجليزية)](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple: خصوصية Siri والإملاء](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [Amazon: ‏Alexa+ لأعضاء Prime في أمريكا](https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us)
+- [Amazon: الإطلاق الدولي لـ Alexa+](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [مساعدة Amazon: إعدادات التسجيلات الصوتية](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3)
+- [TechCrunch: تسجيلات Echo تذهب إلى السحابة](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- [مساعدة Google: ‏Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [مساعدة Google: نشاط Gemini for Home](https://support.google.com/googlehome/answer/16613583)
+- [Google Store: أسعار Home Premium](https://store.google.com/us/product/google_home_premium?hl=en-US)
+- [مساعدة Google: أجهزة Matter](https://support.google.com/googlehome/answer/13127223)
+- [Home Assistant: التحكم الصوتي](https://www.home-assistant.io/voice_control/)
+- [Home Assistant Green](https://www.home-assistant.io/green/)
+- [Home Assistant: تحديث الأمان 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- Die vier großen Smart-Home-Ökosysteme – Amazon Alexa, Google Home, Apple Home und Home Assistant – unterscheiden sich am stärksten bei Datenschutz und lokaler Steuerung. Dieser Vergleich behandelt Geräteunterstützung, Datenschutz, lokale Steuerung, Sprache, Kosten und Lock-in und empfiehlt eine Plat
+- **Home Assistant läuft auf eigener Hardware und ist daher nach unserer Einschätzung das privateste und lokalste der vier großen Ökosysteme; Amazon Alexa und Google Home sind Cloud-zuerst und am einfachsten zu starten; Apple Home liegt dazwischen mit mehr Datenschutz und etwas lokaler Steuerung.** En
+- Wählen Sie Home Assistant für Datenschutz und volle lokale Steuerung, Amazon Alexa oder Google Home für die einfachste Cloud-zuerst-Einrichtung und sehr breite Sprachunterstützung, und Apple Home, wenn Sie innerhalb der Apple-Welt eine Balance aus Datenschutz und Einfachheit wollen. Die Entscheidung
+- Home Assistant: läuft auf eigener Hardware, höchster Aufwand
+- Alexa / Google Home: am einfachsten, Cloud-zuerst, sehr breite Geräteunterstützung
+- Home Assistant läuft auf eigener Hardware und ist damit aus unserer Sicht bei Datenschutz und lokaler Steuerung am stärksten; Alexa und Google Home sind am einfachsten und Cloud-zuerst; Apple Home hält die Balance.
+- Es gibt vier große Smart-Home-Plattformen. Alexa und Google Home sind am einfachsten einzurichten, laufen aber über Firmen-Clouds. Apple Home ist stärker datenschutzbewusst. Home Assistant erfordert den meisten Aufwand, kann aber Steuerung und Daten auf eigener Hardware halten. Ihre Wahl läuft meist
+- Home Assistant: läuft auf eigener Hardware, auf Datenschutz und lokale Steuerung ausgelegt; sehr breite Geräteunterstützung über Integrationen; höchster Einrichtungsaufwand
+- Amazon Alexa: einfachster Start, sehr breite Sprachgeräteunterstützung, Cloud-zuerst
+- **Amazon Alexa:** der Assistent von Amazon (nicht von Google oder Apple), mit sehr breiter Unterstützung für Drittgeräte. Die generative Version Alexa+ läuft in der Cloud; nach der Early-Access-Phase kostet sie ohne Prime [22,99 € im Monat](https://www.aboutamazon.com/news/devices/alexa-plus-interna
+- **Google Home:** Googles Plattform, inzwischen rund um den [Sprachassistenten Gemini for Home](https://support.google.com/googlehome/answer/16618650) aufgebaut (Early Access, Land für Land). Grundfunktionen sind kostenlos; Google Home Premium kostet [10 € oder 18 € im Monat](https://store.google.com
+- **Apple Home:** Apples Plattform mit Steuerzentrale (HomePod, Apple TV oder dem Display HomeView). [HomeView wird in der Europäischen Union nicht verkauft](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/), weil Siri AI dort unter iOS nicht verfügbar ist; in den USA kostet es 2
+- **Home Assistant:** Open Source und lokal-zuerst – siehe [den kompletten Leitfaden zum lokalen Smart Home](/de/smart-home/local-smart-home-complete-guide). Die fertige Zentrale [Home Assistant Green](https://www.home-assistant.io/green/) hat eine Preisempfehlung von 179 €. Halten Sie die Software ak
+- Sehr breit (Integrationen)
+- Teilweise (manches Matter)
+- Alexa+: Prime o. 22,99 €/Mon.
+- Zentrale: HomePod, Apple TV
+- Freie Software + Hardware
+- **Nach unserer Einschätzung eignet sich Home Assistant beim Datenschutz am besten, weil Steuerung und Automatisierungen vollständig auf eigener Hardware laufen können.** Unter den drei Herstellerplattformen veröffentlicht Apple die restriktivsten Vorgaben für Sprachdaten.
+- Was die Plattformen mit Ihren Sprachdaten machen
+- **Nach den veröffentlichten Einstellungen der Anbieter speichert von den drei Anbietern Apple standardmäßig am wenigsten, Google speichert Aktivitäten unter steuerbaren Bedingungen, und Amazon sendet Echo-Sprachanfragen in seine Cloud.** PromptQuorum hat die interne Datenverarbeitung keines Anbieter
+- [Anfragen gehen in die Cloud](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28); keine Option auf dem Gerät
+- [„Aufnahmen nicht speichern“ wählen](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3) oder Verlauf löschen
+- [Home History 18 Monate gespeichert](https://support.google.com/googlehome/answer/16613583), wenn Voice Match aktiv ist
+- Zeitraum ändern oder abschalten; Audiofreigabe ist ab Werk aus
+- [Audio wird nur mit Zustimmung gespeichert](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- Siri-Transkripte in den Einstellungen löschen
+- [Sprache kann komplett lokal laufen](https://www.home-assistant.io/voice_control/)
+- Cloud-Sprache und Cloud-KI sind optionale Zusätze
+- Nutzen Sie Alexa für sehr breite Geräte- und Skill-Unterstützung, mit dem generativen Assistenten Alexa+, wo er verfügbar ist.
+- Nutzen Sie Google Home, wenn Sie Google-Dienste und den Assistenten Gemini bevorzugen.
+- **Cloud-Ökosysteme bringen höheres Lock-in mit; Home Assistants offenes Design hat aus unserer Sicht die geringsten Ausstiegskosten und kann die anderen sogar einbinden.** Bedenken Sie vor der Festlegung, wie schwer ein Ausstieg ist.
+- So vergleichen Sie Ökosysteme vor dem Kauf
+- **Prüfen Sie sechs Punkte in dieser Reihenfolge: Smartphone, Geräte, Verhalten ohne Internet, Datenverarbeitung, laufende Kosten und Ausstieg.** Die ersten beiden grenzen die Wahl meist schon ein.
+- **Smartphone und Haushalt:** Apple Home braucht ein iPhone oder iPad; Alexa und Google Home laufen über Apps für Android und iOS.
+- **Geräte:** Prüfen Sie jedes vorhandene oder geplante Gerät. Ein Matter-Gerät kann mehreren Plattformen angehören, und [laut Google gehen Matter-Befehle zu Hause direkt über das lokale Netz](https://support.google.com/googlehome/answer/13127223).
+- **Ohne Internet:** Fragen Sie, was dann noch funktioniert – Licht, Schalter, Automatisierungen, Sprache.
+- **Daten:** Suchen Sie die Einstellungen für Sprachverlauf, Speicherdauer und Löschen, bevor Sie den ersten Lautsprecher einrichten.
+- **Laufende Kosten:** Rechnen Sie Abos für Assistenten und Kameraverlauf zum Hardwarepreis hinzu.
+- **Wachstum und Ausstieg:** Bei vielen Geräten zählen Räume und Automatisierungen mehr als Lautsprecherfunktionen; bevorzugen Sie Geräte, die nicht nur mit einer Marke funktionieren.
+- Nach unserer Einschätzung Home Assistant, weil Steuerung und Automatisierungen lokal auf Ihrer eigenen Hardware und ohne Hersteller-Cloud laufen können. Unter den drei Herstellerplattformen veröffentlicht Apple die restriktivsten Vorgaben für Sprachdaten.
+- Home Assistant funktioniert offline für lokale Geräte und Automatisierungen. Alexa und Google Home brauchen für Sprache und die meisten Routinen die Cloud, auch wenn sich manche Matter-Geräte weiter lokal steuern lassen. Alexa+ wird in Amazons Cloud verarbeitet. Apple Home behält über eine Steuerzen
+- Ja, bis zu einem gewissen Grad. Home Assistant kann Geräte integrieren und sogar Alexa, Google und Apple einbinden, was wir für einen sehr flexiblen Weg halten, Ökosysteme zu mischen. Das direkte Mischen von Cloud-Ökosystemen ist begrenzter.
+- Ist Alexa oder Google datenschutzfreundlicher?
+- Keines von beiden ist ein lokales System. Amazon sendet Echo-Sprachanfragen in seine Cloud und bietet eine Einstellung, die keine Aufnahmen speichert. Google speichert Home-Aktivitäten standardmäßig 18 Monate, wenn Voice Match und Home History aktiv sind; das lässt sich verkürzen oder abschalten. Pr
+- Ist Apple Home oder der HomePod beim Datenschutz besser als Alexa oder Google Assistant?
+- Nach den veröffentlichten Vorgaben ja: Laut Apple wird Audio nur mit Zustimmung gespeichert, und Siri-AI-Anfragen laufen auf dem Gerät oder auf Private Cloud Compute, das laut Apple keine Daten behält. Es bleibt eine Herstellerplattform; Home Assistant kann die Sprachverarbeitung auf eigener Hardwar
+- Muss ich mich dank Matter nicht mehr für ein Ökosystem entscheiden?
+- Doch. Mit Matter kann ein unterstütztes Gerät mehreren Plattformen angehören, der Gerätekauf bindet also weniger. App, Assistent und Automatisierungen wählen Sie weiterhin, und plattformeigene Funktionen bleiben dort.
+- Kosten die KI-Assistenten fürs Smart Home extra?
+- Teilweise. Alexa+ soll nach dem Early Access in Prime enthalten sein oder ohne Prime 22,99 € im Monat kosten. Die Grundfunktionen von Gemini for Home sind kostenlos, Google Home Premium kostet 10 € oder 18 € im Monat. Apple HomeView wird in der EU nicht verkauft. Die Software Home Assistant ist kost
+- [Apple: HomeView ab sofort erhältlich (englisch)](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple: Datenschutz bei Siri und Diktat](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [Amazon: internationale Einführung von Alexa+](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Amazon-Hilfe: Einstellungen für Sprachaufnahmen](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3)
+- [TechCrunch: Echo-Aufnahmen gehen in die Cloud](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- [Google-Hilfe: Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Google-Hilfe: Aktivitäten in Gemini for Home](https://support.google.com/googlehome/answer/16613583)
+- [Google Store: Preise für Home Premium](https://store.google.com/de/product/google_home_premium?hl=de)
+- [Google-Hilfe: Matter-Geräte](https://support.google.com/googlehome/answer/13127223)
+- [Home Assistant: Sprachsteuerung](https://www.home-assistant.io/voice_control/)
+- [Home Assistant Green](https://www.home-assistant.io/green/)
+- [Home Assistant: Sicherheitsupdate 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- **Home Assistant funciona en tu propio hardware, por lo que a nuestro juicio es el más privado y local de los cuatro grandes ecosistemas; Amazon Alexa y Google Home son nube-primero y los más fáciles de empezar; Apple Home queda en medio, con más privacidad y algo de control local.** Elige según el 
+- Elige Home Assistant por privacidad y control local total, Amazon Alexa o Google Home por la configuración nube-primero más fácil y un soporte de voz muy amplio, y Apple Home si quieres un equilibrio de privacidad y simplicidad dentro del mundo Apple. La decisión depende sobre todo de cuánto valoras
+- Home Assistant: funciona en tu hardware, más esfuerzo
+- Alexa / Google Home: los más fáciles, nube-primero, compatibilidad muy amplia
+- Home Assistant funciona en tu propio hardware, lo que a nuestro juicio lo hace el más sólido en privacidad y control local; Alexa y Google Home son los más fáciles y nube-primero; Apple Home equilibra ambos.
+- Hay cuatro grandes plataformas de smart home. Alexa y Google Home son las más fáciles de configurar pero funcionan por las nubes de las empresas. Apple Home es más consciente de la privacidad. Home Assistant requiere más esfuerzo pero puede mantener el control y los datos en tu propio hardware. Tu e
+- Home Assistant: funciona en tu hardware, pensada para la privacidad y el control local; compatibilidad muy amplia mediante integraciones; la que más configuración exige
+- Amazon Alexa: inicio más fácil, compatibilidad de voz muy amplia, nube-primero
+- **Amazon Alexa:** el asistente de Amazon (no de Google ni de Apple), con compatibilidad muy amplia con dispositivos de terceros. La versión generativa Alexa+ funciona en la nube; tras el acceso anticipado cuesta [22,99 € al mes sin Prime en España](https://www.aboutamazon.com/news/devices/alexa-plus
+- **Google Home:** la plataforma de Google, ahora basada en el [asistente de voz Gemini for Home](https://support.google.com/googlehome/answer/16618650) (acceso anticipado, país por país). Las funciones básicas son gratis; Google Home Premium cuesta [10 € o 18 € al mes](https://store.google.com/es/pro
+- **Apple Home:** la plataforma de Apple, con un centro de control (HomePod, Apple TV o la pantalla HomeView). [HomeView no se vende en la Unión Europea](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/) porque Siri AI no está disponible allí en iOS; en EE. UU. cuesta 299 $.
+- **Home Assistant:** código abierto y local primero; consulta [la guía completa de la casa inteligente local](/es/smart-home/local-smart-home-complete-guide). El centro listo para usar [Home Assistant Green](https://www.home-assistant.io/green/) tiene un precio recomendado de 179 €. Mantenlo actualiz
+- Muy amplio (integraciones)
+- Alexa+: Prime o 22,99 €/mes
+- Centro: HomePod, Apple TV
+- Software libre + hardware
+- **A nuestro juicio, Home Assistant es la opción más adecuada para la privacidad porque el control y las automatizaciones pueden funcionar por completo en tu propio hardware.** De las tres plataformas de fabricante, Apple publica los ajustes de voz predeterminados más restrictivos.
+- Qué hace cada plataforma con tus datos de voz
+- **Según los ajustes publicados por cada empresa, de las tres empresas, Apple conserva menos de forma predeterminada, Google guarda la actividad bajo condiciones que tú controlas y Amazon envía las peticiones de voz de Echo a su nube.** PromptQuorum no ha auditado el tratamiento interno de ningún fab
+- Lo que declara el fabricante
+- Lo que declara el fabricante
+- [Las peticiones van a la nube](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28); sin opción local
+- [Elegir no guardar grabaciones](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3) o borrar el historial
+- Lo que declara el fabricante
+- [Home History se guarda 18 meses](https://support.google.com/googlehome/answer/16613583) si Voice Match está activo
+- Cambiar el plazo o desactivarlo; el audio no se comparte de serie
+- Lo que declara el fabricante
+- [El audio no se guarda salvo que lo aceptes](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- Borrar las transcripciones de Siri en Ajustes
+- Lo que declara el fabricante
+- [La voz puede quedarse en tu hardware](https://www.home-assistant.io/voice_control/)
+- La voz y la IA en la nube son opcionales
+- Usa Alexa si quieres una compatibilidad muy amplia de dispositivos y skills, con el asistente generativo Alexa+ donde esté disponible.
+- Usa Google Home si prefieres los servicios de Google y el asistente Gemini.
+- **Los ecosistemas en la nube conllevan mayor dependencia; a nuestro juicio el diseño abierto de Home Assistant tiene el menor coste de salida y puede incluso unir los demás.** Considera lo difícil que es marcharse antes de comprometerte.
+- Cómo comparar ecosistemas antes de comprar
+- **Revisa seis cosas en este orden: tu teléfono, tus dispositivos, el funcionamiento sin conexión, los datos, el coste recurrente y la salida.** Las dos primeras suelen acotar la elección.
+- **Teléfono y hogar:** Apple Home requiere un iPhone o iPad; Alexa y Google Home tienen apps para Android e iOS.
+- **Dispositivos:** comprueba cada aparato que tengas o quieras. Un dispositivo Matter puede unirse a varias plataformas, y [Google indica que las órdenes Matter en casa van directamente por la red local](https://support.google.com/googlehome/answer/13127223).
+- **Sin internet:** pregunta qué sigue funcionando: luces, interruptores, automatizaciones, voz.
+- **Datos:** localiza los ajustes de historial de voz, conservación y borrado antes de instalar el primer altavoz.
+- **Coste recurrente:** suma al hardware las suscripciones de asistente e historial de cámaras.
+- **Crecimiento y salida:** con muchos dispositivos importan más las habitaciones y automatizaciones que el altavoz; elige aparatos que funcionen fuera de una sola marca.
+- A nuestro juicio, Home Assistant, porque el control y las automatizaciones pueden ejecutarse localmente en tu propio hardware, sin la nube del fabricante. De las tres plataformas de fabricante, Apple publica los ajustes de voz predeterminados más restrictivos.
+- Home Assistant funciona sin conexión para dispositivos y automatizaciones locales. Alexa y Google Home dependen de la nube para la voz y la mayoría de las rutinas, aunque algunos dispositivos Matter pueden seguir controlándose en local. Alexa+ se procesa en la nube de Amazon. Apple Home mantiene cie
+- Sí, hasta cierto punto. Home Assistant puede integrar dispositivos e incluso unir Alexa, Google y Apple, una forma que consideramos muy flexible de mezclar ecosistemas. Mezclar ecosistemas en la nube directamente es más limitado.
+- ¿Es más privado Alexa o Google?
+- Ninguno es un sistema local. Amazon envía las peticiones de voz de Echo a su nube y ofrece un ajuste para no guardar grabaciones. Google conserva la actividad de Home 18 meses de forma predeterminada si Voice Match y Home History están activos, y puedes acortarlo o desactivarlo. Revisa ambos ajustes
+- ¿Apple Home o HomePod protegen mejor la privacidad que Alexa o Google Assistant?
+- Según los ajustes publicados, sí: Apple indica que el audio no se guarda salvo que lo aceptes y que las peticiones de Siri AI se procesan en el dispositivo o en Private Cloud Compute, que según Apple no conserva datos. Sigue siendo una plataforma de fabricante; Home Assistant puede mantener la voz e
+- ¿Con Matter ya no hace falta elegir ecosistema?
+- Sí hace falta. Matter permite que un dispositivo compatible se una a varias plataformas, así que la compra ata menos. Sigues eligiendo app, asistente y automatizaciones, y las funciones propias de cada plataforma se quedan en ella.
+- ¿Los asistentes de IA para casa cuestan dinero aparte?
+- En parte. Tras el acceso anticipado, Alexa+ se anuncia incluido en Prime o a 22,99 € al mes sin Prime. Las funciones básicas de Gemini for Home son gratis y Google Home Premium cuesta 10 € o 18 € al mes. Apple HomeView no se vende en la UE. El software Home Assistant es gratuito.
+- [Apple: HomeView ya disponible (en inglés)](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple: privacidad de Siri y Dictado](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [Amazon: despliegue internacional de Alexa+](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Ayuda de Amazon: ajustes de grabaciones de voz](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3)
+- [TechCrunch: las grabaciones de Echo van a la nube](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- [Ayuda de Google: Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Ayuda de Google: actividad de Gemini for Home](https://support.google.com/googlehome/answer/16613583)
+- [Google Store: precios de Home Premium](https://store.google.com/es/product/google_home_premium?hl=es)
+- [Ayuda de Google: dispositivos Matter](https://support.google.com/googlehome/answer/13127223)
+- [Home Assistant: control por voz](https://www.home-assistant.io/voice_control/)
+- [Home Assistant Green](https://www.home-assistant.io/green/)
+- [Home Assistant: actualización de seguridad 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- **Home Assistant는 자체 하드웨어에서 실행되므로, 저희 판단으로는 4대 에코시스템 중 개인정보 보호와 로컬 제어에 가장 유리합니다. Amazon Alexa와 Google Home은 클라우드 우선으로 시작하기 가장 쉽습니다. Apple Home은 중간에 위치하며 더 높은 프라이버시와 일부 로컬 제어를 제공합니다.** 편의성과 프라이버시/제어의 균형에 따라 선택하십시오.
+- 프라이버시와 완전한 로컬 제어를 원한다면 Home Assistant를, 가장 쉬운 클라우드 우선 설정과 매우 넓은 음성 지원을 원한다면 Amazon Alexa 또는 Google Home을, Apple 생태계 안에서 프라이버시와 단순성의 균형을 원한다면 Apple Home을 선택하십시오. 선택은 주로 프라이버시·로컬 제어와 플러그-앤-플레이 편의성 중 어느 것을 더 중시하느냐에 달려 있습니다.
+- Home Assistant: 자체 하드웨어에서 실행, 더 많은 노력 필요
+- Alexa / Google Home: 가장 쉬움, 클라우드 우선, 매우 넓은 호환성
+- Home Assistant는 자체 하드웨어에서 실행되어, 저희가 보기에 개인정보 보호와 로컬 제어에 가장 강합니다. Alexa와 Google Home은 가장 쉽고 클라우드 우선입니다. Apple Home은 그 중간입니다.
+- 4대 스마트홈 플랫폼이 있습니다. Alexa와 Google Home은 설정이 가장 쉽지만 기업 클라우드를 통해 작동합니다. Apple Home은 프라이버시를 더 의식합니다. Home Assistant는 더 많은 노력이 필요하지만 제어와 데이터를 자체 하드웨어에 둘 수 있습니다. 선택은 거의 항상 프라이버시 대 편의성으로 귀결됩니다.
+- Home Assistant: 자체 하드웨어에서 실행되어 개인정보 보호와 로컬 제어에 맞춰져 있으며, 통합 기능으로 기기 지원이 매우 넓지만 설정 노력이 가장 큽니다
+- Amazon Alexa: 시작 가장 쉬움, 음성 호환성 매우 넓음, 클라우드 우선
+- **Amazon Alexa:** Amazon의 어시스턴트이며(Google이나 Apple의 것이 아닙니다) 타사 기기 지원이 매우 넓습니다. 생성형 AI 버전인 Alexa+는 클라우드에서 실행되며, 미국에서는 [Prime에 추가 비용 없이 포함되고 비회원은 월 $19.99](https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us)입니다.
+- **Google Home:** Google의 플랫폼으로, 이제 [음성 어시스턴트 Gemini for Home](https://support.google.com/googlehome/answer/16618650)이 중심입니다(국가별 얼리 액세스, 한국도 추가 대상에 포함). 기본 기능은 무료이며 미국에서 Google Home Premium은 [월 $10 또는 $20](https://store.google.com/us/product/google_home_premium?hl=en-US)입니다.
+- **Apple Home:** Apple의 플랫폼으로 홈 허브(HomePod, Apple TV 또는 화면형 HomeView)를 사용합니다. [HomeView는 $299이며 유럽연합에서는 판매되지 않습니다](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/). 한국은 판매 국가 목록에 없습니다.
+- **Home Assistant:** 오픈 소스이며 로컬 우선입니다. [로컬 스마트홈 완벽 가이드](/ko/smart-home/local-smart-home-complete-guide)를 참고하십시오. 완제품 허브 [Home Assistant Green](https://www.home-assistant.io/green/)의 권장 가격은 $199입니다. 최신 상태를 유지하십시오. [2026.12.2 버전은 심각한 취약점을 수정](https://www.home-assistant.io/blog/2026/12/11/critical-secur
+- Alexa+: Prime 또는 월 $19.99
+- **제어와 자동화를 모두 자신의 하드웨어에서 실행할 수 있으므로 저희 판단으로는 개인정보를 중시할 때 Home Assistant가 가장 적합합니다.** 제조사 플랫폼 세 곳 중에서는 Apple이 공개한 음성 데이터 기본 설정이 가장 제한적입니다.
+- **각 회사가 공개한 설정에 따르면 세 회사 중 Apple이 기본적으로 가장 적게 보관하고, Google은 사용자가 관리할 수 있는 조건에서 활동을 저장하며, Amazon은 Echo 음성 요청을 클라우드로 보냅니다.** PromptQuorum은 어느 제조사의 내부 데이터 처리도 감사하지 않았습니다.
+- [요청은 클라우드로 전송](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28), 기기 내 처리 옵션 없음
+- [녹음 저장 안 함 선택](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3) 또는 기록 삭제
+- Voice Match 사용 시 [Home History 18개월 보관](https://support.google.com/googlehome/answer/16613583)
+- 기간 변경 또는 끄기, 음성 제공은 기본적으로 꺼짐
+- [동의하지 않으면 음성 저장 안 함](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [음성을 자체 하드웨어에서 처리 가능](https://www.home-assistant.io/voice_control/)
+- 기기와 스킬 지원이 매우 넓은 것을 원하면 Alexa를 선택하십시오. 제공 지역에서는 생성형 Alexa+도 사용할 수 있습니다.
+- Google 서비스와 Gemini 어시스턴트를 선호하면 Google Home을 선택하십시오.
+- **클라우드 에코시스템은 더 높은 종속성을 수반합니다. 저희가 보기에 Home Assistant의 개방형 설계는 이탈 비용이 가장 낮으며 다른 에코시스템도 통합할 수 있습니다.** 참여하기 전에 얼마나 쉽게 나갈 수 있는지 고려하십시오.
+- **휴대폰, 기기, 오프라인 동작, 데이터 처리, 지속 비용, 이탈 비용의 여섯 가지를 순서대로 확인하십시오.** 보통 앞의 두 항목만으로 선택지가 좁아집니다.
+- **휴대폰과 가족:** Apple Home은 iPhone이나 iPad가 필요합니다. Alexa와 Google Home은 Android와 iOS 앱을 제공합니다.
+- **기기:** 가지고 있거나 살 기기를 하나씩 확인하십시오. Matter 기기는 여러 플랫폼에 연결할 수 있으며, [Google은 집 안의 Matter 명령이 로컬 네트워크로 바로 전달된다고 설명](https://support.google.com/googlehome/answer/13127223)합니다.
+- **오프라인 동작:** 인터넷이 끊겨도 조명, 스위치, 자동화, 음성 중 무엇이 작동하는지 확인하십시오.
+- **데이터:** 첫 스피커를 설정하기 전에 음성 기록, 보관 기간, 삭제 설정을 찾아 두십시오.
+- **지속 비용:** 기기 가격에 어시스턴트와 카메라 기록 구독료를 더해 계산하십시오.
+- **확장과 이탈:** 기기가 많아지면 스피커 기능보다 방과 자동화 관리가 중요합니다. 한 브랜드에 묶이지 않는 기기를 고르십시오.
+- 저희 판단으로는 Home Assistant입니다. 제조사 클라우드 없이 제어와 자동화를 자신의 하드웨어에서 로컬로 실행할 수 있기 때문입니다. 제조사 플랫폼 세 곳 중에서는 Apple이 공개한 음성 데이터 기본 설정이 가장 제한적입니다.
+- Home Assistant는 로컬 기기와 자동화가 오프라인에서도 작동합니다. Alexa와 Google Home은 음성과 대부분의 루틴을 클라우드에 의존하지만, 일부 Matter 기기는 로컬로 제어할 수 있습니다. Alexa+는 Amazon 클라우드에서 처리됩니다. Apple Home은 홈 허브를 통해 일부 로컬 제어를 유지합니다.
+- 예, 어느 정도는 가능합니다. Home Assistant는 기기를 통합하고 Alexa, Google, Apple을 브리징할 수 있으며, 저희는 이를 에코시스템을 혼용하는 매우 유연한 방법으로 봅니다. 클라우드 에코시스템을 직접 혼용하는 것은 더 제한적입니다.
+- Alexa와 Google 중 어느 쪽이 개인정보 보호에 더 유리합니까?
+- 둘 다 로컬 시스템은 아닙니다. Amazon은 Echo 음성 요청을 클라우드로 보내며 녹음을 저장하지 않는 설정을 제공합니다. Google은 Voice Match와 Home History가 켜져 있으면 기본적으로 Home 활동을 18개월 보관하며, 기간을 줄이거나 끌 수 있습니다. 두 설정을 모두 확인하십시오.
+- Apple Home이나 HomePod가 Alexa나 Google 어시스턴트보다 개인정보 보호에 낫습니까?
+- 공개된 기본 설정 기준으로는 그렇습니다. Apple은 동의하지 않으면 음성을 저장하지 않으며, Siri AI 요청은 기기나 Private Cloud Compute에서 처리되고 그곳에는 데이터가 남지 않는다고 설명합니다. 그래도 제조사 플랫폼이며, Home Assistant는 음성 처리를 자체 하드웨어에 둘 수 있습니다.
+- Matter가 있으면 생태계를 고를 필요가 없습니까?
+- 그렇지 않습니다. Matter는 지원 기기를 여러 플랫폼에 연결해 주므로 기기 구매의 제약이 줄어듭니다. 그러나 앱, 어시스턴트, 자동화의 중심은 여전히 선택해야 하며 플랫폼 전용 기능은 해당 플랫폼에 남습니다.
+- 스마트홈 AI 어시스턴트는 추가 비용이 듭니까?
+- 일부는 그렇습니다. 미국에서 Alexa+는 Prime에 포함되거나 비회원 월 $19.99입니다. Gemini for Home 기본 기능은 무료이고 Google Home Premium은 월 $10 또는 $20입니다. Apple HomeView는 $299 기기이며 EU에서는 판매되지 않습니다. Home Assistant 소프트웨어는 무료입니다.
+- [Apple: HomeView 출시(영어)](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple: Siri 및 받아쓰기 개인정보](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [Amazon: 미국 Prime 회원용 Alexa+](https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us)
+- [Amazon: Alexa+ 국제 출시](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Amazon 도움말: 음성 녹음 설정](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3)
+- [TechCrunch: Echo 녹음은 클라우드로 전송](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- [Google 도움말: Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Google 도움말: Gemini for Home 활동](https://support.google.com/googlehome/answer/16613583)
+- [Google Store: Home Premium 요금](https://store.google.com/us/product/google_home_premium?hl=en-US)
+- [Google 도움말: Matter 기기](https://support.google.com/googlehome/answer/13127223)
+- [Home Assistant: 음성 제어](https://www.home-assistant.io/voice_control/)
+- [Home Assistant Green](https://www.home-assistant.io/green/)
+- [Home Assistant: 2026.12.2 보안 업데이트](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- **Home Assistant fonctionne sur votre propre matériel : c\'est selon nous le plus privé et le plus local des quatre grands écosystèmes ; Amazon Alexa et Google Home sont cloud d\'abord et les plus faciles à démarrer ; Apple Home se situe entre les deux, avec plus de confidentialité et un peu de cont
+- Choisissez Home Assistant pour la confidentialité et le contrôle local total, Amazon Alexa ou Google Home pour la configuration cloud d\'abord la plus facile et une prise en charge vocale très large, et Apple Home si vous voulez un équilibre entre confidentialité et simplicité dans l\'univers Apple.
+- Home Assistant : sur votre matériel, le plus d\'effort
+- Alexa / Google Home : les plus faciles, cloud d\'abord, prise en charge très large
+- Home Assistant fonctionne sur votre matériel, ce qui en fait selon nous le plus solide pour la confidentialité et le contrôle local ; Alexa et Google Home sont les plus faciles et cloud d\'abord ; Apple Home équilibre les deux.
+- Il existe quatre grandes plateformes de maison connectée. Alexa et Google Home sont les plus faciles à configurer mais passent par les clouds des entreprises. Apple Home est plus soucieux de la confidentialité. Home Assistant demande le plus d\'effort mais peut garder le contrôle et les données sur 
+- Home Assistant : sur votre matériel, conçu pour la confidentialité et le contrôle local ; très large prise en charge via les intégrations ; le plus d\'efforts d\'installation
+- Amazon Alexa : démarrage le plus facile, prise en charge vocale très large, cloud d\'abord
+- **Amazon Alexa :** l\'assistant d\'Amazon (ni de Google ni d\'Apple), avec une très large prise en charge d\'appareils tiers. La version générative Alexa+ fonctionne dans le cloud ; après l\'accès anticipé, elle coûte [22,99 € par mois sans Prime](https://www.aboutamazon.com/news/devices/alexa-plus-
+- **Google Home :** la plateforme de Google, désormais construite autour de [l\'assistant vocal Gemini for Home](https://support.google.com/googlehome/answer/16618650) (accès anticipé, pays par pays). Les fonctions de base sont gratuites ; Google Home Premium coûte [10 € ou 18 € par mois](https://stor
+- **Apple Home :** la plateforme d\'Apple, pilotée par un concentrateur (HomePod, Apple TV ou l\'écran HomeView). [HomeView n\'est pas vendu dans l\'Union européenne](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/), Siri AI n\'y étant pas disponible sur iOS ; aux États-Unis, il
+- **Home Assistant :** open source et local d\'abord — voir [le guide complet de la maison connectée locale](/fr/smart-home/local-smart-home-complete-guide). Le boîtier prêt à l\'emploi [Home Assistant Green](https://www.home-assistant.io/green/) a un prix conseillé de 179 €. Gardez-le à jour : [la ve
+- Très large (intégrations)
+- Partiel (certains Matter)
+- Alexa+ : Prime ou 22,99 €/mois
+- Logiciel libre + matériel
+- **Selon nous, Home Assistant est le choix le plus adapté à la confidentialité, car le contrôle et les automatisations peuvent fonctionner entièrement sur votre matériel.** Parmi les trois plateformes de fabricants, Apple publie les réglages vocaux par défaut les plus restrictifs.
+- Ce que chaque plateforme fait de vos données vocales
+- **D\'après les réglages publiés par les fabricants, des trois fabricants, Apple conserve le moins par défaut, Google enregistre l\'activité sous des conditions que vous contrôlez, et Amazon envoie les requêtes vocales Echo dans son cloud.** PromptQuorum n\'a audité le traitement interne d\'aucun fab
+- Ce qu’indique le fabricant
+- Ce que vous pouvez changer
+- Ce qu’indique le fabricant
+- [Les requêtes vont dans le cloud](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28) ; pas d’option locale
+- Ce que vous pouvez changer
+- [Choisir de ne pas enregistrer](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3) ou effacer l’historique
+- Ce qu’indique le fabricant
+- [Home History gardé 18 mois](https://support.google.com/googlehome/answer/16613583) si Voice Match est actif
+- Ce que vous pouvez changer
+- Changer la durée ou désactiver ; partage audio désactivé par défaut
+- Ce qu’indique le fabricant
+- [Audio conservé seulement avec accord](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- Ce que vous pouvez changer
+- Supprimer les transcriptions Siri dans les Réglages
+- Ce qu’indique le fabricant
+- [La voix peut rester sur votre matériel](https://www.home-assistant.io/voice_control/)
+- Ce que vous pouvez changer
+- Voix cloud et IA cloud sont des options
+- Choisissez Alexa pour une très large prise en charge d\'appareils et de skills, avec l\'assistant génératif Alexa+ là où il est disponible.
+- Choisissez Google Home si vous préférez les services Google et l\'assistant Gemini.
+- **Les écosystèmes cloud entraînent un verrouillage plus élevé ; la conception ouverte de Home Assistant a selon nous le coût de sortie le plus faible et peut même relier les autres.** Évaluez la difficulté de partir avant de vous engager.
+- Comment comparer les écosystèmes avant d\'acheter
+- **Vérifiez six points dans cet ordre : votre téléphone, vos appareils, le fonctionnement hors ligne, les données, le coût récurrent et la sortie.** Les deux premiers réduisent souvent déjà le choix.
+- **Téléphone et foyer :** Apple Home exige un iPhone ou un iPad ; Alexa et Google Home ont des applications Android et iOS.
+- **Appareils :** vérifiez chaque appareil possédé ou envisagé. Un appareil Matter peut rejoindre plusieurs plateformes, et [Google indique que les commandes Matter à domicile passent directement par le réseau local](https://support.google.com/googlehome/answer/13127223).
+- **Hors ligne :** demandez ce qui fonctionne encore sans internet — lumières, interrupteurs, automatisations, voix.
+- **Données :** repérez les réglages d\'historique vocal, de durée de conservation et de suppression avant d\'installer la première enceinte.
+- **Coût récurrent :** ajoutez au matériel les abonnements d\'assistant et d\'historique vidéo.
+- **Croissance et sortie :** avec de nombreux appareils, pièces et automatisations comptent plus que l\'enceinte ; préférez des appareils qui fonctionnent hors d\'une seule marque.
+- Selon nous, Home Assistant, car le contrôle et les automatisations peuvent tourner localement sur votre propre matériel, sans cloud de fabricant. Parmi les trois plateformes de fabricants, Apple publie les réglages vocaux par défaut les plus restrictifs.
+- Home Assistant fonctionne hors ligne pour les appareils et automatisations locaux. Alexa et Google Home dépendent du cloud pour la voix et la plupart des routines, même si certains appareils Matter restent pilotables en local. Alexa+ est traité dans le cloud d\'Amazon. Apple Home garde un certain co
+- Oui, dans une certaine mesure. Home Assistant peut intégrer des appareils et même relier Alexa, Google et Apple, une façon que nous jugeons très flexible de mélanger les écosystèmes. Mélanger directement les écosystèmes cloud est plus limité.
+- Alexa ou Google : lequel respecte le mieux la vie privée ?
+- Aucun des deux n\'est un système local. Amazon envoie les requêtes vocales Echo dans son cloud et propose un réglage qui n\'enregistre pas les audios. Google garde l\'activité Home 18 mois par défaut si Voice Match et Home History sont actifs, durée que vous pouvez réduire ou désactiver. Vérifiez le
+- Apple Home ou le HomePod protègent-ils mieux la vie privée qu\'Alexa ou Google Assistant ?
+- D\'après les réglages publiés, oui : Apple indique que l\'audio n\'est conservé qu\'avec votre accord et que les requêtes Siri AI sont traitées sur l\'appareil ou sur Private Cloud Compute, qui selon Apple ne conserve pas les données. Cela reste une plateforme de fabricant ; Home Assistant peut gard
+- Avec Matter, faut-il encore choisir un écosystème ?
+- Oui. Matter permet à un appareil compatible de rejoindre plusieurs plateformes, l\'achat vous engage donc moins. Vous choisissez toujours l\'application, l\'assistant et les automatisations, et les fonctions propres à une plateforme y restent.
+- Les assistants IA de la maison sont-ils payants ?
+- En partie. Après l\'accès anticipé, Alexa+ est annoncé inclus dans Prime ou à 22,99 € par mois sans Prime. Les bases de Gemini for Home sont gratuites et Google Home Premium coûte 10 € ou 18 € par mois. Apple HomeView n\'est pas vendu dans l\'UE. Le logiciel Home Assistant est gratuit.
+- [Apple : HomeView disponible (en anglais)](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple : confidentialité de Siri et Dictée](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [Amazon : déploiement international d’Alexa+](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Aide Amazon : réglages des enregistrements vocaux](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3)
+- [TechCrunch : les audios Echo vont dans le cloud](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- [Aide Google : Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Aide Google : activité Gemini for Home](https://support.google.com/googlehome/answer/16613583)
+- [Google Store : tarifs Home Premium](https://store.google.com/fr/product/google_home_premium?hl=fr)
+- [Aide Google : appareils Matter](https://support.google.com/googlehome/answer/13127223)
+- [Home Assistant : commande vocale](https://www.home-assistant.io/voice_control/)
+- [Home Assistant Green](https://www.home-assistant.io/green/)
+- [Home Assistant : mise à jour de sécurité 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- アレクサとGoogle Homeは最も簡単なクラウドファーストのセットアップを提供し、Apple Homeはプライバシー寄りで、Home Assistantはローカル制御とプライバシーを重視する構成です。機器対応・コスト・ロックインも含めた2026年版の徹底比較をお届けします。
+- **Home Assistant は自分のハードウェアで動くため、4大エコシステムの中で最もプライベートかつローカルだと当サイトは考えます；Amazon Alexa と Google Home はクラウド優先で最も始めやすく；Apple Home はその中間で、より高いプライバシーと一部のローカル制御を備えます。** 利便性とプライバシー／制御のトレードオフで選びましょう。
+- プライバシーと完全なローカル制御なら Home Assistant、最も簡単なクラウド優先のセットアップと非常に広い音声対応なら Amazon Alexa か Google Home、Apple の世界でプライバシーと手軽さのバランスを求めるなら Apple Home を選びましょう。判断は主に、利便性に対してプライバシーとローカル制御をどれだけ重視するかで決まります。
+- Home Assistant：自分の機器で動作、手間は最大
+- Alexa / Google Home：最も簡単、クラウド優先、機器対応が非常に広い
+- Home Assistant は自分のハードウェアで動くため、プライバシーとローカル制御で最も強いと当サイトは考えます；Alexa と Google Home は最も簡単でクラウド優先；Apple Home はその中間です。
+- 主要なスマートホームプラットフォームは4つあります。Alexa と Google Home は最も設定が簡単ですが企業のクラウド経由で動きます。Apple Home はよりプライバシーに配慮しています。Home Assistant は最も手間がかかりますが、制御とデータを自分の機器にとどめることができます。選択はたいていプライバシー対利便性に行き着きます。
+- Home Assistant：自分の機器で動き、プライバシーとローカル制御を重視。統合機能による対応機器は非常に幅広い。設定の手間は最大
+- Amazon Alexa：最も簡単な開始、非常に広い音声機器対応、クラウド優先
+- **Amazon Alexa：** Amazonのアシスタントです（GoogleやAppleのものではありません）。サードパーティ機器への対応が非常に幅広いです。生成AI版のAlexa+はクラウドで動作し、早期アクセス終了後は[プライムに追加料金なしで含まれ、非会員は月額¥3,000](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)です。
+- **Google Home：** Googleのプラットフォームで、[音声アシスタントGemini for Home](https://support.google.com/googlehome/answer/16618650)（国ごとの早期アクセス）が中心になりました。基本機能は無料で、Google Home Premiumは[月額¥1,000または¥2,000](https://store.google.com/jp/product/google_home_premium?hl=ja)です。
+- **Apple Home：** Appleのプラットフォームで、ホームハブ（HomePod、Apple TV、ディスプレイ型のHomeView）を使います。[HomeViewは米国で$299、EUでは販売されていません](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)。日本は販売国の一覧に含まれていません。
+- **Home Assistant：** オープンソースでローカル優先です。[ローカルスマートホーム完全ガイド](/ja/smart-home/local-smart-home-complete-guide)をご覧ください。完成品ハブの[Home Assistant Green](https://www.home-assistant.io/green/)は希望小売価格$199です。更新を忘れずに：[バージョン2026.12.2は重大な脆弱性を修正](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-
+- **制御と自動化をすべて自分のハードウェアで実行できるため、当サイトの見解では、プライバシー重視ならHome Assistantが最も適しています。** メーカー系3社の中では、Appleが公開している音声データの初期設定が最も制限的です。
+- **各社が公開している設定を見る限り、3社の中で初期状態の保存が最も少ないのはApple、Googleは利用者が管理できる条件で履歴を保存し、AmazonはEchoの音声依頼をクラウドに送ります。** PromptQuorumは各社の内部でのデータ処理を監査していません。
+- [依頼はクラウドへ送信](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)。端末内処理の選択肢なし
+- [録音を保存しない設定](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3)や履歴の削除
+- Voice Match有効時、[Home Historyを18か月保存](https://support.google.com/googlehome/answer/16613583)
+- [同意しない限り音声は保存しない](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [音声処理を自宅の機器で完結可能](https://www.home-assistant.io/voice_control/)
+- 対応機器とスキルの幅広さを重視するならAlexaです。利用できる地域では生成AIのAlexa+も使えます。
+- GoogleのサービスやGeminiアシスタントを好むならGoogle Homeを選びます。
+- **クラウドエコシステムはロックインが高めです；当サイトの見解では Home Assistant のオープンな設計は移行コストが最も低く、他を橋渡しすることもできます。** 決める前に、抜けにくさを考慮しましょう。
+- **確認するのは次の6点です：スマートフォン、機器、オフライン時の動作、データの扱い、継続費用、乗り換えやすさ。** 最初の2つで候補はたいてい絞れます。
+- **スマートフォンと家族：** Apple HomeにはiPhoneかiPadが必要です。AlexaとGoogle HomeはAndroidとiOSのアプリがあります。
+- **機器：** 手持ちや購入予定の機器を1つずつ確認します。Matter機器は複数のプラットフォームに参加でき、[Googleは自宅内のMatter操作がローカルネットワークを直接通ると説明](https://support.google.com/googlehome/answer/13127223)しています。
+- **オフライン：** インターネットが切れても何が動くか（照明、スイッチ、自動化、音声）を確認します。
+- **データ：** 最初のスピーカーを設定する前に、音声履歴・保存期間・削除の設定を確認します。
+- **継続費用：** 機器代に、アシスタントやカメラ履歴の月額料金を加えて考えます。
+- **拡張と乗り換え：** 機器が増えると、スピーカー機能より部屋と自動化の管理が重要です。1社に縛られない機器を選びましょう。
+- 当サイトの見解では Home Assistant です。制御と自動化をメーカーのクラウドなしで自分のハードウェア上で実行できるからです。メーカー系3社の中では、Appleが公開している音声データの初期設定が最も制限的です。
+- Home Assistantはローカル機器と自動化がオフラインでも動きます。AlexaとGoogle Homeは音声と多くの定型アクションでクラウドに依存しますが、一部のMatter機器はローカルで操作できます。Alexa+の処理はAmazonのクラウドで行われます。Apple Homeはホームハブ経由で一部のローカル制御が可能です。
+- ある程度はできます。Home Assistant は機器を統合し、Alexa、Google、Apple を橋渡しすることもでき、非常に柔軟にエコシステムを混在できると考えます。クラウドエコシステム同士を直接混ぜるのはより限定的です。
+- AlexaとGoogleではどちらがプライバシーに配慮していますか？
+- どちらもローカル完結の仕組みではありません。AmazonはEchoの音声依頼をクラウドに送り、録音を保存しない設定を用意しています。GoogleはVoice MatchとHome Historyが有効な場合、初期設定でHomeの履歴を18か月保存し、短縮やオフも可能です。両方の設定を確認してください。
+- Apple HomeやHomePodは、AlexaやGoogleアシスタントよりプライバシーに優れていますか？
+- 公開されている初期設定では、そうです。Appleは同意しない限り音声を保存せず、Siri AIの依頼は端末内かPrivate Cloud Computeで処理し、そこにデータは残らないと説明しています。それでもメーカーのプラットフォームであり、Home Assistantなら音声処理を自宅内にとどめられます。
+- Matterがあればエコシステムを選ぶ必要はなくなりますか？
+- いいえ。Matterにより対応機器は複数のプラットフォームに参加できるため、機器選びの縛りは弱まります。ただしアプリ、アシスタント、自動化の中心は選ぶ必要があり、独自機能はそのプラットフォームに残ります。
+- 一部は有料です。Alexa+は早期アクセス後、プライムに含まれるか非会員は月額¥3,000です。Gemini for Homeの基本機能は無料で、Google Home Premiumは月額¥1,000か¥2,000です。Apple HomeViewは米国で$299です。Home Assistantのソフトは無料です。
+- [Apple：HomeView発売（英語）](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple：Siriと音声入力のプライバシー](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [Amazon：Alexa+の国際展開](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Amazonヘルプ：音声録音の設定](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3)
+- [TechCrunch：Echoの録音はクラウドへ](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- [Googleヘルプ：Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Googleヘルプ：Gemini for Homeの履歴](https://support.google.com/googlehome/answer/16613583)
+- [Google ストア：Home Premiumの料金](https://store.google.com/jp/product/google_home_premium?hl=ja)
+- [Googleヘルプ：Matter機器](https://support.google.com/googlehome/answer/13127223)
+- [Home Assistant：音声操作](https://www.home-assistant.io/voice_control/)
+- [Home Assistant Green](https://www.home-assistant.io/green/)
+- [Home Assistant：2026.12.2セキュリティ更新](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- アレクサとGoogle Homeは最も簡単なクラウドファーストのセットアップを提供し、Apple Homeはプライバシー寄りで、Home Assistantはローカル制御とプライバシーを重視する構成です。機器対応・コスト・ロックインも含めた2026年版の徹底比較をお届けします。
+- **O Home Assistant roda no seu próprio hardware e, na nossa avaliação, é o mais privado e local dos quatro grandes ecossistemas; a Amazon Alexa e o Google Home são nuvem-primeiro e os mais fáceis de começar; o Apple Home fica no meio, com mais privacidade e algum controle local.** Escolha com base n
+- Escolha o Home Assistant por privacidade e controle local total, a Amazon Alexa ou o Google Home pela configuração nuvem-primeiro mais fácil e o suporte de voz muito amplo, e o Apple Home se você quer um equilíbrio de privacidade e simplicidade dentro do mundo Apple. A decisão depende sobretudo de q
+- Home Assistant: roda no seu hardware, mais esforço
+- Alexa / Google Home: os mais fáceis, nuvem-primeiro, suporte muito amplo
+- O Home Assistant roda no seu hardware, o que na nossa visão o torna o mais forte em privacidade e controle local; Alexa e Google Home são os mais fáceis e nuvem-primeiro; o Apple Home equilibra os dois.
+- Há quatro grandes plataformas de casa inteligente. Alexa e Google Home são as mais fáceis de configurar, mas funcionam pelas nuvens das empresas. O Apple Home é mais atento à privacidade. O Home Assistant exige mais esforço, mas pode manter o controle e os dados no seu hardware. Sua escolha quase se
+- Home Assistant: roda no seu hardware, feita para privacidade e controle local; suporte muito amplo por meio de integrações; maior esforço de configuração
+- Amazon Alexa: começo mais fácil, suporte de voz muito amplo, nuvem-primeiro
+- **Amazon Alexa:** a assistente da Amazon (não do Google nem da Apple), com suporte muito amplo a aparelhos de terceiros. A versão generativa Alexa+ roda na nuvem; depois do acesso antecipado, sem Prime ela custa [R$ 99,90 por mês](https://www.aboutamazon.com/news/devices/alexa-plus-international-lau
+- **Google Home:** a plataforma do Google, agora baseada no [assistente de voz Gemini for Home](https://support.google.com/googlehome/answer/16618650) (acesso antecipado, país por país; o Brasil está entre os mercados adicionados). Os recursos básicos são gratuitos; nos EUA, o Google Home Premium cust
+- **Apple Home:** a plataforma da Apple, com uma central (HomePod, Apple TV ou a tela HomeView). [O HomeView custa US$ 299 nos EUA e não é vendido na União Europeia](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/); o Brasil não está na lista de países de venda.
+- **Home Assistant:** código aberto e local em primeiro lugar — veja [o guia completo da casa inteligente local](/pt/smart-home/local-smart-home-complete-guide). A central pronta [Home Assistant Green](https://www.home-assistant.io/green/) tem preço sugerido de US$ 199. Mantenha-a atualizada: [a versã
+- Muito amplo (integrações)
+- Parcial (parte do Matter)
+- Alexa+: Prime ou R$ 99,90/mês
+- Central: HomePod, Apple TV
+- Software livre + hardware
+- **Na nossa avaliação, o Home Assistant é o mais indicado para privacidade porque o controle e as automações podem rodar inteiramente no seu próprio hardware.** Entre as três plataformas de fabricantes, a Apple publica os padrões de voz mais restritivos.
+- O que cada plataforma faz com seus dados de voz
+- **Pelas configurações publicadas pelas empresas, das três empresas, a Apple guarda menos por padrão, o Google salva a atividade sob condições que você controla e a Amazon envia os pedidos de voz do Echo para a nuvem.** A PromptQuorum não auditou o tratamento interno de nenhum fabricante.
+- O que o fabricante declara
+- O que o fabricante declara
+- [Os pedidos vão para a nuvem](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28); sem opção local
+- [Escolher não salvar gravações](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3) ou apagar o histórico
+- O que o fabricante declara
+- [Home History fica 18 meses](https://support.google.com/googlehome/answer/16613583) com Voice Match ativo
+- Mudar o prazo ou desligar; áudio não é compartilhado por padrão
+- O que o fabricante declara
+- [Áudio só é guardado se você aceitar](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- Apagar as transcrições da Siri nos Ajustes
+- O que o fabricante declara
+- [A voz pode ficar no seu hardware](https://www.home-assistant.io/voice_control/)
+- Voz e IA na nuvem são opcionais
+- Use a Alexa para suporte muito amplo a aparelhos e skills, com a assistente generativa Alexa+ onde estiver disponível.
+- Use o Google Home se você prefere os serviços do Google e o assistente Gemini.
+- **Ecossistemas na nuvem trazem maior dependência; na nossa visão o design aberto do Home Assistant tem o menor custo de saída e pode até unir os demais.** Considere o quão difícil é sair antes de se comprometer.
+- Como comparar ecossistemas antes de comprar
+- **Confira seis pontos nesta ordem: seu celular, seus aparelhos, o funcionamento sem internet, os dados, o custo recorrente e a saída.** Os dois primeiros costumam reduzir bastante a escolha.
+- **Celular e família:** o Apple Home exige iPhone ou iPad; Alexa e Google Home têm apps para Android e iOS.
+- **Aparelhos:** verifique cada item que você tem ou quer. Um aparelho Matter pode entrar em mais de uma plataforma, e [o Google informa que os comandos Matter em casa vão direto pela rede local](https://support.google.com/googlehome/answer/13127223).
+- **Sem internet:** pergunte o que continua funcionando — luzes, interruptores, automações, voz.
+- **Dados:** encontre as opções de histórico de voz, retenção e exclusão antes de instalar o primeiro alto-falante.
+- **Custo recorrente:** some ao hardware as assinaturas de assistente e de histórico de câmeras.
+- **Crescimento e saída:** com muitos aparelhos, ambientes e automações pesam mais que o alto-falante; prefira itens que funcionem fora de uma única marca.
+- Na nossa avaliação, o Home Assistant, porque o controle e as automações podem rodar localmente no seu próprio hardware, sem a nuvem do fabricante. Entre as três plataformas de fabricantes, a Apple publica os padrões de voz mais restritivos.
+- O Home Assistant funciona sem internet com aparelhos e automações locais. Alexa e Google Home dependem da nuvem para voz e a maioria das rotinas, embora alguns aparelhos Matter ainda possam ser controlados localmente. A Alexa+ é processada na nuvem da Amazon. O Apple Home mantém algum controle local
+- Sim, até certo ponto. O Home Assistant pode integrar dispositivos e até unir Alexa, Google e Apple, uma forma que consideramos muito flexível de misturar ecossistemas. Misturar ecossistemas na nuvem diretamente é mais limitado.
+- A Alexa ou o Google é mais privado?
+- Nenhum dos dois é um sistema local. A Amazon envia os pedidos de voz do Echo para a nuvem e oferece uma opção para não salvar gravações. O Google guarda a atividade do Home por 18 meses por padrão quando Voice Match e Home History estão ativos, e você pode encurtar ou desligar. Confira as duas confi
+- O Apple Home ou o HomePod é melhor em privacidade que a Alexa ou o Google Assistente?
+- Pelos padrões publicados, sim: a Apple afirma que o áudio não é guardado sem sua autorização e que os pedidos da Siri AI são processados no aparelho ou no Private Cloud Compute, que segundo a Apple não retém dados. Continua sendo uma plataforma de fabricante; o Home Assistant pode manter a voz no se
+- Com o Matter, ainda preciso escolher um ecossistema?
+- Sim. O Matter permite que um aparelho compatível entre em várias plataformas, então a compra prende menos. Você ainda escolhe app, assistente e automações, e recursos exclusivos ficam na própria plataforma.
+- Os assistentes de IA para casa são pagos à parte?
+- Em parte. Depois do acesso antecipado, a Alexa+ vem no Prime ou custa R$ 99,90 por mês sem Prime. O básico do Gemini for Home é gratuito e, nos EUA, o Google Home Premium custa US$ 10 ou US$ 20 por mês. O Apple HomeView não é vendido na UE. O software Home Assistant é gratuito.
+- [Apple: HomeView à venda (em inglês)](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [Apple: privacidade da Siri e do Ditado](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [Amazon: lançamento internacional da Alexa+](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [Ajuda da Amazon: gravações de voz](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3)
+- [TechCrunch: gravações do Echo vão para a nuvem](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- [Ajuda do Google: Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [Ajuda do Google: atividade do Gemini for Home](https://support.google.com/googlehome/answer/16613583)
+- [Google Store: preços do Home Premium](https://store.google.com/us/product/google_home_premium?hl=en-US)
+- [Ajuda do Google: aparelhos Matter](https://support.google.com/googlehome/answer/13127223)
+- [Home Assistant: controle por voz](https://www.home-assistant.io/voice_control/)
+- [Home Assistant Green](https://www.home-assistant.io/green/)
+- [Home Assistant: atualização de segurança 2026.12.2](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
+- **Home Assistant 运行在你自己的硬件上，因此我们认为它是四大生态系统中最私密、最本地的；Amazon Alexa 和 Google Home 以云端为先、最易上手；Apple Home 居中，隐私更高并带有部分本地控制。** 在便利与隐私/掌控之间权衡来选择。
+- 要隐私和完全的本地控制，选 Home Assistant；要最简单的云端优先配置和很广的语音支持，选 Amazon Alexa 或 Google Home；若想在 Apple 世界里兼顾隐私与简便，选 Apple Home。决策主要取决于你在多大程度上看重隐私与本地控制，而非即插即用的便利。
+- Home Assistant：运行在自有硬件上，投入最大
+- Alexa / Google Home：最简单、云端优先、设备支持很广
+- Home Assistant 运行在自有硬件上，我们认为它在隐私和本地控制方面最强；Alexa 和 Google Home 最简单且云端优先；Apple Home 兼顾两者。
+- 主要的智能家居平台有四个。Alexa 和 Google Home 最易配置，但要经过企业云端。Apple Home 更注重隐私。Home Assistant 投入最大，但可以把控制和数据保留在自己的硬件上。你的选择多半归结为隐私对便利。
+- Home Assistant：运行在自有硬件上，面向隐私与本地控制；通过集成支持的设备非常广泛；设置工作量最大
+- Amazon Alexa：上手最易、语音设备支持很广、云端优先
+- **Amazon Alexa：** 亚马逊的助手（不属于谷歌或苹果），对第三方设备的支持非常广泛。生成式 AI 版本 Alexa+ 在云端运行；在美国，[Prime 会员免额外费用，非会员每月 $19.99](https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us)。
+- **Google Home：** 谷歌的平台，现以[语音助手 Gemini for Home](https://support.google.com/googlehome/answer/16618650)为核心（按国家逐步开放抢先体验）。基础功能免费；在美国，Google Home Premium 每月 [$10 或 $20](https://store.google.com/us/product/google_home_premium?hl=en-US)。
+- **Apple Home：** 苹果的平台，需要家居中枢（HomePod、Apple TV 或带屏幕的 HomeView）。[HomeView 售价 $299，未在欧盟销售](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)，中国大陆也不在销售国家名单中。
+- **Home Assistant：** 开源、本地优先，参见[本地智能家居完整指南](/zh/smart-home/local-smart-home-complete-guide)。成品中枢 [Home Assistant Green](https://www.home-assistant.io/green/) 建议零售价 $199。请保持更新：[2026.12.2 版本修复了严重漏洞](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)。
+- **我们认为 Home Assistant 最适合注重隐私的用户，因为控制和自动化可以完全在您自己的硬件上运行。** 在三大厂商平台中，苹果公布的语音数据默认设置最为严格。
+- **按照各厂商公布的设置：三家厂商中苹果默认保留最少；谷歌在您可控的条件下保存活动记录；亚马逊把 Echo 语音请求发送到云端。** PromptQuorum 未审计任何厂商的内部数据处理。
+- [请求发送到云端](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)，无设备端选项
+- [选择不保存录音](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3)或删除历史记录
+- 启用 Voice Match 时，[Home History 保存 18 个月](https://support.google.com/googlehome/answer/16613583)
+- [除非您同意，否则不保存音频](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [语音可完全在自有硬件上处理](https://www.home-assistant.io/voice_control/)
+- 如果看重设备和技能支持广泛，选 Alexa；在已开放的地区还可使用生成式助手 Alexa+。
+- 如果偏好谷歌服务和 Gemini 助手，选 Google Home。
+- **云端生态系统锁定更高；我们认为 Home Assistant 的开放设计退出成本最低，甚至能桥接其他平台。** 在投入之前先考虑离开的难度。
+- **按顺序检查六项：手机、设备、断网表现、数据处理、持续费用和退出成本。** 前两项通常就能缩小范围。
+- **手机与家庭成员：** Apple Home 需要 iPhone 或 iPad；Alexa 和 Google Home 提供 Android 与 iOS 应用。
+- **设备：** 逐一核对已有和想买的设备。Matter 设备可以加入多个平台，[谷歌说明在家中发出的 Matter 指令直接走本地网络](https://support.google.com/googlehome/answer/13127223)。
+- **断网表现：** 弄清没有网络时哪些还能用：灯、开关、自动化、语音。
+- **数据：** 在设置第一台音箱前，先找到语音历史、保存期限和删除选项。
+- **持续费用：** 除硬件外，还要算上助手和摄像头录像的订阅费。
+- **扩展与退出：** 设备一多，房间和自动化管理比音箱功能更重要；优先选择不绑定单一品牌的设备。
+- 我们认为是 Home Assistant，因为控制和自动化可以在你自己的硬件上本地运行，无需厂商云端。在三大厂商平台中，苹果公布的语音数据默认设置最为严格。
+- Home Assistant 的本地设备和自动化可离线运行。Alexa 和 Google Home 的语音和大多数场景依赖云端，不过部分 Matter 设备仍可本地控制。Alexa+ 在亚马逊云端处理。Apple Home 通过家居中枢保留一定的本地控制。
+- 在一定程度上可以。Home Assistant 能集成设备，甚至桥接 Alexa、Google 和 Apple，我们认为这是混用生态系统的一种非常灵活的方式。直接混用云端生态系统则更受限。
+- 两者都不是本地系统。亚马逊把 Echo 语音请求发到云端，并提供不保存录音的设置。当 Voice Match 和 Home History 开启时，谷歌默认保存 Home 活动 18 个月，可缩短或关闭。两边的设置都应检查。
+- Apple Home 或 HomePod 的隐私是否优于 Alexa 或 Google 助理？
+- 就公布的默认设置而言是的：苹果称除非您同意否则不保存音频，Siri AI 请求在设备上或 Private Cloud Compute 处理，苹果称后者不保留数据。但它仍是厂商平台；Home Assistant 可以把语音处理留在您自己的硬件上。
+- 需要。Matter 让支持的设备加入多个平台，因此买设备的约束变小；但您仍要选择使用哪个应用、助手和自动化引擎，平台专属功能仍留在该平台。
+- 部分要。在美国，Alexa+ 随 Prime 提供，非会员每月 $19.99；Gemini for Home 基础功能免费，Google Home Premium 每月 $10 或 $20；Apple HomeView 是 $299 的设备，未在欧盟销售；Home Assistant 软件免费。
+- [苹果：HomeView 开售（英文）](https://www.apple.com/newsroom/2026/11/apple-homeview-available-today/)
+- [苹果：Siri 与听写隐私](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)
+- [亚马逊：美国 Prime 会员的 Alexa+](https://www.aboutamazon.com/news/devices/alexa-plus-available-free-prime-members-us)
+- [亚马逊：Alexa+ 国际推出](https://www.aboutamazon.com/news/devices/alexa-plus-international-launch)
+- [亚马逊帮助：语音录音设置](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3)
+- [TechCrunch：Echo 录音发往云端](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)
+- [谷歌帮助：Gemini for Home](https://support.google.com/googlehome/answer/16618650)
+- [谷歌帮助：Gemini for Home 活动记录](https://support.google.com/googlehome/answer/16613583)
+- [Google Store：Home Premium 价格](https://store.google.com/us/product/google_home_premium?hl=en-US)
+- [谷歌帮助：Matter 设备](https://support.google.com/googlehome/answer/13127223)
+- [Home Assistant：语音控制](https://www.home-assistant.io/voice_control/)
+- [Home Assistant Green](https://www.home-assistant.io/green/)
+- [Home Assistant：2026.12.2 安全更新](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/)
