@@ -1,0 +1,396 @@
+
+## 2026-12-13 (vs origin/main)
+- Is Odysseus Safe? Advisories and Limits
+- Over ${ST.en('odysseus', 'bare')} GitHub stars; the last code push was on December 11, 2026, per the GitHub API
+- Deployment: self-hosted, with Docker (`docker compose`) as the recommended route and native installs for Linux, macOS and Windows; there is no official Odysseus cloud/SaaS tier
+- **Email limit** — accounts use IMAP/SMTP; the setup guide says Outlook and Microsoft 365 generally require OAuth, so normal Microsoft mailbox passwords fail
+- **Odysseus installs via Docker**, using the commands published in its own [GitHub README](https://github.com/odysseus-dev/odysseus). There is no downloadable desktop or mobile installer (the repository publishes no releases), so every deployment is a self-hosted instance you run yourself; native ins
+- `cp .env.example .env`, then edit `.env` to add model/API connections, then set `ODYSSEUS_ADMIN_PASSWORD` before the first boot
+- Log in as `admin` with the password you set; without one, see the first-login answer in the FAQ
+- Self-hosted via Docker or native install on Mac, Windows, or Linux — no official cloud-hosted tier.
+- Over ${ST.en('odysseus', 'bare')} stars, last code push December 11, 2026, per the [GitHub API](https://api.github.com/repos/odysseus-dev/odysseus).
+- **Odysseus pulls an official multi-arch image from `ghcr.io/odysseus-dev/odysseus` and only builds locally if the pull fails; for production, the README says to pin an immutable `X.Y.Z-<sha>` tag instead of `:latest`.** Passing `--build`, as the Quick Start does, builds from your checkout instead.
+- Branches: `dev` is the default branch and gets the newest changes first; the README points to `main` for the more curated branch For the curated branch, clone with `git clone --branch main https://github.com/odysseus-dev/odysseus.git`.
+- Is Odysseus Safe? Security Advisories and Limits
+- **Odysseus has shell, file and email access, so treat it like an admin console and keep it off the public internet.** The project published five security advisories on December 7, 2026; update any older install.
+- Advisories of December 7, 2026: three rated high and two medium. They cover remote code execution by signed-in non-admin users through scheduled tasks (CVE-2026-86011), stored cross-site scripting in research reports, a missing `Secure` flag on session cookies, weak framing of untrusted web content 
+- What to do: the advisories say the fixes are in both `dev` and `main`; update your checkout or pinned image, then recreate the containers. Remove a leftover `SECURE_COOKIES=false` unless you serve plain HTTP on purpose
+- Roles: by default, non-admin users get no shell, Python, file, email or MCP tools; a signed-in admin can use all of them ([threat model](https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md))
+- Approval gate: on by default, it asks before code execution or state changes once untrusted content has entered a run; the threat model warns against turning it off
+- Where data goes: with a local model, prompts go to the model on your machine or server; with an API provider they go to that provider, and web search and research contact search services and websites. App data is stored in `data/`; back it up and keep it out of Git
+- PromptQuorum has not tested these fixes or installed Odysseus. This is a summary of the project\'s own documents, not a security audit.
+- Native Linux and macOS: the setup guide lists Python 3.11.5+, `python setup.py` and a `uvicorn` start on port 7000; Cookbook also needs `tmux` for background model serving
+- Native Windows: `powershell -ExecutionPolicy Bypass -File .\\launch-windows.ps1` sets up and starts the server; local vLLM or SGLang serving needs Linux or WSL2, and the setup guide names Ollama as the easiest local option
+- **[Open WebUI](https://openwebui.com)** — a self-hosted chat interface for Ollama and OpenAI-compatible APIs; consider it if chatting with your models is the main job, and see the [RAG comparison with Open WebUI](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).
+- Odysseus is not a single-click installer app. It is self-hosted software, with Docker as the recommended route — you clone the repository, configure an `.env` file, and run `docker compose up -d --build` yourself, then open it in a browser at `http://localhost:7011`. The repository publishes no rele
+- Clone the repository (`git clone https://github.com/odysseus-dev/odysseus.git`), copy the example environment file (`cp .env.example .env`), then run `docker compose up -d --build`. The workspace is then reachable at `http://localhost:7011`. Set `ODYSSEUS_ADMIN_PASSWORD` in `.env` before the first b
+- The user name is `admin` unless `ODYSSEUS_ADMIN_USER` is set. On the default `dev` branch, set `ODYSSEUS_ADMIN_PASSWORD` in `.env` before the first boot; without it, a one-time password is written to `data/.initial_admin_password`, not to the logs ([container startup guide](https://github.com/odysse
+- PromptQuorum has not tested Odysseus. In an [Android Authority hands-on](https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/), the author said he intends to keep using it as his main AI workspace, but also that Google Calendar was not supported and that he could not get email su
+- Odysseus vs Ollama: what is the difference?
+- Ollama runs language models. Odysseus is a workspace with chat, agents, research and productivity tools that connects to Ollama or other backends, so the two work together rather than replace each other.
+- How do I connect Odysseus in Docker to Ollama?
+- Add `http://host.docker.internal:11434/v1` as an endpoint in Settings. Per the setup guide, Ollama on the host must listen beyond loopback, for example with `OLLAMA_HOST=0.0.0.0:11434 ollama serve`. Keep that port away from untrusted networks.
+- What hardware does Odysseus need?
+- There is no fixed minimum. The setup guide calls the app itself lightweight; serving local models is the heavy part and depends on the model, GPU and VRAM. Small hosts can use an API or a remote model server. For 8 GB laptop GPUs it suggests starting with GGUF Q4 models on llama.cpp.
+- It is powerful software that needs care. Five [security advisories](https://github.com/odysseus-dev/odysseus/security/advisories) were published on December 7, 2026, so run a current build, keep authentication on and do not expose it directly to the public internet.
+- How do I install the main branch of Odysseus?
+- Clone with `git clone --branch main https://github.com/odysseus-dev/odysseus.git`, enter the directory, create `.env` and run `docker compose up -d --build`. The README calls `main` the more curated branch.
+- https://github.com/odysseus-dev/odysseus/security/advisories
+- Odysseus security advisories
+- Advisories with severity, affected code and fixes.
+- https://github.com/odysseus-dev/odysseus/blob/dev/docs/container-startup.md
+- Odysseus container startup guide
+- First admin password, volumes and health checks on the dev branch.
+- https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md
+- Trust boundary, roles and the tool approval gate.
+- https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/
+- Android Authority: hands-on with Odysseus
+- Independent user report, including limits the author met.
+- Ist Odysseus sicher? Hinweise und Grenzen
+- Über ${ST.de('odysseus', 'bare')} GitHub-Sterne; der letzte Code-Push erfolgte am 11. Dezember 2026, laut GitHub API
+- Bereitstellung: selbstgehostet, empfohlen per Docker (`docker compose`), alternativ nativ unter Linux, macOS und Windows; es gibt keine offizielle Odysseus-Cloud-/SaaS-Stufe
+- **Grenze bei E-Mail** — Konten nutzen IMAP/SMTP; laut Setup-Anleitung verlangen Outlook und Microsoft 365 in der Regel OAuth, gewöhnliche Microsoft-Postfachpasswörter funktionieren daher nicht
+- **Odysseus wird per Docker installiert**, mit den Befehlen aus dem eigenen [GitHub-README](https://github.com/odysseus-dev/odysseus). Es gibt kein herunterladbares Desktop- oder Mobil-Installationsprogramm (das Repository veröffentlicht keine Releases); jede Installation ist daher eine selbst betrie
+- `cp .env.example .env`, dann `.env` bearbeiten, um Modell-/API-Verbindungen einzutragen, danach `ODYSSEUS_ADMIN_PASSWORD` vor dem ersten Start setzen
+- Als `admin` mit dem gesetzten Passwort anmelden; ohne eigenes Passwort siehe die FAQ zur ersten Anmeldung
+- Selbstgehostet per Docker oder nativer Installation auf Mac, Windows oder Linux — keine offizielle Cloud-Stufe.
+- Über ${ST.de('odysseus', 'bare')} Sterne, letzter Code-Push am 11. Dezember 2026, laut [GitHub API](https://api.github.com/repos/odysseus-dev/odysseus).
+- **Odysseus zieht ein offizielles Multi-Arch-Image von `ghcr.io/odysseus-dev/odysseus` und baut nur lokal, wenn der Pull fehlschlägt; für den Produktivbetrieb empfiehlt das README, ein unveränderliches `X.Y.Z-<sha>`-Tag statt `:latest` festzulegen.** Mit `--build`, wie im Schnellstart, wird stattdess
+- Branches: `dev` ist der Standard-Branch und erhält die neuesten Änderungen zuerst; das README verweist für den stärker kuratierten Branch auf `main` Den kuratierten Branch klonen Sie mit `git clone --branch main https://github.com/odysseus-dev/odysseus.git`.
+- Ist Odysseus sicher? Sicherheitshinweise und Grenzen
+- **Odysseus hat Zugriff auf Shell, Dateien und E-Mail; behandeln Sie es wie eine Admin-Konsole und stellen Sie es nicht offen ins Internet.** Das Projekt hat am 7. Dezember 2026 fünf Sicherheitshinweise veröffentlicht; aktualisieren Sie ältere Installationen.
+- Hinweise vom 7. Dezember 2026: drei als hoch, zwei als mittel eingestuft. Sie betreffen Codeausführung durch angemeldete Nutzer ohne Admin-Rechte über geplante Aufgaben (CVE-2026-86011), gespeichertes Cross-Site-Scripting in Rechercheberichten, ein fehlendes `Secure`-Flag bei Sitzungscookies, eine s
+- Was zu tun ist: Laut den Hinweisen sind die Korrekturen in `dev` und `main` enthalten; aktualisieren Sie Checkout oder festgelegtes Image und erstellen Sie die Container neu. Entfernen Sie ein altes `SECURE_COOKIES=false`, sofern Sie nicht bewusst reines HTTP nutzen
+- Rollen: Standardmäßig erhalten Nutzer ohne Admin-Rechte keine Shell-, Python-, Datei-, E-Mail- oder MCP-Werkzeuge; ein angemeldeter Admin kann alle nutzen ([Bedrohungsmodell](https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md))
+- Freigabeschranke: Sie ist standardmäßig aktiv und fragt vor Codeausführung oder Zustandsänderungen, sobald nicht vertrauenswürdige Inhalte in einen Lauf gelangt sind; das Bedrohungsmodell warnt vor dem Abschalten
+- Wohin Daten gehen: Bei einem lokalen Modell gehen Prompts an das Modell auf Ihrem Rechner oder Server; bei einem API-Anbieter gehen sie an diesen, und Websuche und Recherche kontaktieren Suchdienste und Websites. App-Daten liegen in `data/`; sichern Sie den Ordner und halten Sie ihn aus Git heraus
+- PromptQuorum hat diese Korrekturen nicht getestet und Odysseus nicht installiert. Dies ist eine Zusammenfassung der Projektdokumente, kein Sicherheitsaudit.
+- Natives Linux und macOS: Die Setup-Anleitung nennt Python 3.11.5+, `python setup.py` und einen `uvicorn`-Start auf Port 7000; Cookbook benötigt für das Modell-Serving im Hintergrund außerdem `tmux`
+- Natives Windows: `powershell -ExecutionPolicy Bypass -File .\\launch-windows.ps1` richtet den Server ein und startet ihn; lokales Serving mit vLLM oder SGLang braucht Linux oder WSL2, als einfachsten lokalen Weg nennt die Setup-Anleitung Ollama
+- **[Open WebUI](https://openwebui.com)** — eine selbstgehostete Chat-Oberfläche für Ollama und OpenAI-kompatible APIs; eine Option, wenn das Chatten mit Ihren Modellen im Mittelpunkt steht, siehe auch den [RAG-Vergleich mit Open WebUI](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).
+- Odysseus ist kein Ein-Klick-Installationsprogramm. Es ist selbst gehostete Software, empfohlen als Docker-Deployment: Sie klonen das Repository, konfigurieren eine `.env`-Datei, führen `docker compose up -d --build` selbst aus und öffnen es dann im Browser unter `http://localhost:7011`. Das Reposito
+- Klonen Sie das Repository (`git clone https://github.com/odysseus-dev/odysseus.git`), kopieren Sie die Beispiel-Umgebungsdatei (`cp .env.example .env`) und führen Sie dann `docker compose up -d --build` aus. Der Arbeitsbereich ist danach unter `http://localhost:7011` erreichbar. Setzen Sie vor dem e
+- Der Benutzername lautet `admin`, sofern `ODYSSEUS_ADMIN_USER` nicht gesetzt ist. Im Standard-Branch `dev` setzen Sie `ODYSSEUS_ADMIN_PASSWORD` vor dem ersten Start in der `.env`; ohne diese Angabe wird ein Einmalpasswort in `data/.initial_admin_password` geschrieben, nicht in die Logs ([Anleitung zu
+- PromptQuorum hat Odysseus nicht getestet. In einem [Praxisbericht von Android Authority](https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/) schreibt der Autor, er wolle es weiter als wichtigsten KI-Arbeitsbereich nutzen, Google Calendar werde aber nicht unterstützt und die E-M
+- Odysseus vs. Ollama: Was ist der Unterschied?
+- Ollama führt Sprachmodelle aus. Odysseus ist ein Arbeitsbereich mit Chat, Agenten, Recherche und Produktivitätswerkzeugen, der sich mit Ollama oder anderen Backends verbindet. Beide ergänzen sich also.
+- Wie verbinde ich Odysseus in Docker mit Ollama?
+- Tragen Sie `http://host.docker.internal:11434/v1` in den Einstellungen als Endpunkt ein. Laut Setup-Anleitung muss Ollama auf dem Host über Loopback hinaus lauschen, etwa mit `OLLAMA_HOST=0.0.0.0:11434 ollama serve`. Halten Sie diesen Port von nicht vertrauenswürdigen Netzen fern.
+- Welche Hardware braucht Odysseus?
+- Eine feste Mindestanforderung gibt es nicht. Laut Setup-Anleitung ist die App selbst schlank; aufwendig ist das Serving lokaler Modelle, abhängig von Modell, GPU und VRAM. Kleine Rechner können eine API oder einen entfernten Modellserver nutzen. Für Laptop-GPUs mit 8 GB rät die Anleitung, mit GGUF-Q
+- Es ist mächtige Software, die Sorgfalt verlangt. Am 7. Dezember 2026 wurden fünf [Sicherheitshinweise](https://github.com/odysseus-dev/odysseus/security/advisories) veröffentlicht: Nutzen Sie einen aktuellen Stand, lassen Sie die Anmeldung aktiv und stellen Sie die App nicht direkt ins Internet.
+- Wie installiere ich den main-Branch von Odysseus?
+- Klonen Sie mit `git clone --branch main https://github.com/odysseus-dev/odysseus.git`, wechseln Sie ins Verzeichnis, legen Sie die `.env` an und führen Sie `docker compose up -d --build` aus. Das README bezeichnet `main` als den stärker kuratierten Branch.
+- https://github.com/odysseus-dev/odysseus/security/advisories
+- Sicherheitshinweise von Odysseus
+- Hinweise mit Schweregrad, betroffenem Code und Korrekturen.
+- https://github.com/odysseus-dev/odysseus/blob/dev/docs/container-startup.md
+- Anleitung zum Containerstart
+- Erstes Admin-Passwort, Volumes und Health-Checks im dev-Branch.
+- https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md
+- Bedrohungsmodell von Odysseus
+- Vertrauensgrenze, Rollen und Freigabeschranke für Werkzeuge.
+- https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/
+- Android Authority: Praxisbericht zu Odysseus
+- Unabhängiger Nutzerbericht samt erlebter Grenzen.
+- Odysseus est-il sûr ? Avis et limites
+- Plus de ${ST.fr('odysseus', 'bare')} étoiles GitHub ; le dernier push de code date du 11 décembre 2026, selon l'API GitHub
+- Déploiement : auto-hébergé, avec Docker (`docker compose`) comme voie recommandée et des installations natives sous Linux, macOS et Windows ; aucune offre cloud/SaaS officielle
+- **Limite de l\'e-mail** — les comptes utilisent IMAP/SMTP ; selon le guide, Outlook et Microsoft 365 exigent généralement OAuth, les mots de passe de messagerie Microsoft ordinaires échouent donc
+- **Odysseus s\'installe via Docker**, avec les commandes publiées dans son propre [README GitHub](https://github.com/odysseus-dev/odysseus). Il n\'existe pas d\'installeur de bureau ou mobile à télécharger (le dépôt ne publie aucune release) : chaque déploiement est une instance auto-hébergée que vou
+- `cp .env.example .env`, puis modifier `.env` pour ajouter les connexions modèles/API, puis définir `ODYSSEUS_ADMIN_PASSWORD` avant le premier démarrage
+- Se connecter en `admin` avec le mot de passe défini ; sinon, voir la réponse sur la première connexion dans la FAQ
+- Auto-hébergé via Docker ou installation native sur Mac, Windows ou Linux — aucune offre cloud officielle.
+- Plus de ${ST.fr('odysseus', 'bare')} étoiles, dernier push de code le 11 décembre 2026, selon l'[GitHub API](https://api.github.com/repos/odysseus-dev/odysseus).
+- **Odysseus récupère une image multi-architecture officielle sur `ghcr.io/odysseus-dev/odysseus` et ne compile en local que si la récupération échoue ; en production, le README indique d\'épingler un tag immuable `X.Y.Z-<sha>` plutôt que `:latest`.** Avec `--build`, comme dans le démarrage rapide, l\
+- Branches : `dev` est la branche par défaut et reçoit les changements les plus récents en premier ; le README renvoie à `main` pour la branche plus soignée Pour la branche sélectionnée, clonez avec `git clone --branch main https://github.com/odysseus-dev/odysseus.git`.
+- Odysseus est-il sûr ? Avis de sécurité et limites
+- **Odysseus accède au shell, aux fichiers et à l\'e-mail : traitez-le comme une console d\'administration et ne l\'exposez pas sur l\'internet public.** Le projet a publié cinq avis de sécurité le 7 décembre 2026 ; mettez à jour toute installation plus ancienne.
+- Avis du 7 décembre 2026 : trois de gravité élevée et deux moyenne. Ils concernent l\'exécution de code à distance par des utilisateurs connectés non administrateurs via les tâches planifiées (CVE-2026-86011), un XSS stocké dans les rapports de recherche, l\'attribut `Secure` absent des cookies de se
+- Que faire : selon les avis, les correctifs sont présents dans `dev` et `main` ; mettez à jour votre copie ou l\'image épinglée, puis recréez les conteneurs. Supprimez un ancien `SECURE_COOKIES=false`, sauf si vous servez volontairement en HTTP simple
+- Rôles : par défaut, les non-administrateurs n\'ont ni shell, ni Python, ni fichiers, ni e-mail, ni outils MCP ; un administrateur connecté dispose de tout ([modèle de menace](https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md))
+- Barrière d\'approbation : active par défaut, elle demande une autorisation avant l\'exécution de code ou une modification dès qu\'un contenu non fiable est entré dans une exécution ; le modèle de menace déconseille de la désactiver
+- Où vont les données : avec un modèle local, les prompts vont au modèle sur votre machine ou serveur ; avec un fournisseur d\'API, ils vont chez lui, et la recherche web contacte des services et des sites. Les données sont dans `data/` ; sauvegardez ce dossier et tenez-le hors de Git
+- PromptQuorum n\'a pas testé ces correctifs ni installé Odysseus. Ceci résume les documents du projet et ne constitue pas un audit de sécurité.
+- Linux et macOS natifs : le guide indique Python 3.11.5+, `python setup.py` et un démarrage `uvicorn` sur le port 7000 ; Cookbook a aussi besoin de `tmux` pour servir des modèles en arrière-plan
+- Windows natif : `powershell -ExecutionPolicy Bypass -File .\\launch-windows.ps1` installe et démarre le serveur ; le service local avec vLLM ou SGLang exige Linux ou WSL2, et le guide cite Ollama comme la voie locale la plus simple
+- **[Open WebUI](https://openwebui.com)** — une interface de chat auto-hébergée pour Ollama et les API compatibles OpenAI ; à envisager si discuter avec vos modèles est l\'usage principal, voir aussi le [comparatif RAG avec Open WebUI](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).
+- Odysseus n\'est pas une application à installer en un clic. C\'est un logiciel auto-hébergé, avec Docker comme voie recommandée : vous clonez le dépôt, configurez un fichier `.env`, lancez vous-même `docker compose up -d --build`, puis l\'ouvrez dans un navigateur sur `http://localhost:7011`. Le dép
+- Clonez le dépôt (`git clone https://github.com/odysseus-dev/odysseus.git`), copiez le fichier d\'environnement d\'exemple (`cp .env.example .env`), puis lancez `docker compose up -d --build`. L\'espace de travail est ensuite accessible à `http://localhost:7011`. Définissez `ODYSSEUS_ADMIN_PASSWORD` 
+- Le nom d\'utilisateur est `admin`, sauf si `ODYSSEUS_ADMIN_USER` est défini. Sur la branche par défaut `dev`, définissez `ODYSSEUS_ADMIN_PASSWORD` dans `.env` avant le premier démarrage ; sinon, un mot de passe à usage unique est écrit dans `data/.initial_admin_password`, et non dans les journaux ([
+- PromptQuorum n\'a pas testé Odysseus. Dans une [prise en main d\'Android Authority](https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/), l\'auteur dit vouloir continuer à l\'utiliser comme espace de travail IA principal, mais signale que Google Calendar n\'était pas pris en cha
+- Odysseus ou Ollama : quelle différence ?
+- Ollama exécute des modèles de langage. Odysseus est un espace de travail avec chat, agents, recherche et outils de productivité qui se connecte à Ollama ou à d\'autres moteurs : les deux sont complémentaires.
+- Comment connecter Odysseus sous Docker à Ollama ?
+- Ajoutez `http://host.docker.internal:11434/v1` comme point de terminaison dans les paramètres. Selon le guide, Ollama sur l\'hôte doit écouter au-delà de la boucle locale, par exemple avec `OLLAMA_HOST=0.0.0.0:11434 ollama serve`. Gardez ce port hors des réseaux non fiables.
+- Quel matériel faut-il pour Odysseus ?
+- Il n\'y a pas de minimum fixe. Le guide juge l\'application légère ; c\'est le service de modèles locaux qui est lourd et dépend du modèle, du GPU et de la VRAM. Les petites machines peuvent utiliser une API ou un serveur distant. Pour un GPU portable de 8 Go, il suggère de commencer par des modèles
+- Odysseus est-il sûr à utiliser ?
+- C\'est un logiciel puissant qui demande de la prudence. Cinq [avis de sécurité](https://github.com/odysseus-dev/odysseus/security/advisories) ont été publiés le 7 décembre 2026 : utilisez une version à jour, gardez l\'authentification active et ne l\'exposez pas directement sur internet.
+- Comment installer la branche main d\'Odysseus ?
+- Clonez avec `git clone --branch main https://github.com/odysseus-dev/odysseus.git`, entrez dans le répertoire, créez `.env` et lancez `docker compose up -d --build`. Le README présente `main` comme la branche la plus sélectionnée.
+- https://github.com/odysseus-dev/odysseus/security/advisories
+- Avis de sécurité d\'Odysseus
+- Avis avec gravité, code concerné et correctifs.
+- https://github.com/odysseus-dev/odysseus/blob/dev/docs/container-startup.md
+- Guide de démarrage du conteneur
+- Premier mot de passe administrateur, volumes et contrôles sur la branche dev.
+- https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md
+- Modèle de menace d\'Odysseus
+- Frontière de confiance, rôles et barrière d\'approbation.
+- https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/
+- Android Authority : prise en main d\'Odysseus
+- Retour d\'utilisateur indépendant, limites comprises.
+- ¿Es seguro Odysseus? Avisos y límites
+- Más de ${ST.es('odysseus', 'bare')} estrellas en GitHub; el último push de código fue el 11 de diciembre de 2026, según la API de GitHub
+- Despliegue: autoalojado, con Docker (`docker compose`) como vía recomendada e instalación nativa en Linux, macOS y Windows; no hay nivel oficial de nube/SaaS
+- **Límite del correo** — las cuentas usan IMAP/SMTP; según la guía, Outlook y Microsoft 365 suelen exigir OAuth, así que las contraseñas normales de Microsoft fallan
+- **Odysseus se instala con Docker**, usando los comandos publicados en su propio [README de GitHub](https://github.com/odysseus-dev/odysseus). No hay un instalador de escritorio ni móvil descargable (el repositorio no publica releases), así que cada despliegue es una instancia autoalojada que ejecuta
+- `cp .env.example .env`, luego editar `.env` para añadir las conexiones de modelo/API, y define `ODYSSEUS_ADMIN_PASSWORD` antes del primer arranque
+- Entra como `admin` con la contraseña definida; si no la definiste, consulta la respuesta sobre el primer inicio de sesión en las preguntas frecuentes
+- Autoalojado con Docker o instalación nativa en Mac, Windows o Linux — sin nivel oficial en la nube.
+- Más de ${ST.es('odysseus', 'bare')} estrellas, último push de código el 11 de diciembre de 2026, según la [GitHub API](https://api.github.com/repos/odysseus-dev/odysseus).
+- **Odysseus descarga una imagen multiarquitectura oficial de `ghcr.io/odysseus-dev/odysseus` y solo compila en local si la descarga falla; en producción, el README indica fijar una etiqueta inmutable `X.Y.Z-<sha>` en lugar de `:latest`.** Con `--build`, como en el inicio rápido, la imagen se construy
+- Ramas: `dev` es la rama predeterminada y recibe primero los cambios más recientes; el README remite a `main` para la rama más cuidada Para la rama seleccionada, clona con `git clone --branch main https://github.com/odysseus-dev/odysseus.git`.
+- ¿Es seguro Odysseus? Avisos de seguridad y límites
+- **Odysseus tiene acceso a la terminal, los archivos y el correo: trátalo como una consola de administración y no lo expongas a internet.** El proyecto publicó cinco avisos de seguridad el 7 de diciembre de 2026; actualiza cualquier instalación anterior.
+- Avisos del 7 de diciembre de 2026: tres de gravedad alta y dos media. Tratan la ejecución remota de código por usuarios autenticados sin rol de administrador mediante tareas programadas (CVE-2026-86011), XSS almacenado en informes de investigación, falta del atributo `Secure` en las cookies de sesió
+- Qué hacer: según los avisos, las correcciones están en `dev` y `main`; actualiza tu copia o la imagen fijada y vuelve a crear los contenedores. Quita un `SECURE_COOKIES=false` antiguo salvo que sirvas HTTP sin cifrar a propósito
+- Roles: por defecto, quien no es administrador no tiene herramientas de terminal, Python, archivos, correo ni MCP; un administrador autenticado puede usarlas todas ([modelo de amenazas](https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md))
+- Barrera de aprobación: activa por defecto, pide permiso antes de ejecutar código o cambiar datos cuando ha entrado contenido no fiable en una ejecución; el modelo de amenazas desaconseja desactivarla
+- Adónde van los datos: con un modelo local, los prompts van al modelo de tu equipo o servidor; con un proveedor de API van a ese proveedor, y la búsqueda web contacta con buscadores y sitios. Los datos se guardan en `data/`; haz copia y déjalo fuera de Git
+- PromptQuorum no ha probado estas correcciones ni instalado Odysseus. Es un resumen de la documentación del proyecto, no una auditoría de seguridad.
+- Linux y macOS nativos: la guía indica Python 3.11.5+, `python setup.py` y un arranque con `uvicorn` en el puerto 7000; Cookbook también necesita `tmux` para servir modelos en segundo plano
+- Windows nativo: `powershell -ExecutionPolicy Bypass -File .\\launch-windows.ps1` prepara y arranca el servidor; servir modelos en local con vLLM o SGLang requiere Linux o WSL2, y la guía señala Ollama como la opción local más sencilla
+- **[Open WebUI](https://openwebui.com)** — una interfaz de chat autoalojada para Ollama y API compatibles con OpenAI; tenla en cuenta si lo principal es chatear con tus modelos, y mira la [comparativa RAG con Open WebUI](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).
+- Odysseus no es una app de instalación con un clic. Es software autoalojado, con Docker como vía recomendada: clonas el repositorio, configuras un archivo `.env`, ejecutas tú mismo `docker compose up -d --build` y lo abres en un navegador en `http://localhost:7011`. El repositorio no publica releases
+- Clona el repositorio (`git clone https://github.com/odysseus-dev/odysseus.git`), copia el archivo de entorno de ejemplo (`cp .env.example .env`) y ejecuta `docker compose up -d --build`. El espacio de trabajo queda disponible en `http://localhost:7011`. Define `ODYSSEUS_ADMIN_PASSWORD` en `.env` ant
+- El usuario es `admin`, salvo que se defina `ODYSSEUS_ADMIN_USER`. En la rama predeterminada `dev`, define `ODYSSEUS_ADMIN_PASSWORD` en `.env` antes del primer arranque; sin ella, se escribe una contraseña de un solo uso en `data/.initial_admin_password`, no en los registros ([guía de arranque del co
+- PromptQuorum no ha probado Odysseus. En una [prueba de Android Authority](https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/), el autor dice que piensa seguir usándolo como su principal espacio de trabajo de IA, pero también que Google Calendar no estaba admitido y que no consi
+- Odysseus o Ollama: ¿en qué se diferencian?
+- Ollama ejecuta modelos de lenguaje. Odysseus es un espacio de trabajo con chat, agentes, investigación y productividad que se conecta a Ollama u otros motores, así que se complementan.
+- ¿Cómo conecto Odysseus en Docker con Ollama?
+- Añade `http://host.docker.internal:11434/v1` como endpoint en Ajustes. Según la guía, Ollama en el equipo anfitrión debe escuchar fuera de la interfaz local, por ejemplo con `OLLAMA_HOST=0.0.0.0:11434 ollama serve`. Mantén ese puerto lejos de redes no fiables.
+- ¿Qué hardware necesita Odysseus?
+- No hay un mínimo fijo. La guía considera ligera la aplicación; lo exigente es servir modelos locales, y depende del modelo, la GPU y la VRAM. Los equipos pequeños pueden usar una API o un servidor remoto. Para GPU portátiles de 8 GB sugiere empezar con modelos GGUF Q4 en llama.cpp.
+- ¿Es seguro usar Odysseus?
+- Es un software potente que exige cuidado. El 7 de diciembre de 2026 se publicaron cinco [avisos de seguridad](https://github.com/odysseus-dev/odysseus/security/advisories): usa una versión actual, mantén la autenticación activa y no lo expongas directamente a internet.
+- ¿Cómo instalo la rama main de Odysseus?
+- Clona con `git clone --branch main https://github.com/odysseus-dev/odysseus.git`, entra en el directorio, crea `.env` y ejecuta `docker compose up -d --build`. El README describe `main` como la rama más seleccionada.
+- https://github.com/odysseus-dev/odysseus/security/advisories
+- Avisos de seguridad de Odysseus
+- Avisos con gravedad, código afectado y correcciones.
+- https://github.com/odysseus-dev/odysseus/blob/dev/docs/container-startup.md
+- Guía de arranque del contenedor
+- Primera contraseña de administrador, volúmenes y comprobaciones en la rama dev.
+- https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md
+- Modelo de amenazas de Odysseus
+- Límite de confianza, roles y barrera de aprobación.
+- https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/
+- Android Authority: prueba de Odysseus
+- Experiencia de un usuario independiente, con sus límites.
+- O Odysseus é seguro? Alertas e limites
+- Mais de ${ST.pt('odysseus', 'bare')} estrelas no GitHub; o último push de código foi em 11 de dezembro de 2026, segundo a API do GitHub
+- Implantação: auto-hospedada, com Docker (`docker compose`) como caminho recomendado e instalação nativa em Linux, macOS e Windows; não há plano oficial de nuvem/SaaS
+- **Limite do e-mail** — as contas usam IMAP/SMTP; segundo o guia, Outlook e Microsoft 365 em geral exigem OAuth, então senhas comuns da Microsoft falham
+- **O Odysseus é instalado via Docker**, com os comandos publicados no próprio [README do GitHub](https://github.com/odysseus-dev/odysseus). Não há instalador desktop ou mobile para baixar (o repositório não publica releases), então cada implantação é uma instância auto-hospedada que você executa por 
+- `cp .env.example .env`, depois editar `.env` para adicionar conexões de modelo/API, e defina `ODYSSEUS_ADMIN_PASSWORD` antes da primeira inicialização
+- Entre como `admin` com a senha definida; sem ela, veja a resposta sobre o primeiro login nas perguntas frequentes
+- Auto-hospedado com Docker ou instalação nativa em Mac, Windows ou Linux — sem plano oficial na nuvem.
+- Mais de ${ST.pt('odysseus', 'bare')} estrelas, último push de código em 11 de dezembro de 2026, segundo a [GitHub API](https://api.github.com/repos/odysseus-dev/odysseus).
+- **O Odysseus baixa uma imagem multiarquitetura oficial de `ghcr.io/odysseus-dev/odysseus` e só compila localmente se o download falhar; em produção, o README indica fixar uma tag imutável `X.Y.Z-<sha>` em vez de `:latest`.** Com `--build`, como no início rápido, a imagem é construída a partir da sua
+- Branches: `dev` é a branch padrão e recebe primeiro as mudanças mais recentes; o README aponta `main` como a branch mais curada Para a branch mais selecionada, clone com `git clone --branch main https://github.com/odysseus-dev/odysseus.git`.
+- O Odysseus é seguro? Alertas de segurança e limites
+- **O Odysseus tem acesso ao shell, a arquivos e ao e-mail: trate-o como um console de administração e não o exponha à internet pública.** O projeto publicou cinco alertas de segurança em 7 de dezembro de 2026; atualize instalações antigas.
+- Alertas de 7 de dezembro de 2026: três de gravidade alta e dois média. Tratam de execução remota de código por usuários autenticados sem papel de administrador via tarefas agendadas (CVE-2026-86011), XSS armazenado em relatórios de pesquisa, falta do atributo `Secure` nos cookies de sessão, isolamen
+- O que fazer: segundo os alertas, as correções estão em `dev` e `main`; atualize sua cópia ou a imagem fixada e recrie os contêineres. Remova um `SECURE_COOKIES=false` antigo, a menos que use HTTP simples de propósito
+- Papéis: por padrão, quem não é administrador não tem ferramentas de shell, Python, arquivos, e-mail ou MCP; um administrador autenticado pode usar todas ([modelo de ameaças](https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md))
+- Barreira de aprovação: ativa por padrão, pede autorização antes de executar código ou alterar dados quando conteúdo não confiável entrou em uma execução; o modelo de ameaças desaconselha desligá-la
+- Para onde vão os dados: com um modelo local, os prompts vão ao modelo na sua máquina ou servidor; com um provedor de API, vão a esse provedor, e a busca na web contata buscadores e sites. Os dados ficam em `data/`; faça backup e mantenha a pasta fora do Git
+- A PromptQuorum não testou essas correções nem instalou o Odysseus. É um resumo dos documentos do projeto, não uma auditoria de segurança.
+- Linux e macOS nativos: o guia lista Python 3.11.5+, `python setup.py` e uma inicialização com `uvicorn` na porta 7000; o Cookbook também precisa do `tmux` para servir modelos em segundo plano
+- Windows nativo: `powershell -ExecutionPolicy Bypass -File .\\launch-windows.ps1` prepara e inicia o servidor; servir modelos localmente com vLLM ou SGLang exige Linux ou WSL2, e o guia aponta o Ollama como a opção local mais simples
+- **[Open WebUI](https://openwebui.com)** — uma interface de chat auto-hospedada para Ollama e APIs compatíveis com OpenAI; considere-a se conversar com seus modelos for o principal, e veja a [comparação de RAG com Open WebUI](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).
+- O Odysseus não é um app de instalação com um clique. É um software auto-hospedado, com Docker como caminho recomendado: você clona o repositório, configura um arquivo `.env`, executa `docker compose up -d --build` por conta própria e o abre em um navegador em `http://localhost:7011`. O repositório n
+- Clone o repositório (`git clone https://github.com/odysseus-dev/odysseus.git`), copie o arquivo de ambiente de exemplo (`cp .env.example .env`) e execute `docker compose up -d --build`. O espaço de trabalho fica disponível em `http://localhost:7011`. Defina `ODYSSEUS_ADMIN_PASSWORD` no `.env` antes 
+- O usuário é `admin`, a menos que `ODYSSEUS_ADMIN_USER` esteja definido. Na branch padrão `dev`, defina `ODYSSEUS_ADMIN_PASSWORD` no `.env` antes da primeira inicialização; sem isso, uma senha de uso único é gravada em `data/.initial_admin_password`, não nos logs ([guia de inicialização do contêiner]
+- A PromptQuorum não testou o Odysseus. Em um [teste do Android Authority](https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/), o autor diz que pretende continuar usando-o como seu principal espaço de trabalho de IA, mas também que o Google Calendar não era compatível e que não c
+- Odysseus ou Ollama: qual é a diferença?
+- O Ollama executa modelos de linguagem. O Odysseus é um espaço de trabalho com chat, agentes, pesquisa e produtividade que se conecta ao Ollama ou a outros motores; eles se complementam.
+- Como conecto o Odysseus no Docker ao Ollama?
+- Adicione `http://host.docker.internal:11434/v1` como endpoint nas configurações. Segundo o guia, o Ollama no host precisa escutar além do loopback, por exemplo com `OLLAMA_HOST=0.0.0.0:11434 ollama serve`. Mantenha essa porta longe de redes não confiáveis.
+- Que hardware o Odysseus exige?
+- Não há mínimo fixo. O guia considera o app leve; o pesado é servir modelos locais, o que depende do modelo, da GPU e da VRAM. Máquinas pequenas podem usar uma API ou um servidor remoto. Para GPUs de notebook de 8 GB, sugere começar com modelos GGUF Q4 no llama.cpp.
+- É seguro usar o Odysseus?
+- É um software poderoso que exige cuidado. Cinco [alertas de segurança](https://github.com/odysseus-dev/odysseus/security/advisories) foram publicados em 7 de dezembro de 2026: use uma versão atual, mantenha a autenticação ligada e não o exponha diretamente à internet.
+- Como instalo a branch main do Odysseus?
+- Clone com `git clone --branch main https://github.com/odysseus-dev/odysseus.git`, entre no diretório, crie o `.env` e execute `docker compose up -d --build`. O README descreve a `main` como a branch mais selecionada.
+- https://github.com/odysseus-dev/odysseus/security/advisories
+- Alertas de segurança do Odysseus
+- Alertas com gravidade, código afetado e correções.
+- https://github.com/odysseus-dev/odysseus/blob/dev/docs/container-startup.md
+- Guia de inicialização do contêiner
+- Primeira senha de administrador, volumes e verificações na branch dev.
+- https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md
+- Modelo de ameaças do Odysseus
+- Limite de confiança, papéis e barreira de aprovação.
+- https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/
+- Android Authority: teste do Odysseus
+- Relato de um usuário independente, com os limites encontrados.
+- GitHub APIによれば${ST.ja('odysseus', 'bare')}を超えるGitHubスターがあり、最後のコードプッシュは2026年12月11日
+- デプロイ:セルフホスト型。推奨はDocker(`docker compose`)で、Linux・macOS・Windowsへのネイティブインストールも可能です。公式のクラウド/SaaS版はありません
+- **メールの制限** — アカウントはIMAP/SMTPを使います。セットアップガイドによると、OutlookとMicrosoft 365は通常OAuthが必要なため、通常のMicrosoftのパスワードは使えません
+- **OdysseusはDockerでインストールします。** 手順は公式の[GitHub README](https://github.com/odysseus-dev/odysseus)に掲載されたコマンドに従います。ダウンロード可能なデスクトップ版やモバイル版のインストーラーはなく(リポジトリはリリースを公開していません)、すべてが自分で動かすセルフホスト型のインスタンスです。代わりの方法として、後述のLinux・macOS・Windowsへのネイティブインストールがあります。
+- `cp .env.example .env`を実行し、`.env`を編集してモデル/API接続を追加。初回起動の前に`ODYSSEUS_ADMIN_PASSWORD`を設定する
+- 設定したパスワードで`admin`としてログインする。未設定の場合はFAQの初回ログインの項目を参照
+- Mac・Windows・Linux上でDockerまたはネイティブインストールによりセルフホスト。公式クラウド版はありません。
+- ${ST.ja('odysseus', 'bare')}を超えるスター、最後のコードプッシュは2026年12月11日([GitHub API](https://api.github.com/repos/odysseus-dev/odysseus)による)。
+- **Odysseusは`ghcr.io/odysseus-dev/odysseus`の公式マルチアーキテクチャイメージを取得し、取得に失敗した場合にのみローカルでビルドします。本番運用では、READMEは`:latest`ではなく不変の`X.Y.Z-<sha>`タグを固定するよう案内しています。**クイックスタートのように`--build`を付けると、手元のチェックアウトからビルドされます。
+- ブランチ:`dev`が既定のブランチで最新の変更が最初に入ります。READMEはより精選されたブランチとして`main`を案内しています厳選された方のブランチは`git clone --branch main https://github.com/odysseus-dev/odysseus.git`でクローンします。
+- Odysseusは安全ですか? セキュリティアドバイザリと制限
+- **Odysseusはシェル、ファイル、メールにアクセスできるため、管理コンソールと同様に扱い、インターネットに直接公開しないでください。** プロジェクトは2026年12月7日に5件のセキュリティアドバイザリを公開しました。古いインストールは更新してください。
+- 2026年12月7日のアドバイザリ:深刻度「高」が3件、「中」が2件。管理者でないログインユーザーがスケジュールタスク経由でリモートコード実行できる問題(CVE-2026-86011)、調査レポートの格納型XSS、セッションCookieの`Secure`属性の欠落、信頼できないWebコンテンツの区切りの弱さ、ハードウェア関連ルートの管理者チェック漏れが対象です([アドバイザリ一覧](https://github.com/odysseus-dev/odysseus/security/advisories))
+- 対応:アドバイザリによると修正は`dev`と`main`の両方に含まれます。チェックアウトか固定イメージを更新し、コンテナを作り直してください。意図して平文HTTPを使う場合を除き、古い`SECURE_COOKIES=false`は削除します
+- 権限:デフォルトでは管理者でないユーザーはシェル、Python、ファイル、メール、MCPの各ツールを使えません。ログインした管理者はすべて使えます([脅威モデル](https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md))
+- 承認ゲート:デフォルトで有効です。信頼できないコンテンツが実行に取り込まれた後は、コード実行や状態変更の前に確認を求めます。脅威モデルは無効化しないよう注意しています
+- データの行き先:ローカルモデルではプロンプトは自分のマシンやサーバー上のモデルに渡ります。APIプロバイダーを使うとそのプロバイダーに送られ、Web検索や調査は検索サービスやサイトに接続します。データは`data/`に保存されるため、バックアップを取り、Gitには含めないでください
+- PromptQuorumはこれらの修正をテストしておらず、Odysseusをインストールしていません。これはプロジェクトの文書の要約であり、セキュリティ監査ではありません。
+- ネイティブのLinuxとmacOS:ガイドにはPython 3.11.5以上、`python setup.py`、ポート7000での`uvicorn`起動が記載されています。Cookbookはバックグラウンドでのモデル提供に`tmux`も必要とします
+- ネイティブWindows:`powershell -ExecutionPolicy Bypass -File .\\launch-windows.ps1`でセットアップと起動ができます。vLLMやSGLangでのローカル提供にはLinuxまたはWSL2が必要で、セットアップガイドは最も手軽なローカル手段としてOllamaを挙げています
+- **[Open WebUI](https://openwebui.com)** — OllamaやOpenAI互換API向けのセルフホスト型チャットUI。モデルとのチャットが中心なら候補になります。[Open WebUIを含むRAG比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)もご覧ください。
+- Odysseusはワンクリックのインストーラーアプリではありません。セルフホスト型のソフトウェアでDockerが推奨されており、リポジトリをクローンし、`.env`ファイルを設定し、自分で`docker compose up -d --build`を実行して、ブラウザで`http://localhost:7011`を開きます。リポジトリはリリースや事前ビルド済みバイナリを公開していません。
+- リポジトリをクローンし(`git clone https://github.com/odysseus-dev/odysseus.git`)、サンプルの環境ファイルをコピーして(`cp .env.example .env`)、`docker compose up -d --build`を実行します。その後、ワークスペースは`http://localhost:7011`で利用できます。初回起動の前に`.env`で`ODYSSEUS_ADMIN_PASSWORD`を設定してください。
+- ユーザー名は、`ODYSSEUS_ADMIN_USER`を指定しない限り`admin`です。デフォルトの`dev`ブランチでは、初回起動の前に`.env`で`ODYSSEUS_ADMIN_PASSWORD`を設定してください。未設定の場合、ワンタイムパスワードはログではなく`data/.initial_admin_password`に書き込まれます([コンテナ起動ガイド](https://github.com/odysseus-dev/odysseus/blob/dev/docs/container-startup.md))。`main`ではREADMEによると、一時パスワードは`docker
+- PromptQuorumはOdysseusをテストしていません。[Android Authorityの体験記](https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/)では、筆者は今後もメインのAIワークスペースとして使い続けるつもりだと述べる一方、Googleカレンダーに非対応で、メール要約は機能させられなかったと書いています。多くのツールを1つにまとめたく、サーバーを管理できる人に向いています。
+- Ollamaは言語モデルを実行するソフトです。Odysseusはチャット、エージェント、調査、生産性ツールを備えたワークスペースで、Ollamaなどのバックエンドに接続します。両者は併用する関係です。
+- Docker版のOdysseusをOllamaに接続するには?
+- 設定で`http://host.docker.internal:11434/v1`をエンドポイントとして追加します。セットアップガイドによると、ホスト側のOllamaはループバック以外でも待ち受ける必要があり、たとえば`OLLAMA_HOST=0.0.0.0:11434 ollama serve`を使います。このポートは信頼できないネットワークに開けないでください。
+- 固定の最低要件はありません。セットアップガイドによるとアプリ自体は軽量で、重いのはローカルモデルの提供です。これはモデル、GPU、VRAMに左右されます。小型機ではAPIやリモートのモデルサーバーを使えます。8GBのノートPC向けGPUでは、llama.cppでGGUF Q4モデルから始めることを勧めています。
+- 強力なソフトなので注意が必要です。2026年12月7日に5件の[セキュリティアドバイザリ](https://github.com/odysseus-dev/odysseus/security/advisories)が公開されました。最新版を使い、認証は有効のままにし、インターネットに直接公開しないでください。
+- Odysseusのmainブランチをインストールするには?
+- `git clone --branch main https://github.com/odysseus-dev/odysseus.git`でクローンし、ディレクトリに移動して`.env`を作成し、`docker compose up -d --build`を実行します。READMEは`main`を、より厳選されたブランチとしています。
+- https://github.com/odysseus-dev/odysseus/security/advisories
+- https://github.com/odysseus-dev/odysseus/blob/dev/docs/container-startup.md
+- devブランチの初期管理者パスワード、ボリューム、ヘルスチェック。
+- https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md
+- https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/
+- Android Authority:Odysseus体験記
+- 根据 GitHub API，GitHub star 超过 ${ST.zh('odysseus', 'bare')}，最后一次代码推送在 2026年12月11日
+- 部署：自托管，推荐使用 Docker（`docker compose`），也可在 Linux、macOS 和 Windows 上原生安装；没有官方云端/SaaS 版本
+- **邮件限制** — 账户使用 IMAP/SMTP；安装指南称 Outlook 和 Microsoft 365 通常要求 OAuth，因此普通的 Microsoft 邮箱密码无法使用
+- **Odysseus 通过 Docker 安装**，使用其官方 [GitHub README](https://github.com/odysseus-dev/odysseus) 中发布的命令。没有可下载的桌面或移动安装程序（仓库没有发布 release），因此每个部署都是你自己运行的自托管实例；也可改用下文介绍的 Linux、macOS 和 Windows 原生安装。
+- 执行`cp .env.example .env`，然后编辑`.env`以添加模型/API连接，并在首次启动前设置 `ODYSSEUS_ADMIN_PASSWORD`
+- 使用所设密码以 `admin` 登录；未设置密码时，请看常见问题中的首次登录说明
+- 在 Mac、Windows 或 Linux 上通过 Docker 或原生安装自托管——没有官方云端版本。
+- star 超过 ${ST.zh('odysseus', 'bare')}，最后一次代码推送在 2026年12月11日（来自 [GitHub API](https://api.github.com/repos/odysseus-dev/odysseus)）。
+- **Odysseus 会从 `ghcr.io/odysseus-dev/odysseus` 拉取官方多架构镜像，只有拉取失败时才在本地构建；生产环境中，README 建议固定不可变的 `X.Y.Z-<sha>` 标签，而不是 `:latest`。**像快速开始那样加上 `--build`，则会从你本地的代码构建。
+- 分支：`dev` 是默认分支，最新改动最先进入；README 把更经过整理的分支指向 `main`如需经过筛选的分支，用 `git clone --branch main https://github.com/odysseus-dev/odysseus.git` 克隆。
+- **Odysseus 可以访问 Shell、文件和邮件，请把它当作管理控制台对待，不要直接暴露在公网上。** 项目于 2026年12月7日发布了五条安全公告，旧版安装应当更新。
+- 2026年12月7日的公告：三条为高危，两条为中危。涉及已登录的非管理员用户可通过计划任务远程执行代码（CVE-2026-86011）、研究报告中的存储型跨站脚本、会话 Cookie 缺少 `Secure` 属性、对不可信网页内容的隔离标记薄弱，以及硬件相关接口缺少管理员校验（[公告列表](https://github.com/odysseus-dev/odysseus/security/advisories)）
+- 应对办法：公告称修复已包含在 `dev` 和 `main` 中；请更新本地代码或固定镜像，然后重建容器。除非有意使用明文 HTTP，否则删除遗留的 `SECURE_COOKIES=false`
+- 角色：默认情况下，非管理员用户没有 Shell、Python、文件、邮件或 MCP 工具；已登录的管理员可以使用全部工具（[威胁模型](https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md)）
+- 审批关卡：默认开启。一旦不可信内容进入某次运行，执行代码或修改状态前会要求确认；威胁模型提醒不要关闭
+- 数据去向：使用本地模型时，提示词发给你自己机器或服务器上的模型；使用 API 提供商时发给该提供商，网页搜索和研究会连接搜索服务与网站。应用数据保存在 `data/` 中，请做好备份，不要提交到 Git
+- PromptQuorum 未测试这些修复，也未安装 Odysseus。以上是项目文档的摘要，并非安全审计。
+- 原生 Linux 与 macOS：指南列出了 Python 3.11.5+、`python setup.py`，以及在 7000 端口启动 `uvicorn`；Cookbook 在后台提供模型服务还需要 `tmux`
+- 原生 Windows：运行 `powershell -ExecutionPolicy Bypass -File .\\launch-windows.ps1` 即可完成设置并启动服务器；用 vLLM 或 SGLang 在本地提供模型需要 Linux 或 WSL2，安装指南认为最简单的本地方式是 Ollama
+- **[Open WebUI](https://openwebui.com)** — 面向 Ollama 和 OpenAI 兼容 API 的自托管聊天界面；如果主要需求是与模型聊天，可以考虑，另见[包含 Open WebUI 的 RAG 对比](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)。
+- Odysseus 不是一键安装的应用。它是自托管软件，推荐以 Docker 部署：你需要克隆仓库、配置 `.env` 文件、自行运行 `docker compose up -d --build`，然后在浏览器中访问 `http://localhost:7011`。该仓库没有发布 release 或预编译二进制文件。
+- 克隆仓库（`git clone https://github.com/odysseus-dev/odysseus.git`），复制示例环境文件（`cp .env.example .env`），然后运行 `docker compose up -d --build`。之后即可通过 `http://localhost:7011` 访问工作空间。请在首次启动前于 `.env` 中设置 `ODYSSEUS_ADMIN_PASSWORD`。
+- 用户名为 `admin`，除非设置了 `ODYSSEUS_ADMIN_USER`。在默认的 `dev` 分支上，请在首次启动前于 `.env` 中设置 `ODYSSEUS_ADMIN_PASSWORD`；否则一次性密码会写入 `data/.initial_admin_password`，而不是日志（[容器启动指南](https://github.com/odysseus-dev/odysseus/blob/dev/docs/container-startup.md)）。在 `main` 分支上，README 说明临时密码会显示在 `docker compose logs odysseus` 中
+- PromptQuorum 未测试 Odysseus。在 [Android Authority 的上手报道](https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/)中，作者表示打算继续把它当作主要的 AI 工作空间，但也提到不支持 Google 日历，而且他没能让邮件摘要功能起作用。适合想在一个应用里集中多种工具、并且能自己维护服务器的人。
+- Ollama 负责运行语言模型。Odysseus 是集聊天、代理、研究和效率工具于一体的工作空间，可连接 Ollama 或其他后端，两者是配合关系。
+- Docker 中的 Odysseus 如何连接 Ollama？
+- 在设置中把 `http://host.docker.internal:11434/v1` 添加为端点。安装指南指出，宿主机上的 Ollama 必须监听回环地址以外的接口，例如使用 `OLLAMA_HOST=0.0.0.0:11434 ollama serve`。请不要让不可信网络访问该端口。
+- 没有固定的最低要求。安装指南称应用本身很轻量，吃资源的是本地模型服务，取决于模型、GPU 和显存。小型主机可以使用 API 或远程模型服务器。对于 8 GB 笔记本显卡，建议先用 llama.cpp 运行 GGUF Q4 模型。
+- 它功能强大，需要谨慎使用。2026年12月7日发布了五条[安全公告](https://github.com/odysseus-dev/odysseus/security/advisories)：请使用最新版本，保持身份验证开启，不要直接暴露在公网上。
+- 用 `git clone --branch main https://github.com/odysseus-dev/odysseus.git` 克隆，进入目录，创建 `.env`，然后运行 `docker compose up -d --build`。README 称 `main` 是经过更多筛选的分支。
+- https://github.com/odysseus-dev/odysseus/security/advisories
+- https://github.com/odysseus-dev/odysseus/blob/dev/docs/container-startup.md
+- https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md
+- https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/
+- Android Authority：Odysseus 上手体验
+- هل Odysseus آمن؟ تنبيهات وقيود
+- أكثر من ${ST.ar('odysseus', 'bare')} نجمة على GitHub؛ وكانت آخر دفعة شيفرة في 11 ديسمبر 2026، بحسب واجهة GitHub البرمجية
+- النشر: استضافة ذاتية، وDocker (`docker compose`) هو المسار الموصى به مع تثبيت أصلي على Linux وmacOS وWindows؛ ولا توجد فئة سحابية/SaaS رسمية
+- **قيود البريد** — تستخدم الحسابات IMAP/SMTP؛ ويذكر دليل الإعداد أن Outlook وMicrosoft 365 يشترطان عادةً OAuth، فلا تعمل كلمات مرور Microsoft العادية
+- **يُثبَّت Odysseus عبر Docker**، باستخدام الأوامر المنشورة في [README على GitHub](https://github.com/odysseus-dev/odysseus) الخاص به. لا يوجد مثبّت لسطح المكتب أو للجوال يمكن تنزيله (المستودع لا ينشر إصدارات)، لذا فكل نشر هو نسخة ذاتية الاستضافة تشغّلها بنفسك؛ والبديل هو التثبيت الأصلي على Linux وma
+- نفّذ `cp .env.example .env`، ثم عدّل `.env` لإضافة اتصالات النماذج/واجهة برمجة التطبيقات، ثم اضبط `ODYSSEUS_ADMIN_PASSWORD` قبل التشغيل الأول
+- سجّل الدخول باسم `admin` بكلمة المرور التي ضبطتها؛ وإن لم تضبطها فراجع إجابة تسجيل الدخول الأول في الأسئلة الشائعة
+- استضافة ذاتية عبر Docker أو تثبيت أصلي على Mac أو Windows أو Linux — دون فئة سحابية رسمية.
+- أكثر من ${ST.ar('odysseus', 'bare')} نجمة، وآخر دفعة شيفرة في 11 ديسمبر 2026، بحسب [GitHub API](https://api.github.com/repos/odysseus-dev/odysseus).
+- **يسحب Odysseus صورة رسمية متعددة المعماريات من `ghcr.io/odysseus-dev/odysseus` ولا يبني محليًا إلا إذا فشل السحب؛ وفي الإنتاج يوصي README بتثبيت وسم ثابت `X.Y.Z-<sha>` بدلًا من `:latest`.** أما إضافة `--build`، كما في البدء السريع، فتبني من نسختك المحلية.
+- الفروع: `dev` هو الفرع الافتراضي ويتلقى أحدث التغييرات أولًا؛ ويشير README إلى `main` للفرع الأكثر تنظيمًا للفرع الأكثر انتقاءً استنسخ بالأمر `git clone --branch main https://github.com/odysseus-dev/odysseus.git`.
+- هل Odysseus آمن؟ تنبيهات الأمان والقيود
+- **يملك Odysseus وصولًا إلى سطر الأوامر والملفات والبريد، فتعامل معه كلوحة إدارة ولا تعرّضه للإنترنت العام.** نشر المشروع خمسة تنبيهات أمنية في 7 ديسمبر 2026؛ فحدّث أي تثبيت أقدم.
+- تنبيهات 7 ديسمبر 2026: ثلاثة بدرجة عالية واثنان بدرجة متوسطة. تشمل تنفيذ شيفرة عن بُعد من مستخدمين مسجلين من غير المسؤولين عبر المهام المجدولة (CVE-2026-86011)، وثغرة XSS مخزنة في تقارير البحث، وغياب خاصية `Secure` عن ملفات تعريف ارتباط الجلسة، وضعف عزل محتوى الويب غير الموثوق، وغياب فحص صلاحية المس
+- ما العمل: تذكر التنبيهات أن الإصلاحات موجودة في `dev` و`main`؛ فحدّث نسختك أو الصورة المثبتة ثم أعد إنشاء الحاويات. واحذف أي `SECURE_COOKIES=false` قديم ما لم تكن تقصد استخدام HTTP غير المشفر
+- الأدوار: افتراضيًا لا يحصل غير المسؤولين على أدوات سطر الأوامر أو Python أو الملفات أو البريد أو MCP؛ ويستطيع المسؤول المسجل استخدامها كلها ([نموذج التهديدات](https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md))
+- بوابة الموافقة: مفعّلة افتراضيًا، وتطلب الإذن قبل تنفيذ الشيفرة أو تغيير الحالة بعد دخول محتوى غير موثوق إلى عملية التشغيل؛ ويحذّر نموذج التهديدات من إيقافها
+- إلى أين تذهب البيانات: مع نموذج محلي تذهب المطالبات إلى النموذج على جهازك أو خادمك؛ ومع مزوّد API تذهب إليه، ويتصل البحث على الويب بخدمات البحث والمواقع. تُحفظ بيانات التطبيق في `data/`؛ فانسخها احتياطيًا وأبقِها خارج Git
+- لم تختبر PromptQuorum هذه الإصلاحات ولم تثبّت Odysseus. هذا ملخص لوثائق المشروع وليس تدقيقًا أمنيًا.
+- Linux وmacOS الأصليان: يذكر الدليل Python 3.11.5+ والأمر `python setup.py` وتشغيل `uvicorn` على المنفذ 7000؛ ويحتاج Cookbook أيضًا إلى `tmux` لخدمة النماذج في الخلفية
+- Windows أصلي: يقوم `powershell -ExecutionPolicy Bypass -File .\\launch-windows.ps1` بإعداد الخادم وتشغيله؛ وتقديم النماذج محليًا عبر vLLM أو SGLang يحتاج Linux أو WSL2، ويذكر الدليل أن Ollama أسهل خيار محلي
+- **[Open WebUI](https://openwebui.com)** — واجهة دردشة ذاتية الاستضافة لـ Ollama والواجهات المتوافقة مع OpenAI؛ فكّر فيها إن كانت الدردشة مع نماذجك هي المهمة الأساسية، وراجع [مقارنة RAG التي تشمل Open WebUI](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag).
+- Odysseus ليست تطبيقًا يُثبَّت بنقرة واحدة. إنها برنامج ذاتي الاستضافة، وDocker هو المسار الموصى به: تستنسخ المستودع وتضبط ملف `.env` وتشغّل `docker compose up -d --build` بنفسك، ثم تفتحها في المتصفح على `http://localhost:7011`. لا ينشر المستودع إصدارات (releases) ولا ملفات تنفيذية مبنية مسبقًا.
+- استنسخ المستودع (`git clone https://github.com/odysseus-dev/odysseus.git`)، وانسخ ملف البيئة النموذجي (`cp .env.example .env`)، ثم شغّل `docker compose up -d --build`. بعدها تصبح مساحة العمل متاحة على `http://localhost:7011`. اضبط `ODYSSEUS_ADMIN_PASSWORD` في `.env` قبل التشغيل الأول.
+- اسم المستخدم هو `admin` ما لم يُضبط `ODYSSEUS_ADMIN_USER`. في الفرع الافتراضي `dev` اضبط `ODYSSEUS_ADMIN_PASSWORD` في `.env` قبل التشغيل الأول؛ وإلا تُكتب كلمة مرور لمرة واحدة في `data/.initial_admin_password` لا في السجلات ([دليل تشغيل الحاوية](https://github.com/odysseus-dev/odysseus/blob/dev/docs
+- لم تختبر PromptQuorum أداة Odysseus. في [تجربة عملية لموقع Android Authority](https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/) قال الكاتب إنه ينوي الاستمرار في استخدامها مساحة عمله الرئيسية للذكاء الاصطناعي، لكنه ذكر أيضًا أن Google Calendar غير مدعوم وأنه لم يتمكن من تشغيل 
+- ما الفرق بين Odysseus وOllama؟
+- يشغّل Ollama النماذج اللغوية. أما Odysseus فمساحة عمل تضم الدردشة والوكلاء والبحث وأدوات الإنتاجية وتتصل بـ Ollama أو غيره، فهما متكاملان.
+- كيف أربط Odysseus داخل Docker بـ Ollama؟
+- أضف `http://host.docker.internal:11434/v1` كنقطة اتصال في الإعدادات. وبحسب دليل الإعداد يجب أن يستمع Ollama على الجهاز المضيف خارج واجهة الاسترجاع، مثلًا بالأمر `OLLAMA_HOST=0.0.0.0:11434 ollama serve`. وأبقِ هذا المنفذ بعيدًا عن الشبكات غير الموثوقة.
+- ما العتاد الذي يحتاجه Odysseus؟
+- لا يوجد حد أدنى ثابت. يصف دليل الإعداد التطبيق نفسه بأنه خفيف؛ والثقيل هو تقديم النماذج المحلية بحسب النموذج ووحدة GPU والذاكرة VRAM. يمكن للأجهزة الصغيرة استخدام API أو خادم نماذج بعيد. ولبطاقات الحواسيب المحمولة بسعة 8 GB يقترح البدء بنماذج GGUF Q4 على llama.cpp.
+- إنه برنامج قوي يحتاج إلى حذر. نُشرت خمسة [تنبيهات أمنية](https://github.com/odysseus-dev/odysseus/security/advisories) في 7 ديسمبر 2026: استخدم نسخة حديثة، وأبقِ المصادقة مفعّلة، ولا تعرّضه للإنترنت مباشرة.
+- كيف أثبّت فرع main من Odysseus؟
+- استنسخ بالأمر `git clone --branch main https://github.com/odysseus-dev/odysseus.git`، وادخل المجلد، وأنشئ `.env`، ثم شغّل `docker compose up -d --build`. ويصف ملف README الفرع `main` بأنه الأكثر انتقاءً.
+- https://github.com/odysseus-dev/odysseus/security/advisories
+- تنبيهات مع درجة الخطورة والشيفرة المتأثرة والإصلاحات.
+- https://github.com/odysseus-dev/odysseus/blob/dev/docs/container-startup.md
+- كلمة مرور المسؤول الأولى ووحدات التخزين وفحوص الصحة في فرع dev.
+- https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md
+- حدود الثقة والأدوار وبوابة الموافقة على الأدوات.
+- https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/
+- Android Authority: تجربة Odysseus
+- تقرير مستخدم مستقل يشمل القيود التي واجهها.
+- GitHub API 기준 GitHub 스타 ${ST.ko('odysseus', 'bare')}개 이상이며, 마지막 코드 푸시는 2026년 12월 11일
+- 배포: 자체 호스팅. 권장 방식은 Docker(`docker compose`)이며 Linux, macOS, Windows 네이티브 설치도 가능합니다. 공식 클라우드/SaaS 요금제는 없습니다
+- **이메일 제한** — 계정은 IMAP/SMTP를 사용합니다. 설정 가이드에 따르면 Outlook과 Microsoft 365는 대개 OAuth가 필요하므로 일반 Microsoft 메일 비밀번호로는 연결되지 않습니다
+- **Odysseus는 Docker로 설치합니다.** 공식 [GitHub README](https://github.com/odysseus-dev/odysseus)에 게시된 명령을 따릅니다. 내려받을 수 있는 데스크톱·모바일 설치 프로그램은 없으며(저장소가 릴리스를 배포하지 않습니다), 모든 배포는 직접 실행하는 자체 호스팅 인스턴스입니다. 대안으로 아래에 설명한 Linux, macOS, Windows 네이티브 설치가 있습니다.
+- `cp .env.example .env` 실행 후 `.env`를 편집해 모델/API 연결 추가 후, 첫 부팅 전에 `ODYSSEUS_ADMIN_PASSWORD` 설정
+- 설정한 비밀번호로 `admin` 로그인. 설정하지 않았다면 FAQ의 첫 로그인 답변 참고
+- Mac, Windows, Linux에서 Docker 또는 네이티브 설치로 자체 호스팅 — 공식 클라우드 버전은 없음.
+- 스타 ${ST.ko('odysseus', 'bare')}개 이상, 마지막 코드 푸시는 2026년 12월 11일 ([GitHub API](https://api.github.com/repos/odysseus-dev/odysseus) 기준).
+- **Odysseus는 `ghcr.io/odysseus-dev/odysseus`의 공식 멀티 아키텍처 이미지를 가져오고, 가져오기에 실패할 때만 로컬에서 빌드합니다. 운영 환경에서는 README가 `:latest` 대신 변경되지 않는 `X.Y.Z-<sha>` 태그를 고정하라고 안내합니다.** 빠른 시작처럼 `--build`를 붙이면 로컬 체크아웃에서 빌드합니다.
+- 브랜치: `dev`가 기본 브랜치이며 최신 변경이 가장 먼저 반영됩니다. README는 더 다듬어진 브랜치로 `main`을 안내합니다 선별된 브랜치는 `git clone --branch main https://github.com/odysseus-dev/odysseus.git`로 클론합니다.
+- Odysseus는 안전한가요? 보안 권고와 제한
+- **Odysseus는 셸, 파일, 이메일에 접근하므로 관리자 콘솔처럼 다루고 공용 인터넷에 노출하지 않아야 합니다.** 프로젝트는 2026년 12월 7일 보안 권고 5건을 공개했습니다. 이전 설치본은 업데이트하시기 바랍니다.
+- 2026년 12월 7일 권고: 높음 3건, 중간 2건. 관리자가 아닌 로그인 사용자가 예약 작업을 통해 원격 코드를 실행할 수 있는 문제(CVE-2026-86011), 리서치 보고서의 저장형 XSS, 세션 쿠키의 `Secure` 속성 누락, 신뢰할 수 없는 웹 콘텐츠 구분 처리의 취약점, 하드웨어 관련 경로의 관리자 확인 누락을 다룹니다([권고 목록](https://github.com/odysseus-dev/odysseus/security/advisories))
+- 대응: 권고에 따르면 수정 사항은 `dev`와 `main` 모두에 포함되어 있습니다. 체크아웃이나 고정 이미지를 업데이트한 뒤 컨테이너를 다시 만드세요. 의도적으로 평문 HTTP를 쓰는 경우가 아니라면 남아 있는 `SECURE_COOKIES=false`를 삭제합니다
+- 권한: 기본적으로 관리자가 아닌 사용자는 셸, Python, 파일, 이메일, MCP 도구를 쓸 수 없고, 로그인한 관리자는 모두 사용할 수 있습니다([위협 모델](https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md))
+- 승인 게이트: 기본으로 켜져 있으며, 신뢰할 수 없는 콘텐츠가 실행에 들어온 뒤에는 코드 실행이나 상태 변경 전에 확인을 요청합니다. 위협 모델은 이를 끄지 말라고 경고합니다
+- 데이터 경로: 로컬 모델을 쓰면 프롬프트는 자신의 컴퓨터나 서버의 모델로 전달됩니다. API 제공업체를 쓰면 해당 업체로 전송되고, 웹 검색과 리서치는 검색 서비스와 웹사이트에 접속합니다. 앱 데이터는 `data/`에 저장되므로 백업하고 Git에는 넣지 마세요
+- PromptQuorum은 이 수정 사항을 테스트하지 않았고 Odysseus를 설치하지 않았습니다. 프로젝트 문서를 요약한 것이며 보안 감사가 아닙니다.
+- 네이티브 Linux와 macOS: 가이드에는 Python 3.11.5+, `python setup.py`, 포트 7000에서의 `uvicorn` 실행이 나와 있습니다. Cookbook이 백그라운드로 모델을 서빙하려면 `tmux`도 필요합니다
+- 네이티브 Windows: `powershell -ExecutionPolicy Bypass -File .\\launch-windows.ps1`로 설정과 서버 실행을 할 수 있습니다. vLLM이나 SGLang으로 로컬 서빙을 하려면 Linux 또는 WSL2가 필요하며, 설정 가이드는 가장 쉬운 로컬 방식으로 Ollama를 안내합니다
+- **[Open WebUI](https://openwebui.com)** — Ollama와 OpenAI 호환 API용 자체 호스팅 채팅 인터페이스. 모델과의 대화가 주된 용도라면 고려할 만하며 [Open WebUI가 포함된 RAG 비교](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag)도 참고하세요.
+- Odysseus는 원클릭 설치 프로그램이 아닙니다. Docker를 권장하는 자체 호스팅 소프트웨어로, 저장소를 클론하고 `.env` 파일을 설정한 뒤 직접 `docker compose up -d --build`를 실행하고 브라우저에서 `http://localhost:7011`로 접속합니다. 이 저장소는 릴리스나 사전 빌드된 바이너리를 배포하지 않습니다.
+- 저장소를 클론하고(`git clone https://github.com/odysseus-dev/odysseus.git`), 예시 환경 파일을 복사한(`cp .env.example .env`) 뒤 `docker compose up -d --build`를 실행합니다. 이후 워크스페이스는 `http://localhost:7011`에서 사용할 수 있습니다. 첫 부팅 전에 `.env`에 `ODYSSEUS_ADMIN_PASSWORD`를 설정하시기 바랍니다.
+- `ODYSSEUS_ADMIN_USER`를 지정하지 않으면 사용자 이름은 `admin`입니다. 기본 `dev` 브랜치에서는 첫 부팅 전에 `.env`에 `ODYSSEUS_ADMIN_PASSWORD`를 설정합니다. 설정하지 않으면 일회용 비밀번호가 로그가 아니라 `data/.initial_admin_password`에 기록됩니다([컨테이너 시작 가이드](https://github.com/odysseus-dev/odysseus/blob/dev/docs/container-startup.md)). `main`에서는 README에 따르면 임시
+- PromptQuorum은 Odysseus를 테스트하지 않았습니다. [Android Authority의 사용기](https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/)에서 작성자는 이를 주력 AI 워크스페이스로 계속 쓰겠다고 밝혔지만, Google 캘린더는 지원되지 않았고 이메일 요약은 작동시키지 못했다고도 적었습니다. 여러 도구를 한 앱에 모으고 싶고 서버를 관리할 수 있는 분께 맞습니다.
+- Odysseus와 Ollama의 차이는 무엇인가요?
+- Ollama는 언어 모델을 실행합니다. Odysseus는 채팅, 에이전트, 리서치, 생산성 도구를 갖춘 워크스페이스로 Ollama 같은 백엔드에 연결하므로 함께 쓰는 관계입니다.
+- Docker의 Odysseus를 Ollama에 연결하려면 어떻게 하나요?
+- 설정에서 `http://host.docker.internal:11434/v1`를 엔드포인트로 추가합니다. 설정 가이드에 따르면 호스트의 Ollama가 루프백 밖에서도 수신해야 하며, 예를 들어 `OLLAMA_HOST=0.0.0.0:11434 ollama serve`를 사용합니다. 이 포트는 신뢰할 수 없는 네트워크에 열지 마세요.
+- Odysseus에는 어떤 하드웨어가 필요한가요?
+- 고정된 최소 사양은 없습니다. 설정 가이드는 앱 자체는 가볍고, 무거운 부분은 로컬 모델 서빙이며 모델, GPU, VRAM에 따라 달라진다고 설명합니다. 작은 장비는 API나 원격 모델 서버를 쓸 수 있습니다. 8GB 노트북 GPU라면 llama.cpp에서 GGUF Q4 모델로 시작하도록 권합니다.
+- 강력한 소프트웨어이므로 주의가 필요합니다. 2026년 12월 7일 [보안 권고](https://github.com/odysseus-dev/odysseus/security/advisories) 5건이 공개되었으니 최신 버전을 쓰고, 인증을 켠 상태로 두며, 인터넷에 직접 노출하지 마세요.
+- Odysseus의 main 브랜치는 어떻게 설치하나요?
+- `git clone --branch main https://github.com/odysseus-dev/odysseus.git`로 클론하고 디렉터리로 이동해 `.env`를 만든 뒤 `docker compose up -d --build`를 실행합니다. README는 `main`을 더 선별된 브랜치로 설명합니다.
+- https://github.com/odysseus-dev/odysseus/security/advisories
+- https://github.com/odysseus-dev/odysseus/blob/dev/docs/container-startup.md
+- dev 브랜치의 첫 관리자 비밀번호, 볼륨, 상태 점검.
+- https://github.com/odysseus-dev/odysseus/blob/dev/THREAT_MODEL.md
+- https://www.androidauthority.com/pewdiepie-odysseus-ai-hands-on-3682909/
+- Android Authority: Odysseus 사용기
