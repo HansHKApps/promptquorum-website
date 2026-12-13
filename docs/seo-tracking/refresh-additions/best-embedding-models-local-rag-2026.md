@@ -1,0 +1,444 @@
+
+## 2026-12-13 (vs origin/main)
+- google/embeddinggemma-300m
+- jina-embeddings-v5-text-small
+- lightweight text embedding model local
+- jina-embeddings-v3 is the strongest all-rounder — 92% retrieval@10 across 4 document types, native multilingual support, and Matryoshka dimension truncation that lets you cut vector size from 1,024 to 512 or 256 dims without re-embedding. Use bge-large-en-v1.5 if your corpus is English-only and accu
+- Running these through Ollama? `ollama pull` covers 4 of the 6 models here plus the Chinese/CJK picks: nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-embed2`), BAAI/bge-m
+- Need a permissive licence (MIT or Apache-2.0) for a commercial product
+- Built on the bge-m3 RetroMAE base (Snowflake model card)
+- **For Chinese-heavy corpora, the six general-purpose models in the main benchmark are not the strongest option.** In this test, nomic-embed-text-v2 led the general-purpose group on Chinese/Japanese content (84% EN query → JA/ZH doc, see Multilingual Quality above), and purpose-built or larger altern
+- C-MTEB retrieval 70.46 (BAAI)
+- C-MTEB retrieval 77.03 (Qwen)
+- No C-MTEB score on model card
+- If Chinese is the dominant or majority language in your corpus, do not default to the six models in the main benchmark. BAAI/bge-large-zh-v1.5 (Chinese-only, MIT) and Qwen3-Embedding-4B (mixed Chinese/English, Apache-2.0, Matryoshka down to 32 dims) publish C-MTEB Chinese retrieval scores. PromptQuo
+- Voyage AI code model (not in this local test); voyage-code-4 is newer
+- We did not benchmark a dedicated code embedder locally in this round — voyage-code-3 is API-only, so it cannot be run fully local, and the open-weight BAAI/bge-code-v1 (Apache-2.0) was outside the scope of this run. Among the models actually tested, jina-embeddings-v3 is the best code-retrieval pick
+- Query and Document Prefixes: Check the Model Card
+- **Some embedding models expect a short instruction in front of each text, and leaving it out can cost retrieval quality.** nomic-embed-text-v2 requires `search_query: ` before queries and `search_document: ` before documents. Qwen3-Embedding recommends a task instruction for queries (its model card 
+- ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'
+- Lightweight Local Text Embedding Models (Not Benchmarked Here)
+- **For a laptop or a small server, start with a small local text embedding model and move up only if retrieval falls short.** PromptQuorum has not tested the four models below. The specifications come from their model cards and the download sizes from the Ollama library.
+- jina-embeddings-v5-text-small
+- all-MiniLM-L6-v2 is the smallest option but cuts long chunks. EmbeddingGemma (about 300M parameters, 100+ languages) and Qwen3-Embedding-0.6B (100+ languages) are the two multilingual candidates to try first on limited hardware. jina-embeddings-v5-text-small is the newer Jina generation; its licence
+- **bge-large-en-v1.5 (BAAI)** — 335M params, 1,024 dims, 24 layers. Trained primarily on English with retrieval-focused contrastive pairs. License: MIT. Strengths: top-of-pack on English legal and research text, mature ecosystem (widely supported), well-documented behaviour under fine-tuning. Weaknes
+- **gte-large (Alibaba)** — 335M params, 1,024 dims. Trained on web pairs with a focus on general-purpose semantic search. License: MIT. Strengths: permissive license, strong English performance, broad framework support (Sentence Transformers, LangChain, LlamaIndex). Weaknesses: English-focused (separ
+- **snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M params, 1,024 dims, supports up to 8,192-token chunks natively. License: Apache-2.0. Strengths: long-context capability (several models here cap at 512 tokens), 70+ language tags on its model card, strong on enterprise-style documents. Weaknesses:
+- **Qwen3-Embedding-4B / -8B (Alibaba)** — not in the main 6-model benchmark above, but included here for Chinese/CJK and mixed-language corpora (see Chinese and CJK RAG section). 2,560 dims with Matryoshka truncation down to 32 dims. License: Apache-2.0. Strengths: highest published C-MTEB retrieval 
+- Always re-check the licence when you integrate. As listed on Hugging Face: gte-large, bge-large-en-v1.5 and bge-m3 are MIT; nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0 and Qwen3-Embedding are Apache-2.0; the jina-embeddings-v3 open weights are CC BY-NC 4.0.
+- Cloud API; data leaves your machine
+- **2. Is the corpus English-only?** → No: continue. Yes: bge-large-en-v1.5 if accuracy matters most, gte-large or mxbai-embed-large-v1 if you want a permissive licence (MIT for gte-large, Apache-2.0 for mxbai).
+- **Mistake 1: Keeping the platform default without checking it.** AnythingLLM\'s built-in embedder and Open WebUI\'s default are both all-MiniLM-L6-v2, which truncates input beyond 256 word pieces by default. PrivateGPT\'s current settings file leaves the embedding model for you to configure. PromptQ
+- Up to ~1,024 dimensions, yes. Beyond that, no. In the benchmark, 768-dim nomic-embed-text-v2 (88% retrieval@10) trailed 1,024-dim jina-embeddings-v3 (92%) by 4 points overall. Going to 1,536 or 3,072 dims (some commercial APIs) usually adds little for typical local RAG. Dimensions cost storage linea
+- None of the six models in the main benchmark were trained with Chinese as a primary target — the closest, nomic-embed-text-v2, reaches only 84% on English-query-to-Chinese-document retrieval. For Chinese-majority or Chinese-only corpora, use BAAI/bge-large-zh-v1.5 (Chinese-only, MIT licence, C-MTEB 
+- For most local RAG use cases, yes. At its January 2024 launch, OpenAI gave text-embedding-3-large a 64.6 MTEB average; compare that with the current MTEB leaderboard, because newer open-weight models are listed there. jina-embeddings-v3 came within 2 points on the test corpus. The OpenAI route sends
+- Yes, for most of them. `ollama pull` covers nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (tag `snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`), and Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) directly from Olla
+- Which lightweight embedding model should I run on a laptop without a GPU?
+- In the PromptQuorum benchmark, nomic-embed-text-v2 was the fastest on CPU (580 chunks/sec). If memory is tighter, all-MiniLM-L6-v2 (46 MB in Ollama), Qwen3-Embedding-0.6B (639 MB) and EmbeddingGemma (622 MB) are smaller candidates that PromptQuorum has not tested. See [the lightweight model table](#
+- Do local embedding models need query prefixes?
+- Some do. nomic-embed-text-v2 requires `search_query: ` and `search_document: `. Qwen3-Embedding recommends a task instruction on queries, and bge-large-en-v1.5 lists an optional one. Use the same convention when indexing and searching, and follow the model card.
+- Which local embedding model should I use for Japanese documents?
+- In this benchmark, the cross-lingual set combining Japanese and Chinese scored highest with nomic-embed-text-v2 (90%), then jina-embeddings-v3 (84%). There is no Japanese-only figure. BAAI/bge-m3, Qwen3-Embedding and EmbeddingGemma list 100+ languages; PromptQuorum has not tested them on Japanese. M
+- Are these embedding models free for commercial use?
+- Models listed as MIT (gte-large, bge-large-en-v1.5, bge-m3) or Apache-2.0 (nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding) allow commercial use under those licence terms. The jina-embeddings-v3 open weights are CC BY-NC 4.0, which excludes commercial use wi
+- model card: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1
+- model card: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)
+- model card: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)
+- model card: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/
+- Ollama library (download sizes): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)
+- default embedding setting: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/b
+- [OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (price per 1M tokens), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)
+- jina-embeddings-v3 es el mejor generalista — 92% retrieval@10 en 4 tipos de documentos, soporte multilingüe nativo y truncamiento de dimensiones Matryoshka que permite reducir el tamaño del vector de 1.024 a 512 o 256 dimensiones sin re-embedder. Usa bge-large-en-v1.5 si tu corpus es solo en inglés 
+- ¿Vas a ejecutar estos modelos con Ollama? `ollama pull` cubre 4 de los 6 modelos aquí más las opciones para chino/CJK: nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-emb
+- Necesitas licencia permisiva (MIT o Apache-2.0) para un producto comercial
+- Basado en la base RetroMAE de bge-m3 (ficha de Snowflake)
+- **Para corpus con mucho contenido en chino, los seis modelos de propósito general del benchmark principal no son la mejor opción.** En esta prueba, nomic-embed-text-v2 lideró el grupo de propósito general en contenido chino/japonés (84% consulta EN → documento JA/ZH, ver Calidad multilingüe más arri
+- C-MTEB recuperación 70,46 (BAAI)
+- C-MTEB recuperación 77,03 (Qwen)
+- Sin puntuación C-MTEB en la ficha
+- Si el chino es el idioma dominante o mayoritario en tu corpus, no uses por defecto los seis modelos del benchmark principal. BAAI/bge-large-zh-v1.5 (solo chino, MIT) y Qwen3-Embedding-4B (chino/inglés mixto, Apache-2.0, Matryoshka hasta 32 dimensiones) publican puntuaciones de recuperación C-MTEB. P
+- Modelo de código de Voyage AI (no probado aquí); voyage-code-4 es más nuevo
+- No hicimos benchmark local de un embedder de código dedicado en esta ronda — voyage-code-3 es solo API, por lo que no se puede ejecutar totalmente en local, y el BAAI/bge-code-v1 de pesos abiertos (Apache-2.0) quedó fuera del alcance de esta ejecución. Entre los modelos realmente probados, jina-embe
+- Prefijos de consulta y documento: revisa la ficha del modelo
+- **Algunos modelos de embedding esperan una breve instrucción delante de cada texto, y omitirla puede empeorar la recuperación.** nomic-embed-text-v2 exige `search_query: ` antes de las consultas y `search_document: ` antes de los documentos. Qwen3-Embedding recomienda una instrucción de tarea en las
+- ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'
+- Modelos ligeros de embedding de texto local (no evaluados aquí)
+- **Para un portátil o un servidor pequeño, empieza con un modelo de embedding de texto local y pequeño, y sube de tamaño solo si la recuperación no basta.** PromptQuorum no ha probado los cuatro modelos siguientes. Las especificaciones salen de sus fichas y los tamaños de descarga de la biblioteca de
+- jina-embeddings-v5-text-small
+- all-MiniLM-L6-v2 es la opción más pequeña, pero recorta los fragmentos largos. EmbeddingGemma (unos 300M de parámetros, 100+ idiomas) y Qwen3-Embedding-0.6B (100+ idiomas) son los dos candidatos multilingües para probar primero con hardware limitado. jina-embeddings-v5-text-small es la generación má
+- **bge-large-en-v1.5 (BAAI)** — 335M parámetros, 1.024 dimensiones, 24 capas. Entrenado principalmente en inglés con pares contrastivos enfocados en recuperación. Licencia: MIT. Fortalezas: rendimiento de primer nivel en texto legal y de investigación en inglés, ecosistema maduro (con amplio soporte)
+- **gte-large (Alibaba)** — 335M parámetros, 1.024 dimensiones. Entrenado en pares web con enfoque en búsqueda semántica de propósito general. Licencia: MIT. Fortalezas: licencia permisiva, fuerte rendimiento en inglés, amplio soporte de frameworks (Sentence Transformers, LangChain, LlamaIndex). Debil
+- **snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M parámetros, 1.024 dimensiones, soporta de forma nativa hasta chunks de 8.192 tokens. Licencia: Apache-2.0. Fortalezas: capacidad de contexto largo (varios modelos de aquí se limitan a 512 tokens), más de 70 etiquetas de idioma en su ficha, sólido 
+- **Qwen3-Embedding-4B / -8B (Alibaba)** — no está en el benchmark principal de 6 modelos anterior, pero se incluye aquí para corpus chinos/CJK y de idioma mixto (ver la sección Chino y CJK en RAG). 2.560 dimensiones con truncamiento Matryoshka hasta 32 dimensiones. Licencia: Apache-2.0. Fortalezas: l
+- Revisa siempre la licencia al integrar. Según Hugging Face: gte-large, bge-large-en-v1.5 y bge-m3 son MIT; nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0 y Qwen3-Embedding son Apache-2.0; los pesos abiertos de jina-embeddings-v3 son CC BY-NC 4.0.
+- API en la nube; los datos salen de tu máquina
+- **2. ¿El corpus es solo en inglés?** → No: continúa. Sí: bge-large-en-v1.5 si la precisión es lo más importante, gte-large o mxbai-embed-large-v1 si quieres una licencia permisiva (MIT en gte-large, Apache-2.0 en mxbai).
+- **Error 1: Quedarte con el embedder predeterminado sin revisarlo.** El embedder integrado de AnythingLLM y el predeterminado de Open WebUI son all-MiniLM-L6-v2, que por defecto trunca la entrada a partir de 256 fragmentos de palabra. El archivo de configuración actual de PrivateGPT te deja configura
+- Hasta ~1.024 dimensiones, sí. Más allá de eso, no. En el benchmark, nomic-embed-text-v2 de 768 dimensiones (88% retrieval@10) quedó 4 puntos por debajo de jina-embeddings-v3 de 1.024 dimensiones (92%) en general. Escalar a 1.536 o 3.072 dimensiones (algunas APIs comerciales) suele aportar poco en un
+- Ninguno de los seis modelos del benchmark principal fue entrenado con el chino como objetivo primario — el más cercano, nomic-embed-text-v2, alcanza solo el 84% en recuperación de consulta en inglés a documento en chino. Para corpus mayoritariamente en chino o solo en chino, usa BAAI/bge-large-zh-v1
+- Para la mayoría de los usos de RAG local, sí. OpenAI declaró una media MTEB de 64,6 para text-embedding-3-large al lanzarlo en enero de 2024; compárala con la clasificación MTEB actual, donde figuran modelos abiertos más recientes. jina-embeddings-v3 quedó a solo 2 puntos en el corpus de prueba. La 
+- Sí, la mayoría de ellos. `ollama pull` cubre nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (etiqueta `snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`) y Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) directamente de
+- ¿Qué modelo de embedding ligero conviene en un portátil sin GPU?
+- En el benchmark de PromptQuorum, nomic-embed-text-v2 fue el más rápido en CPU (580 chunks/seg). Si la memoria aprieta, all-MiniLM-L6-v2 (46 MB en Ollama), Qwen3-Embedding-0.6B (639 MB) y EmbeddingGemma (622 MB) son candidatos más pequeños que PromptQuorum no ha probado. Consulta [la tabla de modelos
+- ¿Los modelos de embedding locales necesitan prefijos en las consultas?
+- Algunos sí. nomic-embed-text-v2 exige `search_query: ` y `search_document: `. Qwen3-Embedding recomienda una instrucción de tarea en las consultas y bge-large-en-v1.5 lista una opcional. Usa la misma convención al indexar y al buscar, según la ficha del modelo.
+- ¿Qué modelo de embedding local uso para documentos en japonés?
+- En este benchmark, el conjunto multilingüe que combina japonés y chino obtuvo su mejor resultado con nomic-embed-text-v2 (90%), seguido de jina-embeddings-v3 (84%). No hay una cifra solo de japonés. BAAI/bge-m3, Qwen3-Embedding y EmbeddingGemma indican 100+ idiomas; PromptQuorum no los ha probado en
+- ¿Son gratuitos estos modelos de embedding para uso comercial?
+- Los modelos con licencia MIT (gte-large, bge-large-en-v1.5, bge-m3) o Apache-2.0 (nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding) permiten uso comercial según esas condiciones. Los pesos abiertos de jina-embeddings-v3 son CC BY-NC 4.0, que excluye el uso co
+- ficha del modelo: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-la
+- ficha del modelo: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)
+- ficha del modelo: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)
+- ficha del modelo: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/j
+- biblioteca de Ollama (tamaños de descarga): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)
+- embedding predeterminado: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/bl
+- [OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (precio por 1M de tokens), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)
+- O jina-embeddings-v3 é o melhor generalista — 92% retrieval@10 em 4 tipos de documentos, suporte multilíngue nativo e truncamento de dimensões Matryoshka que permite reduzir o tamanho do vetor de 1.024 para 512 ou 256 dimensões sem refazer o embedding. Use o bge-large-en-v1.5 se o seu corpus é só em
+- Vai rodar esses modelos com Ollama? O `ollama pull` cobre 4 dos 6 modelos aqui, mais as opções para chinês/CJK: nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-embed2`), 
+- Você precisa de licença permissiva (MIT ou Apache-2.0) para um produto comercial
+- Baseado na base RetroMAE do bge-m3 (card da Snowflake)
+- **Para corpus com predominância de chinês, os seis modelos de propósito geral do benchmark principal não são a opção mais forte.** Neste teste, o nomic-embed-text-v2 liderou o grupo de propósito geral em conteúdo chinês/japonês (84% consulta EN → doc JA/ZH, veja Qualidade multilíngue acima), e há al
+- C-MTEB recuperação 70,46 (BAAI)
+- C-MTEB recuperação 77,03 (Qwen)
+- Sem pontuação C-MTEB no card
+- Se o chinês é o idioma dominante ou majoritário no seu corpus, não use por padrão os seis modelos do benchmark principal. O BAAI/bge-large-zh-v1.5 (só chinês, MIT) e o Qwen3-Embedding-4B (chinês/inglês misturado, Apache-2.0, Matryoshka até 32 dimensões) publicam pontuações de recuperação C-MTEB. A P
+- Modelo de código da Voyage AI (não testado aqui); voyage-code-4 é mais novo
+- Não testamos localmente nesta rodada um embedder de código dedicado — o voyage-code-3 é só via API, então não pode ser executado totalmente local, e o BAAI/bge-code-v1 de pesos abertos (Apache-2.0) ficou fora do escopo desta execução. Entre os modelos que testamos de fato, o jina-embeddings-v3 é a m
+- Prefixos de consulta e documento: confira o card
+- **Alguns modelos de embedding esperam uma instrução curta antes de cada texto, e omiti-la pode piorar a recuperação.** O nomic-embed-text-v2 exige `search_query: ` antes das consultas e `search_document: ` antes dos documentos. O Qwen3-Embedding recomenda uma instrução de tarefa nas consultas (o car
+- ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'
+- Modelos leves de embedding de texto local (não avaliados aqui)
+- **Em um notebook ou servidor pequeno, comece com um modelo de embedding de texto local e pequeno e só aumente se a recuperação não bastar.** A PromptQuorum não testou os quatro modelos abaixo. As especificações vêm dos cards dos modelos e os tamanhos de download da biblioteca do Ollama.
+- jina-embeddings-v5-text-small
+- O all-MiniLM-L6-v2 é a menor opção, mas corta trechos longos. EmbeddingGemma (cerca de 300M de parâmetros, 100+ idiomas) e Qwen3-Embedding-0.6B (100+ idiomas) são os dois candidatos multilíngues para testar primeiro em hardware limitado. O jina-embeddings-v5-text-small é a geração mais nova da Jina;
+- **bge-large-en-v1.5 (BAAI)** — 335M parâmetros, 1.024 dimensões, 24 camadas. Treinado principalmente em inglês com pares contrastivos focados em recuperação. Licença: MIT. Pontos fortes: desempenho de primeiro nível em texto jurídico e de pesquisa em inglês, ecossistema maduro (com amplo suporte), c
+- **gte-large (Alibaba)** — 335M parâmetros, 1.024 dimensões. Treinado em pares da web com foco em busca semântica de propósito geral. Licença: MIT. Pontos fortes: licença permissiva, forte desempenho em inglês, amplo suporte de frameworks (Sentence Transformers, LangChain, LlamaIndex). Pontos fracos:
+- **snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M parâmetros, 1.024 dimensões, suporta de forma nativa até chunks de 8.192 tokens. Licença: Apache-2.0. Pontos fortes: capacidade de contexto longo (vários modelos aqui se limitam a 512 tokens), mais de 70 tags de idioma no card do modelo, sólido em
+- **Qwen3-Embedding-4B / -8B (Alibaba)** — não está no benchmark principal de 6 modelos acima, mas é incluído aqui para corpus em chinês/CJK e de idiomas mistos (veja a seção Chinês e RAG em CJK). 2.560 dimensões com truncamento Matryoshka até 32 dimensões. Licença: Apache-2.0. Pontos fortes: a maior 
+- Sempre confira a licença na integração. Segundo o Hugging Face: gte-large, bge-large-en-v1.5 e bge-m3 são MIT; nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0 e Qwen3-Embedding são Apache-2.0; os pesos abertos do jina-embeddings-v3 são CC BY-NC 4.0.
+- API na nuvem; os dados saem da sua máquina
+- **2. O corpus é só em inglês?** → Não: continue. Sim: bge-large-en-v1.5 se a precisão é o mais importante, gte-large ou mxbai-embed-large-v1 se você quer uma licença permissiva (MIT no gte-large, Apache-2.0 no mxbai).
+- **Erro 1: Ficar com o embedder padrão sem conferir.** O embedder integrado do AnythingLLM e o padrão do Open WebUI são o all-MiniLM-L6-v2, que por padrão trunca a entrada acima de 256 pedaços de palavra. O arquivo de configuração atual do PrivateGPT deixa o modelo de embedding para você configurar. 
+- Até ~1.024 dimensões, sim. Além disso, não. No benchmark, o nomic-embed-text-v2 de 768 dimensões (88% retrieval@10) ficou 4 pontos abaixo do jina-embeddings-v3 de 1.024 dimensões (92%) no geral. Escalar para 1.536 ou 3.072 dimensões (algumas APIs comerciais) costuma acrescentar pouco em um RAG local
+- Nenhum dos seis modelos do benchmark principal foi treinado com o chinês como alvo primário — o mais próximo, o nomic-embed-text-v2, alcança apenas 84% na recuperação de consulta em inglês para documento em chinês. Para corpus com predominância de chinês ou só em chinês, use o BAAI/bge-large-zh-v1.5
+- Para a maioria dos casos de RAG local, sim. A OpenAI informou média MTEB de 64,6 para o text-embedding-3-large no lançamento, em janeiro de 2024; compare com o ranking MTEB atual, onde há modelos abertos mais novos. O jina-embeddings-v3 ficou a apenas 2 pontos no corpus de teste. A rota da OpenAI en
+- Sim, a maioria deles. O `ollama pull` cobre nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (tag `snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`) e Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) diretamente da biblio
+- Qual modelo de embedding leve rodar em um notebook sem GPU?
+- No benchmark da PromptQuorum, o nomic-embed-text-v2 foi o mais rápido em CPU (580 chunks/seg). Se a memória for curta, all-MiniLM-L6-v2 (46 MB no Ollama), Qwen3-Embedding-0.6B (639 MB) e EmbeddingGemma (622 MB) são candidatos menores que a PromptQuorum não testou. Veja [a tabela de modelos leves](#l
+- Modelos de embedding locais precisam de prefixo nas consultas?
+- Alguns sim. O nomic-embed-text-v2 exige `search_query: ` e `search_document: `. O Qwen3-Embedding recomenda uma instrução de tarefa nas consultas e o bge-large-en-v1.5 lista uma opcional. Use a mesma convenção ao indexar e ao buscar, conforme o card.
+- Que modelo de embedding local usar para documentos em japonês?
+- Neste benchmark, o conjunto multilíngue que junta japonês e chinês teve o melhor resultado com o nomic-embed-text-v2 (90%), seguido do jina-embeddings-v3 (84%). Não há número só de japonês. BAAI/bge-m3, Qwen3-Embedding e EmbeddingGemma listam 100+ idiomas; a PromptQuorum não os testou em japonês. Me
+- Esses modelos de embedding são gratuitos para uso comercial?
+- Modelos com licença MIT (gte-large, bge-large-en-v1.5, bge-m3) ou Apache-2.0 (nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding) permitem uso comercial nos termos dessas licenças. Os pesos abertos do jina-embeddings-v3 são CC BY-NC 4.0, que exclui uso comercia
+- card do modelo: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-larg
+- card do modelo: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)
+- card do modelo: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)
+- card do modelo: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jin
+- biblioteca do Ollama (tamanhos de download): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)
+- embedding padrão: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main/
+- [OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (preço por 1M de tokens), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)
+- jina-embeddings-v3 ist der stärkste Allrounder — 92% retrieval@10 über 4 Dokumenttypen, native mehrsprachige Unterstützung und Matryoshka-Dimensionstrunkierung, mit der Sie die Vektorgröße von 1.024 auf 512 oder 256 Dimensionen reduzieren können, ohne den Corpus neu einzubetten. Verwenden Sie bge-la
+- Sie führen diese Modelle über Ollama aus? `ollama pull` deckt 4 der 6 Modelle hier plus die Chinesisch/CJK-Empfehlungen ab: nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arcti
+- Benötige permissive Lizenz (MIT oder Apache-2.0) für ein kommerzielles Produkt
+- Basiert auf der bge-m3-RetroMAE-Basis (Snowflake Model Card)
+- **Für stark chinesischsprachige Korpora sind die sechs allgemeinen Modelle im Hauptbenchmark nicht die stärkste Option.** In diesem Test führte nomic-embed-text-v2 die Gruppe der allgemeinen Modelle bei Chinesisch/Japanisch-Inhalten an (84% EN-Abfrage → JA/ZH-Dokument, siehe Mehrsprachige Qualität o
+- C-MTEB Retrieval 70,46 (BAAI)
+- C-MTEB Retrieval 77,03 (Qwen)
+- Kein C-MTEB-Wert auf der Model Card
+- Ist Chinesisch die dominierende Sprache in Ihrem Korpus, greifen Sie nicht automatisch zu den sechs Modellen des Hauptbenchmarks. BAAI/bge-large-zh-v1.5 (nur Chinesisch, MIT) und Qwen3-Embedding-4B (Chinesisch/Englisch, Apache-2.0, Matryoshka bis 32 Dimensionen) veröffentlichen C-MTEB-Retrieval-Wert
+- Code-Modell von Voyage AI (hier nicht getestet); voyage-code-4 ist neuer
+- Wir haben in dieser Runde keinen dedizierten Code-Embedder lokal benchmarkt — voyage-code-3 ist nur per API nutzbar und damit nicht vollständig lokal lauffähig, und das Open-Weight-Modell BAAI/bge-code-v1 (Apache-2.0) lag außerhalb des Umfangs dieses Laufs. Unter den tatsächlich getesteten Modellen 
+- Präfixe für Anfragen und Dokumente: Model Card prüfen
+- **Manche Embedding-Modelle erwarten eine kurze Anweisung vor jedem Text; fehlt sie, kann der Abruf schlechter werden.** nomic-embed-text-v2 verlangt `search_query: ` vor Anfragen und `search_document: ` vor Dokumenten. Qwen3-Embedding empfiehlt eine Aufgabenanweisung für Anfragen (laut Model Card 1–
+- ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'
+- Leichte lokale Text-Embedding-Modelle (hier nicht gebenchmarkt)
+- **Für Laptop oder kleinen Server: mit einem kleinen lokalen Text-Embedding-Modell starten und nur bei schwachem Abruf größer werden.** PromptQuorum hat die vier folgenden Modelle nicht getestet. Die Angaben stammen aus den Model Cards, die Download-Größen aus der Ollama-Bibliothek.
+- jina-embeddings-v5-text-small
+- all-MiniLM-L6-v2 ist die kleinste Option, schneidet lange Chunks aber ab. EmbeddingGemma (rund 300 Mio. Parameter, 100+ Sprachen) und Qwen3-Embedding-0.6B (100+ Sprachen) sind die zwei mehrsprachigen Kandidaten, die sich auf schwacher Hardware zuerst lohnen. jina-embeddings-v5-text-small ist Jinas n
+- **bge-large-en-v1.5 (BAAI)** — 335 Mio. Parameter, 1.024 Dimensionen, 24 Ebenen. Trainiert hauptsächlich auf Englisch mit abruf-fokussierten Contrastive-Paaren. Lizenz: MIT. Stärken: Top-Leistung bei englischen Rechts- und Forschungstexten, reife Ökosystem (breit unterstützt), gut dokumentiertes Ver
+- **gte-large (Alibaba)** — 335 Mio. Parameter, 1.024 Dimensionen. Trainiert auf Web-Paaren mit Fokus auf allgemeine semantische Suche. Lizenz: MIT. Stärken: permissive Lizenz, starke Englisch-Leistung, breite Framework-Unterstützung (Sentence Transformers, LangChain, LlamaIndex). Schwächen: Englisch-
+- **snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568 Mio. Parameter, 1.024 Dimensionen, unterstützt nativ bis zu 8.192-Token-Chunks. Lizenz: Apache-2.0. Stärken: Long-Context-Fähigkeit (mehrere Modelle hier sind auf 512 Token begrenzt), über 70 Sprach-Tags auf der Model Card, stark bei Enterprise-Sti
+- **Qwen3-Embedding-4B / -8B (Alibaba)** — nicht im obigen Haupt-Benchmark der 6 Modelle enthalten, aber hier für Chinesisch/CJK- und gemischtsprachige Korpora aufgeführt (siehe Abschnitt Chinesisch und CJK-RAG). 2.560 Dimensionen mit Matryoshka-Trunkierung bis auf 32 Dimensionen. Lizenz: Apache-2.0. 
+- Prüfen Sie die Lizenz bei jeder Integration erneut. Laut Hugging Face: gte-large, bge-large-en-v1.5 und bge-m3 stehen unter MIT; nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0 und Qwen3-Embedding unter Apache-2.0; die offenen Gewichte von jina-embeddings-v3 unter CC BY-NC 4
+- Cloud-API; Daten verlassen Ihren Rechner
+- Für einen 5.000-Seiten-Corpus (~5 Mio. Token bei 1.000 Token pro Seite) berechnet OpenAI ~$0,65 pro vollständiger Neuindexierung — trivial. Die echte Kosten ist Daten-Egress: jeder Chunk verlässt Ihren Computer, und viele Compliance-Regime erlauben es einfach nicht. Selbst gehostete Einbettung ist e
+- **2. Ist der Corpus rein Englisch?** → Nein: fortfahren. Ja: bge-large-en-v1.5, wenn Genauigkeit am wichtigsten ist, gte-large oder mxbai-embed-large-v1, wenn Sie eine permissive Lizenz wollen (MIT bei gte-large, Apache-2.0 bei mxbai).
+- **Fehler 1: Den Plattform-Standard ungeprüft behalten.** Der eingebaute Embedder von AnythingLLM und der Standard von Open WebUI sind all-MiniLM-L6-v2, das Eingaben standardmäßig nach 256 Wortteilen abschneidet. Die aktuelle Konfigurationsdatei von PrivateGPT überlässt Ihnen die Wahl des Embedding-M
+- Bis zu etwa 1.024 Dimensionen, ja. Darüber hinaus, nein. Im Benchmark lag 768-Dim nomic-embed-text-v2 (88% retrieval@10) um 4 Punkte hinter 1.024-Dim jina-embeddings-v3 (92%) insgesamt. Die Skalierung auf 1.536 oder 3.072 Dimensionen (einige kommerzielle APIs) bringt für typisches lokales RAG meist 
+- Keines der sechs Modelle im Hauptbenchmark wurde mit Chinesisch als primärem Ziel trainiert — das nächstliegende, nomic-embed-text-v2, erreicht nur 84% bei Abruf von Englisch-Abfrage zu chinesischem Dokument. Für Chinesisch-dominierte oder rein chinesische Korpora verwenden Sie stattdessen BAAI/bge-
+- Für die meisten lokalen RAG-Fälle ja. OpenAI nannte zum Start im Januar 2024 einen MTEB-Durchschnitt von 64,6 für text-embedding-3-large; vergleichen Sie das mit der aktuellen MTEB-Rangliste, auf der neuere offene Modelle stehen. jina-embeddings-v3 kam auf dem Test-Korpus auf 2 Punkte heran. Der Ope
+- Ja, für die meisten davon. `ollama pull` deckt nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (Tag `snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`) und Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) direkt aus Ollam
+- Welches leichte Embedding-Modell läuft gut auf einem Laptop ohne GPU?
+- Im PromptQuorum-Benchmark war nomic-embed-text-v2 auf der CPU am schnellsten (580 Chunks/Sek). Ist der Speicher knapp, sind all-MiniLM-L6-v2 (46 MB in Ollama), Qwen3-Embedding-0.6B (639 MB) und EmbeddingGemma (622 MB) kleinere Kandidaten, die PromptQuorum nicht getestet hat. Siehe [die Tabelle leich
+- Brauchen lokale Embedding-Modelle Präfixe in Anfragen?
+- Manche ja. nomic-embed-text-v2 verlangt `search_query: ` und `search_document: `. Qwen3-Embedding empfiehlt eine Aufgabenanweisung für Anfragen, bge-large-en-v1.5 nennt eine optionale. Nutzen Sie beim Indexieren und Suchen dieselbe Konvention laut Model Card.
+- Welches lokale Embedding-Modell eignet sich für japanische Dokumente?
+- In diesem Benchmark erzielte beim kombinierten japanisch-chinesischen Set nomic-embed-text-v2 den besten Wert (90%), dann jina-embeddings-v3 (84%). Eine reine Japanisch-Zahl gibt es nicht. BAAI/bge-m3, Qwen3-Embedding und EmbeddingGemma nennen 100+ Sprachen; PromptQuorum hat sie nicht auf Japanisch 
+- Sind diese Embedding-Modelle kostenlos kommerziell nutzbar?
+- Modelle unter MIT (gte-large, bge-large-en-v1.5, bge-m3) oder Apache-2.0 (nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding) erlauben die kommerzielle Nutzung nach diesen Bedingungen. Die offenen Gewichte von jina-embeddings-v3 stehen unter CC BY-NC 4.0, das d
+- Model Card: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1
+- Model Card: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)
+- Model Card: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)
+- Model Card: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/
+- Ollama-Bibliothek (Download-Größen): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)
+- Standard-Embedding: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/mai
+- [OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (Preis pro 1 Mio. Token), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)
+- jina-embeddings-v3 est l'option la plus polyvalente — 92% retrieval@10 sur 4 types de documents, support multilingue natif et troncature Matryoshka pour réduire les dimensions de 1 024 à 512 ou 256 sans ré-embedding. Utilisez bge-large-en-v1.5 si votre corpus est anglophone et que la précision prime
+- Via Ollama ? `ollama pull` couvre 4 des 6 modèles ci-dessus plus les sélections chinois/CJK : nomic-embed-text-v2 (`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3 (`olla
+- Licence permissive (MIT ou Apache-2.0) requise pour un produit commercial
+- Basé sur la base RetroMAE de bge-m3 (fiche Snowflake)
+- **Pour corpus lourd en chinois, les six modèles généralistes du benchmark principal ne sont pas la meilleure option.** Dans ce test, nomic-embed-text-v2 menait le groupe généraliste sur contenu chinois/japonais (84% requête EN → document JA/ZH, voir Qualité multilingue ci-dessus), et des alternative
+- C-MTEB retrieval 70,46 (BAAI)
+- C-MTEB retrieval 77,03 (Qwen)
+- Pas de score C-MTEB sur la fiche
+- Si le chinois domine votre corpus, ne prenez pas par défaut les six modèles du benchmark principal. BAAI/bge-large-zh-v1.5 (chinois seul, MIT) et Qwen3-Embedding-4B (chinois/anglais, Apache-2.0, Matryoshka jusqu\'à 32 dimensions) publient des scores de retrieval C-MTEB. PromptQuorum ne les a pas tes
+- Modèle de code Voyage AI (non testé ici) ; voyage-code-4 est plus récent
+- Aucun embedder code dédié testé localement ce round — voyage-code-3 API seule, ne peut tourner full local, et BAAI/bge-code-v1 open-weight (Apache-2.0) était hors du périmètre de ce test. Parmi les modèles réellement testés, jina-embeddings-v3 meilleur pick retrieval code (87%), gte-large (86%, MIT)
+- Préfixes de requête et de document : lisez la fiche
+- **Certains modèles d\'embedding attendent une courte instruction devant chaque texte, et l\'omettre peut dégrader la recherche.** nomic-embed-text-v2 exige `search_query: ` avant les requêtes et `search_document: ` avant les documents. Qwen3-Embedding recommande une instruction de tâche sur les requ
+- ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'
+- Modèles d\'embedding de texte local légers (non évalués ici)
+- **Sur un portable ou un petit serveur, commencez par un petit modèle d\'embedding de texte local et ne montez en taille que si la recherche ne suffit pas.** PromptQuorum n\'a pas testé les quatre modèles ci-dessous. Les caractéristiques viennent de leurs fiches et les tailles de téléchargement de la
+- jina-embeddings-v5-text-small
+- all-MiniLM-L6-v2 est l\'option la plus petite, mais elle tronque les longs extraits. EmbeddingGemma (environ 300M de paramètres, 100+ langues) et Qwen3-Embedding-0.6B (100+ langues) sont les deux candidats multilingues à essayer d\'abord sur matériel limité. jina-embeddings-v5-text-small est la géné
+- **gte-large (Alibaba)** — 335M params, 1 024 dims. Entraîné paires web, sémantique générale. Licence MIT. Forces : licence permissive, perf EN forte, support framework large (Sentence Transformers, LangChain, LlamaIndex). Faiblesses : anglophone focus (des modèles GTE multilingues séparés existent).
+- **snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M params, 1 024 dims, supporte nativement jusqu\'à 8 192-token chunks. Licence Apache-2.0. Forces : capacité long-context (plusieurs modèles ici plafonnent à 512 tokens), plus de 70 balises de langue sur sa fiche, fort docs enterprise. Faiblesses : 
+- **Qwen3-Embedding-4B / -8B (Alibaba)** — pas dans le benchmark principal 6-modèles ci-dessus, inclus ici pour corpora chinois/CJK et langue mixte (voir section Chinois et CJK en RAG). 2 560 dims avec troncature Matryoshka jusqu\'à 32 dims. Licence Apache-2.0. Forces : score de retrieval C-MTEB publi
+- Vérifiez toujours la licence au moment de l\'intégration. D\'après Hugging Face : gte-large, bge-large-en-v1.5 et bge-m3 sont sous MIT ; nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0 et Qwen3-Embedding sous Apache-2.0 ; les poids ouverts de jina-embeddings-v3 sous CC BY-NC
+- API cloud ; les données quittent la machine
+- Corpus 5K pages (~5M tokens, 1K tokens/page) : OpenAI ~$0,65 full ré-index — trivial. Vrai coût : data egress — chaque chunk quitte machine, compliance régimes refusent souvent. Auto-hébergement priorité privacité et contrôle, deuxième priorité coût.
+- **2. Corpus anglophone seul ?** → Non : continuer. Oui : bge-large-en-v1.5 si précision prime, gte-large ou mxbai-embed-large-v1 si vous voulez une licence permissive (MIT pour gte-large, Apache-2.0 pour mxbai).
+- **Erreur 1 : garder l\'embedder par défaut sans le vérifier.** L\'embedder intégré d\'AnythingLLM et celui par défaut d\'Open WebUI sont all-MiniLM-L6-v2, qui tronque par défaut l\'entrée au-delà de 256 sous-mots. Le fichier de configuration actuel de PrivateGPT vous laisse choisir le modèle d\'embe
+- Jusqu\'à ~1 024, oui. Au-delà, non. Test : 768-dim nomic (88% retrieval@10) perd 4 points vs 1 024-dim jina (92%) global. Dimensions 1 536 ou 3 072 (APIs commerciales) apportent en général peu pour un RAG local typique. Dimensions coût storage linéaire : 50K corpus = 0.9 GB à 768 dims vs 1.2 GB à 1 
+- Aucun des six modèles du benchmark principal entraîné avec chinois comme cible primaire — le plus proche, nomic-embed-text-v2, atteint seulement 84% retrieval requête EN-vers-document chinois. Corpora majoritairement chinois ou chinois seul : utilisez BAAI/bge-large-zh-v1.5 (chinois seul, licence MI
+- Pour la plupart des usages RAG locaux, oui. OpenAI annonçait une moyenne MTEB de 64,6 pour text-embedding-3-large à son lancement en janvier 2024 ; comparez avec le classement MTEB actuel, qui contient des modèles ouverts plus récents. jina-embeddings-v3 s\'est approché à 2 points sur le corpus de t
+- Oui, pour la plupart. `ollama pull` couvre nomic-embed-text-v2 (`nomic-embed-text-v2-moe`), mxbai-embed-large-v1 (`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0 (tag `snowflake-arctic-embed2`), BAAI/bge-m3 (`bge-m3`) et Qwen3-Embedding-4B/-8B (`qwen3-embedding:4b` / `:8b`) directement depuis la
+- Quel modèle d\'embedding léger utiliser sur un portable sans GPU ?
+- Dans le benchmark PromptQuorum, nomic-embed-text-v2 était le plus rapide sur CPU (580 chunks/sec). Si la mémoire est limitée, all-MiniLM-L6-v2 (46 MB dans Ollama), Qwen3-Embedding-0.6B (639 MB) et EmbeddingGemma (622 MB) sont des candidats plus petits que PromptQuorum n\'a pas testés. Voir [le table
+- Les modèles d\'embedding locaux ont-ils besoin de préfixes ?
+- Certains oui. nomic-embed-text-v2 exige `search_query: ` et `search_document: `. Qwen3-Embedding recommande une instruction de tâche sur les requêtes et bge-large-en-v1.5 en propose une facultative. Gardez la même convention à l\'indexation et à la recherche, selon la fiche.
+- Quel modèle d\'embedding local pour des documents en japonais ?
+- Dans ce benchmark, le jeu multilingue réunissant japonais et chinois a obtenu son meilleur score avec nomic-embed-text-v2 (90%), puis jina-embeddings-v3 (84%). Il n\'existe pas de chiffre pour le japonais seul. BAAI/bge-m3, Qwen3-Embedding et EmbeddingGemma annoncent 100+ langues ; PromptQuorum ne l
+- Ces modèles d\'embedding sont-ils gratuits pour un usage commercial ?
+- Les modèles sous MIT (gte-large, bge-large-en-v1.5, bge-m3) ou Apache-2.0 (nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding) autorisent l\'usage commercial selon ces licences. Les poids ouverts de jina-embeddings-v3 sont sous CC BY-NC 4.0, qui exclut l\'usage
+- fiche du modèle: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-lar
+- fiche du modèle: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)
+- fiche du modèle: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)
+- fiche du modèle: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/ji
+- bibliothèque Ollama (tailles de téléchargement): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)
+- embedding par défaut: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/m
+- [OpenAI : text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (prix par million de tokens), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)
+- jina-embeddings-v3は最強のオールラウンダーです—4ドキュメントタイプ全体で92% retrieval@10、ネイティブ多言語サポート、およびマトリョーシカ次元切り詰めにより、ベクトルサイズを1,024から512または256次元に削減でき、再埋め込みは不要です。コーパスが英語のみで、多言語サポートより精度の方が重要な場合はbge-large-en-v1.5を使用してください。jinaより約3ポイント上回ります（法的および研究テキスト）。CPUのみの推論がハードな制約である場合はnomic-embed-text-v2を使用してください—最新のCPUで約580チャンク/秒で埋め込み
+- Ollamaでこれらを実行しますか？`ollama pull`はここにある6モデルのうち4つと、中国語/CJK向けのモデルをカバーしています：nomic-embed-text-v2（`ollama pull nomic-embed-text-v2-moe`）、mxbai-embed-large-v1（`ollama pull mxbai-embed-large`）、snowflake-arctic-embed-l-v2.0（`ollama pull snowflake-arctic-embed2`）、BAAI/bge-m3（`ollama pull bge-m3`）、Qwen3-Embeddi
+- 商用製品向けに寛容なライセンス（MITまたはApache-2.0）が必要
+- bge-m3のRetroMAEベースを利用（Snowflakeのモデルカード）
+- **中国語が多いコーパスの場合、メインベンチマークの6つの汎用モデルは最強の選択肢ではありません。** このテストでは、nomic-embed-text-v2が中国語/日本語コンテンツで汎用グループを主導しました（英語クエリ→JA/ZHドキュメントで84%、上の多言語品質を参照）が、専用モデルやより大きなモデルは中国語ベンチマーク（C-MTEB）のスコアを公表しているので確認する価値があります。
+- 中国語が中心のコーパスでは、本ベンチマークの6モデルを既定にしないでください。BAAI/bge-large-zh-v1.5（中国語専用、MIT）とQwen3-Embedding-4B（中国語・英語混在、Apache-2.0、Matryoshkaで32次元まで）はC-MTEBの検索スコアを公表しています。PromptQuorumは両モデルを未テストで、C-MTEBは本ページのretrieval@10とは別の指標なので、ご自身の文書で比較してください。日本語中心のコーパスも同様に、日本語・CJK向けモデルと汎用多言語モデルを比較してください。
+- Voyage AIのコード用モデル（本テスト対象外）。後継のvoyage-code-4もあり
+- 今回のラウンドでは専用のコードエンベッダーをローカルでベンチマークしませんでした—voyage-code-3はAPI専用のため完全にローカルで実行できず、オープンウェイトのBAAI/bge-code-v1（Apache-2.0）は今回のテスト範囲外でした。実際にテストしたモデルの中では、jina-embeddings-v3が最良のコード取得選択肢（87%）で、gte-large（86%、MIT）が最良の寛容なライセンスの代替です。コード集約的なコーパスへの実用的なアプローチ：まずjina-embeddings-v3ですべてを賄い、実際のコードクエリのホールドアウトセットでretrieval@1
+- **一部の埋め込みモデルは各テキストの前に短い指示文を必要とし、省くと検索性能が下がる場合があります。** nomic-embed-text-v2はクエリの前に`search_query: `、文書の前に`search_document: `が必要です。Qwen3-Embeddingはクエリにタスク指示を推奨しています（モデルカードではほとんどのタスクで1〜5%の改善）。bge-large-en-v1.5は任意のクエリ指示を記載しています。次のOllama呼び出しは文書チャンクをローカルで埋め込みます。
+- ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'
+- 軽量なローカルテキスト埋め込みモデル（未ベンチマーク）
+- **ノートPCや小型サーバーでは、まず小さなローカルのテキスト埋め込みモデルから始め、検索性能が足りない場合だけ大きくします。** 以下の4モデルはPromptQuorumでは未テストです。仕様は各モデルカード、ダウンロードサイズはOllamaライブラリによります。
+- jina-embeddings-v5-text-small
+- all-MiniLM-L6-v2は最小ですが、長いチャンクは切り捨てられます。EmbeddingGemma（約3億パラメータ、100以上の言語）とQwen3-Embedding-0.6B（100以上の言語）は、限られた環境でまず試したい多言語の候補です。jina-embeddings-v5-text-smallはJinaの新しい世代ですが、ライセンスは商用利用を制限します。
+- **bge-large-en-v1.5（BAAI）**—335Mパラメータ、1,024次元、24レイヤー。主に取得に焦点を当てた対比ペアを持つ英語で訓練。ライセンス：MIT。強み：英語の法的および研究テキストでトップティア、成熟したエコシステム（幅広くサポート）、ファインチューニング下でよく文書化された動作。弱点：英語のみ—多言語クエリで12〜15ポイント低下します。テストで最も遅いCPUスループット。正確性がインデックス化速度より重要な、英語のみのRAGに最適。
+- **gte-large（Alibaba）**—335Mパラメータ、1,024次元。一般的なセマンティック検索に焦点を当てたWebペアで訓練。ライセンス：MIT。強み：寛容なライセンス、強力な英語パフォーマンス、幅広いフレームワークサポート（Sentence Transformers、LangChain、LlamaIndex）。弱点：英語フォーカス（多言語版のGTEモデルは別に存在）。MITライセンスがライセンス審査を簡素化する商用デプロイメントに最適。
+- **snowflake-arctic-embed-l-v2.0（Snowflake）**—568Mパラメータ、1,024次元、ネイティブで最大8,192トークンチャンク。ライセンス：Apache-2.0。強み：ロングコンテキスト機能（ここで扱う複数のモデルは512トークンが上限）、モデルカードに70以上の言語タグ、エンタープライズスタイルドキュメントで強力。弱点：短いチャンク上でミドルバンド精度。非常に長い構造化ドキュメント（法的契約書、技術マニュアル、規制ファイリング）を持つコーパスで8kトークンチャンクが有用な場合に最適。
+- **Qwen3-Embedding-4B / -8B（Alibaba）**—上のメイン6モデルベンチマークには含まれていませんが、中国語/CJKおよび多言語混合コーパス向けにここに含めています（中国語とCJKのRAGセクションを参照）。2,560次元、32次元までのマトリョーシカ切り詰め対応。ライセンス：Apache-2.0。強み：ここで挙げるモデル中で公表C-MTEB検索スコアが最も高い（77.03、PromptQuorum未テスト）、競争力のある英語パフォーマンス、完全にセルフホスト可能。弱点：メインベンチマークの335〜570Mモデルよりメモリフットプリントが大きい；8Bバリアントは実用
+- 導入時には必ずライセンスを確認してください。Hugging Face上の表記では、gte-large、bge-large-en-v1.5、bge-m3はMIT、nomic-embed-text-v2、mxbai-embed-large-v1、snowflake-arctic-embed-l-v2.0、Qwen3-EmbeddingはApache-2.0、jina-embeddings-v3のオープンウェイトはCC BY-NC 4.0です。
+- **2. コーパスは英語のみですか？** →いいえ：続行してください。はい：精度が最も重要な場合はbge-large-en-v1.5、寛容なライセンスが必要な場合（gte-largeはMIT、mxbaiはApache-2.0）はgte-largeまたはmxbai-embed-large-v1。
+- **間違い1：プラットフォーム既定のエンベッダーを確認せず使い続ける。** AnythingLLMの内蔵エンベッダーとOpen WebUIの既定はall-MiniLM-L6-v2で、初期設定では256ワードピースを超える入力が切り捨てられます。PrivateGPTの現行設定ファイルでは埋め込みモデルは利用者が設定します。PromptQuorumはこれらの既定値を計測していないため、切り替え前後で自分の文書の検索性能を測定してください。
+- ～1,024次元まではい。その後いいえ。ベンチマークでは、768次元nomic-embed-text-v2（88% retrieval@10）は1,024次元jina-embeddings-v3（92%）の全体で4ポイント低下しました。1,536または3,072次元（一部の商用API）へのスケーリングは、一般的なローカルRAGでは通常ほとんど効果がありません。次元ストレージコスト線形：50,000ページコーパスは768次元で0.9GB対1,024次元で1.2GB対3,072次元で3.6GBが必要です。マトリョーシカの雑技—埋め込み後に切り詰め—コストなしで柔軟性を与えます。
+- メインベンチマークの6モデルはいずれも中国語を主要ターゲットとして訓練されていません—最も近いnomic-embed-text-v2でも、英語クエリから中国語ドキュメントへの取得ではわずか84%にとどまります。中国語が過半数を占める、または中国語専用のコーパスの場合は、代わりにBAAI/bge-large-zh-v1.5（中国語専用、MITライセンス、BAAI公表のC-MTEB検索スコア70.46）またはQwen3-Embedding-4B（中国語/英語混合、Apache-2.0、マトリョーシカ切り詰め）を使用してください。完全な比較は上記の[中国語とCJKのRAG](#chinese-cjk
+- ほとんどのローカルRAG用途では「はい」です。OpenAIは2024年1月の発表時、text-embedding-3-largeのMTEB平均を64.6としました。現在のMTEBリーダーボードにはより新しいオープンモデルも掲載されているので比較してください。jina-embeddings-v3はテストコーパスで2ポイント差まで迫りました。OpenAIを使うと文書が第三者に送られるため、プライバシーやコンプライアンスの要件があると採用できない場合があります。実用的な判断材料は、自分のクエリで測るretrieval@10です。
+- はい、ほとんどのモデルで可能です。`ollama pull`はnomic-embed-text-v2（`nomic-embed-text-v2-moe`）、mxbai-embed-large-v1（`mxbai-embed-large`）、snowflake-arctic-embed-l-v2.0（タグ `snowflake-arctic-embed2`）、BAAI/bge-m3（`bge-m3`）、Qwen3-Embedding-4B/-8B（`qwen3-embedding:4b`／`:8b`）をOllamaの公式ライブラリから直接カバーしています。bge-large-en-v1.5もあり
+- GPUのないノートPCで使う軽量な埋め込みモデルは？
+- PromptQuorumのベンチマークではCPUでnomic-embed-text-v2が最速でした（580チャンク/秒）。メモリが厳しい場合は、all-MiniLM-L6-v2（Ollamaで46MB）、Qwen3-Embedding-0.6B（639MB）、EmbeddingGemma（622MB）がより小さな候補です。これらはPromptQuorumでは未テストです。[軽量モデルの表](#lightweight-models)を参照してください。
+- ローカル埋め込みモデルにプレフィックスは必要ですか？
+- 必要なものもあります。nomic-embed-text-v2は`search_query: `と`search_document: `が必須です。Qwen3-Embeddingはクエリへのタスク指示を推奨し、bge-large-en-v1.5は任意の指示を記載しています。索引作成と検索で同じ規則を使い、モデルカードに従ってください。
+- 本ベンチマークの日本語と中国語を合わせたクロスリンガルセットでは、nomic-embed-text-v2が最高（90%）、次いでjina-embeddings-v3（84%）でした。日本語のみの数値はありません。BAAI/bge-m3、Qwen3-Embedding、EmbeddingGemmaは100以上の言語に対応とされていますが、PromptQuorumは日本語で未テストです。自分の日本語文書で測定してください。
+- MIT（gte-large、bge-large-en-v1.5、bge-m3）またはApache-2.0（nomic-embed-text-v2、mxbai-embed-large-v1、snowflake-arctic-embed-l-v2.0、Qwen3-Embedding）のモデルは、各ライセンス条件の下で商用利用できます。jina-embeddings-v3のオープンウェイトはCC BY-NC 4.0で、別途ライセンスなしの商用利用はできません。EmbeddingGemmaには独自のGemma規約があります。公開前に最新のライセンスを確認してください。
+- モデルカード: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1)
+- モデルカード: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)
+- モデルカード: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)
+- モデルカード: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina
+- Ollamaライブラリ (ダウンロードサイズ): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)
+- 既定の埋め込み設定: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main/setting
+- [OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (100万トークン単価), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)
+- jina-embeddings-v3是最强大的多用途选择——在4种文档类型上达到92% retrieval@10、本地多语言支持，以及Matryoshka维度截断，允许您将向量大小从1,024减少到512或256维，而无需重新嵌入语料库。如果您的语料库纯英文且精度比多语言支持更重要，请使用bge-large-en-v1.5；它在法律和研究文本上比jina领先约3个百分点。如果仅CPU推理是硬约束，请使用nomic-embed-text-v2——它在现代CPU上以约580块/秒的速度嵌入，大约比1,024维替代品快5倍。如果您需要广泛的多语言覆盖（100多种语言）且拥有GPU，请使用BAAI/b
+- 通过Ollama运行这些模型？`ollama pull`覆盖了这里6个模型中的4个，外加中文/CJK专用模型：nomic-embed-text-v2（`ollama pull nomic-embed-text-v2-moe`）、mxbai-embed-large-v1（`ollama pull mxbai-embed-large`）、snowflake-arctic-embed-l-v2.0（`ollama pull snowflake-arctic-embed2`）、BAAI/bge-m3（`ollama pull bge-m3`），以及Qwen3-Embedding-4B/-8B（`oll
+- 商业产品需要宽松许可证（MIT或Apache-2.0）
+- 基于bge-m3的RetroMAE底座（Snowflake模型卡）
+- **对于以中文为主的语料库，主基准中的六个通用模型不是最强的选择。** 在本测试中，nomic-embed-text-v2在中文/日文内容上领先通用模型组（英文查询→日文/中文文档达84%，见上方多语言质量），而专用或更大的替代模型公布了中文基准（C-MTEB）分数，值得查看。
+- 如果语料以中文为主，不要默认使用主基准中的六个模型。BAAI/bge-large-zh-v1.5（仅中文，MIT）和Qwen3-Embedding-4B（中英混合，Apache-2.0，Matryoshka可降至32维）公布了C-MTEB检索分数。PromptQuorum未测试过这两款，且C-MTEB与本页的retrieval@10是不同指标，请用自己的文档对比。日语为主的语料同理：把面向日语或CJK的模型与通用多语言模型做对比。
+- Voyage AI代码模型（本次未测试）；另有更新的voyage-code-4
+- 本轮我们没有在本地基准测试专用的代码嵌入器——voyage-code-3仅限API，因此无法完全本地运行，开源权重的BAAI/bge-code-v1（Apache-2.0）也不在本次测试范围内。在实际测试的模型中，jina-embeddings-v3是最佳代码检索选择（87%），gte-large（86%、MIT）是许可证最宽松的替代方案。代码重语料库的实用方法：首先对所有内容使用jina-embeddings-v3嵌入，在保留的真实代码查询集上测量retrieval@10，仅在差距确实影响您的结果时才添加第二个代码专用的索引——BAAI/bge-code-v1是自然的自托管候选。
+- **部分嵌入模型要求在每段文本前加一句简短指令，漏掉可能降低检索效果。** nomic-embed-text-v2要求查询前加`search_query: `，文档前加`search_document: `。Qwen3-Embedding建议给查询加任务指令（模型卡称多数任务提升1–5%）。bge-large-en-v1.5提供可选的查询指令。下面的Ollama调用在本地嵌入一个文档分块。
+- ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'
+- **在笔记本或小型服务器上，先从小型本地文本嵌入模型开始，检索效果不够再换大模型。** 下面四个模型PromptQuorum未测试过。参数来自各模型卡，下载大小来自Ollama模型库。
+- jina-embeddings-v5-text-small
+- all-MiniLM-L6-v2体积最小，但长分块会被截断。EmbeddingGemma（约3亿参数，100多种语言）和Qwen3-Embedding-0.6B（100多种语言）是硬件有限时值得先试的两个多语言候选。jina-embeddings-v5-text-small是Jina的新一代模型，其许可证限制商业使用。
+- **bge-large-en-v1.5（BAAI）**——335M参数、1,024维、24层。主要在英文上训练，重点关注检索的对比对。许可证：MIT。优点：英文法律和研究文本中的顶级性能、成熟的生态系统（支持广泛）、微调下文档良好的行为。缺点：仅英文——在多语言查询上下降12–15个百分点。测试中最慢的CPU吞吐量。最适合精度比吞吐量更重要的仅英文RAG。
+- **gte-large（阿里巴巴）**——335M参数、1,024维。在Web对上训练，重点关注通用语义搜索。许可证：MIT。优点：宽松许可证、强大的英文性能、广泛的框架支持（Sentence Transformers、LangChain、LlamaIndex）。缺点：英文聚焦（另有单独的多语言GTE模型）。最适合MIT许可证简化许可审查的商业部署。
+- **snowflake-arctic-embed-l-v2.0（Snowflake）**——568M参数、1,024维，原生支持最多8,192令牌块。许可证：Apache-2.0。优点：长上下文能力（本页多款模型上限为512令牌）、模型卡列出70多个语言标签、企业风格文档上强大。缺点：短块上的中档精度。最适合具有非常长的结构化文档（法律合同、技术手册、监管备案）的语料库，其中8k令牌块有用。
+- **Qwen3-Embedding-4B / -8B（阿里巴巴）**——不在上方的主要6模型基准中，但因中文/CJK和混合语言语料库而收录于此（见中文和CJK RAG部分）。2,560维，支持Matryoshka截断至32维。许可证：Apache-2.0。优点：在本页引用的模型中公布的C-MTEB检索分数最高（77.03，PromptQuorum未测试）、有竞争力的英文性能、完全可自托管。缺点：比主基准中335–570M的模型内存占用更大；8B变体需要GPU才能获得实用的吞吐量。最适合以中文为主或混合中英文的语料库。
+- 集成时务必重新核对许可证。按Hugging Face标注：gte-large、bge-large-en-v1.5、bge-m3为MIT；nomic-embed-text-v2、mxbai-embed-large-v1、snowflake-arctic-embed-l-v2.0、Qwen3-Embedding为Apache-2.0；jina-embeddings-v3开放权重为CC BY-NC 4.0。
+- **2. 语料库是仅英文吗？** →否：继续。是：如果精度最重要则选bge-large-en-v1.5，如果需要宽松许可证（gte-large为MIT，mxbai为Apache-2.0）则选gte-large或mxbai-embed-large-v1。
+- **错误1：不加检查就沿用平台默认嵌入器。** AnythingLLM的内置嵌入器和Open WebUI的默认模型都是all-MiniLM-L6-v2，默认会截断超过256个词片的输入。PrivateGPT当前的配置文件由用户自行指定嵌入模型。PromptQuorum没有对这些默认值做基准测试，切换前后请用自己的文档测量检索效果。
+- 到~1,024维为止，是的。超过此点，否。在基准中，768维nomic-embed-text-v2（88% retrieval@10）总体上落后于1,024维jina-embeddings-v3（92%）4个百分点。扩展到1,536或3,072维（一些商业API）对典型本地RAG通常增益很小。维度成本线性存储：50,000页语料库在768维需要0.9 GB对1,024维1.2 GB对3,072维3.6 GB。Matryoshka技巧——嵌入后截断——无成本提供灵活性。
+- 主基准中的六个模型都没有以中文为主要目标进行训练——最接近的nomic-embed-text-v2在英文查询到中文文档的检索上仅达到84%。对于以中文为主或纯中文的语料库，请改用BAAI/bge-large-zh-v1.5（纯中文、MIT许可证、BAAI公布的C-MTEB检索分数70.46）或Qwen3-Embedding-4B（混合中英文、Apache-2.0、Matryoshka截断）。请参阅上方的[中文和CJK RAG](#chinese-cjk-rag)部分查看完整比较。
+- 对大多数本地RAG场景来说，是的。OpenAI在2024年1月发布时给出text-embedding-3-large的MTEB平均分为64.6；请与当前MTEB排行榜比较，榜上已有更新的开放模型。jina-embeddings-v3在测试语料上仅差2个点。使用OpenAI意味着把文档发给第三方，在隐私或合规要求下可能不可行。实际判断标准是用您自己的查询测retrieval@10。
+- 可以，大多数都可以。`ollama pull`直接从Ollama官方库覆盖了nomic-embed-text-v2（`nomic-embed-text-v2-moe`）、mxbai-embed-large-v1（`mxbai-embed-large`）、snowflake-arctic-embed-l-v2.0（标签 `snowflake-arctic-embed2`）、BAAI/bge-m3（`bge-m3`）以及Qwen3-Embedding-4B/-8B（`qwen3-embedding:4b`／`:8b`）。bge-large-en-v1.5也在其中（`ollama pull bge-
+- 在PromptQuorum基准中，nomic-embed-text-v2在CPU上最快（580块/秒）。内存紧张时，all-MiniLM-L6-v2（Ollama中46MB）、Qwen3-Embedding-0.6B（639MB）和EmbeddingGemma（622MB）是更小的候选，PromptQuorum未测试过它们。见[轻量级模型表](#lightweight-models)。
+- 有些需要。nomic-embed-text-v2要求`search_query: `和`search_document: `。Qwen3-Embedding建议给查询加任务指令，bge-large-en-v1.5提供可选指令。建索引和检索时应遵循模型卡、使用同一约定。
+- 本基准中日语与中文合并的跨语言测试集里，nomic-embed-text-v2最高（90%），其次是jina-embeddings-v3（84%），没有单独的日语数据。BAAI/bge-m3、Qwen3-Embedding和EmbeddingGemma标称支持100多种语言，PromptQuorum未在日语上测试过。请用自己的日语文档测量。
+- MIT（gte-large、bge-large-en-v1.5、bge-m3）或Apache-2.0（nomic-embed-text-v2、mxbai-embed-large-v1、snowflake-arctic-embed-l-v2.0、Qwen3-Embedding）模型可在许可条款下商用。jina-embeddings-v3开放权重为CC BY-NC 4.0，未另行授权不可商用。EmbeddingGemma有单独的Gemma条款。上线前请阅读当前许可证。
+- 模型卡: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1)
+- 模型卡: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)
+- 模型卡: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)
+- 模型卡: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina-em
+- Ollama模型库 (下载大小): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)
+- 默认嵌入设置: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main/settings.y
+- [OpenAI：text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (每百万token价格), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)
+- هل ستُشغّل هذه النماذج عبر ⁨Ollama⁩؟ يغطي أمر ⁨`ollama pull`⁩ 4 من النماذج الستة هنا بالإضافة إلى اختيارات الصينية/CJK: ⁨nomic-embed-text-v2⁩ (⁨`ollama pull nomic-embed-text-v2-moe`⁩)، و⁨mxbai-embed-large-v1⁩ (⁨`ollama pull mxbai-embed-large`⁩)، و⁨snowflake-arctic-embed-l-v2.0⁩ (⁨`ollama pull snowfl
+- مجموعة مختلطة اللغات مع GPU وتريد أفضل دقة إجمالية
+- قانوني أو بحثي بالإنجليزية فقط مع GPU والدقة حاسمة
+- حاسوب محمول بالمعالج فقط وتريد دقة مقبولة دون GPU
+- تحتاج ترخيصاً متساهلاً (MIT أو Apache-2.0) لمنتج تجاري
+- gte-large أو mxbai-embed-large-v1
+- وثائق طويلة (أجزاء 8 آلاف رمز فأكثر) ومتعددة اللغات
+- تريد مرونة بتر الأبعاد لاحقاً (ضبط كلفة التخزين)
+- jina-embeddings-v3 (Matryoshka)
+- مجموعة كثيفة الكود (TypeScript وPython وRust)
+- لا شيء من الستة — استخدم مضمِّن كود (BAAI/bge-code-v1 أو voyage-code-3)
+- تعدد اللغات هو المتطلب الأهم مع GPU
+- BAAI/bge-m3 (ليس ضمن هذا المعيار، متخصص في تعدد اللغات)
+- كيف اختبرنا 6 نماذج تضمين على 4 أنواع من الوثائق
+- **الأجزاء نفسها ومجموعة الاستعلامات نفسها وخط الاسترجاع نفسه. المتغير الوحيد هو المضمِّن.** جميع الأرقام أدناه من هذا التشغيل المضبوط الواحد.
+- **العتاد:** NVIDIA RTX 4070 (ذاكرة 12 GB وذاكرة نظام 32 GB) على Windows 11 لأرقام GPU؛ وApple M3 Pro (ذاكرة موحدة 18 GB دون GPU منفصل) لأرقام المعالج. كُرر كل تشغيل ثلاث مرات والأرقام المذكورة هي الوسيط.
+- **المجموعة:** أربع مجموعات وثائق، نحو 1200 صفحة لكل منها. الأولى عقود إيجار عقاري تجاري واتفاقيات خدمات رئيسية (قانونية). الثانية أوراق بحثية عن المحولات والاسترجاع من arXiv. الثالثة كود TypeScript وPython من قاعدة Next.js عامة. الرابعة تصديرات ويكي هندسي داخلي بالإنجليزية والألمانية والفرنسية واليا
+- **التقطيع:** 256 رمزاً ثابتة بتداخل 32 رمزاً، بأداة التقطيع نفسها لكل النماذج.
+- **مخزن المتجهات:** Qdrant 1.x في الوضع المحلي، تشابه جيب التمام، top-K=10، بإعداد متطابق للنماذج الستة مع إعادة فهرسة نظيفة بين التشغيلات.
+- **مجموعة الاستعلامات:** 100 استعلام، 25 لكل نوع وثيقة، كتبها قراء متخصصون وقُيّمت تقييماً أعمى مقابل مفتاح إجابات معروف. retrieval@10 = نسبة الاستعلامات التي يظهر فيها الجزء المرجعي ضمن أعلى 10 نتائج.
+- **قياس السرعة:** أجزاء في الثانية بحجم دفعة 32 بعد إحماء 1000 جزء ثم 10000 جزء مقيسة. قيست الذاكرة عند ذروة الحجم المقيم أثناء التضمين.
+- **ما لم نختبره:** جودة الإجابة من البداية إلى النهاية. نموذج المحادثة متطابق (Llama 3.1 8B Q4_K_M) في كل التشغيلات، ونعزل الاسترجاع هنا ليكون المضمِّن هو المتغير الوحيد.
+- عُطّل الوصول إلى الشبكة بعد تنزيل النماذج. جرى كل الاستدلال محلياً — وتأكد ذلك عبر Wireshark على Windows وLittle Snitch على macOS. ستة نماذج × أربع مجموعات وثائق × ثلاثة تشغيلات = 72 مجموعة مفهرسة إضافة إلى تضمينات 100 استعلام لكل منها.
+- مبني على قاعدة RetroMAE من bge-m3 (بطاقة Snowflake)
+- **768 بُعداً (nomic-embed-text-v2):** 768 × 4 بايت = 3 KB لكل جزء. مجموعة من 5000 صفحة مقطعة إلى 256 رمزاً (نحو 30000 جزء) تحتاج نحو 90 MB للمتجهات وحدها.
+- **1024 بُعداً (البقية):** 4 KB لكل جزء، أي نحو 120 MB للمجموعة نفسها. يزيد التخزين خطياً: مجموعة من 50000 صفحة تحتاج 1.2 GB عند 1024 بُعداً مقابل 0.9 GB عند 768.
+- **تعلم تمثيل Matryoshka:** دُرّب jina-embeddings-v3 وnomic-embed-text-v2 بحيث يمكن بتر المتجه إلى 768 أو 512 أو 256 أو حتى 128 بُعداً مع استرجاع جيد. البتر مجرد قص للمصفوفة دون إعادة تضمين. قسنا انخفاض retrieval@10 بنحو نقطة عند 512 بُعداً ونحو 3 نقاط عند 256 ونحو 7 نقاط عند 128.
+- **التكمية:** تكمية int8 للمتجهات المخزنة تقلل التخزين إلى النصف وتقلل زمن الاسترجاع إلى النصف تقريباً مع انخفاض retrieval@10 بنحو 0.5 نقطة مئوية في اختبارنا. تستحق لأي مجموعة تتجاوز 25000 جزء.
+- **الذاكرة وقت الاستدلال:** يُحمّل النموذج في الذاكرة مرة واحدة. يشغل nomic-embed-text-v2 نحو 1.2 GB، ونماذج 1024 بُعداً بين 1.9 و2.4 GB. لا يتجاوز أي من الستة 3 GB حتى على bf16.
+- **التخزين في الإنتاج:** لمجموعة من 50000 صفحة يكون حجم قاعدة المتجهات على القرص 0.9 GB (768 بُعداً) ← 1.2 GB (1024 بُعداً) ← 0.6 GB (1024 بُعداً مع تكمية int8). وتتناسب كلفة النسخ الاحتياطي والمزامنة والتحديث مع هذا الرقم.
+- إذا كانت كلفة التخزين مهمة، فضمّن بـjina-embeddings-v3 عند 1024 بُعداً وابتر إلى 512 للتخزين. تحصل على دقة النموذج الكامل بنصف كلفة التخزين بخسارة نحو نقطة مئوية في retrieval@10. ولا يمكن التراجع عن البتر إلا إذا احتفظت بالمتجهات الكاملة.
+- **بالنسبة للمجموعات ذات الثقل الصيني، النماذج الستة العامة في المعيار الرئيسي ليست الخيار الأقوى.** في هذا الاختبار، تصدَّر nomic-embed-text-v2 مجموعة النماذج العامة على المحتوى الصيني/الياباني (84% استعلام إنجليزي → وثيقة يابانية/صينية، انظر الجودة متعددة اللغات أعلاه)، وتنشر بدائل متخصصة أو أكبر ن
+- C-MTEB للاسترجاع 70.46 (BAAI)
+- C-MTEB للاسترجاع 77.03 (Qwen)
+- لا توجد قيمة C-MTEB في البطاقة
+- إذا كانت الصينية هي الغالبة في مجموعتك، فلا تعتمد افتراضياً على النماذج الستة في المعيار الرئيسي. ينشر BAAI/bge-large-zh-v1.5 (صيني فقط، MIT) وQwen3-Embedding-4B (صيني وإنجليزي، Apache-2.0، مع Matryoshka حتى 32 بُعداً) نتائج استرجاع C-MTEB. لم تختبرهما PromptQuorum، وC-MTEB مقياس مختلف عن retrieval@
+- نموذج الكود من Voyage AI (لم يُختبر هنا)؛ voyage-code-4 أحدث
+- لم نختبر محلياً مُضمِّن كود مخصصاً في هذه الجولة — voyage-code-3 متاح عبر API فقط، فلا يمكن تشغيله محلياً بالكامل، وBAAI/bge-code-v1 مفتوح الأوزان (Apache 2.0) كان خارج نطاق هذا الاختبار. بين النماذج المُختبَرة فعلياً، jina-embeddings-v3 هو أفضل اختيار لاسترجاع الكود (87%)، وgte-large (86%، ترخيص MI
+- بادئات الاستعلام والوثيقة: راجع بطاقة النموذج
+- **تتوقع بعض نماذج التضمين تعليمة قصيرة قبل كل نص، وإغفالها قد يُضعف الاسترجاع.** يتطلب nomic-embed-text-v2 البادئة `search_query: ` قبل الاستعلامات و`search_document: ` قبل الوثائق. ويوصي Qwen3-Embedding بتعليمة مهمة للاستعلامات (تذكر بطاقته تحسناً بين 1 و5% في معظم المهام). ويذكر bge-large-en-v1.5 
+- ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'
+- نماذج تضمين نصوص محلية خفيفة (لم تُختبر هنا)
+- **على حاسوب محمول أو خادم صغير، ابدأ بنموذج تضمين نصوص محلي صغير ولا تنتقل إلى الأكبر إلا إذا قصر الاسترجاع.** لم تختبر PromptQuorum النماذج الأربعة أدناه. المواصفات من بطاقات النماذج وأحجام التنزيل من مكتبة Ollama.
+- jina-embeddings-v5-text-small
+- all-MiniLM-L6-v2 هو الأصغر لكنه يقطع الأجزاء الطويلة. وEmbeddingGemma (نحو 300 مليون معامل وأكثر من 100 لغة) وQwen3-Embedding-0.6B (أكثر من 100 لغة) هما المرشحان متعددا اللغات اللذان يستحقان التجربة أولاً على عتاد محدود. أما jina-embeddings-v5-text-small فهو الجيل الأحدث من Jina وترخيصه يقيّد الاستخ
+- **nomic-embed-text-v2** — مزيج خبراء مفتوح الأوزان (475 مليون معامل إجمالاً ونحو 305 ملايين نشطة لكل رمز). دُرّب على 1.6 مليار زوج بأكثر من 100 لغة. الترخيص Apache-2.0. نقاط القوة: سرعة المعالج (5 أضعاف نظرائه ذوي 1024 بُعداً) واسترجاع قوي عبر اللغات وأصغر بصمة ذاكرة. نقاط الضعف: سقف 768 بُعداً. الأ
+- **bge-large-en-v1.5 (BAAI)** — 335 مليون معامل و1024 بُعداً و24 طبقة، مدرّب أساساً على الإنجليزية. الترخيص MIT. نقاط القوة: من الأعلى على النصوص القانونية والبحثية الإنجليزية ومنظومة ناضجة ومدعومة على نطاق واسع. نقاط الضعف: إنجليزي فقط وينخفض 12–15 نقطة على الاستعلامات متعددة اللغات وأبطأ إنتاجية عل
+- **gte-large (Alibaba)** — 335 مليون معامل و1024 بُعداً، مدرّب على أزواج الويب للبحث الدلالي العام. الترخيص MIT. نقاط القوة: ترخيص متساهل وأداء إنجليزي قوي ودعم واسع (Sentence Transformers وLangChain وLlamaIndex). نقاط الضعف: يركز على الإنجليزية (توجد نماذج GTE متعددة اللغات منفصلة).
+- **mxbai-embed-large-v1 (Mixedbread)** — 335 مليون معامل و1024 بُعداً. الترخيص Apache-2.0. نقاط القوة: أداء إنجليزي متوازن واسترجاع عبر اللغات أفضل قليلاً من bge-large. نقاط الضعف: مجتمع أصغر من bge أو gte. الأنسب لـRAG إنجليزي بترخيص متساهل.
+- **snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568 مليون معامل و1024 بُعداً ويدعم أجزاء حتى 8192 رمزاً. الترخيص Apache-2.0. نقاط القوة: سياق طويل (عدة نماذج هنا سقفها 512 رمزاً) وأكثر من 70 وسم لغة في بطاقته. نقاط الضعف: دقة متوسطة على الأجزاء القصيرة. الأنسب للوثائق المنظمة الطويلة جداً.
+- **jina-embeddings-v3 (Jina AI)** — 570 مليون معامل و1024 بُعداً مع بتر Matryoshka إلى 768/512/256، ومهيآت LoRA خاصة بالمهام، ودعم 89 لغة. الترخيص CC BY-NC 4.0 للأوزان المفتوحة (الاستخدام التجاري يحتاج ترخيصاً مدفوعاً). نقاط القوة: أفضل دقة استرجاع إجمالية في هذا المعيار. نقاط الضعف: الترخيص للنشر ال
+- **Qwen3-Embedding-4B / -8B (Alibaba)** — ليس ضمن معيار الستة أعلاه، لكنه مدرج للمجموعات الصينية/CJK والمختلطة (انظر قسم الصينية وCJK). 2560 بُعداً (4B) مع Matryoshka حتى 32 بُعداً. الترخيص Apache-2.0. نقاط القوة: أعلى نتيجة استرجاع C-MTEB منشورة بين النماذج المذكورة هنا (77.03، لم تختبرها PromptQuor
+- تحقق دائماً من الترخيص عند الدمج. وفق Hugging Face: ‏gte-large وbge-large-en-v1.5 وbge-m3 بترخيص MIT؛ وnomic-embed-text-v2 وmxbai-embed-large-v1 وsnowflake-arctic-embed-l-v2.0 وQwen3-Embedding بترخيص Apache-2.0؛ والأوزان المفتوحة لـjina-embeddings-v3 بترخيص CC BY-NC 4.0.
+- الاستضافة الذاتية مقابل OpenAI text-embedding-3-large: الكلفة لكل مليون رمز
+- **التضمين المستضاف ذاتياً شبه مجاني على نطاق واسع.** الكلفة الوحيدة المعتبرة هي الكهرباء وإهلاك العتاد، وكلتاهما ضئيلة مقارنة بأسعار API لأي مجموعة تتجاوز بضعة آلاف صفحة.
+- API سحابي؛ البيانات تغادر جهازك
+- jina-embeddings-v3 على RTX 4070
+- أفضل دقة محلية؛ CC BY-NC — تحقق للاستخدام التجاري
+- bge-large-en-v1.5 على RTX 4070
+- أفضل دقة إنجليزية؛ ترخيص MIT
+- nomic-embed-text-v2 على RTX 4070
+- أعلى إنتاجية GPU؛ متعدد اللغات؛ Apache-2.0
+- nomic-embed-text-v2 على معالج M3 Pro
+- لمجموعة من 5000 صفحة (نحو 5 ملايين رمز بمعدل 1000 رمز للصفحة) تتقاضى OpenAI نحو $0.65 لكل إعادة فهرسة كاملة. الكلفة الحقيقية هي خروج البيانات: كل جزء يغادر جهازك، وكثير من أنظمة الامتثال لا تسمح بذلك. التضمين المستضاف ذاتياً خيار خصوصية وتحكم أولاً ثم خيار كلفة.
+- **1. هل لديك GPU للفهرسة؟** لا: nomic-embed-text-v2 (5 أضعاف سرعة المعالج). نعم: تابع.
+- **2. هل المجموعة إنجليزية فقط؟** لا: تابع. نعم: bge-large-en-v1.5 إذا كانت الدقة الأهم، أو gte-large (MIT) أو mxbai-embed-large-v1 (Apache-2.0) إذا أردت ترخيصاً متساهلاً.
+- **3. هل الوثائق طويلة جداً (أجزاء 8 آلاف رمز فأكثر)؟** نعم: snowflake-arctic-embed-l-v2.0. لا: تابع.
+- **4. هل تحتاج إلى بتر الأبعاد لاحقاً لخفض التخزين؟** نعم: jina-embeddings-v3 (Matryoshka). لا: تابع.
+- **5. هل النشر منتج تجاري؟** نعم: تجنب jina-embeddings-v3 (CC BY-NC) ما لم تشترِ الترخيص التجاري، واستخدم nomic-embed-text-v2 (Apache-2.0) أو BAAI/bge-m3 (MIT).
+- **عند التردد: jina-embeddings-v3.** أعلى دقة عامة في المعيار والنموذج الوحيد الذي يبقى فوق 87% على كل نوع وثيقة، حيث يسمح الترخيص.
+- **الخطأ 1: الإبقاء على مضمِّن المنصة الافتراضي دون فحصه.** المضمِّن المدمج في AnythingLLM والافتراضي في Open WebUI هو all-MiniLM-L6-v2 الذي يقطع افتراضياً ما يزيد على 256 جزء كلمة. ويترك ملف إعدادات PrivateGPT الحالي اختيار نموذج التضمين لك. لم تقِس PromptQuorum هذه الإعدادات الافتراضية، فقِس الاستر
+- **الخطأ 2: اختيار نموذج 1024 بُعداً بينما يكفي 768.** الربح الهامشي نادراً ما يبرر مضاعفة التخزين وبطء المعالج بخمسة أضعاف. يصل nomic-embed-text-v2 إلى 88%.
+- **الخطأ 3: مضمِّن إنجليزي فقط لمجموعة متعددة اللغات.** bge-large-en-v1.5 من الأفضل في الإنجليزية ومن الأسوأ على اليابانية والصينية. قِس على بياناتك.
+- **الخطأ 4: تجاهل الترخيص.** أوزان jina-embeddings-v3 المفتوحة بترخيص CC BY-NC، وشحنها في منتج مدفوع دون ترخيص تجاري مشكلة قانونية. تحقق من الترخيص عند الدمج.
+- **الخطأ 5: الاختبار على مجموعة صغيرة جداً.** تبدو النماذج الستة ممتازة على 100 وثيقة، وتتضح الفروق بعد نحو 5000 جزء. اختبر على 5000 جزء على الأقل من محتواك.
+- **الخطأ 6: نسيان أن تبديل المضمِّن يفرض إعادة فهرسة كاملة.** لا تدعم أي منصة RAG محلية الترحيل التدريجي. كل تبديل يكلف 30–90 دقيقة لكل 5000 صفحة. اختر مرة واحدة وبدّل عن قصد.
+- حتى ~1024 بُعداً، نعم. بعد ذلك، لا. في المعيار، nomic-embed-text-v2 بـ768 بُعداً (88% retrieval@10) يتأخر عن jina-embeddings-v3 بـ1024 بُعداً (92%) بـ4 نقاط مئوية. التوسع إلى 1536 أو 3072 بُعداً (بعض API التجارية) لا يضيف عادةً إلا القليل في RAG المحلي المعتاد. الأبعاد تُكلّف التخزين خطياً: مجموعة م
+- لم يُدرَّب أيٌّ من النماذج الستة في المعيار الرئيسي والصينية هدف أساسي — أقربها، nomic-embed-text-v2، يصل فقط إلى 84% في استرجاع استعلام إنجليزي إلى وثيقة صينية. للمجموعات ذات الغالبية الصينية أو الصينية الصرفة، استخدم BAAI/bge-large-zh-v1.5 (صيني صرف، ترخيص MIT، نتيجة استرجاع C-MTEB قدرها 70.46 نشر
+- لمعظم حالات RAG المحلي، نعم. أعلنت OpenAI متوسط MTEB قدره 64.6 لنموذج text-embedding-3-large عند إطلاقه في يناير 2024؛ قارنه بلوحة ترتيب MTEB الحالية التي تضم نماذج مفتوحة أحدث. جاء jina-embeddings-v3 على بُعد نقطتين في مجموعة الاختبار. مسار OpenAI يرسل وثائقك إلى طرف ثالث، وقد يستبعده ذلك عند وجود 
+- نعم، لمعظمها. يغطي أمر ⁨`ollama pull`⁩ كلاً من ⁨nomic-embed-text-v2⁩ (⁨`nomic-embed-text-v2-moe`⁩)، و⁨mxbai-embed-large-v1⁩ (⁨`mxbai-embed-large`⁩)، و⁨snowflake-arctic-embed-l-v2.0⁩ (⁨الوسم `snowflake-arctic-embed2`⁩)، و⁨BAAI/bge-m3⁩ (⁨`bge-m3`⁩)، و⁨Qwen3-Embedding-4B/-8B⁩ (⁨`qwen3-embedding:4b`⁩ / 
+- أي نموذج تضمين خفيف أشغّله على حاسوب محمول بلا GPU؟
+- في معيار PromptQuorum كان nomic-embed-text-v2 الأسرع على المعالج (580 جزءاً في الثانية). وإذا كانت الذاكرة محدودة فإن all-MiniLM-L6-v2 (46 ميجابايت في Ollama) وQwen3-Embedding-0.6B (639 ميجابايت) وEmbeddingGemma (622 ميجابايت) مرشحات أصغر لم تختبرها PromptQuorum. راجع [جدول النماذج الخفيفة](#lightwe
+- هل تحتاج نماذج التضمين المحلية إلى بادئات للاستعلام؟
+- بعضها نعم. يتطلب nomic-embed-text-v2 البادئتين `search_query: ` و`search_document: `. ويوصي Qwen3-Embedding بتعليمة مهمة للاستعلامات، ويذكر bge-large-en-v1.5 تعليمة اختيارية. استخدم الاصطلاح نفسه عند الفهرسة والبحث وفق بطاقة النموذج.
+- أي نموذج تضمين محلي للوثائق اليابانية؟
+- في المجموعة متعددة اللغات التي تجمع اليابانية والصينية في هذا المعيار كان nomic-embed-text-v2 الأعلى (90%) ثم jina-embeddings-v3 (84%). ولا يوجد رقم لليابانية وحدها. تذكر BAAI/bge-m3 وQwen3-Embedding وEmbeddingGemma أكثر من 100 لغة، ولم تختبرها PromptQuorum على اليابانية. قِس على وثائقك.
+- هل هذه النماذج مجانية للاستخدام التجاري؟
+- النماذج بترخيص MIT (gte-large وbge-large-en-v1.5 وbge-m3) أو Apache-2.0 (nomic-embed-text-v2 وmxbai-embed-large-v1 وsnowflake-arctic-embed-l-v2.0 وQwen3-Embedding) تسمح بالاستخدام التجاري وفق شروطها. أما الأوزان المفتوحة لـjina-embeddings-v3 فبترخيص CC BY-NC 4.0 الذي يستبعد الاستخدام التجاري دون ترخ
+- بطاقة النموذج: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large
+- بطاقة النموذج: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)
+- بطاقة النموذج: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)
+- بطاقة النموذج: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jina
+- مكتبة Ollama (أحجام التنزيل): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)
+- التضمين الافتراضي: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main
+- [OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (السعر لكل مليون رمز), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)
+- jina-embeddings-v3가 최고의 범용 모델입니다 — 4가지 문서 유형에서 92% retrieval@10, 네이티브 다국어 지원, 그리고 Matryoshka 차원 절단 기능을 통해 코퍼스를 재임베딩하지 않고도 벡터 크기를 1,024에서 512 또는 256차원으로 줄일 수 있습니다. 코퍼스가 영어 전용이고 다국어 지원보다 정확도가 더 중요하다면 bge-large-en-v1.5를 사용하십시오. 법률 및 연구 텍스트에서 jina보다 약 3점 높습니다. CPU 전용 추론이 필수 조건이라면 nomic-embed-text-v2를 사용
+- Ollama로 이 모델들을 실행하시나요? `ollama pull`은 여기 6개 모델 중 4개와 중국어/CJK 추천 모델까지 지원합니다: nomic-embed-text-v2(`ollama pull nomic-embed-text-v2-moe`), mxbai-embed-large-v1(`ollama pull mxbai-embed-large`), snowflake-arctic-embed-l-v2.0(`ollama pull snowflake-arctic-embed2`), BAAI/bge-m3(`ollama pull bge-m3`), 그리고 
+- 상업 제품을 위한 허용적 라이선스(MIT 또는 Apache-2.0)가 필요
+- bge-m3 RetroMAE 기반(Snowflake 모델 카드)
+- **중국어 비중이 높은 코퍼스의 경우, 주 벤치마크의 6개 범용 모델은 가장 강력한 선택지가 아닙니다.** 이 테스트에서 nomic-embed-text-v2가 중국어/일본어 콘텐츠에서 범용 모델 그룹을 선도하였지만(영어 쿼리 → 일어/중어 문서 84%, 위의 다국어 품질 참조), 목적에 맞게 설계되었거나 더 큰 대안들은 중국어 벤치마크(C-MTEB) 점수를 공개하고 있어 확인할 만합니다.
+- C-MTEB 검색 70.46 (BAAI 공개)
+- C-MTEB 검색 77.03 (Qwen 공개)
+- 중국어가 중심인 코퍼스라면 주 벤치마크의 6개 모델을 기본값으로 삼지 마십시오. BAAI/bge-large-zh-v1.5(중국어 전용, MIT)와 Qwen3-Embedding-4B(중국어/영어 혼합, Apache-2.0, 32차원까지 Matryoshka)는 C-MTEB 검색 점수를 공개합니다. PromptQuorum은 두 모델을 테스트하지 않았고, C-MTEB는 이 페이지의 retrieval@10과 다른 지표이므로 자체 문서로 비교하십시오. 일본어 중심 코퍼스도 마찬가지로 일본어/CJK 특화 모델과 범용 다국어 모델을 비교하십시오.
+- Voyage AI 코드 모델(이 테스트 미포함). 최신 voyage-code-4도 있음
+- 공개된 오픈 웨이트 코드 전문 모델 (이 로컬 테스트 미포함)
+- 전용 코드 임베더가 필요한 셀프 호스팅 코퍼스
+- 이번 라운드에서는 전용 오픈 웨이트 코드 임베더를 로컬로 벤치마크하지 않았습니다 — voyage-code-3는 API 전용이므로 완전히 로컬로 실행할 수 없습니다. 실제로 테스트한 셀프 호스팅 가능한 모델 중에서는 jina-embeddings-v3가 최고의 코드 검색 선택지이며(87%), gte-large(86%, MIT)가 최고의 허용적 라이선스 대안입니다. 코드가 많은 코퍼스를 위한 실용적인 접근법: 먼저 jina-embeddings-v3로 모두 임베딩하고, 실제 코드 쿼리로 구성된 보류 세트에서 retrieval@10을 측정한
+- **일부 임베딩 모델은 각 텍스트 앞에 짧은 지시문을 요구하며, 빠뜨리면 검색 성능이 떨어질 수 있습니다.** nomic-embed-text-v2는 쿼리 앞에 `search_query: `, 문서 앞에 `search_document: `가 필요합니다. Qwen3-Embedding은 쿼리에 작업 지시문을 권장합니다(모델 카드 기준 대부분의 작업에서 1~5% 향상). bge-large-en-v1.5는 선택적 쿼리 지시문을 안내합니다. 아래 Ollama 호출은 문서 청크 하나를 로컬에서 임베딩합니다.
+- ollama pull nomic-embed-text-v2-moe\n\ncurl http://localhost:11434/api/embed -d \'{\n  "input": "search_document: Your text chunk goes here.",\n  "model": "nomic-embed-text-v2-moe"\n}\'
+- 가벼운 로컬 텍스트 임베딩 모델 (이 페이지에서 벤치마크하지 않음)
+- **노트북이나 소형 서버에서는 작은 로컬 텍스트 임베딩 모델로 시작하고, 검색 성능이 부족할 때만 더 큰 모델로 바꾸십시오.** 아래 네 모델은 PromptQuorum이 테스트하지 않았습니다. 사양은 각 모델 카드, 다운로드 크기는 Ollama 라이브러리 기준입니다.
+- jina-embeddings-v5-text-small
+- all-MiniLM-L6-v2는 가장 작지만 긴 청크는 잘립니다. EmbeddingGemma(약 3억 파라미터, 100개 이상 언어)와 Qwen3-Embedding-0.6B(100개 이상 언어)는 하드웨어가 제한적일 때 먼저 시험할 만한 다국어 후보입니다. jina-embeddings-v5-text-small은 Jina의 최신 세대이며 라이선스가 상업적 사용을 제한합니다.
+- **bge-large-en-v1.5 (BAAI)** — 335M 파라미터, 1,024차원, 24레이어. 검색 중심 대조 쌍으로 주로 영어로 훈련. 라이선스: MIT. 장점: 영어 법률 및 연구 텍스트에서 최고 수준 성능, 성숙한 에코시스템(폭넓게 지원), 파인튜닝 하에서 잘 문서화된 동작. 단점: 영어 전용 — 다국어 쿼리에서 12–15점 하락. 테스트에서 CPU 성능 가장 느림. 최적 용도: 인덱싱 속도보다 정확도가 더 중요한 영어 전용 RAG.
+- **gte-large (Alibaba)** — 335M 파라미터, 1,024차원. 범용 의미 검색에 초점을 맞춘 웹 쌍으로 훈련. 라이선스: MIT. 장점: 허용적 라이선스, 강력한 영어 성능, 광범위한 프레임워크 지원(Sentence Transformers, LangChain, LlamaIndex). 단점: 영어 중심(다국어 GTE 모델은 별도로 존재). 최적 용도: MIT 라이선스가 라이선스 검토를 단순화하는 상업 배포.
+- **snowflake-arctic-embed-l-v2.0 (Snowflake)** — 568M 파라미터, 1,024차원, 최대 8,192 토큰 청크를 네이티브로 지원. 라이선스: Apache-2.0. 장점: 긴 컨텍스트 용량(여기의 여러 모델은 512 토큰이 상한), 모델 카드의 언어 태그 70개 이상, 기업 문서에서 탄탄함. 단점: 짧은 청크에서 중간 정확도. 최적 용도: 8k 토큰 청크가 유용한 매우 긴 구조화 문서(법률 계약서, 기술 매뉴얼, 규제 서류)를 가진 코퍼스.
+- **Qwen3-Embedding-4B / -8B (Alibaba)** — 위의 주 6개 모델 벤치마크에는 포함되지 않았지만, 중국어/CJK 및 혼합 언어 코퍼스를 위해 여기에 포함하였습니다(중국어 및 CJK RAG 섹션 참조). 2,560차원에 32차원까지 Matryoshka 절단 지원. 라이선스: Apache-2.0. 장점: 여기 인용한 모델 중 공개 C-MTEB 검색 점수가 가장 높음(77.03, PromptQuorum 미테스트), 경쟁력 있는 영어 성능, 완전한 셀프 호스팅 가능. 단점: 주 벤치마크의 335–570M 모델보다
+- 통합 시점에 라이선스를 반드시 다시 확인하십시오. Hugging Face 표기 기준 gte-large, bge-large-en-v1.5, bge-m3는 MIT, nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding은 Apache-2.0, jina-embeddings-v3 오픈 웨이트는 CC BY-NC 4.0입니다.
+- 클라우드 API이며 데이터가 기기 밖으로 나감
+- **2. 코퍼스가 영어 전용입니까?** → 아니오: 계속. 예: 정확도가 최우선이면 bge-large-en-v1.5, 허용적 라이선스가 필요하면(gte-large는 MIT, mxbai는 Apache-2.0) gte-large 또는 mxbai-embed-large-v1.
+- **실수 1: 플랫폼 기본 임베더를 확인 없이 그대로 사용.** AnythingLLM 내장 임베더와 Open WebUI 기본값은 all-MiniLM-L6-v2이며, 기본 설정에서 256 워드피스를 넘는 입력은 잘립니다. PrivateGPT의 현재 설정 파일은 임베딩 모델을 사용자가 지정하도록 되어 있습니다. PromptQuorum은 이 기본값들을 벤치마크하지 않았으므로, 교체 전후에 자체 문서로 검색 성능을 측정하십시오.
+- ~1,024차원까지는 그렇습니다. 그 이상에서는 아닙니다. 벤치마크에서 768차원 nomic-embed-text-v2(88% retrieval@10)는 전체적으로 1,024차원 jina-embeddings-v3(92%)보다 4점 낮았습니다. 1,536 또는 3,072차원으로 확장하면(일부 상업 API) 일반적인 로컬 RAG에서는 대개 이득이 작습니다. 차원은 저장 비용을 선형으로 증가시킵니다: 5만 페이지 코퍼스는 768차원에서 0.9 GB, 1,024차원에서 1.2 GB, 3,072차원에서 3.6 GB가 필요합니다. Matryos
+- 주 벤치마크의 6개 모델 중 어느 것도 중국어를 주요 대상으로 훈련되지 않았습니다 — 가장 가까운 nomic-embed-text-v2도 영어 쿼리에서 중국어 문서로의 검색에서 84%에 그칩니다. 중국어가 다수이거나 중국어 전용인 코퍼스의 경우, 대신 BAAI/bge-large-zh-v1.5(중국어 전용, MIT 라이선스, BAAI가 공개한 C-MTEB 검색 점수 70.46) 또는 Qwen3-Embedding-4B(중국어/영어 혼합, Apache-2.0, Matryoshka 절단)를 사용하십시오. 전체 비교는 위의 [중국어 및 CJK
+- 대부분의 로컬 RAG 사용 사례에서는 그렇습니다. OpenAI는 2024년 1월 출시 당시 text-embedding-3-large의 MTEB 평균을 64.6으로 발표했습니다. 더 최신 공개 모델이 올라온 현재 MTEB 리더보드와 비교해 보십시오. jina-embeddings-v3는 테스트 코퍼스에서 2점 차이까지 근접했습니다. OpenAI를 사용하면 문서가 제3자에게 전송되므로 개인정보나 컴플라이언스 요건이 있으면 사용할 수 없을 수 있습니다. 실질적인 판단 기준은 자체 쿼리로 측정한 retrieval@10입니다.
+- 네, 대부분 가능합니다. `ollama pull`은 nomic-embed-text-v2(`nomic-embed-text-v2-moe`), mxbai-embed-large-v1(`mxbai-embed-large`), snowflake-arctic-embed-l-v2.0(태그 `snowflake-arctic-embed2`), BAAI/bge-m3(`bge-m3`), Qwen3-Embedding-4B/-8B(`qwen3-embedding:4b` / `:8b`)를 Ollama 공식 라이브러리에서 직접 지원합니다. bge-large-en-v
+- GPU 없는 노트북에서 쓸 가벼운 임베딩 모델은 무엇입니까?
+- PromptQuorum 벤치마크에서는 nomic-embed-text-v2가 CPU에서 가장 빨랐습니다(580 chunks/초). 메모리가 빠듯하면 all-MiniLM-L6-v2(Ollama 46 MB), Qwen3-Embedding-0.6B(639 MB), EmbeddingGemma(622 MB)가 더 작은 후보이며 PromptQuorum은 이들을 테스트하지 않았습니다. [가벼운 모델 표](#lightweight-models)를 참고하십시오.
+- 로컬 임베딩 모델에 쿼리 접두어가 필요합니까?
+- 일부는 필요합니다. nomic-embed-text-v2는 `search_query: `와 `search_document: `를 요구합니다. Qwen3-Embedding은 쿼리에 작업 지시문을 권장하고 bge-large-en-v1.5는 선택적 지시문을 안내합니다. 모델 카드에 따라 색인과 검색에 같은 규칙을 사용하십시오.
+- 일본어 문서에는 어떤 로컬 임베딩 모델을 써야 합니까?
+- 이 벤치마크의 일본어·중국어 결합 교차언어 세트에서는 nomic-embed-text-v2가 가장 높았고(90%) 그다음이 jina-embeddings-v3(84%)였습니다. 일본어 단독 수치는 없습니다. BAAI/bge-m3, Qwen3-Embedding, EmbeddingGemma는 100개 이상 언어를 지원한다고 안내하지만 PromptQuorum은 일본어로 테스트하지 않았습니다. 자체 일본어 문서로 측정하십시오.
+- 이 임베딩 모델들은 상업적 사용도 무료입니까?
+- MIT(gte-large, bge-large-en-v1.5, bge-m3) 또는 Apache-2.0(nomic-embed-text-v2, mxbai-embed-large-v1, snowflake-arctic-embed-l-v2.0, Qwen3-Embedding) 모델은 해당 조건에 따라 상업적으로 사용할 수 있습니다. jina-embeddings-v3 오픈 웨이트는 CC BY-NC 4.0이라 별도 라이선스 없이는 상업적 사용이 불가합니다. EmbeddingGemma는 별도의 Gemma 약관이 있습니다. 배포 전에 최신 라이선스를 읽
+- 모델 카드: [nomic-embed-text-v2-moe](https://huggingface.co/nomic-ai/nomic-embed-text-v2-moe), [bge-large-en-v1.5](https://huggingface.co/BAAI/bge-large-en-v1.5), [gte-large](https://huggingface.co/thenlper/gte-large), [mxbai-embed-large-v1](https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1)
+- 모델 카드: [snowflake-arctic-embed-l-v2.0](https://huggingface.co/Snowflake/snowflake-arctic-embed-l-v2.0), [jina-embeddings-v3](https://huggingface.co/jinaai/jina-embeddings-v3), [bge-m3](https://huggingface.co/BAAI/bge-m3), [bge-code-v1](https://huggingface.co/BAAI/bge-code-v1)
+- 모델 카드: [bge-large-zh-v1.5](https://huggingface.co/BAAI/bge-large-zh-v1.5) (C-MTEB), [Qwen3-Embedding-4B](https://huggingface.co/Qwen/Qwen3-Embedding-4B) (C-MTEB)
+- 모델 카드: [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2), [EmbeddingGemma](https://huggingface.co/google/embeddinggemma-300m), [Qwen3-Embedding-0.6B](https://huggingface.co/Qwen/Qwen3-Embedding-0.6B), [jina-embeddings-v5-text-small](https://huggingface.co/jinaai/jina-
+- Ollama 라이브러리 (다운로드 크기): [all-minilm](https://ollama.com/library/all-minilm), [embeddinggemma](https://ollama.com/library/embeddinggemma), [qwen3-embedding](https://ollama.com/library/qwen3-embedding), [bge-large](https://ollama.com/library/bge-large)
+- 기본 임베딩 설정: [Open WebUI](https://github.com/open-webui/open-webui/blob/main/backend/open_webui/config.py), [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm/blob/master/server/utils/EmbeddingEngines/native/constants.js), [PrivateGPT](https://github.com/zylon-ai/private-gpt/blob/main/setting
+- [OpenAI: text-embedding-3-large](https://developers.openai.com/api/docs/models/text-embedding-3-large) (100만 토큰당 가격), [OpenAI (MTEB)](https://openai.com/index/new-embedding-models-and-api-updates/), [Voyage AI](https://docs.voyageai.com/docs/embeddings)
