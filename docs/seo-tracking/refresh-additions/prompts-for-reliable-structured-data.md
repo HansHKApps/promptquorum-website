@@ -1,0 +1,1012 @@
+
+## 2026-12-13 (vs origin/main)
+- JSON mode checks syntax, not your fields. Use schema-constrained output where available, then a schema, one example and field rules in the prompt.
+- JSON mode stops malformed JSON but not missing fields or wrong types. How provider schema enforcement, a schema in the prompt, one example and field rules work together.
+- JSON mode fixes syntax, not schema compliance. Schema enforcement where available, plus schema, example and field rules in the prompt, then validate in code.
+- **A reply can be valid JSON and still be wrong: a required field is missing, a date is free text, an enum value is misspelled or an empty string stands in for null.** JSON mode only asks for valid JSON. OpenAI, Claude and Gemini also offer schema-constrained output that enforces structure, but it do
+- **Three prompt patterns make structured output more reliable: put the schema in the prompt, show one valid output example and add a rule per field for type, format and null handling.** Use them together with your provider\'s schema-constrained output where it exists, and validate every reply in code
+- JSON mode asks for parseable JSON but does not guarantee field presence, data types or enum values; schema-constrained output (for example OpenAI Structured Outputs or Claude output_config.format) enforces structure, not correctness
+- Without schema enforcement, a schema template plus one valid output example in the prompt gives the model a concrete pattern to copy; measure the effect on your own test set
+- JSON mode checks syntax, not your fields. Schema-constrained output, schema templates, output examples and field rules make structured output more reliable.
+- Best for APIs, databases and type-safe consumers. Several provider APIs can constrain output to a JSON Schema. Without that, braces, quotes and commas must all be correct, so parse and validate every reply.
+- Useful for human-readable configuration without API enforcement. YAML has less punctuation than JSON but depends on indentation. Convert and validate it before feeding JSON-based systems.
+- Best for document transformation and legacy system integration. Verbose for simple key-value data and better suited to hierarchical documents.
+- Best for flat tabular data exported to spreadsheets or data pipelines. Watch quoting of commas and line breaks. Unsuitable for nested data.
+- Best for reports and human-readable output with tabular sections. Not suitable for machine-readable processing without a parser.
+- JSON mode enforces syntax, not your schema. Use your provider\'s schema-constrained output where it exists, and in the prompt: (1) embed the schema as a JSON template, (2) include one valid output example, (3) add one rule per field for type, format and null handling. Then validate every reply in co
+- Add one valid output example to the prompt; it shows format, value style and null handling more clearly than a schema alone
+- Without API enforcement, test YAML as an alternative to JSON: it needs less punctuation, but it depends on indentation and must be converted for JSON consumers
+- Set a pass rate before deploying (for example 95% on a 20-case test set) and define what happens to the replies that fail
+- Test every structured output prompt against at least 2 models; a prompt that passes on one can fail on another
+- **JSON mode guarantees parseable JSON, not field completeness, data types or enum values.** Schema-constrained output from the API closes most of that structural gap where it is available, but not the semantic one: a date can be well formed and wrong, and required fields can be filled with invented 
+- Three prompt-level techniques address this. A schema template makes the structure unambiguous. One valid output example removes formatting ambiguity. Field rules say how to treat types, formats and missing values. Use all three with or without native schema support, and validate the result.
+- List fields in a logical order, for example identifiers first and optional or nullable fields last, so humans and validators can read the output easily. OpenAI documents that Structured Outputs keeps the property order of your schema. Whether order affects accuracy depends on the model, so test it o
+- **Adding one concrete, realistic output example to the prompt shows the model the exact format, field order, value style and quoting you expect.** It reduces ambiguity that a schema definition alone leaves open.
+- **Use JSON when the output feeds an API or database, with schema enforcement if your provider offers it. Without enforcement, YAML is an alternative worth testing for human-readable output. Use CSV only for flat tabular data.**
+- JSON needs quoted keys and strings, closing braces and correct commas. YAML uses indentation instead, which removes some of those error sources and adds others. The trade-off: YAML must be converted before a JSON-based system can read it.
+- Prompt only: parse and validate
+- Prompt only: indentation-sensitive
+- Prompt only: check closing tags
+- Prompt only: check quoting and columns
+- Prompt only: check column count
+- **When a structured output fails validation, send a correction prompt with the expected format, the failed output and the specific validation error.** This often repairs the reply without rewriting the base prompt, but validate the corrected reply too and cap the number of retries.
+- Each correction prompt is an extra API call with extra latency and cost. Use it for rare edge cases. If failures happen often, fix the base prompt instead of building a retry loop into production.
+- **Before deploying a structured output prompt, set a pass rate and check it on a test set, for example 95% on 20 cases.** Every failed reply needs handling in code, such as a correction prompt, which adds latency and cost.
+- **Run the cases and record pass/fail per field.** Set temperature to 0 if your model accepts the parameter; some models, such as Claude Sonnet 5.5, reject it. Even at temperature 0 outputs can vary, so repeat important cases. Record each field, not only the overall result.
+- **Fix the lowest-pass-rate field and retest.** Add or strengthen one field rule: type, format, null handling or enum values. Re-run all cases and repeat until you reach your target.
+- **Validate the prompt on a second model.** Run the same test set against another model. If the prompt passes on one model and fails on another, either make the instructions more explicit or document which model it is validated for and re-test before switching.
+- Lower the randomness where the model allows it, and do not treat one passing run as proof. Re-run the test set after changing the model, its version or its sampling settings.
+- PromptQuorum sends the same prompt to several models and shows the responses side by side. Check the fields of each response with your own validator to find model-specific failures.
+- Structured output behaviour differs between models; a prompt that passes on one can fail on another because they follow schema constraints differently
+- Retrying an unchanged prompt does not remove the cause; you may get the same failure again or a different one with the same root
+- No. JSON mode enforces JSON syntax, not your schema. It can return valid JSON with missing fields, wrong types or invalid enum values. Schema-constrained output enforces the structure, but you still need field descriptions in the prompt and checks on the values.
+- One example is usually enough to start. Add a second only when your data has a meaningfully different structure depending on the input, for example fields that are only required for some input types. Each extra example makes the prompt longer, so check on your test set that it helps.
+- Without API enforcement, YAML is worth testing when the output does not have to be parsed as JSON, because it needs less punctuation. Use JSON when the output feeds an API, database or other system that expects it. Parse and validate either way.
+- Run the test set at field level. Find the field with the lowest pass rate, add one explicit rule for type, format and null handling, then re-run. Repeat until you reach your target.
+- Embed the full JSON schema as a template, include one valid output example and add field rules. Parse and validate every reply and send a correction prompt when validation fails. Test the pass rate on your own cases; it differs between models and tasks.
+- It can. OpenAI documents that Structured Outputs keeps the property order of your schema. For prompt-only setups, keep a logical order with required fields first and test whether reordering changes your results.
+- How do I write a prompt that returns strict JSON with schema validation?
+- Use your provider\'s structured output setting with a JSON Schema if it has one, and still explain in the prompt what each field means. Ask for only the JSON object, with no text or code fences around it. Then validate in code in three steps: parse the reply, check required fields, types and enum va
+- Which APIs can enforce a JSON schema?
+- OpenAI Structured Outputs (json_schema in strict mode), Claude structured outputs (output_config.format, or strict: true on a tool) and Gemini (response_format with a schema) can constrain a reply to a schema. Each supports only part of JSON Schema, and refusals or replies cut off at the token limit
+- What should the model return when the input does not contain the data?
+- Say so in the prompt. Make the field nullable and require null instead of a guess. If the whole input is unusable, allow an error value in the schema, for example {"error": "missing_data"}, and handle it in code. A schema enforces the shape of a value, not whether it is true.
+- [Structured Output and JSON Mode: When and How to Use It](/prompt-engineering/structured-output-and-json-mode) — API-level JSON mode configuration for GPT, Claude, and Gemini with a model compliance table
+- [How To Test Prompts Across Models](/prompt-engineering/how-to-test-prompts-across-models) — running the same prompt against GPT, Claude, and Gemini to find model-specific failures
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — schema-constrained output, JSON mode, refusals and incomplete replies
+- [Claude structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format, strict tool use and supported schema features
+- [Gemini structured output](https://ai.google.dev/gemini-api/docs/structured-output) — response_format with a JSON Schema and its limits
+- [Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — lists request settings that now return errors, including temperature
+- Der JSON-Modus prüft die Syntax, nicht Ihre Felder. Nutzen Sie Schema-Erzwingung der API, wo vorhanden, plus Schema, Beispiel und Feldregeln im Prompt.
+- Der JSON-Modus verhindert fehlerhaftes JSON, aber keine fehlenden Felder oder falschen Typen. So greifen Schema-Erzwingung, Schema im Prompt, Beispiel und Feldregeln zusammen.
+- Der JSON-Modus sichert die Syntax, nicht das Schema. Schema-Erzwingung, wo vorhanden, plus Schema, Beispiel und Feldregeln im Prompt, danach Prüfung im Code.
+- **Eine Antwort kann gültiges JSON sein und trotzdem falsch: Ein Pflichtfeld fehlt, ein Datum ist Freitext, ein Enum-Wert ist falsch geschrieben oder ein Leerstring ersetzt null.** Der JSON-Modus verlangt nur gültiges JSON. OpenAI, Claude und Gemini bieten zusätzlich schemagebundene Ausgabe, die die 
+- **Drei Prompt-Muster machen strukturierte Ausgabe zuverlässiger: das Schema in den Prompt einbetten, ein gültiges Ausgabebeispiel zeigen und pro Feld eine Regel für Typ, Format und null festlegen.** Kombinieren Sie sie mit der schemagebundenen Ausgabe Ihres Anbieters, wo es sie gibt, und prüfen Sie 
+- Der JSON-Modus verlangt parsebares JSON, garantiert aber weder Felder noch Datentypen oder Enum-Werte; schemagebundene Ausgabe (etwa OpenAI Structured Outputs oder Claude output_config.format) erzwingt die Struktur, nicht die Richtigkeit
+- Ohne Schema-Erzwingung geben ein Schema-Template und ein gültiges Ausgabebeispiel dem Modell ein konkretes Muster; messen Sie den Effekt mit Ihrem eigenen Testset
+- Der JSON-Modus prüft die Syntax, nicht Ihre Felder. Schemagebundene Ausgabe, Schema-Templates, Beispiele und Feldregeln machen Ergebnisse zuverlässiger.
+- Geeignet für APIs, Datenbanken und typsichere Abnehmer. Mehrere Anbieter-APIs können die Ausgabe an ein JSON-Schema binden. Ohne das müssen Klammern, Anführungszeichen und Kommas stimmen, also jede Antwort parsen und prüfen.
+- Nützlich für menschenlesbare Konfiguration ohne API-Erzwingung. YAML braucht weniger Satzzeichen als JSON, hängt aber an der Einrückung. Vor JSON-basierten Systemen konvertieren und prüfen.
+- Geeignet für Dokumententransformation und Anbindung von Altsystemen. Für einfache Schlüssel-Wert-Daten umständlich, besser für hierarchische Dokumente.
+- Geeignet für flache Tabellendaten für Tabellenkalkulationen oder Datenpipelines. Auf das Quoting von Kommas und Zeilenumbrüchen achten. Nicht für verschachtelte Daten.
+- Geeignet für Berichte und menschenlesbare Ausgabe mit Tabellen. Ohne Parser nicht für maschinelle Verarbeitung geeignet.
+- **Ein gültiges Ausgabebeispiel zeigt Format, Wertestil und null-Behandlung.** Das Modell sieht, wie ein bestandenes Ergebnis aussieht, klarer als durch ein Schema allein.
+- **Legen Sie vor dem Produktivbetrieb eine Bestehensquote fest, zum Beispiel 95 % auf 20 Testfällen.** Definieren Sie auch, was mit fehlgeschlagenen Antworten passiert, etwa ein Korrektur-Prompt.
+- **JSON-Modus-APIs verlangen parsebares JSON, sichern aber nicht, dass Pflichtfelder vorhanden sind, Datentypen stimmen und Enum-Werte gültig sind.** Schemagebundene Ausgabe der API schließt diese strukturelle Lücke weitgehend, wo sie verfügbar ist, aber nicht die inhaltliche: Ein Datum kann formal k
+- Der JSON-Modus verhindert unparsbare Ausgaben. Er verhindert keine Schema-Fehler: Ein Modell kann gültiges JSON mit fehlenden Feldern, falschem Typ und ungültigen Werten zurückgeben. Dafür gibt es schemagebundene Ausgabe; die Richtigkeit der Werte bleibt Aufgabe von Prompt und Prüfung.
+- Testen Sie bei Modellen ohne Schema-Erzwingung (ältere APIs, lokale LLMs) zuerst das Schema im Prompt allein. So erhalten Sie eine Ausgangsmessung und sehen, welche Felder noch Regeln brauchen.
+- **Zeigen Sie das Schema als JSON-Template direkt im Prompt.** Prompts, die es nur in Prosa beschreiben ("eine Liste von Feldern"), sind mehrdeutig. Das Modell sieht Feldnamen, Verschachtelungstiefe und Typen nicht klar und rät.
+- **Ein konkretes Ausgabebeispiel zeigt dem Modell Format, Feldreihenfolge und Schreibweise und kostet nur wenige Tokens.** Besonders hilft es bei mehrdeutigen Feldern (ist die Liste ein Array oder kommagetrennt?) und bei Enum-Werten (\'ACTIVE\' oder \'active\'?).
+- **Feldspezifische Anweisungen für Typ, Format, zulässige Werte und null-Behandlung beseitigen Mehrdeutigkeiten, die ein Schema allein offen lässt.** Testen Sie pro Feld, ob die Regel wirkt.
+- **Nutzen Sie JSON, wenn die Ausgabe in eine API oder Datenbank fließt, mit Schema-Erzwingung, falls Ihr Anbieter sie bietet. Ohne Erzwingung lohnt sich ein Test mit YAML für menschenlesbare Ausgabe. CSV nur für flache Tabellendaten.**
+- Nur Prompt: parsen und prüfen
+- Schema-Modus je nach Anbieter
+- Nur Prompt: Einrückung prüfen
+- Vor JSON-Systemen konvertieren
+- Nur Prompt: Quoting prüfen
+- Kein Schema-Modus für CSV
+- Kein Schema-Modus für XML
+- Verwenden Sie JSON bei verschachtelten Strukturen oder wenn Sie die Schema-Erzwingung der API nutzen können.
+- CSV ist für einfache tabellarische Daten (eine Zeile = ein Datensatz) kompakt. Testen Sie bei wenigen Spalten CSV mit Schema; sobald Verschachtelung auftritt, wechseln Sie zu JSON.
+- **Schlägt die Prüfung fehl, senden Sie einen Korrektur-Prompt mit dem erwarteten Format, der fehlerhaften Ausgabe und dem konkreten Validierungsfehler.** Das repariert die Antwort oft ohne Umschreiben des Basis-Prompts. Prüfen Sie auch die korrigierte Antwort und begrenzen Sie die Versuche.
+- Jeder Korrektur-Prompt ist ein zusätzlicher API-Aufruf mit zusätzlicher Latenz und Kosten. Nutzen Sie ihn für seltene Grenzfälle. Treten Fehler oft auf, reparieren Sie den Basis-Prompt.
+- **Legen Sie vor dem Produktivbetrieb eine Bestehensquote fest und prüfen Sie sie mit einem Testset, zum Beispiel 95 % auf 20 Fällen.** Jede fehlgeschlagene Antwort braucht eine Behandlung im Code, was Latenz und Kosten erhöht.
+- Messen Sie die Zuverlässigkeit pro Feld, nicht nur insgesamt. Ein hoher Gesamtwert kann ein einzelnes schwaches Enum-Feld verdecken. Die Messung pro Feld zeigt, welche Anweisung Sie ergänzen oder verschärfen müssen.
+- **Führen Sie die Fälle aus und notieren Sie Bestehen oder Fehler pro Feld.** Setzen Sie die Temperatur auf 0, wenn Ihr Modell den Parameter akzeptiert; manche Modelle wie Claude Sonnet 5.5 lehnen ihn ab. Auch bei Temperatur 0 können Ausgaben variieren, wiederholen Sie daher wichtige Fälle.
+- **Beheben Sie das Feld mit der niedrigsten Quote und testen Sie erneut.** Ergänzen oder verschärfen Sie eine Feldregel: Typ, Format, null-Behandlung oder Enum-Werte. Wiederholen Sie alle Fälle, bis Sie Ihr Ziel erreichen.
+- **Validieren Sie den Prompt mit einem zweiten Modell.** Führen Sie dasselbe Testset mit einem anderen Modell aus. Besteht der Prompt bei einem und scheitert beim anderen, formulieren Sie expliziter oder dokumentieren Sie, für welches Modell er gilt.
+- Verringern Sie die Zufälligkeit, wo das Modell es erlaubt, und werten Sie einen bestandenen Lauf nicht als Beweis. Testen Sie nach einem Wechsel von Modell, Version oder Sampling-Einstellungen erneut.
+- PromptQuorum sendet denselben Prompt an mehrere Modelle und zeigt die Antworten nebeneinander. Prüfen Sie die Felder jeder Antwort mit Ihrem eigenen Validator, um modellspezifische Fehler zu finden.
+- Modelle verhalten sich bei strukturierter Ausgabe unterschiedlich; ein Prompt, der bei einem besteht, kann bei einem anderen scheitern, weil sie Schema-Vorgaben unterschiedlich befolgen
+- Ein unveränderter Prompt beseitigt die Ursache nicht; Sie erhalten denselben Fehler erneut oder einen anderen mit derselben Ursache
+- Nein. Der JSON-Modus erzwingt nur die Syntax. Er kann gültiges JSON mit fehlenden Feldern, falschen Typen oder ungültigen Enum-Werten liefern. Schemagebundene Ausgabe erzwingt die Struktur, Feldbeschreibungen im Prompt und Prüfungen der Werte brauchen Sie trotzdem.
+- Zum Start reicht meist ein Beispiel. Ein zweites lohnt sich nur, wenn Ihre Daten je nach Eingabe deutlich anders aufgebaut sind, etwa bei bedingt erforderlichen Feldern. Jedes Beispiel verlängert den Prompt, prüfen Sie daher mit Ihrem Testset, ob es hilft.
+- Ohne API-Erzwingung lohnt ein Test mit YAML, wenn die Ausgabe nicht als JSON geparst werden muss, denn YAML braucht weniger Satzzeichen. Fließt die Ausgabe in ein System, das JSON erwartet, nehmen Sie JSON. Parsen und prüfen Sie in jedem Fall.
+- Führen Sie das Testset auf Feldebene aus. Suchen Sie das schwächste Feld, ergänzen Sie eine klare Regel zu Typ, Format und null und testen Sie erneut, bis Sie Ihr Ziel erreichen.
+- Betten Sie das vollständige JSON-Schema als Template ein, ergänzen Sie ein gültiges Beispiel und Feldregeln. Parsen und prüfen Sie jede Antwort und senden Sie bei Fehlern einen Korrektur-Prompt. Messen Sie die Quote mit eigenen Fällen; sie hängt von Modell und Aufgabe ab.
+- Sie kann. Laut OpenAI behält Structured Outputs die Reihenfolge der Schema-Eigenschaften bei. Bei reinem Prompting setzen Sie Pflichtfelder in logischer Reihenfolge an den Anfang und testen, ob eine andere Reihenfolge das Ergebnis ändert.
+- Wie schreibe ich einen Prompt, der striktes JSON mit Schema-Validierung liefert?
+- Nutzen Sie die Structured-Output-Einstellung Ihres Anbieters mit JSON-Schema, falls vorhanden, und erklären Sie im Prompt trotzdem jedes Feld. Verlangen Sie nur das JSON-Objekt ohne Begleittext oder Code-Zäune. Prüfen Sie im Code in drei Stufen: parsen, Pflichtfelder, Typen und Enum-Werte prüfen, da
+- Welche APIs können ein JSON-Schema erzwingen?
+- OpenAI Structured Outputs (json_schema im Strict-Modus), Claude Structured Outputs (output_config.format oder strict: true bei Tools) und Gemini (response_format mit Schema) können Antworten an ein Schema binden. Jede unterstützt nur einen Teil von JSON Schema, und Ablehnungen oder am Token-Limit ab
+- Was soll das Modell zurückgeben, wenn die Daten in der Eingabe fehlen?
+- Sagen Sie es im Prompt. Machen Sie das Feld nullable und verlangen Sie null statt einer Vermutung. Ist die ganze Eingabe unbrauchbar, erlauben Sie im Schema einen Fehlerwert, etwa {"error": "missing_data"}, und behandeln Sie ihn im Code. Ein Schema erzwingt die Form, nicht die Wahrheit eines Werts.
+- [Strukturierte Ausgabe und JSON-Modus: Wann und wie Sie es nutzen](/de/prompt-engineering/structured-output-and-json-mode) — API-Level-JSON-Modus-Konfiguration für GPT, Claude und Gemini mit Modell-Konformitäts-Tabelle
+- [Wie Sie Prompts über Modelle hinweg testen](/de/prompt-engineering/how-to-test-prompts-across-models) — Ausführen des gleichen Prompts gegen GPT, Claude und Gemini, um modellabhängige Fehler zu finden
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — schemagebundene Ausgabe, JSON-Modus, Ablehnungen und unvollständige Antworten
+- [Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format, strikte Tool-Nutzung und unterstützte Schema-Funktionen
+- [Gemini Structured Output](https://ai.google.dev/gemini-api/docs/structured-output) — response_format mit JSON-Schema und dessen Grenzen
+- [Migrationsleitfaden Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — nennt Anfrageeinstellungen, die jetzt Fehler liefern, darunter temperature
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — Grundsätze zur Prüfung von KI-Ausgaben im Produktivbetrieb
+- El modo JSON revisa la sintaxis, no tus campos. Usa la salida restringida por esquema si existe y añade esquema, ejemplo y reglas en el prompt.
+- El modo JSON evita el JSON mal formado, pero no los campos ausentes ni los tipos erróneos. Así se combinan el esquema impuesto, el esquema en el prompt, el ejemplo y las reglas.
+- El modo JSON cuida la sintaxis, no el esquema. Restricción por esquema si existe, más esquema, ejemplo y reglas en el prompt, y validación en el código.
+- **Una respuesta puede ser JSON válido y estar mal: falta un campo obligatorio, una fecha va como texto libre, un valor enum está mal escrito o una cadena vacía sustituye a null.** El modo JSON solo pide JSON válido. OpenAI, Claude y Gemini ofrecen además salida restringida por esquema, que impone la
+- **Tres patrones de prompt hacen más fiable la salida estructurada: incrustar el esquema, mostrar un ejemplo de salida válido y fijar para cada campo una regla de tipo, formato y null.** Combínalos con la salida restringida por esquema de tu proveedor cuando exista, y valida cada respuesta en tu códi
+- El modo JSON pide JSON analizable pero no garantiza campos, tipos ni valores enum; la salida restringida por esquema (como OpenAI Structured Outputs o Claude output_config.format) impone la estructura, no la corrección
+- Sin restricción de esquema, una plantilla de esquema y un ejemplo válido dan al modelo un patrón concreto; mide el efecto con tu propio conjunto de prueba
+- El modo JSON revisa la sintaxis, no tus campos. La salida restringida por esquema, las plantillas, los ejemplos y las reglas de campo mejoran la fiabilidad.
+- Adecuado para API, bases de datos y consumidores tipados. Varias API pueden restringir la salida a un JSON Schema. Sin eso, llaves, comillas y comas deben ser correctas, así que analiza y valida cada respuesta.
+- Útil para configuración legible sin restricción de API. YAML usa menos puntuación que JSON pero depende de la sangría. Convierte y valida antes de sistemas basados en JSON.
+- Adecuado para transformar documentos e integrar sistemas heredados. Verboso para datos clave-valor simples y mejor para documentos jerárquicos.
+- Adecuado para datos tabulares planos destinados a hojas de cálculo o pipelines. Cuida las comillas en comas y saltos de línea. No sirve para datos anidados.
+- Adecuado para informes legibles con tablas. Sin un analizador no sirve para procesamiento automático.
+- El modo JSON impone la sintaxis, no tu esquema. Usa la salida restringida por esquema si tu proveedor la ofrece y, en el prompt: (1) incrusta el esquema como plantilla JSON, (2) incluye un ejemplo válido y (3) añade una regla por campo de tipo, formato y null. Después valida cada respuesta en código
+- Añade un ejemplo de salida válido al prompt; muestra formato, estilo de valores y manejo de null con más claridad que el esquema solo
+- Sin restricción de API, prueba YAML como alternativa a JSON: usa menos puntuación, pero depende de la sangría y hay que convertirlo para consumidores de JSON
+- Fija una tasa de aprobación antes de desplegar (por ejemplo, 95% en 20 casos) y define qué pasa con las respuestas que fallan
+- Prueba cada prompt de salida estructurada con al menos 2 modelos; uno que aprueba en un modelo puede fallar en otro
+- **Las API en modo JSON piden JSON analizable, pero no garantizan campos completos, tipos ni valores enum correctos.** La salida restringida por esquema cubre gran parte del hueco estructural donde existe, pero no el semántico: una fecha puede estar bien formada y ser falsa. Sin restricción, los fall
+- Tres técnicas de prompt lo abordan. La plantilla de esquema aclara la estructura. Un ejemplo válido elimina dudas de formato. Las reglas de campo indican tipos, formatos y valores ausentes. Usa las tres con o sin soporte nativo de esquema, y valida el resultado.
+- **Añadir un ejemplo concreto y realista al prompt muestra el formato, el orden de los campos, el estilo de los valores y las comillas que esperas.** Reduce la ambigüedad que deja el esquema por sí solo.
+- **Usa JSON cuando la salida va a una API o base de datos, con restricción de esquema si tu proveedor la ofrece. Sin restricción, YAML merece una prueba para salida legible. Usa CSV solo para datos tabulares planos.**
+- JSON exige comillas en claves y cadenas, llaves cerradas y comas correctas. YAML usa sangría, lo que elimina algunas causas de error y añade otras. A cambio, hay que convertirlo antes de que lo lea un sistema basado en JSON.
+- Solo prompt: analizar y validar
+- Solo prompt: sensible a la sangría
+- Solo prompt: revisar etiquetas
+- Solo prompt: revisar comillas
+- Solo prompt: revisar columnas
+- **Si la salida no pasa la validación, envía un prompt de corrección con el formato esperado, la salida fallida y el error concreto.** A menudo la repara sin reescribir el prompt base. Valida también la respuesta corregida y limita los reintentos.
+- **Antes de desplegar un prompt de salida estructurada, fija una tasa de aprobación y compruébala con un conjunto de prueba, por ejemplo 95% en 20 casos.** Cada respuesta fallida requiere tratamiento en el código, con más latencia y coste.
+- **Ejecuta los casos y anota aprobado o fallo por campo.** Pon temperature a 0 si tu modelo acepta el parámetro; algunos, como Claude Sonnet 5.5, lo rechazan. Incluso a 0 las salidas pueden variar, así que repite los casos importantes.
+- **Corrige el campo con la tasa más baja y vuelve a probar.** Añade o refuerza una regla: tipo, formato, null o valores enum. Repite todos los casos hasta llegar a tu objetivo.
+- **Valida el prompt con un segundo modelo.** Ejecuta el mismo conjunto de prueba en otro modelo. Si aprueba en uno y falla en otro, haz las instrucciones más explícitas o documenta para qué modelo está validado.
+- El comportamiento de salida estructurada varía entre modelos; un prompt que aprueba en uno puede fallar en otro porque siguen las restricciones de esquema de forma distinta
+- Reintentar el mismo prompt no elimina la causa; puedes obtener el mismo fallo u otro con el mismo origen
+- No. El modo JSON impone la sintaxis, no tu esquema. Puede devolver JSON válido con campos ausentes, tipos erróneos o enums no válidos. La salida restringida por esquema impone la estructura, pero sigues necesitando describir los campos y comprobar los valores.
+- Para empezar suele bastar un ejemplo. Añade otro solo si la estructura cambia claramente según la entrada, por ejemplo con campos obligatorios condicionales. Cada ejemplo alarga el prompt, así que comprueba con tu conjunto de prueba que ayuda.
+- Sin restricción de API, YAML merece una prueba cuando la salida no tiene que leerse como JSON, porque usa menos puntuación. Si un sistema espera JSON, usa JSON. Analiza y valida en ambos casos.
+- Ejecuta las pruebas campo por campo. Busca el campo más débil, añade una regla clara de tipo, formato y null y repite hasta llegar a tu objetivo.
+- Incrusta el esquema JSON completo como plantilla, añade un ejemplo válido y reglas de campo. Analiza y valida cada respuesta y envía un prompt de corrección si falla. Mide la tasa con tus casos; depende del modelo y la tarea.
+- Puede influir. OpenAI documenta que Structured Outputs conserva el orden de las propiedades del esquema. Con solo prompt, pon primero los campos obligatorios en un orden lógico y prueba si cambiarlo altera el resultado.
+- ¿Cómo escribo un prompt que devuelva JSON estricto con validación de esquema?
+- Usa la opción de salida estructurada de tu proveedor con JSON Schema si la tiene, y explica igualmente cada campo en el prompt. Pide solo el objeto JSON, sin texto ni bloques de código alrededor. Valida en código en tres pasos: analizar, revisar campos obligatorios, tipos y enums, y comprobar reglas
+- ¿Qué API pueden imponer un esquema JSON?
+- OpenAI Structured Outputs (json_schema en modo estricto), Claude (output_config.format o strict: true en una herramienta) y Gemini (response_format con esquema) pueden restringir la respuesta a un esquema. Cada una admite solo parte de JSON Schema, y un rechazo o una respuesta cortada por el límite 
+- ¿Qué debe devolver el modelo si la entrada no contiene los datos?
+- Indícalo en el prompt. Haz el campo anulable y exige null en vez de una suposición. Si toda la entrada no sirve, permite en el esquema un valor de error, por ejemplo {"error": "missing_data"}, y trátalo en el código. Un esquema impone la forma de un valor, no su veracidad.
+- [Salida estructurada y modo JSON: cuándo y cómo usarlo](/es/prompt-engineering/structured-output-and-json-mode) — Configuración del modo JSON a nivel de API para GPT, Claude y Gemini con tabla de cumplimiento del modelo
+- [Cómo probar prompts en diferentes modelos](/es/prompt-engineering/how-to-test-prompts-across-models) — ejecutar el mismo prompt en GPT, Claude y Gemini para encontrar fallos específicos del modelo
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — salida restringida por esquema, modo JSON, rechazos y respuestas incompletas
+- [Salidas estructuradas de Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format, herramientas estrictas y funciones de esquema admitidas
+- [Salida estructurada de Gemini](https://ai.google.dev/gemini-api/docs/structured-output) — response_format con JSON Schema y sus límites
+- [Guía de migración de Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — ajustes de petición que ahora dan error, incluido temperature
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — principios de validación de salidas de IA en producción
+- وضع JSON يضمن الصياغة لا الحقول. استخدم الإخراج المقيّد بالمخطط حين يتوفر، وأضف المخطط ومثالًا وقواعد الحقول إلى الموجّه.
+- يمنع وضع JSON ملفات JSON المشوّهة لكنه لا يمنع الحقول الناقصة أو الأنواع الخاطئة. إليك كيف يتكامل فرض المخطط والمخطط داخل الموجّه والمثال وقواعد الحقول.
+- وضع JSON يصلح الصياغة لا الالتزام بالمخطط. استخدم فرض المخطط إن توفر، وأضف المخطط والمثال والقواعد إلى الموجّه، ثم تحقق في الشيفرة.
+- **قد تكون الإجابة JSON صالحًا وهي خاطئة: حقل إلزامي مفقود، أو تاريخ بنص حر، أو قيمة enum مكتوبة خطأ، أو سلسلة فارغة بدل null.** يطلب وضع JSON صياغة صالحة فقط. وتقدّم OpenAI وClaude وGemini أيضًا إخراجًا مقيّدًا بالمخطط يفرض البنية دون التحقق من صحة القيم. ثلاث تقنيات في الموجّه تغطي هذه الفجوة وتفيد
+- **ثلاثة أنماط للموجّهات تجعل الإخراج المنظّم أكثر موثوقية: تضمين المخطط، وعرض مثال إخراج صالح واحد، وتحديد قاعدة لكل حقل للنوع والتنسيق ومعالجة null.** استخدمها مع الإخراج المقيّد بالمخطط لدى مزوّدك إن توفر، وتحقق من كل إجابة في شيفرتك.
+- يطلب وضع JSON صياغة قابلة للتحليل لكنه لا يضمن وجود الحقول أو أنواع البيانات أو قيم enum؛ أما الإخراج المقيّد بالمخطط (مثل OpenAI Structured Outputs أو Claude output_config.format) فيفرض البنية لا صحة المحتوى
+- دون فرض المخطط، يمنح قالب المخطط ومثال صالح النموذجَ نمطًا ملموسًا يقلده؛ قِس الأثر على مجموعة اختبارك
+- وضع JSON يضمن الصياغة لا الحقول. الإخراج المقيّد بالمخطط والقوالب والأمثلة وقواعد الحقول تزيد موثوقية النتائج.
+- مناسب للواجهات البرمجية وقواعد البيانات والأنظمة محددة الأنواع. تستطيع عدة واجهات تقييد الإخراج بمخطط JSON Schema. دون ذلك يجب أن تكون الأقواس وعلامات التنصيص والفواصل صحيحة، لذا حلّل كل إجابة وتحقق منها.
+- مفيد للإعدادات المقروءة دون فرض من الواجهة. يستخدم YAML رموزًا أقل من JSON لكنه يعتمد على المسافات البادئة. حوّله وتحقق منه قبل الأنظمة المعتمدة على JSON.
+- مناسب لتحويل المستندات والربط بالأنظمة القديمة. مطوّل لبيانات المفتاح والقيمة البسيطة وأنسب للمستندات الهرمية.
+- مناسب للبيانات الجدولية المسطحة المصدَّرة إلى جداول البيانات أو خطوط المعالجة. انتبه لعلامات التنصيص مع الفواصل وأسطر جديدة. لا يصلح للبيانات المتداخلة.
+- مناسب للتقارير المقروءة ذات الجداول. لا يصلح للمعالجة الآلية دون محلّل.
+- يفرض وضع JSON الصياغة لا مخططك. استخدم الإخراج المقيّد بالمخطط إن قدّمه مزوّدك، وفي الموجّه: (1) ضمّن المخطط كقالب JSON، (2) أضف مثالًا صالحًا واحدًا، (3) اكتب قاعدة لكل حقل للنوع والتنسيق وnull. ثم تحقق من كل إجابة في الشيفرة واختبر على حالاتك قبل النشر.
+- أضف مثال إخراج صالحًا واحدًا إلى الموجّه؛ فهو يوضّح التنسيق وأسلوب القيم ومعالجة null أكثر من المخطط وحده
+- دون فرض من الواجهة، جرّب YAML بديلًا عن JSON: رموزه أقل لكنه يعتمد على المسافات البادئة ويجب تحويله لمستهلكي JSON
+- حدّد نسبة نجاح قبل النشر (مثلًا 95% على 20 حالة) وما يحدث للإجابات الفاشلة
+- اختبر كل موجّه للإخراج المنظّم على نموذجين على الأقل؛ فقد ينجح في أحدهما ويفشل في الآخر
+- **تطلب واجهات وضع JSON صياغة قابلة للتحليل، لكنها لا تضمن اكتمال الحقول أو صحة الأنواع أو قيم enum.** يسد الإخراج المقيّد بالمخطط معظم الفجوة البنيوية حيث يتوفر، لكنه لا يسد الفجوة الدلالية: قد يكون التاريخ سليم التنسيق وخاطئًا. ومن دون التقييد تشيع الحقول الناقصة والتواريخ النسبية وقيم enum المختصر
+- تعالج ذلك ثلاث تقنيات على مستوى الموجّه. قالب المخطط يوضّح البنية، والمثال الصالح يزيل لبس التنسيق، وقواعد الحقول تحدد الأنواع والصيغ والقيم المفقودة. استخدم الثلاث مع دعم المخطط الأصلي أو دونه، وتحقق من النتيجة.
+- **إضافة مثال إخراج ملموس وواقعي إلى الموجّه تُظهر للنموذج التنسيق وترتيب الحقول وأسلوب القيم والتنصيص المطلوب.** وهذا يقلل اللبس الذي يتركه المخطط وحده.
+- **استخدم JSON حين يذهب الإخراج إلى واجهة برمجية أو قاعدة بيانات، مع فرض المخطط إن قدّمه المزوّد. دون فرض، يستحق YAML التجربة للإخراج المقروء. واقصر CSV على البيانات الجدولية المسطحة.**
+- يتطلب JSON تنصيص المفاتيح والسلاسل وإغلاق الأقواس وفواصل صحيحة. يستخدم YAML المسافات البادئة، فتزول بعض أسباب الخطأ وتظهر أخرى. والمقابل أنه يجب تحويله قبل أن يقرأه نظام يعتمد على JSON.
+- الموجّه فقط: حساس للمسافات
+- الموجّه فقط: افحص التنصيص
+- الموجّه فقط: افحص الأعمدة
+- **إذا فشل الإخراج في التحقق، أرسل موجّه تصحيح يتضمن التنسيق المتوقع والإخراج الفاشل وخطأ التحقق المحدد.** كثيرًا ما يصلح ذلك الإجابة دون إعادة كتابة الموجّه الأساسي. تحقق أيضًا من الإجابة المصححة وحدّد عدد المحاولات.
+- **قبل نشر موجّه للإخراج المنظّم، حدّد نسبة نجاح وتحقق منها على مجموعة اختبار، مثلًا 95% على 20 حالة.** كل إجابة فاشلة تحتاج معالجة في الشيفرة، ما يزيد زمن الاستجابة والتكلفة.
+- **شغّل الحالات وسجّل النجاح أو الفشل لكل حقل.** اضبط temperature على 0 إن قبل نموذجك هذا المعامل؛ فبعض النماذج مثل Claude Sonnet 5.5 ترفضه. وحتى عند 0 قد تختلف المخرجات، فكرّر الحالات المهمة.
+- **صحّح الحقل ذا النسبة الأدنى وأعد الاختبار.** أضف أو قوِّ قاعدة: النوع أو التنسيق أو null أو قيم enum، ثم أعد كل الحالات حتى تبلغ هدفك.
+- **تحقق من الموجّه على نموذج ثانٍ.** شغّل مجموعة الاختبار نفسها على نموذج آخر. إن نجح في أحدهما وفشل في الآخر فاجعل التعليمات أوضح أو وثّق النموذج الذي اعتُمد عليه.
+- يختلف سلوك الإخراج المنظّم بين النماذج؛ فقد ينجح الموجّه في أحدها ويفشل في آخر لأنها تتبع قيود المخطط بطرق مختلفة
+- إعادة الموجّه نفسه لا تزيل السبب؛ قد يتكرر الفشل نفسه أو يظهر فشل آخر بالأصل ذاته
+- لا. يفرض وضع JSON الصياغة لا مخططك، وقد يعيد JSON صالحًا بحقول ناقصة أو أنواع خاطئة أو قيم enum غير صالحة. يفرض الإخراج المقيّد بالمخطط البنية، لكنك تظل بحاجة إلى وصف الحقول وفحص القيم.
+- يكفي مثال واحد غالبًا للبدء. أضف ثانيًا فقط إذا تغيرت البنية كثيرًا بحسب المدخل، كالحقول الإلزامية المشروطة. كل مثال يطيل الموجّه، فتأكد على مجموعة اختبارك أنه يفيد.
+- دون فرض من الواجهة، يستحق YAML التجربة حين لا يلزم تحليل الإخراج بصيغة JSON لأن رموزه أقل. وإذا كان النظام ينتظر JSON فاستخدم JSON. حلّل وتحقق في الحالتين.
+- شغّل الاختبار على مستوى الحقول، وحدّد الحقل الأضعف، وأضف قاعدة واضحة للنوع والتنسيق وnull، ثم كرّر حتى تبلغ هدفك.
+- ضمّن مخطط JSON الكامل كقالب، وأضف مثالًا صالحًا وقواعد للحقول. حلّل كل إجابة وتحقق منها وأرسل موجّه تصحيح عند الفشل. قِس النسبة على حالاتك؛ فهي تختلف حسب النموذج والمهمة.
+- قد يؤثر. توثّق OpenAI أن Structured Outputs يحافظ على ترتيب خصائص المخطط. عند الاعتماد على الموجّه فقط، ضع الحقول الإلزامية أولًا بترتيب منطقي واختبر هل يغيّر ترتيب آخر النتيجة.
+- كيف أكتب موجّهًا يعيد JSON صارمًا مع التحقق من المخطط؟
+- استخدم إعداد الإخراج المنظّم لدى مزوّدك مع JSON Schema إن وجد، واشرح مع ذلك معنى كل حقل في الموجّه. اطلب كائن JSON فقط دون نص أو أسوار شيفرة حوله. ثم تحقق في الشيفرة على ثلاث مراحل: التحليل، وفحص الحقول الإلزامية والأنواع وقيم enum، وفحص قواعد العمل مثل مطابقة المجموع للبنود. ولتحويل نص غير منظم، ضع
+- ما الواجهات البرمجية القادرة على فرض مخطط JSON؟
+- يمكن لكل من OpenAI Structured Outputs (‏json_schema بالوضع الصارم) وClaude (‏output_config.format أو strict: true على أداة) وGemini (‏response_format مع مخطط) تقييد الإجابة بمخطط. كل منها يدعم جزءًا فقط من JSON Schema، وقد لا تطابقه حالات الرفض أو الإجابات المقطوعة عند حد الرموز، فافحص حقل الحالة وا
+- ماذا يجب أن يعيد النموذج عندما لا تتضمن المدخلات البيانات؟
+- حدّد ذلك في الموجّه. اجعل الحقل قابلًا لـ null واطلب null بدل التخمين. وإذا كان المدخل كله غير صالح فاسمح في المخطط بقيمة خطأ، مثل {"error": "missing_data"}، وعالجها في الشيفرة. يفرض المخطط شكل القيمة لا صدقها.
+- [المخرجات المنظمة ووضع JSON: متى وكيف تستخدمها](/ar/prompt-engineering/structured-output-and-json-mode) — إعداد وضع JSON على مستوى API لـ GPT و Claude و Gemini مع جدول امتثال النماذج
+- [كيفية اختبار الموجّهات على نماذج مختلفة](/ar/prompt-engineering/how-to-test-prompts-across-models) — تشغيل نفس الموجّه في GPT و Claude و Gemini لاكتشاف الإخفاقات الخاصة بالنموذج
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — الإخراج المقيّد بالمخطط ووضع JSON وحالات الرفض والإجابات غير المكتملة
+- [الإخراج المنظّم في Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format والأدوات بالوضع الصارم وميزات المخطط المدعومة
+- [الإخراج المنظّم في Gemini](https://ai.google.dev/gemini-api/docs/structured-output) — response_format مع JSON Schema وحدوده
+- [دليل الترحيل إلى Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — إعدادات الطلب التي تعيد خطأ الآن ومنها temperature
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — مبادئ التحقق من مخرجات الذكاء الاصطناعي في أنظمة الإنتاج
+- O modo JSON valida a sintaxe, não os seus campos. Use a saída restrita por esquema quando houver e inclua esquema, exemplo e regras no prompt.
+- O modo JSON evita JSON malformado, mas não campos ausentes nem tipos errados. Veja como esquema imposto, esquema no prompt, exemplo e regras se combinam.
+- O modo JSON cuida da sintaxe, não do esquema. Restrição por esquema quando houver, mais esquema, exemplo e regras no prompt, e validação no código.
+- **Uma resposta pode ser JSON válido e estar errada: falta um campo obrigatório, uma data vem como texto livre, um valor de enum está escrito errado ou uma string vazia substitui null.** O modo JSON só exige JSON válido. OpenAI, Claude e Gemini também oferecem saída restrita por esquema, que impõe a 
+- **Três padrões de prompt tornam a saída estruturada mais confiável: incorporar o esquema, mostrar um exemplo de saída válido e definir para cada campo uma regra de tipo, formato e null.** Combine-os com a saída restrita por esquema do seu provedor quando ela existir e valide cada resposta no código.
+- O modo JSON exige JSON analisável, mas não garante campos, tipos nem valores de enum; a saída restrita por esquema (como OpenAI Structured Outputs ou Claude output_config.format) impõe a estrutura, não a correção
+- Sem restrição de esquema, um modelo de esquema e um exemplo válido dão ao modelo um padrão concreto; meça o efeito com o seu próprio conjunto de testes
+- O modo JSON valida a sintaxe, não os seus campos. Saída restrita por esquema, modelos, exemplos e regras de campo aumentam a confiabilidade.
+- Indicado para APIs, bancos de dados e consumidores tipados. Várias APIs conseguem restringir a saída a um JSON Schema. Sem isso, chaves, aspas e vírgulas precisam estar corretas, então analise e valide cada resposta.
+- Útil para configuração legível sem restrição de API. YAML usa menos pontuação que JSON, mas depende de indentação. Converta e valide antes de sistemas baseados em JSON.
+- Indicado para transformação de documentos e integração com sistemas legados. Verboso para dados chave-valor simples e melhor para documentos hierárquicos.
+- Indicado para dados tabulares planos enviados a planilhas ou pipelines. Cuide das aspas em vírgulas e quebras de linha. Não serve para dados aninhados.
+- Indicado para relatórios legíveis com tabelas. Sem um analisador, não serve para processamento automático.
+- O modo JSON impõe a sintaxe, não o seu esquema. Use a saída restrita por esquema se o provedor oferecer e, no prompt: (1) incorpore o esquema como modelo JSON, (2) inclua um exemplo válido e (3) adicione uma regra por campo para tipo, formato e null. Depois valide cada resposta no código e teste com
+- Adicione um exemplo de saída válido ao prompt; ele mostra formato, estilo dos valores e tratamento de null com mais clareza que o esquema sozinho
+- Sem restrição de API, teste YAML como alternativa a JSON: usa menos pontuação, mas depende de indentação e precisa ser convertido para consumidores de JSON
+- Defina uma taxa de aprovação antes de publicar (por exemplo, 95% em 20 casos) e o que acontece com as respostas que falham
+- Teste cada prompt de saída estruturada em pelo menos 2 modelos; um que passa em um pode falhar em outro
+- **APIs em modo JSON exigem JSON analisável, mas não garantem campos completos, tipos nem valores de enum corretos.** A saída restrita por esquema cobre boa parte da lacuna estrutural onde existe, mas não a semântica: uma data pode estar bem formada e errada. Sem restrição, as falhas típicas são camp
+- Três técnicas de prompt resolvem isso. O modelo de esquema deixa a estrutura clara. Um exemplo válido elimina dúvidas de formato. As regras de campo definem tipos, formatos e valores ausentes. Use as três com ou sem suporte nativo a esquema e valide o resultado.
+- **Adicionar um exemplo concreto e realista ao prompt mostra o formato, a ordem dos campos, o estilo dos valores e as aspas que você espera.** Reduz a ambiguidade que o esquema sozinho deixa.
+- **Use JSON quando a saída vai para uma API ou banco de dados, com restrição de esquema se o provedor oferecer. Sem restrição, vale testar YAML para saída legível. Use CSV apenas para dados tabulares planos.**
+- JSON exige aspas em chaves e strings, chaves fechadas e vírgulas corretas. YAML usa indentação, o que elimina algumas causas de erro e traz outras. Em troca, é preciso converter antes de um sistema baseado em JSON ler.
+- Só prompt: analisar e validar
+- Só prompt: sensível à indentação
+- Só prompt: conferir aspas
+- Só prompt: conferir colunas
+- **Se a saída não passar na validação, envie um prompt de correção com o formato esperado, a saída que falhou e o erro específico.** Muitas vezes isso corrige sem reescrever o prompt base. Valide também a resposta corrigida e limite as tentativas.
+- **Antes de publicar um prompt de saída estruturada, defina uma taxa de aprovação e confira com um conjunto de testes, por exemplo 95% em 20 casos.** Cada resposta com falha precisa de tratamento no código, com mais latência e custo.
+- **Execute os casos e registre aprovação ou falha por campo.** Defina temperature como 0 se o modelo aceitar o parâmetro; alguns, como o Claude Sonnet 5.5, o rejeitam. Mesmo em 0 as saídas podem variar, então repita os casos importantes.
+- **Corrija o campo com a menor taxa e teste novamente.** Adicione ou reforce uma regra: tipo, formato, null ou valores de enum. Repita todos os casos até atingir sua meta.
+- **Valide o prompt em um segundo modelo.** Rode o mesmo conjunto de testes em outro modelo. Se passar em um e falhar no outro, deixe as instruções mais explícitas ou registre para qual modelo ele está validado.
+- O comportamento de saída estruturada varia entre modelos; um prompt que passa em um pode falhar em outro porque seguem as restrições de esquema de formas diferentes
+- Repetir o mesmo prompt não elimina a causa; você pode receber a mesma falha ou outra com a mesma origem
+- Não. O modo JSON impõe a sintaxe, não o seu esquema. Ele pode devolver JSON válido com campos ausentes, tipos errados ou enums inválidos. A saída restrita por esquema impõe a estrutura, mas ainda é preciso descrever os campos e conferir os valores.
+- Para começar, um exemplo costuma bastar. Adicione outro apenas se a estrutura mudar bastante conforme a entrada, como em campos obrigatórios condicionais. Cada exemplo alonga o prompt, então confirme no conjunto de testes que ele ajuda.
+- Sem restrição de API, vale testar YAML quando a saída não precisa ser lida como JSON, pois usa menos pontuação. Se um sistema espera JSON, use JSON. Analise e valide nos dois casos.
+- Rode os testes campo a campo. Encontre o campo mais fraco, adicione uma regra clara de tipo, formato e null e repita até atingir a meta.
+- Incorpore o esquema JSON completo como modelo, adicione um exemplo válido e regras de campo. Analise e valide cada resposta e envie um prompt de correção quando falhar. Meça a taxa nos seus casos; ela depende do modelo e da tarefa.
+- Pode influenciar. A OpenAI documenta que o Structured Outputs mantém a ordem das propriedades do esquema. Só com prompt, coloque primeiro os campos obrigatórios em ordem lógica e teste se mudar a ordem altera o resultado.
+- Como escrever um prompt que retorne JSON estrito com validação de esquema?
+- Use a opção de saída estruturada do provedor com JSON Schema, se houver, e explique cada campo no prompt mesmo assim. Peça apenas o objeto JSON, sem texto nem blocos de código em volta. Valide no código em três etapas: analisar, conferir campos obrigatórios, tipos e enums, e checar regras de negócio
+- Quais APIs conseguem impor um esquema JSON?
+- OpenAI Structured Outputs (json_schema em modo estrito), Claude (output_config.format ou strict: true em uma ferramenta) e Gemini (response_format com esquema) podem restringir a resposta a um esquema. Cada uma suporta só parte do JSON Schema, e uma recusa ou resposta cortada no limite de tokens pod
+- O que o modelo deve retornar quando a entrada não tem os dados?
+- Diga isso no prompt. Torne o campo anulável e exija null em vez de um palpite. Se a entrada inteira for inutilizável, permita no esquema um valor de erro, por exemplo {"error": "missing_data"}, e trate-o no código. Um esquema impõe a forma de um valor, não a veracidade.
+- [Saída estruturada e modo JSON: quando e como usar](/pt/prompt-engineering/structured-output-and-json-mode) — Configuração do modo JSON a nível de API para GPT, Claude e Gemini com tabela de conformidade do modelo
+- [Como testar prompts em diferentes modelos](/pt/prompt-engineering/how-to-test-prompts-across-models) — executar o mesmo prompt no GPT, Claude e Gemini para encontrar falhas específicas do modelo
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — saída restrita por esquema, modo JSON, recusas e respostas incompletas
+- [Saídas estruturadas do Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format, ferramentas estritas e recursos de esquema suportados
+- [Saída estruturada do Gemini](https://ai.google.dev/gemini-api/docs/structured-output) — response_format com JSON Schema e seus limites
+- [Guia de migração do Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — configurações de requisição que agora retornam erro, incluindo temperature
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — princípios de validação de saídas de IA em produção
+- Le mode JSON vérifie la syntaxe, pas vos champs. Utilisez la sortie contrainte par schéma si possible, plus schéma, exemple et règles dans le prompt.
+- Le mode JSON évite le JSON mal formé, pas les champs manquants ni les types erronés. Voici comment schéma imposé, schéma dans le prompt, exemple et règles se complètent.
+- Le mode JSON garantit la syntaxe, pas le schéma. Contrainte par schéma si disponible, plus schéma, exemple et règles dans le prompt, puis validation dans le code.
+- **Une réponse peut être un JSON valide et rester fausse : un champ obligatoire manque, une date est en texte libre, une valeur d’énumération est mal écrite ou une chaîne vide remplace null.** Le mode JSON demande seulement un JSON valide. OpenAI, Claude et Gemini proposent aussi une sortie contraint
+- **Trois techniques de prompt rendent la sortie structurée plus fiable : intégrer le schéma dans le prompt, montrer un exemple de sortie valide et fixer pour chaque champ une règle de type, de format et de null.** Combinez-les avec la sortie contrainte par schéma de votre fournisseur lorsqu’elle exis
+- Le mode JSON demande un JSON analysable mais ne garantit ni les champs, ni les types, ni les valeurs d’énumération ; la sortie contrainte par schéma (OpenAI Structured Outputs ou Claude output_config.format) impose la structure, pas l’exactitude
+- Sans contrainte de schéma, un modèle de schéma et un exemple valide donnent au modèle un motif concret à suivre ; mesurez l’effet sur votre propre jeu de test
+- Le mode JSON vérifie la syntaxe, pas vos champs. Sortie contrainte par schéma, modèles de schéma, exemples et règles de champ fiabilisent le résultat.
+- Adapté aux API, bases de données et consommateurs typés. Plusieurs API savent contraindre la sortie à un JSON Schema. Sans cela, accolades, guillemets et virgules doivent être exacts : analysez et validez chaque réponse.
+- Utile pour une configuration lisible sans contrainte d’API. YAML demande moins de ponctuation que JSON mais dépend de l’indentation. Convertissez et validez avant tout système en JSON.
+- Adapté à la transformation de documents et aux systèmes existants. Verbeux pour de simples paires clé-valeur, mieux pour des documents hiérarchiques.
+- Adapté aux données tabulaires plates destinées aux tableurs ou pipelines. Attention à l’échappement des virgules et retours à la ligne. Pas pour des données imbriquées.
+- Adapté aux rapports lisibles avec des tableaux. Sans analyseur, ne convient pas à un traitement automatique.
+- **Un exemple de sortie valide montre le format, le style des valeurs et le traitement de null.** Le modèle voit plus clairement qu’avec un schéma seul à quoi ressemble un résultat correct.
+- **Fixez un taux de réussite avant la mise en production, par exemple 95 % sur 20 cas de test.** Prévoyez aussi le traitement des réponses en échec, par exemple un prompt de correction.
+- **Les API en mode JSON demandent un JSON analysable, sans assurer la présence des champs obligatoires, les types ni les valeurs d’énumération.** La sortie contrainte par schéma comble en grande partie cet écart structurel, là où elle existe, mais pas l’écart de sens : une date peut être bien formée 
+- Le mode JSON empêche les sorties impossibles à analyser. Il n’empêche pas les erreurs de schéma : un modèle peut renvoyer un JSON valide avec des champs manquants, un mauvais type ou des valeurs invalides. La sortie contrainte par schéma répond à cela ; l’exactitude des valeurs reste l’affaire du pr
+- Avec des modèles sans contrainte de schéma (API anciennes, LLM locaux), testez d’abord le schéma dans le prompt seul. Vous obtenez une mesure de départ et voyez quels champs ont encore besoin de règles.
+- **Montrez le schéma sous forme de modèle JSON directement dans le prompt.** Un prompt qui le décrit seulement en prose (« une liste de champs ») est ambigu : le modèle ne voit ni les noms des champs, ni la profondeur, ni les types, et devine.
+- **Un exemple concret montre au modèle le format, l’ordre des champs et l’écriture attendus, pour peu de tokens.** Il aide surtout pour les champs ambigus (la liste est-elle un tableau ou séparée par des virgules ?) et les valeurs d’énumération (\'ACTIVE\' ou \'active\' ?).
+- **Des règles par champ (type, format, valeurs autorisées, null) lèvent les ambiguïtés qu’un schéma seul laisse ouvertes.** Vérifiez champ par champ que la règle agit.
+- **Utilisez JSON quand la sortie alimente une API ou une base de données, avec contrainte de schéma si votre fournisseur la propose. Sans contrainte, YAML mérite un essai pour une sortie lisible. CSV uniquement pour des tableaux plats.**
+- Prompt seul : analyser et valider
+- Mode schéma selon le fournisseur
+- Prompt seul : vérifier l’indentation
+- Convertir avant tout système JSON
+- Prompt seul : vérifier l’échappement
+- Pas de mode schéma pour CSV
+- Prompt seul : vérifier les balises
+- Pas de mode schéma pour XML
+- Choisissez JSON pour des structures imbriquées ou si vous pouvez utiliser la contrainte de schéma de l’API.
+- CSV est compact pour des données tabulaires simples (une ligne = un enregistrement). Avec peu de colonnes, testez CSV avec un schéma ; dès qu’il y a imbrication, passez à JSON.
+- **Si la validation échoue, envoyez un prompt de correction avec le format attendu, la sortie fautive et l’erreur précise.** Cela répare souvent la réponse sans réécrire le prompt de base. Validez aussi la réponse corrigée et limitez le nombre d’essais.
+- Chaque prompt de correction est un appel API supplémentaire, avec latence et coût en plus. Réservez-le aux cas rares. Si les échecs sont fréquents, corrigez le prompt de base.
+- **Avant la mise en production, fixez un taux de réussite et vérifiez-le sur un jeu de test, par exemple 95 % sur 20 cas.** Chaque réponse en échec doit être traitée dans le code, ce qui ajoute latence et coût.
+- Mesurez la fiabilité champ par champ, pas seulement globalement. Un bon score global peut masquer un champ d’énumération faible. La mesure par champ indique quelle instruction ajouter ou renforcer.
+- **Exécutez les cas et notez réussite ou échec par champ.** Mettez la température à 0 si votre modèle accepte ce paramètre ; certains, comme Claude Sonnet 5.5, le rejettent. Même à 0, les sorties peuvent varier : répétez les cas importants.
+- **Corrigez le champ au plus faible taux et retestez.** Ajoutez ou renforcez une règle : type, format, null ou valeurs d’énumération. Relancez tous les cas jusqu’à atteindre votre objectif.
+- **Validez le prompt sur un second modèle.** Exécutez le même jeu de test avec un autre modèle. S’il réussit sur l’un et échoue sur l’autre, rendez les consignes plus explicites ou documentez pour quel modèle il est validé.
+- Réduisez l’aléatoire là où le modèle le permet et ne prenez pas un essai réussi pour une preuve. Retestez après tout changement de modèle, de version ou de paramètres d’échantillonnage.
+- PromptQuorum envoie le même prompt à plusieurs modèles et affiche les réponses côte à côte. Vérifiez les champs de chaque réponse avec votre propre validateur pour repérer les échecs propres à un modèle.
+- Les modèles ne se comportent pas de la même façon en sortie structurée ; un prompt qui réussit sur l’un peut échouer sur un autre, car ils suivent différemment les contraintes de schéma
+- Relancer un prompt inchangé ne supprime pas la cause : vous obtenez la même erreur ou une autre de même origine
+- Non. Le mode JSON impose la syntaxe, pas votre schéma. Il peut renvoyer un JSON valide avec des champs manquants, de mauvais types ou des valeurs invalides. La sortie contrainte par schéma impose la structure, mais il faut toujours décrire les champs dans le prompt et vérifier les valeurs.
+- Un exemple suffit généralement pour commencer. Ajoutez-en un second seulement si la structure change nettement selon l’entrée, par exemple avec des champs obligatoires sous condition. Chaque exemple allonge le prompt : vérifiez sur votre jeu de test qu’il aide.
+- Sans contrainte d’API, YAML mérite un essai quand la sortie n’a pas à être lue comme du JSON, car il demande moins de ponctuation. Si un système attend du JSON, utilisez JSON. Analysez et validez dans tous les cas.
+- Exécutez le jeu de test champ par champ. Trouvez le champ le plus faible, ajoutez une règle claire sur le type, le format et null, puis relancez jusqu’à atteindre votre objectif.
+- Intégrez le schéma JSON complet comme modèle, ajoutez un exemple valide et des règles par champ. Analysez et validez chaque réponse et envoyez un prompt de correction en cas d’échec. Mesurez le taux sur vos cas ; il dépend du modèle et de la tâche.
+- C’est possible. Selon OpenAI, Structured Outputs conserve l’ordre des propriétés du schéma. En prompt seul, placez les champs obligatoires en premier dans un ordre logique et testez si un autre ordre change le résultat.
+- Comment écrire un prompt qui renvoie un JSON strict avec validation par schéma ?
+- Utilisez le réglage de sortie structurée de votre fournisseur avec un JSON Schema s’il existe, et expliquez quand même chaque champ dans le prompt. Demandez uniquement l’objet JSON, sans texte ni balises de code autour. Validez ensuite dans le code en trois étapes : analyser, vérifier champs obligat
+- Quelles API peuvent imposer un schéma JSON ?
+- OpenAI Structured Outputs (json_schema en mode strict), Claude (output_config.format, ou strict: true sur un outil) et Gemini (response_format avec schéma) peuvent contraindre une réponse à un schéma. Chacun ne prend en charge qu’une partie de JSON Schema, et un refus ou une réponse coupée à la limi
+- Que doit renvoyer le modèle si les données manquent dans l’entrée ?
+- Dites-le dans le prompt. Rendez le champ nullable et exigez null plutôt qu’une supposition. Si toute l’entrée est inexploitable, autorisez dans le schéma une valeur d’erreur, par exemple {"error": "missing_data"}, et traitez-la dans le code. Un schéma impose la forme d’une valeur, pas sa véracité.
+- [Sortie Structurée et JSON-mode: Quand et Comment l\'Utiliser](/fr/prompt-engineering/structured-output-and-json-mode) — Configuration JSON-mode au niveau API pour GPT, Claude et Gemini avec tableau de conformité du modèle
+- [Comment Tester les Prompts sur les Modèles](/fr/prompt-engineering/how-to-test-prompts-across-models) — Exécution du même prompt sur GPT, Claude et Gemini pour trouver les défaillances dépendantes du modèle
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — sortie contrainte par schéma, mode JSON, refus et réponses incomplètes
+- [Sorties structurées de Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format, outils en mode strict et fonctions de schéma prises en charge
+- [Sortie structurée Gemini](https://ai.google.dev/gemini-api/docs/structured-output) — response_format avec JSON Schema et ses limites
+- [Guide de migration Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — paramètres de requête qui renvoient désormais une erreur, dont temperature
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — principes de validation des sorties d’IA en production
+- JSONモードが保証するのは構文で、項目ではありません。使える場合はスキーマ制約付き出力を使い、プロンプトにはスキーマ、出力例、項目ルールを入れます。
+- JSONモードは壊れたJSONを防ぎますが、項目の欠落や型の誤りは防げません。APIのスキーマ制約、プロンプト内のスキーマ、出力例、項目ルールの組み合わせ方を解説します。
+- JSONモードは構文を保つだけです。使える場合はスキーマ制約を使い、スキーマ・出力例・項目ルールを入れて、コードで検証します。
+- **有効なJSONでも中身が誤っていることがあります。必須項目が抜ける、日付が自由記述になる、列挙値の綴りが違う、nullの代わりに空文字が返る、といった例です。** JSONモードが求めるのは有効なJSONだけです。OpenAI、Claude、Geminiには構造を強制するスキーマ制約付き出力もありますが、値の正しさは確認しません。この不足と、スキーマ制約のないAPIやローカルAIには、3つのプロンプト手法が役立ちます。
+- **構造化出力の信頼性を高めるプロンプトの型は3つです。スキーマをプロンプトに埋め込む、有効な出力例を1つ示す、項目ごとに型・形式・nullの扱いを指定する。** 提供されている場合はスキーマ制約付き出力と併用し、すべての応答をコードで検証してください。
+- JSONモードは解析可能なJSONを求めますが、項目の有無、型、列挙値は保証しません。スキーマ制約付き出力（OpenAI Structured OutputsやClaudeのoutput_config.formatなど）は構造を強制しますが、内容の正しさは保証しません
+- スキーマ制約がない場合、スキーマのテンプレートと有効な出力例がモデルに具体的な手本を与えます。効果は自分のテストセットで測ってください
+- JSONモードが保証するのは構文です。スキーマ制約付き出力、テンプレート、出力例、項目ルールで構造化出力の信頼性を高めます。
+- API、データベース、型安全な利用先に向きます。複数のAPIがJSON Schemaへの出力制約に対応しています。制約がない場合は括弧、引用符、カンマがすべて正しい必要があるため、毎回解析して検証します。
+- APIの制約がない場面で、人が読む設定に便利です。JSONより記号が少ない一方、字下げに依存します。JSONを扱うシステムに渡す前に変換して検証します。
+- 文書変換や既存システム連携に向きます。単純なキーと値には冗長で、階層的な文書に適します。
+- 表計算やデータ処理に渡す平坦な表データに向きます。カンマや改行の引用処理に注意してください。入れ子のデータには不向きです。
+- 表を含むレポートなど人が読む出力に向きます。パーサーなしでは機械処理に適しません。
+- **APIのJSONモードが防ぐのは壊れたJSON構文で、スキーマ違反は防ぎません。** 有効なJSONでも、項目の欠落、型の誤り、不正な列挙値があり、後段の検証で失敗することがあります。
+- **有効な出力例を1つ入れると、形式、値の書き方、nullの扱いが伝わります。** スキーマだけより、合格する結果の姿がモデルに明確になります。
+- **型、形式、nullの扱いを項目ごとに指示することが重要です。** 「列挙項目」だけでは曖昧ですが、「status（\'active\'、\'inactive\'、\'pending\'のいずれか1つ。省略形は不可）」なら明確です。
+- **本番投入前に合格率の目標を決めます。例えば20件のテストで95%です。** 失敗した応答の扱い（修正プロンプトなど）も決めておきます。
+- **JSONモードのAPIは解析可能なJSONを求めますが、必須項目の存在、型、列挙値の正しさは保証しません。** 利用できる場合、スキーマ制約付き出力で構造面の不足はおおむね埋まりますが、意味の面は別です。形式が正しくても日付が誤ることはあります。そのためプロンプト設計とコードでの検証が必要です。
+- JSONモードは解析できない出力を防ぎますが、スキーマ上の誤りは防ぎません。項目の欠落、型違い、不正な値を含む有効なJSONが返ることがあります。これにはスキーマ制約付き出力で対応し、値の正しさはプロンプトと検証で確保します。
+- スキーマ制約がないモデル（古いAPIやローカルLLM）では、まずスキーマをプロンプトに入れただけの状態を測ります。基準ができ、どの項目にルールが必要かが分かります。
+- **スキーマはJSONテンプレートとしてプロンプトに直接示します。** 「項目の一覧」のように文章だけで説明するプロンプトは曖昧で、モデルは項目名、入れ子の深さ、型を推測することになります。
+- **具体的な出力例は、形式、項目の順序、表記を少ないトークンで伝えます。** 特に、曖昧な項目（リストは配列かカンマ区切りか）や列挙値（\'ACTIVE\'か\'active\'か）で役立ちます。
+- **型、形式、許可する値、nullの扱いを項目ごとに指定すると、スキーマだけでは残る曖昧さが解消します。** ルールが効いているかは項目ごとに確認してください。
+- **出力がAPIやデータベースに渡る場合はJSONを使い、提供元が対応していればスキーマ制約を使います。制約がない場合、人が読む出力ではYAMLを試す価値があります。CSVは平坦な表データに限ります。**
+- 入れ子構造がある場合や、APIのスキーマ制約を使える場合はJSONを選びます。
+- CSVは単純な表データ（1行1件）を簡潔に表せます。列が少ない場合はスキーマを付けて試し、入れ子が必要になったらJSONに切り替えます。
+- **検証に失敗したら、期待する形式、失敗した出力、具体的な検証エラーを含む修正プロンプトを送ります。** 元のプロンプトを書き直さずに直せることが多いですが、修正後も検証し、再試行回数に上限を設けてください。
+- 修正プロンプトは追加のAPI呼び出しで、遅延と費用が増えます。まれなケースに使い、失敗が頻発するなら元のプロンプトを直してください。
+- **本番投入前に合格率の目標を決め、テストセットで確認します。例えば20件で95%です。** 失敗した応答はコードで処理する必要があり、遅延と費用が増えます。
+- 信頼性は全体だけでなく項目ごとに測ります。全体の値が高くても、弱い列挙項目が隠れることがあります。項目別に測ると、どの指示を追加・強化すべきかが分かります。
+- **テストを実行し、項目ごとに合否を記録します。** モデルが受け付ける場合はtemperatureを0にします。Claude Sonnet 5.5のようにこの指定を拒否するモデルもあります。0でも出力は揺れるため、重要なケースは繰り返します。
+- **合格率が最も低い項目を直して再テストします。** 型、形式、null、列挙値のルールを1つ追加または強化し、目標に達するまで全件を再実行します。
+- **2つ目のモデルでプロンプトを検証します。** 同じテストセットを別のモデルで実行します。片方で合格し他方で失敗する場合は、指示をより明確にするか、対象モデルを記録して切り替え前に再テストします。
+- モデルが許す場合は出力のばらつきを抑え、1回の合格を証明とみなさないでください。モデル、版、サンプリング設定を変えたら再テストします。
+- PromptQuorumは同じプロンプトを複数のモデルに送り、応答を並べて表示します。各応答の項目は自分のバリデーターで確認し、モデル固有の失敗を見つけてください。
+- 構造化出力の挙動はモデルごとに違います。スキーマ制約の守り方が異なるため、あるモデルで通るプロンプトが別のモデルで失敗することがあります
+- 同じプロンプトを再実行しても原因は消えません。同じ失敗か、原因が同じ別の失敗になります
+- いいえ。JSONモードが強制するのは構文で、スキーマではありません。項目の欠落、型違い、不正な列挙値を含む有効なJSONが返ることがあります。スキーマ制約付き出力は構造を強制しますが、プロンプトでの項目説明と値の確認は引き続き必要です。
+- 最初は1つで十分なことが多いです。入力によって構造が大きく変わる場合（条件付きの必須項目など）にだけ2つ目を足します。例が増えるとプロンプトが長くなるため、テストセットで効果を確認してください。
+- APIの制約がなく、出力をJSONとして解析する必要がなければ、記号の少ないYAMLを試す価値があります。JSONを期待するシステムに渡すならJSONを使います。どちらでも解析と検証は必須です。
+- 項目単位でテストします。最も弱い項目を見つけ、型、形式、nullの明確なルールを追加し、目標に達するまで再実行します。
+- JSONスキーマ全体をテンプレートとして埋め込み、有効な出力例と項目ルールを加えます。応答は毎回解析して検証し、失敗時は修正プロンプトを送ります。合格率はモデルと課題で異なるため、自分のケースで測ってください。
+- 影響することがあります。OpenAIの説明では、Structured Outputsはスキーマのプロパティ順を保ちます。プロンプトのみの場合は必須項目を先に論理的な順で並べ、順序を変えて結果が変わるかを試してください。
+- スキーマ検証付きで厳密なJSONを返すプロンプトはどう書きますか？
+- 提供元にJSON Schema指定の構造化出力があれば使い、各項目の意味はプロンプトでも説明します。JSONオブジェクトだけを返し、前後に文章やコードフェンスを付けないよう指示します。コードでは3段階で検証します。解析、必須項目・型・列挙値の確認、明細と合計の一致などの業務ルールの確認です。非構造化テキストは、項目ルールの後に区切りを明示したブロックで渡します。
+- OpenAI Structured Outputs（strictのjson_schema）、Claudeの構造化出力（output_config.format、またはツールのstrict: true）、Gemini（schema付きresponse_format）は応答をスキーマに制約できます。いずれもJSON Schemaの一部だけに対応し、拒否やトークン上限で切れた応答は一致しないことがあるため、状態を確認して検証を続けてください。[構造化出力とJSONモード](/ja/prompt-engineering/structured-output-and-json-mode)も参照してください
+- 入力にデータがない場合、モデルは何を返すべきですか？
+- プロンプトで指定します。項目をnull許容にし、推測ではなくnullを求めます。入力全体が使えない場合は、{"error": "missing_data"}のようなエラー値をスキーマで許可し、コードで処理します。スキーマが強制するのは形であり、値の真偽ではありません。
+- [構造化出力とJSON-mode: いつ、どのように使用するか](/ja/prompt-engineering/structured-output-and-json-mode) — GPT、Claude、Geminiのためのapi-levelJSON-mode構成と、モデル準拠テーブル
+- [モデル全体でプロンプトをテストする方法](/ja/prompt-engineering/how-to-test-prompts-across-models) — GPT、Claude、Gemini全体で同じプロンプトを実行して、モデル依存の失敗を検出
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — スキーマ制約付き出力、JSONモード、拒否や未完了の応答
+- [Claudeの構造化出力](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format、strictなツール利用、対応するスキーマ機能
+- [Geminiの構造化出力](https://ai.google.dev/gemini-api/docs/structured-output) — JSON Schemaを使うresponse_formatとその制限
+- [Claude Sonnet 5.5移行ガイド](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — temperatureなど、エラーになるリクエスト設定
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — 本番でのAI出力検証に関する原則
+- JSON mode 只保证语法，不保证字段。可用时使用 schema 约束输出，并在提示词中加入 schema、一个示例和字段规则。
+- JSON mode 能避免格式错误的 JSON，却避免不了字段缺失或类型错误。本文说明 API 的 schema 约束、提示词内的 schema、示例与字段规则如何配合。
+- JSON mode 解决语法问题，不解决 schema 合规。可用时启用 schema 约束，并在提示词中加入 schema、示例和字段规则，再用代码校验。
+- **回复可以是合法的 JSON，但内容仍然有错：必填字段缺失、日期写成自由文本、枚举值拼错，或用空字符串代替 null。** JSON mode 只要求返回合法 JSON。OpenAI、Claude 和 Gemini 还提供按 schema 约束的输出，它能强制结构，但不检查数值是否正确。三种提示词技巧可以弥补这一缺口，也适用于没有 schema 约束的 API 或本地 AI。
+- **三种提示词写法能让结构化输出更可靠：把 schema 写进提示词、给出一个有效的输出示例、为每个字段规定类型、格式和 null 处理方式。** 如果服务商提供 schema 约束输出，请配合使用，并在代码中校验每一条回复。
+- JSON mode 要求返回可解析的 JSON，但不保证字段齐全、数据类型或枚举值正确；schema 约束输出（如 OpenAI Structured Outputs 或 Claude 的 output_config.format）能强制结构，但不保证内容正确
+- 没有 schema 约束时，提示词中的 schema 模板加一个有效示例能给模型具体的参照；效果请用自己的测试集衡量
+- JSON mode 只保证语法。schema 约束输出、模板、输出示例和字段规则能让结构化输出更可靠。
+- 适合 API、数据库和强类型消费方。多家 API 支持按 JSON Schema 约束输出。没有约束时，括号、引号和逗号都必须正确，因此每条回复都要解析和校验。
+- 没有 API 约束时适合人工阅读的配置。YAML 标点比 JSON 少，但依赖缩进。交给基于 JSON 的系统前需转换并校验。
+- 适合文档转换和旧系统对接。对简单键值数据偏冗长，更适合层级文档。
+- 适合导出到表格或数据管道的扁平数据。注意逗号和换行的引号处理。不适合嵌套数据。
+- 适合带表格的报告等人工阅读内容。没有解析器时不适合机器处理。
+- JSON mode 只保证语法，不保证 schema。服务商支持时使用 schema 约束输出，并在提示词中：(1) 以 JSON 模板嵌入 schema，(2) 给出一个有效示例，(3) 为每个字段写明类型、格式和 null 处理。随后用代码校验每条回复，上线前用自己的用例测试。
+- 在提示词中加入一个有效的输出示例，它比单独的 schema 更清楚地展示格式、取值风格和 null 处理
+- 没有 API 约束时，可以测试用 YAML 代替 JSON：标点更少，但依赖缩进，给 JSON 使用方前必须转换
+- 上线前先设定通过率（例如 20 个测试用例中达到 95%），并规定失败回复如何处理
+- 每个结构化输出提示词都至少用 2 个模型测试；在一个模型上通过的提示词可能在另一个上失败
+- **JSON mode 保证 JSON 可解析，但不保证字段齐全、类型正确或枚举值合法。** 服务商提供的 schema 约束输出能在很大程度上补齐结构上的缺口，但补不了语义缺口：日期可以格式正确却是错的。没有约束时常见的问题是字段缺失、"上周二"这类相对日期、枚举值缩写，以及用空字符串代替 null。
+- 三种提示词层面的技巧可以应对：schema 模板让结构没有歧义；一个有效示例消除格式歧义；字段规则说明类型、格式和缺失值的处理。无论是否有原生 schema 支持，都建议三者并用，并校验结果。
+- 按合理顺序排列字段，例如标识字段在前，可选或可为 null 的字段在后，便于人和校验器阅读。OpenAI 文档说明 Structured Outputs 保持 schema 中的属性顺序。顺序是否影响准确率因模型而异，请用自己的用例测试。
+- **在提示词中加入一个具体、真实的输出示例，能让模型看到你期望的格式、字段顺序、取值风格和引号写法。** 它能消除仅靠 schema 定义留下的歧义。
+- **输出要进入 API 或数据库时使用 JSON，并在服务商支持时启用 schema 约束。没有约束时，面向人阅读的输出可以试试 YAML。CSV 只用于扁平表格数据。**
+- JSON 需要给键和字符串加引号、闭合括号并正确放置逗号。YAML 用缩进代替，消除了部分错误来源，也带来新的错误来源。代价是基于 JSON 的系统读取前必须先转换。
+- **结构化输出未通过校验时，发送修正提示词，包含期望格式、失败的输出和具体的校验错误。** 这常常无需重写原提示词就能修复，但修正后的回复也要校验，并限制重试次数。
+- 每次修正提示词都是一次额外的 API 调用，增加延迟和费用。只用于少见的边缘情况。如果失败频繁，应修改原提示词。
+- **在将结构化输出提示词上线前，先设定通过率并用测试集验证，例如 20 个用例达到 95%。** 每条失败的回复都需要代码处理，会增加延迟和费用。
+- **运行用例并按字段记录通过或失败。** 模型支持时将 temperature 设为 0；有些模型（如 Claude Sonnet 5.5）会拒绝该参数。即使为 0，输出仍可能变化，重要用例请重复运行。
+- **修复通过率最低的字段并重新测试。** 增加或加强一条字段规则：类型、格式、null 处理或枚举值。重跑全部用例，直到达到目标。
+- **在第二个模型上验证提示词。** 用同一测试集跑另一个模型。如果一个通过、另一个失败，就把指令写得更明确，或记录提示词已验证的模型，切换前重新测试。
+- 在模型允许的情况下降低随机性，但不要把一次通过当作证明。更换模型、版本或采样设置后请重新测试。
+- PromptQuorum 将同一提示词发送给多个模型，并排显示各自的回复。请用自己的校验器检查每条回复的字段，找出特定模型的失败。
+- 不同模型的结构化输出表现不同；由于遵循 schema 约束的方式不同，在一个模型上通过的提示词可能在另一个上失败
+- 原样重试提示词并不能消除原因；可能再次出现同样的失败，或出现根源相同的另一种失败
+- 不能。JSON mode 只强制 JSON 语法，不强制 schema。它仍可能返回字段缺失、类型错误或枚举值非法的合法 JSON。schema 约束输出能强制结构，但仍需在提示词中说明字段并检查数值。
+- 起步时一个示例通常就够了。只有当数据结构随输入明显变化（例如某些字段仅在特定输入下必填）时才加第二个。示例越多提示词越长，请用测试集确认是否有帮助。
+- 没有 API 约束且输出不必按 JSON 解析时，可以试试标点更少的 YAML。输出要进入要求 JSON 的系统时用 JSON。无论哪种都要解析和校验。
+- 按字段运行测试集，找出通过率最低的字段，为类型、格式和 null 处理添加一条明确规则，然后重跑直到达标。
+- 把完整的 JSON schema 作为模板嵌入提示词，加一个有效示例和字段规则。解析并校验每条回复，校验失败时发送修正提示词。通过率因模型和任务而异，请用自己的用例衡量。
+- 可能会。OpenAI 文档说明 Structured Outputs 保持 schema 的属性顺序。仅靠提示词时，按合理顺序把必填字段放在前面，并测试调整顺序是否改变结果。
+- 如何编写能返回严格 JSON 并做 schema 校验的提示词？
+- 如果服务商提供带 JSON Schema 的结构化输出设置就用它，同时仍在提示词中解释每个字段。要求只返回 JSON 对象，前后不带文字或代码围栏。然后在代码中分三步校验：解析回复；检查必填字段、类型和枚举值；检查业务规则，例如合计与明细一致。处理非结构化文本时，把原文放在字段规则之后、边界清晰的区块中。
+- 哪些 API 可以强制执行 JSON schema？
+- OpenAI Structured Outputs（strict 模式的 json_schema）、Claude 结构化输出（output_config.format 或工具上的 strict: true）和 Gemini（带 schema 的 response_format）都能把回复约束到 schema。它们各自只支持 JSON Schema 的一部分，拒绝回答或因 token 上限被截断的回复仍可能不符，所以要检查状态字段并继续校验。参见[结构化输出与 JSON mode](/zh/prompt-engineering/structured-output-and-json-mode)。
+- 在提示词中说明。把字段设为可为 null，并要求返回 null 而不是猜测。如果整个输入不可用，在 schema 中允许错误值，例如 {"error": "missing_data"}，并在代码中处理。schema 强制的是值的形式，不是真假。
+- [结构化输出与 JSON Mode：何时以及如何使用](/zh/prompt-engineering/structured-output-and-json-mode) —— 面向 GPT、Claude 和 Gemini 的 API 层 JSON mode 配置，附模型合规性对照表
+- [如何跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models) —— 用同一提示词对 GPT、Claude 和 Gemini 运行，以发现特定于模型的失败
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — schema 约束输出、JSON mode、拒绝和不完整回复
+- [Claude 结构化输出](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format、严格工具调用和支持的 schema 功能
+- [Gemini 结构化输出](https://ai.google.dev/gemini-api/docs/structured-output) — 带 JSON Schema 的 response_format 及其限制
+- [Claude Sonnet 5.5 迁移指南](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — 列出现在会报错的请求设置，包括 temperature
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — 生产系统中 AI 输出校验的治理原则
+- JSON 모드는 문법만 보장하고 필드는 보장하지 않습니다. 가능하면 스키마 제약 출력을 사용하고, 프롬프트에 스키마, 예시, 필드 규칙을 넣으십시오.
+- JSON 모드는 깨진 JSON은 막지만 필드 누락이나 타입 오류는 막지 못합니다. API의 스키마 제약, 프롬프트 속 스키마, 예시, 필드 규칙이 어떻게 함께 작동하는지 설명합니다.
+- JSON 모드는 문법을 지킬 뿐 스키마를 지키지 않습니다. 가능하면 스키마 제약을 쓰고, 스키마·예시·필드 규칙을 넣은 뒤 코드로 검증하십시오.
+- **응답이 유효한 JSON이어도 내용은 틀릴 수 있습니다. 필수 필드가 빠지고, 날짜가 자유 형식이 되며, 열거값 철자가 틀리거나 null 대신 빈 문자열이 옵니다.** JSON 모드는 유효한 JSON만 요구합니다. OpenAI, Claude, Gemini는 구조를 강제하는 스키마 제약 출력도 제공하지만 값이 맞는지는 확인하지 않습니다. 이 빈틈과 스키마 제약이 없는 API 또는 로컬 AI에는 세 가지 프롬프트 기법이 도움이 됩니다.
+- **구조화 출력의 신뢰도를 높이는 프롬프트 방식은 세 가지입니다. 스키마를 프롬프트에 넣고, 유효한 출력 예시 하나를 보여 주며, 필드마다 타입, 형식, null 처리를 정하는 것입니다.** 제공업체의 스키마 제약 출력이 있으면 함께 사용하고, 모든 응답을 코드로 검증하십시오.
+- JSON 모드는 파싱 가능한 JSON을 요구하지만 필드 존재, 데이터 타입, 열거값은 보장하지 않습니다. 스키마 제약 출력(OpenAI Structured Outputs, Claude output_config.format 등)은 구조를 강제하지만 내용의 정확성은 보장하지 않습니다
+- 스키마 제약이 없을 때 스키마 템플릿과 유효한 출력 예시는 모델에 구체적인 본보기를 줍니다. 효과는 직접 만든 테스트 세트로 측정하십시오
+- JSON 모드는 문법만 보장합니다. 스키마 제약 출력, 템플릿, 출력 예시, 필드 규칙으로 구조화 출력의 신뢰도를 높입니다.
+- API, 데이터베이스, 타입 안전한 소비자에 적합합니다. 여러 API가 JSON Schema에 맞춘 출력 제약을 지원합니다. 제약이 없으면 괄호, 따옴표, 쉼표가 모두 맞아야 하므로 매번 파싱하고 검증하십시오.
+- API 제약이 없을 때 사람이 읽는 설정에 유용합니다. JSON보다 기호가 적지만 들여쓰기에 의존합니다. JSON 기반 시스템에 넘기기 전에 변환하고 검증하십시오.
+- 문서 변환과 레거시 시스템 연동에 적합합니다. 단순한 키-값 데이터에는 장황하며 계층 문서에 더 맞습니다.
+- 스프레드시트나 데이터 파이프라인으로 내보내는 평면 표 데이터에 적합합니다. 쉼표와 줄바꿈의 인용 처리에 주의하십시오. 중첩 데이터에는 맞지 않습니다.
+- 표가 있는 보고서처럼 사람이 읽는 출력에 적합합니다. 파서 없이는 기계 처리에 맞지 않습니다.
+- JSON 모드는 문법만 강제하고 스키마는 강제하지 않습니다. 제공업체가 지원하면 스키마 제약 출력을 쓰고, 프롬프트에는 (1) 스키마를 JSON 템플릿으로 넣고, (2) 유효한 출력 예시 하나를 포함하며, (3) 필드마다 타입, 형식, null 처리를 적으십시오. 이후 모든 응답을 코드로 검증하고 배포 전에 직접 만든 사례로 테스트하십시오.
+- 유효한 출력 예시 하나를 프롬프트에 넣으면 스키마만 줄 때보다 형식, 값의 표기, null 처리가 분명해집니다
+- API 제약이 없다면 JSON 대신 YAML도 시험해 보십시오. 기호는 적지만 들여쓰기에 의존하며 JSON 소비자에게는 변환이 필요합니다
+- 배포 전에 통과율 목표(예: 테스트 20건에서 95%)를 정하고, 실패한 응답을 어떻게 처리할지 정하십시오
+- 모든 구조화 출력 프롬프트를 최소 2개 모델에서 테스트하십시오. 한 모델에서 통과한 프롬프트가 다른 모델에서는 실패할 수 있습니다
+- **JSON 모드는 파싱 가능한 JSON을 보장하지만 필드 완전성, 데이터 타입, 열거값은 보장하지 않습니다.** 제공되는 경우 스키마 제약 출력이 구조상의 빈틈을 대부분 메우지만 의미상의 빈틈은 남습니다. 날짜 형식이 맞아도 값이 틀릴 수 있습니다. 제약이 없을 때 흔한 실패는 필드 누락, "지난 화요일" 같은 상대 날짜, 줄여 쓴 열거값, null 대신 빈 문자열입니다.
+- 프롬프트 수준의 세 가지 기법으로 대응합니다. 스키마 템플릿은 구조를 분명하게 하고, 유효한 출력 예시는 형식의 모호함을 없애며, 필드 규칙은 타입, 형식, 결측값 처리를 정합니다. 네이티브 스키마 지원 여부와 관계없이 세 가지를 함께 쓰고 결과를 검증하십시오.
+- 식별자를 앞에, 선택 또는 null 허용 필드를 뒤에 두는 식으로 논리적인 순서를 정하면 사람과 검증기가 읽기 쉽습니다. OpenAI 문서에 따르면 Structured Outputs는 스키마의 속성 순서를 유지합니다. 순서가 정확도에 영향을 주는지는 모델마다 다르므로 직접 테스트하십시오.
+- **구체적이고 현실적인 출력 예시 하나를 넣으면 원하는 형식, 필드 순서, 값의 표기, 인용 방식을 모델에 보여 줄 수 있습니다.** 스키마 정의만으로 남는 모호함이 줄어듭니다.
+- **출력이 API나 데이터베이스로 들어가면 JSON을 쓰고, 제공업체가 지원하면 스키마 제약을 사용하십시오. 제약이 없고 사람이 읽는 출력이라면 YAML도 시험할 만합니다. CSV는 평면 표 데이터에만 쓰십시오.**
+- JSON은 키와 문자열의 따옴표, 닫는 괄호, 정확한 쉼표가 필요합니다. YAML은 들여쓰기를 쓰므로 일부 오류 원인이 사라지고 다른 원인이 생깁니다. 대신 JSON 기반 시스템이 읽기 전에 변환해야 합니다.
+- **구조화 출력이 검증에 실패하면 기대 형식, 실패한 출력, 구체적인 검증 오류를 담은 수정 프롬프트를 보내십시오.** 원래 프롬프트를 다시 쓰지 않고도 고쳐지는 경우가 많지만, 수정된 응답도 검증하고 재시도 횟수를 제한하십시오.
+- 수정 프롬프트는 추가 API 호출이므로 지연과 비용이 늘어납니다. 드문 예외에만 쓰고, 실패가 잦으면 원래 프롬프트를 고치십시오.
+- **구조화 출력 프롬프트를 배포하기 전에 통과율 목표를 정하고 테스트 세트로 확인하십시오. 예: 20건에서 95%.** 실패한 응답은 코드에서 처리해야 하며 지연과 비용이 늘어납니다.
+- **사례를 실행하고 필드별로 통과 여부를 기록하십시오.** 모델이 허용하면 temperature를 0으로 설정하십시오. Claude Sonnet 5.5처럼 이 매개변수를 거부하는 모델도 있습니다. 0이어도 출력이 달라질 수 있으므로 중요한 사례는 반복하십시오.
+- **통과율이 가장 낮은 필드를 고치고 다시 테스트하십시오.** 타입, 형식, null 처리, 열거값 규칙 중 하나를 추가하거나 강화한 뒤 목표에 도달할 때까지 전체를 다시 실행하십시오.
+- **두 번째 모델로 프롬프트를 검증하십시오.** 같은 테스트 세트를 다른 모델에서 실행합니다. 한쪽만 통과하면 지시를 더 명확히 하거나 검증한 모델을 기록하고 전환 전에 다시 테스트하십시오.
+- 모델이 허용하는 범위에서 무작위성을 낮추되, 한 번의 통과를 증거로 삼지 마십시오. 모델, 버전, 샘플링 설정을 바꾸면 다시 테스트하십시오.
+- PromptQuorum은 같은 프롬프트를 여러 모델에 보내고 응답을 나란히 보여 줍니다. 각 응답의 필드는 자체 검증기로 확인해 모델별 실패를 찾으십시오.
+- 구조화 출력 동작은 모델마다 다릅니다. 스키마 제약을 따르는 방식이 달라 한 모델에서 통과한 프롬프트가 다른 모델에서는 실패할 수 있습니다
+- 프롬프트를 그대로 다시 실행해도 원인은 사라지지 않습니다. 같은 실패가 반복되거나 원인이 같은 다른 실패가 나옵니다
+- 아닙니다. JSON 모드는 문법만 강제하고 스키마는 강제하지 않습니다. 필드 누락, 잘못된 타입, 잘못된 열거값이 든 유효한 JSON이 올 수 있습니다. 스키마 제약 출력은 구조를 강제하지만 프롬프트의 필드 설명과 값 확인은 여전히 필요합니다.
+- 처음에는 보통 하나면 충분합니다. 입력에 따라 구조가 크게 달라지는 경우(조건부 필수 필드 등)에만 두 번째를 추가하십시오. 예시가 늘면 프롬프트가 길어지므로 테스트 세트로 효과를 확인하십시오.
+- API 제약이 없고 출력을 JSON으로 파싱할 필요가 없다면 기호가 적은 YAML을 시험할 만합니다. JSON을 기대하는 시스템으로 보내면 JSON을 쓰십시오. 어느 쪽이든 파싱하고 검증하십시오.
+- 테스트 세트를 필드 단위로 실행해 가장 약한 필드를 찾고, 타입, 형식, null 처리에 대한 명확한 규칙을 추가한 뒤 목표에 도달할 때까지 다시 실행하십시오.
+- 전체 JSON 스키마를 템플릿으로 넣고 유효한 예시와 필드 규칙을 추가하십시오. 모든 응답을 파싱·검증하고 실패하면 수정 프롬프트를 보내십시오. 통과율은 모델과 작업마다 다르므로 직접 측정하십시오.
+- 영향을 줄 수 있습니다. OpenAI 문서에 따르면 Structured Outputs는 스키마의 속성 순서를 유지합니다. 프롬프트만 사용할 때는 필수 필드를 논리적인 순서로 앞에 두고 순서를 바꾸면 결과가 달라지는지 시험하십시오.
+- 스키마 검증이 되는 엄격한 JSON을 반환하는 프롬프트는 어떻게 작성합니까?
+- 제공업체에 JSON Schema를 지정하는 구조화 출력 설정이 있으면 사용하고, 각 필드의 의미는 프롬프트에도 설명하십시오. 앞뒤에 설명이나 코드 펜스 없이 JSON 객체만 반환하도록 요청하십시오. 그다음 코드에서 세 단계로 검증합니다. 파싱, 필수 필드·타입·열거값 확인, 합계가 항목과 일치하는지 같은 업무 규칙 확인입니다. 비정형 텍스트는 필드 규칙 뒤에 경계가 분명한 블록으로 넣으십시오.
+- JSON 스키마를 강제할 수 있는 API는 무엇입니까?
+- OpenAI Structured Outputs(strict 모드 json_schema), Claude 구조화 출력(output_config.format 또는 도구의 strict: true), Gemini(schema를 포함한 response_format)는 응답을 스키마에 맞게 제약할 수 있습니다. 각각 JSON Schema의 일부만 지원하며, 거절이나 토큰 한도에서 잘린 응답은 맞지 않을 수 있으므로 상태를 확인하고 계속 검증하십시오. [구조화 출력과 JSON 모드](/ko/prompt-engineering/structured-o
+- 입력에 데이터가 없을 때 모델은 무엇을 반환해야 합니까?
+- 프롬프트에 명시하십시오. 필드를 null 허용으로 만들고 추측 대신 null을 요구하십시오. 입력 전체를 쓸 수 없다면 {"error": "missing_data"} 같은 오류 값을 스키마에서 허용하고 코드에서 처리하십시오. 스키마는 값의 형태를 강제할 뿐 사실 여부를 강제하지 않습니다.
+- [구조화 출력과 JSON 모드: 사용 시기 및 방법](/ko/prompt-engineering/structured-output-and-json-mode) — 모델 준수 테이블과 함께 GPT, Claude, Gemini를 위한 API 수준 JSON 모드 설정
+- [여러 모델에서 프롬프트를 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models) — 모델별 실패를 찾기 위해 GPT, Claude, Gemini에서 동일한 프롬프트 실행
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — 스키마 제약 출력, JSON 모드, 거절 및 불완전 응답
+- [Claude 구조화 출력](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format, strict 도구 사용, 지원 스키마 기능
+- [Gemini 구조화 출력](https://ai.google.dev/gemini-api/docs/structured-output) — JSON Schema를 쓰는 response_format과 제한
+- [Claude Sonnet 5.5 마이그레이션 가이드](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — temperature 등 이제 오류를 반환하는 요청 설정
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — 운영 시스템의 AI 출력 검증 원칙
+
+## 2026-12-13 (vs origin/main)
+- JSON mode checks syntax, not your fields. Use schema-constrained output where available, then a schema, one example and field rules in the prompt.
+- JSON mode stops malformed JSON but not missing fields or wrong types. How provider schema enforcement, a schema in the prompt, one example and field rules work together.
+- JSON mode fixes syntax, not schema compliance. Schema enforcement where available, plus schema, example and field rules in the prompt, then validate in code.
+- **A reply can be valid JSON and still be wrong: a required field is missing, a date is free text, an enum value is misspelled or an empty string stands in for null.** JSON mode only asks for valid JSON. OpenAI, Claude and Gemini also offer schema-constrained output that enforces structure, but it do
+- **Three prompt patterns make structured output more reliable: put the schema in the prompt, show one valid output example and add a rule per field for type, format and null handling.** Use them together with your provider\'s schema-constrained output where it exists, and validate every reply in code
+- JSON mode asks for parseable JSON but does not guarantee field presence, data types or enum values; schema-constrained output (for example OpenAI Structured Outputs or Claude output_config.format) enforces structure, not correctness
+- Without schema enforcement, a schema template plus one valid output example in the prompt gives the model a concrete pattern to copy; measure the effect on your own test set
+- JSON mode checks syntax, not your fields. Schema-constrained output, schema templates, output examples and field rules make structured output more reliable.
+- Best for APIs, databases and type-safe consumers. Several provider APIs can constrain output to a JSON Schema. Without that, braces, quotes and commas must all be correct, so parse and validate every reply.
+- Useful for human-readable configuration without API enforcement. YAML has less punctuation than JSON but depends on indentation. Convert and validate it before feeding JSON-based systems.
+- Best for document transformation and legacy system integration. Verbose for simple key-value data and better suited to hierarchical documents.
+- Best for flat tabular data exported to spreadsheets or data pipelines. Watch quoting of commas and line breaks. Unsuitable for nested data.
+- Best for reports and human-readable output with tabular sections. Not suitable for machine-readable processing without a parser.
+- JSON mode enforces syntax, not your schema. Use your provider\'s schema-constrained output where it exists, and in the prompt: (1) embed the schema as a JSON template, (2) include one valid output example, (3) add one rule per field for type, format and null handling. Then validate every reply in co
+- Add one valid output example to the prompt; it shows format, value style and null handling more clearly than a schema alone
+- Without API enforcement, test YAML as an alternative to JSON: it needs less punctuation, but it depends on indentation and must be converted for JSON consumers
+- Set a pass rate before deploying (for example 95% on a 20-case test set) and define what happens to the replies that fail
+- Test every structured output prompt against at least 2 models; a prompt that passes on one can fail on another
+- **JSON mode guarantees parseable JSON, not field completeness, data types or enum values.** Schema-constrained output from the API closes most of that structural gap where it is available, but not the semantic one: a date can be well formed and wrong, and required fields can be filled with invented 
+- Three prompt-level techniques address this. A schema template makes the structure unambiguous. One valid output example removes formatting ambiguity. Field rules say how to treat types, formats and missing values. Use all three with or without native schema support, and validate the result.
+- List fields in a logical order, for example identifiers first and optional or nullable fields last, so humans and validators can read the output easily. OpenAI documents that Structured Outputs keeps the property order of your schema. Whether order affects accuracy depends on the model, so test it o
+- **Adding one concrete, realistic output example to the prompt shows the model the exact format, field order, value style and quoting you expect.** It reduces ambiguity that a schema definition alone leaves open.
+- **Use JSON when the output feeds an API or database, with schema enforcement if your provider offers it. Without enforcement, YAML is an alternative worth testing for human-readable output. Use CSV only for flat tabular data.**
+- JSON needs quoted keys and strings, closing braces and correct commas. YAML uses indentation instead, which removes some of those error sources and adds others. The trade-off: YAML must be converted before a JSON-based system can read it.
+- Prompt only: parse and validate
+- Prompt only: indentation-sensitive
+- Prompt only: check closing tags
+- Prompt only: check quoting and columns
+- Prompt only: check column count
+- Use JSON if your downstream system has a JSON parser and schema enforcement is available; it removes most syntax problems, but check for refusals and cut-off replies
+- **When a structured output fails validation, send a correction prompt with the expected format, the failed output and the specific validation error.** This often repairs the reply without rewriting the base prompt, but validate the corrected reply too and cap the number of retries.
+- Each correction prompt is an extra API call with extra latency and cost. Use it for rare edge cases. If failures happen often, fix the base prompt instead of building a retry loop into production.
+- **Before deploying a structured output prompt, set a pass rate and check it on a test set, for example 95% on 20 cases.** Every failed reply needs handling in code, such as a correction prompt, which adds latency and cost.
+- **Run the cases and record pass/fail per field.** Set temperature to 0 if your model accepts the parameter; some models, such as Claude Sonnet 5.5, reject it. Even at temperature 0 outputs can vary, so repeat important cases. Record each field, not only the overall result.
+- **Fix the lowest-pass-rate field and retest.** Add or strengthen one field rule: type, format, null handling or enum values. Re-run all cases and repeat until you reach your target.
+- **Validate the prompt on a second model.** Run the same test set against another model. If the prompt passes on one model and fails on another, either make the instructions more explicit or document which model it is validated for and re-test before switching.
+- Do not rely on one test run
+- Lower the randomness where the model allows it, and do not treat one passing run as proof. Re-run the test set after changing the model, its version or its sampling settings.
+- PromptQuorum sends the same prompt to several models and shows the responses side by side. Check the fields of each response with your own validator to find model-specific failures.
+- Structured output behaviour differs between models; a prompt that passes on one can fail on another because they follow schema constraints differently
+- Retrying an unchanged prompt does not remove the cause; you may get the same failure again or a different one with the same root
+- No. JSON mode enforces JSON syntax, not your schema. It can return valid JSON with missing fields, wrong types or invalid enum values. Schema-constrained output enforces the structure, but you still need field descriptions in the prompt and checks on the values.
+- One example is usually enough to start. Add a second only when your data has a meaningfully different structure depending on the input, for example fields that are only required for some input types. Each extra example makes the prompt longer, so check on your test set that it helps.
+- Without API enforcement, YAML is worth testing when the output does not have to be parsed as JSON, because it needs less punctuation. Use JSON when the output feeds an API, database or other system that expects it. Parse and validate either way.
+- Run the test set at field level. Find the field with the lowest pass rate, add one explicit rule for type, format and null handling, then re-run. Repeat until you reach your target.
+- Embed the full JSON schema as a template, include one valid output example and add field rules. Parse and validate every reply and send a correction prompt when validation fails. Test the pass rate on your own cases; it differs between models and tasks.
+- It can. OpenAI documents that Structured Outputs keeps the property order of your schema. For prompt-only setups, keep a logical order with required fields first and test whether reordering changes your results.
+- How do I write a prompt that returns strict JSON with schema validation?
+- Use your provider\'s structured output setting with a JSON Schema if it has one, and still explain in the prompt what each field means. Ask for only the JSON object, with no text or code fences around it. Then validate in code in three steps: parse the reply, check required fields, types and enum va
+- Which APIs can enforce a JSON schema?
+- OpenAI Structured Outputs (json_schema in strict mode), Claude structured outputs (output_config.format, or strict: true on a tool) and Gemini (response_format with a schema) can constrain a reply to a schema. Each supports only part of JSON Schema, and refusals or replies cut off at the token limit
+- What should the model return when the input does not contain the data?
+- Say so in the prompt. Make the field nullable and require null instead of a guess. If the whole input is unusable, allow an error value in the schema, for example {"error": "missing_data"}, and handle it in code. A schema enforces the shape of a value, not whether it is true.
+- [Structured Output and JSON Mode: When and How to Use It](/prompt-engineering/structured-output-and-json-mode) — API-level JSON mode configuration for GPT, Claude, and Gemini with a model compliance table
+- [How To Test Prompts Across Models](/prompt-engineering/how-to-test-prompts-across-models) — running the same prompt against GPT, Claude, and Gemini to find model-specific failures
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — schema-constrained output, JSON mode, refusals and incomplete replies
+- [Claude structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format, strict tool use and supported schema features
+- [Gemini structured output](https://ai.google.dev/gemini-api/docs/structured-output) — response_format with a JSON Schema and its limits
+- [Claude Sonnet 5.5 migration guide](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — lists request settings that now return errors, including temperature
+- Der JSON-Modus prüft die Syntax, nicht Ihre Felder. Nutzen Sie Schema-Erzwingung der API, wo vorhanden, plus Schema, Beispiel und Feldregeln im Prompt.
+- Der JSON-Modus verhindert fehlerhaftes JSON, aber keine fehlenden Felder oder falschen Typen. So greifen Schema-Erzwingung, Schema im Prompt, Beispiel und Feldregeln zusammen.
+- Der JSON-Modus sichert die Syntax, nicht das Schema. Schema-Erzwingung, wo vorhanden, plus Schema, Beispiel und Feldregeln im Prompt, danach Prüfung im Code.
+- **Eine Antwort kann gültiges JSON sein und trotzdem falsch: Ein Pflichtfeld fehlt, ein Datum ist Freitext, ein Enum-Wert ist falsch geschrieben oder ein Leerstring ersetzt null.** Der JSON-Modus verlangt nur gültiges JSON. OpenAI, Claude und Gemini bieten zusätzlich schemagebundene Ausgabe, die die 
+- **Drei Prompt-Muster machen strukturierte Ausgabe zuverlässiger: das Schema in den Prompt einbetten, ein gültiges Ausgabebeispiel zeigen und pro Feld eine Regel für Typ, Format und null festlegen.** Kombinieren Sie sie mit der schemagebundenen Ausgabe Ihres Anbieters, wo es sie gibt, und prüfen Sie 
+- Der JSON-Modus verlangt parsebares JSON, garantiert aber weder Felder noch Datentypen oder Enum-Werte; schemagebundene Ausgabe (etwa OpenAI Structured Outputs oder Claude output_config.format) erzwingt die Struktur, nicht die Richtigkeit
+- Ohne Schema-Erzwingung geben ein Schema-Template und ein gültiges Ausgabebeispiel dem Modell ein konkretes Muster; messen Sie den Effekt mit Ihrem eigenen Testset
+- Der JSON-Modus prüft die Syntax, nicht Ihre Felder. Schemagebundene Ausgabe, Schema-Templates, Beispiele und Feldregeln machen Ergebnisse zuverlässiger.
+- Geeignet für APIs, Datenbanken und typsichere Abnehmer. Mehrere Anbieter-APIs können die Ausgabe an ein JSON-Schema binden. Ohne das müssen Klammern, Anführungszeichen und Kommas stimmen, also jede Antwort parsen und prüfen.
+- Nützlich für menschenlesbare Konfiguration ohne API-Erzwingung. YAML braucht weniger Satzzeichen als JSON, hängt aber an der Einrückung. Vor JSON-basierten Systemen konvertieren und prüfen.
+- Geeignet für Dokumententransformation und Anbindung von Altsystemen. Für einfache Schlüssel-Wert-Daten umständlich, besser für hierarchische Dokumente.
+- Geeignet für flache Tabellendaten für Tabellenkalkulationen oder Datenpipelines. Auf das Quoting von Kommas und Zeilenumbrüchen achten. Nicht für verschachtelte Daten.
+- Geeignet für Berichte und menschenlesbare Ausgabe mit Tabellen. Ohne Parser nicht für maschinelle Verarbeitung geeignet.
+- **Ein gültiges Ausgabebeispiel zeigt Format, Wertestil und null-Behandlung.** Das Modell sieht, wie ein bestandenes Ergebnis aussieht, klarer als durch ein Schema allein.
+- **Legen Sie vor dem Produktivbetrieb eine Bestehensquote fest, zum Beispiel 95 % auf 20 Testfällen.** Definieren Sie auch, was mit fehlgeschlagenen Antworten passiert, etwa ein Korrektur-Prompt.
+- **JSON-Modus-APIs verlangen parsebares JSON, sichern aber nicht, dass Pflichtfelder vorhanden sind, Datentypen stimmen und Enum-Werte gültig sind.** Schemagebundene Ausgabe der API schließt diese strukturelle Lücke weitgehend, wo sie verfügbar ist, aber nicht die inhaltliche: Ein Datum kann formal k
+- Der JSON-Modus verhindert unparsbare Ausgaben. Er verhindert keine Schema-Fehler: Ein Modell kann gültiges JSON mit fehlenden Feldern, falschem Typ und ungültigen Werten zurückgeben. Dafür gibt es schemagebundene Ausgabe; die Richtigkeit der Werte bleibt Aufgabe von Prompt und Prüfung.
+- Testen Sie bei Modellen ohne Schema-Erzwingung (ältere APIs, lokale LLMs) zuerst das Schema im Prompt allein. So erhalten Sie eine Ausgangsmessung und sehen, welche Felder noch Regeln brauchen.
+- **Zeigen Sie das Schema als JSON-Template direkt im Prompt.** Prompts, die es nur in Prosa beschreiben ("eine Liste von Feldern"), sind mehrdeutig. Das Modell sieht Feldnamen, Verschachtelungstiefe und Typen nicht klar und rät.
+- **Ein konkretes Ausgabebeispiel zeigt dem Modell Format, Feldreihenfolge und Schreibweise und kostet nur wenige Tokens.** Besonders hilft es bei mehrdeutigen Feldern (ist die Liste ein Array oder kommagetrennt?) und bei Enum-Werten (\'ACTIVE\' oder \'active\'?).
+- Zwei oder mehr Beispiele helfen, wenn Ihre Datentypen je nach Eingabebedingung sinnvoll unterschiedlich sind. Jedes weitere Beispiel verlängert den Prompt; prüfen Sie mit Ihrem Testset, ob es etwas bringt.
+- **Feldspezifische Anweisungen für Typ, Format, zulässige Werte und null-Behandlung beseitigen Mehrdeutigkeiten, die ein Schema allein offen lässt.** Testen Sie pro Feld, ob die Regel wirkt.
+- **Nutzen Sie JSON, wenn die Ausgabe in eine API oder Datenbank fließt, mit Schema-Erzwingung, falls Ihr Anbieter sie bietet. Ohne Erzwingung lohnt sich ein Test mit YAML für menschenlesbare Ausgabe. CSV nur für flache Tabellendaten.**
+- Nur Prompt: parsen und prüfen
+- Schema-Modus je nach Anbieter
+- Nur Prompt: Einrückung prüfen
+- Vor JSON-Systemen konvertieren
+- Nur Prompt: Quoting prüfen
+- Kein Schema-Modus für CSV
+- Kein Schema-Modus für XML
+- Verwenden Sie JSON bei verschachtelten Strukturen oder wenn Sie die Schema-Erzwingung der API nutzen können.
+- CSV ist für einfache tabellarische Daten (eine Zeile = ein Datensatz) kompakt. Testen Sie bei wenigen Spalten CSV mit Schema; sobald Verschachtelung auftritt, wechseln Sie zu JSON.
+- **Schlägt die Prüfung fehl, senden Sie einen Korrektur-Prompt mit dem erwarteten Format, der fehlerhaften Ausgabe und dem konkreten Validierungsfehler.** Das repariert die Antwort oft ohne Umschreiben des Basis-Prompts. Prüfen Sie auch die korrigierte Antwort und begrenzen Sie die Versuche.
+- Jeder Korrektur-Prompt ist ein zusätzlicher API-Aufruf mit zusätzlicher Latenz und Kosten. Nutzen Sie ihn für seltene Grenzfälle. Treten Fehler oft auf, reparieren Sie den Basis-Prompt.
+- **Legen Sie vor dem Produktivbetrieb eine Bestehensquote fest und prüfen Sie sie mit einem Testset, zum Beispiel 95 % auf 20 Fällen.** Jede fehlgeschlagene Antwort braucht eine Behandlung im Code, was Latenz und Kosten erhöht.
+- Messen Sie die Zuverlässigkeit pro Feld, nicht nur insgesamt. Ein hoher Gesamtwert kann ein einzelnes schwaches Enum-Feld verdecken. Die Messung pro Feld zeigt, welche Anweisung Sie ergänzen oder verschärfen müssen.
+- **Führen Sie die Fälle aus und notieren Sie Bestehen oder Fehler pro Feld.** Setzen Sie die Temperatur auf 0, wenn Ihr Modell den Parameter akzeptiert; manche Modelle wie Claude Sonnet 5.5 lehnen ihn ab. Auch bei Temperatur 0 können Ausgaben variieren, wiederholen Sie daher wichtige Fälle.
+- **Beheben Sie das Feld mit der niedrigsten Quote und testen Sie erneut.** Ergänzen oder verschärfen Sie eine Feldregel: Typ, Format, null-Behandlung oder Enum-Werte. Wiederholen Sie alle Fälle, bis Sie Ihr Ziel erreichen.
+- **Validieren Sie den Prompt mit einem zweiten Modell.** Führen Sie dasselbe Testset mit einem anderen Modell aus. Besteht der Prompt bei einem und scheitert beim anderen, formulieren Sie expliziter oder dokumentieren Sie, für welches Modell er gilt.
+- Ein Testlauf ist kein Beweis
+- Verringern Sie die Zufälligkeit, wo das Modell es erlaubt, und werten Sie einen bestandenen Lauf nicht als Beweis. Testen Sie nach einem Wechsel von Modell, Version oder Sampling-Einstellungen erneut.
+- PromptQuorum sendet denselben Prompt an mehrere Modelle und zeigt die Antworten nebeneinander. Prüfen Sie die Felder jeder Antwort mit Ihrem eigenen Validator, um modellspezifische Fehler zu finden.
+- Modelle verhalten sich bei strukturierter Ausgabe unterschiedlich; ein Prompt, der bei einem besteht, kann bei einem anderen scheitern, weil sie Schema-Vorgaben unterschiedlich befolgen
+- Ein unveränderter Prompt beseitigt die Ursache nicht; Sie erhalten denselben Fehler erneut oder einen anderen mit derselben Ursache
+- Nein. Der JSON-Modus erzwingt nur die Syntax. Er kann gültiges JSON mit fehlenden Feldern, falschen Typen oder ungültigen Enum-Werten liefern. Schemagebundene Ausgabe erzwingt die Struktur, Feldbeschreibungen im Prompt und Prüfungen der Werte brauchen Sie trotzdem.
+- Zum Start reicht meist ein Beispiel. Ein zweites lohnt sich nur, wenn Ihre Daten je nach Eingabe deutlich anders aufgebaut sind, etwa bei bedingt erforderlichen Feldern. Jedes Beispiel verlängert den Prompt, prüfen Sie daher mit Ihrem Testset, ob es hilft.
+- Ohne API-Erzwingung lohnt ein Test mit YAML, wenn die Ausgabe nicht als JSON geparst werden muss, denn YAML braucht weniger Satzzeichen. Fließt die Ausgabe in ein System, das JSON erwartet, nehmen Sie JSON. Parsen und prüfen Sie in jedem Fall.
+- Führen Sie das Testset auf Feldebene aus. Suchen Sie das schwächste Feld, ergänzen Sie eine klare Regel zu Typ, Format und null und testen Sie erneut, bis Sie Ihr Ziel erreichen.
+- Betten Sie das vollständige JSON-Schema als Template ein, ergänzen Sie ein gültiges Beispiel und Feldregeln. Parsen und prüfen Sie jede Antwort und senden Sie bei Fehlern einen Korrektur-Prompt. Messen Sie die Quote mit eigenen Fällen; sie hängt von Modell und Aufgabe ab.
+- Sie kann. Laut OpenAI behält Structured Outputs die Reihenfolge der Schema-Eigenschaften bei. Bei reinem Prompting setzen Sie Pflichtfelder in logischer Reihenfolge an den Anfang und testen, ob eine andere Reihenfolge das Ergebnis ändert.
+- Wie schreibe ich einen Prompt, der striktes JSON mit Schema-Validierung liefert?
+- Nutzen Sie die Structured-Output-Einstellung Ihres Anbieters mit JSON-Schema, falls vorhanden, und erklären Sie im Prompt trotzdem jedes Feld. Verlangen Sie nur das JSON-Objekt ohne Begleittext oder Code-Zäune. Prüfen Sie im Code in drei Stufen: parsen, Pflichtfelder, Typen und Enum-Werte prüfen, da
+- Welche APIs können ein JSON-Schema erzwingen?
+- OpenAI Structured Outputs (json_schema im Strict-Modus), Claude Structured Outputs (output_config.format oder strict: true bei Tools) und Gemini (response_format mit Schema) können Antworten an ein Schema binden. Jede unterstützt nur einen Teil von JSON Schema, und Ablehnungen oder am Token-Limit ab
+- Was soll das Modell zurückgeben, wenn die Daten in der Eingabe fehlen?
+- Sagen Sie es im Prompt. Machen Sie das Feld nullable und verlangen Sie null statt einer Vermutung. Ist die ganze Eingabe unbrauchbar, erlauben Sie im Schema einen Fehlerwert, etwa {"error": "missing_data"}, und behandeln Sie ihn im Code. Ein Schema erzwingt die Form, nicht die Wahrheit eines Werts.
+- [Strukturierte Ausgabe und JSON-Modus: Wann und wie Sie es nutzen](/de/prompt-engineering/structured-output-and-json-mode) — API-Level-JSON-Modus-Konfiguration für GPT, Claude und Gemini mit Modell-Konformitäts-Tabelle
+- [Wie Sie Prompts über Modelle hinweg testen](/de/prompt-engineering/how-to-test-prompts-across-models) — Ausführen des gleichen Prompts gegen GPT, Claude und Gemini, um modellabhängige Fehler zu finden
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — schemagebundene Ausgabe, JSON-Modus, Ablehnungen und unvollständige Antworten
+- [Claude Structured Outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format, strikte Tool-Nutzung und unterstützte Schema-Funktionen
+- [Gemini Structured Output](https://ai.google.dev/gemini-api/docs/structured-output) — response_format mit JSON-Schema und dessen Grenzen
+- [Migrationsleitfaden Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — nennt Anfrageeinstellungen, die jetzt Fehler liefern, darunter temperature
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — Grundsätze zur Prüfung von KI-Ausgaben im Produktivbetrieb
+- El modo JSON revisa la sintaxis, no tus campos. Usa la salida restringida por esquema si existe y añade esquema, ejemplo y reglas en el prompt.
+- El modo JSON evita el JSON mal formado, pero no los campos ausentes ni los tipos erróneos. Así se combinan el esquema impuesto, el esquema en el prompt, el ejemplo y las reglas.
+- El modo JSON cuida la sintaxis, no el esquema. Restricción por esquema si existe, más esquema, ejemplo y reglas en el prompt, y validación en el código.
+- **Una respuesta puede ser JSON válido y estar mal: falta un campo obligatorio, una fecha va como texto libre, un valor enum está mal escrito o una cadena vacía sustituye a null.** El modo JSON solo pide JSON válido. OpenAI, Claude y Gemini ofrecen además salida restringida por esquema, que impone la
+- **Tres patrones de prompt hacen más fiable la salida estructurada: incrustar el esquema, mostrar un ejemplo de salida válido y fijar para cada campo una regla de tipo, formato y null.** Combínalos con la salida restringida por esquema de tu proveedor cuando exista, y valida cada respuesta en tu códi
+- El modo JSON pide JSON analizable pero no garantiza campos, tipos ni valores enum; la salida restringida por esquema (como OpenAI Structured Outputs o Claude output_config.format) impone la estructura, no la corrección
+- Sin restricción de esquema, una plantilla de esquema y un ejemplo válido dan al modelo un patrón concreto; mide el efecto con tu propio conjunto de prueba
+- El modo JSON revisa la sintaxis, no tus campos. La salida restringida por esquema, las plantillas, los ejemplos y las reglas de campo mejoran la fiabilidad.
+- Adecuado para API, bases de datos y consumidores tipados. Varias API pueden restringir la salida a un JSON Schema. Sin eso, llaves, comillas y comas deben ser correctas, así que analiza y valida cada respuesta.
+- Útil para configuración legible sin restricción de API. YAML usa menos puntuación que JSON pero depende de la sangría. Convierte y valida antes de sistemas basados en JSON.
+- Adecuado para transformar documentos e integrar sistemas heredados. Verboso para datos clave-valor simples y mejor para documentos jerárquicos.
+- Adecuado para datos tabulares planos destinados a hojas de cálculo o pipelines. Cuida las comillas en comas y saltos de línea. No sirve para datos anidados.
+- Adecuado para informes legibles con tablas. Sin un analizador no sirve para procesamiento automático.
+- El modo JSON impone la sintaxis, no tu esquema. Usa la salida restringida por esquema si tu proveedor la ofrece y, en el prompt: (1) incrusta el esquema como plantilla JSON, (2) incluye un ejemplo válido y (3) añade una regla por campo de tipo, formato y null. Después valida cada respuesta en código
+- Añade un ejemplo de salida válido al prompt; muestra formato, estilo de valores y manejo de null con más claridad que el esquema solo
+- Sin restricción de API, prueba YAML como alternativa a JSON: usa menos puntuación, pero depende de la sangría y hay que convertirlo para consumidores de JSON
+- Fija una tasa de aprobación antes de desplegar (por ejemplo, 95% en 20 casos) y define qué pasa con las respuestas que fallan
+- Prueba cada prompt de salida estructurada con al menos 2 modelos; uno que aprueba en un modelo puede fallar en otro
+- **Las API en modo JSON piden JSON analizable, pero no garantizan campos completos, tipos ni valores enum correctos.** La salida restringida por esquema cubre gran parte del hueco estructural donde existe, pero no el semántico: una fecha puede estar bien formada y ser falsa. Sin restricción, los fall
+- Tres técnicas de prompt lo abordan. La plantilla de esquema aclara la estructura. Un ejemplo válido elimina dudas de formato. Las reglas de campo indican tipos, formatos y valores ausentes. Usa las tres con o sin soporte nativo de esquema, y valida el resultado.
+- **Añadir un ejemplo concreto y realista al prompt muestra el formato, el orden de los campos, el estilo de los valores y las comillas que esperas.** Reduce la ambigüedad que deja el esquema por sí solo.
+- **Usa JSON cuando la salida va a una API o base de datos, con restricción de esquema si tu proveedor la ofrece. Sin restricción, YAML merece una prueba para salida legible. Usa CSV solo para datos tabulares planos.**
+- JSON exige comillas en claves y cadenas, llaves cerradas y comas correctas. YAML usa sangría, lo que elimina algunas causas de error y añade otras. A cambio, hay que convertirlo antes de que lo lea un sistema basado en JSON.
+- Solo prompt: analizar y validar
+- Solo prompt: sensible a la sangría
+- Solo prompt: revisar etiquetas
+- Solo prompt: revisar comillas
+- Solo prompt: revisar columnas
+- Usa JSON si tu sistema tiene un analizador JSON y hay restricción por esquema; elimina la mayoría de los errores de sintaxis, pero revisa rechazos y respuestas cortadas
+- **Si la salida no pasa la validación, envía un prompt de corrección con el formato esperado, la salida fallida y el error concreto.** A menudo la repara sin reescribir el prompt base. Valida también la respuesta corregida y limita los reintentos.
+- **Antes de desplegar un prompt de salida estructurada, fija una tasa de aprobación y compruébala con un conjunto de prueba, por ejemplo 95% en 20 casos.** Cada respuesta fallida requiere tratamiento en el código, con más latencia y coste.
+- **Ejecuta los casos y anota aprobado o fallo por campo.** Pon temperature a 0 si tu modelo acepta el parámetro; algunos, como Claude Sonnet 5.5, lo rechazan. Incluso a 0 las salidas pueden variar, así que repite los casos importantes.
+- **Corrige el campo con la tasa más baja y vuelve a probar.** Añade o refuerza una regla: tipo, formato, null o valores enum. Repite todos los casos hasta llegar a tu objetivo.
+- **Valida el prompt con un segundo modelo.** Ejecuta el mismo conjunto de prueba en otro modelo. Si aprueba en uno y falla en otro, haz las instrucciones más explícitas o documenta para qué modelo está validado.
+- El comportamiento de salida estructurada varía entre modelos; un prompt que aprueba en uno puede fallar en otro porque siguen las restricciones de esquema de forma distinta
+- Reintentar el mismo prompt no elimina la causa; puedes obtener el mismo fallo u otro con el mismo origen
+- No. El modo JSON impone la sintaxis, no tu esquema. Puede devolver JSON válido con campos ausentes, tipos erróneos o enums no válidos. La salida restringida por esquema impone la estructura, pero sigues necesitando describir los campos y comprobar los valores.
+- Para empezar suele bastar un ejemplo. Añade otro solo si la estructura cambia claramente según la entrada, por ejemplo con campos obligatorios condicionales. Cada ejemplo alarga el prompt, así que comprueba con tu conjunto de prueba que ayuda.
+- Sin restricción de API, YAML merece una prueba cuando la salida no tiene que leerse como JSON, porque usa menos puntuación. Si un sistema espera JSON, usa JSON. Analiza y valida en ambos casos.
+- Ejecuta las pruebas campo por campo. Busca el campo más débil, añade una regla clara de tipo, formato y null y repite hasta llegar a tu objetivo.
+- Incrusta el esquema JSON completo como plantilla, añade un ejemplo válido y reglas de campo. Analiza y valida cada respuesta y envía un prompt de corrección si falla. Mide la tasa con tus casos; depende del modelo y la tarea.
+- Puede influir. OpenAI documenta que Structured Outputs conserva el orden de las propiedades del esquema. Con solo prompt, pon primero los campos obligatorios en un orden lógico y prueba si cambiarlo altera el resultado.
+- ¿Cómo escribo un prompt que devuelva JSON estricto con validación de esquema?
+- Usa la opción de salida estructurada de tu proveedor con JSON Schema si la tiene, y explica igualmente cada campo en el prompt. Pide solo el objeto JSON, sin texto ni bloques de código alrededor. Valida en código en tres pasos: analizar, revisar campos obligatorios, tipos y enums, y comprobar reglas
+- ¿Qué API pueden imponer un esquema JSON?
+- OpenAI Structured Outputs (json_schema en modo estricto), Claude (output_config.format o strict: true en una herramienta) y Gemini (response_format con esquema) pueden restringir la respuesta a un esquema. Cada una admite solo parte de JSON Schema, y un rechazo o una respuesta cortada por el límite 
+- ¿Qué debe devolver el modelo si la entrada no contiene los datos?
+- Indícalo en el prompt. Haz el campo anulable y exige null en vez de una suposición. Si toda la entrada no sirve, permite en el esquema un valor de error, por ejemplo {"error": "missing_data"}, y trátalo en el código. Un esquema impone la forma de un valor, no su veracidad.
+- [Salida estructurada y modo JSON: cuándo y cómo usarlo](/es/prompt-engineering/structured-output-and-json-mode) — Configuración del modo JSON a nivel de API para GPT, Claude y Gemini con tabla de cumplimiento del modelo
+- [Cómo probar prompts en diferentes modelos](/es/prompt-engineering/how-to-test-prompts-across-models) — ejecutar el mismo prompt en GPT, Claude y Gemini para encontrar fallos específicos del modelo
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — salida restringida por esquema, modo JSON, rechazos y respuestas incompletas
+- [Salidas estructuradas de Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format, herramientas estrictas y funciones de esquema admitidas
+- [Salida estructurada de Gemini](https://ai.google.dev/gemini-api/docs/structured-output) — response_format con JSON Schema y sus límites
+- [Guía de migración de Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — ajustes de petición que ahora dan error, incluido temperature
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — principios de validación de salidas de IA en producción
+- وضع JSON يضمن الصياغة لا الحقول. استخدم الإخراج المقيّد بالمخطط حين يتوفر، وأضف المخطط ومثالًا وقواعد الحقول إلى الموجّه.
+- يمنع وضع JSON ملفات JSON المشوّهة لكنه لا يمنع الحقول الناقصة أو الأنواع الخاطئة. إليك كيف يتكامل فرض المخطط والمخطط داخل الموجّه والمثال وقواعد الحقول.
+- وضع JSON يصلح الصياغة لا الالتزام بالمخطط. استخدم فرض المخطط إن توفر، وأضف المخطط والمثال والقواعد إلى الموجّه، ثم تحقق في الشيفرة.
+- **قد تكون الإجابة JSON صالحًا وهي خاطئة: حقل إلزامي مفقود، أو تاريخ بنص حر، أو قيمة enum مكتوبة خطأ، أو سلسلة فارغة بدل null.** يطلب وضع JSON صياغة صالحة فقط. وتقدّم OpenAI وClaude وGemini أيضًا إخراجًا مقيّدًا بالمخطط يفرض البنية دون التحقق من صحة القيم. ثلاث تقنيات في الموجّه تغطي هذه الفجوة وتفيد
+- **ثلاثة أنماط للموجّهات تجعل الإخراج المنظّم أكثر موثوقية: تضمين المخطط، وعرض مثال إخراج صالح واحد، وتحديد قاعدة لكل حقل للنوع والتنسيق ومعالجة null.** استخدمها مع الإخراج المقيّد بالمخطط لدى مزوّدك إن توفر، وتحقق من كل إجابة في شيفرتك.
+- يطلب وضع JSON صياغة قابلة للتحليل لكنه لا يضمن وجود الحقول أو أنواع البيانات أو قيم enum؛ أما الإخراج المقيّد بالمخطط (مثل OpenAI Structured Outputs أو Claude output_config.format) فيفرض البنية لا صحة المحتوى
+- دون فرض المخطط، يمنح قالب المخطط ومثال صالح النموذجَ نمطًا ملموسًا يقلده؛ قِس الأثر على مجموعة اختبارك
+- وضع JSON يضمن الصياغة لا الحقول. الإخراج المقيّد بالمخطط والقوالب والأمثلة وقواعد الحقول تزيد موثوقية النتائج.
+- مناسب للواجهات البرمجية وقواعد البيانات والأنظمة محددة الأنواع. تستطيع عدة واجهات تقييد الإخراج بمخطط JSON Schema. دون ذلك يجب أن تكون الأقواس وعلامات التنصيص والفواصل صحيحة، لذا حلّل كل إجابة وتحقق منها.
+- مفيد للإعدادات المقروءة دون فرض من الواجهة. يستخدم YAML رموزًا أقل من JSON لكنه يعتمد على المسافات البادئة. حوّله وتحقق منه قبل الأنظمة المعتمدة على JSON.
+- مناسب لتحويل المستندات والربط بالأنظمة القديمة. مطوّل لبيانات المفتاح والقيمة البسيطة وأنسب للمستندات الهرمية.
+- مناسب للبيانات الجدولية المسطحة المصدَّرة إلى جداول البيانات أو خطوط المعالجة. انتبه لعلامات التنصيص مع الفواصل وأسطر جديدة. لا يصلح للبيانات المتداخلة.
+- مناسب للتقارير المقروءة ذات الجداول. لا يصلح للمعالجة الآلية دون محلّل.
+- يفرض وضع JSON الصياغة لا مخططك. استخدم الإخراج المقيّد بالمخطط إن قدّمه مزوّدك، وفي الموجّه: (1) ضمّن المخطط كقالب JSON، (2) أضف مثالًا صالحًا واحدًا، (3) اكتب قاعدة لكل حقل للنوع والتنسيق وnull. ثم تحقق من كل إجابة في الشيفرة واختبر على حالاتك قبل النشر.
+- أضف مثال إخراج صالحًا واحدًا إلى الموجّه؛ فهو يوضّح التنسيق وأسلوب القيم ومعالجة null أكثر من المخطط وحده
+- دون فرض من الواجهة، جرّب YAML بديلًا عن JSON: رموزه أقل لكنه يعتمد على المسافات البادئة ويجب تحويله لمستهلكي JSON
+- حدّد نسبة نجاح قبل النشر (مثلًا 95% على 20 حالة) وما يحدث للإجابات الفاشلة
+- اختبر كل موجّه للإخراج المنظّم على نموذجين على الأقل؛ فقد ينجح في أحدهما ويفشل في الآخر
+- **تطلب واجهات وضع JSON صياغة قابلة للتحليل، لكنها لا تضمن اكتمال الحقول أو صحة الأنواع أو قيم enum.** يسد الإخراج المقيّد بالمخطط معظم الفجوة البنيوية حيث يتوفر، لكنه لا يسد الفجوة الدلالية: قد يكون التاريخ سليم التنسيق وخاطئًا. ومن دون التقييد تشيع الحقول الناقصة والتواريخ النسبية وقيم enum المختصر
+- تعالج ذلك ثلاث تقنيات على مستوى الموجّه. قالب المخطط يوضّح البنية، والمثال الصالح يزيل لبس التنسيق، وقواعد الحقول تحدد الأنواع والصيغ والقيم المفقودة. استخدم الثلاث مع دعم المخطط الأصلي أو دونه، وتحقق من النتيجة.
+- **إضافة مثال إخراج ملموس وواقعي إلى الموجّه تُظهر للنموذج التنسيق وترتيب الحقول وأسلوب القيم والتنصيص المطلوب.** وهذا يقلل اللبس الذي يتركه المخطط وحده.
+- **استخدم JSON حين يذهب الإخراج إلى واجهة برمجية أو قاعدة بيانات، مع فرض المخطط إن قدّمه المزوّد. دون فرض، يستحق YAML التجربة للإخراج المقروء. واقصر CSV على البيانات الجدولية المسطحة.**
+- يتطلب JSON تنصيص المفاتيح والسلاسل وإغلاق الأقواس وفواصل صحيحة. يستخدم YAML المسافات البادئة، فتزول بعض أسباب الخطأ وتظهر أخرى. والمقابل أنه يجب تحويله قبل أن يقرأه نظام يعتمد على JSON.
+- الموجّه فقط: حساس للمسافات
+- الموجّه فقط: افحص التنصيص
+- الموجّه فقط: افحص الأعمدة
+- استخدم JSON إذا كان نظامك اللاحق يحلل JSON ويتوفر فرض المخطط؛ فهو يزيل معظم مشكلات الصياغة، لكن افحص حالات الرفض والإجابات المقطوعة
+- **إذا فشل الإخراج في التحقق، أرسل موجّه تصحيح يتضمن التنسيق المتوقع والإخراج الفاشل وخطأ التحقق المحدد.** كثيرًا ما يصلح ذلك الإجابة دون إعادة كتابة الموجّه الأساسي. تحقق أيضًا من الإجابة المصححة وحدّد عدد المحاولات.
+- **قبل نشر موجّه للإخراج المنظّم، حدّد نسبة نجاح وتحقق منها على مجموعة اختبار، مثلًا 95% على 20 حالة.** كل إجابة فاشلة تحتاج معالجة في الشيفرة، ما يزيد زمن الاستجابة والتكلفة.
+- **شغّل الحالات وسجّل النجاح أو الفشل لكل حقل.** اضبط temperature على 0 إن قبل نموذجك هذا المعامل؛ فبعض النماذج مثل Claude Sonnet 5.5 ترفضه. وحتى عند 0 قد تختلف المخرجات، فكرّر الحالات المهمة.
+- **صحّح الحقل ذا النسبة الأدنى وأعد الاختبار.** أضف أو قوِّ قاعدة: النوع أو التنسيق أو null أو قيم enum، ثم أعد كل الحالات حتى تبلغ هدفك.
+- **تحقق من الموجّه على نموذج ثانٍ.** شغّل مجموعة الاختبار نفسها على نموذج آخر. إن نجح في أحدهما وفشل في الآخر فاجعل التعليمات أوضح أو وثّق النموذج الذي اعتُمد عليه.
+- يختلف سلوك الإخراج المنظّم بين النماذج؛ فقد ينجح الموجّه في أحدها ويفشل في آخر لأنها تتبع قيود المخطط بطرق مختلفة
+- إعادة الموجّه نفسه لا تزيل السبب؛ قد يتكرر الفشل نفسه أو يظهر فشل آخر بالأصل ذاته
+- لا. يفرض وضع JSON الصياغة لا مخططك، وقد يعيد JSON صالحًا بحقول ناقصة أو أنواع خاطئة أو قيم enum غير صالحة. يفرض الإخراج المقيّد بالمخطط البنية، لكنك تظل بحاجة إلى وصف الحقول وفحص القيم.
+- يكفي مثال واحد غالبًا للبدء. أضف ثانيًا فقط إذا تغيرت البنية كثيرًا بحسب المدخل، كالحقول الإلزامية المشروطة. كل مثال يطيل الموجّه، فتأكد على مجموعة اختبارك أنه يفيد.
+- دون فرض من الواجهة، يستحق YAML التجربة حين لا يلزم تحليل الإخراج بصيغة JSON لأن رموزه أقل. وإذا كان النظام ينتظر JSON فاستخدم JSON. حلّل وتحقق في الحالتين.
+- شغّل الاختبار على مستوى الحقول، وحدّد الحقل الأضعف، وأضف قاعدة واضحة للنوع والتنسيق وnull، ثم كرّر حتى تبلغ هدفك.
+- ضمّن مخطط JSON الكامل كقالب، وأضف مثالًا صالحًا وقواعد للحقول. حلّل كل إجابة وتحقق منها وأرسل موجّه تصحيح عند الفشل. قِس النسبة على حالاتك؛ فهي تختلف حسب النموذج والمهمة.
+- قد يؤثر. توثّق OpenAI أن Structured Outputs يحافظ على ترتيب خصائص المخطط. عند الاعتماد على الموجّه فقط، ضع الحقول الإلزامية أولًا بترتيب منطقي واختبر هل يغيّر ترتيب آخر النتيجة.
+- كيف أكتب موجّهًا يعيد JSON صارمًا مع التحقق من المخطط؟
+- استخدم إعداد الإخراج المنظّم لدى مزوّدك مع JSON Schema إن وجد، واشرح مع ذلك معنى كل حقل في الموجّه. اطلب كائن JSON فقط دون نص أو أسوار شيفرة حوله. ثم تحقق في الشيفرة على ثلاث مراحل: التحليل، وفحص الحقول الإلزامية والأنواع وقيم enum، وفحص قواعد العمل مثل مطابقة المجموع للبنود. ولتحويل نص غير منظم، ضع
+- ما الواجهات البرمجية القادرة على فرض مخطط JSON؟
+- يمكن لكل من OpenAI Structured Outputs (‏json_schema بالوضع الصارم) وClaude (‏output_config.format أو strict: true على أداة) وGemini (‏response_format مع مخطط) تقييد الإجابة بمخطط. كل منها يدعم جزءًا فقط من JSON Schema، وقد لا تطابقه حالات الرفض أو الإجابات المقطوعة عند حد الرموز، فافحص حقل الحالة وا
+- ماذا يجب أن يعيد النموذج عندما لا تتضمن المدخلات البيانات؟
+- حدّد ذلك في الموجّه. اجعل الحقل قابلًا لـ null واطلب null بدل التخمين. وإذا كان المدخل كله غير صالح فاسمح في المخطط بقيمة خطأ، مثل {"error": "missing_data"}، وعالجها في الشيفرة. يفرض المخطط شكل القيمة لا صدقها.
+- [المخرجات المنظمة ووضع JSON: متى وكيف تستخدمها](/ar/prompt-engineering/structured-output-and-json-mode) — إعداد وضع JSON على مستوى API لـ GPT و Claude و Gemini مع جدول امتثال النماذج
+- [كيفية اختبار الموجّهات على نماذج مختلفة](/ar/prompt-engineering/how-to-test-prompts-across-models) — تشغيل نفس الموجّه في GPT و Claude و Gemini لاكتشاف الإخفاقات الخاصة بالنموذج
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — الإخراج المقيّد بالمخطط ووضع JSON وحالات الرفض والإجابات غير المكتملة
+- [الإخراج المنظّم في Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format والأدوات بالوضع الصارم وميزات المخطط المدعومة
+- [الإخراج المنظّم في Gemini](https://ai.google.dev/gemini-api/docs/structured-output) — response_format مع JSON Schema وحدوده
+- [دليل الترحيل إلى Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — إعدادات الطلب التي تعيد خطأ الآن ومنها temperature
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — مبادئ التحقق من مخرجات الذكاء الاصطناعي في أنظمة الإنتاج
+- O modo JSON valida a sintaxe, não os seus campos. Use a saída restrita por esquema quando houver e inclua esquema, exemplo e regras no prompt.
+- O modo JSON evita JSON malformado, mas não campos ausentes nem tipos errados. Veja como esquema imposto, esquema no prompt, exemplo e regras se combinam.
+- O modo JSON cuida da sintaxe, não do esquema. Restrição por esquema quando houver, mais esquema, exemplo e regras no prompt, e validação no código.
+- **Uma resposta pode ser JSON válido e estar errada: falta um campo obrigatório, uma data vem como texto livre, um valor de enum está escrito errado ou uma string vazia substitui null.** O modo JSON só exige JSON válido. OpenAI, Claude e Gemini também oferecem saída restrita por esquema, que impõe a 
+- **Três padrões de prompt tornam a saída estruturada mais confiável: incorporar o esquema, mostrar um exemplo de saída válido e definir para cada campo uma regra de tipo, formato e null.** Combine-os com a saída restrita por esquema do seu provedor quando ela existir e valide cada resposta no código.
+- O modo JSON exige JSON analisável, mas não garante campos, tipos nem valores de enum; a saída restrita por esquema (como OpenAI Structured Outputs ou Claude output_config.format) impõe a estrutura, não a correção
+- Sem restrição de esquema, um modelo de esquema e um exemplo válido dão ao modelo um padrão concreto; meça o efeito com o seu próprio conjunto de testes
+- O modo JSON valida a sintaxe, não os seus campos. Saída restrita por esquema, modelos, exemplos e regras de campo aumentam a confiabilidade.
+- Indicado para APIs, bancos de dados e consumidores tipados. Várias APIs conseguem restringir a saída a um JSON Schema. Sem isso, chaves, aspas e vírgulas precisam estar corretas, então analise e valide cada resposta.
+- Útil para configuração legível sem restrição de API. YAML usa menos pontuação que JSON, mas depende de indentação. Converta e valide antes de sistemas baseados em JSON.
+- Indicado para transformação de documentos e integração com sistemas legados. Verboso para dados chave-valor simples e melhor para documentos hierárquicos.
+- Indicado para dados tabulares planos enviados a planilhas ou pipelines. Cuide das aspas em vírgulas e quebras de linha. Não serve para dados aninhados.
+- Indicado para relatórios legíveis com tabelas. Sem um analisador, não serve para processamento automático.
+- O modo JSON impõe a sintaxe, não o seu esquema. Use a saída restrita por esquema se o provedor oferecer e, no prompt: (1) incorpore o esquema como modelo JSON, (2) inclua um exemplo válido e (3) adicione uma regra por campo para tipo, formato e null. Depois valide cada resposta no código e teste com
+- Adicione um exemplo de saída válido ao prompt; ele mostra formato, estilo dos valores e tratamento de null com mais clareza que o esquema sozinho
+- Sem restrição de API, teste YAML como alternativa a JSON: usa menos pontuação, mas depende de indentação e precisa ser convertido para consumidores de JSON
+- Defina uma taxa de aprovação antes de publicar (por exemplo, 95% em 20 casos) e o que acontece com as respostas que falham
+- Teste cada prompt de saída estruturada em pelo menos 2 modelos; um que passa em um pode falhar em outro
+- **APIs em modo JSON exigem JSON analisável, mas não garantem campos completos, tipos nem valores de enum corretos.** A saída restrita por esquema cobre boa parte da lacuna estrutural onde existe, mas não a semântica: uma data pode estar bem formada e errada. Sem restrição, as falhas típicas são camp
+- Três técnicas de prompt resolvem isso. O modelo de esquema deixa a estrutura clara. Um exemplo válido elimina dúvidas de formato. As regras de campo definem tipos, formatos e valores ausentes. Use as três com ou sem suporte nativo a esquema e valide o resultado.
+- **Adicionar um exemplo concreto e realista ao prompt mostra o formato, a ordem dos campos, o estilo dos valores e as aspas que você espera.** Reduz a ambiguidade que o esquema sozinho deixa.
+- **Use JSON quando a saída vai para uma API ou banco de dados, com restrição de esquema se o provedor oferecer. Sem restrição, vale testar YAML para saída legível. Use CSV apenas para dados tabulares planos.**
+- JSON exige aspas em chaves e strings, chaves fechadas e vírgulas corretas. YAML usa indentação, o que elimina algumas causas de erro e traz outras. Em troca, é preciso converter antes de um sistema baseado em JSON ler.
+- Só prompt: analisar e validar
+- Só prompt: sensível à indentação
+- Só prompt: conferir aspas
+- Só prompt: conferir colunas
+- Use JSON se o seu sistema tem um analisador JSON e há restrição por esquema; isso elimina a maioria dos erros de sintaxe, mas confira recusas e respostas cortadas
+- **Se a saída não passar na validação, envie um prompt de correção com o formato esperado, a saída que falhou e o erro específico.** Muitas vezes isso corrige sem reescrever o prompt base. Valide também a resposta corrigida e limite as tentativas.
+- **Antes de publicar um prompt de saída estruturada, defina uma taxa de aprovação e confira com um conjunto de testes, por exemplo 95% em 20 casos.** Cada resposta com falha precisa de tratamento no código, com mais latência e custo.
+- **Execute os casos e registre aprovação ou falha por campo.** Defina temperature como 0 se o modelo aceitar o parâmetro; alguns, como o Claude Sonnet 5.5, o rejeitam. Mesmo em 0 as saídas podem variar, então repita os casos importantes.
+- **Corrija o campo com a menor taxa e teste novamente.** Adicione ou reforce uma regra: tipo, formato, null ou valores de enum. Repita todos os casos até atingir sua meta.
+- **Valide o prompt em um segundo modelo.** Rode o mesmo conjunto de testes em outro modelo. Se passar em um e falhar no outro, deixe as instruções mais explícitas ou registre para qual modelo ele está validado.
+- O comportamento de saída estruturada varia entre modelos; um prompt que passa em um pode falhar em outro porque seguem as restrições de esquema de formas diferentes
+- Repetir o mesmo prompt não elimina a causa; você pode receber a mesma falha ou outra com a mesma origem
+- Não. O modo JSON impõe a sintaxe, não o seu esquema. Ele pode devolver JSON válido com campos ausentes, tipos errados ou enums inválidos. A saída restrita por esquema impõe a estrutura, mas ainda é preciso descrever os campos e conferir os valores.
+- Para começar, um exemplo costuma bastar. Adicione outro apenas se a estrutura mudar bastante conforme a entrada, como em campos obrigatórios condicionais. Cada exemplo alonga o prompt, então confirme no conjunto de testes que ele ajuda.
+- Sem restrição de API, vale testar YAML quando a saída não precisa ser lida como JSON, pois usa menos pontuação. Se um sistema espera JSON, use JSON. Analise e valide nos dois casos.
+- Rode os testes campo a campo. Encontre o campo mais fraco, adicione uma regra clara de tipo, formato e null e repita até atingir a meta.
+- Incorpore o esquema JSON completo como modelo, adicione um exemplo válido e regras de campo. Analise e valide cada resposta e envie um prompt de correção quando falhar. Meça a taxa nos seus casos; ela depende do modelo e da tarefa.
+- Pode influenciar. A OpenAI documenta que o Structured Outputs mantém a ordem das propriedades do esquema. Só com prompt, coloque primeiro os campos obrigatórios em ordem lógica e teste se mudar a ordem altera o resultado.
+- Como escrever um prompt que retorne JSON estrito com validação de esquema?
+- Use a opção de saída estruturada do provedor com JSON Schema, se houver, e explique cada campo no prompt mesmo assim. Peça apenas o objeto JSON, sem texto nem blocos de código em volta. Valide no código em três etapas: analisar, conferir campos obrigatórios, tipos e enums, e checar regras de negócio
+- Quais APIs conseguem impor um esquema JSON?
+- OpenAI Structured Outputs (json_schema em modo estrito), Claude (output_config.format ou strict: true em uma ferramenta) e Gemini (response_format com esquema) podem restringir a resposta a um esquema. Cada uma suporta só parte do JSON Schema, e uma recusa ou resposta cortada no limite de tokens pod
+- O que o modelo deve retornar quando a entrada não tem os dados?
+- Diga isso no prompt. Torne o campo anulável e exija null em vez de um palpite. Se a entrada inteira for inutilizável, permita no esquema um valor de erro, por exemplo {"error": "missing_data"}, e trate-o no código. Um esquema impõe a forma de um valor, não a veracidade.
+- [Saída estruturada e modo JSON: quando e como usar](/pt/prompt-engineering/structured-output-and-json-mode) — Configuração do modo JSON a nível de API para GPT, Claude e Gemini com tabela de conformidade do modelo
+- [Como testar prompts em diferentes modelos](/pt/prompt-engineering/how-to-test-prompts-across-models) — executar o mesmo prompt no GPT, Claude e Gemini para encontrar falhas específicas do modelo
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — saída restrita por esquema, modo JSON, recusas e respostas incompletas
+- [Saídas estruturadas do Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format, ferramentas estritas e recursos de esquema suportados
+- [Saída estruturada do Gemini](https://ai.google.dev/gemini-api/docs/structured-output) — response_format com JSON Schema e seus limites
+- [Guia de migração do Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — configurações de requisição que agora retornam erro, incluindo temperature
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — princípios de validação de saídas de IA em produção
+- Le mode JSON vérifie la syntaxe, pas vos champs. Utilisez la sortie contrainte par schéma si possible, plus schéma, exemple et règles dans le prompt.
+- Le mode JSON évite le JSON mal formé, pas les champs manquants ni les types erronés. Voici comment schéma imposé, schéma dans le prompt, exemple et règles se complètent.
+- Le mode JSON garantit la syntaxe, pas le schéma. Contrainte par schéma si disponible, plus schéma, exemple et règles dans le prompt, puis validation dans le code.
+- **Une réponse peut être un JSON valide et rester fausse : un champ obligatoire manque, une date est en texte libre, une valeur d’énumération est mal écrite ou une chaîne vide remplace null.** Le mode JSON demande seulement un JSON valide. OpenAI, Claude et Gemini proposent aussi une sortie contraint
+- **Trois techniques de prompt rendent la sortie structurée plus fiable : intégrer le schéma dans le prompt, montrer un exemple de sortie valide et fixer pour chaque champ une règle de type, de format et de null.** Combinez-les avec la sortie contrainte par schéma de votre fournisseur lorsqu’elle exis
+- Le mode JSON demande un JSON analysable mais ne garantit ni les champs, ni les types, ni les valeurs d’énumération ; la sortie contrainte par schéma (OpenAI Structured Outputs ou Claude output_config.format) impose la structure, pas l’exactitude
+- Sans contrainte de schéma, un modèle de schéma et un exemple valide donnent au modèle un motif concret à suivre ; mesurez l’effet sur votre propre jeu de test
+- Le mode JSON vérifie la syntaxe, pas vos champs. Sortie contrainte par schéma, modèles de schéma, exemples et règles de champ fiabilisent le résultat.
+- Adapté aux API, bases de données et consommateurs typés. Plusieurs API savent contraindre la sortie à un JSON Schema. Sans cela, accolades, guillemets et virgules doivent être exacts : analysez et validez chaque réponse.
+- Utile pour une configuration lisible sans contrainte d’API. YAML demande moins de ponctuation que JSON mais dépend de l’indentation. Convertissez et validez avant tout système en JSON.
+- Adapté à la transformation de documents et aux systèmes existants. Verbeux pour de simples paires clé-valeur, mieux pour des documents hiérarchiques.
+- Adapté aux données tabulaires plates destinées aux tableurs ou pipelines. Attention à l’échappement des virgules et retours à la ligne. Pas pour des données imbriquées.
+- Adapté aux rapports lisibles avec des tableaux. Sans analyseur, ne convient pas à un traitement automatique.
+- **Un exemple de sortie valide montre le format, le style des valeurs et le traitement de null.** Le modèle voit plus clairement qu’avec un schéma seul à quoi ressemble un résultat correct.
+- **Fixez un taux de réussite avant la mise en production, par exemple 95 % sur 20 cas de test.** Prévoyez aussi le traitement des réponses en échec, par exemple un prompt de correction.
+- **Les API en mode JSON demandent un JSON analysable, sans assurer la présence des champs obligatoires, les types ni les valeurs d’énumération.** La sortie contrainte par schéma comble en grande partie cet écart structurel, là où elle existe, mais pas l’écart de sens : une date peut être bien formée 
+- Le mode JSON empêche les sorties impossibles à analyser. Il n’empêche pas les erreurs de schéma : un modèle peut renvoyer un JSON valide avec des champs manquants, un mauvais type ou des valeurs invalides. La sortie contrainte par schéma répond à cela ; l’exactitude des valeurs reste l’affaire du pr
+- Avec des modèles sans contrainte de schéma (API anciennes, LLM locaux), testez d’abord le schéma dans le prompt seul. Vous obtenez une mesure de départ et voyez quels champs ont encore besoin de règles.
+- **Montrez le schéma sous forme de modèle JSON directement dans le prompt.** Un prompt qui le décrit seulement en prose (« une liste de champs ») est ambigu : le modèle ne voit ni les noms des champs, ni la profondeur, ni les types, et devine.
+- **Un exemple concret montre au modèle le format, l’ordre des champs et l’écriture attendus, pour peu de tokens.** Il aide surtout pour les champs ambigus (la liste est-elle un tableau ou séparée par des virgules ?) et les valeurs d’énumération (\'ACTIVE\' ou \'active\' ?).
+- **Des règles par champ (type, format, valeurs autorisées, null) lèvent les ambiguïtés qu’un schéma seul laisse ouvertes.** Vérifiez champ par champ que la règle agit.
+- **Utilisez JSON quand la sortie alimente une API ou une base de données, avec contrainte de schéma si votre fournisseur la propose. Sans contrainte, YAML mérite un essai pour une sortie lisible. CSV uniquement pour des tableaux plats.**
+- Prompt seul : analyser et valider
+- Mode schéma selon le fournisseur
+- Prompt seul : vérifier l’indentation
+- Convertir avant tout système JSON
+- Prompt seul : vérifier l’échappement
+- Pas de mode schéma pour CSV
+- Prompt seul : vérifier les balises
+- Pas de mode schéma pour XML
+- Choisissez JSON pour des structures imbriquées ou si vous pouvez utiliser la contrainte de schéma de l’API.
+- CSV est compact pour des données tabulaires simples (une ligne = un enregistrement). Avec peu de colonnes, testez CSV avec un schéma ; dès qu’il y a imbrication, passez à JSON.
+- **Si la validation échoue, envoyez un prompt de correction avec le format attendu, la sortie fautive et l’erreur précise.** Cela répare souvent la réponse sans réécrire le prompt de base. Validez aussi la réponse corrigée et limitez le nombre d’essais.
+- Chaque prompt de correction est un appel API supplémentaire, avec latence et coût en plus. Réservez-le aux cas rares. Si les échecs sont fréquents, corrigez le prompt de base.
+- **Avant la mise en production, fixez un taux de réussite et vérifiez-le sur un jeu de test, par exemple 95 % sur 20 cas.** Chaque réponse en échec doit être traitée dans le code, ce qui ajoute latence et coût.
+- Mesurez la fiabilité champ par champ, pas seulement globalement. Un bon score global peut masquer un champ d’énumération faible. La mesure par champ indique quelle instruction ajouter ou renforcer.
+- **Exécutez les cas et notez réussite ou échec par champ.** Mettez la température à 0 si votre modèle accepte ce paramètre ; certains, comme Claude Sonnet 5.5, le rejettent. Même à 0, les sorties peuvent varier : répétez les cas importants.
+- **Corrigez le champ au plus faible taux et retestez.** Ajoutez ou renforcez une règle : type, format, null ou valeurs d’énumération. Relancez tous les cas jusqu’à atteindre votre objectif.
+- **Validez le prompt sur un second modèle.** Exécutez le même jeu de test avec un autre modèle. S’il réussit sur l’un et échoue sur l’autre, rendez les consignes plus explicites ou documentez pour quel modèle il est validé.
+- Un seul essai ne suffit pas
+- Réduisez l’aléatoire là où le modèle le permet et ne prenez pas un essai réussi pour une preuve. Retestez après tout changement de modèle, de version ou de paramètres d’échantillonnage.
+- PromptQuorum envoie le même prompt à plusieurs modèles et affiche les réponses côte à côte. Vérifiez les champs de chaque réponse avec votre propre validateur pour repérer les échecs propres à un modèle.
+- Les modèles ne se comportent pas de la même façon en sortie structurée ; un prompt qui réussit sur l’un peut échouer sur un autre, car ils suivent différemment les contraintes de schéma
+- Relancer un prompt inchangé ne supprime pas la cause : vous obtenez la même erreur ou une autre de même origine
+- Non. Le mode JSON impose la syntaxe, pas votre schéma. Il peut renvoyer un JSON valide avec des champs manquants, de mauvais types ou des valeurs invalides. La sortie contrainte par schéma impose la structure, mais il faut toujours décrire les champs dans le prompt et vérifier les valeurs.
+- Un exemple suffit généralement pour commencer. Ajoutez-en un second seulement si la structure change nettement selon l’entrée, par exemple avec des champs obligatoires sous condition. Chaque exemple allonge le prompt : vérifiez sur votre jeu de test qu’il aide.
+- Sans contrainte d’API, YAML mérite un essai quand la sortie n’a pas à être lue comme du JSON, car il demande moins de ponctuation. Si un système attend du JSON, utilisez JSON. Analysez et validez dans tous les cas.
+- Exécutez le jeu de test champ par champ. Trouvez le champ le plus faible, ajoutez une règle claire sur le type, le format et null, puis relancez jusqu’à atteindre votre objectif.
+- Intégrez le schéma JSON complet comme modèle, ajoutez un exemple valide et des règles par champ. Analysez et validez chaque réponse et envoyez un prompt de correction en cas d’échec. Mesurez le taux sur vos cas ; il dépend du modèle et de la tâche.
+- C’est possible. Selon OpenAI, Structured Outputs conserve l’ordre des propriétés du schéma. En prompt seul, placez les champs obligatoires en premier dans un ordre logique et testez si un autre ordre change le résultat.
+- Comment écrire un prompt qui renvoie un JSON strict avec validation par schéma ?
+- Utilisez le réglage de sortie structurée de votre fournisseur avec un JSON Schema s’il existe, et expliquez quand même chaque champ dans le prompt. Demandez uniquement l’objet JSON, sans texte ni balises de code autour. Validez ensuite dans le code en trois étapes : analyser, vérifier champs obligat
+- Quelles API peuvent imposer un schéma JSON ?
+- OpenAI Structured Outputs (json_schema en mode strict), Claude (output_config.format, ou strict: true sur un outil) et Gemini (response_format avec schéma) peuvent contraindre une réponse à un schéma. Chacun ne prend en charge qu’une partie de JSON Schema, et un refus ou une réponse coupée à la limi
+- Que doit renvoyer le modèle si les données manquent dans l’entrée ?
+- Dites-le dans le prompt. Rendez le champ nullable et exigez null plutôt qu’une supposition. Si toute l’entrée est inexploitable, autorisez dans le schéma une valeur d’erreur, par exemple {"error": "missing_data"}, et traitez-la dans le code. Un schéma impose la forme d’une valeur, pas sa véracité.
+- [Sortie Structurée et JSON-mode: Quand et Comment l\'Utiliser](/fr/prompt-engineering/structured-output-and-json-mode) — Configuration JSON-mode au niveau API pour GPT, Claude et Gemini avec tableau de conformité du modèle
+- [Comment Tester les Prompts sur les Modèles](/fr/prompt-engineering/how-to-test-prompts-across-models) — Exécution du même prompt sur GPT, Claude et Gemini pour trouver les défaillances dépendantes du modèle
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — sortie contrainte par schéma, mode JSON, refus et réponses incomplètes
+- [Sorties structurées de Claude](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format, outils en mode strict et fonctions de schéma prises en charge
+- [Sortie structurée Gemini](https://ai.google.dev/gemini-api/docs/structured-output) — response_format avec JSON Schema et ses limites
+- [Guide de migration Claude Sonnet 5.5](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — paramètres de requête qui renvoient désormais une erreur, dont temperature
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — principes de validation des sorties d’IA en production
+- JSONモードが保証するのは構文で、項目ではありません。使える場合はスキーマ制約付き出力を使い、プロンプトにはスキーマ、出力例、項目ルールを入れます。
+- JSONモードは壊れたJSONを防ぎますが、項目の欠落や型の誤りは防げません。APIのスキーマ制約、プロンプト内のスキーマ、出力例、項目ルールの組み合わせ方を解説します。
+- JSONモードは構文を保つだけです。使える場合はスキーマ制約を使い、スキーマ・出力例・項目ルールを入れて、コードで検証します。
+- **有効なJSONでも中身が誤っていることがあります。必須項目が抜ける、日付が自由記述になる、列挙値の綴りが違う、nullの代わりに空文字が返る、といった例です。** JSONモードが求めるのは有効なJSONだけです。OpenAI、Claude、Geminiには構造を強制するスキーマ制約付き出力もありますが、値の正しさは確認しません。この不足と、スキーマ制約のないAPIやローカルAIには、3つのプロンプト手法が役立ちます。
+- **構造化出力の信頼性を高めるプロンプトの型は3つです。スキーマをプロンプトに埋め込む、有効な出力例を1つ示す、項目ごとに型・形式・nullの扱いを指定する。** 提供されている場合はスキーマ制約付き出力と併用し、すべての応答をコードで検証してください。
+- JSONモードは解析可能なJSONを求めますが、項目の有無、型、列挙値は保証しません。スキーマ制約付き出力（OpenAI Structured OutputsやClaudeのoutput_config.formatなど）は構造を強制しますが、内容の正しさは保証しません
+- スキーマ制約がない場合、スキーマのテンプレートと有効な出力例がモデルに具体的な手本を与えます。効果は自分のテストセットで測ってください
+- JSONモードが保証するのは構文です。スキーマ制約付き出力、テンプレート、出力例、項目ルールで構造化出力の信頼性を高めます。
+- API、データベース、型安全な利用先に向きます。複数のAPIがJSON Schemaへの出力制約に対応しています。制約がない場合は括弧、引用符、カンマがすべて正しい必要があるため、毎回解析して検証します。
+- APIの制約がない場面で、人が読む設定に便利です。JSONより記号が少ない一方、字下げに依存します。JSONを扱うシステムに渡す前に変換して検証します。
+- 文書変換や既存システム連携に向きます。単純なキーと値には冗長で、階層的な文書に適します。
+- 表計算やデータ処理に渡す平坦な表データに向きます。カンマや改行の引用処理に注意してください。入れ子のデータには不向きです。
+- 表を含むレポートなど人が読む出力に向きます。パーサーなしでは機械処理に適しません。
+- **APIのJSONモードが防ぐのは壊れたJSON構文で、スキーマ違反は防ぎません。** 有効なJSONでも、項目の欠落、型の誤り、不正な列挙値があり、後段の検証で失敗することがあります。
+- **有効な出力例を1つ入れると、形式、値の書き方、nullの扱いが伝わります。** スキーマだけより、合格する結果の姿がモデルに明確になります。
+- **型、形式、nullの扱いを項目ごとに指示することが重要です。** 「列挙項目」だけでは曖昧ですが、「status（\'active\'、\'inactive\'、\'pending\'のいずれか1つ。省略形は不可）」なら明確です。
+- **本番投入前に合格率の目標を決めます。例えば20件のテストで95%です。** 失敗した応答の扱い（修正プロンプトなど）も決めておきます。
+- **JSONモードのAPIは解析可能なJSONを求めますが、必須項目の存在、型、列挙値の正しさは保証しません。** 利用できる場合、スキーマ制約付き出力で構造面の不足はおおむね埋まりますが、意味の面は別です。形式が正しくても日付が誤ることはあります。そのためプロンプト設計とコードでの検証が必要です。
+- JSONモードは解析できない出力を防ぎますが、スキーマ上の誤りは防ぎません。項目の欠落、型違い、不正な値を含む有効なJSONが返ることがあります。これにはスキーマ制約付き出力で対応し、値の正しさはプロンプトと検証で確保します。
+- スキーマ制約がないモデル（古いAPIやローカルLLM）では、まずスキーマをプロンプトに入れただけの状態を測ります。基準ができ、どの項目にルールが必要かが分かります。
+- **スキーマはJSONテンプレートとしてプロンプトに直接示します。** 「項目の一覧」のように文章だけで説明するプロンプトは曖昧で、モデルは項目名、入れ子の深さ、型を推測することになります。
+- **具体的な出力例は、形式、項目の順序、表記を少ないトークンで伝えます。** 特に、曖昧な項目（リストは配列かカンマ区切りか）や列挙値（\'ACTIVE\'か\'active\'か）で役立ちます。
+- **型、形式、許可する値、nullの扱いを項目ごとに指定すると、スキーマだけでは残る曖昧さが解消します。** ルールが効いているかは項目ごとに確認してください。
+- **出力がAPIやデータベースに渡る場合はJSONを使い、提供元が対応していればスキーマ制約を使います。制約がない場合、人が読む出力ではYAMLを試す価値があります。CSVは平坦な表データに限ります。**
+- 入れ子構造がある場合や、APIのスキーマ制約を使える場合はJSONを選びます。
+- CSVは単純な表データ（1行1件）を簡潔に表せます。列が少ない場合はスキーマを付けて試し、入れ子が必要になったらJSONに切り替えます。
+- **検証に失敗したら、期待する形式、失敗した出力、具体的な検証エラーを含む修正プロンプトを送ります。** 元のプロンプトを書き直さずに直せることが多いですが、修正後も検証し、再試行回数に上限を設けてください。
+- 修正プロンプトは追加のAPI呼び出しで、遅延と費用が増えます。まれなケースに使い、失敗が頻発するなら元のプロンプトを直してください。
+- **本番投入前に合格率の目標を決め、テストセットで確認します。例えば20件で95%です。** 失敗した応答はコードで処理する必要があり、遅延と費用が増えます。
+- 信頼性は全体だけでなく項目ごとに測ります。全体の値が高くても、弱い列挙項目が隠れることがあります。項目別に測ると、どの指示を追加・強化すべきかが分かります。
+- **テストを実行し、項目ごとに合否を記録します。** モデルが受け付ける場合はtemperatureを0にします。Claude Sonnet 5.5のようにこの指定を拒否するモデルもあります。0でも出力は揺れるため、重要なケースは繰り返します。
+- **合格率が最も低い項目を直して再テストします。** 型、形式、null、列挙値のルールを1つ追加または強化し、目標に達するまで全件を再実行します。
+- **2つ目のモデルでプロンプトを検証します。** 同じテストセットを別のモデルで実行します。片方で合格し他方で失敗する場合は、指示をより明確にするか、対象モデルを記録して切り替え前に再テストします。
+- モデルが許す場合は出力のばらつきを抑え、1回の合格を証明とみなさないでください。モデル、版、サンプリング設定を変えたら再テストします。
+- PromptQuorumは同じプロンプトを複数のモデルに送り、応答を並べて表示します。各応答の項目は自分のバリデーターで確認し、モデル固有の失敗を見つけてください。
+- 構造化出力の挙動はモデルごとに違います。スキーマ制約の守り方が異なるため、あるモデルで通るプロンプトが別のモデルで失敗することがあります
+- 同じプロンプトを再実行しても原因は消えません。同じ失敗か、原因が同じ別の失敗になります
+- いいえ。JSONモードが強制するのは構文で、スキーマではありません。項目の欠落、型違い、不正な列挙値を含む有効なJSONが返ることがあります。スキーマ制約付き出力は構造を強制しますが、プロンプトでの項目説明と値の確認は引き続き必要です。
+- 最初は1つで十分なことが多いです。入力によって構造が大きく変わる場合（条件付きの必須項目など）にだけ2つ目を足します。例が増えるとプロンプトが長くなるため、テストセットで効果を確認してください。
+- APIの制約がなく、出力をJSONとして解析する必要がなければ、記号の少ないYAMLを試す価値があります。JSONを期待するシステムに渡すならJSONを使います。どちらでも解析と検証は必須です。
+- 項目単位でテストします。最も弱い項目を見つけ、型、形式、nullの明確なルールを追加し、目標に達するまで再実行します。
+- JSONスキーマ全体をテンプレートとして埋め込み、有効な出力例と項目ルールを加えます。応答は毎回解析して検証し、失敗時は修正プロンプトを送ります。合格率はモデルと課題で異なるため、自分のケースで測ってください。
+- 影響することがあります。OpenAIの説明では、Structured Outputsはスキーマのプロパティ順を保ちます。プロンプトのみの場合は必須項目を先に論理的な順で並べ、順序を変えて結果が変わるかを試してください。
+- スキーマ検証付きで厳密なJSONを返すプロンプトはどう書きますか？
+- 提供元にJSON Schema指定の構造化出力があれば使い、各項目の意味はプロンプトでも説明します。JSONオブジェクトだけを返し、前後に文章やコードフェンスを付けないよう指示します。コードでは3段階で検証します。解析、必須項目・型・列挙値の確認、明細と合計の一致などの業務ルールの確認です。非構造化テキストは、項目ルールの後に区切りを明示したブロックで渡します。
+- OpenAI Structured Outputs（strictのjson_schema）、Claudeの構造化出力（output_config.format、またはツールのstrict: true）、Gemini（schema付きresponse_format）は応答をスキーマに制約できます。いずれもJSON Schemaの一部だけに対応し、拒否やトークン上限で切れた応答は一致しないことがあるため、状態を確認して検証を続けてください。[構造化出力とJSONモード](/ja/prompt-engineering/structured-output-and-json-mode)も参照してください
+- 入力にデータがない場合、モデルは何を返すべきですか？
+- プロンプトで指定します。項目をnull許容にし、推測ではなくnullを求めます。入力全体が使えない場合は、{"error": "missing_data"}のようなエラー値をスキーマで許可し、コードで処理します。スキーマが強制するのは形であり、値の真偽ではありません。
+- [構造化出力とJSON-mode: いつ、どのように使用するか](/ja/prompt-engineering/structured-output-and-json-mode) — GPT、Claude、Geminiのためのapi-levelJSON-mode構成と、モデル準拠テーブル
+- [モデル全体でプロンプトをテストする方法](/ja/prompt-engineering/how-to-test-prompts-across-models) — GPT、Claude、Gemini全体で同じプロンプトを実行して、モデル依存の失敗を検出
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — スキーマ制約付き出力、JSONモード、拒否や未完了の応答
+- [Claudeの構造化出力](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format、strictなツール利用、対応するスキーマ機能
+- [Geminiの構造化出力](https://ai.google.dev/gemini-api/docs/structured-output) — JSON Schemaを使うresponse_formatとその制限
+- [Claude Sonnet 5.5移行ガイド](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — temperatureなど、エラーになるリクエスト設定
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — 本番でのAI出力検証に関する原則
+- JSON mode 只保证语法，不保证字段。可用时使用 schema 约束输出，并在提示词中加入 schema、一个示例和字段规则。
+- JSON mode 能避免格式错误的 JSON，却避免不了字段缺失或类型错误。本文说明 API 的 schema 约束、提示词内的 schema、示例与字段规则如何配合。
+- JSON mode 解决语法问题，不解决 schema 合规。可用时启用 schema 约束，并在提示词中加入 schema、示例和字段规则，再用代码校验。
+- **回复可以是合法的 JSON，但内容仍然有错：必填字段缺失、日期写成自由文本、枚举值拼错，或用空字符串代替 null。** JSON mode 只要求返回合法 JSON。OpenAI、Claude 和 Gemini 还提供按 schema 约束的输出，它能强制结构，但不检查数值是否正确。三种提示词技巧可以弥补这一缺口，也适用于没有 schema 约束的 API 或本地 AI。
+- **三种提示词写法能让结构化输出更可靠：把 schema 写进提示词、给出一个有效的输出示例、为每个字段规定类型、格式和 null 处理方式。** 如果服务商提供 schema 约束输出，请配合使用，并在代码中校验每一条回复。
+- JSON mode 要求返回可解析的 JSON，但不保证字段齐全、数据类型或枚举值正确；schema 约束输出（如 OpenAI Structured Outputs 或 Claude 的 output_config.format）能强制结构，但不保证内容正确
+- 没有 schema 约束时，提示词中的 schema 模板加一个有效示例能给模型具体的参照；效果请用自己的测试集衡量
+- JSON mode 只保证语法。schema 约束输出、模板、输出示例和字段规则能让结构化输出更可靠。
+- 适合 API、数据库和强类型消费方。多家 API 支持按 JSON Schema 约束输出。没有约束时，括号、引号和逗号都必须正确，因此每条回复都要解析和校验。
+- 没有 API 约束时适合人工阅读的配置。YAML 标点比 JSON 少，但依赖缩进。交给基于 JSON 的系统前需转换并校验。
+- 适合文档转换和旧系统对接。对简单键值数据偏冗长，更适合层级文档。
+- 适合导出到表格或数据管道的扁平数据。注意逗号和换行的引号处理。不适合嵌套数据。
+- 适合带表格的报告等人工阅读内容。没有解析器时不适合机器处理。
+- JSON mode 只保证语法，不保证 schema。服务商支持时使用 schema 约束输出，并在提示词中：(1) 以 JSON 模板嵌入 schema，(2) 给出一个有效示例，(3) 为每个字段写明类型、格式和 null 处理。随后用代码校验每条回复，上线前用自己的用例测试。
+- 在提示词中加入一个有效的输出示例，它比单独的 schema 更清楚地展示格式、取值风格和 null 处理
+- 没有 API 约束时，可以测试用 YAML 代替 JSON：标点更少，但依赖缩进，给 JSON 使用方前必须转换
+- 上线前先设定通过率（例如 20 个测试用例中达到 95%），并规定失败回复如何处理
+- 每个结构化输出提示词都至少用 2 个模型测试；在一个模型上通过的提示词可能在另一个上失败
+- **JSON mode 保证 JSON 可解析，但不保证字段齐全、类型正确或枚举值合法。** 服务商提供的 schema 约束输出能在很大程度上补齐结构上的缺口，但补不了语义缺口：日期可以格式正确却是错的。没有约束时常见的问题是字段缺失、"上周二"这类相对日期、枚举值缩写，以及用空字符串代替 null。
+- 三种提示词层面的技巧可以应对：schema 模板让结构没有歧义；一个有效示例消除格式歧义；字段规则说明类型、格式和缺失值的处理。无论是否有原生 schema 支持，都建议三者并用，并校验结果。
+- 按合理顺序排列字段，例如标识字段在前，可选或可为 null 的字段在后，便于人和校验器阅读。OpenAI 文档说明 Structured Outputs 保持 schema 中的属性顺序。顺序是否影响准确率因模型而异，请用自己的用例测试。
+- **在提示词中加入一个具体、真实的输出示例，能让模型看到你期望的格式、字段顺序、取值风格和引号写法。** 它能消除仅靠 schema 定义留下的歧义。
+- **输出要进入 API 或数据库时使用 JSON，并在服务商支持时启用 schema 约束。没有约束时，面向人阅读的输出可以试试 YAML。CSV 只用于扁平表格数据。**
+- JSON 需要给键和字符串加引号、闭合括号并正确放置逗号。YAML 用缩进代替，消除了部分错误来源，也带来新的错误来源。代价是基于 JSON 的系统读取前必须先转换。
+- 如果你的下游系统有 JSON 解析器且可以使用 API 强制，就用 JSON —— 这能消除大部分语法问题，但仍要检查拒绝回答和被截断的回复
+- **结构化输出未通过校验时，发送修正提示词，包含期望格式、失败的输出和具体的校验错误。** 这常常无需重写原提示词就能修复，但修正后的回复也要校验，并限制重试次数。
+- 每次修正提示词都是一次额外的 API 调用，增加延迟和费用。只用于少见的边缘情况。如果失败频繁，应修改原提示词。
+- **在将结构化输出提示词上线前，先设定通过率并用测试集验证，例如 20 个用例达到 95%。** 每条失败的回复都需要代码处理，会增加延迟和费用。
+- **运行用例并按字段记录通过或失败。** 模型支持时将 temperature 设为 0；有些模型（如 Claude Sonnet 5.5）会拒绝该参数。即使为 0，输出仍可能变化，重要用例请重复运行。
+- **修复通过率最低的字段并重新测试。** 增加或加强一条字段规则：类型、格式、null 处理或枚举值。重跑全部用例，直到达到目标。
+- **在第二个模型上验证提示词。** 用同一测试集跑另一个模型。如果一个通过、另一个失败，就把指令写得更明确，或记录提示词已验证的模型，切换前重新测试。
+- 在模型允许的情况下降低随机性，但不要把一次通过当作证明。更换模型、版本或采样设置后请重新测试。
+- PromptQuorum 将同一提示词发送给多个模型，并排显示各自的回复。请用自己的校验器检查每条回复的字段，找出特定模型的失败。
+- 不同模型的结构化输出表现不同；由于遵循 schema 约束的方式不同，在一个模型上通过的提示词可能在另一个上失败
+- 原样重试提示词并不能消除原因；可能再次出现同样的失败，或出现根源相同的另一种失败
+- 不能。JSON mode 只强制 JSON 语法，不强制 schema。它仍可能返回字段缺失、类型错误或枚举值非法的合法 JSON。schema 约束输出能强制结构，但仍需在提示词中说明字段并检查数值。
+- 起步时一个示例通常就够了。只有当数据结构随输入明显变化（例如某些字段仅在特定输入下必填）时才加第二个。示例越多提示词越长，请用测试集确认是否有帮助。
+- 没有 API 约束且输出不必按 JSON 解析时，可以试试标点更少的 YAML。输出要进入要求 JSON 的系统时用 JSON。无论哪种都要解析和校验。
+- 按字段运行测试集，找出通过率最低的字段，为类型、格式和 null 处理添加一条明确规则，然后重跑直到达标。
+- 把完整的 JSON schema 作为模板嵌入提示词，加一个有效示例和字段规则。解析并校验每条回复，校验失败时发送修正提示词。通过率因模型和任务而异，请用自己的用例衡量。
+- 可能会。OpenAI 文档说明 Structured Outputs 保持 schema 的属性顺序。仅靠提示词时，按合理顺序把必填字段放在前面，并测试调整顺序是否改变结果。
+- 如何编写能返回严格 JSON 并做 schema 校验的提示词？
+- 如果服务商提供带 JSON Schema 的结构化输出设置就用它，同时仍在提示词中解释每个字段。要求只返回 JSON 对象，前后不带文字或代码围栏。然后在代码中分三步校验：解析回复；检查必填字段、类型和枚举值；检查业务规则，例如合计与明细一致。处理非结构化文本时，把原文放在字段规则之后、边界清晰的区块中。
+- 哪些 API 可以强制执行 JSON schema？
+- OpenAI Structured Outputs（strict 模式的 json_schema）、Claude 结构化输出（output_config.format 或工具上的 strict: true）和 Gemini（带 schema 的 response_format）都能把回复约束到 schema。它们各自只支持 JSON Schema 的一部分，拒绝回答或因 token 上限被截断的回复仍可能不符，所以要检查状态字段并继续校验。参见[结构化输出与 JSON mode](/zh/prompt-engineering/structured-output-and-json-mode)。
+- 在提示词中说明。把字段设为可为 null，并要求返回 null 而不是猜测。如果整个输入不可用，在 schema 中允许错误值，例如 {"error": "missing_data"}，并在代码中处理。schema 强制的是值的形式，不是真假。
+- [结构化输出与 JSON Mode：何时以及如何使用](/zh/prompt-engineering/structured-output-and-json-mode) —— 面向 GPT、Claude 和 Gemini 的 API 层 JSON mode 配置，附模型合规性对照表
+- [如何跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models) —— 用同一提示词对 GPT、Claude 和 Gemini 运行，以发现特定于模型的失败
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — schema 约束输出、JSON mode、拒绝和不完整回复
+- [Claude 结构化输出](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format、严格工具调用和支持的 schema 功能
+- [Gemini 结构化输出](https://ai.google.dev/gemini-api/docs/structured-output) — 带 JSON Schema 的 response_format 及其限制
+- [Claude Sonnet 5.5 迁移指南](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — 列出现在会报错的请求设置，包括 temperature
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — 生产系统中 AI 输出校验的治理原则
+- JSON 모드는 문법만 보장하고 필드는 보장하지 않습니다. 가능하면 스키마 제약 출력을 사용하고, 프롬프트에 스키마, 예시, 필드 규칙을 넣으십시오.
+- JSON 모드는 깨진 JSON은 막지만 필드 누락이나 타입 오류는 막지 못합니다. API의 스키마 제약, 프롬프트 속 스키마, 예시, 필드 규칙이 어떻게 함께 작동하는지 설명합니다.
+- JSON 모드는 문법을 지킬 뿐 스키마를 지키지 않습니다. 가능하면 스키마 제약을 쓰고, 스키마·예시·필드 규칙을 넣은 뒤 코드로 검증하십시오.
+- **응답이 유효한 JSON이어도 내용은 틀릴 수 있습니다. 필수 필드가 빠지고, 날짜가 자유 형식이 되며, 열거값 철자가 틀리거나 null 대신 빈 문자열이 옵니다.** JSON 모드는 유효한 JSON만 요구합니다. OpenAI, Claude, Gemini는 구조를 강제하는 스키마 제약 출력도 제공하지만 값이 맞는지는 확인하지 않습니다. 이 빈틈과 스키마 제약이 없는 API 또는 로컬 AI에는 세 가지 프롬프트 기법이 도움이 됩니다.
+- **구조화 출력의 신뢰도를 높이는 프롬프트 방식은 세 가지입니다. 스키마를 프롬프트에 넣고, 유효한 출력 예시 하나를 보여 주며, 필드마다 타입, 형식, null 처리를 정하는 것입니다.** 제공업체의 스키마 제약 출력이 있으면 함께 사용하고, 모든 응답을 코드로 검증하십시오.
+- JSON 모드는 파싱 가능한 JSON을 요구하지만 필드 존재, 데이터 타입, 열거값은 보장하지 않습니다. 스키마 제약 출력(OpenAI Structured Outputs, Claude output_config.format 등)은 구조를 강제하지만 내용의 정확성은 보장하지 않습니다
+- 스키마 제약이 없을 때 스키마 템플릿과 유효한 출력 예시는 모델에 구체적인 본보기를 줍니다. 효과는 직접 만든 테스트 세트로 측정하십시오
+- JSON 모드는 문법만 보장합니다. 스키마 제약 출력, 템플릿, 출력 예시, 필드 규칙으로 구조화 출력의 신뢰도를 높입니다.
+- API, 데이터베이스, 타입 안전한 소비자에 적합합니다. 여러 API가 JSON Schema에 맞춘 출력 제약을 지원합니다. 제약이 없으면 괄호, 따옴표, 쉼표가 모두 맞아야 하므로 매번 파싱하고 검증하십시오.
+- API 제약이 없을 때 사람이 읽는 설정에 유용합니다. JSON보다 기호가 적지만 들여쓰기에 의존합니다. JSON 기반 시스템에 넘기기 전에 변환하고 검증하십시오.
+- 문서 변환과 레거시 시스템 연동에 적합합니다. 단순한 키-값 데이터에는 장황하며 계층 문서에 더 맞습니다.
+- 스프레드시트나 데이터 파이프라인으로 내보내는 평면 표 데이터에 적합합니다. 쉼표와 줄바꿈의 인용 처리에 주의하십시오. 중첩 데이터에는 맞지 않습니다.
+- 표가 있는 보고서처럼 사람이 읽는 출력에 적합합니다. 파서 없이는 기계 처리에 맞지 않습니다.
+- JSON 모드는 문법만 강제하고 스키마는 강제하지 않습니다. 제공업체가 지원하면 스키마 제약 출력을 쓰고, 프롬프트에는 (1) 스키마를 JSON 템플릿으로 넣고, (2) 유효한 출력 예시 하나를 포함하며, (3) 필드마다 타입, 형식, null 처리를 적으십시오. 이후 모든 응답을 코드로 검증하고 배포 전에 직접 만든 사례로 테스트하십시오.
+- 유효한 출력 예시 하나를 프롬프트에 넣으면 스키마만 줄 때보다 형식, 값의 표기, null 처리가 분명해집니다
+- API 제약이 없다면 JSON 대신 YAML도 시험해 보십시오. 기호는 적지만 들여쓰기에 의존하며 JSON 소비자에게는 변환이 필요합니다
+- 배포 전에 통과율 목표(예: 테스트 20건에서 95%)를 정하고, 실패한 응답을 어떻게 처리할지 정하십시오
+- 모든 구조화 출력 프롬프트를 최소 2개 모델에서 테스트하십시오. 한 모델에서 통과한 프롬프트가 다른 모델에서는 실패할 수 있습니다
+- **JSON 모드는 파싱 가능한 JSON을 보장하지만 필드 완전성, 데이터 타입, 열거값은 보장하지 않습니다.** 제공되는 경우 스키마 제약 출력이 구조상의 빈틈을 대부분 메우지만 의미상의 빈틈은 남습니다. 날짜 형식이 맞아도 값이 틀릴 수 있습니다. 제약이 없을 때 흔한 실패는 필드 누락, "지난 화요일" 같은 상대 날짜, 줄여 쓴 열거값, null 대신 빈 문자열입니다.
+- 프롬프트 수준의 세 가지 기법으로 대응합니다. 스키마 템플릿은 구조를 분명하게 하고, 유효한 출력 예시는 형식의 모호함을 없애며, 필드 규칙은 타입, 형식, 결측값 처리를 정합니다. 네이티브 스키마 지원 여부와 관계없이 세 가지를 함께 쓰고 결과를 검증하십시오.
+- 식별자를 앞에, 선택 또는 null 허용 필드를 뒤에 두는 식으로 논리적인 순서를 정하면 사람과 검증기가 읽기 쉽습니다. OpenAI 문서에 따르면 Structured Outputs는 스키마의 속성 순서를 유지합니다. 순서가 정확도에 영향을 주는지는 모델마다 다르므로 직접 테스트하십시오.
+- **구체적이고 현실적인 출력 예시 하나를 넣으면 원하는 형식, 필드 순서, 값의 표기, 인용 방식을 모델에 보여 줄 수 있습니다.** 스키마 정의만으로 남는 모호함이 줄어듭니다.
+- **출력이 API나 데이터베이스로 들어가면 JSON을 쓰고, 제공업체가 지원하면 스키마 제약을 사용하십시오. 제약이 없고 사람이 읽는 출력이라면 YAML도 시험할 만합니다. CSV는 평면 표 데이터에만 쓰십시오.**
+- JSON은 키와 문자열의 따옴표, 닫는 괄호, 정확한 쉼표가 필요합니다. YAML은 들여쓰기를 쓰므로 일부 오류 원인이 사라지고 다른 원인이 생깁니다. 대신 JSON 기반 시스템이 읽기 전에 변환해야 합니다.
+- 다운스트림 시스템에 JSON 파서가 있고 스키마 제약을 쓸 수 있으면 JSON을 사용하십시오. 구문 문제가 대부분 사라지지만 거절과 잘린 응답은 확인하십시오
+- **구조화 출력이 검증에 실패하면 기대 형식, 실패한 출력, 구체적인 검증 오류를 담은 수정 프롬프트를 보내십시오.** 원래 프롬프트를 다시 쓰지 않고도 고쳐지는 경우가 많지만, 수정된 응답도 검증하고 재시도 횟수를 제한하십시오.
+- 수정 프롬프트는 추가 API 호출이므로 지연과 비용이 늘어납니다. 드문 예외에만 쓰고, 실패가 잦으면 원래 프롬프트를 고치십시오.
+- **구조화 출력 프롬프트를 배포하기 전에 통과율 목표를 정하고 테스트 세트로 확인하십시오. 예: 20건에서 95%.** 실패한 응답은 코드에서 처리해야 하며 지연과 비용이 늘어납니다.
+- **사례를 실행하고 필드별로 통과 여부를 기록하십시오.** 모델이 허용하면 temperature를 0으로 설정하십시오. Claude Sonnet 5.5처럼 이 매개변수를 거부하는 모델도 있습니다. 0이어도 출력이 달라질 수 있으므로 중요한 사례는 반복하십시오.
+- **통과율이 가장 낮은 필드를 고치고 다시 테스트하십시오.** 타입, 형식, null 처리, 열거값 규칙 중 하나를 추가하거나 강화한 뒤 목표에 도달할 때까지 전체를 다시 실행하십시오.
+- **두 번째 모델로 프롬프트를 검증하십시오.** 같은 테스트 세트를 다른 모델에서 실행합니다. 한쪽만 통과하면 지시를 더 명확히 하거나 검증한 모델을 기록하고 전환 전에 다시 테스트하십시오.
+- 모델이 허용하는 범위에서 무작위성을 낮추되, 한 번의 통과를 증거로 삼지 마십시오. 모델, 버전, 샘플링 설정을 바꾸면 다시 테스트하십시오.
+- PromptQuorum은 같은 프롬프트를 여러 모델에 보내고 응답을 나란히 보여 줍니다. 각 응답의 필드는 자체 검증기로 확인해 모델별 실패를 찾으십시오.
+- 구조화 출력 동작은 모델마다 다릅니다. 스키마 제약을 따르는 방식이 달라 한 모델에서 통과한 프롬프트가 다른 모델에서는 실패할 수 있습니다
+- 프롬프트를 그대로 다시 실행해도 원인은 사라지지 않습니다. 같은 실패가 반복되거나 원인이 같은 다른 실패가 나옵니다
+- 아닙니다. JSON 모드는 문법만 강제하고 스키마는 강제하지 않습니다. 필드 누락, 잘못된 타입, 잘못된 열거값이 든 유효한 JSON이 올 수 있습니다. 스키마 제약 출력은 구조를 강제하지만 프롬프트의 필드 설명과 값 확인은 여전히 필요합니다.
+- 처음에는 보통 하나면 충분합니다. 입력에 따라 구조가 크게 달라지는 경우(조건부 필수 필드 등)에만 두 번째를 추가하십시오. 예시가 늘면 프롬프트가 길어지므로 테스트 세트로 효과를 확인하십시오.
+- API 제약이 없고 출력을 JSON으로 파싱할 필요가 없다면 기호가 적은 YAML을 시험할 만합니다. JSON을 기대하는 시스템으로 보내면 JSON을 쓰십시오. 어느 쪽이든 파싱하고 검증하십시오.
+- 테스트 세트를 필드 단위로 실행해 가장 약한 필드를 찾고, 타입, 형식, null 처리에 대한 명확한 규칙을 추가한 뒤 목표에 도달할 때까지 다시 실행하십시오.
+- 전체 JSON 스키마를 템플릿으로 넣고 유효한 예시와 필드 규칙을 추가하십시오. 모든 응답을 파싱·검증하고 실패하면 수정 프롬프트를 보내십시오. 통과율은 모델과 작업마다 다르므로 직접 측정하십시오.
+- 영향을 줄 수 있습니다. OpenAI 문서에 따르면 Structured Outputs는 스키마의 속성 순서를 유지합니다. 프롬프트만 사용할 때는 필수 필드를 논리적인 순서로 앞에 두고 순서를 바꾸면 결과가 달라지는지 시험하십시오.
+- 스키마 검증이 되는 엄격한 JSON을 반환하는 프롬프트는 어떻게 작성합니까?
+- 제공업체에 JSON Schema를 지정하는 구조화 출력 설정이 있으면 사용하고, 각 필드의 의미는 프롬프트에도 설명하십시오. 앞뒤에 설명이나 코드 펜스 없이 JSON 객체만 반환하도록 요청하십시오. 그다음 코드에서 세 단계로 검증합니다. 파싱, 필수 필드·타입·열거값 확인, 합계가 항목과 일치하는지 같은 업무 규칙 확인입니다. 비정형 텍스트는 필드 규칙 뒤에 경계가 분명한 블록으로 넣으십시오.
+- JSON 스키마를 강제할 수 있는 API는 무엇입니까?
+- OpenAI Structured Outputs(strict 모드 json_schema), Claude 구조화 출력(output_config.format 또는 도구의 strict: true), Gemini(schema를 포함한 response_format)는 응답을 스키마에 맞게 제약할 수 있습니다. 각각 JSON Schema의 일부만 지원하며, 거절이나 토큰 한도에서 잘린 응답은 맞지 않을 수 있으므로 상태를 확인하고 계속 검증하십시오. [구조화 출력과 JSON 모드](/ko/prompt-engineering/structured-o
+- 입력에 데이터가 없을 때 모델은 무엇을 반환해야 합니까?
+- 프롬프트에 명시하십시오. 필드를 null 허용으로 만들고 추측 대신 null을 요구하십시오. 입력 전체를 쓸 수 없다면 {"error": "missing_data"} 같은 오류 값을 스키마에서 허용하고 코드에서 처리하십시오. 스키마는 값의 형태를 강제할 뿐 사실 여부를 강제하지 않습니다.
+- [구조화 출력과 JSON 모드: 사용 시기 및 방법](/ko/prompt-engineering/structured-output-and-json-mode) — 모델 준수 테이블과 함께 GPT, Claude, Gemini를 위한 API 수준 JSON 모드 설정
+- [여러 모델에서 프롬프트를 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models) — 모델별 실패를 찾기 위해 GPT, Claude, Gemini에서 동일한 프롬프트 실행
+- [OpenAI Structured Outputs](https://developers.openai.com/api/docs/guides/structured-outputs) — 스키마 제약 출력, JSON 모드, 거절 및 불완전 응답
+- [Claude 구조화 출력](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) — output_config.format, strict 도구 사용, 지원 스키마 기능
+- [Gemini 구조화 출력](https://ai.google.dev/gemini-api/docs/structured-output) — JSON Schema를 쓰는 response_format과 제한
+- [Claude Sonnet 5.5 마이그레이션 가이드](https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide) — temperature 등 이제 오류를 반환하는 요청 설정
+- [NIST AI Risk Management Framework](https://www.nist.gov/artificial-intelligence/ai-risk-management-framework) — 운영 시스템의 AI 출력 검증 원칙

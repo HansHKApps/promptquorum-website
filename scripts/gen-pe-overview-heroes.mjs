@@ -164,6 +164,7 @@ const PAGES = [
   { slug: 'prompt-for-speed', image: 'prompt-for-speed-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'which-framework-to-use', image: 'which-framework-to-use-overview', quoteLangs: LANGS },
   { slug: 'prompt-evaluation-metrics', image: 'prompt-evaluation-metrics-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
+  { slug: 'prompts-for-reliable-structured-data', image: 'prompts-for-reliable-structured-data-overview', bullets: (a, lang) => (a.sections.tldr?.items ?? a.sections.keyTakeaways.content).slice(0, ['es', 'fr'].includes(lang) ? 3 : 4) },
 ]
 
 // Short table cells for the building-blocks quick reference (only these four locales use this image).
