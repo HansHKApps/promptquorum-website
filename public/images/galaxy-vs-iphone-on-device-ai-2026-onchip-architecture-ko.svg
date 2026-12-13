@@ -4,7 +4,7 @@
 <text x="20" y="60" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#6750A4">Samsung Galaxy S26</text>
 <circle cx="110" cy="105" r="26" fill="#6750A4"/>
 <text x="110" y="109" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
-<text x="110" y="148" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1C1B1F" text-anchor="middle">Exynos 2600</text>
+<text x="110" y="148" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1C1B1F" text-anchor="middle">Exynos / Snapdragon</text>
 <text x="110" y="163" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#49454F" text-anchor="middle">NPU</text>
 <circle cx="400" cy="105" r="26" fill="#6750A4"/>
 <text x="400" y="109" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
@@ -16,10 +16,10 @@
 <text x="660" y="163" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#49454F" text-anchor="middle">Call Screening, Now Nudge</text>
 <text x="255.0" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#6750A4" text-anchor="middle">&#8594;</text>
 <text x="530.0" y="110" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#6750A4" text-anchor="middle">&#8594;</text>
-<text x="20" y="195" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1B1F">Apple iPhone 16</text>
+<text x="20" y="195" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#1C1B1F">Apple iPhone 18 Pro</text>
 <circle cx="110" cy="240" r="26" fill="#1C1B1F"/>
 <text x="110" y="244" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
-<text x="110" y="283" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1C1B1F" text-anchor="middle">A18 Pro</text>
+<text x="110" y="283" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="700" fill="#1C1B1F" text-anchor="middle">A20 Pro</text>
 <text x="110" y="298" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#49454F" text-anchor="middle">Neural Engine</text>
 <circle cx="400" cy="240" r="26" fill="#1C1B1F"/>
 <text x="400" y="244" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
@@ -33,7 +33,7 @@
 <text x="530.0" y="245" font-family="system-ui, -apple-system, sans-serif" font-size="18" fill="#1C1B1F" text-anchor="middle">&#8594;</text>
 <rect x="150" y="335" width="500" height="62" rx="8" fill="#FFFFFF" stroke="#F4B400" stroke-width="2"/>
 <rect x="150" y="335" width="500" height="4" rx="0" fill="#F4B400"/>
-<text x="400" y="362" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#B06000" text-anchor="middle">클라우드 계층 (선택적 / 감사 가능)</text>
+<text x="400" y="362" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#B06000" text-anchor="middle">클라우드 처리</text>
 <text x="400" y="380" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#49454F" text-anchor="middle">Gemini · Creative Studio · Private Cloud Compute (PCC)</text>
 <line x1="660" y1="133" x2="610" y2="333" stroke="#79747E" stroke-width="1.5" stroke-dasharray="4,3"/>
 <line x1="660" y1="268" x2="610" y2="333" stroke="#79747E" stroke-width="1.5" stroke-dasharray="4,3"/>
