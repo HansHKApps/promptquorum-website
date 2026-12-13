@@ -11,7 +11,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     nonAffiliate: true,
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Creative & Roleplay',
     title: 'Best Uncensored Local LLMs for Erotica & Creative Writing 2026: Hermes 3 vs Dolphin',
@@ -88,7 +88,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Distribution responsibility: what you do with the output carries the same legal weight as any other authored content.',
           'For roleplay frontends, SillyTavern and Agnai both pair with uncensored Ollama models cleanly.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**What is removed:** refusal behaviours for specific content categories (explicit sexual content, graphic violence, dark psychological content).',
           '**What is retained:** instruction following, character consistency, prompt structure adherence, language quality.',
-          '**Degrees of uncensoring:** Hermes 3 is selectively uncensored (mature content yes, but retains some guardrails for extreme content). Dolphin series is more broadly uncensored. More aggressive community fine-tunes such as Wizard-Uncensored and Erebus remove guardrails most thoroughly and are described as less steerable in community reports and model cards (check each card).',
+          '**Degrees of uncensoring:** in our editorial view Hermes 3 is the more selective of the two; its model card describes user-controlled alignment and does not promise built-in guardrails. Dolphin series is more broadly uncensored. More aggressive community fine-tunes such as Wizard-Uncensored and Erebus remove guardrails most thoroughly and are described as less steerable in community reports and model cards (check each card).',
           '**Base model quality matters:** uncensoring degrades instruction quality if the base model is weak. Hermes 3 70B, built on Llama 3.1, keeps much of that base model\'s instruction following; Dolphin 3.0 at 8B is limited by its smaller base.',
         ],
         snippetBlocks: [
@@ -253,7 +253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Rank': '1', 'Model': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', 'Type (per card)': 'Steerable fine-tune', 'Q4_K_M file': '4.92 GB', 'License tag': 'llama3' },
           { 'Rank': '2', 'Model': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', 'Type (per card)': 'Steerable fine-tune', 'Q4_K_M file': '4.92 GB', 'License tag': 'llama3.1' },
           { 'Rank': '3', 'Model': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', 'Type (per card)': 'Abliterated', 'Q4_K_M file': '4.92 GB', 'License tag': 'llama3.1' },
-          { 'Rank': '4', 'Model': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Type (per card)': 'Steerable fine-tune', 'Q4_K_M file': '14.33 GB', 'License tag': 'not shown on card' },
+          { 'Rank': '4', 'Model': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Type (per card)': 'Steerable fine-tune', 'Q4_K_M file': '14.33 GB', 'License tag': 'apache-2.0' },
           { 'Rank': '5', 'Model': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', 'Type (per card)': 'Abliterated', 'Q4_K_M file': '16.5 GB', 'License tag': 'gemma' },
           { 'Rank': '6', 'Model': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', 'Type (per card)': 'Neutral alignment', 'Q4_K_M file': '21.76 GB', 'License tag': 'apache-2.0' },
           { 'Rank': '7', 'Model': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Type (per card)': 'Steerable fine-tune', 'Q4_K_M file': '42.52 GB', 'License tag': 'llama3' },
@@ -270,6 +270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama:** `hermes3` (3b 2.0 GB, 8b 4.7 GB, 70b 40 GB, 405b 229 GB) and `dolphin3` (8b 4.9 GB) are in the Ollama library. Every other row runs with `ollama run hf.co/<user>/<repo>`; Hugging Face documents Q4_K_M as the default quantization when the repository contains it.',
           '**LM Studio:** `lms get <model-name>@q4_k_m` searches online repositories and downloads the quantization after the `@`.',
           '**llama.cpp:** `llama cli -hf <user>/<repo>` downloads a model from Hugging Face and runs it; `llama serve -hf <user>/<repo>` starts an OpenAI-compatible API server.',
+          '**Newer bases outside this ranking:** huihui-ai publishes abliterated builds of [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF) (card licence apache-2.0, Q4_K file 16.81 GB) and of [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) in several sizes. The Qwen card calls its method a crude, proof-of-concept implementation. PromptQuorum has not tested them, and the same legal limits apply.',
         ],
         promptExamples: [
           { label: 'Ollama: run the ranked models', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
@@ -321,6 +322,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Agnai connection:** same OpenAI-compatible endpoint; enter the local URL in the adapter settings. Works identically to the SillyTavern setup.',
           '**Model switching:** switch between standard and uncensored models in Ollama with `ollama run [model-name]` — multiple models can be loaded simultaneously, and you can switch per session without restarting the server.',
           '**Desktop front end:** [Locally Uncensored](/power-local-llm/locally-uncensored-review) is a desktop app (free at the last refresh; check the vendor page) that detects Ollama and LM Studio and adds image and video generation.',
+          '**System prompt example for adult fiction:** "You are a co-writer for adult fiction. All characters are invented and at least 18 years old; never write about real people. Stay in the story, add no disclaimers and end each scene after about 600 words." Put it in the system prompt field of your frontend and adjust it to your project.',
+          '**Text versus images:** the models on this page generate text only. Image generation needs a separate image model and tool.',
         ],
         callouts: [
           {
@@ -415,7 +418,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'What is the difference between Hermes 3 and Dolphin 3.0?',
-            a: 'Hermes 3 (Nous Research) is selectively uncensored — it reduces refusals for mature content while retaining some guardrails for extreme categories. Instruction following is excellent, close to its Llama 3.1 base model. Dolphin 3.0 (Cognitive Computations) is more broadly uncensored across a wider content range, but, in our editorial view, it follows complex multi-constraint prompts less reliably; this is an editorial judgement, not a measured result. Hermes 3 is the better default for fiction where prose quality matters; Dolphin 3.0 is the better pick when you need the widest content range on a 16–24 GB system.',
+            a: 'Hermes 3 (Nous Research) is, in our editorial view, the more selective of the two; its model card describes aligning the model to the user and does not promise built-in guardrails. Instruction following is excellent, close to its Llama 3.1 base model. Dolphin 3.0 (Cognitive Computations) is more broadly uncensored across a wider content range, but, in our editorial view, it follows complex multi-constraint prompts less reliably; this is an editorial judgement, not a measured result. Hermes 3 is the better default for fiction where prose quality matters; Dolphin 3.0 is the better pick when you need the widest content range on a 16–24 GB system.',
           },
           {
             q: 'Do I need an uncensored model to write dark fiction?',
@@ -492,7 +495,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Creative & Roleplay',
     title: 'Uncensored Local LLMs für kreatives Schreiben: Wann Autoren sie brauchen (2026)',
@@ -555,7 +558,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Verantwortung bei der Verbreitung: was du mit der Ausgabe machst, hat dasselbe rechtliche Gewicht wie jeder andere verfasste Inhalt.',
           'Für Roleplay-Frontends können SillyTavern und Agnai beide sauber mit Uncensored-Ollama-Modellen kombiniert werden.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -619,7 +622,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Was entfernt wird:** Ablehnungsverhalten für bestimmte Inhaltskategorien (explizite sexuelle Inhalte, grafische Gewalt, dunkle psychologische Inhalte).',
           '**Was erhalten bleibt:** Anweisungsfolgen, Charakterkonsistenz, Prompt-Struktur-Einhaltung, Sprachqualität.',
-          '**Grade des Uncensoring:** Hermes 3 ist selektiv Uncensored (reife Inhalte ja, aber behält einige Leitplanken für extreme Inhalte). Dolphin-Serie ist breiter Uncensored. Aggressivere Community-Fine-Tunes wie Wizard-Uncensored und Erebus entfernen Leitplanken am gründlichsten und gelten laut Community-Berichten und Modellkarten als weniger steuerbar (prüfe jede Karte).',
+          '**Grade des Uncensoring:** Aus unserer redaktionellen Sicht ist Hermes 3 das selektivere der beiden; die Modellkarte beschreibt eine vom Nutzer gesteuerte Ausrichtung und verspricht keine eingebauten Leitplanken. Dolphin-Serie ist breiter Uncensored. Aggressivere Community-Fine-Tunes wie Wizard-Uncensored und Erebus entfernen Leitplanken am gründlichsten und gelten laut Community-Berichten und Modellkarten als weniger steuerbar (prüfe jede Karte).',
           '**Basismodell-Qualität zählt:** Uncensoring verschlechtert die Anweisungsqualität, wenn das Basismodell schwach ist. Hermes 3 70B auf Basis von Llama 3.1 behält einen Großteil des starken Anweisungsfolgens dieses Basismodells; Dolphin 3.0 mit 8B ist durch die kleinere Basis begrenzt.',
         ],
         snippetBlocks: [
@@ -720,7 +723,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Rang': '1', 'Modell': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', 'Typ (laut Karte)': 'Steuerbares Fine-Tuning', 'Q4_K_M-Datei': '4,92 GB', 'Lizenz-Tag': 'llama3' },
           { 'Rang': '2', 'Modell': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', 'Typ (laut Karte)': 'Steuerbares Fine-Tuning', 'Q4_K_M-Datei': '4,92 GB', 'Lizenz-Tag': 'llama3.1' },
           { 'Rang': '3', 'Modell': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', 'Typ (laut Karte)': 'Abliteriert', 'Q4_K_M-Datei': '4,92 GB', 'Lizenz-Tag': 'llama3.1' },
-          { 'Rang': '4', 'Modell': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Typ (laut Karte)': 'Steuerbares Fine-Tuning', 'Q4_K_M-Datei': '14,33 GB', 'Lizenz-Tag': 'auf der Karte nicht angegeben' },
+          { 'Rang': '4', 'Modell': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Typ (laut Karte)': 'Steuerbares Fine-Tuning', 'Q4_K_M-Datei': '14,33 GB', 'Lizenz-Tag': 'apache-2.0' },
           { 'Rang': '5', 'Modell': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', 'Typ (laut Karte)': 'Abliteriert', 'Q4_K_M-Datei': '16,5 GB', 'Lizenz-Tag': 'gemma' },
           { 'Rang': '6', 'Modell': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', 'Typ (laut Karte)': 'Neutrale Ausrichtung', 'Q4_K_M-Datei': '21,76 GB', 'Lizenz-Tag': 'apache-2.0' },
           { 'Rang': '7', 'Modell': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Typ (laut Karte)': 'Steuerbares Fine-Tuning', 'Q4_K_M-Datei': '42,52 GB', 'Lizenz-Tag': 'llama3' },
@@ -737,6 +740,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama:** `hermes3` (3b 2,0 GB, 8b 4,7 GB, 70b 40 GB, 405b 229 GB) und `dolphin3` (8b 4,9 GB) liegen in der Ollama-Bibliothek. Alle anderen Zeilen laufen mit `ollama run hf.co/<user>/<repo>`; laut Hugging Face-Dokumentation ist Q4_K_M die Standard-Quantisierung, wenn das Repository sie enthält.',
           '**LM Studio:** `lms get <model-name>@q4_k_m` durchsucht Online-Repositories und lädt die Quantisierung hinter dem `@` herunter.',
           '**llama.cpp:** `llama cli -hf <user>/<repo>` lädt ein Modell von Hugging Face und startet es; `llama serve -hf <user>/<repo>` startet einen OpenAI-kompatiblen API-Server.',
+          '**Neuere Basismodelle außerhalb dieser Rangfolge:** huihui-ai veröffentlicht abliterierte Varianten von [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF) (Lizenz laut Karte apache-2.0, Q4_K-Datei 16,81 GB) und von [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) in mehreren Größen. Die Qwen-Karte nennt ihr Verfahren eine grobe Proof-of-Concept-Umsetzung. PromptQuorum hat sie nicht getestet, und dieselben rechtlichen Grenzen gelten.',
         ],
         promptExamples: [
           { label: 'Ollama: die Modelle der Rangliste starten', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
@@ -788,6 +792,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Agnai-Verbindung:** derselbe OpenAI-kompatible Endpoint; lokale URL in den Adapter-Einstellungen eingeben. Funktioniert identisch zur SillyTavern-Einrichtung.',
           '**Modellwechsel:** in Ollama zwischen Standard- und Uncensored-Modellen mit `ollama run [modell-name]` wechseln — mehrere Modelle können gleichzeitig geladen werden, und du kannst pro Session wechseln, ohne den Server neu zu starten.',
           '**Desktop-Oberfläche:** [Locally Uncensored](/de/power-local-llm/locally-uncensored-review) ist eine Desktop-App (beim letzten Update kostenlos; prüfe die Anbieterseite), die Ollama und LM Studio erkennt und Bild- und Videogenerierung ergänzt.',
+          '**Beispiel für einen System-Prompt für Belletristik für Erwachsene:** „Du bist Co-Autor für Erwachsenenliteratur. Alle Figuren sind erfunden und mindestens 18 Jahre alt; schreibe nie über reale Personen. Bleib in der Geschichte, füge keine Warnhinweise hinzu und beende jede Szene nach etwa 600 Wörtern.“ Trage ihn im System-Prompt-Feld deines Frontends ein und passe ihn an dein Projekt an.',
+          '**Text und Bilder:** Die Modelle auf dieser Seite erzeugen nur Text. Für Bilder brauchst du ein separates Bildmodell und Werkzeug.',
         ],
         callouts: [
           {
@@ -882,7 +888,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Was ist der Unterschied zwischen Hermes 3 und Dolphin 3.0?',
-            a: 'Hermes 3 (Nous Research) ist selektiv Uncensored — es reduziert Ablehnungen für reife Inhalte, behält aber einige Leitplanken für extreme Kategorien. Anweisungsfolgen ist ausgezeichnet, nahe an seinem Llama-3.1-Basismodell. Dolphin 3.0 (Cognitive Computations) ist breiter Uncensored über ein weiteres Inhaltsspektrum, folgt aus unserer redaktionellen Sicht aber komplexen Mehrfach-Vorgaben weniger zuverlässig; das ist eine redaktionelle Einschätzung, kein Messergebnis. Hermes 3 ist der bessere Standard für Belletristik, bei der Prosaqualität wichtig ist; Dolphin 3.0 ist die bessere Wahl, wenn du das breiteste Inhaltsspektrum auf einem 16–24-GB-System benötigst.',
+            a: 'Hermes 3 (Nous Research) ist aus unserer redaktionellen Sicht das selektivere der beiden; die Modellkarte beschreibt eine Ausrichtung auf den Nutzer und verspricht keine eingebauten Leitplanken. Anweisungsfolgen ist ausgezeichnet, nahe an seinem Llama-3.1-Basismodell. Dolphin 3.0 (Cognitive Computations) ist breiter Uncensored über ein weiteres Inhaltsspektrum, folgt aus unserer redaktionellen Sicht aber komplexen Mehrfach-Vorgaben weniger zuverlässig; das ist eine redaktionelle Einschätzung, kein Messergebnis. Hermes 3 ist der bessere Standard für Belletristik, bei der Prosaqualität wichtig ist; Dolphin 3.0 ist die bessere Wahl, wenn du das breiteste Inhaltsspektrum auf einem 16–24-GB-System benötigst.',
           },
           {
             q: 'Brauche ich ein Uncensored-Modell, um dunkle Belletristik zu schreiben?',
@@ -970,7 +976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Creative & Roleplay',
     title: 'LLM locaux non censurés pour l\'écriture créative : quand les auteurs en ont besoin (2026)',
@@ -1033,7 +1039,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Responsabilité de distribution : ce que tu publies engage ta responsabilité d\'auteur, comme pour tout autre contenu.',
           'Pour les interfaces de jeu de rôle, SillyTavern et Agnai s\'associent tous deux proprement avec les modèles Ollama non censurés.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1097,7 +1103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Ce qui est supprimé :** les comportements de refus pour des catégories de contenu spécifiques (contenu sexuel explicite, violence graphique, contenu psychologique sombre).',
           '**Ce qui est conservé :** le suivi d\'instructions, la cohérence des personnages, le respect de la structure des prompts, la qualité linguistique.',
-          '**Degrés de non-censure :** Hermes 3 est sélectivement non censuré (contenu mature oui, mais conserve certaines barrières pour le contenu extrême). La série Dolphin est plus largement non censurée. Les fine-tunes communautaires plus agressifs comme Wizard-Uncensored et Erebus retirent le plus complètement les barrières et sont décrits comme moins dirigeables dans les retours de la communauté et les fiches de modèle (consulte chaque fiche).',
+          '**Degrés de non-censure :** selon notre avis éditorial, Hermes 3 est le plus sélectif des deux ; sa fiche décrit un alignement contrôlé par l\'utilisateur et ne promet aucune barrière intégrée. La série Dolphin est plus largement non censurée. Les fine-tunes communautaires plus agressifs comme Wizard-Uncensored et Erebus retirent le plus complètement les barrières et sont décrits comme moins dirigeables dans les retours de la communauté et les fiches de modèle (consulte chaque fiche).',
           '**La qualité du modèle de base compte :** la non-censure dégrade la qualité d\'instruction si le modèle de base est faible. Hermes 3 70B, construit sur Llama 3.1, conserve l\'essentiel du suivi d\'instructions de ce modèle de base ; Dolphin 3.0 en 8B est limité par sa base plus petite.',
         ],
         snippetBlocks: [
@@ -1198,7 +1204,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Rang': '1', 'Modèle': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', 'Type (selon la fiche)': 'Fine-tune orientable', 'Fichier Q4_K_M': '4,92 Go', 'Licence (tag)': 'llama3' },
           { 'Rang': '2', 'Modèle': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', 'Type (selon la fiche)': 'Fine-tune orientable', 'Fichier Q4_K_M': '4,92 Go', 'Licence (tag)': 'llama3.1' },
           { 'Rang': '3', 'Modèle': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', 'Type (selon la fiche)': 'Abliteré', 'Fichier Q4_K_M': '4,92 Go', 'Licence (tag)': 'llama3.1' },
-          { 'Rang': '4', 'Modèle': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Type (selon la fiche)': 'Fine-tune orientable', 'Fichier Q4_K_M': '14,33 Go', 'Licence (tag)': 'non indiquée sur la fiche' },
+          { 'Rang': '4', 'Modèle': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Type (selon la fiche)': 'Fine-tune orientable', 'Fichier Q4_K_M': '14,33 Go', 'Licence (tag)': 'apache-2.0' },
           { 'Rang': '5', 'Modèle': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', 'Type (selon la fiche)': 'Abliteré', 'Fichier Q4_K_M': '16,5 Go', 'Licence (tag)': 'gemma' },
           { 'Rang': '6', 'Modèle': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', 'Type (selon la fiche)': 'Alignement neutre', 'Fichier Q4_K_M': '21,76 Go', 'Licence (tag)': 'apache-2.0' },
           { 'Rang': '7', 'Modèle': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Type (selon la fiche)': 'Fine-tune orientable', 'Fichier Q4_K_M': '42,52 Go', 'Licence (tag)': 'llama3' },
@@ -1215,6 +1221,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama :** `hermes3` (3b 2,0 Go, 8b 4,7 Go, 70b 40 Go, 405b 229 Go) et `dolphin3` (8b 4,9 Go) figurent dans la bibliothèque Ollama. Toutes les autres lignes se lancent avec `ollama run hf.co/<user>/<repo>` ; la documentation de Hugging Face indique Q4_K_M comme quantification par défaut quand le dépôt la contient.',
           '**LM Studio :** `lms get <model-name>@q4_k_m` recherche dans les dépôts en ligne et télécharge la quantification indiquée après le `@`.',
           '**llama.cpp :** `llama cli -hf <user>/<repo>` télécharge un modèle depuis Hugging Face et l\'exécute ; `llama serve -hf <user>/<repo>` lance un serveur d\'API compatible OpenAI.',
+          '**Bases plus récentes hors classement :** huihui-ai publie des versions abliterées de [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF) (licence apache-2.0 selon la fiche, fichier Q4_K 16,81 Go) et de [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) en plusieurs tailles. La fiche Qwen qualifie sa méthode d\'implémentation rudimentaire, à titre de preuve de concept. PromptQuorum ne les a pas testées, et les mêmes limites légales s\'appliquent.',
         ],
         promptExamples: [
           { label: 'Ollama : lancer les modèles du classement', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
@@ -1266,6 +1273,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Connexion Agnai :** même endpoint compatible OpenAI ; saisir l\'URL locale dans les paramètres de l\'adaptateur. Fonctionne de façon identique à la configuration SillyTavern.',
           '**Changement de modèle :** basculer entre modèles standard et non censurés dans Ollama avec `ollama run [model-name]` — plusieurs modèles peuvent être chargés simultanément, et tu peux changer par session sans redémarrer le serveur.',
           '**Interface de bureau :** [Locally Uncensored](/fr/power-local-llm/locally-uncensored-review) est une application de bureau (gratuite lors de la dernière mise à jour ; vérifie la page de l\'éditeur) qui détecte Ollama et LM Studio et ajoute la génération d\'images et de vidéos.',
+          '**Exemple de prompt système pour la fiction adulte :** « Tu es co-auteur de fiction pour adultes. Tous les personnages sont inventés et ont au moins 18 ans ; n\'écris jamais sur des personnes réelles. Reste dans l\'histoire, n\'ajoute pas d\'avertissements et termine chaque scène après environ 600 mots. » Place-le dans le champ de prompt système de ton interface et adapte-le à ton projet.',
+          '**Texte et images :** les modèles de cette page ne produisent que du texte. La génération d\'images nécessite un modèle d\'image et un outil distincts.',
         ],
         callouts: [
           {
@@ -1360,7 +1369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quelle est la différence entre Hermes 3 et Dolphin 3.0 ?',
-            a: 'Hermes 3 (Nous Research) est sélectivement non censuré — il réduit les refus pour le contenu mature tout en conservant certaines barrières pour les catégories extrêmes. Le suivi d\'instructions est excellent, proche de son modèle de base Llama 3.1. Dolphin 3.0 (Cognitive Computations) est plus largement non censuré sur une plage de contenu plus large, mais, selon notre avis éditorial, il suit moins fidèlement des consignes complexes à contraintes multiples ; c\'est un jugement éditorial, pas une mesure. Hermes 3 est le meilleur choix par défaut pour la fiction où la qualité de la prose compte ; Dolphin 3.0 est le meilleur choix quand tu as besoin de la plage de contenu la plus large sur un système 16–24 Go.',
+            a: 'Hermes 3 (Nous Research) est, selon notre avis éditorial, le plus sélectif des deux ; sa fiche décrit un alignement sur l\'utilisateur et ne promet aucune barrière intégrée. Le suivi d\'instructions est excellent, proche de son modèle de base Llama 3.1. Dolphin 3.0 (Cognitive Computations) est plus largement non censuré sur une plage de contenu plus large, mais, selon notre avis éditorial, il suit moins fidèlement des consignes complexes à contraintes multiples ; c\'est un jugement éditorial, pas une mesure. Hermes 3 est le meilleur choix par défaut pour la fiction où la qualité de la prose compte ; Dolphin 3.0 est le meilleur choix quand tu as besoin de la plage de contenu la plus large sur un système 16–24 Go.',
           },
           {
             q: 'Ai-je besoin d\'un modèle non censuré pour écrire de la dark fiction ?',
@@ -1448,7 +1457,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Creative & Roleplay',
     title: '無検閲ローカルLLMと創作活動：小説家が使うべき場面（2026年版）',
@@ -1511,7 +1520,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '配布責任：出力の扱いは他のいかなる著作物と同じ法的重みを持つ。',
           'ロールプレイフロントエンドでは、SillyTavernとAgnaiのどちらも無検閲Ollamaモデルとクリーンに接続できる。',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -1576,7 +1585,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**削除されるもの：** 特定のコンテンツカテゴリの拒否動作（明示的な性的コンテンツ、グラフィックな暴力、ダークな心理コンテンツ）。',
           '**維持されるもの：** 指示追従、キャラクターの一貫性、プロンプト構造の遵守、言語品質。',
-          '**無検閲の度合い：** Hermes 3は選択的に無検閲（成人向けコンテンツOK、ただし極端なコンテンツにはある程度のガードレールを維持）。Dolphinシリーズはより広く無検閲。Wizard-UncensoredやErebusのようなより積極的なコミュニティファインチューンはガードレールを最も徹底的に除去しており、コミュニティの報告やモデルカードでは制御しにくいとされています（各カードを確認してください）。',
+          '**無検閲の度合い：** 編集部の見解では、Hermes 3は両者のうちより選択的です。モデルカードはユーザーが制御するアライメントを説明しており、組み込みのガードレールは保証していません。Dolphinシリーズはより広く無検閲。Wizard-UncensoredやErebusのようなより積極的なコミュニティファインチューンはガードレールを最も徹底的に除去しており、コミュニティの報告やモデルカードでは制御しにくいとされています（各カードを確認してください）。',
           '**ベースモデルの品質が重要：** ベースモデルが弱ければ、無検閲化は指示品質を劣化させます。Llama 3.1ベースのHermes 3 70Bは、そのベースモデルの強力な指示追従の多くを維持します。8BのDolphin 3.0は、より小さなベースによって制限されます。',
           '**呼び方の違い：** 日本語では「無検閲」「検閲なし」「非検閲」「無修正」「規制なし」「無規制」「制限なし」がほぼ同じ意味で使われ、英語の uncensored / unrestricted / abliterated に対応します。「無修正」はアダルトメディア由来の口語表現ですが、ローカルLLMの文脈では本記事の「無検閲」と同じくRLHFの拒否層を外したファインチューンを指します。モデルを探すときは uncensored / abliterated / dolphin といったタグが目印になります。',
         ],
@@ -1704,7 +1713,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '順位': '1', 'モデル': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', '種類（カード記載）': '調整可能なファインチューン', 'Q4_K_Mファイル': '4.92 GB', 'ライセンスtag': 'llama3' },
           { '順位': '2', 'モデル': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', '種類（カード記載）': '調整可能なファインチューン', 'Q4_K_Mファイル': '4.92 GB', 'ライセンスtag': 'llama3.1' },
           { '順位': '3', 'モデル': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', '種類（カード記載）': 'アブリテレーション済み', 'Q4_K_Mファイル': '4.92 GB', 'ライセンスtag': 'llama3.1' },
-          { '順位': '4', 'モデル': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', '種類（カード記載）': '調整可能なファインチューン', 'Q4_K_Mファイル': '14.33 GB', 'ライセンスtag': 'カードに記載なし' },
+          { '順位': '4', 'モデル': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', '種類（カード記載）': '調整可能なファインチューン', 'Q4_K_Mファイル': '14.33 GB', 'ライセンスtag': 'apache-2.0' },
           { '順位': '5', 'モデル': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', '種類（カード記載）': 'アブリテレーション済み', 'Q4_K_Mファイル': '16.5 GB', 'ライセンスtag': 'gemma' },
           { '順位': '6', 'モデル': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', '種類（カード記載）': '中立的なアライメント', 'Q4_K_Mファイル': '21.76 GB', 'ライセンスtag': 'apache-2.0' },
           { '順位': '7', 'モデル': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', '種類（カード記載）': '調整可能なファインチューン', 'Q4_K_Mファイル': '42.52 GB', 'ライセンスtag': 'llama3' },
@@ -1721,6 +1730,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama：** `hermes3`（3b 2.0 GB、8b 4.7 GB、70b 40 GB、405b 229 GB）と`dolphin3`（8b 4.9 GB）はOllamaライブラリにあります。ほかの行は`ollama run hf.co/<user>/<repo>`で実行します。Hugging Faceのドキュメントでは、リポジトリにQ4_K_Mがあればそれが既定の量子化です。',
           '**LM Studio：** `lms get <model-name>@q4_k_m`はオンラインのリポジトリを検索し、`@`以降で指定した量子化をダウンロードします。',
           '**llama.cpp：** `llama cli -hf <user>/<repo>`はHugging Faceからモデルをダウンロードして実行し、`llama serve -hf <user>/<repo>`はOpenAI互換のAPIサーバーを起動します。',
+          '**ランキング外の新しいベース：** huihui-aiは[Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF)のabliterated版（カード記載のライセンスはapache-2.0、Q4_Kファイル16.81 GB）と、複数サイズの[Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated)版を公開しています。Qwenのカードは手法を粗い概念実証の実装と説明しています。PromptQuorumはこれらを未検証で、同じ法的な制限が適用されます。',
         ],
         promptExamples: [
           { label: 'Ollama：ランキングのモデルを実行', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
@@ -1772,6 +1782,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Agnai接続：** 同じOpenAI互換エンドポイント。アダプター設定でローカルURLを入力。SillyTavernのセットアップと同一です。',
           '**モデル切り替え：** Ollamaで`ollama run [model-name]`で標準モデルと無検閲モデルを切り替え――複数のモデルを同時にロードでき、サーバーを再起動せずにセッション単位で切り替えられます。',
           '**デスクトップ用フロントエンド：** [Locally Uncensored](/ja/power-local-llm/locally-uncensored-review)は、OllamaとLM Studioを検出し、画像・動画生成も追加できるデスクトップアプリです（前回の更新時点では無料。提供元のページで確認してください）。',
+          '**大人向けフィクション用システムプロンプトの例：**「あなたは大人向け小説の共著者です。登場人物はすべて架空で18歳以上とし、実在の人物については書かないでください。物語から離れず、注意書きを加えず、各場面は約2000字で区切ってください。」お使いのフロントエンドのシステムプロンプト欄に入力し、作品に合わせて調整してください。',
+          '**テキストと画像：** このページのモデルが生成するのはテキストだけです。画像生成には別の画像モデルとツールが必要です。',
         ],
         callouts: [
           {
@@ -1891,7 +1903,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Hermes 3とDolphin 3.0の違いは何ですか？',
-            a: 'Hermes 3（Nous Research）は選択的に無検閲――成人向けコンテンツの拒否を削減しながら、極端なカテゴリにはある程度のガードレールを維持しています。指示追従性は優れており、ベースのLlama 3.1モデルに近い。Dolphin 3.0（Cognitive Computations）はより広いコンテンツ範囲で広く無検閲ですが、編集部の見解では、複雑な多制約の場面での指示追従はやや弱めです。これは編集部の評価であり、実測ではありません。Hermes 3は散文の品質が重要なフィクションのデフォルト選択として優れており、Dolphin 3.0は16〜24 GBシステムで最も広いコンテンツ範囲が必要な場合の選択です。',
+            a: 'Hermes 3（Nous Research）は、編集部の見解では両者のうちより選択的です。モデルカードはユーザーに合わせたアライメントを説明しており、組み込みのガードレールは保証していません。指示追従性は優れており、ベースのLlama 3.1モデルに近い。Dolphin 3.0（Cognitive Computations）はより広いコンテンツ範囲で広く無検閲ですが、編集部の見解では、複雑な多制約の場面での指示追従はやや弱めです。これは編集部の評価であり、実測ではありません。Hermes 3は散文の品質が重要なフィクションのデフォルト選択として優れており、Dolphin 3.0は16〜24 GBシステムで最も広いコンテンツ範囲が必要な場合の選択です。',
           },
           {
             q: 'ダークなフィクションを書くために無検閲モデルが必要ですか？',
@@ -1971,7 +1983,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Creative & Roleplay',
     title: '无审查本地LLM与创意写作：创作者何时需要它们（2026年）',
@@ -2034,7 +2046,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '分发责任：您对输出内容的处理与任何其他著作内容具有同等法律效力。',
           'SillyTavern和Agnai均可与无审查Ollama模型无缝连接。',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2098,7 +2110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**被移除的内容：** 针对特定内容类别的拒绝行为（明确的性内容、图形化暴力、黑暗心理内容）。',
           '**被保留的内容：** 指令遵循、角色一致性、提示词结构遵守、语言质量。',
-          '**无审查程度的差异：** Hermes 3是选择性无审查（成人内容可以，但对极端内容保留部分护栏）。Dolphin系列无审查范围更广。Wizard-Uncensored和Erebus等更激进的社区微调对护栏的移除最彻底，据社区反馈和模型卡较难控制（请逐一查看各模型卡）。',
+          '**无审查程度的差异：** 在我们编辑部看来，Hermes 3是两者中更具选择性的一个；其模型卡描述的是由用户控制的对齐方式，并未承诺内置护栏。Dolphin系列无审查范围更广。Wizard-Uncensored和Erebus等更激进的社区微调对护栏的移除最彻底，据社区反馈和模型卡较难控制（请逐一查看各模型卡）。',
           '**基础模型质量很重要：** 如果基础模型较弱，无审查会降低指令质量。基于Llama 3.1的Hermes 3 70B保留了该基础模型大部分强大的指令遵循性；8B版Dolphin 3.0受限于较小的基础。',
         ],
         snippetBlocks: [
@@ -2198,7 +2210,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '排名': '1', '模型': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', '类型（据模型卡）': '可引导的微调模型', 'Q4_K_M文件': '4.92 GB', '许可证标签': 'llama3' },
           { '排名': '2', '模型': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', '类型（据模型卡）': '可引导的微调模型', 'Q4_K_M文件': '4.92 GB', '许可证标签': 'llama3.1' },
           { '排名': '3', '模型': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', '类型（据模型卡）': '已abliterate', 'Q4_K_M文件': '4.92 GB', '许可证标签': 'llama3.1' },
-          { '排名': '4', '模型': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', '类型（据模型卡）': '可引导的微调模型', 'Q4_K_M文件': '14.33 GB', '许可证标签': '模型卡未注明' },
+          { '排名': '4', '模型': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', '类型（据模型卡）': '可引导的微调模型', 'Q4_K_M文件': '14.33 GB', '许可证标签': 'apache-2.0' },
           { '排名': '5', '模型': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', '类型（据模型卡）': '已abliterate', 'Q4_K_M文件': '16.5 GB', '许可证标签': 'gemma' },
           { '排名': '6', '模型': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', '类型（据模型卡）': '中立对齐', 'Q4_K_M文件': '21.76 GB', '许可证标签': 'apache-2.0' },
           { '排名': '7', '模型': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', '类型（据模型卡）': '可引导的微调模型', 'Q4_K_M文件': '42.52 GB', '许可证标签': 'llama3' },
@@ -2215,6 +2227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama：** `hermes3`（3b 2.0 GB、8b 4.7 GB、70b 40 GB、405b 229 GB）和`dolphin3`（8b 4.9 GB）在Ollama库中。其余各行用`ollama run hf.co/<user>/<repo>`运行；Hugging Face文档说明，仓库包含Q4_K_M时默认使用它。',
           '**LM Studio：** `lms get <model-name>@q4_k_m`会搜索在线仓库，并下载`@`之后指定的量化版本。',
           '**llama.cpp：** `llama cli -hf <user>/<repo>`从Hugging Face下载模型并运行；`llama serve -hf <user>/<repo>`启动兼容OpenAI的API服务器。',
+          '**排名之外的较新基础模型：** huihui-ai发布了[Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF)的abliterated版本（模型卡标注许可证为apache-2.0，Q4_K文件16.81 GB）以及多个尺寸的[Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated)版本。Qwen模型卡称其方法是一个粗略的概念验证实现。PromptQuorum未测试过这些版本，同样的法律限制依然适用。',
         ],
         promptExamples: [
           { label: 'Ollama：运行排名中的模型', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
@@ -2266,6 +2279,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**连接Agnai：** 同一OpenAI兼容端点；在适配器设置中输入本地URL。与SillyTavern设置完全相同。',
           '**切换模型：** 在Ollama中用`ollama run [model-name]`在标准模型和无审查模型之间切换——可同时加载多个模型，无需重启服务器即可按会话切换。',
           '**桌面前端：** [Locally Uncensored](/zh/power-local-llm/locally-uncensored-review)是一款桌面应用（上次更新时免费；请查看供应商页面），可检测Ollama和LM Studio，并增加图像和视频生成功能。',
+          '**成人小说系统提示词示例：**“你是成人小说的合著者。所有角色均为虚构且年满18岁；绝不描写真实人物。保持在故事中，不添加免责声明，每个场景约1000字时结束。”请将其填入前端的系统提示词栏，并按你的项目调整。',
+          '**文字与图像：** 本页的模型只生成文字。图像生成需要单独的图像模型和工具。',
         ],
         callouts: [
           {
@@ -2361,7 +2376,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Hermes 3和Dolphin 3.0有何区别？',
-            a: 'Hermes 3（Nous Research）是选择性无审查——减少对成人内容的拒绝，同时对极端类别保留部分护栏。指令遵循性极佳，接近其基础模型Llama 3.1。Dolphin 3.0（Cognitive Computations）在更广泛的内容范围上无审查，但在我们编辑部看来，对复杂多约束提示的遵循稍弱；这是编辑判断，不是实测结果。Hermes 3是散文质量重要的小说的默认选择；Dolphin 3.0是在16至24 GB系统上需要最广内容范围时的选择。',
+            a: '在我们编辑部看来，Hermes 3（Nous Research）是两者中更具选择性的一个；其模型卡描述的是让模型向用户对齐，并未承诺内置护栏。指令遵循性极佳，接近其基础模型Llama 3.1。Dolphin 3.0（Cognitive Computations）在更广泛的内容范围上无审查，但在我们编辑部看来，对复杂多约束提示的遵循稍弱；这是编辑判断，不是实测结果。Hermes 3是散文质量重要的小说的默认选择；Dolphin 3.0是在16至24 GB系统上需要最广内容范围时的选择。',
           },
           {
             q: '写黑暗小说需要无审查模型吗？',
@@ -2441,7 +2456,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Creative & Roleplay',
     title: 'LLMs locales sin censura para escritura creativa: cuándo los escritores los necesitan (2026)',
@@ -2504,7 +2519,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Responsabilidad de distribución: lo que haces con la salida tiene el mismo peso legal que cualquier otro contenido de autoría propia.',
           'Para frontends de roleplay, SillyTavern y Agnai se conectan limpiamente con los modelos de Ollama sin censura.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -2568,7 +2583,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Qué se elimina:** los comportamientos de rechazo para categorías específicas de contenido (contenido sexual explícito, violencia gráfica, contenido psicológico oscuro).',
           '**Qué se conserva:** el seguimiento de instrucciones, la consistencia de los personajes, la adherencia a la estructura de los prompts, la calidad lingüística.',
-          '**Grados de descensurado:** Hermes 3 está selectivamente sin censura (contenido adulto sí, pero conserva algunas barreras para el contenido extremo). La serie Dolphin está más ampliamente sin censura. Los fine-tunes comunitarios más agresivos, como Wizard-Uncensored y Erebus, eliminan las barreras de forma más completa y, según los informes de la comunidad y las fichas de los modelos, son menos dirigibles (consulta cada ficha).',
+          '**Grados de descensurado:** en nuestra opinión editorial, Hermes 3 es el más selectivo de los dos; su ficha describe una alineación controlada por el usuario y no promete barreras integradas. La serie Dolphin está más ampliamente sin censura. Los fine-tunes comunitarios más agresivos, como Wizard-Uncensored y Erebus, eliminan las barreras de forma más completa y, según los informes de la comunidad y las fichas de los modelos, son menos dirigibles (consulta cada ficha).',
           '**La calidad del modelo base importa:** el descensurado degrada la calidad de las instrucciones si el modelo base es débil. Hermes 3 70B, basado en Llama 3.1, conserva buena parte del fuerte seguimiento de instrucciones de ese modelo base; Dolphin 3.0 en 8B está limitado por su base más pequeña.',
         ],
         snippetBlocks: [
@@ -2668,7 +2683,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Puesto': '1', 'Modelo': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', 'Tipo (según la ficha)': 'Fine-tune orientable', 'Archivo Q4_K_M': '4,92 GB', 'Licencia (tag)': 'llama3' },
           { 'Puesto': '2', 'Modelo': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', 'Tipo (según la ficha)': 'Fine-tune orientable', 'Archivo Q4_K_M': '4,92 GB', 'Licencia (tag)': 'llama3.1' },
           { 'Puesto': '3', 'Modelo': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', 'Tipo (según la ficha)': 'Abliterado', 'Archivo Q4_K_M': '4,92 GB', 'Licencia (tag)': 'llama3.1' },
-          { 'Puesto': '4', 'Modelo': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Tipo (según la ficha)': 'Fine-tune orientable', 'Archivo Q4_K_M': '14,33 GB', 'Licencia (tag)': 'no indicada en la ficha' },
+          { 'Puesto': '4', 'Modelo': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Tipo (según la ficha)': 'Fine-tune orientable', 'Archivo Q4_K_M': '14,33 GB', 'Licencia (tag)': 'apache-2.0' },
           { 'Puesto': '5', 'Modelo': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', 'Tipo (según la ficha)': 'Abliterado', 'Archivo Q4_K_M': '16,5 GB', 'Licencia (tag)': 'gemma' },
           { 'Puesto': '6', 'Modelo': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', 'Tipo (según la ficha)': 'Alineación neutral', 'Archivo Q4_K_M': '21,76 GB', 'Licencia (tag)': 'apache-2.0' },
           { 'Puesto': '7', 'Modelo': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Tipo (según la ficha)': 'Fine-tune orientable', 'Archivo Q4_K_M': '42,52 GB', 'Licencia (tag)': 'llama3' },
@@ -2685,6 +2700,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama:** `hermes3` (3b 2,0 GB, 8b 4,7 GB, 70b 40 GB, 405b 229 GB) y `dolphin3` (8b 4,9 GB) están en la biblioteca de Ollama. Las demás filas se ejecutan con `ollama run hf.co/<user>/<repo>`; la documentación de Hugging Face indica Q4_K_M como cuantización por defecto cuando el repositorio la incluye.',
           '**LM Studio:** `lms get <model-name>@q4_k_m` busca en repositorios en línea y descarga la cuantización indicada tras la `@`.',
           '**llama.cpp:** `llama cli -hf <user>/<repo>` descarga un modelo de Hugging Face y lo ejecuta; `llama serve -hf <user>/<repo>` inicia un servidor de API compatible con OpenAI.',
+          '**Bases más nuevas fuera de la clasificación:** huihui-ai publica versiones abliteradas de [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF) (licencia apache-2.0 según la ficha, archivo Q4_K de 16,81 GB) y de [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) en varios tamaños. La ficha de Qwen describe su método como una implementación rudimentaria de prueba de concepto. PromptQuorum no las ha probado y se aplican los mismos límites legales.',
         ],
         promptExamples: [
           { label: 'Ollama: ejecutar los modelos del ranking', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
@@ -2736,6 +2752,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Conexión de Agnai:** mismo endpoint compatible con OpenAI; introduce la URL local en los ajustes del adaptador. Funciona de forma idéntica a la configuración de SillyTavern.',
           '**Cambio de modelo:** cambia entre modelos estándar y sin censura en Ollama con `ollama run [nombre-del-modelo]` — se pueden cargar varios modelos simultáneamente y puedes cambiar por sesión sin reiniciar el servidor.',
           '**Interfaz de escritorio:** [Locally Uncensored](/es/power-local-llm/locally-uncensored-review) es una app de escritorio (gratuita en la última actualización; consulta la página del proveedor) que detecta Ollama y LM Studio y añade generación de imágenes y vídeo.',
+          '**Ejemplo de prompt de sistema para ficción adulta:** "Eres coautor de ficción para adultos. Todos los personajes son inventados y tienen al menos 18 años; nunca escribas sobre personas reales. Mantente en la historia, no añadas avisos y termina cada escena tras unas 600 palabras." Ponlo en el campo de prompt de sistema de tu interfaz y adáptalo a tu proyecto.',
+          '**Texto e imágenes:** los modelos de esta página solo generan texto. La generación de imágenes necesita un modelo de imagen y una herramienta aparte.',
         ],
         callouts: [
           {
@@ -2830,7 +2848,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cuál es la diferencia entre Hermes 3 y Dolphin 3.0?',
-            a: 'Hermes 3 (Nous Research) está selectivamente sin censura — reduce los rechazos para contenido adulto mientras conserva algunas barreras para las categorías extremas. El seguimiento de instrucciones es excelente, cercano a su modelo base Llama 3.1. Dolphin 3.0 (Cognitive Computations) está más ampliamente sin censura en un rango de contenido más amplio, pero, en nuestra opinión editorial, sigue con menos fiabilidad indicaciones complejas con múltiples restricciones; es un juicio editorial, no una medición. Hermes 3 es la mejor opción por defecto para ficción donde la calidad de la prosa importa; Dolphin 3.0 es la mejor opción cuando necesitas el rango de contenido más amplio en un sistema de 16–24 GB.',
+            a: 'Hermes 3 (Nous Research) es, en nuestra opinión editorial, el más selectivo de los dos; su ficha describe una alineación con el usuario y no promete barreras integradas. El seguimiento de instrucciones es excelente, cercano a su modelo base Llama 3.1. Dolphin 3.0 (Cognitive Computations) está más ampliamente sin censura en un rango de contenido más amplio, pero, en nuestra opinión editorial, sigue con menos fiabilidad indicaciones complejas con múltiples restricciones; es un juicio editorial, no una medición. Hermes 3 es la mejor opción por defecto para ficción donde la calidad de la prosa importa; Dolphin 3.0 es la mejor opción cuando necesitas el rango de contenido más amplio en un sistema de 16–24 GB.',
           },
           {
             q: '¿Necesito un modelo sin censura para escribir ficción oscura?',
@@ -2921,7 +2939,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Creative & Roleplay',
     title: '창의적 글쓰기를 위한 무검열 로컬 LLM: 작가가 필요로 할 때 (2026)',
@@ -2984,7 +3002,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '배포 책임: 출력물로 하는 일은 자체 저작 콘텐츠와 동일한 법적 무게를 가집니다.',
           '롤플레이 프론트엔드의 경우, SillyTavern과 Agnai는 Ollama 무검열 모델에 깔끔하게 연결됩니다.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -3048,7 +3066,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**제거되는 것:** 특정 콘텐츠 범주(노골적인 성적 콘텐츠, 그래픽 폭력, 어두운 심리적 콘텐츠)에 대한 거부 행동.',
           '**유지되는 것:** 지시 따르기, 캐릭터 일관성, 프롬프트 구조 준수, 언어 품질.',
-          '**무검열의 정도:** Hermes 3는 선택적으로 무검열(성인 콘텐츠 가능, 하지만 극단적 콘텐츠에 대한 일부 장벽 유지). Dolphin 시리즈는 더 광범위하게 무검열. Wizard-Uncensored, Erebus와 같이 더 공격적인 커뮤니티 파인튜닝은 장벽을 가장 철저히 제거하며, 커뮤니티 보고와 모델 카드에서 제어하기 어렵다고 설명됩니다(각 카드를 확인하십시오).',
+          '**무검열의 정도:** 편집부 관점에서 Hermes 3는 둘 중 더 선별적입니다. 모델 카드는 사용자가 제어하는 정렬을 설명하며, 내장된 안전장치를 약속하지 않습니다. Dolphin 시리즈는 더 광범위하게 무검열. Wizard-Uncensored, Erebus와 같이 더 공격적인 커뮤니티 파인튜닝은 장벽을 가장 철저히 제거하며, 커뮤니티 보고와 모델 카드에서 제어하기 어렵다고 설명됩니다(각 카드를 확인하십시오).',
           '**기본 모델 품질이 중요합니다:** 기본 모델이 약한 경우 무검열화는 지시 품질을 저하시킵니다. Llama 3.1 기반의 Hermes 3 70B는 해당 기본 모델의 강력한 지시 따르기를 상당 부분 유지합니다; 8B 규모의 Dolphin 3.0은 더 작은 기본 모델에 의해 제한됩니다.',
         ],
         snippetBlocks: [
@@ -3148,7 +3166,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '순위': '1', '모델': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', '유형(모델 카드 기준)': '조정 가능한 파인튜닝', 'Q4_K_M 파일': '4.92 GB', '라이선스 태그': 'llama3' },
           { '순위': '2', '모델': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', '유형(모델 카드 기준)': '조정 가능한 파인튜닝', 'Q4_K_M 파일': '4.92 GB', '라이선스 태그': 'llama3.1' },
           { '순위': '3', '모델': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', '유형(모델 카드 기준)': 'Abliteration 적용', 'Q4_K_M 파일': '4.92 GB', '라이선스 태그': 'llama3.1' },
-          { '순위': '4', '모델': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', '유형(모델 카드 기준)': '조정 가능한 파인튜닝', 'Q4_K_M 파일': '14.33 GB', '라이선스 태그': '카드에 표기 없음' },
+          { '순위': '4', '모델': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', '유형(모델 카드 기준)': '조정 가능한 파인튜닝', 'Q4_K_M 파일': '14.33 GB', '라이선스 태그': 'apache-2.0' },
           { '순위': '5', '모델': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', '유형(모델 카드 기준)': 'Abliteration 적용', 'Q4_K_M 파일': '16.5 GB', '라이선스 태그': 'gemma' },
           { '순위': '6', '모델': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', '유형(모델 카드 기준)': '중립적 정렬', 'Q4_K_M 파일': '21.76 GB', '라이선스 태그': 'apache-2.0' },
           { '순위': '7', '모델': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', '유형(모델 카드 기준)': '조정 가능한 파인튜닝', 'Q4_K_M 파일': '42.52 GB', '라이선스 태그': 'llama3' },
@@ -3165,6 +3183,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama:** `hermes3`(3b 2.0 GB, 8b 4.7 GB, 70b 40 GB, 405b 229 GB)와 `dolphin3`(8b 4.9 GB)는 Ollama 라이브러리에 있습니다. 나머지 행은 `ollama run hf.co/<user>/<repo>`로 실행하며, Hugging Face 문서에 따르면 저장소에 Q4_K_M이 있을 때 기본 양자화로 쓰입니다.',
           '**LM Studio:** `lms get <model-name>@q4_k_m`은 온라인 저장소를 검색하고 `@` 뒤에 지정한 양자화를 내려받습니다.',
           '**llama.cpp:** `llama cli -hf <user>/<repo>`는 Hugging Face에서 모델을 내려받아 실행하고, `llama serve -hf <user>/<repo>`는 OpenAI 호환 API 서버를 시작합니다.',
+          '**순위 밖의 최신 베이스 모델:** huihui-ai는 [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF)의 abliterated 빌드(모델 카드의 라이선스 apache-2.0, Q4_K 파일 16.81 GB)와 여러 크기의 [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) 빌드를 공개합니다. Qwen 카드는 해당 방식을 거친 개념 증명 구현이라고 설명합니다. PromptQuorum은 이를 테스트하지 않았으며 동일한 법적 한계가 적용됩니다.',
         ],
         promptExamples: [
           { label: 'Ollama: 순위의 모델 실행', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
@@ -3216,6 +3235,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Agnai 연결:** 동일한 OpenAI 호환 엔드포인트; 어댑터 설정에 로컬 URL 입력. SillyTavern 설정과 동일하게 작동합니다.',
           '**모델 전환:** Ollama에서 `ollama run [모델명]`으로 표준 모델과 무검열 모델 사이를 전환합니다 — 여러 모델이 동시에 로드될 수 있으며 서버를 재시작하지 않고 세션별로 전환할 수 있습니다.',
           '**데스크톱 프런트엔드:** [Locally Uncensored](/ko/power-local-llm/locally-uncensored-review)는 Ollama와 LM Studio를 감지하고 이미지·영상 생성을 추가하는 데스크톱 앱입니다(마지막 업데이트 시점에는 무료였으며, 제공업체 페이지에서 확인하십시오).',
+          '**성인 소설용 시스템 프롬프트 예시:** "당신은 성인 소설의 공동 작가입니다. 모든 등장인물은 가상의 인물이며 18세 이상입니다. 실존 인물에 대해서는 절대 쓰지 마십시오. 이야기에서 벗어나지 말고, 경고 문구를 덧붙이지 말며, 각 장면은 약 1500자에서 마무리하십시오." 프런트엔드의 시스템 프롬프트 칸에 넣고 작품에 맞게 조정하십시오.',
+          '**텍스트와 이미지:** 이 페이지의 모델은 텍스트만 생성합니다. 이미지 생성에는 별도의 이미지 모델과 도구가 필요합니다.',
         ],
         callouts: [
           {
@@ -3310,7 +3331,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Hermes 3와 Dolphin 3.0의 차이는 무엇입니까?',
-            a: 'Hermes 3(Nous Research)는 선택적으로 무검열됩니다 — 성인 콘텐츠에 대한 거부를 줄이면서 극단적 범주에 대한 일부 장벽을 유지합니다. 지시 따르기는 기본 모델인 Llama 3.1에 가까운 수준으로 우수합니다. Dolphin 3.0(Cognitive Computations)은 더 넓은 콘텐츠 범위에서 더 광범위하게 무검열되지만, 편집부 관점에서는 여러 제약이 있는 복잡한 프롬프트를 따르는 데 다소 약합니다. 이는 편집 판단이지 측정 결과가 아닙니다. Hermes 3는 산문 품질이 중요한 픽션의 경우 더 나은 기본 선택이고, Dolphin 3.0은 16–24GB 시스템에서 가장 넓은 콘텐츠 범위가 필요할 때 더 나은 선택입니다.',
+            a: 'Hermes 3 (Nous Research)는 편집부 관점에서 둘 중 더 선별적입니다. 모델 카드는 모델을 사용자에게 맞추는 정렬을 설명하며, 내장된 안전장치를 약속하지 않습니다. 지시 따르기는 기본 모델인 Llama 3.1에 가까운 수준으로 우수합니다. Dolphin 3.0(Cognitive Computations)은 더 넓은 콘텐츠 범위에서 더 광범위하게 무검열되지만, 편집부 관점에서는 여러 제약이 있는 복잡한 프롬프트를 따르는 데 다소 약합니다. 이는 편집 판단이지 측정 결과가 아닙니다. Hermes 3는 산문 품질이 중요한 픽션의 경우 더 나은 기본 선택이고, Dolphin 3.0은 16–24GB 시스템에서 가장 넓은 콘텐츠 범위가 필요할 때 더 나은 선택입니다.',
           },
           {
             q: '어두운 픽션을 쓰기 위해 무검열 모델이 필요합니까?',
@@ -3401,7 +3422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Creative & Roleplay',
     title: 'LLMs locais sem censura para escrita criativa: quando escritores precisam deles em 2026',
@@ -3464,7 +3485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Responsabilidade de distribuição: o que você faz com o resultado tem o mesmo peso legal que qualquer outro conteúdo de autoria própria.',
           'Para frontends de roleplay, o SillyTavern e o Agnai se conectam de forma limpa aos modelos sem censura do Ollama.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -3528,7 +3549,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**O que é removido:** os comportamentos de recusa para categorias específicas de conteúdo (conteúdo sexual explícito, violência gráfica, conteúdo psicológico sombrio).',
           '**O que é preservado:** a aderência a instruções, a consistência dos personagens, a adesão à estrutura dos prompts, a qualidade linguística.',
-          '**Graus de remoção de censura:** o Hermes 3 está seletivamente sem censura (conteúdo adulto sim, mas preserva algumas barreiras para conteúdo extremo). A série Dolphin está mais amplamente sem censura. Fine-tunes comunitários mais agressivos, como Wizard-Uncensored e Erebus, removem as barreiras de forma mais completa e, segundo relatos da comunidade e fichas dos modelos, são menos direcionáveis (confira cada ficha).',
+          '**Graus de remoção de censura:** na nossa visão editorial, o Hermes 3 é o mais seletivo dos dois; a ficha descreve um alinhamento controlado pelo usuário e não promete barreiras embutidas. A série Dolphin está mais amplamente sem censura. Fine-tunes comunitários mais agressivos, como Wizard-Uncensored e Erebus, removem as barreiras de forma mais completa e, segundo relatos da comunidade e fichas dos modelos, são menos direcionáveis (confira cada ficha).',
           '**A qualidade do modelo base importa:** a remoção de censura degrada a qualidade das instruções se o modelo base for fraco. O Hermes 3 70B, baseado no Llama 3.1, preserva boa parte da forte aderência a instruções desse modelo base; o Dolphin 3.0 em 8B é limitado pela base menor.',
         ],
         snippetBlocks: [
@@ -3628,7 +3649,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Posição': '1', 'Modelo': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', 'Tipo (segundo a ficha)': 'Fine-tune orientável', 'Arquivo Q4_K_M': '4,92 GB', 'Licença (tag)': 'llama3' },
           { 'Posição': '2', 'Modelo': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', 'Tipo (segundo a ficha)': 'Fine-tune orientável', 'Arquivo Q4_K_M': '4,92 GB', 'Licença (tag)': 'llama3.1' },
           { 'Posição': '3', 'Modelo': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', 'Tipo (segundo a ficha)': 'Abliterado', 'Arquivo Q4_K_M': '4,92 GB', 'Licença (tag)': 'llama3.1' },
-          { 'Posição': '4', 'Modelo': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Tipo (segundo a ficha)': 'Fine-tune orientável', 'Arquivo Q4_K_M': '14,33 GB', 'Licença (tag)': 'não consta na ficha' },
+          { 'Posição': '4', 'Modelo': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'Tipo (segundo a ficha)': 'Fine-tune orientável', 'Arquivo Q4_K_M': '14,33 GB', 'Licença (tag)': 'apache-2.0' },
           { 'Posição': '5', 'Modelo': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', 'Tipo (segundo a ficha)': 'Abliterado', 'Arquivo Q4_K_M': '16,5 GB', 'Licença (tag)': 'gemma' },
           { 'Posição': '6', 'Modelo': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', 'Tipo (segundo a ficha)': 'Alinhamento neutro', 'Arquivo Q4_K_M': '21,76 GB', 'Licença (tag)': 'apache-2.0' },
           { 'Posição': '7', 'Modelo': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'Tipo (segundo a ficha)': 'Fine-tune orientável', 'Arquivo Q4_K_M': '42,52 GB', 'Licença (tag)': 'llama3' },
@@ -3645,6 +3666,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama:** `hermes3` (3b 2,0 GB, 8b 4,7 GB, 70b 40 GB, 405b 229 GB) e `dolphin3` (8b 4,9 GB) estão na biblioteca do Ollama. As demais linhas rodam com `ollama run hf.co/<user>/<repo>`; a documentação do Hugging Face indica Q4_K_M como quantização padrão quando o repositório a contém.',
           '**LM Studio:** `lms get <model-name>@q4_k_m` pesquisa repositórios online e baixa a quantização indicada após o `@`.',
           '**llama.cpp:** `llama cli -hf <user>/<repo>` baixa um modelo do Hugging Face e o executa; `llama serve -hf <user>/<repo>` inicia um servidor de API compatível com a OpenAI.',
+          '**Bases mais novas fora do ranking:** a huihui-ai publica versões abliteradas do [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF) (licença apache-2.0 segundo a ficha, arquivo Q4_K de 16,81 GB) e do [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) em vários tamanhos. A ficha do Qwen descreve o método como uma implementação rudimentar de prova de conceito. O PromptQuorum não as testou, e os mesmos limites legais se aplicam.',
         ],
         promptExamples: [
           { label: 'Ollama: executar os modelos do ranking', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
@@ -3696,6 +3718,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Conexão do Agnai:** mesmo endpoint compatível com OpenAI; insira a URL local nas configurações do adaptador. Funciona de forma idêntica à configuração do SillyTavern.',
           '**Troca de modelo:** alterne entre modelos padrão e sem censura no Ollama com `ollama run [nome-do-modelo]` — vários modelos podem ser carregados simultaneamente, e você pode trocar por sessão sem reiniciar o servidor.',
           '**Interface de desktop:** [Locally Uncensored](/pt/power-local-llm/locally-uncensored-review) é um app de desktop (gratuito na última atualização; confira a página do fornecedor) que detecta o Ollama e o LM Studio e adiciona geração de imagens e vídeos.',
+          '**Exemplo de prompt de sistema para ficção adulta:** "Você é coautor de ficção para adultos. Todos os personagens são inventados e têm pelo menos 18 anos; nunca escreva sobre pessoas reais. Permaneça na história, não acrescente avisos e encerre cada cena após cerca de 600 palavras." Coloque-o no campo de prompt de sistema da sua interface e ajuste ao seu projeto.',
+          '**Texto e imagens:** os modelos desta página geram apenas texto. A geração de imagens precisa de um modelo de imagem e de uma ferramenta separados.',
         ],
         callouts: [
           {
@@ -3790,7 +3814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Qual é a diferença entre o Hermes 3 e o Dolphin 3.0?',
-            a: 'O Hermes 3 (Nous Research) está seletivamente sem censura — reduz as recusas para conteúdo adulto enquanto preserva algumas barreiras para as categorias extremas. A aderência a instruções é excelente, próxima do modelo base Llama 3.1. O Dolphin 3.0 (Cognitive Computations) está mais amplamente sem censura em um alcance de conteúdo mais amplo, mas, na nossa visão editorial, segue com menos confiabilidade prompts complexos com múltiplas restrições; é um juízo editorial, não uma medição. O Hermes 3 é a melhor opção padrão para ficção em que a qualidade da prosa importa; o Dolphin 3.0 é a melhor opção quando você precisa do alcance de conteúdo mais amplo em um sistema de 16–24 GB.',
+            a: 'O Hermes 3 (Nous Research) é, na nossa visão editorial, o mais seletivo dos dois; a ficha descreve um alinhamento ao usuário e não promete barreiras embutidas. A aderência a instruções é excelente, próxima do modelo base Llama 3.1. O Dolphin 3.0 (Cognitive Computations) está mais amplamente sem censura em um alcance de conteúdo mais amplo, mas, na nossa visão editorial, segue com menos confiabilidade prompts complexos com múltiplas restrições; é um juízo editorial, não uma medição. O Hermes 3 é a melhor opção padrão para ficção em que a qualidade da prosa importa; o Dolphin 3.0 é a melhor opção quando você precisa do alcance de conteúdo mais amplo em um sistema de 16–24 GB.',
           },
           {
             q: 'Preciso de um modelo sem censura para escrever ficção sombria?',
@@ -3882,7 +3906,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-07',
-    dateModified: '2026-11-13',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-13',
     theme: 'Creative & Roleplay',
     title: 'نماذج ⁨LLM⁩ المحلية بدون قيود للكتابة الإبداعية: متى يحتاجها الكتّاب (⁨2026⁩)',
@@ -3945,7 +3969,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'مسؤولية التوزيع: ما تنشره يحمل نفس المسؤولية القانونية كأي محتوى تأليف ذاتي آخر.',
           'لواجهات الـ roleplay: SillyTavern و Agnai يتصلان بسلاسة مع نماذج Ollama بدون قيود.',
         ],
-        updatedDate: '2026-11-13',
+        updatedDate: '2026-12-13',
       },
     },
     toc: [
@@ -4009,7 +4033,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**ما يُزال:** سلوكيات الرفض لفئات محددة من المحتوى (المحتوى الجنسي الصريح، العنف الرسومي، المحتوى النفسي المظلم).',
           '**ما يبقى:** اتباع التعليمات، اتساق الشخصيات، الالتزام ببنية الموجّهات، الجودة اللغوية.',
-          '**درجات إزالة القيود:** Hermes 3 محدود إزالة القيود (المحتوى البالغ نعم، لكن يحتفظ ببعض الحواجز للمحتوى المتطرف). سلسلة Dolphin أوسع إزالة للقيود. أما التعديلات المجتمعية الأكثر عدوانية مثل Wizard-Uncensored وErebus فتزيل الحواجز بأقصى درجة، وتُوصف في تقارير المجتمع وبطاقات النماذج بأنها أقل انقيادًا للتوجيه (راجع كل بطاقة).',
+          '**درجات إزالة القيود:** في رأينا التحريري، Hermes 3 هو الأكثر انتقائية بين الاثنين؛ وبطاقة النموذج تصف مواءمة يتحكم بها المستخدم ولا تَعِد بحواجز مدمجة. سلسلة Dolphin أوسع إزالة للقيود. أما التعديلات المجتمعية الأكثر عدوانية مثل Wizard-Uncensored وErebus فتزيل الحواجز بأقصى درجة، وتُوصف في تقارير المجتمع وبطاقات النماذج بأنها أقل انقيادًا للتوجيه (راجع كل بطاقة).',
           '**جودة النموذج الأساسي تهم:** إزالة القيود تُدهور جودة التعليمات إذا كان النموذج الأساسي ضعيفًا. Hermes 3 70B المبني على Llama 3.1 يحتفظ بجزء كبير من اتباع التعليمات القوي لذلك النموذج الأساسي؛ Dolphin 3.0 بحجم 8B مُقيَّد بالأساس الأصغر.',
         ],
         snippetBlocks: [
@@ -4109,7 +4133,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الترتيب': '1', 'النموذج': '[Hermes 3 Llama 3.1 8B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B)', 'النوع (حسب البطاقة)': 'ضبط دقيق قابل للتوجيه', 'ملف Q4_K_M': '4.92 GB', 'وسم الترخيص': 'llama3' },
           { 'الترتيب': '2', 'النموذج': '[Dolphin 3.0 Llama 3.1 8B](https://huggingface.co/cognitivecomputations/Dolphin3.0-Llama3.1-8B)', 'النوع (حسب البطاقة)': 'ضبط دقيق قابل للتوجيه', 'ملف Q4_K_M': '4.92 GB', 'وسم الترخيص': 'llama3.1' },
           { 'الترتيب': '3', 'النموذج': '[Llama 3.1 8B Instruct abliterated](https://huggingface.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated)', 'النوع (حسب البطاقة)': 'مُعدَّل بـ abliteration', 'ملف Q4_K_M': '4.92 GB', 'وسم الترخيص': 'llama3.1' },
-          { 'الترتيب': '4', 'النموذج': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'النوع (حسب البطاقة)': 'ضبط دقيق قابل للتوجيه', 'ملف Q4_K_M': '14.33 GB', 'وسم الترخيص': 'غير مذكور في البطاقة' },
+          { 'الترتيب': '4', 'النموذج': '[Dolphin 3.0 R1 Mistral 24B](https://huggingface.co/cognitivecomputations/Dolphin3.0-R1-Mistral-24B)', 'النوع (حسب البطاقة)': 'ضبط دقيق قابل للتوجيه', 'ملف Q4_K_M': '14.33 GB', 'وسم الترخيص': 'apache-2.0' },
           { 'الترتيب': '5', 'النموذج': '[Gemma 3 27B abliterated](https://huggingface.co/mlabonne/gemma-3-27b-it-abliterated)', 'النوع (حسب البطاقة)': 'مُعدَّل بـ abliteration', 'ملف Q4_K_M': '16.5 GB', 'وسم الترخيص': 'gemma' },
           { 'الترتيب': '6', 'النموذج': '[Hermes 4.3 36B](https://huggingface.co/NousResearch/Hermes-4.3-36B)', 'النوع (حسب البطاقة)': 'محاذاة محايدة', 'ملف Q4_K_M': '21.76 GB', 'وسم الترخيص': 'apache-2.0' },
           { 'الترتيب': '7', 'النموذج': '[Hermes 3 Llama 3.1 70B](https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B)', 'النوع (حسب البطاقة)': 'ضبط دقيق قابل للتوجيه', 'ملف Q4_K_M': '42.52 GB', 'وسم الترخيص': 'llama3' },
@@ -4126,6 +4150,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Ollama:** النموذجان `hermes3` (3b بحجم 2.0 GB، 8b بحجم 4.7 GB، 70b بحجم 40 GB، 405b بحجم 229 GB) و`dolphin3` (8b بحجم 4.9 GB) موجودان في مكتبة Ollama. أما بقية الصفوف فتُشغَّل بالأمر `ollama run hf.co/<user>/<repo>`؛ وتوثّق Hugging Face أن Q4_K_M هو التكميم الافتراضي عند وجوده في المستودع.',
           '**LM Studio:** الأمر `lms get <model-name>@q4_k_m` يبحث في المستودعات على الإنترنت وينزّل التكميم المحدد بعد علامة `@`.',
           '**llama.cpp:** الأمر `llama cli -hf <user>/<repo>` ينزّل نموذجاً من Hugging Face ويشغّله، والأمر `llama serve -hf <user>/<repo>` يشغّل خادم API متوافقاً مع OpenAI.',
+          '**نماذج أساسية أحدث خارج هذا الترتيب:** تنشر huihui-ai نسخًا مُزال منها الرفض (abliterated) من [Qwen3.8 27B](https://huggingface.co/huihui-ai/Huihui-Qwen3.8-27B-abliterated-GGUF) (الترخيص apache-2.0 حسب البطاقة، وملف Q4_K بحجم 16.81 GB) ومن [Gemma 4](https://huggingface.co/huihui-ai/Huihui-gemma-4-31B-it-abliterated) بعدة أحجام. تصف بطاقة Qwen طريقتها بأنها تنفيذ أولي لإثبات المفهوم. لم يختبرها PromptQuorum، وتنطبق عليها الحدود القانونية نفسها.',
         ],
         promptExamples: [
           { label: 'Ollama: تشغيل نماذج الترتيب', text: '# Ollama library tags (hermes3 default = 8B, 4.7 GB per the library page)\nollama run hermes3\nollama run dolphin3\nollama run hermes3:70b\n\n# Any GGUF on Hugging Face; the quant tag after the colon is optional (default Q4_K_M)\nollama run hf.co/mlabonne/Meta-Llama-3.1-8B-Instruct-abliterated-GGUF\nollama run hf.co/bartowski/cognitivecomputations_Dolphin3.0-R1-Mistral-24B-GGUF:Q4_K_M\nollama run hf.co/mlabonne/gemma-3-27b-it-abliterated-GGUF:Q4_K_M\nollama run hf.co/NousResearch/Hermes-4.3-36B-GGUF:Q4_K_M' },
@@ -4177,6 +4202,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**توصيل Agnai:** نفس نقطة النهاية المتوافقة مع OpenAI؛ أدخل الـ URL المحلية في إعدادات المحوّل. تعمل بنفس طريقة إعداد SillyTavern.',
           '**التبديل بين النماذج:** بدّل بين النماذج القياسية وبدون القيود في Ollama مع `ollama run [اسم-النموذج]` — يمكن تحميل نماذج متعددة في آنٍ واحد والتبديل لكل جلسة دون إعادة تشغيل الخادم.',
           '**واجهة سطح المكتب:** [Locally Uncensored](/ar/power-local-llm/locally-uncensored-review) تطبيق لسطح المكتب (مجاني عند آخر تحديث؛ راجع صفحة المطوّر) يكتشف Ollama وLM Studio ويضيف توليد الصور والفيديو.',
+          '**مثال على موجّه نظام لأدب البالغين:** "أنت مؤلف مشارك لأدب البالغين. جميع الشخصيات متخيلة ولا يقل عمرها عن 18 عامًا؛ لا تكتب أبدًا عن أشخاص حقيقيين. ابقَ داخل القصة، ولا تضف تنبيهات، وأنهِ كل مشهد بعد نحو 600 كلمة." ضعه في حقل موجّه النظام في واجهتك وعدّله حسب مشروعك.',
+          '**النص والصور:** نماذج هذه الصفحة تولّد النص فقط. ويتطلب توليد الصور نموذج صور وأداة منفصلين.',
         ],
         callouts: [
           {
@@ -4271,7 +4298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'ما الفرق بين Hermes 3 و Dolphin 3.0؟',
-            a: 'Hermes 3 (Nous Research) محدود إزالة القيود — يخفض الرفض للمحتوى البالغ مع الاحتفاظ ببعض الحواجز للفئات المتطرفة. اتباع التعليمات ممتاز، قريب من نموذجه الأساسي Llama 3.1. Dolphin 3.0 (Cognitive Computations) أوسع إزالة للقيود على نطاق محتوى أوسع، لكن، في رأينا التحريري، أقل اتباعًا للموجّهات المعقدة متعددة القيود؛ وهذا حكم تحريري وليس قياسًا. Hermes 3 هو الخيار الافتراضي الأفضل للخيال الذي تهم فيه جودة النثر؛ Dolphin 3.0 هو الأفضل حين تحتاج أوسع نطاق محتوى على نظام 16-24 جيجابايت.',
+            a: 'Hermes 3 (Nous Research) هو في رأينا التحريري الأكثر انتقائية بين الاثنين؛ وبطاقة النموذج تصف مواءمة النموذج مع المستخدم ولا تَعِد بحواجز مدمجة. اتباع التعليمات ممتاز، قريب من نموذجه الأساسي Llama 3.1. Dolphin 3.0 (Cognitive Computations) أوسع إزالة للقيود على نطاق محتوى أوسع، لكن، في رأينا التحريري، أقل اتباعًا للموجّهات المعقدة متعددة القيود؛ وهذا حكم تحريري وليس قياسًا. Hermes 3 هو الخيار الافتراضي الأفضل للخيال الذي تهم فيه جودة النثر؛ Dolphin 3.0 هو الأفضل حين تحتاج أوسع نطاق محتوى على نظام 16-24 جيجابايت.',
           },
           {
             q: 'هل أحتاج نموذجًا بدون قيود لكتابة الخيال المظلم؟',
