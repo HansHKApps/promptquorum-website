@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 265" width="800" height="265">
+  <rect width="800" height="265" fill="#FFFFFF"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" text-anchor="middle" font-size="20" x="400" y="28">처음 받을 모델은? 메모리별 안내</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#49454F" font-weight="400" text-anchor="middle" font-size="13" x="400" y="47">작은 모델로 시작하고 부족하면 키우기</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" font-size="12" x="28" y="70">사용 가능한 메모리</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" font-size="12" x="178" y="70">첫 모델</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" font-size="12" x="400" y="70">다운로드 크기</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="700" font-size="12" x="532" y="70">기대할 수 있는 것</text>
+  <rect x="16" y="78" width="768" height="1.5" fill="#E8DEF8"/>
+  <rect x="16" y="80" width="768" height="36" fill="#F7F2FA" rx="2"/>
+  <rect x="22" y="84" width="142" height="28" fill="#6750A4" rx="4"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#FFFFFF" font-weight="700" font-size="13" x="28" y="103">8 GB 이하</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" font-size="11.8" x="178" y="103">Phi-4 Mini 3.8B 또는 Llama 3.2 3B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="400" y="103">약 2~2.5 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="532" y="103">짧은 질문, 초안, 요약</text>
+  <rect x="16" y="117" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" font-size="13" x="28" y="141">16 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" font-size="13" x="178" y="141">Qwen3 8B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="400" y="141">약 5 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="532" y="141">일반 대화와 글쓰기</text>
+  <rect x="16" y="155" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" font-size="13" x="28" y="179">16~32 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" font-size="13" x="178" y="179">Qwen3 14B 또는 gpt-oss 20B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="400" y="179">약 9~14 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="532" y="179">더 나은 답변, GPU 없는 PC에서는 느림</text>
+  <rect x="16" y="193" width="768" height="1" fill="#F1ECF6"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" font-size="13" x="28" y="209.85">32 GB+ Mac</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" font-size="13" x="28" y="224.15">또는 24 GB VRAM</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="600" font-size="13" x="178" y="217">Qwen3.8 27B</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="400" y="217">약 18 GB</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="13" x="532" y="217">코딩·추론용 더 큰 모델</text>
+  <rect x="16" y="234" width="768" height="1.5" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#79747E" font-weight="400" text-anchor="middle" font-size="11" x="400" y="252">보라색 = 작은 첫 선택 · 크기는 Ollama 라이브러리 기준 · promptquorum.com</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" width="800" height="310">
+  <rect width="800" height="310" fill="#FFFFFF"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" text-anchor="middle" direction="rtl" font-size="20" x="400" y="28">أي تطبيق أثبّت؟ LM Studio أو Jan أو GPT4All</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#49454F" font-weight="400" text-anchor="middle" direction="rtl" font-size="13" x="400" y="47">الثلاثة مجانية ولا تحتاج إلى الطرفية</text>
+  <rect x="544" y="60" width="238" height="210" rx="6" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
+  <rect x="544" y="60" width="238" height="4" fill="#6750A4"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#6750A4" font-weight="700" text-anchor="middle" direction="rtl" font-size="16" x="663" y="90">LM Studio</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#6750A4" font-weight="400" text-anchor="middle" direction="rtl" font-size="12" x="663" y="108">0.4.31 (ديسمبر 2026)</text>
+  <rect x="562" y="115" width="202" height="1" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12" x="766" y="135">بحث في Hugging Face ‏(GGUF وMLX)</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12" x="766" y="157">مجاني، مغلق المصدر</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12" x="766" y="172.4">خادم API محلي: نعم،</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12" x="766" y="185.6">بنمط OpenAI وAnthropic</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12" x="766" y="201">AppImage و.deb</text>
+  <rect x="562" y="218" width="202" height="1" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#6750A4" font-weight="700" text-anchor="middle" direction="rtl" font-size="12" x="663" y="247">يريد اختيار النماذج وAPI</text>
+  <rect x="282" y="60" width="238" height="210" rx="6" fill="#FFFFFF" stroke="#34A853" stroke-width="2"/>
+  <rect x="282" y="60" width="238" height="4" fill="#34A853"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#34A853" font-weight="700" text-anchor="middle" direction="rtl" font-size="16" x="401" y="90">Jan</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#34A853" font-weight="400" text-anchor="middle" direction="rtl" font-size="12" x="401" y="108">0.8.8 (أكتوبر 2026)</text>
+  <rect x="300" y="115" width="202" height="1" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12" x="504" y="135">Hub بنماذج Hugging Face</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12" x="504" y="157">Apache 2.0</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12" x="504" y="179">خادم API محلي: نعم، بنمط OpenAI</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12" x="504" y="201">Flathub و.deb وAppImage</text>
+  <rect x="300" y="218" width="202" height="1" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#34A853" font-weight="700" text-anchor="middle" direction="rtl" font-size="12" x="401" y="247">يريد المصدر المفتوح</text>
+  <rect x="19" y="60" width="238" height="210" rx="6" fill="#FFFFFF" stroke="#F4B400" stroke-width="2"/>
+  <rect x="19" y="60" width="238" height="4" fill="#F4B400"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#F4B400" font-weight="700" text-anchor="middle" direction="rtl" font-size="16" x="138" y="90">GPT4All</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#F4B400" font-weight="400" text-anchor="middle" direction="rtl" font-size="12" x="138" y="108">3.10.0 (فبراير 2025)</text>
+  <rect x="37" y="115" width="202" height="1" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12" x="241" y="135">قائمة مدمجة قديمة</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12" x="241" y="157">MIT</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12" x="241" y="179">خادم API محلي: نعم، بنمط OpenAI</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" direction="rtl" font-size="12" x="241" y="201">مثبّت .run وFlathub (من المجتمع)</text>
+  <rect x="37" y="218" width="202" height="1" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#F4B400" font-weight="700" text-anchor="middle" direction="rtl" font-size="12" x="138" y="247">يريد نافذة محادثة بسيطة جداً</text>
+  <rect x="18" y="282" width="764" height="1.5" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#49454F" font-weight="600" text-anchor="middle" direction="rtl" font-size="12" x="400" y="298">راجع متطلبات كل تطبيق قبل التثبيت · promptquorum.com</text>
+</svg>

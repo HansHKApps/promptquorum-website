@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 310" width="800" height="310">
+  <rect width="800" height="310" fill="#FFFFFF"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="700" text-anchor="middle" font-size="20" x="400" y="28">Qual app instalar? LM Studio vs Jan vs GPT4All</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#49454F" font-weight="400" text-anchor="middle" font-size="13" x="400" y="47">Os três são gratuitos e não exigem terminal</text>
+  <rect x="18" y="60" width="238" height="210" rx="6" fill="#FFFFFF" stroke="#6750A4" stroke-width="2"/>
+  <rect x="18" y="60" width="238" height="4" fill="#6750A4"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#6750A4" font-weight="700" text-anchor="middle" font-size="16" x="137" y="90">LM Studio</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#6750A4" font-weight="400" text-anchor="middle" font-size="12" x="137" y="108">0.4.31 (dez. 2026)</text>
+  <rect x="36" y="115" width="202" height="1" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="11.4" x="34" y="135">Busca no Hugging Face (GGUF, MLX)</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="34" y="157">Grátis, código fechado</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="34" y="172.4">Servidor API local: Sim,</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="34" y="185.6">estilos OpenAI e Anthropic</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="34" y="201">AppImage, .deb</text>
+  <rect x="36" y="218" width="202" height="1" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#6750A4" font-weight="700" text-anchor="middle" font-size="12" x="137" y="247">Escolha de modelos e API</text>
+  <rect x="280" y="60" width="238" height="210" rx="6" fill="#FFFFFF" stroke="#34A853" stroke-width="2"/>
+  <rect x="280" y="60" width="238" height="4" fill="#34A853"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#34A853" font-weight="700" text-anchor="middle" font-size="16" x="399" y="90">Jan</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#34A853" font-weight="400" text-anchor="middle" font-size="12" x="399" y="108">0.8.8 (out. 2026)</text>
+  <rect x="298" y="115" width="202" height="1" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="296" y="135">Hub com modelos do Hugging Face</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="296" y="157">Apache 2.0</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="296" y="172.4">Servidor API local:</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="296" y="185.6">Sim, estilo OpenAI</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="296" y="201">Flathub, .deb, AppImage</text>
+  <rect x="298" y="218" width="202" height="1" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#34A853" font-weight="700" text-anchor="middle" font-size="12" x="399" y="247">Quem quer código aberto</text>
+  <rect x="543" y="60" width="238" height="210" rx="6" fill="#FFFFFF" stroke="#F4B400" stroke-width="2"/>
+  <rect x="543" y="60" width="238" height="4" fill="#F4B400"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#F4B400" font-weight="700" text-anchor="middle" font-size="16" x="662" y="90">GPT4All</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#F4B400" font-weight="400" text-anchor="middle" font-size="12" x="662" y="108">3.10.0 (fev. 2025)</text>
+  <rect x="561" y="115" width="202" height="1" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="559" y="135">Lista própria, desatualizada</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="559" y="157">MIT</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="559" y="172.4">Servidor API local:</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="12" x="559" y="185.6">Sim, estilo OpenAI</text>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#1C1B1F" font-weight="400" font-size="10.2" x="559" y="201">Instalador .run, Flathub (comunidade)</text>
+  <rect x="561" y="218" width="202" height="1" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#F4B400" font-weight="700" text-anchor="middle" font-size="12" x="662" y="247">Uma janela de chat bem simples</text>
+  <rect x="18" y="282" width="764" height="1.5" fill="#E8DEF8"/>
+  <text font-family="system-ui,-apple-system,sans-serif" fill="#49454F" font-weight="600" text-anchor="middle" font-size="12" x="400" y="298">Confira os requisitos de cada app antes de instalar · promptquorum.com</text>
+</svg>
