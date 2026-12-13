@@ -247,7 +247,7 @@
     "title": "From GPT-2 to Today: How Prompt Engineering Evolved",
     "excerpt": "Prompt engineering is not dead, it changed: a sourced timeline from GPT-3 few-shot prompting (2020) through chain-of-thought and ChatGPT to context design.",
     "publishDate": "2026-03-01",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/prompt-engineering/how-prompt-engineering-evolved",
     "cluster": "prompt-engineering"
   },
@@ -256,7 +256,7 @@
     "title": "Wie sich Prompt Engineering entwickelt hat: Von GPT-3 zu Context Design",
     "excerpt": "Prompt Engineering ist nicht tot, sondern gewandelt: belegte Zeitleiste von GPT-3 Few-Shot (2020) über Chain-of-Thought und ChatGPT bis Context Design.",
     "publishDate": "2026-03-01",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-engineering/how-prompt-engineering-evolved",
     "cluster": "prompt-engineering"
   },
@@ -265,7 +265,7 @@
     "title": "Comment l'ingénierie des prompts a évolué : De GPT-3 au Context Design",
     "excerpt": "Le prompt engineering n'est pas mort, il a changé : chronologie sourcée du few-shot de GPT-3 (2020) au chain-of-thought, à ChatGPT puis au context design.",
     "publishDate": "2026-03-01",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-engineering/how-prompt-engineering-evolved",
     "cluster": "prompt-engineering"
   },
@@ -274,7 +274,7 @@
     "title": "プロンプトエンジニアリングはどのように進化したか：GPT-3からContext Designへ",
     "excerpt": "プロンプトエンジニアリングは終わらず形を変えました。GPT-3のフューショット（2020年）から思考の連鎖、ChatGPT、コンテキスト設計までを出典付きで解説します。",
     "publishDate": "2026-03-01",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-engineering/how-prompt-engineering-evolved",
     "cluster": "prompt-engineering"
   },
@@ -283,7 +283,7 @@
     "title": "从GPT-2到今天：提示词工程的演变",
     "excerpt": "提示词工程没有消亡而是转型：附来源的时间线，从2020年GPT-3少样本提示，到思维链、ChatGPT与上下文设计，梳理2020至2026年的演变。",
     "publishDate": "2026-03-01",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-engineering/how-prompt-engineering-evolved",
     "cluster": "prompt-engineering"
   },
@@ -292,7 +292,7 @@
     "title": "De GPT-2 a hoy: Cómo evolucionó el Prompt Engineering",
     "excerpt": "El prompt engineering no ha muerto, ha cambiado: cronología con fuentes del few-shot de GPT-3 (2020) al chain-of-thought, ChatGPT y el context design.",
     "publishDate": "2026-03-01",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-engineering/how-prompt-engineering-evolved",
     "cluster": "prompt-engineering"
   },
@@ -301,7 +301,7 @@
     "title": "De GPT-2 até hoje: Como evoluiu o Prompt Engineering",
     "excerpt": "O prompt engineering não morreu, mudou: linha do tempo com fontes do few-shot do GPT-3 (2020) ao chain-of-thought, ao ChatGPT e ao context design.",
     "publishDate": "2026-03-01",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/pt/prompt-engineering/how-prompt-engineering-evolved",
     "cluster": "prompt-engineering"
   },
@@ -310,7 +310,7 @@
     "title": "من ⁨GPT-2⁩ حتى اليوم: كيف تطورت هندسة البرومبت",
     "excerpt": "هندسة البرومبت لم تمت بل تغيّرت: خط زمني موثّق من التعلّم بأمثلة قليلة في GPT-3 (2020) إلى سلسلة الأفكار وChatGPT وصولًا إلى تصميم السياق.",
     "publishDate": "2026-03-01",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-engineering/how-prompt-engineering-evolved",
     "cluster": "prompt-engineering"
   },
@@ -319,7 +319,7 @@
     "title": "GPT-2부터 현재까지: 프롬프트 엔지니어링의 진화",
     "excerpt": "프롬프트 엔지니어링은 사라지지 않고 변했습니다. GPT-3 퓨샷(2020)에서 사고 연쇄, ChatGPT, 컨텍스트 설계까지 출처와 함께 정리한 타임라인입니다.",
     "publishDate": "2026-03-01",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-engineering/how-prompt-engineering-evolved",
     "cluster": "prompt-engineering"
   },
@@ -5024,61 +5024,61 @@
   {
     "lang": "en",
     "title": "Best Prompt Engineering IDEs and Editors 2026",
-    "excerpt": "Cursor plans start at $8/month; LM Studio is $0 after hardware. Six prompt engineering IDEs, each optimized for a different use case. Here's which one fits yours.",
+    "excerpt": "Grok Build (formerly Cursor) paid plans start at $8/month; LM Studio is free to use. Six prompt engineering IDEs compared by use case. Which fits you?",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-10-27",
+    "dateModified": "2026-12-13",
     "url": "/prompt-engineering/best-prompt-engineering-ides",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "de",
     "title": "Beste Prompt-Engineering-IDEs und Editoren (2026)",
-    "excerpt": "6 Prompt-Engineering-IDEs im Test: Cursor, VS Code + Cline, OpenAI Playground, Claude Console, Google AI Studio, LM Studio. Feature-Matrix nach Persona.",
+    "excerpt": "6 Prompt-Engineering-IDEs im Test: Grok Build (früher Cursor), VS Code + Cline, OpenAI Playground, Claude Console, Google AI Studio, LM Studio.",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-10-27",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-engineering/best-prompt-engineering-ides",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "fr",
     "title": "Meilleurs IDE et Éditeurs de Prompt Engineering (2026)",
-    "excerpt": "Comparaison de 6 IDE de prompt engineering : Cursor, VS Code + Cline, OpenAI Playground, Claude Console, Google AI Studio. Matrice par persona.",
+    "excerpt": "Grok Build (ex-Cursor) dès 8 $/mois ; LM Studio est gratuit. Six IDE de prompt engineering comparés selon votre usage. Lequel vous convient le mieux ?",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-10-27",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-engineering/best-prompt-engineering-ides",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ja",
     "title": "プロンプトエンジニアリング向けベストIDE・エディタ（2026年）",
-    "excerpt": "プロンプトIDE 6選を比較：Cursor、VS Code + Cline、OpenAI Playground、Claude Console、Google AI Studio、LM Studio。ペルソナ別機能マトリクス。",
+    "excerpt": "Grok Build（旧Cursor）、VS Code + Cline、OpenAI Playground、Claude Console、Google AI Studio、LM Studioの6つを用途別に比較。",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-10-27",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-engineering/best-prompt-engineering-ides",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "zh",
     "title": "最佳Prompt工程IDE与编辑器（2026）",
-    "excerpt": "6款Prompt工程IDE对比：Cursor、VS Code + Cline、OpenAI Playground、Claude Console、Google AI Studio、LM Studio。按角色和场景的功能矩阵。",
+    "excerpt": "对比6款提示工程IDE：Grok Build（原Cursor）、VS Code + Cline、OpenAI Playground、Claude Console、Google AI Studio与LM Studio。",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-10-27",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-engineering/best-prompt-engineering-ides",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "es",
     "title": "Mejores IDEs y editores de prompt engineering 2026",
-    "excerpt": "Cursor tiene planes desde $8/mes; LM Studio, $0 tras invertir en hardware. Seis IDEs de prompt engineering, cada uno para un caso de uso. Descubre cuál encaja contigo.",
+    "excerpt": "Grok Build (antes Cursor) cuesta desde 8 $/mes; LM Studio es gratis. Seis IDEs de prompt engineering comparados por caso de uso. ¿Cuál te conviene?",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-10-27",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-engineering/best-prompt-engineering-ides",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "pt",
     "title": "Melhores IDEs e editores de prompt engineering 2026",
-    "excerpt": "Cursor tem planos a partir de $8/mês; LM Studio, $0 após investimento em hardware. Seis IDEs de prompt engineering, cada um para um caso de uso. Descubra qual se encaixa com você.",
+    "excerpt": "Grok Build (antes Cursor) custa a partir de US$ 8/mês; o LM Studio é gratuito. Seis IDEs de prompt engineering comparados por uso. Qual é o seu?",
     "publishDate": "2026-04-10",
     "dateModified": "2026-04-10",
     "url": "/pt/prompt-engineering/best-prompt-engineering-ides",
@@ -5087,18 +5087,18 @@
   {
     "lang": "ar",
     "title": "أفضل بيئات تطوير هندسة البرومبت لعام ⁨2026⁩",
-    "excerpt": "⁨Cursor⁩ من ⁨8⁩ دولارات/شهر؛ ⁨LM Studio⁩ مجاني بعد الأجهزة. مقارنة ⁨6⁩ بيئات تطوير للبرومبت: ⁨Cursor⁩ و⁨VS Code⁩ و⁨OpenAI Playground⁩ و⁨LM Studio⁩ وغيرها.",
+    "excerpt": "‏Grok Build (‏Cursor سابقاً) من 8 دولارات شهرياً وLM Studio مجاني. مقارنة 6 بيئات تطوير للبرومبت: VS Code + Cline وOpenAI Playground وغيرها.",
     "publishDate": "2026-05-01",
-    "dateModified": "2026-10-27",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-engineering/best-prompt-engineering-ides",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ko",
     "title": "2026년 최고의 프롬프트 엔지니어링 IDE 및 에디터",
-    "excerpt": "Cursor는 월 $8부터; LM Studio는 하드웨어 투자 후 $0. 용도별로 최적화된 6가지 프롬프트 엔지니어링 IDE를 비교합니다. 나에게 맞는 도구를 찾아보세요.",
+    "excerpt": "Grok Build(구 Cursor), Cline, LM Studio 등 프롬프트 IDE 6종을 용도별로 비교하고 선택 기준을 정리합니다.",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-10-27",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-engineering/best-prompt-engineering-ides",
     "cluster": "prompt-engineering"
   },
@@ -5350,7 +5350,7 @@
     "title": "Prompt Engineering Setup for Small Teams (2026)",
     "excerpt": "Small teams manage prompts in Slack threads, facing duplicate work, silent regressions, and no cross-model test data. A YAML library, Git versioning, and 20-case test harness solves all three in one week.",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/prompt-engineering/prompt-engineering-setup-small-teams",
     "cluster": "prompt-engineering"
   },
@@ -5359,7 +5359,7 @@
     "title": "Prompt-Engineering-Setup für kleine Teams (2026)",
     "excerpt": "Prompt-Engineering für kleine Teams einrichten: YAML-Bibliothek, Git-Versionierung, 20-Testfälle und Ownership-Regeln. Komplett in einer Woche.",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-engineering/prompt-engineering-setup-small-teams",
     "cluster": "prompt-engineering"
   },
@@ -5368,7 +5368,7 @@
     "title": "Prompt Engineering pour Petites Équipes : Setup Complet (2026)",
     "excerpt": "Setup prompt engineering pour équipes de 2–15 : bibliothèque YAML partagée, versioning Git, 20 cas de test et ownership. Opérationnel en une semaine.",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-engineering/prompt-engineering-setup-small-teams",
     "cluster": "prompt-engineering"
   },
@@ -5377,7 +5377,7 @@
     "title": "小規模チーム向けプロンプトエンジニアリングセットアップ（2026年）",
     "excerpt": "2〜15人チームのプロンプトエンジニアリング構築：YAML共有ライブラリ、Gitバージョン管理、20件テストセット、オーナーシップルール。1週間で運用開始できます。",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-engineering/prompt-engineering-setup-small-teams",
     "cluster": "prompt-engineering"
   },
@@ -5386,7 +5386,7 @@
     "title": "小团队Prompt工程设置（2026）",
     "excerpt": "2–15人小团队Prompt工程搭建：YAML共享库、Git版本控制、20条测试集和Ownership规则。一周内完成全部设置，即可投入运营。",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-engineering/prompt-engineering-setup-small-teams",
     "cluster": "prompt-engineering"
   },
@@ -5395,7 +5395,7 @@
     "title": "Configuración de prompt engineering para equipos pequeños (2026)",
     "excerpt": "Los equipos pequeños gestionan prompts en Slack: trabajo duplicado y regresiones silenciosas. Una biblioteca YAML, Git y 20 casos lo resuelven en una semana.",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-engineering/prompt-engineering-setup-small-teams",
     "cluster": "prompt-engineering"
   },
@@ -5413,7 +5413,7 @@
     "title": "إعداد هندسة البرومبت للفرق الصغيرة (⁨2026⁩)",
     "excerpt": "الفرق الصغيرة تدير البرومبتات عبر ⁨Slack⁩ مع عمل مكرر وانحدارات صامتة. مكتبة ⁨YAML⁩ و⁨Git⁩ و⁨20⁩ حالة اختبار تحل المشكلة في أسبوع.",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-engineering/prompt-engineering-setup-small-teams",
     "cluster": "prompt-engineering"
   },
@@ -5422,68 +5422,68 @@
     "title": "소규모 팀을 위한 프롬프트 엔지니어링 설정 (2026)",
     "excerpt": "소규모 팀은 Slack 스레드에서 프롬프트를 관리하면서 중복 작업, 무음 회귀, 크로스 모델 테스트 데이터 부족 문제에 직면합니다. YAML 라이브러리, Git 버전 관리, 20개 케이스 테스트 하네스로 일주일 내에 세 가지 문제를 모두 해결할 수 있습니다.",
     "publishDate": "2026-04-29",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-engineering/prompt-engineering-setup-small-teams",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "en",
     "title": "Prompts for Reliable Structured Data: 3 Techniques (2026)",
-    "excerpt": "JSON mode enforces JSON syntax, not field completeness. Schema embedding, output examples, and field instructions raise reliability to 95%+ without API changes.",
+    "excerpt": "JSON mode checks syntax, not your fields. Use schema-constrained output where available, then a schema, one example and field rules in the prompt.",
     "publishDate": "2026-04-30",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/prompt-engineering/prompts-for-reliable-structured-data",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "de",
     "title": "Zuverlässige strukturierte Daten mit Prompts: 3 Techniken",
-    "excerpt": "JSON-Modus erzwingt nur Syntax, nicht Feldvollständigkeit. Schema-Einbettung, Beispiele und Feldanweisungen erreichen 95 % Zuverlässigkeit ohne API-Änderung.",
+    "excerpt": "Der JSON-Modus prüft die Syntax, nicht Ihre Felder. Nutzen Sie Schema-Erzwingung der API, wo vorhanden, plus Schema, Beispiel und Feldregeln im Prompt.",
     "publishDate": "2026-04-30",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-engineering/prompts-for-reliable-structured-data",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "fr",
     "title": "Données structurées fiables avec Prompts: 3 Techniques",
-    "excerpt": "JSON-mode impose la syntaxe, pas la complétude des champs. Intégration du schéma, exemples de sortie et instructions de champ atteignent 95%+ de fiabilité sans changements API.",
+    "excerpt": "Le mode JSON vérifie la syntaxe, pas vos champs. Utilisez la sortie contrainte par schéma si possible, plus schéma, exemple et règles dans le prompt.",
     "publishDate": "2026-04-30",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-engineering/prompts-for-reliable-structured-data",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ja",
     "title": "信頼できる構造化データのためのプロンプト: 3つのテクニック",
-    "excerpt": "JSON-modeは構文を強制しますが、フィールドの完全性は強制しません。スキーマ埋め込み、出力例、フィールド指示で95%以上の信頼性を達成できます。",
+    "excerpt": "JSONモードが保証するのは構文で、項目ではありません。使える場合はスキーマ制約付き出力を使い、プロンプトにはスキーマ、出力例、項目ルールを入れます。",
     "publishDate": "2026-04-30",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-engineering/prompts-for-reliable-structured-data",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "zh",
     "title": "可靠结构化数据的提示词：3 种技巧（2026）",
-    "excerpt": "JSON mode 只强制 JSON 语法，而非字段完整性。嵌入 schema、输出示例和字段指令可在不改动 API 的情况下，将可靠性提升到 95%+。",
+    "excerpt": "JSON mode 只保证语法，不保证字段。可用时使用 schema 约束输出，并在提示词中加入 schema、一个示例和字段规则。",
     "publishDate": "2026-04-30",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-engineering/prompts-for-reliable-structured-data",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "es",
     "title": "Prompts para datos estructurados fiables: 3 técnicas (2026)",
-    "excerpt": "El modo JSON impone la sintaxis, no la completitud de campos. Esquemas embebidos, ejemplos de salida e instrucciones de campo elevan la fiabilidad al 95 %+.",
+    "excerpt": "El modo JSON revisa la sintaxis, no tus campos. Usa la salida restringida por esquema si existe y añade esquema, ejemplo y reglas en el prompt.",
     "publishDate": "2026-04-30",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-engineering/prompts-for-reliable-structured-data",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "pt",
     "title": "Prompts para dados estruturados confiáveis: 3 técnicas (2026)",
-    "excerpt": "O modo JSON impõe a sintaxe JSON, não a completude dos campos. Esquemas embutidos, exemplos de saída e instruções de campo elevam a confiabilidade para 95%+ sem alterações na API.",
+    "excerpt": "O modo JSON valida a sintaxe, não os seus campos. Use a saída restrita por esquema quando houver e inclua esquema, exemplo e regras no prompt.",
     "publishDate": "2026-04-30",
     "dateModified": "2026-04-30",
     "url": "/pt/prompt-engineering/prompts-for-reliable-structured-data",
@@ -5492,18 +5492,18 @@
   {
     "lang": "ar",
     "title": "مطالبات للبيانات المنظمة الموثوقة: ⁨3⁩ تقنيات (⁨2026⁩)",
-    "excerpt": "وضع ⁨JSON⁩ يفرض بناء الجملة فقط، لا اكتمال الحقول. تضمين المخطط وأمثلة المخرجات وتعليمات الحقول ترفع الموثوقية إلى ⁨95%⁩+ دون تغييرات في ⁨API⁩.",
+    "excerpt": "وضع JSON يضمن الصياغة لا الحقول. استخدم الإخراج المقيّد بالمخطط حين يتوفر، وأضف المخطط ومثالًا وقواعد الحقول إلى الموجّه.",
     "publishDate": "2026-04-30",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-engineering/prompts-for-reliable-structured-data",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ko",
     "title": "신뢰할 수 있는 구조화 데이터를 위한 프롬프트: 3가지 기법 (2026)",
-    "excerpt": "JSON 모드는 JSON 구문만 강제할 뿐 필드 완성도는 보장하지 않습니다. 스키마 임베딩, 출력 예시, 필드 지시사항으로 API 변경 없이 신뢰도를 95% 이상으로 높일 수 있습니다.",
+    "excerpt": "JSON 모드는 문법만 보장하고 필드는 보장하지 않습니다. 가능하면 스키마 제약 출력을 사용하고, 프롬프트에 스키마, 예시, 필드 규칙을 넣으십시오.",
     "publishDate": "2026-04-30",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-engineering/prompts-for-reliable-structured-data",
     "cluster": "prompt-engineering"
   },
@@ -13448,81 +13448,81 @@
   {
     "lang": "en",
     "title": "Best Laptops for Running Local LLMs (2026)",
-    "excerpt": "MacBook Pro M5 Pro ($2,199, 24 GB) runs Qwen3 14B at 45–60 tok/s, completely silent — best quiet laptop for local LLMs in 2026. Windows: RTX 5080 (~$2,799, ~70 tok/s) or budget RTX 5070 (~$1,899). Full benchmark comparison.",
+    "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) runs Qwen3 14B at 45–60 tok/s and stays quiet. Windows: RTX 5080 (~$2,990, ~70 tok/s) or budget RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "Beste leise Laptops für lokale LLMs (2026)",
-    "excerpt": "MacBook Pro M5 Pro ($2,199, 24GB), völlig lautlos — bester leiser Laptop für lokale LLMs 2026. Windows: RTX 5080 (~$2,799) oder günstiger RTX 5070 (~$1,899). Vollständiger Benchmark-Vergleich.",
+    "excerpt": "MacBook Pro M5 Pro (2.499 $, 24 GB) führt Qwen3 14B mit 45–60 Tok/s leise aus. Windows: RTX 5080 (~2.990 $) oder günstiger RTX 5070 (~1.600 $).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-04-05",
+    "dateModified": "2026-12-13",
     "url": "/de/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "Meilleurs Ordinateurs Portables Silencieux pour LLM Locaux (2026)",
-    "excerpt": "MacBook Pro M5 Pro ($2,199, 24GB), totalement silencieux — meilleur ordinateur portable silencieux pour LLM locaux en 2026. Windows: RTX 5080 (~$2,799) ou le moins cher RTX 5070 (~$1,899). Benchmarks complets.",
+    "excerpt": "MacBook Pro M5 Pro (2 499 $, 24 Go) exécute Qwen3 14B à 45–60 tok/s et reste discret. Windows : RTX 5080 (~2 990 $) ou RTX 5070 (~1 600 $).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-04-05",
+    "dateModified": "2026-12-13",
     "url": "/fr/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "ローカルLLM向け静音ベストノートパソコン(2026年)",
-    "excerpt": "MacBook Pro M5 Pro($2,199、24GB)、完全静音 ― 2026年ローカルLLM向け静音ベストノート。Windows: RTX 5080(～$2,799)または最安RTX 5070(～$1,899)。ベンチマーク完全版。",
+    "excerpt": "MacBook Pro M5 Pro($2,499、24 GB)はQwen3 14Bを45～60 tok/sで静かに実行。Windows: RTX 5080(～$2,990)か最安RTX 5070(～$1,600)。",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-04-05",
+    "dateModified": "2026-12-13",
     "url": "/ja/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "本地LLM最佳静音笔记本电脑(2026年)",
-    "excerpt": "MacBook Pro M5 Pro ($2,199, 24GB)，完全静音——2026年本地LLM最佳静音笔记本。Windows: RTX 5080 (~$2,799) 或最便宜的RTX 5070 (~$1,899)。完整基准测试。",
+    "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) 以45–60 tok/s安静运行Qwen3 14B。Windows: RTX 5080 (~$2,990) 或RTX 5070 (~$1,600)。",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-04-05",
+    "dateModified": "2026-12-13",
     "url": "/zh/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "Mejores Laptops para LLMs Locales (2026)",
-    "excerpt": "MacBook Pro M5 Pro ($2,199, 24GB), completamente silenciosa — la mejor laptop silenciosa para LLMs locales en 2026. Windows: RTX 5080 (~$2,799, ~70 tok/s) o económica RTX 5070 (~$1,899). Benchmarks completos.",
+    "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) ejecuta Qwen3 14B a 45–60 tok/s y es silenciosa. Windows: RTX 5080 (~$2,990) o la económica RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-04-05",
+    "dateModified": "2026-12-13",
     "url": "/es/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "Melhores Notebooks Silenciosos para LLMs Locais (2026)",
-    "excerpt": "MacBook Pro M5 Pro (US$ 2.199, 24GB), totalmente silencioso — melhor notebook silencioso para LLMs locais em 2026. Windows: RTX 5080 (~US$ 2.799) ou o mais barato RTX 5070 (~US$ 1.899). Benchmarks completos.",
+    "excerpt": "MacBook Pro M5 Pro ($2,499, 24 GB) roda Qwen3 14B a 45–60 tok/s e é silencioso. Windows: RTX 5080 (~$2,990) ou a econômica RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-04-05",
+    "dateModified": "2026-12-13",
     "url": "/pt/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
-    "title": "أفضل أجهزة اللابتوب الصامتة لنماذج ⁨LLM⁩ المحلية ⁨2026⁩",
-    "excerpt": "⁨MacBook Pro M5 Pro⁩ ($⁨2⁩,⁨199⁩، ⁨24GB⁩)، صامت تماماً — أفضل لابتوب صامت لنماذج LLM المحلية في ⁨2026⁩. ⁨Windows⁩: ⁨RTX 5080⁩ (~$⁨2⁩,⁨799⁩) أو الاقتصادي ⁨RTX 5070⁩ (~$⁨1⁩,⁨899⁩). قياسات أداء كاملة.",
+    "title": "أفضل أجهزة اللابتوب الهادئة لنماذج ⁨LLM⁩ المحلية ⁨2026⁩",
+    "excerpt": "MacBook Pro M5 Pro ($2,499، 24 GB) يشغّل Qwen3 14B بسرعة 45–60 tok/s بهدوء. في Windows: ‏RTX 5080 (~$2,990) أو RTX 5070 الاقتصادي (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-04-05",
+    "dateModified": "2026-12-13",
     "url": "/ar/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
-    "title": "로컬 LLM을 위한 최고의 무소음 노트북 (2026년)",
-    "excerpt": "MacBook Pro M5 Pro ($2,199, 24GB), 완전 무소음 — 2026년 로컬 LLM 최고의 무소음 노트북. Windows: RTX 5080 (~$2,799) 또는 가장 저렴한 RTX 5070 (~$1,899). 전체 벤치마크.",
+    "title": "로컬 LLM을 위한 최고의 저소음 노트북 (2026년)",
+    "excerpt": "MacBook M5 Pro ($2,499, 24 GB): Qwen3 14B 45~60 tok/s, 저소음. Windows: RTX 5080 (~$2,990), RTX 5070 (~$1,600).",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-04-05",
+    "dateModified": "2026-12-13",
     "url": "/ko/local-llms/best-laptops-local-llm",
     "cluster": "local-llms"
   },
@@ -19768,7 +19768,7 @@
     "title": "Hermes Agent Review: Self-Hosted AI Agent",
     "excerpt": "Hermes Agent by Nous Research is a free, MIT-licensed, self-hosted AI agent with memory and skills. Setup, local models via Ollama, and its CVE history.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/hermes-agent-review",
     "cluster": "power-local-llm"
   },
@@ -19777,7 +19777,7 @@
     "title": "Hermes Agent Review: Selbst gehosteter KI-Agent",
     "excerpt": "Hermes Agent von Nous Research: kostenloser, MIT-lizenzierter KI-Agent zum Selbsthosten mit Gedächtnis und Skills. Setup mit Ollama und CVE-Historie.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/hermes-agent-review",
     "cluster": "power-local-llm"
   },
@@ -19786,7 +19786,7 @@
     "title": "Hermes Agent: agent IA auto-hébergé",
     "excerpt": "Hermes Agent (Nous Research) : agent IA auto-hébergé sous licence MIT, avec mémoire et compétences. Installation, Ollama en local et historique des CVE.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/hermes-agent-review",
     "cluster": "power-local-llm"
   },
@@ -19795,7 +19795,7 @@
     "title": "Hermes Agentレビュー：セルフホスト型AIエージェント",
     "excerpt": "Nous ResearchのHermes Agentは、MITライセンスで無料のセルフホスト型AIエージェントです。記憶とスキル、Ollamaでのローカル実行、CVE履歴を解説します。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/hermes-agent-review",
     "cluster": "power-local-llm"
   },
@@ -19804,7 +19804,7 @@
     "title": "Hermes Agent评测：自托管AI代理",
     "excerpt": "Hermes Agent（Nous Research）是免费、MIT许可的自托管AI代理，具备记忆与技能。含部署方式、通过Ollama运行本地模型及CVE漏洞记录。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/hermes-agent-review",
     "cluster": "power-local-llm"
   },
@@ -19813,7 +19813,7 @@
     "title": "Hermes Agent: agente de IA autoalojado",
     "excerpt": "Hermes Agent (Nous Research) es un agente de IA autoalojado, gratuito y con licencia MIT. Instalación, modelos locales con Ollama e historial de CVE.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/hermes-agent-review",
     "cluster": "power-local-llm"
   },
@@ -19822,7 +19822,7 @@
     "title": "Hermes Agent: agente de IA auto-hospedado",
     "excerpt": "Hermes Agent, da Nous Research: agente de IA gratuito, MIT e auto-hospedável, com memória e habilidades. Setup, modelos locais com Ollama e CVEs.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/hermes-agent-review",
     "cluster": "power-local-llm"
   },
@@ -19831,7 +19831,7 @@
     "title": "مراجعة Hermes Agent: وكيل ذكاء اصطناعي ذاتي الاستضافة",
     "excerpt": "Hermes Agent من Nous Research: وكيل ذكاء اصطناعي مجاني بترخيص MIT وذاتي الاستضافة بذاكرة ومهارات. الإعداد، والنماذج المحلية عبر Ollama، وثغرات CVE.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/hermes-agent-review",
     "cluster": "power-local-llm"
   },
@@ -19840,7 +19840,7 @@
     "title": "Hermes Agent 리뷰: 셀프 호스팅 AI 에이전트",
     "excerpt": "Hermes Agent는 Nous Research의 MIT 라이선스 셀프 호스팅 AI 에이전트다. 메모리와 스킬, Ollama 로컬 모델 설정, CVE 이력을 정리했다.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-11-03",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/hermes-agent-review",
     "cluster": "power-local-llm"
   },
@@ -20738,18 +20738,18 @@
   {
     "lang": "en",
     "title": "NAS and Storage for Local AI Models 2026: Buying Guide",
-    "excerpt": "NAS for AI 2026: Synology and QNAP NAS units plus Samsung and WD NVMe SSDs compared for local AI models — RAID 6 redundancy, fast model loading, and estimated prices (confirm before buying).",
+    "excerpt": "NAS for AI 2026: Synology and QNAP NAS units plus Samsung and SanDisk NVMe SSDs compared for local AI models — RAID 6 redundancy, fast model loading, and estimated prices (confirm before buying).",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/best-nas-storage-local-ai-models-2026",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "NAS und Speicher für lokale KI-Modelle 2026: Kaufberatung",
-    "excerpt": "NAS für lokale KI-Modelle 2026: Speicher für Modell-Bibliotheken, Netzwerkgeschwindigkeit und GPU-fähige NAS. Synology, QNAP und DIY im Vergleich.",
+    "excerpt": "NAS für lokale KI-Modelle 2026: Speicher für Modell-Bibliotheken, Netzwerkgeschwindigkeit und KI-NAS. Synology und QNAP im Vergleich.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/best-nas-storage-local-ai-models-2026",
     "cluster": "power-local-llm"
   },
@@ -20758,7 +20758,7 @@
     "title": "NAS et stockage pour modèles IA locaux 2026 : guide d'achat",
     "excerpt": "NAS pour modèles IA locaux 2026 : stockage pour bibliothèques de modèles, vitesse réseau et NAS compatibles GPU. Synology, QNAP et DIY comparés.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/best-nas-storage-local-ai-models-2026",
     "cluster": "power-local-llm"
   },
@@ -20767,52 +20767,52 @@
     "title": "ローカルAIモデル向けのNASとストレージ 2026：購入ガイド",
     "excerpt": "2026年のローカルAIモデル向けNAS：モデルライブラリのストレージ、ネットワーク速度、GPU対応NASシステム。Synology、QNAP、DIYオプションを徹底比較。",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/best-nas-storage-local-ai-models-2026",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "本地 AI 模型的 NAS 与存储 2026：选购指南",
-    "excerpt": "面向本地 AI 模型比较 Synology 与 QNAP NAS 设备以及 Samsung 与 WD SSD：RAID 6 冗余、快速模型加载、容量和预估价格（购买前请确认）。",
+    "excerpt": "面向本地 AI 模型比较 Synology 与 QNAP NAS 设备以及 Samsung 与 SanDisk SSD：RAID 6 冗余、快速模型加载、容量和预估价格（购买前请确认）。",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/best-nas-storage-local-ai-models-2026",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Guía de compra de NAS y almacenamiento para modelos de IA local 2026",
-    "excerpt": "Compara NAS Synology y QNAP más SSD Samsung y WD para modelos de IA local: redundancia RAID 6, carga rápida, capacidad y precios de 2026.",
+    "excerpt": "Compara NAS Synology y QNAP más SSD Samsung y SanDisk para modelos de IA local: redundancia RAID 6, carga rápida, capacidad y precios de 2026.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/best-nas-storage-local-ai-models-2026",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Guia de compra de NAS e armazenamento para modelos de IA local 2026",
-    "excerpt": "Compare NAS Synology e QNAP mais SSDs Samsung e WD para modelos de IA local: redundância RAID 6, carregamento rápido, capacidade e preços de 2026.",
+    "excerpt": "Compare NAS Synology e QNAP mais SSDs Samsung e SanDisk para modelos de IA local: redundância RAID 6, carregamento rápido, capacidade e preços de 2026.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/best-nas-storage-local-ai-models-2026",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "⁨NAS⁩ وتخزين لنماذج الذكاء الاصطناعي المحلي ⁨2026⁩: دليل الشراء",
-    "excerpt": "NAS من Synology وQNAP للمكتبة المشتركة، وSSD NVMe من Samsung وWD للتحميل السريع — مقارنة بالسعة والتكرار والسرعة وأسعار 2026.",
+    "excerpt": "NAS من Synology وQNAP للمكتبة المشتركة، وSSD NVMe من Samsung وSanDisk للتحميل السريع — مقارنة بالسعة والتكرار والسرعة وأسعار 2026.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/best-nas-storage-local-ai-models-2026",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "2026년 로컬 AI 모델을 위한 NAS 및 스토리지: 구매 가이드",
-    "excerpt": "로컬 AI 모델을 위한 Synology 및 QNAP NAS와 Samsung 및 WD SSD 비교: RAID 6 중복성, 빠른 로드, 용량 및 2026년 가격.",
+    "excerpt": "로컬 AI 모델을 위한 Synology 및 QNAP NAS와 Samsung 및 SanDisk SSD 비교: RAID 6 중복성, 빠른 로드, 용량 및 2026년 가격.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-11-09",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/best-nas-storage-local-ai-models-2026",
     "cluster": "power-local-llm"
   },
@@ -24385,7 +24385,7 @@
     "title": "Drafting Novels and Screenplays With Local LLMs: 100K+ Word Workflow Guide (2026)",
     "excerpt": "How to use local LLMs for screenwriting and novel drafting: model starting points, context management, scene generation and writer tool integrations.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/local-llm-screenwriting-and-novel-drafting",
     "cluster": "power-local-llm"
   },
@@ -24394,7 +24394,7 @@
     "title": "Romane und Drehbücher mit lokalen LLMs verfassen: Workflow-Leitfaden für 100K+ Wörter",
     "excerpt": "Workflow für lokale LLMs beim Roman- und Drehbuchschreiben: Modellauswahl, Kontextverwaltung, Kapitelstruktur, Szenengenerierung und Tool-Integration.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/local-llm-screenwriting-and-novel-drafting",
     "cluster": "power-local-llm"
   },
@@ -24403,7 +24403,7 @@
     "title": "Rédiger des romans et des scénarios avec des LLM locaux : guide de workflow 100 000+ mots",
     "excerpt": "Utiliser des LLM locaux pour écrire romans et scénarios : modèles de départ, gestion du contexte, structure des chapitres, génération de scènes et outils.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/local-llm-screenwriting-and-novel-drafting",
     "cluster": "power-local-llm"
   },
@@ -24412,7 +24412,7 @@
     "title": "ローカルLLMで小説・脚本を執筆する：10万語以上のワークフロー完全ガイド",
     "excerpt": "ローカルLLMで小説・脚本を書く完全ワークフロー：モデルの出発点、コンテキスト管理、章構成、シーン生成、執筆ツールとの連携まで丁寧に解説します。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/local-llm-screenwriting-and-novel-drafting",
     "cluster": "power-local-llm"
   },
@@ -24421,7 +24421,7 @@
     "title": "使用本地LLM创作小说与剧本：10万字以上工作流完整指南",
     "excerpt": "使用本地LLM创作小说与剧本的完整工作流：模型起点、上下文管理、章节结构、场景生成及写作工具集成全面详解，并核对各模型卡上标注的上下文窗口信息。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/local-llm-screenwriting-and-novel-drafting",
     "cluster": "power-local-llm"
   },
@@ -24430,7 +24430,7 @@
     "title": "Redactar novelas y guiones con LLMs locales: guía de flujo de trabajo para más de 100.000 palabras",
     "excerpt": "Flujo para escribir novelas y guiones con LLMs locales: modelos de partida, gestión del contexto, andamiaje por capítulos y generación de escenas.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/local-llm-screenwriting-and-novel-drafting",
     "cluster": "power-local-llm"
   },
@@ -24439,16 +24439,16 @@
     "title": "Redigir romances e roteiros com LLMs locais: guia de fluxo de trabalho para mais de 100.000 palavras",
     "excerpt": "Fluxo para escrever romances e roteiros com LLMs locais: modelos de partida, gerenciamento do contexto, estruturação por capítulos e geração de cenas.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/local-llm-screenwriting-and-novel-drafting",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
-    "title": "صياغة الروايات والسيناريوهات بالنماذج اللغوية المحلية: دليل سير العمل لأكثر من ⁨100⁩,⁨000⁩ كلمة",
+    "title": "صياغة الروايات والسيناريوهات بالنماذج اللغوية المحلية: دليل سير العمل لأكثر من 100,000 كلمة",
     "excerpt": "سير عمل طويل الشكل مع LLMs المحلية: اختيار النموذج لـ 100,000 كلمة، إدارة نافذة السياق، هيكلة الفصول وتوليد المشاهد — بدون اتصال أو قيود.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/local-llm-screenwriting-and-novel-drafting",
     "cluster": "power-local-llm"
   },
@@ -24457,7 +24457,7 @@
     "title": "로컬 LLM으로 소설과 시나리오 집필하기: 10만 단어 이상을 위한 워크플로 가이드",
     "excerpt": "로컬 LLM으로 소설·시나리오를 집필하는 워크플로: 모델 출발점, 컨텍스트 관리, 챕터 스캐폴딩, 장면 생성, 집필 도구 연동을 설명합니다.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-06",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/local-llm-screenwriting-and-novel-drafting",
     "cluster": "power-local-llm"
   },
@@ -24628,7 +24628,7 @@
     "title": "Best Uncensored Local LLMs for Erotica & Creative Writing 2026: Hermes 3 vs Dolphin",
     "excerpt": "Best uncensored local LLMs for NSFW & erotica, with no content restrictions: Hermes 3 vs Dolphin 3.0 in Ollama or LM Studio. Setup, model table, ethics.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/uncensored-local-llm-creative-writing-ethics",
     "cluster": "power-local-llm"
   },
@@ -24637,7 +24637,7 @@
     "title": "Uncensored Local LLMs für kreatives Schreiben: Wann Autoren sie brauchen (2026)",
     "excerpt": "Unzensierte lokale LLMs ohne Einschränkungen für Erotik & NSFW-Texte: Hermes 3 vs. Dolphin 3.0, Setup mit Ollama und LM Studio und die ethischen Grenzen.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/uncensored-local-llm-creative-writing-ethics",
     "cluster": "power-local-llm"
   },
@@ -24646,7 +24646,7 @@
     "title": "LLM locaux non censurés pour l'écriture créative : quand les auteurs en ont besoin (2026)",
     "excerpt": "Meilleurs LLM locaux non censurés, sans restriction, pour l'érotisme et le NSFW : Hermes 3 vs Dolphin 3.0, configuration Ollama et les limites éthiques.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/uncensored-local-llm-creative-writing-ethics",
     "cluster": "power-local-llm"
   },
@@ -24655,7 +24655,7 @@
     "title": "無検閲ローカルLLMと創作活動：小説家が使うべき場面（2026年版）",
     "excerpt": "小説・ダークフィクション向け無検閲ローカルLLMはHermes 3とDolphin 3.0を中心に比較。モデル5つをVRAM別に比較し、日本語で書く場合のモデル選び、LM StudioとOllamaの設定、倫理的責任まで解説。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/uncensored-local-llm-creative-writing-ethics",
     "cluster": "power-local-llm"
   },
@@ -24664,7 +24664,7 @@
     "title": "无审查本地LLM与创意写作：创作者何时需要它们（2026年）",
     "excerpt": "不受内容限制的本地LLM，适用于情色与NSFW写作：Hermes 3对比Dolphin 3.0，Ollama配置方法，以及应遵守的伦理底线。",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/uncensored-local-llm-creative-writing-ethics",
     "cluster": "power-local-llm"
   },
@@ -24673,7 +24673,7 @@
     "title": "LLMs locales sin censura para escritura creativa: cuándo los escritores los necesitan (2026)",
     "excerpt": "Los mejores LLMs locales sin censura, sin restricciones, para erótica y NSFW: Hermes 3 vs Dolphin 3.0, configuración en Ollama y los límites éticos.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/uncensored-local-llm-creative-writing-ethics",
     "cluster": "power-local-llm"
   },
@@ -24682,7 +24682,7 @@
     "title": "LLMs locais sem censura para escrita criativa: quando escritores precisam deles em 2026",
     "excerpt": "Os melhores LLMs locais sem censura, sem restrições de conteúdo, para erótica e NSFW: Hermes 3 vs Dolphin 3.0, configuração no Ollama e os limites éticos.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/uncensored-local-llm-creative-writing-ethics",
     "cluster": "power-local-llm"
   },
@@ -24691,7 +24691,7 @@
     "title": "نماذج ⁨LLM⁩ المحلية بدون قيود للكتابة الإبداعية: متى يحتاجها الكتّاب (⁨2026⁩)",
     "excerpt": "أفضل نماذج ⁨LLM⁩ محلية بدون قيود محتوى، لكتابة الإيروتيكا و⁨NSFW⁩: ⁨Hermes 3⁩ مقابل ⁨Dolphin 3.0⁩، إعداد ⁨Ollama⁩، والحدود الأخلاقية.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/uncensored-local-llm-creative-writing-ethics",
     "cluster": "power-local-llm"
   },
@@ -24700,7 +24700,7 @@
     "title": "창의적 글쓰기를 위한 무검열 로컬 LLM: 작가가 필요로 할 때 (2026)",
     "excerpt": "콘텐츠 제한이 없는 무검열 로컬 LLM으로 에로티카와 NSFW 글쓰기: Hermes 3 대 Dolphin 3.0, Ollama 설정, 그리고 지켜야 할 윤리적 한계.",
     "publishDate": "2026-05-07",
-    "dateModified": "2026-11-13",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/uncensored-local-llm-creative-writing-ethics",
     "cluster": "power-local-llm"
   },
@@ -28030,7 +28030,7 @@
     "title": "h2oGPT Review: Features, Setup, and Why the Project Is Archived",
     "excerpt": "h2oGPT is an Apache 2.0 RAG and document-chat tool from H2O.ai, archived (read-only) since February 26, 2026. Features, self-hosting steps, and H2O.ai's maintained h2oGPTe alternative.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/h2ogpt-review",
     "cluster": "power-local-llm"
   },
@@ -28039,7 +28039,7 @@
     "title": "h2oGPT-Rezension: Funktionen, Setup und warum das Projekt archiviert ist",
     "excerpt": "h2oGPT ist ein Apache-2.0-RAG- und Dokumenten-Chat-Tool von H2O.ai, seit dem 26. Februar 2026 archiviert (nur lesbar). Funktionen, Self-Hosting-Schritte und die gepflegte Alternative h2oGPTe.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/h2ogpt-review",
     "cluster": "power-local-llm"
   },
@@ -28048,7 +28048,7 @@
     "title": "h2oGPT : fonctionnalités, installation et pourquoi le projet est archivé",
     "excerpt": "h2oGPT est un outil RAG et de chat documentaire Apache 2.0 de H2O.ai, archivé (lecture seule) depuis le 26 février 2026. Fonctionnalités, auto-hébergement et l'alternative maintenue h2oGPTe.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/h2ogpt-review",
     "cluster": "power-local-llm"
   },
@@ -28057,7 +28057,7 @@
     "title": "h2oGPTレビュー：機能・セットアップ・アーカイブされた理由",
     "excerpt": "h2oGPTはH2O.ai製のApache 2.0 RAG・ドキュメントチャットツールで、2026年2月26日以降アーカイブ（読み取り専用）済みです。機能、セルフホスト手順、保守されているh2oGPTe代替案を解説します。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/h2ogpt-review",
     "cluster": "power-local-llm"
   },
@@ -28066,7 +28066,7 @@
     "title": "h2oGPT评测：功能、部署方式与项目被归档的原因",
     "excerpt": "h2oGPT是H2O.ai推出的Apache 2.0许可RAG与文档聊天工具，自2026年2月26日起已归档（只读）。本文介绍其功能、自托管步骤，以及持续维护的替代方案h2oGPTe。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/h2ogpt-review",
     "cluster": "power-local-llm"
   },
@@ -28075,7 +28075,7 @@
     "title": "h2oGPT: funciones, instalación y por qué el proyecto está archivado",
     "excerpt": "h2oGPT es una herramienta RAG y de chat documental Apache 2.0 de H2O.ai, archivada (solo lectura) desde el 26 de febrero de 2026. Funciones, autoalojamiento y la alternativa mantenida h2oGPTe.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/h2ogpt-review",
     "cluster": "power-local-llm"
   },
@@ -28084,7 +28084,7 @@
     "title": "h2oGPT: recursos, instalação e por que o projeto está arquivado",
     "excerpt": "h2oGPT é uma ferramenta RAG e de chat documental Apache 2.0 da H2O.ai, arquivada (somente leitura) desde 26 de fevereiro de 2026. Recursos, auto-hospedagem e a alternativa mantida h2oGPTe.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/h2ogpt-review",
     "cluster": "power-local-llm"
   },
@@ -28093,7 +28093,7 @@
     "title": "مراجعة h2oGPT: الميزات، الإعداد، ولماذا أُرشف المشروع",
     "excerpt": "h2oGPT أداة RAG ودردشة على المستندات برخصة Apache 2.0 من H2O.ai، مؤرشفة (للقراءة فقط) منذ 26 فبراير 2026. الميزات، خطوات الاستضافة الذاتية، وبديل h2oGPTe الذي يُصان بنشاط.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/h2ogpt-review",
     "cluster": "power-local-llm"
   },
@@ -28102,7 +28102,7 @@
     "title": "h2oGPT 리뷰: 기능, 설치 방법, 그리고 프로젝트가 아카이브된 이유",
     "excerpt": "h2oGPT는 H2O.ai가 만든 Apache 2.0 라이선스 RAG 및 문서 채팅 도구로, 2026년 2월 26일부터 아카이브(읽기 전용) 상태입니다. 기능, 자체 호스팅 방법, 그리고 계속 유지 관리되는 대안 h2oGPTe를 다룹니다.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/h2ogpt-review",
     "cluster": "power-local-llm"
   },
@@ -32483,81 +32483,81 @@
   {
     "lang": "en",
     "title": "Ekorbia Review: Free Open-Source Local AI Desktop App",
-    "excerpt": "Ekorbia is a free, MIT-licensed Rust/Tauri chat app for local AI on macOS, Windows, and Linux. Verified 2026 features, downloads, and macOS-only bundled engine.",
+    "excerpt": "Ekorbia is a free, MIT-licensed local AI app for Apple Silicon Macs with a bundled engine. Version 0.9.0 features, requirements and the end of Windows builds.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/ekorbia-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Ekorbia Review: Kostenlose Open-Source-Desktop-App für lokale KI",
-    "excerpt": "Ekorbia ist eine kostenlose, MIT-lizenzierte Rust/Tauri-Chat-App für lokale KI unter macOS, Windows und Linux. Geprüfte Funktionen, Downloads und macOS-exklusive Engine 2026.",
+    "excerpt": "Ekorbia ist eine kostenlose MIT-App für lokale KI auf Macs mit Apple Silicon. Funktionen von 0.9.0, Anforderungen und das Ende der Windows-Builds.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/ekorbia-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Ekorbia: avis sur l'app de bureau IA locale gratuite",
-    "excerpt": "Ekorbia est une app de chat Rust/Tauri gratuite sous licence MIT pour l'IA locale sur macOS, Windows et Linux. Fonctionnalités, téléchargements et moteur intégré macOS vérifiés 2026.",
+    "excerpt": "Ekorbia, app gratuite sous licence MIT pour l’IA locale sur Mac Apple Silicon : moteur intégré, fonctions de la 0.9.0, prérequis et fin de Windows.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/ekorbia-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "Ekorbiaレビュー：無料オープンソースのローカルAIデスクトップアプリ",
-    "excerpt": "EkorbiaはmacOS・Windows・Linux向けの無料MITライセンスRust/Tauriチャットアプリ。2026年に検証済みの機能、ダウンロード、macOS限定の内蔵エンジンを解説。",
+    "excerpt": "EkorbiaはApple Silicon Mac向けの無料MITライセンスのローカルAIアプリで、推論エンジンを内蔵します。0.9.0の機能、動作要件、Windows版の終了を解説します。",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/ekorbia-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "Ekorbia评测：免费开源本地AI桌面应用",
-    "excerpt": "Ekorbia是一款免费、MIT许可的Rust/Tauri聊天应用，支持macOS、Windows和Linux本地AI。已核实2026年功能、下载链接和macOS专属内置引擎。",
+    "excerpt": "Ekorbia 是面向 Apple Silicon Mac 的免费 MIT 许可本地 AI 应用，内置推理引擎。本文介绍 0.9.0 版功能、系统要求，以及 Windows 和 Linux 版本停止更新的情况。",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/ekorbia-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Ekorbia: análisis de la app de escritorio de IA local gratuita",
-    "excerpt": "Ekorbia es una app de chat Rust/Tauri gratuita bajo licencia MIT para IA local en macOS, Windows y Linux. Funciones, descargas y motor integrado exclusivo de macOS verificados en 2026.",
+    "excerpt": "Ekorbia es una app gratuita con licencia MIT para IA local en Mac con Apple Silicon y motor propio. Funciones de la 0.9.0, requisitos y fin de Windows.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/ekorbia-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Ekorbia: análise do app de IA local gratuito",
-    "excerpt": "Ekorbia é um app de chat Rust/Tauri gratuito sob licença MIT para IA local no macOS, Windows e Linux. Recursos, downloads e mecanismo embutido exclusivo do macOS verificados em 2026.",
+    "excerpt": "O Ekorbia é um app gratuito sob licença MIT para IA local em Macs com Apple Silicon e mecanismo próprio. Recursos da 0.9.0, requisitos e fim do Windows.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/ekorbia-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة Ekorbia: تطبيق مكتبي مجاني ومفتوح المصدر للذكاء الاصطناعي المحلي",
-    "excerpt": "Ekorbia تطبيق دردشة مجاني برخصة MIT مبني بـRust/Tauri للذكاء الاصطناعي المحلي على macOS وWindows وLinux. ميزات وتنزيلات ومحرك مدمج حصري لـmacOS تم التحقق منها 2026.",
+    "excerpt": "Ekorbia تطبيق مجاني برخصة MIT للذكاء الاصطناعي المحلي على أجهزة Mac بمعالج Apple Silicon وبمحرك مدمج. ميزات 0.9.0 والمتطلبات ونهاية إصدارات Windows.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/ekorbia-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "Ekorbia 리뷰: 무료 오픈소스 로컬 AI 데스크톱 앱",
-    "excerpt": "Ekorbia는 macOS·Windows·Linux용 무료 MIT 라이선스 Rust/Tauri 채팅 앱입니다. 2026년 검증된 기능, 다운로드, macOS 전용 내장 엔진을 확인하세요.",
+    "excerpt": "Ekorbia는 Apple Silicon Mac용 무료 MIT 라이선스 로컬 AI 앱으로 추론 엔진을 내장합니다. 0.9.0의 기능, 요구 사항, Windows와 Linux 빌드 종료를 정리합니다.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/ekorbia-review",
     "cluster": "power-local-llm"
   },
@@ -33214,7 +33214,7 @@
     "title": "AI on Device Review: A $4.99 Apple Intelligence-Only App",
     "excerpt": "AI on Device review: $4.99 one-time iPhone/Mac app running an offline 3B 2-bit model. Requires an Apple Intelligence-compatible device (iOS/macOS 26+). Honest look at the rating count and update history.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/ai-on-device-review",
     "cluster": "power-local-llm"
   },
@@ -33223,7 +33223,7 @@
     "title": "AI-on-Device-Rezension: Eine 4,99-$-App nur für Apple Intelligence",
     "excerpt": "AI-on-Device-Rezension: 4,99-$-Einmalkauf-App für iPhone/Mac mit offline laufendem 3B-2-Bit-Modell. Erfordert ein Apple-Intelligence-kompatibles Gerät (iOS/macOS 26+). Ehrlicher Blick auf Bewertungszahl und Update-Historie.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/ai-on-device-review",
     "cluster": "power-local-llm"
   },
@@ -33232,7 +33232,7 @@
     "title": "AI on Device en test: une app à 4,99 $ réservée à Apple Intelligence",
     "excerpt": "AI on Device en test : app à 4,99 $ (achat unique) pour iPhone/Mac exécutant un modèle 3B en 2 bits hors ligne. Nécessite un appareil compatible Apple Intelligence (iOS/macOS 26+). Regard honnête sur le nombre d'avis et l'historique des mises à jour.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/ai-on-device-review",
     "cluster": "power-local-llm"
   },
@@ -33241,7 +33241,7 @@
     "title": "AI on Deviceレビュー:Apple Intelligence専用の4.99ドルアプリ",
     "excerpt": "AI on Deviceレビュー:iPhone/Mac向け4.99ドル(一括払い)アプリ、オフラインで動作する3B・2ビットモデルを搭載。Apple Intelligence対応デバイス(iOS/macOS 26+)が必須。評価件数と更新履歴を正直に検証。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/ai-on-device-review",
     "cluster": "power-local-llm"
   },
@@ -33250,7 +33250,7 @@
     "title": "AI on Device 评测:一款仅限 Apple Intelligence 的 4.99 美元应用",
     "excerpt": "AI on Device 评测:iPhone/Mac 上一次性支付 4.99 美元的应用,离线运行 3B、2 位模型。需要支持 Apple Intelligence 的设备(iOS/macOS 26+)。对评价数量和更新历史的诚实审视。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/ai-on-device-review",
     "cluster": "power-local-llm"
   },
@@ -33259,7 +33259,7 @@
     "title": "AI on Device: reseña de una app de 4,99 $ solo para Apple Intelligence",
     "excerpt": "AI on Device, reseña: app de $4.99 (pago único) para iPhone/Mac con un modelo 3B en 2 bits sin conexión. Requiere un dispositivo compatible con Apple Intelligence (iOS/macOS 26+). Mirada honesta al número de valoraciones y al historial de actualizaciones.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/ai-on-device-review",
     "cluster": "power-local-llm"
   },
@@ -33268,7 +33268,7 @@
     "title": "AI on Device: análise de um app de $4,99 só para Apple Intelligence",
     "excerpt": "AI on Device, análise: app de $4,99 (compra única) para iPhone/Mac com um modelo 3B em 2 bits offline. Requer um dispositivo compatível com Apple Intelligence (iOS/macOS 26+). Olhar honesto sobre o número de avaliações e o histórico de atualizações.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/ai-on-device-review",
     "cluster": "power-local-llm"
   },
@@ -33277,7 +33277,7 @@
     "title": "مراجعة AI on Device: تطبيق بـ4.99 دولار مخصص لـApple Intelligence فقط",
     "excerpt": "مراجعة AI on Device: تطبيق بـ4.99 دولار (شراء لمرة واحدة) لأجهزة iPhone/Mac يشغّل نموذج 3B بدقة 2 بت دون اتصال. يتطلب جهازًا متوافقًا مع Apple Intelligence (iOS/macOS 26+). نظرة صادقة على عدد التقييمات وسجل التحديثات.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/ai-on-device-review",
     "cluster": "power-local-llm"
   },
@@ -33286,7 +33286,7 @@
     "title": "AI on Device 리뷰: Apple Intelligence 전용 4.99달러 앱",
     "excerpt": "AI on Device 리뷰: iPhone/Mac용 4.99달러(일회성 구매) 앱으로 오프라인에서 3B, 2비트 모델을 실행합니다. Apple Intelligence 호환 기기(iOS/macOS 26+) 필요. 평가 수와 업데이트 이력에 대한 솔직한 검토.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/ai-on-device-review",
     "cluster": "power-local-llm"
   },
@@ -33538,7 +33538,7 @@
     "title": "Open Felix Review: A Local-First Mac AI Agent",
     "excerpt": "Open Felix is a free, open-source macOS agent that runs Qwen locally via MLX with optional cloud escalation to Claude, Gemini, or GPT-4o. Here is what it actually does.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/open-felix-review",
     "cluster": "power-local-llm"
   },
@@ -33547,7 +33547,7 @@
     "title": "Open Felix Review: Ein lokal-first Mac-KI-Agent",
     "excerpt": "Open Felix ist ein kostenloser, quelloffener macOS-Agent, der Qwen lokal über MLX ausführt — mit optionaler Cloud-Eskalation zu Claude, Gemini oder GPT-4o. Hier die Fakten.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/open-felix-review",
     "cluster": "power-local-llm"
   },
@@ -33556,7 +33556,7 @@
     "title": "Open Felix: test de l'agent IA local pour Mac",
     "excerpt": "Open Felix est un agent macOS gratuit et open source qui exécute Qwen localement via MLX, avec escalade cloud optionnelle vers Claude, Gemini ou GPT-4o. Voici les faits.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/open-felix-review",
     "cluster": "power-local-llm"
   },
@@ -33565,7 +33565,7 @@
     "title": "Open Felixレビュー：ローカルMac AIエージェント",
     "excerpt": "Open FelixはMLX経由でQwenをローカル実行する無料・オープンソースのmacOSエージェント。Claude、Gemini、GPT-4oへのクラウドエスカレーションも設定可能。事実だけをまとめました。",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/open-felix-review",
     "cluster": "power-local-llm"
   },
@@ -33574,7 +33574,7 @@
     "title": "Open Felix评测：本地Mac AI代理",
     "excerpt": "Open Felix是一款免费开源的macOS代理，通过MLX本地运行Qwen，并可选升级到Claude、Gemini或GPT-4o等云端模型。以下是实际情况。",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/open-felix-review",
     "cluster": "power-local-llm"
   },
@@ -33583,7 +33583,7 @@
     "title": "Open Felix: reseña del agente de IA local para Mac",
     "excerpt": "Open Felix es un agente macOS gratuito y de código abierto que ejecuta Qwen localmente vía MLX, con escalado opcional a Claude, Gemini o GPT-4o. Estos son los hechos.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/open-felix-review",
     "cluster": "power-local-llm"
   },
@@ -33592,7 +33592,7 @@
     "title": "Open Felix: análise do agente de IA local para Mac",
     "excerpt": "Open Felix é um agente macOS gratuito e de código aberto que roda Qwen localmente via MLX, com escalonamento opcional para Claude, Gemini ou GPT-4o. Veja os fatos.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/open-felix-review",
     "cluster": "power-local-llm"
   },
@@ -33601,7 +33601,7 @@
     "title": "مراجعة Open Felix: وكيل ذكاء اصطناعي محلي لـ Mac",
     "excerpt": "Open Felix وكيل macOS مجاني ومفتوح المصدر يُشغّل Qwen محليًا عبر MLX، مع تصعيد اختياري إلى Claude أو Gemini أو GPT-4o. إليك الحقائق فقط.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/open-felix-review",
     "cluster": "power-local-llm"
   },
@@ -33610,7 +33610,7 @@
     "title": "Open Felix 리뷰: 로컬 우선 Mac AI 에이전트",
     "excerpt": "Open Felix는 MLX를 통해 Qwen을 로컬로 실행하는 무료 오픈소스 macOS 에이전트입니다. Claude, Gemini, GPT-4o로의 선택적 클라우드 확장도 지원합니다. 사실만 정리했습니다.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/open-felix-review",
     "cluster": "power-local-llm"
   },
@@ -54031,7 +54031,7 @@
     "title": "Laria Review: Paid Android AI Assistant With Local Models",
     "excerpt": "Laria review: paid, closed-source Android AI assistant with downloadable local models, optional cloud providers, image tools and AI identities.",
     "publishDate": "2026-10-26",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/laria-review",
     "cluster": "power-local-llm"
   },
@@ -54040,7 +54040,7 @@
     "title": "Laria-Rezension: Bezahlter Android-KI-Assistent mit lokalen Modellen",
     "excerpt": "Laria-Rezension: kostenpflichtiger, nicht quelloffener Android-KI-Assistent mit lokalen Modellen, optionalen Cloud-Anbietern und Bildwerkzeugen.",
     "publishDate": "2026-10-26",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/laria-review",
     "cluster": "power-local-llm"
   },
@@ -54049,7 +54049,7 @@
     "title": "Test de Laria : assistant IA payant pour Android avec modèles locaux",
     "excerpt": "Test de Laria : assistant IA Android payant et à code fermé, avec modèles locaux téléchargeables, fournisseurs cloud optionnels et outils d’image.",
     "publishDate": "2026-10-26",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/laria-review",
     "cluster": "power-local-llm"
   },
@@ -54058,7 +54058,7 @@
     "title": "Laria レビュー:ローカルモデル対応の有料Android向けAIアシスタント",
     "excerpt": "Laria レビュー:ダウンロード可能なローカルモデル、任意のクラウド連携、画像ツールを備えた、有料でソース非公開のAndroid向けAIアシスタントを解説します。",
     "publishDate": "2026-10-26",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/laria-review",
     "cluster": "power-local-llm"
   },
@@ -54067,7 +54067,7 @@
     "title": "Laria 评测:支持本地模型的付费 Android AI 助手",
     "excerpt": "Laria 评测:付费、闭源的 Android AI 助手,支持可下载的本地模型、可选云端服务商和图像工具,AI 身份可自定义,并说明哪些信息未经核实。",
     "publishDate": "2026-10-26",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/laria-review",
     "cluster": "power-local-llm"
   },
@@ -54076,7 +54076,7 @@
     "title": "Reseña de Laria: asistente de IA de pago para Android con modelos locales",
     "excerpt": "Reseña de Laria: asistente de IA Android de pago y código cerrado, con modelos locales descargables, proveedores en la nube opcionales e imagen.",
     "publishDate": "2026-10-26",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/laria-review",
     "cluster": "power-local-llm"
   },
@@ -54085,7 +54085,7 @@
     "title": "Análise do Laria: assistente de IA pago para Android com modelos locais",
     "excerpt": "Análise do Laria: assistente de IA Android pago e de código fechado, com modelos locais baixáveis, provedores na nuvem opcionais e ferramentas de imagem.",
     "publishDate": "2026-10-26",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/laria-review",
     "cluster": "power-local-llm"
   },
@@ -54094,7 +54094,7 @@
     "title": "مراجعة Laria: مساعد ذكاء اصطناعي مدفوع لنظام Android مع نماذج محلية",
     "excerpt": "مراجعة Laria: مساعد ذكاء اصطناعي مدفوع ومغلق المصدر لـ Android، مع نماذج محلية قابلة للتنزيل ومزودين سحابيين اختياريين وأدوات للصور وهويات مخصصة.",
     "publishDate": "2026-10-26",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/laria-review",
     "cluster": "power-local-llm"
   },
@@ -54103,7 +54103,7 @@
     "title": "Laria 리뷰: 로컬 모델을 쓰는 유료 Android AI 어시스턴트",
     "excerpt": "Laria 리뷰: 다운로드형 로컬 모델, 선택형 클라우드 제공업체, 이미지 도구를 갖춘 유료 비공개 소스 Android AI 어시스턴트를 다룹니다.",
     "publishDate": "2026-10-26",
-    "dateModified": "2026-10-26",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/laria-review",
     "cluster": "power-local-llm"
   },
@@ -60590,81 +60590,81 @@
   {
     "lang": "en",
     "title": "claude-code-local Review: Run Claude Code on a Local Model",
-    "excerpt": "claude-code-local is an unofficial, open-source MLX server that lets the Claude Code CLI run against local open-weight models on Apple Silicon, not Anthropic's Claude.",
+    "excerpt": "claude-code-local is an unofficial, open-source server that lets the Claude Code CLI run on local open-weight models on Mac, Linux or Windows.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/claude-code-local-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "claude-code-local Review: Claude Code auf einem lokalen Modell betreiben",
-    "excerpt": "claude-code-local ist ein inoffizieller, quelloffener MLX-Server, mit dem die Claude-Code-CLI gegen lokale offene Modelle auf Apple Silicon läuft — nicht gegen Anthropics Claude.",
+    "excerpt": "claude-code-local: inoffizieller Open-Source-Server, mit dem die Claude-Code-CLI auf Mac, Linux oder Windows mit lokalen offenen Modellen läuft.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/claude-code-local-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "claude-code-local: avis sur l'exécution de Claude Code en local",
-    "excerpt": "claude-code-local est un serveur MLX open source non officiel qui permet à la CLI Claude Code de fonctionner avec des modèles ouverts locaux sur Apple Silicon, pas avec le Claude d'Anthropic.",
+    "excerpt": "claude-code-local : serveur open source non officiel qui fait fonctionner la CLI Claude Code avec des modèles ouverts locaux sur Mac, Linux ou Windows.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/claude-code-local-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "claude-code-localレビュー: Claude Codeをローカルモデルで動かす",
-    "excerpt": "claude-code-localは、Claude Code CLIをApple Silicon上のローカルなオープンウェイトモデルに対して動かせる非公式・オープンソースのMLXサーバーです。Anthropic製のClaudeではありません。",
+    "excerpt": "claude-code-localは非公式のオープンソースサーバーです。Mac、Linux、Windowsで、Claude Code CLIをローカルのオープンモデルで動かせます。",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/claude-code-local-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "claude-code-local 评测：在本地模型上运行 Claude Code",
-    "excerpt": "claude-code-local 是一个非官方的开源 MLX 服务器，让 Claude Code CLI 可以在 Apple Silicon 上运行本地开源权重模型，而非 Anthropic 的 Claude 模型。",
+    "excerpt": "claude-code-local是非官方开源服务器，让Claude Code CLI在Mac、Linux或Windows上用本地开放权重模型运行，而不是调用Anthropic的云端Claude。",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/claude-code-local-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "claude-code-local Review: ejecuta Claude Code con un modelo local",
-    "excerpt": "claude-code-local es un servidor MLX no oficial y de código abierto que permite que la CLI de Claude Code funcione con modelos locales de peso abierto en Apple Silicon, no con el Claude real de Anthropic.",
+    "excerpt": "claude-code-local: servidor no oficial y de código abierto para usar la CLI de Claude Code en local con modelos abiertos en Mac, Linux o Windows.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/claude-code-local-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Avaliação do claude-code-local: Rode o Claude Code em um Modelo Local",
-    "excerpt": "O claude-code-local é um servidor MLX não oficial e open source que permite rodar a CLI do Claude Code contra modelos open-weight locais no Apple Silicon, não o Claude da Anthropic.",
+    "excerpt": "claude-code-local: servidor open source não oficial que roda a CLI do Claude Code com modelos abertos locais em um computador com Mac, Linux ou Windows.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/claude-code-local-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة claude-code-local: تشغيل Claude Code على نموذج محلي",
-    "excerpt": "claude-code-local خادم MLX غير رسمي ومفتوح المصدر يتيح لأداة Claude Code CLI العمل مع نماذج مفتوحة الأوزان محليًا على Apple Silicon، وليس نموذج Claude الفعلي من Anthropic.",
+    "excerpt": "claude-code-local خادم مفتوح المصدر غير رسمي يتيح تشغيل واجهة Claude Code مع نماذج مفتوحة محلية على Mac أو Linux أو Windows.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/claude-code-local-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "claude-code-local 리뷰: 로컬 모델로 Claude Code 실행하기",
-    "excerpt": "claude-code-local은 Claude Code CLI가 Anthropic의 Claude가 아닌 Apple Silicon 기반 로컬 오픈 웨이트 모델과 연동되도록 해주는 비공식 오픈소스 MLX 서버입니다.",
+    "excerpt": "claude-code-local은 비공식 오픈소스 서버로, Claude Code CLI를 Mac, Linux, Windows에서 로컬 오픈 모델로 실행하게 해 줍니다.",
     "publishDate": "2026-09-19",
-    "dateModified": "2026-09-19",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/claude-code-local-review",
     "cluster": "power-local-llm"
   },
@@ -62293,7 +62293,7 @@
     "title": "OpenMontage Review: Open-Source Agentic Video Production With Your AI Coding Assistant",
     "excerpt": "OpenMontage review: open-source toolkit that lets your AI coding assistant script, generate and render videos. Setup, costs and limits covered.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/openmontage-review",
     "cluster": "power-local-llm"
   },
@@ -62302,7 +62302,7 @@
     "title": "OpenMontage Review: Open-Source-Videoproduktion mit Ihrem KI-Coding-Assistenten",
     "excerpt": "OpenMontage Review: Open-Source-Toolkit, mit dem Ihr KI-Coding-Assistent Videos skriptet, erzeugt und rendert – mit Setup, Kosten und Grenzen.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/openmontage-review",
     "cluster": "power-local-llm"
   },
@@ -62311,7 +62311,7 @@
     "title": "Test d’OpenMontage : production vidéo agentique open source avec votre assistant de code IA",
     "excerpt": "Test d’OpenMontage : boîte à outils open source où votre assistant de code IA écrit, génère et rend des vidéos. Installation, coûts, limites.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/openmontage-review",
     "cluster": "power-local-llm"
   },
@@ -62320,7 +62320,7 @@
     "title": "OpenMontageレビュー：AIコーディングアシスタントで動かすオープンソースのエージェント型動画制作",
     "excerpt": "OpenMontageレビュー：AIコーディングアシスタントが動画のリサーチから脚本、生成、レンダリングまで行うAGPL-3.0のOSS。導入手順、費用、制約を解説。",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/openmontage-review",
     "cluster": "power-local-llm"
   },
@@ -62329,7 +62329,7 @@
     "title": "OpenMontage评测：由AI编程助手驱动的开源智能体视频制作系统",
     "excerpt": "OpenMontage评测：由AI编程助手完成视频调研、脚本、素材生成与渲染的AGPL-3.0开源工具包，含安装步骤、费用、数据流向与局限。",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/openmontage-review",
     "cluster": "power-local-llm"
   },
@@ -62338,7 +62338,7 @@
     "title": "Reseña de OpenMontage: producción de vídeo agéntica de código abierto con tu asistente de programación con IA",
     "excerpt": "Reseña de OpenMontage: kit de código abierto con el que tu asistente de IA guioniza, genera y renderiza vídeos. Instalación, costes y límites.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/openmontage-review",
     "cluster": "power-local-llm"
   },
@@ -62347,7 +62347,7 @@
     "title": "Análise do OpenMontage: produção de vídeo agêntica de código aberto com seu assistente de programação com IA",
     "excerpt": "Análise do OpenMontage: kit de código aberto em que seu assistente de IA roteiriza, gera e renderiza vídeos. Veja instalação, custos e limites.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/openmontage-review",
     "cluster": "power-local-llm"
   },
@@ -62356,7 +62356,7 @@
     "title": "مراجعة OpenMontage: إنتاج فيديو بالوكلاء مفتوح المصدر مع مساعد البرمجة بالذكاء الاصطناعي",
     "excerpt": "مراجعة OpenMontage: مجموعة أدوات مفتوحة المصدر يكتب فيها مساعد الذكاء الاصطناعي سيناريو الفيديو ويولّده ويصيّره، مع التثبيت والتكاليف والحدود.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/openmontage-review",
     "cluster": "power-local-llm"
   },
@@ -62365,7 +62365,7 @@
     "title": "OpenMontage 리뷰: AI 코딩 어시스턴트로 구동하는 오픈소스 에이전트형 영상 제작",
     "excerpt": "OpenMontage 리뷰: AI 코딩 어시스턴트가 영상 조사부터 대본, 생성, 렌더링까지 맡는 AGPL-3.0 오픈소스. 설치, 비용, 한계를 다룹니다.",
     "publishDate": "2026-10-17",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/openmontage-review",
     "cluster": "power-local-llm"
   },
@@ -71122,7 +71122,7 @@
     "title": "Best Local LLM for Document Summarization?",
     "excerpt": "Gemma 4 12B (256K context, 8 GB) is the best starting point for local summarization on Ollama; Qwen3.8 27B and Gemma 4 31B suit 24 GB GPUs.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/prompt-bites/best-local-llm-document-summarization",
     "cluster": "prompt-bites"
   },
@@ -71131,7 +71131,7 @@
     "title": "Das beste lokale LLM für Dokumentenzusammenfassung?",
     "excerpt": "Gemma 4 12B (256K Kontext, 8 GB) ist der beste Einstieg für lokale Zusammenfassungen mit Ollama; Qwen3.8 27B und Gemma 4 31B passen zu 24-GB-GPUs.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-bites/best-local-llm-document-summarization",
     "cluster": "prompt-bites"
   },
@@ -71140,7 +71140,7 @@
     "title": "Quel est le meilleur LLM local pour la synthèse de documents ?",
     "excerpt": "Gemma 4 12B (contexte 256K, 8 Go) est le meilleur point de départ pour résumer en local avec Ollama ; Qwen3.8 27B et Gemma 4 31B visent les GPU de 24 Go.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-bites/best-local-llm-document-summarization",
     "cluster": "prompt-bites"
   },
@@ -71149,7 +71149,7 @@
     "title": "文書要約に最適なローカルLLMは?",
     "excerpt": "Ollamaでのローカル要約は Gemma 4 12B（256Kコンテキスト、8 GB）が最適な出発点。24 GB GPUなら Qwen3.8 27B と Gemma 4 31B が適しています。",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-bites/best-local-llm-document-summarization",
     "cluster": "prompt-bites"
   },
@@ -71158,7 +71158,7 @@
     "title": "文档摘要的最佳本地 LLM 是什么？",
     "excerpt": "在 Ollama 上做本地摘要，Gemma 4 12B（256K 上下文，8 GB）是最佳起点；24 GB 显卡可选 Qwen3.8 27B 和 Gemma 4 31B。",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-bites/best-local-llm-document-summarization",
     "cluster": "prompt-bites"
   },
@@ -71167,7 +71167,7 @@
     "title": "¿Cuál es el Mejor LLM Local para Resumir Documentos?",
     "excerpt": "Gemma 4 12B (contexto de 256K, 8 GB) es el mejor punto de partida para resumir en local con Ollama; Qwen3.8 27B y Gemma 4 31B encajan en GPU de 24 GB.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-bites/best-local-llm-document-summarization",
     "cluster": "prompt-bites"
   },
@@ -71176,7 +71176,7 @@
     "title": "Qual o Melhor LLM Local para Resumo de Documentos?",
     "excerpt": "Gemma 4 12B (contexto de 256K, 8 GB) é o melhor ponto de partida para resumir localmente com o Ollama; Qwen3.8 27B e Gemma 4 31B servem para GPUs de 24 GB.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/pt/prompt-bites/best-local-llm-document-summarization",
     "cluster": "prompt-bites"
   },
@@ -71185,7 +71185,7 @@
     "title": "أفضل LLM محلي لتلخيص المستندات؟",
     "excerpt": "نموذج Gemma 4 12B (سياق 256K وحجم 8 GB) هو أفضل نقطة بداية للتلخيص المحلي على Ollama؛ ويناسب Qwen3.8 27B وGemma 4 31B بطاقات 24 GB.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-bites/best-local-llm-document-summarization",
     "cluster": "prompt-bites"
   },
@@ -71194,7 +71194,7 @@
     "title": "문서 요약을 위한 최적의 로컬 LLM은?",
     "excerpt": "Ollama 로컬 요약의 출발점은 Gemma 4 12B(256K 컨텍스트, 8 GB)입니다. 24 GB GPU에는 Qwen3.8 27B와 Gemma 4 31B가 적합합니다.",
     "publishDate": "2026-07-14",
-    "dateModified": "2026-10-17",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-bites/best-local-llm-document-summarization",
     "cluster": "prompt-bites"
   },
@@ -79060,7 +79060,7 @@
     "title": "Renogy: Balcony Solar Company Profile",
     "excerpt": "Company profile for Renogy: history, ownership, product range, and role in the balcony solar market.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/balcony-solar/renogy-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79069,7 +79069,7 @@
     "title": "Renogy: Unternehmensprofil Balkonkraftwerk",
     "excerpt": "Unternehmensprofil zu Renogy: Geschichte, Eigentümerstruktur, Produktpalette und Rolle im Markt für Balkonkraftwerke.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/de/balcony-solar/renogy-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79078,7 +79078,7 @@
     "title": "Renogy : profil d'entreprise solaire de balcon",
     "excerpt": "Profil d'entreprise de Renogy : historique, actionnariat, gamme de produits et rôle sur le marché du solaire de balcon.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/fr/balcony-solar/renogy-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79087,7 +79087,7 @@
     "title": "Renogy:ベランダ太陽光発電の企業プロフィール",
     "excerpt": "Renogyの企業プロフィールです。沿革、資本構成、製品ラインナップ、ベランダ太陽光市場における位置づけを紹介します。",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/ja/balcony-solar/renogy-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79096,7 +79096,7 @@
     "title": "Renogy:阳台光伏企业档案",
     "excerpt": "Renogy企业档案:公司历史、股权结构、产品系列,以及在阳台光伏市场中的角色。",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/zh/balcony-solar/renogy-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79105,7 +79105,7 @@
     "title": "Renogy: perfil de empresa de solar de balcón",
     "excerpt": "Perfil de empresa de Renogy: historia, propiedad, gama de productos y su papel en el mercado de solar de balcón.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/es/balcony-solar/renogy-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79114,7 +79114,7 @@
     "title": "Renogy: perfil da empresa de solar de varanda",
     "excerpt": "Perfil da empresa Renogy: história, propriedade, linha de produtos e papel no mercado de solar de varanda.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/pt/balcony-solar/renogy-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79123,7 +79123,7 @@
     "title": "Renogy: ملف الشركة للطاقة الشمسية للشرفات",
     "excerpt": "ملف شركة Renogy: التاريخ والملكية وتشكيلة المنتجات ودورها في سوق الطاقة الشمسية للشرفات.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/ar/balcony-solar/renogy-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79132,7 +79132,7 @@
     "title": "Renogy: 발코니 태양광 기업 프로필",
     "excerpt": "Renogy의 기업 프로필입니다. 연혁, 소유 구조, 제품 라인업, 그리고 발코니 태양광 시장에서의 역할을 소개합니다.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/ko/balcony-solar/renogy-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79141,7 +79141,7 @@
     "title": "ALLPOWERS: Balcony Solar Company Profile",
     "excerpt": "Company profile for ALLPOWERS: history, ownership, product range, and role in the balcony solar market.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/balcony-solar/allpowers-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79150,7 +79150,7 @@
     "title": "ALLPOWERS: Unternehmensprofil Balkonkraftwerk",
     "excerpt": "Unternehmensprofil zu ALLPOWERS: Geschichte, Eigentümerstruktur, Produktpalette und Rolle im Markt für Balkonkraftwerke.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/de/balcony-solar/allpowers-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79159,7 +79159,7 @@
     "title": "ALLPOWERS : profil d'entreprise solaire de balcon",
     "excerpt": "Profil d'entreprise d'ALLPOWERS : historique, actionnariat, gamme de produits et rôle sur le marché du solaire de balcon.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/fr/balcony-solar/allpowers-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79168,7 +79168,7 @@
     "title": "ALLPOWERS:ベランダ太陽光発電の企業プロフィール",
     "excerpt": "ALLPOWERSの企業プロフィールです。沿革、資本構成、製品ラインナップ、ベランダ太陽光市場における位置づけを紹介します。",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/ja/balcony-solar/allpowers-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79177,7 +79177,7 @@
     "title": "ALLPOWERS:阳台光伏企业档案",
     "excerpt": "ALLPOWERS企业档案:公司历史、股权结构、产品系列,以及在阳台光伏市场中的角色。",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/zh/balcony-solar/allpowers-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79186,7 +79186,7 @@
     "title": "ALLPOWERS: perfil de empresa de solar de balcón",
     "excerpt": "Perfil de empresa de ALLPOWERS: historia, propiedad, gama de productos y su papel en el mercado de solar de balcón.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/es/balcony-solar/allpowers-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79195,7 +79195,7 @@
     "title": "ALLPOWERS: perfil da empresa de solar de varanda",
     "excerpt": "Perfil da empresa ALLPOWERS: história, propriedade, linha de produtos e papel no mercado de solar de varanda.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/pt/balcony-solar/allpowers-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79204,7 +79204,7 @@
     "title": "ALLPOWERS: ملف الشركة للطاقة الشمسية للشرفات",
     "excerpt": "ملف شركة ALLPOWERS: التاريخ والملكية وتشكيلة المنتجات ودورها في سوق الطاقة الشمسية للشرفات.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/ar/balcony-solar/allpowers-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -79213,7 +79213,7 @@
     "title": "ALLPOWERS: 발코니 태양광 기업 프로필",
     "excerpt": "ALLPOWERS의 기업 프로필입니다. 연혁, 소유 구조, 제품 라인업, 그리고 발코니 태양광 시장에서의 역할을 소개합니다.",
     "publishDate": "2026-08-30",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/ko/balcony-solar/allpowers-balcony-solar",
     "cluster": "balcony-solar"
   },
@@ -81490,7 +81490,7 @@
     "title": "GEEKOM A9 Max Review (2026): Is It the Best Mini PC for Local AI?",
     "excerpt": "GEEKOM A9 Max review 2026: Ryzen AI 9 HX 370/HX 470, Radeon 890M, up to 128GB DDR5, config prices. Runs Home Assistant + 7B–13B local LLM; premium verdict.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/smart-home/geekom-a9-max-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81499,7 +81499,7 @@
     "title": "GEEKOM-A9-Max-Rezension (2026): Der beste Mini-PC für lokale KI?",
     "excerpt": "GEEKOM A9 Max Rezension 2026: Ryzen AI 9 HX 370/HX 470, Radeon 890M, bis 128 GB DDR5, Preis je Variante. Home Assistant + 7B–13B-LLM, Urteil zum Aufpreis.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/de/smart-home/geekom-a9-max-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81508,7 +81508,7 @@
     "title": "Test GEEKOM A9 Max (2026) : le meilleur mini-PC pour l'IA locale ?",
     "excerpt": "Test GEEKOM A9 Max 2026 : Ryzen AI 9 HX 370/HX 470, Radeon 890M, 128 Go DDR5 max, prix par config. Home Assistant + LLM 7B–13B, verdict sur le surcoût.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/fr/smart-home/geekom-a9-max-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81517,7 +81517,7 @@
     "title": "GEEKOM A9 Max レビュー（2026）：ローカルAIに最適なミニPCか？",
     "excerpt": "GEEKOM A9 Maxレビュー2026：Ryzen AI 9 HX 370/HX 470、Radeon 890M、最大128GB DDR5。HA＋7B〜13Bのローカルモデル実行、価格に見合うか判定。",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/ja/smart-home/geekom-a9-max-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81526,7 +81526,7 @@
     "title": "GEEKOM A9 Max 评测（2026）：本地AI最佳迷你主机？",
     "excerpt": "GEEKOM A9 Max评测2026：Ryzen AI 9 HX 370/HX 470，Radeon 890M，最高128GB DDR5。运行Home Assistant加7B–13B本地LLM，评判溢价是否值得。",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/zh/smart-home/geekom-a9-max-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81535,7 +81535,7 @@
     "title": "Análisis del GEEKOM A9 Max (2026): ¿el mejor mini PC para IA local?",
     "excerpt": "Análisis GEEKOM A9 Max 2026: Ryzen AI 9 HX 370/470, Radeon 890M, hasta 128GB DDR5, precio por config. Home Assistant + LLM 7B–13B, ¿vale el sobreprecio?",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/es/smart-home/geekom-a9-max-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81544,7 +81544,7 @@
     "title": "Análise do GEEKOM A9 Max (2026): o melhor mini PC para IA local?",
     "excerpt": "Análise GEEKOM A9 Max 2026: Ryzen AI 9 HX 370/470, Radeon 890M, até 128 GB DDR5, preço por config. Home Assistant + LLM 7B–13B, vale o preço premium?",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/pt/smart-home/geekom-a9-max-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81553,7 +81553,7 @@
     "title": "مراجعة GEEKOM A9 Max (2026): هل هو الأفضل للذكاء الاصطناعي المحلي؟",
     "excerpt": "مراجعة GEEKOM A9 Max 2026: Ryzen AI 9 HX 370/470، Radeon 890M، حتى 128GB DDR5، السعر لكل تكوين. يشغّل Home Assistant مع LLM 7B–13B؛ هل يستحق السعر؟",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/ar/smart-home/geekom-a9-max-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81562,7 +81562,7 @@
     "title": "GEEKOM A9 Max 리뷰(2026): 로컬 AI에 최적인 미니PC인가?",
     "excerpt": "GEEKOM A9 Max 리뷰 2026: Ryzen AI 9 HX 370/470, Radeon 890M, 최대 128GB DDR5. HA와 7B–13B 로컬 LLM 실행, 가격 판단.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/ko/smart-home/geekom-a9-max-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81571,7 +81571,7 @@
     "title": "Beelink SER8 Review: One Box for Home Assistant + Local LLM (2026)",
     "excerpt": "Beelink SER8 runs Home Assistant, Frigate + a 7B local LLM on one box. Ryzen 7 8845HS · $799 list for the 24GB/1TB config · 32GB vs 64GB verdict inside.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/smart-home/beelink-ser8-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81580,7 +81580,7 @@
     "title": "Beelink SER8 Test: Ein Gerät für Home Assistant + lokales LLM (2026)",
     "excerpt": "Beelink SER8 betreibt Home Assistant, Frigate und ein 7B-LLM auf einer Box. Ryzen 7 8845HS · 799 $ Listenpreis für die Konfiguration 24GB/1TB · 32GB vs. 64GB — Kaufempfehlung innen.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/de/smart-home/beelink-ser8-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81589,7 +81589,7 @@
     "title": "Test Beelink SER8 : une box pour Home Assistant + LLM local (2026)",
     "excerpt": "Beelink SER8 : Home Assistant, Frigate et un LLM 7B local sur une seule machine. Ryzen 7 8845HS · 799 $ prix catalogue pour la config 24 Go/1 To · 32 Go vs 64 Go, verdict inclus.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/fr/smart-home/beelink-ser8-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81598,7 +81598,7 @@
     "title": "Beelink SER8レビュー: Home Assistant + ローカルLLMを1台で（2026）",
     "excerpt": "Beelink SER8：Home Assistant、Frigate、7Bローカルモデルを1台で動かせます。Ryzen 7 8845HS · $799定価（24GB/1TB構成）· 32GB対64GB — 判定あり。",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/ja/smart-home/beelink-ser8-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81607,7 +81607,7 @@
     "title": "Beelink SER8评测：一台搞定Home Assistant + 本地LLM（2026）",
     "excerpt": "Beelink SER8：一台运行Home Assistant、Frigate和7B本地LLM。Ryzen 7 8845HS · $799定价（24GB/1TB配置）· 32GB对64GB，附购买建议。",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/zh/smart-home/beelink-ser8-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81616,7 +81616,7 @@
     "title": "Beelink SER8: una caja para Home Assistant + LLM local (2026)",
     "excerpt": "Beelink SER8: Home Assistant, Frigate y un LLM 7B local en una caja. Ryzen 7 8845HS · $799 precio lista de la config 24GB/1TB · 32GB vs 64GB — veredicto incluido.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/es/smart-home/beelink-ser8-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81625,7 +81625,7 @@
     "title": "Beelink SER8: uma caixa para Home Assistant + LLM local (2026)",
     "excerpt": "Beelink SER8 roda Home Assistant, Frigate e um LLM 7B local em uma caixa. Ryzen 7 8845HS · US$ 799 preço tabela da config 24GB/1TB · 32GB vs 64GB — veredito incluído.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/pt/smart-home/beelink-ser8-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81634,7 +81634,7 @@
     "title": "مراجعة Beelink SER8: جهاز واحد لـ Home Assistant + LLM محلي (2026)",
     "excerpt": "يُشغّل Beelink SER8 كلًّا من Home Assistant وFrigate ونموذج 7B محلي على جهاز واحد. Ryzen 7 8845HS · $799 سعر قائمة لتكوين 24GB/1TB · 32GB مقابل 64GB — الحكم بالداخل.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/ar/smart-home/beelink-ser8-local-ai-review",
     "cluster": "smart-home"
   },
@@ -81643,7 +81643,7 @@
     "title": "Beelink SER8 리뷰: Home Assistant + 로컬 LLM을 한 대로 (2026)",
     "excerpt": "Beelink SER8: Home Assistant, Frigate, 7B 로컬 LLM을 한 대로. Ryzen 7 8845HS · $799 정가(24GB/1TB 구성) · 32GB 대 64GB — 구매 판정 포함.",
     "publishDate": "2026-07-03",
-    "dateModified": "2026-10-25",
+    "dateModified": "2026-12-13",
     "url": "/ko/smart-home/beelink-ser8-local-ai-review",
     "cluster": "smart-home"
   },

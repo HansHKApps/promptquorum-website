@@ -1943,7 +1943,7 @@
       "images": []
     },
     "best-laptops-local-llm": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -1965,7 +1965,7 @@
         },
         {
           "url": "/images/best-laptops-local-llm-comparison-table-hero-en.webp",
-          "title": "Laptop comparison for local LLMs: MacBook Pro M5 Pro ($2,199, 24 GB unified memory, 45–60 tok/s) vs. RTX 5080 laptop (~$2,799, 16 GB VRAM, ~70 tok/s) vs. RTX 5070 Ti laptop (~$2,499, 12 GB VRAM), tested with Ollama and LM Studio."
+          "title": "Laptop comparison for local LLMs: MacBook Pro M5 Pro ($2,499, 24 GB unified memory, 45–60 tok/s) vs. RTX 5080 laptop (~$2,990, 16 GB VRAM, ~70 tok/s) vs. RTX 5070 Ti laptop (~$1,999, 12 GB VRAM), tested with Ollama and LM Studio."
         }
       ]
     },
@@ -3672,7 +3672,7 @@
       "images": []
     },
     "prompt-engineering-history": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-01",
       "hasSections": true,
@@ -4826,7 +4826,7 @@
       "images": []
     },
     "best-prompt-engineering-ides": {
-      "dateModified": "2026-10-27",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-10",
       "hasSections": true,
@@ -4898,7 +4898,7 @@
       "images": []
     },
     "pe-setup-small-teams": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-29",
       "hasSections": true,
@@ -4916,7 +4916,7 @@
       "images": []
     },
     "prompts-for-reliable-structured-data": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-30",
       "hasSections": true,
@@ -5197,7 +5197,7 @@
   },
   "power-local-llm": {
     "hermes-agent-review-2026": {
-      "dateModified": "2026-11-03",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -5504,7 +5504,7 @@
       ]
     },
     "best-nas-storage-local-ai-models-2026": {
-      "dateModified": "2026-11-09",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -5530,7 +5530,7 @@
         },
         {
           "url": "/images/best-nas-storage-local-ai-models-2026-decision-flowchart-en.svg",
-          "title": "Decision flowchart routing local AI storage buyers through four questions: shared library, Synology versus QNAP, Samsung 990 Pro versus WD Black SN850X, and offsite backup. A solo developer ends at an SSD plus an external drive, while a shared library ends at a RAID 6 NAS with the 3-2-1 backup rule applied."
+          "title": "Decision flowchart routing local AI storage buyers through four questions: shared library, Synology versus QNAP, Samsung 990 Pro versus SanDisk 850X, and offsite backup. A solo developer ends at an SSD plus an external drive, while a shared library ends at a RAID 6 NAS with the 3-2-1 backup rule applied."
         }
       ]
     },
@@ -6667,7 +6667,7 @@
       ]
     },
     "local-llm-screenwriting-and-novel-drafting": {
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -6685,7 +6685,7 @@
       "images": [
         {
           "url": "/images/local-llm-screenwriting-and-novel-drafting-context-window-en.svg",
-          "title": "Context planning: a 32K-token (~24,000 words) working limit versus the 128K–262,144 tokens that open models now list."
+          "title": "Context planning: a 32K-token (~24,000 words) working limit versus the 128K–1M tokens that open models now list."
         },
         {
           "url": "/images/local-llm-screenwriting-and-novel-drafting-workflow-steps-en.svg",
@@ -6751,7 +6751,7 @@
       "images": []
     },
     "uncensored-local-llm-creative-writing-ethics": {
-      "dateModified": "2026-11-13",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-07",
       "hasSections": true,
@@ -7664,7 +7664,7 @@
       "images": []
     },
     "h2ogpt-review-2026": {
-      "dateModified": "2026-09-03",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -8654,7 +8654,7 @@
       "images": []
     },
     "ekorbia-review": {
-      "dateModified": "2026-09-07",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-07",
       "hasSections": true,
@@ -8821,7 +8821,7 @@
       "images": []
     },
     "ai-on-device-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -8893,7 +8893,7 @@
       "images": []
     },
     "open-felix-review": {
-      "dateModified": "2026-09-04",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-04",
       "hasSections": true,
@@ -13447,7 +13447,7 @@
       "images": []
     },
     "laria-review": {
-      "dateModified": "2026-10-26",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-10-26",
       "hasSections": true,
@@ -14905,7 +14905,7 @@
       "images": []
     },
     "claude-code-local-review": {
-      "dateModified": "2026-09-19",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-19",
       "hasSections": true,
@@ -15283,7 +15283,7 @@
       "images": []
     },
     "openmontage-review": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-10-17",
       "hasSections": true,
@@ -17320,7 +17320,7 @@
       "images": []
     },
     "bestLocalLlmDocumentSummarization": {
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-07-14",
       "hasSections": true,
@@ -18740,7 +18740,7 @@
       ]
     },
     "geekom-a9-max-local-ai-review": {
-      "dateModified": "2026-10-25",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-07-03",
       "hasSections": true,
@@ -18767,7 +18767,7 @@
       ]
     },
     "beelink-ser8-local-ai-review": {
-      "dateModified": "2026-10-25",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-07-03",
       "hasSections": true,
@@ -20607,7 +20607,7 @@
       "images": []
     },
     "renogy-balcony-solar": {
-      "dateModified": "2026-08-30",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-08-30",
       "hasSections": true,
@@ -20633,24 +20633,24 @@
         },
         {
           "url": "/images/renogy-balcony-solar-lineup-en.svg",
-          "title": "Renogy kits output DC through a charge controller, not AC that plugs directly into a wall outlet — the defining difference from dedicated balcony solar hardware."
+          "title": "The US 800W kit delivers DC through a charge controller; the German sets use an NEP microinverter that delivers AC."
         },
         {
           "url": "/images/renogy-balcony-solar-markets-en.svg",
-          "title": "Renogy sells nationally in the US and internationally; it is not confirmed to be subject to the state-by-state plug-in solar legislation that gates grid-tied balcony kits."
+          "title": "Plug-in products are listed in Renogy's German and UK stores; for the US we found off-grid kits only."
         },
         {
           "url": "/images/renogy-balcony-solar-position-en.svg",
-          "title": "Renogy designs and sells its own panels, batteries, and charge controllers directly to consumers, but is absent from the microinverter/grid-tie layer that defines dedicated balcony solar brands."
+          "title": "Renogy sells panels, batteries and controllers itself; the German balcony sets use a microinverter from NEP."
         },
         {
           "url": "/images/renogy-balcony-solar-certification-en.svg",
-          "title": "No UL 3700 or VDE-AR-N 4105 grid-connection certification claim was found for any Renogy product in this research."
+          "title": "No UL 3700 claim found for Renogy; we did not see a VDE-AR-N 4105 certificate for the German sets."
         }
       ]
     },
     "allpowers-balcony-solar": {
-      "dateModified": "2026-08-30",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-08-30",
       "hasSections": true,
@@ -20668,11 +20668,11 @@
       "images": [
         {
           "url": "/images/allpowers-balcony-solar-snapshot-en.svg",
-          "title": "Incorporated in Hong Kong; manufacturing roots reported in Guangzhou, China; founding year disputed (2008 or 2010); reportedly linked to Aoneng Group."
+          "title": "Head office in Guangzhou, China; Guangzhou company dated May 2010 on its own Chinese site; bases in the US, Germany and Japan."
         },
         {
           "url": "/images/allpowers-balcony-solar-timeline-en.svg",
-          "title": "Founding year disputed between sources; exact launch dates for individual power station models were not confirmed on a primary source."
+          "title": "Dates as given on the company's Chinese site; launch dates of individual power stations were not confirmed."
         },
         {
           "url": "/images/allpowers-balcony-solar-lineup-en.svg",
@@ -20680,15 +20680,15 @@
         },
         {
           "url": "/images/allpowers-balcony-solar-markets-en.svg",
-          "title": "ALLPOWERS ships to 30+ countries and regions via region-specific affiliate programs; its portable power stations are not confirmed to be subject to the state-by-state plug-in solar legislation that gates grid-tied balcony kits."
+          "title": "ALLPOWERS states sales in more than 30 countries and regions; US plug-in solar rules differ by state."
         },
         {
           "url": "/images/allpowers-balcony-solar-position-en.svg",
-          "title": "ALLPOWERS sells finished portable power stations and solar panels directly to consumers; whether it designs its own battery and control hardware in-house was not confirmed in this research."
+          "title": "ALLPOWERS sells panels, portable power stations and balcony storage; in-house cell and electronics production was not confirmed."
         },
         {
           "url": "/images/allpowers-balcony-solar-certification-en.svg",
-          "title": "No UL 3700 or VDE-AR-N 4105 grid-connection certification claim was found for any ALLPOWERS product in this research."
+          "title": "No published UL 3700 or VDE-AR-N 4105 certificate was found for any ALLPOWERS product."
         }
       ]
     },
