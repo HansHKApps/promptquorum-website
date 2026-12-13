@@ -10,13 +10,13 @@ export const app: ToolRecord = {
   categories: ['computer-browser-agents', 'autonomous-agents', 'agent-frameworks'],
   interfaces: ['desktop', 'cli'],
   locality: 'local',
-  platforms: ['mac', 'linux', 'win'], // Mac requires Apple Silicon, Windows requires x64 — no Intel Mac
+  platforms: ['mac', 'linux', 'win'], // desktop: macOS Apple Silicon + Intel (Intel: local models via Ollama/LM Studio), Windows x64/ARM64, Linux x64/arm64; verified 2026-12-13
   worksWith: null,
   engine: 'builtin',
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true, variesByModel: true }, // per github.com/AtomicBot-ai/atomic-agent README: "runs on everyday consumer GPUs and CPUs, no datacenter needed", "falls back to CPU when no GPU driver is available" — no fixed RAM/VRAM number stated, depends on the local model chosen via llama-server; verified 2026-09-13
-  stars: 2494, // github.com/AtomicBot-ai/atomic-agent, verified via GitHub API 2026-09-05
+  stars: 3638, // github.com/AtomicBot-ai/atomic-agent, verified via GitHub API 2026-12-13
   addedDate: '2026-09-05',
   status: 'listed',
   uses: ['agent', 'code'],
@@ -35,7 +35,7 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, mcp: true, memory: true, toolCalling: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-09', // GitHub API (latest release or push, whichever is newer), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/AtomicBot-ai/atomic-agent',
   reviewSlug: 'atomic-agent-review',
 }
