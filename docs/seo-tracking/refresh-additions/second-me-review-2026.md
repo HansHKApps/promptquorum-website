@@ -1,0 +1,561 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- ⚠️ **No update since ${formatDisplayDate('2025-09-30', 'en')}: Second Me has been quiet for far longer than three months and may be unmaintained. Check the project before relying on it.** **Second Me is a free, open-source (Apache 2.0) GitHub project for training a personalized AI on your own data a
+- Maintenance: latest release v1.0.1 (${formatDisplayDate('2025-05-13', 'en')}), last repository activity ${formatDisplayDate('2025-09-30', 'en')}
+- second-me-memory-requirements
+- second-me-troubleshooting
+- Instead of chatting with a generic assistant that knows nothing about you, Second Me feeds your own notes and personal data into a model you run yourself, so it can answer with your context. The project is free and open-source; the data-preparation step uses whichever model endpoint you configure, w
+- Project status: latest release v1.0.1 (${formatDisplayDate('2025-05-13', 'en')}), last repository activity ${formatDisplayDate('2025-09-30', 'en')}, ${starsFor('en')('second-me')} GitHub stars
+- Runs locally: inference happens on your own hardware, through llama.cpp, rather than through a hosted API; data synthesis can call a cloud API if you configure one
+- Use Git to copy https://github.com/mindverse/Second-Me.git, then change into the Second-Me folder.
+- Docker route (the one the project recommends): install Docker and Docker Compose, then run make docker-up.
+- Integrated route (no Docker): install Python 3.12 or newer, Node.js 23 or newer and basic build tools, then run make setup and make restart.
+- Open http://localhost:3000 in a browser to reach the local web interface.
+- That depends on the model size. The project\'s reference table is measured in system memory: in Docker on Windows or Linux it lists about 0.8B parameters for 8 GB, 1.5B for 16 GB and about 2.8B for 32 GB, and it labels these figures as examples.
+- The model you chat with runs on your machine through llama.cpp, but setup needs downloads, and the data-synthesis step calls whichever model endpoint you configure. With a local Ollama endpoint it stays on your hardware; with a cloud API your data is sent to that provider.
+- How Do You Train Your Second Me?
+- Training takes three steps in the web interface, according to the project\'s [getting-started guide](https://secondme.gitbook.io/secondme/getting-started): define an identity, upload memories, then start training.
+- Define your identity: a name, a short description and a contact email for your Second Me.
+- Upload memories as typed text, single files or whole folders. The [project FAQ](https://secondme.gitbook.io/secondme/faq) says Notion, Logseq or me.bot data should be converted to plain text or Markdown first.
+- Pick a support model for data synthesis and a base model your computer can handle, start training and keep the computer running until the progress bar reaches 100%.
+- Chat in the Playground, where you can set memory retrieval, the system prompt and the temperature.
+- Optional: connect other apps through the OpenAI-compatible API or MCP support that the project documents.
+- The support model can be a local Ollama model or a cloud API. The project documents an [Ollama configuration](https://secondme.gitbook.io/secondme/guides/create-second-me/support-model-config); in Docker, the endpoint uses host.docker.internal instead of 127.0.0.1. If you choose a cloud API, your ma
+- second-me-memory-requirements
+- How Much Memory Does Second Me Need?
+- The project\'s [deployment guide](https://secondme.gitbook.io/secondme/guides/deployment) lists these approximate model sizes by system memory. B means billion parameters.
+- The guide calls these figures examples and says models below 0.5B may perform poorly on complex tasks. Its FAQ recommends 16 GB or more for training. It puts Docker overhead on Apple Silicon at 25 to 30 percent, and offers MLX training for larger models from the command line only.
+- second-me-troubleshooting
+- What Do You Do When Second Me Training Fails?
+- These fixes come from the [official FAQ](https://secondme.gitbook.io/secondme/faq).
+- Training stalls or the model fails: raise the Docker memory limit and check the model configuration.
+- A missing entities.parquet file: switch to a more capable data-extraction model.
+- Embedding dimension mismatch: delete data/chroma_db and retrain with a matching embedding model.
+- Ollama errors that mention OpenAI are expected: the OpenAI SDK is used, and requests go to the endpoint you configured.
+- Some uploaded files are missing from the list: the FAQ says the interface shows only 100 files.
+- Training was interrupted: restart the service; progress is saved in the resource and data folders.
+- The README describes a decentralized network: you can launch your AI self onto it so that people or apps connect with your permission, and the getting-started guide documents joining it and creating collaboration spaces. The project\'s documentation also says Second Me instances form "collaborative 
+- The team's [own post from ${formatDisplayDate('2025-03-28', 'en')}](https://dev.to/secondme/how-second-me-hit-6k-stars-on-github-in-just-1-week-and-why-you-should-join-46d7) is the source of the 6,000 figure; the repository shows ${starsFor('en')('second-me')} stars at our latest data refresh
+- You want to study its approach to a personalized model and can accept that the project has gone quiet
+- You are choosing it mainly for the network or "Agent economy" ideas; PromptQuorum has not tested them
+- Ollama / OpenAI-compatible
+- Maintenance matters in this comparison: the last Khoj commit we recorded is dated ${formatDisplayDate('2026-08-02', 'en')}, and the last Second Me repository activity ${formatDisplayDate('2025-09-30', 'en')}.
+- The network features are described in the project\'s README and guide, while the "Agent economy" wording is its stated longer-term direction. PromptQuorum has not tested either one, so judge the project first on local training from your own data.
+- Yes, the chat model is self-hosted and served locally through llama.cpp, with the web interface at localhost:3000. The data-synthesis step can use a local Ollama model or a cloud API, so whether your data stays on your machine depends on that choice.
+- It is the project\'s own longer-term framing: Second Me instances forming "collaborative networks" and creating value in an "Agent economy". The README and guide describe a network you can join; PromptQuorum has not tested it.
+- The project\'s reference table is based on system memory, not graphics memory. Its FAQ says GPU acceleration is under development and that Docker can be combined with a local Ollama that uses the GPU; Apple Silicon users can train with MLX from the command line.
+- Is Second Me still maintained?
+- Treat it with caution. The latest release is v1.0.1 from ${formatDisplayDate('2025-05-13', 'en')} and the last repository activity is dated ${formatDisplayDate('2025-09-30', 'en')}. The repository is not archived, but no newer update is visible.
+- Can Second Me be used without a cloud API?
+- Yes, the project documents a configuration with local Ollama models for both chat and embedding. Its FAQ notes that weak extraction models can make training fail, and suggests a stronger model in that case.
+- What is the difference between Second Me and Me.bot?
+- According to the project FAQ, Second Me is the open-source personal LLM framework and Me.bot is an online app based on it. Hosted services run on the provider\'s servers, so read their privacy terms separately.
+- How do I use Second Me after installation?
+- Open localhost:3000, define your identity, upload your material, train the model and then chat with it in the Playground.
+- https://secondme.gitbook.io/secondme/guides/deployment
+- Second Me deployment guide
+- Docker and integrated setup, memory reference table.
+- https://secondme.gitbook.io/secondme/getting-started
+- Second Me getting-started guide
+- Identity, memory upload, training and chat steps.
+- https://secondme.gitbook.io/secondme/faq
+- Training, model and error answers from the project.
+- https://github.com/mindverse/Second-Me/releases
+- Latest tagged release (v1.0.1).
+- https://arxiv.org/abs/2503.08102
+- AI-native Memory 2.0: Second Me (arXiv)
+- The project\'s research paper on its memory design.
+- [Install Ollama](/local-llms/how-to-install-ollama): set up the local model server that Second Me can use.
+- ⚠️ **Kein Update seit dem ${formatDisplayDate('2025-09-30', 'de')}: Bei Second Me ist es seit weit mehr als drei Monaten still, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie es, bevor Sie sich darauf verlassen.** **Second Me ist ein kostenloses, quelloffenes (Apache 2.0) GitHub-Pro
+- Wartung: neuestes Release v1.0.1 (${formatDisplayDate('2025-05-13', 'de')}), letzte Aktivität im Repository am ${formatDisplayDate('2025-09-30', 'de')}
+- second-me-memory-requirements
+- second-me-troubleshooting
+- Statt mit einem generischen Assistenten zu chatten, der nichts über Sie weiß, speist Second Me Ihre eigenen Notizen und persönlichen Daten in ein Modell ein, das Sie selbst betreiben, damit es mit Ihrem Kontext antworten kann. Das Projekt ist kostenlos und quelloffen; der Datenaufbereitungsschritt n
+- Projektstatus: neuestes Release v1.0.1 (${formatDisplayDate('2025-05-13', 'de')}), letzte Repository-Aktivität am ${formatDisplayDate('2025-09-30', 'de')}, ${starsFor('de')('second-me')} GitHub-Stars
+- Läuft lokal: Inferenz findet auf Ihrer eigenen Hardware über llama.cpp statt, nicht über eine gehostete API; die Datensynthese kann eine Cloud-API aufrufen, wenn Sie eine konfigurieren
+- Repository mit Git von https://github.com/mindverse/Second-Me.git klonen, dann in den Ordner Second-Me wechseln.
+- Docker-Weg (vom Projekt empfohlen): Docker und Docker Compose installieren, dann make docker-up ausführen.
+- Integrierter Weg (ohne Docker): Python 3.12 oder neuer, Node.js 23 oder neuer und einfache Build-Werkzeuge installieren, dann make setup und make restart ausführen.
+- http://localhost:3000 im Browser öffnen, um die lokale Weboberfläche zu erreichen.
+- Das hängt von der Modellgröße ab. Die Referenztabelle des Projekts bezieht sich auf den Arbeitsspeicher: Für Docker unter Windows oder Linux nennt sie etwa 0,8B Parameter bei 8 GB, 1,5B bei 16 GB und etwa 2,8B bei 32 GB und bezeichnet diese Werte als Beispiele.
+- Das Modell, mit dem Sie chatten, läuft über llama.cpp auf Ihrem Rechner. Die Einrichtung erfordert aber Downloads, und die Datensynthese ruft den konfigurierten Modell-Endpunkt auf. Mit einem lokalen Ollama-Endpunkt bleibt alles auf Ihrer Hardware; mit einer Cloud-API werden Ihre Daten an diesen Anb
+- Wie trainieren Sie Ihr Second Me?
+- Das Training erfolgt laut der [Einstiegsanleitung](https://secondme.gitbook.io/secondme/getting-started) des Projekts in der Weboberfläche: Identität festlegen, Erinnerungen hochladen, Training starten.
+- Identität festlegen: Name, kurze Beschreibung und eine Kontakt-E-Mail für Ihr Second Me.
+- Erinnerungen als eingegebenen Text, einzelne Dateien oder ganze Ordner hochladen. Laut [Projekt-FAQ](https://secondme.gitbook.io/secondme/faq) sollten Daten aus Notion, Logseq oder me.bot zuerst in Klartext oder Markdown umgewandelt werden.
+- Ein Hilfsmodell für die Datensynthese und ein Basismodell wählen, das Ihr Rechner bewältigt, Training starten und den Rechner laufen lassen, bis der Fortschrittsbalken 100 % erreicht.
+- Im Playground chatten; dort lassen sich Erinnerungsabruf, System-Prompt und Temperature einstellen.
+- Optional: andere Apps über die dokumentierte OpenAI-kompatible API oder die MCP-Unterstützung anbinden.
+- Das Hilfsmodell kann ein lokales Ollama-Modell oder eine Cloud-API sein. Das Projekt dokumentiert eine [Ollama-Konfiguration](https://secondme.gitbook.io/secondme/guides/create-second-me/support-model-config); unter Docker lautet der Endpunkt host.docker.internal statt 127.0.0.1. Wählen Sie eine Clo
+- second-me-memory-requirements
+- Wie viel Arbeitsspeicher braucht Second Me?
+- Der [Deployment-Leitfaden](https://secondme.gitbook.io/secondme/guides/deployment) des Projekts nennt diese ungefähren Modellgrößen je nach Arbeitsspeicher. B steht für Milliarden Parameter.
+- Der Leitfaden bezeichnet diese Werte als Beispiele und weist darauf hin, dass Modelle unter 0,5B bei komplexen Aufgaben schwach abschneiden können. Die FAQ empfiehlt für das Training 16 GB oder mehr. Den Docker-Mehraufwand auf Apple Silicon beziffert das Projekt auf 25 bis 30 Prozent; MLX-Training f
+- second-me-troubleshooting
+- Was tun, wenn das Training von Second Me scheitert?
+- Diese Lösungen stammen aus der [offiziellen FAQ](https://secondme.gitbook.io/secondme/faq).
+- Training hängt oder Modell schlägt fehl: Docker-Speicherlimit erhöhen und Modellkonfiguration prüfen.
+- Fehlende Datei entities.parquet: auf ein leistungsfähigeres Modell zur Datenextraktion wechseln.
+- Embedding-Dimensionen passen nicht: data/chroma_db löschen und mit passendem Embedding-Modell neu trainieren.
+- Ollama-Fehler mit dem Wort OpenAI sind normal: Es wird das OpenAI-SDK verwendet, die Anfragen gehen an Ihren konfigurierten Endpunkt.
+- Hochgeladene Dateien fehlen in der Liste: Laut FAQ zeigt die Oberfläche nur 100 Dateien an.
+- Training abgebrochen: Dienst neu starten; der Fortschritt liegt in den Ordnern resource und data.
+- Die README beschreibt ein dezentrales Netzwerk: Sie können Ihr KI-Ich dort starten, sodass Personen oder Apps sich mit Ihrer Erlaubnis verbinden; die Einstiegsanleitung dokumentiert den Beitritt und gemeinsame Arbeitsräume. Die Projektdokumentation spricht außerdem von „kollaborativen Netzwerken“ zw
+- Die Zahl 6.000 stammt aus dem [eigenen Beitrag des Teams vom ${formatDisplayDate('2025-03-28', 'de')}](https://dev.to/secondme/how-second-me-hit-6k-stars-on-github-in-just-1-week-and-why-you-should-join-46d7); bei unserem letzten Datenabgleich zeigt das Repository ${starsFor('de')('second-me')} Star
+- seinen Ansatz für ein personalisiertes Modell untersuchen möchten und akzeptieren können, dass es um das Projekt still geworden ist
+- es vor allem wegen des Netzwerks oder der „Agent Economy“ wählen; PromptQuorum hat diese nicht getestet
+- Ollama / OpenAI-kompatibel
+- Die Pflege zählt in diesem Vergleich: Der letzte von uns erfasste Khoj-Commit ist vom ${formatDisplayDate('2026-08-02', 'de')}, die letzte Aktivität im Second-Me-Repository vom ${formatDisplayDate('2025-09-30', 'de')}.
+- Die Netzwerkfunktionen stehen in README und Anleitung des Projekts, die „Agent Economy“ ist dagegen dessen erklärte langfristige Richtung. PromptQuorum hat beides nicht getestet; bewerten Sie das Projekt zuerst nach dem lokalen Training mit eigenen Daten.
+- Ja, das Chat-Modell ist selbst gehostet und wird lokal über llama.cpp bereitgestellt, die Weboberfläche liegt unter localhost:3000. Die Datensynthese kann ein lokales Ollama-Modell oder eine Cloud-API nutzen; ob Ihre Daten auf Ihrem Rechner bleiben, hängt von dieser Wahl ab.
+- Das ist die eigene langfristige Darstellung des Projekts: Second-Me-Instanzen bilden „kollaborative Netzwerke“ und schaffen Werte in einer „Agent Economy“. README und Anleitung beschreiben ein Netzwerk, dem man beitreten kann; PromptQuorum hat es nicht getestet.
+- Die Referenztabelle des Projekts bezieht sich auf den Arbeitsspeicher, nicht auf den Grafikspeicher. Laut FAQ ist die GPU-Beschleunigung in Entwicklung, und Docker lässt sich mit einem lokalen Ollama mit GPU-Nutzung kombinieren; auf Apple Silicon ist Training mit MLX über die Kommandozeile möglich.
+- Wird Second Me noch gepflegt?
+- Seien Sie vorsichtig. Das neueste Release ist v1.0.1 vom ${formatDisplayDate('2025-05-13', 'de')}, die letzte Aktivität im Repository datiert vom ${formatDisplayDate('2025-09-30', 'de')}. Das Repository ist nicht archiviert, ein neueres Update ist aber nicht zu sehen.
+- Lässt sich Second Me ohne Cloud-API nutzen?
+- Ja, das Projekt dokumentiert eine Konfiguration mit lokalen Ollama-Modellen für Chat und Embeddings. Die FAQ weist darauf hin, dass schwache Extraktionsmodelle das Training scheitern lassen können, und rät dann zu einem stärkeren Modell.
+- Was ist der Unterschied zwischen Second Me und Me.bot?
+- Laut Projekt-FAQ ist Second Me das quelloffene Framework für ein persönliches LLM und Me.bot eine darauf aufbauende Online-App. Gehostete Dienste laufen auf Servern des Anbieters; lesen Sie deren Datenschutzbedingungen gesondert.
+- Wie nutze ich Second Me nach der Installation?
+- localhost:3000 öffnen, Identität festlegen, Material hochladen, Modell trainieren und dann im Playground damit chatten.
+- https://secondme.gitbook.io/secondme/guides/deployment
+- Second Me Deployment-Leitfaden
+- Docker- und integrierte Einrichtung, Speicher-Referenztabelle.
+- https://secondme.gitbook.io/secondme/getting-started
+- Second Me Einstiegsanleitung
+- Schritte zu Identität, Upload, Training und Chat.
+- https://secondme.gitbook.io/secondme/faq
+- Antworten des Projekts zu Training, Modellen und Fehlern.
+- https://github.com/mindverse/Second-Me/releases
+- Neuestes getaggtes Release (v1.0.1).
+- https://arxiv.org/abs/2503.08102
+- AI-native Memory 2.0: Second Me (arXiv)
+- Forschungsarbeit des Projekts zu seinem Gedächtniskonzept.
+- [Ollama installieren](/de/local-llms/how-to-install-ollama): den lokalen Modellserver einrichten, den Second Me nutzen kann.
+- ⚠️ **Aucune mise à jour depuis le ${formatDisplayDate('2025-09-30', 'fr')} : Second Me est silencieux depuis bien plus de trois mois et n'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **Second Me est un projet GitHub gratuit et open source (Apache 2.0) pour entraîner une IA
+- Maintenance : dernière version v1.0.1 (${formatDisplayDate('2025-05-13', 'fr')}), dernière activité du dépôt le ${formatDisplayDate('2025-09-30', 'fr')}
+- second-me-memory-requirements
+- second-me-troubleshooting
+- Au lieu de discuter avec un assistant générique qui ne sait rien de vous, Second Me injecte vos notes et données personnelles dans un modèle que vous exécutez vous-même, pour qu\'il réponde avec votre contexte. Le projet est gratuit et open source ; l\'étape de préparation des données utilise le poi
+- État du projet : dernière version v1.0.1 (${formatDisplayDate('2025-05-13', 'fr')}), dernière activité du dépôt le ${formatDisplayDate('2025-09-30', 'fr')}, ${starsFor('fr')('second-me')} étoiles GitHub
+- Fonctionne en local : l\'inférence se déroule sur votre propre matériel, via llama.cpp, plutôt que via une API hébergée ; la synthèse des données peut appeler une API cloud si vous en configurez une
+- Avec Git, récupérez https://github.com/mindverse/Second-Me.git, puis entrez dans le dossier Second-Me.
+- Voie Docker (recommandée par le projet) : installez Docker et Docker Compose, puis lancez make docker-up.
+- Voie intégrée (sans Docker) : installez Python 3.12 ou plus, Node.js 23 ou plus et les outils de compilation de base, puis lancez make setup et make restart.
+- Ouvrez http://localhost:3000 dans un navigateur pour accéder à l\'interface web locale.
+- Cela dépend de la taille du modèle. Le tableau de référence du projet porte sur la mémoire vive : sous Docker avec Windows ou Linux, il indique environ 0,8B paramètres pour 8 Go, 1,5B pour 16 Go et environ 2,8B pour 32 Go, et présente ces valeurs comme des exemples.
+- Le modèle avec lequel vous discutez s\'exécute sur votre machine via llama.cpp, mais l\'installation demande des téléchargements et la synthèse des données appelle le point d\'accès configuré. Avec un Ollama local, tout reste sur votre matériel ; avec une API cloud, vos données sont envoyées à ce fo
+- Comment entraîner votre Second Me ?
+- Selon le [guide de démarrage](https://secondme.gitbook.io/secondme/getting-started) du projet, tout se fait dans l\'interface web : définir une identité, importer des souvenirs, puis lancer l\'entraînement.
+- Définissez votre identité : un nom, une courte description et un e-mail de contact pour votre Second Me.
+- Importez des souvenirs sous forme de texte saisi, de fichiers ou de dossiers entiers. D\'après la [FAQ du projet](https://secondme.gitbook.io/secondme/faq), les données Notion, Logseq ou me.bot doivent d\'abord être converties en texte brut ou en Markdown.
+- Choisissez un modèle d\'appui pour la synthèse et un modèle de base adapté à votre machine, lancez l\'entraînement et laissez l\'ordinateur allumé jusqu\'à 100 %.
+- Discutez dans le Playground, où l\'on règle la récupération de mémoire, le prompt système et la température.
+- Facultatif : reliez d\'autres applications via l\'API compatible OpenAI ou la prise en charge MCP documentées par le projet.
+- Le modèle d\'appui peut être un modèle Ollama local ou une API cloud. Le projet documente une [configuration Ollama](https://secondme.gitbook.io/secondme/guides/create-second-me/support-model-config) ; sous Docker, l\'adresse utilise host.docker.internal à la place de 127.0.0.1. Avec une API cloud, 
+- second-me-memory-requirements
+- De combien de mémoire Second Me a-t-il besoin ?
+- Le [guide de déploiement](https://secondme.gitbook.io/secondme/guides/deployment) du projet indique ces tailles de modèle approximatives selon la mémoire vive. B signifie milliard de paramètres.
+- Le guide présente ces valeurs comme des exemples et précise que les modèles sous 0,5B peuvent peiner sur les tâches complexes. La FAQ recommande 16 Go ou plus pour l\'entraînement. Le projet estime le surcoût de Docker sur Apple Silicon à 25 à 30 pour cent ; l\'entraînement MLX pour des modèles plus
+- second-me-troubleshooting
+- Que faire quand l\'entraînement de Second Me échoue ?
+- Ces solutions viennent de la [FAQ officielle](https://secondme.gitbook.io/secondme/faq).
+- Entraînement bloqué ou modèle en échec : augmentez la mémoire allouée à Docker et vérifiez la configuration du modèle.
+- Fichier entities.parquet manquant : passez à un modèle d\'extraction plus capable.
+- Dimensions d\'embedding incompatibles : supprimez data/chroma_db et réentraînez avec un modèle d\'embedding adapté.
+- Les erreurs Ollama mentionnant OpenAI sont normales : le SDK OpenAI est utilisé et les requêtes vont au point d\'accès configuré.
+- Des fichiers importés manquent dans la liste : selon la FAQ, l\'interface n\'en affiche que 100.
+- Entraînement interrompu : redémarrez le service ; la progression est enregistrée dans les dossiers resource et data.
+- Le README décrit un réseau décentralisé : vous pouvez y lancer votre double IA pour que des personnes ou des applications s\'y connectent avec votre accord, et le guide de démarrage explique comment le rejoindre et créer des espaces de collaboration. La documentation évoque aussi des « réseaux colla
+- Le chiffre de 6 000 vient du [billet publié par l'équipe le ${formatDisplayDate('2025-03-28', 'fr')}](https://dev.to/secondme/how-second-me-hit-6k-stars-on-github-in-just-1-week-and-why-you-should-join-46d7) ; à notre dernière actualisation, le dépôt affiche ${starsFor('fr')('second-me')} étoiles
+- voulez étudier son approche d’un modèle personnalisé et acceptez que le projet soit devenu silencieux
+- le choisissez surtout pour le réseau ou l\'« Agent economy » ; PromptQuorum ne les a pas testés
+- Ollama / compatible OpenAI
+- La maintenance compte dans cette comparaison : le dernier commit de Khoj que nous avons relevé date du ${formatDisplayDate('2026-08-02', 'fr')}, et la dernière activité du dépôt Second Me du ${formatDisplayDate('2025-09-30', 'fr')}.
+- Les fonctions réseau sont décrites dans le README et le guide du projet, tandis que l\'« Agent economy » est son orientation annoncée à long terme. PromptQuorum n\'a testé ni l\'un ni l\'autre : jugez d\'abord le projet sur l\'entraînement local à partir de vos données.
+- Oui, le modèle de discussion est auto-hébergé et servi localement par llama.cpp, avec l\'interface sur localhost:3000. La synthèse des données peut utiliser un modèle Ollama local ou une API cloud ; le maintien de vos données sur votre machine dépend de ce choix.
+- C\'est la présentation à long terme du projet lui-même : des instances Second Me formant des « réseaux collaboratifs » et créant de la valeur dans une « Agent economy ». Le README et le guide décrivent un réseau que l\'on peut rejoindre ; PromptQuorum ne l\'a pas testé.
+- Le tableau de référence du projet porte sur la mémoire vive, pas sur la mémoire graphique. La FAQ indique que l\'accélération GPU est en développement et que Docker peut être associé à un Ollama local utilisant le GPU ; sur Apple Silicon, l\'entraînement MLX se fait en ligne de commande.
+- Second Me est-il encore maintenu ?
+- Restez prudent. La dernière version est la v1.0.1 du ${formatDisplayDate('2025-05-13', 'fr')} et la dernière activité du dépôt date du ${formatDisplayDate('2025-09-30', 'fr')}. Le dépôt n'est pas archivé, mais aucune mise à jour plus récente n'est visible.
+- Peut-on utiliser Second Me sans API cloud ?
+- Oui, le projet documente une configuration avec des modèles Ollama locaux pour la discussion et les embeddings. La FAQ signale que des modèles d\'extraction faibles peuvent faire échouer l\'entraînement et conseille alors un modèle plus performant.
+- Quelle est la différence entre Second Me et Me.bot ?
+- Selon la FAQ du projet, Second Me est le framework open source de LLM personnel et Me.bot une application en ligne fondée sur lui. Les services hébergés tournent sur les serveurs du fournisseur : lisez séparément leurs règles de confidentialité.
+- Comment utiliser Second Me après l\'installation ?
+- Ouvrez localhost:3000, définissez votre identité, importez vos contenus, entraînez le modèle puis discutez avec lui dans le Playground.
+- https://secondme.gitbook.io/secondme/guides/deployment
+- Guide de déploiement Second Me
+- Installation Docker et intégrée, tableau de mémoire.
+- https://secondme.gitbook.io/secondme/getting-started
+- Guide de démarrage Second Me
+- Étapes identité, import, entraînement et discussion.
+- https://secondme.gitbook.io/secondme/faq
+- Réponses du projet sur l\'entraînement, les modèles et les erreurs.
+- https://github.com/mindverse/Second-Me/releases
+- Dernière version étiquetée (v1.0.1).
+- https://arxiv.org/abs/2503.08102
+- AI-native Memory 2.0: Second Me (arXiv)
+- Article de recherche du projet sur son modèle de mémoire.
+- [Installer Ollama](/fr/local-llms/how-to-install-ollama) : mettre en place le serveur de modèles local que Second Me peut utiliser.
+- ⚠️ **${formatDisplayDate('2025-09-30', 'ja')}以降は更新がありません。Second Meは3か月を大きく超えて動きがなく、保守されていない可能性があります。利用する前にプロジェクトの状況を確認してください。** **Second Meは、自分のデータと記憶から個人向けAIを訓練できる無料のオープンソース（Apache 2.0）GitHubプロジェクトです。llama.cppでローカル動作し、GraphRAGとQwen2.5系モデルを使います。**
+- 保守状況：最新リリースはv1.0.1（${formatDisplayDate('2025-05-13', 'ja')}）、リポジトリの最終更新は${formatDisplayDate('2025-09-30', 'ja')}
+- second-me-memory-requirements
+- second-me-troubleshooting
+- あなたのことを何も知らない汎用アシスタントと会話する代わりに、Second Meは自分のメモや個人データを自分で動かすモデルに取り込み、あなたの文脈で答えられるようにします。プロジェクトは無料のオープンソースです。データ準備の工程は設定したモデルの接続先を使い、ローカルのOllamaモデルもクラウドAPIも指定できます。
+- プロジェクトの状況：最新リリースはv1.0.1（${formatDisplayDate('2025-05-13', 'ja')}）、リポジトリの最終更新は${formatDisplayDate('2025-09-30', 'ja')}、GitHubスター数は${starsFor('ja')('second-me')}
+- ローカルで動作：推論はホスト型APIではなく、llama.cppを通じて自分自身のハードウェア上で行われます（データ合成は、設定すればクラウドAPIを呼び出すこともできます）
+- Gitで https://github.com/mindverse/Second-Me.git を取得し、Second-Meフォルダーに移動します。
+- Dockerを使う方法（プロジェクト推奨）：DockerとDocker Composeを入れて make docker-up を実行します。
+- Dockerを使わない方法：Python 3.12以上、Node.js 23以上、基本的なビルドツールを入れて make setup と make restart を実行します。
+- ブラウザで http://localhost:3000 を開くと、ローカルのWeb画面が使えます。
+- モデルの大きさによります。プロジェクトの目安表はメインメモリを基準にしており、WindowsまたはLinuxのDockerでは8 GBで約0.8B、16 GBで1.5B、32 GBで約2.8Bとされています。これらは例として示された値です。
+- 会話するモデルはllama.cppで自分のマシン上で動きます。ただし導入時にはダウンロードが必要で、データ合成は設定した接続先を呼び出します。ローカルのOllamaなら手元のハードウェアで完結し、クラウドAPIを使うとデータはその事業者に送られます。
+- プロジェクトの[入門ガイド](https://secondme.gitbook.io/secondme/getting-started)によると、操作はすべてWeb画面で行い、本人情報の設定、記憶のアップロード、学習開始の順に進みます。
+- 本人情報を設定します。Second Meの名前、短い説明、連絡用メールアドレスを入力します。
+- 記憶は直接入力、ファイル単位、フォルダー単位でアップロードできます。[プロジェクトのFAQ](https://secondme.gitbook.io/secondme/faq)では、Notion、Logseq、me.botのデータは先にプレーンテキストかMarkdownに変換するとされています。
+- データ合成用の補助モデルと、手元のPCで動くベースモデルを選んで学習を始め、進捗が100%になるまでPCを起動したままにします。
+- Playgroundで会話します。記憶の検索量、システムプロンプト、Temperatureを調整できます。
+- 任意：ドキュメントにあるOpenAI互換APIやMCP対応で他のアプリと接続できます。
+- 補助モデルにはローカルのOllamaモデルかクラウドAPIを使えます。プロジェクトは[Ollamaの設定手順](https://secondme.gitbook.io/secondme/guides/create-second-me/support-model-config)を公開しており、Dockerでは127.0.0.1の代わりにhost.docker.internalを指定します。クラウドAPIを選ぶと、学習中に素材がその事業者へ送られます。
+- second-me-memory-requirements
+- Second Meに必要なメモリはどれくらいですか？
+- プロジェクトの[導入ガイド](https://secondme.gitbook.io/secondme/guides/deployment)は、メインメモリごとのおおよそのモデル規模を次のように示しています。Bは10億パラメータです。
+- ガイドはこれらを例の値としており、0.5B未満のモデルは複雑な作業で性能が足りない場合があるとしています。FAQは学習に16 GB以上を推奨しています。Apple SiliconでのDockerの負荷増はプロジェクトによると25〜30%で、大きなモデル向けのMLX学習はコマンドラインのみです。
+- second-me-troubleshooting
+- Second Meの学習が失敗するときはどうしますか？
+- 以下の対処法は[公式FAQ](https://secondme.gitbook.io/secondme/faq)に基づきます。
+- 学習が止まる、モデルが失敗する：Dockerのメモリ上限を増やし、モデル設定を確認します。
+- entities.parquetがない：データ抽出により高性能なモデルを使います。
+- 埋め込みの次元が合わない：data/chroma_dbを削除し、対応する埋め込みモデルで再学習します。
+- OllamaなのにOpenAIと表示されるエラーは想定内です。OpenAI SDKを使っていますが、送信先は設定した接続先です。
+- アップロードしたファイルが一覧にない：FAQによると画面に表示されるのは100件までです。
+- 学習が中断した：サービスを再起動します。進捗はresourceとdataフォルダーに保存されます。
+- READMEは分散型ネットワークを説明しています。自分のAI分身を公開すると、許可した人やアプリが接続でき、入門ガイドには参加方法と共同作業スペースの作り方が載っています。プロジェクトの文書はさらに、Second Me同士の「collaborative networks」と「Agent economy」での価値創出にも触れています。PromptQuorumはこのネットワークをテストしていません。
+- 6,000という数字の出所は[${formatDisplayDate('2025-03-28', 'ja')}のチーム自身の投稿](https://dev.to/secondme/how-second-me-hit-6k-stars-on-github-in-just-1-week-and-why-you-should-join-46d7)です。当サイトの最新のデータ更新ではスター数は${starsFor('ja')('second-me')}です
+- パーソナライズモデルへの取り組み方を調べたく、プロジェクトの動きが止まっていることを受け入れられる場合
+- ネットワークや「Agent economy」の構想を主な目的にしている場合（PromptQuorumは未テストです）
+- この比較では保守状況も重要です。当サイトで記録したKhojの最終コミットは${formatDisplayDate('2026-08-02', 'ja')}、Second Meのリポジトリ最終更新は${formatDisplayDate('2025-09-30', 'ja')}です。
+- ネットワーク機能はプロジェクトのREADMEとガイドに記載されていますが、「Agent economy」は長期的な方向性として掲げられたものです。PromptQuorumはどちらもテストしていません。まずは自分のデータによるローカル学習で判断してください。
+- はい。会話モデルは自分で運用し、llama.cppでローカルに提供されます。Web画面はlocalhost:3000です。データ合成にはローカルのOllamaモデルもクラウドAPIも使えるため、データが手元に残るかはその選択次第です。
+- Second Me同士が「collaborative networks」を作り、「Agent economy」で価値を生むという、プロジェクト自身の長期的な構想です。READMEとガイドには参加できるネットワークの説明がありますが、PromptQuorumはテストしていません。
+- プロジェクトの目安表はグラフィックメモリではなくメインメモリが基準です。FAQではGPU高速化は開発中で、DockerとGPUを使うローカルのOllamaを組み合わせられるとされています。Apple SiliconではコマンドラインからMLXで学習できます。
+- 注意が必要です。最新リリースは${formatDisplayDate('2025-05-13', 'ja')}のv1.0.1で、リポジトリの最終更新は${formatDisplayDate('2025-09-30', 'ja')}です。アーカイブはされていませんが、それより新しい更新は確認できません。
+- クラウドAPIなしでSecond Meを使えますか？
+- はい。会話と埋め込みの両方にローカルのOllamaモデルを使う設定が公開されています。FAQは、抽出用モデルが非力だと学習が失敗することがあり、その場合はより高性能なモデルを勧めています。
+- Second MeとMe.botの違いは何ですか？
+- プロジェクトのFAQによると、Second Meは個人用LLMのオープンソース基盤で、Me.botはそれを基にしたオンラインアプリです。ホスト型サービスは事業者のサーバーで動くため、プライバシー条件は別途確認してください。
+- localhost:3000を開き、本人情報を設定して素材をアップロードし、モデルを学習させてからPlaygroundで会話します。
+- https://secondme.gitbook.io/secondme/guides/deployment
+- https://secondme.gitbook.io/secondme/getting-started
+- https://secondme.gitbook.io/secondme/faq
+- https://github.com/mindverse/Second-Me/releases
+- https://arxiv.org/abs/2503.08102
+- AI-native Memory 2.0: Second Me（arXiv）
+- [Ollamaのインストール](/ja/local-llms/how-to-install-ollama)：Second Meで使えるローカルモデルサーバーを準備します。
+- ⚠️ **自${formatDisplayDate('2025-09-30', 'zh')}以来没有任何更新：Second Me停滞时间远超三个月，可能已无人维护。依赖它之前请先核实项目状态。** **Second Me是一个免费开源（Apache 2.0）的GitHub项目，可用你自己的数据和记忆训练个性化AI。它通过llama.cpp在本地运行，用微软GraphRAG整理数据，以Qwen2.5系列模型为基础。**
+- 维护状态：最新版本v1.0.1（${formatDisplayDate('2025-05-13', 'zh')}），仓库最后活动时间为${formatDisplayDate('2025-09-30', 'zh')}
+- second-me-memory-requirements
+- second-me-troubleshooting
+- 与对你一无所知的通用助手聊天不同，Second Me把你自己的笔记和个人数据输入到由你运行的模型中，让它结合你的背景作答。项目免费开源；数据处理步骤使用你配置的模型接口，可以是本地Ollama模型，也可以是云端API。
+- 项目状态：最新版本v1.0.1（${formatDisplayDate('2025-05-13', 'zh')}），仓库最后活动时间${formatDisplayDate('2025-09-30', 'zh')}，GitHub星标${starsFor('zh')('second-me')}
+- 本地运行：推理通过llama.cpp在你自己的硬件上进行，而非通过托管API（如果你这样配置，数据合成可以调用云端API）
+- 用Git克隆 https://github.com/mindverse/Second-Me.git，然后进入Second-Me文件夹。
+- Docker方式（项目推荐）：安装Docker和Docker Compose，运行 make docker-up。
+- 集成方式（不用Docker）：安装Python 3.12或更高版本、Node.js 23或更高版本和基本编译工具，运行 make setup 和 make restart。
+- 在浏览器中打开 http://localhost:3000 进入本地Web界面。
+- 取决于模型大小。项目的参考表按系统内存给出：在Windows或Linux上用Docker时，8 GB约0.8B参数，16 GB为1.5B，32 GB约2.8B，并注明这些只是示例值。
+- 你对话的模型通过llama.cpp在本机运行，但安装时需要下载文件，数据合成步骤会调用你配置的接口。使用本地Ollama时数据留在自己的硬件上；使用云端API时数据会发送给该服务商。
+- 根据项目的[入门指南](https://secondme.gitbook.io/secondme/getting-started)，训练全部在Web界面中完成：设定身份、上传记忆、开始训练。
+- 设定身份：为你的Second Me填写名称、简短介绍和联系邮箱。
+- 以直接输入文字、单个文件或整个文件夹的方式上传记忆。[项目FAQ](https://secondme.gitbook.io/secondme/faq)说明，Notion、Logseq或me.bot的数据需先转换为纯文本或Markdown。
+- 选择用于数据合成的辅助模型和电脑能够承载的基础模型，开始训练，并保持电脑运行直到进度达到100%。
+- 在Playground中对话，可调整记忆检索量、系统提示词和温度。
+- 可选：通过项目文档中的OpenAI兼容API或MCP支持连接其他应用。
+- 辅助模型可以是本地Ollama模型或云端API。项目提供了[Ollama配置说明](https://secondme.gitbook.io/secondme/guides/create-second-me/support-model-config)；在Docker中接口地址要用host.docker.internal代替127.0.0.1。如果选择云端API，训练时你的材料会发送给该服务商。
+- second-me-memory-requirements
+- 项目的[部署指南](https://secondme.gitbook.io/secondme/guides/deployment)按系统内存列出了大致可用的模型规模。B表示十亿参数。
+- 指南称这些数值仅为示例，并指出小于0.5B的模型在复杂任务上可能表现不佳。FAQ建议训练时使用16 GB或更多内存。项目称Apple Silicon上Docker会带来25%至30%的性能开销；用于更大模型的MLX训练只能通过命令行进行。
+- second-me-troubleshooting
+- 以下解决办法来自[官方FAQ](https://secondme.gitbook.io/secondme/faq)。
+- 训练卡住或模型失败：提高Docker内存上限并检查模型配置。
+- 缺少entities.parquet文件：改用能力更强的数据抽取模型。
+- 嵌入维度不匹配：删除data/chroma_db，换用匹配的嵌入模型重新训练。
+- 使用Ollama时错误信息里出现OpenAI属正常现象：程序使用OpenAI SDK，请求发往你配置的接口。
+- 部分上传文件在列表中缺失：FAQ称界面只显示100个文件。
+- 训练中断：重启服务即可，进度保存在resource和data文件夹中。
+- README介绍了一个去中心化网络：你可以把自己的AI分身发布到上面，让他人或应用在你授权后连接；入门指南说明了如何加入和创建协作空间。项目文档还提到Second Me实例之间的"协作网络"以及在"Agent economy"中创造价值。PromptQuorum尚未测试该网络。
+- 6,000这一数字出自[团队自己在${formatDisplayDate('2025-03-28', 'zh')}发布的文章](https://dev.to/secondme/how-second-me-hit-6k-stars-on-github-in-just-1-week-and-why-you-should-join-46d7)；本站最近一次数据更新时，仓库星标为${starsFor('zh')('second-me')}
+- 你想研究它实现个性化模型的思路，并能接受该项目已经停滞
+- 你主要是冲着网络或"Agent economy"设想而来（PromptQuorum尚未测试）
+- 维护状况在此对比中很重要：本站记录的Khoj最后一次提交是${formatDisplayDate('2026-08-02', 'zh')}，Second Me仓库最后活动时间是${formatDisplayDate('2025-09-30', 'zh')}。
+- 网络功能写在项目的README和指南中，而"Agent economy"是其公开宣称的长期方向。PromptQuorum两者都没有测试，请先根据用自有数据进行本地训练这一点来评判该项目。
+- 是的，对话模型由你自己部署，通过llama.cpp在本地提供服务，Web界面位于localhost:3000。数据合成可使用本地Ollama模型或云端API，数据是否留在本机取决于你的选择。
+- 这是项目自己的长期设想：Second Me实例组成"协作网络"，并在"Agent economy"中创造价值。README和指南描述了一个可以加入的网络，PromptQuorum尚未测试。
+- 项目的参考表以系统内存为准，而非显存。FAQ称GPU加速仍在开发中，Docker可与使用GPU的本地Ollama配合；Apple Silicon用户可通过命令行使用MLX训练。
+- 请谨慎对待。最新版本是${formatDisplayDate('2025-05-13', 'zh')}发布的v1.0.1，仓库最后活动时间为${formatDisplayDate('2025-09-30', 'zh')}。仓库未归档，但看不到更新的版本。
+- 可以，项目提供了对话和嵌入都使用本地Ollama模型的配置。FAQ指出抽取模型能力不足可能导致训练失败，这时建议换用更强的模型。
+- 据项目FAQ，Second Me是开源的个人LLM框架，Me.bot是基于它的在线应用。托管服务运行在服务商的服务器上，请另行阅读其隐私条款。
+- 打开localhost:3000，设定身份、上传材料、训练模型，然后在Playground中与它对话。
+- https://secondme.gitbook.io/secondme/guides/deployment
+- https://secondme.gitbook.io/secondme/getting-started
+- https://secondme.gitbook.io/secondme/faq
+- https://github.com/mindverse/Second-Me/releases
+- https://arxiv.org/abs/2503.08102
+- AI-native Memory 2.0: Second Me（arXiv）
+- [安装Ollama](/zh/local-llms/how-to-install-ollama)：搭建Second Me可使用的本地模型服务器。
+- ⚠️ **Sin actualizaciones desde el ${formatDisplayDate('2025-09-30', 'es')}: Second Me lleva mucho más de tres meses sin actividad y puede que ya no se mantenga. Revisa el proyecto antes de depender de él.** **Second Me es un proyecto de GitHub gratuito y de código abierto (Apache 2.0) para entrenar 
+- Mantenimiento: última versión v1.0.1 (${formatDisplayDate('2025-05-13', 'es')}), última actividad del repositorio el ${formatDisplayDate('2025-09-30', 'es')}
+- second-me-memory-requirements
+- second-me-troubleshooting
+- En lugar de chatear con un asistente genérico que no sabe nada de ti, Second Me introduce tus notas y datos personales en un modelo que ejecutas tú, para que responda con tu contexto. El proyecto es gratuito y de código abierto; el paso de preparación de datos usa el endpoint que configures, sea un 
+- Estado del proyecto: última versión v1.0.1 (${formatDisplayDate('2025-05-13', 'es')}), última actividad del repositorio el ${formatDisplayDate('2025-09-30', 'es')}, ${starsFor('es')('second-me')} estrellas en GitHub
+- Funciona en local: la inferencia ocurre en tu propio hardware, mediante llama.cpp, en lugar de a través de una API alojada; la síntesis de datos puede llamar a una API en la nube si la configuras
+- Con Git, copia https://github.com/mindverse/Second-Me.git y entra en la carpeta Second-Me.
+- Vía Docker (la recomendada por el proyecto): instala Docker y Docker Compose y ejecuta make docker-up.
+- Vía integrada (sin Docker): instala Python 3.12 o superior, Node.js 23 o superior y las herramientas básicas de compilación, y ejecuta make setup y make restart.
+- Abre http://localhost:3000 en el navegador para entrar en la interfaz web local.
+- Depende del tamaño del modelo. La tabla de referencia del proyecto se basa en la memoria RAM: con Docker en Windows o Linux indica unos 0,8B parámetros para 8 GB, 1,5B para 16 GB y unos 2,8B para 32 GB, y presenta estas cifras como ejemplos.
+- El modelo con el que chatea se ejecuta en tu equipo mediante llama.cpp, pero la instalación requiere descargas y la síntesis de datos llama al endpoint configurado. Con un Ollama local todo se queda en tu hardware; con una API en la nube tus datos se envían a ese proveedor.
+- ¿Cómo se entrena tu Second Me?
+- Según la [guía de inicio](https://secondme.gitbook.io/secondme/getting-started) del proyecto, todo se hace en la interfaz web: definir una identidad, subir recuerdos y empezar el entrenamiento.
+- Define tu identidad: un nombre, una descripción breve y un correo de contacto para tu Second Me.
+- Sube recuerdos como texto escrito, archivos sueltos o carpetas enteras. Según la [FAQ del proyecto](https://secondme.gitbook.io/secondme/faq), los datos de Notion, Logseq o me.bot deben convertirse antes a texto plano o Markdown.
+- Elige un modelo de apoyo para la síntesis y un modelo base que tu equipo soporte, inicia el entrenamiento y deja el ordenador encendido hasta llegar al 100 %.
+- Chatea en el Playground, donde se ajustan la recuperación de memoria, el prompt de sistema y la temperatura.
+- Opcional: conecta otras apps mediante la API compatible con OpenAI o el soporte MCP que documenta el proyecto.
+- El modelo de apoyo puede ser un modelo local de Ollama o una API en la nube. El proyecto documenta una [configuración con Ollama](https://secondme.gitbook.io/secondme/guides/create-second-me/support-model-config); en Docker el endpoint usa host.docker.internal en lugar de 127.0.0.1. Si eliges una AP
+- second-me-memory-requirements
+- ¿Cuánta memoria necesita Second Me?
+- La [guía de despliegue](https://secondme.gitbook.io/secondme/guides/deployment) del proyecto da estos tamaños aproximados de modelo según la memoria RAM. B significa mil millones de parámetros.
+- La guía presenta estas cifras como ejemplos y advierte que los modelos por debajo de 0,5B pueden rendir mal en tareas complejas. La FAQ recomienda 16 GB o más para entrenar. El proyecto cifra la sobrecarga de Docker en Apple Silicon entre un 25 y un 30 por ciento; el entrenamiento con MLX para model
+- second-me-troubleshooting
+- ¿Qué hacer si falla el entrenamiento de Second Me?
+- Estas soluciones proceden de la [FAQ oficial](https://secondme.gitbook.io/secondme/faq).
+- El entrenamiento se atasca o el modelo falla: sube el límite de memoria de Docker y revisa la configuración del modelo.
+- Falta el archivo entities.parquet: cambia a un modelo de extracción más capaz.
+- Dimensiones de embedding incompatibles: borra data/chroma_db y vuelve a entrenar con un modelo de embedding adecuado.
+- Los errores de Ollama que mencionan OpenAI son normales: se usa el SDK de OpenAI y las peticiones van a tu endpoint.
+- Faltan archivos subidos en la lista: según la FAQ, la interfaz solo muestra 100.
+- Entrenamiento interrumpido: reinicia el servicio; el progreso se guarda en las carpetas resource y data.
+- El README describe una red descentralizada: puedes lanzar en ella tu yo de IA para que personas o apps se conecten con tu permiso, y la guía de inicio explica cómo unirse y crear espacios de colaboración. La documentación habla además de «redes colaborativas» entre instancias de Second Me y de crear
+- La cifra de 6.000 procede de la [propia publicación del equipo del ${formatDisplayDate('2025-03-28', 'es')}](https://dev.to/secondme/how-second-me-hit-6k-stars-on-github-in-just-1-week-and-why-you-should-join-46d7); en nuestra última actualización el repositorio muestra ${starsFor('es')('second-me')
+- quieres estudiar su enfoque de modelo personalizado y puedes aceptar que el proyecto lleva tiempo sin actividad
+- lo eliges sobre todo por la red o la «Agent economy»; PromptQuorum no las ha probado
+- Ollama / compatible con OpenAI
+- El mantenimiento cuenta en esta comparación: el último commit de Khoj que registramos es del ${formatDisplayDate('2026-08-02', 'es')}, y la última actividad del repositorio de Second Me, del ${formatDisplayDate('2025-09-30', 'es')}.
+- Las funciones de red aparecen en el README y la guía del proyecto, mientras que la «Agent economy» es su dirección declarada a largo plazo. PromptQuorum no ha probado ninguna de las dos: valora primero el proyecto por el entrenamiento local con tus datos.
+- Sí, el modelo de chat es autoalojado y se sirve en local con llama.cpp, con la interfaz en localhost:3000. La síntesis de datos puede usar un modelo local de Ollama o una API en la nube; que tus datos se queden en tu equipo depende de esa elección.
+- Es el planteamiento a largo plazo del propio proyecto: instancias de Second Me que forman «redes colaborativas» y crean valor en una «Agent economy». El README y la guía describen una red a la que se puede unir; PromptQuorum no la ha probado.
+- La tabla de referencia del proyecto se basa en la memoria RAM, no en la memoria gráfica. La FAQ indica que la aceleración por GPU está en desarrollo y que Docker puede combinarse con un Ollama local que use la GPU; en Apple Silicon se puede entrenar con MLX por línea de comandos.
+- ¿Se sigue manteniendo Second Me?
+- Ten cautela. La última versión es la v1.0.1 del ${formatDisplayDate('2025-05-13', 'es')} y la última actividad del repositorio es del ${formatDisplayDate('2025-09-30', 'es')}. El repositorio no está archivado, pero no se ve ninguna actualización más reciente.
+- ¿Se puede usar Second Me sin una API en la nube?
+- Sí, el proyecto documenta una configuración con modelos locales de Ollama para chat y embeddings. La FAQ avisa de que los modelos de extracción débiles pueden hacer fallar el entrenamiento y aconseja entonces uno más potente.
+- ¿Qué diferencia hay entre Second Me y Me.bot?
+- Según la FAQ del proyecto, Second Me es el framework de código abierto para un LLM personal y Me.bot una app en línea basada en él. Los servicios alojados funcionan en servidores del proveedor: lee aparte sus condiciones de privacidad.
+- ¿Cómo se usa Second Me tras instalarlo?
+- Abre localhost:3000, define tu identidad, sube tu material, entrena el modelo y chatea con él en el Playground.
+- https://secondme.gitbook.io/secondme/guides/deployment
+- Guía de despliegue de Second Me
+- Instalación con Docker e integrada, tabla de memoria.
+- https://secondme.gitbook.io/secondme/getting-started
+- Guía de inicio de Second Me
+- Pasos de identidad, subida, entrenamiento y chat.
+- https://secondme.gitbook.io/secondme/faq
+- Respuestas del proyecto sobre entrenamiento, modelos y errores.
+- https://github.com/mindverse/Second-Me/releases
+- Última versión etiquetada (v1.0.1).
+- https://arxiv.org/abs/2503.08102
+- AI-native Memory 2.0: Second Me (arXiv)
+- Artículo de investigación del proyecto sobre su memoria.
+- [Instalar Ollama](/es/local-llms/how-to-install-ollama): prepara el servidor de modelos local que Second Me puede usar.
+- ⚠️ **Sem atualização desde ${formatDisplayDate('2025-09-30', 'pt')}: o Second Me está parado há muito mais de três meses e pode não ter mais manutenção. Verifique o projeto antes de depender dele.** **O Second Me é um projeto gratuito e open source (Apache 2.0) no GitHub para treinar uma IA personal
+- Manutenção: versão mais recente v1.0.1 (${formatDisplayDate('2025-05-13', 'pt')}), última atividade no repositório em ${formatDisplayDate('2025-09-30', 'pt')}
+- second-me-memory-requirements
+- second-me-troubleshooting
+- Em vez de conversar com um assistente genérico que não sabe nada sobre você, o Second Me alimenta um modelo que você mesmo executa com suas anotações e dados pessoais, para que ele responda com o seu contexto. O projeto é gratuito e open source; a etapa de preparação dos dados usa o endpoint que voc
+- Situação do projeto: versão mais recente v1.0.1 (${formatDisplayDate('2025-05-13', 'pt')}), última atividade no repositório em ${formatDisplayDate('2025-09-30', 'pt')}, ${starsFor('pt')('second-me')} estrelas no GitHub
+- Roda localmente: a inferência acontece no seu próprio hardware, via llama.cpp, em vez de por uma API hospedada; a síntese de dados pode chamar uma API na nuvem se você configurar uma
+- Com o Git, copie https://github.com/mindverse/Second-Me.git e entre na pasta Second-Me.
+- Caminho Docker (o recomendado pelo projeto): instale Docker e Docker Compose e execute make docker-up.
+- Caminho integrado (sem Docker): instale Python 3.12 ou superior, Node.js 23 ou superior e ferramentas básicas de compilação e execute make setup e make restart.
+- Abra http://localhost:3000 no navegador para acessar a interface web local.
+- Depende do tamanho do modelo. A tabela de referência do projeto considera a memória RAM: no Docker com Windows ou Linux, ela indica cerca de 0,8B parâmetros para 8 GB, 1,5B para 16 GB e cerca de 2,8B para 32 GB, e apresenta esses valores como exemplos.
+- O modelo com que você conversa roda na sua máquina via llama.cpp, mas a instalação exige downloads e a síntese de dados chama o endpoint configurado. Com um Ollama local, tudo fica no seu hardware; com uma API na nuvem, seus dados são enviados a esse provedor.
+- Como treinar o seu Second Me?
+- Segundo o [guia inicial](https://secondme.gitbook.io/secondme/getting-started) do projeto, tudo é feito na interface web: definir uma identidade, enviar memórias e iniciar o treinamento.
+- Defina sua identidade: um nome, uma descrição curta e um e-mail de contato para o seu Second Me.
+- Envie memórias como texto digitado, arquivos avulsos ou pastas inteiras. Segundo a [FAQ do projeto](https://secondme.gitbook.io/secondme/faq), dados do Notion, Logseq ou me.bot devem antes ser convertidos para texto simples ou Markdown.
+- Escolha um modelo de apoio para a síntese e um modelo base que sua máquina aguente, inicie o treinamento e deixe o computador ligado até chegar a 100%.
+- Converse no Playground, onde dá para ajustar a recuperação de memória, o prompt de sistema e a temperatura.
+- Opcional: conecte outros apps pela API compatível com OpenAI ou pelo suporte a MCP que o projeto documenta.
+- O modelo de apoio pode ser um modelo local do Ollama ou uma API na nuvem. O projeto documenta uma [configuração com Ollama](https://secondme.gitbook.io/secondme/guides/create-second-me/support-model-config); no Docker, o endpoint usa host.docker.internal no lugar de 127.0.0.1. Se você escolher uma A
+- second-me-memory-requirements
+- Quanta memória o Second Me exige?
+- O [guia de implantação](https://secondme.gitbook.io/secondme/guides/deployment) do projeto lista estes tamanhos aproximados de modelo por memória RAM. B significa bilhão de parâmetros.
+- O guia apresenta esses valores como exemplos e avisa que modelos abaixo de 0,5B podem ir mal em tarefas complexas. A FAQ recomenda 16 GB ou mais para treinar. O projeto estima a sobrecarga do Docker no Apple Silicon em 25 a 30 por cento; o treinamento com MLX para modelos maiores funciona só pela li
+- second-me-troubleshooting
+- O que fazer quando o treinamento do Second Me falha?
+- Estas soluções vêm da [FAQ oficial](https://secondme.gitbook.io/secondme/faq).
+- Treinamento travado ou modelo falhando: aumente o limite de memória do Docker e confira a configuração do modelo.
+- Arquivo entities.parquet ausente: troque por um modelo de extração mais capaz.
+- Dimensões de embedding incompatíveis: apague data/chroma_db e treine de novo com um modelo de embedding compatível.
+- Erros do Ollama citando OpenAI são esperados: o SDK da OpenAI é usado e as requisições vão para o endpoint configurado.
+- Arquivos enviados somem da lista: segundo a FAQ, a interface mostra apenas 100.
+- Treinamento interrompido: reinicie o serviço; o progresso fica salvo nas pastas resource e data.
+- O README descreve uma rede descentralizada: você pode lançar nela o seu eu de IA para que pessoas ou apps se conectem com a sua permissão, e o guia inicial explica como entrar e criar espaços de colaboração. A documentação também fala em "redes colaborativas" entre instâncias do Second Me e em gerar
+- O número de 6.000 vem da [publicação da própria equipe de ${formatDisplayDate('2025-03-28', 'pt')}](https://dev.to/secondme/how-second-me-hit-6k-stars-on-github-in-just-1-week-and-why-you-should-join-46d7); na nossa última atualização de dados, o repositório mostra ${starsFor('pt')('second-me')} est
+- quer estudar a abordagem dele para um modelo personalizado e aceita que o projeto está parado
+- o escolhe principalmente pela rede ou pela "Agent economy"; a PromptQuorum não testou esses recursos
+- Ollama / compatível com OpenAI
+- A manutenção pesa nesta comparação: o último commit do Khoj que registramos é de ${formatDisplayDate('2026-08-02', 'pt')}, e a última atividade no repositório do Second Me, de ${formatDisplayDate('2025-09-30', 'pt')}.
+- Os recursos de rede constam no README e no guia do projeto, enquanto a "Agent economy" é a direção de longo prazo que ele declara. A PromptQuorum não testou nenhum dos dois: avalie o projeto primeiro pelo treinamento local com seus dados.
+- Sim, o modelo de chat é auto-hospedado e servido localmente pelo llama.cpp, com a interface em localhost:3000. A síntese de dados pode usar um modelo local do Ollama ou uma API na nuvem; se seus dados ficam na sua máquina depende dessa escolha.
+- É o enquadramento de longo prazo do próprio projeto: instâncias do Second Me formando "redes colaborativas" e gerando valor numa "Agent economy". O README e o guia descrevem uma rede em que se pode entrar; a PromptQuorum não a testou.
+- A tabela de referência do projeto considera a memória RAM, não a memória de vídeo. A FAQ diz que a aceleração por GPU está em desenvolvimento e que o Docker pode ser combinado com um Ollama local que use a GPU; no Apple Silicon dá para treinar com MLX pela linha de comando.
+- O Second Me ainda tem manutenção?
+- Tenha cautela. A versão mais recente é a v1.0.1, de ${formatDisplayDate('2025-05-13', 'pt')}, e a última atividade no repositório é de ${formatDisplayDate('2025-09-30', 'pt')}. O repositório não está arquivado, mas não há atualização mais nova visível.
+- Dá para usar o Second Me sem API na nuvem?
+- Sim, o projeto documenta uma configuração com modelos locais do Ollama para chat e embeddings. A FAQ avisa que modelos de extração fracos podem fazer o treinamento falhar e sugere então um modelo mais forte.
+- Qual é a diferença entre Second Me e Me.bot?
+- Segundo a FAQ do projeto, o Second Me é o framework open source de LLM pessoal e o Me.bot é um app online baseado nele. Serviços hospedados rodam nos servidores do provedor: leia os termos de privacidade deles à parte.
+- Como usar o Second Me depois de instalar?
+- Abra localhost:3000, defina sua identidade, envie seu material, treine o modelo e converse com ele no Playground.
+- https://secondme.gitbook.io/secondme/guides/deployment
+- Guia de implantação do Second Me
+- Instalação com Docker e integrada, tabela de memória.
+- https://secondme.gitbook.io/secondme/getting-started
+- Guia inicial do Second Me
+- Etapas de identidade, envio, treinamento e chat.
+- https://secondme.gitbook.io/secondme/faq
+- Respostas do projeto sobre treinamento, modelos e erros.
+- https://github.com/mindverse/Second-Me/releases
+- Versão marcada mais recente (v1.0.1).
+- https://arxiv.org/abs/2503.08102
+- AI-native Memory 2.0: Second Me (arXiv)
+- Artigo de pesquisa do projeto sobre seu modelo de memória.
+- [Instalar o Ollama](/pt/local-llms/how-to-install-ollama): configure o servidor de modelos local que o Second Me pode usar.
+- ⚠️ **لا تحديث منذ ${formatDisplayDate('2025-09-30', 'ar')}: المشروع Second Me متوقف منذ مدة تتجاوز ثلاثة أشهر بكثير وقد لا يكون قيد الصيانة. تحقّق من المشروع قبل الاعتماد عليه.** **Second Me هو مشروع مجاني ومفتوح المصدر (Apache 2.0) على GitHub لتدريب ذكاء اصطناعي شخصي من بياناتك وذكرياتك الخاصة. يعم
+- الصيانة: أحدث إصدار v1.0.1 (${formatDisplayDate('2025-05-13', 'ar')})، وآخر نشاط في المستودع ${formatDisplayDate('2025-09-30', 'ar')}
+- second-me-memory-requirements
+- second-me-troubleshooting
+- بدلاً من الدردشة مع مساعد عام لا يعرف عنك شيئًا، يُدخل Second Me ملاحظاتك وبياناتك الشخصية إلى نموذج تشغّله بنفسك ليجيب وفق سياقك. المشروع مجاني ومفتوح المصدر؛ أما خطوة تجهيز البيانات فتستخدم نقطة النموذج التي تضبطها، سواء كانت نموذج Ollama محليًا أو واجهة برمجية سحابية.
+- حالة المشروع: أحدث إصدار v1.0.1 (${formatDisplayDate('2025-05-13', 'ar')})، وآخر نشاط في المستودع ${formatDisplayDate('2025-09-30', 'ar')}، وعدد النجوم على GitHub هو ${starsFor('ar')('second-me')}
+- يعمل محليًا: يجري الاستدلال على جهازك الخاص عبر llama.cpp، وليس عبر واجهة برمجية مستضافة؛ ويمكن لتجميع البيانات استدعاء واجهة سحابية إذا ضبطتها
+- استنسخ باستخدام Git المستودع https://github.com/mindverse/Second-Me.git ثم ادخل إلى المجلد Second-Me.
+- طريقة Docker (الموصى بها من المشروع): ثبّت Docker وDocker Compose ثم شغّل make docker-up.
+- الطريقة المدمجة (بدون Docker): ثبّت Python 3.12 أو أحدث وNode.js 23 أو أحدث وأدوات البناء الأساسية، ثم شغّل make setup وmake restart.
+- افتح http://localhost:3000 في المتصفح للوصول إلى واجهة الويب المحلية.
+- يعتمد ذلك على حجم النموذج. يستند الجدول المرجعي للمشروع إلى ذاكرة النظام: مع Docker على Windows أو Linux يذكر نحو 0.8B من المعاملات عند 8 GB، و1.5B عند 16 GB، ونحو 2.8B عند 32 GB، ويصف هذه القيم بأنها أمثلة.
+- يعمل النموذج الذي تحاوره على جهازك عبر llama.cpp، لكن التثبيت يحتاج إلى تنزيلات، وخطوة تجميع البيانات تستدعي نقطة النموذج التي ضبطتها. مع Ollama محلي تبقى البيانات على عتادك، ومع واجهة سحابية تُرسل إلى ذلك المزوّد.
+- كيف تدرّب Second Me الخاص بك؟
+- وفق [دليل البدء](https://secondme.gitbook.io/secondme/getting-started) الخاص بالمشروع، يتم كل شيء في واجهة الويب: تحديد الهوية، ثم رفع الذكريات، ثم بدء التدريب.
+- حدّد هويتك: اسمًا ووصفًا قصيرًا وبريدًا للتواصل خاصًا بـSecond Me.
+- ارفع الذكريات نصًا مكتوبًا أو ملفات منفردة أو مجلدات كاملة. ووفق [الأسئلة الشائعة للمشروع](https://secondme.gitbook.io/secondme/faq) ينبغي تحويل بيانات Notion وLogseq وme.bot أولًا إلى نص عادي أو Markdown.
+- اختر نموذجًا مساعدًا لتجميع البيانات ونموذج أساس يتحمله جهازك، ثم ابدأ التدريب وأبقِ الحاسوب يعمل حتى يبلغ التقدم 100%.
+- حاوره في Playground حيث يمكن ضبط استرجاع الذاكرة وتعليمات النظام ودرجة الحرارة.
+- اختياري: اربط تطبيقات أخرى عبر الواجهة المتوافقة مع OpenAI أو دعم MCP الموثّق في المشروع.
+- يمكن أن يكون النموذج المساعد نموذج Ollama محليًا أو واجهة سحابية. يوثّق المشروع [إعداد Ollama](https://secondme.gitbook.io/secondme/guides/create-second-me/support-model-config)، ومع Docker يُستخدم host.docker.internal بدل 127.0.0.1. وإذا اخترت واجهة سحابية فستُرسل موادك إلى ذلك المزوّد أثناء التدري
+- second-me-memory-requirements
+- كم من الذاكرة يحتاج Second Me؟
+- يورد [دليل النشر](https://secondme.gitbook.io/secondme/guides/deployment) الخاص بالمشروع أحجام النماذج التقريبية التالية حسب ذاكرة النظام. الحرف B يعني مليار معامل.
+- يصف الدليل هذه القيم بأنها أمثلة، وينبّه إلى أن النماذج الأصغر من 0.5B قد تضعف في المهام المعقدة. توصي الأسئلة الشائعة بذاكرة 16 GB أو أكثر للتدريب. ويقدّر المشروع عبء Docker على Apple Silicon بين 25 و30 بالمئة، أما تدريب MLX للنماذج الأكبر فمن سطر الأوامر فقط.
+- second-me-troubleshooting
+- ماذا تفعل عند فشل تدريب Second Me؟
+- هذه الحلول مأخوذة من [الأسئلة الشائعة الرسمية](https://secondme.gitbook.io/secondme/faq).
+- توقف التدريب أو فشل النموذج: ارفع حد ذاكرة Docker وراجع إعداد النموذج.
+- ملف entities.parquet مفقود: انتقل إلى نموذج استخلاص أقدر.
+- عدم تطابق أبعاد التضمين: احذف data/chroma_db وأعد التدريب بنموذج تضمين مطابق.
+- ظهور OpenAI في أخطاء Ollama أمر متوقع: تُستخدم حزمة OpenAI البرمجية لكن الطلبات تذهب إلى النقطة التي ضبطتها.
+- ملفات مرفوعة لا تظهر في القائمة: تذكر الأسئلة الشائعة أن الواجهة تعرض 100 ملف فقط.
+- انقطاع التدريب: أعد تشغيل الخدمة، فالتقدم محفوظ في المجلدين resource وdata.
+- يصف ملف README شبكة لامركزية: يمكنك إطلاق ذاتك الاصطناعية عليها ليتصل بها أشخاص أو تطبيقات بإذنك، ويشرح دليل البدء كيفية الانضمام وإنشاء مساحات تعاون. وتتحدث وثائق المشروع أيضًا عن "شبكات تعاونية" بين نسخ Second Me وعن خلق قيمة في "اقتصاد وكلاء". لم تختبر PromptQuorum هذه الشبكة.
+- مصدر رقم 6,000 هو [منشور الفريق نفسه بتاريخ ${formatDisplayDate('2025-03-28', 'ar')}](https://dev.to/secondme/how-second-me-hit-6k-stars-on-github-in-just-1-week-and-why-you-should-join-46d7)، ويُظهر المستودع ${starsFor('ar')('second-me')} نجمة في آخر تحديث لبياناتنا
+- تريد دراسة نهجه في بناء نموذج شخصي وتقبل أن المشروع متوقف عن النشاط
+- كنت تختاره أساسًا من أجل الشبكة أو "اقتصاد الوكلاء"؛ لم تختبرهما PromptQuorum
+- Ollama / متوافق مع OpenAI
+- الصيانة مهمة في هذه المقارنة: آخر التزام سجلناه لـKhoj بتاريخ ${formatDisplayDate('2026-08-02', 'ar')}، وآخر نشاط في مستودع Second Me بتاريخ ${formatDisplayDate('2025-09-30', 'ar')}.
+- ميزات الشبكة موصوفة في README ودليل المشروع، أما "اقتصاد الوكلاء" فهو اتجاهه المعلن على المدى البعيد. لم تختبر PromptQuorum أيًّا منهما، فاحكم على المشروع أولًا من خلال التدريب المحلي على بياناتك.
+- نعم، نموذج المحادثة مستضاف ذاتيًا ويُقدَّم محليًا عبر llama.cpp، وواجهة الويب على localhost:3000. ويمكن لخطوة تجميع البيانات استخدام نموذج Ollama محلي أو واجهة سحابية، لذا فبقاء بياناتك على جهازك يتوقف على هذا الاختيار.
+- هي صياغة المشروع نفسه للمدى البعيد: نسخ Second Me تشكّل "شبكات تعاونية" وتخلق قيمة في "اقتصاد وكلاء". يصف README والدليل شبكة يمكن الانضمام إليها، ولم تختبرها PromptQuorum.
+- يستند الجدول المرجعي للمشروع إلى ذاكرة النظام لا ذاكرة الرسوميات. تقول الأسئلة الشائعة إن تسريع GPU قيد التطوير وإن Docker يمكن دمجه مع Ollama محلي يستخدم GPU، ويمكن على Apple Silicon التدريب عبر MLX من سطر الأوامر.
+- هل ما زال Second Me قيد الصيانة؟
+- توخَّ الحذر. أحدث إصدار هو v1.0.1 بتاريخ ${formatDisplayDate('2025-05-13', 'ar')}، وآخر نشاط في المستودع بتاريخ ${formatDisplayDate('2025-09-30', 'ar')}. المستودع غير مؤرشف، لكن لا يظهر أي تحديث أحدث.
+- هل يمكن استخدام Second Me دون واجهة سحابية؟
+- نعم، يوثّق المشروع إعدادًا بنماذج Ollama محلية للمحادثة والتضمين. وتنبّه الأسئلة الشائعة إلى أن نماذج الاستخلاص الضعيفة قد تُفشل التدريب، وتقترح حينها نموذجًا أقوى.
+- ما الفرق بين Second Me وMe.bot؟
+- وفق الأسئلة الشائعة للمشروع، Second Me هو الإطار مفتوح المصدر لنموذج لغوي شخصي، وMe.bot تطبيق على الإنترنت مبني عليه. الخدمات المستضافة تعمل على خوادم المزوّد، فاقرأ شروط خصوصيتها على حدة.
+- كيف أستخدم Second Me بعد التثبيت؟
+- افتح localhost:3000 وحدّد هويتك وارفع موادك ودرّب النموذج ثم حاوره في Playground.
+- https://secondme.gitbook.io/secondme/guides/deployment
+- التثبيت عبر Docker والمدمج وجدول الذاكرة.
+- https://secondme.gitbook.io/secondme/getting-started
+- خطوات الهوية والرفع والتدريب والمحادثة.
+- https://secondme.gitbook.io/secondme/faq
+- الأسئلة الشائعة لـSecond Me
+- إجابات المشروع عن التدريب والنماذج والأخطاء.
+- https://github.com/mindverse/Second-Me/releases
+- أحدث إصدار موسوم (v1.0.1).
+- https://arxiv.org/abs/2503.08102
+- AI-native Memory 2.0: Second Me (arXiv)
+- الورقة البحثية للمشروع حول تصميم الذاكرة.
+- [تثبيت Ollama](/ar/local-llms/how-to-install-ollama): جهّز خادم النماذج المحلي الذي يمكن لـSecond Me استخدامه.
+- ⚠️ **${formatDisplayDate('2025-09-30', 'ko')} 이후 업데이트가 없습니다. Second Me는 3개월을 훨씬 넘게 활동이 없어 더 이상 유지보수되지 않을 수 있습니다. 의존하기 전에 프로젝트 상태를 확인하세요.** **Second Me는 자신의 데이터와 기억으로 개인화 AI를 훈련하는 무료 오픈소스(Apache 2.0) GitHub 프로젝트입니다. llama.cpp로 로컬 실행하며 GraphRAG로 데이터를 정리하고 Qwen2.5 계열 모델에서 시작합니다.**
+- 유지보수: 최신 릴리스 v1.0.1(${formatDisplayDate('2025-05-13', 'ko')}), 저장소 마지막 활동 ${formatDisplayDate('2025-09-30', 'ko')}
+- second-me-memory-requirements
+- second-me-troubleshooting
+- 나를 전혀 모르는 범용 도우미와 대화하는 대신, Second Me는 내 노트와 개인 데이터를 직접 실행하는 모델에 반영해 내 맥락으로 답하게 합니다. 프로젝트는 무료 오픈소스입니다. 데이터 준비 단계는 설정한 모델 엔드포인트를 사용하며, 로컬 Ollama 모델이나 클라우드 API를 지정할 수 있습니다.
+- 프로젝트 상태: 최신 릴리스 v1.0.1(${formatDisplayDate('2025-05-13', 'ko')}), 저장소 마지막 활동 ${formatDisplayDate('2025-09-30', 'ko')}, GitHub 스타 ${starsFor('ko')('second-me')}
+- 로컬에서 실행: 추론은 호스팅된 API가 아닌 llama.cpp를 통해 자신의 하드웨어에서 이루어집니다 (설정에 따라 데이터 합성은 클라우드 API를 호출할 수 있습니다)
+- Git으로 https://github.com/mindverse/Second-Me.git 저장소를 복제한 뒤 Second-Me 폴더로 이동합니다.
+- Docker 방식(프로젝트 권장): Docker와 Docker Compose를 설치한 뒤 make docker-up 을 실행합니다.
+- 통합 방식(Docker 미사용): Python 3.12 이상, Node.js 23 이상, 기본 빌드 도구를 설치한 뒤 make setup 과 make restart 를 실행합니다.
+- 브라우저에서 http://localhost:3000 을 열면 로컬 웹 화면이 나옵니다.
+- 모델 크기에 따라 다릅니다. 프로젝트의 참고 표는 시스템 메모리를 기준으로 하며, Windows나 Linux의 Docker에서 8 GB는 약 0.8B, 16 GB는 1.5B, 32 GB는 약 2.8B 파라미터로 제시하고 예시 값이라고 밝힙니다.
+- 대화하는 모델은 llama.cpp로 내 컴퓨터에서 실행됩니다. 다만 설치 시 다운로드가 필요하고, 데이터 합성 단계는 설정한 엔드포인트를 호출합니다. 로컬 Ollama를 쓰면 데이터가 내 하드웨어에 남고, 클라우드 API를 쓰면 해당 업체로 전송됩니다.
+- 프로젝트의 [시작 가이드](https://secondme.gitbook.io/secondme/getting-started)에 따르면 웹 화면에서 신원 설정, 기억 업로드, 학습 시작 순으로 진행합니다.
+- 신원을 설정합니다. Second Me의 이름, 짧은 소개, 연락용 이메일을 입력합니다.
+- 직접 입력한 글, 개별 파일 또는 폴더 전체로 기억을 업로드합니다. [프로젝트 FAQ](https://secondme.gitbook.io/secondme/faq)에 따르면 Notion, Logseq, me.bot 데이터는 먼저 일반 텍스트나 Markdown으로 변환해야 합니다.
+- 데이터 합성용 보조 모델과 컴퓨터가 감당할 수 있는 베이스 모델을 고른 뒤 학습을 시작하고, 진행률이 100%가 될 때까지 컴퓨터를 켜 둡니다.
+- Playground에서 대화합니다. 기억 검색량, 시스템 프롬프트, 온도를 조절할 수 있습니다.
+- 선택 사항: 문서에 안내된 OpenAI 호환 API나 MCP 지원으로 다른 앱과 연결합니다.
+- 보조 모델은 로컬 Ollama 모델이나 클라우드 API를 쓸 수 있습니다. 프로젝트는 [Ollama 설정 방법](https://secondme.gitbook.io/secondme/guides/create-second-me/support-model-config)을 안내하며, Docker에서는 127.0.0.1 대신 host.docker.internal을 사용합니다. 클라우드 API를 선택하면 학습 중에 자료가 해당 업체로 전송됩니다.
+- second-me-memory-requirements
+- Second Me에는 메모리가 얼마나 필요한가요?
+- 프로젝트의 [배포 가이드](https://secondme.gitbook.io/secondme/guides/deployment)는 시스템 메모리별 대략적인 모델 크기를 다음과 같이 제시합니다. B는 10억 파라미터입니다.
+- 가이드는 이 값을 예시라고 밝히며, 0.5B 미만 모델은 복잡한 작업에서 성능이 부족할 수 있다고 안내합니다. FAQ는 학습에 16 GB 이상을 권장합니다. 프로젝트에 따르면 Apple Silicon의 Docker는 25~30%의 성능 손실이 있고, 더 큰 모델용 MLX 학습은 명령줄에서만 가능합니다.
+- second-me-troubleshooting
+- Second Me 학습이 실패하면 어떻게 하나요?
+- 아래 해결 방법은 [공식 FAQ](https://secondme.gitbook.io/secondme/faq)에 나온 내용입니다.
+- 학습이 멈추거나 모델이 실패: Docker 메모리 한도를 늘리고 모델 설정을 확인합니다.
+- entities.parquet 파일 없음: 성능이 더 좋은 데이터 추출 모델로 바꿉니다.
+- 임베딩 차원 불일치: data/chroma_db를 삭제하고 맞는 임베딩 모델로 다시 학습합니다.
+- Ollama 사용 중 OpenAI가 표시되는 오류는 정상입니다. OpenAI SDK를 쓰지만 요청은 설정한 엔드포인트로 갑니다.
+- 업로드한 파일 일부가 목록에 없음: FAQ에 따르면 화면에는 100개만 표시됩니다.
+- 학습 중단: 서비스를 다시 시작합니다. 진행 상황은 resource와 data 폴더에 저장됩니다.
+- README는 분산형 네트워크를 설명합니다. 내 AI 자아를 공개하면 허용한 사람이나 앱이 연결할 수 있고, 시작 가이드는 참여 방법과 협업 공간 만들기를 안내합니다. 프로젝트 문서는 Second Me 인스턴스 간의 "collaborative networks"와 "Agent economy"에서의 가치 창출도 언급합니다. PromptQuorum은 이 네트워크를 테스트하지 않았습니다.
+- 6,000이라는 수치의 출처는 [${formatDisplayDate('2025-03-28', 'ko')} 팀 자체 게시글](https://dev.to/secondme/how-second-me-hit-6k-stars-on-github-in-just-1-week-and-why-you-should-join-46d7)입니다. 최근 데이터 갱신 기준 저장소의 스타는 ${starsFor('ko')('second-me')}입니다
+- 개인화 모델 접근 방식을 살펴보고 싶고, 프로젝트 활동이 멈춘 점을 감수할 수 있는 경우
+- 네트워크나 "Agent economy" 구상이 주된 선택 이유인 경우 (PromptQuorum은 테스트하지 않았습니다)
+- 이 비교에서는 유지보수도 중요합니다. 기록된 Khoj의 마지막 커밋은 ${formatDisplayDate('2026-08-02', 'ko')}, Second Me 저장소의 마지막 활동은 ${formatDisplayDate('2025-09-30', 'ko')}입니다.
+- 네트워크 기능은 프로젝트의 README와 가이드에 설명되어 있지만, "Agent economy"는 프로젝트가 밝힌 장기 방향입니다. PromptQuorum은 둘 다 테스트하지 않았으므로 먼저 내 데이터로 하는 로컬 학습을 기준으로 평가하세요.
+- 네. 대화 모델은 직접 호스팅하며 llama.cpp로 로컬에서 제공되고, 웹 화면은 localhost:3000입니다. 데이터 합성에는 로컬 Ollama 모델이나 클라우드 API를 쓸 수 있으므로 데이터가 내 컴퓨터에 남는지는 그 선택에 달려 있습니다.
+- Second Me 인스턴스가 "collaborative networks"를 이루고 "Agent economy"에서 가치를 만든다는 프로젝트 자체의 장기 구상입니다. README와 가이드는 참여할 수 있는 네트워크를 설명하지만 PromptQuorum은 테스트하지 않았습니다.
+- 프로젝트의 참고 표는 그래픽 메모리가 아니라 시스템 메모리를 기준으로 합니다. FAQ에 따르면 GPU 가속은 개발 중이며 GPU를 쓰는 로컬 Ollama와 Docker를 함께 쓸 수 있습니다. Apple Silicon에서는 명령줄에서 MLX 학습이 가능합니다.
+- 주의가 필요합니다. 최신 릴리스는 ${formatDisplayDate('2025-05-13', 'ko')}의 v1.0.1이고 저장소의 마지막 활동은 ${formatDisplayDate('2025-09-30', 'ko')}입니다. 저장소가 보관 처리되지는 않았지만 더 새로운 업데이트는 보이지 않습니다.
+- 클라우드 API 없이 Second Me를 쓸 수 있나요?
+- 네. 대화와 임베딩 모두 로컬 Ollama 모델을 쓰는 설정이 안내되어 있습니다. FAQ는 추출 모델이 약하면 학습이 실패할 수 있으며 이때 더 강한 모델을 권합니다.
+- Second Me와 Me.bot의 차이는 무엇인가요?
+- 프로젝트 FAQ에 따르면 Second Me는 개인용 LLM 오픈소스 프레임워크이고 Me.bot은 이를 기반으로 한 온라인 앱입니다. 호스팅 서비스는 업체 서버에서 실행되므로 개인정보 조건을 따로 확인하세요.
+- 설치 후 Second Me는 어떻게 사용하나요?
+- localhost:3000을 열고 신원을 설정한 뒤 자료를 업로드하고 모델을 학습시킨 다음 Playground에서 대화합니다.
+- https://secondme.gitbook.io/secondme/guides/deployment
+- Docker 및 통합 설치, 메모리 참고 표.
+- https://secondme.gitbook.io/secondme/getting-started
+- https://secondme.gitbook.io/secondme/faq
+- https://github.com/mindverse/Second-Me/releases
+- https://arxiv.org/abs/2503.08102
+- AI-native Memory 2.0: Second Me (arXiv)
+- [Ollama 설치](/ko/local-llms/how-to-install-ollama): Second Me가 사용할 수 있는 로컬 모델 서버를 준비합니다.
