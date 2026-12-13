@@ -3,8 +3,10 @@
 - @/lib/power-local-llm/app-facts
 -  GitHub stars, [github.com/enricoros/big-AGI](https://github.com/enricoros/big-AGI)) is a free, MIT-licensed chat interface built by independent maintainer Enrico Ros that connects to 20+ model providers, including OpenAI, Anthropic, Google Gemini, AWS Bedrock, and any OpenAI-compatible endpoint suc
 - In the Models settings, add an Ollama or LM Studio service and enter the address of your local server.
+- Yes. Big-AGI is licensed under the plain MIT license, with source code public at github.com/enricoros/big-AGI. It has no separate commercial-distribution clause.
 - Beam is Big-AGI\'s multi-model comparison feature. It sends the same prompt to several connected models at once and displays the answers side by side, with an option to merge or synthesize them, so you can see how different models respond without switching tabs. To merge them, you can choose Fuse, G
 - Yes. Big-AGI does not run models itself -- in Models, add an Ollama or LM Studio service and enter the address of your local server, and its models appear in the model picker alongside any cloud providers you have configured.
+- Big-AGI supports PDF import and file attachments in conversations, but it does not ship a dedicated document knowledge-base/RAG feature.
 - Big-AGI Pro is an optional subscription for the hosted version at big-agi.com. As of December 2026 it costs $10.99/month billed monthly or $108/year ($9/month). It adds cross-device sync, cloud copies of chats and personas, email support, and early access to new features -- it is not required to use
 - All three are chat interfaces you can self-host. Big-AGI focuses on Beam, which runs one prompt across several models and merges the results. LobeChat (now LobeHub) emphasizes agents and a plugin marketplace, and Open WebUI is closely integrated with Ollama and also documents side-by-side model comp
 - Big-AGI was created by Enrico Ros, who maintains the open-source project on GitHub. The hosted service at big-agi.com is operated by Token Fabrics LLC, based in San Diego. It is not affiliated with LobeChat, Open WebUI, or any other chat-interface project.
@@ -25,15 +27,22 @@
 - It does not train or run models on its own. Instead, it is a front end that talks to whichever provider you add an API key for -- OpenAI, Anthropic, Google Gemini, AWS Bedrock, and more -- or to a local server such as [Ollama](/local-llms/how-to-install-ollama) or LM Studio, each of which has its ow
 - Big-AGI was created by **Enrico Ros** and is developed openly on GitHub; the hosted service at big-agi.com is operated by Token Fabrics LLC, based in San Diego. The project has grown from a chat client into what it now describes as a "multi-model AI workspace."
 - Recent development has focused on expanding Beam, adding more model providers (covering OpenAI, Anthropic, Google Gemini, AWS Bedrock, Azure, Mistral, DeepSeek, Groq, OpenRouter, and others), and building out voice, image, and web-search capabilities alongside the underlying multi-provider chat core
+- A significant point for anyone evaluating Big-AGI commercially is the **license**. Big-AGI ships under the **plain MIT license** -- you can self-host, modify, and redistribute it, including commercially, without contacting the maintainer for a separate license.
 - **Compare multiple models at once with Beam.** Send one prompt to several selected models simultaneously, view every answer side by side, and optionally merge them into a single synthesized response. To merge the answers, Beam offers Fuse, Guide, Score, and custom merge prompts.
 - 1. **Fastest: use the free hosted version.** Go to [big-agi.com](https://big-agi.com) and add your own API keys -- no server setup needed. A Pro plan is available if you want cloud sync.
+- 4. **Add API keys in Settings.** Open the Models settings panel inside the app and enter API keys for whichever providers you want -- no environment variables are required at container startup.
 - 5. **Point it at a local model instead of a cloud API.** In Models, add an Ollama or LM Studio service and enter the address of your local server ([Ollama](/local-llms/how-to-install-ollama) uses http://localhost:11434 by default).
 - **Pro: $10.99/month billed monthly, or $108/year ($9/month)** as of December 2026. Adds syncing across devices, cloud copies of your chats and personas, 1 GB of storage, email support from the builder, and early access to new features.
 - **No evidence of an affiliate or referral program** for Big-AGI Pro on its pricing page.
+- **If you want a plugin marketplace or an agent builder as the primary feature:** look at [LobeChat](/local-llms/lobechat-review), which is built around agents and plugins.
+- **If you need a dedicated document knowledge base (RAG):** Big-AGI supports PDF import and attachments in a conversation, but it does not ship a dedicated document knowledge-base feature.
+- **[LobeChat](/local-llms/lobechat-review)** -- a self-hosted, multi-provider chat interface built around agents and a plugin marketplace, licensed under the LobeHub Community License rather than plain MIT.
 - **[Open WebUI](/local-llms/open-webui-review)** -- a self-hosted, multi-user chat interface closely integrated with Ollama and local-first workflows; its documentation also describes comparing models side by side.
 - **Not checking the billing cycle before budgeting.** As of December 2026, Pro costs $10.99/month billed monthly or $108/year ($9/month) -- confirm the current figure at [big-agi.com/pricing](https://big-agi.com/pricing) before committing.
+- Yes. Big-AGI is licensed under the plain MIT license, with source code public at github.com/enricoros/big-AGI. It has no separate commercial-distribution clause.
 - Beam is Big-AGI\'s multi-model comparison feature. It sends the same prompt to several connected models at once and displays the answers side by side, with an option to merge or synthesize them, so you can see how different models respond without switching tabs. To merge them, you can choose Fuse, G
 - Yes. Big-AGI does not run models itself -- in Models, add an Ollama or LM Studio service and enter the address of your local server, and its models appear in the model picker alongside any cloud providers you have configured.
+- Big-AGI supports PDF import and file attachments in conversations, but it does not ship a dedicated document knowledge-base/RAG feature.
 - Big-AGI Pro is an optional subscription for the hosted version at big-agi.com. As of December 2026 it costs $10.99/month billed monthly or $108/year ($9/month). It adds cross-device sync, cloud copies of chats and personas, email support, and early access to new features -- it is not required to use
 - All three are chat interfaces you can self-host. Big-AGI focuses on Beam, which runs one prompt across several models and merges the results. LobeChat (now LobeHub) emphasizes agents and a plugin marketplace, and Open WebUI is closely integrated with Ollama and also documents side-by-side model comp
 - Big-AGI was created by Enrico Ros, who maintains the open-source project on GitHub. The hosted service at big-agi.com is operated by Token Fabrics LLC, based in San Diego. It is not affiliated with LobeChat, Open WebUI, or any other chat-interface project.
@@ -41,14 +50,18 @@
 - By default in your browser: API keys and settings in local storage, chat history in IndexedDB. If you use Pro sync, conversations and personas are also stored on servers in the United States. Requests can pass through the Big-AGI server on their way to the model provider, and shared chat links are s
 - Do I need to sign in to use Big-AGI?
 - No. According to the official docs, the hosted app at big-agi.com works without signing in, with chats kept only in the browser, and self-hosted Big-AGI has no accounts. To sign in, use Google or an email link; signing in creates the account used for Free and Pro.
+- [LobeChat Review](/local-llms/lobechat-review) -- a self-hosted alternative built around agents and plugins.
+- [Open WebUI Review](/local-llms/open-webui-review) -- a self-hosted alternative closely integrated with Ollama.
 - Big-AGI Beam and merge modes -- [big-agi.com/beam](https://big-agi.com/beam)
 - Big-AGI privacy policy -- [big-agi.com/privacy](https://big-agi.com/privacy)
 - Big-AGI account and Pro documentation -- [big-agi.com/docs/account-pro](https://big-agi.com/docs/account-pro)
 - Big-AGI releases -- [github.com/enricoros/big-AGI/releases](https://github.com/enricoros/big-AGI/releases)
 -  GitHub-Sterne, [github.com/enricoros/big-AGI](https://github.com/enricoros/big-AGI)) ist eine kostenlose, MIT-lizenzierte Chat-Oberfläche des unabhängigen Maintainers Enrico Ros, die sich mit 20+ Modell-Anbietern verbindet, darunter OpenAI, Anthropic, Google Gemini, AWS Bedrock und jeder OpenAI-kom
 - Fügen Sie in den Modelleinstellungen einen Ollama- oder LM-Studio-Dienst hinzu und geben Sie die Adresse Ihres lokalen Servers ein.
+- Ja. Big-AGI ist unter der reinen MIT-Lizenz lizenziert, der Quellcode ist öffentlich unter github.com/enricoros/big-AGI. Es gibt keine separate Klausel für kommerziellen Vertrieb.
 - Beam ist die Multi-Modell-Vergleichsfunktion von Big-AGI. Sie sendet denselben Prompt gleichzeitig an mehrere verbundene Modelle und zeigt die Antworten nebeneinander an, mit der Option, sie zusammenzuführen -- so sehen Sie, wie unterschiedliche Modelle antworten, ohne Tabs zu wechseln. Dafür wählen
 - Ja. Big-AGI führt Modelle nicht selbst aus -- fügen Sie unter Modelle einen Ollama- oder LM-Studio-Dienst hinzu und geben Sie die Adresse Ihres lokalen Servers ein; dessen Modelle erscheinen dann in der Modellauswahl neben Ihren Cloud-Anbietern.
+- Big-AGI unterstützt PDF-Import und Dateianhänge in Gesprächen, liefert aber keine dedizierte Dokumenten-Wissensdatenbank-/RAG-Funktion.
 - Big-AGI Pro ist ein optionales Abo für die gehostete Version unter big-agi.com. Stand Dezember 2026 kostet es 10,99 $/Monat bei monatlicher Abrechnung oder 108 $/Jahr (9 $/Monat). Es ergänzt Cloud-Backup von Personas und Chats, Mehrgeräte-Synchronisierung, E-Mail-Support und frühen Zugang zu neuen F
 - Alle drei sind Chat-Oberflächen, die Sie selbst hosten können. Big-AGI setzt auf Beam: ein Prompt läuft über mehrere Modelle, die Ergebnisse lassen sich zusammenführen. LobeChat (heute LobeHub) setzt auf Agenten und einen Plugin-Marktplatz, und Open WebUI ist eng mit Ollama verzahnt und dokumentiert
 - Big-AGI wurde von Enrico Ros geschaffen, der das Open-Source-Projekt auf GitHub pflegt. Den gehosteten Dienst unter big-agi.com betreibt die Token Fabrics LLC mit Sitz in San Diego. Es steht in keiner Verbindung zu LobeChat, Open WebUI oder anderen Chat-Oberflächen-Projekten.
@@ -69,15 +82,22 @@
 - Es trainiert oder betreibt keine Modelle selbst. Stattdessen ist es ein Frontend, das mit jedem Anbieter spricht, für den Sie einen API-Schlüssel hinzufügen -- OpenAI, Anthropic, Google Gemini, AWS Bedrock und mehr -- oder mit einem lokalen Server wie [Ollama](/de/local-llms/how-to-install-ollama) o
 - Big-AGI wurde von **Enrico Ros** geschaffen und wird offen auf GitHub entwickelt; den gehosteten Dienst unter big-agi.com betreibt die Token Fabrics LLC mit Sitz in San Diego. Aus einem Chat-Client ist das geworden, was das Projekt heute als "Multi-Model AI Workspace" beschreibt.
 - Die jüngste Entwicklung konzentrierte sich auf den Ausbau von Beam, mehr Modell-Anbieter (darunter OpenAI, Anthropic, Google Gemini, AWS Bedrock, Azure, Mistral, DeepSeek, Groq, OpenRouter und weitere) sowie den Ausbau von Sprach-, Bild- und Websuchfunktionen neben dem zugrunde liegenden Multi-Provi
+- Ein wichtiger Punkt für jede kommerzielle Bewertung von Big-AGI ist die **Lizenz**. Big-AGI läuft unter der **reinen MIT-Lizenz** -- Sie können es selbst hosten, modifizieren und weiterverbreiten, auch kommerziell, ohne den Maintainer für eine separate Lizenz zu kontaktieren.
 - **Mehrere Modelle gleichzeitig mit Beam vergleichen.** Senden Sie einen Prompt gleichzeitig an mehrere ausgewählte Modelle, sehen Sie jede Antwort nebeneinander und führen Sie sie optional zu einer synthetisierten Antwort zusammen. Zum Zusammenführen bietet Beam Fuse, Guide, Score und eigene Merge-P
 - 1. **Am schnellsten: die kostenlose gehostete Version nutzen.** Gehen Sie zu [big-agi.com](https://big-agi.com) und fügen Sie Ihre eigenen API-Schlüssel hinzu -- kein Server-Setup nötig. Ein Pro-Plan ist verfügbar, wenn Sie Cloud-Synchronisierung wollen.
+- 4. **API-Schlüssel in den Einstellungen hinzufügen.** Öffnen Sie das Einstellungsfeld für Modelle in der App und geben Sie API-Schlüssel für die gewünschten Anbieter ein -- beim Containerstart sind keine Umgebungsvariablen nötig.
 - 5. **Auf ein lokales Modell statt einer Cloud-API verweisen.** Fügen Sie unter Modelle einen Ollama- oder LM-Studio-Dienst hinzu und geben Sie die Adresse Ihres lokalen Servers ein ([Ollama](/de/local-llms/how-to-install-ollama) nutzt standardmäßig http://localhost:11434).
 - **Pro: 10,99 $/Monat bei monatlicher Abrechnung oder 108 $/Jahr (9 $/Monat)**, Stand Dezember 2026. Ergänzt Cloud-Backup von Personas und Chats, Mehrgeräte-Synchronisierung, 1 GB Speicher, E-Mail-Support vom Entwickler und frühen Zugang zu neuen Funktionen.
 - **Kein Hinweis auf ein Partner- oder Empfehlungsprogramm** für Big-AGI Pro auf der Preisseite.
+- **Wenn Sie einen Plugin-Marktplatz oder Agenten-Builder als Hauptfunktion wollen:** Sehen Sie sich [LobeChat](/de/local-llms/lobechat-review) an, das auf Agenten und Plugins ausgerichtet ist.
+- **Wenn Sie eine dedizierte Dokumenten-Wissensdatenbank (RAG) benötigen:** Big-AGI unterstützt PDF-Import und Anhänge in einem Gespräch, liefert aber keine dedizierte Dokumenten-Wissensdatenbank-Funktion.
+- **[LobeChat](/de/local-llms/lobechat-review)** -- eine selbst gehostete Multi-Provider-Chat-Oberfläche rund um Agenten und einen Plugin-Marktplatz, unter der LobeHub Community License statt reinem MIT.
 - **[Open WebUI](/de/local-llms/open-webui-review)** -- eine selbst gehostete Multi-User-Chat-Oberfläche, eng mit Ollama und lokalen Workflows verzahnt; die Dokumentation beschreibt ebenfalls den Modellvergleich nebeneinander.
 - **Den Abrechnungszyklus vor der Kalkulation nicht prüfen.** Stand Dezember 2026 kostet Pro 10,99 $/Monat bei monatlicher Abrechnung oder 108 $/Jahr (9 $/Monat) -- bestätigen Sie den aktuellen Wert unter [big-agi.com/pricing](https://big-agi.com/pricing), bevor Sie sich festlegen.
+- Ja. Big-AGI ist unter der reinen MIT-Lizenz lizenziert, der Quellcode ist öffentlich unter github.com/enricoros/big-AGI. Es gibt keine separate Klausel für kommerziellen Vertrieb.
 - Beam ist die Multi-Modell-Vergleichsfunktion von Big-AGI. Sie sendet denselben Prompt gleichzeitig an mehrere verbundene Modelle und zeigt die Antworten nebeneinander an, mit der Option, sie zusammenzuführen -- so sehen Sie, wie unterschiedliche Modelle antworten, ohne Tabs zu wechseln. Dafür wählen
 - Ja. Big-AGI führt Modelle nicht selbst aus -- fügen Sie unter Modelle einen Ollama- oder LM-Studio-Dienst hinzu und geben Sie die Adresse Ihres lokalen Servers ein; dessen Modelle erscheinen dann in der Modellauswahl neben Ihren Cloud-Anbietern.
+- Big-AGI unterstützt PDF-Import und Dateianhänge in Gesprächen, liefert aber keine dedizierte Dokumenten-Wissensdatenbank-/RAG-Funktion.
 - Big-AGI Pro ist ein optionales Abo für die gehostete Version unter big-agi.com. Stand Dezember 2026 kostet es 10,99 $/Monat bei monatlicher Abrechnung oder 108 $/Jahr (9 $/Monat). Es ergänzt Cloud-Backup von Personas und Chats, Mehrgeräte-Synchronisierung, E-Mail-Support und frühen Zugang zu neuen F
 - Alle drei sind Chat-Oberflächen, die Sie selbst hosten können. Big-AGI setzt auf Beam: ein Prompt läuft über mehrere Modelle, die Ergebnisse lassen sich zusammenführen. LobeChat (heute LobeHub) setzt auf Agenten und einen Plugin-Marktplatz, und Open WebUI ist eng mit Ollama verzahnt und dokumentiert
 - Big-AGI wurde von Enrico Ros geschaffen, der das Open-Source-Projekt auf GitHub pflegt. Den gehosteten Dienst unter big-agi.com betreibt die Token Fabrics LLC mit Sitz in San Diego. Es steht in keiner Verbindung zu LobeChat, Open WebUI oder anderen Chat-Oberflächen-Projekten.
@@ -86,14 +106,18 @@
 - Standardmäßig in Ihrem Browser: API-Schlüssel und Einstellungen im Local Storage, der Chatverlauf in IndexedDB. Mit der Pro-Synchronisierung liegen Gespräche und Personas zusätzlich auf Servern in den USA. Anfragen können auf dem Weg zum Modell-Anbieter über den Big-AGI-Server laufen, und geteilte C
 - Muss ich mich für Big-AGI anmelden?
 - Nein. Laut offizieller Dokumentation funktioniert die gehostete App unter big-agi.com ohne Anmeldung, die Chats bleiben dann nur im Browser; selbst gehostetes Big-AGI hat keine Konten. Anmelden können Sie sich mit Google oder per E-Mail-Link; damit entsteht das Konto für Free und Pro.
+- [LobeChat-Rezension](/de/local-llms/lobechat-review) -- eine selbst gehostete Alternative rund um Agenten und Plugins.
+- [Open-WebUI-Rezension](/de/local-llms/open-webui-review) -- eine selbst gehostete Alternative, eng mit Ollama verzahnt.
 - Big-AGI Beam und Merge-Modi -- [big-agi.com/beam](https://big-agi.com/beam)
 - Big-AGI-Datenschutzerklärung -- [big-agi.com/privacy](https://big-agi.com/privacy)
 - Big-AGI-Dokumentation zu Konto und Pro -- [big-agi.com/docs/account-pro](https://big-agi.com/docs/account-pro)
 - Big-AGI-Releases -- [github.com/enricoros/big-AGI/releases](https://github.com/enricoros/big-AGI/releases)
 -  étoiles GitHub, [github.com/enricoros/big-AGI](https://github.com/enricoros/big-AGI)) est une interface de chat gratuite sous licence MIT, développée par le mainteneur indépendant Enrico Ros, qui se connecte à 20+ fournisseurs de modèles, dont OpenAI, Anthropic, Google Gemini, AWS Bedrock, et tout 
 - Dans les réglages des modèles, ajoutez un service Ollama ou LM Studio et saisissez l\'adresse de votre serveur local.
+- Oui. Big-AGI est sous licence MIT pure, avec le code source public sur github.com/enricoros/big-AGI. Il n\'a pas de clause séparée de distribution commerciale.
 - Beam est la fonctionnalité de comparaison multi-modèle de Big-AGI. Elle envoie le même prompt à plusieurs modèles connectés à la fois et affiche les réponses côte à côte, avec une option pour les fusionner ou les synthétiser, afin de voir comment différents modèles répondent sans changer d\'onglet. 
 - Oui. Big-AGI n\'exécute pas les modèles lui-même -- dans Modèles, ajoutez un service Ollama ou LM Studio et saisissez l\'adresse de votre serveur local ; ses modèles apparaissent alors dans le sélecteur aux côtés de vos fournisseurs cloud.
+- Big-AGI prend en charge l\'import de PDF et les pièces jointes dans les conversations, mais ne propose pas de fonctionnalité dédiée de base de connaissances documentaire/RAG.
 - Big-AGI Pro est un abonnement optionnel pour la version hébergée sur big-agi.com. En date de décembre 2026, il coûte 10,99 $/mois en facturation mensuelle ou 108 $/an (9 $/mois). Il ajoute la sauvegarde cloud des personas et des chats, la synchronisation multi-appareils, le support par e-mail et un 
 - Les trois sont des interfaces de chat que vous pouvez auto-héberger. Big-AGI mise sur Beam, qui lance un prompt sur plusieurs modèles et fusionne les résultats. LobeChat (devenu LobeHub) met l\'accent sur les agents et une marketplace de plugins, et Open WebUI est étroitement intégré à Ollama et doc
 - Big-AGI a été créé par Enrico Ros, qui maintient le projet open source sur GitHub. Le service hébergé sur big-agi.com est exploité par Token Fabrics LLC, basée à San Diego. Il n\'est affilié ni à LobeChat, ni à Open WebUI, ni à aucun autre projet d\'interface de chat.
@@ -112,15 +136,22 @@
 - Elle n\'entraîne ni n\'exécute de modèles elle-même. C\'est un frontend qui dialogue avec tout fournisseur pour lequel vous ajoutez une clé API -- OpenAI, Anthropic, Google Gemini, AWS Bedrock et plus -- ou avec un serveur local comme [Ollama](/fr/local-llms/how-to-install-ollama) ou LM Studio, chac
 - Big-AGI a été créé par **Enrico Ros** et se développe ouvertement sur GitHub ; le service hébergé sur big-agi.com est exploité par Token Fabrics LLC, basée à San Diego. Parti d\'un client de chat, le projet se décrit aujourd\'hui comme un « espace de travail IA multi-modèle ».
 - Le développement récent s\'est concentré sur l\'extension de Beam, l\'ajout de fournisseurs de modèles (couvrant OpenAI, Anthropic, Google Gemini, AWS Bedrock, Azure, Mistral, DeepSeek, Groq, OpenRouter et d\'autres), et le développement des capacités vocales, d\'image et de recherche web aux côtés 
+- Un point important pour toute évaluation commerciale de Big-AGI est la **licence**. Big-AGI est distribué sous **licence MIT pure** -- vous pouvez l\'auto-héberger, le modifier et le redistribuer, y compris commercialement, sans contacter le mainteneur pour une licence séparée.
 - **Comparer plusieurs modèles à la fois avec Beam.** Envoyez un prompt à plusieurs modèles sélectionnés simultanément, visualisez chaque réponse côte à côte, et fusionnez-les optionnellement en une réponse synthétisée unique. Pour la fusion, Beam propose Fuse, Guide, Score et vos propres prompts de f
 - 1. **Le plus rapide : utiliser la version hébergée gratuite.** Allez sur [big-agi.com](https://big-agi.com) et ajoutez vos propres clés API -- aucune configuration serveur nécessaire. Un plan Pro est disponible si vous voulez la synchronisation cloud.
+- 4. **Ajouter des clés API dans les paramètres.** Ouvrez le panneau des paramètres Modèles dans l\'application et entrez les clés API des fournisseurs souhaités -- aucune variable d\'environnement n\'est requise au démarrage du conteneur.
 - 5. **Pointer vers un modèle local plutôt qu\'une API cloud.** Dans Modèles, ajoutez un service Ollama ou LM Studio et saisissez l\'adresse de votre serveur local ([Ollama](/fr/local-llms/how-to-install-ollama) utilise par défaut http://localhost:11434).
 - **Pro : 10,99 $/mois en facturation mensuelle, ou 108 $/an (9 $/mois)** en date de décembre 2026. Ajoute la sauvegarde cloud des personas et des chats, la synchronisation multi-appareils, 1 Go de stockage, le support par e-mail du développeur et un accès anticipé aux nouvelles fonctionnalités.
 - **Aucune preuve d\'un programme d\'affiliation ou de parrainage** pour Big-AGI Pro sur sa page de tarifs.
+- **Si vous voulez une marketplace de plugins ou un créateur d\'agents comme fonctionnalité principale :** regardez [LobeChat](/fr/local-llms/lobechat-review), construit autour des agents et des plugins.
+- **Si vous avez besoin d\'une base de connaissances documentaire dédiée (RAG) :** Big-AGI prend en charge l\'import de PDF et les pièces jointes dans une conversation, mais ne propose pas de fonctionnalité dédiée de base de connaissances documentaire.
+- **[LobeChat](/fr/local-llms/lobechat-review)** -- une interface de chat auto-hébergée et multi-fournisseurs construite autour d\'agents et d\'une marketplace de plugins, sous licence LobeHub Community plutôt que MIT pure.
 - **[Open WebUI](/fr/local-llms/open-webui-review)** -- une interface de chat auto-hébergée et multi-utilisateur, étroitement intégrée à Ollama et aux workflows locaux ; sa documentation décrit aussi la comparaison de modèles côte à côte.
 - **Ne pas vérifier le cycle de facturation avant de budgétiser.** En date de décembre 2026, Pro coûte 10,99 $/mois en facturation mensuelle ou 108 $/an (9 $/mois) -- confirmez le montant actuel sur [big-agi.com/pricing](https://big-agi.com/pricing) avant de vous engager.
+- Oui. Big-AGI est sous licence MIT pure, avec le code source public sur github.com/enricoros/big-AGI. Il n\'a pas de clause séparée de distribution commerciale.
 - Beam est la fonctionnalité de comparaison multi-modèle de Big-AGI. Elle envoie le même prompt à plusieurs modèles connectés à la fois et affiche les réponses côte à côte, avec une option pour les fusionner ou les synthétiser, afin de voir comment différents modèles répondent sans changer d\'onglet. 
 - Oui. Big-AGI n\'exécute pas les modèles lui-même -- dans Modèles, ajoutez un service Ollama ou LM Studio et saisissez l\'adresse de votre serveur local ; ses modèles apparaissent alors dans le sélecteur aux côtés de vos fournisseurs cloud.
+- Big-AGI prend en charge l\'import de PDF et les pièces jointes dans les conversations, mais ne propose pas de fonctionnalité dédiée de base de connaissances documentaire/RAG.
 - Big-AGI Pro est un abonnement optionnel pour la version hébergée sur big-agi.com. En date de décembre 2026, il coûte 10,99 $/mois en facturation mensuelle ou 108 $/an (9 $/mois). Il ajoute la sauvegarde cloud des personas et des chats, la synchronisation multi-appareils, le support par e-mail et un 
 - Les trois sont des interfaces de chat que vous pouvez auto-héberger. Big-AGI mise sur Beam, qui lance un prompt sur plusieurs modèles et fusionne les résultats. LobeChat (devenu LobeHub) met l\'accent sur les agents et une marketplace de plugins, et Open WebUI est étroitement intégré à Ollama et doc
 - Big-AGI a été créé par Enrico Ros, qui maintient le projet open source sur GitHub. Le service hébergé sur big-agi.com est exploité par Token Fabrics LLC, basée à San Diego. Il n\'est affilié ni à LobeChat, ni à Open WebUI, ni à aucun autre projet d\'interface de chat.
@@ -128,14 +159,18 @@
 - Par défaut dans votre navigateur : les clés API et les réglages dans le local storage, l\'historique dans IndexedDB. Avec la synchronisation Pro, les conversations et les personas sont aussi stockés sur des serveurs aux États-Unis. Les requêtes peuvent transiter par le serveur Big-AGI vers le fourni
 - Faut-il se connecter pour utiliser Big-AGI ?
 - Non. Selon la documentation officielle, l\'application hébergée sur big-agi.com fonctionne sans connexion, les chats restant alors uniquement dans le navigateur, et Big-AGI auto-hébergé n\'a pas de comptes. Pour vous connecter, utilisez Google ou un lien par e-mail ; la connexion crée le compte util
+- [Avis LobeChat](/fr/local-llms/lobechat-review) -- une alternative auto-hébergée construite autour d\'agents et de plugins.
+- [Avis Open WebUI](/fr/local-llms/open-webui-review) -- une alternative auto-hébergée étroitement intégrée à Ollama.
 - Beam et modes de fusion de Big-AGI -- [big-agi.com/beam](https://big-agi.com/beam)
 - Politique de confidentialité de Big-AGI -- [big-agi.com/privacy](https://big-agi.com/privacy)
 - Documentation Big-AGI : compte et Pro -- [big-agi.com/docs/account-pro](https://big-agi.com/docs/account-pro)
 - Versions de Big-AGI -- [github.com/enricoros/big-AGI/releases](https://github.com/enricoros/big-AGI/releases)
 - 以上、[github.com/enricoros/big-AGI](https://github.com/enricoros/big-AGI)）は、独立メンテナーEnrico Rosが開発した無料のMITライセンスチャットインターフェースで、OpenAI、Anthropic、Google Gemini、AWS Bedrock、およびローカルOllamaやLM Studioサーバーなどのあらゆる OpenAI互換エンドポイントを含む20以上のモデルプロバイダーに接続します。** 特徴的な機能はBeam：1つのプロンプトを複数モデルに同時送信し、回答を並べて比較または統合します。Dockerまたは
 - モデル設定でOllamaまたはLM Studioのサービスを追加し、ローカルサーバーのアドレスを入力します。
+- はい。Big-AGIは純粋なMITライセンスで提供され、ソースコードはgithub.com/enricoros/big-AGIで公開されています。別途の商用配布条項はありません。
 - Beamは Big-AGIのマルチモデル比較機能です。同じプロンプトを接続された複数のモデルに同時送信し、回答を並べて表示、さらに統合・要約するオプションもあります。タブを切り替えることなく、異なるモデルの応答を確認できます。統合にはFuse、Guide、Score、または独自の統合プロンプトを選びます。
 - はい。Big-AGI自体はモデルを実行しません -- モデル設定でOllamaまたはLM Studioのサービスを追加してローカルサーバーのアドレスを入力すると、設定済みのクラウドプロバイダーと並んでモデル選択に表示されます。
+- Big-AGIは会話内でのPDFインポートとファイル添付をサポートしていますが、専用のドキュメント・ナレッジベース/RAG機能は搭載していません。
 - Big-AGI Proは、big-agi.comのホスト版向けの任意サブスクリプションです。2026年12月時点で、月払いは月額10.99ドル、年払いは年間108ドル（月額9ドル）です。ペルソナとチャットのクラウドバックアップ、複数デバイス同期、メールサポート、新機能への早期アクセスが追加されます -- 自己ホストでもホスト版でもBig-AGIの利用に必須ではありません。
 - 3つとも自己ホストできるチャットインターフェースです。Big-AGIは、1つのプロンプトを複数モデルに実行して結果を統合するBeamが中心です。LobeChat（現在のLobeHub）はエージェントとプラグインマーケットプレイスを重視し、Open WebUIはOllamaと密接に統合され、モデルを並べて比較する機能もドキュメントに記載されています。
 - Big-AGIはEnrico Rosが作成し、GitHub上のオープンソースプロジェクトをメンテナンスしています。big-agi.comのホスト版サービスは、サンディエゴのToken Fabrics LLCが運営しています。LobeChat、Open WebUI、その他のチャットインターフェースプロジェクトとは無関係です。
@@ -153,29 +188,40 @@
 - モデル自体を学習・実行することはありません。代わりに、APIキーを追加した任意のプロバイダー -- OpenAI、Anthropic、Google Gemini、AWS Bedrockなど -- や、[Ollama](/ja/local-llms/how-to-install-ollama)・LM Studioといったローカルサーバーと対話するフロントエンドです。どちらもモデル設定に専用のサービスタイプがあります。
 - Big-AGIは**Enrico Ros**が作成し、GitHubで公開開発されています。big-agi.comのホスト版サービスは、サンディエゴのToken Fabrics LLCが運営しています。チャットクライアントから始まり、現在プロジェクトは自らを「マルチモデルAIワークスペース」と説明しています。
 - 最近の開発は、Beamの拡張、モデルプロバイダーの追加（OpenAI、Anthropic、Google Gemini、AWS Bedrock、Azure、Mistral、DeepSeek、Groq、OpenRouterなどをカバー）、そして基盤となるマルチプロバイダーチャットコアと並行した音声・画像・ウェブ検索機能の拡充に焦点が当てられています。公式サイトは現在、30以上のAIサービスと800以上のモデルを掲げています。
+- Big-AGIを商用評価する上で重要な点は**ライセンス**です。Big-AGIは**純粋なMITライセンス**の下で提供されています -- メンテナーに連絡して別途ライセンスを取得することなく、自己ホスト、改変、商用を含む再配布が可能です。
 - **Beamで複数モデルを同時に比較する。** 選択した複数モデルに1つのプロンプトを同時送信し、すべての回答を並べて表示、さらに1つの統合された回答にまとめることもできます。統合方法はFuse、Guide、Score、独自の統合プロンプトから選べます。
 - 1. **最速：無料のホスト版を使う。** [big-agi.com](https://big-agi.com)にアクセスして、自分のAPIキーを追加します -- サーバー設定は不要です。クラウド同期が欲しい場合はProプランが利用できます。
+- 4. **設定でAPIキーを追加する。** アプリ内のモデル設定パネルを開き、使いたいプロバイダーのAPIキーを入力します -- コンテナ起動時に環境変数は不要です。
 - 5. **クラウドAPIの代わりにローカルモデルを指定する。** モデル設定でOllamaまたはLM Studioのサービスを追加し、ローカルサーバーのアドレスを入力します（[Ollama](/ja/local-llms/how-to-install-ollama)の既定値はhttp://localhost:11434です）。
 - **Pro：月払いで月額10.99ドル、または年払いで年間108ドル（月額9ドル）**、2026年12月時点。ペルソナとチャットのクラウドバックアップ、複数デバイス同期、1GBのストレージ、開発者によるメールサポート、新機能への早期アクセスが追加されます。
 - Big-AGI Proの料金ページでは、**アフィリエイトプログラムや紹介プログラムの証拠は見つかりませんでした**。
+- **プラグインマーケットプレイスやエージェントビルダーを主要機能として求める場合：** エージェントとプラグインを軸にした[LobeChat](/ja/local-llms/lobechat-review)を検討してください。
+- **専用のドキュメント・ナレッジベース（RAG）が必要な場合：** Big-AGIは会話内でのPDFインポートと添付をサポートしますが、専用のドキュメント・ナレッジベース機能は搭載していません。
+- **[LobeChat](/ja/local-llms/lobechat-review)** -- エージェントとプラグインマーケットプレイスを軸にした自己ホスト型マルチプロバイダーチャットインターフェースで、純粋なMITではなくLobeHub Community Licenseの下で提供されます。
 - **[Open WebUI](/ja/local-llms/open-webui-review)** -- Ollamaとローカル優先ワークフローに密接に統合された自己ホスト型マルチユーザーチャットインターフェースで、ドキュメントにはモデルを並べて比較する機能も記載されています。
 - **予算策定前に請求サイクルを確認しない。** 2026年12月時点で、Proは月払いで月額10.99ドル、年払いで年間108ドル（月額9ドル）です -- 契約前に[big-agi.com/pricing](https://big-agi.com/pricing)で現在の金額を確認してください。
+- はい。Big-AGIは純粋なMITライセンスで提供され、ソースコードはgithub.com/enricoros/big-AGIで公開されています。別途の商用配布条項はありません。
 - Beamは Big-AGIのマルチモデル比較機能です。同じプロンプトを接続された複数のモデルに同時送信し、回答を並べて表示、さらに統合・要約するオプションもあります。タブを切り替えることなく、異なるモデルの応答を確認できます。統合にはFuse、Guide、Score、または独自の統合プロンプトを選びます。
 - はい。Big-AGI自体はモデルを実行しません -- モデル設定でOllamaまたはLM Studioのサービスを追加してローカルサーバーのアドレスを入力すると、設定済みのクラウドプロバイダーと並んでモデル選択に表示されます。
+- Big-AGIは会話内でのPDFインポートとファイル添付をサポートしていますが、専用のドキュメント・ナレッジベース/RAG機能は搭載していません。
 - Big-AGI Proは、big-agi.comのホスト版向けの任意サブスクリプションです。2026年12月時点で、月払いは月額10.99ドル、年払いは年間108ドル（月額9ドル）です。ペルソナとチャットのクラウドバックアップ、複数デバイス同期、メールサポート、新機能への早期アクセスが追加されます -- 自己ホストでもホスト版でもBig-AGIの利用に必須ではありません。
 - 3つとも自己ホストできるチャットインターフェースです。Big-AGIは、1つのプロンプトを複数モデルに実行して結果を統合するBeamが中心です。LobeChat（現在のLobeHub）はエージェントとプラグインマーケットプレイスを重視し、Open WebUIはOllamaと密接に統合され、モデルを並べて比較する機能もドキュメントに記載されています。
 - Big-AGIはEnrico Rosが作成し、GitHub上のオープンソースプロジェクトをメンテナンスしています。big-agi.comのホスト版サービスは、サンディエゴのToken Fabrics LLCが運営しています。LobeChat、Open WebUI、その他のチャットインターフェースプロジェクトとは無関係です。
 - Big-AGIはチャットやAPIキーをどこに保存しますか？
 - 既定ではブラウザ内です。APIキーと設定はローカルストレージ、チャット履歴はIndexedDBに保存されます。Proの同期を使うと、会話とペルソナは米国のサーバーにも保存されます。リクエストはモデルプロバイダーに届くまでにBig-AGIのサーバーを経由することがあり、共有チャットリンクはサーバー側に保存されます。
 - いいえ。公式ドキュメントによると、big-agi.comのホスト版はサインインなしで使えます（その場合チャットはブラウザ内にのみ保存されます）。自己ホスト版にはアカウント機能がありません。サインインはGoogleまたはメールのリンクで行い、FreeとProで使うアカウントが作成されます。
+- [LobeChatレビュー](/ja/local-llms/lobechat-review) -- エージェントとプラグインを軸にした自己ホスト型の代替ツール。
+- [Open WebUIレビュー](/ja/local-llms/open-webui-review) -- Ollamaと密接に統合された自己ホスト型の代替ツール。
 - Big-AGIのBeamと統合モード -- [big-agi.com/beam](https://big-agi.com/beam)
 - Big-AGIプライバシーポリシー -- [big-agi.com/privacy](https://big-agi.com/privacy)
 - Big-AGIのアカウントとProのドキュメント -- [big-agi.com/docs/account-pro](https://big-agi.com/docs/account-pro)
 - Big-AGIのリリース -- [github.com/enricoros/big-AGI/releases](https://github.com/enricoros/big-AGI/releases)
 -  GitHub 星标,[github.com/enricoros/big-AGI](https://github.com/enricoros/big-AGI)）是由独立维护者 Enrico Ros 开发的免费 MIT 许可聊天界面,连接 20 多个模型提供商,包括 OpenAI、Anthropic、Google Gemini、AWS Bedrock,以及任何 OpenAI 兼容端点,如本地 Ollama 或 LM Studio 服务器。** 其标志性功能是 Beam：将同一提示词同时发送给多个模型,并排比较或合并回答。通过 Docker 或 Vercel 自托管在纯 MIT 许可证下免费,使用
 - 在模型设置中添加 Ollama 或 LM Studio 服务,并填入本地服务器地址。
+- 是的。Big-AGI 采用纯 MIT 许可证,源代码在 github.com/enricoros/big-AGI 上公开。它没有单独的商业分发条款。
 - Beam 是 Big-AGI 的多模型对比功能。它将同一提示词同时发送给多个已连接的模型,并排显示回答,还可选择将它们合并或综合,让你无需切换标签页就能看到不同模型的响应。合并时可选择 Fuse、Guide、Score 或你自己的合并提示词。
 - 可以。Big-AGI 本身不运行模型——在模型设置中添加 Ollama 或 LM Studio 服务并填入本地服务器地址,其模型就会与你配置的云端提供商一起出现在模型选择器中。
+- Big-AGI 支持在对话中导入 PDF 和文件附件,但不提供专用的文档知识库/RAG 功能。
 - Big-AGI Pro 是 big-agi.com 托管版本的可选订阅。截至 2026 年 12 月,按月付费为每月 10.99 美元,按年为 108 美元（每月 9 美元）。它增加角色和聊天的云备份、多设备同步、邮件支持以及新功能抢先体验——无论自托管还是使用托管版本,都不需要它。
 - 三者都是可自托管的聊天界面。Big-AGI 的重点是 Beam：用多个模型运行同一提示词并合并结果。LobeChat（现名 LobeHub）侧重代理和插件市场,而 Open WebUI 与 Ollama 集成紧密,其文档也介绍了模型并排对比。
 - Big-AGI 由 Enrico Ros 创建,他在 GitHub 上维护这个开源项目。big-agi.com 托管服务由位于圣迭戈的 Token Fabrics LLC 运营。它与 LobeChat、Open WebUI 或其他任何聊天界面项目均无关联。
@@ -193,29 +239,40 @@
 - 它本身不训练或运行模型。它是一个前端,可与你添加了 API 密钥的任何提供商对话——OpenAI、Anthropic、Google Gemini、AWS Bedrock 等——也可连接 [Ollama](/zh/local-llms/how-to-install-ollama) 或 LM Studio 等本地服务器,两者在模型设置中各有专门的服务类型。
 - Big-AGI 由**Enrico Ros**创建,在 GitHub 上公开开发；big-agi.com 托管服务由位于圣迭戈的 Token Fabrics LLC 运营。项目从一个聊天客户端发展成如今自称的“多模型 AI 工作空间”。
 - 近期的开发重点是扩展 Beam、增加模型提供商（涵盖 OpenAI、Anthropic、Google Gemini、AWS Bedrock、Azure、Mistral、DeepSeek、Groq、OpenRouter 等）,以及在底层多提供商聊天核心之外扩展语音、图像和网页搜索能力。官网目前列出 30 多个 AI 服务和 800 多个模型。
+- 对任何商业评估 Big-AGI 的人来说,重要的一点是**许可证**。Big-AGI 采用**纯 MIT 许可证**——你可以自托管、修改和再分发它,包括商业用途,而无需联系维护者获取单独许可证。
 - **用 Beam 同时比较多个模型。** 将同一提示词同时发送给多个已选模型,并排查看每个回答,并可选择将它们合并为一个综合回答。合并方式可选 Fuse、Guide、Score 或自定义合并提示词。
 - 1. **最快：使用免费托管版本。** 访问 [big-agi.com](https://big-agi.com),添加你自己的 API 密钥——无需服务器设置。如果你想要云同步,可以使用 Pro 计划。
+- 4. **在设置中添加 API 密钥。** 打开应用内的模型设置面板,输入你想使用的提供商的 API 密钥——容器启动时无需设置环境变量。
 - 5. **指向本地模型而非云端 API。** 在模型设置中添加 Ollama 或 LM Studio 服务,并填入本地服务器地址（[Ollama](/zh/local-llms/how-to-install-ollama) 默认为 http://localhost:11434）。
 - **Pro：按月付费每月 10.99 美元,或按年 108 美元（每月 9 美元）**,截至 2026 年 12 月。增加角色和聊天的云备份、多设备同步、1 GB 存储、开发者邮件支持,以及新功能抢先体验。
 - 在定价页面上,**未发现 Big-AGI Pro 有联盟计划或推荐计划的证据**。
+- **如果你想要将插件市场或代理构建器作为主要功能：** 可以看看以代理和插件为核心的 [LobeChat](/zh/local-llms/lobechat-review)。
+- **如果你需要专用的文档知识库（RAG）：** Big-AGI 支持在对话中导入 PDF 和附件,但不提供专用的文档知识库功能。
+- **[LobeChat](/zh/local-llms/lobechat-review)** —— 一款自托管的多提供商聊天界面,以代理和插件市场为核心,采用 LobeHub Community License 而非纯 MIT 许可证。
 - **[Open WebUI](/zh/local-llms/open-webui-review)** —— 与 Ollama 和本地优先工作流集成紧密的自托管多用户聊天界面,其文档也介绍了模型并排对比。
 - **做预算前未确认计费周期。** 截至 2026 年 12 月,Pro 按月付费为每月 10.99 美元,按年为 108 美元（每月 9 美元）——在承诺之前,请到 [big-agi.com/pricing](https://big-agi.com/pricing) 确认当前价格。
+- 是的。Big-AGI 采用纯 MIT 许可证,源代码在 github.com/enricoros/big-AGI 上公开。它没有单独的商业分发条款。
 - Beam 是 Big-AGI 的多模型对比功能。它将同一提示词同时发送给多个已连接的模型,并排显示回答,还可选择将它们合并或综合,让你无需切换标签页就能看到不同模型的响应。合并时可选择 Fuse、Guide、Score 或你自己的合并提示词。
 - 可以。Big-AGI 本身不运行模型——在模型设置中添加 Ollama 或 LM Studio 服务并填入本地服务器地址,其模型就会与你配置的云端提供商一起出现在模型选择器中。
+- Big-AGI 支持在对话中导入 PDF 和文件附件,但不提供专用的文档知识库/RAG 功能。
 - Big-AGI Pro 是 big-agi.com 托管版本的可选订阅。截至 2026 年 12 月,按月付费为每月 10.99 美元,按年为 108 美元（每月 9 美元）。它增加角色和聊天的云备份、多设备同步、邮件支持以及新功能抢先体验——无论自托管还是使用托管版本,都不需要它。
 - 三者都是可自托管的聊天界面。Big-AGI 的重点是 Beam：用多个模型运行同一提示词并合并结果。LobeChat（现名 LobeHub）侧重代理和插件市场,而 Open WebUI 与 Ollama 集成紧密,其文档也介绍了模型并排对比。
 - Big-AGI 由 Enrico Ros 创建,他在 GitHub 上维护这个开源项目。big-agi.com 托管服务由位于圣迭戈的 Token Fabrics LLC 运营。它与 LobeChat、Open WebUI 或其他任何聊天界面项目均无关联。
 - Big-AGI 把我的聊天记录和 API 密钥存在哪里？
 - 默认存在你的浏览器中：API 密钥和设置在本地存储,聊天记录在 IndexedDB。使用 Pro 同步时,对话和角色还会存储在美国的服务器上。请求在发往模型提供商的途中可能经过 Big-AGI 服务器,分享的聊天链接保存在服务器端。
 - 不需要。官方文档说明,big-agi.com 托管应用无需登录即可使用,此时聊天记录只保存在浏览器中；自托管版本没有账户功能。如需登录,可使用 Google 或邮件链接,登录后即创建用于 Free 和 Pro 的账户。
+- [LobeChat 评测](/zh/local-llms/lobechat-review) —— 一款以代理和插件为核心的自托管替代方案。
+- [Open WebUI 评测](/zh/local-llms/open-webui-review) —— 一款与 Ollama 紧密集成的自托管替代方案。
 - Big-AGI Beam 与合并模式 -- [big-agi.com/beam](https://big-agi.com/beam)
 - Big-AGI 隐私政策 -- [big-agi.com/privacy](https://big-agi.com/privacy)
 - Big-AGI 账户与 Pro 文档 -- [big-agi.com/docs/account-pro](https://big-agi.com/docs/account-pro)
 - Big-AGI 版本发布 -- [github.com/enricoros/big-AGI/releases](https://github.com/enricoros/big-AGI/releases)
 -  estrellas en GitHub, [github.com/enricoros/big-AGI](https://github.com/enricoros/big-AGI)) es una interfaz de chat gratuita con licencia MIT, creada por el mantenedor independiente Enrico Ros, que se conecta a 20+ proveedores de modelos, incluyendo OpenAI, Anthropic, Google Gemini, AWS Bedrock y cu
 - En los ajustes de modelos, añade un servicio Ollama o LM Studio e introduce la dirección de tu servidor local.
+- Sí. Big-AGI tiene licencia MIT pura, con código fuente público en github.com/enricoros/big-AGI. No tiene una cláusula separada de distribución comercial.
 - Beam es la función de comparación multi-modelo de Big-AGI. Envía el mismo prompt a varios modelos conectados a la vez y muestra las respuestas en paralelo, con la opción de fusionarlas o sintetizarlas, para que veas cómo responden diferentes modelos sin cambiar de pestaña. Para fusionarlas puedes el
 - Sí. Big-AGI no ejecuta modelos por sí mismo -- en Modelos, añade un servicio Ollama o LM Studio e introduce la dirección de tu servidor local, y sus modelos aparecerán en el selector junto a los proveedores en la nube que hayas configurado.
+- Big-AGI admite la importación de PDF y archivos adjuntos en las conversaciones, pero no incluye una función dedicada de base de conocimiento documental/RAG.
 - Big-AGI Pro es una suscripción opcional para la versión alojada en big-agi.com. A partir de diciembre de 2026 cuesta 10,99 $/mes con facturación mensual o 108 $/año (9 $/mes). Añade copia de seguridad en la nube de personas y chats, sincronización multi-dispositivo, soporte por correo electrónico y 
 - Las tres son interfaces de chat que puedes auto-alojar. Big-AGI se centra en Beam, que ejecuta un prompt en varios modelos y fusiona los resultados. LobeChat (ahora LobeHub) destaca los agentes y un marketplace de plugins, y Open WebUI está muy integrada con Ollama y también documenta la comparación
 - Big-AGI fue creado por Enrico Ros, que mantiene el proyecto de código abierto en GitHub. El servicio alojado en big-agi.com lo gestiona Token Fabrics LLC, con sede en San Diego. No está afiliado a LobeChat, Open WebUI ni a ningún otro proyecto de interfaz de chat.
@@ -234,15 +291,22 @@
 - No entrena ni ejecuta modelos por sí misma. Es un frontend que habla con cualquier proveedor al que le añadas una clave API -- OpenAI, Anthropic, Google Gemini, AWS Bedrock y más -- o con un servidor local como [Ollama](/es/local-llms/how-to-install-ollama) o LM Studio, que tienen cada uno su propio
 - Big-AGI fue creado por **Enrico Ros** y se desarrolla de forma abierta en GitHub; el servicio alojado en big-agi.com lo gestiona Token Fabrics LLC, con sede en San Diego. El proyecto pasó de ser un cliente de chat a lo que ahora describe como un "espacio de trabajo de IA multi-modelo".
 - El desarrollo reciente se ha centrado en ampliar Beam, añadir más proveedores de modelos (cubriendo OpenAI, Anthropic, Google Gemini, AWS Bedrock, Azure, Mistral, DeepSeek, Groq, OpenRouter y otros), y desarrollar capacidades de voz, imagen y búsqueda web junto al núcleo de chat multi-proveedor suby
+- Un punto importante para cualquier evaluación comercial de Big-AGI es la **licencia**. Big-AGI se distribuye bajo **licencia MIT pura** -- puedes auto-alojarlo, modificarlo y redistribuirlo, incluso comercialmente, sin contactar al mantenedor para una licencia separada.
 - **Comparar varios modelos a la vez con Beam.** Envía un prompt a varios modelos seleccionados simultáneamente, ve cada respuesta en paralelo y, opcionalmente, fusiónalas en una respuesta sintetizada única. Para fusionar, Beam ofrece Fuse, Guide, Score y prompts de fusión propios.
 - 1. **Lo más rápido: usar la versión alojada gratuita.** Ve a [big-agi.com](https://big-agi.com) y añade tus propias claves API -- no necesitas configurar ningún servidor. Hay un plan Pro disponible si quieres sincronización en la nube.
+- 4. **Añadir claves API en Ajustes.** Abre el panel de ajustes de Modelos dentro de la app e introduce las claves API de los proveedores que quieras -- no se requieren variables de entorno al iniciar el contenedor.
 - 5. **Apuntar a un modelo local en lugar de una API en la nube.** En Modelos, añade un servicio Ollama o LM Studio e introduce la dirección de tu servidor local ([Ollama](/es/local-llms/how-to-install-ollama) usa http://localhost:11434 por defecto).
 - **Pro: 10,99 $/mes con facturación mensual, o 108 $/año (9 $/mes)** a partir de diciembre de 2026. Añade copia de seguridad en la nube de personas y chats, sincronización multi-dispositivo, 1 GB de almacenamiento, soporte por correo del desarrollador y acceso anticipado a nuevas funciones.
 - **No se encontró evidencia de un programa de afiliados o referidos** para Big-AGI Pro en su página de precios.
+- **Si quieres un marketplace de plugins o un creador de agentes como función principal:** mira [LobeChat](/es/local-llms/lobechat-review), construido en torno a agentes y plugins.
+- **Si necesitas una base de conocimiento documental dedicada (RAG):** Big-AGI admite la importación de PDF y adjuntos en una conversación, pero no incluye una función dedicada de base de conocimiento documental.
+- **[LobeChat](/es/local-llms/lobechat-review)** -- una interfaz de chat auto-alojada y multi-proveedor construida en torno a agentes y un marketplace de plugins, con licencia LobeHub Community en lugar de MIT pura.
 - **[Open WebUI](/es/local-llms/open-webui-review)** -- una interfaz de chat auto-alojada y multi-usuario muy integrada con Ollama y flujos de trabajo locales; su documentación también describe la comparación de modelos en paralelo.
 - **No comprobar el ciclo de facturación antes de presupuestar.** A partir de diciembre de 2026, Pro cuesta 10,99 $/mes con facturación mensual o 108 $/año (9 $/mes) -- confirma la cifra actual en [big-agi.com/pricing](https://big-agi.com/pricing) antes de comprometerte.
+- Sí. Big-AGI tiene licencia MIT pura, con código fuente público en github.com/enricoros/big-AGI. No tiene una cláusula separada de distribución comercial.
 - Beam es la función de comparación multi-modelo de Big-AGI. Envía el mismo prompt a varios modelos conectados a la vez y muestra las respuestas en paralelo, con la opción de fusionarlas o sintetizarlas, para que veas cómo responden diferentes modelos sin cambiar de pestaña. Para fusionarlas puedes el
 - Sí. Big-AGI no ejecuta modelos por sí mismo -- en Modelos, añade un servicio Ollama o LM Studio e introduce la dirección de tu servidor local, y sus modelos aparecerán en el selector junto a los proveedores en la nube que hayas configurado.
+- Big-AGI admite la importación de PDF y archivos adjuntos en las conversaciones, pero no incluye una función dedicada de base de conocimiento documental/RAG.
 - Big-AGI Pro es una suscripción opcional para la versión alojada en big-agi.com. A partir de diciembre de 2026 cuesta 10,99 $/mes con facturación mensual o 108 $/año (9 $/mes). Añade copia de seguridad en la nube de personas y chats, sincronización multi-dispositivo, soporte por correo electrónico y 
 - Las tres son interfaces de chat que puedes auto-alojar. Big-AGI se centra en Beam, que ejecuta un prompt en varios modelos y fusiona los resultados. LobeChat (ahora LobeHub) destaca los agentes y un marketplace de plugins, y Open WebUI está muy integrada con Ollama y también documenta la comparación
 - Big-AGI fue creado por Enrico Ros, que mantiene el proyecto de código abierto en GitHub. El servicio alojado en big-agi.com lo gestiona Token Fabrics LLC, con sede en San Diego. No está afiliado a LobeChat, Open WebUI ni a ningún otro proyecto de interfaz de chat.
@@ -250,14 +314,18 @@
 - Por defecto en tu navegador: las claves API y los ajustes en el almacenamiento local, el historial en IndexedDB. Con la sincronización Pro, las conversaciones y personas se guardan además en servidores de Estados Unidos. Las peticiones pueden pasar por el servidor de Big-AGI camino del proveedor del
 - ¿Necesito iniciar sesión para usar Big-AGI?
 - No. Según la documentación oficial, la aplicación alojada en big-agi.com funciona sin iniciar sesión, con los chats guardados solo en el navegador, y Big-AGI auto-alojado no tiene cuentas. Para iniciar sesión, usa Google o un enlace por correo; así se crea la cuenta para Free y Pro.
+- [Reseña de LobeChat](/es/local-llms/lobechat-review) -- una alternativa auto-alojada construida en torno a agentes y plugins.
+- [Reseña de Open WebUI](/es/local-llms/open-webui-review) -- una alternativa auto-alojada muy integrada con Ollama.
 - Beam y modos de fusión de Big-AGI -- [big-agi.com/beam](https://big-agi.com/beam)
 - Política de privacidad de Big-AGI -- [big-agi.com/privacy](https://big-agi.com/privacy)
 - Documentación de cuenta y Pro de Big-AGI -- [big-agi.com/docs/account-pro](https://big-agi.com/docs/account-pro)
 - Versiones de Big-AGI -- [github.com/enricoros/big-AGI/releases](https://github.com/enricoros/big-AGI/releases)
 -  estrelas no GitHub, [github.com/enricoros/big-AGI](https://github.com/enricoros/big-AGI)) é uma interface de chat gratuita sob licença MIT, criada pelo mantenedor independente Enrico Ros, que se conecta a 20+ provedores de modelos, incluindo OpenAI, Anthropic, Google Gemini, AWS Bedrock e qualquer 
 - Nas configurações de modelos, adicione um serviço Ollama ou LM Studio e informe o endereço do seu servidor local.
+- Sim. O Big-AGI é licenciado sob a licença MIT pura, com código-fonte público em github.com/enricoros/big-AGI. Não há uma cláusula separada de distribuição comercial.
 - Beam é o recurso de comparação multi-modelo do Big-AGI. Ele envia o mesmo prompt para vários modelos conectados de uma vez e exibe as respostas lado a lado, com a opção de mesclá-las ou sintetizá-las, para que você veja como diferentes modelos respondem sem trocar de aba. Para mesclá-las, você pode 
 - Sim. O Big-AGI não executa modelos por conta própria -- em Modelos, adicione um serviço Ollama ou LM Studio e informe o endereço do seu servidor local; os modelos dele aparecem no seletor junto com os provedores na nuvem configurados.
+- O Big-AGI suporta importação de PDF e anexos de arquivos em conversas, mas não traz um recurso dedicado de base de conhecimento documental/RAG.
 - Big-AGI Pro é uma assinatura opcional para a versão hospedada em big-agi.com. Em dezembro de 2026, custa US$ 10,99/mês com cobrança mensal ou US$ 108/ano (US$ 9/mês). Ele adiciona backup na nuvem de personas e chats, sincronização multi-dispositivo, suporte por e-mail e acesso antecipado a novos rec
 - Os três são interfaces de chat que você pode auto-hospedar. O Big-AGI foca no Beam, que roda um prompt em vários modelos e mescla os resultados. O LobeChat (hoje LobeHub) enfatiza agentes e um marketplace de plugins, e o Open WebUI é muito integrado ao Ollama e também documenta a comparação de model
 - O Big-AGI foi criado por Enrico Ros, que mantém o projeto de código aberto no GitHub. O serviço hospedado em big-agi.com é operado pela Token Fabrics LLC, sediada em San Diego. Ele não é afiliado ao LobeChat, ao Open WebUI ou a qualquer outro projeto de interface de chat.
@@ -276,15 +344,22 @@
 - Ele não treina nem executa modelos por conta própria. É um front-end que conversa com qualquer provedor para o qual você adicione uma chave de API -- OpenAI, Anthropic, Google Gemini, AWS Bedrock e mais -- ou com um servidor local como [Ollama](/pt/local-llms/how-to-install-ollama) ou LM Studio, que
 - O Big-AGI foi criado por **Enrico Ros** e é desenvolvido abertamente no GitHub; o serviço hospedado em big-agi.com é operado pela Token Fabrics LLC, sediada em San Diego. O projeto passou de um cliente de chat ao que hoje descreve como um "espaço de trabalho de IA multi-modelo".
 - O desenvolvimento recente tem se concentrado em expandir o Beam, adicionar mais provedores de modelos (cobrindo OpenAI, Anthropic, Google Gemini, AWS Bedrock, Azure, Mistral, DeepSeek, Groq, OpenRouter e outros), e desenvolver recursos de voz, imagem e busca na web junto ao núcleo de chat multi-prov
+- Um ponto importante para qualquer avaliação comercial do Big-AGI é a **licença**. O Big-AGI é distribuído sob **licença MIT pura** -- você pode auto-hospedar, modificar e redistribuir, inclusive comercialmente, sem contatar o mantenedor para uma licença separada.
 - **Comparar vários modelos ao mesmo tempo com o Beam.** Envie um prompt para vários modelos selecionados simultaneamente, veja cada resposta lado a lado e, opcionalmente, mescle-as em uma única resposta sintetizada. Para mesclar, o Beam oferece Fuse, Guide, Score e prompts de mesclagem próprios.
 - 1. **Mais rápido: usar a versão hospedada gratuita.** Vá para [big-agi.com](https://big-agi.com) e adicione suas próprias chaves de API -- nenhuma configuração de servidor é necessária. Um plano Pro está disponível se você quiser sincronização na nuvem.
+- 4. **Adicionar chaves de API em Configurações.** Abra o painel de configurações de Modelos dentro do app e insira as chaves de API dos provedores desejados -- nenhuma variável de ambiente é necessária ao iniciar o contêiner.
 - 5. **Apontar para um modelo local em vez de uma API na nuvem.** Em Modelos, adicione um serviço Ollama ou LM Studio e informe o endereço do seu servidor local (o [Ollama](/pt/local-llms/how-to-install-ollama) usa http://localhost:11434 por padrão).
 - **Pro: US$ 10,99/mês com cobrança mensal, ou US$ 108/ano (US$ 9/mês)** em dezembro de 2026. Adiciona backup na nuvem de personas e chats, sincronização multi-dispositivo, 1 GB de armazenamento, suporte por e-mail do desenvolvedor e acesso antecipado a novos recursos.
 - **Nenhuma evidência de um programa de afiliados ou indicação** para o Big-AGI Pro na página de preços.
+- **Se você quer um marketplace de plugins ou um criador de agentes como recurso principal:** veja o [LobeChat](/pt/local-llms/lobechat-review), construído em torno de agentes e plugins.
+- **Se você precisa de uma base de conhecimento documental dedicada (RAG):** o Big-AGI suporta importação de PDF e anexos em uma conversa, mas não traz um recurso dedicado de base de conhecimento documental.
+- **[LobeChat](/pt/local-llms/lobechat-review)** -- uma interface de chat auto-hospedada e multi-provedor construída em torno de agentes e de um marketplace de plugins, licenciada sob a LobeHub Community License em vez de MIT pura.
 - **[Open WebUI](/pt/local-llms/open-webui-review)** -- uma interface de chat auto-hospedada e multi-usuário muito integrada ao Ollama e a fluxos de trabalho locais; a documentação também descreve a comparação de modelos lado a lado.
 - **Não verificar o ciclo de cobrança antes de orçar.** Em dezembro de 2026, o Pro custa US$ 10,99/mês com cobrança mensal ou US$ 108/ano (US$ 9/mês) -- confirme o valor atual em [big-agi.com/pricing](https://big-agi.com/pricing) antes de se comprometer.
+- Sim. O Big-AGI é licenciado sob a licença MIT pura, com código-fonte público em github.com/enricoros/big-AGI. Não há uma cláusula separada de distribuição comercial.
 - Beam é o recurso de comparação multi-modelo do Big-AGI. Ele envia o mesmo prompt para vários modelos conectados de uma vez e exibe as respostas lado a lado, com a opção de mesclá-las ou sintetizá-las, para que você veja como diferentes modelos respondem sem trocar de aba. Para mesclá-las, você pode 
 - Sim. O Big-AGI não executa modelos por conta própria -- em Modelos, adicione um serviço Ollama ou LM Studio e informe o endereço do seu servidor local; os modelos dele aparecem no seletor junto com os provedores na nuvem configurados.
+- O Big-AGI suporta importação de PDF e anexos de arquivos em conversas, mas não traz um recurso dedicado de base de conhecimento documental/RAG.
 - Big-AGI Pro é uma assinatura opcional para a versão hospedada em big-agi.com. Em dezembro de 2026, custa US$ 10,99/mês com cobrança mensal ou US$ 108/ano (US$ 9/mês). Ele adiciona backup na nuvem de personas e chats, sincronização multi-dispositivo, suporte por e-mail e acesso antecipado a novos rec
 - Os três são interfaces de chat que você pode auto-hospedar. O Big-AGI foca no Beam, que roda um prompt em vários modelos e mescla os resultados. O LobeChat (hoje LobeHub) enfatiza agentes e um marketplace de plugins, e o Open WebUI é muito integrado ao Ollama e também documenta a comparação de model
 - O Big-AGI foi criado por Enrico Ros, que mantém o projeto de código aberto no GitHub. O serviço hospedado em big-agi.com é operado pela Token Fabrics LLC, sediada em San Diego. Ele não é afiliado ao LobeChat, ao Open WebUI ou a qualquer outro projeto de interface de chat.
@@ -292,14 +367,18 @@
 - Por padrão no seu navegador: chaves de API e configurações no armazenamento local, histórico no IndexedDB. Com a sincronização Pro, conversas e personas também ficam em servidores nos Estados Unidos. As solicitações podem passar pelo servidor do Big-AGI a caminho do provedor do modelo, e os links de
 - Preciso fazer login para usar o Big-AGI?
 - Não. Segundo a documentação oficial, o app hospedado em big-agi.com funciona sem login, com os chats guardados apenas no navegador, e o Big-AGI auto-hospedado não tem contas. Para fazer login, use o Google ou um link por e-mail; isso cria a conta usada no Free e no Pro.
+- [Análise do LobeChat](/pt/local-llms/lobechat-review) -- uma alternativa auto-hospedada construída em torno de agentes e plugins.
+- [Análise do Open WebUI](/pt/local-llms/open-webui-review) -- uma alternativa auto-hospedada muito integrada ao Ollama.
 - Beam e modos de mesclagem do Big-AGI -- [big-agi.com/beam](https://big-agi.com/beam)
 - Política de privacidade do Big-AGI -- [big-agi.com/privacy](https://big-agi.com/privacy)
 - Documentação de conta e Pro do Big-AGI -- [big-agi.com/docs/account-pro](https://big-agi.com/docs/account-pro)
 - Versões do Big-AGI -- [github.com/enricoros/big-AGI/releases](https://github.com/enricoros/big-AGI/releases)
 -  نجمة على GitHub، [github.com/enricoros/big-AGI](https://github.com/enricoros/big-AGI)) هي واجهة دردشة مجانية برخصة MIT طوّرها المشرف المستقل Enrico Ros، وتتصل بأكثر من 20 مزودًا للنماذج، بما في ذلك OpenAI وAnthropic وGoogle Gemini وAWS Bedrock وأي نقطة نهاية متوافقة مع OpenAI مثل خادم Ollama أو LM 
 - في إعدادات النماذج أضف خدمة Ollama أو LM Studio وأدخل عنوان خادمك المحلي.
+- نعم. يُرخَّص Big-AGI بموجب رخصة MIT الخالصة، والشيفرة المصدرية متاحة للعموم على github.com/enricoros/big-AGI. ولا يوجد بند منفصل للتوزيع التجاري.
 - Beam هي ميزة المقارنة متعددة النماذج في Big-AGI. ترسل الموجّه نفسه إلى عدة نماذج متصلة في آن واحد وتعرض الإجابات جنبًا إلى جنب، مع خيار دمجها أو تلخيصها، لترى كيف تستجيب النماذج المختلفة دون تبديل التبويبات. وللدمج يمكنك اختيار Fuse أو Guide أو Score أو موجّه دمج خاص بك.
 - نعم. لا يُشغّل Big-AGI النماذج بنفسه -- أضف في قسم النماذج خدمة Ollama أو LM Studio وأدخل عنوان خادمك المحلي، فتظهر نماذجه في محدد النماذج إلى جانب المزودين السحابيين الذين كوّنتهم.
+- يدعم Big-AGI استيراد ملفات PDF ومرفقات الملفات في المحادثات، لكنه لا يقدّم ميزة قاعدة معرفة مستندات/RAG مخصصة.
 - Big-AGI Pro اشتراك اختياري للنسخة المستضافة على big-agi.com. اعتبارًا من ديسمبر 2026 يبلغ سعره 10.99 دولارًا شهريًا بالدفع الشهري أو 108 دولارات سنويًا (9 دولارات شهريًا). يضيف نسخًا احتياطيًا سحابيًا للشخصيات والمحادثات، ومزامنة متعددة الأجهزة، ودعمًا بالبريد الإلكتروني، ووصولًا مبكرًا إلى الميزات 
 - الثلاثة واجهات دردشة يمكنك استضافتها ذاتيًا. يركّز Big-AGI على Beam الذي يشغّل موجّهًا واحدًا على عدة نماذج ويدمج النتائج. ويركّز LobeChat (المعروف الآن باسم LobeHub) على الوكلاء وسوق الإضافات، بينما يتكامل Open WebUI بشكل وثيق مع Ollama وتذكر وثائقه أيضًا مقارنة النماذج جنبًا إلى جنب.
 - أنشأ Enrico Ros مشروع Big-AGI ويشرف على المشروع مفتوح المصدر على GitHub. تشغّل الخدمةَ المستضافة على big-agi.com شركة Token Fabrics LLC ومقرها سان دييغو. ولا صلة له بـ LobeChat أو Open WebUI أو أي مشروع آخر لواجهات الدردشة.
@@ -318,15 +397,22 @@
 - لا يُدرّب النماذج أو يُشغّلها بنفسه، بل هو واجهة أمامية تتحدث مع أي مزود تضيف له مفتاح API -- OpenAI وAnthropic وGoogle Gemini وAWS Bedrock وغيرها -- أو مع خادم محلي مثل [Ollama](/ar/local-llms/how-to-install-ollama) أو LM Studio، ولكل منهما نوع خدمة خاص في إعدادات النماذج.
 - أنشأ **Enrico Ros** مشروع Big-AGI ويجري تطويره علنًا على GitHub، أما الخدمة المستضافة على big-agi.com فتشغّلها شركة Token Fabrics LLC ومقرها سان دييغو. بدأ المشروع عميلَ دردشة، ويصف نفسه الآن بأنه "مساحة عمل ذكاء اصطناعي متعددة النماذج".
 - ركّز التطوير الأخير على توسيع Beam، وإضافة مزيد من مزودي النماذج (تشمل OpenAI وAnthropic وGoogle Gemini وAWS Bedrock وAzure وMistral وDeepSeek وGroq وOpenRouter وغيرها)، وتطوير قدرات الصوت والصور والبحث في الويب إلى جانب نواة الدردشة متعددة المزودين الأساسية. يذكر الموقع الرسمي الآن أكثر من 30 خدمة 
+- نقطة مهمة لأي تقييم تجاري لـ Big-AGI هي **الرخصة**. يُوزَّع Big-AGI بموجب **رخصة MIT خالصة** -- يمكنك استضافته ذاتيًا وتعديله وإعادة توزيعه، بما في ذلك تجاريًا، دون الحاجة إلى الاتصال بالمشرف للحصول على رخصة منفصلة.
 - **مقارنة عدة نماذج في آن واحد باستخدام Beam.** أرسل موجّهًا واحدًا إلى عدة نماذج مختارة في آن واحد، واطّلع على كل إجابة جنبًا إلى جنب، وادمجها اختياريًا في إجابة واحدة موحدة. للدمج يوفّر Beam أوضاع Fuse وGuide وScore وموجّهات دمج من إعدادك.
 - 1. **الأسرع: استخدام النسخة المستضافة المجانية.** انتقل إلى [big-agi.com](https://big-agi.com)، وأضف مفاتيح API الخاصة بك -- لا حاجة إلى إعداد خادم. تتوفر خطة Pro إذا أردت المزامنة السحابية.
+- 4. **إضافة مفاتيح API في الإعدادات.** افتح لوحة إعدادات النماذج داخل التطبيق وأدخل مفاتيح API للمزودين الذين تريدهم -- لا حاجة إلى متغيرات بيئة عند بدء تشغيل الحاوية.
 - 5. **التوجيه إلى نموذج محلي بدلًا من واجهة سحابية.** أضف في قسم النماذج خدمة Ollama أو LM Studio وأدخل عنوان خادمك المحلي (يستخدم [Ollama](/ar/local-llms/how-to-install-ollama) افتراضيًا http://localhost:11434).
 - **Pro: ‏10.99 دولارًا شهريًا بالدفع الشهري، أو 108 دولارات سنويًا (9 دولارات شهريًا)** اعتبارًا من ديسمبر 2026. يضيف نسخًا احتياطيًا سحابيًا للشخصيات والمحادثات، ومزامنة متعددة الأجهزة، وتخزينًا بسعة 1 غيغابايت، ودعمًا بالبريد الإلكتروني من المطوّر، ووصولًا مبكرًا إلى الميزات الجديدة.
 - **لم نجد أي دليل على وجود برنامج شراكة أو إحالة** لـ Big-AGI Pro في صفحة الأسعار.
+- **إذا كنت تريد سوق إضافات أو منشئ وكلاء كميزة أساسية:** اطّلع على [LobeChat](/ar/local-llms/lobechat-review) القائم على الوكلاء والإضافات.
+- **إذا كنت بحاجة إلى قاعدة معرفة مستندات مخصصة (RAG):** يدعم Big-AGI استيراد ملفات PDF والمرفقات في المحادثة، لكنه لا يقدّم ميزة قاعدة معرفة مستندات مخصصة.
+- **[LobeChat](/ar/local-llms/lobechat-review)** -- واجهة دردشة ذاتية الاستضافة متعددة المزودين تقوم على الوكلاء وسوق إضافات، برخصة LobeHub Community بدلًا من MIT الخالصة.
 - **[Open WebUI](/ar/local-llms/open-webui-review)** -- واجهة دردشة ذاتية الاستضافة متعددة المستخدمين ومتكاملة بشكل وثيق مع Ollama وسير العمل المحلي أولًا، وتصف وثائقها أيضًا مقارنة النماذج جنبًا إلى جنب.
 - **عدم التحقق من دورة الفوترة قبل وضع الميزانية.** اعتبارًا من ديسمبر 2026 يكلّف Pro مبلغ 10.99 دولارًا شهريًا بالدفع الشهري أو 108 دولارات سنويًا (9 دولارات شهريًا) -- أكّد الرقم الحالي على [big-agi.com/pricing](https://big-agi.com/pricing) قبل الالتزام.
+- نعم. يُرخَّص Big-AGI بموجب رخصة MIT الخالصة، والشيفرة المصدرية متاحة للعموم على github.com/enricoros/big-AGI. ولا يوجد بند منفصل للتوزيع التجاري.
 - Beam هي ميزة المقارنة متعددة النماذج في Big-AGI. ترسل الموجّه نفسه إلى عدة نماذج متصلة في آن واحد وتعرض الإجابات جنبًا إلى جنب، مع خيار دمجها أو تلخيصها، لترى كيف تستجيب النماذج المختلفة دون تبديل التبويبات. وللدمج يمكنك اختيار Fuse أو Guide أو Score أو موجّه دمج خاص بك.
 - نعم. لا يُشغّل Big-AGI النماذج بنفسه -- أضف في قسم النماذج خدمة Ollama أو LM Studio وأدخل عنوان خادمك المحلي، فتظهر نماذجه في محدد النماذج إلى جانب المزودين السحابيين الذين كوّنتهم.
+- يدعم Big-AGI استيراد ملفات PDF ومرفقات الملفات في المحادثات، لكنه لا يقدّم ميزة قاعدة معرفة مستندات/RAG مخصصة.
 - Big-AGI Pro اشتراك اختياري للنسخة المستضافة على big-agi.com. اعتبارًا من ديسمبر 2026 يبلغ سعره 10.99 دولارًا شهريًا بالدفع الشهري أو 108 دولارات سنويًا (9 دولارات شهريًا). يضيف نسخًا احتياطيًا سحابيًا للشخصيات والمحادثات، ومزامنة متعددة الأجهزة، ودعمًا بالبريد الإلكتروني، ووصولًا مبكرًا إلى الميزات 
 - الثلاثة واجهات دردشة يمكنك استضافتها ذاتيًا. يركّز Big-AGI على Beam الذي يشغّل موجّهًا واحدًا على عدة نماذج ويدمج النتائج. ويركّز LobeChat (المعروف الآن باسم LobeHub) على الوكلاء وسوق الإضافات، بينما يتكامل Open WebUI بشكل وثيق مع Ollama وتذكر وثائقه أيضًا مقارنة النماذج جنبًا إلى جنب.
 - أنشأ Enrico Ros مشروع Big-AGI ويشرف على المشروع مفتوح المصدر على GitHub. تشغّل الخدمةَ المستضافة على big-agi.com شركة Token Fabrics LLC ومقرها سان دييغو. ولا صلة له بـ LobeChat أو Open WebUI أو أي مشروع آخر لواجهات الدردشة.
@@ -334,14 +420,18 @@
 - افتراضيًا في متصفحك: مفاتيح API والإعدادات في التخزين المحلي، وسجل المحادثات في IndexedDB. وعند استخدام مزامنة Pro تُخزَّن المحادثات والشخصيات أيضًا على خوادم في الولايات المتحدة. وقد تمر الطلبات عبر خادم Big-AGI في طريقها إلى مزود النموذج، وتُحفظ روابط المحادثات المشتركة على الخادم.
 - هل أحتاج إلى تسجيل الدخول لاستخدام Big-AGI؟
 - لا. وفقًا للوثائق الرسمية، يعمل التطبيق المستضاف على big-agi.com دون تسجيل دخول، وتبقى المحادثات حينها في المتصفح فقط، أما النسخة ذاتية الاستضافة فليس فيها حسابات. يمكنك تسجيل الدخول عبر Google أو برابط يصلك بالبريد الإلكتروني، وبذلك يُنشأ الحساب المستخدم في Free وPro.
+- [مراجعة LobeChat](/ar/local-llms/lobechat-review) -- بديل ذاتي الاستضافة يقوم على الوكلاء والإضافات.
+- [مراجعة Open WebUI](/ar/local-llms/open-webui-review) -- بديل ذاتي الاستضافة متكامل بشكل وثيق مع Ollama.
 - Beam وأوضاع الدمج في Big-AGI -- [big-agi.com/beam](https://big-agi.com/beam)
 - سياسة خصوصية Big-AGI -- [big-agi.com/privacy](https://big-agi.com/privacy)
 - وثائق الحساب وPro في Big-AGI -- [big-agi.com/docs/account-pro](https://big-agi.com/docs/account-pro)
 - إصدارات Big-AGI -- [github.com/enricoros/big-AGI/releases](https://github.com/enricoros/big-AGI/releases)
 - 개 이상, [github.com/enricoros/big-AGI](https://github.com/enricoros/big-AGI))는 독립 관리자 Enrico Ros가 개발한 무료 MIT 라이선스 채팅 인터페이스로, OpenAI, Anthropic, Google Gemini, AWS Bedrock, 그리고 로컬 Ollama나 LM Studio 서버 같은 모든 OpenAI 호환 엔드포인트를 포함해 20개 이상의 모델 제공업체에 연결됩니다.** 대표 기능은 Beam입니다: 하나의 프롬프트를 여러 모델에 동시에 전송하고 답변을 나란히
 - 모델 설정에서 Ollama 또는 LM Studio 서비스를 추가하고 로컬 서버 주소를 입력합니다.
+- 예. Big-AGI는 순수 MIT 라이선스로 제공되며, 소스코드는 github.com/enricoros/big-AGI에 공개되어 있습니다. 별도의 상업적 배포 조항이 없습니다.
 - Beam은 Big-AGI의 멀티 모델 비교 기능입니다. 동일한 프롬프트를 연결된 여러 모델에 동시에 전송하고 답변을 나란히 표시하며, 병합하거나 요약하는 옵션도 있습니다. 탭을 전환하지 않고도 여러 모델이 어떻게 응답하는지 확인할 수 있습니다. 병합할 때는 Fuse, Guide, Score 또는 직접 만든 병합 프롬프트를 선택합니다.
 - 예. Big-AGI는 모델을 직접 실행하지 않습니다 -- 모델 설정에서 Ollama 또는 LM Studio 서비스를 추가하고 로컬 서버 주소를 입력하면, 설정한 클라우드 제공업체와 함께 모델 선택기에 나타납니다.
+- Big-AGI는 대화 중 PDF 가져오기와 파일 첨부를 지원하지만, 전용 문서 지식베이스/RAG 기능을 제공하지는 않습니다.
 - Big-AGI Pro는 big-agi.com 호스팅 버전을 위한 선택적 구독입니다. 2026년 12월 기준 월간 결제는 월 10.99달러, 연간 결제는 연 108달러(월 9달러)입니다. 페르소나와 채팅의 클라우드 백업, 다중 기기 동기화, 이메일 지원, 신규 기능 조기 이용을 추가로 제공합니다 -- 셀프 호스팅이든 호스팅 버전이든 Big-AGI 사용에 필수는 아닙니다.
 - 셋 다 셀프 호스팅이 가능한 채팅 인터페이스입니다. Big-AGI는 하나의 프롬프트를 여러 모델에 실행하고 결과를 병합하는 Beam에 중점을 둡니다. LobeChat(현재 LobeHub)은 에이전트와 플러그인 마켓플레이스를 강조하고, Open WebUI는 Ollama와 긴밀하게 통합되며 문서에 모델 나란히 비교 기능도 소개되어 있습니다.
 - Big-AGI는 Enrico Ros가 만들었고 GitHub의 오픈소스 프로젝트를 관리합니다. big-agi.com의 호스팅 서비스는 샌디에이고의 Token Fabrics LLC가 운영합니다. LobeChat, Open WebUI, 그 밖의 다른 채팅 인터페이스 프로젝트와는 무관합니다.
@@ -360,15 +450,22 @@
 - 모델을 직접 학습시키거나 실행하지 않습니다. API 키를 추가한 모든 제공업체(OpenAI, Anthropic, Google Gemini, AWS Bedrock 등)나 [Ollama](/ko/local-llms/how-to-install-ollama), LM Studio 같은 로컬 서버와 대화하는 프런트엔드이며, 두 서버는 모델 설정에 각각 전용 서비스 유형이 있습니다.
 - Big-AGI는 **Enrico Ros**가 만들었으며 GitHub에서 공개적으로 개발됩니다. big-agi.com의 호스팅 서비스는 샌디에이고의 Token Fabrics LLC가 운영합니다. 채팅 클라이언트로 시작해 지금은 스스로를 "멀티 모델 AI 워크스페이스"로 설명합니다.
 - 최근 개발은 Beam 확장, 모델 제공업체 추가(OpenAI, Anthropic, Google Gemini, AWS Bedrock, Azure, Mistral, DeepSeek, Groq, OpenRouter 등을 포함), 그리고 기본 멀티 제공업체 채팅 코어와 함께 음성, 이미지, 웹 검색 기능 구축에 집중되어 왔습니다. 공식 사이트는 현재 30개 이상의 AI 서비스와 800개 이상의 모델을 안내합니다.
+- Big-AGI를 상업적으로 평가할 때 중요한 점은 **라이선스**입니다. Big-AGI는 **순수 MIT 라이선스**로 제공됩니다 -- 관리자에게 별도 라이선스를 요청하지 않고도 상업적 용도를 포함해 셀프 호스팅, 수정, 재배포가 가능합니다.
 - **Beam으로 여러 모델을 동시에 비교.** 선택한 여러 모델에 하나의 프롬프트를 동시에 전송하고 모든 답변을 나란히 확인하며, 선택적으로 하나의 종합된 답변으로 병합합니다. 병합 방식은 Fuse, Guide, Score, 직접 작성한 병합 프롬프트 중에서 고를 수 있습니다.
 - 1. **가장 빠른 방법: 무료 호스팅 버전 사용.** [big-agi.com](https://big-agi.com)에 접속해 직접 API 키를 추가합니다 -- 서버 설정이 필요 없습니다. 클라우드 동기화를 원한다면 Pro 플랜을 이용할 수 있습니다.
+- 4. **설정에서 API 키 추가.** 앱 내 모델 설정 패널을 열고 원하는 제공업체의 API 키를 입력합니다 -- 컨테이너 시작 시 환경 변수가 필요하지 않습니다.
 - 5. **클라우드 API 대신 로컬 모델 지정.** 모델 설정에서 Ollama 또는 LM Studio 서비스를 추가하고 로컬 서버 주소를 입력합니다([Ollama](/ko/local-llms/how-to-install-ollama)의 기본값은 http://localhost:11434입니다).
 - **Pro: 월간 결제 월 10.99달러, 또는 연 108달러(월 9달러)**, 2026년 12월 기준. 페르소나와 채팅의 클라우드 백업, 다중 기기 동기화, 1GB 저장 공간, 개발자의 이메일 지원, 신규 기능 조기 이용을 추가로 제공합니다.
 - 요금 페이지에서는 Big-AGI Pro에 **제휴 또는 추천 프로그램이 있다는 증거는 발견되지 않았습니다**.
+- **플러그인 마켓플레이스나 에이전트 빌더를 주요 기능으로 원한다면:** 에이전트와 플러그인을 중심으로 한 [LobeChat](/ko/local-llms/lobechat-review)을 살펴보세요.
+- **전용 문서 지식베이스(RAG)가 필요하다면:** Big-AGI는 대화 중 PDF 가져오기와 첨부를 지원하지만, 전용 문서 지식베이스 기능을 제공하지는 않습니다.
+- **[LobeChat](/ko/local-llms/lobechat-review)** -- 에이전트와 플러그인 마켓플레이스를 중심으로 한 셀프 호스팅 멀티 제공업체 채팅 인터페이스로, 순수 MIT가 아닌 LobeHub Community License로 제공됩니다.
 - **[Open WebUI](/ko/local-llms/open-webui-review)** -- Ollama 및 로컬 우선 워크플로우와 긴밀하게 통합된 셀프 호스팅 멀티 유저 채팅 인터페이스로, 문서에는 모델 나란히 비교 기능도 소개되어 있습니다.
 - **예산을 세우기 전에 결제 주기를 확인하지 않는 것.** 2026년 12월 기준 Pro는 월간 결제 시 월 10.99달러, 연간 결제 시 연 108달러(월 9달러)입니다 -- 계약 전에 [big-agi.com/pricing](https://big-agi.com/pricing)에서 현재 금액을 확인하세요.
+- 예. Big-AGI는 순수 MIT 라이선스로 제공되며, 소스코드는 github.com/enricoros/big-AGI에 공개되어 있습니다. 별도의 상업적 배포 조항이 없습니다.
 - Beam은 Big-AGI의 멀티 모델 비교 기능입니다. 동일한 프롬프트를 연결된 여러 모델에 동시에 전송하고 답변을 나란히 표시하며, 병합하거나 요약하는 옵션도 있습니다. 탭을 전환하지 않고도 여러 모델이 어떻게 응답하는지 확인할 수 있습니다. 병합할 때는 Fuse, Guide, Score 또는 직접 만든 병합 프롬프트를 선택합니다.
 - 예. Big-AGI는 모델을 직접 실행하지 않습니다 -- 모델 설정에서 Ollama 또는 LM Studio 서비스를 추가하고 로컬 서버 주소를 입력하면, 설정한 클라우드 제공업체와 함께 모델 선택기에 나타납니다.
+- Big-AGI는 대화 중 PDF 가져오기와 파일 첨부를 지원하지만, 전용 문서 지식베이스/RAG 기능을 제공하지는 않습니다.
 - Big-AGI Pro는 big-agi.com 호스팅 버전을 위한 선택적 구독입니다. 2026년 12월 기준 월간 결제는 월 10.99달러, 연간 결제는 연 108달러(월 9달러)입니다. 페르소나와 채팅의 클라우드 백업, 다중 기기 동기화, 이메일 지원, 신규 기능 조기 이용을 추가로 제공합니다 -- 셀프 호스팅이든 호스팅 버전이든 Big-AGI 사용에 필수는 아닙니다.
 - 셋 다 셀프 호스팅이 가능한 채팅 인터페이스입니다. Big-AGI는 하나의 프롬프트를 여러 모델에 실행하고 결과를 병합하는 Beam에 중점을 둡니다. LobeChat(현재 LobeHub)은 에이전트와 플러그인 마켓플레이스를 강조하고, Open WebUI는 Ollama와 긴밀하게 통합되며 문서에 모델 나란히 비교 기능도 소개되어 있습니다.
 - Big-AGI는 Enrico Ros가 만들었고 GitHub의 오픈소스 프로젝트를 관리합니다. big-agi.com의 호스팅 서비스는 샌디에이고의 Token Fabrics LLC가 운영합니다. LobeChat, Open WebUI, 그 밖의 다른 채팅 인터페이스 프로젝트와는 무관합니다.
@@ -376,6 +473,8 @@
 - 기본적으로 브라우저에 저장합니다. API 키와 설정은 로컬 스토리지, 채팅 기록은 IndexedDB에 저장됩니다. Pro 동기화를 사용하면 대화와 페르소나가 미국 서버에도 저장됩니다. 요청은 모델 제공업체로 가는 도중 Big-AGI 서버를 거칠 수 있으며, 공유 채팅 링크는 서버에 저장됩니다.
 - Big-AGI를 사용하려면 로그인해야 하나요?
 - 아니요. 공식 문서에 따르면 big-agi.com 호스팅 앱은 로그인 없이 작동하며 이 경우 채팅은 브라우저에만 저장됩니다. 셀프 호스팅 버전에는 계정이 없습니다. 로그인은 Google 또는 이메일 링크로 하며, Free와 Pro에 쓰는 계정이 만들어집니다.
+- [LobeChat 리뷰](/ko/local-llms/lobechat-review) -- 에이전트와 플러그인을 중심으로 한 셀프 호스팅 대안.
+- [Open WebUI 리뷰](/ko/local-llms/open-webui-review) -- Ollama와 긴밀하게 통합된 셀프 호스팅 대안.
 - Big-AGI Beam과 병합 모드 -- [big-agi.com/beam](https://big-agi.com/beam)
 - Big-AGI 개인정보 처리방침 -- [big-agi.com/privacy](https://big-agi.com/privacy)
 - Big-AGI 계정 및 Pro 문서 -- [big-agi.com/docs/account-pro](https://big-agi.com/docs/account-pro)
