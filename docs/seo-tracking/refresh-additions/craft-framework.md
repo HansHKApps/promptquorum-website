@@ -338,3 +338,360 @@
 - [SCAIHub: The CRAFT Model](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model): 맥락, 역할, 대상, 형식, 어조와 수업 예시(영어)
 - [University of Maryland: Prompting with CRAFT](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf): A를 Action으로 쓰는 버전(영어)
 - [Solopreneur Code: The CRAFT Method](https://solopreneurcode.substack.com/p/the-craft-method-a-foolproof-guide-to-writing-prompts): 또 다른 Action 버전(영어)
+
+## 2026-12-13 (vs origin/main)
+- The CRAFT Framework is a prompt template with five fields: Context, Role, Audience, Format, and Tone. It suits marketing and communication writing where the reader and the voice matter.
+- The CRAFT Framework is a prompt structure designed to produce targeted, audience-aware content by focusing on Context, Role, Audience, Format, and Tone in a single, well-formed instruction. PromptQuorum has a built-in CRAFT option, but its five fields are Context, Role, Action, Format, Target, which
+- **CRAFT means Context, Role, Audience, Format, Tone** on this page: one line per field is enough to start.
+- **Use it for audience-facing writing** such as emails, social posts, and landing pages. For strict output formats, look at [SPECS](/prompt-engineering/specs-framework).
+- **The letters vary between sources:** some guides use the A for Action instead of Audience, so name both the task and the reader.
+- **Check the result field by field** on a few examples before you reuse the prompt.
+- **The CRAFT Framework is a prompt template for creative and marketing tasks that makes large language models specify who they are writing as, who they are writing for, and how the output should look.** Instead of sending a vague request like "write a post about our product," you define each CRAFT el
+- **PromptQuorum is a multi-model AI dispatch tool that includes the CRAFT Framework as one of its built-in prompt structures so users can generate creative content consistently across many models.** When you choose the CRAFT option in PromptQuorum, the app exposes dedicated fields for its version of 
+- Fill in the app\'s own five fields, Context, Role, Action, Format, Target, through structured inputs. To follow this page, put the reader and the tone into those fields yourself.
+- Apply the same CRAFT-based prompt to multiple models in parallel, comparing how GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon, and local models respond to the same creative brief.
+- CRAFT Prompt Template to Copy
+- **Copy the five lines below, replace the text in square brackets, and send them as one prompt.**
+- Context: We are [what you offer or what happened]. The key facts are [facts the model must not change].
+- Role: You are [profession or voice].
+- Audience: The readers are [who they are] and they care about [need or problem].
+- Format: Deliver [output type] with [structure and length limit].
+- Tone: Write [style]. Avoid [words or habits you do not want].
+- Other Versions of the CRAFT Acronym
+- **CRAFT has no single official definition, so check which version a guide means.** This page uses Context, Role, Audience, Format, and Tone, the same five fields as the [SCAIHub teaching page](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model).
+- Other guides, for example a [University of Maryland handout](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf), use the A for Action: the task the model should carry out. If you follow this page, state the task inside Context or Format so it is not missing.
+- **C—Context: state the goal and the background in one or two sentences.** Example: \'Write a reply to a customer whose delivery is late.\' Not: \'Help with an email.\'
+- **R—Role: name the voice the model writes in.** Example: \'You are a customer support lead who writes plainly.\'
+- **A—Audience: describe the reader and what they need.** Example: \'A first-time buyer who is annoyed and wants a new delivery date.\'
+- **F—Format: fix the shape and length of the output.** Example: \'An email with a subject line and at most 100 words.\' Add one good example if the shape is unusual.
+- **T—Tone: set the style and what to avoid.** Example: \'Calm and concrete, no exclamation marks, no sales language.\'
+- **Test the prompt on a few representative cases before you rely on it.** If a result misses, change the CRAFT field that caused it and run the cases again.
+- Yes. CRAFT works with GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon, Mistral, and any other model. The framework is model-agnostic; it structures your prompt clearly for any LLM.
+- CRAFT has five fields (Context, Role, Audience, Format, Tone); CO-STAR has six (Context, Objective, Style, Tone, Audience, Response). CO-STAR states the objective and separates style from tone. CRAFT instead asks for a role for the model.
+- What is the CRAFT model or CRAFT method?
+- CRAFT model and CRAFT method are other names for the CRAFT Framework: a prompt template whose letters stand, on this page, for Context, Role, Audience, Format, and Tone. You fill in each field before sending the request.
+- Does the A in CRAFT always mean Audience?
+- No. Some guides use it for Action, the task the model should perform. This page uses Audience. If you work with an Action version, name the reader in the context line.
+- [Which Prompt Framework Should You Use?](/prompt-engineering/which-prompt-framework-should-you-use): CRAFT next to the other frameworks
+- [CO-STAR Framework](/prompt-engineering/co-star-framework): six fields with a separate objective
+- [APE Framework](/prompt-engineering/ape-framework): Analyze, Plan, Execute
+- [SPECS Framework](/prompt-engineering/specs-framework): for strict output formats
+- [5 Building Blocks Every Prompt Needs](/prompt-engineering/5-building-blocks-every-prompt-needs): the basics behind every template
+- [SCAIHub: The CRAFT Model](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model): Context, Role, Audience, Format, Tone with a classroom example
+- [University of Maryland: Prompting with CRAFT](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf): version with Action as the A
+- Das CRAFT-Framework ist eine Prompt-Vorlage mit fünf Feldern: Kontext, Rolle, Zielgruppe, Format und Ton. Es passt zu Marketing- und Kommunikationstexten, bei denen Leser und Stimme zählen.
+- Das CRAFT-Framework ist eine Prompt-Struktur, die zielgerichtete, zielgruppengerechte Inhalte erzeugt, indem Kontext, Rolle, Zielgruppe, Format und Ton in einer einzigen, wohlgeformten Anweisung kombiniert werden. PromptQuorum hat eine integrierte CRAFT-Option, ihre fünf Felder sind jedoch Context, 
+- Das CRAFT-Framework zerlegt kreative Aufgaben in Kontext, Rolle, Zielgruppe, Format, Ton für konsistente, markengerechte Ausgaben. Mit GPT-6.3, Claude, Gemini.
+- **CRAFT steht auf dieser Seite für Context, Role, Audience, Format, Tone**, also Kontext, Rolle, Zielgruppe, Format und Ton.
+- **Geeignet für Texte an ein Publikum** wie E-Mails, Social-Media-Beiträge und Landingpages. Für strenge Ausgabeformate siehe [SPECS](/de/prompt-engineering/specs-framework).
+- **Die Buchstaben variieren je nach Quelle:** Manche Anleitungen lesen das A als Action (Aufgabe) statt Zielgruppe.
+- **Prüfen Sie das Ergebnis Feld für Feld** an einigen Beispielen, bevor Sie den Prompt wiederverwenden.
+- **Das CRAFT-Framework ist eine Prompt-Vorlage für kreative und Marketing-Aufgaben, die große Sprachmodelle dazu bringt, festzulegen, aus welcher Perspektive sie schreiben, für wen sie schreiben und wie die Ausgabe aussehen soll.** Anstatt eine vage Anfrage wie \"Schreibe einen Beitrag über unser Pro
+- **PromptQuorum ist ein Multi-Model-KI-Dispatch-Tool, das das CRAFT-Framework als eine seiner integrierten Prompt-Strukturen bereitstellt, damit Benutzer konsistent kreative Inhalte über viele Modelle hinweg generieren können.** Wenn Sie in PromptQuorum die CRAFT-Option auswählen, zeigt die App dediz
+- Die fünf eigenen Felder der App (Context, Role, Action, Format, Target) strukturiert ausfüllen. Für die Variante dieser Seite tragen Sie Leser und Ton selbst dort ein.
+- Den gleichen CRAFT-basierten Prompt parallel auf mehrere Modelle anwenden und vergleichen, wie GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon und lokale Modelle auf das gleiche Kreativ-Briefing reagieren.
+- CRAFT-Prompt-Vorlage zum Kopieren
+- **Kopieren Sie die fünf Zeilen, ersetzen Sie den Text in eckigen Klammern und senden Sie alles als einen Prompt.**
+- Kontext: Wir sind [Angebot oder Anlass]. Die wichtigsten Fakten sind [Fakten, die das Modell nicht ändern darf].
+- Rolle: Du bist [Beruf oder Stimme].
+- Zielgruppe: Die Leser sind [wer], ihnen geht es um [Bedürfnis oder Problem].
+- Format: Liefere [Textart] mit [Aufbau und Längengrenze].
+- Ton: Schreibe [Stil]. Vermeide [unerwünschte Wörter oder Gewohnheiten].
+- Andere Varianten des Akronyms CRAFT
+- **Für CRAFT gibt es keine einheitliche offizielle Definition, prüfen Sie also, welche Variante eine Anleitung meint.** Diese Seite nutzt Kontext, Rolle, Zielgruppe, Format und Ton, dieselben fünf Felder wie die [Lehrseite von SCAIHub](https://sites.google.com/view/scaihub/ai-prompting/prompting-fram
+- Manche Anleitungen, etwa ein [Handout der University of Maryland](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf) (englisch), lesen das A als Action: die Aufgabe, die das Modell ausführen soll. Nennen Sie bei unserer Variante die Aufgabe im Kontext oder beim Format.
+- **C—Context (Kontext): Nennen Sie Ziel und Hintergrund in ein bis zwei Sätzen.** Beispiel: „Antworte einem Kunden, dessen Lieferung verspätet ist." Nicht: „Hilf mit einer E-Mail."
+- **R—Role (Rolle): Benennen Sie die Stimme, in der das Modell schreibt.** Beispiel: „Du leitest den Kundensupport und schreibst verständlich."
+- **A—Audience (Zielgruppe): Beschreiben Sie den Leser und sein Anliegen.** Beispiel: „Ein verärgerter Erstkäufer, der einen neuen Liefertermin möchte."
+- **F—Format: Legen Sie Form und Länge der Ausgabe fest.** Beispiel: „Eine E-Mail mit Betreffzeile und höchstens 100 Wörtern." Bei ungewöhnlicher Form hilft ein gutes Beispiel.
+- **T—Tone (Ton): Bestimmen Sie Stil und Tabus.** Beispiel: „Ruhig und konkret, keine Ausrufezeichen, keine Werbesprache."
+- **Testen Sie den Prompt an einigen typischen Fällen, bevor Sie sich darauf verlassen.** Passt ein Ergebnis nicht, ändern Sie das verantwortliche CRAFT-Feld und testen erneut.
+- Ja. CRAFT funktioniert mit GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon, Mistral und jedem anderen Modell. Das Framework ist modellunabhängig; es strukturiert Ihren Prompt klar für alle LLMs.
+- Wofür steht CRAFT im Prompt Engineering?
+- CRAFT steht für Kontext, Rolle, Zielgruppe, Format und Ton. Der Kontext liefert den Hintergrund, die Rolle die Perspektive, die Zielgruppe den Leser, das Format den Aufbau und der Ton den Stil.
+- Wie verbessert CRAFT die Qualität eines Prompts?
+- CRAFT verringert Unklarheit: Statt „schreib einen Text" legen Sie fest, wer für wen in welchem Stil und Format schreibt. Das Modell muss weniger raten, die Ergebnisse sollten sich leichter prüfen und angleichen lassen.
+- Was ist der Unterschied zwischen CRAFT und CO-STAR?
+- CRAFT hat fünf Felder (Kontext, Rolle, Zielgruppe, Format, Ton), CO-STAR sechs (Context, Objective, Style, Tone, Audience, Response). CO-STAR benennt das Ziel und trennt Stil vom Ton. CRAFT verlangt stattdessen eine Rolle für das Modell.
+- Was ist die CRAFT-Methode beim Prompting?
+- CRAFT-Methode oder CRAFT-Modell sind andere Namen für das CRAFT-Framework: eine Prompt-Vorlage, deren Buchstaben auf dieser Seite für Kontext, Rolle, Zielgruppe, Format und Ton stehen. Sie füllen jedes Feld aus, bevor Sie die Anfrage senden.
+- Steht das A in CRAFT immer für Audience?
+- Nein. Manche Anleitungen verwenden es für Action, also die Aufgabe des Modells. Diese Seite nutzt Audience (Zielgruppe). Wenn Sie mit einer Action-Variante arbeiten, nennen Sie die Leser im Kontext.
+- [Welches Prompt-Framework passt?](/de/prompt-engineering/which-prompt-framework-should-you-use): CRAFT im Vergleich
+- [CO-STAR-Framework](/de/prompt-engineering/co-star-framework): sechs Felder mit eigenem Ziel
+- [APE-Framework](/de/prompt-engineering/ape-framework): Analyze, Plan, Execute
+- [SPECS-Framework](/de/prompt-engineering/specs-framework): für strenge Ausgabeformate
+- [5 Bausteine, die jeder Prompt braucht](/de/prompt-engineering/5-building-blocks-every-prompt-needs): die Grundlagen
+- [SCAIHub: The CRAFT Model](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model): Context, Role, Audience, Format, Tone mit Unterrichtsbeispiel (englisch)
+- [University of Maryland: Prompting with CRAFT](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf): Variante mit A für Action (englisch)
+- El modelo CRAFT (framework CRAFT) es una plantilla de prompt con cinco campos: Contexto, Rol, Audiencia, Formato y Tono. Sirve para textos de marketing y comunicación donde importan el lector y la voz.
+- El Framework CRAFT es una estructura de prompt diseñada para producir contenido específico y consciente de la audiencia al centrarse en el Contexto, Rol, Audiencia, Formato y Tono en una única instrucción bien formada. PromptQuorum incluye una opción CRAFT, pero sus cinco campos son Context, Role, A
+- **CRAFT significa en esta página Context, Role, Audience, Format, Tone**: Contexto, Rol, Audiencia, Formato y Tono.
+- **Úsalo para textos dirigidos a un público**, como correos, publicaciones y landing pages. Para formatos de salida estrictos, mira [SPECS](/es/prompt-engineering/specs-framework).
+- **Las letras cambian según la fuente:** algunas guías usan la A para Action (tarea) en lugar de Audiencia.
+- **Revisa el resultado campo por campo** con varios ejemplos antes de reutilizar el prompt.
+- Qué es el modelo CRAFT (framework CRAFT)
+- **El Framework CRAFT es una plantilla de prompt para tareas creativas y de marketing que hace que los modelos de lenguaje especifiquen desde qué perspectiva escriben, para quién escriben y cómo debe verse el resultado.** En lugar de enviar una solicitud vaga como "escribe un post sobre nuestro produ
+- **PromptQuorum es una herramienta de despacho de IA multi-modelo que incluye el Framework CRAFT como una de sus estructuras de prompt integradas para que los usuarios puedan generar contenido creativo de manera consistente en muchos modelos.** Cuando eliges la opción CRAFT en PromptQuorum, la app ex
+- Completar los cinco campos propios de la app (Context, Role, Action, Format, Target) mediante entradas estructuradas. Para seguir esta página, añade tú el lector y el tono en esos campos.
+- Aplicar el mismo prompt basado en CRAFT a múltiples modelos en paralelo, comparando cómo GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon y modelos locales responden al mismo brief creativo.
+- Plantilla de prompt CRAFT para copiar
+- **Copia las cinco líneas, sustituye el texto entre corchetes y envíalas como un solo prompt.**
+- Contexto: Somos [oferta o situación]. Los datos clave son [datos que el modelo no debe cambiar].
+- Rol: Eres [profesión o voz].
+- Audiencia: Los lectores son [quiénes] y les importa [necesidad o problema].
+- Formato: Entrega [tipo de texto] con [estructura y límite de longitud].
+- Tono: Escribe [estilo]. Evita [palabras o hábitos no deseados].
+- Otras versiones del acrónimo CRAFT
+- **CRAFT no tiene una definición oficial única, así que comprueba qué versión usa cada guía.** Esta página utiliza Contexto, Rol, Audiencia, Formato y Tono, los mismos cinco campos que la [página didáctica de SCAIHub](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model
+- Algunas guías, como un [documento de la Universidad de Maryland](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf) (en inglés), usan la A para Action: la tarea que debe realizar el modelo. Con nuestra versión, indica la tarea en el contexto o en el formato.
+- **C—Context (Contexto): indica el objetivo y los antecedentes en una o dos frases.** Ejemplo: «Responde a un cliente cuyo pedido va con retraso». No: «Ayúdame con un correo».
+- **R—Role (Rol): nombra la voz con la que escribe el modelo.** Ejemplo: «Eres responsable de atención al cliente y escribes con claridad».
+- **A—Audience (Audiencia): describe al lector y lo que necesita.** Ejemplo: «Un comprador primerizo molesto que quiere una nueva fecha de entrega».
+- **F—Format (Formato): fija la forma y la extensión del resultado.** Ejemplo: «Un correo con asunto y 100 palabras como máximo». Si la forma es poco común, añade un buen ejemplo.
+- **T—Tone (Tono): define el estilo y lo que se debe evitar.** Ejemplo: «Sereno y concreto, sin exclamaciones ni lenguaje comercial».
+- **Prueba el prompt con varios casos representativos antes de confiar en él.** Si un resultado falla, cambia el campo CRAFT responsable y repite la prueba.
+- Sí. CRAFT funciona con GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon, Mistral y cualquier otro modelo. El framework es agnóstico al modelo; estructura tu prompt claramente para cualquier LLM.
+- CRAFT tiene cinco campos (Contexto, Rol, Audiencia, Formato, Tono); CO-STAR tiene seis (Contexto, Objetivo, Estilo, Tono, Audiencia, Respuesta). CO-STAR declara el objetivo y separa estilo de tono. CRAFT pide en cambio un rol para el modelo.
+- ¿Qué es el modelo CRAFT en inteligencia artificial?
+- El modelo CRAFT, también llamado framework o método CRAFT, es una plantilla para escribir prompts. En esta página sus letras significan Contexto, Rol, Audiencia, Formato y Tono; rellenas cada campo antes de enviar la petición a la IA.
+- ¿La A de CRAFT significa siempre Audiencia?
+- No. Algunas guías la usan para Action, la tarea que debe realizar el modelo. Esta página usa Audiencia. Si trabajas con una versión con Action, describe al lector en la línea de contexto.
+- [¿Qué framework de prompt usar?](/es/prompt-engineering/which-prompt-framework-should-you-use): CRAFT frente a otros
+- [Framework CO-STAR](/es/prompt-engineering/co-star-framework): seis campos con objetivo propio
+- [Framework APE](/es/prompt-engineering/ape-framework): Analyze, Plan, Execute
+- [Framework SPECS](/es/prompt-engineering/specs-framework): para formatos de salida estrictos
+- [5 bloques que todo prompt necesita](/es/prompt-engineering/5-building-blocks-every-prompt-needs): la base
+- [SCAIHub: The CRAFT Model](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model): Context, Role, Audience, Format, Tone con un ejemplo de clase (en inglés)
+- [University of Maryland: Prompting with CRAFT](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf): versión con Action como A (en inglés)
+- إطار CRAFT قالب موجّه من خمسة حقول: السياق والدور والجمهور والتنسيق والنبرة. يناسب نصوص التسويق والتواصل التي يكون فيها القارئ والصوت مهمَّين.
+- إطار CRAFT هو بنية موجّه مصمّمة لإنتاج محتوى محدد ومدرك للجمهور من خلال التركيز على السياق والدور والجمهور والتنسيق والنبرة في تعليمة واحدة متكاملة. يتضمن PromptQuorum خيار CRAFT مدمجًا، لكن حقوله الخمسة هي Context, Role, Action, Format, Target، وتختلف عن الصيغة الواردة في هذه الصفحة.
+- **يعني CRAFT في هذه الصفحة Context وRole وAudience وFormat وTone**: السياق والدور والجمهور والتنسيق والنبرة.
+- **استخدمه للنصوص الموجّهة إلى جمهور** مثل البريد الإلكتروني والمنشورات وصفحات الهبوط. للتنسيقات الصارمة راجع [SPECS](/ar/prompt-engineering/specs-framework).
+- **تختلف الحروف بين المصادر:** بعض الأدلة تجعل الحرف A للمهمة Action بدل الجمهور.
+- **راجع النتيجة حقلاً حقلاً** على عدة أمثلة قبل إعادة استخدام الموجّه.
+- **إطار CRAFT هو قالب موجّه للمهام الإبداعية والتسويقية يجعل نماذج اللغة تُحدد من أي منظور تكتب ولمن تكتب وكيف يجب أن يبدو الناتج.** بدلًا من إرسال طلب غامض مثل "اكتب منشورًا عن منتجنا"، تُعرّف كل عنصر من عناصر CRAFT حتى تتمكن نماذج كـGPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Argon من إنتاج نصوص متسقة
+- **PromptQuorum أداة إرسال ذكاء اصطناعي متعددة النماذج تتضمن إطار CRAFT كواحدة من بنى موجّهاتها المدمجة حتى يتمكن المستخدمون من توليد محتوى إبداعي بشكل متسق عبر نماذج كثيرة.** حين تختار خيار CRAFT في PromptQuorum، تعرض التطبيق حقولًا مخصصة لصيغته من الإطار وتجمّعها في موجّه واحد متكامل.
+- ملء الحقول الخمسة الخاصة بالتطبيق (Context, Role, Action, Format, Target) عبر مدخلات منظّمة. لاتباع صيغة هذه الصفحة أضف القارئ والنبرة إلى تلك الحقول بنفسك.
+- تطبيق نفس الموجّه القائم على CRAFT على نماذج متعددة بالتوازي، ومقارنة كيفية استجابة GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Argon والنماذج المحلية للموجز الإبداعي ذاته.
+- قالب موجّه CRAFT جاهز للنسخ
+- **انسخ الأسطر الخمسة، واستبدل النص بين الأقواس المربعة، ثم أرسلها كموجّه واحد.**
+- السياق: نحن [ما تقدمه أو ما حدث]. الحقائق الأساسية هي [حقائق لا يجوز للنموذج تغييرها].
+- الدور: أنت [المهنة أو الصوت].
+- الجمهور: القرّاء هم [من هم] ويهمهم [الحاجة أو المشكلة].
+- التنسيق: قدّم [نوع النص] مع [البنية وحد الطول].
+- النبرة: اكتب بأسلوب [الأسلوب]. تجنّب [الكلمات أو العادات غير المرغوبة].
+- **لا يوجد تعريف رسمي موحّد لـCRAFT، فتحقّق من الصيغة التي يقصدها كل دليل.** تستخدم هذه الصفحة السياق والدور والجمهور والتنسيق والنبرة، وهي الحقول نفسها في [صفحة SCAIHub التعليمية](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model) (بالإنجليزية).
+- تستخدم أدلة أخرى، مثل [مستند جامعة ماريلاند](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf) (بالإنجليزية)، الحرف A للإشارة إلى Action أي المهمة التي ينفذها النموذج. مع صيغتنا اذكر المهمة ضمن السياق أو التنسيق.
+- **C — السياق (Context): اذكر الهدف والخلفية في جملة أو جملتين.** مثال: "اكتب ردًا على عميل تأخر تسليم طلبه." لا: "ساعدني في رسالة."
+- **R — الدور (Role): حدّد الصوت الذي يكتب به النموذج.** مثال: "أنت مسؤول دعم العملاء وتكتب بوضوح."
+- **A — الجمهور (Audience): صف القارئ وما يحتاجه.** مثال: "مشترٍ لأول مرة منزعج ويريد موعد تسليم جديدًا."
+- **F — التنسيق (Format): حدّد شكل الناتج وطوله.** مثال: "رسالة بريد بعنوان ولا تزيد على 100 كلمة." إن كان الشكل غير مألوف فأضف مثالًا جيدًا.
+- **T — النبرة (Tone): حدّد الأسلوب وما يجب تجنّبه.** مثال: "هادئة ومحددة، بلا علامات تعجب ولا لغة بيعية."
+- **اختبر الموجّه على عدة حالات تمثيلية قبل الاعتماد عليه.** إذا أخفقت نتيجة فعدّل حقل CRAFT المسؤول وأعد الاختبار.
+- نعم. يعمل CRAFT مع GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Argon وMistral وأي نموذج آخر. الإطار محايد تجاه النموذج؛ يُبنيِّن موجّهك بوضوح لأي نموذج لغة كبير.
+- يتكون CRAFT من خمسة حقول (السياق، الدور، الجمهور، التنسيق، النبرة)، ويتكون CO-STAR من ستة (السياق، الهدف، الأسلوب، النبرة، الجمهور، الاستجابة). يصرّح CO-STAR بالهدف ويفصل الأسلوب عن النبرة، بينما يطلب CRAFT دورًا للنموذج.
+- ما هو نموذج CRAFT أو طريقة CRAFT؟
+- نموذج CRAFT وطريقة CRAFT اسمان آخران لإطار CRAFT: قالب لكتابة الموجّهات تعني حروفه في هذه الصفحة السياق والدور والجمهور والتنسيق والنبرة. تملأ كل حقل قبل إرسال الطلب.
+- هل يعني الحرف A في CRAFT الجمهور دائمًا؟
+- لا. بعض الأدلة تستخدمه للمهمة Action التي ينفذها النموذج. تستخدم هذه الصفحة الجمهور. إن عملت بصيغة Action فاذكر القارئ ضمن السياق.
+- [أي إطار موجّهات تختار؟](/ar/prompt-engineering/which-prompt-framework-should-you-use): CRAFT مقارنة بغيره
+- [إطار CO-STAR](/ar/prompt-engineering/co-star-framework): ستة حقول مع هدف مستقل
+- [إطار APE](/ar/prompt-engineering/ape-framework): Analyze وPlan وExecute
+- [إطار SPECS](/ar/prompt-engineering/specs-framework): للتنسيقات الصارمة
+- [خمسة عناصر يحتاجها كل موجّه](/ar/prompt-engineering/5-building-blocks-every-prompt-needs): الأساسيات
+- [SCAIHub: The CRAFT Model](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model): السياق والدور والجمهور والتنسيق والنبرة بمثال صفي (بالإنجليزية)
+- [University of Maryland: Prompting with CRAFT](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf): صيغة يكون فيها A للمهمة (بالإنجليزية)
+- O Framework CRAFT (método CRAFT) é um modelo de prompt com cinco campos: Contexto, Papel, Audiência, Formato e Tom. Serve para textos de marketing e comunicação em que o leitor e a voz importam.
+- O Framework CRAFT é uma estrutura de prompt projetada para produzir conteúdo específico e consciente da audiência ao focar em Contexto, Papel, Audiência, Formato e Tom em uma única instrução bem formada. O PromptQuorum tem uma opção CRAFT integrada, mas seus cinco campos são Context, Role, Action, F
+- **CRAFT significa nesta página Context, Role, Audience, Format, Tone**: Contexto, Papel, Audiência, Formato e Tom.
+- **Use em textos voltados a um público**, como e-mails, posts e landing pages. Para formatos de saída rígidos, veja [SPECS](/pt/prompt-engineering/specs-framework).
+- **As letras mudam conforme a fonte:** alguns guias usam o A para Action (tarefa) em vez de Audiência.
+- **Confira o resultado campo por campo** em alguns exemplos antes de reutilizar o prompt.
+- **O Framework CRAFT é um modelo de prompt para tarefas criativas e de marketing que faz com que os modelos de linguagem especifiquem de qual perspectiva estão escrevendo, para quem estão escrevendo e como deve parecer o resultado.** Em vez de enviar uma solicitação vaga como "escreva um post sobre n
+- Preencha os cinco campos próprios do app (Context, Role, Action, Format, Target) por meio de entradas estruturadas. Para seguir esta página, inclua você mesmo o leitor e o tom nesses campos.
+- Aplique o mesmo prompt baseado em CRAFT a múltiplos modelos em paralelo, comparando como GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon e modelos locais respondem ao mesmo briefing criativo.
+- Modelo de prompt CRAFT para copiar
+- **Copie as cinco linhas, substitua o texto entre colchetes e envie tudo como um único prompt.**
+- Contexto: Somos [oferta ou situação]. Os fatos principais são [fatos que o modelo não pode alterar].
+- Papel: Você é [profissão ou voz].
+- Audiência: Os leitores são [quem] e se importam com [necessidade ou problema].
+- Formato: Entregue [tipo de texto] com [estrutura e limite de tamanho].
+- Tom: Escreva [estilo]. Evite [palavras ou hábitos indesejados].
+- Outras versões da sigla CRAFT
+- **CRAFT não tem uma definição oficial única, então verifique qual versão cada guia usa.** Esta página usa Contexto, Papel, Audiência, Formato e Tom, os mesmos cinco campos da [página didática da SCAIHub](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model) (em inglês)
+- Outros guias, como um [material da Universidade de Maryland](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf) (em inglês), usam o A para Action: a tarefa que o modelo deve executar. Na nossa versão, informe a tarefa no contexto ou no formato.
+- **C—Context (Contexto): diga o objetivo e o histórico em uma ou duas frases.** Exemplo: "Responda a um cliente cuja entrega está atrasada." Não: "Me ajude com um e-mail."
+- **R—Role (Papel): nomeie a voz com que o modelo escreve.** Exemplo: "Você lidera o suporte ao cliente e escreve com clareza."
+- **A—Audience (Audiência): descreva o leitor e do que ele precisa.** Exemplo: "Um comprador de primeira viagem, irritado, que quer uma nova data de entrega."
+- **F—Format (Formato): defina a forma e o tamanho do resultado.** Exemplo: "Um e-mail com assunto e no máximo 100 palavras." Se a forma for incomum, inclua um bom exemplo.
+- **T—Tone (Tom): defina o estilo e o que evitar.** Exemplo: "Calmo e concreto, sem exclamações e sem linguagem de vendas."
+- **Teste o prompt em alguns casos representativos antes de confiar nele.** Se um resultado falhar, ajuste o campo CRAFT responsável e teste de novo.
+- Sim. CRAFT funciona com GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon, Mistral e qualquer outro modelo. O framework é agnóstico ao modelo.
+- CRAFT tem cinco campos (Contexto, Papel, Audiência, Formato, Tom); CO-STAR tem seis (Contexto, Objetivo, Estilo, Tom, Audiência, Resposta). CO-STAR declara o objetivo e separa estilo de tom. CRAFT, em vez disso, pede um papel para o modelo.
+- O que é o método CRAFT de prompt?
+- Método CRAFT ou modelo CRAFT são outros nomes para o Framework CRAFT: um modelo de prompt cujas letras significam, nesta página, Contexto, Papel, Audiência, Formato e Tom. Você preenche cada campo antes de enviar o pedido.
+- O A de CRAFT sempre significa Audiência?
+- Não. Alguns guias usam o A para Action, a tarefa que o modelo deve executar. Esta página usa Audiência. Se você trabalha com uma versão com Action, descreva o leitor na linha de contexto.
+- [Qual framework de prompt usar?](/pt/prompt-engineering/which-prompt-framework-should-you-use): CRAFT ao lado dos outros
+- [Framework CO-STAR](/pt/prompt-engineering/co-star-framework): seis campos com objetivo próprio
+- [Framework APE](/pt/prompt-engineering/ape-framework): Analyze, Plan, Execute
+- [Framework SPECS](/pt/prompt-engineering/specs-framework): para formatos de saída rígidos
+- [5 blocos que todo prompt precisa](/pt/prompt-engineering/5-building-blocks-every-prompt-needs): a base
+- [SCAIHub: The CRAFT Model](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model): Context, Role, Audience, Format, Tone com exemplo de aula (em inglês)
+- [University of Maryland: Prompting with CRAFT](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf): versão com Action como A (em inglês)
+- La méthode CRAFT (framework CRAFT) est un modèle de prompt en cinq champs : Contexte, Rôle, Audience, Format et Ton. Elle convient aux textes de marketing et de communication où le lecteur et la voix comptent.
+- Le CRAFT Framework est une structure de prompt conçue pour générer du contenu ciblé et adapté à l\'audience en mettant l\'accent sur le Contexte, le Rôle, l\'Audience, le Format et le Ton dans une seule instruction bien formée. PromptQuorum propose une option CRAFT intégrée, mais ses cinq champs son
+- Le framework CRAFT décompose les tâches créatives en contexte, rôle, audience, format, ton pour des résultats cohérents et conformes à la marque. GPT-6.3, Claude.
+- **Sur cette page, CRAFT signifie Context, Role, Audience, Format, Tone** : Contexte, Rôle, Audience, Format et Ton.
+- **Utilisez-la pour les textes destinés à un public** : e-mails, publications, pages d\'atterrissage. Pour des formats de sortie stricts, voyez [SPECS](/fr/prompt-engineering/specs-framework).
+- **Les lettres varient selon les sources :** certains guides lisent le A comme Action (la tâche) et non Audience.
+- **Vérifiez le résultat champ par champ** sur quelques exemples avant de réutiliser le prompt.
+- Qu\'est-ce que la méthode CRAFT (framework CRAFT)
+- **Le CRAFT Framework est un modèle de prompt pour les tâches créatives et marketing qui pousse les grands modèles de langage à définir qui ils sont, pour qui ils écrivent et comment le résultat doit se présenter.** Au lieu d\'envoyer une demande vague comme \"écris un post sur notre produit\", vous 
+- **PromptQuorum est un outil de dispatch multi-modèles qui inclut le CRAFT Framework comme l\'une de ses structures de prompt intégrées pour que les utilisateurs génèrent du contenu créatif cohérent sur plusieurs modèles.** Quand vous choisissez l\'option CRAFT, l\'app expose des champs dédiés à sa v
+- Remplir les cinq champs propres à l\'application (Context, Role, Action, Format, Target) par des entrées structurées. Pour suivre cette page, ajoutez vous-même le lecteur et le ton dans ces champs.
+- Appliquer le même prompt CRAFT à plusieurs modèles en parallèle, comparant comment GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon et modèles locaux réagissent au même brief. (Pour les prompts plus simples, considérez le [Framework Single-Step](/fr/prompt-engineering/the-single-step-prompt-method).)
+- Modèle de prompt CRAFT à copier
+- **Copiez les cinq lignes, remplacez le texte entre crochets et envoyez le tout en un seul prompt.**
+- Contexte : Nous sommes [offre ou situation]. Les faits essentiels sont [faits que le modèle ne doit pas modifier].
+- Rôle : Tu es [métier ou voix].
+- Audience : Les lecteurs sont [qui] et se soucient de [besoin ou problème].
+- Format : Fournis [type de texte] avec [structure et limite de longueur].
+- Ton : Écris [style]. Évite [mots ou habitudes à proscrire].
+- Les autres versions de l\'acronyme CRAFT
+- **CRAFT n\'a pas de définition officielle unique : vérifiez quelle version un guide emploie.** Cette page retient Contexte, Rôle, Audience, Format et Ton, les cinq mêmes champs que la [page pédagogique de SCAIHub](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model) (
+- D\'autres guides, comme un [document de l\'université du Maryland](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf) (en anglais), lisent le A comme Action : la tâche à exécuter. Avec notre version, indiquez la tâche dans le contexte ou le format.
+- **C—Context (Contexte) : donnez l\'objectif et le cadre en une ou deux phrases.** Exemple : « Réponds à un client dont la livraison est en retard. » Et non : « Aide-moi pour un e-mail. »
+- **R—Role (Rôle) : nommez la voix avec laquelle le modèle écrit.** Exemple : « Tu diriges le service client et tu écris simplement. »
+- **A—Audience : décrivez le lecteur et son besoin.** Exemple : « Un premier acheteur agacé qui veut une nouvelle date de livraison. »
+- **F—Format : fixez la forme et la longueur du résultat.** Exemple : « Un e-mail avec objet, 100 mots au maximum. » Si la forme est inhabituelle, ajoutez un bon exemple.
+- **T—Tone (Ton) : précisez le style et ce qu\'il faut éviter.** Exemple : « Calme et concret, sans points d\'exclamation ni vocabulaire commercial. »
+- **Testez le prompt sur quelques cas représentatifs avant de vous y fier.** Si un résultat manque la cible, modifiez le champ CRAFT en cause et recommencez.
+- Oui. CRAFT fonctionne avec GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon, Mistral et n\'importe quel autre modèle. Le framework est agnostique aux modèles ; il structure votre prompt clairement pour tout LLM.
+- Que signifie CRAFT en prompt engineering ?
+- CRAFT signifie Contexte, Rôle, Audience, Format et Ton. Le contexte donne le cadre, le rôle la perspective, l\'audience le lecteur, le format la structure et le ton le style.
+- Comment CRAFT améliore-t-il la qualité d\'un prompt ?
+- CRAFT réduit le flou : au lieu de « écris un texte », vous précisez qui écrit, pour qui, dans quel style et sous quelle forme. Le modèle a moins à deviner et les résultats sont plus faciles à vérifier.
+- Quelle est la différence entre CRAFT et CO-STAR ?
+- CRAFT compte cinq champs (Contexte, Rôle, Audience, Format, Ton), CO-STAR six (Contexte, Objectif, Style, Ton, Audience, Réponse). CO-STAR énonce l\'objectif et sépare le style du ton. CRAFT demande en revanche un rôle pour le modèle.
+- Qu\'est-ce que la méthode CRAFT pour un prompt ?
+- La méthode CRAFT, ou modèle CRAFT, désigne le framework CRAFT : une trame de prompt dont les lettres signifient, sur cette page, Contexte, Rôle, Audience, Format et Ton. Vous remplissez chaque champ avant d\'envoyer la demande à l\'IA.
+- Le A de CRAFT signifie-t-il toujours Audience ?
+- Non. Certains guides l\'emploient pour Action, la tâche que le modèle doit exécuter. Cette page utilise Audience. Avec une version Action, décrivez le lecteur dans la ligne de contexte.
+- [Quel framework de prompt choisir ?](/fr/prompt-engineering/which-prompt-framework-should-you-use) : CRAFT face aux autres
+- [Framework CO-STAR](/fr/prompt-engineering/co-star-framework) : six champs avec un objectif distinct
+- [Framework APE](/fr/prompt-engineering/ape-framework) : Analyze, Plan, Execute
+- [Framework SPECS](/fr/prompt-engineering/specs-framework) : pour les formats de sortie stricts
+- [Les 5 briques de tout prompt](/fr/prompt-engineering/5-building-blocks-every-prompt-needs) : les bases
+- [SCAIHub : The CRAFT Model](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model) : Context, Role, Audience, Format, Tone avec un exemple de classe (en anglais)
+- [University of Maryland : Prompting with CRAFT](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf) : version où A signifie Action (en anglais)
+- CRAFTフレームワークは、Context（背景）、Role（役割）、Audience（読み手）、Format（形式）、Tone（口調）の5項目で書くプロンプトの型です。読み手と語り口が重要なマーケティングや社内外の文章に向いています。
+- CRAFTフレームワークは、コンテキスト、役割、オーディエンス、フォーマット、トーンに焦点を当てることで、ターゲットを絞った、オーディエンス対応のコンテンツを生成するためのプロンプト構造です。PromptQuorumにもCRAFTオプションがありますが、5つの項目はContext, Role, Action, Format, Targetで、このページの定義とは異なります。
+- **このページのCRAFTはContext、Role、Audience、Format、Toneの頭文字です。**
+- **読み手に向けた文章に使います。**メール、SNS投稿、ランディングページなどです。出力形式を厳密に決めたい場合は[SPECS](/ja/prompt-engineering/specs-framework)を参照してください。
+- **頭文字の意味は資料で異なります。**AをAudienceではなくAction（作業内容）とするガイドもあります。
+- **再利用する前に、いくつかの例で項目ごとに結果を確認します。**
+- **CRAFTフレームワークは、クリエイティブおよびマーケティングタスク向けのプロンプトテンプレートです。**大規模言語モデルに対して「誰の視点から書くのか」「誰を対象に書くのか」「出力をどのような形式にするのか」を明確に指示します。「我が社の製品について書いて」といったあいまいなリクエストの代わりに、CRAFTの5つの要素を定義することで、GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Argonが一貫性のある再利用可能なコピーを生成できます。
+- **PromptQuorumはマルチモデルAIディスパッチツールで、CRAFTフレームワークをビルトイン機能として提供しています。**ユーザーが多くのモデルにわたってクリエイティブコンテンツを一貫して生成できるようにするためです。PromptQuorumでCRAFTオプションを選択すると、アプリはアプリ版の専用フィールドを表示し、それらを1つの整形された正しいプロンプトに組み立てます。
+- アプリ独自の5項目（Context, Role, Action, Format, Target）を構造化入力で記入できます。このページの版に合わせる場合は、読み手と口調をご自身で書き加えてください
+- 同じCRAFTベースプロンプトを複数のモデルに並行適用し、GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Argon、ローカルモデルが同じクリエイティブブリーフにどう応答するかを比較します。(より単純な1ステップのプロンプトには、[シングルステップフレームワーク](/ja/prompt-engineering/the-single-step-prompt-method)を検討してください。)
+- **次の5行をコピーし、角括弧の部分を書き換えて、1つのプロンプトとして送ります。**
+- 背景：私たちは[提供内容や状況]です。重要な事実は[モデルが変えてはいけない事実]です。
+- 読み手：読むのは[どんな人]で、関心は[ニーズや課題]です。
+- 形式：[文章の種類]を[構成と長さの上限]で出力してください。
+- 口調：[文体]で書いてください。[避けたい言葉や癖]は使わないでください。
+- **CRAFTに公式の統一定義はないため、ガイドがどの版を指すか確認してください。**このページは背景、役割、読み手、形式、口調を使います。[SCAIHubの教育向けページ](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model)（英語）と同じ5項目です。
+- [メリーランド大学の資料](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf)（英語）では、AをAction（モデルに実行させる作業）としています。このページの版を使う場合は、作業内容を背景か形式に書いてください。
+- **C—Context（背景）：目的と状況を1〜2文で書きます。**例：「配送が遅れている顧客への返信を書いて」。「メールを手伝って」では不十分です。
+- **R—Role（役割）：モデルがどの立場で書くかを指定します。**例：「あなたは分かりやすい文章を書くサポート責任者です。」
+- **A—Audience（読み手）：誰が読み、何を必要としているかを書きます。**例：「初めて購入し、不満を感じていて、新しい配送日を知りたい人。」
+- **F—Format（形式）：出力の形と長さを決めます。**例：「件名付きのメールで、本文は短く3段落。」特殊な形式なら良い例を1つ添えます。
+- **T—Tone（口調）：文体と避ける表現を指定します。**例：「落ち着いて具体的に。感嘆符や宣伝的な表現は使わない。」
+- **本番で使う前に、代表的な例でプロンプトを試します。**結果がずれた場合は、原因となるCRAFTの項目を直して再実行します。
+- はい。CRAFTはGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Argon、Mistral、その他すべてのモデルで機能します。フレームワークはモデルに依存しません。すべてのLLMの入力内容を明確に構造化します。
+- プロンプトエンジニアリングでCRAFTは何を意味しますか？
+- CRAFTは背景、役割、読み手、形式、口調を意味します。背景は状況、役割は書き手の立場、読み手は対象、形式は構成、口調は文体を示します。
+- CRAFTは曖昧さを減らします。「文章を書いて」ではなく、誰が、誰に向けて、どんな文体と形式で書くかを指定します。モデルが推測する部分が減り、結果を確認しやすくなります。
+- CRAFTは5項目（背景、役割、読み手、形式、口調）、CO-STARは6項目（Context、Objective、Style、Tone、Audience、Response）です。CO-STARは目的を明記し、文体と口調を分けます。CRAFTはモデルの役割を指定します。
+- CRAFTメソッド（CRAFTモデル）とは何ですか？
+- CRAFTメソッドやCRAFTモデルは、CRAFTフレームワークの別の呼び方です。このページでは背景、役割、読み手、形式、口調の頭文字で、各項目を埋めてからAIに依頼します。
+- いいえ。AをAction（実行する作業）とするガイドもあります。このページはAudienceを採用しています。Action版を使う場合は、読み手を背景の行に書いてください。
+- [どのプロンプトフレームワークを使うべきか](/ja/prompt-engineering/which-prompt-framework-should-you-use)：CRAFTと他の型の比較
+- [CO-STARフレームワーク](/ja/prompt-engineering/co-star-framework)：目的を独立させた6項目
+- [APEフレームワーク](/ja/prompt-engineering/ape-framework)：Analyze、Plan、Execute
+- [SPECSフレームワーク](/ja/prompt-engineering/specs-framework)：出力形式を厳密に決める場合
+- [すべてのプロンプトに必要な5つの要素](/ja/prompt-engineering/5-building-blocks-every-prompt-needs)：基本
+- [SCAIHub: The CRAFT Model](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model)：Context、Role、Audience、Format、Toneと授業の例（英語）
+- [University of Maryland: Prompting with CRAFT](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf)：AをActionとする版（英語）
+- CRAFT框架是一种包含五个字段的提示词模板：背景（Context）、角色（Role）、受众（Audience）、格式（Format）和语气（Tone）。适合注重读者和表达口吻的营销与沟通类写作。
+- CRAFT框架是一种提示结构，通过聚焦背景、角色、受众、格式和语气五个要素，帮助生成有针对性、因人而异的内容。PromptQuorum内置了CRAFT选项，但其五个字段是Context, Role, Action, Format, Target，与本页的版本不同。
+- CRAFT框架将创意任务分为背景、角色、受众、格式、语气。与GPT-6.3、Claude兼容。
+- **本页的CRAFT指Context、Role、Audience、Format、Tone**，即背景、角色、受众、格式和语气。
+- **适用于面向读者的写作**，如邮件、社交帖子和落地页。需要严格的输出格式时，可参考[SPECS](/zh/prompt-engineering/specs-framework)。
+- **不同资料对字母的解释不同：**有些指南把A解释为Action（任务），而不是受众。
+- **重复使用提示词之前**，先用几个示例逐项检查结果。
+- **CRAFT框架是创意和营销任务的提示模板。**它让大语言模型明确：你以谁的身份写作、为谁写作、输出应该什么样子。与其发送模糊指令（如"为产品写一个帖子"），你定义每个CRAFT元素，让GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Argon生成一致、可复用的文案。
+- **PromptQuorum是多模型AI分派工具，内置CRAFT框架作为提示结构选项。**这让用户在多个模型中一致地生成创意内容。选择CRAFT选项时，应用会展示其版本的专用字段，将它们组装成一个格式正确的提示。
+- 1. 通过结构化输入填写应用自带的五个字段（Context, Role, Action, Format, Target）。如需按本页版本书写，请自行在字段中写明读者和语气
+- 2. 将同一个CRAFT提示并行应用于多个模型，比较GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Argon和本地模型对同一文案需求的响应。（对于更简单的单步提示，可考虑[单步框架](/zh/prompt-engineering/the-single-step-prompt-method)。）
+- **复制下面五行，替换方括号中的内容，作为一个提示词发送。**
+- 背景：我们是[产品或情况]。关键事实是[模型不得改动的事实]。
+- 语气：以[风格]写作，避免[不想要的词语或习惯]。
+- **CRAFT没有统一的官方定义，请先确认某篇指南采用的是哪个版本。**本页使用背景、角色、受众、格式和语气，与[SCAIHub教学页面](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model)（英文）的五个字段相同。
+- 另一些指南，例如[马里兰大学的资料](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf)（英文），把A解释为Action，即模型要执行的任务。使用本页版本时，请在背景或格式中写明任务。
+- **C—Context（背景）：用一两句话说明目标和情况。**例如："给一位订单延迟的客户写回复。"而不是："帮我写封邮件。"
+- **R—Role（角色）：指定模型以什么身份写作。**例如："你是一位表达清晰的客服主管。"
+- **A—Audience（受众）：描述读者及其需求。**例如："首次购买、有些不满、想知道新送达日期的顾客。"
+- **F—Format（格式）：确定输出的形式和长度。**例如："带主题行的邮件，正文不超过100字。"形式较特殊时，附一个好例子。
+- **T—Tone（语气）：设定风格和应避免的内容。**例如："冷静具体，不用感叹号，不用推销语言。"
+- **正式依赖之前，先用几个有代表性的案例测试提示词。**结果不符时，修改对应的CRAFT字段后重新测试。
+- 可以。CRAFT适用于GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Argon、Mistral和任何其他模型。该框架与模型无关；它为所有LLM清晰地结构化您的提示。
+- CRAFT代表背景、角色、受众、格式和语气。背景提供情况，角色决定视角，受众指明读者，格式规定结构，语气确定风格。
+- CRAFT减少含糊：不再只说"写一段文案"，而是说明由谁写、写给谁、用什么风格和格式。模型需要猜测的内容更少，结果也更容易检查。
+- CRAFT有五个字段（背景、角色、受众、格式、语气），CO-STAR有六个（背景、目标、风格、语气、受众、回应）。CO-STAR写明目标，并把风格与语气分开；CRAFT则要求为模型指定角色。
+- CRAFT是一种提示词框架，也常被称为CRAFT模式或CRAFT方法。在本页中，五个字母代表背景、角色、受众、格式和语气；发送请求前先逐项填写。
+- 不一定。有些指南把A用作Action，即模型要执行的任务。本页采用受众。如果使用Action版本，请在背景一行写明读者。
+- [该用哪种提示词框架？](/zh/prompt-engineering/which-prompt-framework-should-you-use)：CRAFT与其他框架对比
+- [CO-STAR框架](/zh/prompt-engineering/co-star-framework)：单列目标的六个字段
+- [APE框架](/zh/prompt-engineering/ape-framework)：Analyze、Plan、Execute
+- [SPECS框架](/zh/prompt-engineering/specs-framework)：适合严格的输出格式
+- [每个提示词都需要的5个要素](/zh/prompt-engineering/5-building-blocks-every-prompt-needs)：基础知识
+- [SCAIHub: The CRAFT Model](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model)：背景、角色、受众、格式、语气及课堂示例（英文）
+- [University of Maryland: Prompting with CRAFT](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf)：A表示Action的版本（英文）
+- CRAFT 프레임워크는 맥락(Context), 역할(Role), 대상(Audience), 형식(Format), 어조(Tone)의 다섯 항목으로 작성하는 프롬프트 템플릿입니다. 독자와 말투가 중요한 마케팅·커뮤니케이션 글에 적합합니다.
+- CRAFT 프레임워크는 맥락(Context), 역할(Role), 대상(Audience), 형식(Format), 어조(Tone)에 집중하여 하나의 잘 구성된 지시문으로 특정하고 대상 인식이 높은 콘텐츠를 생산하도록 설계된 프롬프트 구조입니다. PromptQuorum에도 CRAFT 옵션이 있지만 다섯 필드는 Context, Role, Action, Format, Target이며, 이 페이지의 버전과 다릅니다.
+- **이 페이지의 CRAFT는 Context, Role, Audience, Format, Tone**, 즉 맥락, 역할, 대상, 형식, 어조를 뜻합니다.
+- **독자를 향한 글에 사용하세요.** 이메일, 소셜 게시물, 랜딩 페이지 등입니다. 출력 형식을 엄격히 정해야 하면 [SPECS](/ko/prompt-engineering/specs-framework)를 참고하세요.
+- **자료마다 글자의 뜻이 다릅니다.** 일부 가이드는 A를 대상이 아닌 Action(작업)으로 봅니다.
+- **프롬프트를 재사용하기 전에** 몇 가지 예시로 항목별 결과를 확인하세요.
+- **CRAFT 프레임워크는 창의적·마케팅 작업을 위한 프롬프트 템플릿으로, 대형 언어 모델이 누구의 관점에서 쓰는지, 누구를 위해 쓰는지, 결과물이 어떻게 보여야 하는지를 명시하도록 합니다.** "우리 제품에 대한 게시물을 써줘"와 같은 막연한 요청 대신, 각 CRAFT 요소를 정의하여 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon 같은 모델이 일관성 있고 재사용 가능한 카피를 생산할 수 있도록 합니다. 구조화된 프롬프팅이 처음이라면 [프롬프트 엔지니어링이란](/ko/prompt-engineer
+- **PromptQuorum은 사용자가 많은 모델에 걸쳐 일관성 있게 창의적 콘텐츠를 생성할 수 있도록 CRAFT 프레임워크를 기본 제공 프롬프트 구조 중 하나로 포함하는 다중 모델 AI 디스패치 도구입니다.** PromptQuorum에서 CRAFT 옵션을 선택하면, 앱이 앱 버전의 전용 필드를 표시하고 이를 하나의 잘 구성된 프롬프트로 조립합니다.
+- 앱 자체의 다섯 필드(Context, Role, Action, Format, Target)를 구조화된 입력으로 채울 수 있습니다. 이 페이지의 버전을 따르려면 독자와 어조를 해당 필드에 직접 적으세요.
+- 동일한 CRAFT 기반 프롬프트를 여러 모델에 병렬로 적용하여 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon 및 로컬 모델이 동일한 창의적 브리프에 어떻게 응답하는지 비교할 수 있습니다. (더 단순한 단일 단계 프롬프트의 경우 [단일 단계 프롬프트 방법](/ko/prompt-engineering/the-single-step-prompt-method)을 고려하세요.)
+- **아래 다섯 줄을 복사해 대괄호 부분을 바꾼 뒤 하나의 프롬프트로 보내세요.**
+- 맥락: 우리는 [제공하는 것 또는 상황]입니다. 핵심 사실은 [모델이 바꾸면 안 되는 사실]입니다.
+- 대상: 독자는 [누구]이며 [필요 또는 문제]에 관심이 있습니다.
+- 형식: [글의 종류]를 [구성과 길이 제한]으로 작성하세요.
+- 어조: [문체]로 쓰고 [원하지 않는 단어나 습관]은 피하세요.
+- **CRAFT에는 통일된 공식 정의가 없으므로 각 가이드가 어떤 버전인지 확인하세요.** 이 페이지는 맥락, 역할, 대상, 형식, 어조를 사용하며, [SCAIHub 교육 페이지](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model)(영어)의 다섯 항목과 같습니다.
+- [메릴랜드 대학교 자료](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf)(영어) 등은 A를 Action, 즉 모델이 수행할 작업으로 씁니다. 이 페이지의 버전을 쓸 때는 작업을 맥락이나 형식에 적으세요.
+- **C—Context(맥락): 목표와 배경을 한두 문장으로 적으세요.** 예: "배송이 늦어진 고객에게 보낼 답장을 작성해 줘." "이메일 좀 도와줘"는 부족합니다.
+- **R—Role(역할): 모델이 어떤 목소리로 쓸지 지정하세요.** 예: "당신은 쉽게 설명하는 고객 지원 책임자입니다."
+- **A—Audience(대상): 독자와 그에게 필요한 것을 설명하세요.** 예: "처음 구매해 불만이 있고 새 배송일을 알고 싶은 고객."
+- **F—Format(형식): 결과물의 모양과 길이를 정하세요.** 예: "제목이 있는 이메일, 본문 100단어 이내." 형식이 특이하면 좋은 예시를 하나 덧붙이세요.
+- **T—Tone(어조): 문체와 피할 표현을 정하세요.** 예: "차분하고 구체적으로, 느낌표와 판매 문구 없이."
+- **실제로 사용하기 전에 대표적인 사례 몇 가지로 프롬프트를 시험하세요.** 결과가 어긋나면 원인이 된 CRAFT 항목을 고치고 다시 실행하세요.
+- 예. CRAFT는 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon, Mistral 및 기타 모든 모델과 함께 작동합니다. 이 프레임워크는 모델에 구애받지 않으며, 모든 LLM에 대해 프롬프트를 명확하게 구조화합니다.
+- CRAFT는 다섯 항목(맥락, 역할, 대상, 형식, 어조), CO-STAR는 여섯 항목(맥락, 목표, 스타일, 어조, 대상, 응답)입니다. CO-STAR는 목표를 명시하고 스타일과 어조를 나누며, CRAFT는 모델의 역할을 요구합니다.
+- CRAFT 모델 또는 CRAFT 기법이란 무엇입니까?
+- CRAFT 모델이나 CRAFT 기법은 CRAFT 프레임워크의 다른 이름입니다. 이 페이지에서 각 글자는 맥락, 역할, 대상, 형식, 어조를 뜻하며, 요청을 보내기 전에 항목을 하나씩 채웁니다.
+- CRAFT의 A는 항상 대상(Audience)입니까?
+- 아닙니다. 일부 가이드는 모델이 수행할 작업인 Action으로 씁니다. 이 페이지는 대상을 사용합니다. Action 버전을 쓴다면 맥락 줄에 독자를 적으세요.
+- [어떤 프롬프트 프레임워크를 써야 할까](/ko/prompt-engineering/which-prompt-framework-should-you-use): CRAFT와 다른 프레임워크 비교
+- [CO-STAR 프레임워크](/ko/prompt-engineering/co-star-framework): 목표를 따로 둔 여섯 항목
+- [APE 프레임워크](/ko/prompt-engineering/ape-framework): Analyze, Plan, Execute
+- [SPECS 프레임워크](/ko/prompt-engineering/specs-framework): 엄격한 출력 형식용
+- [모든 프롬프트에 필요한 5가지 요소](/ko/prompt-engineering/5-building-blocks-every-prompt-needs): 기본기
+- [SCAIHub: The CRAFT Model](https://sites.google.com/view/scaihub/ai-prompting/prompting-frameworks/craft-model): 맥락, 역할, 대상, 형식, 어조와 수업 예시(영어)
+- [University of Maryland: Prompting with CRAFT](https://www.umaryland.edu/media/umb/cits/o365/Prompting-with-CRAFT.pdf): A를 Action으로 쓰는 버전(영어)

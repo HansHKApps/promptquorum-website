@@ -16,7 +16,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       leadAnswerBlock: 'The CRAFT Framework is a prompt template with five fields: Context, Role, Audience, Format, and Tone. It suits marketing and communication writing where the reader and the voice matter.',
       title: 'The CRAFT Framework',
-      intro: 'The CRAFT Framework is a prompt structure designed to produce targeted, audience-aware content by focusing on Context, Role, Audience, Format, and Tone in a single, well-formed instruction. In PromptQuorum, the CRAFT Framework is available as a built-in option that any user can select and apply across all supported models.',
+      intro: 'The CRAFT Framework is a prompt structure designed to produce targeted, audience-aware content by focusing on Context, Role, Audience, Format, and Tone in a single, well-formed instruction. PromptQuorum has a built-in CRAFT option, but its five fields are Context, Role, Action, Format, Target, which differs from the version on this page.',
       publishDate: '2026-03-24',
       readTime: '9 min read',
       educationalLevel: 'Intermediate',
@@ -128,11 +128,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         howPQImplements: {
           title: 'How PromptQuorum Implements the CRAFT Framework',
           content: [
-            '**PromptQuorum is a multi-model AI dispatch tool that includes the CRAFT Framework as one of its built-in prompt structures so users can generate creative content consistently across many models.** When you choose the CRAFT option in PromptQuorum, the app exposes dedicated fields for each component and assembles them into a single, well-formed prompt.',
+            '**PromptQuorum is a multi-model AI dispatch tool that includes the CRAFT Framework as one of its built-in prompt structures so users can generate creative content consistently across many models.** When you choose the CRAFT option in PromptQuorum, the app exposes dedicated fields for its version of the framework and assembles them into a single, well-formed prompt.',
             'Within PromptQuorum, the CRAFT Framework lets you:',
           ],
           items: [
-            'Fill in Context, Role, Audience, Format, and Tone through structured inputs instead of remembering the pattern manually.',
+            'Fill in the app\'s own five fields, Context, Role, Action, Format, Target, through structured inputs. To follow this page, put the reader and the tone into those fields yourself.',
             'Apply the same CRAFT-based prompt to multiple models in parallel, comparing how GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon, and local models respond to the same creative brief.',
             'Save and reuse CRAFT templates for recurring workflows such as "feature launch LinkedIn post," "customer success case study," or "sales outreach email." (For simpler, single-step prompts, consider the [Single Step Framework](/prompt-engineering/the-single-step-prompt-method) instead.)',
           ],
@@ -225,7 +225,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       leadAnswerBlock: 'Das CRAFT-Framework ist eine Prompt-Vorlage mit fünf Feldern: Kontext, Rolle, Zielgruppe, Format und Ton. Es passt zu Marketing- und Kommunikationstexten, bei denen Leser und Stimme zählen.',
       title: 'Das CRAFT-Framework',
-      intro: 'Das CRAFT-Framework ist eine Prompt-Struktur, die zielgerichtete, zielgruppengerechte Inhalte erzeugt, indem Kontext, Rolle, Zielgruppe, Format und Ton in einer einzigen, wohlgeformten Anweisung kombiniert werden. In PromptQuorum ist das CRAFT-Framework eine integrierte Option, die Benutzer auswählen und auf alle unterstützten Modelle anwenden können.',
+      intro: 'Das CRAFT-Framework ist eine Prompt-Struktur, die zielgerichtete, zielgruppengerechte Inhalte erzeugt, indem Kontext, Rolle, Zielgruppe, Format und Ton in einer einzigen, wohlgeformten Anweisung kombiniert werden. PromptQuorum hat eine integrierte CRAFT-Option, ihre fünf Felder sind jedoch Context, Role, Action, Format, Target und weichen damit von der Variante auf dieser Seite ab.',
       publishDate: '2026-03-24',
       readTime: '10 Min. Lesezeit',
       educationalLevel: 'Intermediate',
@@ -327,11 +327,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         howPQImplements: {
           title: 'Wie PromptQuorum das CRAFT-Framework umsetzt',
           content: [
-            '**PromptQuorum ist ein Multi-Model-KI-Dispatch-Tool, das das CRAFT-Framework als eine seiner integrierten Prompt-Strukturen bereitstellt, damit Benutzer konsistent kreative Inhalte über viele Modelle hinweg generieren können.** Wenn Sie in PromptQuorum die CRAFT-Option auswählen, zeigt die App dedizierte Felder für jede Komponente und setzt sie in einen einzelnen, wohlgeformten Prompt zusammen.',
+            '**PromptQuorum ist ein Multi-Model-KI-Dispatch-Tool, das das CRAFT-Framework als eine seiner integrierten Prompt-Strukturen bereitstellt, damit Benutzer konsistent kreative Inhalte über viele Modelle hinweg generieren können.** Wenn Sie in PromptQuorum die CRAFT-Option auswählen, zeigt die App dedizierte Felder für ihre Variante des Frameworks und setzt sie in einen einzelnen, wohlgeformten Prompt zusammen.',
             'Innerhalb von PromptQuorum ermöglicht Ihnen das CRAFT-Framework:',
           ],
           items: [
-            'Kontext, Rolle, Zielgruppe, Format und Ton durch strukturierte Eingaben ausfüllen, anstatt das Muster manuell zu merken.',
+            'Die fünf eigenen Felder der App (Context, Role, Action, Format, Target) strukturiert ausfüllen. Für die Variante dieser Seite tragen Sie Leser und Ton selbst dort ein.',
             'Den gleichen CRAFT-basierten Prompt parallel auf mehrere Modelle anwenden und vergleichen, wie GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon und lokale Modelle auf das gleiche Kreativ-Briefing reagieren.',
             'CRAFT-Vorlagen für wiederkehrende Arbeitsabläufe speichern und wiederverwenden, z. B. \"Feature-Launch LinkedIn-Post\", \"Customer-Success-Fallstudie\" oder \"Sales-Outreach-Email\". (Für einfachere, einstufige Prompts, betrachten Sie das [Single-Step-Framework](/de/prompt-engineering/the-single-step-prompt-method).)',
           ],
@@ -424,7 +424,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       leadAnswerBlock: 'El modelo CRAFT (framework CRAFT) es una plantilla de prompt con cinco campos: Contexto, Rol, Audiencia, Formato y Tono. Sirve para textos de marketing y comunicación donde importan el lector y la voz.',
       title: 'El Framework CRAFT',
-      intro: 'El Framework CRAFT es una estructura de prompt diseñada para producir contenido específico y consciente de la audiencia al centrarse en el Contexto, Rol, Audiencia, Formato y Tono en una única instrucción bien formada. En PromptQuorum, el Framework CRAFT está disponible como opción integrada que cualquier usuario puede seleccionar y aplicar en todos los modelos compatibles.',
+      intro: 'El Framework CRAFT es una estructura de prompt diseñada para producir contenido específico y consciente de la audiencia al centrarse en el Contexto, Rol, Audiencia, Formato y Tono en una única instrucción bien formada. PromptQuorum incluye una opción CRAFT, pero sus cinco campos son Context, Role, Action, Format, Target, distintos de la versión de esta página.',
       publishDate: '2026-03-24',
       readTime: '9 min de lectura',
       educationalLevel: 'Intermediate',
@@ -537,11 +537,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         howPQImplements: {
           title: 'Cómo PromptQuorum implementa el Framework CRAFT',
           content: [
-            '**PromptQuorum es una herramienta de despacho de IA multi-modelo que incluye el Framework CRAFT como una de sus estructuras de prompt integradas para que los usuarios puedan generar contenido creativo de manera consistente en muchos modelos.** Cuando eliges la opción CRAFT en PromptQuorum, la app expone campos dedicados para cada componente y los ensambla en un único prompt bien formado.',
+            '**PromptQuorum es una herramienta de despacho de IA multi-modelo que incluye el Framework CRAFT como una de sus estructuras de prompt integradas para que los usuarios puedan generar contenido creativo de manera consistente en muchos modelos.** Cuando eliges la opción CRAFT en PromptQuorum, la app expone campos dedicados para su versión del framework y los ensambla en un único prompt bien formado.',
             'Dentro de PromptQuorum, el Framework CRAFT te permite:',
           ],
           items: [
-            'Completar los campos de Contexto, Rol, Audiencia, Formato y Tono a través de entradas estructuradas en lugar de recordar el patrón manualmente.',
+            'Completar los cinco campos propios de la app (Context, Role, Action, Format, Target) mediante entradas estructuradas. Para seguir esta página, añade tú el lector y el tono en esos campos.',
             'Aplicar el mismo prompt basado en CRAFT a múltiples modelos en paralelo, comparando cómo GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon y modelos locales responden al mismo brief creativo.',
             'Guardar y reutilizar plantillas CRAFT para flujos de trabajo recurrentes como "post de LinkedIn de lanzamiento de función", "caso de éxito de cliente" o "email de contacto de ventas". (Para prompts más simples de un solo paso, considera el [Framework de Prompt de Un Solo Paso](/prompt-engineering/the-single-step-prompt-method) en su lugar.)',
           ],
@@ -635,7 +635,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       leadAnswerBlock: 'إطار CRAFT قالب موجّه من خمسة حقول: السياق والدور والجمهور والتنسيق والنبرة. يناسب نصوص التسويق والتواصل التي يكون فيها القارئ والصوت مهمَّين.',
       title: 'إطار ⁨CRAFT⁩',
-      intro: 'إطار CRAFT هو بنية موجّه مصمّمة لإنتاج محتوى محدد ومدرك للجمهور من خلال التركيز على السياق والدور والجمهور والتنسيق والنبرة في تعليمة واحدة متكاملة. في PromptQuorum، يتوفر إطار CRAFT كخيار مدمج يمكن لأي مستخدم اختياره وتطبيقه عبر جميع النماذج المدعومة.',
+      intro: 'إطار CRAFT هو بنية موجّه مصمّمة لإنتاج محتوى محدد ومدرك للجمهور من خلال التركيز على السياق والدور والجمهور والتنسيق والنبرة في تعليمة واحدة متكاملة. يتضمن PromptQuorum خيار CRAFT مدمجًا، لكن حقوله الخمسة هي Context, Role, Action, Format, Target، وتختلف عن الصيغة الواردة في هذه الصفحة.',
       publishDate: '2026-03-24',
       readTime: '٩ دقائق للقراءة',
       educationalLevel: 'متوسط',
@@ -748,11 +748,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         howPQImplements: {
           title: 'كيف تُنفّذ PromptQuorum إطار CRAFT؟',
           content: [
-            '**PromptQuorum أداة إرسال ذكاء اصطناعي متعددة النماذج تتضمن إطار CRAFT كواحدة من بنى موجّهاتها المدمجة حتى يتمكن المستخدمون من توليد محتوى إبداعي بشكل متسق عبر نماذج كثيرة.** حين تختار خيار CRAFT في PromptQuorum، تعرض التطبيق حقولًا مخصصة لكل مكوّن وتجمّعها في موجّه واحد متكامل.',
+            '**PromptQuorum أداة إرسال ذكاء اصطناعي متعددة النماذج تتضمن إطار CRAFT كواحدة من بنى موجّهاتها المدمجة حتى يتمكن المستخدمون من توليد محتوى إبداعي بشكل متسق عبر نماذج كثيرة.** حين تختار خيار CRAFT في PromptQuorum، تعرض التطبيق حقولًا مخصصة لصيغته من الإطار وتجمّعها في موجّه واحد متكامل.',
             'داخل PromptQuorum، يتيح لك إطار CRAFT:',
           ],
           items: [
-            'ملء حقول السياق والدور والجمهور والتنسيق والنبرة عبر مدخلات منظّمة بدلًا من تذكّر النمط يدويًّا.',
+            'ملء الحقول الخمسة الخاصة بالتطبيق (Context, Role, Action, Format, Target) عبر مدخلات منظّمة. لاتباع صيغة هذه الصفحة أضف القارئ والنبرة إلى تلك الحقول بنفسك.',
             'تطبيق نفس الموجّه القائم على CRAFT على نماذج متعددة بالتوازي، ومقارنة كيفية استجابة GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Argon والنماذج المحلية للموجز الإبداعي ذاته.',
             'حفظ قوالب CRAFT وإعادة استخدامها لسير العمل المتكررة كـ"منشور LinkedIn لإطلاق ميزة" أو "دراسة حالة عميل" أو "بريد إلكتروني للتواصل مع المبيعات".',
           ],
@@ -845,7 +845,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       leadAnswerBlock: 'O Framework CRAFT (método CRAFT) é um modelo de prompt com cinco campos: Contexto, Papel, Audiência, Formato e Tom. Serve para textos de marketing e comunicação em que o leitor e a voz importam.',
       title: 'O Framework CRAFT',
-      intro: 'O Framework CRAFT é uma estrutura de prompt projetada para produzir conteúdo específico e consciente da audiência ao focar em Contexto, Papel, Audiência, Formato e Tom em uma única instrução bem formada. No PromptQuorum, o Framework CRAFT está disponível como opção integrada que qualquer usuário pode selecionar e aplicar em todos os modelos compatíveis.',
+      intro: 'O Framework CRAFT é uma estrutura de prompt projetada para produzir conteúdo específico e consciente da audiência ao focar em Contexto, Papel, Audiência, Formato e Tom em uma única instrução bem formada. O PromptQuorum tem uma opção CRAFT integrada, mas seus cinco campos são Context, Role, Action, Format, Target, diferentes da versão desta página.',
       publishDate: '2026-03-24',
       readTime: '9 min de leitura',
       educationalLevel: 'Intermediate',
@@ -961,7 +961,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Dentro do PromptQuorum, o Framework CRAFT permite que você:',
           ],
           items: [
-            'Preencha os campos de Contexto, Papel, Audiência, Formato e Tom por meio de entradas estruturadas em vez de lembrar o padrão manualmente.',
+            'Preencha os cinco campos próprios do app (Context, Role, Action, Format, Target) por meio de entradas estruturadas. Para seguir esta página, inclua você mesmo o leitor e o tom nesses campos.',
             'Aplique o mesmo prompt baseado em CRAFT a múltiplos modelos em paralelo, comparando como GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon e modelos locais respondem ao mesmo briefing criativo.',
             'Salve e reutilize modelos CRAFT para fluxos de trabalho recorrentes como "post do LinkedIn de lançamento de recurso", "caso de sucesso de cliente" ou "e-mail de contato de vendas". (Para prompts mais simples, de uma única etapa, considere o [Framework de Etapa Única](/pt/prompt-engineering/the-single-step-prompt-method).)',
           ],
@@ -1054,7 +1054,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       leadAnswerBlock: 'La méthode CRAFT (framework CRAFT) est un modèle de prompt en cinq champs : Contexte, Rôle, Audience, Format et Ton. Elle convient aux textes de marketing et de communication où le lecteur et la voix comptent.',
       title: 'Le Framework CRAFT',
-      intro: 'Le CRAFT Framework est une structure de prompt conçue pour générer du contenu ciblé et adapté à l\'audience en mettant l\'accent sur le Contexte, le Rôle, l\'Audience, le Format et le Ton dans une seule instruction bien formée. Dans PromptQuorum, le CRAFT Framework est une option intégrée que tout utilisateur peut sélectionner et appliquer sur tous les modèles supportés.',
+      intro: 'Le CRAFT Framework est une structure de prompt conçue pour générer du contenu ciblé et adapté à l\'audience en mettant l\'accent sur le Contexte, le Rôle, l\'Audience, le Format et le Ton dans une seule instruction bien formée. PromptQuorum propose une option CRAFT intégrée, mais ses cinq champs sont Context, Role, Action, Format, Target, différents de la version de cette page.',
       publishDate: '2026-03-24',
       readTime: '10 min de lecture',
       educationalLevel: 'Intermediate',
@@ -1156,11 +1156,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         howPQImplements: {
           title: 'Comment PromptQuorum implémente le CRAFT Framework',
           content: [
-            '**PromptQuorum est un outil de dispatch multi-modèles qui inclut le CRAFT Framework comme l\'une de ses structures de prompt intégrées pour que les utilisateurs génèrent du contenu créatif cohérent sur plusieurs modèles.** Quand vous choisissez l\'option CRAFT, l\'app expose des champs dédiés pour chaque composant et les assemble en un seul prompt bien formé.',
+            '**PromptQuorum est un outil de dispatch multi-modèles qui inclut le CRAFT Framework comme l\'une de ses structures de prompt intégrées pour que les utilisateurs génèrent du contenu créatif cohérent sur plusieurs modèles.** Quand vous choisissez l\'option CRAFT, l\'app expose des champs dédiés à sa version du framework et les assemble en un seul prompt bien formé.',
             'Dans PromptQuorum, le CRAFT Framework vous permet :',
           ],
           items: [
-            'Remplir Contexte, Rôle, Audience, Format et Ton par des entrées structurées au lieu de mémoriser le motif.',
+            'Remplir les cinq champs propres à l\'application (Context, Role, Action, Format, Target) par des entrées structurées. Pour suivre cette page, ajoutez vous-même le lecteur et le ton dans ces champs.',
             'Appliquer le même prompt CRAFT à plusieurs modèles en parallèle, comparant comment GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon et modèles locaux réagissent au même brief. (Pour les prompts plus simples, considérez le [Framework Single-Step](/fr/prompt-engineering/the-single-step-prompt-method).)',
             'Sauvegarder et réutiliser des templates CRAFT pour des workflows récurrents comme \"post LinkedIn de lancement feature\", \"case study customer success\" ou \"email outreach sales\".',
           ],
@@ -1252,7 +1252,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       leadAnswerBlock: 'CRAFTフレームワークは、Context（背景）、Role（役割）、Audience（読み手）、Format（形式）、Tone（口調）の5項目で書くプロンプトの型です。読み手と語り口が重要なマーケティングや社内外の文章に向いています。',
       title: 'CRAFTフレームワーク',
-      intro: 'CRAFTフレームワークは、コンテキスト、役割、オーディエンス、フォーマット、トーンに焦点を当てることで、ターゲットを絞った、オーディエンス対応のコンテンツを生成するためのプロンプト構造です。PromptQuorumでは、CRAFTフレームワークがビルトイン機能として提供されており、任意のユーザーが選択して、サポートされているすべてのモデルに適用できます。',
+      intro: 'CRAFTフレームワークは、コンテキスト、役割、オーディエンス、フォーマット、トーンに焦点を当てることで、ターゲットを絞った、オーディエンス対応のコンテンツを生成するためのプロンプト構造です。PromptQuorumにもCRAFTオプションがありますが、5つの項目はContext, Role, Action, Format, Targetで、このページの定義とは異なります。',
       publishDate: '2026-03-24',
       readTime: '10分で読める',
       educationalLevel: 'Intermediate',
@@ -1356,11 +1356,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         howPQImplements: {
           title: 'PromptQuorumがCRAFTフレームワークを実装する方法',
           content: [
-            '**PromptQuorumはマルチモデルAIディスパッチツールで、CRAFTフレームワークをビルトイン機能として提供しています。**ユーザーが多くのモデルにわたってクリエイティブコンテンツを一貫して生成できるようにするためです。PromptQuorumでCRAFTオプションを選択すると、アプリは各コンポーネント用の専用フィールドを表示し、それらを1つの整形された正しいプロンプトに組み立てます。',
+            '**PromptQuorumはマルチモデルAIディスパッチツールで、CRAFTフレームワークをビルトイン機能として提供しています。**ユーザーが多くのモデルにわたってクリエイティブコンテンツを一貫して生成できるようにするためです。PromptQuorumでCRAFTオプションを選択すると、アプリはアプリ版の専用フィールドを表示し、それらを1つの整形された正しいプロンプトに組み立てます。',
             'PromptQuorum内でのCRAFTフレームワークの活用：',
           ],
           items: [
-            'パターンを手動で覚える代わりに、構造化された入力でコンテキスト、役割、オーディエンス、フォーマット、トーンを入力できます',
+            'アプリ独自の5項目（Context, Role, Action, Format, Target）を構造化入力で記入できます。このページの版に合わせる場合は、読み手と口調をご自身で書き加えてください',
             '同じCRAFTベースプロンプトを複数のモデルに並行適用し、GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Argon、ローカルモデルが同じクリエイティブブリーフにどう応答するかを比較します。(より単純な1ステップのプロンプトには、[シングルステップフレームワーク](/ja/prompt-engineering/the-single-step-prompt-method)を検討してください。)',
             'CRAFTテンプレートを繰り返しのワークフロー（「機能ローンチLinkedInポスト」「カスタマーサクセスケーススタディ」「営業アウトリーチメール」など）に保存して再利用できます',
           ],
@@ -1452,7 +1452,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       leadAnswerBlock: 'CRAFT框架是一种包含五个字段的提示词模板：背景（Context）、角色（Role）、受众（Audience）、格式（Format）和语气（Tone）。适合注重读者和表达口吻的营销与沟通类写作。',
       title: 'CRAFT框架',
-      intro: 'CRAFT框架是一种提示结构，通过聚焦背景、角色、受众、格式和语气五个要素，帮助生成有针对性、因人而异的内容。在PromptQuorum中，CRAFT框架作为内置功能提供，任何用户都可以选择并应用于所有支持的模型。',
+      intro: 'CRAFT框架是一种提示结构，通过聚焦背景、角色、受众、格式和语气五个要素，帮助生成有针对性、因人而异的内容。PromptQuorum内置了CRAFT选项，但其五个字段是Context, Role, Action, Format, Target，与本页的版本不同。',
       publishDate: '2026-03-24',
       readTime: '阅读约10分钟',
       educationalLevel: 'Intermediate',
@@ -1556,11 +1556,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         howPQImplements: {
           title: 'PromptQuorum如何实现CRAFT框架',
           content: [
-            '**PromptQuorum是多模型AI分派工具，内置CRAFT框架作为提示结构选项。**这让用户在多个模型中一致地生成创意内容。选择CRAFT选项时，应用会展示各要素的专用字段，将它们组装成一个格式正确的提示。',
+            '**PromptQuorum是多模型AI分派工具，内置CRAFT框架作为提示结构选项。**这让用户在多个模型中一致地生成创意内容。选择CRAFT选项时，应用会展示其版本的专用字段，将它们组装成一个格式正确的提示。',
             'PromptQuorum中CRAFT框架的用途：',
           ],
           items: [
-            '1. 通过结构化输入填写背景、角色、受众、格式和语气，而不是手动记忆',
+            '1. 通过结构化输入填写应用自带的五个字段（Context, Role, Action, Format, Target）。如需按本页版本书写，请自行在字段中写明读者和语气',
             '2. 将同一个CRAFT提示并行应用于多个模型，比较GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Argon和本地模型对同一文案需求的响应。（对于更简单的单步提示，可考虑[单步框架](/zh/prompt-engineering/the-single-step-prompt-method)。）',
             '3. 为重复工作流保存并重复使用CRAFT模板，如"功能发布LinkedIn帖子""客户成功案例"或"销售外联邮件"',
           ],
@@ -1654,7 +1654,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
     dateModified: '2026-12-13',
     leadAnswerBlock: 'CRAFT 프레임워크는 맥락(Context), 역할(Role), 대상(Audience), 형식(Format), 어조(Tone)의 다섯 항목으로 작성하는 프롬프트 템플릿입니다. 독자와 말투가 중요한 마케팅·커뮤니케이션 글에 적합합니다.',
     title: 'CRAFT 프레임워크',
-    intro: 'CRAFT 프레임워크는 맥락(Context), 역할(Role), 대상(Audience), 형식(Format), 어조(Tone)에 집중하여 하나의 잘 구성된 지시문으로 특정하고 대상 인식이 높은 콘텐츠를 생산하도록 설계된 프롬프트 구조입니다. PromptQuorum에서 CRAFT 프레임워크는 모든 지원 모델에 선택하여 적용할 수 있는 기본 제공 옵션으로 제공됩니다.',
+    intro: 'CRAFT 프레임워크는 맥락(Context), 역할(Role), 대상(Audience), 형식(Format), 어조(Tone)에 집중하여 하나의 잘 구성된 지시문으로 특정하고 대상 인식이 높은 콘텐츠를 생산하도록 설계된 프롬프트 구조입니다. PromptQuorum에도 CRAFT 옵션이 있지만 다섯 필드는 Context, Role, Action, Format, Target이며, 이 페이지의 버전과 다릅니다.',
     publishDate: '2026-03-24',
     readTime: '9분 분량',
     educationalLevel: 'Intermediate',
@@ -1767,11 +1767,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       howPQImplements: {
         title: 'PromptQuorum에서 CRAFT 프레임워크를 구현하는 방법',
         content: [
-          '**PromptQuorum은 사용자가 많은 모델에 걸쳐 일관성 있게 창의적 콘텐츠를 생성할 수 있도록 CRAFT 프레임워크를 기본 제공 프롬프트 구조 중 하나로 포함하는 다중 모델 AI 디스패치 도구입니다.** PromptQuorum에서 CRAFT 옵션을 선택하면, 앱이 각 구성 요소에 대한 전용 필드를 표시하고 이를 하나의 잘 구성된 프롬프트로 조립합니다.',
+          '**PromptQuorum은 사용자가 많은 모델에 걸쳐 일관성 있게 창의적 콘텐츠를 생성할 수 있도록 CRAFT 프레임워크를 기본 제공 프롬프트 구조 중 하나로 포함하는 다중 모델 AI 디스패치 도구입니다.** PromptQuorum에서 CRAFT 옵션을 선택하면, 앱이 앱 버전의 전용 필드를 표시하고 이를 하나의 잘 구성된 프롬프트로 조립합니다.',
           'PromptQuorum 내에서 CRAFT 프레임워크를 사용하면:',
         ],
         items: [
-          '패턴을 수동으로 기억하는 대신 구조화된 입력을 통해 맥락, 역할, 대상, 형식, 어조 필드를 채울 수 있습니다.',
+          '앱 자체의 다섯 필드(Context, Role, Action, Format, Target)를 구조화된 입력으로 채울 수 있습니다. 이 페이지의 버전을 따르려면 독자와 어조를 해당 필드에 직접 적으세요.',
           '동일한 CRAFT 기반 프롬프트를 여러 모델에 병렬로 적용하여 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Argon 및 로컬 모델이 동일한 창의적 브리프에 어떻게 응답하는지 비교할 수 있습니다. (더 단순한 단일 단계 프롬프트의 경우 [단일 단계 프롬프트 방법](/ko/prompt-engineering/the-single-step-prompt-method)을 고려하세요.)',
           '"기능 출시 LinkedIn 게시물", "고객 성공 사례" 또는 "영업 아웃리치 이메일"과 같은 반복적인 워크플로우를 위해 CRAFT 템플릿을 저장하고 재사용할 수 있습니다.',
         ],
