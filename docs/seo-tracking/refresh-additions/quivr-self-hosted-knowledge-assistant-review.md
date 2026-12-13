@@ -1,0 +1,992 @@
+
+## 2026-12-13 (vs origin/main)
+- Developers and teams evaluating Quivr for search and alerts over incoming documents, and readers who still think of Quivr as a self-hosted "second brain" chat app
+- Quivr Review: The Former "Second Brain" Is Now a Search Engine
+- Quivr Review: V2 Is a Self-Hosted Search and Alerts Engine
+- Many descriptions of Quivr still show a chat interface for your own files, or the quivr-core Python RAG library. The current repository is neither: Quivr V2 replaced that code and is now a self-hosted engine for search and alerts over a stream of content.
+- Quivr V2 is an MIT-licensed, self-hosted engine for document search and alerts, not a chat app or RAG library. Setup, limits and where V1 went.
+- Quivr is an open-source (MIT) engine that makes incoming documents and images searchable and alerts your app when new content matches a rule. It is no longer a "second brain" chat app or the quivr-core Python library, and it is actively developed: the last commit is dated December 12, 2026.
+- Quivr V2 is a self-hosted, MIT-licensed engine: you send documents through an HTTP API or connect a source, search them by keyword or meaning, and get alerts when new content matches a rule. The last commit is from December 12, 2026. The older quivr-core library (V1) is kept at the v1-final tag.
+- Self-hosted engine with an HTTP API, started with Docker Compose
+- Keyword, semantic and hybrid search (hybrid is the default)
+- Alerts on new content, delivered to your app as signed webhooks
+- MIT license; latest release v2.29.1 (December 10, 2026)
+- Last commit: December 12, 2026
+- V1 (quivr-core, Apache 2.0) is preserved at the v1-final tag
+- Quivr is a self-hosted, MIT-licensed engine for search and alerts over incoming documents and images; its last commit is dated December 12, 2026.
+- Older write-ups describe Quivr as a browser "second brain" or a Python RAG library. Today it is a server you run yourself and connect your own application, feeds or AI agent to.
+- MIT license — the repository is [github.com/The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr), where old QuivrHQ links redirect
+- Actively developed: last commit December 12, 2026; latest release v2.29.1 on December 10, 2026
+- V2 is a new code base: version 2.0.0 was released on October 29, 2026
+- It returns matching passages and sends alerts; it is not a chat assistant that writes answers
+- Running it takes Docker and several services, not a single pip install
+- For a ready-to-use document chat app, look at AnythingLLM instead
+- If you want to upload files in a browser and chat with them, Quivr V2 is not built for that. PromptQuorum has not run Quivr V2; this review is based on its repository and documentation.
+- Yes. The GitHub repository is not archived, its last commit is dated December 12, 2026, and release v2.29.1 was published on December 10, 2026.
+- What changed is the product. The V1 code, last committed on June 19, 2025, was replaced on the main branch by Quivr V2. The maker, The Vibe Company, keeps V1 at the [v1-final tag](https://github.com/The-Vibe-Company/quivr/tree/v1-final) and describes Quivr as its open-source engine.
+- v2.29.1, December 10, 2026
+- MIT since September 28, 2026; V1 code is Apache 2.0
+- Kept at the v1-final tag, last commit June 19, 2025
+- quivr-core 0.0.26, published December 10, 2024 (V1)
+- Security fixes target only the newest 2.x release, and the security policy promises no response time. Plan to upgrade regularly.
+- Quivr is an open-source engine that turns a stream of documents and images into search and alerts. Your application sends content through an HTTP API, or a source plugin collects it, and Quivr indexes it so you can search it or be notified about it.
+- Sources: your own app through the API, RSS and Atom feeds, Microsoft 365 mail, X lists and object storage
+- Search: keyword, meaning or both, returning the matching passage with its document and version
+- Alerts: keyword rules run locally; rules described in plain language use a classifier service or local vectors
+- Agents: an MCP server lets AI agents search your collections and cite passages
+- History: corrected documents become new versions instead of overwriting the old text
+- Stack: a Go API and worker with PostgreSQL, S3-compatible storage, Temporal and Weaviate
+- The Vibe Company states that Quivr began in 2023 and took its founders into Y Combinator (W24). quivr.com now redirects to the company\'s Quivr page.
+- What Document Types, Models and Vector Stores Does Quivr Support?
+- Quivr reads plain text directly and uses plugins for PDF, NewsML-G2 and image metadata. Text is embedded with EmbeddingGemma 2 and indexed in Weaviate.
+- Text files are read directly; PDF text extraction covers selectable text only, with no OCR for scans
+- Images: JPEG, PNG and WebP metadata; searching images by meaning needs a GPU embedding endpoint
+- Audio: a transcription plugin exists but is not enabled by default and needs an OpenAI-compatible endpoint; no video search
+- Embeddings: EmbeddingGemma 2, which runs on CPU for text in the standard setup
+- Vector index: Weaviate; files live in S3-compatible storage and records in PostgreSQL
+- Reranking: HTTP and Jev reranker plugins are experimental and not enabled by default
+- Documented limits: 1 MiB per document sent in a request, 100 documents or 10 MiB per batch, 1 GiB per uploaded file, 256 KiB of indexed text per version and 50 results per search.
+- For a first try on your own computer you run Quivr from a checkout with Make and Docker. For a server, each release ships a Docker Compose bundle.
+- Use Linux x86-64 or an Apple Silicon Mac with Git, Make, Docker with Compose v2, the Go version in go.mod, Python 3.12, curl and jq. On a Mac, enable x86-64 emulation in Docker Desktop.
+- Run git clone https://github.com/The-Vibe-Company/quivr.git, then cd quivr and make dev. The first start downloads about 1 GB and runs on a CPU.
+- Load the local API address and key into your shell with eval "$(make -s env)".
+- Create a collection with POST /v0/corpora, then send a document with POST /v0/records and check its receipt until it is searchable.
+- Search with POST /v0/search in lexical, semantic or hybrid mode. Run make down to stop the stack and keep its data.
+- For a server, take the Compose bundle from a GitHub release: Linux amd64, Compose 2.24 or later, at least 16 GiB RAM and 4 CPU cores. Run python3 setup.py init, python3 setup.py prepare and docker compose up -d.
+- You need Docker. Quivr V2 is an API, a worker and several storage and index services, started together with Docker Compose. A laptop is enough for a trial; the documentation describes the single-machine bundle as a setup for evaluation, without high availability.
+- The documentation describes an offline setup: prepare the model and pull the images first, then set QUIVR_OFFLINE=1. Meaning alerts that use an external classifier need that service and will not work offline.
+- Quivr V2 fits teams that receive a steady flow of content and want to search it and be alerted to it from their own software. It is not an end-user app.
+- You collect news, mail, posts or files continuously and want one searchable index
+- You want keyword or meaning alerts sent to your own system as webhooks
+- You want an AI agent to search your documents through MCP and cite passages
+- You can operate a multi-service Docker deployment
+- You want a ready-made chat with your documents in the browser
+- You need OCR for scanned PDFs or search inside video
+- You need user accounts, quotas or billing built in: your application has to provide them
+- You want to keep a quivr-core integration unchanged: that is V1, not the current code
+- The tools below solve a related problem with a different shape. AnythingLLM, Khoj and PrivateGPT are aimed at chatting with documents. Khoj\'s last commit is more than three months old.
+- [Quivr](https://github.com/The-Vibe-Company/quivr)
+- Search and alerts engine, API
+- Search and alerts over incoming content
+- Chat app, desktop and Docker
+- Ready-to-use document chat
+- Personal "second brain" with automations
+- Document Q&A with local models
+- Most mistakes come from reading about one Quivr and installing another.
+- Mistake 1: Expecting a "second brain" chat app
+- The browser app with brains and chat that many articles describe is not what the main branch contains. Quivr V2 ships an API, a command line and an optional monitoring web demo.
+- Mistake 2: Following quivr-core tutorials against the current repository
+- pip install quivr-core still installs the V1 library from PyPI (version 0.0.26, Python 3.11 or later). Tutorials written for it do not apply to V2; use the v1-final tag for the matching source.
+- Mistake 3: Expecting alerts or search to cover everything
+- New alerts only judge documents that arrive after they are switched on, keyword alerts match whole words without stemming, and scanned PDFs need OCR before you upload them.
+- Yes. The last commit is dated December 12, 2026 and release v2.29.1 was published on December 10, 2026. The maintained product is Quivr V2, not the older quivr-core library.
+- Is Quivr a self-hosted "second brain" chat app?
+- Not any more. Quivr V2 is a self-hosted engine for search and alerts, used through an HTTP API. It returns passages from your documents rather than chatting with you. The web demo has an optional research agent that is off unless you configure a model endpoint.
+- MIT for the current code. The V1 code at the v1-final tag is Apache 2.0.
+- Does Quivr need a local LLM or Ollama?
+- Search does not need an LLM. It uses the EmbeddingGemma 2 embedding model, which runs locally for text. The V2 documentation does not describe an Ollama integration.
+- Plain text directly, and PDF with selectable text, NewsML-G2 and JPEG, PNG or WebP image metadata through plugins. Scanned PDFs need OCR first.
+- What vector database does Quivr use?
+- Weaviate, alongside PostgreSQL for records and S3-compatible storage for files. The PGVector and FAISS support often quoted belongs to V1.
+- AnythingLLM and Khoj are apps you open and chat with. Quivr is infrastructure: it collects content, indexes it and notifies your software when something matches.
+- Can I still use quivr-core?
+- Yes. The package is still on PyPI as version 0.0.26 and the V1 source is at the v1-final tag. New development happens in V2, and the security policy covers only the newest 2.x release.
+- Is Quivr V2 ready for production?
+- The two official sources differ. The documentation calls the HTTP API stable across 2.x releases, while the maker\'s Quivr page says V2 is at the evaluation stage. Test it on your own content and load before relying on it.
+- Does Quivr send my documents anywhere?
+- In the default local setup document text stays in your installation. Plugins you configure can send it out, for example meaning alerts judged by TypeSafe Jev or a remote embedding endpoint.
+- Is Quivr suitable for a small company?
+- Only with technical staff. Quivr has no user accounts and needs someone to run Docker services, backups and upgrades. For a ready-made document chat, AnythingLLM is the simpler starting point.
+- https://github.com/The-Vibe-Company/quivr
+- The-Vibe-Company/quivr on GitHub
+- The repository, README, changelog and MIT license.
+- https://docs.quivr.thevibecompany.co
+- Installation, search, alerts and plugins.
+- https://docs.quivr.thevibecompany.co/reference/known-limits
+- Supported formats, size limits and platforms.
+- https://github.com/The-Vibe-Company/quivr/tree/v1-final
+- The preserved V1 code base.
+- The V1 Python package and its release history.
+- https://www.thevibecompany.co/en/portfolio/quivr
+- Quivr page by The Vibe Company
+- Maker\'s description, history and production status.
+- [AnythingLLM vs. PrivateGPT vs. Open WebUI for RAG](/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — deployable self-hosted document chat platforms compared.
+- [Chat With 1,000 PDFs Locally](/power-local-llm/chat-with-1000-pdfs-locally) — a document chat setup with a working interface.
+- [Local AI Software Directory](/directory) — the catalog of local AI tools.
+- Entwickler und Teams, die Quivr für Suche und Benachrichtigungen über eingehende Dokumente prüfen, sowie Leser, die Quivr noch für eine selbst gehostete „Second Brain“-Chat-App halten
+- Quivr-Rezension: Aus dem „Second Brain“ wurde eine Suchmaschine
+- Quivr-Rezension: V2 ist eine Engine für Suche und Alerts
+- Viele Beschreibungen zeigen Quivr noch als Chat-Oberfläche für eigene Dateien oder als RAG-Bibliothek quivr-core. Das aktuelle Repository ist keines von beidem: Quivr V2 hat diesen Code ersetzt und ist heute eine selbst gehostete Engine für Suche und Alerts über einen Strom von Inhalten.
+- Quivr V2 ist eine selbst gehostete Engine unter MIT-Lizenz für Dokumentsuche und Alerts, keine Chat-App mehr. Installation, Grenzen und Verbleib von V1.
+- Quivr ist eine quelloffene Engine (MIT), die eingehende Dokumente und Bilder durchsuchbar macht und Ihre Anwendung benachrichtigt, wenn neuer Inhalt zu einer Regel passt. Quivr ist weder mehr eine „Second Brain“-Chat-App noch die Python-Bibliothek quivr-core und wird aktiv entwickelt: Der letzte Com
+- Quivr V2 ist eine selbst gehostete Engine unter MIT-Lizenz: Sie senden Dokumente über eine HTTP-API oder binden eine Quelle an, suchen nach Stichwort oder Bedeutung und erhalten Alerts, wenn neuer Inhalt zu einer Regel passt. Der letzte Commit ist vom 12. Dezember 2026. Die ältere Bibliothek quivr-c
+- Selbst gehostete Engine mit HTTP-API, gestartet mit Docker Compose
+- Stichwort-, semantische und hybride Suche (hybrid ist Standard)
+- Alerts zu neuen Inhalten als signierte Webhooks an Ihre Anwendung
+- MIT-Lizenz; neuestes Release v2.29.1 (10. Dezember 2026)
+- Letzter Commit: 12. Dezember 2026
+- V1 (quivr-core, Apache 2.0) bleibt unter dem Tag v1-final erhalten
+- Wie installiert und hostet man Quivr selbst?
+- Quivr ist eine selbst gehostete Engine unter MIT-Lizenz für Suche und Alerts über eingehende Dokumente und Bilder; der letzte Commit ist vom 12. Dezember 2026.
+- Ältere Beiträge beschreiben Quivr als „zweites Gehirn“ im Browser oder als Python-Bibliothek für RAG. Heute ist es ein Server, den Sie selbst betreiben und an den Sie eigene Anwendung, Feeds oder KI-Agenten anbinden.
+- MIT-Lizenz — das Repository ist [github.com/The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr), alte QuivrHQ-Links leiten dorthin weiter
+- Aktiv entwickelt: letzter Commit 12. Dezember 2026; neuestes Release v2.29.1 vom 10. Dezember 2026
+- V2 ist eine neue Codebasis: Version 2.0.0 erschien am 29. Oktober 2026
+- Quivr liefert passende Textstellen und Alerts; es ist kein Chat-Assistent, der Antworten formuliert
+- Der Betrieb braucht Docker und mehrere Dienste, kein einzelnes pip install
+- Für eine fertige Dokumenten-Chat-App ist AnythingLLM die passendere Wahl
+- Wenn Sie Dateien im Browser hochladen und mit ihnen chatten möchten: Dafür ist Quivr V2 nicht gebaut. PromptQuorum hat Quivr V2 nicht selbst betrieben; diese Rezension stützt sich auf Repository und Dokumentation.
+- Ja. Das GitHub-Repository ist nicht archiviert, der letzte Commit stammt vom 12. Dezember 2026, und Release v2.29.1 erschien am 10. Dezember 2026.
+- Geändert hat sich das Produkt. Der V1-Code mit letztem Commit am 19. Juni 2025 wurde im Hauptzweig durch Quivr V2 ersetzt. Der Hersteller The Vibe Company bewahrt V1 unter dem [Tag v1-final](https://github.com/The-Vibe-Company/quivr/tree/v1-final) auf und bezeichnet Quivr als seine Open-Source-Engin
+- v2.29.1, 10. Dezember 2026
+- Erstes stabiles V2-Release
+- MIT seit 28. September 2026; V1-Code unter Apache 2.0
+- Unter dem Tag v1-final, letzter Commit 19. Juni 2025
+- quivr-core 0.0.26, veröffentlicht am 10. Dezember 2024 (V1)
+- Sicherheitskorrekturen gibt es nur für das neueste 2.x-Release, und die Sicherheitsrichtlinie sagt keine Reaktionszeit zu. Planen Sie regelmäßige Updates ein.
+- Quivr ist eine quelloffene Engine, die aus einem Strom von Dokumenten und Bildern Suche und Alerts macht. Ihre Anwendung sendet Inhalte über eine HTTP-API, oder ein Quellen-Plugin sammelt sie ein, und Quivr indexiert sie zum Suchen und Benachrichtigen.
+- Quellen: eigene Anwendung über die API, RSS- und Atom-Feeds, Microsoft-365-Mail, X-Listen und Objektspeicher
+- Suche: Stichwort, Bedeutung oder beides; Treffer mit Textstelle, Dokument und Version
+- Alerts: Stichwortregeln laufen lokal; in Alltagssprache beschriebene Regeln nutzen einen Klassifikationsdienst oder lokale Vektoren
+- Agenten: Über einen MCP-Server können KI-Agenten Ihre Sammlungen durchsuchen und Stellen zitieren
+- Historie: Korrigierte Dokumente werden zu neuen Versionen, der alte Text wird nicht überschrieben
+- Stack: API und Worker in Go mit PostgreSQL, S3-kompatiblem Speicher, Temporal und Weaviate
+- Laut The Vibe Company entstand Quivr 2023 und brachte die Gründer in den Y Combinator (W24). quivr.com leitet heute auf die Quivr-Seite des Unternehmens weiter.
+- Welche Dokumenttypen, Modelle und Vektorspeicher unterstützt Quivr?
+- Quivr liest Klartext direkt und nutzt Plugins für PDF, NewsML-G2 und Bildmetadaten. Texte werden mit EmbeddingGemma 2 eingebettet und in Weaviate indexiert.
+- Textdateien werden direkt gelesen; PDF-Extraktion erfasst nur markierbaren Text, ohne OCR für Scans
+- Bilder: Metadaten aus JPEG, PNG und WebP; Bildsuche nach Bedeutung braucht einen GPU-Embedding-Endpunkt
+- Audio: Ein Transkriptions-Plugin ist vorhanden, aber nicht standardmäßig aktiv und braucht einen OpenAI-kompatiblen Endpunkt; keine Videosuche
+- Embeddings: EmbeddingGemma 2, im Standardaufbau für Text auf der CPU
+- Vektorindex: Weaviate; Dateien liegen in S3-kompatiblem Speicher, Datensätze in PostgreSQL
+- Reranking: HTTP- und Jev-Reranker-Plugins sind experimentell und nicht standardmäßig aktiv
+- Dokumentierte Grenzen: 1 MiB je Dokument in einer Anfrage, 100 Dokumente oder 10 MiB je Stapel, 1 GiB je hochgeladener Datei, 256 KiB indexierter Text je Version und 50 Treffer je Suche.
+- Wie installiert und hostet man Quivr selbst?
+- Für einen ersten Test auf dem eigenen Rechner starten Sie Quivr aus einem Checkout mit Make und Docker. Für einen Server liefert jedes Release ein Docker-Compose-Paket.
+- Sie brauchen Linux x86-64 oder einen Mac mit Apple Silicon sowie Git, Make, Docker mit Compose v2, die Go-Version aus go.mod, Python 3.12, curl und jq. Auf dem Mac aktivieren Sie in Docker Desktop die x86-64-Emulation.
+- Führen Sie git clone https://github.com/The-Vibe-Company/quivr.git aus, dann cd quivr und make dev. Der erste Start lädt etwa 1 GB und läuft auf der CPU.
+- Laden Sie lokale API-Adresse und Schlüssel mit eval "$(make -s env)" in Ihre Shell.
+- Legen Sie mit POST /v0/corpora eine Sammlung an, senden Sie mit POST /v0/records ein Dokument und prüfen Sie die Quittung, bis es durchsuchbar ist.
+- Suchen Sie mit POST /v0/search im Modus lexical, semantic oder hybrid. make down stoppt den Stack und behält die Daten.
+- Für einen Server nehmen Sie das Compose-Paket eines GitHub-Releases: Linux amd64, Compose 2.24 oder neuer, mindestens 16 GiB RAM und 4 CPU-Kerne. Dann python3 setup.py init, python3 setup.py prepare und docker compose up -d.
+- Sie brauchen Docker. Quivr V2 besteht aus API, Worker und mehreren Speicher- und Indexdiensten, die gemeinsam mit Docker Compose starten. Für einen Test genügt ein Laptop; die Dokumentation beschreibt das Einzelrechner-Paket als Aufbau zur Evaluierung ohne Hochverfügbarkeit.
+- Kann Quivr offline laufen?
+- Die Dokumentation beschreibt einen Offline-Aufbau: erst Modell vorbereiten und Images laden, dann QUIVR_OFFLINE=1 setzen. Bedeutungs-Alerts mit externem Klassifikator brauchen diesen Dienst und funktionieren offline nicht.
+- Quivr V2 passt zu Teams mit einem stetigen Zustrom an Inhalten, die aus eigener Software darin suchen und benachrichtigt werden wollen. Eine Endnutzer-App ist es nicht.
+- Sie laufend Nachrichten, Mails, Posts oder Dateien sammeln und einen durchsuchbaren Index brauchen
+- Sie Stichwort- oder Bedeutungs-Alerts als Webhooks an Ihr eigenes System wollen
+- ein KI-Agent Ihre Dokumente über MCP durchsuchen und Stellen zitieren soll
+- Sie einen Docker-Betrieb mit mehreren Diensten leisten können
+- Sie einen fertigen Dokumenten-Chat im Browser wollen
+- Sie OCR für gescannte PDFs oder Suche in Videos brauchen
+- Sie Nutzerkonten, Kontingente oder Abrechnung benötigen: Das muss Ihre Anwendung liefern
+- Sie eine quivr-core-Integration unverändert weiterführen wollen: Das ist V1, nicht der aktuelle Code
+- Die folgenden Tools lösen ein verwandtes Problem in anderer Form. AnythingLLM, Khoj und PrivateGPT zielen auf den Chat mit Dokumenten. Der letzte Commit von Khoj ist mehr als drei Monate alt.
+- [Quivr](https://github.com/The-Vibe-Company/quivr)
+- Such- und Alert-Engine mit API
+- Suche und Alerts über eingehende Inhalte
+- Chat-App, Desktop und Docker
+- Persönliches „Second Brain“ mit Automatisierung
+- Fragen an Dokumente mit lokalen Modellen
+- Die meisten Fehler entstehen, wenn man über ein Quivr liest und ein anderes installiert.
+- Fehler 1: Eine „Second Brain“-Chat-App erwarten
+- Die Browser-App mit Brains und Chat, die viele Artikel beschreiben, steckt nicht im Hauptzweig. Quivr V2 liefert API, Kommandozeile und eine optionale Monitoring-Web-Demo.
+- Fehler 2: quivr-core-Anleitungen auf das aktuelle Repository anwenden
+- pip install quivr-core installiert weiterhin die V1-Bibliothek von PyPI (Version 0.0.26, Python ab 3.11). Anleitungen dafür gelten nicht für V2; der passende Quellcode liegt unter dem Tag v1-final.
+- Fehler 3: Erwarten, dass Alerts oder Suche alles abdecken
+- Neue Alerts bewerten nur Dokumente, die nach dem Einschalten eintreffen, Stichwort-Alerts treffen ganze Wörter ohne Stammformbildung, und gescannte PDFs brauchen vor dem Hochladen OCR.
+- Ja. Der letzte Commit ist vom 12. Dezember 2026, und Release v2.29.1 erschien am 10. Dezember 2026. Gepflegt wird Quivr V2, nicht die ältere Bibliothek quivr-core.
+- Ist Quivr eine selbst gehostete „Second Brain“-Chat-App?
+- Nicht mehr. Quivr V2 ist eine selbst gehostete Engine für Suche und Alerts mit HTTP-API. Sie liefert Textstellen aus Ihren Dokumenten, statt mit Ihnen zu chatten. Die Web-Demo hat einen optionalen Recherche-Agenten, der ohne konfigurierten Modell-Endpunkt ausgeschaltet bleibt.
+- Der aktuelle Code steht unter MIT. Der V1-Code unter dem Tag v1-final steht unter Apache 2.0.
+- Braucht Quivr ein lokales LLM oder Ollama?
+- Die Suche braucht kein LLM. Sie nutzt das Embedding-Modell EmbeddingGemma 2, das für Text lokal läuft. Die V2-Dokumentation beschreibt keine Ollama-Anbindung.
+- Klartext direkt sowie PDF mit markierbarem Text, NewsML-G2 und Metadaten aus JPEG, PNG oder WebP über Plugins. Gescannte PDFs brauchen zuerst OCR.
+- Welche Vektordatenbank nutzt Quivr?
+- Weaviate, dazu PostgreSQL für Datensätze und S3-kompatiblen Speicher für Dateien. Die oft genannte Unterstützung für PGVector und FAISS gehört zu V1.
+- AnythingLLM und Khoj sind Apps, die Sie öffnen und mit denen Sie chatten. Quivr ist Infrastruktur: Es sammelt Inhalte, indexiert sie und benachrichtigt Ihre Software bei Treffern.
+- Kann ich quivr-core noch verwenden?
+- Ja. Das Paket liegt weiterhin als Version 0.0.26 auf PyPI, der V1-Quellcode unter dem Tag v1-final. Neue Entwicklung findet in V2 statt, und die Sicherheitsrichtlinie deckt nur das neueste 2.x-Release ab.
+- Ist Quivr V2 produktionsreif?
+- Die beiden offiziellen Quellen weichen ab. Die Dokumentation nennt die HTTP-API über alle 2.x-Releases stabil, die Quivr-Seite des Herstellers führt V2 im Evaluierungsstadium. Testen Sie mit eigenen Inhalten und eigener Last, bevor Sie sich darauf verlassen.
+- Ja, sobald Sie personenbezogene Daten verarbeiten. Im lokalen Standardaufbau bleibt der Dokumenttext in Ihrer Installation; konfigurierte Plugins können ihn jedoch nach außen senden, etwa an TypeSafe Jev oder einen entfernten Embedding-Endpunkt. Dies ist keine Rechtsberatung; lassen Sie Ihren Anwend
+- Nur mit technischem Personal. Quivr hat keine Nutzerkonten und braucht jemanden für Docker-Dienste, Backups und Updates. Für einen fertigen Dokumenten-Chat ist AnythingLLM der einfachere Einstieg.
+- https://github.com/The-Vibe-Company/quivr
+- The-Vibe-Company/quivr auf GitHub
+- Repository, README, Changelog und MIT-Lizenz.
+- https://docs.quivr.thevibecompany.co
+- Installation, Suche, Alerts und Plugins.
+- https://docs.quivr.thevibecompany.co/reference/known-limits
+- Bekannte Grenzen von Quivr
+- Unterstützte Formate, Größenlimits und Plattformen.
+- https://github.com/The-Vibe-Company/quivr/tree/v1-final
+- Die erhaltene V1-Codebasis.
+- Das V1-Python-Paket und seine Release-Historie.
+- https://www.thevibecompany.co/en/portfolio/quivr
+- Quivr-Seite von The Vibe Company
+- Beschreibung, Geschichte und Produktionsstatus laut Hersteller.
+- [AnythingLLM vs. PrivateGPT vs. Open WebUI für RAG](/de/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — bereitstellbare, selbst gehostete Plattformen für Dokumenten-Chat im Vergleich.
+- [Mit 1.000 PDFs lokal chatten](/de/power-local-llm/chat-with-1000-pdfs-locally) — ein Dokumenten-Chat mit funktionierender Oberfläche.
+- [Verzeichnis für lokale KI-Software](/de/directory) — der Katalog lokaler KI-Tools.
+- Développeurs et équipes évaluant Quivr pour la recherche et les alertes sur des documents entrants, et lecteurs qui voient encore Quivr comme une appli de chat « second cerveau » auto-hébergée
+- Avis Quivr : l\'ancien « second cerveau » est devenu un moteur
+- Avis Quivr : la V2 est un moteur de recherche et d\'alertes
+- Beaucoup de descriptions montrent encore Quivr comme une interface de chat pour vos fichiers, ou comme la bibliothèque RAG quivr-core. Le dépôt actuel n\'est ni l\'un ni l\'autre : Quivr V2 a remplacé ce code et constitue désormais un moteur auto-hébergé de recherche et d\'alertes sur un flux de con
+- Quivr V2 est un moteur auto-hébergé sous licence MIT pour la recherche de documents et les alertes, plus une appli de chat. Installation, limites et V1.
+- Quivr est un moteur open source (MIT) qui rend consultables les documents et images entrants et alerte votre application quand un nouveau contenu correspond à une règle. Ce n\'est plus une appli de chat « second cerveau » ni la bibliothèque Python quivr-core, et le projet est activement développé : 
+- Qu\'est-ce que Quivr aujourd\'hui ?
+- Quivr V2 est un moteur auto-hébergé sous licence MIT : vous envoyez des documents via une API HTTP ou connectez une source, vous cherchez par mot-clé ou par le sens, et vous recevez des alertes quand un nouveau contenu correspond à une règle. Le dernier commit date du 12 décembre 2026. L\'ancienne b
+- Moteur auto-hébergé avec API HTTP, lancé avec Docker Compose
+- Recherche par mots-clés, sémantique et hybride (hybride par défaut)
+- Alertes sur les nouveaux contenus, envoyées à votre application par webhooks signés
+- Licence MIT ; dernière version v2.29.1 (10 décembre 2026)
+- Dernier commit : 12 décembre 2026
+- La V1 (quivr-core, Apache 2.0) reste disponible sous le tag v1-final
+- Comment installer et auto-héberger Quivr ?
+- Quivr est un moteur auto-hébergé sous licence MIT pour la recherche et les alertes sur les documents et images entrants ; son dernier commit date du 12 décembre 2026.
+- D\'anciens articles décrivent Quivr comme un « second cerveau » dans le navigateur ou comme une bibliothèque Python RAG. C\'est aujourd\'hui un serveur que vous exploitez vous-même et auquel vous reliez votre application, vos flux ou un agent IA.
+- Licence MIT — le dépôt est [github.com/The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr), vers lequel les anciens liens QuivrHQ redirigent
+- Développement actif : dernier commit le 12 décembre 2026 ; dernière version v2.29.1 le 10 décembre 2026
+- La V2 est une nouvelle base de code : la version 2.0.0 est sortie le 29 octobre 2026
+- Quivr renvoie des passages et envoie des alertes ; ce n\'est pas un assistant qui rédige des réponses
+- Son exploitation demande Docker et plusieurs services, pas un simple pip install
+- Pour une appli de chat documentaire prête à l\'emploi, regardez plutôt AnythingLLM
+- Si vous voulez téléverser des fichiers dans un navigateur et discuter avec eux, Quivr V2 n\'est pas conçu pour cela. PromptQuorum n\'a pas exécuté Quivr V2 ; cet avis repose sur son dépôt et sa documentation.
+- Oui. Le dépôt GitHub n\'est pas archivé, son dernier commit date du 12 décembre 2026 et la version v2.29.1 est sortie le 10 décembre 2026.
+- C\'est le produit qui a changé. Le code V1, dont le dernier commit remonte au 19 juin 2025, a été remplacé sur la branche principale par Quivr V2. L\'éditeur, The Vibe Company, conserve la V1 sous le [tag v1-final](https://github.com/The-Vibe-Company/quivr/tree/v1-final) et présente Quivr comme son 
+- v2.29.1, 10 décembre 2026
+- Première version V2 stable
+- MIT depuis le 28 septembre 2026 ; code V1 sous Apache 2.0
+- Conservé sous le tag v1-final, dernier commit le 19 juin 2025
+- quivr-core 0.0.26, publié le 10 décembre 2024 (V1)
+- Les correctifs de sécurité ne visent que la dernière version 2.x, et la politique de sécurité ne garantit aucun délai de réponse. Prévoyez des mises à jour régulières.
+- Quivr est un moteur open source qui transforme un flux de documents et d\'images en recherche et en alertes. Votre application envoie des contenus via une API HTTP, ou un plugin source les collecte, puis Quivr les indexe pour les retrouver ou vous prévenir.
+- Sources : votre application via l\'API, flux RSS et Atom, messagerie Microsoft 365, listes X et stockage objet
+- Recherche : mots-clés, sens ou les deux, avec le passage trouvé, son document et sa version
+- Alertes : les règles par mots-clés tournent en local ; les règles décrites en langage courant utilisent un service de classification ou des vecteurs locaux
+- Agents : un serveur MCP permet à des agents IA de chercher dans vos collections et de citer des passages
+- Historique : un document corrigé devient une nouvelle version au lieu d\'écraser l\'ancien texte
+- Pile : API et worker en Go avec PostgreSQL, stockage compatible S3, Temporal et Weaviate
+- Selon The Vibe Company, Quivr est né en 2023 et a fait entrer ses fondateurs chez Y Combinator (W24). quivr.com redirige désormais vers la page Quivr de l\'entreprise.
+- Quels documents, modèles et bases vectorielles Quivr prend-il en charge ?
+- Quivr lit directement le texte brut et passe par des plugins pour le PDF, le NewsML-G2 et les métadonnées d\'images. Le texte est vectorisé avec EmbeddingGemma 2 et indexé dans Weaviate.
+- Les fichiers texte sont lus directement ; l\'extraction PDF ne couvre que le texte sélectionnable, sans OCR pour les scans
+- Images : métadonnées JPEG, PNG et WebP ; la recherche d\'images par le sens exige un point d\'accès d\'embedding sur GPU
+- Audio : un plugin de transcription existe, désactivé par défaut, et demande un point d\'accès compatible OpenAI ; pas de recherche vidéo
+- Embeddings : EmbeddingGemma 2, qui tourne sur CPU pour le texte dans l\'installation standard
+- Index vectoriel : Weaviate ; fichiers dans un stockage compatible S3, enregistrements dans PostgreSQL
+- Reranking : les plugins de reranking HTTP et Jev sont expérimentaux et désactivés par défaut
+- Limites documentées : 1 MiB par document envoyé dans une requête, 100 documents ou 10 MiB par lot, 1 GiB par fichier téléversé, 256 KiB de texte indexé par version et 50 résultats par recherche.
+- Comment installer et auto-héberger Quivr ?
+- Pour un premier essai sur votre machine, lancez Quivr depuis un clone du dépôt avec Make et Docker. Pour un serveur, chaque version fournit un paquet Docker Compose.
+- Il faut Linux x86-64 ou un Mac Apple Silicon avec Git, Make, Docker avec Compose v2, la version de Go indiquée dans go.mod, Python 3.12, curl et jq. Sur Mac, activez l\'émulation x86-64 dans Docker Desktop.
+- Exécutez git clone https://github.com/The-Vibe-Company/quivr.git, puis cd quivr et make dev. Le premier démarrage télécharge environ 1 Go et fonctionne sur CPU.
+- Chargez l\'adresse et la clé de l\'API locale dans votre terminal avec eval "$(make -s env)".
+- Créez une collection avec POST /v0/corpora, envoyez un document avec POST /v0/records et vérifiez son reçu jusqu\'à ce qu\'il soit consultable.
+- Cherchez avec POST /v0/search en mode lexical, semantic ou hybrid. make down arrête la pile et conserve les données.
+- Pour un serveur, prenez le paquet Compose d\'une version GitHub : Linux amd64, Compose 2.24 ou plus récent, au moins 16 GiB de RAM et 4 cœurs. Lancez python3 setup.py init, python3 setup.py prepare puis docker compose up -d.
+- Il faut Docker. Quivr V2 comprend une API, un worker et plusieurs services de stockage et d\'index, démarrés ensemble avec Docker Compose. Un ordinateur portable suffit pour un essai ; la documentation présente le paquet mono-machine comme une installation d\'évaluation, sans haute disponibilité.
+- Quivr peut-il fonctionner hors ligne ?
+- La documentation décrit une installation hors ligne : préparez le modèle et téléchargez les images, puis définissez QUIVR_OFFLINE=1. Les alertes par le sens reposant sur un classificateur externe ont besoin de ce service et ne fonctionneront pas hors ligne.
+- Quivr V2 convient aux équipes qui reçoivent un flux continu de contenus et veulent y chercher et être alertées depuis leurs propres logiciels. Ce n\'est pas une application pour utilisateur final.
+- Vous collectez en continu actualités, e-mails, publications ou fichiers et voulez un index consultable
+- Vous voulez des alertes par mots-clés ou par le sens envoyées à votre système par webhooks
+- Vous voulez qu\'un agent IA cherche dans vos documents via MCP et cite des passages
+- Vous savez exploiter un déploiement Docker à plusieurs services
+- Vous voulez un chat documentaire prêt à l\'emploi dans le navigateur
+- Vous avez besoin d\'OCR pour des PDF scannés ou de recherche dans des vidéos
+- Vous exigez des comptes, des quotas ou une facturation : c\'est à votre application de les fournir
+- Vous voulez garder telle quelle une intégration quivr-core : c\'est la V1, pas le code actuel
+- Les outils ci-dessous répondent à un besoin voisin sous une autre forme. AnythingLLM, Khoj et PrivateGPT visent le chat avec des documents. Le dernier commit de Khoj a plus de trois mois.
+- [Quivr](https://github.com/The-Vibe-Company/quivr)
+- Moteur de recherche et d\'alertes, API
+- Recherche et alertes sur des contenus entrants
+- Appli de chat, bureau et Docker
+- Chat documentaire prêt à l\'emploi
+- Appli de chat avec agents
+- « Second cerveau » personnel avec automatisations
+- Questions sur documents avec modèles locaux
+- La plupart des erreurs viennent de la lecture d\'un Quivr et de l\'installation d\'un autre.
+- Erreur 1 : attendre une appli de chat « second cerveau »
+- L\'application web avec « brains » et chat décrite par de nombreux articles n\'est pas dans la branche principale. Quivr V2 livre une API, une ligne de commande et une démo web de suivi facultative.
+- Erreur 2 : suivre des tutoriels quivr-core sur le dépôt actuel
+- pip install quivr-core installe toujours la bibliothèque V1 depuis PyPI (version 0.0.26, Python 3.11 ou plus). Ces tutoriels ne valent pas pour la V2 ; le code correspondant est sous le tag v1-final.
+- Erreur 3 : croire que les alertes ou la recherche couvrent tout
+- Une nouvelle alerte ne juge que les documents arrivés après son activation, les alertes par mots-clés portent sur des mots entiers sans racinisation, et les PDF scannés exigent un OCR avant l\'envoi.
+- Oui. Le dernier commit date du 12 décembre 2026 et la version v2.29.1 est sortie le 10 décembre 2026. C\'est Quivr V2 qui est maintenu, pas l\'ancienne bibliothèque quivr-core.
+- Quivr est-il une appli de chat « second cerveau » auto-hébergée ?
+- Plus maintenant. Quivr V2 est un moteur auto-hébergé de recherche et d\'alertes, utilisé via une API HTTP. Il renvoie des passages de vos documents au lieu de discuter avec vous. La démo web propose un agent de recherche facultatif, désactivé tant qu\'aucun point d\'accès de modèle n\'est configuré.
+- MIT pour le code actuel. Le code V1 sous le tag v1-final est sous Apache 2.0.
+- Quivr a-t-il besoin d\'un LLM local ou d\'Ollama ?
+- La recherche ne demande aucun LLM. Elle utilise le modèle d\'embedding EmbeddingGemma 2, qui tourne en local pour le texte. La documentation V2 ne décrit pas d\'intégration Ollama.
+- Quels types de fichiers Quivr accepte-t-il ?
+- Le texte brut directement, ainsi que les PDF à texte sélectionnable, le NewsML-G2 et les métadonnées d\'images JPEG, PNG ou WebP via des plugins. Les PDF scannés exigent d\'abord un OCR.
+- Quelle base vectorielle Quivr utilise-t-il ?
+- Weaviate, avec PostgreSQL pour les enregistrements et un stockage compatible S3 pour les fichiers. La prise en charge de PGVector et FAISS souvent citée concerne la V1.
+- AnythingLLM et Khoj sont des applications qu\'on ouvre pour discuter. Quivr est une brique d\'infrastructure : il collecte des contenus, les indexe et prévient votre logiciel en cas de correspondance.
+- Peut-on encore utiliser quivr-core ?
+- Oui. Le paquet reste sur PyPI en version 0.0.26 et le code V1 est sous le tag v1-final. Les nouveautés arrivent dans la V2, et la politique de sécurité ne couvre que la dernière version 2.x.
+- Quivr V2 est-il prêt pour la production ?
+- Les deux sources officielles divergent. La documentation dit l\'API HTTP stable sur toutes les versions 2.x, tandis que la page Quivr de l\'éditeur indique que la V2 est au stade de l\'évaluation. Testez avec vos contenus et votre charge avant d\'en dépendre.
+- Quivr envoie-t-il mes documents ailleurs ?
+- Dans l\'installation locale par défaut, le texte reste chez vous. Des plugins configurés peuvent l\'envoyer à l\'extérieur, par exemple les alertes jugées par TypeSafe Jev ou un point d\'accès d\'embedding distant.
+- Quivr convient-il à une petite entreprise ?
+- Seulement avec des compétences techniques. Quivr n\'a pas de comptes utilisateurs et demande de gérer des services Docker, des sauvegardes et des mises à jour. Pour un chat documentaire prêt à l\'emploi, AnythingLLM est plus simple.
+- https://github.com/The-Vibe-Company/quivr
+- The-Vibe-Company/quivr sur GitHub
+- Dépôt, README, journal des versions et licence MIT.
+- https://docs.quivr.thevibecompany.co
+- Installation, recherche, alertes et plugins.
+- https://docs.quivr.thevibecompany.co/reference/known-limits
+- Formats pris en charge, tailles maximales et plateformes.
+- https://github.com/The-Vibe-Company/quivr/tree/v1-final
+- La base de code V1 conservée.
+- Le paquet Python V1 et son historique.
+- https://www.thevibecompany.co/en/portfolio/quivr
+- Page Quivr de The Vibe Company
+- Description, histoire et statut de production selon l\'éditeur.
+- [AnythingLLM vs. PrivateGPT vs. Open WebUI pour le RAG](/fr/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — plateformes de chat documentaire auto-hébergées comparées.
+- [Discuter en local avec 1 000 PDF](/fr/power-local-llm/chat-with-1000-pdfs-locally) — un chat documentaire avec une interface fonctionnelle.
+- [Annuaire des logiciels d\'IA locale](/fr/directory) — le catalogue des outils d\'IA locale.
+- 受信文書の検索とアラートにQuivrを検討する開発者とチーム、そしてQuivrを今も自前ホストの「セカンドブレイン」チャットアプリだと考えている読者
+- Quivrレビュー：「セカンドブレイン」は検索エンジンに
+- Quivrレビュー：V2は検索とアラートのエンジン
+- 今も多くの紹介記事が、Quivrを自分のファイル向けのチャット画面や、RAGライブラリquivr-coreとして説明しています。現在のリポジトリはそのどちらでもありません。Quivr V2がそのコードを置き換え、コンテンツの流れに対する検索とアラートの自前ホスト型エンジンになりました。
+- Quivr V2はMITライセンスの自前ホスト型エンジンで、文書の検索とアラートを担います。チャットアプリではありません。導入方法、制限、V1の行方を解説します。
+- Quivrは、届いた文書や画像を検索できるようにし、新しい内容がルールに合うとアプリに通知するオープンソース（MIT）のエンジンです。「セカンドブレイン」チャットアプリでもPythonライブラリquivr-coreでもなくなりました。開発は活発で、最新コミットは2026年12月12日です。
+- Quivr V2はMITライセンスの自前ホスト型エンジンです。HTTP APIで文書を送るかソースを接続し、キーワードや意味で検索し、新しい内容がルールに合うとアラートを受け取ります。最新コミットは2026年12月12日です。旧ライブラリquivr-core（V1）はv1-finalタグに残っています。
+- Docker Composeで起動する、HTTP APIを持つ自前ホスト型エンジンです
+- キーワード検索、意味検索、ハイブリッド検索に対応します（既定はハイブリッド）
+- 新着コンテンツのアラートを署名付きwebhookでアプリに届けます
+- MITライセンス。最新リリースはv2.29.1（2026年12月10日）
+- V1（quivr-core、Apache 2.0）はv1-finalタグに保存されています
+- Quivrは、届いた文書と画像の検索とアラートを行うMITライセンスの自前ホスト型エンジンで、最新コミットは2026年12月12日です。
+- 以前の記事はQuivrをブラウザの「第二の脳」やPythonのRAGライブラリとして紹介しています。現在は自分で動かすサーバーで、そこに自分のアプリ、フィード、AIエージェントを接続します。
+- MITライセンス — リポジトリは[github.com/The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr)で、旧QuivrHQのリンクはここへ転送されます
+- 開発は活発です。最新コミットは2026年12月12日、最新リリースv2.29.1は2026年12月10日
+- V2は新しいコードベースで、2.0.0は2026年10月29日に公開されました
+- 一致した箇所を返しアラートを送ります。回答を文章で作るチャットアシスタントではありません
+- 運用にはDockerと複数のサービスが必要で、pip installだけでは動きません
+- すぐ使える文書チャットアプリが欲しい場合はAnythingLLMを検討してください
+- ブラウザでファイルをアップロードして会話したい用途には、Quivr V2は作られていません。PromptQuorumはQuivr V2を実行していません。本レビューはリポジトリとドキュメントに基づきます。
+- はい。GitHubリポジトリはアーカイブされておらず、最新コミットは2026年12月12日、リリースv2.29.1は2026年12月10日に公開されました。
+- 変わったのは製品そのものです。最終コミットが2025年6月19日のV1コードは、mainブランチ上でQuivr V2に置き換えられました。開発元のThe Vibe CompanyはV1を[v1-finalタグ](https://github.com/The-Vibe-Company/quivr/tree/v1-final)に保存し、Quivrを自社のオープンソースエンジンと位置付けています。
+- 2026年9月28日からMIT。V1コードはApache 2.0
+- v1-finalタグに保存。最終コミットは2025年6月19日
+- quivr-core 0.0.26、2024年12月10日公開（V1）
+- セキュリティ修正の対象は最新の2.xリリースのみで、セキュリティポリシーは応答時間を約束していません。定期的な更新を計画してください。
+- Quivrは、文書や画像の流れを検索とアラートに変えるオープンソースのエンジンです。アプリがHTTP APIで内容を送るか、ソースプラグインが収集し、Quivrが索引化して検索や通知を可能にします。
+- ソース：API経由の自分のアプリ、RSSとAtomフィード、Microsoft 365メール、Xのリスト、オブジェクトストレージ
+- 検索：キーワード、意味、またはその両方。一致箇所を文書とバージョン付きで返します
+- アラート：キーワードルールはローカルで実行し、平易な文章で書くルールは分類サービスかローカルのベクトルを使います
+- エージェント：MCPサーバーを通じ、AIエージェントがコレクションを検索して箇所を引用できます
+- 履歴：訂正された文書は古い本文を上書きせず、新しいバージョンになります
+- 構成：GoのAPIとワーカーに、PostgreSQL、S3互換ストレージ、Temporal、Weaviate
+- The Vibe Companyによると、Quivrは2023年に始まり、創業者はQuivrでY Combinator（W24）に参加しました。quivr.comは現在、同社のQuivrページに転送されます。
+- Quivrはどの文書、モデル、ベクトルストアに対応しますか？
+- Quivrはプレーンテキストを直接読み込み、PDF、NewsML-G2、画像メタデータにはプラグインを使います。テキストはEmbeddingGemma 2で埋め込み、Weaviateに索引化します。
+- テキストファイルは直接読み込みます。PDF抽出は選択可能な文字のみで、スキャンのOCRはありません
+- 画像：JPEG、PNG、WebPのメタデータ。意味での画像検索にはGPUの埋め込みエンドポイントが必要です
+- 音声：文字起こしプラグインはありますが既定では無効で、OpenAI互換のエンドポイントが必要です。動画検索はありません
+- 埋め込み：EmbeddingGemma 2。標準構成ではテキストをCPUで処理します
+- ベクトル索引：Weaviate。ファイルはS3互換ストレージ、レコードはPostgreSQLに保存します
+- 再ランキング：HTTPとJevの再ランクプラグインは実験的で、既定では無効です
+- 公表されている上限は、リクエストで送る1文書あたり1 MiB、1バッチ100文書または10 MiB、アップロード1ファイル1 GiB、1バージョンの索引テキスト256 KiB、1検索50件です。
+- 手元のマシンで試すには、チェックアウトしたコードをMakeとDockerで起動します。サーバー向けには、各リリースにDocker Composeのバンドルがあります。
+- Linux x86-64かApple SiliconのMacに、Git、Make、Compose v2付きDocker、go.modに記載のGo、Python 3.12、curl、jqを用意します。MacではDocker Desktopのx86-64エミュレーションを有効にします。
+- git clone https://github.com/The-Vibe-Company/quivr.git を実行し、cd quivr の後に make dev を実行します。初回は約1 GBをダウンロードし、CPUで動きます。
+- eval "$(make -s env)" でローカルAPIのアドレスとキーをシェルに読み込みます。
+- POST /v0/corporaでコレクションを作り、POST /v0/recordsで文書を送り、検索可能になるまで受付票を確認します。
+- POST /v0/searchでlexical、semantic、hybridのいずれかで検索します。make downで停止し、データは保持されます。
+- サーバーではGitHubリリースのComposeバンドルを使います。Linux amd64、Compose 2.24以降、16 GiB以上のRAM、4コア以上が目安です。python3 setup.py init、python3 setup.py prepare、docker compose up -d の順に実行します。
+- Dockerが必要です。Quivr V2はAPI、ワーカー、複数の保存・索引サービスで構成され、Docker Composeでまとめて起動します。試用はノートPCで足ります。ドキュメントは単一マシン用バンドルを、高可用性のない評価向け構成と説明しています。
+- ドキュメントにはオフライン構成の手順があります。先にモデルを準備してイメージを取得し、QUIVR_OFFLINE=1を設定します。外部の分類サービスを使う意味アラートはそのサービスが必要で、オフラインでは動きません。
+- Quivr V2は、コンテンツが継続的に届き、自社ソフトから検索や通知を行いたいチームに向いています。エンドユーザー向けアプリではありません。
+- ニュース、メール、投稿、ファイルを継続的に集め、検索できる索引が欲しい
+- キーワードや意味のアラートを自社システムにwebhookで送りたい
+- AIエージェントにMCP経由で文書を検索させ、箇所を引用させたい
+- ユーザーアカウント、利用枠、課金が必要（アプリ側で用意する必要があります）
+- quivr-coreの連携をそのまま維持したい（それはV1で、現在のコードではありません）
+- 以下のツールは近い課題を別の形で解決します。AnythingLLM、Khoj、PrivateGPTは文書とのチャット向けです。Khojの最新コミットは3か月以上前です。
+- [Quivr](https://github.com/The-Vibe-Company/quivr)
+- 多くの間違いは、あるQuivrの説明を読んで別のQuivrを導入することから起こります。
+- 間違い1：「セカンドブレイン」チャットアプリを期待する
+- 多くの記事にある「brain」とチャットのWebアプリは、mainブランチにはありません。Quivr V2が提供するのはAPI、コマンドライン、任意の監視用Webデモです。
+- 間違い2：quivr-coreの手順を現在のリポジトリに当てはめる
+- pip install quivr-coreは今もPyPIからV1ライブラリ（0.0.26、Python 3.11以降）を入れます。その手順はV2には使えません。対応するコードはv1-finalタグにあります。
+- 間違い3：アラートや検索がすべてを網羅すると考える
+- 新しいアラートは有効化後に届いた文書だけを判定し、キーワードアラートは語形変化を吸収せず単語全体で照合します。スキャンPDFはアップロード前にOCRが必要です。
+- はい。最新コミットは2026年12月12日で、v2.29.1は2026年12月10日に公開されました。メンテナンスされているのはQuivr V2で、旧ライブラリquivr-coreではありません。
+- Quivrは自前ホストの「セカンドブレイン」チャットアプリですか？
+- 現在は違います。Quivr V2はHTTP APIで使う検索・アラートのエンジンで、会話ではなく文書の該当箇所を返します。Webデモには任意の調査エージェントがありますが、モデルのエンドポイントを設定しない限り無効です。
+- 現在のコードはMITです。v1-finalタグのV1コードはApache 2.0です。
+- QuivrにはローカルLLMやOllamaが必要ですか？
+- 検索にLLMは不要です。テキストではローカルで動く埋め込みモデルEmbeddingGemma 2を使います。V2のドキュメントにOllama連携の記載はありません。
+- プレーンテキストは直接、選択可能な文字を含むPDF、NewsML-G2、JPEG・PNG・WebPの画像メタデータはプラグインで扱います。スキャンPDFは先にOCRが必要です。
+- Quivrはどのベクトルデータベースを使いますか？
+- Weaviateです。レコードはPostgreSQL、ファイルはS3互換ストレージに保存します。よく紹介されるPGVectorやFAISS対応はV1のものです。
+- QuivrはAnythingLLMやKhojと何が違いますか？
+- AnythingLLMとKhojは開いて会話するアプリです。Quivrは基盤で、コンテンツを集めて索引化し、一致があればソフトウェアに通知します。
+- はい。0.0.26がPyPIにあり、V1のソースはv1-finalタグにあります。新しい開発はV2で行われ、セキュリティポリシーの対象は最新の2.xのみです。
+- 公式の情報は分かれています。ドキュメントはHTTP APIを2.x全体で安定と説明し、開発元のQuivrページはV2を評価段階としています。依存する前に自分のデータと負荷で検証してください。
+- 既定のローカル構成では本文は環境内にとどまります。設定したプラグインが外部に送る場合があります。TypeSafe Jevで判定するアラートや、リモートの埋め込みエンドポイントがその例です。
+- 技術担当者がいる場合に限られます。ユーザーアカウントはなく、Dockerサービス、バックアップ、更新の管理が必要です。すぐ使える文書チャットならAnythingLLMの方が始めやすいです。
+- https://github.com/The-Vibe-Company/quivr
+- GitHubのThe-Vibe-Company/quivr
+- リポジトリ、README、変更履歴、MITライセンス。
+- https://docs.quivr.thevibecompany.co
+- https://docs.quivr.thevibecompany.co/reference/known-limits
+- https://github.com/The-Vibe-Company/quivr/tree/v1-final
+- https://www.thevibecompany.co/en/portfolio/quivr
+- The Vibe CompanyのQuivrページ
+- [AnythingLLM・PrivateGPT・Open WebUIのRAG比較](/ja/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 導入できる自前ホストの文書チャット基盤を比較します。
+- [1,000件のPDFとローカルで会話する](/ja/power-local-llm/chat-with-1000-pdfs-locally) — 画面付きの文書チャット構成です。
+- [ローカルAIソフトウェア一覧](/ja/directory) — ローカルAIツールのカタログです。
+- 评估用 Quivr 做新进文档搜索与提醒的开发者和团队，以及仍把 Quivr 当作自托管“第二大脑”聊天应用的读者
+- 很多介绍仍把 Quivr 说成面向个人文件的聊天界面，或 RAG 库 quivr-core。当前代码仓库两者都不是：Quivr V2 替换了那套代码，现在是一个针对内容流做搜索与提醒的自托管引擎。
+- Quivr V2 是采用 MIT 许可证的自托管引擎，负责文档搜索和提醒，已不再是聊天应用。本文介绍安装方法、主要限制、许可证变化、当前版本情况以及旧版 V1 代码现在的去向。
+- Quivr 是一个开源（MIT）引擎，让新进的文档和图片可被搜索，并在新内容匹配规则时通知你的应用。它已不再是“第二大脑”聊天应用，也不是 Python 库 quivr-core，而且仍在积极开发：最近一次提交是 2026年12月12日。
+- Quivr V2 是采用 MIT 许可证的自托管引擎：通过 HTTP API 发送文档或接入数据源，按关键词或语义搜索，并在新内容匹配规则时收到提醒。最近一次提交是 2026年12月12日。旧的 quivr-core 库（V1）保存在 v1-final 标签下。
+- 带 HTTP API 的自托管引擎，用 Docker Compose 启动
+- MIT 许可证；最新版本 v2.29.1（2026年12月10日）
+- V1（quivr-core，Apache 2.0）保存在 v1-final 标签下
+- Quivr 是一个采用 MIT 许可证的自托管引擎，对新进文档和图片做搜索与提醒；最近一次提交是 2026年12月12日。
+- 旧文章把 Quivr 描述为浏览器里的“第二大脑”或 Python RAG 库。如今它是一台由你自己运行的服务器，用来接入你的应用、订阅源或 AI 智能体。
+- MIT 许可证 — 仓库为 [github.com/The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr)，旧的 QuivrHQ 链接会跳转到这里
+- 仍在积极开发：最近提交 2026年12月12日；最新版本 v2.29.1 发布于 2026年12月10日
+- V2 是全新代码库：2.0.0 版发布于 2026年10月29日
+- 它返回匹配段落并发送提醒，并不是代写答案的聊天助手
+- 运行它需要 Docker 和多个服务，不是一条 pip install 就够
+- 如果要开箱即用的文档聊天应用，请看 AnythingLLM
+- 如果你想在浏览器里上传文件并与之对话，Quivr V2 并非为此设计。PromptQuorum 尚未运行过 Quivr V2；本评测基于其代码仓库和文档。
+- 是的。GitHub 仓库未归档，最近一次提交是 2026年12月12日，v2.29.1 版本发布于 2026年12月10日。
+- 变化的是产品本身。最后提交于 2025年6月19日的 V1 代码，已在主分支上被 Quivr V2 取代。开发商 The Vibe Company 将 V1 保存在 [v1-final 标签](https://github.com/The-Vibe-Company/quivr/tree/v1-final)下，并把 Quivr 称为其开源引擎。
+- 2026年9月28日起为 MIT；V1 代码为 Apache 2.0
+- 保存在 v1-final 标签，最后提交 2025年6月19日
+- quivr-core 0.0.26，发布于 2024年12月10日（V1）
+- 安全修复只针对最新的 2.x 版本，安全政策也不承诺响应时间。请安排定期升级。
+- Quivr 是一个开源引擎，把文档和图片流变成可搜索、可提醒的内容。你的应用通过 HTTP API 发送内容，或由数据源插件采集，Quivr 建立索引后即可搜索或接收通知。
+- 来源：通过 API 接入自己的应用、RSS 和 Atom 订阅、Microsoft 365 邮件、X 列表和对象存储
+- 搜索：关键词、语义或两者结合，返回匹配段落及其文档和版本
+- 提醒：关键词规则在本地运行；用自然语言描述的规则需要分类服务或本地向量
+- 智能体：MCP 服务器让 AI 智能体搜索你的集合并引用段落
+- 技术栈：Go 编写的 API 和 worker，配合 PostgreSQL、兼容 S3 的存储、Temporal 和 Weaviate
+- 据 The Vibe Company 介绍，Quivr 始于 2023 年，创始人凭它进入 Y Combinator（W24）。quivr.com 现在跳转到该公司的 Quivr 页面。
+- Quivr 直接读取纯文本，PDF、NewsML-G2 和图片元数据则通过插件处理。文本用 EmbeddingGemma 2 生成向量，并索引到 Weaviate。
+- 文本文件直接读取；PDF 只提取可选中的文字，扫描件没有 OCR
+- 图片：读取 JPEG、PNG、WebP 元数据；按语义搜图需要 GPU 向量接口
+- 音频：有转写插件，但默认未启用，且需要兼容 OpenAI 的接口；不支持视频搜索
+- 向量模型：EmbeddingGemma 2，标准安装中文本可在 CPU 上处理
+- 向量索引：Weaviate；文件存于兼容 S3 的存储，记录存于 PostgreSQL
+- 重排序：HTTP 和 Jev 重排插件为实验性，默认未启用
+- 文档列出的上限：单次请求中每个文档 1 MiB，每批 100 个文档或 10 MiB，单个上传文件 1 GiB，每个版本索引文本 256 KiB，每次搜索 50 条结果。
+- 在自己电脑上试用时，从代码仓库用 Make 和 Docker 启动 Quivr。部署到服务器时，每个版本都提供 Docker Compose 安装包。
+- 准备 Linux x86-64 或 Apple Silicon Mac，并安装 Git、Make、带 Compose v2 的 Docker、go.mod 指定的 Go、Python 3.12、curl 和 jq。Mac 需在 Docker Desktop 中开启 x86-64 模拟。
+- 执行 git clone https://github.com/The-Vibe-Company/quivr.git，然后 cd quivr 和 make dev。首次启动下载约 1 GB，可在 CPU 上运行。
+- 用 eval "$(make -s env)" 把本地 API 地址和密钥载入当前终端。
+- 用 POST /v0/corpora 创建集合，用 POST /v0/records 发送文档，并查看回执直到可搜索。
+- 用 POST /v0/search 以 lexical、semantic 或 hybrid 模式搜索。make down 停止服务并保留数据。
+- 服务器部署使用 GitHub 版本里的 Compose 包：Linux amd64、Compose 2.24 以上、至少 16 GiB 内存和 4 个 CPU 核心。依次运行 python3 setup.py init、python3 setup.py prepare 和 docker compose up -d。
+- 需要 Docker。Quivr V2 由 API、worker 和多个存储与索引服务组成，用 Docker Compose 一起启动。试用一台笔记本就够；文档称单机安装包是用于评估的配置，没有高可用。
+- 文档给出了离线配置方法：先准备模型并拉取镜像，再设置 QUIVR_OFFLINE=1。依赖外部分类服务的语义提醒需要该服务，离线时无法工作。
+- Quivr V2 适合内容持续流入、希望用自家软件搜索并接收提醒的团队。它不是面向终端用户的应用。
+- 持续采集新闻、邮件、帖子或文件，需要统一的可搜索索引
+- 希望关键词或语义提醒以 webhook 发到自己的系统
+- 希望 AI 智能体通过 MCP 搜索文档并引用段落
+- 想原样保留 quivr-core 集成（那是 V1，不是当前代码）
+- 下列工具以不同形态解决相近问题。AnythingLLM、Khoj 和 PrivateGPT 面向文档对话。Khoj 最近一次提交已超过三个月。
+- [Quivr](https://github.com/The-Vibe-Company/quivr)
+- 多数误区源于读的是一个 Quivr，装的却是另一个。
+- 许多文章描述的带 brain 和聊天的网页应用并不在主分支中。Quivr V2 提供 API、命令行和可选的监控网页演示。
+- 误区二：按 quivr-core 教程操作当前仓库
+- pip install quivr-core 装的仍是 PyPI 上的 V1 库（0.0.26，需 Python 3.11 以上）。这些教程不适用于 V2；对应源码在 v1-final 标签下。
+- 新提醒只判断启用之后到达的文档，关键词提醒按完整单词匹配、不做词形还原，扫描 PDF 上传前需要先做 OCR。
+- 是的。最近一次提交是 2026年12月12日，v2.29.1 发布于 2026年12月10日。在维护的是 Quivr V2，不是旧的 quivr-core 库。
+- 现在不是了。Quivr V2 是通过 HTTP API 使用的搜索与提醒引擎，返回文档中的段落，而不是和你聊天。网页演示带有一个可选的研究智能体，未配置模型接口时处于关闭状态。
+- 当前代码为 MIT。v1-final 标签下的 V1 代码为 Apache 2.0。
+- Quivr 需要本地 LLM 或 Ollama 吗？
+- 搜索不需要 LLM。它使用向量模型 EmbeddingGemma 2，文本处理在本地运行。V2 文档没有介绍 Ollama 集成。
+- 纯文本可直接读取；带可选文字的 PDF、NewsML-G2 以及 JPEG、PNG、WebP 图片元数据通过插件处理。扫描 PDF 需先做 OCR。
+- Weaviate，另用 PostgreSQL 保存记录、兼容 S3 的存储保存文件。常被提到的 PGVector 和 FAISS 支持属于 V1。
+- Quivr 和 AnythingLLM、Khoj 有什么区别？
+- AnythingLLM 和 Khoj 是打开即可对话的应用。Quivr 是基础设施：采集内容、建立索引，匹配时通知你的软件。
+- 可以。0.0.26 版仍在 PyPI 上，V1 源码在 v1-final 标签下。新开发都在 V2，安全政策只覆盖最新的 2.x 版本。
+- 两个官方来源说法不同。文档称 HTTP API 在所有 2.x 版本中稳定，而开发商的 Quivr 页面称 V2 处于评估阶段。依赖之前请用自己的内容和负载测试。
+- 默认本地安装中，文档文本留在你的环境里。你配置的插件可能向外发送，例如由 TypeSafe Jev 判断的提醒或远程向量接口。
+- 只有在具备技术人员时才适合。Quivr 没有用户账户，需要有人维护 Docker 服务、备份和升级。若要现成的文档聊天，AnythingLLM 上手更简单。
+- https://github.com/The-Vibe-Company/quivr
+- GitHub 上的 The-Vibe-Company/quivr
+- 代码仓库、README、更新日志和 MIT 许可证。
+- https://docs.quivr.thevibecompany.co
+- https://docs.quivr.thevibecompany.co/reference/known-limits
+- https://github.com/The-Vibe-Company/quivr/tree/v1-final
+- https://www.thevibecompany.co/en/portfolio/quivr
+- The Vibe Company 的 Quivr 页面
+- [AnythingLLM、PrivateGPT 与 Open WebUI 的 RAG 对比](/zh/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 比较可部署的自托管文档聊天平台。
+- [在本地与 1,000 份 PDF 对话](/zh/power-local-llm/chat-with-1000-pdfs-locally) — 带可用界面的文档聊天方案。
+- [本地 AI 软件目录](/zh/directory) — 本地 AI 工具清单。
+- Desarrolladores y equipos que evalúan Quivr para búsqueda y alertas sobre documentos entrantes, y lectores que aún ven Quivr como una app de chat «segundo cerebro» autoalojada
+- Reseña de Quivr: el antiguo «segundo cerebro» es un buscador
+- Reseña de Quivr: la V2 es un motor de búsqueda y alertas
+- Muchas descripciones siguen mostrando Quivr como una interfaz de chat para tus archivos, o como la librería RAG quivr-core. El repositorio actual no es ninguna de las dos: Quivr V2 sustituyó ese código y hoy es un motor autoalojado de búsqueda y alertas sobre un flujo de contenidos.
+- Quivr V2 es un motor autoalojado con licencia MIT para buscar documentos y recibir alertas, ya no una app de chat. Instalación, límites y qué fue de V1.
+- Quivr es un motor de código abierto (MIT) que hace consultables los documentos e imágenes que van llegando y avisa a tu aplicación cuando un contenido nuevo cumple una regla. Ya no es una app de chat «segundo cerebro» ni la librería Python quivr-core, y se desarrolla activamente: el último commit es
+- Quivr V2 es un motor autoalojado con licencia MIT: envías documentos por una API HTTP o conectas una fuente, buscas por palabra clave o por significado y recibes alertas cuando un contenido nuevo cumple una regla. El último commit es del 12 de diciembre de 2026. La antigua librería quivr-core (V1) s
+- Motor autoalojado con API HTTP, que arranca con Docker Compose
+- Búsqueda por palabras clave, semántica e híbrida (híbrida por defecto)
+- Alertas sobre contenido nuevo enviadas a tu aplicación como webhooks firmados
+- Licencia MIT; última versión v2.29.1 (10 de diciembre de 2026)
+- Último commit: 12 de diciembre de 2026
+- La V1 (quivr-core, Apache 2.0) se conserva en la etiqueta v1-final
+- ¿Cómo instalar y autoalojar Quivr?
+- Quivr frente a las alternativas
+- Puntos clave — Quivr en 2026
+- Quivr es un motor autoalojado con licencia MIT para buscar y recibir alertas sobre documentos e imágenes entrantes; su último commit es del 12 de diciembre de 2026.
+- Los artículos antiguos describen Quivr como un «segundo cerebro» en el navegador o como una librería Python de RAG. Hoy es un servidor que tú mismo ejecutas y al que conectas tu aplicación, tus feeds o un agente de IA.
+- Licencia MIT — el repositorio es [github.com/The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr), adonde redirigen los enlaces antiguos de QuivrHQ
+- Desarrollo activo: último commit el 12 de diciembre de 2026; última versión v2.29.1 el 10 de diciembre de 2026
+- La V2 es un código nuevo: la versión 2.0.0 salió el 29 de octubre de 2026
+- Devuelve fragmentos coincidentes y envía alertas; no es un asistente que redacte respuestas
+- Ejecutarlo requiere Docker y varios servicios, no un simple pip install
+- Si quieres una app lista para chatear con documentos, mira AnythingLLM
+- Si quieres subir archivos en el navegador y chatear con ellos, Quivr V2 no está pensado para eso. PromptQuorum no ha ejecutado Quivr V2; esta reseña se basa en su repositorio y documentación.
+- Sí. El repositorio de GitHub no está archivado, su último commit es del 12 de diciembre de 2026 y la versión v2.29.1 se publicó el 10 de diciembre de 2026.
+- Lo que cambió es el producto. El código V1, con último commit el 19 de junio de 2025, fue sustituido en la rama principal por Quivr V2. El fabricante, The Vibe Company, conserva la V1 en la [etiqueta v1-final](https://github.com/The-Vibe-Company/quivr/tree/v1-final) y describe Quivr como su motor de
+- v2.29.1, 10 de diciembre de 2026
+- 2.0.0, 29 de octubre de 2026
+- MIT desde el 28 de septiembre de 2026; código V1 en Apache 2.0
+- En la etiqueta v1-final, último commit el 19 de junio de 2025
+- quivr-core 0.0.26, publicado el 10 de diciembre de 2024 (V1)
+- Las correcciones de seguridad solo se aplican a la versión 2.x más reciente y la política de seguridad no promete plazos de respuesta. Prevé actualizar con regularidad.
+- Quivr es un motor de código abierto que convierte un flujo de documentos e imágenes en búsqueda y alertas. Tu aplicación envía contenido por una API HTTP, o un plugin de fuente lo recoge, y Quivr lo indexa para que puedas buscarlo o recibir avisos.
+- Fuentes: tu aplicación vía API, feeds RSS y Atom, correo de Microsoft 365, listas de X y almacenamiento de objetos
+- Búsqueda: palabras clave, significado o ambos, con el fragmento, su documento y su versión
+- Alertas: las reglas por palabras clave corren en local; las descritas en lenguaje natural usan un servicio clasificador o vectores locales
+- Agentes: un servidor MCP permite que agentes de IA busquen en tus colecciones y citen fragmentos
+- Historial: un documento corregido pasa a ser una versión nueva en lugar de sobrescribir el texto anterior
+- Pila: API y worker en Go con PostgreSQL, almacenamiento compatible con S3, Temporal y Weaviate
+- Según The Vibe Company, Quivr nació en 2023 y llevó a sus fundadores a Y Combinator (W24). quivr.com redirige ahora a la página de Quivr de la empresa.
+- ¿Qué documentos, modelos y bases vectoriales admite Quivr?
+- Quivr lee texto plano directamente y usa plugins para PDF, NewsML-G2 y metadatos de imágenes. El texto se vectoriza con EmbeddingGemma 2 y se indexa en Weaviate.
+- Los archivos de texto se leen directamente; la extracción de PDF cubre solo texto seleccionable, sin OCR para escaneos
+- Imágenes: metadatos de JPEG, PNG y WebP; buscar imágenes por significado requiere un endpoint de embeddings con GPU
+- Audio: hay un plugin de transcripción, desactivado por defecto, que necesita un endpoint compatible con OpenAI; no busca en vídeo
+- Embeddings: EmbeddingGemma 2, que funciona en CPU para texto en la instalación estándar
+- Índice vectorial: Weaviate; los archivos van en almacenamiento compatible con S3 y los registros en PostgreSQL
+- Reranking: los plugins de reranking HTTP y Jev son experimentales y no vienen activados
+- Límites documentados: 1 MiB por documento enviado en una petición, 100 documentos o 10 MiB por lote, 1 GiB por archivo subido, 256 KiB de texto indexado por versión y 50 resultados por búsqueda.
+- ¿Cómo instalar y autoalojar Quivr?
+- Para una primera prueba en tu equipo, ejecutas Quivr desde un clon del repositorio con Make y Docker. Para un servidor, cada versión incluye un paquete de Docker Compose.
+- Necesitas Linux x86-64 o un Mac con Apple Silicon, con Git, Make, Docker con Compose v2, la versión de Go indicada en go.mod, Python 3.12, curl y jq. En Mac, activa la emulación x86-64 en Docker Desktop.
+- Ejecuta git clone https://github.com/The-Vibe-Company/quivr.git, después cd quivr y make dev. El primer arranque descarga alrededor de 1 GB y funciona en CPU.
+- Carga la dirección y la clave de la API local en tu terminal con eval "$(make -s env)".
+- Crea una colección con POST /v0/corpora, envía un documento con POST /v0/records y revisa su recibo hasta que se pueda buscar.
+- Busca con POST /v0/search en modo lexical, semantic o hybrid. make down detiene la pila y conserva los datos.
+- Para un servidor, usa el paquete Compose de una versión de GitHub: Linux amd64, Compose 2.24 o posterior, al menos 16 GiB de RAM y 4 núcleos. Ejecuta python3 setup.py init, python3 setup.py prepare y docker compose up -d.
+- ¿Necesito un servidor o Docker para ejecutar Quivr?
+- Necesitas Docker. Quivr V2 es una API, un worker y varios servicios de almacenamiento e índice que arrancan juntos con Docker Compose. Un portátil basta para probar; la documentación describe el paquete de una sola máquina como instalación de evaluación, sin alta disponibilidad.
+- ¿Puede Quivr funcionar sin conexión?
+- La documentación describe una instalación sin conexión: prepara el modelo y descarga las imágenes, y luego define QUIVR_OFFLINE=1. Las alertas por significado que usan un clasificador externo necesitan ese servicio y no funcionarán sin red.
+- Quivr V2 encaja con equipos que reciben un flujo constante de contenido y quieren buscar en él y recibir avisos desde su propio software. No es una app para usuarios finales.
+- Recoges de forma continua noticias, correo, publicaciones o archivos y quieres un índice consultable
+- Quieres alertas por palabras clave o significado enviadas a tu sistema como webhooks
+- Quieres que un agente de IA busque en tus documentos vía MCP y cite fragmentos
+- Puedes operar un despliegue Docker con varios servicios
+- Quieres un chat con tus documentos listo para usar en el navegador
+- Necesitas OCR para PDF escaneados o buscar dentro de vídeos
+- Necesitas cuentas de usuario, cuotas o facturación: tu aplicación tiene que aportarlas
+- Quieres mantener sin cambios una integración con quivr-core: eso es V1, no el código actual
+- Quivr frente a las alternativas
+- Estas herramientas resuelven un problema parecido con otra forma. AnythingLLM, Khoj y PrivateGPT se centran en chatear con documentos. El último commit de Khoj tiene más de tres meses.
+- [Quivr](https://github.com/The-Vibe-Company/quivr)
+- Motor de búsqueda y alertas, API
+- Búsqueda y alertas sobre contenido entrante
+- App de chat, escritorio y Docker
+- Chat de documentos listo para usar
+- «Segundo cerebro» personal con automatizaciones
+- Preguntas sobre documentos con modelos locales
+- Errores comunes al evaluar Quivr ahora
+- Casi todos los errores vienen de leer sobre un Quivr e instalar otro.
+- Error 1: esperar una app de chat «segundo cerebro»
+- La app web con «brains» y chat que describen muchos artículos no está en la rama principal. Quivr V2 incluye una API, una línea de comandos y una demo web de monitorización opcional.
+- Error 2: seguir tutoriales de quivr-core con el repositorio actual
+- pip install quivr-core sigue instalando la librería V1 desde PyPI (versión 0.0.26, Python 3.11 o posterior). Esos tutoriales no sirven para V2; el código correspondiente está en la etiqueta v1-final.
+- Error 3: creer que las alertas o la búsqueda lo cubren todo
+- Una alerta nueva solo evalúa los documentos que llegan después de activarla, las alertas por palabras clave comparan palabras completas sin lematización y los PDF escaneados necesitan OCR antes de subirlos.
+- Sí. El último commit es del 12 de diciembre de 2026 y la versión v2.29.1 salió el 10 de diciembre de 2026. Lo que se mantiene es Quivr V2, no la antigua librería quivr-core.
+- ¿Quivr es una app de chat «segundo cerebro» autoalojada?
+- Ya no. Quivr V2 es un motor autoalojado de búsqueda y alertas que se usa mediante una API HTTP. Devuelve fragmentos de tus documentos en lugar de conversar contigo. La demo web tiene un agente de investigación opcional, desactivado si no configuras un endpoint de modelo.
+- MIT para el código actual. El código V1 de la etiqueta v1-final está bajo Apache 2.0.
+- ¿Quivr necesita un LLM local u Ollama?
+- La búsqueda no necesita un LLM. Usa el modelo de embeddings EmbeddingGemma 2, que funciona en local para texto. La documentación de V2 no describe una integración con Ollama.
+- ¿Qué tipos de archivo admite Quivr?
+- Texto plano directamente, y mediante plugins PDF con texto seleccionable, NewsML-G2 y metadatos de imágenes JPEG, PNG o WebP. Los PDF escaneados necesitan OCR antes.
+- ¿Qué base de datos vectorial usa Quivr?
+- Weaviate, junto a PostgreSQL para los registros y almacenamiento compatible con S3 para los archivos. El soporte de PGVector y FAISS que suele citarse corresponde a V1.
+- AnythingLLM y Khoj son apps que abres para chatear. Quivr es infraestructura: recoge contenido, lo indexa y avisa a tu software cuando algo coincide.
+- ¿Puedo seguir usando quivr-core?
+- Sí. El paquete sigue en PyPI como versión 0.0.26 y el código V1 está en la etiqueta v1-final. El desarrollo nuevo ocurre en V2 y la política de seguridad solo cubre la versión 2.x más reciente.
+- ¿Está Quivr V2 listo para producción?
+- Las dos fuentes oficiales difieren. La documentación afirma que la API HTTP es estable en todas las versiones 2.x, mientras que la página de Quivr del fabricante dice que V2 está en fase de evaluación. Pruébalo con tu contenido y tu carga antes de depender de él.
+- ¿Quivr envía mis documentos a algún sitio?
+- En la instalación local por defecto, el texto se queda en tu instalación. Los plugins que configures pueden enviarlo fuera, por ejemplo las alertas evaluadas por TypeSafe Jev o un endpoint de embeddings remoto.
+- ¿Es Quivr adecuado para una pequeña empresa?
+- Solo si cuenta con personal técnico. Quivr no tiene cuentas de usuario y requiere a alguien que gestione servicios Docker, copias de seguridad y actualizaciones. Para un chat de documentos listo para usar, AnythingLLM es un comienzo más sencillo.
+- https://github.com/The-Vibe-Company/quivr
+- The-Vibe-Company/quivr en GitHub
+- Repositorio, README, registro de cambios y licencia MIT.
+- https://docs.quivr.thevibecompany.co
+- Instalación, búsqueda, alertas y plugins.
+- https://docs.quivr.thevibecompany.co/reference/known-limits
+- Límites conocidos de Quivr
+- Formatos admitidos, límites de tamaño y plataformas.
+- https://github.com/The-Vibe-Company/quivr/tree/v1-final
+- Quivr V1 (etiqueta v1-final)
+- El paquete Python V1 y su historial de versiones.
+- https://www.thevibecompany.co/en/portfolio/quivr
+- Página de Quivr de The Vibe Company
+- Descripción, historia y estado de producción según el fabricante.
+- [AnythingLLM vs. PrivateGPT vs. Open WebUI para RAG](/es/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — plataformas autoalojadas de chat con documentos, comparadas.
+- [Chatea en local con 1.000 PDF](/es/power-local-llm/chat-with-1000-pdfs-locally) — un chat de documentos con interfaz funcional.
+- [Directorio de software de IA local](/es/directory) — el catálogo de herramientas de IA local.
+- Desenvolvedores e equipes avaliando o Quivr para busca e alertas sobre documentos que chegam, e leitores que ainda veem o Quivr como um app de chat “segundo cérebro” auto-hospedado
+- Análise do Quivr: o antigo “segundo cérebro” virou um motor
+- Análise do Quivr: a V2 é um motor de busca e alertas
+- Muitas descrições ainda mostram o Quivr como uma interface de chat para seus arquivos, ou como a biblioteca RAG quivr-core. O repositório atual não é nenhum dos dois: o Quivr V2 substituiu esse código e hoje é um motor auto-hospedado de busca e alertas sobre um fluxo de conteúdo.
+- O Quivr V2 é um motor auto-hospedado com licença MIT para buscar documentos e receber alertas, não mais um app de chat. Instalação, limites e a V1.
+- O Quivr é um motor de código aberto (MIT) que torna pesquisáveis os documentos e imagens que chegam e avisa sua aplicação quando um conteúdo novo atende a uma regra. Ele não é mais um app de chat “segundo cérebro” nem a biblioteca Python quivr-core, e segue em desenvolvimento ativo: o último commit 
+- O Quivr V2 é um motor auto-hospedado com licença MIT: você envia documentos por uma API HTTP ou conecta uma fonte, busca por palavra-chave ou por significado e recebe alertas quando um conteúdo novo atende a uma regra. O último commit é de 12 de dezembro de 2026. A antiga biblioteca quivr-core (V1) 
+- Motor auto-hospedado com API HTTP, iniciado com Docker Compose
+- Busca por palavra-chave, semântica e híbrida (híbrida por padrão)
+- Alertas sobre conteúdo novo enviados à sua aplicação como webhooks assinados
+- Licença MIT; versão mais recente v2.29.1 (10 de dezembro de 2026)
+- Último commit: 12 de dezembro de 2026
+- A V1 (quivr-core, Apache 2.0) está preservada na tag v1-final
+- Como instalar e auto-hospedar o Quivr?
+- Pontos principais — Quivr em 2026
+- O Quivr é um motor auto-hospedado com licença MIT para busca e alertas sobre documentos e imagens que chegam; o último commit é de 12 de dezembro de 2026.
+- Textos antigos descrevem o Quivr como um “segundo cérebro” no navegador ou como uma biblioteca Python de RAG. Hoje ele é um servidor que você mesmo executa e ao qual conecta sua aplicação, seus feeds ou um agente de IA.
+- Licença MIT — o repositório é [github.com/The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr), para onde os links antigos da QuivrHQ redirecionam
+- Desenvolvimento ativo: último commit em 12 de dezembro de 2026; versão mais recente v2.29.1 em 10 de dezembro de 2026
+- A V2 é uma base de código nova: a versão 2.0.0 saiu em 29 de outubro de 2026
+- Ele devolve trechos correspondentes e envia alertas; não é um assistente que escreve respostas
+- Executá-lo exige Docker e vários serviços, não um simples pip install
+- Para um app pronto de chat com documentos, veja o AnythingLLM
+- Se você quer enviar arquivos pelo navegador e conversar com eles, o Quivr V2 não foi feito para isso. A PromptQuorum não executou o Quivr V2; esta análise se baseia no repositório e na documentação.
+- Sim. O repositório no GitHub não está arquivado, o último commit é de 12 de dezembro de 2026 e a versão v2.29.1 foi publicada em 10 de dezembro de 2026.
+- O que mudou foi o produto. O código V1, com último commit em 19 de junho de 2025, foi substituído na branch principal pelo Quivr V2. A desenvolvedora, The Vibe Company, preserva a V1 na [tag v1-final](https://github.com/The-Vibe-Company/quivr/tree/v1-final) e descreve o Quivr como seu motor de códig
+- v2.29.1, 10 de dezembro de 2026
+- 2.0.0, 29 de outubro de 2026
+- MIT desde 28 de setembro de 2026; código V1 em Apache 2.0
+- Na tag v1-final, último commit em 19 de junho de 2025
+- quivr-core 0.0.26, publicado em 10 de dezembro de 2024 (V1)
+- Correções de segurança valem só para a versão 2.x mais recente, e a política de segurança não promete prazo de resposta. Planeje atualizar com regularidade.
+- O Quivr é um motor de código aberto que transforma um fluxo de documentos e imagens em busca e alertas. Sua aplicação envia conteúdo por uma API HTTP, ou um plugin de fonte o coleta, e o Quivr o indexa para você pesquisar ou ser avisado.
+- Fontes: sua aplicação via API, feeds RSS e Atom, e-mail do Microsoft 365, listas do X e armazenamento de objetos
+- Busca: palavra-chave, significado ou ambos, com o trecho, o documento e a versão
+- Alertas: regras por palavra-chave rodam localmente; regras descritas em linguagem comum usam um serviço classificador ou vetores locais
+- Agentes: um servidor MCP permite que agentes de IA busquem nas suas coleções e citem trechos
+- Histórico: um documento corrigido vira uma nova versão em vez de sobrescrever o texto antigo
+- Stack: API e worker em Go com PostgreSQL, armazenamento compatível com S3, Temporal e Weaviate
+- Segundo a The Vibe Company, o Quivr surgiu em 2023 e levou os fundadores à Y Combinator (W24). O quivr.com agora redireciona para a página do Quivr no site da empresa.
+- Quais documentos, modelos e bancos vetoriais o Quivr suporta?
+- O Quivr lê texto puro diretamente e usa plugins para PDF, NewsML-G2 e metadados de imagem. O texto é vetorizado com EmbeddingGemma 2 e indexado no Weaviate.
+- Arquivos de texto são lidos diretamente; a extração de PDF cobre apenas texto selecionável, sem OCR para digitalizações
+- Imagens: metadados de JPEG, PNG e WebP; buscar imagens por significado exige um endpoint de embeddings com GPU
+- Áudio: há um plugin de transcrição, desativado por padrão, que precisa de um endpoint compatível com OpenAI; não há busca em vídeo
+- Embeddings: EmbeddingGemma 2, que roda em CPU para texto na instalação padrão
+- Índice vetorial: Weaviate; arquivos em armazenamento compatível com S3 e registros no PostgreSQL
+- Reranking: os plugins de reranking HTTP e Jev são experimentais e vêm desativados
+- Limites documentados: 1 MiB por documento enviado em uma requisição, 100 documentos ou 10 MiB por lote, 1 GiB por arquivo enviado, 256 KiB de texto indexado por versão e 50 resultados por busca.
+- Como instalar e auto-hospedar o Quivr?
+- Para um primeiro teste no seu computador, você executa o Quivr a partir de um clone do repositório com Make e Docker. Para um servidor, cada versão traz um pacote Docker Compose.
+- Você precisa de Linux x86-64 ou de um Mac com Apple Silicon, com Git, Make, Docker com Compose v2, a versão de Go indicada no go.mod, Python 3.12, curl e jq. No Mac, ative a emulação x86-64 no Docker Desktop.
+- Execute git clone https://github.com/The-Vibe-Company/quivr.git, depois cd quivr e make dev. A primeira inicialização baixa cerca de 1 GB e roda em CPU.
+- Carregue o endereço e a chave da API local no terminal com eval "$(make -s env)".
+- Crie uma coleção com POST /v0/corpora, envie um documento com POST /v0/records e confira o recibo até ele ficar pesquisável.
+- Busque com POST /v0/search no modo lexical, semantic ou hybrid. make down para a stack e mantém os dados.
+- Para um servidor, use o pacote Compose de uma versão no GitHub: Linux amd64, Compose 2.24 ou mais recente, pelo menos 16 GiB de RAM e 4 núcleos. Rode python3 setup.py init, python3 setup.py prepare e docker compose up -d.
+- Preciso de um servidor ou de Docker para rodar o Quivr?
+- Você precisa de Docker. O Quivr V2 é uma API, um worker e vários serviços de armazenamento e índice, iniciados juntos com Docker Compose. Um notebook basta para testar; a documentação descreve o pacote de máquina única como instalação de avaliação, sem alta disponibilidade.
+- O Quivr funciona offline?
+- A documentação descreve uma instalação offline: prepare o modelo e baixe as imagens antes, depois defina QUIVR_OFFLINE=1. Alertas por significado que usam um classificador externo dependem desse serviço e não funcionam offline.
+- O Quivr V2 serve a equipes que recebem um fluxo constante de conteúdo e querem pesquisar e ser avisadas a partir do próprio software. Não é um app para usuário final.
+- Você coleta continuamente notícias, e-mails, postagens ou arquivos e quer um índice pesquisável
+- Você quer alertas por palavra-chave ou significado enviados ao seu sistema como webhooks
+- Você quer que um agente de IA busque nos seus documentos via MCP e cite trechos
+- Você consegue operar uma implantação Docker com vários serviços
+- Você quer um chat com documentos pronto no navegador
+- Você precisa de OCR para PDFs digitalizados ou de busca dentro de vídeos
+- Você precisa de contas de usuário, cotas ou cobrança: sua aplicação tem de fornecê-las
+- Você quer manter sem mudanças uma integração com quivr-core: isso é a V1, não o código atual
+- As ferramentas abaixo resolvem um problema parecido em outro formato. AnythingLLM, Khoj e PrivateGPT focam em conversar com documentos. O último commit do Khoj tem mais de três meses.
+- [Quivr](https://github.com/The-Vibe-Company/quivr)
+- Motor de busca e alertas, API
+- Busca e alertas sobre conteúdo que chega
+- App de chat, desktop e Docker
+- Chat com documentos pronto para usar
+- “Segundo cérebro” pessoal com automações
+- Perguntas sobre documentos com modelos locais
+- Erros comuns ao avaliar o Quivr agora
+- A maioria dos erros vem de ler sobre um Quivr e instalar outro.
+- Erro 1: esperar um app de chat “segundo cérebro”
+- O app web com “brains” e chat descrito em muitos artigos não está na branch principal. O Quivr V2 traz uma API, linha de comando e uma demo web de monitoramento opcional.
+- Erro 2: seguir tutoriais do quivr-core no repositório atual
+- pip install quivr-core continua instalando a biblioteca V1 do PyPI (versão 0.0.26, Python 3.11 ou mais recente). Esses tutoriais não valem para a V2; o código correspondente está na tag v1-final.
+- Erro 3: achar que alertas ou busca cobrem tudo
+- Um alerta novo só avalia documentos que chegam depois de ativado, alertas por palavra-chave comparam palavras inteiras sem lematização, e PDFs digitalizados precisam de OCR antes do envio.
+- Sim. O último commit é de 12 de dezembro de 2026 e a versão v2.29.1 saiu em 10 de dezembro de 2026. O que é mantido é o Quivr V2, não a antiga biblioteca quivr-core.
+- O Quivr é um app de chat “segundo cérebro” auto-hospedado?
+- Não mais. O Quivr V2 é um motor auto-hospedado de busca e alertas, usado por uma API HTTP. Ele devolve trechos dos seus documentos em vez de conversar com você. A demo web tem um agente de pesquisa opcional, desligado enquanto você não configurar um endpoint de modelo.
+- Qual é a licença do Quivr?
+- MIT para o código atual. O código V1 na tag v1-final é Apache 2.0.
+- O Quivr precisa de um LLM local ou do Ollama?
+- A busca não precisa de LLM. Ela usa o modelo de embeddings EmbeddingGemma 2, que roda localmente para texto. A documentação da V2 não descreve integração com Ollama.
+- Que tipos de arquivo o Quivr aceita?
+- Texto puro diretamente e, por plugins, PDF com texto selecionável, NewsML-G2 e metadados de imagens JPEG, PNG ou WebP. PDFs digitalizados precisam de OCR antes.
+- Qual banco de dados vetorial o Quivr usa?
+- Weaviate, além de PostgreSQL para os registros e armazenamento compatível com S3 para os arquivos. O suporte a PGVector e FAISS muito citado é da V1.
+- Qual a diferença entre o Quivr e o AnythingLLM ou o Khoj?
+- AnythingLLM e Khoj são apps que você abre para conversar. O Quivr é infraestrutura: coleta conteúdo, indexa e avisa seu software quando algo corresponde.
+- Ainda posso usar o quivr-core?
+- Sim. O pacote continua no PyPI na versão 0.0.26 e o código V1 está na tag v1-final. O desenvolvimento novo acontece na V2, e a política de segurança cobre apenas a versão 2.x mais recente.
+- O Quivr V2 está pronto para produção?
+- As duas fontes oficiais divergem. A documentação diz que a API HTTP é estável em todas as versões 2.x, enquanto a página do Quivr da desenvolvedora diz que a V2 está em fase de avaliação. Teste com seu conteúdo e sua carga antes de depender dele.
+- O Quivr envia meus documentos para algum lugar?
+- Na instalação local padrão, o texto fica na sua instalação. Plugins que você configurar podem enviá-lo para fora, como alertas avaliados pelo TypeSafe Jev ou um endpoint remoto de embeddings.
+- O Quivr serve para uma pequena empresa?
+- Só com equipe técnica. O Quivr não tem contas de usuário e precisa de alguém para cuidar de serviços Docker, backups e atualizações. Para um chat com documentos pronto, o AnythingLLM é um começo mais simples.
+- https://github.com/The-Vibe-Company/quivr
+- The-Vibe-Company/quivr no GitHub
+- Repositório, README, changelog e licença MIT.
+- https://docs.quivr.thevibecompany.co
+- Instalação, busca, alertas e plugins.
+- https://docs.quivr.thevibecompany.co/reference/known-limits
+- Limites conhecidos do Quivr
+- Formatos aceitos, limites de tamanho e plataformas.
+- https://github.com/The-Vibe-Company/quivr/tree/v1-final
+- O pacote Python V1 e seu histórico de versões.
+- https://www.thevibecompany.co/en/portfolio/quivr
+- Página do Quivr da The Vibe Company
+- Descrição, história e status de produção segundo a desenvolvedora.
+- [AnythingLLM vs. PrivateGPT vs. Open WebUI para RAG](/pt/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — plataformas auto-hospedadas de chat com documentos comparadas.
+- [Converse localmente com 1.000 PDFs](/pt/power-local-llm/chat-with-1000-pdfs-locally) — um chat com documentos com interface funcionando.
+- [Diretório de software de IA local](/pt/directory) — o catálogo de ferramentas de IA local.
+- المطورون والفرق الذين يقيّمون Quivr للبحث والتنبيهات على المستندات الواردة، والقراء الذين ما زالوا يرونه تطبيق دردشة "دماغاً ثانياً" مستضافاً ذاتياً
+- مراجعة Quivr: "الدماغ الثاني" صار محرك بحث وتنبيهات
+- مراجعة Quivr: الإصدار V2 محرك بحث وتنبيهات
+- ما زالت أوصاف كثيرة تعرض Quivr كواجهة دردشة لملفاتك أو كمكتبة RAG باسم quivr-core. المستودع الحالي ليس أياً منهما: حلّ Quivr V2 محل ذلك الكود وصار محركاً مستضافاً ذاتياً للبحث والتنبيهات على تدفق من المحتوى.
+- أصبح Quivr V2 محركاً مستضافاً ذاتياً برخصة MIT للبحث في المستندات والتنبيهات، لا تطبيق دردشة. نشرح التثبيت والقيود ومصير الإصدار V1.
+- Quivr محرك مفتوح المصدر (MIT) يجعل المستندات والصور الواردة قابلة للبحث وينبّه تطبيقك عندما يطابق محتوى جديد قاعدة محددة. لم يعد تطبيق دردشة "دماغاً ثانياً" ولا مكتبة Python باسم quivr-core، وتطويره نشط: آخر التزام بتاريخ 12 ديسمبر 2026.
+- Quivr V2 محرك مستضاف ذاتياً برخصة MIT: ترسل المستندات عبر واجهة HTTP API أو تربط مصدراً، ثم تبحث بالكلمات أو بالمعنى، وتتلقى تنبيهات عندما يطابق محتوى جديد قاعدة. آخر التزام بتاريخ 12 ديسمبر 2026. مكتبة quivr-core القديمة (V1) محفوظة تحت الوسم v1-final.
+- محرك مستضاف ذاتياً مع HTTP API، يعمل عبر Docker Compose
+- بحث بالكلمات المفتاحية وبالمعنى وبحث هجين (الهجين هو الافتراضي)
+- تنبيهات بالمحتوى الجديد تصل إلى تطبيقك عبر webhooks موقّعة
+- رخصة MIT؛ أحدث إصدار v2.29.1 (10 ديسمبر 2026)
+- آخر التزام: 12 ديسمبر 2026
+- الإصدار V1 (quivr-core، Apache 2.0) محفوظ تحت الوسم v1-final
+- كيف تثبّت Quivr وتستضيفه بنفسك؟
+- النقاط الرئيسية — Quivr في 2026
+- Quivr محرك مستضاف ذاتياً برخصة MIT للبحث والتنبيهات على المستندات والصور الواردة، وآخر التزام فيه بتاريخ 12 ديسمبر 2026.
+- تصف المقالات القديمة Quivr بأنه "دماغ ثانٍ" في المتصفح أو مكتبة RAG بلغة Python. أما اليوم فهو خادم تشغّله بنفسك وتربط به تطبيقك أو خلاصاتك أو وكيل ذكاء اصطناعي.
+- رخصة MIT — المستودع هو [github.com/The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr)، وإليه تُحوَّل روابط QuivrHQ القديمة
+- تطوير نشط: آخر التزام 12 ديسمبر 2026، وأحدث إصدار v2.29.1 بتاريخ 10 ديسمبر 2026
+- الإصدار V2 قاعدة كود جديدة: صدر 2.0.0 في 29 أكتوبر 2026
+- يعيد المقاطع المطابقة ويرسل التنبيهات، وليس مساعد دردشة يصوغ الإجابات
+- تشغيله يتطلب Docker وعدة خدمات، ولا يكفي أمر pip install واحد
+- إن أردت تطبيقاً جاهزاً للدردشة مع المستندات فانظر في AnythingLLM
+- إن أردت رفع ملفات في المتصفح والدردشة معها، فإن Quivr V2 لم يُصمَّم لذلك. لم تشغّل PromptQuorum الإصدار Quivr V2؛ تستند هذه المراجعة إلى المستودع والوثائق.
+- نعم. مستودع GitHub غير مؤرشف، وآخر التزام فيه بتاريخ 12 ديسمبر 2026، ونُشر الإصدار v2.29.1 في 10 ديسمبر 2026.
+- الذي تغيّر هو المنتج. كود V1، الذي كان آخر التزام فيه في 19 يونيو 2025، حلّ محله Quivr V2 على الفرع الرئيسي. تحتفظ الشركة المطوّرة The Vibe Company بالإصدار V1 تحت [الوسم v1-final](https://github.com/The-Vibe-Company/quivr/tree/v1-final) وتصف Quivr بأنه محركها مفتوح المصدر.
+- MIT منذ 28 سبتمبر 2026؛ كود V1 برخصة Apache 2.0
+- محفوظ تحت الوسم v1-final، آخر التزام 19 يونيو 2025
+- quivr-core 0.0.26، نُشرت في 10 ديسمبر 2024 (V1)
+- تقتصر إصلاحات الأمان على أحدث إصدار 2.x، ولا تَعِد سياسة الأمان بزمن استجابة. خطّط للترقية بانتظام.
+- Quivr محرك مفتوح المصدر يحوّل تدفق المستندات والصور إلى بحث وتنبيهات. يرسل تطبيقك المحتوى عبر HTTP API أو يجمعه ملحق مصدر، ثم يفهرسه Quivr لتبحث فيه أو تُنبَّه بشأنه.
+- المصادر: تطبيقك عبر API، وخلاصات RSS وAtom، وبريد Microsoft 365، وقوائم X، وتخزين الكائنات
+- البحث: بالكلمات أو بالمعنى أو كليهما، مع المقطع المطابق ومستنده وإصداره
+- التنبيهات: قواعد الكلمات تعمل محلياً، أما القواعد المكتوبة بلغة عادية فتستخدم خدمة تصنيف أو متجهات محلية
+- الوكلاء: خادم MCP يتيح لوكلاء الذكاء الاصطناعي البحث في مجموعاتك والاستشهاد بالمقاطع
+- السجل: المستند المصحَّح يصبح إصداراً جديداً بدل الكتابة فوق النص القديم
+- المكوّنات: API وworker بلغة Go مع PostgreSQL وتخزين متوافق مع S3 وTemporal وWeaviate
+- وفق The Vibe Company بدأ Quivr عام 2023 وأوصل مؤسسيه إلى Y Combinator (W24). يحوّل quivr.com الآن إلى صفحة Quivr لدى الشركة.
+- ما أنواع المستندات والنماذج وقواعد المتجهات التي يدعمها Quivr؟
+- يقرأ Quivr النص العادي مباشرة، ويستخدم ملحقات لملفات PDF وNewsML-G2 والبيانات الوصفية للصور. تُحوَّل النصوص إلى متجهات بنموذج EmbeddingGemma 2 وتُفهرس في Weaviate.
+- تُقرأ الملفات النصية مباشرة؛ واستخراج PDF يشمل النص القابل للتحديد فقط دون OCR للملفات الممسوحة
+- الصور: بيانات JPEG وPNG وWebP الوصفية؛ والبحث في الصور بالمعنى يحتاج إلى نقطة تضمين تعمل على GPU
+- الصوت: يوجد ملحق تفريغ صوتي غير مفعّل افتراضياً ويحتاج إلى نقطة متوافقة مع OpenAI؛ ولا بحث في الفيديو
+- التضمين: EmbeddingGemma 2، ويعمل للنص على CPU في الإعداد القياسي
+- فهرس المتجهات: Weaviate؛ الملفات في تخزين متوافق مع S3 والسجلات في PostgreSQL
+- إعادة الترتيب: ملحقا HTTP وJev تجريبيان وغير مفعّلين افتراضياً
+- الحدود الموثقة: 1 MiB لكل مستند في الطلب، و100 مستند أو 10 MiB لكل دفعة، و1 GiB لكل ملف مرفوع، و256 KiB من النص المفهرس لكل إصدار، و50 نتيجة لكل بحث.
+- كيف تثبّت Quivr وتستضيفه بنفسك؟
+- للتجربة الأولى على جهازك تشغّل Quivr من نسخة من المستودع باستخدام Make وDocker. وللخوادم يتضمن كل إصدار حزمة Docker Compose.
+- تحتاج إلى Linux x86-64 أو Mac بمعالج Apple Silicon مع Git وMake وDocker مع Compose v2 وإصدار Go المحدد في go.mod وPython 3.12 وcurl وjq. على Mac فعّل محاكاة x86-64 في Docker Desktop.
+- نفّذ git clone https://github.com/The-Vibe-Company/quivr.git ثم cd quivr و make dev. ينزّل التشغيل الأول نحو 1 GB ويعمل على CPU.
+- حمّل عنوان API المحلي ومفتاحه إلى الطرفية بالأمر eval "$(make -s env)".
+- أنشئ مجموعة عبر POST /v0/corpora، ثم أرسل مستنداً عبر POST /v0/records وتحقق من إيصاله حتى يصبح قابلاً للبحث.
+- ابحث عبر POST /v0/search بوضع lexical أو semantic أو hybrid. يوقف make down الخدمات ويحتفظ بالبيانات.
+- للخادم استخدم حزمة Compose من إصدار على GitHub: ‏Linux amd64 وCompose 2.24 أو أحدث و16 GiB RAM و4 أنوية على الأقل. نفّذ python3 setup.py init ثم python3 setup.py prepare ثم docker compose up -d.
+- هل أحتاج إلى خادم أو Docker لتشغيل Quivr؟
+- تحتاج إلى Docker. يتكون Quivr V2 من API وworker وعدة خدمات تخزين وفهرسة تبدأ معاً عبر Docker Compose. يكفي حاسوب محمول للتجربة، وتصف الوثائق حزمة الجهاز الواحد بأنها إعداد للتقييم دون إتاحة عالية.
+- هل يعمل Quivr دون اتصال بالإنترنت؟
+- تشرح الوثائق إعداداً دون اتصال: جهّز النموذج ونزّل الصور أولاً ثم اضبط QUIVR_OFFLINE=1. أما تنبيهات المعنى التي تعتمد على مصنِّف خارجي فتحتاج إلى تلك الخدمة ولن تعمل دون اتصال.
+- يناسب Quivr V2 الفرق التي يصلها محتوى متواصل وتريد البحث فيه وتلقي التنبيهات من برمجياتها. وهو ليس تطبيقاً للمستخدم النهائي.
+- كنت تجمع باستمرار أخباراً أو بريداً أو منشورات أو ملفات وتريد فهرساً قابلاً للبحث
+- أردت تنبيهات بالكلمات أو بالمعنى تُرسل إلى نظامك عبر webhooks
+- أردت أن يبحث وكيل ذكاء اصطناعي في مستنداتك عبر MCP ويستشهد بالمقاطع
+- كنت قادراً على تشغيل نشر Docker متعدد الخدمات
+- أردت دردشة جاهزة مع مستنداتك في المتصفح
+- احتجت إلى OCR لملفات PDF الممسوحة أو البحث داخل الفيديو
+- احتجت إلى حسابات مستخدمين أو حصص أو فوترة: على تطبيقك توفيرها
+- أردت إبقاء تكامل quivr-core كما هو: ذاك V1 وليس الكود الحالي
+- تعالج الأدوات التالية مشكلة قريبة بشكل مختلف. يستهدف AnythingLLM وKhoj وPrivateGPT الدردشة مع المستندات. وقد مضى على آخر التزام في Khoj أكثر من ثلاثة أشهر.
+- [Quivr](https://github.com/The-Vibe-Company/quivr)
+- محرك بحث وتنبيهات عبر API
+- البحث والتنبيه على المحتوى الوارد
+- تطبيق دردشة لسطح المكتب وDocker
+- "دماغ ثانٍ" شخصي مع أتمتة
+- أسئلة على المستندات بنماذج محلية
+- أخطاء شائعة عند تقييم Quivr الآن
+- تنشأ معظم الأخطاء من القراءة عن Quivr وتثبيت Quivr آخر.
+- الخطأ 1: توقّع تطبيق دردشة "دماغ ثانٍ"
+- تطبيق الويب ذو الـ brains والدردشة الذي تصفه مقالات كثيرة ليس في الفرع الرئيسي. يقدّم Quivr V2 واجهة API وسطر أوامر وعرض ويب اختيارياً للمراقبة.
+- الخطأ 2: اتباع دروس quivr-core على المستودع الحالي
+- ما زال pip install quivr-core يثبّت مكتبة V1 من PyPI (الإصدار 0.0.26، ويتطلب Python 3.11 أو أحدث). لا تنطبق تلك الدروس على V2، والكود المقابل تحت الوسم v1-final.
+- الخطأ 3: توقّع أن تغطي التنبيهات أو البحث كل شيء
+- التنبيه الجديد لا يقيّم إلا المستندات الواردة بعد تفعيله، وتنبيهات الكلمات تطابق الكلمة كاملة دون اشتقاق، وملفات PDF الممسوحة تحتاج إلى OCR قبل رفعها.
+- نعم. آخر التزام بتاريخ 12 ديسمبر 2026، وصدر v2.29.1 في 10 ديسمبر 2026. المُصان هو Quivr V2 وليس مكتبة quivr-core القديمة.
+- هل Quivr تطبيق دردشة "دماغ ثانٍ" مستضاف ذاتياً؟
+- لم يعد كذلك. Quivr V2 محرك بحث وتنبيهات يُستخدم عبر HTTP API، ويعيد مقاطع من مستنداتك بدل الدردشة معك. يتضمن عرض الويب وكيل بحث اختيارياً يبقى معطلاً ما لم تضبط نقطة نموذج.
+- الكود الحالي برخصة MIT، وكود V1 تحت الوسم v1-final برخصة Apache 2.0.
+- هل يحتاج Quivr إلى LLM محلي أو Ollama؟
+- البحث لا يحتاج إلى LLM. يستخدم نموذج التضمين EmbeddingGemma 2 الذي يعمل محلياً للنص. ولا تذكر وثائق V2 تكاملاً مع Ollama.
+- ما أنواع الملفات التي يقبلها Quivr؟
+- النص العادي مباشرة، وعبر ملحقات: PDF بنص قابل للتحديد وNewsML-G2 وبيانات صور JPEG وPNG وWebP الوصفية. ملفات PDF الممسوحة تحتاج إلى OCR أولاً.
+- ما قاعدة المتجهات التي يستخدمها Quivr؟
+- Weaviate، مع PostgreSQL للسجلات وتخزين متوافق مع S3 للملفات. أما دعم PGVector وFAISS المتداول فيخص V1.
+- AnythingLLM وKhoj تطبيقان تفتحهما للدردشة. أما Quivr فبنية تحتية: يجمع المحتوى ويفهرسه وينبّه برمجياتك عند التطابق.
+- هل يمكنني استخدام quivr-core بعد؟
+- نعم. الحزمة ما زالت على PyPI بالإصدار 0.0.26، وكود V1 تحت الوسم v1-final. التطوير الجديد في V2، وسياسة الأمان تغطي أحدث 2.x فقط.
+- هل Quivr V2 جاهز للإنتاج؟
+- المصدران الرسميان مختلفان. تقول الوثائق إن HTTP API مستقرة عبر إصدارات 2.x، بينما تقول صفحة Quivr لدى المطوّر إن V2 في مرحلة التقييم. اختبره بمحتواك وحِملك قبل الاعتماد عليه.
+- هل يرسل Quivr مستنداتي إلى أي جهة؟
+- في الإعداد المحلي الافتراضي يبقى نص المستند داخل تثبيتك. وقد ترسله ملحقات تضبطها إلى الخارج، مثل تنبيهات يقيّمها TypeSafe Jev أو نقطة تضمين بعيدة.
+- هل يناسب Quivr شركة صغيرة؟
+- فقط مع وجود كادر تقني. لا يوفر Quivr حسابات مستخدمين ويحتاج إلى من يدير خدمات Docker والنسخ الاحتياطي والترقيات. للدردشة الجاهزة مع المستندات يعد AnythingLLM بداية أبسط.
+- https://github.com/The-Vibe-Company/quivr
+- The-Vibe-Company/quivr على GitHub
+- المستودع وملف README وسجل التغييرات ورخصة MIT.
+- https://docs.quivr.thevibecompany.co
+- التثبيت والبحث والتنبيهات والملحقات.
+- https://docs.quivr.thevibecompany.co/reference/known-limits
+- الصيغ المدعومة وحدود الحجم والمنصات.
+- https://github.com/The-Vibe-Company/quivr/tree/v1-final
+- Quivr V1 (الوسم v1-final)
+- حزمة Python للإصدار V1 وسجل إصداراتها.
+- https://www.thevibecompany.co/en/portfolio/quivr
+- صفحة Quivr لدى The Vibe Company
+- وصف المطوّر وتاريخ المشروع وحالة الإنتاج.
+- [AnythingLLM وPrivateGPT وOpen WebUI في RAG](/ar/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — مقارنة منصات دردشة مستندات قابلة للاستضافة الذاتية.
+- [الدردشة محلياً مع 1,000 ملف PDF](/ar/power-local-llm/chat-with-1000-pdfs-locally) — إعداد دردشة مع المستندات بواجهة عاملة.
+- [دليل برمجيات الذكاء الاصطناعي المحلي](/ar/directory) — فهرس أدوات الذكاء الاصطناعي المحلي.
+- 들어오는 문서의 검색과 알림에 Quivr를 검토하는 개발자와 팀, 그리고 Quivr를 아직 자체 호스팅 "세컨드 브레인" 채팅 앱으로 알고 있는 독자
+- Quivr 리뷰: "세컨드 브레인"은 이제 검색 엔진입니다
+- Quivr 리뷰: V2는 자체 호스팅 검색·알림 엔진입니다
+- 많은 소개 글이 아직도 Quivr를 내 파일용 채팅 화면이나 RAG 라이브러리 quivr-core로 설명합니다. 현재 저장소는 둘 다 아닙니다. Quivr V2가 그 코드를 대체했으며, 지금은 콘텐츠 흐름을 검색하고 알림을 보내는 자체 호스팅 엔진입니다.
+- Quivr V2는 MIT 라이선스의 자체 호스팅 엔진으로, 문서 검색과 알림을 담당하며 채팅 앱이 아닙니다. 설치 방법과 제한, V1 코드의 현재 위치를 정리합니다.
+- Quivr는 들어오는 문서와 이미지를 검색할 수 있게 하고, 새 콘텐츠가 규칙에 맞으면 애플리케이션에 알리는 오픈 소스(MIT) 엔진입니다. 더 이상 "세컨드 브레인" 채팅 앱도, Python 라이브러리 quivr-core도 아니며 개발이 활발합니다. 마지막 커밋은 2026년 12월 12일입니다.
+- Quivr V2는 MIT 라이선스의 자체 호스팅 엔진입니다. HTTP API로 문서를 보내거나 소스를 연결하고, 키워드나 의미로 검색하며, 새 콘텐츠가 규칙에 맞으면 알림을 받습니다. 마지막 커밋은 2026년 12월 12일입니다. 이전 라이브러리 quivr-core(V1)는 v1-final 태그에 보존되어 있습니다.
+- Docker Compose로 시작하는 HTTP API 기반 자체 호스팅 엔진입니다
+- 키워드, 의미, 하이브리드 검색을 지원합니다(기본값은 하이브리드)
+- 새 콘텐츠 알림을 서명된 webhook으로 애플리케이션에 보냅니다
+- MIT 라이선스, 최신 릴리스 v2.29.1(2026년 12월 10일)
+- V1(quivr-core, Apache 2.0)은 v1-final 태그에 보존되어 있습니다
+- Quivr는 들어오는 문서와 이미지를 검색하고 알림을 보내는 MIT 라이선스 자체 호스팅 엔진이며, 마지막 커밋은 2026년 12월 12일입니다.
+- 예전 글은 Quivr를 브라우저의 "세컨드 브레인"이나 Python RAG 라이브러리로 설명합니다. 지금은 직접 운영하는 서버이며, 여기에 애플리케이션, 피드, AI 에이전트를 연결합니다.
+- MIT 라이선스 — 저장소는 [github.com/The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr)이며, 이전 QuivrHQ 링크는 이곳으로 연결됩니다
+- 개발이 활발합니다. 마지막 커밋 2026년 12월 12일, 최신 릴리스 v2.29.1은 2026년 12월 10일입니다
+- V2는 새 코드베이스이며 2.0.0은 2026년 10월 29일에 나왔습니다
+- 일치하는 구절을 돌려주고 알림을 보낼 뿐, 답변을 작성하는 채팅 도우미가 아닙니다
+- 운영에는 Docker와 여러 서비스가 필요하며 pip install 한 번으로 끝나지 않습니다
+- 바로 쓰는 문서 채팅 앱을 원하면 AnythingLLM을 검토하십시오
+- 브라우저에서 파일을 올리고 대화하려는 용도라면 Quivr V2는 그렇게 설계되지 않았습니다. PromptQuorum은 Quivr V2를 실행해 보지 않았으며, 이 리뷰는 저장소와 문서를 바탕으로 합니다.
+- 그렇습니다. GitHub 저장소는 보관 처리되지 않았고, 마지막 커밋은 2026년 12월 12일이며, v2.29.1 릴리스는 2026년 12월 10일에 공개되었습니다.
+- 달라진 것은 제품입니다. 마지막 커밋이 2025년 6월 19일인 V1 코드는 main 브랜치에서 Quivr V2로 대체되었습니다. 개발사 The Vibe Company는 V1을 [v1-final 태그](https://github.com/The-Vibe-Company/quivr/tree/v1-final)에 보존하고, Quivr를 자사의 오픈 소스 엔진이라고 설명합니다.
+- 2026년 9월 28일부터 MIT, V1 코드는 Apache 2.0
+- v1-final 태그에 보존, 마지막 커밋 2025년 6월 19일
+- quivr-core 0.0.26, 2024년 12월 10일 게시(V1)
+- 보안 수정은 최신 2.x 릴리스만 대상으로 하며, 보안 정책은 응답 시간을 약속하지 않습니다. 정기적인 업그레이드를 계획하십시오.
+- Quivr는 문서와 이미지의 흐름을 검색과 알림으로 바꾸는 오픈 소스 엔진입니다. 애플리케이션이 HTTP API로 콘텐츠를 보내거나 소스 플러그인이 수집하면, Quivr가 색인하여 검색하거나 알림을 받을 수 있게 합니다.
+- 소스: API를 통한 자체 애플리케이션, RSS와 Atom 피드, Microsoft 365 메일, X 목록, 객체 저장소
+- 검색: 키워드, 의미 또는 둘 다를 지원하며 일치 구절을 문서·버전과 함께 반환합니다
+- 알림: 키워드 규칙은 로컬에서 실행되고, 일상어로 쓴 규칙은 분류 서비스나 로컬 벡터를 사용합니다
+- 에이전트: MCP 서버를 통해 AI 에이전트가 컬렉션을 검색하고 구절을 인용합니다
+- 이력: 정정된 문서는 이전 본문을 덮어쓰지 않고 새 버전이 됩니다
+- 구성: Go로 만든 API와 worker, PostgreSQL, S3 호환 저장소, Temporal, Weaviate
+- The Vibe Company에 따르면 Quivr는 2023년에 시작되었고 창업자들은 Quivr로 Y Combinator(W24)에 참여했습니다. quivr.com은 현재 이 회사의 Quivr 페이지로 연결됩니다.
+- Quivr는 어떤 문서, 모델, 벡터 저장소를 지원합니까?
+- Quivr는 일반 텍스트를 직접 읽고, PDF, NewsML-G2, 이미지 메타데이터는 플러그인으로 처리합니다. 텍스트는 EmbeddingGemma 2로 임베딩해 Weaviate에 색인합니다.
+- 텍스트 파일은 직접 읽습니다. PDF는 선택 가능한 글자만 추출하며 스캔본 OCR은 없습니다
+- 이미지: JPEG, PNG, WebP 메타데이터를 읽습니다. 의미 기반 이미지 검색에는 GPU 임베딩 엔드포인트가 필요합니다
+- 오디오: 전사 플러그인이 있지만 기본 비활성화이며 OpenAI 호환 엔드포인트가 필요합니다. 동영상 검색은 없습니다
+- 임베딩: EmbeddingGemma 2이며 표준 설치에서 텍스트는 CPU에서 처리합니다
+- 벡터 색인: Weaviate. 파일은 S3 호환 저장소, 레코드는 PostgreSQL에 저장합니다
+- 재순위화: HTTP와 Jev 재순위 플러그인은 실험 단계이며 기본 비활성화입니다
+- 문서에 명시된 한도는 요청당 문서 1 MiB, 배치당 100개 또는 10 MiB, 업로드 파일당 1 GiB, 버전당 색인 텍스트 256 KiB, 검색당 결과 50개입니다.
+- Quivr는 어떻게 설치하고 자체 호스팅합니까?
+- 내 컴퓨터에서 처음 시험할 때는 저장소를 받아 Make와 Docker로 실행합니다. 서버용으로는 릴리스마다 Docker Compose 번들이 제공됩니다.
+- Linux x86-64 또는 Apple Silicon Mac에 Git, Make, Compose v2가 포함된 Docker, go.mod에 명시된 Go, Python 3.12, curl, jq를 준비합니다. Mac에서는 Docker Desktop의 x86-64 에뮬레이션을 켭니다.
+- git clone https://github.com/The-Vibe-Company/quivr.git 을 실행한 뒤 cd quivr, make dev를 실행합니다. 첫 시작 때 약 1 GB를 내려받으며 CPU에서 동작합니다.
+- eval "$(make -s env)" 로 로컬 API 주소와 키를 셸에 불러옵니다.
+- POST /v0/corpora로 컬렉션을 만들고 POST /v0/records로 문서를 보낸 뒤, 검색 가능해질 때까지 접수 결과를 확인합니다.
+- POST /v0/search를 lexical, semantic, hybrid 모드로 호출합니다. make down은 서비스를 중지하고 데이터는 유지합니다.
+- 서버에는 GitHub 릴리스의 Compose 번들을 사용합니다. Linux amd64, Compose 2.24 이상, RAM 16 GiB와 CPU 4코어 이상이 필요합니다. python3 setup.py init, python3 setup.py prepare, docker compose up -d 순으로 실행합니다.
+- Quivr를 실행하려면 서버나 Docker가 필요합니까?
+- Docker가 필요합니다. Quivr V2는 API, worker, 여러 저장·색인 서비스로 구성되며 Docker Compose로 함께 시작합니다. 시험용으로는 노트북이면 충분합니다. 문서는 단일 머신 번들을 고가용성이 없는 평가용 구성으로 설명합니다.
+- 문서에 오프라인 구성 방법이 있습니다. 먼저 모델을 준비하고 이미지를 받은 뒤 QUIVR_OFFLINE=1을 설정합니다. 외부 분류기를 쓰는 의미 알림은 해당 서비스가 필요하므로 오프라인에서는 동작하지 않습니다.
+- Quivr V2는 콘텐츠가 계속 들어오고, 자체 소프트웨어에서 검색하고 알림을 받으려는 팀에 맞습니다. 최종 사용자용 앱은 아닙니다.
+- 뉴스, 메일, 게시물, 파일을 계속 수집해 검색 가능한 색인이 필요한 경우
+- 키워드나 의미 알림을 webhook으로 자체 시스템에 보내려는 경우
+- AI 에이전트가 MCP로 문서를 검색하고 구절을 인용하게 하려는 경우
+- 여러 서비스로 된 Docker 배포를 운영할 수 있는 경우
+- 브라우저에서 바로 쓰는 문서 채팅을 원하는 경우
+- 스캔 PDF의 OCR이나 동영상 내용 검색이 필요한 경우
+- 사용자 계정, 할당량, 과금이 필요한 경우(애플리케이션이 제공해야 합니다)
+- quivr-core 연동을 그대로 유지하려는 경우(그것은 V1이며 현재 코드가 아닙니다)
+- 아래 도구는 비슷한 문제를 다른 형태로 해결합니다. AnythingLLM, Khoj, PrivateGPT는 문서와 대화하는 용도입니다. Khoj의 마지막 커밋은 3개월이 넘었습니다.
+- [Quivr](https://github.com/The-Vibe-Company/quivr)
+- 대부분의 실수는 한 Quivr를 읽고 다른 Quivr를 설치하는 데서 생깁니다.
+- 실수 1: "세컨드 브레인" 채팅 앱을 기대하기
+- 많은 글에 나오는 brain과 채팅이 있는 웹 앱은 main 브랜치에 없습니다. Quivr V2는 API, 명령줄, 선택형 모니터링 웹 데모를 제공합니다.
+- 실수 2: quivr-core 튜토리얼을 현재 저장소에 적용하기
+- pip install quivr-core는 여전히 PyPI의 V1 라이브러리(0.0.26, Python 3.11 이상)를 설치합니다. 해당 튜토리얼은 V2에 적용되지 않으며, 맞는 소스는 v1-final 태그에 있습니다.
+- 실수 3: 알림이나 검색이 모든 것을 다룬다고 생각하기
+- 새 알림은 켠 뒤에 도착한 문서만 판단하고, 키워드 알림은 어간 처리 없이 단어 전체를 비교하며, 스캔 PDF는 올리기 전에 OCR이 필요합니다.
+- 그렇습니다. 마지막 커밋은 2026년 12월 12일이며 v2.29.1은 2026년 12월 10일에 나왔습니다. 유지보수되는 것은 Quivr V2이고 이전 quivr-core 라이브러리가 아닙니다.
+- Quivr는 자체 호스팅 "세컨드 브레인" 채팅 앱입니까?
+- 이제는 아닙니다. Quivr V2는 HTTP API로 사용하는 검색·알림 엔진이며, 대화하는 대신 문서의 구절을 돌려줍니다. 웹 데모에는 선택형 리서치 에이전트가 있으며 모델 엔드포인트를 설정하지 않으면 꺼져 있습니다.
+- 현재 코드는 MIT입니다. v1-final 태그의 V1 코드는 Apache 2.0입니다.
+- Quivr에는 로컬 LLM이나 Ollama가 필요합니까?
+- 검색에는 LLM이 필요 없습니다. 텍스트는 로컬에서 동작하는 임베딩 모델 EmbeddingGemma 2를 사용합니다. V2 문서에는 Ollama 연동 설명이 없습니다.
+- 일반 텍스트는 직접, 선택 가능한 글자가 있는 PDF, NewsML-G2, JPEG·PNG·WebP 이미지 메타데이터는 플러그인으로 처리합니다. 스캔 PDF는 먼저 OCR이 필요합니다.
+- Quivr는 어떤 벡터 데이터베이스를 사용합니까?
+- Weaviate를 사용하며 레코드는 PostgreSQL, 파일은 S3 호환 저장소에 둡니다. 자주 언급되는 PGVector와 FAISS 지원은 V1에 해당합니다.
+- Quivr는 AnythingLLM이나 Khoj와 어떻게 다릅니까?
+- AnythingLLM과 Khoj는 열어서 대화하는 앱입니다. Quivr는 콘텐츠를 수집하고 색인한 뒤 일치하면 소프트웨어에 알리는 인프라입니다.
+- 그렇습니다. 0.0.26 버전이 PyPI에 남아 있고 V1 소스는 v1-final 태그에 있습니다. 새 개발은 V2에서 이뤄지며 보안 정책은 최신 2.x만 다룹니다.
+- Quivr V2는 운영 환경에 쓸 수 있습니까?
+- 공식 출처 두 곳의 설명이 다릅니다. 문서는 HTTP API가 2.x 릴리스 전반에서 안정적이라고 하고, 개발사의 Quivr 페이지는 V2가 평가 단계라고 합니다. 의존하기 전에 자체 콘텐츠와 부하로 시험하십시오.
+- 기본 로컬 설치에서는 문서 본문이 설치 환경에 남습니다. 설정한 플러그인이 외부로 보낼 수 있으며, TypeSafe Jev가 판단하는 알림이나 원격 임베딩 엔드포인트가 그 예입니다.
+- 기술 인력이 있을 때만 그렇습니다. 사용자 계정 기능이 없고 Docker 서비스, 백업, 업그레이드를 관리할 사람이 필요합니다. 바로 쓰는 문서 채팅이라면 AnythingLLM이 시작하기 쉽습니다.
+- https://github.com/The-Vibe-Company/quivr
+- GitHub의 The-Vibe-Company/quivr
+- 저장소, README, 변경 기록, MIT 라이선스.
+- https://docs.quivr.thevibecompany.co
+- https://docs.quivr.thevibecompany.co/reference/known-limits
+- https://github.com/The-Vibe-Company/quivr/tree/v1-final
+- https://www.thevibecompany.co/en/portfolio/quivr
+- The Vibe Company의 Quivr 페이지
+- [AnythingLLM·PrivateGPT·Open WebUI RAG 비교](/ko/power-local-llm/anythingllm-vs-privategpt-vs-openwebui-rag) — 배포 가능한 자체 호스팅 문서 채팅 플랫폼을 비교합니다.
+- [PDF 1,000개와 로컬에서 대화하기](/ko/power-local-llm/chat-with-1000-pdfs-locally) — 화면이 있는 문서 채팅 구성입니다.
+- [로컬 AI 소프트웨어 디렉터리](/ko/directory) — 로컬 AI 도구 목록입니다.

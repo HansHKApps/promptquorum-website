@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // enterprise orchestration SDK (C#/Python/Java) — depends entirely on the connected model backend (Ollama, LM Studio, OpenAI API, etc.); no fixed hardware floor documented at learn.microsoft.com/semantic-kernel. Verified 2026-09-13
-  stars: 28528,
+  stars: 28874,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['build'],
@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, ollama: true, mcp: true, memory: true, multiAgent: true, toolCalling: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-11', // GitHub API (latest release or push, whichever is newer), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/microsoft/semantic-kernel',
 }

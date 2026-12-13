@@ -14,14 +14,14 @@ export const app: ToolRecord = {
   platforms: ['mac', 'win', 'linux'],
   worksWith: null,
   engine: 'external',
-  license: 'Apache 2.0',
+  license: 'Not stated', // blackbox.ai/cli says "open source" without naming a license; older npm package @blackbox_ai/blackbox-cli 1.0.2 ships a GPL-3.0 LICENSE file (read 2026-12-13); current v2 build unconfirmed
   price: 'freemium',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // per docs.blackbox.ai/features/blackbox-cli/getting-started: requires only Node.js 20+, a terminal, and a Blackbox account/API key — a cloud-API client with no local inference, no GPU need; verified 2026-09-13
   stars: null,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['code', 'chat'],
-  url: 'blackbox.ai/cli', // corrected 2026-09-04: github.com/Blackboxai/blackbox 404s; product is closed-source, no public repo
+  url: 'blackbox.ai/cli', // corrected 2026-09-04: github.com/Blackboxai/blackbox 404s; no public repo found
   tagline: {
     en: 'Terminal code generation and chat from your shell',
     de: 'Terminal-Codegenerierung und Chat aus Ihrer Shell',
@@ -36,5 +36,6 @@ export const app: ToolRecord = {
   reviewSlug: 'blackbox-ai-cli-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { mcp: true, agentMode: true },
+  // lastUpstreamUpdate left unset: the current v2 installer publishes no release date; npm 1.0.2 (2026-01-20) is the older distribution.
   lastVerifiedDate: null, // TODO: not derivable from source article
 }

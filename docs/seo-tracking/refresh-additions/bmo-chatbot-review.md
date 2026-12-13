@@ -1,0 +1,579 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- ⚠️ **No update since September 12, 2024: BMO Chatbot has been quiet for more than two years and may be unmaintained. Check the project before relying on it.** **BMO Chatbot is a free, MIT-licensed community plugin for the Obsidian notes app** that adds a lightweight AI chat sidebar scoped to the cur
+-  stars, per the [GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). It supports self-hosted local models through [Ollama](https://ollama.com) and [LM Studio](https://lmstudio.ai), plus cloud providers including OpenAI, Anthropic, Google Gemini, Mistral AI, and OpenRouter, with n
+- GitHub repository (github.com/longy2k/obsidian-bmo-chatbot) shows 
+- It puts a simple chat panel next to whatever note you have open in Obsidian, so you can ask questions about that note or brainstorm inside it without leaving the app. You can point it at a model on your own computer through Ollama or LM Studio instead of a cloud API, but the project itself looks pau
+- GitHub repository ([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)) shows 
+- BMO Chatbot is an independent, open-source community plugin distributed through Obsidian\'s Community Plugins catalog. **Its most recent tagged release is v2.3.3, published July 25, 2024**, and its [GitHub commit history](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main) shows no commits
+- The repository\'s commit history shows no further code changes for more than two years, which is a meaningful signal for anyone evaluating whether to depend on this plugin for an ongoing workflow.
+- This review deliberately leads with the maintenance gap because it changes the practical recommendation: the plugin still works as of this review\'s testing, but a gap of more than two years with 53 open issues (pull requests not counted, per the repository\'s issue tracker) means bug fixes and comp
+- **Note-scoped chat sidebar** — a chat panel that references the content of your currently open note, for brainstorming or asking questions about that specific note; `/ref on` and `/ref off` switch the note reference on or off
+- **Cloud model providers**: OpenAI, Anthropic Claude, Google Gemini, Mistral AI, and OpenRouter, each requiring your own API key. Model lists differ: the direct Anthropic list is fixed in the code and every model on it is [retired on the Claude API](https://platform.claude.com/docs/en/about-claude/mo
+- **Chat and editor commands**: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop` in the chat, plus the `bmo` code block (BMO Generate) and Prompt Select Generate in the editor
+- Given the gap of more than two years in commits described above, verify the plugin still installs and enables cleanly on your current Obsidian version before adopting it for an important workflow, and check the repository\'s open issues for anything relevant to your setup.
+- GitHub star counts change regularly. The repository showed 
+-  stars when this review last checked it through the [GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Re-check that endpoint yourself for a current figure.
+- Mistake 5: Entering the LM Studio address in the Ollama field
+- LM Studio belongs under REST API Connection, for example `http://localhost:1234/v1`, with its local server started and CORS on, per the [project wiki](https://github.com/longy2k/obsidian-bmo-chatbot/wiki). The Ollama field defaults to `http://localhost:11434`, and the wiki asks for Ollama 0.1.42 or 
+- The plugin manifest lists `isDesktopOnly: false`, meaning it is designed to also run on Obsidian\'s iOS and Android apps, though mobile performance depends on which model provider you connect. On a phone, `localhost` means the phone itself, so reaching a model on your computer needs that computer\'s
+- Its repository (github.com/longy2k/obsidian-bmo-chatbot) showed 
+-  stars when last checked through the GitHub API.
+- Why do Claude models fail on BMO Chatbot\'s direct Anthropic connection?
+- Version 2.3.3 offers only a fixed list of seven older Claude model IDs on that connection, and Anthropic lists all seven as [retired on the Claude API](https://platform.claude.com/docs/en/about-claude/model-deprecations). PromptQuorum has not tested the connection. For a current Claude model, look a
+- What commands does the BMO bot support?
+- In the chat: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`. In the editor: the `bmo` code block (BMO Generate) and the Prompt Select Generate command.
+- Where is BMO Chatbot on GitHub?
+- The source code is at [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot) under the MIT license. The latest release there is v2.3.3 from July 25, 2024.
+- Live star and metadata used to verify the star figure cited in this review.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- Anthropic model deprecations
+- Retirement status of the Claude model IDs built into the plugin.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Setup steps for Ollama and LM Studio and the editor commands.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- BMO Chatbot on Obsidian Community
+- Plugin listing and download count.
+- ⚠️ **Kein Update seit dem 12. September 2024: Bei BMO Chatbot hat sich seit über zwei Jahren nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **BMO Chatbot ist ein kostenloses, MIT-lizenziertes Community-Plugin für die Notizen-App Obsidian**, das e
+-  Sterne. Es unterstützt selbst gehostete lokale Modelle über [Ollama](https://ollama.com) und [LM Studio](https://lmstudio.ai) sowie Cloud-Anbieter wie OpenAI, Anthropic, Google Gemini, Mistral AI und OpenRouter, ohne dass für den lokalen Weg eine Anmeldung nötig ist. Ein Fakt, den man vor der Insta
+- Das GitHub-Repository (github.com/longy2k/obsidian-bmo-chatbot) zeigt 
+- Es blendet neben der jeweils geöffneten Notiz in Obsidian ein einfaches Chat-Fenster ein, sodass man zu dieser Notiz Fragen stellen oder darin brainstormen kann, ohne die App zu verlassen. Man kann es über Ollama oder LM Studio mit einem Modell auf dem eigenen Rechner statt mit einer Cloud-API verbi
+- Das GitHub-Repository ([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)) zeigt 
+- BMO Chatbot ist ein unabhängiges, quelloffenes Community-Plugin, das über Obsidians Community-Plugins-Katalog vertrieben wird. **Das jüngste getaggte Release ist v2.3.3, veröffentlicht am 25. Juli 2024**, und der [GitHub-Commit-Verlauf](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main) z
+- Der Commit-Verlauf des Repositorys zeigt seit mehr als zwei Jahren keine weiteren Code-Änderungen mehr — ein wichtiges Signal für alle, die abwägen, ob sie sich für einen laufenden Workflow auf dieses Plugin verlassen wollen.
+- Diese Review stellt die Wartungslücke bewusst voran, weil sie die praktische Empfehlung verändert: Das Plugin funktioniert zum Zeitpunkt dieser Rezension weiterhin, doch eine Lücke von mehr als zwei Jahren bei gleichzeitig 53 offenen Issues (ohne Pull Requests, laut Issue-Tracker des Repositorys) be
+- **Notizbezogene Chat-Seitenleiste** — ein Chat-Fenster, das sich auf den Inhalt der aktuell geöffneten Notiz bezieht, zum Brainstormen oder für Fragen zu genau dieser Notiz; mit `/ref on` und `/ref off` schalten Sie den Notizbezug ein oder aus
+- **Cloud-Modellanbieter**: OpenAI, Anthropic Claude, Google Gemini, Mistral AI und OpenRouter, jeweils mit eigenem API-Schlüssel. Die Modelllisten unterscheiden sich: Die direkte Anthropic-Liste steht fest im Code und jedes Modell darauf ist [in der Claude-API abgeschaltet](https://platform.claude.co
+- **Chat- und Editor-Befehle**: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop` im Chat, dazu der Codeblock `bmo` (BMO Generate) und Prompt Select Generate im Editor
+- Angesichts der oben beschriebenen Lücke von mehr als zwei Jahren bei den Commits sollten Sie vor der Nutzung für einen wichtigen Workflow prüfen, ob sich das Plugin auf Ihrer aktuellen Obsidian-Version noch sauber installieren und aktivieren lässt, und die offenen Issues des Repositorys auf Relevanz
+- GitHub-Sternzahlen ändern sich regelmäßig. Bei der letzten Prüfung dieser Review zeigte das Repository 
+-  Sterne, abgerufen über die [GitHub-API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Prüfen Sie diesen Endpunkt selbst erneut für eine aktuelle Zahl.
+- Fehler 5: Die LM-Studio-Adresse in das Ollama-Feld eintragen
+- LM Studio gehört laut [Projekt-Wiki](https://github.com/longy2k/obsidian-bmo-chatbot/wiki) unter REST API Connection, zum Beispiel `http://localhost:1234/v1`, mit gestartetem lokalem Server und aktiviertem CORS. Das Ollama-Feld steht standardmäßig auf `http://localhost:11434`, und das Wiki verlangt 
+- Das Plugin-Manifest führt `isDesktopOnly: false`, das Plugin ist also auch für die iOS- und Android-Apps von Obsidian ausgelegt, wobei die mobile Leistung vom angebundenen Modellanbieter abhängt. Auf dem Smartphone bezeichnet `localhost` das Gerät selbst; für ein Modell auf Ihrem Computer brauchen S
+- Das Repository (github.com/longy2k/obsidian-bmo-chatbot) zeigte bei der letzten Prüfung über die GitHub-API 
+- Warum schlagen Claude-Modelle über die direkte Anthropic-Verbindung fehl?
+- Version 2.3.3 bietet bei dieser Verbindung nur eine feste Liste von sieben älteren Claude-Modell-IDs, und Anthropic führt alle sieben als [in der Claude-API abgeschaltet](https://platform.claude.com/docs/en/about-claude/model-deprecations). PromptQuorum hat die Verbindung nicht getestet. Für ein akt
+- Welche Befehle unterstützt der BMO-Bot?
+- Im Chat: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`. Im Editor: der Codeblock `bmo` (BMO Generate) und der Befehl Prompt Select Generate.
+- Wo liegt BMO Chatbot auf GitHub?
+- Der Quellcode liegt unter [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot) unter der MIT-Lizenz. Das neueste Release dort ist v2.3.3 vom 25. Juli 2024.
+- Live-Sternzahl und Metadaten, verwendet zur Verifizierung der in dieser Review genannten Sternzahl.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- Anthropic: abgekündigte Modelle
+- Status der im Plugin fest hinterlegten Claude-Modell-IDs.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Einrichtung von Ollama und LM Studio sowie Editor-Befehle.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- BMO Chatbot bei Obsidian Community
+- Plugin-Eintrag und Downloadzahl.
+- ⚠️ **Aucune mise à jour depuis le 12 septembre 2024 : BMO Chatbot est inactif depuis plus de deux ans et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **BMO Chatbot est un plugin communautaire gratuit, sous licence MIT, pour l\'application de prise de notes Obsidian**, q
+-  étoiles, selon l\'[API GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Il prend en charge des modèles locaux auto-hébergés via [Ollama](https://ollama.com) et [LM Studio](https://lmstudio.ai), ainsi que des fournisseurs cloud incluant OpenAI, Anthropic, Google Gemini, Mistral AI
+- Le dépôt GitHub (github.com/longy2k/obsidian-bmo-chatbot) affiche 
+- Il affiche un simple panneau de chat à côté de la note ouverte dans Obsidian, pour poser des questions à son sujet ou y réfléchir sans quitter l\'application. Vous pouvez le connecter à un modèle sur votre propre ordinateur via Ollama ou LM Studio plutôt qu\'à une API cloud, mais le projet lui-même 
+- Le dépôt GitHub ([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)) affiche 
+- BMO Chatbot est un plugin communautaire indépendant et open source, distribué via le catalogue Community Plugins d\'Obsidian. **Sa dernière release taguée est la v2.3.3, publiée le 25 juillet 2024**, et l\'[historique des commits GitHub](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main) 
+- L\'historique des commits du dépôt ne montre plus aucune modification de code depuis plus de deux ans, un signal important pour quiconque évalue s\'il doit dépendre de ce plugin pour un flux de travail continu.
+- Cette review met délibérément en avant cet écart de maintenance car il change la recommandation pratique : le plugin fonctionne toujours au moment de ce test, mais un écart de plus de deux ans avec 53 tickets ouverts (selon le suivi des tickets du dépôt au moment de cette review) signifie que les co
+- **Fournisseurs de modèles cloud** : OpenAI, Anthropic Claude, Google Gemini, Mistral AI et OpenRouter, chacun avec votre propre clé API. Les listes diffèrent : la liste Anthropic directe est figée dans le code et tous ses modèles sont [retirés de l\'API Claude](https://platform.claude.com/docs/en/ab
+- **Commandes de chat et d\'éditeur** : `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop` dans le chat, plus le bloc de code `bmo` (BMO Generate) et Prompt Select Generate dans l\'éditeur
+- Compte tenu de l\'écart de plus de deux ans dans les commits décrit ci-dessus, vérifiez que le plugin s\'installe et s\'active toujours correctement sur votre version actuelle d\'Obsidian avant de l\'adopter pour un flux de travail important, et consultez les tickets ouverts du dépôt pour tout ce qu
+- Les nombres d\'étoiles GitHub changent régulièrement. Le dépôt affichait 
+-  étoiles lors de la dernière vérification de cette review via l\'[API GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Revérifiez ce point de terminaison vous-même pour un chiffre à jour.
+- Erreur 5 : saisir l\'adresse de LM Studio dans le champ Ollama
+- LM Studio se configure sous REST API Connection, par exemple `http://localhost:1234/v1`, serveur local démarré et CORS activé, selon le [wiki du projet](https://github.com/longy2k/obsidian-bmo-chatbot/wiki). Le champ Ollama vaut par défaut `http://localhost:11434`, et le wiki demande Ollama 0.1.42 o
+- Le manifeste du plugin indique `isDesktopOnly: false`, ce qui signifie qu\'il est conçu pour fonctionner aussi sur les applications iOS et Android d\'Obsidian, bien que les performances mobiles dépendent du fournisseur de modèle connecté. Sur un téléphone, `localhost` désigne le téléphone lui-même :
+- Son dépôt (github.com/longy2k/obsidian-bmo-chatbot) affichait 
+-  étoiles lors de la dernière vérification via l\'API GitHub.
+- Pourquoi les modèles Claude échouent-ils via la connexion Anthropic directe ?
+- La version 2.3.3 ne propose sur cette connexion qu\'une liste fixe de sept anciens identifiants Claude, et Anthropic les indique tous les sept comme [retirés de l\'API Claude](https://platform.claude.com/docs/en/about-claude/model-deprecations). PromptQuorum n\'a pas testé cette connexion. Pour un m
+- Quelles commandes le bot BMO propose-t-il ?
+- Dans le chat : `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`. Dans l\'éditeur : le bloc de code `bmo` (BMO Generate) et la commande Prompt Select Generate.
+- Où trouver BMO Chatbot sur GitHub ?
+- Le code source est sur [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot), sous licence MIT. La dernière version publiée est la v2.3.3 du 25 juillet 2024.
+- Nombre d\'étoiles et métadonnées en direct, utilisés pour vérifier le nombre d\'étoiles cité dans cette review.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- Anthropic : retrait des modèles
+- Statut des identifiants Claude inscrits dans le plugin.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Configuration d\'Ollama et de LM Studio, commandes de l\'éditeur.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- BMO Chatbot sur Obsidian Community
+- Fiche du plugin et nombre de téléchargements.
+- ⚠️ **Sin actualizaciones desde el 12 de septiembre de 2024: BMO Chatbot lleva más de dos años sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **BMO Chatbot es un plugin comunitario gratuito, con licencia MIT, para la aplicación de notas Obsidian**, que añade 
+-  estrellas, según la [API de GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Admite modelos locales autoalojados mediante [Ollama](https://ollama.com) y [LM Studio](https://lmstudio.ai), además de proveedores en la nube como OpenAI, Anthropic, Google Gemini, Mistral AI y OpenRout
+- El repositorio de GitHub (github.com/longy2k/obsidian-bmo-chatbot) muestra 
+- Muestra un panel de chat sencillo junto a la nota que tenga abierta en Obsidian, para hacer preguntas sobre ella o pensar en voz alta sin salir de la aplicación. Puede conectarlo a un modelo en su propio ordenador mediante Ollama o LM Studio en lugar de una API en la nube, pero el proyecto en sí par
+- El repositorio de GitHub ([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)) muestra 
+- BMO Chatbot es un plugin comunitario independiente y de código abierto, distribuido a través del catálogo Community Plugins de Obsidian. **Su release etiquetada más reciente es la v2.3.3, publicada el 25 de julio de 2024**, y el [historial de commits en GitHub](https://github.com/longy2k/obsidian-bm
+- El historial de commits del repositorio no muestra más cambios de código desde hace más de dos años, una señal relevante para quien evalúe depender de este plugin en un flujo de trabajo continuo.
+- Esta review destaca deliberadamente esta brecha de mantenimiento porque cambia la recomendación práctica: el plugin sigue funcionando al momento de esta prueba, pero una brecha de más de dos años junto con 53 issues abiertas (según el rastreador de issues del repositorio al momento de esta review) s
+- **Proveedores de modelos en la nube**: OpenAI, Anthropic Claude, Google Gemini, Mistral AI y OpenRouter, cada uno con su propia clave de API. Las listas difieren: la lista directa de Anthropic está fija en el código y todos sus modelos están [retirados en la API de Claude](https://platform.claude.co
+- **Comandos de chat y de editor**: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop` en el chat, además del bloque de código `bmo` (BMO Generate) y Prompt Select Generate en el editor
+- Dada la brecha de más de dos años en los commits descrita arriba, verifique que el plugin aún se instale y active correctamente en su versión actual de Obsidian antes de adoptarlo para un flujo de trabajo importante, y revise las issues abiertas del repositorio por si hay algo relevante para su conf
+- Las cifras de estrellas de GitHub cambian regularmente. El repositorio mostraba 
+-  estrellas en la última comprobación de esta review mediante la [API de GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Vuelva a verificar ese endpoint usted mismo para obtener una cifra actual.
+- Error 5: escribir la dirección de LM Studio en el campo de Ollama
+- LM Studio se configura en REST API Connection, por ejemplo `http://localhost:1234/v1`, con el servidor local iniciado y CORS activado, según la [wiki del proyecto](https://github.com/longy2k/obsidian-bmo-chatbot/wiki). El campo de Ollama usa por defecto `http://localhost:11434`, y la wiki pide Ollam
+- El manifiesto del plugin indica `isDesktopOnly: false`, lo que significa que está diseñado para funcionar también en las apps de iOS y Android de Obsidian, aunque el rendimiento móvil depende del proveedor de modelo conectado. En un teléfono, `localhost` es el propio teléfono; para usar un modelo de
+- Su repositorio (github.com/longy2k/obsidian-bmo-chatbot) mostraba 
+-  estrellas en la última comprobación con la API de GitHub.
+- ¿Por qué fallan los modelos Claude en la conexión directa con Anthropic?
+- La versión 2.3.3 solo ofrece en esa conexión una lista fija de siete identificadores antiguos de Claude, y Anthropic marca los siete como [retirados en la API de Claude](https://platform.claude.com/docs/en/about-claude/model-deprecations). PromptQuorum no ha probado esta conexión. Para un modelo Cla
+- ¿Qué comandos admite el bot BMO?
+- En el chat: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`. En el editor: el bloque de código `bmo` (BMO Generate) y el comando Prompt Select Generate.
+- ¿Dónde está BMO Chatbot en GitHub?
+- El código fuente está en [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot), con licencia MIT. La última versión publicada es la v2.3.3, del 25 de julio de 2024.
+- Cifra de estrellas y metadatos en vivo, usados para verificar la cifra de estrellas citada en esta review.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- Anthropic: retirada de modelos
+- Estado de los identificadores de Claude incluidos en el plugin.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Configuración de Ollama y LM Studio y comandos del editor.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- BMO Chatbot en Obsidian Community
+- Ficha del plugin y número de descargas.
+- ⚠️ **Sem atualizações desde 12 de setembro de 2024: o BMO Chatbot está parado há mais de dois anos e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **O BMO Chatbot é um plugin comunitário gratuito, sob licença MIT, para o aplicativo de notas Obsidian**, que adiciona uma ba
+-  estrelas, segundo a [API do GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Ele suporta modelos locais autogerenciados via [Ollama](https://ollama.com) e [LM Studio](https://lmstudio.ai), além de provedores em nuvem como OpenAI, Anthropic, Google Gemini, Mistral AI e OpenRouter,
+- O repositório no GitHub (github.com/longy2k/obsidian-bmo-chatbot) mostra 
+- Ele exibe um painel de chat simples ao lado da nota que você tem aberta no Obsidian, para fazer perguntas sobre ela ou pensar em voz alta sem sair do aplicativo. Você pode conectá-lo a um modelo no seu próprio computador via Ollama ou LM Studio em vez de uma API em nuvem, mas o projeto em si parece 
+- O repositório no GitHub ([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)) mostra 
+- O BMO Chatbot é um plugin comunitário independente e de código aberto, distribuído pelo catálogo Community Plugins do Obsidian. **Sua release marcada mais recente é a v2.3.3, publicada em 25 de julho de 2024**, e o [histórico de commits no GitHub](https://github.com/longy2k/obsidian-bmo-chatbot/comm
+- O histórico de commits do repositório não mostra mais mudanças de código há mais de dois anos, um sinal relevante para quem avalia depender deste plugin em um fluxo de trabalho contínuo.
+- Esta review destaca deliberadamente essa lacuna de manutenção porque ela muda a recomendação prática: o plugin ainda funciona no momento deste teste, mas uma lacuna de mais de dois anos com 53 issues abertas (segundo o rastreador de issues do repositório no momento desta review) significa que correç
+- **Provedores de modelos em nuvem**: OpenAI, Anthropic Claude, Google Gemini, Mistral AI e OpenRouter, cada um com sua própria chave de API. As listas diferem: a lista direta da Anthropic é fixa no código e todos os modelos dela estão [desativados na API do Claude](https://platform.claude.com/docs/en
+- **Comandos de chat e do editor**: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop` no chat, além do bloco de código `bmo` (BMO Generate) e do Prompt Select Generate no editor
+- Dada a lacuna de mais de dois anos nos commits descrita acima, verifique se o plugin ainda instala e ativa corretamente na sua versão atual do Obsidian antes de adotá-lo para um fluxo de trabalho importante, e confira as issues abertas do repositório em busca de algo relevante para sua configuração.
+- Os números de estrelas do GitHub mudam regularmente. O repositório mostrava 
+-  estrelas na última verificação desta review via [API do GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Verifique novamente esse endpoint por conta própria para obter um número atual.
+- Erro 5: digitar o endereço do LM Studio no campo do Ollama
+- O LM Studio é configurado em REST API Connection, por exemplo `http://localhost:1234/v1`, com o servidor local iniciado e o CORS ativado, segundo a [wiki do projeto](https://github.com/longy2k/obsidian-bmo-chatbot/wiki). O campo do Ollama vem como `http://localhost:11434`, e a wiki pede o Ollama 0.1
+- O manifesto do plugin lista `isDesktopOnly: false`, ou seja, ele foi projetado para rodar também nos aplicativos iOS e Android do Obsidian, embora o desempenho móvel dependa do provedor de modelo conectado. No celular, `localhost` é o próprio aparelho; para usar um modelo do seu computador, informe 
+- Seu repositório (github.com/longy2k/obsidian-bmo-chatbot) mostrava 
+-  estrelas na última verificação pela API do GitHub.
+- Por que os modelos Claude falham na conexão direta com a Anthropic?
+- A versão 2.3.3 oferece nessa conexão apenas uma lista fixa de sete IDs antigos do Claude, e a Anthropic marca os sete como [desativados na API do Claude](https://platform.claude.com/docs/en/about-claude/model-deprecations). A PromptQuorum não testou essa conexão. Para um modelo Claude atual, veja o 
+- Quais comandos o bot BMO aceita?
+- No chat: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`. No editor: o bloco de código `bmo` (BMO Generate) e o comando Prompt Select Generate.
+- Onde fica o BMO Chatbot no GitHub?
+- O código-fonte está em [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot), sob a licença MIT. A versão mais recente publicada é a v2.3.3, de 25 de julho de 2024.
+- Número de estrelas e metadados ao vivo, usados para verificar o número de estrelas citado nesta review.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- Anthropic: desativação de modelos
+- Status dos IDs do Claude gravados no plugin.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Configuração do Ollama e do LM Studio e comandos do editor.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- BMO Chatbot na Obsidian Community
+- Página do plugin e número de downloads.
+- ⚠️ **2024年9月12日以降更新がありません。BMO Chatbotは2年以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **BMO Chatbotは、ノートアプリObsidian向けの無料・MITライセンスのコミュニティプラグイン**で、現在開いているノートに限定した軽量なAIチャットサイドバーを追加します。GitHubのハンドルLongy2kを使う独立した開発者によって作られています。[GitHubリポジトリ](https://github.com/longy2k/obsidian-bmo-chatbot)は[GitHub 
+- 個のスターを示しています。[Ollama](https://ollama.com)や[LM Studio](https://lmstudio.ai)によるセルフホスト型ローカルモデルに対応するほか、OpenAI、Anthropic、Google Gemini、Mistral AI、OpenRouterなどのクラウドプロバイダーにも対応しており、ローカル経路では登録も不要です。インストール前に知っておくべき事実として、リポジトリの[コミット履歴](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main)は2024年9月12日以降、
+- GitHubリポジトリ（github.com/longy2k/obsidian-bmo-chatbot）は
+- Obsidianで開いているノートの隣にシンプルなチャットパネルを表示し、アプリを離れずにそのノートについて質問したりアイデアを練ったりできます。クラウドAPIの代わりにOllamaやLM Studio経由で自分のパソコン上のモデルに接続できますが、プロジェクト自体は停止しているように見え、2年以上新しいコードがプッシュされていません。
+- GitHubリポジトリ（[github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)）は
+- BMO Chatbotは、Obsidianのコミュニティプラグインカタログを通じて配布されている、独立したオープンソースのコミュニティプラグインです。**直近のタグ付きリリースはv2.3.3で、2024年7月25日に公開されました**。[GitHubのコミット履歴](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main)は2024年9月12日以降コミットが無いことを示しており、このレビューの作成日に[GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-ch
+- リポジトリのコミット履歴は2年以上コードの変更が無いことを示しており、この先も継続的なワークフローでこのプラグインに依存すべきかを判断する上で重要なシグナルとなる。
+- このレビューはあえてこのメンテナンスギャップを先に取り上げています。実際の推奨内容が変わるからです。このテスト時点でプラグインは引き続き動作しますが、2年以上のギャップとともに53件の未解決issue（このレビュー時点のリポジトリのissueトラッカーによる）があることは、新しいObsidianバージョンへのバグ修正や互換性アップデートが保証されていないことを意味します。重要な作業に使う前に、直接リポジトリで確認してください。
+- **クラウドモデルプロバイダー**: OpenAI、Anthropic Claude、Google Gemini、Mistral AI、OpenRouter。それぞれ独自のAPIキーが必要です。モデル一覧の扱いは異なります。Anthropic直接接続の一覧はコードに固定されており、掲載モデルはすべて[Claude APIで提供終了](https://platform.claude.com/docs/en/about-claude/model-deprecations)しています。OpenAIの既定アドレスでは固定の5モデル（GPT-3.5 TurboからGPT-4o miniまで）が表示され、
+- **チャットとエディタのコマンド**: チャットでは`/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`、エディタでは`bmo`コードブロック（BMO Generate）とPrompt Select Generate
+- 上記の2年以上のコミットの空白を踏まえ、重要なワークフローに採用する前に、現在のObsidianバージョンでプラグインが問題なくインストール・有効化できるかを確認し、自分の環境に関連する内容がないかリポジトリの未解決issueを確認してください。
+- GitHubのスター数は定期的に変化します。このレビューは直近の確認で[GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot)経由で
+- 個のスターを確認しました。最新の数値については自分でこのエンドポイントを再確認してください。
+- 間違い5：LM StudioのアドレスをOllama欄に入力する
+- [プロジェクトのWiki](https://github.com/longy2k/obsidian-bmo-chatbot/wiki)によると、LM StudioはREST API Connectionに`http://localhost:1234/v1`のように入力し、ローカルサーバーを起動してCORSを有効にします。Ollama欄の既定値は`http://localhost:11434`で、WikiはOllama 0.1.42以降を求めています。ある[ユーザー報告](https://github.com/longy2k/obsidian-bmo-chatbot/issues/113)では、
+- プラグインのマニフェストには`isDesktopOnly: false`と記載されており、ObsidianのiOSおよびAndroidアプリでも動作するように設計されていますが、モバイルでの性能は接続するモデルプロバイダーに依存します。スマートフォンでは`localhost`は端末自身を指すため、パソコン上のモデルに接続するにはそのパソコンのネットワークアドレスが必要です。
+- リポジトリ（github.com/longy2k/obsidian-bmo-chatbot）は、GitHub APIでの直近の確認時点で
+- Anthropic直接接続でClaudeモデルが失敗するのはなぜですか？
+- バージョン2.3.3のこの接続には古いClaudeモデルID 7件の固定一覧しかなく、Anthropicは7件すべてを[Claude APIで提供終了](https://platform.claude.com/docs/en/about-claude/model-deprecations)としています。PromptQuorumはこの接続をテストしていません。現行のClaudeモデルを使うなら、一覧を都度取得するOpenRouterプロバイダーを検討してください。
+- チャットでは`/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`です。エディタでは`bmo`コードブロック（BMO Generate）とPrompt Select Generateコマンドが使えます。
+- BMO ChatbotのGitHubはどこにありますか？
+- ソースコードは[github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)にあり、MITライセンスです。最新リリースは2024年7月25日のv2.3.3です。
+- このレビューで引用したスター数を検証するために使用したライブのスター数とメタデータ。
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- プラグインに組み込まれたClaudeモデルIDの状況。
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- OllamaとLM Studioの設定手順とエディタコマンド。
+- https://community.obsidian.md/plugins/bmo-chatbot
+- Obsidian CommunityのBMO Chatbot
+- ⚠️ **自2024年9月12日以来没有更新：BMO Chatbot 已超过两年没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **BMO Chatbot是笔记应用Obsidian的一款免费、MIT许可的社区插件**，它添加了一个仅针对当前打开笔记的轻量AI聊天侧边栏，由使用GitHub用户名Longy2k的独立开发者制作。根据[GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot)，其[GitHub仓库](https://github.com/longy2k/obsidian-bmo-chatb
+- 个星标。它支持通过[Ollama](https://ollama.com)和[LM Studio](https://lmstudio.ai)运行的自托管本地模型，也支持OpenAI、Anthropic、Google Gemini、Mistral AI和OpenRouter等云端提供商，本地路径无需注册。安装前值得注意的一点是：该仓库的[提交历史](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main)显示自2024年9月12日以来没有任何提交或打标签的发布版本——目前应将其视为一个看起来缺乏积极维护的插件，而非正在积极开发中，
+- GitHub仓库（github.com/longy2k/obsidian-bmo-chatbot）显示
+- 它会在你在Obsidian中打开的笔记旁边显示一个简单的聊天面板，让你无需离开应用就能就该笔记提问或进行头脑风暴。你可以通过Ollama或LM Studio将其连接到自己电脑上的模型，而不是云端API，但该项目本身似乎已经停滞——已经两年多没有推送新代码了。
+- GitHub仓库（[github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)）显示
+- BMO Chatbot是一款独立的开源社区插件，通过Obsidian的社区插件目录分发。**其最新的打标签发布版本是v2.3.3，发布于2024年7月25日**，[GitHub提交历史](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main)显示自2024年9月12日以来没有任何提交——本评测撰写当日已通过[GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot/commits)验证。README中还有开发者本人的说明："I am curren
+- 仓库的提交历史显示两年多没有进一步的代码变更——这是任何考虑是否要在持续工作流中依赖该插件的人需要关注的重要信号。
+- 本评测有意将这一维护空档放在前面，因为它会改变实际的使用建议：截至本次测试，该插件仍能运行，但两年多的空档加上53个未解决的issue（根据本评测时仓库的issue跟踪器）意味着无法保证针对更新版Obsidian的错误修复和兼容性更新。在用于关键工作之前，请直接查看仓库确认最新情况。
+- **云端模型提供商**：OpenAI、Anthropic Claude、Google Gemini、Mistral AI和OpenRouter，各自都需要自己的API密钥。模型列表处理方式不同：Anthropic直连列表写死在代码里，其中的模型均已[在Claude API中停用](https://platform.claude.com/docs/en/about-claude/model-deprecations)；OpenAI默认地址只列出固定的5个模型（GPT-3.5 Turbo至GPT-4o mini）；Gemini、Mistral和OpenRouter的列表则实时获取
+- **聊天与编辑器命令**：聊天中支持`/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`，编辑器中支持`bmo`代码块（BMO Generate）和Prompt Select Generate
+- 鉴于上述两年多的提交空档，在将该插件用于重要工作流之前，请确认它仍能在你当前的Obsidian版本上正常安装和启用，并检查仓库的未解决issue是否与你的配置相关。
+- GitHub星标数量会经常变化。本评测最近一次通过[GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot)查询时显示
+- 错误5：把LM Studio地址填进Ollama字段
+- 根据[项目Wiki](https://github.com/longy2k/obsidian-bmo-chatbot/wiki)，LM Studio应填写在REST API Connection下，例如`http://localhost:1234/v1`，并启动本地服务器、开启CORS。Ollama字段默认是`http://localhost:11434`，Wiki要求Ollama 0.1.42或更高版本。一条[用户报告](https://github.com/longy2k/obsidian-bmo-chatbot/issues/113)显示，LM Studio对Ollama风格的请求`GE
+- 插件清单中列出`isDesktopOnly: false`，说明它也被设计为可在Obsidian的iOS和Android应用上运行，不过移动端表现取决于所连接的模型提供商。在手机上，`localhost`指的是手机本身，要连接电脑上的模型需要填写该电脑的网络地址。
+- 其仓库（github.com/longy2k/obsidian-bmo-chatbot）在最近一次通过GitHub API查询时显示
+- 为什么通过Anthropic直连使用Claude模型会失败？
+- 2.3.3版本的这一连接只提供固定的7个旧版Claude模型ID，Anthropic将这7个全部列为[在Claude API中已停用](https://platform.claude.com/docs/en/about-claude/model-deprecations)。PromptQuorum未测试过该连接。如需使用当前的Claude模型，可考虑实时获取模型列表的OpenRouter提供商。
+- 聊天中：`/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`。编辑器中：`bmo`代码块（BMO Generate）和Prompt Select Generate命令。
+- 源代码位于[github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)，采用MIT许可证。最新发布版本是2024年7月25日的v2.3.3。
+- 用于验证本评测中引用的星标数字的实时星标和元数据。
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Ollama和LM Studio的设置步骤以及编辑器命令。
+- https://community.obsidian.md/plugins/bmo-chatbot
+- Obsidian Community上的BMO Chatbot
+- ⚠️ **لا تحديث منذ 12 سبتمبر 2024: لم تشهد BMO Chatbot أي نشاط منذ أكثر من عامين وقد لا تكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **BMO Chatbot إضافة مجتمعية مجانية مرخّصة بموجب MIT لتطبيق الملاحظات Obsidian**، تضيف شريطًا جانبيًا خفيفًا للدردشة بالذكاء الاصطناعي مقتصرًا على الملاحظة الم
+-  نجمة، وفق [واجهة برمجة تطبيقات GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). يدعم نماذج محلية مستضافة ذاتيًا عبر [Ollama](https://ollama.com) و[LM Studio](https://lmstudio.ai)، إلى جانب مزوّدي خدمات سحابية منهم OpenAI وAnthropic وGoogle Gemini وMistral AI وOpenRouter، دون الحا
+- يُظهر مستودع GitHub (github.com/longy2k/obsidian-bmo-chatbot) 
+- تعرض لوحة دردشة بسيطة بجانب الملاحظة المفتوحة في Obsidian، حتى تتمكن من طرح أسئلة عنها أو العصف الذهني بشأنها دون مغادرة التطبيق. يمكنكم ربطها بنموذج على جهازكم الخاص عبر Ollama أو LM Studio بدلاً من واجهة برمجة تطبيقات سحابية، لكن المشروع نفسه يبدو متوقفًا — لم يُدفع أي كود جديد إليه منذ أكثر من عا
+- يُظهر مستودع GitHub ([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)) 
+- BMO Chatbot إضافة مجتمعية مستقلة ومفتوحة المصدر، تُوزَّع عبر كتالوج Community Plugins الخاص بـObsidian. **أحدث إصدار موسوم لها هو v2.3.3، المنشور في 25 يوليو 2024**، ولا يُظهر [سجل الالتزامات على GitHub](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main) أي التزامات منذ 12 سبتمبر 2024 — ت
+- لا يُظهر سجل الالتزامات الخاص بالمستودع أي تغييرات كود أخرى منذ أكثر من عامين، وهي إشارة مهمة لأي شخص يقيّم ما إذا كان سيعتمد على هذه الإضافة في سير عمل مستمر.
+- تتعمّد هذه المراجعة إبراز فجوة الصيانة هذه أولاً لأنها تغيّر التوصية العملية: لا تزال الإضافة تعمل وقت هذا الاختبار، لكن فجوة تزيد على عامين مع 53 مشكلة (issues) مفتوحة (وفق متتبّع المشكلات الخاص بالمستودع وقت هذه المراجعة) تعني أن إصلاحات الأخطاء وتحديثات التوافق مع إصدارات Obsidian الأحدث غير مضمو
+- **مزوّدو النماذج السحابية**: OpenAI وAnthropic Claude وGoogle Gemini وMistral AI وOpenRouter، ويتطلب كل منها مفتاح API خاصًا بك. تختلف قوائم النماذج: قائمة Anthropic المباشرة ثابتة في الشيفرة وجميع نماذجها [متوقفة في Claude API](https://platform.claude.com/docs/en/about-claude/model-deprecations)، و
+- **أوامر الدردشة والمحرر**: في الدردشة `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`، وفي المحرر كتلة الشيفرة `bmo` (BMO Generate) وأمر Prompt Select Generate
+- نظرًا لفجوة الالتزامات التي تزيد على عامين الموصوفة أعلاه، تحققوا من أن الإضافة ما زالت تُثبَّت وتُفعَّل بسلاسة على إصدار Obsidian الحالي لديكم قبل اعتمادها في سير عمل مهم، وراجعوا المشكلات (issues) المفتوحة الخاصة بالمستودع بحثًا عن أي شيء ذي صلة بإعدادكم.
+- تتغيّر أعداد نجوم GitHub بانتظام. أظهر المستودع 
+-  نجمة عند آخر تحقق أجرته هذه المراجعة عبر [واجهة برمجة تطبيقات GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). تحققوا من نقطة النهاية هذه بأنفسكم مجددًا للحصول على رقم حديث.
+- الخطأ 5: إدخال عنوان LM Studio في حقل Ollama
+- وفق [ويكي المشروع](https://github.com/longy2k/obsidian-bmo-chatbot/wiki)، يُضبط LM Studio ضمن REST API Connection، مثل `http://localhost:1234/v1`، مع تشغيل الخادم المحلي وتفعيل CORS. القيمة الافتراضية لحقل Ollama هي `http://localhost:11434`، ويطلب الويكي إصدار Ollama 0.1.42 أو أحدث. وفي [بلاغ أحد ال
+- يذكر ملف مانيفست الإضافة `isDesktopOnly: false`، ما يعني أنها مصمّمة للعمل أيضًا على تطبيقي Obsidian لنظامي iOS وAndroid، رغم أن الأداء على الجوال يعتمد على مزوّد النموذج المتصل. على الهاتف يشير `localhost` إلى الهاتف نفسه، لذا يتطلب الوصول إلى نموذج على حاسوبك عنوان ذلك الحاسوب على الشبكة.
+- أظهر مستودعها (github.com/longy2k/obsidian-bmo-chatbot) 
+-  نجمة عند آخر تحقق عبر واجهة برمجة تطبيقات GitHub.
+- لماذا تفشل نماذج Claude عبر الاتصال المباشر بـ Anthropic؟
+- لا يوفّر الإصدار 2.3.3 في هذا الاتصال سوى قائمة ثابتة من سبعة معرّفات قديمة لنماذج Claude، وتصنّف Anthropic السبعة جميعها على أنها [متوقفة في Claude API](https://platform.claude.com/docs/en/about-claude/model-deprecations). لم تختبر PromptQuorum هذا الاتصال. للوصول إلى نموذج Claude حالي، انظر في مزو
+- ما الأوامر التي يدعمها بوت BMO؟
+- في الدردشة: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`. وفي المحرر: كتلة الشيفرة `bmo` (BMO Generate) وأمر Prompt Select Generate.
+- أين يوجد BMO Chatbot على GitHub؟
+- الشيفرة المصدرية في [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot) بترخيص MIT. وأحدث إصدار منشور هو v2.3.3 بتاريخ 25 يوليو 2024.
+- عدد النجوم والبيانات الوصفية الحية، المستخدَمة للتحقق من عدد النجوم المذكور في هذه المراجعة.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- حالة معرّفات Claude المدمجة في الإضافة.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- خطوات إعداد Ollama وLM Studio وأوامر المحرر.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- BMO Chatbot في Obsidian Community
+- صفحة الإضافة وعدد التنزيلات.
+- ⚠️ **2024년 9월 12일 이후 업데이트가 없습니다. BMO Chatbot은 2년 넘게 활동이 없어 유지보수가 중단되었을 수 있습니다. 사용하기 전에 프로젝트를 확인하십시오.** **BMO Chatbot은 노트 앱 Obsidian을 위한 무료, MIT 라이선스 커뮤니티 플러그인**으로, 현재 열려 있는 노트에 한정된 가벼운 AI 채팅 사이드바를 추가합니다. GitHub 아이디 Longy2k를 사용하는 독립 개발자가 만들었습니다. [GitHub API](https://api.github.com/repos/longy2k/obsid
+- 개의 스타를 보유하고 있습니다. [Ollama](https://ollama.com)와 [LM Studio](https://lmstudio.ai)를 통한 셀프 호스팅 로컬 모델을 지원하며, OpenAI, Anthropic, Google Gemini, Mistral AI, OpenRouter 등 클라우드 제공업체도 지원하고, 로컬 경로에는 가입이 필요하지 않습니다. 설치 전에 알아둘 만한 사실 하나: 저장소의 [커밋 기록](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main)은 
+- GitHub 저장소(github.com/longy2k/obsidian-bmo-chatbot)는 
+- Obsidian에서 열어 둔 노트 옆에 간단한 채팅 패널을 띄워, 앱을 벗어나지 않고도 그 노트에 대해 질문하거나 아이디어를 구상할 수 있게 해줍니다. 클라우드 API 대신 Ollama나 LM Studio를 통해 자신의 컴퓨터에 있는 모델에 연결할 수 있지만, 프로젝트 자체는 멈춘 것처럼 보입니다 — 2년 넘게 새 코드가 올라오지 않았습니다.
+- GitHub 저장소([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot))는 
+- BMO Chatbot은 Obsidian의 Community Plugins 카탈로그를 통해 배포되는 독립적인 오픈소스 커뮤니티 플러그인입니다. **가장 최근의 태그 릴리스는 2024년 7월 25일에 공개된 v2.3.3**이며, [GitHub 커밋 기록](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main)은 2024년 9월 12일 이후 커밋이 없음을 보여줍니다 — 이 리뷰 작성일에 [GitHub API](https://api.github.com/repos/longy2k/obsi
+- 저장소의 커밋 기록은 2년 넘게 추가 코드 변경이 없음을 보여주며, 이는 지속적인 워크플로에서 이 플러그인에 의존할지를 평가하는 사람에게 중요한 신호입니다.
+- 이 리뷰는 실질적인 권장 사항을 바꾸기 때문에 이 유지보수 공백을 의도적으로 먼저 다룹니다: 이 테스트 시점에도 플러그인은 여전히 작동하지만, 2년이 넘는 공백과 함께 53건의 미해결 이슈(이 리뷰 시점 저장소의 이슈 트래커 기준)가 있다는 것은 새로운 Obsidian 버전에 대한 버그 수정과 호환성 업데이트가 보장되지 않는다는 뜻입니다. 중요한 작업에 의존하기 전에 저장소를 직접 확인하십시오.
+- **클라우드 모델 제공업체**: OpenAI, Anthropic Claude, Google Gemini, Mistral AI, OpenRouter이며 각각 자체 API 키가 필요합니다. 모델 목록 방식은 서로 다릅니다. Anthropic 직접 연결 목록은 코드에 고정되어 있고 그 모델은 모두 [Claude API에서 지원 종료](https://platform.claude.com/docs/en/about-claude/model-deprecations)되었습니다. 기본 OpenAI 주소에서는 고정된 5개 모델(GPT-3.5 Turbo부
+- **채팅 및 편집기 명령**: 채팅에서는 `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`, 편집기에서는 `bmo` 코드 블록(BMO Generate)과 Prompt Select Generate
+- 위에서 설명한 2년이 넘는 커밋 공백을 고려해, 중요한 워크플로에 채택하기 전에 현재 Obsidian 버전에서 플러그인이 여전히 문제없이 설치·활성화되는지 확인하고, 자신의 환경과 관련된 내용이 있는지 저장소의 미해결 이슈를 확인하세요.
+- GitHub 스타 수는 정기적으로 바뀝니다. 이 리뷰가 [GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot)를 통한 최근 확인에서 스타는 
+- 개였습니다. 최신 수치는 이 엔드포인트를 직접 다시 확인하세요.
+- 실수 5: LM Studio 주소를 Ollama 항목에 입력하기
+- [프로젝트 위키](https://github.com/longy2k/obsidian-bmo-chatbot/wiki)에 따르면 LM Studio는 REST API Connection에 `http://localhost:1234/v1`처럼 입력하고 로컬 서버를 시작한 뒤 CORS를 켜야 합니다. Ollama 항목의 기본값은 `http://localhost:11434`이며 위키는 Ollama 0.1.42 이상을 요구합니다. 한 [사용자 보고](https://github.com/longy2k/obsidian-bmo-chatbot/issues/
+- 플러그인 매니페스트에는 `isDesktopOnly: false`로 표시되어 있어 Obsidian의 iOS 및 Android 앱에서도 작동하도록 설계되었지만, 모바일 성능은 연결된 모델 제공업체에 따라 달라집니다. 휴대전화에서 `localhost`는 휴대전화 자체를 뜻하므로, 컴퓨터의 모델에 연결하려면 그 컴퓨터의 네트워크 주소가 필요합니다.
+- 저장소(github.com/longy2k/obsidian-bmo-chatbot)는 최근 GitHub API 확인 시점에 
+- Anthropic 직접 연결에서 Claude 모델이 실패하는 이유는 무엇입니까?
+- 2.3.3 버전의 이 연결은 오래된 Claude 모델 ID 7개의 고정 목록만 제공하며, Anthropic은 7개 모두를 [Claude API에서 지원 종료](https://platform.claude.com/docs/en/about-claude/model-deprecations)로 표시합니다. PromptQuorum은 이 연결을 테스트하지 않았습니다. 최신 Claude 모델을 사용하려면 목록을 실시간으로 가져오는 OpenRouter 제공업체를 살펴보십시오.
+- 채팅에서는 `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`를 지원합니다. 편집기에서는 `bmo` 코드 블록(BMO Generate)과 Prompt Select Generate 명령을 사용합니다.
+- BMO Chatbot의 GitHub 저장소는 어디에 있습니까?
+- 소스 코드는 [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)에 있으며 MIT 라이선스입니다. 최신 릴리스는 2024년 7월 25일의 v2.3.3입니다.
+- 이 리뷰에서 인용한 스타 수치를 확인하는 데 사용된 실시간 스타 및 메타데이터.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- 플러그인에 내장된 Claude 모델 ID의 상태.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Ollama와 LM Studio 설정 단계 및 편집기 명령.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- Obsidian Community의 BMO Chatbot
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- ⚠️ **No update since September 12, 2024: BMO Chatbot has been quiet for more than two years and may be unmaintained. Check the project before relying on it.** **BMO Chatbot is a free, MIT-licensed community plugin for the Obsidian notes app** that adds a lightweight AI chat sidebar scoped to the cur
+-  stars, per the [GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). It supports self-hosted local models through [Ollama](https://ollama.com) and [LM Studio](https://lmstudio.ai), plus cloud providers including OpenAI, Anthropic, Google Gemini, Mistral AI, and OpenRouter, with n
+- GitHub repository (github.com/longy2k/obsidian-bmo-chatbot) shows 
+- It puts a simple chat panel next to whatever note you have open in Obsidian, so you can ask questions about that note or brainstorm inside it without leaving the app. You can point it at a model on your own computer through Ollama or LM Studio instead of a cloud API, but the project itself looks pau
+- Cloud providers also supported: OpenAI, Anthropic Claude, Google Gemini, Mistral AI, and OpenRouter
+- GitHub repository ([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)) shows 
+- BMO Chatbot is an independent, open-source community plugin distributed through Obsidian\'s Community Plugins catalog. **Its most recent tagged release is v2.3.3, published July 25, 2024**, and its [GitHub commit history](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main) shows no commits
+- The repository\'s commit history shows no further code changes for more than two years, which is a meaningful signal for anyone evaluating whether to depend on this plugin for an ongoing workflow.
+- This review deliberately leads with the maintenance gap because it changes the practical recommendation: the plugin still works as of this review\'s testing, but a gap of more than two years with 53 open issues (pull requests not counted, per the repository\'s issue tracker) means bug fixes and comp
+- **Note-scoped chat sidebar** — a chat panel that references the content of your currently open note, for brainstorming or asking questions about that specific note; `/ref on` and `/ref off` switch the note reference on or off
+- **Cloud model providers**: OpenAI, Anthropic Claude, Google Gemini, Mistral AI, and OpenRouter, each requiring your own API key. Model lists differ: the direct Anthropic list is fixed in the code and every model on it is [retired on the Claude API](https://platform.claude.com/docs/en/about-claude/mo
+- **Chat and editor commands**: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop` in the chat, plus the `bmo` code block (BMO Generate) and Prompt Select Generate in the editor
+- Given the gap of more than two years in commits described above, verify the plugin still installs and enables cleanly on your current Obsidian version before adopting it for an important workflow, and check the repository\'s open issues for anything relevant to your setup.
+- GitHub star counts change regularly. The repository showed 
+-  stars when this review last checked it through the [GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Re-check that endpoint yourself for a current figure.
+- Mistake 5: Entering the LM Studio address in the Ollama field
+- LM Studio belongs under REST API Connection, for example `http://localhost:1234/v1`, with its local server started and CORS on, per the [project wiki](https://github.com/longy2k/obsidian-bmo-chatbot/wiki). The Ollama field defaults to `http://localhost:11434`, and the wiki asks for Ollama 0.1.42 or 
+- The plugin manifest lists `isDesktopOnly: false`, meaning it is designed to also run on Obsidian\'s iOS and Android apps, though mobile performance depends on which model provider you connect. On a phone, `localhost` means the phone itself, so reaching a model on your computer needs that computer\'s
+- Its repository (github.com/longy2k/obsidian-bmo-chatbot) showed 
+-  stars when last checked through the GitHub API.
+- Why do Claude models fail on BMO Chatbot\'s direct Anthropic connection?
+- Version 2.3.3 offers only a fixed list of seven older Claude model IDs on that connection, and Anthropic lists all seven as [retired on the Claude API](https://platform.claude.com/docs/en/about-claude/model-deprecations). PromptQuorum has not tested the connection. For a current Claude model, look a
+- What commands does the BMO bot support?
+- In the chat: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`. In the editor: the `bmo` code block (BMO Generate) and the Prompt Select Generate command.
+- Where is BMO Chatbot on GitHub?
+- The source code is at [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot) under the MIT license. The latest release there is v2.3.3 from July 25, 2024.
+- Live star and metadata used to verify the star figure cited in this review.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- Anthropic model deprecations
+- Retirement status of the Claude model IDs built into the plugin.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Setup steps for Ollama and LM Studio and the editor commands.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- BMO Chatbot on Obsidian Community
+- Plugin listing and download count.
+- ⚠️ **Kein Update seit dem 12. September 2024: Bei BMO Chatbot hat sich seit über zwei Jahren nichts getan, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie das vor dem Einsatz.** **BMO Chatbot ist ein kostenloses, MIT-lizenziertes Community-Plugin für die Notizen-App Obsidian**, das e
+-  Sterne. Es unterstützt selbst gehostete lokale Modelle über [Ollama](https://ollama.com) und [LM Studio](https://lmstudio.ai) sowie Cloud-Anbieter wie OpenAI, Anthropic, Google Gemini, Mistral AI und OpenRouter, ohne dass für den lokalen Weg eine Anmeldung nötig ist. Ein Fakt, den man vor der Insta
+- Das GitHub-Repository (github.com/longy2k/obsidian-bmo-chatbot) zeigt 
+- Es blendet neben der jeweils geöffneten Notiz in Obsidian ein einfaches Chat-Fenster ein, sodass man zu dieser Notiz Fragen stellen oder darin brainstormen kann, ohne die App zu verlassen. Man kann es über Ollama oder LM Studio mit einem Modell auf dem eigenen Rechner statt mit einer Cloud-API verbi
+- Zusätzlich unterstützte Cloud-Anbieter: OpenAI, Anthropic Claude, Google Gemini, Mistral AI und OpenRouter
+- Das GitHub-Repository ([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)) zeigt 
+- BMO Chatbot ist ein unabhängiges, quelloffenes Community-Plugin, das über Obsidians Community-Plugins-Katalog vertrieben wird. **Das jüngste getaggte Release ist v2.3.3, veröffentlicht am 25. Juli 2024**, und der [GitHub-Commit-Verlauf](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main) z
+- Der Commit-Verlauf des Repositorys zeigt seit mehr als zwei Jahren keine weiteren Code-Änderungen mehr — ein wichtiges Signal für alle, die abwägen, ob sie sich für einen laufenden Workflow auf dieses Plugin verlassen wollen.
+- Diese Review stellt die Wartungslücke bewusst voran, weil sie die praktische Empfehlung verändert: Das Plugin funktioniert zum Zeitpunkt dieser Rezension weiterhin, doch eine Lücke von mehr als zwei Jahren bei gleichzeitig 53 offenen Issues (ohne Pull Requests, laut Issue-Tracker des Repositorys) be
+- **Notizbezogene Chat-Seitenleiste** — ein Chat-Fenster, das sich auf den Inhalt der aktuell geöffneten Notiz bezieht, zum Brainstormen oder für Fragen zu genau dieser Notiz; mit `/ref on` und `/ref off` schalten Sie den Notizbezug ein oder aus
+- **Cloud-Modellanbieter**: OpenAI, Anthropic Claude, Google Gemini, Mistral AI und OpenRouter, jeweils mit eigenem API-Schlüssel. Die Modelllisten unterscheiden sich: Die direkte Anthropic-Liste steht fest im Code und jedes Modell darauf ist [in der Claude-API abgeschaltet](https://platform.claude.co
+- **Chat- und Editor-Befehle**: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop` im Chat, dazu der Codeblock `bmo` (BMO Generate) und Prompt Select Generate im Editor
+- Angesichts der oben beschriebenen Lücke von mehr als zwei Jahren bei den Commits sollten Sie vor der Nutzung für einen wichtigen Workflow prüfen, ob sich das Plugin auf Ihrer aktuellen Obsidian-Version noch sauber installieren und aktivieren lässt, und die offenen Issues des Repositorys auf Relevanz
+- GitHub-Sternzahlen ändern sich regelmäßig. Bei der letzten Prüfung dieser Review zeigte das Repository 
+-  Sterne, abgerufen über die [GitHub-API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Prüfen Sie diesen Endpunkt selbst erneut für eine aktuelle Zahl.
+- Fehler 5: Die LM-Studio-Adresse in das Ollama-Feld eintragen
+- LM Studio gehört laut [Projekt-Wiki](https://github.com/longy2k/obsidian-bmo-chatbot/wiki) unter REST API Connection, zum Beispiel `http://localhost:1234/v1`, mit gestartetem lokalem Server und aktiviertem CORS. Das Ollama-Feld steht standardmäßig auf `http://localhost:11434`, und das Wiki verlangt 
+- Das Plugin-Manifest führt `isDesktopOnly: false`, das Plugin ist also auch für die iOS- und Android-Apps von Obsidian ausgelegt, wobei die mobile Leistung vom angebundenen Modellanbieter abhängt. Auf dem Smartphone bezeichnet `localhost` das Gerät selbst; für ein Modell auf Ihrem Computer brauchen S
+- Das Repository (github.com/longy2k/obsidian-bmo-chatbot) zeigte bei der letzten Prüfung über die GitHub-API 
+- Warum schlagen Claude-Modelle über die direkte Anthropic-Verbindung fehl?
+- Version 2.3.3 bietet bei dieser Verbindung nur eine feste Liste von sieben älteren Claude-Modell-IDs, und Anthropic führt alle sieben als [in der Claude-API abgeschaltet](https://platform.claude.com/docs/en/about-claude/model-deprecations). PromptQuorum hat die Verbindung nicht getestet. Für ein akt
+- Welche Befehle unterstützt der BMO-Bot?
+- Im Chat: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`. Im Editor: der Codeblock `bmo` (BMO Generate) und der Befehl Prompt Select Generate.
+- Wo liegt BMO Chatbot auf GitHub?
+- Der Quellcode liegt unter [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot) unter der MIT-Lizenz. Das neueste Release dort ist v2.3.3 vom 25. Juli 2024.
+- Live-Sternzahl und Metadaten, verwendet zur Verifizierung der in dieser Review genannten Sternzahl.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- Anthropic: abgekündigte Modelle
+- Status der im Plugin fest hinterlegten Claude-Modell-IDs.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Einrichtung von Ollama und LM Studio sowie Editor-Befehle.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- BMO Chatbot bei Obsidian Community
+- Plugin-Eintrag und Downloadzahl.
+- ⚠️ **Aucune mise à jour depuis le 12 septembre 2024 : BMO Chatbot est inactif depuis plus de deux ans et n\'est peut-être plus maintenu. Vérifiez le projet avant de vous y fier.** **BMO Chatbot est un plugin communautaire gratuit, sous licence MIT, pour l\'application de prise de notes Obsidian**, q
+-  étoiles, selon l\'[API GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Il prend en charge des modèles locaux auto-hébergés via [Ollama](https://ollama.com) et [LM Studio](https://lmstudio.ai), ainsi que des fournisseurs cloud incluant OpenAI, Anthropic, Google Gemini, Mistral AI
+- Le dépôt GitHub (github.com/longy2k/obsidian-bmo-chatbot) affiche 
+- Il affiche un simple panneau de chat à côté de la note ouverte dans Obsidian, pour poser des questions à son sujet ou y réfléchir sans quitter l\'application. Vous pouvez le connecter à un modèle sur votre propre ordinateur via Ollama ou LM Studio plutôt qu\'à une API cloud, mais le projet lui-même 
+- Fournisseurs cloud également pris en charge : OpenAI, Anthropic Claude, Google Gemini, Mistral AI et OpenRouter
+- Le dépôt GitHub ([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)) affiche 
+- BMO Chatbot est un plugin communautaire indépendant et open source, distribué via le catalogue Community Plugins d\'Obsidian. **Sa dernière release taguée est la v2.3.3, publiée le 25 juillet 2024**, et l\'[historique des commits GitHub](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main) 
+- L\'historique des commits du dépôt ne montre plus aucune modification de code depuis plus de deux ans, un signal important pour quiconque évalue s\'il doit dépendre de ce plugin pour un flux de travail continu.
+- Cette review met délibérément en avant cet écart de maintenance car il change la recommandation pratique : le plugin fonctionne toujours au moment de ce test, mais un écart de plus de deux ans avec 53 tickets ouverts (selon le suivi des tickets du dépôt au moment de cette review) signifie que les co
+- **Fournisseurs de modèles cloud** : OpenAI, Anthropic Claude, Google Gemini, Mistral AI et OpenRouter, chacun avec votre propre clé API. Les listes diffèrent : la liste Anthropic directe est figée dans le code et tous ses modèles sont [retirés de l\'API Claude](https://platform.claude.com/docs/en/ab
+- **Commandes de chat et d\'éditeur** : `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop` dans le chat, plus le bloc de code `bmo` (BMO Generate) et Prompt Select Generate dans l\'éditeur
+- Compte tenu de l\'écart de plus de deux ans dans les commits décrit ci-dessus, vérifiez que le plugin s\'installe et s\'active toujours correctement sur votre version actuelle d\'Obsidian avant de l\'adopter pour un flux de travail important, et consultez les tickets ouverts du dépôt pour tout ce qu
+- Les nombres d\'étoiles GitHub changent régulièrement. Le dépôt affichait 
+-  étoiles lors de la dernière vérification de cette review via l\'[API GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Revérifiez ce point de terminaison vous-même pour un chiffre à jour.
+- Erreur 5 : saisir l\'adresse de LM Studio dans le champ Ollama
+- LM Studio se configure sous REST API Connection, par exemple `http://localhost:1234/v1`, serveur local démarré et CORS activé, selon le [wiki du projet](https://github.com/longy2k/obsidian-bmo-chatbot/wiki). Le champ Ollama vaut par défaut `http://localhost:11434`, et le wiki demande Ollama 0.1.42 o
+- Le manifeste du plugin indique `isDesktopOnly: false`, ce qui signifie qu\'il est conçu pour fonctionner aussi sur les applications iOS et Android d\'Obsidian, bien que les performances mobiles dépendent du fournisseur de modèle connecté. Sur un téléphone, `localhost` désigne le téléphone lui-même :
+- Son dépôt (github.com/longy2k/obsidian-bmo-chatbot) affichait 
+-  étoiles lors de la dernière vérification via l\'API GitHub.
+- Pourquoi les modèles Claude échouent-ils via la connexion Anthropic directe ?
+- La version 2.3.3 ne propose sur cette connexion qu\'une liste fixe de sept anciens identifiants Claude, et Anthropic les indique tous les sept comme [retirés de l\'API Claude](https://platform.claude.com/docs/en/about-claude/model-deprecations). PromptQuorum n\'a pas testé cette connexion. Pour un m
+- Quelles commandes le bot BMO propose-t-il ?
+- Dans le chat : `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`. Dans l\'éditeur : le bloc de code `bmo` (BMO Generate) et la commande Prompt Select Generate.
+- Où trouver BMO Chatbot sur GitHub ?
+- Le code source est sur [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot), sous licence MIT. La dernière version publiée est la v2.3.3 du 25 juillet 2024.
+- Nombre d\'étoiles et métadonnées en direct, utilisés pour vérifier le nombre d\'étoiles cité dans cette review.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- Anthropic : retrait des modèles
+- Statut des identifiants Claude inscrits dans le plugin.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Configuration d\'Ollama et de LM Studio, commandes de l\'éditeur.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- BMO Chatbot sur Obsidian Community
+- Fiche du plugin et nombre de téléchargements.
+- ⚠️ **Sin actualizaciones desde el 12 de septiembre de 2024: BMO Chatbot lleva más de dos años sin actividad y podría no estar mantenido. Revisa el proyecto antes de depender de él.** **BMO Chatbot es un plugin comunitario gratuito, con licencia MIT, para la aplicación de notas Obsidian**, que añade 
+-  estrellas, según la [API de GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Admite modelos locales autoalojados mediante [Ollama](https://ollama.com) y [LM Studio](https://lmstudio.ai), además de proveedores en la nube como OpenAI, Anthropic, Google Gemini, Mistral AI y OpenRout
+- El repositorio de GitHub (github.com/longy2k/obsidian-bmo-chatbot) muestra 
+- Muestra un panel de chat sencillo junto a la nota que tenga abierta en Obsidian, para hacer preguntas sobre ella o pensar en voz alta sin salir de la aplicación. Puede conectarlo a un modelo en su propio ordenador mediante Ollama o LM Studio en lugar de una API en la nube, pero el proyecto en sí par
+- También admite proveedores en la nube: OpenAI, Anthropic Claude, Google Gemini, Mistral AI y OpenRouter
+- El repositorio de GitHub ([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)) muestra 
+- BMO Chatbot es un plugin comunitario independiente y de código abierto, distribuido a través del catálogo Community Plugins de Obsidian. **Su release etiquetada más reciente es la v2.3.3, publicada el 25 de julio de 2024**, y el [historial de commits en GitHub](https://github.com/longy2k/obsidian-bm
+- El historial de commits del repositorio no muestra más cambios de código desde hace más de dos años, una señal relevante para quien evalúe depender de este plugin en un flujo de trabajo continuo.
+- Esta review destaca deliberadamente esta brecha de mantenimiento porque cambia la recomendación práctica: el plugin sigue funcionando al momento de esta prueba, pero una brecha de más de dos años junto con 53 issues abiertas (según el rastreador de issues del repositorio al momento de esta review) s
+- **Proveedores de modelos en la nube**: OpenAI, Anthropic Claude, Google Gemini, Mistral AI y OpenRouter, cada uno con su propia clave de API. Las listas difieren: la lista directa de Anthropic está fija en el código y todos sus modelos están [retirados en la API de Claude](https://platform.claude.co
+- **Comandos de chat y de editor**: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop` en el chat, además del bloque de código `bmo` (BMO Generate) y Prompt Select Generate en el editor
+- Dada la brecha de más de dos años en los commits descrita arriba, verifique que el plugin aún se instale y active correctamente en su versión actual de Obsidian antes de adoptarlo para un flujo de trabajo importante, y revise las issues abiertas del repositorio por si hay algo relevante para su conf
+- Las cifras de estrellas de GitHub cambian regularmente. El repositorio mostraba 
+-  estrellas en la última comprobación de esta review mediante la [API de GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Vuelva a verificar ese endpoint usted mismo para obtener una cifra actual.
+- Error 5: escribir la dirección de LM Studio en el campo de Ollama
+- LM Studio se configura en REST API Connection, por ejemplo `http://localhost:1234/v1`, con el servidor local iniciado y CORS activado, según la [wiki del proyecto](https://github.com/longy2k/obsidian-bmo-chatbot/wiki). El campo de Ollama usa por defecto `http://localhost:11434`, y la wiki pide Ollam
+- El manifiesto del plugin indica `isDesktopOnly: false`, lo que significa que está diseñado para funcionar también en las apps de iOS y Android de Obsidian, aunque el rendimiento móvil depende del proveedor de modelo conectado. En un teléfono, `localhost` es el propio teléfono; para usar un modelo de
+- Su repositorio (github.com/longy2k/obsidian-bmo-chatbot) mostraba 
+-  estrellas en la última comprobación con la API de GitHub.
+- ¿Por qué fallan los modelos Claude en la conexión directa con Anthropic?
+- La versión 2.3.3 solo ofrece en esa conexión una lista fija de siete identificadores antiguos de Claude, y Anthropic marca los siete como [retirados en la API de Claude](https://platform.claude.com/docs/en/about-claude/model-deprecations). PromptQuorum no ha probado esta conexión. Para un modelo Cla
+- ¿Qué comandos admite el bot BMO?
+- En el chat: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`. En el editor: el bloque de código `bmo` (BMO Generate) y el comando Prompt Select Generate.
+- ¿Dónde está BMO Chatbot en GitHub?
+- El código fuente está en [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot), con licencia MIT. La última versión publicada es la v2.3.3, del 25 de julio de 2024.
+- Cifra de estrellas y metadatos en vivo, usados para verificar la cifra de estrellas citada en esta review.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- Anthropic: retirada de modelos
+- Estado de los identificadores de Claude incluidos en el plugin.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Configuración de Ollama y LM Studio y comandos del editor.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- BMO Chatbot en Obsidian Community
+- Ficha del plugin y número de descargas.
+- ⚠️ **Sem atualizações desde 12 de setembro de 2024: o BMO Chatbot está parado há mais de dois anos e pode não ter mais manutenção. Confira o projeto antes de depender dele.** **O BMO Chatbot é um plugin comunitário gratuito, sob licença MIT, para o aplicativo de notas Obsidian**, que adiciona uma ba
+-  estrelas, segundo a [API do GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Ele suporta modelos locais autogerenciados via [Ollama](https://ollama.com) e [LM Studio](https://lmstudio.ai), além de provedores em nuvem como OpenAI, Anthropic, Google Gemini, Mistral AI e OpenRouter,
+- O repositório no GitHub (github.com/longy2k/obsidian-bmo-chatbot) mostra 
+- Ele exibe um painel de chat simples ao lado da nota que você tem aberta no Obsidian, para fazer perguntas sobre ela ou pensar em voz alta sem sair do aplicativo. Você pode conectá-lo a um modelo no seu próprio computador via Ollama ou LM Studio em vez de uma API em nuvem, mas o projeto em si parece 
+- Também suporta provedores em nuvem: OpenAI, Anthropic Claude, Google Gemini, Mistral AI e OpenRouter
+- O repositório no GitHub ([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)) mostra 
+- O BMO Chatbot é um plugin comunitário independente e de código aberto, distribuído pelo catálogo Community Plugins do Obsidian. **Sua release marcada mais recente é a v2.3.3, publicada em 25 de julho de 2024**, e o [histórico de commits no GitHub](https://github.com/longy2k/obsidian-bmo-chatbot/comm
+- O histórico de commits do repositório não mostra mais mudanças de código há mais de dois anos, um sinal relevante para quem avalia depender deste plugin em um fluxo de trabalho contínuo.
+- Esta review destaca deliberadamente essa lacuna de manutenção porque ela muda a recomendação prática: o plugin ainda funciona no momento deste teste, mas uma lacuna de mais de dois anos com 53 issues abertas (segundo o rastreador de issues do repositório no momento desta review) significa que correç
+- **Provedores de modelos em nuvem**: OpenAI, Anthropic Claude, Google Gemini, Mistral AI e OpenRouter, cada um com sua própria chave de API. As listas diferem: a lista direta da Anthropic é fixa no código e todos os modelos dela estão [desativados na API do Claude](https://platform.claude.com/docs/en
+- **Comandos de chat e do editor**: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop` no chat, além do bloco de código `bmo` (BMO Generate) e do Prompt Select Generate no editor
+- Dada a lacuna de mais de dois anos nos commits descrita acima, verifique se o plugin ainda instala e ativa corretamente na sua versão atual do Obsidian antes de adotá-lo para um fluxo de trabalho importante, e confira as issues abertas do repositório em busca de algo relevante para sua configuração.
+- Os números de estrelas do GitHub mudam regularmente. O repositório mostrava 
+-  estrelas na última verificação desta review via [API do GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). Verifique novamente esse endpoint por conta própria para obter um número atual.
+- Erro 5: digitar o endereço do LM Studio no campo do Ollama
+- O LM Studio é configurado em REST API Connection, por exemplo `http://localhost:1234/v1`, com o servidor local iniciado e o CORS ativado, segundo a [wiki do projeto](https://github.com/longy2k/obsidian-bmo-chatbot/wiki). O campo do Ollama vem como `http://localhost:11434`, e a wiki pede o Ollama 0.1
+- O manifesto do plugin lista `isDesktopOnly: false`, ou seja, ele foi projetado para rodar também nos aplicativos iOS e Android do Obsidian, embora o desempenho móvel dependa do provedor de modelo conectado. No celular, `localhost` é o próprio aparelho; para usar um modelo do seu computador, informe 
+- Seu repositório (github.com/longy2k/obsidian-bmo-chatbot) mostrava 
+-  estrelas na última verificação pela API do GitHub.
+- Por que os modelos Claude falham na conexão direta com a Anthropic?
+- A versão 2.3.3 oferece nessa conexão apenas uma lista fixa de sete IDs antigos do Claude, e a Anthropic marca os sete como [desativados na API do Claude](https://platform.claude.com/docs/en/about-claude/model-deprecations). A PromptQuorum não testou essa conexão. Para um modelo Claude atual, veja o 
+- Quais comandos o bot BMO aceita?
+- No chat: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`. No editor: o bloco de código `bmo` (BMO Generate) e o comando Prompt Select Generate.
+- Onde fica o BMO Chatbot no GitHub?
+- O código-fonte está em [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot), sob a licença MIT. A versão mais recente publicada é a v2.3.3, de 25 de julho de 2024.
+- Número de estrelas e metadados ao vivo, usados para verificar o número de estrelas citado nesta review.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- Anthropic: desativação de modelos
+- Status dos IDs do Claude gravados no plugin.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Configuração do Ollama e do LM Studio e comandos do editor.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- BMO Chatbot na Obsidian Community
+- Página do plugin e número de downloads.
+- ⚠️ **2024年9月12日以降更新がありません。BMO Chatbotは2年以上動きがなく、メンテナンスされていない可能性があります。利用する前にプロジェクトを確認してください。** **BMO Chatbotは、ノートアプリObsidian向けの無料・MITライセンスのコミュニティプラグイン**で、現在開いているノートに限定した軽量なAIチャットサイドバーを追加します。GitHubのハンドルLongy2kを使う独立した開発者によって作られています。[GitHubリポジトリ](https://github.com/longy2k/obsidian-bmo-chatbot)は[GitHub 
+- 個のスターを示しています。[Ollama](https://ollama.com)や[LM Studio](https://lmstudio.ai)によるセルフホスト型ローカルモデルに対応するほか、OpenAI、Anthropic、Google Gemini、Mistral AI、OpenRouterなどのクラウドプロバイダーにも対応しており、ローカル経路では登録も不要です。インストール前に知っておくべき事実として、リポジトリの[コミット履歴](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main)は2024年9月12日以降、
+- GitHubリポジトリ（github.com/longy2k/obsidian-bmo-chatbot）は
+- Obsidianで開いているノートの隣にシンプルなチャットパネルを表示し、アプリを離れずにそのノートについて質問したりアイデアを練ったりできます。クラウドAPIの代わりにOllamaやLM Studio経由で自分のパソコン上のモデルに接続できますが、プロジェクト自体は停止しているように見え、2年以上新しいコードがプッシュされていません。
+- クラウドプロバイダーにも対応：OpenAI、Anthropic Claude、Google Gemini、Mistral AI、OpenRouter
+- GitHubリポジトリ（[github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)）は
+- BMO Chatbotは、Obsidianのコミュニティプラグインカタログを通じて配布されている、独立したオープンソースのコミュニティプラグインです。**直近のタグ付きリリースはv2.3.3で、2024年7月25日に公開されました**。[GitHubのコミット履歴](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main)は2024年9月12日以降コミットが無いことを示しており、このレビューの作成日に[GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-ch
+- リポジトリのコミット履歴は2年以上コードの変更が無いことを示しており、この先も継続的なワークフローでこのプラグインに依存すべきかを判断する上で重要なシグナルとなる。
+- このレビューはあえてこのメンテナンスギャップを先に取り上げています。実際の推奨内容が変わるからです。このテスト時点でプラグインは引き続き動作しますが、2年以上のギャップとともに53件の未解決issue（このレビュー時点のリポジトリのissueトラッカーによる）があることは、新しいObsidianバージョンへのバグ修正や互換性アップデートが保証されていないことを意味します。重要な作業に使う前に、直接リポジトリで確認してください。
+- **クラウドモデルプロバイダー**: OpenAI、Anthropic Claude、Google Gemini、Mistral AI、OpenRouter。それぞれ独自のAPIキーが必要です。モデル一覧の扱いは異なります。Anthropic直接接続の一覧はコードに固定されており、掲載モデルはすべて[Claude APIで提供終了](https://platform.claude.com/docs/en/about-claude/model-deprecations)しています。OpenAIの既定アドレスでは固定の5モデル（GPT-3.5 TurboからGPT-4o miniまで）が表示され、
+- **チャットとエディタのコマンド**: チャットでは`/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`、エディタでは`bmo`コードブロック（BMO Generate）とPrompt Select Generate
+- 上記の2年以上のコミットの空白を踏まえ、重要なワークフローに採用する前に、現在のObsidianバージョンでプラグインが問題なくインストール・有効化できるかを確認し、自分の環境に関連する内容がないかリポジトリの未解決issueを確認してください。
+- GitHubのスター数は定期的に変化します。このレビューは直近の確認で[GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot)経由で
+- 個のスターを確認しました。最新の数値については自分でこのエンドポイントを再確認してください。
+- 間違い5：LM StudioのアドレスをOllama欄に入力する
+- [プロジェクトのWiki](https://github.com/longy2k/obsidian-bmo-chatbot/wiki)によると、LM StudioはREST API Connectionに`http://localhost:1234/v1`のように入力し、ローカルサーバーを起動してCORSを有効にします。Ollama欄の既定値は`http://localhost:11434`で、WikiはOllama 0.1.42以降を求めています。ある[ユーザー報告](https://github.com/longy2k/obsidian-bmo-chatbot/issues/113)では、
+- プラグインのマニフェストには`isDesktopOnly: false`と記載されており、ObsidianのiOSおよびAndroidアプリでも動作するように設計されていますが、モバイルでの性能は接続するモデルプロバイダーに依存します。スマートフォンでは`localhost`は端末自身を指すため、パソコン上のモデルに接続するにはそのパソコンのネットワークアドレスが必要です。
+- リポジトリ（github.com/longy2k/obsidian-bmo-chatbot）は、GitHub APIでの直近の確認時点で
+- Anthropic直接接続でClaudeモデルが失敗するのはなぜですか？
+- バージョン2.3.3のこの接続には古いClaudeモデルID 7件の固定一覧しかなく、Anthropicは7件すべてを[Claude APIで提供終了](https://platform.claude.com/docs/en/about-claude/model-deprecations)としています。PromptQuorumはこの接続をテストしていません。現行のClaudeモデルを使うなら、一覧を都度取得するOpenRouterプロバイダーを検討してください。
+- チャットでは`/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`です。エディタでは`bmo`コードブロック（BMO Generate）とPrompt Select Generateコマンドが使えます。
+- BMO ChatbotのGitHubはどこにありますか？
+- ソースコードは[github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)にあり、MITライセンスです。最新リリースは2024年7月25日のv2.3.3です。
+- このレビューで引用したスター数を検証するために使用したライブのスター数とメタデータ。
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- プラグインに組み込まれたClaudeモデルIDの状況。
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- OllamaとLM Studioの設定手順とエディタコマンド。
+- https://community.obsidian.md/plugins/bmo-chatbot
+- Obsidian CommunityのBMO Chatbot
+- ⚠️ **自2024年9月12日以来没有更新：BMO Chatbot 已超过两年没有动静，可能已无人维护。依赖它之前请先查看项目状态。** **BMO Chatbot是笔记应用Obsidian的一款免费、MIT许可的社区插件**，它添加了一个仅针对当前打开笔记的轻量AI聊天侧边栏，由使用GitHub用户名Longy2k的独立开发者制作。根据[GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot)，其[GitHub仓库](https://github.com/longy2k/obsidian-bmo-chatb
+- 个星标。它支持通过[Ollama](https://ollama.com)和[LM Studio](https://lmstudio.ai)运行的自托管本地模型，也支持OpenAI、Anthropic、Google Gemini、Mistral AI和OpenRouter等云端提供商，本地路径无需注册。安装前值得注意的一点是：该仓库的[提交历史](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main)显示自2024年9月12日以来没有任何提交或打标签的发布版本——目前应将其视为一个看起来缺乏积极维护的插件，而非正在积极开发中，
+- GitHub仓库（github.com/longy2k/obsidian-bmo-chatbot）显示
+- 它会在你在Obsidian中打开的笔记旁边显示一个简单的聊天面板，让你无需离开应用就能就该笔记提问或进行头脑风暴。你可以通过Ollama或LM Studio将其连接到自己电脑上的模型，而不是云端API，但该项目本身似乎已经停滞——已经两年多没有推送新代码了。
+- 同时支持云端提供商：OpenAI、Anthropic Claude、Google Gemini、Mistral AI和OpenRouter
+- GitHub仓库（[github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)）显示
+- BMO Chatbot是一款独立的开源社区插件，通过Obsidian的社区插件目录分发。**其最新的打标签发布版本是v2.3.3，发布于2024年7月25日**，[GitHub提交历史](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main)显示自2024年9月12日以来没有任何提交——本评测撰写当日已通过[GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot/commits)验证。README中还有开发者本人的说明："I am curren
+- 仓库的提交历史显示两年多没有进一步的代码变更——这是任何考虑是否要在持续工作流中依赖该插件的人需要关注的重要信号。
+- 本评测有意将这一维护空档放在前面，因为它会改变实际的使用建议：截至本次测试，该插件仍能运行，但两年多的空档加上53个未解决的issue（根据本评测时仓库的issue跟踪器）意味着无法保证针对更新版Obsidian的错误修复和兼容性更新。在用于关键工作之前，请直接查看仓库确认最新情况。
+- **云端模型提供商**：OpenAI、Anthropic Claude、Google Gemini、Mistral AI和OpenRouter，各自都需要自己的API密钥。模型列表处理方式不同：Anthropic直连列表写死在代码里，其中的模型均已[在Claude API中停用](https://platform.claude.com/docs/en/about-claude/model-deprecations)；OpenAI默认地址只列出固定的5个模型（GPT-3.5 Turbo至GPT-4o mini）；Gemini、Mistral和OpenRouter的列表则实时获取
+- **聊天与编辑器命令**：聊天中支持`/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`，编辑器中支持`bmo`代码块（BMO Generate）和Prompt Select Generate
+- 鉴于上述两年多的提交空档，在将该插件用于重要工作流之前，请确认它仍能在你当前的Obsidian版本上正常安装和启用，并检查仓库的未解决issue是否与你的配置相关。
+- GitHub星标数量会经常变化。本评测最近一次通过[GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot)查询时显示
+- 错误5：把LM Studio地址填进Ollama字段
+- 根据[项目Wiki](https://github.com/longy2k/obsidian-bmo-chatbot/wiki)，LM Studio应填写在REST API Connection下，例如`http://localhost:1234/v1`，并启动本地服务器、开启CORS。Ollama字段默认是`http://localhost:11434`，Wiki要求Ollama 0.1.42或更高版本。一条[用户报告](https://github.com/longy2k/obsidian-bmo-chatbot/issues/113)显示，LM Studio对Ollama风格的请求`GE
+- 插件清单中列出`isDesktopOnly: false`，说明它也被设计为可在Obsidian的iOS和Android应用上运行，不过移动端表现取决于所连接的模型提供商。在手机上，`localhost`指的是手机本身，要连接电脑上的模型需要填写该电脑的网络地址。
+- 其仓库（github.com/longy2k/obsidian-bmo-chatbot）在最近一次通过GitHub API查询时显示
+- 为什么通过Anthropic直连使用Claude模型会失败？
+- 2.3.3版本的这一连接只提供固定的7个旧版Claude模型ID，Anthropic将这7个全部列为[在Claude API中已停用](https://platform.claude.com/docs/en/about-claude/model-deprecations)。PromptQuorum未测试过该连接。如需使用当前的Claude模型，可考虑实时获取模型列表的OpenRouter提供商。
+- 聊天中：`/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`。编辑器中：`bmo`代码块（BMO Generate）和Prompt Select Generate命令。
+- 源代码位于[github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)，采用MIT许可证。最新发布版本是2024年7月25日的v2.3.3。
+- 用于验证本评测中引用的星标数字的实时星标和元数据。
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Ollama和LM Studio的设置步骤以及编辑器命令。
+- https://community.obsidian.md/plugins/bmo-chatbot
+- Obsidian Community上的BMO Chatbot
+- ⚠️ **لا تحديث منذ 12 سبتمبر 2024: لم تشهد BMO Chatbot أي نشاط منذ أكثر من عامين وقد لا تكون قيد الصيانة. تحقق من المشروع قبل الاعتماد عليه.** **BMO Chatbot إضافة مجتمعية مجانية مرخّصة بموجب MIT لتطبيق الملاحظات Obsidian**، تضيف شريطًا جانبيًا خفيفًا للدردشة بالذكاء الاصطناعي مقتصرًا على الملاحظة الم
+-  نجمة، وفق [واجهة برمجة تطبيقات GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). يدعم نماذج محلية مستضافة ذاتيًا عبر [Ollama](https://ollama.com) و[LM Studio](https://lmstudio.ai)، إلى جانب مزوّدي خدمات سحابية منهم OpenAI وAnthropic وGoogle Gemini وMistral AI وOpenRouter، دون الحا
+- يُظهر مستودع GitHub (github.com/longy2k/obsidian-bmo-chatbot) 
+- تعرض لوحة دردشة بسيطة بجانب الملاحظة المفتوحة في Obsidian، حتى تتمكن من طرح أسئلة عنها أو العصف الذهني بشأنها دون مغادرة التطبيق. يمكنكم ربطها بنموذج على جهازكم الخاص عبر Ollama أو LM Studio بدلاً من واجهة برمجة تطبيقات سحابية، لكن المشروع نفسه يبدو متوقفًا — لم يُدفع أي كود جديد إليه منذ أكثر من عا
+- تُدعم أيضًا مزوّدو خدمات سحابية: OpenAI وAnthropic Claude وGoogle Gemini وMistral AI وOpenRouter
+- يُظهر مستودع GitHub ([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)) 
+- BMO Chatbot إضافة مجتمعية مستقلة ومفتوحة المصدر، تُوزَّع عبر كتالوج Community Plugins الخاص بـObsidian. **أحدث إصدار موسوم لها هو v2.3.3، المنشور في 25 يوليو 2024**، ولا يُظهر [سجل الالتزامات على GitHub](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main) أي التزامات منذ 12 سبتمبر 2024 — ت
+- لا يُظهر سجل الالتزامات الخاص بالمستودع أي تغييرات كود أخرى منذ أكثر من عامين، وهي إشارة مهمة لأي شخص يقيّم ما إذا كان سيعتمد على هذه الإضافة في سير عمل مستمر.
+- تتعمّد هذه المراجعة إبراز فجوة الصيانة هذه أولاً لأنها تغيّر التوصية العملية: لا تزال الإضافة تعمل وقت هذا الاختبار، لكن فجوة تزيد على عامين مع 53 مشكلة (issues) مفتوحة (وفق متتبّع المشكلات الخاص بالمستودع وقت هذه المراجعة) تعني أن إصلاحات الأخطاء وتحديثات التوافق مع إصدارات Obsidian الأحدث غير مضمو
+- **مزوّدو النماذج السحابية**: OpenAI وAnthropic Claude وGoogle Gemini وMistral AI وOpenRouter، ويتطلب كل منها مفتاح API خاصًا بك. تختلف قوائم النماذج: قائمة Anthropic المباشرة ثابتة في الشيفرة وجميع نماذجها [متوقفة في Claude API](https://platform.claude.com/docs/en/about-claude/model-deprecations)، و
+- **أوامر الدردشة والمحرر**: في الدردشة `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`، وفي المحرر كتلة الشيفرة `bmo` (BMO Generate) وأمر Prompt Select Generate
+- نظرًا لفجوة الالتزامات التي تزيد على عامين الموصوفة أعلاه، تحققوا من أن الإضافة ما زالت تُثبَّت وتُفعَّل بسلاسة على إصدار Obsidian الحالي لديكم قبل اعتمادها في سير عمل مهم، وراجعوا المشكلات (issues) المفتوحة الخاصة بالمستودع بحثًا عن أي شيء ذي صلة بإعدادكم.
+- تتغيّر أعداد نجوم GitHub بانتظام. أظهر المستودع 
+-  نجمة عند آخر تحقق أجرته هذه المراجعة عبر [واجهة برمجة تطبيقات GitHub](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot). تحققوا من نقطة النهاية هذه بأنفسكم مجددًا للحصول على رقم حديث.
+- الخطأ 5: إدخال عنوان LM Studio في حقل Ollama
+- وفق [ويكي المشروع](https://github.com/longy2k/obsidian-bmo-chatbot/wiki)، يُضبط LM Studio ضمن REST API Connection، مثل `http://localhost:1234/v1`، مع تشغيل الخادم المحلي وتفعيل CORS. القيمة الافتراضية لحقل Ollama هي `http://localhost:11434`، ويطلب الويكي إصدار Ollama 0.1.42 أو أحدث. وفي [بلاغ أحد ال
+- يذكر ملف مانيفست الإضافة `isDesktopOnly: false`، ما يعني أنها مصمّمة للعمل أيضًا على تطبيقي Obsidian لنظامي iOS وAndroid، رغم أن الأداء على الجوال يعتمد على مزوّد النموذج المتصل. على الهاتف يشير `localhost` إلى الهاتف نفسه، لذا يتطلب الوصول إلى نموذج على حاسوبك عنوان ذلك الحاسوب على الشبكة.
+- أظهر مستودعها (github.com/longy2k/obsidian-bmo-chatbot) 
+-  نجمة عند آخر تحقق عبر واجهة برمجة تطبيقات GitHub.
+- لماذا تفشل نماذج Claude عبر الاتصال المباشر بـ Anthropic؟
+- لا يوفّر الإصدار 2.3.3 في هذا الاتصال سوى قائمة ثابتة من سبعة معرّفات قديمة لنماذج Claude، وتصنّف Anthropic السبعة جميعها على أنها [متوقفة في Claude API](https://platform.claude.com/docs/en/about-claude/model-deprecations). لم تختبر PromptQuorum هذا الاتصال. للوصول إلى نموذج Claude حالي، انظر في مزو
+- ما الأوامر التي يدعمها بوت BMO؟
+- في الدردشة: `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`. وفي المحرر: كتلة الشيفرة `bmo` (BMO Generate) وأمر Prompt Select Generate.
+- أين يوجد BMO Chatbot على GitHub؟
+- الشيفرة المصدرية في [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot) بترخيص MIT. وأحدث إصدار منشور هو v2.3.3 بتاريخ 25 يوليو 2024.
+- عدد النجوم والبيانات الوصفية الحية، المستخدَمة للتحقق من عدد النجوم المذكور في هذه المراجعة.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- حالة معرّفات Claude المدمجة في الإضافة.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- خطوات إعداد Ollama وLM Studio وأوامر المحرر.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- BMO Chatbot في Obsidian Community
+- صفحة الإضافة وعدد التنزيلات.
+- ⚠️ **2024년 9월 12일 이후 업데이트가 없습니다. BMO Chatbot은 2년 넘게 활동이 없어 유지보수가 중단되었을 수 있습니다. 사용하기 전에 프로젝트를 확인하십시오.** **BMO Chatbot은 노트 앱 Obsidian을 위한 무료, MIT 라이선스 커뮤니티 플러그인**으로, 현재 열려 있는 노트에 한정된 가벼운 AI 채팅 사이드바를 추가합니다. GitHub 아이디 Longy2k를 사용하는 독립 개발자가 만들었습니다. [GitHub API](https://api.github.com/repos/longy2k/obsid
+- 개의 스타를 보유하고 있습니다. [Ollama](https://ollama.com)와 [LM Studio](https://lmstudio.ai)를 통한 셀프 호스팅 로컬 모델을 지원하며, OpenAI, Anthropic, Google Gemini, Mistral AI, OpenRouter 등 클라우드 제공업체도 지원하고, 로컬 경로에는 가입이 필요하지 않습니다. 설치 전에 알아둘 만한 사실 하나: 저장소의 [커밋 기록](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main)은 
+- GitHub 저장소(github.com/longy2k/obsidian-bmo-chatbot)는 
+- Obsidian에서 열어 둔 노트 옆에 간단한 채팅 패널을 띄워, 앱을 벗어나지 않고도 그 노트에 대해 질문하거나 아이디어를 구상할 수 있게 해줍니다. 클라우드 API 대신 Ollama나 LM Studio를 통해 자신의 컴퓨터에 있는 모델에 연결할 수 있지만, 프로젝트 자체는 멈춘 것처럼 보입니다 — 2년 넘게 새 코드가 올라오지 않았습니다.
+- 클라우드 제공업체도 지원: OpenAI, Anthropic Claude, Google Gemini, Mistral AI, OpenRouter
+- GitHub 저장소([github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot))는 
+- BMO Chatbot은 Obsidian의 Community Plugins 카탈로그를 통해 배포되는 독립적인 오픈소스 커뮤니티 플러그인입니다. **가장 최근의 태그 릴리스는 2024년 7월 25일에 공개된 v2.3.3**이며, [GitHub 커밋 기록](https://github.com/longy2k/obsidian-bmo-chatbot/commits/main)은 2024년 9월 12일 이후 커밋이 없음을 보여줍니다 — 이 리뷰 작성일에 [GitHub API](https://api.github.com/repos/longy2k/obsi
+- 저장소의 커밋 기록은 2년 넘게 추가 코드 변경이 없음을 보여주며, 이는 지속적인 워크플로에서 이 플러그인에 의존할지를 평가하는 사람에게 중요한 신호입니다.
+- 이 리뷰는 실질적인 권장 사항을 바꾸기 때문에 이 유지보수 공백을 의도적으로 먼저 다룹니다: 이 테스트 시점에도 플러그인은 여전히 작동하지만, 2년이 넘는 공백과 함께 53건의 미해결 이슈(이 리뷰 시점 저장소의 이슈 트래커 기준)가 있다는 것은 새로운 Obsidian 버전에 대한 버그 수정과 호환성 업데이트가 보장되지 않는다는 뜻입니다. 중요한 작업에 의존하기 전에 저장소를 직접 확인하십시오.
+- **클라우드 모델 제공업체**: OpenAI, Anthropic Claude, Google Gemini, Mistral AI, OpenRouter이며 각각 자체 API 키가 필요합니다. 모델 목록 방식은 서로 다릅니다. Anthropic 직접 연결 목록은 코드에 고정되어 있고 그 모델은 모두 [Claude API에서 지원 종료](https://platform.claude.com/docs/en/about-claude/model-deprecations)되었습니다. 기본 OpenAI 주소에서는 고정된 5개 모델(GPT-3.5 Turbo부
+- **채팅 및 편집기 명령**: 채팅에서는 `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`, 편집기에서는 `bmo` 코드 블록(BMO Generate)과 Prompt Select Generate
+- 위에서 설명한 2년이 넘는 커밋 공백을 고려해, 중요한 워크플로에 채택하기 전에 현재 Obsidian 버전에서 플러그인이 여전히 문제없이 설치·활성화되는지 확인하고, 자신의 환경과 관련된 내용이 있는지 저장소의 미해결 이슈를 확인하세요.
+- GitHub 스타 수는 정기적으로 바뀝니다. 이 리뷰가 [GitHub API](https://api.github.com/repos/longy2k/obsidian-bmo-chatbot)를 통한 최근 확인에서 스타는 
+- 개였습니다. 최신 수치는 이 엔드포인트를 직접 다시 확인하세요.
+- 실수 5: LM Studio 주소를 Ollama 항목에 입력하기
+- [프로젝트 위키](https://github.com/longy2k/obsidian-bmo-chatbot/wiki)에 따르면 LM Studio는 REST API Connection에 `http://localhost:1234/v1`처럼 입력하고 로컬 서버를 시작한 뒤 CORS를 켜야 합니다. Ollama 항목의 기본값은 `http://localhost:11434`이며 위키는 Ollama 0.1.42 이상을 요구합니다. 한 [사용자 보고](https://github.com/longy2k/obsidian-bmo-chatbot/issues/
+- 플러그인 매니페스트에는 `isDesktopOnly: false`로 표시되어 있어 Obsidian의 iOS 및 Android 앱에서도 작동하도록 설계되었지만, 모바일 성능은 연결된 모델 제공업체에 따라 달라집니다. 휴대전화에서 `localhost`는 휴대전화 자체를 뜻하므로, 컴퓨터의 모델에 연결하려면 그 컴퓨터의 네트워크 주소가 필요합니다.
+- 저장소(github.com/longy2k/obsidian-bmo-chatbot)는 최근 GitHub API 확인 시점에 
+- Anthropic 직접 연결에서 Claude 모델이 실패하는 이유는 무엇입니까?
+- 2.3.3 버전의 이 연결은 오래된 Claude 모델 ID 7개의 고정 목록만 제공하며, Anthropic은 7개 모두를 [Claude API에서 지원 종료](https://platform.claude.com/docs/en/about-claude/model-deprecations)로 표시합니다. PromptQuorum은 이 연결을 테스트하지 않았습니다. 최신 Claude 모델을 사용하려면 목록을 실시간으로 가져오는 OpenRouter 제공업체를 살펴보십시오.
+- 채팅에서는 `/help`, `/model`, `/profile`, `/prompt`, `/ref on`, `/ref off`, `/temp`, `/maxtokens`, `/append`, `/save`, `/load`, `/clear`, `/stop`를 지원합니다. 편집기에서는 `bmo` 코드 블록(BMO Generate)과 Prompt Select Generate 명령을 사용합니다.
+- BMO Chatbot의 GitHub 저장소는 어디에 있습니까?
+- 소스 코드는 [github.com/longy2k/obsidian-bmo-chatbot](https://github.com/longy2k/obsidian-bmo-chatbot)에 있으며 MIT 라이선스입니다. 최신 릴리스는 2024년 7월 25일의 v2.3.3입니다.
+- 이 리뷰에서 인용한 스타 수치를 확인하는 데 사용된 실시간 스타 및 메타데이터.
+- https://platform.claude.com/docs/en/about-claude/model-deprecations
+- 플러그인에 내장된 Claude 모델 ID의 상태.
+- https://github.com/longy2k/obsidian-bmo-chatbot/wiki
+- Ollama와 LM Studio 설정 단계 및 편집기 명령.
+- https://community.obsidian.md/plugins/bmo-chatbot
+- Obsidian Community의 BMO Chatbot

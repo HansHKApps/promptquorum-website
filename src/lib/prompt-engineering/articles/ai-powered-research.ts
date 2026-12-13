@@ -13,24 +13,25 @@ const OG_SLUG = keyToSlug('ai-powered-research');
 export const article: Partial<Record<Language, PEArticle>> = {
     en: {
       freshness_tier: 'semi_annual',
-      last_full_refresh: '2026-08-29',
-      next_refresh_due: '2027-02-28',
+      last_full_refresh: '2026-12-13',
+      next_refresh_due: '2027-06-13',
       theme: 'Use Cases',
       designSkin: 'hub',
       heroImage: '/images/ai-powered-research-overview-hero-en.webp',
       title: 'AI-Powered Research: Tools, Hallucination Rates, and Verification Workflows',
-      intro: 'AI research tools reduce literature review time from weeks to hours — but introduce a critical risk: hallucinated citations that pass peer review. GPTZero confirmed 100+ fabricated references in NeurIPS 2025 papers that cleared multi-reviewer scrutiny. The reliable workflow routes each research stage to the right tool (Elicit for extraction, Consensus for synthesis, scite.ai for verification) and cross-checks factual claims across at least two independent models before trusting them.',
+      intro: 'AI research tools can cut the time spent finding and screening literature, but they add a risk: citations that look real and are not. GPTZero reported 100 confirmed hallucinated citations in papers accepted at NeurIPS 2025. A safer workflow sends each research stage to a suited tool (Elicit for extraction, Consensus for synthesis, scite.ai for citation context) and checks every reference against the source.',
       publishDate: '2026-03-23',
-      dateModified: '2026-08-29',
-      readTime: '9 min read',
+      dateModified: '2026-12-13',
+      readTime: '10 min read',
       seoTitle: 'AI Research: Verify Citations & Avoid Hallucinations',
-      metaDescription: 'Reduce literature review from weeks to hours. Detect hallucinations (9.2%), verify citations with Elicit, Consensus, scite.ai. Master research workflows.',
+      metaDescription: 'No AI guarantees real citations. Compare Elicit, Consensus, scite.ai and citation checkers, see measured hallucination rates and verify every source.',
       educationalLevel: 'Intermediate',
       aboutTopics: ['AI research tools', 'Perplexity AI', 'Hallucination detection'],
       howToName: 'How to Use AI for Research With Verified Outputs',
       toc: [
         { label: 'The Right Tool for Each Research Stage', anchor: '#right-tool' },
         { label: 'The Hallucination Problem in Research AI', anchor: '#hallucination' },
+        { label: 'Tools That Check AI Citations', anchor: '#citation-checkers' },
         { label: 'Prompt Engineering for Research Tasks', anchor: '#prompt-engineering' },
         { label: 'The Research Prompt Framework', anchor: '#prompt-framework' },
         { label: 'Temperature Settings for Research', anchor: '#temperature' },
@@ -44,9 +45,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         url: 'https://www.promptquorum.com/prompt-engineering/ai-powered-research',
         inLanguage: 'en',
         headline: 'AI-Powered Research: Tools, Hallucination Rates, and Verification Workflows',
-        description: 'AI-powered research tools reduce literature review time from weeks to hours — but hallucination rates of 9.2% make verification workflows mandatory. Covers Elicit, Consensus, Perplexity, scite.ai, multi-model cross-checking, and prompt frameworks for research.',
+        description: 'AI research tools speed up literature work, but no model guarantees real citations. Covers Elicit, Consensus, Perplexity, scite.ai, citation checkers, multi-model cross-checking and research prompts.',
         datePublished: '2026-03-23',
-        dateModified: '2026-08-29',
+        dateModified: '2026-12-13',
         author: {
           '@type': 'Person',
           name: 'Hans Kuepper',
@@ -69,137 +70,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '@type': 'SoftwareApplication', name: 'Perplexity AI' },
           { '@type': 'SoftwareApplication', name: 'scite.ai' },
           { '@type': 'SoftwareApplication', name: 'NotebookLM' },
-          { '@type': 'SoftwareApplication', name: 'GPT-5.6' },
-          { '@type': 'SoftwareApplication', name: 'Claude Opus 5' },
-          { '@type': 'SoftwareApplication', name: 'Gemini 3.1 Pro' },
+          { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra' },
+          { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5' },
+          { '@type': 'SoftwareApplication', name: 'Gemini 4 Carbon' },
           { '@type': 'Organization', name: 'PromptQuorum' },
         ],
         'proficiencyLevel': 'Intermediate',
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        inLanguage: 'en',
-        name: 'How to Use AI for Research With Verified Outputs',
-        step: [
-          {
-            '@type': 'HowToStep',
-            position: 1,
-            name: 'Use Perplexity to map topic landscape',
-            text: 'Start with Perplexity AI for exploratory research and topic mapping across both academic and web sources.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 2,
-            name: 'Use Elicit to find papers and extract data',
-            text: 'Use Elicit to semantically search 138M+ papers and extract structured data tables from PDFs.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 3,
-            name: 'Use Consensus to check scientific agreement',
-            text: 'Use Consensus to synthesize evidence and evaluate scientific consensus on your core hypothesis.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 4,
-            name: 'Cross-check claims across multiple models',
-            text: 'Run your research question through GPT-5.6, Claude Opus 5, and Gemini 3.1 Pro simultaneously to detect hallucinations.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 5,
-            name: 'Use scite.ai to verify citations are not retracted',
-            text: 'Use scite.ai to confirm your key citations have not been retracted or contradicted by subsequent research.',
-          },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'en',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'What is the best AI tool for academic research in 2026?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'No single tool wins across all research stages. Elicit leads for structured literature reviews and PDF data extraction from its 138M+ paper database. Consensus leads for rapid evidence synthesis with its Consensus Meter (Yes/No/Possibly). Perplexity leads for fast, broadly cited exploratory research across both academic and web sources. The highest-quality workflow uses all three sequentially.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'How accurate is AI-generated research output?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Accuracy varies by task and model. Best-case hallucination rates for text summarization are 1.3—4.1%. For general knowledge questions, the average across models is 9.2%. Legal and medical domains reach 18.7% and 15.6% respectively. In January 2026, GPTZero confirmed 100+ hallucinated citations in 53 NeurIPS 2025 papers that passed peer review — meaning AI errors are not always caught by expert reviewers.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'How many academic papers can an AI process at once?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'This depends on the model\'s context window. GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), and Gemini 3.1 Pro (Google DeepMind) currently all handle ~800 standard academic pages per session (1M-token context each). For corpora beyond that, a RAG (Retrieval-Augmented Generation) pipeline with a vector database is required.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Is it safe to cite AI-generated references in academic papers?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'No — not without verification. AI models generate plausible-sounding citations that may have incorrect authors, wrong volumes, or incorrect DOIs. Every AI-generated citation must be verified against the source database (Google Scholar, PubMed, arXiv) before inclusion in academic work. Hallucinated citations have been found in papers at the top machine learning conferences, including NeurIPS 2025.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Does AI research assistance work differently outside the US?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Yes. European researchers must comply with EU AI Act transparency requirements for AI-assisted work. Chinese institutions primarily use Qwen3 (Alibaba) and DeepSeek, which have faster token processing for CJK-language literature. Japanese researchers under METI data governance guidelines often use Ollama-based local models — Llama 4 8B runs locally with 8GB RAM, with no data leaving the institution\'s infrastructure.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'What temperature should I use for AI research tasks?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Set temperature to 0.0–0.1 for citation generation — deterministic output minimizes token variation that could corrupt an author name or DOI. Use 0.1–0.3 for summarization where natural phrasing matters. Reserve 0.7–0.9 only for hypothesis brainstorming where diverse output is the goal.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'What is Elicit and how does it work?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Elicit is an AI research assistant that uses semantic search across 138M+ academic papers and 545,000 clinical trials. Unlike keyword search, it matches papers by conceptual similarity. Its core feature is structured data extraction — pulling methodology, sample size, and outcomes directly from PDF full text into a comparison table.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Can AI research tools access papers behind paywalls?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Most AI research tools (Elicit, Consensus, Semantic Scholar) use open-access paper databases. They cannot access papers behind institutional paywalls unless you upload the PDFs directly. NotebookLM (Google) and Elicit both support PDF uploads for source-grounded Q&A on papers you have access to.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'How do I detect a hallucinated citation?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Run the citation through Google Scholar or PubMed. Check that the author names, journal, volume, year, and DOI all match exactly. Use scite.ai to confirm the paper has citation activity — zero citations on a supposedly influential paper is a red flag. Cross-check with a second AI model: if it returns different author or journal details, both versions require manual verification.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Is Perplexity AI reliable for academic research?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Perplexity AI is reliable for exploratory research — mapping a topic, identifying key researchers, and finding relevant sources to investigate further. It is not reliable as a final citation source because it searches the web including non-peer-reviewed sources. Use Perplexity for discovery, then verify any specific claim using Elicit, Semantic Scholar, or direct database lookup before citing.',
-            },
-          },
-        ],
       },
       itemListSchema: {
         '@context': 'https://schema.org',
@@ -209,11 +85,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'description': 'Comparing AI research tools for discovery, extraction, synthesis, and citation verification',
         'numberOfItems': 6,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': '138M+ papers. Structured data extraction from PDFs. Free tier: 5,000 credits/month.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '~200M papers. Evidence synthesis with Consensus Meter (Yes/No/Possibly). Free limited tier.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': '200M+ papers. Paper discovery, citation graphs, TLDR summaries. Fully free.' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': '138M+ papers. Structured data extraction from PDFs. Free search on the Basic plan.' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '400M+ papers (vendor figure). Evidence synthesis with Consensus Meter. Free limited tier.' },
+          { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': '214M+ papers. Paper discovery, citation graphs, TLDR summaries. Fully free.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Perplexity AI', 'description': 'Web + academic. Real-time cited answers, broad exploration. Free limited tier.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': '1.2B+ citation statements. Supporting/contradicting/mentioning analysis. Free limited tier.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': '1.6B+ citations indexed. Supporting/contrasting/mentioning analysis. 7-day trial, then paid.' },
           { '@type': 'ListItem', 'position': 6, 'name': 'NotebookLM', 'description': 'Uploaded documents. Source-grounded Q&A on your own files. Free/Plus tier.' },
         ],
       },
@@ -222,13 +98,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Key Takeaways',
           isTldr: true,
           items: [
-            'AI research tools reduce literature review time from weeks to hours — but require structured, stage-specific workflows to produce accurate outputs',
-            'Average AI hallucination rate is 9.2% for general knowledge; 18.7% for legal; 48% for OpenAI o4-mini on PersonQA — no model is immune',
+            'AI research tools can speed up literature work — but they need structured, stage-specific workflows and source checks',
+            'Hallucination rates depend on task and benchmark: OpenAI reports 33% for o3 and 48% for o4-mini on PersonQA; no model is immune',
             'Use Elicit for structured data extraction, Consensus for evidence synthesis, Perplexity for exploration, scite.ai for citation verification',
-            'Multi-model cross-checking (GPT-5.6 + Claude Opus 5 + Gemini 3.1 Pro) detects hallucinations that single-model workflows miss',
-            'Set Temperature (T) to 0.0—0.2 for citation generation; use 0.7—0.9 only for hypothesis brainstorming',
-            'GPT-5.6, Claude Opus 5, and Gemini 3.1 Pro now all share a 1M-token context window, capable of processing 800+ academic pages in a single session',
-            '100+ hallucinated citations passed peer review in NeurIPS 2025 — AI research verification is not optional',
+            'Multi-model cross-checking (GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon) surfaces disagreements a single model hides',
+            'Where a model accepts Temperature (T), use 0.0—0.2 for citation work; several current reasoning models do not accept it',
+            'GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Carbon list context windows of about 1M tokens in their API docs',
+            'GPTZero found 100 hallucinated citations in accepted NeurIPS 2025 papers — verification is not optional',
           ],
         },
         quickFacts: {
@@ -239,10 +115,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Elicit covers 138M+ papers and 545,000 clinical trials with semantic (not keyword) search',
-            'Average AI hallucination rate: 9.2% for general knowledge, 18.7% for legal, 48% for o4-mini on PersonQA',
-            '100+ hallucinated citations passed peer review at NeurIPS 2025 (top ML conference, 24.52% acceptance rate)',
-            'GPT-5.6, Claude Opus 5, and Gemini 3.1 Pro all share a 1M-token context window, processing ~800 academic pages per session',
-            'Temperature 0.0–0.1 for citation generation; 0.7–0.9 only for hypothesis brainstorming',
+            'PersonQA hallucination rates from OpenAI\'s system card: o3 33%, o4-mini 48%',
+            '100 hallucinated citations found in papers accepted at NeurIPS 2025 (GPTZero, main-track acceptance rate 24.52%)',
+            'GPT-6.3 Astra (1.05M tokens), Claude Opus 5.5 and Gemini 4 Carbon (1M each) can take several hundred academic pages at once',
+            'Where temperature is supported: 0.0–0.1 for citation work, 0.7–0.9 only for brainstorming',
             'Multi-model cross-checking detected hallucinations in 8 of 30 test citations in PromptQuorum testing',
           ],
         },
@@ -259,43 +135,43 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'The Right Tool for Each Research Stage',
           content: [
             '**No single AI research tool handles every research stage well — the highest-quality workflows route each task to the tool best designed for it.**',
-            'Elicit ([elicit.com](https://elicit.com)) uses semantic search across 138M+ academic papers and 545,000 clinical trials to extract structured data directly from PDFs — methodologies, sample sizes, outcomes — without requiring keyword matches. Consensus ([consensus.app](https://consensus.app)) searches ~200 million papers and returns a "Consensus Meter" summarizing scientific agreement (Yes / No / Possibly) on a specific question. Perplexity AI provides the fastest general-purpose cited answers across both the open web and academic literature, making it optimal for exploratory phases.',
+            'Elicit ([elicit.com](https://elicit.com)) searches 138M+ academic papers and 545,000 clinical trials and extracts methods, sample sizes and outcomes into tables. Consensus ([consensus.app](https://consensus.app)) states that its index holds 400M+ papers and shows a "Consensus Meter" that summarizes agreement on a yes/no question. Perplexity AI returns cited answers from web and academic sources, which suits the exploratory phase.',
           ],
           columns: ['Tool', 'Database', 'Primary Function', 'Free Tier'],
           rows: [
             {
-              Tool: '[Elicit](https://elicit.com)',
-              Database: '138M+ papers + 545K trials',
+              'Tool': '[Elicit](https://elicit.com)',
+              'Database': '138M+ papers + 545K trials',
               'Primary Function': 'Structured data extraction from PDFs',
-              'Free Tier': 'Yes (5,000 credits/month)',
+              'Free Tier': 'Basic: free search, limited reports',
             },
             {
-              Tool: '[Consensus](https://consensus.app)',
-              Database: '~200M papers',
+              'Tool': '[Consensus](https://consensus.app)',
+              'Database': '400M+ papers (vendor figure)',
               'Primary Function': 'Evidence synthesis with Consensus Meter',
               'Free Tier': 'Yes (limited)',
             },
             {
-              Tool: '[Semantic Scholar](https://www.semanticscholar.org)',
-              Database: '200M+ papers',
+              'Tool': '[Semantic Scholar](https://www.semanticscholar.org)',
+              'Database': '214M+ papers',
               'Primary Function': 'Paper discovery, citation graphs, TLDR summaries',
               'Free Tier': 'Fully free',
             },
             {
-              Tool: '[Perplexity AI](https://www.perplexity.ai)',
-              Database: 'Web + academic',
+              'Tool': '[Perplexity AI](https://www.perplexity.ai)',
+              'Database': 'Web + academic',
               'Primary Function': 'Real-time cited answers, broad exploration',
               'Free Tier': 'Yes (limited)',
             },
             {
-              Tool: '[scite.ai](https://scite.ai)',
-              Database: '1.2B+ citation statements',
-              'Primary Function': 'Supporting / contradicting / mentioning analysis',
-              'Free Tier': 'Yes (limited)',
+              'Tool': '[scite.ai](https://scite.ai)',
+              'Database': '1.6B+ citations indexed',
+              'Primary Function': 'Supporting / contrasting / mentioning analysis',
+              'Free Tier': 'No: 7-day trial, from $12/month billed yearly',
             },
             {
-              Tool: '[NotebookLM (Google)](https://notebook.google)',
-              Database: 'Uploaded documents',
+              'Tool': '[NotebookLM (Google)](https://notebook.google)',
+              'Database': 'Uploaded documents',
               'Primary Function': 'Source-grounded Q&A on your own files',
               'Free Tier': 'Free / Plus tier',
             },
@@ -311,18 +187,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'hallucination',
           title: 'The Hallucination Problem in Research AI',
           content: [
-            '**AI systems hallucinate citations and fabricate statistics — and these errors survive peer review.** GPTZero analyzed 4,841 papers accepted by NeurIPS 2025 (the top machine learning conference, acceptance rate 24.52%) and found 100+ confirmed hallucinated citations across 53 papers, all of which had passed multi-reviewer peer review.',
+            '**AI systems can fabricate citations and statistics, and some of these errors pass peer review.** GPTZero analyzed 4,841 of the papers accepted by NeurIPS 2025 and reported 100 confirmed hallucinated citations in more than 50 of them.',
             'Hallucination rates vary sharply by domain and task complexity:',
           ],
           columns: ['Domain', 'Hallucination Rate'],
           rows: [
-            { Domain: 'General knowledge questions', 'Hallucination Rate': '9.2% (average across models)' },
-            { Domain: 'Legal information', 'Hallucination Rate': '18.7% (top models)' },
-            { Domain: 'Medical / healthcare queries', 'Hallucination Rate': '15.6% (overall average)' },
-            { Domain: 'Text summarization (best models)', 'Hallucination Rate': '1.3—4.1%' },
-            { Domain: 'OpenAI o4-mini on PersonQA benchmark', 'Hallucination Rate': '48%' },
+            {
+              'Domain': 'Summarization: lowest rate on Vectara\'s leaderboard',
+              'Hallucination Rate': '1.8%',
+            },
+            {
+              'Domain': 'Summarization: Claude Opus 5.5 (Vectara)',
+              'Hallucination Rate': '9.9%',
+            },
+            {
+              'Domain': 'Summarization: Gemini 3.1 Pro (Vectara)',
+              'Hallucination Rate': '10.4%',
+            },
+            {
+              'Domain': 'Person facts: OpenAI o3 (PersonQA)',
+              'Hallucination Rate': '33%',
+            },
+            {
+              'Domain': 'Person facts: OpenAI o4-mini (PersonQA)',
+              'Hallucination Rate': '48%',
+            },
           ],
-          blockquote: '**In plain terms:** An AI research assistant with a 9.2% hallucination rate will fabricate approximately 1 citation in every 11 it generates. In a 40-citation paper, that is 3—4 invented references — enough to retract a publication. The core failure mode is confidence. LLMs do not express uncertainty proportional to their accuracy. A hallucinated citation reads identically to a real one — same formatting, plausible journal names, coherent author combinations.',
+          blockquote: '**In plain terms:** A hallucination rate applies to one task and one test set. Vectara measures whether a summary adds facts that are not in the source document; PersonQA asks questions about people. Neither tells you how many of your citations are wrong, so check each one.',
         },
         confidenceProblem: {
           title: '🔍 The Confidence Problem',
@@ -333,22 +224,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
         multiModelCheck: {
           title: 'How to Verify AI Research Outputs: Multi-Model Cross-Checking',
           content: [
-            '**Multi-model cross-checking — running the same research question through GPT-5.6, Claude Opus 5, and Gemini 3.1 Pro simultaneously — detects hallucinations that single-model workflows miss, because independent models rarely fabricate the same specific false claim.**',
-            'The verification logic is statistical: when three independently trained models agree on a citation, the probability that all three hallucinated the same author, journal, volume, and year is negligible. When they disagree, that divergence is an explicit signal to verify manually.',
-            'PromptQuorum is a multi-model AI dispatch tool that sends one prompt to multiple AI providers simultaneously and returns all responses side-by-side. For research workflows, this means running a citation or factual claim through GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), and Gemini 3.1 Pro (Google DeepMind) in one dispatch — and reviewing where the three models converge or conflict.',
+            '**Multi-model cross-checking — running the same research question through GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Carbon — surfaces disagreements that a single answer hides.**',
+            'The logic is simple: when models disagree on an author, year, or journal, at least one is wrong and you know where to look. Agreement is only a weak positive signal. Models trained on overlapping data can repeat the same error, so agreed citations still need a database check.',
+            'PromptQuorum is a multi-model AI dispatch tool that sends one prompt to multiple AI providers simultaneously and returns all responses side-by-side. For research workflows, you can send a citation or factual claim to models from OpenAI, Anthropic, and Google in one dispatch and review where they converge or conflict.',
             '**Tested in PromptQuorum — 30 research citation prompts across three models:** All three models (GPT-5.6, Claude Opus 5, Gemini 3.1 Pro) agreed on the same citation format and DOI in 22 of 30 cases. In 8 cases, at least one model produced a different author name or journal volume — all 8 cases were confirmed hallucinations upon manual verification against Google Scholar.',
           ],
           items: [
-            '**Generate** — Ask one model (e.g., Claude Opus 5) to produce a literature summary with citations',
-            '**Cross-check** — Dispatch the same question to GPT-5.6 and Gemini 3.1 Pro via PromptQuorum',
+            '**Generate** — Ask one model (e.g., Claude Opus 5.5) to produce a literature summary with citations',
+            '**Cross-check** — Dispatch the same question to GPT-6.3 Astra and Gemini 4 Carbon via PromptQuorum',
             '**Flag divergence** — Any citation where models disagree on author, year, or journal requires manual verification',
-            '**Verify converging claims** — Use scite.ai to confirm that agreed-upon citations have not been retracted or contradicted',
+            '**Verify agreed citations too** — Confirm each one exists, then use scite.ai to see how later papers cite it',
           ],
         },
         whyCrossCheckingWorks: {
           title: '🔍 Why Cross-Checking Works',
           content: [
-            'Three independently trained models rarely fabricate the same specific false claim — same author, same journal, same volume, same year. When all three agree, the citation is almost certainly real. When they disagree, that divergence is your hallucination alarm.',
+            'Separately trained models often invent different details, so a mismatch in author, journal, volume or year is a useful alarm. A match is not proof: open the paper and confirm that it exists and says what the answer claims.',
+          ],
+        },
+        citationCheckers: {
+          id: 'citation-checkers',
+          title: 'Can Any AI Guarantee Real Citations? Tools That Check References',
+          content: [
+            '**No. None of the models or tools on this page guarantees that every citation is real and correctly used.** Retrieval from a database lowers the risk, yet a real paper can still be attached to a claim it does not support. A [2026 study on database-connected citation export](https://arxiv.org/abs/2602.01686) starts from the finding that language models fabricate citations at substantial rates.',
+            'Use a checker after writing, not instead of reading the source. PromptQuorum has not tested the checkers below; the descriptions follow each provider\'s own pages.',
+          ],
+          columns: ['Checker', 'What it checks', 'Limit'],
+          rows: [
+            { 'Checker': '[GPTZero](https://gptzero.me/hallucination-detector)', 'What it checks': 'Flags likely hallucinated citations and suggests sources', 'Limit': 'Flags need human review; strongest in English' },
+            { 'Checker': '[Citely](https://citely.ai/)', 'What it checks': 'Reference lists against CrossRef, PubMed, arXiv and other databases', 'Limit': 'Paid; $9 trial with 15 credits' },
+            { 'Checker': '[Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)', 'What it checks': 'DOI metadata and retraction notices', 'Limit': 'Free; does not check whether a paper supports your claim' },
+            { 'Checker': '[scite.ai](https://scite.ai)', 'What it checks': 'Whether later papers support or contrast a study', 'Limit': 'Paid after a 7-day trial' },
+            { 'Checker': 'Google Scholar, PubMed, publisher page', 'What it checks': 'That the paper exists and says what is claimed', 'Limit': 'Manual and slower' },
           ],
         },
         promptStructure: {
@@ -376,7 +283,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         promptBadExample: {
           content: [
-            '**Bad Prompt:** Open-ended questions without role or citation requirements produce hallucinated statistics:',
+            '**Bad Prompt:** Open-ended questions without role or citation requirements can produce hallucinated statistics:',
           ],
           blockquote: 'What is the research on AI hallucinations?',
         },
@@ -391,14 +298,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'temperature',
           title: 'Temperature Settings for Research',
           content: [
-            '**Set Temperature (T) to 0.0—0.2 for all research tasks that require factual accuracy.** Temperature (T) is the hyperparameter applied to the softmax output distribution: at T = 0.0, the model selects the highest-probability token at every step, producing deterministic output. At T = 1.0, output becomes more varied — desirable for creative tasks, dangerous for citation generation where a single wrong token changes an author name or DOI.',
+            '**Where a model lets you set Temperature (T), use 0.0—0.2 for research tasks that need factual accuracy.** A low T makes output vary less, but it does not stop a model from inventing a citation. Some current models, including [Claude Opus 4.7 and later](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide), return an error if you set a non-default temperature.',
           ],
           columns: ['Task', 'Recommended T', 'Reason'],
           rows: [
             {
               Task: 'Citation generation',
               'Recommended T': '0.0—0.1',
-              Reason: 'Deterministic output; minimize token variation',
+              Reason: 'Less variation between runs; still verify',
             },
             {
               Task: 'Summarization',
@@ -420,7 +327,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         oneWrongToken: {
           title: '🔍 One Wrong Token',
           content: [
-            'At temperature 0.7, a single token variation can change "Smith 2024" to "Smith 2023" or "Nature" to "Nature Methods." For citation generation, even T = 0.2 introduces unnecessary risk. Use T = 0.0 unless you have a specific reason not to.',
+            'At a higher temperature, a single different token can change "Smith 2024" to "Smith 2023" or "Nature" to "Nature Methods". A low setting reduces that variation, but a wrong year can also appear at T = 0.0. Verification is what catches it.',
           ],
         },
         contextWindow: {
@@ -432,40 +339,40 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Model', 'Context Window', 'Approximate Page Capacity'],
           rows: [
             {
-              Model: 'GPT-5.6 (OpenAI)',
-              'Context Window': '1M tokens',
-              'Approximate Page Capacity': '~800 standard academic pages per session',
+              'Model': 'GPT-6.3 Astra (OpenAI)',
+              'Context Window': '1.05M tokens',
+              'Approximate Page Capacity': '~800 pages (rough estimate)',
             },
             {
-              Model: 'Claude Opus 5 (Anthropic)',
+              'Model': 'Claude Opus 5.5 (Anthropic)',
               'Context Window': '1M tokens',
-              'Approximate Page Capacity': '~800 standard academic pages per session',
+              'Approximate Page Capacity': '~800 pages (rough estimate)',
             },
             {
-              Model: 'Gemini 3.1 Pro (Google DeepMind)',
+              'Model': 'Gemini 4 Carbon (Google DeepMind)',
               'Context Window': '1M tokens',
-              'Approximate Page Capacity': '~800 standard academic pages per session',
+              'Approximate Page Capacity': '~800 pages (rough estimate)',
             },
           ],
           items: [
-            'GPT-5.6, Claude Opus 5, and Gemini 3.1 Pro currently all share a 1-million-token context window. For research tasks involving fewer than 20 papers, all three models handle the full context easily. For systematic reviews covering 50—200 papers, all three can now process the full corpus in a single session — though the "lost in the middle" effect still degrades retrieval accuracy for material buried mid-context, regardless of window size.',
-            'For truly large corpora (500+ papers), a RAG pipeline — where papers are chunked, embedded in a vector database, and retrieved by semantic similarity — is the correct architecture, not direct context injection.',
+            'All three models list about 1 million tokens. As a rough estimate that is around 800 academic pages, or about 50 papers of 15 pages each, before counting your prompt and the answer. Larger reviews need batching or retrieval, and the "lost in the middle" effect can still hurt recall of material buried mid-context. Limits in chat apps can be lower than in the API.',
+            'For corpora of hundreds of papers, use a RAG pipeline — papers are chunked, embedded in a vector database, and retrieved by semantic similarity — instead of pasting everything into the prompt.',
             'For a deeper explanation of context windows and why models lose information mid-context, see [context windows explained](/prompt-engineering/context-windows-explained-why-ai-forgets).',
           ],
         },
         lostInMiddle: {
           title: '🔍 Lost in the Middle',
           content: [
-            'Even within a model\'s stated context window, retrieval accuracy degrades for information placed in the middle of long inputs. Front-load your most important papers and put reference material at the end. This is a known limitation documented in Anthropic and Google research.',
+            'Even within the stated context window, models use information in the middle of long inputs less reliably, as the ["Lost in the Middle" study (Liu et al., 2023)](https://arxiv.org/abs/2307.03172) showed. Put key material near the start or end and place your question after the documents.',
           ],
         },
         globalContext: {
           id: 'regional',
           title: 'Global and Regional Research AI Context',
           content: [
-            'European research institutions increasingly require that AI-assisted research comply with the EU AI Act, which mandates transparency, traceability, and human oversight for high-risk AI applications including academic publishing. Mistral AI (France) is widely used in EU academic settings because its models are deployable on-premise, satisfying GDPR data residency requirements for sensitive research data.',
-            'Chinese research institutions use **Qwen3** (Alibaba) and **DeepSeek** as primary research AI tools — both are open-source, locally deployable, and handle CJK-language academic literature with faster token processing than Western-trained models. China\'s Interim Measures for Generative AI (2023) requires AI-generated research content to be labelled as such, a policy now influencing academic publishing standards globally.',
-            'Japanese universities operating under METI data governance guidelines frequently deploy **Ollama** with Llama 4 8B locally — the model requires 8GB RAM for local inference, producing zero external API calls and meeting strict data residency standards for sensitive research.',
+            'In the EU, the AI Act sets duties by risk category, and academic publishing is not itself listed as a high-risk use. Check the AI-disclosure rules of your journal and institution. If research data contains personal data, the GDPR applies; running a model on your own servers, for example a Mistral open-weight model, keeps prompts away from an outside provider but does not by itself make processing compliant. This is not legal advice.',
+            'Researchers in China often have access to **Qwen** (Alibaba) and **DeepSeek** models, which are also available as open weights for local use. China\'s labelling rules for AI-generated content are addressed mainly to service providers and platforms; check what your institution and publisher require you to disclose.',
+            'Researchers in Japan and elsewhere who cannot send data to a cloud service can run a small open-weight model locally with **Ollama**, for example Llama 3.1 8B on a machine with at least 8 GB of RAM. Prompts then go to the model on your own machine; check your institution\'s data rules as well.',
           ],
         },
         commonMistakes: {
@@ -475,17 +382,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Avoid these frequent errors when using AI tools for research:**',
           ],
           items: [
-            '**Choosing based on benchmark leaderboards (not actual task)** — **Fix:** Choose models by task fit, not leaderboard rank. Benchmark winners (GPT-5.6) are overkill for summarization; Gemini 3.1 Pro\'s cost advantage dominates when you only need context processing.',
-            '**Assuming context window = quality (all three frontier models now at 1M; LLaMA 4 Scout offers 10M locally)** — **Fix:** Context window is one dimension, not a quality proxy. A 1M-token window matters only once a corpus exceeds ~50 papers. For small literature reviews, price and task fit — not window size — should drive model choice, since GPT-5.6, Claude Opus 5, and Gemini 3.1 Pro are now equal on context.',
-            '**Using frontier model for every task (60× cost difference Gemini Flash vs GPT)** — **Fix:** Route tasks by cost-efficiency: Gemini Flash for classification, Claude Opus 5 for writing, GPT-5.6 for code. Multi-model dispatch via PromptQuorum enables per-task model selection.',
-            '**Ignoring geography and data residency (EU GDPR, China)** — **Fix:** EU research must use GDPR-compliant tools (Mistral on-premise, Ollama local). China-based institutions use Qwen3 or DeepSeek. Japan under METI guidelines uses Ollama with Llama 4 Scout locally.',
-            '**Locking into one provider SDK without abstraction layer** — **Fix:** Use multi-model dispatch tools (PromptQuorum) to avoid vendor lock-in. A single API call routes to the best model per task; switching providers requires no code changes.',
+            '**Choosing based on benchmark leaderboards (not actual task)** — **Fix:** Choose models by task fit, not leaderboard rank. Test a smaller, cheaper model on your own summaries before paying for a flagship.',
+            '**Assuming a large context window means quality** — **Fix:** Context size is one dimension, not a quality measure. It matters when the corpus is large; for a small review, accuracy on your task and price matter more.',
+            '**Using a flagship model for every task** — **Fix:** Route simple classification to a small model and keep the large models for hard reading and writing. Multi-model dispatch via PromptQuorum makes it easy to compare them on one prompt.',
+            '**Ignoring data residency (EU GDPR, China)** — **Fix:** Check where prompts and uploaded papers are processed before you send unpublished or personal data. Local models through Ollama are one option.',
+            '**Depending on one provider** — **Fix:** Keep research prompts provider-neutral so you can send the same prompt to several models and switch when one changes.',
           ],
         },
         relatedReading: {
           title: 'Related Reading',
           items: [
-            '[RAG Explained](/prompt-engineering/rag-explained) — the retrieval architecture powering Elicit, Consensus, and all production research AI tools',
+            '[RAG Explained](/prompt-engineering/rag-explained) — the retrieval architecture powering Elicit, Consensus, and similar research tools',
             '[AI Limitations — What LLMs Can\'t Do](/prompt-engineering/ai-limitations-what-llms-cant-do) — why hallucination is structural, not a fixable bug',
             '[Prompt Injection & Security](/prompt-engineering/prompt-injection-and-security) — indirect injection risks when feeding scraped web content into research pipelines',
             '[Chain-of-Thought Prompting](/prompt-engineering/chain-of-thought-prompting) — structured reasoning for systematic analysis tasks that require traceable logic',
@@ -500,9 +407,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'How to Conduct AI-Powered Research',
           numberedItems: [
             '**Map your research workflow by stage: discovery, gathering, synthesis, verification.** Use Perplexity for exploratory discovery, Elicit for structured literature extraction, Consensus for evidence synthesis, and scite.ai for citation verification. Route each task to the tool designed for it.',
-            '**Set Temperature (T) to 0.0–0.1 for citation generation.** Deterministic output minimizes hallucinations on author names, years, and DOIs. Use T = 0.7–0.9 only for hypothesis brainstorming, not for any fact-based claim.',
+            '**Set a low temperature for citation work where the model allows it.** Use 0.0–0.1 for citations and 0.7–0.9 only for hypothesis brainstorming. A low setting does not replace verification.',
             '**Structure research prompts with role, scope, objective, citation requirement, and output format.** Example: \'You are a systematic review researcher. Analyze peer-reviewed papers 2020–2026 only. Summarize scientific consensus on [topic]. Cite every claim with author, year, journal. Return as table: Claim | Source | Year | Confidence.\'',
-            '**Use multi-model cross-checking to detect hallucinated citations.** Run the same research question through GPT-5.6, Claude Opus 5, and Gemini 3.1 Pro via PromptQuorum. Any citation where models disagree on author, year, or journal requires manual verification in Google Scholar or PubMed.',
+            '**Use multi-model cross-checking to find weak citations.** Run the same research question through GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Carbon via PromptQuorum. Any citation where models disagree on author, year, or journal requires manual verification in Google Scholar or PubMed.',
             '**Verify all citations manually before inclusion in academic work.** Every AI-generated reference must be checked against the source database. Hallucinated citations have been confirmed in papers that passed peer review at top conferences like NeurIPS 2025.',
           ],
         },
@@ -512,15 +419,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
             {
               q: 'What is the best AI tool for academic research in 2026?',
-              a: 'No single tool wins across all research stages. Elicit leads for structured literature reviews and PDF data extraction from its 138M+ paper database. Consensus leads for rapid evidence synthesis with its Consensus Meter (Yes/No/Possibly). Perplexity leads for fast, broadly cited exploratory research across both academic and web sources. The highest-quality workflow uses all three sequentially.',
+              a: 'No single tool fits every research stage. Elicit suits structured literature reviews and data extraction from its 138M+ paper database. Consensus suits quick evidence summaries with its Consensus Meter. Perplexity suits exploratory research across web and academic sources. Using them in sequence, then checking the sources, works better than relying on one.',
             },
             {
               q: 'How accurate is AI-generated research output?',
-              a: 'Accuracy varies by task and model. Best-case hallucination rates for text summarization are 1.3—4.1%. For general knowledge questions, the average across models is 9.2%. Legal and medical domains reach 18.7% and 15.6% respectively. In January 2026, GPTZero confirmed 100+ hallucinated citations in 53 NeurIPS 2025 papers that passed peer review — meaning AI errors are not always caught by expert reviewers.',
+              a: 'It depends on task and model. OpenAI reports hallucination rates of 33% for o3 and 48% for o4-mini on its PersonQA test, and Vectara\'s summarization leaderboard starts at 1.8%. In January 2026, GPTZero reported 100 hallucinated citations in accepted NeurIPS 2025 papers, so expert review does not catch every error.',
             },
             {
               q: 'How many academic papers can an AI process at once?',
-              a: 'This depends on the model\'s context window. GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic), and Gemini 3.1 Pro (Google DeepMind) currently all handle ~800 standard academic pages per session (1M-token context each). For corpora beyond that, a RAG (Retrieval-Augmented Generation) pipeline with a vector database is required.',
+              a: 'It depends on the context window. GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Carbon list about 1M tokens each, roughly 800 academic pages as an estimate. For larger collections, use a RAG (Retrieval-Augmented Generation) pipeline with a vector database.',
             },
             {
               q: 'Is it safe to cite AI-generated references in academic papers?',
@@ -528,11 +435,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Does AI research assistance work differently outside the US?',
-              a: 'Yes. European researchers must comply with EU AI Act transparency requirements for AI-assisted work. Chinese institutions primarily use Qwen3 (Alibaba) and DeepSeek, which have faster token processing for CJK-language literature. Japanese researchers under METI data governance guidelines often use Ollama-based local models — Llama 4 8B runs locally with 8GB RAM, with no data leaving the institution\'s infrastructure.',
+              a: 'The tools are similar, but rules and availability differ. In the EU, check GDPR and your institution\'s AI-disclosure rules. In China, Qwen and DeepSeek models are common choices. Where data must not leave the institution, a small open-weight model such as Llama 3.1 8B can run locally with Ollama on at least 8 GB of RAM.',
             },
             {
               q: 'What temperature should I use for AI research tasks?',
-              a: 'Set temperature to 0.0–0.1 for citation generation — deterministic output minimizes token variation that could corrupt an author name or DOI. Use 0.1–0.3 for summarization where natural phrasing matters. Reserve 0.7–0.9 only for hypothesis brainstorming where diverse output is the goal.',
+              a: 'If the model accepts a temperature setting, use 0.0–0.1 for citation work, 0.1–0.3 for summarization and 0.7–0.9 only for brainstorming. Several current reasoning models reject a custom temperature, and no setting prevents invented citations.',
             },
             {
               q: 'What is Elicit and how does it work?',
@@ -540,7 +447,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Can AI research tools access papers behind paywalls?',
-              a: 'Most AI research tools (Elicit, Consensus, Semantic Scholar) use open-access paper databases. They cannot access papers behind institutional paywalls unless you upload the PDFs directly. NotebookLM (Google) and Elicit both support PDF uploads for source-grounded Q&A on papers you have access to.',
+              a: 'Many research tools index titles and abstracts of paywalled papers, but full-text access is mostly limited to open-access papers or publisher agreements. To question a paywalled paper you have access to, upload the PDF; NotebookLM and Elicit support PDF uploads.',
             },
             {
               q: 'How do I detect a hallucinated citation?',
@@ -550,16 +457,24 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: 'Is Perplexity AI reliable for academic research?',
               a: 'Perplexity AI is reliable for exploratory research — mapping a topic, identifying key researchers, and finding relevant sources to investigate further. It is not reliable as a final citation source because it searches the web including non-peer-reviewed sources. Use Perplexity for discovery, then verify any specific claim using Elicit, Semantic Scholar, or direct database lookup before citing.',
             },
+            {
+              q: 'Is there an AI that never hallucinates citations?',
+              a: 'No. Tools that retrieve from a paper database invent fewer references than a chatbot answering from memory, but they can still misread a paper or attach it to the wrong claim. Open every cited source, check author, year and DOI, and confirm that the text supports the sentence.',
+            },
           ],
         },
         sources: {
           title: 'Sources & Further Reading',
           items: [
             '[Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompting Techniques"](https://arxiv.org/abs/2406.06608) — catalogues 58+ prompting techniques applicable to research workflows',
-            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — first documented cases of hallucinated citations entering top conference proceedings',
+            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — hallucinated citations found in accepted NeurIPS papers',
             '[Federal Reserve Bank of St. Louis, 2025. "The Impact of Generative AI on Work Productivity"](https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity) — workers using AI report 33% more productivity per AI-assisted hour',
             '[Vectara Hallucination Evaluation Model (HHEM)](https://huggingface.co/vectara/hallucination_evaluation_model) — open-source model and leaderboard for measuring LLM hallucination rates across domains',
             '[Elicit Research Documentation](https://elicit.com/research) — technical documentation of Elicit\'s semantic search and structured extraction methodology',
+            '[Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — hallucination rates of models when summarizing documents',
+            '[OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) — PersonQA hallucination results',
+            '[Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) — how position in long inputs affects what models use',
+            '[Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) — fetching references straight from a bibliography database',
           ],
         },
       },
@@ -569,12 +484,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       heroImage: '/images/ai-powered-research-overview-hero-de.webp',
       title: 'KI-gestützte Forschung: Tools, Halluzinations-Quoten und Verifikations-Workflows',
-      intro: 'KI-Forschungstools verkürzen Literaturrecherchen von Wochen auf Stunden – führen aber ein kritisches Risiko ein: halluzinierte Zitate, die Peer Reviews passieren. GPTZero bestätigte 100+ fabrizierte Referenzen in NeurIPS-2025-Papieren, die eine Multi-Reviewer-Prüfung bestanden haben. Der zuverlässige Workflow leitet jede Forschungsphase an das richtige Tool (Elicit für Datenextraktion, Consensus für Synthese, scite.ai für Verifizierung) und prüft faktische Ansprüche zwischen mindestens zwei unabhängigen Modellen, bevor man ihnen vertraut.',
+      intro: 'KI-Forschungstools können die Zeit für Literatursuche und -sichtung verkürzen, bringen aber ein Risiko mit: Zitate, die echt aussehen und es nicht sind. GPTZero meldete 100 bestätigte halluzinierte Zitate in Papieren, die für NeurIPS 2025 angenommen wurden. Ein sichererer Workflow gibt jede Forschungsphase an ein passendes Tool (Elicit für Extraktion, Consensus für Synthese, scite.ai für den Zitationskontext) und prüft jede Referenz an der Quelle.',
       publishDate: '2026-03-23',
-      dateModified: '2026-08-29',
-      readTime: '9 Min. Lesezeit',
+      dateModified: '2026-12-13',
+      readTime: '10 Min. Lesezeit',
       seoTitle: 'KI-Forschung: Zitate verifizieren, Halluzinationen meiden',
-      metaDescription: 'Literaturrecherche in Stunden mit Elicit, Consensus und scite.ai reduzieren. Halluzinationen (9,2%) erkennen, Zitate überprüfen und Workflows meistern.',
+      metaDescription: 'Keine KI garantiert echte Zitate. Elicit, Consensus, scite.ai und Zitatprüfer im Vergleich, gemessene Halluzinationsraten und wie Sie Quellen prüfen.',
       educationalLevel: 'Beginner',
       schema: {
         '@context': 'https://schema.org',
@@ -582,9 +497,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         url: 'https://www.promptquorum.com/de/prompt-engineering/ai-powered-research',
         inLanguage: 'de',
         headline: 'KI-gestützte Forschung: Tools, Halluzinations-Quoten und Verifikations-Workflows',
-        description: 'KI-gestützte Forschungstools verkürzen Literaturrecherchen von Wochen auf Stunden – aber Halluzinations-Quoten von 9,2% machen Verifikations-Workflows obligatorisch. Behandelt Elicit, Consensus, Perplexity, scite.ai, Multi-Modell-Cross-Checking und Prompt-Frameworks für Forschung.',
+        description: 'KI-Forschungstools beschleunigen die Literaturarbeit, doch kein Modell garantiert echte Zitate. Mit Elicit, Consensus, Perplexity, scite.ai, Zitatprüfern, Multi-Modell-Abgleich und Forschungs-Prompts.',
         datePublished: '2026-03-23',
-        dateModified: '2026-08-29',
+        dateModified: '2026-12-13',
         author: {
           '@type': 'Person',
           name: 'Hans Kuepper',
@@ -607,137 +522,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '@type': 'SoftwareApplication', name: 'Perplexity AI' },
           { '@type': 'SoftwareApplication', name: 'scite.ai' },
           { '@type': 'SoftwareApplication', name: 'NotebookLM' },
-          { '@type': 'SoftwareApplication', name: 'GPT-5.6' },
-          { '@type': 'SoftwareApplication', name: 'Claude Opus 5' },
-          { '@type': 'SoftwareApplication', name: 'Gemini 3.1 Pro' },
+          { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra' },
+          { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5' },
+          { '@type': 'SoftwareApplication', name: 'Gemini 4 Carbon' },
           { '@type': 'Organization', name: 'PromptQuorum' },
         ],
         'proficiencyLevel': 'Beginner',
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        inLanguage: 'de',
-        name: 'Wie man KI für Forschung mit verifizierten Outputs nutzt',
-        step: [
-          {
-            '@type': 'HowToStep',
-            position: 1,
-            name: 'Perplexity zur Kartierung der Themenlandschaft verwenden',
-            text: 'Beginnen Sie mit Perplexity AI für explorative Forschung und Themenabbildung über akademische und Web-Quellen hinweg.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 2,
-            name: 'Elicit zur Suche nach Papieren und Datenextraktion verwenden',
-            text: 'Verwenden Sie Elicit für semantische Suche in 138M+ Papieren und extrahieren Sie strukturierte Datentabellen direkt aus PDFs.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 3,
-            name: 'Consensus zur Überprüfung der wissenschaftlichen Übereinstimmung verwenden',
-            text: 'Verwenden Sie Consensus, um Evidenz zu synthetisieren und die wissenschaftliche Übereinstimmung zu Ihrer Kernhypothese zu bewerten.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 4,
-            name: 'Ansprüche über mehrere Modelle hinweg überprüfen',
-            text: 'Führen Sie Ihre Forschungsfrage gleichzeitig durch GPT-5.6, Claude Opus 5 und Gemini 3.1 Pro aus, um Halluzinationen zu erkennen.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 5,
-            name: 'scite.ai verwenden, um zu überprüfen, dass Zitate nicht widerrufen wurden',
-            text: 'Verwenden Sie scite.ai, um zu bestätigen, dass Ihre Schlüsselzitate nicht widerrufen oder durch nachfolgende Forschung widersprochen wurden.',
-          },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'de',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'Was ist das beste KI-Tool für akademische Forschung im Jahr 2026?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Kein einzelnes Tool gewinnt über alle Forschungsphasen. Elicit führt bei strukturierten Literaturrecherchen und PDF-Datenextraktion aus seiner 138M+-Papier-Datenbank. Consensus führt bei schneller Evidenzsynthese mit seinem Consensus Meter (Ja/Nein/Möglich). Perplexity führt bei schneller, breit zitierter explorativer Forschung über akademische und Web-Quellen hinweg. Der hochwertigste Workflow nutzt alle drei sequenziell.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Wie genau sind KI-generierte Forschungs-Outputs?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Die Genauigkeit variiert je nach Aufgabe und Modell. Die besten Halluzinations-Quoten für Textzusammenfassungen liegen bei 1,3–4,1%. Bei allgemeinen Wissensfragen liegt der Durchschnitt über Modelle hinweg bei 9,2%. Rechts- und Medizin-Bereiche erreichen 18,7% und 15,6%. Im Januar 2026 bestätigte GPTZero 100+ halluzinierte Zitate in 53 NeurIPS-2025-Papieren, die Peer Review bestanden – was bedeutet, dass KI-Fehler nicht immer von Expert-Reviewern abgefangen werden.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Wie viele akademische Papiere kann eine KI auf einmal verarbeiten?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Das hängt vom Context-Window des Modells ab. GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic) und Gemini 3.1 Pro (Google DeepMind) verarbeiten aktuell alle ~800 Standard-Akademie-Seiten pro Sitzung (je 1M Token Context). Für größere Korpora ist eine RAG (Retrieval-Augmented Generation) Pipeline mit Vektor-Datenbank erforderlich.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Ist es sicher, KI-generierte Referenzen in akademischen Papieren zu zitieren?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Nein – nicht ohne Verifizierung. KI-Modelle generieren plausibel klingende Zitate, die möglicherweise falsche Autoren, falsche Volumina oder falsche DOIs haben. Jedes KI-generierte Zitat muss gegen die Quelldatenbank (Google Scholar, PubMed, arXiv) verifiziert werden, bevor es in akademische Arbeit aufgenommen wird. Halluzinierte Zitate wurden in Papieren auf Top-Machine-Learning-Konferenzen gefunden, einschließlich NeurIPS 2025.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Funktioniert KI-Forschungsassistenz außerhalb der USA anders?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Ja. Europäische Forscher müssen die EU AI Act Transparenzanforderungen für KI-gestützte Arbeit erfüllen. Chinesische Institutionen verwenden hauptsächlich Qwen3 (Alibaba) und DeepSeek, die eine schnellere Token-Verarbeitung für CJK-Sprachenliteratur bieten. Japanische Forscher unter METI-Datenschutz-Richtlinien verwenden häufig Ollama-basierte lokale Modelle – Llama 4 8B läuft lokal mit 8GB RAM, mit Daten, die die institutionelle Infrastruktur nicht verlassen.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Welche Temperature sollte ich für KI-Forschungsaufgaben verwenden?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Setzen Sie die Temperature auf 0,0–0,1 für Zitat-Generierung – deterministische Ausgabe minimiert Token-Variation, die einen Autornamen oder DOI beschädigen könnte. Verwenden Sie 0,1–0,3 für Zusammenfassungen, wo natürliche Formulierung zählt. Reservieren Sie 0,7–0,9 nur für Hypothesen-Brainstorming, wo diverse Ausgabe das Ziel ist.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Was ist Elicit und wie funktioniert es?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Elicit ist ein KI-Forschungsassistent, der semantische Suche über 138M+ akademische Papiere und 545.000 klinische Versuche nutzt. Im Gegensatz zu Keyword-Suche werden Papers nach konzeptioneller Ähnlichkeit gematcht. Sein Kernfeature ist strukturierte Datenextraktion – das direkte Extrahieren von Methodologie, Stichprobengröße und Ergebnissen aus PDF-Volltext in eine Vergleichstabelle ohne Keyword-Übereinstimmung zu erfordern.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Können KI-Forschungstools auf Papiere hinter Paywalls zugreifen?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Die meisten KI-Forschungstools (Elicit, Consensus, Semantic Scholar) verwenden Open-Access-Paper-Datenbanken. Sie können nicht auf Papiere hinter institutionellen Paywalls zugreifen, es sei denn, Sie laden die PDFs direkt hoch. NotebookLM (Google) und Elicit unterstützen beide PDF-Uploads für quellengestützte Q&A bei Papieren, zu denen Sie Zugang haben.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Wie erkenne ich ein halluziniertes Zitat?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Führen Sie das Zitat durch Google Scholar oder PubMed aus. Überprüfen Sie, dass Autornamen, Journal, Volume, Jahr und DOI genau übereinstimmen. Verwenden Sie scite.ai, um zu bestätigen, dass das Papier Zitat-Aktivität hat – Null-Zitationen bei einem angeblich einflussreichen Papier ist ein Warnsignal. Überprüfen Sie mit einem zweiten KI-Modell: Wenn es unterschiedliche Autor- oder Journal-Details zurückgibt, erfordern beide Versionen eine manuelle Verifizierung.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Ist Perplexity AI zuverlässig für akademische Forschung?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Perplexity AI ist zuverlässig für explorative Forschung – ein Thema kartieren, Schlüsselforscher identifizieren und relevante Quellen finden zum Weiter-Untersuchen. Sie ist nicht zuverlässig als finale Zitat-Quelle, da sie das Web einschließlich nicht-peer-reviewter Quellen durchsucht. Verwenden Sie Perplexity für Discovery, dann verifizieren Sie jeden spezifischen Anspruch mit Elicit, Semantic Scholar oder direkter Datenbank-Suche, bevor Sie zitieren.',
-            },
-          },
-        ],
       },
       itemListSchema: {
         '@context': 'https://schema.org',
@@ -747,11 +537,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'description': 'Vergleich von KI-Forschungstools für Discovery, Extraktion, Synthese und Zitat-Verifizierung',
         'numberOfItems': 6,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': '138M+ Papiere. Strukturierte Datenextraktion aus PDFs. Kostenlos: 5.000 Credits/Monat.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '~200M Papiere. Evidenzsynthese mit Consensus Meter (Ja/Nein/Möglich). Kostenlos eingeschränkt.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': '200M+ Papiere. Paper-Discovery, Zitat-Grafiken, TLDR-Zusammenfassungen. Vollständig kostenlos.' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': '138M+ Papiere. Strukturierte Datenextraktion aus PDFs. Freie Suche im Basic-Plan.' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '400M+ Papiere (Anbieterangabe). Evidenzsynthese mit Consensus Meter. Begrenzt kostenlos.' },
+          { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': '214M+ Papiere. Paper-Suche, Zitationsgraphen, TLDR-Zusammenfassungen. Vollständig kostenlos.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Perplexity AI', 'description': 'Web + akademisch. Zitierte Echtzeit-Antworten, breite Exploration. Kostenlos eingeschränkt.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': '1,2B+ Zitat-Aussagen. Unterstützung/Widerspruch/Erwähnung-Analyse. Kostenlos eingeschränkt.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': '1,6B+ indexierte Zitate. Analyse stützend/widersprechend/erwähnend. 7 Tage Test, dann kostenpflichtig.' },
           { '@type': 'ListItem', 'position': 6, 'name': 'NotebookLM', 'description': 'Hochgeladene Dokumente. Quellengestützte Q&A bei Ihren eigenen Dateien. Kostenlos/Plus-Tier.' },
         ],
       },
@@ -760,13 +550,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Wichtigste Erkenntnisse',
           isTldr: true,
           items: [
-            'KI-Forschungstools verkürzen Literaturrecherchen von Wochen auf Stunden – erfordern aber strukturierte, stagespezifische Workflows zur Produktion genauer Outputs',
-            'Durchschnittliche KI-Halluzinations-Quote liegt bei 9,2% für allgemeines Wissen; 18,7% für Recht; 48% für OpenAI o4-mini auf PersonQA – kein Modell ist immun',
+            'KI-Forschungstools können die Literaturarbeit beschleunigen – brauchen aber strukturierte Workflows je Phase und Quellenprüfung',
+            'Halluzinationsraten hängen von Aufgabe und Benchmark ab: OpenAI nennt für o3 33 % und für o4-mini 48 % auf PersonQA',
             'Nutzen Sie Elicit für strukturierte Datenextraktion, Consensus für Evidenzsynthese, Perplexity für Exploration, scite.ai für Zitat-Verifizierung',
-            'Multi-Modell-Cross-Checking (GPT-5.6 + Claude Opus 5 + Gemini 3.1 Pro) erkennt Halluzinationen, die Single-Modell-Workflows verpassen',
-            'Setzen Sie Temperature (T) auf 0,0–0,2 für Zitat-Generierung; nutzen Sie 0,7–0,9 nur für Hypothesen-Brainstorming',
-            'GPT-5.6, Claude Opus 5 und Gemini 3.1 Pro teilen sich jetzt alle ein 1M-Token Context Window und verarbeiten 800+ akademische Seiten in einer Sitzung',
-            '100+ halluzinierte Zitate bestanden Peer Review bei NeurIPS 2025 – KI-Forschungsverifizierung ist nicht optional',
+            'Der Multi-Modell-Abgleich (GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon) zeigt Widersprüche, die ein einzelnes Modell verbirgt',
+            'Wo ein Modell Temperature (T) annimmt, nutzen Sie 0,0–0,2 für Zitatarbeit; mehrere aktuelle Reasoning-Modelle akzeptieren sie nicht',
+            'GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon nennen in der API-Dokumentation Context Windows von rund 1M Tokens',
+            'GPTZero fand 100 halluzinierte Zitate in angenommenen NeurIPS-2025-Papieren – Prüfung ist Pflicht',
           ],
         },
         quickFacts: {
@@ -777,10 +567,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Elicit deckt 138M+ Papiere und 545.000 klinische Versuche mit semantischer (nicht Keyword) Suche ab',
-            'Durchschnittliche KI-Halluzinations-Quote: 9,2% für allgemeines Wissen, 18,7% für Recht, 48% für o4-mini auf PersonQA',
-            '100+ halluzinierte Zitate bestanden Peer Review bei NeurIPS 2025 (Top-ML-Konferenz, 24,52% Akzeptanzrate)',
-            'Gemini 3.1 Pros 1M-Token Context Window verarbeitet ~800 akademische Seiten pro Sitzung; GPT-5.6 ~100, Claude ~160',
-            'Temperature 0,0–0,1 für Zitat-Generierung; 0,7–0,9 nur für Hypothesen-Brainstorming',
+            'PersonQA-Halluzinationsraten laut OpenAI System Card: o3 33 %, o4-mini 48 %',
+            '100 halluzinierte Zitate in Papieren, die für NeurIPS 2025 angenommen wurden (GPTZero, Annahmequote Main Track 24,52 %)',
+            'GPT-6.3 Astra (1,05M Tokens), Claude Opus 5.5 und Gemini 4 Carbon (je 1M) fassen mehrere Hundert Seiten auf einmal',
+            'Wo Temperature unterstützt wird: 0,0–0,1 für Zitatarbeit, 0,7–0,9 nur zum Brainstorming',
             'Multi-Modell-Cross-Checking erkannte Halluzinationen in 8 von 30 Test-Zitationen in PromptQuorum Testing',
           ],
         },
@@ -802,45 +592,45 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Das richtige Tool für jede Forschungsphase',
           content: [
             '**Kein einzelnes KI-Forschungs-Tool verarbeitet alle Forschungsphasen gut – die hochwertigsten Workflows leiten jede Aufgabe an das Tool, das dafür am besten ausgelegt ist.**',
-            'Elicit ([elicit.com](https://elicit.com)) nutzt semantische Suche über 138M+ akademische Papiere und 545.000 klinische Versuche, um strukturierte Daten direkt aus PDFs zu extrahieren – Methodologien, Stichprobengrößen, Ergebnisse – ohne Keyword-Übereinstimmung zu erfordern. Consensus ([consensus.app](https://consensus.app)) durchsucht ~200 Millionen Papiere und gibt einen "Consensus Meter" zurück, der die wissenschaftliche Übereinstimmung (Ja / Nein / Möglich) zu einer bestimmten Frage zusammenfasst. Perplexity AI liefert die schnellsten allgemeinen zitierten Antworten über Web und akademische Literatur hinweg, was es für explorative Phasen optimal macht.',
+            'Elicit ([elicit.com](https://elicit.com)) durchsucht 138M+ akademische Papiere und 545.000 klinische Studien und überträgt Methoden, Stichprobengrößen und Ergebnisse in Tabellen. Consensus ([consensus.app](https://consensus.app)) gibt für seinen Index 400M+ Papiere an und zeigt ein "Consensus Meter", das die Übereinstimmung zu einer Ja/Nein-Frage zusammenfasst. Perplexity AI liefert zitierte Antworten aus Web- und Fachquellen und passt damit zur explorativen Phase.',
           ],
           columns: ['Tool', 'Datenbank', 'Primäre Funktion', 'Kostenlos'],
           rows: [
             {
-              Tool: '[Elicit](https://elicit.com)',
-              Datenbank: '138M+ Papiere + 545K Versuche',
+              'Tool': '[Elicit](https://elicit.com)',
+              'Datenbank': '138M+ Papiere + 545K Studien',
               'Primäre Funktion': 'Strukturierte Datenextraktion aus PDFs',
-              Kostenlos: 'Ja (5.000 Credits/Monat)',
+              'Kostenlos': 'Basic: Suche frei, Berichte begrenzt',
             },
             {
-              Tool: '[Consensus](https://consensus.app)',
-              Datenbank: '~200M Papiere',
+              'Tool': '[Consensus](https://consensus.app)',
+              'Datenbank': '400M+ Papiere (Anbieterangabe)',
               'Primäre Funktion': 'Evidenzsynthese mit Consensus Meter',
-              Kostenlos: 'Ja (begrenzt)',
+              'Kostenlos': 'Ja (begrenzt)',
             },
             {
-              Tool: '[Semantic Scholar](https://www.semanticscholar.org)',
-              Datenbank: '200M+ Papiere',
-              'Primäre Funktion': 'Paper-Discovery, Zitat-Grafiken, TLDR-Zusammenfassungen',
-              Kostenlos: 'Vollständig kostenlos',
+              'Tool': '[Semantic Scholar](https://www.semanticscholar.org)',
+              'Datenbank': '214M+ Papiere',
+              'Primäre Funktion': 'Paper-Suche, Zitationsgraphen, TLDR-Zusammenfassungen',
+              'Kostenlos': 'Vollständig kostenlos',
             },
             {
-              Tool: '[Perplexity AI](https://www.perplexity.ai)',
-              Datenbank: 'Web + akademisch',
+              'Tool': '[Perplexity AI](https://www.perplexity.ai)',
+              'Datenbank': 'Web + akademisch',
               'Primäre Funktion': 'Zitierte Echtzeit-Antworten, breite Exploration',
-              Kostenlos: 'Ja (begrenzt)',
+              'Kostenlos': 'Ja (begrenzt)',
             },
             {
-              Tool: '[scite.ai](https://scite.ai)',
-              Datenbank: '1,2B+ Zitat-Aussagen',
-              'Primäre Funktion': 'Unterstützung / Widerspruch / Erwähnung-Analyse',
-              Kostenlos: 'Ja (begrenzt)',
+              'Tool': '[scite.ai](https://scite.ai)',
+              'Datenbank': '1,6B+ indexierte Zitate',
+              'Primäre Funktion': 'Analyse: stützend / widersprechend / erwähnend',
+              'Kostenlos': 'Nein: 7 Tage Test, ab 12 $/Monat (jährlich)',
             },
             {
-              Tool: '[NotebookLM (Google)](https://notebook.google)',
-              Datenbank: 'Hochgeladene Dokumente',
-              'Primäre Funktion': 'Quellengestützte Q&A bei Ihren eigenen Dateien',
-              Kostenlos: 'Kostenlos / Plus-Tier',
+              'Tool': '[NotebookLM (Google)](https://notebook.google)',
+              'Datenbank': 'Hochgeladene Dokumente',
+              'Primäre Funktion': 'Quellengestützte Q&A zu eigenen Dateien',
+              'Kostenlos': 'Kostenlos / Plus-Tier',
             },
           ],
           items: [
@@ -853,38 +643,69 @@ export const article: Partial<Record<Language, PEArticle>> = {
         hallucinationRisk: {
           title: 'Das Halluzinations-Problem in Forschungs-KI',
           content: [
-            '**KI-Systeme halluzinieren Zitate und fabrizieren Statistiken – und diese Fehler überstehen Peer Review.** GPTZero analysierte 4.841 bei NeurIPS 2025 akzeptierte Papiere (die Top-Machine-Learning-Konferenz, Akzeptanzrate 24,52%) und fand 100+ bestätigte halluzinierte Zitate über 53 Papiere hinweg, alle bestanden Multi-Reviewer Peer Review.',
+            '**KI-Systeme können Zitate und Statistiken erfinden, und manche dieser Fehler passieren den Peer Review.** GPTZero prüfte 4.841 der für NeurIPS 2025 angenommenen Papiere und meldete 100 bestätigte halluzinierte Zitate in mehr als 50 davon.',
             'Halluzinations-Quoten variieren stark je nach Domäne und Aufgabenkomplexität:',
           ],
           columns: ['Domäne', 'Halluzinations-Quote'],
           rows: [
-            { Domäne: 'Allgemeine Wissensfragen', 'Halluzinations-Quote': '9,2% (Durchschnitt über Modelle)' },
-            { Domäne: 'Rechtliche Informationen', 'Halluzinations-Quote': '18,7% (Top-Modelle)' },
-            { Domäne: 'Medizin- / Gesundheits-Anfragen', 'Halluzinations-Quote': '15,6% (Gesamtdurchschnitt)' },
-            { Domäne: 'Text-Zusammenfassung (beste Modelle)', 'Halluzinations-Quote': '1,3–4,1%' },
-            { Domäne: 'OpenAI o4-mini auf PersonQA Benchmark', 'Halluzinations-Quote': '48%' },
+            {
+              'Domäne': 'Zusammenfassen: niedrigste Rate im Vectara-Leaderboard',
+              'Halluzinations-Quote': '1,8 %',
+            },
+            {
+              'Domäne': 'Zusammenfassen: Claude Opus 5.5 (Vectara)',
+              'Halluzinations-Quote': '9,9 %',
+            },
+            {
+              'Domäne': 'Zusammenfassen: Gemini 3.1 Pro (Vectara)',
+              'Halluzinations-Quote': '10,4 %',
+            },
+            {
+              'Domäne': 'Personenfakten: OpenAI o3 (PersonQA)',
+              'Halluzinations-Quote': '33 %',
+            },
+            {
+              'Domäne': 'Personenfakten: OpenAI o4-mini (PersonQA)',
+              'Halluzinations-Quote': '48 %',
+            },
           ],
-          blockquote: '**Einfach ausgedrückt:** Ein KI-Forschungsassistent mit einer 9,2%-Halluzinations-Quote wird ungefähr 1 Zitat in jedem 11., das es generiert, fabrizieren. In einem 40-Zitat-Papier sind das 3–4 erfundene Referenzen – genug, um eine Veröffentlichung zurückzuziehen. Das Kern-Fehler-Muster ist Vertrauen. LLMs drücken Unsicherheit nicht proportional zu ihrer Genauigkeit aus. Ein halluziniertes Zitat sieht identisch zu einem echten aus – gleiche Formatierung, plausible Journal-Namen, kohärente Autor-Kombinationen.',
+          blockquote: '**Einfach ausgedrückt:** Eine Halluzinationsrate gilt für eine Aufgabe und einen Testsatz. Vectara misst, ob eine Zusammenfassung Fakten hinzufügt, die nicht im Dokument stehen; PersonQA stellt Fragen zu Personen. Keine der Zahlen sagt, wie viele Ihrer Zitate falsch sind – prüfen Sie jedes einzelne.',
         },
         multiModelCheck: {
           title: 'Wie man KI-Forschungs-Outputs verifiziert: Multi-Modell-Cross-Checking',
           content: [
-            '**Multi-Modell-Cross-Checking – das Ausführen der gleichen Forschungsfrage durch GPT-5.6, Claude Opus 5 und Gemini 3.1 Pro gleichzeitig – erkennt Halluzinationen, die Single-Modell-Workflows verpassen, weil unabhängige Modelle den gleichen spezifischen falschen Anspruch selten fabrizieren.**',
-            'Die Verifikations-Logik ist statistisch: Wenn drei unabhängig trainierte Modelle sich auf ein Zitat einigen, ist die Wahrscheinlichkeit, dass alle drei den gleichen Autor, Journal, Volume und Jahr halluzinierten, vernachlässigbar. Wenn sie sich uneinig sind, ist diese Divergenz ein explizites Signal zur manuellen Verifizierung.',
-            'PromptQuorum ist ein Multi-Modell-KI-Dispatch-Tool, das einen Prompt gleichzeitig an mehrere KI-Anbieter sendet und alle Responses nebeneinander zurückgibt. Für Forschungs-Workflows bedeutet das, eine Zitations- oder Fakten-Aussage durch GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic) und Gemini 3.1 Pro (Google DeepMind) in einer Dispatch auszuführen – und zu überprüfen, wo die drei Modelle konvergieren oder divergieren.',
+            '**Der Multi-Modell-Abgleich – dieselbe Forschungsfrage an GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon – zeigt Widersprüche, die eine einzelne Antwort verbirgt.**',
+            'Die Logik ist einfach: Widersprechen sich die Modelle bei Autor, Jahr oder Journal, liegt mindestens eines falsch, und Sie wissen, wo Sie suchen müssen. Übereinstimmung ist nur ein schwaches positives Signal. Modelle mit überlappenden Trainingsdaten können denselben Fehler wiederholen, daher braucht auch ein übereinstimmendes Zitat die Datenbankprüfung.',
+            'PromptQuorum ist ein Multi-Modell-KI-Dispatch-Tool, das einen Prompt gleichzeitig an mehrere KI-Anbieter sendet und alle Antworten nebeneinander zurückgibt. In der Forschung können Sie eine Zitat- oder Faktenfrage in einem Schritt an Modelle von OpenAI, Anthropic und Google senden und sehen, wo sie übereinstimmen oder abweichen.',
             '**Getestet in PromptQuorum – 30 Forschungs-Zitations-Prompts über drei Modelle:** Alle drei Modelle (GPT-5.6, Claude Opus 5, Gemini 3.1 Pro) stimmten dem gleichen Zitationsformat und DOI in 22 von 30 Fällen zu. In 8 Fällen produzierte mindestens ein Modell einen anderen Autornamen oder Journal-Volume – alle 8 Fälle wurden auf manuelle Verifizierung gegen Google Scholar als Halluzinationen bestätigt.',
           ],
           items: [
-            '**Generieren** – Fragen Sie ein Modell (z.B. Claude Opus 5), eine Literaturzusammenfassung mit Zitaten zu produzieren',
-            '**Cross-Check** – Dispatchen Sie die gleiche Frage an GPT-5.6 und Gemini 3.1 Pro über PromptQuorum',
+            '**Generieren** – Lassen Sie ein Modell (z. B. Claude Opus 5.5) eine Literaturübersicht mit Zitaten erstellen',
+            '**Abgleichen** – Senden Sie dieselbe Frage über PromptQuorum an GPT-6.3 Astra und Gemini 4 Carbon',
             '**Flag Divergence** – Jedes Zitat, bei dem Modelle bei Autor, Jahr oder Journal uneinig sind, erfordert manuelle Verifizierung',
-            '**Verifizieren Sie konvergierende Ansprüche** – Nutzen Sie scite.ai, um zu bestätigen, dass übereinstimmende Zitate nicht widerrufen oder widersprochen wurden',
+            '**Auch übereinstimmende Zitate prüfen** – Prüfen Sie, ob jedes existiert, und sehen Sie dann mit scite.ai, wie spätere Arbeiten es zitieren',
           ],
         },
         whyCrossCheckingWorks: {
           title: '🔍 Warum Cross-Checking funktioniert',
           content: [
-            'Drei unabhängig trainierte Modelle fabrizieren selten denselben spezifischen falschen Anspruch – gleicher Autor, gleiches Journal, gleiches Volume, gleiches Jahr. Wenn alle drei zustimmen, ist das Zitat fast sicher echt. Wenn sie nicht zustimmen, ist diese Divergenz Ihr Halluzinations-Alarm.',
+            'Getrennt trainierte Modelle erfinden oft unterschiedliche Details; eine Abweichung bei Autor, Journal, Band oder Jahr ist daher ein nützlicher Alarm. Eine Übereinstimmung ist kein Beweis: Öffnen Sie das Papier und prüfen Sie, ob es existiert und das Behauptete aussagt.',
+          ],
+        },
+        citationCheckers: {
+          id: 'citation-checkers',
+          title: 'Garantiert eine KI echte Zitate? Tools zur Referenzprüfung',
+          content: [
+            '**Nein. Keines der Modelle oder Tools auf dieser Seite garantiert, dass jedes Zitat echt ist und richtig verwendet wird.** Der Abruf aus einer Datenbank senkt das Risiko, doch auch ein echtes Papier kann an einer Aussage hängen, die es nicht stützt. Eine [Studie von 2026 zum datenbankgestützten Zitatexport](https://arxiv.org/abs/2602.01686) geht davon aus, dass Sprachmodelle in erheblichem Umfang Zitate erfinden.',
+            'Nutzen Sie einen Prüfer nach dem Schreiben, nicht anstelle des Lesens. PromptQuorum hat die folgenden Prüftools nicht getestet; die Angaben folgen den Seiten der Anbieter.',
+          ],
+          columns: ['Prüftool', 'Was geprüft wird', 'Grenze'],
+          rows: [
+            { 'Prüftool': '[GPTZero](https://gptzero.me/hallucination-detector)', 'Was geprüft wird': 'Markiert wahrscheinlich erfundene Zitate und schlägt Quellen vor', 'Grenze': 'Treffer manuell prüfen; am stärksten auf Englisch' },
+            { 'Prüftool': '[Citely](https://citely.ai/)', 'Was geprüft wird': 'Literaturlisten gegen CrossRef, PubMed, arXiv und weitere Datenbanken', 'Grenze': 'Kostenpflichtig; Test 9 $ mit 15 Credits' },
+            { 'Prüftool': '[Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)', 'Was geprüft wird': 'DOI-Metadaten und Rücknahmehinweise', 'Grenze': 'Kostenlos; prüft nicht, ob die Arbeit Ihre Aussage stützt' },
+            { 'Prüftool': '[scite.ai](https://scite.ai)', 'Was geprüft wird': 'Ob spätere Arbeiten eine Studie stützen oder ihr widersprechen', 'Grenze': 'Nach 7 Tagen Test kostenpflichtig' },
+            { 'Prüftool': 'Google Scholar, PubMed, Verlagsseite', 'Was geprüft wird': 'Ob das Papier existiert und das Behauptete sagt', 'Grenze': 'Manuell und langsamer' },
           ],
         },
         promptStructure: {
@@ -909,7 +730,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         promptBadExample: {
           content: [
-            '**Schlechter Prompt:** Offene Fragen ohne Rolle oder Zitat-Anforderungen produzieren halluzinierte Statistiken:',
+            '**Schlechter Prompt:** Offene Fragen ohne Rolle oder Zitat-Anforderungen können halluzinierte Statistiken erzeugen:',
           ],
           blockquote: 'Was ist die Forschung zu KI-Halluzinationen?',
         },
@@ -923,14 +744,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         parameters: {
           title: 'Temperature-Einstellungen für Forschung',
           content: [
-            '**Setzen Sie Temperature (T) auf 0,0–0,2 für alle Forschungsaufgaben, die faktische Genauigkeit erfordern.** Temperature (T) ist der Hyperparameter, der auf die Softmax-Output-Verteilung angewendet wird: bei T = 0,0 wählt das Modell den höchstwahrscheinlichen Token bei jedem Schritt, produziert deterministische Ausgabe. Bei T = 1,0 wird die Ausgabe vielfältiger – wünschenswert für kreative Aufgaben, gefährlich für Zitat-Generierung, wo ein einzelner falscher Token einen Autornamen oder DOI ändert.',
+            '**Wo ein Modell Temperature (T) einstellbar macht, nutzen Sie 0,0–0,2 für Forschungsaufgaben mit hohem Genauigkeitsanspruch.** Ein niedriger Wert verringert die Streuung, verhindert aber keine erfundenen Zitate. Einige aktuelle Modelle, darunter [Claude Opus 4.7 und neuer](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide), melden bei einer abweichenden Temperature einen Fehler.',
           ],
           columns: ['Aufgabe', 'Empfohlene T', 'Grund'],
           rows: [
             {
               Aufgabe: 'Zitat-Generierung',
               'Empfohlene T': '0,0–0,1',
-              Grund: 'Deterministische Ausgabe; minimale Token-Variation',
+              Grund: 'Weniger Streuung; trotzdem prüfen',
             },
             {
               Aufgabe: 'Zusammenfassung',
@@ -952,7 +773,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         oneWrongToken: {
           title: '🔍 Ein falsch Token',
           content: [
-            'Bei Temperature 0,7 kann eine einzelne Token-Variation "Smith 2024" zu "Smith 2023" oder "Nature" zu "Nature Methods" ändern. Für Zitat-Generierung führt sogar T = 0,2 unnötiges Risiko ein. Verwenden Sie T = 0,0, es sei denn, Sie haben einen spezifischen Grund, es nicht zu tun.',
+            'Bei höherer Temperature kann ein einziges anderes Token aus "Smith 2024" ein "Smith 2023" oder aus "Nature" ein "Nature Methods" machen. Ein niedriger Wert verringert diese Streuung, doch ein falsches Jahr kann auch bei T = 0,0 erscheinen. Erst die Prüfung deckt es auf.',
           ],
         },
         contextWindow: {
@@ -963,39 +784,39 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Modell', 'Context Window', 'Ungefähre Seiten-Kapazität'],
           rows: [
             {
-              Modell: 'GPT-5.6 (OpenAI)',
-              'Context Window': '1M Tokens',
-              'Ungefähre Seiten-Kapazität': '~800 Standard-Akademie-Seiten pro Sitzung',
+              'Modell': 'GPT-6.3 Astra (OpenAI)',
+              'Context Window': '1,05M Tokens',
+              'Ungefähre Seiten-Kapazität': '~800 Seiten (grobe Schätzung)',
             },
             {
-              Modell: 'Claude Opus 5 (Anthropic)',
+              'Modell': 'Claude Opus 5.5 (Anthropic)',
               'Context Window': '1M Tokens',
-              'Ungefähre Seiten-Kapazität': '~800 Standard-Akademie-Seiten pro Sitzung',
+              'Ungefähre Seiten-Kapazität': '~800 Seiten (grobe Schätzung)',
             },
             {
-              Modell: 'Gemini 3.1 Pro (Google DeepMind)',
+              'Modell': 'Gemini 4 Carbon (Google DeepMind)',
               'Context Window': '1M Tokens',
-              'Ungefähre Seiten-Kapazität': '~800 Standard-Akademie-Seiten pro Sitzung',
+              'Ungefähre Seiten-Kapazität': '~800 Seiten (grobe Schätzung)',
             },
           ],
           items: [
-            'GPT-5.6, Claude Opus 5 und Gemini 3.1 Pro teilen sich aktuell alle ein 1-Million-Token Context Window. Für Forschungsaufgaben mit weniger als 20 Papieren verarbeiten alle drei Modelle den vollständigen Context problemlos. Für Systematic Reviews, die 50–200 Papiere abdecken, können jetzt alle drei die vollständige Kopie in einer Sitzung verarbeiten — der "Lost in the Middle"-Effekt beeinträchtigt jedoch weiterhin die Abrufgenauigkeit für Material in der Mitte des Contexts, unabhängig von der Fenstergröße.',
-            'Für wirklich große Korpora (500+ Papiere) ist eine RAG-Pipeline – wo Papiere geckt, in einer Vektor-Datenbank eingebettet und durch semantische Ähnlichkeit abgerufen werden – die korrekte Architektur, nicht direkter Context-Injection.',
+            'Alle drei Modelle nennen rund 1 Million Tokens. Grob geschätzt sind das etwa 800 akademische Seiten oder rund 50 Papiere zu je 15 Seiten, ohne Prompt und Antwort. Größere Reviews brauchen Teilschritte oder Retrieval, und der "Lost in the Middle"-Effekt kann Material in der Mitte des Kontexts weiter schwächen. In Chat-Apps können die Grenzen niedriger sein als in der API.',
+            'Für Korpora mit Hunderten Papieren nutzen Sie eine RAG-Pipeline – die Papiere werden zerlegt, in einer Vektordatenbank eingebettet und nach semantischer Ähnlichkeit abgerufen – statt alles in den Prompt zu kopieren.',
             'Für eine tiefere Erklärung von Context Windows und warum Modelle Informationen in der Mitte des Kontexts verlieren, siehe [Context Windows erklärt](/de/prompt-engineering/context-windows-explained-why-ai-forgets).',
           ],
         },
         lostInMiddle: {
           title: '🔍 In der Mitte verloren',
           content: [
-            'Auch innerhalb des angegebenen Context Windows eines Modells sinkt die Abruf-Genauigkeit für Informationen, die in der Mitte lange Eingaben platziert werden. Stellen Sie Ihre wichtigsten Papiere nach vorne und stellen Sie Referenzmaterial ans Ende. Dies ist eine bekannte Einschränkung, die in Anthropic- und Google-Forschung dokumentiert ist.',
+            'Auch innerhalb des genannten Context Windows nutzen Modelle Informationen in der Mitte langer Eingaben weniger zuverlässig, wie die [Studie "Lost in the Middle" (Liu et al., 2023)](https://arxiv.org/abs/2307.03172) zeigte. Setzen Sie Wichtiges an den Anfang oder das Ende und Ihre Frage hinter die Dokumente.',
           ],
         },
         globalContext: {
           title: 'Globaler und regionaler Forschungs-KI-Kontext',
           content: [
-            'Europäische Forschungsinstitutionen erfordern zunehmend, dass KI-gestützte Forschung mit dem EU AI Act konform ist, der Transparenz, Rückverfolgbarkeit und menschliche Aufsicht für hochriskante KI-Anwendungen einschließlich akademischer Veröffentlichung verpflichtet. Mistral AI (Frankreich) wird häufig in EU-akademischen Umgebungen verwendet, weil ihre Modelle On-Premise deploybar sind und GDPR-Daten-Residenzanforderungen für sensible Forschungsdaten erfüllen.',
-            'Chinesische Forschungsinstitutionen verwenden **Qwen3** (Alibaba) und **DeepSeek** als primäre Forschungs-KI-Tools – beide sind Open-Source, lokal deploybar und verarbeiten CJK-Sprachenliteratur schneller als Western-trainierte Modelle. Chinas Interim Measures for Generative AI (2023) erfordern, dass KI-generierte Forschungs-Inhalte als solche gekennzeichnet werden – eine Richtlinie, die jetzt akademische Veröffentlichungs-Standards global beeinflusst.',
-            'Japanische Universitäten, die unter METI-Datenschutz-Richtlinien operieren, deployen häufig **Ollama** mit Llama 4 8B lokal – das Modell erfordert 8GB RAM für lokale Inferenz, produziert Null externe API-Aufrufe und erfüllt strikte Daten-Residenzstandards für sensible Forschung.',
+            'In der EU knüpft der AI Act Pflichten an Risikokategorien; wissenschaftliches Publizieren ist darin nicht als Hochrisiko-Anwendung aufgeführt. Prüfen Sie die KI-Offenlegungsregeln Ihrer Zeitschrift und Institution. Enthalten Forschungsdaten Personenbezug, gilt die DSGVO; ein Modell auf eigenen Servern, etwa ein Open-Weight-Modell von Mistral, hält Prompts von externen Anbietern fern, macht die Verarbeitung aber nicht allein rechtskonform. Dies ist keine Rechtsberatung.',
+            'Forschende in China nutzen häufig Modelle von **Qwen** (Alibaba) und **DeepSeek**, die auch als offene Gewichte für den lokalen Betrieb verfügbar sind. Chinas Kennzeichnungsregeln für KI-generierte Inhalte richten sich vor allem an Diensteanbieter und Plattformen; prüfen Sie, was Institution und Verlag offengelegt haben wollen.',
+            'Wer Daten nicht an einen Cloud-Dienst senden darf, kann ein kleines Open-Weight-Modell lokal mit **Ollama** betreiben, etwa Llama 3.1 8B auf einem Rechner mit mindestens 8 GB RAM. Prompts gehen dann an das Modell auf dem eigenen Rechner; prüfen Sie zusätzlich die Datenregeln Ihrer Institution.',
           ],
         },
         commonMistakes: {
@@ -1004,17 +825,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Vermeiden Sie diese häufigen Fehler, wenn Sie KI-Tools für Forschung verwenden:**',
           ],
           items: [
-            '**Auswahl basierend auf Benchmark-Leaderboards (nicht tatsächliche Aufgabe)** – **Korrektur:** Wählen Sie Modelle nach Aufgaben-Passung, nicht Leaderboard-Rang. Benchmark-Sieger (GPT-5.6) sind übertrieben für Zusammenfassung; Gemini 3.1 Pros Kosten-Vorteil dominiert, wenn Sie nur Context-Verarbeitung benötigen.',
-            '**Annahme, Context Window = Qualität (alle drei Frontier-Modelle jetzt bei 1M; LLaMA 4 Scout bietet lokal 10M)** – **Korrektur:** Context Window ist eine Dimension, kein Qualitätsmaßstab. 1M Tokens ist wichtig nur für 50+ Papiere. Für kleine Literatur-Reviews sollten Preis und Aufgaben-Fit die Modellwahl bestimmen, nicht die Fenstergröße — GPT-5.6, Claude Opus 5 und Gemini 3.1 Pro sind jetzt beim Context gleichauf.',
-            '**Frontier-Modell für jede Aufgabe verwenden (60× Kosten-Unterschied Gemini Flash vs GPT)** – **Korrektur:** Leiten Sie Aufgaben nach Kosten-Effizienz: Gemini Flash für Klassifizierung, Claude Opus 5 für Schreiben, GPT-5.6 für Code. Multi-Modell-Dispatch über PromptQuorum ermöglicht Pro-Aufgaben-Modell-Auswahl.',
-            '**Geografie und Daten-Residenz ignorieren (EU GDPR, China)** – **Korrektur:** EU-Forschung muss GDPR-konforme Tools verwenden (Mistral On-Premise, Ollama lokal). China-basierte Institutionen verwenden Qwen3 oder DeepSeek. Japan unter METI-Richtlinien nutzt Ollama mit Llama 4 Scout lokal.',
-            '**Vendor Lock-in ohne Abstraktions-Layer:** In einen Provider SDK sperren** – **Korrektur:** Nutzen Sie Multi-Modell-Dispatch-Tools (PromptQuorum), um Vendor Lock-in zu vermeiden. Ein einzelner API-Aufruf leitet zum besten Modell pro Aufgabe; Anbieter-Wechsel erfordert keine Code-Änderungen.',
+            '**Auswahl nach Benchmark-Ranglisten statt nach Aufgabe** – **Korrektur:** Wählen Sie Modelle nach Passung zur Aufgabe. Testen Sie ein kleineres, günstigeres Modell an eigenen Zusammenfassungen, bevor Sie für ein Flaggschiff zahlen.',
+            '**Großes Context Window mit Qualität verwechseln** – **Korrektur:** Die Kontextgröße ist eine Eigenschaft, kein Qualitätsmaß. Sie zählt bei großen Korpora; bei kleinen Reviews sind Genauigkeit und Preis wichtiger.',
+            '**Für jede Aufgabe das Flaggschiff nutzen** – **Korrektur:** Geben Sie einfache Klassifizierung an ein kleines Modell und reservieren Sie große Modelle für anspruchsvolles Lesen und Schreiben. Der Multi-Modell-Dispatch über PromptQuorum erleichtert den Vergleich.',
+            '**Datenresidenz ignorieren (DSGVO, China)** – **Korrektur:** Klären Sie vor dem Senden unveröffentlichter oder personenbezogener Daten, wo Prompts und Papiere verarbeitet werden. Lokale Modelle über Ollama sind eine Möglichkeit.',
+            '**Abhängigkeit von einem Anbieter** – **Korrektur:** Halten Sie Forschungs-Prompts anbieterneutral, damit Sie denselben Prompt an mehrere Modelle senden und bei Änderungen wechseln können.',
           ],
         },
         relatedReading: {
           title: 'Weiterführende Literatur',
           items: [
-            '[RAG Explained](/de/prompt-engineering/rag-explained) – die Abruf-Architektur, die Elicit, Consensus und alle Production-Forschungs-KI-Tools antreibt',
+            '[RAG Explained](/de/prompt-engineering/rag-explained) – die Abruf-Architektur, die Elicit, Consensus und ähnliche Forschungstools antreibt',
             '[AI Limitations – What LLMs Can\'t Do](/de/prompt-engineering/ai-limitations-what-llms-cant-do) – warum Halluzination strukturell ist, kein \'fixed-able\' Bug',
             '[Prompt Injection & Security](/de/prompt-engineering/prompt-injection-and-security) – indirekte Injection-Risiken beim Füttern von gescrape Web-Inhalten in Forschungs-Pipelines',
             '[Chain-of-Thought Prompting](/de/prompt-engineering/chain-of-thought-prompting) – strukturiertes Denken für systematische Analyse-Aufgaben, die nachvollziehbare Logik erfordern',
@@ -1029,9 +850,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Wie man KI-gestützte Forschung durchführt',
           numberedItems: [
             '**Kartieren Sie Ihren Forschungs-Workflow nach Phase: Discovery, Sammeln, Synthese, Verifizierung.** Nutzen Sie Perplexity für explorative Discovery, Elicit für strukturierte Literatur-Extraktion, Consensus für Evidenzsynthese und scite.ai für Zitat-Verifizierung. Leiten Sie jede Aufgabe an das Tool, das dafür ausgelegt ist.',
-            '**Setzen Sie Temperature (T) auf 0,0–0,1 für Zitat-Generierung.** Deterministische Ausgabe minimiert Halluzinationen bei Autornamen, Jahren und DOIs. Nutzen Sie T = 0,7–0,9 nur für Hypothesen-Brainstorming, nicht für einen Fakten-basierten Anspruch.',
+            '**Stellen Sie für Zitatarbeit eine niedrige Temperature ein, wo das Modell es erlaubt.** Nutzen Sie 0,0–0,1 für Zitate und 0,7–0,9 nur zum Hypothesen-Brainstorming. Das ersetzt keine Prüfung.',
             '**Strukturieren Sie Forschungs-Prompts mit Rolle, Umfang, Ziel, Zitat-Anforderung und Output-Format.** Beispiel: \'Sie sind ein Systematic-Review-Forscher. Analysieren Sie Peer-Review-Papiere nur 2020–2026. Fassen Sie wissenschaftlichen Konsens zu [Thema] zusammen. Zitieren Sie jeden Anspruch mit Autor, Jahr, Journal. Geben Sie zurück als Tabelle: Anspruch | Quelle | Jahr | Vertrauen.\'',
-            '**Nutzen Sie Multi-Modell-Cross-Checking, um halluzinierte Zitate zu erkennen.** Führen Sie die gleiche Forschungsfrage durch GPT-5.6, Claude Opus 5 und Gemini 3.1 Pro über PromptQuorum aus. Jedes Zitat, bei dem Modelle bei Autor, Jahr oder Journal uneinig sind, erfordert manuelle Verifizierung in Google Scholar oder PubMed.',
+            '**Nutzen Sie den Multi-Modell-Abgleich, um schwache Zitate zu finden.** Stellen Sie dieselbe Forschungsfrage über PromptQuorum an GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon. Jedes Zitat, bei dem Autor, Jahr oder Journal abweichen, prüfen Sie manuell in Google Scholar oder PubMed.',
             '**Verifizieren Sie alle Zitate manuell, bevor Sie sie in akademische Arbeit aufnehmen.** Jede KI-generierte Referenz muss gegen die Quelldatenbank überprüft werden. Halluzinierte Zitate wurden in Papieren bestätigt, die Peer Review an Top-Konferenzen wie NeurIPS 2025 bestanden.',
           ],
         },
@@ -1041,15 +862,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
             {
               q: 'Was ist das beste KI-Tool für akademische Forschung im Jahr 2026?',
-              a: 'Kein einzelnes Tool gewinnt über alle Forschungsphasen. Elicit führt bei strukturierten Literaturrecherchen und PDF-Datenextraktion aus seiner 138M+-Papier-Datenbank. Consensus führt bei schneller Evidenzsynthese mit seinem Consensus Meter (Ja/Nein/Möglich). Perplexity führt bei schneller, breit zitierter explorativer Forschung über akademische und Web-Quellen hinweg. Der hochwertigste Workflow nutzt alle drei sequenziell.',
+              a: 'Kein Tool passt zu jeder Forschungsphase. Elicit eignet sich für strukturierte Literaturreviews und Datenextraktion aus 138M+ Papieren. Consensus eignet sich für schnelle Evidenzüberblicke mit dem Consensus Meter. Perplexity eignet sich zum Erkunden von Web- und Fachquellen. Nacheinander genutzt und an den Quellen geprüft, bringen sie mehr als ein einzelnes Tool.',
             },
             {
               q: 'Wie genau sind KI-generierte Forschungs-Outputs?',
-              a: 'Die Genauigkeit variiert je nach Aufgabe und Modell. Die besten Halluzinations-Quoten für Textzusammenfassungen liegen bei 1,3–4,1%. Bei allgemeinen Wissensfragen liegt der Durchschnitt über Modelle hinweg bei 9,2%. Rechts- und Medizin-Bereiche erreichen 18,7% und 15,6%. Im Januar 2026 bestätigte GPTZero 100+ halluzinierte Zitate in 53 NeurIPS-2025-Papieren, die Peer Review bestanden – was bedeutet, dass KI-Fehler nicht immer von Expert-Reviewern abgefangen werden.',
+              a: 'Das hängt von Aufgabe und Modell ab. OpenAI nennt im PersonQA-Test Halluzinationsraten von 33 % für o3 und 48 % für o4-mini; das Vectara-Leaderboard für Zusammenfassungen beginnt bei 1,8 %. Im Januar 2026 meldete GPTZero 100 halluzinierte Zitate in angenommenen NeurIPS-2025-Papieren – Fachgutachten finden also nicht jeden Fehler.',
             },
             {
               q: 'Wie viele akademische Papiere kann eine KI auf einmal verarbeiten?',
-              a: 'Das hängt vom Context-Window des Modells ab. GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic) und Gemini 3.1 Pro (Google DeepMind) verarbeiten aktuell alle ~800 Standard-Akademie-Seiten pro Sitzung (je 1M Token Context). Für größere Korpora ist eine RAG (Retrieval-Augmented Generation) Pipeline mit Vektor-Datenbank erforderlich.',
+              a: 'Das hängt vom Context Window ab. GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Carbon nennen je rund 1M Tokens, geschätzt etwa 800 akademische Seiten. Für größere Bestände brauchen Sie eine RAG-Pipeline (Retrieval-Augmented Generation) mit Vektordatenbank.',
             },
             {
               q: 'Ist es sicher, KI-generierte Referenzen in akademischen Papieren zu zitieren?',
@@ -1057,11 +878,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Funktioniert KI-Forschungsassistenz außerhalb der USA anders?',
-              a: 'Ja. Europäische Forscher müssen die EU AI Act Transparenzanforderungen für KI-gestützte Arbeit erfüllen. Chinesische Institutionen verwenden hauptsächlich Qwen3 (Alibaba) und DeepSeek, die eine schnellere Token-Verarbeitung für CJK-Sprachenliteratur bieten. Japanische Forscher unter METI-Datenschutz-Richtlinien verwenden häufig Ollama-basierte lokale Modelle – Llama 4 8B läuft lokal mit 8GB RAM, mit Daten, die die institutionelle Infrastruktur nicht verlassen.',
+              a: 'Die Tools sind ähnlich, Regeln und Verfügbarkeit unterscheiden sich. In der EU prüfen Sie DSGVO und die KI-Offenlegungsregeln Ihrer Institution. In China sind Qwen und DeepSeek gängig. Dürfen Daten die Institution nicht verlassen, läuft ein kleines Modell wie Llama 3.1 8B lokal mit Ollama auf mindestens 8 GB RAM.',
             },
             {
               q: 'Welche Temperature sollte ich für KI-Forschungsaufgaben verwenden?',
-              a: 'Setzen Sie die Temperature auf 0,0–0,1 für Zitat-Generierung – deterministische Ausgabe minimiert Token-Variation, die einen Autornamen oder DOI beschädigen könnte. Verwenden Sie 0,1–0,3 für Zusammenfassungen, wo natürliche Formulierung zählt. Reservieren Sie 0,7–0,9 nur für Hypothesen-Brainstorming, wo diverse Ausgabe das Ziel ist.',
+              a: 'Nimmt das Modell eine Temperature an, nutzen Sie 0,0–0,1 für Zitatarbeit, 0,1–0,3 für Zusammenfassungen und 0,7–0,9 nur zum Brainstorming. Mehrere aktuelle Reasoning-Modelle lehnen eine eigene Temperature ab, und kein Wert verhindert erfundene Zitate.',
             },
             {
               q: 'Was ist Elicit und wie funktioniert es?',
@@ -1069,7 +890,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Können KI-Forschungstools auf Papiere hinter Paywalls zugreifen?',
-              a: 'Die meisten KI-Forschungstools (Elicit, Consensus, Semantic Scholar) verwenden Open-Access-Paper-Datenbanken. Sie können nicht auf Papiere hinter institutionellen Paywalls zugreifen, es sei denn, Sie laden die PDFs direkt hoch. NotebookLM (Google) und Elicit unterstützen beide PDF-Uploads für quellengestützte Q&A bei Papieren, zu denen Sie Zugang haben.',
+              a: 'Viele Forschungstools indexieren Titel und Abstracts kostenpflichtiger Artikel, der Volltext ist aber meist auf Open Access oder Verlagsabkommen beschränkt. Um Fragen zu einem Artikel zu stellen, auf den Sie Zugriff haben, laden Sie das PDF hoch; NotebookLM und Elicit unterstützen PDF-Uploads.',
             },
             {
               q: 'Wie erkenne ich ein halluziniertes Zitat?',
@@ -1079,16 +900,24 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: 'Ist Perplexity AI zuverlässig für akademische Forschung?',
               a: 'Perplexity AI ist zuverlässig für explorative Forschung – ein Thema kartieren, Schlüsselforscher identifizieren und relevante Quellen finden zum Weiter-Untersuchen. Sie ist nicht zuverlässig als finale Zitat-Quelle, da sie das Web einschließlich nicht-peer-reviewter Quellen durchsucht. Verwenden Sie Perplexity für Discovery, dann verifizieren Sie jeden spezifischen Anspruch mit Elicit, Semantic Scholar oder direkter Datenbank-Suche, bevor Sie zitieren.',
             },
+            {
+              q: 'Gibt es eine KI, die nie Zitate halluziniert?',
+              a: 'Nein. Tools, die aus einer Paper-Datenbank abrufen, erfinden seltener Referenzen als ein Chatbot, der aus dem Gedächtnis antwortet, können eine Arbeit aber falsch lesen oder der falschen Aussage zuordnen. Öffnen Sie jede Quelle, prüfen Sie Autor, Jahr und DOI und ob der Text den Satz stützt.',
+            },
           ],
         },
         sources: {
           title: 'Quellen & Weiterführende Literatur',
           items: [
             '[Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompting Techniques"](https://arxiv.org/abs/2406.06608) – catalogues 58+ Prompting-Techniken anwendbar auf Forschungs-Workflows',
-            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) – erste dokumentierte Fälle halluzinierter Zitate, die Top-Conference-Proceedings betraten',
+            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) – halluzinierte Zitate in angenommenen NeurIPS-Papieren',
             '[Federal Reserve Bank of St. Louis, 2025. "The Impact of Generative AI on Work Productivity"](https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity) – Worker, die KI nutzen, berichten 33% mehr Produktivität pro KI-gestützter Stunde',
             '[Vectara Hallucination Evaluation Model (HHEM)](https://huggingface.co/vectara/hallucination_evaluation_model) – Open-Source-Modell und Leaderboard zur Messung von LLM-Halluzinations-Raten über Domänen',
             '[Elicit Research Documentation](https://elicit.com/research) – technische Dokumentation von Elicits semantischer Suche und strukturierter Extraktions-Methodik',
+            '[Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) – Halluzinationsraten von Modellen beim Zusammenfassen von Dokumenten',
+            '[OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) – PersonQA-Ergebnisse zu Halluzinationen',
+            '[Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) – wie die Position in langen Eingaben die Nutzung beeinflusst',
+            '[Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) – Referenzen direkt aus einer Bibliografie-Datenbank abrufen',
           ],
         },
       },
@@ -1098,12 +927,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       heroImage: '/images/ai-powered-research-overview-hero-es.webp',
       title: 'Investigación con IA: Herramientas, Tasas de Alucinaciones y Flujos de Verificación',
-      intro: 'Las herramientas de investigación con IA reducen el tiempo de revisión bibliográfica de semanas a horas — pero introducen un riesgo crítico: citas alucinadas que superan la revisión por pares. GPTZero confirmó más de 100 referencias fabricadas en artículos de NeurIPS 2025 que superaron el escrutinio de múltiples revisores. El flujo de trabajo fiable enruta cada fase de investigación a la herramienta correcta (Elicit para extracción, Consensus para síntesis, scite.ai para verificación) y verifica las afirmaciones factuales en al menos dos modelos independientes antes de confiar en ellas.',
+      intro: 'Las herramientas de investigación con IA pueden reducir el tiempo de búsqueda y cribado de literatura, pero añaden un riesgo: citas que parecen reales y no lo son. GPTZero informó de 100 citas alucinadas confirmadas en artículos aceptados en NeurIPS 2025. Un flujo más seguro asigna cada fase a una herramienta adecuada (Elicit para extraer datos, Consensus para sintetizar, scite.ai para el contexto de las citas) y comprueba cada referencia en la fuente.',
       publishDate: '2026-03-23',
-      dateModified: '2026-08-29',
-      readTime: '9 min de lectura',
+      dateModified: '2026-12-13',
+      readTime: '10 min de lectura',
       seoTitle: 'Investigación con IA: Verifica Citas y Evita Alucinaciones',
-      metaDescription: 'Reduce la revisión bibliográfica de semanas a horas. Detecta alucinaciones (9,2 %) y verifica citas con Elicit, Consensus y scite.ai. Flujos con IA.',
+      metaDescription: 'Ninguna IA garantiza citas reales. Compara Elicit, Consensus, scite.ai y verificadores, consulta tasas de alucinación medidas y revisa cada fuente.',
       educationalLevel: 'Intermediate',
       schema: {
         '@context': 'https://schema.org',
@@ -1111,9 +940,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         url: 'https://www.promptquorum.com/es/prompt-engineering/ai-powered-research',
         inLanguage: 'es',
         headline: 'Investigación con IA: Herramientas, Tasas de Alucinaciones y Flujos de Verificación',
-        description: 'Las herramientas de investigación con IA reducen el tiempo de revisión bibliográfica de semanas a horas — pero las tasas de alucinación del 9,2 % hacen obligatorios los flujos de verificación. Cubre Elicit, Consensus, Perplexity, scite.ai, verificación cruzada multi-modelo y frameworks de prompts para investigación.',
+        description: 'Las herramientas de IA aceleran el trabajo bibliográfico, pero ningún modelo garantiza citas reales. Elicit, Consensus, Perplexity, scite.ai, verificadores de citas, contraste entre modelos y prompts.',
         datePublished: '2026-03-23',
-        dateModified: '2026-08-29',
+        dateModified: '2026-12-13',
         author: {
           '@type': 'Person',
           name: 'Hans Kuepper',
@@ -1136,137 +965,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '@type': 'SoftwareApplication', name: 'Perplexity AI' },
           { '@type': 'SoftwareApplication', name: 'scite.ai' },
           { '@type': 'SoftwareApplication', name: 'NotebookLM' },
-          { '@type': 'SoftwareApplication', name: 'GPT-5.6' },
-          { '@type': 'SoftwareApplication', name: 'Claude Opus 5' },
-          { '@type': 'SoftwareApplication', name: 'Gemini 3.1 Pro' },
+          { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra' },
+          { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5' },
+          { '@type': 'SoftwareApplication', name: 'Gemini 4 Carbon' },
           { '@type': 'Organization', name: 'PromptQuorum' },
         ],
         'proficiencyLevel': 'Intermediate',
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        inLanguage: 'es',
-        name: 'Cómo usar IA para investigación con resultados verificados',
-        step: [
-          {
-            '@type': 'HowToStep',
-            position: 1,
-            name: 'Usar Perplexity para mapear el panorama temático',
-            text: 'Comienza con Perplexity AI para investigación exploratoria y mapeo de temas en fuentes académicas y web.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 2,
-            name: 'Usar Elicit para encontrar artículos y extraer datos',
-            text: 'Usa Elicit para buscar semánticamente en más de 138M de artículos y extraer tablas de datos estructurados de PDFs.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 3,
-            name: 'Usar Consensus para verificar el acuerdo científico',
-            text: 'Usa Consensus para sintetizar evidencia y evaluar el consenso científico sobre tu hipótesis central.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 4,
-            name: 'Verificar afirmaciones en múltiples modelos',
-            text: 'Ejecuta tu pregunta de investigación simultáneamente en GPT-5.6, Claude Opus 5 y Gemini 3.1 Pro para detectar alucinaciones.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 5,
-            name: 'Usar scite.ai para verificar que las citas no han sido retractadas',
-            text: 'Usa scite.ai para confirmar que tus citas clave no han sido retractadas ni contradichas por investigaciones posteriores.',
-          },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'es',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: '¿Cuál es la mejor herramienta de IA para investigación académica en 2026?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Ninguna herramienta individual gana en todas las fases de investigación. Elicit lidera para revisiones bibliográficas estructuradas y extracción de datos de PDFs desde su base de datos de más de 138M de artículos. Consensus lidera para síntesis rápida de evidencia con su Consensus Meter (Sí/No/Posiblemente). Perplexity lidera para investigación exploratoria rápida y ampliamente citada. El flujo de trabajo de mayor calidad usa los tres secuencialmente.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Qué tan precisa es la salida de investigación generada por IA?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'La precisión varía según la tarea y el modelo. Las mejores tasas de alucinación para resúmenes de texto son del 1,3–4,1 %. Para preguntas de conocimiento general, la media entre modelos es del 9,2 %. Los dominios legal y médico alcanzan el 18,7 % y el 15,6 % respectivamente. En enero de 2026, GPTZero confirmó más de 100 citas alucinadas en 53 artículos de NeurIPS 2025 que superaron la revisión por pares.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Cuántos artículos académicos puede procesar una IA a la vez?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Depende de la ventana de contexto del modelo. GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic) y Gemini 3.1 Pro (Google DeepMind) manejan actualmente ~800 páginas académicas estándar por sesión (1M tokens de contexto cada uno). Para corpus más grandes, se requiere un pipeline RAG con base de datos vectorial.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Es seguro citar referencias generadas por IA en artículos académicos?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'No — no sin verificación. Los modelos de IA generan citas de apariencia plausible que pueden tener autores incorrectos, volúmenes equivocados o DOIs incorrectos. Cada cita generada por IA debe verificarse contra la base de datos fuente (Google Scholar, PubMed, arXiv) antes de incluirla en trabajos académicos.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Funciona de manera diferente la asistencia de investigación con IA fuera de los EE. UU.?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Sí. Los investigadores europeos deben cumplir los requisitos de transparencia de la Ley de IA de la UE para trabajos asistidos por IA. Las instituciones chinas usan principalmente Qwen3 (Alibaba) y DeepSeek. Los investigadores japoneses bajo las directrices de gobernanza de datos de METI suelen usar modelos locales basados en Ollama — Llama 4 8B se ejecuta localmente con 8 GB de RAM, sin que los datos salgan de la infraestructura de la institución.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Qué temperatura debo usar para tareas de investigación con IA?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Establece la temperatura en 0,0–0,1 para la generación de citas — la salida determinista minimiza la variación de tokens que podría corromper el nombre de un autor o un DOI. Usa 0,1–0,3 para resúmenes donde importa la redacción natural. Reserva 0,7–0,9 solo para lluvia de ideas de hipótesis donde la salida diversa es el objetivo.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Qué es Elicit y cómo funciona?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Elicit es un asistente de investigación con IA que usa búsqueda semántica en más de 138M de artículos académicos y 545.000 ensayos clínicos. A diferencia de la búsqueda por palabras clave, hace coincidir artículos por similitud conceptual. Su función principal es la extracción de datos estructurados — extrayendo metodología, tamaño de muestra y resultados directamente del texto completo del PDF en una tabla comparativa.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Pueden las herramientas de investigación con IA acceder a artículos detrás de muros de pago?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'La mayoría de las herramientas de investigación con IA (Elicit, Consensus, Semantic Scholar) usan bases de datos de artículos de acceso abierto. No pueden acceder a artículos detrás de muros de pago institucionales a menos que subas los PDFs directamente. NotebookLM (Google) y Elicit admiten cargas de PDFs para preguntas y respuestas basadas en fuentes sobre artículos a los que tienes acceso.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Cómo detecto una cita alucinada?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Ejecuta la cita en Google Scholar o PubMed. Verifica que los nombres de los autores, la revista, el volumen, el año y el DOI coincidan exactamente. Usa scite.ai para confirmar que el artículo tiene actividad de citas — cero citas en un artículo supuestamente influyente es una señal de alerta. Verifica con un segundo modelo de IA: si devuelve detalles de autor o revista diferentes, ambas versiones requieren verificación manual.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '¿Es Perplexity AI fiable para investigación académica?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Perplexity AI es fiable para investigación exploratoria — mapear un tema, identificar investigadores clave y encontrar fuentes relevantes para investigar más. No es fiable como fuente final de citas porque busca en la web, incluidas fuentes no revisadas por pares. Usa Perplexity para descubrimiento, luego verifica cualquier afirmación específica usando Elicit, Semantic Scholar o búsqueda directa en base de datos antes de citar.',
-            },
-          },
-        ],
       },
       itemListSchema: {
         '@context': 'https://schema.org',
@@ -1276,11 +980,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'description': 'Comparación de herramientas de investigación con IA para descubrimiento, extracción, síntesis y verificación de citas',
         'numberOfItems': 6,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': 'Más de 138M de artículos. Extracción de datos estructurados de PDFs. Nivel gratuito: 5.000 créditos/mes.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '~200M de artículos. Síntesis de evidencia con Consensus Meter (Sí/No/Posiblemente). Nivel gratuito limitado.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': 'Más de 200M de artículos. Descubrimiento de artículos, gráficos de citas, resúmenes TLDR. Completamente gratuito.' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': '138M+ artículos. Extracción estructurada de datos de PDF. Búsqueda gratis en el plan Basic.' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '400M+ artículos (dato del proveedor). Síntesis con Consensus Meter. Gratis limitado.' },
+          { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': '214M+ artículos. Descubrimiento, grafos de citas, resúmenes TLDR. Totalmente gratis.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Perplexity AI', 'description': 'Web + académico. Respuestas citadas en tiempo real, exploración amplia. Nivel gratuito limitado.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': 'Más de 1.200M de declaraciones de citas. Análisis de apoyo/contradicción/mención. Nivel gratuito limitado.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': '1,6B+ citas indexadas. Análisis de apoyo/contraste/mención. 7 días de prueba y luego de pago.' },
           { '@type': 'ListItem', 'position': 6, 'name': 'NotebookLM', 'description': 'Documentos cargados. Preguntas y respuestas basadas en fuentes en tus propios archivos. Nivel gratuito/Plus.' },
         ],
       },
@@ -1289,13 +993,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Puntos clave',
           isTldr: true,
           items: [
-            'Las herramientas de investigación con IA reducen el tiempo de revisión bibliográfica de semanas a horas — pero requieren flujos de trabajo estructurados y específicos por fase para producir salidas precisas',
-            'La tasa de alucinación media de la IA es del 9,2 % para conocimiento general; 18,7 % para asuntos legales; 48 % para OpenAI o4-mini en PersonQA — ningún modelo es inmune',
+            'Las herramientas de investigación con IA pueden agilizar la revisión bibliográfica, pero exigen flujos por fase y comprobar las fuentes',
+            'Las tasas de alucinación dependen de la tarea y del benchmark: OpenAI indica 33 % para o3 y 48 % para o4-mini en PersonQA',
             'Usa Elicit para extracción de datos estructurados, Consensus para síntesis de evidencia, Perplexity para exploración, scite.ai para verificación de citas',
-            'La verificación cruzada multi-modelo (GPT-5.6 + Claude Opus 5 + Gemini 3.1 Pro) detecta alucinaciones que los flujos de trabajo de un solo modelo pierden',
-            'Establece la Temperatura (T) en 0,0–0,2 para la generación de citas; usa 0,7–0,9 solo para lluvia de ideas de hipótesis',
-            'GPT-5.6, Claude Opus 5 y Gemini 3.1 Pro ahora comparten una ventana de contexto de 1M tokens, capaz de procesar más de 800 páginas académicas en una sola sesión',
-            'Más de 100 citas alucinadas superaron la revisión por pares en NeurIPS 2025 — la verificación de investigación con IA no es opcional',
+            'El contraste entre modelos (GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon) revela discrepancias que un solo modelo oculta',
+            'Si el modelo admite Temperatura (T), usa 0,0–0,2 para citas; varios modelos de razonamiento actuales no la admiten',
+            'GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Carbon indican ventanas de contexto de cerca de 1M tokens en su documentación de API',
+            'GPTZero halló 100 citas alucinadas en artículos aceptados en NeurIPS 2025: verificar es imprescindible',
           ],
         },
         quickFacts: {
@@ -1306,10 +1010,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Elicit cubre más de 138M de artículos y 545.000 ensayos clínicos con búsqueda semántica (no por palabras clave)',
-            'Tasa media de alucinación de IA: 9,2 % para conocimiento general, 18,7 % para asuntos legales, 48 % para o4-mini en PersonQA',
-            'Más de 100 citas alucinadas superaron la revisión por pares en NeurIPS 2025 (conferencia de ML de élite, tasa de aceptación del 24,52 %)',
-            'La ventana de contexto de 1M tokens de Gemini 3.1 Pro procesa ~800 páginas académicas por sesión; GPT-5.6 maneja ~100, Claude ~160',
-            'Temperatura 0,0–0,1 para generación de citas; 0,7–0,9 solo para lluvia de ideas de hipótesis',
+            'Tasas de alucinación en PersonQA según la system card de OpenAI: o3 33 %, o4-mini 48 %',
+            '100 citas alucinadas en artículos aceptados en NeurIPS 2025 (GPTZero; tasa de aceptación de la vía principal 24,52 %)',
+            'GPT-6.3 Astra (1,05M tokens), Claude Opus 5.5 y Gemini 4 Carbon (1M cada uno) admiten cientos de páginas a la vez',
+            'Si se admite temperatura: 0,0–0,1 para citas y 0,7–0,9 solo para lluvia de ideas',
             'La verificación cruzada multi-modelo detectó alucinaciones en 8 de 30 citas de prueba en las pruebas de PromptQuorum',
           ],
         },
@@ -1331,27 +1035,27 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'La herramienta correcta para cada fase de investigación',
           content: [
             '**Ninguna herramienta de investigación con IA maneja bien todas las fases de investigación — los flujos de trabajo de mayor calidad enrutan cada tarea a la herramienta mejor diseñada para ello.**',
-            'Elicit ([elicit.com](https://elicit.com)) usa búsqueda semántica en más de 138M de artículos académicos y 545.000 ensayos clínicos para extraer datos estructurados directamente de PDFs — metodologías, tamaños de muestra, resultados — sin requerir coincidencias de palabras clave. Consensus ([consensus.app](https://consensus.app)) busca en ~200 millones de artículos y devuelve un "Consensus Meter" que resume el acuerdo científico (Sí / No / Posiblemente) sobre una pregunta específica. Perplexity AI proporciona las respuestas citadas de propósito general más rápidas tanto en la web abierta como en la literatura académica, haciéndola óptima para fases exploratorias.',
+            'Elicit ([elicit.com](https://elicit.com)) busca en más de 138M de artículos académicos y 545.000 ensayos clínicos y vuelca métodos, tamaños de muestra y resultados en tablas. Consensus ([consensus.app](https://consensus.app)) indica que su índice tiene más de 400M de artículos y muestra un "Consensus Meter" que resume el acuerdo sobre una pregunta de sí o no. Perplexity AI da respuestas citadas de la web y de fuentes académicas, útil en la fase exploratoria.',
           ],
           columns: ['Herramienta', 'Base de Datos', 'Función Principal', 'Nivel Gratuito'],
           rows: [
             {
               'Herramienta': '[Elicit](https://elicit.com)',
-              'Base de Datos': 'Más de 138M de artículos + 545K ensayos',
-              'Función Principal': 'Extracción de datos estructurados de PDFs',
-              'Nivel Gratuito': 'Sí (5.000 créditos/mes)',
+              'Base de Datos': '138M+ artículos + 545K ensayos',
+              'Función Principal': 'Extracción estructurada de datos de PDF',
+              'Nivel Gratuito': 'Basic: búsqueda gratis, informes limitados',
             },
             {
               'Herramienta': '[Consensus](https://consensus.app)',
-              'Base de Datos': '~200M de artículos',
+              'Base de Datos': '400M+ artículos (dato del proveedor)',
               'Función Principal': 'Síntesis de evidencia con Consensus Meter',
               'Nivel Gratuito': 'Sí (limitado)',
             },
             {
               'Herramienta': '[Semantic Scholar](https://www.semanticscholar.org)',
-              'Base de Datos': 'Más de 200M de artículos',
-              'Función Principal': 'Descubrimiento de artículos, gráficos de citas, resúmenes TLDR',
-              'Nivel Gratuito': 'Completamente gratuito',
+              'Base de Datos': '214M+ artículos',
+              'Función Principal': 'Descubrimiento, grafos de citas, resúmenes TLDR',
+              'Nivel Gratuito': 'Totalmente gratis',
             },
             {
               'Herramienta': '[Perplexity AI](https://www.perplexity.ai)',
@@ -1361,15 +1065,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               'Herramienta': '[scite.ai](https://scite.ai)',
-              'Base de Datos': 'Más de 1.200M de declaraciones de citas',
-              'Función Principal': 'Análisis de apoyo / contradicción / mención',
-              'Nivel Gratuito': 'Sí (limitado)',
+              'Base de Datos': '1,6B+ citas indexadas',
+              'Función Principal': 'Análisis de apoyo / contraste / mención',
+              'Nivel Gratuito': 'No: 7 días de prueba, desde 12 $/mes (anual)',
             },
             {
               'Herramienta': '[NotebookLM (Google)](https://notebook.google)',
-              'Base de Datos': 'Documentos cargados',
-              'Función Principal': 'Preguntas y respuestas basadas en fuentes en tus propios archivos',
-              'Nivel Gratuito': 'Gratuito / nivel Plus',
+              'Base de Datos': 'Documentos subidos',
+              'Función Principal': 'Preguntas y respuestas sobre tus archivos',
+              'Nivel Gratuito': 'Gratis / plan Plus',
             },
           ],
           items: [
@@ -1382,38 +1086,69 @@ export const article: Partial<Record<Language, PEArticle>> = {
         hallucinationRisk: {
           title: 'El problema de las alucinaciones en la IA de investigación',
           content: [
-            '**Los sistemas de IA alucinan citas y fabrican estadísticas — y estos errores superan la revisión por pares.** GPTZero analizó 4.841 artículos aceptados por NeurIPS 2025 (la conferencia de aprendizaje automático de élite, tasa de aceptación del 24,52 %) y encontró más de 100 citas alucinadas confirmadas en 53 artículos, todos los cuales habían superado la revisión por pares de múltiples revisores.',
+            '**Los sistemas de IA pueden inventar citas y estadísticas, y algunos de estos errores superan la revisión por pares.** GPTZero analizó 4.841 de los artículos aceptados en NeurIPS 2025 e informó de 100 citas alucinadas confirmadas en más de 50 de ellos.',
             'Las tasas de alucinación varían considerablemente según el dominio y la complejidad de la tarea:',
           ],
           columns: ['Dominio', 'Tasa de Alucinación'],
           rows: [
-            { 'Dominio': 'Preguntas de conocimiento general', 'Tasa de Alucinación': '9,2 % (media entre modelos)' },
-            { 'Dominio': 'Información legal', 'Tasa de Alucinación': '18,7 % (modelos principales)' },
-            { 'Dominio': 'Consultas médicas / sanitarias', 'Tasa de Alucinación': '15,6 % (media general)' },
-            { 'Dominio': 'Resúmenes de texto (mejores modelos)', 'Tasa de Alucinación': '1,3–4,1 %' },
-            { 'Dominio': 'OpenAI o4-mini en benchmark PersonQA', 'Tasa de Alucinación': '48 %' },
+            {
+              'Dominio': 'Resumen: tasa más baja del ranking de Vectara',
+              'Tasa de Alucinación': '1,8 %',
+            },
+            {
+              'Dominio': 'Resumen: Claude Opus 5.5 (Vectara)',
+              'Tasa de Alucinación': '9,9 %',
+            },
+            {
+              'Dominio': 'Resumen: Gemini 3.1 Pro (Vectara)',
+              'Tasa de Alucinación': '10,4 %',
+            },
+            {
+              'Dominio': 'Datos de personas: OpenAI o3 (PersonQA)',
+              'Tasa de Alucinación': '33 %',
+            },
+            {
+              'Dominio': 'Datos de personas: OpenAI o4-mini (PersonQA)',
+              'Tasa de Alucinación': '48 %',
+            },
           ],
-          blockquote: '**En términos sencillos:** Un asistente de investigación con IA con una tasa de alucinación del 9,2 % fabricará aproximadamente 1 cita de cada 11 que genere. En un artículo con 40 citas, eso son 3–4 referencias inventadas — suficiente para retirar una publicación. El modo de fallo principal es la confianza. Los LLMs no expresan incertidumbre proporcional a su precisión. Una cita alucinada se lee de forma idéntica a una real — mismo formato, nombres de revistas plausibles, combinaciones coherentes de autores.',
+          blockquote: '**En términos sencillos:** Una tasa de alucinación vale para una tarea y un conjunto de prueba. Vectara mide si un resumen añade datos que no están en el documento; PersonQA pregunta sobre personas. Ninguna cifra dice cuántas de tus citas son erróneas, así que revisa cada una.',
         },
         multiModelCheck: {
           title: 'Cómo verificar los resultados de investigación con IA: verificación cruzada multi-modelo',
           content: [
-            '**La verificación cruzada multi-modelo — ejecutar la misma pregunta de investigación en GPT-5.6, Claude Opus 5 y Gemini 3.1 Pro simultáneamente — detecta alucinaciones que los flujos de trabajo de un solo modelo pierden, porque los modelos independientes raramente fabrican la misma afirmación falsa específica.**',
-            'La lógica de verificación es estadística: cuando tres modelos entrenados de forma independiente coinciden en una cita, la probabilidad de que los tres hayan alucinado el mismo autor, revista, volumen y año es insignificante. Cuando no están de acuerdo, esa divergencia es una señal explícita para verificar manualmente.',
-            'PromptQuorum es una herramienta de despacho de IA multi-modelo que envía un prompt a múltiples proveedores de IA simultáneamente y devuelve todas las respuestas lado a lado. Para flujos de trabajo de investigación, esto significa ejecutar una cita o afirmación factual en GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic) y Gemini 3.1 Pro (Google DeepMind) en un solo despacho — y revisar dónde convergen o divergen los tres modelos.',
+            '**El contraste entre modelos (la misma pregunta a GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Carbon) revela discrepancias que una sola respuesta oculta.**',
+            'La lógica es sencilla: si los modelos discrepan en autor, año o revista, al menos uno se equivoca y sabes dónde mirar. La coincidencia es solo una señal débil. Modelos entrenados con datos solapados pueden repetir el mismo error, así que las citas coincidentes también se comprueban en una base de datos.',
+            'PromptQuorum es una herramienta de envío multimodelo que manda un mismo prompt a varios proveedores de IA a la vez y devuelve las respuestas en paralelo. En investigación puedes enviar una cita o afirmación a modelos de OpenAI, Anthropic y Google de una vez y ver dónde coinciden o difieren.',
             '**Probado en PromptQuorum — 30 prompts de citas de investigación en tres modelos:** Los tres modelos (GPT-5.6, Claude Opus 5, Gemini 3.1 Pro) coincidieron en el mismo formato de cita y DOI en 22 de 30 casos. En 8 casos, al menos un modelo produjo un nombre de autor o volumen de revista diferente — los 8 casos fueron confirmados como alucinaciones en la verificación manual contra Google Scholar.',
           ],
           items: [
-            '**Generar** — Pide a un modelo (p. ej., Claude Opus 5) que produzca un resumen bibliográfico con citas',
-            '**Verificación cruzada** — Despacha la misma pregunta a GPT-5.6 y Gemini 3.1 Pro mediante PromptQuorum',
+            '**Genera**: pide a un modelo (p. ej., Claude Opus 5.5) una síntesis bibliográfica con citas',
+            '**Contrasta**: envía la misma pregunta a GPT-6.3 Astra y Gemini 4 Carbon mediante PromptQuorum',
             '**Marcar divergencias** — Cualquier cita donde los modelos no coincidan en autor, año o revista requiere verificación manual',
-            '**Verificar afirmaciones convergentes** — Usa scite.ai para confirmar que las citas en las que se coincide no han sido retractadas ni contradichas',
+            '**Verifica también las coincidencias**: confirma que cada cita existe y usa scite.ai para ver cómo la citan trabajos posteriores',
           ],
         },
         whyCrossCheckingWorks: {
           title: '🔍 Por qué funciona la verificación cruzada',
           content: [
-            'Tres modelos entrenados de forma independiente raramente fabrican la misma afirmación falsa específica — mismo autor, misma revista, mismo volumen, mismo año. Cuando los tres coinciden, la cita es casi con certeza real. Cuando no coinciden, esa divergencia es tu alarma de alucinación.',
+            'Los modelos entrenados por separado suelen inventar detalles distintos, así que una diferencia en autor, revista, volumen o año es una buena alarma. Una coincidencia no es prueba: abre el artículo y confirma que existe y que dice lo que se afirma.',
+          ],
+        },
+        citationCheckers: {
+          id: 'citation-checkers',
+          title: '¿Puede una IA garantizar citas reales? Herramientas que revisan referencias',
+          content: [
+            '**No. Ninguno de los modelos o herramientas de esta página garantiza que cada cita sea real y esté bien usada.** Recuperar de una base de datos reduce el riesgo, pero un artículo real puede acabar unido a una afirmación que no respalda. Un [estudio de 2026 sobre exportación de citas conectada a bases de datos](https://arxiv.org/abs/2602.01686) parte de que los modelos de lenguaje inventan citas en proporciones considerables.',
+            'Usa un verificador después de escribir, no en lugar de leer la fuente. PromptQuorum no ha probado los verificadores siguientes; las descripciones se basan en las páginas de cada proveedor.',
+          ],
+          columns: ['Verificador', 'Qué comprueba', 'Límite'],
+          rows: [
+            { 'Verificador': '[GPTZero](https://gptzero.me/hallucination-detector)', 'Qué comprueba': 'Marca citas probablemente inventadas y sugiere fuentes', 'Límite': 'Requiere revisión humana; rinde mejor en inglés' },
+            { 'Verificador': '[Citely](https://citely.ai/)', 'Qué comprueba': 'Listas de referencias contra CrossRef, PubMed, arXiv y otras bases', 'Límite': 'De pago; prueba de 9 $ con 15 créditos' },
+            { 'Verificador': '[Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)', 'Qué comprueba': 'Metadatos DOI y avisos de retractación', 'Límite': 'Gratis; no comprueba si el artículo respalda tu afirmación' },
+            { 'Verificador': '[scite.ai](https://scite.ai)', 'Qué comprueba': 'Si trabajos posteriores apoyan o contradicen un estudio', 'Límite': 'De pago tras 7 días de prueba' },
+            { 'Verificador': 'Google Scholar, PubMed, web de la editorial', 'Qué comprueba': 'Que el artículo existe y dice lo que se afirma', 'Límite': 'Manual y más lento' },
           ],
         },
         promptStructure: {
@@ -1438,7 +1173,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         promptBadExample: {
           content: [
-            '**Prompt malo:** Las preguntas abiertas sin rol ni requisitos de cita producen estadísticas alucinadas:',
+            '**Prompt deficiente:** las preguntas abiertas sin rol ni exigencia de citas pueden producir estadísticas alucinadas:',
           ],
           blockquote: '¿Qué dice la investigación sobre las alucinaciones de IA?',
         },
@@ -1452,14 +1187,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         parameters: {
           title: 'Ajustes de temperatura para investigación',
           content: [
-            '**Establece la Temperatura (T) en 0,0–0,2 para todas las tareas de investigación que requieran precisión factual.** La Temperatura (T) es el hiperparámetro aplicado a la distribución de salida softmax: en T = 0,0, el modelo selecciona el token de mayor probabilidad en cada paso, produciendo salida determinista. En T = 1,0, la salida se vuelve más variada — deseable para tareas creativas, peligroso para la generación de citas donde un solo token incorrecto cambia un nombre de autor o un DOI.',
+            '**Si el modelo permite ajustar la Temperatura (T), usa 0,0–0,2 en tareas de investigación que exijan precisión.** Una T baja reduce la variación, pero no impide que el modelo invente una cita. Algunos modelos actuales, como [Claude Opus 4.7 y posteriores](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide), devuelven un error si fijas una temperatura distinta de la predeterminada.',
           ],
           columns: ['Tarea', 'T Recomendada', 'Razón'],
           rows: [
             {
               'Tarea': 'Generación de citas',
               'T Recomendada': '0,0–0,1',
-              'Razón': 'Salida determinista; minimiza la variación de tokens',
+              'Razón': 'Menos variación; verifica igualmente',
             },
             {
               'Tarea': 'Resumen',
@@ -1481,7 +1216,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         oneWrongToken: {
           title: '🔍 Un token incorrecto',
           content: [
-            'Con Temperatura 0,7, una sola variación de token puede cambiar "Smith 2024" a "Smith 2023" o "Nature" a "Nature Methods". Para la generación de citas, incluso T = 0,2 introduce un riesgo innecesario. Usa T = 0,0 a menos que tengas una razón específica para no hacerlo.',
+            'Con una temperatura alta, un solo token distinto puede convertir "Smith 2024" en "Smith 2023" o "Nature" en "Nature Methods". Un valor bajo reduce esa variación, pero un año erróneo también puede aparecer con T = 0,0. La verificación es lo que lo detecta.',
           ],
         },
         contextWindow: {
@@ -1492,39 +1227,39 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Modelo', 'Ventana de Contexto', 'Capacidad de Páginas Aproximada'],
           rows: [
             {
-              'Modelo': 'GPT-5.6 (OpenAI)',
-              'Ventana de Contexto': '1M tokens',
-              'Capacidad de Páginas Aproximada': '~800 páginas académicas estándar por sesión',
+              'Modelo': 'GPT-6.3 Astra (OpenAI)',
+              'Ventana de Contexto': '1,05M tokens',
+              'Capacidad de Páginas Aproximada': '~800 páginas (estimación aproximada)',
             },
             {
-              'Modelo': 'Claude Opus 5 (Anthropic)',
+              'Modelo': 'Claude Opus 5.5 (Anthropic)',
               'Ventana de Contexto': '1M tokens',
-              'Capacidad de Páginas Aproximada': '~800 páginas académicas estándar por sesión',
+              'Capacidad de Páginas Aproximada': '~800 páginas (estimación aproximada)',
             },
             {
-              'Modelo': 'Gemini 3.1 Pro (Google DeepMind)',
+              'Modelo': 'Gemini 4 Carbon (Google DeepMind)',
               'Ventana de Contexto': '1M tokens',
-              'Capacidad de Páginas Aproximada': '~800 páginas académicas estándar por sesión',
+              'Capacidad de Páginas Aproximada': '~800 páginas (estimación aproximada)',
             },
           ],
           items: [
-            'GPT-5.6, Claude Opus 5 y Gemini 3.1 Pro comparten actualmente una ventana de contexto de 1 millón de tokens. Para tareas de investigación con menos de 20 artículos, los tres modelos procesan el contexto completo sin problemas. Para revisiones sistemáticas que cubren 50–200 artículos, los tres pueden ahora procesar la copia completa en una sesión — aunque el efecto "lost in the middle" sigue degradando la precisión de recuperación del material situado en medio del contexto, sin importar el tamaño de la ventana.',
-            'Para corpus realmente grandes (más de 500 artículos), un pipeline RAG — donde los artículos se fragmentan, se embeben en una base de datos vectorial y se recuperan por similitud semántica — es la arquitectura correcta, no la inyección directa de contexto.',
+            'Los tres modelos indican cerca de 1 millón de tokens. Como estimación aproximada son unas 800 páginas académicas, o unos 50 artículos de 15 páginas, sin contar el prompt ni la respuesta. Las revisiones mayores requieren lotes o recuperación, y el efecto "lost in the middle" puede perjudicar el material situado en el centro. En las apps de chat los límites pueden ser menores que en la API.',
+            'Para corpus de cientos de artículos, usa un pipeline RAG (los artículos se fragmentan, se indexan en una base vectorial y se recuperan por similitud semántica) en lugar de pegarlo todo en el prompt.',
             'Para una explicación más profunda de las ventanas de contexto y por qué los modelos pierden información en el medio del contexto, consulta [Ventanas de contexto explicadas](/es/prompt-engineering/context-windows-explained-why-ai-forgets).',
           ],
         },
         lostInMiddle: {
           title: '🔍 Perdido en el medio',
           content: [
-            'Incluso dentro de la ventana de contexto declarada de un modelo, la precisión de recuperación para la información colocada en el medio de entradas largas disminuye. Coloca tus artículos más importantes al principio y el material de referencia al final. Esta es una limitación conocida documentada en investigaciones de Anthropic y Google.',
+            'Incluso dentro de la ventana declarada, los modelos usan peor la información situada en medio de entradas largas, como mostró el [estudio "Lost in the Middle" (Liu et al., 2023)](https://arxiv.org/abs/2307.03172). Coloca lo importante al principio o al final y tu pregunta después de los documentos.',
           ],
         },
         globalContext: {
           title: 'Contexto global y regional para IA de investigación',
           content: [
-            'Las instituciones de investigación europeas requieren cada vez más que la investigación asistida por IA cumpla con la Ley de IA de la UE, que obliga a transparencia, trazabilidad y supervisión humana para aplicaciones de IA de alto riesgo, incluida la publicación académica. Mistral AI (Francia) se usa frecuentemente en entornos académicos de la UE porque sus modelos son desplegables on-premise y cumplen los requisitos de residencia de datos del RGPD para datos de investigación sensibles.',
-            'Las instituciones de investigación chinas usan **Qwen3** (Alibaba) y **DeepSeek** como herramientas principales de IA de investigación — ambos son de código abierto, desplegables localmente y procesan literatura en idioma CJK más rápido que los modelos entrenados en Occidente. Las Medidas Interinas para la IA Generativa de China (2023) requieren que el contenido de investigación generado por IA se etiquete como tal.',
-            'Las universidades japonesas que operan bajo las directrices de protección de datos de METI suelen desplegar **Ollama** con Llama 4 8B localmente — el modelo requiere 8 GB de RAM para inferencia local, produce cero llamadas API externas y cumple estrictos estándares de residencia de datos para investigación sensible.',
+            'En la UE, el AI Act impone obligaciones según la categoría de riesgo, y la publicación académica no figura como uso de alto riesgo. Consulta las normas de declaración de uso de IA de tu revista e institución. Si los datos incluyen información personal, se aplica el RGPD; un modelo en tus propios servidores, por ejemplo uno de pesos abiertos de Mistral, evita enviar prompts a un proveedor externo, pero no basta por sí solo para cumplir. Esto no es asesoramiento legal.',
+            'Los investigadores en China suelen usar modelos **Qwen** (Alibaba) y **DeepSeek**, también disponibles con pesos abiertos para uso local. Las normas chinas de etiquetado de contenido generado por IA se dirigen sobre todo a proveedores y plataformas; comprueba qué exigen declarar tu institución y la editorial.',
+            'Quien no pueda enviar datos a la nube puede ejecutar un modelo pequeño de pesos abiertos con **Ollama**, por ejemplo Llama 3.1 8B en un equipo con al menos 8 GB de RAM. Los prompts van entonces al modelo en tu propio equipo; revisa además las normas de datos de tu institución.',
           ],
         },
         commonMistakes: {
@@ -1533,17 +1268,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Evita estos errores comunes cuando uses herramientas de IA para investigación:**',
           ],
           items: [
-            '**Seleccionar basándose en tablas de clasificación de benchmarks (no en la tarea real)** — **Corrección:** Elige modelos por adecuación a la tarea, no por posición en la tabla de clasificación. Los campeones de benchmark (GPT-5.6) están sobredimensionados para resúmenes; la ventaja de costo de Gemini 3.1 Pro domina cuando solo necesitas procesamiento de contexto.',
-            '**Asumir que ventana de contexto = calidad (los tres modelos frontera ahora en 1M; LLaMA 4 Scout ofrece 10M en local)** — **Corrección:** La ventana de contexto es una dimensión, no una medida de calidad. 1M de tokens importa solo para más de 50 artículos. Para revisiones bibliográficas pequeñas, el precio y la idoneidad para la tarea — no el tamaño de la ventana — deben guiar la elección del modelo, ya que GPT-5.6, Claude Opus 5 y Gemini 3.1 Pro están ahora igualados en contexto.',
-            '**Usar modelo frontier para cada tarea** — **Corrección:** Enruta tareas por eficiencia de costo: Gemini Flash para clasificación, Claude Opus 5 para redacción, GPT-5.6 para código. El despacho multi-modelo mediante PromptQuorum permite la selección de modelo por tarea.',
-            '**Ignorar geografía y residencia de datos (RGPD de la UE, China)** — **Corrección:** La investigación en la UE debe usar herramientas conformes con el RGPD (Mistral on-premise, Ollama local). Las instituciones en China usan Qwen3 o DeepSeek. Japón bajo directrices de METI usa Ollama con Llama 4 Scout localmente.',
-            '**Bloqueo de proveedor sin capa de abstracción** — **Corrección:** Usa herramientas de despacho multi-modelo (PromptQuorum) para evitar el bloqueo de proveedor. Una sola llamada API enruta al mejor modelo por tarea; cambiar de proveedor no requiere cambios de código.',
+            '**Elegir por los rankings de benchmarks y no por la tarea** — **Corrección:** elige según el ajuste a la tarea. Prueba un modelo pequeño y barato con tus propios resúmenes antes de pagar por el buque insignia.',
+            '**Creer que una ventana de contexto grande es calidad** — **Corrección:** el tamaño es una dimensión, no una medida de calidad. Importa con corpus grandes; en revisiones pequeñas pesan más la precisión y el precio.',
+            '**Usar el modelo más grande para todo** — **Corrección:** deja la clasificación simple a un modelo pequeño y reserva los grandes para lectura y redacción difíciles. El envío multimodelo de PromptQuorum facilita compararlos.',
+            '**Ignorar la residencia de datos (RGPD, China)** — **Corrección:** antes de enviar datos inéditos o personales, comprueba dónde se procesan los prompts y los artículos. Los modelos locales con Ollama son una opción.',
+            '**Depender de un solo proveedor** — **Corrección:** mantén los prompts neutrales respecto al proveedor para enviarlos a varios modelos y cambiar cuando uno cambie.',
           ],
         },
         relatedReading: {
           title: 'Lectura relacionada',
           items: [
-            '[RAG Explicado](/es/prompt-engineering/rag-explained) — la arquitectura de recuperación que impulsa Elicit, Consensus y todas las herramientas de IA de investigación en producción',
+            '[RAG Explicado](/es/prompt-engineering/rag-explained) — la arquitectura de recuperación que impulsa Elicit, Consensus y herramientas de investigación similares',
             '[Limitaciones de la IA — Qué no pueden hacer los LLMs](/es/prompt-engineering/ai-limitations-what-llms-cant-do) — por qué la alucinación es estructural, no un bug que se puede corregir',
             '[Prompt Injection y Seguridad](/es/prompt-engineering/prompt-injection-and-security) — riesgos de inyección indirecta al alimentar contenido web scrapeado en pipelines de investigación',
             '[Chain-of-Thought Prompting](/es/prompt-engineering/chain-of-thought-prompting) — razonamiento estructurado para tareas de análisis sistemático',
@@ -1558,9 +1293,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Cómo realizar investigación con IA',
           numberedItems: [
             '**Mapea tu flujo de trabajo de investigación por fase: descubrimiento, recopilación, síntesis, verificación.** Usa Perplexity para el descubrimiento exploratorio, Elicit para la extracción de literatura estructurada, Consensus para la síntesis de evidencia y scite.ai para la verificación de citas. Enruta cada tarea a la herramienta diseñada para ello.',
-            '**Establece la Temperatura (T) en 0,0–0,1 para la generación de citas.** La salida determinista minimiza las alucinaciones en nombres de autores, años y DOIs. Usa T = 0,7–0,9 solo para lluvia de ideas de hipótesis, no para ninguna afirmación basada en hechos.',
+            '**Usa una temperatura baja para las citas cuando el modelo lo permita.** 0,0–0,1 para citas y 0,7–0,9 solo para generar hipótesis. No sustituye a la verificación.',
             '**Estructura los prompts de investigación con rol, alcance, objetivo, requisito de cita y formato de salida.** Ejemplo: "Eres un investigador de revisión sistemática. Analiza solo artículos revisados por pares entre 2020 y 2026. Resume el consenso científico sobre [tema]. Cita cada afirmación con autor, año, revista. Devuelve como tabla: Afirmación | Fuente | Año | Confianza."',
-            '**Usa la verificación cruzada multi-modelo para detectar citas alucinadas.** Ejecuta la misma pregunta de investigación en GPT-5.6, Claude Opus 5 y Gemini 3.1 Pro mediante PromptQuorum. Cualquier cita donde los modelos no coincidan en autor, año o revista requiere verificación manual en Google Scholar o PubMed.',
+            '**Usa el contraste entre modelos para detectar citas dudosas.** Plantea la misma pregunta a GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Carbon mediante PromptQuorum. Toda cita en la que difieran autor, año o revista se comprueba a mano en Google Scholar o PubMed.',
             '**Verifica todas las citas manualmente antes de incluirlas en trabajos académicos.** Cada referencia generada por IA debe comprobarse contra la base de datos fuente. Se han confirmado citas alucinadas en artículos que superaron la revisión por pares en conferencias de élite como NeurIPS 2025.',
           ],
         },
@@ -1570,15 +1305,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
             {
               q: '¿Cuál es la mejor herramienta de IA para investigación académica en 2026?',
-              a: 'Ninguna herramienta individual gana en todas las fases de investigación. Elicit lidera para revisiones bibliográficas estructuradas y extracción de datos de PDFs desde su base de datos de más de 138M de artículos. Consensus lidera para síntesis rápida de evidencia con su Consensus Meter (Sí/No/Posiblemente). Perplexity lidera para investigación exploratoria rápida y ampliamente citada a través de fuentes académicas y web. El flujo de trabajo de mayor calidad usa los tres secuencialmente.',
+              a: 'Ninguna herramienta sirve para todas las fases. Elicit encaja en revisiones estructuradas y extracción de datos sobre más de 138M de artículos. Consensus, en resúmenes rápidos de evidencia con su Consensus Meter. Perplexity, en la exploración de fuentes web y académicas. Usarlas en secuencia y comprobar las fuentes funciona mejor que confiar en una.',
             },
             {
               q: '¿Qué tan precisa es la salida de investigación generada por IA?',
-              a: 'La precisión varía según la tarea y el modelo. Las mejores tasas de alucinación para resúmenes de texto son del 1,3–4,1 %. Para preguntas de conocimiento general, la media entre modelos es del 9,2 %. Los dominios legal y médico alcanzan el 18,7 % y el 15,6 %. En enero de 2026, GPTZero confirmó más de 100 citas alucinadas en 53 artículos de NeurIPS 2025 que superaron la revisión por pares — lo que significa que los errores de IA no siempre son detectados por revisores expertos.',
+              a: 'Depende de la tarea y del modelo. OpenAI indica tasas de alucinación del 33 % para o3 y del 48 % para o4-mini en PersonQA, y el ranking de resúmenes de Vectara empieza en 1,8 %. En enero de 2026, GPTZero informó de 100 citas alucinadas en artículos aceptados en NeurIPS 2025: la revisión experta no detecta todos los errores.',
             },
             {
               q: '¿Cuántos artículos académicos puede procesar una IA a la vez?',
-              a: 'Depende de la ventana de contexto del modelo. GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic) y Gemini 3.1 Pro (Google DeepMind) manejan actualmente ~800 páginas académicas estándar por sesión (1M tokens de contexto cada uno). Para corpus más grandes, se requiere un pipeline RAG con base de datos vectorial.',
+              a: 'Depende de la ventana de contexto. GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Carbon indican cerca de 1M tokens cada uno, unas 800 páginas académicas como estimación. Para colecciones mayores, usa un pipeline RAG con base de datos vectorial.',
             },
             {
               q: '¿Es seguro citar referencias generadas por IA en artículos académicos?',
@@ -1586,11 +1321,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '¿Funciona de manera diferente la asistencia de investigación con IA fuera de los EE. UU.?',
-              a: 'Sí. Los investigadores europeos deben cumplir los requisitos de transparencia de la Ley de IA de la UE para trabajos asistidos por IA. Las instituciones chinas usan principalmente Qwen3 (Alibaba) y DeepSeek, que tienen un procesamiento de tokens más rápido para literatura en idioma CJK. Los investigadores japoneses bajo las directrices de gobernanza de datos de METI suelen usar modelos locales basados en Ollama — Llama 4 8B se ejecuta localmente con 8 GB de RAM, sin que los datos salgan de la infraestructura de la institución.',
+              a: 'Las herramientas son parecidas, pero cambian las normas y la disponibilidad. En la UE revisa el RGPD y las normas de declaración de IA de tu institución. En China son habituales Qwen y DeepSeek. Si los datos no pueden salir de la institución, un modelo como Llama 3.1 8B funciona en local con Ollama con al menos 8 GB de RAM.',
             },
             {
               q: '¿Qué temperatura debo usar para tareas de investigación con IA?',
-              a: 'Establece la temperatura en 0,0–0,1 para la generación de citas — la salida determinista minimiza la variación de tokens que podría corromper el nombre de un autor o un DOI. Usa 0,1–0,3 para resúmenes donde importa la redacción natural. Reserva 0,7–0,9 solo para lluvia de ideas de hipótesis donde la salida diversa es el objetivo.',
+              a: 'Si el modelo admite temperatura, usa 0,0–0,1 para citas, 0,1–0,3 para resumir y 0,7–0,9 solo para lluvia de ideas. Varios modelos de razonamiento actuales rechazan una temperatura propia, y ningún valor impide las citas inventadas.',
             },
             {
               q: '¿Qué es Elicit y cómo funciona?',
@@ -1598,7 +1333,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '¿Pueden las herramientas de investigación con IA acceder a artículos detrás de muros de pago?',
-              a: 'La mayoría de las herramientas de investigación con IA (Elicit, Consensus, Semantic Scholar) usan bases de datos de artículos de acceso abierto. No pueden acceder a artículos detrás de muros de pago institucionales a menos que subas los PDFs directamente. NotebookLM (Google) y Elicit admiten cargas de PDFs para preguntas y respuestas basadas en fuentes sobre artículos a los que tienes acceso.',
+              a: 'Muchas herramientas indexan títulos y resúmenes de artículos de pago, pero el texto completo suele limitarse al acceso abierto o a acuerdos con editoriales. Para preguntar sobre un artículo al que tienes acceso, sube el PDF; NotebookLM y Elicit lo admiten.',
             },
             {
               q: '¿Cómo detecto una cita alucinada?',
@@ -1608,16 +1343,24 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: '¿Es Perplexity AI fiable para investigación académica?',
               a: 'Perplexity AI es fiable para investigación exploratoria — mapear un tema, identificar investigadores clave y encontrar fuentes relevantes para investigar más. No es fiable como fuente final de citas porque busca en la web, incluidas fuentes no revisadas por pares. Usa Perplexity para descubrimiento, luego verifica cualquier afirmación específica usando Elicit, Semantic Scholar o búsqueda directa en base de datos antes de citar.',
             },
+            {
+              q: '¿Existe una IA que nunca alucine citas?',
+              a: 'No. Las herramientas que recuperan de una base de artículos inventan menos referencias que un chatbot que responde de memoria, pero pueden leer mal un trabajo o asociarlo a la afirmación equivocada. Abre cada fuente, comprueba autor, año y DOI, y confirma que el texto respalda la frase.',
+            },
           ],
         },
         sources: {
           title: 'Fuentes y lecturas adicionales',
           items: [
             '[Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompting Techniques"](https://arxiv.org/abs/2406.06608) — cataloga más de 58 técnicas de prompting aplicables a flujos de trabajo de investigación',
-            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — primeros casos documentados de citas alucinadas que entraron en las actas de conferencias de élite',
+            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — citas alucinadas halladas en artículos aceptados en NeurIPS',
             '[Federal Reserve Bank of St. Louis, 2025. "The Impact of Generative AI on Work Productivity"](https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity) — los trabajadores que usan IA informan de un 33 % más de productividad por hora asistida por IA',
             '[Vectara Hallucination Evaluation Model (HHEM)](https://huggingface.co/vectara/hallucination_evaluation_model) — modelo de código abierto y tabla de clasificación para medir las tasas de alucinación de los LLMs en diferentes dominios',
             '[Elicit Research Documentation](https://elicit.com/research) — documentación técnica de la búsqueda semántica de Elicit y la metodología de extracción estructurada',
+            '[Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) – tasas de alucinación de modelos al resumir documentos',
+            '[OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) – resultados de alucinación en PersonQA',
+            '[Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) – cómo influye la posición en entradas largas',
+            '[Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) – obtener referencias directamente de una base bibliográfica',
           ],
         },
       },
@@ -1628,12 +1371,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       heroImage: '/images/ai-powered-research-overview-hero-ar.webp',
       title: 'البحث بالذكاء الاصطناعي: الأدوات ومعدلات الهلوسة وسير عمل التحقق',
-      intro: 'تُقلِّل أدوات البحث بالذكاء الاصطناعي وقت مراجعة الأدبيات من أسابيع إلى ساعات — لكنها تُقدِّم خطرًا حرجًا: اقتباسات مُهلوَسة تجتاز مراجعة الأقران. أكّد GPTZero أكثر من 100 مرجع مُختلَق في أوراق NeurIPS 2025 اجتازت تدقيق مراجعين متعددين. سير العمل الموثوق يُوجِّه كل مرحلة بحثية إلى الأداة الصحيحة (Elicit للاستخراج، Consensus للتوليف، scite.ai للتحقق) ويتحقق من الادعاءات الواقعية في نموذجين مستقلين على الأقل قبل الثقة بها.',
+      intro: 'يمكن لأدوات البحث بالذكاء الاصطناعي تقليص وقت البحث في الأدبيات وفرزها، لكنها تضيف خطرًا: اقتباسات تبدو حقيقية وهي ليست كذلك. أبلغت GPTZero عن 100 اقتباس مُهلوَس مؤكد في أوراق قُبلت في NeurIPS 2025. المسار الأكثر أمانًا يسند كل مرحلة إلى أداة مناسبة (Elicit للاستخراج، وConsensus للتوليف، وscite.ai لسياق الاقتباس) ويتحقق من كل مرجع في مصدره.',
       publishDate: '2026-03-23',
-      dateModified: '2026-08-29',
-      readTime: '٩ دقائق للقراءة',
+      dateModified: '2026-12-13',
+      readTime: '10 دقائق للقراءة',
       seoTitle: 'البحث بـ ⁨AI⁩: تحقق من الاقتباسات وتجنب الهلوسة',
-      metaDescription: 'قلِّل مراجعة الأدبيات من أسابيع إلى ساعات. ⁨Elicit⁩ و⁨Consensus⁩ و⁨scite.ai⁩ يكتشفون نسبة الهلوسة (⁨9.2%⁩) ويتحققون من الاقتباسات تلقائيًا.',
+      metaDescription: 'لا يضمن أي ذكاء اصطناعي صحة الاقتباسات. قارن Elicit وConsensus وscite.ai وأدوات فحص المراجع، واطّلع على معدلات الهلوسة المقاسة وتحقق من كل مصدر.',
       educationalLevel: 'متوسط',
       schema: {
         '@context': 'https://schema.org',
@@ -1641,9 +1384,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         url: 'https://www.promptquorum.com/ar/prompt-engineering/ai-powered-research',
         inLanguage: 'ar',
         headline: 'البحث بالذكاء الاصطناعي: الأدوات ومعدلات الهلوسة وسير عمل التحقق',
-        description: 'تُقلِّل أدوات البحث بالذكاء الاصطناعي وقت مراجعة الأدبيات من أسابيع إلى ساعات — لكن معدلات الهلوسة البالغة 9.2٪ تجعل سير عمل التحقق إلزامية. يغطي Elicit وConsensus وPerplexity وscite.ai والتحقق المتبادل متعدد النماذج وأُطر التعليمات للبحث.',
+        description: 'تُسرّع أدوات البحث بالذكاء الاصطناعي العمل على الأدبيات، لكن لا يضمن أي نموذج صحة الاقتباسات. تشمل المقالة Elicit وConsensus وPerplexity وscite.ai وأدوات فحص المراجع والمقارنة بين النماذج.',
         datePublished: '2026-03-23',
-        dateModified: '2026-08-29',
+        dateModified: '2026-12-13',
         author: {
           '@type': 'Person',
           name: 'Hans Kuepper',
@@ -1666,137 +1409,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '@type': 'SoftwareApplication', name: 'Perplexity AI' },
           { '@type': 'SoftwareApplication', name: 'scite.ai' },
           { '@type': 'SoftwareApplication', name: 'NotebookLM' },
-          { '@type': 'SoftwareApplication', name: 'GPT-5.6' },
-          { '@type': 'SoftwareApplication', name: 'Claude Opus 5' },
-          { '@type': 'SoftwareApplication', name: 'Gemini 3.1 Pro' },
+          { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra' },
+          { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5' },
+          { '@type': 'SoftwareApplication', name: 'Gemini 4 Carbon' },
           { '@type': 'Organization', name: 'PromptQuorum' },
         ],
         'proficiencyLevel': 'متوسط',
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        inLanguage: 'ar',
-        name: 'كيفية استخدام الذكاء الاصطناعي للبحث بنتائج موثَّقة',
-        step: [
-          {
-            '@type': 'HowToStep',
-            position: 1,
-            name: 'استخدام Perplexity لرسم خريطة المشهد الموضوعي',
-            text: 'ابدأ بـ Perplexity AI للبحث الاستكشافي ورسم خريطة الموضوع عبر المصادر الأكاديمية والإلكترونية.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 2,
-            name: 'استخدام Elicit للعثور على الأوراق البحثية واستخراج البيانات',
-            text: 'استخدم Elicit للبحث الدلالي في أكثر من 138 مليون ورقة بحثية واستخراج جداول البيانات المنظمة من ملفات PDF.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 3,
-            name: 'استخدام Consensus للتحقق من الاتفاق العلمي',
-            text: 'استخدم Consensus لتوليف الأدلة وتقييم الإجماع العلمي حول فرضيتك الرئيسية.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 4,
-            name: 'التحقق من الادعاءات في نماذج متعددة',
-            text: 'شغِّل سؤالك البحثي في GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro في آنٍ واحد لاكتشاف الهلوسة.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 5,
-            name: 'استخدام scite.ai للتحقق من عدم سحب الاقتباسات',
-            text: 'استخدم scite.ai لتأكيد أن اقتباساتك الرئيسية لم تُسحَب ولم تتناقض معها أبحاث لاحقة.',
-          },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ar',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'ما هي أفضل أداة ذكاء اصطناعي للبحث الأكاديمي في 2026؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'لا توجد أداة منفردة تفوز في جميع مراحل البحث. Elicit يتصدر لمراجعات الأدبيات المنظمة واستخراج البيانات من ملفات PDF من قاعدة بيانات تضم أكثر من 138 مليون ورقة. Consensus يتصدر للتوليف السريع للأدلة بمؤشر Consensus Meter (نعم/لا/ربما). Perplexity يتصدر للبحث الاستكشافي السريع الموسع المصادر. سير العمل الأعلى جودة يستخدم الثلاثة بالتسلسل.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'ما مدى دقة مخرجات البحث التي يولِّدها الذكاء الاصطناعي؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'الدقة تتفاوت حسب المهمة والنموذج. أفضل معدلات الهلوسة في ملخصات النصوص هي 1.3 إلى 4.1٪. لأسئلة المعرفة العامة، المتوسط عبر النماذج هو 9.2٪. المجالات القانونية والطبية تصل إلى 18.7٪ و15.6٪ على التوالي. في يناير 2026، أكد GPTZero أكثر من 100 اقتباس مُهلوَس في 53 ورقة من NeurIPS 2025 اجتازت مراجعة الأقران.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'كم عدد الأوراق الأكاديمية التي يستطيع الذكاء الاصطناعي معالجتها في وقت واحد؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'يعتمد على نافذة سياق النموذج. تعالج GPT-5.6 (OpenAI) وClaude Opus 5 (Anthropic) وGemini 3.1 Pro (Google DeepMind) حاليًا جميعها ~800 صفحة أكاديمية قياسية في جلسة (نافذة سياق بحجم مليون رمز لكل منها). للمجموعات الأكبر من ذلك، يُلزَم بخط أنابيب RAG مع قاعدة بيانات متجهية.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'هل من الآمن الاستشهاد بمراجع يولِّدها الذكاء الاصطناعي في الأوراق الأكاديمية؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'لا — ليس بدون تحقق. تولِّد نماذج الذكاء الاصطناعي اقتباسات تبدو موثوقة يمكن أن تحتوي مؤلفين خاطئين أو أحجامًا خاطئة أو معرِّفات DOI غير صحيحة. يجب التحقق من كل اقتباس يولِّده الذكاء الاصطناعي في قاعدة البيانات المصدرية (Google Scholar وPubMed وarXiv) قبل إدراجه في أعمال أكاديمية.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'هل تعمل مساعدة البحث بالذكاء الاصطناعي بشكل مختلف خارج الولايات المتحدة؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'نعم. يجب على الباحثين الأوروبيين الامتثال لمتطلبات الشفافية في قانون الذكاء الاصطناعي الأوروبي للأعمال المدعومة بالذكاء الاصطناعي. المؤسسات الصينية تستخدم أساسًا Qwen3 (Alibaba) وDeepSeek. الباحثون اليابانيون تحت توجيهات حوكمة بيانات METI يستخدمون عادةً نماذج محلية قائمة على Ollama — Llama 4 8B يعمل محليًا بـ 8 GB RAM، دون خروج بيانات من البنية التحتية للمؤسسة.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'ما درجة الحرارة (Temperature) التي يجب استخدامها لمهام البحث بالذكاء الاصطناعي؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'اضبط درجة الحرارة على 0.0 إلى 0.1 لتوليد الاقتباسات — المخرجات الحتمية تُقلِّل تباين الرموز الذي يمكن أن يُفسِد اسم مؤلف أو معرِّف DOI. استخدم 0.1 إلى 0.3 للملخصات حيث تهم الصياغة الطبيعية. احتفظ بـ 0.7 إلى 0.9 فقط لعصف أفكار الفرضيات حيث المخرجات المتنوعة هي الهدف.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'ما هو Elicit وكيف يعمل؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Elicit هو مساعد بحث بالذكاء الاصطناعي يستخدم البحث الدلالي في أكثر من 138 مليون ورقة أكاديمية و545 ألف تجربة سريرية. على عكس البحث بالكلمات المفتاحية، يُطابق الأوراق بالتشابه المفهومي. وظيفته الرئيسية هي استخراج البيانات المنظمة — استخراج المنهجية وحجم العينة والنتائج مباشرةً من نص PDF الكامل في جدول مقارن.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'هل تستطيع أدوات البحث بالذكاء الاصطناعي الوصول إلى الأوراق خلف الجدران المدفوعة؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'معظم أدوات البحث بالذكاء الاصطناعي (Elicit وConsensus وSemantic Scholar) تستخدم قواعد بيانات المقالات المفتوحة المصدر. لا تستطيع الوصول إلى المقالات خلف الجدران المدفوعة المؤسسية إلا إذا رفعت ملفات PDF مباشرةً. NotebookLM (Google) وElicit يدعمان رفع PDF للأسئلة والأجوبة المستندة إلى المصادر على الأوراق التي تملك حق الوصول إليها.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'كيف أكتشف اقتباسًا مُهلوَسًا؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'شغِّل الاقتباس في Google Scholar أو PubMed. تحقق من أن أسماء المؤلفين والمجلة والحجم والسنة ومعرِّف DOI تتطابق تمامًا. استخدم scite.ai للتأكد من أن الورقة لها نشاط اقتباسات — صفر اقتباسات في ورقة يُزعَم أنها مؤثرة هي إشارة تحذير. تحقق بنموذج ذكاء اصطناعي ثانٍ: إذا أعاد تفاصيل مؤلف أو مجلة مختلفة، تتطلب كلتا النسختين تحققًا يدويًا.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'هل Perplexity AI موثوق للبحث الأكاديمي؟',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Perplexity AI موثوق للبحث الاستكشافي — رسم خريطة موضوع وتحديد باحثين رئيسيين وإيجاد مصادر ذات صلة لمزيد من الاستقصاء. ليس موثوقًا كمصدر نهائي للاقتباسات لأنه يبحث في الويب بما يشمل مصادر غير مراجَعة من الأقران. استخدم Perplexity للاكتشاف، ثم تحقق من أي ادعاء محدد باستخدام Elicit أو Semantic Scholar أو البحث المباشر في قاعدة البيانات قبل الاستشهاد.',
-            },
-          },
-        ],
       },
       itemListSchema: {
         '@context': 'https://schema.org',
@@ -1806,11 +1424,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'description': 'مقارنة أدوات البحث بالذكاء الاصطناعي للاكتشاف والاستخراج والتوليف والتحقق من الاقتباسات',
         'numberOfItems': 6,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': 'أكثر من 138 مليون ورقة. استخراج بيانات منظمة من ملفات PDF. الطبقة المجانية: 5000 رصيد/شهر.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '~200 مليون ورقة. توليف الأدلة بمؤشر Consensus Meter (نعم/لا/ربما). طبقة مجانية محدودة.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': 'أكثر من 200 مليون ورقة. اكتشاف الأوراق وبيانات الاستشهاد وملخصات TLDR. مجاني تمامًا.' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': '138M+ ورقة. استخراج بيانات منظمة من PDF. البحث مجاني في خطة Basic.' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '400M+ ورقة (رقم المزود). توليف الأدلة عبر Consensus Meter. طبقة مجانية محدودة.' },
+          { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': '214M+ ورقة. اكتشاف الأوراق ورسوم الاقتباس وملخصات TLDR. مجاني بالكامل.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Perplexity AI', 'description': 'الويب + الأكاديمي. إجابات مستشهد بها في الوقت الفعلي، استكشاف واسع. طبقة مجانية محدودة.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': 'أكثر من 1.2 مليار بيان استشهاد. تحليل الدعم/التناقض/الإشارة. طبقة مجانية محدودة.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': '1.6B+ اقتباس مفهرس. تحليل الدعم/التعارض/الإشارة. تجربة 7 أيام ثم مدفوع.' },
           { '@type': 'ListItem', 'position': 6, 'name': 'NotebookLM', 'description': 'مستندات مرفوعة. أسئلة وأجوبة مستندة إلى المصادر في ملفاتك الخاصة. مجاني/Plus.' },
         ],
       },
@@ -1819,13 +1437,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'النقاط الرئيسية',
           isTldr: true,
           items: [
-            'تُقلِّل أدوات البحث بالذكاء الاصطناعي وقت مراجعة الأدبيات من أسابيع إلى ساعات — لكنها تتطلب سير عمل منظمة ومحددة الأطوار لإنتاج مخرجات دقيقة',
-            'معدل هلوسة الذكاء الاصطناعي المتوسط هو 9.2٪ للمعرفة العامة؛ 18.7٪ للمسائل القانونية؛ 48٪ لـ OpenAI o4-mini في PersonQA — لا نموذج محصَّن',
+            'يمكن لأدوات البحث بالذكاء الاصطناعي تسريع مراجعة الأدبيات، لكنها تحتاج مسارًا لكل مرحلة وفحصًا للمصادر',
+            'معدلات الهلوسة تعتمد على المهمة والمعيار: تذكر OpenAI ‏33% لنموذج o3 و48% لنموذج o4-mini في PersonQA',
             'استخدم Elicit لاستخراج البيانات المنظمة، وConsensus لتوليف الأدلة، وPerplexity للاستكشاف، وscite.ai للتحقق من الاقتباسات',
-            'التحقق المتبادل متعدد النماذج (GPT-5.6 + Claude Opus 5 + Gemini 3.1 Pro) يكتشف الهلوسة التي تفوتها سير عمل النموذج الواحد',
-            'اضبط درجة الحرارة (T) على 0.0 إلى 0.2 لتوليد الاقتباسات؛ استخدم 0.7 إلى 0.9 فقط لعصف الفرضيات',
-            'تشترك GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro الآن جميعها في نافذة سياق بحجم مليون رمز، قادرة على معالجة أكثر من 800 صفحة أكاديمية في جلسة واحدة',
-            'اجتازت أكثر من 100 اقتباس مُهلوَس مراجعة الأقران في NeurIPS 2025 — التحقق من البحث بالذكاء الاصطناعي ليس اختياريًا',
+            'المقارنة بين النماذج (GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon) تكشف تعارضات يخفيها النموذج الواحد',
+            'إذا كان النموذج يقبل درجة الحرارة (T) فاستخدم 0.0–0.2 للاقتباسات؛ بعض نماذج الاستدلال الحالية لا تقبلها',
+            'تذكر وثائق API لكل من GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Carbon نافذة سياق تقارب مليون رمز',
+            'وجدت GPTZero ‏100 اقتباس مُهلوَس في أوراق مقبولة في NeurIPS 2025، فالتحقق ضروري',
           ],
         },
         quickFacts: {
@@ -1836,10 +1454,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Elicit يغطي أكثر من 138 مليون ورقة و545 ألف تجربة سريرية بالبحث الدلالي (لا بالكلمات المفتاحية)',
-            'معدل هلوسة الذكاء الاصطناعي المتوسط: 9.2٪ للمعرفة العامة، 18.7٪ للمسائل القانونية، 48٪ لـ o4-mini في PersonQA',
-            'اجتازت أكثر من 100 اقتباس مُهلوَس مراجعة الأقران في NeurIPS 2025 (مؤتمر تعلم الآلة النخبوي، معدل قبول 24.52٪)',
-            'نافذة السياق البالغة مليون رمز لـ Gemini 3.1 Pro تعالج ~800 صفحة أكاديمية في جلسة؛ GPT-5.6 يعالج ~100، وClaude ~160',
-            'درجة الحرارة 0.0 إلى 0.1 لتوليد الاقتباسات؛ 0.7 إلى 0.9 فقط لعصف الفرضيات',
+            'معدلات الهلوسة في PersonQA وفق بطاقة نظام OpenAI: ‏o3 ‏33%، وo4-mini ‏48%',
+            '100 اقتباس مُهلوَس في أوراق قُبلت في NeurIPS 2025 (GPTZero؛ معدل القبول في المسار الرئيسي 24.52%)',
+            'يستوعب GPT-6.3 Astra (1.05 مليون رمز) وClaude Opus 5.5 وGemini 4 Carbon (مليون لكل منهما) مئات الصفحات دفعة واحدة',
+            'حيث تتوفر درجة الحرارة: 0.0–0.1 للاقتباسات، و0.7–0.9 للعصف الذهني فقط',
             'اكتشف التحقق المتبادل متعدد النماذج هلوسة في 8 من 30 اقتباس اختباري في اختبارات PromptQuorum',
           ],
         },
@@ -1861,45 +1479,45 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'الأداة الصحيحة لكل مرحلة بحثية',
           content: [
             '**لا توجد أداة بحث واحدة بالذكاء الاصطناعي تتعامل بشكل جيد مع جميع مراحل البحث — سير العمل الأعلى جودة تُوجِّه كل مهمة إلى الأداة الأفضل تصميمًا لها.**',
-            'Elicit ([elicit.com](https://elicit.com)) يستخدم البحث الدلالي في أكثر من 138 مليون ورقة أكاديمية و545 ألف تجربة سريرية لاستخراج بيانات منظمة مباشرةً من ملفات PDF — منهجيات وأحجام عينات ونتائج — دون الحاجة إلى مطابقة كلمات مفتاحية. Consensus ([consensus.app](https://consensus.app)) يبحث في ~200 مليون ورقة ويعيد "مؤشر Consensus" الذي يلخص الاتفاق العلمي (نعم/لا/ربما) حول سؤال محدد. Perplexity AI يوفر أسرع الإجابات المستشهد بها للأغراض العامة عبر الويب المفتوح والأدبيات الأكاديمية، مما يجعله الأمثل للمراحل الاستكشافية.',
+            'يبحث Elicit ‏([elicit.com](https://elicit.com)) في أكثر من 138 مليون ورقة أكاديمية و545 ألف تجربة سريرية، ويستخرج المنهجيات وأحجام العينات والنتائج في جداول. ويذكر Consensus ‏([consensus.app](https://consensus.app)) أن فهرسه يضم أكثر من 400 مليون ورقة، ويعرض "Consensus Meter" الذي يلخص مدى الاتفاق حول سؤال بنعم أو لا. أما Perplexity AI فيقدم إجابات موثقة من الويب والمصادر الأكاديمية، وهو مناسب للمرحلة الاستكشافية.',
           ],
           columns: ['الأداة', 'قاعدة البيانات', 'الوظيفة الرئيسية', 'الطبقة المجانية'],
           rows: [
             {
               'الأداة': '[Elicit](https://elicit.com)',
-              'قاعدة البيانات': 'أكثر من 138 مليون ورقة + 545 ألف تجربة',
-              'الوظيفة الرئيسية': 'استخراج البيانات المنظمة من ملفات PDF',
-              'الطبقة المجانية': 'نعم (5000 رصيد/شهر)',
+              'قاعدة البيانات': '138M+ ورقة + 545K تجربة',
+              'الوظيفة الرئيسية': 'استخراج بيانات منظمة من ملفات PDF',
+              'الطبقة المجانية': 'Basic: بحث مجاني وتقارير محدودة',
             },
             {
               'الأداة': '[Consensus](https://consensus.app)',
-              'قاعدة البيانات': '~200 مليون ورقة',
-              'الوظيفة الرئيسية': 'توليف الأدلة بمؤشر Consensus Meter',
-              'الطبقة المجانية': 'نعم (محدود)',
+              'قاعدة البيانات': '400M+ ورقة (رقم المزود)',
+              'الوظيفة الرئيسية': 'توليف الأدلة عبر Consensus Meter',
+              'الطبقة المجانية': 'نعم (محدودة)',
             },
             {
               'الأداة': '[Semantic Scholar](https://www.semanticscholar.org)',
-              'قاعدة البيانات': 'أكثر من 200 مليون ورقة',
-              'الوظيفة الرئيسية': 'اكتشاف الأوراق وبيانات الاستشهاد وملخصات TLDR',
-              'الطبقة المجانية': 'مجاني تمامًا',
+              'قاعدة البيانات': '214M+ ورقة',
+              'الوظيفة الرئيسية': 'اكتشاف الأوراق ورسوم الاقتباس وملخصات TLDR',
+              'الطبقة المجانية': 'مجاني بالكامل',
             },
             {
               'الأداة': '[Perplexity AI](https://www.perplexity.ai)',
               'قاعدة البيانات': 'الويب + الأكاديمي',
-              'الوظيفة الرئيسية': 'إجابات مستشهد بها في الوقت الفعلي، استكشاف واسع',
-              'الطبقة المجانية': 'نعم (محدود)',
+              'الوظيفة الرئيسية': 'إجابات موثقة فورية واستكشاف واسع',
+              'الطبقة المجانية': 'نعم (محدودة)',
             },
             {
               'الأداة': '[scite.ai](https://scite.ai)',
-              'قاعدة البيانات': 'أكثر من 1.2 مليار بيان استشهاد',
-              'الوظيفة الرئيسية': 'تحليل الدعم/التناقض/الإشارة',
-              'الطبقة المجانية': 'نعم (محدود)',
+              'قاعدة البيانات': '1.6B+ اقتباس مفهرس',
+              'الوظيفة الرئيسية': 'تحليل الدعم / التعارض / الإشارة',
+              'الطبقة المجانية': 'لا: تجربة 7 أيام، من 12$ شهريًا بالدفع السنوي',
             },
             {
               'الأداة': '[NotebookLM (Google)](https://notebook.google)',
               'قاعدة البيانات': 'مستندات مرفوعة',
-              'الوظيفة الرئيسية': 'أسئلة وأجوبة مستندة إلى المصادر في ملفاتك الخاصة',
-              'الطبقة المجانية': 'مجاني/طبقة Plus',
+              'الوظيفة الرئيسية': 'أسئلة وأجوبة على ملفاتك',
+              'الطبقة المجانية': 'مجاني / خطة Plus',
             },
           ],
           items: [
@@ -1912,38 +1530,69 @@ export const article: Partial<Record<Language, PEArticle>> = {
         hallucinationRisk: {
           title: 'مشكلة الهلوسة في الذكاء الاصطناعي للبحث',
           content: [
-            '**تُهلوِس أنظمة الذكاء الاصطناعي اقتباسات وتختلق إحصاءات — وهذه الأخطاء تجتاز مراجعة الأقران.** حلَّل GPTZero 4841 ورقة مقبولة في NeurIPS 2025 (مؤتمر التعلم الآلي النخبوي، معدل قبول 24.52٪) ووجد أكثر من 100 اقتباس مُهلوَس مؤكَّد في 53 ورقة، كلها اجتازت مراجعة أقران متعددين.',
+            '**قد تختلق أنظمة الذكاء الاصطناعي اقتباسات وإحصاءات، ويمر بعض هذه الأخطاء من مراجعة الأقران.** حلّلت GPTZero ‏4,841 من الأوراق المقبولة في NeurIPS 2025 وأبلغت عن 100 اقتباس مُهلوَس مؤكد في أكثر من 50 ورقة منها.',
             'تتفاوت معدلات الهلوسة تفاوتًا كبيرًا حسب المجال وتعقيد المهمة:',
           ],
           columns: ['المجال', 'معدل الهلوسة'],
           rows: [
-            { 'المجال': 'أسئلة المعرفة العامة', 'معدل الهلوسة': '9.2٪ (متوسط عبر النماذج)' },
-            { 'المجال': 'المعلومات القانونية', 'معدل الهلوسة': '18.7٪ (النماذج الرئيسية)' },
-            { 'المجال': 'الاستفسارات الطبية/الصحية', 'معدل الهلوسة': '15.6٪ (المتوسط العام)' },
-            { 'المجال': 'ملخصات النصوص (أفضل النماذج)', 'معدل الهلوسة': '1.3 إلى 4.1٪' },
-            { 'المجال': 'OpenAI o4-mini في معيار PersonQA', 'معدل الهلوسة': '48٪' },
+            {
+              'المجال': 'التلخيص: أدنى معدل في ترتيب Vectara',
+              'معدل الهلوسة': '1.8%',
+            },
+            {
+              'المجال': 'التلخيص: Claude Opus 5.5 (Vectara)',
+              'معدل الهلوسة': '9.9%',
+            },
+            {
+              'المجال': 'التلخيص: Gemini 3.1 Pro (Vectara)',
+              'معدل الهلوسة': '10.4%',
+            },
+            {
+              'المجال': 'حقائق عن أشخاص: OpenAI o3 (PersonQA)',
+              'معدل الهلوسة': '33%',
+            },
+            {
+              'المجال': 'حقائق عن أشخاص: OpenAI o4-mini (PersonQA)',
+              'معدل الهلوسة': '48%',
+            },
           ],
-          blockquote: '**بعبارات بسيطة:** مساعد بحث بالذكاء الاصطناعي بمعدل هلوسة 9.2٪ سيختلق ما يقارب اقتباسًا واحدًا من كل 11 يولِّدها. في ورقة بحثية بـ 40 اقتباسًا، هذا 3 إلى 4 مراجع مختلَقة — كافية لسحب نشر. نمط الفشل الرئيسي هو الثقة. النماذج اللغوية الكبيرة لا تُعبِّر عن عدم اليقين بما يتناسب مع دقتها. الاقتباس المُهلوَس يبدو مطابقًا تمامًا للاقتباس الحقيقي — نفس الشكل وأسماء المجلات الموثوقة وتركيبات المؤلفين المتسقة.',
+          blockquote: '**بعبارات بسيطة:** معدل الهلوسة يخص مهمة واحدة ومجموعة اختبار واحدة. تقيس Vectara ما إذا كان الملخص يضيف معلومات غير موجودة في المستند، ويطرح PersonQA أسئلة عن أشخاص. ولا يخبرك أي منهما بعدد اقتباساتك الخاطئة، فتحقق من كل واحد.',
         },
         multiModelCheck: {
           title: 'كيفية التحقق من نتائج البحث بالذكاء الاصطناعي: التحقق المتبادل متعدد النماذج',
           content: [
-            '**التحقق المتبادل متعدد النماذج — تشغيل نفس السؤال البحثي في GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro في آنٍ واحد — يكتشف الهلوسة التي تفوتها سير عمل النموذج الواحد، لأن النماذج المستقلة نادرًا ما تختلق نفس الادعاء الكاذب المحدد.**',
-            'المنطق التحقيقي إحصائي: حين تتفق ثلاثة نماذج مدرَّبة باستقلالية على اقتباس ما، احتمال أن الثلاثة قد هلوسوا نفس المؤلف ونفس المجلة ونفس الحجم ونفس السنة هو احتمال ضئيل. حين لا تتفق، هذا التباين إشارة صريحة للتحقق اليدوي.',
-            'PromptQuorum هي أداة إرسال ذكاء اصطناعي متعددة النماذج ترسل تعليمة إلى موفِّري ذكاء اصطناعي متعددين في آنٍ واحد وتعيد جميع الإجابات جنبًا إلى جنب. لسير عمل البحث، هذا يعني تشغيل اقتباس أو ادعاء واقعي في GPT-5.6 (OpenAI) وClaude Opus 5 (Anthropic) وGemini 3.1 Pro (Google DeepMind) في إرسال واحد — ومراجعة أين تتقارب النماذج الثلاثة أو تتباعد.',
+            '**المقارنة بين النماذج (طرح السؤال البحثي نفسه على GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Carbon) تكشف تعارضات تخفيها الإجابة الواحدة.**',
+            'المنطق بسيط: إذا اختلفت النماذج في المؤلف أو السنة أو المجلة فأحدها على الأقل مخطئ وتعرف أين تبحث. أما الاتفاق فإشارة إيجابية ضعيفة فقط؛ فالنماذج المدربة على بيانات متداخلة قد تكرر الخطأ نفسه، لذا تحتاج الاقتباسات المتفق عليها أيضًا إلى فحص في قاعدة بيانات.',
+            'PromptQuorum أداة إرسال متعددة النماذج ترسل موجهًا واحدًا إلى عدة مزودين للذكاء الاصطناعي في آن واحد وتعرض الإجابات جنبًا إلى جنب. في البحث يمكنك إرسال اقتباس أو ادعاء إلى نماذج من OpenAI وAnthropic وGoogle دفعة واحدة ومعرفة أين تتفق وأين تختلف.',
             '**مُختبَر في PromptQuorum — 30 تعليمة اقتباس بحثية عبر ثلاثة نماذج:** اتفق النماذج الثلاثة (GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro) على نفس شكل الاقتباس ومعرِّف DOI في 22 من أصل 30 حالة. في 8 حالات، أنتج نموذج واحد على الأقل اسم مؤلف أو حجم مجلة مختلفًا — الـ 8 حالات أُكِّدت كهلوسة في التحقق اليدوي مقابل Google Scholar.',
           ],
           items: [
-            '**التوليد** — اطلب من نموذج (مثل Claude Opus 5) إنتاج ملخص أدبيات مع اقتباسات',
-            '**التحقق المتبادل** — أرسل نفس السؤال إلى GPT-5.6 وGemini 3.1 Pro عبر PromptQuorum',
+            '**التوليد** — اطلب من نموذج واحد (مثل Claude Opus 5.5) ملخص أدبيات مع اقتباسات',
+            '**المقارنة** — أرسل السؤال نفسه إلى GPT-6.3 Astra وGemini 4 Carbon عبر PromptQuorum',
             '**تحديد التباينات** — أي اقتباس لا تتفق فيه النماذج على المؤلف أو السنة أو المجلة يتطلب تحققًا يدويًا',
-            '**التحقق من الادعاءات المتقاربة** — استخدم scite.ai لتأكيد أن الاقتباسات المتفَق عليها لم تُسحَب ولم تتناقض معها أبحاث',
+            '**تحقق من المتفق عليه أيضًا** — تأكد من وجود كل مرجع ثم انظر في scite.ai كيف تستشهد به الأبحاث اللاحقة',
           ],
         },
         whyCrossCheckingWorks: {
           title: '🔍 لماذا يعمل التحقق المتبادل',
           content: [
-            'ثلاثة نماذج مدرَّبة باستقلالية نادرًا ما تختلق نفس الادعاء الكاذب المحدد — نفس المؤلف ونفس المجلة ونفس الحجم ونفس السنة. حين يتفق الثلاثة، الاقتباس حقيقي بشبه يقين. حين لا يتفقون، هذا التباين هو إنذار الهلوسة لديك.',
+            'النماذج المدربة بشكل منفصل تختلق غالبًا تفاصيل مختلفة، لذا فإن أي اختلاف في المؤلف أو المجلة أو المجلد أو السنة إنذار مفيد. والتطابق ليس دليلًا: افتح الورقة وتأكد أنها موجودة وأنها تقول ما يُنسب إليها.',
+          ],
+        },
+        citationCheckers: {
+          id: 'citation-checkers',
+          title: 'هل يضمن أي ذكاء اصطناعي صحة الاقتباسات؟ أدوات تفحص المراجع',
+          content: [
+            '**لا. لا يضمن أي من النماذج أو الأدوات في هذه الصفحة أن كل اقتباس حقيقي ومستخدم بشكل صحيح.** الاسترجاع من قاعدة بيانات يقلل الخطر، لكن ورقة حقيقية قد تُربط بادعاء لا تدعمه. وتنطلق [دراسة من 2026 حول تصدير المراجع المتصل بقاعدة بيانات](https://arxiv.org/abs/2602.01686) من أن النماذج اللغوية تختلق الاقتباسات بنسب كبيرة.',
+            'استخدم أداة الفحص بعد الكتابة لا بدلًا من قراءة المصدر. لم تختبر PromptQuorum الأدوات التالية؛ الأوصاف مأخوذة من صفحات مزوديها.',
+          ],
+          columns: ['أداة الفحص', 'ما تفحصه', 'القيود'],
+          rows: [
+            { 'أداة الفحص': '[GPTZero](https://gptzero.me/hallucination-detector)', 'ما تفحصه': 'تشير إلى الاقتباسات المرجح اختلاقها وتقترح مصادر', 'القيود': 'تحتاج مراجعة بشرية؛ أداؤها أقوى بالإنجليزية' },
+            { 'أداة الفحص': '[Citely](https://citely.ai/)', 'ما تفحصه': 'قوائم المراجع مقابل CrossRef وPubMed وarXiv وقواعد أخرى', 'القيود': 'مدفوعة؛ تجربة بـ9$ مع 15 رصيدًا' },
+            { 'أداة الفحص': '[Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)', 'ما تفحصه': 'بيانات DOI وإشعارات سحب الأبحاث', 'القيود': 'مجانية؛ لا تتحقق من دعم الورقة لادعائك' },
+            { 'أداة الفحص': '[scite.ai](https://scite.ai)', 'ما تفحصه': 'هل تدعم الأبحاث اللاحقة الدراسة أم تعارضها', 'القيود': 'مدفوعة بعد تجربة 7 أيام' },
+            { 'أداة الفحص': 'Google Scholar وPubMed وصفحة الناشر', 'ما تفحصه': 'وجود الورقة وما تقوله فعلًا', 'القيود': 'يدوية وأبطأ' },
           ],
         },
         promptStructure: {
@@ -1968,7 +1617,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         promptBadExample: {
           content: [
-            '**تعليمة سيئة:** الأسئلة المفتوحة بدون دور أو متطلبات اقتباس تُنتِج إحصاءات مُهلوَسة:',
+            '**موجه ضعيف:** الأسئلة المفتوحة دون دور أو اشتراط اقتباس قد تنتج إحصاءات مُهلوَسة:',
           ],
           blockquote: 'ماذا تقول الأبحاث عن هلوسة الذكاء الاصطناعي؟',
         },
@@ -1982,14 +1631,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         parameters: {
           title: 'ضبط درجة الحرارة للبحث',
           content: [
-            '**اضبط درجة الحرارة (T) على 0.0 إلى 0.2 لجميع المهام البحثية التي تتطلب دقة واقعية.** درجة الحرارة (T) هي المعامل الفائق المطبَّق على توزيع مخرجات softmax: عند T = 0.0، يختار النموذج الرمز ذا الاحتمال الأعلى في كل خطوة، مما يُنتِج مخرجات حتمية. عند T = 1.0، تصبح المخرجات أكثر تنوعًا — مرغوب للمهام الإبداعية، خطير لتوليد الاقتباسات حيث يمكن لرمز واحد خاطئ تغيير اسم مؤلف أو معرِّف DOI.',
+            '**إذا كان النموذج يسمح بضبط درجة الحرارة (T) فاستخدم 0.0–0.2 للمهام البحثية التي تتطلب دقة.** تقلل القيمة المنخفضة تباين المخرجات لكنها لا تمنع اختلاق اقتباس. وبعض النماذج الحالية، ومنها [Claude Opus 4.7 وما بعده](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide)، تعيد خطأ إذا ضبطت درجة حرارة غير افتراضية.',
           ],
           columns: ['المهمة', 'درجة الحرارة الموصى بها', 'السبب'],
           rows: [
             {
               'المهمة': 'توليد الاقتباسات',
               'درجة الحرارة الموصى بها': '0.0 إلى 0.1',
-              'السبب': 'مخرجات حتمية؛ يُقلِّل تباين الرموز',
+              'السبب': 'تباين أقل بين المحاولات؛ مع بقاء التحقق',
             },
             {
               'المهمة': 'التلخيص',
@@ -2011,7 +1660,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         oneWrongToken: {
           title: '🔍 رمز واحد خاطئ',
           content: [
-            'مع درجة الحرارة 0.7، يمكن لتباين رمز واحد تغيير "Smith 2024" إلى "Smith 2023" أو "Nature" إلى "Nature Methods". لتوليد الاقتباسات، حتى T = 0.2 يُقدِّم مخاطرة غير ضرورية. استخدم T = 0.0 ما لم يكن لديك سبب محدد لعدم ذلك.',
+            'عند درجة حرارة مرتفعة قد يغير رمز واحد "Smith 2024" إلى "Smith 2023" أو "Nature" إلى "Nature Methods". تقلل القيمة المنخفضة هذا التباين، لكن سنة خاطئة قد تظهر حتى عند T = 0.0، والتحقق هو ما يكشفها.',
           ],
         },
         contextWindow: {
@@ -2022,39 +1671,39 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['النموذج', 'نافذة السياق', 'الطاقة الاستيعابية التقريبية للصفحات'],
           rows: [
             {
-              'النموذج': 'GPT-5.6 (OpenAI)',
-              'نافذة السياق': 'مليون رمز',
-              'الطاقة الاستيعابية التقريبية للصفحات': '~800 صفحة أكاديمية قياسية في جلسة',
+              'النموذج': 'GPT-6.3 Astra (OpenAI)',
+              'نافذة السياق': '1.05 مليون رمز',
+              'الطاقة الاستيعابية التقريبية للصفحات': '~800 صفحة (تقدير تقريبي)',
             },
             {
-              'النموذج': 'Claude Opus 5 (Anthropic)',
+              'النموذج': 'Claude Opus 5.5 (Anthropic)',
               'نافذة السياق': 'مليون رمز',
-              'الطاقة الاستيعابية التقريبية للصفحات': '~800 صفحة أكاديمية قياسية في جلسة',
+              'الطاقة الاستيعابية التقريبية للصفحات': '~800 صفحة (تقدير تقريبي)',
             },
             {
-              'النموذج': 'Gemini 3.1 Pro (Google DeepMind)',
+              'النموذج': 'Gemini 4 Carbon (Google DeepMind)',
               'نافذة السياق': 'مليون رمز',
-              'الطاقة الاستيعابية التقريبية للصفحات': '~800 صفحة أكاديمية قياسية في جلسة',
+              'الطاقة الاستيعابية التقريبية للصفحات': '~800 صفحة (تقدير تقريبي)',
             },
           ],
           items: [
-            'تشترك GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro حاليًا جميعها في نافذة سياق بحجم مليون رمز. لمهام البحث التي تضم أقل من 20 ورقة، تعالج النماذج الثلاثة السياق الكامل دون مشاكل. لمراجعات منهجية تغطي 50 إلى 200 ورقة، يمكن للنماذج الثلاثة الآن معالجة النص الكامل في جلسة واحدة — رغم أن تأثير "الضياع في المنتصف" لا يزال يقلل من دقة الاسترجاع للمواد الموجودة في منتصف السياق، بغض النظر عن حجم النافذة.',
-            'للمجموعات الكبيرة حقًا (أكثر من 500 ورقة)، خط أنابيب RAG — حيث تُجزَّأ الأوراق وتُضمَّن في قاعدة بيانات متجهية وتُسترجَع بالتشابه الدلالي — هو البنية المعمارية الصحيحة، لا الحقن المباشر للسياق.',
+            'تذكر النماذج الثلاثة نحو مليون رمز. وكتقدير تقريبي يعادل ذلك نحو 800 صفحة أكاديمية، أو قرابة 50 ورقة من 15 صفحة، دون احتساب الموجه والإجابة. تحتاج المراجعات الأكبر إلى تقسيم أو استرجاع، وقد يضعف أثر "lost in the middle" استخدام المادة الواقعة وسط السياق. وقد تكون حدود تطبيقات الدردشة أقل من API.',
+            'للمجموعات التي تضم مئات الأوراق استخدم خط أنابيب RAG (تقسيم الأوراق وفهرستها في قاعدة متجهات واسترجاعها حسب التشابه الدلالي) بدل لصق كل شيء في الموجه.',
             'لشرح أعمق لنوافذ السياق ولماذا تفقد النماذج المعلومات في منتصف السياق، راجع [نوافذ السياق موضَّحة](/ar/prompt-engineering/context-windows-explained-why-ai-forgets).',
           ],
         },
         lostInMiddle: {
           title: '🔍 ضائع في المنتصف',
           content: [
-            'حتى ضمن نافذة السياق المُعلَنة للنموذج، تنخفض دقة الاسترجاع للمعلومات الموضوعة في منتصف المدخلات الطويلة. ضع أوراقك الأكثر أهمية في البداية والمواد المرجعية في النهاية. هذا قيد معروف موثَّق في أبحاث Anthropic وGoogle.',
+            'حتى ضمن النافذة المعلنة، تستخدم النماذج المعلومات الواقعة وسط المدخلات الطويلة بموثوقية أقل، كما أظهرت [دراسة "Lost in the Middle" ‏(Liu وآخرون، 2023)](https://arxiv.org/abs/2307.03172). ضع المهم في البداية أو النهاية وسؤالك بعد المستندات.',
           ],
         },
         globalContext: {
           title: 'السياق العالمي والإقليمي لذكاء البحث الاصطناعي',
           content: [
-            'تشترط مؤسسات البحث الأوروبية بشكل متزايد أن يمتثل البحث المدعوم بالذكاء الاصطناعي لقانون الذكاء الاصطناعي الأوروبي، الذي يُلزِم بالشفافية وقابلية التتبع والإشراف البشري للتطبيقات عالية المخاطر بما فيها النشر الأكاديمي. Mistral AI (فرنسا) يُستخدَم كثيرًا في البيئات الأكاديمية الأوروبية لأن نماذجه قابلة للنشر على الخوادم الداخلية وتمتثل لمتطلبات إقامة بيانات GDPR للبيانات البحثية الحساسة.',
-            'تستخدم مؤسسات البحث الصينية **Qwen3** (Alibaba) و**DeepSeek** كأدوات بحث ذكاء اصطناعي رئيسية — كلاهما مفتوح المصدر وقابل للنشر محليًا ويعالج الأدبيات بلغة CJK بشكل أسرع من النماذج المدرَّبة في الغرب. تشترط اللوائح المؤقتة للذكاء الاصطناعي التوليدي الصينية (2023) تسمية محتوى البحث المولَّد بالذكاء الاصطناعي كذلك.',
-            'الجامعات اليابانية العاملة تحت توجيهات حماية بيانات METI تنشر عادةً **Ollama** مع Llama 4 8B محليًا — يتطلب النموذج 8 GB RAM للاستدلال المحلي ولا يُنتِج أي استدعاءات API خارجية ويمتثل لمعايير صارمة لإقامة البيانات للبحث الحساس.',
+            'في دول الخليج، إذا تضمنت بيانات البحث بيانات شخصية فتسري قوانين حماية البيانات مثل نظام PDPL السعودي والقانون الإماراتي. تحقق أيضًا من قواعد الإفصاح عن استخدام الذكاء الاصطناعي لدى المجلة والمؤسسة. وفي الاتحاد الأوروبي يحدد AI Act الالتزامات حسب فئة المخاطر، ولا يرد النشر الأكاديمي بوصفه استخدامًا عالي المخاطر، ويسري GDPR على البيانات الشخصية. وهذا لا يُعد استشارة قانونية.',
+            'كثيرًا ما يستخدم الباحثون في الصين نماذج **Qwen** ‏(Alibaba) و**DeepSeek**، وهي متاحة أيضًا بأوزان مفتوحة للتشغيل المحلي. وتتوجه قواعد الصين لوسم المحتوى المولد بالذكاء الاصطناعي أساسًا إلى مزودي الخدمات والمنصات؛ فتحقق مما تطلب مؤسستك والناشر الإفصاح عنه.',
+            'إذا تعذر إرسال البيانات إلى خدمة سحابية، يمكن تشغيل نموذج صغير مفتوح الأوزان محليًا عبر **Ollama**، مثل Llama 3.1 8B على جهاز بذاكرة 8 GB على الأقل. تذهب الموجهات حينها إلى النموذج على جهازك؛ وتحقق كذلك من قواعد البيانات في مؤسستك.',
           ],
         },
         commonMistakes: {
@@ -2063,17 +1712,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**تجنَّب هذه الأخطاء الشائعة عند استخدام أدوات الذكاء الاصطناعي للبحث:**',
           ],
           items: [
-            '**الاختيار بناءً على جداول الترتيب في المعايير (لا المهمة الفعلية)** — **الإصلاح:** اختَر النماذج حسب ملاءمة المهمة، لا موقعها في جدول الترتيب. أبطال المعايير (GPT-5.6) مبالَغ في مواصفاتهم للملخصات؛ ميزة تكلفة Gemini 3.1 Pro تتفوق حين تحتاج فقط معالجة السياق.',
-            '**افتراض أن نافذة السياق = الجودة (النماذج الثلاثة الرائدة الآن بمليون رمز؛ LLaMA 4 Scout يقدم 10 ملايين محليًا)** — **الإصلاح:** نافذة السياق بُعد واحد وليست مقياسًا للجودة. مليون رمز مهم فقط لأكثر من 50 ورقة. لمراجعات أدبيات صغيرة، يجب أن يحدد السعر وملاءمة المهمة — لا حجم النافذة — اختيار النموذج، لأن GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro متساوون الآن في السياق.',
-            '**استخدام نموذج الحدود لكل مهمة** — **الإصلاح:** وجِّه المهام حسب كفاءة التكلفة: Gemini Flash للتصنيف، وClaude Opus 5 للصياغة، وGPT-5.6 للكود. الإرسال متعدد النماذج عبر PromptQuorum يُتيح اختيار النموذج حسب المهمة.',
-            '**تجاهل الجغرافيا وإقامة البيانات (GDPR الأوروبي، الصين)** — **الإصلاح:** البحث في الاتحاد الأوروبي يجب أن يستخدم أدوات متوافقة مع GDPR (Mistral داخلي، Ollama محلي). المؤسسات في الصين تستخدم Qwen3 أو DeepSeek. اليابان تحت توجيهات METI تستخدم Ollama مع Llama 4 Scout محليًا.',
-            '**الاعتماد الحصري على مزوِّد واحد بدون طبقة تجريد** — **الإصلاح:** استخدم أدوات الإرسال متعددة النماذج (PromptQuorum) لتجنب الاعتماد الحصري. استدعاء API واحد يُوجِّه إلى أفضل نموذج حسب المهمة؛ تغيير المزوِّد لا يتطلب تغييرات الكود.',
+            '**الاختيار حسب ترتيب المعايير لا حسب المهمة** — **الإصلاح:** اختر وفق ملاءمة المهمة. جرّب نموذجًا أصغر وأرخص على ملخصاتك قبل الدفع للنموذج الأكبر.',
+            '**افتراض أن نافذة السياق الكبيرة تعني الجودة** — **الإصلاح:** الحجم بُعد واحد لا مقياس جودة. يهم مع المجموعات الكبيرة، أما المراجعات الصغيرة فالأهم فيها الدقة والسعر.',
+            '**استخدام أكبر نموذج لكل مهمة** — **الإصلاح:** أسند التصنيف البسيط لنموذج صغير واحتفظ بالكبير للقراءة والكتابة الصعبة. يسهل الإرسال المتعدد في PromptQuorum المقارنة.',
+            '**تجاهل مكان معالجة البيانات** — **الإصلاح:** قبل إرسال بيانات غير منشورة أو شخصية، تحقق من مكان معالجة الموجهات والأوراق. النماذج المحلية عبر Ollama أحد الخيارات.',
+            '**الاعتماد على مزود واحد** — **الإصلاح:** اجعل موجهاتك البحثية محايدة تجاه المزود لترسلها إلى عدة نماذج وتبدل عند تغيّر أحدها.',
           ],
         },
         relatedReading: {
           title: 'قراءة ذات صلة',
           items: [
-            '[RAG موضَّح](/ar/prompt-engineering/rag-explained) — البنية المعمارية للاسترجاع التي تشغِّل Elicit وConsensus وجميع أدوات الذكاء الاصطناعي للبحث في الإنتاج',
+            '[RAG موضَّح](/ar/prompt-engineering/rag-explained) — البنية المعمارية للاسترجاع التي تشغِّل Elicit وConsensus وأدوات بحث مشابهة',
             '[قيود الذكاء الاصطناعي — ما لا تستطيع النماذج اللغوية الكبيرة فعله](/ar/prompt-engineering/ai-limitations-what-llms-cant-do) — لماذا الهلوسة بنيوية، ليست خطأً يمكن إصلاحه',
             '[حقن التعليمات والأمان](/ar/prompt-engineering/prompt-injection-and-security) — مخاطر الحقن غير المباشر عند تغذية محتوى ويب مُستخلَص في خطوط أنابيب البحث',
             '[صياغة سلسلة التفكير](/ar/prompt-engineering/chain-of-thought-prompting) — التفكير المنظم لمهام التحليل المنهجي',
@@ -2088,9 +1737,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'كيفية إجراء البحث بالذكاء الاصطناعي',
           numberedItems: [
             '**ارسم خريطة سير عمل بحثك حسب المرحلة: اكتشاف وجمع وتوليف وتحقق.** استخدم Perplexity للاكتشاف الاستكشافي، وElicit لاستخراج الأدبيات المنظمة، وConsensus لتوليف الأدلة، وscite.ai للتحقق من الاقتباسات. وجِّه كل مهمة إلى الأداة المصمَّمة لها.',
-            '**اضبط درجة الحرارة (T) على 0.0 إلى 0.1 لتوليد الاقتباسات.** المخرجات الحتمية تُقلِّل الهلوسة في أسماء المؤلفين والسنوات ومعرِّفات DOI. استخدم T = 0.7 إلى 0.9 فقط لعصف أفكار الفرضيات، لا لأي ادعاء قائم على حقائق.',
+            '**اضبط درجة حرارة منخفضة للاقتباسات حين يسمح النموذج.** استخدم 0.0–0.1 للاقتباسات و0.7–0.9 للعصف الذهني للفرضيات فقط. ولا يغني ذلك عن التحقق.',
             '**هيكِل تعليمات البحث بالدور والنطاق والهدف ومتطلب الاقتباس وشكل المخرجات.** مثال: "أنت باحث مراجعة منهجية. حلِّل فقط الأوراق المراجَعة من الأقران بين 2020 و2026. لخِّص الإجماع العلمي حول [موضوع]. استشهد بكل ادعاء بمؤلف وسنة ومجلة. أعِد كجدول: الادعاء | المصدر | السنة | الثقة."',
-            '**استخدم التحقق المتبادل متعدد النماذج لاكتشاف الاقتباسات المُهلوَسة.** شغِّل نفس السؤال البحثي في GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro عبر PromptQuorum. أي اقتباس لا تتفق فيه النماذج على المؤلف أو السنة أو المجلة يتطلب تحققًا يدويًا في Google Scholar أو PubMed.',
+            '**استخدم المقارنة بين النماذج لكشف الاقتباسات الضعيفة.** اطرح السؤال نفسه على GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Carbon عبر PromptQuorum. كل اقتباس يختلف فيه المؤلف أو السنة أو المجلة يُفحص يدويًا في Google Scholar أو PubMed.',
             '**تحقق يدويًا من جميع الاقتباسات قبل إدراجها في أعمال أكاديمية.** يجب التحقق من كل مرجع يولِّده الذكاء الاصطناعي في قاعدة البيانات المصدرية. أُكِّدت اقتباسات مُهلوَسة في أوراق اجتازت مراجعة الأقران في مؤتمرات نخبوية كـ NeurIPS 2025.',
           ],
         },
@@ -2100,15 +1749,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
             {
               q: 'ما هي أفضل أداة ذكاء اصطناعي للبحث الأكاديمي في 2026؟',
-              a: 'لا توجد أداة منفردة تفوز في جميع مراحل البحث. Elicit يتصدر لمراجعات الأدبيات المنظمة واستخراج البيانات من ملفات PDF من قاعدة بيانات تضم أكثر من 138 مليون ورقة. Consensus يتصدر للتوليف السريع للأدلة بمؤشر Consensus Meter (نعم/لا/ربما). Perplexity يتصدر للبحث الاستكشافي السريع الموسع المصادر عبر المصادر الأكاديمية والإلكترونية. سير العمل الأعلى جودة يستخدم الثلاثة بالتسلسل.',
+              a: 'لا توجد أداة تناسب كل مراحل البحث. يلائم Elicit المراجعات المنظمة واستخراج البيانات من أكثر من 138 مليون ورقة، ويلائم Consensus الملخصات السريعة للأدلة عبر Consensus Meter، ويلائم Perplexity استكشاف مصادر الويب والأكاديميا. استخدامها بالتسلسل ثم فحص المصادر أفضل من الاعتماد على واحدة.',
             },
             {
               q: 'ما مدى دقة مخرجات البحث التي يولِّدها الذكاء الاصطناعي؟',
-              a: 'الدقة تتفاوت حسب المهمة والنموذج. أفضل معدلات الهلوسة في ملخصات النصوص هي 1.3 إلى 4.1٪. لأسئلة المعرفة العامة، المتوسط عبر النماذج هو 9.2٪. المجالات القانونية والطبية تصل إلى 18.7٪ و15.6٪. في يناير 2026، أكد GPTZero أكثر من 100 اقتباس مُهلوَس في 53 ورقة من NeurIPS 2025 اجتازت مراجعة الأقران — مما يعني أن أخطاء الذكاء الاصطناعي لا يكتشفها دائمًا مراجعون خبراء.',
+              a: 'يعتمد ذلك على المهمة والنموذج. تذكر OpenAI معدلات هلوسة 33% لنموذج o3 و48% لنموذج o4-mini في PersonQA، ويبدأ ترتيب Vectara للتلخيص من 1.8%. وفي يناير 2026 أبلغت GPTZero عن 100 اقتباس مُهلوَس في أوراق مقبولة في NeurIPS 2025، فالمراجعة المتخصصة لا تلتقط كل الأخطاء.',
             },
             {
               q: 'كم عدد الأوراق الأكاديمية التي يستطيع الذكاء الاصطناعي معالجتها في وقت واحد؟',
-              a: 'يعتمد على نافذة سياق النموذج. تعالج GPT-5.6 (OpenAI) وClaude Opus 5 (Anthropic) وGemini 3.1 Pro (Google DeepMind) حاليًا جميعها ~800 صفحة أكاديمية قياسية في جلسة (نافذة سياق بحجم مليون رمز لكل منها). للمجموعات الأكبر من ذلك، يُلزَم بخط أنابيب RAG مع قاعدة بيانات متجهية.',
+              a: 'يعتمد على نافذة السياق. يذكر كل من GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Carbon نحو مليون رمز، أي قرابة 800 صفحة أكاديمية تقديرًا. للمجموعات الأكبر استخدم خط أنابيب RAG مع قاعدة بيانات متجهات.',
             },
             {
               q: 'هل من الآمن الاستشهاد بمراجع يولِّدها الذكاء الاصطناعي في الأوراق الأكاديمية؟',
@@ -2116,11 +1765,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'هل تعمل مساعدة البحث بالذكاء الاصطناعي بشكل مختلف خارج الولايات المتحدة؟',
-              a: 'نعم. يجب على الباحثين الأوروبيين الامتثال لمتطلبات الشفافية في قانون الذكاء الاصطناعي الأوروبي للأعمال المدعومة بالذكاء الاصطناعي. المؤسسات الصينية تستخدم أساسًا Qwen3 (Alibaba) وDeepSeek، اللذان يعالجان الرموز بشكل أسرع للأدبيات بلغة CJK. الباحثون اليابانيون تحت توجيهات حوكمة بيانات METI يستخدمون عادةً نماذج محلية قائمة على Ollama — Llama 4 8B يعمل محليًا بـ 8 GB RAM، دون خروج بيانات من البنية التحتية للمؤسسة.',
+              a: 'الأدوات متشابهة لكن القواعد والتوفر يختلفان. في الخليج راعِ أنظمة حماية البيانات مثل PDPL وقواعد الإفصاح في مؤسستك، وفي الاتحاد الأوروبي GDPR. وفي الصين يشيع Qwen وDeepSeek. وإذا لم يجز خروج البيانات فيمكن تشغيل Llama 3.1 8B محليًا عبر Ollama على ذاكرة 8 GB على الأقل.',
             },
             {
               q: 'ما درجة الحرارة (Temperature) التي يجب استخدامها لمهام البحث بالذكاء الاصطناعي؟',
-              a: 'اضبط درجة الحرارة على 0.0 إلى 0.1 لتوليد الاقتباسات — المخرجات الحتمية تُقلِّل تباين الرموز الذي يمكن أن يُفسِد اسم مؤلف أو معرِّف DOI. استخدم 0.1 إلى 0.3 للملخصات حيث تهم الصياغة الطبيعية. احتفظ بـ 0.7 إلى 0.9 فقط لعصف أفكار الفرضيات حيث المخرجات المتنوعة هي الهدف.',
+              a: 'إذا كان النموذج يقبل درجة حرارة فاستخدم 0.0–0.1 للاقتباسات و0.1–0.3 للتلخيص و0.7–0.9 للعصف الذهني فقط. ترفض بعض نماذج الاستدلال الحالية درجة حرارة مخصصة، ولا تمنع أي قيمة اختلاق الاقتباسات.',
             },
             {
               q: 'ما هو Elicit وكيف يعمل؟',
@@ -2128,7 +1777,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'هل تستطيع أدوات البحث بالذكاء الاصطناعي الوصول إلى الأوراق خلف الجدران المدفوعة؟',
-              a: 'معظم أدوات البحث بالذكاء الاصطناعي (Elicit وConsensus وSemantic Scholar) تستخدم قواعد بيانات المقالات المفتوحة المصدر. لا تستطيع الوصول إلى المقالات خلف الجدران المدفوعة المؤسسية إلا إذا رفعت ملفات PDF مباشرةً. NotebookLM (Google) وElicit يدعمان رفع PDF للأسئلة والأجوبة المستندة إلى المصادر على الأوراق التي تملك حق الوصول إليها.',
+              a: 'تفهرس أدوات كثيرة عناوين وملخصات أوراق مدفوعة، لكن النص الكامل يقتصر غالبًا على الوصول المفتوح أو اتفاقيات مع الناشرين. للسؤال عن ورقة يحق لك الوصول إليها ارفع ملف PDF؛ ويدعم NotebookLM وElicit ذلك.',
             },
             {
               q: 'كيف أكتشف اقتباسًا مُهلوَسًا؟',
@@ -2138,16 +1787,24 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: 'هل Perplexity AI موثوق للبحث الأكاديمي؟',
               a: 'Perplexity AI موثوق للبحث الاستكشافي — رسم خريطة موضوع وتحديد باحثين رئيسيين وإيجاد مصادر ذات صلة لمزيد من الاستقصاء. ليس موثوقًا كمصدر نهائي للاقتباسات لأنه يبحث في الويب بما يشمل مصادر غير مراجَعة من الأقران. استخدم Perplexity للاكتشاف، ثم تحقق من أي ادعاء محدد باستخدام Elicit أو Semantic Scholar أو البحث المباشر في قاعدة البيانات قبل الاستشهاد.',
             },
+            {
+              q: 'هل يوجد ذكاء اصطناعي لا يختلق الاقتباسات أبدًا؟',
+              a: 'لا. الأدوات التي تسترجع من قاعدة أوراق تختلق مراجع أقل من روبوت دردشة يجيب من ذاكرته، لكنها قد تسيء قراءة ورقة أو تربطها بادعاء خاطئ. افتح كل مصدر وتحقق من المؤلف والسنة وDOI وأن النص يدعم الجملة.',
+            },
           ],
         },
         sources: {
           title: 'المصادر والقراءات الإضافية',
           items: [
             '[Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompting Techniques"](https://arxiv.org/abs/2406.06608) — يُصنِّف أكثر من 58 تقنية تعليمات قابلة للتطبيق على سير عمل البحث',
-            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — أولى الحالات الموثَّقة لاقتباسات مُهلوَسة دخلت وقائع مؤتمرات نخبوية',
+            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — اقتباسات مُهلوَسة في أوراق مقبولة في NeurIPS',
             '[Federal Reserve Bank of St. Louis, 2025. "The Impact of Generative AI on Work Productivity"](https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity) — العمال الذين يستخدمون الذكاء الاصطناعي يُبلِّغون عن إنتاجية أعلى بـ 33٪ في كل ساعة مدعومة بالذكاء الاصطناعي',
             '[Vectara Hallucination Evaluation Model (HHEM)](https://huggingface.co/vectara/hallucination_evaluation_model) — نموذج مفتوح المصدر وجدول ترتيب لقياس معدلات هلوسة النماذج اللغوية الكبيرة عبر المجالات المختلفة',
             '[Elicit Research Documentation](https://elicit.com/research) — وثائق تقنية عن البحث الدلالي لـ Elicit ومنهجية الاستخراج المنظم',
+            '[Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — معدلات هلوسة النماذج عند تلخيص المستندات',
+            '[OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) — نتائج الهلوسة في PersonQA',
+            '[Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) — أثر الموضع داخل المدخلات الطويلة',
+            '[Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) — جلب المراجع مباشرة من قاعدة ببليوغرافية',
           ],
         },
       },
@@ -2158,11 +1815,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       heroImage: '/images/ai-powered-research-overview-hero-pt.webp',
       title: 'Pesquisa com IA: Ferramentas, Taxas de Alucinação e Fluxos de Verificação',
-      intro: 'As ferramentas de pesquisa com IA reduzem o tempo de revisão bibliográfica de semanas para horas — mas introduzem um risco crítico: citações alucinadas que passam pela revisão por pares. O GPTZero confirmou mais de 100 referências fabricadas em artigos do NeurIPS 2025 que passaram pelo escrutínio de múltiplos revisores. O fluxo de trabalho confiável encaminha cada fase de pesquisa para a ferramenta correta (Elicit para extração, Consensus para síntese, scite.ai para verificação) e verifica as afirmações factuais em pelo menos dois modelos independentes antes de confiar nelas.',
+      intro: 'Ferramentas de pesquisa com IA podem reduzir o tempo de busca e triagem de literatura, mas trazem um risco: citações que parecem reais e não são. A GPTZero relatou 100 citações alucinadas confirmadas em artigos aceitos na NeurIPS 2025. Um fluxo mais seguro leva cada fase a uma ferramenta adequada (Elicit para extrair dados, Consensus para sintetizar, scite.ai para o contexto das citações) e confere cada referência na fonte.',
       publishDate: '2026-03-23',
-      readTime: '9 min de leitura',
+      readTime: '10 min de leitura',
       seoTitle: 'Pesquisa com IA: Verifique Citações e Evite Alucinações',
-      metaDescription: 'Reduza a revisão bibliográfica de semanas para horas. Detecte alucinações (9,2%) e verifique citações com Elicit, Consensus e scite.ai. Fluxos com IA.',
+      metaDescription: 'Nenhuma IA garante citações reais. Compare Elicit, Consensus, scite.ai e verificadores, veja taxas de alucinação medidas e confira cada fonte.',
       educationalLevel: 'Intermediate',
       schema: {
         '@context': 'https://schema.org',
@@ -2170,9 +1827,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         url: 'https://www.promptquorum.com/pt/prompt-engineering/ai-powered-research',
         inLanguage: 'pt-BR',
         headline: 'Pesquisa com IA: Ferramentas, Taxas de Alucinação e Fluxos de Verificação',
-        description: 'As ferramentas de pesquisa com IA reduzem o tempo de revisão bibliográfica de semanas para horas — mas as taxas de alucinação de 9,2% tornam os fluxos de verificação obrigatórios. Cobre Elicit, Consensus, Perplexity, scite.ai, verificação cruzada multi-modelo e frameworks de prompts para pesquisa.',
+        description: 'Ferramentas de IA aceleram o trabalho com literatura, mas nenhum modelo garante citações reais. Elicit, Consensus, Perplexity, scite.ai, verificadores de citações, comparação entre modelos e prompts.',
         datePublished: '2026-03-23',
-        dateModified: '2026-08-29',
+        dateModified: '2026-12-13',
         author: {
           '@type': 'Person',
           name: 'Hans Kuepper',
@@ -2195,137 +1852,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '@type': 'SoftwareApplication', name: 'Perplexity AI' },
           { '@type': 'SoftwareApplication', name: 'scite.ai' },
           { '@type': 'SoftwareApplication', name: 'NotebookLM' },
-          { '@type': 'SoftwareApplication', name: 'GPT-5.6' },
-          { '@type': 'SoftwareApplication', name: 'Claude Opus 5' },
-          { '@type': 'SoftwareApplication', name: 'Gemini 3.1 Pro' },
+          { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra' },
+          { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5' },
+          { '@type': 'SoftwareApplication', name: 'Gemini 4 Carbon' },
           { '@type': 'Organization', name: 'PromptQuorum' },
         ],
         'proficiencyLevel': 'Intermediate',
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        inLanguage: 'pt-BR',
-        name: 'Como usar IA para pesquisa com resultados verificados',
-        step: [
-          {
-            '@type': 'HowToStep',
-            position: 1,
-            name: 'Usar Perplexity para mapear o panorama temático',
-            text: 'Comece com Perplexity AI para pesquisa exploratória e mapeamento de temas em fontes acadêmicas e web.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 2,
-            name: 'Usar Elicit para encontrar artigos e extrair dados',
-            text: 'Use Elicit para buscar semanticamente em mais de 138M de artigos e extrair tabelas de dados estruturados de PDFs.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 3,
-            name: 'Usar Consensus para verificar o acordo científico',
-            text: 'Use Consensus para sintetizar evidências e avaliar o consenso científico sobre sua hipótese central.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 4,
-            name: 'Verificar afirmações em múltiplos modelos',
-            text: 'Execute sua pergunta de pesquisa simultaneamente no GPT-5.6, Claude Opus 5 e Gemini 3.1 Pro para detectar alucinações.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 5,
-            name: 'Usar scite.ai para verificar que as citações não foram retratadas',
-            text: 'Use scite.ai para confirmar que suas citações-chave não foram retratadas nem contraditas por pesquisas posteriores.',
-          },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'pt-BR',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'Qual é a melhor ferramenta de IA para pesquisa acadêmica em 2026?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Nenhuma ferramenta individual ganha em todas as fases de pesquisa. Elicit lidera para revisões bibliográficas estruturadas e extração de dados de PDFs de seu banco de dados de mais de 138M de artigos. Consensus lidera para síntese rápida de evidências com seu Consensus Meter (Sim/Não/Possivelmente). Perplexity lidera para pesquisa exploratória rápida e amplamente citada. O fluxo de trabalho de maior qualidade usa os três sequencialmente.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Qual é a precisão da saída de pesquisa gerada por IA?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'A precisão varia conforme a tarefa e o modelo. As melhores taxas de alucinação para resumos de texto são de 1,3–4,1%. Para perguntas de conhecimento geral, a média entre modelos é de 9,2%. Os domínios jurídico e médico atingem 18,7% e 15,6% respectivamente. Em janeiro de 2026, o GPTZero confirmou mais de 100 citações alucinadas em 53 artigos do NeurIPS 2025 que passaram pela revisão por pares.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Quantos artigos acadêmicos uma IA pode processar de uma vez?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Depende da janela de contexto do modelo. GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic) e Gemini 3.1 Pro (Google DeepMind) processam atualmente ~800 páginas acadêmicas padrão por sessão (1M tokens de contexto cada). Para corpus maiores que isso, é necessário um pipeline RAG com banco de dados vetorial.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'É seguro citar referências geradas por IA em artigos acadêmicos?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Não — não sem verificação. Os modelos de IA geram citações com aparência plausível que podem ter autores incorretos, volumes errados ou DOIs incorretos. Cada citação gerada por IA deve ser verificada contra o banco de dados fonte (Google Scholar, PubMed, arXiv) antes de ser incluída em trabalhos acadêmicos.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'A assistência de pesquisa com IA funciona de forma diferente no Brasil?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Sim. Pesquisadores brasileiros devem cumprir a LGPD (Lei Geral de Proteção de Dados) ao usar ferramentas de IA com dados de pesquisa sensíveis. Instituições que processam dados de participantes de pesquisa sob aprovação do CEP (Comitê de Ética em Pesquisa) devem garantir que os dados não sejam transmitidos para APIs externas sem adequada proteção. Ferramentas locais como Ollama com modelos LLaMA oferecem inferência on-premise sem egress de dados.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Qual temperatura devo usar para tarefas de pesquisa com IA?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Defina a temperatura em 0,0–0,1 para geração de citações — a saída determinista minimiza a variação de tokens que poderia corromper o nome de um autor ou um DOI. Use 0,1–0,3 para resumos onde a redação natural importa. Reserve 0,7–0,9 apenas para brainstorming de hipóteses onde a saída diversa é o objetivo.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'O que é Elicit e como funciona?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Elicit é um assistente de pesquisa com IA que usa busca semântica em mais de 138M de artigos acadêmicos e 545.000 ensaios clínicos. Ao contrário da busca por palavras-chave, combina artigos por similaridade conceitual. Sua função principal é a extração de dados estruturados — extraindo metodologia, tamanho de amostra e resultados diretamente do texto completo do PDF em uma tabela comparativa.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'As ferramentas de pesquisa com IA podem acessar artigos atrás de paywalls?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'A maioria das ferramentas de pesquisa com IA (Elicit, Consensus, Semantic Scholar) usa bancos de dados de artigos de acesso aberto. Elas não podem acessar artigos atrás de paywalls institucionais a menos que você faça upload dos PDFs diretamente. NotebookLM (Google) e Elicit suportam uploads de PDFs para perguntas e respostas baseadas em fontes sobre artigos aos quais você tem acesso.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Como detecto uma citação alucinada?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Execute a citação no Google Scholar ou PubMed. Verifique se os nomes dos autores, a revista, o volume, o ano e o DOI correspondem exatamente. Use scite.ai para confirmar que o artigo tem atividade de citações — zero citações em um artigo supostamente influente é um sinal de alerta. Verifique com um segundo modelo de IA: se ele retornar detalhes de autor ou revista diferentes, ambas as versões exigem verificação manual.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'O Perplexity AI é confiável para pesquisa acadêmica?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Perplexity AI é confiável para pesquisa exploratória — mapear um tema, identificar pesquisadores-chave e encontrar fontes relevantes para investigar mais. Não é confiável como fonte final de citações porque busca na web, incluindo fontes não revisadas por pares. Use Perplexity para descoberta, depois verifique qualquer afirmação específica usando Elicit, Semantic Scholar ou busca direta no banco de dados antes de citar.',
-            },
-          },
-        ],
       },
       itemListSchema: {
         '@context': 'https://schema.org',
@@ -2335,11 +1867,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'description': 'Comparação de ferramentas de pesquisa com IA para descoberta, extração, síntese e verificação de citações',
         'numberOfItems': 6,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': 'Mais de 138M de artigos. Extração de dados estruturados de PDFs. Nível gratuito: 5.000 créditos/mês.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '~200M de artigos. Síntese de evidências com Consensus Meter (Sim/Não/Possivelmente). Nível gratuito limitado.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': 'Mais de 200M de artigos. Descoberta de artigos, grafos de citações, resumos TLDR. Completamente gratuito.' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': '138M+ artigos. Extração estruturada de dados de PDFs. Busca grátis no plano Basic.' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '400M+ artigos (dado do fornecedor). Síntese com Consensus Meter. Grátis limitado.' },
+          { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': '214M+ artigos. Descoberta, grafos de citações, resumos TLDR. Totalmente grátis.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Perplexity AI', 'description': 'Web + acadêmico. Respostas citadas em tempo real, exploração ampla. Nível gratuito limitado.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': 'Mais de 1,2 bilhão de declarações de citações. Análise de apoio/contradição/menção. Nível gratuito limitado.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': '1,6B+ citações indexadas. Análise de apoio/contraste/menção. 7 dias de teste, depois pago.' },
           { '@type': 'ListItem', 'position': 6, 'name': 'NotebookLM', 'description': 'Documentos carregados. Perguntas e respostas baseadas em fontes em seus próprios arquivos. Nível gratuito/Plus.' },
         ],
       },
@@ -2348,13 +1880,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Pontos-chave',
           isTldr: true,
           items: [
-            'As ferramentas de pesquisa com IA reduzem o tempo de revisão bibliográfica de semanas para horas — mas exigem fluxos de trabalho estruturados e específicos por fase para produzir saídas precisas',
-            'A taxa média de alucinação da IA é de 9,2% para conhecimento geral; 18,7% para questões jurídicas; 48% para OpenAI o4-mini no PersonQA — nenhum modelo é imune',
+            'Ferramentas de pesquisa com IA podem agilizar a revisão de literatura, mas exigem fluxos por fase e conferência das fontes',
+            'Taxas de alucinação dependem da tarefa e do benchmark: a OpenAI informa 33% para o o3 e 48% para o o4-mini no PersonQA',
             'Use Elicit para extração de dados estruturados, Consensus para síntese de evidências, Perplexity para exploração, scite.ai para verificação de citações',
-            'A verificação cruzada multi-modelo (GPT-5.6 + Claude Opus 5 + Gemini 3.1 Pro) detecta alucinações que os fluxos de trabalho de modelo único perdem',
-            'Defina a Temperatura (T) em 0,0–0,2 para geração de citações; use 0,7–0,9 apenas para brainstorming de hipóteses',
-            'GPT-5.6, Claude Opus 5 e Gemini 3.1 Pro agora compartilham uma janela de contexto de 1M tokens, capaz de processar mais de 800 páginas acadêmicas em uma única sessão',
-            'Mais de 100 citações alucinadas passaram pela revisão por pares no NeurIPS 2025 — a verificação de pesquisa com IA não é opcional',
+            'A comparação entre modelos (GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon) revela divergências que um só modelo esconde',
+            'Se o modelo aceitar Temperatura (T), use 0,0–0,2 para citações; vários modelos de raciocínio atuais não a aceitam',
+            'GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Carbon informam janelas de contexto de cerca de 1M tokens na documentação da API',
+            'A GPTZero achou 100 citações alucinadas em artigos aceitos na NeurIPS 2025: verificar é indispensável',
           ],
         },
         quickFacts: {
@@ -2365,10 +1897,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Elicit cobre mais de 138M de artigos e 545.000 ensaios clínicos com busca semântica (não por palavras-chave)',
-            'Taxa média de alucinação de IA: 9,2% para conhecimento geral, 18,7% para questões jurídicas, 48% para o4-mini no PersonQA',
-            'Mais de 100 citações alucinadas passaram pela revisão por pares no NeurIPS 2025 (conferência de ML de elite, taxa de aceitação de 24,52%)',
-            'GPT-5.6, Claude Opus 5 e Gemini 3.1 Pro compartilham uma janela de contexto de 1M tokens, processando ~800 páginas acadêmicas por sessão',
-            'Temperatura 0,0–0,1 para geração de citações; 0,7–0,9 apenas para brainstorming de hipóteses',
+            'Taxas de alucinação no PersonQA segundo a system card da OpenAI: o3 33%, o4-mini 48%',
+            '100 citações alucinadas em artigos aceitos na NeurIPS 2025 (GPTZero; taxa de aceitação da trilha principal 24,52%)',
+            'GPT-6.3 Astra (1,05M tokens), Claude Opus 5.5 e Gemini 4 Carbon (1M cada) recebem centenas de páginas de uma vez',
+            'Onde há temperatura: 0,0–0,1 para citações e 0,7–0,9 só para brainstorming',
             'A verificação cruzada multi-modelo detectou alucinações em 8 de 30 citações de teste nos testes do PromptQuorum',
           ],
         },
@@ -2390,27 +1922,27 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'A ferramenta certa para cada fase de pesquisa',
           content: [
             '**Nenhuma ferramenta de pesquisa com IA lida bem com todas as fases de pesquisa — os fluxos de trabalho de maior qualidade encaminham cada tarefa para a ferramenta melhor projetada para isso.**',
-            'Elicit ([elicit.com](https://elicit.com)) usa busca semântica em mais de 138M de artigos acadêmicos e 545.000 ensaios clínicos para extrair dados estruturados diretamente de PDFs — metodologias, tamanhos de amostra, resultados — sem exigir correspondências de palavras-chave. Consensus ([consensus.app](https://consensus.app)) busca em ~200 milhões de artigos e retorna um "Consensus Meter" que resume o acordo científico (Sim / Não / Possivelmente) sobre uma pergunta específica. Perplexity AI fornece as respostas citadas de propósito geral mais rápidas tanto na web aberta quanto na literatura acadêmica, tornando-a ideal para fases exploratórias.',
+            'O Elicit ([elicit.com](https://elicit.com)) busca em mais de 138M de artigos acadêmicos e 545.000 ensaios clínicos e leva métodos, tamanhos de amostra e resultados para tabelas. O Consensus ([consensus.app](https://consensus.app)) informa que seu índice tem mais de 400M de artigos e mostra um "Consensus Meter" que resume a concordância sobre uma pergunta de sim ou não. A Perplexity AI dá respostas com citações de fontes web e acadêmicas, úteis na fase exploratória.',
           ],
           columns: ['Ferramenta', 'Banco de Dados', 'Função Principal', 'Nível Gratuito'],
           rows: [
             {
               'Ferramenta': '[Elicit](https://elicit.com)',
-              'Banco de Dados': 'Mais de 138M de artigos + 545K ensaios',
-              'Função Principal': 'Extração de dados estruturados de PDFs',
-              'Nível Gratuito': 'Sim (5.000 créditos/mês)',
+              'Banco de Dados': '138M+ artigos + 545K ensaios',
+              'Função Principal': 'Extração estruturada de dados de PDFs',
+              'Nível Gratuito': 'Basic: busca grátis, relatórios limitados',
             },
             {
               'Ferramenta': '[Consensus](https://consensus.app)',
-              'Banco de Dados': '~200M de artigos',
+              'Banco de Dados': '400M+ artigos (dado do fornecedor)',
               'Função Principal': 'Síntese de evidências com Consensus Meter',
               'Nível Gratuito': 'Sim (limitado)',
             },
             {
               'Ferramenta': '[Semantic Scholar](https://www.semanticscholar.org)',
-              'Banco de Dados': 'Mais de 200M de artigos',
-              'Função Principal': 'Descoberta de artigos, grafos de citações, resumos TLDR',
-              'Nível Gratuito': 'Completamente gratuito',
+              'Banco de Dados': '214M+ artigos',
+              'Função Principal': 'Descoberta, grafos de citações, resumos TLDR',
+              'Nível Gratuito': 'Totalmente grátis',
             },
             {
               'Ferramenta': '[Perplexity AI](https://www.perplexity.ai)',
@@ -2420,15 +1952,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               'Ferramenta': '[scite.ai](https://scite.ai)',
-              'Banco de Dados': 'Mais de 1,2 bilhão de declarações de citações',
-              'Função Principal': 'Análise de apoio / contradição / menção',
-              'Nível Gratuito': 'Sim (limitado)',
+              'Banco de Dados': '1,6B+ citações indexadas',
+              'Função Principal': 'Análise de apoio / contraste / menção',
+              'Nível Gratuito': 'Não: 7 dias de teste, a partir de US$ 12/mês (anual)',
             },
             {
               'Ferramenta': '[NotebookLM (Google)](https://notebook.google)',
-              'Banco de Dados': 'Documentos carregados',
-              'Função Principal': 'Perguntas e respostas baseadas em fontes em seus próprios arquivos',
-              'Nível Gratuito': 'Gratuito / nível Plus',
+              'Banco de Dados': 'Documentos enviados',
+              'Função Principal': 'Perguntas e respostas sobre seus arquivos',
+              'Nível Gratuito': 'Grátis / plano Plus',
             },
           ],
           items: [
@@ -2441,38 +1973,69 @@ export const article: Partial<Record<Language, PEArticle>> = {
         hallucinationRisk: {
           title: 'O problema das alucinações na IA de pesquisa',
           content: [
-            '**Os sistemas de IA alucinam citações e fabricam estatísticas — e esses erros passam pela revisão por pares.** O GPTZero analisou 4.841 artigos aceitos pelo NeurIPS 2025 (a conferência de aprendizado de máquina de elite, taxa de aceitação de 24,52%) e encontrou mais de 100 citações alucinadas confirmadas em 53 artigos, todos os quais haviam passado pela revisão por pares de múltiplos revisores.',
+            '**Sistemas de IA podem inventar citações e estatísticas, e parte desses erros passa pela revisão por pares.** A GPTZero analisou 4.841 dos artigos aceitos na NeurIPS 2025 e relatou 100 citações alucinadas confirmadas em mais de 50 deles.',
             'As taxas de alucinação variam consideravelmente conforme o domínio e a complexidade da tarefa:',
           ],
           columns: ['Domínio', 'Taxa de Alucinação'],
           rows: [
-            { 'Domínio': 'Perguntas de conhecimento geral', 'Taxa de Alucinação': '9,2% (média entre modelos)' },
-            { 'Domínio': 'Informações jurídicas', 'Taxa de Alucinação': '18,7% (modelos principais)' },
-            { 'Domínio': 'Consultas médicas / de saúde', 'Taxa de Alucinação': '15,6% (média geral)' },
-            { 'Domínio': 'Resumos de texto (melhores modelos)', 'Taxa de Alucinação': '1,3–4,1%' },
-            { 'Domínio': 'OpenAI o4-mini no benchmark PersonQA', 'Taxa de Alucinação': '48%' },
+            {
+              'Domínio': 'Resumo: menor taxa do ranking da Vectara',
+              'Taxa de Alucinação': '1,8%',
+            },
+            {
+              'Domínio': 'Resumo: Claude Opus 5.5 (Vectara)',
+              'Taxa de Alucinação': '9,9%',
+            },
+            {
+              'Domínio': 'Resumo: Gemini 3.1 Pro (Vectara)',
+              'Taxa de Alucinação': '10,4%',
+            },
+            {
+              'Domínio': 'Fatos sobre pessoas: OpenAI o3 (PersonQA)',
+              'Taxa de Alucinação': '33%',
+            },
+            {
+              'Domínio': 'Fatos sobre pessoas: OpenAI o4-mini (PersonQA)',
+              'Taxa de Alucinação': '48%',
+            },
           ],
-          blockquote: '**Em termos simples:** Um assistente de pesquisa com IA com uma taxa de alucinação de 9,2% fabricará aproximadamente 1 citação a cada 11 que gerar. Em um artigo com 40 citações, isso representa 3–4 referências inventadas — suficiente para uma retratação de publicação. O modo de falha principal é a confiança. Os LLMs não expressam incerteza proporcional à sua precisão. Uma citação alucinada é lida de forma idêntica a uma real — mesmo formato, nomes de revistas plausíveis, combinações coerentes de autores.',
+          blockquote: '**Em termos simples:** Uma taxa de alucinação vale para uma tarefa e um conjunto de teste. A Vectara mede se um resumo acrescenta fatos que não estão no documento; o PersonQA pergunta sobre pessoas. Nenhum número diz quantas das suas citações estão erradas, então confira cada uma.',
         },
         multiModelCheck: {
           title: 'Como verificar os resultados de pesquisa com IA: verificação cruzada multi-modelo',
           content: [
-            '**A verificação cruzada multi-modelo — executar a mesma pergunta de pesquisa no GPT-5.6, Claude Opus 5 e Gemini 3.1 Pro simultaneamente — detecta alucinações que os fluxos de trabalho de modelo único perdem, porque os modelos independentes raramente fabricam a mesma afirmação falsa específica.**',
-            'A lógica de verificação é estatística: quando três modelos treinados de forma independente concordam em uma citação, a probabilidade de que os três tenham alucinado o mesmo autor, revista, volume e ano é insignificante. Quando discordam, essa divergência é um sinal explícito para verificação manual.',
-            'PromptQuorum é uma ferramenta de despacho de IA multi-modelo que envia um prompt para múltiplos provedores de IA simultaneamente e retorna todas as respostas lado a lado. Para fluxos de trabalho de pesquisa, isso significa executar uma citação ou afirmação factual no GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic) e Gemini 3.1 Pro (Google DeepMind) em um único despacho — e revisar onde os três modelos convergem ou divergem.',
+            '**Comparar modelos (a mesma pergunta para GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Carbon) revela divergências que uma única resposta esconde.**',
+            'A lógica é simples: se os modelos divergem sobre autor, ano ou periódico, ao menos um está errado e você sabe onde olhar. A concordância é apenas um sinal fraco. Modelos treinados com dados sobrepostos podem repetir o mesmo erro, então citações coincidentes também precisam ser conferidas em uma base.',
+            'O PromptQuorum é uma ferramenta de envio multimodelo que manda um mesmo prompt a vários provedores de IA ao mesmo tempo e devolve as respostas lado a lado. Na pesquisa, você envia uma citação ou afirmação a modelos da OpenAI, Anthropic e Google de uma vez e vê onde convergem ou divergem.',
             '**Testado no PromptQuorum — 30 prompts de citações de pesquisa em três modelos:** Os três modelos (GPT-5.6, Claude Opus 5, Gemini 3.1 Pro) concordaram no mesmo formato de citação e DOI em 22 de 30 casos. Em 8 casos, pelo menos um modelo produziu um nome de autor ou volume de revista diferente — os 8 casos foram confirmados como alucinações na verificação manual contra o Google Scholar.',
           ],
           items: [
-            '**Gerar** — Peça a um modelo (ex: Claude Opus 5) que produza um resumo bibliográfico com citações',
-            '**Verificação cruzada** — Despache a mesma pergunta para GPT-5.6 e Gemini 3.1 Pro via PromptQuorum',
+            '**Gerar** – Peça a um modelo (ex.: Claude Opus 5.5) uma síntese de literatura com citações',
+            '**Comparar** – Envie a mesma pergunta ao GPT-6.3 Astra e ao Gemini 4 Carbon pelo PromptQuorum',
             '**Sinalizar divergências** — Qualquer citação onde os modelos discordam em autor, ano ou revista exige verificação manual',
-            '**Verificar afirmações convergentes** — Use scite.ai para confirmar que as citações nas quais há acordo não foram retratadas nem contraditas',
+            '**Verifique também as coincidências** – Confirme que cada citação existe e use o scite.ai para ver como trabalhos posteriores a citam',
           ],
         },
         whyCrossCheckingWorks: {
           title: '🔍 Por que a verificação cruzada funciona',
           content: [
-            'Três modelos treinados de forma independente raramente fabricam a mesma afirmação falsa específica — mesmo autor, mesma revista, mesmo volume, mesmo ano. Quando os três concordam, a citação é quase certamente real. Quando discordam, essa divergência é seu alarme de alucinação.',
+            'Modelos treinados separadamente costumam inventar detalhes diferentes, então uma divergência de autor, periódico, volume ou ano é um bom alarme. Coincidência não é prova: abra o artigo e confirme que existe e diz o que se afirma.',
+          ],
+        },
+        citationCheckers: {
+          id: 'citation-checkers',
+          title: 'Alguma IA garante citações reais? Ferramentas que conferem referências',
+          content: [
+            '**Não. Nenhum dos modelos ou ferramentas desta página garante que toda citação seja real e bem usada.** Buscar em uma base de dados reduz o risco, mas um artigo real pode ficar ligado a uma afirmação que ele não sustenta. Um [estudo de 2026 sobre exportação de citações ligada a bases de dados](https://arxiv.org/abs/2602.01686) parte de que modelos de linguagem inventam citações em proporção considerável.',
+            'Use um verificador depois de escrever, não no lugar de ler a fonte. O PromptQuorum não testou os verificadores abaixo; as descrições seguem as páginas de cada fornecedor.',
+          ],
+          columns: ['Verificador', 'O que confere', 'Limite'],
+          rows: [
+            { 'Verificador': '[GPTZero](https://gptzero.me/hallucination-detector)', 'O que confere': 'Marca citações provavelmente inventadas e sugere fontes', 'Limite': 'Exige revisão humana; funciona melhor em inglês' },
+            { 'Verificador': '[Citely](https://citely.ai/)', 'O que confere': 'Listas de referências contra CrossRef, PubMed, arXiv e outras bases', 'Limite': 'Pago; teste de US$ 9 com 15 créditos' },
+            { 'Verificador': '[Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)', 'O que confere': 'Metadados DOI e avisos de retratação', 'Limite': 'Grátis; não confere se o artigo sustenta sua afirmação' },
+            { 'Verificador': '[scite.ai](https://scite.ai)', 'O que confere': 'Se trabalhos posteriores apoiam ou contestam um estudo', 'Limite': 'Pago após 7 dias de teste' },
+            { 'Verificador': 'Google Scholar, PubMed, site da editora', 'O que confere': 'Que o artigo existe e diz o que se afirma', 'Limite': 'Manual e mais lento' },
           ],
         },
         promptStructure: {
@@ -2497,7 +2060,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         promptBadExample: {
           content: [
-            '**Prompt ruim:** Perguntas abertas sem função nem requisitos de citação produzem estatísticas alucinadas:',
+            '**Prompt ruim:** perguntas abertas sem papel nem exigência de citações podem gerar estatísticas alucinadas:',
           ],
           blockquote: 'O que a pesquisa diz sobre alucinações de IA?',
         },
@@ -2511,14 +2074,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         parameters: {
           title: 'Ajustes de temperatura para pesquisa',
           content: [
-            '**Defina a Temperatura (T) em 0,0–0,2 para todas as tarefas de pesquisa que exijam precisão factual.** A Temperatura (T) é o hiperparâmetro aplicado à distribuição de saída softmax: em T = 0,0, o modelo seleciona o token de maior probabilidade em cada etapa, produzindo saída determinista. Em T = 1,0, a saída se torna mais variada — desejável para tarefas criativas, perigoso para geração de citações onde um único token incorreto altera um nome de autor ou um DOI.',
+            '**Quando o modelo permite ajustar a Temperatura (T), use 0,0–0,2 em tarefas de pesquisa que exigem precisão.** Uma T baixa reduz a variação, mas não impede que o modelo invente uma citação. Alguns modelos atuais, como o [Claude Opus 4.7 e posteriores](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide), retornam erro se você definir uma temperatura diferente do padrão.',
           ],
           columns: ['Tarefa', 'T Recomendada', 'Motivo'],
           rows: [
             {
               'Tarefa': 'Geração de citações',
               'T Recomendada': '0,0–0,1',
-              'Motivo': 'Saída determinista; minimiza a variação de tokens',
+              'Motivo': 'Menos variação; confira mesmo assim',
             },
             {
               'Tarefa': 'Resumo',
@@ -2540,7 +2103,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         oneWrongToken: {
           title: '🔍 Um token errado',
           content: [
-            'Com Temperatura 0,7, uma única variação de token pode mudar "Smith 2024" para "Smith 2023" ou "Nature" para "Nature Methods". Para geração de citações, mesmo T = 0,2 introduz risco desnecessário. Use T = 0,0 a menos que tenha uma razão específica para não fazê-lo.',
+            'Com temperatura alta, um único token diferente pode transformar "Smith 2024" em "Smith 2023" ou "Nature" em "Nature Methods". Um valor baixo reduz essa variação, mas um ano errado também pode surgir com T = 0,0. É a verificação que o pega.',
           ],
         },
         contextWindow: {
@@ -2551,39 +2114,39 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Modelo', 'Janela de Contexto', 'Capacidade Aproximada de Páginas'],
           rows: [
             {
-              'Modelo': 'GPT-5.6 (OpenAI)',
-              'Janela de Contexto': '1M tokens',
-              'Capacidade Aproximada de Páginas': '~800 páginas acadêmicas padrão por sessão',
+              'Modelo': 'GPT-6.3 Astra (OpenAI)',
+              'Janela de Contexto': '1,05M tokens',
+              'Capacidade Aproximada de Páginas': '~800 páginas (estimativa aproximada)',
             },
             {
-              'Modelo': 'Claude Opus 5 (Anthropic)',
+              'Modelo': 'Claude Opus 5.5 (Anthropic)',
               'Janela de Contexto': '1M tokens',
-              'Capacidade Aproximada de Páginas': '~800 páginas acadêmicas padrão por sessão',
+              'Capacidade Aproximada de Páginas': '~800 páginas (estimativa aproximada)',
             },
             {
-              'Modelo': 'Gemini 3.1 Pro (Google DeepMind)',
+              'Modelo': 'Gemini 4 Carbon (Google DeepMind)',
               'Janela de Contexto': '1M tokens',
-              'Capacidade Aproximada de Páginas': '~800 páginas acadêmicas padrão por sessão',
+              'Capacidade Aproximada de Páginas': '~800 páginas (estimativa aproximada)',
             },
           ],
           items: [
-            'GPT-5.6, Claude Opus 5 e Gemini 3.1 Pro compartilham atualmente uma janela de contexto de 1 milhão de tokens. Para tarefas de pesquisa com menos de 20 artigos, os três modelos processam o contexto completo sem problemas. Para revisões sistemáticas cobrindo 50–200 artigos, os três agora conseguem processar a cópia completa em uma sessão — embora o efeito "lost in the middle" continue reduzindo a precisão de recuperação para material no meio do contexto, independentemente do tamanho da janela.',
-            'Para corpus realmente grandes (mais de 500 artigos), um pipeline RAG — onde os artigos são fragmentados, incorporados em um banco de dados vetorial e recuperados por similaridade semântica — é a arquitetura correta, não a injeção direta de contexto.',
+            'Os três modelos informam cerca de 1 milhão de tokens. Como estimativa aproximada, são umas 800 páginas acadêmicas, ou cerca de 50 artigos de 15 páginas, sem contar o prompt e a resposta. Revisões maiores precisam de lotes ou recuperação, e o efeito "lost in the middle" pode prejudicar o material no meio do contexto. Em apps de chat os limites podem ser menores que na API.',
+            'Para corpus com centenas de artigos, use um pipeline RAG (os artigos são divididos, indexados em um banco vetorial e recuperados por similaridade semântica) em vez de colar tudo no prompt.',
             'Para uma explicação mais profunda das janelas de contexto e por que os modelos perdem informações no meio do contexto, consulte [Janelas de contexto explicadas](/pt/prompt-engineering/context-windows-explained-why-ai-forgets).',
           ],
         },
         lostInMiddle: {
           title: '🔍 Perdido no meio',
           content: [
-            'Mesmo dentro da janela de contexto declarada de um modelo, a precisão de recuperação para informações colocadas no meio de entradas longas diminui. Coloque seus artigos mais importantes no início e o material de referência no final. Esta é uma limitação conhecida documentada em pesquisas da Anthropic e do Google.',
+            'Mesmo dentro da janela declarada, os modelos usam pior a informação no meio de entradas longas, como mostrou o [estudo "Lost in the Middle" (Liu et al., 2023)](https://arxiv.org/abs/2307.03172). Coloque o essencial no início ou no fim e a pergunta depois dos documentos.',
           ],
         },
         globalContext: {
           title: 'Contexto global e regional para IA de pesquisa',
           content: [
-            'As instituições de pesquisa europeias exigem cada vez mais que a pesquisa assistida por IA cumpra a Lei de IA da UE, que obriga transparência, rastreabilidade e supervisão humana para aplicações de IA de alto risco, incluindo publicação acadêmica. Mistral AI (França) é frequentemente usada em ambientes acadêmicos da UE porque seus modelos são implantáveis on-premise e cumprem os requisitos de residência de dados do GDPR para dados de pesquisa sensíveis.',
-            'As instituições de pesquisa chinesas usam **Qwen3** (Alibaba) e **DeepSeek** como principais ferramentas de IA de pesquisa — ambos são de código aberto, implantáveis localmente e processam literatura em idioma CJK mais rápido do que modelos treinados no Ocidente. As Medidas Provisórias da China para IA Generativa (2023) exigem que o conteúdo de pesquisa gerado por IA seja rotulado como tal.',
-            'No Brasil, pesquisadores que trabalham com dados pessoais de participantes devem seguir a LGPD e as resoluções do CEP. O uso de ferramentas de IA na nuvem para processar dados sensíveis de pesquisa exige consentimento adequado e Avaliação de Impacto à Proteção de Dados (AIPD). Ferramentas locais como Ollama com Llama 4 Scout oferecem inferência on-premise sem transmissão de dados para servidores externos.',
+            'No Brasil, se os dados de pesquisa incluem dados pessoais, vale a LGPD, fiscalizada pela ANPD. Na União Europeia, o AI Act define deveres por categoria de risco, e a publicação acadêmica não aparece como uso de alto risco. Consulte as regras de declaração de uso de IA da revista e da instituição. Rodar um modelo nos próprios servidores, como um de pesos abertos da Mistral, evita enviar prompts a terceiros, mas sozinho não garante conformidade. Isto não é aconselhamento jurídico.',
+            'Pesquisadores na China usam com frequência modelos **Qwen** (Alibaba) e **DeepSeek**, também disponíveis com pesos abertos para uso local. As regras chinesas de rotulagem de conteúdo gerado por IA se dirigem principalmente a provedores e plataformas; veja o que sua instituição e a editora exigem declarar.',
+            'Quem não pode enviar dados à nuvem pode rodar um modelo pequeno de pesos abertos com o **Ollama**, por exemplo o Llama 3.1 8B em um computador com pelo menos 8 GB de RAM. Os prompts vão para o modelo na sua própria máquina; confira também as regras de dados da instituição.',
           ],
         },
         commonMistakes: {
@@ -2592,17 +2155,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Evite esses erros comuns ao usar ferramentas de IA para pesquisa:**',
           ],
           items: [
-            '**Selecionar com base em tabelas de classificação de benchmarks (não na tarefa real)** — **Correção:** Escolha modelos por adequação à tarefa, não por posição na tabela de classificação. Os campeões de benchmark (GPT-5.6) são superdimensionados para resumos; a vantagem de custo do Gemini 3.1 Pro domina quando você só precisa de processamento de contexto.',
-            '**Assumir que janela de contexto = qualidade (os três modelos de ponta agora em 1M; LLaMA 4 Scout oferece 10M localmente)** — **Correção:** A janela de contexto é uma dimensão, não uma medida de qualidade. 1M de tokens importa apenas para mais de 50 artigos. Para revisões bibliográficas pequenas, preço e adequação à tarefa — não o tamanho da janela — devem guiar a escolha do modelo, já que GPT-5.6, Claude Opus 5 e Gemini 3.1 Pro agora estão empatados em contexto.',
-            '**Usar modelo frontier para cada tarefa** — **Correção:** Encaminhe tarefas por eficiência de custo: Gemini Flash para classificação, Claude Opus 5 para redação, GPT-5.6 para código. O despacho multi-modelo via PromptQuorum permite a seleção de modelo por tarefa.',
-            '**Ignorar conformidade regional e residência de dados (LGPD do Brasil, GDPR da UE)** — **Correção:** Pesquisa no Brasil deve usar ferramentas em conformidade com a LGPD para dados pessoais de participantes. Ferramentas locais (Ollama, Mistral on-premise) garantem que os dados não saiam da infraestrutura da instituição.',
-            '**Bloqueio de fornecedor sem camada de abstração** — **Correção:** Use ferramentas de despacho multi-modelo (PromptQuorum) para evitar bloqueio de fornecedor. Uma única chamada de API encaminha para o melhor modelo por tarefa; mudar de fornecedor não requer mudanças de código.',
+            '**Escolher por rankings de benchmarks, e não pela tarefa** – **Correção:** escolha pelo ajuste à tarefa. Teste um modelo menor e mais barato nos seus resumos antes de pagar pelo topo de linha.',
+            '**Achar que janela de contexto grande é qualidade** – **Correção:** o tamanho é uma dimensão, não uma medida de qualidade. Pesa em corpus grandes; em revisões pequenas, precisão e preço importam mais.',
+            '**Usar o maior modelo para tudo** – **Correção:** deixe a classificação simples para um modelo pequeno e guarde os grandes para leitura e escrita difíceis. O envio multimodelo do PromptQuorum facilita a comparação.',
+            '**Ignorar a residência de dados (LGPD, GDPR, China)** – **Correção:** antes de enviar dados inéditos ou pessoais, veja onde prompts e artigos são processados. Modelos locais com Ollama são uma opção.',
+            '**Depender de um só fornecedor** – **Correção:** mantenha os prompts neutros em relação ao fornecedor para enviá-los a vários modelos e trocar quando um mudar.',
           ],
         },
         relatedReading: {
           title: 'Leitura relacionada',
           items: [
-            '[RAG Explicado](/pt/prompt-engineering/rag-explained) — a arquitetura de recuperação que impulsiona Elicit, Consensus e todas as ferramentas de IA de pesquisa em produção',
+            '[RAG Explicado](/pt/prompt-engineering/rag-explained) — a arquitetura de recuperação que impulsiona Elicit, Consensus e ferramentas de pesquisa semelhantes',
             '[Limitações da IA — O que os LLMs não podem fazer](/pt/prompt-engineering/ai-limitations-what-llms-cant-do) — por que a alucinação é estrutural, não um bug que pode ser corrigido',
             '[Prompt Injection e Segurança](/pt/prompt-engineering/prompt-injection-and-security) — riscos de injeção indireta ao alimentar conteúdo web raspado em pipelines de pesquisa',
             '[Chain-of-Thought Prompting](/pt/prompt-engineering/chain-of-thought-prompting) — raciocínio estruturado para tarefas de análise sistemática',
@@ -2617,9 +2180,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Como realizar pesquisa com IA',
           numberedItems: [
             '**Mapeie seu fluxo de trabalho de pesquisa por fase: descoberta, coleta, síntese, verificação.** Use Perplexity para descoberta exploratória, Elicit para extração de literatura estruturada, Consensus para síntese de evidências e scite.ai para verificação de citações. Encaminhe cada tarefa para a ferramenta projetada para ela.',
-            '**Defina a Temperatura (T) em 0,0–0,1 para geração de citações.** A saída determinista minimiza as alucinações em nomes de autores, anos e DOIs. Use T = 0,7–0,9 apenas para brainstorming de hipóteses, não para qualquer afirmação baseada em fatos.',
+            '**Use temperatura baixa para citações quando o modelo permitir.** 0,0–0,1 para citações e 0,7–0,9 só para brainstorming de hipóteses. Isso não substitui a verificação.',
             '**Estruture os prompts de pesquisa com função, escopo, objetivo, requisito de citação e formato de saída.** Exemplo: "Você é um pesquisador de revisão sistemática. Analise apenas artigos revisados por pares entre 2020 e 2026. Resuma o consenso científico sobre [tema]. Cite cada afirmação com autor, ano, revista. Retorne como tabela: Afirmação | Fonte | Ano | Confiança."',
-            '**Use a verificação cruzada multi-modelo para detectar citações alucinadas.** Execute a mesma pergunta de pesquisa no GPT-5.6, Claude Opus 5 e Gemini 3.1 Pro via PromptQuorum. Qualquer citação onde os modelos discordam em autor, ano ou revista exige verificação manual no Google Scholar ou PubMed.',
+            '**Compare modelos para achar citações frágeis.** Faça a mesma pergunta a GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Carbon pelo PromptQuorum. Toda citação com autor, ano ou periódico divergente deve ser conferida no Google Scholar ou PubMed.',
             '**Verifique todas as citações manualmente antes de incluí-las em trabalhos acadêmicos.** Cada referência gerada por IA deve ser verificada contra o banco de dados fonte. Citações alucinadas foram confirmadas em artigos que passaram pela revisão por pares em conferências de elite como o NeurIPS 2025.',
           ],
         },
@@ -2629,15 +2192,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
             {
               q: 'Qual é a melhor ferramenta de IA para pesquisa acadêmica em 2026?',
-              a: 'Nenhuma ferramenta individual ganha em todas as fases de pesquisa. Elicit lidera para revisões bibliográficas estruturadas e extração de dados de PDFs de seu banco de dados de mais de 138M de artigos. Consensus lidera para síntese rápida de evidências com seu Consensus Meter (Sim/Não/Possivelmente). Perplexity lidera para pesquisa exploratória rápida e amplamente citada por fontes acadêmicas e web. O fluxo de trabalho de maior qualidade usa os três sequencialmente.',
+              a: 'Nenhuma ferramenta serve para todas as fases. O Elicit é adequado para revisões estruturadas e extração de dados sobre mais de 138M de artigos. O Consensus, para resumos rápidos de evidências com o Consensus Meter. A Perplexity, para explorar fontes web e acadêmicas. Usá-las em sequência e conferir as fontes funciona melhor que confiar em uma só.',
             },
             {
               q: 'Qual é a precisão da saída de pesquisa gerada por IA?',
-              a: 'A precisão varia conforme a tarefa e o modelo. As melhores taxas de alucinação para resumos de texto são de 1,3–4,1%. Para perguntas de conhecimento geral, a média entre modelos é de 9,2%. Os domínios jurídico e médico atingem 18,7% e 15,6%. Em janeiro de 2026, o GPTZero confirmou mais de 100 citações alucinadas em 53 artigos do NeurIPS 2025 que passaram pela revisão por pares — o que significa que os erros de IA nem sempre são detectados por revisores especialistas.',
+              a: 'Depende da tarefa e do modelo. A OpenAI informa taxas de alucinação de 33% para o o3 e 48% para o o4-mini no PersonQA, e o ranking de resumos da Vectara começa em 1,8%. Em janeiro de 2026, a GPTZero relatou 100 citações alucinadas em artigos aceitos na NeurIPS 2025: a revisão especializada não pega todos os erros.',
             },
             {
               q: 'Quantos artigos acadêmicos uma IA pode processar de uma vez?',
-              a: 'Depende da janela de contexto do modelo. GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic) e Gemini 3.1 Pro (Google DeepMind) processam atualmente ~800 páginas acadêmicas padrão por sessão (1M tokens de contexto cada). Para corpus maiores que isso, é necessário um pipeline RAG com banco de dados vetorial.',
+              a: 'Depende da janela de contexto. GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Carbon informam cerca de 1M tokens cada, umas 800 páginas acadêmicas como estimativa. Para coleções maiores, use um pipeline RAG com banco de dados vetorial.',
             },
             {
               q: 'É seguro citar referências geradas por IA em artigos acadêmicos?',
@@ -2645,11 +2208,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'A assistência de pesquisa com IA funciona de forma diferente no Brasil?',
-              a: 'Sim. Pesquisadores brasileiros devem cumprir a LGPD (Lei Geral de Proteção de Dados) ao usar ferramentas de IA com dados de pesquisa sensíveis. Instituições que processam dados de participantes de pesquisa sob aprovação do CEP devem garantir que os dados não sejam transmitidos para APIs externas sem proteção adequada. Ferramentas locais como Ollama com modelos LLaMA oferecem inferência on-premise sem egress de dados.',
+              a: 'As ferramentas são parecidas, mas mudam as regras e a disponibilidade. No Brasil, observe a LGPD e as regras de declaração de IA da instituição; na UE, o GDPR. Na China, Qwen e DeepSeek são comuns. Se os dados não podem sair da instituição, um modelo como o Llama 3.1 8B roda localmente com Ollama a partir de 8 GB de RAM.',
             },
             {
               q: 'Qual temperatura devo usar para tarefas de pesquisa com IA?',
-              a: 'Defina a temperatura em 0,0–0,1 para geração de citações — a saída determinista minimiza a variação de tokens que poderia corromper o nome de um autor ou um DOI. Use 0,1–0,3 para resumos onde a redação natural importa. Reserve 0,7–0,9 apenas para brainstorming de hipóteses onde a saída diversa é o objetivo.',
+              a: 'Se o modelo aceita temperatura, use 0,0–0,1 para citações, 0,1–0,3 para resumos e 0,7–0,9 só para brainstorming. Vários modelos de raciocínio atuais rejeitam temperatura personalizada, e nenhum valor impede citações inventadas.',
             },
             {
               q: 'O que é Elicit e como funciona?',
@@ -2657,7 +2220,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'As ferramentas de pesquisa com IA podem acessar artigos atrás de paywalls?',
-              a: 'A maioria das ferramentas de pesquisa com IA (Elicit, Consensus, Semantic Scholar) usa bancos de dados de artigos de acesso aberto. Elas não podem acessar artigos atrás de paywalls institucionais a menos que você faça upload dos PDFs diretamente. NotebookLM (Google) e Elicit suportam uploads de PDFs para perguntas e respostas baseadas em fontes sobre artigos aos quais você tem acesso.',
+              a: 'Muitas ferramentas indexam títulos e resumos de artigos pagos, mas o texto completo costuma se limitar ao acesso aberto ou a acordos com editoras. Para perguntar sobre um artigo a que você tem acesso, envie o PDF; NotebookLM e Elicit aceitam PDFs.',
             },
             {
               q: 'Como detecto uma citação alucinada?',
@@ -2667,16 +2230,24 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: 'O Perplexity AI é confiável para pesquisa acadêmica?',
               a: 'Perplexity AI é confiável para pesquisa exploratória — mapear um tema, identificar pesquisadores-chave e encontrar fontes relevantes para investigar mais. Não é confiável como fonte final de citações porque busca na web, incluindo fontes não revisadas por pares. Use Perplexity para descoberta, depois verifique qualquer afirmação específica usando Elicit, Semantic Scholar ou busca direta no banco de dados antes de citar.',
             },
+            {
+              q: 'Existe alguma IA que nunca alucina citações?',
+              a: 'Não. Ferramentas que buscam em uma base de artigos inventam menos referências que um chatbot respondendo de memória, mas podem ler mal um trabalho ou ligá-lo à afirmação errada. Abra cada fonte, confira autor, ano e DOI e veja se o texto sustenta a frase.',
+            },
           ],
         },
         sources: {
           title: 'Fontes e leituras adicionais',
           items: [
             '[Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompting Techniques"](https://arxiv.org/abs/2406.06608) — cataloga mais de 58 técnicas de prompting aplicáveis a fluxos de trabalho de pesquisa',
-            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — primeiros casos documentados de citações alucinadas que entraram nas atas de conferências de elite',
+            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — citações alucinadas em artigos aceitos na NeurIPS',
             '[Federal Reserve Bank of St. Louis, 2025. "The Impact of Generative AI on Work Productivity"](https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity) — trabalhadores que usam IA relatam 33% mais produtividade por hora assistida por IA',
             '[Vectara Hallucination Evaluation Model (HHEM)](https://huggingface.co/vectara/hallucination_evaluation_model) — modelo de código aberto e tabela de classificação para medir as taxas de alucinação dos LLMs em diferentes domínios',
             '[Elicit Research Documentation](https://elicit.com/research) — documentação técnica da busca semântica do Elicit e metodologia de extração estruturada',
+            '[Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) – taxas de alucinação de modelos ao resumir documentos',
+            '[OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) – resultados de alucinação no PersonQA',
+            '[Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) – como a posição em entradas longas afeta o uso',
+            '[Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) – obter referências direto de uma base bibliográfica',
           ],
         },
       },
@@ -2687,12 +2258,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       heroImage: '/images/ai-powered-research-overview-hero-fr.webp',
       title: 'Recherche Assistée par IA : Outils, Taux d\'Hallucination et Workflows de Vérification',
-      intro: 'Les outils de recherche IA réduisent le temps de revue de littérature de plusieurs semaines à quelques heures — mais introduisent un risque critique : des citations hallucinées qui passent la révision par les pairs. GPTZero a confirmé plus de 100 références fabriquées dans des articles NeurIPS 2025 ayant passé un examen multi-réviseurs. Le workflow fiable achemine chaque étape de recherche vers le bon outil (Elicit pour l\'extraction, Consensus pour la synthèse, scite.ai pour la vérification) et vérifie les affirmations factuelles entre au moins deux modèles indépendants avant de leur faire confiance.',
+      intro: 'Les outils de recherche IA peuvent réduire le temps de recherche et de tri de la littérature, mais ajoutent un risque : des citations qui semblent réelles et ne le sont pas. GPTZero a signalé 100 citations hallucinées confirmées dans des articles acceptés à NeurIPS 2025. Un workflow plus sûr confie chaque étape à un outil adapté (Elicit pour l\'extraction, Consensus pour la synthèse, scite.ai pour le contexte des citations) et vérifie chaque référence à la source.',
       publishDate: '2026-03-23',
-      dateModified: '2026-08-29',
-      readTime: '9 min de lecture',
+      dateModified: '2026-12-13',
+      readTime: '10 min de lecture',
       seoTitle: 'Recherche IA : Vérifier Citations & Éviter Hallucinations',
-      metaDescription: 'Synthèse en heures au lieu de semaines avec Elicit, Consensus, scite.ai. Détectez hallucinations (9,2%), vérifiez citations modèles, maîtrisez workflows.',
+      metaDescription: 'Aucune IA ne garantit des citations réelles. Comparez Elicit, Consensus, scite.ai et les vérificateurs, les taux d\'hallucination et contrôlez les sources.',
       educationalLevel: 'Beginner',
       schema: {
         '@context': 'https://schema.org',
@@ -2700,9 +2271,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         url: 'https://www.promptquorum.com/fr/prompt-engineering/ai-powered-research',
         inLanguage: 'fr',
         headline: 'Recherche Assistée par IA : Outils, Taux d\'Hallucination et Workflows de Vérification',
-        description: 'Les outils de recherche IA réduisent les revues de littérature de semaines à heures — mais des taux d\'hallucination de 9,2% rendent les workflows de vérification obligatoires. Couvre Elicit, Consensus, Perplexity, scite.ai, le cross-checking multi-modèles et les frameworks de prompts pour la recherche.',
+        description: 'Les outils IA accélèrent le travail bibliographique, mais aucun modèle ne garantit des citations réelles. Elicit, Consensus, Perplexity, scite.ai, vérificateurs, recoupement multi-modèles et prompts.',
         datePublished: '2026-03-23',
-        dateModified: '2026-08-29',
+        dateModified: '2026-12-13',
         author: {
           '@type': 'Person',
           name: 'Hans Kuepper',
@@ -2725,137 +2296,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '@type': 'SoftwareApplication', name: 'Perplexity AI' },
           { '@type': 'SoftwareApplication', name: 'scite.ai' },
           { '@type': 'SoftwareApplication', name: 'NotebookLM' },
-          { '@type': 'SoftwareApplication', name: 'GPT-5.6' },
-          { '@type': 'SoftwareApplication', name: 'Claude Opus 5' },
-          { '@type': 'SoftwareApplication', name: 'Gemini 3.1 Pro' },
+          { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra' },
+          { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5' },
+          { '@type': 'SoftwareApplication', name: 'Gemini 4 Carbon' },
           { '@type': 'Organization', name: 'PromptQuorum' },
         ],
         'proficiencyLevel': 'Beginner',
-      },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        inLanguage: 'fr',
-        name: 'Comment utiliser l\'IA pour la recherche avec des résultats vérifiés',
-        step: [
-          {
-            '@type': 'HowToStep',
-            position: 1,
-            name: 'Utiliser Perplexity pour cartographier le paysage du sujet',
-            text: 'Commencez avec Perplexity AI pour la recherche exploratoire et la cartographie du sujet sur les sources académiques et web.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 2,
-            name: 'Utiliser Elicit pour trouver des articles et extraire des données',
-            text: 'Utilisez Elicit pour la recherche sémantique dans 138M+ articles et extrayez des tableaux de données structurées directement depuis les PDFs.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 3,
-            name: 'Utiliser Consensus pour vérifier le consensus scientifique',
-            text: 'Utilisez Consensus pour synthétiser les preuves et évaluer le consensus scientifique sur votre hypothèse centrale.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 4,
-            name: 'Cross-checker les affirmations sur plusieurs modèles',
-            text: 'Exécutez votre question de recherche simultanément sur GPT-5.6, Claude Opus 5 et Gemini 3.1 Pro pour détecter les hallucinations.',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 5,
-            name: 'Utiliser scite.ai pour vérifier que les citations ne sont pas rétractées',
-            text: 'Utilisez scite.ai pour confirmer que vos citations clés n\'ont pas été rétractées ou contredites par des recherches ultérieures.',
-          },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'fr',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'Quel est le meilleur outil IA pour la recherche académique en 2026 ?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Aucun outil unique ne gagne sur toutes les étapes de recherche. Elicit est en tête pour les revues de littérature structurées et l\'extraction de données PDF depuis sa base de 138M+ articles. Consensus est en tête pour la synthèse rapide des preuves avec son Consensus Meter (Oui/Non/Peut-être). Perplexity est en tête pour la recherche exploratoire rapide et largement citée sur les sources académiques et web. Le workflow de meilleure qualité utilise les trois séquentiellement.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Quelle est la précision des résultats de recherche générés par IA ?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'La précision varie selon la tâche et le modèle. Les meilleurs taux d\'hallucination pour la synthèse de texte sont de 1,3 à 4,1%. Pour les questions de connaissances générales, la moyenne sur les modèles est de 9,2%. Les domaines juridique et médical atteignent 18,7% et 15,6%. En janvier 2026, GPTZero a confirmé 100+ citations hallucinées dans 53 articles NeurIPS 2025 ayant passé la révision par les pairs.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Combien d\'articles académiques une IA peut-elle traiter à la fois ?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Cela dépend de la fenêtre de contexte du modèle. GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic) et Gemini 3.1 Pro (Google DeepMind) traitent actuellement ~800 pages académiques standard par session (fenêtre de 1M tokens chacun). Au-delà, un pipeline RAG (Retrieval-Augmented Generation) avec une base de données vectorielle est nécessaire.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Est-il sûr de citer des références générées par IA dans des articles académiques ?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Non — pas sans vérification. Les modèles IA génèrent des citations plausibles qui peuvent avoir des auteurs incorrects, des volumes erronés ou des DOIs incorrects. Chaque citation générée par IA doit être vérifiée contre la base de données source (Google Scholar, PubMed, arXiv) avant inclusion dans un travail académique.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'L\'assistance à la recherche IA fonctionne-t-elle différemment en dehors des États-Unis ?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Oui. Les chercheurs européens doivent respecter les exigences de transparence de l\'AI Act de l\'UE pour les travaux assistés par IA. Les institutions chinoises utilisent principalement Qwen3 (Alibaba) et DeepSeek. Les chercheurs japonais sous les directives de gouvernance des données METI utilisent souvent des modèles locaux basés sur Ollama — Llama 4 8B fonctionne localement avec 8 Go de RAM.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Quelle température dois-je utiliser pour les tâches de recherche IA ?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Réglez la température sur 0,0–0,1 pour la génération de citations — la sortie déterministe minimise la variation de tokens qui pourrait corrompre un nom d\'auteur ou un DOI. Utilisez 0,1–0,3 pour la synthèse où la formulation naturelle compte. Réservez 0,7–0,9 uniquement pour le brainstorming d\'hypothèses.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Qu\'est-ce qu\'Elicit et comment fonctionne-t-il ?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Elicit est un assistant de recherche IA qui utilise la recherche sémantique sur 138M+ articles académiques et 545 000 essais cliniques. Contrairement à la recherche par mots-clés, il correspond aux articles par similarité conceptuelle. Sa fonctionnalité principale est l\'extraction de données structurées — extraire méthodologie, taille d\'échantillon et résultats directement du texte intégral des PDFs.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Les outils de recherche IA peuvent-ils accéder aux articles derrière des paywalls ?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'La plupart des outils de recherche IA (Elicit, Consensus, Semantic Scholar) utilisent des bases de données d\'articles en accès libre. Ils ne peuvent pas accéder aux articles derrière des paywalls institutionnels sauf si vous téléchargez les PDFs directement. NotebookLM (Google) et Elicit supportent tous deux les téléchargements de PDFs pour des Q&A ancrés sur vos propres fichiers.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Comment détecter une citation hallucinée ?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Vérifiez la citation via Google Scholar ou PubMed. Contrôlez que les noms d\'auteurs, la revue, le volume, l\'année et le DOI correspondent exactement. Utilisez scite.ai pour confirmer que l\'article a une activité de citation. Cross-checkez avec un second modèle IA : si des détails diffèrent, les deux versions nécessitent une vérification manuelle.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Perplexity AI est-il fiable pour la recherche académique ?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Perplexity AI est fiable pour la recherche exploratoire — cartographier un sujet, identifier des chercheurs clés et trouver des sources pertinentes. Il n\'est pas fiable comme source de citation finale car il recherche sur le web incluant des sources non évaluées par les pairs. Utilisez Perplexity pour la découverte, puis vérifiez toute affirmation spécifique avec Elicit, Semantic Scholar ou une recherche directe en base de données avant de citer.',
-            },
-          },
-        ],
       },
       itemListSchema: {
         '@context': 'https://schema.org',
@@ -2865,11 +2311,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'description': 'Comparaison des outils de recherche IA pour la découverte, l\'extraction, la synthèse et la vérification des citations',
         'numberOfItems': 6,
         'itemListElement': [
-          { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': '138M+ articles. Extraction de données structurées depuis PDFs. Gratuit : 5 000 crédits/mois.' },
-          { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '~200M articles. Synthèse des preuves avec Consensus Meter (Oui/Non/Peut-être). Gratuit limité.' },
-          { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': '200M+ articles. Découverte d\'articles, graphes de citations, résumés TLDR. Entièrement gratuit.' },
+          { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': '138M+ articles. Extraction structurée depuis des PDF. Recherche gratuite avec l\'offre Basic.' },
+          { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '400M+ articles (chiffre éditeur). Synthèse avec Consensus Meter. Gratuit limité.' },
+          { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': '214M+ articles. Découverte, graphes de citations, résumés TLDR. Entièrement gratuit.' },
           { '@type': 'ListItem', 'position': 4, 'name': 'Perplexity AI', 'description': 'Web + académique. Réponses citées en temps réel, exploration large. Gratuit limité.' },
-          { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': '1,2Md+ déclarations de citations. Analyse soutien/contradiction/mention. Gratuit limité.' },
+          { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': '1,6B+ citations indexées. Analyse appui/contradiction/mention. Essai 7 jours puis payant.' },
           { '@type': 'ListItem', 'position': 6, 'name': 'NotebookLM', 'description': 'Documents téléchargés. Q&A ancré sur vos propres fichiers. Gratuit/niveau Plus.' },
         ],
       },
@@ -2878,13 +2324,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Points Clés',
           isTldr: true,
           items: [
-            'Les outils de recherche IA réduisent les revues de littérature de semaines à heures — mais nécessitent des workflows structurés et spécifiques à chaque étape pour produire des résultats précis',
-            'Le taux moyen d\'hallucination IA est de 9,2% pour les connaissances générales ; 18,7% pour le droit ; 48% pour OpenAI o4-mini sur PersonQA — aucun modèle n\'est immunisé',
+            'Les outils de recherche IA peuvent accélérer la revue de littérature, mais exigent des workflows par étape et la vérification des sources',
+            'Les taux d\'hallucination dépendent de la tâche et du benchmark : OpenAI indique 33 % pour o3 et 48 % pour o4-mini sur PersonQA',
             'Utilisez Elicit pour l\'extraction de données structurées, Consensus pour la synthèse des preuves, Perplexity pour l\'exploration, scite.ai pour la vérification des citations',
-            'Le cross-checking multi-modèles (GPT-5.6 + Claude Opus 5 + Gemini 3.1 Pro) détecte les hallucinations que les workflows à modèle unique manquent',
-            'Réglez la Température (T) sur 0,0–0,2 pour la génération de citations ; utilisez 0,7–0,9 uniquement pour le brainstorming d\'hypothèses',
-            'GPT-5.6, Claude Opus 5 et Gemini 3.1 Pro partagent désormais tous une fenêtre de contexte de 1M tokens, capable de traiter 800+ pages académiques en une seule session',
-            '100+ citations hallucinées ont passé la révision par les pairs à NeurIPS 2025 — la vérification de la recherche IA n\'est pas optionnelle',
+            'Le recoupement multi-modèles (GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon) révèle des désaccords qu\'un seul modèle masque',
+            'Si le modèle accepte la température (T), utilisez 0,0–0,2 pour les citations ; plusieurs modèles de raisonnement actuels la refusent',
+            'GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon annoncent des fenêtres de contexte d\'environ 1M tokens dans leur documentation API',
+            'GPTZero a trouvé 100 citations hallucinées dans des articles acceptés à NeurIPS 2025 : vérifier est indispensable',
           ],
         },
         quickFacts: {
@@ -2895,10 +2341,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Elicit couvre 138M+ articles et 545 000 essais cliniques avec recherche sémantique (non par mots-clés)',
-            'Taux moyen d\'hallucination IA : 9,2% pour connaissances générales, 18,7% pour droit, 48% pour o4-mini sur PersonQA',
-            '100+ citations hallucinées ont passé l\'examen par les pairs à NeurIPS 2025 (conférence ML d\'élite, 24,52% taux d\'acceptation)',
-            'La fenêtre de contexte 1M tokens de Gemini 3.1 Pro traite ~800 pages académiques par session ; GPT-5.6 ~100, Claude ~160',
-            'Temperature 0,0–0,1 pour génération de citations ; 0,7–0,9 uniquement pour brainstorming d\'hypothèses',
+            'Taux d\'hallucination sur PersonQA selon la system card d\'OpenAI : o3 33 %, o4-mini 48 %',
+            '100 citations hallucinées dans des articles acceptés à NeurIPS 2025 (GPTZero ; taux d\'acceptation de la piste principale 24,52 %)',
+            'GPT-6.3 Astra (1,05M tokens), Claude Opus 5.5 et Gemini 4 Carbon (1M chacun) acceptent plusieurs centaines de pages à la fois',
+            'Quand la température est disponible : 0,0–0,1 pour les citations, 0,7–0,9 seulement pour le brainstorming',
             'Le cross-checking multi-modèles a détecté hallucinations dans 8 sur 30 citations de test en testing PromptQuorum',
           ],
         },
@@ -2920,45 +2366,45 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Le bon outil pour chaque étape de recherche',
           content: [
             '**Aucun outil de recherche IA unique ne gère bien toutes les étapes de recherche — les workflows de meilleure qualité acheminent chaque tâche vers l\'outil le mieux conçu pour elle.**',
-            'Elicit ([elicit.com](https://elicit.com)) utilise la recherche sémantique sur 138M+ articles académiques et 545 000 essais cliniques pour extraire des données structurées directement des PDFs — méthodologies, tailles d\'échantillon, résultats — sans nécessiter de correspondance par mots-clés. Consensus ([consensus.app](https://consensus.app)) recherche dans ~200 millions d\'articles et retourne un "Consensus Meter" résumant l\'accord scientifique (Oui / Non / Peut-être) sur une question spécifique. Perplexity AI fournit les réponses citées les plus rapides sur le web et la littérature académique, ce qui en fait un choix optimal pour les phases exploratoires.',
+            'Elicit ([elicit.com](https://elicit.com)) interroge plus de 138M d\'articles académiques et 545 000 essais cliniques et place méthodes, tailles d\'échantillon et résultats dans des tableaux. Consensus ([consensus.app](https://consensus.app)) annonce un index de plus de 400M d\'articles et affiche un "Consensus Meter" qui résume l\'accord sur une question fermée. Perplexity AI donne des réponses citées issues du web et de sources académiques, adaptées à la phase exploratoire.',
           ],
           columns: ['Outil', 'Base de données', 'Fonction principale', 'Gratuit'],
           rows: [
             {
-              Outil: '[Elicit](https://elicit.com)',
+              'Outil': '[Elicit](https://elicit.com)',
               'Base de données': '138M+ articles + 545K essais',
-              'Fonction principale': 'Extraction de données structurées depuis PDFs',
-              Gratuit: 'Oui (5 000 crédits/mois)',
+              'Fonction principale': 'Extraction structurée de données depuis des PDF',
+              'Gratuit': 'Basic : recherche gratuite, rapports limités',
             },
             {
-              Outil: '[Consensus](https://consensus.app)',
-              'Base de données': '~200M articles',
+              'Outil': '[Consensus](https://consensus.app)',
+              'Base de données': '400M+ articles (chiffre éditeur)',
               'Fonction principale': 'Synthèse des preuves avec Consensus Meter',
-              Gratuit: 'Oui (limité)',
+              'Gratuit': 'Oui (limité)',
             },
             {
-              Outil: '[Semantic Scholar](https://www.semanticscholar.org)',
-              'Base de données': '200M+ articles',
-              'Fonction principale': 'Découverte d\'articles, graphes de citations, résumés TLDR',
-              Gratuit: 'Entièrement gratuit',
+              'Outil': '[Semantic Scholar](https://www.semanticscholar.org)',
+              'Base de données': '214M+ articles',
+              'Fonction principale': 'Découverte, graphes de citations, résumés TLDR',
+              'Gratuit': 'Entièrement gratuit',
             },
             {
-              Outil: '[Perplexity AI](https://www.perplexity.ai)',
+              'Outil': '[Perplexity AI](https://www.perplexity.ai)',
               'Base de données': 'Web + académique',
               'Fonction principale': 'Réponses citées en temps réel, exploration large',
-              Gratuit: 'Oui (limité)',
+              'Gratuit': 'Oui (limité)',
             },
             {
-              Outil: '[scite.ai](https://scite.ai)',
-              'Base de données': '1,2Md+ déclarations de citations',
-              'Fonction principale': 'Analyse soutien / contradiction / mention',
-              Gratuit: 'Oui (limité)',
+              'Outil': '[scite.ai](https://scite.ai)',
+              'Base de données': '1,6B+ citations indexées',
+              'Fonction principale': 'Analyse appui / contradiction / mention',
+              'Gratuit': 'Non : essai 7 jours, dès 12 $/mois (annuel)',
             },
             {
-              Outil: '[NotebookLM (Google)](https://notebook.google)',
-              'Base de données': 'Documents téléchargés',
-              'Fonction principale': 'Q&A ancré sur vos propres fichiers',
-              Gratuit: 'Gratuit / niveau Plus',
+              'Outil': '[NotebookLM (Google)](https://notebook.google)',
+              'Base de données': 'Documents importés',
+              'Fonction principale': 'Questions-réponses sur vos fichiers',
+              'Gratuit': 'Gratuit / offre Plus',
             },
           ],
           items: [
@@ -2971,38 +2417,69 @@ export const article: Partial<Record<Language, PEArticle>> = {
         hallucinationRisk: {
           title: 'Le problème des hallucinations dans la recherche IA',
           content: [
-            '**Les systèmes IA hallucinent des citations et fabriquent des statistiques — et ces erreurs survivent à la révision par les pairs.** GPTZero a analysé 4 841 articles acceptés par NeurIPS 2025 (la principale conférence en machine learning, taux d\'acceptation de 24,52%) et a trouvé 100+ citations hallucinées confirmées dans 53 articles, tous ayant passé la révision multi-réviseurs.',
+            '**Les systèmes d\'IA peuvent inventer des citations et des statistiques, et certaines de ces erreurs passent l\'évaluation par les pairs.** GPTZero a analysé 4 841 des articles acceptés à NeurIPS 2025 et signalé 100 citations hallucinées confirmées dans plus de 50 d\'entre eux.',
             'Les taux d\'hallucination varient fortement selon le domaine et la complexité de la tâche :',
           ],
           columns: ['Domaine', 'Taux d\'hallucination'],
           rows: [
-            { Domaine: 'Questions de connaissances générales', 'Taux d\'hallucination': '9,2% (moyenne sur les modèles)' },
-            { Domaine: 'Informations juridiques', 'Taux d\'hallucination': '18,7% (meilleurs modèles)' },
-            { Domaine: 'Requêtes médicales / santé', 'Taux d\'hallucination': '15,6% (moyenne globale)' },
-            { Domaine: 'Synthèse de texte (meilleurs modèles)', 'Taux d\'hallucination': '1,3–4,1%' },
-            { Domaine: 'OpenAI o4-mini sur le benchmark PersonQA', 'Taux d\'hallucination': '48%' },
+            {
+              'Domaine': 'Résumé : taux le plus bas du classement Vectara',
+              'Taux d\'hallucination': '1,8 %',
+            },
+            {
+              'Domaine': 'Résumé : Claude Opus 5.5 (Vectara)',
+              'Taux d\'hallucination': '9,9 %',
+            },
+            {
+              'Domaine': 'Résumé : Gemini 3.1 Pro (Vectara)',
+              'Taux d\'hallucination': '10,4 %',
+            },
+            {
+              'Domaine': 'Faits sur des personnes : OpenAI o3 (PersonQA)',
+              'Taux d\'hallucination': '33 %',
+            },
+            {
+              'Domaine': 'Faits sur des personnes : OpenAI o4-mini (PersonQA)',
+              'Taux d\'hallucination': '48 %',
+            },
           ],
-          blockquote: '**En termes simples :** Un assistant de recherche IA avec un taux d\'hallucination de 9,2% fabriquera environ 1 citation sur 11 qu\'il génère. Dans un article avec 40 citations, cela représente 3 à 4 références inventées — suffisant pour rétracter une publication. Le mode d\'échec central est la confiance. Les LLMs n\'expriment pas l\'incertitude proportionnellement à leur précision. Une citation hallucinée est identique à une vraie — même mise en forme, noms de revues plausibles, combinaisons d\'auteurs cohérentes.',
+          blockquote: '**En termes simples :** Un taux d\'hallucination vaut pour une tâche et un jeu de test. Vectara mesure si un résumé ajoute des faits absents du document ; PersonQA pose des questions sur des personnes. Aucun chiffre ne dit combien de vos citations sont fausses : contrôlez chacune.',
         },
         multiModelCheck: {
           title: 'Comment vérifier les résultats de recherche IA : cross-checking multi-modèles',
           content: [
-            '**Le cross-checking multi-modèles — exécuter la même question de recherche sur GPT-5.6, Claude Opus 5 et Gemini 3.1 Pro simultanément — détecte les hallucinations que les workflows à modèle unique manquent, car les modèles indépendants fabriquent rarement la même fausse affirmation spécifique.**',
-            'La logique de vérification est statistique : quand trois modèles entraînés indépendamment s\'accordent sur une citation, la probabilité qu\'ils aient tous trois hallucin le même auteur, revue, volume et année est négligeable. Quand ils divergent, cette divergence est un signal explicite de vérification manuelle.',
-            'PromptQuorum est un outil de dispatch IA multi-modèles qui envoie un prompt à plusieurs fournisseurs IA simultanément et retourne toutes les réponses côte à côte. Pour les workflows de recherche, cela signifie exécuter une citation ou une affirmation factuelle sur GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic) et Gemini 3.1 Pro (Google DeepMind) en un seul dispatch — et examiner où les trois modèles convergent ou divergent.',
+            '**Le recoupement multi-modèles (la même question à GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon) révèle des désaccords qu\'une seule réponse masque.**',
+            'La logique est simple : si les modèles divergent sur l\'auteur, l\'année ou la revue, au moins un se trompe et vous savez où chercher. La concordance n\'est qu\'un signal faible. Des modèles entraînés sur des données communes peuvent répéter la même erreur : les citations concordantes se vérifient aussi dans une base.',
+            'PromptQuorum est un outil de diffusion multi-modèles qui envoie un même prompt à plusieurs fournisseurs d\'IA à la fois et affiche les réponses côte à côte. En recherche, vous soumettez une citation ou une affirmation à des modèles d\'OpenAI, d\'Anthropic et de Google en une seule fois et voyez où ils concordent ou divergent.',
             '**Testé dans PromptQuorum — 30 prompts de citations de recherche sur trois modèles :** Les trois modèles (GPT-5.6, Claude Opus 5, Gemini 3.1 Pro) se sont accordés sur le même format de citation et DOI dans 22 cas sur 30. Dans 8 cas, au moins un modèle a produit un nom d\'auteur ou volume de revue différent — les 8 cas ont été confirmés comme hallucinations après vérification manuelle dans Google Scholar.',
           ],
           items: [
-            '**Générer** — Demandez à un modèle (ex. Claude Opus 5) de produire une synthèse de littérature avec citations',
-            '**Cross-checker** — Dispatchez la même question à GPT-5.6 et Gemini 3.1 Pro via PromptQuorum',
+            '**Générer** – Demandez à un modèle (p. ex. Claude Opus 5.5) une synthèse bibliographique avec citations',
+            '**Recouper** – Envoyez la même question à GPT-6.3 Astra et Gemini 4 Carbon via PromptQuorum',
             '**Signaler les divergences** — Toute citation sur laquelle les modèles divergent concernant l\'auteur, l\'année ou la revue nécessite une vérification manuelle',
-            '**Vérifier les affirmations convergentes** — Utilisez scite.ai pour confirmer que les citations convergentes n\'ont pas été rétractées ou contredites',
+            '**Vérifiez aussi les concordances** – Confirmez que chaque citation existe, puis voyez avec scite.ai comment les travaux ultérieurs la citent',
           ],
         },
         whyCrossCheckingWorks: {
           title: '🔍 Pourquoi le Cross-Checking Fonctionne',
           content: [
-            'Trois modèles entraînés indépendamment fabriquent rarement la même fausse affirmation spécifique — même auteur, même revue, même volume, même année. Quand tous les trois s\'accordent, la citation est presque certainement réelle. Quand ils divergent, cette divergence est votre alarme d\'hallucination.',
+            'Des modèles entraînés séparément inventent souvent des détails différents : un écart sur l\'auteur, la revue, le volume ou l\'année est une bonne alerte. Une concordance n\'est pas une preuve : ouvrez l\'article et confirmez qu\'il existe et dit ce qui est affirmé.',
+          ],
+        },
+        citationCheckers: {
+          id: 'citation-checkers',
+          title: 'Une IA peut-elle garantir des citations réelles ? Outils de contrôle',
+          content: [
+            '**Non. Aucun des modèles ou outils de cette page ne garantit que chaque citation est réelle et bien utilisée.** La recherche dans une base réduit le risque, mais un article réel peut être rattaché à une affirmation qu\'il ne soutient pas. Une [étude de 2026 sur l\'export de citations connecté à une base](https://arxiv.org/abs/2602.01686) part du constat que les modèles de langage fabriquent des citations dans des proportions importantes.',
+            'Utilisez un vérificateur après la rédaction, pas à la place de la lecture de la source. PromptQuorum n\'a pas testé les vérificateurs ci-dessous ; les descriptions reprennent les pages de chaque éditeur.',
+          ],
+          columns: ['Vérificateur', 'Ce qu\'il contrôle', 'Limite'],
+          rows: [
+            { 'Vérificateur': '[GPTZero](https://gptzero.me/hallucination-detector)', 'Ce qu\'il contrôle': 'Signale les citations probablement inventées et propose des sources', 'Limite': 'Relecture humaine requise ; meilleur en anglais' },
+            { 'Vérificateur': '[Citely](https://citely.ai/)', 'Ce qu\'il contrôle': 'Bibliographies comparées à CrossRef, PubMed, arXiv et d\'autres bases', 'Limite': 'Payant ; essai à 9 $ avec 15 crédits' },
+            { 'Vérificateur': '[Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)', 'Ce qu\'il contrôle': 'Métadonnées DOI et avis de rétractation', 'Limite': 'Gratuit ; ne vérifie pas que l\'article soutient votre phrase' },
+            { 'Vérificateur': '[scite.ai](https://scite.ai)', 'Ce qu\'il contrôle': 'Si des travaux ultérieurs appuient ou contredisent une étude', 'Limite': 'Payant après 7 jours d\'essai' },
+            { 'Vérificateur': 'Google Scholar, PubMed, site de l\'éditeur', 'Ce qu\'il contrôle': 'Que l\'article existe et dit ce qui est affirmé', 'Limite': 'Manuel et plus lent' },
           ],
         },
         promptStructure: {
@@ -3027,7 +2504,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         promptBadExample: {
           content: [
-            '**Mauvais prompt :** Les questions ouvertes sans rôle ni exigences de citation produisent des statistiques hallucinées :',
+            '**Mauvais prompt :** les questions ouvertes sans rôle ni exigence de citation peuvent produire des statistiques hallucinées :',
           ],
           blockquote: 'Quelle est la recherche sur les hallucinations IA ?',
         },
@@ -3041,14 +2518,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
         parameters: {
           title: 'Réglages de température pour la recherche',
           content: [
-            '**Réglez la Température (T) sur 0,0–0,2 pour toutes les tâches de recherche nécessitant une précision factuelle.** La Température (T) est l\'hyperparamètre appliqué à la distribution de sortie softmax : à T = 0,0, le modèle sélectionne le token de probabilité la plus élevée à chaque étape, produisant une sortie déterministe. À T = 1,0, la sortie devient plus variée — souhaitable pour les tâches créatives, dangereuse pour la génération de citations où un seul token erroné change un nom d\'auteur ou un DOI.',
+            '**Quand le modèle permet de régler la température (T), utilisez 0,0–0,2 pour les tâches de recherche exigeant de l\'exactitude.** Une T basse réduit la variation mais n\'empêche pas d\'inventer une citation. Certains modèles actuels, dont [Claude Opus 4.7 et suivants](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide), renvoient une erreur si vous fixez une température non standard.',
           ],
           columns: ['Tâche', 'T recommandée', 'Raison'],
           rows: [
             {
               Tâche: 'Génération de citations',
               'T recommandée': '0,0–0,1',
-              Raison: 'Sortie déterministe ; variation minimale des tokens',
+              Raison: 'Moins de variation ; vérifiez quand même',
             },
             {
               Tâche: 'Synthèse',
@@ -3070,7 +2547,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         oneWrongToken: {
           title: '🔍 Un seul mauvais token',
           content: [
-            'À température 0,7, une simple variation de token peut changer "Smith 2024" à "Smith 2023" ou "Nature" à "Nature Methods". Pour la génération de citations, même T = 0,2 introduit un risque inutile. Utilisez T = 0,0 sauf si vous avez une raison spécifique de ne pas le faire.',
+            'À température élevée, un seul token différent peut changer « Smith 2024 » en « Smith 2023 » ou « Nature » en « Nature Methods ». Un réglage bas réduit cette variation, mais une année fausse peut aussi apparaître à T = 0,0. C\'est la vérification qui la détecte.',
           ],
         },
         contextWindow: {
@@ -3081,39 +2558,39 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Modèle', 'Fenêtre de contexte', 'Capacité approximative en pages'],
           rows: [
             {
-              Modèle: 'GPT-5.6 (OpenAI)',
-              'Fenêtre de contexte': '1M tokens',
-              'Capacité approximative en pages': '~800 pages académiques standard par session',
+              'Modèle': 'GPT-6.3 Astra (OpenAI)',
+              'Fenêtre de contexte': '1,05M tokens',
+              'Capacité approximative en pages': '~800 pages (estimation approximative)',
             },
             {
-              Modèle: 'Claude Opus 5 (Anthropic)',
+              'Modèle': 'Claude Opus 5.5 (Anthropic)',
               'Fenêtre de contexte': '1M tokens',
-              'Capacité approximative en pages': '~800 pages académiques standard par session',
+              'Capacité approximative en pages': '~800 pages (estimation approximative)',
             },
             {
-              Modèle: 'Gemini 3.1 Pro (Google DeepMind)',
+              'Modèle': 'Gemini 4 Carbon (Google DeepMind)',
               'Fenêtre de contexte': '1M tokens',
-              'Capacité approximative en pages': '~800 pages académiques standard par session',
+              'Capacité approximative en pages': '~800 pages (estimation approximative)',
             },
           ],
           items: [
-            'GPT-5.6, Claude Opus 5 et Gemini 3.1 Pro partagent actuellement tous une fenêtre de contexte de 1 million de tokens. Pour les tâches de recherche impliquant moins de 20 articles, les trois modèles gèrent le contexte complet sans difficulté. Pour les revues systématiques couvrant 50 à 200 articles, les trois peuvent désormais traiter le corpus complet en une seule session — même si l\'effet "lost in the middle" continue de dégrader la précision de récupération pour le contenu situé au milieu du contexte, quelle que soit la taille de la fenêtre.',
-            'Pour les très grands corpus (500+ articles), un pipeline RAG — où les articles sont découpés, intégrés dans une base de données vectorielle et récupérés par similarité sémantique — est l\'architecture correcte, pas l\'injection directe de contexte.',
+            'Les trois modèles annoncent environ 1 million de tokens. En estimation approximative, cela représente quelque 800 pages académiques, soit environ 50 articles de 15 pages, hors prompt et réponse. Les revues plus vastes demandent un traitement par lots ou une récupération, et l\'effet « lost in the middle » peut pénaliser le milieu du contexte. Les limites des applications de chat peuvent être inférieures à celles de l\'API.',
+            'Pour des corpus de plusieurs centaines d\'articles, utilisez un pipeline RAG (découpage, indexation dans une base vectorielle, récupération par similarité sémantique) plutôt que de tout coller dans le prompt.',
             'Pour une explication plus profonde des fenêtres de contexte et pourquoi les modèles perdent l\'information au milieu des longs contextes, voir [les fenêtres de contexte expliquées](/fr/prompt-engineering/context-windows-explained-why-ai-forgets).',
           ],
         },
         lostInMiddle: {
           title: '🔍 Perdu au Milieu',
           content: [
-            'Même au sein de la fenêtre de contexte énoncée d\'un modèle, la précision de récupération se dégrade pour les informations placées au milieu des longues entrées. Placez vos articles les plus importants en avant et mettez le matériel de référence à la fin. Ceci est une limitation connue documentée dans la recherche Anthropic et Google.',
+            'Même dans la fenêtre annoncée, les modèles exploitent moins bien l\'information située au milieu d\'entrées longues, comme l\'a montré l\'[étude « Lost in the Middle » (Liu et al., 2023)](https://arxiv.org/abs/2307.03172). Placez l\'essentiel au début ou à la fin et votre question après les documents.',
           ],
         },
         globalContext: {
           title: 'Contexte mondial et régional de la recherche IA',
           content: [
-            'Les institutions de recherche européennes exigent de plus en plus que la recherche assistée par IA soit conforme à l\'AI Act de l\'UE, qui mandate transparence, traçabilité et supervision humaine pour les applications IA à haut risque incluant la publication académique. Mistral AI (France) est largement utilisé dans les milieux académiques européens car ses modèles sont déployables en local, satisfaisant les exigences de résidence des données RGPD pour les données de recherche sensibles.',
-            'Les institutions de recherche chinoises utilisent **Qwen3** (Alibaba) et **DeepSeek** comme principaux outils de recherche IA — les deux sont open-source, déployables localement et traitent la littérature académique en langues CJK avec un traitement de tokens plus rapide que les modèles entraînés en Occident. Les Mesures Provisoires pour l\'IA Générative de Chine (2023) exigent que le contenu de recherche généré par IA soit étiqueté comme tel — une politique qui influence maintenant les normes mondiales de publication académique.',
-            'Les universités japonaises opérant sous les directives de gouvernance des données METI déploient fréquemment **Ollama** avec Llama 4 8B localement — le modèle nécessite 8 Go de RAM pour l\'inférence locale, ne produit aucun appel API externe et répond aux normes strictes de résidence des données pour la recherche sensible.',
+            'Dans l\'UE, l\'AI Act fixe des obligations par catégorie de risque, et la publication académique n\'y figure pas comme usage à haut risque. Vérifiez les règles de déclaration de l\'IA de votre revue et de votre établissement. Si les données contiennent des données personnelles, le RGPD s\'applique ; la CNIL publie des recommandations sur l\'IA. Un modèle sur vos serveurs, par exemple à poids ouverts de Mistral, évite d\'envoyer les prompts à un tiers mais ne suffit pas à lui seul pour être conforme. Ceci ne constitue pas un conseil juridique.',
+            'Les chercheurs en Chine utilisent souvent les modèles **Qwen** (Alibaba) et **DeepSeek**, aussi disponibles en poids ouverts pour un usage local. Les règles chinoises d\'étiquetage des contenus générés par IA visent surtout les fournisseurs et les plateformes ; vérifiez ce que votre établissement et l\'éditeur demandent de déclarer.',
+            'Si vos données ne peuvent pas partir dans le cloud, un petit modèle à poids ouverts peut tourner en local avec **Ollama**, par exemple Llama 3.1 8B sur une machine d\'au moins 8 Go de RAM. Les prompts vont alors au modèle sur votre machine ; vérifiez aussi les règles de données de votre établissement.',
           ],
         },
         commonMistakes: {
@@ -3122,17 +2599,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Évitez ces erreurs fréquentes lors de l\'utilisation d\'outils IA pour la recherche :**',
           ],
           items: [
-            '**Choisir basé sur les leaderboards de benchmarks (pas la tâche réelle)** – **Correction :** Choisissez les modèles par adéquation à la tâche, pas par rang de leaderboard. Les gagnants de benchmarks (GPT-5.6) sont excessifs pour la synthèse ; l\'avantage de coût de Gemini 3.1 Pro domine quand vous avez juste besoin de traitement de contexte.',
-            '**Assumer que fenêtre de contexte = qualité (les trois modèles de pointe sont désormais à 1M ; LLaMA 4 Scout offre 10M en local)** – **Correction :** La fenêtre de contexte est une dimension, pas une mesure de qualité. 1M tokens compte seulement pour 50+ articles. Pour les petites revues de littérature, le prix et l\'adéquation à la tâche — pas la taille de la fenêtre — devraient guider le choix du modèle, puisque GPT-5.6, Claude Opus 5 et Gemini 3.1 Pro sont désormais à égalité sur le contexte.',
-            '**Utiliser le modèle frontier pour chaque tâche (différence de coût 60× Gemini Flash vs GPT)** – **Correction :** Acheminez les tâches par efficacité de coût : Gemini Flash pour classification, Claude Opus 5 pour écriture, GPT-5.6 pour code. Le dispatch multi-modèles via PromptQuorum permet la sélection de modèle par tâche.',
-            '**Ignorer la géographie et la résidence des données (UE RGPD, Chine)** – **Correction :** La recherche en UE doit utiliser des outils conformes RGPD (Mistral on-premise, Ollama local). Les institutions basées en Chine utilisent Qwen3 ou DeepSeek. Le Japon sous les directives METI utilise Ollama avec Llama 4 Scout localement.',
-            '**S\'enfermer dans un SDK provider sans couche d\'abstraction** – **Correction :** Utilisez des outils de dispatch multi-modèles (PromptQuorum) pour éviter le verrouillage fournisseur. Un seul appel API achemine vers le meilleur modèle par tâche ; changer de fournisseur ne nécessite aucun changement de code.',
+            '**Choisir d\'après les classements de benchmarks et non d\'après la tâche** – **Correction :** choisissez selon l\'adéquation à la tâche. Testez un modèle plus petit et moins cher sur vos résumés avant de payer le modèle phare.',
+            '**Croire qu\'une grande fenêtre de contexte signifie qualité** – **Correction :** la taille est une dimension, pas une mesure de qualité. Elle compte pour les grands corpus ; pour une petite revue, exactitude et prix priment.',
+            '**Utiliser le plus gros modèle pour tout** – **Correction :** confiez la classification simple à un petit modèle et réservez les grands aux lectures et rédactions difficiles. La diffusion multi-modèles de PromptQuorum facilite la comparaison.',
+            '**Ignorer la résidence des données (RGPD, Chine)** – **Correction :** avant d\'envoyer des données inédites ou personnelles, vérifiez où prompts et articles sont traités. Les modèles locaux avec Ollama sont une option.',
+            '**Dépendre d\'un seul fournisseur** – **Correction :** gardez des prompts indépendants du fournisseur pour les envoyer à plusieurs modèles et changer quand l\'un évolue.',
           ],
         },
         relatedReading: {
           title: 'Lectures complémentaires',
           items: [
-            '[RAG Explained](/fr/prompt-engineering/rag-explained) — l\'architecture de récupération qui alimente Elicit, Consensus et tous les outils de recherche IA en production',
+            '[RAG Explained](/fr/prompt-engineering/rag-explained) — l\'architecture de récupération qui alimente Elicit, Consensus et des outils de recherche similaires',
             '[AI Limitations — What LLMs Can\'t Do](/fr/prompt-engineering/ai-limitations-what-llms-cant-do) — pourquoi l\'hallucination est structurelle, pas un bug corrigeable',
             '[Prompt Injection & Security](/fr/prompt-engineering/prompt-injection-and-security) — risques d\'injection indirecte lors de l\'alimentation de contenu web scraped dans des pipelines de recherche',
             '[Chain-of-Thought Prompting](/fr/prompt-engineering/chain-of-thought-prompting) — raisonnement structuré pour les tâches d\'analyse systématique nécessitant une logique traçable',
@@ -3147,9 +2624,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Comment mener une recherche assistée par IA',
           numberedItems: [
             '**Cartographiez votre workflow de recherche par étape : découverte, collecte, synthèse, vérification.** Utilisez Perplexity pour la découverte exploratoire, Elicit pour l\'extraction de littérature structurée, Consensus pour la synthèse des preuves et scite.ai pour la vérification des citations. Acheminez chaque tâche vers l\'outil conçu pour cela.',
-            '**Réglez la Température (T) sur 0,0–0,1 pour la génération de citations.** La sortie déterministe minimise les hallucinations sur les noms d\'auteurs, les années et les DOIs. Utilisez T = 0,7–0,9 uniquement pour le brainstorming d\'hypothèses, pas pour des affirmations factuelles.',
+            '**Réglez une température basse pour les citations quand le modèle le permet.** 0,0–0,1 pour les citations et 0,7–0,9 seulement pour le brainstorming d\'hypothèses. Cela ne remplace pas la vérification.',
             '**Structurez les prompts de recherche avec rôle, périmètre, objectif, exigence de citation et format de sortie.** Exemple : \'Vous êtes un chercheur en revue systématique. Analysez les articles évalués par les pairs 2020–2026 uniquement. Résumez le consensus scientifique sur [sujet]. Citez chaque affirmation avec auteur, année, revue. Retournez sous forme de tableau : Affirmation | Source | Année | Confiance.\'',
-            '**Utilisez le cross-checking multi-modèles pour détecter les citations hallucinées.** Exécutez la même question de recherche sur GPT-5.6, Claude Opus 5 et Gemini 3.1 Pro via PromptQuorum. Toute citation sur laquelle les modèles divergent concernant l\'auteur, l\'année ou la revue nécessite une vérification manuelle dans Google Scholar ou PubMed.',
+            '**Recoupez plusieurs modèles pour repérer les citations fragiles.** Posez la même question à GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon via PromptQuorum. Toute citation dont l\'auteur, l\'année ou la revue diverge se vérifie dans Google Scholar ou PubMed.',
             '**Vérifiez toutes les citations manuellement avant de les inclure dans un travail académique.** Chaque référence générée par IA doit être vérifiée contre la base de données source. Des citations hallucinées ont été confirmées dans des articles ayant passé la révision par les pairs dans des conférences majeures comme NeurIPS 2025.',
           ],
         },
@@ -3159,15 +2636,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
             {
               q: 'Quel est le meilleur outil IA pour la recherche académique en 2026 ?',
-              a: 'Aucun outil unique ne gagne sur toutes les étapes de recherche. Elicit est en tête pour les revues de littérature structurées et l\'extraction de données PDF depuis sa base de 138M+ articles. Consensus est en tête pour la synthèse rapide des preuves avec son Consensus Meter (Oui/Non/Peut-être). Perplexity est en tête pour la recherche exploratoire rapide et largement citée. Le workflow de meilleure qualité utilise les trois séquentiellement.',
+              a: 'Aucun outil ne convient à toutes les étapes. Elicit convient aux revues structurées et à l\'extraction de données sur plus de 138M d\'articles. Consensus convient aux synthèses rapides avec son Consensus Meter. Perplexity convient à l\'exploration de sources web et académiques. Les enchaîner puis vérifier les sources vaut mieux que de s\'en remettre à un seul.',
             },
             {
               q: 'Quelle est la précision des résultats de recherche générés par IA ?',
-              a: 'La précision varie selon la tâche et le modèle. Les meilleurs taux d\'hallucination pour la synthèse de texte sont de 1,3 à 4,1%. Pour les questions de connaissances générales, la moyenne est de 9,2%. Les domaines juridique et médical atteignent 18,7% et 15,6%. En janvier 2026, GPTZero a confirmé 100+ citations hallucinées dans 53 articles NeurIPS 2025 ayant passé la révision par les pairs.',
+              a: 'Cela dépend de la tâche et du modèle. OpenAI indique des taux d\'hallucination de 33 % pour o3 et 48 % pour o4-mini sur PersonQA, et le classement de résumé de Vectara commence à 1,8 %. En janvier 2026, GPTZero a signalé 100 citations hallucinées dans des articles acceptés à NeurIPS 2025 : l\'évaluation experte ne voit pas tout.',
             },
             {
               q: 'Combien d\'articles académiques une IA peut-elle traiter à la fois ?',
-              a: 'Cela dépend de la fenêtre de contexte du modèle. GPT-5.6 (OpenAI), Claude Opus 5 (Anthropic) et Gemini 3.1 Pro (Google DeepMind) traitent actuellement ~800 pages académiques standard par session (1M tokens chacun). Au-delà, un pipeline RAG avec une base de données vectorielle est nécessaire.',
+              a: 'Cela dépend de la fenêtre de contexte. GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Carbon annoncent environ 1M tokens chacun, soit quelque 800 pages académiques en estimation. Au-delà, utilisez un pipeline RAG avec base vectorielle.',
             },
             {
               q: 'Est-il sûr de citer des références générées par IA dans des articles académiques ?',
@@ -3175,11 +2652,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'L\'assistance à la recherche IA fonctionne-t-elle différemment en dehors des États-Unis ?',
-              a: 'Oui. Les chercheurs européens doivent respecter les exigences de transparence de l\'AI Act de l\'UE. Les institutions chinoises utilisent principalement Qwen3 (Alibaba) et DeepSeek. Les chercheurs japonais sous les directives METI utilisent souvent des modèles locaux basés sur Ollama — Llama 4 8B fonctionne localement avec 8 Go de RAM, sans données quittant l\'infrastructure institutionnelle.',
+              a: 'Les outils sont proches, mais les règles et la disponibilité diffèrent. Dans l\'UE, vérifiez le RGPD et les règles de déclaration de l\'IA de votre établissement. En Chine, Qwen et DeepSeek sont courants. Si les données ne doivent pas sortir, un modèle comme Llama 3.1 8B tourne en local avec Ollama à partir de 8 Go de RAM.',
             },
             {
               q: 'Quelle température dois-je utiliser pour les tâches de recherche IA ?',
-              a: 'Réglez la température sur 0,0–0,1 pour la génération de citations — la sortie déterministe minimise la variation de tokens. Utilisez 0,1–0,3 pour la synthèse où la formulation naturelle compte. Réservez 0,7–0,9 uniquement pour le brainstorming d\'hypothèses.',
+              a: 'Si le modèle accepte une température, utilisez 0,0–0,1 pour les citations, 0,1–0,3 pour les résumés et 0,7–0,9 seulement pour le brainstorming. Plusieurs modèles de raisonnement actuels refusent une température personnalisée, et aucune valeur n\'empêche les citations inventées.',
             },
             {
               q: 'Qu\'est-ce qu\'Elicit et comment fonctionne-t-il ?',
@@ -3187,7 +2664,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Les outils de recherche IA peuvent-ils accéder aux articles derrière des paywalls ?',
-              a: 'La plupart des outils de recherche IA (Elicit, Consensus, Semantic Scholar) utilisent des bases de données d\'articles en accès libre. Ils ne peuvent pas accéder aux articles derrière des paywalls institutionnels sauf si vous téléchargez les PDFs directement. NotebookLM (Google) et Elicit supportent tous deux les téléchargements de PDFs pour des Q&A ancrés.',
+              a: 'Beaucoup d\'outils indexent les titres et résumés d\'articles payants, mais le texte intégral se limite surtout à l\'accès ouvert ou aux accords avec des éditeurs. Pour interroger un article auquel vous avez accès, importez le PDF ; NotebookLM et Elicit le permettent.',
             },
             {
               q: 'Comment détecter une citation hallucinée ?',
@@ -3197,16 +2674,24 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: 'Perplexity AI est-il fiable pour la recherche académique ?',
               a: 'Perplexity AI est fiable pour la recherche exploratoire — cartographier un sujet, identifier des chercheurs clés et trouver des sources pertinentes. Il n\'est pas fiable comme source de citation finale car il recherche sur le web incluant des sources non évaluées par les pairs. Utilisez Perplexity pour la découverte, puis vérifiez toute affirmation spécifique avec Elicit ou Semantic Scholar avant de citer.',
             },
+            {
+              q: 'Existe-t-il une IA qui n\'hallucine jamais de citations ?',
+              a: 'Non. Les outils qui puisent dans une base d\'articles inventent moins de références qu\'un chatbot répondant de mémoire, mais peuvent mal lire un travail ou l\'associer à la mauvaise affirmation. Ouvrez chaque source, vérifiez auteur, année et DOI, et confirmez que le texte soutient la phrase.',
+            },
           ],
         },
         sources: {
           title: 'Sources et lectures complémentaires',
           items: [
             '[Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompting Techniques"](https://arxiv.org/abs/2406.06608) — recense 58+ techniques de prompting applicables aux workflows de recherche',
-            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — premiers cas documentés de citations hallucinées entrant dans des actes de conférences majeures',
+            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — citations hallucinées dans des articles acceptés à NeurIPS',
             '[Federal Reserve Bank of St. Louis, 2025. "The Impact of Generative AI on Work Productivity"](https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity) — les travailleurs utilisant l\'IA rapportent 33% de productivité supplémentaire par heure assistée par IA',
             '[Vectara Hallucination Evaluation Model (HHEM)](https://huggingface.co/vectara/hallucination_evaluation_model) — modèle open-source et leaderboard pour mesurer les taux d\'hallucination LLM across domaines',
             '[Elicit Research Documentation](https://elicit.com/research) — documentation technique de la recherche sémantique et de la méthodologie d\'extraction structurée d\'Elicit',
+            '[Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) – taux d\'hallucination des modèles lors du résumé de documents',
+            '[OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) – résultats d\'hallucination sur PersonQA',
+            '[Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) – effet de la position dans les entrées longues',
+            '[Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) – récupérer les références directement dans une base bibliographique',
           ],
         },
       },
@@ -3216,12 +2701,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       heroImage: '/images/ai-powered-research-overview-hero-ja.webp',
       title: 'AI駆動型研究：ツール、幻想率、検証ワークフロー',
-      intro: 'AI研究ツールは文献レビューの時間を数週間から数時間に短縮します — ただし、重大なリスクをもたらします。ピアレビューを通過した幻想的な引用です。GPTZeroは、複数レビュアーの審査に合格したNeurIPS 2025論文で、100を超える捏造参考文献を確認しました。信頼できるワークフローは各研究段階を適切なツール（抽出用Elicit、合成用Consensus、検証用scite.ai）に送り、少なくとも2つの独立したモデルで事実主張をクロスチェックしてから信頼します。',
+      intro: 'AI研究ツールは文献の検索と選別にかかる時間を短縮できますが、本物に見えて実在しない引用というリスクがあります。GPTZeroは、NeurIPS 2025に採択された論文で100件の架空引用を確認したと報告しました。より安全な進め方は、段階ごとに適したツール（抽出はElicit、統合はConsensus、引用の文脈はscite.ai）を使い、すべての参考文献を原典で確認することです。',
       publishDate: '2026-03-23',
-      dateModified: '2026-08-29',
-      readTime: '9分で読める',
+      dateModified: '2026-12-13',
+      readTime: '10分で読める',
       seoTitle: 'AI研究：引用検証と幻想を回避（2026）',
-      metaDescription: 'Elicit、Consensus、scite.aiを活用して複数週間かかる複雑な学術文献調査を数時間に短縮することが可能です。9.2%幻想率検出、マルチモデル検証、研究ワークフロー。',
+      metaDescription: '本物の引用を保証するAIはありません。Elicit、Consensus、scite.ai、引用チェッカーを比較し、実測の幻想率と出典の確認方法を解説します。',
       educationalLevel: 'Intermediate',
       schema: {
         '@context': 'https://schema.org',
@@ -3229,9 +2714,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         url: 'https://www.promptquorum.com/ja/prompt-engineering/ai-powered-research',
         inLanguage: 'ja',
         headline: 'AI駆動型研究：ツール、幻想率、検証ワークフロー',
-        description: 'AI研究ツールは文献レビューを数週間から数時間に短縮します — ただし9.2%の幻想率により検証ワークフローが必須。Elicit、Consensus、Perplexity、scite.ai、マルチモデルクロスチェック、研究用プロンプトフレームワークをカバー。',
+        description: 'AI研究ツールは文献作業を速めますが、本物の引用を保証するモデルはありません。Elicit、Consensus、Perplexity、scite.ai、引用チェッカー、複数モデル照合、研究プロンプトを解説。',
         datePublished: '2026-03-23',
-        dateModified: '2026-08-29',
+        dateModified: '2026-12-13',
         author: {
           '@type': 'Organization',
           name: 'PromptQuorum',
@@ -3244,131 +2729,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
         keywords: ['AI研究ツール', 'AI幻想', 'Elicit', 'Consensus', 'Perplexity AI', 'scite.ai', 'RAG', 'マルチモデル検証'],
         'proficiencyLevel': 'Intermediate',
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        inLanguage: 'ja',
-        name: '検証済み出力を使用したAI研究ワークフロー',
-        step: [
-          {
-            '@type': 'HowToStep',
-            position: 1,
-            name: 'Perplexityで主題ランドスケープをマッピング',
-            text: 'Perplexity AIを探索的研究および学術・Web情報源にわたるトピックマッピングに使用します。',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 2,
-            name: 'Elicitで論文を検索してデータ抽出',
-            text: '138M+論文セマンティック検索とPDFからの構造化データテーブル抽出にElicitを使用します。',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 3,
-            name: 'Consensusで科学的合意を確認',
-            text: 'Consensusを使用して証拠を合成し、コア仮説の科学的合意を評価します。',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 4,
-            name: '複数モデルで主張をクロスチェック',
-            text: 'GPT-5.6、Claude Opus 5、Gemini 3.1 Proで研究質問を同時に実行して幻想を検出します。',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 5,
-            name: 'scite.aiで引用が取り消されていないことを確認',
-            text: 'scite.aiを使用して、主要な引用が取り消されたり後続研究に矛盾されていないことを確認します。',
-          },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'ja',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: '2026年の学術研究向け最高のAIツールは何ですか？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '単一ツールはすべての研究段階で勝ちません。Elicitは138M+論文データベースからの構造化文献レビューとPDFデータ抽出で優位。Consensusはコンセンサスメーター（はい/いいえ/おそらく）による迅速な証拠合成で優位。Perplexityは学術・Web情報源にわたる高速引用済み回答で優位。最高品質ワークフローは3つを順序立てて使用。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'AI生成研究出力の精度はどのくらいですか？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '精度はタスクとモデルによって異なります。テキスト要約の最高幻想率は1.3–4.1%。一般知識質問ではモデル平均9.2%。法律・医療分野は18.7%・15.6%。2026年1月、GPTZeroはピアレビューを通過した53のNeurIPS 2025論文で100+の幻想引用を確認 — AIエラーが専門家レビュアーに必ずしも検出されないことを示す。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'AIは一度に何件の学術論文を処理できますか？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'モデルのコンテキストウィンドウに依存。GPT-5.6（OpenAI）、Claude Opus 5（Anthropic）、Gemini 3.1 Proは現在いずれもセッションあたり〜800標準学術ページを処理（各1Mトークンコンテキスト）。それを超えるコーパスにはベクトルデータベースを持つRAGパイプラインが必要。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'AI生成参考文献を学術論文に引用することは安全ですか？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'いいえ — 検証なしではできません。AIモデルは著者名、巻号、DOIが誤った尤もらしい引用を生成します。すべてのAI生成引用は学術論文に含める前にGoogle Scholar、PubMed、arXivで検証が必須。幻想引用はNeurIPS 2025を含むトップMLカンファレンス論文で発見されている。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '米国外でAI研究支援は異なる方法で機能しますか？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'はい。欧州研究機関はAI支援作業のEU AI Act透明性要件を遵守が必須。中国機関は主にQwen3（Alibaba）とDeepSeekを使用 — CJK言語文献により高速トークン処理。日本研究者はMETIデータガバナンスガイドラインの下Ollama基盤ローカルモデルを頻繁に使用 — Llama 4 8Bは8GB RAMで動作、機関インフラ外にデータが出ない。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'AI研究タスクに使用する温度は何ですか？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '引用生成に温度を0.0–0.1に設定 — 決定論的出力は著者名やDOI破損可能なトークン変動を最小化。自然な文言が重要な要約は0.1–0.3を使用。仮説ブレインストーミング（多様な出力が目標）にのみ0.7–0.9を予約。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Elicitとは何ですか？どのように機能しますか？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Elicitは、138M+件の学術論文と545,000件の臨床試験にわたってセマンティック検索を使用するAI研究アシスタントです。キーワード検索とは異なり、概念的な類似性で論文をマッチングします。中核機能は構造化データ抽出です — キーワード一致を必要とせず、PDF全文から方法論、サンプルサイズ、結果を直接比較テーブルに抽出します。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'AI研究ツールはペイウォールの背後にある論文にアクセスできますか？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'ほとんどのAI研究ツール（Elicit、Consensus、Semantic Scholar）はオープンアクセスの論文データベースを使用しています。PDFを直接アップロードしない限り、機関のペイウォールの背後にある論文にはアクセスできません。NotebookLM（Google）とElicitはいずれも、アクセス権のある論文についてソース根拠付きQ&Aを行うためのPDFアップロードに対応しています。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '幻想的な引用をどう見分ければよいですか？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '引用をGoogle ScholarまたはPubMedで照合してください。著者名、ジャーナル、巻号、年、DOIがすべて正確に一致するかを確認します。scite.aiを使用して、その論文に引用活動があるかを確認してください — 影響力があるとされる論文の引用数がゼロであれば要注意サインです。別のAIモデルでクロスチェックし、著者やジャーナルの詳細が異なる場合は、両方のバージョンとも手動検証が必要です。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Perplexity AIは学術研究にとって信頼できますか？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Perplexity AIは探索的な研究には信頼できます — トピックの全体像の把握、主要な研究者の特定、さらに調査すべき関連ソースの発見などです。ピアレビューされていないソースを含むWeb全体を検索するため、最終的な引用元としては信頼性がありません。発見にはPerplexityを使用し、引用する前に具体的な主張はElicit、Semantic Scholar、または直接データベース検索で検証してください。',
-            },
-          },
-        ],
-      },
       itemListSchema: {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
@@ -3376,11 +2736,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         name: 'AI研究ツール比較2026',
         numberOfItems: 6,
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Elicit', description: '138M+論文。PDFからの構造化データ抽出。無料枠：月5,000クレジット。' },
-          { '@type': 'ListItem', position: 2, name: 'Consensus', description: '〜200M論文。コンセンサスメーター（はい/いいえ/おそらく）による証拠合成。無料制限。' },
-          { '@type': 'ListItem', position: 3, name: 'Semantic Scholar', description: '200M+論文。論文発見、引用グラフ、TLDR要約。完全無料。' },
+          { '@type': 'ListItem', position: 1, name: 'Elicit', description: '138M+論文。PDFから構造化データを抽出。Basicプランは検索無料。' },
+          { '@type': 'ListItem', position: 2, name: 'Consensus', description: '400M+論文（提供元の公表値）。Consensus Meterで証拠を統合。制限付き無料。' },
+          { '@type': 'ListItem', position: 3, name: 'Semantic Scholar', description: '214M+論文。論文探索、引用グラフ、TLDR要約。完全無料。' },
           { '@type': 'ListItem', position: 4, name: 'Perplexity AI', description: 'Web+学術。リアルタイム引用済み回答、幅広い探索。無料制限。' },
-          { '@type': 'ListItem', position: 5, name: 'scite.ai', description: '1.2B+引用ステートメント。支持/矛盾/言及分析。無料制限。' },
+          { '@type': 'ListItem', position: 5, name: 'scite.ai', description: '1.6B+件の引用を索引。支持・対立・言及を分析。7日間試用後は有料。' },
           { '@type': 'ListItem', position: 6, name: 'NotebookLM', description: 'アップロード文書。独自ファイルの引用元付きQ&A。無料/Plusティア。' },
         ],
       },
@@ -3389,13 +2749,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '重要ポイント',
           isTldr: true,
           items: [
-            'AI研究ツールは文献レビューを数週間から数時間に短縮 — ただし正確な出力を生成するには段階別の構造化ワークフローが必要',
-            'AI平均幻想率：一般知識9.2%、法律18.7%、OpenAI o4-mini PersonQA 48% — モデルは免疫ではない',
+            'AI研究ツールは文献作業を速められますが、段階ごとのワークフローと出典確認が必要です',
+            '幻想率はタスクとベンチマークで異なります。OpenAIはPersonQAでo3を33%、o4-miniを48%と報告しています',
             'Elicitは構造化データ抽出に、Consensusは証拠合成に、Perplexityは探索に、scite.aiは引用検証に使用',
-            'マルチモデルクロスチェック（GPT-5.6+Claude Opus 5+Gemini 3.1 Pro）は単一モデルワークフローが見逃す幻想を検出',
-            '引用生成には温度を0.0–0.2に設定；仮説ブレインストーミングにのみ0.7–0.9を使用',
-            'GPT-5.6、Claude Opus 5、Gemini 3.1 Proは現在いずれも1Mトークンのコンテキストウィンドウを共有し、単一セッションで800+学術ページを処理可能',
-            '100+の幻想引用がNeurIPS 2025でピアレビューを通過 — AI研究検証はオプションではない',
+            '複数モデルの照合（GPT-6.3 Astra+Claude Opus 5.5+Gemini 4 Carbon）で、単一モデルでは見えない食い違いが分かります',
+            '温度(T)を設定できるモデルでは引用作業に0.0–0.2を使用。最新の推論モデルには設定を受け付けないものもあります',
+            'GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 CarbonはAPI資料で約1Mトークンのコンテキストウィンドウを示しています',
+            'GPTZeroはNeurIPS 2025採択論文で100件の架空引用を発見。検証は必須です',
           ],
         },
         quickFacts: {
@@ -3406,10 +2766,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Elicitは138M+論文と545,000臨床試験をセマンティック検索（キーワード非）でカバー',
-            'AI平均幻想率：一般知識9.2%、法律18.7%、o4-mini PersonQA 48%',
-            '100+の幻想引用がNeurIPS 2025（トップMLカンファレンス、24.52%採択率）でピアレビューを通過',
-            'GPT-5.6、Claude Opus 5、Gemini 3.1 Proはいずれも1Mトークンのコンテキストウィンドウを共有し、セッションあたり〜800学術ページを処理',
-            '引用生成は温度0.0–0.1；仮説ブレインストーミングにのみ0.7–0.9',
+            'OpenAIのシステムカードにおけるPersonQAの幻想率：o3 33%、o4-mini 48%',
+            'NeurIPS 2025採択論文で架空引用100件（GPTZero。本会議の採択率24.52%）',
+            'GPT-6.3 Astra（1.05Mトークン）、Claude Opus 5.5とGemini 4 Carbon（各1M）は数百ページを一度に扱えます',
+            '温度に対応する場合：引用作業は0.0–0.1、0.7–0.9はアイデア出しのみ',
             'マルチモデルクロスチェックはPromptQuantumテスト中の30テスト引用中8つの幻想を検出',
           ],
         },
@@ -3426,45 +2786,45 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '研究段階ごとの最適ツール',
           content: [
             '**単一のAI研究ツールがすべての研究段階に対応できるわけではありません — 最高品質のワークフローは、各タスクをそれに最も適したツールへ振り分けます。**',
-            'Elicit（elicit.com）は138M+件の学術論文と545,000件の臨床試験にセマンティック検索を適用し、キーワード一致を必要とせずPDFから方法論、サンプルサイズ、結果などの構造化データを直接抽出します。Consensus（consensus.app）は約2億件の論文を検索し、特定の質問に対する科学的合意を要約する「コンセンサスメーター」（はい／いいえ／おそらく）を返します。Perplexity AIはオープンWebと学術文献の両方にわたって最速の汎用引用済み回答を提供し、探索フェーズに最適です。',
+            'Elicit（[elicit.com](https://elicit.com)）は1億3800万本以上の学術論文と545,000件の臨床試験を検索し、手法・サンプル数・結果を表に抽出します。Consensus（[consensus.app](https://consensus.app)）は索引を4億本以上としており、Yes/No型の問いへの合意度を「Consensus Meter」で示します。Perplexity AIはWebと学術情報から出典付きで回答するため、探索段階に向きます。',
           ],
           columns: ['ツール', 'データベース', '主な機能', '無料枠'],
           rows: [
             {
               'ツール': '[Elicit](https://elicit.com)',
-              'データベース': '138M+論文+54.5万件の臨床試験',
+              'データベース': '138M+論文＋545K試験',
               '主な機能': 'PDFからの構造化データ抽出',
-              '無料枠': 'あり（月5,000クレジット）',
+              '無料枠': 'Basic：検索無料、レポートは制限',
             },
             {
               'ツール': '[Consensus](https://consensus.app)',
-              'データベース': '約2億件の論文',
-              '主な機能': 'コンセンサスメーターによる証拠合成',
-              '無料枠': 'あり（制限付き）',
+              'データベース': '400M+論文（提供元の公表値）',
+              '主な機能': 'Consensus Meterによる証拠の統合',
+              '無料枠': 'あり（制限）',
             },
             {
               'ツール': '[Semantic Scholar](https://www.semanticscholar.org)',
-              'データベース': '2億+件の論文',
-              '主な機能': '論文発見、引用グラフ、TLDR要約',
+              'データベース': '214M+論文',
+              '主な機能': '論文探索、引用グラフ、TLDR要約',
               '無料枠': '完全無料',
             },
             {
               'ツール': '[Perplexity AI](https://www.perplexity.ai)',
-              'データベース': 'Web+学術',
-              '主な機能': 'リアルタイム引用済み回答、幅広い探索',
-              '無料枠': 'あり（制限付き）',
+              'データベース': 'Web＋学術',
+              '主な機能': '出典付きのリアルタイム回答、幅広い探索',
+              '無料枠': 'あり（制限）',
             },
             {
               'ツール': '[scite.ai](https://scite.ai)',
-              'データベース': '12億+件の引用ステートメント',
-              '主な機能': '支持／矛盾／言及分析',
-              '無料枠': 'あり（制限付き）',
+              'データベース': '1.6B+件の引用を索引',
+              '主な機能': '支持・対立・言及の分析',
+              '無料枠': 'なし：7日試用、年払いで月12ドルから',
             },
             {
               'ツール': '[NotebookLM（Google）](https://notebook.google)',
               'データベース': 'アップロード文書',
-              '主な機能': '自分のファイルに基づくソース根拠付きQ&A',
-              '無料枠': '無料／Plusティア',
+              '主な機能': '自分のファイルに基づくQ&A',
+              '無料枠': '無料／Plusプラン',
             },
           ],
           items: [
@@ -3478,18 +2838,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'hallucination',
           title: '研究AIにおける幻想問題',
           content: [
-            '**AIシステムは引用を幻想し、統計を捏造します — そしてこれらの誤りはピアレビューを通過してしまいます。** GPTZeroはNeurIPS 2025（採択率24.52%のトップ機械学習カンファレンス）で採択された4,841本の論文を分析し、複数レビュアーのピアレビューを通過した53本の論文にわたって100件以上の幻想引用を確認しました。',
+            '**AIは引用や統計を捏造することがあり、その一部は査読を通過します。** GPTZeroはNeurIPS 2025の採択論文のうち4,841本を分析し、50本を超える論文で100件の架空引用を確認したと報告しました。',
             '幻想率はドメインとタスクの複雑さによって大きく異なります：',
           ],
           columns: ['ドメイン', '幻想率'],
           rows: [
-            { 'ドメイン': '一般知識の質問', '幻想率': '9.2%（モデル平均）' },
-            { 'ドメイン': '法律情報', '幻想率': '18.7%（上位モデル）' },
-            { 'ドメイン': '医療・ヘルスケアの質問', '幻想率': '15.6%（全体平均）' },
-            { 'ドメイン': 'テキスト要約（最良モデル）', '幻想率': '1.3—4.1%' },
-            { 'ドメイン': 'OpenAI o4-miniのPersonQAベンチマーク', '幻想率': '48%' },
+            {
+              'ドメイン': '要約：Vectaraランキングの最低値',
+              '幻想率': '1.8%',
+            },
+            {
+              'ドメイン': '要約：Claude Opus 5.5（Vectara）',
+              '幻想率': '9.9%',
+            },
+            {
+              'ドメイン': '要約：Gemini 3.1 Pro（Vectara）',
+              '幻想率': '10.4%',
+            },
+            {
+              'ドメイン': '人物の事実：OpenAI o3（PersonQA）',
+              '幻想率': '33%',
+            },
+            {
+              'ドメイン': '人物の事実：OpenAI o4-mini（PersonQA）',
+              '幻想率': '48%',
+            },
           ],
-          blockquote: '**平易な言葉で言うと：** 幻想率9.2%のAI研究アシスタントは、生成する引用のおよそ11件に1件を捏造します。40件の引用を含む論文では、3〜4件の架空の参考文献が生まれる計算になり、これは出版物の撤回につながりかねない数です。根本的な問題は「自信」です。LLMは自身の精度に比例した不確実性を表現しません。幻想的な引用は本物の引用と見分けがつきません — 同じフォーマット、それらしいジャーナル名、一貫性のある著者の組み合わせです。',
+          blockquote: '**平易な言葉で言うと：** 幻想率は特定のタスクとテストセットに対する値です。Vectaraは要約が原文にない事実を加えるかを測り、PersonQAは人物に関する質問をします。どちらもあなたの引用のうち何件が誤りかは示しません。1件ずつ確認してください。',
         },
         confidenceProblem: {
           title: '🔍 信頼問題',
@@ -3500,22 +2875,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
         multiModelCheck: {
           title: 'AI研究出力を検証する方法：マルチモデルクロスチェック',
           content: [
-            '**マルチモデルクロスチェック — 同じ研究課題をGPT-5.6、Claude Opus 5、Gemini 3.1 Proに同時に実行すること — は、単一モデルのワークフローでは見逃される幻想を検出します。独立したモデルが同じ具体的な虚偽の主張を捏造することは稀だからです。**',
-            '検証ロジックは統計的なものです。3つの独立して訓練されたモデルが1件の引用について一致する場合、3つすべてが同じ著者、ジャーナル、巻号、年を幻想する確率は無視できるほど小さくなります。モデル間で一致しない場合、その相違は手動検証が必要であることを示す明確なシグナルです。',
-            'PromptQuorumは、1つのプロンプトを複数のAIプロバイダーに同時送信し、すべての回答を並べて返すマルチモデルAIディスパッチツールです。研究ワークフローでは、これは1回のディスパッチで引用や事実主張をGPT-5.6（OpenAI）、Claude Opus 5（Anthropic）、Gemini 3.1 Pro（Google DeepMind）に実行し、3つのモデルが一致する箇所と対立する箇所を確認することを意味します。',
+            '**複数モデルの照合（同じ研究質問をGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonに投げる）で、1つの回答では見えない食い違いが分かります。**',
+            '考え方は単純です。著者・年・雑誌名が食い違えば少なくとも1つは誤りで、確認すべき箇所が分かります。一致は弱い肯定材料にすぎません。学習データが重なるモデルは同じ誤りを繰り返すことがあるため、一致した引用もデータベースで確認が必要です。',
+            'PromptQuorumは、1つのプロンプトを複数のAIプロバイダーに同時送信し、回答を並べて表示するマルチモデルディスパッチツールです。研究では、引用や事実の主張をOpenAI、Anthropic、Googleのモデルに一度に送り、一致点と相違点を確認できます。',
             '**PromptQuorumでのテスト — 3モデルにわたる30件の研究引用プロンプト：** 3つのモデル（GPT-5.6、Claude Opus 5、Gemini 3.1 Pro）はすべて、30件中22件で同じ引用フォーマットとDOIに一致しました。8件では、少なくとも1つのモデルが異なる著者名またはジャーナルの巻号を生成しており、この8件すべてがGoogle Scholarでの手動検証により幻想と確認されました。',
           ],
           items: [
-            '**生成** — 1つのモデル（例：Claude Opus 5）に引用付きの文献要約を作成させます',
-            '**クロスチェック** — PromptQuorum経由で同じ質問をGPT-5.6とGemini 3.1 Proに送信します',
+            '**生成** — 1つのモデル（例：Claude Opus 5.5）に引用付きの文献要約を作らせる',
+            '**照合** — PromptQuorumで同じ質問をGPT-6.3 AstraとGemini 4 Carbonに送る',
             '**相違をフラグ** — 著者、年、またはジャーナルでモデルの意見が分かれる引用はすべて手動検証が必要です',
-            '**一致した主張を検証** — scite.aiを使用して、一致した引用が撤回されたり反証されたりしていないことを確認します',
+            '**一致した引用も検証** — 実在を確認し、scite.aiで後続研究の引用のされ方を調べる',
           ],
         },
         whyCrossCheckingWorks: {
           title: '🔍 なぜクロスチェックが機能するか',
           content: [
-            '3つの独立訓練モデルが同じ特定の虚偽主張を稀にしか作成しません — 同じ著者、同じジャーナル、同じ巻号、同じ年。すべて3つが同意すれば、引用はほぼ確実に実在。相違すれば、その発散が幻想アラーム。',
+            '別々に学習されたモデルは異なる細部を作りがちなので、著者・雑誌・巻・年の不一致は有用な警告になります。一致は証明ではありません。論文を開き、実在と記述内容を確認してください。',
+          ],
+        },
+        citationCheckers: {
+          id: 'citation-checkers',
+          title: '本物の引用を保証するAIはある？参考文献チェックツール',
+          content: [
+            '**ありません。このページで扱うモデルやツールは、どれもすべての引用が実在し正しく使われることを保証しません。** データベース検索はリスクを下げますが、実在の論文が支持していない主張に結び付くことがあります。[データベース接続型の引用出力に関する2026年の研究](https://arxiv.org/abs/2602.01686)は、言語モデルが相当な割合で引用を捏造するという点を出発点にしています。',
+            'チェッカーは原典を読む代わりではなく、執筆後の確認に使ってください。PromptQuorumは以下のチェッカーをテストしていません。説明は各提供元のページに基づきます。',
+          ],
+          columns: ['チェッカー', '確認内容', '限界'],
+          rows: [
+            { 'チェッカー': '[GPTZero](https://gptzero.me/hallucination-detector)', '確認内容': '架空の可能性がある引用を指摘し、出典を提案', '限界': '人の確認が必要。英語で精度が高い' },
+            { 'チェッカー': '[Citely](https://citely.ai/)', '確認内容': '参考文献リストをCrossRef、PubMed、arXiv等と照合', '限界': '有料。試用は9ドルで15クレジット' },
+            { 'チェッカー': '[Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)', '確認内容': 'DOIメタデータと撤回情報', '限界': '無料。主張を支持するかは判定しない' },
+            { 'チェッカー': '[scite.ai](https://scite.ai)', '確認内容': '後続研究が支持か対立かを表示', '限界': '7日間の試用後は有料' },
+            { 'チェッカー': 'Google Scholar、PubMed、出版社ページ', '確認内容': '論文の実在と記述内容', '限界': '手作業で時間がかかる' },
           ],
         },
         promptStructure: {
@@ -3540,7 +2931,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         promptBadExample: {
           content: [
-            '**悪いプロンプトの例：** 役割や引用要件のないオープンエンドな質問は、幻想的な統計を生み出します：',
+            '**悪いプロンプト：** 役割や引用条件のない自由な質問は、架空の統計を生むことがあります。',
           ],
           blockquote: 'AIの幻想に関する研究にはどのようなものがありますか？',
         },
@@ -3555,14 +2946,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'temperature',
           title: '研究における温度設定',
           content: [
-            '**事実精度が求められるすべての研究タスクでは、温度（T）を0.0〜0.2に設定してください。** 温度（T）はソフトマックス出力分布に適用されるハイパーパラメータです。T = 0.0では、モデルは各ステップで最も確率の高いトークンを選択し、決定論的な出力を生成します。T = 1.0では出力がより多様になります — これは創造的なタスクには望ましい一方、1つの誤ったトークンが著者名やDOIを変えてしまう引用生成には危険です。',
+            '**温度(T)を設定できるモデルでは、正確さが必要な研究タスクに0.0–0.2を使います。** 低い温度は出力のばらつきを減らしますが、引用の捏造は防げません。[Claude Opus 4.7以降](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide)など一部の最新モデルは、既定値以外の温度を指定するとエラーを返します。',
           ],
           columns: ['タスク', '推奨T', '理由'],
           rows: [
             {
               'タスク': '引用生成',
               '推奨T': '0.0—0.1',
-              '理由': '決定論的出力；トークン変動を最小化',
+              '理由': '実行ごとの差が小さい。検証は必要',
             },
             {
               'タスク': '要約',
@@ -3584,7 +2975,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         oneWrongToken: {
           title: '🔍 たった1つの誤ったトークン',
           content: [
-            '温度0.7では、たった1つのトークンの変動が「Smith 2024」を「Smith 2023」に、あるいは「Nature」を「Nature Methods」に変えてしまうことがあります。引用生成では、T = 0.2でさえ不要なリスクをもたらします。特別な理由がない限り、T = 0.0を使用してください。',
+            '温度が高いと、トークン1つの違いで「Smith 2024」が「Smith 2023」に、「Nature」が「Nature Methods」に変わることがあります。低い設定はこのばらつきを減らしますが、T = 0.0でも誤った年は出ます。見つけるのは検証です。',
           ],
         },
         contextWindow: {
@@ -3596,40 +2987,40 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['モデル', 'コンテキストウィンドウ', 'おおよそのページ容量'],
           rows: [
             {
-              'モデル': 'GPT-5.6（OpenAI）',
-              'コンテキストウィンドウ': '1Mトークン',
-              'おおよそのページ容量': 'セッションあたり〜800標準学術ページ',
+              'モデル': 'GPT-6.3 Astra (OpenAI)',
+              'コンテキストウィンドウ': '1.05Mトークン',
+              'おおよそのページ容量': '約800ページ（概算）',
             },
             {
-              'モデル': 'Claude Opus 5（Anthropic）',
+              'モデル': 'Claude Opus 5.5 (Anthropic)',
               'コンテキストウィンドウ': '1Mトークン',
-              'おおよそのページ容量': 'セッションあたり〜800標準学術ページ',
+              'おおよそのページ容量': '約800ページ（概算）',
             },
             {
-              'モデル': 'Gemini 3.1 Pro（Google DeepMind）',
+              'モデル': 'Gemini 4 Carbon (Google DeepMind)',
               'コンテキストウィンドウ': '1Mトークン',
-              'おおよそのページ容量': 'セッションあたり〜800標準学術ページ',
+              'おおよそのページ容量': '約800ページ（概算）',
             },
           ],
           items: [
-            'GPT-5.6、Claude Opus 5、Gemini 3.1 Proは現在いずれも100万トークンのコンテキストウィンドウを共有しています。20本未満の論文を扱う研究タスクでは、3モデルすべてが問題なく全コンテキストを処理できます。50〜200本の論文を対象とするシステマティックレビューでは、3モデルすべてが1回のセッションで全コーパスを処理できるようになりましたが、ウィンドウサイズにかかわらず「lost in the middle」効果がコンテキスト中間に埋もれた素材の検索精度を依然として低下させます。',
-            '本当に大規模なコーパス（500本以上の論文）の場合、論文をチャンク化し、ベクトルデータベースに埋め込み、セマンティックな類似性で検索するRAGパイプラインが正しいアーキテクチャであり、コンテキストへの直接投入ではありません。',
+            '3モデルはいずれも約100万トークンとしています。概算では学術論文約800ページ、15ページの論文約50本分です（プロンプトと回答は別）。より大きなレビューには分割処理や検索が必要で、長い入力の中ほどが抜け落ちる「lost in the middle」も起こり得ます。チャットアプリの上限はAPIより低い場合があります。',
+            '数百本規模のコーパスでは、すべてをプロンプトに貼るのではなく、RAGパイプライン（論文を分割してベクトルデータベースに登録し、意味の近さで取り出す）を使います。',
             'コンテキストウィンドウの詳細な解説と、モデルがなぜコンテキストの中間で情報を失うのかについては、[コンテキストウィンドウの解説](/ja/prompt-engineering/context-windows-explained-why-ai-forgets)をご覧ください。',
           ],
         },
         lostInMiddle: {
           title: '🔍 Lost in the Middle（中間情報の喪失）',
           content: [
-            'モデルの公称コンテキストウィンドウの範囲内であっても、長い入力の中間に配置された情報は検索精度が低下します。最も重要な論文は先頭に配置し、参考資料は末尾に置いてください。これはAnthropicとGoogleの研究で文書化されている既知の制約です。',
+            '公称のコンテキスト内でも、長い入力の中ほどの情報は利用されにくいことが[「Lost in the Middle」研究（Liu他、2023年）](https://arxiv.org/abs/2307.03172)で示されています。重要な資料は冒頭か末尾に置き、質問は資料の後に書きましょう。',
           ],
         },
         globalContext: {
           id: 'regional',
           title: 'グローバルおよび地域別の研究AI事情',
           content: [
-            '欧州の研究機関では、AI支援による研究がEU AI Actに準拠することを求める動きが強まっています。同法は、学術出版を含む高リスクAIアプリケーションに対して透明性、追跡可能性、人間による監督を義務付けています。Mistral AI（フランス）はモデルをオンプレミスで展開できるため、機密性の高い研究データに対するGDPRのデータレジデンシー要件を満たすことができ、EUの学術現場で広く使用されています。',
-            '中国の研究機関は**Qwen3**（Alibaba）と**DeepSeek**を主要な研究AIツールとして使用しています — いずれもオープンソースでローカル展開が可能であり、欧米で訓練されたモデルよりも高速なトークン処理でCJK言語の学術文献を扱えます。中国の「生成AIサービス管理暫定弁法」（2023年）は、AI生成の研究コンテンツにその旨のラベル付けを義務付けており、この方針は現在、世界的な学術出版基準にも影響を与えています。',
-            '経済産業省（METI）のデータガバナンスガイドラインの下で運営される日本の大学は、**Ollama**とLlama 4 8Bをローカルに展開することがよくあります — このモデルはローカル推論に8GBのRAMを必要とし、外部APIコールを一切発生させず、機密性の高い研究に対する厳格なデータレジデンシー基準を満たします。',
+            '日本では、研究データに個人情報が含まれる場合は個人情報保護法が適用されます。経済産業省などが公表するAI事業者ガイドラインや、所属機関・投稿先のAI利用開示ルールも確認してください。EUではAI Actがリスク区分ごとに義務を定めており、学術出版は高リスク用途として挙げられていません。これは法的助言ではありません。',
+            '中国の研究者は**Qwen**（Alibaba）や**DeepSeek**を利用することが多く、オープンウェイト版はローカルでも動かせます。中国のAI生成コンテンツ表示規則は主にサービス事業者やプラットフォーム向けです。所属機関と出版社が求める開示内容を確認してください。',
+            'データをクラウドに送れない場合は、**Ollama**で小型のオープンウェイトモデルをローカル実行できます。例えばLlama 3.1 8Bは8GB以上のRAMを持つPCで動きます。プロンプトは自分のマシン上のモデルに送られますが、機関のデータ規定も確認してください。',
           ],
         },
         commonMistakes: {
@@ -3638,17 +3029,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**AI研究ツール使用時これらのよくある誤りを回避：**',
           ],
           items: [
-            '**ベンチマークリーダボードで選択（実際のタスク非）** — **修正：** タスク適合で、リーダボード順位ではなくモデルを選択。ベンチマーク勝者（GPT-5.6）は要約に過度；Gemini 3.1 Proのコスト利点は単なるコンテキスト処理で支配。',
-            '**コンテキストウィンドウ=品質と想定（3大フロンティアモデルすべてが現在1M；LLaMA 4 Scoutはローカルで10M）** — **修正：** コンテキストウィンドウは1次元であり品質の指標ではない。1Mトークンは50+論文でのみ重要。小規模な文献レビューでは、ウィンドウサイズではなく価格とタスク適合性でモデルを選ぶべき — GPT-5.6、Claude Opus 5、Gemini 3.1 Proは現在コンテキストで同等。',
-            '**あらゆるタスクでフロンティアモデルを使用（60倍のコスト差Gemini Flash対GPT）** — **修正：** コスト効率でタスクを送信：Gemini Flash分類、Claude Opus 5執筆、GPT-5.6コード。PromptQuorum経由マルチモデルディスパッチがタスク別モデル選択を可能化。',
-            '**地政学とデータレジデンスを無視（EU GDPR、中国）** — **修正：** EU研究はGDPR準拠ツール使用（Mistralオンプレミス、Ollama​ローカル）。中国機関はQwen3またはDeepSeek使用。日本はMETIガイドラインの下Ollama+Llama 4 Scoutローカルで使用。',
-            '**抽象化レイヤーなしプロバイダSDKにロック** — **修正：** ベンダーロックイン回避にマルチモデルディスパッチツール（PromptQuorum）を使用。単一APIコールは最良モデルに送信；プロバイダ切り替えはコード変更なし。',
+            '**実際のタスクではなくベンチマーク順位で選ぶ** — **修正：** タスクへの適合で選びます。上位モデルに支払う前に、小型で安価なモデルを自分の要約作業で試してください。',
+            '**大きなコンテキスト＝品質と考える** — **修正：** 長さは一要素で、品質の指標ではありません。大規模コーパスでは重要ですが、小さなレビューでは正確さと料金を優先します。',
+            '**あらゆる作業に最上位モデルを使う** — **修正：** 単純な分類は小型モデルに任せ、難しい読解や執筆に大型モデルを使います。PromptQuorumの同時送信で比較できます。',
+            '**データの所在を無視する** — **修正：** 未公開データや個人情報を送る前に、プロンプトや論文がどこで処理されるか確認します。Ollamaによるローカルモデルも選択肢です。',
+            '**1社だけに依存する** — **修正：** プロンプトを特定の提供元に依存しない形にし、複数モデルに同じ指示を送れるようにします。',
           ],
         },
         relatedReading: {
           title: '関連読書',
           items: [
-            '[RAG説明](/ja/prompt-engineering/rag-explained) — Elicit、Consensus、すべてプロダクション研究AIツールに電力供給する検索アーキテクチャ',
+            '[RAG説明](/ja/prompt-engineering/rag-explained) — Elicit、Consensusや類似の研究ツールを支える検索アーキテクチャ',
             '[AI制限 — LLMが できないもの](/ja/prompt-engineering/ai-limitations-what-llms-cant-do) — 幻想がなぜ構造的か、修正可能バグではなく',
             '[プロンプトインジェクションとセキュリティ](/ja/prompt-engineering/prompt-injection-and-security) — スクレイプWebコンテンツを研究パイプラインに供給時の間接インジェクションリスク',
             '[思考の連鎖プロンプティング](/ja/prompt-engineering/chain-of-thought-prompting) — 追跡可能なロジック必要なシステマティック分析タスク用構造化推論',
@@ -3663,9 +3054,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'AI駆動型研究の実施方法',
           numberedItems: [
             '**研究ワークフローを段階別にマップ：発見、収集、合成、検証。** 探索的発見にPerplexity、構造化文献抽出にElicit、証拠合成にConsensus、引用検証にscite.aiを使用。各タスクを設計ツールに送信。',
-            '**引用生成に温度を0.0–0.1に設定。** 決定論的出力は著者名、年、DOIの幻想を最小化。仮説ブレインストーミング（多様出力が目標）にのみT=0.7–0.9を使用。',
+            '**モデルが対応していれば、引用作業には低い温度を設定します。** 引用は0.0–0.1、0.7–0.9は仮説のアイデア出しのみ。検証の代わりにはなりません。',
             '**研究プロンプトを役割、スコープ、目的、引用要件、出力フォーマットで構造化。** 例：「あなたはシステマティックレビュー研究者。2020–2026ピアレビュー論文のみ分析。[トピック]の科学的合意を要約。著者、年、ジャーナルで各主張を引用。テーブルで返却：主張|ソース|年|信頼度。」',
-            '**マルチモデルクロスチェックで幻想引用を検出。** PromptQuantumを経由同じ研究質問をGPT-5.6、Claude Opus 5、Gemini 3.1 Proで実行。著者、年、ジャーナルでモデルが相違する引用は全てGoogle ScholarまたはPubMedで手動検証が必須。',
+            '**複数モデルの照合で怪しい引用を見つけます。** PromptQuorumで同じ研究質問をGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonに送ります。著者・年・雑誌が食い違う引用はGoogle ScholarかPubMedで手動確認します。',
             '**学術著作に含める前にすべての引用を手動検証。** すべてのAI生成参考文献をソースデータベースで確認が必須。幻想引用はNeurIPS 2025を含むトップカンファレンス論文で確認されている。',
           ],
         },
@@ -3675,15 +3066,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
             {
               q: '2026年の学術研究向け最高のAIツールは何ですか？',
-              a: '単一ツールはすべての研究段階で勝ちません。Elicitは138M+論文データベースからの構造化文献レビューとPDFデータ抽出で優位。Consensusはコンセンサスメーター（はい/いいえ/おそらく）による迅速な証拠合成で優位。Perplexityは学術・Web情報源にわたる高速引用済み回答で優位。最高品質ワークフローは3つを順序立てて使用。',
+              a: 'すべての段階に合うツールはありません。Elicitは1億3800万本以上の論文からの構造化レビューとデータ抽出に、ConsensusはConsensus Meterによる素早い証拠の概観に、PerplexityはWebと学術情報の探索に向きます。順に使い、出典を確認するのが効果的です。',
             },
             {
               q: 'AI生成研究出力の精度はどのくらいですか？',
-              a: '精度はタスクとモデルによって異なります。テキスト要約の最高幻想率は1.3–4.1%。一般知識質問ではモデル平均9.2%。法律・医療分野は18.7%・15.6%。2026年1月、GPTZeroはピアレビューを通過した53のNeurIPS 2025論文で100+の幻想引用を確認 — AIエラーが専門家レビュアーに必ずしも検出されないことを示す。',
+              a: 'タスクとモデルによります。OpenAIはPersonQAでo3の幻想率を33%、o4-miniを48%と報告し、Vectaraの要約ランキングは最低1.8%です。2026年1月、GPTZeroはNeurIPS 2025採択論文で100件の架空引用を報告しました。専門家の査読でも見落とします。',
             },
             {
               q: 'AIは一度に何件の学術論文を処理できますか？',
-              a: 'モデルのコンテキストウィンドウに依存。GPT-5.6（OpenAI）、Claude Opus 5（Anthropic）、Gemini 3.1 Proは現在いずれもセッションあたり〜800標準学術ページを処理（各1Mトークンコンテキスト）。それを超えるコーパスにはベクトルデータベースを持つRAGパイプラインが必要。',
+              a: 'コンテキストウィンドウ次第です。GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Carbonは各約1Mトークンで、概算で学術論文約800ページです。それ以上はベクトルデータベースを使うRAGパイプラインが必要です。',
             },
             {
               q: 'AI生成参考文献を学術論文に引用することは安全ですか？',
@@ -3691,11 +3082,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '米国外でAI研究支援は異なる方法で機能しますか？',
-              a: 'はい。欧州研究機関はAI支援作業のEU AI Act透明性要件を遵守が必須。中国機関は主にQwen3（Alibaba）とDeepSeekを使用 — CJK言語文献により高速トークン処理。日本研究者はMETIデータガバナンスガイドラインの下Ollama基盤ローカルモデルを頻繁に使用 — Llama 4 8Bは8GB RAMで動作、機関インフラ外にデータが出ない。',
+              a: 'ツールは似ていますが、規則と利用可否が異なります。日本では個人情報保護法と所属機関のAI開示ルールを、EUではGDPRを確認してください。中国ではQwenやDeepSeekが一般的です。データを外に出せない場合、Llama 3.1 8BをOllamaで8GB以上のRAMのPCに入れて動かせます。',
             },
             {
               q: 'AI研究タスクに使用する温度は何ですか？',
-              a: '引用生成に温度を0.0–0.1に設定 — 決定論的出力は著者名やDOI破損可能なトークン変動を最小化。自然な文言が重要な要約は0.1–0.3を使用。仮説ブレインストーミング（多様な出力が目標）にのみ0.7–0.9を予約。',
+              a: '温度を指定できるモデルでは、引用作業は0.0–0.1、要約は0.1–0.3、0.7–0.9はアイデア出しのみ。最新の推論モデルには独自の温度を拒否するものがあり、どの値でも引用の捏造は防げません。',
             },
             {
               q: 'Elicitとは何ですか？どのように機能しますか？',
@@ -3703,7 +3094,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'AI研究ツールはペイウォールの背後にある論文にアクセスできますか？',
-              a: 'ほとんどのAI研究ツール（Elicit、Consensus、Semantic Scholar）はオープンアクセスの論文データベースを使用しています。PDFを直接アップロードしない限り、機関のペイウォールの背後にある論文にはアクセスできません。NotebookLM（Google）とElicitはいずれも、アクセス権のある論文についてソース根拠付きQ&Aを行うためのPDFアップロードに対応しています。',
+              a: '多くの研究ツールは有料論文のタイトルと要旨を索引しますが、全文はオープンアクセスや出版社との提携分に限られがちです。閲覧権のある論文について質問するにはPDFをアップロードします。NotebookLMとElicitが対応しています。',
             },
             {
               q: '幻想的な引用をどう見分ければよいですか？',
@@ -3713,16 +3104,24 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: 'Perplexity AIは学術研究にとって信頼できますか？',
               a: 'Perplexity AIは探索的な研究には信頼できます — トピックの全体像の把握、主要な研究者の特定、さらに調査すべき関連ソースの発見などです。ピアレビューされていないソースを含むWeb全体を検索するため、最終的な引用元としては信頼性がありません。発見にはPerplexityを使用し、引用する前に具体的な主張はElicit、Semantic Scholar、または直接データベース検索で検証してください。',
             },
+            {
+              q: '引用を絶対に捏造しないAIはありますか？',
+              a: 'ありません。論文データベースを検索するツールは、記憶から答えるチャットボットより架空の文献が少ないものの、論文を読み違えたり別の主張に結び付けたりします。出典を開き、著者・年・DOIと、本文がその一文を裏付けるかを確認してください。',
+            },
           ],
         },
         sources: {
           title: 'ソースと参考読書',
           items: [
             '[Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompting Techniques"](https://arxiv.org/abs/2406.06608) — 研究ワークフローに適用可能な58以上のプロンプティング技術をカタログ化',
-            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — 幻想引用がトップカンファレンス議事録に入った最初の文書化事例',
+            '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — NeurIPS採択論文で見つかった架空引用',
             '[Federal Reserve Bank of St. Louis, 2025. "The Impact of Generative AI on Work Productivity"](https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity) — AI使用労働者はAI支援時間あたり33%増の生産性報告',
             '[Vectara Hallucination Evaluation Model (HHEM)](https://huggingface.co/vectara/hallucination_evaluation_model) — ドメイン全体LLM幻想率測定用オープンソースモデルとリーダボード',
             '[Elicit Research Documentation](https://elicit.com/research) — Elicitのセマンティック検索と構造化抽出方法論の技術文書',
+            '[Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — 文書要約時のモデル別幻想率',
+            '[OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) — PersonQAの幻想に関する結果',
+            '[Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) — 長い入力内の位置がモデルの利用に与える影響',
+            '[Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) — 書誌データベースから参考文献を直接取得する方法',
           ],
         },
       },
@@ -3732,12 +3131,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       designSkin: 'hub',
       heroImage: '/images/ai-powered-research-overview-hero-zh.webp',
       title: 'AI研究：工具、幻想率和验证工作流',
-      intro: 'AI研究工具将文献评审时间从数周缩短至数小时 — 但引入关键风险：通过同行评审的幻想引用。GPTZero确认了超过100条NeurIPS 2025论文中的捏造引用通过多评审人审查。可靠工作流将每个研究阶段路由到合适工具（Elicit进行提取、Consensus进行合成、scite.ai进行验证），并在至少两个独立模型间交叉检查事实声明后信任。',
+      intro: 'AI研究工具能缩短文献检索和筛选时间，但也带来风险：看似真实、实际不存在的引用。GPTZero报告称，在NeurIPS 2025录用论文中确认了100条虚构引用。更稳妥的做法是按阶段选用合适的工具（Elicit提取数据、Consensus归纳证据、scite.ai查看引用语境），并逐条对照原文核实参考文献。',
       publishDate: '2026-03-23',
-      dateModified: '2026-08-29',
-      readTime: '阅读约9分钟',
+      dateModified: '2026-12-13',
+      readTime: '阅读约10分钟',
       seoTitle: 'AI研究：验证引用与避免幻想（2026）',
-      metaDescription: '用Elicit、Consensus、scite.ai等工具将文献综述从数周缩至数小时。掌握9.2%幻想率检测、多模型相互验证和研究工作流程。',
+      metaDescription: '没有任何AI能保证引用真实。对比Elicit、Consensus、scite.ai和引用核查工具，了解实测幻想率，并学会逐条核实来源。',
       educationalLevel: 'Intermediate',
       schema: {
         '@context': 'https://schema.org',
@@ -3745,9 +3144,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         url: 'https://www.promptquorum.com/zh/prompt-engineering/ai-powered-research',
         inLanguage: 'zh',
         headline: 'AI研究：工具、幻想率和验证工作流',
-        description: 'AI研究工具将文献评审从数周缩短至数小时 — 但9.2%幻想率使验证工作流成为必需。覆盖Elicit、Consensus、Perplexity、scite.ai、多模型交叉检查和研究提示框架。',
+        description: 'AI研究工具能加快文献工作，但没有模型能保证引用真实。涵盖Elicit、Consensus、Perplexity、scite.ai、引用核查工具、多模型对照与研究提示词。',
         datePublished: '2026-03-23',
-        dateModified: '2026-08-29',
+        dateModified: '2026-12-13',
         author: {
           '@type': 'Organization',
           name: 'PromptQuorum',
@@ -3760,131 +3159,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
         keywords: ['AI研究工具', 'AI幻想', 'Elicit', 'Consensus', 'Perplexity AI', 'scite.ai', 'RAG', '多模型验证'],
         'proficiencyLevel': 'Intermediate',
       },
-      howToSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'HowTo',
-        inLanguage: 'zh',
-        name: '使用经验证输出进行AI研究',
-        step: [
-          {
-            '@type': 'HowToStep',
-            position: 1,
-            name: '使用Perplexity绘制主题景观',
-            text: '使用Perplexity AI进行探索性研究和跨学术与网络来源的主题映射。',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 2,
-            name: '使用Elicit查找论文并提取数据',
-            text: '在138M+论文中使用Elicit进行语义搜索，并直接从PDF中提取结构化数据表。',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 3,
-            name: '使用Consensus检查科学共识',
-            text: '使用Consensus合成证据并评估您核心假设的科学共识。',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 4,
-            name: '在多个模型中交叉检查声明',
-            text: '在GPT-5.6、Claude Opus 5和Gemini 3.1 Pro中同时运行研究问题以检测幻想。',
-          },
-          {
-            '@type': 'HowToStep',
-            position: 5,
-            name: '使用scite.ai验证引用未被撤回',
-            text: '使用scite.ai确认您的关键引用未被撤回或后续研究矛盾。',
-          },
-        ],
-      },
-      faqSchema: {
-        '@context': 'https://schema.org',
-        '@type': 'FAQPage',
-        inLanguage: 'zh',
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: '2026年学术研究的最佳AI工具是什么？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '没有单一工具在所有研究阶段都获胜。Elicit在结构化文献评审和从其138M+论文数据库PDF提取中领先。Consensus在使用其共识计量器（是/否/也许）快速证据合成中领先。Perplexity在跨学术和网络来源快速、广泛引用的探索研究中领先。最高质量工作流顺序使用所有三个。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'AI生成研究输出的准确性如何？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '准确性因任务和模型而异。文本摘要的最佳幻想率为1.3–4.1%。一般知识问题平均9.2%。法律和医疗领域分别达到18.7%和15.6%。2026年1月，GPTZero在通过同行评审的53篇NeurIPS 2025论文中确认了100+个虚幻引用 — 这意味着AI错误并不总是被专家审查人员捕获。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'AI一次可以处理多少学术论文？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '这取决于模型的上下文窗口。GPT-5.6（OpenAI）、Claude Opus 5（Anthropic）和Gemini 3.1 Pro（Google DeepMind）目前都能每个会话处理约800页标准学术页面（各自拥有1M令牌上下文）。超出此范围的语料库需要具有向量数据库的RAG管道。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '在学术论文中引用AI生成的引用是否安全？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '否 — 未经验证不安全。AI模型生成看似合理的引用，可能有不正确的作者、错误的卷号或错误的DOI。每个AI生成的引用都必须在学术工作中包含前针对源数据库（Google Scholar、PubMed、arXiv）验证。虚幻引用已被发现在包括NeurIPS 2025的顶级机器学习会议论文中。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'AI研究协助在美国外是否以不同方式运作？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '是的。欧洲研究人员必须遵守AI协助工作的EU AI法透明度要求。中国机构主要使用Qwen3（阿里巴巴）和DeepSeek — 两者对CJK语言文献有更快的令牌处理。日本研究人员在METI数据治理指南下经常使用基于Ollama的本地模型 — Llama 4 8B在8GB RAM上本地运行，没有数据离开机构基础设施。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '我应该为AI研究任务使用什么温度？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '将温度设置为0.0–0.1以生成引用 — 确定性输出最小化令牌变动，令牌变动可能会损坏作者姓名或DOI。对于自然措辞很重要的摘要，使用0.1–0.3。仅为假设头脑风暴（多样输出是目标）保留0.7–0.9。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Elicit是什么？它是如何工作的？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Elicit是一款AI研究助手，在138M+学术论文和545,000项临床试验中使用语义搜索。与关键字搜索不同，它按概念相似性匹配论文。其核心功能是结构化数据提取 — 无需关键字匹配，即可直接从PDF全文中提取方法论、样本量和结果，生成比较表格。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'AI研究工具能访问付费墙背后的论文吗？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '大多数AI研究工具（Elicit、Consensus、Semantic Scholar）使用开放获取的论文数据库。除非您直接上传PDF，否则它们无法访问机构付费墙背后的论文。NotebookLM（Google）和Elicit都支持上传PDF，为您有权访问的论文提供基于来源的问答。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: '如何识别幻想引用？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: '在Google Scholar或PubMed中核对该引用。检查作者姓名、期刊、卷号、年份和DOI是否完全一致。使用scite.ai确认该论文有引用活动 — 一篇号称有影响力的论文如果引用数为零，就是危险信号。用第二个AI模型进行交叉检查：如果它给出不同的作者或期刊信息，两个版本都需要人工验证。',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Perplexity AI对学术研究可靠吗？',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Perplexity AI对探索性研究可靠 — 例如梳理主题全景、识别关键研究者、寻找需要进一步调查的相关来源。但它不适合作为最终引用来源，因为它搜索的是包括非同行评审来源在内的整个网络。使用Perplexity进行发现，然后在引用前用Elicit、Semantic Scholar或直接数据库查询验证任何具体声明。',
-            },
-          },
-        ],
-      },
       itemListSchema: {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
@@ -3892,11 +3166,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         name: 'AI研究工具比较2026',
         numberOfItems: 6,
         itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Elicit', description: '138M+论文。从PDF提取结构化数据。免费：每月5,000点数。' },
-          { '@type': 'ListItem', position: 2, name: 'Consensus', description: '〜200M论文。使用共识计量器的证据合成（是/否/也许）。免费受限。' },
-          { '@type': 'ListItem', position: 3, name: 'Semantic Scholar', description: '200M+论文。论文发现、引用图、TLDR摘要。完全免费。' },
+          { '@type': 'ListItem', position: 1, name: 'Elicit', description: '138M+论文。从PDF提取结构化数据。Basic套餐检索免费。' },
+          { '@type': 'ListItem', position: 2, name: 'Consensus', description: '400M+论文（厂商数据）。用Consensus Meter归纳证据。有限免费。' },
+          { '@type': 'ListItem', position: 3, name: 'Semantic Scholar', description: '214M+论文。论文发现、引用图谱、TLDR摘要。完全免费。' },
           { '@type': 'ListItem', position: 4, name: 'Perplexity AI', description: '网络+学术。实时引用答案、广泛探索。免费受限。' },
-          { '@type': 'ListItem', position: 5, name: 'scite.ai', description: '1.2B+引用声明。支持/矛盾/提及分析。免费受限。' },
+          { '@type': 'ListItem', position: 5, name: 'scite.ai', description: '索引1.6B+条引用。支持/对比/提及分析。7天试用后收费。' },
           { '@type': 'ListItem', position: 6, name: 'NotebookLM', description: '上传的文档。您自己的文件的源地引用Q&A。免费/Plus级别。' },
         ],
       },
@@ -3905,13 +3179,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '核心要点',
           isTldr: true,
           items: [
-            'AI研究工具将文献评审从数周缩短至数小时 — 但需要阶段特定的结构化工作流来产生准确的输出',
-            'AI平均幻想率：一般知识9.2%、法律18.7%、OpenAI o4-mini PersonQA 48% — 没有模型免疫',
+            'AI研究工具能加快文献工作，但需要分阶段的结构化流程和来源核查',
+            '幻想率取决于任务和基准：OpenAI报告o3在PersonQA上为33%，o4-mini为48%',
             '使用Elicit进行结构化数据提取、Consensus进行证据合成、Perplexity进行探索、scite.ai进行引用验证',
-            '多模型交叉检查（GPT-5.6+Claude Opus 5+Gemini 3.1 Pro）检测单模型工作流遗漏的幻想',
-            '为引用生成将温度(T)设置为0.0–0.2；仅为假设头脑风暴使用0.7–0.9',
-            'GPT-5.6、Claude Opus 5和Gemini 3.1 Pro现在都拥有1M令牌的上下文窗口，能在单个会话处理800+学术页面',
-            '100+虚幻引用在NeurIPS 2025通过同行评审 — AI研究验证非可选',
+            '多模型对照（GPT-6.3 Astra+Claude Opus 5.5+Gemini 4 Carbon）能暴露单一模型掩盖的分歧',
+            '模型支持温度(T)时，引用工作用0.0–0.2；部分新款推理模型不接受该参数',
+            'GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon在API文档中标明约1M令牌的上下文窗口',
+            'GPTZero在NeurIPS 2025录用论文中发现100条虚构引用，核查必不可少',
           ],
         },
         quickFacts: {
@@ -3922,10 +3196,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           ],
           items: [
             'Elicit覆盖138M+论文和545,000临床试验，具有语义搜索（非关键字）',
-            'AI平均幻想率：一般知识9.2%、法律18.7%、o4-mini PersonQA 48%',
-            '100+虚幻引用在NeurIPS 2025（顶级ML会议，24.52%接受率）通过同行评审',
-            'GPT-5.6、Claude Opus 5和Gemini 3.1 Pro现在都拥有1M令牌的上下文窗口，每个会话处理约800页学术页面',
-            '温度0.0–0.1用于引用生成；0.7–0.9仅用于假设头脑风暴',
+            'OpenAI系统卡中的PersonQA幻想率：o3 33%，o4-mini 48%',
+            'NeurIPS 2025录用论文中发现100条虚构引用（GPTZero；主会录用率24.52%）',
+            'GPT-6.3 Astra（1.05M令牌）、Claude Opus 5.5和Gemini 4 Carbon（各1M）可一次处理数百页',
+            '支持温度时：引用工作0.0–0.1，0.7–0.9仅用于头脑风暴',
             '多模型交叉检查在PromptQuorum测试中的30个测试引用中检测到8个幻想',
           ],
         },
@@ -3942,45 +3216,45 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '每个研究阶段的最佳工具',
           content: [
             '**没有单一AI研究工具能很好地处理每个研究阶段 — 最高质量的工作流会将每项任务路由到为其设计的最佳工具。**',
-            'Elicit（elicit.com）对138M+学术论文和545,000项临床试验使用语义搜索，无需关键字匹配即可直接从PDF提取方法论、样本量、结果等结构化数据。Consensus（consensus.app）搜索约2亿篇论文，返回总结特定问题科学共识的"共识计量器"（是/否/也许）。Perplexity AI在开放网络和学术文献中提供最快的通用引用答案，是探索阶段的最佳选择。',
+            'Elicit（[elicit.com](https://elicit.com)）检索1.38亿篇以上学术论文和545,000项临床试验，并把方法、样本量和结果整理成表格。Consensus（[consensus.app](https://consensus.app)）称其索引超过4亿篇论文，并用“Consensus Meter”概括某个是非问题上的共识程度。Perplexity AI根据网页和学术来源给出带引用的回答，适合探索阶段。',
           ],
           columns: ['工具', '数据库', '主要功能', '免费层级'],
           rows: [
             {
               '工具': '[Elicit](https://elicit.com)',
-              '数据库': '138M+论文+54.5万项临床试验',
+              '数据库': '138M+论文＋545K试验',
               '主要功能': '从PDF提取结构化数据',
-              '免费层级': '有（每月5,000点数）',
+              '免费层级': 'Basic：检索免费，报告有限',
             },
             {
               '工具': '[Consensus](https://consensus.app)',
-              '数据库': '约2亿篇论文',
-              '主要功能': '使用共识计量器进行证据合成',
+              '数据库': '400M+论文（厂商数据）',
+              '主要功能': '用Consensus Meter归纳证据',
               '免费层级': '有（受限）',
             },
             {
               '工具': '[Semantic Scholar](https://www.semanticscholar.org)',
-              '数据库': '2亿+论文',
+              '数据库': '214M+论文',
               '主要功能': '论文发现、引用图谱、TLDR摘要',
               '免费层级': '完全免费',
             },
             {
               '工具': '[Perplexity AI](https://www.perplexity.ai)',
-              '数据库': '网络+学术',
-              '主要功能': '实时引用答案、广泛探索',
+              '数据库': '网页＋学术',
+              '主要功能': '实时带引用回答、广泛探索',
               '免费层级': '有（受限）',
             },
             {
               '工具': '[scite.ai](https://scite.ai)',
-              '数据库': '12亿+引用声明',
-              '主要功能': '支持/矛盾/提及分析',
-              '免费层级': '有（受限）',
+              '数据库': '索引1.6B+条引用',
+              '主要功能': '支持/对比/提及分析',
+              '免费层级': '无：7天试用，年付每月12美元起',
             },
             {
               '工具': '[NotebookLM（Google）](https://notebook.google)',
               '数据库': '上传的文档',
-              '主要功能': '基于您自己文件的源引用问答',
-              '免费层级': '免费/Plus层级',
+              '主要功能': '基于自有文件的问答',
+              '免费层级': '免费／Plus套餐',
             },
           ],
           items: [
@@ -3994,18 +3268,33 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'hallucination',
           title: '研究AI中的幻想问题',
           content: [
-            '**AI系统会幻想引用并捏造统计数据 — 这些错误甚至能通过同行评审。** GPTZero分析了NeurIPS 2025（采用率24.52%的顶级机器学习会议）录用的4,841篇论文，在通过多评审人同行评审的53篇论文中发现了100多个确认的幻想引用。',
+            '**AI系统可能编造引用和数据，其中一些错误能通过同行评审。** GPTZero分析了NeurIPS 2025录用论文中的4,841篇，报告在50多篇中确认了100条虚构引用。',
             '幻想率因领域和任务复杂度而显著不同：',
           ],
           columns: ['领域', '幻想率'],
           rows: [
-            { '领域': '一般知识问题', '幻想率': '9.2%（模型平均）' },
-            { '领域': '法律信息', '幻想率': '18.7%（顶级模型）' },
-            { '领域': '医疗/健康查询', '幻想率': '15.6%（整体平均）' },
-            { '领域': '文本摘要（最佳模型）', '幻想率': '1.3—4.1%' },
-            { '领域': 'OpenAI o4-mini的PersonQA基准', '幻想率': '48%' },
+            {
+              '领域': '摘要任务：Vectara榜单最低值',
+              '幻想率': '1.8%',
+            },
+            {
+              '领域': '摘要任务：Claude Opus 5.5（Vectara）',
+              '幻想率': '9.9%',
+            },
+            {
+              '领域': '摘要任务：Gemini 3.1 Pro（Vectara）',
+              '幻想率': '10.4%',
+            },
+            {
+              '领域': '人物事实：OpenAI o3（PersonQA）',
+              '幻想率': '33%',
+            },
+            {
+              '领域': '人物事实：OpenAI o4-mini（PersonQA）',
+              '幻想率': '48%',
+            },
           ],
-          blockquote: '**用简单的话说：** 幻想率为9.2%的AI研究助手，每生成11条引用大约会捏造1条。在一篇包含40条引用的论文中，这意味着3—4条虚构的参考文献 — 足以导致一篇出版物被撤回。核心问题在于"自信"。LLM表达的不确定性与其准确性并不成正比。幻想引用与真实引用几乎无法区分 — 相同的格式、看似合理的期刊名称、连贯的作者组合。',
+          blockquote: '**用简单的话说：** 幻想率只对应特定任务和测试集。Vectara衡量摘要是否加入原文没有的事实，PersonQA考查人物问题。两者都无法说明你的引用中有多少是错的，请逐条核对。',
         },
         confidenceProblem: {
           title: '🔍 信心问题',
@@ -4016,22 +3305,38 @@ export const article: Partial<Record<Language, PEArticle>> = {
         multiModelCheck: {
           title: '如何验证AI研究输出：多模型交叉检查',
           content: [
-            '**多模型交叉检查 — 同时通过GPT-5.6、Claude Opus 5和Gemini 3.1 Pro运行同一研究问题 — 能检测出单模型工作流会遗漏的幻想，因为独立模型很少捏造出相同的具体虚假声明。**',
-            '验证逻辑基于统计学：当三个独立训练的模型对某条引用达成一致时，三者都幻想出相同作者、期刊、卷号和年份的概率微乎其微。当它们意见不一致时，这种分歧就是需要手动验证的明确信号。',
-            'PromptQuorum是一款多模型AI分派工具，可将同一提示同时发送给多个AI提供商，并并排返回所有回答。在研究工作流中，这意味着通过一次分派，将引用或事实性声明同时提交给GPT-5.6（OpenAI）、Claude Opus 5（Anthropic）和Gemini 3.1 Pro（Google DeepMind），然后查看三个模型在哪些地方一致、哪些地方冲突。',
+            '**多模型对照（把同一研究问题交给GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon）能发现单个回答掩盖的分歧。**',
+            '道理很简单：若模型在作者、年份或期刊上不一致，至少有一个是错的，你也知道该查哪里。一致只是较弱的正面信号。训练数据重叠的模型可能重复同样的错误，因此一致的引用仍需在数据库中核实。',
+            'PromptQuorum是一款多模型分派工具，可将同一提示词同时发给多家AI服务商，并排显示所有回答。做研究时，可把引用或事实陈述一次发给OpenAI、Anthropic和Google的模型，查看一致与分歧。',
             '**在PromptQuorum中测试 — 三个模型的30条研究引用提示：** 三个模型（GPT-5.6、Claude Opus 5、Gemini 3.1 Pro）在30个案例中有22个案例就相同的引用格式和DOI达成一致。在8个案例中，至少有一个模型给出了不同的作者姓名或期刊卷号 — 经Google Scholar人工核实，这8个案例全部确认为幻想。',
           ],
           items: [
-            '**生成** — 让一个模型（例如Claude Opus 5）生成带引用的文献摘要',
-            '**交叉检查** — 通过PromptQuorum将同一问题分派给GPT-5.6和Gemini 3.1 Pro',
+            '**生成** — 让一个模型（如Claude Opus 5.5）写带引用的文献综述',
+            '**对照** — 通过PromptQuorum把同一问题发给GPT-6.3 Astra和Gemini 4 Carbon',
             '**标记分歧** — 任何模型在作者、年份或期刊上意见不一致的引用都需要人工验证',
-            '**验证一致的声明** — 使用scite.ai确认达成一致的引用未被撤回或反驳',
+            '**一致的引用也要核实** — 先确认文献存在，再用scite.ai查看后续研究如何引用它',
           ],
         },
         whyCrossCheckingWorks: {
           title: '🔍 为什么交叉检查有效',
           content: [
-            '三个独立训练的模型很少捏造相同的特定虚假声明 — 相同作者、相同期刊、相同卷号、相同年份。三个全部同意时，引用几乎肯定是真实的。当他们不同意时，该差异是您的幻想警报。',
+            '分别训练的模型往往编出不同的细节，因此作者、期刊、卷号或年份不一致是有用的警报。一致并不等于证明：打开论文，确认它存在且确实这样写。',
+          ],
+        },
+        citationCheckers: {
+          id: 'citation-checkers',
+          title: '有AI能保证引用真实吗？参考文献核查工具',
+          content: [
+            '**没有。本页提到的模型和工具都不能保证每条引用真实且用得正确。** 从数据库检索能降低风险，但真实论文仍可能被套在它并不支持的观点上。一项[2026年关于连接数据库导出引用的研究](https://arxiv.org/abs/2602.01686)的出发点就是：语言模型会以相当高的比例编造引用。',
+            '核查工具应在写作后使用，不能代替阅读原文。PromptQuorum未测试下列核查工具，说明依据各提供方的页面。',
+          ],
+          columns: ['核查工具', '核查内容', '局限'],
+          rows: [
+            { '核查工具': '[GPTZero](https://gptzero.me/hallucination-detector)', '核查内容': '标出疑似虚构引用并推荐来源', '局限': '需人工复核；英文效果最好' },
+            { '核查工具': '[Citely](https://citely.ai/)', '核查内容': '将参考文献列表与CrossRef、PubMed、arXiv等比对', '局限': '收费；9美元试用含15积分' },
+            { '核查工具': '[Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)', '核查内容': 'DOI元数据和撤稿信息', '局限': '免费；不判断论文是否支持你的观点' },
+            { '核查工具': '[scite.ai](https://scite.ai)', '核查内容': '后续研究是支持还是质疑某项研究', '局限': '7天试用后收费' },
+            { '核查工具': 'Google Scholar、PubMed、出版社页面', '核查内容': '论文是否存在、是否这样写', '局限': '需手工操作，较慢' },
           ],
         },
         promptStructure: {
@@ -4056,7 +3361,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         promptBadExample: {
           content: [
-            '**错误提示：** 没有角色或引用要求的开放式问题会产生幻想统计数据：',
+            '**差的提示词：** 没有角色或引用要求的开放式问题可能产生虚构的统计数据：',
           ],
           blockquote: '关于AI幻想的研究有哪些？',
         },
@@ -4071,14 +3376,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'temperature',
           title: '研究任务的温度设置',
           content: [
-            '**对所有需要事实准确性的研究任务，将温度（T）设置为0.0—0.2。** 温度（T）是应用于softmax输出分布的超参数：当T = 0.0时，模型在每一步都选择概率最高的令牌，产生确定性输出。当T = 1.0时，输出变得更加多样 — 这对创意任务是理想的，但对引用生成来说很危险，因为一个错误的令牌就可能改变作者姓名或DOI。',
+            '**模型允许设置温度(T)时，对要求准确的研究任务使用0.0–0.2。** 低温度会减少输出波动，但无法阻止模型编造引用。部分新模型（包括[Claude Opus 4.7及更新版本](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide)）在设置非默认温度时会返回错误。',
           ],
           columns: ['任务', '推荐T值', '原因'],
           rows: [
             {
               '任务': '引用生成',
               '推荐T值': '0.0—0.1',
-              '原因': '确定性输出；最小化令牌变动',
+              '原因': '各次运行差异小；仍需核实',
             },
             {
               '任务': '摘要',
@@ -4100,7 +3405,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         oneWrongToken: {
           title: '🔍 一个错误令牌',
           content: [
-            '在温度0.7时，单个令牌的变动就可能将"Smith 2024"变为"Smith 2023"，或将"Nature"变为"Nature Methods"。对于引用生成，即使T = 0.2也会带来不必要的风险。除非有特殊理由，否则请使用T = 0.0。',
+            '温度较高时，一个不同的令牌就可能把“Smith 2024”变成“Smith 2023”，或把“Nature”变成“Nature Methods”。低温度能减少这种波动，但T = 0.0时也可能出现错误年份，只有核查能发现。',
           ],
         },
         contextWindow: {
@@ -4112,40 +3417,40 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['模型', '上下文窗口', '大致页面容量'],
           rows: [
             {
-              '模型': 'GPT-5.6（OpenAI）',
-              '上下文窗口': '1M令牌',
-              '大致页面容量': '每个会话约800页标准学术页面',
+              '模型': 'GPT-6.3 Astra (OpenAI)',
+              '上下文窗口': '1.05M令牌',
+              '大致页面容量': '约800页（粗略估算）',
             },
             {
-              '模型': 'Claude Opus 5（Anthropic）',
+              '模型': 'Claude Opus 5.5 (Anthropic)',
               '上下文窗口': '1M令牌',
-              '大致页面容量': '每个会话约800页标准学术页面',
+              '大致页面容量': '约800页（粗略估算）',
             },
             {
-              '模型': 'Gemini 3.1 Pro（Google DeepMind）',
+              '模型': 'Gemini 4 Carbon (Google DeepMind)',
               '上下文窗口': '1M令牌',
-              '大致页面容量': '每个会话约800页标准学术页面',
+              '大致页面容量': '约800页（粗略估算）',
             },
           ],
           items: [
-            'GPT-5.6、Claude Opus 5和Gemini 3.1 Pro目前都共享100万令牌的上下文窗口。对于涉及不到20篇论文的研究任务，三个模型都能轻松处理完整上下文。对于覆盖50—200篇论文的系统评审，三个模型现在都能在单次会话中处理完整语料库 — 尽管无论窗口大小如何，"lost in the middle"效应仍会降低对埋藏在上下文中间的材料的检索准确性。',
-            '对于真正大规模的语料库（500篇以上论文），正确的架构是RAG管道 — 将论文分块、嵌入向量数据库、并通过语义相似性检索 — 而非直接注入上下文。',
+            '三款模型都标明约100万令牌。粗略估算约为800页学术内容，相当于约50篇15页的论文（不含提示词和回答）。更大的综述需要分批处理或检索，且“lost in the middle”效应仍可能削弱对上下文中部内容的利用。聊天应用中的上限可能低于API。',
+            '对于数百篇论文的语料库，应使用RAG管道（将论文分块、嵌入向量数据库、按语义相似度检索），而不是全部粘贴进提示词。',
             '关于上下文窗口的更深入解释，以及模型为何会丢失上下文中间的信息，请参阅[上下文窗口详解](/zh/prompt-engineering/context-windows-explained-why-ai-forgets)。',
           ],
         },
         lostInMiddle: {
           title: '🔍 中间丢失效应',
           content: [
-            '即使在模型声明的上下文窗口范围内，放置在长输入中间的信息其检索准确性也会下降。将最重要的论文放在前面，参考材料放在最后。这是Anthropic和Google研究中记录的已知限制。',
+            '即使在标称窗口内，模型对长输入中部信息的利用也较差，[“Lost in the Middle”研究（Liu等，2023）](https://arxiv.org/abs/2307.03172)已证明这一点。把重要材料放在开头或结尾，问题放在文档之后。',
           ],
         },
         globalContext: {
           id: 'regional',
           title: '全球及区域研究AI概况',
           content: [
-            '欧洲研究机构越来越多地要求AI辅助研究遵守《欧盟人工智能法案》（EU AI Act），该法案要求包括学术出版在内的高风险AI应用具备透明度、可追溯性和人工监督。Mistral AI（法国）因其模型可在本地部署、满足敏感研究数据的GDPR数据驻留要求，而在欧盟学术界被广泛使用。',
-            '中国的研究机构将**Qwen3**（阿里巴巴）和**DeepSeek**用作主要的研究AI工具 — 两者均为开源、可本地部署，且在处理CJK语言学术文献时的令牌处理速度快于西方训练的模型。中国的《生成式人工智能服务管理暂行办法》（2023年）要求对AI生成的研究内容进行标注，这一政策目前正影响着全球的学术出版标准。',
-            '在METI数据治理指南下运营的日本大学，经常在本地部署**Ollama**和Llama 4 8B — 该模型的本地推理需要8GB RAM，不产生任何外部API调用，符合敏感研究严格的数据驻留标准。',
+            '在中国，研究数据若涉及个人信息或重要数据，需遵守《个人信息保护法》和《数据安全法》。AI生成内容标识规则主要针对服务提供者和平台；请确认所在机构和出版方要求披露什么。研究者常用**Qwen**（阿里巴巴）和**DeepSeek**，其开放权重版本也可本地运行。以上不构成法律建议。',
+            '在欧盟，AI Act按风险类别规定义务，学术出版本身未被列为高风险用途。处理个人数据时适用GDPR。请查看期刊和机构关于AI使用披露的要求。',
+            '数据不能发往云端时，可用**Ollama**在本地运行小型开放权重模型，例如在内存不少于8GB的电脑上运行Llama 3.1 8B。提示词发给本机上的模型；同时请核对机构的数据规定。',
           ],
         },
         commonMistakes: {
@@ -4154,17 +3459,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**在使用AI工具进行研究时避免这些频繁错误：**',
           ],
           items: [
-            '**基于基准排行榜选择（非实际任务）** — **修复：** 按任务拟合选择模型，而不是排行榜排名。基准赢家（GPT-5.6）对于摘要来说是过度的；Gemini 3.1 Pro的成本优势在您只需要上下文处理时占主导地位。',
-            '**假设上下文窗口=质量（三大前沿模型现在都是1M；LLaMA 4 Scout本地可达10M）** — **修复：** 上下文窗口只是一个维度，不是质量的衡量标准。1M令牌仅对50+论文重要。对于小型文献评审，应由价格和任务适配性——而非窗口大小——决定模型选择，因为GPT-5.6、Claude Opus 5和Gemini 3.1 Pro现在在上下文上已持平。',
-            '**对每个任务使用前沿模型（Gemini Flash对GPT成本相差60倍）** — **修复：** 按成本效率路由任务：Gemini Flash用于分类、Claude Opus 5用于写作、GPT-5.6用于代码。PromptQuorum多模型分派可实现按任务模型选择。',
-            '**忽视地理位置和数据驻留（EU GDPR、中国）** — **修复：** EU研究必须使用符合GDPR的工具（Mistral本地、Ollama本地）。中国机构使用Qwen3或DeepSeek。日本在METI指南下本地使用Ollama+Llama 4 Scout。',
-            '**在没有抽象层的情况下锁定到提供者SDK** — **修复：** 使用多模型分派工具（PromptQuorum）避免供应商锁定。单个API调用路由到最佳模型；更换提供者无需代码更改。',
+            '**按基准排行榜而非实际任务选型** — **修复：** 按任务适配度选模型。付费使用旗舰模型前，先用更小更便宜的模型测试你自己的摘要任务。',
+            '**认为上下文窗口大就代表质量高** — **修复：** 窗口大小只是一个维度。语料很大时才关键；小型综述更应看准确性和价格。',
+            '**所有任务都用旗舰模型** — **修复：** 简单分类交给小模型，难的阅读和写作用大模型。PromptQuorum的多模型分派便于对比。',
+            '**忽视数据驻留** — **修复：** 发送未发表数据或个人信息前，确认提示词和论文在哪里处理。用Ollama运行本地模型是一种选择。',
+            '**只依赖一家服务商** — **修复：** 保持研究提示词与服务商无关，便于发给多个模型，并在某家变化时切换。',
           ],
         },
         relatedReading: {
           title: '相关阅读',
           items: [
-            '[RAG说明](/zh/prompt-engineering/rag-explained) — 为Elicit、Consensus和所有生产研究AI工具供电的检索架构',
+            '[RAG说明](/zh/prompt-engineering/rag-explained) — Elicit、Consensus及同类研究工具背后的检索架构',
             '[AI局限性 — LLM不能做什么](/zh/prompt-engineering/ai-limitations-what-llms-cant-do) — 为什么幻想是结构性的，而不是可修复的错误',
             '[提示注入和安全](/zh/prompt-engineering/prompt-injection-and-security) — 将抓取网络内容馈送到研究管道时的间接注入风险',
             '[思想链提示](/zh/prompt-engineering/chain-of-thought-prompting) — 需要可追溯逻辑的系统分析任务的结构化推理',
@@ -4179,9 +3484,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '如何进行AI支持的研究',
           numberedItems: [
             '**按阶段映射您的研究工作流：发现、收集、合成、验证。** 使用Perplexity进行探索性发现、Elicit进行结构化文献提取、Consensus进行证据合成、scite.ai进行引用验证。将每个任务路由到为其设计的工具。',
-            '**为引用生成将温度(T)设置为0.0–0.1。** 确定性输出最小化作者名称、年份和DOI的幻想。仅将T=0.7–0.9用于假设头脑风暴，而不是任何基于事实的声明。',
+            '**模型支持时，引用工作设低温度。** 引用用0.0–0.1，0.7–0.9仅用于假设头脑风暴。这不能代替核实。',
             '**使用角色、范围、目标、引用要求和输出格式来构造研究提示。** 例如："您是系统评审研究人员。仅分析2020–2026同行评审论文。总结[主题]的科学共识。用作者、年份、期刊引用每项声明。表格返回：声明|来源|年份|信心。"',
-            '**使用多模型交叉检查检测虚幻引用。** 通过PromptQuorum在GPT-5.6、Claude Opus 5和Gemini 3.1 Pro中运行相同的研究问题。任何模型在作者、年份或期刊方面不同意的引用都需要在Google Scholar或PubMed中进行手动验证。',
+            '**用多模型对照找出可疑引用。** 通过PromptQuorum把同一研究问题发给GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon。作者、年份或期刊不一致的引用须在Google Scholar或PubMed中手动核实。',
             '**在学术著作中包含前验证所有引用。** 每个AI生成的参考文献都必须针对源数据库进行检查。虚幻引用已在包括NeurIPS 2025的顶级会议论文中得到确认。',
           ],
         },
@@ -4191,15 +3496,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           faqs: [
             {
               q: '2026年学术研究的最佳AI工具是什么？',
-              a: '没有单一工具在所有研究阶段都获胜。Elicit在结构化文献评审和从其138M+论文数据库PDF提取中领先。Consensus在使用其共识计量器（是/否/也许）快速证据合成中领先。Perplexity在跨学术和网络来源快速、广泛引用的探索研究中领先。最高质量工作流顺序使用所有三个。',
+              a: '没有哪个工具适合所有研究阶段。Elicit适合基于1.38亿篇以上论文的结构化综述和数据提取；Consensus适合用Consensus Meter快速了解证据；Perplexity适合探索网页和学术来源。依次使用并核对来源，效果好于只依赖一个。',
             },
             {
               q: 'AI生成研究输出的准确性如何？',
-              a: '准确性因任务和模型而异。文本摘要的最佳幻想率为1.3–4.1%。一般知识问题平均9.2%。法律和医疗领域分别达到18.7%和15.6%。2026年1月，GPTZero在通过同行评审的53篇NeurIPS 2025论文中确认了100+个虚幻引用 — 这意味着AI错误并不总是被专家审查人员捕获。',
+              a: '取决于任务和模型。OpenAI报告o3和o4-mini在PersonQA上的幻想率分别为33%和48%，Vectara摘要榜单最低为1.8%。2026年1月，GPTZero报告在NeurIPS 2025录用论文中发现100条虚构引用，专家评审也会漏掉错误。',
             },
             {
               q: 'AI一次可以处理多少学术论文？',
-              a: '这取决于模型的上下文窗口。GPT-5.6（OpenAI）、Claude Opus 5（Anthropic）和Gemini 3.1 Pro（Google DeepMind）目前都能每个会话处理约800页标准学术页面（各自拥有1M令牌上下文）。超出此范围的语料库需要具有向量数据库的RAG管道。',
+              a: '取决于上下文窗口。GPT-6.3 Astra、Claude Opus 5.5和Gemini 4 Carbon各标明约1M令牌，估算约800页学术内容。更大的文献集需要带向量数据库的RAG管道。',
             },
             {
               q: '在学术论文中引用AI生成的引用是否安全？',
@@ -4207,11 +3512,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'AI研究协助在美国外是否以不同方式运作？',
-              a: '是的。欧洲研究人员必须遵守AI协助工作的EU AI法透明度要求。中国机构主要使用Qwen3（阿里巴巴）和DeepSeek — 两者对CJK语言文献有更快的令牌处理。日本研究人员在METI数据治理指南下经常使用基于Ollama的本地模型 — Llama 4 8B在8GB RAM上本地运行，没有数据离开机构基础设施。',
+              a: '工具相似，但规则和可用性不同。在中国，注意《个人信息保护法》《数据安全法》及机构的AI披露要求，Qwen和DeepSeek较常用；在欧盟注意GDPR。数据不能外传时，可用Ollama在8GB以上内存的电脑上本地运行Llama 3.1 8B。',
             },
             {
               q: '我应该为AI研究任务使用什么温度？',
-              a: '将温度设置为0.0–0.1以生成引用 — 确定性输出最小化令牌变动，令牌变动可能会损坏作者姓名或DOI。对于自然措辞很重要的摘要，使用0.1–0.3。仅为假设头脑风暴（多样输出是目标）保留0.7–0.9。',
+              a: '模型支持温度时：引用工作0.0–0.1，摘要0.1–0.3，0.7–0.9仅用于头脑风暴。部分新款推理模型拒绝自定义温度，任何数值都无法防止虚构引用。',
             },
             {
               q: 'Elicit是什么？它是如何工作的？',
@@ -4219,7 +3524,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'AI研究工具能访问付费墙背后的论文吗？',
-              a: '大多数AI研究工具（Elicit、Consensus、Semantic Scholar）使用开放获取的论文数据库。除非您直接上传PDF，否则它们无法访问机构付费墙背后的论文。NotebookLM（Google）和Elicit都支持上传PDF，为您有权访问的论文提供基于来源的问答。',
+              a: '许多研究工具会索引付费论文的标题和摘要，但全文多限于开放获取或与出版社合作的内容。要就你有权访问的论文提问，可上传PDF；NotebookLM和Elicit支持上传。',
             },
             {
               q: '如何识别幻想引用？',
@@ -4229,16 +3534,24 @@ export const article: Partial<Record<Language, PEArticle>> = {
               q: 'Perplexity AI对学术研究可靠吗？',
               a: 'Perplexity AI对探索性研究可靠 — 例如梳理主题全景、识别关键研究者、寻找需要进一步调查的相关来源。但它不适合作为最终引用来源，因为它搜索的是包括非同行评审来源在内的整个网络。使用Perplexity进行发现，然后在引用前用Elicit、Semantic Scholar或直接数据库查询验证任何具体声明。',
             },
+            {
+              q: '有没有从不编造引用的AI？',
+              a: '没有。从论文数据库检索的工具比凭记忆回答的聊天机器人虚构得少，但仍可能误读论文或配错观点。打开每个来源，核对作者、年份和DOI，并确认原文支持该句。',
+            },
           ],
         },
         sources: {
           title: '来源和进一步阅读',
           items: [
             '[Schulhoff等，2024. "提示报告：提示技术的系统调查"](https://arxiv.org/abs/2406.06608) — 目录58+适用于研究工作流的提示技术',
-            '[GPTZero，2026. "GPTZero在NeurIPS 2025会议论文中发现100个新幻想"](https://gptzero.me/news/neurips/) — 虚幻引用进入顶级会议议事录的首个有案可稽',
+            '[GPTZero，2026. "GPTZero在NeurIPS 2025会议论文中发现100个新幻想"](https://gptzero.me/news/neurips/) — 在NeurIPS录用论文中发现的虚构引用',
             '[美联储圣路易斯分行，2025. "生成AI对工作生产力的影响"](https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity) — 使用AI的工人报告AI支持时间的生产力提高33%',
             '[Vectara幻想评估模型（HHEM）](https://huggingface.co/vectara/hallucination_evaluation_model) — 用于跨领域测量LLM幻想率的开源模型和排行榜',
             '[Elicit研究文档](https://elicit.com/research) — Elicit的语义搜索和结构化提取方法的技术文档',
+            '[Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — 各模型摘要文档时的幻想率',
+            '[OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) — PersonQA幻想结果',
+            '[Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) — 长输入中的位置如何影响模型利用',
+            '[Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) — 直接从书目数据库获取参考文献',
           ],
         },
       },
@@ -4249,12 +3562,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
     designSkin: 'hub',
     heroImage: '/images/ai-powered-research-overview-hero-ko.webp',
     title: 'AI 기반 연구: 도구, 환각률, 검증 워크플로우',
-    intro: 'AI 연구 도구는 문헌 검토 시간을 몇 주에서 몇 시간으로 단축합니다 — 그러나 동료 심사를 통과하는 환각된 인용이라는 심각한 위험을 도입합니다. GPTZero는 다수의 심사자 검토를 통과한 NeurIPS 2025 논문에서 100개 이상의 조작된 참고문헌을 확인했습니다. 신뢰할 수 있는 워크플로우는 각 연구 단계를 올바른 도구(Elicit로 추출, Consensus로 합성, scite.ai로 검증)로 라우팅하고 신뢰하기 전에 최소 두 개의 독립 모델에서 사실적 주장을 교차 검증합니다.',
+    intro: 'AI 연구 도구는 문헌 검색과 선별 시간을 줄일 수 있지만, 진짜처럼 보이지만 존재하지 않는 인용이라는 위험이 있습니다. GPTZero는 NeurIPS 2025에 채택된 논문에서 환각 인용 100건을 확인했다고 발표했습니다. 더 안전한 방법은 단계마다 알맞은 도구(추출은 Elicit, 종합은 Consensus, 인용 맥락은 scite.ai)를 쓰고 모든 참고문헌을 원문에서 확인하는 것입니다.',
     publishDate: '2026-03-23',
-    dateModified: '2026-08-29',
-    readTime: '9분 분량',
+    dateModified: '2026-12-13',
+    readTime: '10분 읽기',
     seoTitle: 'AI 연구: 인용 검증과 환각 방지 가이드',
-    metaDescription: '문헌 검토를 몇 주에서 몇 시간으로 단축하십시오. Elicit, Consensus, scite.ai로 환각(9.2%)을 감지하고 인용을 검증합니다. AI 연구 워크플로우.',
+    metaDescription: '어떤 AI도 실제 인용을 보장하지 않습니다. Elicit, Consensus, scite.ai와 인용 검사 도구를 비교하고, 측정된 환각률과 출처 확인법을 알아보십시오.',
     educationalLevel: '중급',
     schema: {
       '@context': 'https://schema.org',
@@ -4262,9 +3575,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       url: 'https://www.promptquorum.com/ko/prompt-engineering/ai-powered-research',
       inLanguage: 'ko',
       headline: 'AI 기반 연구: 도구, 환각률, 검증 워크플로우',
-      description: 'AI 연구 도구는 문헌 검토 시간을 몇 주에서 몇 시간으로 단축합니다 — 그러나 9.2%의 환각률로 인해 검증 워크플로우가 필수적입니다. Elicit, Consensus, Perplexity, scite.ai, 다중 모델 교차 검사, 연구용 프롬프트 프레임워크를 다룹니다.',
+      description: 'AI 연구 도구는 문헌 작업을 빠르게 하지만 어떤 모델도 실제 인용을 보장하지 않습니다. Elicit, Consensus, Perplexity, scite.ai, 인용 검사 도구, 다중 모델 대조, 연구 프롬프트를 다룹니다.',
       datePublished: '2026-03-23',
-      dateModified: '2026-08-29',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -4287,137 +3600,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { '@type': 'SoftwareApplication', name: 'Perplexity AI' },
         { '@type': 'SoftwareApplication', name: 'scite.ai' },
         { '@type': 'SoftwareApplication', name: 'NotebookLM' },
-        { '@type': 'SoftwareApplication', name: 'GPT-5.6' },
-        { '@type': 'SoftwareApplication', name: 'Claude Opus 5' },
-        { '@type': 'SoftwareApplication', name: 'Gemini 3.1 Pro' },
+        { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra' },
+        { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5' },
+        { '@type': 'SoftwareApplication', name: 'Gemini 4 Carbon' },
         { '@type': 'Organization', name: 'PromptQuorum' },
       ],
       'proficiencyLevel': '중급',
-    },
-    howToSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'HowTo',
-      inLanguage: 'ko',
-      name: '검증된 결과물로 AI를 연구에 활용하는 방법',
-      step: [
-        {
-          '@type': 'HowToStep',
-          position: 1,
-          name: 'Perplexity를 사용하여 주제 전반 파악',
-          text: 'Perplexity AI로 탐색적 연구를 시작하고 학술 및 웹 소스에 걸쳐 주제 지형도를 그리십시오.',
-        },
-        {
-          '@type': 'HowToStep',
-          position: 2,
-          name: 'Elicit으로 논문 찾기 및 데이터 추출',
-          text: 'Elicit을 사용하여 1억 3,800만 개 이상의 논문에서 의미론적 검색을 수행하고 PDF에서 구조화된 데이터 테이블을 추출하십시오.',
-        },
-        {
-          '@type': 'HowToStep',
-          position: 3,
-          name: 'Consensus로 과학적 합의 검증',
-          text: 'Consensus를 사용하여 증거를 합성하고 핵심 가설에 대한 과학적 합의를 평가하십시오.',
-        },
-        {
-          '@type': 'HowToStep',
-          position: 4,
-          name: '여러 모델에서 주장 검증',
-          text: 'GPT-5.6, Claude Opus 5, Gemini 3.1 Pro에서 동시에 연구 질문을 실행하여 환각을 감지하십시오.',
-        },
-        {
-          '@type': 'HowToStep',
-          position: 5,
-          name: 'scite.ai로 인용이 철회되지 않았는지 확인',
-          text: 'scite.ai를 사용하여 핵심 인용이 철회되거나 후속 연구에서 반박되지 않았는지 확인하십시오.',
-        },
-      ],
-    },
-    faqSchema: {
-      '@context': 'https://schema.org',
-      '@type': 'FAQPage',
-      inLanguage: 'ko',
-      mainEntity: [
-        {
-          '@type': 'Question',
-          name: '2026년 학술 연구에 가장 좋은 AI 도구는 무엇입니까?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: '어떤 단일 도구도 모든 연구 단계에서 최고가 되지는 않습니다. Elicit은 1억 3,800만 개 이상의 논문 데이터베이스에서 구조화된 문헌 검토 및 PDF 데이터 추출에서 선두입니다. Consensus는 Consensus Meter(예/아니오/가능)로 신속한 증거 합성에서 선두입니다. Perplexity는 학술 및 웹 소스에 걸쳐 빠르고 광범위하게 인용된 탐색적 연구에서 선두입니다. 최고 품질의 워크플로우는 세 가지를 순차적으로 사용합니다.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'AI가 생성한 연구 결과물은 얼마나 정확합니까?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: '정확도는 작업과 모델에 따라 다릅니다. 텍스트 요약에 대한 최고의 환각률은 1.3~4.1%입니다. 일반 지식 질문의 경우 모델 간 평균은 9.2%입니다. 법률 및 의료 도메인은 각각 18.7%와 15.6%에 달합니다. 2026년 1월 GPTZero는 동료 심사를 통과한 NeurIPS 2025 논문 53편에서 100개 이상의 환각된 인용을 확인했습니다.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'AI가 한 번에 처리할 수 있는 학술 논문은 몇 편입니까?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: '모델의 컨텍스트 윈도우에 따라 다릅니다. GPT-5.6(OpenAI), Claude Opus 5(Anthropic), Gemini 3.1 Pro(Google DeepMind)는 현재 모두 세션당 약 800페이지의 학술 논문을 처리합니다(각각 1M 토큰 컨텍스트). 그보다 큰 코퍼스의 경우 벡터 데이터베이스가 있는 RAG 파이프라인이 필요합니다.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '학술 논문에서 AI가 생성한 참고문헌을 인용하는 것이 안전합니까?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: '아니요 — 검증 없이는 안전하지 않습니다. AI 모델은 잘못된 저자, 잘못된 권호, 잘못된 DOI가 포함될 수 있는 그럴듯한 인용을 생성합니다. AI가 생성한 모든 인용은 학술 저작물에 포함하기 전에 소스 데이터베이스(Google Scholar, PubMed, arXiv)에 대해 검증해야 합니다.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '미국 외부에서 AI 연구 지원이 다르게 작동합니까?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: '예. 유럽 연구자들은 AI 지원 저작물에 대해 EU AI법의 투명성 요건을 준수해야 합니다. 중국 기관들은 주로 Qwen3(Alibaba)와 DeepSeek를 사용합니다. METI 데이터 거버넌스 지침 하의 일본 연구자들은 일반적으로 Ollama 기반 로컬 모델을 사용합니다 — Llama 4 8B는 8GB RAM으로 로컬에서 실행되며 데이터가 기관 인프라를 벗어나지 않습니다.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'AI 연구 작업에 어떤 온도를 사용해야 합니까?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: '인용 생성에는 온도를 0.0~0.1로 설정하십시오 — 결정론적 출력은 저자 이름이나 DOI를 손상시킬 수 있는 토큰 변동을 최소화합니다. 자연스러운 문체가 중요한 요약에는 0.1~0.3을 사용하십시오. 다양한 출력이 목표인 가설 브레인스토밍에만 0.7~0.9를 사용하십시오.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Elicit이란 무엇이며 어떻게 작동합니까?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Elicit은 1억 3,800만 개 이상의 학술 논문과 545,000개의 임상 시험에서 의미론적 검색을 사용하는 AI 연구 보조 도구입니다. 키워드 검색과 달리 개념적 유사성으로 논문을 매칭합니다. 핵심 기능은 구조화된 데이터 추출로, 키워드 매칭 없이도 비교 테이블에서 PDF 전문에서 직접 방법론, 표본 크기, 결과를 추출합니다.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'AI 연구 도구가 유료 장벽 뒤의 논문에 접근할 수 있습니까?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: '대부분의 AI 연구 도구(Elicit, Consensus, Semantic Scholar)는 오픈 액세스 논문 데이터베이스를 사용합니다. PDF를 직접 업로드하지 않으면 기관 유료 장벽 뒤의 논문에 접근할 수 없습니다. NotebookLM(Google)과 Elicit은 접근 가능한 논문에 대한 소스 기반 QA를 위한 PDF 업로드를 지원합니다.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: '환각된 인용을 어떻게 감지합니까?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Google Scholar나 PubMed에서 인용을 실행하십시오. 저자 이름, 학술지, 권호, 연도, DOI가 정확히 일치하는지 확인하십시오. scite.ai를 사용하여 논문에 인용 활동이 있는지 확인하십시오 — 영향력 있는 논문에 인용이 전혀 없는 것은 경고 신호입니다. 두 번째 AI 모델로 검증하십시오: 다른 저자나 학술지 세부 정보를 반환하면 두 버전 모두 수동 검증이 필요합니다.',
-          },
-        },
-        {
-          '@type': 'Question',
-          name: 'Perplexity AI는 학술 연구에 신뢰할 수 있습니까?',
-          acceptedAnswer: {
-            '@type': 'Answer',
-            text: 'Perplexity AI는 탐색적 연구(주제 파악, 핵심 연구자 식별, 추가 조사를 위한 관련 소스 찾기)에 신뢰할 수 있습니다. 동료 심사를 받지 않은 소스를 포함한 웹을 검색하기 때문에 최종 인용 소스로는 신뢰할 수 없습니다. 발견을 위해 Perplexity를 사용한 다음 인용하기 전에 Elicit, Semantic Scholar 또는 직접 데이터베이스 검색을 사용하여 특정 주장을 검증하십시오.',
-          },
-        },
-      ],
     },
     itemListSchema: {
       '@context': 'https://schema.org',
@@ -4427,11 +3615,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
       'description': '발견, 추출, 합성, 인용 검증을 위한 AI 연구 도구 비교',
       'numberOfItems': 6,
       'itemListElement': [
-        { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': '1억 3,800만 개 이상의 논문. PDF에서 구조화된 데이터 추출. 무료 티어: 월 5,000 크레딧.' },
-        { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '~2억 개의 논문. Consensus Meter(예/아니오/가능)로 증거 합성. 무료 티어 제한적.' },
-        { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': '2억 개 이상의 논문. 논문 발견, 인용 그래프, TLDR 요약. 완전 무료.' },
+        { '@type': 'ListItem', 'position': 1, 'name': 'Elicit', 'description': '138M+ 논문. PDF에서 구조화 데이터 추출. Basic 요금제는 검색 무료.' },
+        { '@type': 'ListItem', 'position': 2, 'name': 'Consensus', 'description': '400M+ 논문(업체 수치). Consensus Meter로 증거 종합. 제한적 무료.' },
+        { '@type': 'ListItem', 'position': 3, 'name': 'Semantic Scholar', 'description': '214M+ 논문. 논문 탐색, 인용 그래프, TLDR 요약. 완전 무료.' },
         { '@type': 'ListItem', 'position': 4, 'name': 'Perplexity AI', 'description': '웹 + 학술. 실시간 인용 답변, 광범위한 탐색. 무료 티어 제한적.' },
-        { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': '12억 개 이상의 인용 진술. 지지/반박/언급 분석. 무료 티어 제한적.' },
+        { '@type': 'ListItem', 'position': 5, 'name': 'scite.ai', 'description': '인용 1.6B+건 색인. 지지/대조/언급 분석. 7일 체험 후 유료.' },
         { '@type': 'ListItem', 'position': 6, 'name': 'NotebookLM', 'description': '업로드된 문서. 자신의 파일에서 소스 기반 QA. 무료/Plus 티어.' },
       ],
     },
@@ -4441,13 +3629,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '핵심 내용',
         isTldr: true,
         items: [
-          'AI 연구 도구는 문헌 검토 시간을 몇 주에서 몇 시간으로 단축합니다 — 그러나 정확한 결과물을 생산하기 위해서는 구조화된 단계별 워크플로우가 필요합니다',
-          'AI 환각률은 일반 지식에 대해 평균 9.2%, 법률 문제에 대해 18.7%, PersonQA에서 OpenAI o4-mini는 48%입니다 — 어떤 모델도 면역이 아닙니다',
+          'AI 연구 도구는 문헌 작업을 빠르게 할 수 있지만, 단계별 워크플로우와 출처 확인이 필요합니다',
+          '환각률은 작업과 벤치마크에 따라 다릅니다. OpenAI는 PersonQA에서 o3 33%, o4-mini 48%를 보고했습니다',
           'Elicit은 구조화된 데이터 추출, Consensus는 증거 합성, Perplexity는 탐색, scite.ai는 인용 검증에 사용하십시오',
-          '다중 모델 교차 검증(GPT-5.6 + Claude Opus 5 + Gemini 3.1 Pro)은 단일 모델 워크플로우가 놓치는 환각을 감지합니다',
-          '인용 생성에 온도(T)를 0.0~0.2로 설정하십시오; 가설 브레인스토밍에만 0.7~0.9를 사용하십시오',
-          'GPT-5.6, Claude Opus 5, Gemini 3.1 Pro는 이제 모두 1M 토큰 컨텍스트 윈도우를 공유하며, 단일 세션에서 800페이지 이상의 학술 논문을 처리할 수 있습니다',
-          '100개 이상의 환각된 인용이 NeurIPS 2025에서 동료 심사를 통과했습니다 — AI 연구 검증은 선택 사항이 아닙니다',
+          '다중 모델 대조(GPT-6.3 Astra + Claude Opus 5.5 + Gemini 4 Carbon)는 단일 모델이 감추는 불일치를 드러냅니다',
+          '모델이 온도(T)를 지원하면 인용 작업에는 0.0~0.2를 사용하십시오. 일부 최신 추론 모델은 온도를 받지 않습니다',
+          'GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon은 API 문서에 약 1M 토큰 컨텍스트 윈도우를 명시합니다',
+          'GPTZero는 NeurIPS 2025 채택 논문에서 환각 인용 100건을 발견했습니다. 검증은 필수입니다',
         ],
       },
       quickFacts: {
@@ -4458,10 +3646,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         items: [
           'Elicit은 의미론적 검색(키워드가 아닌)으로 1억 3,800만 개 이상의 논문과 545,000개의 임상 시험을 다룹니다',
-          'AI 환각률 평균: 일반 지식 9.2%, 법률 문제 18.7%, PersonQA에서 o4-mini 48%',
-          '100개 이상의 환각된 인용이 NeurIPS 2025에서 동료 심사를 통과했습니다(엘리트 ML 컨퍼런스, 합격률 24.52%)',
-          'GPT-5.6, Claude Opus 5, Gemini 3.1 Pro는 모두 1M 토큰 컨텍스트 윈도우를 공유하며, 세션당 약 800페이지의 학술 논문을 처리합니다',
-          '인용 생성에 온도 0.0~0.1; 가설 브레인스토밍에만 0.7~0.9',
+          'OpenAI 시스템 카드의 PersonQA 환각률: o3 33%, o4-mini 48%',
+          'NeurIPS 2025 채택 논문의 환각 인용 100건(GPTZero, 본 트랙 채택률 24.52%)',
+          'GPT-6.3 Astra(1.05M 토큰), Claude Opus 5.5와 Gemini 4 Carbon(각 1M)은 수백 페이지를 한 번에 처리합니다',
+          '온도를 지원하는 경우: 인용 작업 0.0~0.1, 0.7~0.9는 브레인스토밍에만',
           '다중 모델 교차 검증은 PromptQuorum 테스트에서 30개의 테스트 인용 중 8개의 환각을 감지했습니다',
         ],
       },
@@ -4483,45 +3671,45 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '각 연구 단계에 적합한 도구',
         content: [
           '**어떤 단일 AI 연구 도구도 모든 연구 단계를 잘 처리하지 못합니다 — 최고 품질의 워크플로우는 각 작업을 가장 잘 설계된 도구로 라우팅합니다.**',
-          'Elicit([elicit.com](https://elicit.com))은 1억 3,800만 개 이상의 학술 논문과 545,000개의 임상 시험에서 의미론적 검색을 사용하여 키워드 매칭 없이도 PDF에서 직접 방법론, 표본 크기, 결과를 비교 테이블로 추출합니다. Consensus([consensus.app](https://consensus.app))는 약 2억 개의 논문을 검색하고 특정 질문에 대한 과학적 합의(예/아니오/가능)를 요약하는 "Consensus Meter"를 반환합니다. Perplexity AI는 개방형 웹과 학술 문헌 모두에서 가장 빠른 범용 인용 응답을 제공하여 탐색 단계에 최적입니다.',
+          'Elicit([elicit.com](https://elicit.com))은 1억 3,800만 편 이상의 학술 논문과 545,000건의 임상시험을 검색해 연구 방법, 표본 크기, 결과를 표로 추출합니다. Consensus([consensus.app](https://consensus.app))는 색인에 4억 편 이상의 논문이 있다고 밝히며, 예/아니오 질문의 합의 정도를 "Consensus Meter"로 보여줍니다. Perplexity AI는 웹과 학술 자료를 바탕으로 인용이 달린 답변을 제공해 탐색 단계에 적합합니다.',
         ],
         columns: ['도구', '데이터베이스', '주요 기능', '무료 티어'],
         rows: [
           {
             '도구': '[Elicit](https://elicit.com)',
-            '데이터베이스': '1억 3,800만 개 이상의 논문 + 545K 임상 시험',
-            '주요 기능': 'PDF에서 구조화된 데이터 추출',
-            '무료 티어': '예(월 5,000 크레딧)',
+            '데이터베이스': '138M+ 논문 + 545K 임상시험',
+            '주요 기능': 'PDF에서 구조화 데이터 추출',
+            '무료 티어': 'Basic: 검색 무료, 보고서 제한',
           },
           {
             '도구': '[Consensus](https://consensus.app)',
-            '데이터베이스': '~2억 개의 논문',
-            '주요 기능': 'Consensus Meter로 증거 합성',
-            '무료 티어': '예(제한적)',
+            '데이터베이스': '400M+ 논문(업체 수치)',
+            '주요 기능': 'Consensus Meter로 증거 종합',
+            '무료 티어': '있음(제한)',
           },
           {
             '도구': '[Semantic Scholar](https://www.semanticscholar.org)',
-            '데이터베이스': '2억 개 이상의 논문',
-            '주요 기능': '논문 발견, 인용 그래프, TLDR 요약',
+            '데이터베이스': '214M+ 논문',
+            '주요 기능': '논문 탐색, 인용 그래프, TLDR 요약',
             '무료 티어': '완전 무료',
           },
           {
             '도구': '[Perplexity AI](https://www.perplexity.ai)',
             '데이터베이스': '웹 + 학술',
-            '주요 기능': '실시간 인용 답변, 광범위한 탐색',
-            '무료 티어': '예(제한적)',
+            '주요 기능': '실시간 인용 답변, 폭넓은 탐색',
+            '무료 티어': '있음(제한)',
           },
           {
             '도구': '[scite.ai](https://scite.ai)',
-            '데이터베이스': '12억 개 이상의 인용 진술',
-            '주요 기능': '지지/반박/언급 분석',
-            '무료 티어': '예(제한적)',
+            '데이터베이스': '인용 1.6B+건 색인',
+            '주요 기능': '지지/대조/언급 분석',
+            '무료 티어': '없음: 7일 체험, 연 결제 시 월 12달러부터',
           },
           {
             '도구': '[NotebookLM(Google)](https://notebook.google)',
-            '데이터베이스': '업로드된 문서',
-            '주요 기능': '자신의 파일에서 소스 기반 QA',
-            '무료 티어': '무료/Plus 티어',
+            '데이터베이스': '업로드한 문서',
+            '주요 기능': '내 파일 기반 질의응답',
+            '무료 티어': '무료 / Plus 요금제',
           },
         ],
         items: [
@@ -4534,38 +3722,69 @@ export const article: Partial<Record<Language, PEArticle>> = {
       hallucinationRisk: {
         title: '연구 AI의 환각 문제',
         content: [
-          '**AI 시스템은 인용을 환각하고 통계를 조작합니다 — 이러한 오류는 동료 심사를 통과합니다.** GPTZero는 NeurIPS 2025(엘리트 기계 학습 컨퍼런스, 합격률 24.52%)에 수락된 4,841편의 논문을 분석하여 다수의 심사자 동료 심사를 통과한 53편의 논문에서 100개 이상의 확인된 환각된 인용을 발견했습니다.',
+          '**AI는 인용과 통계를 지어낼 수 있고, 일부 오류는 동료 심사를 통과합니다.** GPTZero는 NeurIPS 2025 채택 논문 중 4,841편을 분석해 50편이 넘는 논문에서 환각 인용 100건을 확인했다고 발표했습니다.',
           '환각률은 도메인과 작업 복잡도에 따라 상당히 다릅니다:',
         ],
         columns: ['도메인', '환각률'],
         rows: [
-          { '도메인': '일반 지식 질문', '환각률': '9.2%(모델 간 평균)' },
-          { '도메인': '법률 정보', '환각률': '18.7%(주요 모델)' },
-          { '도메인': '의료/건강 쿼리', '환각률': '15.6%(전체 평균)' },
-          { '도메인': '텍스트 요약(최고 모델)', '환각률': '1.3~4.1%' },
-          { '도메인': 'PersonQA 벤치마크에서 OpenAI o4-mini', '환각률': '48%' },
+          {
+            '도메인': '요약: Vectara 리더보드 최저치',
+            '환각률': '1.8%',
+          },
+          {
+            '도메인': '요약: Claude Opus 5.5(Vectara)',
+            '환각률': '9.9%',
+          },
+          {
+            '도메인': '요약: Gemini 3.1 Pro(Vectara)',
+            '환각률': '10.4%',
+          },
+          {
+            '도메인': '인물 사실: OpenAI o3(PersonQA)',
+            '환각률': '33%',
+          },
+          {
+            '도메인': '인물 사실: OpenAI o4-mini(PersonQA)',
+            '환각률': '48%',
+          },
         ],
-        blockquote: '**평이한 용어로:** 환각률 9.2%의 AI 연구 보조 도구는 생성하는 11개의 인용 중 약 1개를 조작할 것입니다. 40개의 인용이 있는 논문에서 그것은 3~4개의 만들어진 참고문헌입니다 — 출판물을 철회하기에 충분합니다. 주요 실패 모드는 신뢰입니다. LLM은 정확도에 비례하여 불확실성을 표현하지 않습니다. 환각된 인용은 실제 인용과 동일하게 읽힙니다 — 동일한 형식, 그럴듯한 학술지 이름, 일관된 저자 조합.',
+        blockquote: '**평이한 용어로:** 환각률은 특정 작업과 테스트 세트에 대한 값입니다. Vectara는 요약이 원문에 없는 사실을 덧붙이는지 측정하고, PersonQA는 인물에 관해 묻습니다. 어느 수치도 당신의 인용 중 몇 개가 틀렸는지 알려주지 않으므로 하나씩 확인해야 합니다.',
       },
       multiModelCheck: {
         title: 'AI 연구 결과를 검증하는 방법: 다중 모델 교차 검증',
         content: [
-          '**다중 모델 교차 검증 — GPT-5.6, Claude Opus 5, Gemini 3.1 Pro에서 동시에 동일한 연구 질문을 실행 — 단일 모델 워크플로우가 놓치는 환각을 감지합니다. 독립적으로 훈련된 모델들이 동일한 특정 허위 주장을 조작하는 경우는 드물기 때문입니다.**',
-          '검증 논리는 통계적입니다: 세 개의 독립적으로 훈련된 모델이 인용에 동의할 때, 세 모델 모두 동일한 저자, 학술지, 권호, 연도를 환각했을 확률은 무시할 수 있을 정도입니다. 동의하지 않을 때, 그 불일치는 수동 검증을 위한 명시적인 신호입니다.',
-          'PromptQuorum은 프롬프트를 여러 AI 제공업체에 동시에 전송하고 모든 응답을 나란히 반환하는 다중 모델 AI 디스패치 도구입니다. 연구 워크플로우의 경우, 단일 디스패치에서 GPT-5.6(OpenAI), Claude Opus 5(Anthropic), Gemini 3.1 Pro(Google DeepMind)에서 인용 또는 사실적 주장을 실행하고 세 모델이 수렴하거나 분기하는 위치를 검토하는 것을 의미합니다.',
+          '**다중 모델 대조(같은 연구 질문을 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon에 보내는 것)는 하나의 답변이 감추는 불일치를 드러냅니다.**',
+          '원리는 간단합니다. 저자, 연도, 학술지가 서로 다르면 적어도 하나는 틀렸고 어디를 확인할지 알 수 있습니다. 일치는 약한 긍정 신호일 뿐입니다. 학습 데이터가 겹치는 모델은 같은 오류를 반복할 수 있으므로 일치한 인용도 데이터베이스에서 확인해야 합니다.',
+          'PromptQuorum은 하나의 프롬프트를 여러 AI 제공업체에 동시에 보내고 답변을 나란히 보여주는 다중 모델 디스패치 도구입니다. 연구에서는 인용이나 사실 주장을 OpenAI, Anthropic, Google 모델에 한 번에 보내 일치점과 차이점을 확인할 수 있습니다.',
           '**PromptQuorum에서 테스트됨 — 세 모델에서 30개의 연구 인용 프롬프트:** 세 모델(GPT-5.6, Claude Opus 5, Gemini 3.1 Pro)은 30개 중 22개의 경우에서 동일한 인용 형식과 DOI에 동의했습니다. 8개의 경우에서 최소 하나의 모델이 다른 저자 이름이나 학술지 권호를 생성했습니다 — 8개 모두 Google Scholar에 대한 수동 검증에서 환각으로 확인되었습니다.',
         ],
         items: [
-          '**생성** — 한 모델(예: Claude Opus 5)에게 인용이 있는 문헌 요약을 생성하도록 요청하십시오',
-          '**교차 검증** — PromptQuorum을 통해 GPT-5.6 및 Gemini 3.1 Pro에 동일한 질문을 디스패치하십시오',
+          '**생성** — 한 모델(예: Claude Opus 5.5)에 인용이 포함된 문헌 요약을 요청하십시오',
+          '**대조** — PromptQuorum으로 같은 질문을 GPT-6.3 Astra와 Gemini 4 Carbon에 보내십시오',
           '**불일치 표시** — 저자, 연도 또는 학술지에서 모델이 동의하지 않는 인용은 수동 검증이 필요합니다',
-          '**수렴된 주장 검증** — scite.ai를 사용하여 동의된 인용이 철회되거나 반박되지 않았는지 확인하십시오',
+          '**일치한 인용도 검증** — 실제로 존재하는지 확인한 뒤 scite.ai에서 후속 연구가 어떻게 인용하는지 보십시오',
         ],
       },
       whyCrossCheckingWorks: {
         title: '🔍 교차 검증이 효과적인 이유',
         content: [
-          '독립적으로 훈련된 세 모델이 동일한 특정 허위 주장 — 동일한 저자, 동일한 학술지, 동일한 권호, 동일한 연도 — 을 조작하는 경우는 드뭅니다. 세 모델이 동의할 때, 인용은 거의 확실히 실제입니다. 동의하지 않을 때, 그 불일치가 환각 경보입니다.',
+          '따로 학습된 모델은 서로 다른 세부 정보를 지어내는 경우가 많아 저자, 학술지, 권, 연도의 불일치는 유용한 경고입니다. 일치가 증거는 아닙니다. 논문을 열어 존재 여부와 내용을 확인하십시오.',
+        ],
+      },
+      citationCheckers: {
+        id: 'citation-checkers',
+        title: '실제 인용을 보장하는 AI가 있을까요? 참고문헌 검사 도구',
+        content: [
+          '**없습니다. 이 페이지의 모델과 도구 중 어느 것도 모든 인용이 실재하고 올바르게 쓰였다고 보장하지 않습니다.** 데이터베이스 검색은 위험을 낮추지만, 실제 논문이 뒷받침하지 않는 주장에 붙을 수 있습니다. [데이터베이스 연동 인용 내보내기에 관한 2026년 연구](https://arxiv.org/abs/2602.01686)는 언어 모델이 상당한 비율로 인용을 지어낸다는 점에서 출발합니다.',
+          '검사 도구는 원문을 읽는 대신이 아니라 작성 후 확인용으로 쓰십시오. PromptQuorum은 아래 검사 도구를 테스트하지 않았으며, 설명은 각 제공업체의 페이지를 따릅니다.',
+        ],
+        columns: ['검사 도구', '확인 대상', '한계'],
+        rows: [
+          { '검사 도구': '[GPTZero](https://gptzero.me/hallucination-detector)', '확인 대상': '환각 가능성이 있는 인용을 표시하고 출처를 제안', '한계': '사람의 검토 필요, 영어에서 가장 강함' },
+          { '검사 도구': '[Citely](https://citely.ai/)', '확인 대상': '참고문헌 목록을 CrossRef, PubMed, arXiv 등과 대조', '한계': '유료, 9달러 체험에 15크레딧' },
+          { '검사 도구': '[Crossref + Retraction Watch](https://www.crossref.org/documentation/retrieve-metadata/retraction-watch/)', '확인 대상': 'DOI 메타데이터와 철회 공지', '한계': '무료, 주장 뒷받침 여부는 확인하지 않음' },
+          { '검사 도구': '[scite.ai](https://scite.ai)', '확인 대상': '후속 연구가 지지하는지 반박하는지', '한계': '7일 체험 후 유료' },
+          { '검사 도구': 'Google Scholar, PubMed, 출판사 페이지', '확인 대상': '논문의 존재와 실제 내용', '한계': '수작업이라 느림' },
         ],
       },
       promptStructure: {
@@ -4590,7 +3809,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       },
       promptBadExample: {
         content: [
-          '**나쁜 프롬프트:** 역할이나 인용 요건 없는 개방형 질문은 환각된 통계를 생성합니다:',
+          '**나쁜 프롬프트:** 역할이나 인용 요건이 없는 개방형 질문은 지어낸 통계를 만들 수 있습니다.',
         ],
         blockquote: 'AI 환각에 대한 연구는 무엇을 말합니까?',
       },
@@ -4604,14 +3823,14 @@ export const article: Partial<Record<Language, PEArticle>> = {
       parameters: {
         title: '연구를 위한 온도 설정',
         content: [
-          '**사실적 정확도가 필요한 모든 연구 작업에 온도(T)를 0.0~0.2로 설정하십시오.** 온도(T)는 softmax 출력 분포에 적용되는 하이퍼파라미터입니다: T=0.0에서 모델은 각 단계에서 가장 높은 확률의 토큰을 선택하여 결정론적 출력을 생성합니다. T=1.0에서 출력은 더 다양해집니다 — 창의적 작업에는 바람직하지만, 단일 잘못된 토큰이 저자 이름이나 DOI를 변경하는 인용 생성에는 위험합니다.',
+          '**모델에서 온도(T)를 설정할 수 있다면 정확성이 필요한 연구 작업에는 0.0~0.2를 사용하십시오.** 낮은 온도는 출력 편차를 줄이지만 인용 조작을 막지는 못합니다. [Claude Opus 4.7 이후 모델](https://platform.claude.com/docs/en/models/opus-5-5/migration-guide) 등 일부 최신 모델은 기본값이 아닌 온도를 설정하면 오류를 반환합니다.',
         ],
         columns: ['작업', '권장 온도(T)', '이유'],
         rows: [
           {
             '작업': '인용 생성',
             '권장 온도(T)': '0.0~0.1',
-            '이유': '결정론적 출력; 토큰 변동 최소화',
+            '이유': '실행 간 편차 감소, 검증은 여전히 필요',
           },
           {
             '작업': '요약',
@@ -4633,7 +3852,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       oneWrongToken: {
         title: '🔍 하나의 잘못된 토큰',
         content: [
-          '온도 0.7에서 단일 토큰 변동은 "Smith 2024"를 "Smith 2023"으로 또는 "Nature"를 "Nature Methods"로 변경할 수 있습니다. 인용 생성의 경우 T=0.2조차도 불필요한 위험을 도입합니다. 구체적인 이유가 없는 한 T=0.0을 사용하십시오.',
+          '온도가 높으면 토큰 하나 차이로 "Smith 2024"가 "Smith 2023"이 되거나 "Nature"가 "Nature Methods"가 될 수 있습니다. 낮은 값은 이런 편차를 줄이지만 T = 0.0에서도 잘못된 연도가 나올 수 있으며, 이를 잡는 것은 검증입니다.',
         ],
       },
       contextWindow: {
@@ -4644,39 +3863,39 @@ export const article: Partial<Record<Language, PEArticle>> = {
         columns: ['모델', '컨텍스트 윈도우', '대략적인 페이지 처리 용량'],
         rows: [
           {
-            '모델': 'GPT-5.6(OpenAI)',
-            '컨텍스트 윈도우': '1M 토큰',
-            '대략적인 페이지 처리 용량': '세션당 약 800페이지의 표준 학술 논문',
+            '모델': 'GPT-6.3 Astra (OpenAI)',
+            '컨텍스트 윈도우': '1.05M 토큰',
+            '대략적인 페이지 처리 용량': '약 800페이지(대략적 추정)',
           },
           {
-            '모델': 'Claude Opus 5(Anthropic)',
+            '모델': 'Claude Opus 5.5 (Anthropic)',
             '컨텍스트 윈도우': '1M 토큰',
-            '대략적인 페이지 처리 용량': '세션당 약 800페이지의 표준 학술 논문',
+            '대략적인 페이지 처리 용량': '약 800페이지(대략적 추정)',
           },
           {
-            '모델': 'Gemini 3.1 Pro(Google DeepMind)',
+            '모델': 'Gemini 4 Carbon (Google DeepMind)',
             '컨텍스트 윈도우': '1M 토큰',
-            '대략적인 페이지 처리 용량': '세션당 약 800페이지의 표준 학술 논문',
+            '대략적인 페이지 처리 용량': '약 800페이지(대략적 추정)',
           },
         ],
         items: [
-          'GPT-5.6, Claude Opus 5, Gemini 3.1 Pro는 현재 모두 1백만 토큰 컨텍스트 윈도우를 공유합니다. 20개 미만의 논문을 가진 연구 작업의 경우 세 모델 모두 전체 컨텍스트를 문제없이 처리합니다. 50~200개의 논문을 포괄하는 체계적 검토의 경우 세 모델 모두 이제 단일 세션에서 전체 텍스트를 처리할 수 있습니다 — 다만 창 크기와 무관하게, 컨텍스트 중간에 위치한 자료에 대해서는 "lost in the middle" 효과로 검색 정확도가 여전히 저하됩니다.',
-          '정말 큰 코퍼스(500개 이상의 논문)의 경우, 논문이 청크로 나뉘어 벡터 데이터베이스에 임베딩되고 의미론적 유사성으로 검색되는 RAG 파이프라인이 올바른 아키텍처입니다.',
+          '세 모델 모두 약 100만 토큰을 명시합니다. 대략 학술 논문 800페이지, 15페이지 논문 약 50편에 해당합니다(프롬프트와 답변 제외). 더 큰 문헌 검토에는 분할 처리나 검색이 필요하며, "lost in the middle" 효과로 컨텍스트 중간의 자료는 덜 활용될 수 있습니다. 채팅 앱의 한도는 API보다 낮을 수 있습니다.',
+          '논문이 수백 편인 코퍼스라면 모두 프롬프트에 붙여 넣지 말고 RAG 파이프라인(논문을 나눠 벡터 데이터베이스에 임베딩하고 의미 유사도로 검색)을 사용하십시오.',
           '컨텍스트 윈도우와 모델이 긴 컨텍스트의 중간에서 정보를 잃는 이유에 대한 자세한 설명은 [컨텍스트 윈도우 설명](/ko/prompt-engineering/context-windows-explained-why-ai-forgets)을 참조하십시오.',
         ],
       },
       lostInMiddle: {
         title: '🔍 중간에서 길을 잃음',
         content: [
-          '모델의 선언된 컨텍스트 윈도우 내에서도 긴 입력의 중간에 배치된 정보에 대한 검색 정확도는 감소합니다. 가장 중요한 논문을 앞에 배치하고 참고 자료를 끝에 배치하십시오. 이것은 Anthropic과 Google의 연구에서 문서화된 알려진 한계입니다.',
+          '명시된 윈도우 안에서도 모델은 긴 입력의 중간 정보를 덜 안정적으로 활용한다는 점이 ["Lost in the Middle" 연구(Liu 외, 2023)](https://arxiv.org/abs/2307.03172)에서 확인되었습니다. 중요한 자료는 앞이나 끝에 두고 질문은 문서 뒤에 쓰십시오.',
         ],
       },
       globalContext: {
         title: '연구 AI를 위한 글로벌 및 지역별 맥락',
         content: [
-          '유럽 연구 기관들은 AI 지원 출판을 포함한 고위험 AI 응용 프로그램에 대한 투명성, 추적 가능성, 인간 감독을 요구하는 EU AI법을 점점 더 많이 준수하도록 요구받고 있습니다. Mistral AI(프랑스)는 모델이 온프레미스 배포 가능하고 민감한 연구 데이터에 대한 GDPR 데이터 잔류 요건을 충족하기 때문에 EU 학술 환경에서 자주 사용됩니다.',
-          '중국 연구 기관들은 **Qwen3**(Alibaba)과 **DeepSeek**를 주요 AI 연구 도구로 사용합니다 — 둘 다 오픈 소스이고 로컬 배포 가능하며 서양에서 훈련된 모델보다 CJK 언어 문헌을 더 빠르게 처리합니다. 중국의 생성형 AI 잠정 조치(2023)는 AI가 생성한 연구 콘텐츠를 그렇게 표시하도록 요구합니다.',
-          'METI 데이터 보호 지침 하에 운영되는 일본 대학들은 일반적으로 **Ollama**와 Llama 4 8B를 로컬에서 배포합니다 — 이 모델은 로컬 추론에 8GB RAM이 필요하고 외부 API 호출이 전혀 없으며 민감한 연구에 대한 엄격한 데이터 잔류 기준을 충족합니다.',
+          '한국에서는 연구 데이터에 개인정보가 포함되면 개인정보 보호법이 적용되며 개인정보보호위원회(PIPC)의 안내를 확인해야 합니다. 학술지와 소속 기관의 AI 사용 공개 규정도 확인하십시오. EU에서는 AI Act가 위험 등급별 의무를 정하며, 학술 출판은 고위험 용도로 명시되어 있지 않습니다. 이는 법률 자문이 아닙니다.',
+          '중국 연구자들은 **Qwen**(Alibaba)과 **DeepSeek** 모델을 자주 사용하며, 오픈 웨이트 버전은 로컬에서도 실행할 수 있습니다. 중국의 AI 생성 콘텐츠 표시 규정은 주로 서비스 제공자와 플랫폼을 대상으로 하므로, 소속 기관과 출판사가 요구하는 공개 사항을 확인하십시오.',
+          '데이터를 클라우드로 보낼 수 없다면 **Ollama**로 소형 오픈 웨이트 모델을 로컬에서 실행할 수 있습니다. 예를 들어 Llama 3.1 8B는 RAM 8GB 이상인 컴퓨터에서 구동됩니다. 프롬프트는 내 컴퓨터의 모델로 전달되며, 기관의 데이터 규정도 확인하십시오.',
         ],
       },
       commonMistakes: {
@@ -4685,17 +3904,17 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '**AI 연구 도구를 사용할 때 이러한 일반적인 실수를 피하십시오:**',
         ],
         items: [
-          '**벤치마크 리더보드 순위를 기반으로 선택(실제 작업이 아닌)** — **수정:** 리더보드 위치가 아닌 작업 적합성으로 모델을 선택하십시오. 벤치마크 챔피언(GPT-5.6)은 요약에는 과도하고; Gemini 3.1 Pro의 비용 우위는 컨텍스트 처리만 필요할 때 지배합니다.',
-          '**컨텍스트 윈도우 = 품질이라고 가정(3대 프론티어 모델 모두 현재 1M; LLaMA 4 Scout는 로컬에서 10M 제공)** — **수정:** 컨텍스트 윈도우는 한 가지 차원일 뿐, 품질의 척도가 아닙니다. 1M 토큰은 50개 이상의 논문에서만 중요합니다. 소규모 문헌 검토의 경우 창 크기가 아니라 가격과 작업 적합성이 모델 선택을 결정해야 합니다 — GPT-5.6, Claude Opus 5, Gemini 3.1 Pro는 이제 컨텍스트 면에서 동등합니다.',
-          '**모든 작업에 프론티어 모델 사용** — **수정:** 비용 효율성으로 작업을 라우팅하십시오: 분류에는 Gemini Flash, 작문에는 Claude Opus 5, 코드에는 GPT-5.6. PromptQuorum을 통한 다중 모델 디스패치는 작업별 모델 선택을 가능하게 합니다.',
-          '**지리 및 데이터 잔류 무시(EU GDPR, 중국)** — **수정:** EU 연구는 GDPR 준수 도구(Mistral 온프레미스, 로컬 Ollama)를 사용해야 합니다. 중국의 기관들은 Qwen3 또는 DeepSeek를 사용합니다. METI 지침 하의 일본은 로컬에서 Llama 4 Scout과 함께 Ollama를 사용합니다.',
-          '**추상화 레이어 없는 공급업체 종속** — **수정:** 공급업체 종속을 피하기 위해 다중 모델 디스패치 도구(PromptQuorum)를 사용하십시오. 단일 API 호출이 작업별 최적 모델로 라우팅하고; 공급업체 전환이 코드 변경을 필요로 하지 않습니다.',
+          '**실제 작업이 아닌 벤치마크 순위로 선택** — **수정:** 작업 적합성으로 고르십시오. 최상위 모델에 비용을 내기 전에 더 작고 저렴한 모델을 자신의 요약 작업으로 시험해 보십시오.',
+          '**큰 컨텍스트 윈도우가 곧 품질이라고 가정** — **수정:** 크기는 하나의 요소일 뿐 품질 지표가 아닙니다. 대규모 코퍼스에서는 중요하지만 소규모 검토에서는 정확성과 가격이 더 중요합니다.',
+          '**모든 작업에 최상위 모델 사용** — **수정:** 단순 분류는 소형 모델에 맡기고 어려운 읽기와 쓰기에 대형 모델을 쓰십시오. PromptQuorum의 동시 전송으로 쉽게 비교할 수 있습니다.',
+          '**데이터 처리 위치 무시** — **수정:** 미공개 데이터나 개인정보를 보내기 전에 프롬프트와 논문이 어디에서 처리되는지 확인하십시오. Ollama 로컬 모델도 선택지입니다.',
+          '**한 업체에만 의존** — **수정:** 연구 프롬프트를 업체 중립적으로 유지해 여러 모델에 보내고, 하나가 바뀌면 전환하십시오.',
         ],
       },
       relatedReading: {
         title: '관련 읽기',
         items: [
-          '[RAG 설명](/ko/prompt-engineering/rag-explained) — Elicit, Consensus 및 모든 생산 AI 연구 도구를 구동하는 검색 아키텍처',
+          '[RAG 설명](/ko/prompt-engineering/rag-explained) — Elicit, Consensus 및 유사한 연구 도구를 구동하는 검색 아키텍처',
           '[AI 한계 — LLM이 할 수 없는 것](/ko/prompt-engineering/ai-limitations-what-llms-cant-do) — 환각이 수정 가능한 버그가 아닌 구조적인 이유',
           '[프롬프트 인젝션 및 보안](/ko/prompt-engineering/prompt-injection-and-security) — 연구 파이프라인에 스크래핑된 웹 콘텐츠를 입력할 때의 간접 인젝션 위험',
           '[연쇄 사고 프롬프팅](/ko/prompt-engineering/chain-of-thought-prompting) — 체계적 분석 작업을 위한 구조화된 추론',
@@ -4710,9 +3929,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'AI 연구를 수행하는 방법',
         numberedItems: [
           '**발견, 수집, 합성, 검증 단계별로 연구 워크플로우를 매핑하십시오.** 탐색적 발견에는 Perplexity, 구조화된 문헌 추출에는 Elicit, 증거 합성에는 Consensus, 인용 검증에는 scite.ai를 사용하십시오. 각 작업을 그에 맞게 설계된 도구로 라우팅하십시오.',
-          '**인용 생성에 온도(T)를 0.0~0.1로 설정하십시오.** 결정론적 출력은 저자 이름, 연도, DOI의 환각을 최소화합니다. 사실 기반 주장이 아닌 가설 브레인스토밍에만 T=0.7~0.9를 사용하십시오.',
+          '**모델이 지원하면 인용 작업에는 낮은 온도를 설정하십시오.** 인용은 0.0~0.1, 가설 브레인스토밍에만 0.7~0.9를 사용합니다. 검증을 대신하지는 않습니다.',
           '**역할, 범위, 목표, 인용 요건, 출력 형식으로 연구 프롬프트를 구조화하십시오.** 예: "당신은 체계적 검토 연구자입니다. 2020년에서 2026년 사이의 동료 심사 논문만 분석하십시오. [주제]에 대한 과학적 합의를 요약하십시오. 저자, 연도, 학술지로 각 주장을 인용하십시오. 테이블로 반환하십시오: 주장 | 소스 | 연도 | 신뢰도."',
-          '**환각된 인용을 감지하기 위해 다중 모델 교차 검증을 사용하십시오.** PromptQuorum을 통해 GPT-5.6, Claude Opus 5, Gemini 3.1 Pro에서 동일한 연구 질문을 실행하십시오. 저자, 연도 또는 학술지에서 모델이 동의하지 않는 인용은 Google Scholar나 PubMed에서 수동 검증이 필요합니다.',
+          '**다중 모델 대조로 취약한 인용을 찾으십시오.** PromptQuorum으로 같은 연구 질문을 GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon에 보냅니다. 저자, 연도, 학술지가 다른 인용은 Google Scholar나 PubMed에서 직접 확인하십시오.',
           '**학술 저작물에 포함하기 전에 모든 인용을 수동으로 검증하십시오.** AI가 생성한 모든 참고문헌은 소스 데이터베이스에 대해 확인해야 합니다. 환각된 인용이 NeurIPS 2025를 포함한 엘리트 컨퍼런스 논문에서 동료 심사를 통과한 것으로 확인되었습니다.',
         ],
       },
@@ -4722,15 +3941,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
         faqs: [
           {
             q: '2026년 학술 연구에 가장 좋은 AI 도구는 무엇입니까?',
-            a: '어떤 단일 도구도 모든 연구 단계에서 최고가 되지는 않습니다. Elicit은 1억 3,800만 개 이상의 논문 데이터베이스에서 구조화된 문헌 검토 및 PDF 데이터 추출에서 선두입니다. Consensus는 Consensus Meter(예/아니오/가능)로 신속한 증거 합성에서 선두입니다. Perplexity는 학술 및 웹 소스에 걸쳐 빠르고 광범위하게 인용된 탐색적 연구에서 선두입니다. 최고 품질의 워크플로우는 세 가지를 순차적으로 사용합니다.',
+            a: '모든 연구 단계에 맞는 도구는 없습니다. Elicit은 1억 3,800만 편 이상의 논문을 바탕으로 한 구조화 검토와 데이터 추출에, Consensus는 Consensus Meter를 통한 빠른 증거 개요에, Perplexity는 웹과 학술 자료 탐색에 적합합니다. 순서대로 쓰고 출처를 확인하는 것이 하나에 의존하는 것보다 낫습니다.',
           },
           {
             q: 'AI가 생성한 연구 결과물은 얼마나 정확합니까?',
-            a: '정확도는 작업과 모델에 따라 다릅니다. 텍스트 요약에 대한 최고의 환각률은 1.3~4.1%입니다. 일반 지식 질문의 경우 모델 간 평균은 9.2%입니다. 법률 및 의료 도메인은 각각 18.7%와 15.6%에 달합니다. 2026년 1월 GPTZero는 동료 심사를 통과한 NeurIPS 2025 논문 53편에서 100개 이상의 환각된 인용을 확인했습니다 — AI 오류가 항상 전문가 심사자에 의해 감지되는 것은 아님을 의미합니다.',
+            a: '작업과 모델에 따라 다릅니다. OpenAI는 PersonQA에서 o3 33%, o4-mini 48%의 환각률을 보고했고, Vectara 요약 리더보드의 최저치는 1.8%입니다. 2026년 1월 GPTZero는 NeurIPS 2025 채택 논문에서 환각 인용 100건을 보고했습니다. 전문가 심사도 모든 오류를 잡지는 못합니다.',
           },
           {
             q: 'AI가 한 번에 처리할 수 있는 학술 논문은 몇 편입니까?',
-            a: '모델의 컨텍스트 윈도우에 따라 다릅니다. GPT-5.6(OpenAI), Claude Opus 5(Anthropic), Gemini 3.1 Pro(Google DeepMind)는 현재 모두 세션당 약 800페이지의 학술 논문을 처리합니다(각각 1M 토큰 컨텍스트). 그보다 큰 코퍼스의 경우 벡터 데이터베이스가 있는 RAG 파이프라인이 필요합니다.',
+            a: '컨텍스트 윈도우에 달려 있습니다. GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Carbon은 각각 약 1M 토큰으로, 추정상 학술 논문 약 800페이지입니다. 더 큰 자료에는 벡터 데이터베이스를 쓰는 RAG 파이프라인이 필요합니다.',
           },
           {
             q: '학술 논문에서 AI가 생성한 참고문헌을 인용하는 것이 안전합니까?',
@@ -4738,11 +3957,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: '미국 외부에서 AI 연구 지원이 다르게 작동합니까?',
-            a: '예. 유럽 연구자들은 AI 지원 저작물에 대해 EU AI법의 투명성 요건을 준수해야 합니다. 중국 기관들은 주로 Qwen3(Alibaba)와 DeepSeek를 사용하며 CJK 언어 문헌 처리가 더 빠릅니다. METI 데이터 거버넌스 지침 하의 일본 연구자들은 일반적으로 Ollama 기반 로컬 모델을 사용합니다 — Llama 4 8B는 8GB RAM으로 로컬에서 실행되며 데이터가 기관 인프라를 벗어나지 않습니다.',
+            a: '도구는 비슷하지만 규정과 이용 가능 여부가 다릅니다. 한국에서는 개인정보 보호법과 소속 기관의 AI 공개 규정을, EU에서는 GDPR을 확인하십시오. 중국에서는 Qwen과 DeepSeek가 흔합니다. 데이터를 외부로 보낼 수 없으면 RAM 8GB 이상에서 Ollama로 Llama 3.1 8B를 로컬 실행할 수 있습니다.',
           },
           {
             q: 'AI 연구 작업에 어떤 온도를 사용해야 합니까?',
-            a: '인용 생성에는 온도를 0.0~0.1로 설정하십시오 — 결정론적 출력은 저자 이름이나 DOI를 손상시킬 수 있는 토큰 변동을 최소화합니다. 자연스러운 문체가 중요한 요약에는 0.1~0.3을 사용하십시오. 다양한 출력이 목표인 가설 브레인스토밍에만 0.7~0.9를 사용하십시오.',
+            a: '모델이 온도를 받으면 인용 작업은 0.0~0.1, 요약은 0.1~0.3, 0.7~0.9는 브레인스토밍에만 사용합니다. 일부 최신 추론 모델은 사용자 지정 온도를 거부하며, 어떤 값도 지어낸 인용을 막지 못합니다.',
           },
           {
             q: 'Elicit이란 무엇이며 어떻게 작동합니까?',
@@ -4750,7 +3969,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           },
           {
             q: 'AI 연구 도구가 유료 장벽 뒤의 논문에 접근할 수 있습니까?',
-            a: '대부분의 AI 연구 도구(Elicit, Consensus, Semantic Scholar)는 오픈 액세스 논문 데이터베이스를 사용합니다. PDF를 직접 업로드하지 않으면 기관 유료 장벽 뒤의 논문에 접근할 수 없습니다. NotebookLM(Google)과 Elicit은 접근 가능한 논문에 대한 소스 기반 QA를 위한 PDF 업로드를 지원합니다.',
+            a: '많은 연구 도구가 유료 논문의 제목과 초록을 색인하지만, 전문 접근은 대체로 오픈 액세스나 출판사 협약 범위에 한정됩니다. 접근 권한이 있는 논문에 대해 질문하려면 PDF를 업로드하십시오. NotebookLM과 Elicit이 지원합니다.',
           },
           {
             q: '환각된 인용을 어떻게 감지합니까?',
@@ -4760,16 +3979,24 @@ export const article: Partial<Record<Language, PEArticle>> = {
             q: 'Perplexity AI는 학술 연구에 신뢰할 수 있습니까?',
             a: 'Perplexity AI는 탐색적 연구(주제 파악, 핵심 연구자 식별, 추가 조사를 위한 관련 소스 찾기)에 신뢰할 수 있습니다. 동료 심사를 받지 않은 소스를 포함한 웹을 검색하기 때문에 최종 인용 소스로는 신뢰할 수 없습니다. 발견을 위해 Perplexity를 사용한 다음 인용하기 전에 Elicit, Semantic Scholar 또는 직접 데이터베이스 검색을 사용하여 특정 주장을 검증하십시오.',
           },
+          {
+            q: '인용을 절대 지어내지 않는 AI가 있습니까?',
+            a: '없습니다. 논문 데이터베이스에서 검색하는 도구는 기억으로 답하는 챗봇보다 가짜 참고문헌이 적지만, 논문을 잘못 읽거나 다른 주장에 붙일 수 있습니다. 모든 출처를 열어 저자, 연도, DOI와 본문이 그 문장을 뒷받침하는지 확인하십시오.',
+          },
         ],
       },
       sources: {
         title: '출처 및 추가 읽기',
         items: [
           '[Schulhoff et al., 2024. "The Prompt Report: A Systematic Survey of Prompting Techniques"](https://arxiv.org/abs/2406.06608) — 연구 워크플로우에 적용 가능한 58개 이상의 프롬프팅 기법을 목록화',
-          '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — 엘리트 컨퍼런스 의사록에 환각된 인용이 포함된 첫 번째 문서화된 사례',
+          '[GPTZero, 2026. "GPTZero finds 100 new hallucinations in NeurIPS 2025 conference papers"](https://gptzero.me/news/neurips/) — NeurIPS 채택 논문에서 발견된 환각 인용',
           '[Federal Reserve Bank of St. Louis, 2025. "The Impact of Generative AI on Work Productivity"](https://www.stlouisfed.org/on-the-economy/2025/feb/impact-generative-ai-work-productivity) — AI를 사용하는 근로자들은 AI 지원 시간에 33% 더 높은 생산성을 보고',
           '[Vectara Hallucination Evaluation Model (HHEM)](https://huggingface.co/vectara/hallucination_evaluation_model) — 여러 도메인에서 LLM 환각률을 측정하는 오픈 소스 모델 및 리더보드',
           '[Elicit Research Documentation](https://elicit.com/research) — Elicit의 의미론적 검색 및 구조화된 추출 방법론에 대한 기술 문서',
+          '[Vectara Hallucination Leaderboard](https://github.com/vectara/hallucination-leaderboard) — 문서 요약 시 모델별 환각률',
+          '[OpenAI, o3 and o4-mini System Card](https://cdn.openai.com/pdf/2221c875-02dc-4789-800b-e7758f3722c1/o3-and-o4-mini-system-card.pdf) — PersonQA 환각 결과',
+          '[Liu et al., 2023. "Lost in the Middle"](https://arxiv.org/abs/2307.03172) — 긴 입력 내 위치가 모델 활용에 미치는 영향',
+          '[Szeider, 2026. "Unmediated AI-Assisted Scholarly Citations"](https://arxiv.org/abs/2602.01686) — 서지 데이터베이스에서 참고문헌을 직접 가져오기',
         ],
       },
     },

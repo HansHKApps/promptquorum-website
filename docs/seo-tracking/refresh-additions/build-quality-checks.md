@@ -1,0 +1,379 @@
+
+## 2026-12-13 (vs origin/main)
+- **AI-generated code can fail in ways that traditional quality gates miss: Veracode\'s 2025 test of over 100 models found security flaws in 45% of generated code samples, and a USENIX Security 2025 study found that 19.7% of the packages recommended by the models it tested did not exist.** To keep the
+- How Do You Stop Hallucinated Packages From Being Installed?
+- How Do You Know the Quality Gate Actually Works?
+- These problems show up across languages and models. Typical problems with [AI-generated code](/prompt-engineering/write-better-code-with-ai) include:
+- **Security vulnerabilities:** generated code can contain exploitable bugs, especially in input validation, authentication, and cryptography. A 2021 academic study of GitHub Copilot found about 40% of 1,689 generated programs vulnerable in security-relevant scenarios.
+- In Python or JavaScript, a call to a method that does not exist can pass lint and fail only at runtime. Type checkers and SDK-aware linting catch many such calls, but not a wrong config value or wrong behaviour. That is why you need layers beyond lint and unit tests.
+- Add dependency existence checks first: they are cheap and give a clear yes or no. A package that exists is not automatically safe, so add age, maintainer, and allow-list checks next.
+- How Do You Stop Hallucinated Packages From Being Installed?
+- **Checking that a package exists is not enough, because an attacker can register a hallucinated name before you install it.** A USENIX Security 2025 study of 576,000 Python and JavaScript code samples found that 19.7% of recommended packages did not exist (at least 5.2% on average for commercial mod
+- **Check more than existence:** review publish date, download history, maintainers, and the linked repository before approving a new package.
+- **Install from a lockfile:** use `npm ci`, or `pip install --require-hashes`, so CI installs only what was reviewed.
+- **Restrict sources:** use an allow-list or a private registry proxy for dependencies.
+- **Limit install scripts:** where your project allows it, install with `npm ci --ignore-scripts`.
+- **Try new packages in isolation:** test them in an environment without production credentials.
+- How Do You Know the Quality Gate Actually Works?
+- **A gate works when a failing check really stops the merge and developers still trust its findings.** Verify both, and repeat the check after pipeline changes.
+- **Make failure binding:** require the checks in branch protection; a dashboard alone stops nothing.
+- **Break a rule on purpose:** open a test pull request with a fake package name and confirm that it cannot be merged.
+- **Sample the findings:** label them weekly as true or false, separately for each gate.
+- **Let deterministic checks block:** keep AI reviewer comments advisory until you have measured them; a reviewing model can repeat the generator\'s mistakes.
+- **Track escaped defects:** when a bug reaches production, add the test or rule that would have caught it.
+- **Evaluate LLM features too:** if your product calls a model, run a fixed evaluation set in CI with thresholds you set.
+- A successful build proves little: AI-generated code can call methods that do not exist (especially in dynamically typed languages), import unvetted packages, or implement logic that violates requirements. Compilation is necessary but not sufficient.
+- **Which AI-aware checks you must run depends on your region, industry, and data.** The notes below are a general overview, not legal advice.
+- **EU (GDPR / NIS2):** GDPR Article 25 requires data protection by design and by default; reviewing and testing code that processes personal data helps you show this. NIS2 lists supply chain security among the required risk-management measures for essential and important entities, implemented through
+- **United States (SOC 2 / FedRAMP):** SOC 2 audits examine change management controls, so keep a traceable human review for AI-generated changes. FedRAMP has its own vulnerability scanning and inventory requirements; check the baseline that applies to your service.
+- **Japan (AI Guidelines for Business, METI and MIC, first published 2024):** the guidelines are non-binding and risk-based. Recording how you check AI-generated code fits that approach.
+- **China (Cybersecurity Law / Data Security Law / PIPL):** these laws govern how systems process data in China, whether a person or a model wrote the code. Get local advice on which security review obligations apply.
+- A hallucinated API is a method, parameter, or configuration option that a model invents and that does not exist in your SDK or service. In dynamically typed code it can look correct, pass lint, and fail only when that line runs. The runtime error is the symptom; hallucination detection aims to catch
+- How do AI code review tools handle false positives and hallucinations?
+- Common approaches are giving the reviewer more repository context, confirming findings with tests or static analysis before they block a merge, and collecting developer feedback on wrong comments. Tools differ, so measure on your own pull requests: label a sample of comments as correct or wrong, and
+- How do I set up quality gates in CI/CD to block bad AI-generated code before merge?
+- Run tests, SAST, and a dependency check on every pull request, mark these jobs as required status checks on the protected branch, and require human approval for authentication, payment, and infrastructure changes. Then prove the gate works: open a test pull request with a deliberately fake package n
+- Which data protection rules apply to AI-generated code?
+- The rules apply to the personal data your software processes, whoever or whatever wrote the code. Under GDPR Article 25 (data protection by design), build in appropriate safeguards and review and test AI-generated code that touches personal data as you would any other code. Also check what code and 
+- Can a small team without security specialists use these checks?
+- Yes, by starting small: add a dependency check and one SAST tool first, make them required on pull requests once false positives are acceptable, and have a second person review changes to authentication, payments, and personal data. Add further gates only when you can maintain them.
+- [Spracklen et al., "We Have a Package for You!"](https://arxiv.org/abs/2406.10279) — USENIX Security 2025.
+- [Veracode 2025 GenAI Code Security Report](https://www.veracode.com/blog/genai-code-security-report/) — Veracode, 2025.
+- [Pearce et al., "Asleep at the Keyboard?"](https://arxiv.org/abs/2108.09293) — 2021.
+- [Snyk: Slopsquatting Mitigation Strategies](https://snyk.io/articles/slopsquatting-mitigation-strategies/) — Snyk.
+- **KI-generierter Code kann auf Arten versagen, die herkömmliche Qualitätsgates übersehen: Veracodes Test von 2025 mit über 100 Modellen fand in 45 % der generierten Codebeispiele Sicherheitslücken, und laut einer Studie auf der USENIX Security 2025 existierten 19,7 % der von den getesteten Modellen 
+- Wie verhindern Sie die Installation halluzinierter Pakete?
+- Woher wissen Sie, dass das Quality Gate wirklich greift?
+- Diese Probleme treten über Sprachen und Modelle hinweg auf. Typische Probleme mit [KI-generiertem Code](/de/prompt-engineering/write-better-code-with-ai) sind:
+- **Sicherheitslücken:** Generierter Code kann ausnutzbare Fehler enthalten, insbesondere bei Eingabevalidierung, Authentifizierung und Kryptografie. Eine akademische Studie von 2021 zu GitHub Copilot fand etwa 40 % von 1.689 generierten Programmen in sicherheitsrelevanten Szenarien verwundbar.
+- ≥80 % Coverage-Schwellenwert empfohlen für KI-generierte Zeilen. 5-stufige Gate-Architektur: Pre-Commit → PR-Review → CI → Sicherheit → Laufzeit-Monitoring. Null neue hohe oder kritische Findings auf geänderten Dateien erforderlich.
+- In Python oder JavaScript kann der Aufruf einer nicht existierenden Methode das Linting bestehen und erst zur Laufzeit scheitern. Typprüfer und SDK-bewusstes Linting fangen viele solcher Aufrufe ab, aber keinen falschen Konfigurationswert und kein falsches Verhalten. Deshalb braucht es Ebenen über L
+- **Sicherheits- und Abhängigkeitsgates** — „Keine neuen hohen oder kritischen Schwachstellen" aus Ihren Sicherheits-Tools auf geänderten Zeilen verlangen. Builds blockieren, wenn neue Abhängigkeiten nicht genehmigt, nicht gepinnt oder aus verdächtigen Quellen stammen.
+- Führen Sie zuerst Existenzprüfungen für Abhängigkeiten ein: Sie sind günstig und liefern ein klares Ja oder Nein. Ein existierendes Paket ist aber nicht automatisch sicher, ergänzen Sie deshalb Prüfungen zu Alter, Maintainern und Allowlist.
+- **Sicherheitsgates** — Keine neuen hohen oder kritischen Findings von SAST oder Abhängigkeits-Scannern auf geändertem Code. Manuelle Reviews für KI-generierten Code verlangen, der Authentifizierung, Zahlungen, Admin-Funktionen oder personenbezogene Daten berührt. Empfehlung: [KI-Code-Review: Tools u
+- Wie verhindern Sie die Installation halluzinierter Pakete?
+- **Zu prüfen, ob ein Paket existiert, reicht nicht, denn ein Angreifer kann einen halluzinierten Namen registrieren, bevor Sie ihn installieren.** Eine Studie auf der USENIX Security 2025 mit 576.000 Python- und JavaScript-Codebeispielen fand, dass 19,7 % der empfohlenen Pakete nicht existierten (im 
+- **Mehr als die Existenz prüfen:** Veröffentlichungsdatum, Downloadverlauf, Maintainer und verlinktes Repository ansehen, bevor ein neues Paket freigegeben wird.
+- **Aus dem Lockfile installieren:** `npm ci` oder `pip install --require-hashes` nutzen, damit die CI nur Geprüftes installiert.
+- **Quellen einschränken:** eine Allowlist oder einen privaten Registry-Proxy für Abhängigkeiten verwenden.
+- **Installationsskripte begrenzen:** wo das Projekt es erlaubt, mit `npm ci --ignore-scripts` installieren.
+- **Neue Pakete isoliert testen:** in einer Umgebung ohne Produktivzugangsdaten.
+- Woher wissen Sie, dass das Quality Gate wirklich greift?
+- **Ein Gate funktioniert, wenn ein fehlgeschlagener Check den Merge tatsächlich stoppt und die Entwickler seinen Befunden weiter vertrauen.** Prüfen Sie beides und wiederholen Sie die Prüfung nach Pipeline-Änderungen.
+- **Fehlschläge verbindlich machen:** die Checks in der Branch Protection vorschreiben; ein Dashboard allein stoppt nichts.
+- **Eine Regel absichtlich brechen:** einen Test-Pull-Request mit erfundenem Paketnamen öffnen und prüfen, dass er nicht gemergt werden kann.
+- **Befunde stichprobenartig prüfen:** wöchentlich je Gate als richtig oder falsch markieren.
+- **Deterministische Checks blockieren lassen:** KI-Kommentare beratend halten, bis sie gemessen sind; ein prüfendes Modell kann die Fehler des generierenden wiederholen.
+- **Durchgerutschte Fehler verfolgen:** nach einem Produktionsfehler den Test oder die Regel ergänzen, die ihn gefunden hätte.
+- **Auch LLM-Funktionen evaluieren:** ruft Ihr Produkt ein Modell auf, ein festes Evaluationsset mit eigenen Schwellenwerten in der CI ausführen.
+- **Sicherheits-Scan:** null hohe oder kritische Findings auf geänderten Dateien verlangen.
+- Ein erfolgreicher Build beweist wenig: KI-generierter Code kann nicht existierende Methoden aufrufen (besonders in dynamisch typisierten Sprachen), ungeprüfte Pakete importieren oder Anforderungen verletzende Logik implementieren. Kompilieren ist notwendig, aber nicht ausreichend.
+- **Welche KI-bewussten Prüfungen Sie durchführen müssen, hängt von Region, Branche und Daten ab.** Die folgenden Hinweise sind ein allgemeiner Überblick und keine Rechtsberatung.
+- **EU (DSGVO / NIS2):** DSGVO Artikel 25 verlangt Datenschutz durch Technikgestaltung und datenschutzfreundliche Voreinstellungen; Review und Tests von Code, der personenbezogene Daten verarbeitet, helfen beim Nachweis. NIS2 zählt die Sicherheit der Lieferkette zu den Risikomanagementmaßnahmen für we
+- **Deutschland / DACH (BSI IT-Grundschutz):** Das IT-Grundschutz-Kompendium enthält Bausteine zu Softwareentwicklung und Änderungsmanagement, in deren Rahmen sich Prüfungen für KI-generierten Code dokumentieren lassen.
+- **Vereinigte Staaten (SOC 2 / FedRAMP):** SOC-2-Audits prüfen Kontrollen im Änderungsmanagement, halten Sie deshalb ein nachverfolgbares menschliches Review für KI-generierte Änderungen fest. FedRAMP hat eigene Anforderungen an Schwachstellenscans und Inventare; prüfen Sie die für Ihren Dienst gelte
+- **Japan (AI Guidelines for Business von METI und MIC, erstmals 2024):** Die Leitlinien sind unverbindlich und risikobasiert. Zu dokumentieren, wie Sie KI-generierten Code prüfen, passt zu diesem Ansatz.
+- **China (Cybersicherheitsgesetz / Datensicherheitsgesetz / PIPL):** Diese Gesetze regeln, wie Systeme Daten in China verarbeiten, unabhängig davon, ob ein Mensch oder ein Modell den Code geschrieben hat. Klären Sie mit lokaler Beratung, welche Prüfpflichten gelten.
+- Führen Sie SAST-Tools wie Bandit (Python), ESLint-Security (JavaScript) oder Snyk für jede geänderte Datei aus. Verlangen Sie null neue hohe oder kritische Findings auf KI-modifizierten Codepfaden. Schreiben Sie manuelle Sicherheitsreviews für KI-generierten Code vor, der Authentifizierung, Zahlunge
+- Eine halluzinierte API ist eine Methode, ein Parameter oder eine Konfigurationsoption, die ein Modell erfindet und die es in Ihrem SDK oder Service nicht gibt. In dynamisch typisiertem Code kann sie korrekt aussehen, das Linting bestehen und erst beim Ausführen dieser Zeile scheitern. Der Laufzeitfe
+- Wie gehen KI-Code-Review-Tools mit False Positives und Halluzinationen um?
+- Übliche Ansätze sind mehr Repository-Kontext für den Reviewer, das Bestätigen von Befunden durch Tests oder statische Analyse, bevor sie einen Merge blockieren, und Entwicklerfeedback zu falschen Kommentaren. Die Tools unterscheiden sich, messen Sie deshalb an Ihren eigenen Pull Requests: Markieren 
+- Wie richte ich Quality Gates in CI/CD ein, die schlechten KI-Code vor dem Merge blockieren?
+- Führen Sie bei jedem Pull Request Tests, SAST und eine Abhängigkeitsprüfung aus, machen Sie diese Jobs im geschützten Branch zu erforderlichen Status-Checks und verlangen Sie menschliche Freigabe für Änderungen an Authentifizierung, Zahlungen und Infrastruktur. Belegen Sie dann die Wirkung: Öffnen S
+- Die Regeln knüpfen an die personenbezogenen Daten an, die Ihre Software verarbeitet, unabhängig davon, wer den Code geschrieben hat. Nach DSGVO Artikel 25 (Datenschutz durch Technikgestaltung) sind geeignete Schutzmaßnahmen einzuplanen; prüfen und testen Sie KI-generierten Code mit Personenbezug wie
+- KI-Coding-Assistenten können auch kleineren Entwicklungsteams Zeit sparen. Schwierig wird es, wenn keine Sicherheitsfachleute Halluzinationen und Schwachstellen systematisch abfangen. Sinnvoll ist ein schrittweiser Rollout: zuerst Abhängigkeitsprüfung und ein SAST-Tool, dazu ein zweites Augenpaar fü
+- [Spracklen et al., "We Have a Package for You!"](https://arxiv.org/abs/2406.10279) — USENIX Security 2025.
+- [Veracode 2025 GenAI Code Security Report](https://www.veracode.com/blog/genai-code-security-report/) — Veracode, 2025.
+- [Pearce et al., "Asleep at the Keyboard?"](https://arxiv.org/abs/2108.09293) — 2021.
+- [Snyk: Slopsquatting Mitigation Strategies](https://snyk.io/articles/slopsquatting-mitigation-strategies/) — Snyk.
+- **El código generado por IA puede fallar de formas que los gates de calidad tradicionales no detectan: la prueba de Veracode de 2025 con más de 100 modelos halló fallos de seguridad en el 45 % de las muestras de código generado, y un estudio presentado en USENIX Security 2025 halló que el 19,7 % de 
+- ¿Cómo evitas que se instalen paquetes alucinados?
+- ¿Cómo sabes que el quality gate funciona de verdad?
+- Estos problemas aparecen en distintos lenguajes y modelos. Problemas típicos del [código generado por IA](/es/prompt-engineering/write-better-code-with-ai):
+- **Vulnerabilidades de seguridad:** el código generado puede contener errores explotables, sobre todo en validación de entradas, autenticación y criptografía. Un estudio académico de 2021 sobre GitHub Copilot halló vulnerables cerca del 40 % de 1.689 programas generados en escenarios relevantes para 
+- Umbral de cobertura recomendado de ≥80 % para líneas generadas por IA. Gates por capas: pre-commit → revisión de PR → CI → seguridad → monitorización en ejecución. Cero hallazgos nuevos altos o críticos en los archivos modificados.
+- Cuando un modelo inventa un nombre de paquete, un atacante puede registrarlo con código malicioso. Si tu equipo ejecuta npm install o pip install con ese nombre, el código puede ejecutarse en tu entorno de build. Ver también: [Inyección de prompts y seguridad](/es/prompt-engineering/prompt-injection
+- Estructural frente a sintáctico
+- En Python o JavaScript, una llamada a un método inexistente puede pasar el lint y fallar solo en ejecución. Los comprobadores de tipos y el lint que conoce el SDK detectan muchas de estas llamadas, pero no un valor de configuración erróneo ni un comportamiento erróneo. Por eso hacen falta capas adem
+- Empieza por validar dependencias
+- Añade primero las comprobaciones de existencia de dependencias: son baratas y dan un sí o no claro. Que un paquete exista no lo hace seguro, así que añade después controles de antigüedad, mantenedores y lista de permitidos.
+- Aplica un umbral de cobertura más estricto a las líneas generadas por IA que al código heredado. Un 60 % puede ser aceptable en código heredado; el código nuevo generado por IA debería alcanzar ≥80 % antes del merge.
+- ¿Cómo evitas que se instalen paquetes alucinados?
+- **Comprobar que un paquete existe no basta, porque un atacante puede registrar un nombre alucinado antes de que lo instales.** Un estudio de USENIX Security 2025 con 576.000 muestras de código Python y JavaScript halló que el 19,7 % de los paquetes recomendados no existían (de media, al menos un 5,2
+- **Comprueba más que la existencia:** revisa fecha de publicación, historial de descargas, mantenedores y repositorio antes de aprobar un paquete nuevo.
+- **Instala desde un lockfile:** usa `npm ci` o `pip install --require-hashes` para que la CI instale solo lo revisado.
+- **Restringe las fuentes:** usa una lista de permitidos o un proxy de registro privado.
+- **Limita los scripts de instalación:** si el proyecto lo permite, instala con `npm ci --ignore-scripts`.
+- **Prueba paquetes nuevos de forma aislada:** en un entorno sin credenciales de producción.
+- Compilar no es ser correcto
+- Una función generada por IA puede compilar, pasar todas las pruebas existentes y aun así implementar mal un requisito. Prueba cada ruta nueva con al menos un test que fallaría si la lógica estuviera invertida o ligeramente mal.
+- Introduce cada gate nuevo en modo aviso durante al menos un sprint antes de hacerlo bloqueante. Así mides la relación señal-ruido y generas confianza.
+- ¿Cómo sabes que el quality gate funciona de verdad?
+- **Un gate funciona cuando un control fallido detiene realmente el merge y los desarrolladores siguen confiando en sus hallazgos.** Verifica ambas cosas y repítelo tras cambiar el pipeline.
+- **Haz vinculante el fallo:** exige los controles en la protección de rama; un panel por sí solo no detiene nada.
+- **Rompe una regla a propósito:** abre un pull request de prueba con un paquete inventado y confirma que no se puede fusionar.
+- **Muestrea los hallazgos:** etiquétalos cada semana como correctos o falsos, por separado en cada gate.
+- **Que bloqueen los controles deterministas:** mantén los comentarios de IA como orientativos hasta medirlos; el modelo revisor puede repetir los errores del generador.
+- **Sigue los defectos que se escapan:** tras un fallo en producción, añade la prueba o regla que lo habría detectado.
+- **Evalúa también las funciones LLM:** si tu producto llama a un modelo, ejecuta en CI un conjunto fijo de evaluación con tus umbrales.
+- Un build correcto demuestra poco: el código generado por IA puede llamar a métodos que no existen (sobre todo en lenguajes de tipado dinámico), importar paquetes sin revisar o implementar lógica que incumple los requisitos. Compilar es necesario, pero no suficiente.
+- **Qué controles de IA debes ejecutar depende de tu región, sector y datos.** Las notas siguientes son una visión general y no asesoramiento legal.
+- **UE (RGPD / NIS2):** el artículo 25 del RGPD exige protección de datos desde el diseño y por defecto; revisar y probar el código que trata datos personales ayuda a demostrarlo. NIS2 incluye la seguridad de la cadena de suministro entre las medidas de gestión de riesgos para entidades esenciales e i
+- **Estados Unidos (SOC 2 / FedRAMP):** las auditorías SOC 2 examinan los controles de gestión de cambios, así que conserva una revisión humana trazable de los cambios generados por IA. FedRAMP tiene requisitos propios de escaneo de vulnerabilidades e inventario; comprueba la línea base aplicable a tu
+- **Japón (AI Guidelines for Business del METI y el MIC, publicadas por primera vez en 2024):** son directrices no vinculantes y basadas en riesgos. Documentar cómo revisas el código generado por IA encaja con ese enfoque.
+- **China (Ley de ciberseguridad / Ley de seguridad de datos / PIPL):** estas leyes regulan cómo los sistemas tratan datos en China, lo haya escrito una persona o un modelo. Consulta localmente qué obligaciones de revisión se aplican.
+- Una API alucinada es un método, parámetro u opción de configuración que un modelo inventa y que no existe en tu SDK o servicio. En código de tipado dinámico puede parecer correcta, pasar el lint y fallar solo al ejecutarse esa línea. El error en ejecución es el síntoma; la detección de alucinaciones
+- ¿Cómo gestionan las herramientas de revisión de código con IA los falsos positivos y las alucinaciones?
+- Los enfoques habituales son dar más contexto del repositorio al revisor, confirmar los hallazgos con pruebas o análisis estático antes de que bloqueen un merge y recoger la opinión de los desarrolladores sobre comentarios erróneos. Las herramientas difieren, así que mide con tus propios pull request
+- ¿Cómo configuro quality gates en CI/CD que bloqueen código de IA defectuoso antes del merge?
+- Ejecuta en cada pull request pruebas, SAST y una comprobación de dependencias, marca esos jobs como comprobaciones obligatorias en la rama protegida y exige aprobación humana para cambios de autenticación, pagos e infraestructura. Después demuestra que funciona: abre un pull request de prueba con un
+- ¿Qué normas de protección de datos se aplican al código generado por IA?
+- Las normas se aplican a los datos personales que trata tu software, lo haya escrito quien lo haya escrito. Según el artículo 25 del RGPD (protección de datos desde el diseño), incorpora salvaguardas adecuadas y revisa y prueba el código de IA que toca datos personales como cualquier otro. Comprueba 
+- ¿Puede usar estos controles un equipo pequeño sin especialistas en seguridad?
+- Sí, empezando poco a poco: añade primero una comprobación de dependencias y una herramienta SAST, hazlas obligatorias en los pull requests cuando los falsos positivos sean aceptables y pide que una segunda persona revise los cambios de autenticación, pagos y datos personales. Añade más gates solo cu
+- [Spracklen et al., "We Have a Package for You!"](https://arxiv.org/abs/2406.10279) — USENIX Security 2025.
+- [Veracode 2025 GenAI Code Security Report](https://www.veracode.com/blog/genai-code-security-report/) — Veracode, 2025.
+- [Pearce et al., "Asleep at the Keyboard?"](https://arxiv.org/abs/2108.09293) — 2021.
+- [Snyk: Slopsquatting Mitigation Strategies](https://snyk.io/articles/slopsquatting-mitigation-strategies/) — Snyk.
+- **قد يفشل الكود المولَّد بالذكاء الاصطناعي بطرق لا تكشفها بوابات الجودة التقليدية: وجد اختبار Veracode لعام 2025 على أكثر من 100 نموذج ثغرات أمنية في 45% من عينات الكود المولَّدة، ووجدت دراسة قُدِّمت في USENIX Security 2025 أن 19.7% من الحزم التي أوصت بها النماذج المختبَرة غير موجودة.** لإبقاء هذه ا
+- كيف تمنع تثبيت الحزم المُهلوَسة؟
+- كيف تعرف أن بوابة الجودة تعمل فعلًا؟
+- تظهر هذه المشكلات في لغات ونماذج مختلفة. من المشكلات المعتادة في [الكود المولَّد بالذكاء الاصطناعي](/ar/prompt-engineering/write-better-code-with-ai):
+- **ثغرات أمنية:** قد يحتوي الكود المولَّد على أخطاء قابلة للاستغلال، خصوصًا في التحقق من المدخلات والمصادقة والتشفير. وجدت دراسة أكاديمية لعام 2021 حول GitHub Copilot أن نحو 40% من 1,689 برنامجًا مولَّدًا في سيناريوهات حساسة أمنيًا كانت معرَّضة للثغرات.
+- يُوصى بعتبة تغطية ≥80% للأسطر المولَّدة بالذكاء الاصطناعي. بوابات متعددة الطبقات: pre-commit ← مراجعة PR ← CI ← الأمان ← مراقبة وقت التشغيل. لا نتائج جديدة عالية أو حرجة في الملفات المعدَّلة.
+- عندما يخترع النموذج اسم حزمة، قد يسجّله مهاجم بكود خبيث. إذا شغّل فريقك npm install أو pip install على ذلك الاسم فقد يُنفَّذ الكود في بيئة البناء. انظر أيضًا: [حقن الموجّهات والأمان](/ar/prompt-engineering/prompt-injection-and-security).
+- في Python أو JavaScript، قد يجتاز استدعاء منهج غير موجود فحص lint ثم يفشل وقت التشغيل فقط. تكشف أدوات فحص الأنواع وlint المدرك لـ SDK كثيرًا من هذه الاستدعاءات، لكنها لا تكشف قيمة تكوين خاطئة أو سلوكًا خاطئًا. لذلك تحتاج إلى طبقات تتجاوز lint واختبارات الوحدة.
+- ابدأ بفحص وجود التبعيات: فهو قليل التكلفة ويعطي جوابًا واضحًا بنعم أو لا. وجود الحزمة لا يعني أنها آمنة، لذا أضف بعد ذلك فحوصات العمر والقائمين على الصيانة والقائمة المسموح بها.
+- طبّق عتبة تغطية أشد على الأسطر المولَّدة بالذكاء الاصطناعي من الكود القديم. قد تكون تغطية 60% مقبولة للكود القديم، أما الكود الجديد المولَّد فينبغي أن يبلغ ≥80% قبل الدمج.
+- كيف تمنع تثبيت الحزم المُهلوَسة؟
+- **التحقق من وجود الحزمة لا يكفي، لأن المهاجم قد يسجّل اسمًا مُهلوَسًا قبل أن تثبّته.** وجدت دراسة في USENIX Security 2025 على 576,000 عينة كود بلغتي Python وJavaScript أن 19.7% من الحزم الموصى بها غير موجودة (بمتوسط لا يقل عن 5.2% للنماذج التجارية و21.7% للنماذج مفتوحة المصدر)، وأن 43% من الأسماء ال
+- **تحقق من أكثر من الوجود:** تاريخ النشر وسجل التنزيلات والقائمين على الصيانة والمستودع المرتبط قبل اعتماد حزمة جديدة.
+- **ثبّت من ملف القفل:** استخدم `npm ci` أو `pip install --require-hashes` كي لا يثبّت CI إلا ما رُوجع.
+- **قيّد المصادر:** قائمة مسموح بها أو وكيل لسجل خاص.
+- **قيّد سكربتات التثبيت:** إن سمح المشروع، ثبّت باستخدام `npm ci --ignore-scripts`.
+- **جرّب الحزم الجديدة بمعزل:** في بيئة لا تحتوي على بيانات اعتماد الإنتاج.
+- قد تُصرَّف دالة مولَّدة بالذكاء الاصطناعي وتجتاز كل الاختبارات الموجودة ثم تنفّذ متطلبًا بشكل خاطئ. اختبر كل مسار جديد باختبار واحد على الأقل يفشل إذا انعكس المنطق أو اختل قليلًا.
+- أدخِل كل بوابة جديدة في وضع التحذير لمدة sprint واحد على الأقل قبل جعلها مانعة، لتقيس نسبة الإشارة إلى الضوضاء وتبني الثقة.
+- كيف تعرف أن بوابة الجودة تعمل فعلًا؟
+- **تعمل البوابة عندما يمنع الفحص الفاشل الدمج فعلًا ويظل المطورون يثقون بنتائجها.** تحقق من الأمرين وأعد التحقق بعد أي تغيير في خط الأنابيب.
+- **اجعل الفشل مُلزِمًا:** اشترط الفحوصات في حماية الفرع، فلوحة العرض وحدها لا توقف شيئًا.
+- **اكسر قاعدة عمدًا:** افتح طلب سحب تجريبيًا باسم حزمة وهمي وتأكد من تعذّر دمجه.
+- **خذ عينات من النتائج:** صنّفها أسبوعيًا إلى صحيحة وخاطئة لكل بوابة.
+- **دع الفحوصات الحتمية تمنع:** أبقِ تعليقات الذكاء الاصطناعي استشارية حتى تقيسها، فقد يكرر النموذج المراجِع أخطاء المولِّد.
+- **تتبّع العيوب المتسربة:** بعد أي خطأ في الإنتاج أضف الاختبار أو القاعدة التي كانت ستكشفه.
+- **قيّم ميزات LLM أيضًا:** إذا كان منتجك يستدعي نموذجًا، فشغّل في CI مجموعة تقييم ثابتة بعتباتك.
+- نجاح البناء لا يثبت الكثير: قد يستدعي الكود المولَّد بالذكاء الاصطناعي مناهج غير موجودة (خاصة في اللغات ديناميكية الأنواع) أو يستورد حزمًا غير مدقَّقة أو ينفّذ منطقًا يخالف المتطلبات. التصريف ضروري لكنه غير كافٍ.
+- **تعتمد فحوصات الذكاء الاصطناعي المطلوبة منك على منطقتك وقطاعك وبياناتك.** الملاحظات التالية نظرة عامة وليست استشارة قانونية.
+- **الاتحاد الأوروبي (GDPR / NIS2):** تشترط المادة 25 من GDPR حماية البيانات بالتصميم وبشكل افتراضي، ومراجعة الكود الذي يعالج البيانات الشخصية واختباره يساعدان على إثبات ذلك. تُدرج NIS2 أمن سلسلة التوريد ضمن تدابير إدارة المخاطر للكيانات الأساسية والمهمة، ويُطبَّق ذلك عبر القوانين الوطنية.
+- **الولايات المتحدة (SOC 2 / FedRAMP):** تفحص مراجعات SOC 2 ضوابط إدارة التغيير، لذا احتفظ بمراجعة بشرية قابلة للتتبع للتغييرات المولَّدة بالذكاء الاصطناعي. لدى FedRAMP متطلبات خاصة لفحص الثغرات وجرد المكونات، فتحقق من خط الأساس المنطبق على خدمتك.
+- **اليابان (AI Guidelines for Business من METI وMIC، نُشرت أول مرة عام 2024):** إرشادات غير ملزمة وقائمة على المخاطر. توثيق طريقة فحصك للكود المولَّد بالذكاء الاصطناعي ينسجم مع هذا النهج.
+- **الصين (قانون الأمن السيبراني / قانون أمن البيانات / PIPL):** تنظّم هذه القوانين كيفية معالجة الأنظمة للبيانات في الصين، سواء كتب الكود إنسان أو نموذج. استشر محليًا لمعرفة التزامات المراجعة المنطبقة.
+- API المُهلوَسة منهج أو معامل أو خيار تكوين يخترعه النموذج ولا وجود له في SDK أو خدمتك. في الكود ديناميكي الأنواع قد تبدو صحيحة وتجتاز lint ولا تفشل إلا عند تنفيذ ذلك السطر. خطأ وقت التشغيل هو العَرَض، أما كشف الهلوسة فيهدف إلى التقاط السبب في وقت أبكر من خط الأنابيب.
+- كيف تتعامل أدوات مراجعة الكود بالذكاء الاصطناعي مع الإيجابيات الكاذبة والهلوسة؟
+- تشمل الأساليب الشائعة منح المراجِع سياقًا أوسع من المستودع، وتأكيد النتائج بالاختبارات أو التحليل الثابت قبل أن تمنع الدمج، وجمع ملاحظات المطورين على التعليقات الخاطئة. تختلف الأدوات، لذا قِس على طلبات السحب لديك: صنِّف عينة من التعليقات إلى صحيحة وخاطئة، وأبقِ تعليقات الذكاء الاصطناعي استشارية حتى 
+- كيف أُعدّ بوابات جودة في CI/CD تمنع كود الذكاء الاصطناعي السيئ قبل الدمج؟
+- شغّل الاختبارات وSAST وفحص التبعيات على كل طلب سحب، واجعل هذه المهام فحوصات إلزامية على الفرع المحمي، واشترط موافقة بشرية على تغييرات المصادقة والمدفوعات والبنية التحتية. ثم أثبت أنها تعمل: افتح طلب سحب تجريبيًا باسم حزمة وهمي عمدًا وتأكد من منع الدمج. وإذا كان منتجك يستدعي نموذجًا لغويًا، فشغّل أيض
+- ما قواعد حماية البيانات المنطبقة على الكود المولَّد بالذكاء الاصطناعي؟
+- تنطبق القواعد على البيانات الشخصية التي يعالجها برنامجك أيًّا كان من كتب الكود. في السعودية ينظّم ذلك نظام حماية البيانات الشخصية (PDPL)، وفي دول أخرى قوانينها الخاصة. راجِع واختبر كود الذكاء الاصطناعي الذي يلمس البيانات الشخصية كأي كود آخر، وتحقق مما يرسله مساعد البرمجة إلى مزوِّده. هذه معلومات عام
+- هل يستطيع فريق صغير دون متخصصين في الأمن استخدام هذه الفحوصات؟
+- نعم، بالبدء تدريجيًا: أضف أولًا فحص التبعيات وأداة SAST واحدة، واجعلهما إلزاميين على طلبات السحب عندما تصبح الإيجابيات الكاذبة مقبولة، واطلب من شخص ثانٍ مراجعة تغييرات المصادقة والمدفوعات والبيانات الشخصية. أضف بوابات أخرى فقط عندما تستطيع صيانتها.
+- [Spracklen et al., "We Have a Package for You!"](https://arxiv.org/abs/2406.10279) — USENIX Security 2025.
+- [Veracode 2025 GenAI Code Security Report](https://www.veracode.com/blog/genai-code-security-report/) — Veracode, 2025.
+- [Pearce et al., "Asleep at the Keyboard?"](https://arxiv.org/abs/2108.09293) — 2021.
+- [Snyk: Slopsquatting Mitigation Strategies](https://snyk.io/articles/slopsquatting-mitigation-strategies/) — Snyk.
+- **O código gerado por IA pode falhar de formas que os gates de qualidade tradicionais não percebem: o teste de 2025 da Veracode com mais de 100 modelos encontrou falhas de segurança em 45% das amostras de código geradas, e um estudo apresentado na USENIX Security 2025 constatou que 19,7% dos pacotes
+- Como impedir a instalação de pacotes alucinados?
+- Como saber se o quality gate realmente funciona?
+- Esses problemas aparecem em diferentes linguagens e modelos. Problemas típicos do [código gerado por IA](/pt/prompt-engineering/write-better-code-with-ai):
+- **Vulnerabilidades de segurança:** o código gerado pode conter falhas exploráveis, principalmente em validação de entradas, autenticação e criptografia. Um estudo acadêmico de 2021 sobre o GitHub Copilot achou vulneráveis cerca de 40% de 1.689 programas gerados em cenários relevantes para segurança.
+- Em Python ou JavaScript, a chamada a um método inexistente pode passar no lint e só falhar em execução. Verificadores de tipos e lint com conhecimento do SDK pegam muitas dessas chamadas, mas não um valor de configuração errado nem um comportamento errado. Por isso são necessárias camadas além de li
+- Comece pela verificação de existência das dependências: é barata e dá um sim ou não claro. Um pacote existir não o torna seguro, então depois adicione checagens de idade, mantenedores e lista de permitidos.
+- Como impedir a instalação de pacotes alucinados?
+- **Verificar se um pacote existe não basta, porque um atacante pode registrar um nome alucinado antes de você instalá-lo.** Um estudo da USENIX Security 2025 com 576.000 amostras de código Python e JavaScript constatou que 19,7% dos pacotes recomendados não existiam (em média, pelo menos 5,2% nos mod
+- **Verifique mais que a existência:** data de publicação, histórico de downloads, mantenedores e repositório antes de aprovar um pacote novo.
+- **Instale a partir do lockfile:** use `npm ci` ou `pip install --require-hashes` para o CI instalar só o que foi revisado.
+- **Restrinja as fontes:** use lista de permitidos ou um proxy de registro privado.
+- **Limite scripts de instalação:** se o projeto permitir, instale com `npm ci --ignore-scripts`.
+- **Teste pacotes novos isoladamente:** em um ambiente sem credenciais de produção.
+- Como saber se o quality gate realmente funciona?
+- **Um gate funciona quando uma verificação reprovada de fato impede o merge e os desenvolvedores continuam confiando nos achados.** Confira as duas coisas e repita após mudar o pipeline.
+- **Torne a falha obrigatória:** exija as verificações na proteção de branch; um painel sozinho não impede nada.
+- **Quebre uma regra de propósito:** abra um pull request de teste com um pacote inventado e confirme que ele não pode ser mesclado.
+- **Amostre os achados:** rotule-os semanalmente como verdadeiros ou falsos, por gate.
+- **Deixe as verificações determinísticas bloquearem:** mantenha comentários de IA consultivos até medi-los; o modelo revisor pode repetir os erros do gerador.
+- **Acompanhe defeitos que escaparam:** após um bug em produção, adicione o teste ou a regra que o teria detectado.
+- **Avalie também recursos com LLM:** se seu produto chama um modelo, rode no CI um conjunto fixo de avaliação com seus limites.
+- Um build bem-sucedido prova pouco: o código gerado por IA pode chamar métodos inexistentes (sobretudo em linguagens de tipagem dinâmica), importar pacotes não avaliados ou implementar lógica que viola requisitos. Compilar é necessário, mas não suficiente.
+- **Quais verificações de IA você precisa executar depende da sua região, setor e dados.** As notas abaixo são uma visão geral, não aconselhamento jurídico.
+- **UE (RGPD / NIS2):** o artigo 25 do RGPD exige proteção de dados desde a concepção e por padrão; revisar e testar código que trata dados pessoais ajuda a demonstrar isso. A NIS2 inclui a segurança da cadeia de suprimentos entre as medidas de gestão de risco para entidades essenciais e importantes, 
+- **Estados Unidos (SOC 2 / FedRAMP):** auditorias SOC 2 examinam controles de gestão de mudanças, então mantenha revisão humana rastreável das mudanças geradas por IA. O FedRAMP tem requisitos próprios de varredura de vulnerabilidades e inventário; verifique a baseline aplicável ao seu serviço.
+- **Japão (AI Guidelines for Business do METI e do MIC, publicadas pela primeira vez em 2024):** são diretrizes não vinculantes e baseadas em risco. Documentar como você verifica o código gerado por IA combina com essa abordagem.
+- **China (Lei de Cibersegurança / Lei de Segurança de Dados / PIPL):** essas leis regem como sistemas tratam dados na China, tenha uma pessoa ou um modelo escrito o código. Confirme localmente quais obrigações de revisão se aplicam.
+- Uma API alucinada é um método, parâmetro ou opção de configuração que um modelo inventa e que não existe no seu SDK ou serviço. Em código de tipagem dinâmica, ela pode parecer correta, passar no lint e só falhar quando a linha é executada. O erro em execução é o sintoma; a detecção de alucinações bu
+- Como as ferramentas de revisão de código com IA lidam com falsos positivos e alucinações?
+- As abordagens comuns são dar ao revisor mais contexto do repositório, confirmar os achados com testes ou análise estática antes de bloquearem um merge e coletar feedback dos desenvolvedores sobre comentários errados. As ferramentas variam, então meça nos seus próprios pull requests: rotule uma amost
+- Como configurar quality gates no CI/CD que bloqueiem código ruim de IA antes do merge?
+- Rode testes, SAST e uma checagem de dependências em cada pull request, torne esses jobs verificações obrigatórias na branch protegida e exija aprovação humana para mudanças em autenticação, pagamentos e infraestrutura. Depois prove que funciona: abra um pull request de teste com um nome de pacote in
+- Quais regras de proteção de dados se aplicam ao código gerado por IA?
+- As regras valem para os dados pessoais que seu software trata, independentemente de quem escreveu o código. No Brasil, a LGPD prevê medidas de segurança desde a concepção de produtos e serviços (art. 46), e a ANPD é a autoridade responsável. Revise e teste código de IA que toca dados pessoais como q
+- Uma equipe pequena sem especialistas em segurança pode usar essas verificações?
+- Sim, começando pequeno: adicione primeiro uma checagem de dependências e uma ferramenta SAST, torne-as obrigatórias nos pull requests quando os falsos positivos forem aceitáveis e peça que uma segunda pessoa revise mudanças em autenticação, pagamentos e dados pessoais. Adicione outros gates só quand
+- [Spracklen et al., "We Have a Package for You!"](https://arxiv.org/abs/2406.10279) — USENIX Security 2025.
+- [Veracode 2025 GenAI Code Security Report](https://www.veracode.com/blog/genai-code-security-report/) — Veracode, 2025.
+- [Pearce et al., "Asleep at the Keyboard?"](https://arxiv.org/abs/2108.09293) — 2021.
+- [Snyk: Slopsquatting Mitigation Strategies](https://snyk.io/articles/slopsquatting-mitigation-strategies/) — Snyk.
+- **Le code généré par IA peut échouer d’une façon que les gates qualité classiques ne voient pas : le test 2025 de Veracode sur plus de 100 modèles a trouvé des failles de sécurité dans 45 % des échantillons de code générés, et une étude présentée à USENIX Security 2025 a montré que 19,7 % des packag
+- Comment empêcher l’installation de packages hallucinés ?
+- Comment savoir si le quality gate fonctionne vraiment ?
+- Ces problèmes apparaissent dans de nombreux langages et modèles. Problèmes typiques du [code généré par IA](/fr/prompt-engineering/write-better-code-with-ai) :
+- **Vulnérabilités de sécurité :** le code généré peut contenir des bugs exploitables, surtout dans la validation des entrées, l’authentification et la cryptographie. Une étude universitaire de 2021 sur GitHub Copilot a jugé vulnérables environ 40 % de 1 689 programmes générés dans des scénarios sensi
+- En Python ou JavaScript, l’appel d’une méthode inexistante peut passer le lint et n’échouer qu’à l’exécution. Les vérificateurs de types et un lint connaissant le SDK détectent beaucoup de ces appels, mais pas une valeur de configuration erronée ni un comportement faux. D’où le besoin de couches au-
+- Commencez par vérifier l’existence des dépendances : c’est peu coûteux et la réponse est nette. Un package qui existe n’est pas forcément sûr, ajoutez ensuite des contrôles sur l’ancienneté, les mainteneurs et une liste autorisée.
+- Comment empêcher l’installation de packages hallucinés ?
+- **Vérifier qu’un package existe ne suffit pas, car un attaquant peut enregistrer un nom halluciné avant que vous l’installiez.** Une étude d’USENIX Security 2025 sur 576 000 échantillons de code Python et JavaScript a montré que 19,7 % des packages recommandés n’existaient pas (en moyenne au moins 5
+- **Vérifiez plus que l’existence :** date de publication, historique des téléchargements, mainteneurs et dépôt lié avant d’approuver un nouveau package.
+- **Installez depuis un lockfile :** `npm ci` ou `pip install --require-hashes` pour que la CI n’installe que ce qui a été relu.
+- **Limitez les sources :** liste autorisée ou proxy de registre privé.
+- **Encadrez les scripts d’installation :** si le projet le permet, installez avec `npm ci --ignore-scripts`.
+- **Testez les nouveaux packages à l’écart :** dans un environnement sans identifiants de production.
+- Comment savoir si le quality gate fonctionne vraiment ?
+- **Un gate fonctionne quand un contrôle en échec bloque réellement le merge et que les développeurs gardent confiance dans ses constats.** Vérifiez les deux, puis revérifiez après tout changement du pipeline.
+- **Rendez l’échec contraignant :** exigez les contrôles dans la protection de branche ; un tableau de bord seul n’arrête rien.
+- **Enfreignez une règle exprès :** ouvrez une pull request de test avec un package inventé et vérifiez qu’elle ne peut pas être mergée.
+- **Échantillonnez les constats :** classez-les chaque semaine en vrais ou faux, gate par gate.
+- **Laissez bloquer les contrôles déterministes :** gardez les commentaires IA consultatifs tant qu’ils ne sont pas mesurés ; un modèle relecteur peut répéter les erreurs du générateur.
+- **Suivez les défauts passés au travers :** après un bug en production, ajoutez le test ou la règle qui l’aurait détecté.
+- **Évaluez aussi les fonctions LLM :** si votre produit appelle un modèle, lancez en CI un jeu d’évaluation fixe avec vos seuils.
+- Un build réussi prouve peu de choses : le code généré par IA peut appeler des méthodes inexistantes (surtout dans les langages à typage dynamique), importer des packages non vérifiés ou implémenter une logique contraire aux exigences. La compilation est nécessaire mais pas suffisante.
+- **Les checks IA à exécuter dépendent de votre région, de votre secteur et de vos données.** Les notes suivantes sont un aperçu général et non un avis juridique.
+- **UE (RGPD / NIS2) :** l’article 25 du RGPD impose la protection des données dès la conception et par défaut ; relire et tester le code qui traite des données personnelles aide à le démontrer. NIS2 cite la sécurité de la chaîne d’approvisionnement parmi les mesures de gestion des risques des entités
+- **États-Unis (SOC 2 / FedRAMP) :** les audits SOC 2 examinent les contrôles de gestion des changements ; gardez une revue humaine traçable des changements générés par IA. FedRAMP a ses propres exigences de scan des vulnérabilités et d’inventaire ; vérifiez le référentiel applicable à votre service.
+- **Japon (AI Guidelines for Business du METI et du MIC, publiées pour la première fois en 2024) :** ces lignes directrices non contraignantes reposent sur les risques. Documenter vos contrôles du code généré par IA s’inscrit dans cette approche.
+- **Chine (Loi sur la cybersécurité / Loi sur la sécurité des données / PIPL) :** ces lois encadrent le traitement des données en Chine, que le code vienne d’un humain ou d’un modèle. Faites confirmer localement les obligations de revue applicables.
+- Une API hallucinée est une méthode, un paramètre ou une option de configuration inventés par un modèle et absents de votre SDK ou service. En code typé dynamiquement, elle peut sembler correcte, passer le lint et n’échouer qu’à l’exécution de cette ligne. L’erreur d’exécution est le symptôme ; la dé
+- Comment les outils de revue de code IA gèrent-ils les faux positifs et les hallucinations ?
+- Les approches courantes consistent à donner plus de contexte du dépôt au relecteur, à confirmer les constats par des tests ou de l’analyse statique avant de bloquer un merge et à recueillir les retours des développeurs sur les commentaires erronés. Les outils diffèrent : mesurez sur vos propres pull
+- Comment mettre en place des quality gates CI/CD qui bloquent le mauvais code IA avant le merge ?
+- Lancez à chaque pull request les tests, le SAST et un contrôle des dépendances, rendez ces jobs obligatoires sur la branche protégée et exigez une approbation humaine pour l’authentification, les paiements et l’infrastructure. Prouvez ensuite que cela fonctionne : ouvrez une pull request de test ave
+- Quelles règles de protection des données s’appliquent au code généré par IA ?
+- Les règles portent sur les données personnelles que traite votre logiciel, quel que soit l’auteur du code. Au titre de l’article 25 du RGPD (protection dès la conception), prévoyez des garanties adaptées et relisez et testez le code IA touchant des données personnelles comme tout autre code. Vérifie
+- Une petite équipe sans spécialiste sécurité peut-elle utiliser ces contrôles ?
+- Oui, en commençant petit : ajoutez d’abord un contrôle des dépendances et un outil SAST, rendez-les obligatoires sur les pull requests quand les faux positifs sont acceptables et faites relire par une seconde personne les changements d’authentification, de paiement et de données personnelles. N’ajou
+- [Spracklen et al., "We Have a Package for You!"](https://arxiv.org/abs/2406.10279) — USENIX Security 2025.
+- [Veracode 2025 GenAI Code Security Report](https://www.veracode.com/blog/genai-code-security-report/) — Veracode, 2025.
+- [Pearce et al., "Asleep at the Keyboard?"](https://arxiv.org/abs/2108.09293) — 2021.
+- [Snyk: Slopsquatting Mitigation Strategies](https://snyk.io/articles/slopsquatting-mitigation-strategies/) — Snyk.
+- **AI生成コードは、従来の品質ゲートでは見落とされる形で失敗することがあります。Veracodeが2025年に100を超えるモデルを対象に行ったテストでは、生成コードサンプルの45%にセキュリティ上の欠陥が見つかり、USENIX Security 2025の研究では、テストしたモデルが推奨したパッケージの19.7%が実在しませんでした。** このようなハルシネーションを本番環境から排除するには、ビルド品質チェックを汎用的な「テスト+カバレッジ」ゲートから、存在しないAPI・偽の依存関係・自信たっぷりだが間違ったロジックをマージ前に検出するAI対応パイプラインへと進化させる必要があります。
+- ハルシネーションされたパッケージのインストールをどう防ぎますか？
+- 品質ゲートが実際に機能していることをどう確認しますか？
+- こうした問題は言語やモデルを問わず起こります。[AI生成コード](/ja/prompt-engineering/write-better-code-with-ai)でよく見られる問題は次のとおりです：
+- **セキュリティ脆弱性：** 生成コードには、特に入力検証・認証・暗号処理で悪用可能なバグが含まれることがあります。GitHub Copilotを対象とした2021年の学術研究では、セキュリティに関わるシナリオで生成された1,689本のプログラムの約40%に脆弱性がありました。
+- PythonやJavaScriptでは、存在しないメソッドの呼び出しがlintを通過し、実行時に初めて失敗することがあります。型チェッカーやSDK対応のlintはその多くを検出しますが、誤った設定値や誤った挙動までは検出できません。そのためlintと単体テスト以外の層が必要です。
+- まず依存関係の存在チェックを導入してください。低コストで結果が明確です。ただしパッケージが存在しても安全とは限らないため、次に公開からの期間、メンテナー、許可リストの確認を追加します。
+- ハルシネーションされたパッケージのインストールをどう防ぎますか？
+- **パッケージの存在確認だけでは不十分です。攻撃者が架空の名前を先に登録しているかもしれないためです。** USENIX Security 2025の研究では、PythonとJavaScriptの576,000件のコードサンプルを調べた結果、推奨パッケージの19.7%が実在せず（商用モデルで平均5.2%以上、オープンソースモデルで21.7%）、再テストした架空の名前の43%は10回の繰り返しすべてで現れました。
+- **存在以外も確認する：** 新しいパッケージは公開日、ダウンロード履歴、メンテナー、リンク先リポジトリを確認してから承認します。
+- **ロックファイルからインストールする：** `npm ci`や`pip install --require-hashes`を使い、CIがレビュー済みのものだけを入れるようにします。
+- **取得元を制限する：** 許可リストまたはプライベートレジストリのプロキシを使います。
+- **インストールスクリプトを制限する：** 可能であれば`npm ci --ignore-scripts`で導入します。
+- **新規パッケージは隔離して試す：** 本番の認証情報がない環境でテストします。
+- 品質ゲートが実際に機能していることをどう確認しますか？
+- **ゲートが機能しているとは、失敗したチェックが実際にマージを止め、開発者がその指摘を信頼し続けている状態です。** 両方を確認し、パイプラインを変更したら再確認してください。
+- **失敗に強制力を持たせる：** ブランチ保護でチェックを必須にします。ダッシュボードだけでは何も止まりません。
+- **わざとルールを破る：** 架空のパッケージ名を含むテスト用プルリクエストを作り、マージできないことを確認します。
+- **指摘を抜き取り確認する：** 毎週、ゲートごとに正誤を分類します。
+- **ブロックは決定的なチェックに任せる：** AIのコメントは測定できるまで参考扱いにします。レビュー側のモデルが生成側と同じ誤りをすることがあります。
+- **すり抜けた欠陥を追う：** 本番で不具合が出たら、検出できたはずのテストやルールを追加します。
+- **LLM機能も評価する：** 製品がモデルを呼び出すなら、固定の評価セットをしきい値付きでCIで実行します。
+- ビルドが成功しても証明になるものはわずかです。AI生成コードは、存在しないメソッドを呼んだり（特に動的型付け言語）、未審査のパッケージを読み込んだり、要件に反するロジックを実装したりします。コンパイルは必要条件ですが十分条件ではありません。
+- **どのAI対応チェックが必要かは、地域・業種・扱うデータによって異なります。** 以下は一般的な概要であり、法的助言ではありません。
+- **日本（経済産業省・総務省「AI事業者ガイドライン」、2024年初版）：** 拘束力のないリスクベースの指針です。AI生成コードの確認方法を記録しておくことは、この考え方に沿います。
+- **米国（SOC 2 / FedRAMP）：** SOC 2監査では変更管理の統制が確認されるため、AI生成の変更には追跡可能な人間のレビューを残してください。FedRAMPには独自の脆弱性スキャンとインベントリの要件があるので、対象サービスに適用されるベースラインを確認してください。
+- **EU（GDPR / NIS2）：** GDPR第25条は設計段階およびデフォルトでのデータ保護を求めており、個人データを処理するコードのレビューとテストはその説明に役立ちます。NIS2は、重要な事業体のリスク管理措置の一つとしてサプライチェーンのセキュリティを挙げ、各国法で実施されます。
+- ハルシネーションされたAPIとは、モデルが作り出した、SDKやサービスに実在しないメソッド・パラメータ・設定オプションのことです。動的型付けのコードでは正しく見えてlintを通過し、その行が実行されて初めて失敗することがあります。ランタイムエラーは症状であり、ハルシネーション検出はより早い段階で原因を捉えることを目指します。
+- AIコードレビューツールは偽陽性やハルシネーションにどう対処しますか？
+- 一般的な方法は、レビュアーに渡すリポジトリの文脈を増やす、マージを止める前にテストや静的解析で指摘を確認する、誤った指摘について開発者のフィードバックを集める、の3つです。ツールごとに違うため、自社のプルリクエストで測定してください。コメントの一部を正誤に分類し、誤り率が許容できるまでAIのコメントは参考扱いにします。
+- 不適切なAI生成コードをマージ前に止めるCI/CDの品質ゲートはどう設定しますか？
+- プルリクエストごとにテスト、SAST、依存関係チェックを実行し、保護ブランチの必須ステータスチェックにして、認証・決済・インフラの変更には人間の承認を必須にします。次に効果を確かめます。架空のパッケージ名を含むテスト用プルリクエストを作り、マージできないことを確認してください。製品が言語モデルを呼び出す場合は、固定の評価セットと自社で決めたしきい値もCIで実行します。
+- 経済産業省のAI事業者ガイドラインはCI/CDパイプラインにどう関係しますか？
+- 経済産業省と総務省の「AI事業者ガイドライン」は2024年に初版が公開された拘束力のない指針で、リスクに応じた対応を求めています。CI/CDでは、ハルシネーション検出ゲートを設ける理由、検出結果、改善の履歴を記録しておくと、社内のAIガバナンスの説明に役立ちます。特定の実装を義務付けるものではありません。
+- 規制の厳しい分野では、より厳格な運用が望まれます。金融ではAI生成コードのレビュー証跡を残すこと、医療では認証や個人データを扱うコードに人間のレビューを必須にすること、重要インフラでは依存関係をすべて確認することを推奨します。SASTでは「新規の高・重大な脆弱性ゼロ」をAIが修正した全ファイルに適用すると分かりやすい基準になります。具体的な義務は所管の規制を確認してください。
+- [Spracklen et al., "We Have a Package for You!"](https://arxiv.org/abs/2406.10279) — USENIX Security 2025.
+- [Veracode 2025 GenAI Code Security Report](https://www.veracode.com/blog/genai-code-security-report/) — Veracode, 2025.
+- [Pearce et al., "Asleep at the Keyboard?"](https://arxiv.org/abs/2108.09293) — 2021.
+- [Snyk: Slopsquatting Mitigation Strategies](https://snyk.io/articles/slopsquatting-mitigation-strategies/) — Snyk.
+- **AI生成代码可能以传统质量门控发现不了的方式出错：Veracode在2025年对100多个模型的测试中，45%的生成代码样本存在安全缺陷；USENIX Security 2025的一项研究发现，受测模型推荐的软件包中有19.7%根本不存在。** 要将这些幻觉拒之于生产环境之外，构建质量检查必须从通用的"测试+覆盖率"门控演进为AI感知流水线，在合并前检测不存在的API、伪造依赖项以及看似正确实则有误的逻辑。
+- 这些问题在不同语言和模型中都会出现。[AI生成代码](/zh/prompt-engineering/write-better-code-with-ai)的典型问题包括：
+- **安全漏洞：** 生成代码可能包含可利用的缺陷，尤其是在输入验证、身份认证和加密方面。一项2021年针对GitHub Copilot的学术研究发现，在与安全相关的场景中生成的1,689个程序里约40%存在漏洞。
+- 在Python或JavaScript中，调用不存在的方法可能通过lint，直到运行时才失败。类型检查器和理解SDK的lint能发现许多此类调用，但发现不了错误的配置值或错误的行为。因此需要在lint和单元测试之外再加层次。
+- 先加入依赖项存在性检查：成本低，结果是明确的是或否。但软件包存在并不代表安全，之后应再检查发布时长、维护者和允许列表。
+- **只检查软件包是否存在并不够，因为攻击者可能在你安装之前就注册了幻觉出来的名称。** USENIX Security 2025的一项研究分析了576,000个Python和JavaScript代码样本，发现19.7%的推荐软件包不存在（商业模型平均至少5.2%，开源模型21.7%），且被重新测试的幻觉名称中有43%在10次重复运行中每次都出现。
+- **不止检查存在性：** 批准新包前查看发布日期、下载历史、维护者和关联仓库。
+- **按锁文件安装：** 使用`npm ci`或`pip install --require-hashes`，让CI只安装审查过的内容。
+- **限制安装脚本：** 在项目允许时使用`npm ci --ignore-scripts`安装。
+- **隔离试用新包：** 在不含生产凭据的环境中测试。
+- **门控起作用的标志是：失败的检查确实阻止合并，而且开发者仍然信任它的结果。** 两点都要验证，流水线变更后应再次验证。
+- **让失败具有约束力：** 在分支保护中要求这些检查；单靠看板拦不住任何东西。
+- **故意违反规则：** 提交含虚假包名的测试拉取请求，确认无法合并。
+- **让确定性检查负责阻止：** 在完成测量前AI评论仅作参考，审查模型可能重复生成模型的错误。
+- **跟踪漏网缺陷：** 生产环境出现问题后，补上本应发现它的测试或规则。
+- **同样评测LLM功能：** 如果产品调用模型，在CI中用固定评测集和自定阈值运行。
+- 构建成功并不能证明多少：AI生成代码可能调用不存在的方法（动态类型语言中尤其如此）、导入未经审查的软件包，或实现违反需求的逻辑。编译是必要条件，但不充分。
+- **需要执行哪些AI感知检查，取决于所在地区、行业和数据类型。** 以下为一般性概述，不构成法律意见。
+- **中国（网络安全法 / 数据安全法 / 个人信息保护法）：** 这些法律规范系统在中国如何处理数据，无论代码由人还是模型编写。具体适用哪些审查义务，请咨询当地专业人士。
+- **亚太地区（数据跨境规则）：** 各司法管辖区的个人信息保护法（如日本个人信息保护法、新加坡PDPA、韩国PIPA）适用于处理个人数据的系统。对敏感数据相关代码路径，建议本地审查并核查第三方依赖。
+- **企业部署（金融/医疗/法律）：** 受严格监管的行业宜采用更严格的做法，例如保留审查记录、对认证和个人数据代码路径设置人工审查，并将“变更文件零新增高危漏洞”作为SAST门控标准。具体义务以监管要求为准。
+- 幻觉API是模型编造的、在你的SDK或服务中并不存在的方法、参数或配置选项。在动态类型代码中，它看起来正确、能通过lint，直到执行到那一行才失败。运行时错误是症状，幻觉检测的目标是在流水线更早阶段发现原因。
+- 常见做法是给审查模型更多仓库上下文、在阻止合并前用测试或静态分析确认问题，以及收集开发者对错误评论的反馈。各工具表现不同，请在自己的拉取请求上测量：抽样把评论标为正确或错误，在错误率可接受之前让AI评论仅作参考。
+- 如何在CI/CD中设置质量门控，在合并前拦截有问题的AI代码？
+- 对每个拉取请求运行测试、SAST和依赖项检查，把这些任务设为受保护分支的必需状态检查，并要求认证、支付和基础设施变更经人工批准。然后验证效果：提交一个故意使用虚假包名的测试拉取请求，确认无法合并。如果产品调用语言模型，还应在CI中运行固定评测集，并使用自己设定的阈值。
+- 《数据安全法》和《个人信息保护法》（PIPL）针对数据和个人信息的处理，不区分代码由人还是AI编写。实践中建议：对处理个人信息的模块进行人工安全审查、保持依赖项可追溯、保存SAST扫描结果。这些是建议做法，不是法律意见，具体义务请咨询当地专业人士。
+- 这些行业通常需要更严格的做法：金融机构保留AI代码审查记录，医疗机构对认证和个人数据代码设置人工审查，法律服务核查与客户数据相关的依赖项。可将“变更文件零新增高危漏洞”作为SAST门控标准。质量检查本身不能保证合规，应与合规团队确认具体要求。
+- [Spracklen et al., "We Have a Package for You!"](https://arxiv.org/abs/2406.10279) — USENIX Security 2025.
+- [Veracode 2025 GenAI Code Security Report](https://www.veracode.com/blog/genai-code-security-report/) — Veracode, 2025.
+- [Pearce et al., "Asleep at the Keyboard?"](https://arxiv.org/abs/2108.09293) — 2021.
+- [Snyk: Slopsquatting Mitigation Strategies](https://snyk.io/articles/slopsquatting-mitigation-strategies/) — Snyk.
+- **AI 생성 코드는 기존 품질 게이트가 놓치는 방식으로 실패할 수 있습니다. Veracode가 2025년에 100개가 넘는 모델을 시험한 결과 생성 코드 샘플의 45%에서 보안 결함이 발견되었고, USENIX Security 2025 연구에서는 시험한 모델이 추천한 패키지의 19.7%가 존재하지 않았습니다.** 이러한 환각이 프로덕션에 들어가지 않도록 하려면, 빌드 품질 검사가 일반적인 "테스트 + 커버리지" 게이트에서 비현실적인 API, 가짜 의존성, 자신 있지만 틀린 로직을 병합 전에 감지하는 AI 인식 파이프라인으로 발전해야
+- 품질 게이트가 실제로 작동하는지 어떻게 압니까?
+- 이런 문제는 언어와 모델에 관계없이 나타납니다. [AI 생성 코드](/ko/prompt-engineering/write-better-code-with-ai)의 대표적인 문제는 다음과 같습니다:
+- **보안 취약점:** 생성 코드에는 특히 입력 검증, 인증, 암호화에서 악용 가능한 버그가 있을 수 있습니다. GitHub Copilot을 다룬 2021년 학술 연구에서는 보안 관련 시나리오에서 생성한 프로그램 1,689개 중 약 40%가 취약했습니다.
+- AI 생성 라인에는 ≥80% 커버리지 기준을 권장합니다. 계층형 게이트: pre-commit → PR 리뷰 → CI → 보안 → 런타임 모니터링. 변경 파일에 새로운 높음·심각 등급 결과가 없어야 합니다.
+- 모델이 패키지 이름을 지어내면 공격자가 그 이름으로 악성 코드를 등록할 수 있습니다. 팀이 그 이름으로 npm install 또는 pip install을 실행하면 빌드 환경에서 코드가 실행될 수 있습니다. 참고: [프롬프트 인젝션과 보안](/ko/prompt-engineering/prompt-injection-and-security).
+- Python이나 JavaScript에서는 존재하지 않는 메서드 호출이 lint를 통과하고 실행 시점에야 실패할 수 있습니다. 타입 검사기와 SDK를 인식하는 lint는 이런 호출을 많이 잡아내지만 잘못된 설정값이나 잘못된 동작은 잡지 못합니다. 그래서 lint와 단위 테스트 이외의 계층이 필요합니다.
+- 먼저 의존성 존재 확인을 추가하십시오. 비용이 적고 결과가 분명합니다. 다만 패키지가 존재한다고 안전한 것은 아니므로 이어서 게시 기간, 관리자, 허용 목록 검사를 추가하십시오.
+- AI 생성 라인에는 기존 코드보다 엄격한 커버리지 기준을 적용하십시오. 기존 코드의 60%는 허용될 수 있지만 새 AI 생성 코드는 병합 전에 ≥80%에 도달해야 합니다.
+- **패키지 존재 여부만 확인해서는 부족합니다. 설치하기 전에 공격자가 환각 이름을 먼저 등록할 수 있기 때문입니다.** USENIX Security 2025 연구는 Python과 JavaScript 코드 샘플 576,000개를 분석해 추천 패키지의 19.7%가 존재하지 않았고(상용 모델 평균 최소 5.2%, 오픈 소스 모델 21.7%), 다시 시험한 환각 이름의 43%가 10회 반복 모두에서 나타났다고 밝혔습니다.
+- **존재 이상을 확인하십시오:** 새 패키지를 승인하기 전에 게시일, 다운로드 이력, 관리자, 연결된 저장소를 확인합니다.
+- **잠금 파일로 설치하십시오:** `npm ci` 또는 `pip install --require-hashes`를 사용해 CI가 검토된 것만 설치하게 합니다.
+- **출처를 제한하십시오:** 허용 목록이나 사설 레지스트리 프록시를 사용합니다.
+- **설치 스크립트를 제한하십시오:** 프로젝트가 허용하면 `npm ci --ignore-scripts`로 설치합니다.
+- **새 패키지는 격리해 시험하십시오:** 운영 자격 증명이 없는 환경에서 테스트합니다.
+- AI가 생성한 함수는 컴파일되고 기존 테스트를 모두 통과해도 요구사항을 잘못 구현할 수 있습니다. 로직이 뒤집히거나 미묘하게 틀리면 실패하는 테스트를 새 경로마다 하나 이상 작성하십시오.
+- 새 게이트는 차단으로 바꾸기 전에 최소 한 스프린트 동안 경고 모드로 운영하십시오. 신호 대 잡음 비율을 측정하고 신뢰를 쌓을 수 있습니다.
+- 품질 게이트가 실제로 작동하는지 어떻게 압니까?
+- **게이트가 작동한다는 것은 실패한 검사가 실제로 병합을 막고 개발자가 그 결과를 계속 신뢰한다는 뜻입니다.** 두 가지를 모두 확인하고 파이프라인을 바꾼 뒤에는 다시 확인하십시오.
+- **실패에 강제력을 주십시오:** 브랜치 보호에서 검사를 필수로 지정합니다. 대시보드만으로는 아무것도 막지 못합니다.
+- **일부러 규칙을 어기십시오:** 가짜 패키지 이름을 넣은 테스트 풀 리퀘스트를 열어 병합이 안 되는지 확인합니다.
+- **결과를 표본 점검하십시오:** 매주 게이트별로 참과 거짓을 분류합니다.
+- **차단은 결정적 검사에 맡기십시오:** AI 댓글은 측정하기 전까지 참고용으로 둡니다. 검토 모델이 생성 모델의 실수를 반복할 수 있습니다.
+- **빠져나간 결함을 추적하십시오:** 운영에서 버그가 나면 잡아냈어야 할 테스트나 규칙을 추가합니다.
+- **LLM 기능도 평가하십시오:** 제품이 모델을 호출한다면 고정 평가 세트를 직접 정한 기준값으로 CI에서 실행합니다.
+- 빌드 성공은 증명하는 바가 적습니다. AI 생성 코드는 존재하지 않는 메서드를 호출하거나(특히 동적 타입 언어) 검토되지 않은 패키지를 가져오거나 요구사항을 어기는 로직을 구현할 수 있습니다. 컴파일은 필요조건이지 충분조건이 아닙니다.
+- **어떤 AI 인식 검사를 해야 하는지는 지역, 업종, 데이터에 따라 다릅니다.** 아래 내용은 일반적인 개요이며 법률 자문이 아닙니다.
+- **EU(GDPR/NIS2):** GDPR 제25조는 설계 및 기본 설정에 의한 데이터 보호를 요구하며, 개인 데이터를 처리하는 코드의 검토와 테스트는 이를 입증하는 데 도움이 됩니다. NIS2는 필수 및 중요 기관의 위험 관리 조치에 공급망 보안을 포함하며 각국 법률로 시행됩니다.
+- **미국(SOC 2/FedRAMP):** SOC 2 감사는 변경 관리 통제를 확인하므로 AI 생성 변경에는 추적 가능한 사람 검토를 남기십시오. FedRAMP에는 자체 취약점 스캔 및 인벤토리 요구사항이 있으니 서비스에 적용되는 기준선을 확인하십시오.
+- **일본(METI·MIC의 AI Guidelines for Business, 2024년 최초 발행):** 구속력 없는 위험 기반 지침입니다. AI 생성 코드를 어떻게 점검하는지 기록해 두는 것은 이 접근에 부합합니다.
+- **중국(사이버보안법/데이터보안법/PIPL):** 이 법률들은 코드를 사람이 썼든 모델이 썼든 중국에서의 데이터 처리를 규율합니다. 어떤 검토 의무가 적용되는지 현지 자문을 받으십시오.
+- 환각 API는 모델이 만들어 낸, SDK나 서비스에 실제로 없는 메서드, 매개변수 또는 설정 옵션입니다. 동적 타입 코드에서는 올바르게 보이고 lint를 통과하다가 해당 줄이 실행될 때에야 실패할 수 있습니다. 런타임 오류는 증상이며, 환각 감지는 파이프라인의 더 이른 단계에서 원인을 잡는 것이 목표입니다.
+- AI 코드 리뷰 도구는 오탐과 환각을 어떻게 처리합니까?
+- 일반적인 방법은 리뷰 모델에 저장소 맥락을 더 제공하고, 병합을 막기 전에 테스트나 정적 분석으로 지적 사항을 확인하며, 잘못된 댓글에 대한 개발자 피드백을 모으는 것입니다. 도구마다 다르므로 자체 풀 리퀘스트에서 측정하십시오. 댓글 표본을 맞음과 틀림으로 분류하고 오류율이 허용 수준이 될 때까지 AI 댓글은 참고용으로 두십시오.
+- 병합 전에 문제 있는 AI 코드를 막는 CI/CD 품질 게이트는 어떻게 설정합니까?
+- 모든 풀 리퀘스트에서 테스트, SAST, 의존성 검사를 실행하고 보호 브랜치의 필수 상태 검사로 지정한 뒤, 인증·결제·인프라 변경에는 사람 승인을 요구하십시오. 그다음 작동을 증명하십시오. 일부러 가짜 패키지 이름을 넣은 테스트 풀 리퀘스트를 열어 병합이 차단되는지 확인합니다. 제품이 언어 모델을 호출한다면 직접 정한 기준값으로 고정 평가 세트도 CI에서 실행하십시오.
+- AI 생성 코드에는 어떤 개인정보 보호 규정이 적용됩니까?
+- 규정은 코드를 누가 작성했든 소프트웨어가 처리하는 개인정보에 적용됩니다. 한국에서는 개인정보 보호법(PIPA)과 개인정보보호위원회(PIPC)가 관련됩니다. 개인정보를 다루는 AI 코드는 다른 코드와 똑같이 검토하고 테스트하며, 코딩 도우미가 제공업체에 무엇을 전송하는지도 확인하십시오. 일반 정보이며 법률 자문이 아닙니다.
+- 보안 전문가가 없는 소규모 팀도 이 검사를 사용할 수 있습니까?
+- 네, 작게 시작하면 됩니다. 먼저 의존성 검사와 SAST 도구 하나를 추가하고, 오탐이 허용 수준이 되면 풀 리퀘스트의 필수 검사로 지정하며, 인증·결제·개인정보 변경은 두 번째 사람이 검토하게 하십시오. 추가 게이트는 유지할 수 있을 때만 늘리십시오.
+- [Spracklen et al., "We Have a Package for You!"](https://arxiv.org/abs/2406.10279) — USENIX Security 2025.
+- [Veracode 2025 GenAI Code Security Report](https://www.veracode.com/blog/genai-code-security-report/) — Veracode, 2025.
+- [Pearce et al., "Asleep at the Keyboard?"](https://arxiv.org/abs/2108.09293) — 2021.
+- [Snyk: Slopsquatting Mitigation Strategies](https://snyk.io/articles/slopsquatting-mitigation-strategies/) — Snyk.

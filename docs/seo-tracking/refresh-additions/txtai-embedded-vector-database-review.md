@@ -1,0 +1,395 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- No. txtai runs its vector index inside your Python process, the way SQLite embeds in an application. By default that is a Faiss index held by your program and written to disk with `embeddings.save()`. A SQLite content store is added when you set `content=True`.
+- Default ANN backend: Faiss; alternatives include HNSW, Annoy, pgvector and Milvus Lite
+- Content storage is opt-in: `content=True` stores text in SQLite by default
+- ${starsFor('en')('txtai')} GitHub stars
+- Embedded by default: a Faiss vector index in your process, plus optional SQLite content storage, saved as local files
+- Built on Hugging Face Transformers, Sentence Transformers, and FastAPI; requires Python 3.11+
+- Maintained by NeuML (creator David Mezzetti); a hosted txtai.cloud offering is still being built
+- Agents: autonomous agents that combine embeddings, pipelines, and workflows; built on smolagents by default, with Pydantic AI as an optional backend
+- NeuML also offers paid AI consulting services built around the txtai stack and is developing a separate hosted product, txtai.cloud, which is not yet launched. The open-source library itself carries no license fee or usage cap. The newest release is v9.15.0, dated 23 November 2026. The repository wa
+- **txtai\'s `Embeddings` object holds the vector index directly in your Python process and saves it to local files, instead of talking to a separate database service.** By default the index uses Faiss. Content storage is off until you set `content=True`, which adds a local SQLite database. This is th
+- **Qdrant, Weaviate, and Milvus normally run as their own service — a container or managed endpoint your application connects to over a network.** txtai runs inside the calling process instead, the way SQLite differs from PostgreSQL: no connection string, no separate process to keep alive, no network
+- Chroma also supports an embedded mode. txtai is embedded by default too, but other processes can reach it through its REST or MCP API, which you then run as a service.
+- RAG: the `RAG` pipeline pairs an `Embeddings` index with an LLM, retrieves relevant passages for a query and generates an answer; it can also return references to the source text. Context can come from web and SQL sources as well
+- Agents: agents connect embeddings, pipelines, workflows and other agents to work through multi-step tasks; they use smolagents by default (Pydantic AI optional) and accept `agents.md` and `skill.md` files. Install with `pip install "txtai[agent]"`
+- Via LiteLLM (`ollama/model`) or Ollama\'s OpenAI-compatible API
+- Via its OpenAI-compatible API
+- Install Python 3.11 or later, then install the package: `pip install txtai`. Use `pip install "txtai[pipeline-data]"` if you also need document extraction (PDF, DOCX, HTML) for RAG.
+- Index a list of documents: `embeddings.index(["Correct", "Not what we hoped"])`. `index` builds a new index and replaces any previous one; use `embeddings.upsert()` to add or update entries.
+- For a web API instead of an embedded script, define a minimal `app.yml` with an `embeddings.path` model, then serve it: `CONFIG=app.yml uvicorn "txtai.api:app"` and query it over HTTP with `curl`. The API server needs `pip install "txtai[api]"`.
+- Create the index with `txtai.Embeddings(content=True)` so the pipeline can read the stored text, then pass it to `txtai.RAG(embeddings, "model-name")` with a prompt `template` containing `{question}` and `{context}`, and call `rag("your question")`.
+- Your index fits on one machine; how many vectors that is depends on dimension, index settings and available RAM
+- These four solve overlapping but distinct problems: txtai and Chroma both ship a vector store, Qdrant is a dedicated database service, and LlamaIndex is an orchestration framework with a simple default store that is usually paired with an external one.
+- Default in-memory or external store
+- An embedded index is bound to the process and machine that opened it. If many application instances must query one shared, growing index, you need a shared setup: run the txtai API server, or use client/server backends such as pgvector for vectors and `content: client` for content. A dedicated vecto
+- The open-source library carries no license fee. NeuML offers paid consulting around the txtai stack and, per its own documentation, is developing a separate hosted product called txtai.cloud — but that offering is not a shipped, priced product to evaluate.
+- Yes. txtai is open source under the Apache 2.0 license with no usage cap or license fee for the library itself. NeuML, the company that maintains it, sells paid AI consulting services and is separately developing a hosted product called txtai.cloud, which is not yet launched.
+- No. txtai runs its vector index inside your Python process. By default that is a Faiss index you save to local files; setting `content=True` adds a SQLite store. There is no server process to deploy unless you choose to run the txtai API.
+- Faiss is the default. Others include HNSW, Annoy, pgvector, sqlite-vec, Milvus Lite, GGML, NumPy, Torch, RaBitQ, turbovec and zvec, set with the `backend` setting. Several need the `txtai[ann]` extra.
+- Both can run embedded. txtai also bundles RAG pipelines, agents and multi-model workflows in the same package, and can be served over a REST or MCP API.
+- Yes. The `RAG` pipeline combines an `Embeddings` index with a local or API-based LLM, retrieves relevant passages and generates an answer, optionally with references to the source text. The context can also come from web and SQL sources.
+- Yes. txtai agents connect embeddings, pipelines and workflows to work through multi-step tasks. They run on smolagents by default, with Pydantic AI as an optional backend, and support `agents.md` and `skill.md`.
+- Not in the default embedded mode, where the index lives on one machine. txtai has an API cluster component that splits an index into shards, but that means running API servers. For large shared collections a dedicated vector database is usually the simpler choice.
+- How do you load PDF or Office files into txtai and get citations?
+- Install `pip install "txtai[pipeline-data]"`, extract and split the files with the `Textractor` pipeline, and index the chunks with `Embeddings(content=True)`. The vector model is set with `path`, so you choose your own embedding model. The `RAG` pipeline can return the reference of the passage it u
+- Does txtai support hybrid search and SQL queries?
+- Yes. `Embeddings(hybrid=True)` combines a sparse keyword index with the dense vector index. With `content=True` you can also query with SQL, for example `select id, text, score from txtai where similar(\'query\')`, and filter on stored fields.
+- Can txtai work offline, without calling a third-party API?
+- Yes, with local models. Embedding and LLM models are downloaded from the Hugging Face Hub on first use, or loaded from a local folder. After that, indexing and search can run on your own machine; text goes to an outside provider only if you configure an API model.
+- Can you use txtai for tests and CI?
+- Yes. Build an index inside the test with `Embeddings().index(data)` and skip `save`, so there is no database service to start. Pin the model and cache the download in CI to keep runs repeatable.
+- How do you deploy an application built on txtai?
+- Ship it as part of your Python app, or serve it: the REST API runs with `uvicorn "txtai.api:app"`, an MCP server is available, and NeuML publishes CPU and GPU Docker images. The txtai documentation also covers container orchestration and serverless setups.
+- [neuml/txtai on GitHub](https://github.com/neuml/txtai) — source repository, README and release history, Apache 2.0.
+- [txtai documentation](https://neuml.github.io/txtai) — configuration reference for embeddings, pipelines, workflows, agents and the API/MCP server.
+- [txtai example notebooks](https://neuml.github.io/txtai/examples) — more than 70 notebooks on search, RAG, agents and workflows.
+- Nein. txtai führt den Vektorindex im eigenen Python-Prozess aus, so wie SQLite in eine Anwendung eingebettet ist. Standardmäßig ist das ein Faiss-Index im Programm, den `embeddings.save()` auf die Festplatte schreibt. Ein SQLite-Inhaltsspeicher kommt mit `content=True` hinzu.
+- Standard-ANN-Backend: Faiss; Alternativen sind u. a. HNSW, Annoy, pgvector und Milvus Lite
+- Inhaltsspeicher ist optional: `content=True` legt Texte standardmäßig in SQLite ab
+- ${starsFor('de')('txtai')} GitHub-Stars
+- Standardmäßig eingebettet: Faiss-Vektorindex im eigenen Prozess, optional SQLite-Inhaltsspeicher, gesichert als lokale Dateien
+- Basiert auf Hugging Face Transformers, Sentence Transformers und FastAPI; benötigt Python 3.11+
+- Gepflegt von NeuML (Gründer David Mezzetti); ein gehostetes Angebot namens txtai.cloud ist noch im Aufbau
+- Agenten: autonome Agenten, die Embeddings, Pipelines und Workflows kombinieren; standardmäßig auf smolagents, optional mit Pydantic AI
+- NeuML bietet zudem bezahlte KI-Beratung rund um den txtai-Stack an und entwickelt ein separates gehostetes Produkt namens txtai.cloud, das noch nicht gestartet ist. Die Open-Source-Bibliothek selbst hat keine Lizenzgebühr und keine Nutzungsgrenze. Neueste Version: v9.15.0, veröffentlicht am 23. Nove
+- **Das `Embeddings`-Objekt von txtai hält den Vektorindex direkt im eigenen Python-Prozess und speichert ihn in lokalen Dateien, statt mit einem separaten Datenbankdienst zu kommunizieren.** Standardmäßig nutzt der Index Faiss. Der Inhaltsspeicher ist aus, bis man `content=True` setzt; dann kommt ein
+- **Qdrant, Weaviate und Milvus laufen normalerweise als eigener Dienst — ein Container oder Managed-Endpoint, mit dem sich die Anwendung über das Netzwerk verbindet.** txtai läuft stattdessen im aufrufenden Prozess, ähnlich wie SQLite sich von PostgreSQL unterscheidet: kein Connection-String, kein se
+- Auch Chroma bietet einen eingebetteten Modus. txtai ist ebenfalls standardmäßig eingebettet, andere Prozesse erreichen es aber über die REST- oder MCP-API, die man dann als Dienst betreibt.
+- RAG: Die `RAG`-Pipeline verbindet einen `Embeddings`-Index mit einem LLM, ruft relevante Textpassagen ab und generiert eine Antwort; auf Wunsch liefert sie Verweise auf den Quelltext mit. Der Kontext kann auch aus Web- und SQL-Quellen stammen
+- Agenten: Sie verbinden Embeddings, Pipelines, Workflows und andere Agenten für mehrstufige Aufgaben; standardmäßig auf smolagents (Pydantic AI optional), mit Unterstützung für `agents.md` und `skill.md`. Installation: `pip install "txtai[agent]"`
+- Über LiteLLM (`ollama/model`) oder die OpenAI-kompatible API
+- Über die OpenAI-kompatible API
+- Python 3.11 oder neuer installieren, dann das Paket installieren: `pip install txtai`. Für Dokumentenextraktion (PDF, DOCX, HTML) bei RAG: `pip install "txtai[pipeline-data]"`.
+- Eine Liste von Dokumenten indizieren: `embeddings.index(["Correct", "Not what we hoped"])`. `index` baut den Index neu auf und ersetzt den bisherigen; zum Ergänzen oder Ändern dient `embeddings.upsert()`.
+- Für eine Web-API statt eines eingebetteten Skripts: eine minimale `app.yml` mit einem `embeddings.path`-Modell definieren, dann bereitstellen: `CONFIG=app.yml uvicorn "txtai.api:app"` und per `curl` über HTTP abfragen. Für den API-Server ist `pip install "txtai[api]"` nötig.
+- Den Index mit `txtai.Embeddings(content=True)` anlegen, damit die Pipeline die gespeicherten Texte lesen kann. Dann `txtai.RAG(embeddings, "model-name")` mit einem Prompt-`template` aus `{question}` und `{context}` erstellen und `rag("Ihre Frage")` aufrufen.
+- Der Index passt auf eine Maschine; wie viele Vektoren das sind, hängt von Dimension, Indexeinstellungen und verfügbarem RAM ab
+- Diese vier lösen überlappende, aber unterschiedliche Probleme: txtai und Chroma bringen beide einen Vektorspeicher mit, Qdrant ist ein dedizierter Datenbankdienst, und LlamaIndex ist ein Orchestrierungs-Framework mit einfachem Standardspeicher, das meist mit einem externen kombiniert wird.
+- Standardspeicher im RAM oder extern
+- Ein eingebetteter Index ist an den Prozess und die Maschine gebunden, die ihn geöffnet haben. Sollen viele Anwendungsinstanzen denselben wachsenden Index abfragen, braucht es ein geteiltes Setup: den txtai-API-Server oder Client-Server-Backends wie pgvector für Vektoren und `content: client` für Inh
+- Die Open-Source-Bibliothek verlangt keine Lizenzgebühr. NeuML bietet bezahlte Beratung rund um den txtai-Stack an und entwickelt laut eigener Dokumentation ein separates gehostetes Produkt namens txtai.cloud — das ist aber noch kein fertiges, bepreistes Produkt zur Bewertung.
+- Ja. txtai ist quelloffen unter der Apache-2.0-Lizenz, ohne Nutzungsgrenze oder Lizenzgebühr für die Bibliothek selbst. NeuML, das Unternehmen dahinter, verkauft bezahlte KI-Beratung und entwickelt separat ein gehostetes Produkt namens txtai.cloud, das noch nicht gestartet ist.
+- Nein. txtai führt den Vektorindex im eigenen Python-Prozess aus. Standardmäßig ist das ein Faiss-Index, den man in lokale Dateien speichert; `content=True` ergänzt einen SQLite-Speicher. Ein Serverprozess ist nur nötig, wenn man die txtai-API betreiben will.
+- Faiss ist der Standard. Weitere sind u. a. HNSW, Annoy, pgvector, sqlite-vec, Milvus Lite, GGML, NumPy, Torch, RaBitQ, turbovec und zvec, wählbar über `backend`. Einige benötigen das Extra `txtai[ann]`.
+- Beide lassen sich eingebettet betreiben. txtai bündelt zusätzlich RAG-Pipelines, Agenten und Multi-Modell-Workflows im selben Paket und kann über eine REST- oder MCP-API bereitgestellt werden.
+- Ja. Die `RAG`-Pipeline kombiniert einen `Embeddings`-Index mit einem lokalen oder API-basierten LLM, ruft relevante Passagen ab und generiert eine Antwort, optional mit Verweisen auf den Quelltext. Der Kontext kann auch aus Web- und SQL-Quellen kommen.
+- Ja. txtai-Agenten verbinden Embeddings, Pipelines und Workflows für mehrstufige Aufgaben. Sie laufen standardmäßig auf smolagents, optional mit Pydantic AI, und unterstützen `agents.md` und `skill.md`.
+- Nicht im eingebetteten Standardmodus, in dem der Index auf einer Maschine liegt. txtai hat eine API-Cluster-Komponente, die einen Index in Shards aufteilt, dafür müssen aber API-Server laufen. Für große gemeinsame Sammlungen ist eine dedizierte Vektordatenbank meist einfacher.
+- Für ein Python-Team, das ohnehin selbst hostet, kann es passen: Index und Dokumente liegen als lokale Dateien auf dem eigenen System, und Inhalte gehen nur dann an externe Anbieter, wenn eine externe API konfiguriert ist (Modelle werden beim ersten Start von Hugging Face geladen). Das kann die daten
+- Wie lädt man PDF- oder Office-Dateien in txtai und erhält Quellenangaben?
+- `pip install "txtai[pipeline-data]"` installieren, Dateien mit der `Textractor`-Pipeline auslesen und aufteilen und die Abschnitte mit `Embeddings(content=True)` indizieren. Das Embedding-Modell legt man über `path` selbst fest. Die `RAG`-Pipeline kann die Referenz der genutzten Passage zurückgeben.
+- Unterstützt txtai hybride Suche und SQL-Abfragen?
+- Ja. `Embeddings(hybrid=True)` kombiniert einen Stichwortindex (sparse) mit dem dichten Vektorindex. Mit `content=True` sind auch SQL-Abfragen möglich, etwa `select id, text, score from txtai where similar(\'query\')`, samt Filtern auf gespeicherte Felder.
+- Läuft txtai offline, ohne API eines Drittanbieters?
+- Ja, mit lokalen Modellen. Embedding- und LLM-Modelle werden beim ersten Gebrauch vom Hugging Face Hub geladen oder aus einem lokalen Ordner gelesen. Danach können Indizierung und Suche auf dem eigenen Rechner laufen; Text geht nur an externe Anbieter, wenn man ein API-Modell einstellt.
+- Eignet sich txtai für Tests und CI?
+- Ja. Im Test mit `Embeddings().index(data)` einen Index bauen und auf `save` verzichten, so muss kein Datenbankdienst starten. Modellversion festlegen und den Download im CI zwischenspeichern, damit Läufe wiederholbar bleiben.
+- Wie stellt man eine Anwendung mit txtai bereit?
+- Entweder als Teil der Python-App ausliefern oder als Dienst: Die REST-API läuft mit `uvicorn "txtai.api:app"`, ein MCP-Server steht zur Verfügung, und NeuML veröffentlicht Docker-Images für CPU und GPU. Die Dokumentation behandelt auch Container-Orchestrierung und Serverless.
+- [neuml/txtai auf GitHub](https://github.com/neuml/txtai) — Quell-Repository, README und Release-Historie, Apache 2.0.
+- [txtai-Dokumentation](https://neuml.github.io/txtai) — Konfigurationsreferenz für Embeddings, Pipelines, Workflows, Agenten und API-/MCP-Server.
+- [txtai-Beispiel-Notebooks](https://neuml.github.io/txtai/examples) — über 70 Notebooks zu Suche, RAG, Agenten und Workflows.
+- Non. txtai exécute son index vectoriel dans votre processus Python, comme SQLite s’intègre à une application. Par défaut, c’est un index Faiss tenu par votre programme et écrit sur disque avec `embeddings.save()`. Un stockage de contenu SQLite s’ajoute avec `content=True`.
+- Backend ANN par défaut : Faiss ; autres choix, dont HNSW, Annoy, pgvector et Milvus Lite
+- Stockage du contenu optionnel : `content=True` enregistre le texte dans SQLite par défaut
+- ${starsFor('fr')('txtai')} étoiles GitHub
+- Embarqué par défaut : index Faiss dans votre processus, stockage SQLite optionnel, enregistrés en fichiers locaux
+- Construit sur Hugging Face Transformers, Sentence Transformers et FastAPI ; nécessite Python 3.11+
+- Maintenu par NeuML (créateur David Mezzetti) ; une offre hébergée txtai.cloud est encore en construction
+- Agents : agents autonomes combinant embeddings, pipelines et workflows ; fondés sur smolagents par défaut, avec Pydantic AI en option
+- NeuML propose aussi des services de conseil en IA payants autour de txtai et développe un produit hébergé séparé, txtai.cloud, pas encore lancé. La bibliothèque open source elle-même ne comporte ni frais de licence ni plafond d\'usage. Version la plus récente : v9.15.0, publiée le 23 novembre 2026. 
+- **L’objet `Embeddings` de txtai tient l’index vectoriel directement dans votre processus Python et l’enregistre dans des fichiers locaux, au lieu de dialoguer avec un service de base de données séparé.** Par défaut, l’index utilise Faiss. Le stockage du contenu reste désactivé tant que vous n’avez p
+- **Qdrant, Weaviate et Milvus s\'exécutent normalement comme leur propre service — un conteneur ou un point de terminaison géré auquel l\'application se connecte via le réseau.** txtai s\'exécute au contraire dans le processus appelant, à l\'image de la différence entre SQLite et PostgreSQL : pas de 
+- Chroma propose aussi un mode embarqué. txtai est lui aussi embarqué par défaut, mais d’autres processus peuvent l’interroger via son API REST ou MCP, que vous exécutez alors comme un service.
+- RAG : le pipeline `RAG` associe un index `Embeddings` à un LLM, récupère les passages pertinents et génère une réponse ; il peut aussi renvoyer les références du texte source. Le contexte peut provenir du web et de SQL
+- Agents : ils relient embeddings, pipelines, workflows et autres agents pour des tâches en plusieurs étapes ; smolagents par défaut (Pydantic AI en option), prise en charge de `agents.md` et `skill.md`. Installation : `pip install "txtai[agent]"`
+- Via LiteLLM (`ollama/model`) ou son API compatible OpenAI
+- Via son API compatible OpenAI
+- Installer Python 3.11 ou une version ultérieure, puis le paquet : `pip install txtai`. Utiliser `pip install "txtai[pipeline-data]"` si l\'extraction de documents (PDF, DOCX, HTML) est aussi nécessaire pour le RAG.
+- Indexer une liste de documents : `embeddings.index(["Correct", "Not what we hoped"])`. `index` construit un nouvel index et remplace le précédent ; utilisez `embeddings.upsert()` pour ajouter ou modifier des entrées.
+- Pour une API web plutôt qu\'un script embarqué : définir un `app.yml` minimal avec un modèle `embeddings.path`, puis le servir : `CONFIG=app.yml uvicorn "txtai.api:app"` et l\'interroger en HTTP avec `curl`. Le serveur d’API nécessite `pip install "txtai[api]"`.
+- Créez l’index avec `txtai.Embeddings(content=True)` pour que le pipeline puisse lire le texte stocké, puis passez-le à `txtai.RAG(embeddings, "model-name")` avec un `template` contenant `{question}` et `{context}`, et appelez `rag("votre question")`.
+- Votre index tient sur une seule machine ; le nombre de vecteurs dépend de la dimension, des réglages d’index et de la RAM disponible
+- Ces quatre outils résolvent des problèmes proches mais distincts : txtai et Chroma embarquent un magasin vectoriel, Qdrant est un service de base de données dédié, et LlamaIndex est un framework d’orchestration doté d’un magasin simple par défaut, généralement associé à un magasin externe.
+- Magasin en mémoire par défaut ou externe
+- Un index embarqué est lié au processus et à la machine qui l’ont ouvert. Si plusieurs instances doivent interroger un même index en croissance, il faut un dispositif partagé : le serveur d’API txtai, ou des backends client/serveur comme pgvector pour les vecteurs et `content: client` pour le contenu
+- La bibliothèque open source ne comporte aucun frais de licence. NeuML propose du conseil payant autour du stack txtai et développe, selon sa propre documentation, un produit hébergé séparé appelé txtai.cloud — mais cette offre n’est pas encore un produit livré et tarifé à évaluer.
+- Oui. txtai est open source sous licence Apache 2.0, sans plafond d\'usage ni frais de licence pour la bibliothèque elle-même. NeuML, l\'entreprise qui la maintient, vend du conseil en IA payant et développe séparément un produit hébergé appelé txtai.cloud, pas encore lancé.
+- Non. txtai exécute son index vectoriel dans votre processus Python. Par défaut, c’est un index Faiss que vous enregistrez dans des fichiers locaux ; `content=True` ajoute un stockage SQLite. Aucun serveur n’est à déployer, sauf si vous choisissez d’exécuter l’API txtai.
+- Faiss est le backend par défaut. Il y a aussi HNSW, Annoy, pgvector, sqlite-vec, Milvus Lite, GGML, NumPy, Torch, RaBitQ, turbovec et zvec, au choix via `backend`. Plusieurs demandent l’extra `txtai[ann]`.
+- Les deux peuvent fonctionner en mode embarqué. txtai réunit en plus des pipelines RAG, des agents et des workflows multi-modèles, et peut être servi via une API REST ou MCP.
+- Oui. Le pipeline `RAG` combine un index `Embeddings` avec un LLM local ou par API, récupère les passages pertinents et génère une réponse, avec en option les références du texte source. Le contexte peut aussi venir du web ou de SQL.
+- Oui. Les agents txtai relient embeddings, pipelines et workflows pour des tâches en plusieurs étapes. Ils reposent sur smolagents par défaut, avec Pydantic AI en option, et prennent en charge `agents.md` et `skill.md`.
+- Pas en mode embarqué par défaut, où l’index réside sur une seule machine. txtai dispose d’un composant de cluster d’API qui répartit un index en shards, mais il faut alors exécuter des serveurs d’API. Pour de grandes collections partagées, une base vectorielle dédiée est souvent plus simple.
+- Comment charger des fichiers PDF ou Office dans txtai avec des citations ?
+- Installez `pip install "txtai[pipeline-data]"`, extrayez et découpez les fichiers avec le pipeline `Textractor`, puis indexez les extraits avec `Embeddings(content=True)`. Vous choisissez votre modèle d’embedding avec `path`. Le pipeline `RAG` peut renvoyer la référence du passage utilisé.
+- txtai, base de données vectorielle en Python : recherche hybride et SQL ?
+- Oui. `Embeddings(hybrid=True)` combine un index par mots-clés (sparse) et l’index vectoriel dense. Avec `content=True`, vous pouvez interroger en SQL, par exemple `select id, text, score from txtai where similar(\'query\')`, et filtrer les champs stockés.
+- txtai fonctionne-t-il hors ligne, sans API tierce ?
+- Oui, avec des modèles locaux. Les modèles d’embedding et les LLM sont téléchargés depuis le Hugging Face Hub à la première utilisation, ou chargés depuis un dossier local. Ensuite, indexation et recherche peuvent tourner sur votre machine ; le texte ne part chez un fournisseur externe que si vous co
+- Peut-on utiliser txtai pour les tests et la CI ?
+- Oui. Construisez l’index dans le test avec `Embeddings().index(data)` sans appeler `save` : aucun service de base de données à démarrer. Figez le modèle et mettez son téléchargement en cache dans la CI pour des exécutions reproductibles.
+- Comment déployer une application basée sur txtai ?
+- Livrez-le avec votre application Python, ou exposez-le : l’API REST se lance avec `uvicorn "txtai.api:app"`, un serveur MCP est disponible et NeuML publie des images Docker CPU et GPU. La documentation couvre aussi l’orchestration de conteneurs et le serverless.
+- [neuml/txtai sur GitHub](https://github.com/neuml/txtai) — dépôt source, README et historique des versions, Apache 2.0.
+- [Documentation txtai](https://neuml.github.io/txtai) — référence de configuration des embeddings, pipelines, workflows, agents et serveur API/MCP.
+- [Notebooks d’exemples txtai](https://neuml.github.io/txtai/examples) — plus de 70 notebooks : recherche, RAG, agents et workflows.
+- No. txtai ejecuta su índice vectorial dentro de tu proceso de Python, igual que SQLite se integra en una aplicación. Por defecto es un índice Faiss que mantiene tu programa y que `embeddings.save()` escribe en disco. Con `content=True` se añade un almacén de contenido SQLite.
+- Backend ANN por defecto: Faiss; otras opciones son HNSW, Annoy, pgvector y Milvus Lite
+- Almacenar contenido es opcional: `content=True` guarda el texto en SQLite por defecto
+- ${starsFor('es')('txtai')} estrellas en GitHub
+- Embebido por defecto: índice Faiss en tu proceso y SQLite opcional para el contenido, guardados como archivos locales
+- Construida sobre Hugging Face Transformers, Sentence Transformers y FastAPI; requiere Python 3.11+
+- Mantenido por NeuML (creador David Mezzetti); la oferta alojada txtai.cloud todavía está en construcción
+- Agentes: agentes autónomos que combinan embeddings, pipelines y workflows; usan smolagents por defecto, con Pydantic AI como opción
+- NeuML también ofrece servicios de consultoría de IA de pago en torno a la pila txtai y está desarrollando un producto alojado independiente, txtai.cloud, que todavía no se ha lanzado. La biblioteca de código abierto en sí no tiene costo de licencia ni límite de uso. Versión más reciente: v9.15.0, pu
+- **El objeto `Embeddings` de txtai mantiene el índice vectorial dentro de tu proceso de Python y lo guarda en archivos locales, sin hablar con un servicio de base de datos aparte.** Por defecto el índice usa Faiss. El almacenamiento de contenido está desactivado hasta que defines `content=True`, que 
+- **Qdrant, Weaviate y Milvus normalmente corren como servicio propio — un contenedor o un endpoint gestionado al que la aplicación se conecta por red.** txtai, en cambio, corre dentro del proceso que lo llama, de forma similar a como SQLite se diferencia de PostgreSQL: sin cadena de conexión, sin un 
+- Chroma también tiene modo embebido. txtai es embebido por defecto, pero otros procesos pueden acceder a él mediante su API REST o MCP, que entonces ejecutas como servicio.
+- RAG: el pipeline `RAG` une un índice `Embeddings` con un LLM, recupera los pasajes relevantes y genera una respuesta; también puede devolver referencias al texto fuente. El contexto puede venir además de la web o de SQL
+- Agentes: conectan embeddings, pipelines, workflows y otros agentes para tareas de varios pasos; usan smolagents por defecto (Pydantic AI opcional) y admiten `agents.md` y `skill.md`. Instalación: `pip install "txtai[agent]"`
+- Vía LiteLLM (`ollama/model`) o su API compatible con OpenAI
+- Vía su API compatible con OpenAI
+- Instalar Python 3.11 o posterior y luego el paquete: `pip install txtai`. Usar `pip install "txtai[pipeline-data]"` si también se necesita extracción de documentos (PDF, DOCX, HTML) para RAG.
+- Indexa una lista de documentos: `embeddings.index(["Correct", "Not what we hoped"])`. `index` crea un índice nuevo y reemplaza el anterior; usa `embeddings.upsert()` para añadir o actualizar entradas.
+- Para una API web en lugar de un script embebido: definir un `app.yml` mínimo con un modelo `embeddings.path`, y servirlo: `CONFIG=app.yml uvicorn "txtai.api:app"` y consultarlo por HTTP con `curl`. El servidor de API necesita `pip install "txtai[api]"`.
+- Crea el índice con `txtai.Embeddings(content=True)` para que el pipeline pueda leer el texto guardado, pásalo a `txtai.RAG(embeddings, "model-name")` con un `template` que incluya `{question}` y `{context}`, y llama a `rag("tu pregunta")`.
+- Tu índice cabe en una sola máquina; cuántos vectores son depende de la dimensión, la configuración del índice y la RAM disponible
+- Estas cuatro herramientas resuelven problemas parecidos pero distintos: txtai y Chroma traen un almacén vectorial, Qdrant es un servicio de base de datos dedicado y LlamaIndex es un framework de orquestación con un almacén sencillo por defecto que suele combinarse con uno externo.
+- Almacén en memoria por defecto o externo
+- Un índice embebido está ligado al proceso y a la máquina que lo abrieron. Si muchas instancias deben consultar un mismo índice que crece, necesitas un montaje compartido: el servidor de API de txtai, o backends cliente/servidor como pgvector para vectores y `content: client` para el contenido. La ot
+- La biblioteca de código abierto no tiene coste de licencia. NeuML ofrece consultoría de pago en torno a la pila txtai y, según su propia documentación, está desarrollando un producto alojado independiente llamado txtai.cloud — pero esa oferta todavía no es un producto entregado y con precio listo pa
+- Sí. txtai es de código abierto bajo la licencia Apache 2.0, sin límite de uso ni coste de licencia para la biblioteca en sí. NeuML, la empresa que la mantiene, vende consultoría de IA de pago y desarrolla por separado un producto alojado llamado txtai.cloud, que todavía no se ha lanzado.
+- No. txtai ejecuta su índice vectorial dentro de tu proceso de Python. Por defecto es un índice Faiss que guardas en archivos locales; `content=True` añade un almacén SQLite. No hay servidor que desplegar salvo que decidas ejecutar la API de txtai.
+- Faiss es el predeterminado. También hay HNSW, Annoy, pgvector, sqlite-vec, Milvus Lite, GGML, NumPy, Torch, RaBitQ, turbovec y zvec, que se eligen con `backend`. Varios requieren el extra `txtai[ann]`.
+- Ambos pueden funcionar en modo embebido. Además, txtai incluye pipelines de RAG, agentes y workflows multimodelo en el mismo paquete, y puede servirse mediante una API REST o MCP.
+- Sí. El pipeline `RAG` combina un índice `Embeddings` con un LLM local o por API, recupera los pasajes relevantes y genera una respuesta, opcionalmente con referencias al texto fuente. El contexto también puede venir de la web o de SQL.
+- Sí. Los agentes de txtai conectan embeddings, pipelines y workflows para tareas de varios pasos. Usan smolagents por defecto, con Pydantic AI como opción, y admiten `agents.md` y `skill.md`.
+- No en el modo embebido por defecto, donde el índice vive en una sola máquina. txtai tiene un componente de clúster de API que divide un índice en shards, pero implica ejecutar servidores de API. Para grandes colecciones compartidas suele ser más sencilla una base vectorial dedicada.
+- ¿Cómo cargo archivos PDF u Office en txtai y obtengo citas?
+- Instala `pip install "txtai[pipeline-data]"`, extrae y divide los archivos con el pipeline `Textractor` e indexa los fragmentos con `Embeddings(content=True)`. Tú eliges el modelo de embeddings con `path`. El pipeline `RAG` puede devolver la referencia del pasaje utilizado.
+- ¿txtai admite búsqueda híbrida y consultas SQL?
+- Sí. `Embeddings(hybrid=True)` combina un índice por palabras clave (sparse) con el índice vectorial denso. Con `content=True` también puedes consultar con SQL, por ejemplo `select id, text, score from txtai where similar(\'query\')`, y filtrar campos guardados.
+- ¿Funciona txtai sin conexión, sin API de terceros?
+- Sí, con modelos locales. Los modelos de embeddings y LLM se descargan del Hugging Face Hub en el primer uso o se cargan desde una carpeta local. Después, la indexación y la búsqueda pueden ejecutarse en tu equipo; el texto solo sale a un proveedor externo si configuras un modelo por API.
+- ¿Se puede usar txtai en pruebas y CI?
+- Sí. Construye el índice dentro de la prueba con `Embeddings().index(data)` y no llames a `save`: no hay servicio de base de datos que arrancar. Fija el modelo y guarda su descarga en caché en CI para que las ejecuciones sean reproducibles.
+- ¿Cómo se despliega una aplicación hecha con txtai?
+- Distribúyelo dentro de tu aplicación Python o sírvelo: la API REST se ejecuta con `uvicorn "txtai.api:app"`, hay un servidor MCP y NeuML publica imágenes Docker para CPU y GPU. La documentación cubre también orquestación de contenedores y entornos serverless.
+- [neuml/txtai en GitHub](https://github.com/neuml/txtai) — repositorio, README e historial de versiones, Apache 2.0.
+- [Documentación de txtai](https://neuml.github.io/txtai) — referencia de configuración de embeddings, pipelines, workflows, agentes y servidor API/MCP.
+- [Notebooks de ejemplo de txtai](https://neuml.github.io/txtai/examples) — más de 70 notebooks sobre búsqueda, RAG, agentes y workflows.
+- Não. O txtai executa o índice vetorial dentro do seu processo Python, assim como o SQLite é embutido em um aplicativo. Por padrão é um índice Faiss mantido pelo seu programa e gravado em disco com `embeddings.save()`. Um armazenamento de conteúdo em SQLite é adicionado com `content=True`.
+- Backend ANN padrão: Faiss; outras opções incluem HNSW, Annoy, pgvector e Milvus Lite
+- Armazenar conteúdo é opcional: `content=True` grava o texto em SQLite por padrão
+- ${starsFor('pt')('txtai')} estrelas no GitHub
+- Embutido por padrão: índice Faiss no seu processo e SQLite opcional para o conteúdo, salvos como arquivos locais
+- Construído sobre Hugging Face Transformers, Sentence Transformers e FastAPI; requer Python 3.11+
+- Mantido pela NeuML (criador David Mezzetti); a oferta hospedada txtai.cloud ainda está em construção
+- Agentes: agentes autônomos que combinam embeddings, pipelines e workflows; usam smolagents por padrão, com Pydantic AI como opção
+- A NeuML também oferece serviços de consultoria de IA pagos em torno da stack txtai e está desenvolvendo um produto hospedado separado, o txtai.cloud, ainda não lançado. A biblioteca de código aberto em si não tem custo de licença nem limite de uso. Versão mais recente: v9.15.0, publicada em 23 de no
+- **O objeto `Embeddings` do txtai mantém o índice vetorial dentro do seu processo Python e o salva em arquivos locais, sem conversar com um serviço de banco de dados separado.** Por padrão o índice usa Faiss. O armazenamento de conteúdo fica desligado até você definir `content=True`, que adiciona um 
+- **Qdrant, Weaviate e Milvus normalmente rodam como serviço próprio — um contêiner ou endpoint gerenciado ao qual sua aplicação se conecta pela rede.** O txtai, em vez disso, roda dentro do processo que o chama, de forma parecida com a diferença entre SQLite e PostgreSQL: sem string de conexão, sem p
+- O Chroma também tem modo embutido. O txtai é embutido por padrão, mas outros processos podem acessá-lo pela API REST ou MCP, que você então executa como serviço.
+- RAG: o pipeline `RAG` une um índice `Embeddings` a um LLM, recupera os trechos relevantes e gera uma resposta; também pode devolver referências ao texto de origem. O contexto pode vir ainda da web ou de SQL
+- Agentes: conectam embeddings, pipelines, workflows e outros agentes em tarefas de várias etapas; usam smolagents por padrão (Pydantic AI opcional) e aceitam `agents.md` e `skill.md`. Instalação: `pip install "txtai[agent]"`
+- Via LiteLLM (`ollama/model`) ou sua API compatível com OpenAI
+- Via sua API compatível com OpenAI
+- Instalar Python 3.11 ou posterior, depois o pacote: `pip install txtai`. Use `pip install "txtai[pipeline-data]"` se também precisar de extração de documentos (PDF, DOCX, HTML) para RAG.
+- Indexe uma lista de documentos: `embeddings.index(["Correct", "Not what we hoped"])`. `index` cria um índice novo e substitui o anterior; use `embeddings.upsert()` para adicionar ou atualizar entradas.
+- Para uma API web em vez de um script embutido: definir um `app.yml` mínimo com um modelo `embeddings.path`, depois servir: `CONFIG=app.yml uvicorn "txtai.api:app"` e consultar via HTTP com `curl`. O servidor de API exige `pip install "txtai[api]"`.
+- Crie o índice com `txtai.Embeddings(content=True)` para o pipeline ler o texto armazenado, passe-o para `txtai.RAG(embeddings, "model-name")` com um `template` que contenha `{question}` e `{context}`, e chame `rag("sua pergunta")`.
+- Seu índice cabe em uma única máquina; quantos vetores são depende da dimensão, das configurações do índice e da RAM disponível
+- Essas quatro ferramentas resolvem problemas parecidos, mas diferentes: txtai e Chroma trazem um armazenamento vetorial, o Qdrant é um serviço de banco de dados dedicado e o LlamaIndex é um framework de orquestração com um armazenamento simples por padrão, geralmente combinado com um externo.
+- Armazenamento em memória ou externo
+- Um índice embutido fica preso ao processo e à máquina que o abriram. Se muitas instâncias precisam consultar o mesmo índice em crescimento, é preciso um arranjo compartilhado: o servidor de API do txtai, ou backends cliente/servidor como pgvector para vetores e `content: client` para conteúdo. A out
+- A biblioteca de código aberto não tem custo de licença. A NeuML oferece consultoria paga em torno da stack txtai e, segundo sua própria documentação, está desenvolvendo um produto hospedado separado chamado txtai.cloud — mas essa oferta ainda não é um produto entregue e precificado para avaliar.
+- Sim. O txtai é de código aberto sob a licença Apache 2.0, sem limite de uso nem custo de licença para a biblioteca em si. A NeuML, empresa que o mantém, vende consultoria de IA paga e desenvolve separadamente um produto hospedado chamado txtai.cloud, ainda não lançado.
+- Não. O txtai executa o índice vetorial dentro do seu processo Python. Por padrão é um índice Faiss que você salva em arquivos locais; `content=True` adiciona um armazenamento SQLite. Não há servidor para implantar, a menos que você decida rodar a API do txtai.
+- O Faiss é o padrão. Há também HNSW, Annoy, pgvector, sqlite-vec, Milvus Lite, GGML, NumPy, Torch, RaBitQ, turbovec e zvec, escolhidos em `backend`. Vários exigem o extra `txtai[ann]`.
+- Os dois podem rodar em modo embutido. O txtai também reúne pipelines de RAG, agentes e workflows com vários modelos no mesmo pacote e pode ser servido por uma API REST ou MCP.
+- Sim. O pipeline `RAG` combina um índice `Embeddings` com um LLM local ou via API, recupera os trechos relevantes e gera uma resposta, com referências opcionais ao texto de origem. O contexto também pode vir da web ou de SQL.
+- Sim. Os agentes do txtai conectam embeddings, pipelines e workflows em tarefas de várias etapas. Usam smolagents por padrão, com Pydantic AI como opção, e aceitam `agents.md` e `skill.md`.
+- Não no modo embutido padrão, em que o índice fica em uma única máquina. O txtai tem um componente de cluster de API que divide o índice em shards, mas isso exige rodar servidores de API. Para grandes coleções compartilhadas, um banco vetorial dedicado costuma ser mais simples.
+- Como carregar arquivos PDF ou Office no txtai e obter citações?
+- Instale `pip install "txtai[pipeline-data]"`, extraia e divida os arquivos com o pipeline `Textractor` e indexe os trechos com `Embeddings(content=True)`. Você escolhe o modelo de embeddings com `path`. O pipeline `RAG` pode devolver a referência do trecho usado.
+- O txtai oferece busca híbrida e consultas SQL?
+- Sim. `Embeddings(hybrid=True)` combina um índice por palavras-chave (sparse) com o índice vetorial denso. Com `content=True` também é possível consultar com SQL, por exemplo `select id, text, score from txtai where similar(\'query\')`, e filtrar campos armazenados.
+- O txtai funciona offline, sem API de terceiros?
+- Sim, com modelos locais. Os modelos de embeddings e LLM são baixados do Hugging Face Hub no primeiro uso ou carregados de uma pasta local. Depois, indexação e busca podem rodar na sua máquina; o texto só vai a um provedor externo se você configurar um modelo via API.
+- Dá para usar o txtai em testes e CI?
+- Sim. Crie o índice dentro do teste com `Embeddings().index(data)` sem chamar `save`, sem precisar subir um serviço de banco de dados. Fixe o modelo e guarde o download em cache no CI para manter as execuções reproduzíveis.
+- Como implantar um aplicativo feito com txtai?
+- Entregue-o junto com seu app Python ou sirva-o: a API REST roda com `uvicorn "txtai.api:app"`, há um servidor MCP e a NeuML publica imagens Docker para CPU e GPU. A documentação também cobre orquestração de contêineres e serverless.
+- [neuml/txtai no GitHub](https://github.com/neuml/txtai) — repositório, README e histórico de versões, Apache 2.0.
+- [Documentação do txtai](https://neuml.github.io/txtai) — referência de configuração de embeddings, pipelines, workflows, agentes e servidor API/MCP.
+- [Notebooks de exemplo do txtai](https://neuml.github.io/txtai/examples) — mais de 70 notebooks sobre busca, RAG, agentes e workflows.
+- いいえ。SQLiteがアプリに組み込まれるのと同じように、txtaiはベクトルインデックスをPythonプロセス内で動かします。既定ではプログラムが保持するFaissインデックスで、`embeddings.save()`でディスクに書き出します。`content=True`を指定するとSQLiteのコンテンツ保存が加わります。
+- 既定のANNバックエンドはFaiss。HNSW、Annoy、pgvector、Milvus Liteなども選択可能
+- コンテンツ保存は任意で、`content=True`で本文をSQLiteに保存(既定)
+- GitHubスター${starsFor('ja')('txtai')}
+- 既定で組み込み型:プロセス内のFaissインデックスと任意のSQLiteコンテンツ保存をローカルファイルに保存
+- Hugging Face Transformers、Sentence Transformers、FastAPIを基盤に構築。Python 3.11以上が必要
+- NeuML(創業者David Mezzetti)が保守。ホスト型サービスtxtai.cloudは構築中です
+- エージェント:埋め込み・パイプライン・ワークフローを組み合わせる自律エージェント。既定はsmolagentsで、Pydantic AIも選択可能
+- NeuMLはtxtaiスタックを軸にした有料AIコンサルティングも提供しており、まだ提供開始前のホスト型製品txtai.cloudも別途開発している。オープンソースライブラリ自体にライセンス料や利用上限はない。最新版はv9.15.0(2026年11月23日公開)、リポジトリの最終更新は2026年12月12日です。
+- **txtaiの`Embeddings`オブジェクトは、ベクトルインデックスをPythonプロセス内に保持してローカルファイルに保存し、別のデータベースサービスとは通信しません。** 既定のインデックスはFaissです。コンテンツ保存は`content=True`を指定するまで無効で、指定するとローカルのSQLiteが加わります。PostgreSQLのようなクライアント・サーバー型ではなく、SQLiteと同じ組み込み方式です。
+- **Qdrant、Weaviate、Milvusは通常、独自のサービス — コンテナやマネージドエンドポイント — として動き、アプリケーションはネットワーク経由で接続する。** txtaiは代わりに呼び出し元のプロセス内で動作する。SQLiteとPostgreSQLの違いに近く、接続文字列も不要、生かし続ける別プロセスも不要、コードとインデックス間のネットワークホップも発生しない。
+- Chromaにも組み込みモードがあります。txtaiも既定は組み込み型ですが、REST APIやMCP APIをサービスとして動かせば、他のプロセスから利用できます。
+- RAG:`RAG`パイプラインは`Embeddings`インデックスとLLMを組み合わせ、関連箇所を取得して回答を生成します。出典テキストへの参照を返すこともできます。WebやSQLもコンテキストの取得元になります
+- エージェント:埋め込み・パイプライン・ワークフロー・他のエージェントをつなぎ、多段階のタスクを進めます。既定はsmolagents(Pydantic AIは任意)で、`agents.md`と`skill.md`に対応。`pip install "txtai[agent]"`で導入します
+- LiteLLM(`ollama/model`)またはOpenAI互換API経由
+- Python 3.11以上をインストールし、パッケージをインストールする:`pip install txtai`。RAG用に文書抽出(PDF、DOCX、HTML)も必要なら`pip install "txtai[pipeline-data]"`を使う。
+- 文書のリストをインデックス化します:`embeddings.index(["Correct", "Not what we hoped"])`。`index`は新しいインデックスを作り、以前のものを置き換えます。追加や更新には`embeddings.upsert()`を使います。
+- 組み込みスクリプトではなくWeb APIとして使う場合:`embeddings.path`モデルを指定した最小限の`app.yml`を定義し、`CONFIG=app.yml uvicorn "txtai.api:app"`で提供、`curl`でHTTP経由に問い合わせる。 APIサーバーには`pip install "txtai[api]"`が必要です。
+- 保存した本文をパイプラインが読めるように`txtai.Embeddings(content=True)`でインデックスを作り、`{question}`と`{context}`を含む`template`を指定した`txtai.RAG(embeddings, "model-name")`に渡して、`rag("質問")`を呼び出します。
+- インデックスが1台のマシンに収まる場合(収まるベクトル数は次元数・インデックス設定・RAM容量によります)
+- この4つは重なりつつも異なる課題を解決します。txtaiとChromaはベクトルストアを内蔵し、Qdrantは専用のデータベースサービス、LlamaIndexは簡易な既定ストアを持つオーケストレーションフレームワークで、通常は外部ストアと組み合わせます。
+- 組み込みインデックスは、開いたプロセスとマシンに縛られます。多数のインスタンスが増え続ける1つのインデックスを参照するなら、共有構成が必要です。txtaiのAPIサーバーを動かすか、ベクトルにpgvector、コンテンツに`content: client`といったクライアント・サーバー型を使います。専用のベクトルデータベースも選択肢です。
+- オープンソースライブラリ自体にライセンス費用はない。NeuMLはtxtaiスタックを軸にした有料コンサルティングを提供し、公式ドキュメントによればtxtai.cloudという別のホスト型製品も開発中だが、まだ開発中であり、評価対象となる価格の付いた完成製品ではない。
+- はい。txtaiはApache 2.0ライセンスのオープンソースで、ライブラリ自体に利用上限やライセンス費用はありません。保守元のNeuMLは有料AIコンサルティングを提供しており、まだ提供開始前のホスト型製品txtai.cloudも別途開発しています。
+- いいえ。txtaiはベクトルインデックスをPythonプロセス内で動かします。既定はFaissインデックスをローカルファイルに保存する形で、`content=True`でSQLiteの保存が加わります。txtai APIを動かす場合を除き、サーバーを立てる必要はありません。
+- 既定はFaissです。ほかにHNSW、Annoy、pgvector、sqlite-vec、Milvus Lite、GGML、NumPy、Torch、RaBitQ、turbovec、zvecがあり、`backend`で指定します。一部は`txtai[ann]`が必要です。
+- どちらも組み込みで動かせます。txtaiはさらにRAGパイプライン、エージェント、マルチモデルのワークフローを同じパッケージに含み、REST APIやMCPで公開もできます。
+- はい。`RAG`パイプラインは`Embeddings`インデックスとローカルまたはAPIのLLMを組み合わせ、関連箇所を取得して回答を生成し、必要なら出典テキストへの参照も返します。WebやSQLもコンテキストにできます。
+- はい。txtaiのエージェントは埋め込み・パイプライン・ワークフローをつなぎ、多段階のタスクを進めます。既定はsmolagentsでPydantic AIも選べ、`agents.md`と`skill.md`に対応します。
+- 既定の組み込みモードではインデックスは1台のマシンにあるため扱えません。インデックスをシャードに分割するAPIクラスター機能はありますが、APIサーバーの運用が必要です。大規模な共有コレクションには専用のベクトルデータベースの方が通常は簡単です。
+- PDFやOfficeファイルをtxtaiに取り込み、出典を得るには?
+- `pip install "txtai[pipeline-data]"`を導入し、`Textractor`パイプラインでファイルを抽出・分割して、`Embeddings(content=True)`でインデックス化します。埋め込みモデルは`path`で自分で選べます。`RAG`パイプラインは利用した箇所の参照を返せます。
+- txtaiはハイブリッド検索やSQLクエリに対応していますか?
+- はい。`Embeddings(hybrid=True)`はキーワード(sparse)インデックスと密ベクトルインデックスを併用します。`content=True`なら`select id, text, score from txtai where similar(\'query\')`のようなSQL検索や、保存した項目での絞り込みもできます。
+- txtaiは第三者のAPIなしでオフラインで使えますか?
+- はい、ローカルモデルを使う場合です。埋め込みモデルとLLMは初回にHugging Face Hubから取得するか、ローカルフォルダから読み込みます。その後はインデックス作成と検索を自分のマシンで実行でき、APIモデルを設定しない限り本文は外部事業者に送られません。
+- はい。テスト内で`Embeddings().index(data)`によりインデックスを作り、`save`を呼ばなければ、起動すべきデータベースサービスはありません。モデルを固定し、ダウンロードをCIでキャッシュすると再現性が保てます。
+- Pythonアプリに同梱するか、サービスとして公開します。REST APIは`uvicorn "txtai.api:app"`で起動でき、MCPサーバーもあり、NeuMLはCPU版とGPU版のDockerイメージを公開しています。公式ドキュメントはコンテナオーケストレーションやサーバーレスも扱っています。
+- [GitHubのneuml/txtai](https://github.com/neuml/txtai) — ソースリポジトリ、README、リリース履歴(Apache 2.0)。
+- [txtai公式ドキュメント](https://neuml.github.io/txtai) — 埋め込み、パイプライン、ワークフロー、エージェント、API/MCPサーバーの設定リファレンス。
+- [txtaiのサンプルノートブック](https://neuml.github.io/txtai/examples) — 検索、RAG、エージェント、ワークフローの70以上のノートブック。
+- 不需要。txtai把向量索引运行在你的Python进程内,就像SQLite嵌入在应用中一样。默认是由程序持有的Faiss索引,用`embeddings.save()`写入磁盘。设置`content=True`后会增加SQLite内容存储。
+- 默认ANN后端为Faiss;另有HNSW、Annoy、pgvector、Milvus Lite等可选
+- 内容存储需手动开启:`content=True`默认将文本存入SQLite
+- GitHub星标${starsFor('zh')('txtai')}
+- 默认嵌入式:进程内的Faiss向量索引,可选SQLite内容存储,保存为本地文件
+- 基于Hugging Face Transformers、Sentence Transformers和FastAPI构建;需要Python 3.11及以上版本
+- 由NeuML(创始人David Mezzetti)维护;托管服务txtai.cloud仍在建设中
+- 智能体:组合嵌入、流水线和工作流的自主智能体;默认基于smolagents,可选Pydantic AI后端
+- NeuML还围绕txtai技术栈提供付费AI咨询服务,并正在开发一个独立的托管产品txtai.cloud(尚未正式推出)。开源库本身没有许可费用,也没有使用上限。最新版本为v9.15.0(2026年11月23日发布),仓库最近一次更新为2026年12月12日。
+- **txtai的`Embeddings`对象把向量索引直接放在你的Python进程中,并保存为本地文件,无需连接独立的数据库服务。** 索引默认使用Faiss。内容存储默认关闭,设置`content=True`后才会增加本地SQLite数据库。这与SQLite的嵌入式模式相同,不同于PostgreSQL这类客户端/服务器数据库。
+- **Qdrant、Weaviate和Milvus通常作为独立服务运行——一个容器或托管端点,应用程序通过网络与之连接。** txtai则在调用进程内部运行,类似SQLite与PostgreSQL的区别:无需连接字符串,无需维护单独存活的进程,代码与索引之间也没有网络跳转。
+- Chroma同样支持嵌入模式。txtai默认也是嵌入式的,但其他进程可以通过它的REST或MCP API访问,此时需要把API作为服务运行。
+- RAG:`RAG`流水线将`Embeddings`索引与LLM组合,检索相关段落并生成回答;也可返回原文引用。上下文还可以来自网页和SQL
+- 智能体:连接嵌入、流水线、工作流和其他智能体来完成多步任务;默认使用smolagents(可选Pydantic AI),支持`agents.md`和`skill.md`。安装:`pip install "txtai[agent]"`
+- 经LiteLLM(`ollama/model`)或OpenAI兼容API
+- 安装Python 3.11或更高版本,然后安装包:`pip install txtai`。如果RAG还需要文档提取(PDF、DOCX、HTML),使用`pip install "txtai[pipeline-data]"`。
+- 为文档列表建立索引:`embeddings.index(["Correct", "Not what we hoped"])`。`index`会新建索引并替换旧索引;追加或更新请使用`embeddings.upsert()`。
+- 若需要Web API而非嵌入式脚本:定义一个最简的`app.yml`,指定`embeddings.path`模型,然后运行`CONFIG=app.yml uvicorn "txtai.api:app"`提供服务,再用`curl`通过HTTP查询。 API服务需要先执行`pip install "txtai[api]"`。
+- 用`txtai.Embeddings(content=True)`建立索引,使流水线能读取存储的文本,然后传给带有`{question}`和`{context}`的`template`的`txtai.RAG(embeddings, "model-name")`,再调用`rag("你的问题")`。
+- 你的索引能放在一台机器上;能容纳多少向量取决于维度、索引设置和可用内存
+- 这四款解决的问题有重叠但不同:txtai和Chroma自带向量存储,Qdrant是专用数据库服务,LlamaIndex是带简单默认存储的编排框架,通常搭配外部存储使用。
+- 嵌入式索引绑定在打开它的进程和机器上。如果许多应用实例要查询同一个不断增长的索引,就需要共享方案:运行txtai API服务,或使用客户端/服务器后端,例如向量用pgvector、内容用`content: client`。另一种选择是专用向量数据库服务。
+- 这个开源库本身没有许可费用。NeuML围绕txtai技术栈提供付费咨询,并且根据其官方文档,正在开发一个名为txtai.cloud的独立托管产品——但该产品仍在开发中,还不是一个可供评估的、已定价发布的成品。
+- 是的。txtai以Apache 2.0许可证开源,库本身没有使用上限或许可费用。维护方NeuML出售付费AI咨询服务,并另行开发了一个名为txtai.cloud的托管产品(尚未正式推出)。
+- 不需要。txtai在你的Python进程内运行向量索引。默认是保存到本地文件的Faiss索引,`content=True`会增加SQLite存储。除非你选择运行txtai API,否则无需部署服务器。
+- 默认是Faiss。另有HNSW、Annoy、pgvector、sqlite-vec、Milvus Lite、GGML、NumPy、Torch、RaBitQ、turbovec和zvec,通过`backend`设置。部分需要安装`txtai[ann]`。
+- 两者都可以嵌入式运行。txtai还在同一个包中提供RAG流水线、智能体和多模型工作流,并可通过REST或MCP API对外提供服务。
+- 支持。`RAG`流水线将`Embeddings`索引与本地或API型LLM结合,检索相关段落并生成回答,可选返回原文引用。上下文也可以来自网页和SQL。
+- 支持。txtai智能体连接嵌入、流水线和工作流,完成多步任务。默认基于smolagents,可选Pydantic AI,并支持`agents.md`和`skill.md`。
+- 默认嵌入模式下不行,因为索引位于单台机器上。txtai有可将索引分片的API集群组件,但需要运行API服务器。对于大型共享数据集,专用向量数据库通常更简单。
+- 如何把PDF或Office文件导入txtai并获得引用?
+- 安装`pip install "txtai[pipeline-data]"`,用`Textractor`流水线提取并切分文件,再用`Embeddings(content=True)`为片段建立索引。嵌入模型由你通过`path`指定。`RAG`流水线可以返回所用段落的引用。
+- 支持。`Embeddings(hybrid=True)`同时使用关键词(sparse)索引和稠密向量索引。开启`content=True`后还能用SQL查询,例如`select id, text, score from txtai where similar(\'query\')`,并按存储字段过滤。
+- 可以,使用本地模型即可。嵌入模型和LLM在首次使用时从Hugging Face Hub下载,或从本地目录加载。之后索引和检索可在自己的机器上运行;只有配置了API模型时,文本才会发送给外部服务商。
+- 适合。在测试中用`Embeddings().index(data)`建立索引且不调用`save`,就不需要启动任何数据库服务。固定模型版本并在CI中缓存下载,可让运行结果保持可复现。
+- 可以随Python应用一起发布,也可以作为服务运行:REST API用`uvicorn "txtai.api:app"`启动,另有MCP服务器,NeuML还发布CPU和GPU的Docker镜像。官方文档还介绍了容器编排和无服务器部署。
+- [GitHub上的neuml/txtai](https://github.com/neuml/txtai) — 源码仓库、README与发布历史,Apache 2.0。
+- [txtai官方文档](https://neuml.github.io/txtai) — 嵌入、流水线、工作流、智能体及API/MCP服务器的配置参考。
+- [txtai示例笔记本](https://neuml.github.io/txtai/examples) — 70多个涵盖检索、RAG、智能体和工作流的笔记本。
+- 아니다. SQLite가 애플리케이션에 내장되듯 txtai는 벡터 인덱스를 Python 프로세스 안에서 실행한다. 기본값은 프로그램이 보유하는 Faiss 인덱스이며 `embeddings.save()`로 디스크에 기록한다. `content=True`를 지정하면 SQLite 콘텐츠 저장소가 추가된다.
+- 기본 ANN 백엔드는 Faiss이며 HNSW, Annoy, pgvector, Milvus Lite 등도 선택 가능
+- 콘텐츠 저장은 선택 사항: `content=True`이면 기본적으로 SQLite에 텍스트를 저장
+- GitHub 스타 ${starsFor('ko')('txtai')}
+- 기본이 임베디드: 프로세스 안의 Faiss 벡터 인덱스와 선택형 SQLite 콘텐츠 저장소를 로컬 파일로 저장
+- Hugging Face Transformers, Sentence Transformers, FastAPI 위에 구축; Python 3.11 이상 필요
+- NeuML(창립자 David Mezzetti)이 유지관리하며, 호스팅 서비스 txtai.cloud는 아직 구축 중
+- 에이전트: 임베딩, 파이프라인, 워크플로를 결합하는 자율 에이전트. 기본은 smolagents이며 Pydantic AI도 선택 가능
+- NeuML은 txtai 스택을 중심으로 유료 AI 컨설팅 서비스도 제공하며, 아직 개발 중인 별도 호스팅 제품 txtai.cloud도 개발하고 있다. 오픈소스 라이브러리 자체는 라이선스 비용이나 사용 한도가 없다. 최신 릴리스는 2026년 11월 23일 공개된 v9.15.0이며, 저장소는 2026년 12월 12일에 마지막으로 갱신되었다.
+- **txtai의 `Embeddings` 객체는 벡터 인덱스를 Python 프로세스 안에 보관하고 로컬 파일로 저장하며, 별도의 데이터베이스 서비스와 통신하지 않는다.** 기본 인덱스는 Faiss다. 콘텐츠 저장은 `content=True`를 지정하기 전까지 꺼져 있으며, 지정하면 로컬 SQLite가 추가된다. PostgreSQL 같은 클라이언트/서버형이 아니라 SQLite와 같은 내장 방식이다.
+- **Qdrant, Weaviate, Milvus는 보통 자체 서비스 — 컨테이너나 관리형 엔드포인트 — 로 실행되며, 애플리케이션은 네트워크를 통해 여기에 연결한다.** 반면 txtai는 호출하는 프로세스 안에서 실행된다. SQLite와 PostgreSQL의 차이와 비슷하다: 연결 문자열도, 계속 살려둬야 할 별도 프로세스도, 코드와 인덱스 사이의 네트워크 홉도 없다.
+- Chroma도 임베디드 모드를 지원한다. txtai 역시 기본은 임베디드지만, REST나 MCP API를 서비스로 실행하면 다른 프로세스에서도 접근할 수 있다.
+- RAG: `RAG` 파이프라인은 `Embeddings` 인덱스와 LLM을 결합해 관련 구절을 검색하고 답을 생성하며, 원문 참조를 함께 돌려줄 수도 있다. 컨텍스트는 웹과 SQL에서도 가져올 수 있다
+- 에이전트: 임베딩, 파이프라인, 워크플로, 다른 에이전트를 연결해 여러 단계 작업을 처리한다. 기본은 smolagents(Pydantic AI 선택 가능)이고 `agents.md`와 `skill.md`를 지원한다. 설치: `pip install "txtai[agent]"`
+- LiteLLM(`ollama/model`) 또는 OpenAI 호환 API 사용
+- Python 3.11 이상을 설치한 뒤 패키지를 설치한다: `pip install txtai`. RAG를 위해 문서 추출(PDF, DOCX, HTML)도 필요하면 `pip install "txtai[pipeline-data]"`를 사용한다.
+- 문서 목록을 인덱싱한다: `embeddings.index(["Correct", "Not what we hoped"])`. `index`는 새 인덱스를 만들어 기존 것을 대체한다. 추가나 갱신에는 `embeddings.upsert()`를 사용한다.
+- 임베디드 스크립트 대신 웹 API가 필요하면: `embeddings.path` 모델을 지정한 최소한의 `app.yml`을 정의하고 `CONFIG=app.yml uvicorn "txtai.api:app"`으로 서비스한 뒤 `curl`로 HTTP를 통해 조회한다. API 서버에는 `pip install "txtai[api]"`가 필요하다.
+- 파이프라인이 저장된 텍스트를 읽을 수 있도록 `txtai.Embeddings(content=True)`로 인덱스를 만들고, `{question}`과 `{context}`가 포함된 `template`을 지정한 `txtai.RAG(embeddings, "model-name")`에 전달한 뒤 `rag("질문")`을 호출한다.
+- 인덱스가 한 대의 머신에 들어가는 경우. 담을 수 있는 벡터 수는 차원, 인덱스 설정, 사용 가능한 RAM에 따라 다르다
+- 네 도구는 겹치면서도 서로 다른 문제를 푼다. txtai와 Chroma는 벡터 저장소를 내장하고, Qdrant는 전용 데이터베이스 서비스이며, LlamaIndex는 간단한 기본 저장소를 갖춘 오케스트레이션 프레임워크로 보통 외부 저장소와 함께 쓴다.
+- 임베디드 인덱스는 이를 연 프로세스와 머신에 묶인다. 여러 인스턴스가 계속 커지는 하나의 인덱스를 조회해야 한다면 공유 구성이 필요하다. txtai API 서버를 실행하거나, 벡터에는 pgvector, 콘텐츠에는 `content: client` 같은 클라이언트/서버 백엔드를 쓴다. 전용 벡터 데이터베이스 서비스도 선택지다.
+- 오픈소스 라이브러리 자체에는 라이선스 비용이 없다. NeuML은 txtai 스택을 중심으로 유료 컨설팅을 제공하며, 자체 문서에 따르면 txtai.cloud라는 별도 호스팅 제품도 개발 중이다 — 하지만 그 제품은 아직 개발 중이며, 평가할 수 있는 완성되고 가격이 매겨진 제품이 아니다.
+- 그렇다. txtai는 Apache 2.0 라이선스로 오픈소스화되어 있으며, 라이브러리 자체에는 사용 한도나 라이선스 비용이 없다. 유지관리사인 NeuML은 유료 AI 컨설팅을 판매하며, 아직 개발 중인 txtai.cloud라는 호스팅 제품도 별도로 개발하고 있다.
+- 아니다. txtai는 벡터 인덱스를 Python 프로세스 안에서 실행한다. 기본값은 로컬 파일로 저장하는 Faiss 인덱스이고 `content=True`로 SQLite 저장소를 추가한다. txtai API를 직접 운영하지 않는 한 배포할 서버는 없다.
+- 기본값은 Faiss다. 그 밖에 HNSW, Annoy, pgvector, sqlite-vec, Milvus Lite, GGML, NumPy, Torch, RaBitQ, turbovec, zvec를 `backend`로 지정할 수 있다. 일부는 `txtai[ann]` 설치가 필요하다.
+- 둘 다 임베디드로 실행할 수 있다. txtai는 여기에 RAG 파이프라인, 에이전트, 멀티 모델 워크플로를 한 패키지에 담고 있으며 REST나 MCP API로 제공할 수도 있다.
+- 그렇다. `RAG` 파이프라인은 `Embeddings` 인덱스와 로컬 또는 API LLM을 결합해 관련 구절을 검색하고 답을 생성하며, 원하면 원문 참조도 돌려준다. 컨텍스트는 웹과 SQL에서도 가져올 수 있다.
+- 그렇다. txtai 에이전트는 임베딩, 파이프라인, 워크플로를 연결해 여러 단계 작업을 처리한다. 기본은 smolagents이고 Pydantic AI를 선택할 수 있으며 `agents.md`와 `skill.md`를 지원한다.
+- 기본 임베디드 모드에서는 인덱스가 한 대의 머신에 있으므로 불가능하다. 인덱스를 샤드로 나누는 API 클러스터 구성 요소가 있지만 API 서버를 운영해야 한다. 대규모 공유 데이터라면 전용 벡터 데이터베이스가 대체로 더 간단하다.
+- PDF나 Office 파일을 txtai에 넣고 출처를 받으려면?
+- `pip install "txtai[pipeline-data]"`를 설치하고 `Textractor` 파이프라인으로 파일을 추출·분할한 뒤 `Embeddings(content=True)`로 조각을 인덱싱한다. 임베딩 모델은 `path`로 직접 고른다. `RAG` 파이프라인은 사용한 구절의 참조를 돌려줄 수 있다.
+- txtai는 하이브리드 검색과 SQL 쿼리를 지원하나?
+- 그렇다. `Embeddings(hybrid=True)`는 키워드(sparse) 인덱스와 밀집 벡터 인덱스를 함께 쓴다. `content=True`이면 `select id, text, score from txtai where similar(\'query\')` 같은 SQL 조회와 저장 필드 필터링도 가능하다.
+- 벡터 DB를 직접 호스팅하는 운영 부담 없이, 오프라인으로 쓸 수 있나?
+- 로컬 모델을 쓰면 가능하다. 임베딩 모델과 LLM은 처음 사용할 때 Hugging Face Hub에서 내려받거나 로컬 폴더에서 불러온다. 이후 인덱싱과 검색은 자체 머신에서 실행되며, API 모델을 설정할 때만 텍스트가 외부 업체로 전송된다. 별도의 데이터베이스 서버는 필요 없다.
+- 그렇다. 테스트 안에서 `Embeddings().index(data)`로 인덱스를 만들고 `save`를 생략하면 시작할 데이터베이스 서비스가 없다. 모델을 고정하고 CI에서 다운로드를 캐시하면 실행 결과를 재현하기 쉽다.
+- txtai 기반 애플리케이션은 어떻게 배포하나?
+- Python 앱에 포함해 배포하거나 서비스로 실행한다. REST API는 `uvicorn "txtai.api:app"`로 띄우고, MCP 서버도 제공되며, NeuML은 CPU와 GPU용 Docker 이미지를 배포한다. 공식 문서는 컨테이너 오케스트레이션과 서버리스도 다룬다.
+- [GitHub의 neuml/txtai](https://github.com/neuml/txtai) — 소스 저장소, README, 릴리스 이력(Apache 2.0).
+- [txtai 공식 문서](https://neuml.github.io/txtai) — 임베딩, 파이프라인, 워크플로, 에이전트, API/MCP 서버 설정 참고.
+- [txtai 예제 노트북](https://neuml.github.io/txtai/examples) — 검색, RAG, 에이전트, 워크플로를 다루는 70개 이상의 노트북.
+- لا. تشغّل txtai فهرس المتجهات داخل عملية Python لديك، كما يُدمج SQLite داخل التطبيق. افتراضياً هو فهرس Faiss يحتفظ به برنامجك ويُكتب على القرص عبر `embeddings.save()`. ويُضاف مخزن محتوى SQLite عند ضبط `content=True`.
+- خلفية ANN الافتراضية هي Faiss، وتشمل البدائل HNSW وAnnoy وpgvector وMilvus Lite
+- تخزين المحتوى اختياري: مع `content=True` يُحفظ النص في SQLite افتراضياً
+- ${starsFor('ar')('txtai')} نجمة على GitHub
+- مضمّنة افتراضياً: فهرس Faiss داخل عمليتك، وتخزين محتوى SQLite اختياري، وتُحفظ كملفات محلية
+- مبنية على Hugging Face Transformers وSentence Transformers وFastAPI؛ تتطلب Python 3.11 أو أحدث
+- تصونها NeuML (المؤسس David Mezzetti)، وخدمة الاستضافة txtai.cloud لا تزال قيد البناء
+- الوكلاء: وكلاء مستقلون يجمعون التضمينات وخطوط المعالجة وسير العمل، مبنيون على smolagents افتراضياً مع Pydantic AI خياراً
+- تقدّم NeuML أيضاً خدمات استشارية مدفوعة في الذكاء الاصطناعي حول منظومة txtai، وتعمل على تطوير منتج استضافة منفصل باسم txtai.cloud لم يُطلق بعد. أما المكتبة مفتوحة المصدر نفسها فلا تحمل أي رسوم ترخيص أو حد للاستخدام. أحدث إصدار هو v9.15.0 المنشور في 23 نوفمبر 2026، وآخر تحديث للمستودع في 12 ديسمبر 20
+- **يحتفظ كائن `Embeddings` في txtai بفهرس المتجهات داخل عملية Python لديك ويحفظه في ملفات محلية، بدل التواصل مع خدمة قاعدة بيانات منفصلة.** يستخدم الفهرس Faiss افتراضياً. يظل تخزين المحتوى معطلاً حتى تضبط `content=True`، فتُضاف قاعدة SQLite محلية. وهو نموذج الدمج نفسه في SQLite، بخلاف قواعد العميل/ال
+- **تعمل Qdrant وWeaviate وMilvus عادةً كخدمة مستقلة — حاوية أو نقطة نهاية مُدارة يتصل بها التطبيق عبر الشبكة.** أما txtai فتعمل داخل العملية المستدعية نفسها، بشكل يشبه الفرق بين SQLite وPostgreSQL: لا سلسلة اتصال، ولا عملية منفصلة يجب إبقاؤها حية، ولا قفزة شبكية بين الكود والفهرس.
+- تدعم Chroma أيضاً وضعاً مضمّناً. وtxtai مضمّنة افتراضياً كذلك، لكن يمكن لعمليات أخرى الوصول إليها عبر واجهة REST أو MCP التي تشغّلها عندئذ كخدمة.
+- RAG: يربط خط `RAG` فهرس `Embeddings` بنموذج لغوي، ويسترجع المقاطع ذات الصلة ويولّد إجابة، ويمكنه أيضاً إرجاع مراجع إلى النص المصدر. ويمكن أن يأتي السياق من الويب وSQL
+- الوكلاء: تربط التضمينات وخطوط المعالجة وسير العمل ووكلاء آخرين لإنجاز مهام متعددة الخطوات، وتستخدم smolagents افتراضياً (Pydantic AI اختياري) وتدعم `agents.md` و`skill.md`. التثبيت: `pip install "txtai[agent]"`
+- عبر LiteLLM (`ollama/model`) أو واجهته المتوافقة مع OpenAI
+- عبر واجهته المتوافقة مع OpenAI
+- ثبِّت Python 3.11 أو أحدث، ثم ثبِّت الحزمة: `pip install txtai`. استخدم `pip install "txtai[pipeline-data]"` إذا احتجت أيضاً إلى استخراج المستندات (PDF وDOCX وHTML) لتقنية RAG.
+- فهرِس قائمة مستندات: `embeddings.index(["Correct", "Not what we hoped"])`. يبني `index` فهرساً جديداً ويستبدل السابق، ولإضافة المدخلات أو تحديثها استخدم `embeddings.upsert()`.
+- لواجهة برمجة تطبيقات عبر الويب بدلاً من نص برمجي مضمّن: عرّف ملف `app.yml` بسيطاً يحدد نموذج `embeddings.path`، ثم شغّله بالأمر `CONFIG=app.yml uvicorn "txtai.api:app"` واستعلم عنه عبر HTTP باستخدام `curl`. يتطلب خادم الواجهة `pip install "txtai[api]"`.
+- أنشئ الفهرس بالأمر `txtai.Embeddings(content=True)` ليتمكن الخط من قراءة النص المخزّن، ثم مرّره إلى `txtai.RAG(embeddings, "model-name")` مع `template` يتضمن `{question}` و`{context}`، ثم استدعِ `rag("سؤالك")`.
+- يتسع جهاز واحد لفهرسك، وعدد المتجهات الممكن يعتمد على الأبعاد وإعدادات الفهرس والذاكرة المتاحة
+- تحل هذه الأدوات الأربع مشكلات متداخلة لكنها مختلفة: تتضمن txtai وChroma مخزناً للمتجهات، وQdrant خدمة قاعدة بيانات مخصصة، وLlamaIndex إطار تنسيق بمخزن افتراضي بسيط يُقرن عادةً بمخزن خارجي.
+- يرتبط الفهرس المضمّن بالعملية والجهاز اللذين فتحاه. إذا احتاجت نسخ كثيرة من التطبيق إلى الاستعلام عن فهرس واحد متنامٍ، فأنت بحاجة إلى إعداد مشترك: خادم واجهة txtai، أو خلفيات عميل/خادم مثل pgvector للمتجهات و`content: client` للمحتوى. والخيار الآخر قاعدة متجهات مخصصة.
+- لا تحمل المكتبة مفتوحة المصدر أي رسوم ترخيص. تقدّم NeuML استشارات مدفوعة حول منظومة txtai، وتعمل وفق توثيقها الرسمي على تطوير منتج استضافة منفصل باسم txtai.cloud — لكن هذا المنتج لا يزال قيد التطوير، وليس منتجاً جاهزاً ومسعّراً يمكن تقييمه.
+- نعم. txtai مفتوحة المصدر بترخيص Apache 2.0 دون حد للاستخدام أو رسوم ترخيص للمكتبة نفسها. تبيع NeuML، الشركة التي تصونها، استشارات مدفوعة في الذكاء الاصطناعي، وتطوّر بشكل منفصل منتج استضافة باسم txtai.cloud لم يُطلق بعد.
+- لا. تشغّل txtai فهرس المتجهات داخل عملية Python لديك. افتراضياً هو فهرس Faiss تحفظه في ملفات محلية، ويضيف `content=True` مخزن SQLite. ولا خادم تنشره ما لم تختر تشغيل واجهة txtai.
+- Faiss هي الافتراضية، وهناك أيضاً HNSW وAnnoy وpgvector وsqlite-vec وMilvus Lite وGGML وNumPy وTorch وRaBitQ وturbovec وzvec عبر الإعداد `backend`. ويتطلب بعضها `txtai[ann]`.
+- كلتاهما تعمل مضمّنة. وتجمع txtai أيضاً خطوط RAG والوكلاء وسير العمل متعدد النماذج في الحزمة نفسها، ويمكن تقديمها عبر واجهة REST أو MCP.
+- نعم. يجمع خط `RAG` فهرس `Embeddings` مع نموذج لغوي محلي أو عبر API، ويسترجع المقاطع ذات الصلة ويولّد إجابة، مع مراجع اختيارية إلى النص المصدر. ويمكن أن يأتي السياق من الويب أو SQL.
+- نعم. تربط وكلاء txtai التضمينات وخطوط المعالجة وسير العمل لمهام متعددة الخطوات. وتعمل على smolagents افتراضياً مع Pydantic AI خياراً، وتدعم `agents.md` و`skill.md`.
+- ليس في الوضع المضمّن الافتراضي، حيث يقيم الفهرس على جهاز واحد. لدى txtai مكوّن تجميع للواجهة يقسّم الفهرس إلى أجزاء (shards)، لكنه يتطلب تشغيل خوادم الواجهة. وللمجموعات الكبيرة المشتركة تكون قاعدة المتجهات المخصصة أبسط عادةً.
+- كيف أحمّل ملفات PDF أو Office في txtai وأحصل على الاستشهادات؟
+- ثبّت `pip install "txtai[pipeline-data]"`، واستخرج الملفات وقسّمها بخط `Textractor`، ثم فهرِس المقاطع بـ `Embeddings(content=True)`. وتختار نموذج التضمين بنفسك عبر `path`. ويمكن لخط `RAG` إرجاع مرجع المقطع المستخدم.
+- txtai كقاعدة بيانات متجهية بلغة Python: هل تدعم البحث الهجين وSQL؟
+- نعم. يجمع `Embeddings(hybrid=True)` بين فهرس الكلمات المفتاحية (sparse) وفهرس المتجهات الكثيف. ومع `content=True` يمكنك الاستعلام بـ SQL، مثل `select id, text, score from txtai where similar(\'query\')`، والتصفية على الحقول المخزنة.
+- هل تعمل txtai دون اتصال ودون واجهة طرف ثالث؟
+- نعم، مع النماذج المحلية. تُنزَّل نماذج التضمين والنماذج اللغوية من Hugging Face Hub عند أول استخدام أو تُحمَّل من مجلد محلي. بعد ذلك يمكن للفهرسة والبحث العمل على جهازك، ولا يُرسل النص إلى مزوّد خارجي إلا إذا ضبطت نموذجاً عبر API.
+- هل يمكن استخدام txtai في الاختبارات وCI؟
+- نعم. ابنِ الفهرس داخل الاختبار بـ `Embeddings().index(data)` دون استدعاء `save`، فلا توجد خدمة قاعدة بيانات لتشغيلها. ثبّت النموذج وخزّن تنزيله مؤقتاً في CI لتبقى النتائج قابلة للتكرار.
+- كيف أنشر تطبيقاً مبنياً على txtai؟
+- انشرها ضمن تطبيق Python أو قدّمها كخدمة: تعمل واجهة REST بالأمر `uvicorn "txtai.api:app"`، ويتوفر خادم MCP، وتنشر NeuML صور Docker للمعالج والبطاقة الرسومية. ويغطي التوثيق أيضاً تنسيق الحاويات والتشغيل دون خوادم.
+- [neuml/txtai على GitHub](https://github.com/neuml/txtai) — المستودع وملف README وسجل الإصدارات، بترخيص Apache 2.0.
+- [توثيق txtai](https://neuml.github.io/txtai) — مرجع إعدادات التضمينات وخطوط المعالجة وسير العمل والوكلاء وخادم API/MCP.
+- [دفاتر أمثلة txtai](https://neuml.github.io/txtai/examples) — أكثر من 70 دفتراً في البحث وRAG والوكلاء وسير العمل.

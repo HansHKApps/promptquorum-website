@@ -1,7 +1,7 @@
 {
   "local-llms": {
     "local-llm-lgpd-compliance-brazil-2026": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-14",
       "hasSections": true,
@@ -834,7 +834,7 @@
       "images": []
     },
     "big-agi-review": {
-      "dateModified": "2026-09-11",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -1727,7 +1727,7 @@
       "images": []
     },
     "scaling-local-llms-enterprise": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1745,7 +1745,7 @@
       "images": []
     },
     "corporate-rag-local-llms": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -2328,7 +2328,7 @@
       "images": []
     },
     "secure-offline-local-llm-workflow": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -2841,7 +2841,7 @@
       ]
     },
     "xinference-llama-qwen-chatglm-mistral": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-23",
       "hasSections": true,
@@ -3026,7 +3026,7 @@
       ]
     },
     "uae-pdpl-data-sovereignty-local-ai-2026": {
-      "dateModified": "2026-08-30",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-14",
       "hasSections": true,
@@ -3044,11 +3044,11 @@
       "images": [
         {
           "url": "/images/uae-pdpl-cross-border-transfer-decision-tree-en.svg",
-          "title": "UAE PDPL cross-border transfer decision tree: a prompt with personal data of a UAE resident only triggers transfer rules if inference runs outside UAE-based infrastructure — on-premise or UAE cloud avoids adequacy decisions, SCCs, and BCRs."
+          "title": "UAE PDPL transfer decision tree: a prompt with personal data triggers the transfer rules if inference runs outside UAE-based infrastructure."
         },
         {
           "url": "/images/uae-pdpl-cloud-vs-onprem-compliance-comparison-en.svg",
-          "title": "Cloud AI API vs. on-premise local AI compared across 6 UAE PDPL factors: border crossing, adequacy decision, SCC/BCR requirement, audit log jurisdiction, UAEDO enforcement reach, and AI Strategy 2031 alignment."
+          "title": "Cloud AI API hosted abroad versus on-premise AI in the UAE: transfer, legal route, adequacy, contract, log location and Data Office powers."
         }
       ]
     },
@@ -3901,7 +3901,7 @@
       "images": []
     },
     "ai-powered-research": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-23",
       "hasSections": true,
@@ -4036,7 +4036,7 @@
       "images": []
     },
     "build-quality-checks": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -4472,8 +4472,8 @@
       "images": []
     },
     "tree-of-thought-react": {
-      "dateModified": "2026-08-29",
-      "lastFactChecked": "2026-05-03 — Yao et al. ToT/ReAct papers, Claude Opus 5/GPT-5.6/Gemini 3.1 Pro native tool use APIs",
+      "dateModified": "2026-12-13",
+      "lastFactChecked": "2026-12-13 — ToT and ReAct papers (arXiv); Claude, OpenAI and Gemini model docs; Claude and OpenAI tool-use docs",
       "publishDate": "2026-03-26",
       "hasSections": true,
       "langs": [
@@ -4490,7 +4490,7 @@
       "images": []
     },
     "rag-explained": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-26",
       "hasSections": true,
@@ -4700,7 +4700,7 @@
       "images": []
     },
     "prompt-engineering-vs-fine-tuning": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-10",
       "hasSections": true,
@@ -5024,7 +5024,7 @@
       "images": []
     },
     "prompt-library-team-management": {
-      "dateModified": null,
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-02",
       "hasSections": true,
@@ -5060,7 +5060,7 @@
       "images": []
     },
     "prompts-to-repeatable-workflows": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-02",
       "hasSections": true,
@@ -5114,7 +5114,7 @@
       "images": []
     },
     "prompt-framework-for-teams": {
-      "dateModified": null,
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-02",
       "hasSections": true,
@@ -7718,7 +7718,7 @@
       "images": []
     },
     "autogen-review": {
-      "dateModified": "2026-09-05",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -7772,7 +7772,7 @@
       "images": []
     },
     "semantic-kernel-review": {
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -7988,7 +7988,7 @@
       "images": []
     },
     "txtai-embedded-vector-database-review": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -8006,7 +8006,7 @@
       "images": []
     },
     "quivr-self-hosted-knowledge-assistant-review": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -8042,7 +8042,7 @@
       "images": []
     },
     "maxkb-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -8186,7 +8186,7 @@
       "images": []
     },
     "enterprise-chatbot-deployment-helpdesk-hr-bots": {
-      "dateModified": "2026-09-03",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -8312,7 +8312,7 @@
       "images": []
     },
     "atomic-bot-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -8695,7 +8695,7 @@
       ]
     },
     "shadow-ai-controls-by-company-size": {
-      "dateModified": "2026-09-04",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -8731,7 +8731,7 @@
       "images": []
     },
     "ai-generated-content-ip-risk": {
-      "dateModified": "2026-09-03",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -8857,7 +8857,7 @@
       "images": []
     },
     "aori-ai-personal-agent-review": {
-      "dateModified": "2026-09-04",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-04",
       "hasSections": true,
@@ -8875,7 +8875,7 @@
       "images": []
     },
     "rapr-ai-review": {
-      "dateModified": "2026-09-04",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-04",
       "hasSections": true,
@@ -8911,7 +8911,7 @@
       "images": []
     },
     "bobe-review": {
-      "dateModified": "2026-09-04",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-04",
       "hasSections": true,
@@ -9019,7 +9019,7 @@
       "images": []
     },
     "arbiter-local-ai-chat-review": {
-      "dateModified": "2026-09-04",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-04",
       "hasSections": true,
@@ -9037,7 +9037,7 @@
       "images": []
     },
     "chatty-mini-review": {
-      "dateModified": "2026-09-04",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-04",
       "hasSections": true,
@@ -10243,7 +10243,7 @@
       "images": []
     },
     "chapper-review": {
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -13753,7 +13753,7 @@
       "images": []
     },
     "blackbox-ai-cli-review": {
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -13789,7 +13789,7 @@
       "images": []
     },
     "superagi-review": {
-      "dateModified": "2026-09-07",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-07",
       "hasSections": true,
@@ -13825,7 +13825,7 @@
       "images": []
     },
     "localai-apexcreator-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -14095,7 +14095,7 @@
       "images": []
     },
     "bmo-chatbot-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -14167,7 +14167,7 @@
       "images": []
     },
     "ypipe-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -14185,7 +14185,7 @@
       "images": []
     },
     "logseq-copilot-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -16402,7 +16402,7 @@
       "images": []
     },
     "canLocalLlmHelpGdpr": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-22",
       "hasSections": true,
@@ -17878,7 +17878,7 @@
       "images": []
     },
     "isBalconySolarLegalNewJersey": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -17914,7 +17914,7 @@
       "images": []
     },
     "isBalconySolarLegalNewYork": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -18132,7 +18132,7 @@
   },
   "smart-home": {
     "what-is-a-smart-home": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,

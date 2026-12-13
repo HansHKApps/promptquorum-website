@@ -1,0 +1,852 @@
+
+## 2026-12-13 (vs origin/main)
+- Prompt engineering changes the instructions you send; fine-tuning changes the model by training it on your examples. Prompting needs no training run and can be undone in seconds, so try it first. Fine-tuning costs money and data work, and provider options are shifting: OpenAI stops accepting new sel
+- Prompt or fine-tune? Compare cost, data, speed and reversibility with current list prices, and see why OpenAI is retiring self-serve fine-tuning.
+- Prompt engineering needs no training run and is undone by editing text. Fine-tuning needs data, a training job and evaluation before it helps.
+- Exhaust better instructions, examples and retrieval before you pay for a training run.
+- A fine-tuned model depends on its base model. When the provider shuts down the base, the fine-tune goes with it.
+- OpenAI stops accepting new self-serve fine-tuning jobs on December 15, 2026. The Claude API does not currently offer fine-tuning.
+- **First choice:** prompt engineering. No training fee, minutes to iterate, undone instantly.
+- **Second step:** fine-tuning, when a measured failure remains. It needs examples, a training job and re-testing.
+- **Rule of thumb:** test several prompt versions on a fixed test set before you train anything.
+- **Often best:** both together, with a fine-tuned model that still gets clear instructions.
+- Prompt engineering changes the input only; the model weights stay as they are.
+- GPT-5.6 Terra list price: $2 per 1M input tokens and $12 per 1M output tokens (December 13, 2026).
+- OpenAI accepts fine-tuning from 10 examples and suggests starting with about 50 well-made ones.
+- Prompt changes take effect on the next call. Fine-tuning adds data preparation, a training job and evaluation.
+- Fine-tuning is not offered by the Claude API, and OpenAI is retiring its self-serve service.
+- Undoing a prompt means restoring the old text. Undoing a fine-tune means calling the base model again and re-testing.
+- Try prompt engineering first; fine-tune only when a measured failure remains after good prompts and retrieval.
+- Writing a better instruction needs no training and takes minutes. Training a model needs examples, a paid or self-run training job and new tests. Try the cheap option first.
+- Every prompt is an experiment. You try it, see the output, adjust the wording, and try again. There is no training fee because you are not training the model, only usage costs.
+- Fine-tuning means training an existing model further on your own examples of inputs and wanted outputs. Full fine-tuning changes the model weights; adapter methods such as LoRA keep the base weights frozen and train small added matrices.
+- Consider fine-tuning when the same failure keeps appearing on your test set although the prompt states the rule clearly. Typical cases: a fixed output style, domain terminology, or making a small model do one narrow task reliably.
+- Paid or self-run training for every run
+- Harder to undo than a prompt: you swap back to the base model or remove the adapter
+- Needs labeled examples, from a few dozen upwards
+- Can cost more per token to run than the base model
+- No training fee, usage only
+- Training fee or own GPU, plus usage
+- Return to base model or remove adapter
+- A test set, a few examples
+- Labeled examples, OpenAI minimum 10
+- Unclear task, format, context
+- Repeated, narrow failures
+- New version on the next call
+- Each version needs a training run
+- If fine-tuning: start with about 50 well-made input-output pairs, keep a separate test set, and add data only if the score improves.
+- Extracting structured data from messy PDFs: start with a clear schema and a few examples. If the same field keeps failing on your test set, consider fine-tuning on those document types.
+- Classifying support tickets or customer feedback: prompt with category definitions and examples first. At very high volume, a fine-tuned small model can be worth testing against the larger prompted one.
+- Drafting clauses in a house style: prompt with approved templates and retrieval first. Fine-tune only if the style still drifts, and keep a qualified person reviewing every draft.
+- Summarizing long research papers: a structured prompt with the wanted sections is usually enough to start. Check summaries against the source before relying on them.
+- Turning technical docs into plain English: few-shot prompting covers the normal cases; collect the failures and fine-tune only if they share a pattern.
+- Start with prompt engineering. If the score on your test set stops improving and the remaining failures share a pattern, add fine-tuning on top.
+- Combine for cost: send routine requests to a small or fine-tuned model and hard ones to a larger prompted model.
+- A fine-tune is tied to one base model. OpenAI shuts down fine-tuned versions together with their base models: for gpt-4o and gpt-4.1 the date is January 14, 2027. Keep your examples and test set so you can move.
+- Prompting costs are per call. Fine-tuning adds a training step before the first call, then per-call costs. Which is cheaper depends on your volume, prompt length and model price.
+- Vendor list prices in US dollars per 1M tokens, read on December 13, 2026. Example: 500 examples of 1,000 tokens over 3 passes are 1.5M training tokens, which is $37.50 on gpt-4.1. On Together AI\'s 8B model it falls below the $4 minimum, so you pay $4. Data work is not included.
+- [GPT-5.6 Sol](https://developers.openai.com/api/docs/pricing)
+- [GPT-5.6 Terra](https://developers.openai.com/api/docs/pricing)
+- [GPT-5.6 Luna](https://developers.openai.com/api/docs/pricing)
+- Input $0.20, output $1.20
+- [OpenAI gpt-4.1](https://developers.openai.com/api/docs/pricing)
+- Training $25; tuned input $3, output $12 (existing users)
+- [Together AI Llama 3.1 8B](https://www.together.ai/pricing)
+- Fine-tuning $0.34, minimum $4
+- [Together AI Llama 3.3 70B](https://www.together.ai/pricing)
+- Fine-tuning $2.03, minimum $4
+- Training starts before anyone has measured what a well-written prompt already achieves.
+- Build a test set, try several prompt versions, and fine-tune only for failures that remain.
+- Training on a handful of weak examples
+- The model learns noise and fails on inputs that differ from the examples.
+- Use consistent, checked examples. OpenAI suggests starting with about 50 and adding more only if results improve.
+- The training fee is budgeted, but not the price of every later call.
+- Calculate training plus price per call times expected volume, and compare it with the prompted model.
+- Ignoring model retirement
+- The base model is deprecated and the fine-tune stops working with it.
+- Record the base model of every fine-tune, watch deprecation notices and keep the training data.
+- Expecting training to fix a weak model
+- A model that is too small for the task stays too small after training.
+- First check that a larger model can do the task with a prompt, then try to teach a smaller one.
+- Always start with prompt engineering. It needs no training run and is easy to reverse. Only move to fine-tuning if prompt engineering fails on repeated attempts.
+- LoRA (Low-Rank Adaptation) freezes the original weights and trains small added matrices. That cuts the number of trained parameters sharply, and the adapter can be removed or swapped.
+- It depends on data size, model and hardware. A small adapter run can finish within hours, while collecting and checking examples usually takes much longer.
+- Can I fine-tune Claude or GPT-5.6?
+- The Claude API does not currently offer fine-tuning. OpenAI\'s fine-tuning price list contains GPT-4.1 and GPT-4o models, not GPT-5.6, and is closed to new users.
+- What are the common pitfalls?
+- Training before testing prompts, using weak examples, forgetting the price of later calls and losing the fine-tune when its base model is retired.
+- Prompt tuning vs. prompt engineering vs. fine-tuning: what is the difference?
+- Prompt engineering is wording written by people. Prompt tuning trains soft prompt vectors while the model stays frozen. Fine-tuning trains model weights or adapters.
+- Is OpenAI fine-tuning still available?
+- Only in part. New self-serve jobs stop on December 15, 2026. Existing fine-tuned models keep running until their base model is shut down.
+- What does "to prompt" an AI mean?
+- To prompt means to give a model an instruction or input so that it produces a response. Prompt engineering is doing that deliberately and testing the results.
+- Should I fine-tune a small model or prompt a large one to classify customer feedback?
+- Start with the prompted large model to get labels and a test set. Fine-tune a small model if the volume makes the large one too expensive and the small one passes the same test.
+- Which approach is cheaper?
+- For low volume, usually prompting, because there is no training step. At high volume a smaller fine-tuned model can cost less per call. Calculate both with your own numbers.
+- Can fine-tuning be undone?
+- You cannot untrain a finished fine-tune, but you can stop using it: call the base model again, or remove the LoRA adapter.
+- What happens to my fine-tune when a new base model appears?
+- Nothing changes until the old base is retired. The fine-tune does not gain the new model\'s abilities, so you would have to train or prompt again.
+- Can I fine-tune on personal data?
+- Only with a legal basis and the usual safeguards under the law that applies to you. Minimise or remove personal data first and ask your data protection officer.
+- Prompt Engineering vs RAG
+- /prompt-engineering/prompt-engineering-vs-rag
+- Data rules depend on where you and your users are and on what the training data contains. Check them before sending examples to any provider. Task language matters too: test prompts and fine-tunes in every language you serve.
+- https://developers.openai.com/api/docs/pricing
+- https://developers.openai.com/api/docs/deprecations
+- OpenAI supervised fine-tuning guide
+- https://developers.openai.com/api/docs/guides/supervised-fine-tuning
+- Claude glossary: fine-tuning
+- https://platform.claude.com/docs/en/about-claude/glossary
+- https://www.together.ai/pricing
+- https://huggingface.co/docs/peft/main/en/conceptual_guides/lora
+- Prompt Engineering ändert die Anweisungen, die Sie senden; Fine-Tuning ändert das Modell, indem es mit Ihren Beispielen weitertrainiert wird. Prompting braucht keinen Trainingslauf und lässt sich in Sekunden zurücknehmen, deshalb kommt es zuerst. Fine-Tuning kostet Geld und Datenarbeit, und das Ange
+- Prompen oder trainieren? Kosten, Daten, Tempo und Umkehrbarkeit mit aktuellen Listenpreisen, und warum OpenAI sein Self-Service-Fine-Tuning einstellt.
+- Prompt Engineering braucht keinen Trainingslauf und wird per Textänderung zurückgenommen. Fine-Tuning braucht Daten, Training und Auswertung.
+- Schöpfen Sie bessere Anweisungen, Beispiele und Retrieval aus, bevor Sie für Training bezahlen.
+- Ein Fine-Tune hängt an seinem Basismodell. Wird das abgeschaltet, ist auch der Fine-Tune weg.
+- OpenAI nimmt ab dem 15. Dezember 2026 keine neuen Self-Service-Fine-Tuning-Aufträge an. Die Claude API bietet derzeit kein Fine-Tuning.
+- **Erste Wahl:** Prompt Engineering. Keine Trainingsgebühr, Iterationen in Minuten, sofort rücknehmbar.
+- **Zweiter Schritt:** Fine-Tuning, wenn ein gemessener Fehler bleibt. Es braucht Beispiele, Training und neue Tests.
+- **Faustregel:** Testen Sie mehrere Prompt-Versionen mit festem Testset, bevor Sie trainieren.
+- **Oft am besten:** beides zusammen, denn auch ein Fine-Tune braucht klare Anweisungen.
+- Prompt Engineering ändert nur die Eingabe; die Modellgewichte bleiben unverändert.
+- Listenpreis GPT-5.6 Terra: 2 $ je 1M Input-Token und 12 $ je 1M Output-Token (13. Dezember 2026).
+- OpenAI akzeptiert Fine-Tuning ab 10 Beispielen und rät, mit etwa 50 guten zu beginnen.
+- Prompt-Änderungen wirken beim nächsten Aufruf. Fine-Tuning braucht Datenaufbereitung, Training und Auswertung.
+- Die Claude API bietet kein Fine-Tuning, und OpenAI stellt seinen Self-Service ein.
+- Einen Prompt nimmt man zurück, indem man den alten Text einsetzt. Bei einem Fine-Tune wechselt man zum Basismodell und testet neu.
+- Beginnen Sie mit Prompt Engineering; trainieren Sie erst, wenn trotz guter Prompts und Retrieval ein gemessener Fehler bleibt.
+- Eine bessere Anweisung braucht kein Training und dauert Minuten. Ein Modell zu trainieren braucht Beispiele, einen bezahlten oder selbst betriebenen Trainingslauf und neue Tests. Probieren Sie zuerst die günstige Option.
+- Jeder Prompt ist ein Experiment. Sie versuchen es, sehen das Ergebnis, passen die Formulierung an und versuchen es erneut. Es fällt keine Trainingsgebühr an, weil Sie das Modell nicht trainieren, nur Nutzungskosten.
+- Fine-Tuning bedeutet, ein vorhandenes Modell mit eigenen Beispielen aus Eingaben und gewünschten Ausgaben weiterzutrainieren. Volles Fine-Tuning ändert die Modellgewichte; Adapterverfahren wie LoRA frieren die Basisgewichte ein und trainieren kleine Zusatzmatrizen.
+- Fine-Tuning lohnt eine Prüfung, wenn derselbe Fehler im Testset wiederkehrt, obwohl der Prompt die Regel klar nennt. Typisch: ein fester Ausgabestil, Fachbegriffe oder eine enge Aufgabe für ein kleines Modell.
+- Bezahltes oder selbst betriebenes Training bei jedem Lauf
+- Schwerer rücknehmbar als ein Prompt: zurück zum Basismodell oder Adapter entfernen
+- Braucht gelabelte Beispiele, ab einigen Dutzend
+- Kann pro Token teurer sein als das Basismodell
+- Keine Trainingsgebühr, nur Nutzung
+- Trainingsgebühr oder GPU, plus Nutzung
+- Basismodell nutzen oder Adapter entfernen
+- Testset, wenige Beispiele
+- Gelabelte Beispiele, OpenAI: ab 10
+- Unklare Aufgabe, Format, Kontext
+- Wiederkehrende, enge Fehler
+- Neue Version beim nächsten Aufruf
+- Jede Version braucht einen Trainingslauf
+- Beim Fine-Tuning: Beginnen Sie mit etwa 50 guten Ein-/Ausgabepaaren, halten Sie ein separates Testset zurück und ergänzen Sie Daten nur, wenn das Ergebnis steigt.
+- Daten aus unordentlichen PDFs extrahieren: Beginnen Sie mit klarem Schema und wenigen Beispielen. Scheitert dasselbe Feld immer wieder, prüfen Sie Fine-Tuning für diese Dokumenttypen.
+- Support-Tickets oder Kundenfeedback klassifizieren: zuerst mit Kategoriedefinitionen und Beispielen prompten. Bei sehr hohem Volumen lohnt der Vergleich mit einem feinabgestimmten kleinen Modell.
+- Klauseln im Hausstil entwerfen: zuerst mit freigegebenen Vorlagen und Retrieval prompten. Nur bei Stilabweichungen trainieren, und jeden Entwurf fachkundig prüfen lassen.
+- Lange Forschungsartikel zusammenfassen: Ein strukturierter Prompt reicht meist für den Start. Prüfen Sie Zusammenfassungen am Original.
+- Technische Dokumente verständlich umschreiben: Few-Shot-Prompting deckt die Normalfälle ab; sammeln Sie Fehler und trainieren Sie nur bei einem Muster.
+- Beginnen Sie mit Prompt Engineering. Wenn der Wert im Testset stagniert und die Restfehler ein Muster zeigen, ergänzen Sie Fine-Tuning.
+- Für die Kosten kombinieren: Routinefälle an ein kleines oder feinabgestimmtes Modell, schwierige an ein größeres mit gutem Prompt.
+- Ein Fine-Tune ist an ein Basismodell gebunden. OpenAI schaltet Fine-Tunes zusammen mit dem Basismodell ab: bei gpt-4o und gpt-4.1 am 14. Januar 2027. Bewahren Sie Beispiele und Testset auf.
+- Prompting kostet je Aufruf. Fine-Tuning setzt vor den ersten Aufruf ein Training und kostet danach ebenfalls je Aufruf. Was günstiger ist, hängt von Volumen, Prompt-Länge und Modellpreis ab.
+- Listenpreise der Anbieter in US-Dollar je 1M Token, abgerufen am 13. Dezember 2026. Beispiel: 500 Beispiele zu 1.000 Token in 3 Durchläufen sind 1,5M Trainingstoken, also 37,50 $ bei gpt-4.1. Beim 8B-Modell von Together AI liegt das unter dem Mindestpreis, Sie zahlen 4 $. Datenarbeit ist nicht entha
+- [GPT-5.6 Sol](https://developers.openai.com/api/docs/pricing)
+- [GPT-5.6 Terra](https://developers.openai.com/api/docs/pricing)
+- [GPT-5.6 Luna](https://developers.openai.com/api/docs/pricing)
+- Input 0,20 $, Output 1,20 $
+- [OpenAI gpt-4.1](https://developers.openai.com/api/docs/pricing)
+- Training 25 $; Fine-Tune 3 $ / 12 $ (Bestandskunden)
+- [Together AI Llama 3.1 8B](https://www.together.ai/pricing)
+- Fine-Tuning 0,34 $, mindestens 4 $
+- [Together AI Llama 3.3 70B](https://www.together.ai/pricing)
+- Fine-Tuning 2,03 $, mindestens 4 $
+- Es wird trainiert, bevor gemessen wurde, was ein guter Prompt bereits leistet.
+- Testset bauen, mehrere Prompt-Versionen testen und nur für verbleibende Fehler trainieren.
+- Training mit wenigen schwachen Beispielen
+- Das Modell lernt Rauschen und scheitert an abweichenden Eingaben.
+- Nutzen Sie geprüfte, einheitliche Beispiele. OpenAI rät, mit etwa 50 zu beginnen und nur bei Verbesserung zu ergänzen.
+- Laufende Kosten vergessen
+- Die Trainingsgebühr ist budgetiert, der Preis jedes späteren Aufrufs nicht.
+- Training plus Preis je Aufruf mal Volumen rechnen und mit dem geprompteten Modell vergleichen.
+- Modellabschaltungen ignorieren
+- Das Basismodell wird abgekündigt und der Fine-Tune fällt mit ihm weg.
+- Basismodell jedes Fine-Tunes notieren, Abkündigungen verfolgen und Trainingsdaten aufbewahren.
+- Erwarten, dass Training ein schwaches Modell rettet
+- Ein zu kleines Modell bleibt auch nach dem Training zu klein.
+- Erst prüfen, ob ein größeres Modell die Aufgabe per Prompt schafft, dann ein kleineres anlernen.
+- Beginnen Sie immer mit Prompt Engineering. Es braucht kein Training und ist leicht rücknehmbar. Wechseln Sie zu Fine-Tuning nur, wenn Prompt Engineering nach wiederholten Versuchen fehlschlägt.
+- LoRA (Low-Rank Adaptation) friert die ursprünglichen Gewichte ein und trainiert kleine Zusatzmatrizen. Das senkt die Zahl trainierter Parameter stark, und der Adapter lässt sich entfernen oder tauschen.
+- Das hängt von Datenmenge, Modell und Hardware ab. Ein kleiner Adapterlauf kann in Stunden fertig sein; Beispiele zu sammeln und zu prüfen dauert meist deutlich länger.
+- Kann ich Claude oder GPT-5.6 fine-tunen?
+- Die Claude API bietet derzeit kein Fine-Tuning. OpenAIs Fine-Tuning-Preisliste nennt GPT-4.1- und GPT-4o-Modelle, nicht GPT-5.6, und ist für neue Nutzer geschlossen.
+- Was sind häufige Fallstricke?
+- Trainieren vor dem Prompt-Test, schwache Beispiele, vergessene Aufrufkosten und der Verlust des Fine-Tunes, wenn das Basismodell abgeschaltet wird.
+- Prompt Tuning, Prompt Engineering und Fine-Tuning: Was ist der Unterschied?
+- Prompt Engineering ist von Menschen geschriebener Text. Prompt Tuning trainiert Soft-Prompt-Vektoren bei eingefrorenem Modell. Fine-Tuning trainiert Gewichte oder Adapter.
+- Ist OpenAI Fine-Tuning noch verfügbar?
+- Nur eingeschränkt. Neue Self-Service-Aufträge enden am 15. Dezember 2026. Vorhandene Fine-Tunes laufen, bis ihr Basismodell abgeschaltet wird.
+- Was heißt "prompen" oder "prompten"?
+- Prompten (oft auch "prompen" geschrieben) heißt, einem KI-Modell eine Anweisung oder Eingabe zu geben, damit es antwortet. Prompt Engineering ist das gezielte Formulieren und Testen.
+- Kleines Modell trainieren oder großes prompten, um Kundenfeedback zu klassifizieren?
+- Starten Sie mit dem großen Modell per Prompt und bauen Sie ein Testset. Trainieren Sie ein kleines, wenn das große beim Volumen zu teuer ist und das kleine denselben Test besteht.
+- Welcher Ansatz ist günstiger?
+- Bei kleinem Volumen meist Prompting, weil kein Training anfällt. Bei hohem Volumen kann ein kleineres Fine-Tune-Modell je Aufruf günstiger sein. Rechnen Sie beides mit eigenen Zahlen.
+- Lässt sich Fine-Tuning rückgängig machen?
+- Ein abgeschlossenes Training lässt sich nicht zurücktrainieren, aber man kann es ablösen: Basismodell aufrufen oder den LoRA-Adapter entfernen.
+- Was passiert mit meinem Fine-Tune, wenn ein neues Basismodell erscheint?
+- Bis das alte abgeschaltet wird, nichts. Der Fine-Tune erhält die neuen Fähigkeiten nicht, dafür müsste man neu trainieren oder prompten.
+- Darf ich mit personenbezogenen Daten fine-tunen?
+- Nur mit Rechtsgrundlage und den nötigen Schutzmaßnahmen nach DSGVO. Minimieren oder entfernen Sie Personendaten vorher und fragen Sie Ihren Datenschutzbeauftragten.
+- Prompt Engineering vs RAG
+- /de/prompt-engineering/prompt-engineering-vs-rag
+- In der EU gilt die DSGVO auch für Trainingsdaten und Prompts mit Personenbezug. Lokales Training hält Daten auf eigener Hardware, erfüllt aber allein noch keine rechtlichen Pflichten. Klären Sie Rechtsgrundlage, Auftragsverarbeitung und Speicherort vorab.
+- https://developers.openai.com/api/docs/pricing
+- https://developers.openai.com/api/docs/deprecations
+- OpenAI Leitfaden zum Supervised Fine-Tuning
+- https://developers.openai.com/api/docs/guides/supervised-fine-tuning
+- Claude-Glossar: Fine-Tuning
+- https://platform.claude.com/docs/en/about-claude/glossary
+- https://www.together.ai/pricing
+- https://huggingface.co/docs/peft/main/en/conceptual_guides/lora
+- El prompt engineering cambia las instrucciones que envías; el fine-tuning cambia el modelo al seguir entrenándolo con tus ejemplos. El prompting no requiere entrenamiento y se deshace en segundos, así que pruébalo primero. El fine-tuning cuesta dinero y trabajo con datos, y la oferta está cambiando:
+- ¿Prompt o fine-tuning? Compara coste, datos, rapidez y reversibilidad con precios de lista actuales, y por qué OpenAI retira su autoservicio.
+- El prompt engineering no necesita entrenamiento y se deshace editando texto. El fine-tuning necesita datos, un entrenamiento y evaluación.
+- Agota mejores instrucciones, ejemplos y recuperación de información antes de pagar un entrenamiento.
+- Un fine-tune depende de su modelo base. Si el proveedor retira la base, el fine-tune desaparece con ella.
+- OpenAI deja de aceptar nuevos trabajos de fine-tuning de autoservicio el 15 de diciembre de 2026. La API de Claude no ofrece fine-tuning.
+- **Primera opción:** prompt engineering. Sin coste de entrenamiento, se itera en minutos y se deshace al instante.
+- **Segundo paso:** fine-tuning, si queda un fallo medido. Requiere ejemplos, entrenamiento y nuevas pruebas.
+- **Regla práctica:** prueba varias versiones del prompt con un conjunto de prueba fijo antes de entrenar.
+- **A menudo lo mejor:** ambos, porque un modelo afinado sigue necesitando instrucciones claras.
+- El prompt engineering cambia solo la entrada; los pesos del modelo no cambian.
+- Precio de lista de GPT-5.6 Terra: 2 US$ por 1M de tokens de entrada y 12 US$ por 1M de salida (13 de diciembre de 2026).
+- OpenAI admite fine-tuning a partir de 10 ejemplos y sugiere empezar con unos 50 bien hechos.
+- Los cambios de prompt actúan en la siguiente llamada. El fine-tuning añade preparación de datos, entrenamiento y evaluación.
+- La API de Claude no ofrece fine-tuning y OpenAI está retirando su servicio de autoservicio.
+- Deshacer un prompt es volver al texto anterior. Deshacer un fine-tune es volver al modelo base y probar de nuevo.
+- Prueba primero el prompt engineering; haz fine-tuning solo si queda un fallo medido tras buenos prompts y recuperación.
+- Escribir una instrucción mejor no requiere entrenar y lleva minutos. Entrenar un modelo necesita ejemplos, un entrenamiento de pago o propio y nuevas pruebas. Prueba primero la opción barata.
+- Cada prompt es un experimento. Lo pruebas, ves el output, ajustas la redacción y vuelves a intentarlo. No hay coste de entrenamiento porque no entrenas el modelo, solo pagas el uso.
+- El fine-tuning es seguir entrenando un modelo existente con tus propios ejemplos de entradas y salidas deseadas. El fine-tuning completo cambia los pesos; los métodos de adaptadores como LoRA congelan los pesos base y entrenan pequeñas matrices añadidas.
+- Valora el fine-tuning cuando el mismo fallo se repite en tu conjunto de prueba aunque el prompt indique la regla. Casos típicos: un estilo de salida fijo, terminología del sector o una tarea estrecha en un modelo pequeño.
+- Entrenamiento de pago o propio en cada ejecución
+- Más difícil de deshacer que un prompt: volver al modelo base o quitar el adaptador
+- Necesita ejemplos etiquetados, desde unas decenas
+- Puede costar más por token que el modelo base
+- Sin entrenamiento, solo uso
+- Entrenamiento o GPU propia, más uso
+- Restaurar el prompt anterior
+- Volver a la base o quitar el adaptador
+- Conjunto de prueba, pocos ejemplos
+- Ejemplos etiquetados, OpenAI: desde 10
+- Tarea poco clara, formato, contexto
+- Fallos repetidos y acotados
+- Nueva versión en la siguiente llamada
+- Cada versión requiere entrenar
+- Si haces fine-tuning: empieza con unos 50 pares entrada-salida bien hechos, reserva un conjunto de prueba aparte y añade datos solo si mejora el resultado.
+- Extraer datos de PDF desordenados: empieza con un esquema claro y pocos ejemplos. Si el mismo campo falla una y otra vez, valora el fine-tuning para esos tipos de documento.
+- Clasificar tickets o comentarios de clientes: primero un prompt con definiciones de categorías y ejemplos. Con mucho volumen, compara con un modelo pequeño afinado.
+- Redactar cláusulas con el estilo de la casa: primero plantillas aprobadas y recuperación. Entrena solo si el estilo sigue desviándose, y que una persona cualificada revise cada borrador.
+- Resumir artículos de investigación largos: un prompt estructurado suele bastar para empezar. Contrasta los resúmenes con el original.
+- Pasar documentación técnica a lenguaje claro: el prompting few-shot cubre los casos normales; reúne los fallos y entrena solo si siguen un patrón.
+- Empieza con prompt engineering. Si la puntuación en el conjunto de prueba se estanca y los fallos restantes siguen un patrón, añade fine-tuning.
+- Combina por coste: envía las peticiones rutinarias a un modelo pequeño o afinado y las difíciles a uno mayor con buen prompt.
+- Un fine-tune está ligado a un modelo base. OpenAI retira las versiones afinadas junto con su base: para gpt-4o y gpt-4.1 la fecha es el 14 de enero de 2027. Guarda tus ejemplos y tu conjunto de prueba.
+- El prompting cuesta por llamada. El fine-tuning añade un entrenamiento antes de la primera llamada y luego coste por llamada. Cuál sale más barato depende del volumen, la longitud del prompt y el precio del modelo.
+- Precios de lista actuales
+- Precios de lista de los proveedores en dólares estadounidenses por 1M de tokens, consultados el 13 de diciembre de 2026. Ejemplo: 500 ejemplos de 1.000 tokens en 3 pasadas son 1,5M de tokens de entrenamiento, 37,50 US$ con gpt-4.1. En el modelo 8B de Together AI queda por debajo del mínimo y pagas 4
+- [GPT-5.6 Sol](https://developers.openai.com/api/docs/pricing)
+- Entrada 5 US$, salida 30 US$
+- [GPT-5.6 Terra](https://developers.openai.com/api/docs/pricing)
+- Entrada 2 US$, salida 12 US$
+- [GPT-5.6 Luna](https://developers.openai.com/api/docs/pricing)
+- Entrada 0,20 US$, salida 1,20 US$
+- [OpenAI gpt-4.1](https://developers.openai.com/api/docs/pricing)
+- Entrenar 25 US$; afinado 3 / 12 US$ (clientes actuales)
+- [Together AI Llama 3.1 8B](https://www.together.ai/pricing)
+- Fine-tuning 0,34 US$, mínimo 4 US$
+- [Together AI Llama 3.3 70B](https://www.together.ai/pricing)
+- Fine-tuning 2,03 US$, mínimo 4 US$
+- Hacer fine-tuning antes de probar prompts
+- Se entrena sin haber medido lo que ya logra un buen prompt.
+- Crea un conjunto de prueba, prueba varias versiones y entrena solo para los fallos restantes.
+- Entrenar con pocos ejemplos flojos
+- El modelo aprende ruido y falla con entradas distintas.
+- Usa ejemplos coherentes y revisados. OpenAI sugiere empezar con unos 50 y añadir más solo si mejora.
+- Olvidar los costes de uso
+- Se presupuesta el entrenamiento, pero no el precio de cada llamada posterior.
+- Suma entrenamiento y precio por llamada por volumen, y compáralo con el modelo con prompt.
+- Ignorar la retirada de modelos
+- El modelo base se retira y el fine-tune deja de funcionar con él.
+- Anota la base de cada fine-tune, sigue los avisos de retirada y guarda los datos.
+- Esperar que entrenar arregle un modelo débil
+- Un modelo demasiado pequeño lo sigue siendo tras entrenar.
+- Comprueba primero que un modelo mayor resuelve la tarea con un prompt y luego enseña a uno menor.
+- Empieza siempre con prompt engineering. No requiere entrenamiento y es fácil de deshacer. Solo pasa al fine-tuning si el prompt engineering falla en intentos repetidos.
+- LoRA (adaptación de bajo rango) congela los pesos originales y entrena pequeñas matrices añadidas. Reduce mucho los parámetros entrenados y el adaptador se puede quitar o cambiar.
+- ¿Cuánto tarda el fine-tuning?
+- Depende de los datos, el modelo y el hardware. Un entrenamiento de adaptador pequeño puede acabar en horas; reunir y revisar ejemplos suele llevar mucho más.
+- ¿Puedo hacer fine-tuning de Claude o GPT-5.6?
+- La API de Claude no ofrece fine-tuning actualmente. La lista de precios de fine-tuning de OpenAI incluye modelos GPT-4.1 y GPT-4o, no GPT-5.6, y está cerrada a nuevos usuarios.
+- ¿Cuáles son los errores habituales?
+- Entrenar antes de probar prompts, usar ejemplos flojos, olvidar el precio de las llamadas y perder el fine-tune cuando se retira su modelo base.
+- ¿Qué diferencia hay entre prompt tuning, prompt engineering y fine-tuning?
+- El prompt engineering es texto escrito por personas. El prompt tuning entrena vectores de prompt con el modelo congelado. El fine-tuning entrena pesos o adaptadores.
+- ¿Sigue disponible el fine-tuning de OpenAI?
+- Solo en parte. Los nuevos trabajos de autoservicio terminan el 15 de diciembre de 2026. Los modelos afinados siguen funcionando hasta que se retire su base.
+- ¿Qué significa dar un prompt a una IA?
+- Es darle al modelo una instrucción o entrada para que genere una respuesta. El prompt engineering consiste en redactarla a propósito y probar los resultados.
+- ¿Afino un modelo pequeño o uso un prompt en uno grande para clasificar opiniones de clientes?
+- Empieza con el grande y un prompt para crear un conjunto de prueba. Afina uno pequeño si el volumen encarece el grande y el pequeño supera la misma prueba.
+- ¿Qué enfoque es más barato?
+- Con poco volumen suele ser el prompting, porque no hay entrenamiento. Con mucho volumen, un modelo pequeño afinado puede costar menos por llamada. Calcúlalo con tus cifras.
+- ¿Se puede deshacer el fine-tuning?
+- No se puede desentrenar, pero sí dejar de usarlo: vuelve a llamar al modelo base o quita el adaptador LoRA.
+- ¿Qué pasa con mi fine-tune cuando sale un nuevo modelo base?
+- Nada hasta que retiren el antiguo. El fine-tune no hereda las nuevas capacidades; habría que entrenar o ajustar el prompt otra vez.
+- ¿Puedo hacer fine-tuning con datos personales?
+- Solo con base legal y las garantías que exija la ley aplicable. Minimiza o elimina antes los datos personales y consulta a tu delegado de protección de datos.
+- Prompt Engineering vs RAG
+- /es/prompt-engineering/prompt-engineering-vs-rag
+- Las reglas sobre datos dependen de dónde estéis tú y tus usuarios y de lo que contengan los datos de entrenamiento. Revísalas antes de enviar ejemplos a un proveedor. El idioma también importa: prueba prompts y fine-tunes en cada idioma que atiendas.
+- Precios de la API de OpenAI
+- https://developers.openai.com/api/docs/pricing
+- https://developers.openai.com/api/docs/deprecations
+- Guía de fine-tuning supervisado de OpenAI
+- https://developers.openai.com/api/docs/guides/supervised-fine-tuning
+- Glosario de Claude: fine-tuning
+- https://platform.claude.com/docs/en/about-claude/glossary
+- https://www.together.ai/pricing
+- https://huggingface.co/docs/peft/main/en/conceptual_guides/lora
+- O prompt engineering muda as instruções que você envia; o fine-tuning muda o modelo ao continuar treinando-o com seus exemplos. O prompting não exige treinamento e se desfaz em segundos, então teste-o primeiro. O fine-tuning custa dinheiro e trabalho com dados, e a oferta está mudando: a OpenAI deix
+- Prompt ou fine-tuning? Compare custo, dados, velocidade e reversibilidade com preços de tabela atuais, e por que a OpenAI encerra o autoatendimento.
+- O prompt engineering não precisa de treinamento e se desfaz editando texto. O fine-tuning exige dados, treinamento e avaliação.
+- Esgote instruções melhores, exemplos e recuperação de informação antes de pagar por um treinamento.
+- Um fine-tune depende do modelo base. Se o provedor desativa a base, o fine-tune vai junto.
+- A OpenAI deixa de aceitar novos trabalhos de fine-tuning de autoatendimento em 15 de dezembro de 2026. A API do Claude não oferece fine-tuning.
+- **Primeira opção:** prompt engineering. Sem taxa de treinamento, itera em minutos e se desfaz na hora.
+- **Segundo passo:** fine-tuning, se sobrar uma falha medida. Exige exemplos, treinamento e novos testes.
+- **Regra prática:** teste várias versões do prompt com um conjunto de teste fixo antes de treinar.
+- **Muitas vezes o melhor:** os dois, pois um modelo ajustado ainda precisa de instruções claras.
+- O prompt engineering muda só a entrada; os pesos do modelo não mudam.
+- Preço de tabela do GPT-5.6 Terra: US$ 2 por 1M de tokens de entrada e US$ 12 por 1M de saída (13 de dezembro de 2026).
+- A OpenAI aceita fine-tuning a partir de 10 exemplos e sugere começar com cerca de 50 bem feitos.
+- Mudanças no prompt valem na chamada seguinte. O fine-tuning acrescenta preparação de dados, treinamento e avaliação.
+- A API do Claude não oferece fine-tuning e a OpenAI está encerrando o autoatendimento.
+- Desfazer um prompt é voltar ao texto antigo. Desfazer um fine-tune é voltar ao modelo base e testar de novo.
+- Teste primeiro o prompt engineering; faça fine-tuning só se restar uma falha medida após bons prompts e recuperação.
+- Escrever uma instrução melhor não exige treinamento e leva minutos. Treinar um modelo exige exemplos, um treinamento pago ou próprio e novos testes. Tente primeiro a opção barata.
+- Cada prompt é um experimento. Você testa, vê o output, ajusta a redação e tenta novamente. Não há taxa de treinamento porque você não treina o modelo, apenas paga o uso.
+- Fine-tuning é continuar treinando um modelo existente com seus próprios exemplos de entradas e saídas desejadas. O fine-tuning completo altera os pesos; métodos com adaptadores como o LoRA congelam os pesos base e treinam pequenas matrizes adicionais.
+- Considere o fine-tuning quando a mesma falha se repete no conjunto de teste, mesmo com a regra clara no prompt. Casos típicos: estilo de saída fixo, terminologia da área ou uma tarefa estreita em um modelo pequeno.
+- Treinamento pago ou próprio a cada execução
+- Mais difícil de desfazer que um prompt: voltar ao modelo base ou remover o adaptador
+- Exige exemplos rotulados, a partir de algumas dezenas
+- Pode custar mais por token que o modelo base
+- Treinamento ou GPU própria, mais uso
+- Restaurar o prompt antigo
+- Voltar à base ou remover o adaptador
+- Conjunto de teste, poucos exemplos
+- Exemplos rotulados, OpenAI: a partir de 10
+- Tarefa vaga, formato, contexto
+- Falhas repetidas e específicas
+- Nova versão na próxima chamada
+- Cada versão exige treinamento
+- Se fizer fine-tuning: comece com cerca de 50 pares de entrada e saída bem feitos, reserve um conjunto de teste e acrescente dados só se o resultado melhorar.
+- Extrair dados de PDFs bagunçados: comece com um esquema claro e poucos exemplos. Se o mesmo campo falha sempre, considere o fine-tuning para esses tipos de documento.
+- Classificar tickets ou feedback de clientes: primeiro um prompt com definições de categorias e exemplos. Em volume muito alto, compare com um modelo pequeno ajustado.
+- Redigir cláusulas no estilo da empresa: primeiro modelos aprovados e recuperação. Treine só se o estilo continuar desviando, e mantenha revisão por pessoa qualificada.
+- Resumir artigos de pesquisa longos: um prompt estruturado costuma bastar para começar. Confira os resumos no original.
+- Transformar documentos técnicos em linguagem simples: o prompting few-shot cobre os casos normais; junte as falhas e treine só se houver um padrão.
+- Comece com prompt engineering. Se a nota no conjunto de teste estagnar e as falhas restantes tiverem um padrão, acrescente fine-tuning.
+- Combine pelo custo: envie pedidos rotineiros a um modelo pequeno ou ajustado e os difíceis a um maior com bom prompt.
+- Um fine-tune fica preso a um modelo base. A OpenAI desativa as versões ajustadas junto com a base: para gpt-4o e gpt-4.1 a data é 14 de janeiro de 2027. Guarde os exemplos e o conjunto de teste.
+- O prompting custa por chamada. O fine-tuning acrescenta um treinamento antes da primeira chamada e depois custo por chamada. O mais barato depende do volume, do tamanho do prompt e do preço do modelo.
+- Preços de tabela dos provedores em dólares americanos por 1M de tokens, consultados em 13 de dezembro de 2026. Exemplo: 500 exemplos de 1.000 tokens em 3 passagens são 1,5M de tokens de treinamento, US$ 37,50 no gpt-4.1. No modelo 8B da Together AI fica abaixo do mínimo e você paga US$ 4. O trabalho
+- [GPT-5.6 Sol](https://developers.openai.com/api/docs/pricing)
+- Entrada US$ 5, saída US$ 30
+- [GPT-5.6 Terra](https://developers.openai.com/api/docs/pricing)
+- Entrada US$ 2, saída US$ 12
+- [GPT-5.6 Luna](https://developers.openai.com/api/docs/pricing)
+- Entrada US$ 0,20, saída US$ 1,20
+- [OpenAI gpt-4.1](https://developers.openai.com/api/docs/pricing)
+- Treino US$ 25; ajustado US$ 3 / 12 (clientes atuais)
+- [Together AI Llama 3.1 8B](https://www.together.ai/pricing)
+- Fine-tuning US$ 0,34, mínimo US$ 4
+- [Together AI Llama 3.3 70B](https://www.together.ai/pricing)
+- Fine-tuning US$ 2,03, mínimo US$ 4
+- Treina-se sem medir o que um bom prompt já entrega.
+- Monte um conjunto de teste, experimente várias versões e treine só para as falhas restantes.
+- Treinar com poucos exemplos fracos
+- O modelo aprende ruído e falha com entradas diferentes.
+- Use exemplos consistentes e revisados. A OpenAI sugere começar com cerca de 50 e ampliar só se melhorar.
+- Esquecer os custos de uso
+- O treinamento é orçado, mas não o preço de cada chamada depois.
+- Some treinamento e preço por chamada vezes volume, e compare com o modelo com prompt.
+- Ignorar a desativação de modelos
+- O modelo base é descontinuado e o fine-tune para junto.
+- Registre a base de cada fine-tune, acompanhe os avisos e guarde os dados.
+- Esperar que o treinamento salve um modelo fraco
+- Um modelo pequeno demais continua pequeno depois do treinamento.
+- Primeiro veja se um modelo maior resolve a tarefa com um prompt; depois ensine um menor.
+- Comece sempre com prompt engineering. Não exige treinamento e é fácil de desfazer. Só passe para fine-tuning se o prompt engineering falhar em tentativas repetidas.
+- O LoRA (adaptação de baixo posto) congela os pesos originais e treina pequenas matrizes adicionais. Isso reduz muito os parâmetros treinados, e o adaptador pode ser removido ou trocado.
+- Depende dos dados, do modelo e do hardware. Um treinamento de adaptador pequeno pode terminar em horas; reunir e revisar exemplos costuma demorar bem mais.
+- Posso fazer fine-tuning do Claude ou do GPT-5.6?
+- A API do Claude não oferece fine-tuning atualmente. A tabela de fine-tuning da OpenAI traz modelos GPT-4.1 e GPT-4o, não o GPT-5.6, e está fechada a novos usuários.
+- Quais são as armadilhas comuns?
+- Treinar antes de testar prompts, usar exemplos fracos, esquecer o preço das chamadas e perder o fine-tune quando a base é desativada.
+- Qual a diferença entre prompt tuning, prompt engineering e fine-tuning?
+- Prompt engineering é texto escrito por pessoas. Prompt tuning treina vetores de prompt com o modelo congelado. Fine-tuning treina pesos ou adaptadores.
+- O fine-tuning da OpenAI ainda está disponível?
+- Só em parte. Novos trabalhos de autoatendimento terminam em 15 de dezembro de 2026. Modelos ajustados seguem ativos até a base ser desativada.
+- O que significa dar um prompt a uma IA?
+- É dar ao modelo uma instrução ou entrada para que ele gere uma resposta. Prompt engineering é escrevê-la de propósito e testar os resultados.
+- Ajusto um modelo pequeno ou uso um prompt em um grande para classificar feedback de clientes?
+- Comece com o grande e um prompt para montar um conjunto de teste. Ajuste um pequeno se o volume encarecer o grande e o pequeno passar no mesmo teste.
+- Qual abordagem é mais barata?
+- Em baixo volume, normalmente o prompting, pois não há treinamento. Em alto volume, um modelo pequeno ajustado pode custar menos por chamada. Calcule com seus números.
+- Dá para desfazer o fine-tuning?
+- Não dá para destreinar, mas dá para parar de usar: volte a chamar o modelo base ou remova o adaptador LoRA.
+- O que acontece com meu fine-tune quando surge um novo modelo base?
+- Nada até o antigo ser desativado. O fine-tune não ganha as novas capacidades; seria preciso treinar ou ajustar o prompt de novo.
+- Posso fazer fine-tuning com dados pessoais?
+- Só com base legal e as salvaguardas da lei aplicável, como a LGPD. Minimize ou remova dados pessoais antes e consulte o encarregado de dados.
+- Prompt Engineering vs RAG
+- /pt/prompt-engineering/prompt-engineering-vs-rag
+- No Brasil, a LGPD vale para dados pessoais em prompts e em conjuntos de treinamento, e a ANPD fiscaliza. Defina a base legal, o local de armazenamento e o contrato com o provedor antes de enviar exemplos. Teste prompts e fine-tunes em português do Brasil.
+- https://developers.openai.com/api/docs/pricing
+- Descontinuações da OpenAI
+- https://developers.openai.com/api/docs/deprecations
+- Guia de fine-tuning supervisionado da OpenAI
+- https://developers.openai.com/api/docs/guides/supervised-fine-tuning
+- Glossário do Claude: fine-tuning
+- https://platform.claude.com/docs/en/about-claude/glossary
+- https://www.together.ai/pricing
+- https://huggingface.co/docs/peft/main/en/conceptual_guides/lora
+- Le prompt engineering modifie les instructions envoyées ; le fine-tuning modifie le modèle en poursuivant son entraînement sur vos exemples. Le prompting n\'exige aucun entraînement et s\'annule en quelques secondes : commencez par là. Le fine-tuning coûte de l\'argent et du travail sur les données,
+- Prompt ou fine-tuning ? Coût, données, rapidité et réversibilité avec les tarifs actuels, et pourquoi OpenAI arrête son fine-tuning en libre-service.
+- Le prompt engineering ne demande aucun entraînement et s\'annule en modifiant un texte. Le fine-tuning demande des données, un entraînement et une évaluation.
+- Épuisez d\'abord les meilleures instructions, les exemples et la recherche documentaire avant de payer un entraînement.
+- Un bon prompt peut éviter les frais d\'un entraînement.
+- Un modèle fine-tuné dépend de son modèle de base. Si le fournisseur retire la base, le fine-tune disparaît avec elle.
+- OpenAI cesse d\'accepter les nouvelles tâches de fine-tuning en libre-service le 15 décembre 2026. L\'API Claude ne propose pas de fine-tuning.
+- **Premier choix :** prompt engineering. Aucun frais d\'entraînement, itérations en minutes, annulable aussitôt.
+- **Deuxième étape :** le fine-tuning, si un échec mesuré persiste. Il faut des exemples, un entraînement et de nouveaux tests.
+- **Règle pratique :** testez plusieurs versions du prompt sur un jeu de test fixe avant d\'entraîner.
+- **Souvent le mieux :** les deux, car un modèle fine-tuné a toujours besoin d\'instructions claires.
+- Le prompt engineering ne change que l\'entrée ; les poids du modèle restent intacts.
+- Tarif de GPT-5.6 Terra : 2 $ par million de jetons en entrée et 12 $ en sortie (13 décembre 2026).
+- OpenAI accepte le fine-tuning dès 10 exemples et conseille de commencer avec environ 50 exemples soignés.
+- Une modification de prompt agit dès l\'appel suivant. Le fine-tuning ajoute préparation des données, entraînement et évaluation.
+- L\'API Claude ne propose pas de fine-tuning et OpenAI retire son libre-service.
+- Annuler un prompt revient à remettre l\'ancien texte. Annuler un fine-tune revient au modèle de base, à tester de nouveau.
+- Essayez d\'abord le prompt engineering ; ne fine-tunez que si un échec mesuré persiste après de bons prompts et de la recherche documentaire.
+- Rédiger une meilleure instruction ne demande aucun entraînement et prend quelques minutes. Entraîner un modèle exige des exemples, un entraînement payant ou maison et de nouveaux tests. Essayez d\'abord l\'option bon marché.
+- Chaque prompt est une expérience. Vous essayez, observez le résultat, affinez la formulation et réessayez. Aucun frais d\'entraînement, puisque vous n\'entraînez pas le modèle : seul l\'usage est facturé.
+- Le fine-tuning consiste à poursuivre l\'entraînement d\'un modèle existant avec vos propres exemples d\'entrées et de sorties souhaitées. Le fine-tuning complet modifie les poids ; les méthodes à adaptateurs comme LoRA gèlent les poids de base et entraînent de petites matrices ajoutées.
+- Envisagez le fine-tuning quand le même échec revient sur votre jeu de test alors que le prompt énonce la règle. Cas typiques : un style de sortie fixe, une terminologie métier ou une tâche étroite pour un petit modèle.
+- Coûteux : un entraînement payant ou maison à chaque fois
+- Lent : préparation des données, entraînement et évaluation
+- Plus difficile à annuler qu\'un prompt : revenir au modèle de base ou retirer l\'adaptateur
+- Demande des exemples étiquetés, à partir de quelques dizaines
+- L\'inférence peut coûter plus cher par jeton que le modèle de base
+- Aucun entraînement, usage seul
+- Entraînement ou GPU, plus usage
+- Remettre l\'ancien prompt
+- Revenir à la base ou retirer l\'adaptateur
+- Jeu de test, quelques exemples
+- Exemples étiquetés, OpenAI : dès 10
+- Tâche floue, format, contexte
+- Nouvelle version à l\'appel suivant
+- Chaque version exige un entraînement
+- En cas de fine-tuning : commencez avec environ 50 paires entrée-sortie soignées, gardez un jeu de test séparé et n\'ajoutez des données que si le score progresse.
+- Extraire des données de PDF désordonnés : commencez par un schéma clair et quelques exemples. Si le même champ échoue sans cesse, envisagez le fine-tuning sur ces types de documents.
+- Classer des tickets ou des retours clients : d\'abord un prompt avec définitions des catégories et exemples. À très gros volume, comparez avec un petit modèle fine-tuné.
+- Rédiger des clauses au style maison : d\'abord des modèles validés et la recherche documentaire. N\'entraînez que si le style dérive encore, avec relecture par une personne qualifiée.
+- Résumer de longs articles scientifiques : un prompt structuré suffit souvent pour démarrer. Vérifiez les résumés sur l\'original.
+- Simplifier des documents techniques : le few-shot couvre les cas courants ; rassemblez les échecs et n\'entraînez que s\'ils ont un motif commun.
+- Commencez par le prompt engineering. Si le score sur le jeu de test stagne et que les échecs restants ont un motif commun, ajoutez le fine-tuning.
+- Combinez pour les coûts : confiez les demandes courantes à un petit modèle ou fine-tuné, les difficiles à un plus grand bien prompté.
+- Un fine-tune est lié à un modèle de base. OpenAI retire les versions fine-tunées avec leur base : pour gpt-4o et gpt-4.1, c\'est le 14 janvier 2027. Conservez vos exemples et votre jeu de test.
+- Le prompting se paie à l\'appel. Le fine-tuning ajoute un entraînement avant le premier appel, puis des coûts par appel. Le moins cher dépend du volume, de la longueur du prompt et du tarif du modèle.
+- Tarifs publics des fournisseurs en dollars américains par million de jetons, relevés le 13 décembre 2026. Exemple : 500 exemples de 1 000 jetons sur 3 passes font 1,5M de jetons d\'entraînement, soit 37,50 $ sur gpt-4.1. Sur le modèle 8B de Together AI, on reste sous le minimum et l\'on paie 4 $. Le
+- Prix par million de jetons
+- [GPT-5.6 Sol](https://developers.openai.com/api/docs/pricing)
+- Prix par million de jetons
+- [GPT-5.6 Terra](https://developers.openai.com/api/docs/pricing)
+- Prix par million de jetons
+- [GPT-5.6 Luna](https://developers.openai.com/api/docs/pricing)
+- Prix par million de jetons
+- Entrée 0,20 $, sortie 1,20 $
+- [OpenAI gpt-4.1](https://developers.openai.com/api/docs/pricing)
+- Prix par million de jetons
+- Entraînement 25 $ ; affiné 3 / 12 $ (clients actuels)
+- [Together AI Llama 3.1 8B](https://www.together.ai/pricing)
+- Prix par million de jetons
+- Fine-tuning 0,34 $, minimum 4 $
+- [Together AI Llama 3.3 70B](https://www.together.ai/pricing)
+- Prix par million de jetons
+- Fine-tuning 2,03 $, minimum 4 $
+- On entraîne sans avoir mesuré ce qu\'un bon prompt obtient déjà.
+- Créez un jeu de test, essayez plusieurs versions et n\'entraînez que pour les échecs restants.
+- Entraîner sur quelques exemples faibles
+- Le modèle apprend du bruit et échoue sur des entrées différentes.
+- Utilisez des exemples cohérents et vérifiés. OpenAI conseille d\'en prendre environ 50 au départ, puis d\'en ajouter si les résultats progressent.
+- Oublier les coûts d\'usage
+- L\'entraînement est budgété, pas le prix de chaque appel ensuite.
+- Additionnez entraînement et prix par appel multiplié par le volume, puis comparez au modèle prompté.
+- Ignorer le retrait des modèles
+- Le modèle de base est retiré et le fine-tune cesse de fonctionner avec lui.
+- Notez la base de chaque fine-tune, suivez les annonces de retrait et gardez les données.
+- Attendre de l\'entraînement qu\'il sauve un modèle faible
+- Un modèle trop petit le reste après entraînement.
+- Vérifiez d\'abord qu\'un plus grand modèle réussit avec un prompt, puis formez un plus petit.
+- Commencez toujours par le prompt engineering. Il ne demande aucun entraînement et s\'annule facilement. Ne passez au fine-tuning que si le prompt engineering échoue après plusieurs tentatives.
+- Qu\'est-ce que le fine-tuning LoRA ?
+- LoRA (adaptation de rang faible) gèle les poids d\'origine et entraîne de petites matrices ajoutées. Le nombre de paramètres entraînés chute fortement et l\'adaptateur peut être retiré ou remplacé.
+- Un service cloud est plus simple et rapide. Local (Ollama, PEFT) offre plus de contrôle et de confidentialité.
+- Cela dépend des données, du modèle et du matériel. Un petit entraînement d\'adaptateur peut se terminer en quelques heures ; réunir et vérifier les exemples prend souvent bien plus longtemps.
+- L\'API Claude ne propose pas de fine-tuning actuellement. La liste de fine-tuning d\'OpenAI contient des modèles GPT-4.1 et GPT-4o, pas GPT-5.6, et elle est fermée aux nouveaux utilisateurs.
+- Entraîner avant de tester les prompts, utiliser des exemples faibles, oublier le prix des appels et perdre le fine-tune quand sa base est retirée.
+- Quelle différence entre prompt tuning, prompt engineering et fine-tuning ?
+- Le prompt engineering est un texte écrit par des personnes. Le prompt tuning entraîne des vecteurs de prompt, modèle gelé. Le fine-tuning entraîne les poids ou des adaptateurs.
+- Le fine-tuning d\'OpenAI est-il encore disponible ?
+- En partie seulement. Les nouvelles tâches en libre-service s\'arrêtent le 15 décembre 2026. Les modèles fine-tunés fonctionnent jusqu\'au retrait de leur base.
+- Que signifie « prompter » une IA ?
+- Prompter, c\'est donner au modèle une instruction ou une entrée pour qu\'il réponde. Le prompt engineering consiste à la rédiger volontairement et à tester les résultats.
+- Faut-il fine-tuner un petit modèle ou prompter un grand pour classer des retours clients ?
+- Commencez par le grand avec un prompt et bâtissez un jeu de test. Fine-tunez un petit si le volume rend le grand trop cher et que le petit réussit le même test.
+- Quelle approche coûte le moins ?
+- À faible volume, souvent le prompting, faute d\'entraînement. À fort volume, un petit modèle fine-tuné peut coûter moins par appel. Calculez avec vos chiffres.
+- Peut-on annuler un fine-tuning ?
+- On ne peut pas désentraîner, mais on peut cesser de l\'utiliser : rappelez le modèle de base ou retirez l\'adaptateur LoRA.
+- Que devient mon fine-tune quand un nouveau modèle de base sort ?
+- Rien jusqu\'au retrait de l\'ancien. Le fine-tune n\'hérite pas des nouvelles capacités ; il faudrait réentraîner ou revoir le prompt.
+- Puis-je fine-tuner sur des données personnelles ?
+- Seulement avec une base légale et les garanties du RGPD. Réduisez ou supprimez d\'abord les données personnelles et consultez votre DPO.
+- Prompt Engineering vs RAG
+- /fr/prompt-engineering/prompt-engineering-vs-rag
+- Dans l\'Union européenne, le RGPD s\'applique aux données personnelles présentes dans les prompts et les jeux d\'entraînement, et la CNIL publie des recommandations sur l\'IA. Un entraînement local garde les données sur votre matériel, sans suffire à lui seul à la conformité.
+- https://developers.openai.com/api/docs/pricing
+- Retraits annoncés par OpenAI
+- https://developers.openai.com/api/docs/deprecations
+- Guide OpenAI du fine-tuning supervisé
+- https://developers.openai.com/api/docs/guides/supervised-fine-tuning
+- Glossaire Claude : fine-tuning
+- https://platform.claude.com/docs/en/about-claude/glossary
+- https://www.together.ai/pricing
+- https://huggingface.co/docs/peft/main/en/conceptual_guides/lora
+- プロンプトエンジニアリングは送る指示を変え、ファインチューニングは自分の例でモデルを追加学習させて中身を変えます。プロンプトは学習が不要で数秒で元に戻せるため、まずこちらを試します。ファインチューニングには費用とデータ作業がかかり、提供状況も変化しています。OpenAIは2026年12月15日にセルフサービスの新規ジョブ受付を終了します。
+- プロンプトか追加学習か。費用・データ・速さ・戻しやすさを最新の定価で比較し、OpenAIがセルフサービス型の受付を終える理由やよくある質問も解説します。
+- プロンプトは学習不要で、文章を直せば元に戻せます。ファインチューニングはデータ、学習、評価が必要です。
+- 学習に費用をかける前に、指示の改善、例の追加、検索の活用を出し切ります。
+- 良いプロンプトで済めば、学習の費用はかかりません。
+- ファインチューニングしたモデルはベースモデルに依存し、ベースが終了すると一緒に使えなくなります。
+- OpenAIは2026年12月15日にセルフサービス型ファインチューニングの新規受付を終了します。Claude APIにはファインチューニング機能がありません。
+- **第一選択：** プロンプトエンジニアリング。学習費用なし、数分で改善、すぐ戻せます。
+- **次の一手：** 測定した失敗が残る場合のファインチューニング。例、学習、再テストが必要です。
+- **目安：** 学習の前に、固定したテストセットで複数のプロンプトを比べます。
+- **多くの場合の最適解：** 併用。学習済みモデルにも明確な指示が必要です。
+- プロンプトエンジニアリングが変えるのは入力だけで、モデルの重みは変わりません。
+- GPT-5.6 Terraの定価：入力100万トークンあたり2ドル、出力12ドル（2026年12月13日時点）。
+- OpenAIは10例から受け付け、まず質の高い約50例で始めることを勧めています。
+- プロンプトの変更は次の呼び出しから反映されます。ファインチューニングにはデータ準備、学習、評価が加わります。
+- Claude APIにファインチューニングはなく、OpenAIもセルフサービスを終了します。
+- プロンプトは元の文章に戻すだけ。ファインチューニングはベースモデルに戻して再テストします。
+- まずプロンプトエンジニアリングを試し、良いプロンプトと検索を使っても測定上の失敗が残る場合にだけファインチューニングします。
+- 指示の書き直しは学習不要で数分でできます。モデルの学習には例、有料または自前の学習、新たなテストが必要です。まず安い方法を試してください。
+- すべてのプロンプトは実験です。試して、結果を見て、表現を調整して、再度試します。モデルを訓練しないため学習費用はかからず、利用料のみです。
+- ファインチューニングは、入力と望ましい出力の例を使って既存モデルを追加学習させることです。全体の学習は重みそのものを変え、LoRAなどのアダプター方式は元の重みを固定して小さな行列だけを学習します。
+- プロンプトでルールを明示しても同じ失敗がテストセットで繰り返すときに検討します。固定の出力形式、専門用語、小型モデルに任せる狭いタスクが典型です。
+- プロンプトより戻しにくい：ベースモデルに切り替えるかアダプターを外す
+- ファインチューニングする場合：質の高い入出力ペア約50件から始め、テストセットは別に保持し、成績が上がる場合だけデータを増やします。
+- 乱雑なPDFからのデータ抽出：明確なスキーマと数例から始めます。同じ項目が繰り返し失敗するなら、その文書種類でのファインチューニングを検討します。
+- 問い合わせや顧客の声の分類：まず分類の定義と例を付けたプロンプト。件数が非常に多い場合は、学習させた小型モデルと比較します。
+- 社内文体の条項作成：まず承認済みひな形と検索。文体のぶれが残る場合だけ学習し、必ず有資格者が確認します。
+- 長い研究論文の要約：項目を指定したプロンプトで十分に始められます。要約は原文と照合します。
+- 技術文書を平易にする：few-shotで通常の例は対応できます。失敗を集め、共通点がある場合だけ学習します。
+- まずプロンプトエンジニアリングから始めます。テストセットの成績が頭打ちで残る失敗に共通点があれば、ファインチューニングを追加します。
+- 費用面の組み合わせ：定型の依頼は小型または学習済みモデルへ、難しい依頼はプロンプトを整えた大型モデルへ回します。
+- ファインチューニング結果は一つのベースモデルに結び付きます。OpenAIは学習済みモデルをベースと同時に終了し、gpt-4oとgpt-4.1系は2027年1月14日です。例とテストセットは保管しておきましょう。
+- プロンプトは呼び出しごとの費用です。ファインチューニングは最初の呼び出し前の学習と、その後の利用料がかかります。どちらが安いかは件数、プロンプトの長さ、モデル単価で決まります。
+- 各社の定価（米ドル、100万トークンあたり）。2026年12月13日に確認。例：1,000トークンの例500件を3回学習すると150万トークンで、gpt-4.1では37.50ドル。Together AIの8Bモデルでは最低料金を下回るため4ドルです。データ作業の費用は含みません。
+- [GPT-5.6 Sol](https://developers.openai.com/api/docs/pricing)
+- [GPT-5.6 Terra](https://developers.openai.com/api/docs/pricing)
+- [GPT-5.6 Luna](https://developers.openai.com/api/docs/pricing)
+- [OpenAI gpt-4.1](https://developers.openai.com/api/docs/pricing)
+- [Together AI Llama 3.1 8B](https://www.together.ai/pricing)
+- [Together AI Llama 3.3 70B](https://www.together.ai/pricing)
+- 良いプロンプトでどこまでできるか測らずに学習を始めてしまいます。
+- テストセットを作り、複数の版を試し、残る失敗だけを学習の対象にします。
+- 一貫性を確認した例を使います。OpenAIは約50例から始め、改善する場合に増やすことを勧めています。
+- 学習費は予算化しても、その後の呼び出し単価が抜けます。
+- 学習費に単価×利用量を加え、プロンプトで動くモデルと比較します。
+- ベースモデルが廃止され、学習結果も使えなくなります。
+- 各学習のベースを記録し、廃止予告を確認し、学習データを残します。
+- 大型モデルがプロンプトで解けるか確認してから、小型モデルに教えます。
+- 常にプロンプトエンジニアリングから始めてください。学習が不要で、すぐ戻せます。何度も失敗した場合のみファインチューニングしてください。
+- LoRA（低ランク適応）は元の重みを固定し、追加した小さな行列だけを学習します。学習するパラメータが大幅に減り、アダプターは外したり差し替えたりできます。
+- クラウドサービスは簡単で速い。ローカル（Ollama、PEFT）はコントロールとプライバシーを提供します。
+- データ量、モデル、ハードウェアで決まります。小さなアダプター学習は数時間で終わることもありますが、例の収集と確認の方が長くかかるのが一般的です。
+- Claude APIは現在ファインチューニングを提供していません。OpenAIの料金表にあるのはGPT-4.1とGPT-4o系でGPT-5.6はなく、新規利用者は受け付けていません。
+- プロンプトを試す前に学習すること、質の低い例を使うこと、利用料を忘れること、ベースモデル終了で学習結果を失うことです。
+- プロンプトチューニング、プロンプトエンジニアリング、ファインチューニングの違いは？
+- プロンプトエンジニアリングは人が書く指示文です。プロンプトチューニングはモデルを固定してソフトプロンプトのベクトルを学習します。ファインチューニングは重みやアダプターを学習します。
+- OpenAIのファインチューニングはまだ使えますか？
+- 一部のみです。セルフサービスの新規ジョブは2026年12月15日で終了します。既存の学習済みモデルはベースが終了するまで動作します。
+- モデルに指示や入力を与えて応答を生成させることです。意図して書き、結果を検証するのがプロンプトエンジニアリングです。
+- 顧客の声の分類は、小型モデルを学習させるべきか大型モデルにプロンプトすべきか？
+- まず大型モデルにプロンプトを与えてテストセットを作ります。件数が多く高くつき、小型が同じテストに合格するなら小型を学習させます。
+- 件数が少なければ学習が不要なプロンプトが一般的です。多い場合は学習させた小型モデルの単価が下回ることもあります。自分の数字で計算してください。
+- 学習を巻き戻すことはできませんが、使うのをやめられます。ベースモデルを呼び出すか、LoRAアダプターを外します。
+- 新しいベースモデルが出たら学習結果はどうなりますか？
+- 古いベースが終了するまで変わりません。新しい能力は引き継がれないため、再学習かプロンプトの見直しが必要です。
+- 個人情報保護法など適用される法令に沿う場合のみです。先に個人情報を最小化または削除し、担当部門に確認してください。
+- /ja/prompt-engineering/prompt-engineering-vs-rag
+- 日本では、学習データやプロンプトに個人情報が含まれる場合は個人情報保護法の確認が必要です。経済産業省と総務省はAI事業者ガイドラインを公表しています。提供事業者にデータを送る前に、利用目的と保存場所を確認してください。
+- https://developers.openai.com/api/docs/pricing
+- https://developers.openai.com/api/docs/deprecations
+- https://developers.openai.com/api/docs/guides/supervised-fine-tuning
+- https://platform.claude.com/docs/en/about-claude/glossary
+- https://www.together.ai/pricing
+- https://huggingface.co/docs/peft/main/en/conceptual_guides/lora
+- Prompt工程改变你发送的指令；微调则用你的示例继续训练模型，改变模型本身。Prompt无需训练，几秒钟即可撤销，应当先尝试。微调需要费用和数据工作，服务供应情况也在变化：OpenAI自2026年12月15日起不再接受新的自助微调任务。
+- 用Prompt还是微调？按当前标价比较成本、数据、速度与可撤销性，并说明OpenAI为何停止自助微调，附决策步骤、常见错误与常见问题解答。
+- Prompt工程：无需训练，改文字即可撤销。微调：需要数据、训练和评估
+- 先在固定测试集上比较多个Prompt版本，仅在失败反复出现时微调
+- 维护成本：微调模型依赖基础模型，基础模型下线时它也随之下线
+- OpenAI自2026年12月15日起不再接受新的自助微调任务；Claude API不提供微调
+- 改进AI输出有两种方式：更好地提问（Prompt工程）或改变模型本身（微调）。Prompt工程无训练费、见效快、可撤销。微调需要训练费用和数据工作，更难撤销。大多数团队应该先优化Prompt，只有在系统性失败时才考虑微调。
+- Prompt工程无训练费（按调用计费）；微调另需训练费或自有GPU
+- GPT-5.6 Terra标价：每100万输入token 2美元，输出12美元（2026年12月13日）
+- 所需数据：OpenAI微调最少10个示例，建议先用约50个高质量示例
+- 可逆性：Prompt改回原文即可；微调需切回基础模型或移除适配器
+- Claude API不提供微调，OpenAI正在停止自助微调
+- 先尝试Prompt工程；只有在优质Prompt和检索之后仍有可测量的失败时才微调。
+- 写更清晰的指令无需训练，几分钟即可完成。训练模型需要示例、付费或自建的训练以及重新测试。先选便宜的方案。
+- 选错方向会浪费工程时间和训练费用。本指南帮您按成本、数据和可撤销性做出决定。
+- 每个Prompt都是实验。您尝试、观察、调整、重复。Prompt工程没有训练费，因为您没有训练任何东西，只需支付调用费用。结果在秒级甚至毫秒级显示。
+- 微调是用你的输入-输出示例继续训练现有模型。完整微调会改变模型权重；LoRA等适配器方法冻结基础权重，只训练新增的小矩阵。
+- 当Prompt已写明规则、测试集上同样的错误仍反复出现时，可考虑微调。典型情况：固定的输出格式、专业术语，或让小模型完成狭窄任务。
+- 可逆性：比Prompt难撤销，需切回基础模型或移除适配器
+- **第4步：您有高质量标注示例吗？** 先准备约50个输入-输出对，并另留测试集。
+- **第5步：算清总成本。** 训练费加上按调用量计算的费用，再与只用Prompt的方案比较。
+- **第6步：选择基础设施。** 云端服务求快和简单；本地开源工具（如Hugging Face PEFT）求数据控制和成本可控。
+- 微调之前，先在固定测试集上再比较几个Prompt版本。
+- **金融合规报告**——假设某银行的生成结果在固定格式上反复出错。解决方案：先改Prompt并用结构化输出校验；仍失败时再评估微调。内容须由合规人员复核。
+- **医学辅助文本**——假设通用模型在某些专业术语上反复出错。解决方案：先用检索提供可靠资料；微调仅作补充，且所有输出须由医务人员复核，不能替代诊断。
+- **渐进式微调：** 先用优秀的Prompt配合基础模型。当Prompt不再带来改进时再微调，然后继续优化Prompt
+- 微调模型绑定特定基础模型。OpenAI会随基础模型一起下线微调版本：gpt-4o与gpt-4.1为2027年1月14日。请保存示例和测试集。
+- 各供应商公开标价（美元，每100万token），2026年12月13日查阅。示例：500个1000token的示例训练3轮为150万训练token，gpt-4.1上为37.50美元；在Together AI的8B模型上低于最低收费，支付4美元。不含数据整理费用。
+- [GPT-5.6 Sol](https://developers.openai.com/api/docs/pricing)
+- [GPT-5.6 Terra](https://developers.openai.com/api/docs/pricing)
+- [GPT-5.6 Luna](https://developers.openai.com/api/docs/pricing)
+- [OpenAI gpt-4.1](https://developers.openai.com/api/docs/pricing)
+- [Together AI Llama 3.1 8B](https://www.together.ai/pricing)
+- [Together AI Llama 3.3 70B](https://www.together.ai/pricing)
+- 还没测量好Prompt能达到什么水平就开始花钱训练。
+- 建立测试集，尝试多个Prompt版本，只针对剩余错误微调。
+- 先确认更大的模型能用Prompt完成任务，再尝试教会较小的模型。
+- 优先选择Prompt工程。它无需训练、见效快、可撤销。仅当同样的失败在测试集上反复出现时才考虑微调。
+- 训练按token计费：gpt-4.1每100万训练token 25美元（仅现有用户），Together AI上Llama 3.1 8B为0.34美元、最低4美元。数据整理的人力通常另算。
+- 取决于数据量、模型和硬件。小型适配器训练可能几小时完成，收集和核对示例通常耗时更长。
+- 无法让训练过的权重“忘记”，但可以停用：改回调用基础模型，或移除LoRA适配器。
+- LoRA冻结原始权重，只训练新增的小矩阵，可训练参数大幅减少，适配器可移除或更换；完全微调直接修改权重。
+- 云端服务：更简单快速，适合团队需要快速结果时。本地：更多控制、隐私、成本预测，需要ML基础设施和工程师。
+- 《数据安全法》和《个人信息保护法》对重要数据和个人信息的处理与出境有要求，部分主体须境内存储。请在发送数据前请法务确认适用规则。
+- 整理自己的真实示例、使用现有数据集或请标注人员。一致性和质量比数量重要。
+- 部分平台和开源工具支持，但通常先改进数据和Prompt更有效。
+- Claude API目前不提供微调。OpenAI的微调价目表只有GPT-4.1和GPT-4o系列，没有GPT-5.6，且不对新用户开放。
+- 未测试Prompt就训练、示例质量差、忽略调用费用，以及基础模型下线时失去微调结果。
+- Prompt调优、Prompt工程和微调有什么区别？
+- Prompt工程是人写的指令。Prompt调优（prompt tuning）在冻结模型的情况下训练软提示向量。微调训练权重或适配器。
+- 仅部分可以。新的自助任务在2026年12月15日停止；已有微调模型可运行到其基础模型下线。
+- 就是给模型一条指令或输入让它作答。有目的地编写并测试结果，就是Prompt工程。
+- 分类客户反馈，应微调小模型还是给大模型写Prompt？
+- 先用大模型加Prompt并建立测试集。若调用量使大模型太贵，且小模型通过同一测试，再微调小模型。
+- 《数据安全法》和《个人信息保护法》规定了数据处理与出境要求。关键信息基础设施运营者以及处理个人信息达到规定数量的处理者应当境内存储个人信息；具体是否适用请咨询法律顾问。
+- - 发送示例前确认数据分类、合法依据和服务提供方所在地
+- - 需要时使用境内基础设施和可在本地部署的模型，并记录合规措施
+- - 金融、医疗、法律数据可能另有保密和行业要求，本文不构成法律意见
+- https://developers.openai.com/api/docs/pricing
+- https://developers.openai.com/api/docs/deprecations
+- https://developers.openai.com/api/docs/guides/supervised-fine-tuning
+- https://platform.claude.com/docs/en/about-claude/glossary
+- https://www.together.ai/pricing
+- https://huggingface.co/docs/peft/main/en/conceptual_guides/lora
+- Prompt engineering은 보내는 지시를 바꾸고, fine-tuning은 자신의 예시로 모델을 추가 학습시켜 모델 자체를 바꿉니다. 프롬프트는 학습이 필요 없고 몇 초 만에 되돌릴 수 있으므로 먼저 시도하십시오. Fine-tuning에는 비용과 데이터 작업이 들며 제공 상황도 바뀌고 있습니다. OpenAI는 2026년 12월 15일부터 셀프서비스 신규 작업을 받지 않습니다.
+- 프롬프트와 fine-tuning 중 무엇을 선택할까요? 최신 정가로 비용, 데이터, 속도, 되돌리기를 비교하고 OpenAI가 셀프서비스를 종료하는 배경을 설명합니다.
+- Prompt engineering은 학습이 필요 없고 글을 고치면 되돌릴 수 있습니다. Fine-tuning은 데이터, 학습, 평가가 필요합니다.
+- 학습 비용을 내기 전에 더 나은 지시, 예시, 검색 활용을 먼저 다 시도하십시오.
+- Fine-tuning된 모델은 기본 모델에 의존합니다. 기본 모델이 종료되면 함께 사라집니다.
+- OpenAI는 2026년 12월 15일부터 셀프서비스 fine-tuning 신규 작업을 받지 않습니다. Claude API는 fine-tuning을 제공하지 않습니다.
+- **첫 번째 선택:** prompt engineering. 학습 비용이 없고, 몇 분 만에 고치며, 즉시 되돌립니다.
+- **두 번째 단계:** 측정된 실패가 남을 때 fine-tuning. 예시, 학습, 재테스트가 필요합니다.
+- **원칙:** 학습 전에 고정된 테스트 세트로 여러 프롬프트 버전을 비교하십시오.
+- **대개 최선:** 병행. 학습된 모델에도 명확한 지시가 필요합니다.
+- Prompt engineering은 입력만 바꾸며 모델 가중치는 그대로입니다.
+- GPT-5.6 Terra 정가: 입력 100만 토큰당 2달러, 출력 12달러 (2026년 12월 13일 기준).
+- OpenAI는 예시 10개부터 받으며, 잘 만든 약 50개로 시작할 것을 권합니다.
+- 프롬프트 변경은 다음 호출부터 적용됩니다. Fine-tuning은 데이터 준비, 학습, 평가가 더해집니다.
+- Claude API는 fine-tuning을 제공하지 않으며 OpenAI는 셀프서비스를 종료합니다.
+- 프롬프트는 이전 글로 되돌리면 됩니다. Fine-tuning은 기본 모델로 바꾼 뒤 다시 테스트해야 합니다.
+- 먼저 prompt engineering을 시도하고, 좋은 프롬프트와 검색을 써도 측정된 실패가 남을 때만 fine-tuning하십시오.
+- 더 나은 지시를 쓰는 일은 학습 없이 몇 분이면 됩니다. 모델 학습에는 예시, 유료 또는 자체 학습, 새 테스트가 필요합니다. 저렴한 방법을 먼저 시도하십시오.
+- 모든 prompt는 실험입니다. 시도하고, 출력을 확인하고, 표현을 조정하고, 다시 시도합니다. 모델을 훈련하지 않으므로 학습 비용은 없고 사용료만 듭니다.
+- Fine-tuning은 입력과 원하는 출력 예시로 기존 모델을 추가 학습시키는 것입니다. 전체 fine-tuning은 가중치를 바꾸고, LoRA 같은 어댑터 방식은 기본 가중치를 고정한 채 작은 행렬만 학습합니다.
+- 프롬프트에 규칙을 명확히 적어도 테스트 세트에서 같은 실패가 반복될 때 검토하십시오. 고정된 출력 형식, 도메인 용어, 작은 모델의 좁은 작업이 대표적입니다.
+- 프롬프트보다 되돌리기 어려움: 기본 모델로 전환하거나 어댑터 제거
+- Fine-tuning을 한다면 잘 만든 입출력 쌍 약 50개로 시작하고, 테스트 세트는 따로 두며, 점수가 오를 때만 데이터를 늘리십시오.
+- 어수선한 PDF에서 데이터 추출: 명확한 스키마와 몇 개의 예시로 시작하십시오. 같은 항목이 계속 실패하면 해당 문서 유형의 fine-tuning을 검토하십시오.
+- 지원 티켓이나 고객 피드백 분류: 먼저 범주 정의와 예시를 담은 프롬프트를 쓰십시오. 물량이 매우 크면 학습한 작은 모델과 비교하십시오.
+- 사내 문체의 조항 작성: 먼저 승인된 템플릿과 검색을 활용하십시오. 문체가 계속 어긋날 때만 학습하고, 모든 초안은 자격 있는 담당자가 검토해야 합니다.
+- 긴 연구 논문 요약: 구조를 지정한 프롬프트면 대개 시작하기에 충분합니다. 요약은 원문과 대조하십시오.
+- 기술 문서를 쉬운 글로 바꾸기: few-shot으로 일반 사례를 처리하고, 실패를 모아 공통점이 있을 때만 학습하십시오.
+- Prompt engineering으로 시작하십시오. 테스트 세트 점수가 정체되고 남은 실패에 공통점이 있으면 fine-tuning을 추가하십시오.
+- 비용을 위한 조합: 일상 요청은 작거나 학습한 모델로, 어려운 요청은 프롬프트를 다듬은 큰 모델로 보내십시오.
+- Fine-tuning 결과는 하나의 기본 모델에 묶입니다. OpenAI는 학습 모델을 기본 모델과 함께 종료하며, gpt-4o와 gpt-4.1 계열은 2027년 1월 14일입니다. 예시와 테스트 세트를 보관하십시오.
+- 프롬프트는 호출당 비용입니다. Fine-tuning은 첫 호출 전 학습비가 들고 이후에도 호출당 비용이 듭니다. 어느 쪽이 싼지는 물량, 프롬프트 길이, 모델 단가에 달려 있습니다.
+- 제공업체 정가(100만 토큰당, 미국 달러). 2026년 12월 13일 확인. 예: 1,000토큰 예시 500개를 3회 학습하면 150만 토큰으로 gpt-4.1에서는 37.50달러입니다. Together AI의 8B 모델은 최저 요금 미만이라 4달러를 냅니다. 데이터 작업 비용은 제외합니다.
+- [GPT-5.6 Sol](https://developers.openai.com/api/docs/pricing)
+- [GPT-5.6 Terra](https://developers.openai.com/api/docs/pricing)
+- [GPT-5.6 Luna](https://developers.openai.com/api/docs/pricing)
+- [OpenAI gpt-4.1](https://developers.openai.com/api/docs/pricing)
+- 학습 25달러, 학습 후 3/12달러 (기존 사용자)
+- [Together AI Llama 3.1 8B](https://www.together.ai/pricing)
+- [Together AI Llama 3.3 70B](https://www.together.ai/pricing)
+- 좋은 프롬프트로 어디까지 되는지 재지 않고 학습부터 합니다.
+- 테스트 세트를 만들고 여러 버전을 시험한 뒤 남는 실패만 학습하십시오.
+- 모델이 노이즈를 배우고 다른 입력에서 실패합니다.
+- 일관성을 검토한 예시를 쓰십시오. OpenAI는 약 50개로 시작해 개선될 때 늘리라고 권합니다.
+- 학습비는 예산에 넣지만 이후 호출 비용은 빠집니다.
+- 학습비에 호출 단가×물량을 더해 프롬프트 모델과 비교하십시오.
+- 각 학습의 기본 모델을 기록하고 폐기 공지를 확인하며 데이터를 보관하십시오.
+- 큰 모델이 프롬프트로 해결하는지 먼저 확인한 뒤 작은 모델을 가르치십시오.
+- 항상 prompt engineering으로 시작하십시오. 학습이 필요 없고 쉽게 되돌릴 수 있습니다. Prompt engineering이 반복적인 시도에서 실패할 경우에만 fine-tuning으로 전환하십시오.
+- LoRA(저순위 적응)는 원래 가중치를 고정하고 추가한 작은 행렬만 학습합니다. 학습 파라미터가 크게 줄며 어댑터는 제거하거나 교체할 수 있습니다.
+- 데이터 양, 모델, 하드웨어에 따라 다릅니다. 작은 어댑터 학습은 몇 시간에 끝날 수 있고, 예시 수집과 검토가 대개 훨씬 오래 걸립니다.
+- Claude나 GPT-5.6을 fine-tuning할 수 있습니까?
+- Claude API는 현재 fine-tuning을 제공하지 않습니다. OpenAI의 fine-tuning 가격표에는 GPT-4.1과 GPT-4o 계열만 있고 GPT-5.6은 없으며, 신규 사용자는 이용할 수 없습니다.
+- 프롬프트 테스트 전에 학습하기, 부실한 예시, 호출 비용 누락, 기본 모델 종료로 학습 결과를 잃는 것입니다.
+- 프롬프트 튜닝, 프롬프트 엔지니어링, 파인 튜닝의 차이는 무엇입니까?
+- 프롬프트 엔지니어링은 사람이 쓰는 지시문입니다. 프롬프트 튜닝은 모델을 고정하고 소프트 프롬프트 벡터를 학습합니다. 파인 튜닝은 가중치나 어댑터를 학습합니다.
+- OpenAI fine-tuning을 아직 쓸 수 있습니까?
+- 일부만 가능합니다. 셀프서비스 신규 작업은 2026년 12월 15일에 끝납니다. 기존 학습 모델은 기본 모델이 종료될 때까지 작동합니다.
+- AI에 "프롬프트한다"는 것은 무슨 뜻입니까?
+- 모델에 지시나 입력을 주어 응답을 만들게 하는 것입니다. 이를 의도적으로 작성하고 결과를 시험하는 것이 프롬프트 엔지니어링입니다.
+- 고객 피드백 분류에 작은 모델을 학습시킬까요, 큰 모델에 프롬프트를 줄까요?
+- 큰 모델과 프롬프트로 시작해 테스트 세트를 만드십시오. 물량 때문에 큰 모델이 비싸고 작은 모델이 같은 테스트를 통과하면 작은 모델을 학습시키십시오.
+- 프롬프트 엔지니어링 비용과 fine-tuning 중 어느 쪽이 저렴합니까?
+- 물량이 적으면 학습이 없는 프롬프트가 대개 저렴합니다. 물량이 많으면 학습한 작은 모델이 호출당 더 쌀 수 있습니다. 본인 수치로 계산하십시오.
+- 끝난 학습을 되돌릴 수는 없지만 사용을 멈출 수 있습니다. 기본 모델을 호출하거나 LoRA 어댑터를 제거하십시오.
+- 새 기본 모델이 나오면 내 fine-tuning 모델은 어떻게 됩니까?
+- 기존 모델이 종료될 때까지는 그대로입니다. 새 능력은 물려받지 않으므로 다시 학습하거나 프롬프트를 고쳐야 합니다.
+- 개인정보 보호법 등 적용 법령의 근거와 보호 조치가 있을 때만 가능합니다. 먼저 개인정보를 최소화하거나 삭제하고 담당자에게 확인하십시오.
+- Prompt Engineering vs RAG
+- /ko/prompt-engineering/prompt-engineering-vs-rag
+- 한국에서는 학습 데이터와 프롬프트에 개인정보가 있으면 개인정보 보호법을 확인해야 합니다. 제공업체에 예시를 보내기 전에 처리 근거, 저장 위치, 계약을 점검하십시오. 서비스하는 언어마다 프롬프트와 학습 모델을 테스트하십시오.
+- https://developers.openai.com/api/docs/pricing
+- https://developers.openai.com/api/docs/deprecations
+- OpenAI 지도 fine-tuning 가이드
+- https://developers.openai.com/api/docs/guides/supervised-fine-tuning
+- https://platform.claude.com/docs/en/about-claude/glossary
+- https://www.together.ai/pricing
+- https://huggingface.co/docs/peft/main/en/conceptual_guides/lora
+- هندسة الأوامر تغيّر التعليمات التي ترسلها، أما الضبط الدقيق فيغيّر النموذج بمواصلة تدريبه على أمثلتك. الأوامر لا تحتاج إلى تدريب ويمكن التراجع عنها في ثوانٍ، فابدأ بها. الضبط الدقيق يكلّف مالًا وعملًا على البيانات، والعروض تتغيّر: تتوقف OpenAI عن قبول مهام جديدة بالخدمة الذاتية في 15 ديسمبر 2026.
+- أوامر أم ضبط دقيق؟ قارن التكلفة والبيانات والسرعة وإمكانية التراجع بأسعار القوائم الحالية، ولماذا توقف OpenAI الضبط الدقيق بالخدمة الذاتية.
+- هندسة الأوامر لا تحتاج إلى تدريب ويُتراجع عنها بتعديل النص. أما الضبط الدقيق فيحتاج إلى بيانات وتدريب وتقييم.
+- استنفد التعليمات الأفضل والأمثلة واسترجاع المعلومات قبل أن تدفع مقابل تدريب.
+- النموذج المضبوط يعتمد على نموذجه الأساسي. إذا أوقفه المزوِّد توقف النموذج المضبوط معه.
+- تتوقف OpenAI عن قبول مهام ضبط دقيق جديدة بالخدمة الذاتية في 15 ديسمبر 2026. ولا توفر واجهة Claude البرمجية الضبط الدقيق.
+- **الخيار الأول:** هندسة الأوامر. بلا رسوم تدريب، وتتحسن خلال دقائق، ويمكن التراجع فورًا.
+- **الخطوة الثانية:** الضبط الدقيق عند بقاء خطأ مقاس. يتطلب أمثلة وتدريبًا واختبارًا جديدًا.
+- **قاعدة عملية:** جرِّب عدة صيغ للأمر على مجموعة اختبار ثابتة قبل أي تدريب.
+- **الأفضل غالبًا:** الجمع بينهما، فالنموذج المضبوط يحتاج أيضًا إلى تعليمات واضحة.
+- هندسة الأوامر تغيّر المدخلات فقط، وتبقى أوزان النموذج كما هي.
+- سعر GPT-5.6 Terra: دولاران لكل مليون رمز إدخال و12 دولارًا للإخراج (13 ديسمبر 2026).
+- تقبل OpenAI الضبط الدقيق ابتداءً من 10 أمثلة، وتنصح بالبدء بنحو 50 مثالًا متقنًا.
+- يسري تعديل الأمر من الطلب التالي. أما الضبط الدقيق فيضيف إعداد البيانات والتدريب والتقييم.
+- لا توفر واجهة Claude البرمجية الضبط الدقيق، وتُنهي OpenAI خدمتها الذاتية.
+- التراجع عن أمر يعني استعادة النص القديم. والتراجع عن الضبط يعني العودة إلى النموذج الأساسي وإعادة الاختبار.
+- جرِّب هندسة الأوامر أولًا، ولا تضبط النموذج إلا إذا بقي خطأ مقاس رغم الأوامر الجيدة واسترجاع المعلومات.
+- كتابة تعليمة أفضل لا تحتاج إلى تدريب وتستغرق دقائق. أما تدريب النموذج فيحتاج إلى أمثلة وتدريب مدفوع أو ذاتي واختبارات جديدة. جرِّب الخيار الأرخص أولًا.
+- كل أمر هو تجربة. تختبره، تراقب المخرجات، تعدِّل الصياغة، وتحاول مجددًا. لا توجد رسوم تدريب لأنك لا تدرِّب النموذج، بل تدفع مقابل الاستخدام فقط.
+- الضبط الدقيق هو مواصلة تدريب نموذج موجود بأمثلتك من المدخلات والمخرجات المطلوبة. الضبط الكامل يغيّر الأوزان، أما أساليب المحوِّلات مثل LoRA فتُجمِّد الأوزان الأساسية وتدرِّب مصفوفات صغيرة مضافة.
+- فكِّر في الضبط الدقيق حين يتكرر الخطأ نفسه في مجموعة الاختبار رغم ذكر القاعدة في الأمر. من الحالات المعتادة: أسلوب إخراج ثابت، أو مصطلحات متخصصة، أو مهمة ضيقة لنموذج صغير.
+- تدريب مدفوع أو ذاتي في كل مرة
+- التراجع أصعب من تعديل أمر: العودة إلى النموذج الأساسي أو إزالة المحوِّل
+- يحتاج إلى أمثلة موسومة بدءًا من بضع عشرات
+- قد تكون تكلفة الرمز أعلى من النموذج الأساسي
+- لا تدريب، رسوم الاستخدام فقط
+- تدريب أو معالج رسوميات مع رسوم الاستخدام
+- العودة للأساس أو إزالة المحوِّل
+- مجموعة اختبار وأمثلة قليلة
+- أمثلة موسومة، OpenAI من 10
+- مهمة غامضة أو تنسيق أو سياق
+- صيغة جديدة في الطلب التالي
+- إن أجريت الضبط الدقيق: ابدأ بنحو 50 زوجًا متقنًا من المدخلات والمخرجات، واحتفظ بمجموعة اختبار منفصلة، ولا تضف بيانات إلا إذا تحسنت النتيجة.
+- استخراج البيانات من ملفات PDF غير منتظمة: ابدأ بمخطط واضح وبضعة أمثلة. إذا تكرر الخطأ في الحقل نفسه فادرس الضبط الدقيق لهذه الأنواع من المستندات.
+- تصنيف تذاكر الدعم أو آراء العملاء: ابدأ بأمر يتضمن تعريف الفئات وأمثلة. وعند الأحجام الكبيرة جدًا قارنه بنموذج صغير مضبوط.
+- صياغة بنود بأسلوب المؤسسة: ابدأ بقوالب معتمدة واسترجاع المعلومات. لا تدرِّب إلا إذا بقي الأسلوب مختلفًا، وليراجع مختص مؤهل كل مسودة.
+- تلخيص أوراق بحثية طويلة: يكفي غالبًا أمر منظَّم للبدء. قارن الملخصات بالنص الأصلي.
+- تبسيط الوثائق التقنية: تغطي أمثلة few-shot الحالات المعتادة، فاجمع الأخطاء ولا تدرِّب إلا إذا جمعها نمط واحد.
+- ابدأ بهندسة الأوامر. إذا توقف التحسن على مجموعة الاختبار وكان للأخطاء الباقية نمط واحد، فأضف الضبط الدقيق.
+- اجمع لخفض التكلفة: وجِّه الطلبات المعتادة إلى نموذج صغير أو مضبوط، والصعبة إلى نموذج أكبر بأمر جيد.
+- يرتبط النموذج المضبوط بنموذج أساسي واحد. توقف OpenAI النماذج المضبوطة مع أساسها، وموعد gpt-4o وgpt-4.1 هو 14 يناير 2027. احتفظ بأمثلتك ومجموعة الاختبار.
+- تُحتسب تكلفة الأوامر لكل طلب. ويضيف الضبط الدقيق تدريبًا قبل أول طلب ثم تكلفة لكل طلب. أيهما أرخص يتوقف على الحجم وطول الأمر وسعر النموذج.
+- أسعار المزوِّدين المعلنة بالدولار الأمريكي لكل مليون رمز، اطُّلع عليها في 13 ديسمبر 2026. مثال: 500 مثال من 1000 رمز على 3 دورات تساوي 1.5 مليون رمز تدريب، أي 37.50 دولارًا على gpt-4.1. وعلى نموذج 8B لدى Together AI يقل المبلغ عن الحد الأدنى فتدفع 4 دولارات. لا يشمل ذلك العمل على البيانات.
+- [GPT-5.6 Sol](https://developers.openai.com/api/docs/pricing)
+- إدخال 5 دولارات، إخراج 30
+- [GPT-5.6 Terra](https://developers.openai.com/api/docs/pricing)
+- [GPT-5.6 Luna](https://developers.openai.com/api/docs/pricing)
+- إدخال 0.20 دولار، إخراج 1.20
+- [OpenAI gpt-4.1](https://developers.openai.com/api/docs/pricing)
+- تدريب 25 دولارًا، بعده 3 و12 (للعملاء الحاليين)
+- [Together AI Llama 3.1 8B](https://www.together.ai/pricing)
+- تدريب 0.34 دولار، حد أدنى 4
+- [Together AI Llama 3.3 70B](https://www.together.ai/pricing)
+- تدريب 2.03 دولار، حد أدنى 4
+- الضبط الدقيق قبل اختبار الأوامر
+- يبدأ التدريب قبل قياس ما يحققه الأمر الجيد.
+- أنشئ مجموعة اختبار وجرِّب عدة صيغ، ولا تدرِّب إلا لما يبقى من أخطاء.
+- التدريب على أمثلة قليلة وضعيفة
+- يتعلم النموذج الضجيج ويفشل مع مدخلات مختلفة.
+- استخدم أمثلة متسقة ومراجَعة. تنصح OpenAI بالبدء بنحو 50 وزيادتها عند التحسن.
+- تُحسب تكلفة التدريب دون سعر كل طلب لاحق.
+- اجمع تكلفة التدريب وسعر الطلب مضروبًا في الحجم، وقارن بالنموذج المعتمد على الأوامر.
+- يُوقَف النموذج الأساسي فيتوقف المضبوط معه.
+- سجِّل أساس كل ضبط، وتابع إشعارات الإيقاف، واحتفظ بالبيانات.
+- توقع أن يصلح التدريب نموذجًا ضعيفًا
+- النموذج الصغير جدًا يبقى صغيرًا بعد التدريب.
+- تحقق أولًا من أن نموذجًا أكبر ينجز المهمة بأمر، ثم علِّم الأصغر.
+- ابدأ دائمًا بهندسة الأوامر. فهي لا تحتاج إلى تدريب ويسهل التراجع عنها. انتقل للضبط الدقيق فقط إذا فشلت هندسة الأوامر في محاولات متكررة.
+- تقنية LoRA (التكيف منخفض الرتبة) تُجمِّد الأوزان الأصلية وتدرِّب مصفوفات صغيرة مضافة، فيقل عدد المعاملات المدرَّبة كثيرًا ويمكن إزالة المحوِّل أو تبديله.
+- يتوقف على حجم البيانات والنموذج والعتاد. قد ينتهي تدريب محوِّل صغير خلال ساعات، بينما يستغرق جمع الأمثلة ومراجعتها عادةً وقتًا أطول بكثير.
+- هل يمكنني ضبط Claude أو GPT-5.6؟
+- لا توفر واجهة Claude البرمجية الضبط الدقيق حاليًا. وقائمة أسعار الضبط لدى OpenAI تضم نماذج GPT-4.1 وGPT-4o لا GPT-5.6، وهي مغلقة أمام المستخدمين الجدد.
+- التدريب قبل اختبار الأوامر، واستخدام أمثلة ضعيفة، ونسيان سعر الطلبات، وفقدان النموذج المضبوط عند إيقاف أساسه.
+- ما الفرق بين ضبط الأوامر وهندسة الأوامر والضبط الدقيق؟
+- هندسة الأوامر نص يكتبه الإنسان. وضبط الأوامر يدرِّب متجهات أوامر مع تجميد النموذج. أما الضبط الدقيق فيدرِّب الأوزان أو المحوِّلات.
+- هل ما زال الضبط الدقيق لدى OpenAI متاحًا؟
+- جزئيًا فقط. تنتهي المهام الجديدة بالخدمة الذاتية في 15 ديسمبر 2026، وتظل النماذج المضبوطة تعمل حتى إيقاف أساسها.
+- ماذا يعني توجيه أمر إلى الذكاء الاصطناعي؟
+- هو إعطاء النموذج تعليمة أو مدخلًا ليولّد ردًا. وهندسة الأوامر هي صياغتها بقصد واختبار نتائجها.
+- هل أضبط نموذجًا صغيرًا أم أوجّه نموذجًا كبيرًا لتصنيف آراء العملاء؟
+- ابدأ بالنموذج الكبير مع أمر وأنشئ مجموعة اختبار. اضبط نموذجًا صغيرًا إذا جعل الحجمُ الكبيرَ مكلفًا واجتاز الصغير الاختبار نفسه.
+- عند الأحجام الصغيرة تكون الأوامر أرخص غالبًا لعدم وجود تدريب. وعند الأحجام الكبيرة قد يكلف نموذج صغير مضبوط أقل لكل طلب. احسبها بأرقامك.
+- هل يمكن التراجع عن الضبط الدقيق؟
+- لا يمكن إلغاء التدريب، لكن يمكن التوقف عن استخدامه: استدعِ النموذج الأساسي أو أزل محوِّل LoRA.
+- ماذا يحدث لنموذجي المضبوط عند صدور نموذج أساسي جديد؟
+- لا شيء حتى يُوقَف القديم. ولا يرث النموذج المضبوط القدرات الجديدة، فيلزم تدريبه أو تعديل الأمر من جديد.
+- هل يمكنني الضبط على بيانات شخصية؟
+- فقط بوجود أساس قانوني وضمانات يفرضها القانون المطبَّق. قلِّل البيانات الشخصية أو احذفها أولًا واستشر مسؤول حماية البيانات.
+- /ar/prompt-engineering/prompt-engineering-vs-rag
+- تختلف قواعد البيانات بحسب مكانك ومكان مستخدميك ومحتوى بيانات التدريب، ومنها أنظمة حماية البيانات الشخصية في دول الخليج. راجعها قبل إرسال الأمثلة إلى أي مزوِّد، واختبر الأوامر والنماذج المضبوطة بالعربية.
+- أسعار واجهة OpenAI البرمجية
+- https://developers.openai.com/api/docs/pricing
+- إشعارات الإيقاف من OpenAI
+- https://developers.openai.com/api/docs/deprecations
+- دليل OpenAI للضبط الدقيق الخاضع للإشراف
+- https://developers.openai.com/api/docs/guides/supervised-fine-tuning
+- مسرد Claude: الضبط الدقيق
+- https://platform.claude.com/docs/en/about-claude/glossary
+- https://www.together.ai/pricing
+- https://huggingface.co/docs/peft/main/en/conceptual_guides/lora

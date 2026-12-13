@@ -1,0 +1,413 @@
+
+## 2026-12-13 (vs origin/main)
+- https://lambda.com/pricing
+- Lambda GPU Cloud (A100/H100)
+- Check Lambda GPU pricing for a helpdesk/HR bot pilot
+- https://lambda.com/pricing
+- Lambda GPU Cloud (A100/H100)
+- Lambda GPU-Preise für einen Helpdesk-/HR-Bot-Pilot prüfen
+- https://lambda.com/pricing
+- Lambda GPU Cloud (A100/H100)
+- Voir les tarifs GPU Lambda pour un pilote helpdesk/RH
+- https://lambda.com/pricing
+- Lambda GPUクラウド (A100/H100)
+- ヘルプデスク/HRボット試験導入向けLambda GPU料金を見る
+- https://lambda.com/pricing
+- 查看内部帮助台/HR机器人试点的Lambda GPU价格
+- https://lambda.com/pricing
+- Lambda GPU Cloud (A100/H100)
+- Ver precios de GPU de Lambda para un piloto de helpdesk/RR. HH.
+- https://lambda.com/pricing
+- Lambda GPU Cloud (A100/H100)
+- Ver preços de GPU da Lambda para um piloto de helpdesk/RH
+- https://lambda.com/pricing
+- Lambda GPU Cloud (A100/H100)
+- تحقق من أسعار Lambda GPU لتجربة روبوت الدعم الداخلي/الموارد البشرية
+- https://lambda.com/pricing
+- Lambda GPU 클라우드 (A100/H100)
+- 헬프데스크/HR 봇 파일럿용 Lambda GPU 가격 확인
+- Self-hosted internal chatbots for IT helpdesk and HR: access control so one employee never sees another\'s HR data, SSO, and Dify or Open WebUI deployment.
+- **Deploy internal IT-helpdesk and HR chatbots on a self-hosted LLM behind a visual builder such as Dify or Open WebUI (Flowise is discontinued), with RAG scoped per employee and access enforced through SSO group claims — not through the model.** The model never decides who can see what; the retrieva
+- Self-host on Dify or Open WebUI; Flowise is archived and reached end of life on August 31, 2026
+- Deployment Pattern: Dify, Open WebUI
+- Bot Alone or Human Approval
+- **Visual builder platforms (Dify, Open WebUI) are a quicker path to an internal chat app**, not a from-scratch build. Flowise was discontinued in 2026, so do not start a new deployment on it.
+- Deploy internal IT-helpdesk and HR chatbots on a self-hosted LLM with a visual builder like Dify or Open WebUI, enforcing per-employee access control through SSO and retrieval scope rather than the model.
+- **SSO protocols:** OpenID Connect (OIDC) and SAML. Open WebUI documents OAuth/OIDC and trusted-header sign-in; Dify offers SAML and OIDC single sign-on in its Enterprise edition.
+- **Deployment platforms:** Dify and Open WebUI are self-hostable and actively developed. [Flowise](/power-local-llm/flowise-ai-visual-workflow-builder-review) is archived (end of life August 31, 2026).
+- Health details behind a leave request or an accommodation question are special-category data under GDPR Article 9 — see [GDPR-compliant local RAG](/power-local-llm/local-rag-for-private-business-data) for the control set that applies when a RAG pipeline touches this category.
+- In the EU, employees must be told they are talking to an AI system ([AI Act Article 50](https://artificialintelligenceact.eu/article/50/), applies from August 2, 2026). Using AI to make decisions about employees is a high-risk use with further duties. This is not legal advice.
+- **Dify and Open WebUI let you assemble an internal chat app — model connection, RAG retrieval and chat UI — without writing the orchestration layer yourself.** Check the licence before rollout: [Open WebUI](https://docs.openwebui.com/license/) requires its branding to stay above 50 users unless you 
+- Open WebUI is chat-first and lets you share models and knowledge bases with user groups, which covers document-level scope. Dify adds workflows and agents if the bot needs to call internal tools (create a ticket, look up a PTO balance). Flowise is archived, so it is not an option for a new build — s
+- Run the bot against a sample of past tickets first, then have HR and IT staff review its draft answers for a defined period before it answers employees directly.
+- What the Bot Can Finish Alone, and What Needs a Person
+- **Let the bot answer and prepare on its own; let a person approve anything that changes access, money, equipment or a personnel record.** The split below is a starting point to adjust to your own policies.
+- Needs a person or approval
+- Explain the steps, start the self-service flow
+- Needs a person or approval
+- Identity check failures and locked admin accounts
+- Collect details, open the ticket
+- Needs a person or approval
+- Approval by the system owner
+- Check the policy, pre-fill the request
+- Needs a person or approval
+- Manager and budget approval
+- Needs a person or approval
+- PTO balance or correction
+- Look up the signed-in employee balance
+- Needs a person or approval
+- Any correction to the record
+- Hand over to the ticket system with the full conversation, so the employee does not have to repeat the question.
+- You can offer the bot in Microsoft Teams, Slack or the intranet, but each channel must still pass a verified SSO identity to the retrieval layer.
+- Give every policy document an owner and a version date, and remove superseded versions from the index so the bot cannot cite an old rule.
+- OpenID Connect (OIDC) and SAML are the common protocols for connecting a chat app to an identity provider such as Okta, Microsoft Entra ID or Google Workspace. [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) documents OIDC (one provider at a time) with group sync fr
+- [Open WebUI SSO documentation](https://docs.openwebui.com/features/authentication-access/auth/sso/) and [licence](https://docs.openwebui.com/license/) — sign-in options and branding terms.
+- [Dify Enterprise SSO documentation](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) and [Dify licence](https://github.com/langgenius/dify/blob/main/LICENSE) — single sign-on and commercial-licence conditions.
+- [Flowise repository](https://github.com/FlowiseAI/Flowise) — archived project status.
+- [EU AI Act, Article 50](https://artificialintelligenceact.eu/article/50/) — duty to tell people they are interacting with AI.
+- Open WebUI lets you share models and knowledge bases with user groups, which covers document-level scope. Dify provides the workflow layer where you build retrieval filtering. Row-level, per-employee filtering is something you build yourself, typically as a tool that takes the identity from the serv
+- Internal helpdesk and HR traffic is usually lower in volume than an external contact center, so a mid-size model in the 7-32B range, for example Qwen3.6 27B or Mistral Small 3.2 24B, is a reasonable starting point for retrieval-grounded answers. Test it on your own policy documents and languages; Pr
+- Which internal requests can the bot complete without a human?
+- Answering policy questions with a source, looking up the signed-in employee\'s own balance, explaining steps and opening a pre-filled ticket can usually run alone. Access rights, equipment orders, record corrections and signed HR letters should keep a human approval, because they change something in
+- How do I build an internal Ask HR bot on policy documents safely?
+- Start with published policies only, with no personal records. Index them in their own HR collection with an owner and version date, require SSO, filter retrieval by group, show the source passage with every answer and route unclear or sensitive questions to HR. Add personal lookups such as PTO balan
+- Do employees have to be told they are talking to an AI?
+- In the EU, yes, unless it is obvious from the context: Article 50 of the AI Act applies from August 2, 2026. A clear notice in the chat window covers the practical case. If the system is used to make decisions about employees, further high-risk duties apply on a later timetable. Check this with your
+- Do you need HR helpdesk software, or is a self-built HR chatbot enough?
+- They do different jobs. HR helpdesk software tracks cases, approvals, deadlines and who handled what. A chatbot answers questions from your documents. If requests need approval or follow-up, keep the helpdesk or ticket system as the record and connect the bot to it instead of replacing it.
+- [Flowise Review: Visual LangChain Workflow Builder](/power-local-llm/flowise-ai-visual-workflow-builder-review) — why the project was discontinued and what that means for existing installs.
+- Selbst gehostete interne Chatbots für IT-Helpdesk und HR: Zugriffskontrolle, damit niemand fremde HR-Daten sieht, SSO und Deployment mit Dify oder Open WebUI.
+- **Interne IT-Helpdesk- und HR-Chatbots gehören auf ein selbst gehostetes LLM hinter einer visuellen Builder-Plattform wie Dify oder Open WebUI (Flowise ist eingestellt), mit RAG-Zugriff pro Mitarbeiter und Zugriffskontrolle über SSO-Gruppenclaims — nicht über das Modell.** Das Modell entscheidet nie
+- Self-Hosting auf Dify oder Open WebUI; Flowise ist archiviert, das Supportende war der 31. August 2026
+- Deployment-Muster: Dify, Open WebUI
+- **Visuelle Builder-Plattformen (Dify, Open WebUI) sind ein schnellerer Weg zu einer internen Chat-App**, kein Projekt von Grund auf. Flowise wurde 2026 eingestellt — beginnen Sie damit kein neues Deployment.
+- Interne IT-Helpdesk- und HR-Chatbots gehören auf ein selbst gehostetes LLM mit einem visuellen Builder wie Dify oder Open WebUI, mit Zugriffskontrolle pro Mitarbeiter über SSO und Retrieval-Bereich statt über das Modell.
+- **SSO-Protokolle:** OpenID Connect (OIDC) und SAML. Open WebUI dokumentiert Anmeldung per OAuth/OIDC und Trusted Header; Dify bietet SAML- und OIDC-Single-Sign-on in der Enterprise-Edition.
+- **Deployment-Plattformen:** Dify und Open WebUI sind selbst hostbar und werden aktiv weiterentwickelt. [Flowise](/de/power-local-llm/flowise-ai-visual-workflow-builder-review) ist archiviert (Supportende 31. August 2026).
+- Gesundheitsangaben hinter einem Urlaubs- oder Anpassungsantrag sind besondere Kategorien personenbezogener Daten nach Art. 9 DSGVO — siehe [DSGVO-konformes lokales RAG](/de/power-local-llm/local-rag-for-private-business-data) für die Kontrollen, die bei RAG-Pipelines mit solchen Daten greifen.
+- In der EU müssen Beschäftigte erfahren, dass sie mit einem KI-System sprechen ([Art. 50 KI-Verordnung](https://artificialintelligenceact.eu/article/50/), anwendbar seit 2. August 2026). KI für Entscheidungen über Beschäftigte ist eine Hochrisiko-Anwendung mit weiteren Pflichten. Keine Rechtsberatung
+- **Mit Dify und Open WebUI lässt sich eine interne Chat-App — Modellanbindung, RAG-Retrieval und Chat-UI — aufbauen, ohne die Orchestrierung selbst zu schreiben.** Prüfen Sie vor dem Rollout die Lizenz: [Open WebUI](https://docs.openwebui.com/license/) verlangt ab mehr als 50 Nutzern, das Branding be
+- Open WebUI ist chat-first und erlaubt, Modelle und Wissensdatenbanken mit Nutzergruppen zu teilen; das deckt die Dokumentebene ab. Dify ergänzt Workflows und Agenten, wenn der Bot interne Tools aufrufen soll (Ticket erstellen, Urlaubskonto abfragen). Flowise ist archiviert und für Neuprojekte keine 
+- Lassen Sie den Bot zuerst an einer Stichprobe früherer Tickets laufen; danach prüft HR- und IT-Personal seine Antwortentwürfe für einen festen Zeitraum, bevor er Beschäftigten direkt antwortet.
+- Was der Bot allein erledigt und was einen Menschen braucht
+- **Antworten und Vorbereiten darf der Bot allein; alles, was Zugriffsrechte, Geld, Geräte oder die Personalakte ändert, gibt ein Mensch frei.** Die Aufteilung unten ist ein Ausgangspunkt, den Sie an eigene Richtlinien anpassen.
+- Mensch oder Freigabe nötig
+- Schritte erklären, Self-Service starten
+- Mensch oder Freigabe nötig
+- Fehlgeschlagene Identitätsprüfung, gesperrte Admin-Konten
+- Angaben sammeln, Ticket anlegen
+- Mensch oder Freigabe nötig
+- Freigabe durch den Systemverantwortlichen
+- Richtlinie prüfen, Antrag vorausfüllen
+- Mensch oder Freigabe nötig
+- Freigabe durch Führungskraft und Budget
+- Entwurf aus Vorlage erstellen
+- Mensch oder Freigabe nötig
+- HR prüft und unterschreibt
+- Urlaubskonto oder Korrektur
+- Saldo der angemeldeten Person abfragen
+- Mensch oder Freigabe nötig
+- Jede Änderung am Datensatz
+- Beim Übergang ins Ticketsystem das ganze Gespräch mitgeben, damit niemand seine Frage wiederholen muss.
+- Der Bot kann in Microsoft Teams, Slack oder im Intranet laufen — auch beim Onboarding neuer Mitarbeitender. Jeder Kanal muss eine geprüfte SSO-Identität an die Retrieval-Schicht übergeben.
+- Jedes Richtliniendokument braucht einen Verantwortlichen und ein Versionsdatum; alte Fassungen aus dem Index entfernen, damit der Bot keine überholte Regel zitiert.
+- OpenID Connect (OIDC) und SAML sind die gängigen Protokolle, um eine Chat-App an einen Identity-Provider wie Okta, Microsoft Entra ID oder Google Workspace anzubinden. [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) dokumentiert OIDC (ein Provider gleichzeitig) mit 
+- [Open-WebUI-Dokumentation zu SSO](https://docs.openwebui.com/features/authentication-access/auth/sso/) und [Lizenz](https://docs.openwebui.com/license/) — Anmeldeoptionen und Branding-Bedingungen.
+- [Dify-Enterprise-Dokumentation zu SSO](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) und [Dify-Lizenz](https://github.com/langgenius/dify/blob/main/LICENSE) — Single Sign-on und Bedingungen für die kommerzielle Lizenz.
+- [Flowise-Repository](https://github.com/FlowiseAI/Flowise) — Status des archivierten Projekts.
+- [KI-Verordnung, Art. 50](https://artificialintelligenceact.eu/article/50/) — Pflicht, über die Interaktion mit KI zu informieren.
+- Open WebUI erlaubt, Modelle und Wissensdatenbanken mit Nutzergruppen zu teilen; das deckt die Dokumentebene ab. Dify liefert die Workflow-Schicht, in der Sie die Retrieval-Filterung aufbauen. Die Filterung pro Mitarbeiter auf Datensatzebene bauen Sie selbst, meist als Tool, das die Identität aus der
+- Interner Helpdesk- und HR-Verkehr hat meist weniger Volumen als ein externes Contact-Center. Ein mittelgroßes Modell mit 7-32B, etwa Qwen3.6 27B oder Mistral Small 3.2 24B, ist daher ein sinnvoller Start für retrieval-gestützte Antworten. Testen Sie es mit eigenen Richtlinien und Sprachen; PromptQuo
+- Welche internen Anfragen kann ein IT-Helpdesk-Chatbot ohne Menschen erledigen?
+- Richtlinienfragen mit Quelle beantworten, den eigenen Saldo der angemeldeten Person abfragen, Schritte erklären und ein vorausgefülltes Ticket anlegen geht meist ohne Eingriff. Zugriffsrechte, Gerätebestellungen, Korrekturen am Datensatz und unterschriebene Bescheinigungen behalten eine menschliche 
+- Wie baut man einen internen HR-Bot auf Richtliniendokumenten sicher auf?
+- Zuerst nur veröffentlichte Richtlinien, keine Personaldaten. Sie kommen in eine eigene HR-Sammlung mit Verantwortlichem und Versionsdatum, mit SSO-Pflicht, Gruppenfilter beim Retrieval, Quellenstelle bei jeder Antwort und Weiterleitung unklarer oder sensibler Fragen an HR. Persönliche Abfragen wie d
+- Müssen Beschäftigte erfahren, dass sie mit einer KI sprechen?
+- In der EU ja, sofern es nicht aus dem Kontext offensichtlich ist: Art. 50 der KI-Verordnung gilt seit dem 2. August 2026. Ein klarer Hinweis im Chatfenster deckt den Praxisfall ab. Wird das System für Entscheidungen über Beschäftigte genutzt, kommen nach einem späteren Zeitplan Hochrisiko-Pflichten 
+- Braucht man HR-Helpdesk-Software, oder reicht ein selbst gebauter HR-Chatbot?
+- Beide haben verschiedene Aufgaben. HR-Helpdesk-Software führt Fälle, Freigaben, Fristen und Zuständigkeiten. Ein Chatbot beantwortet Fragen aus Ihren Dokumenten. Wenn Anfragen Freigaben oder Nachverfolgung brauchen, bleibt das Helpdesk- oder Ticketsystem führend und der Bot wird daran angebunden.
+- [Flowise-Review: visueller LangChain-Workflow-Builder](/de/power-local-llm/flowise-ai-visual-workflow-builder-review) — warum das Projekt eingestellt wurde und was das für bestehende Installationen heißt.
+- Chatbots internes auto-hébergés pour le helpdesk IT et les RH : contrôle d\'accès pour que personne ne voie les données RH d\'autrui, SSO, Dify ou Open WebUI.
+- **Déployez les chatbots internes helpdesk IT et RH sur un LLM auto-hébergé derrière un outil visuel comme Dify ou Open WebUI (Flowise est abandonné), avec un RAG limité par salarié et un accès contrôlé par les claims de groupe SSO — pas par le modèle.** Le modèle ne décide jamais qui voit quoi ; la 
+- Auto-hébergez sur Dify ou Open WebUI ; Flowise est archivé, en fin de vie depuis le 31 août 2026
+- Schéma de déploiement : Dify, Open WebUI
+- **Les plateformes visuelles (Dify, Open WebUI) sont une voie plus rapide vers une application de chat interne**, sans développement depuis zéro. Flowise a été abandonné en 2026 : ne lancez pas de nouveau déploiement dessus.
+- Déployez les chatbots internes helpdesk IT et RH sur un LLM auto-hébergé avec un outil visuel comme Dify ou Open WebUI, en contrôlant l\'accès par salarié via SSO et le périmètre de recherche plutôt que via le modèle.
+- **Protocoles SSO :** OpenID Connect (OIDC) et SAML. Open WebUI documente la connexion OAuth/OIDC et par en-tête de confiance ; Dify propose le SSO SAML et OIDC dans son édition Enterprise.
+- **Plateformes de déploiement :** Dify et Open WebUI sont auto-hébergeables et activement développés. [Flowise](/fr/power-local-llm/flowise-ai-visual-workflow-builder-review) est archivé (fin de vie le 31 août 2026).
+- Les informations de santé liées à une demande de congé ou d\'aménagement sont des données sensibles au sens de l\'article 9 du RGPD — voir le [RAG local conforme au RGPD](/fr/power-local-llm/local-rag-for-private-business-data) pour les mesures qui s\'appliquent quand un pipeline RAG les touche.
+- Dans l\'UE, les salariés doivent être informés qu\'ils parlent à un système d\'IA ([article 50 du règlement IA](https://artificialintelligenceact.eu/article/50/), applicable depuis le 2 août 2026). L\'IA qui décide au sujet des salariés relève du haut risque, avec d\'autres obligations. Ceci n\'est 
+- **Dify et Open WebUI permettent d\'assembler une application de chat interne — connexion au modèle, recherche RAG et interface — sans écrire soi-même l\'orchestration.** Vérifiez la licence avant le déploiement : [Open WebUI](https://docs.openwebui.com/license/) impose de conserver sa marque au-delà
+- Open WebUI est centré sur le chat et permet de partager modèles et bases de connaissances avec des groupes d\'utilisateurs, ce qui couvre le niveau document. Dify ajoute workflows et agents si le bot doit appeler des outils internes (créer un ticket, consulter un solde de congés). Flowise est archiv
+- Testez d\'abord le bot sur un échantillon d\'anciens tickets, puis faites relire ses brouillons par les équipes RH et IT pendant une période définie avant qu\'il réponde directement aux salariés.
+- Ce que le bot peut terminer seul et ce qui exige une personne
+- **Laissez le bot répondre et préparer seul ; faites valider par une personne tout ce qui modifie un accès, une dépense, du matériel ou un dossier du personnel.** La répartition ci-dessous est un point de départ à adapter à vos règles.
+- Personne ou validation requise
+- Réinitialisation de mot de passe
+- Expliquer, lancer le libre-service
+- Personne ou validation requise
+- Échec de vérification d\'identité, comptes admin bloqués
+- Recueillir les détails, ouvrir le ticket
+- Personne ou validation requise
+- Validation du responsable du système
+- Vérifier la règle, préremplir la demande
+- Personne ou validation requise
+- Validation du manager et du budget
+- Rédiger à partir d\'un modèle
+- Personne ou validation requise
+- Les RH vérifient et signent
+- Solde ou correction de congés
+- Consulter le solde du salarié connecté
+- Personne ou validation requise
+- Toute correction du dossier
+- Transférez au système de tickets avec toute la conversation, pour éviter au salarié de répéter sa question.
+- Le bot peut être proposé dans Microsoft Teams, Slack ou l\'intranet, mais chaque canal doit transmettre une identité SSO vérifiée à la couche de recherche.
+- Attribuez à chaque document de politique un responsable et une date de version, et retirez de l\'index les versions remplacées.
+- OpenID Connect (OIDC) et SAML sont les protocoles courants pour relier une application de chat à un fournisseur d\'identité comme Okta, Microsoft Entra ID ou Google Workspace. [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) documente OIDC (un fournisseur à la fois) 
+- [Documentation SSO d\'Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) et [licence](https://docs.openwebui.com/license/) — options de connexion et conditions de marque.
+- [Documentation SSO de Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) et [licence Dify](https://github.com/langgenius/dify/blob/main/LICENSE) — authentification unique et conditions de licence commerciale.
+- [Dépôt Flowise](https://github.com/FlowiseAI/Flowise) — statut du projet archivé.
+- [Règlement IA, article 50](https://artificialintelligenceact.eu/article/50/) — obligation d\'informer de l\'interaction avec une IA.
+- Open WebUI permet de partager modèles et bases de connaissances avec des groupes, ce qui couvre le niveau document. Dify fournit la couche de workflow où vous construisez le filtrage de la recherche. Le filtrage par salarié au niveau de l\'enregistrement est à développer vous-même, en général sous f
+- Le trafic helpdesk et RH interne est souvent plus faible que celui d\'un centre de contact externe. Un modèle moyen de 7-32B, par exemple Qwen3.6 27B ou Mistral Small 3.2 24B, constitue un point de départ raisonnable pour des réponses appuyées sur la recherche documentaire. Testez-le sur vos propres
+- Quelles demandes internes le bot peut-il traiter sans intervention humaine ?
+- Répondre aux questions de politique avec la source, consulter le solde du salarié connecté, expliquer les étapes et ouvrir un ticket prérempli peuvent en général se faire seuls. Les droits d\'accès, les commandes de matériel, les corrections de dossier et les attestations signées gardent une validat
+- Comment créer un bot RH interne sur les documents de politique en toute sécurité ?
+- Commencez avec les seules politiques publiées, sans dossier personnel. Indexez-les dans une collection RH séparée avec responsable et date de version, imposez le SSO, filtrez la recherche par groupe, affichez le passage source à chaque réponse et orientez les questions floues ou sensibles vers les R
+- Faut-il prévenir les salariés qu\'ils parlent à une IA ?
+- Dans l\'UE, oui, sauf si c\'est évident d\'après le contexte : l\'article 50 du règlement IA s\'applique depuis le 2 août 2026. Une mention claire dans la fenêtre de chat couvre le cas courant. Si le système sert à décider au sujet des salariés, des obligations de haut risque s\'ajoutent selon un ca
+- Faut-il un logiciel de helpdesk RH, ou un chatbot RH maison suffit-il ?
+- Ils n\'ont pas le même rôle. Un logiciel de helpdesk RH suit les dossiers, les validations, les délais et les responsables. Un chatbot répond aux questions à partir de vos documents. Si les demandes exigent validation ou suivi, gardez le système de tickets comme référence et reliez-y le bot.
+- [Avis Flowise : constructeur de workflows LangChain visuel](/fr/power-local-llm/flowise-ai-visual-workflow-builder-review) — pourquoi le projet a été abandonné et ce que cela implique pour les installations existantes.
+- ITヘルプデスクと人事向けのセルフホスト社内チャットボット。他人の人事データを見せないアクセス制御、SSO、DifyまたはOpen WebUIでの構築。
+- **社内のITヘルプデスクと人事向けチャットボットは、DifyやOpen WebUIなどのビジュアルビルダー(Flowiseは開発終了)を使ってセルフホストLLM上に構築し、RAGを従業員単位で絞り、アクセス制御はモデルではなくSSOのグループ属性で行います。** 誰が何を見られるかはモデルが決めるのではなく、検索層とIDプロバイダーが決めます。この境界が、ある従業員の給与や病気休暇の情報が同僚のチャットに出るのを防ぎます。
+- DifyまたはOpen WebUIでセルフホスト。Flowiseはアーカイブ済みで、2026年8月31日にサポート終了
+- **ビジュアルビルダー(Dify、Open WebUI)を使うと社内チャットアプリを早く構築できます。** ゼロから開発する必要はありません。Flowiseは2026年に終了したため、新規導入には使わないでください。
+- 社内のITヘルプデスクと人事向けチャットボットは、DifyやOpen WebUIなどでセルフホストLLM上に構築し、従業員単位のアクセス制御をモデルではなくSSOと検索範囲で実施します。
+- **SSOプロトコル:** OpenID Connect(OIDC)とSAML。Open WebUIはOAuth/OIDCと信頼ヘッダー認証を文書化し、DifyはEnterprise版でSAMLとOIDCのシングルサインオンを提供します。
+- **導入プラットフォーム:** DifyとOpen WebUIはセルフホスト可能で開発が続いています。[Flowise](/ja/power-local-llm/flowise-ai-visual-workflow-builder-review)はアーカイブ済み(2026年8月31日サポート終了)です。
+- 休暇申請や配慮の相談に含まれる健康情報は、GDPR第9条の特別な種類の個人データです。該当データを扱うRAGに必要な管理策は[GDPR準拠のローカルRAG](/ja/power-local-llm/local-rag-for-private-business-data)を参照してください。
+- EUでは、従業員にAIシステムと対話していることを知らせる必要があります([AI法第50条](https://artificialintelligenceact.eu/article/50/)、2026年8月2日から適用)。従業員に関する判断にAIを使う場合は高リスク用途となり追加義務があります。法的助言ではありません。
+- **DifyとOpen WebUIを使えば、モデル接続、RAG検索、チャット画面を備えた社内アプリを、オーケストレーションを自作せずに構築できます。** 展開前にライセンスを確認してください。[Open WebUI](https://docs.openwebui.com/license/)は利用者が50人を超える場合、例外やEnterpriseライセンスがなければブランド表示の維持が必要です。[Dify](https://github.com/langgenius/dify/blob/main/LICENSE)はマルチテナント利用やロゴ削除に商用ライセンスが必要です。
+- Open WebUIはチャット中心で、モデルやナレッジベースをユーザーグループに共有でき、ドキュメント単位の範囲制御に対応します。社内ツールの呼び出し(チケット作成、有給残日数の照会)が必要ならDifyがワークフローとエージェントを追加します。Flowiseはアーカイブ済みで新規構築の選択肢ではありません。[Difyレビュー](/ja/power-local-llm/dify-ai-workflow-builder-review)と[Flowiseレビュー](/ja/power-local-llm/flowise-ai-visual-workflow-builder-review)を参照してく
+- まず過去のチケットの一部でボットを試し、次に人事・IT担当者が一定期間、下書き回答を確認してから、従業員への直接回答を始めます。
+- **回答と下準備はボットに任せ、アクセス権、費用、機器、人事記録を変える操作は人が承認します。** 下の分け方は出発点なので、自社の規程に合わせて調整してください。
+- チケットシステムへ引き継ぐときは会話全体を渡し、従業員が同じ質問を繰り返さずに済むようにします。
+- Microsoft Teams、Slack、社内ポータルで提供できますが、どの窓口でも検証済みのSSO IDを検索層に渡す必要があります。
+- 規程文書には担当者と版の日付を付け、旧版はインデックスから削除して、古い規則が引用されないようにします。
+- OpenID Connect(OIDC)とSAMLは、Okta、Microsoft Entra ID、Google WorkspaceなどのIDプロバイダーにチャットアプリを接続する一般的な方式です。[Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/)はOIDC(同時に1プロバイダー)と属性からのグループ同期を文書化しており、SAMLの記載はありません。[Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administ
+- [Open WebUIのSSOドキュメント](https://docs.openwebui.com/features/authentication-access/auth/sso/)と[ライセンス](https://docs.openwebui.com/license/) — ログイン方式とブランド条件。
+- [Dify EnterpriseのSSOドキュメント](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction)と[Difyライセンス](https://github.com/langgenius/dify/blob/main/LICENSE) — シングルサインオンと商用ライセンス条件。
+- [Flowiseリポジトリ](https://github.com/FlowiseAI/Flowise) — アーカイブされたプロジェクトの状況。
+- [EU AI法第50条](https://artificialintelligenceact.eu/article/50/) — AIと対話していることを知らせる義務。
+- Open WebUIはモデルやナレッジベースをグループに共有でき、ドキュメント単位の範囲制御に対応します。Difyは検索フィルタを組み込むワークフロー層を提供します。従業員ごとのレコード単位の絞り込みは自分で実装します。通常はサーバー側のセッションから本人情報を取得するツールにします。Flowiseはアーカイブ済みなので、新規構築には使わないでください。利用バージョンの挙動を確認し、[Difyレビュー](/ja/power-local-llm/dify-ai-workflow-builder-review)も参照してください。
+- 社内のヘルプデスクと人事の問い合わせは、一般に外部向けコンタクトセンターより量が少ないため、7-32Bの中規模モデル(例: Qwen3.6 27BやMistral Small 3.2 24B)は検索に基づく回答の出発点として妥当です。自社の規程と言語でテストしてください。PromptQuorumはこの用途でこれらのモデルをテストしていません。モデルの使い分けは[企業カスタマーサポート向けローカルLLM](/ja/power-local-llm/best-local-llms-customer-support-call-centers-enterprise)を参照してください。
+- 人の手を借りずにボットが完了できる社内依頼はどれですか?
+- 出典付きの規程の回答、ログイン本人の残日数照会、手順の説明、入力済みチケットの起票は、通常ボットだけで行えます。アクセス権、機器の発注、記録の修正、署名が必要な証明書は、裏側のシステムを変更するため人の承認を残します。
+- 規程文書を使った社内の人事Botを安全に作るには?
+- 最初は公開済みの規程だけを使い、個人の記録は含めません。担当者と版の日付を付けた人事専用コレクションに登録し、SSOを必須にして、グループで検索を絞り、回答ごとに出典箇所を示し、不明確または機微な質問は人事に回します。有給残日数などの個人照会は、ログイン本人の情報を使うツールで後から追加します。
+- 従業員にAIと対話していると知らせる必要はありますか?
+- EUでは、状況から明らかな場合を除き必要です。AI法第50条は2026年8月2日から適用されています。チャット画面の明確な表示で実務上は対応できます。従業員に関する判断に使う場合は、後の期限で高リスクの義務が加わります。法務部門や従業員代表に確認してください。
+- 人事ヘルプデスクソフトは必要ですか、それとも自作の人事チャットボットで足りますか?
+- 役割が異なります。人事ヘルプデスクソフトは案件、承認、期限、担当者を管理します。チャットボットは自社文書から質問に答えます。承認や追跡が必要な依頼は、ヘルプデスクやチケットシステムを正式な記録とし、ボットを接続してください。
+- [Flowiseレビュー: ビジュアルLangChainワークフロービルダー](/ja/power-local-llm/flowise-ai-visual-workflow-builder-review) — プロジェクトが終了した理由と、既存環境への影響。
+- 面向IT帮助台和人事的自托管内部聊天机器人:访问控制确保看不到他人的人事数据,支持SSO,使用Dify或Open WebUI部署。
+- **内部IT帮助台和人事聊天机器人应部署在自托管LLM上,使用Dify或Open WebUI等可视化搭建工具(Flowise已停止开发),按员工限定RAG检索范围,并通过SSO组声明而非模型来控制访问。** 谁能看到什么从不由模型决定,而由检索层和身份提供商决定;这道边界能防止一名员工的薪资或病假记录出现在同事的对话里。
+- 在Dify或Open WebUI上自托管;Flowise已归档,并于2026年8月31日终止支持
+- **可视化搭建平台(Dify、Open WebUI)可以更快做出内部聊天应用**,无需从零开发。Flowise已于2026年停止,请勿用于新部署。
+- 使用Dify或Open WebUI等可视化工具在自托管LLM上部署内部IT帮助台和人事聊天机器人,通过SSO和检索范围而非模型实现按员工的访问控制。
+- **SSO协议:** OpenID Connect(OIDC)和SAML。Open WebUI文档支持OAuth/OIDC和受信任请求头登录;Dify在企业版中提供SAML和OIDC单点登录。
+- **部署平台:** Dify和Open WebUI可自托管且持续开发。[Flowise](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review)已归档(2026年8月31日终止支持)。
+- 请假或便利申请背后的健康信息属于GDPR第9条规定的特殊类别个人数据;RAG流水线涉及此类数据时适用的控制措施见[符合GDPR的本地RAG](/zh/power-local-llm/local-rag-for-private-business-data)。
+- 在欧盟,必须让员工知道自己正在与AI系统对话([AI法案第50条](https://artificialintelligenceact.eu/article/50/),自2026年8月2日起适用)。用AI对员工作出决定属于高风险用途,另有更多义务。本文不构成法律建议。
+- **Dify和Open WebUI让你无需自己编写编排层,即可搭建包含模型连接、RAG检索和聊天界面的内部应用。** 上线前请核对许可证:[Open WebUI](https://docs.openwebui.com/license/)在用户超过50人时要求保留其品牌标识,除非有例外或企业许可证;[Dify](https://github.com/langgenius/dify/blob/main/LICENSE)对多租户使用或移除其标志要求商业许可证。
+- Open WebUI以聊天为主,可将模型和知识库分享给用户组,覆盖文档级范围控制。如果机器人需要调用内部工具(创建工单、查询年假余额),Dify提供工作流和智能体层。Flowise已归档,不适合新建项目,见[Dify评测](/zh/power-local-llm/dify-ai-workflow-builder-review)和[Flowise评测](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review)。
+- 先用一部分历史工单测试机器人,再由人事和IT员工在设定期限内审核其草拟回答,之后才让它直接回复员工。
+- **让机器人独立回答和准备;凡是改变访问权限、费用、设备或人事记录的操作都由人批准。** 下表的划分是起点,请按本公司制度调整。
+- 机器人可放在Microsoft Teams、Slack或内网中,但每个渠道都必须把经过验证的SSO身份传给检索层。
+- 每份制度文件都应有负责人和版本日期,并从索引中移除旧版本,避免机器人引用过时规定。
+- OpenID Connect(OIDC)和SAML是将聊天应用接入Okta、Microsoft Entra ID或Google Workspace等身份提供商的常用协议。[Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/)文档记载OIDC(一次一个提供商)及基于声明的组同步,未记载SAML;[Dify企业版](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction)文档记载Web应用支持SAML和OIDC
+- [Open WebUI SSO文档](https://docs.openwebui.com/features/authentication-access/auth/sso/)及[许可证](https://docs.openwebui.com/license/):登录方式和品牌条款。
+- [Dify企业版SSO文档](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction)及[Dify许可证](https://github.com/langgenius/dify/blob/main/LICENSE):单点登录和商业许可条件。
+- [Flowise代码仓库](https://github.com/FlowiseAI/Flowise):项目归档状态。
+- [欧盟AI法案第50条](https://artificialintelligenceact.eu/article/50/):告知用户正在与AI交互的义务。
+- Open WebUI可将模型和知识库分享给用户组,覆盖文档级范围。Dify提供工作流层,你可在其中构建检索过滤。按员工的记录级过滤需要自行实现,通常做成从服务器端会话获取身份的工具。Flowise已归档,请勿用于新部署。请在所用版本中核实行为,参见[Dify评测](/zh/power-local-llm/dify-ai-workflow-builder-review)。
+- 内部帮助台和人事请求量通常低于对外联络中心,因此7-32B的中等模型(例如Qwen3.6 27B或Mistral Small 3.2 24B)是基于检索回答的合理起点。请用本公司制度和语言测试;PromptQuorum未针对此用途测试过这些模型。模型分层见[企业客服本地LLM](/zh/power-local-llm/best-local-llms-customer-support-call-centers-enterprise)。
+- 带出处回答制度问题、查询当前登录员工本人的余额、说明步骤、创建预填工单,通常可以独立完成。访问权限、设备订购、记录更正和需签字的证明应保留人工审批,因为它们会改变后台系统。
+- 先只使用已发布的制度,不含个人记录。放入单独的人事文档集,注明负责人和版本日期;强制SSO,按用户组过滤检索,每条回答显示出处段落,不明确或敏感的问题转给人事。年假余额等个人查询之后再加,通过使用登录身份的工具实现。
+- 在欧盟需要,除非从情境中显而易见:AI法案第50条自2026年8月2日起适用。在聊天窗口中清楚提示即可满足实际需要。如果系统用于对员工作出决定,高风险义务将按更晚的时间表适用。请向法务和员工代表核实。
+- 需要人事帮助台软件,还是自建人事聊天机器人就够了?
+- 两者分工不同。人事帮助台软件管理案件、审批、期限和经办人;聊天机器人根据你的文件回答问题。需要审批或跟进的请求,应以帮助台或工单系统为正式记录,并让机器人与之对接。
+- [Flowise评测:可视化LangChain工作流搭建器](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review):项目为何停止,以及对现有部署意味着什么。
+- Chatbots internos autoalojados para helpdesk de TI y RR. HH.: control de acceso para que nadie vea datos de otro empleado, SSO y Dify u Open WebUI.
+- **Despliega chatbots internos de helpdesk de TI y RR. HH. sobre un LLM autoalojado con un constructor visual como Dify u Open WebUI (Flowise está descontinuado), con RAG limitado por empleado y acceso controlado mediante los claims de grupo del SSO, no mediante el modelo.** El modelo nunca decide qu
+- Autoaloja en Dify u Open WebUI; Flowise está archivado y su soporte terminó el 31 de agosto de 2026
+- Patrón de despliegue: Dify, Open WebUI
+- **Las plataformas visuales (Dify, Open WebUI) son un camino más rápido a una app de chat interna**, sin desarrollar desde cero. Flowise se descontinuó en 2026: no inicies un despliegue nuevo sobre él.
+- Despliega chatbots internos de helpdesk de TI y RR. HH. sobre un LLM autoalojado con un constructor visual como Dify u Open WebUI, con control de acceso por empleado mediante SSO y alcance de recuperación, no mediante el modelo.
+- **Protocolos SSO:** OpenID Connect (OIDC) y SAML. Open WebUI documenta el inicio de sesión OAuth/OIDC y por cabecera de confianza; Dify ofrece SSO SAML y OIDC en su edición Enterprise.
+- **Plataformas de despliegue:** Dify y Open WebUI se pueden autoalojar y se desarrollan activamente. [Flowise](/es/power-local-llm/flowise-ai-visual-workflow-builder-review) está archivado (fin de soporte el 31 de agosto de 2026).
+- Los datos de salud detrás de una solicitud de baja o de adaptación son categorías especiales según el artículo 9 del RGPD; consulta el [RAG local conforme al RGPD](/es/power-local-llm/local-rag-for-private-business-data) para los controles aplicables cuando un pipeline RAG los toca.
+- En la UE hay que informar a los empleados de que hablan con un sistema de IA ([artículo 50 del Reglamento de IA](https://artificialintelligenceact.eu/article/50/), aplicable desde el 2 de agosto de 2026). Usar IA para decidir sobre empleados es un uso de alto riesgo con más obligaciones. No es aseso
+- **Dify y Open WebUI permiten montar una app de chat interna — conexión al modelo, recuperación RAG e interfaz — sin escribir la orquestación por tu cuenta.** Revisa la licencia antes del despliegue: [Open WebUI](https://docs.openwebui.com/license/) exige mantener su marca con más de 50 usuarios, sal
+- Open WebUI está centrado en el chat y permite compartir modelos y bases de conocimiento con grupos de usuarios, lo que cubre el nivel de documento. Dify añade flujos y agentes si el bot debe llamar herramientas internas (crear un ticket, consultar vacaciones). Flowise está archivado y no es opción p
+- Prueba primero el bot con una muestra de tickets antiguos y después haz que RR. HH. y TI revisen sus borradores durante un periodo definido antes de que responda directamente a los empleados.
+- Qué puede terminar el bot solo y qué necesita una persona
+- **Deja que el bot responda y prepare por sí solo; que una persona apruebe todo lo que cambie accesos, dinero, equipos o un expediente de personal.** El reparto siguiente es un punto de partida para ajustar a tus políticas.
+- Requiere persona o aprobación
+- Explicar pasos, iniciar el autoservicio
+- Requiere persona o aprobación
+- Fallo de verificación de identidad, cuentas admin bloqueadas
+- Recoger datos, abrir el ticket
+- Requiere persona o aprobación
+- Aprobación del responsable del sistema
+- Revisar la política, rellenar la solicitud
+- Requiere persona o aprobación
+- Aprobación del jefe y del presupuesto
+- Redactar desde una plantilla
+- Requiere persona o aprobación
+- Saldo o corrección de vacaciones
+- Consultar el saldo de quien inició sesión
+- Requiere persona o aprobación
+- Cualquier corrección del registro
+- Traspasa al sistema de tickets la conversación completa, para que el empleado no tenga que repetir la pregunta.
+- El bot puede ofrecerse en Microsoft Teams, Slack o la intranet, pero cada canal debe pasar una identidad SSO verificada a la capa de recuperación.
+- Asigna a cada documento de política un responsable y una fecha de versión, y retira del índice las versiones sustituidas.
+- OpenID Connect (OIDC) y SAML son los protocolos habituales para conectar una app de chat con un proveedor de identidad como Okta, Microsoft Entra ID o Google Workspace. [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) documenta OIDC (un proveedor a la vez) con sincro
+- [Documentación SSO de Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) y [licencia](https://docs.openwebui.com/license/): opciones de acceso y condiciones de marca.
+- [Documentación SSO de Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) y [licencia de Dify](https://github.com/langgenius/dify/blob/main/LICENSE): inicio de sesión único y condiciones de licencia comercial.
+- [Repositorio de Flowise](https://github.com/FlowiseAI/Flowise): estado del proyecto archivado.
+- [Reglamento de IA, artículo 50](https://artificialintelligenceact.eu/article/50/): obligación de informar de que se interactúa con una IA.
+- Open WebUI permite compartir modelos y bases de conocimiento con grupos, lo que cubre el nivel de documento. Dify aporta la capa de flujos donde construyes el filtrado de la recuperación. El filtrado por empleado a nivel de registro lo desarrollas tú, normalmente como una herramienta que toma la ide
+- El tráfico interno de helpdesk y RR. HH. suele ser menor que el de un centro de contacto externo. Un modelo medio de 7-32B, por ejemplo Qwen3.6 27B o Mistral Small 3.2 24B, es un punto de partida razonable para respuestas basadas en recuperación. Pruébalo con tus documentos e idiomas; PromptQuorum n
+- ¿Qué solicitudes internas puede completar el bot sin intervención humana?
+- Responder preguntas de política con su fuente, consultar el saldo del propio empleado conectado, explicar pasos y abrir un ticket ya rellenado suelen poder hacerse solos. Los permisos, pedidos de equipos, correcciones de registros y certificados firmados mantienen aprobación humana porque cambian un
+- ¿Cómo crear con seguridad un bot interno de RR. HH. sobre documentos de política?
+- Empieza solo con políticas publicadas, sin expedientes personales. Indéxalas en una colección de RR. HH. propia con responsable y fecha de versión, exige SSO, filtra por grupo, muestra el pasaje fuente en cada respuesta y deriva a RR. HH. las preguntas dudosas o sensibles. Las consultas personales l
+- ¿Hay que avisar a los empleados de que hablan con una IA?
+- En la UE sí, salvo que sea evidente por el contexto: el artículo 50 del Reglamento de IA se aplica desde el 2 de agosto de 2026. Un aviso claro en la ventana de chat cubre el caso práctico. Si el sistema se usa para decidir sobre empleados, hay obligaciones de alto riesgo con un calendario posterior
+- ¿Hace falta un software de helpdesk de RR. HH. o basta un chatbot propio?
+- Cumplen funciones distintas. El software de helpdesk de RR. HH. gestiona casos, aprobaciones, plazos y responsables. Un chatbot responde preguntas a partir de tus documentos. Si las solicitudes requieren aprobación o seguimiento, deja el sistema de tickets como registro y conecta el bot a él.
+- [Reseña de Flowise: constructor visual de flujos LangChain](/es/power-local-llm/flowise-ai-visual-workflow-builder-review): por qué se descontinuó el proyecto y qué implica para las instalaciones existentes.
+- Chatbots internos auto-hospedados para helpdesk de TI e RH: controle de acesso para ninguém ver dados de outro colaborador, SSO e Dify ou Open WebUI.
+- **Implante chatbots internos de helpdesk de TI e RH em um LLM auto-hospedado com um construtor visual como Dify ou Open WebUI (o Flowise foi descontinuado), com RAG limitado por colaborador e acesso controlado pelos claims de grupo do SSO, não pelo modelo.** O modelo nunca decide quem vê o quê; quem
+- Hospede no Dify ou no Open WebUI; o Flowise está arquivado e o suporte terminou em 31 de agosto de 2026
+- Padrão de implantação: Dify, Open WebUI
+- **Plataformas visuais (Dify, Open WebUI) são um caminho mais rápido para um app de chat interno**, sem desenvolver do zero. O Flowise foi descontinuado em 2026: não comece uma implantação nova nele.
+- Implante chatbots internos de helpdesk de TI e RH em um LLM auto-hospedado com um construtor visual como Dify ou Open WebUI, com controle de acesso por colaborador via SSO e escopo de recuperação, não pelo modelo.
+- **Protocolos SSO:** OpenID Connect (OIDC) e SAML. O Open WebUI documenta login OAuth/OIDC e por cabeçalho confiável; o Dify oferece SSO SAML e OIDC na edição Enterprise.
+- **Plataformas de implantação:** Dify e Open WebUI podem ser auto-hospedados e seguem em desenvolvimento ativo. O [Flowise](/pt/power-local-llm/flowise-ai-visual-workflow-builder-review) está arquivado (fim do suporte em 31 de agosto de 2026).
+- Informações de saúde por trás de um pedido de licença ou adaptação são categorias especiais pelo artigo 9 do GDPR (no Brasil, dados sensíveis pela LGPD); veja o [RAG local em conformidade](/pt/power-local-llm/local-rag-for-private-business-data) para os controles aplicáveis.
+- Na UE, os colaboradores precisam ser informados de que falam com um sistema de IA ([artigo 50 do AI Act](https://artificialintelligenceact.eu/article/50/), aplicável desde 2 de agosto de 2026). Usar IA para decidir sobre colaboradores é um uso de alto risco, com mais obrigações. Isto não é aconselha
+- **Dify e Open WebUI permitem montar um app de chat interno — conexão ao modelo, recuperação RAG e interface — sem escrever a orquestração.** Confira a licença antes da implantação: o [Open WebUI](https://docs.openwebui.com/license/) exige manter sua marca acima de 50 usuários, salvo exceção ou licen
+- O Open WebUI é focado em chat e permite compartilhar modelos e bases de conhecimento com grupos de usuários, o que cobre o nível de documento. O Dify acrescenta fluxos e agentes se o bot precisar chamar ferramentas internas (abrir chamado, consultar férias). O Flowise está arquivado e não serve para
+- Primeiro teste o bot com uma amostra de chamados antigos; depois, RH e TI revisam os rascunhos por um período definido antes que ele responda direto aos colaboradores.
+- O que o bot resolve sozinho e o que precisa de uma pessoa
+- **Deixe o bot responder e preparar sozinho; uma pessoa aprova tudo o que altera acesso, dinheiro, equipamento ou o cadastro de pessoal.** A divisão abaixo é um ponto de partida para adaptar às suas políticas.
+- Precisa de pessoa ou aprovação
+- Explicar passos, iniciar o autosserviço
+- Precisa de pessoa ou aprovação
+- Falha na verificação de identidade, contas admin bloqueadas
+- Coletar dados, abrir o chamado
+- Precisa de pessoa ou aprovação
+- Aprovação do responsável pelo sistema
+- Conferir a política, preencher o pedido
+- Precisa de pessoa ou aprovação
+- Aprovação do gestor e do orçamento
+- Redigir a partir de um modelo
+- Precisa de pessoa ou aprovação
+- Saldo ou correção de férias
+- Consultar o saldo de quem está logado
+- Precisa de pessoa ou aprovação
+- Qualquer correção no registro
+- Passe a conversa inteira para o sistema de chamados, para o colaborador não repetir a pergunta.
+- O bot pode ficar no Microsoft Teams, no Slack ou na intranet, mas cada canal precisa repassar uma identidade SSO verificada à camada de recuperação.
+- Dê a cada documento de política um responsável e uma data de versão, e remova do índice as versões substituídas.
+- OpenID Connect (OIDC) e SAML são os protocolos comuns para ligar um app de chat a um provedor de identidade como Okta, Microsoft Entra ID ou Google Workspace. O [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) documenta OIDC (um provedor por vez) com sincronização de
+- [Documentação de SSO do Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) e [licença](https://docs.openwebui.com/license/): opções de login e termos de marca.
+- [Documentação de SSO do Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) e [licença do Dify](https://github.com/langgenius/dify/blob/main/LICENSE): login único e condições de licença comercial.
+- [Repositório do Flowise](https://github.com/FlowiseAI/Flowise): situação do projeto arquivado.
+- [AI Act da UE, artigo 50](https://artificialintelligenceact.eu/article/50/): dever de informar que há interação com IA.
+- O Open WebUI permite compartilhar modelos e bases de conhecimento com grupos, o que cobre o nível de documento. O Dify fornece a camada de fluxos onde você constrói o filtro de recuperação. O filtro por colaborador no nível de registro é você quem desenvolve, em geral como uma ferramenta que obtém a
+- O volume interno de helpdesk e RH costuma ser menor que o de um contact center externo. Um modelo médio de 7-32B, por exemplo Qwen3.6 27B ou Mistral Small 3.2 24B, é um ponto de partida razoável para respostas baseadas em recuperação. Teste com seus documentos e idiomas; o PromptQuorum não testou es
+- Quais solicitações internas o bot resolve sem uma pessoa?
+- Responder dúvidas de política citando a fonte, consultar o saldo do próprio colaborador logado, explicar passos e abrir um chamado pré-preenchido costumam rodar sozinhos. Permissões, pedidos de equipamento, correções de registro e declarações assinadas mantêm aprovação humana, pois alteram um sistem
+- Como criar com segurança um bot interno de RH sobre documentos de política?
+- Comece só com políticas publicadas, sem prontuários pessoais. Indexe-as em uma coleção de RH própria, com responsável e data de versão, exija SSO, filtre por grupo, mostre o trecho-fonte em cada resposta e encaminhe ao RH perguntas vagas ou sensíveis. Consultas pessoais vêm depois, por uma ferrament
+- É preciso avisar os colaboradores de que estão falando com uma IA?
+- Na UE, sim, a menos que seja óbvio pelo contexto: o artigo 50 do AI Act vale desde 2 de agosto de 2026. Um aviso claro na janela do chat resolve o caso prático. Se o sistema for usado para decidir sobre colaboradores, há obrigações de alto risco em cronograma posterior. Confirme com o jurídico e, no
+- É preciso um software de helpdesk de RH ou um chatbot próprio basta?
+- As funções são diferentes. O software de helpdesk de RH controla casos, aprovações, prazos e responsáveis. O chatbot responde perguntas com base nos seus documentos. Se as solicitações exigem aprovação ou acompanhamento, mantenha o sistema de chamados como registro e conecte o bot a ele.
+- [Análise do Flowise: construtor visual de fluxos LangChain](/pt/power-local-llm/flowise-ai-visual-workflow-builder-review): por que o projeto foi descontinuado e o que isso significa para instalações existentes.
+- روبوتات دردشة داخلية مستضافة ذاتياً للدعم التقني والموارد البشرية: تحكم بالوصول يمنع رؤية بيانات موظف آخر، وSSO، وDify أو Open WebUI.
+- **انشر روبوتات الدردشة الداخلية للدعم التقني والموارد البشرية على LLM مستضاف ذاتياً عبر أداة بناء مرئية مثل Dify أو Open WebUI (توقف تطوير Flowise)، مع حصر RAG لكل موظف وفرض الوصول عبر مطالبات المجموعات في SSO لا عبر النموذج.** النموذج لا يقرر من يرى ماذا؛ طبقة الاسترجاع ومزود الهوية يقرران ذلك، وهذ
+- استضف على Dify أو Open WebUI؛ أُرشف Flowise وانتهى دعمه في 31 أغسطس 2026
+- نمط النشر: Dify وOpen WebUI
+- الروبوت وحده أم موافقة بشرية
+- **منصات البناء المرئي (Dify وOpen WebUI) طريق أسرع إلى تطبيق دردشة داخلي** دون بناء من الصفر. توقف Flowise في 2026، فلا تبدأ عليه نشراً جديداً.
+- انشر روبوتات الدعم التقني والموارد البشرية الداخلية على LLM مستضاف ذاتياً بأداة مرئية مثل Dify أو Open WebUI، مع تحكم بالوصول لكل موظف عبر SSO ونطاق الاسترجاع لا عبر النموذج.
+- **بروتوكولات SSO:** OpenID Connect (OIDC) وSAML. يوثّق Open WebUI الدخول عبر OAuth/OIDC والترويسة الموثوقة، ويوفر Dify الدخول الموحد SAML وOIDC في إصدار Enterprise.
+- **منصات النشر:** يمكن استضافة Dify وOpen WebUI ذاتياً وهما قيد التطوير النشط. [Flowise](/ar/power-local-llm/flowise-ai-visual-workflow-builder-review) مؤرشف (انتهى الدعم في 31 أغسطس 2026).
+- المعلومات الصحية المرتبطة بطلب إجازة أو تسهيل هي فئة خاصة من البيانات بموجب المادة 9 من GDPR؛ راجع [RAG المحلي المتوافق مع GDPR](/ar/power-local-llm/local-rag-for-private-business-data) للضوابط عند تعامل خط RAG معها.
+- في الاتحاد الأوروبي يجب إبلاغ الموظفين بأنهم يتحدثون مع نظام ذكاء اصطناعي ([المادة 50 من قانون الذكاء الاصطناعي](https://artificialintelligenceact.eu/article/50/)، سارية منذ 2 أغسطس 2026). استخدامه لاتخاذ قرارات بشأن الموظفين استخدام عالي المخاطر بالتزامات إضافية. هذا ليس استشارة قانونية.
+- **يتيح Dify وOpen WebUI تجميع تطبيق دردشة داخلي (اتصال بالنموذج واسترجاع RAG وواجهة) دون كتابة طبقة التنسيق بنفسك.** راجع الترخيص قبل النشر: يشترط [Open WebUI](https://docs.openwebui.com/license/) إبقاء علامته عند تجاوز 50 مستخدماً ما لم يوجد استثناء أو ترخيص Enterprise، ويشترط [Dify](https://github
+- يركز Open WebUI على الدردشة ويتيح مشاركة النماذج وقواعد المعرفة مع مجموعات المستخدمين، ما يغطي مستوى المستند. يضيف Dify سير العمل والوكلاء إذا احتاج الروبوت إلى أدوات داخلية (إنشاء تذكرة أو الاستعلام عن رصيد الإجازات). أما Flowise فمؤرشف وليس خياراً لمشروع جديد؛ راجع [مراجعة Dify](/ar/power-local-ll
+- اختبر الروبوت أولاً على عينة من التذاكر السابقة، ثم اجعل موظفي الموارد البشرية والتقنية يراجعون مسوداته لفترة محددة قبل أن يجيب الموظفين مباشرة.
+- ما ينجزه الروبوت وحده وما يحتاج إلى إنسان
+- **دع الروبوت يجيب ويجهّز وحده، واجعل الإنسان يوافق على كل ما يغيّر الصلاحيات أو المال أو الأجهزة أو سجل الموظف.** التقسيم أدناه نقطة بداية تعدّلها وفق سياساتك.
+- شرح الخطوات وبدء الخدمة الذاتية
+- فشل التحقق من الهوية وحسابات المشرفين المقفلة
+- مراجعة السياسة وتعبئة الطلب
+- تدقيق الموارد البشرية وتوقيعها
+- الاستعلام عن رصيد الموظف المسجل دخوله
+- انقل المحادثة كاملة إلى نظام التذاكر كي لا يعيد الموظف سؤاله.
+- يمكن تقديم الروبوت في Microsoft Teams أو Slack أو الشبكة الداخلية، على أن يمرر كل قناة هوية SSO موثقة إلى طبقة الاسترجاع.
+- حدد لكل وثيقة سياسة مسؤولاً وتاريخ إصدار، وأزل الإصدارات القديمة من الفهرس حتى لا يقتبس الروبوت قاعدة منتهية.
+- OpenID Connect (OIDC) وSAML هما البروتوكولان الشائعان لربط تطبيق الدردشة بمزود هوية مثل Okta أو Microsoft Entra ID أو Google Workspace. يوثّق [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) بروتوكول OIDC (مزود واحد في كل مرة) مع مزامنة المجموعات من المطالبات دون SAM
+- [وثائق SSO في Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/) و[الترخيص](https://docs.openwebui.com/license/): خيارات الدخول وشروط العلامة.
+- [وثائق SSO في Dify Enterprise](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction) و[ترخيص Dify](https://github.com/langgenius/dify/blob/main/LICENSE): الدخول الموحد وشروط الترخيص التجاري.
+- [مستودع Flowise](https://github.com/FlowiseAI/Flowise): حالة المشروع المؤرشف.
+- [قانون الذكاء الاصطناعي الأوروبي، المادة 50](https://artificialintelligenceact.eu/article/50/): واجب الإبلاغ بالتفاعل مع الذكاء الاصطناعي.
+- يتيح Open WebUI مشاركة النماذج وقواعد المعرفة مع المجموعات، ما يغطي مستوى المستند. ويوفر Dify طبقة سير العمل التي تبني فيها ترشيح الاسترجاع. أما الترشيح على مستوى السجل لكل موظف فتطوره بنفسك، عادةً كأداة تأخذ الهوية من جلسة الخادم. Flowise مؤرشف، فلا تبنِ عليه نشراً جديداً. تحقق من السلوك في إصدارك،
+- عادةً ما تكون طلبات الدعم الداخلي والموارد البشرية أقل حجماً من مركز اتصال خارجي، لذا فإن نموذجاً متوسطاً بين 7 و32B مثل Qwen3.6 27B أو Mistral Small 3.2 24B نقطة بداية معقولة للإجابات المستندة إلى الاسترجاع. اختبره على وثائقك ولغاتك؛ لم يختبر PromptQuorum هذه النماذج لهذا الاستخدام. راجع [نماذج LLM
+- ما الطلبات الداخلية التي ينجزها الروبوت دون تدخل بشري؟
+- الإجابة عن أسئلة السياسات مع ذكر المصدر، والاستعلام عن رصيد الموظف المسجل دخوله، وشرح الخطوات، وفتح تذكرة معبأة مسبقاً يمكن أن تتم عادةً دون تدخل. أما الصلاحيات وطلبات الأجهزة وتصحيح السجلات والخطابات الموقعة فتبقى بموافقة بشرية لأنها تغيّر نظاماً خلفياً.
+- كيف أبني روبوت موارد بشرية داخلياً على وثائق السياسات بأمان؟
+- ابدأ بالسياسات المنشورة فقط دون سجلات شخصية. ضعها في مجموعة خاصة بالموارد البشرية مع مسؤول وتاريخ إصدار، وافرض SSO، ورشّح الاسترجاع حسب المجموعة، واعرض المقطع المصدر مع كل إجابة، وحوّل الأسئلة الغامضة أو الحساسة إلى الموارد البشرية. أضف الاستعلامات الشخصية لاحقاً عبر أداة تستخدم هوية المستخدم المسجل
+- هل يجب إبلاغ الموظفين بأنهم يتحدثون مع ذكاء اصطناعي؟
+- في الاتحاد الأوروبي نعم ما لم يكن ذلك واضحاً من السياق: المادة 50 من القانون سارية منذ 2 أغسطس 2026. إشعار واضح في نافذة الدردشة يغطي الحالة العملية. وإذا استُخدم النظام لاتخاذ قرارات بشأن الموظفين فتُضاف التزامات عالية المخاطر وفق جدول لاحق. راجع فريقك القانوني.
+- هل تحتاج إلى برنامج مكتب مساعدة للموارد البشرية أم يكفي روبوت مبني ذاتياً؟
+- لكل منهما دور مختلف. يتتبع برنامج مكتب مساعدة الموارد البشرية الحالات والموافقات والمواعيد والمسؤولين، بينما يجيب الروبوت عن الأسئلة من وثائقك. إذا احتاجت الطلبات إلى موافقة أو متابعة فأبقِ نظام التذاكر سجلاً رسمياً واربط الروبوت به.
+- [مراجعة Flowise: أداة بناء سير عمل LangChain المرئية](/ar/power-local-llm/flowise-ai-visual-workflow-builder-review): سبب توقف المشروع وما يعنيه للتثبيتات القائمة.
+- IT 헬프데스크와 HR용 자체 호스팅 사내 챗봇: 다른 직원의 HR 데이터를 볼 수 없는 접근 제어, SSO, Dify 또는 Open WebUI 배포.
+- **사내 IT 헬프데스크와 HR 챗봇은 Dify나 Open WebUI 같은 비주얼 빌더(Flowise는 개발이 중단되었습니다)를 사용해 자체 호스팅 LLM에 배포하고, RAG 범위를 직원별로 제한하며, 접근 제어는 모델이 아닌 SSO 그룹 클레임으로 적용해야 합니다.** 누가 무엇을 볼 수 있는지는 모델이 아니라 검색 계층과 ID 공급자가 결정합니다. 이 경계가 한 직원의 급여나 병가 기록이 동료의 채팅에 나타나는 것을 막습니다.
+- Dify 또는 Open WebUI에 자체 호스팅. Flowise는 보관 처리되었고 2026년 8월 31일 지원이 종료되었습니다
+- **비주얼 빌더 플랫폼(Dify, Open WebUI)은 사내 채팅 앱을 더 빠르게 만드는 방법입니다.** 처음부터 개발할 필요가 없습니다. Flowise는 2026년에 중단되었으므로 신규 배포에 사용하지 마십시오.
+- Dify나 Open WebUI 같은 비주얼 빌더로 자체 호스팅 LLM에 사내 IT 헬프데스크와 HR 챗봇을 배포하고, 직원별 접근 제어는 모델이 아닌 SSO와 검색 범위로 적용합니다.
+- **SSO 프로토콜:** OpenID Connect(OIDC)와 SAML. Open WebUI는 OAuth/OIDC와 신뢰 헤더 로그인을 문서화하고, Dify는 Enterprise 에디션에서 SAML과 OIDC 통합 로그인을 제공합니다.
+- **배포 플랫폼:** Dify와 Open WebUI는 자체 호스팅이 가능하며 개발이 계속되고 있습니다. [Flowise](/ko/power-local-llm/flowise-ai-visual-workflow-builder-review)는 보관 처리되었습니다(2026년 8월 31일 지원 종료).
+- 휴가나 편의 지원 신청에 담긴 건강 정보는 GDPR 제9조의 특수 범주 개인정보입니다. RAG 파이프라인이 이런 데이터를 다룰 때의 통제 항목은 [GDPR 준수 로컬 RAG](/ko/power-local-llm/local-rag-for-private-business-data)를 참고하십시오.
+- EU에서는 직원에게 AI 시스템과 대화 중임을 알려야 합니다([AI 법 제50조](https://artificialintelligenceact.eu/article/50/), 2026년 8월 2일부터 적용). 직원에 관한 결정에 AI를 쓰는 것은 고위험 용도로 추가 의무가 있습니다. 법률 자문이 아닙니다.
+- **Dify와 Open WebUI를 사용하면 오케스트레이션을 직접 작성하지 않고 모델 연결, RAG 검색, 채팅 화면을 갖춘 사내 앱을 만들 수 있습니다.** 배포 전에 라이선스를 확인하십시오. [Open WebUI](https://docs.openwebui.com/license/)는 사용자가 50명을 넘으면 예외나 Enterprise 라이선스가 없는 한 브랜드 표시를 유지해야 하며, [Dify](https://github.com/langgenius/dify/blob/main/LICENSE)는 멀티테넌트 사용이나 로고 제거에 상용 
+- Open WebUI는 채팅 중심이며 모델과 지식 베이스를 사용자 그룹에 공유할 수 있어 문서 수준 범위를 지원합니다. 봇이 사내 도구(티켓 생성, 휴가 잔여일 조회)를 호출해야 한다면 Dify가 워크플로와 에이전트를 더합니다. Flowise는 보관 처리되어 신규 구축에는 선택지가 아닙니다. [Dify 리뷰](/ko/power-local-llm/dify-ai-workflow-builder-review)와 [Flowise 리뷰](/ko/power-local-llm/flowise-ai-visual-workflow-builder-revie
+- 먼저 과거 티켓 일부로 봇을 시험한 다음, 직원에게 직접 답하기 전에 일정 기간 HR·IT 담당자가 답변 초안을 검토합니다.
+- 봇이 혼자 끝낼 수 있는 요청과 사람이 필요한 요청
+- **답변과 준비는 봇에게 맡기고, 접근 권한·비용·장비·인사 기록을 바꾸는 작업은 사람이 승인합니다.** 아래 구분은 출발점이므로 사내 규정에 맞게 조정하십시오.
+- 티켓 시스템으로 넘길 때 전체 대화를 함께 전달해 직원이 같은 질문을 반복하지 않게 합니다.
+- 봇은 Microsoft Teams, Slack, 인트라넷에서 제공할 수 있지만, 모든 채널이 검증된 SSO 신원을 검색 계층에 전달해야 합니다.
+- 규정 문서마다 담당자와 버전 날짜를 지정하고, 대체된 버전은 인덱스에서 삭제해 봇이 옛 규정을 인용하지 않게 합니다.
+- OpenID Connect(OIDC)와 SAML은 채팅 앱을 Okta, Microsoft Entra ID, Google Workspace 같은 ID 공급자에 연결하는 일반적인 프로토콜입니다. [Open WebUI](https://docs.openwebui.com/features/authentication-access/auth/sso/)는 OIDC(한 번에 공급자 하나)와 클레임 기반 그룹 동기화를 문서화하며 SAML은 설명하지 않습니다. [Dify Enterprise](https://enterprise-docs.dify.ai/en/
+- [Open WebUI SSO 문서](https://docs.openwebui.com/features/authentication-access/auth/sso/)와 [라이선스](https://docs.openwebui.com/license/) — 로그인 방식과 브랜드 조건.
+- [Dify Enterprise SSO 문서](https://enterprise-docs.dify.ai/en/3.3.x/administer/sso/introduction)와 [Dify 라이선스](https://github.com/langgenius/dify/blob/main/LICENSE) — 통합 로그인과 상용 라이선스 조건.
+- [Flowise 저장소](https://github.com/FlowiseAI/Flowise) — 보관된 프로젝트 상태.
+- [EU AI 법 제50조](https://artificialintelligenceact.eu/article/50/) — AI와 상호작용함을 알릴 의무.
+- Open WebUI는 모델과 지식 베이스를 그룹에 공유할 수 있어 문서 수준 범위를 지원합니다. Dify는 검색 필터를 구성하는 워크플로 계층을 제공합니다. 직원별 레코드 수준 필터링은 직접 구현해야 하며, 보통 서버 측 세션에서 신원을 가져오는 도구로 만듭니다. Flowise는 보관 처리되었으므로 신규 배포에 사용하지 마십시오. 사용 중인 버전의 동작을 확인하고 [Dify 리뷰](/ko/power-local-llm/dify-ai-workflow-builder-review)를 참고하십시오.
+- 사내 헬프데스크와 HR 문의는 일반적으로 외부 컨택센터보다 양이 적으므로, 7-32B급 중형 모델(예: Qwen3.6 27B 또는 Mistral Small 3.2 24B)이 검색 기반 답변의 합리적인 출발점입니다. 자체 규정 문서와 언어로 시험하십시오. PromptQuorum은 이 용도로 이 모델들을 테스트하지 않았습니다. 모델 구분은 [기업 고객 지원용 로컬 LLM](/ko/power-local-llm/best-local-llms-customer-support-call-centers-enterprise)을 참고하십시오.
+- 사람 없이 봇이 끝낼 수 있는 사내 요청은 무엇입니까?
+- 출처를 밝힌 규정 답변, 로그인한 직원 본인의 잔여일 조회, 절차 안내, 내용이 채워진 티켓 생성은 대개 봇 혼자 처리할 수 있습니다. 접근 권한, 장비 주문, 기록 정정, 서명이 필요한 증명서는 백엔드 시스템을 바꾸므로 사람의 승인을 유지합니다.
+- 규정 문서로 사내 HR 서비스용 챗봇을 안전하게 만들려면 어떻게 합니까?
+- 먼저 개인 기록 없이 공개된 규정만 사용합니다. 담당자와 버전 날짜가 있는 별도 HR 컬렉션에 색인하고, SSO를 필수로 하며, 그룹별로 검색을 필터링하고, 답변마다 출처 구절을 보여 주고, 모호하거나 민감한 질문은 HR에 넘깁니다. 휴가 잔여일 같은 개인 조회는 로그인 신원을 사용하는 도구로 나중에 추가합니다.
+- EU에서는 상황상 명백하지 않은 한 알려야 합니다. AI 법 제50조는 2026년 8월 2일부터 적용됩니다. 채팅 창의 명확한 안내로 실무상 대응할 수 있습니다. 직원에 관한 결정에 쓰는 경우에는 이후 일정에 따라 고위험 의무가 더해집니다. 한국에서는 개인정보 보호법 적용 여부도 법무팀과 확인하십시오.
+- HR 헬프데스크 소프트웨어가 필요합니까, 직접 만든 HR 서비스용 챗봇으로 충분합니까?
+- 역할이 다릅니다. HR 헬프데스크 소프트웨어는 사례, 승인, 기한, 담당자를 관리합니다. 챗봇은 문서를 바탕으로 질문에 답합니다. 승인이나 후속 조치가 필요한 요청은 헬프데스크나 티켓 시스템을 공식 기록으로 두고 봇을 연결하십시오.
+- [Flowise 리뷰: 비주얼 LangChain 워크플로 빌더](/ko/power-local-llm/flowise-ai-visual-workflow-builder-review) — 프로젝트가 중단된 이유와 기존 설치에 미치는 영향.

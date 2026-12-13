@@ -1,0 +1,1081 @@
+
+## 2026-12-13 (vs origin/main)
+- Choose a team prompt framework: CO-STAR for complex tasks, CRAFT for marketing writing, RISEN for revising drafts, RTF for routine tasks. Matrix.
+- How teams choose a prompt framework: decision matrix by use case, CO-STAR vs CRAFT vs RISEN vs RTF, when a custom framework fits, and an onboarding plan.
+- **The right prompt framework for your team depends on your dominant use case: CO-STAR for complex tasks with many constraints; CRAFT for marketing and communication writing; RISEN for improving an existing draft in cycles; RTF for routine, format-driven tasks.** A practical setup is one primary fram
+- Once three or more people write prompts, a shared framework is worth adopting (a rule of thumb, not a measured threshold)
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response, for complex tasks
+- CRAFT: Context, Role, Audience, Format, Tone, for marketing and communication writing
+- RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps, for revising a draft you already have
+- RTF: Role, Task, Format, for routine tasks
+- Consider a custom framework when you keep making the same 3+ changes to a standard one
+- https://www.promptquorum.com/prompt-engineering/prompt-framework-selection-for-teams
+- Choose a prompt framework for your team: CO-STAR for complex tasks, CRAFT for marketing writing, RISEN for revising drafts, RTF for routine tasks. Decision matrix by use case.
+- Complex tasks, research, analysis, compliance briefs. Components: Context, Objective, Style, Tone, Audience, Response.
+- Marketing and communication writing. Components: Context, Role, Audience, Format, Tone.
+- Iterative revision of an existing draft. Steps: Refine, Inspect, Summarize, Evaluate, Next Steps.
+- Routine tasks and format-driven output. Components: Role, Task, Format.
+- Domain-specific workflows with components that standard frameworks do not cover.
+- Teams with several prompt authors or use cases benefit from a shared prompt framework. Choose CO-STAR for complex tasks with varying audience and style, CRAFT for marketing and communication writing, RISEN for improving an existing draft, RTF for routine tasks, or build a custom framework if you kee
+- Without a shared framework, the cost tends to grow with the team. Two people can align on prompt style informally. With more authors, prompts diverge, reviews turn into style debates and model comparisons get harder to read because the inputs differ.
+- Onboarding is also easier with a documented framework: a new team member has a template and examples to copy instead of having to infer the house style from old prompts.
+- Popular frameworks share much of the same ground, such as context, role, task, audience and tone, so agreeing on any of them can matter more than which one you pick. A [2026 preprint by a single author](https://arxiv.org/abs/2603.29953) found that CO-STAR, RISEN and 5W3H reached similar goal-alignme
+- Marketing and communication writing, brand voice
+- Technical or structured output where reader and voice matter less
+- Revising an existing draft in trackable cycles
+- Writing a first draft from nothing
+- **CO-STAR is the right choice when your prompts require multiple constraints that must be defined explicitly before the task: objective, audience, style, tone and response format change between prompts.** If all your prompts share the same audience and style, CO-STAR adds components you fill in iden
+- **CRAFT is the right choice for marketing and communication writing where the reader and the voice matter.** It has one field fewer than CO-STAR and asks for a role, which CO-STAR does not.
+- CRAFT components: Context (background on the product or campaign), Role (the voice or professional perspective the model adopts), Audience (the target reader and their needs), Format (length and structure), Tone (how it should sound). PromptQuorum\'s built-in CRAFT option uses different fields: Cont
+- Example use case: a product description for a new feature. Context = feature launch and existing product voice guide. Role = B2B SaaS copywriter. Audience = customer support leads. Format = three variants of 60 words each. Tone = clear and concrete, no hype.
+- **RISEN is an iterative revision loop: Refine, Inspect, Summarize, Evaluate, Next Steps. Use it when you already have a draft and want to improve it in steps you can check.** It is not a first-draft template, so teams usually pair it with CO-STAR or CRAFT: one to create, RISEN to revise.
+- Refine improves the draft, Inspect lists each change with its reason, Summarize explains the new version, Evaluate scores it against your criteria (for example on a 1 to 5 scale), and Next Steps proposes the next round of improvements. The [RISEN framework guide](/prompt-engineering/risen-framework)
+- The letters are expanded differently elsewhere. PromptQuorum\'s built-in RISEN option uses Role, Instructions, Steps, End goal, Narrowing. To run the revision loop described here, paste it as your own prompt or save it as a custom framework.
+- **Build a custom framework when three signals appear: you modify a standard framework the same way every time, output requires a component no standard framework covers, or people routinely skip parts of the current one (as a rule of thumb, team compliance below 80%).** Any one of these signals is a 
+- Signal 2 — missing component: if your prompts require something no standard framework includes (escalation logic, regulatory citation, output schema enforcement, persona tier), that component belongs in a framework. Signal 3 — compliance below 80%: if members skip sections of the current framework b
+- **Plan framework onboarding as a short guided session followed by supervised practice.** One plan to start from: a 90-minute session on the framework structure, then 5 supervised prompts with structured feedback, then 2 weeks of independent prompting with a weekly review.
+- Run the 5 supervised prompts on GPT-5.6 and Claude Sonnet 5.5 via PromptQuorum so new team members see how the same prompt behaves on different models. This helps catch component definitions that only work on one model. PromptQuorum has CO-STAR, CRAFT, RISEN and RTF built in, plus two slots for your
+- Document the framework in the team\'s prompt library with 3 annotated example prompts covering the most common use cases. Without annotated examples, new members are likely to interpret each component in their own way.
+- Teams with several prompt authors or use cases benefit from a shared framework
+- CO-STAR: complex tasks where objective, audience, style and tone vary
+- CRAFT: marketing and communication writing (Context, Role, Audience, Format, Tone)
+- RISEN: revising an existing draft in cycles (Refine, Inspect, Summarize, Evaluate, Next Steps)
+- RTF: routine tasks where Role, Task and Format are enough
+- Consider a custom framework when you keep adding the same 3+ components or people skip parts of the current one
+- Use CO-STAR for complex tasks with defined audience and style constraints, CRAFT for marketing and communication writing, RISEN for revising an existing draft, and RTF for routine tasks. If your team keeps modifying one framework in the same 3 or more ways, consider a custom one.
+- One or two people writing simple, one-off prompts usually do not need a formal framework. Three or more authors, several use cases or uneven output quality are good reasons to agree on one.
+- CO-STAR has six fields: Context, Objective, Style, Tone, Audience, Response. CRAFT has five: Context, Role, Audience, Format, Tone. CRAFT adds a role; CO-STAR spells out the objective and writing style.
+- Build one when you apply the same 3 or more modifications to a standard framework for every prompt, when output needs a domain-specific component no standard framework covers, or when people routinely skip parts of the current one.
+- As a planning estimate, allow 1 to 2 hours to learn a standard framework and about a week of supervised practice. Allow 4 to 8 hours to design a custom one. PromptQuorum has not measured these times in a study.
+- Yes, you can combine components from CO-STAR, CRAFT or RTF, but name, document and test the result as your own custom framework.
+- What do CO-STAR, CRAFT, RISEN and RTF stand for?
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response. CRAFT: Context, Role, Audience, Format, Tone. RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps. RTF: Role, Task, Format. Some sources and tools expand CRAFT and RISEN differently.
+- What data protection rules should a shared prompt framework cover?
+- Write into the framework which data may go into a prompt at all, which needs to be anonymized and which must stay on local models. Check the rules that apply to you, such as the GDPR for personal data of people in the EU. This is not legal advice.
+- How does a team keep one framework consistent across languages?
+- Keep one master definition of each component, translate the template and examples once, and test each language version on the models you use, because results can differ between languages.
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Structured Intent: CO-STAR, RISEN and 5W3H compared (arXiv preprint)
+- https://arxiv.org/abs/2603.29953
+- Prompt-Framework fürs Team: CO-STAR für komplexe Aufgaben, CRAFT für Marketingtexte, RISEN zum Überarbeiten von Entwürfen, RTF für Routine. Mit Matrix.
+- Wie Teams ein Prompt-Framework wählen: Matrix nach Anwendungsfall, CO-STAR, CRAFT, RISEN und RTF im Vergleich, wann ein eigenes passt, plus Einarbeitungsplan.
+- **Das passende Prompt-Framework für Ihr Team hängt vom häufigsten Anwendungsfall ab: CO-STAR für komplexe Aufgaben mit vielen Vorgaben, CRAFT für Marketing- und Kommunikationstexte, RISEN für die schrittweise Verbesserung eines vorhandenen Entwurfs, RTF für Routineaufgaben mit festem Format.** Prakt
+- Sobald drei oder mehr Personen Prompts schreiben, lohnt ein gemeinsames Framework (Faustregel, keine gemessene Schwelle)
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response für komplexe Aufgaben
+- CRAFT: Context, Role, Audience, Format, Tone für Marketing- und Kommunikationstexte
+- RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps zum Überarbeiten eines vorhandenen Entwurfs
+- RTF: Role, Task, Format für Routineaufgaben
+- Ein eigenes Framework erwägen, wenn Sie ein Standard-Framework immer wieder auf dieselben 3+ Arten anpassen
+- So arbeiten Sie Ihr Team in ein neues Framework ein
+- https://www.promptquorum.com/de/prompt-engineering/prompt-framework-selection-for-teams
+- Prompt-Framework für Ihr Team wählen: CO-STAR für komplexe Aufgaben, CRAFT für Marketingtexte, RISEN zum Überarbeiten von Entwürfen, RTF für Routineaufgaben. Entscheidungsmatrix.
+- Komplexe Aufgaben, Recherche, Analyse, Compliance-Briefings. Felder: Context, Objective, Style, Tone, Audience, Response.
+- Marketing- und Kommunikationstexte. Felder: Context, Role, Audience, Format, Tone.
+- Schrittweise Überarbeitung eines vorhandenen Entwurfs. Schritte: Refine, Inspect, Summarize, Evaluate, Next Steps.
+- Routineaufgaben und formatgebundene Ausgaben. Felder: Role, Task, Format.
+- Fachspezifische Abläufe mit Bausteinen, die Standard-Frameworks nicht abdecken.
+- Ohne gemeinsames Framework wachsen die Kosten meist mit dem Team. Zwei Personen können sich informell auf einen Stil einigen. Bei mehr Autoren laufen Prompts auseinander, Reviews werden zu Stildebatten und Modellvergleiche sind schwerer zu deuten, weil die Eingaben abweichen.
+- Auch das Onboarding wird mit einem dokumentierten Framework leichter: Neue Teammitglieder übernehmen Vorlage und Beispiele, statt den Hausstil aus alten Prompts zu erschließen.
+- Verbreitete Frameworks überschneiden sich stark, etwa bei Kontext, Rolle, Aufgabe, Zielgruppe und Ton. Sich überhaupt auf eines zu einigen, kann daher mehr bringen als die Wahl selbst. Ein [Preprint von 2026 eines einzelnen Autors](https://arxiv.org/abs/2603.29953) fand unter seinem Versuchsaufbau ä
+- Marketing- und Kommunikationstexte, Markenstimme
+- Technische oder strukturierte Ausgaben ohne Fokus auf Leser und Stimme
+- Vorhandenen Entwurf in nachvollziehbaren Zyklen überarbeiten
+- Einen ersten Entwurf von Grund auf schreiben
+- **CO-STAR passt, wenn Ihre Prompts mehrere Vorgaben brauchen, die vor der Aufgabe festgelegt werden: Ziel, Zielgruppe, Stil, Ton und Antwortformat wechseln von Prompt zu Prompt.** Haben alle Prompts dieselbe Zielgruppe und denselben Stil, füllen Sie bei CO-STAR jedes Mal dasselbe aus. Dann ist RTF d
+- **CRAFT passt zu Marketing- und Kommunikationstexten, bei denen Leser und Stimme zählen.** Es hat ein Feld weniger als CO-STAR und verlangt eine Rolle, die CO-STAR nicht vorsieht.
+- Die Felder von CRAFT: Context (Hintergrund zu Produkt oder Kampagne), Role (Stimme oder Fachperspektive des Modells), Audience (Zielleser und ihre Bedürfnisse), Format (Länge und Struktur), Tone (wie es klingen soll). Die eingebaute CRAFT-Option von PromptQuorum nutzt andere Felder: Context, Role, A
+- Beispiel: eine Produktbeschreibung für eine neue Funktion. Context = Launch und vorhandener Voice-Guide. Role = B2B-SaaS-Texter. Audience = Leitungen im Kundensupport. Format = drei Varianten mit je 60 Wörtern. Tone = klar und konkret, ohne Werbesprache.
+- **RISEN ist eine Überarbeitungsschleife: Refine, Inspect, Summarize, Evaluate, Next Steps. Nutzen Sie sie, wenn ein Entwurf vorliegt, den Sie in prüfbaren Schritten verbessern wollen.** Für den ersten Entwurf ist sie nicht gedacht. Teams kombinieren sie oft mit CO-STAR oder CRAFT: erst erstellen, da
+- Refine verbessert den Entwurf, Inspect listet jede Änderung mit Begründung auf, Summarize erklärt die neue Version, Evaluate bewertet sie nach Ihren Kriterien (etwa auf einer Skala von 1 bis 5) und Next Steps schlägt die nächste Runde vor. Eine Vorlage steht im [Leitfaden zum RISEN-Framework](/de/pr
+- Anderswo werden die Buchstaben anders ausgeschrieben. Die eingebaute RISEN-Option von PromptQuorum nutzt Role, Instructions, Steps, End goal, Narrowing. Für die hier beschriebene Schleife fügen Sie sie als eigenen Prompt ein oder speichern sie als eigenes Framework.
+- **Erstellen Sie ein eigenes Framework, wenn drei Signale auftreten: Sie ändern ein Standard-Framework jedes Mal auf dieselbe Weise, die Ausgabe braucht einen Baustein, den keines abdeckt, oder Teile des aktuellen werden regelmäßig übersprungen (als Faustregel: Einhaltung unter 80 %).** Schon eines d
+- Signal 3 — Compliance unter 80%: Wenn Mitglieder Abschnitte des aktuellen Frameworks überspringen, weil die Abschnitte auf ihre Arbeit nicht zutreffen, passt das Framework nicht. Eine Überspringrate von 20%+ bedeutet: Framework wechseln oder ein eigenes erstellen.
+- So arbeiten Sie Ihr Team in ein neues Framework ein
+- **Planen Sie die Einarbeitung als kurze angeleitete Sitzung mit anschließender betreuter Praxis.** Ein möglicher Startplan: 90 Minuten zur Struktur des Frameworks, dann 5 betreute Prompts mit strukturiertem Feedback, dann 2 Wochen eigenständiges Arbeiten mit wöchentlichem Review.
+- Führen Sie die 5 betreuten Prompts über PromptQuorum auf GPT-5.6 und Claude Sonnet 5.5 aus, damit neue Teammitglieder sehen, wie sich derselbe Prompt auf verschiedenen Modellen verhält. So fallen Feldbeschreibungen auf, die nur bei einem Modell funktionieren. CO-STAR, CRAFT, RISEN und RTF sind in Pr
+- Dokumentieren Sie das Framework in der Prompt-Bibliothek des Teams mit 3 kommentierten Beispiel-Prompts für die häufigsten Fälle. Ohne kommentierte Beispiele legt vermutlich jede Person die Felder anders aus.
+- Teams mit mehreren Prompt-Autoren oder Anwendungsfällen profitieren von einem gemeinsamen Framework
+- CO-STAR: komplexe Aufgaben, bei denen Ziel, Zielgruppe, Stil und Ton wechseln
+- CRAFT: Marketing- und Kommunikationstexte (Context, Role, Audience, Format, Tone)
+- RISEN: vorhandene Entwürfe in Zyklen verbessern (Refine, Inspect, Summarize, Evaluate, Next Steps)
+- RTF: Routineaufgaben, für die Role, Task und Format genügen
+- Ein eigenes Framework erwägen, wenn Sie immer dieselben 3+ Bausteine ergänzen oder Teile übersprungen werden
+- Teams mit mehreren Prompt-Autoren oder Anwendungsfällen profitieren von einem gemeinsamen Prompt-Framework. Wählen Sie CO-STAR für komplexe Aufgaben mit wechselnder Zielgruppe und wechselndem Stil, CRAFT für Marketing- und Kommunikationstexte, RISEN zum Verbessern vorhandener Entwürfe, RTF für Routi
+- CO-STAR für komplexe Aufgaben mit festgelegter Zielgruppe und Stilvorgaben, CRAFT für Marketing- und Kommunikationstexte, RISEN zum Überarbeiten vorhandener Entwürfe und RTF für Routineaufgaben. Passt Ihr Team eines immer auf dieselben 3 oder mehr Arten an, erwägen Sie ein eigenes.
+- Ein oder zwei Personen mit einfachen, einmaligen Prompts brauchen meist kein formales Framework. Drei oder mehr Autoren, mehrere Anwendungsfälle oder schwankende Qualität sprechen dafür, sich auf eines zu einigen.
+- CO-STAR hat sechs Felder: Context, Objective, Style, Tone, Audience, Response. CRAFT hat fünf: Context, Role, Audience, Format, Tone. CRAFT ergänzt eine Rolle, CO-STAR benennt Ziel und Schreibstil ausdrücklich.
+- Wenn Sie bei jedem Prompt dieselben 3 oder mehr Änderungen am Standard vornehmen, die Ausgabe einen fachspezifischen Baustein braucht, den keines abdeckt, oder Teile regelmäßig übersprungen werden.
+- Wie lange dauert die Einarbeitung?
+- Als Planungsschätzung: 1 bis 2 Stunden zum Erlernen eines Standard-Frameworks und etwa eine Woche betreute Praxis, 4 bis 8 Stunden zum Entwurf eines eigenen. PromptQuorum hat diese Zeiten nicht in einer Studie gemessen.
+- Kann man Bausteine mehrerer Frameworks kombinieren?
+- Ja, Sie können Bausteine aus CO-STAR, CRAFT oder RTF kombinieren. Benennen, dokumentieren und testen Sie das Ergebnis dann als eigenes Framework.
+- Wofür stehen CO-STAR, CRAFT, RISEN und RTF?
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response. CRAFT: Context, Role, Audience, Format, Tone. RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps. RTF: Role, Task, Format. Manche Quellen und Werkzeuge schreiben CRAFT und RISEN anders aus.
+- Was sollte ein gemeinsames Prompt-Framework zum Datenschutz regeln?
+- Halten Sie fest, welche Daten überhaupt in Prompts dürfen, was anonymisiert werden muss und was nur an lokale Modelle geht. Prüfen Sie die für Sie geltenden Regeln, etwa DSGVO und BDSG und bei Bedarf die Mitbestimmung des Betriebsrats. Dies ist keine Rechtsberatung.
+- Wie bleibt ein Framework in mehreren Sprachen einheitlich?
+- Führen Sie eine zentrale Definition je Feld, übersetzen Sie Vorlage und Beispiele einmal und testen Sie jede Sprachfassung auf Ihren Modellen, denn Ergebnisse können sich je nach Sprache unterscheiden.
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic Prompt Engineering Dokumentation
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- PromptQuorum Plattform für Multi-Modell-Tests
+- Vergleich von CO-STAR, RISEN und 5W3H (arXiv-Preprint, Englisch)
+- https://arxiv.org/abs/2603.29953
+- Framework de prompts para equipos: CO-STAR para tareas complejas, CRAFT para marketing, RISEN para revisar borradores y RTF para la rutina. Con matriz.
+- Cómo elegir un framework de prompts en equipo: matriz por caso de uso, CO-STAR, CRAFT, RISEN y RTF, cuándo conviene uno propio y un plan de incorporación.
+- **El framework de prompts adecuado para tu equipo depende del caso de uso principal: CO-STAR para tareas complejas con muchas restricciones; CRAFT para textos de marketing y comunicación; RISEN para mejorar un borrador existente por ciclos; RTF para tareas rutinarias con un formato claro.** Funciona
+- Cuando tres o más personas escriben prompts, merece la pena un framework común (regla práctica, no un umbral medido)
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response, para tareas complejas
+- CRAFT: Context, Role, Audience, Format, Tone, para marketing y comunicación
+- RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps, para revisar un borrador que ya tienes
+- RTF: Role, Task, Format, para tareas rutinarias
+- Plantéate un framework propio si haces siempre los mismos 3+ cambios a uno estándar
+- https://www.promptquorum.com/es/prompt-engineering/prompt-framework-selection-for-teams
+- Elige un framework de prompts para tu equipo: CO-STAR para tareas complejas, CRAFT para textos de marketing, RISEN para revisar borradores, RTF para tareas rutinarias. Matriz de decisión.
+- Tareas complejas, investigación, análisis, informes de cumplimiento. Campos: Context, Objective, Style, Tone, Audience, Response.
+- Textos de marketing y comunicación. Campos: Context, Role, Audience, Format, Tone.
+- Revisión por ciclos de un borrador existente. Pasos: Refine, Inspect, Summarize, Evaluate, Next Steps.
+- Tareas rutinarias y salida con formato fijo. Campos: Role, Task, Format.
+- Flujos específicos de un dominio con componentes que los frameworks estándar no cubren.
+- Sin un framework común, el coste suele crecer con el equipo. Dos personas pueden ponerse de acuerdo de forma informal. Con más autores, los prompts divergen, las revisiones se convierten en debates de estilo y las comparaciones entre modelos cuestan más de interpretar porque las entradas difieren.
+- La incorporación también es más sencilla con un framework documentado: la persona nueva copia la plantilla y los ejemplos en lugar de deducir el estilo de la casa a partir de prompts antiguos.
+- Los frameworks más usados comparten mucho terreno (contexto, rol, tarea, audiencia, tono), así que acordar cualquiera puede importar más que cuál elijas. Un [preprint de 2026 de un solo autor](https://arxiv.org/abs/2603.29953) obtuvo puntuaciones similares de ajuste al objetivo con CO-STAR, RISEN y 
+- Textos de marketing y comunicación, voz de marca
+- Salida técnica o estructurada donde lector y voz importan menos
+- Revisar un borrador existente en ciclos comprobables
+- Escribir un primer borrador desde cero
+- **CO-STAR es la elección adecuada cuando tus prompts necesitan varias restricciones definidas antes de la tarea: objetivo, audiencia, estilo, tono y formato de respuesta cambian de un prompt a otro.** Si todos comparten audiencia y estilo, con CO-STAR rellenas lo mismo cada vez y RTF es la opción má
+- **CRAFT es la elección adecuada para textos de marketing y comunicación donde importan el lector y la voz.** Tiene un campo menos que CO-STAR y pide un rol, que CO-STAR no incluye.
+- Campos de CRAFT: Context (antecedentes del producto o campaña), Role (voz o perspectiva profesional del modelo), Audience (lector objetivo y sus necesidades), Format (extensión y estructura), Tone (cómo debe sonar). La opción CRAFT integrada en PromptQuorum usa otros campos: Context, Role, Action, F
+- Ejemplo: la descripción de producto de una función nueva. Context = lanzamiento y guía de voz existente. Role = redactor SaaS B2B. Audience = responsables de atención al cliente. Format = tres variantes de 60 palabras. Tone = claro y concreto, sin exageraciones.
+- **RISEN es un ciclo de revisión: Refine, Inspect, Summarize, Evaluate, Next Steps. Úsalo cuando ya tienes un borrador y quieres mejorarlo en pasos que puedas comprobar.** No sirve para el primer borrador, por eso muchos equipos lo combinan con CO-STAR o CRAFT: uno para crear y RISEN para revisar.
+- Refine mejora el borrador, Inspect enumera cada cambio y su motivo, Summarize explica la nueva versión, Evaluate la puntúa según tus criterios (por ejemplo del 1 al 5) y Next Steps propone la siguiente ronda. La [guía del framework RISEN](/es/prompt-engineering/risen-framework) incluye una plantilla
+- En otras fuentes las siglas se desarrollan de otra forma. La opción RISEN integrada en PromptQuorum usa Role, Instructions, Steps, End goal, Narrowing. Para el ciclo descrito aquí, pégalo como prompt propio o guárdalo como framework personalizado.
+- **Crea un framework propio cuando aparezcan tres señales: modificas uno estándar siempre igual, la salida necesita un componente que ninguno cubre o el equipo se salta partes del actual con regularidad (como regla práctica, cumplimiento por debajo del 80 %).** Basta una para planteárselo. El proceso
+- **Plantea la incorporación como una sesión guiada corta seguida de práctica supervisada.** Un plan de partida: 90 minutos sobre la estructura del framework, después 5 prompts supervisados con comentarios estructurados y luego 2 semanas de trabajo autónomo con revisión semanal.
+- Ejecuta los 5 prompts supervisados en GPT-5.6 y Claude Sonnet 5.5 mediante PromptQuorum para que las personas nuevas vean cómo se comporta el mismo prompt en modelos distintos. Así se detectan definiciones que solo funcionan en uno. PromptQuorum incluye CO-STAR, CRAFT, RISEN y RTF, además de dos hue
+- Documenta el framework en la biblioteca de prompts del equipo con 3 ejemplos anotados de los casos más habituales. Sin ellos, es probable que cada persona interprete los componentes a su manera.
+- Los equipos con varios autores o casos de uso se benefician de un framework común
+- CO-STAR: tareas complejas con objetivo, audiencia, estilo y tono variables
+- CRAFT: marketing y comunicación (Context, Role, Audience, Format, Tone)
+- RISEN: mejorar borradores por ciclos (Refine, Inspect, Summarize, Evaluate, Next Steps)
+- RTF: tareas rutinarias en las que bastan Role, Task y Format
+- Plantéate uno propio si añades siempre los mismos 3+ componentes o el equipo se salta partes
+- Los equipos con varios autores de prompts o varios casos de uso se benefician de un framework común. Elige CO-STAR para tareas complejas con audiencia y estilo variables, CRAFT para textos de marketing y comunicación, RISEN para mejorar un borrador existente, RTF para tareas rutinarias, o crea uno p
+- CO-STAR para tareas complejas con audiencia y estilo definidos, CRAFT para textos de marketing y comunicación, RISEN para revisar borradores existentes y RTF para tareas rutinarias. Si modificáis uno siempre de las mismas 3 o más formas, plantead uno propio.
+- Una o dos personas con prompts sencillos y puntuales no suelen necesitar uno formal. Tres o más autores, varios casos de uso o una calidad desigual son buenos motivos para acordar uno.
+- CO-STAR tiene seis campos: Context, Objective, Style, Tone, Audience, Response. CRAFT tiene cinco: Context, Role, Audience, Format, Tone. CRAFT añade un rol; CO-STAR explicita el objetivo y el estilo.
+- Cuando aplicáis los mismos 3 o más cambios a uno estándar en cada prompt, cuando la salida necesita un componente de dominio que ninguno cubre o cuando se omiten partes con regularidad.
+- Como estimación de planificación: 1 a 2 horas para aprender uno estándar y alrededor de una semana de práctica supervisada, y 4 a 8 horas para diseñar uno propio. PromptQuorum no ha medido estos tiempos en un estudio.
+- Sí, puedes combinar componentes de CO-STAR, CRAFT o RTF, pero nombra, documenta y prueba el resultado como framework propio.
+- ¿Qué significan CO-STAR, CRAFT, RISEN y RTF?
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response. CRAFT: Context, Role, Audience, Format, Tone. RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps. RTF: Role, Task, Format. Algunas fuentes y herramientas desarrollan CRAFT y RISEN de otro modo.
+- ¿Qué protección de datos debe cubrir un framework compartido?
+- Deja por escrito qué datos pueden entrar en un prompt, cuáles hay que anonimizar y cuáles solo pueden ir a modelos locales. Revisa las normas que te apliquen, como el RGPD y la LOPDGDD en España. Esto no es asesoramiento jurídico.
+- ¿Cómo mantener un framework coherente en varios idiomas?
+- Conserva una definición maestra de cada componente, traduce la plantilla y los ejemplos una vez y prueba cada versión en tus modelos, porque los resultados pueden variar según el idioma.
+- Guía de prompt engineering de OpenAI
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Documentación de prompt engineering de Anthropic
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Plataforma de pruebas multimodelo de PromptQuorum
+- Comparación de CO-STAR, RISEN y 5W3H (preprint en arXiv, en inglés)
+- https://arxiv.org/abs/2603.29953
+- Framework de prompts para equipes: CO-STAR para tarefas complexas, CRAFT para marketing, RISEN para revisar rascunhos e RTF para a rotina. Com matriz.
+- Como escolher um framework de prompts em equipe: matriz por caso de uso, CO-STAR, CRAFT, RISEN e RTF, quando criar o seu e um plano de integração.
+- **O framework de prompts certo para sua equipe depende do caso de uso dominante: CO-STAR para tarefas complexas com muitas restrições; CRAFT para textos de marketing e comunicação; RISEN para melhorar um rascunho existente em ciclos; RTF para tarefas rotineiras com formato definido.** Na prática, um
+- Quando três ou mais pessoas escrevem prompts, vale adotar um framework comum (regra prática, não um limite medido)
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response, para tarefas complexas
+- CRAFT: Context, Role, Audience, Format, Tone, para marketing e comunicação
+- RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps, para revisar um rascunho que você já tem
+- RTF: Role, Task, Format, para tarefas rotineiras
+- Considere um framework próprio se você faz sempre as mesmas 3+ mudanças em um padrão
+- https://www.promptquorum.com/pt/prompt-engineering/prompt-framework-selection-for-teams
+- Escolha um framework de prompts para sua equipe: CO-STAR para tarefas complexas, CRAFT para textos de marketing, RISEN para revisar rascunhos, RTF para tarefas rotineiras. Matriz de decisão.
+- Tarefas complexas, pesquisa, análise, relatórios de conformidade. Campos: Context, Objective, Style, Tone, Audience, Response.
+- Textos de marketing e comunicação. Campos: Context, Role, Audience, Format, Tone.
+- Revisão em ciclos de um rascunho existente. Passos: Refine, Inspect, Summarize, Evaluate, Next Steps.
+- Tarefas rotineiras e saída com formato fixo. Campos: Role, Task, Format.
+- Fluxos específicos de uma área com componentes que os frameworks padrão não cobrem.
+- Sem um framework comum, o custo tende a crescer com a equipe. Duas pessoas se alinham informalmente. Com mais autores, os prompts divergem, as revisões viram discussões de estilo e as comparações entre modelos ficam mais difíceis de ler porque as entradas são diferentes.
+- A integração também fica mais fácil com um framework documentado: a pessoa nova copia o modelo e os exemplos em vez de deduzir o estilo da casa a partir de prompts antigos.
+- Os frameworks mais usados têm muito em comum (contexto, papel, tarefa, público, tom), então concordar com qualquer um pode importar mais do que qual você escolhe. Um [preprint de 2026 de um único autor](https://arxiv.org/abs/2603.29953) obteve pontuações parecidas de aderência ao objetivo com CO-STA
+- Textos de marketing e comunicação, voz de marca
+- Saída técnica ou estruturada em que leitor e voz pesam menos
+- Revisar um rascunho existente em ciclos verificáveis
+- Escrever um primeiro rascunho do zero
+- **CO-STAR é a escolha certa quando seus prompts precisam de várias restrições definidas antes da tarefa: objetivo, público, estilo, tom e formato de resposta mudam de um prompt para outro.** Se todos têm o mesmo público e estilo, você preenche sempre a mesma coisa; nesse caso o RTF é mais leve.
+- **CRAFT é a escolha certa para textos de marketing e comunicação em que o leitor e a voz importam.** Tem um campo a menos que o CO-STAR e pede um papel, que o CO-STAR não inclui.
+- Campos do CRAFT: Context (contexto do produto ou campanha), Role (voz ou perspectiva profissional do modelo), Audience (leitor-alvo e suas necessidades), Format (tamanho e estrutura), Tone (como deve soar). A opção CRAFT integrada à PromptQuorum usa outros campos: Context, Role, Action, Format, Targ
+- Exemplo: a descrição de produto de um novo recurso. Context = lançamento e guia de voz existente. Role = redator de SaaS B2B. Audience = líderes de suporte ao cliente. Format = três variações de 60 palavras. Tone = claro e concreto, sem exageros.
+- **RISEN é um ciclo de revisão: Refine, Inspect, Summarize, Evaluate, Next Steps. Use quando você já tem um rascunho e quer melhorá-lo em passos que possa conferir.** Não serve para o primeiro rascunho, por isso muitas equipes o combinam com CO-STAR ou CRAFT: um para criar e o RISEN para revisar.
+- Refine melhora o rascunho, Inspect lista cada mudança e o motivo, Summarize explica a nova versão, Evaluate dá nota segundo seus critérios (por exemplo, de 1 a 5) e Next Steps propõe a próxima rodada. O [guia do framework RISEN](/pt/prompt-engineering/risen-framework) traz um modelo.
+- Outras fontes expandem as letras de outro jeito. A opção RISEN integrada à PromptQuorum usa Role, Instructions, Steps, End goal, Narrowing. Para o ciclo descrito aqui, cole-o como prompt próprio ou salve como framework personalizado.
+- **Crie um framework personalizado quando aparecerem três sinais: você altera um padrão sempre do mesmo jeito, a saída precisa de um componente que nenhum cobre ou a equipe pula partes do atual com frequência (como regra prática, adesão abaixo de 80%).** Um só já justifica avaliar. O processo de 5 pa
+- **Planeje a integração como uma sessão guiada curta seguida de prática supervisionada.** Um plano inicial: 90 minutos sobre a estrutura do framework, depois 5 prompts supervisionados com feedback estruturado e então 2 semanas de uso independente com revisão semanal.
+- Execute os 5 prompts supervisionados no GPT-5.6 e no Claude Sonnet 5.5 pela PromptQuorum para que os novos vejam como o mesmo prompt se comporta em modelos diferentes. Assim aparecem definições que só funcionam em um. A PromptQuorum traz CO-STAR, CRAFT, RISEN e RTF integrados, além de dois espaços p
+- Documente o framework na biblioteca de prompts da equipe com 3 exemplos anotados dos casos mais comuns. Sem eles, é provável que cada pessoa interprete os componentes do seu jeito.
+- Equipes com vários autores ou casos de uso se beneficiam de um framework comum
+- CO-STAR: tarefas complexas com objetivo, público, estilo e tom variáveis
+- CRAFT: marketing e comunicação (Context, Role, Audience, Format, Tone)
+- RISEN: melhorar rascunhos em ciclos (Refine, Inspect, Summarize, Evaluate, Next Steps)
+- RTF: tarefas rotineiras em que Role, Task e Format bastam
+- Considere um framework próprio se você sempre acrescenta os mesmos 3+ componentes ou a equipe pula partes
+- Equipes com vários autores de prompts ou vários casos de uso se beneficiam de um framework comum. Escolha CO-STAR para tarefas complexas com público e estilo variáveis, CRAFT para textos de marketing e comunicação, RISEN para melhorar um rascunho existente, RTF para tarefas rotineiras, ou crie o seu
+- CO-STAR para tarefas complexas com público e estilo definidos, CRAFT para marketing e comunicação, RISEN para revisar rascunhos existentes e RTF para tarefas rotineiras. Se vocês sempre alteram um deles das mesmas 3 ou mais formas, considerem um próprio.
+- Uma ou duas pessoas com prompts simples e pontuais geralmente não precisam de um formal. Três ou mais autores, vários casos de uso ou qualidade irregular são bons motivos para adotar um.
+- CO-STAR tem seis campos: Context, Objective, Style, Tone, Audience, Response. CRAFT tem cinco: Context, Role, Audience, Format, Tone. O CRAFT acrescenta um papel; o CO-STAR explicita o objetivo e o estilo.
+- Quando vocês aplicam as mesmas 3 ou mais mudanças a um padrão em cada prompt, quando a saída precisa de um componente de domínio que nenhum cobre ou quando partes são puladas com frequência.
+- Como estimativa de planejamento: 1 a 2 horas para aprender um padrão e cerca de uma semana de prática supervisionada, e 4 a 8 horas para projetar um próprio. A PromptQuorum não mediu esses tempos em um estudo.
+- Sim, você pode combinar componentes de CO-STAR, CRAFT ou RTF, mas dê nome, documente e teste o resultado como framework próprio.
+- O que significam CO-STAR, CRAFT, RISEN e RTF?
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response. CRAFT: Context, Role, Audience, Format, Tone. RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps. RTF: Role, Task, Format. Algumas fontes e ferramentas expandem CRAFT e RISEN de outra forma.
+- O que um framework compartilhado deve definir sobre proteção de dados?
+- Registre quais dados podem entrar em um prompt, quais precisam ser anonimizados e quais só podem ir para modelos locais. Verifique as regras aplicáveis, como a LGPD e as orientações da ANPD. Isto não é aconselhamento jurídico.
+- Como manter um framework consistente em vários idiomas?
+- Mantenha uma definição central de cada componente, traduza o modelo e os exemplos uma vez e teste cada versão nos seus modelos, pois os resultados podem variar conforme o idioma.
+- Guia de prompt engineering da OpenAI
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Documentação de prompt engineering da Anthropic
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Plataforma de testes multimodelo PromptQuorum
+- Comparação de CO-STAR, RISEN e 5W3H (preprint no arXiv, em inglês)
+- https://arxiv.org/abs/2603.29953
+- Framework de prompts en équipe : CO-STAR pour le complexe, CRAFT pour le marketing, RISEN pour réviser un brouillon, RTF pour la routine. Avec matrice.
+- Choisir un framework de prompts en équipe : matrice par cas d\'usage, CO-STAR, CRAFT, RISEN et RTF, quand créer le vôtre et un plan d\'intégration.
+- **Le bon framework de prompts dépend du cas d\'usage dominant de votre équipe : CO-STAR pour les tâches complexes avec de nombreuses contraintes ; CRAFT pour les textes marketing et de communication ; RISEN pour améliorer un brouillon existant par cycles ; RTF pour les tâches courantes au format déf
+- Dès que trois personnes ou plus écrivent des prompts, un framework commun vaut la peine (règle pratique, pas un seuil mesuré)
+- CO-STAR : Context, Objective, Style, Tone, Audience, Response, pour les tâches complexes
+- CRAFT : Context, Role, Audience, Format, Tone, pour le marketing et la communication
+- RISEN : Refine, Inspect, Summarize, Evaluate, Next Steps, pour réviser un brouillon existant
+- RTF : Role, Task, Format, pour les tâches courantes
+- Envisagez un framework maison si vous apportez toujours les mêmes 3+ modifications à un standard
+- Comment former votre équipe à un nouveau framework
+- https://www.promptquorum.com/fr/prompt-engineering/prompt-framework-selection-for-teams
+- Choisir un framework de prompts pour votre équipe : CO-STAR pour les tâches complexes, CRAFT pour le marketing, RISEN pour réviser un brouillon, RTF pour la routine. Matrice de décision.
+- Tâches complexes, recherche, analyse, notes de conformité. Champs : Context, Objective, Style, Tone, Audience, Response.
+- Textes marketing et de communication. Champs : Context, Role, Audience, Format, Tone.
+- Révision par cycles d\'un brouillon existant. Étapes : Refine, Inspect, Summarize, Evaluate, Next Steps.
+- Tâches courantes et sorties au format imposé. Champs : Role, Task, Format.
+- Processus propres à un métier avec des composants que les frameworks standard ne couvrent pas.
+- Sans framework commun, le coût tend à croître avec l\'équipe. Deux personnes s\'accordent informellement sur un style. Avec davantage d\'auteurs, les prompts divergent, les relectures tournent au débat de style et les comparaisons entre modèles deviennent plus difficiles à lire, car les entrées diff
+- L\'intégration est aussi plus simple avec un framework documenté : la nouvelle personne reprend un modèle et des exemples au lieu de deviner le style maison à partir d\'anciens prompts.
+- Les frameworks répandus se recoupent largement (contexte, rôle, tâche, public, ton) : s\'accorder sur l\'un d\'eux peut compter davantage que le choix lui-même. Une [prépublication de 2026 d\'un seul auteur](https://arxiv.org/abs/2603.29953) a obtenu des scores d\'alignement sur l\'objectif proches 
+- Textes marketing et de communication, voix de marque
+- Sortie technique ou structurée où lecteur et voix comptent moins
+- Réviser un brouillon existant par cycles vérifiables
+- Écrire un premier jet à partir de rien
+- **CO-STAR convient quand vos prompts exigent plusieurs contraintes à fixer avant la tâche : objectif, public, style, ton et format de réponse changent d\'un prompt à l\'autre.** Si tous partagent le même public et le même style, vous remplissez chaque fois la même chose ; RTF est alors plus léger.
+- **CRAFT convient aux textes marketing et de communication où le lecteur et la voix comptent.** Il a un champ de moins que CO-STAR et demande un rôle, absent de CO-STAR.
+- Champs de CRAFT : Context (contexte du produit ou de la campagne), Role (voix ou point de vue professionnel du modèle), Audience (lecteur visé et ses besoins), Format (longueur et structure), Tone (le ton recherché). L\'option CRAFT intégrée à PromptQuorum utilise d\'autres champs : Context, Role, A
+- Exemple : la description produit d\'une nouvelle fonction. Context = lancement et charte éditoriale existante. Role = rédacteur SaaS B2B. Audience = responsables du support client. Format = trois variantes de 60 mots. Tone = clair et concret, sans emphase.
+- **RISEN est une boucle de révision : Refine, Inspect, Summarize, Evaluate, Next Steps. Utilisez-la quand un brouillon existe et que vous voulez l\'améliorer par étapes vérifiables.** Elle n\'est pas faite pour le premier jet ; les équipes l\'associent donc souvent à CO-STAR ou CRAFT : l\'un pour cré
+- Refine améliore le brouillon, Inspect liste chaque modification et sa raison, Summarize explique la nouvelle version, Evaluate la note selon vos critères (par exemple de 1 à 5) et Next Steps propose le cycle suivant. Le [guide du framework RISEN](/fr/prompt-engineering/risen-framework) fournit un mo
+- D\'autres sources développent ces lettres autrement. L\'option RISEN intégrée à PromptQuorum utilise Role, Instructions, Steps, End goal, Narrowing. Pour la boucle décrite ici, collez-la comme votre propre prompt ou enregistrez-la comme framework personnalisé.
+- **Créez un framework personnalisé quand trois signaux apparaissent : vous modifiez un standard toujours de la même façon, la sortie exige un composant qu\'aucun ne couvre, ou l\'équipe saute régulièrement des parties de l\'actuel (en règle pratique, respect inférieur à 80 %).** Un seul suffit pour y
+- Signal 3 — conformité inférieure à 80% : si les membres sautent des sections du framework actuel parce que les sections ne s\'appliquent pas à leur travail, le framework ne convient pas. Un taux de saut de 20%+ signifie changer de framework ou en créer un personnalisé.
+- Comment former votre équipe à un nouveau framework
+- **Prévoyez une courte séance guidée puis une pratique supervisée.** Un plan de départ : 90 minutes sur la structure du framework, puis 5 prompts supervisés avec un retour structuré, puis 2 semaines en autonomie avec une revue hebdomadaire.
+- Exécutez les 5 prompts supervisés sur GPT-5.6 et Claude Sonnet 5.5 via PromptQuorum pour que les nouveaux voient comment un même prompt se comporte selon le modèle. Vous repérez ainsi les définitions qui ne marchent que sur un seul. CO-STAR, CRAFT, RISEN et RTF sont intégrés à PromptQuorum, avec deu
+- Documentez le framework dans la bibliothèque de prompts de l\'équipe avec 3 exemples annotés couvrant les cas courants. Sans eux, chacun risque d\'interpréter les composants à sa manière.
+- Les équipes avec plusieurs auteurs ou cas d\'usage gagnent à partager un framework
+- CO-STAR : tâches complexes où objectif, public, style et ton varient
+- CRAFT : marketing et communication (Context, Role, Audience, Format, Tone)
+- RISEN : améliorer un brouillon par cycles (Refine, Inspect, Summarize, Evaluate, Next Steps)
+- RTF : tâches courantes où Role, Task et Format suffisent
+- Envisagez un framework maison si vous ajoutez toujours les mêmes 3+ composants ou si des parties sont sautées
+- Les équipes avec plusieurs auteurs de prompts ou plusieurs cas d\'usage gagnent à partager un framework. Choisissez CO-STAR pour les tâches complexes au public et au style variables, CRAFT pour les textes marketing et de communication, RISEN pour améliorer un brouillon existant, RTF pour la routine,
+- CO-STAR pour les tâches complexes avec public et style définis, CRAFT pour le marketing et la communication, RISEN pour réviser un brouillon existant et RTF pour les tâches courantes. Si vous modifiez toujours l\'un d\'eux des mêmes 3 façons ou plus, envisagez le vôtre.
+- Une ou deux personnes aux prompts simples et ponctuels n\'en ont généralement pas besoin. Trois auteurs ou plus, plusieurs cas d\'usage ou une qualité inégale justifient d\'en adopter un.
+- CO-STAR a six champs : Context, Objective, Style, Tone, Audience, Response. CRAFT en a cinq : Context, Role, Audience, Format, Tone. CRAFT ajoute un rôle ; CO-STAR explicite l\'objectif et le style.
+- Quand vous appliquez les mêmes 3 modifications ou plus à un standard pour chaque prompt, quand la sortie exige un composant métier qu\'aucun ne couvre, ou quand des parties sont régulièrement ignorées.
+- À titre d\'estimation de planification : 1 à 2 heures pour apprendre un standard et environ une semaine de pratique supervisée, 4 à 8 heures pour concevoir le vôtre. PromptQuorum n\'a pas mesuré ces durées dans une étude.
+- Oui, vous pouvez combiner des composantes de CO-STAR, CRAFT ou RTF, mais nommez, documentez et testez le résultat comme votre propre framework.
+- Que signifient CO-STAR, CRAFT, RISEN et RTF ?
+- CO-STAR : Context, Objective, Style, Tone, Audience, Response. CRAFT : Context, Role, Audience, Format, Tone. RISEN : Refine, Inspect, Summarize, Evaluate, Next Steps. RTF : Role, Task, Format. Certaines sources et certains outils développent CRAFT et RISEN autrement.
+- Quelles règles de protection des données intégrer à un framework commun ?
+- Précisez quelles données peuvent figurer dans un prompt, lesquelles doivent être anonymisées et lesquelles restent sur des modèles locaux. Vérifiez les règles applicables, comme le RGPD et les recommandations de la CNIL sur l\'IA. Ceci n\'est pas un conseil juridique.
+- Comment garder un framework cohérent en plusieurs langues ?
+- Conservez une définition de référence par composant, traduisez une fois le modèle et les exemples, puis testez chaque version sur vos modèles, car les résultats peuvent différer selon la langue.
+- Guide de prompt engineering d\'OpenAI
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Documentation d\'Anthropic sur le prompt engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Plateforme de tests multi-modèles PromptQuorum
+- Comparaison de CO-STAR, RISEN et 5W3H (prépublication arXiv, en anglais)
+- https://arxiv.org/abs/2603.29953
+- チーム向けプロンプトフレームワークの選び方。複雑なタスクはCO-STAR、販促文はCRAFT、下書きの改訂はRISEN、定型作業はRTF。判断マトリクス付き。
+- チームでプロンプトフレームワークを選ぶ方法。用途別マトリクス、CO-STAR・CRAFT・RISEN・RTFの違い、独自フレームワークの判断と導入手順。
+- **チームに合うプロンプトフレームワークは、主な用途で決まります。制約が多い複雑なタスクはCO-STAR、販促・広報の文章はCRAFT、既存の下書きを繰り返し改善するならRISEN、出力形式が決まった定型作業はRTFです。** 主となる1つと、例外用の1つを決めておくと運用しやすくなります。
+- プロンプトを書く人が3人以上なら、共通のフレームワークを決める価値があります（目安であり、実測した基準ではありません）
+- CO-STAR：Context、Objective、Style、Tone、Audience、Response。複雑なタスク向け
+- CRAFT：Context、Role、Audience、Format、Tone。販促・広報の文章向け
+- RISEN：Refine、Inspect、Summarize、Evaluate、Next Steps。手元の下書きの改訂向け
+- RTF：Role、Task、Format。定型作業向け
+- 標準フレームワークに毎回同じ3つ以上の変更を加えるなら、独自フレームワークを検討
+- https://www.promptquorum.com/ja/prompt-engineering/prompt-framework-selection-for-teams
+- チームのプロンプトフレームワーク選び：複雑なタスクはCO-STAR、販促文はCRAFT、下書きの改訂はRISEN、定型作業はRTF。用途別の判断マトリクス。
+- 複雑なタスク、調査、分析、コンプライアンス資料。項目：Context、Objective、Style、Tone、Audience、Response。
+- 販促・広報の文章。項目：Context、Role、Audience、Format、Tone。
+- 既存の下書きの反復改訂。手順：Refine、Inspect、Summarize、Evaluate、Next Steps。
+- 定型作業と形式が決まった出力。項目：Role、Task、Format。
+- 標準フレームワークにない項目を必要とする業務固有のワークフロー。
+- 共通のフレームワークがないと、負担は人数とともに増えがちです。2人なら口頭で合わせられますが、書き手が増えるとプロンプトがばらつき、レビューは好みの議論になり、入力が違うためモデル比較の解釈も難しくなります。
+- 文書化されたフレームワークがあれば、新メンバーの立ち上げも楽になります。過去のプロンプトから社内の書き方を推測せず、テンプレートと例を使えます。
+- 主なフレームワークは背景、役割、タスク、読み手、口調など多くの要素が重なります。どれを選ぶかより、どれかに決めることの方が大切な場合があります。[単独著者による2026年のプレプリント](https://arxiv.org/abs/2603.29953)は、その実験条件でCO-STAR、RISEN、5W3Hの目標適合スコアが同程度だったと報告しています。研究で使われたRISENは下で説明する改訂ループと異なる可能性があり、PromptQuorumはこの結果を再現していません。
+- 読み手や語り口の比重が小さい技術的・構造化された出力
+- **CO-STARは、タスクの前に複数の制約を明示する必要があるときに適しています。目的、読み手、文体、口調、回答形式がプロンプトごとに変わる場合です。** 読み手と文体が常に同じなら毎回同じ内容を記入することになるため、より軽いRTFが向いています。
+- **CRAFTは、読み手と語り口が重要な販促・広報の文章に適しています。** CO-STARより項目が1つ少なく、CO-STARにはない「役割」を指定します。
+- CRAFTの項目：Context（製品や企画の背景）、Role（モデルの立場や専門的な視点）、Audience（想定読者とその課題）、Format（長さと構成）、Tone（口調）。PromptQuorumの組み込みCRAFTは項目が異なり、Context、Role、Action、Format、Targetです。テンプレートを書く前に、チームでどちらを使うか決めてください。
+- 例：新機能の製品説明。Context＝機能公開と既存の表現ガイド。Role＝B2B SaaSのコピーライター。Audience＝カスタマーサポートの責任者。Format＝60語の案を3つ。Tone＝明快で具体的、誇張なし。
+- **RISENはRefine、Inspect、Summarize、Evaluate、Next Stepsの改訂ループです。下書きがあり、確認できる手順で改善したいときに使います。** 初稿の作成には向かないため、CO-STARやCRAFTで作成し、RISENで改訂する組み合わせがよく使われます。
+- Refineで下書きを改善し、Inspectで各変更とその理由を列挙し、Summarizeで新しい版を説明し、Evaluateで基準（例えば5段階）に照らして採点し、Next Stepsで次の改善案を出します。テンプレートは[RISENフレームワークの解説](/ja/prompt-engineering/risen-framework)にあります。
+- 文字の展開は情報源によって異なります。PromptQuorumの組み込みRISENはRole、Instructions、Steps、End goal、Narrowingです。ここで説明するループを使う場合は、自分のプロンプトとして貼り付けるか、独自フレームワークとして保存してください。
+- **次の3つのサインがあれば独自フレームワークを検討します。標準を毎回同じように変更している、標準にない項目が出力に必要、現在の項目の一部がよく飛ばされる（目安として順守率80%未満）。** 1つでも当てはまれば検討の理由になります。5ステップの手順は[独自のプロンプトフレームワークを作る](/ja/prompt-engineering/build-your-own-prompt-framework)をご覧ください。
+- シグナル3——準拠率80%未満：メンバーが現在のフレームワークのセクションを自分の作業に適用されないからというスキップする場合、フレームワークが合っていません。20%以上のスキップ率はフレームワークを変えるかカスタムを構築することを意味します。
+- **導入は、短い説明会と、その後の見守り付きの実践として計画します。** 出発点の例：構造を学ぶ90分の会、次に具体的なフィードバック付きの5本のプロンプト、その後2週間の自走と週1回の振り返り。
+- 5本の練習プロンプトはPromptQuorumでGPT-5.6とClaude Sonnet 5.5に実行し、同じプロンプトがモデルごとにどう動くかを確認します。1つのモデルでしか通用しない項目定義を見つけやすくなります。PromptQuorumにはCO-STAR、CRAFT、RISEN、RTFが組み込まれ、独自フレームワーク用の枠が2つ（My Framework 1と2）あります。
+- よくある用途の注釈付き例を3つ添えて、チームのプロンプトライブラリに記録します。例がないと、各項目の解釈が人によって分かれやすくなります。
+- 書き手や用途が複数あるチームには共通フレームワークが役立つ
+- CO-STAR：目的、読み手、文体、口調が変わる複雑なタスク
+- CRAFT：販促・広報の文章（Context、Role、Audience、Format、Tone）
+- RISEN：下書きの反復改善（Refine、Inspect、Summarize、Evaluate、Next Steps）
+- RTF：Role、Task、Formatで足りる定型作業
+- 同じ3つ以上の項目を毎回足す、または項目が飛ばされるなら独自フレームワークを検討
+- プロンプトの書き手や用途が複数あるチームには、共通のフレームワークが役立ちます。読み手と文体が変わる複雑なタスクはCO-STAR、販促・広報の文章はCRAFT、下書きの改善はRISEN、定型作業はRTFを選び、標準に毎回同じ変更を加えるなら独自に作ります。PromptQuorumの見積もりでは、標準の習得は1〜2時間、独自の構築は4〜8時間です。PromptQuorumでGPT-5.6とClaude Sonnet 5.5にテストプロンプトを実行し、モデル固有の問題を早めに見つけましょう。
+- 読み手と文体の指定がある複雑なタスクはCO-STAR、販促・広報の文章はCRAFT、下書きの改訂はRISEN、定型作業はRTFです。どれかに毎回同じ3つ以上の変更を加えるなら、独自のものを検討してください。
+- 単純な一回限りのプロンプトを書く1〜2人なら、通常は正式なものは不要です。書き手が3人以上、用途が複数、品質にばらつきがある場合は、1つに決める理由になります。
+- CO-STARはContext、Objective、Style、Tone、Audience、Responseの6項目、CRAFTはContext、Role、Audience、Format、Toneの5項目です。CRAFTは役割を加え、CO-STARは目的と文体を明示します。
+- 各プロンプトで標準に同じ3つ以上の変更を加える場合、標準にない業務固有の項目が必要な場合、項目の一部がよく飛ばされる場合です。
+- 計画上の目安として、標準の習得に1〜2時間、見守り付きの実践に約1週間、独自の設計に4〜8時間を見込みます。PromptQuorumはこれらを調査で実測していません。
+- はい。CO-STAR、CRAFT、RTFの項目は組み合わせられますが、結果は独自フレームワークとして命名、文書化、テストしてください。
+- CO-STAR、CRAFT、RISEN、RTFは何の略ですか？
+- CO-STARはContext、Objective、Style、Tone、Audience、Response。CRAFTはContext、Role、Audience、Format、Tone。RISENはRefine、Inspect、Summarize、Evaluate、Next Steps。RTFはRole、Task、Formatです。CRAFTとRISENは、情報源やツールによって展開が異なります。
+- 共有フレームワークでは個人情報の扱いをどう定めればよいですか？
+- プロンプトに入れてよいデータ、匿名化が必要なデータ、ローカルモデルに限るデータを明記します。個人情報保護法や、経済産業省・総務省のAI事業者ガイドラインなど、自社に適用される規定を確認してください。これは法的助言ではありません。
+- 複数の言語でフレームワークを統一するにはどうすればよいですか？
+- 各項目の定義は一か所で管理し、テンプレートと例を一度翻訳して、言語ごとに使用モデルでテストします。結果は言語によって変わることがあります。
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic プロンプトエンジニアリング文書
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- CO-STAR・RISEN・5W3Hの比較（arXivプレプリント、英語）
+- https://arxiv.org/abs/2603.29953
+- 团队如何选择提示词框架：复杂任务用CO-STAR，营销与沟通文案用CRAFT，修改已有草稿用RISEN，格式固定的日常任务用RTF。附按场景划分的决策矩阵与入门计划。
+- 团队如何选择提示词框架：按场景划分的决策矩阵，CO-STAR、CRAFT、RISEN与RTF的区别，何时自建框架，以及入门计划。
+- **适合团队的提示词框架取决于最常见的场景：约束多的复杂任务用CO-STAR，营销与沟通文案用CRAFT，分轮改进已有草稿用RISEN，格式固定的日常任务用RTF。** 实际使用中，一个主框架加一个应对特殊情况的框架即可。
+- 当编写提示词的人达到三人或以上时，值得采用统一框架（经验法则，并非实测阈值）
+- CO-STAR：Context、Objective、Style、Tone、Audience、Response，适合复杂任务
+- CRAFT：Context、Role、Audience、Format、Tone，适合营销与沟通文案
+- RISEN：Refine、Inspect、Summarize、Evaluate、Next Steps，适合修改已有草稿
+- RTF：Role、Task、Format，适合日常任务
+- 如果总是对标准框架做同样的3处以上修改，可考虑自建框架
+- https://www.promptquorum.com/zh/prompt-engineering/prompt-framework-selection-for-teams
+- 为团队选择提示词框架：复杂任务用CO-STAR，营销文案用CRAFT，修改草稿用RISEN，日常任务用RTF。按场景划分的决策矩阵。
+- 复杂任务、研究、分析、合规简报。字段：Context、Objective、Style、Tone、Audience、Response。
+- 营销与沟通文案。字段：Context、Role、Audience、Format、Tone。
+- 分轮修改已有草稿。步骤：Refine、Inspect、Summarize、Evaluate、Next Steps。
+- 日常任务与固定格式输出。字段：Role、Task、Format。
+- 没有统一框架时，代价往往随团队规模增长。两个人可以口头统一风格；作者一多，提示词就会分化，评审变成风格之争，而且输入各不相同，模型对比也更难解读。
+- 有文档化的框架，新人上手也更容易：直接使用模板和示例，而不必从旧提示词里揣摩团队习惯。
+- 常见框架在背景、角色、任务、受众、语气等方面高度重叠，因此先统一用某一个，可能比选哪一个更重要。一篇[2026年的单作者预印本论文](https://arxiv.org/abs/2603.29953)称，在其实验设置下CO-STAR、RISEN与5W3H的目标契合得分相近；文中的RISEN未必是下文所述的修改循环，PromptQuorum也未复现该结果。
+- **当任务开始前需要明确多项约束时，CO-STAR最合适：目标、受众、风格、语气和回复格式在各提示词之间都会变化。** 如果所有提示词的受众和风格相同，每次填写的内容就会重复，这时更轻量的RTF更合适。
+- **CRAFT适合重视读者与表达口吻的营销与沟通文案。** 它比CO-STAR少一个字段，但要求指定CO-STAR没有的“角色”。
+- CRAFT的字段：Context（产品或活动背景）、Role（模型采用的口吻或专业视角）、Audience（目标读者及其需求）、Format（篇幅与结构）、Tone（语气）。PromptQuorum内置的CRAFT字段不同：Context、Role、Action、Format、Target。编写模板前，先确定团队使用哪一版。
+- 示例：为新功能写产品描述。Context＝功能发布与现有品牌语气指南。Role＝B2B SaaS文案。Audience＝客户支持负责人。Format＝三个版本，各60词。Tone＝清晰具体，不夸张。
+- **RISEN是一个修改循环：Refine、Inspect、Summarize、Evaluate、Next Steps。当你已有草稿、希望按可核对的步骤改进时使用。** 它不适合写初稿，因此团队常与CO-STAR或CRAFT搭配：一个负责起草，RISEN负责修改。
+- Refine改进草稿，Inspect列出每处改动及理由，Summarize说明新版本，Evaluate按你的标准打分（例如1到5分），Next Steps提出下一轮改进。模板见[RISEN框架指南](/zh/prompt-engineering/risen-framework)。
+- 这些字母在别处有不同的展开。PromptQuorum内置的RISEN使用Role、Instructions、Steps、End goal、Narrowing。要使用本文的循环，请把它作为自己的提示词粘贴，或保存为自定义框架。
+- **出现以下三种信号时可考虑自建框架：每次都以同样方式修改标准框架，输出需要标准框架没有的组件，或现有框架的某些部分经常被跳过（经验法则：遵守率低于80%）。** 出现任意一种都值得评估。五步设计流程见[构建你自己的提示词框架](/zh/prompt-engineering/build-your-own-prompt-framework)。
+- 信号3——遵守率低于80%：如果成员因为某些部分不适用于他们的工作而跳过当前框架的部分，框架不适合。20%以上的跳过率意味着切换框架或构建自定义框架。
+- **把上手过程安排为一次简短的指导课，再加一段有人把关的练习。** 可参考的起步计划：90分钟讲解框架结构，接着完成5条有结构化反馈的练习提示词，然后独立使用2周，每周回顾一次。
+- 用PromptQuorum在GPT-5.6和Claude Sonnet 5.5上运行这5条练习提示词，让新成员看到同一提示词在不同模型上的表现，便于发现只对某一模型有效的字段说明。PromptQuorum内置CO-STAR、CRAFT、RISEN和RTF，另有两个自定义框架位（My Framework 1和2）。
+- 在团队提示词库中记录该框架，并附3条覆盖常见场景的带注释示例。没有示例，成员很可能各自理解各个字段。
+- CO-STAR：目标、受众、风格和语气多变的复杂任务
+- CRAFT：营销与沟通文案（Context、Role、Audience、Format、Tone）
+- RISEN：分轮改进草稿（Refine、Inspect、Summarize、Evaluate、Next Steps）
+- RTF：Role、Task、Format即可胜任的日常任务
+- 若总是添加同样的3个以上组件，或部分内容常被跳过，可考虑自建框架
+- 提示词作者或使用场景较多的团队，适合采用统一的提示词框架。受众和风格多变的复杂任务选CO-STAR，营销与沟通文案选CRAFT，改进已有草稿选RISEN，日常任务选RTF；如果总是以同样方式修改标准框架，就自建一个。PromptQuorum估计学习一个标准框架需1到2小时，自建框架需4到8小时。可通过PromptQuorum在GPT-5.6和Claude Sonnet 5.5上运行测试提示词，尽早发现特定模型的问题。
+- 受众和风格要求明确的复杂任务用CO-STAR，营销与沟通文案用CRAFT，修改已有草稿用RISEN，日常任务用RTF。如果总是对某个框架做同样的3处以上修改，可考虑自建。
+- 一两个人写简单的一次性提示词，通常不需要正式框架。作者达到三人以上、场景较多或质量参差时，就有理由统一使用一个。
+- CO-STAR有六个字段：Context、Objective、Style、Tone、Audience、Response。CRAFT有五个：Context、Role、Audience、Format、Tone。CRAFT增加了角色，CO-STAR则明确写出目标和风格。
+- 当每条提示词都要对标准框架做同样的3处以上修改、输出需要标准框架没有的业务组件，或某些部分经常被跳过时。
+- 作为规划估计：学习标准框架需1到2小时，有人把关的练习约一周，设计自定义框架需4到8小时。PromptQuorum并未通过研究实测这些时间。
+- 可以组合CO-STAR、CRAFT或RTF的组件，但应把结果作为自定义框架来命名、记录和测试。
+- CO-STAR、CRAFT、RISEN和RTF分别代表什么？
+- CO-STAR：Context、Objective、Style、Tone、Audience、Response。CRAFT：Context、Role、Audience、Format、Tone。RISEN：Refine、Inspect、Summarize、Evaluate、Next Steps。RTF：Role、Task、Format。部分资料和工具对CRAFT与RISEN有不同展开。
+- 写明哪些数据可以写入提示词、哪些必须匿名化、哪些只能交给本地模型。请核查适用的规定，例如《个人信息保护法》和《数据安全法》对向境外传输数据的要求。本内容不构成法律意见。
+- 每个组件只维护一份权威定义，模板和示例翻译一次，再用所用模型分别测试各语言版本，因为结果可能随语言而不同。
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- CO-STAR、RISEN与5W3H对比（arXiv预印本，英文）
+- https://arxiv.org/abs/2603.29953
+- 팀 프롬프트 프레임워크 선택: 복잡한 작업은 CO-STAR, 마케팅 글은 CRAFT, 초안 수정은 RISEN, 일상 작업은 RTF. 사용 사례별 결정 매트릭스.
+- 팀이 프롬프트 프레임워크를 고르는 방법: 사용 사례별 매트릭스, CO-STAR·CRAFT·RISEN·RTF 차이, 커스텀이 필요한 시점, 온보딩 계획.
+- **팀에 맞는 프롬프트 프레임워크는 가장 흔한 사용 사례에 달려 있습니다. 제약이 많은 복잡한 작업에는 CO-STAR, 마케팅·커뮤니케이션 글에는 CRAFT, 기존 초안을 단계적으로 다듬을 때는 RISEN, 형식이 정해진 일상 작업에는 RTF가 적합합니다.** 주 프레임워크 하나와 예외용 하나를 정해 두면 운영하기 좋습니다.
+- 프롬프트 작성자가 세 명 이상이면 공통 프레임워크를 정할 만합니다(측정된 기준이 아닌 경험칙)
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response. 복잡한 작업용
+- CRAFT: Context, Role, Audience, Format, Tone. 마케팅·커뮤니케이션 글용
+- RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps. 이미 있는 초안 수정용
+- RTF: Role, Task, Format. 일상 작업용
+- 표준 프레임워크를 매번 같은 3가지 이상으로 고친다면 커스텀을 검토하세요
+- https://www.promptquorum.com/ko/prompt-engineering/prompt-framework-selection-for-teams
+- 팀 프롬프트 프레임워크 선택: 복잡한 작업은 CO-STAR, 마케팅 글은 CRAFT, 초안 수정은 RISEN, 일상 작업은 RTF. 사용 사례별 결정 매트릭스.
+- 복잡한 작업, 리서치, 분석, 컴플라이언스 문서. 항목: Context, Objective, Style, Tone, Audience, Response.
+- 마케팅·커뮤니케이션 글. 항목: Context, Role, Audience, Format, Tone.
+- 기존 초안의 반복 수정. 단계: Refine, Inspect, Summarize, Evaluate, Next Steps.
+- 일상 작업과 형식이 정해진 출력. 항목: Role, Task, Format.
+- 표준 프레임워크가 다루지 않는 구성 요소가 필요한 업무별 워크플로.
+- 공통 프레임워크가 없으면 비용은 팀이 커질수록 늘기 쉽습니다. 두 사람은 구두로 맞출 수 있지만, 작성자가 많아지면 프롬프트가 제각각이 되고 리뷰는 취향 논쟁이 되며 입력이 달라 모델 비교 결과도 해석하기 어려워집니다.
+- 문서화된 프레임워크가 있으면 신규 팀원의 적응도 쉬워집니다. 예전 프롬프트에서 팀 스타일을 추측하는 대신 템플릿과 예시를 그대로 활용할 수 있습니다.
+- 널리 쓰이는 프레임워크는 맥락, 역할, 작업, 대상, 어조 등이 많이 겹치므로, 무엇을 고르느냐보다 하나로 정하는 것이 더 중요할 수 있습니다. [2026년 단일 저자 프리프린트](https://arxiv.org/abs/2603.29953)는 해당 실험 조건에서 CO-STAR, RISEN, 5W3H의 목표 부합 점수가 비슷했다고 보고했습니다. 논문의 RISEN은 아래의 수정 루프와 다를 수 있으며, PromptQuorum은 이 결과를 재현하지 않았습니다.
+- 독자와 말투가 덜 중요한 기술적·구조화된 출력
+- **CO-STAR는 작업 전에 여러 제약을 명시해야 할 때 적합합니다. 목표, 대상, 스타일, 톤, 응답 형식이 프롬프트마다 달라지는 경우입니다.** 대상과 스타일이 늘 같다면 매번 같은 내용을 채우게 되므로 더 가벼운 RTF가 낫습니다.
+- **CRAFT는 독자와 말투가 중요한 마케팅·커뮤니케이션 글에 적합합니다.** CO-STAR보다 항목이 하나 적고, CO-STAR에 없는 역할을 지정합니다.
+- CRAFT 항목: Context(제품이나 캠페인 배경), Role(모델이 취할 목소리나 전문 관점), Audience(대상 독자와 필요), Format(길이와 구조), Tone(말투). PromptQuorum에 내장된 CRAFT는 Context, Role, Action, Format, Target으로 항목이 다릅니다. 템플릿을 쓰기 전에 팀이 어느 버전을 쓸지 정하세요.
+- 예시: 새 기능의 제품 설명. Context = 기능 출시와 기존 보이스 가이드. Role = B2B SaaS 카피라이터. Audience = 고객 지원 책임자. Format = 60단어 버전 3개. Tone = 명확하고 구체적이며 과장 없이.
+- **RISEN은 Refine, Inspect, Summarize, Evaluate, Next Steps로 이어지는 수정 루프입니다. 초안이 있고 확인 가능한 단계로 개선하고 싶을 때 사용하세요.** 첫 초안용이 아니므로 CO-STAR나 CRAFT로 작성한 뒤 RISEN으로 다듬는 방식이 흔합니다.
+- Refine은 초안을 개선하고, Inspect는 변경 사항과 이유를 나열하며, Summarize는 새 버전을 설명하고, Evaluate는 기준(예: 1~5점)에 따라 점수를 매기고, Next Steps는 다음 수정을 제안합니다. 템플릿은 [RISEN 프레임워크 가이드](/ko/prompt-engineering/risen-framework)에 있습니다.
+- 다른 자료는 이 글자를 다르게 풀이합니다. PromptQuorum에 내장된 RISEN은 Role, Instructions, Steps, End goal, Narrowing입니다. 여기서 설명한 루프는 직접 프롬프트로 붙여 넣거나 커스텀 프레임워크로 저장해 사용하세요.
+- **다음 세 가지 신호가 보이면 커스텀 프레임워크를 검토하세요. 표준을 매번 같은 방식으로 고치거나, 출력에 표준에 없는 구성 요소가 필요하거나, 현재 항목 일부를 자주 건너뛰는 경우(경험칙으로 준수율 80% 미만)입니다.** 하나만 해당해도 검토할 이유가 됩니다. 5단계 설계 절차는 [나만의 프롬프트 프레임워크 만들기](/ko/prompt-engineering/build-your-own-prompt-framework)를 참고하세요.
+- **온보딩은 짧은 안내 세션과 이후의 지도 실습으로 계획하세요.** 시작 예시: 프레임워크 구조를 다루는 90분 세션, 구조화된 피드백이 있는 지도 프롬프트 5개, 이어서 주간 검토를 곁들인 2주간의 자율 작업.
+- 지도 프롬프트 5개를 PromptQuorum으로 GPT-5.6과 Claude Sonnet 5.5에서 실행해 같은 프롬프트가 모델마다 어떻게 다른지 확인하세요. 한 모델에서만 통하는 항목 정의를 찾기 쉽습니다. PromptQuorum에는 CO-STAR, CRAFT, RISEN, RTF가 내장되어 있고 자체 프레임워크 칸이 두 개(My Framework 1, 2) 있습니다.
+- 자주 쓰는 사례를 다룬 주석 달린 예시 3개와 함께 팀의 프롬프트 라이브러리에 문서화하세요. 예시가 없으면 사람마다 항목을 다르게 해석하기 쉽습니다.
+- 작성자나 사용 사례가 여럿인 팀은 공통 프레임워크가 도움이 됩니다
+- CO-STAR: 목표, 대상, 스타일, 톤이 달라지는 복잡한 작업
+- CRAFT: 마케팅·커뮤니케이션 글(Context, Role, Audience, Format, Tone)
+- RISEN: 초안을 주기적으로 개선(Refine, Inspect, Summarize, Evaluate, Next Steps)
+- RTF: Role, Task, Format이면 충분한 일상 작업
+- 같은 3가지 이상을 늘 덧붙이거나 일부를 건너뛴다면 커스텀을 검토
+- 프롬프트 작성자나 사용 사례가 여럿인 팀은 공통 프레임워크가 도움이 됩니다. 대상과 스타일이 달라지는 복잡한 작업은 CO-STAR, 마케팅·커뮤니케이션 글은 CRAFT, 초안 개선은 RISEN, 일상 작업은 RTF를 고르고, 표준을 늘 같은 방식으로 고친다면 직접 만드세요. PromptQuorum의 추정으로 표준 프레임워크 학습은 1~2시간, 커스텀 구축은 4~8시간입니다. PromptQuorum으로 GPT-5.6과 Claude Sonnet 5.5에서 테스트해 모델별 문제를 일찍 찾으세요.
+- 대상과 스타일 조건이 있는 복잡한 작업에는 CO-STAR, 마케팅·커뮤니케이션 글에는 CRAFT, 초안 수정에는 RISEN, 일상 작업에는 RTF를 쓰세요. 하나를 매번 같은 3가지 이상으로 고친다면 커스텀을 검토하세요.
+- 간단한 일회성 프롬프트를 쓰는 한두 명이라면 보통 필요하지 않습니다. 작성자가 세 명 이상이거나 사용 사례가 여럿이거나 품질이 들쭉날쭉하면 하나로 정할 이유가 됩니다.
+- CO-STAR는 Context, Objective, Style, Tone, Audience, Response의 6개 항목, CRAFT는 Context, Role, Audience, Format, Tone의 5개 항목입니다. CRAFT는 역할을 더하고, CO-STAR는 목표와 문체를 명시합니다.
+- 모든 프롬프트에서 표준을 같은 3가지 이상으로 고치거나, 표준에 없는 업무별 항목이 필요하거나, 일부 항목을 자주 건너뛸 때입니다.
+- 계획용 추정치로 표준 학습 1~2시간, 지도 실습 약 1주, 커스텀 설계 4~8시간을 잡으세요. PromptQuorum은 이 시간을 연구로 측정하지 않았습니다.
+- 네, CO-STAR, CRAFT, RTF의 항목을 결합할 수 있지만 결과는 커스텀 프레임워크로 이름 붙이고 문서화하고 테스트하세요.
+- CO-STAR, CRAFT, RISEN, RTF는 무엇의 약자입니까?
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response. CRAFT: Context, Role, Audience, Format, Tone. RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps. RTF: Role, Task, Format. 일부 자료와 도구는 CRAFT와 RISEN을 다르게 풀이합니다.
+- 공유 프레임워크에는 개인정보 보호를 어떻게 담아야 합니까?
+- 프롬프트에 넣어도 되는 데이터, 익명 처리해야 하는 데이터, 로컬 모델에만 보낼 데이터를 명시하세요. 개인정보 보호법 등 적용되는 규정을 확인해야 합니다. 이는 법률 자문이 아닙니다.
+- 여러 언어에서 프레임워크를 일관되게 유지하려면 어떻게 합니까?
+- 항목 정의는 한 곳에서 관리하고 템플릿과 예시를 한 번 번역한 뒤, 언어별로 사용하는 모델에서 테스트하세요. 결과는 언어에 따라 달라질 수 있습니다.
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- CO-STAR·RISEN·5W3H 비교(arXiv 프리프린트, 영어)
+- https://arxiv.org/abs/2603.29953
+- اختر إطار البرومبت لفريقك: ⁨CO-STAR⁩ للمهام المعقدة، ⁨CRAFT⁩ للتسويق، ⁨RISEN⁩ لمراجعة المسودات، ⁨RTF⁩ للمهام اليومية. مع مصفوفة قرار.
+- كيف تختار الفرق إطار البرومبت: مصفوفة حسب حالة الاستخدام، والفرق بين CO-STAR وCRAFT وRISEN وRTF، ومتى تبني إطارًا خاصًا، وخطة التأهيل.
+- **يعتمد إطار البرومبت المناسب لفريقك على حالة الاستخدام الغالبة: CO-STAR للمهام المعقدة كثيرة القيود، وCRAFT لنصوص التسويق والتواصل، وRISEN لتحسين مسودة موجودة على دورات، وRTF للمهام اليومية ذات التنسيق المحدد.** ويكفي عمليًا إطار أساسي وآخر للحالات الخاصة.
+- متى كتب ثلاثة أشخاص أو أكثر البرومبتات فالإطار المشترك يستحق الاعتماد (قاعدة تقريبية وليست عتبة مقاسة)
+- CO-STAR: Context وObjective وStyle وTone وAudience وResponse للمهام المعقدة
+- CRAFT: Context وRole وAudience وFormat وTone لنصوص التسويق والتواصل
+- RISEN: Refine وInspect وSummarize وEvaluate وNext Steps لمراجعة مسودة موجودة
+- RTF: Role وTask وFormat للمهام اليومية
+- فكّر في إطار خاص إذا كنت تُدخل التعديلات الثلاثة نفسها أو أكثر على إطار قياسي
+- https://www.promptquorum.com/ar/prompt-engineering/prompt-framework-selection-for-teams
+- اختر إطار برومبت لفريقك: CO-STAR للمهام المعقدة، وCRAFT لنصوص التسويق، وRISEN لمراجعة المسودات، وRTF للمهام اليومية. مصفوفة قرار.
+- المهام المعقدة والبحث والتحليل وموجزات الامتثال. الحقول: Context وObjective وStyle وTone وAudience وResponse.
+- نصوص التسويق والتواصل. الحقول: Context وRole وAudience وFormat وTone.
+- مراجعة مسودة موجودة على دورات. الخطوات: Refine وInspect وSummarize وEvaluate وNext Steps.
+- المهام اليومية والمخرجات ذات التنسيق المحدد. الحقول: Role وTask وFormat.
+- مسارات عمل خاصة بمجال وتحتاج مكونات لا تغطيها الأطر القياسية.
+- من دون إطار مشترك تميل التكلفة إلى الازدياد مع حجم الفريق. يستطيع شخصان الاتفاق شفهيًا على الأسلوب، لكن مع ازدياد الكتّاب تتباين البرومبتات وتتحول المراجعات إلى جدال حول الأسلوب وتصعب قراءة مقارنات النماذج لأن المدخلات مختلفة.
+- كما يسهل التأهيل بإطار موثق: يستخدم العضو الجديد القالب والأمثلة بدل استنتاج أسلوب الفريق من برومبتات قديمة.
+- تتقاطع الأطر الشائعة كثيرًا في السياق والدور والمهمة والجمهور والنبرة، لذا قد يكون الاتفاق على أي منها أهم من اختيار أحدها. وأفادت [مسودة بحثية من عام 2026 لمؤلف واحد](https://arxiv.org/abs/2603.29953) بأن CO-STAR وRISEN و5W3H حققت درجات متقاربة في مطابقة الهدف ضمن إعداد تجربتها؛ وقد لا يكون RISEN ا
+- نصوص التسويق والتواصل وصوت العلامة التجارية
+- مخرجات تقنية أو منظمة يقل فيها شأن القارئ والصوت
+- مراجعة مسودة موجودة على دورات يمكن التحقق منها
+- كتابة مسودة أولى من الصفر
+- **يكون CO-STAR الخيار المناسب عندما تتطلب البرومبتات قيودًا متعددة تُحدد قبل المهمة: الهدف والجمهور والأسلوب والنبرة وشكل الاستجابة تتغير من برومبت إلى آخر.** أما إذا كانت تتشارك الجمهور والأسلوب نفسيهما فستملأ المحتوى ذاته كل مرة، ويكون RTF أخف.
+- **CRAFT مناسب لنصوص التسويق والتواصل التي يهم فيها القارئ والصوت.** يقل عن CO-STAR بحقل واحد ويطلب تحديد الدور الذي لا يتضمنه CO-STAR.
+- حقول CRAFT: السياق Context (خلفية المنتج أو الحملة)، والدور Role (صوت النموذج أو منظوره المهني)، والجمهور Audience (القارئ المستهدف واحتياجاته)، والتنسيق Format (الطول والبنية)، والنبرة Tone. أما خيار CRAFT المدمج في PromptQuorum فحقوله مختلفة: Context وRole وAction وFormat وTarget. حدد النسخة التي 
+- مثال: وصف منتج لميزة جديدة. السياق = إطلاق الميزة ودليل الصوت الحالي. الدور = كاتب محتوى SaaS للشركات. الجمهور = مسؤولو دعم العملاء. التنسيق = ثلاث نسخ من 60 كلمة. النبرة = واضحة ومحددة بلا مبالغة.
+- **RISEN حلقة مراجعة: Refine وInspect وSummarize وEvaluate وNext Steps. استخدمها عندما تملك مسودة وتريد تحسينها بخطوات يمكن التحقق منها.** ليست لكتابة المسودة الأولى، لذا تجمعها الفرق غالبًا مع CO-STAR أو CRAFT: أحدهما للإنشاء وRISEN للمراجعة.
+- تحسّن Refine المسودة، وتدرج Inspect كل تغيير وسببه، وتشرح Summarize النسخة الجديدة، وتقيّمها Evaluate وفق معاييرك (مثلًا من 1 إلى 5)، وتقترح Next Steps الجولة التالية. ويتضمن [دليل إطار RISEN](/ar/prompt-engineering/risen-framework) قالبًا جاهزًا.
+- تُفسَّر هذه الأحرف بطرق أخرى في مصادر مختلفة. خيار RISEN المدمج في PromptQuorum يستخدم Role وInstructions وSteps وEnd goal وNarrowing. ولتشغيل الحلقة الموصوفة هنا ألصقها كبرومبت خاص بك أو احفظها كإطار مخصص.
+- **فكّر في إطار مخصص عند ظهور ثلاث إشارات: تعدّل إطارًا قياسيًا بالطريقة نفسها كل مرة، أو يحتاج المخرج مكونًا لا يغطيه أي إطار، أو يتخطى الفريق أجزاء من الإطار الحالي باستمرار (كقاعدة تقريبية: التزام أقل من 80%).** تكفي إشارة واحدة للنظر في الأمر. خطوات التصميم الخمس في [ابنِ إطار البرومبت الخاص بك](
+- **خطط للتأهيل على شكل جلسة موجهة قصيرة تليها ممارسة بإشراف.** خطة للبدء: 90 دقيقة حول بنية الإطار، ثم 5 برومبتات بإشراف مع ملاحظات منظمة، ثم أسبوعان من العمل المستقل مع مراجعة أسبوعية.
+- شغّل البرومبتات الخمسة على GPT-5.6 وClaude Sonnet 5.5 عبر PromptQuorum ليرى الأعضاء الجدد كيف يتصرف البرومبت نفسه على نماذج مختلفة، فتظهر التعريفات التي لا تعمل إلا مع نموذج واحد. يتضمن PromptQuorum أطر CO-STAR وCRAFT وRISEN وRTF، إضافة إلى خانتين لأطرك الخاصة (My Framework 1 و2).
+- وثّق الإطار في مكتبة برومبتات الفريق مع 3 أمثلة مشروحة للحالات الأكثر شيوعًا. من دونها يُرجَّح أن يفسر كل شخص المكونات بطريقته.
+- تستفيد الفرق ذات الكتّاب أو حالات الاستخدام المتعددة من إطار مشترك
+- CO-STAR: مهام معقدة يتغير فيها الهدف والجمهور والأسلوب والنبرة
+- CRAFT: نصوص التسويق والتواصل (Context وRole وAudience وFormat وTone)
+- RISEN: تحسين مسودة على دورات (Refine وInspect وSummarize وEvaluate وNext Steps)
+- RTF: مهام يومية يكفيها Role وTask وFormat
+- فكّر في إطار خاص إذا كنت تضيف المكونات الثلاثة نفسها أو أكثر أو تُتخطى أجزاء من الحالي
+- تستفيد الفرق التي يتعدد فيها كتّاب البرومبتات أو حالات الاستخدام من إطار مشترك. اختر CO-STAR للمهام المعقدة متغيرة الجمهور والأسلوب، وCRAFT لنصوص التسويق والتواصل، وRISEN لتحسين مسودة موجودة، وRTF للمهام اليومية، أو ابنِ إطارك إذا كنت تعدّل إطارًا قياسيًا بالطريقة نفسها دائمًا. تقدّر PromptQuorum تع
+- CO-STAR للمهام المعقدة ذات الجمهور والأسلوب المحددين، وCRAFT لنصوص التسويق والتواصل، وRISEN لمراجعة المسودات، وRTF للمهام اليومية. وإذا كنتم تعدّلون أحدها بالطرق الثلاث نفسها أو أكثر فادرسوا إطارًا خاصًا.
+- لا يحتاج شخص أو شخصان يكتبون برومبتات بسيطة لمرة واحدة إلى إطار رسمي عادةً. أما ثلاثة كتّاب أو أكثر أو تعدد الحالات أو تفاوت الجودة فأسباب وجيهة للاتفاق على إطار.
+- في CO-STAR ستة حقول: Context وObjective وStyle وTone وAudience وResponse. وفي CRAFT خمسة: Context وRole وAudience وFormat وTone. يضيف CRAFT الدور، ويصرّح CO-STAR بالهدف وأسلوب الكتابة.
+- عندما تطبقون التعديلات الثلاثة نفسها أو أكثر على إطار قياسي في كل برومبت، أو يحتاج المخرج مكونًا خاصًا بالمجال، أو تُتخطى أجزاء باستمرار.
+- كتقدير للتخطيط: ساعة إلى ساعتين لتعلم إطار قياسي ونحو أسبوع من الممارسة بإشراف، و4 إلى 8 ساعات لتصميم إطار خاص. لم تقس PromptQuorum هذه المدد في دراسة.
+- نعم، يمكنك الجمع بين مكونات CO-STAR أو CRAFT أو RTF، لكن سمِّ النتيجة ووثقها واختبرها كإطار مخصص.
+- ماذا تعني CO-STAR وCRAFT وRISEN وRTF؟
+- CO-STAR: Context وObjective وStyle وTone وAudience وResponse. CRAFT: Context وRole وAudience وFormat وTone. RISEN: Refine وInspect وSummarize وEvaluate وNext Steps. RTF: Role وTask وFormat. وتفسر بعض المصادر والأدوات CRAFT وRISEN بشكل مختلف.
+- ما قواعد حماية البيانات التي ينبغي أن يتضمنها إطار مشترك؟
+- حدد البيانات المسموح بإدخالها في البرومبت، وما يجب إخفاء هويته، وما لا يذهب إلا إلى نماذج محلية. وتحقق من القواعد المطبقة عليك، مثل نظام حماية البيانات الشخصية (PDPL) في السعودية وما يماثله. هذه ليست استشارة قانونية.
+- كيف يبقى الإطار متسقًا عبر عدة لغات؟
+- احتفظ بتعريف مرجعي واحد لكل مكون، وترجم القالب والأمثلة مرة واحدة، ثم اختبر كل نسخة على النماذج التي تستخدمها، فقد تختلف النتائج باختلاف اللغة.
+- دليل OpenAI لهندسة البرومبت
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- توثيق Anthropic لهندسة البرومبت
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- منصة PromptQuorum لاختبار النماذج المتعددة
+- مقارنة CO-STAR وRISEN و5W3H (مسودة بحثية على arXiv بالإنجليزية)
+- https://arxiv.org/abs/2603.29953
+
+## 2026-12-13 (vs origin/main)
+- Teams writing prompts without a shared framework often produce inconsistent results, spend extra time onboarding new members, and drift further from each other\'s output as team size grows. This guide provides a decision matrix for selecting between CO-STAR, CRAFT, RISEN, RTF, and custom frameworks 
+- Choose a team prompt framework: CO-STAR for complex tasks, CRAFT for marketing writing, RISEN for revising drafts, RTF for routine tasks. Matrix.
+- How teams choose a prompt framework: decision matrix by use case, CO-STAR vs CRAFT vs RISEN vs RTF, when a custom framework fits, and an onboarding plan.
+- **The right prompt framework for your team depends on your dominant use case: CO-STAR for complex tasks with many constraints; CRAFT for marketing and communication writing; RISEN for improving an existing draft in cycles; RTF for routine, format-driven tasks.** A practical setup is one primary fram
+- Once three or more people write prompts, a shared framework is worth adopting (a rule of thumb, not a measured threshold)
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response, for complex tasks
+- CRAFT: Context, Role, Audience, Format, Tone, for marketing and communication writing
+- RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps, for revising a draft you already have
+- RTF: Role, Task, Format, for routine tasks
+- Consider a custom framework when you keep making the same 3+ changes to a standard one
+- https://www.promptquorum.com/prompt-engineering/prompt-framework-selection-for-teams
+- Choose a prompt framework for your team: CO-STAR for complex tasks, CRAFT for marketing writing, RISEN for revising drafts, RTF for routine tasks. Decision matrix by use case.
+- Complex tasks, research, analysis, compliance briefs. Components: Context, Objective, Style, Tone, Audience, Response.
+- Marketing and communication writing. Components: Context, Role, Audience, Format, Tone.
+- Iterative revision of an existing draft. Steps: Refine, Inspect, Summarize, Evaluate, Next Steps.
+- Routine tasks and format-driven output. Components: Role, Task, Format.
+- Domain-specific workflows with components that standard frameworks do not cover.
+- Teams with several prompt authors or use cases benefit from a shared prompt framework. Choose CO-STAR for complex tasks with varying audience and style, CRAFT for marketing and communication writing, RISEN for improving an existing draft, RTF for routine tasks, or build a custom framework if you kee
+- Without a shared framework, the cost tends to grow with the team. Two people can align on prompt style informally. With more authors, prompts diverge, reviews turn into style debates and model comparisons get harder to read because the inputs differ.
+- Onboarding is also easier with a documented framework: a new team member has a template and examples to copy instead of having to infer the house style from old prompts.
+- Popular frameworks share much of the same ground, such as context, role, task, audience and tone, so agreeing on any of them can matter more than which one you pick. A [2026 preprint by a single author](https://arxiv.org/abs/2603.29953) found that CO-STAR, RISEN and 5W3H reached similar goal-alignme
+- Marketing and communication writing, brand voice
+- Technical or structured output where reader and voice matter less
+- Revising an existing draft in trackable cycles
+- Writing a first draft from nothing
+- **CO-STAR is the right choice when your prompts require multiple constraints that must be defined explicitly before the task: objective, audience, style, tone and response format change between prompts.** If all your prompts share the same audience and style, CO-STAR adds components you fill in iden
+- **CRAFT is the right choice for marketing and communication writing where the reader and the voice matter.** It has one field fewer than CO-STAR and asks for a role, which CO-STAR does not.
+- CRAFT components: Context (background on the product or campaign), Role (the voice or professional perspective the model adopts), Audience (the target reader and their needs), Format (length and structure), Tone (how it should sound). PromptQuorum\'s built-in CRAFT option uses different fields: Cont
+- Example use case: a product description for a new feature. Context = feature launch and existing product voice guide. Role = B2B SaaS copywriter. Audience = customer support leads. Format = three variants of 60 words each. Tone = clear and concrete, no hype.
+- **RISEN is an iterative revision loop: Refine, Inspect, Summarize, Evaluate, Next Steps. Use it when you already have a draft and want to improve it in steps you can check.** It is not a first-draft template, so teams usually pair it with CO-STAR or CRAFT: one to create, RISEN to revise.
+- Refine improves the draft, Inspect lists each change with its reason, Summarize explains the new version, Evaluate scores it against your criteria (for example on a 1 to 5 scale), and Next Steps proposes the next round of improvements. The [RISEN framework guide](/prompt-engineering/risen-framework)
+- The letters are expanded differently elsewhere. PromptQuorum\'s built-in RISEN option uses Role, Instructions, Steps, End goal, Narrowing. To run the revision loop described here, paste it as your own prompt or save it as a custom framework.
+- **Build a custom framework when three signals appear: you modify a standard framework the same way every time, output requires a component no standard framework covers, or people routinely skip parts of the current one (as a rule of thumb, team compliance below 80%).** Any one of these signals is a 
+- Signal 2 — missing component: if your prompts require something no standard framework includes (escalation logic, regulatory citation, output schema enforcement, persona tier), that component belongs in a framework. Signal 3 — compliance below 80%: if members skip sections of the current framework b
+- **Plan framework onboarding as a short guided session followed by supervised practice.** One plan to start from: a 90-minute session on the framework structure, then 5 supervised prompts with structured feedback, then 2 weeks of independent prompting with a weekly review.
+- Run the 5 supervised prompts on GPT-5.6 and Claude Sonnet 5.5 via PromptQuorum so new team members see how the same prompt behaves on different models. This helps catch component definitions that only work on one model. PromptQuorum has CO-STAR, CRAFT, RISEN and RTF built in, plus two slots for your
+- Document the framework in the team\'s prompt library with 3 annotated example prompts covering the most common use cases. Without annotated examples, new members are likely to interpret each component in their own way.
+- Teams with several prompt authors or use cases benefit from a shared framework
+- CO-STAR: complex tasks where objective, audience, style and tone vary
+- CRAFT: marketing and communication writing (Context, Role, Audience, Format, Tone)
+- RISEN: revising an existing draft in cycles (Refine, Inspect, Summarize, Evaluate, Next Steps)
+- RTF: routine tasks where Role, Task and Format are enough
+- Consider a custom framework when you keep adding the same 3+ components or people skip parts of the current one
+- Use CO-STAR for complex tasks with defined audience and style constraints, CRAFT for marketing and communication writing, RISEN for revising an existing draft, and RTF for routine tasks. If your team keeps modifying one framework in the same 3 or more ways, consider a custom one.
+- One or two people writing simple, one-off prompts usually do not need a formal framework. Three or more authors, several use cases or uneven output quality are good reasons to agree on one.
+- CO-STAR has six fields: Context, Objective, Style, Tone, Audience, Response. CRAFT has five: Context, Role, Audience, Format, Tone. CRAFT adds a role; CO-STAR spells out the objective and writing style.
+- Build one when you apply the same 3 or more modifications to a standard framework for every prompt, when output needs a domain-specific component no standard framework covers, or when people routinely skip parts of the current one.
+- As a planning estimate, allow 1 to 2 hours to learn a standard framework and about a week of supervised practice. Allow 4 to 8 hours to design a custom one. PromptQuorum has not measured these times in a study.
+- Yes, you can combine components from CO-STAR, CRAFT or RTF, but name, document and test the result as your own custom framework.
+- What do CO-STAR, CRAFT, RISEN and RTF stand for?
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response. CRAFT: Context, Role, Audience, Format, Tone. RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps. RTF: Role, Task, Format. Some sources and tools expand CRAFT and RISEN differently.
+- What data protection rules should a shared prompt framework cover?
+- Write into the framework which data may go into a prompt at all, which needs to be anonymized and which must stay on local models. Check the rules that apply to you, such as the GDPR for personal data of people in the EU. This is not legal advice.
+- How does a team keep one framework consistent across languages?
+- Keep one master definition of each component, translate the template and examples once, and test each language version on the models you use, because results can differ between languages.
+- CRAFT Framework: Context, Role, Audience, Format, Tone
+- RISEN Framework: Refine, Inspect, Summarize, Evaluate, Next Steps
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Structured Intent: CO-STAR, RISEN and 5W3H compared (arXiv preprint)
+- https://arxiv.org/abs/2603.29953
+- Teams, die Prompts ohne ein gemeinsames Framework schreiben, produzieren oft inkonsistente Ergebnisse, verbringen mehr Zeit mit dem Onboarding neuer Mitglieder und entfernen sich mit wachsender Teamgröße immer weiter voneinander. Dieser Leitfaden bietet eine Entscheidungsmatrix für die Auswahl zwisc
+- Prompt-Framework fürs Team: CO-STAR für komplexe Aufgaben, CRAFT für Marketingtexte, RISEN zum Überarbeiten von Entwürfen, RTF für Routine. Mit Matrix.
+- Wie Teams ein Prompt-Framework wählen: Matrix nach Anwendungsfall, CO-STAR, CRAFT, RISEN und RTF im Vergleich, wann ein eigenes passt, plus Einarbeitungsplan.
+- **Das passende Prompt-Framework für Ihr Team hängt vom häufigsten Anwendungsfall ab: CO-STAR für komplexe Aufgaben mit vielen Vorgaben, CRAFT für Marketing- und Kommunikationstexte, RISEN für die schrittweise Verbesserung eines vorhandenen Entwurfs, RTF für Routineaufgaben mit festem Format.** Prakt
+- Sobald drei oder mehr Personen Prompts schreiben, lohnt ein gemeinsames Framework (Faustregel, keine gemessene Schwelle)
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response für komplexe Aufgaben
+- CRAFT: Context, Role, Audience, Format, Tone für Marketing- und Kommunikationstexte
+- RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps zum Überarbeiten eines vorhandenen Entwurfs
+- RTF: Role, Task, Format für Routineaufgaben
+- Ein eigenes Framework erwägen, wenn Sie ein Standard-Framework immer wieder auf dieselben 3+ Arten anpassen
+- So arbeiten Sie Ihr Team in ein neues Framework ein
+- https://www.promptquorum.com/de/prompt-engineering/prompt-framework-selection-for-teams
+- Prompt-Framework für Ihr Team wählen: CO-STAR für komplexe Aufgaben, CRAFT für Marketingtexte, RISEN zum Überarbeiten von Entwürfen, RTF für Routineaufgaben. Entscheidungsmatrix.
+- Komplexe Aufgaben, Recherche, Analyse, Compliance-Briefings. Felder: Context, Objective, Style, Tone, Audience, Response.
+- Marketing- und Kommunikationstexte. Felder: Context, Role, Audience, Format, Tone.
+- Schrittweise Überarbeitung eines vorhandenen Entwurfs. Schritte: Refine, Inspect, Summarize, Evaluate, Next Steps.
+- Routineaufgaben und formatgebundene Ausgaben. Felder: Role, Task, Format.
+- Fachspezifische Abläufe mit Bausteinen, die Standard-Frameworks nicht abdecken.
+- Ohne gemeinsames Framework wachsen die Kosten meist mit dem Team. Zwei Personen können sich informell auf einen Stil einigen. Bei mehr Autoren laufen Prompts auseinander, Reviews werden zu Stildebatten und Modellvergleiche sind schwerer zu deuten, weil die Eingaben abweichen.
+- Auch das Onboarding wird mit einem dokumentierten Framework leichter: Neue Teammitglieder übernehmen Vorlage und Beispiele, statt den Hausstil aus alten Prompts zu erschließen.
+- Verbreitete Frameworks überschneiden sich stark, etwa bei Kontext, Rolle, Aufgabe, Zielgruppe und Ton. Sich überhaupt auf eines zu einigen, kann daher mehr bringen als die Wahl selbst. Ein [Preprint von 2026 eines einzelnen Autors](https://arxiv.org/abs/2603.29953) fand unter seinem Versuchsaufbau ä
+- Marketing- und Kommunikationstexte, Markenstimme
+- Technische oder strukturierte Ausgaben ohne Fokus auf Leser und Stimme
+- Vorhandenen Entwurf in nachvollziehbaren Zyklen überarbeiten
+- Einen ersten Entwurf von Grund auf schreiben
+- **CO-STAR passt, wenn Ihre Prompts mehrere Vorgaben brauchen, die vor der Aufgabe festgelegt werden: Ziel, Zielgruppe, Stil, Ton und Antwortformat wechseln von Prompt zu Prompt.** Haben alle Prompts dieselbe Zielgruppe und denselben Stil, füllen Sie bei CO-STAR jedes Mal dasselbe aus. Dann ist RTF d
+- **CRAFT passt zu Marketing- und Kommunikationstexten, bei denen Leser und Stimme zählen.** Es hat ein Feld weniger als CO-STAR und verlangt eine Rolle, die CO-STAR nicht vorsieht.
+- Die Felder von CRAFT: Context (Hintergrund zu Produkt oder Kampagne), Role (Stimme oder Fachperspektive des Modells), Audience (Zielleser und ihre Bedürfnisse), Format (Länge und Struktur), Tone (wie es klingen soll). Die eingebaute CRAFT-Option von PromptQuorum nutzt andere Felder: Context, Role, A
+- Beispiel: eine Produktbeschreibung für eine neue Funktion. Context = Launch und vorhandener Voice-Guide. Role = B2B-SaaS-Texter. Audience = Leitungen im Kundensupport. Format = drei Varianten mit je 60 Wörtern. Tone = klar und konkret, ohne Werbesprache.
+- **RISEN ist eine Überarbeitungsschleife: Refine, Inspect, Summarize, Evaluate, Next Steps. Nutzen Sie sie, wenn ein Entwurf vorliegt, den Sie in prüfbaren Schritten verbessern wollen.** Für den ersten Entwurf ist sie nicht gedacht. Teams kombinieren sie oft mit CO-STAR oder CRAFT: erst erstellen, da
+- Refine verbessert den Entwurf, Inspect listet jede Änderung mit Begründung auf, Summarize erklärt die neue Version, Evaluate bewertet sie nach Ihren Kriterien (etwa auf einer Skala von 1 bis 5) und Next Steps schlägt die nächste Runde vor. Eine Vorlage steht im [Leitfaden zum RISEN-Framework](/de/pr
+- Anderswo werden die Buchstaben anders ausgeschrieben. Die eingebaute RISEN-Option von PromptQuorum nutzt Role, Instructions, Steps, End goal, Narrowing. Für die hier beschriebene Schleife fügen Sie sie als eigenen Prompt ein oder speichern sie als eigenes Framework.
+- **Erstellen Sie ein eigenes Framework, wenn drei Signale auftreten: Sie ändern ein Standard-Framework jedes Mal auf dieselbe Weise, die Ausgabe braucht einen Baustein, den keines abdeckt, oder Teile des aktuellen werden regelmäßig übersprungen (als Faustregel: Einhaltung unter 80 %).** Schon eines d
+- Signal 3 — Compliance unter 80%: Wenn Mitglieder Abschnitte des aktuellen Frameworks überspringen, weil die Abschnitte auf ihre Arbeit nicht zutreffen, passt das Framework nicht. Eine Überspringrate von 20%+ bedeutet: Framework wechseln oder ein eigenes erstellen.
+- So arbeiten Sie Ihr Team in ein neues Framework ein
+- **Planen Sie die Einarbeitung als kurze angeleitete Sitzung mit anschließender betreuter Praxis.** Ein möglicher Startplan: 90 Minuten zur Struktur des Frameworks, dann 5 betreute Prompts mit strukturiertem Feedback, dann 2 Wochen eigenständiges Arbeiten mit wöchentlichem Review.
+- Führen Sie die 5 betreuten Prompts über PromptQuorum auf GPT-5.6 und Claude Sonnet 5.5 aus, damit neue Teammitglieder sehen, wie sich derselbe Prompt auf verschiedenen Modellen verhält. So fallen Feldbeschreibungen auf, die nur bei einem Modell funktionieren. CO-STAR, CRAFT, RISEN und RTF sind in Pr
+- Dokumentieren Sie das Framework in der Prompt-Bibliothek des Teams mit 3 kommentierten Beispiel-Prompts für die häufigsten Fälle. Ohne kommentierte Beispiele legt vermutlich jede Person die Felder anders aus.
+- Teams mit mehreren Prompt-Autoren oder Anwendungsfällen profitieren von einem gemeinsamen Framework
+- CO-STAR: komplexe Aufgaben, bei denen Ziel, Zielgruppe, Stil und Ton wechseln
+- CRAFT: Marketing- und Kommunikationstexte (Context, Role, Audience, Format, Tone)
+- RISEN: vorhandene Entwürfe in Zyklen verbessern (Refine, Inspect, Summarize, Evaluate, Next Steps)
+- RTF: Routineaufgaben, für die Role, Task und Format genügen
+- Ein eigenes Framework erwägen, wenn Sie immer dieselben 3+ Bausteine ergänzen oder Teile übersprungen werden
+- Teams mit mehreren Prompt-Autoren oder Anwendungsfällen profitieren von einem gemeinsamen Prompt-Framework. Wählen Sie CO-STAR für komplexe Aufgaben mit wechselnder Zielgruppe und wechselndem Stil, CRAFT für Marketing- und Kommunikationstexte, RISEN zum Verbessern vorhandener Entwürfe, RTF für Routi
+- CO-STAR für komplexe Aufgaben mit festgelegter Zielgruppe und Stilvorgaben, CRAFT für Marketing- und Kommunikationstexte, RISEN zum Überarbeiten vorhandener Entwürfe und RTF für Routineaufgaben. Passt Ihr Team eines immer auf dieselben 3 oder mehr Arten an, erwägen Sie ein eigenes.
+- Ein oder zwei Personen mit einfachen, einmaligen Prompts brauchen meist kein formales Framework. Drei oder mehr Autoren, mehrere Anwendungsfälle oder schwankende Qualität sprechen dafür, sich auf eines zu einigen.
+- CO-STAR hat sechs Felder: Context, Objective, Style, Tone, Audience, Response. CRAFT hat fünf: Context, Role, Audience, Format, Tone. CRAFT ergänzt eine Rolle, CO-STAR benennt Ziel und Schreibstil ausdrücklich.
+- Wenn Sie bei jedem Prompt dieselben 3 oder mehr Änderungen am Standard vornehmen, die Ausgabe einen fachspezifischen Baustein braucht, den keines abdeckt, oder Teile regelmäßig übersprungen werden.
+- Wie lange dauert die Einarbeitung?
+- Als Planungsschätzung: 1 bis 2 Stunden zum Erlernen eines Standard-Frameworks und etwa eine Woche betreute Praxis, 4 bis 8 Stunden zum Entwurf eines eigenen. PromptQuorum hat diese Zeiten nicht in einer Studie gemessen.
+- Kann man Bausteine mehrerer Frameworks kombinieren?
+- Ja, Sie können Bausteine aus CO-STAR, CRAFT oder RTF kombinieren. Benennen, dokumentieren und testen Sie das Ergebnis dann als eigenes Framework.
+- Wofür stehen CO-STAR, CRAFT, RISEN und RTF?
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response. CRAFT: Context, Role, Audience, Format, Tone. RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps. RTF: Role, Task, Format. Manche Quellen und Werkzeuge schreiben CRAFT und RISEN anders aus.
+- Was sollte ein gemeinsames Prompt-Framework zum Datenschutz regeln?
+- Halten Sie fest, welche Daten überhaupt in Prompts dürfen, was anonymisiert werden muss und was nur an lokale Modelle geht. Prüfen Sie die für Sie geltenden Regeln, etwa DSGVO und BDSG und bei Bedarf die Mitbestimmung des Betriebsrats. Dies ist keine Rechtsberatung.
+- Wie bleibt ein Framework in mehreren Sprachen einheitlich?
+- Führen Sie eine zentrale Definition je Feld, übersetzen Sie Vorlage und Beispiele einmal und testen Sie jede Sprachfassung auf Ihren Modellen, denn Ergebnisse können sich je nach Sprache unterscheiden.
+- CRAFT Framework: Context, Role, Audience, Format, Tone
+- RISEN Framework: Refine, Inspect, Summarize, Evaluate, Next Steps
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic Prompt Engineering Dokumentation
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- PromptQuorum Plattform für Multi-Modell-Tests
+- Vergleich von CO-STAR, RISEN und 5W3H (arXiv-Preprint, Englisch)
+- https://arxiv.org/abs/2603.29953
+- Los equipos que escriben prompts sin un framework compartido a menudo producen resultados inconsistentes, gastan tiempo extra en la incorporación de nuevos miembros y se alejan cada vez más entre sí a medida que crece el equipo. Esta guía proporciona una matriz de decisión para elegir entre CO-STAR,
+- Framework de prompts para equipos: CO-STAR para tareas complejas, CRAFT para marketing, RISEN para revisar borradores y RTF para la rutina. Con matriz.
+- Cómo elegir un framework de prompts en equipo: matriz por caso de uso, CO-STAR, CRAFT, RISEN y RTF, cuándo conviene uno propio y un plan de incorporación.
+- **El framework de prompts adecuado para tu equipo depende del caso de uso principal: CO-STAR para tareas complejas con muchas restricciones; CRAFT para textos de marketing y comunicación; RISEN para mejorar un borrador existente por ciclos; RTF para tareas rutinarias con un formato claro.** Funciona
+- Cuando tres o más personas escriben prompts, merece la pena un framework común (regla práctica, no un umbral medido)
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response, para tareas complejas
+- CRAFT: Context, Role, Audience, Format, Tone, para marketing y comunicación
+- RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps, para revisar un borrador que ya tienes
+- RTF: Role, Task, Format, para tareas rutinarias
+- Plantéate un framework propio si haces siempre los mismos 3+ cambios a uno estándar
+- https://www.promptquorum.com/es/prompt-engineering/prompt-framework-selection-for-teams
+- Elige un framework de prompts para tu equipo: CO-STAR para tareas complejas, CRAFT para textos de marketing, RISEN para revisar borradores, RTF para tareas rutinarias. Matriz de decisión.
+- Tareas complejas, investigación, análisis, informes de cumplimiento. Campos: Context, Objective, Style, Tone, Audience, Response.
+- Textos de marketing y comunicación. Campos: Context, Role, Audience, Format, Tone.
+- Revisión por ciclos de un borrador existente. Pasos: Refine, Inspect, Summarize, Evaluate, Next Steps.
+- Tareas rutinarias y salida con formato fijo. Campos: Role, Task, Format.
+- Flujos específicos de un dominio con componentes que los frameworks estándar no cubren.
+- Sin un framework común, el coste suele crecer con el equipo. Dos personas pueden ponerse de acuerdo de forma informal. Con más autores, los prompts divergen, las revisiones se convierten en debates de estilo y las comparaciones entre modelos cuestan más de interpretar porque las entradas difieren.
+- La incorporación también es más sencilla con un framework documentado: la persona nueva copia la plantilla y los ejemplos en lugar de deducir el estilo de la casa a partir de prompts antiguos.
+- Los frameworks más usados comparten mucho terreno (contexto, rol, tarea, audiencia, tono), así que acordar cualquiera puede importar más que cuál elijas. Un [preprint de 2026 de un solo autor](https://arxiv.org/abs/2603.29953) obtuvo puntuaciones similares de ajuste al objetivo con CO-STAR, RISEN y 
+- Textos de marketing y comunicación, voz de marca
+- Salida técnica o estructurada donde lector y voz importan menos
+- Revisar un borrador existente en ciclos comprobables
+- Escribir un primer borrador desde cero
+- **CO-STAR es la elección adecuada cuando tus prompts necesitan varias restricciones definidas antes de la tarea: objetivo, audiencia, estilo, tono y formato de respuesta cambian de un prompt a otro.** Si todos comparten audiencia y estilo, con CO-STAR rellenas lo mismo cada vez y RTF es la opción má
+- **CRAFT es la elección adecuada para textos de marketing y comunicación donde importan el lector y la voz.** Tiene un campo menos que CO-STAR y pide un rol, que CO-STAR no incluye.
+- Campos de CRAFT: Context (antecedentes del producto o campaña), Role (voz o perspectiva profesional del modelo), Audience (lector objetivo y sus necesidades), Format (extensión y estructura), Tone (cómo debe sonar). La opción CRAFT integrada en PromptQuorum usa otros campos: Context, Role, Action, F
+- Ejemplo: la descripción de producto de una función nueva. Context = lanzamiento y guía de voz existente. Role = redactor SaaS B2B. Audience = responsables de atención al cliente. Format = tres variantes de 60 palabras. Tone = claro y concreto, sin exageraciones.
+- **RISEN es un ciclo de revisión: Refine, Inspect, Summarize, Evaluate, Next Steps. Úsalo cuando ya tienes un borrador y quieres mejorarlo en pasos que puedas comprobar.** No sirve para el primer borrador, por eso muchos equipos lo combinan con CO-STAR o CRAFT: uno para crear y RISEN para revisar.
+- Refine mejora el borrador, Inspect enumera cada cambio y su motivo, Summarize explica la nueva versión, Evaluate la puntúa según tus criterios (por ejemplo del 1 al 5) y Next Steps propone la siguiente ronda. La [guía del framework RISEN](/es/prompt-engineering/risen-framework) incluye una plantilla
+- En otras fuentes las siglas se desarrollan de otra forma. La opción RISEN integrada en PromptQuorum usa Role, Instructions, Steps, End goal, Narrowing. Para el ciclo descrito aquí, pégalo como prompt propio o guárdalo como framework personalizado.
+- **Crea un framework propio cuando aparezcan tres señales: modificas uno estándar siempre igual, la salida necesita un componente que ninguno cubre o el equipo se salta partes del actual con regularidad (como regla práctica, cumplimiento por debajo del 80 %).** Basta una para planteárselo. El proceso
+- **Plantea la incorporación como una sesión guiada corta seguida de práctica supervisada.** Un plan de partida: 90 minutos sobre la estructura del framework, después 5 prompts supervisados con comentarios estructurados y luego 2 semanas de trabajo autónomo con revisión semanal.
+- Ejecuta los 5 prompts supervisados en GPT-5.6 y Claude Sonnet 5.5 mediante PromptQuorum para que las personas nuevas vean cómo se comporta el mismo prompt en modelos distintos. Así se detectan definiciones que solo funcionan en uno. PromptQuorum incluye CO-STAR, CRAFT, RISEN y RTF, además de dos hue
+- Documenta el framework en la biblioteca de prompts del equipo con 3 ejemplos anotados de los casos más habituales. Sin ellos, es probable que cada persona interprete los componentes a su manera.
+- Los equipos con varios autores o casos de uso se benefician de un framework común
+- CO-STAR: tareas complejas con objetivo, audiencia, estilo y tono variables
+- CRAFT: marketing y comunicación (Context, Role, Audience, Format, Tone)
+- RISEN: mejorar borradores por ciclos (Refine, Inspect, Summarize, Evaluate, Next Steps)
+- RTF: tareas rutinarias en las que bastan Role, Task y Format
+- Plantéate uno propio si añades siempre los mismos 3+ componentes o el equipo se salta partes
+- Los equipos con varios autores de prompts o varios casos de uso se benefician de un framework común. Elige CO-STAR para tareas complejas con audiencia y estilo variables, CRAFT para textos de marketing y comunicación, RISEN para mejorar un borrador existente, RTF para tareas rutinarias, o crea uno p
+- CO-STAR para tareas complejas con audiencia y estilo definidos, CRAFT para textos de marketing y comunicación, RISEN para revisar borradores existentes y RTF para tareas rutinarias. Si modificáis uno siempre de las mismas 3 o más formas, plantead uno propio.
+- Una o dos personas con prompts sencillos y puntuales no suelen necesitar uno formal. Tres o más autores, varios casos de uso o una calidad desigual son buenos motivos para acordar uno.
+- CO-STAR tiene seis campos: Context, Objective, Style, Tone, Audience, Response. CRAFT tiene cinco: Context, Role, Audience, Format, Tone. CRAFT añade un rol; CO-STAR explicita el objetivo y el estilo.
+- Cuando aplicáis los mismos 3 o más cambios a uno estándar en cada prompt, cuando la salida necesita un componente de dominio que ninguno cubre o cuando se omiten partes con regularidad.
+- Como estimación de planificación: 1 a 2 horas para aprender uno estándar y alrededor de una semana de práctica supervisada, y 4 a 8 horas para diseñar uno propio. PromptQuorum no ha medido estos tiempos en un estudio.
+- Sí, puedes combinar componentes de CO-STAR, CRAFT o RTF, pero nombra, documenta y prueba el resultado como framework propio.
+- ¿Qué significan CO-STAR, CRAFT, RISEN y RTF?
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response. CRAFT: Context, Role, Audience, Format, Tone. RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps. RTF: Role, Task, Format. Algunas fuentes y herramientas desarrollan CRAFT y RISEN de otro modo.
+- ¿Qué protección de datos debe cubrir un framework compartido?
+- Deja por escrito qué datos pueden entrar en un prompt, cuáles hay que anonimizar y cuáles solo pueden ir a modelos locales. Revisa las normas que te apliquen, como el RGPD y la LOPDGDD en España. Esto no es asesoramiento jurídico.
+- ¿Cómo mantener un framework coherente en varios idiomas?
+- Conserva una definición maestra de cada componente, traduce la plantilla y los ejemplos una vez y prueba cada versión en tus modelos, porque los resultados pueden variar según el idioma.
+- Framework CRAFT: Context, Role, Audience, Format, Tone
+- Framework RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps
+- Guía de prompt engineering de OpenAI
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Documentación de prompt engineering de Anthropic
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Plataforma de pruebas multimodelo de PromptQuorum
+- Comparación de CO-STAR, RISEN y 5W3H (preprint en arXiv, en inglés)
+- https://arxiv.org/abs/2603.29953
+- Equipes que escrevem prompts sem um framework compartilhado muitas vezes produzem resultados inconsistentes, gastam mais tempo integrando novos membros e se afastam cada vez mais à medida que a equipe cresce. Este guia fornece uma matriz de decisão para escolher entre CO-STAR, CRAFT, RISEN, RTF e fr
+- Framework de prompts para equipes: CO-STAR para tarefas complexas, CRAFT para marketing, RISEN para revisar rascunhos e RTF para a rotina. Com matriz.
+- Como escolher um framework de prompts em equipe: matriz por caso de uso, CO-STAR, CRAFT, RISEN e RTF, quando criar o seu e um plano de integração.
+- **O framework de prompts certo para sua equipe depende do caso de uso dominante: CO-STAR para tarefas complexas com muitas restrições; CRAFT para textos de marketing e comunicação; RISEN para melhorar um rascunho existente em ciclos; RTF para tarefas rotineiras com formato definido.** Na prática, um
+- Quando três ou mais pessoas escrevem prompts, vale adotar um framework comum (regra prática, não um limite medido)
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response, para tarefas complexas
+- CRAFT: Context, Role, Audience, Format, Tone, para marketing e comunicação
+- RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps, para revisar um rascunho que você já tem
+- RTF: Role, Task, Format, para tarefas rotineiras
+- Considere um framework próprio se você faz sempre as mesmas 3+ mudanças em um padrão
+- https://www.promptquorum.com/pt/prompt-engineering/prompt-framework-selection-for-teams
+- Escolha um framework de prompts para sua equipe: CO-STAR para tarefas complexas, CRAFT para textos de marketing, RISEN para revisar rascunhos, RTF para tarefas rotineiras. Matriz de decisão.
+- Tarefas complexas, pesquisa, análise, relatórios de conformidade. Campos: Context, Objective, Style, Tone, Audience, Response.
+- Textos de marketing e comunicação. Campos: Context, Role, Audience, Format, Tone.
+- Revisão em ciclos de um rascunho existente. Passos: Refine, Inspect, Summarize, Evaluate, Next Steps.
+- Tarefas rotineiras e saída com formato fixo. Campos: Role, Task, Format.
+- Fluxos específicos de uma área com componentes que os frameworks padrão não cobrem.
+- Sem um framework comum, o custo tende a crescer com a equipe. Duas pessoas se alinham informalmente. Com mais autores, os prompts divergem, as revisões viram discussões de estilo e as comparações entre modelos ficam mais difíceis de ler porque as entradas são diferentes.
+- A integração também fica mais fácil com um framework documentado: a pessoa nova copia o modelo e os exemplos em vez de deduzir o estilo da casa a partir de prompts antigos.
+- Os frameworks mais usados têm muito em comum (contexto, papel, tarefa, público, tom), então concordar com qualquer um pode importar mais do que qual você escolhe. Um [preprint de 2026 de um único autor](https://arxiv.org/abs/2603.29953) obteve pontuações parecidas de aderência ao objetivo com CO-STA
+- Textos de marketing e comunicação, voz de marca
+- Saída técnica ou estruturada em que leitor e voz pesam menos
+- Revisar um rascunho existente em ciclos verificáveis
+- Escrever um primeiro rascunho do zero
+- **CO-STAR é a escolha certa quando seus prompts precisam de várias restrições definidas antes da tarefa: objetivo, público, estilo, tom e formato de resposta mudam de um prompt para outro.** Se todos têm o mesmo público e estilo, você preenche sempre a mesma coisa; nesse caso o RTF é mais leve.
+- **CRAFT é a escolha certa para textos de marketing e comunicação em que o leitor e a voz importam.** Tem um campo a menos que o CO-STAR e pede um papel, que o CO-STAR não inclui.
+- Campos do CRAFT: Context (contexto do produto ou campanha), Role (voz ou perspectiva profissional do modelo), Audience (leitor-alvo e suas necessidades), Format (tamanho e estrutura), Tone (como deve soar). A opção CRAFT integrada à PromptQuorum usa outros campos: Context, Role, Action, Format, Targ
+- Exemplo: a descrição de produto de um novo recurso. Context = lançamento e guia de voz existente. Role = redator de SaaS B2B. Audience = líderes de suporte ao cliente. Format = três variações de 60 palavras. Tone = claro e concreto, sem exageros.
+- **RISEN é um ciclo de revisão: Refine, Inspect, Summarize, Evaluate, Next Steps. Use quando você já tem um rascunho e quer melhorá-lo em passos que possa conferir.** Não serve para o primeiro rascunho, por isso muitas equipes o combinam com CO-STAR ou CRAFT: um para criar e o RISEN para revisar.
+- Refine melhora o rascunho, Inspect lista cada mudança e o motivo, Summarize explica a nova versão, Evaluate dá nota segundo seus critérios (por exemplo, de 1 a 5) e Next Steps propõe a próxima rodada. O [guia do framework RISEN](/pt/prompt-engineering/risen-framework) traz um modelo.
+- Outras fontes expandem as letras de outro jeito. A opção RISEN integrada à PromptQuorum usa Role, Instructions, Steps, End goal, Narrowing. Para o ciclo descrito aqui, cole-o como prompt próprio ou salve como framework personalizado.
+- **Crie um framework personalizado quando aparecerem três sinais: você altera um padrão sempre do mesmo jeito, a saída precisa de um componente que nenhum cobre ou a equipe pula partes do atual com frequência (como regra prática, adesão abaixo de 80%).** Um só já justifica avaliar. O processo de 5 pa
+- **Planeje a integração como uma sessão guiada curta seguida de prática supervisionada.** Um plano inicial: 90 minutos sobre a estrutura do framework, depois 5 prompts supervisionados com feedback estruturado e então 2 semanas de uso independente com revisão semanal.
+- Execute os 5 prompts supervisionados no GPT-5.6 e no Claude Sonnet 5.5 pela PromptQuorum para que os novos vejam como o mesmo prompt se comporta em modelos diferentes. Assim aparecem definições que só funcionam em um. A PromptQuorum traz CO-STAR, CRAFT, RISEN e RTF integrados, além de dois espaços p
+- Documente o framework na biblioteca de prompts da equipe com 3 exemplos anotados dos casos mais comuns. Sem eles, é provável que cada pessoa interprete os componentes do seu jeito.
+- Equipes com vários autores ou casos de uso se beneficiam de um framework comum
+- CO-STAR: tarefas complexas com objetivo, público, estilo e tom variáveis
+- CRAFT: marketing e comunicação (Context, Role, Audience, Format, Tone)
+- RISEN: melhorar rascunhos em ciclos (Refine, Inspect, Summarize, Evaluate, Next Steps)
+- RTF: tarefas rotineiras em que Role, Task e Format bastam
+- Considere um framework próprio se você sempre acrescenta os mesmos 3+ componentes ou a equipe pula partes
+- Equipes com vários autores de prompts ou vários casos de uso se beneficiam de um framework comum. Escolha CO-STAR para tarefas complexas com público e estilo variáveis, CRAFT para textos de marketing e comunicação, RISEN para melhorar um rascunho existente, RTF para tarefas rotineiras, ou crie o seu
+- CO-STAR para tarefas complexas com público e estilo definidos, CRAFT para marketing e comunicação, RISEN para revisar rascunhos existentes e RTF para tarefas rotineiras. Se vocês sempre alteram um deles das mesmas 3 ou mais formas, considerem um próprio.
+- Uma ou duas pessoas com prompts simples e pontuais geralmente não precisam de um formal. Três ou mais autores, vários casos de uso ou qualidade irregular são bons motivos para adotar um.
+- CO-STAR tem seis campos: Context, Objective, Style, Tone, Audience, Response. CRAFT tem cinco: Context, Role, Audience, Format, Tone. O CRAFT acrescenta um papel; o CO-STAR explicita o objetivo e o estilo.
+- Quando vocês aplicam as mesmas 3 ou mais mudanças a um padrão em cada prompt, quando a saída precisa de um componente de domínio que nenhum cobre ou quando partes são puladas com frequência.
+- Como estimativa de planejamento: 1 a 2 horas para aprender um padrão e cerca de uma semana de prática supervisionada, e 4 a 8 horas para projetar um próprio. A PromptQuorum não mediu esses tempos em um estudo.
+- Sim, você pode combinar componentes de CO-STAR, CRAFT ou RTF, mas dê nome, documente e teste o resultado como framework próprio.
+- O que significam CO-STAR, CRAFT, RISEN e RTF?
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response. CRAFT: Context, Role, Audience, Format, Tone. RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps. RTF: Role, Task, Format. Algumas fontes e ferramentas expandem CRAFT e RISEN de outra forma.
+- O que um framework compartilhado deve definir sobre proteção de dados?
+- Registre quais dados podem entrar em um prompt, quais precisam ser anonimizados e quais só podem ir para modelos locais. Verifique as regras aplicáveis, como a LGPD e as orientações da ANPD. Isto não é aconselhamento jurídico.
+- Como manter um framework consistente em vários idiomas?
+- Mantenha uma definição central de cada componente, traduza o modelo e os exemplos uma vez e teste cada versão nos seus modelos, pois os resultados podem variar conforme o idioma.
+- Framework CRAFT: Context, Role, Audience, Format, Tone
+- Framework RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps
+- Guia de prompt engineering da OpenAI
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Documentação de prompt engineering da Anthropic
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Plataforma de testes multimodelo PromptQuorum
+- Comparação de CO-STAR, RISEN e 5W3H (preprint no arXiv, em inglês)
+- https://arxiv.org/abs/2603.29953
+- Les équipes qui écrivent des prompts sans framework partagé produisent souvent des résultats incohérents, passent plus de temps à former les nouveaux membres, et s\'éloignent les unes des autres à mesure que l\'équipe grandit. Ce guide fournit une matrice de décision pour choisir entre CO-STAR, CRAF
+- Framework de prompts en équipe : CO-STAR pour le complexe, CRAFT pour le marketing, RISEN pour réviser un brouillon, RTF pour la routine. Avec matrice.
+- Choisir un framework de prompts en équipe : matrice par cas d\'usage, CO-STAR, CRAFT, RISEN et RTF, quand créer le vôtre et un plan d\'intégration.
+- **Le bon framework de prompts dépend du cas d\'usage dominant de votre équipe : CO-STAR pour les tâches complexes avec de nombreuses contraintes ; CRAFT pour les textes marketing et de communication ; RISEN pour améliorer un brouillon existant par cycles ; RTF pour les tâches courantes au format déf
+- Dès que trois personnes ou plus écrivent des prompts, un framework commun vaut la peine (règle pratique, pas un seuil mesuré)
+- CO-STAR : Context, Objective, Style, Tone, Audience, Response, pour les tâches complexes
+- CRAFT : Context, Role, Audience, Format, Tone, pour le marketing et la communication
+- RISEN : Refine, Inspect, Summarize, Evaluate, Next Steps, pour réviser un brouillon existant
+- RTF : Role, Task, Format, pour les tâches courantes
+- Envisagez un framework maison si vous apportez toujours les mêmes 3+ modifications à un standard
+- Comment former votre équipe à un nouveau framework
+- https://www.promptquorum.com/fr/prompt-engineering/prompt-framework-selection-for-teams
+- Choisir un framework de prompts pour votre équipe : CO-STAR pour les tâches complexes, CRAFT pour le marketing, RISEN pour réviser un brouillon, RTF pour la routine. Matrice de décision.
+- Tâches complexes, recherche, analyse, notes de conformité. Champs : Context, Objective, Style, Tone, Audience, Response.
+- Textes marketing et de communication. Champs : Context, Role, Audience, Format, Tone.
+- Révision par cycles d\'un brouillon existant. Étapes : Refine, Inspect, Summarize, Evaluate, Next Steps.
+- Tâches courantes et sorties au format imposé. Champs : Role, Task, Format.
+- Processus propres à un métier avec des composants que les frameworks standard ne couvrent pas.
+- Sans framework commun, le coût tend à croître avec l\'équipe. Deux personnes s\'accordent informellement sur un style. Avec davantage d\'auteurs, les prompts divergent, les relectures tournent au débat de style et les comparaisons entre modèles deviennent plus difficiles à lire, car les entrées diff
+- L\'intégration est aussi plus simple avec un framework documenté : la nouvelle personne reprend un modèle et des exemples au lieu de deviner le style maison à partir d\'anciens prompts.
+- Les frameworks répandus se recoupent largement (contexte, rôle, tâche, public, ton) : s\'accorder sur l\'un d\'eux peut compter davantage que le choix lui-même. Une [prépublication de 2026 d\'un seul auteur](https://arxiv.org/abs/2603.29953) a obtenu des scores d\'alignement sur l\'objectif proches 
+- Textes marketing et de communication, voix de marque
+- Sortie technique ou structurée où lecteur et voix comptent moins
+- Réviser un brouillon existant par cycles vérifiables
+- Écrire un premier jet à partir de rien
+- **CO-STAR convient quand vos prompts exigent plusieurs contraintes à fixer avant la tâche : objectif, public, style, ton et format de réponse changent d\'un prompt à l\'autre.** Si tous partagent le même public et le même style, vous remplissez chaque fois la même chose ; RTF est alors plus léger.
+- **CRAFT convient aux textes marketing et de communication où le lecteur et la voix comptent.** Il a un champ de moins que CO-STAR et demande un rôle, absent de CO-STAR.
+- Champs de CRAFT : Context (contexte du produit ou de la campagne), Role (voix ou point de vue professionnel du modèle), Audience (lecteur visé et ses besoins), Format (longueur et structure), Tone (le ton recherché). L\'option CRAFT intégrée à PromptQuorum utilise d\'autres champs : Context, Role, A
+- Exemple : la description produit d\'une nouvelle fonction. Context = lancement et charte éditoriale existante. Role = rédacteur SaaS B2B. Audience = responsables du support client. Format = trois variantes de 60 mots. Tone = clair et concret, sans emphase.
+- **RISEN est une boucle de révision : Refine, Inspect, Summarize, Evaluate, Next Steps. Utilisez-la quand un brouillon existe et que vous voulez l\'améliorer par étapes vérifiables.** Elle n\'est pas faite pour le premier jet ; les équipes l\'associent donc souvent à CO-STAR ou CRAFT : l\'un pour cré
+- Refine améliore le brouillon, Inspect liste chaque modification et sa raison, Summarize explique la nouvelle version, Evaluate la note selon vos critères (par exemple de 1 à 5) et Next Steps propose le cycle suivant. Le [guide du framework RISEN](/fr/prompt-engineering/risen-framework) fournit un mo
+- D\'autres sources développent ces lettres autrement. L\'option RISEN intégrée à PromptQuorum utilise Role, Instructions, Steps, End goal, Narrowing. Pour la boucle décrite ici, collez-la comme votre propre prompt ou enregistrez-la comme framework personnalisé.
+- **Créez un framework personnalisé quand trois signaux apparaissent : vous modifiez un standard toujours de la même façon, la sortie exige un composant qu\'aucun ne couvre, ou l\'équipe saute régulièrement des parties de l\'actuel (en règle pratique, respect inférieur à 80 %).** Un seul suffit pour y
+- Signal 3 — conformité inférieure à 80% : si les membres sautent des sections du framework actuel parce que les sections ne s\'appliquent pas à leur travail, le framework ne convient pas. Un taux de saut de 20%+ signifie changer de framework ou en créer un personnalisé.
+- Comment former votre équipe à un nouveau framework
+- **Prévoyez une courte séance guidée puis une pratique supervisée.** Un plan de départ : 90 minutes sur la structure du framework, puis 5 prompts supervisés avec un retour structuré, puis 2 semaines en autonomie avec une revue hebdomadaire.
+- Exécutez les 5 prompts supervisés sur GPT-5.6 et Claude Sonnet 5.5 via PromptQuorum pour que les nouveaux voient comment un même prompt se comporte selon le modèle. Vous repérez ainsi les définitions qui ne marchent que sur un seul. CO-STAR, CRAFT, RISEN et RTF sont intégrés à PromptQuorum, avec deu
+- Documentez le framework dans la bibliothèque de prompts de l\'équipe avec 3 exemples annotés couvrant les cas courants. Sans eux, chacun risque d\'interpréter les composants à sa manière.
+- Les équipes avec plusieurs auteurs ou cas d\'usage gagnent à partager un framework
+- CO-STAR : tâches complexes où objectif, public, style et ton varient
+- CRAFT : marketing et communication (Context, Role, Audience, Format, Tone)
+- RISEN : améliorer un brouillon par cycles (Refine, Inspect, Summarize, Evaluate, Next Steps)
+- RTF : tâches courantes où Role, Task et Format suffisent
+- Envisagez un framework maison si vous ajoutez toujours les mêmes 3+ composants ou si des parties sont sautées
+- Les équipes avec plusieurs auteurs de prompts ou plusieurs cas d\'usage gagnent à partager un framework. Choisissez CO-STAR pour les tâches complexes au public et au style variables, CRAFT pour les textes marketing et de communication, RISEN pour améliorer un brouillon existant, RTF pour la routine,
+- CO-STAR pour les tâches complexes avec public et style définis, CRAFT pour le marketing et la communication, RISEN pour réviser un brouillon existant et RTF pour les tâches courantes. Si vous modifiez toujours l\'un d\'eux des mêmes 3 façons ou plus, envisagez le vôtre.
+- Une ou deux personnes aux prompts simples et ponctuels n\'en ont généralement pas besoin. Trois auteurs ou plus, plusieurs cas d\'usage ou une qualité inégale justifient d\'en adopter un.
+- CO-STAR a six champs : Context, Objective, Style, Tone, Audience, Response. CRAFT en a cinq : Context, Role, Audience, Format, Tone. CRAFT ajoute un rôle ; CO-STAR explicite l\'objectif et le style.
+- Quand vous appliquez les mêmes 3 modifications ou plus à un standard pour chaque prompt, quand la sortie exige un composant métier qu\'aucun ne couvre, ou quand des parties sont régulièrement ignorées.
+- À titre d\'estimation de planification : 1 à 2 heures pour apprendre un standard et environ une semaine de pratique supervisée, 4 à 8 heures pour concevoir le vôtre. PromptQuorum n\'a pas mesuré ces durées dans une étude.
+- Oui, vous pouvez combiner des composantes de CO-STAR, CRAFT ou RTF, mais nommez, documentez et testez le résultat comme votre propre framework.
+- Que signifient CO-STAR, CRAFT, RISEN et RTF ?
+- CO-STAR : Context, Objective, Style, Tone, Audience, Response. CRAFT : Context, Role, Audience, Format, Tone. RISEN : Refine, Inspect, Summarize, Evaluate, Next Steps. RTF : Role, Task, Format. Certaines sources et certains outils développent CRAFT et RISEN autrement.
+- Quelles règles de protection des données intégrer à un framework commun ?
+- Précisez quelles données peuvent figurer dans un prompt, lesquelles doivent être anonymisées et lesquelles restent sur des modèles locaux. Vérifiez les règles applicables, comme le RGPD et les recommandations de la CNIL sur l\'IA. Ceci n\'est pas un conseil juridique.
+- Comment garder un framework cohérent en plusieurs langues ?
+- Conservez une définition de référence par composant, traduisez une fois le modèle et les exemples, puis testez chaque version sur vos modèles, car les résultats peuvent différer selon la langue.
+- Framework CRAFT : Context, Role, Audience, Format, Tone
+- Framework RISEN : Refine, Inspect, Summarize, Evaluate, Next Steps
+- Guide de prompt engineering d\'OpenAI
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Documentation d\'Anthropic sur le prompt engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- Plateforme de tests multi-modèles PromptQuorum
+- Comparaison de CO-STAR, RISEN et 5W3H (prépublication arXiv, en anglais)
+- https://arxiv.org/abs/2603.29953
+- 共有フレームワークなしにプロンプトを書くチームは、一貫性のない結果を生みがちで、新メンバーのオンボーディングに余分な時間を費やし、チームが大きくなるにつれてお互いの出力からどんどん離れていきます。このガイドでは、CO-STAR、CRAFT、RISEN、RTF、カスタムフレームワークの中からチームの主要ユースケースに基づいて選択するための決定マトリクスを提供します。
+- チーム向けプロンプトフレームワークの選び方。複雑なタスクはCO-STAR、販促文はCRAFT、下書きの改訂はRISEN、定型作業はRTF。判断マトリクス付き。
+- チームでプロンプトフレームワークを選ぶ方法。用途別マトリクス、CO-STAR・CRAFT・RISEN・RTFの違い、独自フレームワークの判断と導入手順。
+- **チームに合うプロンプトフレームワークは、主な用途で決まります。制約が多い複雑なタスクはCO-STAR、販促・広報の文章はCRAFT、既存の下書きを繰り返し改善するならRISEN、出力形式が決まった定型作業はRTFです。** 主となる1つと、例外用の1つを決めておくと運用しやすくなります。
+- プロンプトを書く人が3人以上なら、共通のフレームワークを決める価値があります（目安であり、実測した基準ではありません）
+- CO-STAR：Context、Objective、Style、Tone、Audience、Response。複雑なタスク向け
+- CRAFT：Context、Role、Audience、Format、Tone。販促・広報の文章向け
+- RISEN：Refine、Inspect、Summarize、Evaluate、Next Steps。手元の下書きの改訂向け
+- RTF：Role、Task、Format。定型作業向け
+- 標準フレームワークに毎回同じ3つ以上の変更を加えるなら、独自フレームワークを検討
+- https://www.promptquorum.com/ja/prompt-engineering/prompt-framework-selection-for-teams
+- チームのプロンプトフレームワーク選び：複雑なタスクはCO-STAR、販促文はCRAFT、下書きの改訂はRISEN、定型作業はRTF。用途別の判断マトリクス。
+- 複雑なタスク、調査、分析、コンプライアンス資料。項目：Context、Objective、Style、Tone、Audience、Response。
+- 販促・広報の文章。項目：Context、Role、Audience、Format、Tone。
+- 既存の下書きの反復改訂。手順：Refine、Inspect、Summarize、Evaluate、Next Steps。
+- 定型作業と形式が決まった出力。項目：Role、Task、Format。
+- 標準フレームワークにない項目を必要とする業務固有のワークフロー。
+- 共通のフレームワークがないと、負担は人数とともに増えがちです。2人なら口頭で合わせられますが、書き手が増えるとプロンプトがばらつき、レビューは好みの議論になり、入力が違うためモデル比較の解釈も難しくなります。
+- 文書化されたフレームワークがあれば、新メンバーの立ち上げも楽になります。過去のプロンプトから社内の書き方を推測せず、テンプレートと例を使えます。
+- 主なフレームワークは背景、役割、タスク、読み手、口調など多くの要素が重なります。どれを選ぶかより、どれかに決めることの方が大切な場合があります。[単独著者による2026年のプレプリント](https://arxiv.org/abs/2603.29953)は、その実験条件でCO-STAR、RISEN、5W3Hの目標適合スコアが同程度だったと報告しています。研究で使われたRISENは下で説明する改訂ループと異なる可能性があり、PromptQuorumはこの結果を再現していません。
+- 読み手や語り口の比重が小さい技術的・構造化された出力
+- **CO-STARは、タスクの前に複数の制約を明示する必要があるときに適しています。目的、読み手、文体、口調、回答形式がプロンプトごとに変わる場合です。** 読み手と文体が常に同じなら毎回同じ内容を記入することになるため、より軽いRTFが向いています。
+- **CRAFTは、読み手と語り口が重要な販促・広報の文章に適しています。** CO-STARより項目が1つ少なく、CO-STARにはない「役割」を指定します。
+- CRAFTの項目：Context（製品や企画の背景）、Role（モデルの立場や専門的な視点）、Audience（想定読者とその課題）、Format（長さと構成）、Tone（口調）。PromptQuorumの組み込みCRAFTは項目が異なり、Context、Role、Action、Format、Targetです。テンプレートを書く前に、チームでどちらを使うか決めてください。
+- 例：新機能の製品説明。Context＝機能公開と既存の表現ガイド。Role＝B2B SaaSのコピーライター。Audience＝カスタマーサポートの責任者。Format＝60語の案を3つ。Tone＝明快で具体的、誇張なし。
+- **RISENはRefine、Inspect、Summarize、Evaluate、Next Stepsの改訂ループです。下書きがあり、確認できる手順で改善したいときに使います。** 初稿の作成には向かないため、CO-STARやCRAFTで作成し、RISENで改訂する組み合わせがよく使われます。
+- Refineで下書きを改善し、Inspectで各変更とその理由を列挙し、Summarizeで新しい版を説明し、Evaluateで基準（例えば5段階）に照らして採点し、Next Stepsで次の改善案を出します。テンプレートは[RISENフレームワークの解説](/ja/prompt-engineering/risen-framework)にあります。
+- 文字の展開は情報源によって異なります。PromptQuorumの組み込みRISENはRole、Instructions、Steps、End goal、Narrowingです。ここで説明するループを使う場合は、自分のプロンプトとして貼り付けるか、独自フレームワークとして保存してください。
+- **次の3つのサインがあれば独自フレームワークを検討します。標準を毎回同じように変更している、標準にない項目が出力に必要、現在の項目の一部がよく飛ばされる（目安として順守率80%未満）。** 1つでも当てはまれば検討の理由になります。5ステップの手順は[独自のプロンプトフレームワークを作る](/ja/prompt-engineering/build-your-own-prompt-framework)をご覧ください。
+- シグナル3——準拠率80%未満：メンバーが現在のフレームワークのセクションを自分の作業に適用されないからというスキップする場合、フレームワークが合っていません。20%以上のスキップ率はフレームワークを変えるかカスタムを構築することを意味します。
+- **導入は、短い説明会と、その後の見守り付きの実践として計画します。** 出発点の例：構造を学ぶ90分の会、次に具体的なフィードバック付きの5本のプロンプト、その後2週間の自走と週1回の振り返り。
+- 5本の練習プロンプトはPromptQuorumでGPT-5.6とClaude Sonnet 5.5に実行し、同じプロンプトがモデルごとにどう動くかを確認します。1つのモデルでしか通用しない項目定義を見つけやすくなります。PromptQuorumにはCO-STAR、CRAFT、RISEN、RTFが組み込まれ、独自フレームワーク用の枠が2つ（My Framework 1と2）あります。
+- よくある用途の注釈付き例を3つ添えて、チームのプロンプトライブラリに記録します。例がないと、各項目の解釈が人によって分かれやすくなります。
+- 書き手や用途が複数あるチームには共通フレームワークが役立つ
+- CO-STAR：目的、読み手、文体、口調が変わる複雑なタスク
+- CRAFT：販促・広報の文章（Context、Role、Audience、Format、Tone）
+- RISEN：下書きの反復改善（Refine、Inspect、Summarize、Evaluate、Next Steps）
+- RTF：Role、Task、Formatで足りる定型作業
+- 同じ3つ以上の項目を毎回足す、または項目が飛ばされるなら独自フレームワークを検討
+- プロンプトの書き手や用途が複数あるチームには、共通のフレームワークが役立ちます。読み手と文体が変わる複雑なタスクはCO-STAR、販促・広報の文章はCRAFT、下書きの改善はRISEN、定型作業はRTFを選び、標準に毎回同じ変更を加えるなら独自に作ります。PromptQuorumの見積もりでは、標準の習得は1〜2時間、独自の構築は4〜8時間です。PromptQuorumでGPT-5.6とClaude Sonnet 5.5にテストプロンプトを実行し、モデル固有の問題を早めに見つけましょう。
+- 読み手と文体の指定がある複雑なタスクはCO-STAR、販促・広報の文章はCRAFT、下書きの改訂はRISEN、定型作業はRTFです。どれかに毎回同じ3つ以上の変更を加えるなら、独自のものを検討してください。
+- 単純な一回限りのプロンプトを書く1〜2人なら、通常は正式なものは不要です。書き手が3人以上、用途が複数、品質にばらつきがある場合は、1つに決める理由になります。
+- CO-STARはContext、Objective、Style、Tone、Audience、Responseの6項目、CRAFTはContext、Role、Audience、Format、Toneの5項目です。CRAFTは役割を加え、CO-STARは目的と文体を明示します。
+- 各プロンプトで標準に同じ3つ以上の変更を加える場合、標準にない業務固有の項目が必要な場合、項目の一部がよく飛ばされる場合です。
+- 計画上の目安として、標準の習得に1〜2時間、見守り付きの実践に約1週間、独自の設計に4〜8時間を見込みます。PromptQuorumはこれらを調査で実測していません。
+- はい。CO-STAR、CRAFT、RTFの項目は組み合わせられますが、結果は独自フレームワークとして命名、文書化、テストしてください。
+- CO-STAR、CRAFT、RISEN、RTFは何の略ですか？
+- CO-STARはContext、Objective、Style、Tone、Audience、Response。CRAFTはContext、Role、Audience、Format、Tone。RISENはRefine、Inspect、Summarize、Evaluate、Next Steps。RTFはRole、Task、Formatです。CRAFTとRISENは、情報源やツールによって展開が異なります。
+- 共有フレームワークでは個人情報の扱いをどう定めればよいですか？
+- プロンプトに入れてよいデータ、匿名化が必要なデータ、ローカルモデルに限るデータを明記します。個人情報保護法や、経済産業省・総務省のAI事業者ガイドラインなど、自社に適用される規定を確認してください。これは法的助言ではありません。
+- 複数の言語でフレームワークを統一するにはどうすればよいですか？
+- 各項目の定義は一か所で管理し、テンプレートと例を一度翻訳して、言語ごとに使用モデルでテストします。結果は言語によって変わることがあります。
+- CRAFTフレームワーク：Context, Role, Audience, Format, Tone
+- RISENフレームワーク：Refine, Inspect, Summarize, Evaluate, Next Steps
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- Anthropic プロンプトエンジニアリング文書
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- CO-STAR・RISEN・5W3Hの比較（arXivプレプリント、英語）
+- https://arxiv.org/abs/2603.29953
+- 没有共享框架就编写Prompt的团队往往会产生不一致的结果，花费更多时间培训新成员，并且随着团队规模增大而彼此的输出越来越不一致。本指南提供了一个决策矩阵，用于根据团队的主要用例在CO-STAR、CRAFT、RISEN、RTF和自定义框架之间做出选择。
+- 团队如何选择提示词框架：复杂任务用CO-STAR，营销与沟通文案用CRAFT，修改已有草稿用RISEN，格式固定的日常任务用RTF。附按场景划分的决策矩阵与入门计划。
+- 团队如何选择提示词框架：按场景划分的决策矩阵，CO-STAR、CRAFT、RISEN与RTF的区别，何时自建框架，以及入门计划。
+- **适合团队的提示词框架取决于最常见的场景：约束多的复杂任务用CO-STAR，营销与沟通文案用CRAFT，分轮改进已有草稿用RISEN，格式固定的日常任务用RTF。** 实际使用中，一个主框架加一个应对特殊情况的框架即可。
+- 当编写提示词的人达到三人或以上时，值得采用统一框架（经验法则，并非实测阈值）
+- CO-STAR：Context、Objective、Style、Tone、Audience、Response，适合复杂任务
+- CRAFT：Context、Role、Audience、Format、Tone，适合营销与沟通文案
+- RISEN：Refine、Inspect、Summarize、Evaluate、Next Steps，适合修改已有草稿
+- RTF：Role、Task、Format，适合日常任务
+- 如果总是对标准框架做同样的3处以上修改，可考虑自建框架
+- https://www.promptquorum.com/zh/prompt-engineering/prompt-framework-selection-for-teams
+- 为团队选择提示词框架：复杂任务用CO-STAR，营销文案用CRAFT，修改草稿用RISEN，日常任务用RTF。按场景划分的决策矩阵。
+- 复杂任务、研究、分析、合规简报。字段：Context、Objective、Style、Tone、Audience、Response。
+- 营销与沟通文案。字段：Context、Role、Audience、Format、Tone。
+- 分轮修改已有草稿。步骤：Refine、Inspect、Summarize、Evaluate、Next Steps。
+- 日常任务与固定格式输出。字段：Role、Task、Format。
+- 没有统一框架时，代价往往随团队规模增长。两个人可以口头统一风格；作者一多，提示词就会分化，评审变成风格之争，而且输入各不相同，模型对比也更难解读。
+- 有文档化的框架，新人上手也更容易：直接使用模板和示例，而不必从旧提示词里揣摩团队习惯。
+- 常见框架在背景、角色、任务、受众、语气等方面高度重叠，因此先统一用某一个，可能比选哪一个更重要。一篇[2026年的单作者预印本论文](https://arxiv.org/abs/2603.29953)称，在其实验设置下CO-STAR、RISEN与5W3H的目标契合得分相近；文中的RISEN未必是下文所述的修改循环，PromptQuorum也未复现该结果。
+- **当任务开始前需要明确多项约束时，CO-STAR最合适：目标、受众、风格、语气和回复格式在各提示词之间都会变化。** 如果所有提示词的受众和风格相同，每次填写的内容就会重复，这时更轻量的RTF更合适。
+- **CRAFT适合重视读者与表达口吻的营销与沟通文案。** 它比CO-STAR少一个字段，但要求指定CO-STAR没有的“角色”。
+- CRAFT的字段：Context（产品或活动背景）、Role（模型采用的口吻或专业视角）、Audience（目标读者及其需求）、Format（篇幅与结构）、Tone（语气）。PromptQuorum内置的CRAFT字段不同：Context、Role、Action、Format、Target。编写模板前，先确定团队使用哪一版。
+- 示例：为新功能写产品描述。Context＝功能发布与现有品牌语气指南。Role＝B2B SaaS文案。Audience＝客户支持负责人。Format＝三个版本，各60词。Tone＝清晰具体，不夸张。
+- **RISEN是一个修改循环：Refine、Inspect、Summarize、Evaluate、Next Steps。当你已有草稿、希望按可核对的步骤改进时使用。** 它不适合写初稿，因此团队常与CO-STAR或CRAFT搭配：一个负责起草，RISEN负责修改。
+- Refine改进草稿，Inspect列出每处改动及理由，Summarize说明新版本，Evaluate按你的标准打分（例如1到5分），Next Steps提出下一轮改进。模板见[RISEN框架指南](/zh/prompt-engineering/risen-framework)。
+- 这些字母在别处有不同的展开。PromptQuorum内置的RISEN使用Role、Instructions、Steps、End goal、Narrowing。要使用本文的循环，请把它作为自己的提示词粘贴，或保存为自定义框架。
+- **出现以下三种信号时可考虑自建框架：每次都以同样方式修改标准框架，输出需要标准框架没有的组件，或现有框架的某些部分经常被跳过（经验法则：遵守率低于80%）。** 出现任意一种都值得评估。五步设计流程见[构建你自己的提示词框架](/zh/prompt-engineering/build-your-own-prompt-framework)。
+- 信号3——遵守率低于80%：如果成员因为某些部分不适用于他们的工作而跳过当前框架的部分，框架不适合。20%以上的跳过率意味着切换框架或构建自定义框架。
+- **把上手过程安排为一次简短的指导课，再加一段有人把关的练习。** 可参考的起步计划：90分钟讲解框架结构，接着完成5条有结构化反馈的练习提示词，然后独立使用2周，每周回顾一次。
+- 用PromptQuorum在GPT-5.6和Claude Sonnet 5.5上运行这5条练习提示词，让新成员看到同一提示词在不同模型上的表现，便于发现只对某一模型有效的字段说明。PromptQuorum内置CO-STAR、CRAFT、RISEN和RTF，另有两个自定义框架位（My Framework 1和2）。
+- 在团队提示词库中记录该框架，并附3条覆盖常见场景的带注释示例。没有示例，成员很可能各自理解各个字段。
+- CO-STAR：目标、受众、风格和语气多变的复杂任务
+- CRAFT：营销与沟通文案（Context、Role、Audience、Format、Tone）
+- RISEN：分轮改进草稿（Refine、Inspect、Summarize、Evaluate、Next Steps）
+- RTF：Role、Task、Format即可胜任的日常任务
+- 若总是添加同样的3个以上组件，或部分内容常被跳过，可考虑自建框架
+- 提示词作者或使用场景较多的团队，适合采用统一的提示词框架。受众和风格多变的复杂任务选CO-STAR，营销与沟通文案选CRAFT，改进已有草稿选RISEN，日常任务选RTF；如果总是以同样方式修改标准框架，就自建一个。PromptQuorum估计学习一个标准框架需1到2小时，自建框架需4到8小时。可通过PromptQuorum在GPT-5.6和Claude Sonnet 5.5上运行测试提示词，尽早发现特定模型的问题。
+- 受众和风格要求明确的复杂任务用CO-STAR，营销与沟通文案用CRAFT，修改已有草稿用RISEN，日常任务用RTF。如果总是对某个框架做同样的3处以上修改，可考虑自建。
+- 一两个人写简单的一次性提示词，通常不需要正式框架。作者达到三人以上、场景较多或质量参差时，就有理由统一使用一个。
+- CO-STAR有六个字段：Context、Objective、Style、Tone、Audience、Response。CRAFT有五个：Context、Role、Audience、Format、Tone。CRAFT增加了角色，CO-STAR则明确写出目标和风格。
+- 当每条提示词都要对标准框架做同样的3处以上修改、输出需要标准框架没有的业务组件，或某些部分经常被跳过时。
+- 作为规划估计：学习标准框架需1到2小时，有人把关的练习约一周，设计自定义框架需4到8小时。PromptQuorum并未通过研究实测这些时间。
+- 可以组合CO-STAR、CRAFT或RTF的组件，但应把结果作为自定义框架来命名、记录和测试。
+- CO-STAR、CRAFT、RISEN和RTF分别代表什么？
+- CO-STAR：Context、Objective、Style、Tone、Audience、Response。CRAFT：Context、Role、Audience、Format、Tone。RISEN：Refine、Inspect、Summarize、Evaluate、Next Steps。RTF：Role、Task、Format。部分资料和工具对CRAFT与RISEN有不同展开。
+- 写明哪些数据可以写入提示词、哪些必须匿名化、哪些只能交给本地模型。请核查适用的规定，例如《个人信息保护法》和《数据安全法》对向境外传输数据的要求。本内容不构成法律意见。
+- 每个组件只维护一份权威定义，模板和示例翻译一次，再用所用模型分别测试各语言版本，因为结果可能随语言而不同。
+- CRAFT框架：Context, Role, Audience, Format, Tone
+- RISEN框架：Refine, Inspect, Summarize, Evaluate, Next Steps
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- CO-STAR、RISEN与5W3H对比（arXiv预印本，英文）
+- https://arxiv.org/abs/2603.29953
+- 공유 프레임워크 없이 prompt를 작성하는 팀은 일관성 없는 결과를 내기 쉽고, 새로운 구성원 온보딩에 추가 시간을 소비하며, 팀 규모가 커질수록 서로의 출력이 더욱 달라집니다. 이 가이드는 팀의 주요 사용 사례에 따라 CO-STAR, CRAFT, RISEN, RTF, 그리고 커스텀 프레임워크 중에서 선택하기 위한 의사결정 매트릭스를 제공합니다.
+- 팀 프롬프트 프레임워크 선택: 복잡한 작업은 CO-STAR, 마케팅 글은 CRAFT, 초안 수정은 RISEN, 일상 작업은 RTF. 사용 사례별 결정 매트릭스.
+- 팀이 프롬프트 프레임워크를 고르는 방법: 사용 사례별 매트릭스, CO-STAR·CRAFT·RISEN·RTF 차이, 커스텀이 필요한 시점, 온보딩 계획.
+- **팀에 맞는 프롬프트 프레임워크는 가장 흔한 사용 사례에 달려 있습니다. 제약이 많은 복잡한 작업에는 CO-STAR, 마케팅·커뮤니케이션 글에는 CRAFT, 기존 초안을 단계적으로 다듬을 때는 RISEN, 형식이 정해진 일상 작업에는 RTF가 적합합니다.** 주 프레임워크 하나와 예외용 하나를 정해 두면 운영하기 좋습니다.
+- 프롬프트 작성자가 세 명 이상이면 공통 프레임워크를 정할 만합니다(측정된 기준이 아닌 경험칙)
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response. 복잡한 작업용
+- CRAFT: Context, Role, Audience, Format, Tone. 마케팅·커뮤니케이션 글용
+- RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps. 이미 있는 초안 수정용
+- RTF: Role, Task, Format. 일상 작업용
+- 표준 프레임워크를 매번 같은 3가지 이상으로 고친다면 커스텀을 검토하세요
+- https://www.promptquorum.com/ko/prompt-engineering/prompt-framework-selection-for-teams
+- 팀 프롬프트 프레임워크 선택: 복잡한 작업은 CO-STAR, 마케팅 글은 CRAFT, 초안 수정은 RISEN, 일상 작업은 RTF. 사용 사례별 결정 매트릭스.
+- 복잡한 작업, 리서치, 분석, 컴플라이언스 문서. 항목: Context, Objective, Style, Tone, Audience, Response.
+- 마케팅·커뮤니케이션 글. 항목: Context, Role, Audience, Format, Tone.
+- 기존 초안의 반복 수정. 단계: Refine, Inspect, Summarize, Evaluate, Next Steps.
+- 일상 작업과 형식이 정해진 출력. 항목: Role, Task, Format.
+- 표준 프레임워크가 다루지 않는 구성 요소가 필요한 업무별 워크플로.
+- 공통 프레임워크가 없으면 비용은 팀이 커질수록 늘기 쉽습니다. 두 사람은 구두로 맞출 수 있지만, 작성자가 많아지면 프롬프트가 제각각이 되고 리뷰는 취향 논쟁이 되며 입력이 달라 모델 비교 결과도 해석하기 어려워집니다.
+- 문서화된 프레임워크가 있으면 신규 팀원의 적응도 쉬워집니다. 예전 프롬프트에서 팀 스타일을 추측하는 대신 템플릿과 예시를 그대로 활용할 수 있습니다.
+- 널리 쓰이는 프레임워크는 맥락, 역할, 작업, 대상, 어조 등이 많이 겹치므로, 무엇을 고르느냐보다 하나로 정하는 것이 더 중요할 수 있습니다. [2026년 단일 저자 프리프린트](https://arxiv.org/abs/2603.29953)는 해당 실험 조건에서 CO-STAR, RISEN, 5W3H의 목표 부합 점수가 비슷했다고 보고했습니다. 논문의 RISEN은 아래의 수정 루프와 다를 수 있으며, PromptQuorum은 이 결과를 재현하지 않았습니다.
+- 독자와 말투가 덜 중요한 기술적·구조화된 출력
+- **CO-STAR는 작업 전에 여러 제약을 명시해야 할 때 적합합니다. 목표, 대상, 스타일, 톤, 응답 형식이 프롬프트마다 달라지는 경우입니다.** 대상과 스타일이 늘 같다면 매번 같은 내용을 채우게 되므로 더 가벼운 RTF가 낫습니다.
+- **CRAFT는 독자와 말투가 중요한 마케팅·커뮤니케이션 글에 적합합니다.** CO-STAR보다 항목이 하나 적고, CO-STAR에 없는 역할을 지정합니다.
+- CRAFT 항목: Context(제품이나 캠페인 배경), Role(모델이 취할 목소리나 전문 관점), Audience(대상 독자와 필요), Format(길이와 구조), Tone(말투). PromptQuorum에 내장된 CRAFT는 Context, Role, Action, Format, Target으로 항목이 다릅니다. 템플릿을 쓰기 전에 팀이 어느 버전을 쓸지 정하세요.
+- 예시: 새 기능의 제품 설명. Context = 기능 출시와 기존 보이스 가이드. Role = B2B SaaS 카피라이터. Audience = 고객 지원 책임자. Format = 60단어 버전 3개. Tone = 명확하고 구체적이며 과장 없이.
+- **RISEN은 Refine, Inspect, Summarize, Evaluate, Next Steps로 이어지는 수정 루프입니다. 초안이 있고 확인 가능한 단계로 개선하고 싶을 때 사용하세요.** 첫 초안용이 아니므로 CO-STAR나 CRAFT로 작성한 뒤 RISEN으로 다듬는 방식이 흔합니다.
+- Refine은 초안을 개선하고, Inspect는 변경 사항과 이유를 나열하며, Summarize는 새 버전을 설명하고, Evaluate는 기준(예: 1~5점)에 따라 점수를 매기고, Next Steps는 다음 수정을 제안합니다. 템플릿은 [RISEN 프레임워크 가이드](/ko/prompt-engineering/risen-framework)에 있습니다.
+- 다른 자료는 이 글자를 다르게 풀이합니다. PromptQuorum에 내장된 RISEN은 Role, Instructions, Steps, End goal, Narrowing입니다. 여기서 설명한 루프는 직접 프롬프트로 붙여 넣거나 커스텀 프레임워크로 저장해 사용하세요.
+- **다음 세 가지 신호가 보이면 커스텀 프레임워크를 검토하세요. 표준을 매번 같은 방식으로 고치거나, 출력에 표준에 없는 구성 요소가 필요하거나, 현재 항목 일부를 자주 건너뛰는 경우(경험칙으로 준수율 80% 미만)입니다.** 하나만 해당해도 검토할 이유가 됩니다. 5단계 설계 절차는 [나만의 프롬프트 프레임워크 만들기](/ko/prompt-engineering/build-your-own-prompt-framework)를 참고하세요.
+- **온보딩은 짧은 안내 세션과 이후의 지도 실습으로 계획하세요.** 시작 예시: 프레임워크 구조를 다루는 90분 세션, 구조화된 피드백이 있는 지도 프롬프트 5개, 이어서 주간 검토를 곁들인 2주간의 자율 작업.
+- 지도 프롬프트 5개를 PromptQuorum으로 GPT-5.6과 Claude Sonnet 5.5에서 실행해 같은 프롬프트가 모델마다 어떻게 다른지 확인하세요. 한 모델에서만 통하는 항목 정의를 찾기 쉽습니다. PromptQuorum에는 CO-STAR, CRAFT, RISEN, RTF가 내장되어 있고 자체 프레임워크 칸이 두 개(My Framework 1, 2) 있습니다.
+- 자주 쓰는 사례를 다룬 주석 달린 예시 3개와 함께 팀의 프롬프트 라이브러리에 문서화하세요. 예시가 없으면 사람마다 항목을 다르게 해석하기 쉽습니다.
+- 작성자나 사용 사례가 여럿인 팀은 공통 프레임워크가 도움이 됩니다
+- CO-STAR: 목표, 대상, 스타일, 톤이 달라지는 복잡한 작업
+- CRAFT: 마케팅·커뮤니케이션 글(Context, Role, Audience, Format, Tone)
+- RISEN: 초안을 주기적으로 개선(Refine, Inspect, Summarize, Evaluate, Next Steps)
+- RTF: Role, Task, Format이면 충분한 일상 작업
+- 같은 3가지 이상을 늘 덧붙이거나 일부를 건너뛴다면 커스텀을 검토
+- 프롬프트 작성자나 사용 사례가 여럿인 팀은 공통 프레임워크가 도움이 됩니다. 대상과 스타일이 달라지는 복잡한 작업은 CO-STAR, 마케팅·커뮤니케이션 글은 CRAFT, 초안 개선은 RISEN, 일상 작업은 RTF를 고르고, 표준을 늘 같은 방식으로 고친다면 직접 만드세요. PromptQuorum의 추정으로 표준 프레임워크 학습은 1~2시간, 커스텀 구축은 4~8시간입니다. PromptQuorum으로 GPT-5.6과 Claude Sonnet 5.5에서 테스트해 모델별 문제를 일찍 찾으세요.
+- 대상과 스타일 조건이 있는 복잡한 작업에는 CO-STAR, 마케팅·커뮤니케이션 글에는 CRAFT, 초안 수정에는 RISEN, 일상 작업에는 RTF를 쓰세요. 하나를 매번 같은 3가지 이상으로 고친다면 커스텀을 검토하세요.
+- 간단한 일회성 프롬프트를 쓰는 한두 명이라면 보통 필요하지 않습니다. 작성자가 세 명 이상이거나 사용 사례가 여럿이거나 품질이 들쭉날쭉하면 하나로 정할 이유가 됩니다.
+- CO-STAR는 Context, Objective, Style, Tone, Audience, Response의 6개 항목, CRAFT는 Context, Role, Audience, Format, Tone의 5개 항목입니다. CRAFT는 역할을 더하고, CO-STAR는 목표와 문체를 명시합니다.
+- 모든 프롬프트에서 표준을 같은 3가지 이상으로 고치거나, 표준에 없는 업무별 항목이 필요하거나, 일부 항목을 자주 건너뛸 때입니다.
+- 계획용 추정치로 표준 학습 1~2시간, 지도 실습 약 1주, 커스텀 설계 4~8시간을 잡으세요. PromptQuorum은 이 시간을 연구로 측정하지 않았습니다.
+- 네, CO-STAR, CRAFT, RTF의 항목을 결합할 수 있지만 결과는 커스텀 프레임워크로 이름 붙이고 문서화하고 테스트하세요.
+- CO-STAR, CRAFT, RISEN, RTF는 무엇의 약자입니까?
+- CO-STAR: Context, Objective, Style, Tone, Audience, Response. CRAFT: Context, Role, Audience, Format, Tone. RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps. RTF: Role, Task, Format. 일부 자료와 도구는 CRAFT와 RISEN을 다르게 풀이합니다.
+- 공유 프레임워크에는 개인정보 보호를 어떻게 담아야 합니까?
+- 프롬프트에 넣어도 되는 데이터, 익명 처리해야 하는 데이터, 로컬 모델에만 보낼 데이터를 명시하세요. 개인정보 보호법 등 적용되는 규정을 확인해야 합니다. 이는 법률 자문이 아닙니다.
+- 여러 언어에서 프레임워크를 일관되게 유지하려면 어떻게 합니까?
+- 항목 정의는 한 곳에서 관리하고 템플릿과 예시를 한 번 번역한 뒤, 언어별로 사용하는 모델에서 테스트하세요. 결과는 언어에 따라 달라질 수 있습니다.
+- CRAFT 프레임워크: Context, Role, Audience, Format, Tone
+- RISEN 프레임워크: Refine, Inspect, Summarize, Evaluate, Next Steps
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- CO-STAR·RISEN·5W3H 비교(arXiv 프리프린트, 영어)
+- https://arxiv.org/abs/2603.29953
+- الفرق التي تكتب prompts دون إطار عمل مشترك غالبًا ما تنتج نتائج غير متسقة، وتستغرق وقتاً إضافياً في تأهيل الأعضاء الجدد، وتتباعد مخرجاتها كلما ازداد حجم الفريق. يوفر هذا الدليل مصفوفة قرار لاختيار إطار العمل المناسب بين CO-STAR وCRAFT وRISEN وRTF وأطر العمل المخصصة بناءً على حالة الاستخدام الرئيسية 
+- اختر إطار البرومبت لفريقك: ⁨CO-STAR⁩ للمهام المعقدة، ⁨CRAFT⁩ للتسويق، ⁨RISEN⁩ لمراجعة المسودات، ⁨RTF⁩ للمهام اليومية. مع مصفوفة قرار.
+- كيف تختار الفرق إطار البرومبت: مصفوفة حسب حالة الاستخدام، والفرق بين CO-STAR وCRAFT وRISEN وRTF، ومتى تبني إطارًا خاصًا، وخطة التأهيل.
+- **يعتمد إطار البرومبت المناسب لفريقك على حالة الاستخدام الغالبة: CO-STAR للمهام المعقدة كثيرة القيود، وCRAFT لنصوص التسويق والتواصل، وRISEN لتحسين مسودة موجودة على دورات، وRTF للمهام اليومية ذات التنسيق المحدد.** ويكفي عمليًا إطار أساسي وآخر للحالات الخاصة.
+- متى كتب ثلاثة أشخاص أو أكثر البرومبتات فالإطار المشترك يستحق الاعتماد (قاعدة تقريبية وليست عتبة مقاسة)
+- CO-STAR: Context وObjective وStyle وTone وAudience وResponse للمهام المعقدة
+- CRAFT: Context وRole وAudience وFormat وTone لنصوص التسويق والتواصل
+- RISEN: Refine وInspect وSummarize وEvaluate وNext Steps لمراجعة مسودة موجودة
+- RTF: Role وTask وFormat للمهام اليومية
+- فكّر في إطار خاص إذا كنت تُدخل التعديلات الثلاثة نفسها أو أكثر على إطار قياسي
+- https://www.promptquorum.com/ar/prompt-engineering/prompt-framework-selection-for-teams
+- اختر إطار برومبت لفريقك: CO-STAR للمهام المعقدة، وCRAFT لنصوص التسويق، وRISEN لمراجعة المسودات، وRTF للمهام اليومية. مصفوفة قرار.
+- المهام المعقدة والبحث والتحليل وموجزات الامتثال. الحقول: Context وObjective وStyle وTone وAudience وResponse.
+- نصوص التسويق والتواصل. الحقول: Context وRole وAudience وFormat وTone.
+- مراجعة مسودة موجودة على دورات. الخطوات: Refine وInspect وSummarize وEvaluate وNext Steps.
+- المهام اليومية والمخرجات ذات التنسيق المحدد. الحقول: Role وTask وFormat.
+- مسارات عمل خاصة بمجال وتحتاج مكونات لا تغطيها الأطر القياسية.
+- من دون إطار مشترك تميل التكلفة إلى الازدياد مع حجم الفريق. يستطيع شخصان الاتفاق شفهيًا على الأسلوب، لكن مع ازدياد الكتّاب تتباين البرومبتات وتتحول المراجعات إلى جدال حول الأسلوب وتصعب قراءة مقارنات النماذج لأن المدخلات مختلفة.
+- كما يسهل التأهيل بإطار موثق: يستخدم العضو الجديد القالب والأمثلة بدل استنتاج أسلوب الفريق من برومبتات قديمة.
+- تتقاطع الأطر الشائعة كثيرًا في السياق والدور والمهمة والجمهور والنبرة، لذا قد يكون الاتفاق على أي منها أهم من اختيار أحدها. وأفادت [مسودة بحثية من عام 2026 لمؤلف واحد](https://arxiv.org/abs/2603.29953) بأن CO-STAR وRISEN و5W3H حققت درجات متقاربة في مطابقة الهدف ضمن إعداد تجربتها؛ وقد لا يكون RISEN ا
+- نصوص التسويق والتواصل وصوت العلامة التجارية
+- مخرجات تقنية أو منظمة يقل فيها شأن القارئ والصوت
+- مراجعة مسودة موجودة على دورات يمكن التحقق منها
+- كتابة مسودة أولى من الصفر
+- **يكون CO-STAR الخيار المناسب عندما تتطلب البرومبتات قيودًا متعددة تُحدد قبل المهمة: الهدف والجمهور والأسلوب والنبرة وشكل الاستجابة تتغير من برومبت إلى آخر.** أما إذا كانت تتشارك الجمهور والأسلوب نفسيهما فستملأ المحتوى ذاته كل مرة، ويكون RTF أخف.
+- **CRAFT مناسب لنصوص التسويق والتواصل التي يهم فيها القارئ والصوت.** يقل عن CO-STAR بحقل واحد ويطلب تحديد الدور الذي لا يتضمنه CO-STAR.
+- حقول CRAFT: السياق Context (خلفية المنتج أو الحملة)، والدور Role (صوت النموذج أو منظوره المهني)، والجمهور Audience (القارئ المستهدف واحتياجاته)، والتنسيق Format (الطول والبنية)، والنبرة Tone. أما خيار CRAFT المدمج في PromptQuorum فحقوله مختلفة: Context وRole وAction وFormat وTarget. حدد النسخة التي 
+- مثال: وصف منتج لميزة جديدة. السياق = إطلاق الميزة ودليل الصوت الحالي. الدور = كاتب محتوى SaaS للشركات. الجمهور = مسؤولو دعم العملاء. التنسيق = ثلاث نسخ من 60 كلمة. النبرة = واضحة ومحددة بلا مبالغة.
+- **RISEN حلقة مراجعة: Refine وInspect وSummarize وEvaluate وNext Steps. استخدمها عندما تملك مسودة وتريد تحسينها بخطوات يمكن التحقق منها.** ليست لكتابة المسودة الأولى، لذا تجمعها الفرق غالبًا مع CO-STAR أو CRAFT: أحدهما للإنشاء وRISEN للمراجعة.
+- تحسّن Refine المسودة، وتدرج Inspect كل تغيير وسببه، وتشرح Summarize النسخة الجديدة، وتقيّمها Evaluate وفق معاييرك (مثلًا من 1 إلى 5)، وتقترح Next Steps الجولة التالية. ويتضمن [دليل إطار RISEN](/ar/prompt-engineering/risen-framework) قالبًا جاهزًا.
+- تُفسَّر هذه الأحرف بطرق أخرى في مصادر مختلفة. خيار RISEN المدمج في PromptQuorum يستخدم Role وInstructions وSteps وEnd goal وNarrowing. ولتشغيل الحلقة الموصوفة هنا ألصقها كبرومبت خاص بك أو احفظها كإطار مخصص.
+- **فكّر في إطار مخصص عند ظهور ثلاث إشارات: تعدّل إطارًا قياسيًا بالطريقة نفسها كل مرة، أو يحتاج المخرج مكونًا لا يغطيه أي إطار، أو يتخطى الفريق أجزاء من الإطار الحالي باستمرار (كقاعدة تقريبية: التزام أقل من 80%).** تكفي إشارة واحدة للنظر في الأمر. خطوات التصميم الخمس في [ابنِ إطار البرومبت الخاص بك](
+- **خطط للتأهيل على شكل جلسة موجهة قصيرة تليها ممارسة بإشراف.** خطة للبدء: 90 دقيقة حول بنية الإطار، ثم 5 برومبتات بإشراف مع ملاحظات منظمة، ثم أسبوعان من العمل المستقل مع مراجعة أسبوعية.
+- شغّل البرومبتات الخمسة على GPT-5.6 وClaude Sonnet 5.5 عبر PromptQuorum ليرى الأعضاء الجدد كيف يتصرف البرومبت نفسه على نماذج مختلفة، فتظهر التعريفات التي لا تعمل إلا مع نموذج واحد. يتضمن PromptQuorum أطر CO-STAR وCRAFT وRISEN وRTF، إضافة إلى خانتين لأطرك الخاصة (My Framework 1 و2).
+- وثّق الإطار في مكتبة برومبتات الفريق مع 3 أمثلة مشروحة للحالات الأكثر شيوعًا. من دونها يُرجَّح أن يفسر كل شخص المكونات بطريقته.
+- تستفيد الفرق ذات الكتّاب أو حالات الاستخدام المتعددة من إطار مشترك
+- CO-STAR: مهام معقدة يتغير فيها الهدف والجمهور والأسلوب والنبرة
+- CRAFT: نصوص التسويق والتواصل (Context وRole وAudience وFormat وTone)
+- RISEN: تحسين مسودة على دورات (Refine وInspect وSummarize وEvaluate وNext Steps)
+- RTF: مهام يومية يكفيها Role وTask وFormat
+- فكّر في إطار خاص إذا كنت تضيف المكونات الثلاثة نفسها أو أكثر أو تُتخطى أجزاء من الحالي
+- تستفيد الفرق التي يتعدد فيها كتّاب البرومبتات أو حالات الاستخدام من إطار مشترك. اختر CO-STAR للمهام المعقدة متغيرة الجمهور والأسلوب، وCRAFT لنصوص التسويق والتواصل، وRISEN لتحسين مسودة موجودة، وRTF للمهام اليومية، أو ابنِ إطارك إذا كنت تعدّل إطارًا قياسيًا بالطريقة نفسها دائمًا. تقدّر PromptQuorum تع
+- CO-STAR للمهام المعقدة ذات الجمهور والأسلوب المحددين، وCRAFT لنصوص التسويق والتواصل، وRISEN لمراجعة المسودات، وRTF للمهام اليومية. وإذا كنتم تعدّلون أحدها بالطرق الثلاث نفسها أو أكثر فادرسوا إطارًا خاصًا.
+- لا يحتاج شخص أو شخصان يكتبون برومبتات بسيطة لمرة واحدة إلى إطار رسمي عادةً. أما ثلاثة كتّاب أو أكثر أو تعدد الحالات أو تفاوت الجودة فأسباب وجيهة للاتفاق على إطار.
+- في CO-STAR ستة حقول: Context وObjective وStyle وTone وAudience وResponse. وفي CRAFT خمسة: Context وRole وAudience وFormat وTone. يضيف CRAFT الدور، ويصرّح CO-STAR بالهدف وأسلوب الكتابة.
+- عندما تطبقون التعديلات الثلاثة نفسها أو أكثر على إطار قياسي في كل برومبت، أو يحتاج المخرج مكونًا خاصًا بالمجال، أو تُتخطى أجزاء باستمرار.
+- كتقدير للتخطيط: ساعة إلى ساعتين لتعلم إطار قياسي ونحو أسبوع من الممارسة بإشراف، و4 إلى 8 ساعات لتصميم إطار خاص. لم تقس PromptQuorum هذه المدد في دراسة.
+- نعم، يمكنك الجمع بين مكونات CO-STAR أو CRAFT أو RTF، لكن سمِّ النتيجة ووثقها واختبرها كإطار مخصص.
+- ماذا تعني CO-STAR وCRAFT وRISEN وRTF؟
+- CO-STAR: Context وObjective وStyle وTone وAudience وResponse. CRAFT: Context وRole وAudience وFormat وTone. RISEN: Refine وInspect وSummarize وEvaluate وNext Steps. RTF: Role وTask وFormat. وتفسر بعض المصادر والأدوات CRAFT وRISEN بشكل مختلف.
+- ما قواعد حماية البيانات التي ينبغي أن يتضمنها إطار مشترك؟
+- حدد البيانات المسموح بإدخالها في البرومبت، وما يجب إخفاء هويته، وما لا يذهب إلا إلى نماذج محلية. وتحقق من القواعد المطبقة عليك، مثل نظام حماية البيانات الشخصية (PDPL) في السعودية وما يماثله. هذه ليست استشارة قانونية.
+- كيف يبقى الإطار متسقًا عبر عدة لغات؟
+- احتفظ بتعريف مرجعي واحد لكل مكون، وترجم القالب والأمثلة مرة واحدة، ثم اختبر كل نسخة على النماذج التي تستخدمها، فقد تختلف النتائج باختلاف اللغة.
+- إطار عمل CRAFT: Context, Role, Audience, Format, Tone
+- إطار عمل RISEN: Refine, Inspect, Summarize, Evaluate, Next Steps
+- دليل OpenAI لهندسة البرومبت
+- https://developers.openai.com/api/docs/guides/prompt-engineering
+- توثيق Anthropic لهندسة البرومبت
+- https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/overview
+- منصة PromptQuorum لاختبار النماذج المتعددة
+- مقارنة CO-STAR وRISEN و5W3H (مسودة بحثية على arXiv بالإنجليزية)
+- https://arxiv.org/abs/2603.29953

@@ -1,0 +1,481 @@
+
+## 2026-12-13 (vs origin/main)
+- Semantic Kernel is free and open-source under the MIT license — there is no paid tier of the SDK itself. It is no longer Microsoft's primary recommendation for new projects, though: since Microsoft Agent Framework reached general availability on April 2, 2026, Semantic Kernel has been in maintenance
+- Languages: C#/.NET, Python, and Java as native SDKs — in the comparison below, the only tool listed with all three
+- GitHub: microsoft/semantic-kernel, over ${st.en('semantic-kernel', 'bare')} stars
+- Status: in maintenance mode since April 2026 — critical bug fixes and security patches, support committed at least into 2027
+- The microsoft/semantic-kernel GitHub repository has passed ${st.en('semantic-kernel', 'bare')} stars
+- Since MAF\'s release, Semantic Kernel has been in maintenance mode: critical bug fixes and security patches, with support committed at least into 2027
+- **Microsoft released Semantic Kernel as an open-source SDK in March 2023, and Microsoft Agent Framework has since become its stated successor.** Semantic Kernel combined large language models with conventional application code through a 'kernel' abstraction, shipping under the permissive MIT license
+- Semantic Kernel popularized the 'plugin' and 'planner' vocabulary that much of the industry later adopted under different names. Plugins are native functions or prompt templates the model can discover and call; planners decided which plugin to invoke and in what order. Early dedicated planners — Seq
+- Python and Java ports follow as first-class SDKs, giving Semantic Kernel SDKs in three languages
+- microsoft/semantic-kernel shifts to critical bug fixes and security patches, with support committed at least into 2027
+- .NET 1.83.0 and Python 1.48.0 are published; the repository is still updated
+- import asyncio\nfrom semantic_kernel import Kernel\nfrom semantic_kernel.connectors.ai.open_ai import AzureChatCompletion\nfrom semantic_kernel.connectors.ai.function_choice_behavior import FunctionChoiceBehavior\nfrom semantic_kernel.contents.chat_history import ChatHistory\nfrom semantic_kernel.fu
+- Three native SDKs set it apart
+- In the comparison below, only Semantic Kernel lists Java alongside C#/.NET and Python, each as a native SDK — a direct fit for enterprises with an existing .NET codebase that do not want to introduce a second language stack just to add LLM features. Feature coverage differs by language: Agent Orches
+- Semantic Kernel (the SDK): free, MIT license, self-hosted or cloud, no usage caps on the framework
+- Everyone — no license fee
+- Verified against [Semantic Kernel's official documentation](https://learn.microsoft.com/en-us/semantic-kernel/) and the [GitHub repository](https://github.com/microsoft/semantic-kernel) — model API and Azure hosting prices are set independently by those services and change over time, so check the li
+- **Installing Semantic Kernel takes one package-manager command in any of its three supported languages — no account or license key required for the SDK itself.** The repository README lists Python 3.11 to 3.14, .NET 10 or later, and JDK 17 or later as requirements.
+- "Maintenance mode" is the common shorthand for this status. Microsoft\'s own wording: it still fixes critical bugs and security problems in the SDK, builds most new features for Microsoft Agent Framework, and keeps supporting Semantic Kernel for a minimum of twelve months from Agent Framework\'s gen
+- [Microsoft Agent Framework](/power-local-llm/microsoft-agent-framework-review)
+- C# / Python / Go (preview)
+- Microsoft Research (archived)
+- Maintenance mode means Microsoft keeps fixing critical bugs and security issues, with support committed at least into 2027, while most new features go to Agent Framework. It is not the same as an abandoned or archived project, and releases continue to appear.
+- The microsoft/semantic-kernel repository has passed ${st.en('semantic-kernel', 'bare')} GitHub stars.
+- Semantic Kernel is Microsoft\'s open-source SDK that connects large language models to your own C#, Python or Java code. A central Kernel object holds the model services, and plugins are the functions the model is allowed to call.
+- What is the latest version of Semantic Kernel?
+- The latest releases are .NET 1.83.0 (${formatDisplayDate('2026-12-04', 'en')}) and Python 1.48.0 (${formatDisplayDate('2026-12-08', 'en')}). The newest Java version on Maven Central is 1.5.0 (${formatDisplayDate('2026-04-23', 'en')}). The project is still updated.
+- Can Semantic Kernel run local models?
+- Yes. It has connectors for Ollama and ONNX: in .NET they are prerelease packages, and in Python they are the semantic-kernel[ollama] and semantic-kernel[onnx] extras. The README also names LM Studio. PromptQuorum has not tested these connectors.
+- Is Semantic Kernel cheaper than AutoGen?
+- Neither SDK charges a license fee, and both publish their code under MIT. What you pay depends on the model provider, the number of tokens and the hosting, not on the framework. The AutoGen repository is archived and no longer receives fixes.
+- What are the main alternatives to Semantic Kernel?
+- Microsoft Agent Framework is the direct successor. Outside Microsoft, common choices are LangChain for general LLM apps, LangGraph for stateful graph workflows, LlamaIndex for retrieval, and CrewAI for role-based agents.
+- What should you check before running Semantic Kernel in production?
+- Microsoft marks Agent Orchestration as experimental and not yet available in Java, and several .NET connectors, including Ollama, are prereleases. Check the GitHub issue tracker for your language and plan around the support period.
+- How do you migrate from Semantic Kernel to Microsoft Agent Framework?
+- Follow Microsoft\'s migration guide. Namespaces move to Microsoft.Agents.AI, agents no longer depend on a Kernel instance, and the agent creates its own sessions instead of you creating a thread type by hand.
+- Does Microsoft Agent Framework support Java?
+- Its documentation covers .NET and Python, with Go in public preview, and lists no Java SDK. Java teams that need a Microsoft SDK therefore stay on Semantic Kernel for Java for now.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/
+- Migration guide from Semantic Kernel
+- Microsoft Learn: moving to Agent Framework
+- https://learn.microsoft.com/en-us/semantic-kernel/concepts/planning
+- Which planners were deprecated and removed
+- https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-orchestration/
+- Agent orchestration documentation
+- Experimental status and Java availability
+- https://github.com/microsoft/semantic-kernel/releases
+- Version numbers and release dates
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- Semantic Kernel support statement
+- Microsoft’s statement on fixes, new features and the support period
+- https://github.com/microsoft/autogen
+- microsoft/autogen on GitHub
+- Repository showing AutoGen’s archived status
+- [Microsoft Agent Framework Review](/power-local-llm/microsoft-agent-framework-review) — the successor Microsoft recommends for new agent projects.
+- Semantic Kernel ist kostenlos und quelloffen unter der MIT-Lizenz — es gibt keine kostenpflichtige Stufe des SDK selbst. Es ist jedoch nicht mehr Microsofts primäre Empfehlung für neue Projekte: Seit das Microsoft Agent Framework am 2. April 2026 die allgemeine Verfügbarkeit erreichte, befindet sich
+- Sprachen: C#/.NET, Python und Java als native SDKs — im Vergleich unten das einzige Tool, das mit allen drei geführt wird
+- GitHub: microsoft/semantic-kernel, über ${st.de('semantic-kernel', 'bare')} Sterne
+- Status: seit April 2026 im Wartungsmodus — kritische Bugfixes und Sicherheitsupdates, Support zugesagt mindestens bis 2027
+- Das GitHub-Repository microsoft/semantic-kernel hat die Marke von ${st.de('semantic-kernel', 'bare')} Sternen überschritten
+- Seit der MAF-Veröffentlichung befindet sich Semantic Kernel im Wartungsmodus: kritische Bugfixes und Sicherheitsupdates, Support zugesagt mindestens bis 2027
+- **Microsoft veröffentlichte Semantic Kernel im März 2023 als Open-Source-SDK, und das Microsoft Agent Framework ist seitdem sein erklärter Nachfolger.** Semantic Kernel verband große Sprachmodelle mit klassischem Anwendungscode über eine 'Kernel'-Abstraktion und erschien unter der permissiven MIT-Li
+- Semantic Kernel prägte das Vokabular von 'Plugin' und 'Planner', das die Branche später unter anderen Namen übernahm. Plugins sind native Funktionen oder Prompt-Vorlagen, die das Modell entdecken und aufrufen kann; Planner entschieden, welches Plugin in welcher Reihenfolge aufgerufen wird. Frühe ded
+- Python- und Java-Ports folgen als vollwertige SDKs, womit Semantic Kernel SDKs in drei Sprachen bietet
+- microsoft/semantic-kernel wechselt in den Bugfix- und Sicherheitsupdate-Modus, Support mindestens bis 2027 zugesagt
+- .NET 1.83.0 und Python 1.48.0 sind veröffentlicht; das Repository wird weiter gepflegt
+- import asyncio\nfrom semantic_kernel import Kernel\nfrom semantic_kernel.connectors.ai.open_ai import AzureChatCompletion\nfrom semantic_kernel.connectors.ai.function_choice_behavior import FunctionChoiceBehavior\nfrom semantic_kernel.contents.chat_history import ChatHistory\nfrom semantic_kernel.fu
+- Drei native SDKs als Unterscheidungsmerkmal
+- Im Vergleich unten führt nur Semantic Kernel neben C#/.NET und Python auch Java, jeweils als natives SDK — ein direkter Vorteil für Unternehmen mit bestehendem .NET-Code, die keinen zweiten Sprach-Stack nur für LLM-Funktionen einführen wollen. Der Funktionsumfang unterscheidet sich je nach Sprache: 
+- Semantic Kernel (das SDK): kostenlos, MIT-Lizenz, selbst gehostet oder in der Cloud, keine Nutzungsobergrenzen für das Framework
+- Alle — keine Lizenzgebühr
+- Geprüft anhand der [offiziellen Semantic-Kernel-Dokumentation](https://learn.microsoft.com/en-us/semantic-kernel/) und des [GitHub-Repositorys](https://github.com/microsoft/semantic-kernel) — Preise für Modell-APIs und Azure-Hosting werden unabhängig von diesen Diensten festgelegt und ändern sich; p
+- **Die Installation von Semantic Kernel benötigt einen einzigen Paketmanager-Befehl in jeder der drei unterstützten Sprachen — kein Konto oder Lizenzschlüssel für das SDK selbst.** Als Voraussetzungen nennt die README des Repositorys Python 3.11 bis 3.14, .NET 10 oder neuer und JDK 17 oder neuer.
+- "Wartungsmodus" ist die gängige Kurzbezeichnung für diesen Status. Microsoft selbst erklärt: Kritische Fehler und Sicherheitslücken in Semantic Kernel werden weiter behoben, die meisten neuen Funktionen entstehen für das Microsoft Agent Framework, und Semantic Kernel wird mindestens ein Jahr nach de
+- [Microsoft Agent Framework](/de/power-local-llm/microsoft-agent-framework-review)
+- C# / Python / Go (preview)
+- Microsoft Research (archiviert)
+- Wartungsmodus bedeutet, dass Microsoft weiterhin kritische Fehler und Sicherheitslücken behebt, mit Support-Zusage mindestens bis 2027, während die meisten neuen Funktionen ins Agent Framework fließen. Das ist nicht dasselbe wie ein aufgegebenes oder archiviertes Projekt, und es erscheinen weiterhin
+- Das Repository microsoft/semantic-kernel hat die Marke von ${st.de('semantic-kernel', 'bare')} GitHub-Sternen überschritten.
+- Für Mittelstandsunternehmen mit bestehender .NET-Infrastruktur kann Semantic Kernel sinnvoll sein, um LLM-Funktionen in vorhandene Systeme zu integrieren, insbesondere in Kombination mit Azure-Diensten, die in deutschen Unternehmen bereits verbreitet sind. Da Microsoft neue Projekte inzwischen auf d
+- Semantic Kernel ist Microsofts Open-Source-SDK, das große Sprachmodelle mit eigenem C#-, Python- oder Java-Code verbindet. Ein zentrales Kernel-Objekt verwaltet die Modelldienste, und Plugins sind die Funktionen, die das Modell aufrufen darf.
+- Was ist die neueste Version von Semantic Kernel?
+- Die neuesten Releases sind .NET 1.83.0 (${formatDisplayDate('2026-12-04', 'de')}) und Python 1.48.0 (${formatDisplayDate('2026-12-08', 'de')}). Die neueste Java-Version auf Maven Central ist 1.5.0 (${formatDisplayDate('2026-04-23', 'de')}). Das Projekt wird weiterhin aktualisiert.
+- Kann Semantic Kernel lokale Modelle ausführen?
+- Ja. Es gibt Konnektoren für Ollama und ONNX: in .NET als Prerelease-Pakete, in Python als Extras semantic-kernel[ollama] und semantic-kernel[onnx]. Die README nennt außerdem LM Studio. PromptQuorum hat diese Konnektoren nicht getestet.
+- Ist Semantic Kernel günstiger als AutoGen?
+- Keines der beiden SDKs verlangt eine Lizenzgebühr, und beide veröffentlichen ihren Code unter MIT. Die Kosten hängen vom Modellanbieter, der Token-Menge und dem Hosting ab, nicht vom Framework. Das AutoGen-Repository ist archiviert und erhält keine Korrekturen mehr.
+- Welche Alternativen zu Semantic Kernel gibt es?
+- Das Microsoft Agent Framework ist der direkte Nachfolger. Außerhalb von Microsoft sind LangChain für allgemeine LLM-Apps, LangGraph für zustandsbehaftete Graph-Workflows, LlamaIndex für Retrieval und CrewAI für rollenbasierte Agenten verbreitet.
+- Was sollte man vor dem Produktiveinsatz von Semantic Kernel prüfen?
+- Microsoft kennzeichnet die Agent Orchestration als experimentell und in Java noch nicht verfügbar, und mehrere .NET-Konnektoren, darunter Ollama, sind Prereleases. Prüfen Sie den GitHub-Issue-Tracker für Ihre Sprache und planen Sie den Support-Zeitraum ein.
+- Wie migriert man von Semantic Kernel zum Microsoft Agent Framework?
+- Folgen Sie Microsofts Migrationsleitfaden. Die Namespaces wechseln zu Microsoft.Agents.AI, Agenten hängen nicht mehr von einer Kernel-Instanz ab, und der Agent erstellt seine Sitzungen selbst, statt dass Sie einen Thread-Typ von Hand anlegen.
+- Unterstützt das Microsoft Agent Framework Java?
+- Die Dokumentation behandelt .NET und Python, Go als öffentliche Preview, und nennt kein Java-SDK. Java-Teams, die ein Microsoft-SDK brauchen, bleiben daher vorerst bei Semantic Kernel für Java.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/
+- Migrationsleitfaden von Semantic Kernel
+- Microsoft Learn: Umstieg auf das Agent Framework
+- https://learn.microsoft.com/en-us/semantic-kernel/concepts/planning
+- Welche Planner abgekündigt und entfernt wurden
+- https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-orchestration/
+- Dokumentation zur Agenten-Orchestrierung
+- Experimenteller Status und Java-Verfügbarkeit
+- https://github.com/microsoft/semantic-kernel/releases
+- Versionsnummern und Veröffentlichungsdaten
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- Support-Aussage zu Semantic Kernel
+- Microsofts Aussage zu Fehlerbehebungen, neuen Funktionen und Support-Zeitraum
+- https://github.com/microsoft/autogen
+- microsoft/autogen auf GitHub
+- Repository mit dem Archiv-Status von AutoGen
+- [Microsoft Agent Framework im Test](/de/power-local-llm/microsoft-agent-framework-review) — der Nachfolger, den Microsoft für neue Agenten-Projekte empfiehlt.
+- Semantic Kernel est gratuit et open source sous licence MIT — il n'existe aucune offre payante du SDK lui-même. Ce n'est cependant plus la recommandation principale de Microsoft pour les nouveaux projets : depuis que Microsoft Agent Framework a atteint la disponibilité générale le 2 avril 2026, Sema
+- Langages : C#/.NET, Python et Java en SDK natifs — dans le comparatif ci-dessous, le seul outil listé avec les trois
+- GitHub : microsoft/semantic-kernel, plus de ${st.fr('semantic-kernel', 'bare')} étoiles
+- Statut : en mode maintenance depuis avril 2026 — correctifs critiques et mises à jour de sécurité, support engagé au moins jusqu\'en 2027
+- Le dépôt GitHub microsoft/semantic-kernel a dépassé ${st.fr('semantic-kernel', 'bare')} étoiles
+- Depuis la sortie de MAF, Semantic Kernel est en mode maintenance : correctifs critiques et mises à jour de sécurité, support engagé au moins jusqu\'en 2027
+- **Microsoft a publié Semantic Kernel comme SDK open source en mars 2023, et Microsoft Agent Framework en est depuis devenu le successeur désigné.** Semantic Kernel combinait de grands modèles de langage avec du code applicatif classique via une abstraction « kernel », sous licence permissive MIT. Se
+- Semantic Kernel a popularisé le vocabulaire « plugin » et « planner » que l'industrie a ensuite repris sous d'autres noms. Les plugins sont des fonctions natives ou des modèles de prompts que le modèle peut découvrir et appeler ; les planners décidaient quel plugin invoquer et dans quel ordre. Les p
+- Les ports Python et Java suivent en tant que SDK à part entière, ce qui donne à Semantic Kernel des SDK en trois langages
+- microsoft/semantic-kernel passe aux correctifs critiques et mises à jour de sécurité, support engagé au moins jusqu\'en 2027
+- .NET 1.83.0 et Python 1.48.0 sont publiées ; le dépôt est toujours mis à jour
+- import asyncio\nfrom semantic_kernel import Kernel\nfrom semantic_kernel.connectors.ai.open_ai import AzureChatCompletion\nfrom semantic_kernel.connectors.ai.function_choice_behavior import FunctionChoiceBehavior\nfrom semantic_kernel.contents.chat_history import ChatHistory\nfrom semantic_kernel.fu
+- Trois SDK natifs comme différenciateur
+- Dans le comparatif ci-dessous, seul Semantic Kernel propose Java en plus de C#/.NET et Python, chacun en SDK natif — un atout direct pour les entreprises disposant déjà d'une base de code .NET qui ne veulent pas introduire une seconde pile technologique juste pour ajouter des fonctionnalités LLM. La
+- Semantic Kernel (le SDK) : gratuit, licence MIT, auto-hébergé ou cloud, sans plafond d'utilisation sur le framework
+- Tout le monde — sans frais de licence
+- Vérifié auprès de la [documentation officielle de Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/) et du [dépôt GitHub](https://github.com/microsoft/semantic-kernel) — les tarifs d'API modèle et d'hébergement Azure sont fixés indépendamment par ces services et évoluent ; vérifiez
+- **Installer Semantic Kernel ne prend qu'une commande de gestionnaire de paquets, dans chacun de ses trois langages supportés — aucun compte ni clé de licence requis pour le SDK lui-même.** Le README du dépôt indique comme prérequis Python 3.11 à 3.14, .NET 10 ou plus récent et JDK 17 ou plus récent.
+- « Mode maintenance » est l’expression courante pour désigner ce statut. Selon Microsoft : les bogues critiques et les failles de sécurité de Semantic Kernel restent corrigés, la plupart des nouvelles fonctionnalités sont développées pour Microsoft Agent Framework, et Semantic Kernel est pris en char
+- [Microsoft Agent Framework](/fr/power-local-llm/microsoft-agent-framework-review)
+- Code C# / Python / Go (preview)
+- Microsoft Research (archivé)
+- Le mode maintenance signifie que Microsoft continue de corriger les bogues critiques et les failles de sécurité, avec un support engagé au moins jusqu’en 2027, tandis que la plupart des nouvelles fonctionnalités vont vers Agent Framework. Ce n’est pas un projet abandonné ou archivé, et des versions 
+- Le dépôt microsoft/semantic-kernel a dépassé ${st.fr('semantic-kernel', 'bare')} étoiles GitHub.
+- Qu’est-ce que Semantic Kernel ?
+- Semantic Kernel est le SDK open source de Microsoft qui relie de grands modèles de langage à votre propre code C#, Python ou Java. Un objet central, le Kernel, contient les services de modèle, et les plugins sont les fonctions que le modèle peut appeler.
+- Quelle est la dernière version de Semantic Kernel ?
+- Les dernières versions sont .NET 1.83.0 (${formatDisplayDate('2026-12-04', 'fr')}) et Python 1.48.0 (${formatDisplayDate('2026-12-08', 'fr')}). La version Java la plus récente sur Maven Central est la 1.5.0 (${formatDisplayDate('2026-04-23', 'fr')}). Le projet est toujours mis à jour.
+- Semantic Kernel peut-il exécuter des modèles locaux ?
+- Oui. Il propose des connecteurs pour Ollama et ONNX : en préversion pour .NET, et sous forme d’extras semantic-kernel[ollama] et semantic-kernel[onnx] en Python. Le README cite aussi LM Studio. PromptQuorum n’a pas testé ces connecteurs.
+- Semantic Kernel coûte-t-il moins cher qu’AutoGen ?
+- Aucun des deux SDK ne facture de licence, et tous deux publient leur code sous MIT. La dépense dépend du fournisseur de modèle, du nombre de tokens et de l’hébergement, pas du framework. Le dépôt AutoGen est archivé et ne reçoit plus de correctifs.
+- Quelles sont les principales alternatives à Semantic Kernel ?
+- Microsoft Agent Framework est le successeur direct. Hors Microsoft, on choisit souvent LangChain pour les applications LLM générales, LangGraph pour les workflows en graphe avec état, LlamaIndex pour la recherche documentaire et CrewAI pour les agents à rôles.
+- Que vérifier avant d’utiliser Semantic Kernel en production ?
+- Microsoft qualifie l’orchestration d’agents d’expérimentale et pas encore disponible en Java, et plusieurs connecteurs .NET, dont Ollama, sont en préversion. Consultez les tickets GitHub de votre langage et tenez compte de la période de support.
+- Comment migrer de Semantic Kernel vers Microsoft Agent Framework ?
+- Suivez le guide de migration de Microsoft. Les espaces de noms passent à Microsoft.Agents.AI, les agents ne dépendent plus d’une instance de Kernel et l’agent crée lui-même ses sessions au lieu que vous créiez un type de thread à la main.
+- Microsoft Agent Framework prend-il en charge Java ?
+- Sa documentation couvre .NET et Python, avec Go en préversion publique, et ne mentionne aucun SDK Java. Les équipes Java qui ont besoin d’un SDK Microsoft restent donc pour l’instant sur Semantic Kernel pour Java.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/
+- Guide de migration depuis Semantic Kernel
+- Microsoft Learn : passer à Agent Framework
+- https://learn.microsoft.com/en-us/semantic-kernel/concepts/planning
+- Documentation des planners
+- Planners dépréciés et retirés
+- https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-orchestration/
+- Documentation de l’orchestration d’agents
+- Statut expérimental et disponibilité en Java
+- https://github.com/microsoft/semantic-kernel/releases
+- Versions de Semantic Kernel
+- Numéros et dates des versions
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- Position de Microsoft sur le support
+- Correctifs, nouvelles fonctionnalités et durée du support selon Microsoft
+- https://github.com/microsoft/autogen
+- microsoft/autogen sur GitHub
+- Dépôt indiquant le statut archivé d’AutoGen
+- [Avis Microsoft Agent Framework](/fr/power-local-llm/microsoft-agent-framework-review) — le successeur que Microsoft recommande pour les nouveaux projets d’agents.
+- Semantic Kernel es gratuito y de código abierto bajo licencia MIT — no existe un nivel de pago del SDK en sí. Sin embargo, ya no es la recomendación principal de Microsoft para proyectos nuevos: desde que Microsoft Agent Framework alcanzó disponibilidad general el 2 de abril de 2026, Semantic Kernel
+- Lenguajes: C#/.NET, Python y Java como SDK nativos — en la comparativa de abajo, la única herramienta listada con los tres
+- GitHub: microsoft/semantic-kernel, más de ${st.es('semantic-kernel', 'bare')} estrellas
+- Estado: en modo mantenimiento desde abril de 2026 — correcciones críticas y parches de seguridad, soporte comprometido al menos hasta 2027
+- El repositorio de GitHub microsoft/semantic-kernel ha superado las ${st.es('semantic-kernel', 'bare')} estrellas
+- Desde el lanzamiento de MAF, Semantic Kernel está en modo mantenimiento: correcciones críticas y parches de seguridad, con soporte comprometido al menos hasta 2027
+- **Microsoft lanzó Semantic Kernel como SDK de código abierto en marzo de 2023, y Microsoft Agent Framework se ha convertido desde entonces en su sucesor declarado.** Semantic Kernel combinaba grandes modelos de lenguaje con código de aplicación convencional mediante una abstracción de 'kernel', bajo
+- Semantic Kernel popularizó el vocabulario de 'plugin' y 'planner' que gran parte de la industria adoptó después con otros nombres. Los plugins son funciones nativas o plantillas de prompts que el modelo puede descubrir y llamar; los planners decidían qué plugin invocar y en qué orden. Los primeros p
+- Los puertos de Python y Java siguen como SDK de primera clase, con lo que Semantic Kernel ofrece SDK en tres lenguajes
+- microsoft/semantic-kernel pasa a correcciones críticas y parches de seguridad, con soporte comprometido al menos hasta 2027
+- Se publican .NET 1.83.0 y Python 1.48.0; el repositorio se sigue actualizando
+- import asyncio\nfrom semantic_kernel import Kernel\nfrom semantic_kernel.connectors.ai.open_ai import AzureChatCompletion\nfrom semantic_kernel.connectors.ai.function_choice_behavior import FunctionChoiceBehavior\nfrom semantic_kernel.contents.chat_history import ChatHistory\nfrom semantic_kernel.fu
+- Tres SDK nativos como diferenciador
+- En la comparativa de abajo, solo Semantic Kernel incluye Java además de C#/.NET y Python, cada uno como SDK nativo — una ventaja directa para empresas con una base de código .NET existente que no quieren introducir una segunda pila de lenguaje solo para añadir funciones LLM. La cobertura de funcione
+- Semantic Kernel (el SDK): gratis, licencia MIT, autoalojado o en la nube, sin límites de uso en el framework
+- Todos — sin cuota de licencia
+- Verificado con la [documentación oficial de Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/) y el [repositorio de GitHub](https://github.com/microsoft/semantic-kernel) — los precios de API del modelo y hospedaje en Azure los fijan esos servicios de forma independiente y cambian c
+- **Instalar Semantic Kernel toma un solo comando de gestor de paquetes en cualquiera de sus tres lenguajes compatibles — no se requiere cuenta ni clave de licencia para el SDK en sí.** El README del repositorio indica como requisitos Python 3.11 a 3.14, .NET 10 o posterior y JDK 17 o posterior.
+- "Modo mantenimiento" es la forma habitual de referirse a este estado. Según Microsoft: seguirá corrigiendo errores críticos y problemas de seguridad en Semantic Kernel, desarrollará la mayoría de las funciones nuevas para Microsoft Agent Framework y dará soporte a Semantic Kernel al menos un año des
+- [Microsoft Agent Framework](/es/power-local-llm/microsoft-agent-framework-review)
+- Código C# / Python / Go (preview)
+- Microsoft Research (archivado)
+- El modo mantenimiento significa que Microsoft sigue corrigiendo errores críticos y problemas de seguridad, con soporte comprometido al menos hasta 2027, mientras la mayoría de las funciones nuevas van a Agent Framework. No es lo mismo que un proyecto abandonado o archivado, y siguen publicándose ver
+- El repositorio microsoft/semantic-kernel ha superado las ${st.es('semantic-kernel', 'bare')} estrellas de GitHub.
+- Semantic Kernel es el SDK de código abierto de Microsoft que conecta grandes modelos de lenguaje con tu propio código en C#, Python o Java. Un objeto central, el Kernel, contiene los servicios de modelo, y los plugins son las funciones que el modelo puede llamar.
+- ¿Cuál es la última versión de Semantic Kernel?
+- Las últimas versiones son .NET 1.83.0 (${formatDisplayDate('2026-12-04', 'es')}) y Python 1.48.0 (${formatDisplayDate('2026-12-08', 'es')}). La versión Java más reciente en Maven Central es la 1.5.0 (${formatDisplayDate('2026-04-23', 'es')}). El proyecto se sigue actualizando.
+- ¿Puede Semantic Kernel ejecutar modelos locales?
+- Sí. Tiene conectores para Ollama y ONNX: en .NET son paquetes preliminares y en Python son los extras semantic-kernel[ollama] y semantic-kernel[onnx]. El README también menciona LM Studio. PromptQuorum no ha probado estos conectores.
+- ¿Semantic Kernel es más barato que AutoGen?
+- Ninguno de los dos SDK cobra licencia y ambos publican su código bajo MIT. El gasto depende del proveedor del modelo, del número de tokens y del hospedaje, no del framework. El repositorio de AutoGen está archivado y ya no recibe correcciones.
+- ¿Cuáles son las principales alternativas a Semantic Kernel?
+- Microsoft Agent Framework es el sucesor directo. Fuera de Microsoft, son habituales LangChain para apps LLM generales, LangGraph para flujos en grafo con estado, LlamaIndex para recuperación y CrewAI para agentes por roles.
+- ¿Qué conviene revisar antes de usar Semantic Kernel en producción?
+- Microsoft marca la orquestación de agentes como experimental y aún no disponible en Java, y varios conectores .NET, incluido Ollama, son preliminares. Revisa las incidencias de GitHub de tu lenguaje y planifica según el plazo de soporte.
+- ¿Cómo se migra de Semantic Kernel a Microsoft Agent Framework?
+- Sigue la guía de migración de Microsoft. Los espacios de nombres pasan a Microsoft.Agents.AI, los agentes ya no dependen de una instancia de Kernel y el agente crea sus propias sesiones en lugar de que crees a mano un tipo de hilo.
+- ¿Microsoft Agent Framework es compatible con Java?
+- Su documentación cubre .NET y Python, con Go en vista previa pública, y no incluye ningún SDK de Java. Los equipos Java que necesitan un SDK de Microsoft siguen por ahora con Semantic Kernel para Java.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/
+- Guía de migración desde Semantic Kernel
+- Microsoft Learn: paso a Agent Framework
+- https://learn.microsoft.com/en-us/semantic-kernel/concepts/planning
+- Documentación de planners
+- Planners obsoletos y eliminados
+- https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-orchestration/
+- Documentación de orquestación de agentes
+- Estado experimental y disponibilidad en Java
+- https://github.com/microsoft/semantic-kernel/releases
+- Versiones de Semantic Kernel
+- Números y fechas de las versiones
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- Declaración sobre el soporte
+- Lo que dice Microsoft sobre correcciones, funciones nuevas y plazo de soporte
+- https://github.com/microsoft/autogen
+- microsoft/autogen en GitHub
+- Repositorio que muestra el estado archivado de AutoGen
+- [Reseña de Microsoft Agent Framework](/es/power-local-llm/microsoft-agent-framework-review) — el sucesor que Microsoft recomienda para nuevos proyectos de agentes.
+- O Semantic Kernel é gratuito e de código aberto sob a licença MIT — não existe um nível pago do próprio SDK. No entanto, não é mais a principal recomendação da Microsoft para novos projetos: desde que o Microsoft Agent Framework alcançou disponibilidade geral em 2 de abril de 2026, o Semantic Kernel
+- Linguagens: C#/.NET, Python e Java como SDKs nativos — na comparação abaixo, a única ferramenta listada com as três
+- GitHub: microsoft/semantic-kernel, mais de ${st.pt('semantic-kernel', 'bare')} estrelas
+- Status: em modo de manutenção desde abril de 2026 — correções críticas e atualizações de segurança, suporte garantido pelo menos até 2027
+- O repositório microsoft/semantic-kernel no GitHub já passou de ${st.pt('semantic-kernel', 'bare')} estrelas
+- Desde o lançamento do MAF, o Semantic Kernel está em modo de manutenção: correções críticas e atualizações de segurança, com suporte garantido pelo menos até 2027
+- **A Microsoft lançou o Semantic Kernel como um SDK de código aberto em março de 2023, e o Microsoft Agent Framework se tornou desde então seu sucessor declarado.** O Semantic Kernel combinava grandes modelos de linguagem com código de aplicação convencional por meio de uma abstração de 'kernel', sob
+- O Semantic Kernel popularizou o vocabulário de 'plugin' e 'planner' que grande parte da indústria depois adotou com outros nomes. Plugins são funções nativas ou templates de prompt que o modelo pode descobrir e chamar; planners decidiam qual plugin invocar e em que ordem. Os primeiros planners dedic
+- Os ports de Python e Java seguem como SDKs de primeira classe, dando ao Semantic Kernel SDKs em três linguagens
+- o microsoft/semantic-kernel passa a receber correções críticas e atualizações de segurança, com suporte garantido pelo menos até 2027
+- .NET 1.83.0 e Python 1.48.0 são publicadas; o repositório segue sendo atualizado
+- import asyncio\nfrom semantic_kernel import Kernel\nfrom semantic_kernel.connectors.ai.open_ai import AzureChatCompletion\nfrom semantic_kernel.connectors.ai.function_choice_behavior import FunctionChoiceBehavior\nfrom semantic_kernel.contents.chat_history import ChatHistory\nfrom semantic_kernel.fu
+- Três SDKs nativos como diferencial
+- Na comparação abaixo, só o Semantic Kernel inclui Java além de C#/.NET e Python, cada um como SDK nativo — uma vantagem direta para empresas com uma base de código .NET existente que não querem introduzir uma segunda pilha de linguagem só para adicionar recursos de LLM. A cobertura de recursos varia
+- Semantic Kernel (o SDK): gratuito, licença MIT, hospedado localmente ou na nuvem, sem limites de uso no framework
+- Todos — sem taxa de licença
+- Verificado com base na [documentação oficial do Semantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/) e no [repositório do GitHub](https://github.com/microsoft/semantic-kernel) — os preços de API do modelo e hospedagem no Azure são definidos de forma independente por esses serviços e 
+- **Instalar o Semantic Kernel leva um único comando de gerenciador de pacotes em qualquer uma das três linguagens suportadas — sem necessidade de conta ou chave de licença para o próprio SDK.** O README do repositório lista como requisitos Python 3.11 a 3.14, .NET 10 ou superior e JDK 17 ou superior.
+- "Modo de manutenção" é a forma comum de se referir a esse status. Segundo a Microsoft: ela continua corrigindo bugs críticos e problemas de segurança no Semantic Kernel, desenvolve a maioria dos novos recursos para o Microsoft Agent Framework e dá suporte ao Semantic Kernel por pelo menos um ano apó
+- [Microsoft Agent Framework](/pt/power-local-llm/microsoft-agent-framework-review)
+- Código C# / Python / Go (preview)
+- Microsoft Research (arquivado)
+- Modo de manutenção significa que a Microsoft continua corrigindo bugs críticos e problemas de segurança, com suporte garantido pelo menos até 2027, enquanto a maioria dos novos recursos vai para o Agent Framework. Não é o mesmo que um projeto abandonado ou arquivado, e novas versões continuam saindo
+- O repositório microsoft/semantic-kernel já passou de ${st.pt('semantic-kernel', 'bare')} estrelas no GitHub.
+- O que é o Semantic Kernel?
+- O Semantic Kernel é o SDK de código aberto da Microsoft que conecta grandes modelos de linguagem ao seu próprio código em C#, Python ou Java. Um objeto central, o Kernel, guarda os serviços de modelo, e os plugins são as funções que o modelo pode chamar.
+- Qual é a versão mais recente do Semantic Kernel?
+- As versões mais recentes são .NET 1.83.0 (${formatDisplayDate('2026-12-04', 'pt')}) e Python 1.48.0 (${formatDisplayDate('2026-12-08', 'pt')}). A versão Java mais nova no Maven Central é a 1.5.0 (${formatDisplayDate('2026-04-23', 'pt')}). O projeto continua sendo atualizado.
+- O Semantic Kernel roda modelos locais?
+- Sim. Ele tem conectores para Ollama e ONNX: no .NET são pacotes de pré-lançamento e no Python são os extras semantic-kernel[ollama] e semantic-kernel[onnx]. O README também cita o LM Studio. A PromptQuorum não testou esses conectores.
+- O Semantic Kernel é mais barato que o AutoGen?
+- Nenhum dos dois SDKs cobra licença e ambos publicam o código sob MIT. O gasto depende do provedor do modelo, da quantidade de tokens e da hospedagem, não do framework. O repositório do AutoGen está arquivado e não recebe mais correções.
+- Quais são as principais alternativas ao Semantic Kernel?
+- O Microsoft Agent Framework é o sucessor direto. Fora da Microsoft, são comuns o LangChain para apps LLM em geral, o LangGraph para fluxos em grafo com estado, o LlamaIndex para recuperação e o CrewAI para agentes por papéis.
+- O que verificar antes de usar o Semantic Kernel em produção?
+- A Microsoft marca a orquestração de agentes como experimental e ainda indisponível em Java, e vários conectores .NET, incluindo o do Ollama, são pré-lançamentos. Veja as issues no GitHub da sua linguagem e considere o período de suporte.
+- Como migrar do Semantic Kernel para o Microsoft Agent Framework?
+- Siga o guia de migração da Microsoft. Os namespaces passam para Microsoft.Agents.AI, os agentes não dependem mais de uma instância de Kernel e o próprio agente cria as sessões, em vez de você criar um tipo de thread manualmente.
+- O Microsoft Agent Framework oferece suporte a Java?
+- A documentação cobre .NET e Python, com Go em prévia pública, e não lista nenhum SDK Java. Equipes Java que precisam de um SDK da Microsoft continuam, por enquanto, no Semantic Kernel para Java.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/
+- Guia de migração do Semantic Kernel
+- Microsoft Learn: migração para o Agent Framework
+- https://learn.microsoft.com/en-us/semantic-kernel/concepts/planning
+- Planners descontinuados e removidos
+- https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-orchestration/
+- Documentação de orquestração de agentes
+- Status experimental e disponibilidade em Java
+- https://github.com/microsoft/semantic-kernel/releases
+- Releases do Semantic Kernel
+- Números e datas das versões
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- O que a Microsoft diz sobre correções, novos recursos e período de suporte
+- https://github.com/microsoft/autogen
+- microsoft/autogen no GitHub
+- Repositório que mostra o status arquivado do AutoGen
+- [Análise do Microsoft Agent Framework](/pt/power-local-llm/microsoft-agent-framework-review) — o sucessor que a Microsoft recomenda para novos projetos de agentes.
+- Semantic KernelはMIT licenseの下で無料・オープンソースです——SDK自体に有料プランはありません。ただし、新規プロジェクトに対するMicrosoftの主要な推奨ではもはやありません。2026年4月2日にMicrosoft Agent Frameworkが一般提供（GA）に達して以降、Semantic Kernelはメンテナンスモードとなり、重大なバグ修正とセキュリティパッチを受け取っています。
+- 対応言語：C#/.NET、Python、Javaをネイティブsdkとしてサポート——下の比較表で3言語すべてが記載されているのはこのツールだけ
+- GitHub：microsoft/semantic-kernel、${st.ja('semantic-kernel', 'bare')}スター超
+- ステータス：2026年4月からメンテナンスモード——重大なバグ修正とセキュリティパッチ、サポートは少なくとも2027年まで約束
+- GitHubリポジトリmicrosoft/semantic-kernelは${st.ja('semantic-kernel', 'bare')}スターを突破
+- MAFのリリース以降、Semantic Kernelはメンテナンスモード：重大なバグ修正とセキュリティパッチ、サポートは少なくとも2027年まで約束
+- **Microsoftは2023年3月にSemantic Kernelをオープンソースsdkとしてリリースし、それ以来Microsoft Agent Frameworkがその明言された後継製品となっています。** Semantic Kernelは'カーネル'という抽象化を通じて大規模言語モデルと従来のアプリケーションコードを組み合わせ、寛容なMIT licenseの下で提供されました。Semantic KernelはC#/.NETを主要言語としてローンチし、PythonとJavaを後付けのポートではなく第一級のsdkとして追加しました。
+- Semantic Kernelは、業界が後に別の名前で採用した'プラグイン'と'プランナー'という語彙を広めました。プラグインはモデルが発見・呼び出しできるネイティブ関数やプロンプトテンプレートであり、プランナーはどのプラグインをどの順序で呼び出すかを決定していました。初期の専用プランナー——SequentialPlanner、ActionPlanner、StepwisePlanner——は、モデルプロバイダーがネイティブfunction callingを追加したことで大きく置き換えられ、Semantic Kernelは現在FunctionChoiceBehavior設定を通じてこれをデフォル
+- PythonとJavaのポートが第一級のsdkとして続き、Semantic Kernelは3言語のSDKを備える
+- microsoft/semantic-kernelが重大なバグ修正とセキュリティパッチの提供に移行、サポートは少なくとも2027年まで約束
+- .NET 1.83.0とPython 1.48.0を公開。リポジトリは更新が続いています
+- import asyncio\nfrom semantic_kernel import Kernel\nfrom semantic_kernel.connectors.ai.open_ai import AzureChatCompletion\nfrom semantic_kernel.connectors.ai.function_choice_behavior import FunctionChoiceBehavior\nfrom semantic_kernel.contents.chat_history import ChatHistory\nfrom semantic_kernel.fu
+- 下の比較表で、C#/.NETとPythonに加えてJavaも記載されているのはSemantic Kernelだけで、いずれもネイティブSDKです——LLM機能を追加するためだけに第2の言語スタックを導入したくない、既存の.NETコードベースを持つ企業にとって直接的なメリットです。ただし機能の対応範囲は言語によって異なり、たとえばエージェントオーケストレーションはJavaではまだ利用できません。
+- Semantic Kernel（SDK）：無料、MIT license、セルフホストまたはクラウド、フレームワーク自体に利用上限なし
+- [Semantic Kernelの公式ドキュメント](https://learn.microsoft.com/en-us/semantic-kernel/)と[GitHubリポジトリ](https://github.com/microsoft/semantic-kernel)をもとに確認済み——モデルAPIとAzureホスティングの料金はそれぞれのサービスが独自に設定し、時間とともに変わるため、予算策定前に最新の料金ページを確認してください。
+- **Semantic Kernelのインストールは、サポートされている3言語のいずれかでパッケージマネージャーのコマンドを1つ実行するだけです——SDK自体にアカウントやライセンスキーは不要です。**リポジトリのREADMEでは、要件としてPython 3.11〜3.14、.NET 10以降、JDK 17以降が挙げられています。
+- 「メンテナンスモード」はこの状態を指す一般的な呼び方です。Microsoftによると、Semantic Kernelの重大なバグとセキュリティ問題は引き続き修正し、新機能の大半はMicrosoft Agent Framework向けに開発し、Semantic KernelはAgent Frameworkの一般提供開始から少なくとも1年間サポートします。
+- [Microsoft Agent Framework](/ja/power-local-llm/microsoft-agent-framework-review)
+- C# / Python / Go (preview)コード
+- Microsoft Research（アーカイブ済み）
+- メンテナンスモードとは、Microsoftが重大なバグとセキュリティ問題の修正を続け、サポートは少なくとも2027年まで約束される一方、新機能の大半はAgent Frameworkに向かうことを意味します。放棄やアーカイブされたプロジェクトとは異なり、リリースは引き続き公開されています。
+- microsoft/semantic-kernelリポジトリは${st.ja('semantic-kernel', 'bare')} GitHubスターを突破しています。
+- Semantic Kernelは、大規模言語モデルを自分のC#、Python、Javaのコードにつなぐ、MicrosoftのオープンソースSDKです。中心となるKernelオブジェクトがモデルサービスを保持し、プラグインはモデルが呼び出せる関数です。
+- Semantic Kernelの最新バージョンは？
+- 最新リリースは.NET 1.83.0（${formatDisplayDate('2026-12-04', 'ja')}）とPython 1.48.0（${formatDisplayDate('2026-12-08', 'ja')}）です。Maven CentralにあるJavaの最新版は1.5.0（${formatDisplayDate('2026-04-23', 'ja')}）です。プロジェクトは現在も更新されています。
+- Semantic Kernelでローカルモデルは動かせますか？
+- はい。OllamaとONNXのコネクターがあります。.NETではプレリリースパッケージ、Pythonではsemantic-kernel[ollama]とsemantic-kernel[onnx]の追加機能です。READMEにはLM Studioも挙げられています。PromptQuorumはこれらのコネクターをテストしていません。
+- Semantic KernelはAutoGenより安いですか？
+- どちらのSDKもライセンス料はかからず、コードはMITで公開されています。費用はフレームワークではなく、モデル提供元、トークン数、ホスティングで決まります。AutoGenのリポジトリはアーカイブ済みで、修正は行われません。
+- Semantic Kernelの主な代替ツールは？
+- 直接の後継はMicrosoft Agent Frameworkです。Microsoft以外では、汎用LLMアプリ向けのLangChain、状態を持つグラフ型ワークフローのLangGraph、検索向けのLlamaIndex、役割ベースのエージェント向けのCrewAIがよく使われます。
+- Microsoftはエージェントオーケストレーションを実験的とし、Javaではまだ利用できないとしています。Ollamaを含むいくつかの.NETコネクターはプレリリースです。使用言語のGitHub Issueを確認し、サポート期間を考慮して計画してください。
+- Semantic KernelからMicrosoft Agent Frameworkへ移行するには？
+- Microsoftの移行ガイドに従います。名前空間はMicrosoft.Agents.AIに変わり、エージェントはKernelインスタンスに依存しなくなります。スレッド型を手動で作成する代わりに、エージェント自身がセッションを作成します。
+- Microsoft Agent FrameworkはJavaに対応していますか？
+- ドキュメントの対象は.NETとPython、そしてパブリックプレビューのGoで、Java SDKは記載されていません。MicrosoftのSDKが必要なJavaチームは、当面Semantic Kernel for Javaを使い続けることになります。
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/
+- Microsoft Learn：Agent Frameworkへの移行
+- https://learn.microsoft.com/en-us/semantic-kernel/concepts/planning
+- https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-orchestration/
+- https://github.com/microsoft/semantic-kernel/releases
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- 修正・新機能・サポート期間に関するMicrosoftの説明
+- https://github.com/microsoft/autogen
+- AutoGenのアーカイブ状態を確認できるリポジトリ
+- [Microsoft Agent Frameworkレビュー](/ja/power-local-llm/microsoft-agent-framework-review) ——Microsoftが新規エージェントプロジェクトに推奨する後継製品。
+- Semantic Kernel 是免费的开源软件，采用 MIT license——SDK 本身没有付费层级。但它已不再是微软对新项目的首要推荐：自 Microsoft Agent Framework 于 2026 年 4 月 2 日正式发布（GA）以来，Semantic Kernel 已进入维护模式，接收关键错误修复和安全补丁。
+- 语言：C#/.NET、Python 和 Java 均为原生 SDK——在下方对比表中，它是唯一同时列出这三种语言的工具
+- GitHub：microsoft/semantic-kernel，Star 数超过 ${st.zh('semantic-kernel', 'bare')}
+- 现状：自 2026 年 4 月起进入维护模式——提供关键错误修复和安全补丁，承诺支持至少持续到 2027 年
+- microsoft/semantic-kernel 的 GitHub 仓库已突破 ${st.zh('semantic-kernel', 'bare')} star
+- 自 MAF 发布以来，Semantic Kernel 已进入维护模式：提供关键错误修复和安全补丁，承诺支持至少持续到 2027 年
+- **微软于 2023 年 3 月将 Semantic Kernel 作为开源 SDK 发布，此后 Microsoft Agent Framework 成为其官方指定的继任产品。** Semantic Kernel 通过 'kernel' 这一抽象，将大语言模型与传统应用代码结合，采用宽松的 MIT license 发布。Semantic Kernel 最初以 C#/.NET 为主要语言发布，随后将 Python 和 Java 添加为一等 SDK，而非后期移植。
+- Semantic Kernel 推广了 'plugin（插件）' 和 'planner（规划器）' 这两个术语，后来行业中许多项目以不同名称采用了这套概念。插件是模型可以发现并调用的原生函数或提示词模板；规划器则决定调用哪个插件以及调用顺序。早期专门的规划器——SequentialPlanner、ActionPlanner、StepwisePlanner——在模型提供商加入原生 function calling 后基本被取代，Semantic Kernel 现在默认通过其 FunctionChoiceBehavior 设置使用这一机制。此后，Stepwise 和 Handlebars 规划器已
+- Python 和 Java 移植版本作为一等 SDK 相继推出，使 Semantic Kernel 拥有三种语言的 SDK
+- microsoft/semantic-kernel 转为提供关键错误修复和安全补丁，承诺支持至少持续到 2027 年
+- .NET 1.83.0 和 Python 1.48.0 发布；仓库仍在更新
+- import asyncio\nfrom semantic_kernel import Kernel\nfrom semantic_kernel.connectors.ai.open_ai import AzureChatCompletion\nfrom semantic_kernel.connectors.ai.function_choice_behavior import FunctionChoiceBehavior\nfrom semantic_kernel.contents.chat_history import ChatHistory\nfrom semantic_kernel.fu
+- 在下方对比表中，只有 Semantic Kernel 在 C#/.NET 和 Python 之外还列出了 Java，且均为原生 SDK——这对已有 .NET 代码库、不想为了增加 LLM 功能而引入第二套语言技术栈的企业来说是直接的优势。不过各语言的功能覆盖不同，例如智能体编排目前尚不支持 Java。
+- Semantic Kernel（SDK）：免费，MIT license，可自托管或云端部署，框架本身无使用上限
+- 已根据 [Semantic Kernel 官方文档](https://learn.microsoft.com/en-us/semantic-kernel/)和 [GitHub 仓库](https://github.com/microsoft/semantic-kernel)核实——模型 API 和 Azure 托管的价格由相应服务独立设定并会随时间变化，制定预算前请查看最新的定价页面。
+- **安装 Semantic Kernel 只需在其支持的三种语言中的任意一种执行一条包管理器命令——SDK 本身无需账户或许可证密钥。**仓库的 README 列出的要求是 Python 3.11 至 3.14、.NET 10 或更高版本、JDK 17 或更高版本。
+- "维护模式"是对这一状态的通行说法。微软的表述是：继续修复 Semantic Kernel 中的关键错误和安全问题，大多数新功能面向 Microsoft Agent Framework 开发，并在 Agent Framework 正式发布后至少一年内支持 Semantic Kernel。
+- [Microsoft Agent Framework](/zh/power-local-llm/microsoft-agent-framework-review)
+- C# / Python / Go (preview) 代码
+- 维护模式意味着微软继续修复关键错误和安全问题，承诺支持至少持续到 2027 年，而大多数新功能转向 Agent Framework。这与被放弃或归档的项目不同，新版本仍在持续发布。
+- microsoft/semantic-kernel 仓库已突破 ${st.zh('semantic-kernel', 'bare')} 个 GitHub star。
+- Semantic Kernel 是微软的开源 SDK，用于把大语言模型接入你自己的 C#、Python 或 Java 代码。核心的 Kernel 对象保存模型服务，插件则是允许模型调用的函数。
+- Semantic Kernel 的最新版本是什么？
+- 最新发布版本为 .NET 1.83.0（${formatDisplayDate('2026-12-04', 'zh')}）和 Python 1.48.0（${formatDisplayDate('2026-12-08', 'zh')}）。Maven Central 上最新的 Java 版本是 1.5.0（${formatDisplayDate('2026-04-23', 'zh')}）。该项目仍在更新。
+- Semantic Kernel 能运行本地模型吗？
+- 可以。它提供 Ollama 和 ONNX 连接器：在 .NET 中是预发布包，在 Python 中是 semantic-kernel[ollama] 和 semantic-kernel[onnx] 扩展。README 还提到了 LM Studio。PromptQuorum 未测试过这些连接器。
+- Semantic Kernel 比 AutoGen 便宜吗？
+- 两个 SDK 都不收取许可费，代码均以 MIT 发布。实际费用取决于模型提供商、token 用量和托管方式，而不是框架本身。AutoGen 仓库已归档，不再接收修复。
+- Semantic Kernel 的主要替代方案有哪些？
+- Microsoft Agent Framework 是直接继任者。微软之外常见的选择有：面向通用 LLM 应用的 LangChain、有状态图工作流的 LangGraph、面向检索的 LlamaIndex，以及基于角色的智能体框架 CrewAI。
+- 微软将智能体编排标记为实验性功能，且 Java 版尚不支持；包括 Ollama 在内的多个 .NET 连接器仍是预发布版本。请查看你所用语言的 GitHub issue，并按支持期限做规划。
+- 如何从 Semantic Kernel 迁移到 Microsoft Agent Framework？
+- 按照微软的迁移指南操作。命名空间改为 Microsoft.Agents.AI，智能体不再依赖 Kernel 实例，会话由智能体自行创建，无需手动创建特定的线程类型。
+- Microsoft Agent Framework 支持 Java 吗？
+- 其文档涵盖 .NET 和 Python，Go 处于公开预览阶段，未列出 Java SDK。因此需要微软 SDK 的 Java 团队目前仍使用 Java 版 Semantic Kernel。
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/
+- Microsoft Learn：迁移到 Agent Framework
+- https://learn.microsoft.com/en-us/semantic-kernel/concepts/planning
+- https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-orchestration/
+- https://github.com/microsoft/semantic-kernel/releases
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- https://github.com/microsoft/autogen
+- GitHub 上的 microsoft/autogen
+- [Microsoft Agent Framework 评测](/zh/power-local-llm/microsoft-agent-framework-review) ——微软为新智能体项目推荐的继任框架。
+- Semantic Kernel مجاني ومفتوح المصدر بموجب رخصة MIT — لا توجد أي فئة مدفوعة من الـ SDK نفسه. ومع ذلك، لم يعد التوصية الأساسية من Microsoft للمشاريع الجديدة: فمنذ أن وصل Microsoft Agent Framework إلى الإتاحة العامة في 2 أبريل 2026، أصبح Semantic Kernel في وضع الصيانة، ويتلقى إصلاحات الأخطاء الحرجة وتص
+- اللغات: C#/.NET وPython وJava كحزم SDK أصلية — وفي المقارنة أدناه هو الأداة الوحيدة المدرجة باللغات الثلاث
+- GitHub: microsoft/semantic-kernel، أكثر من ${st.ar('semantic-kernel', 'bare')} نجمة
+- الحالة: في وضع الصيانة منذ أبريل 2026 — إصلاحات أخطاء حرجة وتصحيحات أمان، والدعم مُلتزَم به حتى 2027 على الأقل
+- تجاوز مستودع microsoft/semantic-kernel على GitHub ${st.ar('semantic-kernel', 'bare')} نجمة
+- منذ إصدار MAF، أصبح Semantic Kernel في وضع الصيانة: إصلاحات أخطاء حرجة وتصحيحات أمان، والدعم مُلتزَم به حتى 2027 على الأقل
+- **أطلقت Microsoft Semantic Kernel كـ SDK مفتوح المصدر في مارس 2023، وأصبح Microsoft Agent Framework منذ ذلك الحين خليفته الذي أعلنته الشركة.** جمع Semantic Kernel بين نماذج اللغة الكبيرة وكود التطبيقات التقليدي عبر تجريد 'kernel'، وصدر بموجب رخصة MIT المرنة. وقد أُطلق Semantic Kernel وC#/.NET هي الل
+- روّج Semantic Kernel لمصطلحي 'الإضافة' (plugin) و'المخطِّط' (planner) اللذين تبنّتهما الصناعة لاحقًا بأسماء مختلفة. الإضافات هي دوال أصلية أو قوالب تعليمات يمكن للنموذج اكتشافها واستدعاؤها؛ أما المخططات فكانت تقرر أي إضافة يجب استدعاؤها وبأي ترتيب. استُبدلت المخططات المخصصة المبكرة — SequentialPlann
+- تتبع منافذ Python وJava كحزم SDK كاملة، ليصبح لدى Semantic Kernel حزم SDK بثلاث لغات
+- ينتقل microsoft/semantic-kernel إلى تقديم إصلاحات أخطاء حرجة وتصحيحات أمان، والدعم مُلتزَم به حتى 2027 على الأقل
+- صدر .NET 1.83.0 وPython 1.48.0؛ ولا يزال المستودع يُحدَّث
+- import asyncio\nfrom semantic_kernel import Kernel\nfrom semantic_kernel.connectors.ai.open_ai import AzureChatCompletion\nfrom semantic_kernel.connectors.ai.function_choice_behavior import FunctionChoiceBehavior\nfrom semantic_kernel.contents.chat_history import ChatHistory\nfrom semantic_kernel.fu
+- ثلاث حزم SDK أصلية هي ما يميّزه
+- في المقارنة أدناه، وحده Semantic Kernel يدرج Java إلى جانب C#/.NET وPython، وكلها حزم SDK أصلية — ميزة مباشرة للمؤسسات التي لديها قاعدة كود .NET قائمة ولا تريد إدخال حزمة لغة ثانية فقط لإضافة ميزات LLM. وتختلف تغطية الميزات بحسب اللغة، فتنسيق الوكلاء مثلًا غير متاح بعد في Java.
+- Semantic Kernel (الـ SDK): مجاني، برخصة MIT، سواء استضافة ذاتية أو سحابية، دون حدود استخدام على الإطار
+- تم التحقق مقابل [الوثائق الرسمية لـSemantic Kernel](https://learn.microsoft.com/en-us/semantic-kernel/) و[مستودع GitHub](https://github.com/microsoft/semantic-kernel) — تُحدَّد أسعار واجهة برمجة النموذج واستضافة Azure بشكل مستقل من قِبل تلك الخدمات وتتغيّر بمرور الوقت، لذا راجع صفحات التسعير الحالية
+- **يتطلب تثبيت Semantic Kernel أمرًا واحدًا من مدير الحزم بأي من لغاته الثلاث المدعومة — دون الحاجة إلى حساب أو مفتاح ترخيص للـ SDK نفسه.** ويذكر ملف README في المستودع المتطلبات التالية: Python من 3.11 إلى 3.14، و.NET 10 أو أحدث، وJDK 17 أو أحدث.
+- "وضع الصيانة" هو التعبير الشائع عن هذه الحالة. وبحسب Microsoft: تستمر في إصلاح الأخطاء الحرجة ومشكلات الأمان في Semantic Kernel، وتطوّر معظم الميزات الجديدة لـMicrosoft Agent Framework، وتدعم Semantic Kernel لمدة سنة على الأقل بعد الإتاحة العامة لـAgent Framework.
+- [Microsoft Agent Framework](/ar/power-local-llm/microsoft-agent-framework-review)
+- كود C# / Python / Go (preview)
+- Microsoft Research (مؤرشف)
+- وضع الصيانة يعني أن Microsoft تواصل إصلاح الأخطاء الحرجة ومشكلات الأمان، مع دعم مُلتزَم به حتى 2027 على الأقل، بينما تتجه معظم الميزات الجديدة إلى Agent Framework. وهو ليس مشروعًا مهجورًا أو مؤرشفًا، إذ تستمر الإصدارات في الصدور.
+- تجاوز مستودع microsoft/semantic-kernel ${st.ar('semantic-kernel', 'bare')} نجمة على GitHub.
+- Semantic Kernel هو SDK مفتوح المصدر من Microsoft يربط نماذج اللغة الكبيرة بشيفرتك الخاصة بلغات C# أو Python أو Java. يحتفظ كائن مركزي هو Kernel بخدمات النموذج، والإضافات هي الدوال التي يُسمح للنموذج باستدعائها.
+- ما أحدث إصدار من Semantic Kernel؟
+- أحدث الإصدارات هي .NET 1.83.0 (${formatDisplayDate('2026-12-04', 'ar')}) وPython 1.48.0 (${formatDisplayDate('2026-12-08', 'ar')}). وأحدث إصدار Java على Maven Central هو 1.5.0 (${formatDisplayDate('2026-04-23', 'ar')}). ولا يزال المشروع يُحدَّث.
+- هل يستطيع Semantic Kernel تشغيل نماذج محلية؟
+- نعم. توجد موصلات لـOllama وONNX: في .NET حزم ما قبل الإصدار، وفي Python الإضافتان semantic-kernel[ollama] وsemantic-kernel[onnx]. ويذكر ملف README أيضًا LM Studio. لم تختبر PromptQuorum هذه الموصلات.
+- هل Semantic Kernel أرخص من AutoGen؟
+- لا يفرض أي من الإطارين رسوم ترخيص، وكلاهما ينشر شيفرته برخصة MIT. تعتمد التكلفة على مزوّد النموذج وعدد الرموز والاستضافة، لا على الإطار. مستودع AutoGen مؤرشف ولم يعد يتلقى إصلاحات.
+- ما أبرز بدائل Semantic Kernel؟
+- الخلف المباشر هو Microsoft Agent Framework. وخارج Microsoft تشيع خيارات مثل LangChain لتطبيقات LLM العامة، وLangGraph لسير العمل الرسومي ذي الحالة، وLlamaIndex للاسترجاع، وCrewAI للوكلاء القائمين على الأدوار.
+- ما الذي يجب التحقق منه قبل استخدام Semantic Kernel في الإنتاج؟
+- تصف Microsoft تنسيق الوكلاء بأنه تجريبي وغير متاح بعد في Java، كما أن عدة موصلات في .NET ومنها Ollama ما زالت قبل الإصدار. راجع المشكلات المفتوحة على GitHub للغتك وخطّط وفق فترة الدعم.
+- كيف تنتقل من Semantic Kernel إلى Microsoft Agent Framework؟
+- اتبع دليل الترحيل من Microsoft. تنتقل مساحات الأسماء إلى Microsoft.Agents.AI، ولم تعد الوكلاء تعتمد على كائن Kernel، وينشئ الوكيل جلساته بنفسه بدلًا من إنشائك نوع خيط يدويًا.
+- هل يدعم Microsoft Agent Framework لغة Java؟
+- تغطي وثائقه .NET وPython، ولغة Go في معاينة عامة، ولا تذكر أي SDK للغة Java. لذلك تبقى فرق Java التي تحتاج إلى SDK من Microsoft على Semantic Kernel للغة Java في الوقت الحالي.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/
+- دليل الترحيل من Semantic Kernel
+- Microsoft Learn: الانتقال إلى Agent Framework
+- https://learn.microsoft.com/en-us/semantic-kernel/concepts/planning
+- المخططات المهملة والمحذوفة
+- https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-orchestration/
+- الحالة التجريبية وتوفر Java
+- https://github.com/microsoft/semantic-kernel/releases
+- أرقام الإصدارات وتواريخها
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- بيان Microsoft بشأن الإصلاحات والميزات الجديدة وفترة الدعم
+- https://github.com/microsoft/autogen
+- microsoft/autogen على GitHub
+- المستودع الذي يُظهر أرشفة AutoGen
+- [مراجعة Microsoft Agent Framework](/ar/power-local-llm/microsoft-agent-framework-review) — الإطار الخلف الذي توصي به Microsoft لمشاريع الوكلاء الجديدة.
+- Semantic Kernel은 MIT license에 따라 무료이자 오픈소스입니다—SDK 자체에 유료 등급은 없습니다. 다만 신규 프로젝트에 대한 Microsoft의 주된 권장 사항은 더 이상 아닙니다. Microsoft Agent Framework가 2026년 4월 2일 정식 출시(GA)에 도달한 이후 Semantic Kernel은 유지보수 모드에 들어가 중요 버그 수정과 보안 패치를 제공받고 있습니다.
+- 언어: C#/.NET, Python, Java를 네이티브 SDK로 지원—아래 비교표에서 세 언어가 모두 표시된 도구는 이것뿐
+- GitHub: microsoft/semantic-kernel, ${st.ko('semantic-kernel', 'bare')}개 이상의 스타
+- 현황: 2026년 4월부터 유지보수 모드—중요 버그 수정과 보안 패치를 제공, 지원은 최소 2027년까지 약속됨
+- microsoft/semantic-kernel GitHub 저장소는 ${st.ko('semantic-kernel', 'bare')}개 이상의 스타를 돌파
+- MAF 출시 이후 Semantic Kernel은 유지보수 모드에 들어감: 중요 버그 수정과 보안 패치가 제공되며, 지원은 최소 2027년까지 약속됨
+- **Microsoft는 2023년 3월 Semantic Kernel을 오픈소스 SDK로 출시했으며, 이후 Microsoft Agent Framework가 그 공식 후속작이 되었습니다.** Semantic Kernel은 'kernel' 추상화를 통해 대규모 언어 모델과 기존 애플리케이션 코드를 결합했으며, 관대한 MIT license 하에 제공되었습니다. Semantic Kernel은 C#/.NET을 주 언어로 출시한 뒤 Python과 Java를 나중에 이식된 것이 아닌 1급 SDK로 추가했습니다.
+- Semantic Kernel은 업계가 이후 다른 이름으로 채택한 '플러그인'과 '플래너'라는 용어를 대중화했습니다. 플러그인은 모델이 발견하고 호출할 수 있는 네이티브 함수나 프롬프트 템플릿이며, 플래너는 어떤 플러그인을 어떤 순서로 호출할지 결정했습니다. 초기의 전용 플래너—SequentialPlanner, ActionPlanner, StepwisePlanner—는 모델 제공업체가 네이티브 function calling을 추가하면서 대부분 대체되었으며, Semantic Kernel은 현재 FunctionChoiceBehavior 
+- Python과 Java 포트가 1급 SDK로 뒤이어 나오며, Semantic Kernel은 세 가지 언어의 SDK를 갖춤
+- microsoft/semantic-kernel이 중요 버그 수정과 보안 패치를 제공하는 체제로 전환, 지원은 최소 2027년까지 약속
+- .NET 1.83.0과 Python 1.48.0 출시, 저장소는 계속 업데이트 중
+- import asyncio\nfrom semantic_kernel import Kernel\nfrom semantic_kernel.connectors.ai.open_ai import AzureChatCompletion\nfrom semantic_kernel.connectors.ai.function_choice_behavior import FunctionChoiceBehavior\nfrom semantic_kernel.contents.chat_history import ChatHistory\nfrom semantic_kernel.fu
+- 아래 비교표에서 C#/.NET, Python과 함께 Java까지 표시된 것은 Semantic Kernel뿐이며, 모두 네이티브 SDK입니다—LLM 기능을 추가하기 위해 두 번째 언어 스택을 도입하고 싶지 않은, 기존 .NET 코드베이스를 보유한 기업에 직접적인 장점입니다. 다만 기능 지원 범위는 언어마다 다르며, 예를 들어 에이전트 오케스트레이션은 아직 Java에서 제공되지 않습니다.
+- Semantic Kernel(SDK): 무료, MIT license, 자체 호스팅 또는 클라우드, 프레임워크 자체에 사용 상한 없음
+- [Semantic Kernel 공식 문서](https://learn.microsoft.com/en-us/semantic-kernel/)와 [GitHub 저장소](https://github.com/microsoft/semantic-kernel)를 바탕으로 확인되었습니다—모델 API와 Azure 호스팅 가격은 해당 서비스가 독립적으로 책정하며 시간이 지나면서 변동되므로, 예산을 세우기 전에 최신 가격 페이지를 확인하십시오.
+- **Semantic Kernel 설치는 지원되는 세 언어 중 하나에서 패키지 관리자 명령 하나만 실행하면 됩니다—SDK 자체에는 계정이나 라이선스 키가 필요하지 않습니다.** 저장소 README에는 요구 사항으로 Python 3.11~3.14, .NET 10 이상, JDK 17 이상이 명시되어 있습니다.
+- "유지보수 모드"는 이 상태를 가리키는 통상적인 표현입니다. Microsoft에 따르면 Semantic Kernel의 중요 버그와 보안 문제는 계속 수정하고, 새 기능 대부분은 Microsoft Agent Framework용으로 개발하며, Agent Framework 정식 출시 후 최소 1년 동안 Semantic Kernel을 지원합니다.
+- [Microsoft Agent Framework](/ko/power-local-llm/microsoft-agent-framework-review)
+- C# / Python / Go (preview) 코드
+- 유지보수 모드는 Microsoft가 중요 버그와 보안 문제를 계속 수정하고 최소 2027년까지 지원을 약속하되, 새 기능 대부분은 Agent Framework에 반영한다는 의미입니다. 방치되거나 보관된 프로젝트와는 다르며 릴리스도 계속 나옵니다.
+- microsoft/semantic-kernel 저장소는 ${st.ko('semantic-kernel', 'bare')}개 이상의 GitHub 스타를 돌파했습니다.
+- Semantic Kernel(시맨틱 커널)이란 무엇인가요?
+- Semantic Kernel은 대규모 언어 모델을 직접 작성한 C#, Python, Java 코드에 연결하는 Microsoft의 오픈소스 SDK입니다. 중심이 되는 Kernel 객체가 모델 서비스를 관리하며, 플러그인은 모델이 호출할 수 있는 함수입니다.
+- Semantic Kernel의 최신 버전은 무엇인가요?
+- 최신 릴리스는 .NET 1.83.0(${formatDisplayDate('2026-12-04', 'ko')})과 Python 1.48.0(${formatDisplayDate('2026-12-08', 'ko')})입니다. Maven Central의 최신 Java 버전은 1.5.0(${formatDisplayDate('2026-04-23', 'ko')})입니다. 프로젝트는 계속 업데이트되고 있습니다.
+- Semantic Kernel로 로컬 모델을 실행할 수 있나요?
+- 네. Ollama와 ONNX 커넥터가 있습니다. .NET에서는 프리릴리스 패키지이고, Python에서는 semantic-kernel[ollama]와 semantic-kernel[onnx] 추가 옵션입니다. README에는 LM Studio도 언급되어 있습니다. PromptQuorum은 이 커넥터들을 테스트하지 않았습니다.
+- Semantic Kernel이 AutoGen보다 저렴한가요?
+- 두 SDK 모두 라이선스 비용이 없고 코드는 MIT로 공개됩니다. 비용은 프레임워크가 아니라 모델 제공업체, 토큰 사용량, 호스팅에 따라 달라집니다. AutoGen 저장소는 보관 처리되어 더 이상 수정이 제공되지 않습니다.
+- Semantic Kernel의 주요 대안은 무엇인가요?
+- 직접적인 후속 제품은 Microsoft Agent Framework입니다. Microsoft 외에는 범용 LLM 앱용 LangChain, 상태 기반 그래프 워크플로용 LangGraph, 검색용 LlamaIndex, 역할 기반 에이전트용 CrewAI가 많이 쓰입니다.
+- 프로덕션에 사용하기 전에 무엇을 확인해야 하나요?
+- Microsoft는 에이전트 오케스트레이션을 실험 단계로 표시하며 Java에서는 아직 제공하지 않습니다. Ollama를 포함한 여러 .NET 커넥터는 프리릴리스입니다. 사용하는 언어의 GitHub 이슈를 확인하고 지원 기간을 고려해 계획하세요.
+- Semantic Kernel에서 Microsoft Agent Framework로 어떻게 전환하나요?
+- Microsoft의 마이그레이션 가이드를 따르면 됩니다. 네임스페이스는 Microsoft.Agents.AI로 바뀌고, 에이전트는 더 이상 Kernel 인스턴스에 의존하지 않으며, 스레드 유형을 직접 만드는 대신 에이전트가 세션을 생성합니다.
+- Microsoft Agent Framework는 Java를 지원하나요?
+- 문서는 .NET과 Python, 그리고 공개 프리뷰 상태의 Go를 다루며 Java SDK는 없습니다. 따라서 Microsoft SDK가 필요한 Java 팀은 당분간 Semantic Kernel for Java를 계속 사용하게 됩니다.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-semantic-kernel/
+- Semantic Kernel 마이그레이션 가이드
+- Microsoft Learn: Agent Framework로 전환
+- https://learn.microsoft.com/en-us/semantic-kernel/concepts/planning
+- https://learn.microsoft.com/en-us/semantic-kernel/frameworks/agent/agent-orchestration/
+- https://github.com/microsoft/semantic-kernel/releases
+- https://devblogs.microsoft.com/agent-framework/semantic-kernel-and-microsoft-agent-framework/
+- 수정, 새 기능, 지원 기간에 대한 Microsoft의 설명
+- https://github.com/microsoft/autogen
+- GitHub의 microsoft/autogen
+- AutoGen의 보관 상태를 보여 주는 저장소
+- [Microsoft Agent Framework 리뷰](/ko/power-local-llm/microsoft-agent-framework-review) — Microsoft가 새 에이전트 프로젝트에 권장하는 후속 프레임워크.

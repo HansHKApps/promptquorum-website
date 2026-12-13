@@ -1,0 +1,252 @@
+
+## 2026-12-13 (vs origin/main)
+- Signed September 1, 2026, taking effect March 1, 2027. The law limits HOA and landlord bans, with a 1,200W cap. Quick answer from PromptQuorum.
+- Not yet. New Jersey\'s balcony solar law (bill S2368/A4836, chapter P.L.2026, c.82), known as the Garden State Balcony Solar Act, takes effect March 1, 2027; Governor Mikie Sherrill signed it on September 1, 2026. It sets a 1,200W cap, drops utility approval and fees, and limits landlord and HOA ban
+- Signed September 1, 2026; takes effect March 1, 2027
+- No blanket HOA or landlord bans; tenants who pay their own power bill give 14 days\' written notice
+- 1,200W combined cap per address; the 400W exemption only covers rules that would require alterations
+- The Act is signed but not in effect until March 1, 2027. Until then, your utility\'s current connection rules apply.
+- A landlord cannot ban a device for a tenant who pays the electric bill. HOAs and condo associations cannot ban it on the outside of your unit. Reasonable limits are allowed.
+- The cap is 1,200W combined. At 400W or less, the only installation rules waived are those that would force you to alter wiring, the panel or the premises.
+- No utility approval, agreement or fee is required, and power you export earns no net-metering credit.
+- **The Act allows a plug-in solar device of up to 1,200 watts per service address (per dwelling unit in multi-family housing) that uses a standard 120V AC outlet.** The device sits on your side of the meter, needs a UL 3700 (or comparable) listing or certification from a nationally recognized testing
+- **Renters and unit owners get protection from blanket bans.** If a tenant pays for their own electricity, the landlord cannot bar a device in the leased space, including a leased balcony or patio. HOAs, condo associations and co-ops may not apply a rule that forbids equipment on the exterior of an o
+- **You need no utility interconnection agreement, approval or fee, and no municipal permit to place or use the device at a residential property.** Electrical or building work, such as adding an outlet, still needs the usual permit and inspection, and exported power earns no net-metering credit. Read 
+- 1,200W combined per address or dwelling unit
+- Exempt only from rules that would require alterations
+- No blanket bans; reasonable restrictions allowed
+- Tenants: 14 days, written, with documentation
+- No approval, agreement or fee
+- **New Jersey\'s average residential electricity price was 24.64¢/kWh in September 2026 (preliminary), against 13.41¢ in Utah, according to the [U.S. Energy Information Administration](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a).** The third-party site [Plug-In Solar U
+- Certification is the other gate. We found no complete plug-in kit with an independently confirmed UL 3700 system listing. APsystems states that its EZ1 micro-inverter is CSA-certified to UL 3700, a vendor claim we could not check.
+- EcoFlow\'s STREAM Ultra is a storage-inclusive option, but at our last check EcoFlow\'s US page listed it as out of stock, with restock given as March 2027, and did not name New Jersey among its plug-in installation states.
+- **Want to compare hardware before the law starts?** See the <a href="/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">current US home-battery picks for balcony solar</a> or the <a href="/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-
+- The Garden State Balcony Solar Act is signed but takes effect March 1, 2027. Until then, your utility\'s current connection rules apply, so ask your utility before plugging anything in.
+- Not with a blanket ban once the law is in effect. Landlords cannot ban it for tenants who pay the electric bill, and HOAs and condo associations cannot ban it on the outside of your unit. Reasonable size and placement rules are allowed.
+- Each device may be at most 1,200W, and all devices at one service address (or dwelling unit) together may not exceed 1,200W.
+- What does the 400W exemption actually change?
+- A device with 400W or less at the outlet is exempt only from product-listing, electrical code or construction code provisions that would require changes to the building, wiring or panel. Other installation rules still apply. Do not assume it removes the certification requirement.
+- Does my power company need to know about plug-in solar?
+- From March 1, 2027 the Act requires no interconnection agreement, approval or fee for a qualifying device. Before that date, ask your utility what its current rules require.
+- Will balcony solar keep my power on during a blackout?
+- Do not count on it. The Act requires a feature that stops the device exporting to the grid during an outage. Whether a system can still power appliances depends on the product, for example a battery with its own outlets.
+- Unterzeichnet am 1. September 2026, in Kraft ab 1. März 2027. Der Garden State Balcony Solar Act beschränkt Verbote durch HOAs und Vermieter, Obergrenze 1.200 W. Schnelle Antwort von PromptQuorum.
+- Noch nicht. New Jerseys Garden State Balcony Solar Act (S2368/A4836, P.L.2026, c.82) wurde am 1. September 2026 von Gouverneurin Mikie Sherrill unterzeichnet und tritt am 1. März 2027 in Kraft. Er begrenzt die Leistung auf 1.200 W, verlangt weder Netzbetreiber-Genehmigung noch Gebühren und beschränk
+- Unterzeichnet am 1. September 2026, in Kraft ab 1. März 2027
+- Keine pauschalen HOA- oder Vermieterverbote; Mieter mit eigener Stromrechnung kündigen 14 Tage vorher schriftlich an
+- Zusammen maximal 1.200 W je Adresse; die 400-W-Ausnahme gilt nur für Vorschriften, die Umbauten erfordern würden
+- Das Gesetz ist unterzeichnet, gilt aber erst ab 1. März 2027. Bis dahin gelten die aktuellen Anschlussregeln Ihres Netzbetreibers.
+- Vermieter dürfen Mietern, die ihren Strom selbst zahlen, das Gerät nicht verbieten. HOAs und Eigentümergemeinschaften dürfen es an der Außenseite Ihrer Einheit nicht verbieten. Angemessene Auflagen bleiben zulässig.
+- Die Grenze liegt bei zusammen 1.200 W. Bis 400 W sind Sie nur von Installationsvorschriften befreit, die Änderungen an Gebäude, Leitungen oder Sicherungskasten verlangen würden.
+- Genehmigung, Anschlussvertrag oder Gebühr des Netzbetreibers sind nicht nötig; eingespeister Strom wird nicht per Net-Metering vergütet.
+- **Das Gesetz erlaubt steckerfertige Solargeräte bis 1.200 Watt pro Anschlussadresse (bei Mehrfamilienhäusern pro Wohneinheit) an einer normalen 120-V-AC-Steckdose.** Das Gerät sitzt auf Ihrer Seite des Zählers, muss von einem national anerkannten Prüflabor nach UL 3700 oder einer vergleichbaren Norm
+- **Mieter und Wohnungseigentümer sind vor pauschalen Verboten geschützt.** Vermieter dürfen Mietern, die den Strom selbst bezahlen, die Nutzung in den Mieträumen, auch auf gemietetem Balkon oder Terrasse, nicht untersagen. HOAs, Eigentümergemeinschaften und Genossenschaften dürfen kein Verbot für Ger
+- **Nötig sind weder ein Anschlussvertrag, eine Genehmigung oder Gebühr des Netzbetreibers noch eine kommunale Erlaubnis für die Aufstellung an einem Wohngebäude.** Elektro- oder Bauarbeiten, etwa eine neue Steckdose, brauchen weiter die übliche Genehmigung und Abnahme, und eingespeister Strom wird ni
+- Zusammen 1.200 W je Adresse oder Wohneinheit
+- Befreit nur von Vorschriften, die Umbauten erfordern
+- Keine pauschalen Verbote; angemessene Auflagen
+- Mieter: 14 Tage, schriftlich, mit Unterlagen
+- Keine Genehmigung, kein Vertrag, keine Gebühr
+- Keine Net-Metering-Gutschrift
+- **Der durchschnittliche Strompreis für Privathaushalte in New Jersey lag laut [U.S. Energy Information Administration](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a) im September 2026 bei 24,64 Cent/kWh (vorläufig), in Utah bei 13,41 Cent.** Die private Website [Plug-In 
+- Die zweite Hürde ist die Zertifizierung. Wir haben kein vollständiges Steckersolar-Set mit unabhängig bestätigter UL-3700-Systemlistung gefunden. APsystems gibt an, sein Mikrowechselrichter EZ1 sei von CSA nach UL 3700 zertifiziert; diese Herstellerangabe konnten wir nicht prüfen.
+- EcoFlows STREAM Ultra ist eine Option mit Speicher, doch bei unserer letzten Prüfung führte die US-Seite von EcoFlow sie als nicht vorrätig, mit Nachlieferung im März 2027, und nannte New Jersey nicht unter den Staaten für die Steckerinstallation.
+- **Möchten Sie Hardware schon vor dem Start vergleichen?** Sehen Sie sich die <a href="/de/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">aktuellen US-Heimbatterie-Empfehlungen für Balkonkraftwerke</a> oder den <a href="/de/balcony-solar/ecoflow-vs-anker-v
+- Der Garden State Balcony Solar Act ist unterzeichnet, gilt aber erst ab 1. März 2027. Bis dahin gelten die aktuellen Anschlussregeln des Netzbetreibers; fragen Sie ihn, bevor Sie etwas einstecken.
+- Nach Inkrafttreten nicht pauschal. Vermieter dürfen es Mietern, die den Strom selbst zahlen, nicht verbieten, und HOAs und Eigentümergemeinschaften nicht an der Außenseite Ihrer Einheit. Angemessene Regeln zu Größe und Platzierung sind zulässig.
+- Jedes Gerät darf höchstens 1.200 W haben, und alle Geräte an einer Anschlussadresse (oder in einer Wohneinheit) zusammen höchstens 1.200 W.
+- Ein Gerät mit höchstens 400 W an der Steckdose ist nur von Vorschriften zu Produktlistung, Elektro- oder Baurecht befreit, die Änderungen an Gebäude, Leitungen oder Sicherungskasten verlangen würden. Die übrigen Installationsregeln gelten weiter. Gehen Sie nicht davon aus, dass die Zertifizierungspf
+- Muss ich meinen Netzbetreiber über Steckersolar informieren?
+- Ab 1. März 2027 verlangt das Gesetz für ein qualifiziertes Gerät keinen Anschlussvertrag, keine Genehmigung und keine Gebühr. Fragen Sie vorher Ihren Netzbetreiber nach den aktuellen Regeln.
+- Liefert Balkonsolar bei Stromausfall weiter Strom?
+- Verlassen Sie sich nicht darauf. Das Gesetz verlangt eine Funktion, die bei Ausfall die Einspeisung ins Netz stoppt. Ob ein System dann noch Geräte versorgt, hängt vom Produkt ab, etwa von einem Akku mit eigenen Steckdosen.
+- Firmada el 1 de septiembre de 2026, vigente desde el 1 de marzo de 2027. La Garden State Balcony Solar Act limita las prohibiciones de HOA y arrendadores, con límite de 1200 W. Respuesta rápida de PromptQuorum.
+- Todavía no. La Garden State Balcony Solar Act de Nueva Jersey (S2368/A4836, P.L.2026, c.82) fue firmada por la gobernadora Mikie Sherrill el 1 de septiembre de 2026 y entra en vigor el 1 de marzo de 2027. Fija un límite de 1200 W, elimina la aprobación y las tarifas de la compañía eléctrica y limita
+- Firmada el 1 de septiembre de 2026; en vigor desde el 1 de marzo de 2027
+- Sin prohibiciones generales de HOA ni arrendadores; los inquilinos que pagan su luz avisan por escrito con 14 días
+- Máximo combinado de 1200 W por domicilio; la exención de 400 W solo cubre normas que exigirían obras
+- La ley está firmada, pero no entra en vigor hasta el 1 de marzo de 2027. Hasta entonces rigen las normas de conexión actuales de tu compañía eléctrica.
+- Un arrendador no puede prohibir el dispositivo a un inquilino que paga la luz. Las HOA y asociaciones de condominios no pueden prohibirlo en el exterior de tu vivienda. Se permiten límites razonables.
+- El máximo combinado es de 1200 W. Con 400 W o menos, solo quedas exento de las normas de instalación que exigirían cambios en el edificio, el cableado o el cuadro eléctrico.
+- No hace falta aprobación, contrato ni tarifa de la compañía eléctrica, y la energía exportada no genera crédito de medición neta.
+- **La ley permite un dispositivo solar enchufable de hasta 1200 vatios por domicilio (por vivienda en edificios multifamiliares) conectado a un tomacorriente estándar de 120 V CA.** El dispositivo queda en tu lado del contador, debe estar listado o certificado según UL 3700 o una norma comparable por
+- **Inquilinos y propietarios quedan protegidos frente a prohibiciones generales.** Un arrendador no puede prohibir el uso a un inquilino que paga la electricidad, incluido un balcón o patio alquilado. Las HOA, asociaciones de condominios y cooperativas no pueden aplicar una prohibición a un dispositi
+- **No necesitas contrato de interconexión, aprobación ni tarifa de la compañía eléctrica, ni permiso municipal para colocarlo o usarlo en una propiedad residencial.** Las obras eléctricas o de construcción, como añadir un enchufe, siguen requiriendo el permiso y la inspección habituales, y la energía
+- 1200 W combinados por domicilio o vivienda
+- Exención solo de normas que exigirían obras
+- Sin prohibiciones generales; límites razonables
+- Inquilinos: 14 días, por escrito, con documentos
+- Sin aprobación, contrato ni tarifa
+- Sin crédito de medición neta
+- **El precio medio de la electricidad residencial en Nueva Jersey fue de 24.64 ¢/kWh en septiembre de 2026 (preliminar), frente a 13.41 ¢ en Utah, según la [Administración de Información Energética de EE. UU.](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)** El sitio priv
+- La certificación es el otro requisito. No encontramos ningún kit enchufable completo con un listado de sistema UL 3700 confirmado de forma independiente. APsystems afirma que su microinversor EZ1 tiene certificación CSA según UL 3700, una afirmación del fabricante que no pudimos verificar.
+- El STREAM Ultra de EcoFlow es una opción con almacenamiento, pero en nuestra última revisión la página estadounidense de EcoFlow lo mostraba agotado, con reposición indicada para marzo de 2027, y no incluía a Nueva Jersey entre sus estados de instalación enchufable.
+- **¿Quieres comparar equipos antes de que empiece la ley?** Consulta las <a href="/es/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendaciones actuales de baterías domésticas en EE. UU. para energía solar de balcón</a> o la <a href="/es/balcony-solar
+- La ley está firmada, pero entra en vigor el 1 de marzo de 2027. Hasta entonces rigen las normas de conexión actuales de tu compañía eléctrica; pregúntale antes de enchufar nada.
+- No con una prohibición general una vez vigente la ley. El arrendador no puede prohibirlo a inquilinos que pagan la luz, y las HOA y asociaciones de condominios no pueden prohibirlo en el exterior de tu vivienda. Se permiten reglas razonables de tamaño y ubicación.
+- Cada dispositivo puede tener como máximo 1200 W, y todos los de un mismo domicilio (o vivienda) juntos no pueden superar 1200 W.
+- ¿Qué cambia realmente la exención de 400 W?
+- Un dispositivo de 400 W o menos en el enchufe queda exento solo de las disposiciones de listado, código eléctrico o de construcción que exigirían cambios en el edificio, el cableado o el cuadro. Las demás reglas de instalación siguen aplicando. No des por hecho que elimina la certificación.
+- ¿Tengo que avisar a mi compañía eléctrica?
+- Desde el 1 de marzo de 2027 la ley no exige contrato de interconexión, aprobación ni tarifa para un dispositivo que cumpla. Antes de esa fecha, pregunta a tu compañía qué exige actualmente.
+- ¿La energía solar de balcón me dará luz en un apagón?
+- No cuentes con ello. La ley exige una función que impida exportar a la red durante un corte. Que el sistema siga alimentando aparatos depende del producto, por ejemplo una batería con sus propias tomas.
+- Signée le 1er septembre 2026, en vigueur le 1er mars 2027. Le Garden State Balcony Solar Act limite les interdictions des copropriétés et bailleurs, plafond de 1 200 W. Réponse rapide de PromptQuorum.
+- Pas encore. Le Garden State Balcony Solar Act du New Jersey (S2368/A4836, P.L.2026, c.82) a été signé par la gouverneure Mikie Sherrill le 1er septembre 2026 et entre en vigueur le 1er mars 2027. Il plafonne à 1 200 W, supprime l\'accord et les frais du fournisseur d\'électricité et limite les inter
+- Signé le 1er septembre 2026, en vigueur le 1er mars 2027
+- Pas d\'interdiction générale par les copropriétés ou bailleurs ; les locataires qui paient leur électricité préviennent par écrit 14 jours avant
+- 1 200 W cumulés par adresse ; l\'exemption à 400 W ne vise que les règles imposant des travaux
+- La loi est signée mais n\'entre en vigueur que le 1er mars 2027. D\'ici là, les règles de raccordement actuelles de votre fournisseur s\'appliquent.
+- Un bailleur ne peut pas interdire l\'appareil à un locataire qui paie l\'électricité. Les copropriétés ne peuvent pas l\'interdire à l\'extérieur de votre logement. Des limites raisonnables restent possibles.
+- Le plafond cumulé est de 1 200 W. À 400 W ou moins, vous êtes exempté seulement des règles qui imposeraient de modifier le bâtiment, le câblage ou le tableau électrique.
+- Aucun accord, contrat ou frais du fournisseur n\'est requis, et l\'électricité injectée ne donne pas droit au net-metering.
+- **La loi autorise un appareil solaire enfichable jusqu\'à 1 200 watts par adresse (par logement dans un immeuble multifamilial) sur une prise standard 120 V CA.** L\'appareil se place côté client du compteur, doit être listé ou certifié selon UL 3700 ou une norme comparable par un laboratoire reconn
+- **Locataires et copropriétaires sont protégés contre les interdictions générales.** Un bailleur ne peut pas interdire l\'usage à un locataire qui paie l\'électricité, y compris sur un balcon ou une terrasse loués. Les copropriétés, associations de condominiums et coopératives ne peuvent pas applique
+- **Il n\'y a ni contrat de raccordement, ni accord, ni frais du fournisseur, ni permis municipal pour poser ou utiliser l\'appareil sur un bien résidentiel.** Les travaux électriques ou de construction, comme l\'ajout d\'une prise, exigent toujours le permis et le contrôle habituels, et l\'électricit
+- 1 200 W cumulés par adresse ou logement
+- Exemption limitée aux règles imposant des travaux
+- Pas d\'interdiction générale ; limites raisonnables
+- Locataires : 14 jours, par écrit, avec documents
+- Fournisseur d\'électricité
+- Ni accord, ni contrat, ni frais
+- Pas de crédit de net-metering
+- **Le prix moyen de l\'électricité résidentielle dans le New Jersey était de 24,64 ¢/kWh en septembre 2026 (provisoire), contre 13,41 ¢ dans l\'Utah, selon l\'[agence américaine d\'information sur l\'énergie (EIA)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a).** Le site
+- La certification est l\'autre condition. Nous n\'avons trouvé aucun kit enfichable complet avec un listage système UL 3700 confirmé de manière indépendante. APsystems indique que son micro-onduleur EZ1 est certifié CSA selon UL 3700, une affirmation du fabricant que nous n\'avons pas pu vérifier.
+- Le STREAM Ultra d\'EcoFlow est une option avec stockage, mais lors de notre dernière vérification la page américaine d\'EcoFlow l\'affichait en rupture de stock, avec un réapprovisionnement annoncé pour mars 2027, et ne citait pas le New Jersey parmi ses États d\'installation enfichable.
+- **Envie de comparer le matériel avant l\'entrée en vigueur ?** Consultez les <a href="/fr/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">meilleures batteries domestiques américaines actuelles pour le solaire de balcon</a> ou la <a href="/fr/balcony-solar/
+- La loi est signée mais n\'entre en vigueur que le 1er mars 2027. D\'ici là, les règles de raccordement actuelles de votre fournisseur s\'appliquent : demandez-lui avant de brancher quoi que ce soit.
+- Pas par une interdiction générale une fois la loi en vigueur. Le bailleur ne peut pas l\'interdire à un locataire qui paie l\'électricité, et les copropriétés ne peuvent pas l\'interdire à l\'extérieur de votre logement. Des règles raisonnables de taille et d\'emplacement sont permises.
+- Chaque appareil est limité à 1 200 W, et tous les appareils d\'une même adresse (ou d\'un même logement) ne peuvent pas dépasser 1 200 W au total.
+- Que change concrètement l\'exemption à 400 W ?
+- Un appareil de 400 W ou moins à la prise est exempté uniquement des dispositions de listage, de code électrique ou de construction qui imposeraient de modifier le bâtiment, le câblage ou le tableau. Les autres règles d\'installation restent applicables. Ne supposez pas qu\'elle supprime la certifica
+- Dois-je prévenir mon fournisseur d\'électricité ?
+- À partir du 1er mars 2027, la loi n\'exige ni contrat de raccordement, ni accord, ni frais pour un appareil conforme. Avant cette date, demandez à votre fournisseur ses règles actuelles.
+- Le solaire de balcon fournit-il du courant pendant une coupure ?
+- N\'y comptez pas. La loi impose une fonction qui empêche l\'injection dans le réseau pendant une coupure. La capacité à alimenter encore des appareils dépend du produit, par exemple une batterie avec ses propres prises.
+- 2026年9月1日に署名され、2027年3月1日に施行されます。Garden State Balcony Solar ActはHOAと家主による禁止を制限し、上限は1,200Wです。PromptQuorumによるクイックアンサー。
+- まだです。ニュージャージー州のGarden State Balcony Solar Act（S2368/A4836、P.L.2026, c.82）は2026年9月1日にミキー・シェリル知事が署名し、2027年3月1日に施行されます。上限は1,200Wで、電力会社の承認と手数料は不要となり、家主やHOAによる禁止は制限されます。
+- 2026年9月1日に署名、2027年3月1日に施行
+- HOAや家主の一律禁止は不可。電気代を自分で払う賃借人は14日前までに書面で通知
+- 住所ごとの合計上限は1,200W。400Wの適用除外は改修が必要になる規定のみが対象
+- 法律は署名済みですが、施行は2027年3月1日です。それまでは電力会社の現行の接続ルールが適用されます。
+- 家主は、電気代を払う賃借人の利用を禁止できません。HOAやコンドミニアム組合も住戸の外側への設置を禁止できません。合理的な制限は認められます。
+- 合計の上限は1,200Wです。400W以下で除外されるのは、建物・配線・分電盤の改修が必要になる設置規定だけです。
+- 電力会社の承認・契約・手数料は不要ですが、系統へ送った電力にネットメータリングの控除はありません。
+- **この法律は、標準の120V ACコンセントに接続する1,200W以下のプラグイン式ソーラー機器を、住所ごと（集合住宅では住戸ごと）に認めます。** 機器はメーターの需要家側に置き、全米で認定された試験機関によるUL 3700または同等規格のリスティングか認証が必要で、停電時には系統への送電を止めなければなりません。施行は2027年3月1日で、公益事業委員会の準備期間が確保されています。
+- **賃借人と住戸所有者は一律禁止から保護されます。** 家主は、電気料金を支払う賃借人が、賃借中のバルコニーやパティオを含む賃借部分で使うことを禁止できません。HOA、コンドミニアム組合、住宅協同組合は、所有者や賃借人の住戸の外側にある機器を禁じる規定を適用できません。大きさ・位置・取り付け方法の合理的なルールは認められます。賃借人は、書類と設置予定場所を添えて14日以上前に書面で通知します。所有者の方は組合の規約を確認してください。機器による損害は賃借人の責任で、家主や組合は過失のある設置・使用について補償を求められます。<a href="/ja/prompt-bites/is-balcon
+- **電力会社との連系契約、承認、手数料は不要で、住宅への設置・使用に自治体の許可も要りません。** ただしコンセント増設などの電気・建築工事には通常どおり許可と検査が必要で、送電分にネットメータリングの控除はありません。[法案本文（第3版）](https://pub.njleg.gov/Bills/2026/S2500/2368_R3.HTM)と[知事の署名発表](https://www.nj.gov/governor/news/2026/approved/20260901a.shtml)をご確認ください。これは一般的な情報であり、法律や電気工事の助言ではありません。
+- **[米国エネルギー情報局（EIA）](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)によると、2026年9月のニュージャージー州の住宅用電気料金は平均24.64セント/kWh（速報値）、ユタ州は13.41セントでした。** 民間サイトの[Plug-In Solar US](https://pluginsolarus.com/learn/new-jersey-s2368-garden-state-balcony-solar-act)は、800Wシステムの発電量を年間約1,094kWhと推定し
+- もう一つの条件は認証です。UL 3700のシステムリスティングが第三者に確認された完成品キットは見つかりませんでした。APsystemsはマイクロインバーターEZ1がCSAによるUL 3700認証を取得したと述べていますが、このメーカーの説明は確認できていません。
+- EcoFlowのSTREAM Ultraは蓄電池を含む選択肢ですが、当社の直近の確認では、EcoFlowの米国ページは在庫切れ（再入荷は2027年3月）と表示しており、プラグイン設置の対象州にニュージャージー州を挙げていません。
+- **施行前に製品を比べたい方へ。** <a href="/ja/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">バルコニーソーラー向け米国家庭用蓄電池の最新おすすめ</a>や<a href="/ja/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow・Anker・Zendureのエコシステム比較</a>をご覧く
+- 法律は署名済みですが、施行は2027年3月1日です。それまでは電力会社の現行の接続ルールが適用されるため、接続する前に確認してください。
+- ニュージャージー州でHOAや家主はバルコニーソーラーを禁止できますか？
+- 施行後は一律禁止できません。家主は電気代を払う賃借人の利用を禁止できず、HOAやコンドミニアム組合は住戸の外側への設置を禁止できません。大きさや位置の合理的なルールは認められます。
+- 1台あたり最大1,200Wで、同じ住所（または住戸）のすべての機器を合わせても1,200Wを超えられません。
+- コンセントへの出力が400W以下の機器は、建物・配線・分電盤の改修が必要になる製品リスティング、電気規程、建築規程の条項のみが除外されます。その他の設置ルールは適用されます。認証が不要になるとは考えないでください。
+- 2027年3月1日以降、要件を満たす機器には連系契約、承認、手数料は不要です。それ以前は、現在のルールを電力会社に確認してください。
+- 当てにしないでください。法律は停電時に系統への送電を止める機能を求めています。機器に給電し続けられるかは製品次第で、たとえば専用コンセントを持つ蓄電池などがあります。
+- 已于2026年9月1日签署，2027年3月1日生效。《花园州阳台太阳能法案》限制业主协会和房东的禁令,功率上限1,200瓦。PromptQuorum为您解答。
+- 还没有。新泽西州《花园州阳台太阳能法案》(S2368/A4836，P.L.2026, c.82) 由州长米基·谢里尔于2026年9月1日签署，2027年3月1日生效。它设定1,200瓦上限，取消电力公司的审批和费用，并限制房东和业主协会的禁令。
+- 房东和业主协会不得一律禁止；自付电费的租户须提前14天书面通知
+- 每个地址合计上限1,200瓦；400瓦豁免只针对需要改造房屋的规定
+- 法案已签署，但2027年3月1日才生效。在此之前适用电力公司现行的接入规定。
+- 房东不得禁止自付电费的租户使用；业主协会和公寓协会不得禁止在住户房屋外部安装。合理限制仍然允许。
+- 合计上限为1,200瓦。400瓦及以下的设备，只豁免那些会要求改动建筑、线路或配电箱的安装规定。
+- 无需电力公司审批、协议或费用，向电网输出的电力也没有净计量抵扣。
+- **法案允许每个用电地址（多户住宅按每个居住单元）使用不超过1,200瓦、接入标准120V交流插座的插电式太阳能设备。** 设备须位于电表的用户侧，并由全国认可的测试实验室按UL 3700或同等标准列名或认证，停电时必须停止向电网输电。法案于2027年3月1日生效，以便公共事业委员会落实实施。
+- **租户和房屋业主受到保护，不会被一律禁止。** 房东不得禁止自付电费的租户在租赁空间内使用，包括租赁的阳台或露台。业主协会、公寓协会和合作社不得对业主或租户房屋外部的设备执行禁令。关于尺寸、位置和固定方式的合理规定仍然允许。租户须至少提前14天书面通知，并附文件和拟安装位置；如果您是业主，请查看协会章程。设备造成的损坏由租户负责，房东或协会可要求对疏忽安装或使用作出赔偿保证。<a href="/zh/prompt-bites/is-balcony-solar-legal-maine" class="text-primary hover:underline">缅因州</a>也按功率划分，但门槛
+- **无需与电力公司签订并网协议、无需审批或缴费，在住宅上放置或使用也无需市政许可。** 但增设插座等电气或建筑工程仍需常规许可和检查，向电网输出的电力没有净计量抵扣。请参阅[法案文本（第三次印刷版）](https://pub.njleg.gov/Bills/2026/S2500/2368_R3.HTM)和[州长签署公告](https://www.nj.gov/governor/news/2026/approved/20260901a.shtml)。以上为一般信息，不构成法律或电气建议。
+- **据[美国能源信息署(EIA)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)，2026年9月新泽西州住宅平均电价为每千瓦时24.64美分（初步数据），犹他州为13.41美分。** 民间网站[Plug-In Solar US](https://pluginsolarus.com/learn/new-jersey-s2368-garden-state-balcony-solar-act)估计800瓦系统年发电约1,094千瓦时。若全部自用，按EIA电价约合每年270美元（本站计算；Prom
+- 另一道门槛是认证。我们未发现任何经独立确认、取得UL 3700系统列名的完整插电套件。APsystems称其微型逆变器EZ1已获得CSA按UL 3700的认证，这是厂商说法，我们未能核实。
+- EcoFlow的STREAM Ultra是带储能的选择，但在本站最近一次核查时，EcoFlow美国页面显示缺货，补货时间标为2027年3月，且未将新泽西州列入插电安装州。
+- **想在法案生效前比较硬件？** 请参阅<a href="/zh/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">当前美国阳台太阳能家用电池推荐</a>或<a href="/zh/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow、Anker与Zendure生态系统对比</a>。这些只是普通产品链接，并不代表任
+- 法案已签署，但2027年3月1日才生效。在此之前适用电力公司现行的接入规定，接入任何设备前请先咨询。
+- 法案生效后不能一律禁止。房东不得禁止自付电费的租户使用，业主协会和公寓协会不得禁止在您房屋外部安装。关于尺寸和位置的合理规定是允许的。
+- 单台设备最多1,200瓦，同一用电地址（或居住单元）的所有设备合计也不得超过1,200瓦。
+- 插座输出400瓦及以下的设备，只豁免产品列名、电气规范或建筑规范中会要求改动建筑、线路或配电箱的条款。其他安装规定仍然适用。不要认为它取消了认证要求。
+- 自2027年3月1日起，符合条件的设备无需并网协议、审批或费用。在此之前，请向电力公司询问现行规定。
+- 不要指望。法案要求设备具备停电时停止向电网输电的功能。能否继续给电器供电取决于产品，例如带独立插座的电池。
+- Sancionada em 1º de setembro de 2026, em vigor a partir de 1º de março de 2027. A Garden State Balcony Solar Act restringe proibições de HOAs e locadores, limite de 1.200 W. Resposta rápida da PromptQuorum.
+- Ainda não. A Garden State Balcony Solar Act de Nova Jersey (S2368/A4836, P.L.2026, c.82) foi sancionada pela governadora Mikie Sherrill em 1º de setembro de 2026 e entra em vigor em 1º de março de 2027. Ela limita a 1.200 W, dispensa aprovação e taxas da distribuidora e restringe proibições de locad
+- Sancionada em 1º de setembro de 2026; vale a partir de 1º de março de 2027
+- Sem proibição geral de HOA ou locador; inquilino que paga a luz avisa por escrito com 14 dias
+- Teto somado de 1.200 W por endereço; a isenção de 400 W só abrange regras que exigiriam obras
+- A lei foi sancionada, mas só vale a partir de 1º de março de 2027. Até lá, valem as regras atuais de conexão da sua distribuidora.
+- O locador não pode proibir o aparelho a um inquilino que paga a energia. HOAs e associações de condomínio não podem proibi-lo na área externa da sua unidade. Limites razoáveis são permitidos.
+- O teto somado é de 1.200 W. Com 400 W ou menos, a isenção vale só para regras de instalação que exigiriam mudar o prédio, a fiação ou o quadro elétrico.
+- Não há aprovação, contrato nem taxa da distribuidora, e a energia exportada não gera crédito de net metering.
+- **A lei permite um aparelho solar plug-in de até 1.200 watts por endereço (por unidade em prédios multifamiliares), ligado a uma tomada padrão de 120 V CA.** Ele fica do lado do cliente no medidor, precisa ser listado ou certificado conforme a UL 3700 ou norma comparável por um laboratório reconheci
+- **Inquilinos e proprietários ficam protegidos contra proibições gerais.** O locador não pode proibir o uso por um inquilino que paga a energia, inclusive em varanda ou pátio alugado. HOAs, associações de condomínio e cooperativas não podem aplicar proibição a um aparelho na parte externa da unidade 
+- **Não é preciso contrato de interconexão, aprovação ou taxa da distribuidora, nem licença municipal para colocar ou usar o aparelho em imóvel residencial.** Obras elétricas ou de construção, como instalar uma tomada, continuam exigindo licença e inspeção, e a energia exportada não gera crédito de ne
+- 1.200 W somados por endereço ou unidade
+- Isenção só de regras que exigiriam obras
+- Sem proibição geral; limites razoáveis
+- Inquilino: 14 dias, por escrito, com documentos
+- Sem aprovação, contrato ou taxa
+- Sem crédito de net metering
+- **O preço médio da energia residencial em Nova Jersey foi de 24,64 ¢/kWh em setembro de 2026 (preliminar), contra 13,41 ¢ em Utah, segundo a [Administração de Informação de Energia dos EUA](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a).** O site privado [Plug-In Solar U
+- A certificação é o outro requisito. Não encontramos nenhum kit plug-in completo com listagem de sistema UL 3700 confirmada de forma independente. A APsystems afirma que seu microinversor EZ1 tem certificação CSA conforme a UL 3700, alegação do fabricante que não conseguimos verificar.
+- O STREAM Ultra da EcoFlow é uma opção com armazenamento, mas na nossa última verificação a página da EcoFlow nos EUA o mostrava fora de estoque, com reposição indicada para março de 2027, e não citava Nova Jersey entre os estados de instalação plug-in.
+- **Quer comparar equipamentos antes de a lei começar?** Veja as <a href="/pt/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">recomendações atuais de baterias domésticas nos EUA para energia solar de varanda</a> ou a <a href="/pt/balcony-solar/ecoflow-vs-ank
+- A lei foi sancionada, mas vale a partir de 1º de março de 2027. Até lá, valem as regras atuais de conexão da distribuidora; consulte-a antes de ligar qualquer coisa.
+- Não com uma proibição geral depois que a lei valer. O locador não pode proibir inquilinos que pagam a energia, e HOAs e associações de condomínio não podem proibir na parte externa da sua unidade. Regras razoáveis de tamanho e posição são permitidas.
+- Cada aparelho pode ter no máximo 1.200 W, e todos os aparelhos de um mesmo endereço (ou unidade) juntos não podem passar de 1.200 W.
+- O que a isenção de 400 W muda de fato?
+- Um aparelho de 400 W ou menos na tomada fica isento apenas de exigências de listagem, código elétrico ou de obras que obrigariam a alterar o prédio, a fiação ou o quadro. As demais regras de instalação continuam valendo. Não presuma que ela dispensa a certificação.
+- Preciso avisar a distribuidora?
+- A partir de 1º de março de 2027 a lei não exige contrato de interconexão, aprovação ou taxa para um aparelho qualificado. Antes disso, pergunte à distribuidora quais são as regras atuais.
+- A energia solar de varanda funciona durante um apagão?
+- Não conte com isso. A lei exige um recurso que impeça a exportação para a rede durante a falta de energia. Se o sistema ainda alimenta aparelhos depende do produto, por exemplo uma bateria com tomadas próprias.
+- تم التوقيع في 1 سبتمبر 2026، ويسري اعتبارًا من 1 مارس 2027. يقيّد قانون Garden State Balcony Solar Act حظر جمعيات الملاك والملاك المؤجرين، بحد أقصى 1,200 واط. إجابة سريعة من PromptQuorum.
+- ليس بعد. وقّعت الحاكمة ميكي شيريل قانون Garden State Balcony Solar Act في نيوجيرسي (S2368/A4836، P.L.2026, c.82) في 1 سبتمبر 2026، ويسري من 1 مارس 2027. يضع حدًا أقصى 1,200 واط، ويلغي موافقة شركة الكهرباء ورسومها، ويقيّد حظر الملاك المؤجرين وجمعيات الملاك.
+- وُقّع في 1 سبتمبر 2026 ويسري من 1 مارس 2027
+- لا حظر شامل من جمعيات الملاك أو المؤجرين، والمستأجر الذي يدفع فاتورة الكهرباء يُشعر كتابيًا قبل 14 يومًا
+- الحد الإجمالي 1,200 واط لكل عنوان، وإعفاء 400 واط يقتصر على أحكام تستلزم تعديلات
+- القانون موقَّع لكنه لا يسري إلا من 1 مارس 2027. وحتى ذلك الحين تسري قواعد التوصيل الحالية لدى شركة الكهرباء.
+- لا يحق للمؤجر حظر الجهاز على مستأجر يدفع فاتورة الكهرباء، ولا يحق لجمعيات الملاك حظره على الجزء الخارجي من وحدتك. القيود المعقولة مسموحة.
+- الحد الإجمالي 1,200 واط. وعند 400 واط أو أقل يقتصر الإعفاء على أحكام التركيب التي تستلزم تغيير المبنى أو الأسلاك أو لوحة الكهرباء.
+- لا حاجة إلى موافقة أو اتفاقية أو رسوم من شركة الكهرباء، ولا يوجد رصيد قياس صافٍ للكهرباء المُصدَّرة.
+- **يسمح القانون بجهاز شمسي يعمل بالقابس بقدرة لا تتجاوز 1,200 واط لكل عنوان خدمة (ولكل وحدة سكنية في المباني متعددة الأسر) على مقبس قياسي 120V AC.** يوضع الجهاز في جهة المشترك من العداد، ويجب أن يكون مدرجًا أو معتمدًا وفق UL 3700 أو معيار مماثل لدى مختبر اختبار معترف به على المستوى الوطني، وأن يتوقف 
+- **المستأجرون ومالكو الوحدات محميون من الحظر الشامل.** لا يحق للمؤجر منع مستأجر يدفع فاتورة الكهرباء من استخدام الجهاز داخل العين المؤجرة، بما فيها شرفة أو فناء مستأجر. ولا يحق لجمعيات الملاك وجمعيات الشقق والتعاونيات تطبيق حظر على جهاز في الجزء الخارجي من وحدة المالك أو المستأجر. وتبقى القواعد المعق
+- **لا يلزم اتفاق ربط أو موافقة أو رسوم من شركة الكهرباء، ولا تصريح بلدي لوضع الجهاز أو استخدامه في عقار سكني.** أما الأعمال الكهربائية أو الإنشائية، مثل إضافة مقبس، فتحتاج إلى التصريح والفحص المعتادين، ولا يوجد رصيد قياس صافٍ للكهرباء المُصدَّرة. اقرأ [نص المشروع (الطبعة الثالثة)](https://pub.njleg.g
+- 1,200 واط إجمالًا لكل عنوان أو وحدة
+- إعفاء من أحكام تستلزم تعديلات فقط
+- لا حظر شامل، والقيود المعقولة مسموحة
+- المستأجر: 14 يومًا كتابيًا مع الوثائق
+- بلا موافقة أو اتفاقية أو رسوم
+- **بلغ متوسط سعر الكهرباء السكنية في نيوجيرسي 24.64 سنتًا لكل كيلوواط ساعة في سبتمبر 2026 (بيانات أولية) مقابل 13.41 سنتًا في يوتا، بحسب [إدارة معلومات الطاقة الأمريكية](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a).** ويقدّر موقع [Plug-In Solar US](https://pluginsolarus
+- الاعتماد هو الشرط الآخر. لم نعثر على أي مجموعة كاملة تعمل بالقابس ولها إدراج نظام UL 3700 مؤكد بشكل مستقل. وتذكر APsystems أن عاكسها المصغر EZ1 معتمد من CSA وفق UL 3700، وهو ادعاء من الشركة لم نتمكن من التحقق منه.
+- يمثل EcoFlow STREAM Ultra خيارًا مع تخزين، لكن عند آخر تحقق لنا أظهرته صفحة EcoFlow الأمريكية غير متوفر مع ذكر إعادة التوفير في مارس 2027، ولم تذكر نيوجيرسي ضمن ولايات التركيب بالقابس.
+- **هل تريد مقارنة الأجهزة قبل بدء سريان القانون؟** اطّلع على <a href="/ar/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">أفضل بطاريات المنازل الأمريكية الحالية للطاقة الشمسية للشرفات</a> أو <a href="/ar/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-sol
+- القانون موقَّع لكنه يسري من 1 مارس 2027. وحتى ذلك الحين تسري قواعد التوصيل الحالية، فاسأل شركة الكهرباء قبل توصيل أي جهاز.
+- ليس بحظر شامل بعد سريان القانون. لا يحق للمؤجر منع مستأجر يدفع فاتورة الكهرباء، ولا لجمعيات الملاك حظره على الجزء الخارجي من وحدتك. القواعد المعقولة للحجم والموضع مسموحة.
+- لا يتجاوز الجهاز الواحد 1,200 واط، ولا يتجاوز مجموع الأجهزة في العنوان الواحد (أو الوحدة) 1,200 واط.
+- الجهاز الذي لا تتجاوز قدرته 400 واط عند المقبس يُعفى فقط من أحكام الإدراج أو الكود الكهربائي أو كود البناء التي تستلزم تغيير المبنى أو الأسلاك أو اللوحة. وتبقى قواعد التركيب الأخرى سارية. لا تفترض أنه يلغي شرط الاعتماد.
+- هل يجب إبلاغ شركة الكهرباء؟
+- من 1 مارس 2027 لا يشترط القانون اتفاق ربط أو موافقة أو رسومًا لجهاز مستوفٍ للشروط. وقبل ذلك اسأل شركة الكهرباء عن قواعدها الحالية.
+- هل توفر الطاقة الشمسية للشرفات الكهرباء أثناء الانقطاع؟
+- لا تعتمد على ذلك. يشترط القانون خاصية توقف التصدير إلى الشبكة أثناء الانقطاع. وقدرة النظام على تشغيل الأجهزة تعتمد على المنتج، مثل بطارية لها مقابس خاصة.
+- 2026년 9월 1일 서명, 2027년 3월 1일 시행. Garden State Balcony Solar Act는 HOA와 임대인의 금지를 제한하며 상한은 1,200W입니다. PromptQuorum의 빠른 답변입니다.
+- 아직 아닙니다. 뉴저지주 Garden State Balcony Solar Act(S2368/A4836, P.L.2026, c.82)는 2026년 9월 1일 미키 셰릴 주지사가 서명했으며 2027년 3월 1일부터 시행됩니다. 상한은 1,200W이며 전력회사의 승인과 수수료가 없어지고, 임대인과 HOA의 금지는 제한됩니다.
+- 2026년 9월 1일 서명, 2027년 3월 1일 시행
+- HOA·임대인의 일괄 금지 불가, 전기요금을 내는 세입자는 14일 전 서면 통지
+- 주소당 합산 상한 1,200W, 400W 면제는 개조가 필요한 규정에만 해당
+- 법은 서명되었지만 2027년 3월 1일부터 시행됩니다. 그전까지는 전력회사의 현행 접속 규정이 적용됩니다.
+- 임대인은 전기요금을 내는 세입자의 사용을 금지할 수 없습니다. HOA와 콘도 협회는 세대 외부 설치를 금지할 수 없습니다. 합리적인 제한은 허용됩니다.
+- 합산 상한은 1,200W입니다. 400W 이하 기기는 건물·배선·분전반 변경을 요구하는 설치 규정에서만 면제됩니다.
+- 전력회사의 승인·계약·수수료는 필요 없으며, 계통으로 보낸 전력에는 넷미터링 크레딧이 없습니다.
+- **이 법은 표준 120V AC 콘센트에 연결하는 1,200W 이하의 플러그인 태양광 기기를 주소당(다세대 주택은 세대당) 허용합니다.** 기기는 계량기의 고객 쪽에 설치하며, 전국적으로 인정된 시험기관의 UL 3700 또는 이에 준하는 기준 등재나 인증이 필요하고, 정전 시 계통 송전을 멈춰야 합니다. 2027년 3월 1일부터 시행되어 공공사업위원회가 준비할 시간을 갖습니다.
+- **세입자와 세대 소유자는 일괄 금지로부터 보호받습니다.** 임대인은 전기요금을 내는 세입자가 임대한 발코니나 파티오를 포함한 임차 공간에서 사용하는 것을 금지할 수 없습니다. HOA, 콘도 협회, 주택조합은 소유자나 세입자 세대 외부의 기기에 금지 규정을 적용할 수 없습니다. 크기, 위치, 고정 방식에 관한 합리적인 규칙은 허용됩니다. 세입자는 서류와 설치 예정 위치를 첨부해 최소 14일 전에 서면으로 통지해야 하며, 소유자는 협회 규약을 확인하시기 바랍니다. 기기로 인한 손해는 세입자 책임이며, 임대인이나 협회는 과실 설치·사용
+- **전력회사와의 계통연계 계약, 승인, 수수료는 필요 없으며, 주거용 부동산에 설치·사용할 때 지방자치단체 허가도 필요 없습니다.** 다만 콘센트 증설 같은 전기·건축 공사는 통상적인 허가와 검사가 필요하고, 계통 송전분에는 넷미터링 크레딧이 없습니다. [법안 원문(3차 인쇄본)](https://pub.njleg.gov/Bills/2026/S2500/2368_R3.HTM)과 [주지사 서명 발표](https://www.nj.gov/governor/news/2026/approved/20260901a.shtml)를 확인하십시오. 일반 정
+- **[미국 에너지정보청(EIA)](https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a)에 따르면 2026년 9월 뉴저지주 주거용 전기 요금은 평균 kWh당 24.64센트(잠정치), 유타주는 13.41센트였습니다.** 민간 사이트 [Plug-In Solar US](https://pluginsolarus.com/learn/new-jersey-s2368-garden-state-balcony-solar-act)는 800W 시스템의 연간 발전량을 약 1,094
+- 또 다른 관문은 인증입니다. UL 3700 시스템 등재가 독립적으로 확인된 완제품 키트는 찾지 못했습니다. APsystems는 마이크로인버터 EZ1이 CSA의 UL 3700 인증을 받았다고 밝히고 있으나, 이 제조사 주장은 확인하지 못했습니다.
+- EcoFlow의 STREAM Ultra는 저장장치를 포함한 선택지이지만, 마지막 확인 시점에 EcoFlow 미국 페이지는 품절(재입고 2027년 3월)로 표시했고 플러그인 설치 대상 주에 뉴저지주를 넣지 않았습니다.
+- **시행 전에 제품을 비교하고 싶으신가요?** <a href="/ko/balcony-solar/best-balcony-solar-home-battery-us-2026" class="text-primary hover:underline">발코니 태양광용 미국 홈 배터리 최신 추천 제품</a> 또는 <a href="/ko/balcony-solar/ecoflow-vs-anker-vs-zendure-balcony-solar" class="text-primary hover:underline">EcoFlow, Anker, Zendure 생태계 
+- 법은 서명되었지만 2027년 3월 1일부터 시행됩니다. 그전까지는 전력회사의 현행 접속 규정이 적용되므로 연결하기 전에 문의하십시오.
+- 시행 후에는 일괄 금지할 수 없습니다. 임대인은 전기요금을 내는 세입자의 사용을 금지할 수 없고, HOA와 콘도 협회는 세대 외부 설치를 금지할 수 없습니다. 크기와 위치에 관한 합리적인 규칙은 허용됩니다.
+- 기기 1대는 최대 1,200W이며, 한 주소(또는 세대)의 모든 기기 합계도 1,200W를 넘을 수 없습니다.
+- 콘센트 출력 400W 이하 기기는 건물, 배선, 분전반 변경을 요구하는 제품 등재·전기 규정·건축 규정 조항에서만 면제됩니다. 다른 설치 규정은 계속 적용됩니다. 인증 요건이 없어진다고 가정하지 마십시오.
+- 2027년 3월 1일부터 요건을 충족하는 기기에는 계통연계 계약, 승인, 수수료가 필요 없습니다. 그전에는 전력회사에 현행 규정을 문의하십시오.
+- 정전 때도 발코니 태양광으로 전기를 쓸 수 있습니까?
+- 기대하지 마십시오. 법은 정전 시 계통 송전을 멈추는 기능을 요구합니다. 가전에 계속 전력을 공급할 수 있는지는 제품에 따라 다르며, 예를 들어 자체 콘센트가 있는 배터리가 있습니다.

@@ -1136,61 +1136,61 @@
   {
     "lang": "en",
     "title": "AI-Powered Research: Tools, Hallucination Rates, and Verification Workflows",
-    "excerpt": "Reduce literature review from weeks to hours. Detect hallucinations (9.2%), verify citations with Elicit, Consensus, scite.ai. Master research workflows.",
+    "excerpt": "No AI guarantees real citations. Compare Elicit, Consensus, scite.ai and citation checkers, see measured hallucination rates and verify every source.",
     "publishDate": "2026-03-23",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/prompt-engineering/ai-powered-research",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "de",
     "title": "KI-gestützte Forschung: Tools, Halluzinations-Quoten und Verifikations-Workflows",
-    "excerpt": "Literaturrecherche in Stunden mit Elicit, Consensus und scite.ai reduzieren. Halluzinationen (9,2%) erkennen, Zitate überprüfen und Workflows meistern.",
+    "excerpt": "Keine KI garantiert echte Zitate. Elicit, Consensus, scite.ai und Zitatprüfer im Vergleich, gemessene Halluzinationsraten und wie Sie Quellen prüfen.",
     "publishDate": "2026-03-23",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-engineering/ai-powered-research",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "fr",
     "title": "Recherche Assistée par IA : Outils, Taux d'Hallucination et Workflows de Vérification",
-    "excerpt": "Synthèse en heures au lieu de semaines avec Elicit, Consensus, scite.ai. Détectez hallucinations (9,2%), vérifiez citations modèles, maîtrisez workflows.",
+    "excerpt": "Aucune IA ne garantit des citations réelles. Comparez Elicit, Consensus, scite.ai et les vérificateurs, les taux d'hallucination et contrôlez les sources.",
     "publishDate": "2026-03-23",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-engineering/ai-powered-research",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ja",
     "title": "AI駆動型研究：ツール、幻想率、検証ワークフロー",
-    "excerpt": "Elicit、Consensus、scite.aiを活用して複数週間かかる複雑な学術文献調査を数時間に短縮することが可能です。9.2%幻想率検出、マルチモデル検証、研究ワークフロー。",
+    "excerpt": "本物の引用を保証するAIはありません。Elicit、Consensus、scite.ai、引用チェッカーを比較し、実測の幻想率と出典の確認方法を解説します。",
     "publishDate": "2026-03-23",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-engineering/ai-powered-research",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "zh",
     "title": "AI研究：工具、幻想率和验证工作流",
-    "excerpt": "用Elicit、Consensus、scite.ai等工具将文献综述从数周缩至数小时。掌握9.2%幻想率检测、多模型相互验证和研究工作流程。",
+    "excerpt": "没有任何AI能保证引用真实。对比Elicit、Consensus、scite.ai和引用核查工具，了解实测幻想率，并学会逐条核实来源。",
     "publishDate": "2026-03-23",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-engineering/ai-powered-research",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "es",
     "title": "Investigación con IA: Herramientas, Tasas de Alucinaciones y Flujos de Verificación",
-    "excerpt": "Reduce la revisión bibliográfica de semanas a horas. Detecta alucinaciones (9,2 %) y verifica citas con Elicit, Consensus y scite.ai. Flujos con IA.",
+    "excerpt": "Ninguna IA garantiza citas reales. Compara Elicit, Consensus, scite.ai y verificadores, consulta tasas de alucinación medidas y revisa cada fuente.",
     "publishDate": "2026-03-23",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-engineering/ai-powered-research",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "pt",
     "title": "Pesquisa com IA: Ferramentas, Taxas de Alucinação e Fluxos de Verificação",
-    "excerpt": "Reduza a revisão bibliográfica de semanas para horas. Detecte alucinações (9,2%) e verifique citações com Elicit, Consensus e scite.ai. Fluxos com IA.",
+    "excerpt": "Nenhuma IA garante citações reais. Compare Elicit, Consensus, scite.ai e verificadores, veja taxas de alucinação medidas e confira cada fonte.",
     "publishDate": "2026-03-23",
     "dateModified": "2026-03-23",
     "url": "/pt/prompt-engineering/ai-powered-research",
@@ -1199,18 +1199,18 @@
   {
     "lang": "ar",
     "title": "البحث بالذكاء الاصطناعي: الأدوات ومعدلات الهلوسة وسير عمل التحقق",
-    "excerpt": "قلِّل مراجعة الأدبيات من أسابيع إلى ساعات. ⁨Elicit⁩ و⁨Consensus⁩ و⁨scite.ai⁩ يكتشفون نسبة الهلوسة (⁨9.2%⁩) ويتحققون من الاقتباسات تلقائيًا.",
+    "excerpt": "لا يضمن أي ذكاء اصطناعي صحة الاقتباسات. قارن Elicit وConsensus وscite.ai وأدوات فحص المراجع، واطّلع على معدلات الهلوسة المقاسة وتحقق من كل مصدر.",
     "publishDate": "2026-03-23",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-engineering/ai-powered-research",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ko",
     "title": "AI 기반 연구: 도구, 환각률, 검증 워크플로우",
-    "excerpt": "문헌 검토를 몇 주에서 몇 시간으로 단축하십시오. Elicit, Consensus, scite.ai로 환각(9.2%)을 감지하고 인용을 검증합니다. AI 연구 워크플로우.",
+    "excerpt": "어떤 AI도 실제 인용을 보장하지 않습니다. Elicit, Consensus, scite.ai와 인용 검사 도구를 비교하고, 측정된 환각률과 출처 확인법을 알아보십시오.",
     "publishDate": "2026-03-23",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-engineering/ai-powered-research",
     "cluster": "prompt-engineering"
   },
@@ -1705,7 +1705,7 @@
     "title": "AI Code Quality Checks: Catching Hallucinations in CI/CD",
     "excerpt": "Add AI-aware quality gates to your CI/CD pipeline: dependency existence checks, API reality validation, slopsquatting detection, and multi-model cross-review. Step-by-step framework.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/prompt-engineering/build-quality-checks",
     "cluster": "prompt-engineering"
   },
@@ -1714,7 +1714,7 @@
     "title": "KI-Build-Quality-Checks: Halluzinationen und gefälschte Abhängigkeiten erkennen",
     "excerpt": "KI-Code absichern: Abhängigkeitsprüfung, API-Validierung, Slopsquatting-Erkennung und Multi-Modell-Review in der CI/CD-Pipeline. Schritt für Schritt.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-07-31",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-engineering/build-quality-checks",
     "cluster": "prompt-engineering"
   },
@@ -1723,7 +1723,7 @@
     "title": "Qualité CI/CD pour code généré par IA : détecter hallucinations et dépendances fabriquées",
     "excerpt": "Ajoutez des contrôles qualité IA à votre pipeline CI/CD : validation des dépendances, vérification des API, détection du slopsquatting et revue multi-modèle. Guide pas-à-pas.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-engineering/build-quality-checks",
     "cluster": "prompt-engineering"
   },
@@ -1732,7 +1732,7 @@
     "title": "AIを想定したビルド品質チェック：ハルシネーションと架空の依存関係を検出する",
     "excerpt": "CI/CDパイプラインにAI対応品質ゲートを追加：依存関係の存在確認、APIリアリティチェック、スロップスクワッティング検出、マルチモデルクロスレビュー。ステップバイステップガイド。",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-engineering/build-quality-checks",
     "cluster": "prompt-engineering"
   },
@@ -1741,7 +1741,7 @@
     "title": "面向AI的构建质量检查：检测幻觉与伪造依赖项",
     "excerpt": "为CI/CD管道添加AI感知质量门：依赖存在性验证、API真实性检查、Slopsquatting检测和多模型交叉审查。分步框架指南。",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-engineering/build-quality-checks",
     "cluster": "prompt-engineering"
   },
@@ -1750,7 +1750,7 @@
     "title": "Calidad de código IA en CI/CD: detectar alucinaciones y dependencias fabricadas",
     "excerpt": "Añade controles de calidad con IA a tu pipeline CI/CD: validación de dependencias, verificación de APIs, detección de slopsquatting y revisión multimodelo.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-engineering/build-quality-checks",
     "cluster": "prompt-engineering"
   },
@@ -1759,7 +1759,7 @@
     "title": "Verificações de qualidade de código IA no CI/CD: detectar alucinações e dependências fabricadas",
     "excerpt": "Adicione gates de qualidade com IA ao seu pipeline CI/CD: validação de dependências, verificação de APIs, detecção de slopsquatting e revisão multi-modelo.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-03-24",
+    "dateModified": "2026-12-13",
     "url": "/pt/prompt-engineering/build-quality-checks",
     "cluster": "prompt-engineering"
   },
@@ -1768,7 +1768,7 @@
     "title": "جودة كود الذكاء الاصطناعي في ⁨CI/CD⁩: كشف الهلوسة والتبعيات المختلَقة",
     "excerpt": "أضف بوابات جودة بالذكاء الاصطناعي إلى خط أنابيب ⁨CI/CD⁩: التحقق من التبعيات وتحقق من ⁨APIs⁩ وكشف ⁨slopsquatting⁩ ومراجعة متعددة النماذج.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-engineering/build-quality-checks",
     "cluster": "prompt-engineering"
   },
@@ -1777,7 +1777,7 @@
     "title": "AI 코드 품질 검사: CI/CD에서 환각 감지하기",
     "excerpt": "CI/CD 파이프라인에 AI 인식 품질 게이트 추가하기: 의존성 존재 확인, API 현실 검증, slopsquatting 감지, 다중 모델 교차 검토. 단계별 프레임워크.",
     "publishDate": "2026-03-24",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-engineering/build-quality-checks",
     "cluster": "prompt-engineering"
   },
@@ -3566,90 +3566,90 @@
   {
     "lang": "en",
     "title": "Tree of Thought & ReAct: Advanced Reasoning for Hard Problems",
-    "excerpt": "Tree-of-Thought explores multiple solution branches for planning; ReAct interleaves reasoning with tool calls for research. In 2026, ReAct is built into GPT-5.6, Claude, and Gemini natively.",
+    "excerpt": "Tree-of-Thought explores several solution branches for planning; ReAct interleaves reasoning with tool calls. Compare both with CoT, with prompts.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/prompt-engineering/tree-of-thought-and-react",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "de",
     "title": "Tree of Thought & ReAct: Fortgeschrittene Reasoning-Techniken für komplexe Probleme",
-    "excerpt": "Tree-of-Thought erkundet mehrere Lösungszweige; ReAct verschränkt Reasoning mit Tool-Calls. 2026 ist ReAct in GPT-5.6, Claude und Gemini nativ integriert.",
+    "excerpt": "Tree-of-Thought prüft mehrere Lösungszweige; ReAct verbindet Reasoning mit Tool-Calls. Vergleich mit Chain-of-Thought inklusive Beispiel-Prompts.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-engineering/tree-of-thought-and-react",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "fr",
     "title": "Tree of Thought et ReAct : Techniques de raisonnement avancées pour les problèmes complexes",
-    "excerpt": "Tree-of-Thought explore plusieurs branches de solution pour la planification ; ReAct entrelace le raisonnement avec les appels d'outils. En 2026, ReAct est intégré nativement dans GPT-5.6, Claude et Gemini.",
+    "excerpt": "L'arbre de pensées (Tree-of-Thought) explore plusieurs branches ; ReAct alterne raisonnement et outils. Comparaison avec CoT et exemples de prompts.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-engineering/tree-of-thought-and-react",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ja",
     "title": "Tree of Thought & ReAct: 複雑な問題のための高度なReasoningテクニック",
-    "excerpt": "Tree-of-Thoughtは計画用に複数のソリューションブランチを探索。ReActはツールコールと推論を組み合わせます。2026年では、ReAct は GPT-5.6、Claude、Gemini にネイティブに統合されています。",
+    "excerpt": "Tree-of-Thoughtは複数の解決ブランチを探索して計画に役立ち、ReActは推論とツール呼び出しを交互に行います。CoTとの比較とプロンプト例を解説。",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-engineering/tree-of-thought-and-react",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "zh",
     "title": "树思考与 ReAct: 复杂问题的高级推理技术",
-    "excerpt": "树思考为规划探索多个解决方案分支；ReAct 将推理与工具调用交织。2026年，ReAct已内置于GPT-5.6、Claude和Gemini。",
+    "excerpt": "树思考（Tree-of-Thought）探索多个解决方案分支用于复杂规划；ReAct 交替进行推理与工具调用。附与 CoT 的对比和提示示例。",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-engineering/tree-of-thought-and-react",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "es",
     "title": "Tree of Thought y ReAct: Razonamiento avanzado para problemas difíciles",
-    "excerpt": "Tree-of-Thought explora varias ramas de solución para planificar; ReAct entrelaza razonamiento y herramientas. En 2026, ReAct ya es nativo en GPT-5.6 y Claude.",
+    "excerpt": "Tree-of-Thought explora varias ramas de solución para planificar; ReAct alterna razonamiento y herramientas. Comparativa con CoT y ejemplos de prompts.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-engineering/tree-of-thought-and-react",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "pt",
     "title": "Tree of Thought e ReAct: Raciocínio avançado para problemas difíceis",
-    "excerpt": "Tree-of-Thought explora múltiplas ramificações de solução para planejamento; ReAct intercala raciocínio com chamadas a ferramentas para pesquisa. Em 2026, o ReAct está integrado nativamente no GPT-5.6, Claude e Gemini.",
+    "excerpt": "O Tree-of-Thought explora várias ramificações para planejar; o ReAct intercala raciocínio e ferramentas. Compare os dois com CoT e veja prompts.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-03-26",
+    "dateModified": "2026-12-13",
     "url": "/pt/prompt-engineering/tree-of-thought-and-react",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ar",
     "title": "⁨Tree of Thought⁩ و ⁨ReAct⁩: الاستدلال المتقدم للمسائل الصعبة",
-    "excerpt": "⁨Tree-of-Thought⁩ يستكشف فروع الحل المتعددة؛ ⁨ReAct⁩ يدمج الاستدلال مع استدعاءات الأدوات. في ⁨2026⁩، ⁨ReAct⁩ مدمج أصلاً في ⁨GPT-5.6⁩ و⁨Claude⁩ و⁨Gemini⁩.",
+    "excerpt": "يستكشف Tree-of-Thought عدة فروع للحل عند التخطيط، ويدمج ReAct الاستدلال مع استدعاءات الأدوات. مقارنة مع CoT وأمثلة على الموجّهات.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-engineering/tree-of-thought-and-react",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ko",
     "title": "Tree of Thought와 ReAct: 복잡한 문제를 위한 고급 추론 기법",
-    "excerpt": "Tree-of-Thought는 계획을 위해 여러 해결 분기를 탐색하고, ReAct는 추론과 도구 호출을 교차합니다. 2026년에는 ReAct가 GPT-5.6, Claude, Gemini에 기본 탑재됩니다.",
+    "excerpt": "Tree-of-Thought는 여러 해결 분기를 탐색해 계획을 돕고, ReAct는 추론과 도구 호출을 번갈아 수행합니다. CoT 비교와 프롬프트 예시.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-engineering/tree-of-thought-and-react",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "en",
     "title": "RAG Explained: How to Ground AI Answers in Real Data (2026)",
-    "excerpt": "RAG (Retrieval-Augmented Generation) reduces hallucinations by 67%: how the 4-stage pipeline works, vector DB choice, vs fine-tuning decision guide.",
+    "excerpt": "RAG (Retrieval-Augmented Generation) explained: how the 4-stage pipeline works, vector database choice and a RAG vs fine-tuning decision guide.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/prompt-engineering/rag-explained",
     "cluster": "prompt-engineering"
   },
@@ -3658,7 +3658,7 @@
     "title": "RAG erklärt: KI-Antworten in echten Daten verankern (2026)",
     "excerpt": "RAG erklärt: 4-Stufen-Pipeline, optimale Chunk-Größen, Relevanz-Schwellenwerte, Vektor-DB-Vergleich. RAG vs Fine-Tuning Entscheidungsleitfaden.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-engineering/rag-explained",
     "cluster": "prompt-engineering"
   },
@@ -3667,7 +3667,7 @@
     "title": "RAG expliqué : ancrer les réponses IA dans des données réelles (2026)",
     "excerpt": "RAG expliqué : pipeline 4 étapes, tailles de chunks optimales, seuils de pertinence, comparaison bases vectorielles. Guide de décision RAG vs fine-tuning.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-engineering/rag-explained",
     "cluster": "prompt-engineering"
   },
@@ -3676,7 +3676,7 @@
     "title": "RAG解説：実データでAI回答を根拠づける方法（2026年）",
     "excerpt": "RAG解説：Retrieval-Augmented Generationが幻覚を減らし、回答を最新に保ち、機密データを保護する仕組み。4段階パイプライン、最適チャンクサイズ、ベクトルDB比較、RAG vs ファインチューニング判断ガイド付き。",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-engineering/rag-explained",
     "cluster": "prompt-engineering"
   },
@@ -3685,7 +3685,7 @@
     "title": "RAG详解：让AI回答基于真实数据（2026）",
     "excerpt": "RAG详解：检索增强生成如何减少幻觉、保持回答最新、保护敏感数据。包含4步骤管道、向量数据库对比表（Pinecone/Weaviate/Chroma）和RAG vs微调决策指南。",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-engineering/rag-explained",
     "cluster": "prompt-engineering"
   },
@@ -3694,7 +3694,7 @@
     "title": "RAG explicado: cómo anclar las respuestas de IA en datos reales (2026)",
     "excerpt": "RAG explicado: pipeline de 4 etapas, tamaños óptimos de fragmentos, umbrales de relevancia y comparación de bases vectoriales. RAG vs fine-tuning.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-engineering/rag-explained",
     "cluster": "prompt-engineering"
   },
@@ -3703,25 +3703,25 @@
     "title": "RAG Explicado: Como Ancorar Respostas de IA em Dados Reais (2026)",
     "excerpt": "RAG explicado: pipeline de 4 etapas, tamanhos ideais de fragmento, limiar de relevância e comparação de bancos de dados vetoriais. RAG vs fine-tuning.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/pt/prompt-engineering/rag-explained",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ar",
     "title": "⁨RAG⁩ موضَّح: كيف تُربط استجابات الذكاء الاصطناعي بالبيانات الحقيقية (⁨2026⁩)",
-    "excerpt": "⁨RAG⁩ يُقلّل الهلوسة بنسبة ⁨67⁩٪: أنبوب من ⁨4⁩ مراحل، أحجام الشظايا المثلى ⁨200-500⁩ كلمة، مقارنة قواعد البيانات المتجهية. دليل ⁨RAG⁩ مقابل الضبط الدقيق.",
+    "excerpt": "شرح RAG (التوليد المعزز بالاسترجاع): كيف يعمل الأنبوب ذو المراحل الأربع، واختيار قاعدة البيانات المتجهية، ومقارنة RAG بالضبط الدقيق.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-engineering/rag-explained",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ko",
     "title": "RAG 설명: 실제 데이터로 AI 답변을 근거화하는 방법 (2026)",
-    "excerpt": "RAG(Retrieval-Augmented Generation)는 환각을 67% 줄입니다. 4단계 파이프라인 작동 원리, 벡터 DB 선택, 파인튜닝과의 비교 가이드.",
+    "excerpt": "RAG(Retrieval-Augmented Generation) 설명: 4단계 파이프라인 작동 원리, 벡터 데이터베이스 선택, RAG와 파인튜닝 비교 가이드.",
     "publishDate": "2026-03-26",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-engineering/rag-explained",
     "cluster": "prompt-engineering"
   },
@@ -4457,81 +4457,81 @@
   {
     "lang": "en",
     "title": "Prompt Engineering vs Fine-Tuning: When to Prompt, When to Train",
-    "excerpt": "Should you optimize prompts or fine-tune? 2026 guide: compare costs ($0 vs $500+), time (minutes vs days), reversibility. When each approach wins.",
+    "excerpt": "Prompt or fine-tune? Compare cost, data, speed and reversibility with current list prices, and see why OpenAI is retiring self-serve fine-tuning.",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/prompt-engineering/prompt-engineering-vs-fine-tuning",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "de",
     "title": "Prompt Engineering vs Fine-Tuning: Wann prompen, wann trainieren",
-    "excerpt": "Prompt Engineering oder Fine-Tuning? 2026-Leitfaden: Kosten ($0 vs $500+), Zeit (Minuten vs Tage), Reversibilität. DSGVO-Compliance erklärt.",
+    "excerpt": "Prompen oder trainieren? Kosten, Daten, Tempo und Umkehrbarkeit mit aktuellen Listenpreisen, und warum OpenAI sein Self-Service-Fine-Tuning einstellt.",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-engineering/prompt-engineering-vs-fine-tuning",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "fr",
     "title": "Prompt Engineering vs Fine-Tuning : Quand prompter, quand entraîner",
-    "excerpt": "Prompt engineering ou fine-tuning ? Guide 2026 : coûts ($0 vs $500+), temps (minutes vs jours), réversibilité. Quand chaque approche gagne.",
+    "excerpt": "Prompt ou fine-tuning ? Coût, données, rapidité et réversibilité avec les tarifs actuels, et pourquoi OpenAI arrête son fine-tuning en libre-service.",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-engineering/prompt-engineering-vs-fine-tuning",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ja",
     "title": "プロンプトエンジニアリング vs ファインチューニング：使い分けガイド",
-    "excerpt": "2026年判断ガイド：プロンプト工学とファインチューニング。コスト、時間、可逆性を比較。判断図付き。",
+    "excerpt": "プロンプトか追加学習か。費用・データ・速さ・戻しやすさを最新の定価で比較し、OpenAIがセルフサービス型の受付を終える理由やよくある質問も解説します。",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-engineering/prompt-engineering-vs-fine-tuning",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "zh",
     "title": "Prompt工程 vs 微调 2026：何时用提示，何时训练",
-    "excerpt": "何时用Prompt工程，何时微调？2026年指南：成本、时间、可逆性对比。中国数据安全法合规指南。决策流程图。",
+    "excerpt": "用Prompt还是微调？按当前标价比较成本、数据、速度与可撤销性，并说明OpenAI为何停止自助微调，附决策步骤、常见错误与常见问题解答。",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-engineering/prompt-engineering-vs-fine-tuning",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "es",
     "title": "Prompt engineering vs fine-tuning: cuándo usar prompts, cuándo entrenar",
-    "excerpt": "¿Optimizar prompts o hacer fine-tuning? Guía 2026: compara costes ($0 vs $500+), tiempo (minutos vs días), reversibilidad. Cuándo gana cada enfoque.",
+    "excerpt": "¿Prompt o fine-tuning? Compara coste, datos, rapidez y reversibilidad con precios de lista actuales, y por qué OpenAI retira su autoservicio.",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-engineering/prompt-engineering-vs-fine-tuning",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "pt",
     "title": "Prompt engineering vs fine-tuning: quando usar prompts, quando treinar",
-    "excerpt": "Otimizar prompts ou fazer fine-tuning? Guia 2026: compare custos ($0 vs $500+), tempo (minutos vs dias), reversibilidade. Quando cada abordagem vence.",
+    "excerpt": "Prompt ou fine-tuning? Compare custo, dados, velocidade e reversibilidade com preços de tabela atuais, e por que a OpenAI encerra o autoatendimento.",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/pt/prompt-engineering/prompt-engineering-vs-fine-tuning",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ar",
     "title": "هندسة الأوامر مقابل الضبط الدقيق: متى تستخدم الأوامر ومتى تدرِّب النموذج",
-    "excerpt": "هندسة البرومبت مجانية وفورية؛ الضبط الدقيق يكلّف ⁨500⁩ دولار أو أكثر ويستغرق أياماً. دليل ⁨2026⁩ لمقارنة التكاليف والوقت والعكس.",
+    "excerpt": "أوامر أم ضبط دقيق؟ قارن التكلفة والبيانات والسرعة وإمكانية التراجع بأسعار القوائم الحالية، ولماذا توقف OpenAI الضبط الدقيق بالخدمة الذاتية.",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-engineering/prompt-engineering-vs-fine-tuning",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ko",
     "title": "Prompt Engineering vs Fine-Tuning 2026: 언제 프롬프트를, 언제 훈련을 선택합니까",
-    "excerpt": "Prompt engineering과 fine-tuning 중 어떤 것을 선택해야 합니까? 2026년 가이드: 비용($0 vs $500+), 시간(분 vs 일), 가역성을 비교합니다. 각 접근법이 효과적인 상황.",
+    "excerpt": "프롬프트와 fine-tuning 중 무엇을 선택할까요? 최신 정가로 비용, 데이터, 속도, 되돌리기를 비교하고 OpenAI가 셀프서비스를 종료하는 배경을 설명합니다.",
     "publishDate": "2026-04-10",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-engineering/prompt-engineering-vs-fine-tuning",
     "cluster": "prompt-engineering"
   },
@@ -5917,7 +5917,7 @@
     "title": "Prompt Library Management: How to Organize, Version, and Govern Team Prompts",
     "excerpt": "Manage team prompt libraries: folder structure, naming, Git versioning, access control, deprecation workflow. For teams with 3+ prompt authors.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/prompt-engineering/prompt-library-management-for-teams",
     "cluster": "prompt-engineering"
   },
@@ -5926,7 +5926,7 @@
     "title": "Prompt-Bibliothek für Teams: Organisieren, Versionieren & Verwalten (2026)",
     "excerpt": "Team-Prompt-Bibliotheken verwalten: Ordnerstruktur, Naming, Git-Versionierung, Zugriffsrechte, Deprecation. Für Teams mit 3+ Prompt-Autoren.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-engineering/prompt-library-management-for-teams",
     "cluster": "prompt-engineering"
   },
@@ -5935,7 +5935,7 @@
     "title": "Gestion de bibliothèque de prompts : organiser, versionner et gouverner les prompts d'équipe",
     "excerpt": "Gérer les bibliothèques de prompts d'équipe : structure, nommage, Git, contrôle d'accès, dépréciation. Pour équipes avec 3+ auteurs.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-engineering/prompt-library-management-for-teams",
     "cluster": "prompt-engineering"
   },
@@ -5944,7 +5944,7 @@
     "title": "プロンプトライブラリ管理：チームのプロンプトを整理、バージョン管理、統治する方法",
     "excerpt": "チームのプロンプトライブラリを管理：フォルダ構造、命名規則、Gitバージョン管理、アクセス制御、廃止ワークフロー。3人以上のプロンプト作成者を持つチームのために。",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-engineering/prompt-library-management-for-teams",
     "cluster": "prompt-engineering"
   },
@@ -5953,7 +5953,7 @@
     "title": "Prompt库管理：如何组织、版本控制和治理团队Prompt",
     "excerpt": "管理团队提示词库：文件夹结构、命名规范、Git版本控制、访问控制和弃用工作流。适用于拥有3名以上提示词作者的团队，确保质量标准。",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-engineering/prompt-library-management-for-teams",
     "cluster": "prompt-engineering"
   },
@@ -5962,7 +5962,7 @@
     "title": "Gestión de biblioteca de prompts: cómo organizar, versionar y gobernar los prompts del equipo",
     "excerpt": "Gestiona la biblioteca de prompts del equipo: carpetas, nombres, versionado Git, control de acceso y deprecación. Para equipos con 3+ autores de prompts.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-engineering/prompt-library-management-for-teams",
     "cluster": "prompt-engineering"
   },
@@ -5971,7 +5971,7 @@
     "title": "Gerenciamento de biblioteca de prompts: como organizar, versionar e governar os prompts da equipe",
     "excerpt": "Gerencie a biblioteca de prompts da equipe: pastas, nomes, versionamento Git, controle de acesso e depreciação. Para equipes com 3+ autores de prompts.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/pt/prompt-engineering/prompt-library-management-for-teams",
     "cluster": "prompt-engineering"
   },
@@ -5980,7 +5980,7 @@
     "title": "إدارة مكتبة التلقينات: كيفية تنظيم تلقينات الفريق وإصدارها وحوكمتها",
     "excerpt": "فرق بـ ⁨3⁩ مؤلفين أو أكثر تحتاج هيكل مجلدات وتسمية موحدة وإصدار ⁨Git⁩. دليل لإدارة مكتبة ⁨Prompt⁩ مع التحكم بالوصول وسياسة الإهمال.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-engineering/prompt-library-management-for-teams",
     "cluster": "prompt-engineering"
   },
@@ -5989,7 +5989,7 @@
     "title": "프롬프트 라이브러리 관리: 팀 프롬프트 구성·버전 관리·거버넌스 방법",
     "excerpt": "팀 프롬프트 라이브러리 관리: 폴더, 명명, Git 버전 관리, 접근 제어, 사용 중단. 프롬프트 작성자가 3명 이상인 팀을 위한 가이드.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-engineering/prompt-library-management-for-teams",
     "cluster": "prompt-engineering"
   },
@@ -6079,7 +6079,7 @@
     "title": "From Prompts to Repeatable Workflows: Automation Templates for Production Teams",
     "excerpt": "Convert prompts to automated workflows: triggers, state management, error handling. 4 templates: document processing, research, code review, triage.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/prompt-engineering/prompts-to-repeatable-workflows",
     "cluster": "prompt-engineering"
   },
@@ -6088,7 +6088,7 @@
     "title": "Von Prompts zu automatisierten Workflows: 4 Vorlagen (2026)",
     "excerpt": "Prompts in automatisierte Workflows umwandeln: Trigger, State Management, Fehlerbehandlung. 4 Vorlagen: Dokumente, Recherche, Code-Review, Triage.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-engineering/prompts-to-repeatable-workflows",
     "cluster": "prompt-engineering"
   },
@@ -6097,7 +6097,7 @@
     "title": "Des prompts aux workflows répétables : modèles d'automatisation pour les équipes en production",
     "excerpt": "Convertir des prompts en workflows automatisés avec déclencheurs, gestion d'état et gestion des erreurs. 4 modèles : traitement de documents, recherche, revue de code, triage.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-engineering/prompts-to-repeatable-workflows",
     "cluster": "prompt-engineering"
   },
@@ -6106,7 +6106,7 @@
     "title": "プロンプトから繰り返し可能なワークフローへ：本番チーム向け自動化テンプレート",
     "excerpt": "トリガー、状態管理、エラー処理でプロンプトを自動化ワークフローに変換します。4つの本番対応テンプレート：文書処理、リサーチパイプライン、コードレビュー、トリアージ。",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-engineering/prompts-to-repeatable-workflows",
     "cluster": "prompt-engineering"
   },
@@ -6115,7 +6115,7 @@
     "title": "从Prompt到可重复工作流：生产团队的自动化模板",
     "excerpt": "使用触发器、状态管理和错误处理将提示词转化为自动化工作流。4个生产级模板：文档处理、研究流程、代码审查、客户分诊。",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-engineering/prompts-to-repeatable-workflows",
     "cluster": "prompt-engineering"
   },
@@ -6124,7 +6124,7 @@
     "title": "De prompts a flujos de trabajo repetibles: plantillas de automatización para equipos en producción",
     "excerpt": "Convierte prompts en flujos automatizados: activadores, estado y manejo de errores. 4 plantillas: documentos, investigación, revisión de código y triage.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-engineering/prompts-to-repeatable-workflows",
     "cluster": "prompt-engineering"
   },
@@ -6133,7 +6133,7 @@
     "title": "De prompts a fluxos de trabalho repetíveis: modelos de automação para equipes em produção",
     "excerpt": "Converta prompts em fluxos automatizados: acionadores, estado e tratamento de erros. 4 modelos: documentos, pesquisa, revisão de código e triagem.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/pt/prompt-engineering/prompts-to-repeatable-workflows",
     "cluster": "prompt-engineering"
   },
@@ -6142,7 +6142,7 @@
     "title": "من الأوامر إلى سير العمل القابلة للتكرار: قوالب أتمتة لفرق الإنتاج",
     "excerpt": "⁨4⁩ قوالب إنتاجية جاهزة: معالجة المستندات والبحث ومراجعة الكود وفرز العملاء. حوّل البرومبتات إلى سير عمل آلي بمشغّلات وإدارة حالة ومعالجة أخطاء.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-engineering/prompts-to-repeatable-workflows",
     "cluster": "prompt-engineering"
   },
@@ -6151,7 +6151,7 @@
     "title": "프롬프트에서 반복 가능한 워크플로우로: 프로덕션 팀을 위한 자동화 템플릿",
     "excerpt": "프롬프트를 자동화 워크플로우로 전환: 트리거, 상태 관리, 오류 처리. 4가지 템플릿: 문서 처리, 리서치, 코드 리뷰, 분류.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-engineering/prompts-to-repeatable-workflows",
     "cluster": "prompt-engineering"
   },
@@ -6320,81 +6320,81 @@
   {
     "lang": "en",
     "title": "How to Choose a Prompt Framework for Your Team: CO-STAR, CRAFT, RISEN, or Custom?",
-    "excerpt": "Choose a team prompt framework: CO-STAR for multi-step tasks, CRAFT for content, RISEN for instructions, RTF for structured output. Decision matrix.",
+    "excerpt": "Choose a team prompt framework: CO-STAR for complex tasks, CRAFT for marketing writing, RISEN for revising drafts, RTF for routine tasks. Matrix.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/prompt-engineering/prompt-framework-selection-for-teams",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "de",
     "title": "Wie wählt man ein Prompt-Framework für das Team: CO-STAR, CRAFT, RISEN oder Custom?",
-    "excerpt": "Prompt-Framework wählen: CO-STAR für mehrstufige Aufgaben, CRAFT für Inhalte, RISEN für Anleitungen, RTF für strukturierten Output. Entscheidungsmatrix.",
+    "excerpt": "Prompt-Framework fürs Team: CO-STAR für komplexe Aufgaben, CRAFT für Marketingtexte, RISEN zum Überarbeiten von Entwürfen, RTF für Routine. Mit Matrix.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-engineering/prompt-framework-selection-for-teams",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "fr",
     "title": "Comment choisir un framework de prompts pour votre équipe : CO-STAR, CRAFT, RISEN ou Custom ?",
-    "excerpt": "Choisir un framework de prompts d'équipe : CO-STAR pour tâches complexes, CRAFT pour contenu, RISEN pour instructions, RTF pour sortie structurée.",
+    "excerpt": "Framework de prompts en équipe : CO-STAR pour le complexe, CRAFT pour le marketing, RISEN pour réviser un brouillon, RTF pour la routine. Avec matrice.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-engineering/prompt-framework-selection-for-teams",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ja",
     "title": "チーム向けプロンプトフレームワークの選び方：CO-STAR、CRAFT、RISEN、それともカスタム？",
-    "excerpt": "チームのプロンプトフレームワーク選択：複雑な多段階タスクにはCO-STAR、コンテンツにはCRAFT、指示的な内容にはRISEN、構造化出力にはRTF。ユースケース別の決定マトリクス。",
+    "excerpt": "チーム向けプロンプトフレームワークの選び方。複雑なタスクはCO-STAR、販促文はCRAFT、下書きの改訂はRISEN、定型作業はRTF。判断マトリクス付き。",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-engineering/prompt-framework-selection-for-teams",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "zh",
     "title": "如何为团队选择Prompt框架：CO-STAR、CRAFT、RISEN还是自定义？",
-    "excerpt": "为团队选择Prompt框架：CO-STAR用于复杂多步骤任务，CRAFT用于内容，RISEN用于指导性写作，RTF用于结构化输出。按用例的决策矩阵。",
+    "excerpt": "团队如何选择提示词框架：复杂任务用CO-STAR，营销与沟通文案用CRAFT，修改已有草稿用RISEN，格式固定的日常任务用RTF。附按场景划分的决策矩阵与入门计划。",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-engineering/prompt-framework-selection-for-teams",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "es",
     "title": "Cómo elegir un framework de prompts para tu equipo: ¿CO-STAR, CRAFT, RISEN o personalizado?",
-    "excerpt": "Elige un framework de prompts: CO-STAR para tareas complejas, CRAFT para contenido, RISEN para instrucciones y RTF para salida estructurada. Con matriz.",
+    "excerpt": "Framework de prompts para equipos: CO-STAR para tareas complejas, CRAFT para marketing, RISEN para revisar borradores y RTF para la rutina. Con matriz.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-engineering/prompt-framework-selection-for-teams",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "pt",
     "title": "Como escolher um framework de prompts para sua equipe: CO-STAR, CRAFT, RISEN ou personalizado?",
-    "excerpt": "Escolha um framework de prompts: CO-STAR para tarefas complexas, CRAFT para conteúdo, RISEN para instruções e RTF para saída estruturada. Com matriz.",
+    "excerpt": "Framework de prompts para equipes: CO-STAR para tarefas complexas, CRAFT para marketing, RISEN para revisar rascunhos e RTF para a rotina. Com matriz.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/pt/prompt-engineering/prompt-framework-selection-for-teams",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ar",
     "title": "كيفية اختيار إطار عمل للـ ⁨prompt⁩ لفريقك: ⁨CO-STAR⁩ أم ⁨CRAFT⁩ أم ⁨RISEN⁩ أم مخصص؟",
-    "excerpt": "الفرق التي تضم ⁨3⁩+ أشخاص تحتاج إطار عمل مشتركًا للبرومبتات. اختر ⁨CO-STAR⁩ للمهام المعقدة أو ⁨CRAFT⁩ للمحتوى أو ⁨RISEN⁩ للتعليمات. مصفوفة قرار شاملة.",
+    "excerpt": "اختر إطار البرومبت لفريقك: ⁨CO-STAR⁩ للمهام المعقدة، ⁨CRAFT⁩ للتسويق، ⁨RISEN⁩ لمراجعة المسودات، ⁨RTF⁩ للمهام اليومية. مع مصفوفة قرار.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-engineering/prompt-framework-selection-for-teams",
     "cluster": "prompt-engineering"
   },
   {
     "lang": "ko",
     "title": "팀을 위한 Prompt 프레임워크 선택 방법: CO-STAR, CRAFT, RISEN, 아니면 커스텀?",
-    "excerpt": "Prompt 프레임워크 선택: CO-STAR(복잡한 작업), CRAFT(콘텐츠), RISEN(지시적 글쓰기), RTF(구조화 출력). 사용 사례별 의사결정 매트릭스.",
+    "excerpt": "팀 프롬프트 프레임워크 선택: 복잡한 작업은 CO-STAR, 마케팅 글은 CRAFT, 초안 수정은 RISEN, 일상 작업은 RTF. 사용 사례별 결정 매트릭스.",
     "publishDate": "2026-05-02",
-    "dateModified": "2026-05-02",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-engineering/prompt-framework-selection-for-teams",
     "cluster": "prompt-engineering"
   },
@@ -6644,81 +6644,81 @@
   {
     "lang": "en",
     "title": "Local AI and LGPD: Running AI Without Violating Brazil's Data Protection Law",
-    "excerpt": "A FGV study found 7 major cloud AI platforms fail full LGPD compliance. Running local LLMs keeps data in Brazil at inference time. What LGPD requires and how local AI helps.",
+    "excerpt": "An FGV study found none of 7 cloud AI platforms met all 14 LGPD checks. Local LLMs keep inference data in Brazil. What the LGPD requires and where local AI helps.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/local-llms/local-llm-lgpd-compliance-brazil-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "Lokale KI und LGPD: KI nutzen, ohne Brasiliens Datenschutzgesetz zu verletzen",
-    "excerpt": "Eine FGV-Studie ergab, dass 7 große Cloud-KI-Plattformen die LGPD nicht vollständig einhalten. Lokale LLMs halten Daten zur Inferenzzeit in Brasilien. Was die LGPD verlangt und wie lokale KI hilft.",
+    "excerpt": "FGV-Studie: Keine von 7 Cloud-KI-Plattformen erfüllte alle 14 LGPD-Prüfpunkte. Lokale LLMs halten die Inferenz in Brasilien. Was die LGPD verlangt und wo lokale KI hilft.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/de/local-llms/local-llm-lgpd-compliance-brazil-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "IA locale et LGPD : utiliser l'IA sans enfreindre la loi brésilienne sur la protection des données",
-    "excerpt": "Une étude de la FGV a constaté que 7 grandes plateformes d'IA cloud ne respectent pas pleinement la LGPD. Exécuter des LLM localement garde les données au Brésil lors de l'inférence. Ce que la LGPD exige et comment l'IA locale aide.",
+    "excerpt": "Étude FGV : aucune des 7 plateformes d'IA cloud n'a rempli les 14 critères LGPD. Les LLM locaux gardent l'inférence au Brésil. Ce qu'exige la loi et où l'IA locale aide.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/fr/local-llms/local-llm-lgpd-compliance-brazil-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "ローカルAIとLGPD：ブラジルのデータ保護法に違反せずにAIを使う",
-    "excerpt": "FGVの調査によると、主要なクラウドAIプラットフォーム7社がLGPDに完全には準拠していません。LLMをローカルで実行すれば、推論時にデータをブラジル国内にとどめられます。LGPDが求めることと、ローカルAIがどう役立つかを解説します。",
+    "excerpt": "FGV調査では、クラウドAI7社のいずれもLGPDの14項目をすべて満たしませんでした。ローカルLLMなら推論データはブラジル国内に。法の要件とローカルAIが役立つ範囲を解説。",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ja/local-llms/local-llm-lgpd-compliance-brazil-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "本地 AI 与 LGPD：在不违反巴西数据保护法的情况下使用 AI",
-    "excerpt": "FGV 的一项研究发现，7 个主要云端 AI 平台未完全遵守 LGPD。在本地运行 LLM 可在推理时将数据保留在巴西境内。LGPD 的要求以及本地 AI 如何提供帮助。",
+    "excerpt": "FGV研究发现，7个云端AI平台无一满足全部14项LGPD检查项。本地LLM让推理数据留在巴西境内。了解法律要求以及本地AI能帮到哪里。",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/zh/local-llms/local-llm-lgpd-compliance-brazil-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "IA Local y LGPD: Usar IA sin violar la ley de protección de datos de Brasil",
-    "excerpt": "Un estudio de la FGV halló que 7 grandes plataformas de IA en la nube no cumplen plenamente la LGPD. Ejecutar LLMs localmente mantiene los datos en Brasil durante la inferencia. Qué exige la LGPD y cómo ayuda la IA local.",
+    "excerpt": "Estudio de la FGV: ninguna de 7 plataformas de IA en la nube cumplió los 14 criterios de la LGPD. Los LLMs locales mantienen la inferencia en Brasil. Qué exige la ley.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/es/local-llms/local-llm-lgpd-compliance-brazil-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "IA Local e LGPD: Como Usar IA Sem Violar a Lei de Proteção de Dados do Brasil",
-    "excerpt": "Estudo da FGV apontou que 7 grandes plataformas de IA na nuvem não cumprem totalmente a LGPD. Rodar LLMs localmente mantém os dados no Brasil. O que a LGPD exige e como a IA local ajuda.",
+    "excerpt": "Estudo da FGV: nenhuma de 7 plataformas de IA na nuvem cumpriu os 14 critérios da LGPD. LLMs locais mantêm a inferência no Brasil. O que a lei exige e onde a IA local ajuda.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/pt/local-llms/local-llm-lgpd-compliance-brazil-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "الذكاء الاصطناعي المحلي و⁨LGPD⁩: تشغيل الذكاء الاصطناعي دون انتهاك قانون حماية البيانات في البرازيل",
-    "excerpt": "تشغيل ⁨LLM⁩ محليًا يبقي البيانات داخل البرازيل ويلبي متطلبات ⁨LGPD⁩. ما يفرضه القانون، وأين تفشل المنصات السحابية، وكيف يحقق الذكاء المحلي الامتثال.",
+    "excerpt": "دراسة FGV: لم تستوفِ أي من 7 منصات ذكاء اصطناعي سحابية معايير LGPD الـ14 كلها. نماذج LLM المحلية تُبقي الاستدلال في البرازيل. ما يفرضه القانون وأين يفيد ذلك.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ar/local-llms/local-llm-lgpd-compliance-brazil-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "로컬 AI와 LGPD: 브라질 데이터 보호법을 위반하지 않고 AI 사용하기",
-    "excerpt": "FGV 연구에 따르면 주요 클라우드 AI 플랫폼 7곳이 LGPD를 완전히 준수하지 못합니다. LLM을 로컬에서 실행하면 추론 시 데이터를 브라질 내에 유지할 수 있습니다. LGPD가 요구하는 것과 로컬 AI가 어떻게 도움이 되는지 설명합니다.",
+    "excerpt": "FGV 연구: 클라우드 AI 7곳 중 LGPD 14개 점검 항목을 모두 충족한 곳은 없었습니다. 로컬 LLM은 추론 데이터를 브라질 내에 둡니다. 법 요건과 로컬 AI의 역할.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ko/local-llms/local-llm-lgpd-compliance-brazil-2026",
     "cluster": "local-llms"
   },
@@ -9400,7 +9400,7 @@
     "title": "Big-AGI Review 2026: Self-Hosted Multi-Model Chat with Beam Compare",
     "excerpt": "Big-AGI is a free, MIT-licensed chat interface that queries 20+ model providers and compares answers side by side with its Beam feature. License, self-hosting steps, and 2026 pricing.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/local-llms/big-agi-review",
     "cluster": "local-llms"
   },
@@ -9409,7 +9409,7 @@
     "title": "Big-AGI-Rezension 2026: Selbst gehosteter Multi-Modell-Chat mit Beam-Vergleich",
     "excerpt": "Big-AGI ist eine kostenlose, MIT-lizenzierte Chat-Oberfläche, die 20+ Modell-Anbieter abfragt und Antworten mit der Beam-Funktion nebeneinander vergleicht. Lizenz, Self-Hosting und Preise 2026.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/de/local-llms/big-agi-review",
     "cluster": "local-llms"
   },
@@ -9418,7 +9418,7 @@
     "title": "Big-AGI : avis 2026 sur le chat multi-modèle auto-hébergé avec comparaison Beam",
     "excerpt": "Big-AGI est une interface de chat gratuite sous licence MIT qui interroge 20+ fournisseurs de modèles et compare les réponses côte à côte avec sa fonction Beam. Licence, auto-hébergement et tarifs 2026.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/fr/local-llms/big-agi-review",
     "cluster": "local-llms"
   },
@@ -9427,7 +9427,7 @@
     "title": "Big-AGIレビュー2026：Beam比較機能を持つ自己ホスト型マルチモデルチャット",
     "excerpt": "Big-AGIは20以上のモデルプロバイダーに問い合わせ、Beam機能で回答を並べて比較する無料のMITライセンスチャットインターフェースです。2026年のライセンス、自己ホスト手順、価格を解説。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/ja/local-llms/big-agi-review",
     "cluster": "local-llms"
   },
@@ -9436,7 +9436,7 @@
     "title": "Big-AGI 评测 2026：支持 Beam 对比的自托管多模型聊天工具",
     "excerpt": "Big-AGI 是一款免费的 MIT 许可聊天界面,可查询 20 多个模型提供商,并通过 Beam 功能并排比较回答。2026 年许可证、自托管步骤与价格。",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/zh/local-llms/big-agi-review",
     "cluster": "local-llms"
   },
@@ -9445,7 +9445,7 @@
     "title": "Big-AGI: reseña 2026 del chat multi-modelo auto-alojado con comparación Beam",
     "excerpt": "Big-AGI es una interfaz de chat gratuita con licencia MIT que consulta 20+ proveedores de modelos y compara respuestas en paralelo con su función Beam. Licencia, auto-alojamiento y precios 2026.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/es/local-llms/big-agi-review",
     "cluster": "local-llms"
   },
@@ -9454,7 +9454,7 @@
     "title": "Big-AGI: análise 2026 do chat multi-modelo auto-hospedado com comparação Beam",
     "excerpt": "Big-AGI é uma interface de chat gratuita sob licença MIT que consulta 20+ provedores de modelos e compara respostas lado a lado com seu recurso Beam. Licença, auto-hospedagem e preços 2026.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/pt/local-llms/big-agi-review",
     "cluster": "local-llms"
   },
@@ -9463,7 +9463,7 @@
     "title": "مراجعة Big-AGI 2026: دردشة متعددة النماذج ذاتية الاستضافة مع مقارنة Beam",
     "excerpt": "Big-AGI واجهة دردشة مجانية برخصة MIT تستعلم أكثر من 20 مزودًا للنماذج وتقارن الإجابات جنبًا إلى جنب عبر ميزة Beam. الرخصة والاستضافة الذاتية والأسعار لعام 2026.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/ar/local-llms/big-agi-review",
     "cluster": "local-llms"
   },
@@ -9472,7 +9472,7 @@
     "title": "Big-AGI 리뷰 2026: Beam 비교 기능을 갖춘 셀프 호스팅 멀티 모델 채팅",
     "excerpt": "Big-AGI는 20개 이상의 모델 제공업체를 조회하고 Beam 기능으로 답변을 나란히 비교하는 무료 MIT 라이선스 채팅 인터페이스입니다. 2026년 라이선스, 셀프 호스팅 절차, 가격을 소개합니다.",
     "publishDate": "2026-09-11",
-    "dateModified": "2026-09-11",
+    "dateModified": "2026-12-13",
     "url": "/ko/local-llms/big-agi-review",
     "cluster": "local-llms"
   },
@@ -12640,7 +12640,7 @@
     "title": "Scaling Local LLMs for Enterprise: Multi-User, Multi-GPU Production Deployment",
     "excerpt": "Scale local LLMs: Kubernetes, load balancing, redundancy, monitoring. Multi-GPU production deployment.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/local-llms/scaling-local-llms-enterprise",
     "cluster": "local-llms"
   },
@@ -12649,7 +12649,7 @@
     "title": "Local LLMs in der Enterprise skalieren: Multi-User-, Multi-GPU-Produktionsdeployment",
     "excerpt": "Skaliere Local LLMs: Kubernetes, Load Balancing, Redundanz, Monitoring. Multi-GPU-Produktionsdeployment mit hoher Verfügbarkeit.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/de/local-llms/scaling-local-llms-enterprise",
     "cluster": "local-llms"
   },
@@ -12658,7 +12658,7 @@
     "title": "Mettre à l'échelle les LLM locaux en entreprise : Déploiement multi-utilisateurs et multi-GPU en production",
     "excerpt": "Mettez à l'échelle les LLM locaux : Kubernetes, équilibrage de charge, redondance, surveillance. Déploiement multi-GPU en production.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/fr/local-llms/scaling-local-llms-enterprise",
     "cluster": "local-llms"
   },
@@ -12667,7 +12667,7 @@
     "title": "企業向けLocal LLMのスケーリング：マルチユーザー、マルチGPU本番デプロイメント",
     "excerpt": "Local LLMをスケーリング：Kubernetes、ロードバランシング、冗長性、監視。マルチGPU本番デプロイメント。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/ja/local-llms/scaling-local-llms-enterprise",
     "cluster": "local-llms"
   },
@@ -12676,7 +12676,7 @@
     "title": "企业级本地LLM扩展：多用户、多GPU生产部署",
     "excerpt": "扩展本地LLM：Kubernetes、负载均衡、冗余性、监控。多GPU生产部署。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/zh/local-llms/scaling-local-llms-enterprise",
     "cluster": "local-llms"
   },
@@ -12685,7 +12685,7 @@
     "title": "Escalando LLMs locales en la empresa: Despliegue en producción multi-usuario y multi-GPU",
     "excerpt": "Escala LLMs locales: Kubernetes, balanceo de carga, redundancia, monitoreo. Despliegue multi-GPU en producción.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/es/local-llms/scaling-local-llms-enterprise",
     "cluster": "local-llms"
   },
@@ -12694,16 +12694,16 @@
     "title": "Escalando LLMs locais na empresa: Implantação em produção multi-usuário e multi-GPU",
     "excerpt": "Escale LLMs locais: Kubernetes, balanceamento de carga, redundância, monitoramento. Implantação multi-GPU em produção.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/pt/local-llms/scaling-local-llms-enterprise",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "توسيع نطاق نماذج ⁨LLM⁩ المحلية في المؤسسة: نشر إنتاجي متعدد المستخدمين ومتعدد ⁨GPU⁩",
-    "excerpt": "وسّع نماذج ⁨LLM⁩ المحلية على مستوى المؤسسات: ⁨Kubernetes⁩، وموازنة الحمل، والتكرار، والمراقبة، ونشر إنتاجي متعدد ⁨GPU⁩ لخدمة آلاف المستخدمين.",
+    "excerpt": "وسّع نماذج ⁨LLM⁩ المحلية في المؤسسات: ⁨Kubernetes⁩ وموازنة الحمل والتكرار والمراقبة ونشر إنتاجي متعدد ⁨GPU⁩.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/ar/local-llms/scaling-local-llms-enterprise",
     "cluster": "local-llms"
   },
@@ -12712,7 +12712,7 @@
     "title": "엔터프라이즈를 위한 로컬 LLM 확장: 다중 사용자·다중 GPU 프로덕션 배포",
     "excerpt": "로컬 LLM 확장: Kubernetes, 로드 밸런싱, 이중화, 모니터링. 다중 GPU 프로덕션 배포.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/ko/local-llms/scaling-local-llms-enterprise",
     "cluster": "local-llms"
   },
@@ -12721,7 +12721,7 @@
     "title": "Corporate RAG With Local LLMs: Document Q&A for Organizations",
     "excerpt": "Corporate RAG with local LLMs: secure document Q&A, proprietary knowledge bases, audit trails, multi-user access control, enterprise.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/local-llms/corporate-rag-local-llms",
     "cluster": "local-llms"
   },
@@ -12730,7 +12730,7 @@
     "title": "Corporate RAG mit lokalen LLMs: Dokumenten-Q&A für Unternehmen",
     "excerpt": "Corporate RAG mit lokalen LLMs: sichere Dokumenten-Q&A, proprietäre Wissensdatenbanken, Audit-Trails, Multi-Nutzer-Zugriffskontrolle, Enterprise.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/de/local-llms/corporate-rag-local-llms",
     "cluster": "local-llms"
   },
@@ -12739,7 +12739,7 @@
     "title": "RAG d'entreprise avec LLMs locaux : Q&A documentaire pour organisations",
     "excerpt": "RAG d'entreprise avec LLMs locaux : Q&A documentaire sécurisé, bases de connaissances propriétaires, audit trails, contrôle d'accès multi-utilisateurs, entreprise.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/fr/local-llms/corporate-rag-local-llms",
     "cluster": "local-llms"
   },
@@ -12748,7 +12748,7 @@
     "title": "企業RAGとローカルLLM：組織向けドキュメントQ&A",
     "excerpt": "企業RAGとローカルLLM：セキュアなドキュメントQ&A、独自知識ベース、監査証跡、マルチユーザーアクセス制御、エンタープライズ。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/ja/local-llms/corporate-rag-local-llms",
     "cluster": "local-llms"
   },
@@ -12757,7 +12757,7 @@
     "title": "企业RAG与本地LLM：面向组织的文档问答",
     "excerpt": "企业RAG与本地LLM：安全文档问答、专有知识库、审计跟踪、多用户访问控制、企业级。",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/zh/local-llms/corporate-rag-local-llms",
     "cluster": "local-llms"
   },
@@ -12766,7 +12766,7 @@
     "title": "RAG Corporativo con LLMs Locales: Q&A Documental para Organizaciones",
     "excerpt": "RAG corporativo con LLMs locales: Q&A documental seguro, bases de conocimiento propietarias, audit trails, control de acceso multiusuario, empresa.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/es/local-llms/corporate-rag-local-llms",
     "cluster": "local-llms"
   },
@@ -12775,7 +12775,7 @@
     "title": "RAG Corporativo com LLMs Locais: Q&A Documental para Organizações",
     "excerpt": "RAG corporativo com LLMs locais: Q&A documental seguro, bases de conhecimento proprietárias, audit trails, controle de acesso multiusuário, empresa.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/pt/local-llms/corporate-rag-local-llms",
     "cluster": "local-llms"
   },
@@ -12784,7 +12784,7 @@
     "title": "⁨RAG⁩ المؤسسي بنماذج ⁨LLM⁩ المحلية: أسئلة وأجوبة المستندات للمؤسسات",
     "excerpt": "⁨RAG⁩ المحلي يبقي مستندات الشركة داخل المنشأة ويلغي تكاليف ⁨API⁩. يغطي استيعاب المستندات والتحكم بالوصول متعدد المستخدمين ومسارات التدقيق المؤسسية.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/ar/local-llms/corporate-rag-local-llms",
     "cluster": "local-llms"
   },
@@ -12793,7 +12793,7 @@
     "title": "기업용 RAG와 로컬 LLM: 조직을 위한 문서 Q&A",
     "excerpt": "로컬 LLM을 활용한 기업용 RAG: 안전한 문서 Q&A, 독점 지식 베이스, 감사 추적, 다중 사용자 접근 제어, 엔터프라이즈.",
     "publishDate": "2026-04-04",
-    "dateModified": "2026-04-04",
+    "dateModified": "2026-12-13",
     "url": "/ko/local-llms/corporate-rag-local-llms",
     "cluster": "local-llms"
   },
@@ -14744,81 +14744,81 @@
   {
     "lang": "en",
     "title": "How to Build a Secure Offline Local LLM Workflow",
-    "excerpt": "Secure offline local LLM workflow: Air-gapped server, encrypted USB data transfer, hardcopy output. No network risk.",
+    "excerpt": "Secure offline local LLM workflow: Air-gapped server, encrypted USB data transfer, hardcopy output. The model machine has no network connection.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/local-llms/secure-offline-local-llm-workflow",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "Sichere Offline-Workflow mit lokalen LLMs aufbauen",
-    "excerpt": "Sichere Offline-LLM-Workflow: Isolierter Server, verschlüsselter USB-Datentransfer, Hardcopy-Ausgabe. Null Netzwerkrisiko.",
+    "excerpt": "Sichere Offline-LLM-Workflow: Isolierter Server, verschlüsselter USB-Datentransfer, Hardcopy-Ausgabe. Der Modellrechner hat keine Netzwerkverbindung.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/de/local-llms/secure-offline-local-llm-workflow",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "Construire un flux de travail LLM sécurisé hors ligne",
-    "excerpt": "Flux de travail LLM sécurisé hors ligne : serveur isolé, transfert USB chiffré, sortie papier. Zéro risque réseau.",
+    "excerpt": "Flux de travail LLM sécurisé hors ligne : serveur isolé, transfert USB chiffré, sortie papier. La machine du modèle n'a aucune connexion réseau.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/fr/local-llms/secure-offline-local-llm-workflow",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "セキュアなオフラインローカルLLMワークフローの構築",
-    "excerpt": "セキュアなオフラインLLMワークフロー：エアギャップサーバー、暗号化USBデータ転送、ハードコピー出力。ネットワークリスク0。",
+    "excerpt": "セキュアなオフラインLLMワークフロー：エアギャップサーバー、暗号化USBデータ転送、ハードコピー出力。モデル用マシンはネットワークに接続しません。",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/ja/local-llms/secure-offline-local-llm-workflow",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "构建安全的离线本地LLM工作流",
-    "excerpt": "安全离线LLM工作流：气隙服务器、加密USB数据传输、硬拷贝输出。零网络风险。",
+    "excerpt": "安全离线LLM工作流：气隙服务器、加密USB数据传输、硬拷贝输出。运行模型的机器没有网络连接。",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/zh/local-llms/secure-offline-local-llm-workflow",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "Cómo construir un flujo de trabajo local con LLM offline seguro",
-    "excerpt": "Flujo de trabajo LLM offline seguro: servidor air-gapped, transferencia de datos por USB cifrado, salida en papel. Sin riesgo de red.",
+    "excerpt": "Flujo de trabajo LLM offline seguro: servidor air-gapped, transferencia de datos por USB cifrado, salida en papel. El equipo del modelo no tiene conexión de red.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/es/local-llms/secure-offline-local-llm-workflow",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "Como construir um fluxo de trabalho local com LLM offline seguro",
-    "excerpt": "Fluxo de trabalho LLM offline seguro: servidor air-gapped, transferência de dados por USB criptografado, saída em papel. Sem risco de rede.",
+    "excerpt": "Fluxo de trabalho LLM offline seguro: servidor air-gapped, transferência de dados por USB criptografado, saída em papel. A máquina do modelo não tem conexão de rede.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/pt/local-llms/secure-offline-local-llm-workflow",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "كيفية بناء سير عمل آمن لنموذج ⁨LLM⁩ محلي يعمل دون اتصال",
-    "excerpt": "سير عمل ⁨LLM⁩ آمن دون اتصال: خادم معزول عن الشبكة (⁨air-gap⁩)، ونقل البيانات عبر ⁨USB⁩ مشفّر، ومخرجات ورقية. بلا أي مخاطر شبكية أو تسريب.",
+    "excerpt": "سير عمل ⁨LLM⁩ آمن دون اتصال: خادم معزول عن الشبكة (⁨air-gap⁩)، ونقل البيانات عبر ⁨USB⁩ مشفّر، ومخرجات ورقية. جهاز النموذج غير متصل بأي شبكة.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/ar/local-llms/secure-offline-local-llm-workflow",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "안전한 오프라인 로컬 LLM 워크플로우 구축 방법",
-    "excerpt": "안전한 오프라인 로컬 LLM 워크플로우: Air-gapped 서버, 암호화된 USB 데이터 전송, 하드카피 출력. 네트워크 위험 없음.",
+    "excerpt": "안전한 오프라인 로컬 LLM 워크플로우: Air-gapped 서버, 암호화된 USB 데이터 전송, 하드카피 출력. 모델을 실행하는 컴퓨터는 네트워크에 연결되지 않습니다.",
     "publishDate": "2026-04-05",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/ko/local-llms/secure-offline-local-llm-workflow",
     "cluster": "local-llms"
   },
@@ -16769,81 +16769,81 @@
   {
     "lang": "en",
     "title": "Xinference: Run Llama 3, Qwen, ChatGLM & Mistral Locally 2026",
-    "excerpt": "Xinference supports Llama 3, Qwen2.5, ChatGLM4, and Mistral out of the box. pip install, xi launch, done — OpenAI-compatible API at localhost:9997.",
+    "excerpt": "Xinference serves Llama 3, Qwen, GLM-4 and Mistral. pip install, then xinference launch, and you get an OpenAI-compatible API at localhost:9997.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/local-llms/xinference-llama-qwen-chatglm-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
     "title": "Xinference: Llama 3, Qwen, ChatGLM & Mistral lokal ausführen 2026",
-    "excerpt": "Xinference unterstützt Llama 3, Qwen2.5, ChatGLM4 und Mistral nativ. Einrichten mit pip, Modell per xi launch starten — OpenAI-API auf localhost:9997.",
+    "excerpt": "Xinference stellt Llama 3, Qwen, GLM-4 und Mistral bereit. Mit pip installieren, per xinference launch starten: OpenAI-API auf localhost:9997.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/de/local-llms/xinference-llama-qwen-chatglm-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
     "title": "Xinference : exécuter Llama 3, Qwen, ChatGLM & Mistral localement 2026",
-    "excerpt": "Xinference supporte Llama 3, Qwen2.5, ChatGLM4 et Mistral nativement. pip install, xi launch — API compatible OpenAI disponible sur localhost:9997.",
+    "excerpt": "Xinference sert Llama 3, Qwen, GLM-4 et Mistral en local. pip install puis xinference launch : une API compatible OpenAI sur localhost:9997.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/fr/local-llms/xinference-llama-qwen-chatglm-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
     "title": "Xinference：Llama 3・Qwen・ChatGLM・Mistralをローカルで実行する2026年版ガイド",
-    "excerpt": "XinferenceはLlama 3、Qwen2.5、ChatGLM4、Mistralをネイティブサポート。pip installで導入、xinference-localで起動、xi launchで任意のモデルをlocalhost:9997のOpenAI互換APIで利用できます。",
+    "excerpt": "XinferenceでLlama 3、Qwen、GLM-4、Mistralを実行。pip installとxinference launchで、localhost:9997のOpenAI互換APIが使えます。",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/ja/local-llms/xinference-llama-qwen-chatglm-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
     "title": "Xinference：本地运行Llama 3、Qwen、ChatGLM与Mistral — 2026年完整指南",
-    "excerpt": "Xinference是原生支持Llama 3、Qwen2.5、ChatGLM4和Mistral的开源本地推理框架。单条pip install命令安装，xinference-local启动服务器，xi launch加载模型，通过localhost:9997的OpenAI兼容API提供服务，无需额外配置。",
+    "excerpt": "Xinference可运行Llama 3、Qwen、GLM-4和Mistral。pip install安装，xinference launch启动模型，即可在localhost:9997使用OpenAI兼容API。",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/zh/local-llms/xinference-llama-qwen-chatglm-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
     "title": "Xinference: ejecutar Llama 3, Qwen, ChatGLM y Mistral localmente 2026",
-    "excerpt": "Servidor LLM local con 200+ modelos: Llama 3, Qwen2.5, ChatGLM4 y Mistral. pip install + xi launch — API OpenAI-compatible en localhost:9997 en minutos.",
+    "excerpt": "Xinference sirve Llama 3, Qwen, GLM-4 y Mistral. Instala con pip, lanza con xinference launch y usa una API compatible con OpenAI en localhost:9997.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/es/local-llms/xinference-llama-qwen-chatglm-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
     "title": "Xinference: executar Llama 3, Qwen, ChatGLM e Mistral localmente 2026",
-    "excerpt": "Xinference suporta Llama 3, Qwen2.5, ChatGLM4 e Mistral nativamente. pip install, xi launch — API compatível com OpenAI disponível em localhost:9997.",
+    "excerpt": "O Xinference serve Llama 3, Qwen, GLM-4 e Mistral. Instale com pip, use xinference launch e acesse a API compatível com OpenAI em localhost:9997.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-05-23",
+    "dateModified": "2026-12-13",
     "url": "/pt/local-llms/xinference-llama-qwen-chatglm-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
     "title": "⁨Xinference⁩: تشغيل ⁨Llama 3⁩ و⁨Qwen⁩ و⁨ChatGLM⁩ و⁨Mistral⁩ محليًا ⁨2026⁩",
-    "excerpt": "يدعم ⁨Xinference 200⁩+ نموذج منها ⁨Llama 3⁩ و⁨Qwen2.5⁩ و⁨ChatGLM4⁩ و⁨Mistral⁩ — ⁨pip install⁩ ثم ⁨xinference launch⁩، و⁨API⁩ متوافقة مع ⁨OpenAI⁩ على ⁨localhost⁩:⁨9997⁩.",
+    "excerpt": "يقدّم Xinference نماذج Llama 3 وQwen وGLM-4 وMistral. ثبّته بـ pip وشغّل xinference launch لتحصل على API متوافقة مع OpenAI على localhost:9997.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-08-31",
+    "dateModified": "2026-12-13",
     "url": "/ar/local-llms/xinference-llama-qwen-chatglm-mistral",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
     "title": "Xinference: Llama 3, Qwen, ChatGLM & Mistral 로컬 실행 가이드 2026",
-    "excerpt": "Xinference는 Llama 3, Qwen2.5, ChatGLM4, Mistral을 기본 지원합니다. pip install 후 xi launch 한 번으로 localhost:9997에서 OpenAI 호환 API를 사용할 수 있습니다.",
+    "excerpt": "Xinference로 Llama 3, Qwen, GLM-4, Mistral 실행. pip 설치 후 xinference launch로 localhost:9997 OpenAI 호환 API를 씁니다.",
     "publishDate": "2026-05-23",
-    "dateModified": "2026-08-28",
+    "dateModified": "2026-12-13",
     "url": "/ko/local-llms/xinference-llama-qwen-chatglm-mistral",
     "cluster": "local-llms"
   },
@@ -17416,82 +17416,82 @@
   },
   {
     "lang": "en",
-    "title": "UAE PDPL Executive Regulations (2026): Data Sovereignty & Running AI On-Premise",
-    "excerpt": "UAE PDPL executive regulations are now issued and the law is in full enforcement in 2026 (compliance by Jan 1, 2027). Running AI on-premise keeps personal data in-country.",
+    "title": "UAE PDPL Executive Regulations Status (2026): Data Sovereignty & On-Premise AI",
+    "excerpt": "UAE PDPL executive regulations are still unpublished (2026). See what applies now, the cross-border transfer rules and how on-premise AI keeps data local.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-30",
+    "dateModified": "2026-12-13",
     "url": "/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "de",
-    "title": "UAE PDPL Durchführungsverordnungen (2026): Datensouveränität & KI On-Premise betreiben",
-    "excerpt": "Die UAE-PDPL-Durchführungsverordnungen sind nun erlassen und das Gesetz wird 2026 aktiv durchgesetzt (Compliance bis 1. Januar 2027). KI on-premise hält Daten im Land.",
+    "title": "UAE PDPL: Stand der Durchführungsverordnungen (2026), Datensouveränität & KI On-Premise",
+    "excerpt": "Die Durchführungsverordnungen zum UAE PDPL fehlen noch (2026). Was jetzt gilt, welche Regeln für Auslandstransfers greifen und wie lokale KI hilft.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/de/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "fr",
-    "title": "Executive Regulations de la UAE PDPL (2026) : souveraineté des données et IA en interne",
-    "excerpt": "Les executive regulations de la UAE PDPL sont désormais publiés et la loi est en pleine application en 2026 (conformité avant le 1er janvier 2027). L'IA on-premise garde les données dans le pays.",
+    "title": "UAE PDPL : où en sont les règlements d'application (2026), souveraineté des données et IA on-premise",
+    "excerpt": "Les règlements d'application de l'UAE PDPL ne sont pas publiés (2026). Ce qui s'applique, les règles de transfert et l'apport de l'IA locale aux EAU.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/fr/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "ja",
-    "title": "UAE PDPL施行規則（2026年）：データ主権とAIのオンプレミス運用",
-    "excerpt": "UAE PDPLの施行規則が発行され、法律は2026年に本格施行中（2027年1月1日までに準拠）。AIをオンプレミス運用すればデータは国内に留まります。",
+    "title": "UAE PDPL施行規則の状況（2026年）：データ主権とオンプレミスのローカルAI",
+    "excerpt": "UAE PDPLの施行規則は未公表です（2026年）。現時点で適用される内容、国外移転のルール、ローカルAIがデータを国内に保つ仕組みを解説します。",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ja/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "zh",
-    "title": "阿联酋PDPL实施细则（2026）：数据主权与本地部署AI",
-    "excerpt": "阿联酋PDPL实施细则现已发布，法律于2026年全面执行（2027年1月1日前合规）。本地部署运行AI可使个人数据留在境内。",
+    "title": "阿联酋PDPL实施细则现状（2026）：数据主权与本地部署AI",
+    "excerpt": "阿联酋PDPL实施细则尚未发布（2026年）。本文说明现行适用内容、个人数据出境规则与影响评估要求，以及本地部署AI如何让提示词和数据留在阿联酋境内。",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/zh/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "es",
-    "title": "Reglamentos Ejecutivos de la UAE PDPL (2026): soberanía de datos y ejecutar IA on-premise",
-    "excerpt": "Los reglamentos ejecutivos de la UAE PDPL ya están emitidos y la ley se aplica plenamente en 2026 (cumplimiento antes del 1 de enero de 2027). La IA on-premise mantiene los datos en el país.",
+    "title": "UAE PDPL: estado de los reglamentos ejecutivos (2026), soberanía de datos e IA on-premise",
+    "excerpt": "Los reglamentos ejecutivos de la UAE PDPL siguen sin publicarse (2026). Qué se aplica ya, reglas de transferencia y cómo la IA local mantiene los datos.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/es/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "pt",
-    "title": "Executive Regulations do UAE PDPL (2026): soberania de dados e IA on-premise",
-    "excerpt": "Os executive regulations do UAE PDPL já foram emitidos e a lei está em plena aplicação em 2026 (conformidade até 1º de janeiro de 2027). A IA on-premise mantém os dados no país.",
+    "title": "UAE PDPL: situação dos regulamentos executivos (2026), soberania de dados e IA on-premise",
+    "excerpt": "Os regulamentos executivos do UAE PDPL ainda não foram publicados (2026). O que já vale, as regras de transferência e como a IA local retém os dados.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/pt/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "ar",
-    "title": "اللائحة التنفيذية لـ ⁨PDPL⁩ الإمارات (⁨2026⁩): سيادة البيانات وتشغيل الذكاء الاصطناعي محليًا",
-    "excerpt": "صدرت اللائحة التنفيذية لـ ⁨PDPL⁩ الإمارات والقانون في التنفيذ الكامل في ⁨2026⁩ (الامتثال بحلول 1 يناير ⁨2027⁩). تشغيل ⁨AI⁩ محليًا يُبقي البيانات داخل الدولة.",
+    "title": "PDPL الإمارات: وضع اللائحة التنفيذية (2026) وسيادة البيانات والذكاء الاصطناعي المحلي",
+    "excerpt": "لم تُنشر بعد اللائحة التنفيذية لقانون حماية البيانات الإماراتي (2026). ما ينطبق الآن وقواعد النقل وكيف يُبقي الذكاء المحلي البيانات.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ar/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
   {
     "lang": "ko",
-    "title": "UAE PDPL 시행 규정(2026): 데이터 주권과 온프레미스 AI 운영",
-    "excerpt": "UAE PDPL 시행 규정이 발행되어 법률이 2026년 전면 시행 중입니다(2027년 1월 1일까지 준수). AI를 온프레미스로 운영하면 개인 데이터가 국내에 유지됩니다.",
+    "title": "UAE PDPL 시행 규정 현황(2026): 데이터 주권과 온프레미스 AI",
+    "excerpt": "UAE PDPL 시행 규정은 아직 공표되지 않았습니다(2026). 현재 적용되는 내용, 국외 이전 규칙, 로컬 AI로 데이터를 국내에 두는 방법을 설명합니다.",
     "publishDate": "2026-06-14",
-    "dateModified": "2026-08-29",
+    "dateModified": "2026-12-13",
     "url": "/ko/local-llms/uae-pdpl-data-sovereignty-local-ai-2026",
     "cluster": "local-llms"
   },
@@ -28270,82 +28270,82 @@
   },
   {
     "lang": "en",
-    "title": "AutoGen Review: Maintenance-Mode Status & AG2 Fork",
-    "excerpt": "AutoGen, Microsoft's original multi-agent framework, has been in maintenance mode since October 2025. This review covers legacy AutoGen and its AG2 fork.",
+    "title": "AutoGen Review: Archived Status & the AG2 Fork",
+    "excerpt": "AutoGen review: Microsoft has archived the framework. What that means, how AG2 and Microsoft Agent Framework differ, plus RAG, Docker and cost.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/autogen-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
-    "title": "AutoGen-Rezension: Wartungsmodus-Status & AG2-Fork",
-    "excerpt": "AutoGen, Microsofts ursprüngliches Multi-Agenten-Framework, befindet sich seit Oktober 2025 im Wartungsmodus. Diese Bewertung behandelt das Legacy-AutoGen-Projekt und seinen AG2-Fork.",
+    "title": "AutoGen-Rezension: Archiviert & der AG2-Fork",
+    "excerpt": "AutoGen-Rezension: Microsoft hat das Framework archiviert. Was das bedeutet, wie sich AG2 und Microsoft Agent Framework unterscheiden, RAG und Kosten.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/autogen-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
-    "title": "AutoGen: mode maintenance et fork AG2",
-    "excerpt": "AutoGen, framework multi-agents originel de Microsoft, est en mode maintenance depuis octobre 2025. Cet avis couvre le projet AutoGen historique et son fork AG2.",
+    "title": "Avis AutoGen : projet archivé et fork AG2",
+    "excerpt": "Avis AutoGen : Microsoft a archivé le framework. Ce que cela implique, les différences avec AG2 et Microsoft Agent Framework, le RAG et le coût.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/autogen-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
-    "title": "AutoGenレビュー：メンテナンスモードとAG2フォーク",
-    "excerpt": "AutoGenはMicrosoftの旧来型マルチエージェントフレームワークで、2025年10月からメンテナンスモードです。本レビューはレガシー版AutoGenとそのAG2フォークを扱います。",
+    "title": "AutoGenレビュー：アーカイブ化とAG2フォーク",
+    "excerpt": "AutoGenレビュー：Microsoftはフレームワークをアーカイブ化しました。影響、AG2やMicrosoft Agent Frameworkとの違い、RAG、Docker、費用を解説します。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/autogen-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
-    "title": "AutoGen 评测：维护模式与 AG2 分支",
-    "excerpt": "AutoGen 是 Microsoft 最初的多智能体框架，自 2025 年 10 月起进入维护模式。本文评测遗留版 AutoGen 及其 AG2 分支。",
+    "title": "AutoGen评测：项目已归档与AG2分支",
+    "excerpt": "AutoGen评测：微软已将该框架归档。这意味着什么，AG2与Microsoft Agent Framework有何区别，以及RAG、Docker隔离、本地模型和使用成本，并说明最新版本与迁移方法。",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/autogen-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
-    "title": "Reseña de AutoGen: modo mantenimiento y fork AG2",
-    "excerpt": "AutoGen, el framework multiagente original de Microsoft, está en modo de mantenimiento desde octubre de 2025. Esta reseña cubre el AutoGen legado y su fork AG2.",
+    "title": "Reseña de AutoGen: archivado y el fork AG2",
+    "excerpt": "Reseña de AutoGen: Microsoft ha archivado el framework. Qué implica, diferencias con AG2 y Microsoft Agent Framework, además de RAG, Docker y coste.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/autogen-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
-    "title": "AutoGen: modo de manutenção e fork AG2",
-    "excerpt": "O AutoGen, framework multiagente original da Microsoft, está em modo de manutenção desde outubro de 2025. Esta análise cobre o AutoGen legado e seu fork AG2.",
+    "title": "Análise do AutoGen: arquivado e o fork AG2",
+    "excerpt": "Análise do AutoGen: a Microsoft arquivou o framework. O que isso significa, diferenças para AG2 e Microsoft Agent Framework, além de RAG e custos.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/autogen-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
-    "title": "مراجعة AutoGen: وضع الصيانة وفرع AG2",
-    "excerpt": "AutoGen، إطار Microsoft الأصلي متعدد الوكلاء، في وضع صيانة منذ أكتوبر 2025. تغطي هذه المراجعة نسخة AutoGen القديمة وفرعها AG2.",
+    "title": "مراجعة AutoGen: الأرشفة ومشروع AG2",
+    "excerpt": "مراجعة AutoGen: أرشفت Microsoft الإطار. ماذا يعني ذلك، وما الفرق مع AG2 وMicrosoft Agent Framework، إضافة إلى RAG وDocker والتكلفة.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/autogen-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
-    "title": "AutoGen 리뷰: 유지보수 모드와 AG2 포크",
-    "excerpt": "AutoGen은 Microsoft의 원조 멀티 에이전트 프레임워크로, 2025년 10월부터 유지보수 모드입니다. 이 리뷰는 레거시 AutoGen과 그 AG2 포크를 다룹니다.",
+    "title": "AutoGen 리뷰: 아카이브 상태와 AG2 포크",
+    "excerpt": "AutoGen 리뷰: Microsoft가 프레임워크를 아카이브했습니다. 그 의미, AG2와 Microsoft Agent Framework의 차이, RAG, Docker, 비용을 설명합니다.",
     "publishDate": "2026-09-05",
-    "dateModified": "2026-09-05",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/autogen-review",
     "cluster": "power-local-llm"
   },
@@ -28516,7 +28516,7 @@
     "title": "Semantic Kernel Review: Features, Pricing, Alternatives",
     "excerpt": "Semantic Kernel is Microsoft's free, MIT-licensed SDK for LLM apps in .NET, Python, and Java — now in maintenance mode. Verified status, pricing, and code.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/semantic-kernel-review",
     "cluster": "power-local-llm"
   },
@@ -28525,7 +28525,7 @@
     "title": "Semantic-Kernel-Rezension: Funktionen, Preise, Alternativen",
     "excerpt": "Semantic Kernel ist Microsofts kostenloses, MIT-lizenziertes SDK für LLM-Apps in .NET, Python und Java — jetzt im Wartungsmodus. Geprüfter Status, Preise, Code.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/semantic-kernel-review",
     "cluster": "power-local-llm"
   },
@@ -28534,7 +28534,7 @@
     "title": "Semantic Kernel: fonctionnalités, tarifs, alternatives",
     "excerpt": "Semantic Kernel est le SDK gratuit et sous licence MIT de Microsoft pour applications LLM en .NET, Python et Java — désormais en mode maintenance. Statut, tarifs, code vérifiés.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/semantic-kernel-review",
     "cluster": "power-local-llm"
   },
@@ -28543,7 +28543,7 @@
     "title": "Semantic Kernelレビュー：機能・料金・代替ツール",
     "excerpt": "Semantic KernelはMicrosoftの無料・MIT-licensed SDKで、.NET、Python、JavaでLLMアプリを構築——現在はメンテナンスモード。検証済みの状況・料金・コードを掲載。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/semantic-kernel-review",
     "cluster": "power-local-llm"
   },
@@ -28552,7 +28552,7 @@
     "title": "Semantic Kernel 评测：功能、定价、替代方案",
     "excerpt": "Semantic Kernel 是微软免费、MIT-licensed 的 SDK，用于在 .NET、Python 和 Java 中构建 LLM 应用——现已进入维护模式。经核实的现状、定价与代码。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/semantic-kernel-review",
     "cluster": "power-local-llm"
   },
@@ -28561,7 +28561,7 @@
     "title": "Semantic Kernel: funciones, precios y alternativas",
     "excerpt": "Semantic Kernel es el SDK gratuito de Microsoft con licencia MIT para apps LLM en .NET, Python y Java — ahora en modo mantenimiento. Estado, precios y código verificados.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/semantic-kernel-review",
     "cluster": "power-local-llm"
   },
@@ -28570,7 +28570,7 @@
     "title": "Semantic Kernel: recursos, preços e alternativas",
     "excerpt": "O Semantic Kernel é o SDK gratuito da Microsoft, com licença MIT, para apps LLM em .NET, Python e Java — agora em modo de manutenção. Status, preços e código verificados.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/semantic-kernel-review",
     "cluster": "power-local-llm"
   },
@@ -28579,7 +28579,7 @@
     "title": "مراجعة Semantic Kernel: الميزات والتسعير والبدائل",
     "excerpt": "Semantic Kernel هو SDK مجاني من Microsoft برخصة MIT لتطبيقات LLM بلغات .NET وPython وJava — أصبح الآن في وضع الصيانة. حالة وتسعير وكود موثّقان.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/semantic-kernel-review",
     "cluster": "power-local-llm"
   },
@@ -28588,7 +28588,7 @@
     "title": "Semantic Kernel 리뷰: 기능, 가격, 대안",
     "excerpt": "Semantic Kernel은 .NET, Python, Java용 LLM 앱을 위한 Microsoft의 무료 MIT-licensed SDK입니다—현재는 유지보수 모드입니다. 검증된 현황, 가격, 코드를 확인하세요.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/semantic-kernel-review",
     "cluster": "power-local-llm"
   },
@@ -29488,7 +29488,7 @@
     "title": "txtai Review: The Embedded Vector Database That Skips the Server",
     "excerpt": "txtai is a free, open-source (Apache 2.0) Python library combining an embedded vector database, RAG pipelines, and LLM workflows in one importable package — no separate server required.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/txtai-embedded-vector-database-review",
     "cluster": "power-local-llm"
   },
@@ -29497,7 +29497,7 @@
     "title": "txtai-Rezension: Vektordatenbank ohne separaten Server (Apache 2.0)",
     "excerpt": "txtai ist eine kostenlose Open-Source-Python-Bibliothek (Apache 2.0), die eingebettete Vektordatenbank, RAG-Pipelines und LLM-Workflows in einem Paket vereint — ohne separaten Server.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/txtai-embedded-vector-database-review",
     "cluster": "power-local-llm"
   },
@@ -29506,7 +29506,7 @@
     "title": "txtai: la base vectorielle embarquée, sans serveur à déployer (guide)",
     "excerpt": "txtai est une bibliothèque Python open source (Apache 2.0) qui combine base vectorielle embarquée, pipelines RAG et workflows LLM en un seul paquet, sans serveur séparé.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/txtai-embedded-vector-database-review",
     "cluster": "power-local-llm"
   },
@@ -29515,7 +29515,7 @@
     "title": "txtai比較:サーバー不要の組み込みベクトルDB（Apache 2.0）",
     "excerpt": "txtaiはベクトルDB・RAGパイプライン・LLMワークフローを1パッケージに統合した無料のオープンソースPythonライブラリ（Apache 2.0）。別サーバー不要で動作する。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/txtai-embedded-vector-database-review",
     "cluster": "power-local-llm"
   },
@@ -29524,7 +29524,7 @@
     "title": "txtai 评测:无需服务器的嵌入式向量数据库（Apache 2.0）",
     "excerpt": "txtai是一个免费开源的Python库(Apache 2.0),将嵌入式向量数据库、RAG流水线与LLM工作流整合在一个包中,无需单独部署服务器。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/txtai-embedded-vector-database-review",
     "cluster": "power-local-llm"
   },
@@ -29533,7 +29533,7 @@
     "title": "txtai: la base de datos vectorial embebida que no necesita servidor",
     "excerpt": "txtai es una biblioteca Python de código abierto (Apache 2.0) que combina base de datos vectorial embebida, pipelines RAG y flujos de trabajo LLM en un solo paquete, sin servidor separado.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/txtai-embedded-vector-database-review",
     "cluster": "power-local-llm"
   },
@@ -29542,7 +29542,7 @@
     "title": "txtai: o banco de dados vetorial embutido que dispensa servidor",
     "excerpt": "txtai é uma biblioteca Python de código aberto (Apache 2.0) que combina banco de dados vetorial embutido, pipelines RAG e workflows de LLM em um único pacote, sem servidor separado.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/txtai-embedded-vector-database-review",
     "cluster": "power-local-llm"
   },
@@ -29551,7 +29551,7 @@
     "title": "مراجعة txtai: قاعدة بيانات متجهية مضمّنة بلا خادم (Apache 2.0)",
     "excerpt": "txtai مكتبة Python مفتوحة المصدر ومجانية (Apache 2.0) تجمع قاعدة بيانات متجهية مضمّنة وخطوط أنابيب RAG وسير عمل نماذج اللغة الكبيرة في حزمة واحدة، دون خادم منفصل.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/txtai-embedded-vector-database-review",
     "cluster": "power-local-llm"
   },
@@ -29560,88 +29560,88 @@
     "title": "txtai 리뷰: 서버 없는 임베디드 벡터 DB (Apache 2.0)",
     "excerpt": "txtai는 임베디드 벡터 데이터베이스, RAG 파이프라인, LLM 워크플로를 하나로 통합한 무료 오픈소스 Python 라이브러리(Apache 2.0)로, 별도 서버가 필요 없다.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/txtai-embedded-vector-database-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "en",
-    "title": "Quivr Review: Is the Open-Source \"Second Brain\" Still Alive?",
-    "excerpt": "Quivr is an Apache 2.0 Python RAG library, not a self-hosted chat app. Its main branch has had no commits since June 2025 — what that means in 2026.",
+    "title": "Quivr Review: The Former \"Second Brain\" Is Now a Search Engine",
+    "excerpt": "Quivr V2 is an MIT-licensed, self-hosted engine for document search and alerts, not a chat app or RAG library. Setup, limits and where V1 went.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
-    "title": "Quivr-Rezension: Python-Bibliothek statt Self-Hosted-Chat-App",
-    "excerpt": "Quivr ist eine Apache-2.0-Python-Bibliothek für RAG, keine selbst gehostete Chat-App. Der Hauptzweig hat seit Juni 2025 keinen Commit — der Status 2026 im Detail.",
+    "title": "Quivr-Rezension: Aus dem „Second Brain“ wurde eine Suchmaschine",
+    "excerpt": "Quivr V2 ist eine selbst gehostete Engine unter MIT-Lizenz für Dokumentsuche und Alerts, keine Chat-App mehr. Installation, Grenzen und Verbleib von V1.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
-    "title": "Quivr: une bibliothèque Python, plus une appli à héberger",
-    "excerpt": "Quivr est une bibliothèque Python RAG sous licence Apache 2.0, pas une application de chat auto-hébergée. Sa branche principale est figée depuis juin 2025 — le point complet.",
+    "title": "Avis Quivr : l'ancien « second cerveau » est devenu un moteur",
+    "excerpt": "Quivr V2 est un moteur auto-hébergé sous licence MIT pour la recherche de documents et les alertes, plus une appli de chat. Installation, limites et V1.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
-    "title": "Quivr（quivr-core）：Apache 2.0のPython製RAGライブラリ、メイン更新は2025年6月で停止",
-    "excerpt": "QuivrはApache 2.0のPython製RAGライブラリで、セルフホスト型チャットアプリではありません。mainブランチは2025年6月以降停止 — 2026年時点の実態を解説。",
+    "title": "Quivrレビュー：「セカンドブレイン」は検索エンジンに",
+    "excerpt": "Quivr V2はMITライセンスの自前ホスト型エンジンで、文書の検索とアラートを担います。チャットアプリではありません。導入方法、制限、V1の行方を解説します。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
-    "title": "Quivr评测：quivr-core，Apache 2.0 Python RAG库，主分支自2025年6月起停更",
-    "excerpt": "Quivr 是采用 Apache 2.0 许可的 Python RAG 库，并非自托管聊天应用。主分支自 2025 年 6 月起停更——2026 年的真实现状解析。",
+    "title": "Quivr评测：昔日的“第二大脑”已变成搜索引擎",
+    "excerpt": "Quivr V2 是采用 MIT 许可证的自托管引擎，负责文档搜索和提醒，已不再是聊天应用。本文介绍安装方法、主要限制、许可证变化、当前版本情况以及旧版 V1 代码现在的去向。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
-    "title": "Quivr: una librería Python, ya no una app para autoalojar",
-    "excerpt": "Quivr es una librería Python RAG con licencia Apache 2.0, no una app de chat autoalojada. Su rama principal no tiene commits desde junio de 2025 — el estado completo.",
+    "title": "Reseña de Quivr: el antiguo «segundo cerebro» es un buscador",
+    "excerpt": "Quivr V2 es un motor autoalojado con licencia MIT para buscar documentos y recibir alertas, ya no una app de chat. Instalación, límites y qué fue de V1.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
-    "title": "Quivr: uma biblioteca Python, não mais um app self-hosted",
-    "excerpt": "O Quivr é uma biblioteca Python de RAG sob licença Apache 2.0, não um app de chat auto-hospedado. A branch principal está parada desde junho de 2025 — o panorama completo.",
+    "title": "Análise do Quivr: o antigo “segundo cérebro” virou um motor",
+    "excerpt": "O Quivr V2 é um motor auto-hospedado com licença MIT para buscar documentos e receber alertas, não mais um app de chat. Instalação, limites e a V1.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
-    "title": "مراجعة Quivr: مكتبة بايثون بدل تطبيق دردشة مُستضاف ذاتيًا",
-    "excerpt": "Quivr مكتبة بايثون لـ RAG برخصة Apache 2.0، وليست تطبيق دردشة مُستضافًا ذاتيًا. الفرع الرئيسي متوقف منذ يونيو 2025 — الوضع الكامل لعام 2026.",
+    "title": "مراجعة Quivr: \"الدماغ الثاني\" صار محرك بحث وتنبيهات",
+    "excerpt": "أصبح Quivr V2 محركاً مستضافاً ذاتياً برخصة MIT للبحث في المستندات والتنبيهات، لا تطبيق دردشة. نشرح التثبيت والقيود ومصير الإصدار V1.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
-    "title": "Quivr 리뷰: quivr-core, 셀프 호스팅 앱이 아닌 Apache 2.0 Python RAG 라이브러리",
-    "excerpt": "Quivr는 Apache 2.0 라이선스의 Python RAG 라이브러리이며, 셀프 호스팅 채팅 앱이 아니다. 메인 브랜치는 2025년 6월부터 멈춰 있다 — 2026년 현재 상황 정리.",
+    "title": "Quivr 리뷰: \"세컨드 브레인\"은 이제 검색 엔진입니다",
+    "excerpt": "Quivr V2는 MIT 라이선스의 자체 호스팅 엔진으로, 문서 검색과 알림을 담당하며 채팅 앱이 아닙니다. 설치 방법과 제한, V1 코드의 현재 위치를 정리합니다.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/quivr-self-hosted-knowledge-assistant-review",
     "cluster": "power-local-llm"
   },
@@ -29731,7 +29731,7 @@
     "title": "MaxKB Review: Self-Hosted RAG Platform for DeepSeek and Qwen",
     "excerpt": "MaxKB (GPL-3.0) is a self-hosted RAG and agent platform deployed via Docker, connecting to local DeepSeek/Qwen models through Ollama or to cloud APIs. Verified specs for 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/maxkb-review",
     "cluster": "power-local-llm"
   },
@@ -29740,7 +29740,7 @@
     "title": "MaxKB Review: Selbst gehostete RAG-Plattform für DeepSeek und Qwen",
     "excerpt": "MaxKB (GPL-3.0) ist eine selbst gehostete RAG- und Agenten-Plattform per Docker, die über Ollama lokale DeepSeek/Qwen-Modelle oder Cloud-APIs anbindet. Geprüfte Angaben für 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/maxkb-review",
     "cluster": "power-local-llm"
   },
@@ -29749,7 +29749,7 @@
     "title": "MaxKB Review: plateforme RAG auto-hébergée pour DeepSeek et Qwen",
     "excerpt": "MaxKB (GPL-3.0) est une plateforme RAG et agents auto-hébergée via Docker, connectant des modèles locaux DeepSeek/Qwen via Ollama ou des API cloud. Données vérifiées pour 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/maxkb-review",
     "cluster": "power-local-llm"
   },
@@ -29758,7 +29758,7 @@
     "title": "MaxKBレビュー：DeepSeekとQwen対応のセルフホスト型RAGプラットフォーム",
     "excerpt": "MaxKB（GPL-3.0）はDockerでセルフホストするRAG・エージェント基盤。Ollama経由でDeepSeek/Qwenのローカルモデル、またはクラウドAPIに接続可能。2026年時点で検証済み。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/maxkb-review",
     "cluster": "power-local-llm"
   },
@@ -29767,7 +29767,7 @@
     "title": "MaxKB评测：面向DeepSeek和Qwen的自托管RAG平台",
     "excerpt": "MaxKB（GPL-3.0）是通过Docker自托管的RAG与智能体平台，可通过Ollama连接本地DeepSeek/Qwen模型，或连接云端API。2026年已核实数据。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/maxkb-review",
     "cluster": "power-local-llm"
   },
@@ -29776,7 +29776,7 @@
     "title": "MaxKB Review: plataforma RAG autoalojada para DeepSeek y Qwen",
     "excerpt": "MaxKB (GPL-3.0) es una plataforma RAG y de agentes autoalojada vía Docker, que conecta modelos locales DeepSeek/Qwen mediante Ollama o APIs en la nube. Datos verificados para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/maxkb-review",
     "cluster": "power-local-llm"
   },
@@ -29785,7 +29785,7 @@
     "title": "MaxKB Review: plataforma RAG auto-hospedada para DeepSeek e Qwen",
     "excerpt": "MaxKB (GPL-3.0) é uma plataforma RAG e de agentes auto-hospedada via Docker, conectando modelos locais DeepSeek/Qwen via Ollama ou APIs de nuvem. Dados verificados para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/maxkb-review",
     "cluster": "power-local-llm"
   },
@@ -29794,7 +29794,7 @@
     "title": "مراجعة MaxKB: منصة RAG ذاتية الاستضافة لنماذج DeepSeek وQwen",
     "excerpt": "MaxKB (رخصة GPL-3.0) منصة RAG ووكلاء ذاتية الاستضافة عبر Docker، تتصل بنماذج DeepSeek/Qwen المحلية عبر Ollama أو بواجهات برمجة سحابية. بيانات موثقة لعام 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/maxkb-review",
     "cluster": "power-local-llm"
   },
@@ -29803,7 +29803,7 @@
     "title": "MaxKB 리뷰: DeepSeek와 Qwen을 위한 셀프 호스팅 RAG 플랫폼",
     "excerpt": "MaxKB(GPL-3.0)는 Docker로 셀프 호스팅하는 RAG·에이전트 플랫폼으로, Ollama를 통해 DeepSeek/Qwen 로컬 모델이나 클라우드 API에 연결됩니다. 2026년 기준 검증된 정보입니다.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/maxkb-review",
     "cluster": "power-local-llm"
   },
@@ -30379,7 +30379,7 @@
     "title": "Enterprise Chatbot Deployment with Local LLMs: Internal Helpdesk & HR Bots (2026)",
     "excerpt": "Deploy internal IT-helpdesk and HR chatbots on self-hosted LLMs: RAG over internal docs, per-employee access control, SSO integration, and ticket-deflection framing.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
     "cluster": "power-local-llm"
   },
@@ -30388,7 +30388,7 @@
     "title": "Interne Chatbots mit lokalen LLMs: IT-Helpdesk & HR-Bots im Unternehmen (2026)",
     "excerpt": "Interne IT-Helpdesk- und HR-Chatbots auf lokalen LLMs: RAG über interne Dokumente, Zugriffskontrolle pro Mitarbeiter, SSO-Integration und ehrliche Ticket-Deflektions-Messung.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
     "cluster": "power-local-llm"
   },
@@ -30397,7 +30397,7 @@
     "title": "Déployer des chatbots internes avec des LLM locaux : helpdesk IT & bots RH (2026)",
     "excerpt": "Chatbots internes helpdesk IT et RH sur LLM locaux : RAG sur documents internes, contrôle d'accès par salarié, intégration SSO et mesure honnête de la déflexion de tickets.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
     "cluster": "power-local-llm"
   },
@@ -30406,7 +30406,7 @@
     "title": "ローカルLLMで社内チャットボットを構築:ITヘルプデスク・人事Botの導入(2026)",
     "excerpt": "セルフホストLLMで社内ITヘルプデスク・人事Botを構築:社内文書へのRAG接続、従業員単位のアクセス制御、SSO連携、ITチケット偏向率の正しい測定方法。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
     "cluster": "power-local-llm"
   },
@@ -30415,7 +30415,7 @@
     "title": "本地LLM企业内部聊天机器人部署:IT帮助台与HR机器人(2026)",
     "excerpt": "在自托管LLM上部署内部IT帮助台与HR聊天机器人:RAG连接内部文档、按员工划分访问权限、SSO集成、以及诚实测量IT工单转移率。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
     "cluster": "power-local-llm"
   },
@@ -30424,7 +30424,7 @@
     "title": "Chatbots internos con LLM locales: helpdesk de IT y bots de RR. HH. (2026)",
     "excerpt": "Chatbots internos de helpdesk de IT y RR. HH. sobre LLM locales: RAG sobre documentos internos, control de acceso por empleado, integración SSO y medición honesta de la desviación de tickets.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
     "cluster": "power-local-llm"
   },
@@ -30433,7 +30433,7 @@
     "title": "Chatbots internos com LLMs locais: helpdesk de TI e bots de RH (2026)",
     "excerpt": "Chatbots internos de helpdesk de TI e RH com LLMs locais: RAG sobre documentos internos, controle de acesso por colaborador, integração SSO e medição honesta do desvio de chamados.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
     "cluster": "power-local-llm"
   },
@@ -30442,7 +30442,7 @@
     "title": "نشر روبوتات دردشة داخلية بنماذج لغوية محلية: الدعم التقني والموارد البشرية (2026)",
     "excerpt": "نشر روبوتات دردشة داخلية للدعم التقني والموارد البشرية بنماذج لغوية محلية: ربط RAG بالوثائق الداخلية، التحكم بالوصول حسب الموظف، دمج SSO، وقياس صادق لمعدل تحويل التذاكر.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
     "cluster": "power-local-llm"
   },
@@ -30451,7 +30451,7 @@
     "title": "로컬 LLM으로 사내 챗봇 구축하기: IT 헬프데스크 & HR 봇(2026)",
     "excerpt": "자체 호스팅 LLM으로 사내 IT 헬프데스크 및 HR 챗봇 구축: 내부 문서 RAG 연결, 직원 단위 접근 제어, SSO 연동, IT 티켓 전환율의 정직한 측정법.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
     "cluster": "power-local-llm"
   },
@@ -30944,81 +30944,81 @@
   {
     "lang": "en",
     "title": "Atomic Bot Review: A Packaged OpenClaw Agent App, Free Locally or Paid in the Cloud",
-    "excerpt": "Atomic Bot packages the open-source OpenClaw agent as a one-click app for macOS, Windows, and iOS. Verified MIT license, 324 GitHub stars, and 2026 cloud pricing.",
+    "excerpt": "Atomic Bot wraps the OpenClaw agent in a Mac and Windows app with paid cloud plans. Who makes it, what the license allows and why it has a warning.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/atomic-bot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Atomic Bot Review: Verpacktes OpenClaw-Agenten-App, lokal kostenlos oder bezahlt in der Cloud",
-    "excerpt": "Atomic Bot verpackt den quelloffenen OpenClaw-Agenten als Ein-Klick-App für macOS, Windows und iOS. Geprüfte MIT-Lizenz, 324 GitHub-Sterne und Cloud-Preise für 2026.",
+    "excerpt": "Atomic Bot verpackt den OpenClaw-Agenten als App für Mac und Windows mit Cloud-Tarifen. Anbieter, Lizenzgrenzen und warum es eine Warnung gibt.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/atomic-bot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Atomic Bot Review: une application OpenClaw empaquetée, gratuite en local ou payante dans le cloud",
-    "excerpt": "Atomic Bot empaquette l'agent open source OpenClaw en application en un clic pour macOS, Windows et iOS. Licence MIT vérifiée, 324 étoiles GitHub et tarifs cloud 2026.",
+    "excerpt": "Atomic Bot empaquette l'agent OpenClaw en application Mac et Windows avec offres cloud. Éditeur, limites de la licence et raison de l'alerte.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/atomic-bot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "Atomic Botレビュー：OpenClawをパッケージ化したアプリ、ローカルは無料・クラウドは有料",
-    "excerpt": "Atomic Botはオープンソースのエージェント「OpenClaw」をmacOS・Windows・iOS向けワンクリックアプリにパッケージ化。MITライセンスとGitHubスター324、2026年のクラウド料金を検証。",
+    "excerpt": "Atomic BotはOpenClawをMac・Windows向けアプリにし、クラウドプランも提供します。運営会社、ライセンスで許される範囲、更新停止の注意点を解説します。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/atomic-bot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "Atomic Bot评测：打包版OpenClaw代理应用，本地免费或云端付费",
-    "excerpt": "Atomic Bot将开源代理OpenClaw打包为适用于macOS、Windows和iOS的一键应用。已核实MIT许可证、324个GitHub星标及2026年云端定价。",
+    "excerpt": "Atomic Bot把OpenClaw代理打包为Mac和Windows应用，并提供云端套餐。本文说明开发公司、许可证允许的用途，以及为何附有停止更新警示。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/atomic-bot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Atomic Bot Review: una app empaquetada de OpenClaw, gratis en local o de pago en la nube",
-    "excerpt": "Atomic Bot empaqueta el agente de código abierto OpenClaw como una app de un clic para macOS, Windows e iOS. Licencia MIT verificada, 324 estrellas en GitHub y precios de nube 2026.",
+    "excerpt": "Atomic Bot empaqueta el agente OpenClaw en una app para Mac y Windows con planes en la nube. Quién lo hace, qué permite la licencia y por qué hay un aviso.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/atomic-bot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Atomic Bot Review: um app do OpenClaw empacotado, grátis localmente ou pago na nuvem",
-    "excerpt": "O Atomic Bot empacota o agente de código aberto OpenClaw como um app de um clique para macOS, Windows e iOS. Licença MIT verificada, 324 estrelas no GitHub e preços de nuvem de 2026.",
+    "excerpt": "O Atomic Bot empacota o agente OpenClaw em um app para Mac e Windows com planos na nuvem. Quem faz, o que a licença permite e por que há um alerta.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/atomic-bot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة Atomic Bot: تطبيق مُعبّأ يعتمد على OpenClaw، مجاني محلياً أو مدفوع على السحابة",
-    "excerpt": "يُعبّئ Atomic Bot الوكيل مفتوح المصدر OpenClaw كتطبيق بنقرة واحدة لأنظمة macOS وWindows وiOS. رخصة MIT موثّقة و324 نجمة على GitHub وأسعار السحابة لعام 2026.",
+    "excerpt": "يُعبّئ Atomic Bot وكيل OpenClaw كتطبيق لأجهزة Mac وWindows مع خطط سحابية. من يطوّره، وما تسمح به رخصته، ولماذا يحمل تحذيراً بشأن التحديثات.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/atomic-bot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "Atomic Bot 리뷰: OpenClaw를 패키징한 앱, 로컬은 무료 클라우드는 유료",
-    "excerpt": "Atomic Bot은 오픈소스 에이전트 OpenClaw를 macOS·Windows·iOS용 원클릭 앱으로 패키징합니다. MIT 라이선스와 GitHub 스타 324개, 2026년 클라우드 가격을 검증했습니다.",
+    "excerpt": "Atomic Bot은 OpenClaw 에이전트를 Mac·Windows 앱으로 패키징하고 클라우드 요금제를 제공합니다. 개발사, 라이선스 범위, 업데이트 경고 이유를 정리했습니다.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/atomic-bot-review",
     "cluster": "power-local-llm"
   },
@@ -32647,7 +32647,7 @@
     "title": "Shadow AI: Which Controls Actually Fit Your Company Size",
     "excerpt": "Shadow AI controls that actually match your company size: exposure self-assessment, detection tooling, sanctioned deployment, and an AUP checklist — plus jurisdiction notes for US, EU, China, Japan, Korea, and the Gulf.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/shadow-ai-controls-by-company-size",
     "cluster": "power-local-llm"
   },
@@ -32656,7 +32656,7 @@
     "title": "Shadow AI: Welche Kontrollen wirklich zur Unternehmensgröße passen",
     "excerpt": "Shadow-AI-Kontrollen passend zur Unternehmensgröße: Risiko-Selbsteinschätzung, Erkennungstools, freigegebene Bereitstellung und AUP-Checkliste — plus Hinweise zu US, EU, China, Japan, Korea und dem Golf.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/shadow-ai-controls-by-company-size",
     "cluster": "power-local-llm"
   },
@@ -32665,7 +32665,7 @@
     "title": "Shadow AI : quels contrôles conviennent vraiment à la taille de votre entreprise",
     "excerpt": "Contrôles Shadow AI adaptés à la taille de votre entreprise : auto-évaluation du risque, outils de détection, déploiement validé et checklist d'AUP — avec des notes juridictionnelles pour les États-Unis, l'UE, la Chine, le Japon, la Corée et le Golfe.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/shadow-ai-controls-by-company-size",
     "cluster": "power-local-llm"
   },
@@ -32674,7 +32674,7 @@
     "title": "シャドーAI：企業規模に本当に合った対策とは",
     "excerpt": "企業規模に本当に合ったシャドーAI対策：リスク自己診断、検知ツール、承認済み導入、AUPチェックリスト——米国・EU・中国・日本・韓国・湾岸諸国の法域別の留意点も解説。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/shadow-ai-controls-by-company-size",
     "cluster": "power-local-llm"
   },
@@ -32683,7 +32683,7 @@
     "title": "Shadow AI：哪些管控措施真正适合你公司的规模",
     "excerpt": "与企业规模真正匹配的Shadow AI管控措施：风险自评、检测工具、经批准的部署方案与AUP清单——并附有中国、欧盟、美国、日本、韩国及海湾地区的司法辖区说明。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/shadow-ai-controls-by-company-size",
     "cluster": "power-local-llm"
   },
@@ -32692,7 +32692,7 @@
     "title": "Shadow AI: qué controles encajan realmente con el tamaño de tu empresa",
     "excerpt": "Controles de Shadow AI adaptados al tamaño de tu empresa: autoevaluación de riesgo, herramientas de detección, despliegue autorizado y checklist de AUP — con notas jurisdiccionales para EE. UU., la UE, China, Japón, Corea y el Golfo.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/shadow-ai-controls-by-company-size",
     "cluster": "power-local-llm"
   },
@@ -32701,7 +32701,7 @@
     "title": "Shadow AI: quais controles realmente combinam com o tamanho da sua empresa",
     "excerpt": "Controles de Shadow AI que realmente combinam com o tamanho da sua empresa: autoavaliação de exposição, ferramentas de detecção, implantação autorizada e checklist de AUP — com notas jurisdicionais para EUA, UE, China, Japão, Coreia e Golfo.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/shadow-ai-controls-by-company-size",
     "cluster": "power-local-llm"
   },
@@ -32710,7 +32710,7 @@
     "title": "Shadow AI: ما هي الضوابط التي تناسب فعلاً حجم شركتك",
     "excerpt": "ضوابط Shadow AI التي تناسب فعلاً حجم شركتك: تقييم ذاتي للمخاطر، أدوات كشف، نشر معتمد، وقائمة تحقق لسياسة الاستخدام المقبول — مع ملاحظات قضائية للولايات المتحدة والاتحاد الأوروبي والصين واليابان وكوريا ودول الخليج.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/shadow-ai-controls-by-company-size",
     "cluster": "power-local-llm"
   },
@@ -32719,7 +32719,7 @@
     "title": "Shadow AI: 기업 규모에 실제로 맞는 통제는 무엇인가",
     "excerpt": "기업 규모에 실제로 맞는 Shadow AI 통제: 노출도 자가진단, 탐지 도구, 승인된 배포, AUP 체크리스트 — 미국·EU·중국·일본·한국·걸프 지역의 관할권별 유의사항 포함.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/shadow-ai-controls-by-company-size",
     "cluster": "power-local-llm"
   },
@@ -32809,7 +32809,7 @@
     "title": "AI-Generated Content and IP Risk: What You Actually Own, Infringe, and Leak",
     "excerpt": "AI-generated content carries three separate IP risks — ownership, infringement, and trade-secret leakage. A triage tool, vendor-indemnity questions, and jurisdiction notes for US, EU, China, Japan, Korea, and the Gulf.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/ai-generated-content-ip-risk",
     "cluster": "power-local-llm"
   },
@@ -32818,7 +32818,7 @@
     "title": "KI-generierte Inhalte und IP-Risiko: Was Sie wirklich besitzen, verletzen und preisgeben",
     "excerpt": "KI-generierte Inhalte bergen drei getrennte IP-Risiken — Eigentum, Rechtsverletzung und Preisgabe von Geschäftsgeheimnissen. Triage-Werkzeug, Fragen zur Anbieter-Freistellung und Rechtslage-Hinweise für US, EU, China, Japan, Korea und den Golf.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/ai-generated-content-ip-risk",
     "cluster": "power-local-llm"
   },
@@ -32827,7 +32827,7 @@
     "title": "Contenu généré par IA et risque de PI : ce que vous possédez, enfreignez et divulguez réellement",
     "excerpt": "Le contenu généré par IA comporte trois risques de PI distincts — propriété, contrefaçon et divulgation de secrets d'affaires. Outil de triage, questions d'indemnisation fournisseur et repères juridiques pour les États-Unis, l'UE, la Chine, le Japon, la Corée et le Golfe.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/ai-generated-content-ip-risk",
     "cluster": "power-local-llm"
   },
@@ -32836,7 +32836,7 @@
     "title": "AI生成コンテンツと知財リスク：実際に何を所有し、侵害し、漏らしているのか",
     "excerpt": "AI生成コンテンツには所有権・権利侵害・営業秘密漏洩という3つの異なる知財リスクがあります。トリアージツール、ベンダー補償に関するチェック項目、米国・EU・中国・日本・韓国・湾岸地域の法域別注記を掲載。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/ai-generated-content-ip-risk",
     "cluster": "power-local-llm"
   },
@@ -32845,7 +32845,7 @@
     "title": "AI 生成内容与知识产权风险：您到底拥有什么、侵犯什么、泄露什么",
     "excerpt": "AI 生成内容存在三种不同的知识产权风险——所有权、侵权和商业秘密泄露。附风险分诊工具、供应商赔偿问题清单，以及美国、欧盟、中国、日本、韩国和海湾地区的司法辖区说明。",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/ai-generated-content-ip-risk",
     "cluster": "power-local-llm"
   },
@@ -32854,7 +32854,7 @@
     "title": "Contenido generado por IA y riesgo de PI: qué es lo que realmente posees, infringes y filtras",
     "excerpt": "El contenido generado por IA conlleva tres riesgos de PI distintos — propiedad, infracción y fuga de secretos comerciales. Herramienta de triaje, preguntas de indemnización al proveedor y notas jurisdiccionales para EE. UU., la UE, China, Japón, Corea y el Golfo.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/ai-generated-content-ip-risk",
     "cluster": "power-local-llm"
   },
@@ -32863,7 +32863,7 @@
     "title": "Conteúdo gerado por IA e risco de PI: o que você realmente possui, infringe e vaza",
     "excerpt": "Conteúdo gerado por IA carrega três riscos de PI distintos — propriedade, infração e vazamento de segredos comerciais. Ferramenta de triagem, perguntas de indenização ao fornecedor e notas jurisdicionais para EUA, UE, China, Japão, Coreia e Golfo.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/ai-generated-content-ip-risk",
     "cluster": "power-local-llm"
   },
@@ -32872,7 +32872,7 @@
     "title": "المحتوى المولَّد بالذكاء الاصطناعي ومخاطر الملكية الفكرية: ماذا تملك فعلاً، وماذا تنتهك، وماذا تُسرِّب",
     "excerpt": "يحمل المحتوى المولَّد بالذكاء الاصطناعي ثلاث مخاطر ملكية فكرية منفصلة — الملكية، والتعدي، وتسريب الأسرار التجارية. أداة فرز، وأسئلة تعويض المزوّد، وملاحظات قضائية لأمريكا والاتحاد الأوروبي والصين واليابان وكوريا ودول الخليج.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/ai-generated-content-ip-risk",
     "cluster": "power-local-llm"
   },
@@ -32881,7 +32881,7 @@
     "title": "AI 생성 콘텐츠와 IP 위험: 실제로 소유하고, 침해하고, 유출하는 것",
     "excerpt": "AI 생성 콘텐츠에는 소유권, 침해, 영업비밀 유출이라는 세 가지 별개의 IP 위험이 존재합니다. 분류 도구, 벤더 배상 관련 질문, 미국·EU·중국·일본·한국·걸프 지역의 법적 현황 정리를 포함합니다.",
     "publishDate": "2026-09-03",
-    "dateModified": "2026-09-03",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/ai-generated-content-ip-risk",
     "cluster": "power-local-llm"
   },
@@ -33374,162 +33374,162 @@
   {
     "lang": "en",
     "title": "Aori AI Review: Local-First Personal Agent for Desktop and Mobile",
-    "excerpt": "Aori AI review: a local-first personal agent with memory, personas, and routines for desktop and Android. See when it runs fully offline via Ollama and when it depends on cloud providers.",
+    "excerpt": "Aori AI review: a personal agent with memory and routines for desktop and Android. When the model runs locally via Ollama, and when it uses the cloud.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/aori-ai-personal-agent-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Aori-AI-Rezension: Local-First Persönlicher KI-Agent für Desktop und Mobilgeräte",
-    "excerpt": "Aori-AI-Rezension: ein local-first persönlicher Agent mit Gedächtnis, Personas und Routinen für Desktop und Android. Wann läuft er offline über Ollama, wann hängt er von Cloud-Anbietern ab?",
+    "excerpt": "Aori im Test: persönlicher KI-Agent mit Gedächtnis und Routinen für Desktop und Android. Wann das Modell lokal über Ollama läuft und wann in der Cloud.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/aori-ai-personal-agent-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Avis Aori AI: agent personnel local-first pour ordinateur et mobile",
-    "excerpt": "Avis Aori AI : un agent personnel local-first avec mémoire, personas et routines pour ordinateur et Android. Quand fonctionne-t-il hors ligne via Ollama, et quand dépend-il du cloud ?",
+    "excerpt": "Avis Aori : agent IA personnel avec mémoire et routines pour ordinateur et Android. Quand le modèle tourne en local avec Ollama et quand dans le cloud.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/aori-ai-personal-agent-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "Aori AIレビュー:デスクトップとモバイル対応のローカルファースト個人向けAIエージェント",
-    "excerpt": "Aori AIレビュー:デスクトップとAndroid向けの記憶・ペルソナ・ルーティンを備えたローカルファースト個人エージェント。Ollamaで完全オフライン動作する条件とクラウド依存する条件を解説。",
+    "excerpt": "Aori AIレビュー:デスクトップとAndroid向けの記憶・ペルソナ・ルーティンを備えたローカルファースト個人エージェント。Ollamaでモデルがローカル動作する条件とクラウド依存する条件を解説。",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/aori-ai-personal-agent-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "Aori AI 评测:面向桌面和移动端的本地优先个人代理",
-    "excerpt": "Aori AI 评测:一款面向桌面和 Android 的本地优先个人代理,具备记忆、人设和例行任务功能。了解它何时通过 Ollama 完全离线运行,何时依赖云端提供商。",
+    "excerpt": "Aori AI 评测:一款面向桌面和 Android 的本地优先个人代理,具备记忆、人设和例行任务功能。了解模型何时通过 Ollama 在本地运行,何时依赖云端提供商。",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/aori-ai-personal-agent-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Reseña de Aori AI: Agente Personal Local-First para Escritorio y Móvil",
-    "excerpt": "Reseña de Aori AI: un agente personal local-first con memoria, personas y rutinas para escritorio y Android. Cuándo funciona totalmente offline vía Ollama y cuándo depende de proveedores en la nube.",
+    "excerpt": "Reseña de Aori: agente de IA personal con memoria y rutinas para escritorio y Android. Cuándo el modelo corre en local con Ollama y cuándo en la nube.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/aori-ai-personal-agent-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Avaliação do Aori AI: Agente Pessoal Local-First para Desktop e Mobile",
-    "excerpt": "Avaliação do Aori AI: um agente pessoal local-first com memória, personas e rotinas para desktop e Android. Veja quando ele funciona totalmente offline via Ollama e quando depende de provedores em nuvem.",
+    "excerpt": "Análise do Aori: agente de IA pessoal com memória e rotinas para desktop e Android. Quando o modelo roda localmente com Ollama e quando usa a nuvem.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/aori-ai-personal-agent-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة Aori AI: وكيل ذكاء اصطناعي شخصي محلي أولاً لسطح المكتب والهاتف المحمول",
-    "excerpt": "مراجعة Aori AI: وكيل شخصي محلي أولاً بذاكرة وشخصيات وروتينات لسطح المكتب و Android. تعرف متى يعمل دون إنترنت عبر Ollama ومتى يعتمد على مزودي السحابة.",
+    "excerpt": "مراجعة Aori AI: وكيل شخصي بذاكرة وروتينات لسطح المكتب و Android. متى يعمل النموذج محلياً عبر Ollama ومتى يعتمد على مزودي السحابة.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/aori-ai-personal-agent-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "Aori AI 리뷰: 데스크톱과 모바일을 위한 로컬 퍼스트 개인 AI 에이전트",
-    "excerpt": "Aori AI 리뷰: 데스크톱과 Android용 기억, 페르소나, 루틴을 갖춘 로컬 퍼스트 개인 에이전트. Ollama로 완전히 오프라인 작동하는 경우와 클라우드에 의존하는 경우를 확인하세요.",
+    "excerpt": "Aori AI 리뷰: 데스크톱과 Android용 기억, 페르소나, 루틴을 갖춘 로컬 퍼스트 개인 에이전트. Ollama로 모델이 로컬에서 실행되는 경우와 클라우드에 의존하는 경우를 확인하세요.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/aori-ai-personal-agent-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "en",
     "title": "RAPR AI Review: Local Desktop Command Center for Ollama, Claude and Gemini",
-    "excerpt": "RAPR AI review: a free, early-access Windows app that orchestrates local Ollama models and cloud AI (Claude, Gemini, Codex, Cursor) with automation, memory and MCP connectors.",
+    "excerpt": "RAPR AI review: a free, open-source (MIT) app for Windows, macOS and Linux servers that runs Claude Code, Codex, Ollama and other AIs together, with approvals.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/rapr-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "RAPR-AI-Rezension: Lokale Desktop-Kommandozentrale für Ollama, Claude und Gemini",
-    "excerpt": "RAPR-AI-Rezension: eine kostenlose Windows-App im Early Access, die lokale Ollama-Modelle und Cloud-KI (Claude, Gemini, Codex, Cursor) orchestriert — mit Automatisierung, Gedächtnis und MCP-Konnektoren.",
+    "excerpt": "RAPR AI im Test: kostenlose Open-Source-App (MIT) für Windows, macOS und Linux-Server, die Claude Code, Codex, Ollama und mehr gemeinsam steuert, mit Freigaben.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/rapr-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "RAPR AI: notre avis — centre de contrôle local pour Ollama, Claude et Gemini",
-    "excerpt": "Avis RAPR AI : une app Windows gratuite en accès anticipé qui orchestre des modèles Ollama locaux et de l'IA cloud (Claude, Gemini, Codex, Cursor) avec automatisation, mémoire et connecteurs MCP.",
+    "excerpt": "Test de RAPR AI : application gratuite et open source (MIT) pour Windows, macOS et serveur Linux qui fait travailler Claude Code, Codex et Ollama ensemble.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/rapr-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "RAPR AIレビュー：Ollama・Claude・Geminiをまとめるローカルデスクトップ司令塔",
-    "excerpt": "RAPR AIレビュー：ローカルのOllamaモデルとクラウドAI（Claude、Gemini、Codex、Cursor）を自動化・記憶・MCPコネクタでまとめる、早期アクセス無料のWindowsアプリ。",
+    "excerpt": "RAPR AIレビュー：Claude Code、Codex、Ollamaをまとめて動かすWindows・macOS・Linuxサーバー向けの無料OSS（MIT）アプリ。操作前の承認機能も解説します。",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/rapr-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "RAPR AI 评测：整合 Ollama、Claude 与 Gemini 的本地桌面指挥中心",
-    "excerpt": "RAPR AI 评测:一款处于早期访问阶段的免费 Windows 应用,整合本地 Ollama 模型与云端 AI(Claude、Gemini、Codex、Cursor),带有自动化、记忆和 MCP 连接器。",
+    "excerpt": "RAPR AI评测：免费开源（MIT）应用，支持Windows、macOS和Linux服务器，让Claude Code、Codex、Ollama等协同工作，对外操作前需经你批准。",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/rapr-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Reseña de RAPR AI: Centro de Control de Escritorio Local para Ollama, Claude y Gemini",
-    "excerpt": "Reseña de RAPR AI: una app de Windows gratuita en acceso anticipado que orquesta modelos locales de Ollama e IA en la nube (Claude, Gemini, Codex, Cursor) con automatización, memoria y conectores MCP.",
+    "excerpt": "Reseña de RAPR AI: app gratuita de código abierto (MIT) para Windows, macOS y servidores Linux que usa Claude Code, Codex y Ollama juntos, con aprobaciones.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/rapr-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "RAPR AI: Análise — Central de Comando Local para Ollama, Claude e Gemini",
-    "excerpt": "Análise da RAPR AI: um app gratuito para Windows em acesso antecipado que orquestra modelos locais do Ollama e IA na nuvem (Claude, Gemini, Codex, Cursor) com automação, memória e conectores MCP.",
+    "excerpt": "Análise do RAPR AI: app gratuito e de código aberto (MIT) para Windows, macOS e servidor Linux que usa Claude Code, Codex e Ollama juntos, com aprovações.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/rapr-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة ⁨RAPR AI⁩: مركز تحكم سطح مكتب محلي لـ ⁨Ollama⁩ و⁨Claude⁩ و⁨Gemini⁩",
-    "excerpt": "مراجعة ⁨RAPR AI⁩: تطبيق ⁨Windows⁩ مجاني في مرحلة الوصول المبكر ينسّق بين نماذج ⁨Ollama⁩ المحلية والذكاء الاصطناعي السحابي (⁨Claude⁩، ⁨Gemini⁩، ⁨Codex⁩، ⁨Cursor⁩) مع أتمتة وذاكرة وموصلات ⁨MCP⁩.",
+    "excerpt": "مراجعة RAPR AI: تطبيق مجاني مفتوح المصدر (MIT) لنظامي Windows وmacOS وخوادم Linux يشغّل Claude Code وCodex وOllama معاً مع طلب الموافقة.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/rapr-ai-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "RAPR AI 리뷰: Ollama·Claude·Gemini를 위한 로컬 데스크톱 커맨드 센터",
-    "excerpt": "RAPR AI 리뷰: 로컬 Ollama 모델과 클라우드 AI(Claude, Gemini, Codex, Cursor)를 자동화, 메모리, MCP 커넥터로 조율하는 무료 얼리 액세스 Windows 앱.",
+    "excerpt": "RAPR AI 리뷰: Claude Code, Codex, Ollama 등을 함께 쓰는 Windows·macOS·Linux 서버용 무료 오픈소스(MIT) 앱입니다. 작업 승인 기능도 다룹니다.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/rapr-ai-review",
     "cluster": "power-local-llm"
   },
@@ -33617,81 +33617,81 @@
   {
     "lang": "en",
     "title": "BoBe Review: Local AI Assistant for Mac",
-    "excerpt": "BoBe's own site describes it as a free, open-source, local AI desktop assistant for Mac that processes data on-device. What it states, and what is unverified.",
+    "excerpt": "BoBe is a free, MIT-licensed AI companion for Apple Silicon Macs. What it does, what leaves your Mac with a cloud model, and how to check the privacy claims.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/bobe-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "BoBe Review: Lokaler KI-Assistent für Mac",
-    "excerpt": "Die Website von BoBe beschreibt es als kostenlosen, quelloffenen, lokalen KI-Desktop-Assistenten für Mac, der Daten auf dem Gerät verarbeitet. Was sie angibt — und was unbestätigt ist.",
+    "excerpt": "BoBe ist ein kostenloser KI-Begleiter (MIT-Lizenz) für Apple-Silicon-Macs. Was er tut, was bei Cloud-Modellen Ihren Mac verlässt und wie Sie das prüfen.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/bobe-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "BoBe Review: assistant IA local pour Mac",
-    "excerpt": "Le site de BoBe le décrit comme un assistant IA de bureau local, gratuit et open source pour Mac qui traite les données sur l'appareil. Ce qu'il indique — et ce qui reste à vérifier.",
+    "excerpt": "BoBe est un compagnon IA gratuit (licence MIT) pour Mac Apple Silicon. Ce qu'il fait, ce qui quitte votre Mac avec un modèle cloud et comment le vérifier.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/bobe-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "BoBeレビュー：Mac向けローカルAIアシスタント",
-    "excerpt": "BoBeの公式サイトは、無料・オープンソースのMac向けローカルAIデスクトップアシスタントで、データを端末上で処理すると説明しています。記載内容と未確認の点を整理します。",
+    "excerpt": "BoBeはApple Silicon Mac向けの無料AIコンパニオン（MITライセンス）です。できること、クラウドモデル利用時にMacから送られるもの、確認方法を解説します。",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/bobe-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "BoBe 评测：Mac本地AI助手",
-    "excerpt": "BoBe官网称其为免费、开源的Mac本地AI桌面助手，数据在设备端处理。以下是官网自述的信息，以及尚未核实的部分。",
+    "excerpt": "BoBe 是面向 Apple Silicon Mac 的免费 AI 伙伴（MIT 许可）。了解它的功能、使用云端模型时哪些数据会离开 Mac，以及如何自行核实。",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/bobe-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "BoBe Review: asistente de IA local para Mac",
-    "excerpt": "El sitio de BoBe lo describe como un asistente de IA de escritorio local, gratuito y de código abierto para Mac que procesa datos en el dispositivo. Lo que indica, y lo no verificado.",
+    "excerpt": "¿Qué es BoBe? Un compañero de IA gratuito (MIT) para Mac con Apple Silicon: qué hace, qué sale de tu Mac con un modelo en la nube y cómo comprobarlo.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/bobe-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "BoBe Review: assistente de IA local para Mac",
-    "excerpt": "O site do BoBe o descreve como um assistente de IA de desktop local, gratuito e de código aberto para Mac que processa dados no dispositivo. O que ele afirma, e o que não foi verificado.",
+    "excerpt": "O BoBe é um companheiro de IA gratuito (MIT) para Macs com Apple Silicon: o que faz, o que sai do seu Mac com um modelo na nuvem e como conferir.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/bobe-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة BoBe: مساعد ذكاء اصطناعي محلي لأجهزة Mac",
-    "excerpt": "يصف موقع BoBe الرسمي التطبيق بأنه مساعد ذكاء اصطناعي محلي مجاني ومفتوح المصدر لسطح مكتب Mac يعالج البيانات على الجهاز. ما يذكره الموقع، وما لم يتم التحقق منه.",
+    "excerpt": "BoBe رفيق ذكاء اصطناعي مجاني برخصة MIT لأجهزة Mac بمعالج Apple Silicon: ماذا يفعل، وما الذي يغادر جهازك مع نموذج سحابي، وكيف تتحقق من ذلك.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/bobe-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "BoBe 리뷰: Mac 로컬 AI 어시스턴트",
-    "excerpt": "BoBe 공식 사이트는 이를 데이터를 기기 내에서 처리하는 무료 오픈소스 Mac 로컬 AI 데스크톱 어시스턴트로 설명합니다. 사이트가 밝힌 내용과 확인되지 않은 부분을 정리했습니다.",
+    "excerpt": "BoBe는 Apple Silicon Mac용 무료 AI 동반자(MIT 라이선스)입니다. 기능, 클라우드 모델 사용 시 Mac 밖으로 나가는 데이터, 확인 방법을 정리했습니다.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/bobe-review",
     "cluster": "power-local-llm"
   },
@@ -34105,7 +34105,7 @@
     "title": "Arbiter Local AI Chat Review: Private Offline AI for iPhone",
     "excerpt": "Arbiter review: is this privacy-first offline AI chat app worth it on iPhone? On-device models, document summaries, connecting to LM Studio/Ollama, hardware needs, and pricing.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/arbiter-local-ai-chat-review",
     "cluster": "power-local-llm"
   },
@@ -34114,7 +34114,7 @@
     "title": "Arbiter-Local-AI-Chat-Rezension: Private KI offline auf dem iPhone",
     "excerpt": "Arbiter-Rezension: Lohnt sich diese auf Privatsphäre ausgerichtete Offline-KI-Chat-App fürs iPhone? On-Device-Modelle, Dokumentenzusammenfassungen, Verbindung zu LM Studio/Ollama, Hardware-Anforderungen und Preise.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/arbiter-local-ai-chat-review",
     "cluster": "power-local-llm"
   },
@@ -34123,7 +34123,7 @@
     "title": "Avis Arbiter Local AI Chat: IA hors ligne privée pour iPhone",
     "excerpt": "Avis Arbiter : cette appli de chat IA hors ligne et privée vaut-elle le coup sur iPhone ? Modèles sur l'appareil, résumés de documents, LM Studio/Ollama, matériel requis et tarifs.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/arbiter-local-ai-chat-review",
     "cluster": "power-local-llm"
   },
@@ -34132,7 +34132,7 @@
     "title": "Arbiter Local AI Chatレビュー:iPhone向けプライベートオフラインAI",
     "excerpt": "Arbiterレビュー:プライバシー重視のオフラインAIチャットアプリはiPhoneで使う価値があるか?オンデバイスモデル、文書要約、LM Studio/Ollama連携、必要なハードウェア、料金を解説。",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/arbiter-local-ai-chat-review",
     "cluster": "power-local-llm"
   },
@@ -34141,7 +34141,7 @@
     "title": "Arbiter Local AI Chat 评测：iPhone 隐私离线 AI 应用",
     "excerpt": "Arbiter 评测：这款注重隐私的离线 AI 聊天应用在 iPhone 上是否值得使用？涵盖设备端模型、文档摘要、连接 LM Studio/Ollama、硬件要求与价格。",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/arbiter-local-ai-chat-review",
     "cluster": "power-local-llm"
   },
@@ -34150,7 +34150,7 @@
     "title": "Reseña de Arbiter Local AI Chat: IA privada sin conexión para iPhone",
     "excerpt": "Reseña de Arbiter: ¿vale la pena esta app de chat IA offline centrada en la privacidad en iPhone? Modelos en el dispositivo, resúmenes de documentos, conexión con LM Studio/Ollama, requisitos de hardware y precio.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/arbiter-local-ai-chat-review",
     "cluster": "power-local-llm"
   },
@@ -34159,7 +34159,7 @@
     "title": "Análise do Arbiter Local AI Chat: IA Offline Privada para iPhone",
     "excerpt": "Análise do Arbiter: vale a pena esse app de chat de IA offline focado em privacidade no iPhone? Modelos no dispositivo, resumos de documentos, conexão com LM Studio/Ollama, requisitos de hardware e preços.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/arbiter-local-ai-chat-review",
     "cluster": "power-local-llm"
   },
@@ -34168,7 +34168,7 @@
     "title": "مراجعة Arbiter Local AI Chat: ذكاء اصطناعي خاص وغير متصل بالإنترنت لآيفون",
     "excerpt": "مراجعة Arbiter: هل يستحق تطبيق الدردشة بالذكاء الاصطناعي غير المتصل هذا الذي يضع الخصوصية أولاً استخدامه على آيفون؟ نماذج على الجهاز، تلخيص المستندات، الاتصال بـLM Studio/Ollama، متطلبات الجهاز، والتسعير.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/arbiter-local-ai-chat-review",
     "cluster": "power-local-llm"
   },
@@ -34177,7 +34177,7 @@
     "title": "Arbiter Local AI Chat 리뷰: 아이폰용 프라이빗 오프라인 AI",
     "excerpt": "Arbiter 리뷰: 이 프라이버시 우선 오프라인 AI 채팅 앱은 아이폰에서 쓸 만할까요? 온디바이스 모델, 문서 요약, LM Studio/Ollama 연동, 하드웨어 요구사항과 가격을 다룹니다.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/arbiter-local-ai-chat-review",
     "cluster": "power-local-llm"
   },
@@ -34186,7 +34186,7 @@
     "title": "Chatty-mini Review: Private, Local-First GGUF Chat on Android",
     "excerpt": "Chatty-mini review: a portrait-first Android app that runs GGUF models locally for private, offline chat. What the Google Play listing confirms, what it does not, and who it fits.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/chatty-mini-review",
     "cluster": "power-local-llm"
   },
@@ -34195,7 +34195,7 @@
     "title": "Chatty-mini-Rezension: Privater, lokaler GGUF-Chat für Android",
     "excerpt": "Chatty-mini-Rezension: eine App im Hochformat, die GGUF-Modelle lokal auf Android ausführt. Was der Google-Play-Eintrag bestätigt, was nicht, und für wen sich die App eignet.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/chatty-mini-review",
     "cluster": "power-local-llm"
   },
@@ -34204,7 +34204,7 @@
     "title": "Chatty-mini: test — chat GGUF privé et local sur Android",
     "excerpt": "Test de Chatty-mini : une application Android en mode portrait qui exécute des modèles GGUF localement pour un chat privé et hors ligne. Ce que la fiche Google Play confirme, ce qu'elle ne confirme pas, et pour qui elle convient.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/chatty-mini-review",
     "cluster": "power-local-llm"
   },
@@ -34213,7 +34213,7 @@
     "title": "Chatty-mini レビュー:Android向けプライベート・ローカルGGUFチャット",
     "excerpt": "Chatty-miniレビュー:GGUFモデルを端末上でローカル実行し、プライベートでオフラインのチャットを可能にする縦向き対応Androidアプリ。Google Playの掲載情報が確認していること、していないこと、向いているユーザーを解説。",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/chatty-mini-review",
     "cluster": "power-local-llm"
   },
@@ -34222,7 +34222,7 @@
     "title": "Chatty-mini 评测:Android 上的私密本地 GGUF 聊天应用",
     "excerpt": "Chatty-mini 评测:一款以竖屏为主的 Android 应用,可在本地运行 GGUF 模型实现私密离线聊天。Google Play 页面确认了什么、未确认什么,以及适合哪些用户。",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/chatty-mini-review",
     "cluster": "power-local-llm"
   },
@@ -34231,7 +34231,7 @@
     "title": "Chatty-mini: reseña — chat GGUF privado y local en Android",
     "excerpt": "Reseña de Chatty-mini: una app de Android en modo vertical que ejecuta modelos GGUF de forma local para chat privado y sin conexión. Qué confirma la ficha de Google Play, qué no, y para quién es adecuada.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/chatty-mini-review",
     "cluster": "power-local-llm"
   },
@@ -34240,7 +34240,7 @@
     "title": "Chatty-mini: análise — chat GGUF privado e local no Android",
     "excerpt": "Análise do Chatty-mini: um app Android voltado para o modo retrato que executa modelos GGUF localmente para chat privado e offline. O que a ficha da Google Play confirma, o que não confirma, e para quem ele é indicado.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/chatty-mini-review",
     "cluster": "power-local-llm"
   },
@@ -34249,7 +34249,7 @@
     "title": "مراجعة Chatty-mini: محادثة GGUF خاصة ومحلية على Android",
     "excerpt": "مراجعة Chatty-mini: تطبيق Android مصمم للعرض العمودي يشغّل نماذج GGUF محليًا لمحادثة خاصة دون اتصال بالإنترنت. ما تؤكده صفحة Google Play، وما لا تؤكده، ولمن يناسب هذا التطبيق.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/chatty-mini-review",
     "cluster": "power-local-llm"
   },
@@ -34258,7 +34258,7 @@
     "title": "Chatty-mini 리뷰: Android용 프라이빗 로컬 GGUF 채팅",
     "excerpt": "Chatty-mini 리뷰: GGUF 모델을 기기에서 로컬로 실행해 프라이빗하고 오프라인 채팅을 제공하는 세로 화면 중심 Android 앱. Google Play 등록 정보가 확인해 주는 것, 확인해 주지 않는 것, 그리고 어떤 사용자에게 적합한지 살펴봅니다.",
     "publishDate": "2026-09-04",
-    "dateModified": "2026-09-04",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/chatty-mini-review",
     "cluster": "power-local-llm"
   },
@@ -39613,34 +39613,34 @@
     "title": "Chapper Review: AI & LM Studio Client for iPhone, iPad, and Mac",
     "excerpt": "Chapper review 2026: free with a 20-chat limit, $9.99 Pro one-time purchase, $4.99 on-device inference add-on. iPhone/iPad/Mac LM Studio and Ollama client — pricing, privacy, and alternatives.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/chapper-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "Chapper-Rezension: KI- und LM-Studio-Client für iPhone, iPad und Mac",
-    "excerpt": "Chapper-Rezension 2026: kostenlos mit 20-Chat-Limit, 9,99 $ Pro-Einmalkauf, 4,99 $ On-Device-Zusatzkauf. LM-Studio- und Ollama-Client für iPhone/iPad/Mac — Preise, Datenschutz und Alternativen.",
+    "excerpt": "Chapper-Rezension 2026: kostenlos mit 20-Chat-Limit, 10,99 € Pro-Einmalkauf, 5,99 € On-Device-Zusatzkauf. LM-Studio- und Ollama-Client für iPhone/iPad/Mac — Preise, Datenschutz und Alternativen.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/chapper-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "Avis Chapper: client IA et LM Studio pour iPhone, iPad et Mac",
-    "excerpt": "Avis Chapper 2026 : gratuit avec limite de 20 conversations, Pro à 9,99 $ en achat unique, module d'inférence locale à 4,99 $. Client LM Studio et Ollama pour iPhone/iPad/Mac — prix, confidentialité et alternatives.",
+    "excerpt": "Avis Chapper 2026 : gratuit avec limite de 20 conversations, Pro à 10,99 € en achat unique, module d'inférence locale à 5,99 €. Client LM Studio et Ollama pour iPhone/iPad/Mac — prix, confidentialité et alternatives.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/chapper-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "Chapperレビュー:iPhone・iPad・Mac向けAI & LM Studioクライアント",
-    "excerpt": "Chapperレビュー2026:無料(20チャット制限)、Pro買い切り9.99ドル、オンデバイス推論追加課金4.99ドル。iPhone/iPad/Mac向けLM Studio・Ollamaクライアント — 価格、プライバシー、代替アプリを解説。",
+    "excerpt": "Chapperレビュー2026:無料(20チャット制限)、Pro買い切り¥1,500、オンデバイス推論追加課金¥800。iPhone/iPad/Mac向けLM Studio・Ollamaクライアント — 価格、プライバシー、代替アプリを解説。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/chapper-review",
     "cluster": "power-local-llm"
   },
@@ -39649,25 +39649,25 @@
     "title": "Chapper评测:适用于iPhone、iPad和Mac的AI与LM Studio客户端",
     "excerpt": "Chapper评测2026:免费(限20次对话)、Pro一次性购买9.99美元、设备端推理附加购买4.99美元。适用于iPhone/iPad/Mac的LM Studio和Ollama客户端——价格、隐私和替代方案。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/chapper-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "Chapper: Análisis: Cliente de IA y LM Studio para iPhone, iPad y Mac",
-    "excerpt": "Chapper 2026: gratis con límite de 20 chats, 9,99 $ Pro de pago único, 4,99 $ complemento de inferencia local. Cliente de LM Studio y Ollama para iPhone/iPad/Mac — precios, privacidad y alternativas.",
+    "excerpt": "Chapper 2026: gratis con límite de 20 chats, 10,99 € Pro de pago único, 5,99 € complemento de inferencia local. Cliente de LM Studio y Ollama para iPhone/iPad/Mac — precios, privacidad y alternativas.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/chapper-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "Chapper: Análise: Cliente de IA e LM Studio para iPhone, iPad e Mac",
-    "excerpt": "Chapper 2026: grátis com limite de 20 conversas, Pro por US$ 9,99 (compra única), complemento de inferência local por US$ 4,99. Cliente LM Studio e Ollama para iPhone/iPad/Mac — preços, privacidade e alternativas.",
+    "excerpt": "Chapper 2026: grátis com limite de 20 conversas, Pro por R$ 59,90 (compra única), complemento de inferência local por R$ 29,90. Cliente LM Studio e Ollama para iPhone/iPad/Mac — preços, privacidade e alternativas.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/chapper-review",
     "cluster": "power-local-llm"
   },
@@ -39676,7 +39676,7 @@
     "title": "مراجعة Chapper: عميل الذكاء الاصطناعي وLM Studio لأجهزة آيفون وآيباد وماك",
     "excerpt": "مراجعة Chapper 2026: مجاني بحد 20 محادثة، نسخة Pro بسعر 9.99 دولارًا لمرة واحدة، إضافة استدلال محلي بسعر 4.99 دولارًا. عميل LM Studio وOllama لآيفون/آيباد/ماك — الأسعار والخصوصية والبدائل.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/chapper-review",
     "cluster": "power-local-llm"
   },
@@ -39685,7 +39685,7 @@
     "title": "Chapper 리뷰: iPhone·iPad·Mac용 AI & LM Studio 클라이언트",
     "excerpt": "Chapper 리뷰 2026: 무료(20회 대화 제한), Pro 일회 결제 9.99달러, 온디바이스 추론 추가 결제 4.99달러. iPhone/iPad/Mac용 LM Studio·Ollama 클라이언트 — 가격, 개인정보 보호, 대안 앱을 정리했습니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/chapper-review",
     "cluster": "power-local-llm"
   },
@@ -55408,7 +55408,7 @@
     "title": "Blackbox AI CLI Review: A Multi-Agent Terminal Tool, Fact-Checked",
     "excerpt": "Blackbox AI CLI exists and installs via a shell script, but its consumer pricing, license, and funding could not be confirmed from primary sources. Here is exactly what is verified — and what is not.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/blackbox-ai-cli-review",
     "cluster": "power-local-llm"
   },
@@ -55417,7 +55417,7 @@
     "title": "Blackbox AI CLI Review: Ein Multi-Agent-Terminal-Tool, faktengeprüft",
     "excerpt": "Blackbox AI CLI existiert und installiert sich über ein Shell-Skript, doch Verbraucherpreise, Lizenz und Finanzierung konnten nicht aus Primärquellen bestätigt werden. Hier ist genau, was verifiziert ist — und was nicht.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/blackbox-ai-cli-review",
     "cluster": "power-local-llm"
   },
@@ -55426,7 +55426,7 @@
     "title": "Blackbox AI CLI : un outil terminal multi-agents, vérifié point par point",
     "excerpt": "Blackbox AI CLI existe bel et bien et s'installe via un script shell, mais ses tarifs grand public, sa licence et son financement n'ont pas pu être confirmés par des sources primaires. Voici exactement ce qui est vérifié — et ce qui ne l'est pas.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/blackbox-ai-cli-review",
     "cluster": "power-local-llm"
   },
@@ -55435,7 +55435,7 @@
     "title": "Blackbox AI CLIレビュー: マルチエージェント対応ターミナルツールを事実確認",
     "excerpt": "Blackbox AI CLIは実在し、シェルスクリプトでインストールできますが、個人向け料金・ライセンス・調達資金は一次情報源から確認できませんでした。確認できた事実とできなかった事実を正確にまとめます。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/blackbox-ai-cli-review",
     "cluster": "power-local-llm"
   },
@@ -55444,7 +55444,7 @@
     "title": "Blackbox AI CLI 评测：一款多智能体终端工具的事实核查",
     "excerpt": "Blackbox AI CLI 确实存在，可通过 shell 脚本安装，但其消费者定价、许可证和融资情况均未能从一手信息源得到证实。以下是确切已核实和未核实的内容。",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/blackbox-ai-cli-review",
     "cluster": "power-local-llm"
   },
@@ -55453,7 +55453,7 @@
     "title": "Blackbox AI CLI: reseña de una herramienta de terminal multiagente, verificada con hechos",
     "excerpt": "Blackbox AI CLI existe y se instala mediante un script de shell, pero su precio para consumidores, su licencia y su financiamiento no pudieron confirmarse con fuentes primarias. Esto es exactamente lo que está verificado y lo que no.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/blackbox-ai-cli-review",
     "cluster": "power-local-llm"
   },
@@ -55462,7 +55462,7 @@
     "title": "Blackbox AI CLI: análise de uma ferramenta de terminal multiagente, com checagem de fatos",
     "excerpt": "O Blackbox AI CLI existe e é instalado via script shell, mas seu preço para o consumidor, licença e financiamento não puderam ser confirmados em fontes primárias. Veja exatamente o que está verificado — e o que não está.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/blackbox-ai-cli-review",
     "cluster": "power-local-llm"
   },
@@ -55471,7 +55471,7 @@
     "title": "مراجعة Blackbox AI CLI: أداة طرفية متعددة الوكلاء، مع تدقيق الحقائق",
     "excerpt": "أداة Blackbox AI CLI موجودة فعلاً ويتم تثبيتها عبر سكريبت شل (shell)، لكن سعر المستهلك والترخيص والتمويل لم يتم تأكيدها من مصادر أساسية. إليك بالضبط ما تم التحقق منه وما لم يتم.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/blackbox-ai-cli-review",
     "cluster": "power-local-llm"
   },
@@ -55480,7 +55480,7 @@
     "title": "Blackbox AI CLI 리뷰: 멀티 에이전트 터미널 도구, 사실 확인",
     "excerpt": "Blackbox AI CLI는 실제로 존재하며 셸 스크립트로 설치할 수 있지만, 소비자 가격·라이선스·자금 조달 내역은 1차 출처로 확인되지 않았습니다. 확인된 사실과 확인되지 않은 사실을 정확히 정리했습니다.",
     "publishDate": "2026-09-06",
-    "dateModified": "2026-09-06",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/blackbox-ai-cli-review",
     "cluster": "power-local-llm"
   },
@@ -55570,7 +55570,7 @@
     "title": "SuperAGI Review: Features, Pricing, Is It Maintained?",
     "excerpt": "SuperAGI is a free, MIT-licensed, GUI-based autonomous agent framework. Verified 2026 status: last release, GitHub activity, pricing, and install steps.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/superagi-review",
     "cluster": "power-local-llm"
   },
@@ -55579,7 +55579,7 @@
     "title": "SuperAGI-Rezension: Funktionen, Preise, Wartungsstatus",
     "excerpt": "SuperAGI ist ein kostenloses, MIT-lizenziertes, GUI-basiertes Framework für autonome Agenten. Geprüfter Stand 2026: letztes Release, GitHub-Aktivität, Preise, Installation.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/superagi-review",
     "cluster": "power-local-llm"
   },
@@ -55588,7 +55588,7 @@
     "title": "SuperAGI: Fonctionnalités, Prix, Statut de Maintenance",
     "excerpt": "SuperAGI est un framework gratuit sous licence MIT, piloté par interface graphique, pour agents autonomes. Statut vérifié 2026 : dernière version, activité GitHub, prix, installation.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/superagi-review",
     "cluster": "power-local-llm"
   },
@@ -55597,7 +55597,7 @@
     "title": "SuperAGIレビュー：機能、料金、メンテナンス状況",
     "excerpt": "SuperAGIは無料でMITライセンスのGUIベース自律エージェントフレームワークです。2026年時点の検証済み状況：最終リリース、GitHub活動、料金、導入手順を掲載。",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/superagi-review",
     "cluster": "power-local-llm"
   },
@@ -55606,7 +55606,7 @@
     "title": "SuperAGI 评测：功能、价格、维护现状",
     "excerpt": "SuperAGI 是一款免费、MIT 许可、基于图形界面的自主智能体框架。2026 年核实现状:最新版本、GitHub 活跃度、价格与安装步骤。",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/superagi-review",
     "cluster": "power-local-llm"
   },
@@ -55615,7 +55615,7 @@
     "title": "SuperAGI: Funciones, Precios, ¿Sigue Mantenido?",
     "excerpt": "SuperAGI es un framework gratuito, con licencia MIT y basado en interfaz gráfica para agentes autónomos. Estado verificado en 2026: última versión, actividad en GitHub, precios e instalación.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/superagi-review",
     "cluster": "power-local-llm"
   },
@@ -55624,7 +55624,7 @@
     "title": "SuperAGI: Recursos, Preços, Ainda é Mantido?",
     "excerpt": "SuperAGI é um framework gratuito, com licença MIT e baseado em interface gráfica para agentes autônomos. Status verificado em 2026: última versão, atividade no GitHub, preços e instalação.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/superagi-review",
     "cluster": "power-local-llm"
   },
@@ -55633,7 +55633,7 @@
     "title": "مراجعة SuperAGI: الميزات، الأسعار، هل ما زال مُحدَّثًا؟",
     "excerpt": "SuperAGI إطار عمل مجاني برخصة MIT يعتمد على واجهة رسومية لوكلاء مستقلين. حالة مُتحقَّق منها لعام 2026: آخر إصدار، نشاط GitHub، الأسعار، وخطوات التثبيت.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/superagi-review",
     "cluster": "power-local-llm"
   },
@@ -55642,7 +55642,7 @@
     "title": "SuperAGI 리뷰: 기능, 가격, 유지보수 현황",
     "excerpt": "SuperAGI는 무료·MIT 라이선스의 GUI 기반 자율 에이전트 프레임워크입니다. 2026년 검증된 현황: 최신 릴리스, GitHub 활동, 가격, 설치 방법을 담았습니다.",
     "publishDate": "2026-09-07",
-    "dateModified": "2026-09-07",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/superagi-review",
     "cluster": "power-local-llm"
   },
@@ -55732,7 +55732,7 @@
     "title": "LocalAI Review: ApexCreator's Offline Android AI Chat App",
     "excerpt": "LocalAI (ApexCreator) review 2026: free Android app for offline AI chat, PDF/document RAG, and vision models via llama.cpp, with an optional premium tier. Closed source — what the listing claims and what this review could not verify.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/localai-apexcreator-review",
     "cluster": "power-local-llm"
   },
@@ -55741,7 +55741,7 @@
     "title": "LocalAI-Rezension: ApexCreators Offline-KI-Chat-App für Android",
     "excerpt": "LocalAI-Rezension (ApexCreator) 2026: kostenlose Android-App für offline KI-Chat, PDF-/Dokumenten-RAG und Vision-Modelle über llama.cpp, mit optionaler Premium-Stufe. Quellcodegeschlossen — was der Eintrag behauptet und was diese Rezension nicht verifizieren konnte.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/localai-apexcreator-review",
     "cluster": "power-local-llm"
   },
@@ -55750,7 +55750,7 @@
     "title": "LocalAI en test: l'application de chat IA hors ligne d'ApexCreator pour Android",
     "excerpt": "LocalAI (ApexCreator) en test 2026 : application Android gratuite pour le chat IA hors ligne, le RAG PDF/documentaire et les modèles de vision via llama.cpp, avec un niveau premium optionnel. Code fermé — ce que la fiche affirme et ce que ce test n'a pas pu vérifier.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/localai-apexcreator-review",
     "cluster": "power-local-llm"
   },
@@ -55759,7 +55759,7 @@
     "title": "LocalAIレビュー:ApexCreatorのオフラインAndroid AIチャットアプリ",
     "excerpt": "LocalAI(ApexCreator)レビュー2026:llama.cppによるオフラインAIチャット、PDF/ドキュメントRAG、ビジョンモデルに対応した無料のAndroidアプリで、有料プレミアム層もオプションで用意されている。クローズドソース――掲載情報が主張する内容と、本レビューで確認できなかった内容を検証する。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/localai-apexcreator-review",
     "cluster": "power-local-llm"
   },
@@ -55768,7 +55768,7 @@
     "title": "LocalAI评测:ApexCreator的Android离线AI聊天应用",
     "excerpt": "LocalAI(ApexCreator)评测2026:一款免费Android应用,通过llama.cpp实现离线AI聊天、PDF/文档RAG及视觉模型支持,并提供可选高级套餐。闭源——商店页面的说法与本次评测未能验证的部分。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/localai-apexcreator-review",
     "cluster": "power-local-llm"
   },
@@ -55777,7 +55777,7 @@
     "title": "LocalAI a prueba: la app de chat de IA sin conexión de ApexCreator para Android",
     "excerpt": "LocalAI (ApexCreator) a prueba 2026: app gratuita para Android de chat de IA sin conexión, RAG de documentos/PDF y modelos de visión mediante llama.cpp, con un nivel premium opcional. Código cerrado — lo que afirma la ficha y lo que esta reseña no pudo verificar.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/localai-apexcreator-review",
     "cluster": "power-local-llm"
   },
@@ -55786,7 +55786,7 @@
     "title": "LocalAI em Análise: App de Chat com IA Offline da ApexCreator para Android",
     "excerpt": "LocalAI (ApexCreator) em análise 2026: app Android gratuito para chat com IA offline, RAG de PDF/documentos e modelos de visão via llama.cpp, com nível premium opcional. Código fechado — o que a página afirma e o que esta análise não conseguiu verificar.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/localai-apexcreator-review",
     "cluster": "power-local-llm"
   },
@@ -55795,7 +55795,7 @@
     "title": "مراجعة LocalAI: تطبيق ApexCreator للدردشة مع الذكاء الاصطناعي دون اتصال على أندرويد",
     "excerpt": "مراجعة LocalAI (ApexCreator) 2026: تطبيق أندرويد مجاني للدردشة دون اتصال مع الذكاء الاصطناعي، ودردشة على المستندات (RAG)، ونماذج رؤية عبر llama.cpp، مع فئة premium اختيارية. مغلق المصدر — ما تدّعيه الصفحة وما لم تستطع هذه المراجعة تأكيده.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/localai-apexcreator-review",
     "cluster": "power-local-llm"
   },
@@ -55804,7 +55804,7 @@
     "title": "LocalAI 리뷰:ApexCreator의 오프라인 안드로이드 AI 채팅 앱",
     "excerpt": "LocalAI(ApexCreator) 리뷰 2026:llama.cpp를 통한 오프라인 AI 채팅, PDF/문서 RAG, 비전 모델을 지원하는 무료 안드로이드 앱, 선택적 프리미엄 등급 제공. 클로즈드 소스 — 등록 정보가 주장하는 내용과 이 리뷰가 확인하지 못한 내용.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/localai-apexcreator-review",
     "cluster": "power-local-llm"
   },
@@ -56947,7 +56947,7 @@
     "title": "BMO Chatbot Review: Lightweight Local AI Sidebar for Obsidian",
     "excerpt": "BMO Chatbot is a free, MIT-licensed Obsidian plugin with a note-scoped AI chat sidebar and local-model support via Ollama and LM Studio. Verified stars, license, and maintenance status for 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/bmo-chatbot-review",
     "cluster": "power-local-llm"
   },
@@ -56956,7 +56956,7 @@
     "title": "BMO Chatbot Review: Schlanke lokale KI-Seitenleiste für Obsidian",
     "excerpt": "BMO Chatbot ist ein kostenloses, MIT-lizenziertes Obsidian-Plugin mit notizbezogener KI-Chat-Seitenleiste und lokaler Modellunterstützung über Ollama und LM Studio. Geprüfte Stars, Lizenz und Wartungsstatus für 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/bmo-chatbot-review",
     "cluster": "power-local-llm"
   },
@@ -56965,7 +56965,7 @@
     "title": "BMO Chatbot Review: Barre latérale IA locale légère pour Obsidian",
     "excerpt": "BMO Chatbot est un plugin Obsidian gratuit sous licence MIT avec une barre latérale de chat IA limitée à la note ouverte et une prise en charge locale via Ollama et LM Studio. Étoiles, licence et statut de maintenance vérifiés pour 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/bmo-chatbot-review",
     "cluster": "power-local-llm"
   },
@@ -56974,7 +56974,7 @@
     "title": "BMO Chatbotレビュー: Obsidian向け軽量ローカルAIサイドバー",
     "excerpt": "BMO Chatbotは無料・MITライセンスのObsidianプラグインで、ノート単位のAIチャットサイドバーとOllama・LM Studio経由のローカルモデル対応を備える。2026年版でスター数・ライセンス・メンテナンス状況を検証。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/bmo-chatbot-review",
     "cluster": "power-local-llm"
   },
@@ -56983,7 +56983,7 @@
     "title": "BMO Chatbot评测：Obsidian的轻量级本地AI侧边栏",
     "excerpt": "BMO Chatbot是一款免费、MIT许可的Obsidian插件，具有仅针对当前笔记的AI聊天侧边栏，并通过Ollama和LM Studio支持本地模型。2026年版验证了其星标数、许可协议和维护状态。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/bmo-chatbot-review",
     "cluster": "power-local-llm"
   },
@@ -56992,7 +56992,7 @@
     "title": "BMO Chatbot Review: Barra lateral de IA local ligera para Obsidian",
     "excerpt": "BMO Chatbot es un plugin de Obsidian gratuito con licencia MIT, con una barra lateral de chat de IA limitada a la nota abierta y soporte local vía Ollama y LM Studio. Estrellas, licencia y estado de mantenimiento verificados para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/bmo-chatbot-review",
     "cluster": "power-local-llm"
   },
@@ -57001,7 +57001,7 @@
     "title": "BMO Chatbot Review: Barra lateral de IA local leve para o Obsidian",
     "excerpt": "O BMO Chatbot é um plugin gratuito do Obsidian sob licença MIT, com barra lateral de chat de IA limitada à nota aberta e suporte local via Ollama e LM Studio. Estrelas, licença e status de manutenção verificados para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/bmo-chatbot-review",
     "cluster": "power-local-llm"
   },
@@ -57010,7 +57010,7 @@
     "title": "مراجعة BMO Chatbot: شريط جانبي محلي خفيف للذكاء الاصطناعي في Obsidian",
     "excerpt": "BMO Chatbot إضافة مجانية لـObsidian مرخّصة بموجب MIT، تضم شريطًا جانبيًا للدردشة بالذكاء الاصطناعي مقتصرًا على الملاحظة المفتوحة ودعمًا محليًا عبر Ollama وLM Studio. تم التحقق من عدد النجوم والرخصة وحالة الصيانة لعام 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/bmo-chatbot-review",
     "cluster": "power-local-llm"
   },
@@ -57019,7 +57019,7 @@
     "title": "BMO Chatbot 리뷰: Obsidian용 가벼운 로컬 AI 사이드바",
     "excerpt": "BMO Chatbot은 무료 MIT 라이선스의 Obsidian 플러그인으로, 열려 있는 노트에 한정된 AI 채팅 사이드바와 Ollama·LM Studio를 통한 로컬 지원을 제공합니다. 2026년 기준 스타 수, 라이선스, 유지보수 상태를 검증했습니다.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/bmo-chatbot-review",
     "cluster": "power-local-llm"
   },
@@ -57271,7 +57271,7 @@
     "title": "Ypipe Review: The Airgapped Local AI Client (Technical Preview)",
     "excerpt": "Ypipe is an early-stage, airgapped local AI client from iunera that bundles an inference engine, models, and MCP servers into one executable. Verified install steps, license terms, and maturity status for 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/ypipe-review",
     "cluster": "power-local-llm"
   },
@@ -57280,7 +57280,7 @@
     "title": "Ypipe Review: Der air-gapped lokale KI-Client (technische Vorschau)",
     "excerpt": "Ypipe ist ein früher, air-gapped lokaler KI-Client von iunera, der eine Inferenz-Engine, Modelle und MCP-Server in einer ausführbaren Datei bündelt. Installation, Lizenzbedingungen und Reifegrad für 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/ypipe-review",
     "cluster": "power-local-llm"
   },
@@ -57289,7 +57289,7 @@
     "title": "Ypipe Review: le client IA local isolé (aperçu technique)",
     "excerpt": "Ypipe est un client IA local isolé (air-gapped) à un stade précoce, d'iunera, qui regroupe un moteur d'inférence, des modèles et des serveurs MCP en un seul exécutable. Installation, conditions de licence et statut de maturité pour 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/ypipe-review",
     "cluster": "power-local-llm"
   },
@@ -57298,7 +57298,7 @@
     "title": "Ypipeレビュー: エアギャップ対応ローカルAIクライアント（技術プレビュー）",
     "excerpt": "Ypipeは、推論エンジン、モデル、MCPサーバーを1つの実行ファイルにまとめた、iuneraによる初期段階のエアギャップ対応ローカルAIクライアントです。2026年版のインストール手順、ライセンス条件、成熟度。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/ypipe-review",
     "cluster": "power-local-llm"
   },
@@ -57307,7 +57307,7 @@
     "title": "Ypipe评测：物理隔离本地AI客户端（技术预览版）",
     "excerpt": "Ypipe是iunera推出的一款早期、物理隔离的本地AI客户端，将推理引擎、模型和MCP服务器打包进单一可执行文件。2026年安装步骤、许可条款与成熟度状态一览。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/ypipe-review",
     "cluster": "power-local-llm"
   },
@@ -57316,7 +57316,7 @@
     "title": "Ypipe Review: el cliente de IA local con air gap (vista previa técnica)",
     "excerpt": "Ypipe es un cliente de IA local con air gap, en etapa temprana, de iunera, que empaqueta un motor de inferencia, modelos y servidores MCP en un único ejecutable. Pasos de instalación, condiciones de licencia y estado de madurez para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/ypipe-review",
     "cluster": "power-local-llm"
   },
@@ -57325,7 +57325,7 @@
     "title": "Ypipe Review: o cliente de IA local com air gap (prévia técnica)",
     "excerpt": "Ypipe é um cliente de IA local com air gap, em estágio inicial, da iunera, que empacota um motor de inferência, modelos e servidores MCP em um único executável. Passos de instalação, condições de licença e estágio de maturidade para 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/ypipe-review",
     "cluster": "power-local-llm"
   },
@@ -57334,7 +57334,7 @@
     "title": "مراجعة Ypipe: عميل الذكاء الاصطناعي المحلي المعزول تماماً (معاينة تقنية)",
     "excerpt": "Ypipe عميل ذكاء اصطناعي محلي معزول تماماً في مرحلة مبكرة من iunera، يجمع محرك استدلال ونماذج وخوادم MCP في ملف تنفيذي واحد. خطوات التثبيت وشروط الترخيص وحالة النضج لعام 2026.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/ypipe-review",
     "cluster": "power-local-llm"
   },
@@ -57343,88 +57343,88 @@
     "title": "Ypipe 리뷰: 에어갭 로컬 AI 클라이언트(기술 프리뷰)",
     "excerpt": "Ypipe는 iunera가 만든, 추론 엔진·모델·MCP 서버를 하나의 실행 파일로 묶은 초기 단계의 에어갭 로컬 AI 클라이언트입니다. 2026년 설치 단계, 라이선스 조건, 성숙도 상태를 정리했습니다.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/ypipe-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "en",
     "title": "logseq-copilot Review: Local-Model AI Chat Inside Logseq",
-    "excerpt": "logseq-copilot is a free, MIT-licensed community plugin that adds AI chat and slash commands to Logseq, with local-model support via Ollama and LM Studio. Verified install steps and license for 2026.",
+    "excerpt": "logseq-copilot is a free Logseq plugin that sends blocks to Ollama, LM Studio or cloud models. Setup, license, last update and other Logseq AI plugins.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/power-local-llm/logseq-copilot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "de",
     "title": "logseq-copilot Review: KI-Chat mit lokalem Modell in Logseq",
-    "excerpt": "logseq-copilot ist ein kostenloses, MIT-lizenziertes Community-Plugin, das KI-Chat und Slash-Befehle zu Logseq hinzufügt, mit lokaler Modellunterstützung über Ollama und LM Studio. Geprüfte Installation und Lizenz für 2026.",
+    "excerpt": "logseq-copilot ist ein kostenloses Logseq-Plugin für Ollama, LM Studio und Cloud-Modelle. Einrichtung, Lizenz, letztes Update und andere KI-Plugins.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/de/power-local-llm/logseq-copilot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "fr",
     "title": "logseq-copilot Review: chat IA avec modèle local dans Logseq",
-    "excerpt": "logseq-copilot est un plugin communautaire gratuit sous licence MIT qui ajoute le chat IA et des commandes slash à Logseq, avec prise en charge de modèles locaux via Ollama et LM Studio. Installation et licence vérifiées pour 2026.",
+    "excerpt": "logseq-copilot est un plugin Logseq gratuit pour Ollama, LM Studio ou des modèles cloud. Configuration, licence, dernière mise à jour et alternatives.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/fr/power-local-llm/logseq-copilot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ja",
     "title": "logseq-copilot レビュー：Logseq内のローカルモデルAIチャット",
-    "excerpt": "logseq-copilotは、OllamaとLM StudioによるローカルモデルをサポートするLogseq向けの無料・MITライセンスのコミュニティプラグインで、AIチャットとスラッシュコマンドを追加します。2026年版のインストール手順とライセンスを検証済み。",
+    "excerpt": "logseq-copilotはOllama、LM Studio、クラウドモデルに対応する無料のLogseqプラグインです。設定、ライセンス、最終更新、他のAIプラグインを解説。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ja/power-local-llm/logseq-copilot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "zh",
     "title": "logseq-copilot评测：在Logseq中使用本地模型AI聊天",
-    "excerpt": "logseq-copilot是一款免费的MIT许可社区插件，为Logseq添加AI聊天和斜杠命令，通过Ollama和LM Studio支持本地模型。2026年安装步骤和许可证已核实。",
+    "excerpt": "logseq-copilot是免费的Logseq插件，可连接Ollama、LM Studio或云端模型。本文介绍配置步骤、许可证、最后更新时间以及其他Logseq AI插件。",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/zh/power-local-llm/logseq-copilot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "es",
     "title": "logseq-copilot Review: chat con IA de modelo local en Logseq",
-    "excerpt": "logseq-copilot es un plugin comunitario gratuito con licencia MIT que añade chat con IA y comandos de barra a Logseq, con soporte de modelos locales vía Ollama y LM Studio. Instalación y licencia verificadas para 2026.",
+    "excerpt": "logseq-copilot es un plugin gratuito de Logseq para Ollama, LM Studio o modelos en la nube. Configuración, licencia, última actualización y alternativas.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/es/power-local-llm/logseq-copilot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "pt",
     "title": "logseq-copilot Review: chat com IA de modelo local no Logseq",
-    "excerpt": "logseq-copilot é um plugin comunitário gratuito com licença MIT que adiciona chat com IA e comandos de barra ao Logseq, com suporte a modelos locais via Ollama e LM Studio. Instalação e licença verificadas para 2026.",
+    "excerpt": "logseq-copilot é um plugin gratuito do Logseq para Ollama, LM Studio ou modelos em nuvem. Configuração, licença, última atualização e alternativas.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/pt/power-local-llm/logseq-copilot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ar",
     "title": "مراجعة logseq-copilot: دردشة بالذكاء الاصطناعي بنموذج محلي داخل Logseq",
-    "excerpt": "logseq-copilot إضافة مجتمعية مجانية بترخيص MIT تضيف دردشة بالذكاء الاصطناعي وأوامر شرطة مائلة إلى Logseq، مع دعم نماذج محلية عبر Ollama وLM Studio. خطوات تثبيت وترخيص موثّقة لعام 2026.",
+    "excerpt": "logseq-copilot إضافة مجانية لتطبيق Logseq تعمل مع Ollama وLM Studio ونماذج سحابية. الإعداد والترخيص وآخر تحديث وإضافات الذكاء الاصطناعي الأخرى.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ar/power-local-llm/logseq-copilot-review",
     "cluster": "power-local-llm"
   },
   {
     "lang": "ko",
     "title": "logseq-copilot 리뷰: Logseq 안에서 로컬 모델로 AI 채팅하기",
-    "excerpt": "logseq-copilot은 Ollama와 LM Studio를 통한 로컬 모델 지원을 갖춘, Logseq에 AI 채팅과 슬래시 명령을 추가하는 무료 MIT 라이선스 커뮤니티 플러그인입니다. 2026년 기준 설치 절차와 라이선스를 확인했습니다.",
+    "excerpt": "logseq-copilot은 Ollama, LM Studio, 클라우드 모델에 연결하는 무료 Logseq 플러그인입니다. 설정 방법, 라이선스, 마지막 업데이트와 다른 AI 플러그인을 정리했습니다.",
     "publishDate": "2026-09-12",
-    "dateModified": "2026-09-12",
+    "dateModified": "2026-12-13",
     "url": "/ko/power-local-llm/logseq-copilot-review",
     "cluster": "power-local-llm"
   },
@@ -67070,81 +67070,81 @@
   {
     "lang": "en",
     "title": "Can a Local LLM Help with GDPR Compliance?",
-    "excerpt": "Yes — running an open-weight LLM locally eliminates the GDPR Article 44 third-country transfer problem entirely. Best models for data-sensitive orgs in 2026.",
+    "excerpt": "A local LLM keeps prompts on your own hardware, avoiding a third-country transfer. What GDPR still requires, plus models and a setup checklist.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/prompt-bites/can-local-llm-help-gdpr",
     "cluster": "prompt-bites"
   },
   {
     "lang": "de",
     "title": "Kann ein lokales LLM bei der DSGVO-Compliance helfen?",
-    "excerpt": "Ja — lokales Open-Weight-LLM beseitigt das DSGVO-Artikel-44-Drittlandtransfer-Problem vollständig. Beste Modelle für datensensible Organisationen 2026.",
+    "excerpt": "Ein lokales LLM hält Prompts auf eigener Hardware und vermeidet den Drittlandtransfer. Was die DSGVO weiter verlangt, mit Modellen und Checkliste.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-bites/can-local-llm-help-gdpr",
     "cluster": "prompt-bites"
   },
   {
     "lang": "fr",
     "title": "Un LLM local peut-il aider à la conformité RGPD ?",
-    "excerpt": "Oui — un LLM open-weight local élimine le transfert Article 44 du RGPD vers un pays tiers. Meilleurs modèles pour organisations sensibles en 2026.",
+    "excerpt": "Un LLM local garde les prompts sur votre matériel et évite un transfert hors UE. Ce que le RGPD exige encore, avec modèles et liste de contrôle.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-bites/can-local-llm-help-gdpr",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ja",
     "title": "ローカルLLMはGDPRコンプライアンスに役立ちますか？",
-    "excerpt": "はい——オープンウェイトLLMをローカル実行するとGDPR第44条の第三国転送問題が完全に排除されます。2026年のデータ機密組織向け最適モデル。",
+    "excerpt": "ローカルLLMはプロンプトを自社ハードウェアに留め、第三国移転を避けられます。GDPRで引き続き残る義務、適したモデル、設定の確認項目をまとめて解説します。",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-bites/can-local-llm-help-gdpr",
     "cluster": "prompt-bites"
   },
   {
     "lang": "zh",
     "title": "本地LLM能帮助GDPR合规吗？",
-    "excerpt": "可以——本地运行开源权重LLM完全消除GDPR第44条第三国数据传输问题。2026年数据敏感机构最佳模型推荐。",
+    "excerpt": "本地LLM让提示词留在自有硬件上，避免向第三国传输。本文详细说明GDPR对企业和机构仍然要求哪些事项，并附上适用的本地开源模型与部署配置检查清单。",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-bites/can-local-llm-help-gdpr",
     "cluster": "prompt-bites"
   },
   {
     "lang": "es",
     "title": "¿Puede un LLM local ayudar con el cumplimiento del RGPD?",
-    "excerpt": "Sí: ejecutar un LLM de código abierto en local elimina el problema de transferencia del Artículo 44 del RGPD. Mejores modelos para datos sensibles en 2026.",
+    "excerpt": "Un LLM local mantiene los prompts en tu hardware y evita una transferencia a terceros países. Qué sigue exigiendo el RGPD, con modelos y lista.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-bites/can-local-llm-help-gdpr",
     "cluster": "prompt-bites"
   },
   {
     "lang": "pt",
     "title": "Um LLM local pode ajudar com a conformidade do RGPD?",
-    "excerpt": "Sim: rodar um LLM de código aberto localmente elimina a transferência do Artigo 44 do RGPD. Melhores modelos para organizações com dados sensíveis em 2026.",
+    "excerpt": "Um LLM local mantém os prompts no seu hardware e evita a transferência para outro país. Veja o que o RGPD ainda exige, com modelos e checklist.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/pt/prompt-bites/can-local-llm-help-gdpr",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ar",
     "title": "هل يمكن لنموذج ⁨LLM⁩ المحلي المساعدة في الامتثال للائحة ⁨GDPR⁩؟",
-    "excerpt": "نعم — النموذج المحلي يُلغي نقل بيانات المادة ⁨44⁩ من ⁨GDPR. Qwen3 14B Q4⁩_⁨K⁩_⁨M⁩ عبر ⁨Ollama⁩ يحتاج ⁨12 GB VRAM⁩ ويعالج نصوص ⁨HR⁩ والوثائق القانونية محليًا.",
+    "excerpt": "يُبقي النموذج المحلي المطالبات على أجهزتك فيتجنب نقلها إلى دولة ثالثة. تعرّف على ما تظل GDPR تشترطه، مع نماذج وقائمة تحقق للإعداد.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-bites/can-local-llm-help-gdpr",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ko",
     "title": "로컬 LLM이 GDPR 컴플라이언스에 도움이 됩니까?",
-    "excerpt": "네 — 오픈 웨이트 모델을 로컬에서 실행하면 GDPR 제44조 제3국 이전 문제가 완전히 해소됩니다. 2026년 민감 데이터 처리에 적합한 최적 모델을 소개합니다.",
+    "excerpt": "로컬 LLM은 프롬프트를 자체 장비에 두어 제3국 이전을 피할 수 있습니다. GDPR이 여전히 요구하는 사항과 모델, 점검 목록을 정리했습니다.",
     "publishDate": "2026-05-22",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-bites/can-local-llm-help-gdpr",
     "cluster": "prompt-bites"
   },
@@ -73631,81 +73631,81 @@
   {
     "lang": "en",
     "title": "Is Balcony Solar Legal in New Jersey?",
-    "excerpt": "Signed September 1, 2026, taking effect March 1, 2027. The Garden State Balcony Solar Act bars HOAs and landlords from banning it, with a 1,200W cap. Quick answer from PromptQuorum.",
+    "excerpt": "Signed September 1, 2026, taking effect March 1, 2027. The law limits HOA and landlord bans, with a 1,200W cap. Quick answer from PromptQuorum.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/prompt-bites/is-balcony-solar-legal-new-jersey",
     "cluster": "prompt-bites"
   },
   {
     "lang": "de",
     "title": "Ist Balkonsolar in New Jersey legal?",
-    "excerpt": "Unterzeichnet am 1. September 2026, in Kraft ab 1. März 2027. Der Garden State Balcony Solar Act untersagt HOAs und Vermietern ein Verbot, Obergrenze 1.200 W. Schnelle Antwort von PromptQuorum.",
+    "excerpt": "Unterzeichnet am 1. September 2026, in Kraft ab 1. März 2027. Der Garden State Balcony Solar Act beschränkt Verbote durch HOAs und Vermieter, Obergrenze 1.200 W. Schnelle Antwort von PromptQuorum.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-bites/is-balcony-solar-legal-new-jersey",
     "cluster": "prompt-bites"
   },
   {
     "lang": "fr",
     "title": "Le solaire de balcon est-il légal dans le New Jersey ?",
-    "excerpt": "Signée le 1er septembre 2026, en vigueur le 1er mars 2027. Le Garden State Balcony Solar Act interdit aux copropriétés et bailleurs de l'interdire, plafond de 1 200 W. Réponse rapide de PromptQuorum.",
+    "excerpt": "Signée le 1er septembre 2026, en vigueur le 1er mars 2027. Le Garden State Balcony Solar Act limite les interdictions des copropriétés et bailleurs, plafond de 1 200 W. Réponse rapide de PromptQuorum.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-bites/is-balcony-solar-legal-new-jersey",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ja",
     "title": "ニュージャージー州でバルコニーソーラーは合法ですか？",
-    "excerpt": "2026年9月1日に署名され、2027年3月1日に施行されます。Garden State Balcony Solar ActはHOAと家主による禁止を禁じており、上限は1,200Wです。PromptQuorumによるクイックアンサー。",
+    "excerpt": "2026年9月1日に署名され、2027年3月1日に施行されます。Garden State Balcony Solar ActはHOAと家主による禁止を制限し、上限は1,200Wです。PromptQuorumによるクイックアンサー。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-bites/is-balcony-solar-legal-new-jersey",
     "cluster": "prompt-bites"
   },
   {
     "lang": "zh",
     "title": "新泽西州的阳台太阳能合法吗？",
-    "excerpt": "已于2026年9月1日签署，2027年3月1日生效。《花园州阳台太阳能法案》禁止业主协会和房东予以禁止,功率上限1,200瓦。PromptQuorum为您解答。",
+    "excerpt": "已于2026年9月1日签署，2027年3月1日生效。《花园州阳台太阳能法案》限制业主协会和房东的禁令,功率上限1,200瓦。PromptQuorum为您解答。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-bites/is-balcony-solar-legal-new-jersey",
     "cluster": "prompt-bites"
   },
   {
     "lang": "es",
     "title": "¿Es legal la energía solar de balcón en Nueva Jersey?",
-    "excerpt": "Firmada el 1 de septiembre de 2026, vigente desde el 1 de marzo de 2027. La Garden State Balcony Solar Act prohíbe a HOA y arrendadores prohibirla, con límite de 1200 W. Respuesta rápida de PromptQuorum.",
+    "excerpt": "Firmada el 1 de septiembre de 2026, vigente desde el 1 de marzo de 2027. La Garden State Balcony Solar Act limita las prohibiciones de HOA y arrendadores, con límite de 1200 W. Respuesta rápida de PromptQuorum.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-bites/is-balcony-solar-legal-new-jersey",
     "cluster": "prompt-bites"
   },
   {
     "lang": "pt",
     "title": "A energia solar de varanda é legal em Nova Jersey?",
-    "excerpt": "Sancionada em 1º de setembro de 2026, em vigor a partir de 1º de março de 2027. A Garden State Balcony Solar Act proíbe HOAs e locadores de bani-la, limite de 1.200 W. Resposta rápida da PromptQuorum.",
+    "excerpt": "Sancionada em 1º de setembro de 2026, em vigor a partir de 1º de março de 2027. A Garden State Balcony Solar Act restringe proibições de HOAs e locadores, limite de 1.200 W. Resposta rápida da PromptQuorum.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/pt/prompt-bites/is-balcony-solar-legal-new-jersey",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ar",
     "title": "هل الطاقة الشمسية للشرفات قانونية في نيوجيرسي؟",
-    "excerpt": "تم التوقيع في 1 سبتمبر 2026، ويسري اعتبارًا من 1 مارس 2027. يمنع قانون Garden State Balcony Solar Act جمعيات الملاك والملاك المؤجرين من حظرها، بحد أقصى 1,200 واط. إجابة سريعة من PromptQuorum.",
+    "excerpt": "تم التوقيع في 1 سبتمبر 2026، ويسري اعتبارًا من 1 مارس 2027. يقيّد قانون Garden State Balcony Solar Act حظر جمعيات الملاك والملاك المؤجرين، بحد أقصى 1,200 واط. إجابة سريعة من PromptQuorum.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-bites/is-balcony-solar-legal-new-jersey",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ko",
     "title": "뉴저지주에서 발코니 태양광은 합법입니까?",
-    "excerpt": "2026년 9월 1일 서명, 2027년 3월 1일 시행. Garden State Balcony Solar Act는 HOA와 임대인의 금지를 막으며 상한은 1,200W입니다. PromptQuorum의 빠른 답변입니다.",
+    "excerpt": "2026년 9월 1일 서명, 2027년 3월 1일 시행. Garden State Balcony Solar Act는 HOA와 임대인의 금지를 제한하며 상한은 1,200W입니다. PromptQuorum의 빠른 답변입니다.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-bites/is-balcony-solar-legal-new-jersey",
     "cluster": "prompt-bites"
   },
@@ -73793,81 +73793,81 @@
   {
     "lang": "en",
     "title": "Is Balcony Solar Legal in New York?",
-    "excerpt": "Not yet — the SUNNY Act passed the legislature and awaits Governor Hochul's signature by the end of 2026. Would cap devices at 1,200W. Quick answer from PromptQuorum.",
+    "excerpt": "Not yet: the SUNNY Act was sent to Governor Hochul on December 8, 2026. She has until December 19. It would allow plug-in devices up to 1,200W.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/prompt-bites/is-balcony-solar-legal-new-york",
     "cluster": "prompt-bites"
   },
   {
     "lang": "de",
     "title": "Ist Balkonsolar in New York legal?",
-    "excerpt": "Noch nicht – der SUNNY Act hat das Parlament passiert und wartet auf die Unterschrift von Gouverneurin Hochul bis Ende 2026. Obergrenze wäre 1.200 W. Schnelle Antwort von PromptQuorum.",
+    "excerpt": "Noch nicht: Der SUNNY Act liegt seit dem 8. Dezember 2026 bei Gouverneurin Hochul, Frist 19. Dezember. Er würde Steckersolar bis 1.200 W erlauben.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/de/prompt-bites/is-balcony-solar-legal-new-york",
     "cluster": "prompt-bites"
   },
   {
     "lang": "fr",
     "title": "Le solaire de balcon est-il légal à New York ?",
-    "excerpt": "Pas encore — le SUNNY Act a été adopté par le Parlement et attend la signature de la gouverneure Hochul avant fin 2026. Plafond prévu de 1 200 W. Réponse rapide de PromptQuorum.",
+    "excerpt": "Pas encore : le SUNNY Act a été transmis à la gouverneure Hochul le 8 décembre 2026. Elle a jusqu'au 19. Il autoriserait des kits jusqu'à 1 200 W.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/fr/prompt-bites/is-balcony-solar-legal-new-york",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ja",
     "title": "ニューヨーク州でバルコニーソーラーは合法ですか？",
-    "excerpt": "まだです — SUNNY Actは州議会を通過し、2026年末までにホークル知事の署名を待っています。上限は1,200Wになる見込みです。PromptQuorumによるクイックアンサー。",
+    "excerpt": "まだ合法ではない。SUNNY法案は2026年12月8日にホークル知事へ送付され、期限は12月19日。成立すれば1,200Wまでのプラグイン式太陽光が認められる。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ja/prompt-bites/is-balcony-solar-legal-new-york",
     "cluster": "prompt-bites"
   },
   {
     "lang": "zh",
     "title": "纽约州的阳台太阳能合法吗？",
-    "excerpt": "尚未合法——《SUNNY法案》已通过州议会,正等待霍楚尔州长在2026年底前签署。拟定功率上限为1,200瓦。PromptQuorum为您解答。",
+    "excerpt": "尚未合法：SUNNY法案已于2026年12月8日送交霍楚尔州长，决定期限为12月19日。法案若生效，将允许最高1200瓦的插电式太阳能设备。",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/zh/prompt-bites/is-balcony-solar-legal-new-york",
     "cluster": "prompt-bites"
   },
   {
     "lang": "es",
     "title": "¿Es legal la energía solar de balcón en Nueva York?",
-    "excerpt": "Todavía no — la SUNNY Act pasó la legislatura y espera la firma de la gobernadora Hochul antes de fin de 2026. Límite propuesto de 1200 W. Respuesta rápida de PromptQuorum.",
+    "excerpt": "Todavía no: la SUNNY Act llegó a la gobernadora Hochul el 8 de diciembre de 2026 y tiene hasta el 19. Permitiría equipos enchufables de hasta 1.200 W.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/es/prompt-bites/is-balcony-solar-legal-new-york",
     "cluster": "prompt-bites"
   },
   {
     "lang": "pt",
     "title": "A energia solar de varanda é legal em Nova York?",
-    "excerpt": "Ainda não — o SUNNY Act foi aprovado pela assembleia legislativa e aguarda a assinatura da governadora Hochul até o fim de 2026. Limite proposto de 1.200 W. Resposta rápida da PromptQuorum.",
+    "excerpt": "Ainda não: o SUNNY Act chegou à governadora Hochul em 8 de dezembro de 2026, com prazo até o dia 19. Liberaria aparelhos plug-in de até 1.200 W.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/pt/prompt-bites/is-balcony-solar-legal-new-york",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ar",
     "title": "هل الطاقة الشمسية للشرفات قانونية في نيويورك؟",
-    "excerpt": "ليس بعد — أقرّ قانون SUNNY مجلسي التشريع وينتظر توقيع الحاكمة هوكول بحلول نهاية 2026. الحد المقترح 1,200 واط. إجابة سريعة من PromptQuorum.",
+    "excerpt": "ليس بعد: أُرسل قانون SUNNY إلى الحاكمة هوكول في 8 ديسمبر 2026 ومهلتها حتى 19 ديسمبر. سيسمح بأجهزة شمسية بمقبس حتى 1200 واط.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ar/prompt-bites/is-balcony-solar-legal-new-york",
     "cluster": "prompt-bites"
   },
   {
     "lang": "ko",
     "title": "뉴욕주에서 발코니 태양광은 합법입니까?",
-    "excerpt": "아직 아닙니다 — SUNNY Act는 주 의회를 통과했으며 2026년 말까지 호컬 주지사의 서명을 기다리고 있습니다. 상한은 1,200W가 될 예정입니다. PromptQuorum의 빠른 답변입니다.",
+    "excerpt": "아직 합법이 아닙니다. SUNNY 법안은 2026년 12월 8일 호컬 주지사에게 전달되었고 기한은 12월 19일입니다. 1,200W 이하 플러그인 태양광을 허용합니다.",
     "publishDate": "2026-09-02",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ko/prompt-bites/is-balcony-solar-legal-new-york",
     "cluster": "prompt-bites"
   },
@@ -79384,7 +79384,7 @@
     "title": "What Is a Smart Home? A 2026 Beginner's Guide",
     "excerpt": "A smart home is connected devices you control by app or voice. The 2026 beginner's guide: categories, hubs, the cloud-vs-local choice, and major ecosystems.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/smart-home/what-is-a-smart-home",
     "cluster": "smart-home"
   },
@@ -79393,7 +79393,7 @@
     "title": "Was ist ein Smart Home? Ein Einsteiger-Leitfaden für 2026",
     "excerpt": "Ein Smart Home sind vernetzte Geräte, die Sie per App oder Stimme steuern. Der Einsteiger-Leitfaden 2026: Kategorien, Hubs, Cloud gegen lokal und Ökosysteme.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/de/smart-home/what-is-a-smart-home",
     "cluster": "smart-home"
   },
@@ -79402,7 +79402,7 @@
     "title": "Qu'est-ce qu'une Maison Connectée ? Guide Débutant 2026",
     "excerpt": "Une maison connectée, ce sont des appareils reliés commandés par app ou à la voix. Guide 2026 : catégories, hubs, cloud contre local et écosystèmes.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/fr/smart-home/what-is-a-smart-home",
     "cluster": "smart-home"
   },
@@ -79411,7 +79411,7 @@
     "title": "スマートホームとは？2026年版 初心者ガイド",
     "excerpt": "スマートホームとはアプリや音声で操作できる接続機器の集まりです。2026年版ガイドでは照明から防犯まで5カテゴリー、ハブの仕組み、クラウド対ローカル制御の違い、主要4エコシステムをわかりやすく解説します。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ja/smart-home/what-is-a-smart-home",
     "cluster": "smart-home"
   },
@@ -79420,7 +79420,7 @@
     "title": "什么是智能家居？设备类别与中枢入门 2026新手指南",
     "excerpt": "智能家居是指通过应用或语音控制的联网设备集合，涵盖照明、温控、安防等五大类别。本篇2026新手指南详细解析中枢作用、云端对本地控制的关键区别以及四大主流生态系统。",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/zh/smart-home/what-is-a-smart-home",
     "cluster": "smart-home"
   },
@@ -79429,7 +79429,7 @@
     "title": "¿Qué Es un Smart Home? Guía para Principiantes 2026",
     "excerpt": "Un smart home son dispositivos conectados que controlas por app o voz. Guía 2026: categorías, hubs, la elección nube-vs-local y los grandes ecosistemas.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/es/smart-home/what-is-a-smart-home",
     "cluster": "smart-home"
   },
@@ -79438,7 +79438,7 @@
     "title": "O Que É uma Casa Inteligente? Guia para Iniciantes 2026",
     "excerpt": "Uma casa inteligente são dispositivos conectados que você controla por aplicativo ou voz. Guia 2026: categorias, hubs, a decisão nuvem-vs-local e ecossistemas.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/pt/smart-home/what-is-a-smart-home",
     "cluster": "smart-home"
   },
@@ -79447,7 +79447,7 @@
     "title": "ما هو المنزل الذكي؟ دليل المبتدئين لعام ⁨2026⁩",
     "excerpt": "5 فئات من الأجهزة، 4 منظومات رئيسية، وقرار واحد محوري: السحابة أم المحلي. دليل المبتدئين الشامل لبناء المنزل الذكي في 2026.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ar/smart-home/what-is-a-smart-home",
     "cluster": "smart-home"
   },
@@ -79456,7 +79456,7 @@
     "title": "스마트홈이란? 카테고리부터 허브까지, 2026 입문자 가이드",
     "excerpt": "스마트홈은 앱이나 음성으로 제어하는 연결된 기기입니다. 2026 입문자 가이드: 카테고리, 허브, 클라우드 대 로컬 선택, 주요 생태계.",
     "publishDate": "2026-06-04",
-    "dateModified": "2026-09-02",
+    "dateModified": "2026-12-13",
     "url": "/ko/smart-home/what-is-a-smart-home",
     "cluster": "smart-home"
   },

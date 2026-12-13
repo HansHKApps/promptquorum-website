@@ -1,0 +1,824 @@
+
+## 2026-12-13 (vs origin/main)
+- Chatty-mini is a free Android app from Fractal Media Infrastructure that runs GGUF models on the phone. Its [Google Play listing](https://play.google.com/store/apps/details?id=io.instance001.chatmini), updated on 15 September 2026, says a local model is included, no account is needed, there are no a
+- Chatty-mini review: a free, AGPLv3 Android app for on-device GGUF chat, with optional cloud AI using your own API key. Based on public sources.
+- **Chatty-mini is a free, open-source Android app by Fractal Media Infrastructure that runs GGUF models on your phone.** The [Google Play listing](https://play.google.com/store/apps/details?id=io.instance001.chatmini) says a built-in model works without internet, you can import your own GGUF files, a
+- Worth a try if you want a free, open-source (AGPLv3) Android chat app that runs GGUF models on the phone. The Play listing says a small model is included. Cloud AI is optional and needs your own API key. PromptQuorum has not tested it.
+- Android only; no iOS or desktop version is listed.
+- Free, no ads or in-app purchases, per the Play listing.
+- Source code under AGPLv3 on [GitHub](https://github.com/instance001/chatty-mini).
+- Local by default; optional cloud providers with your own API key.
+- PromptQuorum has not tested speed, answer quality or privacy behavior.
+- Chatty-mini vs. Other Android Apps
+- Chatty-mini is a free, AGPLv3 Android app by Fractal Media Infrastructure that runs GGUF models on the phone and can optionally use cloud AI with your own API key.
+- It is a chat app where the AI model can run on your own phone instead of a server. The developer publishes the source code and a privacy policy. You can also connect a cloud service, but only if you set it up yourself.
+- Android app, package ID io.instance001.chatmini, published by Fractal Media Infrastructure.
+- Built-in local model (SmolLM2-360M, per the Play listing change notes) plus import of your own GGUF files.
+- Free, no ads, no in-app purchases, no account, per the Play listing.
+- Source code on GitHub under AGPLv3.
+- Optional cloud: OpenAI, Anthropic, Gemini, xAI, DeepSeek or a custom OpenAI-compatible endpoint.
+- Updated on Google Play on 15 September 2026; last repository commit 14 October 2026.
+- Facts here come from the [Google Play listing](https://play.google.com/store/apps/details?id=io.instance001.chatmini), the [GitHub repository](https://github.com/instance001/chatty-mini) and the [privacy policy](https://instance001.github.io/privacy/chatty-mini.html). PromptQuorum has not tested the
+- Chatty-mini is published on Google Play as "Chatty-mini: Your Personal, Private AI Workspace" by Fractal Media Infrastructure, which also runs a [developer website](https://instance001.github.io).
+- The [GitHub README](https://github.com/instance001/chatty-mini) describes a portrait-first Flutter app for GGUF chat on small phones: local inference by default, cloud optional. It names phones like the Samsung A21s as the target size.
+- GGUF is a file format for open-weight language models that run locally, for example through llama.cpp. The repository includes llama.cpp source code.
+- **Built-in local model.** The Play listing says a small model is included and works without internet once installed.
+- **Your own GGUF files.** Import them with the Android file picker and assign them to two roles, Main AI and Bookkeeper (recap and memory tasks).
+- **Sandbox files.** A private workspace for .md, .txt and .json files, which you can export.
+- **Character profiles.** Saved system prompts that you can switch between.
+- **Model health labels.** The app rates a model as Reasonable, Caution or High Risk for your phone.
+- **Optional cloud.** You add an API key; the developer states there is no automatic cloud fallback.
+- The steps below follow the [user manual](https://github.com/instance001/chatty-mini/blob/main/docs/USER_MANUAL.md) in the repository. The manual and the direct APK (v1.0.0-b3, 15 August 2026) predate the Play update that added a built-in model, so with the current Play version you can likely skip th
+- Install Chatty-mini from [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini), or the APK from [GitHub releases](https://github.com/instance001/chatty-mini/releases).
+- Open the app and check that storage and runtime show as ready.
+- Open the model inventory in the top bar and tap Import GGUF.
+- Choose a .gguf file; the app copies it into private app storage.
+- Assign it to Main AI, and optionally another model to Bookkeeper.
+- Check the model health label. If it says High Risk, use a smaller model.
+- The build targets 64-bit ARM (arm64-v8a) only
+- Supported chipsets or GPU use
+- Not stated in the sources we checked
+- The app labels each model by fit for your phone
+- Imported models are copied into app storage
+- Installed app size with model
+- The manual advises smaller GGUF files on small phones
+- According to the [privacy policy](https://instance001.github.io/privacy/chatty-mini.html) (effective 17 July 2026), local GGUF chats and app files stay on the device, there is no analytics SDK and no account.
+- If you pick a cloud model, your prompt and the related context (such as summaries or sandbox content) go directly to that provider. API keys are stored encrypted with Android Keystore.
+- The app can send an AI content report to the developer, but only when you choose a response, review the preview and press Send report.
+- Google Play shows the developer declaring no data collected and no data shared. These are developer statements; PromptQuorum has not inspected network traffic or audited the code.
+- Chatty-mini vs. Other Android Apps
+- Built-in model, own GGUF files, optional cloud
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android)
+- [OfflineLLM](https://github.com/jegly/OfflineLLM)
+- Open source, Apache 2.0 per README
+- Own GGUF; README says no internet permission
+- [PocketPal AI](/power-local-llm/pocketpal-ai-review)
+- GGUF files, for example from Hugging Face
+- [Loci](/power-local-llm/loci-ai-review-offline-local-ai)
+- iPhone, iPad, Android, Mac, Windows
+- Curated library; no own GGUF import
+- [Private LLM](/power-local-llm/private-llm-review)
+- 140+ models, per the developer
+- **You want a free, open-source Android chat app.** You can read the code and the privacy policy.
+- **You want to start without picking a model.** The Play listing says one is included.
+- **You have your own GGUF files** and want separate main and memory roles.
+- **You need iPhone, Mac or Windows.** Only Android is listed.
+- **You need a proven track record.** The app is small and young; the repository was created in July 2026.
+- **You need an app that cannot reach the internet at all.** Chatty-mini requests internet access for optional cloud use.
+- A free Android app by Fractal Media Infrastructure that runs GGUF models on the phone, with optional cloud providers. Package ID io.instance001.chatmini.
+- Yes. The Google Play listing says it is completely free, with no ads and no in-app purchases. If you use a cloud provider, that provider may charge you for API use.
+- Is Chatty-mini open source?
+- Yes. The code is on [GitHub](https://github.com/instance001/chatty-mini) under the GNU Affero General Public License v3.0 (AGPLv3).
+- Does Chatty-mini work offline?
+- The developer says local models work without internet after installation. Cloud models need a connection. PromptQuorum has not tested it in airplane mode.
+- Which models does Chatty-mini run?
+- GGUF files. The Play listing change notes mention a bundled SmolLM2-360M. Compatibility of a specific model depends on the file and your phone.
+- How do I run a GGUF model on Android with Chatty-mini?
+- Open the model inventory, tap Import GGUF, pick the file and assign it to Main AI. Prefer small models on phones with little memory.
+- No iOS or iPadOS version is listed. It is an Android app.
+- The privacy policy says local chats stay on the device and cloud use happens only when you choose a cloud model. PromptQuorum has not verified this with its own tests.
+- When was Chatty-mini last updated?
+- Google Play shows 15 September 2026. The last commit in the repository is from 14 October 2026.
+- Where can I download Chatty-mini?
+- From [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) or as an APK from [GitHub releases](https://github.com/instance001/chatty-mini/releases). The APK release v1.0.0-b3 dates from 15 August 2026 and can be older than the Play version.
+- Chatty-mini is a small, free and open-source Android app for chatting with GGUF models on the phone, with a published privacy policy and optional cloud use under your control. Its limits are a short history, Android only, and no published minimum RAM or speed figures. PromptQuorum has not tested it.
+- [Chatty-mini on Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini): description, price, update date, data safety.
+- [Chatty-mini on GitHub](https://github.com/instance001/chatty-mini): README, user manual, license, releases.
+- [Chatty-mini privacy policy](https://instance001.github.io/privacy/chatty-mini.html): data handling and cloud use.
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android) and [OfflineLLM](https://github.com/jegly/OfflineLLM): READMEs, used for the comparison.
+- [Loci on the App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) and [Private LLM](https://privatellm.app/en): comparison.
+- [Loci AI Review](/power-local-llm/loci-ai-review-offline-local-ai): a cross-platform alternative.
+- [Best Local LLM Apps for Android](/power-local-llm/best-local-llm-apps-android-2026): the Android roundup.
+- [Best Mobile LLM Models](/power-local-llm/mobile-llm-models-phi4-gemma-smollm): which models fit on a phone.
+- [Run a Local LLM on Your Tablet](/power-local-llm/run-ai-on-tablet-ipad-android): tablet guide.
+- [Local LLM Software Directory](/directory): more local LLM tools.
+- Chatty-mini ist eine kostenlose Android-App von Fractal Media Infrastructure, die GGUF-Modelle auf dem Telefon ausführt. Laut [Google-Play-Eintrag](https://play.google.com/store/apps/details?id=io.instance001.chatmini), aktualisiert am 15. September 2026, ist ein lokales Modell enthalten, es braucht
+- Chatty-mini im Überblick: kostenlose AGPLv3-App für lokalen GGUF-Chat auf Android, optional mit Cloud-KI per eigenem API-Schlüssel. Auf Basis öffentlicher Quellen.
+- **Chatty-mini ist eine kostenlose Open-Source-App für Android von Fractal Media Infrastructure, die GGUF-Modelle auf Ihrem Telefon ausführt.** Laut [Google-Play-Eintrag](https://play.google.com/store/apps/details?id=io.instance001.chatmini) läuft ein integriertes Modell ohne Internet, eigene GGUF-Da
+- Lohnt sich Chatty-mini für privaten Offline-KI-Chat auf Android?
+- Einen Versuch wert, wenn Sie eine kostenlose Open-Source-App (AGPLv3) für Android suchen, die GGUF-Modelle auf dem Telefon ausführt. Laut Play-Eintrag ist ein kleines Modell enthalten. Cloud-KI ist optional und braucht Ihren API-Schlüssel. PromptQuorum hat die App nicht getestet.
+- Nur Android; keine iOS- oder Desktop-Version gelistet.
+- Kostenlos, ohne Werbung und In-App-Käufe, laut Play-Eintrag.
+- Quellcode unter AGPLv3 auf [GitHub](https://github.com/instance001/chatty-mini).
+- Standardmäßig lokal; Cloud-Anbieter optional mit eigenem API-Schlüssel.
+- PromptQuorum hat Tempo, Antwortqualität und Datenschutzverhalten nicht getestet.
+- Ein GGUF-Modell ausführen
+- Datenschutz und Cloud-Nutzung
+- Chatty-mini und andere Android-Apps
+- Chatty-mini ist eine kostenlose AGPLv3-App für Android von Fractal Media Infrastructure, die GGUF-Modelle auf dem Telefon ausführt und optional Cloud-KI mit eigenem API-Schlüssel nutzt.
+- Es ist eine Chat-App, bei der das KI-Modell auf Ihrem Telefon statt auf einem Server laufen kann. Der Entwickler veröffentlicht Quellcode und Datenschutzerklärung. Einen Cloud-Dienst können Sie zusätzlich anbinden, aber nur, wenn Sie ihn selbst einrichten.
+- Android-App mit der Paket-ID io.instance001.chatmini, veröffentlicht von Fractal Media Infrastructure.
+- Integriertes lokales Modell (SmolLM2-360M laut Änderungshinweisen im Play Store) und Import eigener GGUF-Dateien.
+- Kostenlos, keine Werbung, keine In-App-Käufe, kein Konto, laut Play-Eintrag.
+- Quellcode auf GitHub unter AGPLv3.
+- Optionale Cloud: OpenAI, Anthropic, Gemini, xAI, DeepSeek oder ein eigener OpenAI-kompatibler Endpunkt.
+- Bei Google Play am 15. September 2026 aktualisiert; letzter Commit im Repository am 14. Oktober 2026.
+- Die Angaben stammen aus dem [Google-Play-Eintrag](https://play.google.com/store/apps/details?id=io.instance001.chatmini), dem [GitHub-Repository](https://github.com/instance001/chatty-mini) und der [Datenschutzerklärung](https://instance001.github.io/privacy/chatty-mini.html). PromptQuorum hat die A
+- Chatty-mini wird bei Google Play als „Chatty-mini: Your Personal, Private AI Workspace" von Fractal Media Infrastructure angeboten, das auch eine [Entwickler-Website](https://instance001.github.io) betreibt.
+- Das [README auf GitHub](https://github.com/instance001/chatty-mini) beschreibt eine im Hochformat ausgelegte Flutter-App für GGUF-Chat auf kleinen Telefonen: standardmäßig lokal, Cloud optional. Als Zielgröße nennt es Geräte wie das Samsung A21s.
+- GGUF ist ein Dateiformat für Sprachmodelle mit offenen Gewichten, die lokal laufen, etwa über llama.cpp. Das Repository enthält Quellcode von llama.cpp.
+- **Integriertes lokales Modell.** Laut Play-Eintrag ist ein kleines Modell enthalten, das nach der Installation ohne Internet arbeitet.
+- **Eigene GGUF-Dateien.** Import über die Android-Dateiauswahl und Zuweisung zu zwei Rollen, Main AI und Bookkeeper (Zusammenfassen und Gedächtnis).
+- **Sandbox-Dateien.** Privater Arbeitsbereich für .md-, .txt- und .json-Dateien, die Sie exportieren können.
+- **Charakterprofile.** Gespeicherte Systemprompts zum Umschalten.
+- **Modellbewertung.** Die App stuft ein Modell für Ihr Telefon als Reasonable, Caution oder High Risk ein.
+- **Optionale Cloud.** Sie hinterlegen einen API-Schlüssel; laut Entwickler gibt es keinen automatischen Cloud-Fallback.
+- Ein GGUF-Modell ausführen
+- Die Schritte folgen dem [Benutzerhandbuch](https://github.com/instance001/chatty-mini/blob/main/docs/USER_MANUAL.md) im Repository. Handbuch und direkte APK (v1.0.0-b3, 15. August 2026) sind älter als das Play-Update mit integriertem Modell; mit der aktuellen Play-Version können Sie den Import daher
+- Installieren Sie Chatty-mini über [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) oder die APK aus den [GitHub-Releases](https://github.com/instance001/chatty-mini/releases).
+- Öffnen Sie die App und prüfen Sie, ob Speicher und Laufzeit als bereit angezeigt werden.
+- Öffnen Sie die Modellverwaltung in der oberen Leiste und tippen Sie auf Import GGUF.
+- Wählen Sie eine .gguf-Datei; die App kopiert sie in den privaten App-Speicher.
+- Weisen Sie das Modell Main AI zu, optional ein weiteres dem Bookkeeper.
+- Prüfen Sie die Modellbewertung. Bei High Risk nehmen Sie ein kleineres Modell.
+- Der Build zielt nur auf 64-Bit-ARM (arm64-v8a)
+- Unterstützte Chips oder GPU-Nutzung
+- In den geprüften Quellen nicht genannt
+- Die App bewertet jedes Modell für Ihr Telefon
+- Importierte Modelle landen im App-Speicher
+- Größe der App samt Modell
+- Das Handbuch rät auf kleinen Telefonen zu kleinen GGUF-Dateien
+- Datenschutz und Cloud-Nutzung
+- Laut [Datenschutzerklärung](https://instance001.github.io/privacy/chatty-mini.html) (gültig ab 17. Juli 2026) bleiben lokale GGUF-Chats und App-Dateien auf dem Gerät; es gibt kein Analyse-SDK und kein Konto.
+- Wählen Sie ein Cloud-Modell, gehen Ihr Prompt und der zugehörige Kontext (etwa Zusammenfassungen oder Sandbox-Inhalte) direkt an diesen Anbieter. API-Schlüssel werden mit dem Android Keystore verschlüsselt gespeichert.
+- Die App kann eine Meldung zu KI-Inhalten an den Entwickler senden, aber nur, wenn Sie eine Antwort auswählen, die Vorschau prüfen und auf Senden tippen.
+- Bei Google Play erklärt der Entwickler, keine Daten zu erheben und keine zu teilen. Das sind Entwicklerangaben; PromptQuorum hat weder den Netzwerkverkehr geprüft noch den Code auditiert.
+- Chatty-mini und andere Android-Apps
+- Integriertes Modell, eigene GGUF-Dateien, optional Cloud
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android)
+- GGUF-Dateien über llama.cpp
+- [OfflineLLM](https://github.com/jegly/OfflineLLM)
+- Open Source, Apache 2.0 laut README
+- Eigene GGUF; laut README ohne Internet-Berechtigung
+- [PocketPal AI](/de/power-local-llm/pocketpal-ai-review)
+- GGUF-Dateien, etwa von Hugging Face
+- [Loci](/de/power-local-llm/loci-ai-review-offline-local-ai)
+- iPhone, iPad, Android, Mac, Windows
+- Kuratierte Auswahl; kein eigener GGUF-Import
+- [Private LLM](/de/power-local-llm/private-llm-review)
+- Über 140 Modelle laut Entwickler
+- **Sie suchen eine kostenlose Open-Source-Chat-App für Android.** Code und Datenschutzerklärung sind einsehbar.
+- **Sie möchten ohne Modellauswahl starten.** Laut Play-Eintrag ist eines enthalten.
+- **Sie haben eigene GGUF-Dateien** und möchten getrennte Rollen für Chat und Gedächtnis.
+- **Sie brauchen iPhone, Mac oder Windows.** Gelistet ist nur Android.
+- **Sie brauchen eine lange Erfolgsbilanz.** Die App ist klein und jung; das Repository entstand im Juli 2026.
+- **Sie brauchen eine App ganz ohne Internetzugriff.** Chatty-mini fordert Internetzugriff für die optionale Cloud-Nutzung an.
+- Eine kostenlose Android-App von Fractal Media Infrastructure, die GGUF-Modelle auf dem Telefon ausführt und optional Cloud-Anbieter nutzt. Paket-ID io.instance001.chatmini.
+- Ja. Laut Google-Play-Eintrag ist die App vollständig kostenlos, ohne Werbung und In-App-Käufe. Ein Cloud-Anbieter kann die API-Nutzung berechnen.
+- Ist Chatty-mini Open Source?
+- Ja. Der Code liegt auf [GitHub](https://github.com/instance001/chatty-mini) unter der GNU Affero General Public License v3.0 (AGPLv3).
+- Funktioniert Chatty-mini offline?
+- Laut Entwickler arbeiten lokale Modelle nach der Installation ohne Internet. Cloud-Modelle brauchen eine Verbindung. PromptQuorum hat den Flugmodus nicht getestet.
+- Welche Modelle führt Chatty-mini aus?
+- GGUF-Dateien. Die Änderungshinweise im Play Store nennen ein mitgeliefertes SmolLM2-360M. Ob ein bestimmtes Modell läuft, hängt von Datei und Telefon ab.
+- Wie führe ich mit Chatty-mini ein GGUF-Modell auf Android aus?
+- Modellverwaltung öffnen, Import GGUF antippen, Datei wählen und Main AI zuweisen. Auf Telefonen mit wenig Speicher eignen sich kleine Modelle.
+- Gibt es Chatty-mini für iPhone oder iPad?
+- Es ist keine iOS- oder iPadOS-Version gelistet. Es handelt sich um eine Android-App.
+- Laut Datenschutzerklärung bleiben lokale Chats auf dem Gerät, und die Cloud wird nur bei Wahl eines Cloud-Modells genutzt. PromptQuorum hat das nicht selbst geprüft.
+- Wann wurde Chatty-mini zuletzt aktualisiert?
+- Google Play nennt den 15. September 2026. Der letzte Commit im Repository stammt vom 14. Oktober 2026.
+- Wo kann ich Chatty-mini herunterladen?
+- Bei [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) oder als APK aus den [GitHub-Releases](https://github.com/instance001/chatty-mini/releases). Das APK-Release v1.0.0-b3 ist vom 15. August 2026 und kann älter als die Play-Version sein.
+- Chatty-mini ist eine kleine, kostenlose Open-Source-App für GGUF-Chat auf dem Android-Telefon, mit veröffentlichter Datenschutzerklärung und optionaler Cloud unter Ihrer Kontrolle. Grenzen: kurze Geschichte, nur Android, keine veröffentlichten Angaben zu Mindest-RAM oder Tempo. PromptQuorum hat die 
+- [Chatty-mini bei Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini): Beschreibung, Preis, Aktualisierungsdatum, Datensicherheit.
+- [Chatty-mini auf GitHub](https://github.com/instance001/chatty-mini): README, Handbuch, Lizenz, Releases.
+- [Datenschutzerklärung von Chatty-mini](https://instance001.github.io/privacy/chatty-mini.html): Datenverarbeitung und Cloud-Nutzung.
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android) und [OfflineLLM](https://github.com/jegly/OfflineLLM): READMEs für den Vergleich.
+- [Loci im App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) und [Private LLM](https://privatellm.app/en): Vergleich.
+- [Loci-AI-Rezension](/de/power-local-llm/loci-ai-review-offline-local-ai): eine plattformübergreifende Alternative.
+- [Die besten Apps für lokale LLMs auf Android](/de/power-local-llm/best-local-llm-apps-android-2026): der Android-Überblick.
+- [Die besten mobilen LLM-Modelle](/de/power-local-llm/mobile-llm-models-phi4-gemma-smollm): welche Modelle aufs Telefon passen.
+- [Lokale LLMs auf dem Tablet](/de/power-local-llm/run-ai-on-tablet-ipad-android): Tablet-Anleitung.
+- [Verzeichnis für lokale LLM-Software](/de/directory): weitere Werkzeuge.
+- Chatty-mini est une application Android gratuite de Fractal Media Infrastructure qui exécute des modèles GGUF sur le téléphone. Sa [fiche Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini), mise à jour le 15 septembre 2026, indique qu\'un modèle local est inclus, qu\
+- Chatty-mini : application Android gratuite sous AGPLv3 pour le chat GGUF sur l\'appareil, cloud facultatif avec votre clé API. D\'après des sources publiques.
+- **Chatty-mini est une application Android gratuite et open source de Fractal Media Infrastructure qui exécute des modèles GGUF sur votre téléphone.** Selon la [fiche Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini), un modèle intégré fonctionne sans internet, vous 
+- Chatty-mini vaut-elle le coup pour un chat IA hors ligne sur Android ?
+- À essayer si vous voulez une application Android gratuite et open source (AGPLv3) qui exécute des modèles GGUF sur le téléphone. La fiche Play indique qu\'un petit modèle est inclus. Le cloud est facultatif, avec votre clé API. PromptQuorum ne l\'a pas testée.
+- Android uniquement ; aucune version iOS ou de bureau n\'est listée.
+- Gratuite, sans publicité ni achat intégré, selon la fiche Play.
+- Code source sous AGPLv3 sur [GitHub](https://github.com/instance001/chatty-mini).
+- Locale par défaut ; cloud facultatif avec votre propre clé API.
+- PromptQuorum n\'a pas testé la vitesse, la qualité des réponses ni le comportement en matière de vie privée.
+- Configuration de l\'appareil
+- Vie privée et usage du cloud
+- Chatty-mini face à d\'autres applications
+- Pour qui ce n\'est pas adapté
+- Chatty-mini est une application Android gratuite sous AGPLv3, de Fractal Media Infrastructure, qui exécute des modèles GGUF sur le téléphone et peut utiliser le cloud avec votre clé API.
+- C\'est une application de chat dont le modèle d\'IA peut tourner sur votre téléphone plutôt que sur un serveur. Le développeur publie le code et une politique de confidentialité. Vous pouvez aussi brancher un service cloud, mais seulement en le configurant vous-même.
+- Application Android, identifiant io.instance001.chatmini, publiée par Fractal Media Infrastructure.
+- Modèle local intégré (SmolLM2-360M, selon les notes de version Play) et import de vos fichiers GGUF.
+- Gratuite, sans publicité, sans achat intégré, sans compte, selon la fiche Play.
+- Code source sur GitHub sous AGPLv3.
+- Cloud facultatif : OpenAI, Anthropic, Gemini, xAI, DeepSeek ou un point d\'accès compatible OpenAI.
+- Mise à jour sur Google Play le 15 septembre 2026 ; dernier commit du dépôt le 14 octobre 2026.
+- Les faits proviennent de la [fiche Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini), du [dépôt GitHub](https://github.com/instance001/chatty-mini) et de la [politique de confidentialité](https://instance001.github.io/privacy/chatty-mini.html). PromptQuorum n\'a pas
+- Chatty-mini figure sur Google Play sous le nom « Chatty-mini: Your Personal, Private AI Workspace », publiée par Fractal Media Infrastructure, qui tient aussi un [site développeur](https://instance001.github.io).
+- Le [README GitHub](https://github.com/instance001/chatty-mini) décrit une application Flutter en mode portrait pour le chat GGUF sur de petits téléphones : locale par défaut, cloud facultatif. Il cite des appareils comme le Samsung A21s comme cible.
+- GGUF est un format de fichier pour des modèles de langage à poids ouverts exécutés en local, par exemple via llama.cpp. Le dépôt contient le code source de llama.cpp.
+- **Modèle local intégré.** La fiche Play indique qu\'un petit modèle est inclus et fonctionne sans internet après installation.
+- **Vos fichiers GGUF.** Import par le sélecteur de fichiers Android et affectation à deux rôles, Main AI et Bookkeeper (résumés et mémoire).
+- **Fichiers sandbox.** Espace privé pour des fichiers .md, .txt et .json, exportables.
+- **Profils de personnage.** Prompts système enregistrés, interchangeables.
+- **Évaluation du modèle.** L\'application classe un modèle Reasonable, Caution ou High Risk pour votre téléphone.
+- **Cloud facultatif.** Vous ajoutez une clé API ; selon le développeur, aucun basculement automatique vers le cloud.
+- Les étapes suivent le [manuel utilisateur](https://github.com/instance001/chatty-mini/blob/main/docs/USER_MANUAL.md) du dépôt. Le manuel et l\'APK directe (v1.0.0-b3, 15 août 2026) précèdent la mise à jour Play qui a ajouté un modèle intégré : avec la version Play actuelle, vous pouvez probablement 
+- Installez Chatty-mini depuis [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini), ou l\'APK depuis les [releases GitHub](https://github.com/instance001/chatty-mini/releases).
+- Ouvrez l\'application et vérifiez que le stockage et le moteur sont prêts.
+- Ouvrez l\'inventaire des modèles dans la barre du haut et touchez Import GGUF.
+- Choisissez un fichier .gguf ; l\'application le copie dans son stockage privé.
+- Affectez-le à Main AI, et éventuellement un autre modèle à Bookkeeper.
+- Regardez l\'évaluation du modèle. Si elle indique High Risk, prenez un modèle plus petit.
+- Configuration de l\'appareil
+- Ce que disent les sources
+- Ce que disent les sources
+- La compilation vise uniquement l\'ARM 64 bits (arm64-v8a)
+- Puces prises en charge ou usage du GPU
+- Ce que disent les sources
+- Non indiquée dans les sources consultées
+- Ce que disent les sources
+- L\'application évalue chaque modèle pour votre téléphone
+- Ce que disent les sources
+- Les modèles importés sont copiés dans l\'application
+- Taille de l\'application avec modèle
+- Ce que disent les sources
+- Le manuel conseille de petits GGUF sur les petits téléphones
+- Vie privée et usage du cloud
+- Selon la [politique de confidentialité](https://instance001.github.io/privacy/chatty-mini.html) (en vigueur le 17 juillet 2026), les chats GGUF locaux et les fichiers restent sur l\'appareil, sans SDK d\'analyse ni compte.
+- Si vous choisissez un modèle cloud, votre prompt et le contexte associé (résumés, contenu sandbox) partent directement chez ce fournisseur. Les clés API sont chiffrées avec Android Keystore.
+- L\'application peut envoyer au développeur un signalement de contenu IA, mais seulement si vous choisissez une réponse, relisez l\'aperçu et appuyez sur Envoyer.
+- Sur Google Play, le développeur déclare ne collecter ni partager aucune donnée. Ce sont ses déclarations ; PromptQuorum n\'a ni inspecté le trafic réseau ni audité le code.
+- Chatty-mini face à d\'autres applications
+- Modèle intégré, vos GGUF, cloud facultatif
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android)
+- Fichiers GGUF via llama.cpp
+- [OfflineLLM](https://github.com/jegly/OfflineLLM)
+- Open source, Apache 2.0 selon le README
+- Vos GGUF ; aucune permission internet selon le README
+- [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review)
+- Fichiers GGUF, par exemple de Hugging Face
+- [Loci](/fr/power-local-llm/loci-ai-review-offline-local-ai)
+- iPhone, iPad, Android, Mac, Windows
+- Bibliothèque choisie ; pas d\'import GGUF
+- [Private LLM](/fr/power-local-llm/private-llm-review)
+- Plus de 140 modèles selon le développeur
+- **Vous voulez une application de chat Android gratuite et open source.** Code et politique de confidentialité sont consultables.
+- **Vous voulez commencer sans choisir de modèle.** La fiche Play indique qu\'un modèle est inclus.
+- **Vous avez vos fichiers GGUF** et voulez des rôles séparés pour le chat et la mémoire.
+- Pour qui ce n\'est pas adapté
+- **Il vous faut iPhone, Mac ou Windows.** Seul Android est listé.
+- **Il vous faut un historique éprouvé.** L\'application est petite et récente ; le dépôt date de juillet 2026.
+- **Il vous faut une application sans aucun accès internet.** Chatty-mini demande l\'accès internet pour le cloud facultatif.
+- Une application Android gratuite de Fractal Media Infrastructure qui exécute des modèles GGUF sur le téléphone, avec des fournisseurs cloud facultatifs. Identifiant io.instance001.chatmini.
+- Oui. La fiche Google Play la présente comme entièrement gratuite, sans publicité ni achat intégré. Un fournisseur cloud peut facturer l\'usage de son API.
+- Chatty-mini est-elle open source ?
+- Oui. Le code est sur [GitHub](https://github.com/instance001/chatty-mini) sous licence GNU Affero General Public License v3.0 (AGPLv3).
+- Chatty-mini fonctionne-t-elle hors ligne ?
+- Selon le développeur, les modèles locaux fonctionnent sans internet après installation. Le cloud exige une connexion. PromptQuorum n\'a pas testé le mode avion.
+- Quels modèles Chatty-mini exécute-t-elle ?
+- Des fichiers GGUF. Les notes de version Play citent un SmolLM2-360M intégré. La compatibilité d\'un modèle dépend du fichier et de votre téléphone.
+- Comment exécuter un modèle GGUF sur Android avec Chatty-mini ?
+- Ouvrez l\'inventaire des modèles, touchez Import GGUF, choisissez le fichier et affectez-le à Main AI. Préférez de petits modèles si la mémoire est limitée.
+- Chatty-mini existe-t-elle sur iPhone ou iPad ?
+- Aucune version iOS ou iPadOS n\'est listée. C\'est une application Android.
+- Chatty-mini respecte-t-elle la vie privée ?
+- La politique indique que les chats locaux restent sur l\'appareil et que le cloud ne sert que si vous choisissez un modèle cloud. PromptQuorum ne l\'a pas vérifié lui-même.
+- Quand Chatty-mini a-t-elle été mise à jour ?
+- Google Play affiche le 15 septembre 2026. Le dernier commit du dépôt date du 14 octobre 2026.
+- Où télécharger Chatty-mini ?
+- Sur [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) ou en APK depuis les [releases GitHub](https://github.com/instance001/chatty-mini/releases). La release APK v1.0.0-b3 date du 15 août 2026 et peut être antérieure à la version Play.
+- Chatty-mini est une petite application Android gratuite et open source pour discuter avec des modèles GGUF sur le téléphone, avec une politique de confidentialité publiée et un cloud facultatif sous votre contrôle. Limites : histoire courte, Android seulement, aucun chiffre publié sur la RAM minimal
+- [Chatty-mini sur Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) : description, prix, date de mise à jour, sécurité des données.
+- [Chatty-mini sur GitHub](https://github.com/instance001/chatty-mini) : README, manuel, licence, releases.
+- [Politique de confidentialité de Chatty-mini](https://instance001.github.io/privacy/chatty-mini.html) : données et usage du cloud.
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android) et [OfflineLLM](https://github.com/jegly/OfflineLLM) : README utilisés pour la comparaison.
+- [Loci sur l\'App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) et [Private LLM](https://privatellm.app/en) : comparaison.
+- [Test de Loci AI](/fr/power-local-llm/loci-ai-review-offline-local-ai) : une alternative multiplateforme.
+- [Les meilleures applications de LLM locaux sur Android](/fr/power-local-llm/best-local-llm-apps-android-2026) : le tour d\'horizon Android.
+- [Les meilleurs modèles LLM mobiles](/fr/power-local-llm/mobile-llm-models-phi4-gemma-smollm) : quels modèles tiennent sur un téléphone.
+- [LLM local sur tablette](/fr/power-local-llm/run-ai-on-tablet-ipad-android) : guide tablette.
+- [Annuaire des logiciels de LLM locaux](/fr/directory) : d\'autres outils.
+- Chatty-miniは、Fractal Media Infrastructureが提供する無料のAndroidアプリで、GGUFモデルをスマートフォン上で実行します。2026年9月15日更新の[Google Play掲載情報](https://play.google.com/store/apps/details?id=io.instance001.chatmini)によると、ローカルモデルを同梱し、アカウントは不要で、広告もアプリ内課金もなく、クラウドAIは自分のAPIキーを使う任意機能です。ソースコードはAGPLv3で[GitHub](https://github.com/instance
+- Chatty-mini:端末上でGGUFチャットができる無料のAGPLv3 Androidアプリ。自分のAPIキーでクラウドも任意で利用可能。公開情報に基づく解説。
+- **Chatty-miniは、Fractal Media Infrastructureによる無料のオープンソースAndroidアプリで、GGUFモデルをスマートフォン上で実行します。**[Google Play掲載情報](https://play.google.com/store/apps/details?id=io.instance001.chatmini)によると、同梱モデルはインターネットなしで動作し、自分のGGUFファイルも取り込めます。クラウド事業者は、自分のAPIキーで設定した場合にのみ使われます。
+- AndroidのオフラインAIチャットにChatty-miniは導入する価値がありますか?
+- GGUFモデルをスマートフォン上で動かす、無料のオープンソース(AGPLv3)Androidアプリを探しているなら試す価値があります。Playの掲載情報では小型モデルが同梱されています。クラウドは任意で、自分のAPIキーが必要です。PromptQuorumは未検証です。
+- Androidのみ。iOS版やデスクトップ版の掲載はありません。
+- 掲載情報によれば無料で、広告もアプリ内課金もありません。
+- ソースコードはAGPLv3で[GitHub](https://github.com/instance001/chatty-mini)に公開。
+- 標準はローカル動作。クラウドは自分のAPIキーを使う任意機能。
+- PromptQuorumは速度、回答品質、プライバシー挙動を検証していません。
+- Chatty-miniは、Fractal Media Infrastructureによる無料のAGPLv3 Androidアプリで、GGUFモデルを端末上で動かし、任意で自分のAPIキーによるクラウドAIも使えます。
+- AIモデルをサーバーではなく自分のスマートフォンで動かせるチャットアプリです。開発元はソースコードとプライバシーポリシーを公開しています。クラウドサービスも接続できますが、自分で設定した場合に限られます。
+- パッケージIDはio.instance001.chatmini。発行元はFractal Media Infrastructure。
+- ローカルモデルを同梱(Playの更新内容ではSmolLM2-360M)。自分のGGUFファイルも取り込み可能。
+- 掲載情報によれば無料で、広告、アプリ内課金、アカウントなし。
+- 任意のクラウド:OpenAI、Anthropic、Gemini、xAI、DeepSeek、またはOpenAI互換の独自エンドポイント。
+- Google Playの更新は2026年9月15日、リポジトリの最終コミットは2026年10月14日。
+- 本記事の情報は[Google Play掲載情報](https://play.google.com/store/apps/details?id=io.instance001.chatmini)、[GitHubリポジトリ](https://github.com/instance001/chatty-mini)、[プライバシーポリシー](https://instance001.github.io/privacy/chatty-mini.html)に基づきます。PromptQuorumはこのアプリを検証していません。
+- Chatty-miniはGoogle Playで「Chatty-mini: Your Personal, Private AI Workspace」としてFractal Media Infrastructureから公開されています。同社は[開発元サイト](https://instance001.github.io)も運営しています。
+- [GitHubのREADME](https://github.com/instance001/chatty-mini)では、小型スマートフォン向けの縦向きFlutterアプリと説明されています。標準はローカル推論で、クラウドは任意です。想定端末としてSamsung A21sなどが挙げられています。
+- GGUFは、llama.cppなどでローカル実行するオープンウェイト言語モデル向けのファイル形式です。リポジトリにはllama.cppのソースコードが含まれています。
+- **同梱のローカルモデル。** 掲載情報によれば小型モデルが付属し、インストール後はインターネットなしで動作します。
+- **自分のGGUFファイル。** Androidのファイル選択で取り込み、Main AIとBookkeeper(要約・記憶用)の2つの役割に割り当てます。
+- **サンドボックス。** .md、.txt、.jsonファイルを扱う非公開の作業領域で、書き出しもできます。
+- **キャラクタープロファイル。** 保存したシステムプロンプトを切り替えられます。
+- **モデルの適合表示。** 端末に対してReasonable、Caution、High Riskの判定が表示されます。
+- **任意のクラウド。** APIキーを登録して使います。開発元によれば自動でクラウドに切り替わることはありません。
+- 以下の手順はリポジトリの[ユーザーマニュアル](https://github.com/instance001/chatty-mini/blob/main/docs/USER_MANUAL.md)に沿っています。マニュアルと直接配布のAPK(v1.0.0-b3、2026年8月15日)は、モデル同梱を追加したPlay版の更新より前のものです。現行のPlay版では、取り込みを省いてすぐ会話を始められる可能性があります。
+- [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini)からインストールするか、[GitHubのリリース](https://github.com/instance001/chatty-mini/releases)のAPKを使います。
+- アプリを開き、ストレージとランタイムが準備完了と表示されることを確認します。
+- 上部バーのモデル一覧を開き、Import GGUFをタップします。
+- .ggufファイルを選ぶと、アプリの非公開ストレージにコピーされます。
+- Main AIに割り当てます。必要に応じてBookkeeperに別のモデルを割り当てます。
+- 適合表示を確認します。High Riskなら、より小さいモデルを使います。
+- ビルド対象は64ビットARM(arm64-v8a)のみ
+- [プライバシーポリシー](https://instance001.github.io/privacy/chatty-mini.html)(2026年7月17日発効)によると、ローカルGGUFの会話とアプリのファイルは端末に残り、解析SDKもアカウントもありません。
+- クラウドモデルを選ぶと、プロンプトと関連する文脈(要約やサンドボックスの内容など)がその事業者に直接送られます。APIキーはAndroid Keystoreで暗号化して保存されます。
+- AIの回答を開発元へ報告できますが、回答を選び、プレビューを確認して送信ボタンを押した場合に限られます。
+- Google Playで開発元は、データの収集も共有もしないと申告しています。これは開発元の申告であり、PromptQuorumは通信内容の調査もコード監査もしていません。
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android)
+- [OfflineLLM](https://github.com/jegly/OfflineLLM)
+- オープンソース、READMEではApache 2.0
+- [PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)
+- [Loci](/ja/power-local-llm/loci-ai-review-offline-local-ai)
+- iPhone、iPad、Android、Mac、Windows
+- [Private LLM](/ja/power-local-llm/private-llm-review)
+- **無料のオープンソースAndroidチャットアプリを探している人。** コードとプライバシーポリシーを確認できます。
+- **モデル選びをせずに始めたい人。** 掲載情報によればモデルが同梱されています。
+- **自分のGGUFファイルがあり**、会話用と記憶用の役割を分けたい人。
+- **iPhone、Mac、Windowsが必要な人。** 掲載はAndroidのみです。
+- **長い実績を重視する人。** 小規模で新しいアプリで、リポジトリは2026年7月に作成されました。
+- **インターネット接続が一切できないアプリを求める人。** 任意のクラウド利用のためにインターネット権限を要求します。
+- Fractal Media Infrastructureの無料Androidアプリで、GGUFモデルを端末上で実行し、クラウド事業者も任意で使えます。パッケージIDはio.instance001.chatminiです。
+- はい。Google Playの掲載情報では完全無料で、広告もアプリ内課金もありません。クラウドを使う場合は事業者のAPI料金がかかることがあります。
+- はい。[GitHub](https://github.com/instance001/chatty-mini)でGNU Affero General Public License v3.0(AGPLv3)として公開されています。
+- 開発元によれば、ローカルモデルはインストール後インターネットなしで動作します。クラウドには接続が必要です。PromptQuorumは機内モードでの検証をしていません。
+- GGUFファイルです。Playの更新内容には同梱のSmolLM2-360Mが記載されています。特定のモデルが動くかはファイルと端末次第です。
+- モデル一覧を開き、Import GGUFでファイルを選んでMain AIに割り当てます。メモリが少ない端末では小さいモデルが適しています。
+- iOS版やiPadOS版の掲載はありません。Androidアプリです。
+- ポリシーによれば、ローカルの会話は端末に残り、クラウドはクラウドモデルを選んだ場合にのみ使われます。PromptQuorum自身は検証していません。
+- Google Playの表示は2026年9月15日です。リポジトリの最終コミットは2026年10月14日です。
+- [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini)、または[GitHubのリリース](https://github.com/instance001/chatty-mini/releases)のAPKです。APK版v1.0.0-b3は2026年8月15日のもので、Play版より古い可能性があります。
+- Chatty-miniは、スマートフォン上でGGUFモデルと会話できる小規模な無料オープンソースのAndroidアプリです。プライバシーポリシーを公開し、クラウドは自分で選んだ場合のみ使います。一方で実績は短く、Androidのみで、最低RAMや速度の数値は公表されていません。PromptQuorumは検証していません。小さいモデルで試し、機密情報を扱う前にデータセーフティ欄を確認してください。
+- [Google PlayのChatty-mini](https://play.google.com/store/apps/details?id=io.instance001.chatmini):説明、価格、更新日、データセーフティ。
+- [GitHubのChatty-mini](https://github.com/instance001/chatty-mini):README、マニュアル、ライセンス、リリース。
+- [Chatty-miniのプライバシーポリシー](https://instance001.github.io/privacy/chatty-mini.html):データの扱いとクラウド利用。
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android)と[OfflineLLM](https://github.com/jegly/OfflineLLM):比較に使ったREADME。
+- [App StoreのLoci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748)と[Private LLM](https://privatellm.app/en):比較。
+- [Loci AIレビュー](/ja/power-local-llm/loci-ai-review-offline-local-ai):複数OS対応の代替アプリ。
+- [Android向けローカルLLMアプリ](/ja/power-local-llm/best-local-llm-apps-android-2026):Androidアプリのまとめ。
+- [モバイル向けLLMモデル](/ja/power-local-llm/mobile-llm-models-phi4-gemma-smollm):スマートフォンで動くモデル。
+- [タブレットでローカルLLM](/ja/power-local-llm/run-ai-on-tablet-ipad-android):タブレット向けガイド。
+- [ローカルLLMソフトウェア一覧](/ja/directory):その他のツール。
+- Chatty-mini 是 Fractal Media Infrastructure 推出的免费 Android 应用,在手机上运行 GGUF 模型。据 2026年9月15日更新的 [Google Play 页面](https://play.google.com/store/apps/details?id=io.instance001.chatmini),它内置一个本地模型,无需账号,没有广告和应用内购买,云端 AI 为可选功能,需使用你自己的 API 密钥。源代码以 AGPLv3 发布在 [GitHub](https://github.com/instance001/chatty-mini)
+- Chatty-mini:免费的 AGPLv3 Android 应用,在设备上进行 GGUF 聊天,可选用自己的 API 密钥连接云端。基于公开来源。
+- **Chatty-mini 是 Fractal Media Infrastructure 推出的免费开源 Android 应用,可在手机上运行 GGUF 模型。**据 [Google Play 页面](https://play.google.com/store/apps/details?id=io.instance001.chatmini),内置模型无需联网即可使用,你可以导入自己的 GGUF 文件;只有当你用自己的 API 密钥完成配置后,才会使用云端服务商。
+- 想在 Android 上离线使用 AI 聊天,Chatty-mini 值得安装吗?
+- 如果你想要一款免费开源(AGPLv3)、在手机上运行 GGUF 模型的 Android 应用,值得一试。Google Play 页面称内置一个小模型。云端 AI 为可选功能,需要你自己的 API 密钥。PromptQuorum 未测试过该应用。
+- 源代码以 AGPLv3 发布在 [GitHub](https://github.com/instance001/chatty-mini)。
+- PromptQuorum 未测试速度、回答质量和隐私行为。
+- Chatty-mini 是 Fractal Media Infrastructure 推出的免费 AGPLv3 Android 应用,在手机上运行 GGUF 模型,并可选用你自己的 API 密钥调用云端 AI。
+- 这是一款聊天应用,AI 模型可以在你自己的手机上运行,而不是在服务器上。开发者公开了源代码和隐私政策。你也可以接入云服务,但只有自己配置后才会启用。
+- Android 应用,包名 io.instance001.chatmini,发布方为 Fractal Media Infrastructure。
+- 内置本地模型(Play 更新说明为 SmolLM2-360M),也可导入自己的 GGUF 文件。
+- 据商店页面,免费,无广告、无应用内购买、无需账号。
+- 源代码在 GitHub 上以 AGPLv3 发布。
+- 可选云端:OpenAI、Anthropic、Gemini、xAI、DeepSeek 或自定义的 OpenAI 兼容接口。
+- Google Play 更新于 2026年9月15日;仓库最后提交为 2026年10月14日。
+- 本文事实来自 [Google Play 页面](https://play.google.com/store/apps/details?id=io.instance001.chatmini)、[GitHub 仓库](https://github.com/instance001/chatty-mini)和[隐私政策](https://instance001.github.io/privacy/chatty-mini.html)。PromptQuorum 未测试过该应用。
+- Chatty-mini 在 Google Play 上以“Chatty-mini: Your Personal, Private AI Workspace”为名,由 Fractal Media Infrastructure 发布,该团队还运营一个[开发者网站](https://instance001.github.io)。
+- [GitHub README](https://github.com/instance001/chatty-mini) 将它描述为面向小屏手机的竖屏 Flutter GGUF 聊天应用:默认本地推理,云端可选,并以 Samsung A21s 等机型为目标设备。
+- GGUF 是一种用于本地运行开放权重语言模型的文件格式,例如通过 llama.cpp 运行。该仓库包含 llama.cpp 源代码。
+- **内置本地模型。**商店页面称附带一个小模型,安装后无需联网即可使用。
+- **自带 GGUF 文件。**通过 Android 文件选择器导入,并分配给两个角色:Main AI 和 Bookkeeper(负责摘要与记忆)。
+- **沙盒文件。**用于 .md、.txt、.json 的私有工作区,支持导出。
+- **模型适配标签。**应用按你的手机把模型标为 Reasonable、Caution 或 High Risk。
+- **可选云端。**填入 API 密钥后使用;开发者称不会自动切换到云端。
+- 以下步骤依据仓库中的[用户手册](https://github.com/instance001/chatty-mini/blob/main/docs/USER_MANUAL.md)。手册和直接下载的 APK(v1.0.0-b3,2026年8月15日)早于加入内置模型的 Play 更新,因此使用当前 Play 版本时,很可能可以跳过导入直接聊天。
+- 从 [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) 安装,或从 [GitHub 发布页](https://github.com/instance001/chatty-mini/releases)下载 APK。
+- 在顶部栏打开模型清单,点击 Import GGUF。
+- 选择 .gguf 文件,应用会将其复制到私有存储。
+- 分配给 Main AI,也可另给 Bookkeeper 分配一个模型。
+- 查看适配标签;若显示 High Risk,请换更小的模型。
+- 构建仅面向 64 位 ARM(arm64-v8a)
+- 据[隐私政策](https://instance001.github.io/privacy/chatty-mini.html)(2026年7月17日生效),本地 GGUF 对话和应用文件保留在设备上,没有分析 SDK,也没有账号。
+- 如果选择云端模型,你的提示词和相关上下文(如摘要或沙盒内容)会直接发送给该服务商。API 密钥由 Android Keystore 加密保存。
+- 应用可以向开发者发送 AI 内容举报,但仅当你选中某条回复、查看预览并点击发送时。
+- 开发者在 Google Play 上声明不收集也不共享数据。这是开发者的声明;PromptQuorum 未检查网络流量,也未审计代码。
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android)
+- [OfflineLLM](https://github.com/jegly/OfflineLLM)
+- [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)
+- [Loci](/zh/power-local-llm/loci-ai-review-offline-local-ai)
+- iPhone、iPad、Android、Mac、Windows
+- [Private LLM](/zh/power-local-llm/private-llm-review)
+- **想要免费开源的 Android 聊天应用。**代码和隐私政策都可查阅。
+- **不想先挑模型就开始使用。**商店页面称内置一个模型。
+- **手头有自己的 GGUF 文件**,并希望聊天与记忆角色分开。
+- **需要 iPhone、Mac 或 Windows。**目前只列出 Android。
+- **需要长期口碑。**应用规模小、时间短,仓库创建于 2026年7月。
+- **需要完全无法联网的应用。**Chatty-mini 为可选云端功能申请了网络权限。
+- Fractal Media Infrastructure 推出的免费 Android 应用,在手机上运行 GGUF 模型,并可选用云端服务商。包名 io.instance001.chatmini。
+- 免费。Google Play 页面称完全免费,无广告、无应用内购买。使用云端服务商时,对方可能收取 API 费用。
+- 开源。代码在 [GitHub](https://github.com/instance001/chatty-mini) 上以 GNU Affero General Public License v3.0(AGPLv3)发布。
+- 开发者称本地模型安装后无需联网即可使用,云端模型需要联网。PromptQuorum 未在飞行模式下测试。
+- GGUF 文件。Play 更新说明提到内置 SmolLM2-360M。某个具体模型能否运行取决于文件和你的手机。
+- 怎样用 Chatty-mini 在 Android 上运行 GGUF 模型?
+- 打开模型清单,点击 Import GGUF,选择文件并分配给 Main AI。内存较小的手机建议用小模型。
+- Chatty-mini 有 iPhone 或 iPad 版吗?
+- 未见 iOS 或 iPadOS 版本。它是 Android 应用。
+- 隐私政策称本地对话留在设备上,只有选择云端模型时才使用云端。PromptQuorum 未自行验证。
+- Google Play 显示为 2026年9月15日,仓库最后提交为 2026年10月14日。
+- 从 [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) 下载,或从 [GitHub 发布页](https://github.com/instance001/chatty-mini/releases)下载 APK。APK 版本 v1.0.0-b3 发布于 2026年8月15日,可能比 Play 版本旧。
+- Chatty-mini 是一款规模较小、免费开源的 Android 应用,用于在手机上与 GGUF 模型聊天,公开了隐私政策,云端由你自行决定是否启用。局限在于历史较短、仅支持 Android,且未公布最低内存和速度数据。PromptQuorum 未测试过它。建议先用小模型试用,处理敏感内容前查看数据安全部分。
+- [Google Play 上的 Chatty-mini](https://play.google.com/store/apps/details?id=io.instance001.chatmini):说明、价格、更新日期、数据安全。
+- [GitHub 上的 Chatty-mini](https://github.com/instance001/chatty-mini):README、手册、许可证、发布版本。
+- [Chatty-mini 隐私政策](https://instance001.github.io/privacy/chatty-mini.html):数据处理与云端使用。
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android) 与 [OfflineLLM](https://github.com/jegly/OfflineLLM):对比所用 README。
+- [App Store 上的 Loci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) 与 [Private LLM](https://privatellm.app/en):对比。
+- [Loci AI 评测](/zh/power-local-llm/loci-ai-review-offline-local-ai):跨平台替代方案。
+- [Android 本地 LLM 应用](/zh/power-local-llm/best-local-llm-apps-android-2026):Android 应用汇总。
+- [移动端 LLM 模型](/zh/power-local-llm/mobile-llm-models-phi4-gemma-smollm):哪些模型能装进手机。
+- [在平板上运行本地 LLM](/zh/power-local-llm/run-ai-on-tablet-ipad-android):平板指南。
+- [本地 LLM 软件目录](/zh/directory):更多工具。
+- Chatty-mini es una app Android gratuita de Fractal Media Infrastructure que ejecuta modelos GGUF en el teléfono. Su [ficha de Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini), actualizada el 15 de septiembre de 2026, indica que incluye un modelo local, no pide cuen
+- Chatty-mini: app Android gratuita con AGPLv3 para chat GGUF en el dispositivo, con nube opcional usando tu clave API. Basada en fuentes públicas.
+- **Chatty-mini es una app Android gratuita y de código abierto de Fractal Media Infrastructure que ejecuta modelos GGUF en tu teléfono.** Según la [ficha de Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini), un modelo integrado funciona sin internet, puedes importar 
+- ¿Vale la pena Chatty-mini para chatear con IA sin conexión en Android?
+- Merece una prueba si buscas una app Android gratuita y de código abierto (AGPLv3) que ejecute modelos GGUF en el teléfono. Según Google Play, incluye un modelo pequeño. La nube es opcional y requiere tu clave API. PromptQuorum no la ha probado.
+- Solo Android; no figura versión para iOS ni de escritorio.
+- Gratuita, sin anuncios ni compras integradas, según la ficha.
+- Código bajo AGPLv3 en [GitHub](https://github.com/instance001/chatty-mini).
+- Local por defecto; nube opcional con tu propia clave API.
+- PromptQuorum no ha probado la velocidad, la calidad de las respuestas ni la privacidad.
+- Cómo ejecutar un modelo GGUF
+- Requisitos del dispositivo
+- Privacidad y uso de la nube
+- Chatty-mini frente a otras apps
+- Chatty-mini es una app Android gratuita con licencia AGPLv3, de Fractal Media Infrastructure, que ejecuta modelos GGUF en el teléfono y puede usar la nube con tu clave API.
+- Es una app de chat en la que el modelo de IA puede ejecutarse en tu propio teléfono y no en un servidor. El desarrollador publica el código y una política de privacidad. También puedes conectar un servicio en la nube, pero solo si lo configuras tú.
+- App Android con ID io.instance001.chatmini, publicada por Fractal Media Infrastructure.
+- Modelo local integrado (SmolLM2-360M, según las novedades de Play) e importación de tus archivos GGUF.
+- Gratuita, sin anuncios, sin compras integradas y sin cuenta, según la ficha.
+- Código en GitHub bajo AGPLv3.
+- Nube opcional: OpenAI, Anthropic, Gemini, xAI, DeepSeek o un endpoint compatible con OpenAI.
+- Actualizada en Google Play el 15 de septiembre de 2026; último commit del repositorio el 14 de octubre de 2026.
+- Los datos proceden de la [ficha de Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini), el [repositorio de GitHub](https://github.com/instance001/chatty-mini) y la [política de privacidad](https://instance001.github.io/privacy/chatty-mini.html). PromptQuorum no ha pro
+- Chatty-mini aparece en Google Play como «Chatty-mini: Your Personal, Private AI Workspace», de Fractal Media Infrastructure, que además mantiene una [web de desarrollador](https://instance001.github.io).
+- El [README de GitHub](https://github.com/instance001/chatty-mini) describe una app Flutter en vertical para chat GGUF en teléfonos pequeños: local por defecto y nube opcional. Cita equipos como el Samsung A21s como objetivo.
+- GGUF es un formato de archivo para modelos de lenguaje de pesos abiertos que se ejecutan en local, por ejemplo con llama.cpp. El repositorio incluye el código de llama.cpp.
+- **Modelo local integrado.** La ficha indica que incluye un modelo pequeño que funciona sin internet tras la instalación.
+- **Tus archivos GGUF.** Se importan con el selector de Android y se asignan a dos roles, Main AI y Bookkeeper (resúmenes y memoria).
+- **Archivos sandbox.** Espacio privado para archivos .md, .txt y .json, que puedes exportar.
+- **Perfiles de personaje.** Prompts de sistema guardados entre los que puedes alternar.
+- **Etiquetas de salud del modelo.** La app marca un modelo como Reasonable, Caution o High Risk para tu teléfono.
+- **Nube opcional.** Añades una clave API; según el desarrollador, no hay paso automático a la nube.
+- Cómo ejecutar un modelo GGUF
+- Los pasos siguen el [manual de usuario](https://github.com/instance001/chatty-mini/blob/main/docs/USER_MANUAL.md) del repositorio. El manual y la APK directa (v1.0.0-b3, 15 de agosto de 2026) son anteriores a la actualización de Play que añadió un modelo integrado, así que con la versión actual de P
+- Instala Chatty-mini desde [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) o la APK desde las [versiones de GitHub](https://github.com/instance001/chatty-mini/releases).
+- Abre la app y comprueba que el almacenamiento y el motor aparecen listos.
+- Abre el inventario de modelos en la barra superior y toca Import GGUF.
+- Elige un archivo .gguf; la app lo copia a su almacenamiento privado.
+- Asígnalo a Main AI y, si quieres, otro modelo a Bookkeeper.
+- Revisa la etiqueta de salud. Si indica High Risk, usa un modelo más pequeño.
+- Requisitos del dispositivo
+- La compilación apunta solo a ARM de 64 bits (arm64-v8a)
+- Chips compatibles o uso de GPU
+- No consta en las fuentes revisadas
+- La app valora cada modelo para tu teléfono
+- Los modelos importados se copian a la app
+- Tamaño de la app con el modelo
+- El manual aconseja GGUF pequeños en teléfonos pequeños
+- Privacidad y uso de la nube
+- Según la [política de privacidad](https://instance001.github.io/privacy/chatty-mini.html) (vigente desde el 17 de julio de 2026), los chats GGUF locales y los archivos se quedan en el dispositivo, sin SDK de analítica ni cuenta.
+- Si eliges un modelo en la nube, tu prompt y el contexto relacionado (resúmenes, contenido sandbox) van directamente a ese proveedor. Las claves API se guardan cifradas con Android Keystore.
+- La app puede enviar al desarrollador un informe de contenido de IA, pero solo si eliges una respuesta, revisas la vista previa y pulsas enviar.
+- En Google Play el desarrollador declara no recopilar ni compartir datos. Son declaraciones suyas; PromptQuorum no ha inspeccionado el tráfico de red ni auditado el código.
+- Chatty-mini frente a otras apps
+- Modelo integrado, tus GGUF, nube opcional
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android)
+- Código abierto, Apache 2.0
+- Archivos GGUF con llama.cpp
+- [OfflineLLM](https://github.com/jegly/OfflineLLM)
+- Código abierto, Apache 2.0 según el README
+- Tus GGUF; sin permiso de internet según el README
+- [PocketPal AI](/es/power-local-llm/pocketpal-ai-review)
+- Archivos GGUF, p. ej. de Hugging Face
+- [Loci](/es/power-local-llm/loci-ai-review-offline-local-ai)
+- iPhone, iPad, Android, Mac, Windows
+- Biblioteca seleccionada; sin importar GGUF
+- [Private LLM](/es/power-local-llm/private-llm-review)
+- Más de 140 modelos según el desarrollador
+- **Buscas una app de chat Android gratuita y de código abierto.** Puedes leer el código y la política de privacidad.
+- **Quieres empezar sin elegir modelo.** La ficha indica que incluye uno.
+- **Tienes tus propios archivos GGUF** y quieres roles separados de chat y memoria.
+- **Necesitas iPhone, Mac o Windows.** Solo figura Android.
+- **Necesitas una trayectoria probada.** La app es pequeña y reciente; el repositorio se creó en julio de 2026.
+- **Necesitas una app sin ningún acceso a internet.** Chatty-mini pide acceso a internet para la nube opcional.
+- Una app Android gratuita de Fractal Media Infrastructure que ejecuta modelos GGUF en el teléfono, con proveedores en la nube opcionales. ID io.instance001.chatmini.
+- Sí. Según Google Play es totalmente gratuita, sin anuncios ni compras integradas. Un proveedor en la nube puede cobrarte por su API.
+- ¿Chatty-mini es de código abierto?
+- Sí. El código está en [GitHub](https://github.com/instance001/chatty-mini) con la licencia GNU Affero General Public License v3.0 (AGPLv3).
+- ¿Chatty-mini funciona sin conexión?
+- Según el desarrollador, los modelos locales funcionan sin internet tras la instalación. La nube necesita conexión. PromptQuorum no ha probado el modo avión.
+- ¿Qué modelos ejecuta Chatty-mini?
+- Archivos GGUF. Las novedades de Play mencionan un SmolLM2-360M incluido. Que un modelo concreto funcione depende del archivo y de tu teléfono.
+- ¿Cómo ejecuto un modelo GGUF en Android con Chatty-mini?
+- Abre el inventario de modelos, toca Import GGUF, elige el archivo y asígnalo a Main AI. Con poca memoria, mejor modelos pequeños.
+- ¿Chatty-mini está en iPhone o iPad?
+- No figura ninguna versión para iOS o iPadOS. Es una app Android.
+- La política dice que los chats locales se quedan en el dispositivo y que la nube solo se usa si eliges un modelo en la nube. PromptQuorum no lo ha verificado por sí mismo.
+- ¿Cuándo se actualizó Chatty-mini?
+- Google Play muestra el 15 de septiembre de 2026. El último commit del repositorio es del 14 de octubre de 2026.
+- ¿Dónde descargo Chatty-mini?
+- En [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) o como APK en las [versiones de GitHub](https://github.com/instance001/chatty-mini/releases). La versión APK v1.0.0-b3 es del 15 de agosto de 2026 y puede ser anterior a la de Play.
+- Chatty-mini es una app Android pequeña, gratuita y de código abierto para chatear con modelos GGUF en el teléfono, con política de privacidad publicada y nube opcional bajo tu control. Límites: poca trayectoria, solo Android y sin cifras publicadas de RAM mínima ni velocidad. PromptQuorum no la ha p
+- [Chatty-mini en Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini): descripción, precio, fecha de actualización, seguridad de los datos.
+- [Chatty-mini en GitHub](https://github.com/instance001/chatty-mini): README, manual, licencia, versiones.
+- [Política de privacidad de Chatty-mini](https://instance001.github.io/privacy/chatty-mini.html): datos y uso de la nube.
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android) y [OfflineLLM](https://github.com/jegly/OfflineLLM): README usados en la comparación.
+- [Loci en el App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) y [Private LLM](https://privatellm.app/en): comparación.
+- [Reseña de Loci AI](/es/power-local-llm/loci-ai-review-offline-local-ai): alternativa multiplataforma.
+- [Las mejores apps de LLM locales para Android](/es/power-local-llm/best-local-llm-apps-android-2026): el panorama Android.
+- [Los mejores modelos LLM móviles](/es/power-local-llm/mobile-llm-models-phi4-gemma-smollm): qué modelos caben en un teléfono.
+- [LLM local en tablet](/es/power-local-llm/run-ai-on-tablet-ipad-android): guía para tablets.
+- [Directorio de software LLM local](/es/directory): más herramientas.
+- O Chatty-mini é um app Android gratuito da Fractal Media Infrastructure que roda modelos GGUF no celular. A [ficha no Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini), atualizada em 15 de setembro de 2026, informa que há um modelo local incluído, não exige conta, n
+- Chatty-mini: app Android gratuito sob AGPLv3 para chat GGUF no aparelho, com nuvem opcional usando sua chave de API. Baseado em fontes públicas.
+- **O Chatty-mini é um app Android gratuito e de código aberto da Fractal Media Infrastructure que roda modelos GGUF no seu celular.** Segundo a [ficha no Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini), um modelo embutido funciona sem internet, você pode importar s
+- Vale a pena o Chatty-mini para conversar com IA offline no Android?
+- Vale testar se você quer um app Android gratuito e de código aberto (AGPLv3) que roda modelos GGUF no celular. Segundo o Google Play, há um modelo pequeno incluído. A nuvem é opcional e exige sua chave de API. A PromptQuorum não testou o app.
+- Somente Android; não há versão para iOS nem para computador.
+- Gratuito, sem anúncios nem compras no app, segundo a ficha.
+- Código sob AGPLv3 no [GitHub](https://github.com/instance001/chatty-mini).
+- Local por padrão; nuvem opcional com sua própria chave de API.
+- A PromptQuorum não testou velocidade, qualidade das respostas nem privacidade.
+- Como rodar um modelo GGUF
+- Privacidade e uso da nuvem
+- Chatty-mini e outros apps Android
+- O Chatty-mini é um app Android gratuito sob AGPLv3, da Fractal Media Infrastructure, que roda modelos GGUF no celular e pode usar a nuvem com a sua chave de API.
+- É um app de chat em que o modelo de IA pode rodar no próprio celular em vez de em um servidor. O desenvolvedor publica o código e uma política de privacidade. Você também pode conectar um serviço em nuvem, mas só se configurar por conta própria.
+- App Android com ID io.instance001.chatmini, publicado pela Fractal Media Infrastructure.
+- Modelo local embutido (SmolLM2-360M, segundo as novidades no Play) e importação dos seus arquivos GGUF.
+- Gratuito, sem anúncios, sem compras no app e sem conta, segundo a ficha.
+- Código no GitHub sob AGPLv3.
+- Nuvem opcional: OpenAI, Anthropic, Gemini, xAI, DeepSeek ou um endpoint compatível com OpenAI.
+- Atualizado no Google Play em 15 de setembro de 2026; último commit no repositório em 14 de outubro de 2026.
+- Os fatos vêm da [ficha no Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini), do [repositório no GitHub](https://github.com/instance001/chatty-mini) e da [política de privacidade](https://instance001.github.io/privacy/chatty-mini.html). A PromptQuorum não testou o ap
+- O Chatty-mini aparece no Google Play como "Chatty-mini: Your Personal, Private AI Workspace", da Fractal Media Infrastructure, que também mantém um [site de desenvolvedor](https://instance001.github.io).
+- O [README no GitHub](https://github.com/instance001/chatty-mini) descreve um app Flutter em modo retrato para chat GGUF em celulares pequenos: local por padrão, nuvem opcional. Cita aparelhos como o Samsung A21s como alvo.
+- GGUF é um formato de arquivo para modelos de linguagem de pesos abertos que rodam localmente, por exemplo com llama.cpp. O repositório inclui o código do llama.cpp.
+- **Modelo local embutido.** A ficha informa que há um modelo pequeno incluído, que funciona sem internet após a instalação.
+- **Seus arquivos GGUF.** Importe pelo seletor de arquivos do Android e atribua a dois papéis, Main AI e Bookkeeper (resumos e memória).
+- **Arquivos sandbox.** Espaço privado para arquivos .md, .txt e .json, que podem ser exportados.
+- **Perfis de personagem.** Prompts de sistema salvos para alternar.
+- **Avaliação do modelo.** O app classifica um modelo como Reasonable, Caution ou High Risk para o seu celular.
+- **Nuvem opcional.** Você adiciona uma chave de API; segundo o desenvolvedor, não há troca automática para a nuvem.
+- Como rodar um modelo GGUF
+- Os passos seguem o [manual do usuário](https://github.com/instance001/chatty-mini/blob/main/docs/USER_MANUAL.md) do repositório. O manual e o APK direto (v1.0.0-b3, 15 de agosto de 2026) são anteriores à atualização do Play que adicionou um modelo embutido; com a versão atual do Play, provavelmente 
+- Instale o Chatty-mini pelo [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) ou o APK pelas [versões no GitHub](https://github.com/instance001/chatty-mini/releases).
+- Abra o app e confira se o armazenamento e o motor aparecem prontos.
+- Abra o inventário de modelos na barra superior e toque em Import GGUF.
+- Escolha um arquivo .gguf; o app o copia para o armazenamento privado.
+- Atribua a Main AI e, se quiser, outro modelo ao Bookkeeper.
+- Confira a avaliação do modelo. Se indicar High Risk, use um modelo menor.
+- A compilação mira apenas ARM de 64 bits (arm64-v8a)
+- Chips compatíveis ou uso de GPU
+- Não informada nas fontes consultadas
+- O app avalia cada modelo para o seu celular
+- Modelos importados são copiados para o app
+- Tamanho do app com o modelo
+- O manual recomenda GGUF pequenos em celulares pequenos
+- Privacidade e uso da nuvem
+- Segundo a [política de privacidade](https://instance001.github.io/privacy/chatty-mini.html) (vigente desde 17 de julho de 2026), chats GGUF locais e arquivos ficam no aparelho, sem SDK de análise nem conta.
+- Se você escolher um modelo em nuvem, seu prompt e o contexto relacionado (resumos, conteúdo do sandbox) vão direto para esse provedor. As chaves de API são guardadas criptografadas com o Android Keystore.
+- O app pode enviar ao desenvolvedor uma denúncia de conteúdo de IA, mas só se você escolher uma resposta, revisar a prévia e tocar em enviar.
+- No Google Play, o desenvolvedor declara não coletar nem compartilhar dados. São declarações dele; a PromptQuorum não inspecionou o tráfego de rede nem auditou o código.
+- Chatty-mini e outros apps Android
+- Modelo embutido, seus GGUF, nuvem opcional
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android)
+- Código aberto, Apache 2.0
+- Arquivos GGUF via llama.cpp
+- [OfflineLLM](https://github.com/jegly/OfflineLLM)
+- Código aberto, Apache 2.0 segundo o README
+- Seus GGUF; sem permissão de internet segundo o README
+- [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review)
+- Arquivos GGUF, ex.: do Hugging Face
+- [Loci](/pt/power-local-llm/loci-ai-review-offline-local-ai)
+- iPhone, iPad, Android, Mac, Windows
+- Biblioteca selecionada; sem importar GGUF
+- [Private LLM](/pt/power-local-llm/private-llm-review)
+- Mais de 140 modelos, segundo o desenvolvedor
+- **Você quer um app de chat Android gratuito e de código aberto.** Dá para ler o código e a política de privacidade.
+- **Você quer começar sem escolher modelo.** A ficha informa que há um incluído.
+- **Você tem seus próprios arquivos GGUF** e quer papéis separados de chat e memória.
+- **Você precisa de iPhone, Mac ou Windows.** Só o Android está listado.
+- **Você precisa de um histórico comprovado.** O app é pequeno e recente; o repositório foi criado em julho de 2026.
+- **Você precisa de um app sem nenhum acesso à internet.** O Chatty-mini pede acesso à internet para a nuvem opcional.
+- Um app Android gratuito da Fractal Media Infrastructure que roda modelos GGUF no celular, com provedores em nuvem opcionais. ID io.instance001.chatmini.
+- Sim. Segundo o Google Play, é totalmente gratuito, sem anúncios nem compras no app. Um provedor em nuvem pode cobrar pelo uso da API.
+- O Chatty-mini é de código aberto?
+- Sim. O código está no [GitHub](https://github.com/instance001/chatty-mini) sob a GNU Affero General Public License v3.0 (AGPLv3).
+- O Chatty-mini funciona offline?
+- Segundo o desenvolvedor, os modelos locais funcionam sem internet após a instalação. A nuvem precisa de conexão. A PromptQuorum não testou o modo avião.
+- Quais modelos o Chatty-mini roda?
+- Arquivos GGUF. As novidades no Play citam um SmolLM2-360M incluído. Se um modelo específico funciona depende do arquivo e do seu celular.
+- Como rodar um modelo GGUF no Android com o Chatty-mini?
+- Abra o inventário de modelos, toque em Import GGUF, escolha o arquivo e atribua a Main AI. Com pouca memória, prefira modelos pequenos.
+- O Chatty-mini existe para iPhone ou iPad?
+- Não há versão para iOS ou iPadOS listada. É um app Android.
+- A política diz que os chats locais ficam no aparelho e que a nuvem só é usada se você escolher um modelo em nuvem. A PromptQuorum não verificou isso por conta própria.
+- Quando o Chatty-mini foi atualizado?
+- O Google Play mostra 15 de setembro de 2026. O último commit do repositório é de 14 de outubro de 2026.
+- Onde baixar o Chatty-mini?
+- No [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) ou como APK nas [versões do GitHub](https://github.com/instance001/chatty-mini/releases). A versão APK v1.0.0-b3 é de 15 de agosto de 2026 e pode ser anterior à do Play.
+- O Chatty-mini é um app Android pequeno, gratuito e de código aberto para conversar com modelos GGUF no celular, com política de privacidade publicada e nuvem opcional sob seu controle. Limites: histórico curto, apenas Android e sem números publicados de RAM mínima ou velocidade. A PromptQuorum não t
+- [Chatty-mini no Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini): descrição, preço, data de atualização, segurança dos dados.
+- [Chatty-mini no GitHub](https://github.com/instance001/chatty-mini): README, manual, licença, versões.
+- [Política de privacidade do Chatty-mini](https://instance001.github.io/privacy/chatty-mini.html): dados e uso da nuvem.
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android) e [OfflineLLM](https://github.com/jegly/OfflineLLM): READMEs usados na comparação.
+- [Loci na App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) e [Private LLM](https://privatellm.app/en): comparação.
+- [Análise do Loci AI](/pt/power-local-llm/loci-ai-review-offline-local-ai): alternativa multiplataforma.
+- [Melhores apps de LLM local para Android](/pt/power-local-llm/best-local-llm-apps-android-2026): o panorama Android.
+- [Melhores modelos LLM para celular](/pt/power-local-llm/mobile-llm-models-phi4-gemma-smollm): quais modelos cabem no celular.
+- [LLM local no tablet](/pt/power-local-llm/run-ai-on-tablet-ipad-android): guia para tablets.
+- [Diretório de software de LLM local](/pt/directory): mais ferramentas.
+- Chatty-mini تطبيق Android مجاني من Fractal Media Infrastructure يشغّل نماذج GGUF على الهاتف. تفيد [صفحته على Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini)، المحدّثة في 15 سبتمبر 2026، بأن نموذجًا محليًا مرفق، ولا حاجة إلى حساب، ولا إعلانات ولا مشتريات داخل التطب
+- Chatty-mini: تطبيق Android مجاني برخصة AGPLv3 لمحادثة GGUF على الجهاز، مع سحابة اختيارية بمفتاح API خاص بك. استنادًا إلى مصادر عامة.
+- **Chatty-mini تطبيق Android مجاني ومفتوح المصدر من Fractal Media Infrastructure يشغّل نماذج GGUF على هاتفك.** وفق [صفحة Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini)، يعمل النموذج المرفق دون إنترنت، ويمكنك استيراد ملفات GGUF الخاصة بك، ولا يُستخدم مزوّدو السحابة
+- هل يستحق Chatty-mini التثبيت لمحادثة ذكاء اصطناعي دون اتصال على Android؟
+- يستحق التجربة إن أردت تطبيق Android مجانيًا ومفتوح المصدر (AGPLv3) يشغّل نماذج GGUF على الهاتف. تقول صفحة Google Play إن نموذجًا صغيرًا مرفق. السحابة اختيارية وتحتاج مفتاح API خاصًا بك. لم تختبره PromptQuorum.
+- لنظام Android فقط؛ لا توجد نسخة مدرجة لـ iOS أو للحاسوب.
+- مجاني، بلا إعلانات ولا مشتريات داخلية، حسب صفحة المتجر.
+- الشيفرة المصدرية برخصة AGPLv3 على [GitHub](https://github.com/instance001/chatty-mini).
+- محلي افتراضيًا؛ السحابة اختيارية بمفتاح API خاص بك.
+- لم تختبر PromptQuorum السرعة ولا جودة الإجابات ولا سلوك الخصوصية.
+- الخصوصية واستخدام السحابة
+- Chatty-mini وتطبيقات Android أخرى
+- Chatty-mini تطبيق Android مجاني برخصة AGPLv3 من Fractal Media Infrastructure يشغّل نماذج GGUF على الهاتف، ويمكنه استخدام السحابة بمفتاح API خاص بك.
+- هو تطبيق محادثة يمكن أن يعمل فيه نموذج الذكاء الاصطناعي على هاتفك بدلًا من خادم. ينشر المطوّر الشيفرة المصدرية وسياسة خصوصية. ويمكنك ربط خدمة سحابية، لكن فقط إذا أعددتها بنفسك.
+- تطبيق Android بمعرّف io.instance001.chatmini، تنشره Fractal Media Infrastructure.
+- نموذج محلي مرفق (SmolLM2-360M حسب ملاحظات التحديث في Play) مع استيراد ملفات GGUF الخاصة بك.
+- مجاني، بلا إعلانات ولا مشتريات داخلية ولا حساب، حسب صفحة المتجر.
+- الشيفرة المصدرية على GitHub برخصة AGPLv3.
+- سحابة اختيارية: OpenAI أو Anthropic أو Gemini أو xAI أو DeepSeek أو نقطة وصول متوافقة مع OpenAI.
+- حُدّث على Google Play في 15 سبتمبر 2026؛ آخر إيداع في المستودع في 14 أكتوبر 2026.
+- المعلومات من [صفحة Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) و[مستودع GitHub](https://github.com/instance001/chatty-mini) و[سياسة الخصوصية](https://instance001.github.io/privacy/chatty-mini.html). لم تختبر PromptQuorum التطبيق.
+- يُنشر Chatty-mini على Google Play باسم "Chatty-mini: Your Personal, Private AI Workspace" من Fractal Media Infrastructure، التي تدير أيضًا [موقعًا للمطوّر](https://instance001.github.io).
+- يصف [ملف README على GitHub](https://github.com/instance001/chatty-mini) تطبيق Flutter بتصميم طولي لمحادثة GGUF على الهواتف الصغيرة: محلي افتراضيًا والسحابة اختيارية، ويذكر أجهزة مثل Samsung A21s هدفًا له.
+- GGUF صيغة ملفات لنماذج لغوية مفتوحة الأوزان تعمل محليًا، مثلًا عبر llama.cpp. يتضمن المستودع الشيفرة المصدرية لـ llama.cpp.
+- **نموذج محلي مرفق.** تقول صفحة المتجر إن نموذجًا صغيرًا مضمّن ويعمل دون إنترنت بعد التثبيت.
+- **ملفات GGUF الخاصة بك.** تستوردها عبر منتقي الملفات في Android وتسندها إلى دورين: Main AI وBookkeeper (للتلخيص والذاكرة).
+- **ملفات الصندوق الرملي.** مساحة خاصة لملفات .md و.txt و.json يمكن تصديرها.
+- **ملفات الشخصيات.** مطالبات نظام محفوظة تتنقل بينها.
+- **تقييم ملاءمة النموذج.** يصنّف التطبيق النموذج لهاتفك: Reasonable أو Caution أو High Risk.
+- **سحابة اختيارية.** تضيف مفتاح API؛ ويقول المطوّر إنه لا يوجد انتقال تلقائي إلى السحابة.
+- تتبع الخطوات [دليل المستخدم](https://github.com/instance001/chatty-mini/blob/main/docs/USER_MANUAL.md) في المستودع. الدليل وملف APK المباشر (v1.0.0-b3، 15 أغسطس 2026) أقدم من تحديث Play الذي أضاف نموذجًا مرفقًا، لذا يُرجّح أنك تستطيع مع نسخة Play الحالية تخطي الاستيراد وبدء المحادثة مباشرة.
+- ثبّت Chatty-mini من [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) أو ملف APK من [إصدارات GitHub](https://github.com/instance001/chatty-mini/releases).
+- افتح التطبيق وتأكد من أن التخزين ومحرك التشغيل جاهزان.
+- افتح قائمة النماذج في الشريط العلوي واضغط Import GGUF.
+- اختر ملف .gguf؛ ينسخه التطبيق إلى تخزينه الخاص.
+- أسنده إلى Main AI، ويمكنك إسناد نموذج آخر إلى Bookkeeper.
+- راجع تقييم النموذج. إذا ظهر High Risk فاستخدم نموذجًا أصغر.
+- البناء يستهدف ARM بمعمارية 64 بت فقط (arm64-v8a)
+- الرقاقات المدعومة أو استخدام GPU
+- غير مذكور في المصادر التي راجعناها
+- يقيّم التطبيق كل نموذج حسب هاتفك
+- تُنسخ النماذج المستوردة داخل التطبيق
+- ينصح الدليل بملفات GGUF صغيرة للهواتف الصغيرة
+- الخصوصية واستخدام السحابة
+- وفق [سياسة الخصوصية](https://instance001.github.io/privacy/chatty-mini.html) (السارية من 17 يوليو 2026)، تبقى محادثات GGUF المحلية وملفات التطبيق على الجهاز، بلا أدوات تحليلات ولا حساب.
+- إذا اخترت نموذجًا سحابيًا، يُرسل طلبك والسياق المرتبط به (كالملخصات أو محتوى الصندوق الرملي) مباشرة إلى المزوّد. تُحفظ مفاتيح API مشفّرة عبر Android Keystore.
+- يمكن للتطبيق إرسال بلاغ عن محتوى الذكاء الاصطناعي إلى المطوّر، لكن فقط إذا اخترت ردًا وراجعت المعاينة وضغطت إرسال.
+- يصرّح المطوّر على Google Play بأنه لا يجمع بيانات ولا يشاركها. هذه تصريحات المطوّر؛ لم تفحص PromptQuorum حركة الشبكة ولم تدقق الشيفرة.
+- Chatty-mini وتطبيقات Android أخرى
+- نموذج مرفق، ملفات GGUF، سحابة اختيارية
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android)
+- [OfflineLLM](https://github.com/jegly/OfflineLLM)
+- مفتوح المصدر، Apache 2.0 حسب README
+- ملفاتك؛ بلا إذن إنترنت حسب README
+- [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review)
+- ملفات GGUF مثلًا من Hugging Face
+- [Loci](/ar/power-local-llm/loci-ai-review-offline-local-ai)
+- iPhone وiPad وAndroid وMac وWindows
+- مكتبة منتقاة؛ دون استيراد GGUF
+- [Private LLM](/ar/power-local-llm/private-llm-review)
+- أكثر من 140 نموذجًا حسب المطوّر
+- **تريد تطبيق محادثة مجانيًا ومفتوح المصدر على Android.** يمكنك قراءة الشيفرة وسياسة الخصوصية.
+- **تريد البدء دون اختيار نموذج.** تقول صفحة المتجر إن نموذجًا مرفقًا.
+- **لديك ملفات GGUF خاصة** وتريد دورين منفصلين للمحادثة والذاكرة.
+- **تحتاج إلى iPhone أو Mac أو Windows.** المدرج هو Android فقط.
+- **تحتاج إلى سجل طويل مثبت.** التطبيق صغير وحديث؛ أُنشئ المستودع في يوليو 2026.
+- **تحتاج إلى تطبيق لا يصل إلى الإنترنت إطلاقًا.** يطلب Chatty-mini إذن الإنترنت للسحابة الاختيارية.
+- تطبيق Android مجاني من Fractal Media Infrastructure يشغّل نماذج GGUF على الهاتف مع مزوّدي سحابة اختياريين. المعرّف io.instance001.chatmini.
+- نعم. تقول صفحة Google Play إنه مجاني تمامًا بلا إعلانات ولا مشتريات داخلية. قد يتقاضى مزوّد السحابة رسومًا على استخدام API.
+- هل Chatty-mini مفتوح المصدر؟
+- نعم. الشيفرة على [GitHub](https://github.com/instance001/chatty-mini) برخصة GNU Affero General Public License v3.0 (AGPLv3).
+- هل يعمل Chatty-mini دون اتصال؟
+- يقول المطوّر إن النماذج المحلية تعمل دون إنترنت بعد التثبيت، أما السحابة فتحتاج اتصالًا. لم تختبر PromptQuorum وضع الطيران.
+- ما النماذج التي يشغّلها Chatty-mini؟
+- ملفات GGUF. تذكر ملاحظات التحديث في Play نموذج SmolLM2-360M مرفقًا. يعتمد تشغيل نموذج معيّن على الملف وهاتفك.
+- كيف أشغّل نموذج GGUF على Android باستخدام Chatty-mini؟
+- افتح قائمة النماذج واضغط Import GGUF واختر الملف وأسنده إلى Main AI. في الهواتف قليلة الذاكرة تناسبك النماذج الصغيرة.
+- هل يتوفر Chatty-mini على iPhone أو iPad؟
+- لا توجد نسخة مدرجة لـ iOS أو iPadOS. إنه تطبيق Android.
+- هل يحترم Chatty-mini الخصوصية؟
+- تقول السياسة إن المحادثات المحلية تبقى على الجهاز وإن السحابة تُستخدم فقط عند اختيار نموذج سحابي. لم تتحقق PromptQuorum من ذلك بنفسها.
+- متى حُدّث Chatty-mini آخر مرة؟
+- يعرض Google Play تاريخ 15 سبتمبر 2026، وآخر إيداع في المستودع بتاريخ 14 أكتوبر 2026.
+- من أين أنزّل Chatty-mini؟
+- من [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) أو ملف APK من [إصدارات GitHub](https://github.com/instance001/chatty-mini/releases). إصدار APK رقم v1.0.0-b3 بتاريخ 15 أغسطس 2026 وقد يكون أقدم من نسخة Play.
+- Chatty-mini تطبيق Android صغير ومجاني ومفتوح المصدر للمحادثة مع نماذج GGUF على الهاتف، مع سياسة خصوصية منشورة وسحابة اختيارية تحت تحكمك. حدوده: تاريخ قصير، وAndroid فقط، ولا أرقام منشورة للحد الأدنى من الذاكرة أو السرعة. لم تختبره PromptQuorum. جرّبه بنموذج صغير وراجع قسم أمان البيانات قبل استخدامه 
+- [Chatty-mini على Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini): الوصف والسعر وتاريخ التحديث وأمان البيانات.
+- [Chatty-mini على GitHub](https://github.com/instance001/chatty-mini): README والدليل والرخصة والإصدارات.
+- [سياسة خصوصية Chatty-mini](https://instance001.github.io/privacy/chatty-mini.html): معالجة البيانات واستخدام السحابة.
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android) و[OfflineLLM](https://github.com/jegly/OfflineLLM): ملفات README المستخدمة في المقارنة.
+- [Loci على App Store](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748) و[Private LLM](https://privatellm.app/en): للمقارنة.
+- [مراجعة Loci AI](/ar/power-local-llm/loci-ai-review-offline-local-ai): بديل متعدد المنصات.
+- [أفضل تطبيقات النماذج اللغوية المحلية على Android](/ar/power-local-llm/best-local-llm-apps-android-2026): جولة على تطبيقات Android.
+- [أفضل نماذج LLM للهواتف](/ar/power-local-llm/mobile-llm-models-phi4-gemma-smollm): أي النماذج تناسب الهاتف.
+- [نماذج محلية على الجهاز اللوحي](/ar/power-local-llm/run-ai-on-tablet-ipad-android): دليل الأجهزة اللوحية.
+- [دليل برمجيات النماذج المحلية](/ar/directory): أدوات أخرى.
+- Chatty-mini는 Fractal Media Infrastructure의 무료 Android 앱으로, 휴대전화에서 GGUF 모델을 실행합니다. 2026년 9월 15일에 업데이트된 [Google Play 등록 정보](https://play.google.com/store/apps/details?id=io.instance001.chatmini)에 따르면 로컬 모델이 포함되어 있고, 계정이 필요 없으며, 광고와 인앱 구매가 없고, 클라우드 AI는 본인의 API 키를 쓰는 선택 기능입니다. 소스 코드는 AGPLv3로 [GitHub](ht
+- Chatty-mini: 기기에서 GGUF 채팅을 하는 무료 AGPLv3 Android 앱이며, 본인 API 키로 클라우드를 선택해 쓸 수 있습니다. 공개 자료 기반입니다.
+- **Chatty-mini는 Fractal Media Infrastructure가 만든 무료 오픈 소스 Android 앱으로, 휴대전화에서 GGUF 모델을 실행합니다.** [Google Play 등록 정보](https://play.google.com/store/apps/details?id=io.instance001.chatmini)에 따르면 내장 모델은 인터넷 없이 동작하고, 본인의 GGUF 파일을 가져올 수 있으며, 클라우드 제공업체는 본인의 API 키로 설정한 경우에만 사용됩니다.
+- Android에서 오프라인 AI 채팅용으로 Chatty-mini를 설치할 만합니까?
+- 휴대전화에서 GGUF 모델을 실행하는 무료 오픈 소스(AGPLv3) Android 앱을 원한다면 써 볼 만합니다. Play 등록 정보에 따르면 작은 모델이 포함되어 있습니다. 클라우드는 선택 사항이며 본인의 API 키가 필요합니다. PromptQuorum은 테스트하지 않았습니다.
+- Android 전용이며 iOS나 데스크톱 버전은 등록되어 있지 않습니다.
+- 등록 정보에 따르면 무료이며 광고와 인앱 구매가 없습니다.
+- 소스 코드는 AGPLv3로 [GitHub](https://github.com/instance001/chatty-mini)에 공개되어 있습니다.
+- 기본은 로컬 실행이며, 클라우드는 본인 API 키를 쓰는 선택 기능입니다.
+- PromptQuorum은 속도, 답변 품질, 개인정보 동작을 테스트하지 않았습니다.
+- Chatty-mini는 Fractal Media Infrastructure의 무료 AGPLv3 Android 앱으로, 휴대전화에서 GGUF 모델을 실행하며 본인 API 키로 클라우드 AI를 선택해 쓸 수 있습니다.
+- AI 모델이 서버가 아닌 본인 휴대전화에서 실행될 수 있는 채팅 앱입니다. 개발자는 소스 코드와 개인정보 처리방침을 공개합니다. 클라우드 서비스도 연결할 수 있지만 직접 설정한 경우에만 사용됩니다.
+- 패키지 ID io.instance001.chatmini, 게시자는 Fractal Media Infrastructure입니다.
+- 내장 로컬 모델(Play 업데이트 내용상 SmolLM2-360M)과 본인 GGUF 파일 가져오기를 지원합니다.
+- 등록 정보에 따르면 무료이며 광고, 인앱 구매, 계정이 없습니다.
+- 소스 코드는 GitHub에서 AGPLv3로 공개됩니다.
+- 선택형 클라우드: OpenAI, Anthropic, Gemini, xAI, DeepSeek 또는 OpenAI 호환 사용자 지정 엔드포인트.
+- Google Play 업데이트는 2026년 9월 15일, 저장소의 마지막 커밋은 2026년 10월 14일입니다.
+- 본문의 사실은 [Google Play 등록 정보](https://play.google.com/store/apps/details?id=io.instance001.chatmini), [GitHub 저장소](https://github.com/instance001/chatty-mini), [개인정보 처리방침](https://instance001.github.io/privacy/chatty-mini.html)에 근거합니다. PromptQuorum은 이 앱을 테스트하지 않았습니다.
+- Chatty-mini는 Google Play에 "Chatty-mini: Your Personal, Private AI Workspace"라는 이름으로 Fractal Media Infrastructure가 게시했으며, 이 팀은 [개발자 웹사이트](https://instance001.github.io)도 운영합니다.
+- [GitHub README](https://github.com/instance001/chatty-mini)는 소형 휴대전화에서 GGUF 채팅을 하는 세로 화면 중심 Flutter 앱이라고 설명합니다. 기본은 로컬 추론이고 클라우드는 선택이며, Samsung A21s 같은 기기를 대상으로 한다고 밝힙니다.
+- GGUF는 llama.cpp 등으로 로컬 실행하는 공개 가중치 언어 모델용 파일 형식입니다. 저장소에는 llama.cpp 소스 코드가 포함되어 있습니다.
+- **내장 로컬 모델.** 등록 정보에 따르면 작은 모델이 포함되어 설치 후 인터넷 없이 동작합니다.
+- **본인의 GGUF 파일.** Android 파일 선택기로 가져와 Main AI와 Bookkeeper(요약·기억용) 두 역할에 지정합니다.
+- **샌드박스 파일.** .md, .txt, .json 파일용 비공개 작업 공간이며 내보낼 수 있습니다.
+- **캐릭터 프로필.** 저장한 시스템 프롬프트를 바꿔 가며 쓸 수 있습니다.
+- **모델 적합도 표시.** 앱이 휴대전화 기준으로 Reasonable, Caution, High Risk를 표시합니다.
+- **선택형 클라우드.** API 키를 등록해 사용하며, 개발자는 자동 클라우드 전환이 없다고 밝힙니다.
+- 아래 단계는 저장소의 [사용자 설명서](https://github.com/instance001/chatty-mini/blob/main/docs/USER_MANUAL.md)를 따릅니다. 설명서와 직접 배포 APK(v1.0.0-b3, 2026년 8월 15일)는 내장 모델을 추가한 Play 업데이트보다 이전 것이므로, 현재 Play 버전에서는 가져오기를 건너뛰고 바로 대화할 수 있을 가능성이 높습니다.
+- [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini)에서 설치하거나 [GitHub 릴리스](https://github.com/instance001/chatty-mini/releases)의 APK를 받습니다.
+- 앱을 열고 저장 공간과 런타임이 준비 상태인지 확인합니다.
+- 상단 바에서 모델 목록을 열고 Import GGUF를 누릅니다.
+- .gguf 파일을 선택하면 앱의 비공개 저장 공간에 복사됩니다.
+- Main AI에 지정하고, 필요하면 Bookkeeper에 다른 모델을 지정합니다.
+- 적합도 표시를 확인합니다. High Risk라면 더 작은 모델을 사용합니다.
+- 빌드 대상은 64비트 ARM(arm64-v8a)뿐입니다
+- 설명서는 소형 휴대전화에 작은 GGUF를 권합니다
+- [개인정보 처리방침](https://instance001.github.io/privacy/chatty-mini.html)(2026년 7월 17일 시행)에 따르면 로컬 GGUF 대화와 앱 파일은 기기에 남으며 분석 SDK와 계정이 없습니다.
+- 클라우드 모델을 선택하면 프롬프트와 관련 맥락(요약, 샌드박스 내용 등)이 해당 제공업체로 직접 전송됩니다. API 키는 Android Keystore로 암호화해 저장합니다.
+- 앱에서 AI 콘텐츠 신고를 개발자에게 보낼 수 있지만, 답변을 선택하고 미리보기를 확인한 뒤 전송을 눌러야만 전송됩니다.
+- 개발자는 Google Play에서 데이터를 수집하거나 공유하지 않는다고 신고했습니다. 이는 개발자의 진술이며, PromptQuorum은 네트워크 트래픽을 검사하거나 코드를 감사하지 않았습니다.
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android)
+- [OfflineLLM](https://github.com/jegly/OfflineLLM)
+- 오픈 소스, README 기준 Apache 2.0
+- 본인 GGUF, README상 인터넷 권한 없음
+- [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)
+- [Loci](/ko/power-local-llm/loci-ai-review-offline-local-ai)
+- iPhone, iPad, Android, Mac, Windows
+- [Private LLM](/ko/power-local-llm/private-llm-review)
+- **무료 오픈 소스 Android 채팅 앱을 원하는 사용자.** 코드와 개인정보 처리방침을 읽을 수 있습니다.
+- **모델을 고르지 않고 시작하려는 사용자.** 등록 정보에 따르면 모델이 포함되어 있습니다.
+- **본인의 GGUF 파일이 있고** 대화와 기억 역할을 나누려는 사용자.
+- **iPhone, Mac, Windows가 필요한 사용자.** 등록된 것은 Android뿐입니다.
+- **검증된 이력이 필요한 사용자.** 작고 새로운 앱이며 저장소는 2026년 7월에 만들어졌습니다.
+- **인터넷 접근이 전혀 없는 앱이 필요한 사용자.** Chatty-mini는 선택형 클라우드를 위해 인터넷 권한을 요청합니다.
+- Fractal Media Infrastructure의 무료 Android 앱으로, 휴대전화에서 GGUF 모델을 실행하고 클라우드 제공업체를 선택해 쓸 수 있습니다. 패키지 ID는 io.instance001.chatmini입니다.
+- 그렇습니다. Google Play 등록 정보는 광고와 인앱 구매 없이 완전 무료라고 밝힙니다. 클라우드 제공업체는 API 사용료를 청구할 수 있습니다.
+- 그렇습니다. 코드는 [GitHub](https://github.com/instance001/chatty-mini)에 GNU Affero General Public License v3.0(AGPLv3)으로 공개되어 있습니다.
+- Chatty-mini는 오프라인에서 동작합니까?
+- 개발자에 따르면 로컬 모델은 설치 후 인터넷 없이 동작합니다. 클라우드 모델은 연결이 필요합니다. PromptQuorum은 비행기 모드 테스트를 하지 않았습니다.
+- Chatty-mini는 어떤 모델을 실행합니까?
+- GGUF 파일입니다. Play 업데이트 내용에는 내장 SmolLM2-360M이 언급됩니다. 특정 모델의 동작 여부는 파일과 휴대전화에 따라 다릅니다.
+- Chatty-mini로 Android에서 GGUF 모델을 실행하려면 어떻게 합니까?
+- 모델 목록을 열고 Import GGUF를 누른 뒤 파일을 골라 Main AI에 지정합니다. 메모리가 적은 휴대전화에는 작은 모델이 적합합니다.
+- iPhone이나 iPad에서 쓸 수 있습니까?
+- iOS나 iPadOS 버전은 등록되어 있지 않습니다. Android 앱입니다.
+- Chatty-mini는 개인정보를 보호합니까?
+- 처리방침에 따르면 로컬 대화는 기기에 남고 클라우드는 클라우드 모델을 선택할 때만 사용됩니다. PromptQuorum이 직접 검증한 것은 아닙니다.
+- Chatty-mini는 언제 마지막으로 업데이트되었습니까?
+- Google Play에는 2026년 9월 15일로 표시됩니다. 저장소의 마지막 커밋은 2026년 10월 14일입니다.
+- [Google Play](https://play.google.com/store/apps/details?id=io.instance001.chatmini) 또는 [GitHub 릴리스](https://github.com/instance001/chatty-mini/releases)의 APK에서 받습니다. APK 릴리스 v1.0.0-b3은 2026년 8월 15일 것으로 Play 버전보다 오래되었을 수 있습니다.
+- Chatty-mini는 휴대전화에서 GGUF 모델과 대화하는 작고 무료인 오픈 소스 Android 앱으로, 개인정보 처리방침을 공개하고 클라우드는 사용자가 선택할 때만 씁니다. 한계는 짧은 이력, Android 전용, 최소 RAM과 속도 수치가 공개되지 않았다는 점입니다. PromptQuorum은 테스트하지 않았습니다. 작은 모델로 먼저 써 보고, 민감한 내용을 다루기 전에 데이터 보안 항목을 확인하십시오.
+- [Google Play의 Chatty-mini](https://play.google.com/store/apps/details?id=io.instance001.chatmini): 설명, 가격, 업데이트 날짜, 데이터 보안.
+- [GitHub의 Chatty-mini](https://github.com/instance001/chatty-mini): README, 설명서, 라이선스, 릴리스.
+- [Chatty-mini 개인정보 처리방침](https://instance001.github.io/privacy/chatty-mini.html): 데이터 처리와 클라우드 사용.
+- [SmolChat](https://github.com/shubham0204/SmolChat-Android)과 [OfflineLLM](https://github.com/jegly/OfflineLLM): 비교에 사용한 README.
+- [App Store의 Loci](https://apps.apple.com/us/app/loci-private-local-ai/id6762100748)와 [Private LLM](https://privatellm.app/en): 비교.
+- [Loci AI 리뷰](/ko/power-local-llm/loci-ai-review-offline-local-ai): 여러 플랫폼을 지원하는 대안.
+- [Android용 로컬 LLM 앱](/ko/power-local-llm/best-local-llm-apps-android-2026): Android 앱 모음.
+- [모바일 LLM 모델](/ko/power-local-llm/mobile-llm-models-phi4-gemma-smollm): 휴대전화에 들어가는 모델.
+- [태블릿에서 로컬 LLM 실행](/ko/power-local-llm/run-ai-on-tablet-ipad-android): 태블릿 안내.
+- [로컬 LLM 소프트웨어 디렉터리](/ko/directory): 다른 도구.

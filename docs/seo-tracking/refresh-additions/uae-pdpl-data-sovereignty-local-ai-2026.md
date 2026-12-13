@@ -1,0 +1,1389 @@
+
+## 2026-12-13 (vs origin/main)
+- UAE PDPL Executive Regulations Status (2026): Data Sovereignty & On-Premise AI
+- UAE PDPL 2026: Executive Regulations Status + On-Prem AI
+- UAE PDPL executive regulations are still unpublished (2026). See what applies now, the cross-border transfer rules and how on-premise AI keeps data local.
+- The UAE Personal Data Protection Law (Federal Decree-Law No. 45 of 2021) limits when personal data may be transferred outside the UAE. A cloud AI API hosted abroad is such a transfer when the prompt contains personal data. Running AI models on-premise in the UAE avoids that transfer at the inference
+- **The UAE PDPL (Federal Decree-Law No. 45 of 2021) took effect on 2 January 2022, but its Executive Regulations had not been published when this page was last updated, so the six-month period to regularise under Article 29 has not started. The law limits transfers of personal data abroad; running AI
+- When inference runs on hardware in the UAE and nobody abroad receives or accesses the data, the prompt is not a cross-border transfer under the PDPL (Federal Decree-Law No. 45 of 2021), so no Article 22 or 23 transfer route is needed for that step. All other PDPL duties still apply.
+- In force since 2 January 2022; Executive Regulations not yet published
+- Transfers abroad need an Article 22 or Article 23 route
+- Cloud AI hosted abroad: a prompt with personal data is a transfer
+- On-premise AI: no transfer at inference; other duties remain
+- Outside the federal PDPL: DIFC, ADGM and several data categories
+- Health and banking data: separate UAE storage rules
+- UAE PDPL: Law, Regulator, and Status
+- How On-Premise AI Supports Data Residency
+- Cloud vs. On-Premise PDPL Comparison
+- What to Do Before the Regulations Arrive
+- **UAE PDPL:** Federal Decree-Law No. 45 of 2021, in force since 2 January 2022. Regulator: the UAE Data Office, being folded into the Artificial Intelligence and Data Authority approved on 14 June 2026.
+- **Cross-border transfers** go to countries with adequate data protection (Article 22) or rely on an Article 23 case such as a binding contract or express consent. We found no published adequacy list.
+- **Executive Regulations: not yet published.** The six-month regularisation period (Article 29) starts only when they are issued, and the penalty schedule needs a separate Cabinet decision.
+- **DPIA (Article 21):** required before high-risk processing, for example automated profiling with legal or serious effects, or large volumes of sensitive data.
+- **Automated decisions (Article 18):** people can object to decisions with legal or serious effects, with exceptions, and can ask for human review.
+- **On-premise AI:** inference runs in the UAE, so the prompt is not sent abroad. You still need a lawful basis, security and rights handling.
+- **DIFC** (DP Law 5/2020, amended 2025) and **ADGM** have their own regimes.
+- **Sectors:** health data falls under Federal Law No. 2 of 2019 and banking data under Central Bank rules; both point to storage in the UAE.
+- *Not legal advice. Consult a qualified UAE legal counsel or DPO for your obligations.*
+- Running AI inference on-premise in the UAE avoids sending personal data abroad at that step, which is where the transfer rules of the UAE PDPL would apply.
+- UAE law limits sending personal data to other countries. If your AI runs on your own machines in the UAE and nobody abroad can reach the data, the prompt stays in the country.
+- UAE PDPL: Law, Regulator, and Status
+- **The UAE Personal Data Protection Law (PDPL) is Federal Decree-Law No. 45 of 2021.** Dated 20 September 2021, it took effect on 2 January 2022.
+- **Regulator:** Federal Decree-Law No. 44 of 2021 created the UAE Data Office. On 14 June 2026 the Cabinet approved a new Artificial Intelligence and Data Authority that takes over the Data Office.
+- **Executive Regulations: not yet published.** Article 28 expected them within six months of promulgation. Breach deadlines, transfer controls and other details are left to them, and penalties to a separate Cabinet decision.
+- **No federal compliance deadline is running yet.** Article 29 gives controllers and processors up to six months from issuance of the Executive Regulations, which the Cabinet may extend once. Some sites report that the regulations were issued; check the official legislation portal.
+- Regulator: UAE Data Office, moving into the Artificial Intelligence and Data Authority
+- Executive Regulations: not yet published
+- Regularisation: up to six months after the regulations are issued (Article 29)
+- Scope: controllers and processors in the UAE, and foreign ones processing data of people inside the UAE
+- UAE PDPL transfer decision tree: a prompt with personal data triggers the transfer rules if inference runs outside UAE-based infrastructure.
+- **When you call a cloud AI API hosted abroad, the data in your prompt leaves the UAE.** The PDPL definition of cross-border processing covers transmission, retrieval, display and processing outside the country, even if the data is not stored.
+- **Transfers need a legal route.** Article 22 allows transfers, in cases approved by the Data Office, to countries with data protection legislation or with a relevant agreement with the UAE. Article 23 lists other cases: a contract binding the recipient to PDPL-level duties (countries without a data 
+- **A DPIA is a separate test.** A transfer alone does not trigger it under Article 21; high-risk processing does.
+- Sending customer support queries to a model hosted in the US: the query text may contain personal identifiers
+- Using a cloud document AI on HR files: employee data may be processed outside the UAE
+- API-based translation of medical records: health data has its own UAE localisation rule
+- Fine-tuning a cloud model on customer records: a bulk transfer, often with copies and logs abroad
+- Not every AI call involves personal data. Purely technical prompts without identifiers fall outside the PDPL. Enterprise RAG and customer-facing assistants are frequent borderline cases, so assess each use case.
+- How On-Premise AI Supports UAE Data Residency and Sovereignty
+- **On-premise AI inference means the model runs on hardware you control inside the UAE.** Prompts and answers are processed there instead of being sent to a foreign provider.
+- **The transfer question falls away for that step** as long as no data leaves through telemetry, remote support, backups or staff access from abroad. Check each of these.
+- **Open-weight models are the usual route.** Falcon 3, Jais 2, Llama 3.1, Qwen3 and others can run on your own servers with tools such as Ollama, vLLM or llama.cpp; check that your runtime supports the model.
+- **Sovereignty:** model files, configuration and logs stay on systems under your control in the UAE.
+- ✅ Prompts and outputs are processed in the UAE
+- ✅ No Article 22 or 23 transfer route needed for local inference
+- ✅ Simpler DPIA when one is required: no foreign recipient to assess
+- ✅ Data flows are easier to document in your processing records
+- ✅ Audit logs stay on your own systems
+- ❌ Needs in-country hardware or a UAE-hosted GPU service
+- ❌ Downloading model weights needs internet access; air-gap afterwards if required
+- ❌ Your team handles updates, monitoring and security
+- Cloud AI vs. On-Premise: PDPL Cross-Border Comparison
+- Cloud AI API hosted abroad versus on-premise AI in the UAE: transfer, legal route, adequacy, contract, log location and Data Office powers.
+- How the PDPL position differs between a cloud AI API hosted abroad and on-premise inference in the UAE. Not legal advice.
+- Cloud AI API (hosted abroad)
+- Cloud AI API (hosted abroad)
+- Yes, the prompt is processed abroad
+- No, if nothing is sent or accessed abroad
+- Cloud AI API (hosted abroad)
+- Not triggered by local inference
+- Cloud AI API (hosted abroad)
+- Adequacy (Art. 22) or an Art. 23 case
+- Cloud AI API (hosted abroad)
+- Processing terms plus transfer terms
+- Only if an outside processor is involved
+- Cloud AI API (hosted abroad)
+- If processing is high-risk (Art. 21)
+- Cloud AI API (hosted abroad)
+- Often abroad; check the terms
+- Cloud AI API (hosted abroad)
+- Cloud AI API (hosted abroad)
+- Sector rules may bar export
+- Stored in the UAE; sector rules still apply
+- What to Do Before the Executive Regulations Arrive
+- The law is in force now, so these steps do not have to wait:
+- **Map your AI data flows:** which prompts, files and logs contain personal data, and in which country each is processed.
+- **Keep the processing record** required by Articles 7 and 8, including cross-border processing.
+- **Set a lawful basis.** Consent is the default unless an Article 4 exception applies; there is no general legitimate-interests basis.
+- **Check whether you need a Data Protection Officer** (Article 10): high-risk new technology, systematic assessment of sensitive data or large volumes of it.
+- **Prepare breach reporting** (Article 9). The law requires immediate reporting of breaches that prejudice privacy or security; the deadline details are left to the regulations.
+- **Review automated decisions** by AI agents (Article 18) and provide human review on request.
+- **Minimise prompts and logs:** mask identifiers, set retention periods and restrict access.
+- **Review AI vendor terms:** processing instructions, no training on your data, sub-processors, processing region and deletion.
+- **Option 1: Self-hosted on-premise GPU server.** Put a GPU server in your UAE data centre and run Ollama or vLLM with a model such as Falcon3-7B, Llama 3.1 8B or Qwen3-8B. Your hardware, your jurisdiction.
+- **Option 2: UAE-based cloud GPU or AI service.** Providers with UAE data centres include Core42, Microsoft Azure (UAE North) and AWS (Middle East, UAE). Confirm in writing where prompts, logs and backups are processed and who can access them; some model services route requests to other regions.
+- **Option 3: Air-gapped on-premise system.** Bring the model weights in once, then run with no outbound internet. See [On-Prem Air-Gapped Local LLM](/local-llms/on-prem-air-gapped-local-llm).
+- **Option 4: Local inference, cloud fine-tuning.** Fine-tune on anonymised or synthetic data in the cloud and deploy the weights locally. Check that the data is truly anonymised.
+- **Models to evaluate:** Falcon 3 (1B to 10B, TII Abu Dhabi, Falcon LLM licence), Jais 2 (8B and 70B Arabic-English, MBZUAI, Inception and Cerebras, Apache 2.0), Llama 3.1 (Meta, Llama 3.1 Community License) and Qwen3 (Apache 2.0). Check model cards for newer releases.
+- **The federal PDPL does not apply to free zone companies that are subject to their own data protection legislation.** DIFC and ADGM have such legislation; other free zones generally do not.
+- **DIFC:** its Data Protection Law (5/2020), amended by Amendment Law No. 1 of 2025 (in force 15 July 2025). Transfers outside DIFC need a documented adequacy assessment where the law requires it, and individuals can sue in the DIFC Courts. Regulation 10 adds duties for autonomous and semi-autonomous
+- **ADGM:** Data Protection Regulations 2021, closely modelled on GDPR. They include legitimate interests as a lawful basis, which the federal PDPL does not.
+- **Groups with several entities** must map each one to its regime. For AI document workflows, note that moving files between a mainland company and a DIFC or ADGM entity can itself be a regulated transfer.
+- DIFC: DP Law 5/2020, amended 2025; Regulation 10 for autonomous systems
+- ADGM: Data Protection Regulations 2021, including legitimate interests
+- Federal PDPL: excludes free zone companies covered by their own data law
+- Multi-entity groups: map each legal entity separately
+- In-zone or in-country hardware helps with residency but does not replace either regime\'s duties
+- UAE Sector Rules for AI Data
+- The PDPL does not cover everything. Article 2 excludes government data and authorities, security and judicial data, and health or banking and credit data that have their own legislation:
+- **Banking and finance:** Central Bank consumer protection standards require licensed financial institutions to hold consumer and transaction data in the UAE. On 25 February 2026 the Central Bank and Core42 announced a Sovereign Financial Cloud Services Infrastructure for the sector. DIFC firms fall 
+- **Healthcare:** Federal Law No. 2 of 2019 (Article 13) bars storing or processing health data from UAE health services abroad, with exceptions set by ministerial decision. Abu Dhabi (ADHICS) and Dubai (DHA) add their own standards.
+- **Government and public sector:** outside the PDPL; follow the data and security rules of the federal or emirate authority concerned.
+- **Telecommunications:** telecom regulation applies alongside the PDPL for personal data.
+- This overview is informational. Sector rules change and have exceptions; confirm them with a UAE-qualified lawyer or compliance specialist.
+- Have the UAE PDPL Executive Regulations been issued?
+- Not as of the last update of this page. Article 28 expected them within six months of the law\'s promulgation, and several sources that checked the official legislation portal late in 2026 found none. Some websites say otherwise. Check the portal or ask UAE counsel before relying on a date or decisi
+- It shares concepts with GDPR but differs. Consent is the default basis, with listed exceptions but no general legitimate-interests basis; many details wait for the Executive Regulations; and no federal penalty schedule has been published. The DIFC and ADGM laws are closer to GDPR.
+- Does the UAE PDPL mandate data localisation?
+- Not generally. It regulates transfers abroad under Articles 22 and 23. Separate rules do point to UAE storage, for example for health data and for consumer data held by Central Bank licensees.
+- How does on-premises AI infrastructure support data residency requirements in the UAE?
+- Prompts, outputs and logs are processed and stored on hardware in the UAE, so no foreign AI provider receives them. That supports residency rules and avoids a PDPL transfer at inference, provided telemetry, backups and remote access also stay in the country.
+- Under Article 26 a Cabinet decision is to define violations and administrative fines. None had appeared when this page was last updated. Be cautious with fine amounts quoted online for the federal law. DIFC and ADGM have their own penalty rules.
+- No. It removes the transfer at the inference step only. You still need a lawful basis, processing records, security measures, rights procedures and, for high-risk processing, a DPIA.
+- It is the federal data regulator set up under Decree-Law 44/2021. In June 2026 the Cabinet approved moving it into the new Artificial Intelligence and Data Authority. Watch that authority for the Executive Regulations and guidance.
+- It can. Article 2 covers controllers and processors outside the UAE that process personal data of data subjects inside the UAE, as well as those in the UAE processing data of people inside or outside it. Exclusions in Article 2 still apply.
+- Under Article 21, assess before processing when new technology creates high risk, including systematic automated evaluation with legal or serious effects and large volumes of sensitive data. Document the processing and its purpose, necessity, risks and measures to reduce them, involve the DPO and re
+- Do I need a Data Processing Agreement with my cloud AI vendor under the PDPL?
+- Yes in practice. Article 8 requires a processor to act under the controller\'s instructions and contracts that set scope, purpose and data types. If data goes abroad, you also need an Article 22 or 23 route, and the contract may be that route only in the cases Article 23 allows.
+- What counts as sensitive personal data under the UAE PDPL?
+- Data that directly or indirectly reveals a person\'s family, racial origin, political or philosophical opinions, religious beliefs, criminal records, biometric data, or health, including physical, mental, genetic or sexual condition and care received.
+- What should a UAE company check before sending data to a US-hosted LLM API?
+- Whether the prompt holds personal or sensitive data, which Article 22 or 23 route applies, whether sector rules bar the export, where logs are kept, whether data is used for training, and whether masking or a UAE-hosted model would avoid the transfer.
+- Mainland and most free zone companies follow the federal PDPL. DIFC entities follow the centre\'s own data protection statute (Law 5 of 2020, as amended). ADGM entities follow the ADGM Data Protection Regulations 2021. Groups must map each legal entity.
+- Which open-weight AI models suit sovereign UAE deployment?
+- Candidates include Falcon 3 (TII, Abu Dhabi), Jais 2 (Arabic-English, 8B and 70B), Llama 3.1 and Qwen3. Licences differ, so read each model card. PromptQuorum has not tested these models for PDPL use. See our [Best Arabic Local LLMs guide](/local-llms/best-arabic-local-llms-2026).
+- [Enterprise Compliance: GDPR, HIPAA, SOC2 and AI Regulations](/local-llms/enterprise-compliance-local-llms): Comparison with global compliance frameworks
+- [On-Prem Air-Gapped Local LLM](/local-llms/on-prem-air-gapped-local-llm): Offline deployment for classified or regulated data
+- [Best Arabic Local LLMs: Jais, Falcon & Running Arabic AI On-Premise](/local-llms/best-arabic-local-llms-2026): Arabic-language models
+- [Local LLM Security & Privacy Checklist](/local-llms/local-llm-security-privacy-checklist): Verification checklist
+- [Why Enterprises Use Local LLMs](/local-llms/why-enterprises-use-local-llms): Business and compliance case
+- [Federal Decree-Law No. 45 of 2021, official legislation portal](https://uaelegislation.gov.ae/en/legislations/1972)
+- [UAE government portal: data protection laws](https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws)
+- [Federal Decree-Law No. 45 of 2021, English text (Lexis Middle East copy)](https://privacyarabia.com/wp-content/uploads/2022/08/Decree-Law-45-2021-Data-Protection-Law-English.pdf)
+- [UAE Cabinet: Artificial Intelligence and Data Authority](https://uaecabinet.ae/en/news/mohammed-bin-rashid-approves-establishing-artificial-intelligence-and-data-authority)
+- [UAE Central Bank Rulebook: protection of consumer data](https://rulebook.centralbank.ae/en/rulebook/article-6-protection-consumer-data-and-assets)
+- [The National: Central Bank and Core42 sovereign financial cloud (25 February 2026)](https://www.thenationalnews.com/business/banking/2026/02/25/uae-central-bank-and-core42-to-develop-sovereign-financial-cloud-infrastructure/)
+- [Global Compliance News: transfers of UAE health data](https://www.globalcompliancenews.com/2021/07/21/united-arab-emirates-health-data-law-permitted-transfers-of-health-data-06072021/)
+- [Bird & Bird: DIFC Data Protection Law amendments](https://www.twobirds.com/en/insights/2025/united-arab-emirates/difc-enacts-amendments-to-data-protection-law)
+- [AGORA: DIFC Regulation 10 text](https://agora.eto.tech/instrument/1773)
+- [ADGM Office of Data Protection: guidance](https://adgm.com/operating-in-adgm/office-of-data-protection/guidance)
+- [Securiti: UAE PDPL overview](https://securiti.ai/uae-personal-data-protection-law/)
+- Model cards: [Jais 2](https://huggingface.co/inceptionai/Jais-2-8B-Chat), [Falcon 3](https://huggingface.co/tiiuae/Falcon3-7B-Instruct), [Llama 3.1](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct), [Qwen3](https://huggingface.co/Qwen/Qwen3-8B)
+- GPU server in a UAE data centre running open-weight models.
+- Cloud provider with UAE data centres; confirm where data is processed.
+- Air-Gapped On-Premise System
+- Weights brought in once, then no outbound internet.
+- Fine-tune on anonymised data, deploy the weights locally.
+- PDPL الإمارات: وضع اللائحة التنفيذية (2026) وسيادة البيانات والذكاء الاصطناعي المحلي
+- PDPL الإمارات 2026: وضع اللائحة التنفيذية وذكاء محلي
+- لم تُنشر بعد اللائحة التنفيذية لقانون حماية البيانات الإماراتي (2026). ما ينطبق الآن وقواعد النقل وكيف يُبقي الذكاء المحلي البيانات.
+- يحدد قانون حماية البيانات الشخصية في الإمارات (المرسوم بقانون اتحادي رقم 45 لسنة 2021) متى يجوز نقل البيانات الشخصية خارج الدولة. وتُعدّ واجهة الذكاء الاصطناعي السحابية المستضافة في الخارج نقلاً من هذا النوع إذا احتوى الطلب على بيانات شخصية. أما تشغيل النماذج محلياً داخل الإمارات فيتجنب ذلك النقل عن
+- قادة تقنية المعلومات ومسؤولو حماية البيانات والامتثال في المؤسسات الإماراتية التي تتبنى الذكاء الاصطناعي
+- **قانون حماية البيانات الشخصية في الإمارات (المرسوم بقانون اتحادي رقم 45 لسنة 2021) نافذ منذ 2 يناير 2022، لكن لائحته التنفيذية لم تكن قد نُشرت عند آخر تحديث لهذه الصفحة، ولذلك لم تبدأ مهلة توفيق الأوضاع البالغة ستة أشهر بموجب المادة 29. يقيّد القانون نقل البيانات إلى الخارج، والذكاء الاصطناعي المحل
+- كيف يساعد الذكاء الاصطناعي المحلي على الامتثال لقانون PDPL الإماراتي؟
+- عندما يجري الاستدلال على أجهزة داخل الإمارات ولا يتلقى البيانات أو يطّلع عليها أحد في الخارج، لا يُعدّ الطلب نقلاً عابراً للحدود بموجب القانون، ولا تلزم تلك الخطوة وسيلة نقل بموجب المادتين 22 أو 23. وتبقى سائر الالتزامات قائمة.
+- نافذ منذ 2 يناير 2022؛ واللائحة التنفيذية لم تُنشر بعد
+- النقل إلى الخارج يتطلب أحد مسارَي المادة 22 أو 23
+- سحابة ذكاء اصطناعي في الخارج: الطلب المتضمن بيانات شخصية نقلٌ
+- الذكاء المحلي: لا نقل عند الاستدلال؛ وتبقى الالتزامات الأخرى
+- خارج القانون الاتحادي: مركزا دبي المالي وأبوظبي العالمي وفئات بيانات
+- الصحة والمصارف: قواعد خاصة للتخزين داخل الإمارات
+- القانون والجهة المنظمة والوضع الحالي
+- كيف تخلق سحابة الذكاء الاصطناعي مخاطر النقل
+- كيف يدعم الذكاء المحلي إقامة البيانات
+- ما ينبغي فعله قبل صدور اللائحة
+- قواعد القطاعات في الإمارات
+- **قانون PDPL:** المرسوم بقانون اتحادي رقم 45 لسنة 2021، نافذ منذ 2 يناير 2022. الجهة المنظمة: مكتب الإمارات للبيانات، الذي ينتقل إلى هيئة الذكاء الاصطناعي والبيانات المعتمدة في 14 يونيو 2026.
+- **النقل إلى الخارج** يكون إلى دول ذات حماية كافية (المادة 22) أو استناداً إلى حالة في المادة 23 كعقد ملزم أو موافقة صريحة. ولم نجد قائمة ملاءمة منشورة.
+- **اللائحة التنفيذية: لم تُنشر بعد.** ولا تبدأ مهلة الأشهر الستة (المادة 29) إلا بصدورها، وتحتاج العقوبات إلى قرار منفصل من مجلس الوزراء.
+- **تقييم الأثر (المادة 21):** مطلوب قبل المعالجة عالية المخاطر، مثل التنميط الآلي ذي الآثار القانونية أو الجسيمة، أو كميات كبيرة من البيانات الحساسة.
+- **القرارات الآلية (المادة 18):** لصاحب البيانات الاعتراض على القرارات ذات الأثر القانوني أو الجسيم، مع استثناءات، وطلب مراجعة بشرية.
+- **الذكاء الاصطناعي المحلي:** يجري الاستدلال داخل الإمارات فلا يغادر الطلب الدولة. ويبقى الأساس القانوني والأمن وحقوق أصحاب البيانات مطلوبة.
+- لمركز **DIFC** (قانون حماية البيانات رقم 5 لسنة 2020 المعدّل في 2025) ولسوق **ADGM** أنظمتهما الخاصة.
+- **القطاعات:** تخضع البيانات الصحية للقانون الاتحادي رقم 2 لسنة 2019، والمصرفية لقواعد المصرف المركزي، وكلاهما يتجه إلى التخزين داخل الإمارات.
+- *هذا ليس استشارة قانونية. استشر محامياً مؤهلاً في الإمارات أو مسؤول حماية البيانات.*
+- تشغيل الاستدلال محلياً داخل الإمارات يتجنب إرسال البيانات الشخصية إلى الخارج في تلك الخطوة، وهي موضع تطبيق قواعد النقل في قانون PDPL.
+- يقيّد القانون الإماراتي إرسال البيانات الشخصية إلى دول أخرى. فإذا عمل الذكاء الاصطناعي على أجهزتك داخل الإمارات ولم يصل أحد من الخارج إلى البيانات، بقي الطلب داخل الدولة.
+- PDPL الإمارات: القانون والجهة المنظمة والوضع الحالي
+- **قانون حماية البيانات الشخصية في الإمارات هو المرسوم بقانون اتحادي رقم 45 لسنة 2021.** صدر في 20 سبتمبر 2021 وبدأ العمل به في 2 يناير 2022.
+- **الجهة المنظمة:** أنشأ المرسوم بقانون اتحادي رقم 44 لسنة 2021 مكتب الإمارات للبيانات. وفي 14 يونيو 2026 اعتمد مجلس الوزراء هيئة جديدة للذكاء الاصطناعي والبيانات تضم المكتب.
+- **اللائحة التنفيذية: لم تُنشر بعد.** نصت المادة 28 على صدورها خلال ستة أشهر من إصدار القانون. وتُركت لها مواعيد الإبلاغ وضوابط النقل وتفاصيل أخرى، وتُركت العقوبات لقرار منفصل من مجلس الوزراء.
+- **لا توجد حتى الآن مهلة امتثال اتحادية سارية.** تمنح المادة 29 المتحكمين والمعالجين مدة لا تتجاوز ستة أشهر من صدور اللائحة، ويجوز لمجلس الوزراء تمديدها مرة. وتذكر بعض المواقع أنها صدرت؛ تحقق من بوابة التشريعات الرسمية.
+- الجهة المنظمة: مكتب الإمارات للبيانات، في طور الانتقال إلى هيئة الذكاء الاصطناعي والبيانات
+- اللائحة التنفيذية: لم تُنشر بعد
+- توفيق الأوضاع: حتى ستة أشهر من صدور اللائحة (المادة 29)
+- النطاق: المتحكمون والمعالجون في الإمارات، والأجانب الذين يعالجون بيانات أشخاص داخلها
+- كيف تخلق واجهات الذكاء الاصطناعي السحابية مخاطر النقل بموجب PDPL
+- شجرة قرار PDPL الإماراتي: الطلب المتضمن بيانات شخصية يُفعّل قواعد النقل إذا جرى الاستدلال خارج بنية تحتية داخل الإمارات.
+- **عند استدعاء واجهة ذكاء اصطناعي سحابية مستضافة في الخارج تغادر بيانات الطلب الإمارات.** ويشمل تعريف المعالجة عبر الحدود في القانون الإرسال والاسترجاع والعرض والمعالجة خارج الدولة، حتى دون تخزين.
+- **يحتاج النقل إلى مسار قانوني.** تجيزه المادة 22، في الحالات التي يوافق عليها المكتب، إلى دول لديها تشريع لحماية البيانات أو ترتبط بالإمارات باتفاقية. وتورد المادة 23 حالات أخرى: عقد يلزم المتلقي بمستوى القانون (في دول بلا قانون حماية بيانات)، والموافقة الصريحة، وضرورة العقد أو المطالبات القانونية، 
+- **تقييم الأثر اختبار منفصل.** فالنقل وحده لا يستوجبه بموجب المادة 21، بل المعالجة عالية المخاطر.
+- إرسال استفسارات الدعم إلى نموذج مستضاف في الولايات المتحدة: قد يتضمن النص معرّفات شخصية
+- استخدام ذكاء سحابي لمعالجة ملفات الموارد البشرية: قد تُعالج بيانات الموظفين خارج الإمارات
+- ترجمة السجلات الطبية عبر واجهة برمجية: للبيانات الصحية قاعدة توطين خاصة
+- ضبط نموذج سحابي بسجلات العملاء: نقل واسع مع نسخ وسجلات في الخارج غالباً
+- لا يتضمن كل استدعاء للذكاء الاصطناعي بيانات شخصية. فالطلبات التقنية البحتة بلا معرّفات خارج القانون. أما أنظمة RAG المؤسسية والمساعدات الموجهة للعملاء فحالات حدّية متكررة، فقيّم كل استخدام.
+- كيف يدعم الذكاء الاصطناعي المحلي إقامة البيانات وسيادتها في الإمارات
+- **الاستدلال المحلي يعني تشغيل النموذج على أجهزة تتحكم بها داخل الإمارات.** فتُعالج الطلبات والردود هناك ولا تُرسل إلى مزوّد أجنبي.
+- **تنتفي مسألة النقل في هذه الخطوة** ما دام لا يخرج شيء عبر القياس عن بُعد أو الدعم عن بُعد أو النسخ الاحتياطي أو الوصول من الخارج. افحص كل مسار.
+- **المسار المعتاد هو النماذج مفتوحة الأوزان.** تعمل Falcon 3 وJais 2 وLlama 3.1 وQwen3 وغيرها على خوادمك بأدوات مثل Ollama أو vLLM أو llama.cpp؛ تأكد من دعم أداتك للنموذج.
+- **السيادة:** تبقى ملفات النموذج والإعدادات والسجلات على أنظمة تحت سيطرتك داخل الإمارات.
+- ✅ تُعالج الطلبات والمخرجات داخل الإمارات
+- ✅ لا حاجة لمسار المادة 22 أو 23 للاستدلال المحلي
+- ✅ تقييم أثر أبسط عند لزومه: لا متلقي أجنبياً
+- ✅ توثيق تدفقات البيانات في السجل أسهل
+- ✅ سجلات التدقيق على أنظمتك
+- ❌ يتطلب أجهزة داخل الدولة أو خدمة GPU مستضافة في الإمارات
+- ❌ تنزيل أوزان النماذج يحتاج إلى الإنترنت؛ ثم اعزل عند الحاجة
+- ❌ فريقك يتولى التحديث والمراقبة والأمن
+- السحابي مقابل المحلي: مقارنة النقل بموجب PDPL
+- واجهة ذكاء اصطناعي سحابية في الخارج مقابل ذكاء محلي في الإمارات: النقل والمسار القانوني والملاءمة والعقد وموضع السجلات وصلاحيات المكتب.
+- الفرق في الوضع القانوني بين واجهة ذكاء اصطناعي مستضافة في الخارج والاستدلال المحلي في الإمارات. ليست استشارة قانونية.
+- سحابة ذكاء اصطناعي (في الخارج)
+- هل تغادر البيانات الإمارات؟
+- سحابة ذكاء اصطناعي (في الخارج)
+- نعم، يُعالج الطلب في الخارج
+- لا، إذا لم يُرسل أو يُطّلع عليه من الخارج
+- سحابة ذكاء اصطناعي (في الخارج)
+- لا يُفعّلها الاستدلال المحلي
+- سحابة ذكاء اصطناعي (في الخارج)
+- ملاءمة (م 22) أو حالة من المادة 23
+- سحابة ذكاء اصطناعي (في الخارج)
+- سحابة ذكاء اصطناعي (في الخارج)
+- إذا كانت المعالجة عالية المخاطر (م 21)
+- سحابة ذكاء اصطناعي (في الخارج)
+- غالباً في الخارج؛ راجع الشروط
+- سحابة ذكاء اصطناعي (في الخارج)
+- سحابة ذكاء اصطناعي (في الخارج)
+- قد تمنع قواعد القطاع تصديرها
+- تُخزن في الإمارات؛ وقواعد القطاع سارية
+- ما ينبغي فعله قبل صدور اللائحة التنفيذية
+- القانون نافذ الآن، فلا داعي لتأجيل هذه الخطوات:
+- **ارسم تدفقات بيانات الذكاء الاصطناعي:** أي الطلبات والملفات والسجلات تحوي بيانات شخصية وفي أي دولة تُعالج.
+- **احتفظ بسجل المعالجة** المطلوب في المادتين 7 و8، بما فيه المعالجة عبر الحدود.
+- **حدد الأساس القانوني.** الأصل الموافقة ما لم ينطبق استثناء في المادة 4؛ ولا يوجد أساس عام للمصلحة المشروعة.
+- **تحقق من لزوم مسؤول حماية بيانات** (المادة 10): تقنية جديدة عالية المخاطر أو تقييم منهجي لبيانات حساسة أو كميات كبيرة منها.
+- **جهّز الإبلاغ عن الخروقات** (المادة 9). تُبلّغ فوراً الخروقات الماسة بالخصوصية أو الأمن؛ وتحدد اللائحة تفاصيل المهل.
+- **راجع القرارات الآلية** لوكلاء الذكاء الاصطناعي (المادة 18) ووفّر مراجعة بشرية عند الطلب.
+- **قلّل الطلبات والسجلات:** احجب المعرّفات وحدد مدد الاحتفاظ وقيّد الوصول.
+- **راجع شروط المزوّدين:** التعليمات، وعدم التدريب على بياناتك، والمعالجين الفرعيين، ومنطقة المعالجة، والحذف.
+- خيارات نشر الذكاء الاصطناعي السيادي في الإمارات
+- هذه الخيارات العملية لتشغيل الذكاء الاصطناعي داخل الإمارات:
+- **الخيار 1: خادم GPU محلي.** ضع خادماً في مركز بياناتك في الإمارات وشغّل Ollama أو vLLM مع نموذج مثل Falcon3-7B أو Llama 3.1 8B أو Qwen3-8B. أجهزتك واختصاصك.
+- **الخيار 2: سحابة GPU أو خدمة ذكاء في الإمارات.** لدى Core42 وMicrosoft Azure (UAE North) وAWS (Middle East, UAE) مراكز بيانات في الدولة. اطلب تأكيداً كتابياً لمكان معالجة الطلبات والسجلات والنسخ ومن يطّلع عليها؛ فبعض خدمات النماذج توجّه الطلبات إلى مناطق أخرى.
+- **الخيار 3: نظام محلي معزول.** أدخل أوزان النموذج مرة واحدة ثم شغّل دون اتصال خارجي. انظر [On-Prem Air-Gapped Local LLM](/ar/local-llms/on-prem-air-gapped-local-llm).
+- **الخيار 4: استدلال محلي وضبط دقيق سحابي.** اضبط على بيانات مجهّلة أو اصطناعية وانشر الأوزان محلياً. تأكد من أن التجهيل حقيقي.
+- **نماذج للتقييم:** Falcon 3 (من 1B إلى 10B، معهد TII في أبوظبي، ترخيص Falcon LLM)، وJais 2 (8B و70B، عربي-إنجليزي، MBZUAI وInception وCerebras، Apache 2.0)، وLlama 3.1 (Meta، ترخيص Llama 3.1 Community)، وQwen3 (Apache 2.0). راجع بطاقات النماذج للإصدارات الأحدث.
+- **لا ينطبق القانون الاتحادي على شركات المناطق الحرة الخاضعة لتشريع خاص بحماية البيانات.** ولدى DIFC وADGM هذا التشريع، بخلاف أغلب المناطق الأخرى.
+- **DIFC:** قانون حماية البيانات رقم 5 لسنة 2020 المعدّل بقانون التعديل رقم 1 لسنة 2025 (نافذ في 15 يوليو 2025). يتطلب النقل خارج المركز، حيث ينص القانون، تقييم ملاءمة موثقاً، ويجوز للأفراد التقاضي أمام محاكم المركز. وتضيف اللائحة 10 التزامات للأنظمة المستقلة وشبه المستقلة، وتشمل كثيراً من أدوات الذكا
+- **ADGM:** لوائح حماية البيانات 2021، القريبة من GDPR. وتقبل المصلحة المشروعة أساساً قانونياً خلافاً للقانون الاتحادي.
+- **على المجموعات متعددة الكيانات** ربط كل كيان بنظامه. وفي مسارات مستندات الذكاء الاصطناعي قد يكون مجرد نقل الملفات بين شركة في البر الرئيسي وكيان في DIFC أو ADGM نقلاً خاضعاً للتنظيم.
+- DIFC: القانون رقم 5 لسنة 2020 المعدّل في 2025؛ واللائحة 10 للأنظمة المستقلة
+- ADGM: لوائح 2021 وتشمل المصلحة المشروعة
+- القانون الاتحادي: يستثني شركات المناطق الحرة ذات قانون البيانات الخاص
+- المجموعات: اربط كل شخص اعتباري على حدة
+- الأجهزة داخل المنطقة أو الدولة تدعم الإقامة ولا تغني عن الالتزامات
+- قواعد القطاعات الإماراتية لبيانات الذكاء الاصطناعي
+- لا يغطي القانون كل شيء. تستثني المادة 2 البيانات والجهات الحكومية، وبيانات الأمن والقضاء، والبيانات الصحية أو المصرفية والائتمانية التي لها تشريع خاص:
+- **المصارف والتمويل:** تُلزم معايير حماية المستهلك لدى المصرف المركزي المؤسسات المرخصة بحفظ بيانات المستهلكين والمعاملات داخل الإمارات. وفي 25 فبراير 2026 أعلن المصرف المركزي وCore42 بنية سحابية مالية سيادية. وتخضع شركات DIFC لقواعده.
+- **الصحة:** يحظر القانون الاتحادي رقم 2 لسنة 2019 (المادة 13) تخزين البيانات الصحية الناشئة عن خدمات داخل الدولة أو معالجتها في الخارج، مع استثناءات يحددها قرار وزاري. وتضيف أبوظبي (ADHICS) ودبي (DHA) معاييرهما.
+- **الحكومة والقطاع العام:** خارج القانون؛ وتسري قواعد البيانات والأمن لدى الجهة الاتحادية أو المحلية المعنية.
+- **الاتصالات:** يسري تنظيم القطاع إلى جانب القانون على البيانات الشخصية.
+- هذه نظرة إرشادية. قواعد القطاعات تتغير ولها استثناءات؛ تحقق منها مع محامٍ مؤهل في الإمارات.
+- أسئلة شائعة حول PDPL الإمارات والذكاء الاصطناعي
+- هل صدرت اللائحة التنفيذية لقانون حماية البيانات الإماراتي؟
+- ليس عند آخر تحديث لهذه الصفحة. نصت المادة 28 على صدورها خلال ستة أشهر، ولم تجدها عدة مصادر راجعت بوابة التشريعات الرسمية في أواخر 2026. وتقول بعض المواقع غير ذلك. تحقق من البوابة أو من محامٍ قبل الاعتماد على تاريخ أو رقم قرار.
+- هل يشبه قانون PDPL الإماراتي نظام GDPR؟
+- يشترك معه في مفاهيم ويختلف عنه. الأصل هو الموافقة مع استثناءات محددة دون أساس عام للمصلحة المشروعة، وتنتظر تفاصيل كثيرة اللائحة، ولم يُنشر جدول عقوبات اتحادي. وقانونا DIFC وADGM أقرب إلى GDPR.
+- هل يفرض القانون توطين البيانات؟
+- ليس بصورة عامة. فهو ينظم النقل إلى الخارج في المادتين 22 و23. لكن قواعد أخرى تشترط التخزين في الإمارات، كالبيانات الصحية وبيانات المستهلكين لدى مرخصي المصرف المركزي.
+- كيف تدعم البنية التحتية المحلية للذكاء الاصطناعي متطلبات إقامة البيانات في الإمارات؟
+- تُعالج الطلبات والمخرجات والسجلات وتُخزن على أجهزة في الإمارات، فلا يتلقاها مزوّد أجنبي. وهذا يدعم قواعد الإقامة ويتجنب نقلاً بموجب القانون عند الاستدلال، بشرط بقاء القياس عن بُعد والنسخ والوصول عن بُعد داخل الدولة أيضاً.
+- ما عقوبات مخالفة القانون؟
+- تترك المادة 26 المخالفات والعقوبات الإدارية لقرار من مجلس الوزراء لم يكن قد نُشر عند آخر تحديث. تعامل بحذر مع المبالغ المنشورة على الإنترنت للقانون الاتحادي. ولمركزَي DIFC وADGM قواعد عقوبات خاصة.
+- هل يجعلني تشغيل الذكاء الاصطناعي محلياً ممتثلاً تلقائياً؟
+- لا. فهو يتجنب النقل عند الاستدلال فقط. وما زلت تحتاج إلى أساس قانوني وسجل معالجة وتدابير أمنية وإجراءات للحقوق، وتقييم أثر عند المخاطر العالية.
+- ما مكتب الإمارات للبيانات وما دوره؟
+- هو الجهة الاتحادية المنظمة للبيانات المنشأة بالمرسوم بقانون اتحادي رقم 44 لسنة 2021. وفي يونيو 2026 اعتمد مجلس الوزراء انتقاله إلى هيئة الذكاء الاصطناعي والبيانات الجديدة؛ تابع منها اللائحة والإرشادات.
+- هل ينطبق القانون علينا ونحن خارج الإمارات؟
+- قد ينطبق. تشمل المادة 2 المتحكمين والمعالجين خارج الإمارات الذين يعالجون بيانات أشخاص داخلها، ومن في الإمارات الذين يعالجون بيانات أشخاص داخلها أو خارجها. وتبقى استثناءات المادة 2.
+- كيف أجري تقييم الأثر لمشروع ذكاء اصطناعي بموجب القانون؟
+- وفق المادة 21 يكون قبل المعالجة عندما تنشئ تقنية حديثة خطراً مرتفعاً، ومنه التقييم الآلي المنهجي ذو الأثر القانوني أو الجسيم، والكميات الكبيرة من البيانات الحساسة. وثّق المعالجة وغرضها وضرورتها ومخاطرها وتدابير الحد منها، وأشرك مسؤول الحماية وراجع دورياً.
+- هل أحتاج إلى اتفاقية معالجة مع مزوّد الذكاء الاصطناعي السحابي؟
+- عملياً نعم. تُلزم المادة 8 المعالج بالعمل وفق التعليمات والعقود التي تحدد النطاق والغرض وأنواع البيانات. وإذا خرجت البيانات من الدولة لزم أيضاً مسار من المادة 22 أو 23، ولا يكون العقد ذلك المسار إلا في الحالات التي تجيزها المادة 23.
+- ما البيانات الشخصية الحساسة في القانون؟
+- البيانات التي تكشف مباشرة أو غير مباشرة عن العائلة أو الأصل العرقي أو الآراء السياسية أو الفلسفية أو المعتقدات الدينية أو السجل الجنائي أو البيانات الحيوية أو الصحة، ومنها الحالة الجسدية أو النفسية أو الجينية أو الجنسية والرعاية المقدمة.
+- ما الذي ينبغي لشركة إماراتية فحصه قبل إرسال بيانات إلى واجهة LLM مستضافة في الولايات المتحدة؟
+- هل يحوي الطلب بيانات شخصية أو حساسة، وأي مسار في المادتين 22 أو 23 ينطبق، وهل تمنع قواعد القطاع التصدير، وأين تُحفظ السجلات، وهل تُستخدم البيانات في التدريب، وهل يغني الحجب أو نموذج مستضاف في الإمارات عن النقل.
+- ما الفرق بين القانون الاتحادي وقانون DIFC ولوائح ADGM؟
+- تتبع شركات البر الرئيسي ومعظم المناطق الحرة القانون الاتحادي. وتتبع كيانات DIFC قانونها رقم 5 لسنة 2020 المعدّل، وكيانات ADGM لوائح حماية البيانات 2021. وتربط المجموعات كل كيان على حدة.
+- ما النماذج مفتوحة الأوزان المناسبة للنشر السيادي في الإمارات؟
+- من المرشحين Falcon 3 (معهد TII في أبوظبي)، وJais 2 (عربي-إنجليزي، 8B و70B)، وLlama 3.1، وQwen3. وتختلف التراخيص فاقرأ كل بطاقة. ولم تختبر PromptQuorum هذه النماذج للاستخدام في إطار القانون. انظر [دليل النماذج العربية المحلية](/ar/local-llms/best-arabic-local-llms-2026).
+- [امتثال المؤسسات: GDPR وHIPAA وSOC2 ولوائح الذكاء الاصطناعي](/ar/local-llms/enterprise-compliance-local-llms): مقارنة بالأطر العالمية
+- [On-Prem Air-Gapped Local LLM](/ar/local-llms/on-prem-air-gapped-local-llm): نشر دون اتصال للبيانات المصنفة أو المنظمة
+- [النماذج العربية المحلية: Jais وFalcon](/ar/local-llms/best-arabic-local-llms-2026): نماذج باللغة العربية
+- [قائمة أمن وخصوصية النماذج المحلية](/ar/local-llms/local-llm-security-privacy-checklist): قائمة تحقق
+- [لماذا تستخدم المؤسسات النماذج المحلية](/ar/local-llms/why-enterprises-use-local-llms): المبررات التجارية والقانونية
+- [المرسوم بقانون اتحادي رقم 45 لسنة 2021، بوابة التشريعات الرسمية](https://uaelegislation.gov.ae/en/legislations/1972)
+- [بوابة حكومة الإمارات: قوانين حماية البيانات](https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws)
+- [المرسوم بقانون رقم 45 لسنة 2021، النص الإنجليزي (نسخة Lexis Middle East)](https://privacyarabia.com/wp-content/uploads/2022/08/Decree-Law-45-2021-Data-Protection-Law-English.pdf)
+- [مجلس الوزراء الإماراتي: هيئة الذكاء الاصطناعي والبيانات](https://uaecabinet.ae/en/news/mohammed-bin-rashid-approves-establishing-artificial-intelligence-and-data-authority)
+- [دليل قواعد المصرف المركزي: حماية بيانات المستهلك](https://rulebook.centralbank.ae/en/rulebook/article-6-protection-consumer-data-and-assets)
+- [The National: السحابة المالية السيادية للمصرف المركزي وCore42 (25 فبراير 2026)](https://www.thenationalnews.com/business/banking/2026/02/25/uae-central-bank-and-core42-to-develop-sovereign-financial-cloud-infrastructure/)
+- [Global Compliance News: نقل البيانات الصحية الإماراتية](https://www.globalcompliancenews.com/2021/07/21/united-arab-emirates-health-data-law-permitted-transfers-of-health-data-06072021/)
+- [Bird & Bird: تعديلات قانون حماية البيانات في DIFC](https://www.twobirds.com/en/insights/2025/united-arab-emirates/difc-enacts-amendments-to-data-protection-law)
+- [AGORA: نص اللائحة 10 في DIFC](https://agora.eto.tech/instrument/1773)
+- [مكتب حماية البيانات في ADGM: الإرشادات](https://adgm.com/operating-in-adgm/office-of-data-protection/guidance)
+- [Securiti: نظرة على PDPL الإماراتي](https://securiti.ai/uae-personal-data-protection-law/)
+- بطاقات النماذج: [Jais 2](https://huggingface.co/inceptionai/Jais-2-8B-Chat), [Falcon 3](https://huggingface.co/tiiuae/Falcon3-7B-Instruct), [Llama 3.1](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct), [Qwen3](https://huggingface.co/Qwen/Qwen3-8B)
+- خيارات نشر الذكاء الاصطناعي السيادي وفق PDPL الإماراتي
+- خادم في مركز بيانات بالإمارات يشغّل نماذج مفتوحة الأوزان.
+- مزوّد بمراكز بيانات في الإمارات؛ أكّد مكان المعالجة.
+- إدخال الأوزان مرة واحدة دون اتصال خارجي.
+- هجين: استدلال محلي وضبط سحابي
+- الضبط على بيانات مجهّلة ونشر الأوزان محلياً.
+- UAE PDPL: Stand der Durchführungsverordnungen (2026), Datensouveränität & KI On-Premise
+- UAE PDPL 2026: Stand der Verordnungen + KI On-Premise
+- Die Durchführungsverordnungen zum UAE PDPL fehlen noch (2026). Was jetzt gilt, welche Regeln für Auslandstransfers greifen und wie lokale KI hilft.
+- Das Datenschutzgesetz der VAE (Federal Decree-Law Nr. 45 von 2021, PDPL) regelt, wann personenbezogene Daten die VAE verlassen dürfen. Eine im Ausland gehostete Cloud-KI-API ist eine solche Übermittlung, wenn der Prompt personenbezogene Daten enthält. Lokale KI auf Hardware in den VAE vermeidet dies
+- IT-Leitungen, Datenschutzbeauftragte und Compliance-Verantwortliche in Organisationen der VAE, die KI einführen
+- **Das UAE PDPL (Federal Decree-Law Nr. 45 von 2021) gilt seit dem 2. Januar 2022, doch die Durchführungsverordnungen waren bei der letzten Aktualisierung dieser Seite nicht veröffentlicht. Die sechsmonatige Anpassungsfrist nach Artikel 29 läuft daher noch nicht. Das Gesetz beschränkt Übermittlungen 
+- Wie hilft lokale KI bei der Einhaltung des UAE PDPL?
+- Läuft die Inferenz auf Hardware in den VAE und erhält oder öffnet niemand im Ausland die Daten, ist der Prompt keine grenzüberschreitende Übermittlung nach dem PDPL. Für diesen Schritt ist dann kein Übermittlungsweg nach Artikel 22 oder 23 nötig. Alle übrigen Pflichten bleiben bestehen.
+- In Kraft seit 2. Januar 2022; Durchführungsverordnungen noch nicht veröffentlicht
+- Übermittlungen ins Ausland brauchen einen Weg nach Artikel 22 oder 23
+- Cloud-KI im Ausland: Ein Prompt mit Personendaten ist eine Übermittlung
+- Lokale KI: keine Übermittlung bei der Inferenz; übrige Pflichten bleiben
+- Nicht vom föderalen PDPL erfasst: DIFC, ADGM und mehrere Datenkategorien
+- Gesundheits- und Bankdaten: eigene Speicherregeln für die VAE
+- UAE PDPL: Gesetz, Aufsicht und Stand
+- Wie Cloud-KI Übermittlungsrisiken erzeugt
+- Wie On-Premise-KI die Datenresidenz unterstützt
+- Cloud vs. On-Premise im PDPL-Vergleich
+- Was Sie vor den Verordnungen tun sollten
+- Optionen für souveräne KI
+- DIFC und ADGM: Freizonenregime
+- Branchenregeln in den VAE
+- **UAE PDPL:** Federal Decree-Law Nr. 45 von 2021, in Kraft seit 2. Januar 2022. Aufsicht: das UAE Data Office, das in die am 14. Juni 2026 beschlossene Behörde für künstliche Intelligenz und Daten übergeht.
+- **Übermittlungen ins Ausland** gehen in Länder mit angemessenem Datenschutz (Artikel 22) oder stützen sich auf einen Fall nach Artikel 23, etwa einen bindenden Vertrag oder ausdrückliche Einwilligung. Eine veröffentlichte Angemessenheitsliste haben wir nicht gefunden.
+- **Durchführungsverordnungen: noch nicht veröffentlicht.** Die Anpassungsfrist von sechs Monaten (Artikel 29) beginnt erst mit ihrem Erlass; Bußgelder brauchen einen eigenen Kabinettsbeschluss.
+- **DSFA (Artikel 21):** vor risikoreicher Verarbeitung nötig, etwa bei automatisiertem Profiling mit rechtlichen oder erheblichen Folgen oder großen Mengen sensibler Daten.
+- **Automatisierte Entscheidungen (Artikel 18):** Betroffene können Entscheidungen mit rechtlichen oder erheblichen Folgen widersprechen (mit Ausnahmen) und eine menschliche Prüfung verlangen.
+- **On-Premise-KI:** Die Inferenz läuft in den VAE, der Prompt geht nicht ins Ausland. Rechtsgrundlage, Sicherheit und Betroffenenrechte bleiben Pflicht.
+- **DIFC** (Data Protection Law Nr. 5 von 2020, 2025 geändert) und **ADGM** haben eigene Regime.
+- **Branchen:** Gesundheitsdaten unterliegen dem Bundesgesetz Nr. 2 von 2019, Bankdaten Zentralbankregeln; beide verlangen im Kern Speicherung in den VAE.
+- *Keine Rechtsberatung. Lassen Sie Ihre Pflichten von einer qualifizierten Rechtsberatung in den VAE oder Ihrem Datenschutzbeauftragten prüfen.*
+- KI-Inferenz on-premise in den VAE vermeidet bei diesem Schritt den Versand personenbezogener Daten ins Ausland, an den die Übermittlungsregeln des UAE PDPL anknüpfen.
+- Das Recht der VAE beschränkt den Versand personenbezogener Daten ins Ausland. Läuft Ihre KI auf eigenen Rechnern in den VAE und kommt niemand aus dem Ausland an die Daten, bleibt der Prompt im Land.
+- UAE PDPL: Gesetz, Aufsichtsbehörde und Stand
+- **Das Datenschutzgesetz der VAE (PDPL) ist das Federal Decree-Law Nr. 45 von 2021.** Es wurde am 20. September 2021 erlassen und trat am 2. Januar 2022 in Kraft.
+- **Aufsicht:** Das Federal Decree-Law Nr. 44 von 2021 schuf das UAE Data Office. Am 14. Juni 2026 billigte das Kabinett eine neue Behörde für künstliche Intelligenz und Daten, die das Data Office übernimmt.
+- **Durchführungsverordnungen: noch nicht veröffentlicht.** Artikel 28 sah sie innerhalb von sechs Monaten nach Verkündung vor. Meldefristen, Übermittlungsvorgaben und weitere Details bleiben ihnen vorbehalten, Bußgelder einem eigenen Kabinettsbeschluss.
+- **Eine föderale Compliance-Frist läuft noch nicht.** Artikel 29 gibt Verantwortlichen und Auftragsverarbeitern bis zu sechs Monate ab Erlass der Verordnungen; das Kabinett kann einmal verlängern. Manche Websites melden den Erlass; prüfen Sie das offizielle Gesetzesportal.
+- Gesetz: Federal Decree-Law Nr. 45 von 2021 zum Schutz personenbezogener Daten
+- Aufsicht: UAE Data Office, Übergang in die Behörde für künstliche Intelligenz und Daten
+- Durchführungsverordnungen: noch nicht veröffentlicht
+- Anpassungsfrist: bis zu sechs Monate nach Erlass der Verordnungen (Artikel 29)
+- Geltung: Verantwortliche und Auftragsverarbeiter in den VAE sowie ausländische, die Daten von Personen in den VAE verarbeiten
+- Wie Cloud-KI-APIs Übermittlungsrisiken unter dem PDPL erzeugen
+- Entscheidungsbaum zum UAE PDPL: Ein Prompt mit Personendaten löst die Übermittlungsregeln aus, wenn die Inferenz außerhalb von Infrastruktur in den VAE läuft.
+- **Rufen Sie eine im Ausland gehostete Cloud-KI-API auf, verlassen die Daten im Prompt die VAE.** Die PDPL-Definition der grenzüberschreitenden Verarbeitung erfasst Übertragung, Abruf, Anzeige und Verarbeitung außerhalb des Landes, auch ohne Speicherung.
+- **Übermittlungen brauchen eine rechtliche Grundlage.** Artikel 22 erlaubt sie in vom Data Office genehmigten Fällen in Länder mit Datenschutzgesetz oder mit entsprechendem Abkommen mit den VAE. Artikel 23 nennt weitere Fälle: ein Vertrag, der den Empfänger auf PDPL-Niveau verpflichtet (Länder ohne D
+- **Die DSFA ist eine eigene Prüfung.** Eine Übermittlung allein löst sie nach Artikel 21 nicht aus, risikoreiche Verarbeitung schon.
+- Support-Anfragen an ein in den USA gehostetes Modell: Der Text kann Identifikatoren enthalten
+- Cloud-Dokumenten-KI für Personalakten: Mitarbeiterdaten werden eventuell außerhalb der VAE verarbeitet
+- Übersetzung von Krankenakten per API: Für Gesundheitsdaten gilt eine eigene Lokalisierungsregel
+- Feintuning eines Cloud-Modells mit Kundendaten: Massenübermittlung, oft mit Kopien und Protokollen im Ausland
+- Nicht jeder KI-Aufruf betrifft personenbezogene Daten. Rein technische Prompts ohne Identifikatoren fallen nicht unter das PDPL. Unternehmens-RAG und kundenseitige Assistenten sind häufige Grenzfälle, prüfen Sie jeden Anwendungsfall.
+- Wie On-Premise-KI Datenresidenz und Souveränität in den VAE unterstützt
+- **On-Premise-Inferenz heißt: Das Modell läuft auf Hardware unter Ihrer Kontrolle in den VAE.** Prompts und Antworten werden dort verarbeitet, statt an einen ausländischen Anbieter zu gehen.
+- **Die Übermittlungsfrage entfällt für diesen Schritt**, solange keine Daten über Telemetrie, Fernwartung, Backups oder Zugriffe aus dem Ausland abfließen. Prüfen Sie jeden dieser Wege.
+- **Üblich sind Open-Weight-Modelle.** Falcon 3, Jais 2, Llama 3.1, Qwen3 und andere laufen auf eigenen Servern mit Werkzeugen wie Ollama, vLLM oder llama.cpp; prüfen Sie, ob Ihre Laufzeit das Modell unterstützt.
+- **Souveränität:** Modelldateien, Konfiguration und Protokolle bleiben auf Systemen unter Ihrer Kontrolle in den VAE.
+- ✅ Prompts und Ausgaben werden in den VAE verarbeitet
+- ✅ Für lokale Inferenz kein Übermittlungsweg nach Artikel 22 oder 23 nötig
+- ✅ Einfachere DSFA, falls nötig: kein ausländischer Empfänger zu bewerten
+- ✅ Datenflüsse lassen sich leichter im Verzeichnis dokumentieren
+- ✅ Audit-Protokolle bleiben auf eigenen Systemen
+- ❌ Hardware im Land oder ein in den VAE gehosteter GPU-Dienst nötig
+- ❌ Der Download der Modellgewichte braucht Internet; danach bei Bedarf abschotten
+- ❌ Ihr Team übernimmt Updates, Überwachung und Sicherheit
+- Cloud-KI vs. On-Premise: PDPL-Vergleich zur Übermittlung
+- Cloud-KI-API im Ausland gegenüber On-Premise-KI in den VAE: Übermittlung, Rechtsweg, Angemessenheit, Vertrag, Protokollort und Befugnisse des Data Office.
+- So unterscheidet sich die PDPL-Lage zwischen einer im Ausland gehosteten Cloud-KI-API und On-Premise-Inferenz in den VAE. Keine Rechtsberatung.
+- Cloud-KI-API (im Ausland)
+- Cloud-KI-API (im Ausland)
+- Ja, der Prompt wird im Ausland verarbeitet
+- Nein, wenn nichts ins Ausland geht
+- PDPL-Übermittlungsregeln?
+- Cloud-KI-API (im Ausland)
+- Durch lokale Inferenz nicht ausgelöst
+- Cloud-KI-API (im Ausland)
+- Angemessenheit (Art. 22) oder Fall nach Art. 23
+- Cloud-KI-API (im Ausland)
+- Verarbeitungs- und Übermittlungsklauseln
+- Nur bei externem Auftragsverarbeiter
+- Cloud-KI-API (im Ausland)
+- Bei risikoreicher Verarbeitung (Art. 21)
+- Gleiche Prüfung (Art. 21)
+- Cloud-KI-API (im Ausland)
+- Oft im Ausland; Bedingungen prüfen
+- Auf Ihren Systemen in den VAE
+- Cloud-KI-API (im Ausland)
+- Gesundheits- oder Bankdaten?
+- Cloud-KI-API (im Ausland)
+- Branchenregeln können den Export verbieten
+- Speicherung in den VAE; Branchenregeln gelten
+- Was Sie vor den Durchführungsverordnungen tun sollten
+- Das Gesetz gilt bereits, diese Schritte müssen nicht warten:
+- **KI-Datenflüsse erfassen:** Welche Prompts, Dateien und Protokolle enthalten Personendaten und in welchem Land werden sie verarbeitet?
+- **Verarbeitungsverzeichnis führen** (Artikel 7 und 8), einschließlich grenzüberschreitender Verarbeitung.
+- **Rechtsgrundlage festlegen.** Regelfall ist die Einwilligung, sofern keine Ausnahme nach Artikel 4 greift; ein allgemeines berechtigtes Interesse gibt es nicht.
+- **Bedarf für einen Datenschutzbeauftragten prüfen** (Artikel 10): risikoreiche neue Technik, systematische Bewertung sensibler Daten oder große Mengen davon.
+- **Meldung von Datenpannen vorbereiten** (Artikel 9). Verletzungen, die Privatsphäre oder Sicherheit beeinträchtigen, sind unverzüglich zu melden; Fristdetails regeln erst die Verordnungen.
+- **Automatisierte Entscheidungen von KI-Agenten prüfen** (Artikel 18) und auf Wunsch menschliche Prüfung ermöglichen.
+- **Prompts und Protokolle minimieren:** Identifikatoren maskieren, Löschfristen setzen, Zugriff beschränken.
+- **Bedingungen der KI-Anbieter prüfen:** Weisungen, kein Training mit Ihren Daten, Unterauftragnehmer, Verarbeitungsregion und Löschung.
+- Optionen für souveräne KI-Bereitstellung in den VAE
+- Praktische Wege, KI innerhalb der VAE zu betreiben:
+- **Option 1: Eigener GPU-Server on-premise.** Stellen Sie einen GPU-Server in Ihr Rechenzentrum in den VAE und betreiben Sie Ollama oder vLLM mit einem Modell wie Falcon3-7B, Llama 3.1 8B oder Qwen3-8B. Ihre Hardware, Ihre Rechtsordnung.
+- **Option 2: Cloud-GPU oder KI-Dienst in den VAE.** Anbieter mit Rechenzentren in den VAE sind unter anderem Core42, Microsoft Azure (UAE North) und AWS (Middle East, UAE). Lassen Sie schriftlich bestätigen, wo Prompts, Protokolle und Backups verarbeitet werden und wer Zugriff hat; manche Modelldiens
+- **Option 3: Abgeschottetes On-Premise-System.** Modellgewichte einmal einbringen, dann ohne ausgehendes Internet betreiben. Siehe [On-Prem Air-Gapped Local LLM](/de/local-llms/on-prem-air-gapped-local-llm).
+- **Option 4: Lokale Inferenz, Feintuning in der Cloud.** Mit anonymisierten oder synthetischen Daten in der Cloud trainieren, Gewichte lokal betreiben. Prüfen Sie, ob die Daten wirklich anonym sind.
+- **Modelle zum Prüfen:** Falcon 3 (1B bis 10B, TII Abu Dhabi, Falcon-LLM-Lizenz), Jais 2 (8B und 70B, Arabisch-Englisch, MBZUAI, Inception und Cerebras, Apache 2.0), Llama 3.1 (Meta, Llama 3.1 Community License) und Qwen3 (Apache 2.0). Neuere Versionen auf den Modellkarten prüfen.
+- **Das föderale PDPL gilt nicht für Freizonenunternehmen mit eigenem Datenschutzrecht.** DIFC und ADGM haben solches Recht, andere Freizonen in der Regel nicht.
+- **DIFC:** Data Protection Law Nr. 5 von 2020, geändert durch Amendment Law Nr. 1 von 2025 (in Kraft seit 15. Juli 2025). Übermittlungen aus dem DIFC verlangen, soweit das Gesetz es vorsieht, eine dokumentierte Angemessenheitsprüfung; Betroffene können vor den DIFC-Gerichten klagen. Regulation 10 erg
+- **ADGM:** Data Protection Regulations 2021, eng an die DSGVO angelehnt. Sie kennen das berechtigte Interesse als Rechtsgrundlage, das föderale PDPL nicht.
+- **Konzerne mit mehreren Gesellschaften** müssen jede ihrem Regime zuordnen. Bei KI-Dokumentenabläufen kann schon das Verschieben von Dateien zwischen Festlandgesellschaft und DIFC- oder ADGM-Einheit eine regulierte Übermittlung sein.
+- DIFC: Data Protection Law Nr. 5 von 2020, 2025 geändert; Regulation 10 für autonome Systeme
+- ADGM: Data Protection Regulations 2021 mit berechtigtem Interesse
+- Föderales PDPL: nimmt Freizonenunternehmen mit eigenem Datenschutzrecht aus
+- Konzerne: jede juristische Person einzeln zuordnen
+- Hardware in der Zone oder im Land hilft bei der Residenz, ersetzt aber keine Pflichten
+- Branchenregeln für KI-Daten in den VAE
+- Das PDPL deckt nicht alles ab. Artikel 2 nimmt Regierungsdaten und Behörden, Sicherheits- und Justizdaten sowie Gesundheits-, Bank- und Kreditdaten mit eigenem Recht aus:
+- **Banken und Finanzen:** Die Verbraucherschutzstandards der Zentralbank verlangen von lizenzierten Finanzinstituten, Verbraucher- und Transaktionsdaten in den VAE zu halten. Am 25. Februar 2026 kündigten Zentralbank und Core42 eine souveräne Finanz-Cloud-Infrastruktur an. DIFC-Firmen unterliegen DIF
+- **Gesundheit:** Das Bundesgesetz Nr. 2 von 2019 (Artikel 13) untersagt, Gesundheitsdaten aus Leistungen in den VAE im Ausland zu speichern oder zu verarbeiten, mit per Ministerbeschluss festgelegten Ausnahmen. Abu Dhabi (ADHICS) und Dubai (DHA) haben eigene Standards.
+- **Regierung und öffentlicher Sektor:** außerhalb des PDPL; maßgeblich sind die Daten- und Sicherheitsregeln der jeweiligen Bundes- oder Emiratsbehörde.
+- **Telekommunikation:** Telekomregulierung gilt neben dem PDPL für personenbezogene Daten.
+- Dieser Überblick dient der Information. Branchenregeln ändern sich und haben Ausnahmen; lassen Sie sie von einer in den VAE qualifizierten Rechtsberatung prüfen.
+- Sind die Durchführungsverordnungen zum UAE PDPL erlassen?
+- Bei der letzten Aktualisierung dieser Seite nicht. Artikel 28 sah sie binnen sechs Monaten nach Verkündung vor, und mehrere Quellen, die Ende 2026 das offizielle Gesetzesportal prüften, fanden keine. Einige Websites behaupten das Gegenteil. Prüfen Sie das Portal oder fragen Sie eine Rechtsberatung, 
+- Es teilt Konzepte mit der DSGVO, unterscheidet sich aber. Regelfall ist die Einwilligung mit aufgezählten Ausnahmen, aber ohne allgemeines berechtigtes Interesse; viele Details warten auf die Verordnungen; ein föderaler Bußgeldkatalog ist nicht veröffentlicht. DIFC- und ADGM-Recht stehen der DSGVO n
+- Schreibt das UAE PDPL Datenlokalisierung vor?
+- Nicht allgemein. Es regelt Übermittlungen ins Ausland nach Artikel 22 und 23. Eigene Regeln verlangen aber Speicherung in den VAE, etwa für Gesundheitsdaten und für Verbraucherdaten bei Lizenznehmern der Zentralbank.
+- Wie unterstützt On-Premise-KI die Anforderungen an die Datenresidenz in den VAE?
+- Prompts, Ausgaben und Protokolle werden auf Hardware in den VAE verarbeitet und gespeichert, sodass kein ausländischer KI-Anbieter sie erhält. Das stützt Residenzregeln und vermeidet eine PDPL-Übermittlung bei der Inferenz, sofern auch Telemetrie, Backups und Fernzugriff im Land bleiben.
+- Welche Strafen drohen bei Verstößen gegen das UAE PDPL?
+- Artikel 26 überlässt Verstöße und Verwaltungsstrafen einem Kabinettsbeschluss, der bei der letzten Aktualisierung nicht veröffentlicht war. Seien Sie vorsichtig mit online genannten Beträgen zum föderalen Gesetz. DIFC und ADGM haben eigene Sanktionsregeln.
+- Bin ich mit lokaler KI automatisch PDPL-konform?
+- Nein. Sie vermeidet nur die Übermittlung bei der Inferenz. Sie brauchen weiterhin Rechtsgrundlage, Verzeichnis, Sicherheitsmaßnahmen, Verfahren für Betroffenenrechte und bei risikoreicher Verarbeitung eine DSFA.
+- Es ist die föderale Datenschutzaufsicht nach Federal Decree-Law Nr. 44 von 2021. Im Juni 2026 billigte das Kabinett den Übergang in die neue Behörde für künstliche Intelligenz und Daten. Verfolgen Sie dort Verordnungen und Leitlinien.
+- Gilt das UAE PDPL für uns, wenn wir außerhalb der VAE sitzen?
+- Das kann sein. Artikel 2 erfasst Verantwortliche und Auftragsverarbeiter außerhalb der VAE, die Daten von Personen in den VAE verarbeiten, sowie solche in den VAE, die Daten von Personen im In- oder Ausland verarbeiten. Die Ausnahmen des Artikels 2 gelten weiter.
+- Wie führe ich eine DSFA für ein KI-Projekt nach dem UAE PDPL durch?
+- Nach Artikel 21 vor der Verarbeitung, wenn neue Technik ein hohes Risiko schafft, etwa bei systematischer automatisierter Bewertung mit rechtlichen oder erheblichen Folgen oder großen Mengen sensibler Daten. Dokumentieren Sie Verarbeitung und Zweck, Erforderlichkeit, Risiken und Gegenmaßnahmen, bete
+- Brauche ich nach dem PDPL einen Auftragsverarbeitungsvertrag mit meinem Cloud-KI-Anbieter?
+- Praktisch ja. Artikel 8 verlangt, dass der Auftragsverarbeiter nach Weisung und Verträgen handelt, die Umfang, Zweck und Datenarten festlegen. Gehen Daten ins Ausland, brauchen Sie zusätzlich einen Weg nach Artikel 22 oder 23; der Vertrag genügt dafür nur in den Fällen, die Artikel 23 zulässt.
+- Was gilt nach dem UAE PDPL als sensibles personenbezogenes Datum?
+- Daten, die direkt oder indirekt Familie, ethnische Herkunft, politische oder weltanschauliche Ansichten, religiöse Überzeugungen, Vorstrafen, biometrische Merkmale oder die Gesundheit offenlegen, einschließlich körperlichem, psychischem, genetischem oder sexuellem Zustand und erhaltener Versorgung.
+- Was sollte ein Unternehmen in den VAE vor dem Senden von Daten an eine in den USA gehostete LLM-API prüfen?
+- Ob der Prompt personenbezogene oder sensible Daten enthält, welcher Weg nach Artikel 22 oder 23 greift, ob Branchenregeln den Export verbieten, wo Protokolle liegen, ob mit den Daten trainiert wird und ob Maskierung oder ein in den VAE gehostetes Modell die Übermittlung vermeidet.
+- Was unterscheidet Festland-PDPL, DIFC-Recht und ADGM-Recht?
+- Festland- und die meisten Freizonenunternehmen folgen dem föderalen PDPL. DIFC-Einheiten folgen dem DIFC Data Protection Law Nr. 5 von 2020 in geänderter Fassung, ADGM-Einheiten den ADGM Data Protection Regulations 2021. Konzerne ordnen jede Gesellschaft einzeln zu.
+- Welche Open-Weight-Modelle eignen sich für souveräne Bereitstellungen in den VAE?
+- Kandidaten sind Falcon 3 (TII, Abu Dhabi), Jais 2 (Arabisch-Englisch, 8B und 70B), Llama 3.1 und Qwen3. Die Lizenzen unterscheiden sich, lesen Sie jede Modellkarte. PromptQuorum hat diese Modelle nicht für den PDPL-Einsatz getestet. Siehe unseren [Leitfaden zu arabischen lokalen LLMs](/de/local-llms
+- [Compliance für Unternehmen: DSGVO, HIPAA, SOC2 und KI-Regeln](/de/local-llms/enterprise-compliance-local-llms): Vergleich mit internationalen Regelwerken
+- [On-Prem Air-Gapped Local LLM](/de/local-llms/on-prem-air-gapped-local-llm): Offline-Betrieb für eingestufte oder regulierte Daten
+- [Arabische lokale LLMs: Jais, Falcon und KI on-premise](/de/local-llms/best-arabic-local-llms-2026): Modelle für Arabisch
+- [Checkliste Sicherheit und Datenschutz für lokale LLMs](/de/local-llms/local-llm-security-privacy-checklist): Prüfliste
+- [Warum Unternehmen lokale LLMs nutzen](/de/local-llms/why-enterprises-use-local-llms): Geschäfts- und Compliance-Argumente
+- [Federal Decree-Law Nr. 45 von 2021, offizielles Gesetzesportal](https://uaelegislation.gov.ae/en/legislations/1972)
+- [Regierungsportal der VAE: Datenschutzgesetze](https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws)
+- [Federal Decree-Law Nr. 45 von 2021, englischer Text (Kopie Lexis Middle East)](https://privacyarabia.com/wp-content/uploads/2022/08/Decree-Law-45-2021-Data-Protection-Law-English.pdf)
+- [Kabinett der VAE: Behörde für künstliche Intelligenz und Daten](https://uaecabinet.ae/en/news/mohammed-bin-rashid-approves-establishing-artificial-intelligence-and-data-authority)
+- [Rulebook der Zentralbank: Schutz von Verbraucherdaten](https://rulebook.centralbank.ae/en/rulebook/article-6-protection-consumer-data-and-assets)
+- [The National: Souveräne Finanz-Cloud von Zentralbank und Core42 (25. Februar 2026)](https://www.thenationalnews.com/business/banking/2026/02/25/uae-central-bank-and-core42-to-develop-sovereign-financial-cloud-infrastructure/)
+- [Global Compliance News: Übermittlung von Gesundheitsdaten der VAE](https://www.globalcompliancenews.com/2021/07/21/united-arab-emirates-health-data-law-permitted-transfers-of-health-data-06072021/)
+- [Bird & Bird: Änderungen am DIFC-Datenschutzgesetz](https://www.twobirds.com/en/insights/2025/united-arab-emirates/difc-enacts-amendments-to-data-protection-law)
+- [AGORA: Text der DIFC Regulation 10](https://agora.eto.tech/instrument/1773)
+- [ADGM Office of Data Protection: Leitlinien](https://adgm.com/operating-in-adgm/office-of-data-protection/guidance)
+- [Securiti: Überblick zum UAE PDPL](https://securiti.ai/uae-personal-data-protection-law/)
+- Modellkarten: [Jais 2](https://huggingface.co/inceptionai/Jais-2-8B-Chat), [Falcon 3](https://huggingface.co/tiiuae/Falcon3-7B-Instruct), [Llama 3.1](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct), [Qwen3](https://huggingface.co/Qwen/Qwen3-8B)
+- Optionen für souveräne KI-Bereitstellung nach UAE PDPL
+- Eigener GPU-Server on-premise
+- GPU-Server im Rechenzentrum in den VAE mit Open-Weight-Modellen.
+- Anbieter mit Rechenzentren in den VAE; Verarbeitungsort bestätigen lassen.
+- Abgeschottetes On-Premise-System
+- Gewichte einmal einbringen, danach kein ausgehendes Internet.
+- Hybrid: lokale Inferenz + Cloud-Feintuning
+- Mit anonymisierten Daten trainieren, Gewichte lokal betreiben.
+- UAE PDPL: estado de los reglamentos ejecutivos (2026), soberanía de datos e IA on-premise
+- UAE PDPL 2026: estado de los reglamentos e IA on-premise
+- Los reglamentos ejecutivos de la UAE PDPL siguen sin publicarse (2026). Qué se aplica ya, reglas de transferencia y cómo la IA local mantiene los datos.
+- La ley de protección de datos de los Emiratos Árabes Unidos (Decreto-Ley Federal n.º 45 de 2021, PDPL) limita cuándo pueden salir datos personales del país. Una API de IA en la nube alojada en el extranjero es una transferencia cuando el prompt contiene datos personales. Ejecutar IA en tus propios e
+- Responsables de TI, DPO y responsables de cumplimiento de organizaciones de los EAU que adoptan IA
+- **La UAE PDPL (Decreto-Ley Federal n.º 45 de 2021) está en vigor desde el 2 de enero de 2022, pero sus reglamentos ejecutivos no se habían publicado en la última actualización de esta página, así que el plazo de adaptación de seis meses del artículo 29 no ha empezado. La ley limita las transferencia
+- ¿Cómo ayuda la IA local a cumplir la UAE PDPL?
+- Cuando la inferencia se ejecuta en hardware en los EAU y nadie en el extranjero recibe ni accede a los datos, el prompt no es una transferencia transfronteriza según la PDPL, así que ese paso no necesita una vía de los artículos 22 o 23. El resto de obligaciones sigue vigente.
+- En vigor desde el 2 de enero de 2022; reglamentos ejecutivos sin publicar
+- Transferir al extranjero exige una vía del artículo 22 o 23
+- IA en la nube extranjera: un prompt con datos personales es una transferencia
+- IA on-premise: sin transferencia en la inferencia; lo demás sigue igual
+- Fuera de la PDPL federal: DIFC, ADGM y varias categorías de datos
+- Salud y banca: reglas propias de almacenamiento en los EAU
+- UAE PDPL: ley, regulador y estado
+- Cómo la IA en la nube crea riesgo de transferencia
+- Cómo la IA on-premise apoya la residencia
+- Comparación nube vs. on-premise
+- Qué hacer antes de los reglamentos
+- Opciones de despliegue soberano
+- DIFC y ADGM: zonas francas
+- Normas sectoriales en los EAU
+- **UAE PDPL:** Decreto-Ley Federal n.º 45 de 2021, en vigor desde el 2 de enero de 2022. Regulador: la UAE Data Office, que pasa a la Autoridad de Inteligencia Artificial y Datos aprobada el 14 de junio de 2026.
+- **Las transferencias al extranjero** van a países con protección adecuada (artículo 22) o se apoyan en un supuesto del artículo 23, como un contrato vinculante o el consentimiento expreso. No hemos encontrado ninguna lista de adecuación publicada.
+- **Reglamentos ejecutivos: aún sin publicar.** El plazo de seis meses (artículo 29) empieza solo cuando se dicten, y las sanciones requieren una decisión aparte del Gabinete.
+- **Evaluación de impacto (artículo 21):** obligatoria antes de tratamientos de alto riesgo, como perfiles automatizados con efectos legales o graves, o grandes volúmenes de datos sensibles.
+- **Decisiones automatizadas (artículo 18):** la persona puede oponerse a decisiones con efectos legales o graves, con excepciones, y pedir revisión humana.
+- **IA on-premise:** la inferencia ocurre en los EAU y el prompt no sale. Sigues necesitando base legal, seguridad y gestión de derechos.
+- **DIFC** (Ley de Protección de Datos n.º 5 de 2020, modificada en 2025) y **ADGM** tienen regímenes propios.
+- **Sectores:** los datos de salud se rigen por la Ley Federal n.º 2 de 2019 y los bancarios por normas del Banco Central; ambos apuntan al almacenamiento en los EAU.
+- *No es asesoramiento legal. Consulta a un abogado cualificado en los EAU o a tu DPO.*
+- La inferencia de IA on-premise en los EAU evita enviar datos personales al extranjero en ese paso, que es donde se aplicarían las reglas de transferencia de la UAE PDPL.
+- La ley de los EAU limita enviar datos personales a otros países. Si tu IA funciona en tus equipos en los EAU y nadie desde fuera accede a los datos, el prompt se queda en el país.
+- UAE PDPL: ley, regulador y estado
+- **La ley de protección de datos de los EAU (PDPL) es el Decreto-Ley Federal n.º 45 de 2021.** Se dictó el 20 de septiembre de 2021 y entró en vigor el 2 de enero de 2022.
+- **Regulador:** el Decreto-Ley Federal n.º 44 de 2021 creó la UAE Data Office. El 14 de junio de 2026 el Gabinete aprobó una nueva Autoridad de Inteligencia Artificial y Datos que la absorbe.
+- **Reglamentos ejecutivos: aún sin publicar.** El artículo 28 los preveía en los seis meses siguientes a la promulgación. Los plazos de notificación, los controles de transferencia y otros detalles quedan para ellos; las sanciones, para una decisión aparte del Gabinete.
+- **Todavía no corre ningún plazo federal de cumplimiento.** El artículo 29 da a responsables y encargados hasta seis meses desde que se dicten los reglamentos, prorrogables una vez por el Gabinete. Algunas webs dicen que ya se dictaron; compruébalo en el portal oficial de legislación.
+- Ley: Decreto-Ley Federal n.º 45 de 2021 de protección de datos personales
+- En vigor: 2 de enero de 2022
+- Regulador: UAE Data Office, en transición a la Autoridad de IA y Datos
+- Reglamentos ejecutivos: aún sin publicar
+- Adaptación: hasta seis meses tras dictarse los reglamentos (artículo 29)
+- Ámbito: responsables y encargados en los EAU, y extranjeros que traten datos de personas dentro de los EAU
+- Cómo las API de IA en la nube crean riesgo de transferencia bajo la PDPL
+- Árbol de decisión de la UAE PDPL: un prompt con datos personales activa las reglas de transferencia si la inferencia ocurre fuera de infraestructura en los EAU.
+- **Al llamar a una API de IA alojada en el extranjero, los datos del prompt salen de los EAU.** La definición de tratamiento transfronterizo de la PDPL incluye transmisión, consulta, visualización y tratamiento fuera del país, aunque no se almacenen.
+- **La transferencia necesita una vía legal.** El artículo 22 la permite, en los casos que apruebe la Data Office, hacia países con ley de protección de datos o con un acuerdo con los EAU. El artículo 23 recoge otros supuestos: contrato que obligue al receptor al nivel de la PDPL (países sin ley de da
+- **La evaluación de impacto es un test aparte.** Una transferencia por sí sola no la activa según el artículo 21; un tratamiento de alto riesgo sí.
+- Enviar consultas de soporte a un modelo alojado en EE. UU.: el texto puede contener identificadores
+- Usar IA documental en la nube con expedientes de RR. HH.: datos de empleados tratados fuera de los EAU
+- Traducir historiales médicos por API: los datos de salud tienen su propia regla de localización
+- Ajustar un modelo en la nube con datos de clientes: transferencia masiva, a menudo con copias y registros fuera
+- No toda llamada de IA trata datos personales. Los prompts puramente técnicos sin identificadores quedan fuera de la PDPL. El RAG empresarial y los asistentes para clientes son casos límite frecuentes: evalúa cada uso.
+- Cómo la IA on-premise apoya la residencia y la soberanía de datos en los EAU
+- **La inferencia on-premise significa que el modelo corre en hardware que controlas dentro de los EAU.** Prompts y respuestas se procesan ahí en lugar de ir a un proveedor extranjero.
+- **La cuestión de la transferencia desaparece en ese paso** mientras no salgan datos por telemetría, soporte remoto, copias de seguridad o accesos desde fuera. Revisa cada vía.
+- **Lo habitual son los modelos de pesos abiertos.** Falcon 3, Jais 2, Llama 3.1, Qwen3 y otros corren en tus servidores con Ollama, vLLM o llama.cpp; comprueba que tu motor admita el modelo.
+- **Soberanía:** archivos del modelo, configuración y registros permanecen en tus sistemas en los EAU.
+- ✅ Prompts y respuestas procesados en los EAU
+- ✅ La inferencia local no necesita vía de los artículos 22 o 23
+- ✅ Evaluación de impacto más simple si toca: sin receptor extranjero
+- ✅ Flujos más fáciles de documentar en el registro
+- ✅ Registros de auditoría en tus propios sistemas
+- ❌ Requiere hardware en el país o un servicio GPU alojado en los EAU
+- ❌ Descargar los pesos necesita internet; aísla después si hace falta
+- ❌ Tu equipo gestiona actualizaciones, supervisión y seguridad
+- IA en la nube vs. on-premise: comparación PDPL de transferencias
+- API de IA en la nube extranjera frente a IA on-premise en los EAU: transferencia, vía legal, adecuación, contrato, ubicación de registros y facultades de la Data Office.
+- Diferencias ante la PDPL entre una API de IA alojada en el extranjero y la inferencia on-premise en los EAU. No es asesoramiento legal.
+- API de IA en la nube (extranjera)
+- ¿Salen los datos de los EAU?
+- API de IA en la nube (extranjera)
+- Sí, el prompt se procesa fuera
+- No, si nada se envía ni se consulta desde fuera
+- ¿Reglas de transferencia?
+- API de IA en la nube (extranjera)
+- Se aplican los artículos 22 y 23
+- La inferencia local no las activa
+- API de IA en la nube (extranjera)
+- Adecuación (art. 22) o supuesto del art. 23
+- ¿Contrato con el proveedor?
+- API de IA en la nube (extranjera)
+- Cláusulas de encargo y de transferencia
+- Solo si interviene un encargado externo
+- API de IA en la nube (extranjera)
+- Si el tratamiento es de alto riesgo (art. 21)
+- ¿Dónde están los registros?
+- API de IA en la nube (extranjera)
+- A menudo fuera; revisa las condiciones
+- En tus sistemas en los EAU
+- ¿Otras obligaciones PDPL?
+- API de IA en la nube (extranjera)
+- ¿Datos de salud o bancarios?
+- API de IA en la nube (extranjera)
+- Normas sectoriales pueden prohibir exportarlos
+- Almacenados en los EAU; rigen las normas sectoriales
+- Qué hacer antes de que lleguen los reglamentos ejecutivos
+- La ley ya está en vigor, así que estos pasos no tienen que esperar:
+- **Mapea los flujos de IA:** qué prompts, archivos y registros contienen datos personales y en qué país se procesan.
+- **Lleva el registro de actividades** de los artículos 7 y 8, incluido el tratamiento transfronterizo.
+- **Fija la base legal.** El consentimiento es la regla salvo excepción del artículo 4; no hay interés legítimo general.
+- **Comprueba si necesitas un DPO** (artículo 10): tecnología nueva de alto riesgo, evaluación sistemática de datos sensibles o grandes volúmenes.
+- **Prepara la notificación de brechas** (artículo 9). Las que perjudiquen la privacidad o la seguridad se comunican de inmediato; los detalles del plazo quedan para los reglamentos.
+- **Revisa las decisiones automatizadas** de los agentes de IA (artículo 18) y ofrece revisión humana si la piden.
+- **Minimiza prompts y registros:** enmascara identificadores, fija plazos de conservación y limita accesos.
+- **Revisa las condiciones de los proveedores:** instrucciones, sin entrenamiento con tus datos, subencargados, región de tratamiento y borrado.
+- Opciones de despliegue de IA soberana en los EAU
+- Estas son las opciones prácticas para ejecutar IA dentro de los EAU:
+- **Opción 1: servidor GPU propio on-premise.** Coloca un servidor GPU en tu centro de datos de los EAU y usa Ollama o vLLM con un modelo como Falcon3-7B, Llama 3.1 8B o Qwen3-8B. Tu hardware, tu jurisdicción.
+- **Opción 2: GPU en la nube o servicio de IA en los EAU.** Core42, Microsoft Azure (UAE North) y AWS (Middle East, UAE) tienen centros de datos allí. Pide por escrito dónde se procesan prompts, registros y copias y quién accede; algunos servicios de modelos desvían peticiones a otras regiones.
+- **Opción 3: sistema on-premise aislado.** Introduce los pesos una vez y trabaja sin salida a internet. Consulta [On-Prem Air-Gapped Local LLM](/es/local-llms/on-prem-air-gapped-local-llm).
+- **Opción 4: inferencia local y ajuste en la nube.** Ajusta con datos anonimizados o sintéticos y despliega los pesos en local. Comprueba que la anonimización sea real.
+- **Modelos a evaluar:** Falcon 3 (1B a 10B, TII Abu Dabi, licencia Falcon LLM), Jais 2 (8B y 70B, árabe-inglés, MBZUAI, Inception y Cerebras, Apache 2.0), Llama 3.1 (Meta, Llama 3.1 Community License) y Qwen3 (Apache 2.0). Mira las fichas por si hay versiones nuevas.
+- **La PDPL federal no se aplica a las empresas de zonas francas sujetas a su propia legislación de datos.** DIFC y ADGM la tienen; otras zonas francas, por lo general, no.
+- **DIFC:** Ley de Protección de Datos n.º 5 de 2020, modificada por la Ley de Enmienda n.º 1 de 2025 (en vigor el 15 de julio de 2025). Las transferencias fuera del DIFC exigen, cuando la ley lo prevé, una evaluación de adecuación documentada, y las personas pueden demandar ante los tribunales del DI
+- **ADGM:** Data Protection Regulations 2021, muy inspiradas en el RGPD. Admiten el interés legítimo como base legal, a diferencia de la PDPL federal.
+- **Los grupos con varias entidades** deben asignar cada una a su régimen. En flujos documentales con IA, mover archivos entre una empresa del territorio y una entidad del DIFC o ADGM puede ser ya una transferencia regulada.
+- DIFC: Ley n.º 5 de 2020, modificada en 2025; Regulation 10 para sistemas autónomos
+- ADGM: Data Protection Regulations 2021, con interés legítimo
+- PDPL federal: excluye a empresas de zona franca con ley de datos propia
+- Grupos: asigna cada entidad jurídica por separado
+- El hardware en la zona o el país ayuda a la residencia, pero no sustituye obligaciones
+- Normas sectoriales de los EAU para datos de IA
+- La PDPL no lo cubre todo. El artículo 2 excluye datos y autoridades gubernamentales, datos de seguridad y justicia, y datos de salud o bancarios y de crédito con legislación propia:
+- **Banca y finanzas:** las normas de protección al consumidor del Banco Central obligan a las entidades autorizadas a conservar en los EAU los datos de consumidores y transacciones. El 25 de febrero de 2026 el Banco Central y Core42 anunciaron una infraestructura de nube financiera soberana. Las firm
+- **Sanidad:** la Ley Federal n.º 2 de 2019 (artículo 13) prohíbe almacenar o tratar en el extranjero datos de salud de servicios prestados en los EAU, con excepciones fijadas por decisión ministerial. Abu Dabi (ADHICS) y Dubái (DHA) añaden sus estándares.
+- **Gobierno y sector público:** fuera de la PDPL; rigen las normas de datos y seguridad de la autoridad federal o del emirato.
+- **Telecomunicaciones:** la regulación del sector se aplica junto a la PDPL en datos personales.
+- Resumen informativo. Las normas sectoriales cambian y tienen excepciones; confírmalas con un abogado cualificado en los EAU.
+- Preguntas frecuentes sobre la UAE PDPL y la IA
+- ¿Se han dictado los reglamentos ejecutivos de la UAE PDPL?
+- No en la última actualización de esta página. El artículo 28 los preveía en los seis meses siguientes a la promulgación, y varias fuentes que revisaron el portal oficial a finales de 2026 no encontraron ninguno. Algunas webs dicen lo contrario. Comprueba el portal o consulta a un abogado antes de fi
+- ¿Se parece la UAE PDPL al RGPD?
+- Comparte conceptos pero es distinta. El consentimiento es la regla, con excepciones tasadas y sin interés legítimo general; muchos detalles esperan a los reglamentos; y no hay baremo federal de sanciones publicado. Las leyes del DIFC y ADGM se acercan más al RGPD.
+- ¿Exige la UAE PDPL localizar los datos?
+- No con carácter general. Regula las transferencias al extranjero en los artículos 22 y 23. Otras normas sí exigen almacenamiento en los EAU, por ejemplo para datos de salud y para datos de consumidores de entidades autorizadas por el Banco Central.
+- ¿Cómo apoya la IA on-premise los requisitos de residencia de datos en los EAU?
+- Prompts, respuestas y registros se procesan y guardan en hardware en los EAU, así que ningún proveedor extranjero los recibe. Eso apoya las reglas de residencia y evita una transferencia PDPL en la inferencia, siempre que telemetría, copias y acceso remoto también se queden en el país.
+- ¿Qué sanciones hay por incumplir la UAE PDPL?
+- El artículo 26 deja infracciones y sanciones a una decisión del Gabinete, no publicada en la última actualización. Desconfía de las cifras que circulan para la ley federal. DIFC y ADGM tienen su propio régimen sancionador.
+- ¿Usar IA local me hace cumplir la PDPL automáticamente?
+- No. Solo evita la transferencia en la inferencia. Sigues necesitando base legal, registro, medidas de seguridad, procedimientos de derechos y, si el riesgo es alto, evaluación de impacto.
+- Es el regulador federal de datos creado por el Decreto-Ley Federal n.º 44 de 2021. En junio de 2026 el Gabinete aprobó su paso a la nueva Autoridad de Inteligencia Artificial y Datos; sigue allí los reglamentos y guías.
+- ¿Se aplica la UAE PDPL si estamos fuera de los EAU?
+- Puede. El artículo 2 cubre a responsables y encargados fuera de los EAU que traten datos de personas dentro del país, y a los de los EAU que traten datos de personas de dentro o de fuera. Siguen las exclusiones del artículo 2.
+- ¿Cómo hago una evaluación de impacto para un proyecto de IA con la UAE PDPL?
+- Según el artículo 21, antes del tratamiento cuando una tecnología nueva genere alto riesgo, como una evaluación automatizada sistemática con efectos legales o graves o grandes volúmenes de datos sensibles. Documenta tratamiento y finalidad, necesidad, riesgos y medidas, implica al DPO y revísala.
+- ¿Necesito un contrato de encargo con mi proveedor de IA en la nube según la PDPL?
+- En la práctica, sí. El artículo 8 exige que el encargado actúe según instrucciones y contratos que fijen alcance, finalidad y tipos de datos. Si los datos salen, necesitas además una vía del artículo 22 o 23; el contrato solo sirve como vía en los casos que permite el artículo 23.
+- ¿Qué son datos personales sensibles en la UAE PDPL?
+- Datos que revelan directa o indirectamente la familia, el origen racial, opiniones políticas o filosóficas, creencias religiosas, antecedentes penales, biometría o salud, incluido el estado físico, mental, genético o sexual y la atención recibida.
+- ¿Qué debe revisar una empresa de los EAU antes de enviar datos a una API de LLM alojada en EE. UU.?
+- Si el prompt contiene datos personales o sensibles, qué vía de los artículos 22 o 23 aplica, si las normas sectoriales prohíben exportarlos, dónde quedan los registros, si se usan para entrenar y si enmascarar o usar un modelo alojado en los EAU evita la transferencia.
+- ¿En qué se diferencian la PDPL federal, la ley del DIFC y la del ADGM?
+- Las empresas del territorio y la mayoría de zonas francas siguen la PDPL federal. Las del DIFC, su Ley n.º 5 de 2020 modificada; las del ADGM, las Data Protection Regulations 2021. Cada grupo asigna sus entidades una a una.
+- ¿Qué modelos de pesos abiertos sirven para un despliegue soberano en los EAU?
+- Candidatos: Falcon 3 (TII, Abu Dabi), Jais 2 (árabe-inglés, 8B y 70B), Llama 3.1 y Qwen3. Las licencias difieren, lee cada ficha. PromptQuorum no ha probado estos modelos para uso bajo la PDPL. Consulta nuestra [guía de LLM locales en árabe](/es/local-llms/best-arabic-local-llms-2026).
+- [Cumplimiento empresarial: RGPD, HIPAA, SOC2 y normas de IA](/es/local-llms/enterprise-compliance-local-llms): Comparación con marcos internacionales
+- [On-Prem Air-Gapped Local LLM](/es/local-llms/on-prem-air-gapped-local-llm): Despliegue sin conexión para datos clasificados o regulados
+- [LLM locales en árabe: Jais, Falcon e IA on-premise](/es/local-llms/best-arabic-local-llms-2026): Modelos en árabe
+- [Lista de seguridad y privacidad para LLM locales](/es/local-llms/local-llm-security-privacy-checklist): Verificaciones
+- [Por qué las empresas usan LLM locales](/es/local-llms/why-enterprises-use-local-llms): Argumentos de negocio y cumplimiento
+- [Decreto-Ley Federal n.º 45 de 2021, portal oficial de legislación](https://uaelegislation.gov.ae/en/legislations/1972)
+- [Portal del Gobierno de los EAU: leyes de protección de datos](https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws)
+- [Decreto-Ley Federal n.º 45 de 2021, texto en inglés (copia de Lexis Middle East)](https://privacyarabia.com/wp-content/uploads/2022/08/Decree-Law-45-2021-Data-Protection-Law-English.pdf)
+- [Gabinete de los EAU: Autoridad de Inteligencia Artificial y Datos](https://uaecabinet.ae/en/news/mohammed-bin-rashid-approves-establishing-artificial-intelligence-and-data-authority)
+- [Rulebook del Banco Central: protección de datos del consumidor](https://rulebook.centralbank.ae/en/rulebook/article-6-protection-consumer-data-and-assets)
+- [The National: nube financiera soberana del Banco Central y Core42 (25 de febrero de 2026)](https://www.thenationalnews.com/business/banking/2026/02/25/uae-central-bank-and-core42-to-develop-sovereign-financial-cloud-infrastructure/)
+- [Global Compliance News: transferencias de datos de salud de los EAU](https://www.globalcompliancenews.com/2021/07/21/united-arab-emirates-health-data-law-permitted-transfers-of-health-data-06072021/)
+- [Bird & Bird: cambios en la ley de datos del DIFC](https://www.twobirds.com/en/insights/2025/united-arab-emirates/difc-enacts-amendments-to-data-protection-law)
+- [AGORA: texto de la Regulation 10 del DIFC](https://agora.eto.tech/instrument/1773)
+- [ADGM Office of Data Protection: guías](https://adgm.com/operating-in-adgm/office-of-data-protection/guidance)
+- [Securiti: resumen de la UAE PDPL](https://securiti.ai/uae-personal-data-protection-law/)
+- Fichas de modelos: [Jais 2](https://huggingface.co/inceptionai/Jais-2-8B-Chat), [Falcon 3](https://huggingface.co/tiiuae/Falcon3-7B-Instruct), [Llama 3.1](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct), [Qwen3](https://huggingface.co/Qwen/Qwen3-8B)
+- Opciones de despliegue de IA soberana bajo la UAE PDPL
+- Servidor GPU propio on-premise
+- Servidor GPU en un centro de datos de los EAU con modelos de pesos abiertos.
+- GPU en la nube en los EAU
+- Proveedor con centros de datos en los EAU; confirma dónde se procesan los datos.
+- Sistema on-premise aislado
+- Pesos introducidos una vez y sin salida a internet.
+- Híbrido: inferencia local + ajuste en la nube
+- Ajustar con datos anonimizados y desplegar los pesos en local.
+- UAE PDPL : où en sont les règlements d\'application (2026), souveraineté des données et IA on-premise
+- UAE PDPL 2026 : règlements d\'application et IA locale
+- Les règlements d\'application de l\'UAE PDPL ne sont pas publiés (2026). Ce qui s\'applique, les règles de transfert et l\'apport de l\'IA locale aux EAU.
+- La loi des Émirats arabes unis sur la protection des données (décret-loi fédéral n° 45 de 2021, PDPL) encadre les transferts de données personnelles hors du pays. Une API d\'IA cloud hébergée à l\'étranger en est un dès que le prompt contient des données personnelles. Faire tourner l\'IA sur site au
+- Responsables IT, DPO et responsables conformité des organisations des EAU qui adoptent l\'IA
+- **L\'UAE PDPL (décret-loi fédéral n° 45 de 2021) est en vigueur depuis le 2 janvier 2022, mais ses règlements d\'application n\'étaient pas publiés à la dernière mise à jour de cette page. Le délai de mise en conformité de six mois de l\'article 29 n\'a donc pas commencé. La loi limite les transfert
+- Comment l\'IA locale aide-t-elle à respecter l\'UAE PDPL ?
+- Lorsque l\'inférence s\'exécute sur du matériel aux EAU et que personne à l\'étranger ne reçoit ni ne consulte les données, le prompt n\'est pas un transfert transfrontalier au sens du PDPL. Aucune voie de transfert des articles 22 ou 23 n\'est alors requise pour cette étape. Les autres obligations 
+- En vigueur depuis le 2 janvier 2022 ; règlements d\'application non publiés
+- Tout transfert à l\'étranger exige une voie de l\'article 22 ou 23
+- IA cloud à l\'étranger : un prompt avec données personnelles est un transfert
+- IA sur site : pas de transfert à l\'inférence ; les autres obligations restent
+- Hors PDPL fédéral : DIFC, ADGM et plusieurs catégories de données
+- Santé et banque : règles propres de conservation aux EAU
+- UAE PDPL : loi, autorité et état
+- Comment l\'IA cloud crée un risque de transfert
+- Comment l\'IA sur site soutient la résidence
+- Comparaison cloud / sur site
+- Que faire avant les règlements
+- Options de déploiement souverain
+- DIFC et ADGM : zones franches
+- Règles sectorielles aux EAU
+- **UAE PDPL :** décret-loi fédéral n° 45 de 2021, en vigueur depuis le 2 janvier 2022. Autorité : l\'UAE Data Office, intégré à l\'Autorité de l\'intelligence artificielle et des données approuvée le 14 juin 2026.
+- **Les transferts à l\'étranger** vont vers des pays offrant une protection adéquate (article 22) ou reposent sur un cas de l\'article 23, comme un contrat contraignant ou un consentement exprès. Nous n\'avons trouvé aucune liste d\'adéquation publiée.
+- **Règlements d\'application : pas encore publiés.** Le délai de six mois (article 29) ne commence qu\'à leur publication, et le barème des sanctions exige une décision distincte du Cabinet.
+- **AIPD (article 21) :** obligatoire avant un traitement à haut risque, par exemple un profilage automatisé aux effets juridiques ou graves, ou de grands volumes de données sensibles.
+- **Décisions automatisées (article 18) :** la personne peut s\'opposer aux décisions aux effets juridiques ou graves, avec des exceptions, et demander un examen humain.
+- **IA sur site :** l\'inférence a lieu aux EAU, le prompt ne part pas à l\'étranger. Base légale, sécurité et droits des personnes restent obligatoires.
+- **DIFC** (loi n° 5 de 2020 sur la protection des données, modifiée en 2025) et **ADGM** ont leurs propres régimes.
+- **Secteurs :** les données de santé relèvent de la loi fédérale n° 2 de 2019 et les données bancaires des règles de la Banque centrale ; les deux orientent vers une conservation aux EAU.
+- *Ceci n\'est pas un conseil juridique. Consultez un juriste qualifié aux EAU ou votre DPO.*
+- Une inférence IA sur site aux EAU évite d\'envoyer des données personnelles à l\'étranger à cette étape, là où s\'appliqueraient les règles de transfert de l\'UAE PDPL.
+- Le droit des EAU limite l\'envoi de données personnelles vers d\'autres pays. Si votre IA tourne sur vos machines aux EAU et que personne à l\'étranger n\'accède aux données, le prompt reste dans le pays.
+- UAE PDPL : loi, autorité de contrôle et état
+- **La loi des EAU sur la protection des données (PDPL) est le décret-loi fédéral n° 45 de 2021.** Publié le 20 septembre 2021, il est entré en vigueur le 2 janvier 2022.
+- **Autorité :** le décret-loi fédéral n° 44 de 2021 a créé l\'UAE Data Office. Le 14 juin 2026, le Cabinet a approuvé une nouvelle Autorité de l\'intelligence artificielle et des données qui reprend ce bureau.
+- **Règlements d\'application : pas encore publiés.** L\'article 28 les prévoyait dans les six mois suivant la promulgation. Délais de notification, conditions de transfert et autres détails leur sont renvoyés ; les sanctions relèvent d\'une décision distincte du Cabinet.
+- **Aucune échéance fédérale de conformité ne court pour l\'instant.** L\'article 29 laisse aux responsables et sous-traitants jusqu\'à six mois après la publication des règlements, délai prorogeable une fois par le Cabinet. Certains sites annoncent leur publication ; vérifiez sur le portail officiel 
+- Loi : décret-loi fédéral n° 45 de 2021 sur la protection des données personnelles
+- En vigueur : 2 janvier 2022
+- Autorité : UAE Data Office, en cours d\'intégration à l\'Autorité de l\'IA et des données
+- Règlements d\'application : pas encore publiés
+- Mise en conformité : jusqu\'à six mois après leur publication (article 29)
+- Champ : responsables et sous-traitants aux EAU, et étrangers traitant les données de personnes présentes aux EAU
+- Comment les API d\'IA cloud créent un risque de transfert sous le PDPL
+- Arbre de décision UAE PDPL : un prompt contenant des données personnelles déclenche les règles de transfert si l\'inférence a lieu hors d\'une infrastructure située aux EAU.
+- **En appelant une API d\'IA cloud hébergée à l\'étranger, les données du prompt quittent les EAU.** La définition PDPL du traitement transfrontalier couvre la transmission, la consultation, l\'affichage et le traitement hors du pays, même sans stockage.
+- **Un transfert exige une voie légale.** L\'article 22 l\'autorise, dans les cas approuvés par le Data Office, vers des pays dotés d\'une loi de protection des données ou liés aux EAU par un accord. L\'article 23 prévoit d\'autres cas : un contrat imposant au destinataire le niveau du PDPL (pays sans
+- **L\'AIPD est un test distinct.** Un transfert seul ne la déclenche pas au titre de l\'article 21 ; un traitement à haut risque, oui.
+- **Exemples concrets de risque :**
+- Envoyer des demandes de support à un modèle hébergé aux États-Unis : le texte peut contenir des identifiants
+- Utiliser une IA documentaire cloud sur des dossiers RH : les données salariés peuvent être traitées hors des EAU
+- Traduire des dossiers médicaux via API : les données de santé ont leur propre règle de localisation
+- Affiner un modèle cloud avec des données clients : transfert massif, souvent avec copies et journaux à l\'étranger
+- Tous les appels d\'IA ne portent pas sur des données personnelles. Les prompts purement techniques sans identifiants sortent du PDPL. Le RAG d\'entreprise et les assistants destinés aux clients sont des cas limites fréquents : évaluez chaque usage.
+- Comment l\'IA sur site soutient la résidence et la souveraineté des données aux EAU
+- **L\'inférence sur site signifie que le modèle tourne sur du matériel que vous contrôlez aux EAU.** Prompts et réponses y sont traités au lieu d\'être envoyés à un fournisseur étranger.
+- **La question du transfert disparaît pour cette étape** tant qu\'aucune donnée ne sort via la télémétrie, l\'assistance à distance, les sauvegardes ou des accès depuis l\'étranger. Vérifiez chacun de ces canaux.
+- **Les modèles à poids ouverts sont la voie habituelle.** Falcon 3, Jais 2, Llama 3.1, Qwen3 et d\'autres s\'exécutent sur vos serveurs avec Ollama, vLLM ou llama.cpp ; vérifiez que votre moteur prend en charge le modèle.
+- **Souveraineté :** fichiers du modèle, configuration et journaux restent sur vos systèmes aux EAU.
+- ✅ Prompts et réponses traités aux EAU
+- ✅ Aucune voie de transfert des articles 22 ou 23 pour l\'inférence locale
+- ✅ AIPD plus simple si requise : aucun destinataire étranger à évaluer
+- ✅ Flux plus faciles à documenter dans le registre
+- ✅ Journaux d\'audit sur vos propres systèmes
+- ❌ Nécessite du matériel dans le pays ou un service GPU hébergé aux EAU
+- ❌ Le téléchargement des poids exige internet ; isolez ensuite si nécessaire
+- ❌ Votre équipe gère mises à jour, supervision et sécurité
+- IA cloud ou sur site : comparaison PDPL des transferts
+- API d\'IA cloud hébergée à l\'étranger contre IA sur site aux EAU : transfert, voie légale, adéquation, contrat, lieu des journaux et pouvoirs du Data Office.
+- Différences de situation PDPL entre une API d\'IA cloud hébergée à l\'étranger et une inférence sur site aux EAU. Ceci n\'est pas un conseil juridique.
+- API d\'IA cloud (à l\'étranger)
+- Les données quittent-elles les EAU ?
+- API d\'IA cloud (à l\'étranger)
+- Oui, le prompt est traité à l\'étranger
+- Non, si rien n\'est envoyé ni consulté hors du pays
+- Règles de transfert PDPL ?
+- API d\'IA cloud (à l\'étranger)
+- Articles 22 et 23 applicables
+- Non déclenchées par l\'inférence locale
+- Voie de transfert requise ?
+- API d\'IA cloud (à l\'étranger)
+- Adéquation (art. 22) ou cas de l\'art. 23
+- Contrat avec le fournisseur ?
+- API d\'IA cloud (à l\'étranger)
+- Clauses de sous-traitance et de transfert
+- Seulement si un sous-traitant externe intervient
+- API d\'IA cloud (à l\'étranger)
+- Si traitement à haut risque (art. 21)
+- API d\'IA cloud (à l\'étranger)
+- Souvent à l\'étranger ; lire les conditions
+- Autres obligations PDPL ?
+- API d\'IA cloud (à l\'étranger)
+- Données de santé ou bancaires ?
+- API d\'IA cloud (à l\'étranger)
+- Des règles sectorielles peuvent interdire l\'export
+- Conservées aux EAU ; règles sectorielles applicables
+- Que faire avant la publication des règlements d\'application
+- La loi est déjà en vigueur ; ces étapes n\'ont pas à attendre :
+- **Cartographiez les flux d\'IA :** quels prompts, fichiers et journaux contiennent des données personnelles, et dans quel pays ils sont traités.
+- **Tenez le registre** prévu aux articles 7 et 8, traitements transfrontaliers compris.
+- **Fixez une base légale.** Le consentement est la règle sauf exception de l\'article 4 ; il n\'existe pas d\'intérêt légitime général.
+- **Vérifiez si un DPO est obligatoire** (article 10) : technologie nouvelle à haut risque, évaluation systématique de données sensibles ou grands volumes.
+- **Préparez la notification des violations** (article 9). Celles qui portent atteinte à la vie privée ou à la sécurité se déclarent immédiatement ; les modalités de délai relèvent des règlements.
+- **Examinez les décisions automatisées** des agents IA (article 18) et prévoyez un examen humain sur demande.
+- **Réduisez prompts et journaux :** masquez les identifiants, fixez des durées de conservation, limitez les accès.
+- **Relisez les conditions des fournisseurs :** instructions, pas d\'entraînement sur vos données, sous-traitants, région de traitement et suppression.
+- Options de déploiement d\'IA souveraine aux EAU
+- Voici les options pratiques pour faire tourner l\'IA à l\'intérieur des EAU :
+- **Option 1 : serveur GPU sur site.** Installez un serveur GPU dans votre centre de données aux EAU et exécutez Ollama ou vLLM avec un modèle tel que Falcon3-7B, Llama 3.1 8B ou Qwen3-8B. Votre matériel, votre juridiction.
+- **Option 2 : GPU cloud ou service d\'IA aux EAU.** Core42, Microsoft Azure (UAE North) et AWS (Middle East, UAE) disposent de centres de données aux EAU. Faites confirmer par écrit où sont traités prompts, journaux et sauvegardes et qui y accède ; certains services de modèles redirigent les requêtes
+- **Option 3 : système sur site isolé (air-gap).** Importez les poids une fois, puis travaillez sans accès sortant. Voir [On-Prem Air-Gapped Local LLM](/fr/local-llms/on-prem-air-gapped-local-llm).
+- **Option 4 : inférence locale, affinage dans le cloud.** Affinez sur des données anonymisées ou synthétiques, puis déployez les poids localement. Vérifiez que l\'anonymisation est réelle.
+- **Modèles à évaluer :** Falcon 3 (1B à 10B, TII Abu Dhabi, licence Falcon LLM), Jais 2 (8B et 70B, arabe-anglais, MBZUAI, Inception et Cerebras, Apache 2.0), Llama 3.1 (Meta, Llama 3.1 Community License) et Qwen3 (Apache 2.0). Consultez les fiches pour les versions plus récentes.
+- **Le PDPL fédéral ne s\'applique pas aux sociétés de zone franche soumises à leur propre législation de protection des données.** C\'est le cas du DIFC et de l\'ADGM, en général pas des autres zones.
+- **DIFC :** loi n° 5 de 2020, modifiée par l\'Amendment Law n° 1 de 2025 (en vigueur le 15 juillet 2025). Les transferts hors DIFC demandent, lorsque la loi le prévoit, une évaluation d\'adéquation documentée, et les personnes peuvent agir devant les tribunaux du DIFC. La Regulation 10 ajoute des obl
+- **ADGM :** Data Protection Regulations 2021, proches du RGPD. Elles admettent l\'intérêt légitime comme base légale, contrairement au PDPL fédéral.
+- **Les groupes à plusieurs entités** doivent rattacher chacune à son régime. Dans les flux documentaires d\'IA, déplacer des fichiers entre une société du territoire et une entité DIFC ou ADGM peut déjà constituer un transfert encadré.
+- DIFC : loi n° 5 de 2020, modifiée en 2025 ; Regulation 10 pour les systèmes autonomes
+- ADGM : Data Protection Regulations 2021, avec l\'intérêt légitime
+- PDPL fédéral : exclut les sociétés de zone franche dotées de leur propre loi
+- Groupes : rattacher chaque entité juridique séparément
+- Du matériel dans la zone ou le pays aide à la résidence sans remplacer les obligations
+- Règles sectorielles des EAU pour les données d\'IA
+- Le PDPL ne couvre pas tout. L\'article 2 exclut les données et autorités publiques, les données de sécurité et de justice, ainsi que les données de santé ou bancaires et de crédit régies par leur propre législation :
+- **Banque et finance :** les normes de protection des consommateurs de la Banque centrale imposent aux établissements agréés de conserver aux EAU les données des consommateurs et des transactions. Le 25 février 2026, la Banque centrale et Core42 ont annoncé une infrastructure cloud financière souvera
+- **Santé :** la loi fédérale n° 2 de 2019 (article 13) interdit de conserver ou traiter à l\'étranger les données de santé issues de soins aux EAU, sauf exceptions fixées par décision ministérielle. Abu Dhabi (ADHICS) et Dubaï (DHA) ajoutent leurs normes.
+- **Secteur public :** hors PDPL ; suivez les règles de données et de sécurité de l\'autorité fédérale ou de l\'émirat concerné.
+- **Télécommunications :** la réglementation télécom s\'applique avec le PDPL pour les données personnelles.
+- Aperçu à titre d\'information. Les règles sectorielles évoluent et comportent des exceptions ; confirmez-les auprès d\'un juriste qualifié aux EAU.
+- Questions fréquentes sur l\'UAE PDPL et la conformité IA
+- Les règlements d\'application de l\'UAE PDPL sont-ils publiés ?
+- Pas à la dernière mise à jour de cette page. L\'article 28 les prévoyait dans les six mois suivant la promulgation, et plusieurs sources ayant consulté le portail officiel fin 2026 n\'en ont trouvé aucun. Certains sites affirment le contraire. Vérifiez le portail ou interrogez un juriste avant de vo
+- L\'UAE PDPL ressemble-t-il au RGPD ?
+- Il en partage des concepts mais diffère. Le consentement est la règle, avec des exceptions listées mais sans intérêt légitime général ; de nombreux détails attendent les règlements ; aucun barème fédéral de sanctions n\'est publié. Les lois du DIFC et de l\'ADGM sont plus proches du RGPD.
+- L\'UAE PDPL impose-t-il la localisation des données ?
+- Pas de façon générale. Il encadre les transferts à l\'étranger aux articles 22 et 23. Des règles distinctes imposent toutefois une conservation aux EAU, par exemple pour les données de santé et les données des consommateurs détenues par les établissements agréés par la Banque centrale.
+- Comment une infrastructure d\'IA sur site soutient-elle les exigences de résidence des données aux EAU ?
+- Prompts, réponses et journaux sont traités et conservés sur du matériel aux EAU ; aucun fournisseur d\'IA étranger ne les reçoit. Cela soutient les règles de résidence et évite un transfert PDPL à l\'inférence, à condition que télémétrie, sauvegardes et accès à distance restent aussi dans le pays.
+- Quelles sanctions en cas de non-respect de l\'UAE PDPL ?
+- L\'article 26 renvoie les infractions et sanctions administratives à une décision du Cabinet, non publiée à la dernière mise à jour. Méfiez-vous des montants cités en ligne pour la loi fédérale. Le DIFC et l\'ADGM ont leurs propres règles de sanction.
+- Une IA locale me rend-elle automatiquement conforme au PDPL ?
+- Non. Elle évite seulement le transfert à l\'inférence. Il faut toujours une base légale, un registre, des mesures de sécurité, des procédures pour les droits des personnes et, en cas de haut risque, une AIPD.
+- Qu\'est-ce que l\'UAE Data Office et que fait-il ?
+- C\'est l\'autorité fédérale de protection des données créée par le décret-loi fédéral n° 44 de 2021. En juin 2026, le Cabinet a approuvé son intégration à la nouvelle Autorité de l\'intelligence artificielle et des données, à suivre pour les règlements et les lignes directrices.
+- L\'UAE PDPL s\'applique-t-il si nous sommes établis hors des EAU ?
+- C\'est possible. L\'article 2 vise les responsables et sous-traitants hors des EAU qui traitent les données de personnes présentes aux EAU, ainsi que ceux des EAU traitant des données de personnes dans le pays ou à l\'étranger. Les exclusions de l\'article 2 demeurent.
+- Comment mener une AIPD pour un projet d\'IA sous l\'UAE PDPL ?
+- Selon l\'article 21, avant le traitement lorsqu\'une technologie nouvelle crée un risque élevé, notamment une évaluation automatisée systématique aux effets juridiques ou graves ou de grands volumes de données sensibles. Documentez le traitement et sa finalité, la nécessité, les risques et les mesur
+- Faut-il un contrat de sous-traitance avec mon fournisseur d\'IA cloud au titre du PDPL ?
+- En pratique oui. L\'article 8 impose au sous-traitant d\'agir selon les instructions et des contrats fixant portée, finalité et types de données. Si les données partent à l\'étranger, il faut en plus une voie des articles 22 ou 23 ; le contrat n\'en constitue une que dans les cas prévus à l\'article
+- Qu\'est-ce qu\'une donnée personnelle sensible selon l\'UAE PDPL ?
+- Une donnée révélant directement ou indirectement la famille, l\'origine raciale, les opinions politiques ou philosophiques, les croyances religieuses, le casier judiciaire, la biométrie ou la santé, y compris l\'état physique, mental, génétique ou sexuel et les soins reçus.
+- Que vérifier avant d\'envoyer des données des EAU à une API de LLM hébergée aux États-Unis ?
+- Si le prompt contient des données personnelles ou sensibles, quelle voie des articles 22 ou 23 s\'applique, si des règles sectorielles interdisent l\'export, où sont conservés les journaux, si les données servent à l\'entraînement et si le masquage ou un modèle hébergé aux EAU évite le transfert.
+- Quelle différence entre le PDPL fédéral, le droit du DIFC et celui de l\'ADGM ?
+- Les sociétés du territoire et la plupart des zones franches suivent le PDPL fédéral. Les entités du DIFC suivent sa loi n° 5 de 2020 modifiée, celles de l\'ADGM les Data Protection Regulations 2021. Un groupe rattache chaque entité séparément.
+- Quels modèles à poids ouverts pour un déploiement souverain aux EAU ?
+- Parmi les candidats : Falcon 3 (TII, Abu Dhabi), Jais 2 (arabe-anglais, 8B et 70B), Llama 3.1 et Qwen3. Les licences diffèrent, lisez chaque fiche. PromptQuorum n\'a pas testé ces modèles pour un usage PDPL. Voir notre [guide des LLM locaux arabes](/fr/local-llms/best-arabic-local-llms-2026).
+- [Conformité en entreprise : RGPD, HIPAA, SOC2 et règles sur l\'IA](/fr/local-llms/enterprise-compliance-local-llms): Comparaison avec les cadres internationaux
+- [On-Prem Air-Gapped Local LLM](/fr/local-llms/on-prem-air-gapped-local-llm): Déploiement hors ligne pour données classifiées ou réglementées
+- [LLM locaux arabes : Jais, Falcon et IA sur site](/fr/local-llms/best-arabic-local-llms-2026): Modèles en arabe
+- [Liste de contrôle sécurité et confidentialité des LLM locaux](/fr/local-llms/local-llm-security-privacy-checklist): Vérifications
+- [Pourquoi les entreprises utilisent des LLM locaux](/fr/local-llms/why-enterprises-use-local-llms): Arguments métier et conformité
+- [Décret-loi fédéral n° 45 de 2021, portail officiel de la législation](https://uaelegislation.gov.ae/en/legislations/1972)
+- [Portail du gouvernement des EAU : lois sur la protection des données](https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws)
+- [Décret-loi fédéral n° 45 de 2021, texte anglais (copie Lexis Middle East)](https://privacyarabia.com/wp-content/uploads/2022/08/Decree-Law-45-2021-Data-Protection-Law-English.pdf)
+- [Cabinet des EAU : Autorité de l\'intelligence artificielle et des données](https://uaecabinet.ae/en/news/mohammed-bin-rashid-approves-establishing-artificial-intelligence-and-data-authority)
+- [Rulebook de la Banque centrale : protection des données des consommateurs](https://rulebook.centralbank.ae/en/rulebook/article-6-protection-consumer-data-and-assets)
+- [The National : cloud financier souverain de la Banque centrale et Core42 (25 février 2026)](https://www.thenationalnews.com/business/banking/2026/02/25/uae-central-bank-and-core42-to-develop-sovereign-financial-cloud-infrastructure/)
+- [Global Compliance News : transferts de données de santé des EAU](https://www.globalcompliancenews.com/2021/07/21/united-arab-emirates-health-data-law-permitted-transfers-of-health-data-06072021/)
+- [Bird & Bird : modifications de la loi du DIFC](https://www.twobirds.com/en/insights/2025/united-arab-emirates/difc-enacts-amendments-to-data-protection-law)
+- [AGORA : texte de la Regulation 10 du DIFC](https://agora.eto.tech/instrument/1773)
+- [ADGM Office of Data Protection : lignes directrices](https://adgm.com/operating-in-adgm/office-of-data-protection/guidance)
+- [Securiti : présentation de l\'UAE PDPL](https://securiti.ai/uae-personal-data-protection-law/)
+- Fiches de modèles : [Jais 2](https://huggingface.co/inceptionai/Jais-2-8B-Chat), [Falcon 3](https://huggingface.co/tiiuae/Falcon3-7B-Instruct), [Llama 3.1](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct), [Qwen3](https://huggingface.co/Qwen/Qwen3-8B)
+- Options de déploiement d\'IA souveraine sous l\'UAE PDPL
+- Serveur GPU dans un centre de données aux EAU avec des modèles à poids ouverts.
+- Fournisseur avec centres de données aux EAU ; confirmer le lieu de traitement.
+- Poids importés une fois, puis aucun accès internet sortant.
+- Hybride : inférence locale + affinage cloud
+- Affiner sur données anonymisées, déployer les poids localement.
+- UAE PDPL施行規則の状況（2026年）：データ主権とオンプレミスのローカルAI
+- UAE PDPL 2026：施行規則の状況とローカルAI
+- UAE PDPLの施行規則は未公表です（2026年）。現時点で適用される内容、国外移転のルール、ローカルAIがデータを国内に保つ仕組みを解説します。
+- UAEの個人データ保護法（2021年連邦政令法第45号、PDPL）は、個人データを国外へ移転できる場合を定めています。国外でホストされるクラウドAI APIは、プロンプトに個人データが含まれれば国外移転にあたります。UAE国内の自社機器でAIを動かせば、推論時の移転を避けられます。本ガイドは施行規則の状況、移転ルール、導入方法、業種別の規制を扱います。
+- AIを導入するUAE組織のIT責任者、DPO、コンプライアンス担当者
+- **UAE PDPL（2021年連邦政令法第45号）は2022年1月2日から施行されていますが、このページの最終更新時点で施行規則は公表されていませんでした。そのため第29条の6か月の是正期間はまだ始まっていません。同法は国外移転を制限します。UAE国内のオンプレミスAIなら、プロンプトは国外の事業者に送られず国内で処理されます。** *法的助言ではありません。最新の状況はDPOまたはUAEの弁護士にご確認ください。*
+- ローカルAIはUAE PDPLの順守にどう役立ちますか。
+- 推論がUAE国内の機器で行われ、国外の誰もデータを受け取らず閲覧もしなければ、そのプロンプトはPDPL上の国外移転にあたりません。この段階では第22条や第23条の移転根拠は不要です。ほかの義務は引き続き適用されます。
+- 国外のクラウドAI：個人データを含むプロンプトは移転
+- オンプレミスAI：推論時の移転なし。ほかの義務は継続
+- 連邦PDPLの対象外：DIFC、ADGM、一部のデータ区分
+- **UAE PDPL：** 2021年連邦政令法第45号、2022年1月2日施行。規制当局はUAE Data Officeで、2026年6月14日に承認されたAI・データ庁に移管されます。
+- **国外移転**は、十分な保護のある国へ（第22条）、または拘束力のある契約や明示的同意など第23条の場合に基づきます。公表された十分性リストは確認できませんでした。
+- **施行規則：未公表。** 6か月の是正期間（第29条）は公表後に始まり、罰則には別の内閣決定が必要です。
+- **DPIA（第21条）：** 法的または重大な影響のある自動プロファイリングや大量の要配慮データなど、高リスクな処理の前に必要です。
+- **自動化された決定（第18条）：** 法的または重大な影響のある決定には、例外を除き異議を述べ、人による再確認を求められます。
+- **オンプレミスAI：** 推論はUAE内で行われ、プロンプトは国外に出ません。法的根拠、安全管理、本人の権利対応は引き続き必要です。
+- **DIFC**（2020年データ保護法第5号、2025年改正）と**ADGM**は独自の制度を持ちます。
+- **業種：** 医療データは2019年連邦法第2号、銀行データは中央銀行の規則の対象で、いずれもUAE内保管を求める方向です。
+- *法的助言ではありません。UAEの弁護士またはDPOにご相談ください。*
+- UAE国内のオンプレミスでAI推論を行えば、その段階で個人データを国外へ送らずに済みます。UAE PDPLの移転ルールが及ぶのはこの部分です。
+- UAEの法律は個人データの国外送付を制限しています。AIがUAE内の自社機器で動き、国外からデータに触れる人がいなければ、プロンプトは国内にとどまります。
+- **UAEの個人データ保護法（PDPL）は2021年連邦政令法第45号です。** 2021年9月20日に制定され、2022年1月2日に施行されました。
+- **規制当局：** 2021年連邦政令法第44号がUAE Data Officeを設置しました。2026年6月14日、内閣はこれを引き継ぐAI・データ庁の設置を承認しました。
+- **施行規則：未公表。** 第28条は公布から6か月以内の制定を予定していました。通知期限や移転の条件などは施行規則に、罰則は別の内閣決定に委ねられています。
+- **連邦の順守期限はまだ始まっていません。** 第29条は、施行規則の公表から最長6か月の是正期間を管理者と処理者に認め、内閣は一度延長できます。公表済みとするサイトもあるため、公式の法令ポータルで確認してください。
+- 法律：個人データ保護に関する2021年連邦政令法第45号
+- 規制当局：UAE Data Office（AI・データ庁へ移管中）
+- 是正期間：施行規則の公表後、最長6か月（第29条）
+- 適用範囲：UAE内の管理者・処理者、およびUAE内の人のデータを扱う国外事業者
+- クラウドAI APIがPDPL下で移転リスクを生む仕組み
+- UAE PDPLの判断フロー：個人データを含むプロンプトは、推論がUAE国内の基盤の外で行われる場合に移転ルールの対象になります。
+- **国外でホストされるクラウドAI APIを呼び出すと、プロンプト内のデータはUAEを出ます。** PDPLの越境処理の定義は、保存しなくても国外での送信、取得、表示、処理を含みます。
+- **移転には法的根拠が必要です。** 第22条は、Data Officeが承認する場合に、データ保護法のある国やUAEと協定を結ぶ国への移転を認めます。第23条はほかの場合を定めます。データ保護法のない国で受領者にPDPL水準の義務を課す契約、明示的同意、契約や法的請求の必要性、国際司法協力、公益です。詳細な条件は施行規則が定める予定です。
+- **DPIAは別の判断です。** 第21条上、移転だけではDPIAは必須にならず、高リスクな処理で必要になります。
+- 米国でホストされるモデルに問い合わせを送る：本文に識別情報が含まれる可能性
+- 人事ファイルをクラウド文書AIで処理：従業員データが国外で処理される可能性
+- APIで診療記録を翻訳：医療データには独自の国内保管ルール
+- 顧客データでクラウドモデルを追加学習：大量移転で、複製やログが国外に残りがち
+- すべてのAI呼び出しが個人データを含むわけではありません。識別情報のない純粋に技術的なプロンプトはPDPLの対象外です。社内RAGや顧客向けアシスタントは境界事例になりやすいため、用途ごとに評価してください。
+- オンプレミスAIがUAEのデータレジデンシーと主権を支える仕組み
+- **オンプレミス推論とは、UAE内で自社が管理する機器でモデルを動かすことです。** プロンプトと回答はそこで処理され、国外の事業者には送られません。
+- **この段階の移転の問題はなくなります。** ただし、テレメトリー、遠隔サポート、バックアップ、国外からのアクセスでデータが出ないことが条件です。経路ごとに確認してください。
+- **一般的なのはオープンウェイトモデルです。** Falcon 3、Jais 2、Llama 3.1、Qwen3などはOllama、vLLM、llama.cppで自社サーバーに導入できます。利用する実行環境の対応状況を確認してください。
+- **主権：** モデルファイル、設定、ログはUAE内の自社管理システムに残ります。
+- ✅ DPIAが必要な場合も国外の受領者の評価が不要
+- ❌ モデルの重みの取得にはインターネットが必要。必要に応じて後で遮断
+- 国外のクラウドAI APIとUAE内オンプレミスAIの比較：移転、法的根拠、十分性、契約、ログの所在、Data Officeの権限。
+- 国外でホストされるクラウドAI APIと、UAE内のオンプレミス推論で、PDPL上の扱いがどう違うかを示します。法的助言ではありません。
+- 法律はすでに施行されているため、次の対応は待つ必要がありません。
+- **AIのデータの流れを把握：** どのプロンプト、ファイル、ログに個人データがあり、どの国で処理されるか。
+- **処理記録を保持**（第7条・第8条）。越境処理も含めます。
+- **法的根拠を定める。** 第4条の例外がなければ同意が原則で、一般的な正当な利益はありません。
+- **DPOの要否を確認**（第10条）：高リスクの新技術、要配慮データの体系的評価や大量処理。
+- **漏えい対応を準備**（第9条）。プライバシーや安全を害する侵害は直ちに報告が必要で、期限の詳細は施行規則に委ねられています。
+- **AIエージェントの自動決定を点検**（第18条）し、求めがあれば人が再確認できるようにする。
+- **プロンプトとログを最小化：** 識別子のマスク、保存期間の設定、アクセス制限。
+- **事業者の条件を確認：** 指示、自社データを学習に使わないこと、再委託先、処理地域、削除。
+- UAE国内でAIを動かす現実的な方法は次のとおりです。
+- **方法1：自社のオンプレミスGPUサーバー。** UAEのデータセンターにGPUサーバーを置き、OllamaかvLLMでFalcon3-7B、Llama 3.1 8B、Qwen3-8Bなどを動かします。自社の機器、自国の管轄です。
+- **方法2：UAE内のクラウドGPUやAIサービス。** Core42、Microsoft Azure（UAE North）、AWS（Middle East, UAE）が国内にデータセンターを持ちます。プロンプト、ログ、バックアップの処理場所とアクセス者を書面で確認してください。一部のモデルサービスはリクエストを他地域に回します。
+- **方法3：エアギャップのオンプレミス環境。** 重みを一度持ち込み、外部接続なしで運用します。[On-Prem Air-Gapped Local LLM](/ja/local-llms/on-prem-air-gapped-local-llm)を参照してください。
+- **方法4：推論はローカル、追加学習はクラウド。** 匿名化データや合成データで学習し、重みを国内に配置します。匿名化が本物か確認してください。
+- **評価対象のモデル：** Falcon 3（1B〜10B、アブダビのTII、Falcon LLMライセンス）、Jais 2（8Bと70B、アラビア語と英語、MBZUAI・Inception・Cerebras、Apache 2.0）、Llama 3.1（Meta、Llama 3.1 Community License）、Qwen3（Apache 2.0）。新しい版はモデルカードで確認してください。
+- **独自のデータ保護法の対象であるフリーゾーン企業には、連邦PDPLは適用されません。** DIFCとADGMには独自法があり、ほかのゾーンには通常ありません。
+- **DIFC：** 2020年データ保護法第5号。2025年改正法第1号（2025年7月15日施行）で改正されました。法が定める場合、DIFC外への移転には文書化した十分性評価が必要で、個人はDIFC裁判所に訴えられます。Regulation 10は自律型・半自律型システムの義務を加え、多くのAIツールやエージェントが対象になります。
+- **ADGM：** 2021年データ保護規則。GDPRに近く、連邦PDPLにはない正当な利益を法的根拠として認めます。
+- **複数法人のグループ**は法人ごとに制度を特定してください。AIの文書処理では、本土法人とDIFC・ADGM法人の間でファイルを移すだけでも規制対象の移転になり得ます。
+- DIFC：2020年法第5号（2025年改正）、自律型システム向けRegulation 10
+- ADGM：2021年データ保護規則、正当な利益あり
+- 連邦PDPL：独自法を持つフリーゾーン企業は対象外
+- ゾーン内や国内の機器は国内保管に役立つが、義務の代わりにはならない
+- PDPLはすべてを対象にするわけではありません。第2条は政府データと政府機関、治安・司法データ、独自法のある医療データや銀行・信用データを除外します。
+- **銀行・金融：** 中央銀行の消費者保護基準は、認可金融機関に消費者と取引のデータをUAE内で保管するよう求めます。2026年2月25日、中央銀行とCore42は金融向けソブリンクラウド基盤を発表しました。DIFCの企業はDIFCの規則に従います。
+- **医療：** 2019年連邦法第2号（第13条）は、UAEの医療サービスに関する健康データの国外保管・処理を原則禁止し、例外は大臣決定で定められます。アブダビ（ADHICS）とドバイ（DHA）も独自基準を持ちます。
+- **政府・公共部門：** PDPLの対象外で、所管の連邦または首長国当局のデータ・セキュリティ規則に従います。
+- **通信：** 個人データには通信分野の規制がPDPLと併せて適用されます。
+- 情報提供を目的とした概要です。業種別ルールは変わり、例外もあります。UAEの弁護士に確認してください。
+- このページの最終更新時点では未公表です。第28条は公布後6か月以内を予定していましたが、2026年後半に公式法令ポータルを確認した複数の情報源は規則を見つけていません。公表済みとするサイトもあります。日付や決定番号を使う前に、ポータルか弁護士で確認してください。
+- 共通の考え方はありますが異なります。同意が原則で、列挙された例外はあるものの一般的な正当な利益はありません。多くの詳細は施行規則待ちで、連邦の罰則表は未公表です。DIFCとADGMの法はGDPRに近い内容です。
+- UAE PDPLはデータの国内保管を義務付けていますか。
+- 一般的な義務はありません。第22条と第23条で国外移転を規制します。ただし医療データや中央銀行の認可事業者の消費者データなど、別のルールはUAE内保管を求めます。
+- オンプレミスのAI基盤はUAEのデータレジデンシー要件にどう役立ちますか。
+- プロンプト、出力、ログがUAE内の機器で処理・保管され、国外のAI事業者は受け取りません。テレメトリー、バックアップ、遠隔アクセスも国内にとどめれば、レジデンシー要件を支え、推論時のPDPL上の移転も避けられます。
+- 第26条は違反行為と行政罰を内閣決定に委ねており、最終更新時点で決定は公表されていません。ネット上の連邦法の罰金額には注意してください。DIFCとADGMには独自の罰則があります。
+- AIをローカルで動かせば自動的にPDPL順守になりますか。
+- いいえ。避けられるのは推論時の移転だけです。法的根拠、処理記録、安全管理、本人の権利対応、高リスク処理ではDPIAが引き続き必要です。
+- 2021年連邦政令法第44号で設置された連邦のデータ規制当局です。2026年6月、内閣は新しいAI・データ庁への移管を承認しました。施行規則や指針は同庁の発表を確認してください。
+- UAE国外の企業にもUAE PDPLは適用されますか。
+- 適用される場合があります。第2条は、UAE内の人のデータを扱う国外の管理者・処理者と、国内外の人のデータを扱うUAE内の事業者を対象にします。第2条の適用除外は残ります。
+- 第21条により、新技術が高いリスクを生む場合に処理の前に行います。法的・重大な影響のある体系的な自動評価や大量の要配慮データが該当します。処理内容と目的、必要性、リスク、対策を記録し、DPOと連携して見直します。
+- クラウドAI事業者とのデータ処理契約は必要ですか。
+- 実務上は必要です。第8条は、処理者が指示と契約（範囲、目的、データの種類を定めるもの）に従うことを求めます。国外に出る場合は第22条か第23条の根拠も必要で、契約が根拠になるのは第23条が認める場合に限られます。
+- 家族、人種的出自、政治的・哲学的意見、宗教的信条、犯罪歴、生体データ、健康を直接または間接に示すデータです。身体、精神、遺伝、性に関する状態や受けた医療も含まれます。
+- 米国でホストされるLLM APIにデータを送る前に何を確認すべきですか。
+- 個人データや要配慮データの有無、第22条か第23条のどの根拠か、業種規制で持ち出せないか、ログの保存場所、学習利用の有無、マスキングやUAE内のモデルで移転を避けられるかを確認してください。
+- 連邦PDPL、DIFC法、ADGM規則はどう違いますか。
+- 本土と多くのフリーゾーンの企業は連邦PDPL、DIFCの法人は改正後の2020年法第5号、ADGMの法人は2021年データ保護規則に従います。グループは法人ごとに整理します。
+- UAEのソブリン導入に向くオープンウェイトモデルは何ですか。
+- 候補はFalcon 3（アブダビのTII）、Jais 2（アラビア語と英語、8Bと70B）、Llama 3.1、Qwen3です。ライセンスが異なるためモデルカードを確認してください。PromptQuorumはPDPL用途でこれらを検証していません。[アラビア語ローカルLLMガイド](/ja/local-llms/best-arabic-local-llms-2026)も参照してください。
+- [企業コンプライアンス：GDPR、HIPAA、SOC2とAI規制](/ja/local-llms/enterprise-compliance-local-llms): 国際的な枠組みとの比較
+- [On-Prem Air-Gapped Local LLM](/ja/local-llms/on-prem-air-gapped-local-llm): 機密・規制データ向けのオフライン運用
+- [アラビア語ローカルLLM：JaisとFalcon](/ja/local-llms/best-arabic-local-llms-2026): アラビア語モデル
+- [ローカルLLMのセキュリティ・プライバシー点検表](/ja/local-llms/local-llm-security-privacy-checklist): 確認項目
+- [企業がローカルLLMを使う理由](/ja/local-llms/why-enterprises-use-local-llms): 事業面とコンプライアンス面の理由
+- [2021年連邦政令法第45号（公式法令ポータル）](https://uaelegislation.gov.ae/en/legislations/1972)
+- [UAE政府ポータル：データ保護法](https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws)
+- [2021年連邦政令法第45号の英訳（Lexis Middle East版）](https://privacyarabia.com/wp-content/uploads/2022/08/Decree-Law-45-2021-Data-Protection-Law-English.pdf)
+- [UAE内閣：AI・データ庁](https://uaecabinet.ae/en/news/mohammed-bin-rashid-approves-establishing-artificial-intelligence-and-data-authority)
+- [中央銀行ルールブック：消費者データの保護](https://rulebook.centralbank.ae/en/rulebook/article-6-protection-consumer-data-and-assets)
+- [The National：中央銀行とCore42の金融ソブリンクラウド（2026年2月25日）](https://www.thenationalnews.com/business/banking/2026/02/25/uae-central-bank-and-core42-to-develop-sovereign-financial-cloud-infrastructure/)
+- [Global Compliance News：UAEの医療データ移転](https://www.globalcompliancenews.com/2021/07/21/united-arab-emirates-health-data-law-permitted-transfers-of-health-data-06072021/)
+- [Bird & Bird：DIFCデータ保護法の改正](https://www.twobirds.com/en/insights/2025/united-arab-emirates/difc-enacts-amendments-to-data-protection-law)
+- [AGORA：DIFC Regulation 10の条文](https://agora.eto.tech/instrument/1773)
+- [ADGMデータ保護局：指針](https://adgm.com/operating-in-adgm/office-of-data-protection/guidance)
+- [Securiti：UAE PDPLの概要](https://securiti.ai/uae-personal-data-protection-law/)
+- モデルカード: [Jais 2](https://huggingface.co/inceptionai/Jais-2-8B-Chat), [Falcon 3](https://huggingface.co/tiiuae/Falcon3-7B-Instruct), [Llama 3.1](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct), [Qwen3](https://huggingface.co/Qwen/Qwen3-8B)
+- UAEのデータセンターのGPUサーバーでオープンウェイトモデルを実行。
+- UAEにデータセンターを持つ事業者。処理場所を確認。
+- UAE PDPL: situação dos regulamentos executivos (2026), soberania de dados e IA on-premise
+- UAE PDPL 2026: situação dos regulamentos e IA on-premise
+- Os regulamentos executivos do UAE PDPL ainda não foram publicados (2026). O que já vale, as regras de transferência e como a IA local retém os dados.
+- A lei de proteção de dados dos Emirados Árabes Unidos (Decreto-Lei Federal nº 45 de 2021, PDPL) limita quando dados pessoais podem sair do país. Uma API de IA em nuvem hospedada no exterior é uma transferência quando o prompt contém dados pessoais. Rodar IA em equipamentos próprios nos EAU evita ess
+- Líderes de TI, DPOs e responsáveis por conformidade de organizações dos EAU que adotam IA
+- **O UAE PDPL (Decreto-Lei Federal nº 45 de 2021) está em vigor desde 2 de janeiro de 2022, mas os regulamentos executivos não haviam sido publicados na última atualização desta página, então o prazo de adequação de seis meses do artigo 29 não começou. A lei limita transferências para o exterior; com
+- Como a IA local ajuda a cumprir o UAE PDPL?
+- Quando a inferência roda em hardware nos EAU e ninguém no exterior recebe ou acessa os dados, o prompt não é uma transferência internacional pelo PDPL, e essa etapa não exige uma via dos artigos 22 ou 23. As demais obrigações continuam valendo.
+- Em vigor desde 2 de janeiro de 2022; regulamentos executivos não publicados
+- Transferir para o exterior exige uma via do artigo 22 ou 23
+- IA em nuvem no exterior: prompt com dados pessoais é transferência
+- IA on-premise: sem transferência na inferência; o resto continua
+- Fora do PDPL federal: DIFC, ADGM e várias categorias de dados
+- Saúde e bancos: regras próprias de armazenamento nos EAU
+- UAE PDPL: lei, regulador e situação
+- Como a IA em nuvem cria risco de transferência
+- Como a IA on-premise apoia a residência
+- Comparação nuvem vs. on-premise
+- O que fazer antes dos regulamentos
+- Opções de implantação soberana
+- DIFC e ADGM: zonas francas
+- **UAE PDPL:** Decreto-Lei Federal nº 45 de 2021, em vigor desde 2 de janeiro de 2022. Regulador: o UAE Data Office, que passa à Autoridade de Inteligência Artificial e Dados aprovada em 14 de junho de 2026.
+- **Transferências para o exterior** vão para países com proteção adequada (artigo 22) ou se apoiam em uma hipótese do artigo 23, como contrato vinculante ou consentimento expresso. Não encontramos lista de adequação publicada.
+- **Regulamentos executivos: ainda não publicados.** O prazo de seis meses (artigo 29) só começa quando forem editados, e as sanções dependem de decisão separada do Gabinete.
+- **Avaliação de impacto (artigo 21):** obrigatória antes de tratamentos de alto risco, como perfilamento automatizado com efeitos jurídicos ou graves, ou grandes volumes de dados sensíveis.
+- **Decisões automatizadas (artigo 18):** o titular pode se opor a decisões com efeitos jurídicos ou graves, com exceções, e pedir revisão humana.
+- **IA on-premise:** a inferência ocorre nos EAU e o prompt não sai. Base legal, segurança e direitos dos titulares continuam necessários.
+- **DIFC** (Lei de Proteção de Dados nº 5 de 2020, alterada em 2025) e **ADGM** têm regimes próprios.
+- **Setores:** dados de saúde seguem a Lei Federal nº 2 de 2019 e dados bancários as regras do Banco Central; ambos apontam para armazenamento nos EAU.
+- *Isto não é orientação jurídica. Consulte um advogado qualificado nos EAU ou seu DPO.*
+- A inferência de IA on-premise nos EAU evita enviar dados pessoais ao exterior nessa etapa, onde se aplicariam as regras de transferência do UAE PDPL.
+- A lei dos EAU limita o envio de dados pessoais a outros países. Se sua IA roda em máquinas suas nos EAU e ninguém de fora acessa os dados, o prompt fica no país.
+- UAE PDPL: lei, regulador e situação
+- **A lei de proteção de dados dos EAU (PDPL) é o Decreto-Lei Federal nº 45 de 2021.** Foi editado em 20 de setembro de 2021 e entrou em vigor em 2 de janeiro de 2022.
+- **Regulador:** o Decreto-Lei Federal nº 44 de 2021 criou o UAE Data Office. Em 14 de junho de 2026 o Gabinete aprovou uma nova Autoridade de Inteligência Artificial e Dados que o incorpora.
+- **Regulamentos executivos: ainda não publicados.** O artigo 28 os previa em até seis meses da promulgação. Prazos de notificação, controles de transferência e outros detalhes ficam para eles; as sanções, para uma decisão separada do Gabinete.
+- **Ainda não corre nenhum prazo federal de adequação.** O artigo 29 dá a controladores e operadores até seis meses após a edição dos regulamentos, prorrogáveis uma vez pelo Gabinete. Alguns sites dizem que já saíram; confira no portal oficial de legislação.
+- Lei: Decreto-Lei Federal nº 45 de 2021 de proteção de dados pessoais
+- Em vigor: 2 de janeiro de 2022
+- Regulador: UAE Data Office, em transição para a Autoridade de IA e Dados
+- Regulamentos executivos: ainda não publicados
+- Adequação: até seis meses após a edição dos regulamentos (artigo 29)
+- Alcance: controladores e operadores nos EAU e estrangeiros que tratem dados de pessoas dentro dos EAU
+- Como APIs de IA em nuvem criam risco de transferência sob o PDPL
+- Árvore de decisão do UAE PDPL: um prompt com dados pessoais aciona as regras de transferência se a inferência ocorre fora de infraestrutura nos EAU.
+- **Ao chamar uma API de IA hospedada no exterior, os dados do prompt saem dos EAU.** A definição de tratamento transfronteiriço do PDPL inclui transmissão, consulta, exibição e tratamento fora do país, mesmo sem armazenamento.
+- **A transferência precisa de uma via legal.** O artigo 22 a permite, nos casos aprovados pelo Data Office, para países com lei de proteção de dados ou com acordo com os EAU. O artigo 23 traz outras hipóteses: contrato que obrigue o destinatário ao nível do PDPL (países sem lei de dados), consentimen
+- **A avaliação de impacto é um teste à parte.** A transferência sozinha não a aciona pelo artigo 21; o tratamento de alto risco, sim.
+- Enviar chamados de suporte a um modelo hospedado nos EUA: o texto pode conter identificadores
+- Usar IA documental em nuvem em arquivos de RH: dados de funcionários tratados fora dos EAU
+- Traduzir prontuários por API: dados de saúde têm regra própria de localização
+- Fazer fine-tuning em nuvem com dados de clientes: transferência em massa, muitas vezes com cópias e logs fora
+- Nem toda chamada de IA envolve dados pessoais. Prompts puramente técnicos, sem identificadores, ficam fora do PDPL. RAG corporativo e assistentes para clientes são casos limítrofes frequentes: avalie cada uso.
+- Como a IA on-premise apoia a residência e a soberania de dados nos EAU
+- **Inferência on-premise significa que o modelo roda em hardware sob seu controle dentro dos EAU.** Prompts e respostas são processados ali, sem ir a um fornecedor estrangeiro.
+- **A questão da transferência desaparece nessa etapa** desde que nada saia por telemetria, suporte remoto, backups ou acesso do exterior. Verifique cada caminho.
+- **O caminho usual são modelos de pesos abertos.** Falcon 3, Jais 2, Llama 3.1, Qwen3 e outros rodam nos seus servidores com Ollama, vLLM ou llama.cpp; confira se seu motor suporta o modelo.
+- **Soberania:** arquivos do modelo, configuração e logs ficam em sistemas seus nos EAU.
+- ✅ Prompts e respostas processados nos EAU
+- ✅ Inferência local não exige via dos artigos 22 ou 23
+- ✅ Avaliação de impacto mais simples, se exigida: sem destinatário estrangeiro
+- ✅ Fluxos mais fáceis de documentar no registro
+- ✅ Logs de auditoria nos seus sistemas
+- ❌ Exige hardware no país ou serviço de GPU hospedado nos EAU
+- ❌ Baixar os pesos requer internet; isole depois se necessário
+- ❌ Sua equipe cuida de atualizações, monitoramento e segurança
+- IA em nuvem vs. on-premise: comparação PDPL de transferências
+- API de IA em nuvem no exterior versus IA on-premise nos EAU: transferência, via legal, adequação, contrato, local dos logs e poderes do Data Office.
+- Diferenças perante o PDPL entre uma API de IA hospedada no exterior e a inferência on-premise nos EAU. Isto não é orientação jurídica.
+- API de IA em nuvem (no exterior)
+- API de IA em nuvem (no exterior)
+- Sim, o prompt é processado fora
+- Não, se nada for enviado ou acessado de fora
+- API de IA em nuvem (no exterior)
+- Aplicam-se os artigos 22 e 23
+- A inferência local não as aciona
+- API de IA em nuvem (no exterior)
+- Adequação (art. 22) ou hipótese do art. 23
+- Contrato com o fornecedor?
+- API de IA em nuvem (no exterior)
+- Cláusulas de operador e de transferência
+- Só se houver operador externo
+- API de IA em nuvem (no exterior)
+- Se o tratamento for de alto risco (art. 21)
+- API de IA em nuvem (no exterior)
+- Muitas vezes fora; confira os termos
+- Nos seus sistemas nos EAU
+- Outras obrigações do PDPL?
+- API de IA em nuvem (no exterior)
+- Dados de saúde ou bancários?
+- API de IA em nuvem (no exterior)
+- Regras setoriais podem proibir a exportação
+- Armazenados nos EAU; regras setoriais valem
+- O que fazer antes dos regulamentos executivos
+- A lei já está em vigor, então estes passos não precisam esperar:
+- **Mapeie os fluxos de IA:** quais prompts, arquivos e logs têm dados pessoais e em que país são processados.
+- **Mantenha o registro de tratamento** dos artigos 7 e 8, incluindo o tratamento transfronteiriço.
+- **Defina a base legal.** O consentimento é a regra, salvo exceção do artigo 4; não há legítimo interesse geral.
+- **Verifique se precisa de um DPO** (artigo 10): tecnologia nova de alto risco, avaliação sistemática de dados sensíveis ou grandes volumes.
+- **Prepare a notificação de incidentes** (artigo 9). Os que prejudiquem privacidade ou segurança são comunicados imediatamente; detalhes de prazo ficam para os regulamentos.
+- **Revise decisões automatizadas** de agentes de IA (artigo 18) e ofereça revisão humana quando pedida.
+- **Minimize prompts e logs:** mascare identificadores, fixe prazos de retenção e limite o acesso.
+- **Revise os termos dos fornecedores:** instruções, nada de treinamento com seus dados, suboperadores, região de tratamento e exclusão.
+- Opções de implantação de IA soberana nos EAU
+- Estas são as opções práticas para rodar IA dentro dos EAU:
+- **Opção 1: servidor GPU próprio on-premise.** Coloque um servidor GPU no seu data center nos EAU e rode Ollama ou vLLM com um modelo como Falcon3-7B, Llama 3.1 8B ou Qwen3-8B. Seu hardware, sua jurisdição.
+- **Opção 2: GPU em nuvem ou serviço de IA nos EAU.** Core42, Microsoft Azure (UAE North) e AWS (Middle East, UAE) têm data centers no país. Peça por escrito onde prompts, logs e backups são processados e quem acessa; alguns serviços de modelos encaminham pedidos a outras regiões.
+- **Opção 3: sistema on-premise isolado.** Traga os pesos uma vez e opere sem saída para a internet. Veja [On-Prem Air-Gapped Local LLM](/pt/local-llms/on-prem-air-gapped-local-llm).
+- **Opção 4: inferência local e fine-tuning em nuvem.** Ajuste com dados anonimizados ou sintéticos e implante os pesos localmente. Confirme que a anonimização é real.
+- **Modelos para avaliar:** Falcon 3 (1B a 10B, TII Abu Dhabi, licença Falcon LLM), Jais 2 (8B e 70B, árabe-inglês, MBZUAI, Inception e Cerebras, Apache 2.0), Llama 3.1 (Meta, Llama 3.1 Community License) e Qwen3 (Apache 2.0). Veja nas fichas se há versões novas.
+- **O PDPL federal não se aplica a empresas de zonas francas sujeitas à própria legislação de dados.** DIFC e ADGM têm essa legislação; as demais zonas, em geral, não.
+- **DIFC:** Lei de Proteção de Dados nº 5 de 2020, alterada pela Lei de Emenda nº 1 de 2025 (em vigor em 15 de julho de 2025). Transferências para fora do DIFC exigem, quando a lei prevê, avaliação de adequação documentada, e titulares podem acionar os tribunais do DIFC. A Regulation 10 acrescenta dev
+- **ADGM:** Data Protection Regulations 2021, próximas do GDPR. Admitem o legítimo interesse como base legal, ao contrário do PDPL federal.
+- **Grupos com várias entidades** precisam vincular cada uma ao seu regime. Em fluxos de documentos com IA, mover arquivos entre uma empresa do território e uma entidade do DIFC ou ADGM já pode ser transferência regulada.
+- DIFC: Lei nº 5 de 2020, alterada em 2025; Regulation 10 para sistemas autônomos
+- ADGM: Data Protection Regulations 2021, com legítimo interesse
+- PDPL federal: exclui empresas de zona franca com lei de dados própria
+- Grupos: vincule cada pessoa jurídica separadamente
+- Hardware na zona ou no país ajuda na residência, mas não substitui obrigações
+- Regras setoriais dos EAU para dados de IA
+- O PDPL não cobre tudo. O artigo 2 exclui dados e órgãos de governo, dados de segurança e Justiça, e dados de saúde ou bancários e de crédito com legislação própria:
+- **Bancos e finanças:** as normas de proteção ao consumidor do Banco Central exigem que instituições licenciadas mantenham nos EAU os dados de consumidores e transações. Em 25 de fevereiro de 2026, o Banco Central e a Core42 anunciaram uma infraestrutura de nuvem financeira soberana. Empresas do DIFC
+- **Saúde:** a Lei Federal nº 2 de 2019 (artigo 13) proíbe armazenar ou tratar no exterior dados de saúde de serviços prestados nos EAU, com exceções definidas por decisão ministerial. Abu Dhabi (ADHICS) e Dubai (DHA) acrescentam padrões próprios.
+- **Governo e setor público:** fora do PDPL; valem as regras de dados e segurança da autoridade federal ou do emirado.
+- **Telecomunicações:** a regulação do setor se aplica junto com o PDPL aos dados pessoais.
+- Visão informativa. Regras setoriais mudam e têm exceções; confirme com um advogado qualificado nos EAU.
+- Perguntas frequentes sobre o UAE PDPL e a IA
+- Os regulamentos executivos do UAE PDPL já foram editados?
+- Não na última atualização desta página. O artigo 28 os previa em até seis meses da promulgação, e várias fontes que consultaram o portal oficial no fim de 2026 não encontraram nenhum. Alguns sites afirmam o contrário. Confira o portal ou um advogado antes de confiar em uma data ou número de decisão.
+- O UAE PDPL é parecido com o GDPR?
+- Compartilha conceitos, mas difere. O consentimento é a regra, com exceções listadas e sem legítimo interesse geral; muitos detalhes aguardam os regulamentos; e não há tabela federal de sanções publicada. As leis do DIFC e ADGM são mais próximas do GDPR.
+- O UAE PDPL obriga a localizar os dados?
+- Não de forma geral. Ele regula transferências ao exterior nos artigos 22 e 23. Outras regras exigem armazenamento nos EAU, por exemplo para dados de saúde e dados de consumidores de instituições licenciadas pelo Banco Central.
+- Como a IA on-premise apoia as exigências de residência de dados nos EAU?
+- Prompts, respostas e logs são processados e guardados em hardware nos EAU, e nenhum fornecedor estrangeiro os recebe. Isso apoia as regras de residência e evita uma transferência pelo PDPL na inferência, desde que telemetria, backups e acesso remoto também fiquem no país.
+- Quais as sanções por descumprir o UAE PDPL?
+- O artigo 26 deixa infrações e penalidades para uma decisão do Gabinete, não publicada na última atualização. Desconfie de valores citados on-line para a lei federal. DIFC e ADGM têm regras próprias de sanção.
+- Usar IA local me deixa automaticamente em conformidade?
+- Não. Só evita a transferência na inferência. Você ainda precisa de base legal, registro, medidas de segurança, procedimentos para direitos e, em alto risco, avaliação de impacto.
+- O que é o UAE Data Office e o que faz?
+- É o regulador federal de dados criado pelo Decreto-Lei Federal nº 44 de 2021. Em junho de 2026, o Gabinete aprovou sua passagem para a nova Autoridade de Inteligência Artificial e Dados; acompanhe lá os regulamentos e orientações.
+- O UAE PDPL vale se estivermos fora dos EAU?
+- Pode valer. O artigo 2 alcança controladores e operadores fora dos EAU que tratem dados de pessoas dentro do país, e os dos EAU que tratem dados de pessoas de dentro ou de fora. As exclusões do artigo 2 continuam.
+- Como fazer uma avaliação de impacto para um projeto de IA pelo UAE PDPL?
+- Pelo artigo 21, antes do tratamento quando tecnologia nova gera alto risco, como avaliação automatizada sistemática com efeitos jurídicos ou graves ou grandes volumes de dados sensíveis. Documente tratamento e finalidade, necessidade, riscos e medidas, envolva o DPO e revise.
+- Preciso de um contrato de tratamento com meu fornecedor de IA em nuvem?
+- Na prática, sim. O artigo 8 exige que o operador aja conforme instruções e contratos que definam escopo, finalidade e tipos de dados. Se os dados saem do país, é preciso ainda uma via do artigo 22 ou 23; o contrato só serve de via nos casos do artigo 23.
+- O que são dados pessoais sensíveis no UAE PDPL?
+- Dados que revelam direta ou indiretamente família, origem racial, opiniões políticas ou filosóficas, crenças religiosas, antecedentes criminais, biometria ou saúde, incluindo estado físico, mental, genético ou sexual e o atendimento recebido.
+- O que uma empresa dos EAU deve conferir antes de enviar dados a uma API de LLM hospedada nos EUA?
+- Se o prompt tem dados pessoais ou sensíveis, qual via dos artigos 22 ou 23 se aplica, se regras setoriais proíbem a exportação, onde ficam os logs, se há treinamento com os dados e se mascarar ou usar um modelo hospedado nos EAU evita a transferência.
+- Qual a diferença entre o PDPL federal, a lei do DIFC e a do ADGM?
+- Empresas do território e da maioria das zonas francas seguem o PDPL federal. As do DIFC, a Lei nº 5 de 2020 alterada; as do ADGM, as Data Protection Regulations 2021. Grupos vinculam cada entidade separadamente.
+- Quais modelos de pesos abertos servem para implantação soberana nos EAU?
+- Candidatos: Falcon 3 (TII, Abu Dhabi), Jais 2 (árabe-inglês, 8B e 70B), Llama 3.1 e Qwen3. As licenças diferem, leia cada ficha. A PromptQuorum não testou esses modelos para uso sob o PDPL. Veja nosso [guia de LLMs locais em árabe](/pt/local-llms/best-arabic-local-llms-2026).
+- [Conformidade corporativa: GDPR, HIPAA, SOC2 e regras de IA](/pt/local-llms/enterprise-compliance-local-llms): Comparação com estruturas internacionais
+- [On-Prem Air-Gapped Local LLM](/pt/local-llms/on-prem-air-gapped-local-llm): Implantação offline para dados sigilosos ou regulados
+- [LLMs locais em árabe: Jais, Falcon e IA on-premise](/pt/local-llms/best-arabic-local-llms-2026): Modelos em árabe
+- [Checklist de segurança e privacidade para LLMs locais](/pt/local-llms/local-llm-security-privacy-checklist): Verificações
+- [Por que empresas usam LLMs locais](/pt/local-llms/why-enterprises-use-local-llms): Argumentos de negócio e conformidade
+- [Decreto-Lei Federal nº 45 de 2021, portal oficial de legislação](https://uaelegislation.gov.ae/en/legislations/1972)
+- [Portal do governo dos EAU: leis de proteção de dados](https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws)
+- [Decreto-Lei Federal nº 45 de 2021, texto em inglês (cópia Lexis Middle East)](https://privacyarabia.com/wp-content/uploads/2022/08/Decree-Law-45-2021-Data-Protection-Law-English.pdf)
+- [Gabinete dos EAU: Autoridade de Inteligência Artificial e Dados](https://uaecabinet.ae/en/news/mohammed-bin-rashid-approves-establishing-artificial-intelligence-and-data-authority)
+- [Rulebook do Banco Central: proteção de dados do consumidor](https://rulebook.centralbank.ae/en/rulebook/article-6-protection-consumer-data-and-assets)
+- [The National: nuvem financeira soberana do Banco Central e Core42 (25 de fevereiro de 2026)](https://www.thenationalnews.com/business/banking/2026/02/25/uae-central-bank-and-core42-to-develop-sovereign-financial-cloud-infrastructure/)
+- [Global Compliance News: transferências de dados de saúde dos EAU](https://www.globalcompliancenews.com/2021/07/21/united-arab-emirates-health-data-law-permitted-transfers-of-health-data-06072021/)
+- [Bird & Bird: mudanças na lei de dados do DIFC](https://www.twobirds.com/en/insights/2025/united-arab-emirates/difc-enacts-amendments-to-data-protection-law)
+- [AGORA: texto da Regulation 10 do DIFC](https://agora.eto.tech/instrument/1773)
+- [ADGM Office of Data Protection: orientações](https://adgm.com/operating-in-adgm/office-of-data-protection/guidance)
+- [Securiti: visão geral do UAE PDPL](https://securiti.ai/uae-personal-data-protection-law/)
+- Fichas de modelos: [Jais 2](https://huggingface.co/inceptionai/Jais-2-8B-Chat), [Falcon 3](https://huggingface.co/tiiuae/Falcon3-7B-Instruct), [Llama 3.1](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct), [Qwen3](https://huggingface.co/Qwen/Qwen3-8B)
+- Opções de implantação de IA soberana sob o UAE PDPL
+- Servidor GPU próprio on-premise
+- Servidor GPU em data center nos EAU com modelos de pesos abertos.
+- Fornecedor com data centers nos EAU; confirme onde os dados são processados.
+- Sistema on-premise isolado
+- Pesos trazidos uma vez, sem saída para a internet.
+- Ajustar com dados anonimizados e implantar os pesos localmente.
+- 阿联酋PDPL实施细则现状（2026）：数据主权与本地部署AI
+- 阿联酋PDPL 2026：实施细则现状与本地部署AI
+- 阿联酋PDPL实施细则尚未发布（2026年）。本文说明现行适用内容、个人数据出境规则与影响评估要求，以及本地部署AI如何让提示词和数据留在阿联酋境内。
+- 阿联酋《个人数据保护法》（2021年第45号联邦法令法，PDPL）规定了个人数据何时可以出境。当提示词含有个人数据时，调用托管在境外的云端AI API即属于出境。在阿联酋境内的自有设备上运行AI，可以避免推理环节的出境。本指南介绍实施细则现状、出境规则、部署方案和行业规定。
+- 正在引入AI的阿联酋机构的IT负责人、数据保护官和合规人员
+- **阿联酋PDPL（2021年第45号联邦法令法）自2022年1月2日起施行，但本页最近一次更新时实施细则尚未发布，因此第29条规定的6个月整改期尚未起算。该法限制个人数据出境；在阿联酋境内本地部署AI，提示词在国内处理，不会发送给境外服务商。** *本文不构成法律意见。请向数据保护官或阿联酋律师核实最新情况。*
+- 当推理在阿联酋境内的硬件上进行，且境外无人接收或访问数据时，提示词不构成PDPL下的跨境传输，该环节无需第22条或第23条的出境依据。其他义务仍然适用。
+- 联邦PDPL之外：DIFC、ADGM及若干数据类别
+- **阿联酋PDPL：**2021年第45号联邦法令法，2022年1月2日起施行。监管机构为阿联酋数据办公室，现并入2026年6月14日获批的人工智能与数据管理局。
+- **数据出境**可前往具备充分保护的国家（第22条），或依据第23条情形，如有约束力的合同或明确同意。我们未找到已发布的充分性名单。
+- **实施细则：尚未发布。**6个月整改期（第29条）自细则发布时起算，处罚标准须由内阁另行决定。
+- **数据保护影响评估（第21条）：**在高风险处理前必须进行，例如具有法律或重大影响的自动画像，或大量敏感数据。
+- **自动化决策（第18条）：**对具有法律或重大影响的决定，当事人可提出异议（有例外），并可要求人工复核。
+- **本地部署AI：**推理在阿联酋境内完成，提示词不出境。仍需合法依据、安全措施和权利响应。
+- **DIFC**（2020年第5号《数据保护法》，2025年修订）与**ADGM**适用各自制度。
+- **行业：**医疗数据适用2019年第2号联邦法律，银行数据适用央行规定，两者均指向境内存储。
+- *本文不构成法律意见。请咨询阿联酋执业律师或数据保护官。*
+- 在阿联酋境内本地运行AI推理，可避免在该环节把个人数据发往境外，而这正是PDPL出境规则适用之处。
+- 阿联酋法律限制向其他国家发送个人数据。如果AI运行在你位于阿联酋的自有设备上，且境外无人能访问数据，提示词就留在国内。
+- **阿联酋《个人数据保护法》（PDPL）即2021年第45号联邦法令法。**该法于2021年9月20日颁布，2022年1月2日起施行。
+- **监管机构：**2021年第44号联邦法令法设立了阿联酋数据办公室。2026年6月14日，内阁批准成立接管该办公室的人工智能与数据管理局。
+- **实施细则：尚未发布。**第28条原定在法律颁布后6个月内出台。通报期限、出境条件等细节留待细则规定，处罚则由内阁另行决定。
+- **目前没有正在计算的联邦合规期限。**第29条给予控制者和处理者自细则发布之日起最长6个月的整改期，内阁可延长一次。部分网站称细则已发布，请以官方立法门户为准。
+- 法律：2021年第45号《个人数据保护联邦法令法》
+- 监管机构：阿联酋数据办公室，正并入人工智能与数据管理局
+- 适用范围：阿联酋境内的控制者和处理者，以及处理境内人员数据的境外主体
+- 阿联酋PDPL出境判断树：含个人数据的提示词，若推理发生在阿联酋基础设施之外，即触发出境规则。
+- **调用托管在境外的云端AI API时，提示词中的数据即离开阿联酋。**PDPL对跨境处理的定义涵盖境外的传输、调取、展示和处理，即使不存储。
+- **出境需要法律依据。**第22条允许在数据办公室批准的情形下，向设有数据保护立法或与阿联酋签有相关协议的国家传输。第23条列出其他情形：要求接收方承担PDPL水平义务的合同（无数据保护法的国家）、明确同意、合同或法律主张所必需、国际司法协助以及公共利益。具体条件由实施细则规定。
+- **影响评估是另一项判断。**依第21条，出境本身并不必然触发，高风险处理才触发。
+- 把客服咨询发给托管在美国的模型：内容可能含身份信息
+- 用云端文档AI处理人事档案：员工数据可能在境外处理
+- 用客户数据微调云端模型：大规模出境，副本和日志常留在境外
+- 并非每次AI调用都涉及个人数据。不含任何身份信息的纯技术提示词不受PDPL约束。企业RAG和面向客户的助手常处于边界，请逐个场景评估。
+- **本地推理指模型运行在你掌控的阿联酋境内硬件上。**提示词和回答就地处理，不发给境外服务商。
+- **该环节的出境问题随之消失**，前提是数据不会经遥测、远程支持、备份或境外访问流出。请逐一检查。
+- **常见做法是使用开放权重模型。**Falcon 3、Jais 2、Llama 3.1、Qwen3等可借助Ollama、vLLM或llama.cpp部署在自有服务器上；请确认推理框架支持该模型。
+- **主权：**模型文件、配置和日志保留在阿联酋境内你掌控的系统中。
+- 境外云端AI API与阿联酋本地部署AI对比：出境、法律依据、充分性、合同、日志位置及数据办公室权限。
+- 境外托管的云端AI API与阿联酋本地推理在PDPL下的差异。本文不构成法律意见。
+- **梳理AI数据流：**哪些提示词、文件和日志含个人数据，在哪个国家处理。
+- **保存处理记录**（第7、8条），包括跨境处理。
+- **确定合法依据。**除非适用第4条例外，原则上需要同意；不存在一般性的正当利益依据。
+- **判断是否需要数据保护官**（第10条）：高风险新技术、对敏感数据的系统评估或大量敏感数据。
+- **准备泄露通报**（第9条）。损害隐私或安全的事件须立即报告，期限细节留待细则。
+- **检查AI代理的自动化决策**（第18条），并在当事人要求时提供人工复核。
+- **最小化提示词和日志：**屏蔽标识符、设定保留期限、限制访问。
+- **审查服务商条款：**处理指令、不用你的数据训练、分处理者、处理区域和删除。
+- **方案一：自建本地GPU服务器。**在阿联酋数据中心部署GPU服务器，用Ollama或vLLM运行Falcon3-7B、Llama 3.1 8B或Qwen3-8B等模型。自有硬件，本国管辖。
+- **方案二：阿联酋境内的云GPU或AI服务。**Core42、Microsoft Azure（UAE North）和AWS（Middle East, UAE）在当地设有数据中心。请书面确认提示词、日志和备份的处理地点及访问人员；部分模型服务会把请求路由到其他区域。
+- **方案三：物理隔离的本地系统。**一次性导入权重后在无外网环境运行。参见[On-Prem Air-Gapped Local LLM](/zh/local-llms/on-prem-air-gapped-local-llm)。
+- **方案四：本地推理，云端微调。**用匿名化或合成数据微调，权重部署在本地。请确认匿名化确实有效。
+- **可评估的模型：**Falcon 3（1B至10B，阿布扎比TII，Falcon LLM许可证）、Jais 2（8B和70B，阿英双语，MBZUAI、Inception与Cerebras，Apache 2.0）、Llama 3.1（Meta，Llama 3.1 Community License）和Qwen3（Apache 2.0）。新版本请查阅模型卡。
+- **受自身数据保护立法约束的自贸区企业不适用联邦PDPL。**DIFC和ADGM有此类立法，其他自贸区一般没有。
+- **DIFC：**2020年第5号《数据保护法》，经2025年第1号修正法（2025年7月15日施行）修订。在法律要求时，向DIFC以外传输需做书面充分性评估，个人可向DIFC法院起诉。Regulation 10对自主和半自主系统另设义务，涵盖许多AI工具和代理。
+- **ADGM：**《2021年数据保护条例》，接近GDPR，承认正当利益为合法依据，联邦PDPL则没有。
+- **多实体集团**需逐一确认适用制度。在AI文档流程中，仅在内陆公司与DIFC或ADGM实体之间移动文件，也可能构成受监管的传输。
+- DIFC：2020年第5号法（2025年修订）及针对自主系统的Regulation 10
+- PDPL并非涵盖一切。第2条排除政府数据和政府机关、安全与司法数据，以及有专门立法的医疗数据和银行信贷数据：
+- **银行与金融：**央行消费者保护标准要求持牌金融机构在阿联酋境内保存消费者和交易数据。2026年2月25日，央行与Core42宣布建设金融业主权云基础设施。DIFC机构适用DIFC规则。
+- **医疗：**2019年第2号联邦法律（第13条）禁止在境外存储或处理阿联酋医疗服务产生的健康数据，例外由部长决定规定。阿布扎比（ADHICS）和迪拜（DHA）另有标准。
+- **政府与公共部门：**不适用PDPL，应遵循相关联邦或酋长国主管部门的数据与安全规定。
+- **电信：**个人数据方面，电信监管规定与PDPL并行适用。
+- 本概览仅供参考。行业规定会变化且有例外，请向阿联酋执业律师核实。
+- 本页最近一次更新时尚未发布。第28条原定颁布后6个月内出台，多个在2026年末查阅官方立法门户的来源均未发现细则。有些网站说法不同。引用日期或决定编号前，请查官方门户或咨询律师。
+- 有共同理念但不相同。原则上需要同意，设有列举的例外，但没有一般性正当利益依据；许多细节有待实施细则；联邦处罚标准尚未公布。DIFC和ADGM的法律更接近GDPR。
+- 没有普遍要求。它通过第22和23条规范出境。但其他规定要求境内存储，例如医疗数据，以及央行持牌机构持有的消费者数据。
+- 提示词、输出和日志在阿联酋硬件上处理和保存，境外AI服务商无法收到。只要遥测、备份和远程访问也留在境内，即可支持驻留要求，并避免推理环节的PDPL出境。
+- 第26条将违法行为和行政处罚交由内阁决定，本页最近一次更新时尚未发布。对网上流传的联邦罚款金额应谨慎。DIFC和ADGM另有处罚规定。
+- 不。它只避免推理环节的出境。仍需合法依据、处理记录、安全措施、权利响应流程，高风险处理还需影响评估。
+- 它是依据2021年第44号联邦法令法设立的联邦数据监管机构。2026年6月内阁批准其并入新的人工智能与数据管理局，实施细则和指引请关注该局。
+- 可能适用。第2条涵盖处理阿联酋境内人员数据的境外控制者和处理者，以及处理境内外人员数据的阿联酋主体。第2条的排除情形仍然适用。
+- 依第21条，当新技术带来高风险时应在处理前评估，包括具有法律或重大影响的系统性自动评估和大量敏感数据。记录处理内容与目的、必要性、风险和缓解措施，让数据保护官参与并定期复审。
+- 实务上需要。第8条要求处理者按指示和合同行事，合同应明确范围、目的和数据类型。数据出境时还需第22或23条依据，合同仅在第23条允许的情形下可作为依据。
+- 直接或间接揭示家庭、种族出身、政治或哲学观点、宗教信仰、犯罪记录、生物识别数据或健康状况的数据，包括身体、心理、遗传、性方面状况及所接受的医疗服务。
+- 向托管在美国的LLM API发送数据前应检查什么？
+- 提示词是否含个人或敏感数据、适用第22还是23条依据、行业规定是否禁止出境、日志保存在哪里、是否用于训练，以及屏蔽处理或阿联酋托管模型能否避免出境。
+- 内陆及多数自贸区企业适用联邦PDPL；DIFC实体适用修订后的2020年第5号法；ADGM实体适用2021年数据保护条例。集团需按法人逐一确认。
+- 候选包括Falcon 3（阿布扎比TII）、Jais 2（阿英双语，8B和70B）、Llama 3.1和Qwen3。许可证各异，请阅读模型卡。PromptQuorum未针对PDPL用途测试这些模型。参见[阿拉伯语本地LLM指南](/zh/local-llms/best-arabic-local-llms-2026)。
+- [企业合规：GDPR、HIPAA、SOC2与AI法规](/zh/local-llms/enterprise-compliance-local-llms): 与全球合规框架对比
+- [On-Prem Air-Gapped Local LLM](/zh/local-llms/on-prem-air-gapped-local-llm): 涉密或受监管数据的离线部署
+- [阿拉伯语本地LLM：Jais与Falcon](/zh/local-llms/best-arabic-local-llms-2026): 阿拉伯语模型
+- [本地LLM安全与隐私清单](/zh/local-llms/local-llm-security-privacy-checklist): 核查清单
+- [2021年第45号联邦法令法（官方立法门户）](https://uaelegislation.gov.ae/en/legislations/1972)
+- [阿联酋政府门户：数据保护法律](https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws)
+- [2021年第45号联邦法令法英文文本（Lexis Middle East副本）](https://privacyarabia.com/wp-content/uploads/2022/08/Decree-Law-45-2021-Data-Protection-Law-English.pdf)
+- [阿联酋内阁：人工智能与数据管理局](https://uaecabinet.ae/en/news/mohammed-bin-rashid-approves-establishing-artificial-intelligence-and-data-authority)
+- [央行规则手册：消费者数据保护](https://rulebook.centralbank.ae/en/rulebook/article-6-protection-consumer-data-and-assets)
+- [The National：央行与Core42的金融主权云（2026年2月25日）](https://www.thenationalnews.com/business/banking/2026/02/25/uae-central-bank-and-core42-to-develop-sovereign-financial-cloud-infrastructure/)
+- [Global Compliance News：阿联酋健康数据出境](https://www.globalcompliancenews.com/2021/07/21/united-arab-emirates-health-data-law-permitted-transfers-of-health-data-06072021/)
+- [Bird & Bird：DIFC数据保护法修订](https://www.twobirds.com/en/insights/2025/united-arab-emirates/difc-enacts-amendments-to-data-protection-law)
+- [AGORA：DIFC Regulation 10条文](https://agora.eto.tech/instrument/1773)
+- [ADGM数据保护办公室：指引](https://adgm.com/operating-in-adgm/office-of-data-protection/guidance)
+- [Securiti：阿联酋PDPL概览](https://securiti.ai/uae-personal-data-protection-law/)
+- 模型卡: [Jais 2](https://huggingface.co/inceptionai/Jais-2-8B-Chat), [Falcon 3](https://huggingface.co/tiiuae/Falcon3-7B-Instruct), [Llama 3.1](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct), [Qwen3](https://huggingface.co/Qwen/Qwen3-8B)
+- UAE PDPL 시행 규정 현황(2026): 데이터 주권과 온프레미스 AI
+- UAE PDPL 2026: 시행 규정 현황과 온프레미스 AI
+- UAE PDPL 시행 규정은 아직 공표되지 않았습니다(2026). 현재 적용되는 내용, 국외 이전 규칙, 로컬 AI로 데이터를 국내에 두는 방법을 설명합니다.
+- UAE 개인정보보호법(2021년 연방 법령 제45호, PDPL)은 개인 데이터를 국외로 이전할 수 있는 경우를 정합니다. 국외에서 호스팅되는 클라우드 AI API는 프롬프트에 개인 데이터가 있으면 국외 이전에 해당합니다. UAE 내 자체 장비에서 AI를 실행하면 추론 단계의 이전을 피할 수 있습니다. 이 가이드는 시행 규정 현황, 이전 규칙, 배포 방식, 업종별 규정을 다룹니다.
+- AI를 도입하는 UAE 조직의 IT 책임자, DPO, 컴플라이언스 담당자
+- **UAE PDPL(2021년 연방 법령 제45호)은 2022년 1월 2일부터 시행 중이지만, 이 페이지의 최종 업데이트 시점에 시행 규정은 공표되지 않았습니다. 따라서 제29조의 6개월 정비 기간은 아직 시작되지 않았습니다. 이 법은 국외 이전을 제한하며, UAE 내 온프레미스 AI는 프롬프트를 해외 사업자에게 보내지 않고 국내에서 처리합니다.** *법률 자문이 아닙니다. 최신 상황은 DPO나 UAE 변호사에게 확인하시기 바랍니다.*
+- 로컬 AI는 UAE PDPL 준수에 어떻게 도움이 됩니까?
+- 추론이 UAE 내 하드웨어에서 이루어지고 국외의 누구도 데이터를 받거나 열람하지 않으면, 프롬프트는 PDPL상 국경 간 이전에 해당하지 않습니다. 이 단계에는 제22조나 제23조의 이전 근거가 필요 없습니다. 다른 의무는 계속 적용됩니다.
+- 2022년 1월 2일 시행, 시행 규정은 미공표
+- 국외 이전에는 제22조 또는 제23조 근거가 필요
+- 국외 클라우드 AI: 개인 데이터가 담긴 프롬프트는 이전
+- 온프레미스 AI: 추론 시 이전 없음, 다른 의무는 유지
+- 연방 PDPL 적용 제외: DIFC, ADGM 및 일부 데이터 유형
+- 의료·은행 데이터: 별도의 UAE 내 저장 규정
+- **UAE PDPL:** 2021년 연방 법령 제45호, 2022년 1월 2일 시행. 규제기관은 UAE Data Office이며 2026년 6월 14일 승인된 AI·데이터청으로 통합됩니다.
+- **국외 이전**은 적정한 보호가 있는 국가로 하거나(제22조), 구속력 있는 계약이나 명시적 동의 같은 제23조 사유에 근거합니다. 공표된 적정성 목록은 찾지 못했습니다.
+- **시행 규정: 미공표.** 6개월 정비 기간(제29조)은 규정 공표 후 시작되며, 제재 기준은 별도의 내각 결정이 필요합니다.
+- **DPIA(제21조):** 법적·중대한 영향을 주는 자동 프로파일링이나 대량의 민감 데이터 등 고위험 처리 전에 필요합니다.
+- **자동화된 결정(제18조):** 법적·중대한 영향이 있는 결정에는 예외를 제외하고 이의를 제기하고 사람의 재검토를 요청할 수 있습니다.
+- **온프레미스 AI:** 추론이 UAE에서 이루어져 프롬프트가 국외로 나가지 않습니다. 적법 근거, 보안, 정보주체 권리 대응은 여전히 필요합니다.
+- **DIFC**(2020년 데이터 보호법 제5호, 2025년 개정)와 **ADGM**은 별도 제도를 운영합니다.
+- **업종:** 의료 데이터는 2019년 연방법 제2호, 은행 데이터는 중앙은행 규정의 적용을 받으며 모두 UAE 내 저장을 지향합니다.
+- *법률 자문이 아닙니다. UAE 자격 변호사나 DPO와 상담하시기 바랍니다.*
+- UAE 내 온프레미스에서 AI 추론을 실행하면 해당 단계에서 개인 데이터를 국외로 보내지 않게 되며, PDPL 이전 규칙이 적용되는 지점이 바로 여기입니다.
+- UAE 법은 개인 데이터를 다른 나라로 보내는 것을 제한합니다. AI가 UAE의 자체 장비에서 작동하고 국외에서 데이터에 접근할 수 없으면 프롬프트는 국내에 남습니다.
+- **UAE 개인정보보호법(PDPL)은 2021년 연방 법령 제45호입니다.** 2021년 9월 20일 제정되어 2022년 1월 2일 시행되었습니다.
+- **규제기관:** 2021년 연방 법령 제44호가 UAE Data Office를 설립했습니다. 2026년 6월 14일 내각은 이를 흡수하는 AI·데이터청 설립을 승인했습니다.
+- **시행 규정: 미공표.** 제28조는 공포 후 6개월 이내 제정을 예정했습니다. 통지 기한, 이전 통제 등 세부 사항은 시행 규정에, 제재는 별도 내각 결정에 맡겨져 있습니다.
+- **아직 진행 중인 연방 준수 기한은 없습니다.** 제29조는 시행 규정 공표일부터 최대 6개월의 정비 기간을 컨트롤러와 프로세서에게 주며 내각이 한 번 연장할 수 있습니다. 공표되었다고 하는 사이트도 있으니 공식 법령 포털에서 확인하시기 바랍니다.
+- 법률: 개인정보 보호에 관한 2021년 연방 법령 제45호
+- 규제기관: UAE Data Office(AI·데이터청으로 통합 중)
+- 정비 기간: 규정 공표 후 최대 6개월(제29조)
+- 적용 범위: UAE 내 컨트롤러·프로세서, 그리고 UAE 내 사람의 데이터를 처리하는 국외 사업자
+- 클라우드 AI API가 PDPL에서 이전 위험을 만드는 방식
+- UAE PDPL 이전 판단 흐름: 개인 데이터가 담긴 프롬프트는 추론이 UAE 내 인프라 밖에서 이루어지면 이전 규칙이 적용됩니다.
+- **국외에서 호스팅되는 클라우드 AI API를 호출하면 프롬프트의 데이터가 UAE를 벗어납니다.** PDPL의 국경 간 처리 정의는 저장하지 않더라도 국외에서의 전송, 조회, 표시, 처리를 포함합니다.
+- **이전에는 법적 근거가 필요합니다.** 제22조는 Data Office가 승인하는 경우 개인정보 보호 법률이 있거나 UAE와 관련 협정을 맺은 국가로의 이전을 허용합니다. 제23조는 그 밖의 사유를 정합니다. 보호법이 없는 국가의 수령자에게 PDPL 수준의 의무를 지우는 계약, 명시적 동의, 계약·법적 청구의 필요성, 국제 사법 공조, 공익입니다. 세부 통제는 시행 규정이 정합니다.
+- **DPIA는 별도의 판단입니다.** 제21조상 이전만으로는 의무가 생기지 않고 고위험 처리일 때 생깁니다.
+- 미국에서 호스팅되는 모델에 고객 문의 전송: 식별 정보가 포함될 수 있음
+- 클라우드 문서 AI로 인사 파일 처리: 직원 데이터가 UAE 밖에서 처리될 수 있음
+- API로 진료 기록 번역: 의료 데이터에는 별도의 국내 저장 규정이 있음
+- 고객 데이터로 클라우드 모델 미세조정: 대량 이전이며 사본과 로그가 국외에 남는 경우가 많음
+- 모든 AI 호출에 개인 데이터가 포함되는 것은 아닙니다. 식별 정보가 없는 순수 기술 프롬프트는 PDPL 대상이 아닙니다. 사내 RAG와 고객 응대 도우미는 경계 사례가 많으므로 용도별로 평가하시기 바랍니다.
+- 온프레미스 AI가 UAE의 데이터 거주성과 주권을 지원하는 방식
+- **온프레미스 추론은 UAE 내에서 직접 관리하는 하드웨어로 모델을 실행하는 것입니다.** 프롬프트와 답변이 현지에서 처리되며 해외 사업자에게 전송되지 않습니다.
+- **해당 단계의 이전 문제는 사라집니다.** 단, 원격 측정, 원격 지원, 백업, 국외 접속으로 데이터가 나가지 않아야 합니다. 경로별로 확인하시기 바랍니다.
+- **일반적인 방법은 오픈 웨이트 모델입니다.** Falcon 3, Jais 2, Llama 3.1, Qwen3 등은 Ollama, vLLM, llama.cpp로 자체 서버에서 실행할 수 있습니다. 실행 도구의 모델 지원 여부를 확인하시기 바랍니다.
+- **주권:** 모델 파일, 설정, 로그가 UAE 내 자체 시스템에 남습니다.
+- ✅ DPIA가 필요해도 국외 수령자 평가가 없음
+- ❌ 국내 하드웨어나 UAE 내 GPU 서비스가 필요
+- ❌ 모델 가중치 다운로드에는 인터넷 필요, 이후 필요 시 차단
+- ❌ 업데이트, 모니터링, 보안을 자체 팀이 담당
+- 클라우드 vs 온프레미스: PDPL 국외 이전 비교
+- 국외 클라우드 AI API와 UAE 온프레미스 AI 비교: 이전, 법적 근거, 적정성, 계약, 로그 위치, Data Office 권한.
+- 국외에서 호스팅되는 클라우드 AI API와 UAE 내 온프레미스 추론의 PDPL상 차이입니다. 법률 자문이 아닙니다.
+- 법은 이미 시행 중이므로 다음 작업은 기다릴 필요가 없습니다.
+- **AI 데이터 흐름 파악:** 어떤 프롬프트, 파일, 로그에 개인 데이터가 있고 어느 나라에서 처리되는지 확인합니다.
+- **처리 기록 유지**(제7·8조), 국경 간 처리를 포함합니다.
+- **적법 근거 정하기.** 제4조 예외가 없으면 동의가 원칙이며 일반적인 정당한 이익 근거는 없습니다.
+- **DPO 필요 여부 확인**(제10조): 고위험 신기술, 민감 데이터의 체계적 평가 또는 대량 처리.
+- **유출 통지 준비**(제9조). 개인정보나 보안을 해치는 침해는 즉시 신고해야 하며 기한 세부는 시행 규정에 맡겨져 있습니다.
+- **AI 에이전트의 자동화 결정 점검**(제18조), 요청 시 사람이 재검토하도록 합니다.
+- **프롬프트와 로그 최소화:** 식별자 마스킹, 보존 기간 설정, 접근 제한.
+- **사업자 약관 검토:** 처리 지시, 자사 데이터 학습 금지, 하위 처리자, 처리 지역, 삭제.
+- UAE 안에서 AI를 실행하는 실질적인 방법입니다.
+- **옵션 1: 자체 온프레미스 GPU 서버.** UAE 데이터센터에 GPU 서버를 두고 Ollama나 vLLM으로 Falcon3-7B, Llama 3.1 8B, Qwen3-8B 등을 실행합니다. 자체 장비, 자국 관할입니다.
+- **옵션 2: UAE 내 클라우드 GPU 또는 AI 서비스.** Core42, Microsoft Azure(UAE North), AWS(Middle East, UAE)가 현지 데이터센터를 운영합니다. 프롬프트, 로그, 백업의 처리 위치와 접근자를 서면으로 확인하시기 바랍니다. 일부 모델 서비스는 요청을 다른 지역으로 보냅니다.
+- **옵션 3: 에어갭 온프레미스 시스템.** 가중치를 한 번 반입한 뒤 외부 연결 없이 운영합니다. [On-Prem Air-Gapped Local LLM](/ko/local-llms/on-prem-air-gapped-local-llm)을 참고하시기 바랍니다.
+- **옵션 4: 로컬 추론, 클라우드 미세조정.** 익명화 또는 합성 데이터로 조정하고 가중치를 국내에 배포합니다. 익명화가 실제로 유효한지 확인합니다.
+- **검토할 모델:** Falcon 3(1B~10B, 아부다비 TII, Falcon LLM 라이선스), Jais 2(8B·70B, 아랍어-영어, MBZUAI·Inception·Cerebras, Apache 2.0), Llama 3.1(Meta, Llama 3.1 Community License), Qwen3(Apache 2.0). 최신 버전은 모델 카드에서 확인하시기 바랍니다.
+- **자체 데이터 보호 법률의 적용을 받는 프리존 기업에는 연방 PDPL이 적용되지 않습니다.** DIFC와 ADGM에는 해당 법이 있고 다른 프리존에는 대체로 없습니다.
+- **DIFC:** 2020년 데이터 보호법 제5호가 2025년 개정법 제1호(2025년 7월 15일 시행)로 개정되었습니다. 법이 요구하는 경우 DIFC 밖으로의 이전에는 문서화된 적정성 평가가 필요하며, 개인은 DIFC 법원에 소송을 제기할 수 있습니다. Regulation 10은 자율·반자율 시스템에 대한 의무를 추가하여 많은 AI 도구와 에이전트가 해당됩니다.
+- **ADGM:** 2021년 데이터 보호 규정으로 GDPR에 가깝고, 연방 PDPL에 없는 정당한 이익을 적법 근거로 인정합니다.
+- **여러 법인을 둔 그룹**은 법인별로 적용 제도를 확인해야 합니다. AI 문서 업무에서는 본토 법인과 DIFC·ADGM 법인 사이의 파일 이동만으로도 규제 대상 이전이 될 수 있습니다.
+- DIFC: 2020년 법 제5호(2025년 개정), 자율 시스템용 Regulation 10
+- ADGM: 2021년 데이터 보호 규정, 정당한 이익 포함
+- 연방 PDPL: 자체 데이터법이 있는 프리존 기업은 제외
+- 존 내 또는 국내 장비는 거주성에 도움이 되지만 의무를 대신하지 않음
+- PDPL이 모든 것을 다루지는 않습니다. 제2조는 정부 데이터와 정부 기관, 보안·사법 데이터, 별도 법률이 있는 의료·은행·신용 데이터를 제외합니다.
+- **은행·금융:** 중앙은행 소비자 보호 기준은 인가 금융기관이 소비자와 거래 데이터를 UAE 내에 보관하도록 요구합니다. 2026년 2월 25일 중앙은행과 Core42는 금융권 주권 클라우드 인프라를 발표했습니다. DIFC 기업은 DIFC 규정을 따릅니다.
+- **의료:** 2019년 연방법 제2호(제13조)는 UAE 의료 서비스의 건강 데이터를 국외에서 저장·처리하는 것을 금지하며 예외는 장관 결정으로 정합니다. 아부다비(ADHICS)와 두바이(DHA)는 자체 기준을 둡니다.
+- **정부·공공 부문:** PDPL 대상이 아니며 해당 연방 또는 에미리트 당국의 데이터·보안 규정을 따릅니다.
+- **통신:** 개인 데이터에는 통신 규제가 PDPL과 함께 적용됩니다.
+- 참고용 개요입니다. 업종 규정은 바뀔 수 있고 예외가 있으므로 UAE 자격 변호사에게 확인하시기 바랍니다.
+- UAE PDPL과 AI에 관한 자주 묻는 질문
+- 이 페이지의 최종 업데이트 시점에는 공표되지 않았습니다. 제28조는 공포 후 6개월 이내를 예정했으나 2026년 말 공식 법령 포털을 확인한 여러 자료에서 규정을 찾지 못했습니다. 다르게 말하는 사이트도 있습니다. 날짜나 결정 번호를 인용하기 전에 포털이나 변호사에게 확인하시기 바랍니다.
+- 공통 개념이 있지만 다릅니다. 동의가 원칙이고 열거된 예외는 있으나 일반적인 정당한 이익 근거는 없습니다. 많은 세부 사항이 시행 규정을 기다리며 연방 제재표는 공표되지 않았습니다. DIFC와 ADGM 법이 GDPR에 더 가깝습니다.
+- UAE PDPL은 데이터 현지화를 요구합니까?
+- 일반적으로는 아닙니다. 제22·23조로 국외 이전을 규제합니다. 다만 의료 데이터, 중앙은행 인가 기관의 소비자 데이터처럼 별도 규정은 UAE 내 저장을 요구합니다.
+- 온프레미스 AI 인프라는 UAE의 데이터 거주 요건을 어떻게 지원합니까?
+- 프롬프트, 출력, 로그가 UAE 내 하드웨어에서 처리·저장되어 해외 AI 사업자가 받지 않습니다. 원격 측정, 백업, 원격 접속까지 국내에 두면 거주 요건을 뒷받침하고 추론 단계의 PDPL 이전을 피할 수 있습니다.
+- UAE PDPL을 위반하면 어떤 제재가 있습니까?
+- 제26조는 위반 행위와 행정 제재를 내각 결정에 맡기며, 최종 업데이트 시점에 결정은 공표되지 않았습니다. 인터넷에 떠도는 연방법 과태료 금액은 주의해야 합니다. DIFC와 ADGM에는 별도 제재 규정이 있습니다.
+- AI를 로컬에서 실행하면 자동으로 PDPL을 준수하게 됩니까?
+- 아닙니다. 추론 단계의 이전만 피합니다. 적법 근거, 처리 기록, 보안 조치, 권리 대응 절차가 필요하며 고위험 처리에는 DPIA도 필요합니다.
+- 2021년 연방 법령 제44호로 설립된 연방 데이터 규제기관입니다. 2026년 6월 내각은 새 AI·데이터청으로의 통합을 승인했습니다. 시행 규정과 지침은 해당 청을 확인하시기 바랍니다.
+- UAE 밖에 있는 회사에도 PDPL이 적용됩니까?
+- 적용될 수 있습니다. 제2조는 UAE 내 사람의 데이터를 처리하는 국외 컨트롤러·프로세서와, 국내외 사람의 데이터를 처리하는 UAE 내 주체를 포함합니다. 제2조의 적용 제외는 그대로입니다.
+- AI 프로젝트의 DPIA는 어떻게 수행합니까?
+- 제21조에 따라 신기술이 고위험을 만드는 경우 처리 전에 수행합니다. 법적·중대한 영향이 있는 체계적 자동 평가와 대량의 민감 데이터가 해당됩니다. 처리 내용과 목적, 필요성, 위험, 완화 조치를 기록하고 DPO와 함께 검토합니다.
+- 클라우드 AI 사업자와 데이터 처리 계약이 필요합니까?
+- 실무상 필요합니다. 제8조는 프로세서가 지시와 범위·목적·데이터 유형을 정한 계약에 따르도록 요구합니다. 데이터가 국외로 나가면 제22조나 제23조 근거도 필요하며, 계약은 제23조가 허용하는 경우에만 근거가 됩니다.
+- UAE PDPL상 민감 개인 데이터는 무엇입니까?
+- 가족, 인종적 출신, 정치적·철학적 견해, 종교적 신념, 범죄 기록, 생체 데이터, 건강을 직접 또는 간접으로 드러내는 데이터입니다. 신체·정신·유전·성적 상태와 받은 의료 서비스도 포함됩니다.
+- 미국에서 호스팅되는 LLM API로 데이터를 보내기 전에 무엇을 확인해야 합니까?
+- 프롬프트에 개인·민감 데이터가 있는지, 제22·23조 중 어떤 근거인지, 업종 규정상 반출이 금지되는지, 로그 저장 위치, 학습 사용 여부, 마스킹이나 UAE 내 모델로 이전을 피할 수 있는지 확인합니다.
+- 연방 PDPL, DIFC 법, ADGM 규정은 어떻게 다릅니까?
+- 본토와 대부분의 프리존 기업은 연방 PDPL을, DIFC 법인은 개정된 2020년 법 제5호를, ADGM 법인은 2021년 데이터 보호 규정을 따릅니다. 그룹은 법인별로 구분합니다.
+- UAE 주권형 배포에 적합한 오픈 웨이트 모델은 무엇입니까?
+- 후보는 Falcon 3(아부다비 TII), Jais 2(아랍어-영어, 8B·70B), Llama 3.1, Qwen3입니다. 라이선스가 다르므로 모델 카드를 읽으시기 바랍니다. PromptQuorum은 이 모델들을 PDPL 용도로 테스트하지 않았습니다. [아랍어 로컬 LLM 가이드](/ko/local-llms/best-arabic-local-llms-2026)를 참고하시기 바랍니다.
+- [기업 컴플라이언스: GDPR, HIPAA, SOC2와 AI 규정](/ko/local-llms/enterprise-compliance-local-llms): 글로벌 체계와 비교
+- [On-Prem Air-Gapped Local LLM](/ko/local-llms/on-prem-air-gapped-local-llm): 기밀·규제 데이터용 오프라인 배포
+- [아랍어 로컬 LLM: Jais와 Falcon](/ko/local-llms/best-arabic-local-llms-2026): 아랍어 모델
+- [로컬 LLM 보안·개인정보 점검표](/ko/local-llms/local-llm-security-privacy-checklist): 확인 항목
+- [기업이 로컬 LLM을 쓰는 이유](/ko/local-llms/why-enterprises-use-local-llms): 사업 및 컴플라이언스 근거
+- [2021년 연방 법령 제45호(공식 법령 포털)](https://uaelegislation.gov.ae/en/legislations/1972)
+- [UAE 정부 포털: 데이터 보호 법률](https://u.ae/en/about-the-uae/digital-uae/data/data-protection-laws)
+- [2021년 연방 법령 제45호 영문본(Lexis Middle East 사본)](https://privacyarabia.com/wp-content/uploads/2022/08/Decree-Law-45-2021-Data-Protection-Law-English.pdf)
+- [UAE 내각: AI·데이터청](https://uaecabinet.ae/en/news/mohammed-bin-rashid-approves-establishing-artificial-intelligence-and-data-authority)
+- [중앙은행 규정집: 소비자 데이터 보호](https://rulebook.centralbank.ae/en/rulebook/article-6-protection-consumer-data-and-assets)
+- [The National: 중앙은행과 Core42의 금융 주권 클라우드(2026년 2월 25일)](https://www.thenationalnews.com/business/banking/2026/02/25/uae-central-bank-and-core42-to-develop-sovereign-financial-cloud-infrastructure/)
+- [Global Compliance News: UAE 건강 데이터 이전](https://www.globalcompliancenews.com/2021/07/21/united-arab-emirates-health-data-law-permitted-transfers-of-health-data-06072021/)
+- [Bird & Bird: DIFC 데이터 보호법 개정](https://www.twobirds.com/en/insights/2025/united-arab-emirates/difc-enacts-amendments-to-data-protection-law)
+- [AGORA: DIFC Regulation 10 원문](https://agora.eto.tech/instrument/1773)
+- [ADGM 데이터 보호 사무국: 지침](https://adgm.com/operating-in-adgm/office-of-data-protection/guidance)
+- [Securiti: UAE PDPL 개요](https://securiti.ai/uae-personal-data-protection-law/)
+- 모델 카드: [Jais 2](https://huggingface.co/inceptionai/Jais-2-8B-Chat), [Falcon 3](https://huggingface.co/tiiuae/Falcon3-7B-Instruct), [Llama 3.1](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct), [Qwen3](https://huggingface.co/Qwen/Qwen3-8B)
+- UAE 데이터센터의 GPU 서버에서 오픈 웨이트 모델 실행.
+- UAE에 데이터센터를 둔 사업자, 처리 위치 확인.
+- 익명화 데이터로 조정하고 가중치는 국내 배포.

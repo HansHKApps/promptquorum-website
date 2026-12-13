@@ -1,0 +1,479 @@
+
+## 2026-12-13 (vs origin/main)
+- **Blackbox AI CLI is a terminal coding agent from Blackbox AI Technologies Inc. with a multi-agent mode that runs the same task through several agents on separate Git branches.** Blackbox\'s pricing page lists only an Enterprise plan, and its "fully open source" claim names no license. An older npm 
+- Yes. Blackbox documents a command-line coding agent at blackbox.ai/cli, separate from its VS Code extension and web app. Its public pricing page lists only an Enterprise plan with custom, annual, committed-spend pricing. A third-party review lists consumer plans at $10, $20, and $40 per month, which
+- Official product page and docs: blackbox.ai/cli, separate from the VS Code extension
+- Install: shell script or PowerShell; the npm name @blackbox/cli was not found on npm
+- Blackbox\'s public pricing page lists only a custom Enterprise plan
+- License: "open source" with none named; npm package 1.0.2 includes GPL-3.0
+- Multi-agent mode needs a Git repository; Codex and Gemini need their own API keys
+- Install with a shell script (`curl -fsSL https://blackbox.ai/install.sh | bash` on macOS/Linux) or PowerShell on Windows; Node.js 20 or newer is required by the script
+- A `/multi-agent` command runs one task through several agents, each on its own Git branch; Codex and Gemini join when their API keys are configured
+- Read pricing and license figures for this tool with care. Blackbox\'s public pages name no license for the current CLI and show no consumer price list, so figures from other sites are attributed here to their source and not treated as confirmed.
+- Multi-agent mode: `/multi-agent` runs the same task in parallel on separate Git branches. The product page lists Blackbox, Claude Code, Codex, Gemini, Goose, OpenCode, and Qwen, and a "Chairman LLM" picks a result that you can override
+- Headless mode (`-p`) for scripts and CI pipelines, per the product page
+- API keys: a Blackbox key covers the Blackbox, Claude, Goose, OpenCode, and Qwen agents; Codex needs an OpenAI key and Gemini a Gemini key, per the [command reference](https://docs.blackbox.ai/features/blackbox-cli/commands-reference.md)
+- **Some points about Blackbox AI CLI cannot be settled from Blackbox\'s own public pages.** Here is what is known and what is open.
+- License: the product page says the CLI is fully open source with code on GitHub, but names no license. The [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) package 1.0.2, published under a Blackbox maintainer account, includes a GPL-3.0 license file. Whether that 
+- Source repository: the npm package README points to github.com/blackboxaicode/cli, and its metadata to github.com/llmcod/blackbox_cli. Neither repository could be opened
+- Consumer pricing: blackbox.ai/pricing lists only an Enterprise plan. [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/) reported Pro at $10, Pro Plus at $20, and Pro Max at $40 per month (August 2026); Blackbox\'s public page does not confir
+- npm package: the product page gives `npm install -g @blackbox/cli`, but the public npm registry returned "not found" for that name. [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) exists, with 1.0.2 as its latest version, published January 20, 2026
+- Funding and valuation: third-party company trackers disagree, some list no funding at all, and no official Blackbox announcement stating an amount, date, or investor list was found
+- Not confirmed. The public pricing page lists only Enterprise. Third-party figures of $10 to $40 per month are unverified.
+- No license named for the current CLI. The older npm package 1.0.2 includes a GPL-3.0 license file.
+- npm package 1.0.2, January 20, 2026. The current v2 installer publishes no release date.
+- **The product page offers npm and shell-script installs; the getting-started docs show the shell script and PowerShell.**
+- Older npm package (1.0.2)
+- [npmjs.com/package/@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli)
+- What the Windows command does: `irm` downloads the script and `iex` runs it, so read it first. If PowerShell reports an execution policy error, the docs suggest `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` for that session only. Both scripts require Node.js 20 or newer. The release l
+- The license of the current CLI release is not named; do not assume the GPL-3.0 file in the older npm package covers it
+- Billing complaints exist: on [Trustpilot](https://www.trustpilot.com/review/blackbox.ai), Blackbox AI had a TrustScore of 2.4 out of 5 from 103 reviews, with repeated reports of charges after cancellation. The profile is unclaimed, the reviews cover all Blackbox products, and they may not be represe
+- How recently the current CLI was updated is unclear: the newest dated package is from January 20, 2026, and the v2 installer shows no date. Check before relying on it
+- Most confusion about Blackbox AI CLI comes from mixing up versions, package names, and third-party price lists.
+- Mistake 1: Assuming one license covers every version
+- The npm package 1.0.2 includes GPL-3.0. The current product page says "open source" without naming a license. Check the license file of the build you actually install.
+- Mistake 2: Trusting a package name without checking the registry
+- `@blackbox/cli` appears on the product page but was not found on npm. Do not install a similarly named package from an unknown publisher; check the publisher first.
+- Blackbox\'s public pricing page lists only a custom Enterprise plan. [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/) reported consumer plans of $10, $20, and $40 per month (August 2026); confirm the price in your Blackbox account before p
+- Blackbox says it is fully open source but names no license on the product page. Its npm package 1.0.2 includes a GPL-3.0 license file; no public source repository could be opened.
+- On macOS or Linux run `curl -fsSL https://blackbox.ai/install.sh | bash`. On Windows PowerShell run `iex (irm https://blackbox.ai/install.ps1)`. Then run `blackbox configure` and enter your API key. The product page also shows an npm command whose package was not found on npm.
+- `/multi-agent` runs one task through several agents at once, each on its own Git branch, inside a Git repository. Claude and Blackbox are the documented defaults; Codex and Gemini join when their keys are set. On Windows PowerShell only the Blackbox and Claude agents are available.
+- This review could not confirm a figure from an official Blackbox source. Third-party company trackers disagree and some list no funding at all, so treat any specific number as unconfirmed.
+- Yes. On [Trustpilot](https://www.trustpilot.com/review/blackbox.ai) the TrustScore was 2.4 out of 5 from 103 reviews, with repeated complaints about charges after cancellation and slow support. The profile is unclaimed and the reviews are not specific to the CLI.
+- Blackbox AI is a coding-assistant company, Blackbox AI Technologies Inc., based in San Francisco. It offers a terminal agent (this CLI), editor extensions, a web app, and enterprise inference services.
+- The script itself downloads without payment, but the CLI needs a Blackbox account and API key. Blackbox\'s public pricing page does not list a free or consumer plan, so check your dashboard for limits and costs.
+- What does iex (irm https://blackbox.ai/install.ps1) do?
+- It is the Windows install command: `irm` fetches the script from blackbox.ai and `iex` executes it in PowerShell. Read the script before running it, and run it only from the official domain.
+- Does Blackbox CLI have a GitHub repository?
+- Blackbox says the code is on GitHub but links no repository on the product page. The repository addresses in its npm package could not be opened.
+- When was Blackbox CLI last updated?
+- The newest dated npm package is 1.0.2 from January 20, 2026. The current installer downloads a separate v2 build with no published release date, so check for recent activity before relying on it.
+- https://www.npmjs.com/package/@blackbox_ai/blackbox-cli
+- Registry entry for the older npm package, its versions, and its license file.
+- https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/
+- iTechGuides: BLACKBOX AI review
+- Third-party source for the consumer plan prices quoted here (August 2026).
+- **Blackbox AI CLI ist ein Terminal-Coding-Agent von Blackbox AI Technologies Inc. mit einem Multi-Agent-Modus, der dieselbe Aufgabe von mehreren Agenten auf getrennten Git-Branches bearbeiten lässt.** Die Preisseite von Blackbox führt nur einen Enterprise-Tarif, und die Angabe "vollständig Open Sour
+- Ja. Blackbox dokumentiert unter blackbox.ai/cli einen Coding-Agenten für die Kommandozeile, getrennt von VS-Code-Erweiterung und Web-App. Die öffentliche Preisseite führt nur einen Enterprise-Tarif mit individuellen Preisen und jährlicher Mindestabnahme. Eine Drittanbieter-Rezension nennt Verbrauche
+- Offizielle Produktseite und Doku: blackbox.ai/cli, getrennt von der VS-Code-Erweiterung
+- Installation per Shell-Skript oder PowerShell; @blackbox/cli war auf npm nicht zu finden
+- Die öffentliche Preisseite führt nur einen individuellen Enterprise-Tarif
+- Lizenz: "Open Source" ohne Namen; npm-Paket 1.0.2 enthält GPL-3.0
+- Multi-Agent braucht ein Git-Repository; Codex und Gemini brauchen eigene API-Schlüssel
+- Installation per Shell-Skript (`curl -fsSL https://blackbox.ai/install.sh | bash` auf macOS/Linux) oder PowerShell unter Windows; das Skript verlangt Node.js 20 oder neuer
+- Der Befehl `/multi-agent` lässt eine Aufgabe von mehreren Agenten bearbeiten, jeder auf eigenem Git-Branch; Codex und Gemini kommen hinzu, wenn ihre API-Schlüssel eingerichtet sind
+- Preis- und Lizenzangaben zu diesem Tool sollten Sie vorsichtig lesen. Die öffentlichen Seiten von Blackbox nennen keine Lizenz für die aktuelle CLI und keine Preisliste für Verbraucher. Zahlen anderer Websites werden hier mit Quelle genannt und gelten nicht als bestätigt.
+- Multi-Agent-Modus: `/multi-agent` bearbeitet dieselbe Aufgabe parallel auf getrennten Git-Branches. Die Produktseite nennt Blackbox, Claude Code, Codex, Gemini, Goose, OpenCode und Qwen; ein "Chairman LLM" wählt ein Ergebnis, das Sie überstimmen können
+- Headless-Modus (`-p`) für Skripte und CI-Pipelines, laut Produktseite
+- API-Schlüssel: Ein Blackbox-Schlüssel deckt die Agenten Blackbox, Claude, Goose, OpenCode und Qwen ab; Codex braucht einen OpenAI-Schlüssel und Gemini einen Gemini-Schlüssel, laut [Befehlsreferenz](https://docs.blackbox.ai/features/blackbox-cli/commands-reference.md)
+- **Einige Punkte zu Blackbox AI CLI lassen sich mit den öffentlichen Seiten von Blackbox nicht klären.** Das ist bekannt und das ist offen.
+- Lizenz: Laut Produktseite ist die CLI vollständig Open Source mit Code auf GitHub, eine Lizenz wird nicht genannt. Das Paket [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) 1.0.2, veröffentlicht über ein Betreuerkonto von Blackbox, enthält eine GPL-3.0-Lizenzdate
+- Quellcode-Repository: Die README des npm-Pakets verweist auf github.com/blackboxaicode/cli, die Metadaten auf github.com/llmcod/blackbox_cli. Keines der beiden Repositorys ließ sich öffnen
+- Verbraucherpreise: blackbox.ai/pricing führt nur einen Enterprise-Tarif. [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/) nannte Pro für 10 $, Pro Plus für 20 $ und Pro Max für 40 $ pro Monat (August 2026); die öffentliche Seite von Blackb
+- npm-Paket: Die Produktseite nennt `npm install -g @blackbox/cli`, die öffentliche npm-Registry meldete für diesen Namen jedoch "not found". [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) existiert, neueste Version 1.0.2 vom 20. Januar 2026
+- Finanzierung und Bewertung: Firmendatenbanken Dritter widersprechen sich, manche führen gar keine Finanzierung, und eine offizielle Mitteilung von Blackbox mit Betrag, Datum oder Investorenliste war nicht zu finden
+- Nicht bestätigt. Die öffentliche Preisseite führt nur Enterprise. Drittangaben von 10 $ bis 40 $ monatlich sind ungeprüft.
+- Keine Lizenz für die aktuelle CLI genannt. Das ältere npm-Paket 1.0.2 enthält eine GPL-3.0-Lizenzdatei.
+- npm-Paket 1.0.2 vom 20. Januar 2026. Der aktuelle v2-Installer nennt kein Veröffentlichungsdatum.
+- **Die Produktseite nennt Installation per npm und Shell-Skript; die Getting-Started-Doku zeigt Shell-Skript und PowerShell.**
+- Älteres npm-Paket (1.0.2)
+- [npmjs.com/package/@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli)
+- Was der Windows-Befehl macht: `irm` lädt das Skript, `iex` führt es aus – lesen Sie es also vorher. Meldet PowerShell einen Execution-Policy-Fehler, empfiehlt die Doku `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` nur für diese Sitzung. Beide Skripte verlangen Node.js 20 oder neuer. D
+- Für die aktuelle CLI-Version ist keine Lizenz genannt; gehen Sie nicht davon aus, dass die GPL-3.0-Datei des älteren npm-Pakets dafür gilt
+- Es gibt Beschwerden zur Abrechnung: Auf [Trustpilot](https://www.trustpilot.com/review/blackbox.ai) hatte Blackbox AI einen TrustScore von 2,4 von 5 bei 103 Bewertungen, mit wiederholten Berichten über Abbuchungen nach Kündigung. Das Profil ist nicht beansprucht, die Bewertungen betreffen alle Black
+- Wie aktuell die CLI gepflegt wird, ist unklar: Das neueste datierte Paket stammt vom 20. Januar 2026, der v2-Installer zeigt kein Datum. Prüfen Sie das, bevor Sie sich darauf verlassen
+- Die meiste Verwirrung um Blackbox AI CLI entsteht, wenn Versionen, Paketnamen und Preislisten Dritter vermischt werden.
+- Fehler 1: Annehmen, eine Lizenz gelte für alle Versionen
+- Das npm-Paket 1.0.2 enthält GPL-3.0. Die aktuelle Produktseite sagt "Open Source", ohne eine Lizenz zu nennen. Prüfen Sie die Lizenzdatei des Builds, den Sie tatsächlich installieren.
+- Fehler 2: Einem Paketnamen vertrauen, ohne die Registry zu prüfen
+- `@blackbox/cli` steht auf der Produktseite, war aber auf npm nicht zu finden. Installieren Sie kein ähnlich benanntes Paket eines unbekannten Herausgebers; prüfen Sie zuerst den Herausgeber.
+- Die öffentliche Preisseite von Blackbox führt nur einen individuellen Enterprise-Tarif. [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/) nannte Verbrauchertarife für 10 $, 20 $ und 40 $ pro Monat (August 2026); prüfen Sie den Preis in Ihre
+- Blackbox bezeichnet die CLI als vollständig Open Source, nennt auf der Produktseite aber keine Lizenz. Das npm-Paket 1.0.2 enthält eine GPL-3.0-Lizenzdatei; ein öffentliches Quellcode-Repository ließ sich nicht öffnen.
+- Unter macOS oder Linux: `curl -fsSL https://blackbox.ai/install.sh | bash`. In der Windows PowerShell: `iex (irm https://blackbox.ai/install.ps1)`. Danach `blackbox configure` ausführen und den API-Schlüssel eingeben. Die Produktseite zeigt zudem einen npm-Befehl, dessen Paket auf npm nicht zu finde
+- `/multi-agent` lässt mehrere Agenten gleichzeitig an einer Aufgabe arbeiten, jeden auf eigenem Git-Branch, innerhalb eines Git-Repositorys. Claude und Blackbox sind laut Doku Standard; Codex und Gemini kommen mit eigenen Schlüsseln hinzu. In der Windows PowerShell stehen nur die Agenten Blackbox und
+- Diese Review konnte keine Zahl aus einer offiziellen Blackbox-Quelle bestätigen. Firmendatenbanken Dritter widersprechen sich, manche führen gar keine Finanzierung; behandeln Sie jede konkrete Zahl als unbestätigt.
+- Ja. Auf [Trustpilot](https://www.trustpilot.com/review/blackbox.ai) lag der TrustScore bei 2,4 von 5 bei 103 Bewertungen, mit wiederholten Beschwerden über Abbuchungen nach Kündigung und langsamen Support. Das Profil ist nicht beansprucht, und die Bewertungen beziehen sich nicht speziell auf die CLI
+- Blackbox AI ist ein Anbieter von Coding-Assistenten, die Blackbox AI Technologies Inc. mit Sitz in San Francisco. Das Angebot umfasst einen Terminal-Agenten (diese CLI), Editor-Erweiterungen, eine Web-App und Inferenzdienste für Unternehmen.
+- Ist Blackbox AI CLI kostenlos?
+- Das Skript lässt sich ohne Zahlung laden, die CLI braucht aber ein Blackbox-Konto und einen API-Schlüssel. Die öffentliche Preisseite führt keinen kostenlosen oder Verbrauchertarif; prüfen Sie Limits und Kosten in Ihrem Dashboard.
+- Was macht iex (irm https://blackbox.ai/install.ps1)?
+- Das ist der Installationsbefehl für Windows: `irm` holt das Skript von blackbox.ai, `iex` führt es in der PowerShell aus. Lesen Sie das Skript vorher und nutzen Sie nur die offizielle Domain.
+- Gibt es ein GitHub-Repository für Blackbox CLI?
+- Blackbox gibt an, der Code liege auf GitHub, verlinkt auf der Produktseite aber kein Repository. Die im npm-Paket genannten Repository-Adressen ließen sich nicht öffnen.
+- Wann wurde Blackbox CLI zuletzt aktualisiert?
+- Das neueste datierte npm-Paket ist 1.0.2 vom 20. Januar 2026. Der aktuelle Installer lädt einen eigenen v2-Build ohne veröffentlichtes Datum; prüfen Sie die Aktivität, bevor Sie sich darauf verlassen.
+- https://www.npmjs.com/package/@blackbox_ai/blackbox-cli
+- Registry-Eintrag des älteren npm-Pakets mit Versionen und Lizenzdatei.
+- https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/
+- iTechGuides: BLACKBOX AI Review
+- Drittquelle für die hier genannten Verbraucherpreise (August 2026).
+- **Blackbox AI CLI est un agent de codage en ligne de commande de Blackbox AI Technologies Inc., avec un mode multi-agents qui confie la même tâche à plusieurs agents sur des branches Git distinctes.** La page tarifaire de Blackbox n\'affiche qu\'une offre Enterprise, et la mention « entièrement open
+- Oui. Blackbox documente sur blackbox.ai/cli un agent de codage en ligne de commande, distinct de son extension VS Code et de son application web. Sa page tarifaire publique n\'affiche qu\'une offre Enterprise sur devis, avec engagement annuel. Un avis tiers cite des formules grand public à 10 $, 20 
+- Page produit et documentation officielles : blackbox.ai/cli, hors extension VS Code
+- Installation par script shell ou PowerShell ; @blackbox/cli introuvable sur npm
+- La page tarifaire publique n\'affiche qu\'une offre Enterprise sur devis
+- Licence : « open source » sans précision ; le paquet npm 1.0.2 contient GPL-3.0
+- Le mode multi-agents exige un dépôt Git ; Codex et Gemini demandent leurs clés API
+- Installation par script shell (`curl -fsSL https://blackbox.ai/install.sh | bash` sur macOS/Linux) ou PowerShell sous Windows ; le script exige Node.js 20 ou plus
+- La commande `/multi-agent` confie une tâche à plusieurs agents, chacun sur sa branche Git ; Codex et Gemini s\'ajoutent quand leurs clés API sont configurées
+- Les tarifs et la licence de cet outil sont à lire avec prudence. Les pages publiques de Blackbox ne nomment aucune licence pour la CLI actuelle et n\'affichent aucun tarif grand public ; les chiffres d\'autres sites sont attribués à leur source et ne sont pas considérés comme confirmés.
+- Mode multi-agents : `/multi-agent` exécute la même tâche en parallèle sur des branches Git distinctes. La page produit cite Blackbox, Claude Code, Codex, Gemini, Goose, OpenCode et Qwen ; un « Chairman LLM » choisit un résultat que vous pouvez remplacer
+- Mode headless (`-p`) pour les scripts et pipelines CI, selon la page produit
+- Clés API : une clé Blackbox couvre les agents Blackbox, Claude, Goose, OpenCode et Qwen ; Codex demande une clé OpenAI et Gemini une clé Gemini, selon la [référence des commandes](https://docs.blackbox.ai/features/blackbox-cli/commands-reference.md)
+- **Certains points sur Blackbox AI CLI ne peuvent pas être tranchés avec les pages publiques de Blackbox.** Voici ce qui est établi et ce qui reste ouvert.
+- Licence : la page produit indique que la CLI est entièrement open source, avec le code sur GitHub, sans nommer de licence. Le paquet [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) 1.0.2, publié par un compte mainteneur de Blackbox, contient un fichier de licence
+- Dépôt source : le README du paquet npm renvoie à github.com/blackboxaicode/cli et ses métadonnées à github.com/llmcod/blackbox_cli. Aucun des deux dépôts n\'a pu être ouvert
+- Tarifs grand public : blackbox.ai/pricing n\'affiche qu\'une offre Enterprise. [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/) indiquait Pro à 10 $, Pro Plus à 20 $ et Pro Max à 40 $ par mois (août 2026) ; la page publique de Blackbox ne 
+- Paquet npm : la page produit indique `npm install -g @blackbox/cli`, mais le registre npm public a répondu « not found » pour ce nom. [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) existe, dernière version 1.0.2 du 20 janvier 2026
+- Financement et valorisation : les bases d\'entreprises tierces se contredisent, certaines n\'indiquent aucune levée de fonds, et aucun communiqué officiel de Blackbox précisant montant, date ou investisseurs n\'a été trouvé
+- Non confirmés. La page publique n\'affiche qu\'Enterprise. Les montants tiers de 10 à 40 $ par mois ne sont pas vérifiés.
+- Aucune licence nommée pour la CLI actuelle. L\'ancien paquet npm 1.0.2 contient un fichier GPL-3.0.
+- Paquet npm 1.0.2 du 20 janvier 2026. L\'installateur v2 actuel ne publie aucune date de version.
+- **La page produit propose npm et un script shell ; la documentation de démarrage montre le script shell et PowerShell.**
+- Ancien paquet npm (1.0.2)
+- [npmjs.com/package/@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli)
+- Ce que fait la commande Windows : `irm` télécharge le script et `iex` l\'exécute, lisez-le donc avant. Si PowerShell signale une erreur de stratégie d\'exécution, la documentation propose `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` pour cette seule session. Les deux scripts exigent 
+- La licence de la version actuelle n\'est pas nommée ; ne supposez pas que le fichier GPL-3.0 de l\'ancien paquet npm la couvre
+- Des plaintes de facturation existent : sur [Trustpilot](https://www.trustpilot.com/review/blackbox.ai), Blackbox AI affichait un TrustScore de 2,4 sur 5 pour 103 avis, avec des signalements répétés de prélèvements après résiliation. Le profil n\'est pas revendiqué, les avis concernent tous les produ
+- La date de la dernière mise à jour de la CLI actuelle n\'est pas claire : le paquet daté le plus récent est du 20 janvier 2026 et l\'installateur v2 n\'affiche aucune date. Vérifiez avant de vous y fier
+- La plupart des confusions sur Blackbox AI CLI viennent d\'un mélange entre versions, noms de paquets et grilles tarifaires de tiers.
+- Erreur 1 : supposer qu\'une licence couvre toutes les versions
+- Le paquet npm 1.0.2 contient GPL-3.0. La page produit actuelle dit « open source » sans nommer de licence. Vérifiez le fichier de licence de la version que vous installez réellement.
+- Erreur 2 : se fier à un nom de paquet sans vérifier le registre
+- `@blackbox/cli` figure sur la page produit mais est introuvable sur npm. N\'installez pas un paquet au nom proche d\'un éditeur inconnu ; vérifiez d\'abord l\'éditeur.
+- La page tarifaire publique de Blackbox n\'affiche qu\'une offre Enterprise sur devis. [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/) indiquait des formules à 10 $, 20 $ et 40 $ par mois (août 2026) ; confirmez le prix dans votre compte B
+- Blackbox la dit entièrement open source mais ne nomme aucune licence sur la page produit. Son paquet npm 1.0.2 contient un fichier de licence GPL-3.0 ; aucun dépôt source public n\'a pu être ouvert.
+- Sous macOS ou Linux : `curl -fsSL https://blackbox.ai/install.sh | bash`. Sous Windows PowerShell : `iex (irm https://blackbox.ai/install.ps1)`. Lancez ensuite `blackbox configure` et saisissez votre clé API. La page produit montre aussi une commande npm dont le paquet est introuvable sur npm.
+- `/multi-agent` fait travailler plusieurs agents en même temps sur une tâche, chacun sur sa branche, dans un dépôt Git. Claude et Blackbox sont les agents par défaut documentés ; Codex et Gemini s\'ajoutent avec leurs clés. Sous Windows PowerShell, seuls les agents Blackbox et Claude sont disponibles
+- Cette revue n\'a pu confirmer aucun chiffre auprès d\'une source officielle de Blackbox. Les bases d\'entreprises tierces se contredisent et certaines n\'indiquent aucune levée de fonds ; considérez tout chiffre précis comme non confirmé.
+- Oui. Sur [Trustpilot](https://www.trustpilot.com/review/blackbox.ai), le TrustScore était de 2,4 sur 5 pour 103 avis, avec des plaintes répétées sur des prélèvements après résiliation et un support lent. Le profil n\'est pas revendiqué et les avis ne portent pas spécifiquement sur la CLI.
+- Qu\'est-ce que Blackbox AI ?
+- Blackbox AI est un éditeur d\'assistants de codage, Blackbox AI Technologies Inc., basé à San Francisco. Il propose un agent en terminal (cette CLI), des extensions d\'éditeur, une application web et des services d\'inférence pour les entreprises.
+- Blackbox AI CLI est-il gratuit ?
+- Le script se télécharge sans paiement, mais la CLI exige un compte Blackbox et une clé API. La page tarifaire publique ne liste aucune offre gratuite ou grand public ; vérifiez les limites et les coûts dans votre tableau de bord.
+- Que fait iex (irm https://blackbox.ai/install.ps1) ?
+- C\'est la commande d\'installation Windows : `irm` récupère le script sur blackbox.ai et `iex` l\'exécute dans PowerShell. Lisez le script avant et n\'utilisez que le domaine officiel.
+- Blackbox CLI a-t-il un dépôt GitHub ?
+- Blackbox indique que le code est sur GitHub mais ne lie aucun dépôt sur la page produit. Les adresses de dépôt de son paquet npm n\'ont pas pu être ouvertes.
+- Quand Blackbox CLI a-t-il été mis à jour ?
+- Le paquet npm daté le plus récent est la 1.0.2 du 20 janvier 2026. L\'installateur actuel télécharge une version v2 distincte sans date publiée ; vérifiez l\'activité du projet avant de vous y fier.
+- https://www.npmjs.com/package/@blackbox_ai/blackbox-cli
+- Fiche de registre de l\'ancien paquet npm, avec ses versions et son fichier de licence.
+- https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/
+- iTechGuides : avis BLACKBOX AI
+- Source tierce des tarifs grand public cités ici (août 2026).
+- **Blackbox AI CLIは、Blackbox AI Technologies Inc.のターミナル型コーディングエージェントで、同じタスクを複数のエージェントに別々のGitブランチで実行させるマルチエージェントモードを備えています。**Blackboxの料金ページに掲載されているのはEnterpriseプランのみで、「完全にオープンソース」という説明にはライセンス名がありません。Blackboxの旧npmパッケージにはGPL-3.0のライセンスファイルが含まれる一方、製品ページに記載されたnpm名`@blackbox/cli`は公開npmレジストリに見つかりませんでした。
+- はい。Blackboxはblackbox.ai/cliでコマンドライン用コーディングエージェントを文書化しており、VS Code拡張機能やWebアプリとは別製品です。公開されている料金ページにあるのは、年間コミット制の個別見積もりによるEnterpriseプランのみです。第三者レビューは月額$10、$20、$40の個人向けプランを挙げていますが、PromptQuorumはBlackbox自身のページで確認できませんでした。
+- 公式の製品ページと文書はblackbox.ai/cli（VS Code拡張とは別）
+- シェルスクリプトかPowerShellで導入。@blackbox/cliはnpmにない
+- 公開料金ページは個別見積もりのEnterpriseのみ
+- ライセンス名の記載なし。npm版1.0.2はGPL-3.0を同梱
+- マルチエージェントはGit必須。CodexとGeminiは各APIキーが必要
+- シェルスクリプト（macOS/Linuxでは`curl -fsSL https://blackbox.ai/install.sh | bash`）またはWindowsのPowerShellで導入します。スクリプトにはNode.js 20以降が必要です
+- `/multi-agent`コマンドは1つのタスクを複数のエージェントに別々のGitブランチで実行させます。CodexとGeminiはAPIキーを設定すると加わります
+- このツールの料金とライセンスの数字は慎重に読んでください。Blackboxの公開ページは現行CLIのライセンス名も個人向け料金表も示していないため、他サイトの数字は出典を明記して掲載し、確認済みとは扱いません。
+- マルチエージェントモード: `/multi-agent`は同じタスクを別々のGitブランチで並行実行します。製品ページはBlackbox、Claude Code、Codex、Gemini、Goose、OpenCode、Qwenを挙げ、「Chairman LLM」が選んだ結果は変更できます
+- スクリプトやCIパイプライン向けのヘッドレスモード（`-p`）。製品ページによる説明です
+- APIキー: BlackboxのキーでBlackbox、Claude、Goose、OpenCode、Qwenの各エージェントを利用できます。CodexにはOpenAIのキー、GeminiにはGeminiのキーが必要です（[コマンドリファレンス](https://docs.blackbox.ai/features/blackbox-cli/commands-reference.md)による）
+- **Blackbox AI CLIには、Blackboxの公開ページだけでは決着しない点があります。**分かっていることと未解決の点をまとめます。
+- ライセンス: 製品ページは完全なオープンソースでコードはGitHubにあると述べていますが、ライセンス名はありません。Blackboxのメンテナーアカウントが公開した[@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) 1.0.2にはGPL-3.0のライセンスファイルが含まれます。現行インストーラーが取得するビルドにも適用されるかは示されていません
+- ソースリポジトリ: npmパッケージのREADMEはgithub.com/blackboxaicode/cliを、メタデータはgithub.com/llmcod/blackbox_cliを参照していますが、どちらも開けませんでした
+- 個人向け料金: blackbox.ai/pricingに掲載されているのはEnterpriseプランのみです。[iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/)はPro $10、Pro Plus $20、Pro Max $40（いずれも月額、2026年8月）と報じていますが、Blackboxの公開ページでは確認できません
+- npmパッケージ: 製品ページは`npm install -g @blackbox/cli`を案内していますが、公開npmレジストリはこの名前に「not found」を返しました。[@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli)は存在し、最新版は2026年1月20日公開の1.0.2です
+- 資金調達と評価額: 第三者の企業データベースの記載は食い違い、資金調達の記録がないものもあります。金額、日付、投資家を明記したBlackboxの公式発表は見つかりませんでした
+- 未確認です。公開料金ページはEnterpriseのみで、第三者が挙げる月額$10〜40は検証されていません。
+- 現行CLIのライセンス名は未記載です。旧npmパッケージ1.0.2にはGPL-3.0のファイルがあります。
+- npmパッケージ1.0.2（2026年1月20日）。現行のv2インストーラーは公開日を示していません。
+- **製品ページはnpmとシェルスクリプトを、入門ドキュメントはシェルスクリプトとPowerShellを案内しています。**
+- [npmjs.com/package/@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli)
+- Windows用コマンドの動作: `irm`がスクリプトを取得し、`iex`が実行します。実行前に内容を確認してください。PowerShellで実行ポリシーのエラーが出る場合、ドキュメントはそのセッション限定の`Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`を案内しています。どちらのスクリプトもNode.js 20以降が必要です。スクリプトが呼び出すリリース照会は、PromptQuorumが要求したmacOS版とLinux版に「not found」を返したため、その段階で導入が止まる可能性があります。PromptQuoru
+- 現行版のライセンス名は示されていません。旧npmパッケージのGPL-3.0ファイルが適用されると決めつけないでください
+- 請求に関する苦情があります。[Trustpilot](https://www.trustpilot.com/review/blackbox.ai)でのBlackbox AIのTrustScoreは103件のレビューで5点中2.4点で、解約後の請求の報告が繰り返されています。プロフィールは未認証で、レビューはBlackboxの全製品が対象のため、代表的とは限りません
+- 現行CLIの更新時期は不明確です。日付のある最新パッケージは2026年1月20日のもので、v2インストーラーは日付を示していません。依存する前に確認してください
+- Blackbox AI CLIをめぐる混乱の多くは、バージョン、パッケージ名、第三者の料金表を混同することから生じます。
+- 誤り1: 1つのライセンスが全バージョンに適用されると考える
+- npmパッケージ1.0.2はGPL-3.0を同梱しています。現行の製品ページはライセンス名を示さず「オープンソース」と述べています。実際に導入するビルドのライセンスファイルを確認してください。
+- 誤り2: レジストリを確認せずにパッケージ名を信じる
+- `@blackbox/cli`は製品ページに記載されていますが、npmには見つかりません。不明な公開者の似た名前のパッケージは導入せず、まず公開者を確認してください。
+- Blackboxの公開料金ページにあるのは個別見積もりのEnterpriseプランのみです。[iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/)は月額$10、$20、$40の個人向けプランを報じています（2026年8月）。支払う前にBlackboxのアカウントで価格を確認してください。
+- Blackboxは完全なオープンソースとしていますが、製品ページにライセンス名はありません。npmパッケージ1.0.2にはGPL-3.0のファイルがあり、公開ソースリポジトリは開けませんでした。
+- macOSまたはLinuxでは`curl -fsSL https://blackbox.ai/install.sh | bash`、Windows PowerShellでは`iex (irm https://blackbox.ai/install.ps1)`を実行します。次に`blackbox configure`を実行してAPIキーを入力します。製品ページにはnpmコマンドもありますが、そのパッケージはnpmに見つかりません。
+- `/multi-agent`はGitリポジトリ内で複数のエージェントに1つのタスクを別々のブランチで同時に実行させます。文書上の既定はClaudeとBlackboxで、CodexとGeminiはキーを設定すると加わります。Windows PowerShellで使えるのはBlackboxとClaudeのみです。
+- このレビューはBlackboxの公式情報源で数字を確認できませんでした。第三者の企業データベースの記載は食い違い、資金調達の記録がないものもあるため、具体的な数字は未確認として扱ってください。
+- はい。[Trustpilot](https://www.trustpilot.com/review/blackbox.ai)のTrustScoreは103件のレビューで5点中2.4点で、解約後の請求やサポートの遅さへの苦情が繰り返されています。プロフィールは未認証で、レビューはCLIに限ったものではありません。
+- Blackbox AI（ブラックボックスAI）とは何ですか？
+- サンフランシスコに拠点を置くBlackbox AI Technologies Inc.のコーディング支援サービスです。ターミナルエージェント（このCLI）、エディタ拡張機能、Webアプリ、企業向け推論サービスを提供しています。
+- スクリプトは支払いなしで取得できますが、CLIの利用にはBlackboxのアカウントとAPIキーが必要です。公開料金ページに無料や個人向けのプランはないため、上限と費用はダッシュボードで確認してください。
+- iex (irm https://blackbox.ai/install.ps1)は何をしますか？
+- Windows用のインストールコマンドです。`irm`がblackbox.aiからスクリプトを取得し、`iex`がPowerShellで実行します。事前に内容を読み、公式ドメインのみを使ってください。
+- Blackbox CLIのGitHubリポジトリはありますか？
+- BlackboxはコードがGitHubにあると述べていますが、製品ページにリポジトリへのリンクはありません。npmパッケージに記載されたアドレスは開けませんでした。
+- 日付のある最新のnpmパッケージは2026年1月20日の1.0.2です。現行インストーラーは公開日のない別のv2ビルドを取得するため、依存する前に活動状況を確認してください。
+- https://www.npmjs.com/package/@blackbox_ai/blackbox-cli
+- 旧npmパッケージのレジストリ情報、バージョン、ライセンスファイル。
+- https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/
+- iTechGuides: BLACKBOX AIレビュー
+- 本記事の個人向け料金の第三者情報源（2026年8月）。
+- **Blackbox AI CLI 是 Blackbox AI Technologies Inc. 推出的终端编码代理，具备多智能体模式，可让多个代理在各自独立的 Git 分支上处理同一任务。**Blackbox 的定价页面只列出 Enterprise 方案，“完全开源”的说法也没有写明许可证。Blackbox 较早的 npm 包内含 GPL-3.0 许可证文件，而产品页面上给出的 npm 名称`@blackbox/cli`在公开 npm 仓库中找不到。
+- 是的。Blackbox 在 blackbox.ai/cli 上记录了一款命令行编码代理，与其 VS Code 扩展和网页应用是不同产品。公开定价页面只列出按需报价、年度承诺消费的 Enterprise 方案。一篇第三方评测列出每月 $10、$20 和 $40 的个人方案，PromptQuorum 未能在 Blackbox 自己的页面上证实。
+- 官方产品页与文档：blackbox.ai/cli，与 VS Code 扩展分开
+- 用 shell 脚本或 PowerShell 安装；npm 上没有 @blackbox/cli
+- 公开定价页面只列出定制报价的 Enterprise 方案
+- 许可证未写明；npm 包 1.0.2 内含 GPL-3.0
+- 多智能体模式需要 Git 仓库；Codex 和 Gemini 需各自的 API 密钥
+- 通过 shell 脚本安装（macOS/Linux 上为`curl -fsSL https://blackbox.ai/install.sh | bash`），Windows 用 PowerShell；脚本要求 Node.js 20 或更高版本
+- `/multi-agent`命令让多个代理处理同一任务，各自使用独立的 Git 分支；配置了 API 密钥后 Codex 和 Gemini 才会加入
+- 请谨慎看待该工具的价格和许可证数字。Blackbox 的公开页面既未写明当前 CLI 的许可证，也没有个人价目表，因此其他网站的数字在此注明出处，不视为已确认。
+- 多智能体模式：`/multi-agent`在独立的 Git 分支上并行执行同一任务。产品页面列出 Blackbox、Claude Code、Codex、Gemini、Goose、OpenCode 和 Qwen，由“Chairman LLM”挑选结果，你可以改选
+- 用于脚本和 CI 流水线的无头模式（`-p`），依据产品页面
+- API 密钥：一个 Blackbox 密钥可用于 Blackbox、Claude、Goose、OpenCode 和 Qwen 代理；Codex 需要 OpenAI 密钥，Gemini 需要 Gemini 密钥，依据[命令参考](https://docs.blackbox.ai/features/blackbox-cli/commands-reference.md)
+- **关于 Blackbox AI CLI，有些问题仅凭 Blackbox 的公开页面无法定论。**以下是已知和未决的内容。
+- 许可证：产品页面称 CLI 完全开源、代码在 GitHub 上，但未写明许可证。由 Blackbox 维护者账号发布的 [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) 1.0.2 包内含 GPL-3.0 许可证文件；它是否适用于当前安装程序下载的版本，并无说明
+- 源代码仓库：npm 包的 README 指向 github.com/blackboxaicode/cli，元数据指向 github.com/llmcod/blackbox_cli，两个仓库都无法打开
+- 个人定价：blackbox.ai/pricing 只列出 Enterprise 方案。[iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/)称 Pro 每月 $10、Pro Plus $20、Pro Max $40（2026 年 8 月），Blackbox 公开页面无法证实
+- npm 包：产品页面给出`npm install -g @blackbox/cli`，但公开 npm 仓库对该名称返回“not found”。[@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) 确实存在，最新版本为 2026 年 1 月 20 日发布的 1.0.2
+- 融资与估值：第三方企业数据库的记录彼此矛盾，有的没有任何融资记录；未找到写明金额、日期或投资者的 Blackbox 官方公告
+- 未确认。公开定价页面只有 Enterprise；第三方给出的每月 $10–40 未经核实。
+- 当前 CLI 未写明许可证。较早的 npm 包 1.0.2 内含 GPL-3.0 许可证文件。
+- npm 包 1.0.2，2026 年 1 月 20 日。当前的 v2 安装程序未公布版本日期。
+- **产品页面提供 npm 和 shell 脚本两种方式；入门文档展示的是 shell 脚本和 PowerShell。**
+- [npmjs.com/package/@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli)
+- Windows 命令的作用：`irm`下载脚本，`iex`执行脚本，因此请先阅读内容。如果 PowerShell 报执行策略错误，文档建议仅在当前会话使用`Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`。两个脚本都要求 Node.js 20 或更高版本。脚本调用的版本查询对 PromptQuorum 请求的 macOS 和 Linux 版本返回了“not found”，安装可能在这一步中断。PromptQuorum 未运行过这些安装程序。
+- 当前版本未写明许可证；不要假定较早 npm 包中的 GPL-3.0 文件适用于它
+- 存在账单投诉：在 [Trustpilot](https://www.trustpilot.com/review/blackbox.ai) 上，Blackbox AI 的 TrustScore 为 2.4 分（满分 5 分，共 103 条评价），多次有人反映取消后仍被扣费。该页面未被认领，评价涉及 Blackbox 的所有产品，未必具有代表性
+- 当前 CLI 的更新时间不明：最新的带日期软件包为 2026 年 1 月 20 日，v2 安装程序不显示日期。依赖它之前请先确认
+- 关于 Blackbox AI CLI 的多数困惑，来自混淆版本、包名和第三方价目表。
+- npm 包 1.0.2 内含 GPL-3.0；当前产品页面只说“开源”而未写明许可证。请查看你实际安装版本的许可证文件。
+- `@blackbox/cli`出现在产品页面上，但 npm 上找不到。不要安装来历不明的发布者的相似名称软件包，先核实发布者。
+- Blackbox 公开定价页面只列出定制报价的 Enterprise 方案。[iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/)称个人方案为每月 $10、$20 和 $40（2026 年 8 月）；付款前请在 Blackbox 账户中确认价格。
+- Blackbox 称其完全开源，但产品页面未写明许可证。其 npm 包 1.0.2 内含 GPL-3.0 许可证文件；没有可打开的公开源代码仓库。
+- 在 macOS 或 Linux 上运行`curl -fsSL https://blackbox.ai/install.sh | bash`，在 Windows PowerShell 上运行`iex (irm https://blackbox.ai/install.ps1)`。然后执行`blackbox configure`并输入 API 密钥。产品页面还给出一条 npm 命令，但该包在 npm 上找不到。
+- `/multi-agent`在 Git 仓库内让多个代理同时处理一个任务，各用一个分支。文档中的默认代理是 Claude 和 Blackbox；配置密钥后加入 Codex 和 Gemini。Windows PowerShell 上只能使用 Blackbox 和 Claude 代理。
+- 本评测未能从 Blackbox 官方来源确认任何数字。第三方企业数据库的记录彼此矛盾，有的没有融资记录，请将任何具体数字视为未确认。
+- 有。[Trustpilot](https://www.trustpilot.com/review/blackbox.ai) 上的 TrustScore 为 2.4 分（满分 5 分，103 条评价），多次投诉取消后扣费和客服缓慢。该页面未被认领，评价并非专门针对 CLI。
+- Blackbox AI 是总部位于旧金山的 Blackbox AI Technologies Inc. 的编码助手服务，提供终端代理（即本 CLI）、编辑器扩展、网页应用和企业推理服务。
+- 脚本无需付费即可下载，但使用 CLI 需要 Blackbox 账户和 API 密钥。公开定价页面没有列出免费或个人方案，请在控制台查看限额和费用。
+- iex (irm https://blackbox.ai/install.ps1) 是做什么的？
+- 这是 Windows 安装命令：`irm`从 blackbox.ai 获取脚本，`iex`在 PowerShell 中执行。请先阅读脚本，并只使用官方域名。
+- Blackbox CLI 有 GitHub 仓库吗？
+- Blackbox 称代码在 GitHub 上，但产品页面没有链接任何仓库。npm 包中给出的仓库地址无法打开。
+- Blackbox CLI 最近一次更新是什么时候？
+- 最新的带日期 npm 包是 2026 年 1 月 20 日的 1.0.2。当前安装程序下载的是未公布日期的另一个 v2 版本，依赖前请确认项目是否仍在活跃维护。
+- https://www.npmjs.com/package/@blackbox_ai/blackbox-cli
+- https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/
+- iTechGuides：BLACKBOX AI 评测
+- 本文所引个人方案价格的第三方来源（2026 年 8 月）。
+- **Blackbox AI CLI es un agente de programación para terminal de Blackbox AI Technologies Inc., con un modo multiagente que encarga la misma tarea a varios agentes en ramas Git separadas.** La página de precios de Blackbox solo muestra un plan Enterprise y la afirmación «totalmente de código abierto»
+- Sí. Blackbox documenta en blackbox.ai/cli un agente de programación para la línea de comandos, distinto de su extensión de VS Code y su aplicación web. Su página pública de precios solo muestra un plan Enterprise a medida con compromiso anual. Una reseña de terceros cita planes de consumo de 10 $, 2
+- Página y documentación oficiales: blackbox.ai/cli, aparte de la extensión de VS Code
+- Instalación con script de shell o PowerShell; @blackbox/cli no está en npm
+- La página pública de precios solo muestra un plan Enterprise a medida
+- Licencia: «código abierto» sin nombrarla; el paquete npm 1.0.2 incluye GPL-3.0
+- El modo multiagente exige un repositorio Git; Codex y Gemini piden sus claves API
+- Se instala con un script de shell (`curl -fsSL https://blackbox.ai/install.sh | bash` en macOS/Linux) o con PowerShell en Windows; el script exige Node.js 20 o posterior
+- El comando `/multi-agent` encarga una tarea a varios agentes, cada uno en su propia rama Git; Codex y Gemini se suman cuando configuras sus claves API
+- Lee con cautela las cifras de precio y licencia de esta herramienta. Las páginas públicas de Blackbox no nombran licencia para la CLI actual ni muestran precios de consumo, así que las cifras de otros sitios se atribuyen a su fuente y no se dan por confirmadas.
+- Modo multiagente: `/multi-agent` ejecuta la misma tarea en paralelo en ramas Git separadas. La página del producto cita Blackbox, Claude Code, Codex, Gemini, Goose, OpenCode y Qwen; un «Chairman LLM» elige un resultado que puedes cambiar
+- Modo headless (`-p`) para scripts y pipelines de CI, según la página del producto
+- Claves API: una clave de Blackbox cubre los agentes Blackbox, Claude, Goose, OpenCode y Qwen; Codex necesita una clave de OpenAI y Gemini una de Gemini, según la [referencia de comandos](https://docs.blackbox.ai/features/blackbox-cli/commands-reference.md)
+- **Algunos puntos sobre Blackbox AI CLI no se pueden aclarar con las páginas públicas de Blackbox.** Esto es lo que se sabe y lo que sigue abierto.
+- Licencia: la página del producto dice que la CLI es totalmente de código abierto, con el código en GitHub, pero no nombra licencia. El paquete [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) 1.0.2, publicado desde una cuenta de mantenimiento de Blackbox, incluye 
+- Repositorio de código: el README del paquete npm remite a github.com/blackboxaicode/cli y sus metadatos a github.com/llmcod/blackbox_cli. Ninguno de los dos repositorios se pudo abrir
+- Precios de consumo: blackbox.ai/pricing solo muestra un plan Enterprise. [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/) indicó Pro a 10 $, Pro Plus a 20 $ y Pro Max a 40 $ al mes (agosto de 2026); la página pública de Blackbox no lo conf
+- Paquete npm: la página del producto indica `npm install -g @blackbox/cli`, pero el registro público de npm respondió «not found» para ese nombre. [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) sí existe, con la versión 1.0.2 del 20 de enero de 2026 como la más r
+- Financiación y valoración: las bases de datos de empresas de terceros no coinciden, algunas no registran financiación alguna y no se encontró ningún anuncio oficial de Blackbox con importe, fecha o inversores
+- Sin confirmar. La página pública solo muestra Enterprise. Las cifras de terceros de 10 a 40 $ al mes no están verificadas.
+- Sin licencia nombrada para la CLI actual. El paquete npm anterior 1.0.2 incluye un archivo GPL-3.0.
+- Paquete npm 1.0.2, 20 de enero de 2026. El instalador v2 actual no publica fecha de versión.
+- **La página del producto ofrece npm y script de shell; la guía de inicio muestra el script de shell y PowerShell.**
+- Paquete npm anterior (1.0.2)
+- [npmjs.com/package/@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli)
+- Qué hace el comando de Windows: `irm` descarga el script y `iex` lo ejecuta, así que léelo antes. Si PowerShell muestra un error de directiva de ejecución, la documentación sugiere `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` solo para esa sesión. Ambos scripts exigen Node.js 20 o po
+- La licencia de la versión actual no está nombrada; no des por hecho que el archivo GPL-3.0 del paquete npm anterior la cubra
+- Hay quejas de facturación: en [Trustpilot](https://www.trustpilot.com/review/blackbox.ai), Blackbox AI tenía un TrustScore de 2,4 sobre 5 con 103 reseñas, con avisos repetidos de cargos tras la cancelación. El perfil no está reclamado, las reseñas abarcan todos los productos de Blackbox y pueden no 
+- No está claro cuándo se actualizó la CLI actual: el paquete fechado más reciente es del 20 de enero de 2026 y el instalador v2 no muestra fecha. Compruébalo antes de depender de ella
+- La mayor parte de la confusión sobre Blackbox AI CLI surge al mezclar versiones, nombres de paquetes y tarifas publicadas por terceros.
+- Error 1: suponer que una licencia cubre todas las versiones
+- El paquete npm 1.0.2 incluye GPL-3.0. La página actual dice «código abierto» sin nombrar licencia. Revisa el archivo de licencia de la versión que realmente instalas.
+- Error 2: fiarse de un nombre de paquete sin consultar el registro
+- `@blackbox/cli` aparece en la página del producto, pero no está en npm. No instales un paquete de nombre parecido de un publicador desconocido; comprueba antes quién lo publica.
+- La página pública de precios de Blackbox solo muestra un plan Enterprise a medida. [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/) indicó planes de 10 $, 20 $ y 40 $ al mes (agosto de 2026); confirma el precio en tu cuenta de Blackbox ant
+- Blackbox dice que es totalmente de código abierto, pero no nombra licencia en la página del producto. Su paquete npm 1.0.2 incluye un archivo GPL-3.0; no se pudo abrir ningún repositorio público de código.
+- En macOS o Linux ejecuta `curl -fsSL https://blackbox.ai/install.sh | bash`. En Windows PowerShell ejecuta `iex (irm https://blackbox.ai/install.ps1)`. Después ejecuta `blackbox configure` e introduce tu clave API. La página del producto muestra además un comando npm cuyo paquete no está en npm.
+- `/multi-agent` pone a varios agentes a la vez en una tarea, cada uno en su rama, dentro de un repositorio Git. Claude y Blackbox son los predeterminados documentados; Codex y Gemini se suman con sus claves. En Windows PowerShell solo están disponibles los agentes Blackbox y Claude.
+- Esta reseña no pudo confirmar ninguna cifra en una fuente oficial de Blackbox. Las bases de datos de terceros no coinciden y algunas no registran financiación, así que considera sin confirmar cualquier cifra concreta.
+- Sí. En [Trustpilot](https://www.trustpilot.com/review/blackbox.ai) el TrustScore era de 2,4 sobre 5 con 103 reseñas, con quejas repetidas sobre cargos tras cancelar y soporte lento. El perfil no está reclamado y las reseñas no son específicas de la CLI.
+- ¿Qué es Blackbox IA (Blackbox AI)?
+- Blackbox AI es una empresa de asistentes de programación, Blackbox AI Technologies Inc., con sede en San Francisco. Ofrece un agente de terminal (esta CLI), extensiones de editor, una aplicación web y servicios de inferencia para empresas.
+- ¿Blackbox AI CLI es gratis?
+- El script se descarga sin pagar, pero la CLI necesita una cuenta de Blackbox y una clave API. La página pública de precios no muestra ningún plan gratuito o de consumo; revisa límites y costes en tu panel.
+- ¿Qué hace iex (irm https://blackbox.ai/install.ps1)?
+- Es el comando de instalación para Windows: `irm` obtiene el script de blackbox.ai e `iex` lo ejecuta en PowerShell. Lee el script antes y usa solo el dominio oficial.
+- ¿Blackbox CLI tiene repositorio en GitHub?
+- Blackbox dice que el código está en GitHub, pero la página del producto no enlaza ningún repositorio. Las direcciones que figuran en su paquete npm no se pudieron abrir.
+- ¿Cuándo se actualizó Blackbox CLI por última vez?
+- El paquete npm fechado más reciente es el 1.0.2, del 20 de enero de 2026. El instalador actual descarga una compilación v2 distinta sin fecha publicada; comprueba la actividad antes de depender de ella.
+- https://www.npmjs.com/package/@blackbox_ai/blackbox-cli
+- Ficha del paquete npm anterior, con sus versiones y su archivo de licencia.
+- https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/
+- iTechGuides: reseña de BLACKBOX AI
+- Fuente de terceros de los precios de consumo citados (agosto de 2026).
+- **Blackbox AI CLI é um agente de programação para terminal da Blackbox AI Technologies Inc., com um modo multiagente que entrega a mesma tarefa a vários agentes em branches Git separados.** A página de preços da Blackbox mostra apenas um plano Enterprise, e a afirmação de ser "totalmente open source
+- Sim. A Blackbox documenta em blackbox.ai/cli um agente de programação para linha de comando, separado da extensão do VS Code e do app web. A página pública de preços mostra apenas um plano Enterprise sob medida com compromisso anual. Uma análise de terceiros cita planos para consumidores de US$ 10, 
+- Página e documentação oficiais: blackbox.ai/cli, fora da extensão do VS Code
+- Instalação por script de shell ou PowerShell; @blackbox/cli não está no npm
+- A página pública de preços mostra apenas um plano Enterprise sob medida
+- Licença: "open source" sem nome; o pacote npm 1.0.2 inclui GPL-3.0
+- O modo multiagente exige um repositório Git; Codex e Gemini pedem chaves próprias
+- Instalação por script de shell (`curl -fsSL https://blackbox.ai/install.sh | bash` no macOS/Linux) ou PowerShell no Windows; o script exige Node.js 20 ou mais recente
+- O comando `/multi-agent` entrega uma tarefa a vários agentes, cada um no seu branch Git; Codex e Gemini entram quando as chaves de API deles estão configuradas
+- Leia com cautela os valores de preço e licença desta ferramenta. As páginas públicas da Blackbox não nomeiam licença para a CLI atual nem mostram preços para consumidores; por isso, números de outros sites aparecem com a fonte e não são tratados como confirmados.
+- Modo multiagente: `/multi-agent` executa a mesma tarefa em paralelo em branches Git separados. A página do produto cita Blackbox, Claude Code, Codex, Gemini, Goose, OpenCode e Qwen; um "Chairman LLM" escolhe um resultado que você pode trocar
+- Modo headless (`-p`) para scripts e pipelines de CI, segundo a página do produto
+- Chaves de API: uma chave da Blackbox cobre os agentes Blackbox, Claude, Goose, OpenCode e Qwen; o Codex precisa de uma chave da OpenAI e o Gemini de uma chave do Gemini, segundo a [referência de comandos](https://docs.blackbox.ai/features/blackbox-cli/commands-reference.md)
+- **Alguns pontos sobre a Blackbox AI CLI não podem ser resolvidos com as páginas públicas da Blackbox.** Veja o que se sabe e o que continua em aberto.
+- Licença: a página do produto diz que a CLI é totalmente open source, com código no GitHub, mas não nomeia a licença. O pacote [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) 1.0.2, publicado por uma conta mantenedora da Blackbox, inclui um arquivo de licença GPL-
+- Repositório de código: o README do pacote npm aponta para github.com/blackboxaicode/cli e os metadados para github.com/llmcod/blackbox_cli. Nenhum dos dois repositórios pôde ser aberto
+- Preços para consumidores: blackbox.ai/pricing mostra apenas um plano Enterprise. A [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/) informou Pro a US$ 10, Pro Plus a US$ 20 e Pro Max a US$ 40 por mês (agosto de 2026); a página pública da B
+- Pacote npm: a página do produto indica `npm install -g @blackbox/cli`, mas o registro público do npm respondeu "not found" para esse nome. [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) existe, com a versão 1.0.2 de 20 de janeiro de 2026 como a mais recente
+- Financiamento e avaliação: as bases de dados de empresas de terceiros divergem, algumas não registram nenhum investimento e não foi encontrado anúncio oficial da Blackbox com valor, data ou investidores
+- Não confirmados. A página pública mostra só Enterprise. Valores de terceiros de US$ 10 a 40 mensais não foram verificados.
+- Nenhuma licença nomeada para a CLI atual. O pacote npm antigo 1.0.2 inclui um arquivo GPL-3.0.
+- Pacote npm 1.0.2, 20 de janeiro de 2026. O instalador v2 atual não publica data de versão.
+- **A página do produto oferece npm e script de shell; o guia inicial mostra o script de shell e o PowerShell.**
+- Pacote npm antigo (1.0.2)
+- [npmjs.com/package/@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli)
+- O que o comando do Windows faz: `irm` baixa o script e `iex` o executa, então leia antes. Se o PowerShell acusar erro de política de execução, a documentação sugere `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` apenas para essa sessão. Os dois scripts exigem Node.js 20 ou mais recente
+- A licença da versão atual não é nomeada; não presuma que o arquivo GPL-3.0 do pacote npm antigo valha para ela
+- Há reclamações de cobrança: no [Trustpilot](https://www.trustpilot.com/review/blackbox.ai), a Blackbox AI tinha TrustScore de 2,4 de 5 com 103 avaliações, com relatos repetidos de cobranças após o cancelamento. O perfil não foi reivindicado, as avaliações abrangem todos os produtos da Blackbox e pod
+- Não está claro quando a CLI atual foi atualizada: o pacote datado mais recente é de 20 de janeiro de 2026 e o instalador v2 não mostra data. Verifique antes de depender dela
+- A maior parte da confusão sobre a Blackbox AI CLI vem de misturar versões, nomes de pacotes e listas de preços de terceiros.
+- Erro 1: presumir que uma licença cobre todas as versões
+- O pacote npm 1.0.2 inclui GPL-3.0. A página atual diz "open source" sem nomear a licença. Confira o arquivo de licença da versão que você realmente instalar.
+- Erro 2: confiar em um nome de pacote sem consultar o registro
+- `@blackbox/cli` aparece na página do produto, mas não está no npm. Não instale um pacote de nome parecido de um publicador desconhecido; confira antes quem publica.
+- A página pública de preços da Blackbox mostra apenas um plano Enterprise sob medida. A [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/) informou planos de US$ 10, US$ 20 e US$ 40 por mês (agosto de 2026); confirme o preço na sua conta da B
+- A Blackbox diz que é totalmente open source, mas não nomeia licença na página do produto. O pacote npm 1.0.2 inclui um arquivo GPL-3.0; nenhum repositório público de código pôde ser aberto.
+- No macOS ou Linux execute `curl -fsSL https://blackbox.ai/install.sh | bash`. No Windows PowerShell execute `iex (irm https://blackbox.ai/install.ps1)`. Depois rode `blackbox configure` e informe sua chave de API. A página do produto também mostra um comando npm cujo pacote não está no npm.
+- `/multi-agent` coloca vários agentes ao mesmo tempo em uma tarefa, cada um no seu branch, dentro de um repositório Git. Claude e Blackbox são os padrões documentados; Codex e Gemini entram com suas chaves. No Windows PowerShell só há os agentes Blackbox e Claude.
+- Esta análise não conseguiu confirmar nenhum número em fonte oficial da Blackbox. As bases de terceiros divergem e algumas não registram investimento, então trate qualquer número específico como não confirmado.
+- Sim. No [Trustpilot](https://www.trustpilot.com/review/blackbox.ai) o TrustScore era de 2,4 de 5 com 103 avaliações, com reclamações repetidas sobre cobranças após cancelamento e suporte lento. O perfil não foi reivindicado e as avaliações não são específicas da CLI.
+- A Blackbox AI é uma empresa de assistentes de programação, a Blackbox AI Technologies Inc., sediada em San Francisco. Oferece um agente de terminal (esta CLI), extensões para editores, um app web e serviços de inferência para empresas.
+- A Blackbox AI CLI é gratuita?
+- O script pode ser baixado sem pagamento, mas a CLI precisa de uma conta Blackbox e de uma chave de API. A página pública de preços não lista plano gratuito ou de consumidor; confira limites e custos no seu painel.
+- O que faz iex (irm https://blackbox.ai/install.ps1)?
+- É o comando de instalação no Windows: `irm` busca o script em blackbox.ai e `iex` o executa no PowerShell. Leia o script antes e use apenas o domínio oficial.
+- A Blackbox CLI tem repositório no GitHub?
+- A Blackbox diz que o código está no GitHub, mas a página do produto não traz link para nenhum repositório. Os endereços indicados no pacote npm não puderam ser abertos.
+- Quando a Blackbox CLI foi atualizada pela última vez?
+- O pacote npm datado mais recente é o 1.0.2, de 20 de janeiro de 2026. O instalador atual baixa uma compilação v2 separada sem data publicada; verifique a atividade antes de depender dela.
+- https://www.npmjs.com/package/@blackbox_ai/blackbox-cli
+- Registro do pacote npm antigo, com versões e arquivo de licença.
+- https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/
+- iTechGuides: análise da BLACKBOX AI
+- Fonte de terceiros dos preços para consumidores citados (agosto de 2026).
+- **Blackbox AI CLI وكيل برمجة يعمل في الطرفية من Blackbox AI Technologies Inc.، وفيه وضع متعدد الوكلاء يسند المهمة نفسها إلى عدة وكلاء على فروع Git منفصلة.** لا تعرض صفحة أسعار Blackbox سوى خطة Enterprise، ولا تذكر عبارة «مفتوح المصدر بالكامل» أي ترخيص. تتضمن حزمة npm أقدم من Blackbox ملف ترخيص GPL-3
+- نعم. توثّق Blackbox على blackbox.ai/cli وكيل برمجة لسطر الأوامر منفصلاً عن إضافة VS Code وتطبيق الويب. لا تعرض صفحة الأسعار العامة سوى خطة Enterprise بسعر مخصص مع التزام سنوي. وتذكر مراجعة خارجية خططاً للأفراد بسعر 10$ و20$ و40$ شهرياً، ولم يتمكن PromptQuorum من تأكيدها في صفحات Blackbox.
+- الصفحة والوثائق الرسمية: blackbox.ai/cli، منفصلة عن إضافة VS Code
+- التثبيت بسكربت shell أو PowerShell؛ الحزمة @blackbox/cli غير موجودة على npm
+- صفحة الأسعار العامة لا تعرض سوى خطة Enterprise بسعر مخصص
+- لا ترخيص مذكوراً؛ حزمة npm رقم 1.0.2 تتضمن GPL-3.0
+- الوضع متعدد الوكلاء يتطلب مستودع Git؛ ويحتاج Codex وGemini إلى مفتاحيهما
+- يُثبَّت بسكربت shell (`curl -fsSL https://blackbox.ai/install.sh | bash` على macOS/Linux) أو عبر PowerShell على Windows؛ ويتطلب السكربت Node.js 20 أو أحدث
+- الأمر `/multi-agent` يسند المهمة إلى عدة وكلاء، لكل منهم فرع Git خاص؛ وينضم Codex وGemini عند ضبط مفتاحي API الخاصين بهما
+- اقرأ أرقام السعر والترخيص لهذه الأداة بحذر. فصفحات Blackbox العامة لا تسمي ترخيصاً للأداة الحالية ولا تعرض قائمة أسعار للأفراد، لذلك تُنسب أرقام المواقع الأخرى هنا إلى مصدرها ولا تُعد مؤكدة.
+- الوضع متعدد الوكلاء: ينفذ `/multi-agent` المهمة نفسها بالتوازي على فروع Git منفصلة. تذكر صفحة المنتج Blackbox وClaude Code وCodex وGemini وGoose وOpenCode وQwen، ويختار «Chairman LLM» نتيجة يمكنك تغييرها
+- وضع بلا واجهة (`-p`) للسكربتات وخطوط CI، وفق صفحة المنتج
+- مفاتيح API: يغطي مفتاح Blackbox وكلاء Blackbox وClaude وGoose وOpenCode وQwen؛ ويحتاج Codex إلى مفتاح OpenAI وGemini إلى مفتاح Gemini، وفق [مرجع الأوامر](https://docs.blackbox.ai/features/blackbox-cli/commands-reference.md)
+- **بعض النقاط حول Blackbox AI CLI لا يمكن حسمها من صفحات Blackbox العامة.** إليك المعروف وما يزال مفتوحاً.
+- الترخيص: تقول صفحة المنتج إن الأداة مفتوحة المصدر بالكامل وإن الكود على GitHub، لكنها لا تسمي ترخيصاً. تتضمن الحزمة [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) 1.0.2، المنشورة من حساب مشرف تابع لـ Blackbox، ملف ترخيص GPL-3.0. ولا يوجد ما يبين أنه يشمل النسخة 
+- مستودع الكود: يشير ملف README في حزمة npm إلى github.com/blackboxaicode/cli وبياناتها الوصفية إلى github.com/llmcod/blackbox_cli. ولم يمكن فتح أي منهما
+- أسعار الأفراد: لا تعرض blackbox.ai/pricing سوى خطة Enterprise. ذكرت [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/) خطط Pro بسعر 10$ وPro Plus بسعر 20$ وPro Max بسعر 40$ شهرياً (أغسطس 2026)، ولا تؤكد ذلك صفحة Blackbox العامة
+- حزمة npm: تذكر صفحة المنتج `npm install -g @blackbox/cli`، لكن سجل npm العام أعاد «not found» لهذا الاسم. أما [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) فموجودة، وأحدث إصدار لها 1.0.2 بتاريخ 20 يناير 2026
+- التمويل والتقييم: قواعد بيانات الشركات الخارجية متضاربة، وبعضها لا يسجل أي تمويل، ولم يُعثر على إعلان رسمي من Blackbox يذكر مبلغاً أو تاريخاً أو مستثمرين
+- غير مؤكدة. الصفحة العامة تعرض Enterprise فقط، وأرقام الأطراف الأخرى بين 10$ و40$ شهرياً غير متحقق منها.
+- لا ترخيص مسمى للأداة الحالية. حزمة npm الأقدم 1.0.2 تتضمن ملف GPL-3.0.
+- حزمة npm رقم 1.0.2 بتاريخ 20 يناير 2026. ولا ينشر مثبّت v2 الحالي تاريخ إصدار.
+- **تعرض صفحة المنتج التثبيت عبر npm وسكربت shell؛ وتعرض وثائق البدء سكربت shell وPowerShell.**
+- [npmjs.com/package/@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli)
+- ما يفعله أمر Windows: يقوم `irm` بتنزيل السكربت وينفذه `iex`، فاقرأه أولاً. إذا ظهر في PowerShell خطأ سياسة التنفيذ فتقترح الوثائق `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass` لتلك الجلسة فقط. يتطلب السكربتان Node.js 20 أو أحدث. وقد أعاد استعلام الإصدار الذي يستدعيانه «not found» لنس
+- ترخيص الإصدار الحالي غير مسمى؛ لا تفترض أن ملف GPL-3.0 في حزمة npm الأقدم يشمله
+- توجد شكاوى فوترة: على [Trustpilot](https://www.trustpilot.com/review/blackbox.ai) بلغ TrustScore لـ Blackbox AI ‏2.4 من 5 من 103 مراجعات، مع تقارير متكررة عن خصم مبالغ بعد الإلغاء. الملف غير مطالَب به، والمراجعات تشمل كل منتجات Blackbox وقد لا تكون ممثلة
+- موعد آخر تحديث للأداة الحالية غير واضح: أحدث حزمة مؤرخة تعود إلى 20 يناير 2026، ولا يعرض مثبّت v2 تاريخاً. تحقق قبل الاعتماد عليها
+- ينشأ معظم الالتباس حول Blackbox AI CLI من الخلط بين الإصدارات وأسماء الحزم وقوائم أسعار الأطراف الأخرى.
+- الخطأ 1: افتراض أن ترخيصاً واحداً يشمل كل الإصدارات
+- حزمة npm رقم 1.0.2 تتضمن GPL-3.0، بينما تقول صفحة المنتج الحالية «مفتوح المصدر» دون تسمية ترخيص. تحقق من ملف الترخيص في النسخة التي تثبّتها فعلاً.
+- الخطأ 2: الوثوق باسم حزمة دون مراجعة السجل
+- يظهر `@blackbox/cli` في صفحة المنتج لكنه غير موجود على npm. لا تثبّت حزمة باسم مشابه من ناشر مجهول، وتحقق من الناشر أولاً.
+- لا تعرض صفحة أسعار Blackbox العامة سوى خطة Enterprise بسعر مخصص. ذكرت [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/) خططاً للأفراد بسعر 10$ و20$ و40$ شهرياً (أغسطس 2026)؛ تأكد من السعر في حسابك لدى Blackbox قبل الدفع.
+- تقول Blackbox إنها مفتوحة المصدر بالكامل لكنها لا تسمي ترخيصاً في صفحة المنتج. تتضمن حزمة npm رقم 1.0.2 ملف GPL-3.0، ولم يمكن فتح أي مستودع عام للكود.
+- على macOS أو Linux نفّذ `curl -fsSL https://blackbox.ai/install.sh | bash`. وعلى Windows PowerShell نفّذ `iex (irm https://blackbox.ai/install.ps1)`. ثم شغّل `blackbox configure` وأدخل مفتاح API. وتعرض صفحة المنتج أيضاً أمر npm لا توجد حزمته على npm.
+- يشغّل `/multi-agent` عدة وكلاء معاً على مهمة واحدة، لكل منهم فرع، داخل مستودع Git. الوكيلان الافتراضيان في الوثائق هما Claude وBlackbox، وينضم Codex وGemini بمفاتيحهما. وعلى Windows PowerShell لا يتوفر سوى وكيلي Blackbox وClaude.
+- لم تتمكن هذه المراجعة من تأكيد أي رقم من مصدر رسمي لـ Blackbox. قواعد البيانات الخارجية متضاربة وبعضها لا يسجل تمويلاً، فاعتبر أي رقم محدد غير مؤكد.
+- نعم. على [Trustpilot](https://www.trustpilot.com/review/blackbox.ai) بلغ TrustScore ‏2.4 من 5 من 103 مراجعات، مع شكاوى متكررة من الخصم بعد الإلغاء وبطء الدعم. الملف غير مطالَب به، والمراجعات لا تخص الأداة وحدها.
+- Blackbox AI خدمة مساعد برمجة من شركة Blackbox AI Technologies Inc. ومقرها سان فرانسيسكو. تقدم وكيلاً للطرفية (هذه الأداة) وإضافات للمحررات وتطبيق ويب وخدمات استدلال للمؤسسات.
+- هل Blackbox AI CLI مجانية؟
+- يمكن تنزيل السكربت دون دفع، لكن الأداة تحتاج إلى حساب Blackbox ومفتاح API. لا تعرض صفحة الأسعار العامة خطة مجانية أو للأفراد، فراجع الحدود والتكاليف في لوحة التحكم.
+- ماذا يفعل الأمر iex (irm https://blackbox.ai/install.ps1)؟
+- هو أمر التثبيت على Windows: يجلب `irm` السكربت من blackbox.ai وينفذه `iex` في PowerShell. اقرأ السكربت أولاً واستخدم النطاق الرسمي فقط.
+- هل لدى Blackbox CLI مستودع على GitHub؟
+- تقول Blackbox إن الكود على GitHub لكن صفحة المنتج لا تربط بأي مستودع. ولم يمكن فتح العناوين المذكورة في حزمة npm.
+- متى حُدّثت Blackbox CLI آخر مرة؟
+- أحدث حزمة npm مؤرخة هي 1.0.2 بتاريخ 20 يناير 2026. يُنزّل المثبّت الحالي نسخة v2 منفصلة دون تاريخ منشور، فتحقق من نشاط المشروع قبل الاعتماد عليه.
+- https://www.npmjs.com/package/@blackbox_ai/blackbox-cli
+- سجل حزمة npm الأقدم وإصداراتها وملف ترخيصها.
+- https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/
+- iTechGuides: مراجعة BLACKBOX AI
+- المصدر الخارجي لأسعار الأفراد المذكورة هنا (أغسطس 2026).
+- **Blackbox AI CLI는 Blackbox AI Technologies Inc.의 터미널 코딩 에이전트로, 같은 작업을 여러 에이전트가 각각의 Git 브랜치에서 처리하는 멀티 에이전트 모드를 갖추고 있습니다.** Blackbox 요금 페이지에는 Enterprise 요금제만 있으며, "완전한 오픈 소스"라는 설명에는 라이선스 이름이 없습니다. Blackbox의 이전 npm 패키지에는 GPL-3.0 라이선스 파일이 들어 있지만, 제품 페이지에 적힌 npm 이름 `@blackbox/cli`는 공개 npm 레지스트리에서 찾을 수 없
+- 네. Blackbox는 blackbox.ai/cli에서 명령줄 코딩 에이전트를 문서화하고 있으며, VS Code 확장 및 웹 앱과는 별개 제품입니다. 공개 요금 페이지에는 연간 약정 방식의 맞춤 견적 Enterprise 요금제만 있습니다. 한 외부 리뷰는 월 $10, $20, $40의 개인용 요금제를 소개하지만, PromptQuorum은 Blackbox 페이지에서 확인하지 못했습니다.
+- 공식 제품 페이지와 문서: blackbox.ai/cli (VS Code 확장과 별개)
+- 셸 스크립트 또는 PowerShell로 설치. @blackbox/cli는 npm에 없음
+- 공개 요금 페이지에는 맞춤 견적 Enterprise만 표시
+- 라이선스 이름 없음. npm 패키지 1.0.2는 GPL-3.0 포함
+- 멀티 에이전트는 Git 필요. Codex와 Gemini는 각자의 API 키 필요
+- 셸 스크립트(macOS/Linux에서는 `curl -fsSL https://blackbox.ai/install.sh | bash`) 또는 Windows PowerShell로 설치합니다. 스크립트에는 Node.js 20 이상이 필요합니다
+- `/multi-agent` 명령은 하나의 작업을 여러 에이전트가 각자의 Git 브랜치에서 처리하게 합니다. Codex와 Gemini는 API 키를 설정하면 참여합니다
+- 이 도구의 가격과 라이선스 수치는 신중하게 읽으시기 바랍니다. Blackbox의 공개 페이지는 현재 CLI의 라이선스 이름도 개인용 가격표도 제시하지 않으므로, 다른 사이트의 수치는 출처를 밝혀 소개하며 확인된 것으로 보지 않습니다.
+- 멀티 에이전트 모드: `/multi-agent`는 같은 작업을 별도의 Git 브랜치에서 병렬로 실행합니다. 제품 페이지는 Blackbox, Claude Code, Codex, Gemini, Goose, OpenCode, Qwen을 제시하며, "Chairman LLM"이 고른 결과는 바꿀 수 있습니다
+- 스크립트와 CI 파이프라인용 헤드리스 모드(`-p`), 제품 페이지 기준입니다
+- API 키: Blackbox 키 하나로 Blackbox, Claude, Goose, OpenCode, Qwen 에이전트를 사용합니다. Codex에는 OpenAI 키, Gemini에는 Gemini 키가 필요합니다([명령 참조](https://docs.blackbox.ai/features/blackbox-cli/commands-reference.md) 기준)
+- **Blackbox AI CLI의 일부 사항은 Blackbox의 공개 페이지만으로는 결론을 내릴 수 없습니다.** 확인된 내용과 남은 문제는 다음과 같습니다.
+- 라이선스: 제품 페이지는 완전한 오픈 소스이며 코드가 GitHub에 있다고 하지만 라이선스 이름은 밝히지 않습니다. Blackbox 관리자 계정이 게시한 [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli) 1.0.2에는 GPL-3.0 라이선스 파일이 들어 있습니다. 현재 설치 프로그램이 내려받는 빌드에도 적용되는지는 명시되어 있지 않습니다
+- 소스 저장소: npm 패키지의 README는 github.com/blackboxaicode/cli를, 메타데이터는 github.com/llmcod/blackbox_cli를 가리키지만 두 저장소 모두 열 수 없었습니다
+- 개인용 가격: blackbox.ai/pricing에는 Enterprise 요금제만 있습니다. [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/)는 Pro $10, Pro Plus $20, Pro Max $40(월, 2026년 8월)으로 전했으나 Blackbox 공개 페이지에서는 확인되지 않습니다
+- npm 패키지: 제품 페이지는 `npm install -g @blackbox/cli`를 안내하지만 공개 npm 레지스트리는 이 이름에 "not found"를 반환했습니다. [@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli)는 존재하며 최신 버전은 2026년 1월 20일에 게시된 1.0.2입니다
+- 자금 조달과 기업 가치: 외부 기업 데이터베이스의 기록이 서로 다르고 일부에는 투자 기록이 전혀 없으며, 금액·날짜·투자자를 밝힌 Blackbox의 공식 발표는 찾지 못했습니다
+- 미확인입니다. 공개 요금 페이지에는 Enterprise만 있으며, 외부에서 말하는 월 $10~40은 검증되지 않았습니다.
+- 현재 CLI의 라이선스 이름이 없습니다. 이전 npm 패키지 1.0.2에는 GPL-3.0 파일이 있습니다.
+- npm 패키지 1.0.2, 2026년 1월 20일. 현재 v2 설치 프로그램은 출시일을 공개하지 않습니다.
+- **제품 페이지는 npm과 셸 스크립트를, 시작 문서는 셸 스크립트와 PowerShell을 안내합니다.**
+- [npmjs.com/package/@blackbox_ai/blackbox-cli](https://www.npmjs.com/package/@blackbox_ai/blackbox-cli)
+- Windows 명령의 동작: `irm`이 스크립트를 내려받고 `iex`가 실행하므로 먼저 내용을 읽으십시오. PowerShell에서 실행 정책 오류가 나면 문서는 해당 세션에만 `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`를 적용하라고 안내합니다. 두 스크립트 모두 Node.js 20 이상이 필요합니다. 스크립트가 호출하는 릴리스 조회는 PromptQuorum이 요청한 macOS 및 Linux 빌드에 "not found"를 반환했으므로 그 단계에서 설치가 멈출 수 있습니
+- 현재 버전의 라이선스 이름은 제시되지 않았습니다. 이전 npm 패키지의 GPL-3.0 파일이 적용된다고 가정하지 마십시오
+- 결제 관련 불만이 있습니다. [Trustpilot](https://www.trustpilot.com/review/blackbox.ai)에서 Blackbox AI의 TrustScore는 리뷰 103건 기준 5점 만점에 2.4점이며, 해지 후 청구 신고가 반복됩니다. 프로필은 인증되지 않았고 리뷰는 Blackbox의 모든 제품을 대상으로 하므로 대표성이 없을 수 있습니다
+- 현재 CLI의 업데이트 시점은 불분명합니다. 날짜가 있는 최신 패키지는 2026년 1월 20일이며 v2 설치 프로그램은 날짜를 표시하지 않습니다. 의존하기 전에 확인하십시오
+- Blackbox AI CLI에 대한 혼란은 대부분 버전, 패키지 이름, 외부 가격표를 섞어서 보기 때문에 생깁니다.
+- 실수 1: 하나의 라이선스가 모든 버전에 적용된다고 가정하기
+- npm 패키지 1.0.2에는 GPL-3.0이 포함되어 있습니다. 현재 제품 페이지는 라이선스를 밝히지 않고 "오픈 소스"라고만 합니다. 실제로 설치하는 빌드의 라이선스 파일을 확인하십시오.
+- 실수 2: 레지스트리를 확인하지 않고 패키지 이름 믿기
+- `@blackbox/cli`는 제품 페이지에 있지만 npm에는 없습니다. 알 수 없는 게시자의 비슷한 이름 패키지는 설치하지 말고 먼저 게시자를 확인하십시오.
+- Blackbox 공개 요금 페이지에는 맞춤 견적 Enterprise 요금제만 있습니다. [iTechGuides](https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/)는 월 $10, $20, $40의 개인용 요금제를 전했습니다(2026년 8월). 결제 전에 Blackbox 계정에서 가격을 확인하십시오.
+- Blackbox는 완전한 오픈 소스라고 하지만 제품 페이지에 라이선스 이름이 없습니다. npm 패키지 1.0.2에는 GPL-3.0 파일이 있으며, 공개 소스 저장소는 열 수 없었습니다.
+- macOS 또는 Linux에서는 `curl -fsSL https://blackbox.ai/install.sh | bash`, Windows PowerShell에서는 `iex (irm https://blackbox.ai/install.ps1)`를 실행합니다. 이어서 `blackbox configure`를 실행해 API 키를 입력합니다. 제품 페이지에는 npm 명령도 있지만 해당 패키지는 npm에 없습니다.
+- `/multi-agent`는 Git 저장소 안에서 여러 에이전트가 각자의 브랜치로 한 작업을 동시에 처리하게 합니다. 문서상 기본값은 Claude와 Blackbox이며, 키를 설정하면 Codex와 Gemini가 추가됩니다. Windows PowerShell에서는 Blackbox와 Claude 에이전트만 사용할 수 있습니다.
+- 이 리뷰는 Blackbox의 공식 출처에서 수치를 확인하지 못했습니다. 외부 기업 데이터베이스의 기록이 서로 다르고 일부에는 투자 기록이 없으므로 특정 수치는 미확인으로 보시기 바랍니다.
+- 네. [Trustpilot](https://www.trustpilot.com/review/blackbox.ai)의 TrustScore는 리뷰 103건 기준 5점 만점에 2.4점이며, 해지 후 청구와 느린 지원에 대한 불만이 반복됩니다. 프로필은 인증되지 않았고 리뷰는 CLI에 국한되지 않습니다.
+- Blackbox AI는 샌프란시스코에 있는 Blackbox AI Technologies Inc.의 코딩 보조 서비스입니다. 터미널 에이전트(이 CLI), 에디터 확장, 웹 앱, 기업용 추론 서비스를 제공합니다.
+- 스크립트는 결제 없이 내려받을 수 있지만 CLI를 사용하려면 Blackbox 계정과 API 키가 필요합니다. 공개 요금 페이지에는 무료 또는 개인용 요금제가 없으므로 한도와 비용은 대시보드에서 확인하십시오.
+- iex (irm https://blackbox.ai/install.ps1)는 무엇을 합니까?
+- Windows 설치 명령입니다. `irm`이 blackbox.ai에서 스크립트를 가져오고 `iex`가 PowerShell에서 실행합니다. 먼저 스크립트를 읽고 공식 도메인만 사용하십시오.
+- Blackbox CLI의 GitHub 저장소가 있습니까?
+- Blackbox는 코드가 GitHub에 있다고 하지만 제품 페이지에는 저장소 링크가 없습니다. npm 패키지에 적힌 주소는 열 수 없었습니다.
+- Blackbox CLI는 마지막으로 언제 업데이트되었습니까?
+- 날짜가 있는 최신 npm 패키지는 2026년 1월 20일의 1.0.2입니다. 현재 설치 프로그램은 출시일이 공개되지 않은 별도의 v2 빌드를 내려받으므로, 의존하기 전에 활동 여부를 확인하십시오.
+- https://www.npmjs.com/package/@blackbox_ai/blackbox-cli
+- 이전 npm 패키지의 레지스트리 항목, 버전, 라이선스 파일입니다.
+- https://www.itechguides.com/blackbox-ai-review-2026-can-it-help-you-code-as-fast-as-you-think/
+- iTechGuides: BLACKBOX AI 리뷰
+- 본문에 인용한 개인용 가격의 외부 출처입니다(2026년 8월).
