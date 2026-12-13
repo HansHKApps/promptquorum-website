@@ -1,0 +1,1971 @@
+
+## 2026-12-13 (vs origin/main)
+- **Msty is a desktop chat app that runs local models and cloud models in one interface, with a $0 tier for personal, non-commercial use.** Msty\'s terms require a paid license for revenue-generating work: Aurum costs $149 per user per year or $349 one-time and unlocks all features. The current releas
+- Msty is a desktop chat app for local and cloud models. The free tier costs $0 for personal, non-commercial use and limits some features. Work use needs Aurum: $149 per user per year or $349 one-time.
+- Free tier: $0 for personal use; includes local and cloud chat and Split Chats; some features are limited
+- Aurum: $149/user/year or $349/user one-time; needed for work use, up to 2 desktop devices
+- Latest release: Msty Studio 3.0.2 (December 8, 2026); first release January 3, 2024
+- Msty Alternatives: Other Local Chat Apps
+- Msty is a desktop chat app for local and cloud models that costs $0 for personal use, while work use needs an Aurum license ($149/year or $349 one-time).
+- The $0 tier is for personal, non-commercial use; it includes Split Chats and limited versions of Knowledge Stacks and web search
+- Aurum ($149/user/year or $349/user one-time) permits commercial use and unlocks all features, including Studio Web and Azure and Bedrock providers
+- First released January 3, 2024 as version 0.0.1; the current desktop release is Msty Studio 3.0.2 (December 8, 2026)
+- Built by CloudStack, LLC; Studio sits in a product family with Sail, Go, Nexus, and Stack
+- Runs on macOS (Apple Silicon and Intel), Windows 10/11 x64, Windows 11 ARM64, and Linux (AppImage and .deb)
+- **Msty is a desktop chat application built to run local and cloud AI models from the same interface.** It can set up local engines (MLX, llama.cpp, Ollama), connect to an existing Ollama or LM Studio server, and add cloud providers with your own API keys. The company\'s site calls the product **"Mst
+- Product family: Studio (the chat workspace reviewed here), Go (a separate agent app), Nexus (a model gateway), Stack (a knowledge layer marked "coming soon"), and Sail (a workspace for companies)
+- Where this review says "Msty", it means the chat app Msty Studio. The latest version is 3.0.2, released December 8, 2026. A chat sent to a cloud model leaves your computer and goes to that provider under its terms.
+- **Msty shipped its first public version, 0.0.1, on January 3, 2024**, with basic chat, organization, and model-configuration features, according to the [official changelog](https://msty.ai/resources/changelog/studio/). The project added its now-signature features in quick succession over the followi
+- Studio 3.0.0, November 5, 2026: redesigned interface
+- A redesigned interface, dedicated pages for Personas, Prompts, Skills, Toolbox, and Knowledge Stacks, and Msty Nexus integration. The company tells Enterprise customers to stay on 2.x.
+- Studio 3.0.2, December 8, 2026: current release
+- Adds control over which Msty Nexus models appear, FLUX image generation through OpenRouter, and fixes for conversation loading and model settings.
+- Msty has not published a detailed public founding narrative beyond its changelog and mission statement — this review does not speculate about why specific design decisions were made beyond what CloudStack states on [msty.ai/about](https://msty.ai/about). Version numbers and dates above come directly
+- Msty\'s feature set centers on one idea: put local models, cloud models, your own documents, and reusable prompts in the same chat surface. Here is what each named feature actually does, per Msty\'s own [product page](https://msty.ai/products/studio/).
+- **Prompts Library** (Prompts in the 3.x app): built-in prompts plus the ability to create, organize, and import your own
+- **Real-Time Data**: web-search grounding through a search provider you configure, such as Jina, Brave Search, Tavily, SearXNG, or Ollama; the free tier has a limited set of providers, and some providers need their own paid account
+- **Toolbox (MCP tools)**: connects Model Context Protocol tools to chats and groups them into toolsets; the pricing page marks this as limited on the free tier
+- If you run the same kind of request often, such as turning meeting notes into action items, save it as a custom prompt in the Prompts Library instead of retyping it. You can also start from a built-in prompt and adjust it.
+- Set up a Split Chat in four steps
+- Open a conversation and choose **Add Split Chat**. Pick the model for the new split. Turn on **Toggle Prompts Sync with Splits** next to the send controls. Send one prompt and compare the answers. Turn sync off for a split when you want to ask it something separately, per the [Split Chat docs](https
+- **Msty is available on macOS, Windows, and Linux**, with separate builds for Apple Silicon and Intel Macs. Direct download links below are from the official [Msty Studio download page](https://msty.ai/products/studio/) — always verify against that page directly, since build URLs can change between r
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- The download page lists no minimum RAM or GPU; what you need depends on the local model you run, so check that model\'s requirements. These links are for Studio 3.x on the desktop; the web app and Enterprise features stay on 2.x.
+- **Msty\'s free tier costs $0 for personal, non-commercial use; work use needs a paid license.** Aurum unlocks all features. Figures are from the [Msty pricing page](https://msty.ai/pricing) and [terms](https://msty.ai/terms/), prices as listed on December 13, 2026.
+- Local and online model chat / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts and web search (limited)
+- All features / work use / Studio Web / Azure and Bedrock / Shadow Personas / Turnstiles, Insights, Forge Mode
+- All Aurum features and lifetime updates
+- SSO, role-based access, audit log, shared resources / minimum 5 seats
+- Msty\'s terms say the free tier is for private, non-commercial use, and that revenue-generating work needs a paid license. An Aurum license covers up to 2 desktop devices for one person, and the terms offer a full refund within 14 days of purchase. Msty lists prices in US dollars.
+- Free for personal use; Aurum $149/yr or $349 once
+- Free beta; team/enterprise plans planned
+- Mobile companion to check progress and approve steps
+- You want a $0 tier for private, non-commercial use that already includes Split Chats and Agent Mode
+- You want to use it for paid work at no cost: Msty\'s terms limit the free tier to personal use
+- Msty Alternatives: Other Local Chat Apps
+- Msty is one of several apps that combine local and cloud model chat. Pick by what matters most: open source code (Jan, GPT4All, Open WebUI), document chat (AnythingLLM), or local model management (LM Studio). The [Local LLM Software Directory](/directory) lists the full catalog.
+- **[Chatbox](https://chatboxai.app)** — a chat client for desktop and mobile that supports cloud providers and local models via Ollama, with a different feature emphasis than Msty Studio.
+- Most confusion about Msty comes from its product family and from what the free tier covers.
+- The free tier has no time limit, but it is for personal, non-commercial use, and features such as Knowledge Stacks, Crew, and web search are limited there. Check the [feature matrix](https://msty.ai/pricing) before you rely on one.
+- Mistake 3: Using the free tier for paid work
+- Msty\'s terms count work you are paid for as outside Personal Use. For revenue-generating activity you need Aurum or an Enterprise license, even though the download is the same.
+- Yes, for personal, non-commercial use: the free tier costs $0 with no stated time limit and limits some features. Msty\'s terms require a paid license for work use. Aurum costs $149 per user per year or $349 per user one-time.
+- macOS 11+ (Apple Silicon and Intel), Windows 10/11 (x64), Windows 11 (ARM64), and Linux (AppImage and .deb), per the [official download page](https://msty.ai/products/studio/).
+- No, the Msty application is closed-source. CloudStack, LLC publishes some repositories on [GitHub](https://github.com/cloudstack-llc), such as documentation and community prompts, but not the application\'s source code.
+- Yes. Real-Time Data adds web search results to a chat through a provider you configure. The free tier has a limited set of search providers, and some providers need their own account.
+- The first public version, 0.0.1, was released on January 3, 2024. The current version is Msty Studio 3.0.2, released December 8, 2026, per the [changelog](https://msty.ai/resources/changelog/studio/).
+- Can I use the free version of Msty at work?
+- Not for paid work. Msty\'s terms limit the free tier to private, non-commercial use and require an Aurum or Enterprise license for revenue-generating activities.
+- Does Msty have a mobile app or sync between devices?
+- Msty Studio is a desktop app, and its docs say data does not automatically sync between devices. Msty Go, a separate product, offers a mobile companion.
+- Does Msty support MCP tools?
+- Yes. Studio\'s Toolbox connects MCP tools and groups them into toolsets; the pricing page marks this as limited on the free tier.
+- The company\'s homepage, describing the Msty product family (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Official documentation on configuring search providers for Real-Time Data.
+- Free tier for personal use, Aurum device limit, and refund policy.
+- How CloudStack handles data for Studio, Go, and Nexus.
+- **Msty ist eine Desktop-Chat-App, die lokale und Cloud-Modelle in einer Oberfläche zusammenführt und für die private, nicht kommerzielle Nutzung $0 kostet.** Nach Mstys Nutzungsbedingungen braucht Arbeit, mit der Sie Geld verdienen, eine Lizenz: Aurum kostet $149 pro Nutzer und Jahr oder $349 einmal
+- Msty ist eine Desktop-Chat-App für lokale und Cloud-Modelle. Die kostenlose Stufe kostet $0 für die private, nicht kommerzielle Nutzung und begrenzt einige Funktionen. Für die Arbeit braucht es Aurum: $149 pro Nutzer und Jahr oder $349 einmalig.
+- Kostenlose Stufe: $0 für Privatnutzung; lokaler und Cloud-Chat sowie Split Chats; einige Funktionen begrenzt
+- Aurum: $149/Nutzer/Jahr oder $349/Nutzer einmalig; für die Arbeit nötig, bis zu 2 Desktop-Geräte
+- Aktuelle Version: Msty Studio 3.0.2 (8. Dezember 2026); erste Version am 3. Januar 2024
+- Msty-Alternativen: andere lokale Chat-Apps
+- Msty ist eine Desktop-Chat-App für lokale und Cloud-Modelle, die privat $0 kostet, während die Arbeit eine Aurum-Lizenz braucht ($149/Jahr oder $349 einmalig).
+- Die $0-Stufe ist für private, nicht kommerzielle Nutzung; sie enthält Split Chats sowie Knowledge Stacks und Websuche in begrenztem Umfang
+- Aurum ($149/Nutzer/Jahr oder $349/Nutzer einmalig) erlaubt die kommerzielle Nutzung und schaltet alles frei, auch Studio Web und die Anbieter Azure und Bedrock
+- Erstveröffentlichung am 3. Januar 2024 als Version 0.0.1; aktuell ist Msty Studio 3.0.2 (8. Dezember 2026)
+- Entwickelt von CloudStack, LLC; Studio gehört zu einer Produktfamilie mit Sail, Go, Nexus und Stack
+- Läuft unter macOS (Apple Silicon und Intel), Windows 10/11 x64, Windows 11 ARM64 und Linux (AppImage und .deb)
+- **Msty ist eine Desktop-Chat-Anwendung, die lokale und Cloud-KI-Modelle aus derselben Oberfläche ausführt.** Sie kann lokale Engines einrichten (MLX, llama.cpp, Ollama), einen vorhandenen Ollama- oder LM-Studio-Server anbinden und Cloud-Anbieter mit Ihren eigenen API-Schlüsseln hinzufügen. Die Websi
+- Produktfamilie: Studio (der hier besprochene Chat-Arbeitsbereich), Go (eine separate Agenten-App), Nexus (ein Modell-Gateway), Stack (eine Wissensschicht, als "coming soon" markiert) und Sail (ein Arbeitsbereich für Unternehmen)
+- Wo diese Review "Msty" sagt, ist die Chat-App Msty Studio gemeint. Die neueste Version ist 3.0.2 vom 8. Dezember 2026. Ein Chat mit einem Cloud-Modell verlässt Ihren Rechner und geht an diesen Anbieter zu dessen Bedingungen.
+- **Msty veröffentlichte seine erste öffentliche Version, 0.0.1, am 3. Januar 2024**, mit grundlegenden Chat-, Organisations- und Modellkonfigurationsfunktionen, laut dem [offiziellen Changelog](https://msty.ai/resources/changelog/studio/). Das Projekt fügte seine inzwischen typischen Funktionen in ra
+- Studio 3.0.0, 5. November 2026: neue Oberfläche
+- Neu gestaltete Oberfläche, eigene Seiten für Personas, Prompts, Skills, Toolbox und Knowledge Stacks sowie Msty-Nexus-Anbindung. Enterprise-Kunden sollen laut Hersteller bei 2.x bleiben.
+- Studio 3.0.2, 8. Dezember 2026: aktuelle Version
+- Bringt die Auswahl der angezeigten Msty-Nexus-Modelle, FLUX-Bilderzeugung über OpenRouter sowie Fehlerkorrekturen beim Laden von Gesprächen und bei Modelleinstellungen.
+- Msty hat über sein Changelog und sein Mission Statement hinaus keine ausführliche öffentliche Gründungsgeschichte veröffentlicht — diese Review spekuliert nicht darüber, warum bestimmte Designentscheidungen getroffen wurden, über das hinaus, was CloudStack auf [msty.ai/about](https://msty.ai/about) 
+- Mstys Funktionsumfang dreht sich um eine Idee: lokale Modelle, Cloud-Modelle, Ihre eigenen Dokumente und wiederverwendbare Prompts auf derselben Chat-Oberfläche zusammenzuführen. Hier ist, was jede benannte Funktion tatsächlich tut, laut Mstys eigener [Produktseite](https://msty.ai/products/studio/)
+- **Prompts Library** (in der 3.x-App "Prompts"): mitgelieferte Prompts sowie eigene Prompts erstellen, organisieren und importieren
+- **Real-Time Data**: websuchgestützte Antworten über einen selbst eingerichteten Suchanbieter wie Jina, Brave Search, Tavily, SearXNG oder Ollama; die kostenlose Stufe bietet nur eine begrenzte Auswahl, und manche Anbieter brauchen ein eigenes kostenpflichtiges Konto
+- **Toolbox (MCP-Tools)**: bindet Tools über das Model Context Protocol in Chats ein und bündelt sie in Toolsets; die Preisseite kennzeichnet das in der kostenlosen Stufe als begrenzt
+- Wenn Sie häufig dieselbe Art von Anfrage stellen, etwa Besprechungsnotizen in Aktionspunkte verwandeln, speichern Sie sie als eigenen Prompt in der Prompts Library, statt sie neu zu tippen. Sie können auch von einem mitgelieferten Prompt ausgehen.
+- Einen Split Chat in vier Schritten einrichten
+- Öffnen Sie ein Gespräch und wählen Sie **Add Split Chat**. Wählen Sie das Modell für den neuen Split. Aktivieren Sie neben den Senden-Elementen **Toggle Prompts Sync with Splits**. Senden Sie einen Prompt und vergleichen Sie die Antworten. Schalten Sie die Synchronisierung für einen Split aus, wenn 
+- **Msty ist für macOS, Windows und Linux verfügbar**, mit separaten Builds für Apple-Silicon- und Intel-Macs. Die direkten Download-Links unten stammen von der offiziellen [Msty-Studio-Download-Seite](https://msty.ai/products/studio/) — prüfen Sie immer direkt dort, da sich Build-URLs zwischen Releas
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- Die Download-Seite nennt keine Mindestwerte für RAM oder GPU; der Bedarf hängt vom lokalen Modell ab, prüfen Sie also dessen Anforderungen. Die Links gelten für Studio 3.x auf dem Desktop; Web-App und Enterprise-Funktionen bleiben auf 2.x.
+- **Mstys kostenlose Stufe kostet $0 für die private, nicht kommerzielle Nutzung; für die Arbeit braucht es eine Lizenz.** Aurum schaltet alle Funktionen frei. Die Angaben stammen von der [Msty-Preisseite](https://msty.ai/pricing) und den [Nutzungsbedingungen](https://msty.ai/terms/), Preisstand 13. D
+- Lokaler und Online-Chat / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, Websuche (begrenzt)
+- Alle Funktionen / Arbeit / Studio Web / Azure, Bedrock / Shadow Personas / Turnstiles, Insights, Forge
+- Alle Aurum-Funktionen und lebenslange Updates
+- SSO, Rollen, Audit-Protokoll, gemeinsame Ressourcen / mindestens 5 Plätze
+- Laut Mstys Bedingungen ist die kostenlose Stufe für private, nicht kommerzielle Nutzung, und Arbeit, mit der Sie Geld verdienen, braucht eine Lizenz. Eine Aurum-Lizenz gilt für eine Person auf bis zu 2 Desktop-Geräten, und die Bedingungen sehen 14 Tage lang eine volle Erstattung vor. Msty nennt Prei
+- Privat kostenlos; Aurum $149/Jahr oder $349 einmalig
+- Kostenlose Beta; Team-/Enterprise-Pläne geplant
+- Keine Mobil-App angegeben
+- Mobiler Begleiter zum Prüfen und Freigeben
+- eine $0-Stufe für private, nicht kommerzielle Nutzung wollen, die Split Chats und Agent Mode schon enthält
+- Msty kostenlos für bezahlte Arbeit nutzen wollen: Die Bedingungen beschränken die kostenlose Stufe auf Privatnutzung
+- Msty-Alternativen: andere lokale Chat-Apps
+- Msty ist eine von mehreren Apps, die lokalen und Cloud-Modell-Chat verbinden. Wählen Sie nach dem, was Ihnen am wichtigsten ist: quelloffener Code (Jan, GPT4All, Open WebUI), Chat mit Dokumenten (AnythingLLM) oder lokale Modellverwaltung (LM Studio). Den vollständigen Katalog zeigt das [Local LLM So
+- **[Chatbox](https://chatboxai.app)** — ein Chat-Client für Desktop und Mobilgeräte mit Cloud-Anbietern und lokalen Modellen über Ollama, mit anderem Funktionsschwerpunkt als Msty Studio.
+- Die meiste Verwirrung rund um Msty entsteht durch die Produktfamilie und den Umfang der kostenlosen Stufe.
+- Die kostenlose Stufe hat kein Zeitlimit, gilt aber für private, nicht kommerzielle Nutzung, und Funktionen wie Knowledge Stacks, Crew und Websuche sind dort begrenzt. Prüfen Sie die [Funktionsmatrix](https://msty.ai/pricing), bevor Sie sich auf eine verlassen.
+- Fehler 3: Die kostenlose Stufe für bezahlte Arbeit nutzen
+- Mstys Bedingungen zählen bezahlte Arbeit nicht zur privaten Nutzung. Für Tätigkeiten, mit denen Sie Geld verdienen, brauchen Sie Aurum oder eine Enterprise-Lizenz, auch wenn der Download derselbe ist.
+- Ja, für private, nicht kommerzielle Nutzung: Die kostenlose Stufe kostet $0 ohne genanntes Zeitlimit und begrenzt einige Funktionen. Für die Arbeit verlangen Mstys Bedingungen eine Lizenz. Aurum kostet $149 pro Nutzer und Jahr oder $349 pro Nutzer einmalig.
+- macOS 11+ (Apple Silicon und Intel), Windows 10/11 (x64), Windows 11 (ARM64) und Linux (AppImage und .deb), laut der [offiziellen Download-Seite](https://msty.ai/products/studio/).
+- Nein, die Msty-Anwendung ist Closed Source. CloudStack, LLC veröffentlicht auf [GitHub](https://github.com/cloudstack-llc) einige Repositories, etwa Dokumentation und Community-Prompts, aber nicht den Quellcode der Anwendung.
+- Ja. Real-Time Data fügt einem Chat Suchergebnisse aus dem Web hinzu, über einen selbst eingerichteten Anbieter. Die kostenlose Stufe bietet eine begrenzte Auswahl an Suchanbietern, und manche brauchen ein eigenes Konto.
+- Die erste öffentliche Version 0.0.1 erschien am 3. Januar 2024. Aktuell ist Msty Studio 3.0.2 vom 8. Dezember 2026, laut dem [Changelog](https://msty.ai/resources/changelog/studio/).
+- Darf ich die kostenlose Msty-Version bei der Arbeit nutzen?
+- Nicht für bezahlte Arbeit. Mstys Bedingungen beschränken die kostenlose Stufe auf private, nicht kommerzielle Nutzung und verlangen für Tätigkeiten mit Einnahmen eine Aurum- oder Enterprise-Lizenz.
+- Hat Msty eine Mobil-App oder Geräte-Synchronisierung?
+- Msty Studio ist eine Desktop-App, und laut Dokumentation werden Daten nicht automatisch zwischen Geräten synchronisiert. Msty Go, ein separates Produkt, bietet einen mobilen Begleiter.
+- Unterstützt Msty MCP-Tools?
+- Ja. Die Toolbox von Studio bindet MCP-Tools ein und bündelt sie in Toolsets; die Preisseite kennzeichnet das in der kostenlosen Stufe als begrenzt.
+- Die Homepage des Unternehmens mit der Msty-Produktfamilie (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Offizielle Dokumentation zur Einrichtung von Suchanbietern für Real-Time Data.
+- Kostenlose Stufe für Privatnutzung, Gerätelimit von Aurum und Erstattungsregel.
+- Wie CloudStack bei Studio, Go und Nexus mit Daten umgeht.
+- **Msty est une application de chat de bureau qui réunit modèles locaux et cloud dans une seule interface, avec une offre à $0 pour un usage personnel non commercial.** Les conditions de Msty exigent une licence payante pour un travail générant des revenus : Aurum coûte $149 par utilisateur et par an
+- Msty est une application de chat de bureau pour modèles locaux et cloud. L\'offre gratuite coûte $0 pour un usage personnel non commercial et limite certaines fonctions. Au travail, il faut Aurum : $149 par utilisateur et par an ou $349 en une fois.
+- Offre gratuite : $0 en usage personnel ; chat local et cloud et Split Chats ; certaines fonctions limitées
+- Aurum : $149/utilisateur/an ou $349/utilisateur en une fois ; requis au travail, jusqu\'à 2 appareils de bureau
+- Dernière version : Msty Studio 3.0.2 (8 décembre 2026) ; première version le 3 janvier 2024
+- Alternatives à Msty : autres applications de chat local
+- Msty est une application de chat de bureau pour modèles locaux et cloud, à $0 en usage personnel, tandis que l\'usage professionnel exige une licence Aurum ($149/an ou $349 en une fois).
+- L\'offre à $0 vise un usage personnel non commercial ; elle comprend Split Chats et des versions limitées de Knowledge Stacks et de la recherche web
+- Aurum ($149/utilisateur/an ou $349 en une fois) autorise l\'usage commercial et débloque tout, dont Studio Web et les fournisseurs Azure et Bedrock
+- Première version le 3 janvier 2024 (0.0.1) ; la version actuelle est Msty Studio 3.0.2 (8 décembre 2026)
+- Édité par CloudStack, LLC ; Studio fait partie d\'une famille avec Sail, Go, Nexus et Stack
+- Fonctionne sous macOS (Apple Silicon et Intel), Windows 10/11 x64, Windows 11 ARM64 et Linux (AppImage et .deb)
+- **Msty est une application de chat de bureau conçue pour exécuter des modèles IA locaux et cloud depuis la même interface.** Elle peut installer des moteurs locaux (MLX, llama.cpp, Ollama), se connecter à un serveur Ollama ou LM Studio existant et ajouter des fournisseurs cloud avec vos propres clés
+- Famille de produits : Studio (l\'espace de chat étudié ici), Go (une application d\'agents distincte), Nexus (une passerelle de modèles), Stack (une couche de connaissances annoncée « coming soon ») et Sail (un espace de travail pour entreprises)
+- Dans ce test, « Msty » désigne l\'application de chat Msty Studio. La dernière version est la 3.0.2, du 8 décembre 2026. Un message envoyé à un modèle cloud quitte votre ordinateur et va chez ce fournisseur, selon ses conditions.
+- **Msty a publié sa première version publique, 0.0.1, le 3 janvier 2024**, avec des fonctionnalités de base de chat, d\'organisation et de configuration de modèle, selon le [journal des modifications officiel](https://msty.ai/resources/changelog/studio/). Le projet a ajouté ses fonctionnalités désorm
+- Studio 3.0.0, 5 novembre 2026 : interface repensée
+- Interface repensée, pages dédiées aux Personas, Prompts, Skills, Toolbox et Knowledge Stacks, et intégration de Msty Nexus. L\'éditeur demande aux clients Enterprise de rester en 2.x.
+- Studio 3.0.2, 8 décembre 2026 : version actuelle
+- Ajoute le choix des modèles Msty Nexus affichés, la génération d\'images FLUX via OpenRouter et des corrections sur le chargement des conversations et les réglages de modèles.
+- Msty n\'a pas publié de récit de fondation public détaillé au-delà de son journal des modifications et de sa déclaration de mission — cet avis ne spécule pas sur les raisons de décisions de conception spécifiques au-delà de ce que CloudStack indique sur [msty.ai/about](https://msty.ai/about). Les nu
+- L\'ensemble des fonctionnalités de Msty repose sur une idée centrale : réunir modèles locaux, modèles cloud, vos propres documents et des prompts réutilisables dans la même interface de chat. Voici ce que chaque fonctionnalité nommée fait réellement, selon la [page produit](https://msty.ai/products/
+- **Prompts Library** (« Prompts » dans l\'application 3.x) : prompts intégrés, et création, organisation et import des vôtres
+- **Real-Time Data** : recherche web via un fournisseur que vous configurez, comme Jina, Brave Search, Tavily, SearXNG ou Ollama ; l\'offre gratuite n\'en propose qu\'une sélection limitée, et certains fournisseurs exigent leur propre compte payant
+- **Toolbox (outils MCP)** : relie des outils Model Context Protocol aux discussions et les regroupe en ensembles ; la page tarifaire indique que c\'est limité dans l\'offre gratuite
+- Si vous faites souvent la même demande, par exemple transformer des notes de réunion en actions, enregistrez-la comme prompt personnalisé dans la Prompts Library au lieu de la ressaisir. Vous pouvez aussi partir d\'un prompt intégré.
+- Créer un Split Chat en quatre étapes
+- Ouvrez une conversation et choisissez **Add Split Chat**. Sélectionnez le modèle du nouveau volet. Activez **Toggle Prompts Sync with Splits** près des commandes d\'envoi. Envoyez un prompt et comparez les réponses. Désactivez la synchronisation d\'un volet pour l\'interroger à part, selon la [docum
+- **Msty est disponible sur macOS, Windows et Linux**, avec des versions distinctes pour les Mac Apple Silicon et Intel. Les liens de téléchargement direct ci-dessous proviennent de la [page de téléchargement officielle de Msty Studio](https://msty.ai/products/studio/) — vérifiez toujours directement 
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- La page de téléchargement n\'indique pas de RAM ou de GPU minimum ; le besoin dépend du modèle local utilisé, vérifiez donc ses exigences. Ces liens concernent Studio 3.x sur bureau ; l\'application web et les fonctions Enterprise restent en 2.x.
+- **L\'offre gratuite de Msty coûte $0 pour un usage personnel non commercial ; le travail exige une licence payante.** Aurum débloque toutes les fonctions. Ces données viennent de la [page tarifaire de Msty](https://msty.ai/pricing) et de ses [conditions](https://msty.ai/terms/), tarifs affichés le 1
+- Chat local et en ligne / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, web (limités)
+- Tout / usage pro / Studio Web / Azure, Bedrock / Shadow Personas / Turnstiles, Insights, Forge Mode
+- $349/utilisateur, une fois
+- Toutes les fonctions Aurum et mises à jour à vie
+- SSO, rôles, journal d\'audit, ressources partagées / 5 licences minimum
+- Selon les conditions de Msty, l\'offre gratuite vise un usage privé non commercial, et tout travail générant des revenus exige une licence. Une licence Aurum couvre jusqu\'à 2 appareils de bureau pour une personne, et les conditions prévoient un remboursement complet pendant 14 jours. Msty affiche s
+- Gratuit en privé ; Aurum $149/an ou $349 une fois
+- Bêta gratuite ; offres équipe prévues
+- Aucune application mobile indiquée
+- Compagnon mobile pour suivre et valider
+- Vous voulez une offre à $0 pour un usage privé non commercial, avec Split Chats et Agent Mode
+- Vous voulez l\'utiliser gratuitement pour un travail rémunéré : les conditions limitent l\'offre gratuite à l\'usage personnel
+- Alternatives à Msty : autres applications de chat local
+- Msty est l\'une des applications qui combinent chat local et cloud. Choisissez selon votre priorité : code open source (Jan, GPT4All, Open WebUI), discussion avec des documents (AnythingLLM) ou gestion des modèles locaux (LM Studio). Le [répertoire des logiciels LLM locaux](/fr/directory) présente l
+- **[Chatbox](https://chatboxai.app)** — un client de chat pour ordinateur et mobile, avec fournisseurs cloud et modèles locaux via Ollama, à l\'orientation différente de celle de Msty Studio.
+- La plupart des confusions viennent de la famille de produits et du périmètre de l\'offre gratuite.
+- L\'offre gratuite n\'a pas de limite de durée, mais elle vise un usage personnel non commercial, et des fonctions comme Knowledge Stacks, Crew et la recherche web y sont limitées. Consultez le [tableau des fonctions](https://msty.ai/pricing) avant de compter sur l\'une d\'elles.
+- Erreur 3 : utiliser l\'offre gratuite pour un travail rémunéré
+- Les conditions de Msty excluent le travail rémunéré de l\'usage personnel. Pour une activité générant des revenus, il faut Aurum ou une licence Enterprise, même si le téléchargement est identique.
+- Oui, pour un usage personnel non commercial : l\'offre gratuite coûte $0 sans durée limite annoncée et restreint certaines fonctions. Au travail, les conditions de Msty exigent une licence. Aurum coûte $149 par utilisateur et par an ou $349 par utilisateur en une fois.
+- macOS 11+ (Apple Silicon et Intel), Windows 10/11 (x64), Windows 11 (ARM64) et Linux (AppImage et .deb), selon la [page de téléchargement officielle](https://msty.ai/products/studio/).
+- Non, l\'application Msty est à code fermé. CloudStack, LLC publie sur [GitHub](https://github.com/cloudstack-llc) quelques dépôts, comme la documentation et les prompts communautaires, mais pas le code source de l\'application.
+- Oui. Real-Time Data ajoute des résultats de recherche web à une discussion, via un fournisseur que vous configurez. L\'offre gratuite en propose une sélection limitée, et certains exigent leur propre compte.
+- La première version publique, 0.0.1, date du 3 janvier 2024. La version actuelle est Msty Studio 3.0.2, du 8 décembre 2026, selon le [journal des versions](https://msty.ai/resources/changelog/studio/).
+- Puis-je utiliser la version gratuite de Msty au travail ?
+- Pas pour un travail rémunéré. Les conditions de Msty réservent l\'offre gratuite à un usage privé non commercial et exigent une licence Aurum ou Enterprise pour les activités générant des revenus.
+- Msty a-t-il une application mobile ou une synchronisation ?
+- Msty Studio est une application de bureau, et sa documentation indique que les données ne sont pas synchronisées automatiquement entre appareils. Msty Go, produit distinct, propose un compagnon mobile.
+- Msty prend-il en charge les outils MCP ?
+- Oui. La Toolbox de Studio relie des outils MCP et les regroupe en ensembles ; la page tarifaire indique que c\'est limité dans l\'offre gratuite.
+- Page d\'accueil de l\'éditeur, qui présente la famille Msty (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Documentation officielle sur la configuration des fournisseurs de recherche de Real-Time Data.
+- Offre gratuite à usage personnel, limite d\'appareils Aurum et remboursement.
+- Traitement des données par CloudStack pour Studio, Go et Nexus.
+- **Msty es una app de chat de escritorio que reúne modelos locales y en la nube en una interfaz, con un nivel de $0 para uso personal no comercial.** Según las condiciones de Msty, el trabajo que genera ingresos requiere una licencia de pago: Aurum cuesta $149 por usuario al año o $349 en un solo pag
+- Msty es una app de chat de escritorio para modelos locales y en la nube. El nivel gratuito cuesta $0 para uso personal no comercial y limita algunas funciones. Para trabajar necesitas Aurum: $149 por usuario al año o $349 en un solo pago.
+- Nivel gratuito: $0 para uso personal; chat local y en la nube y Split Chats; algunas funciones limitadas
+- Aurum: $149/usuario/año o $349/usuario en un pago; necesario para trabajar, hasta 2 equipos de escritorio
+- Última versión: Msty Studio 3.0.2 (8 de diciembre de 2026); primera versión el 3 de enero de 2024
+- Alternativas a Msty: otras apps de chat local
+- Msty es una app de chat de escritorio para modelos locales y en la nube que cuesta $0 para uso personal, mientras que el uso laboral requiere una licencia Aurum ($149/año o $349 en un pago).
+- El nivel de $0 es para uso personal no comercial; incluye Split Chats y versiones limitadas de Knowledge Stacks y de la búsqueda web
+- Aurum ($149/usuario/año o $349 en un pago) permite el uso comercial y desbloquea todo, incluido Studio Web y los proveedores Azure y Bedrock
+- Primera versión el 3 de enero de 2024 (0.0.1); la actual es Msty Studio 3.0.2 (8 de diciembre de 2026)
+- Creada por CloudStack, LLC; Studio forma parte de una familia con Sail, Go, Nexus y Stack
+- Funciona en macOS (Apple Silicon e Intel), Windows 10/11 x64, Windows 11 ARM64 y Linux (AppImage y .deb)
+- **Msty es una aplicación de chat de escritorio creada para ejecutar modelos de IA locales y en la nube desde la misma interfaz.** Puede instalar motores locales (MLX, llama.cpp, Ollama), conectarse a un servidor Ollama o LM Studio existente y añadir proveedores en la nube con tus propias claves de A
+- Familia de productos: Studio (el espacio de chat que analizamos), Go (una app de agentes aparte), Nexus (una pasarela de modelos), Stack (una capa de conocimiento marcada como "coming soon") y Sail (un espacio de trabajo para empresas)
+- Cuando esta reseña dice "Msty", se refiere a la app de chat Msty Studio. La versión más reciente es la 3.0.2, del 8 de diciembre de 2026. Un chat enviado a un modelo en la nube sale de tu equipo y va a ese proveedor según sus condiciones.
+- **Msty lanzó su primera versión pública, 0.0.1, el 3 de enero de 2024**, con funciones básicas de chat, organización y configuración de modelos, según el [changelog oficial](https://msty.ai/resources/changelog/studio/). El proyecto añadió sus funciones ya características en rápida sucesión durante l
+- Studio 3.0.0, 5 de noviembre de 2026: interfaz rediseñada
+- Interfaz rediseñada, páginas propias para Personas, Prompts, Skills, Toolbox y Knowledge Stacks, e integración con Msty Nexus. La empresa pide a los clientes Enterprise que sigan en 2.x.
+- Studio 3.0.2, 8 de diciembre de 2026: versión actual
+- Permite elegir qué modelos de Msty Nexus aparecen, añade generación de imágenes FLUX mediante OpenRouter y corrige la carga de conversaciones y los ajustes de modelos.
+- Msty no ha publicado una narrativa fundacional pública detallada más allá de su changelog y su declaración de misión — esta review no especula sobre por qué se tomaron decisiones de diseño concretas más allá de lo que CloudStack indica en [msty.ai/about](https://msty.ai/about). Los números de versió
+- El conjunto de funciones de Msty gira en torno a una idea: poner modelos locales, modelos en la nube, tus propios documentos y prompts reutilizables en la misma superficie de chat. Esto es lo que hace realmente cada función con nombre propio, según la [página de producto](https://msty.ai/products/st
+- **Prompts Library** ("Prompts" en la app 3.x): prompts incluidos y la opción de crear, organizar e importar los tuyos
+- **Real-Time Data**: respuestas apoyadas en búsqueda web mediante un proveedor que configuras, como Jina, Brave Search, Tavily, SearXNG u Ollama; el nivel gratuito ofrece una selección limitada y algunos proveedores requieren su propia cuenta de pago
+- **Toolbox (herramientas MCP)**: conecta herramientas Model Context Protocol a los chats y las agrupa en conjuntos; la página de precios lo marca como limitado en el nivel gratuito
+- Si repites a menudo el mismo tipo de petición, como convertir notas de reunión en tareas, guárdala como prompt propio en la Prompts Library en lugar de volver a escribirla. También puedes partir de un prompt incluido.
+- Configurar un Split Chat en cuatro pasos
+- Abre una conversación y elige **Add Split Chat**. Selecciona el modelo del nuevo panel. Activa **Toggle Prompts Sync with Splits** junto a los controles de envío. Envía un prompt y compara las respuestas. Desactiva la sincronización de un panel para preguntarle aparte, según la [documentación de Spl
+- **Msty está disponible en macOS, Windows y Linux**, con builds separadas para Mac con Apple Silicon e Intel. Los enlaces de descarga directa que aparecen abajo proceden de la [página oficial de descarga de Msty Studio](https://msty.ai/products/studio/) — verifica siempre directamente en esa página, 
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- La página de descarga no indica RAM ni GPU mínimas; lo que necesitas depende del modelo local, así que revisa sus requisitos. Estos enlaces son de Studio 3.x de escritorio; la app web y las funciones Enterprise siguen en 2.x.
+- **El nivel gratuito de Msty cuesta $0 para uso personal no comercial; para trabajar hace falta una licencia de pago.** Aurum desbloquea todas las funciones. Los datos proceden de la [página de precios de Msty](https://msty.ai/pricing) y sus [condiciones](https://msty.ai/terms/), precios publicados e
+- Chat local y en línea / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, web (limitados)
+- Todo / uso laboral / Studio Web / Azure, Bedrock / Shadow Personas / Turnstiles, Insights, Forge Mode
+- Todas las funciones Aurum y actualizaciones de por vida
+- SSO, roles, registro de auditoría, recursos compartidos / mínimo 5 puestos
+- Según las condiciones de Msty, el nivel gratuito es para uso privado no comercial, y el trabajo que genera ingresos requiere licencia. Una licencia Aurum cubre hasta 2 equipos de escritorio de una persona, y las condiciones prevén reembolso completo durante 14 días. Msty publica los precios en dólar
+- Gratis en privado; Aurum $149/año o $349 una vez
+- Beta gratuita; planes de equipo previstos
+- Compañero móvil para revisar y aprobar pasos
+- Quieres un nivel de $0 para uso privado no comercial que ya incluya Split Chats y Agent Mode
+- Quieres usarla gratis para trabajo remunerado: las condiciones limitan el nivel gratuito al uso personal
+- Alternativas a Msty: otras apps de chat local
+- Msty es una de varias apps que combinan chat local y en la nube. Elige según lo que más te importe: código abierto (Jan, GPT4All, Open WebUI), chat con documentos (AnythingLLM) o gestión de modelos locales (LM Studio). El [directorio de software LLM local](/es/directory) muestra el catálogo completo
+- **[Chatbox](https://chatboxai.app)** — un cliente de chat para escritorio y móvil, con proveedores en la nube y modelos locales mediante Ollama, con un enfoque distinto al de Msty Studio.
+- La mayoría de las confusiones sobre Msty vienen de su familia de productos y de lo que cubre el nivel gratuito.
+- El nivel gratuito no tiene límite de tiempo, pero es para uso personal no comercial, y funciones como Knowledge Stacks, Crew y la búsqueda web están limitadas. Revisa la [tabla de funciones](https://msty.ai/pricing) antes de depender de una.
+- Error 3: usar el nivel gratuito para trabajo remunerado
+- Las condiciones de Msty no consideran uso personal el trabajo pagado. Para actividades que generan ingresos necesitas Aurum o una licencia Enterprise, aunque la descarga sea la misma.
+- Sí, para uso personal no comercial: el nivel gratuito cuesta $0 sin límite de tiempo indicado y limita algunas funciones. Para trabajar, las condiciones de Msty exigen licencia. Aurum cuesta $149 por usuario al año o $349 por usuario en un solo pago.
+- macOS 11+ (Apple Silicon e Intel), Windows 10/11 (x64), Windows 11 (ARM64) y Linux (AppImage y .deb), según la [página oficial de descarga](https://msty.ai/products/studio/).
+- No, la aplicación Msty es de código cerrado. CloudStack, LLC publica en [GitHub](https://github.com/cloudstack-llc) algunos repositorios, como documentación y prompts de la comunidad, pero no el código fuente de la aplicación.
+- Sí. Real-Time Data añade resultados de búsqueda web a un chat mediante un proveedor que configuras. El nivel gratuito ofrece una selección limitada de proveedores y algunos requieren su propia cuenta.
+- La primera versión pública, 0.0.1, salió el 3 de enero de 2024. La actual es Msty Studio 3.0.2, del 8 de diciembre de 2026, según el [registro de cambios](https://msty.ai/resources/changelog/studio/).
+- ¿Puedo usar la versión gratuita de Msty en el trabajo?
+- No para trabajo remunerado. Las condiciones de Msty limitan el nivel gratuito al uso privado no comercial y exigen una licencia Aurum o Enterprise para actividades que generan ingresos.
+- ¿Msty tiene app móvil o sincronización entre dispositivos?
+- Msty Studio es una app de escritorio y su documentación indica que los datos no se sincronizan automáticamente entre dispositivos. Msty Go, un producto aparte, ofrece un compañero móvil.
+- ¿Msty admite herramientas MCP?
+- Sí. La Toolbox de Studio conecta herramientas MCP y las agrupa en conjuntos; la página de precios lo marca como limitado en el nivel gratuito.
+- Página principal de la empresa, con la familia de productos Msty (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Documentación oficial sobre la configuración de proveedores de búsqueda de Real-Time Data.
+- Nivel gratuito para uso personal, límite de equipos de Aurum y reembolsos.
+- Cómo trata CloudStack los datos en Studio, Go y Nexus.
+- **Mstyは、ローカルモデルとクラウドモデルを1つの画面で使えるデスクトップ向けチャットアプリで、個人の非商用利用なら$0です。** 利用規約では、収益を生む仕事には有料ライセンスが必要です。Aurumは1ユーザー年$149または買い切り$349で、全機能が使えます。最新版は2026年12月8日公開のMsty Studio 3.0.2です。開発元はCloudStack, LLCで、macOS、Windows、Linuxに対応します。
+- Mstyは、ローカルモデルとクラウドモデルに対応するデスクトップ向けチャットアプリです。無料版は個人の非商用利用なら$0で、一部の機能に制限があります。仕事で使うにはAurum（年$149または買い切り$349）が必要です。
+- 無料版：個人利用は$0。ローカル／クラウドのチャットとSplit Chats。一部機能に制限
+- Aurum：1ユーザー年$149または買い切り$349。仕事利用に必要、デスクトップ2台まで
+- 最新版：Msty Studio 3.0.2（2026年12月8日）。初版は2024年1月3日
+- Mstyはローカルとクラウドのモデルに対応するチャットアプリで、個人利用は$0、仕事利用にはAurumライセンス（年$149または買い切り$349）が必要です。
+- $0の無料版は個人の非商用利用向けで、Split Chatsと、制限付きのKnowledge StacksおよびWeb検索を含みます
+- Aurum（年$149または買い切り$349）は商用利用が可能で、Studio WebやAzure・Bedrockを含む全機能が使えます
+- 2024年1月3日にバージョン0.0.1を公開。現在はMsty Studio 3.0.2（2026年12月8日）
+- 開発元はCloudStack, LLC。StudioはSail、Go、Nexus、Stackと並ぶ製品ファミリーの一つです
+- macOS（Apple Silicon／Intel）、Windows 10/11 x64、Windows 11 ARM64、Linux（AppImageと.deb）に対応
+- **Mstyは、ローカルAIとクラウドAIのモデルを同じ画面で動かすためのデスクトップ向けチャットアプリです。** ローカルエンジン（MLX、llama.cpp、Ollama）のセットアップ、既存のOllamaやLM Studioサーバーへの接続、自分のAPIキーによるクラウドプロバイダーの追加ができます。公式サイトは製品を**「Msty Studio」**と呼び、「プライベートAIワークスペース」、そしてMstyの5製品の一つと説明しています。
+- 製品ファミリー：Studio（本レビューのチャット環境）、Go（別のエージェントアプリ）、Nexus（モデルゲートウェイ）、Stack（「coming soon」表示の知識レイヤー）、Sail（企業向けワークスペース）
+- 本レビューの「Msty」はチャットアプリMsty Studioを指します。最新版は2026年12月8日公開の3.0.2です。クラウドモデルへ送ったチャットは端末の外に出て、そのプロバイダーの規約のもとで扱われます。
+- **Mstyは、[公式チェンジログ](https://msty.ai/resources/changelog/studio/)によると、2024年1月3日に最初の公開バージョン0.0.1をリリースしました。**基本的なチャット、整理機能、モデル設定機能を備えたこのプロジェクトは、その後数か月で今や代名詞となった機能を次々と追加し、2025年、そして現在のMsty Studioブランディングに至るまでアップデートを続けています。
+- Studio 3.0.0（2026年11月5日）：画面を刷新
+- 画面を刷新し、Personas、Prompts、Skills、Toolbox、Knowledge Stacksの専用ページとMsty Nexus連携を追加。Enterprise利用者は2.xの継続が案内されています。
+- Studio 3.0.2（2026年12月8日）：最新版
+- 表示するMsty Nexusモデルの選択、OpenRouter経由のFLUX画像生成、会話の読み込みやモデル設定の修正が加わりました。
+- Mstyは、チェンジログとミッションステートメント以上の詳細な公開創業ストーリーを発表していません——本レビューは、CloudStackが[msty.ai/about](https://msty.ai/about)で述べている以上のことについて、特定の設計判断の理由を推測しません。上記のバージョン番号と日付は[公式チェンジログ](https://msty.ai/resources/changelog/studio/)から直接引用しています。本レビューの公開日以降にリリースされた内容については、そのページを確認してください。
+- Mstyの機能セットは1つの考え方を中心にしています。それは、ローカルモデル、クラウドモデル、自分自身のドキュメント、再利用可能なプロンプトを、同じチャット画面に集約するということです。以下は、Mstyの公式[製品ページ](https://msty.ai/products/studio/)に基づく、各機能の実際の内容です。
+- **Prompts Library**（3.xアプリでは「Prompts」）：内蔵プロンプトに加え、自作プロンプトの作成、整理、インポートができます
+- **Real-Time Data**：Jina、Brave Search、Tavily、SearXNG、Ollamaなど自分で設定した検索プロバイダーでWeb検索を利用。無料版は使えるプロバイダーが限られ、プロバイダー側の有料アカウントが必要な場合があります
+- **Toolbox（MCPツール）**：Model Context Protocolのツールをチャットに接続し、ツールセットにまとめます。料金ページでは無料版は「制限付き」とされています
+- 議事録を行動項目にまとめるなど、同じ依頼を繰り返すなら、毎回入力せずPrompts Libraryに自作プロンプトとして保存します。内蔵プロンプトを調整して使うこともできます。
+- 会話を開いて**Add Split Chat**を選びます。新しい分割画面のモデルを選びます。送信ボタン付近の**Toggle Prompts Sync with Splits**をオンにします。プロンプトを1つ送り、回答を比べます。ある画面だけに別の質問をしたいときは同期をオフにします（[Split Chatの公式ドキュメント](https://docs.msty.ai/studio/v3/conversations/split-chat)）。
+- **Mstyは、Apple SiliconとIntel Mac向けに別々のビルドを用意し、macOS、Windows、Linuxで利用できます。** 以下の直接ダウンロードリンクは公式の[Msty Studioダウンロードページ](https://msty.ai/products/studio/)からのものです——ビルドのURLはリリースごとに変わる可能性があるため、必ずそのページで直接確認してください。
+- [.dmg（arm64）](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg（x64）](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe（x64）](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe（x64）](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage（x64）](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb（amd64）](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- ダウンロードページにはRAMやGPUの最低要件の記載がありません。必要な性能は使うローカルモデルで決まるため、モデル側の要件を確認してください。リンクはデスクトップ版Studio 3.x用で、Web版とEnterprise機能は2.xのままです。
+- **Mstyの無料版は個人の非商用利用なら$0で、仕事で使うには有料ライセンスが必要です。** Aurumで全機能が使えます。数値は[Msty料金ページ](https://msty.ai/pricing)と[利用規約](https://msty.ai/terms/)によるもので、価格は2026年12月13日時点の表示です。
+- ローカル／オンラインのチャット / Split Chats / Agent Mode / Knowledge Stacks、Crew、Prompts、Web検索（制限付き）
+- 全機能 / 仕事利用 / Studio Web / Azure・Bedrock / Shadow Personas / Turnstiles、Insights、Forge
+- SSO、ロール管理、監査ログ、共有リソース / 最低5席
+- 利用規約では、無料版は私的な非商用利用向けで、収益を生む仕事には有料ライセンスが必要です。Aurumは1人につきデスクトップ2台まで使え、購入後14日以内は全額返金と定められています。価格はMstyが米ドルで表示しているものです。
+- 個人利用は無料。Aurumは年$149または$349
+- Split ChatsとAgent Modeを含む、個人の非商用向け$0プランがほしい
+- 有償の仕事に無料で使いたい：規約上、無料版は個人利用に限られます
+- Mstyは、ローカルとクラウドのチャットを併せ持つアプリの一つです。重視する点で選びましょう。オープンソース（Jan、GPT4All、Open WebUI）、文書チャット（AnythingLLM）、ローカルモデル管理（LM Studio）です。全一覧は[ローカルLLMソフトウェアディレクトリ](/ja/directory)にあります。
+- **[Chatbox](https://chatboxai.app)** — デスクトップとモバイル向けのチャットクライアントで、クラウドプロバイダーとOllama経由のローカルモデルに対応。Msty Studioとは重点の置き方が異なります。
+- Mstyで混乱しやすいのは、製品ファミリーと無料版の範囲です。
+- 無料版に期限はありませんが、個人の非商用利用向けで、Knowledge Stacks、Crew、Web検索などは制限されます。頼る前に[機能比較表](https://msty.ai/pricing)を確認してください。
+- Mstyの規約では、報酬を得る仕事は個人利用に含まれません。ダウンロードするアプリは同じでも、収益を生む活動にはAurumかEnterpriseライセンスが必要です。
+- はい、個人の非商用利用なら無料です。無料版は$0で期限の記載はなく、一部の機能に制限があります。仕事で使うには規約上ライセンスが必要です。Aurumは1ユーザー年$149または買い切り$349です。
+- macOS 11以降（Apple Silicon／Intel）、Windows 10/11（x64）、Windows 11（ARM64）、Linux（AppImage、.deb）です（[公式ダウンロードページ](https://msty.ai/products/studio/)）。
+- いいえ、Mstyアプリはクローズドソースです。CloudStack, LLCは[GitHub](https://github.com/cloudstack-llc)でドキュメントやコミュニティ投稿プロンプトなど一部のリポジトリを公開していますが、アプリのソースコードは公開していません。
+- はい。Real-Time Dataは、自分で設定した検索プロバイダーの結果をチャットに加えます。無料版で使えるプロバイダーは限られ、一部は独自のアカウントが必要です。
+- 最初の公開版0.0.1は2024年1月3日です。最新版は2026年12月8日公開のMsty Studio 3.0.2です（[変更履歴](https://msty.ai/resources/changelog/studio/)）。
+- 有償の仕事には使えません。規約では無料版は私的な非商用利用に限られ、収益を生む活動にはAurumかEnterpriseライセンスが必要です。
+- Mstyにモバイルアプリや端末間の同期はありますか？
+- Msty Studioはデスクトップアプリで、公式ドキュメントによるとデータは端末間で自動同期されません。別製品のMsty Goにはモバイル版があります。
+- はい。StudioのToolboxでMCPツールを接続し、ツールセットにまとめられます。料金ページでは無料版は「制限付き」です。
+- Mstyの製品ファミリー（Sail、Studio、Go、Nexus、Stack）を紹介する公式トップページ。
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Real-Time Dataの検索プロバイダー設定に関する公式ドキュメント。
+- 無料版の個人利用条件、Aurumの台数制限、返金規定。
+- Studio、Go、NexusにおけるCloudStackのデータの扱い。
+- **Msty是一款把本地模型和云端模型放在同一界面的桌面聊天应用，个人非商业使用费用为$0。** 按Msty服务条款，产生收入的工作需要付费许可：Aurum每用户每年$149或一次性$349，解锁全部功能。最新版本为2026年12月8日发布的Msty Studio 3.0.2。开发方是CloudStack, LLC，支持macOS、Windows和Linux。
+- Msty是一款支持本地模型和云端模型的桌面聊天应用。免费版供个人非商业使用，费用$0，部分功能受限。用于工作需要Aurum：每用户每年$149或一次性$349。
+- 免费版：个人使用$0；本地与云端聊天及Split Chats；部分功能受限
+- Aurum：$149/用户/年或$349一次性；工作使用必需，最多2台桌面设备
+- 最新版本：Msty Studio 3.0.2（2026年12月8日）；首版发布于2024年1月3日
+- Msty是支持本地与云端模型的桌面聊天应用，个人使用$0，工作使用需要Aurum许可（每年$149或一次性$349）。
+- $0免费版仅供个人非商业使用，包含Split Chats，以及功能受限的Knowledge Stacks和网页搜索
+- Aurum（$149/用户/年或$349一次性）允许商业使用并解锁全部功能，包括Studio Web以及Azure和Bedrock提供商
+- 2024年1月3日发布首版0.0.1；当前版本为Msty Studio 3.0.2（2026年12月8日）
+- 由CloudStack, LLC开发；Studio与Sail、Go、Nexus、Stack同属一个产品系列
+- 支持macOS（Apple Silicon和Intel）、Windows 10/11 x64、Windows 11 ARM64以及Linux（AppImage和.deb）
+- **Msty是一款桌面聊天应用，可在同一界面运行本地和云端AI模型。** 它可以安装本地引擎（MLX、llama.cpp、Ollama），连接已有的Ollama或LM Studio服务器，并用你自己的API密钥添加云端提供商。官网称该产品为**“Msty Studio”**，是一个“私有AI工作区”，也是Msty旗下五款产品之一。
+- 产品系列：Studio（本评测的聊天工作区）、Go（独立的智能体应用）、Nexus（模型网关）、Stack（标注“coming soon”的知识层）和Sail（面向公司的工作区）
+- 本文中的“Msty”指聊天应用Msty Studio。最新版本是2026年12月8日发布的3.0.2。发给云端模型的聊天内容会离开你的电脑，按该提供商的条款处理。
+- **根据[官方更新日志](https://msty.ai/resources/changelog/studio/),Msty于2024年1月3日发布了首个公开版本0.0.1**,包含基础聊天、内容组织和模型配置功能。此后几个月里,该项目迅速添加了如今标志性的功能,并在2025年及之后持续更新,延续到目前的Msty Studio品牌。
+- Studio 3.0.0（2026年11月5日）：界面重新设计
+- 重新设计界面，为Personas、Prompts、Skills、Toolbox和Knowledge Stacks提供独立页面，并集成Msty Nexus。厂商要求企业版客户继续使用2.x。
+- Studio 3.0.2（2026年12月8日）：当前版本
+- 可选择显示哪些Msty Nexus模型，支持通过OpenRouter生成FLUX图像，并修复了对话加载和模型设置问题。
+- 除更新日志和使命声明外,Msty尚未公开发布详细的创立历程叙述——除CloudStack在[msty.ai/about](https://msty.ai/about)上所声明的内容外,本评测不对具体设计决策的原因进行推测。以上版本号和日期直接来自[官方更新日志](https://msty.ai/resources/changelog/studio/);本评测发布日期之后发布的任何内容,请查阅该页面获取最新信息。
+- Msty的功能集围绕一个核心理念:把本地模型、云端模型、你自己的文档和可复用的提示词全都放进同一个聊天界面。以下是Msty自己的[产品页面](https://msty.ai/products/studio/)对各项命名功能的具体说明。
+- **Prompts Library**（3.x应用中称“Prompts”）：内置提示词，并可创建、整理和导入自己的提示词
+- **Real-Time Data**：通过你配置的搜索提供商（如Jina、Brave Search、Tavily、SearXNG或Ollama）为回答加入网页搜索；免费版可选提供商有限，部分提供商需要单独的付费账户
+- **Toolbox（MCP工具）**：把Model Context Protocol工具接入聊天并组合为工具集；价格页标注免费版功能受限
+- 如果你经常提出同类请求，比如把会议记录整理成行动项，可以在Prompts Library中保存为自定义提示词，不必每次重写，也可以基于内置提示词修改。
+- 打开一个对话，选择**Add Split Chat**。为新分栏选择模型。在发送控件旁开启**Toggle Prompts Sync with Splits**。发送一个提示词并比较回答。若想单独向某个分栏提问，关闭其同步即可（见[Split Chat官方文档](https://docs.msty.ai/studio/v3/conversations/split-chat)）。
+- **Msty可在macOS、Windows和Linux上使用**,并为Apple Silicon和Intel版Mac提供独立的安装包。以下直接下载链接来自官方的[Msty Studio下载页面](https://msty.ai/products/studio/)——由于安装包的链接可能随版本更新而变化,请始终以该页面为准进行核实。
+- [.dmg（arm64）](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg（x64）](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe（x64）](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe（x64）](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage（x64）](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb（amd64）](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- 下载页面没有列出最低内存或显卡要求；实际需求取决于你运行的本地模型，请查看该模型的要求。以上链接为桌面版Studio 3.x；网页版和企业版功能仍在2.x。
+- **Msty免费版供个人非商业使用，费用$0；用于工作需要付费许可。** Aurum解锁全部功能。数据来自[Msty价格页](https://msty.ai/pricing)和[服务条款](https://msty.ai/terms/)，价格以2026年12月13日页面所列为准。
+- 本地与在线聊天 / Split Chats / Agent Mode / Knowledge Stacks、Crew、Prompts、网页搜索（受限）
+- 全部功能 / 工作使用 / Studio Web / Azure与Bedrock / Shadow Personas / Turnstiles、Insights、Forge
+- SSO、角色权限、审计日志、共享资源 / 至少5个席位
+- 按Msty条款，免费版仅供私人非商业使用，产生收入的工作需要付费许可。Aurum许可供一人使用，最多2台桌面设备，条款规定购买后14天内可全额退款。价格为Msty标示的美元价格。
+- 你想要一个供个人非商业使用、包含Split Chats和Agent Mode的$0版本
+- 你想在有偿工作中免费使用：条款规定免费版仅限个人使用
+- Msty是同时支持本地与云端聊天的应用之一。按最看重的点选择：开源代码（Jan、GPT4All、Open WebUI）、文档问答（AnythingLLM）或本地模型管理（LM Studio）。完整清单见[本地LLM软件目录](/zh/directory)。
+- **[Chatbox](https://chatboxai.app)** — 支持桌面和移动端的聊天客户端，可用云端提供商以及经Ollama运行的本地模型，功能侧重点与Msty Studio不同。
+- 关于Msty的困惑多来自其产品系列以及免费版的适用范围。
+- 免费版没有时间限制，但仅供个人非商业使用，Knowledge Stacks、Crew和网页搜索等功能在其中受限。依赖某项功能前，请先查看[功能对照表](https://msty.ai/pricing)。
+- Msty条款不把有报酬的工作视为个人使用。即使下载的是同一个应用，产生收入的活动也需要Aurum或企业版许可。
+- 是的，限个人非商业使用：免费版费用$0，未注明时间限制，部分功能受限。按Msty条款，工作使用需要许可。Aurum每用户每年$149或每用户一次性$349。
+- macOS 11及以上（Apple Silicon和Intel）、Windows 10/11（x64）、Windows 11（ARM64）和Linux（AppImage和.deb），见[官方下载页](https://msty.ai/products/studio/)。
+- 不是，Msty应用为闭源软件。CloudStack, LLC在[GitHub](https://github.com/cloudstack-llc)上公开了部分仓库，如文档和社区提示词，但不包括应用源代码。
+- 支持。Real-Time Data通过你配置的提供商把网页搜索结果加入聊天。免费版可用的搜索提供商有限，部分需要自己的账户。
+- 首个公开版本0.0.1发布于2024年1月3日。当前版本为2026年12月8日发布的Msty Studio 3.0.2（见[更新日志](https://msty.ai/resources/changelog/studio/)）。
+- 有偿工作不可以。Msty条款规定免费版仅供私人非商业使用，产生收入的活动需要Aurum或企业版许可。
+- Msty Studio是桌面应用，官方文档说明数据不会在设备间自动同步。独立产品Msty Go提供移动端配套应用。
+- 支持。Studio的Toolbox可接入MCP工具并组合为工具集；价格页标注免费版功能受限。
+- 官网首页，介绍Msty产品系列（Sail、Studio、Go、Nexus、Stack）。
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- 关于配置Real-Time Data搜索提供商的官方文档。
+- 免费版个人使用条件、Aurum设备限制和退款政策。
+- CloudStack在Studio、Go和Nexus中的数据处理方式。
+- **O Msty é um app de chat para desktop que reúne modelos locais e na nuvem em uma só interface, com um plano de $0 para uso pessoal e não comercial.** Pelos termos do Msty, trabalho que gera receita exige licença paga: o Aurum custa $149 por usuário ao ano ou $349 em pagamento único e libera todos o
+- O Msty é um app de chat para desktop com modelos locais e na nuvem. O plano gratuito custa $0 para uso pessoal e não comercial e limita alguns recursos. Para trabalhar é preciso o Aurum: $149 por usuário ao ano ou $349 em pagamento único.
+- Plano gratuito: $0 para uso pessoal; chat local e na nuvem e Split Chats; alguns recursos limitados
+- Aurum: $149/usuário/ano ou $349/usuário único; necessário para trabalho, até 2 computadores
+- Versão mais recente: Msty Studio 3.0.2 (8 de dezembro de 2026); primeira versão em 3 de janeiro de 2024
+- Alternativas ao Msty: outros apps de chat local
+- O Msty é um app de chat para desktop com modelos locais e na nuvem que custa $0 no uso pessoal, enquanto o uso profissional exige licença Aurum ($149/ano ou $349 em pagamento único).
+- O plano de $0 é para uso pessoal e não comercial; inclui Split Chats e versões limitadas de Knowledge Stacks e da busca na web
+- O Aurum ($149/usuário/ano ou $349 único) permite uso comercial e libera tudo, incluindo Studio Web e os provedores Azure e Bedrock
+- Lançado em 3 de janeiro de 2024 como versão 0.0.1; a versão atual é o Msty Studio 3.0.2 (8 de dezembro de 2026)
+- Criado pela CloudStack, LLC; o Studio faz parte de uma família com Sail, Go, Nexus e Stack
+- Roda em macOS (Apple Silicon e Intel), Windows 10/11 x64, Windows 11 ARM64 e Linux (AppImage e .deb)
+- **O Msty é um aplicativo de chat para desktop criado para rodar modelos de IA locais e na nuvem na mesma interface.** Ele pode instalar motores locais (MLX, llama.cpp, Ollama), conectar-se a um servidor Ollama ou LM Studio existente e adicionar provedores na nuvem com suas chaves de API. O site da e
+- Família de produtos: Studio (o espaço de chat desta análise), Go (um app de agentes separado), Nexus (um gateway de modelos), Stack (uma camada de conhecimento marcada como "coming soon") e Sail (um espaço de trabalho para empresas)
+- Quando esta análise diz "Msty", refere-se ao app de chat Msty Studio. A versão mais recente é a 3.0.2, de 8 de dezembro de 2026. Um chat enviado a um modelo na nuvem sai do seu computador e vai para esse provedor, sob os termos dele.
+- **O Msty lançou sua primeira versão pública, 0.0.1, em 3 de janeiro de 2024**, com recursos básicos de chat, organização e configuração de modelo, segundo o [changelog oficial](https://msty.ai/resources/changelog/studio/). O projeto adicionou seus recursos hoje característicos em rápida sucessão nos
+- Studio 3.0.0, 5 de novembro de 2026: interface redesenhada
+- Interface redesenhada, páginas próprias para Personas, Prompts, Skills, Toolbox e Knowledge Stacks e integração com o Msty Nexus. A empresa pede que clientes Enterprise continuem no 2.x.
+- Studio 3.0.2, 8 de dezembro de 2026: versão atual
+- Permite escolher quais modelos do Msty Nexus aparecem, adiciona geração de imagens FLUX via OpenRouter e corrige o carregamento de conversas e ajustes de modelos.
+- O Msty não publicou uma narrativa de fundação pública detalhada além do seu changelog e declaração de missão — esta review não especula sobre por que decisões de design específicas foram tomadas, além do que a CloudStack declara em [msty.ai/about](https://msty.ai/about). Os números de versão e datas
+- O conjunto de recursos do Msty gira em torno de uma ideia: colocar modelos locais, modelos na nuvem, seus próprios documentos e prompts reutilizáveis na mesma superfície de chat. Veja o que cada recurso nomeado realmente faz, segundo a própria [página de produto](https://msty.ai/products/studio/) do
+- **Prompts Library** ("Prompts" no app 3.x): prompts incluídos, além de criar, organizar e importar os seus
+- **Real-Time Data**: respostas com busca na web por um provedor que você configura, como Jina, Brave Search, Tavily, SearXNG ou Ollama; o plano gratuito oferece uma seleção limitada, e alguns provedores exigem conta paga própria
+- **Toolbox (ferramentas MCP)**: conecta ferramentas Model Context Protocol aos chats e as agrupa em conjuntos; a página de preços marca isso como limitado no plano gratuito
+- Se você repete o mesmo tipo de pedido, como transformar anotações de reunião em tarefas, salve-o como prompt próprio na Prompts Library em vez de digitar de novo. Também dá para partir de um prompt incluído.
+- Configurar um Split Chat em quatro passos
+- Abra uma conversa e escolha **Add Split Chat**. Selecione o modelo do novo painel. Ative **Toggle Prompts Sync with Splits** perto dos controles de envio. Envie um prompt e compare as respostas. Desative a sincronização de um painel para perguntar algo à parte, conforme a [documentação do Split Chat
+- **O Msty está disponível para macOS, Windows e Linux**, com builds separadas para Macs com Apple Silicon e Intel. Os links de download diretos abaixo vêm da página oficial de [download do Msty Studio](https://msty.ai/products/studio/) — sempre confira diretamente nessa página, já que as URLs das bui
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- A página de download não informa RAM nem GPU mínimas; a necessidade depende do modelo local, então confira os requisitos dele. Estes links são do Studio 3.x para desktop; o app web e os recursos Enterprise continuam no 2.x.
+- **O plano gratuito do Msty custa $0 para uso pessoal e não comercial; para trabalhar é preciso licença paga.** O Aurum libera todos os recursos. Os dados vêm da [página de preços do Msty](https://msty.ai/pricing) e dos [termos](https://msty.ai/terms/), preços listados em 13 de dezembro de 2026.
+- Chat local e online / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, web (limitados)
+- Tudo / uso profissional / Studio Web / Azure, Bedrock / Shadow Personas / Turnstiles, Insights, Forge
+- Todos os recursos Aurum e atualizações vitalícias
+- Sob consulta ("Talk to us")
+- SSO, funções, log de auditoria, recursos compartilhados / mínimo 5 licenças
+- Pelos termos do Msty, o plano gratuito é para uso privado e não comercial, e trabalho que gera receita exige licença. Uma licença Aurum cobre até 2 computadores de uma pessoa, e os termos preveem reembolso integral por 14 dias. O Msty lista os preços em dólares americanos.
+- Grátis no pessoal; Aurum $149/ano ou $349 único
+- Beta grátis; planos para equipes previstos
+- Nenhum app móvel informado
+- Companheiro móvel para acompanhar e aprovar
+- Você quer um plano de $0 para uso privado e não comercial que já inclua Split Chats e Agent Mode
+- Você quer usá-lo de graça em trabalho remunerado: os termos limitam o plano gratuito ao uso pessoal
+- Alternativas ao Msty: outros apps de chat local
+- O Msty é um entre vários apps que combinam chat local e na nuvem. Escolha pelo que mais importa: código aberto (Jan, GPT4All, Open WebUI), chat com documentos (AnythingLLM) ou gestão de modelos locais (LM Studio). O [diretório de software de LLM local](/pt/directory) mostra o catálogo completo.
+- **[Chatbox](https://chatboxai.app)** — um cliente de chat para desktop e celular, com provedores na nuvem e modelos locais via Ollama, com um foco diferente do Msty Studio.
+- A maior parte da confusão sobre o Msty vem da família de produtos e do que o plano gratuito cobre.
+- O plano gratuito não tem prazo, mas é para uso pessoal e não comercial, e recursos como Knowledge Stacks, Crew e busca na web são limitados nele. Confira a [tabela de recursos](https://msty.ai/pricing) antes de depender de um.
+- Erro 3: usar o plano gratuito em trabalho remunerado
+- Os termos do Msty não consideram trabalho pago como uso pessoal. Para atividades que geram receita é preciso Aurum ou licença Enterprise, mesmo que o download seja o mesmo.
+- Sim, para uso pessoal e não comercial: o plano gratuito custa $0 sem prazo informado e limita alguns recursos. Para trabalhar, os termos do Msty exigem licença. O Aurum custa $149 por usuário ao ano ou $349 por usuário em pagamento único.
+- macOS 11+ (Apple Silicon e Intel), Windows 10/11 (x64), Windows 11 (ARM64) e Linux (AppImage e .deb), segundo a [página oficial de download](https://msty.ai/products/studio/).
+- Não, o aplicativo Msty é de código fechado. A CloudStack, LLC publica no [GitHub](https://github.com/cloudstack-llc) alguns repositórios, como documentação e prompts da comunidade, mas não o código-fonte do aplicativo.
+- Sim. O Real-Time Data adiciona resultados de busca na web a um chat por um provedor que você configura. O plano gratuito oferece uma seleção limitada de provedores, e alguns exigem conta própria.
+- A primeira versão pública, 0.0.1, saiu em 3 de janeiro de 2024. A atual é o Msty Studio 3.0.2, de 8 de dezembro de 2026, segundo o [histórico de versões](https://msty.ai/resources/changelog/studio/).
+- Posso usar a versão gratuita do Msty no trabalho?
+- Não em trabalho remunerado. Os termos do Msty restringem o plano gratuito ao uso privado e não comercial e exigem licença Aurum ou Enterprise para atividades que geram receita.
+- O Msty tem app para celular ou sincronização entre dispositivos?
+- O Msty Studio é um app de desktop, e a documentação diz que os dados não são sincronizados automaticamente entre dispositivos. O Msty Go, produto separado, oferece um companheiro móvel.
+- O Msty oferece suporte a ferramentas MCP?
+- Sim. A Toolbox do Studio conecta ferramentas MCP e as agrupa em conjuntos; a página de preços marca isso como limitado no plano gratuito.
+- Página inicial da empresa, com a família de produtos Msty (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Documentação oficial sobre a configuração de provedores de busca do Real-Time Data.
+- Plano gratuito para uso pessoal, limite de dispositivos do Aurum e reembolso.
+- Como a CloudStack trata dados no Studio, Go e Nexus.
+- **Msty تطبيق دردشة لسطح المكتب يجمع النماذج المحلية والسحابية في واجهة واحدة، وتكلفته $0 للاستخدام الشخصي غير التجاري.** تشترط شروط Msty ترخيصاً مدفوعاً للعمل الذي يحقق دخلاً: تكلف Aurum ‏$149 للمستخدم سنوياً أو $349 دفعة واحدة وتفتح كل الميزات. أحدث إصدار هو Msty Studio 3.0.2 بتاريخ 8 ديسمبر 2026. 
+- Msty تطبيق دردشة لسطح المكتب للنماذج المحلية والسحابية. الباقة المجانية تكلف $0 للاستخدام الشخصي غير التجاري وتقيد بعض الميزات. للعمل تحتاج إلى Aurum: ‏$149 للمستخدم سنوياً أو $349 دفعة واحدة.
+- الباقة المجانية: $0 للاستخدام الشخصي؛ دردشة محلية وسحابية وSplit Chats؛ بعض الميزات مقيدة
+- Aurum: ‏$149 للمستخدم سنوياً أو $349 دفعة واحدة؛ لازمة للعمل، حتى جهازين مكتبيين
+- أحدث إصدار: Msty Studio 3.0.2 (8 ديسمبر 2026)؛ أول إصدار في 3 يناير 2024
+- بدائل Msty: تطبيقات دردشة محلية أخرى
+- Msty تطبيق دردشة للنماذج المحلية والسحابية تكلفته $0 للاستخدام الشخصي، بينما يتطلب العمل ترخيص Aurum (‏$149 سنوياً أو $349 دفعة واحدة).
+- باقة $0 للاستخدام الشخصي غير التجاري؛ تشمل Split Chats ونسخاً مقيدة من Knowledge Stacks والبحث على الويب
+- تسمح Aurum (‏$149 سنوياً أو $349 دفعة واحدة) بالاستخدام التجاري وتفتح كل الميزات، ومنها Studio Web ومزودا Azure وBedrock
+- صدر أول مرة في 3 يناير 2024 بالإصدار 0.0.1؛ الإصدار الحالي Msty Studio 3.0.2 (8 ديسمبر 2026)
+- تطوره CloudStack, LLC؛ وStudio جزء من عائلة تضم Sail وGo وNexus وStack
+- يعمل على macOS (Apple Silicon وIntel) وWindows 10/11 x64 وWindows 11 ARM64 وLinux (AppImage و.deb)
+- **Msty تطبيق دردشة لسطح المكتب مصمم لتشغيل نماذج الذكاء الاصطناعي المحلية والسحابية من الواجهة نفسها.** يمكنه تثبيت محركات محلية (MLX وllama.cpp وOllama) والاتصال بخادم Ollama أو LM Studio قائم وإضافة مزودين سحابيين بمفاتيح API الخاصة بك. يسمي موقع الشركة المنتج **"Msty Studio"**، وهو "مساحة عمل ذكا
+- عائلة المنتجات: Studio (مساحة الدردشة موضوع المراجعة) وGo (تطبيق وكلاء منفصل) وNexus (بوابة نماذج) وStack (طبقة معرفة موسومة "coming soon") وSail (مساحة عمل للشركات)
+- يقصد بـ"Msty" في هذه المراجعة تطبيق الدردشة Msty Studio. أحدث إصدار هو 3.0.2 بتاريخ 8 ديسمبر 2026. الدردشة المرسلة إلى نموذج سحابي تغادر جهازك إلى ذلك المزود وفق شروطه.
+- **أصدر Msty أول نسخة عامة له، 0.0.1، في 3 يناير 2024**، بميزات أساسية للمحادثة والتنظيم وإعداد النماذج، وفقًا لـ[سجل التغييرات الرسمي](https://msty.ai/resources/changelog/studio/). أضاف المشروع ميزاته المميزة الحالية بسرعة خلال الأشهر التالية، ثم واصل إصدار التحديثات خلال 2025 وحتى العلامة التجارية 
+- Studio 3.0.0، 5 نوفمبر 2026: واجهة معاد تصميمها
+- واجهة جديدة وصفحات مخصصة لـ Personas وPrompts وSkills وToolbox وKnowledge Stacks وتكامل مع Msty Nexus. تطلب الشركة من عملاء Enterprise البقاء على 2.x.
+- Studio 3.0.2، 8 ديسمبر 2026: الإصدار الحالي
+- يتيح اختيار نماذج Msty Nexus الظاهرة، ويضيف توليد صور FLUX عبر OpenRouter، ويصلح تحميل المحادثات وإعدادات النماذج.
+- لم تنشر Msty سردًا تفصيليًا عامًا لقصة تأسيسها يتجاوز سجل التغييرات وبيان مهمتها — لا تفترض هذه المراجعة أسباب قرارات تصميم محددة تتجاوز ما تذكره CloudStack على [msty.ai/about](https://msty.ai/about). أرقام الإصدارات والتواريخ أعلاه مأخوذة مباشرة من [سجل التغييرات الرسمي](https://msty.ai/resources/c
+- تتمحور مجموعة ميزات Msty حول فكرة واحدة: وضع النماذج المحلية والسحابية ومستنداتك الخاصة والموجّهات القابلة لإعادة الاستخدام في مساحة محادثة واحدة. إليك ما تفعله كل ميزة مسمّاة فعليًا، بحسب [صفحة المنتج](https://msty.ai/products/studio/) الخاصة بـ Msty.
+- **Prompts Library** (باسم "Prompts" في تطبيق 3.x): مطالبات مدمجة، مع إنشاء مطالباتك وتنظيمها واستيرادها
+- **Real-Time Data**: إجابات مدعومة ببحث الويب عبر مزود تضبطه، مثل Jina أو Brave Search أو Tavily أو SearXNG أو Ollama؛ تقدم الباقة المجانية مجموعة محدودة، ويتطلب بعض المزودين حساباً مدفوعاً خاصاً
+- **Toolbox (أدوات MCP)**: يربط أدوات Model Context Protocol بالمحادثات ويجمعها في مجموعات؛ وتشير صفحة الأسعار إلى أنها مقيدة في الباقة المجانية
+- إذا كنت تكرر الطلب نفسه، مثل تحويل ملاحظات الاجتماع إلى مهام، فاحفظه مطالبةً مخصصة في Prompts Library بدلاً من كتابته من جديد. يمكنك أيضاً تعديل مطالبة مدمجة.
+- إعداد Split Chat في أربع خطوات
+- افتح محادثة واختر **Add Split Chat**. حدد نموذج القسم الجديد. فعّل **Toggle Prompts Sync with Splits** بجوار أزرار الإرسال. أرسل مطالبة واحدة وقارن الإجابات. أوقف المزامنة لقسم ما إذا أردت سؤاله على حدة، وفق [وثائق Split Chat](https://docs.msty.ai/studio/v3/conversations/split-chat).
+- **Msty متاح على macOS وWindows وLinux**، ببناءات منفصلة لأجهزة Mac بشرائح Apple Silicon وIntel. روابط التنزيل المباشرة أدناه مأخوذة من [صفحة تنزيل Msty Studio](https://msty.ai/products/studio/) الرسمية — تحقق دائمًا من تلك الصفحة مباشرة، لأن روابط البناء قد تتغير بين الإصدارات.
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- لا تذكر صفحة التنزيل حداً أدنى للذاكرة أو المعالج الرسومي؛ فالمتطلبات تتوقف على النموذج المحلي، فتحقق من متطلباته. هذه الروابط لنسخة سطح المكتب Studio 3.x؛ أما تطبيق الويب وميزات Enterprise فما زالت على 2.x.
+- **تكلف الباقة المجانية من Msty ‏$0 للاستخدام الشخصي غير التجاري؛ والعمل يتطلب ترخيصاً مدفوعاً.** تفتح Aurum كل الميزات. البيانات من [صفحة أسعار Msty](https://msty.ai/pricing) و[الشروط](https://msty.ai/terms/)، والأسعار كما وردت في 13 ديسمبر 2026.
+- دردشة محلية وسحابية / Split Chats / Agent Mode / Knowledge Stacks وCrew وPrompts والويب (مقيدة)
+- كل الميزات / العمل / Studio Web / Azure وBedrock / Shadow Personas / Turnstiles وInsights وForge
+- كل ميزات Aurum وتحديثات مدى الحياة
+- SSO وإدارة الأدوار وسجل التدقيق وموارد مشتركة / 5 مقاعد على الأقل
+- وفق شروط Msty، الباقة المجانية للاستخدام الخاص غير التجاري، والعمل الذي يحقق دخلاً يتطلب ترخيصاً. يغطي ترخيص Aurum حتى جهازين مكتبيين لشخص واحد، وتنص الشروط على استرداد كامل خلال 14 يوماً. تعرض Msty الأسعار بالدولار الأمريكي.
+- مجاني شخصياً؛ Aurum ‏$149 سنوياً أو $349 مرة
+- تجريبي مجاني؛ خطط الفرق مزمعة
+- تطبيق مرافق للمتابعة والموافقة
+- تريد باقة $0 للاستخدام الخاص غير التجاري تشمل Split Chats وAgent Mode
+- تريد استخدامه مجاناً في عمل مأجور: تقصر الشروط الباقة المجانية على الاستخدام الشخصي
+- بدائل Msty: تطبيقات دردشة محلية أخرى
+- Msty أحد عدة تطبيقات تجمع الدردشة المحلية والسحابية. اختر وفق أولويتك: شفرة مفتوحة المصدر (Jan وGPT4All وOpen WebUI)، أو الدردشة مع المستندات (AnythingLLM)، أو إدارة النماذج المحلية (LM Studio). القائمة الكاملة في [دليل برامج LLM المحلية](/ar/directory).
+- **[Chatbox](https://chatboxai.app)** — عميل دردشة لسطح المكتب والجوال يدعم المزودين السحابيين والنماذج المحلية عبر Ollama، بتركيز مختلف عن Msty Studio.
+- معظم الالتباس حول Msty سببه عائلة المنتجات ونطاق الباقة المجانية.
+- لا حد زمني للباقة المجانية، لكنها للاستخدام الشخصي غير التجاري، وميزات مثل Knowledge Stacks وCrew والبحث على الويب مقيدة فيها. راجع [جدول الميزات](https://msty.ai/pricing) قبل الاعتماد على إحداها.
+- الخطأ 3: استخدام الباقة المجانية في عمل مأجور
+- لا تعد شروط Msty العمل المأجور استخداماً شخصياً. الأنشطة التي تحقق دخلاً تحتاج إلى Aurum أو ترخيص Enterprise، وإن كان التطبيق المنزَّل هو نفسه.
+- نعم للاستخدام الشخصي غير التجاري: تكلف الباقة المجانية $0 دون حد زمني معلن وتقيد بعض الميزات. وتشترط شروط Msty ترخيصاً للعمل. تكلف Aurum ‏$149 للمستخدم سنوياً أو $349 للمستخدم دفعة واحدة.
+- macOS 11 فأحدث (Apple Silicon وIntel) وWindows 10/11 (x64) وWindows 11 (ARM64) وLinux (AppImage و.deb)، وفق [صفحة التنزيل الرسمية](https://msty.ai/products/studio/).
+- لا، تطبيق Msty مغلق المصدر. تنشر CloudStack, LLC على [GitHub](https://github.com/cloudstack-llc) بعض المستودعات، مثل الوثائق ومطالبات المجتمع، لكن ليس الشفرة المصدرية للتطبيق.
+- نعم. تضيف Real-Time Data نتائج بحث الويب إلى المحادثة عبر مزود تضبطه. تقدم الباقة المجانية مجموعة محدودة من مزودي البحث، ويتطلب بعضهم حساباً خاصاً.
+- صدر أول إصدار عام 0.0.1 في 3 يناير 2024. الإصدار الحالي Msty Studio 3.0.2 بتاريخ 8 ديسمبر 2026، وفق [سجل التغييرات](https://msty.ai/resources/changelog/studio/).
+- هل يمكنني استخدام نسخة Msty المجانية في العمل؟
+- ليس في عمل مأجور. تقصر شروط Msty الباقة المجانية على الاستخدام الخاص غير التجاري، وتشترط ترخيص Aurum أو Enterprise للأنشطة التي تحقق دخلاً.
+- هل لدى Msty تطبيق جوال أو مزامنة بين الأجهزة؟
+- Msty Studio تطبيق سطح مكتب، وتذكر وثائقه أن البيانات لا تتزامن تلقائياً بين الأجهزة. أما Msty Go، وهو منتج منفصل، فله تطبيق جوال مرافق.
+- نعم. يربط Toolbox في Studio أدوات MCP ويجمعها في مجموعات؛ وتشير صفحة الأسعار إلى أنها مقيدة في الباقة المجانية.
+- الصفحة الرئيسية للشركة، وتعرض عائلة منتجات Msty ‏(Sail وStudio وGo وNexus وStack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- الوثائق الرسمية لضبط مزودي البحث في Real-Time Data.
+- شروط الباقة المجانية للاستخدام الشخصي وحد أجهزة Aurum وسياسة الاسترداد.
+- كيف تتعامل CloudStack مع البيانات في Studio وGo وNexus.
+- **Msty는 로컬 모델과 클라우드 모델을 한 화면에서 사용하는 데스크톱 채팅 앱이며, 개인의 비상업적 사용은 $0입니다.** Msty 이용약관에 따르면 수익이 발생하는 업무에는 유료 라이선스가 필요합니다. Aurum은 사용자당 연 $149 또는 1회 $349이며 모든 기능을 엽니다. 최신 버전은 2026년 12월 8일에 나온 Msty Studio 3.0.2입니다. CloudStack, LLC가 개발하며 macOS, Windows, Linux를 지원합니다.
+- Msty는 로컬 모델과 클라우드 모델을 지원하는 데스크톱 채팅 앱입니다. 무료 요금제는 개인의 비상업적 사용 시 $0이며 일부 기능이 제한됩니다. 업무에는 Aurum(연 $149 또는 1회 $349)이 필요합니다.
+- 무료: 개인 사용 $0, 로컬·클라우드 채팅과 Split Chats, 일부 기능 제한
+- Aurum: 사용자당 연 $149 또는 1회 $349, 업무 사용에 필요, 데스크톱 2대까지
+- 최신 버전: Msty Studio 3.0.2(2026년 12월 8일), 첫 버전은 2024년 1월 3일
+- Msty는 로컬·클라우드 모델용 데스크톱 채팅 앱으로, 개인 사용은 $0이고 업무 사용에는 Aurum 라이선스(연 $149 또는 1회 $349)가 필요합니다.
+- $0 무료 요금제는 개인의 비상업적 사용용이며 Split Chats와 제한된 Knowledge Stacks, 웹 검색을 포함합니다
+- Aurum(연 $149 또는 1회 $349)은 상업적 사용을 허용하고 Studio Web, Azure·Bedrock 제공자를 포함한 모든 기능을 엽니다
+- 2024년 1월 3일 0.0.1 버전으로 출시되었고, 현재는 Msty Studio 3.0.2(2026년 12월 8일)입니다
+- CloudStack, LLC가 개발하며 Studio는 Sail, Go, Nexus, Stack과 함께 제품군을 이룹니다
+- macOS(Apple Silicon·Intel), Windows 10/11 x64, Windows 11 ARM64, Linux(AppImage·.deb)를 지원합니다
+- **Msty는 로컬 AI 모델과 클라우드 AI 모델을 같은 화면에서 실행하도록 만든 데스크톱 채팅 애플리케이션입니다.** 로컬 엔진(MLX, llama.cpp, Ollama)을 설치하고, 기존 Ollama나 LM Studio 서버에 연결하며, 본인의 API 키로 클라우드 제공자를 추가할 수 있습니다. 회사 웹사이트는 제품을 **"Msty Studio"**라고 부르며, "비공개 AI 작업 공간"이자 Msty의 다섯 제품 중 하나로 소개합니다.
+- 제품군: Studio(이 리뷰의 채팅 작업 공간), Go(별도의 에이전트 앱), Nexus(모델 게이트웨이), Stack("coming soon"으로 표시된 지식 계층), Sail(기업용 작업 공간)
+- 이 리뷰에서 "Msty"는 채팅 앱 Msty Studio를 뜻합니다. 최신 버전은 2026년 12월 8일에 나온 3.0.2입니다. 클라우드 모델로 보낸 대화는 컴퓨터를 벗어나 해당 제공자의 약관에 따라 처리됩니다.
+- **Msty는 [공식 변경 로그](https://msty.ai/resources/changelog/studio/)에 따르면 2024년 1월 3일에 기본 채팅, 정리, 모델 구성 기능을 갖춘 첫 공개 버전 0.0.1을 출시했습니다.** 이 프로젝트는 이후 몇 달간 오늘날 대표 기능들을 빠르게 추가했고, 2025년을 거쳐 현재의 Msty Studio 브랜딩에 이르기까지 계속 업데이트를 배포해 왔습니다.
+- Studio 3.0.0(2026년 11월 5일): 화면 개편
+- 화면을 새로 설계하고 Personas, Prompts, Skills, Toolbox, Knowledge Stacks 전용 페이지와 Msty Nexus 연동을 추가했습니다. 회사는 기업 고객에게 2.x를 계속 쓰라고 안내합니다.
+- Studio 3.0.2(2026년 12월 8일): 현재 버전
+- 표시할 Msty Nexus 모델 선택, OpenRouter를 통한 FLUX 이미지 생성, 대화 로딩과 모델 설정 관련 수정이 추가되었습니다.
+- Msty는 변경 로그와 미션 선언 외에 구체적인 공개 창립 스토리를 발표하지 않았습니다 — 이 리뷰는 CloudStack이 [msty.ai/about](https://msty.ai/about)에서 밝힌 내용 이상으로 특정 설계 결정이 내려진 이유를 추측하지 않습니다. 위의 버전 번호와 날짜는 [공식 변경 로그](https://msty.ai/resources/changelog/studio/)에서 직접 가져온 것입니다; 이 리뷰의 발행일 이후에 출시된 내용은 해당 페이지에서 확인하십시오.
+- Msty의 기능 구성은 한 가지 아이디어를 중심으로 합니다: 로컬 모델, 클라우드 모델, 사용자 자신의 문서, 재사용 가능한 프롬프트를 같은 채팅 화면에 담는 것입니다. Msty의 [제품 페이지](https://msty.ai/products/studio/)에 따르면 각 기능이 실제로 하는 일은 다음과 같습니다.
+- **Prompts Library**(3.x 앱의 "Prompts"): 기본 제공 프롬프트와 직접 만들고 정리하고 가져오는 기능
+- **Real-Time Data**: Jina, Brave Search, Tavily, SearXNG, Ollama 등 직접 설정한 검색 제공자로 웹 검색 결과를 활용합니다. 무료 요금제는 선택 가능한 제공자가 제한되며, 일부 제공자는 별도의 유료 계정이 필요합니다
+- **Toolbox(MCP 도구)**: Model Context Protocol 도구를 채팅에 연결하고 도구 모음으로 묶습니다. 요금 페이지는 무료 요금제에서 제한된다고 표시합니다
+- 회의 메모를 실행 항목으로 정리하는 것처럼 같은 요청을 자주 한다면, 매번 다시 입력하지 말고 Prompts Library에 사용자 프롬프트로 저장하세요. 기본 프롬프트를 고쳐 써도 됩니다.
+- 대화를 열고 **Add Split Chat**을 선택합니다. 새 분할 창의 모델을 고릅니다. 전송 버튼 근처의 **Toggle Prompts Sync with Splits**를 켭니다. 프롬프트를 하나 보내고 답변을 비교합니다. 한 창에만 따로 묻고 싶으면 동기화를 끄세요([Split Chat 공식 문서](https://docs.msty.ai/studio/v3/conversations/split-chat)).
+- **Msty는 macOS, Windows, Linux에서 사용할 수 있으며**, Apple Silicon과 Intel Mac용으로 별도의 빌드가 제공됩니다. 아래 직접 다운로드 링크는 공식 [Msty Studio 다운로드 페이지](https://msty.ai/products/studio/)에서 가져온 것입니다 — 빌드 URL은 릴리스 사이에 변경될 수 있으므로 항상 해당 페이지에서 직접 확인하십시오.
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- 다운로드 페이지에는 최소 RAM이나 GPU 사양이 없습니다. 필요한 사양은 실행하는 로컬 모델에 따라 다르므로 모델의 요구 사항을 확인하세요. 링크는 데스크톱용 Studio 3.x이며, 웹 앱과 Enterprise 기능은 2.x에 남아 있습니다.
+- **Msty 무료 요금제는 개인의 비상업적 사용 시 $0이며, 업무에는 유료 라이선스가 필요합니다.** Aurum은 모든 기능을 엽니다. 수치는 [Msty 요금 페이지](https://msty.ai/pricing)와 [이용약관](https://msty.ai/terms/) 기준이며, 가격은 2026년 12월 13일 게시 기준입니다.
+- 로컬·온라인 채팅 / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, 웹 검색(제한)
+- 모든 기능 / 업무 사용 / Studio Web / Azure·Bedrock / Shadow Personas / Turnstiles, Insights, Forge
+- SSO, 역할 관리, 감사 로그, 공유 자원 / 최소 5석
+- Msty 약관에 따르면 무료 요금제는 개인의 비상업적 사용용이며, 수익이 발생하는 업무에는 유료 라이선스가 필요합니다. Aurum 라이선스는 한 사람이 데스크톱 2대까지 쓸 수 있고, 약관은 구매 후 14일 이내 전액 환불을 규정합니다. 가격은 Msty가 미국 달러로 표시한 것입니다.
+- 개인 무료, Aurum 연 $149 또는 1회 $349
+- Split Chats와 Agent Mode를 포함한, 개인 비상업용 $0 요금제를 원한다
+- 보수를 받는 업무에 무료로 쓰고 싶다: 약관상 무료 요금제는 개인 사용에 한합니다
+- Msty는 로컬·클라우드 채팅을 함께 지원하는 여러 앱 중 하나입니다. 중요하게 보는 점에 따라 고르세요. 오픈 소스(Jan, GPT4All, Open WebUI), 문서 채팅(AnythingLLM), 로컬 모델 관리(LM Studio)입니다. 전체 목록은 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)에 있습니다.
+- **[Chatbox](https://chatboxai.app)** — 데스크톱과 모바일용 채팅 클라이언트로 클라우드 제공자와 Ollama 기반 로컬 모델을 지원하며, Msty Studio와는 기능의 초점이 다릅니다.
+- Msty에 관한 혼동은 대부분 제품군과 무료 요금제의 범위에서 생깁니다.
+- 무료 요금제에는 기간 제한이 없지만 개인의 비상업적 사용용이며, Knowledge Stacks, Crew, 웹 검색 같은 기능은 제한됩니다. 특정 기능에 의존하기 전에 [기능 비교표](https://msty.ai/pricing)를 확인하세요.
+- Msty 약관은 보수를 받는 업무를 개인 사용으로 보지 않습니다. 같은 앱을 내려받더라도 수익이 발생하는 활동에는 Aurum 또는 Enterprise 라이선스가 필요합니다.
+- 네, 개인의 비상업적 사용이라면 무료입니다. 무료 요금제는 $0이며 기간 제한은 명시되어 있지 않고 일부 기능이 제한됩니다. 업무 사용에는 약관상 라이선스가 필요합니다. Aurum은 사용자당 연 $149 또는 1회 $349입니다.
+- macOS 11 이상(Apple Silicon·Intel), Windows 10/11(x64), Windows 11(ARM64), Linux(AppImage·.deb)이며, [공식 다운로드 페이지](https://msty.ai/products/studio/) 기준입니다.
+- 아니요, Msty 앱은 비공개 소스입니다. CloudStack, LLC는 [GitHub](https://github.com/cloudstack-llc)에 문서, 커뮤니티 프롬프트 등 일부 저장소를 공개하지만 앱의 소스 코드는 공개하지 않습니다.
+- 네. Real-Time Data는 직접 설정한 검색 제공자의 웹 결과를 채팅에 더합니다. 무료 요금제는 검색 제공자가 제한되며, 일부는 별도 계정이 필요합니다.
+- 첫 공개 버전 0.0.1은 2024년 1월 3일에 나왔습니다. 현재 버전은 2026년 12월 8일에 출시된 Msty Studio 3.0.2입니다([변경 기록](https://msty.ai/resources/changelog/studio/)).
+- 업무에서 Msty 무료 버전을 사용할 수 있나요?
+- 보수를 받는 업무에는 사용할 수 없습니다. 약관은 무료 요금제를 개인의 비상업적 사용으로 한정하며, 수익이 발생하는 활동에는 Aurum 또는 Enterprise 라이선스를 요구합니다.
+- Msty에 모바일 앱이나 기기 간 동기화가 있나요?
+- Msty Studio는 데스크톱 앱이며, 공식 문서에 따르면 데이터는 기기 간에 자동 동기화되지 않습니다. 별도 제품인 Msty Go에는 모바일 앱이 있습니다.
+- 네. Studio의 Toolbox에서 MCP 도구를 연결해 도구 모음으로 묶을 수 있습니다. 요금 페이지는 무료 요금제에서 제한된다고 표시합니다.
+- Msty 제품군(Sail, Studio, Go, Nexus, Stack)을 소개하는 공식 홈페이지.
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Real-Time Data 검색 제공자 설정에 관한 공식 문서.
+- 무료 요금제의 개인 사용 조건, Aurum 기기 제한, 환불 규정.
+- Studio, Go, Nexus에서 CloudStack의 데이터 처리 방식.
+
+## 2026-12-13 (vs origin/main)
+- **Msty is a desktop chat app that runs local models and cloud models in one interface, with a $0 tier for personal, non-commercial use.** Msty\'s terms require a paid license for revenue-generating work: Aurum costs $149 per user per year or $349 one-time and unlocks all features. The current releas
+- Msty is a desktop chat app for local and cloud models. The free tier costs $0 for personal, non-commercial use and limits some features. Work use needs Aurum: $149 per user per year or $349 one-time.
+- Free tier: $0 for personal use; includes local and cloud chat and Split Chats; some features are limited
+- Aurum: $149/user/year or $349/user one-time; needed for work use, up to 2 desktop devices
+- Latest release: Msty Studio 3.0.2 (December 8, 2026); first release January 3, 2024
+- Msty Alternatives: Other Local Chat Apps
+- Msty is a desktop chat app for local and cloud models that costs $0 for personal use, while work use needs an Aurum license ($149/year or $349 one-time).
+- Instead of switching between a local model tool and a separate cloud chat subscription, Msty puts both in one app. You can chat with a model running on your own computer, chat with a cloud model through your own API key, or put two models side by side to compare their answers — all for free at the b
+- The $0 tier is for personal, non-commercial use; it includes Split Chats and limited versions of Knowledge Stacks and web search
+- Aurum ($149/user/year or $349/user one-time) permits commercial use and unlocks all features, including Studio Web and Azure and Bedrock providers
+- First released January 3, 2024 as version 0.0.1; the current desktop release is Msty Studio 3.0.2 (December 8, 2026)
+- Built by CloudStack, LLC; Studio sits in a product family with Sail, Go, Nexus, and Stack
+- Runs on macOS (Apple Silicon and Intel), Windows 10/11 x64, Windows 11 ARM64, and Linux (AppImage and .deb)
+- **Msty is a desktop chat application built to run local and cloud AI models from the same interface.** It can set up local engines (MLX, llama.cpp, Ollama), connect to an existing Ollama or LM Studio server, and add cloud providers with your own API keys. The company\'s site calls the product **"Mst
+- Privacy, per the [privacy policy](https://msty.ai/privacy/): CloudStack says it does not collect product telemetry, prompts, or session content from Msty Studio
+- Product family: Studio (the chat workspace reviewed here), Go (a separate agent app), Nexus (a model gateway), Stack (a knowledge layer marked "coming soon"), and Sail (a workspace for companies)
+- Where this review says "Msty", it means the chat app Msty Studio. The latest version is 3.0.2, released December 8, 2026. A chat sent to a cloud model leaves your computer and goes to that provider under its terms.
+- Studio 3.0.0, November 5, 2026: redesigned interface
+- A redesigned interface, dedicated pages for Personas, Prompts, Skills, Toolbox, and Knowledge Stacks, and Msty Nexus integration. The company tells Enterprise customers to stay on 2.x.
+- Studio 3.0.2, December 8, 2026: current release
+- Adds control over which Msty Nexus models appear, FLUX image generation through OpenRouter, and fixes for conversation loading and model settings.
+- Msty has not published a detailed public founding narrative beyond its changelog and mission statement — this review does not speculate about why specific design decisions were made beyond what CloudStack states on [msty.ai/about](https://msty.ai/about). Version numbers and dates above come directly
+- Msty\'s feature set centers on one idea: put local models, cloud models, your own documents, and reusable prompts in the same chat surface. Here is what each named feature actually does, per Msty\'s own [product page](https://msty.ai/products/studio/).
+- **Prompts Library** (Prompts in the 3.x app): built-in prompts plus the ability to create, organize, and import your own
+- **Real-Time Data**: web-search grounding through a search provider you configure, such as Jina, Brave Search, Tavily, SearXNG, or Ollama; the free tier has a limited set of providers, and some providers need their own paid account
+- **Toolbox (MCP tools)**: connects Model Context Protocol tools to chats and groups them into toolsets; the pricing page marks this as limited on the free tier
+- If you run the same kind of request often, such as turning meeting notes into action items, save it as a custom prompt in the Prompts Library instead of retyping it. You can also start from a built-in prompt and adjust it.
+- Set up a Split Chat in four steps
+- Open a conversation and choose **Add Split Chat**. Pick the model for the new split. Turn on **Toggle Prompts Sync with Splits** next to the send controls. Send one prompt and compare the answers. Turn sync off for a split when you want to ask it something separately, per the [Split Chat docs](https
+- **Msty is available on macOS, Windows, and Linux**, with separate builds for Apple Silicon and Intel Macs. Direct download links below are from the official [Msty Studio download page](https://msty.ai/products/studio/) — always verify against that page directly, since build URLs can change between r
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- The download page lists no minimum RAM or GPU; what you need depends on the local model you run, so check that model\'s requirements. These links are for Studio 3.x on the desktop; the web app and Enterprise features stay on 2.x.
+- **Msty\'s free tier costs $0 for personal, non-commercial use; work use needs a paid license.** Aurum unlocks all features. Figures are from the [Msty pricing page](https://msty.ai/pricing) and [terms](https://msty.ai/terms/), prices as listed on December 13, 2026.
+- Local and online model chat / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts and web search (limited)
+- All features / work use / Studio Web / Azure and Bedrock / Shadow Personas / Turnstiles, Insights, Forge Mode
+- All Aurum features and lifetime updates
+- SSO, role-based access, audit log, shared resources / minimum 5 seats
+- Msty\'s terms say the free tier is for private, non-commercial use, and that revenue-generating work needs a paid license. An Aurum license covers up to 2 desktop devices for one person, and the terms offer a full refund within 14 days of purchase. Msty lists prices in US dollars.
+- Free for personal use; Aurum $149/yr or $349 once
+- Free beta; team/enterprise plans planned
+- Mobile companion to check progress and approve steps
+- You want a $0 tier for private, non-commercial use that already includes Split Chats and Agent Mode
+- You want to use it for paid work at no cost: Msty\'s terms limit the free tier to personal use
+- Msty Alternatives: Other Local Chat Apps
+- Msty is one of several apps that combine local and cloud model chat. Pick by what matters most: open source code (Jan, GPT4All, Open WebUI), document chat (AnythingLLM), or local model management (LM Studio). The [Local LLM Software Directory](/directory) lists the full catalog.
+- **[Chatbox](https://chatboxai.app)** — a chat client for desktop and mobile that supports cloud providers and local models via Ollama, with a different feature emphasis than Msty Studio.
+- Most confusion about Msty comes from its product family and from what the free tier covers.
+- The free tier has no time limit, but it is for personal, non-commercial use, and features such as Knowledge Stacks, Crew, and web search are limited there. Check the [feature matrix](https://msty.ai/pricing) before you rely on one.
+- Mistake 3: Using the free tier for paid work
+- Msty\'s terms count work you are paid for as outside Personal Use. For revenue-generating activity you need Aurum or an Enterprise license, even though the download is the same.
+- Yes, for personal, non-commercial use: the free tier costs $0 with no stated time limit and limits some features. Msty\'s terms require a paid license for work use. Aurum is $149 a year for each user, or a single $349 payment.
+- macOS 11+ (Apple Silicon and Intel), Windows 10/11 (x64), Windows 11 (ARM64), and Linux (AppImage and .deb), per the [official download page](https://msty.ai/products/studio/).
+- No, the Msty application is closed-source. CloudStack, LLC publishes some repositories on [GitHub](https://github.com/cloudstack-llc), such as documentation and community prompts, but not the application\'s source code.
+- Yes. Real-Time Data adds web search results to a chat through a provider you configure. The free tier has a limited set of search providers, and some providers need their own account.
+- The first public version, [0.0.1](https://docs.msty.app/getting-started/changelog), was released on January 3, 2024. The current version is Msty Studio 3.0.2, released December 8, 2026, per the [changelog](https://msty.ai/resources/changelog/studio/).
+- Can I use the free version of Msty at work?
+- Not for paid work. Msty\'s terms limit the free tier to private, non-commercial use and require an Aurum or Enterprise license for revenue-generating activities.
+- Does Msty have a mobile app or sync between devices?
+- Msty Studio is a desktop app, and its docs say data does not automatically sync between devices. Msty Go, a separate product, offers a mobile companion.
+- Does Msty support MCP tools?
+- Yes. Studio\'s Toolbox connects MCP tools and groups them into toolsets; the pricing page marks this as limited on the free tier.
+- The company\'s homepage, describing the Msty product family (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- Official release notes for Msty Studio.
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Official documentation on configuring search providers for Real-Time Data.
+- Free tier for personal use, Aurum device limit, and refund policy.
+- How CloudStack handles data for Studio, Go, and Nexus.
+- **Msty ist eine Desktop-Chat-App, die lokale und Cloud-Modelle in einer Oberfläche zusammenführt und für die private, nicht kommerzielle Nutzung $0 kostet.** Nach Mstys Nutzungsbedingungen braucht Arbeit, mit der Sie Geld verdienen, eine Lizenz: Aurum kostet $149 pro Nutzer und Jahr oder $349 einmal
+- Msty ist eine Desktop-Chat-App für lokale und Cloud-Modelle. Die kostenlose Stufe kostet $0 für die private, nicht kommerzielle Nutzung und begrenzt einige Funktionen. Für die Arbeit braucht es Aurum: $149 pro Nutzer und Jahr oder $349 einmalig.
+- Kostenlose Stufe: $0 für Privatnutzung; lokaler und Cloud-Chat sowie Split Chats; einige Funktionen begrenzt
+- Aurum: $149/Nutzer/Jahr oder $349/Nutzer einmalig; für die Arbeit nötig, bis zu 2 Desktop-Geräte
+- Aktuelle Version: Msty Studio 3.0.2 (8. Dezember 2026); erste Version am 3. Januar 2024
+- Msty-Alternativen: andere lokale Chat-Apps
+- Msty ist eine Desktop-Chat-App für lokale und Cloud-Modelle, die privat $0 kostet, während die Arbeit eine Aurum-Lizenz braucht ($149/Jahr oder $349 einmalig).
+- Statt zwischen einem Tool für lokale Modelle und einem separaten Cloud-Chat-Abo zu wechseln, vereint Msty beides in einer App. Sie können mit einem Modell chatten, das auf Ihrem eigenen Rechner läuft, mit einem Cloud-Modell über Ihren eigenen API-Schlüssel chatten oder zwei Modelle nebeneinander ste
+- Die $0-Stufe ist für private, nicht kommerzielle Nutzung; sie enthält Split Chats sowie Knowledge Stacks und Websuche in begrenztem Umfang
+- Aurum ($149/Nutzer/Jahr oder $349/Nutzer einmalig) erlaubt die kommerzielle Nutzung und schaltet alles frei, auch Studio Web und die Anbieter Azure und Bedrock
+- Erstveröffentlichung am 3. Januar 2024 als Version 0.0.1; aktuell ist Msty Studio 3.0.2 (8. Dezember 2026)
+- Entwickelt von CloudStack, LLC; Studio gehört zu einer Produktfamilie mit Sail, Go, Nexus und Stack
+- Läuft unter macOS (Apple Silicon und Intel), Windows 10/11 x64, Windows 11 ARM64 und Linux (AppImage und .deb)
+- **Msty ist eine Desktop-Chat-Anwendung, die lokale und Cloud-KI-Modelle aus derselben Oberfläche ausführt.** Sie kann lokale Engines einrichten (MLX, llama.cpp, Ollama), einen vorhandenen Ollama- oder LM-Studio-Server anbinden und Cloud-Anbieter mit Ihren eigenen API-Schlüsseln hinzufügen. Die Websi
+- Datenschutz laut [Datenschutzerklärung](https://msty.ai/privacy/): CloudStack gibt an, aus Msty Studio keine Produkt-Telemetrie, Prompts oder Sitzungsinhalte zu erheben
+- Produktfamilie: Studio (der hier besprochene Chat-Arbeitsbereich), Go (eine separate Agenten-App), Nexus (ein Modell-Gateway), Stack (eine Wissensschicht, als "coming soon" markiert) und Sail (ein Arbeitsbereich für Unternehmen)
+- Wo diese Review "Msty" sagt, ist die Chat-App Msty Studio gemeint. Die neueste Version ist 3.0.2 vom 8. Dezember 2026. Ein Chat mit einem Cloud-Modell verlässt Ihren Rechner und geht an diesen Anbieter zu dessen Bedingungen.
+- Studio 3.0.0, 5. November 2026: neue Oberfläche
+- Neu gestaltete Oberfläche, eigene Seiten für Personas, Prompts, Skills, Toolbox und Knowledge Stacks sowie Msty-Nexus-Anbindung. Enterprise-Kunden sollen laut Hersteller bei 2.x bleiben.
+- Studio 3.0.2, 8. Dezember 2026: aktuelle Version
+- Bringt die Auswahl der angezeigten Msty-Nexus-Modelle, FLUX-Bilderzeugung über OpenRouter sowie Fehlerkorrekturen beim Laden von Gesprächen und bei Modelleinstellungen.
+- Msty hat über sein Changelog und sein Mission Statement hinaus keine ausführliche öffentliche Gründungsgeschichte veröffentlicht — diese Review spekuliert nicht darüber, warum bestimmte Designentscheidungen getroffen wurden, über das hinaus, was CloudStack auf [msty.ai/about](https://msty.ai/about) 
+- Mstys Funktionsumfang dreht sich um eine Idee: lokale Modelle, Cloud-Modelle, Ihre eigenen Dokumente und wiederverwendbare Prompts auf derselben Chat-Oberfläche zusammenzuführen. Hier ist, was jede benannte Funktion tatsächlich tut, laut Mstys eigener [Produktseite](https://msty.ai/products/studio/)
+- **Prompts Library** (in der 3.x-App "Prompts"): mitgelieferte Prompts sowie eigene Prompts erstellen, organisieren und importieren
+- **Real-Time Data**: websuchgestützte Antworten über einen selbst eingerichteten Suchanbieter wie Jina, Brave Search, Tavily, SearXNG oder Ollama; die kostenlose Stufe bietet nur eine begrenzte Auswahl, und manche Anbieter brauchen ein eigenes kostenpflichtiges Konto
+- **Toolbox (MCP-Tools)**: bindet Tools über das Model Context Protocol in Chats ein und bündelt sie in Toolsets; die Preisseite kennzeichnet das in der kostenlosen Stufe als begrenzt
+- Wenn Sie häufig dieselbe Art von Anfrage stellen, etwa Besprechungsnotizen in Aktionspunkte verwandeln, speichern Sie sie als eigenen Prompt in der Prompts Library, statt sie neu zu tippen. Sie können auch von einem mitgelieferten Prompt ausgehen.
+- Einen Split Chat in vier Schritten einrichten
+- Öffnen Sie ein Gespräch und wählen Sie **Add Split Chat**. Wählen Sie das Modell für den neuen Split. Aktivieren Sie neben den Senden-Elementen **Toggle Prompts Sync with Splits**. Senden Sie einen Prompt und vergleichen Sie die Antworten. Schalten Sie die Synchronisierung für einen Split aus, wenn 
+- **Msty ist für macOS, Windows und Linux verfügbar**, mit separaten Builds für Apple-Silicon- und Intel-Macs. Die direkten Download-Links unten stammen von der offiziellen [Msty-Studio-Download-Seite](https://msty.ai/products/studio/) — prüfen Sie immer direkt dort, da sich Build-URLs zwischen Releas
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- Die Download-Seite nennt keine Mindestwerte für RAM oder GPU; der Bedarf hängt vom lokalen Modell ab, prüfen Sie also dessen Anforderungen. Die Links gelten für Studio 3.x auf dem Desktop; Web-App und Enterprise-Funktionen bleiben auf 2.x.
+- **Mstys kostenlose Stufe kostet $0 für die private, nicht kommerzielle Nutzung; für die Arbeit braucht es eine Lizenz.** Aurum schaltet alle Funktionen frei. Die Angaben stammen von der [Msty-Preisseite](https://msty.ai/pricing) und den [Nutzungsbedingungen](https://msty.ai/terms/), Preisstand 13. D
+- Lokaler und Online-Chat / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, Websuche (begrenzt)
+- Alle Funktionen / Arbeit / Studio Web / Azure, Bedrock / Shadow Personas / Turnstiles, Insights, Forge
+- Alle Aurum-Funktionen und lebenslange Updates
+- SSO, Rollen, Audit-Protokoll, gemeinsame Ressourcen / mindestens 5 Plätze
+- Laut Mstys Bedingungen ist die kostenlose Stufe für private, nicht kommerzielle Nutzung, und Arbeit, mit der Sie Geld verdienen, braucht eine Lizenz. Eine Aurum-Lizenz gilt für eine Person auf bis zu 2 Desktop-Geräten, und die Bedingungen sehen 14 Tage lang eine volle Erstattung vor. Msty nennt Prei
+- Privat kostenlos; Aurum $149/Jahr oder $349 einmalig
+- Kostenlose Beta; Team-/Enterprise-Pläne geplant
+- Keine Mobil-App angegeben
+- Mobiler Begleiter zum Prüfen und Freigeben
+- eine $0-Stufe für private, nicht kommerzielle Nutzung wollen, die Split Chats und Agent Mode schon enthält
+- Msty kostenlos für bezahlte Arbeit nutzen wollen: Die Bedingungen beschränken die kostenlose Stufe auf Privatnutzung
+- Msty-Alternativen: andere lokale Chat-Apps
+- Msty ist eine von mehreren Apps, die lokalen und Cloud-Modell-Chat verbinden. Wählen Sie nach dem, was Ihnen am wichtigsten ist: quelloffener Code (Jan, GPT4All, Open WebUI), Chat mit Dokumenten (AnythingLLM) oder lokale Modellverwaltung (LM Studio). Den vollständigen Katalog zeigt das [Local LLM So
+- **[Chatbox](https://chatboxai.app)** — ein Chat-Client für Desktop und Mobilgeräte mit Cloud-Anbietern und lokalen Modellen über Ollama, mit anderem Funktionsschwerpunkt als Msty Studio.
+- Die meiste Verwirrung rund um Msty entsteht durch die Produktfamilie und den Umfang der kostenlosen Stufe.
+- Die kostenlose Stufe hat kein Zeitlimit, gilt aber für private, nicht kommerzielle Nutzung, und Funktionen wie Knowledge Stacks, Crew und Websuche sind dort begrenzt. Prüfen Sie die [Funktionsmatrix](https://msty.ai/pricing), bevor Sie sich auf eine verlassen.
+- Fehler 3: Die kostenlose Stufe für bezahlte Arbeit nutzen
+- Mstys Bedingungen zählen bezahlte Arbeit nicht zur privaten Nutzung. Für Tätigkeiten, mit denen Sie Geld verdienen, brauchen Sie Aurum oder eine Enterprise-Lizenz, auch wenn der Download derselbe ist.
+- Ja, für private, nicht kommerzielle Nutzung: Die kostenlose Stufe kostet $0 ohne genanntes Zeitlimit und begrenzt einige Funktionen. Für die Arbeit verlangen Mstys Bedingungen eine Lizenz. Aurum kostet $149 pro Nutzer und Jahr oder $349 pro Nutzer einmalig.
+- macOS 11+ (Apple Silicon und Intel), Windows 10/11 (x64), Windows 11 (ARM64) und Linux (AppImage und .deb), laut der [offiziellen Download-Seite](https://msty.ai/products/studio/).
+- Nein, die Msty-Anwendung ist Closed Source. CloudStack, LLC veröffentlicht auf [GitHub](https://github.com/cloudstack-llc) einige Repositories, etwa Dokumentation und Community-Prompts, aber nicht den Quellcode der Anwendung.
+- Ja. Real-Time Data fügt einem Chat Suchergebnisse aus dem Web hinzu, über einen selbst eingerichteten Anbieter. Die kostenlose Stufe bietet eine begrenzte Auswahl an Suchanbietern, und manche brauchen ein eigenes Konto.
+- Die erste öffentliche Version [0.0.1](https://docs.msty.app/getting-started/changelog) erschien am 3. Januar 2024. Aktuell ist Msty Studio 3.0.2 vom 8. Dezember 2026, laut dem [Changelog](https://msty.ai/resources/changelog/studio/).
+- Darf ich die kostenlose Msty-Version bei der Arbeit nutzen?
+- Nicht für bezahlte Arbeit. Mstys Bedingungen beschränken die kostenlose Stufe auf private, nicht kommerzielle Nutzung und verlangen für Tätigkeiten mit Einnahmen eine Aurum- oder Enterprise-Lizenz.
+- Hat Msty eine Mobil-App oder Geräte-Synchronisierung?
+- Msty Studio ist eine Desktop-App, und laut Dokumentation werden Daten nicht automatisch zwischen Geräten synchronisiert. Msty Go, ein separates Produkt, bietet einen mobilen Begleiter.
+- Unterstützt Msty MCP-Tools?
+- Ja. Die Toolbox von Studio bindet MCP-Tools ein und bündelt sie in Toolsets; die Preisseite kennzeichnet das in der kostenlosen Stufe als begrenzt.
+- Die Homepage des Unternehmens mit der Msty-Produktfamilie (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- Offizielle Versionshinweise für Msty Studio.
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Offizielle Dokumentation zur Einrichtung von Suchanbietern für Real-Time Data.
+- Kostenlose Stufe für Privatnutzung, Gerätelimit von Aurum und Erstattungsregel.
+- Wie CloudStack bei Studio, Go und Nexus mit Daten umgeht.
+- **Msty est une application de chat de bureau qui réunit modèles locaux et cloud dans une seule interface, avec une offre à $0 pour un usage personnel non commercial.** Les conditions de Msty exigent une licence payante pour un travail générant des revenus : Aurum coûte $149 par utilisateur et par an
+- Msty est une application de chat de bureau pour modèles locaux et cloud. L\'offre gratuite coûte $0 pour un usage personnel non commercial et limite certaines fonctions. Au travail, il faut Aurum : $149 par utilisateur et par an ou $349 en une fois.
+- Offre gratuite : $0 en usage personnel ; chat local et cloud et Split Chats ; certaines fonctions limitées
+- Aurum : $149/utilisateur/an ou $349/utilisateur en une fois ; requis au travail, jusqu\'à 2 appareils de bureau
+- Dernière version : Msty Studio 3.0.2 (8 décembre 2026) ; première version le 3 janvier 2024
+- Alternatives à Msty : autres applications de chat local
+- Msty est une application de chat de bureau pour modèles locaux et cloud, à $0 en usage personnel, tandis que l\'usage professionnel exige une licence Aurum ($149/an ou $349 en une fois).
+- Plutôt que de basculer entre un outil de modèle local et un abonnement de chat cloud séparé, Msty réunit les deux dans une seule application. Vous pouvez dialoguer avec un modèle exécuté sur votre propre ordinateur, avec un modèle cloud via votre propre clé API, ou comparer deux modèles côte à côte 
+- L\'offre à $0 vise un usage personnel non commercial ; elle comprend Split Chats et des versions limitées de Knowledge Stacks et de la recherche web
+- Aurum ($149/utilisateur/an ou $349 en une fois) autorise l\'usage commercial et débloque tout, dont Studio Web et les fournisseurs Azure et Bedrock
+- Première version le 3 janvier 2024 (0.0.1) ; la version actuelle est Msty Studio 3.0.2 (8 décembre 2026)
+- Édité par CloudStack, LLC ; Studio fait partie d\'une famille avec Sail, Go, Nexus et Stack
+- Fonctionne sous macOS (Apple Silicon et Intel), Windows 10/11 x64, Windows 11 ARM64 et Linux (AppImage et .deb)
+- **Msty est une application de chat de bureau conçue pour exécuter des modèles IA locaux et cloud depuis la même interface.** Elle peut installer des moteurs locaux (MLX, llama.cpp, Ollama), se connecter à un serveur Ollama ou LM Studio existant et ajouter des fournisseurs cloud avec vos propres clés
+- Confidentialité, selon la [politique de confidentialité](https://msty.ai/privacy/) : CloudStack déclare ne pas collecter de télémétrie, de prompts ni de contenu de session depuis Msty Studio
+- Famille de produits : Studio (l\'espace de chat étudié ici), Go (une application d\'agents distincte), Nexus (une passerelle de modèles), Stack (une couche de connaissances annoncée « coming soon ») et Sail (un espace de travail pour entreprises)
+- Dans ce test, « Msty » désigne l\'application de chat Msty Studio. La dernière version est la 3.0.2, du 8 décembre 2026. Un message envoyé à un modèle cloud quitte votre ordinateur et va chez ce fournisseur, selon ses conditions.
+- Studio 3.0.0, 5 novembre 2026 : interface repensée
+- Interface repensée, pages dédiées aux Personas, Prompts, Skills, Toolbox et Knowledge Stacks, et intégration de Msty Nexus. L\'éditeur demande aux clients Enterprise de rester en 2.x.
+- Studio 3.0.2, 8 décembre 2026 : version actuelle
+- Ajoute le choix des modèles Msty Nexus affichés, la génération d\'images FLUX via OpenRouter et des corrections sur le chargement des conversations et les réglages de modèles.
+- Msty n\'a pas publié de récit de fondation public détaillé au-delà de son journal des modifications et de sa déclaration de mission — cet avis ne spécule pas sur les raisons de décisions de conception spécifiques au-delà de ce que CloudStack indique sur [msty.ai/about](https://msty.ai/about). Les nu
+- L\'ensemble des fonctionnalités de Msty repose sur une idée centrale : réunir modèles locaux, modèles cloud, vos propres documents et des prompts réutilisables dans la même interface de chat. Voici ce que chaque fonctionnalité nommée fait réellement, selon la [page produit](https://msty.ai/products/
+- **Prompts Library** (« Prompts » dans l\'application 3.x) : prompts intégrés, et création, organisation et import des vôtres
+- **Real-Time Data** : recherche web via un fournisseur que vous configurez, comme Jina, Brave Search, Tavily, SearXNG ou Ollama ; l\'offre gratuite n\'en propose qu\'une sélection limitée, et certains fournisseurs exigent leur propre compte payant
+- **Toolbox (outils MCP)** : relie des outils Model Context Protocol aux discussions et les regroupe en ensembles ; la page tarifaire indique que c\'est limité dans l\'offre gratuite
+- Si vous faites souvent la même demande, par exemple transformer des notes de réunion en actions, enregistrez-la comme prompt personnalisé dans la Prompts Library au lieu de la ressaisir. Vous pouvez aussi partir d\'un prompt intégré.
+- Créer un Split Chat en quatre étapes
+- Ouvrez une conversation et choisissez **Add Split Chat**. Sélectionnez le modèle du nouveau volet. Activez **Toggle Prompts Sync with Splits** près des commandes d\'envoi. Envoyez un prompt et comparez les réponses. Désactivez la synchronisation d\'un volet pour l\'interroger à part, selon la [docum
+- **Msty est disponible sur macOS, Windows et Linux**, avec des versions distinctes pour les Mac Apple Silicon et Intel. Les liens de téléchargement direct ci-dessous proviennent de la [page de téléchargement officielle de Msty Studio](https://msty.ai/products/studio/) — vérifiez toujours directement 
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- La page de téléchargement n\'indique pas de RAM ou de GPU minimum ; le besoin dépend du modèle local utilisé, vérifiez donc ses exigences. Ces liens concernent Studio 3.x sur bureau ; l\'application web et les fonctions Enterprise restent en 2.x.
+- **L\'offre gratuite de Msty coûte $0 pour un usage personnel non commercial ; le travail exige une licence payante.** Aurum débloque toutes les fonctions. Ces données viennent de la [page tarifaire de Msty](https://msty.ai/pricing) et de ses [conditions](https://msty.ai/terms/), tarifs affichés le 1
+- Chat local et en ligne / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, web (limités)
+- Tout / usage pro / Studio Web / Azure, Bedrock / Shadow Personas / Turnstiles, Insights, Forge Mode
+- $349/utilisateur, une fois
+- Toutes les fonctions Aurum et mises à jour à vie
+- SSO, rôles, journal d\'audit, ressources partagées / 5 licences minimum
+- Selon les conditions de Msty, l\'offre gratuite vise un usage privé non commercial, et tout travail générant des revenus exige une licence. Une licence Aurum couvre jusqu\'à 2 appareils de bureau pour une personne, et les conditions prévoient un remboursement complet pendant 14 jours. Msty affiche s
+- Gratuit en privé ; Aurum $149/an ou $349 une fois
+- Bêta gratuite ; offres équipe prévues
+- Aucune application mobile indiquée
+- Compagnon mobile pour suivre et valider
+- Vous voulez une offre à $0 pour un usage privé non commercial, avec Split Chats et Agent Mode
+- Vous voulez l\'utiliser gratuitement pour un travail rémunéré : les conditions limitent l\'offre gratuite à l\'usage personnel
+- Alternatives à Msty : autres applications de chat local
+- Msty est l\'une des applications qui combinent chat local et cloud. Choisissez selon votre priorité : code open source (Jan, GPT4All, Open WebUI), discussion avec des documents (AnythingLLM) ou gestion des modèles locaux (LM Studio). Le [répertoire des logiciels LLM locaux](/fr/directory) présente l
+- **[Chatbox](https://chatboxai.app)** — un client de chat pour ordinateur et mobile, avec fournisseurs cloud et modèles locaux via Ollama, à l\'orientation différente de celle de Msty Studio.
+- La plupart des confusions viennent de la famille de produits et du périmètre de l\'offre gratuite.
+- L\'offre gratuite n\'a pas de limite de durée, mais elle vise un usage personnel non commercial, et des fonctions comme Knowledge Stacks, Crew et la recherche web y sont limitées. Consultez le [tableau des fonctions](https://msty.ai/pricing) avant de compter sur l\'une d\'elles.
+- Erreur 3 : utiliser l\'offre gratuite pour un travail rémunéré
+- Les conditions de Msty excluent le travail rémunéré de l\'usage personnel. Pour une activité générant des revenus, il faut Aurum ou une licence Enterprise, même si le téléchargement est identique.
+- Oui, pour un usage personnel non commercial : l\'offre gratuite coûte $0 sans durée limite annoncée et restreint certaines fonctions. Au travail, les conditions de Msty exigent une licence. Aurum coûte $149 par utilisateur et par an ou $349 par utilisateur en une fois.
+- macOS 11+ (Apple Silicon et Intel), Windows 10/11 (x64), Windows 11 (ARM64) et Linux (AppImage et .deb), selon la [page de téléchargement officielle](https://msty.ai/products/studio/).
+- Non, l\'application Msty est à code fermé. CloudStack, LLC publie sur [GitHub](https://github.com/cloudstack-llc) quelques dépôts, comme la documentation et les prompts communautaires, mais pas le code source de l\'application.
+- Oui. Real-Time Data ajoute des résultats de recherche web à une discussion, via un fournisseur que vous configurez. L\'offre gratuite en propose une sélection limitée, et certains exigent leur propre compte.
+- La première version publique, [0.0.1](https://docs.msty.app/getting-started/changelog), date du 3 janvier 2024. La version actuelle est Msty Studio 3.0.2, du 8 décembre 2026, selon le [journal des versions](https://msty.ai/resources/changelog/studio/).
+- Puis-je utiliser la version gratuite de Msty au travail ?
+- Pas pour un travail rémunéré. Les conditions de Msty réservent l\'offre gratuite à un usage privé non commercial et exigent une licence Aurum ou Enterprise pour les activités générant des revenus.
+- Msty a-t-il une application mobile ou une synchronisation ?
+- Msty Studio est une application de bureau, et sa documentation indique que les données ne sont pas synchronisées automatiquement entre appareils. Msty Go, produit distinct, propose un compagnon mobile.
+- Msty prend-il en charge les outils MCP ?
+- Oui. La Toolbox de Studio relie des outils MCP et les regroupe en ensembles ; la page tarifaire indique que c\'est limité dans l\'offre gratuite.
+- Page d\'accueil de l\'éditeur, qui présente la famille Msty (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- Notes de version officielles de Msty Studio.
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Documentation officielle sur la configuration des fournisseurs de recherche de Real-Time Data.
+- Offre gratuite à usage personnel, limite d\'appareils Aurum et remboursement.
+- Traitement des données par CloudStack pour Studio, Go et Nexus.
+- **Msty es una app de chat de escritorio que reúne modelos locales y en la nube en una interfaz, con un nivel de $0 para uso personal no comercial.** Según las condiciones de Msty, el trabajo que genera ingresos requiere una licencia de pago: Aurum cuesta $149 por usuario al año o $349 en un solo pag
+- Msty es una app de chat de escritorio para modelos locales y en la nube. El nivel gratuito cuesta $0 para uso personal no comercial y limita algunas funciones. Para trabajar necesitas Aurum: $149 por usuario al año o $349 en un solo pago.
+- Nivel gratuito: $0 para uso personal; chat local y en la nube y Split Chats; algunas funciones limitadas
+- Aurum: $149/usuario/año o $349/usuario en un pago; necesario para trabajar, hasta 2 equipos de escritorio
+- Última versión: Msty Studio 3.0.2 (8 de diciembre de 2026); primera versión el 3 de enero de 2024
+- Alternativas a Msty: otras apps de chat local
+- Msty es una app de chat de escritorio para modelos locales y en la nube que cuesta $0 para uso personal, mientras que el uso laboral requiere una licencia Aurum ($149/año o $349 en un pago).
+- En vez de alternar entre una herramienta de modelos locales y una suscripción de chat en la nube separada, Msty pone ambas cosas en una sola app. Puedes chatear con un modelo que corre en tu propio equipo, chatear con un modelo en la nube usando tu propia clave de API, o poner dos modelos uno al lad
+- El nivel de $0 es para uso personal no comercial; incluye Split Chats y versiones limitadas de Knowledge Stacks y de la búsqueda web
+- Aurum ($149/usuario/año o $349 en un pago) permite el uso comercial y desbloquea todo, incluido Studio Web y los proveedores Azure y Bedrock
+- Primera versión el 3 de enero de 2024 (0.0.1); la actual es Msty Studio 3.0.2 (8 de diciembre de 2026)
+- Creada por CloudStack, LLC; Studio forma parte de una familia con Sail, Go, Nexus y Stack
+- Funciona en macOS (Apple Silicon e Intel), Windows 10/11 x64, Windows 11 ARM64 y Linux (AppImage y .deb)
+- **Msty es una aplicación de chat de escritorio creada para ejecutar modelos de IA locales y en la nube desde la misma interfaz.** Puede instalar motores locales (MLX, llama.cpp, Ollama), conectarse a un servidor Ollama o LM Studio existente y añadir proveedores en la nube con tus propias claves de A
+- Privacidad, según la [política de privacidad](https://msty.ai/privacy/): CloudStack afirma que no recoge telemetría, prompts ni contenido de sesión desde Msty Studio
+- Familia de productos: Studio (el espacio de chat que analizamos), Go (una app de agentes aparte), Nexus (una pasarela de modelos), Stack (una capa de conocimiento marcada como "coming soon") y Sail (un espacio de trabajo para empresas)
+- Cuando esta reseña dice "Msty", se refiere a la app de chat Msty Studio. La versión más reciente es la 3.0.2, del 8 de diciembre de 2026. Un chat enviado a un modelo en la nube sale de tu equipo y va a ese proveedor según sus condiciones.
+- Studio 3.0.0, 5 de noviembre de 2026: interfaz rediseñada
+- Interfaz rediseñada, páginas propias para Personas, Prompts, Skills, Toolbox y Knowledge Stacks, e integración con Msty Nexus. La empresa pide a los clientes Enterprise que sigan en 2.x.
+- Studio 3.0.2, 8 de diciembre de 2026: versión actual
+- Permite elegir qué modelos de Msty Nexus aparecen, añade generación de imágenes FLUX mediante OpenRouter y corrige la carga de conversaciones y los ajustes de modelos.
+- Msty no ha publicado una narrativa fundacional pública detallada más allá de su changelog y su declaración de misión — esta review no especula sobre por qué se tomaron decisiones de diseño concretas más allá de lo que CloudStack indica en [msty.ai/about](https://msty.ai/about). Los números de versió
+- El conjunto de funciones de Msty gira en torno a una idea: poner modelos locales, modelos en la nube, tus propios documentos y prompts reutilizables en la misma superficie de chat. Esto es lo que hace realmente cada función con nombre propio, según la [página de producto](https://msty.ai/products/st
+- **Prompts Library** ("Prompts" en la app 3.x): prompts incluidos y la opción de crear, organizar e importar los tuyos
+- **Real-Time Data**: respuestas apoyadas en búsqueda web mediante un proveedor que configuras, como Jina, Brave Search, Tavily, SearXNG u Ollama; el nivel gratuito ofrece una selección limitada y algunos proveedores requieren su propia cuenta de pago
+- **Toolbox (herramientas MCP)**: conecta herramientas Model Context Protocol a los chats y las agrupa en conjuntos; la página de precios lo marca como limitado en el nivel gratuito
+- Si repites a menudo el mismo tipo de petición, como convertir notas de reunión en tareas, guárdala como prompt propio en la Prompts Library en lugar de volver a escribirla. También puedes partir de un prompt incluido.
+- Configurar un Split Chat en cuatro pasos
+- Abre una conversación y elige **Add Split Chat**. Selecciona el modelo del nuevo panel. Activa **Toggle Prompts Sync with Splits** junto a los controles de envío. Envía un prompt y compara las respuestas. Desactiva la sincronización de un panel para preguntarle aparte, según la [documentación de Spl
+- **Msty está disponible en macOS, Windows y Linux**, con builds separadas para Mac con Apple Silicon e Intel. Los enlaces de descarga directa que aparecen abajo proceden de la [página oficial de descarga de Msty Studio](https://msty.ai/products/studio/) — verifica siempre directamente en esa página, 
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- La página de descarga no indica RAM ni GPU mínimas; lo que necesitas depende del modelo local, así que revisa sus requisitos. Estos enlaces son de Studio 3.x de escritorio; la app web y las funciones Enterprise siguen en 2.x.
+- **El nivel gratuito de Msty cuesta $0 para uso personal no comercial; para trabajar hace falta una licencia de pago.** Aurum desbloquea todas las funciones. Los datos proceden de la [página de precios de Msty](https://msty.ai/pricing) y sus [condiciones](https://msty.ai/terms/), precios publicados e
+- Chat local y en línea / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, web (limitados)
+- Todo / uso laboral / Studio Web / Azure, Bedrock / Shadow Personas / Turnstiles, Insights, Forge Mode
+- Todas las funciones Aurum y actualizaciones de por vida
+- SSO, roles, registro de auditoría, recursos compartidos / mínimo 5 puestos
+- Según las condiciones de Msty, el nivel gratuito es para uso privado no comercial, y el trabajo que genera ingresos requiere licencia. Una licencia Aurum cubre hasta 2 equipos de escritorio de una persona, y las condiciones prevén reembolso completo durante 14 días. Msty publica los precios en dólar
+- Gratis en privado; Aurum $149/año o $349 una vez
+- Beta gratuita; planes de equipo previstos
+- Compañero móvil para revisar y aprobar pasos
+- Quieres un nivel de $0 para uso privado no comercial que ya incluya Split Chats y Agent Mode
+- Quieres usarla gratis para trabajo remunerado: las condiciones limitan el nivel gratuito al uso personal
+- Alternativas a Msty: otras apps de chat local
+- Msty es una de varias apps que combinan chat local y en la nube. Elige según lo que más te importe: código abierto (Jan, GPT4All, Open WebUI), chat con documentos (AnythingLLM) o gestión de modelos locales (LM Studio). El [directorio de software LLM local](/es/directory) muestra el catálogo completo
+- **[Chatbox](https://chatboxai.app)** — un cliente de chat para escritorio y móvil, con proveedores en la nube y modelos locales mediante Ollama, con un enfoque distinto al de Msty Studio.
+- La mayoría de las confusiones sobre Msty vienen de su familia de productos y de lo que cubre el nivel gratuito.
+- El nivel gratuito no tiene límite de tiempo, pero es para uso personal no comercial, y funciones como Knowledge Stacks, Crew y la búsqueda web están limitadas. Revisa la [tabla de funciones](https://msty.ai/pricing) antes de depender de una.
+- Error 3: usar el nivel gratuito para trabajo remunerado
+- Las condiciones de Msty no consideran uso personal el trabajo pagado. Para actividades que generan ingresos necesitas Aurum o una licencia Enterprise, aunque la descarga sea la misma.
+- Sí, para uso personal no comercial: el nivel gratuito cuesta $0 sin límite de tiempo indicado y limita algunas funciones. Para trabajar, las condiciones de Msty exigen licencia. Aurum cuesta $149 por usuario al año o $349 por usuario en un solo pago.
+- macOS 11+ (Apple Silicon e Intel), Windows 10/11 (x64), Windows 11 (ARM64) y Linux (AppImage y .deb), según la [página oficial de descarga](https://msty.ai/products/studio/).
+- No, la aplicación Msty es de código cerrado. CloudStack, LLC publica en [GitHub](https://github.com/cloudstack-llc) algunos repositorios, como documentación y prompts de la comunidad, pero no el código fuente de la aplicación.
+- Sí. Real-Time Data añade resultados de búsqueda web a un chat mediante un proveedor que configuras. El nivel gratuito ofrece una selección limitada de proveedores y algunos requieren su propia cuenta.
+- La primera versión pública, [0.0.1](https://docs.msty.app/getting-started/changelog), salió el 3 de enero de 2024. La actual es Msty Studio 3.0.2, del 8 de diciembre de 2026, según el [registro de cambios](https://msty.ai/resources/changelog/studio/).
+- ¿Puedo usar la versión gratuita de Msty en el trabajo?
+- No para trabajo remunerado. Las condiciones de Msty limitan el nivel gratuito al uso privado no comercial y exigen una licencia Aurum o Enterprise para actividades que generan ingresos.
+- ¿Msty tiene app móvil o sincronización entre dispositivos?
+- Msty Studio es una app de escritorio y su documentación indica que los datos no se sincronizan automáticamente entre dispositivos. Msty Go, un producto aparte, ofrece un compañero móvil.
+- ¿Msty admite herramientas MCP?
+- Sí. La Toolbox de Studio conecta herramientas MCP y las agrupa en conjuntos; la página de precios lo marca como limitado en el nivel gratuito.
+- Página principal de la empresa, con la familia de productos Msty (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- Notas de versión oficiales de Msty Studio.
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Documentación oficial sobre la configuración de proveedores de búsqueda de Real-Time Data.
+- Nivel gratuito para uso personal, límite de equipos de Aurum y reembolsos.
+- Cómo trata CloudStack los datos en Studio, Go y Nexus.
+- **Mstyは、ローカルモデルとクラウドモデルを1つの画面で使えるデスクトップ向けチャットアプリで、個人の非商用利用なら$0です。** 利用規約では、収益を生む仕事には有料ライセンスが必要です。Aurumは1ユーザー年$149または買い切り$349で、全機能が使えます。最新版は2026年12月8日公開のMsty Studio 3.0.2です。開発元はCloudStack, LLCで、macOS、Windows、Linuxに対応します。
+- Mstyは、ローカルモデルとクラウドモデルに対応するデスクトップ向けチャットアプリです。無料版は個人の非商用利用なら$0で、一部の機能に制限があります。仕事で使うにはAurum（年$149または買い切り$349）が必要です。
+- 無料版：個人利用は$0。ローカル／クラウドのチャットとSplit Chats。一部機能に制限
+- Aurum：1ユーザー年$149または買い切り$349。仕事利用に必要、デスクトップ2台まで
+- 最新版：Msty Studio 3.0.2（2026年12月8日）。初版は2024年1月3日
+- Mstyはローカルとクラウドのモデルに対応するチャットアプリで、個人利用は$0、仕事利用にはAurumライセンス（年$149または買い切り$349）が必要です。
+- ローカルモデル用ツールと別のクラウドチャットのサブスクリプションを切り替える代わりに、Mstyは両方を1つのアプリにまとめます。自分のコンピュータ上で動くモデルとチャットしたり、自分のAPIキーでクラウドモデルとチャットしたり、2つのモデルを並べて回答を比較したりできます——すべて基本プランで無料です。 （基本プランは個人利用なら無料）
+- $0の無料版は個人の非商用利用向けで、Split Chatsと、制限付きのKnowledge StacksおよびWeb検索を含みます
+- Aurum（年$149または買い切り$349）は商用利用が可能で、Studio WebやAzure・Bedrockを含む全機能が使えます
+- 2024年1月3日にバージョン0.0.1を公開。現在はMsty Studio 3.0.2（2026年12月8日）
+- 開発元はCloudStack, LLC。StudioはSail、Go、Nexus、Stackと並ぶ製品ファミリーの一つです
+- macOS（Apple Silicon／Intel）、Windows 10/11 x64、Windows 11 ARM64、Linux（AppImageと.deb）に対応
+- **Mstyは、ローカルAIとクラウドAIのモデルを同じ画面で動かすためのデスクトップ向けチャットアプリです。** ローカルエンジン（MLX、llama.cpp、Ollama）のセットアップ、既存のOllamaやLM Studioサーバーへの接続、自分のAPIキーによるクラウドプロバイダーの追加ができます。公式サイトは製品を**「Msty Studio」**と呼び、「プライベートAIワークスペース」、そしてMstyの5製品の一つと説明しています。
+- プライバシー（[プライバシーポリシー](https://msty.ai/privacy/)による）：CloudStackは、Msty Studioから製品テレメトリー、プロンプト、セッション内容を収集しないとしています
+- 製品ファミリー：Studio（本レビューのチャット環境）、Go（別のエージェントアプリ）、Nexus（モデルゲートウェイ）、Stack（「coming soon」表示の知識レイヤー）、Sail（企業向けワークスペース）
+- 本レビューの「Msty」はチャットアプリMsty Studioを指します。最新版は2026年12月8日公開の3.0.2です。クラウドモデルへ送ったチャットは端末の外に出て、そのプロバイダーの規約のもとで扱われます。
+- Studio 3.0.0（2026年11月5日）：画面を刷新
+- 画面を刷新し、Personas、Prompts、Skills、Toolbox、Knowledge Stacksの専用ページとMsty Nexus連携を追加。Enterprise利用者は2.xの継続が案内されています。
+- Studio 3.0.2（2026年12月8日）：最新版
+- 表示するMsty Nexusモデルの選択、OpenRouter経由のFLUX画像生成、会話の読み込みやモデル設定の修正が加わりました。
+- Mstyは、チェンジログとミッションステートメント以上の詳細な公開創業ストーリーを発表していません——本レビューは、CloudStackが[msty.ai/about](https://msty.ai/about)で述べている以上のことについて、特定の設計判断の理由を推測しません。上記のバージョン番号と日付は[公式チェンジログ](https://docs.msty.app/getting-started/changelog)から直接引用しています。本レビューの公開日以降にリリースされた内容については、そのページを確認してください。 Studio 3.xのリリースは[Studioの変更履歴](h
+- Mstyの機能セットは1つの考え方を中心にしています。それは、ローカルモデル、クラウドモデル、自分自身のドキュメント、再利用可能なプロンプトを、同じチャット画面に集約するということです。以下は、Mstyの公式[製品ページ](https://msty.ai/products/studio/)に基づく、各機能の実際の内容です。
+- **Prompts Library**（3.xアプリでは「Prompts」）：内蔵プロンプトに加え、自作プロンプトの作成、整理、インポートができます
+- **Real-Time Data**：Jina、Brave Search、Tavily、SearXNG、Ollamaなど自分で設定した検索プロバイダーでWeb検索を利用。無料版は使えるプロバイダーが限られ、プロバイダー側の有料アカウントが必要な場合があります
+- **Toolbox（MCPツール）**：Model Context Protocolのツールをチャットに接続し、ツールセットにまとめます。料金ページでは無料版は「制限付き」とされています
+- 議事録を行動項目にまとめるなど、同じ依頼を繰り返すなら、毎回入力せずPrompts Libraryに自作プロンプトとして保存します。内蔵プロンプトを調整して使うこともできます。
+- 会話を開いて**Add Split Chat**を選びます。新しい分割画面のモデルを選びます。送信ボタン付近の**Toggle Prompts Sync with Splits**をオンにします。プロンプトを1つ送り、回答を比べます。ある画面だけに別の質問をしたいときは同期をオフにします（[Split Chatの公式ドキュメント](https://docs.msty.ai/studio/v3/conversations/split-chat)）。
+- **Mstyは、Apple SiliconとIntel Mac向けに別々のビルドを用意し、macOS、Windows、Linuxで利用できます。** 以下の直接ダウンロードリンクは公式の[Msty Studioダウンロードページ](https://msty.ai/products/studio/)からのものです——ビルドのURLはリリースごとに変わる可能性があるため、必ずそのページで直接確認してください。
+- [.dmg（arm64）](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg（x64）](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe（x64）](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe（x64）](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage（x64）](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb（amd64）](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- ダウンロードページにはRAMやGPUの最低要件の記載がありません。必要な性能は使うローカルモデルで決まるため、モデル側の要件を確認してください。リンクはデスクトップ版Studio 3.x用で、Web版とEnterprise機能は2.xのままです。
+- **Mstyの無料版は個人の非商用利用なら$0で、仕事で使うには有料ライセンスが必要です。** Aurumで全機能が使えます。数値は[Msty料金ページ](https://msty.ai/pricing)と[利用規約](https://msty.ai/terms/)によるもので、価格は2026年12月13日時点の表示です。
+- ローカル／オンラインのチャット / Split Chats / Agent Mode / Knowledge Stacks、Crew、Prompts、Web検索（制限付き）
+- 全機能 / 仕事利用 / Studio Web / Azure・Bedrock / Shadow Personas / Turnstiles、Insights、Forge
+- SSO、ロール管理、監査ログ、共有リソース / 最低5席
+- 利用規約では、無料版は私的な非商用利用向けで、収益を生む仕事には有料ライセンスが必要です。Aurumは1人につきデスクトップ2台まで使え、購入後14日以内は全額返金と定められています。価格はMstyが米ドルで表示しているものです。
+- 個人利用は無料。Aurumは年$149または$349
+- Split ChatsとAgent Modeを含む、個人の非商用向け$0プランがほしい
+- 有償の仕事に無料で使いたい：規約上、無料版は個人利用に限られます
+- Mstyは、ローカルとクラウドのチャットを併せ持つアプリの一つです。重視する点で選びましょう。オープンソース（Jan、GPT4All、Open WebUI）、文書チャット（AnythingLLM）、ローカルモデル管理（LM Studio）です。全一覧は[ローカルLLMソフトウェアディレクトリ](/ja/directory)にあります。
+- **[Chatbox](https://chatboxai.app)** — デスクトップとモバイル向けのチャットクライアントで、クラウドプロバイダーとOllama経由のローカルモデルに対応。Msty Studioとは重点の置き方が異なります。
+- Mstyで混乱しやすいのは、製品ファミリーと無料版の範囲です。
+- 無料版に期限はありませんが、個人の非商用利用向けで、Knowledge Stacks、Crew、Web検索などは制限されます。頼る前に[機能比較表](https://msty.ai/pricing)を確認してください。
+- Mstyの規約では、報酬を得る仕事は個人利用に含まれません。ダウンロードするアプリは同じでも、収益を生む活動にはAurumかEnterpriseライセンスが必要です。
+- はい、個人の非商用利用なら無料です。無料版は$0で期限の記載はなく、一部の機能に制限があります。仕事で使うには規約上ライセンスが必要です。Aurumは1ユーザー年$149または買い切り$349です。
+- macOS 11以降（Apple Silicon／Intel）、Windows 10/11（x64）、Windows 11（ARM64）、Linux（AppImage、.deb）です（[公式ダウンロードページ](https://msty.ai/products/studio/)）。
+- いいえ、Mstyアプリはクローズドソースです。CloudStack, LLCは[GitHub](https://github.com/cloudstack-llc)でドキュメントやコミュニティ投稿プロンプトなど一部のリポジトリを公開していますが、アプリのソースコードは公開していません。
+- はい。Real-Time Dataは、自分で設定した検索プロバイダーの結果をチャットに加えます。無料版で使えるプロバイダーは限られ、一部は独自のアカウントが必要です。
+- 最初の公開版[0.0.1](https://docs.msty.app/getting-started/changelog)は2024年1月3日です。最新版は2026年12月8日公開のMsty Studio 3.0.2です（[変更履歴](https://msty.ai/resources/changelog/studio/)）。
+- 有償の仕事には使えません。規約では無料版は私的な非商用利用に限られ、収益を生む活動にはAurumかEnterpriseライセンスが必要です。
+- Mstyにモバイルアプリや端末間の同期はありますか？
+- Msty Studioはデスクトップアプリで、公式ドキュメントによるとデータは端末間で自動同期されません。別製品のMsty Goにはモバイル版があります。
+- はい。StudioのToolboxでMCPツールを接続し、ツールセットにまとめられます。料金ページでは無料版は「制限付き」です。
+- Mstyの製品ファミリー（Sail、Studio、Go、Nexus、Stack）を紹介する公式トップページ。
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Real-Time Dataの検索プロバイダー設定に関する公式ドキュメント。
+- 無料版の個人利用条件、Aurumの台数制限、返金規定。
+- Studio、Go、NexusにおけるCloudStackのデータの扱い。
+- **Msty是一款把本地模型和云端模型放在同一界面的桌面聊天应用，个人非商业使用费用为$0。** 按Msty服务条款，产生收入的工作需要付费许可：Aurum每用户每年$149或一次性$349，解锁全部功能。最新版本为2026年12月8日发布的Msty Studio 3.0.2。开发方是CloudStack, LLC，支持macOS、Windows和Linux。
+- Msty是一款支持本地模型和云端模型的桌面聊天应用。免费版供个人非商业使用，费用$0，部分功能受限。用于工作需要Aurum：每用户每年$149或一次性$349。
+- 免费版：个人使用$0；本地与云端聊天及Split Chats；部分功能受限
+- Aurum：$149/用户/年或$349一次性；工作使用必需，最多2台桌面设备
+- 最新版本：Msty Studio 3.0.2（2026年12月8日）；首版发布于2024年1月3日
+- Msty是支持本地与云端模型的桌面聊天应用，个人使用$0，工作使用需要Aurum许可（每年$149或一次性$349）。
+- Msty把本地模型工具和独立的云端聊天订阅合二为一,而不是让你在两者之间来回切换。你可以与运行在自己电脑上的模型聊天,也可以用自己的API密钥与云端模型聊天,还可以把两个模型放在一起比较回答——基础套餐完全免费。 （基础版供个人使用时免费）
+- $0免费版仅供个人非商业使用，包含Split Chats，以及功能受限的Knowledge Stacks和网页搜索
+- Aurum（$149/用户/年或$349一次性）允许商业使用并解锁全部功能，包括Studio Web以及Azure和Bedrock提供商
+- 2024年1月3日发布首版0.0.1；当前版本为Msty Studio 3.0.2（2026年12月8日）
+- 由CloudStack, LLC开发；Studio与Sail、Go、Nexus、Stack同属一个产品系列
+- 支持macOS（Apple Silicon和Intel）、Windows 10/11 x64、Windows 11 ARM64以及Linux（AppImage和.deb）
+- **Msty是一款桌面聊天应用，可在同一界面运行本地和云端AI模型。** 它可以安装本地引擎（MLX、llama.cpp、Ollama），连接已有的Ollama或LM Studio服务器，并用你自己的API密钥添加云端提供商。官网称该产品为**“Msty Studio”**，是一个“私有AI工作区”，也是Msty旗下五款产品之一。
+- 隐私（依据[隐私政策](https://msty.ai/privacy/)）：CloudStack表示不会从Msty Studio收集产品遥测数据、提示词或会话内容
+- 产品系列：Studio（本评测的聊天工作区）、Go（独立的智能体应用）、Nexus（模型网关）、Stack（标注“coming soon”的知识层）和Sail（面向公司的工作区）
+- 本文中的“Msty”指聊天应用Msty Studio。最新版本是2026年12月8日发布的3.0.2。发给云端模型的聊天内容会离开你的电脑，按该提供商的条款处理。
+- Studio 3.0.0（2026年11月5日）：界面重新设计
+- 重新设计界面，为Personas、Prompts、Skills、Toolbox和Knowledge Stacks提供独立页面，并集成Msty Nexus。厂商要求企业版客户继续使用2.x。
+- Studio 3.0.2（2026年12月8日）：当前版本
+- 可选择显示哪些Msty Nexus模型，支持通过OpenRouter生成FLUX图像，并修复了对话加载和模型设置问题。
+- 除更新日志和使命声明外,Msty尚未公开发布详细的创立历程叙述——除CloudStack在[msty.ai/about](https://msty.ai/about)上所声明的内容外,本评测不对具体设计决策的原因进行推测。以上版本号和日期直接来自[官方更新日志](https://docs.msty.app/getting-started/changelog);本评测发布日期之后发布的任何内容,请查阅该页面获取最新信息。 Studio 3.x版本见[Studio更新日志](https://msty.ai/resources/changelog/studio/)。
+- Msty的功能集围绕一个核心理念:把本地模型、云端模型、你自己的文档和可复用的提示词全都放进同一个聊天界面。以下是Msty自己的[产品页面](https://msty.ai/products/studio/)对各项命名功能的具体说明。
+- **Prompts Library**（3.x应用中称“Prompts”）：内置提示词，并可创建、整理和导入自己的提示词
+- **Real-Time Data**：通过你配置的搜索提供商（如Jina、Brave Search、Tavily、SearXNG或Ollama）为回答加入网页搜索；免费版可选提供商有限，部分提供商需要单独的付费账户
+- **Toolbox（MCP工具）**：把Model Context Protocol工具接入聊天并组合为工具集；价格页标注免费版功能受限
+- 如果你经常提出同类请求，比如把会议记录整理成行动项，可以在Prompts Library中保存为自定义提示词，不必每次重写，也可以基于内置提示词修改。
+- 打开一个对话，选择**Add Split Chat**。为新分栏选择模型。在发送控件旁开启**Toggle Prompts Sync with Splits**。发送一个提示词并比较回答。若想单独向某个分栏提问，关闭其同步即可（见[Split Chat官方文档](https://docs.msty.ai/studio/v3/conversations/split-chat)）。
+- **Msty可在macOS、Windows和Linux上使用**,并为Apple Silicon和Intel版Mac提供独立的安装包。以下直接下载链接来自官方的[Msty Studio下载页面](https://msty.ai/products/studio/)——由于安装包的链接可能随版本更新而变化,请始终以该页面为准进行核实。
+- [.dmg（arm64）](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg（x64）](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe（x64）](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe（x64）](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage（x64）](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb（amd64）](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- 下载页面没有列出最低内存或显卡要求；实际需求取决于你运行的本地模型，请查看该模型的要求。以上链接为桌面版Studio 3.x；网页版和企业版功能仍在2.x。
+- **Msty免费版供个人非商业使用，费用$0；用于工作需要付费许可。** Aurum解锁全部功能。数据来自[Msty价格页](https://msty.ai/pricing)和[服务条款](https://msty.ai/terms/)，价格以2026年12月13日页面所列为准。
+- 本地与在线聊天 / Split Chats / Agent Mode / Knowledge Stacks、Crew、Prompts、网页搜索（受限）
+- 全部功能 / 工作使用 / Studio Web / Azure与Bedrock / Shadow Personas / Turnstiles、Insights、Forge
+- SSO、角色权限、审计日志、共享资源 / 至少5个席位
+- 按Msty条款，免费版仅供私人非商业使用，产生收入的工作需要付费许可。Aurum许可供一人使用，最多2台桌面设备，条款规定购买后14天内可全额退款。价格为Msty标示的美元价格。
+- 你想要一个供个人非商业使用、包含Split Chats和Agent Mode的$0版本
+- 你想在有偿工作中免费使用：条款规定免费版仅限个人使用
+- Msty是同时支持本地与云端聊天的应用之一。按最看重的点选择：开源代码（Jan、GPT4All、Open WebUI）、文档问答（AnythingLLM）或本地模型管理（LM Studio）。完整清单见[本地LLM软件目录](/zh/directory)。
+- **[Chatbox](https://chatboxai.app)** — 支持桌面和移动端的聊天客户端，可用云端提供商以及经Ollama运行的本地模型，功能侧重点与Msty Studio不同。
+- 关于Msty的困惑多来自其产品系列以及免费版的适用范围。
+- 免费版没有时间限制，但仅供个人非商业使用，Knowledge Stacks、Crew和网页搜索等功能在其中受限。依赖某项功能前，请先查看[功能对照表](https://msty.ai/pricing)。
+- Msty条款不把有报酬的工作视为个人使用。即使下载的是同一个应用，产生收入的活动也需要Aurum或企业版许可。
+- 是的，限个人非商业使用：免费版费用$0，未注明时间限制，部分功能受限。按Msty条款，工作使用需要许可。Aurum每用户每年$149或每用户一次性$349。
+- macOS 11及以上（Apple Silicon和Intel）、Windows 10/11（x64）、Windows 11（ARM64）和Linux（AppImage和.deb），见[官方下载页](https://msty.ai/products/studio/)。
+- 不是，Msty应用为闭源软件。CloudStack, LLC在[GitHub](https://github.com/cloudstack-llc)上公开了部分仓库，如文档和社区提示词，但不包括应用源代码。
+- 支持。Real-Time Data通过你配置的提供商把网页搜索结果加入聊天。免费版可用的搜索提供商有限，部分需要自己的账户。
+- 首个公开版本[0.0.1](https://docs.msty.app/getting-started/changelog)发布于2024年1月3日。当前版本为2026年12月8日发布的Msty Studio 3.0.2（见[更新日志](https://msty.ai/resources/changelog/studio/)）。
+- 有偿工作不可以。Msty条款规定免费版仅供私人非商业使用，产生收入的活动需要Aurum或企业版许可。
+- Msty Studio是桌面应用，官方文档说明数据不会在设备间自动同步。独立产品Msty Go提供移动端配套应用。
+- 支持。Studio的Toolbox可接入MCP工具并组合为工具集；价格页标注免费版功能受限。
+- 官网首页，介绍Msty产品系列（Sail、Studio、Go、Nexus、Stack）。
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- 关于配置Real-Time Data搜索提供商的官方文档。
+- 免费版个人使用条件、Aurum设备限制和退款政策。
+- CloudStack在Studio、Go和Nexus中的数据处理方式。
+- **O Msty é um app de chat para desktop que reúne modelos locais e na nuvem em uma só interface, com um plano de $0 para uso pessoal e não comercial.** Pelos termos do Msty, trabalho que gera receita exige licença paga: o Aurum custa $149 por usuário ao ano ou $349 em pagamento único e libera todos o
+- O Msty é um app de chat para desktop com modelos locais e na nuvem. O plano gratuito custa $0 para uso pessoal e não comercial e limita alguns recursos. Para trabalhar é preciso o Aurum: $149 por usuário ao ano ou $349 em pagamento único.
+- Plano gratuito: $0 para uso pessoal; chat local e na nuvem e Split Chats; alguns recursos limitados
+- Aurum: $149/usuário/ano ou $349/usuário único; necessário para trabalho, até 2 computadores
+- Versão mais recente: Msty Studio 3.0.2 (8 de dezembro de 2026); primeira versão em 3 de janeiro de 2024
+- Alternativas ao Msty: outros apps de chat local
+- O Msty é um app de chat para desktop com modelos locais e na nuvem que custa $0 no uso pessoal, enquanto o uso profissional exige licença Aurum ($149/ano ou $349 em pagamento único).
+- Em vez de alternar entre uma ferramenta de modelo local e uma assinatura de chat na nuvem separada, o Msty coloca as duas em um só app. Você pode conversar com um modelo rodando no seu próprio computador, conversar com um modelo na nuvem usando sua própria chave de API, ou colocar dois modelos lado 
+- O plano de $0 é para uso pessoal e não comercial; inclui Split Chats e versões limitadas de Knowledge Stacks e da busca na web
+- O Aurum ($149/usuário/ano ou $349 único) permite uso comercial e libera tudo, incluindo Studio Web e os provedores Azure e Bedrock
+- Lançado em 3 de janeiro de 2024 como versão 0.0.1; a versão atual é o Msty Studio 3.0.2 (8 de dezembro de 2026)
+- Criado pela CloudStack, LLC; o Studio faz parte de uma família com Sail, Go, Nexus e Stack
+- Roda em macOS (Apple Silicon e Intel), Windows 10/11 x64, Windows 11 ARM64 e Linux (AppImage e .deb)
+- **O Msty é um aplicativo de chat para desktop criado para rodar modelos de IA locais e na nuvem na mesma interface.** Ele pode instalar motores locais (MLX, llama.cpp, Ollama), conectar-se a um servidor Ollama ou LM Studio existente e adicionar provedores na nuvem com suas chaves de API. O site da e
+- Privacidade, segundo a [política de privacidade](https://msty.ai/privacy/): a CloudStack afirma não coletar telemetria, prompts nem conteúdo de sessão do Msty Studio
+- Família de produtos: Studio (o espaço de chat desta análise), Go (um app de agentes separado), Nexus (um gateway de modelos), Stack (uma camada de conhecimento marcada como "coming soon") e Sail (um espaço de trabalho para empresas)
+- Quando esta análise diz "Msty", refere-se ao app de chat Msty Studio. A versão mais recente é a 3.0.2, de 8 de dezembro de 2026. Um chat enviado a um modelo na nuvem sai do seu computador e vai para esse provedor, sob os termos dele.
+- Studio 3.0.0, 5 de novembro de 2026: interface redesenhada
+- Interface redesenhada, páginas próprias para Personas, Prompts, Skills, Toolbox e Knowledge Stacks e integração com o Msty Nexus. A empresa pede que clientes Enterprise continuem no 2.x.
+- Studio 3.0.2, 8 de dezembro de 2026: versão atual
+- Permite escolher quais modelos do Msty Nexus aparecem, adiciona geração de imagens FLUX via OpenRouter e corrige o carregamento de conversas e ajustes de modelos.
+- O Msty não publicou uma narrativa de fundação pública detalhada além do seu changelog e declaração de missão — esta review não especula sobre por que decisões de design específicas foram tomadas, além do que a CloudStack declara em [msty.ai/about](https://msty.ai/about). Os números de versão e datas
+- O conjunto de recursos do Msty gira em torno de uma ideia: colocar modelos locais, modelos na nuvem, seus próprios documentos e prompts reutilizáveis na mesma superfície de chat. Veja o que cada recurso nomeado realmente faz, segundo a própria [página de produto](https://msty.ai/products/studio/) do
+- **Prompts Library** ("Prompts" no app 3.x): prompts incluídos, além de criar, organizar e importar os seus
+- **Real-Time Data**: respostas com busca na web por um provedor que você configura, como Jina, Brave Search, Tavily, SearXNG ou Ollama; o plano gratuito oferece uma seleção limitada, e alguns provedores exigem conta paga própria
+- **Toolbox (ferramentas MCP)**: conecta ferramentas Model Context Protocol aos chats e as agrupa em conjuntos; a página de preços marca isso como limitado no plano gratuito
+- Se você repete o mesmo tipo de pedido, como transformar anotações de reunião em tarefas, salve-o como prompt próprio na Prompts Library em vez de digitar de novo. Também dá para partir de um prompt incluído.
+- Configurar um Split Chat em quatro passos
+- Abra uma conversa e escolha **Add Split Chat**. Selecione o modelo do novo painel. Ative **Toggle Prompts Sync with Splits** perto dos controles de envio. Envie um prompt e compare as respostas. Desative a sincronização de um painel para perguntar algo à parte, conforme a [documentação do Split Chat
+- **O Msty está disponível para macOS, Windows e Linux**, com builds separadas para Macs com Apple Silicon e Intel. Os links de download diretos abaixo vêm da página oficial de [download do Msty Studio](https://msty.ai/products/studio/) — sempre confira diretamente nessa página, já que as URLs das bui
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- A página de download não informa RAM nem GPU mínimas; a necessidade depende do modelo local, então confira os requisitos dele. Estes links são do Studio 3.x para desktop; o app web e os recursos Enterprise continuam no 2.x.
+- **O plano gratuito do Msty custa $0 para uso pessoal e não comercial; para trabalhar é preciso licença paga.** O Aurum libera todos os recursos. Os dados vêm da [página de preços do Msty](https://msty.ai/pricing) e dos [termos](https://msty.ai/terms/), preços listados em 13 de dezembro de 2026.
+- Chat local e online / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, web (limitados)
+- Tudo / uso profissional / Studio Web / Azure, Bedrock / Shadow Personas / Turnstiles, Insights, Forge
+- Todos os recursos Aurum e atualizações vitalícias
+- Sob consulta ("Talk to us")
+- SSO, funções, log de auditoria, recursos compartilhados / mínimo 5 licenças
+- Pelos termos do Msty, o plano gratuito é para uso privado e não comercial, e trabalho que gera receita exige licença. Uma licença Aurum cobre até 2 computadores de uma pessoa, e os termos preveem reembolso integral por 14 dias. O Msty lista os preços em dólares americanos.
+- Grátis no pessoal; Aurum $149/ano ou $349 único
+- Beta grátis; planos para equipes previstos
+- Nenhum app móvel informado
+- Companheiro móvel para acompanhar e aprovar
+- Você quer um plano de $0 para uso privado e não comercial que já inclua Split Chats e Agent Mode
+- Você quer usá-lo de graça em trabalho remunerado: os termos limitam o plano gratuito ao uso pessoal
+- Alternativas ao Msty: outros apps de chat local
+- O Msty é um entre vários apps que combinam chat local e na nuvem. Escolha pelo que mais importa: código aberto (Jan, GPT4All, Open WebUI), chat com documentos (AnythingLLM) ou gestão de modelos locais (LM Studio). O [diretório de software de LLM local](/pt/directory) mostra o catálogo completo.
+- **[Chatbox](https://chatboxai.app)** — um cliente de chat para desktop e celular, com provedores na nuvem e modelos locais via Ollama, com um foco diferente do Msty Studio.
+- A maior parte da confusão sobre o Msty vem da família de produtos e do que o plano gratuito cobre.
+- O plano gratuito não tem prazo, mas é para uso pessoal e não comercial, e recursos como Knowledge Stacks, Crew e busca na web são limitados nele. Confira a [tabela de recursos](https://msty.ai/pricing) antes de depender de um.
+- Erro 3: usar o plano gratuito em trabalho remunerado
+- Os termos do Msty não consideram trabalho pago como uso pessoal. Para atividades que geram receita é preciso Aurum ou licença Enterprise, mesmo que o download seja o mesmo.
+- Sim, para uso pessoal e não comercial: o plano gratuito custa $0 sem prazo informado e limita alguns recursos. Para trabalhar, os termos do Msty exigem licença. O Aurum custa $149 por usuário ao ano ou $349 por usuário em pagamento único.
+- macOS 11+ (Apple Silicon e Intel), Windows 10/11 (x64), Windows 11 (ARM64) e Linux (AppImage e .deb), segundo a [página oficial de download](https://msty.ai/products/studio/).
+- Não, o aplicativo Msty é de código fechado. A CloudStack, LLC publica no [GitHub](https://github.com/cloudstack-llc) alguns repositórios, como documentação e prompts da comunidade, mas não o código-fonte do aplicativo.
+- Sim. O Real-Time Data adiciona resultados de busca na web a um chat por um provedor que você configura. O plano gratuito oferece uma seleção limitada de provedores, e alguns exigem conta própria.
+- A primeira versão pública, [0.0.1](https://docs.msty.app/getting-started/changelog), saiu em 3 de janeiro de 2024. A atual é o Msty Studio 3.0.2, de 8 de dezembro de 2026, segundo o [histórico de versões](https://msty.ai/resources/changelog/studio/).
+- Posso usar a versão gratuita do Msty no trabalho?
+- Não em trabalho remunerado. Os termos do Msty restringem o plano gratuito ao uso privado e não comercial e exigem licença Aurum ou Enterprise para atividades que geram receita.
+- O Msty tem app para celular ou sincronização entre dispositivos?
+- O Msty Studio é um app de desktop, e a documentação diz que os dados não são sincronizados automaticamente entre dispositivos. O Msty Go, produto separado, oferece um companheiro móvel.
+- O Msty oferece suporte a ferramentas MCP?
+- Sim. A Toolbox do Studio conecta ferramentas MCP e as agrupa em conjuntos; a página de preços marca isso como limitado no plano gratuito.
+- Página inicial da empresa, com a família de produtos Msty (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- Notas de versão oficiais do Msty Studio.
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Documentação oficial sobre a configuração de provedores de busca do Real-Time Data.
+- Plano gratuito para uso pessoal, limite de dispositivos do Aurum e reembolso.
+- Como a CloudStack trata dados no Studio, Go e Nexus.
+- **Msty تطبيق دردشة لسطح المكتب يجمع النماذج المحلية والسحابية في واجهة واحدة، وتكلفته $0 للاستخدام الشخصي غير التجاري.** تشترط شروط Msty ترخيصاً مدفوعاً للعمل الذي يحقق دخلاً: تكلف Aurum ‏$149 للمستخدم سنوياً أو $349 دفعة واحدة وتفتح كل الميزات. أحدث إصدار هو Msty Studio 3.0.2 بتاريخ 8 ديسمبر 2026. 
+- Msty تطبيق دردشة لسطح المكتب للنماذج المحلية والسحابية. الباقة المجانية تكلف $0 للاستخدام الشخصي غير التجاري وتقيد بعض الميزات. للعمل تحتاج إلى Aurum: ‏$149 للمستخدم سنوياً أو $349 دفعة واحدة.
+- الباقة المجانية: $0 للاستخدام الشخصي؛ دردشة محلية وسحابية وSplit Chats؛ بعض الميزات مقيدة
+- Aurum: ‏$149 للمستخدم سنوياً أو $349 دفعة واحدة؛ لازمة للعمل، حتى جهازين مكتبيين
+- أحدث إصدار: Msty Studio 3.0.2 (8 ديسمبر 2026)؛ أول إصدار في 3 يناير 2024
+- بدائل Msty: تطبيقات دردشة محلية أخرى
+- Msty تطبيق دردشة للنماذج المحلية والسحابية تكلفته $0 للاستخدام الشخصي، بينما يتطلب العمل ترخيص Aurum (‏$149 سنوياً أو $349 دفعة واحدة).
+- بدلًا من التنقل بين أداة نماذج محلية واشتراك محادثة سحابية منفصل، يضع Msty كليهما في تطبيق واحد. يمكنك المحادثة مع نموذج يعمل على جهازك، أو المحادثة مع نموذج سحابي بمفتاح واجهة برمجة التطبيقات الخاص بك، أو وضع نموذجين جنبًا إلى جنب لمقارنة إجاباتهما — كل ذلك مجانًا في الفئة الأساسية. (مجاناً للاستخد
+- باقة $0 للاستخدام الشخصي غير التجاري؛ تشمل Split Chats ونسخاً مقيدة من Knowledge Stacks والبحث على الويب
+- تسمح Aurum (‏$149 سنوياً أو $349 دفعة واحدة) بالاستخدام التجاري وتفتح كل الميزات، ومنها Studio Web ومزودا Azure وBedrock
+- صدر أول مرة في 3 يناير 2024 بالإصدار 0.0.1؛ الإصدار الحالي Msty Studio 3.0.2 (8 ديسمبر 2026)
+- تطوره CloudStack, LLC؛ وStudio جزء من عائلة تضم Sail وGo وNexus وStack
+- يعمل على macOS (Apple Silicon وIntel) وWindows 10/11 x64 وWindows 11 ARM64 وLinux (AppImage و.deb)
+- **Msty تطبيق دردشة لسطح المكتب مصمم لتشغيل نماذج الذكاء الاصطناعي المحلية والسحابية من الواجهة نفسها.** يمكنه تثبيت محركات محلية (MLX وllama.cpp وOllama) والاتصال بخادم Ollama أو LM Studio قائم وإضافة مزودين سحابيين بمفاتيح API الخاصة بك. يسمي موقع الشركة المنتج **"Msty Studio"**، وهو "مساحة عمل ذكا
+- الخصوصية وفق [سياسة الخصوصية](https://msty.ai/privacy/): تقول CloudStack إنها لا تجمع من Msty Studio بيانات القياس عن بعد أو المطالبات أو محتوى الجلسات
+- عائلة المنتجات: Studio (مساحة الدردشة موضوع المراجعة) وGo (تطبيق وكلاء منفصل) وNexus (بوابة نماذج) وStack (طبقة معرفة موسومة "coming soon") وSail (مساحة عمل للشركات)
+- يقصد بـ"Msty" في هذه المراجعة تطبيق الدردشة Msty Studio. أحدث إصدار هو 3.0.2 بتاريخ 8 ديسمبر 2026. الدردشة المرسلة إلى نموذج سحابي تغادر جهازك إلى ذلك المزود وفق شروطه.
+- Studio 3.0.0، 5 نوفمبر 2026: واجهة معاد تصميمها
+- واجهة جديدة وصفحات مخصصة لـ Personas وPrompts وSkills وToolbox وKnowledge Stacks وتكامل مع Msty Nexus. تطلب الشركة من عملاء Enterprise البقاء على 2.x.
+- Studio 3.0.2، 8 ديسمبر 2026: الإصدار الحالي
+- يتيح اختيار نماذج Msty Nexus الظاهرة، ويضيف توليد صور FLUX عبر OpenRouter، ويصلح تحميل المحادثات وإعدادات النماذج.
+- لم تنشر Msty سردًا تفصيليًا عامًا لقصة تأسيسها يتجاوز سجل التغييرات وبيان مهمتها — لا تفترض هذه المراجعة أسباب قرارات تصميم محددة تتجاوز ما تذكره CloudStack على [msty.ai/about](https://msty.ai/about). أرقام الإصدارات والتواريخ أعلاه مأخوذة مباشرة من [سجل التغييرات الرسمي](https://docs.msty.app/getti
+- تتمحور مجموعة ميزات Msty حول فكرة واحدة: وضع النماذج المحلية والسحابية ومستنداتك الخاصة والموجّهات القابلة لإعادة الاستخدام في مساحة محادثة واحدة. إليك ما تفعله كل ميزة مسمّاة فعليًا، بحسب [صفحة المنتج](https://msty.ai/products/studio/) الخاصة بـ Msty.
+- **Prompts Library** (باسم "Prompts" في تطبيق 3.x): مطالبات مدمجة، مع إنشاء مطالباتك وتنظيمها واستيرادها
+- **Real-Time Data**: إجابات مدعومة ببحث الويب عبر مزود تضبطه، مثل Jina أو Brave Search أو Tavily أو SearXNG أو Ollama؛ تقدم الباقة المجانية مجموعة محدودة، ويتطلب بعض المزودين حساباً مدفوعاً خاصاً
+- **Toolbox (أدوات MCP)**: يربط أدوات Model Context Protocol بالمحادثات ويجمعها في مجموعات؛ وتشير صفحة الأسعار إلى أنها مقيدة في الباقة المجانية
+- إذا كنت تكرر الطلب نفسه، مثل تحويل ملاحظات الاجتماع إلى مهام، فاحفظه مطالبةً مخصصة في Prompts Library بدلاً من كتابته من جديد. يمكنك أيضاً تعديل مطالبة مدمجة.
+- إعداد Split Chat في أربع خطوات
+- افتح محادثة واختر **Add Split Chat**. حدد نموذج القسم الجديد. فعّل **Toggle Prompts Sync with Splits** بجوار أزرار الإرسال. أرسل مطالبة واحدة وقارن الإجابات. أوقف المزامنة لقسم ما إذا أردت سؤاله على حدة، وفق [وثائق Split Chat](https://docs.msty.ai/studio/v3/conversations/split-chat).
+- **Msty متاح على macOS وWindows وLinux**، ببناءات منفصلة لأجهزة Mac بشرائح Apple Silicon وIntel. روابط التنزيل المباشرة أدناه مأخوذة من [صفحة تنزيل Msty Studio](https://msty.ai/products/studio/) الرسمية — تحقق دائمًا من تلك الصفحة مباشرة، لأن روابط البناء قد تتغير بين الإصدارات.
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- لا تذكر صفحة التنزيل حداً أدنى للذاكرة أو المعالج الرسومي؛ فالمتطلبات تتوقف على النموذج المحلي، فتحقق من متطلباته. هذه الروابط لنسخة سطح المكتب Studio 3.x؛ أما تطبيق الويب وميزات Enterprise فما زالت على 2.x.
+- **تكلف الباقة المجانية من Msty ‏$0 للاستخدام الشخصي غير التجاري؛ والعمل يتطلب ترخيصاً مدفوعاً.** تفتح Aurum كل الميزات. البيانات من [صفحة أسعار Msty](https://msty.ai/pricing) و[الشروط](https://msty.ai/terms/)، والأسعار كما وردت في 13 ديسمبر 2026.
+- دردشة محلية وسحابية / Split Chats / Agent Mode / Knowledge Stacks وCrew وPrompts والويب (مقيدة)
+- كل الميزات / العمل / Studio Web / Azure وBedrock / Shadow Personas / Turnstiles وInsights وForge
+- كل ميزات Aurum وتحديثات مدى الحياة
+- SSO وإدارة الأدوار وسجل التدقيق وموارد مشتركة / 5 مقاعد على الأقل
+- وفق شروط Msty، الباقة المجانية للاستخدام الخاص غير التجاري، والعمل الذي يحقق دخلاً يتطلب ترخيصاً. يغطي ترخيص Aurum حتى جهازين مكتبيين لشخص واحد، وتنص الشروط على استرداد كامل خلال 14 يوماً. تعرض Msty الأسعار بالدولار الأمريكي.
+- مجاني شخصياً؛ Aurum ‏$149 سنوياً أو $349 مرة
+- تجريبي مجاني؛ خطط الفرق مزمعة
+- تطبيق مرافق للمتابعة والموافقة
+- تريد باقة $0 للاستخدام الخاص غير التجاري تشمل Split Chats وAgent Mode
+- تريد استخدامه مجاناً في عمل مأجور: تقصر الشروط الباقة المجانية على الاستخدام الشخصي
+- بدائل Msty: تطبيقات دردشة محلية أخرى
+- Msty أحد عدة تطبيقات تجمع الدردشة المحلية والسحابية. اختر وفق أولويتك: شفرة مفتوحة المصدر (Jan وGPT4All وOpen WebUI)، أو الدردشة مع المستندات (AnythingLLM)، أو إدارة النماذج المحلية (LM Studio). القائمة الكاملة في [دليل برامج LLM المحلية](/ar/directory).
+- **[Chatbox](https://chatboxai.app)** — عميل دردشة لسطح المكتب والجوال يدعم المزودين السحابيين والنماذج المحلية عبر Ollama، بتركيز مختلف عن Msty Studio.
+- معظم الالتباس حول Msty سببه عائلة المنتجات ونطاق الباقة المجانية.
+- لا حد زمني للباقة المجانية، لكنها للاستخدام الشخصي غير التجاري، وميزات مثل Knowledge Stacks وCrew والبحث على الويب مقيدة فيها. راجع [جدول الميزات](https://msty.ai/pricing) قبل الاعتماد على إحداها.
+- الخطأ 3: استخدام الباقة المجانية في عمل مأجور
+- لا تعد شروط Msty العمل المأجور استخداماً شخصياً. الأنشطة التي تحقق دخلاً تحتاج إلى Aurum أو ترخيص Enterprise، وإن كان التطبيق المنزَّل هو نفسه.
+- نعم للاستخدام الشخصي غير التجاري: تكلف الباقة المجانية $0 دون حد زمني معلن وتقيد بعض الميزات. وتشترط شروط Msty ترخيصاً للعمل. تكلف Aurum ‏$149 للمستخدم سنوياً أو $349 للمستخدم دفعة واحدة.
+- macOS 11 فأحدث (Apple Silicon وIntel) وWindows 10/11 (x64) وWindows 11 (ARM64) وLinux (AppImage و.deb)، وفق [صفحة التنزيل الرسمية](https://msty.ai/products/studio/).
+- لا، تطبيق Msty مغلق المصدر. تنشر CloudStack, LLC على [GitHub](https://github.com/cloudstack-llc) بعض المستودعات، مثل الوثائق ومطالبات المجتمع، لكن ليس الشفرة المصدرية للتطبيق.
+- نعم. تضيف Real-Time Data نتائج بحث الويب إلى المحادثة عبر مزود تضبطه. تقدم الباقة المجانية مجموعة محدودة من مزودي البحث، ويتطلب بعضهم حساباً خاصاً.
+- صدر أول إصدار عام [0.0.1](https://docs.msty.app/getting-started/changelog) في 3 يناير 2024. الإصدار الحالي Msty Studio 3.0.2 بتاريخ 8 ديسمبر 2026، وفق [سجل التغييرات](https://msty.ai/resources/changelog/studio/).
+- هل يمكنني استخدام نسخة Msty المجانية في العمل؟
+- ليس في عمل مأجور. تقصر شروط Msty الباقة المجانية على الاستخدام الخاص غير التجاري، وتشترط ترخيص Aurum أو Enterprise للأنشطة التي تحقق دخلاً.
+- هل لدى Msty تطبيق جوال أو مزامنة بين الأجهزة؟
+- Msty Studio تطبيق سطح مكتب، وتذكر وثائقه أن البيانات لا تتزامن تلقائياً بين الأجهزة. أما Msty Go، وهو منتج منفصل، فله تطبيق جوال مرافق.
+- نعم. يربط Toolbox في Studio أدوات MCP ويجمعها في مجموعات؛ وتشير صفحة الأسعار إلى أنها مقيدة في الباقة المجانية.
+- الصفحة الرئيسية للشركة، وتعرض عائلة منتجات Msty ‏(Sail وStudio وGo وNexus وStack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- ملاحظات الإصدار الرسمية لـ Msty Studio.
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- الوثائق الرسمية لضبط مزودي البحث في Real-Time Data.
+- شروط الباقة المجانية للاستخدام الشخصي وحد أجهزة Aurum وسياسة الاسترداد.
+- كيف تتعامل CloudStack مع البيانات في Studio وGo وNexus.
+- **Msty는 로컬 모델과 클라우드 모델을 한 화면에서 사용하는 데스크톱 채팅 앱이며, 개인의 비상업적 사용은 $0입니다.** Msty 이용약관에 따르면 수익이 발생하는 업무에는 유료 라이선스가 필요합니다. Aurum은 사용자당 연 $149 또는 1회 $349이며 모든 기능을 엽니다. 최신 버전은 2026년 12월 8일에 나온 Msty Studio 3.0.2입니다. CloudStack, LLC가 개발하며 macOS, Windows, Linux를 지원합니다.
+- Msty는 로컬 모델과 클라우드 모델을 지원하는 데스크톱 채팅 앱입니다. 무료 요금제는 개인의 비상업적 사용 시 $0이며 일부 기능이 제한됩니다. 업무에는 Aurum(연 $149 또는 1회 $349)이 필요합니다.
+- 무료: 개인 사용 $0, 로컬·클라우드 채팅과 Split Chats, 일부 기능 제한
+- Aurum: 사용자당 연 $149 또는 1회 $349, 업무 사용에 필요, 데스크톱 2대까지
+- 최신 버전: Msty Studio 3.0.2(2026년 12월 8일), 첫 버전은 2024년 1월 3일
+- Msty는 로컬·클라우드 모델용 데스크톱 채팅 앱으로, 개인 사용은 $0이고 업무 사용에는 Aurum 라이선스(연 $149 또는 1회 $349)가 필요합니다.
+- 로컬 모델 도구와 별도의 클라우드 채팅 구독 서비스를 오가는 대신, Msty는 두 가지를 하나의 앱에 담습니다. 자신의 컴퓨터에서 실행되는 모델과 대화하거나, 자신의 API 키로 클라우드 모델과 대화하거나, 두 모델을 나란히 놓고 답변을 비교할 수 있으며 이 모든 것이 기본 요금제에서 무료입니다. (기본 요금제는 개인 사용 시 무료)
+- $0 무료 요금제는 개인의 비상업적 사용용이며 Split Chats와 제한된 Knowledge Stacks, 웹 검색을 포함합니다
+- Aurum(연 $149 또는 1회 $349)은 상업적 사용을 허용하고 Studio Web, Azure·Bedrock 제공자를 포함한 모든 기능을 엽니다
+- 2024년 1월 3일 0.0.1 버전으로 출시되었고, 현재는 Msty Studio 3.0.2(2026년 12월 8일)입니다
+- CloudStack, LLC가 개발하며 Studio는 Sail, Go, Nexus, Stack과 함께 제품군을 이룹니다
+- macOS(Apple Silicon·Intel), Windows 10/11 x64, Windows 11 ARM64, Linux(AppImage·.deb)를 지원합니다
+- **Msty는 로컬 AI 모델과 클라우드 AI 모델을 같은 화면에서 실행하도록 만든 데스크톱 채팅 애플리케이션입니다.** 로컬 엔진(MLX, llama.cpp, Ollama)을 설치하고, 기존 Ollama나 LM Studio 서버에 연결하며, 본인의 API 키로 클라우드 제공자를 추가할 수 있습니다. 회사 웹사이트는 제품을 **"Msty Studio"**라고 부르며, "비공개 AI 작업 공간"이자 Msty의 다섯 제품 중 하나로 소개합니다.
+- 개인정보 보호([개인정보처리방침](https://msty.ai/privacy/) 기준): CloudStack은 Msty Studio에서 제품 텔레메트리, 프롬프트, 세션 내용을 수집하지 않는다고 밝힙니다
+- 제품군: Studio(이 리뷰의 채팅 작업 공간), Go(별도의 에이전트 앱), Nexus(모델 게이트웨이), Stack("coming soon"으로 표시된 지식 계층), Sail(기업용 작업 공간)
+- 이 리뷰에서 "Msty"는 채팅 앱 Msty Studio를 뜻합니다. 최신 버전은 2026년 12월 8일에 나온 3.0.2입니다. 클라우드 모델로 보낸 대화는 컴퓨터를 벗어나 해당 제공자의 약관에 따라 처리됩니다.
+- Studio 3.0.0(2026년 11월 5일): 화면 개편
+- 화면을 새로 설계하고 Personas, Prompts, Skills, Toolbox, Knowledge Stacks 전용 페이지와 Msty Nexus 연동을 추가했습니다. 회사는 기업 고객에게 2.x를 계속 쓰라고 안내합니다.
+- Studio 3.0.2(2026년 12월 8일): 현재 버전
+- 표시할 Msty Nexus 모델 선택, OpenRouter를 통한 FLUX 이미지 생성, 대화 로딩과 모델 설정 관련 수정이 추가되었습니다.
+- Msty는 변경 로그와 미션 선언 외에 구체적인 공개 창립 스토리를 발표하지 않았습니다 — 이 리뷰는 CloudStack이 [msty.ai/about](https://msty.ai/about)에서 밝힌 내용 이상으로 특정 설계 결정이 내려진 이유를 추측하지 않습니다. 위의 버전 번호와 날짜는 [공식 변경 로그](https://docs.msty.app/getting-started/changelog)에서 직접 가져온 것입니다; 이 리뷰의 발행일 이후에 출시된 내용은 해당 페이지에서 확인하십시오. Studio 3.x 릴리스는 [Studi
+- Msty의 기능 구성은 한 가지 아이디어를 중심으로 합니다: 로컬 모델, 클라우드 모델, 사용자 자신의 문서, 재사용 가능한 프롬프트를 같은 채팅 화면에 담는 것입니다. Msty의 [제품 페이지](https://msty.ai/products/studio/)에 따르면 각 기능이 실제로 하는 일은 다음과 같습니다.
+- **Prompts Library**(3.x 앱의 "Prompts"): 기본 제공 프롬프트와 직접 만들고 정리하고 가져오는 기능
+- **Real-Time Data**: Jina, Brave Search, Tavily, SearXNG, Ollama 등 직접 설정한 검색 제공자로 웹 검색 결과를 활용합니다. 무료 요금제는 선택 가능한 제공자가 제한되며, 일부 제공자는 별도의 유료 계정이 필요합니다
+- **Toolbox(MCP 도구)**: Model Context Protocol 도구를 채팅에 연결하고 도구 모음으로 묶습니다. 요금 페이지는 무료 요금제에서 제한된다고 표시합니다
+- 회의 메모를 실행 항목으로 정리하는 것처럼 같은 요청을 자주 한다면, 매번 다시 입력하지 말고 Prompts Library에 사용자 프롬프트로 저장하세요. 기본 프롬프트를 고쳐 써도 됩니다.
+- 대화를 열고 **Add Split Chat**을 선택합니다. 새 분할 창의 모델을 고릅니다. 전송 버튼 근처의 **Toggle Prompts Sync with Splits**를 켭니다. 프롬프트를 하나 보내고 답변을 비교합니다. 한 창에만 따로 묻고 싶으면 동기화를 끄세요([Split Chat 공식 문서](https://docs.msty.ai/studio/v3/conversations/split-chat)).
+- **Msty는 macOS, Windows, Linux에서 사용할 수 있으며**, Apple Silicon과 Intel Mac용으로 별도의 빌드가 제공됩니다. 아래 직접 다운로드 링크는 공식 [Msty Studio 다운로드 페이지](https://msty.ai/products/studio/)에서 가져온 것입니다 — 빌드 URL은 릴리스 사이에 변경될 수 있으므로 항상 해당 페이지에서 직접 확인하십시오.
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- 다운로드 페이지에는 최소 RAM이나 GPU 사양이 없습니다. 필요한 사양은 실행하는 로컬 모델에 따라 다르므로 모델의 요구 사항을 확인하세요. 링크는 데스크톱용 Studio 3.x이며, 웹 앱과 Enterprise 기능은 2.x에 남아 있습니다.
+- **Msty 무료 요금제는 개인의 비상업적 사용 시 $0이며, 업무에는 유료 라이선스가 필요합니다.** Aurum은 모든 기능을 엽니다. 수치는 [Msty 요금 페이지](https://msty.ai/pricing)와 [이용약관](https://msty.ai/terms/) 기준이며, 가격은 2026년 12월 13일 게시 기준입니다.
+- 로컬·온라인 채팅 / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, 웹 검색(제한)
+- 모든 기능 / 업무 사용 / Studio Web / Azure·Bedrock / Shadow Personas / Turnstiles, Insights, Forge
+- SSO, 역할 관리, 감사 로그, 공유 자원 / 최소 5석
+- Msty 약관에 따르면 무료 요금제는 개인의 비상업적 사용용이며, 수익이 발생하는 업무에는 유료 라이선스가 필요합니다. Aurum 라이선스는 한 사람이 데스크톱 2대까지 쓸 수 있고, 약관은 구매 후 14일 이내 전액 환불을 규정합니다. 가격은 Msty가 미국 달러로 표시한 것입니다.
+- 개인 무료, Aurum 연 $149 또는 1회 $349
+- Split Chats와 Agent Mode를 포함한, 개인 비상업용 $0 요금제를 원한다
+- 보수를 받는 업무에 무료로 쓰고 싶다: 약관상 무료 요금제는 개인 사용에 한합니다
+- Msty는 로컬·클라우드 채팅을 함께 지원하는 여러 앱 중 하나입니다. 중요하게 보는 점에 따라 고르세요. 오픈 소스(Jan, GPT4All, Open WebUI), 문서 채팅(AnythingLLM), 로컬 모델 관리(LM Studio)입니다. 전체 목록은 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)에 있습니다.
+- **[Chatbox](https://chatboxai.app)** — 데스크톱과 모바일용 채팅 클라이언트로 클라우드 제공자와 Ollama 기반 로컬 모델을 지원하며, Msty Studio와는 기능의 초점이 다릅니다.
+- Msty에 관한 혼동은 대부분 제품군과 무료 요금제의 범위에서 생깁니다.
+- 무료 요금제에는 기간 제한이 없지만 개인의 비상업적 사용용이며, Knowledge Stacks, Crew, 웹 검색 같은 기능은 제한됩니다. 특정 기능에 의존하기 전에 [기능 비교표](https://msty.ai/pricing)를 확인하세요.
+- Msty 약관은 보수를 받는 업무를 개인 사용으로 보지 않습니다. 같은 앱을 내려받더라도 수익이 발생하는 활동에는 Aurum 또는 Enterprise 라이선스가 필요합니다.
+- 네, 개인의 비상업적 사용이라면 무료입니다. 무료 요금제는 $0이며 기간 제한은 명시되어 있지 않고 일부 기능이 제한됩니다. 업무 사용에는 약관상 라이선스가 필요합니다. Aurum은 사용자당 연 $149 또는 1회 $349입니다.
+- macOS 11 이상(Apple Silicon·Intel), Windows 10/11(x64), Windows 11(ARM64), Linux(AppImage·.deb)이며, [공식 다운로드 페이지](https://msty.ai/products/studio/) 기준입니다.
+- 아니요, Msty 앱은 비공개 소스입니다. CloudStack, LLC는 [GitHub](https://github.com/cloudstack-llc)에 문서, 커뮤니티 프롬프트 등 일부 저장소를 공개하지만 앱의 소스 코드는 공개하지 않습니다.
+- 네. Real-Time Data는 직접 설정한 검색 제공자의 웹 결과를 채팅에 더합니다. 무료 요금제는 검색 제공자가 제한되며, 일부는 별도 계정이 필요합니다.
+- 첫 공개 버전 [0.0.1](https://docs.msty.app/getting-started/changelog)은 2024년 1월 3일에 나왔습니다. 현재 버전은 2026년 12월 8일에 출시된 Msty Studio 3.0.2입니다([변경 기록](https://msty.ai/resources/changelog/studio/)).
+- 업무에서 Msty 무료 버전을 사용할 수 있나요?
+- 보수를 받는 업무에는 사용할 수 없습니다. 약관은 무료 요금제를 개인의 비상업적 사용으로 한정하며, 수익이 발생하는 활동에는 Aurum 또는 Enterprise 라이선스를 요구합니다.
+- Msty에 모바일 앱이나 기기 간 동기화가 있나요?
+- Msty Studio는 데스크톱 앱이며, 공식 문서에 따르면 데이터는 기기 간에 자동 동기화되지 않습니다. 별도 제품인 Msty Go에는 모바일 앱이 있습니다.
+- 네. Studio의 Toolbox에서 MCP 도구를 연결해 도구 모음으로 묶을 수 있습니다. 요금 페이지는 무료 요금제에서 제한된다고 표시합니다.
+- Msty 제품군(Sail, Studio, Go, Nexus, Stack)을 소개하는 공식 홈페이지.
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Real-Time Data 검색 제공자 설정에 관한 공식 문서.
+- 무료 요금제의 개인 사용 조건, Aurum 기기 제한, 환불 규정.
+- Studio, Go, Nexus에서 CloudStack의 데이터 처리 방식.
+
+## 2026-12-13 (vs origin/main)
+- **Msty is a desktop chat app that runs local models and cloud models in one interface, with a $0 tier for personal, non-commercial use.** Msty\'s terms require a paid license for revenue-generating work: Aurum costs $149 per user per year or $349 one-time and unlocks all features. The current releas
+- Msty is a desktop chat app for local and cloud models. The free tier costs $0 for personal, non-commercial use and limits some features. Work use needs Aurum: $149 per user per year or $349 one-time.
+- Free tier: $0 for personal use; includes local and cloud chat and Split Chats; some features are limited
+- Aurum: $149/user/year or $349/user one-time; needed for work use, up to 2 desktop devices
+- Latest release: Msty Studio 3.0.2 (December 8, 2026); first release January 3, 2024
+- Msty Alternatives: Other Local Chat Apps
+- Msty is a desktop chat app for local and cloud models that costs $0 for personal use, while work use needs an Aurum license ($149/year or $349 one-time).
+- Instead of switching between a local model tool and a separate cloud chat subscription, Msty puts both in one app. You can chat with a model running on your own computer, chat with a cloud model through your own API key, or put two models side by side to compare their answers — all free for personal
+- The $0 tier is for personal, non-commercial use; it includes Split Chats and limited versions of Knowledge Stacks and web search
+- Aurum ($149/user/year or $349/user one-time) permits commercial use and unlocks all features, including Studio Web and Azure and Bedrock providers
+- First released January 3, 2024 as version 0.0.1; the current desktop release is Msty Studio 3.0.2 (December 8, 2026)
+- Built by CloudStack, LLC; Studio sits in a product family with Sail, Go, Nexus, and Stack
+- Runs on macOS (Apple Silicon and Intel), Windows 10/11 x64, Windows 11 ARM64, and Linux (AppImage and .deb)
+- **Msty is a desktop chat application built to run local and cloud AI models from the same interface.** It can set up local engines (MLX, llama.cpp, Ollama), connect to an existing Ollama or LM Studio server, and add cloud providers with your own API keys. The company\'s site calls the product **"Mst
+- Privacy, per the [privacy policy](https://msty.ai/privacy/): CloudStack says it does not collect product telemetry, prompts, or session content from Msty Studio
+- Product family: Studio (the chat workspace reviewed here), Go (a separate agent app), Nexus (a model gateway), Stack (a knowledge layer marked "coming soon"), and Sail (a workspace for companies)
+- Where this review says "Msty", it means the chat app Msty Studio. The latest version is 3.0.2, released December 8, 2026. A chat sent to a cloud model leaves your computer and goes to that provider under its terms.
+- **Msty shipped its first public version, 0.0.1, on January 3, 2024**, and added configurable chat parameters and chat folders later that month, according to the [official changelog](https://docs.msty.app/getting-started/changelog). The project added its now-signature features in quick succession ove
+- Studio 3.0.0, November 5, 2026: redesigned interface
+- A redesigned interface, dedicated pages for Personas, Prompts, Skills, Toolbox, and Knowledge Stacks, and Msty Nexus integration. The company tells Enterprise customers to stay on 2.x.
+- Studio 3.0.2, December 8, 2026: current release
+- Adds control over which Msty Nexus models appear, FLUX image generation through OpenRouter, and fixes for conversation loading and model settings.
+- Msty has not published a detailed public founding narrative beyond its changelog and mission statement — this review does not speculate about why specific design decisions were made beyond what CloudStack states on [msty.ai/about](https://msty.ai/about). Version numbers and dates above come directly
+- Msty\'s feature set centers on one idea: put local models, cloud models, your own documents, and reusable prompts in the same chat surface. Here is what each named feature actually does, per Msty\'s own [product page](https://msty.ai/products/studio/).
+- **Prompts Library** (Prompts in the 3.x app): built-in prompts plus the ability to create, organize, and import your own
+- **Real-Time Data**: web-search grounding through a search provider you configure, such as Jina, Brave Search, Tavily, SearXNG, or Ollama; the free tier has a limited set of providers, and some providers need their own paid account
+- **Toolbox (MCP tools)**: connects Model Context Protocol tools to chats and groups them into toolsets; the pricing page marks this as limited on the free tier
+- If you run the same kind of request often, such as turning meeting notes into action items, save it as a custom prompt in the Prompts Library instead of retyping it. You can also start from a built-in prompt and adjust it.
+- Set up a Split Chat in four steps
+- Open a conversation and choose **Add Split Chat**. Pick the model for the new split. Turn on **Toggle Prompts Sync with Splits** next to the send controls. Send one prompt and compare the answers. Turn sync off for a split when you want to ask it something separately, per the [Split Chat docs](https
+- **Msty is available on macOS, Windows, and Linux**, with separate builds for Apple Silicon and Intel Macs. Direct download links below are from the official [Msty Studio download page](https://msty.ai/products/studio/) — always verify against that page directly, since build URLs can change between r
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- The download page lists no minimum RAM or GPU; what you need depends on the local model you run, so check that model\'s requirements. These links are for Studio 3.x on the desktop; the web app and Enterprise features stay on 2.x.
+- **Msty\'s free tier costs $0 for personal, non-commercial use; work use needs a paid license.** Aurum unlocks all features. Figures are from the [Msty pricing page](https://msty.ai/pricing) and [terms](https://msty.ai/terms/), prices as listed on December 13, 2026.
+- Local and online model chat / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts and web search (limited)
+- All features / work use / Studio Web / Azure and Bedrock / Shadow Personas / Turnstiles, Insights, Forge Mode
+- All Aurum features and lifetime updates
+- SSO, role-based access, audit log, shared resources / minimum 5 seats
+- Msty\'s terms say the free tier is for private, non-commercial use, and that revenue-generating work needs a paid license. An Aurum license covers up to 2 desktop devices for one person, and the terms offer a full refund within 14 days of purchase. Msty lists prices in US dollars.
+- Free for personal use; Aurum $149/yr or $349 once
+- Free beta; team/enterprise plans planned
+- Mobile companion to check progress and approve steps
+- You want a $0 tier for private, non-commercial use that already includes Split Chats and Agent Mode
+- You want to use it for paid work at no cost: Msty\'s terms limit the free tier to personal use
+- Msty Alternatives: Other Local Chat Apps
+- Msty is one of several apps that combine local and cloud model chat. Pick by what matters most: open source code (Jan, GPT4All, Open WebUI), document chat (AnythingLLM), or local model management (LM Studio). The [Local LLM Software Directory](/directory) lists the full catalog.
+- **[Chatbox](https://chatboxai.app)** — a chat client for desktop and mobile that supports cloud providers and local models via Ollama, with a different feature emphasis than Msty Studio.
+- Most confusion about Msty comes from its product family and from what the free tier covers.
+- The free tier has no time limit, but it is for personal, non-commercial use, and features such as Knowledge Stacks, Crew, and web search are limited there. Check the [feature matrix](https://msty.ai/pricing) before you rely on one.
+- Mistake 3: Using the free tier for paid work
+- Msty\'s terms count work you are paid for as outside Personal Use. For revenue-generating activity you need Aurum or an Enterprise license, even though the download is the same.
+- Yes, for personal, non-commercial use: the free tier costs $0 with no stated time limit and limits some features. Msty\'s terms require a paid license for work use. Aurum is $149 a year for each user, or a single $349 payment.
+- macOS 11+ (Apple Silicon and Intel), Windows 10/11 (x64), Windows 11 (ARM64), and Linux (AppImage and .deb), per the [official download page](https://msty.ai/products/studio/).
+- No, the Msty application is closed-source. CloudStack, LLC publishes some repositories on [GitHub](https://github.com/cloudstack-llc), such as documentation and community prompts, but not the application\'s source code.
+- Yes. Real-Time Data adds web search results to a chat through a provider you configure. The free tier has a limited set of search providers, and some providers need their own account.
+- The first public version, [0.0.1](https://docs.msty.app/getting-started/changelog), was released on January 3, 2024. The current version is Msty Studio 3.0.2, released December 8, 2026, per the [changelog](https://msty.ai/resources/changelog/studio/).
+- Can I use the free version of Msty at work?
+- Not for paid work. Msty\'s terms limit the free tier to private, non-commercial use and require an Aurum or Enterprise license for revenue-generating activities.
+- Does Msty have a mobile app or sync between devices?
+- Msty Studio is a desktop app, and its docs say data does not automatically sync between devices. Msty Go, a separate product, offers a mobile companion.
+- Does Msty support MCP tools?
+- Yes. Studio\'s Toolbox connects MCP tools and groups them into toolsets; the pricing page marks this as limited on the free tier.
+- The company\'s homepage, describing the Msty product family (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- Official release notes for Msty Studio.
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Official documentation on configuring search providers for Real-Time Data.
+- Free tier for personal use, Aurum device limit, and refund policy.
+- How CloudStack handles data for Studio, Go, and Nexus.
+- **Msty ist eine Desktop-Chat-App, die lokale und Cloud-Modelle in einer Oberfläche zusammenführt und für die private, nicht kommerzielle Nutzung $0 kostet.** Nach Mstys Nutzungsbedingungen braucht Arbeit, mit der Sie Geld verdienen, eine Lizenz: Aurum kostet $149 pro Nutzer und Jahr oder $349 einmal
+- Msty ist eine Desktop-Chat-App für lokale und Cloud-Modelle. Die kostenlose Stufe kostet $0 für die private, nicht kommerzielle Nutzung und begrenzt einige Funktionen. Für die Arbeit braucht es Aurum: $149 pro Nutzer und Jahr oder $349 einmalig.
+- Kostenlose Stufe: $0 für Privatnutzung; lokaler und Cloud-Chat sowie Split Chats; einige Funktionen begrenzt
+- Aurum: $149/Nutzer/Jahr oder $349/Nutzer einmalig; für die Arbeit nötig, bis zu 2 Desktop-Geräte
+- Aktuelle Version: Msty Studio 3.0.2 (8. Dezember 2026); erste Version am 3. Januar 2024
+- Msty-Alternativen: andere lokale Chat-Apps
+- Msty ist eine Desktop-Chat-App für lokale und Cloud-Modelle, die privat $0 kostet, während die Arbeit eine Aurum-Lizenz braucht ($149/Jahr oder $349 einmalig).
+- Statt zwischen einem Tool für lokale Modelle und einem separaten Cloud-Chat-Abo zu wechseln, vereint Msty beides in einer App. Sie können mit einem Modell chatten, das auf Ihrem eigenen Rechner läuft, mit einem Cloud-Modell über Ihren eigenen API-Schlüssel chatten oder zwei Modelle nebeneinander ste
+- Die $0-Stufe ist für private, nicht kommerzielle Nutzung; sie enthält Split Chats sowie Knowledge Stacks und Websuche in begrenztem Umfang
+- Aurum ($149/Nutzer/Jahr oder $349/Nutzer einmalig) erlaubt die kommerzielle Nutzung und schaltet alles frei, auch Studio Web und die Anbieter Azure und Bedrock
+- Erstveröffentlichung am 3. Januar 2024 als Version 0.0.1; aktuell ist Msty Studio 3.0.2 (8. Dezember 2026)
+- Entwickelt von CloudStack, LLC; Studio gehört zu einer Produktfamilie mit Sail, Go, Nexus und Stack
+- Läuft unter macOS (Apple Silicon und Intel), Windows 10/11 x64, Windows 11 ARM64 und Linux (AppImage und .deb)
+- **Msty ist eine Desktop-Chat-Anwendung, die lokale und Cloud-KI-Modelle aus derselben Oberfläche ausführt.** Sie kann lokale Engines einrichten (MLX, llama.cpp, Ollama), einen vorhandenen Ollama- oder LM-Studio-Server anbinden und Cloud-Anbieter mit Ihren eigenen API-Schlüsseln hinzufügen. Die Websi
+- Datenschutz laut [Datenschutzerklärung](https://msty.ai/privacy/): CloudStack gibt an, aus Msty Studio keine Produkt-Telemetrie, Prompts oder Sitzungsinhalte zu erheben
+- Produktfamilie: Studio (der hier besprochene Chat-Arbeitsbereich), Go (eine separate Agenten-App), Nexus (ein Modell-Gateway), Stack (eine Wissensschicht, als "coming soon" markiert) und Sail (ein Arbeitsbereich für Unternehmen)
+- Wo diese Review "Msty" sagt, ist die Chat-App Msty Studio gemeint. Die neueste Version ist 3.0.2 vom 8. Dezember 2026. Ein Chat mit einem Cloud-Modell verlässt Ihren Rechner und geht an diesen Anbieter zu dessen Bedingungen.
+- **Msty veröffentlichte seine erste öffentliche Version, 0.0.1, am 3. Januar 2024** und ergänzte noch im selben Monat konfigurierbare Chat-Parameter und Chat-Ordner, laut dem [offiziellen Changelog](https://docs.msty.app/getting-started/changelog). Das Projekt fügte seine inzwischen typischen Funktio
+- Studio 3.0.0, 5. November 2026: neue Oberfläche
+- Neu gestaltete Oberfläche, eigene Seiten für Personas, Prompts, Skills, Toolbox und Knowledge Stacks sowie Msty-Nexus-Anbindung. Enterprise-Kunden sollen laut Hersteller bei 2.x bleiben.
+- Studio 3.0.2, 8. Dezember 2026: aktuelle Version
+- Bringt die Auswahl der angezeigten Msty-Nexus-Modelle, FLUX-Bilderzeugung über OpenRouter sowie Fehlerkorrekturen beim Laden von Gesprächen und bei Modelleinstellungen.
+- Msty hat über sein Changelog und sein Mission Statement hinaus keine ausführliche öffentliche Gründungsgeschichte veröffentlicht — diese Review spekuliert nicht darüber, warum bestimmte Designentscheidungen getroffen wurden, über das hinaus, was CloudStack auf [msty.ai/about](https://msty.ai/about) 
+- Mstys Funktionsumfang dreht sich um eine Idee: lokale Modelle, Cloud-Modelle, Ihre eigenen Dokumente und wiederverwendbare Prompts auf derselben Chat-Oberfläche zusammenzuführen. Hier ist, was jede benannte Funktion tatsächlich tut, laut Mstys eigener [Produktseite](https://msty.ai/products/studio/)
+- **Prompts Library** (in der 3.x-App "Prompts"): mitgelieferte Prompts sowie eigene Prompts erstellen, organisieren und importieren
+- **Real-Time Data**: websuchgestützte Antworten über einen selbst eingerichteten Suchanbieter wie Jina, Brave Search, Tavily, SearXNG oder Ollama; die kostenlose Stufe bietet nur eine begrenzte Auswahl, und manche Anbieter brauchen ein eigenes kostenpflichtiges Konto
+- **Toolbox (MCP-Tools)**: bindet Tools über das Model Context Protocol in Chats ein und bündelt sie in Toolsets; die Preisseite kennzeichnet das in der kostenlosen Stufe als begrenzt
+- Wenn Sie häufig dieselbe Art von Anfrage stellen, etwa Besprechungsnotizen in Aktionspunkte verwandeln, speichern Sie sie als eigenen Prompt in der Prompts Library, statt sie neu zu tippen. Sie können auch von einem mitgelieferten Prompt ausgehen.
+- Einen Split Chat in vier Schritten einrichten
+- Öffnen Sie ein Gespräch und wählen Sie **Add Split Chat**. Wählen Sie das Modell für den neuen Split. Aktivieren Sie neben den Senden-Elementen **Toggle Prompts Sync with Splits**. Senden Sie einen Prompt und vergleichen Sie die Antworten. Schalten Sie die Synchronisierung für einen Split aus, wenn 
+- **Msty ist für macOS, Windows und Linux verfügbar**, mit separaten Builds für Apple-Silicon- und Intel-Macs. Die direkten Download-Links unten stammen von der offiziellen [Msty-Studio-Download-Seite](https://msty.ai/products/studio/) — prüfen Sie immer direkt dort, da sich Build-URLs zwischen Releas
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- Die Download-Seite nennt keine Mindestwerte für RAM oder GPU; der Bedarf hängt vom lokalen Modell ab, prüfen Sie also dessen Anforderungen. Die Links gelten für Studio 3.x auf dem Desktop; Web-App und Enterprise-Funktionen bleiben auf 2.x.
+- **Mstys kostenlose Stufe kostet $0 für die private, nicht kommerzielle Nutzung; für die Arbeit braucht es eine Lizenz.** Aurum schaltet alle Funktionen frei. Die Angaben stammen von der [Msty-Preisseite](https://msty.ai/pricing) und den [Nutzungsbedingungen](https://msty.ai/terms/), Preisstand 13. D
+- Lokaler und Online-Chat / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, Websuche (begrenzt)
+- Alle Funktionen / Arbeit / Studio Web / Azure, Bedrock / Shadow Personas / Turnstiles, Insights, Forge
+- Alle Aurum-Funktionen und lebenslange Updates
+- SSO, Rollen, Audit-Protokoll, gemeinsame Ressourcen / mindestens 5 Plätze
+- Laut Mstys Bedingungen ist die kostenlose Stufe für private, nicht kommerzielle Nutzung, und Arbeit, mit der Sie Geld verdienen, braucht eine Lizenz. Eine Aurum-Lizenz gilt für eine Person auf bis zu 2 Desktop-Geräten, und die Bedingungen sehen 14 Tage lang eine volle Erstattung vor. Msty nennt Prei
+- Privat kostenlos; Aurum $149/Jahr oder $349 einmalig
+- Kostenlose Beta; Team-/Enterprise-Pläne geplant
+- Keine Mobil-App angegeben
+- Mobiler Begleiter zum Prüfen und Freigeben
+- eine $0-Stufe für private, nicht kommerzielle Nutzung wollen, die Split Chats und Agent Mode schon enthält
+- Msty kostenlos für bezahlte Arbeit nutzen wollen: Die Bedingungen beschränken die kostenlose Stufe auf Privatnutzung
+- Msty-Alternativen: andere lokale Chat-Apps
+- Msty ist eine von mehreren Apps, die lokalen und Cloud-Modell-Chat verbinden. Wählen Sie nach dem, was Ihnen am wichtigsten ist: quelloffener Code (Jan, GPT4All, Open WebUI), Chat mit Dokumenten (AnythingLLM) oder lokale Modellverwaltung (LM Studio). Den vollständigen Katalog zeigt das [Local LLM So
+- **[Chatbox](https://chatboxai.app)** — ein Chat-Client für Desktop und Mobilgeräte mit Cloud-Anbietern und lokalen Modellen über Ollama, mit anderem Funktionsschwerpunkt als Msty Studio.
+- Die meiste Verwirrung rund um Msty entsteht durch die Produktfamilie und den Umfang der kostenlosen Stufe.
+- Die kostenlose Stufe hat kein Zeitlimit, gilt aber für private, nicht kommerzielle Nutzung, und Funktionen wie Knowledge Stacks, Crew und Websuche sind dort begrenzt. Prüfen Sie die [Funktionsmatrix](https://msty.ai/pricing), bevor Sie sich auf eine verlassen.
+- Fehler 3: Die kostenlose Stufe für bezahlte Arbeit nutzen
+- Mstys Bedingungen zählen bezahlte Arbeit nicht zur privaten Nutzung. Für Tätigkeiten, mit denen Sie Geld verdienen, brauchen Sie Aurum oder eine Enterprise-Lizenz, auch wenn der Download derselbe ist.
+- Ja, für private, nicht kommerzielle Nutzung: Die kostenlose Stufe kostet $0 ohne genanntes Zeitlimit und begrenzt einige Funktionen. Für die Arbeit verlangen Mstys Bedingungen eine Lizenz. Aurum kostet $149 pro Nutzer und Jahr oder $349 pro Nutzer einmalig.
+- macOS 11+ (Apple Silicon und Intel), Windows 10/11 (x64), Windows 11 (ARM64) und Linux (AppImage und .deb), laut der [offiziellen Download-Seite](https://msty.ai/products/studio/).
+- Nein, die Msty-Anwendung ist Closed Source. CloudStack, LLC veröffentlicht auf [GitHub](https://github.com/cloudstack-llc) einige Repositories, etwa Dokumentation und Community-Prompts, aber nicht den Quellcode der Anwendung.
+- Ja. Real-Time Data fügt einem Chat Suchergebnisse aus dem Web hinzu, über einen selbst eingerichteten Anbieter. Die kostenlose Stufe bietet eine begrenzte Auswahl an Suchanbietern, und manche brauchen ein eigenes Konto.
+- Die erste öffentliche Version [0.0.1](https://docs.msty.app/getting-started/changelog) erschien am 3. Januar 2024. Aktuell ist Msty Studio 3.0.2 vom 8. Dezember 2026, laut dem [Changelog](https://msty.ai/resources/changelog/studio/).
+- Darf ich die kostenlose Msty-Version bei der Arbeit nutzen?
+- Nicht für bezahlte Arbeit. Mstys Bedingungen beschränken die kostenlose Stufe auf private, nicht kommerzielle Nutzung und verlangen für Tätigkeiten mit Einnahmen eine Aurum- oder Enterprise-Lizenz.
+- Hat Msty eine Mobil-App oder Geräte-Synchronisierung?
+- Msty Studio ist eine Desktop-App, und laut Dokumentation werden Daten nicht automatisch zwischen Geräten synchronisiert. Msty Go, ein separates Produkt, bietet einen mobilen Begleiter.
+- Unterstützt Msty MCP-Tools?
+- Ja. Die Toolbox von Studio bindet MCP-Tools ein und bündelt sie in Toolsets; die Preisseite kennzeichnet das in der kostenlosen Stufe als begrenzt.
+- Die Homepage des Unternehmens mit der Msty-Produktfamilie (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- Offizielle Versionshinweise für Msty Studio.
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Offizielle Dokumentation zur Einrichtung von Suchanbietern für Real-Time Data.
+- Kostenlose Stufe für Privatnutzung, Gerätelimit von Aurum und Erstattungsregel.
+- Wie CloudStack bei Studio, Go und Nexus mit Daten umgeht.
+- **Msty est une application de chat de bureau qui réunit modèles locaux et cloud dans une seule interface, avec une offre à $0 pour un usage personnel non commercial.** Les conditions de Msty exigent une licence payante pour un travail générant des revenus : Aurum coûte $149 par utilisateur et par an
+- Msty est une application de chat de bureau pour modèles locaux et cloud. L\'offre gratuite coûte $0 pour un usage personnel non commercial et limite certaines fonctions. Au travail, il faut Aurum : $149 par utilisateur et par an ou $349 en une fois.
+- Offre gratuite : $0 en usage personnel ; chat local et cloud et Split Chats ; certaines fonctions limitées
+- Aurum : $149/utilisateur/an ou $349/utilisateur en une fois ; requis au travail, jusqu\'à 2 appareils de bureau
+- Dernière version : Msty Studio 3.0.2 (8 décembre 2026) ; première version le 3 janvier 2024
+- Alternatives à Msty : autres applications de chat local
+- Msty est une application de chat de bureau pour modèles locaux et cloud, à $0 en usage personnel, tandis que l\'usage professionnel exige une licence Aurum ($149/an ou $349 en une fois).
+- Plutôt que de basculer entre un outil de modèle local et un abonnement de chat cloud séparé, Msty réunit les deux dans une seule application. Vous pouvez dialoguer avec un modèle exécuté sur votre propre ordinateur, avec un modèle cloud via votre propre clé API, ou comparer deux modèles côte à côte 
+- L\'offre à $0 vise un usage personnel non commercial ; elle comprend Split Chats et des versions limitées de Knowledge Stacks et de la recherche web
+- Aurum ($149/utilisateur/an ou $349 en une fois) autorise l\'usage commercial et débloque tout, dont Studio Web et les fournisseurs Azure et Bedrock
+- Première version le 3 janvier 2024 (0.0.1) ; la version actuelle est Msty Studio 3.0.2 (8 décembre 2026)
+- Édité par CloudStack, LLC ; Studio fait partie d\'une famille avec Sail, Go, Nexus et Stack
+- Fonctionne sous macOS (Apple Silicon et Intel), Windows 10/11 x64, Windows 11 ARM64 et Linux (AppImage et .deb)
+- **Msty est une application de chat de bureau conçue pour exécuter des modèles IA locaux et cloud depuis la même interface.** Elle peut installer des moteurs locaux (MLX, llama.cpp, Ollama), se connecter à un serveur Ollama ou LM Studio existant et ajouter des fournisseurs cloud avec vos propres clés
+- Confidentialité, selon la [politique de confidentialité](https://msty.ai/privacy/) : CloudStack déclare ne pas collecter de télémétrie, de prompts ni de contenu de session depuis Msty Studio
+- Famille de produits : Studio (l\'espace de chat étudié ici), Go (une application d\'agents distincte), Nexus (une passerelle de modèles), Stack (une couche de connaissances annoncée « coming soon ») et Sail (un espace de travail pour entreprises)
+- Dans ce test, « Msty » désigne l\'application de chat Msty Studio. La dernière version est la 3.0.2, du 8 décembre 2026. Un message envoyé à un modèle cloud quitte votre ordinateur et va chez ce fournisseur, selon ses conditions.
+- **Msty a publié sa première version publique, 0.0.1, le 3 janvier 2024**, puis a ajouté le même mois des paramètres de chat configurables et des dossiers de chat, selon le [journal des modifications officiel](https://docs.msty.app/getting-started/changelog). Le projet a ajouté ses fonctionnalités dé
+- Studio 3.0.0, 5 novembre 2026 : interface repensée
+- Interface repensée, pages dédiées aux Personas, Prompts, Skills, Toolbox et Knowledge Stacks, et intégration de Msty Nexus. L\'éditeur demande aux clients Enterprise de rester en 2.x.
+- Studio 3.0.2, 8 décembre 2026 : version actuelle
+- Ajoute le choix des modèles Msty Nexus affichés, la génération d\'images FLUX via OpenRouter et des corrections sur le chargement des conversations et les réglages de modèles.
+- Msty n\'a pas publié de récit de fondation public détaillé au-delà de son journal des modifications et de sa déclaration de mission — cet avis ne spécule pas sur les raisons de décisions de conception spécifiques au-delà de ce que CloudStack indique sur [msty.ai/about](https://msty.ai/about). Les nu
+- L\'ensemble des fonctionnalités de Msty repose sur une idée centrale : réunir modèles locaux, modèles cloud, vos propres documents et des prompts réutilisables dans la même interface de chat. Voici ce que chaque fonctionnalité nommée fait réellement, selon la [page produit](https://msty.ai/products/
+- **Prompts Library** (« Prompts » dans l\'application 3.x) : prompts intégrés, et création, organisation et import des vôtres
+- **Real-Time Data** : recherche web via un fournisseur que vous configurez, comme Jina, Brave Search, Tavily, SearXNG ou Ollama ; l\'offre gratuite n\'en propose qu\'une sélection limitée, et certains fournisseurs exigent leur propre compte payant
+- **Toolbox (outils MCP)** : relie des outils Model Context Protocol aux discussions et les regroupe en ensembles ; la page tarifaire indique que c\'est limité dans l\'offre gratuite
+- Si vous faites souvent la même demande, par exemple transformer des notes de réunion en actions, enregistrez-la comme prompt personnalisé dans la Prompts Library au lieu de la ressaisir. Vous pouvez aussi partir d\'un prompt intégré.
+- Créer un Split Chat en quatre étapes
+- Ouvrez une conversation et choisissez **Add Split Chat**. Sélectionnez le modèle du nouveau volet. Activez **Toggle Prompts Sync with Splits** près des commandes d\'envoi. Envoyez un prompt et comparez les réponses. Désactivez la synchronisation d\'un volet pour l\'interroger à part, selon la [docum
+- **Msty est disponible sur macOS, Windows et Linux**, avec des versions distinctes pour les Mac Apple Silicon et Intel. Les liens de téléchargement direct ci-dessous proviennent de la [page de téléchargement officielle de Msty Studio](https://msty.ai/products/studio/) — vérifiez toujours directement 
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- La page de téléchargement n\'indique pas de RAM ou de GPU minimum ; le besoin dépend du modèle local utilisé, vérifiez donc ses exigences. Ces liens concernent Studio 3.x sur bureau ; l\'application web et les fonctions Enterprise restent en 2.x.
+- **L\'offre gratuite de Msty coûte $0 pour un usage personnel non commercial ; le travail exige une licence payante.** Aurum débloque toutes les fonctions. Ces données viennent de la [page tarifaire de Msty](https://msty.ai/pricing) et de ses [conditions](https://msty.ai/terms/), tarifs affichés le 1
+- Chat local et en ligne / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, web (limités)
+- Tout / usage pro / Studio Web / Azure, Bedrock / Shadow Personas / Turnstiles, Insights, Forge Mode
+- $349/utilisateur, une fois
+- Toutes les fonctions Aurum et mises à jour à vie
+- SSO, rôles, journal d\'audit, ressources partagées / 5 licences minimum
+- Selon les conditions de Msty, l\'offre gratuite vise un usage privé non commercial, et tout travail générant des revenus exige une licence. Une licence Aurum couvre jusqu\'à 2 appareils de bureau pour une personne, et les conditions prévoient un remboursement complet pendant 14 jours. Msty affiche s
+- Gratuit en privé ; Aurum $149/an ou $349 une fois
+- Bêta gratuite ; offres équipe prévues
+- Aucune application mobile indiquée
+- Compagnon mobile pour suivre et valider
+- Vous voulez une offre à $0 pour un usage privé non commercial, avec Split Chats et Agent Mode
+- Vous voulez l\'utiliser gratuitement pour un travail rémunéré : les conditions limitent l\'offre gratuite à l\'usage personnel
+- Alternatives à Msty : autres applications de chat local
+- Msty est l\'une des applications qui combinent chat local et cloud. Choisissez selon votre priorité : code open source (Jan, GPT4All, Open WebUI), discussion avec des documents (AnythingLLM) ou gestion des modèles locaux (LM Studio). Le [répertoire des logiciels LLM locaux](/fr/directory) présente l
+- **[Chatbox](https://chatboxai.app)** — un client de chat pour ordinateur et mobile, avec fournisseurs cloud et modèles locaux via Ollama, à l\'orientation différente de celle de Msty Studio.
+- La plupart des confusions viennent de la famille de produits et du périmètre de l\'offre gratuite.
+- L\'offre gratuite n\'a pas de limite de durée, mais elle vise un usage personnel non commercial, et des fonctions comme Knowledge Stacks, Crew et la recherche web y sont limitées. Consultez le [tableau des fonctions](https://msty.ai/pricing) avant de compter sur l\'une d\'elles.
+- Erreur 3 : utiliser l\'offre gratuite pour un travail rémunéré
+- Les conditions de Msty excluent le travail rémunéré de l\'usage personnel. Pour une activité générant des revenus, il faut Aurum ou une licence Enterprise, même si le téléchargement est identique.
+- Oui, pour un usage personnel non commercial : l\'offre gratuite coûte $0 sans durée limite annoncée et restreint certaines fonctions. Au travail, les conditions de Msty exigent une licence. Aurum coûte $149 par utilisateur et par an ou $349 par utilisateur en une fois.
+- macOS 11+ (Apple Silicon et Intel), Windows 10/11 (x64), Windows 11 (ARM64) et Linux (AppImage et .deb), selon la [page de téléchargement officielle](https://msty.ai/products/studio/).
+- Non, l\'application Msty est à code fermé. CloudStack, LLC publie sur [GitHub](https://github.com/cloudstack-llc) quelques dépôts, comme la documentation et les prompts communautaires, mais pas le code source de l\'application.
+- Oui. Real-Time Data ajoute des résultats de recherche web à une discussion, via un fournisseur que vous configurez. L\'offre gratuite en propose une sélection limitée, et certains exigent leur propre compte.
+- La première version publique, [0.0.1](https://docs.msty.app/getting-started/changelog), date du 3 janvier 2024. La version actuelle est Msty Studio 3.0.2, du 8 décembre 2026, selon le [journal des versions](https://msty.ai/resources/changelog/studio/).
+- Puis-je utiliser la version gratuite de Msty au travail ?
+- Pas pour un travail rémunéré. Les conditions de Msty réservent l\'offre gratuite à un usage privé non commercial et exigent une licence Aurum ou Enterprise pour les activités générant des revenus.
+- Msty a-t-il une application mobile ou une synchronisation ?
+- Msty Studio est une application de bureau, et sa documentation indique que les données ne sont pas synchronisées automatiquement entre appareils. Msty Go, produit distinct, propose un compagnon mobile.
+- Msty prend-il en charge les outils MCP ?
+- Oui. La Toolbox de Studio relie des outils MCP et les regroupe en ensembles ; la page tarifaire indique que c\'est limité dans l\'offre gratuite.
+- Page d\'accueil de l\'éditeur, qui présente la famille Msty (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- Notes de version officielles de Msty Studio.
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Documentation officielle sur la configuration des fournisseurs de recherche de Real-Time Data.
+- Offre gratuite à usage personnel, limite d\'appareils Aurum et remboursement.
+- Traitement des données par CloudStack pour Studio, Go et Nexus.
+- **Msty es una app de chat de escritorio que reúne modelos locales y en la nube en una interfaz, con un nivel de $0 para uso personal no comercial.** Según las condiciones de Msty, el trabajo que genera ingresos requiere una licencia de pago: Aurum cuesta $149 por usuario al año o $349 en un solo pag
+- Msty es una app de chat de escritorio para modelos locales y en la nube. El nivel gratuito cuesta $0 para uso personal no comercial y limita algunas funciones. Para trabajar necesitas Aurum: $149 por usuario al año o $349 en un solo pago.
+- Nivel gratuito: $0 para uso personal; chat local y en la nube y Split Chats; algunas funciones limitadas
+- Aurum: $149/usuario/año o $349/usuario en un pago; necesario para trabajar, hasta 2 equipos de escritorio
+- Última versión: Msty Studio 3.0.2 (8 de diciembre de 2026); primera versión el 3 de enero de 2024
+- Alternativas a Msty: otras apps de chat local
+- Msty es una app de chat de escritorio para modelos locales y en la nube que cuesta $0 para uso personal, mientras que el uso laboral requiere una licencia Aurum ($149/año o $349 en un pago).
+- En vez de alternar entre una herramienta de modelos locales y una suscripción de chat en la nube separada, Msty pone ambas cosas en una sola app. Puedes chatear con un modelo que corre en tu propio equipo, chatear con un modelo en la nube usando tu propia clave de API, o poner dos modelos uno al lad
+- El nivel de $0 es para uso personal no comercial; incluye Split Chats y versiones limitadas de Knowledge Stacks y de la búsqueda web
+- Aurum ($149/usuario/año o $349 en un pago) permite el uso comercial y desbloquea todo, incluido Studio Web y los proveedores Azure y Bedrock
+- Primera versión el 3 de enero de 2024 (0.0.1); la actual es Msty Studio 3.0.2 (8 de diciembre de 2026)
+- Creada por CloudStack, LLC; Studio forma parte de una familia con Sail, Go, Nexus y Stack
+- Funciona en macOS (Apple Silicon e Intel), Windows 10/11 x64, Windows 11 ARM64 y Linux (AppImage y .deb)
+- **Msty es una aplicación de chat de escritorio creada para ejecutar modelos de IA locales y en la nube desde la misma interfaz.** Puede instalar motores locales (MLX, llama.cpp, Ollama), conectarse a un servidor Ollama o LM Studio existente y añadir proveedores en la nube con tus propias claves de A
+- Privacidad, según la [política de privacidad](https://msty.ai/privacy/): CloudStack afirma que no recoge telemetría, prompts ni contenido de sesión desde Msty Studio
+- Familia de productos: Studio (el espacio de chat que analizamos), Go (una app de agentes aparte), Nexus (una pasarela de modelos), Stack (una capa de conocimiento marcada como "coming soon") y Sail (un espacio de trabajo para empresas)
+- Cuando esta reseña dice "Msty", se refiere a la app de chat Msty Studio. La versión más reciente es la 3.0.2, del 8 de diciembre de 2026. Un chat enviado a un modelo en la nube sale de tu equipo y va a ese proveedor según sus condiciones.
+- **Msty lanzó su primera versión pública, 0.0.1, el 3 de enero de 2024** y añadió ese mismo mes parámetros de chat configurables y carpetas de chats, según el [changelog oficial](https://docs.msty.app/getting-started/changelog). El proyecto añadió sus funciones ya características en rápida sucesión d
+- Studio 3.0.0, 5 de noviembre de 2026: interfaz rediseñada
+- Interfaz rediseñada, páginas propias para Personas, Prompts, Skills, Toolbox y Knowledge Stacks, e integración con Msty Nexus. La empresa pide a los clientes Enterprise que sigan en 2.x.
+- Studio 3.0.2, 8 de diciembre de 2026: versión actual
+- Permite elegir qué modelos de Msty Nexus aparecen, añade generación de imágenes FLUX mediante OpenRouter y corrige la carga de conversaciones y los ajustes de modelos.
+- Msty no ha publicado una narrativa fundacional pública detallada más allá de su changelog y su declaración de misión — esta review no especula sobre por qué se tomaron decisiones de diseño concretas más allá de lo que CloudStack indica en [msty.ai/about](https://msty.ai/about). Los números de versió
+- El conjunto de funciones de Msty gira en torno a una idea: poner modelos locales, modelos en la nube, tus propios documentos y prompts reutilizables en la misma superficie de chat. Esto es lo que hace realmente cada función con nombre propio, según la [página de producto](https://msty.ai/products/st
+- **Prompts Library** ("Prompts" en la app 3.x): prompts incluidos y la opción de crear, organizar e importar los tuyos
+- **Real-Time Data**: respuestas apoyadas en búsqueda web mediante un proveedor que configuras, como Jina, Brave Search, Tavily, SearXNG u Ollama; el nivel gratuito ofrece una selección limitada y algunos proveedores requieren su propia cuenta de pago
+- **Toolbox (herramientas MCP)**: conecta herramientas Model Context Protocol a los chats y las agrupa en conjuntos; la página de precios lo marca como limitado en el nivel gratuito
+- Si repites a menudo el mismo tipo de petición, como convertir notas de reunión en tareas, guárdala como prompt propio en la Prompts Library en lugar de volver a escribirla. También puedes partir de un prompt incluido.
+- Configurar un Split Chat en cuatro pasos
+- Abre una conversación y elige **Add Split Chat**. Selecciona el modelo del nuevo panel. Activa **Toggle Prompts Sync with Splits** junto a los controles de envío. Envía un prompt y compara las respuestas. Desactiva la sincronización de un panel para preguntarle aparte, según la [documentación de Spl
+- **Msty está disponible en macOS, Windows y Linux**, con builds separadas para Mac con Apple Silicon e Intel. Los enlaces de descarga directa que aparecen abajo proceden de la [página oficial de descarga de Msty Studio](https://msty.ai/products/studio/) — verifica siempre directamente en esa página, 
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- La página de descarga no indica RAM ni GPU mínimas; lo que necesitas depende del modelo local, así que revisa sus requisitos. Estos enlaces son de Studio 3.x de escritorio; la app web y las funciones Enterprise siguen en 2.x.
+- **El nivel gratuito de Msty cuesta $0 para uso personal no comercial; para trabajar hace falta una licencia de pago.** Aurum desbloquea todas las funciones. Los datos proceden de la [página de precios de Msty](https://msty.ai/pricing) y sus [condiciones](https://msty.ai/terms/), precios publicados e
+- Chat local y en línea / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, web (limitados)
+- Todo / uso laboral / Studio Web / Azure, Bedrock / Shadow Personas / Turnstiles, Insights, Forge Mode
+- Todas las funciones Aurum y actualizaciones de por vida
+- SSO, roles, registro de auditoría, recursos compartidos / mínimo 5 puestos
+- Según las condiciones de Msty, el nivel gratuito es para uso privado no comercial, y el trabajo que genera ingresos requiere licencia. Una licencia Aurum cubre hasta 2 equipos de escritorio de una persona, y las condiciones prevén reembolso completo durante 14 días. Msty publica los precios en dólar
+- Gratis en privado; Aurum $149/año o $349 una vez
+- Beta gratuita; planes de equipo previstos
+- Compañero móvil para revisar y aprobar pasos
+- Quieres un nivel de $0 para uso privado no comercial que ya incluya Split Chats y Agent Mode
+- Quieres usarla gratis para trabajo remunerado: las condiciones limitan el nivel gratuito al uso personal
+- Alternativas a Msty: otras apps de chat local
+- Msty es una de varias apps que combinan chat local y en la nube. Elige según lo que más te importe: código abierto (Jan, GPT4All, Open WebUI), chat con documentos (AnythingLLM) o gestión de modelos locales (LM Studio). El [directorio de software LLM local](/es/directory) muestra el catálogo completo
+- **[Chatbox](https://chatboxai.app)** — un cliente de chat para escritorio y móvil, con proveedores en la nube y modelos locales mediante Ollama, con un enfoque distinto al de Msty Studio.
+- La mayoría de las confusiones sobre Msty vienen de su familia de productos y de lo que cubre el nivel gratuito.
+- El nivel gratuito no tiene límite de tiempo, pero es para uso personal no comercial, y funciones como Knowledge Stacks, Crew y la búsqueda web están limitadas. Revisa la [tabla de funciones](https://msty.ai/pricing) antes de depender de una.
+- Error 3: usar el nivel gratuito para trabajo remunerado
+- Las condiciones de Msty no consideran uso personal el trabajo pagado. Para actividades que generan ingresos necesitas Aurum o una licencia Enterprise, aunque la descarga sea la misma.
+- Sí, para uso personal no comercial: el nivel gratuito cuesta $0 sin límite de tiempo indicado y limita algunas funciones. Para trabajar, las condiciones de Msty exigen licencia. Aurum cuesta $149 por usuario al año o $349 por usuario en un solo pago.
+- macOS 11+ (Apple Silicon e Intel), Windows 10/11 (x64), Windows 11 (ARM64) y Linux (AppImage y .deb), según la [página oficial de descarga](https://msty.ai/products/studio/).
+- No, la aplicación Msty es de código cerrado. CloudStack, LLC publica en [GitHub](https://github.com/cloudstack-llc) algunos repositorios, como documentación y prompts de la comunidad, pero no el código fuente de la aplicación.
+- Sí. Real-Time Data añade resultados de búsqueda web a un chat mediante un proveedor que configuras. El nivel gratuito ofrece una selección limitada de proveedores y algunos requieren su propia cuenta.
+- La primera versión pública, [0.0.1](https://docs.msty.app/getting-started/changelog), salió el 3 de enero de 2024. La actual es Msty Studio 3.0.2, del 8 de diciembre de 2026, según el [registro de cambios](https://msty.ai/resources/changelog/studio/).
+- ¿Puedo usar la versión gratuita de Msty en el trabajo?
+- No para trabajo remunerado. Las condiciones de Msty limitan el nivel gratuito al uso privado no comercial y exigen una licencia Aurum o Enterprise para actividades que generan ingresos.
+- ¿Msty tiene app móvil o sincronización entre dispositivos?
+- Msty Studio es una app de escritorio y su documentación indica que los datos no se sincronizan automáticamente entre dispositivos. Msty Go, un producto aparte, ofrece un compañero móvil.
+- ¿Msty admite herramientas MCP?
+- Sí. La Toolbox de Studio conecta herramientas MCP y las agrupa en conjuntos; la página de precios lo marca como limitado en el nivel gratuito.
+- Página principal de la empresa, con la familia de productos Msty (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- Notas de versión oficiales de Msty Studio.
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Documentación oficial sobre la configuración de proveedores de búsqueda de Real-Time Data.
+- Nivel gratuito para uso personal, límite de equipos de Aurum y reembolsos.
+- Cómo trata CloudStack los datos en Studio, Go y Nexus.
+- **Mstyは、ローカルモデルとクラウドモデルを1つの画面で使えるデスクトップ向けチャットアプリで、個人の非商用利用なら$0です。** 利用規約では、収益を生む仕事には有料ライセンスが必要です。Aurumは1ユーザー年$149または買い切り$349で、全機能が使えます。最新版は2026年12月8日公開のMsty Studio 3.0.2です。開発元はCloudStack, LLCで、macOS、Windows、Linuxに対応します。
+- Mstyは、ローカルモデルとクラウドモデルに対応するデスクトップ向けチャットアプリです。無料版は個人の非商用利用なら$0で、一部の機能に制限があります。仕事で使うにはAurum（年$149または買い切り$349）が必要です。
+- 無料版：個人利用は$0。ローカル／クラウドのチャットとSplit Chats。一部機能に制限
+- Aurum：1ユーザー年$149または買い切り$349。仕事利用に必要、デスクトップ2台まで
+- 最新版：Msty Studio 3.0.2（2026年12月8日）。初版は2024年1月3日
+- Mstyはローカルとクラウドのモデルに対応するチャットアプリで、個人利用は$0、仕事利用にはAurumライセンス（年$149または買い切り$349）が必要です。
+- ローカルモデル用ツールと別のクラウドチャットのサブスクリプションを切り替える代わりに、Mstyは両方を1つのアプリにまとめます。自分のコンピュータ上で動くモデルとチャットしたり、自分のAPIキーでクラウドモデルとチャットしたり、2つのモデルを並べて回答を比較したりできます——いずれも個人利用なら基本プランで無料です。
+- $0の無料版は個人の非商用利用向けで、Split Chatsと、制限付きのKnowledge StacksおよびWeb検索を含みます
+- Aurum（年$149または買い切り$349）は商用利用が可能で、Studio WebやAzure・Bedrockを含む全機能が使えます
+- 2024年1月3日にバージョン0.0.1を公開。現在はMsty Studio 3.0.2（2026年12月8日）
+- 開発元はCloudStack, LLC。StudioはSail、Go、Nexus、Stackと並ぶ製品ファミリーの一つです
+- macOS（Apple Silicon／Intel）、Windows 10/11 x64、Windows 11 ARM64、Linux（AppImageと.deb）に対応
+- **Mstyは、ローカルAIとクラウドAIのモデルを同じ画面で動かすためのデスクトップ向けチャットアプリです。** ローカルエンジン（MLX、llama.cpp、Ollama）のセットアップ、既存のOllamaやLM Studioサーバーへの接続、自分のAPIキーによるクラウドプロバイダーの追加ができます。公式サイトは製品を**「Msty Studio」**と呼び、「プライベートAIワークスペース」、そしてMstyの5製品の一つと説明しています。
+- プライバシー（[プライバシーポリシー](https://msty.ai/privacy/)による）：CloudStackは、Msty Studioから製品テレメトリー、プロンプト、セッション内容を収集しないとしています
+- 製品ファミリー：Studio（本レビューのチャット環境）、Go（別のエージェントアプリ）、Nexus（モデルゲートウェイ）、Stack（「coming soon」表示の知識レイヤー）、Sail（企業向けワークスペース）
+- 本レビューの「Msty」はチャットアプリMsty Studioを指します。最新版は2026年12月8日公開の3.0.2です。クラウドモデルへ送ったチャットは端末の外に出て、そのプロバイダーの規約のもとで扱われます。
+- **Mstyは、[公式チェンジログ](https://docs.msty.app/getting-started/changelog)によると、2024年1月3日に最初の公開バージョン0.0.1をリリースしました。**同じ月には設定可能なチャットパラメータとチャットフォルダーが追加されました。このプロジェクトは、その後数か月で今や代名詞となった機能を次々と追加し、2025年、そして現在のMsty Studioブランディングに至るまでアップデートを続けています。
+- Studio 3.0.0（2026年11月5日）：画面を刷新
+- 画面を刷新し、Personas、Prompts、Skills、Toolbox、Knowledge Stacksの専用ページとMsty Nexus連携を追加。Enterprise利用者は2.xの継続が案内されています。
+- Studio 3.0.2（2026年12月8日）：最新版
+- 表示するMsty Nexusモデルの選択、OpenRouter経由のFLUX画像生成、会話の読み込みやモデル設定の修正が加わりました。
+- Mstyは、チェンジログとミッションステートメント以上の詳細な公開創業ストーリーを発表していません——本レビューは、CloudStackが[msty.ai/about](https://msty.ai/about)で述べている以上のことについて、特定の設計判断の理由を推測しません。上記のバージョン番号と日付は[公式チェンジログ](https://docs.msty.app/getting-started/changelog)から直接引用しています。本レビューの公開日以降にリリースされた内容については、そのページを確認してください。 Studio 3.xのリリースは[Studioの変更履歴](h
+- Mstyの機能セットは1つの考え方を中心にしています。それは、ローカルモデル、クラウドモデル、自分自身のドキュメント、再利用可能なプロンプトを、同じチャット画面に集約するということです。以下は、Mstyの公式[製品ページ](https://msty.ai/products/studio/)に基づく、各機能の実際の内容です。
+- **Prompts Library**（3.xアプリでは「Prompts」）：内蔵プロンプトに加え、自作プロンプトの作成、整理、インポートができます
+- **Real-Time Data**：Jina、Brave Search、Tavily、SearXNG、Ollamaなど自分で設定した検索プロバイダーでWeb検索を利用。無料版は使えるプロバイダーが限られ、プロバイダー側の有料アカウントが必要な場合があります
+- **Toolbox（MCPツール）**：Model Context Protocolのツールをチャットに接続し、ツールセットにまとめます。料金ページでは無料版は「制限付き」とされています
+- 議事録を行動項目にまとめるなど、同じ依頼を繰り返すなら、毎回入力せずPrompts Libraryに自作プロンプトとして保存します。内蔵プロンプトを調整して使うこともできます。
+- 会話を開いて**Add Split Chat**を選びます。新しい分割画面のモデルを選びます。送信ボタン付近の**Toggle Prompts Sync with Splits**をオンにします。プロンプトを1つ送り、回答を比べます。ある画面だけに別の質問をしたいときは同期をオフにします（[Split Chatの公式ドキュメント](https://docs.msty.ai/studio/v3/conversations/split-chat)）。
+- **Mstyは、Apple SiliconとIntel Mac向けに別々のビルドを用意し、macOS、Windows、Linuxで利用できます。** 以下の直接ダウンロードリンクは公式の[Msty Studioダウンロードページ](https://msty.ai/products/studio/)からのものです——ビルドのURLはリリースごとに変わる可能性があるため、必ずそのページで直接確認してください。
+- [.dmg（arm64）](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg（x64）](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe（x64）](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe（x64）](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage（x64）](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb（amd64）](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- ダウンロードページにはRAMやGPUの最低要件の記載がありません。必要な性能は使うローカルモデルで決まるため、モデル側の要件を確認してください。リンクはデスクトップ版Studio 3.x用で、Web版とEnterprise機能は2.xのままです。
+- **Mstyの無料版は個人の非商用利用なら$0で、仕事で使うには有料ライセンスが必要です。** Aurumで全機能が使えます。数値は[Msty料金ページ](https://msty.ai/pricing)と[利用規約](https://msty.ai/terms/)によるもので、価格は2026年12月13日時点の表示です。
+- ローカル／オンラインのチャット / Split Chats / Agent Mode / Knowledge Stacks、Crew、Prompts、Web検索（制限付き）
+- 全機能 / 仕事利用 / Studio Web / Azure・Bedrock / Shadow Personas / Turnstiles、Insights、Forge
+- SSO、ロール管理、監査ログ、共有リソース / 最低5席
+- 利用規約では、無料版は私的な非商用利用向けで、収益を生む仕事には有料ライセンスが必要です。Aurumは1人につきデスクトップ2台まで使え、購入後14日以内は全額返金と定められています。価格はMstyが米ドルで表示しているものです。
+- 個人利用は無料。Aurumは年$149または$349
+- Split ChatsとAgent Modeを含む、個人の非商用向け$0プランがほしい
+- 有償の仕事に無料で使いたい：規約上、無料版は個人利用に限られます
+- Mstyは、ローカルとクラウドのチャットを併せ持つアプリの一つです。重視する点で選びましょう。オープンソース（Jan、GPT4All、Open WebUI）、文書チャット（AnythingLLM）、ローカルモデル管理（LM Studio）です。全一覧は[ローカルLLMソフトウェアディレクトリ](/ja/directory)にあります。
+- **[Chatbox](https://chatboxai.app)** — デスクトップとモバイル向けのチャットクライアントで、クラウドプロバイダーとOllama経由のローカルモデルに対応。Msty Studioとは重点の置き方が異なります。
+- Mstyで混乱しやすいのは、製品ファミリーと無料版の範囲です。
+- 無料版に期限はありませんが、個人の非商用利用向けで、Knowledge Stacks、Crew、Web検索などは制限されます。頼る前に[機能比較表](https://msty.ai/pricing)を確認してください。
+- Mstyの規約では、報酬を得る仕事は個人利用に含まれません。ダウンロードするアプリは同じでも、収益を生む活動にはAurumかEnterpriseライセンスが必要です。
+- はい、個人の非商用利用なら無料です。無料版は$0で期限の記載はなく、一部の機能に制限があります。仕事で使うには規約上ライセンスが必要です。Aurumは1ユーザー年$149または買い切り$349です。
+- macOS 11以降（Apple Silicon／Intel）、Windows 10/11（x64）、Windows 11（ARM64）、Linux（AppImage、.deb）です（[公式ダウンロードページ](https://msty.ai/products/studio/)）。
+- いいえ、Mstyアプリはクローズドソースです。CloudStack, LLCは[GitHub](https://github.com/cloudstack-llc)でドキュメントやコミュニティ投稿プロンプトなど一部のリポジトリを公開していますが、アプリのソースコードは公開していません。
+- はい。Real-Time Dataは、自分で設定した検索プロバイダーの結果をチャットに加えます。無料版で使えるプロバイダーは限られ、一部は独自のアカウントが必要です。
+- 最初の公開版[0.0.1](https://docs.msty.app/getting-started/changelog)は2024年1月3日です。最新版は2026年12月8日公開のMsty Studio 3.0.2です（[変更履歴](https://msty.ai/resources/changelog/studio/)）。
+- 有償の仕事には使えません。規約では無料版は私的な非商用利用に限られ、収益を生む活動にはAurumかEnterpriseライセンスが必要です。
+- Mstyにモバイルアプリや端末間の同期はありますか？
+- Msty Studioはデスクトップアプリで、公式ドキュメントによるとデータは端末間で自動同期されません。別製品のMsty Goにはモバイル版があります。
+- はい。StudioのToolboxでMCPツールを接続し、ツールセットにまとめられます。料金ページでは無料版は「制限付き」です。
+- Mstyの製品ファミリー（Sail、Studio、Go、Nexus、Stack）を紹介する公式トップページ。
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Real-Time Dataの検索プロバイダー設定に関する公式ドキュメント。
+- 無料版の個人利用条件、Aurumの台数制限、返金規定。
+- Studio、Go、NexusにおけるCloudStackのデータの扱い。
+- **Msty是一款把本地模型和云端模型放在同一界面的桌面聊天应用，个人非商业使用费用为$0。** 按Msty服务条款，产生收入的工作需要付费许可：Aurum每用户每年$149或一次性$349，解锁全部功能。最新版本为2026年12月8日发布的Msty Studio 3.0.2。开发方是CloudStack, LLC，支持macOS、Windows和Linux。
+- Msty是一款支持本地模型和云端模型的桌面聊天应用。免费版供个人非商业使用，费用$0，部分功能受限。用于工作需要Aurum：每用户每年$149或一次性$349。
+- 免费版：个人使用$0；本地与云端聊天及Split Chats；部分功能受限
+- Aurum：$149/用户/年或$349一次性；工作使用必需，最多2台桌面设备
+- 最新版本：Msty Studio 3.0.2（2026年12月8日）；首版发布于2024年1月3日
+- Msty是支持本地与云端模型的桌面聊天应用，个人使用$0，工作使用需要Aurum许可（每年$149或一次性$349）。
+- Msty把本地模型工具和独立的云端聊天订阅合二为一,而不是让你在两者之间来回切换。你可以与运行在自己电脑上的模型聊天,也可以用自己的API密钥与云端模型聊天,还可以把两个模型放在一起比较回答——基础套餐供个人使用时完全免费。
+- $0免费版仅供个人非商业使用，包含Split Chats，以及功能受限的Knowledge Stacks和网页搜索
+- Aurum（$149/用户/年或$349一次性）允许商业使用并解锁全部功能，包括Studio Web以及Azure和Bedrock提供商
+- 2024年1月3日发布首版0.0.1；当前版本为Msty Studio 3.0.2（2026年12月8日）
+- 由CloudStack, LLC开发；Studio与Sail、Go、Nexus、Stack同属一个产品系列
+- 支持macOS（Apple Silicon和Intel）、Windows 10/11 x64、Windows 11 ARM64以及Linux（AppImage和.deb）
+- **Msty是一款桌面聊天应用，可在同一界面运行本地和云端AI模型。** 它可以安装本地引擎（MLX、llama.cpp、Ollama），连接已有的Ollama或LM Studio服务器，并用你自己的API密钥添加云端提供商。官网称该产品为**“Msty Studio”**，是一个“私有AI工作区”，也是Msty旗下五款产品之一。
+- 隐私（依据[隐私政策](https://msty.ai/privacy/)）：CloudStack表示不会从Msty Studio收集产品遥测数据、提示词或会话内容
+- 产品系列：Studio（本评测的聊天工作区）、Go（独立的智能体应用）、Nexus（模型网关）、Stack（标注“coming soon”的知识层）和Sail（面向公司的工作区）
+- 本文中的“Msty”指聊天应用Msty Studio。最新版本是2026年12月8日发布的3.0.2。发给云端模型的聊天内容会离开你的电脑，按该提供商的条款处理。
+- **根据[官方更新日志](https://docs.msty.app/getting-started/changelog),Msty于2024年1月3日发布了首个公开版本0.0.1**,并在当月加入了可配置的聊天参数和聊天文件夹。此后几个月里,该项目迅速添加了如今标志性的功能,并在2025年及之后持续更新,延续到目前的Msty Studio品牌。
+- Studio 3.0.0（2026年11月5日）：界面重新设计
+- 重新设计界面，为Personas、Prompts、Skills、Toolbox和Knowledge Stacks提供独立页面，并集成Msty Nexus。厂商要求企业版客户继续使用2.x。
+- Studio 3.0.2（2026年12月8日）：当前版本
+- 可选择显示哪些Msty Nexus模型，支持通过OpenRouter生成FLUX图像，并修复了对话加载和模型设置问题。
+- 除更新日志和使命声明外,Msty尚未公开发布详细的创立历程叙述——除CloudStack在[msty.ai/about](https://msty.ai/about)上所声明的内容外,本评测不对具体设计决策的原因进行推测。以上版本号和日期直接来自[官方更新日志](https://docs.msty.app/getting-started/changelog);本评测发布日期之后发布的任何内容,请查阅该页面获取最新信息。 Studio 3.x版本见[Studio更新日志](https://msty.ai/resources/changelog/studio/)。
+- Msty的功能集围绕一个核心理念:把本地模型、云端模型、你自己的文档和可复用的提示词全都放进同一个聊天界面。以下是Msty自己的[产品页面](https://msty.ai/products/studio/)对各项命名功能的具体说明。
+- **Prompts Library**（3.x应用中称“Prompts”）：内置提示词，并可创建、整理和导入自己的提示词
+- **Real-Time Data**：通过你配置的搜索提供商（如Jina、Brave Search、Tavily、SearXNG或Ollama）为回答加入网页搜索；免费版可选提供商有限，部分提供商需要单独的付费账户
+- **Toolbox（MCP工具）**：把Model Context Protocol工具接入聊天并组合为工具集；价格页标注免费版功能受限
+- 如果你经常提出同类请求，比如把会议记录整理成行动项，可以在Prompts Library中保存为自定义提示词，不必每次重写，也可以基于内置提示词修改。
+- 打开一个对话，选择**Add Split Chat**。为新分栏选择模型。在发送控件旁开启**Toggle Prompts Sync with Splits**。发送一个提示词并比较回答。若想单独向某个分栏提问，关闭其同步即可（见[Split Chat官方文档](https://docs.msty.ai/studio/v3/conversations/split-chat)）。
+- **Msty可在macOS、Windows和Linux上使用**,并为Apple Silicon和Intel版Mac提供独立的安装包。以下直接下载链接来自官方的[Msty Studio下载页面](https://msty.ai/products/studio/)——由于安装包的链接可能随版本更新而变化,请始终以该页面为准进行核实。
+- [.dmg（arm64）](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg（x64）](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe（x64）](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe（x64）](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage（x64）](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb（amd64）](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- 下载页面没有列出最低内存或显卡要求；实际需求取决于你运行的本地模型，请查看该模型的要求。以上链接为桌面版Studio 3.x；网页版和企业版功能仍在2.x。
+- **Msty免费版供个人非商业使用，费用$0；用于工作需要付费许可。** Aurum解锁全部功能。数据来自[Msty价格页](https://msty.ai/pricing)和[服务条款](https://msty.ai/terms/)，价格以2026年12月13日页面所列为准。
+- 本地与在线聊天 / Split Chats / Agent Mode / Knowledge Stacks、Crew、Prompts、网页搜索（受限）
+- 全部功能 / 工作使用 / Studio Web / Azure与Bedrock / Shadow Personas / Turnstiles、Insights、Forge
+- SSO、角色权限、审计日志、共享资源 / 至少5个席位
+- 按Msty条款，免费版仅供私人非商业使用，产生收入的工作需要付费许可。Aurum许可供一人使用，最多2台桌面设备，条款规定购买后14天内可全额退款。价格为Msty标示的美元价格。
+- 你想要一个供个人非商业使用、包含Split Chats和Agent Mode的$0版本
+- 你想在有偿工作中免费使用：条款规定免费版仅限个人使用
+- Msty是同时支持本地与云端聊天的应用之一。按最看重的点选择：开源代码（Jan、GPT4All、Open WebUI）、文档问答（AnythingLLM）或本地模型管理（LM Studio）。完整清单见[本地LLM软件目录](/zh/directory)。
+- **[Chatbox](https://chatboxai.app)** — 支持桌面和移动端的聊天客户端，可用云端提供商以及经Ollama运行的本地模型，功能侧重点与Msty Studio不同。
+- 关于Msty的困惑多来自其产品系列以及免费版的适用范围。
+- 免费版没有时间限制，但仅供个人非商业使用，Knowledge Stacks、Crew和网页搜索等功能在其中受限。依赖某项功能前，请先查看[功能对照表](https://msty.ai/pricing)。
+- Msty条款不把有报酬的工作视为个人使用。即使下载的是同一个应用，产生收入的活动也需要Aurum或企业版许可。
+- 是的，限个人非商业使用：免费版费用$0，未注明时间限制，部分功能受限。按Msty条款，工作使用需要许可。Aurum每用户每年$149或每用户一次性$349。
+- macOS 11及以上（Apple Silicon和Intel）、Windows 10/11（x64）、Windows 11（ARM64）和Linux（AppImage和.deb），见[官方下载页](https://msty.ai/products/studio/)。
+- 不是，Msty应用为闭源软件。CloudStack, LLC在[GitHub](https://github.com/cloudstack-llc)上公开了部分仓库，如文档和社区提示词，但不包括应用源代码。
+- 支持。Real-Time Data通过你配置的提供商把网页搜索结果加入聊天。免费版可用的搜索提供商有限，部分需要自己的账户。
+- 首个公开版本[0.0.1](https://docs.msty.app/getting-started/changelog)发布于2024年1月3日。当前版本为2026年12月8日发布的Msty Studio 3.0.2（见[更新日志](https://msty.ai/resources/changelog/studio/)）。
+- 有偿工作不可以。Msty条款规定免费版仅供私人非商业使用，产生收入的活动需要Aurum或企业版许可。
+- Msty Studio是桌面应用，官方文档说明数据不会在设备间自动同步。独立产品Msty Go提供移动端配套应用。
+- 支持。Studio的Toolbox可接入MCP工具并组合为工具集；价格页标注免费版功能受限。
+- 官网首页，介绍Msty产品系列（Sail、Studio、Go、Nexus、Stack）。
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- 关于配置Real-Time Data搜索提供商的官方文档。
+- 免费版个人使用条件、Aurum设备限制和退款政策。
+- CloudStack在Studio、Go和Nexus中的数据处理方式。
+- **O Msty é um app de chat para desktop que reúne modelos locais e na nuvem em uma só interface, com um plano de $0 para uso pessoal e não comercial.** Pelos termos do Msty, trabalho que gera receita exige licença paga: o Aurum custa $149 por usuário ao ano ou $349 em pagamento único e libera todos o
+- O Msty é um app de chat para desktop com modelos locais e na nuvem. O plano gratuito custa $0 para uso pessoal e não comercial e limita alguns recursos. Para trabalhar é preciso o Aurum: $149 por usuário ao ano ou $349 em pagamento único.
+- Plano gratuito: $0 para uso pessoal; chat local e na nuvem e Split Chats; alguns recursos limitados
+- Aurum: $149/usuário/ano ou $349/usuário único; necessário para trabalho, até 2 computadores
+- Versão mais recente: Msty Studio 3.0.2 (8 de dezembro de 2026); primeira versão em 3 de janeiro de 2024
+- Alternativas ao Msty: outros apps de chat local
+- O Msty é um app de chat para desktop com modelos locais e na nuvem que custa $0 no uso pessoal, enquanto o uso profissional exige licença Aurum ($149/ano ou $349 em pagamento único).
+- Em vez de alternar entre uma ferramenta de modelo local e uma assinatura de chat na nuvem separada, o Msty coloca as duas em um só app. Você pode conversar com um modelo rodando no seu próprio computador, conversar com um modelo na nuvem usando sua própria chave de API, ou colocar dois modelos lado 
+- O plano de $0 é para uso pessoal e não comercial; inclui Split Chats e versões limitadas de Knowledge Stacks e da busca na web
+- O Aurum ($149/usuário/ano ou $349 único) permite uso comercial e libera tudo, incluindo Studio Web e os provedores Azure e Bedrock
+- Lançado em 3 de janeiro de 2024 como versão 0.0.1; a versão atual é o Msty Studio 3.0.2 (8 de dezembro de 2026)
+- Criado pela CloudStack, LLC; o Studio faz parte de uma família com Sail, Go, Nexus e Stack
+- Roda em macOS (Apple Silicon e Intel), Windows 10/11 x64, Windows 11 ARM64 e Linux (AppImage e .deb)
+- **O Msty é um aplicativo de chat para desktop criado para rodar modelos de IA locais e na nuvem na mesma interface.** Ele pode instalar motores locais (MLX, llama.cpp, Ollama), conectar-se a um servidor Ollama ou LM Studio existente e adicionar provedores na nuvem com suas chaves de API. O site da e
+- Privacidade, segundo a [política de privacidade](https://msty.ai/privacy/): a CloudStack afirma não coletar telemetria, prompts nem conteúdo de sessão do Msty Studio
+- Família de produtos: Studio (o espaço de chat desta análise), Go (um app de agentes separado), Nexus (um gateway de modelos), Stack (uma camada de conhecimento marcada como "coming soon") e Sail (um espaço de trabalho para empresas)
+- Quando esta análise diz "Msty", refere-se ao app de chat Msty Studio. A versão mais recente é a 3.0.2, de 8 de dezembro de 2026. Um chat enviado a um modelo na nuvem sai do seu computador e vai para esse provedor, sob os termos dele.
+- **O Msty lançou sua primeira versão pública, 0.0.1, em 3 de janeiro de 2024** e adicionou no mesmo mês parâmetros de chat configuráveis e pastas de conversas, segundo o [changelog oficial](https://docs.msty.app/getting-started/changelog). O projeto adicionou seus recursos hoje característicos em ráp
+- Studio 3.0.0, 5 de novembro de 2026: interface redesenhada
+- Interface redesenhada, páginas próprias para Personas, Prompts, Skills, Toolbox e Knowledge Stacks e integração com o Msty Nexus. A empresa pede que clientes Enterprise continuem no 2.x.
+- Studio 3.0.2, 8 de dezembro de 2026: versão atual
+- Permite escolher quais modelos do Msty Nexus aparecem, adiciona geração de imagens FLUX via OpenRouter e corrige o carregamento de conversas e ajustes de modelos.
+- O Msty não publicou uma narrativa de fundação pública detalhada além do seu changelog e declaração de missão — esta review não especula sobre por que decisões de design específicas foram tomadas, além do que a CloudStack declara em [msty.ai/about](https://msty.ai/about). Os números de versão e datas
+- O conjunto de recursos do Msty gira em torno de uma ideia: colocar modelos locais, modelos na nuvem, seus próprios documentos e prompts reutilizáveis na mesma superfície de chat. Veja o que cada recurso nomeado realmente faz, segundo a própria [página de produto](https://msty.ai/products/studio/) do
+- **Prompts Library** ("Prompts" no app 3.x): prompts incluídos, além de criar, organizar e importar os seus
+- **Real-Time Data**: respostas com busca na web por um provedor que você configura, como Jina, Brave Search, Tavily, SearXNG ou Ollama; o plano gratuito oferece uma seleção limitada, e alguns provedores exigem conta paga própria
+- **Toolbox (ferramentas MCP)**: conecta ferramentas Model Context Protocol aos chats e as agrupa em conjuntos; a página de preços marca isso como limitado no plano gratuito
+- Se você repete o mesmo tipo de pedido, como transformar anotações de reunião em tarefas, salve-o como prompt próprio na Prompts Library em vez de digitar de novo. Também dá para partir de um prompt incluído.
+- Configurar um Split Chat em quatro passos
+- Abra uma conversa e escolha **Add Split Chat**. Selecione o modelo do novo painel. Ative **Toggle Prompts Sync with Splits** perto dos controles de envio. Envie um prompt e compare as respostas. Desative a sincronização de um painel para perguntar algo à parte, conforme a [documentação do Split Chat
+- **O Msty está disponível para macOS, Windows e Linux**, com builds separadas para Macs com Apple Silicon e Intel. Os links de download diretos abaixo vêm da página oficial de [download do Msty Studio](https://msty.ai/products/studio/) — sempre confira diretamente nessa página, já que as URLs das bui
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- A página de download não informa RAM nem GPU mínimas; a necessidade depende do modelo local, então confira os requisitos dele. Estes links são do Studio 3.x para desktop; o app web e os recursos Enterprise continuam no 2.x.
+- **O plano gratuito do Msty custa $0 para uso pessoal e não comercial; para trabalhar é preciso licença paga.** O Aurum libera todos os recursos. Os dados vêm da [página de preços do Msty](https://msty.ai/pricing) e dos [termos](https://msty.ai/terms/), preços listados em 13 de dezembro de 2026.
+- Chat local e online / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, web (limitados)
+- Tudo / uso profissional / Studio Web / Azure, Bedrock / Shadow Personas / Turnstiles, Insights, Forge
+- Todos os recursos Aurum e atualizações vitalícias
+- Sob consulta ("Talk to us")
+- SSO, funções, log de auditoria, recursos compartilhados / mínimo 5 licenças
+- Pelos termos do Msty, o plano gratuito é para uso privado e não comercial, e trabalho que gera receita exige licença. Uma licença Aurum cobre até 2 computadores de uma pessoa, e os termos preveem reembolso integral por 14 dias. O Msty lista os preços em dólares americanos.
+- Grátis no pessoal; Aurum $149/ano ou $349 único
+- Beta grátis; planos para equipes previstos
+- Nenhum app móvel informado
+- Companheiro móvel para acompanhar e aprovar
+- Você quer um plano de $0 para uso privado e não comercial que já inclua Split Chats e Agent Mode
+- Você quer usá-lo de graça em trabalho remunerado: os termos limitam o plano gratuito ao uso pessoal
+- Alternativas ao Msty: outros apps de chat local
+- O Msty é um entre vários apps que combinam chat local e na nuvem. Escolha pelo que mais importa: código aberto (Jan, GPT4All, Open WebUI), chat com documentos (AnythingLLM) ou gestão de modelos locais (LM Studio). O [diretório de software de LLM local](/pt/directory) mostra o catálogo completo.
+- **[Chatbox](https://chatboxai.app)** — um cliente de chat para desktop e celular, com provedores na nuvem e modelos locais via Ollama, com um foco diferente do Msty Studio.
+- A maior parte da confusão sobre o Msty vem da família de produtos e do que o plano gratuito cobre.
+- O plano gratuito não tem prazo, mas é para uso pessoal e não comercial, e recursos como Knowledge Stacks, Crew e busca na web são limitados nele. Confira a [tabela de recursos](https://msty.ai/pricing) antes de depender de um.
+- Erro 3: usar o plano gratuito em trabalho remunerado
+- Os termos do Msty não consideram trabalho pago como uso pessoal. Para atividades que geram receita é preciso Aurum ou licença Enterprise, mesmo que o download seja o mesmo.
+- Sim, para uso pessoal e não comercial: o plano gratuito custa $0 sem prazo informado e limita alguns recursos. Para trabalhar, os termos do Msty exigem licença. O Aurum custa $149 por usuário ao ano ou $349 por usuário em pagamento único.
+- macOS 11+ (Apple Silicon e Intel), Windows 10/11 (x64), Windows 11 (ARM64) e Linux (AppImage e .deb), segundo a [página oficial de download](https://msty.ai/products/studio/).
+- Não, o aplicativo Msty é de código fechado. A CloudStack, LLC publica no [GitHub](https://github.com/cloudstack-llc) alguns repositórios, como documentação e prompts da comunidade, mas não o código-fonte do aplicativo.
+- Sim. O Real-Time Data adiciona resultados de busca na web a um chat por um provedor que você configura. O plano gratuito oferece uma seleção limitada de provedores, e alguns exigem conta própria.
+- A primeira versão pública, [0.0.1](https://docs.msty.app/getting-started/changelog), saiu em 3 de janeiro de 2024. A atual é o Msty Studio 3.0.2, de 8 de dezembro de 2026, segundo o [histórico de versões](https://msty.ai/resources/changelog/studio/).
+- Posso usar a versão gratuita do Msty no trabalho?
+- Não em trabalho remunerado. Os termos do Msty restringem o plano gratuito ao uso privado e não comercial e exigem licença Aurum ou Enterprise para atividades que geram receita.
+- O Msty tem app para celular ou sincronização entre dispositivos?
+- O Msty Studio é um app de desktop, e a documentação diz que os dados não são sincronizados automaticamente entre dispositivos. O Msty Go, produto separado, oferece um companheiro móvel.
+- O Msty oferece suporte a ferramentas MCP?
+- Sim. A Toolbox do Studio conecta ferramentas MCP e as agrupa em conjuntos; a página de preços marca isso como limitado no plano gratuito.
+- Página inicial da empresa, com a família de produtos Msty (Sail, Studio, Go, Nexus, Stack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- Notas de versão oficiais do Msty Studio.
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Documentação oficial sobre a configuração de provedores de busca do Real-Time Data.
+- Plano gratuito para uso pessoal, limite de dispositivos do Aurum e reembolso.
+- Como a CloudStack trata dados no Studio, Go e Nexus.
+- **Msty تطبيق دردشة لسطح المكتب يجمع النماذج المحلية والسحابية في واجهة واحدة، وتكلفته $0 للاستخدام الشخصي غير التجاري.** تشترط شروط Msty ترخيصاً مدفوعاً للعمل الذي يحقق دخلاً: تكلف Aurum ‏$149 للمستخدم سنوياً أو $349 دفعة واحدة وتفتح كل الميزات. أحدث إصدار هو Msty Studio 3.0.2 بتاريخ 8 ديسمبر 2026. 
+- Msty تطبيق دردشة لسطح المكتب للنماذج المحلية والسحابية. الباقة المجانية تكلف $0 للاستخدام الشخصي غير التجاري وتقيد بعض الميزات. للعمل تحتاج إلى Aurum: ‏$149 للمستخدم سنوياً أو $349 دفعة واحدة.
+- الباقة المجانية: $0 للاستخدام الشخصي؛ دردشة محلية وسحابية وSplit Chats؛ بعض الميزات مقيدة
+- Aurum: ‏$149 للمستخدم سنوياً أو $349 دفعة واحدة؛ لازمة للعمل، حتى جهازين مكتبيين
+- أحدث إصدار: Msty Studio 3.0.2 (8 ديسمبر 2026)؛ أول إصدار في 3 يناير 2024
+- بدائل Msty: تطبيقات دردشة محلية أخرى
+- Msty تطبيق دردشة للنماذج المحلية والسحابية تكلفته $0 للاستخدام الشخصي، بينما يتطلب العمل ترخيص Aurum (‏$149 سنوياً أو $349 دفعة واحدة).
+- بدلًا من التنقل بين أداة نماذج محلية واشتراك محادثة سحابية منفصل، يضع Msty كليهما في تطبيق واحد. يمكنك المحادثة مع نموذج يعمل على جهازك، أو المحادثة مع نموذج سحابي بمفتاح واجهة برمجة التطبيقات الخاص بك، أو وضع نموذجين جنبًا إلى جنب لمقارنة إجاباتهما — كل ذلك مجانًا للاستخدام الشخصي في الفئة الأساسية
+- باقة $0 للاستخدام الشخصي غير التجاري؛ تشمل Split Chats ونسخاً مقيدة من Knowledge Stacks والبحث على الويب
+- تسمح Aurum (‏$149 سنوياً أو $349 دفعة واحدة) بالاستخدام التجاري وتفتح كل الميزات، ومنها Studio Web ومزودا Azure وBedrock
+- صدر أول مرة في 3 يناير 2024 بالإصدار 0.0.1؛ الإصدار الحالي Msty Studio 3.0.2 (8 ديسمبر 2026)
+- تطوره CloudStack, LLC؛ وStudio جزء من عائلة تضم Sail وGo وNexus وStack
+- يعمل على macOS (Apple Silicon وIntel) وWindows 10/11 x64 وWindows 11 ARM64 وLinux (AppImage و.deb)
+- **Msty تطبيق دردشة لسطح المكتب مصمم لتشغيل نماذج الذكاء الاصطناعي المحلية والسحابية من الواجهة نفسها.** يمكنه تثبيت محركات محلية (MLX وllama.cpp وOllama) والاتصال بخادم Ollama أو LM Studio قائم وإضافة مزودين سحابيين بمفاتيح API الخاصة بك. يسمي موقع الشركة المنتج **"Msty Studio"**، وهو "مساحة عمل ذكا
+- الخصوصية وفق [سياسة الخصوصية](https://msty.ai/privacy/): تقول CloudStack إنها لا تجمع من Msty Studio بيانات القياس عن بعد أو المطالبات أو محتوى الجلسات
+- عائلة المنتجات: Studio (مساحة الدردشة موضوع المراجعة) وGo (تطبيق وكلاء منفصل) وNexus (بوابة نماذج) وStack (طبقة معرفة موسومة "coming soon") وSail (مساحة عمل للشركات)
+- يقصد بـ"Msty" في هذه المراجعة تطبيق الدردشة Msty Studio. أحدث إصدار هو 3.0.2 بتاريخ 8 ديسمبر 2026. الدردشة المرسلة إلى نموذج سحابي تغادر جهازك إلى ذلك المزود وفق شروطه.
+- **أصدر Msty أول نسخة عامة له، 0.0.1، في 3 يناير 2024**، وأضاف في الشهر نفسه معلمات محادثة قابلة للضبط ومجلدات للمحادثات، وفقًا لـ[سجل التغييرات الرسمي](https://docs.msty.app/getting-started/changelog). أضاف المشروع ميزاته المميزة الحالية بسرعة خلال الأشهر التالية، ثم واصل إصدار التحديثات خلال 2025 و
+- Studio 3.0.0، 5 نوفمبر 2026: واجهة معاد تصميمها
+- واجهة جديدة وصفحات مخصصة لـ Personas وPrompts وSkills وToolbox وKnowledge Stacks وتكامل مع Msty Nexus. تطلب الشركة من عملاء Enterprise البقاء على 2.x.
+- Studio 3.0.2، 8 ديسمبر 2026: الإصدار الحالي
+- يتيح اختيار نماذج Msty Nexus الظاهرة، ويضيف توليد صور FLUX عبر OpenRouter، ويصلح تحميل المحادثات وإعدادات النماذج.
+- لم تنشر Msty سردًا تفصيليًا عامًا لقصة تأسيسها يتجاوز سجل التغييرات وبيان مهمتها — لا تفترض هذه المراجعة أسباب قرارات تصميم محددة تتجاوز ما تذكره CloudStack على [msty.ai/about](https://msty.ai/about). أرقام الإصدارات والتواريخ أعلاه مأخوذة مباشرة من [سجل التغييرات الرسمي](https://docs.msty.app/getti
+- تتمحور مجموعة ميزات Msty حول فكرة واحدة: وضع النماذج المحلية والسحابية ومستنداتك الخاصة والموجّهات القابلة لإعادة الاستخدام في مساحة محادثة واحدة. إليك ما تفعله كل ميزة مسمّاة فعليًا، بحسب [صفحة المنتج](https://msty.ai/products/studio/) الخاصة بـ Msty.
+- **Prompts Library** (باسم "Prompts" في تطبيق 3.x): مطالبات مدمجة، مع إنشاء مطالباتك وتنظيمها واستيرادها
+- **Real-Time Data**: إجابات مدعومة ببحث الويب عبر مزود تضبطه، مثل Jina أو Brave Search أو Tavily أو SearXNG أو Ollama؛ تقدم الباقة المجانية مجموعة محدودة، ويتطلب بعض المزودين حساباً مدفوعاً خاصاً
+- **Toolbox (أدوات MCP)**: يربط أدوات Model Context Protocol بالمحادثات ويجمعها في مجموعات؛ وتشير صفحة الأسعار إلى أنها مقيدة في الباقة المجانية
+- إذا كنت تكرر الطلب نفسه، مثل تحويل ملاحظات الاجتماع إلى مهام، فاحفظه مطالبةً مخصصة في Prompts Library بدلاً من كتابته من جديد. يمكنك أيضاً تعديل مطالبة مدمجة.
+- إعداد Split Chat في أربع خطوات
+- افتح محادثة واختر **Add Split Chat**. حدد نموذج القسم الجديد. فعّل **Toggle Prompts Sync with Splits** بجوار أزرار الإرسال. أرسل مطالبة واحدة وقارن الإجابات. أوقف المزامنة لقسم ما إذا أردت سؤاله على حدة، وفق [وثائق Split Chat](https://docs.msty.ai/studio/v3/conversations/split-chat).
+- **Msty متاح على macOS وWindows وLinux**، ببناءات منفصلة لأجهزة Mac بشرائح Apple Silicon وIntel. روابط التنزيل المباشرة أدناه مأخوذة من [صفحة تنزيل Msty Studio](https://msty.ai/products/studio/) الرسمية — تحقق دائمًا من تلك الصفحة مباشرة، لأن روابط البناء قد تتغير بين الإصدارات.
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- لا تذكر صفحة التنزيل حداً أدنى للذاكرة أو المعالج الرسومي؛ فالمتطلبات تتوقف على النموذج المحلي، فتحقق من متطلباته. هذه الروابط لنسخة سطح المكتب Studio 3.x؛ أما تطبيق الويب وميزات Enterprise فما زالت على 2.x.
+- **تكلف الباقة المجانية من Msty ‏$0 للاستخدام الشخصي غير التجاري؛ والعمل يتطلب ترخيصاً مدفوعاً.** تفتح Aurum كل الميزات. البيانات من [صفحة أسعار Msty](https://msty.ai/pricing) و[الشروط](https://msty.ai/terms/)، والأسعار كما وردت في 13 ديسمبر 2026.
+- دردشة محلية وسحابية / Split Chats / Agent Mode / Knowledge Stacks وCrew وPrompts والويب (مقيدة)
+- كل الميزات / العمل / Studio Web / Azure وBedrock / Shadow Personas / Turnstiles وInsights وForge
+- كل ميزات Aurum وتحديثات مدى الحياة
+- SSO وإدارة الأدوار وسجل التدقيق وموارد مشتركة / 5 مقاعد على الأقل
+- وفق شروط Msty، الباقة المجانية للاستخدام الخاص غير التجاري، والعمل الذي يحقق دخلاً يتطلب ترخيصاً. يغطي ترخيص Aurum حتى جهازين مكتبيين لشخص واحد، وتنص الشروط على استرداد كامل خلال 14 يوماً. تعرض Msty الأسعار بالدولار الأمريكي.
+- مجاني شخصياً؛ Aurum ‏$149 سنوياً أو $349 مرة
+- تجريبي مجاني؛ خطط الفرق مزمعة
+- تطبيق مرافق للمتابعة والموافقة
+- تريد باقة $0 للاستخدام الخاص غير التجاري تشمل Split Chats وAgent Mode
+- تريد استخدامه مجاناً في عمل مأجور: تقصر الشروط الباقة المجانية على الاستخدام الشخصي
+- بدائل Msty: تطبيقات دردشة محلية أخرى
+- Msty أحد عدة تطبيقات تجمع الدردشة المحلية والسحابية. اختر وفق أولويتك: شفرة مفتوحة المصدر (Jan وGPT4All وOpen WebUI)، أو الدردشة مع المستندات (AnythingLLM)، أو إدارة النماذج المحلية (LM Studio). القائمة الكاملة في [دليل برامج LLM المحلية](/ar/directory).
+- **[Chatbox](https://chatboxai.app)** — عميل دردشة لسطح المكتب والجوال يدعم المزودين السحابيين والنماذج المحلية عبر Ollama، بتركيز مختلف عن Msty Studio.
+- معظم الالتباس حول Msty سببه عائلة المنتجات ونطاق الباقة المجانية.
+- لا حد زمني للباقة المجانية، لكنها للاستخدام الشخصي غير التجاري، وميزات مثل Knowledge Stacks وCrew والبحث على الويب مقيدة فيها. راجع [جدول الميزات](https://msty.ai/pricing) قبل الاعتماد على إحداها.
+- الخطأ 3: استخدام الباقة المجانية في عمل مأجور
+- لا تعد شروط Msty العمل المأجور استخداماً شخصياً. الأنشطة التي تحقق دخلاً تحتاج إلى Aurum أو ترخيص Enterprise، وإن كان التطبيق المنزَّل هو نفسه.
+- نعم للاستخدام الشخصي غير التجاري: تكلف الباقة المجانية $0 دون حد زمني معلن وتقيد بعض الميزات. وتشترط شروط Msty ترخيصاً للعمل. تكلف Aurum ‏$149 للمستخدم سنوياً أو $349 للمستخدم دفعة واحدة.
+- macOS 11 فأحدث (Apple Silicon وIntel) وWindows 10/11 (x64) وWindows 11 (ARM64) وLinux (AppImage و.deb)، وفق [صفحة التنزيل الرسمية](https://msty.ai/products/studio/).
+- لا، تطبيق Msty مغلق المصدر. تنشر CloudStack, LLC على [GitHub](https://github.com/cloudstack-llc) بعض المستودعات، مثل الوثائق ومطالبات المجتمع، لكن ليس الشفرة المصدرية للتطبيق.
+- نعم. تضيف Real-Time Data نتائج بحث الويب إلى المحادثة عبر مزود تضبطه. تقدم الباقة المجانية مجموعة محدودة من مزودي البحث، ويتطلب بعضهم حساباً خاصاً.
+- صدر أول إصدار عام [0.0.1](https://docs.msty.app/getting-started/changelog) في 3 يناير 2024. الإصدار الحالي Msty Studio 3.0.2 بتاريخ 8 ديسمبر 2026، وفق [سجل التغييرات](https://msty.ai/resources/changelog/studio/).
+- هل يمكنني استخدام نسخة Msty المجانية في العمل؟
+- ليس في عمل مأجور. تقصر شروط Msty الباقة المجانية على الاستخدام الخاص غير التجاري، وتشترط ترخيص Aurum أو Enterprise للأنشطة التي تحقق دخلاً.
+- هل لدى Msty تطبيق جوال أو مزامنة بين الأجهزة؟
+- Msty Studio تطبيق سطح مكتب، وتذكر وثائقه أن البيانات لا تتزامن تلقائياً بين الأجهزة. أما Msty Go، وهو منتج منفصل، فله تطبيق جوال مرافق.
+- نعم. يربط Toolbox في Studio أدوات MCP ويجمعها في مجموعات؛ وتشير صفحة الأسعار إلى أنها مقيدة في الباقة المجانية.
+- الصفحة الرئيسية للشركة، وتعرض عائلة منتجات Msty ‏(Sail وStudio وGo وNexus وStack).
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- ملاحظات الإصدار الرسمية لـ Msty Studio.
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- الوثائق الرسمية لضبط مزودي البحث في Real-Time Data.
+- شروط الباقة المجانية للاستخدام الشخصي وحد أجهزة Aurum وسياسة الاسترداد.
+- كيف تتعامل CloudStack مع البيانات في Studio وGo وNexus.
+- **Msty는 로컬 모델과 클라우드 모델을 한 화면에서 사용하는 데스크톱 채팅 앱이며, 개인의 비상업적 사용은 $0입니다.** Msty 이용약관에 따르면 수익이 발생하는 업무에는 유료 라이선스가 필요합니다. Aurum은 사용자당 연 $149 또는 1회 $349이며 모든 기능을 엽니다. 최신 버전은 2026년 12월 8일에 나온 Msty Studio 3.0.2입니다. CloudStack, LLC가 개발하며 macOS, Windows, Linux를 지원합니다.
+- Msty는 로컬 모델과 클라우드 모델을 지원하는 데스크톱 채팅 앱입니다. 무료 요금제는 개인의 비상업적 사용 시 $0이며 일부 기능이 제한됩니다. 업무에는 Aurum(연 $149 또는 1회 $349)이 필요합니다.
+- 무료: 개인 사용 $0, 로컬·클라우드 채팅과 Split Chats, 일부 기능 제한
+- Aurum: 사용자당 연 $149 또는 1회 $349, 업무 사용에 필요, 데스크톱 2대까지
+- 최신 버전: Msty Studio 3.0.2(2026년 12월 8일), 첫 버전은 2024년 1월 3일
+- Msty는 로컬·클라우드 모델용 데스크톱 채팅 앱으로, 개인 사용은 $0이고 업무 사용에는 Aurum 라이선스(연 $149 또는 1회 $349)가 필요합니다.
+- 로컬 모델 도구와 별도의 클라우드 채팅 구독 서비스를 오가는 대신, Msty는 두 가지를 하나의 앱에 담습니다. 자신의 컴퓨터에서 실행되는 모델과 대화하거나, 자신의 API 키로 클라우드 모델과 대화하거나, 두 모델을 나란히 놓고 답변을 비교할 수 있으며 이 모든 것이 개인 사용 시 기본 요금제에서 무료입니다.
+- $0 무료 요금제는 개인의 비상업적 사용용이며 Split Chats와 제한된 Knowledge Stacks, 웹 검색을 포함합니다
+- Aurum(연 $149 또는 1회 $349)은 상업적 사용을 허용하고 Studio Web, Azure·Bedrock 제공자를 포함한 모든 기능을 엽니다
+- 2024년 1월 3일 0.0.1 버전으로 출시되었고, 현재는 Msty Studio 3.0.2(2026년 12월 8일)입니다
+- CloudStack, LLC가 개발하며 Studio는 Sail, Go, Nexus, Stack과 함께 제품군을 이룹니다
+- macOS(Apple Silicon·Intel), Windows 10/11 x64, Windows 11 ARM64, Linux(AppImage·.deb)를 지원합니다
+- **Msty는 로컬 AI 모델과 클라우드 AI 모델을 같은 화면에서 실행하도록 만든 데스크톱 채팅 애플리케이션입니다.** 로컬 엔진(MLX, llama.cpp, Ollama)을 설치하고, 기존 Ollama나 LM Studio 서버에 연결하며, 본인의 API 키로 클라우드 제공자를 추가할 수 있습니다. 회사 웹사이트는 제품을 **"Msty Studio"**라고 부르며, "비공개 AI 작업 공간"이자 Msty의 다섯 제품 중 하나로 소개합니다.
+- 개인정보 보호([개인정보처리방침](https://msty.ai/privacy/) 기준): CloudStack은 Msty Studio에서 제품 텔레메트리, 프롬프트, 세션 내용을 수집하지 않는다고 밝힙니다
+- 제품군: Studio(이 리뷰의 채팅 작업 공간), Go(별도의 에이전트 앱), Nexus(모델 게이트웨이), Stack("coming soon"으로 표시된 지식 계층), Sail(기업용 작업 공간)
+- 이 리뷰에서 "Msty"는 채팅 앱 Msty Studio를 뜻합니다. 최신 버전은 2026년 12월 8일에 나온 3.0.2입니다. 클라우드 모델로 보낸 대화는 컴퓨터를 벗어나 해당 제공자의 약관에 따라 처리됩니다.
+- **Msty는 [공식 변경 로그](https://docs.msty.app/getting-started/changelog)에 따르면 2024년 1월 3일에 첫 공개 버전 0.0.1을 출시했고, 같은 달에 설정 가능한 채팅 매개변수와 채팅 폴더를 추가했습니다.** 이 프로젝트는 이후 몇 달간 오늘날 대표 기능들을 빠르게 추가했고, 2025년을 거쳐 현재의 Msty Studio 브랜딩에 이르기까지 계속 업데이트를 배포해 왔습니다.
+- Studio 3.0.0(2026년 11월 5일): 화면 개편
+- 화면을 새로 설계하고 Personas, Prompts, Skills, Toolbox, Knowledge Stacks 전용 페이지와 Msty Nexus 연동을 추가했습니다. 회사는 기업 고객에게 2.x를 계속 쓰라고 안내합니다.
+- Studio 3.0.2(2026년 12월 8일): 현재 버전
+- 표시할 Msty Nexus 모델 선택, OpenRouter를 통한 FLUX 이미지 생성, 대화 로딩과 모델 설정 관련 수정이 추가되었습니다.
+- Msty는 변경 로그와 미션 선언 외에 구체적인 공개 창립 스토리를 발표하지 않았습니다 — 이 리뷰는 CloudStack이 [msty.ai/about](https://msty.ai/about)에서 밝힌 내용 이상으로 특정 설계 결정이 내려진 이유를 추측하지 않습니다. 위의 버전 번호와 날짜는 [공식 변경 로그](https://docs.msty.app/getting-started/changelog)에서 직접 가져온 것입니다; 이 리뷰의 발행일 이후에 출시된 내용은 해당 페이지에서 확인하십시오. Studio 3.x 릴리스는 [Studi
+- Msty의 기능 구성은 한 가지 아이디어를 중심으로 합니다: 로컬 모델, 클라우드 모델, 사용자 자신의 문서, 재사용 가능한 프롬프트를 같은 채팅 화면에 담는 것입니다. Msty의 [제품 페이지](https://msty.ai/products/studio/)에 따르면 각 기능이 실제로 하는 일은 다음과 같습니다.
+- **Prompts Library**(3.x 앱의 "Prompts"): 기본 제공 프롬프트와 직접 만들고 정리하고 가져오는 기능
+- **Real-Time Data**: Jina, Brave Search, Tavily, SearXNG, Ollama 등 직접 설정한 검색 제공자로 웹 검색 결과를 활용합니다. 무료 요금제는 선택 가능한 제공자가 제한되며, 일부 제공자는 별도의 유료 계정이 필요합니다
+- **Toolbox(MCP 도구)**: Model Context Protocol 도구를 채팅에 연결하고 도구 모음으로 묶습니다. 요금 페이지는 무료 요금제에서 제한된다고 표시합니다
+- 회의 메모를 실행 항목으로 정리하는 것처럼 같은 요청을 자주 한다면, 매번 다시 입력하지 말고 Prompts Library에 사용자 프롬프트로 저장하세요. 기본 프롬프트를 고쳐 써도 됩니다.
+- 대화를 열고 **Add Split Chat**을 선택합니다. 새 분할 창의 모델을 고릅니다. 전송 버튼 근처의 **Toggle Prompts Sync with Splits**를 켭니다. 프롬프트를 하나 보내고 답변을 비교합니다. 한 창에만 따로 묻고 싶으면 동기화를 끄세요([Split Chat 공식 문서](https://docs.msty.ai/studio/v3/conversations/split-chat)).
+- **Msty는 macOS, Windows, Linux에서 사용할 수 있으며**, Apple Silicon과 Intel Mac용으로 별도의 빌드가 제공됩니다. 아래 직접 다운로드 링크는 공식 [Msty Studio 다운로드 페이지](https://msty.ai/products/studio/)에서 가져온 것입니다 — 빌드 URL은 릴리스 사이에 변경될 수 있으므로 항상 해당 페이지에서 직접 확인하십시오.
+- [.dmg (arm64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_arm64.dmg)
+- [.dmg (x64)](https://next-assets.msty.studio/app/latest/v3/mac/MstyStudio_x64.dmg)
+- [.exe (x64)](https://next-assets.msty.studio/app/latest/v3/win/MstyStudio_x64.exe)
+- [.exe (ARM64)](https://next-assets.msty.studio/app/latest/v3/win-arm64/MstyStudio_arm64.exe)
+- [.AppImage (x64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_x86_64.AppImage)
+- [.deb (amd64)](https://next-assets.msty.studio/app/latest/v3/linux/MstyStudio_amd64.deb)
+- 다운로드 페이지에는 최소 RAM이나 GPU 사양이 없습니다. 필요한 사양은 실행하는 로컬 모델에 따라 다르므로 모델의 요구 사항을 확인하세요. 링크는 데스크톱용 Studio 3.x이며, 웹 앱과 Enterprise 기능은 2.x에 남아 있습니다.
+- **Msty 무료 요금제는 개인의 비상업적 사용 시 $0이며, 업무에는 유료 라이선스가 필요합니다.** Aurum은 모든 기능을 엽니다. 수치는 [Msty 요금 페이지](https://msty.ai/pricing)와 [이용약관](https://msty.ai/terms/) 기준이며, 가격은 2026년 12월 13일 게시 기준입니다.
+- 로컬·온라인 채팅 / Split Chats / Agent Mode / Knowledge Stacks, Crew, Prompts, 웹 검색(제한)
+- 모든 기능 / 업무 사용 / Studio Web / Azure·Bedrock / Shadow Personas / Turnstiles, Insights, Forge
+- SSO, 역할 관리, 감사 로그, 공유 자원 / 최소 5석
+- Msty 약관에 따르면 무료 요금제는 개인의 비상업적 사용용이며, 수익이 발생하는 업무에는 유료 라이선스가 필요합니다. Aurum 라이선스는 한 사람이 데스크톱 2대까지 쓸 수 있고, 약관은 구매 후 14일 이내 전액 환불을 규정합니다. 가격은 Msty가 미국 달러로 표시한 것입니다.
+- 개인 무료, Aurum 연 $149 또는 1회 $349
+- Split Chats와 Agent Mode를 포함한, 개인 비상업용 $0 요금제를 원한다
+- 보수를 받는 업무에 무료로 쓰고 싶다: 약관상 무료 요금제는 개인 사용에 한합니다
+- Msty는 로컬·클라우드 채팅을 함께 지원하는 여러 앱 중 하나입니다. 중요하게 보는 점에 따라 고르세요. 오픈 소스(Jan, GPT4All, Open WebUI), 문서 채팅(AnythingLLM), 로컬 모델 관리(LM Studio)입니다. 전체 목록은 [로컬 LLM 소프트웨어 디렉터리](/ko/directory)에 있습니다.
+- **[Chatbox](https://chatboxai.app)** — 데스크톱과 모바일용 채팅 클라이언트로 클라우드 제공자와 Ollama 기반 로컬 모델을 지원하며, Msty Studio와는 기능의 초점이 다릅니다.
+- Msty에 관한 혼동은 대부분 제품군과 무료 요금제의 범위에서 생깁니다.
+- 무료 요금제에는 기간 제한이 없지만 개인의 비상업적 사용용이며, Knowledge Stacks, Crew, 웹 검색 같은 기능은 제한됩니다. 특정 기능에 의존하기 전에 [기능 비교표](https://msty.ai/pricing)를 확인하세요.
+- Msty 약관은 보수를 받는 업무를 개인 사용으로 보지 않습니다. 같은 앱을 내려받더라도 수익이 발생하는 활동에는 Aurum 또는 Enterprise 라이선스가 필요합니다.
+- 네, 개인의 비상업적 사용이라면 무료입니다. 무료 요금제는 $0이며 기간 제한은 명시되어 있지 않고 일부 기능이 제한됩니다. 업무 사용에는 약관상 라이선스가 필요합니다. Aurum은 사용자당 연 $149 또는 1회 $349입니다.
+- macOS 11 이상(Apple Silicon·Intel), Windows 10/11(x64), Windows 11(ARM64), Linux(AppImage·.deb)이며, [공식 다운로드 페이지](https://msty.ai/products/studio/) 기준입니다.
+- 아니요, Msty 앱은 비공개 소스입니다. CloudStack, LLC는 [GitHub](https://github.com/cloudstack-llc)에 문서, 커뮤니티 프롬프트 등 일부 저장소를 공개하지만 앱의 소스 코드는 공개하지 않습니다.
+- 네. Real-Time Data는 직접 설정한 검색 제공자의 웹 결과를 채팅에 더합니다. 무료 요금제는 검색 제공자가 제한되며, 일부는 별도 계정이 필요합니다.
+- 첫 공개 버전 [0.0.1](https://docs.msty.app/getting-started/changelog)은 2024년 1월 3일에 나왔습니다. 현재 버전은 2026년 12월 8일에 출시된 Msty Studio 3.0.2입니다([변경 기록](https://msty.ai/resources/changelog/studio/)).
+- 업무에서 Msty 무료 버전을 사용할 수 있나요?
+- 보수를 받는 업무에는 사용할 수 없습니다. 약관은 무료 요금제를 개인의 비상업적 사용으로 한정하며, 수익이 발생하는 활동에는 Aurum 또는 Enterprise 라이선스를 요구합니다.
+- Msty에 모바일 앱이나 기기 간 동기화가 있나요?
+- Msty Studio는 데스크톱 앱이며, 공식 문서에 따르면 데이터는 기기 간에 자동 동기화되지 않습니다. 별도 제품인 Msty Go에는 모바일 앱이 있습니다.
+- 네. Studio의 Toolbox에서 MCP 도구를 연결해 도구 모음으로 묶을 수 있습니다. 요금 페이지는 무료 요금제에서 제한된다고 표시합니다.
+- Msty 제품군(Sail, Studio, Go, Nexus, Stack)을 소개하는 공식 홈페이지.
+- https://msty.ai/products/studio/
+- https://msty.ai/products/studio/
+- https://msty.ai/resources/changelog/studio/
+- https://docs.msty.ai/studio/v3/knowledge-stacks/overview
+- https://docs.msty.ai/studio/v3/add-ons/real-time-data
+- Real-Time Data 검색 제공자 설정에 관한 공식 문서.
+- 무료 요금제의 개인 사용 조건, Aurum 기기 제한, 환불 규정.
+- Studio, Go, Nexus에서 CloudStack의 데이터 처리 방식.
