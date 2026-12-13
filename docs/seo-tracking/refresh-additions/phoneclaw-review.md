@@ -1,0 +1,417 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- **Warning: PhoneClaw has had no update since 6 August 2026 (latest app release with a download: v1.4.0, 12 May 2026), so it may be unmaintained — check before relying on it.** **PhoneClaw is a free, open-source iOS app ([github.com/kellyvv/PhoneClaw](https://github.com/kellyvv/PhoneClaw)) that runs 
+- PhoneClaw is a free, open-source iOS app that runs AI models (Gemma 4, MiniCPM-V) directly on an iPhone to act as a local agent for calendar, reminders, contacts and camera tasks. The [TestFlight beta](https://testflight.apple.com/join/YuUSwq78) was not accepting new testers on 13 December 2026, so 
+- Free, open-source (Apache-2.0), ${st.en('phoneclaw')} GitHub stars; no repository update since 6 August 2026
+- Install via the [v1.4.0 unsigned IPA](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) or an Xcode 16+ build; TestFlight was closed to new testers
+- PhoneClaw is a free, open-source (Apache-2.0) iOS app that runs Gemma 4 and MiniCPM-V AI models on-device to act as a local phone agent for calendar, reminders, contacts, clipboard, health data and camera input, processing them on the phone by default.
+- Instead of sending a request to a cloud AI service, PhoneClaw runs the AI model directly on your iPhone. It can then look at your calendar, take notes, read your camera feed or manage reminders. Data leaves the phone only for features such as web search or the Mac Gateway, plus limited app diagnosti
+- ${st.en('phoneclaw')} GitHub stars; the last repository update was on 6 August 2026, more than three months before this review update
+- Installs via the [v1.4.0 unsigned IPA](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) (signed yourself) or an Xcode 16+ build; the [TestFlight beta](https://testflight.apple.com/join/YuUSwq78) was closed to new testers on 13 December 2026
+- Distribution: an iOS app offered as a TestFlight beta, an unsigned IPA on GitHub Releases and source code to build manually
+- PhoneClaw is a small, individually maintained open-source project, not a company-backed product. Its last repository update was on 6 August 2026, so treat support and fixes as uncertain.
+- One documented limitation: on sideloaded (non-Xcode, non-TestFlight) installations, the memory cap imposed by sideload signing means the E4B model can only run on CPU — GPU acceleration fails in that configuration. PhoneClaw\'s own README recommends the E2B model for sideloaded installs and a proper
+- **Native mobile Skills** — each capability is one Markdown file (`SKILL.md`), and you can add your own and reload it in the app
+- **Mac Gateway** — pairs with a Mac on the same local network and sends requests to Ollama, Codex CLI or Antigravity CLI there; CLI providers and Ollama cloud models pass the request on to their own cloud service
+- Web search and Mac Gateway inference are user-triggered. Personal data is processed on the phone by default. The developer\'s [privacy policy](https://kellyvv.github.io/PhoneClaw/privacy/) also says the app may collect limited diagnostic data, such as device model, OS version, crash information and 
+- **PhoneClaw has three install routes**, but the easiest one, TestFlight, was not accepting new testers on 13 December 2026.
+- Only if you already have access: the [TestFlight beta](https://testflight.apple.com/join/YuUSwq78) was not accepting new testers on 13 December 2026.
+- Download the [v1.4.0 IPA](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) (12 May 2026), then sign and install it, for example with [Sideloadly](https://sideloadly.io/). E4B runs on CPU only, and later features such as LiveLand are not in this release.
+- Requirements: iOS 17.0 or later; building manually needs macOS with Xcode 16 or later, CocoaPods, a real device and an Apple ID. There is no Android version. An App Store app called PhoneClaw comes from a different developer and is not this project.
+- ${st.en('phoneclaw')} stars; last repository update 6 August 2026; latest app release with a download v1.4.0 (12 May 2026), per GitHub.
+- Verify requirements and availability on the [GitHub repository](https://github.com/kellyvv/PhoneClaw) before installing. A TestFlight beta can fill up or close, and setup steps can change between releases.
+- You are comfortable sideloading an IPA or building an open-source app from source with Xcode
+- You need an App Store release — this project is not distributed through the App Store
+- Your iPhone is older than the A16 chip the README lists as the minimum for the E2B model
+- Mistake 1: Expecting an open TestFlight beta
+- The [TestFlight page](https://testflight.apple.com/join/YuUSwq78) said on 13 December 2026 that the beta was not accepting new testers. The remaining routes are the [v1.4.0 unsigned IPA](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) or building from source.
+- The open-source project covered here ships no Android app. Its README says other Android projects and store apps with the same name are unrelated.
+- Mistake 4: Assuming Mac Gateway always stays local
+- The iPhone talks only to your paired Mac on the same local network. With local Ollama models the request stays on that Mac, but Ollama cloud models, Codex CLI, Antigravity CLI and other providers forward it to their own service, per the [developer\'s privacy policy](https://kellyvv.github.io/PhoneCl
+- Mistake 5: Installing the App Store app of the same name
+- [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965) on the App Store is from a different developer. Its listing describes a client for an AI agent running on your computer, with features unlocked by in-app purchase. It is not the project reviewed h
+- The [TestFlight beta](https://testflight.apple.com/join/YuUSwq78) was not accepting new testers on 13 December 2026. Sign and install the [v1.4.0 unsigned IPA](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0), for example with Sideloadly, or build from source with Xcode 16 or later.
+- On-device models process calendar, reminders, contacts, clipboard, health data and camera input on the phone by default. Web search, URL reading and the Mac Gateway use the network when you choose them, and CLI providers or Ollama cloud models behind the Gateway receive the request. The [privacy pol
+- PhoneClaw has ${st.en('phoneclaw')} stars on [GitHub](https://github.com/kellyvv/PhoneClaw). Check the repository for the current count.
+- Is PhoneClaw still maintained?
+- The last repository update was on 6 August 2026 and the latest app release with a download is v1.4.0 from 12 May 2026. The repository is not archived, but with no update for more than three months it may be unmaintained.
+- Is PhoneClaw on the App Store?
+- Not this open-source project. The App Store app [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965) comes from a different developer and is a client for an agent on your computer.
+- Does PhoneClaw work offline?
+- Yes, the local path works offline once a model is on the phone: inference and local Skills run on the device. Web search, reading a URL and the Mac Gateway need a network connection.
+- Can I add my own skills to PhoneClaw?
+- Yes. A skill is a `SKILL.md` Markdown file in the app\'s data folder that can be reloaded in the app. A skill that needs a new native or network tool also needs code changes.
+- Live star count, license and last-update date used in this review.
+- https://github.com/kellyvv/PhoneClaw/releases
+- The v1.4.0 app release and the Mac Gateway downloads.
+- https://kellyvv.github.io/PhoneClaw/privacy/
+- The developer\'s description of local processing, network features and diagnostics.
+- [Phone Harness Review](/power-local-llm/phone-harness-review) — a tool that lets a coding agent control a phone from a computer.
+- **Warnung: PhoneClaw wurde seit dem 6. August 2026 nicht mehr aktualisiert (neuestes App-Release mit Download: v1.4.0, 12. Mai 2026) und wird möglicherweise nicht mehr gepflegt — prüfen Sie das, bevor Sie sich darauf verlassen.** **PhoneClaw ist eine kostenlose, quelloffene iOS-App ([github.com/kell
+- PhoneClaw ist eine kostenlose, quelloffene iOS-App, die KI-Modelle (Gemma 4, MiniCPM-V) direkt auf dem iPhone ausführt und als lokaler Agent Kalender-, Erinnerungs-, Kontakt- und Kameraaufgaben erledigt. Die [TestFlight-Beta](https://testflight.apple.com/join/YuUSwq78) nahm am 13. Dezember 2026 kein
+- Kostenlos, quelloffen (Apache-2.0), ${st.de('phoneclaw')} GitHub-Sterne; kein Repository-Update seit dem 6. August 2026
+- Installation per [unsignierter IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) oder Xcode-16+-Build; TestFlight war für neue Tester geschlossen
+- PhoneClaw ist eine kostenlose, quelloffene (Apache-2.0) iOS-App, die Gemma-4- und MiniCPM-V-KI-Modelle auf dem Gerät ausführt und als lokaler Telefon-Agent Kalender, Erinnerungen, Kontakte, Zwischenablage, Gesundheitsdaten und Kameraeingaben standardmäßig auf dem Telefon verarbeitet.
+- Statt eine Anfrage an einen Cloud-KI-Dienst zu senden, führt PhoneClaw das KI-Modell direkt auf Ihrem iPhone aus. So kann es Ihren Kalender einsehen, Notizen machen, die Kamera auswerten oder Erinnerungen verwalten. Daten verlassen das Telefon nur bei Funktionen wie Websuche oder Mac Gateway sowie a
+- ${st.de('phoneclaw')} GitHub-Sterne; das letzte Repository-Update war am 6. August 2026, mehr als drei Monate vor dieser Aktualisierung
+- Installation per [unsignierter IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) (selbst signiert) oder Xcode-16+-Build; die [TestFlight-Beta](https://testflight.apple.com/join/YuUSwq78) war am 13. Dezember 2026 für neue Tester geschlossen
+- Verteilung: iOS-App als TestFlight-Beta, als unsignierte IPA in den GitHub Releases und als Quellcode zum Selberbauen
+- PhoneClaw ist ein kleines, von einer Einzelperson gepflegtes Open-Source-Projekt und kein Firmenprodukt. Das letzte Repository-Update war am 6. August 2026, Support und Fehlerbehebungen sind daher ungewiss.
+- Eine dokumentierte Einschränkung: Bei Sideload-Installationen (ohne Xcode oder TestFlight) sorgt die durch Sideload-Signierung auferlegte Speichergrenze dafür, dass das E4B-Modell nur auf der CPU laufen kann — GPU-Beschleunigung schlägt in dieser Konfiguration fehl. PhoneClaws eigenes README empfieh
+- **Native mobile Skills** — jede Fähigkeit ist eine Markdown-Datei (`SKILL.md`); eigene Dateien lassen sich ergänzen und in der App neu laden
+- **Mac Gateway** — koppelt sich mit einem Mac im selben lokalen Netzwerk und sendet Anfragen dort an Ollama, Codex CLI oder Antigravity CLI; CLI-Anbieter und Ollama-Cloud-Modelle leiten die Anfrage an ihren eigenen Cloud-Dienst weiter
+- Websuche und Mac-Gateway-Inferenz werden vom Nutzer ausgelöst. Persönliche Daten werden standardmäßig auf dem Telefon verarbeitet. Laut [Datenschutzerklärung](https://kellyvv.github.io/PhoneClaw/privacy/) des Entwicklers kann die App außerdem begrenzte Diagnosedaten erheben, etwa Gerätemodell, Syste
+- **Für PhoneClaw gibt es drei Installationswege**, doch der einfachste, TestFlight, nahm am 13. Dezember 2026 keine neuen Tester an.
+- Nur mit bestehendem Zugang: Die [TestFlight-Beta](https://testflight.apple.com/join/YuUSwq78) nahm am 13. Dezember 2026 keine neuen Tester an.
+- Laden Sie die [IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) (12. Mai 2026), signieren und installieren Sie sie, zum Beispiel mit [Sideloadly](https://sideloadly.io/). E4B läuft dabei nur auf der CPU, spätere Funktionen wie LiveLand fehlen in diesem Release.
+- Voraussetzungen: iOS 17.0 oder neuer; für den eigenen Build macOS mit Xcode 16 oder neuer, CocoaPods, ein echtes Gerät und eine Apple ID. Eine Android-Version gibt es nicht. Eine App namens PhoneClaw im App Store stammt von einem anderen Entwickler und ist nicht dieses Projekt.
+- ${st.de('phoneclaw')} Sterne; letztes Repository-Update 6. August 2026; neuestes App-Release mit Download v1.4.0 (12. Mai 2026), laut GitHub.
+- Prüfen Sie Anforderungen und Verfügbarkeit vor der Installation im [GitHub-Repository](https://github.com/kellyvv/PhoneClaw). Eine TestFlight-Beta kann voll sein oder schließen, und die Einrichtung kann sich zwischen Releases ändern.
+- Sie kein Problem damit haben, eine IPA zu sideloaden oder eine Open-Source-App mit Xcode selbst zu bauen
+- Sie eine App-Store-Version brauchen — dieses Projekt wird nicht über den App Store vertrieben
+- Ihr iPhone älter ist als der A16-Chip, den die README als Minimum für das E2B-Modell nennt
+- Fehler 1: Eine offene TestFlight-Beta erwarten
+- Die [TestFlight-Seite](https://testflight.apple.com/join/YuUSwq78) meldete am 13. Dezember 2026, dass die Beta keine neuen Tester annimmt. Es bleiben die [unsignierte IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) oder der eigene Build.
+- Das hier behandelte Open-Source-Projekt liefert keine Android-App. Laut README haben gleichnamige Android-Projekte und Store-Apps nichts damit zu tun.
+- Fehler 4: Annehmen, Mac Gateway bleibe immer lokal
+- Das iPhone spricht nur mit Ihrem gekoppelten Mac im selben lokalen Netzwerk. Bei lokalen Ollama-Modellen bleibt die Anfrage auf diesem Mac; Ollama-Cloud-Modelle, Codex CLI, Antigravity CLI und andere Anbieter leiten sie laut [Datenschutzerklärung des Entwicklers](https://kellyvv.github.io/PhoneClaw/
+- Fehler 5: Die gleichnamige App aus dem App Store installieren
+- [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965) im App Store stammt von einem anderen Entwickler. Der Eintrag beschreibt einen Client für einen KI-Agenten auf Ihrem Computer, dessen Funktionen per In-App-Kauf freigeschaltet werden. Es ist nicht
+- Die [TestFlight-Beta](https://testflight.apple.com/join/YuUSwq78) nahm am 13. Dezember 2026 keine neuen Tester an. Signieren und installieren Sie die [unsignierte IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0), etwa mit Sideloadly, oder bauen Sie die App mit Xcode 16 oder neue
+- Die Modelle auf dem Gerät verarbeiten Kalender, Erinnerungen, Kontakte, Zwischenablage, Gesundheitsdaten und Kameraeingaben standardmäßig auf dem Telefon. Websuche, URL-Lesen und Mac Gateway nutzen das Netz, wenn Sie sie wählen; CLI-Anbieter oder Ollama-Cloud-Modelle hinter dem Gateway erhalten dann
+- PhoneClaw hat ${st.de('phoneclaw')} Sterne auf [GitHub](https://github.com/kellyvv/PhoneClaw). Den aktuellen Stand sehen Sie im Repository.
+- Wird PhoneClaw noch gepflegt?
+- Das letzte Repository-Update war am 6. August 2026, das neueste App-Release mit Download ist v1.4.0 vom 12. Mai 2026. Das Repository ist nicht archiviert, wird aber ohne Update seit mehr als drei Monaten möglicherweise nicht mehr gepflegt.
+- Gibt es PhoneClaw im App Store?
+- Nicht dieses Open-Source-Projekt. Die App-Store-App [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965) stammt von einem anderen Entwickler und ist ein Client für einen Agenten auf Ihrem Computer.
+- Funktioniert PhoneClaw offline?
+- Ja, der lokale Weg funktioniert offline, sobald ein Modell auf dem Telefon liegt: Inferenz und lokale Skills laufen auf dem Gerät. Websuche, URL-Lesen und Mac Gateway brauchen eine Netzverbindung.
+- Kann ich PhoneClaw eigene Skills hinzufügen?
+- Ja. Ein Skill ist eine Markdown-Datei `SKILL.md` im Datenordner der App, die sich in der App neu laden lässt. Braucht ein Skill ein neues natives oder Netzwerk-Werkzeug, sind zusätzlich Codeänderungen nötig.
+- Sternzahl, Lizenz und Datum des letzten Updates für diesen Testbericht.
+- https://github.com/kellyvv/PhoneClaw/releases
+- Das App-Release v1.4.0 und die Downloads des Mac Gateway.
+- https://kellyvv.github.io/PhoneClaw/privacy/
+- PhoneClaw-Datenschutzerklärung
+- Angaben des Entwicklers zu lokaler Verarbeitung, Netzfunktionen und Diagnosedaten.
+- [Phone Harness Review](/de/power-local-llm/phone-harness-review) — ein Tool, mit dem ein Coding-Agent ein Telefon vom Computer aus steuert.
+- **Attention : PhoneClaw n'a reçu aucune mise à jour depuis le 6 août 2026 (dernière version téléchargeable de l'application : v1.4.0, 12 mai 2026) et n'est peut-être plus maintenu — vérifiez avant de vous y fier.** **PhoneClaw est une application iOS gratuite et open source ([github.com/kellyvv/Phon
+- PhoneClaw est une application iOS gratuite et open source qui exécute des modèles d\'IA (Gemma 4, MiniCPM-V) directement sur un iPhone pour agir comme agent local (calendrier, rappels, contacts, caméra). La [bêta TestFlight](https://testflight.apple.com/join/YuUSwq78) n\'acceptait plus de nouveaux t
+- Gratuit, open source (Apache-2.0), ${st.fr('phoneclaw')} étoiles GitHub ; aucune mise à jour du dépôt depuis le 6 août 2026
+- Installation par l\'[IPA non signée v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) ou compilation Xcode 16+ ; TestFlight était fermé aux nouveaux testeurs
+- PhoneClaw est une application iOS gratuite et open source (Apache-2.0) qui exécute les modèles Gemma 4 et MiniCPM-V sur l\'appareil et agit comme agent téléphonique local pour le calendrier, les rappels, les contacts, le presse-papiers, les données de santé et la caméra, traités par défaut sur le té
+- Au lieu d\'envoyer une requête à un service d\'IA dans le cloud, PhoneClaw exécute le modèle directement sur votre iPhone. Il peut consulter votre calendrier, prendre des notes, analyser la caméra ou gérer des rappels. Des données quittent le téléphone uniquement pour des fonctions comme la recherch
+- ${st.fr('phoneclaw')} étoiles GitHub ; la dernière mise à jour du dépôt date du 6 août 2026, plus de trois mois avant cette actualisation
+- Installation par l\'[IPA non signée v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) (à signer soi-même) ou compilation Xcode 16+ ; la [bêta TestFlight](https://testflight.apple.com/join/YuUSwq78) était fermée aux nouveaux testeurs le 13 décembre 2026
+- Distribution : application iOS proposée en bêta TestFlight, en IPA non signée dans les versions GitHub et en code source à compiler
+- PhoneClaw est un petit projet open source maintenu par une personne, pas un produit d\'entreprise. La dernière mise à jour du dépôt date du 6 août 2026 : le support et les correctifs sont incertains.
+- Une limitation documentée : sur les installations sideload (hors Xcode, hors TestFlight), la limite mémoire imposée par la signature sideload signifie que le modèle E4B ne peut s\'exécuter que sur le CPU — l\'accélération GPU échoue dans cette configuration. Le README de PhoneClaw recommande le modè
+- **Skills mobiles natifs** — chaque capacité est un fichier Markdown (`SKILL.md`) ; vous pouvez ajouter les vôtres et les recharger dans l\'application
+- **Mac Gateway** — s\'associe à un Mac du même réseau local et y envoie les requêtes à Ollama, Codex CLI ou Antigravity CLI ; les fournisseurs CLI et les modèles cloud d\'Ollama les transmettent à leur propre service cloud
+- La recherche web et l\'inférence via Mac Gateway sont déclenchées par l\'utilisateur. Les données personnelles sont traitées par défaut sur le téléphone. La [politique de confidentialité](https://kellyvv.github.io/PhoneClaw/privacy/) du développeur indique aussi une collecte possible de données de d
+- **PhoneClaw propose trois voies d\'installation**, mais la plus simple, TestFlight, n\'acceptait plus de nouveaux testeurs le 13 décembre 2026.
+- Uniquement si vous avez déjà accès : la [bêta TestFlight](https://testflight.apple.com/join/YuUSwq78) n\'acceptait plus de nouveaux testeurs le 13 décembre 2026.
+- Téléchargez l\'[IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) (12 mai 2026), puis signez-la et installez-la, par exemple avec [Sideloadly](https://sideloadly.io/). E4B ne tourne que sur CPU, et les ajouts ultérieurs comme LiveLand ne figurent pas dans cette version.
+- Prérequis : iOS 17.0 ou version ultérieure ; pour compiler, macOS avec Xcode 16 ou plus, CocoaPods, un appareil réel et un Apple ID. Il n\'existe pas de version Android. Une application nommée PhoneClaw sur l\'App Store vient d\'un autre développeur et n\'est pas ce projet.
+- ${st.fr('phoneclaw')} étoiles ; dernière mise à jour du dépôt le 6 août 2026 ; dernière version téléchargeable de l'application v1.4.0 (12 mai 2026), selon GitHub.
+- Vérifiez les prérequis et la disponibilité sur le [dépôt GitHub](https://github.com/kellyvv/PhoneClaw) avant d\'installer. Une bêta TestFlight peut être complète ou fermée, et l\'installation peut changer d\'une version à l\'autre.
+- Vous êtes à l\'aise pour installer une IPA ou compiler une application open source avec Xcode
+- Vous avez besoin d\'une version App Store — ce projet n\'est pas distribué par l\'App Store
+- Votre iPhone est antérieur à la puce A16, minimum indiqué par le README pour le modèle E2B
+- Erreur 1 : s\'attendre à une bêta TestFlight ouverte
+- La [page TestFlight](https://testflight.apple.com/join/YuUSwq78) indiquait le 13 décembre 2026 que la bêta n\'acceptait plus de nouveaux testeurs. Restent l\'[IPA non signée v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) ou la compilation du code source.
+- Le projet open source présenté ici ne fournit pas d\'application Android. Son README précise que les projets et applications Android du même nom n\'ont aucun lien avec lui.
+- Erreur 4 : croire que le Mac Gateway reste toujours local
+- L\'iPhone ne parle qu\'à votre Mac associé sur le même réseau local. Avec des modèles Ollama locaux, la requête reste sur ce Mac ; les modèles cloud d\'Ollama, Codex CLI, Antigravity CLI et d\'autres fournisseurs la transmettent à leur propre service, selon la [politique de confidentialité du dévelo
+- Erreur 5 : installer l\'application App Store du même nom
+- [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965) sur l\'App Store vient d\'un autre développeur. Sa fiche décrit un client pour un agent IA exécuté sur votre ordinateur, avec des fonctions débloquées par achat intégré. Ce n\'est pas le projet te
+- La [bêta TestFlight](https://testflight.apple.com/join/YuUSwq78) n\'acceptait plus de nouveaux testeurs le 13 décembre 2026. Signez et installez l\'[IPA non signée v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0), par exemple avec Sideloadly, ou compilez avec Xcode 16 ou plus.
+- Les modèles sur l\'appareil traitent par défaut sur le téléphone le calendrier, les rappels, les contacts, le presse-papiers, les données de santé et la caméra. La recherche web, la lecture d\'URL et le Mac Gateway utilisent le réseau quand vous les choisissez, et les fournisseurs CLI ou modèles clo
+- PhoneClaw compte ${st.fr('phoneclaw')} étoiles sur [GitHub](https://github.com/kellyvv/PhoneClaw). Consultez le dépôt pour le chiffre actuel.
+- PhoneClaw est-il encore maintenu ?
+- La dernière mise à jour du dépôt date du 6 août 2026 et la dernière version téléchargeable est la v1.4.0 du 12 mai 2026. Le dépôt n\'est pas archivé, mais sans mise à jour depuis plus de trois mois, le projet n\'est peut-être plus maintenu.
+- PhoneClaw est-il sur l\'App Store ?
+- Pas ce projet open source. L\'application [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965) de l\'App Store vient d\'un autre développeur ; c\'est un client pour un agent sur votre ordinateur.
+- PhoneClaw fonctionne-t-il hors ligne ?
+- Oui, la voie locale fonctionne hors ligne une fois un modèle sur le téléphone : l\'inférence et les Skills locaux s\'exécutent sur l\'appareil. La recherche web, la lecture d\'URL et le Mac Gateway nécessitent un réseau.
+- Puis-je ajouter mes propres Skills à PhoneClaw ?
+- Oui. Un Skill est un fichier Markdown `SKILL.md` placé dans le dossier de données de l\'application et rechargeable depuis celle-ci. S\'il exige un nouvel outil natif ou réseau, il faut aussi modifier le code.
+- Nombre d\'étoiles, licence et date de dernière mise à jour utilisés dans ce test.
+- https://github.com/kellyvv/PhoneClaw/releases
+- La version v1.4.0 de l\'application et les téléchargements du Mac Gateway.
+- https://kellyvv.github.io/PhoneClaw/privacy/
+- Politique de confidentialité de PhoneClaw
+- La description par le développeur du traitement local, des fonctions réseau et du diagnostic.
+- [Test de Phone Harness](/fr/power-local-llm/phone-harness-review) — un outil qui permet à un agent de code de piloter un téléphone depuis un ordinateur.
+- **Aviso: PhoneClaw no se actualiza desde el 6 de agosto de 2026 (última versión de la app con descarga: v1.4.0, 12 de mayo de 2026), así que puede estar sin mantenimiento — compruébalo antes de depender de él.** **PhoneClaw es una app iOS gratuita y de código abierto ([github.com/kellyvv/PhoneClaw](
+- PhoneClaw es una app iOS gratuita y de código abierto que ejecuta modelos de IA (Gemma 4, MiniCPM-V) directamente en un iPhone para actuar como agente local (calendario, recordatorios, contactos, cámara). La [beta de TestFlight](https://testflight.apple.com/join/YuUSwq78) no aceptaba nuevos probador
+- Gratis, código abierto (Apache-2.0), ${st.es('phoneclaw')} estrellas en GitHub; sin actualizaciones del repositorio desde el 6 de agosto de 2026
+- Instalación con el [IPA sin firmar v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) o compilando con Xcode 16+; TestFlight estaba cerrado a nuevos probadores
+- PhoneClaw es una app iOS gratuita y de código abierto (Apache-2.0) que ejecuta los modelos Gemma 4 y MiniCPM-V en el dispositivo y actúa como agente local para calendario, recordatorios, contactos, portapapeles, datos de salud y cámara, procesados en el teléfono por defecto.
+- En lugar de enviar una petición a un servicio de IA en la nube, PhoneClaw ejecuta el modelo directamente en tu iPhone. Así puede consultar tu calendario, tomar notas, leer la cámara o gestionar recordatorios. Los datos solo salen del teléfono con funciones como la búsqueda web o el Mac Gateway, adem
+- ${st.es('phoneclaw')} estrellas en GitHub; la última actualización del repositorio fue el 6 de agosto de 2026, más de tres meses antes de esta revisión
+- Se instala con el [IPA sin firmar v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) (firmándolo tú) o compilando con Xcode 16+; la [beta de TestFlight](https://testflight.apple.com/join/YuUSwq78) estaba cerrada a nuevos probadores el 13 de diciembre de 2026
+- Distribución: app iOS ofrecida como beta de TestFlight, como IPA sin firmar en GitHub Releases y como código fuente para compilar
+- PhoneClaw es un proyecto pequeño de código abierto mantenido por una persona, no un producto de empresa. La última actualización del repositorio fue el 6 de agosto de 2026, así que el soporte y las correcciones son inciertos.
+- Una limitación documentada: en instalaciones sideload (sin Xcode ni TestFlight), el límite de memoria impuesto por la firma sideload hace que el modelo E4B solo pueda ejecutarse en la CPU — la aceleración por GPU falla en esa configuración. El propio README de PhoneClaw recomienda el modelo E2B para
+- **Skills móviles nativas** — cada capacidad es un archivo Markdown (`SKILL.md`); puedes añadir las tuyas y recargarlas en la app
+- **Mac Gateway** — se empareja con un Mac de la misma red local y envía allí las peticiones a Ollama, Codex CLI o Antigravity CLI; los proveedores CLI y los modelos en la nube de Ollama las reenvían a su propio servicio
+- La búsqueda web y la inferencia por Mac Gateway las activa el usuario. Los datos personales se procesan en el teléfono por defecto. La [política de privacidad](https://kellyvv.github.io/PhoneClaw/privacy/) del desarrollador indica además que la app puede recoger diagnósticos limitados, como modelo d
+- **PhoneClaw tiene tres vías de instalación**, pero la más sencilla, TestFlight, no aceptaba nuevos probadores el 13 de diciembre de 2026.
+- Solo si ya tienes acceso: la [beta de TestFlight](https://testflight.apple.com/join/YuUSwq78) no aceptaba nuevos probadores el 13 de diciembre de 2026.
+- Descarga el [IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) (12 de mayo de 2026), fírmalo e instálalo, por ejemplo con [Sideloadly](https://sideloadly.io/). E4B solo funciona en CPU y funciones posteriores como LiveLand no están en esta versión.
+- Requisitos: iOS 17.0 o posterior; para compilar, macOS con Xcode 16 o posterior, CocoaPods, un dispositivo real y un Apple ID. No hay versión para Android. Una app llamada PhoneClaw en el App Store es de otro desarrollador y no es este proyecto.
+- ${st.es('phoneclaw')} estrellas; última actualización del repositorio 6 de agosto de 2026; última versión de la app con descarga v1.4.0 (12 de mayo de 2026), según GitHub.
+- Comprueba los requisitos y la disponibilidad en el [repositorio de GitHub](https://github.com/kellyvv/PhoneClaw) antes de instalar. Una beta de TestFlight puede llenarse o cerrarse, y la instalación puede cambiar entre versiones.
+- No te importa instalar un IPA por tu cuenta o compilar una app de código abierto con Xcode
+- Necesitas una versión en el App Store — este proyecto no se distribuye por el App Store
+- Tu iPhone es anterior al chip A16, el mínimo que el README indica para el modelo E2B
+- Error 1: esperar una beta de TestFlight abierta
+- La [página de TestFlight](https://testflight.apple.com/join/YuUSwq78) indicaba el 13 de diciembre de 2026 que la beta no aceptaba nuevos probadores. Quedan el [IPA sin firmar v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) o compilar el código.
+- El proyecto de código abierto tratado aquí no ofrece app para Android. Su README aclara que los proyectos y apps de Android con el mismo nombre no tienen relación.
+- Error 4: suponer que Mac Gateway siempre es local
+- El iPhone solo habla con tu Mac emparejado en la misma red local. Con modelos locales de Ollama la petición se queda en ese Mac; los modelos en la nube de Ollama, Codex CLI, Antigravity CLI y otros proveedores la reenvían a su propio servicio, según la [política de privacidad del desarrollador](http
+- Error 5: instalar la app del App Store con el mismo nombre
+- [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965) en el App Store es de otro desarrollador. Su ficha describe un cliente para un agente de IA que corre en tu ordenador, con funciones que se desbloquean mediante compra dentro de la app. No es el p
+- La [beta de TestFlight](https://testflight.apple.com/join/YuUSwq78) no aceptaba nuevos probadores el 13 de diciembre de 2026. Firma e instala el [IPA sin firmar v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0), por ejemplo con Sideloadly, o compila con Xcode 16 o posterior.
+- Los modelos del dispositivo procesan por defecto en el teléfono el calendario, los recordatorios, los contactos, el portapapeles, los datos de salud y la cámara. La búsqueda web, la lectura de URL y el Mac Gateway usan la red cuando los eliges, y los proveedores CLI o modelos en la nube de Ollama de
+- PhoneClaw tiene ${st.es('phoneclaw')} estrellas en [GitHub](https://github.com/kellyvv/PhoneClaw). Consulta el repositorio para ver la cifra actual.
+- ¿PhoneClaw se sigue manteniendo?
+- La última actualización del repositorio fue el 6 de agosto de 2026 y la última versión con descarga es la v1.4.0 del 12 de mayo de 2026. El repositorio no está archivado, pero sin cambios desde hace más de tres meses puede estar sin mantenimiento.
+- ¿Está PhoneClaw en el App Store?
+- Este proyecto de código abierto no. La app [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965) del App Store es de otro desarrollador y es un cliente para un agente en tu ordenador.
+- ¿Funciona PhoneClaw sin conexión?
+- Sí, la vía local funciona sin conexión una vez que hay un modelo en el teléfono: la inferencia y las Skills locales se ejecutan en el dispositivo. La búsqueda web, la lectura de URL y el Mac Gateway necesitan red.
+- ¿Puedo añadir mis propias Skills a PhoneClaw?
+- Sí. Una Skill es un archivo Markdown `SKILL.md` en la carpeta de datos de la app que se puede recargar desde ella. Si necesita una herramienta nativa o de red nueva, también hay que cambiar el código.
+- Número de estrellas, licencia y fecha de la última actualización usados en este análisis.
+- https://github.com/kellyvv/PhoneClaw/releases
+- La versión v1.4.0 de la app y las descargas de Mac Gateway.
+- https://kellyvv.github.io/PhoneClaw/privacy/
+- Política de privacidad de PhoneClaw
+- Descripción del desarrollador sobre procesamiento local, funciones de red y diagnósticos.
+- [Análisis de Phone Harness](/es/power-local-llm/phone-harness-review) — una herramienta para que un agente de programación controle un teléfono desde un ordenador.
+- **Atenção: o PhoneClaw não é atualizado desde 6 de agosto de 2026 (última versão do app com download: v1.4.0, 12 de maio de 2026), portanto pode estar sem manutenção — verifique antes de depender dele.** **PhoneClaw é um app iOS gratuito e de código aberto ([github.com/kellyvv/PhoneClaw](https://git
+- PhoneClaw é um app iOS gratuito e de código aberto que executa modelos de IA (Gemma 4, MiniCPM-V) direto no iPhone para atuar como agente local (calendário, lembretes, contatos, câmera). O [beta no TestFlight](https://testflight.apple.com/join/YuUSwq78) não aceitava novos testadores em 13 de dezembr
+- Gratuito, código aberto (Apache-2.0), ${st.pt('phoneclaw')} estrelas no GitHub; sem atualização do repositório desde 6 de agosto de 2026
+- Instalação pelo [IPA não assinado v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) ou compilação com Xcode 16+; o TestFlight estava fechado a novos testadores
+- PhoneClaw é um app iOS gratuito e de código aberto (Apache-2.0) que executa os modelos Gemma 4 e MiniCPM-V no aparelho e atua como agente local para calendário, lembretes, contatos, área de transferência, dados de saúde e câmera, processados no telefone por padrão.
+- Em vez de enviar um pedido a um serviço de IA na nuvem, o PhoneClaw executa o modelo direto no seu iPhone. Assim ele pode consultar seu calendário, fazer anotações, ler a câmera ou gerenciar lembretes. Os dados só saem do telefone em recursos como a busca na web ou o Mac Gateway, além de diagnóstico
+- ${st.pt('phoneclaw')} estrelas no GitHub; a última atualização do repositório foi em 6 de agosto de 2026, mais de três meses antes desta revisão
+- Instalação pelo [IPA não assinado v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) (assinado por você) ou compilação com Xcode 16+; o [beta no TestFlight](https://testflight.apple.com/join/YuUSwq78) estava fechado a novos testadores em 13 de dezembro de 2026
+- Distribuição: app iOS oferecido como beta no TestFlight, como IPA não assinado no GitHub Releases e como código-fonte para compilar
+- PhoneClaw é um projeto pequeno de código aberto mantido por uma pessoa, não um produto de empresa. A última atualização do repositório foi em 6 de agosto de 2026, então suporte e correções são incertos.
+- Uma limitação documentada: em instalações sideload (sem Xcode ou TestFlight), o limite de memória imposto pela assinatura sideload faz com que o modelo E4B só possa rodar na CPU — a aceleração por GPU falha nessa configuração. O próprio README do PhoneClaw recomenda o modelo E2B para instalações sid
+- **Skills móveis nativas** — cada capacidade é um arquivo Markdown (`SKILL.md`); você pode adicionar as suas e recarregá-las no app
+- **Mac Gateway** — pareia com um Mac na mesma rede local e envia os pedidos ao Ollama, Codex CLI ou Antigravity CLI nele; provedores CLI e modelos em nuvem do Ollama repassam o pedido ao próprio serviço
+- A busca na web e a inferência pelo Mac Gateway são acionadas pelo usuário. Dados pessoais são processados no telefone por padrão. A [política de privacidade](https://kellyvv.github.io/PhoneClaw/privacy/) do desenvolvedor informa ainda que o app pode coletar diagnósticos limitados, como modelo do apa
+- **O PhoneClaw tem três formas de instalação**, mas a mais simples, o TestFlight, não aceitava novos testadores em 13 de dezembro de 2026.
+- Só para quem já tem acesso: o [beta no TestFlight](https://testflight.apple.com/join/YuUSwq78) não aceitava novos testadores em 13 de dezembro de 2026.
+- Baixe o [IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) (12 de maio de 2026), assine e instale, por exemplo com o [Sideloadly](https://sideloadly.io/). O E4B roda só na CPU, e recursos posteriores como o LiveLand não estão nesta versão.
+- Requisitos: iOS 17.0 ou posterior; para compilar, macOS com Xcode 16 ou posterior, CocoaPods, um aparelho real e um Apple ID. Não há versão para Android. Um app chamado PhoneClaw na App Store é de outro desenvolvedor e não é este projeto.
+- ${st.pt('phoneclaw')} estrelas; última atualização do repositório em 6 de agosto de 2026; última versão do app com download v1.4.0 (12 de maio de 2026), segundo o GitHub.
+- Confira requisitos e disponibilidade no [repositório do GitHub](https://github.com/kellyvv/PhoneClaw) antes de instalar. Um beta no TestFlight pode lotar ou fechar, e a instalação pode mudar entre versões.
+- Você não se incomoda em instalar um IPA por conta própria ou compilar um app de código aberto com o Xcode
+- Você precisa de uma versão na App Store — este projeto não é distribuído pela App Store
+- Seu iPhone é anterior ao chip A16, o mínimo que o README indica para o modelo E2B
+- Erro 1: esperar um beta aberto no TestFlight
+- A [página do TestFlight](https://testflight.apple.com/join/YuUSwq78) informava em 13 de dezembro de 2026 que o beta não aceitava novos testadores. Restam o [IPA não assinado v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) ou compilar o código.
+- O projeto de código aberto tratado aqui não oferece app para Android. O README diz que projetos e apps Android com o mesmo nome não têm relação com ele.
+- Erro 4: achar que o Mac Gateway é sempre local
+- O iPhone só se comunica com o seu Mac pareado na mesma rede local. Com modelos locais do Ollama o pedido fica nesse Mac; modelos em nuvem do Ollama, Codex CLI, Antigravity CLI e outros provedores o repassam ao próprio serviço, segundo a [política de privacidade do desenvolvedor](https://kellyvv.gith
+- Erro 5: instalar o app de mesmo nome da App Store
+- [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965) na App Store é de outro desenvolvedor. A ficha descreve um cliente para um agente de IA rodando no seu computador, com recursos liberados por compra no app. Não é o projeto analisado aqui.
+- O [beta no TestFlight](https://testflight.apple.com/join/YuUSwq78) não aceitava novos testadores em 13 de dezembro de 2026. Assine e instale o [IPA não assinado v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0), por exemplo com o Sideloadly, ou compile com o Xcode 16 ou posterior.
+- Os modelos no aparelho processam no telefone, por padrão, calendário, lembretes, contatos, área de transferência, dados de saúde e câmera. A busca na web, a leitura de URL e o Mac Gateway usam a rede quando você os escolhe, e provedores CLI ou modelos em nuvem do Ollama atrás do Gateway recebem o pe
+- O PhoneClaw tem ${st.pt('phoneclaw')} estrelas no [GitHub](https://github.com/kellyvv/PhoneClaw). Veja o repositório para o número atual.
+- O PhoneClaw ainda é mantido?
+- A última atualização do repositório foi em 6 de agosto de 2026, e a última versão com download é a v1.4.0, de 12 de maio de 2026. O repositório não está arquivado, mas sem mudanças há mais de três meses pode estar sem manutenção.
+- O PhoneClaw está na App Store?
+- Este projeto de código aberto, não. O app [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965) da App Store é de outro desenvolvedor e é um cliente para um agente no seu computador.
+- O PhoneClaw funciona offline?
+- Sim, o caminho local funciona offline depois que há um modelo no telefone: a inferência e as Skills locais rodam no aparelho. Busca na web, leitura de URL e Mac Gateway precisam de rede.
+- Posso adicionar minhas próprias Skills ao PhoneClaw?
+- Sim. Uma Skill é um arquivo Markdown `SKILL.md` na pasta de dados do app, que pode ser recarregado nele. Se precisar de uma nova ferramenta nativa ou de rede, também é preciso alterar o código.
+- Número de estrelas, licença e data da última atualização usados nesta análise.
+- https://github.com/kellyvv/PhoneClaw/releases
+- A versão v1.4.0 do app e os downloads do Mac Gateway.
+- https://kellyvv.github.io/PhoneClaw/privacy/
+- Política de privacidade do PhoneClaw
+- Descrição do desenvolvedor sobre processamento local, recursos de rede e diagnósticos.
+- [Análise do Phone Harness](/pt/power-local-llm/phone-harness-review) — uma ferramenta para um agente de programação controlar um telefone a partir do computador.
+- **注意：PhoneClawは2026年8月6日以降更新されていません（ダウンロード可能な最新アプリ版はv1.4.0、2026年5月12日）。メンテナンスされていない可能性があるため、利用前に確認してください。** **PhoneClawは無料のオープンソースiOSアプリ（[github.com/kellyvv/PhoneClaw](https://github.com/kellyvv/PhoneClaw)）で、Gemma 4（E2B/E4B）とMiniCPM-V 4.6を端末上で実行し、iPhone自体のAIエージェントとして動作します。** カレンダー、リマインダー、連絡先、クリップボード
+- PhoneClawは、AIモデル（Gemma 4、MiniCPM-V）をiPhone上で直接実行し、カレンダー、リマインダー、連絡先、カメラの作業を行う無料のオープンソースiOSアプリです。[TestFlightベータ](https://testflight.apple.com/join/YuUSwq78)は2026年12月13日時点で新規テスターを受け付けていません。[GitHub Releases](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)の未署名IPAを入れるか、Xcodeでビルドしてください。iOS 17.0以降
+- 無料のオープンソース（Apache-2.0）、GitHubスター${st.ja('phoneclaw')}、2026年8月6日以降リポジトリの更新なし
+- [未署名IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)かXcode 16以降のビルドで導入。TestFlightは新規受付を停止していた
+- PhoneClawは無料のオープンソース（Apache-2.0）iOSアプリです。Gemma 4とMiniCPM-Vを端末上で実行し、カレンダー、リマインダー、連絡先、クリップボード、ヘルスデータ、カメラ入力を標準で端末内で処理するローカルエージェントとして動作します。
+- クラウドAIサービスに依頼を送る代わりに、PhoneClawはiPhone上でAIモデルを直接動かします。予定の確認、メモ、カメラの認識、リマインダーの管理ができます。端末からデータが出るのは、ウェブ検索やMac Gatewayなどの機能を使うときと、限定的な診断データだけです。
+- GitHubスター${st.ja('phoneclaw')}。リポジトリの最終更新は2026年8月6日で、今回の改訂の3か月以上前
+- [未署名IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)（自分で署名）かXcode 16以降のビルドで導入。[TestFlightベータ](https://testflight.apple.com/join/YuUSwq78)は2026年12月13日時点で新規受付停止
+- 配布形態：TestFlightベータ、GitHub Releasesの未署名IPA、手動ビルド用ソースコードとして提供されるiOSアプリ
+- PhoneClawは個人が管理する小規模なオープンソースプロジェクトで、企業の製品ではありません。リポジトリの最終更新は2026年8月6日のため、サポートや修正は不確実です。
+- 文書化された制限の1つ: サイドロード（Xcode/TestFlightを介さない）インストールでは、サイドロード署名によって課されるメモリ上限のため、E4BモデルはCPUでしか動作できません——この構成ではGPUアクセラレーションが失敗します。PhoneClaw自身のREADMEは、サイドロードインストールにはE2Bモデルを、E4Bで最良のパフォーマンスを得るには正規のXcodeまたはTestFlightビルドを推奨しています。 READMEによるダウンロードサイズは、E2Bが約2.4 GB、E4Bが約3.4 GBです。
+- **ネイティブモバイルSkills** — 各機能は1つのMarkdownファイル（`SKILL.md`）で、自作して追加し、アプリ内で再読み込みできます
+- **Mac Gateway** — 同じローカルネットワークのMacとペアリングし、Mac側のOllama、Codex CLI、Antigravity CLIへ依頼を送信。CLIプロバイダーとOllamaのクラウドモデルは、依頼を各社のクラウドサービスへ転送します
+- ウェブ検索とMac Gatewayでの推論は、ユーザーが選んだときに実行されます。個人データは標準では端末内で処理されます。開発者の[プライバシーポリシー](https://kellyvv.github.io/PhoneClaw/privacy/)は、端末の機種、OSバージョン、クラッシュ情報、インストール識別子などの限定的な診断データを収集する場合があるとも記しています。
+- **PhoneClawの導入方法は3つあります**が、最も簡単なTestFlightは2026年12月13日時点で新規テスターを受け付けていません。
+- 参加済みの方のみ。[TestFlightベータ](https://testflight.apple.com/join/YuUSwq78)は2026年12月13日時点で新規テスターを受け付けていません。
+- [IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)（2026年5月12日）をダウンロードし、[Sideloadly](https://sideloadly.io/)などで署名してインストールします。E4BはCPUのみで動作し、LiveLandなどの後の機能は含まれません。
+- 要件：iOS 17.0以降。手動ビルドにはmacOS、Xcode 16以降、CocoaPods、実機、Apple IDが必要です。Android版はありません。App Storeにある同名のPhoneClawアプリは別の開発者のもので、このプロジェクトではありません。
+- スター${st.ja('phoneclaw')}、リポジトリ最終更新2026年8月6日、ダウンロード可能な最新アプリ版v1.4.0（2026年5月12日）。GitHubより。
+- 導入前に[GitHubリポジトリ](https://github.com/kellyvv/PhoneClaw)で要件と提供状況を確認してください。TestFlightベータは満員や終了になることがあり、手順はリリースごとに変わる場合があります。
+- IPAのサイドロードや、Xcodeでのオープンソースアプリのビルドにも抵抗がない場合
+- App Store版が必要な場合 — このプロジェクトはApp Storeで配布されていません
+- iPhoneが、READMEがE2Bモデルの最低条件とするA16チップより古い場合
+- 間違い1：TestFlightベータに参加できると思い込む
+- [TestFlightのページ](https://testflight.apple.com/join/YuUSwq78)は2026年12月13日時点で新規テスターを受け付けていないと表示していました。残る方法は[未署名IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)かソースからのビルドです。
+- ここで扱うオープンソースプロジェクトはAndroidアプリを提供していません。READMEによると、同名のAndroid向けプロジェクトやストアアプリは無関係です。
+- 間違い4：Mac Gatewayは常にローカルだと考える
+- iPhoneが通信するのは、同じローカルネットワークのペアリング済みMacだけです。Ollamaのローカルモデルなら依頼はそのMacに留まりますが、[開発者のプライバシーポリシー](https://kellyvv.github.io/PhoneClaw/privacy/)によると、Ollamaのクラウドモデル、Codex CLI、Antigravity CLIなどは各社のサービスへ転送します。
+- App Storeの[PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965)は別の開発者のアプリです。掲載情報では、パソコンで動くAIエージェント向けのクライアントで、機能はアプリ内課金で解放されます。ここでレビューするプロジェクトではありません。
+- [TestFlightベータ](https://testflight.apple.com/join/YuUSwq78)は2026年12月13日時点で新規テスターを受け付けていません。[未署名IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)をSideloadlyなどで署名してインストールするか、Xcode 16以降でビルドします。
+- 端末上のモデルは、カレンダー、リマインダー、連絡先、クリップボード、ヘルスデータ、カメラ入力を標準で端末内で処理します。ウェブ検索、URL読み込み、Mac Gatewayは選んだときに通信し、Gatewayの先のCLIプロバイダーやOllamaのクラウドモデルは依頼を受け取ります。[プライバシーポリシー](https://kellyvv.github.io/PhoneClaw/privacy/)には限定的な診断データの記載もあります。
+- PhoneClawの[GitHub](https://github.com/kellyvv/PhoneClaw)スターは${st.ja('phoneclaw')}です。最新の数はリポジトリで確認してください。
+- PhoneClawは今もメンテナンスされていますか？
+- リポジトリの最終更新は2026年8月6日、ダウンロード可能な最新版は2026年5月12日のv1.4.0です。アーカイブはされていませんが、3か月以上更新がないため、メンテナンスされていない可能性があります。
+- PhoneClawはApp Storeにありますか？
+- このオープンソースプロジェクトはありません。App Storeの[PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965)は別の開発者のもので、パソコン上のエージェント向けクライアントです。
+- はい。モデルを端末に入れれば、ローカル経路はオフラインで動きます。推論とローカルSkillsは端末上で実行されます。ウェブ検索、URL読み込み、Mac Gatewayには通信が必要です。
+- PhoneClawに自作のSkillを追加できますか？
+- はい。Skillはアプリのデータフォルダに置くMarkdownファイル`SKILL.md`で、アプリ内で再読み込みできます。新しいネイティブ機能やネットワークツールが必要な場合はコードの変更も必要です。
+- このレビューで使用したスター数、ライセンス、最終更新日。
+- https://github.com/kellyvv/PhoneClaw/releases
+- アプリ版v1.4.0とMac Gatewayのダウンロード。
+- https://kellyvv.github.io/PhoneClaw/privacy/
+- ローカル処理、通信機能、診断データに関する開発者の説明。
+- [Phone Harnessレビュー](/ja/power-local-llm/phone-harness-review) — コーディングエージェントがパソコンから電話を操作するツール。
+- **警告：PhoneClaw自2026年8月6日起没有任何更新（最新可下载的应用版本为v1.4.0，2026年5月12日），可能已无人维护，使用前请先确认。** **PhoneClaw是一款免费开源的iOS应用（[github.com/kellyvv/PhoneClaw](https://github.com/kellyvv/PhoneClaw)），在设备端运行Gemma 4（E2B/E4B）和MiniCPM-V 4.6，在手机上充当AI代理**——处理日历、提醒事项、联系人、剪贴板、健康数据和相机输入，默认在手机上完成处理。采用Apache-2.0许可，GitHub star数${st.zh
+- PhoneClaw是一款免费开源的iOS应用，直接在iPhone上运行AI模型（Gemma 4、MiniCPM-V），作为本地代理处理日历、提醒事项、联系人和相机任务。[TestFlight测试版](https://testflight.apple.com/join/YuUSwq78)在2026年12月13日不接受新测试者，请安装[GitHub Releases](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)中的未签名IPA，或用Xcode从源码构建。需要iOS 17.0或更高版本。
+- 免费开源（Apache-2.0），GitHub star数${st.zh('phoneclaw')}；仓库自2026年8月6日起无更新
+- 通过[未签名IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)或Xcode 16+构建安装；TestFlight已停止接收新测试者
+- PhoneClaw是一款免费开源（Apache-2.0）的iOS应用，在设备端运行Gemma 4和MiniCPM-V模型，作为本地手机代理处理日历、提醒事项、联系人、剪贴板、健康数据和相机输入，默认在手机上处理。
+- PhoneClaw不把请求发给云端AI服务，而是直接在你的iPhone上运行模型。它可以查看日历、记笔记、识别相机画面或管理提醒。只有使用网页搜索、Mac Gateway等功能以及有限的应用诊断时，数据才会离开手机。
+- GitHub star数${st.zh('phoneclaw')}；仓库最后一次更新为2026年8月6日，距本次修订已超过三个月
+- 通过[未签名IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)（需自行签名）或Xcode 16+构建安装；[TestFlight测试版](https://testflight.apple.com/join/YuUSwq78)在2026年12月13日已不接受新测试者
+- 分发方式：iOS应用，提供TestFlight测试版、GitHub Releases中的未签名IPA以及可手动构建的源码
+- PhoneClaw是由个人维护的小型开源项目，并非公司产品。仓库最后一次更新是2026年8月6日，支持和修复情况不确定。
+- 一项已记录的限制：在旁加载（非Xcode、非TestFlight）安装的情况下，旁加载签名施加的内存上限意味着E4B模型只能在CPU上运行——GPU加速在这种配置下会失败。PhoneClaw自身的README建议在旁加载安装时使用E2B模型，并使用正规的Xcode或TestFlight构建以获得E4B的最佳性能。 README给出的下载大小约为：E2B 2.4 GB，E4B 3.4 GB。
+- **原生移动Skills**——每项能力是一个Markdown文件（`SKILL.md`），可以添加自己的文件并在应用内重新加载
+- **Mac Gateway**——与同一局域网内的Mac配对，把请求发给Mac上的Ollama、Codex CLI或Antigravity CLI；CLI提供方和Ollama云端模型会把请求转发到各自的云服务
+- 网页搜索和Mac Gateway推理由用户主动触发。个人数据默认在手机上处理。开发者的[隐私政策](https://kellyvv.github.io/PhoneClaw/privacy/)还说明应用可能收集有限的诊断数据，例如设备型号、系统版本、崩溃信息和安装标识符。
+- **PhoneClaw有三种安装方式**，但最简单的TestFlight在2026年12月13日已不接受新测试者。
+- 仅限已加入者：[TestFlight测试版](https://testflight.apple.com/join/YuUSwq78)在2026年12月13日不接受新测试者。
+- 下载[IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)（2026年5月12日），然后签名安装，例如使用[Sideloadly](https://sideloadly.io/)。E4B只能在CPU上运行，LiveLand等后续功能不在此版本中。
+- 要求：iOS 17.0或更高版本；手动构建需要macOS、Xcode 16或更高版本、CocoaPods、真机和Apple ID。没有Android版本。App Store上名为PhoneClaw的应用来自另一位开发者，并非本项目。
+- star数${st.zh('phoneclaw')}；仓库最后更新2026年8月6日；最新可下载应用版本v1.4.0（2026年5月12日），据GitHub。
+- 安装前请在[GitHub仓库](https://github.com/kellyvv/PhoneClaw)核实要求和可用性。TestFlight测试版可能名额已满或关闭，安装步骤也可能随版本变化。
+- 你能接受自行侧载IPA，或用Xcode从源码构建开源应用
+- 你需要App Store版本——本项目不通过App Store分发
+- 你的iPhone早于A16芯片（README所列E2B模型的最低要求）
+- 2026年12月13日[TestFlight页面](https://testflight.apple.com/join/YuUSwq78)显示测试版不接受新测试者。其余途径是[未签名IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)或从源码构建。
+- 本文所述的开源项目不提供Android应用。其README说明，同名的Android项目和商店应用与之无关。
+- iPhone只与同一局域网内已配对的Mac通信。使用Ollama本地模型时请求留在该Mac上；但据[开发者隐私政策](https://kellyvv.github.io/PhoneClaw/privacy/)，Ollama云端模型、Codex CLI、Antigravity CLI等会把请求转发到各自的服务。
+- App Store上的[PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965)来自另一位开发者。其页面描述它是连接电脑上AI代理的客户端，功能需通过应用内购买解锁。它不是本文评测的项目。
+- [TestFlight测试版](https://testflight.apple.com/join/YuUSwq78)在2026年12月13日不接受新测试者。请用Sideloadly等工具签名安装[未签名IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)，或用Xcode 16及以上版本构建。
+- 设备端模型默认在手机上处理日历、提醒事项、联系人、剪贴板、健康数据和相机输入。网页搜索、读取网址和Mac Gateway在你选择时联网，Gateway后面的CLI提供方或Ollama云端模型会收到请求。[隐私政策](https://kellyvv.github.io/PhoneClaw/privacy/)还提到有限的诊断数据。
+- PhoneClaw在[GitHub](https://github.com/kellyvv/PhoneClaw)上的star数为${st.zh('phoneclaw')}。最新数字请查看仓库。
+- 仓库最后一次更新是2026年8月6日，最新可下载版本是2026年5月12日的v1.4.0。仓库未归档，但超过三个月没有更新，可能已无人维护。
+- 本开源项目没有。App Store上的[PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965)来自另一位开发者，是连接电脑上代理的客户端。
+- 可以。模型下载到手机后，本地路径可离线运行：推理和本地Skills都在设备上执行。网页搜索、读取网址和Mac Gateway需要网络。
+- 可以。Skill是放在应用数据目录中的Markdown文件`SKILL.md`，可在应用内重新加载。如果需要新的原生或网络工具，还要修改代码。
+- https://github.com/kellyvv/PhoneClaw/releases
+- 应用版本v1.4.0和Mac Gateway下载。
+- https://kellyvv.github.io/PhoneClaw/privacy/
+- [Phone Harness评测](/zh/power-local-llm/phone-harness-review)——让编程代理从电脑控制手机的工具。
+- **تحذير: لم يتلقَّ PhoneClaw أي تحديث منذ 6 أغسطس 2026 (أحدث إصدار للتطبيق قابل للتنزيل: v1.4.0 بتاريخ 12 مايو 2026)، لذا قد يكون غير مدعوم — تحقق قبل الاعتماد عليه.** **PhoneClaw تطبيق iOS مجاني ومفتوح المصدر ([github.com/kellyvv/PhoneClaw](https://github.com/kellyvv/PhoneClaw)) يشغّل Gemma 4 (E2B/
+- PhoneClaw تطبيق iOS مجاني ومفتوح المصدر يشغّل نماذج الذكاء الاصطناعي (Gemma 4 وMiniCPM-V) مباشرةً على آيفون ليعمل كوكيل محلي للتقويم والتذكيرات وجهات الاتصال والكاميرا. لم تكن [نسخة TestFlight](https://testflight.apple.com/join/YuUSwq78) تقبل مختبرين جدداً في 13 ديسمبر 2026، فثبّت ملف IPA غير الموقّ
+- مجاني ومفتوح المصدر (Apache-2.0)، ${st.ar('phoneclaw')} نجمة على GitHub؛ لا تحديث للمستودع منذ 6 أغسطس 2026
+- التثبيت عبر [ملف IPA غير الموقّع v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) أو البناء بـXcode 16+؛ كان TestFlight مغلقاً أمام المختبرين الجدد
+- PhoneClaw تطبيق iOS مجاني ومفتوح المصدر (Apache-2.0) يشغّل نموذجي Gemma 4 وMiniCPM-V على الجهاز ويعمل كوكيل هاتف محلي للتقويم والتذكيرات وجهات الاتصال والحافظة وبيانات الصحة والكاميرا، ويعالجها على الهاتف افتراضياً.
+- بدلاً من إرسال الطلب إلى خدمة ذكاء اصطناعي سحابية، يشغّل PhoneClaw النموذج مباشرةً على آيفون الخاص بك. فيمكنه الاطلاع على التقويم وتدوين الملاحظات وقراءة الكاميرا وإدارة التذكيرات. لا تغادر البيانات الهاتف إلا مع ميزات مثل البحث على الويب أو Mac Gateway، إضافةً إلى بيانات تشخيصية محدودة.
+- ${st.ar('phoneclaw')} نجمة على GitHub؛ آخر تحديث للمستودع كان في 6 أغسطس 2026، أي قبل أكثر من ثلاثة أشهر من هذه المراجعة
+- التثبيت عبر [ملف IPA غير الموقّع v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) (توقّعه بنفسك) أو البناء بـXcode 16+؛ كانت [نسخة TestFlight](https://testflight.apple.com/join/YuUSwq78) مغلقة أمام المختبرين الجدد في 13 ديسمبر 2026
+- التوزيع: تطبيق iOS متاح كنسخة تجريبية على TestFlight وكملف IPA غير موقّع على GitHub Releases وكشيفرة مصدرية للبناء اليدوي
+- PhoneClaw مشروع صغير مفتوح المصدر يديره فرد، وليس منتجاً لشركة. آخر تحديث للمستودع في 6 أغسطس 2026، لذا فإن الدعم والإصلاحات غير مؤكدة.
+- قيد موثّق واحد: في عمليات التثبيت الجانبي (sideload، أي بدون Xcode أو TestFlight)، يعني الحد الأقصى للذاكرة الذي يفرضه توقيع التثبيت الجانبي أن نموذج E4B لا يمكنه العمل إلا على وحدة المعالجة المركزية (CPU) — تفشل تسريع وحدة معالجة الرسوميات (GPU) في هذا الإعداد. يوصي ملف README الخاص بـ PhoneClaw نف
+- **مهارات أصلية للهاتف** — كل قدرة هي ملف Markdown (`SKILL.md`)، ويمكنك إضافة ملفاتك وإعادة تحميلها داخل التطبيق
+- **Mac Gateway** — يقترن بجهاز Mac على الشبكة المحلية نفسها ويرسل الطلبات إلى Ollama أو Codex CLI أو Antigravity CLI عليه؛ ومزودو CLI ونماذج Ollama السحابية يمررون الطلب إلى خدماتهم السحابية
+- البحث على الويب والاستدلال عبر Mac Gateway يبدأهما المستخدم. تُعالج البيانات الشخصية على الهاتف افتراضياً. وتذكر [سياسة الخصوصية](https://kellyvv.github.io/PhoneClaw/privacy/) للمطوّر أن التطبيق قد يجمع بيانات تشخيصية محدودة، مثل طراز الجهاز وإصدار النظام ومعلومات الأعطال ومعرّف التثبيت.
+- **هناك ثلاث طرق لتثبيت PhoneClaw**، لكن أسهلها، TestFlight، لم تكن تقبل مختبرين جدداً في 13 ديسمبر 2026.
+- لمن لديه وصول فقط: لم تكن [نسخة TestFlight](https://testflight.apple.com/join/YuUSwq78) تقبل مختبرين جدداً في 13 ديسمبر 2026.
+- نزّل [ملف IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) (12 مايو 2026) ثم وقّعه وثبّته، مثلاً باستخدام [Sideloadly](https://sideloadly.io/). يعمل E4B على المعالج المركزي فقط، ولا يتضمن هذا الإصدار ميزات لاحقة مثل LiveLand.
+- المتطلبات: iOS 17.0 أو أحدث؛ وللبناء اليدوي macOS مع Xcode 16 أو أحدث وCocoaPods وجهاز حقيقي وApple ID. لا توجد نسخة لنظام Android. التطبيق المسمى PhoneClaw على App Store من مطوّر آخر وليس هذا المشروع.
+- ${st.ar('phoneclaw')} نجمة؛ آخر تحديث للمستودع 6 أغسطس 2026؛ أحدث إصدار قابل للتنزيل v1.4.0 (12 مايو 2026)، وفق GitHub.
+- تحقق من المتطلبات والتوفر في [مستودع GitHub](https://github.com/kellyvv/PhoneClaw) قبل التثبيت. قد تمتلئ نسخة TestFlight التجريبية أو تُغلق، وقد تتغير خطوات الإعداد بين الإصدارات.
+- لا تمانع تحميل ملف IPA بنفسك أو بناء تطبيق مفتوح المصدر باستخدام Xcode
+- تحتاج إلى إصدار على App Store — هذا المشروع لا يُوزَّع عبر App Store
+- كان آيفون لديك أقدم من شريحة A16، وهي الحد الأدنى الذي يذكره README لنموذج E2B
+- الخطأ 1: توقع أن نسخة TestFlight مفتوحة
+- ذكرت [صفحة TestFlight](https://testflight.apple.com/join/YuUSwq78) في 13 ديسمبر 2026 أن النسخة التجريبية لا تقبل مختبرين جدداً. يبقى [ملف IPA غير الموقّع v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) أو البناء من المصدر.
+- المشروع مفتوح المصدر المعروض هنا لا يقدم تطبيق Android. ويذكر README أن مشاريع وتطبيقات Android التي تحمل الاسم نفسه لا علاقة لها به.
+- الخطأ 4: افتراض أن Mac Gateway محلي دائماً
+- لا يتواصل آيفون إلا مع جهاز Mac المقترن على الشبكة المحلية نفسها. مع نماذج Ollama المحلية يبقى الطلب على ذلك الجهاز، أما نماذج Ollama السحابية وCodex CLI وAntigravity CLI وغيرها فتمرره إلى خدماتها، وفق [سياسة خصوصية المطوّر](https://kellyvv.github.io/PhoneClaw/privacy/).
+- الخطأ 5: تثبيت تطبيق App Store الذي يحمل الاسم نفسه
+- تطبيق [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965) على App Store من مطوّر آخر. تصفه صفحته بأنه عميل لوكيل ذكاء اصطناعي يعمل على حاسوبك، وتُفتح ميزاته بالشراء داخل التطبيق. وهو ليس المشروع الذي نراجعه هنا.
+- لم تكن [نسخة TestFlight](https://testflight.apple.com/join/YuUSwq78) تقبل مختبرين جدداً في 13 ديسمبر 2026. وقّع وثبّت [ملف IPA غير الموقّع v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)، مثلاً باستخدام Sideloadly، أو ابنِ التطبيق بـXcode 16 أو أحدث.
+- تعالج النماذج على الجهاز التقويم والتذكيرات وجهات الاتصال والحافظة وبيانات الصحة والكاميرا على الهاتف افتراضياً. يستخدم البحث على الويب وقراءة الروابط وMac Gateway الشبكة عندما تختارها، ويتلقى مزودو CLI أو نماذج Ollama السحابية خلف Gateway الطلب. وتذكر [سياسة الخصوصية](https://kellyvv.github.io/Phon
+- لدى PhoneClaw ${st.ar('phoneclaw')} نجمة على [GitHub](https://github.com/kellyvv/PhoneClaw). راجع المستودع لمعرفة العدد الحالي.
+- هل ما زال PhoneClaw مدعوماً؟
+- آخر تحديث للمستودع كان في 6 أغسطس 2026، وأحدث إصدار قابل للتنزيل هو v1.4.0 بتاريخ 12 مايو 2026. المستودع غير مؤرشف، لكن غياب التحديثات لأكثر من ثلاثة أشهر يعني أنه قد يكون غير مدعوم.
+- هل PhoneClaw متوفر على App Store؟
+- ليس هذا المشروع مفتوح المصدر. تطبيق [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965) على App Store من مطوّر آخر، وهو عميل لوكيل على حاسوبك.
+- هل يعمل PhoneClaw دون اتصال؟
+- نعم، يعمل المسار المحلي دون اتصال بعد تنزيل نموذج على الهاتف: يجري الاستدلال والمهارات المحلية على الجهاز. أما البحث على الويب وقراءة الروابط وMac Gateway فتحتاج إلى شبكة.
+- هل يمكنني إضافة مهاراتي إلى PhoneClaw؟
+- نعم. المهارة ملف Markdown باسم `SKILL.md` في مجلد بيانات التطبيق ويمكن إعادة تحميله داخله. وإذا احتاجت أداة أصلية أو شبكية جديدة فيلزم تعديل الشيفرة أيضاً.
+- عدد النجوم والرخصة وتاريخ آخر تحديث المستخدمة في هذه المراجعة.
+- https://github.com/kellyvv/PhoneClaw/releases
+- إصدار التطبيق v1.4.0 وتنزيلات Mac Gateway.
+- https://kellyvv.github.io/PhoneClaw/privacy/
+- وصف المطوّر للمعالجة المحلية وميزات الشبكة والبيانات التشخيصية.
+- [مراجعة Phone Harness](/ar/power-local-llm/phone-harness-review) — أداة تتيح لوكيل برمجي التحكم في هاتف من الحاسوب.
+- **경고: PhoneClaw는 2026년 8월 6일 이후 업데이트가 없습니다(다운로드 가능한 최신 앱 버전은 v1.4.0, 2026년 5월 12일). 유지 관리되지 않을 수 있으므로 의존하기 전에 확인하십시오.** **PhoneClaw는 무료 오픈소스 iOS 앱([github.com/kellyvv/PhoneClaw](https://github.com/kellyvv/PhoneClaw))으로, Gemma 4(E2B/E4B)와 MiniCPM-V 4.6을 기기에서 실행해 아이폰 자체의 AI 에이전트로 동작합니다.** 캘린더, 미리 알림, 
+- PhoneClaw는 AI 모델(Gemma 4, MiniCPM-V)을 아이폰에서 직접 실행해 캘린더, 미리 알림, 연락처, 카메라 작업을 처리하는 무료 오픈소스 iOS 앱입니다. [TestFlight 베타](https://testflight.apple.com/join/YuUSwq78)는 2026년 12월 13일 새 테스터를 받지 않았습니다. [GitHub Releases](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)의 서명되지 않은 IPA를 설치하거나 Xcode로 빌드하십시오
+- 무료 오픈소스(Apache-2.0), GitHub 스타 ${st.ko('phoneclaw')}개; 2026년 8월 6일 이후 저장소 업데이트 없음
+- [서명되지 않은 IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0) 또는 Xcode 16+ 빌드로 설치; TestFlight는 신규 테스터에게 닫혀 있었음
+- PhoneClaw는 무료 오픈소스(Apache-2.0) iOS 앱으로, Gemma 4와 MiniCPM-V 모델을 기기에서 실행해 캘린더, 미리 알림, 연락처, 클립보드, 건강 데이터, 카메라 입력을 기본적으로 휴대폰에서 처리하는 로컬 에이전트로 동작합니다.
+- PhoneClaw는 클라우드 AI 서비스에 요청을 보내지 않고 아이폰에서 모델을 직접 실행합니다. 일정을 확인하고, 메모하고, 카메라를 읽고, 미리 알림을 관리할 수 있습니다. 웹 검색이나 Mac Gateway 같은 기능을 쓸 때와 제한적인 진단 데이터의 경우에만 데이터가 휴대폰 밖으로 나갑니다.
+- GitHub 스타 ${st.ko('phoneclaw')}개; 저장소의 마지막 업데이트는 2026년 8월 6일로, 이번 개정보다 3개월 이상 전
+- [서명되지 않은 IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)(직접 서명) 또는 Xcode 16+ 빌드로 설치; [TestFlight 베타](https://testflight.apple.com/join/YuUSwq78)는 2026년 12월 13일 신규 테스터에게 닫혀 있었음
+- 배포 방식: TestFlight 베타, GitHub Releases의 서명되지 않은 IPA, 직접 빌드할 수 있는 소스 코드로 제공되는 iOS 앱
+- PhoneClaw는 개인이 관리하는 소규모 오픈소스 프로젝트이며 회사 제품이 아닙니다. 저장소의 마지막 업데이트가 2026년 8월 6일이므로 지원과 수정은 불확실합니다.
+- 문서화된 한 가지 제한: 사이드로드(비Xcode, 비TestFlight) 설치에서는 사이드로드 서명이 부과하는 메모리 상한 때문에 E4B 모델이 CPU에서만 실행될 수 있습니다 — 해당 구성에서는 GPU 가속이 실패합니다. PhoneClaw 자체 README는 사이드로드 설치에는 E2B 모델을, E4B로 최상의 성능을 얻으려면 정식 Xcode 또는 TestFlight 빌드를 권장합니다. README에 따르면 다운로드 크기는 E2B 약 2.4 GB, E4B 약 3.4 GB입니다.
+- **네이티브 모바일 Skills** — 각 기능은 Markdown 파일(`SKILL.md`) 하나이며, 직접 만든 파일을 추가해 앱에서 다시 불러올 수 있습니다
+- **Mac Gateway** — 같은 로컬 네트워크의 Mac과 페어링해 Mac의 Ollama, Codex CLI, Antigravity CLI로 요청을 보냅니다. CLI 제공업체와 Ollama 클라우드 모델은 요청을 자체 클라우드 서비스로 전달합니다
+- 웹 검색과 Mac Gateway 추론은 사용자가 직접 실행합니다. 개인 데이터는 기본적으로 휴대폰에서 처리됩니다. 개발자의 [개인정보처리방침](https://kellyvv.github.io/PhoneClaw/privacy/)은 기기 모델, OS 버전, 충돌 정보, 설치 식별자 같은 제한적인 진단 데이터를 수집할 수 있다고도 밝힙니다.
+- **PhoneClaw 설치 방법은 세 가지**이지만, 가장 쉬운 TestFlight는 2026년 12월 13일 새 테스터를 받지 않았습니다.
+- 이미 접근 권한이 있는 경우만: [TestFlight 베타](https://testflight.apple.com/join/YuUSwq78)는 2026년 12월 13일 새 테스터를 받지 않았습니다.
+- [IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)(2026년 5월 12일)을 내려받아 [Sideloadly](https://sideloadly.io/) 등으로 서명해 설치합니다. E4B는 CPU에서만 실행되며, LiveLand 같은 이후 기능은 이 버전에 없습니다.
+- 요구 사항: iOS 17.0 이상. 직접 빌드하려면 macOS, Xcode 16 이상, CocoaPods, 실제 기기, Apple ID가 필요합니다. Android 버전은 없습니다. App Store의 동명 PhoneClaw 앱은 다른 개발자의 것이며 이 프로젝트가 아닙니다.
+- 스타 ${st.ko('phoneclaw')}개; 저장소 마지막 업데이트 2026년 8월 6일; 다운로드 가능한 최신 앱 버전 v1.4.0(2026년 5월 12일), GitHub 기준.
+- 설치 전에 [GitHub 저장소](https://github.com/kellyvv/PhoneClaw)에서 요구 사항과 제공 여부를 확인하십시오. TestFlight 베타는 정원이 차거나 종료될 수 있고, 설치 절차는 버전마다 바뀔 수 있습니다.
+- IPA 사이드로드나 Xcode로 오픈소스 앱을 빌드하는 데 거부감이 없는 경우
+- App Store 버전이 필요한 경우 — 이 프로젝트는 App Store로 배포되지 않습니다
+- 아이폰이 README가 E2B 모델의 최소 사양으로 제시한 A16 칩보다 오래된 경우
+- 실수 1: TestFlight 베타가 열려 있다고 기대하기
+- 2026년 12월 13일 [TestFlight 페이지](https://testflight.apple.com/join/YuUSwq78)는 새 테스터를 받지 않는다고 안내했습니다. 남은 방법은 [서명되지 않은 IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)이나 소스 빌드입니다.
+- 여기서 다루는 오픈소스 프로젝트는 Android 앱을 제공하지 않습니다. README에 따르면 같은 이름의 Android 프로젝트와 스토어 앱은 무관합니다.
+- 실수 4: Mac Gateway가 항상 로컬이라고 생각하기
+- 아이폰은 같은 로컬 네트워크에 페어링된 Mac과만 통신합니다. Ollama 로컬 모델이면 요청이 그 Mac에 남지만, [개발자 개인정보처리방침](https://kellyvv.github.io/PhoneClaw/privacy/)에 따르면 Ollama 클라우드 모델, Codex CLI, Antigravity CLI 등은 자체 서비스로 전달합니다.
+- 실수 5: App Store의 동명 앱 설치하기
+- App Store의 [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965)는 다른 개발자의 앱입니다. 앱 설명에 따르면 컴퓨터에서 실행되는 AI 에이전트용 클라이언트이며 기능은 인앱 구매로 열립니다. 여기서 리뷰하는 프로젝트가 아닙니다.
+- [TestFlight 베타](https://testflight.apple.com/join/YuUSwq78)는 2026년 12월 13일 새 테스터를 받지 않았습니다. [서명되지 않은 IPA v1.4.0](https://github.com/kellyvv/PhoneClaw/releases/tag/v1.4.0)을 Sideloadly 등으로 서명해 설치하거나 Xcode 16 이상으로 빌드하십시오.
+- 기기 모델은 캘린더, 미리 알림, 연락처, 클립보드, 건강 데이터, 카메라 입력을 기본적으로 휴대폰에서 처리합니다. 웹 검색, URL 읽기, Mac Gateway는 선택할 때 네트워크를 사용하며, Gateway 뒤의 CLI 제공업체나 Ollama 클라우드 모델은 요청을 받습니다. [개인정보처리방침](https://kellyvv.github.io/PhoneClaw/privacy/)에는 제한적인 진단 데이터도 언급됩니다.
+- PhoneClaw의 [GitHub](https://github.com/kellyvv/PhoneClaw) 스타는 ${st.ko('phoneclaw')}개입니다. 최신 수치는 저장소에서 확인하십시오.
+- 저장소의 마지막 업데이트는 2026년 8월 6일이고, 다운로드 가능한 최신 버전은 2026년 5월 12일의 v1.4.0입니다. 저장소가 보관 처리되지는 않았지만 3개월 넘게 업데이트가 없어 유지 관리되지 않을 수 있습니다.
+- PhoneClaw는 App Store에 있습니까?
+- 이 오픈소스 프로젝트는 없습니다. App Store의 [PhoneClaw-AI Agent Assistant](https://apps.apple.com/us/app/phoneclaw-ai-agent-assistant/id6782538965)는 다른 개발자의 것으로, 컴퓨터의 에이전트에 연결하는 클라이언트입니다.
+- 네. 모델을 휴대폰에 받은 뒤에는 로컬 경로가 오프라인에서 작동하며, 추론과 로컬 Skills는 기기에서 실행됩니다. 웹 검색, URL 읽기, Mac Gateway에는 네트워크가 필요합니다.
+- PhoneClaw에 직접 만든 Skill을 추가할 수 있습니까?
+- 네. Skill은 앱 데이터 폴더의 Markdown 파일 `SKILL.md`이며 앱에서 다시 불러올 수 있습니다. 새 네이티브 도구나 네트워크 도구가 필요하면 코드 수정도 필요합니다.
+- 이 리뷰에 사용한 스타 수, 라이선스, 마지막 업데이트 날짜.
+- https://github.com/kellyvv/PhoneClaw/releases
+- 앱 버전 v1.4.0과 Mac Gateway 다운로드.
+- https://kellyvv.github.io/PhoneClaw/privacy/
+- 로컬 처리, 네트워크 기능, 진단 데이터에 대한 개발자 설명.
+- [Phone Harness 리뷰](/ko/power-local-llm/phone-harness-review) — 코딩 에이전트가 컴퓨터에서 휴대폰을 제어하는 도구.
