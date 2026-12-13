@@ -19,7 +19,7 @@
       "images": []
     },
     "best-local-llms-portuguese-language-2026": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-14",
       "hasSections": true,
@@ -1431,7 +1431,7 @@
       "images": []
     },
     "local-rag-2026": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1449,11 +1449,11 @@
       "images": [
         {
           "url": "/images/local-rag-2026-pipeline-en.svg",
-          "title": "Local RAG architecture split into two pipelines: indexing converts documents into 500-1000 token chunks and 768-1536 dimension embeddings stored in a vector database, while query time retrieves the top 5-10 matching chunks for the local LLM to generate a sourced answer."
+          "title": "Local RAG architecture split into two pipelines: indexing converts documents into 500-1000 token chunks and embeddings stored in a vector database, while query time retrieves the top 5-10 matching chunks for the local LLM to generate a sourced answer."
         },
         {
           "url": "/images/local-rag-2026-vector-db-comparison-en.svg",
-          "title": "Five vector databases compared for local RAG: Chroma (embedded, under 1M documents), Qdrant and Milvus (distributed, unlimited capacity), Weaviate (graph plus vector), and Pinecone (managed cloud)."
+          "title": "Five vector databases for local RAG: Chroma (library or server), Qdrant, Milvus and Weaviate (self-hosted or cloud) and Pinecone (managed cloud)."
         }
       ]
     },
@@ -1664,7 +1664,7 @@
       ]
     },
     "why-enterprises-use-local-llms": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-04",
       "hasSections": true,
@@ -1682,11 +1682,11 @@
       "images": [
         {
           "url": "/images/why-enterprises-use-local-llms-adoption-motivations-en.svg",
-          "title": "Three enterprise drivers for local LLM adoption: cost control, compliance with GDPR, HIPAA, and SOC2, and full data sovereignty over infrastructure."
+          "title": "Three enterprise drivers for local LLM adoption: cost control, compliance work around GDPR, HIPAA and SOC 2, and control over data and infrastructure."
         },
         {
           "url": "/images/why-enterprises-use-local-llms-deployment-architecture-en.svg",
-          "title": "Enterprise local LLM deployment architecture: employees and internal apps route through an internal API gateway to on-premises LLM servers behind a firewall/VPN boundary, with external cloud APIs blocked."
+          "title": "Example enterprise local LLM architecture: employees and internal apps go through an internal API gateway to on-premises LLM servers inside a firewall/VPN boundary, with external cloud APIs blocked."
         }
       ]
     },
@@ -2283,7 +2283,7 @@
       "images": []
     },
     "best-nas-storage-local-llm": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -2310,7 +2310,7 @@
       ]
     },
     "vpn-for-local-llm-users": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-05",
       "hasSections": true,
@@ -2751,7 +2751,7 @@
       ]
     },
     "qwen-gdpr-privacy-manifesto-2026": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-16",
       "hasSections": true,
@@ -2945,7 +2945,7 @@
       "images": []
     },
     "apple-on-device-ai-vs-local-llms": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-13",
       "hasSections": true,
@@ -2963,11 +2963,11 @@
       "images": [
         {
           "url": "/images/apple-on-device-ai-vs-local-llms-three-tier-architecture-en.svg",
-          "title": "Apple Intelligence routes tasks through three tiers: on-device AFM Core (never touches Google), Private Cloud Compute on Apple's own servers (also no Google), and AFM 3 Cloud Pro running on Nvidia GPUs inside Google Cloud."
+          "title": "Apple Intelligence runs models on your device, on Private Cloud Compute with Apple silicon, and for AFM 3 Cloud Pro on Private Cloud Compute with NVIDIA GPUs in Google Cloud."
         },
         {
           "url": "/images/apple-on-device-ai-vs-local-llms-afm-vs-selfhosted-comparison-en.svg",
-          "title": "Apple AFM 3 Core Advanced is a 20B sparse model activating 1–4B parameters per prompt with closed weights, versus self-hosted local LLMs (Qwen, Llama, Gemma) at 3B–70B+ with open weights and full control."
+          "title": "AFM 3 Core Advanced has 20B parameters, 1–4B active per request, with closed weights. Self-hosted local LLMs such as Qwen, Llama or Gemma have open weights and give you full control."
         }
       ]
     },
@@ -2999,7 +2999,7 @@
       ]
     },
     "best-saudi-arabic-local-llms-allam-2026": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-14",
       "hasSections": true,
@@ -3017,7 +3017,7 @@
       "images": [
         {
           "url": "/images/best-saudi-arabic-local-llms-allam-2026-aralingbench-score-gap-en.svg",
-          "title": "AraLingBench score comparison: ALLaM 7B scores 72–74% versus 40–62% for Qwen2.5 7B, a gap of up to 32 percentage points on Arabic linguistic tasks."
+          "title": "AraLingBench: ALLaM-7B-Instruct scored 74.0% and Qwen2.5-7B-Instruct 51.3%, a gap of 22.7 percentage points."
         },
         {
           "url": "/images/best-saudi-arabic-local-llms-allam-2026-vram-by-model-size-en.svg",
@@ -3103,7 +3103,7 @@
       ]
     },
     "galaxy-vs-iphone-on-device-ai-2026": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-15",
       "hasSections": true,
@@ -3121,11 +3121,11 @@
       "images": [
         {
           "url": "/images/galaxy-vs-iphone-on-device-ai-2026-feature-comparison-en.svg",
-          "title": "Galaxy S26 vs iPhone 16 on-device AI feature comparison: Call Screening and Smart Replies run fully on-device on both phones, Personal Digest and Image Generation are hybrid or cloud-dependent on iPhone 16, and Creative Studio requires cloud on Galaxy S26."
+          "title": "Where five AI jobs run on a Galaxy S26 and an iPhone 18 Pro, based on Samsung's and Apple's published information."
         },
         {
           "url": "/images/galaxy-vs-iphone-on-device-ai-2026-onchip-architecture-en.svg",
-          "title": "On-device AI architecture: Exynos 2600 (NPU) feeds the Personal Data Engine to power Galaxy AI features like Call Screening and Now Nudge directly on-device, while A18 Pro feeds AFM 3 Core (3B/20B) to power Apple Intelligence, escalating to Gemini or Private Cloud Compute only for complex tasks."
+          "title": "On the Galaxy, on-device models feed features such as translation; on the iPhone, Apple's foundation models feed Apple Intelligence. Both can also use cloud processing."
         }
       ]
     },
@@ -3618,7 +3618,7 @@
   },
   "prompt-engineering": {
     "build-a-prompt-library": {
-      "dateModified": "2026-08-30",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -3753,7 +3753,7 @@
       "images": []
     },
     "prompt-for-speed": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-22",
       "hasSections": true,
@@ -3802,7 +3802,7 @@
       ]
     },
     "prompt-with-images": {
-      "dateModified": "2026-09-01",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-25",
       "hasSections": true,
@@ -3883,8 +3883,8 @@
       ]
     },
     "write-better-code-with-ai": {
-      "dateModified": "2026-08-31",
-      "lastFactChecked": "2026-08-31 against Claude Opus 5, GPT-5.6, Gemini 3.1 Pro release data",
+      "dateModified": "2026-12-13",
+      "lastFactChecked": "2026-12-13 against Anthropic, OpenAI, Google and Veracode publications",
       "publishDate": "2026-03-22",
       "hasSections": true,
       "langs": [
@@ -3937,7 +3937,7 @@
       "images": []
     },
     "teaching-with-ai": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-23",
       "hasSections": true,
@@ -3955,7 +3955,7 @@
       "images": []
     },
     "extract-and-summarise": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-23",
       "hasSections": true,
@@ -4000,7 +4000,7 @@
       ]
     },
     "control-the-output": {
-      "dateModified": null,
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -4018,8 +4018,8 @@
       "images": []
     },
     "your-brand-voice-ai": {
-      "dateModified": "2026-08-28",
-      "lastFactChecked": "2026-06-14",
+      "dateModified": "2026-12-13",
+      "lastFactChecked": "2026-12-13",
       "publishDate": "2026-03-24",
       "hasSections": true,
       "langs": [
@@ -4072,7 +4072,7 @@
       "images": []
     },
     "prompt-injection-and-security": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-30",
       "hasSections": true,
@@ -4117,7 +4117,7 @@
       ]
     },
     "open-source-vs-proprietary-llms": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -4153,7 +4153,7 @@
       "images": []
     },
     "which-framework-to-use": {
-      "dateModified": null,
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -4189,7 +4189,7 @@
       "images": []
     },
     "ape-framework": {
-      "dateModified": null,
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -4207,7 +4207,7 @@
       "images": []
     },
     "craft-framework": {
-      "dateModified": null,
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -4243,7 +4243,7 @@
       "images": []
     },
     "specs-framework": {
-      "dateModified": "2026-08-30",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -4261,8 +4261,8 @@
       "images": []
     },
     "risen-framework": {
-      "dateModified": "2026-08-31",
-      "lastFactChecked": "2026-05-04 — RISEN framework original paper (Yao et al., 2023), PromptQuorum native RISEN implementation",
+      "dateModified": "2026-12-13",
+      "lastFactChecked": "2026-12-13",
       "publishDate": "2026-03-24",
       "hasSections": true,
       "langs": [
@@ -4279,7 +4279,7 @@
       "images": []
     },
     "trace-framework": {
-      "dateModified": "2026-09-01",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-24",
       "hasSections": true,
@@ -4526,7 +4526,7 @@
       "images": []
     },
     "prompt-engineering-glossary": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-03-28",
       "hasSections": true,
@@ -4718,7 +4718,7 @@
       "images": []
     },
     "prompt-engineering-vs-rag": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-10",
       "hasSections": true,
@@ -4754,7 +4754,7 @@
       "images": []
     },
     "prompt-evaluation-metrics": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-04-10",
       "hasSections": true,
@@ -4988,7 +4988,7 @@
       "images": []
     },
     "multi-model-prompt-testing": {
-      "dateModified": "2026-09-01",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-02",
       "hasSections": true,
@@ -5006,7 +5006,7 @@
       "images": []
     },
     "prompt-audit-regression": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-02",
       "hasSections": true,
@@ -5042,7 +5042,7 @@
       "images": []
     },
     "prompt-security-tools": {
-      "dateModified": "2026-08-31",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-02",
       "hasSections": true,
@@ -5396,7 +5396,7 @@
       ]
     },
     "asus-mini-pc-local-ai-2026": {
-      "dateModified": "2026-09-03",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-01",
       "hasSections": true,
@@ -6315,7 +6315,7 @@
       "images": []
     },
     "local-llm-personal-knowledge-base-2026": {
-      "dateModified": "2026-08-29",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-08",
       "hasSections": true,
@@ -7646,7 +7646,7 @@
       "images": []
     },
     "n8n-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -7754,7 +7754,7 @@
       "images": []
     },
     "langgraph-review": {
-      "dateModified": "2026-09-05",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -7952,7 +7952,7 @@
       "images": []
     },
     "microsoft-agent-framework-review": {
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -7970,7 +7970,7 @@
       "images": []
     },
     "llamaindex-rag-framework-review": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -8132,7 +8132,7 @@
       "images": []
     },
     "second-me-review-2026": {
-      "dateModified": "2026-09-03",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -8222,7 +8222,7 @@
       "images": []
     },
     "best-ai-marketing-software-enterprise-2026": {
-      "dateModified": "2026-09-03",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -8276,7 +8276,7 @@
       "images": []
     },
     "atomic-agent-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -8348,7 +8348,7 @@
       "images": []
     },
     "bodega-one-code-review-2026": {
-      "dateModified": "2026-09-03",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -8420,7 +8420,7 @@
       "images": []
     },
     "edge-ai-hardware-for-local-llms": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -8438,7 +8438,7 @@
       "images": []
     },
     "vla-models-robots-local-inference": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -8456,7 +8456,7 @@
       "images": []
     },
     "vlm-video-analytics-drones-edge": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-02",
       "hasSections": true,
@@ -8474,7 +8474,7 @@
       "images": []
     },
     "msty-go-review-2026": {
-      "dateModified": "2026-09-03",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-03",
       "hasSections": true,
@@ -8618,7 +8618,7 @@
       "images": []
     },
     "runanywhere-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -8803,7 +8803,7 @@
       "images": []
     },
     "noema-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -8839,7 +8839,7 @@
       "images": []
     },
     "on-device-ai-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -8929,7 +8929,7 @@
       "images": []
     },
     "osaurus-ai-review": {
-      "dateModified": "2026-09-04",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-04",
       "hasSections": true,
@@ -8947,7 +8947,7 @@
       "images": []
     },
     "hanoki-review": {
-      "dateModified": "2026-09-04",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-04",
       "hasSections": true,
@@ -8965,7 +8965,7 @@
       "images": []
     },
     "voxa-review": {
-      "dateModified": "2026-09-04",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-04",
       "hasSections": true,
@@ -8983,7 +8983,7 @@
       "images": []
     },
     "jarvis-mac-review": {
-      "dateModified": "2026-09-04",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-04",
       "hasSections": true,
@@ -9379,7 +9379,7 @@
       "images": []
     },
     "coqui-tts-review": {
-      "dateModified": "2026-09-05",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -9415,7 +9415,7 @@
       "images": []
     },
     "bark-tts-review": {
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -9433,7 +9433,7 @@
       "images": []
     },
     "styletts-2-review": {
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -9595,7 +9595,7 @@
       "images": []
     },
     "llava-review": {
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -9739,7 +9739,7 @@
       "images": []
     },
     "pocket-ai-review": {
-      "dateModified": "2026-09-11",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-11",
       "hasSections": true,
@@ -9793,7 +9793,7 @@
       "images": []
     },
     "amd-gaia-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -9847,7 +9847,7 @@
       "images": []
     },
     "hyperlink-nexa-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -10189,7 +10189,7 @@
       "images": []
     },
     "codegpt-review": {
-      "dateModified": "2026-09-05",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -10369,7 +10369,7 @@
       "images": []
     },
     "llm-farm-review": {
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -13645,7 +13645,7 @@
       "images": []
     },
     "twinny-review": {
-      "dateModified": "2026-09-05",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-05",
       "hasSections": true,
@@ -13771,7 +13771,7 @@
       "images": []
     },
     "privategpt-review": {
-      "dateModified": "2026-09-06",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-06",
       "hasSections": true,
@@ -13807,7 +13807,7 @@
       "images": []
     },
     "toolneuron-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -13915,7 +13915,7 @@
       "images": []
     },
     "solair-ai-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -14113,7 +14113,7 @@
       "images": []
     },
     "text-generator-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -14149,7 +14149,7 @@
       "images": []
     },
     "phoneclaw-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -14203,7 +14203,7 @@
       "images": []
     },
     "joplin-ai-agent-review": {
-      "dateModified": "2026-09-12",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-09-12",
       "hasSections": true,
@@ -15943,7 +15943,7 @@
       "images": []
     },
     "bestOllamaModelsRightNow": {
-      "dateModified": "2026-08-28",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -15997,7 +15997,7 @@
       ]
     },
     "canYouRunQwen3OnOllama": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-05-18",
       "hasSections": true,
@@ -18335,7 +18335,7 @@
       ]
     },
     "why-local-smart-home-beats-cloud": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18398,7 +18398,7 @@
       "images": []
     },
     "matter-local-control-guide": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18686,7 +18686,7 @@
       ]
     },
     "local-vs-cloud-voice-assistant": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-06-04",
       "hasSections": true,
@@ -18704,11 +18704,11 @@
       "images": [
         {
           "url": "/images/local-vs-cloud-voice-assistant-comparison-en.svg",
-          "title": "Local vs cloud voice assistant comparison across privacy, cost, accuracy, skills, offline, and effort: local wins 3 criteria, cloud wins 3."
+          "title": "Local vs cloud voice assistant comparison across privacy, subscription, accuracy, skills, offline, and effort: local wins 3 criteria, cloud wins 3."
         },
         {
           "url": "/images/local-vs-cloud-voice-assistant-decision-tree-en.svg",
-          "title": "Local vs cloud voice assistant decision tree: privacy, cost, or offline priority leads to local; zero setup and the widest skills leads to cloud; unsure but privacy-leaning users start local on a GPU-equipped mini PC."
+          "title": "Local vs cloud voice assistant decision tree: privacy, no-subscription, or offline priority leads to local; zero setup and the widest skills leads to cloud; unsure but privacy-leaning users start local on a GPU-equipped mini PC."
         }
       ]
     },
@@ -19282,7 +19282,7 @@
       "images": []
     },
     "best-balcony-solar-microinverters": {
-      "dateModified": "2026-09-02",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-07-02",
       "hasSections": true,
