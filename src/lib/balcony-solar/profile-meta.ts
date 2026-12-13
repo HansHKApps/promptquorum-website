@@ -57,7 +57,7 @@ export const PROFILE_META: Record<string, ProfileMeta> = {
   // Portable-power-station / battery brands — not part of the "kit-reseller layer" grouping above.
   'allpowers-balcony-solar': meta('storage', 'Guangzhou — Powerstationen und Balkonspeicher BS PRO'),
   'jackery-balcony-solar': meta('storage', 'Mutterfirma an der Shenzhen-Börse (ChiNext) seit 2022'),
-  'bluetti-balcony-solar': meta('storage', 'Balco-Serie seit 2026, bisher nur Deutschland und Frankreich'),
+  'bluetti-balcony-solar': meta('storage', 'Balkonspeicher Balco seit 2026, Start in Deutschland und Frankreich'),
   'renogy-balcony-solar': meta('storage', 'Stecker-Sets in Deutschland und UK, in den USA Inseltechnik'),
 
   // Pure reseller.
