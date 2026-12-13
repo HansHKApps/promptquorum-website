@@ -129,6 +129,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "laptop-vs-desktop-local-llm",
+        "title": "Laptop vs Desktop for Local LLMs: Thermals, Memory & 2026 Buying Guide",
+        "url": "/local-llms/laptop-vs-desktop-local-llm",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "llm-quantization-explained",
         "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
         "url": "/local-llms/llm-quantization-explained",
@@ -153,17 +161,9 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "on-prem-air-gapped-local-llm",
-        "title": "On-Prem Air-Gapped Local LLMs: Isolated Deployment for Classified Environments",
-        "url": "/local-llms/on-prem-air-gapped-local-llm",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "saudi-pdpl-data-sovereignty-local-ai-2026",
-        "title": "Saudi PDPL & Data Sovereignty: Why AI Must Run Inside the Kingdom (2026)",
-        "url": "/local-llms/saudi-pdpl-data-sovereignty-local-ai-2026",
+        "slug": "mac-vs-windows-vs-linux-local-llm",
+        "title": "Mac vs Windows vs Linux for Local LLMs 2026: Apple M5, RTX 5090, and Linux Server Compared",
+        "url": "/local-llms/mac-vs-windows-vs-linux-local-llm",
         "dateModified": "2026-12-13",
         "tier": "about"
       }
@@ -917,6 +917,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "mac-vs-windows-vs-linux-local-llm",
+        "title": "Mac vs Windows vs Linux for Local LLMs 2026: Apple M5, RTX 5090, and Linux Server Compared",
+        "url": "/local-llms/mac-vs-windows-vs-linux-local-llm",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "qwen-local-deployment-guide-2026",
         "title": "Qwen Local Deployment Guide 2026: Qwen 3.6 27B, Coder & VL Hardware Tiers",
         "url": "/local-llms/qwen-local-deployment-guide-2026",
@@ -936,14 +944,6 @@
         "slug": "anythingllm-review",
         "title": "AnythingLLM Review: Open-Source RAG and Document Chat",
         "url": "/power-local-llm/anythingllm-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "arbiter-local-ai-chat-review",
-        "title": "Arbiter Local AI Chat Review: Private Offline AI for iPhone",
-        "url": "/power-local-llm/arbiter-local-ai-chat-review",
         "dateModified": "2026-12-13",
         "tier": "about"
       }
@@ -11893,17 +11893,17 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "minisforum-ms-s1-max-local-ai-workstation",
-        "title": "Minisforum MS-S1 MAX for Local AI: Specs, Price and Verdict",
-        "url": "/local-llms/minisforum-ms-s1-max-local-ai-workstation",
+        "slug": "local-llms-vs-chatgpt-plus",
+        "title": "Local LLMs vs ChatGPT Plus 2026: 3-Year Cost Comparison of All Plans",
+        "url": "/local-llms/local-llms-vs-chatgpt-plus",
         "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
         "cluster": "local-llms",
-        "slug": "nvidia-dgx-spark-local-ai-workstation",
-        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
-        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "slug": "minisforum-ms-s1-max-local-ai-workstation",
+        "title": "Minisforum MS-S1 MAX for Local AI: Specs, Price and Verdict",
+        "url": "/local-llms/minisforum-ms-s1-max-local-ai-workstation",
         "dateModified": "2026-12-13",
         "tier": "about"
       }
@@ -12151,9 +12151,9 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "qwen-local-deployment-guide-2026",
-        "title": "Qwen Local Deployment Guide 2026: Qwen 3.6 27B, Coder & VL Hardware Tiers",
-        "url": "/local-llms/qwen-local-deployment-guide-2026",
+        "slug": "mac-vs-windows-vs-linux-local-llm",
+        "title": "Mac vs Windows vs Linux for Local LLMs 2026: Apple M5, RTX 5090, and Linux Server Compared",
+        "url": "/local-llms/mac-vs-windows-vs-linux-local-llm",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
@@ -12270,6 +12270,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "mac-vs-windows-vs-linux-local-llm",
+        "title": "Mac vs Windows vs Linux for Local LLMs 2026: Apple M5, RTX 5090, and Linux Server Compared",
+        "url": "/local-llms/mac-vs-windows-vs-linux-local-llm",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "anythingllm-vs-privategpt-vs-openwebui-rag",
         "title": "AnythingLLM vs PrivateGPT vs Open WebUI: Best Local RAG in 2026",
@@ -12314,14 +12322,6 @@
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-iphone-guide",
-        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-iphone-guide",
         "dateModified": "2026-12-13",
         "tier": "about"
       }
@@ -15024,7 +15024,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 305,
+    "totalCount": 306,
     "capped": true
   },
   "Qdrant": {
