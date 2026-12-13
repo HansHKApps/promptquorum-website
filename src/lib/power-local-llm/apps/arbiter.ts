@@ -11,12 +11,12 @@ export const app: ToolRecord = {
   categories: ['general-chat-clients'],
   interfaces: ['mobile'],
   locality: 'local',
-  platforms: ['ios'],
+  platforms: ['ios', 'mac'],
   worksWith: ['LM Studio', 'Ollama'],
   engine: 'both',
   license: 'Closed source',
-  price: 'paid',
-  hardware: { ramGb: 6, vramGb: null, cpuOnly: true }, // per App Store listing (apps.apple.com/us/app/arbiter-local-ai-chat/id6747954532) and askarbiter.ai: "iPhones and iPads with iOS 16 or later, with best performance on devices with A14 Bionic or newer and at least 6 GB of RAM" — on-device only, no discrete GPU/VRAM concept; verified 2026-09-13
+  price: 'free', // free; in-app purchases are optional tips (App Store, read 2026-12-13)
+  hardware: { ramGb: 6, vramGb: null, cpuOnly: true }, // App Store listing (read 2026-12-13): iOS 18.4+ / macOS 15+, iPhone 13 Pro or later or 6 GB RAM recommended for smooth on-device use
   stars: null,
   addedDate: '2026-09-04',
   status: 'listed',
@@ -37,6 +37,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { offline: true, importModels: true, modelDownloads: true, visionInput: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-09-14', // App Store version history, read 2026-10-16
+  lastUpstreamUpdate: '2026-11-16', // App Store (iTunes lookup) v0.3.0, read 2026-12-13
   lastUpstreamUpdateSource: 'https://apps.apple.com/app/arbiter-local-ai-chat/id6747954532',
 }
