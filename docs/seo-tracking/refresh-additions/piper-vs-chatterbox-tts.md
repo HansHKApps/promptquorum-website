@@ -1,0 +1,378 @@
+
+## 2026-12-13 (vs origin/main)
+- Piper and Chatterbox are both free, open-source text-to-speech engines, but they solve different problems. [Piper](/power-local-llm/piper-tts-review), maintained today by the [Open Home Foundation](https://www.openhomefoundation.org/) at [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl
+- **Use Piper if you need fast, fully local text-to-speech on CPU-only hardware with a fixed set of pretrained voices; use Chatterbox if you need to clone a specific voice from a short reference clip and have a GPU available.** Piper (`pip install piper-tts`) runs in real time on a Raspberry Pi and is
+- Use Piper if your priority is speed and low resource use on hardware without a GPU — it runs in real time on a Raspberry Pi, has no voice cloning, and uses a fixed set of pretrained voices per language. Use Chatterbox instead if you need to clone a specific person\'s voice from a short reference cli
+- Chatterbox: zero-shot voice cloning from ~5–10 seconds of reference audio, 0.5B-parameter Llama backbone, MIT-licensed.
+- Chatterbox is retired research since August 2026 (no updates or support); Piper 1.9.1 was released on December 11, 2026.
+- Chatterbox: zero-shot voice cloning from ~5–10 seconds of audio, 0.5B-parameter Llama backbone, MIT license, GPU recommended.
+- Chatterbox is no longer maintained. The [official repository](https://github.com/resemble-ai/chatterbox) states that it has been retired research since August 2026, with no support, updates or paid tier; the last code change was on July 21, 2026. Check this before building on it. Piper had its lates
+- **Chatterbox: zero-shot voice cloning on a Llama-based backbone.** The original Chatterbox model has 0.5 billion parameters. Resemble AI\'s [model page](https://www.resemble.ai/learn/models/chatterbox) says it clones a voice from five seconds of audio, and the repository examples use a 10-second cli
+- **The Chatterbox family.** The repository also lists Chatterbox-Turbo (350M, English), Chatterbox-Nano (110M, English, described by Resemble AI as 3x faster than real time on an 8-core CPU). A multilingual line, V3, has 500M parameters and covers 23+ languages. Turbo ignores the `exaggeration` and `
+- Yes — from ~5–10 seconds of reference audio
+- GPU recommended; Nano runs on CPU (vendor figure)
+- Active: 1.9.1 (December 11, 2026)
+- Retired since August 2026
+- Both commands are from each project\'s own README — check the current [OHF-Voice/piper1-gpl documentation](https://github.com/OHF-Voice/piper1-gpl) and [resemble-ai/chatterbox documentation](https://github.com/resemble-ai/chatterbox) before deploying, since parameters and defaults can change between
+- **Hardware cost is the real differentiator, not license fees — both projects are free software.** Piper runs in real time on CPU-only hardware as unassuming as a Raspberry Pi, so its effective cost is close to zero beyond the device you already have. Chatterbox\'s documented low-latency performance 
+- Are Piper voices free for commercial use?
+- Not all of them. The GPL-3.0-or-later license covers the engine, not the voice models: each voice has its own [MODEL_CARD](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md). Voices derived from the Lessac base, including `en_US-lessac-medium`, rest on a corpus that excludes commer
+- **Voice assistants and embedded devices → Piper.** Real-time performance on a Raspberry Pi or similar low-power hardware, with no GPU dependency, is exactly what Piper is built for — it is the text-to-speech system [Home Assistant](https://www.home-assistant.io/) developed for its local voice setup.
+- **Chatterbox on CPU-only hardware is not a good fit for real-time use.** It runs on CPU (`device="cpu"`), but its documented low-latency performance assumes GPU acceleration; treat CPU-only Chatterbox as suitable for offline batch generation, not interactive real-time speech. The exception is Chatte
+- **The reported preference over ElevenLabs is a vendor claim, not an independent benchmark.** The repository links Resemble AI\'s [Podonos](https://www.podonos.com/) evaluations, including Chatterbox-Turbo against ElevenLabs Turbo v2.5. PromptQuorum has not reproduced them.
+- Style-diffusion speech; the LibriTTS model adapts to a new speaker
+- [F5-TTS](https://github.com/SWivid/F5-TTS)
+- Clones a voice from a short sample (zero-shot)
+- MIT code; CC-BY-NC models
+- [Kokoro](https://github.com/hexgrad/kokoro)
+- Small 82M model, runs on CPU, no voice cloning
+- [Kitten TTS](https://github.com/KittenML/KittenTTS)
+- Very small CPU models; a 1.7B model adds cloning
+- ⚠ = no upstream update for more than three months, so the project may be unmaintained; check before relying on it. PromptQuorum has not tested F5-TTS, Kokoro or Kitten TTS.
+- Not strictly — Chatterbox supports `device="cpu"` — but its documented low-latency, real-time performance assumes GPU acceleration via `device="cuda"`. CPU-only Chatterbox is workable for offline batch generation but meaningfully slower than on a GPU. Chatterbox-Nano is the variant Resemble AI descr
+- Resemble AI says so: its [model page](https://www.resemble.ai/learn/models/chatterbox) states that Chatterbox consistently outperforms ElevenLabs in blind evaluations, and the repository links Podonos reports for Chatterbox-Turbo against ElevenLabs Turbo v2.5. These are the publisher\'s own claims; 
+- Resemble AI\'s model page says five seconds; the repository examples use a 10-second clip. A clean recording of a single speaker is the sensible input.
+- Piper, in almost all cases. Voice assistants typically run on modest, CPU-only hardware and don\'t require cloning a specific person\'s voice — Piper\'s real-time CPU performance and lack of GPU dependency fit that use case directly, and Home Assistant developed it for its local voice setup.
+- Is Chatterbox still maintained?
+- No. The [repository](https://github.com/resemble-ai/chatterbox) states that Chatterbox has been retired research since August 2026, with no support, updates or paid tier. Resemble AI [says it moved to deepfake detection](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-
+- Which languages and voices does Piper offer, for example French?
+- Piper\'s [voice list](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) covers dozens of languages, including French, German, Spanish, Japanese, Korean, Arabic and Chinese. French voices include `siwis`, `tom`, `upmc`, `mls` and `gilles`; `fr_FR-siwis-medium` is on the commercial-use
+- What are the alternatives to Piper TTS?
+- It depends on the need. [Kokoro](https://github.com/hexgrad/kokoro) and [Kitten TTS](https://github.com/KittenML/KittenTTS) are small models that can run without a GPU. [F5-TTS](https://github.com/SWivid/F5-TTS) clones voices but its pretrained models are non-commercial (CC-BY-NC). [XTTS v2](/power-
+- Piper and Chatterbox are not really competitors — they answer different questions. If the question is "how do I get fast, reliable, fully local speech synthesis on hardware without a GPU," Piper is the well-verified answer: real-time on a Raspberry Pi, no cloning needed or offered, and a straightfor
+- [Resemble AI: Chatterbox model page](https://www.resemble.ai/learn/models/chatterbox) — the five-second cloning and ElevenLabs statements.
+- [Resemble AI: why it went all in on deepfake detection](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-deepfake-detection) — the company\'s statement on leaving voice AI products.
+- [Piper voice licensing](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) and [commercial-use list](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — license terms per voice.
+- [Home Assistant: local voice assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper on the Raspberry Pi 4.
+- [F5-TTS](https://github.com/SWivid/F5-TTS), [Kokoro](https://github.com/hexgrad/kokoro) and [Kitten TTS](https://github.com/KittenML/KittenTTS) on GitHub — licenses and update dates.
+- Piper und Chatterbox sind beide kostenlose, quelloffene Text-zu-Sprache-Engines, lösen aber unterschiedliche Aufgaben. [Piper](/de/power-local-llm/piper-tts-review), heute von der [Open Home Foundation](https://www.openhomefoundation.org/) bei [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/pipe
+- **Nutzen Sie Piper, wenn Sie schnelle, vollständig lokale Sprachsynthese auf reiner CPU-Hardware mit einem festen Satz vortrainierter Stimmen benötigen; nutzen Sie Chatterbox, wenn Sie eine bestimmte Stimme aus einer kurzen Referenzaufnahme klonen möchten und eine GPU zur Verfügung haben.** Piper (`
+- Nutzen Sie Piper, wenn Geschwindigkeit und geringer Ressourcenverbrauch auf Hardware ohne GPU im Vordergrund stehen — es läuft in Echtzeit auf einem Raspberry Pi, bietet kein Voice-Cloning und verwendet je Sprache einen festen Satz vortrainierter Stimmen. Nutzen Sie stattdessen Chatterbox, wenn Sie 
+- Chatterbox: Zero-Shot-Voice-Cloning aus ca. 5–10 Sekunden Referenzaudio, 0,5-Milliarden-Parameter-Llama-Basis, MIT-lizenziert.
+- Chatterbox ist seit August 2026 eingestellte Forschung (keine Updates, kein Support); Piper 1.9.1 erschien am 11. Dezember 2026.
+- Chatterbox: Zero-Shot-Voice-Cloning aus ca. 5–10 Sekunden Audio, 0,5-Milliarden-Parameter-Llama-Basis, MIT-Lizenz, GPU empfohlen.
+- Chatterbox wird nicht mehr gepflegt. Das [offizielle Repository](https://github.com/resemble-ai/chatterbox) erklärt, dass es seit August 2026 eingestellte Forschung ist – ohne Support, Updates oder Bezahlangebot; die letzte Code-Änderung stammt vom 21. Juli 2026. Prüfen Sie das, bevor Sie darauf auf
+- **Chatterbox: Zero-Shot-Voice-Cloning auf Llama-Basis.** Das ursprüngliche Chatterbox-Modell hat 0,5 Milliarden Parameter. Laut [Modellseite](https://www.resemble.ai/learn/models/chatterbox) von Resemble AI klont es eine Stimme aus fünf Sekunden Audio, die Beispiele im Repository nutzen eine Aufnahm
+- **Die Chatterbox-Familie.** Das Repository führt außerdem Chatterbox-Turbo (350M, Englisch), Chatterbox-Nano (110M, Englisch, laut Resemble AI 3x schneller als Echtzeit auf 8 CPU-Kernen) und Multilingual V3 (500M, 23+ Sprachen). Turbo ignoriert die Einstellungen `exaggeration` und `cfg`. Das Paket 0
+- Ja — aus ca. 5–10 Sekunden Referenzaudio
+- GPU empfohlen; Nano läuft auf CPU (Herstellerangabe)
+- Aktiv: 1.9.1 (11. Dezember 2026)
+- Seit August 2026 eingestellt
+- Beide Befehle stammen aus dem jeweiligen Projekt-README — prüfen Sie vor dem Einsatz die aktuelle [OHF-Voice/piper1-gpl-Dokumentation](https://github.com/OHF-Voice/piper1-gpl) und [resemble-ai/chatterbox-Dokumentation](https://github.com/resemble-ai/chatterbox), da sich Parameter und Standardwerte z
+- **Der eigentliche Unterschied liegt in den Hardwarekosten, nicht in Lizenzgebühren — beide Projekte sind kostenlose Software.** Piper läuft in Echtzeit auf so bescheidener CPU-Hardware wie einem Raspberry Pi, sodass die effektiven Kosten kaum über das bereits vorhandene Gerät hinausgehen. Chatterbox
+- Sind Piper-Stimmen frei für die kommerzielle Nutzung?
+- Nicht alle. Die Lizenz GPL-3.0-or-later gilt für die Engine, nicht für die Stimmmodelle: Jede Stimme hat eine eigene [MODEL_CARD](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md). Stimmen auf Lessac-Basis, darunter `en_US-lessac-medium`, beruhen auf einem Korpus, das kommerzielle
+- **Sprachassistenten und Embedded-Geräte → Piper.** Echtzeitleistung auf einem Raspberry Pi oder ähnlicher stromsparender Hardware ohne GPU-Abhängigkeit ist genau das, wofür Piper gebaut ist — und [Home Assistant](https://www.home-assistant.io/) hat es für seine lokale Sprachsteuerung entwickelt.
+- **Chatterbox auf reiner CPU-Hardware eignet sich nicht gut für Echtzeitbetrieb.** Es läuft auf CPU (`device="cpu"`), doch die dokumentierte Niedriglatenzleistung setzt GPU-Beschleunigung voraus; betrachten Sie CPU-only-Chatterbox als geeignet für Offline-Stapelverarbeitung, nicht für interaktive Ech
+- **Die berichtete Präferenz gegenüber ElevenLabs ist eine Herstellerangabe, kein unabhängiger Benchmark.** Das Repository verlinkt die [Podonos](https://www.podonos.com/)-Auswertungen von Resemble AI, darunter Chatterbox-Turbo gegen ElevenLabs Turbo v2.5. PromptQuorum hat sie nicht reproduziert.
+- Sprache per Style-Diffusion; das LibriTTS-Modell passt sich an neue Sprecher an
+- [F5-TTS](https://github.com/SWivid/F5-TTS)
+- Zero-Shot-Voice-Cloning aus einer Referenzaufnahme
+- Code MIT; Modelle CC-BY-NC
+- [Kokoro](https://github.com/hexgrad/kokoro)
+- Kleines 82M-Modell, läuft auf CPU, kein Voice-Cloning
+- [Kitten TTS](https://github.com/KittenML/KittenTTS)
+- Sehr kleine CPU-Modelle; ein 1,7B-Modell kann klonen
+- ⚠ = seit mehr als drei Monaten kein Update im Projekt, es ist also möglicherweise nicht mehr gepflegt; vor dem Einsatz prüfen. PromptQuorum hat F5-TTS, Kokoro und Kitten TTS nicht getestet.
+- Nicht zwingend — Chatterbox unterstützt `device="cpu"` — aber die dokumentierte Niedriglatenz- und Echtzeitleistung setzt GPU-Beschleunigung über `device="cuda"` voraus. Reines CPU-Chatterbox eignet sich für Offline-Stapelverarbeitung, ist aber deutlich langsamer als auf einer GPU. Chatterbox-Nano i
+- Das behauptet Resemble AI: Laut [Modellseite](https://www.resemble.ai/learn/models/chatterbox) schneidet Chatterbox in Blindbewertungen durchweg besser ab als ElevenLabs, und das Repository verlinkt Podonos-Berichte zu Chatterbox-Turbo gegen ElevenLabs Turbo v2.5. Es sind Angaben des Herausgebers; P
+- Laut Modellseite von Resemble AI reichen fünf Sekunden; die Beispiele im Repository nutzen 10 Sekunden. Sinnvoll ist eine saubere Aufnahme mit nur einem Sprecher.
+- In fast allen Fällen Piper. Sprachassistenten laufen typischerweise auf bescheidener, reiner CPU-Hardware und benötigen kein Klonen einer bestimmten Person — Pipers Echtzeit-CPU-Leistung und fehlende GPU-Abhängigkeit passen direkt zu diesem Anwendungsfall, und Home Assistant hat es für seine lokale 
+- Wird Chatterbox noch gepflegt?
+- Nein. Laut [Repository](https://github.com/resemble-ai/chatterbox) ist Chatterbox seit August 2026 eingestellte Forschung, ohne Support, Updates oder Bezahlangebot. Resemble AI [erklärt den Wechsel zur Deepfake-Erkennung](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on
+- Welche Sprachen und Stimmen bietet Piper, zum Beispiel Deutsch oder Französisch?
+- Pipers [Stimmenliste](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) umfasst Dutzende Sprachen, darunter Deutsch, Französisch, Spanisch, Japanisch, Koreanisch, Arabisch und Chinesisch. `de_DE-thorsten-medium` steht auf der Liste für kommerzielle Nutzung, die japanische Stimme `hi_
+- Welche Alternativen zu Piper TTS gibt es?
+- Das hängt vom Bedarf ab. [Kokoro](https://github.com/hexgrad/kokoro) und [Kitten TTS](https://github.com/KittenML/KittenTTS) sind kleine Modelle, die ohne GPU laufen können. [F5-TTS](https://github.com/SWivid/F5-TTS) klont Stimmen, seine vortrainierten Modelle sind aber nicht-kommerziell (CC-BY-NC).
+- Piper und Chatterbox sind eigentlich keine Konkurrenten — sie beantworten unterschiedliche Fragen. Lautet die Frage "Wie bekomme ich schnelle, zuverlässige, vollständig lokale Sprachsynthese auf Hardware ohne GPU", ist Piper die gut belegte Antwort: Echtzeit auf einem Raspberry Pi, kein Cloning nöti
+- [Resemble AI: Chatterbox-Modellseite](https://www.resemble.ai/learn/models/chatterbox) — Angaben zum Cloning aus fünf Sekunden und zu ElevenLabs.
+- [Resemble AI: Warum das Unternehmen auf Deepfake-Erkennung setzt](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-deepfake-detection) — Erklärung zum Ausstieg aus Voice-AI-Produkten.
+- [Piper: Stimmenlizenzen](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) und [Liste für kommerzielle Nutzung](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — Bedingungen je Stimme.
+- [Home Assistant: lokaler Sprachassistent](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper auf dem Raspberry Pi 4.
+- [F5-TTS](https://github.com/SWivid/F5-TTS), [Kokoro](https://github.com/hexgrad/kokoro) und [Kitten TTS](https://github.com/KittenML/KittenTTS) auf GitHub — Lizenzen und Update-Daten.
+- Piper et Chatterbox sont deux moteurs de synthèse vocale open source gratuits, mais ils répondent à des besoins différents. [Piper](/fr/power-local-llm/piper-tts-review), aujourd\'hui maintenu par l\'[Open Home Foundation](https://www.openhomefoundation.org/) sur [OHF-Voice/piper1-gpl](https://githu
+- **Utilisez Piper si vous avez besoin d\'une synthèse vocale locale rapide sur du matériel CPU uniquement avec un ensemble fixe de voix préentraînées ; utilisez Chatterbox si vous devez cloner une voix précise à partir d\'un court extrait de référence et disposez d\'un GPU.** Piper (`pip install pipe
+- Utilisez Piper si votre priorité est la rapidité et la faible consommation de ressources sur du matériel sans GPU — il tourne en temps réel sur un Raspberry Pi, ne propose aucun clonage vocal et utilise un ensemble fixe de voix préentraînées par langue. Utilisez plutôt Chatterbox si vous devez clone
+- Chatterbox : clonage vocal zero-shot à partir d\'environ 5 à 10 secondes d\'audio de référence, base Llama à 0,5 milliard de paramètres, sous licence MIT.
+- Chatterbox est une recherche arrêtée depuis août 2026 (ni mises à jour ni support) ; Piper 1.9.1 est sorti le 11 décembre 2026.
+- Chatterbox : clonage vocal zero-shot à partir d\'environ 5 à 10 secondes d\'audio, base Llama à 0,5 milliard de paramètres, licence MIT, GPU recommandé.
+- Chatterbox n\'est plus maintenu. Le [dépôt officiel](https://github.com/resemble-ai/chatterbox) indique que depuis août 2026 il s\'agit d\'une recherche arrêtée, sans support, mises à jour ni offre payante ; la dernière modification du code date du 21 juillet 2026. Vérifiez ce point avant de constru
+- **Chatterbox : clonage vocal zero-shot sur une base Llama.** Le modèle Chatterbox d\'origine compte 0,5 milliard de paramètres. La [page du modèle](https://www.resemble.ai/learn/models/chatterbox) de Resemble AI indique qu\'il clone une voix à partir de cinq secondes d\'audio, et les exemples du dép
+- **La famille Chatterbox.** Le dépôt liste aussi Chatterbox-Turbo (350M, anglais), Chatterbox-Nano (110M, anglais, présenté par Resemble AI comme 3 fois plus rapide que le temps réel sur 8 cœurs CPU) et Multilingual V3 (500M, 23 langues et plus). Turbo ignore les réglages `exaggeration` et `cfg`. Le 
+- Oui — à partir d\'environ 5-10 secondes d\'audio
+- GPU recommandé ; Nano tourne sur CPU (éditeur)
+- Actif : 1.9.1 (11 décembre 2026)
+- Ces deux commandes proviennent du README de chaque projet — vérifiez la [documentation actuelle d\'OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl) et celle de [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) avant tout déploiement, les paramètres et valeurs par défa
+- **Le coût matériel est le vrai facteur différenciant, pas les frais de licence — les deux projets sont des logiciels gratuits.** Piper tourne en temps réel sur du matériel CPU aussi modeste qu\'un Raspberry Pi, donc son coût effectif est proche de zéro au-delà de l\'appareil déjà possédé. Les perfor
+- Les voix Piper sont-elles libres pour un usage commercial ?
+- Pas toutes. La licence GPL-3.0-or-later couvre le moteur, pas les modèles de voix : chaque voix a sa propre [MODEL_CARD](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md). Les voix dérivées de la base Lessac, dont `en_US-lessac-medium`, reposent sur un corpus qui exclut l\'usage c
+- **Assistants vocaux et appareils embarqués → Piper.** Des performances en temps réel sur un Raspberry Pi ou du matériel basse consommation similaire, sans dépendance GPU, c\'est exactement ce pour quoi Piper est conçu — et [Home Assistant](https://www.home-assistant.io/) l\'a développé pour sa comma
+- **Chatterbox sur matériel CPU seul ne convient pas bien au temps réel.** Il fonctionne sur CPU (`device="cpu"`), mais ses performances à faible latence documentées supposent une accélération GPU ; considérez Chatterbox en CPU seul comme adapté à la génération par lots hors ligne, pas à la parole int
+- **La préférence annoncée face à ElevenLabs est une affirmation de l\'éditeur, pas un test indépendant.** Le dépôt renvoie aux évaluations [Podonos](https://www.podonos.com/) de Resemble AI, dont Chatterbox-Turbo contre ElevenLabs Turbo v2.5. PromptQuorum ne les a pas reproduites.
+- Synthèse par diffusion de style ; le modèle LibriTTS s\'adapte à un nouveau locuteur
+- [F5-TTS](https://github.com/SWivid/F5-TTS)
+- Clonage vocal zero-shot à partir d\'un extrait
+- Code MIT ; modèles CC-BY-NC
+- [Kokoro](https://github.com/hexgrad/kokoro)
+- Petit modèle 82M, tourne sur CPU, sans clonage
+- [Kitten TTS](https://github.com/KittenML/KittenTTS)
+- Très petits modèles CPU ; un modèle 1,7B clone
+- Apache-2.0 ; 1,7B : propre
+- ⚠ = aucune mise à jour du projet depuis plus de trois mois, il n\'est peut-être plus maintenu ; vérifiez avant de vous y fier. PromptQuorum n\'a testé ni F5-TTS, ni Kokoro, ni Kitten TTS.
+- Pas strictement — Chatterbox prend en charge `device="cpu"` — mais ses performances à faible latence et en temps réel documentées supposent une accélération GPU via `device="cuda"`. Chatterbox en CPU seul reste viable pour la génération par lots hors ligne, mais nettement plus lent que sur GPU. Chat
+- C\'est ce qu\'affirme Resemble AI : sa [page du modèle](https://www.resemble.ai/learn/models/chatterbox) indique que Chatterbox surpasse régulièrement ElevenLabs en évaluation à l\'aveugle, et le dépôt renvoie à des rapports Podonos de Chatterbox-Turbo contre ElevenLabs Turbo v2.5. Ce sont des affir
+- La page du modèle de Resemble AI indique cinq secondes ; les exemples du dépôt utilisent un extrait de 10 secondes. Mieux vaut un enregistrement propre avec un seul locuteur.
+- Piper, dans presque tous les cas. Les assistants vocaux tournent généralement sur du matériel CPU seul modeste et n\'ont pas besoin de cloner la voix d\'une personne précise — les performances CPU en temps réel de Piper et l\'absence de dépendance GPU correspondent directement à ce cas d\'usage, et 
+- Chatterbox est-il toujours maintenu ?
+- Non. Selon le [dépôt](https://github.com/resemble-ai/chatterbox), Chatterbox est une recherche arrêtée depuis août 2026, sans support, mises à jour ni offre payante. Resemble AI [explique s\'être tourné vers la détection de deepfakes](https://www.resemble.ai/resources/why-a-former-voice-ai-company-w
+- Quelles langues et voix Piper propose-t-il, par exemple en français ?
+- La [liste des voix](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) de Piper couvre des dizaines de langues, dont le français, l\'allemand, l\'espagnol, le japonais, le coréen, l\'arabe et le chinois. Les voix françaises incluent `siwis`, `tom`, `upmc`, `mls` et `gilles` ; `fr_FR-s
+- Quelles sont les alternatives à Piper TTS ?
+- Cela dépend du besoin. [Kokoro](https://github.com/hexgrad/kokoro) et [Kitten TTS](https://github.com/KittenML/KittenTTS) sont de petits modèles qui peuvent tourner sans GPU. [F5-TTS](https://github.com/SWivid/F5-TTS) clone des voix, mais ses modèles préentraînés sont non commerciaux (CC-BY-NC). [XT
+- Piper et Chatterbox ne sont pas vraiment concurrents — ils répondent à des questions différentes. Si la question est « comment obtenir une synthèse vocale locale rapide, fiable et entièrement sur site, sur du matériel sans GPU », Piper est la réponse bien établie : temps réel sur un Raspberry Pi, au
+- [Resemble AI : page du modèle Chatterbox](https://www.resemble.ai/learn/models/chatterbox) — clonage en cinq secondes et comparaison avec ElevenLabs.
+- [Resemble AI : pourquoi l\'entreprise mise sur la détection de deepfakes](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-deepfake-detection) — explication de l\'abandon des produits d\'IA vocale.
+- [Piper : licences des voix](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) et [liste d\'usage commercial](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — conditions voix par voix.
+- [Home Assistant : assistant vocal local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper sur Raspberry Pi 4.
+- [F5-TTS](https://github.com/SWivid/F5-TTS), [Kokoro](https://github.com/hexgrad/kokoro) et [Kitten TTS](https://github.com/KittenML/KittenTTS) sur GitHub — licences et dates de mise à jour.
+- Piper y Chatterbox son dos motores de texto a voz de código abierto y gratuitos, pero resuelven problemas distintos. [Piper](/es/power-local-llm/piper-tts-review), hoy mantenido por la [Open Home Foundation](https://www.openhomefoundation.org/) en [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/
+- **Usa Piper si necesitas texto a voz local rápido en hardware con solo CPU y un conjunto fijo de voces preentrenadas; usa Chatterbox si necesitas clonar una voz específica a partir de un clip de referencia corto y tienes GPU disponible.** Piper (`pip install piper-tts`) funciona en tiempo real en un
+- Usa Piper si tu prioridad es la velocidad y el bajo consumo de recursos en hardware sin GPU — funciona en tiempo real en una Raspberry Pi, no clona voces y usa un conjunto fijo de voces preentrenadas por idioma. Usa Chatterbox en cambio si necesitas clonar la voz de una persona específica a partir d
+- Chatterbox: clonación de voz zero-shot desde ~5-10 segundos de audio de referencia, base Llama de 0,5B parámetros, con licencia MIT.
+- Chatterbox es investigación retirada desde agosto de 2026 (sin actualizaciones ni soporte); Piper 1.9.1 salió el 11 de diciembre de 2026.
+- Chatterbox: clonación de voz zero-shot desde ~5-10 segundos de audio, base Llama de 0,5B parámetros, licencia MIT, GPU recomendada.
+- Chatterbox ya no se mantiene. El [repositorio oficial](https://github.com/resemble-ai/chatterbox) indica que desde agosto de 2026 es investigación retirada, sin soporte, actualizaciones ni oferta de pago; el último cambio de código es del 21 de julio de 2026. Compruébelo antes de construir sobre él.
+- **Chatterbox: clonación de voz zero-shot sobre una base Llama.** El modelo Chatterbox original tiene 0,5 mil millones de parámetros. La [página del modelo](https://www.resemble.ai/learn/models/chatterbox) de Resemble AI dice que clona una voz con cinco segundos de audio, y los ejemplos del repositor
+- **La familia Chatterbox.** El repositorio también incluye Chatterbox-Turbo (350M, inglés), Chatterbox-Nano (110M, inglés, descrito por Resemble AI como 3 veces más rápido que el tiempo real en 8 núcleos de CPU) y Multilingual V3 (500M, 23 idiomas o más). Turbo ignora los ajustes `exaggeration` y `cf
+- Sí — desde ~5-10 segundos de audio de referencia
+- GPU recomendada; Nano corre en CPU (fabricante)
+- Activo: 1.9.1 (11 de diciembre de 2026)
+- Retirado desde agosto de 2026
+- Ambos comandos proceden del README de cada proyecto — revisa la [documentación actual de OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl) y de [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) antes de desplegar, ya que los parámetros y valores por defecto pueden camb
+- **El coste de hardware es el verdadero factor diferenciador, no las cuotas de licencia — ambos proyectos son software gratuito.** Piper funciona en tiempo real en hardware de CPU tan modesto como una Raspberry Pi, así que su coste efectivo es casi cero más allá del dispositivo que ya tienes. El rend
+- ¿Las voces de Piper son libres para uso comercial?
+- No todas. La licencia GPL-3.0-or-later cubre el motor, no los modelos de voz: cada voz tiene su propia [MODEL_CARD](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md). Las voces derivadas de la base Lessac, incluida `en_US-lessac-medium`, parten de un corpus que excluye el uso come
+- **Asistentes de voz y dispositivos embebidos → Piper.** Rendimiento en tiempo real en una Raspberry Pi o hardware de bajo consumo similar, sin dependencia de GPU, es exactamente para lo que está construido Piper — y [Home Assistant](https://www.home-assistant.io/) lo desarrolló para su control por v
+- **Chatterbox en hardware solo CPU no encaja bien con el uso en tiempo real.** Funciona en CPU (`device="cpu"`), pero su rendimiento de baja latencia documentado asume aceleración por GPU; trata a Chatterbox solo con CPU como adecuado para generación por lotes fuera de línea, no para voz interactiva 
+- **La preferencia declarada frente a ElevenLabs es una afirmación del fabricante, no una prueba independiente.** El repositorio enlaza las evaluaciones [Podonos](https://www.podonos.com/) de Resemble AI, entre ellas Chatterbox-Turbo contra ElevenLabs Turbo v2.5. PromptQuorum no las ha reproducido.
+- Voz por difusión de estilo; el modelo LibriTTS se adapta a un hablante nuevo
+- [F5-TTS](https://github.com/SWivid/F5-TTS)
+- Clonación de voz zero-shot desde un clip
+- Código MIT; modelos CC-BY-NC
+- [Kokoro](https://github.com/hexgrad/kokoro)
+- Modelo pequeño 82M, corre en CPU, sin clonación
+- [Kitten TTS](https://github.com/KittenML/KittenTTS)
+- Modelos CPU muy pequeños; uno de 1,7B clona
+- ⚠ = sin actualizaciones del proyecto desde hace más de tres meses, por lo que puede estar sin mantenimiento; compruébelo antes de depender de él. PromptQuorum no ha probado F5-TTS, Kokoro ni Kitten TTS.
+- No estrictamente — Chatterbox admite `device="cpu"` — pero su rendimiento documentado de baja latencia en tiempo real asume aceleración por GPU vía `device="cuda"`. Chatterbox solo con CPU es viable para generación por lotes fuera de línea, pero notablemente más lento que en GPU. Chatterbox-Nano es 
+- Eso afirma Resemble AI: su [página del modelo](https://www.resemble.ai/learn/models/chatterbox) dice que Chatterbox supera de forma constante a ElevenLabs en evaluaciones a ciegas, y el repositorio enlaza informes de Podonos de Chatterbox-Turbo contra ElevenLabs Turbo v2.5. Son afirmaciones del fabr
+- La página del modelo de Resemble AI habla de cinco segundos; los ejemplos del repositorio usan un clip de 10 segundos. Conviene una grabación limpia de un solo hablante.
+- Piper, en casi todos los casos. Los asistentes de voz normalmente corren en hardware modesto solo con CPU y no requieren clonar la voz de una persona específica — el rendimiento en tiempo real de Piper en CPU y su falta de dependencia de GPU encajan directamente con ese caso de uso, y Home Assistant
+- ¿Se sigue manteniendo Chatterbox?
+- No. Según el [repositorio](https://github.com/resemble-ai/chatterbox), Chatterbox es investigación retirada desde agosto de 2026, sin soporte, actualizaciones ni oferta de pago. Resemble AI [explica que se ha centrado en detectar deepfakes](https://www.resemble.ai/resources/why-a-former-voice-ai-com
+- ¿Qué idiomas y voces ofrece Piper, por ejemplo en español?
+- La [lista de voces](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) de Piper cubre decenas de idiomas, entre ellos español, francés, alemán, japonés, coreano, árabe y chino. `es_ES-davefx-medium` figura en la lista de uso comercial, mientras que la voz japonesa `hi_fi_captain` y la
+- ¿Qué alternativas a Piper TTS hay?
+- Depende de la necesidad. [Kokoro](https://github.com/hexgrad/kokoro) y [Kitten TTS](https://github.com/KittenML/KittenTTS) son modelos pequeños que pueden funcionar sin GPU. [F5-TTS](https://github.com/SWivid/F5-TTS) clona voces, pero sus modelos preentrenados no permiten uso comercial (CC-BY-NC). [
+- Piper y Chatterbox no son realmente competidores — responden preguntas distintas. Si la pregunta es "cómo consigo síntesis de voz local rápida, confiable y totalmente local en hardware sin GPU", Piper es la respuesta bien verificada: tiempo real en una Raspberry Pi, sin clonación necesaria ni ofreci
+- [Resemble AI: página del modelo Chatterbox](https://www.resemble.ai/learn/models/chatterbox) — clonación con cinco segundos y comparación con ElevenLabs.
+- [Resemble AI: por qué se centra en detectar deepfakes](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-deepfake-detection) — explicación de la salida de los productos de voz.
+- [Piper: licencias de voces](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) y [lista de uso comercial](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — condiciones de cada voz.
+- [Home Assistant: asistente de voz local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper en Raspberry Pi 4.
+- [F5-TTS](https://github.com/SWivid/F5-TTS), [Kokoro](https://github.com/hexgrad/kokoro) y [Kitten TTS](https://github.com/KittenML/KittenTTS) en GitHub — licencias y fechas de actualización.
+- PiperとChatterboxはどちらも無料でオープンソースのテキスト読み上げ(TTS)エンジンですが、解決する課題が異なります。[Piper](/ja/power-local-llm/piper-tts-review)は現在[Open Home Foundation](https://www.openhomefoundation.org/)が[OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl)で保守する軽量なニューラルTTSエンジンで、Raspberry Piを含むCPUのみのハードウェアでリアルタイム動作し、固定の
+- **GPUなしのCPUのみのハードウェアで固定の事前学習済み音声セットによる高速なローカルTTSが必要ならPiperを、短い参照音声から特定の声をクローンしたく、GPUが使えるならChatterboxを使用してください。** Piper(`pip install piper-tts`)はRaspberry Piでリアルタイム動作し、現在はOpen Home Foundationの[GPL-3.0-or-later](https://github.com/OHF-Voice/piper1-gpl)ライセンスです。Chatterbox(`pip install chatterbox-tts`)はR
+- GPUのないハードウェアで速度と低リソース消費を優先するならPiperを使ってください。Raspberry Piでもリアルタイム動作し、音声クローンはできず、言語ごとに固定の事前学習済み音声セットを使います。特定の人物の声を短い参照音声からクローンしたく、GPUを利用できるなら、代わりにChatterboxを使ってください。約5〜10秒の参照音声からゼロショットで声をクローンし、感情強度を調整するexaggerationパラメータを備えますが、Piperより計算コストが明確に高くなります。Piperは現在GPL-3.0-or-later(2025年に開発がOpen Home Foundatio
+- Chatterbox:約5〜10秒の参照音声からのゼロショット音声クローン、5億パラメータのLlamaベース、MITライセンス。
+- Chatterboxは2026年8月以降は終了した研究（更新・サポートなし）。Piper 1.9.1は2026年12月11日に公開。
+- Chatterbox:約5〜10秒の音声からゼロショット音声クローン、5億パラメータのLlamaベース、MITライセンス、GPU推奨。
+- Chatterboxは保守されていない。[公式リポジトリ](https://github.com/resemble-ai/chatterbox)は、2026年8月時点で終了した研究であり、サポート・更新・有料プランはないと明記している。最後のコード変更は2026年7月21日。採用前に確認してほしい。Piperの最新版1.9.1は2026年12月11日に公開された。
+- **Chatterbox：Llamaベースのゼロショット音声クローン。** 元のChatterboxモデルは5億パラメータ。Resemble AIの[モデルページ](https://www.resemble.ai/learn/models/chatterbox)は5秒の音声から声をクローンできるとしており、リポジトリの例では10秒のクリップを使う。追加学習は不要。
+- **Chatterboxのモデル群。** リポジトリにはChatterbox-Turbo（350M、英語）、Chatterbox-Nano（110M、英語、Resemble AIによれば8コアCPUで実時間の3倍速）、Multilingual V3（500M、23言語以上）も掲載されている。Turboは`exaggeration`と`cfg`の設定を無視する。[PyPI](https://pypi.org/project/chatterbox-tts/)の0.1.7（2026年3月）はV3とNanoより前のため、これらはソースからインストールする。PromptQuorumはこれらを検証していな
+- GPU推奨。NanoはCPUで動作（開発元の説明）
+- どちらのコマンドも各プロジェクト自身のREADMEに基づく — パラメータやデフォルト値はバージョンごとに変わる可能性があるため、導入前に最新の[OHF-Voice/piper1-gplドキュメント](https://github.com/OHF-Voice/piper1-gpl)と[resemble-ai/chatterboxドキュメント](https://github.com/resemble-ai/chatterbox)を確認すること。Piper 1.9.0からPythonパッケージ名は`piper_tts`になり、旧名`piper`は非推奨。例で使う`en_US-joe-medium`
+- **実際の差別化要因はハードウェアコストであり、ライセンス料ではない — どちらのプロジェクトも無料ソフトウェアである。** PiperはRaspberry Piのような控えめなCPUハードウェアでもリアルタイム動作するため、すでに所有しているデバイス以外の実質コストはほぼゼロに近い。Chatterboxの公表された低レイテンシ性能はGPUアクセラレーション(`device="cuda"`)を前提としており、良好に動かすには通常、CUDA対応GPU(コンシューマー向けNVIDIAカードでもレンタルのクラウドGPUインスタンスでも)を予算に組み込む必要がある。CPUのみの推論は明確に低速になる。
+- すべてではない。GPL-3.0-or-laterはエンジンのライセンスで、音声モデルは対象外。各音声に固有の[MODEL_CARD](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md)がある。`en_US-lessac-medium`などLessac由来の音声は、商用利用を認めないコーパスが元になっている。プロジェクトは[学習の系統全体が商用利用を認める音声の一覧](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md
+- **音声アシスタントと組み込み機器 → Piper。** Raspberry Piや同様の低電力ハードウェアでGPUに依存せずリアルタイム動作することこそPiperが設計された目的そのものであり、[Home Assistant](https://www.home-assistant.io/)がローカル音声操作向けに開発したのもPiperである。
+- **CPUのみのハードウェアでのChatterboxはリアルタイム利用に適さない。** CPU(`device="cpu"`)でも動作するが、公表されている低レイテンシ性能はGPUアクセラレーションを前提としている。CPUのみのChatterboxはオフラインのバッチ生成には適するが、対話的なリアルタイム音声には向かないと考えること。例外はResemble AIがCPU対応と説明するChatterbox-Nanoである。
+- **ElevenLabsより好まれたという結果は開発元の主張であり、独立した評価ではない。** リポジトリはResemble AIの[Podonos](https://www.podonos.com/)評価（Chatterbox-Turbo対ElevenLabs Turbo v2.5など）にリンクしている。PromptQuorumは再現していない。
+- スタイル拡散型。LibriTTSモデルは新しい話者に適応できる
+- [F5-TTS](https://github.com/SWivid/F5-TTS)
+- [Kokoro](https://github.com/hexgrad/kokoro)
+- [Kitten TTS](https://github.com/KittenML/KittenTTS)
+- 超小型のCPU向けモデル。1.7B版はクローン対応
+- ⚠＝3か月以上プロジェクトの更新がなく、保守されていない可能性がある。利用前に確認してほしい。PromptQuorumはF5-TTS、Kokoro、Kitten TTSを検証していない。
+- 厳密には必須ではない — Chatterboxは`device="cpu"`をサポートしている — が、公表されている低レイテンシ・リアルタイム性能は`device="cuda"`によるGPUアクセラレーションを前提としている。CPUのみのChatterboxはオフラインのバッチ生成には実用的だが、GPU利用時より明確に低速になる。CPU向けとしてResemble AIが用意しているのはChatterbox-Nanoである。
+- Resemble AIはそう主張している。[モデルページ](https://www.resemble.ai/learn/models/chatterbox)はブラインド評価でChatterboxがElevenLabsを一貫して上回るとし、リポジトリはChatterbox-Turbo対ElevenLabs Turbo v2.5のPodonosレポートにリンクしている。いずれも開発元の主張で、PromptQuorumは再現していない。
+- Resemble AIのモデルページは5秒としており、リポジトリの例では10秒のクリップを使う。話者が1人のきれいな録音を使うのが妥当。
+- ほとんどの場合はPiperである。音声アシスタントは通常控えめなCPU専用ハードウェアで動作し、特定の人物の声をクローンする必要はない — PiperのリアルタイムなCイス性能とGPU非依存性は、まさにこの用途に直結しており、Home Assistantがローカル音声操作向けに開発したのもPiperである。
+- されていない。[リポジトリ](https://github.com/resemble-ai/chatterbox)によると2026年8月時点で終了した研究で、サポート・更新・有料プランはない。Resemble AIは[ディープフェイク検出に注力する理由を説明している](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-deepfake-detection)。MITライセンスのコードとモデルは引き続きダウンロードして利用できる。
+- Piperは日本語などどの言語・音声に対応している？
+- Piperの[音声一覧](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)は日本語、フランス語、ドイツ語、スペイン語、韓国語、アラビア語、中国語など数十言語を掲載している。ただし日本語の`hi_fi_captain`と韓国語の`kss`は非商用データセット由来なので、商用利用では注意が必要。PromptQuorumはこれらの音声を検証していない。
+- 用途による。[Kokoro](https://github.com/hexgrad/kokoro)と[Kitten TTS](https://github.com/KittenML/KittenTTS)はGPUなしでも動く小型モデル。[F5-TTS](https://github.com/SWivid/F5-TTS)は声をクローンできるが、学習済みモデルは非商用（CC-BY-NC）。[XTTS v2](/ja/power-local-llm/xtts-v2-review)は17言語でクローンできるが非商用ライセンス。PromptQuorumはF5-TTS、Kokoro、Kitten TTSを検
+- PiperとChatterboxは実質的に競合関係にあるのではなく、異なる問いに答えるツールである。「GPUのないハードウェアで高速・信頼性の高い完全ローカルな音声合成をどう実現するか」という問いなら、Piperがその実証済みの答えである — Raspberry Piでのリアルタイム動作、クローンは不要かつ提供されておらず、`pip install piper-tts`だけで導入できる。「短い参照音声から特定の声に新しいことを話させるにはどうするか」という問いなら、Chatterboxはまさにそのために作られている — MITライセンス、5億パラメータのLlamaベース、感情表現を調整するex
+- [Resemble AI：Chatterboxモデルページ](https://www.resemble.ai/learn/models/chatterbox) — 5秒クローンとElevenLabsに関する記述。
+- [Resemble AI：ディープフェイク検出に注力する理由](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-deepfake-detection) — 音声AI製品から撤退した経緯の説明。
+- [Piperの音声ライセンス](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md)と[商用利用リスト](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — 音声ごとの条件。
+- [Home Assistant：ローカル音声アシスタント](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Raspberry Pi 4でのPiper。
+- GitHubの[F5-TTS](https://github.com/SWivid/F5-TTS)、[Kokoro](https://github.com/hexgrad/kokoro)、[Kitten TTS](https://github.com/KittenML/KittenTTS) — ライセンスと更新日。
+- Piper和Chatterbox都是免费的开源文本转语音引擎,但解决的问题不同。[Piper](/zh/power-local-llm/piper-tts-review)目前由[Open Home Foundation](https://www.openhomefoundation.org/)在[OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl)维护,是一款轻量级神经网络TTS引擎,专为在纯CPU硬件(包括树莓派)上实时运行而设计,使用一组固定的预训练音色。[Chatterbox](https://github.com/
+- **如果需要在纯CPU硬件上使用一组固定预训练音色进行快速本地文本转语音,请使用Piper;如果需要从一段短参考音频克隆特定声音且有GPU可用,请使用Chatterbox。** Piper(`pip install piper-tts`)可在树莓派上实时运行,目前采用Open Home Foundation的[GPL-3.0-or-later](https://github.com/OHF-Voice/piper1-gpl)许可证。Chatterbox(`pip install chatterbox-tts`)是Resemble AI发布的参数量为5亿的Llama架构模型,[采用MIT许可证]
+- 如果你的优先级是在没有GPU的硬件上追求速度和低资源占用,请使用Piper——它可在树莓派上实时运行,不支持声音克隆,每种语言使用一组固定的预训练音色。如果需要从一段短参考音频克隆特定人物的声音且能在GPU上运行,则改用Chatterbox:它可从约5至10秒的参考音频生成零样本声音克隆,并带有控制情感强度的exaggeration参数,代价是计算量明显高于Piper。Piper目前采用GPL-3.0-or-later许可证(2025年开发迁移至Open Home Foundation后,由原来的MIT许可证变更而来);Chatterbox采用MIT许可证。两者都不能直接替代对方——Piper
+- Chatterbox:可从约5-10秒参考音频进行零样本声音克隆,基于5亿参数的Llama架构,采用MIT许可证。
+- Chatterbox自2026年8月起为已退役研究项目（无更新、无支持）；Piper 1.9.1发布于2026年12月11日。
+- Chatterbox:可从约5-10秒音频进行零样本声音克隆,基于5亿参数的Llama架构,MIT许可证,建议使用GPU。
+- Chatterbox已停止维护。[官方仓库](https://github.com/resemble-ai/chatterbox)声明，自2026年8月起它是已退役的研究项目，没有支持、更新或付费服务；最后一次代码改动在2026年7月21日。基于它开发前请先确认这一点。Piper最新版1.9.1发布于2026年12月11日。
+- **Chatterbox：基于Llama架构的零样本声音克隆。** 原版Chatterbox模型参数量为5亿。Resemble AI的[模型页面](https://www.resemble.ai/learn/models/chatterbox)称5秒音频即可克隆声音，仓库示例使用10秒片段；无需额外训练。
+- **Chatterbox系列。** 仓库还列出了Chatterbox-Turbo（350M，英语）、Chatterbox-Nano（110M，英语，Resemble AI称在8核CPU上比实时快3倍）和Multilingual V3（500M，23种以上语言）。Turbo会忽略`exaggeration`和`cfg`设置。[PyPI](https://pypi.org/project/chatterbox-tts/)上的0.1.7版（2026年3月）早于V3和Nano，使用它们需从源码安装。PromptQuorum未测试这些模型。
+- 以上两组命令均来自各项目自身的README——部署前请查阅[OHF-Voice/piper1-gpl最新文档](https://github.com/OHF-Voice/piper1-gpl)和[resemble-ai/chatterbox最新文档](https://github.com/resemble-ai/chatterbox),因为参数和默认值可能随版本变化。自Piper 1.9.0起，Python包名为`piper_tts`，旧名`piper`已弃用。示例使用`en_US-joe-medium`，它列在Piper的[可商用清单](https://github.com/OHF-Voic
+- **真正的差异化因素是硬件成本,而非许可费用——两个项目都是免费软件。** Piper可在树莓派这样简朴的CPU硬件上实时运行,因此除了已有的设备之外,其实际成本几乎为零。Chatterbox记录的低延迟性能以GPU加速(`device="cuda"`)为前提;要让其良好运行通常意味着需要预算一块支持CUDA的GPU,无论是消费级NVIDIA显卡还是租用的云GPU实例,因为纯CPU推理明显更慢。Resemble AI称更小的Chatterbox-Nano可在CPU上运行；PromptQuorum未测试。
+- 并非全部。GPL-3.0-or-later只覆盖引擎，不覆盖语音模型：每个语音都有自己的[MODEL_CARD](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md)。以Lessac为基础的语音（包括`en_US-lessac-medium`）源自禁止商用的语料库。项目维护着一份[整个训练链都允许商用的语音清单](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md)。本内容不构成法律意见。
+- **语音助手与嵌入式设备 → Piper。** 在树莓派或类似低功耗硬件上不依赖GPU实现实时性能,正是Piper的设计初衷——[Home Assistant](https://www.home-assistant.io/)的本地语音控制所用的Piper正是为此开发的。
+- **在纯CPU硬件上,Chatterbox不适合实时使用。** 它可以在CPU上运行(`device="cpu"`),但其记录的低延迟性能是以GPU加速为前提的;应将纯CPU的Chatterbox视为适合离线批量生成,而非交互式实时语音。例外是Chatterbox-Nano，Resemble AI称它可用于CPU。
+- **“优于ElevenLabs”是厂商说法，并非独立评测。** 仓库链接了Resemble AI的[Podonos](https://www.podonos.com/)评测，包括Chatterbox-Turbo对ElevenLabs Turbo v2.5。PromptQuorum未复现这些结果。
+- 风格扩散语音合成；LibriTTS模型可适应新说话人
+- [F5-TTS](https://github.com/SWivid/F5-TTS)
+- [Kokoro](https://github.com/hexgrad/kokoro)
+- [Kitten TTS](https://github.com/KittenML/KittenTTS)
+- ⚠ 表示项目超过三个月没有更新，可能已无人维护，使用前请确认。PromptQuorum未测试F5-TTS、Kokoro和Kitten TTS。
+- 并非严格必须——Chatterbox支持`device="cpu"`——但其记录的低延迟实时性能是以通过`device="cuda"`实现GPU加速为前提的。纯CPU运行的Chatterbox适合离线批量生成,但明显比GPU慢。Resemble AI面向CPU使用的版本是Chatterbox-Nano。
+- 这是Resemble AI的说法：其[模型页面](https://www.resemble.ai/learn/models/chatterbox)称Chatterbox在盲测中持续优于ElevenLabs，仓库还链接了Chatterbox-Turbo对ElevenLabs Turbo v2.5的Podonos报告。这些都是发布方的声明，PromptQuorum未复现。
+- Resemble AI的模型页面称5秒即可，仓库示例使用10秒片段。建议使用单一说话人的干净录音。
+- 几乎在所有情况下都应选择Piper。语音助手通常运行在简朴的纯CPU硬件上,也不需要克隆特定人物的声音——Piper的实时CPU性能和不依赖GPU的特性直接契合这一用例,Home Assistant也正是为本地语音控制开发了它。
+- 没有。[仓库](https://github.com/resemble-ai/chatterbox)说明，自2026年8月起Chatterbox是已退役的研究项目，没有支持、更新或付费服务。Resemble AI[解释了转向深度伪造检测的原因](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-deepfake-detection)。MIT许可证下的代码和模型仍可下载使用。
+- Piper的[语音列表](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)涵盖数十种语言，包括中文、法语、德语、西班牙语、日语、韩语和阿拉伯语。`zh_CN-chaowen-medium`在可商用清单中，而日语`hi_fi_captain`和韩语`kss`来自非商用数据集。PromptQuorum未测试这些语音。
+- 视需求而定。[Kokoro](https://github.com/hexgrad/kokoro)和[Kitten TTS](https://github.com/KittenML/KittenTTS)是可不依赖GPU运行的小模型。[F5-TTS](https://github.com/SWivid/F5-TTS)可以克隆声音，但预训练模型限非商用（CC-BY-NC）。[XTTS v2](/zh/power-local-llm/xtts-v2-review)支持17种语言克隆，采用非商用许可证。PromptQuorum未测试F5-TTS、Kokoro和Kitten TTS。
+- Piper和Chatterbox其实算不上真正的竞争对手——它们回答的是不同的问题。如果问题是"如何在没有GPU的硬件上实现快速、可靠、完全本地的语音合成",Piper就是经过验证的答案:在树莓派上实时运行,无需也不提供声音克隆,一条`pip install piper-tts`即可搞定。如果问题是"如何让特定声音从一段短参考音频出发说出新的内容",Chatterbox正是为此而生,拥有MIT许可证、5亿参数的Llama架构,以及用于调节情感表现的exaggeration参数——代价是要想效果好就需要一块GPU。Chatterbox在盲测中报告相对ElevenLabs的优势值得了解,但这是Re
+- [Resemble AI：Chatterbox模型页面](https://www.resemble.ai/learn/models/chatterbox) — 5秒克隆及与ElevenLabs比较的说法。
+- [Resemble AI：为何全力投入深度伪造检测](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-deepfake-detection) — 关于退出语音AI产品的说明。
+- [Piper语音许可说明](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md)与[可商用清单](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — 各语音的条款。
+- [Home Assistant：本地语音助手](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — 树莓派4上的Piper。
+- GitHub上的[F5-TTS](https://github.com/SWivid/F5-TTS)、[Kokoro](https://github.com/hexgrad/kokoro)和[Kitten TTS](https://github.com/KittenML/KittenTTS) — 许可证与更新日期。
+- Piper e Chatterbox são dois motores de texto para voz gratuitos e de código aberto, mas resolvem problemas diferentes. O [Piper](/pt/power-local-llm/piper-tts-review), hoje mantido pela [Open Home Foundation](https://www.openhomefoundation.org/) no [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice
+- **Use o Piper se você precisa de texto para voz local rápido em hardware somente com CPU e um conjunto fixo de vozes pré-treinadas; use o Chatterbox se precisa clonar uma voz específica a partir de um clipe de referência curto e tem uma GPU disponível.** O Piper (`pip install piper-tts`) roda em tem
+- Use o Piper se sua prioridade é velocidade e baixo consumo de recursos em hardware sem GPU — ele roda em tempo real em um Raspberry Pi, não tem clonagem de voz e usa um conjunto fixo de vozes pré-treinadas por idioma. Use o Chatterbox se precisar clonar a voz de uma pessoa específica a partir de um 
+- Chatterbox: clonagem de voz zero-shot a partir de ~5-10 segundos de áudio de referência, base Llama de 0,5B parâmetros, licenciado sob MIT.
+- O Chatterbox é pesquisa encerrada desde agosto de 2026 (sem atualizações nem suporte); o Piper 1.9.1 saiu em 11 de dezembro de 2026.
+- Chatterbox: clonagem de voz zero-shot a partir de ~5-10 segundos de áudio, base Llama de 0,5B parâmetros, licença MIT, GPU recomendada.
+- O Chatterbox não é mais mantido. O [repositório oficial](https://github.com/resemble-ai/chatterbox) informa que desde agosto de 2026 ele é pesquisa encerrada, sem suporte, atualizações ou plano pago; a última mudança de código é de 21 de julho de 2026. Verifique isso antes de construir sobre ele. A 
+- **Chatterbox: clonagem de voz zero-shot sobre uma base Llama.** O modelo Chatterbox original tem 0,5 bilhão de parâmetros. A [página do modelo](https://www.resemble.ai/learn/models/chatterbox) da Resemble AI diz que ele clona uma voz a partir de cinco segundos de áudio, e os exemplos do repositório 
+- **A família Chatterbox.** O repositório também lista o Chatterbox-Turbo (350M, inglês), o Chatterbox-Nano (110M, inglês, descrito pela Resemble AI como 3 vezes mais rápido que o tempo real em 8 núcleos de CPU) e o Multilingual V3 (500M, 23 idiomas ou mais). O Turbo ignora os ajustes `exaggeration` e
+- Sim — a partir de ~5-10 segundos de áudio de referência
+- GPU recomendada; Nano roda em CPU (fabricante)
+- Ativo: 1.9.1 (11 de dezembro de 2026)
+- Encerrado desde agosto de 2026
+- Ambos os comandos vêm do README de cada projeto — verifique a [documentação atual do OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl) e do [resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) antes de implantar, já que parâmetros e valores padrão podem mudar entre versõe
+- **O custo de hardware é o verdadeiro fator diferenciador, não taxas de licença — ambos os projetos são softwares gratuitos.** O Piper roda em tempo real em hardware de CPU tão modesto quanto um Raspberry Pi, então seu custo efetivo fica próximo de zero além do dispositivo que você já possui. O desem
+- As vozes do Piper são livres para uso comercial?
+- Nem todas. A licença GPL-3.0-or-later cobre o motor, não os modelos de voz: cada voz tem sua própria [MODEL_CARD](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md). Vozes derivadas da base Lessac, incluindo `en_US-lessac-medium`, partem de um corpus que exclui uso comercial. O pro
+- **Assistentes de voz e dispositivos embarcados → Piper.** Desempenho em tempo real em um Raspberry Pi ou hardware de baixo consumo similar, sem dependência de GPU, é exatamente para o que o Piper foi construído — e o [Home Assistant](https://www.home-assistant.io/) o desenvolveu para o controle de v
+- **O Chatterbox em hardware somente CPU não é adequado para uso em tempo real.** Ele roda em CPU (`device="cpu"`), mas seu desempenho de baixa latência documentado pressupõe aceleração por GPU; trate o Chatterbox somente CPU como adequado para geração em lote offline, não para fala interativa em temp
+- **A preferência relatada sobre a ElevenLabs é uma alegação do fabricante, não um teste independente.** O repositório leva às avaliações [Podonos](https://www.podonos.com/) da Resemble AI, incluindo Chatterbox-Turbo contra ElevenLabs Turbo v2.5. O PromptQuorum não as reproduziu.
+- Fala por difusão de estilo; o modelo LibriTTS se adapta a um novo locutor
+- [F5-TTS](https://github.com/SWivid/F5-TTS)
+- Clonagem de voz zero-shot a partir de um clipe
+- Código MIT; modelos CC-BY-NC
+- [Kokoro](https://github.com/hexgrad/kokoro)
+- Modelo pequeno 82M, roda em CPU, sem clonagem
+- [Kitten TTS](https://github.com/KittenML/KittenTTS)
+- Modelos de CPU bem pequenos; um de 1,7B clona
+- Apache-2.0; 1,7B: própria
+- ⚠ = sem atualização do projeto há mais de três meses, portanto ele pode estar sem manutenção; verifique antes de depender dele. O PromptQuorum não testou F5-TTS, Kokoro nem Kitten TTS.
+- Não estritamente — o Chatterbox suporta `device="cpu"` — mas seu desempenho documentado de baixa latência e tempo real pressupõe aceleração por GPU via `device="cuda"`. O Chatterbox somente CPU é viável para geração em lote offline, mas notavelmente mais lento do que em GPU. O Chatterbox-Nano é a va
+- É o que afirma a Resemble AI: a [página do modelo](https://www.resemble.ai/learn/models/chatterbox) diz que o Chatterbox supera consistentemente a ElevenLabs em avaliações cegas, e o repositório leva a relatórios Podonos do Chatterbox-Turbo contra o ElevenLabs Turbo v2.5. São alegações do fabricante
+- A página do modelo da Resemble AI fala em cinco segundos; os exemplos do repositório usam um clipe de 10 segundos. O ideal é uma gravação limpa com um só locutor.
+- O Piper, em quase todos os casos. Assistentes de voz normalmente rodam em hardware modesto somente com CPU e não exigem clonar a voz de uma pessoa específica — o desempenho em tempo real do Piper na CPU e a ausência de dependência de GPU se encaixam diretamente nesse caso de uso, e o Home Assistant 
+- O Chatterbox ainda é mantido?
+- Não. Segundo o [repositório](https://github.com/resemble-ai/chatterbox), o Chatterbox é pesquisa encerrada desde agosto de 2026, sem suporte, atualizações ou plano pago. A Resemble AI [explica que passou a focar em detecção de deepfakes](https://www.resemble.ai/resources/why-a-former-voice-ai-compan
+- Quais idiomas e vozes o Piper oferece, por exemplo em português?
+- A [lista de vozes](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) do Piper cobre dezenas de idiomas, entre eles português, francês, alemão, japonês, coreano, árabe e chinês. `pt_BR-faber-medium` está na lista de uso comercial, enquanto a voz japonesa `hi_fi_captain` e a coreana `k
+- Quais são as alternativas ao Piper TTS?
+- Depende da necessidade. [Kokoro](https://github.com/hexgrad/kokoro) e [Kitten TTS](https://github.com/KittenML/KittenTTS) são modelos pequenos que podem rodar sem GPU. [F5-TTS](https://github.com/SWivid/F5-TTS) clona vozes, mas seus modelos pré-treinados não permitem uso comercial (CC-BY-NC). O [XTT
+- Piper e Chatterbox não são realmente concorrentes — eles respondem perguntas diferentes. Se a pergunta é "como consigo síntese de voz local rápida, confiável e totalmente local em hardware sem GPU", o Piper é a resposta bem comprovada: tempo real em um Raspberry Pi, sem clonagem necessária nem ofere
+- [Resemble AI: página do modelo Chatterbox](https://www.resemble.ai/learn/models/chatterbox) — clonagem com cinco segundos e comparação com a ElevenLabs.
+- [Resemble AI: por que a empresa passou à detecção de deepfakes](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-deepfake-detection) — explicação da saída dos produtos de voz.
+- [Piper: licenças das vozes](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) e [lista de uso comercial](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — condições de cada voz.
+- [Home Assistant: assistente de voz local](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper no Raspberry Pi 4.
+- [F5-TTS](https://github.com/SWivid/F5-TTS), [Kokoro](https://github.com/hexgrad/kokoro) e [Kitten TTS](https://github.com/KittenML/KittenTTS) no GitHub — licenças e datas de atualização.
+- يُعد Piper وChatterbox محركَي تحويل نص إلى كلام مجانيَّين ومفتوحَي المصدر، لكنهما يحلان مشكلتين مختلفتين. [Piper](/ar/power-local-llm/piper-tts-review)، الذي تتولى صيانته اليوم [Open Home Foundation](https://www.openhomefoundation.org/) عبر مستودع [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/
+- **استخدم Piper إذا كنت بحاجة إلى تحويل نص إلى كلام محلي سريع على أجهزة تعتمد على المعالج فقط مع مجموعة ثابتة من الأصوات المدربة مسبقًا؛ واستخدم Chatterbox إذا كنت بحاجة إلى استنساخ صوت محدد من مقطع مرجعي قصير ولديك GPU متاحة.** يعمل Piper (`pip install piper-tts`) في الوقت الفعلي على جهاز Raspberry 
+- استخدم Piper إذا كانت أولويتك السرعة وانخفاض استهلاك الموارد على أجهزة بلا GPU — فهو يعمل في الوقت الفعلي على جهاز Raspberry Pi، ولا يوفر استنساخ الصوت، ويستخدم مجموعة ثابتة من الأصوات المدربة مسبقًا لكل لغة. استخدم Chatterbox بدلًا من ذلك إذا كنت بحاجة إلى استنساخ صوت شخص معين من مقطع مرجعي قصير وت
+- Chatterbox: استنساخ صوتي zero-shot من نحو 5-10 ثانية من الصوت المرجعي، بنية Llama بـ0.5B معلمة، مرخّص بموجب MIT.
+- Chatterbox بحث متوقف منذ أغسطس 2026 (بلا تحديثات أو دعم)؛ وصدر Piper 1.9.1 في 11 ديسمبر 2026.
+- Chatterbox: استنساخ صوتي zero-shot من نحو 5-10 ثانية من الصوت، بنية Llama بـ0.5B معلمة، ترخيص MIT، يُوصى بـGPU.
+- لم يعد Chatterbox خاضعًا للصيانة. يذكر [المستودع الرسمي](https://github.com/resemble-ai/chatterbox) أنه منذ أغسطس 2026 بحث متوقف بلا دعم أو تحديثات أو خطة مدفوعة، وآخر تغيير في الكود كان في 21 يوليو 2026. تحقق من ذلك قبل البناء عليه. صدر أحدث إصدار من Piper، وهو 1.9.1، في 11 ديسمبر 2026.
+- **Chatterbox: استنساخ صوتي zero-shot على أساس Llama.** يضم نموذج Chatterbox الأصلي 0.5 مليار معلمة. تقول [صفحة النموذج](https://www.resemble.ai/learn/models/chatterbox) لدى Resemble AI إنه يستنسخ صوتًا من خمس ثوانٍ من الصوت، وتستخدم أمثلة المستودع مقطعًا مدته 10 ثوانٍ، ولا يلزم أي تدريب.
+- **عائلة Chatterbox.** يضم المستودع أيضًا Chatterbox-Turbo (350M، الإنجليزية) وChatterbox-Nano (110M، الإنجليزية، وتصفه Resemble AI بأنه أسرع من الزمن الحقيقي بثلاث مرات على 8 أنوية CPU) وMultilingual V3 (500M، أكثر من 23 لغة). يتجاهل Turbo الإعدادين `exaggeration` و`cfg`. حزمة 0.1.7 على [PyPI](https
+- نعم — من نحو 5-10 ثانية من الصوت المرجعي
+- يُوصى بـGPU؛ وNano يعمل على CPU (قول الشركة)
+- نشط: 1.9.1 (11 ديسمبر 2026)
+- يأتي كلا الأمرين من ملف README الخاص بكل مشروع — تحقق من [توثيق OHF-Voice/piper1-gpl الحالي](https://github.com/OHF-Voice/piper1-gpl) و[توثيق resemble-ai/chatterbox](https://github.com/resemble-ai/chatterbox) قبل النشر الفعلي، لأن المعلمات والقيم الافتراضية قد تتغيّر بين الإصدارات. منذ Piper 1.9.0 ص
+- **تكلفة الأجهزة هي العامل الفارق الحقيقي، لا رسوم الترخيص — فكلا المشروعين برمجيات مجانية.** يعمل Piper في الوقت الفعلي على أجهزة معالج متواضعة مثل Raspberry Pi، لذا تقترب تكلفته الفعلية من الصفر بخلاف الجهاز الذي تملكه بالفعل. يفترض الأداء المنخفض الكمون الموثّق لـChatterbox تسريعًا بوحدة معالجة رس
+- هل أصوات Piper متاحة للاستخدام التجاري؟
+- ليست كلها. ترخيص GPL-3.0-or-later يغطي المحرك لا نماذج الأصوات، ولكل صوت [MODEL_CARD](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) خاصة به. الأصوات المشتقة من قاعدة Lessac، ومنها `en_US-lessac-medium`، مبنية على مادة صوتية تستبعد الاستخدام التجاري. ينشر المشروع [قائمة بالأصوا
+- **المساعدات الصوتية والأجهزة المضمّنة ← Piper.** الأداء في الوقت الفعلي على جهاز Raspberry Pi أو أجهزة مماثلة منخفضة الطاقة، دون الحاجة إلى GPU، هو تحديدًا ما صُمم Piper من أجله — وقد طوره [Home Assistant](https://www.home-assistant.io/) للتحكم الصوتي المحلي.
+- **لا يناسب Chatterbox على أجهزة تعتمد على المعالج فقط الاستخدام في الوقت الفعلي.** يعمل على المعالج (`device="cpu"`)، لكن أداءه المنخفض الكمون الموثّق يفترض تسريعًا بوحدة معالجة رسومية؛ اعتبر Chatterbox على المعالج فقط مناسبًا للتوليد الدُفعي دون اتصال، لا للكلام التفاعلي في الوقت الفعلي. الاستثناء 
+- **التفضيل المعلن على ElevenLabs ادعاء من الشركة المطورة وليس معيارًا مستقلًا.** يربط المستودع بتقييمات [Podonos](https://www.podonos.com/) الخاصة بـResemble AI، ومنها Chatterbox-Turbo مقابل ElevenLabs Turbo v2.5. لم يُعِد PromptQuorum إنتاجها.
+- توليد كلام بانتشار الأسلوب؛ ونموذج LibriTTS يتكيف مع متحدث جديد
+- [F5-TTS](https://github.com/SWivid/F5-TTS)
+- استنساخ صوت zero-shot من مقطع مرجعي
+- كود MIT؛ النماذج CC-BY-NC
+- [Kokoro](https://github.com/hexgrad/kokoro)
+- نموذج صغير 82M يعمل على CPU دون استنساخ
+- [Kitten TTS](https://github.com/KittenML/KittenTTS)
+- نماذج CPU صغيرة جدًا؛ ونموذج 1.7B يستنسخ
+- ⚠ = لا تحديث للمشروع منذ أكثر من ثلاثة أشهر، وقد يكون بلا صيانة؛ تحقق قبل الاعتماد عليه. لم يختبر PromptQuorum كلًا من F5-TTS وKokoro وKitten TTS.
+- ليس بالضرورة — يدعم Chatterbox `device="cpu"` — لكن أداءه الموثّق منخفض الكمون في الوقت الفعلي يفترض تسريعًا بوحدة معالجة رسومية عبر `device="cuda"`. يظل Chatterbox على المعالج فقط قابلًا للاستخدام في التوليد الدُفعي دون اتصال، لكنه أبطأ بشكل ملحوظ من العمل على GPU. النسخة التي توجهها Resemble AI لل
+- هذا ما تقوله Resemble AI: تذكر [صفحة النموذج](https://www.resemble.ai/learn/models/chatterbox) أن Chatterbox يتفوق باستمرار على ElevenLabs في التقييمات العمياء، ويربط المستودع بتقارير Podonos لـChatterbox-Turbo مقابل ElevenLabs Turbo v2.5. هذه ادعاءات الناشر نفسه ولم يُعِد PromptQuorum إنتاجها.
+- تذكر صفحة النموذج لدى Resemble AI خمس ثوانٍ، وتستخدم أمثلة المستودع مقطعًا مدته 10 ثوانٍ. يُستحسن تسجيل نظيف لمتحدث واحد.
+- Piper، في أغلب الحالات. تعمل المساعدات الصوتية عادةً على أجهزة متواضعة تعتمد على المعالج فقط ولا تتطلب استنساخ صوت شخص معيّن — يتلاءم أداء Piper في الوقت الفعلي على المعالج وعدم اعتماده على GPU مباشرة مع هذا الاستخدام، وقد طوره Home Assistant للتحكم الصوتي المحلي.
+- هل لا يزال Chatterbox يخضع للصيانة؟
+- لا. يذكر [المستودع](https://github.com/resemble-ai/chatterbox) أن Chatterbox بحث متوقف منذ أغسطس 2026 بلا دعم أو تحديثات أو خطة مدفوعة. وتشرح Resemble AI [سبب تحولها إلى كشف التزييف العميق](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-deepfake-detection). ولا يزال ب
+- ما اللغات والأصوات التي يوفرها Piper، ومنها العربية؟
+- تغطي [قائمة أصوات](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md) Piper عشرات اللغات، منها العربية والفرنسية والألمانية والإسبانية واليابانية والكورية والصينية. الصوت العربي `ar_JO-clartts-medium` مدرج في قائمة الاستخدام التجاري بترخيص CC BY 4.0، بينما يأتي الصوت الياباني `hi_fi_c
+- يعتمد ذلك على الحاجة. [Kokoro](https://github.com/hexgrad/kokoro) و[Kitten TTS](https://github.com/KittenML/KittenTTS) نموذجان صغيران يمكنهما العمل دون GPU. ويستنسخ [F5-TTS](https://github.com/SWivid/F5-TTS) الأصوات لكن نماذجه المدربة مسبقًا غير تجارية (CC-BY-NC). ويستنسخ [XTTS v2](/ar/power-local-l
+- لا يُعد Piper وChatterbox منافسَين حقيقيَين — فهما يجيبان عن سؤالين مختلفين. إذا كان السؤال هو "كيف أحصل على توليف صوت محلي سريع وموثوق وكامل محليًا على أجهزة بلا GPU"، فإن Piper هو الإجابة الموثقة جيدًا: عمل في الوقت الفعلي على جهاز Raspberry Pi، بلا حاجة إلى استنساخ ولا توفير له، وأمر بسيط هو `pip
+- [Resemble AI: صفحة نموذج Chatterbox](https://www.resemble.ai/learn/models/chatterbox) — الاستنساخ من خمس ثوانٍ والمقارنة مع ElevenLabs.
+- [Resemble AI: لماذا اتجهت إلى كشف التزييف العميق](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-deepfake-detection) — بيان الشركة عن ترك منتجات الذكاء الصوتي.
+- [تراخيص أصوات Piper](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) و[قائمة الاستخدام التجاري](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — شروط كل صوت.
+- [Home Assistant: مساعد صوتي محلي](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Piper على Raspberry Pi 4.
+- [F5-TTS](https://github.com/SWivid/F5-TTS) و[Kokoro](https://github.com/hexgrad/kokoro) و[Kitten TTS](https://github.com/KittenML/KittenTTS) على GitHub — التراخيص وتواريخ التحديث.
+- Piper와 Chatterbox는 모두 무료 오픈소스 텍스트 음성 변환(TTS) 엔진이지만 해결하는 문제가 다릅니다. 현재 [Open Home Foundation](https://www.openhomefoundation.org/)이 [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl)에서 관리하는 [Piper](/ko/power-local-llm/piper-tts-review)는 Raspberry Pi를 포함한 CPU 전용 하드웨어에서 실시간으로 동작하도록 설계된 경량 뉴
+- **GPU 없이 CPU 전용 하드웨어에서 고정된 사전 학습 음성 세트로 빠른 로컬 텍스트 음성 변환이 필요하다면 Piper를, 짧은 참조 클립으로 특정 음성을 복제해야 하고 GPU를 사용할 수 있다면 Chatterbox를 사용하십시오.** Piper(`pip install piper-tts`)는 Raspberry Pi에서 실시간으로 동작하며, 현재 Open Home Foundation의 [GPL-3.0-or-later](https://github.com/OHF-Voice/piper1-gpl) 라이선스를 따릅니다. Chatterbox
+- GPU가 없는 하드웨어에서 속도와 낮은 리소스 사용이 우선이라면 Piper를 사용하십시오. Raspberry Pi에서도 실시간으로 동작하고, 음성 복제 기능은 없으며, 언어별로 고정된 사전 학습 음성 세트를 사용합니다. 특정 인물의 목소리를 짧은 참조 클립에서 복제해야 하고 GPU에서 실행할 수 있다면 대신 Chatterbox를 사용하십시오. 약 5~10초의 참조 음성으로 제로샷 음성 복제를 생성하고 감정 강도를 조절하는 exaggeration 컨트롤을 제공하지만, 그 대가로 Piper보다 계산 비용이 눈에 띄게 높아집니다. Pip
+- Chatterbox: 약 5~10초의 참조 음성으로 제로샷 음성 복제, 5억 개 매개변수의 Llama 백본, MIT 라이선스.
+- Chatterbox는 2026년 8월부터 종료된 연구입니다(업데이트·지원 없음). Piper 1.9.1은 2026년 12월 11일에 출시되었습니다.
+- Chatterbox: 약 5~10초의 음성으로 제로샷 음성 복제, 5억 개 매개변수의 Llama 백본, MIT 라이선스, GPU 권장.
+- Chatterbox는 더 이상 유지보수되지 않습니다. [공식 저장소](https://github.com/resemble-ai/chatterbox)는 2026년 8월 기준 종료된 연구로서 지원, 업데이트, 유료 요금제가 없다고 명시합니다. 마지막 코드 변경은 2026년 7월 21일입니다. 도입 전에 확인하십시오. Piper의 최신 버전 1.9.1은 2026년 12월 11일에 출시되었습니다.
+- **Chatterbox: Llama 백본 기반 제로샷 음성 복제.** 원조 Chatterbox 모델은 매개변수 5억 개입니다. Resemble AI의 [모델 페이지](https://www.resemble.ai/learn/models/chatterbox)는 5초 음성으로 목소리를 복제한다고 설명하며, 저장소 예제는 10초 클립을 사용합니다. 추가 학습은 필요 없습니다.
+- **Chatterbox 모델군.** 저장소에는 Chatterbox-Turbo(350M, 영어), Chatterbox-Nano(110M, 영어, Resemble AI에 따르면 8코어 CPU에서 실시간의 3배 속도), Multilingual V3(500M, 23개 이상 언어)도 있습니다. Turbo는 `exaggeration`과 `cfg` 설정을 무시합니다. [PyPI](https://pypi.org/project/chatterbox-tts/)의 0.1.7(2026년 3월)은 V3와 Nano보다 앞선 버전이므로 이들은 소스에서 설치해야
+- GPU 권장, Nano는 CPU 동작(개발사 설명)
+- 두 명령어 모두 각 프로젝트 자체의 README에서 가져온 것입니다 — 매개변수와 기본값은 버전마다 바뀔 수 있으므로 배포 전에 최신 [OHF-Voice/piper1-gpl 문서](https://github.com/OHF-Voice/piper1-gpl)와 [resemble-ai/chatterbox 문서](https://github.com/resemble-ai/chatterbox)를 확인하십시오. Piper 1.9.0부터 Python 패키지 이름은 `piper_tts`이며 기존 `piper`는 지원 중단 예정입니다. 예제는 Piper
+- **진짜 차별화 요소는 라이선스 비용이 아니라 하드웨어 비용입니다 — 두 프로젝트 모두 무료 소프트웨어입니다.** Piper는 Raspberry Pi처럼 소박한 CPU 하드웨어에서도 실시간으로 동작하므로, 이미 보유한 기기 외에 실질적인 비용은 거의 들지 않습니다. Chatterbox의 문서화된 저지연 성능은 GPU 가속(`device="cuda"`)을 전제로 하며, 이를 제대로 활용하려면 일반적으로 소비자용 NVIDIA 카드든 대여한 클라우드 GPU 인스턴스든 CUDA를 지원하는 GPU 예산을 확보해야 합니다. CPU 전용 추론은
+- Piper 음성은 상업적으로 사용할 수 있습니까?
+- 모두 가능한 것은 아닙니다. GPL-3.0-or-later는 엔진에 적용되며 음성 모델에는 적용되지 않습니다. 음성마다 별도의 [MODEL_CARD](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md)가 있습니다. `en_US-lessac-medium`을 비롯한 Lessac 기반 음성은 상업적 이용을 배제하는 말뭉치에서 나왔습니다. 프로젝트는 [학습 계보 전체가 상업적 이용을 허용하는 음성 목록](https://github.com/OHF-Voice/piper1-
+- **음성 비서와 임베디드 기기 → Piper.** GPU 의존성 없이 Raspberry Pi나 유사한 저전력 하드웨어에서 실시간 성능을 내는 것이야말로 Piper가 설계된 목적이며, [Home Assistant](https://www.home-assistant.io/)가 로컬 음성 제어용으로 개발한 것이 바로 Piper입니다.
+- **CPU 전용 하드웨어에서의 Chatterbox는 실시간 사용에 적합하지 않습니다.** CPU(`device="cpu"`)에서도 동작하지만, 문서화된 저지연 성능은 GPU 가속을 전제로 합니다. CPU 전용 Chatterbox는 오프라인 배치 생성에는 적합하지만, 대화형 실시간 음성에는 적합하지 않다고 간주해야 합니다. 예외는 Resemble AI가 CPU에서 쓸 수 있다고 설명하는 Chatterbox-Nano입니다.
+- **ElevenLabs보다 선호되었다는 결과는 개발사의 주장이며 독립 벤치마크가 아닙니다.** 저장소는 Chatterbox-Turbo 대 ElevenLabs Turbo v2.5를 포함한 Resemble AI의 [Podonos](https://www.podonos.com/) 평가로 연결됩니다. PromptQuorum은 이를 재현하지 않았습니다.
+- 스타일 확산 방식; LibriTTS 모델은 새 화자에 적응
+- [F5-TTS](https://github.com/SWivid/F5-TTS)
+- [Kokoro](https://github.com/hexgrad/kokoro)
+- 82M 소형 모델, CPU 동작, 복제 미지원
+- [Kitten TTS](https://github.com/KittenML/KittenTTS)
+- 초소형 CPU 모델, 1.7B 모델은 복제 지원
+- ⚠ = 3개월 넘게 프로젝트 업데이트가 없어 유지보수가 중단되었을 수 있으니 사용 전에 확인하십시오. PromptQuorum은 F5-TTS, Kokoro, Kitten TTS를 테스트하지 않았습니다.
+- 엄밀히 필수는 아닙니다 — Chatterbox는 `device="cpu"`를 지원합니다 — 하지만 문서화된 저지연 실시간 성능은 `device="cuda"`를 통한 GPU 가속을 전제로 합니다. CPU 전용 Chatterbox는 오프라인 배치 생성에는 사용 가능하지만 GPU에서보다 눈에 띄게 느립니다. Resemble AI가 CPU용으로 제시한 변형은 Chatterbox-Nano입니다.
+- Resemble AI의 주장은 그렇습니다. [모델 페이지](https://www.resemble.ai/learn/models/chatterbox)는 Chatterbox가 블라인드 평가에서 ElevenLabs를 꾸준히 앞선다고 하며, 저장소는 Chatterbox-Turbo 대 ElevenLabs Turbo v2.5의 Podonos 보고서로 연결됩니다. 모두 게시자의 주장이며 PromptQuorum은 재현하지 않았습니다.
+- Resemble AI의 모델 페이지는 5초라고 하며 저장소 예제는 10초 클립을 사용합니다. 화자가 한 명인 깨끗한 녹음이 적합합니다.
+- 거의 모든 경우 Piper입니다. 음성 비서는 일반적으로 소박한 CPU 전용 하드웨어에서 동작하며 특정 인물의 목소리를 복제할 필요가 없습니다 — Piper의 실시간 CPU 성능과 GPU 비의존성은 이 용도에 직접 맞아떨어지며, Home Assistant가 로컬 음성 제어용으로 개발한 것도 Piper입니다.
+- 아닙니다. [저장소](https://github.com/resemble-ai/chatterbox)에 따르면 Chatterbox는 2026년 8월 기준 종료된 연구이며 지원, 업데이트, 유료 요금제가 없습니다. Resemble AI는 [딥페이크 탐지에 집중하게 된 이유를 설명합니다](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-deepfake-detection). MIT 라이선스의 코드와 모델은 계속 내려받아 사용할 수 있습니다.
+- Piper는 한국어 등 어떤 언어와 음성을 지원합니까?
+- Piper의 [음성 목록](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/VOICES.md)에는 한국어, 프랑스어, 독일어, 스페인어, 일본어, 아랍어, 중국어를 포함한 수십 개 언어가 있습니다. 다만 한국어 음성 `kss`와 일본어 `hi_fi_captain`은 비상업용 데이터셋에서 나왔으므로 상업적 이용에 주의해야 합니다. PromptQuorum은 이 음성들을 테스트하지 않았습니다.
+- 필요에 따라 다릅니다. [Kokoro](https://github.com/hexgrad/kokoro)와 [Kitten TTS](https://github.com/KittenML/KittenTTS)는 GPU 없이도 동작할 수 있는 소형 모델입니다. [F5-TTS](https://github.com/SWivid/F5-TTS)는 음성을 복제하지만 사전 학습 모델은 비상업용(CC-BY-NC)입니다. [XTTS v2](/ko/power-local-llm/xtts-v2-review)는 17개 언어로 복제하며 비상업 라이선스입니다. Prompt
+- Piper와 Chatterbox는 사실상 경쟁 관계가 아니라 서로 다른 질문에 답하는 도구입니다. "GPU 없는 하드웨어에서 빠르고 신뢰할 수 있는 완전 로컬 음성 합성을 어떻게 구현하는가"라는 질문이라면, Piper가 잘 검증된 답입니다 — Raspberry Pi에서의 실시간 동작, 복제가 필요하지도 제공되지도 않음, 그리고 간단한 `pip install piper-tts` 하나로 끝납니다. "짧은 참조 클립에서 특정 목소리가 새로운 내용을 말하게 하려면 어떻게 하는가"라는 질문이라면, Chatterbox는 바로 이를 위해 설계되
+- [Resemble AI: Chatterbox 모델 페이지](https://www.resemble.ai/learn/models/chatterbox) — 5초 복제 및 ElevenLabs 관련 설명.
+- [Resemble AI: 딥페이크 탐지에 집중하는 이유](https://www.resemble.ai/resources/why-a-former-voice-ai-company-went-all-in-on-deepfake-detection) — 음성 AI 제품 중단에 대한 설명.
+- [Piper 음성 라이선스](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/LICENSING.md) 및 [상업적 이용 목록](https://github.com/OHF-Voice/piper1-gpl/blob/main/docs/COMMERCIAL_USE.md) — 음성별 조건.
+- [Home Assistant: 로컬 음성 비서](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) — Raspberry Pi 4의 Piper.
+- GitHub의 [F5-TTS](https://github.com/SWivid/F5-TTS), [Kokoro](https://github.com/hexgrad/kokoro), [Kitten TTS](https://github.com/KittenML/KittenTTS) — 라이선스와 업데이트 날짜.
