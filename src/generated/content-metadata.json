@@ -20693,7 +20693,7 @@
       ]
     },
     "jackery-balcony-solar": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-08-30",
       "hasSections": true,
@@ -20719,11 +20719,11 @@
         },
         {
           "url": "/images/jackery-balcony-solar-lineup-en.svg",
-          "title": "US Explorer + SolarSaga pairing is off-grid (charges a battery); EU HomePower/SolarVault line is grid-tied (feeds a wall outlet, capped at 800W AC in Germany)."
+          "title": "US Explorer + SolarSaga pairing is off-grid (charges a battery); EU HomePower/SolarVault line is grid-tied (feeds a wall outlet; German balcony rules limit output to 800W AC)."
         },
         {
           "url": "/images/jackery-balcony-solar-markets-en.svg",
-          "title": "Jackery's off-grid Explorer/SolarSaga line ships nationally in the US; its grid-tied HomePower/SolarVault line is sold in Germany and other EU markets, not confirmed sold in any US plug-in-solar state."
+          "title": "Explorer and SolarSaga are off-grid products sold in the US; HomePower and SolarVault are grid-connected products for Europe."
         },
         {
           "url": "/images/jackery-balcony-solar-position-en.svg",
@@ -20731,12 +20731,12 @@
         },
         {
           "url": "/images/jackery-balcony-solar-certification-en.svg",
-          "title": "VDE-AR-N 4105 compliance is Jackery's own stated claim for its EU grid-tied line — not independently re-verified against the certifying body in this research pass."
+          "title": "An SGS certificate covers the SolarVault 3 Pro under VDE-AR-N 4105; it does not cover other Jackery models."
         }
       ]
     },
     "bluetti-balcony-solar": {
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-13",
       "lastFactChecked": null,
       "publishDate": "2026-08-30",
       "hasSections": true,
@@ -20754,19 +20754,19 @@
       "images": [
         {
           "url": "/images/bluetti-balcony-solar-snapshot-en.svg",
-          "title": "R&D team established 2009 in Shenzhen per BLUETTI's own company history; consumer brand launch (2019) and founder names come from secondary sources not independently re-verified in this research."
+          "title": "Chinese brand owned by Delan Minghai (PowerOak) in Shenzhen; Hong Kong listing application filed in February 2026."
         },
         {
           "url": "/images/bluetti-balcony-solar-timeline-en.svg",
-          "title": "R&D founding (2009) and first lithium storage station (2011) are BLUETTI's own stated history; consumer-brand launch year and founder names come from secondary sources and were not independently re-verified."
+          "title": "R&D team 2009 and first storage station 2011 per BLUETTI; listing application February 2026; Balco introduced May 2026."
         },
         {
           "url": "/images/bluetti-balcony-solar-lineup-en.svg",
-          "title": "US AC-series pairs with solar panels off-grid (charges a battery); EU Balco series is grid-tied (feeds a wall outlet, capped at 800W AC in Germany)."
+          "title": "US AC-series pairs with solar panels off-grid (charges a battery); EU Balco series is grid-tied (feeds a wall outlet; German balcony rules limit output to 800W AC)."
         },
         {
           "url": "/images/bluetti-balcony-solar-markets-en.svg",
-          "title": "BLUETTI's off-grid AC-series ships nationally in the US; its grid-tied Balco series is sold in Germany and France only, not confirmed sold in any US plug-in-solar state."
+          "title": "AC-series power stations are off-grid on their own; the grid-connected Balco series started in France and Germany."
         },
         {
           "url": "/images/bluetti-balcony-solar-position-en.svg",
@@ -20774,7 +20774,7 @@
         },
         {
           "url": "/images/bluetti-balcony-solar-certification-en.svg",
-          "title": "BLUETTI's Balco series is built to comply with Germany's 800W balcony-solar output cap — a market-requirement claim, not independently re-verified against a specific certifying body in this research pass."
+          "title": "800 W limit as stated for the Balco series; PromptQuorum found no published VDE-AR-N 4105 certificate."
         }
       ]
     }
