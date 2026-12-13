@@ -13,7 +13,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Smart Home Ecosystems Compared (2026): Alexa vs Google vs Apple vs HA',
     seoTitle: 'Smart Home Platforms 2026: Alexa, Google Home, Apple, and HA',
     intro:
-      'The four major smart home ecosystems — Amazon Alexa, Google Home, Apple Home, and Home Assistant — differ most on privacy and local control. This comparison covers device support, privacy, local control, voice, cost, and lock-in, and recommends a platform by user type, with Home Assistant positioned as the local and private champion.',
+      'The four major smart home ecosystems — Amazon Alexa, Google Home, Apple Home, and Home Assistant — differ most on privacy and local control. This comparison covers device support, privacy, local control, voice, cost, and lock-in, and recommends a platform by user type, with Home Assistant as the local, self-hosted option.',
     metaDescription:
       'Alexa vs Google Home vs Apple Home vs Home Assistant: device support, privacy, local control, voice, cost, and lock-in compared. Pick by user type.',
     twitterDescription:
@@ -30,14 +30,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'most private smart home platform',
     ],
     leadAnswerBlock:
-      '**Home Assistant is the most private and local of the four major ecosystems; Amazon Alexa and Google Home are cloud-first and easiest to start; Apple Home sits in between with more privacy and some local control.** Choose on the trade-off between convenience and privacy/control.',
+      '**Home Assistant runs on your own hardware, so in our assessment it is the most private and local of the four major ecosystems; Amazon Alexa and Google Home are cloud-first and easiest to start; Apple Home sits in between with more privacy and some local control.** Choose on the trade-off between convenience and privacy/control.',
     quickAnswerTop: {
       en: {
         question: 'Which smart home ecosystem should I choose?',
         answer:
           'Choose Home Assistant for privacy and full local control, Amazon Alexa or Google Home for the easiest cloud-first setup and very broad voice support, and Apple Home if you want a balance of privacy and simplicity within the Apple world. The decision hinges mostly on how much you value privacy and local control versus plug-and-play convenience.',
         bullets: [
-          'Home Assistant: most private, fully local, most effort',
+          'Home Assistant: runs on your own hardware, most effort',
           'Alexa / Google Home: easiest, cloud-first, very broad device support',
           'Apple Home: privacy-leaning, some local control',
           'Privacy and local control are the deciding factors',
@@ -60,7 +60,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Sources', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Home Assistant is the most private and local ecosystem; Alexa and Google Home are easiest and cloud-first; Apple Home balances the two.' },
+      { type: 'one-sentence', content: 'Home Assistant runs on your own hardware, which in our view makes it the strongest for privacy and local control; Alexa and Google Home are easiest and cloud-first; Apple Home balances the two.' },
       { type: 'plain-terms', content: 'There are four big smart home platforms. Alexa and Google Home are easiest to set up but run through company clouds. Apple Home is more privacy-minded. Home Assistant takes the most effort but can keep control and data on your own hardware. Your choice mostly comes down to privacy versus convenience.' },
     ],
     sections: {
@@ -69,7 +69,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'TL;DR',
         isTldr: true,
         items: [
-          'Home Assistant: the most private and local; very broad device support via integrations; most setup effort',
+          'Home Assistant: runs on your own hardware, built for privacy and local control; very broad device support via integrations; most setup effort',
           'Amazon Alexa: easiest start, very broad voice device support, cloud-first',
           'Google Home: strong voice and broad support, cloud-first',
           'Apple Home: privacy-leaning with some local control, smaller device range',
@@ -99,7 +99,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Criterion', '[Amazon Alexa](https://www.amazon.com/alexa)', '[Google Home](https://home.google.com)', '[Apple Home](https://www.apple.com/home-app/)', '[Home Assistant](https://www.home-assistant.io)'],
         rows: [
           { 'Criterion': 'Device support', 'Amazon Alexa': 'Very broad', 'Google Home': 'Broad', 'Apple Home': 'Narrower', 'Home Assistant': 'Very broad (integrations)' },
-          { 'Criterion': 'Privacy', 'Amazon Alexa': 'Cloud processing', 'Google Home': 'Cloud processing', 'Apple Home': 'Stronger defaults', 'Home Assistant': 'Best (local)' },
+          { 'Criterion': 'Privacy', 'Amazon Alexa': 'Cloud processing', 'Google Home': 'Cloud processing', 'Apple Home': 'Stronger defaults', 'Home Assistant': 'Local by design' },
           { 'Criterion': 'Local control', 'Amazon Alexa': 'Limited', 'Google Home': 'Partial (some Matter)', 'Apple Home': 'Partial', 'Home Assistant': 'Full' },
           { 'Criterion': 'Voice', 'Amazon Alexa': 'Alexa+ (cloud)', 'Google Home': 'Gemini (cloud)', 'Apple Home': 'Siri / Siri AI', 'Home Assistant': 'Assist (can run locally)' },
           { 'Criterion': 'Cost', 'Amazon Alexa': 'Alexa+: Prime or $19.99/mo', 'Google Home': 'Premium: $10–20/mo', 'Apple Home': 'Hub: HomePod, TV, HomeView', 'Home Assistant': 'Free software + hardware' },
@@ -110,7 +110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-privacy',
         title: 'Best for Privacy',
         content:
-          '**Home Assistant is the best choice for privacy because control and automations can run entirely on your own hardware.** Of the three vendor platforms, Apple publishes the most restrictive voice-data defaults.',
+          '**In our assessment, Home Assistant suits privacy best because control and automations can run entirely on your own hardware.** Of the three vendor platforms, Apple publishes the most restrictive voice-data defaults.',
         items: [
           'Use Home Assistant if privacy is your top priority and you accept more setup.',
           'Use Apple Home for a privacy-leaning option that is easier than Home Assistant.',
@@ -121,7 +121,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'voice-data',
         title: 'What Each Platform Does With Your Voice Data',
         content:
-          '**Going by the vendors\' own published settings, of the three vendors, Apple keeps the least by default, Google saves activity under conditions you control, and Amazon sends Echo voice requests to its cloud.** PromptQuorum has not audited how any vendor handles data internally.',
+          '**Going by the vendors\' own published settings, Apple keeps the least of the three by default, Google saves activity under conditions you control, and Amazon sends Echo voice requests to its cloud.** PromptQuorum has not audited how any vendor handles data internally.',
         columns: ['Platform', 'What the vendor states', 'What you can change'],
         rows: [
           { 'Platform': 'Amazon Alexa', 'What the vendor states': '[Requests go to the cloud](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28); no on-device option', 'What you can change': '[Choose "Don\'t save recordings"](https://www.amazon.com/gp/help/customer/display.html?nodeId=G68KUKTXN92WY3C3) or delete history' },
@@ -145,7 +145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'lock-in',
         title: 'Lock-in and Exit Cost',
         content:
-          '**Cloud ecosystems carry higher lock-in; Home Assistant\'s open design has the lowest exit cost and can even bridge the others.** Consider how hard it is to leave before you commit.',
+          '**Cloud ecosystems carry higher lock-in; in our view Home Assistant\'s open design has the lowest exit cost and can even bridge the others.** Consider how hard it is to leave before you commit.',
         items: [
           'Alexa, Google, and Apple tie you to their accounts, apps, and supported devices.',
           'Home Assistant integrates many ecosystems, so you can migrate gradually — see [migrating from cloud to local](/smart-home/migrating-from-cloud-to-local-smart-home).',
@@ -184,9 +184,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Frequently Asked Questions',
         faqs: [
-          { q: 'Which smart home ecosystem is most private?', a: 'Home Assistant is the most private because control and automations can run locally on your own hardware, without a vendor cloud. Among the mainstream cloud ecosystems, Apple Home is the most privacy-focused.' },
+          { q: 'Which smart home ecosystem is most private?', a: 'In our assessment, Home Assistant, because control and automations can run locally on your own hardware, without a vendor cloud. Among the three vendor platforms, Apple publishes the most restrictive voice-data defaults.' },
           { q: 'Which ecosystem works offline?', a: 'Home Assistant works offline for local devices and automations. Alexa and Google Home depend on the cloud for voice and most routines, although some Matter devices can still be controlled locally. Alexa+ is processed in Amazon\'s cloud. Apple Home keeps some local control through a home hub.' },
-          { q: 'Can I mix smart home ecosystems?', a: 'Yes, to a degree. Home Assistant can integrate devices and even bridge Alexa, Google, and Apple, which is the most flexible way to mix ecosystems. Mixing cloud ecosystems directly is more limited.' },
+          { q: 'Can I mix smart home ecosystems?', a: 'Yes, to a degree. Home Assistant can integrate devices and even bridge Alexa, Google, and Apple, which we consider a very flexible way to mix ecosystems. Mixing cloud ecosystems directly is more limited.' },
           { q: 'Which ecosystem is easiest for beginners?', a: 'Amazon Alexa and Google Home are easiest for beginners because setup is app-guided and cloud-managed. Home Assistant offers more privacy and control but takes more effort to set up.' },
           { q: 'Is Alexa or Google more private?', a: 'Neither is a local system. Amazon sends Echo voice requests to its cloud and offers a setting that does not save recordings. Google saves Home activity for 18 months by default when Voice Match and Home History are on, and you can shorten or turn that off. Check both settings.' },
           { q: 'Is Apple Home or HomePod better for privacy than Alexa or Google Assistant?', a: 'On published defaults, yes: Apple says audio is not stored unless you opt in, and Siri AI requests run on the device or on Private Cloud Compute, which Apple says does not retain data. It is still a vendor platform; Home Assistant can keep voice processing on your own hardware.' },
@@ -269,14 +269,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'أكثر منصات المنزل الذكي خصوصية',
     ],
     leadAnswerBlock:
-      '**Home Assistant هو الأكثر خصوصية وتحكمًا محليًا بين المنظومات الأربع الكبرى؛ Amazon Alexa وGoogle Home تعتمدان السحابة أولًا وأسهلهما للبدء؛ Apple Home يقع بينهما مع مزيد من الخصوصية وبعض التحكم المحلي.** اختر بناءً على الموازنة بين الراحة والخصوصية/التحكم.',
+      '**يعمل Home Assistant على أجهزتك، لذا نراه الأكثر خصوصية وتحكمًا محليًا بين المنظومات الأربع الكبرى؛ Amazon Alexa وGoogle Home تعتمدان السحابة أولًا وأسهلهما للبدء؛ Apple Home يقع بينهما مع مزيد من الخصوصية وبعض التحكم المحلي.** اختر بناءً على الموازنة بين الراحة والخصوصية/التحكم.',
     quickAnswerTop: {
       ar: {
         question: 'أي منظومة منزل ذكي يجب أن أختار؟',
         answer:
           'اختر Home Assistant للخصوصية والتحكم المحلي الكامل، واختر Amazon Alexa أو Google Home للإعداد السحابي الأسهل ودعم صوتي واسع جدًا، واختر Apple Home إذا أردت توازنًا بين الخصوصية والبساطة ضمن عالم Apple. يعتمد القرار في الغالب على مدى تقديرك للخصوصية والتحكم المحلي مقارنةً بسهولة التوصيل والتشغيل.',
         bullets: [
-          'Home Assistant: الأكثر خصوصية، محلي بالكامل، الأكثر جهدًا',
+          'Home Assistant: يعمل على أجهزتك، الأكثر جهدًا',
           'Alexa / Google Home: الأسهل، سحابة أولًا، دعم واسع جدًا للأجهزة',
           'Apple Home: يميل للخصوصية، مع بعض التحكم المحلي',
           'الخصوصية والتحكم المحلي هما العاملان الحاسمان',
@@ -299,7 +299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'المصادر', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Home Assistant هو المنظومة الأكثر خصوصية ومحلية؛ Alexa وGoogle Home الأسهل وتعتمدان السحابة أولًا؛ Apple Home يوازن بين الاثنين.' },
+      { type: 'one-sentence', content: 'يعمل Home Assistant على أجهزتك، وهو في رأينا الأقوى في الخصوصية والتحكم المحلي؛ Alexa وGoogle Home الأسهل وتعتمدان السحابة أولًا؛ Apple Home يوازن بين الاثنين.' },
       { type: 'plain-terms', content: 'توجد أربع منصات كبرى للمنزل الذكي. Alexa وGoogle Home الأسهل في الإعداد لكنهما تعملان عبر سحب الشركات. Apple Home أكثر اهتمامًا بالخصوصية. Home Assistant يتطلب أكبر جهد لكنه يتيح إبقاء التحكم والبيانات على أجهزتك. يختزل اختيارك في الغالب إلى الخصوصية في مقابل الراحة.' },
     ],
     sections: {
@@ -308,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'ملخص سريع',
         isTldr: true,
         items: [
-          'Home Assistant: الأكثر خصوصية ومحلية، ودعم واسع جدًا للأجهزة عبر التكاملات، وأكبر جهد في الإعداد',
+          'Home Assistant: يعمل على أجهزتك ومصمم للخصوصية والتحكم المحلي، ودعم واسع جدًا للأجهزة عبر التكاملات، وأكبر جهد في الإعداد',
           'Amazon Alexa: أسهل بداية، دعم واسع جدًا للأجهزة الصوتية، سحابة أولًا',
           'Google Home: صوت قوي ودعم واسع، سحابة أولًا',
           'Apple Home: يميل للخصوصية مع بعض التحكم المحلي، نطاق أجهزة أضيق',
@@ -338,7 +338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['المعيار', '[Amazon Alexa](https://www.amazon.com/alexa)', '[Google Home](https://home.google.com)', '[Apple Home](https://www.apple.com/home-app/)', '[Home Assistant](https://www.home-assistant.io)'],
         rows: [
           { 'المعيار': 'دعم الأجهزة', 'Amazon Alexa': 'واسع جدًا', 'Google Home': 'واسع', 'Apple Home': 'أضيق', 'Home Assistant': 'واسع جدًا (تكاملات)' },
-          { 'المعيار': 'الخصوصية', 'Amazon Alexa': 'معالجة سحابية', 'Google Home': 'معالجة سحابية', 'Apple Home': 'إعدادات أشد تحفظًا', 'Home Assistant': 'الأفضل (محليًا)' },
+          { 'المعيار': 'الخصوصية', 'Amazon Alexa': 'معالجة سحابية', 'Google Home': 'معالجة سحابية', 'Apple Home': 'إعدادات أشد تحفظًا', 'Home Assistant': 'محلي بطبيعته' },
           { 'المعيار': 'التحكم المحلي', 'Amazon Alexa': 'محدود', 'Google Home': 'جزئي (بعض Matter)', 'Apple Home': 'جزئي', 'Home Assistant': 'كامل' },
           { 'المعيار': 'الصوت', 'Amazon Alexa': 'Alexa+ (سحابي)', 'Google Home': 'Gemini (سحابي)', 'Apple Home': 'Siri / Siri AI', 'Home Assistant': 'Assist (يمكن محليًا)' },
           { 'المعيار': 'التكلفة', 'Amazon Alexa': 'Alexa+: ‏Prime أو $19.99/شهر', 'Google Home': 'Premium: ‏$10–20/شهر', 'Apple Home': 'المركز: HomePod أو Apple TV', 'Home Assistant': 'برنامج مجاني + عتاد' },
@@ -349,7 +349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-privacy',
         title: 'الأفضل للخصوصية',
         content:
-          '**يعد Home Assistant الخيار الأفضل للخصوصية لأن التحكم والأتمتة يمكن أن يعملا بالكامل على أجهزتك.** ومن بين منصات الشركات الثلاث، تنشر Apple أكثر الإعدادات الافتراضية تقييدًا لبيانات الصوت.',
+          '**في تقديرنا Home Assistant هو الأنسب للخصوصية لأن التحكم والأتمتة يمكن أن يعملا بالكامل على أجهزتك.** ومن بين منصات الشركات الثلاث، تنشر Apple أكثر الإعدادات الافتراضية تقييدًا لبيانات الصوت.',
         items: [
           'استخدم Home Assistant إذا كانت الخصوصية أولويتك القصوى وقبلت مزيدًا من الإعداد.',
           'استخدم Apple Home للحصول على خيار يميل للخصوصية وأسهل من Home Assistant.',
@@ -384,7 +384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'lock-in',
         title: 'التقيد وتكلفة الخروج',
         content:
-          '**المنظومات السحابية تحمل تقيدًا أعلى؛ التصميم المفتوح لـ Home Assistant له أدنى تكلفة خروج ويمكنه حتى ربط الأخرى.** فكر في صعوبة المغادرة قبل الالتزام.',
+          '**المنظومات السحابية تحمل تقيدًا أعلى؛ ونرى أن التصميم المفتوح لـ Home Assistant له أدنى تكلفة خروج ويمكنه حتى ربط الأخرى.** فكر في صعوبة المغادرة قبل الالتزام.',
         items: [
           'تُقيدك Alexa وGoogle وApple بحساباتها وتطبيقاتها وأجهزتها المدعومة.',
           'يتكامل Home Assistant مع كثير من المنظومات، فيمكنك الترحيل تدريجيًا — راجع [الترحيل من السحابة إلى المحلي](/ar/smart-home/migrating-from-cloud-to-local-smart-home).',
@@ -423,9 +423,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'الأسئلة الشائعة',
         faqs: [
-            { q: 'أي منظومة منزل ذكي هي الأكثر خصوصية؟', a: 'Home Assistant هو الأكثر خصوصية لأن التحكم والأتمتة يمكن أن تعمل محليًا على أجهزتك الخاصة دون سحابة المورد. بين المنظومات السحابية السائدة، Apple Home هو الأكثر تركيزًا على الخصوصية.' },
+            { q: 'أي منظومة منزل ذكي هي الأكثر خصوصية؟', a: 'في تقديرنا Home Assistant، لأن التحكم والأتمتة يمكن أن تعمل محليًا على أجهزتك الخاصة دون سحابة المورد. ومن بين منصات الشركات الثلاث، تنشر Apple أكثر الإعدادات الافتراضية تقييدًا لبيانات الصوت.' },
             { q: 'أي منظومة تعمل بدون اتصال بالإنترنت؟', a: 'يعمل Home Assistant دون إنترنت مع الأجهزة والأتمتة المحلية. تعتمد Alexa وGoogle Home على السحابة للصوت ومعظم الروتينات، وإن كانت بعض أجهزة Matter تبقى قابلة للتحكم محليًا. وتُعالج Alexa+ في سحابة أمازون. ويحتفظ Apple Home ببعض التحكم المحلي عبر مركز منزلي.' },
-            { q: 'هل يمكنني مزج منظومات المنزل الذكي؟', a: 'نعم، إلى حد ما. يمكن لـ Home Assistant دمج الأجهزة وحتى ربط Alexa وGoogle وApple، وهو الأسلوب الأكثر مرونة لمزج المنظومات. المزج المباشر بين المنظومات السحابية أكثر محدودية.' },
+            { q: 'هل يمكنني مزج منظومات المنزل الذكي؟', a: 'نعم، إلى حد ما. يمكن لـ Home Assistant دمج الأجهزة وحتى ربط Alexa وGoogle وApple، ونعده أسلوبًا مرنًا جدًا لمزج المنظومات. المزج المباشر بين المنظومات السحابية أكثر محدودية.' },
             { q: 'أي منظومة الأسهل للمبتدئين؟', a: 'Amazon Alexa وGoogle Home الأسهل للمبتدئين لأن الإعداد مُقاد عبر تطبيق ومُدار في السحابة. Home Assistant يوفر مزيدًا من الخصوصية والتحكم لكنه يتطلب جهدًا أكبر.' },
           { q: 'أيهما أكثر خصوصية: Alexa أم Google؟', a: 'لا يعد أي منهما نظامًا محليًا. ترسل أمازون طلبات Echo الصوتية إلى سحابتها وتوفر إعدادًا لعدم حفظ التسجيلات. وتحفظ Google نشاط Home لمدة 18 شهرًا افتراضيًا عند تفعيل Voice Match وHome History، ويمكنك تقصيرها أو إيقافها. راجع الإعدادين.' },
           { q: 'هل Apple Home أو HomePod أفضل للخصوصية من Alexa أو Google Assistant؟', a: 'وفق الإعدادات المنشورة نعم: تقول Apple إن الصوت لا يُحفظ إلا بموافقتك، وإن طلبات Siri AI تُعالج على الجهاز أو على Private Cloud Compute الذي لا يحتفظ بالبيانات بحسب Apple. لكنها تظل منصة شركة، بينما يمكن لـ Home Assistant إبقاء معالجة الصوت على أجهزتك.' },
@@ -491,7 +491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     title: 'Smart-Home-Ökosysteme im Vergleich (2026): Alexa, Google, Apple, HA',
     seoTitle: 'Smart-Home-Ökosysteme 2026: Alexa, Google Home, Apple, HA',
     intro:
-      'Die vier großen Smart-Home-Ökosysteme – Amazon Alexa, Google Home, Apple Home und Home Assistant – unterscheiden sich am stärksten bei Datenschutz und lokaler Steuerung. Dieser Vergleich behandelt Geräteunterstützung, Datenschutz, lokale Steuerung, Sprache, Kosten und Lock-in und empfiehlt eine Plattform je nach Nutzertyp, wobei Home Assistant als lokaler und privater Champion positioniert wird.',
+      'Die vier großen Smart-Home-Ökosysteme – Amazon Alexa, Google Home, Apple Home und Home Assistant – unterscheiden sich am stärksten bei Datenschutz und lokaler Steuerung. Dieser Vergleich behandelt Geräteunterstützung, Datenschutz, lokale Steuerung, Sprache, Kosten und Lock-in und empfiehlt eine Plattform je nach Nutzertyp, wobei Home Assistant als lokale, selbst gehostete Option eingeordnet wird.',
     metaDescription:
       'Alexa, Google Home, Apple Home und Home Assistant im Vergleich: Datenschutz, lokale Steuerung, Kosten und Lock-in. Plattform nach Nutzertyp wählen.',
     twitterDescription:
@@ -508,14 +508,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'privateste smart home plattform',
     ],
     leadAnswerBlock:
-      '**Home Assistant ist das privateste und lokalste der vier großen Ökosysteme; Amazon Alexa und Google Home sind Cloud-zuerst und am einfachsten zu starten; Apple Home liegt dazwischen mit mehr Datenschutz und etwas lokaler Steuerung.** Entscheiden Sie nach dem Abwägen zwischen Komfort und Datenschutz/Kontrolle.',
+      '**Home Assistant läuft auf eigener Hardware und ist daher nach unserer Einschätzung das privateste und lokalste der vier großen Ökosysteme; Amazon Alexa und Google Home sind Cloud-zuerst und am einfachsten zu starten; Apple Home liegt dazwischen mit mehr Datenschutz und etwas lokaler Steuerung.** Entscheiden Sie nach dem Abwägen zwischen Komfort und Datenschutz/Kontrolle.',
     quickAnswerTop: {
       de: {
         question: 'Welches Smart-Home-Ökosystem soll ich wählen?',
         answer:
           'Wählen Sie Home Assistant für Datenschutz und volle lokale Steuerung, Amazon Alexa oder Google Home für die einfachste Cloud-zuerst-Einrichtung und sehr breite Sprachunterstützung, und Apple Home, wenn Sie innerhalb der Apple-Welt eine Balance aus Datenschutz und Einfachheit wollen. Die Entscheidung hängt vor allem davon ab, wie sehr Sie Datenschutz und lokale Steuerung gegenüber Plug-and-Play-Komfort schätzen.',
         bullets: [
-          'Home Assistant: am privatesten, vollständig lokal, höchster Aufwand',
+          'Home Assistant: läuft auf eigener Hardware, höchster Aufwand',
           'Alexa / Google Home: am einfachsten, Cloud-zuerst, sehr breite Geräteunterstützung',
           'Apple Home: datenschutzorientiert, etwas lokale Steuerung',
           'Datenschutz und lokale Steuerung sind die entscheidenden Faktoren',
@@ -538,7 +538,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Quellen', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Home Assistant ist das privateste und lokalste Ökosystem; Alexa und Google Home sind am einfachsten und Cloud-zuerst; Apple Home hält die Balance.' },
+      { type: 'one-sentence', content: 'Home Assistant läuft auf eigener Hardware und ist damit aus unserer Sicht bei Datenschutz und lokaler Steuerung am stärksten; Alexa und Google Home sind am einfachsten und Cloud-zuerst; Apple Home hält die Balance.' },
       { type: 'plain-terms', content: 'Es gibt vier große Smart-Home-Plattformen. Alexa und Google Home sind am einfachsten einzurichten, laufen aber über Firmen-Clouds. Apple Home ist stärker datenschutzbewusst. Home Assistant erfordert den meisten Aufwand, kann aber Steuerung und Daten auf eigener Hardware halten. Ihre Wahl läuft meist auf Datenschutz gegen Komfort hinaus.' },
     ],
     sections: {
@@ -547,7 +547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Kurzfassung',
         isTldr: true,
         items: [
-          'Home Assistant: am privatesten und lokalsten; sehr breite Geräteunterstützung über Integrationen; höchster Einrichtungsaufwand',
+          'Home Assistant: läuft auf eigener Hardware, auf Datenschutz und lokale Steuerung ausgelegt; sehr breite Geräteunterstützung über Integrationen; höchster Einrichtungsaufwand',
           'Amazon Alexa: einfachster Start, sehr breite Sprachgeräteunterstützung, Cloud-zuerst',
           'Google Home: starke Sprachsteuerung und breite Unterstützung, Cloud-zuerst',
           'Apple Home: datenschutzorientiert mit etwas lokaler Steuerung, kleinere Geräteauswahl',
@@ -577,7 +577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Kriterium', '[Amazon Alexa](https://www.amazon.com/alexa)', '[Google Home](https://home.google.com)', '[Apple Home](https://www.apple.com/home-app/)', '[Home Assistant](https://www.home-assistant.io)'],
         rows: [
           { 'Kriterium': 'Geräteunterstützung', 'Amazon Alexa': 'Sehr breit', 'Google Home': 'Breit', 'Apple Home': 'Schmaler', 'Home Assistant': 'Sehr breit (Integrationen)' },
-          { 'Kriterium': 'Datenschutz', 'Amazon Alexa': 'Cloud-Verarbeitung', 'Google Home': 'Cloud-Verarbeitung', 'Apple Home': 'Strengere Vorgaben', 'Home Assistant': 'Am besten (lokal)' },
+          { 'Kriterium': 'Datenschutz', 'Amazon Alexa': 'Cloud-Verarbeitung', 'Google Home': 'Cloud-Verarbeitung', 'Apple Home': 'Strengere Vorgaben', 'Home Assistant': 'Von Haus aus lokal' },
           { 'Kriterium': 'Lokale Steuerung', 'Amazon Alexa': 'Begrenzt', 'Google Home': 'Teilweise (manches Matter)', 'Apple Home': 'Teilweise', 'Home Assistant': 'Vollständig' },
           { 'Kriterium': 'Sprache', 'Amazon Alexa': 'Alexa+ (Cloud)', 'Google Home': 'Gemini (Cloud)', 'Apple Home': 'Siri / Siri AI', 'Home Assistant': 'Assist (lokal möglich)' },
           { 'Kriterium': 'Kosten', 'Amazon Alexa': 'Alexa+: Prime o. 22,99 €/Mon.', 'Google Home': 'Premium: 10–18 €/Mon.', 'Apple Home': 'Zentrale: HomePod, Apple TV', 'Home Assistant': 'Freie Software + Hardware' },
@@ -588,7 +588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-privacy',
         title: 'Beste Wahl für Datenschutz',
         content:
-          '**Home Assistant ist die beste Wahl für Datenschutz, weil Steuerung und Automatisierungen vollständig auf eigener Hardware laufen können.** Unter den drei Herstellerplattformen veröffentlicht Apple die restriktivsten Vorgaben für Sprachdaten.',
+          '**Nach unserer Einschätzung eignet sich Home Assistant beim Datenschutz am besten, weil Steuerung und Automatisierungen vollständig auf eigener Hardware laufen können.** Unter den drei Herstellerplattformen veröffentlicht Apple die restriktivsten Vorgaben für Sprachdaten.',
         items: [
           'Nutzen Sie Home Assistant, wenn Datenschutz oberste Priorität hat und Sie mehr Einrichtung akzeptieren.',
           'Nutzen Sie Apple Home für eine datenschutzorientierte Option, die einfacher ist als Home Assistant.',
@@ -623,7 +623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'lock-in',
         title: 'Lock-in und Ausstiegskosten',
         content:
-          '**Cloud-Ökosysteme bringen höheres Lock-in mit; Home Assistants offenes Design hat die geringsten Ausstiegskosten und kann die anderen sogar einbinden.** Bedenken Sie vor der Festlegung, wie schwer ein Ausstieg ist.',
+          '**Cloud-Ökosysteme bringen höheres Lock-in mit; Home Assistants offenes Design hat aus unserer Sicht die geringsten Ausstiegskosten und kann die anderen sogar einbinden.** Bedenken Sie vor der Festlegung, wie schwer ein Ausstieg ist.',
         items: [
           'Alexa, Google und Apple binden Sie an ihre Konten, Apps und unterstützten Geräte.',
           'Home Assistant integriert viele Ökosysteme, sodass Sie schrittweise migrieren können – siehe [Migration von der Cloud zum Lokalen](/de/smart-home/migrating-from-cloud-to-local-smart-home).',
@@ -662,9 +662,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Häufig gestellte Fragen',
         faqs: [
-          { q: 'Welches Smart-Home-Ökosystem ist am privatesten?', a: 'Home Assistant ist am privatesten, weil Steuerung und Automatisierungen lokal auf Ihrer eigenen Hardware und ohne Hersteller-Cloud laufen können. Unter den gängigen Cloud-Ökosystemen ist Apple Home am datenschutzfreundlichsten.' },
+          { q: 'Welches Smart-Home-Ökosystem ist am privatesten?', a: 'Nach unserer Einschätzung Home Assistant, weil Steuerung und Automatisierungen lokal auf Ihrer eigenen Hardware und ohne Hersteller-Cloud laufen können. Unter den drei Herstellerplattformen veröffentlicht Apple die restriktivsten Vorgaben für Sprachdaten.' },
           { q: 'Welches Ökosystem funktioniert offline?', a: 'Home Assistant funktioniert offline für lokale Geräte und Automatisierungen. Alexa und Google Home brauchen für Sprache und die meisten Routinen die Cloud, auch wenn sich manche Matter-Geräte weiter lokal steuern lassen. Alexa+ wird in Amazons Cloud verarbeitet. Apple Home behält über eine Steuerzentrale etwas lokale Steuerung.' },
-          { q: 'Kann ich Smart-Home-Ökosysteme mischen?', a: 'Ja, bis zu einem gewissen Grad. Home Assistant kann Geräte integrieren und sogar Alexa, Google und Apple einbinden, was der flexibelste Weg ist, Ökosysteme zu mischen. Das direkte Mischen von Cloud-Ökosystemen ist begrenzter.' },
+          { q: 'Kann ich Smart-Home-Ökosysteme mischen?', a: 'Ja, bis zu einem gewissen Grad. Home Assistant kann Geräte integrieren und sogar Alexa, Google und Apple einbinden, was wir für einen sehr flexiblen Weg halten, Ökosysteme zu mischen. Das direkte Mischen von Cloud-Ökosystemen ist begrenzter.' },
           { q: 'Welches Ökosystem ist am einfachsten für Einsteiger?', a: 'Amazon Alexa und Google Home sind am einfachsten für Einsteiger, weil die Einrichtung per App geführt und Cloud-verwaltet ist. Home Assistant bietet mehr Datenschutz und Kontrolle, erfordert aber mehr Aufwand.' },
           { q: 'Ist Alexa oder Google datenschutzfreundlicher?', a: 'Keines von beiden ist ein lokales System. Amazon sendet Echo-Sprachanfragen in seine Cloud und bietet eine Einstellung, die keine Aufnahmen speichert. Google speichert Home-Aktivitäten standardmäßig 18 Monate, wenn Voice Match und Home History aktiv sind; das lässt sich verkürzen oder abschalten. Prüfen Sie beide Einstellungen.' },
           { q: 'Ist Apple Home oder der HomePod beim Datenschutz besser als Alexa oder Google Assistant?', a: 'Nach den veröffentlichten Vorgaben ja: Laut Apple wird Audio nur mit Zustimmung gespeichert, und Siri-AI-Anfragen laufen auf dem Gerät oder auf Private Cloud Compute, das laut Apple keine Daten behält. Es bleibt eine Herstellerplattform; Home Assistant kann die Sprachverarbeitung auf eigener Hardware halten.' },
@@ -746,14 +746,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'plataforma smart home más privada',
     ],
     leadAnswerBlock:
-      '**Home Assistant es el más privado y local de los cuatro grandes ecosistemas; Amazon Alexa y Google Home son nube-primero y los más fáciles de empezar; Apple Home queda en medio, con más privacidad y algo de control local.** Elige según el equilibrio entre comodidad y privacidad/control.',
+      '**Home Assistant funciona en tu propio hardware, por lo que a nuestro juicio es el más privado y local de los cuatro grandes ecosistemas; Amazon Alexa y Google Home son nube-primero y los más fáciles de empezar; Apple Home queda en medio, con más privacidad y algo de control local.** Elige según el equilibrio entre comodidad y privacidad/control.',
     quickAnswerTop: {
       es: {
         question: '¿Qué ecosistema de smart home debería elegir?',
         answer:
           'Elige Home Assistant por privacidad y control local total, Amazon Alexa o Google Home por la configuración nube-primero más fácil y un soporte de voz muy amplio, y Apple Home si quieres un equilibrio de privacidad y simplicidad dentro del mundo Apple. La decisión depende sobre todo de cuánto valoras la privacidad y el control local frente a la comodidad plug-and-play.',
         bullets: [
-          'Home Assistant: el más privado, totalmente local, más esfuerzo',
+          'Home Assistant: funciona en tu hardware, más esfuerzo',
           'Alexa / Google Home: los más fáciles, nube-primero, compatibilidad muy amplia',
           'Apple Home: orientado a la privacidad, algo de control local',
           'La privacidad y el control local son los factores decisivos',
@@ -776,7 +776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Fuentes', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Home Assistant es el ecosistema más privado y local; Alexa y Google Home son los más fáciles y nube-primero; Apple Home equilibra ambos.' },
+      { type: 'one-sentence', content: 'Home Assistant funciona en tu propio hardware, lo que a nuestro juicio lo hace el más sólido en privacidad y control local; Alexa y Google Home son los más fáciles y nube-primero; Apple Home equilibra ambos.' },
       { type: 'plain-terms', content: 'Hay cuatro grandes plataformas de smart home. Alexa y Google Home son las más fáciles de configurar pero funcionan por las nubes de las empresas. Apple Home es más consciente de la privacidad. Home Assistant requiere más esfuerzo pero puede mantener el control y los datos en tu propio hardware. Tu elección se reduce casi siempre a privacidad frente a comodidad.' },
     ],
     sections: {
@@ -785,7 +785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumen',
         isTldr: true,
         items: [
-          'Home Assistant: la más privada y local; compatibilidad muy amplia mediante integraciones; la que más configuración exige',
+          'Home Assistant: funciona en tu hardware, pensada para la privacidad y el control local; compatibilidad muy amplia mediante integraciones; la que más configuración exige',
           'Amazon Alexa: inicio más fácil, compatibilidad de voz muy amplia, nube-primero',
           'Google Home: voz potente y amplio soporte, nube-primero',
           'Apple Home: orientado a la privacidad con algo de control local, menor gama de dispositivos',
@@ -815,7 +815,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Criterio', '[Amazon Alexa](https://www.amazon.com/alexa)', '[Google Home](https://home.google.com)', '[Apple Home](https://www.apple.com/home-app/)', '[Home Assistant](https://www.home-assistant.io)'],
         rows: [
           { 'Criterio': 'Soporte de dispositivos', 'Amazon Alexa': 'Muy amplio', 'Google Home': 'Amplio', 'Apple Home': 'Más reducido', 'Home Assistant': 'Muy amplio (integraciones)' },
-          { 'Criterio': 'Privacidad', 'Amazon Alexa': 'Proceso en la nube', 'Google Home': 'Proceso en la nube', 'Apple Home': 'Ajustes más estrictos', 'Home Assistant': 'La mejor (local)' },
+          { 'Criterio': 'Privacidad', 'Amazon Alexa': 'Proceso en la nube', 'Google Home': 'Proceso en la nube', 'Apple Home': 'Ajustes más estrictos', 'Home Assistant': 'Local por diseño' },
           { 'Criterio': 'Control local', 'Amazon Alexa': 'Limitado', 'Google Home': 'Parcial (algo de Matter)', 'Apple Home': 'Parcial', 'Home Assistant': 'Completo' },
           { 'Criterio': 'Voz', 'Amazon Alexa': 'Alexa+ (nube)', 'Google Home': 'Gemini (nube)', 'Apple Home': 'Siri / Siri AI', 'Home Assistant': 'Assist (puede ser local)' },
           { 'Criterio': 'Coste', 'Amazon Alexa': 'Alexa+: Prime o 22,99 €/mes', 'Google Home': 'Premium: 10–18 €/mes', 'Apple Home': 'Centro: HomePod, Apple TV', 'Home Assistant': 'Software libre + hardware' },
@@ -826,7 +826,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-privacy',
         title: 'Mejor para privacidad',
         content:
-          '**Home Assistant es la mejor opción para la privacidad porque el control y las automatizaciones pueden funcionar por completo en tu propio hardware.** De las tres plataformas de fabricante, Apple publica los ajustes de voz predeterminados más restrictivos.',
+          '**A nuestro juicio, Home Assistant es la opción más adecuada para la privacidad porque el control y las automatizaciones pueden funcionar por completo en tu propio hardware.** De las tres plataformas de fabricante, Apple publica los ajustes de voz predeterminados más restrictivos.',
         items: [
           'Usa Home Assistant si la privacidad es tu prioridad y aceptas más configuración.',
           'Usa Apple Home para una opción orientada a la privacidad más fácil que Home Assistant.',
@@ -861,7 +861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'lock-in',
         title: 'Dependencia y coste de salida',
         content:
-          '**Los ecosistemas en la nube conllevan mayor dependencia; el diseño abierto de Home Assistant tiene el menor coste de salida y puede incluso unir los demás.** Considera lo difícil que es marcharse antes de comprometerte.',
+          '**Los ecosistemas en la nube conllevan mayor dependencia; a nuestro juicio el diseño abierto de Home Assistant tiene el menor coste de salida y puede incluso unir los demás.** Considera lo difícil que es marcharse antes de comprometerte.',
         items: [
           'Alexa, Google y Apple te atan a sus cuentas, apps y dispositivos compatibles.',
           'Home Assistant integra muchos ecosistemas, así que puedes migrar poco a poco — consulta [migrar de la nube a lo local](/es/smart-home/migrating-from-cloud-to-local-smart-home).',
@@ -900,9 +900,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Preguntas frecuentes',
         faqs: [
-          { q: '¿Qué ecosistema de smart home es más privado?', a: 'Home Assistant es el más privado porque el control y las automatizaciones pueden ejecutarse localmente en tu propio hardware, sin la nube del fabricante. Entre los ecosistemas en la nube convencionales, Apple Home es el más orientado a la privacidad.' },
+          { q: '¿Qué ecosistema de smart home es más privado?', a: 'A nuestro juicio, Home Assistant, porque el control y las automatizaciones pueden ejecutarse localmente en tu propio hardware, sin la nube del fabricante. De las tres plataformas de fabricante, Apple publica los ajustes de voz predeterminados más restrictivos.' },
           { q: '¿Qué ecosistema funciona sin conexión?', a: 'Home Assistant funciona sin conexión para dispositivos y automatizaciones locales. Alexa y Google Home dependen de la nube para la voz y la mayoría de las rutinas, aunque algunos dispositivos Matter pueden seguir controlándose en local. Alexa+ se procesa en la nube de Amazon. Apple Home mantiene cierto control local mediante un centro de control.' },
-          { q: '¿Puedo mezclar ecosistemas de smart home?', a: 'Sí, hasta cierto punto. Home Assistant puede integrar dispositivos e incluso unir Alexa, Google y Apple, que es la forma más flexible de mezclar ecosistemas. Mezclar ecosistemas en la nube directamente es más limitado.' },
+          { q: '¿Puedo mezclar ecosistemas de smart home?', a: 'Sí, hasta cierto punto. Home Assistant puede integrar dispositivos e incluso unir Alexa, Google y Apple, una forma que consideramos muy flexible de mezclar ecosistemas. Mezclar ecosistemas en la nube directamente es más limitado.' },
           { q: '¿Qué ecosistema es más fácil para principiantes?', a: 'Amazon Alexa y Google Home son los más fáciles para principiantes porque la configuración está guiada por app y gestionada en la nube. Home Assistant ofrece más privacidad y control pero requiere más esfuerzo.' },
           { q: '¿Es más privado Alexa o Google?', a: 'Ninguno es un sistema local. Amazon envía las peticiones de voz de Echo a su nube y ofrece un ajuste para no guardar grabaciones. Google conserva la actividad de Home 18 meses de forma predeterminada si Voice Match y Home History están activos, y puedes acortarlo o desactivarlo. Revisa ambos ajustes.' },
           { q: '¿Apple Home o HomePod protegen mejor la privacidad que Alexa o Google Assistant?', a: 'Según los ajustes publicados, sí: Apple indica que el audio no se guarda salvo que lo aceptes y que las peticiones de Siri AI se procesan en el dispositivo o en Private Cloud Compute, que según Apple no conserva datos. Sigue siendo una plataforma de fabricante; Home Assistant puede mantener la voz en tu propio hardware.' },
@@ -984,14 +984,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '가장 프라이빗한 스마트홈 플랫폼',
     ],
     leadAnswerBlock:
-      '**Home Assistant는 4대 에코시스템 중 가장 프라이빗하고 로컬입니다. Amazon Alexa와 Google Home은 클라우드 우선으로 시작하기 가장 쉽습니다. Apple Home은 중간에 위치하며 더 높은 프라이버시와 일부 로컬 제어를 제공합니다.** 편의성과 프라이버시/제어의 균형에 따라 선택하십시오.',
+      '**Home Assistant는 자체 하드웨어에서 실행되므로, 저희 판단으로는 4대 에코시스템 중 개인정보 보호와 로컬 제어에 가장 유리합니다. Amazon Alexa와 Google Home은 클라우드 우선으로 시작하기 가장 쉽습니다. Apple Home은 중간에 위치하며 더 높은 프라이버시와 일부 로컬 제어를 제공합니다.** 편의성과 프라이버시/제어의 균형에 따라 선택하십시오.',
     quickAnswerTop: {
       ko: {
         question: '어떤 스마트홈 에코시스템을 선택해야 합니까?',
         answer:
           '프라이버시와 완전한 로컬 제어를 원한다면 Home Assistant를, 가장 쉬운 클라우드 우선 설정과 매우 넓은 음성 지원을 원한다면 Amazon Alexa 또는 Google Home을, Apple 생태계 안에서 프라이버시와 단순성의 균형을 원한다면 Apple Home을 선택하십시오. 선택은 주로 프라이버시·로컬 제어와 플러그-앤-플레이 편의성 중 어느 것을 더 중시하느냐에 달려 있습니다.',
         bullets: [
-          'Home Assistant: 가장 프라이빗, 완전 로컬, 더 많은 노력 필요',
+          'Home Assistant: 자체 하드웨어에서 실행, 더 많은 노력 필요',
           'Alexa / Google Home: 가장 쉬움, 클라우드 우선, 매우 넓은 호환성',
           'Apple Home: 프라이버시 지향, 일부 로컬 제어',
           '프라이버시와 로컬 제어가 결정적 요소입니다',
@@ -1014,7 +1014,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '출처', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Home Assistant는 가장 프라이빗하고 로컬인 에코시스템입니다. Alexa와 Google Home은 가장 쉽고 클라우드 우선입니다. Apple Home은 그 중간입니다.' },
+      { type: 'one-sentence', content: 'Home Assistant는 자체 하드웨어에서 실행되어, 저희가 보기에 개인정보 보호와 로컬 제어에 가장 강합니다. Alexa와 Google Home은 가장 쉽고 클라우드 우선입니다. Apple Home은 그 중간입니다.' },
       { type: 'plain-terms', content: '4대 스마트홈 플랫폼이 있습니다. Alexa와 Google Home은 설정이 가장 쉽지만 기업 클라우드를 통해 작동합니다. Apple Home은 프라이버시를 더 의식합니다. Home Assistant는 더 많은 노력이 필요하지만 제어와 데이터를 자체 하드웨어에 둘 수 있습니다. 선택은 거의 항상 프라이버시 대 편의성으로 귀결됩니다.' },
     ],
     sections: {
@@ -1023,7 +1023,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '요약',
         isTldr: true,
         items: [
-          'Home Assistant: 가장 사적이고 로컬 중심이며, 통합 기능으로 기기 지원이 매우 넓지만 설정 노력이 가장 큽니다',
+          'Home Assistant: 자체 하드웨어에서 실행되어 개인정보 보호와 로컬 제어에 맞춰져 있으며, 통합 기능으로 기기 지원이 매우 넓지만 설정 노력이 가장 큽니다',
           'Amazon Alexa: 시작 가장 쉬움, 음성 호환성 매우 넓음, 클라우드 우선',
           'Google Home: 강력한 음성과 넓은 지원, 클라우드 우선',
           'Apple Home: 프라이버시 지향, 일부 로컬 제어, 기기 범위 좁음',
@@ -1053,7 +1053,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['기준', '[Amazon Alexa](https://www.amazon.com/alexa)', '[Google Home](https://home.google.com)', '[Apple Home](https://www.apple.com/home-app/)', '[Home Assistant](https://www.home-assistant.io)'],
         rows: [
           { '기준': '기기 지원', 'Amazon Alexa': '매우 넓음', 'Google Home': '넓음', 'Apple Home': '좁은 편', 'Home Assistant': '매우 넓음(통합)' },
-          { '기준': '개인정보', 'Amazon Alexa': '클라우드 처리', 'Google Home': '클라우드 처리', 'Apple Home': '더 엄격한 기본값', 'Home Assistant': '최상(로컬)' },
+          { '기준': '개인정보', 'Amazon Alexa': '클라우드 처리', 'Google Home': '클라우드 처리', 'Apple Home': '더 엄격한 기본값', 'Home Assistant': '기본적으로 로컬' },
           { '기준': '로컬 제어', 'Amazon Alexa': '제한적', 'Google Home': '부분(일부 Matter)', 'Apple Home': '부분', 'Home Assistant': '완전' },
           { '기준': '음성', 'Amazon Alexa': 'Alexa+(클라우드)', 'Google Home': 'Gemini(클라우드)', 'Apple Home': 'Siri / Siri AI', 'Home Assistant': 'Assist(로컬 가능)' },
           { '기준': '비용', 'Amazon Alexa': 'Alexa+: Prime 또는 월 $19.99', 'Google Home': 'Premium: 월 $10–20', 'Apple Home': '허브: HomePod, Apple TV', 'Home Assistant': '무료 소프트웨어 + 하드웨어' },
@@ -1064,7 +1064,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-privacy',
         title: '프라이버시 최고',
         content:
-          '**제어와 자동화를 모두 자신의 하드웨어에서 실행할 수 있으므로 개인정보를 중시한다면 Home Assistant가 가장 좋습니다.** 제조사 플랫폼 세 곳 중에서는 Apple이 공개한 음성 데이터 기본 설정이 가장 제한적입니다.',
+          '**제어와 자동화를 모두 자신의 하드웨어에서 실행할 수 있으므로 저희 판단으로는 개인정보를 중시할 때 Home Assistant가 가장 적합합니다.** 제조사 플랫폼 세 곳 중에서는 Apple이 공개한 음성 데이터 기본 설정이 가장 제한적입니다.',
         items: [
           '프라이버시가 우선순위이고 더 많은 설정을 수용할 수 있다면 Home Assistant를 사용하십시오.',
           'Home Assistant보다 더 쉬운 프라이버시 지향 옵션을 원한다면 Apple Home을 사용하십시오.',
@@ -1099,7 +1099,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'lock-in',
         title: '종속성 및 이탈 비용',
         content:
-          '**클라우드 에코시스템은 더 높은 종속성을 수반합니다. Home Assistant의 개방형 설계는 이탈 비용이 가장 낮으며 다른 에코시스템도 통합할 수 있습니다.** 참여하기 전에 얼마나 쉽게 나갈 수 있는지 고려하십시오.',
+          '**클라우드 에코시스템은 더 높은 종속성을 수반합니다. 저희가 보기에 Home Assistant의 개방형 설계는 이탈 비용이 가장 낮으며 다른 에코시스템도 통합할 수 있습니다.** 참여하기 전에 얼마나 쉽게 나갈 수 있는지 고려하십시오.',
         items: [
           'Alexa, Google, Apple은 각각의 계정, 앱, 호환 기기에 묶입니다.',
           'Home Assistant는 많은 에코시스템을 통합하므로 점진적으로 이전할 수 있습니다 — [클라우드에서 로컬로 이전](/ko/smart-home/migrating-from-cloud-to-local-smart-home)을 참조하십시오.',
@@ -1138,9 +1138,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '자주 묻는 질문',
         faqs: [
-          { q: '어떤 스마트홈 에코시스템이 가장 프라이빗합니까?', a: 'Home Assistant가 가장 프라이빗합니다. 제조사 클라우드 없이 제어와 자동화를 자신의 하드웨어에서 로컬로 실행할 수 있기 때문입니다. 일반 클라우드 에코시스템 중에서는 Apple Home이 가장 프라이버시 지향입니다.' },
+          { q: '어떤 스마트홈 에코시스템이 가장 프라이빗합니까?', a: '저희 판단으로는 Home Assistant입니다. 제조사 클라우드 없이 제어와 자동화를 자신의 하드웨어에서 로컬로 실행할 수 있기 때문입니다. 제조사 플랫폼 세 곳 중에서는 Apple이 공개한 음성 데이터 기본 설정이 가장 제한적입니다.' },
           { q: '어떤 에코시스템이 오프라인에서 작동합니까?', a: 'Home Assistant는 로컬 기기와 자동화가 오프라인에서도 작동합니다. Alexa와 Google Home은 음성과 대부분의 루틴을 클라우드에 의존하지만, 일부 Matter 기기는 로컬로 제어할 수 있습니다. Alexa+는 Amazon 클라우드에서 처리됩니다. Apple Home은 홈 허브를 통해 일부 로컬 제어를 유지합니다.' },
-          { q: '스마트홈 에코시스템을 혼용할 수 있습니까?', a: '예, 어느 정도는 가능합니다. Home Assistant는 기기를 통합하고 Alexa, Google, Apple을 브리징할 수 있으며, 이것이 에코시스템을 혼용하는 가장 유연한 방법입니다. 클라우드 에코시스템을 직접 혼용하는 것은 더 제한적입니다.' },
+          { q: '스마트홈 에코시스템을 혼용할 수 있습니까?', a: '예, 어느 정도는 가능합니다. Home Assistant는 기기를 통합하고 Alexa, Google, Apple을 브리징할 수 있으며, 저희는 이를 에코시스템을 혼용하는 매우 유연한 방법으로 봅니다. 클라우드 에코시스템을 직접 혼용하는 것은 더 제한적입니다.' },
           { q: '초보자에게 가장 쉬운 에코시스템은 무엇입니까?', a: 'Amazon Alexa와 Google Home이 초보자에게 가장 쉽습니다. 설정이 앱 가이드 방식으로 이루어지고 클라우드에서 관리되기 때문입니다. Home Assistant는 더 많은 프라이버시와 제어를 제공하지만 더 많은 노력이 필요합니다.' },
           { q: 'Alexa와 Google 중 어느 쪽이 개인정보 보호에 더 유리합니까?', a: '둘 다 로컬 시스템은 아닙니다. Amazon은 Echo 음성 요청을 클라우드로 보내며 녹음을 저장하지 않는 설정을 제공합니다. Google은 Voice Match와 Home History가 켜져 있으면 기본적으로 Home 활동을 18개월 보관하며, 기간을 줄이거나 끌 수 있습니다. 두 설정을 모두 확인하십시오.' },
           { q: 'Apple Home이나 HomePod가 Alexa나 Google 어시스턴트보다 개인정보 보호에 낫습니까?', a: '공개된 기본 설정 기준으로는 그렇습니다. Apple은 동의하지 않으면 음성을 저장하지 않으며, Siri AI 요청은 기기나 Private Cloud Compute에서 처리되고 그곳에는 데이터가 남지 않는다고 설명합니다. 그래도 제조사 플랫폼이며, Home Assistant는 음성 처리를 자체 하드웨어에 둘 수 있습니다.' },
@@ -1223,14 +1223,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'plateforme maison connectée plus privée',
     ],
     leadAnswerBlock:
-      '**Home Assistant est le plus privé et le plus local des quatre grands écosystèmes ; Amazon Alexa et Google Home sont cloud d\'abord et les plus faciles à démarrer ; Apple Home se situe entre les deux, avec plus de confidentialité et un peu de contrôle local.** Choisissez selon l\'arbitrage entre commodité et confidentialité/contrôle.',
+      '**Home Assistant fonctionne sur votre propre matériel : c\'est selon nous le plus privé et le plus local des quatre grands écosystèmes ; Amazon Alexa et Google Home sont cloud d\'abord et les plus faciles à démarrer ; Apple Home se situe entre les deux, avec plus de confidentialité et un peu de contrôle local.** Choisissez selon l\'arbitrage entre commodité et confidentialité/contrôle.',
     quickAnswerTop: {
       fr: {
         question: 'Quel écosystème de maison connectée choisir ?',
         answer:
           'Choisissez Home Assistant pour la confidentialité et le contrôle local total, Amazon Alexa ou Google Home pour la configuration cloud d\'abord la plus facile et une prise en charge vocale très large, et Apple Home si vous voulez un équilibre entre confidentialité et simplicité dans l\'univers Apple. La décision dépend surtout de l\'importance que vous accordez à la confidentialité et au contrôle local par rapport à la commodité prête à l\'emploi.',
         bullets: [
-          'Home Assistant : le plus privé, entièrement local, le plus d\'effort',
+          'Home Assistant : sur votre matériel, le plus d\'effort',
           'Alexa / Google Home : les plus faciles, cloud d\'abord, prise en charge très large',
           'Apple Home : axé sur la confidentialité, un peu de contrôle local',
           'La confidentialité et le contrôle local sont les facteurs décisifs',
@@ -1253,7 +1253,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Sources', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Home Assistant est l\'écosystème le plus privé et le plus local ; Alexa et Google Home sont les plus faciles et cloud d\'abord ; Apple Home équilibre les deux.' },
+      { type: 'one-sentence', content: 'Home Assistant fonctionne sur votre matériel, ce qui en fait selon nous le plus solide pour la confidentialité et le contrôle local ; Alexa et Google Home sont les plus faciles et cloud d\'abord ; Apple Home équilibre les deux.' },
       { type: 'plain-terms', content: 'Il existe quatre grandes plateformes de maison connectée. Alexa et Google Home sont les plus faciles à configurer mais passent par les clouds des entreprises. Apple Home est plus soucieux de la confidentialité. Home Assistant demande le plus d\'effort mais peut garder le contrôle et les données sur votre matériel. Votre choix se résume le plus souvent à confidentialité contre commodité.' },
     ],
     sections: {
@@ -1262,7 +1262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'En bref',
         isTldr: true,
         items: [
-          'Home Assistant : le plus privé et local ; très large prise en charge via les intégrations ; le plus d\'efforts d\'installation',
+          'Home Assistant : sur votre matériel, conçu pour la confidentialité et le contrôle local ; très large prise en charge via les intégrations ; le plus d\'efforts d\'installation',
           'Amazon Alexa : démarrage le plus facile, prise en charge vocale très large, cloud d\'abord',
           'Google Home : voix puissante et large prise en charge, cloud d\'abord',
           'Apple Home : axé sur la confidentialité avec un peu de contrôle local, gamme d\'appareils plus réduite',
@@ -1292,7 +1292,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Critère', '[Amazon Alexa](https://www.amazon.com/alexa)', '[Google Home](https://home.google.com)', '[Apple Home](https://www.apple.com/home-app/)', '[Home Assistant](https://www.home-assistant.io)'],
         rows: [
           { 'Critère': 'Prise en charge', 'Amazon Alexa': 'Très large', 'Google Home': 'Large', 'Apple Home': 'Plus restreinte', 'Home Assistant': 'Très large (intégrations)' },
-          { 'Critère': 'Confidentialité', 'Amazon Alexa': 'Traitement cloud', 'Google Home': 'Traitement cloud', 'Apple Home': 'Réglages plus stricts', 'Home Assistant': 'La meilleure (locale)' },
+          { 'Critère': 'Confidentialité', 'Amazon Alexa': 'Traitement cloud', 'Google Home': 'Traitement cloud', 'Apple Home': 'Réglages plus stricts', 'Home Assistant': 'Locale par conception' },
           { 'Critère': 'Contrôle local', 'Amazon Alexa': 'Limité', 'Google Home': 'Partiel (certains Matter)', 'Apple Home': 'Partiel', 'Home Assistant': 'Complet' },
           { 'Critère': 'Voix', 'Amazon Alexa': 'Alexa+ (cloud)', 'Google Home': 'Gemini (cloud)', 'Apple Home': 'Siri / Siri AI', 'Home Assistant': 'Assist (local possible)' },
           { 'Critère': 'Coût', 'Amazon Alexa': 'Alexa+ : Prime ou 22,99 €/mois', 'Google Home': 'Premium : 10–18 €/mois', 'Apple Home': 'Hub : HomePod, Apple TV', 'Home Assistant': 'Logiciel libre + matériel' },
@@ -1303,7 +1303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-privacy',
         title: 'Meilleur pour la confidentialité',
         content:
-          '**Home Assistant est le meilleur choix pour la confidentialité, car le contrôle et les automatisations peuvent fonctionner entièrement sur votre matériel.** Parmi les trois plateformes de fabricants, Apple publie les réglages vocaux par défaut les plus restrictifs.',
+          '**Selon nous, Home Assistant est le choix le plus adapté à la confidentialité, car le contrôle et les automatisations peuvent fonctionner entièrement sur votre matériel.** Parmi les trois plateformes de fabricants, Apple publie les réglages vocaux par défaut les plus restrictifs.',
         items: [
           'Utilisez Home Assistant si la confidentialité est votre priorité et que vous acceptez plus de configuration.',
           'Utilisez Apple Home pour une option axée sur la confidentialité plus facile que Home Assistant.',
@@ -1338,7 +1338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'lock-in',
         title: 'Verrouillage et coût de sortie',
         content:
-          '**Les écosystèmes cloud entraînent un verrouillage plus élevé ; la conception ouverte de Home Assistant a le coût de sortie le plus faible et peut même relier les autres.** Évaluez la difficulté de partir avant de vous engager.',
+          '**Les écosystèmes cloud entraînent un verrouillage plus élevé ; la conception ouverte de Home Assistant a selon nous le coût de sortie le plus faible et peut même relier les autres.** Évaluez la difficulté de partir avant de vous engager.',
         items: [
           'Alexa, Google et Apple vous lient à leurs comptes, applications et appareils pris en charge.',
           'Home Assistant intègre de nombreux écosystèmes, vous pouvez donc migrer progressivement — voir [migrer du cloud au local](/fr/smart-home/migrating-from-cloud-to-local-smart-home).',
@@ -1377,9 +1377,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Questions fréquemment posées',
         faqs: [
-          { q: 'Quel écosystème de maison connectée est le plus privé ?', a: 'Home Assistant est le plus privé car le contrôle et les automatisations peuvent tourner localement sur votre propre matériel, sans cloud de fabricant. Parmi les écosystèmes cloud grand public, Apple Home est le plus axé sur la confidentialité.' },
+          { q: 'Quel écosystème de maison connectée est le plus privé ?', a: 'Selon nous, Home Assistant, car le contrôle et les automatisations peuvent tourner localement sur votre propre matériel, sans cloud de fabricant. Parmi les trois plateformes de fabricants, Apple publie les réglages vocaux par défaut les plus restrictifs.' },
           { q: 'Quel écosystème fonctionne hors ligne ?', a: 'Home Assistant fonctionne hors ligne pour les appareils et automatisations locaux. Alexa et Google Home dépendent du cloud pour la voix et la plupart des routines, même si certains appareils Matter restent pilotables en local. Alexa+ est traité dans le cloud d\'Amazon. Apple Home garde un certain contrôle local grâce à un concentrateur.' },
-          { q: 'Puis-je mélanger des écosystèmes de maison connectée ?', a: 'Oui, dans une certaine mesure. Home Assistant peut intégrer des appareils et même relier Alexa, Google et Apple, ce qui est la façon la plus flexible de mélanger les écosystèmes. Mélanger directement les écosystèmes cloud est plus limité.' },
+          { q: 'Puis-je mélanger des écosystèmes de maison connectée ?', a: 'Oui, dans une certaine mesure. Home Assistant peut intégrer des appareils et même relier Alexa, Google et Apple, une façon que nous jugeons très flexible de mélanger les écosystèmes. Mélanger directement les écosystèmes cloud est plus limité.' },
           { q: 'Quel écosystème est le plus facile pour les débutants ?', a: 'Amazon Alexa et Google Home sont les plus faciles pour les débutants car la configuration est guidée par application et gérée dans le cloud. Home Assistant offre plus de confidentialité et de contrôle mais demande plus d\'effort.' },
           { q: 'Alexa ou Google : lequel respecte le mieux la vie privée ?', a: 'Aucun des deux n\'est un système local. Amazon envoie les requêtes vocales Echo dans son cloud et propose un réglage qui n\'enregistre pas les audios. Google garde l\'activité Home 18 mois par défaut si Voice Match et Home History sont actifs, durée que vous pouvez réduire ou désactiver. Vérifiez les deux réglages.' },
           { q: 'Apple Home ou le HomePod protègent-ils mieux la vie privée qu\'Alexa ou Google Assistant ?', a: 'D\'après les réglages publiés, oui : Apple indique que l\'audio n\'est conservé qu\'avec votre accord et que les requêtes Siri AI sont traitées sur l\'appareil ou sur Private Cloud Compute, qui selon Apple ne conserve pas les données. Cela reste une plateforme de fabricant ; Home Assistant peut garder la voix sur votre matériel.' },
@@ -1446,7 +1446,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     intro:
       '4大スマートホームエコシステム——Amazon Alexa、Google Home、Apple Home、Home Assistant——は、プライバシーとローカル制御で最も大きく異なります。本比較では機器対応、プライバシー、ローカル制御、音声、コスト、ロックインを扱い、ユーザータイプ別にプラットフォームを推奨し、Home Assistant をローカルかつプライベートの王者として位置づけます。',
     metaDescription:
-      'アレクサとGoogle Homeは最も簡単なクラウドファーストのセットアップを提供し、Apple Homeはプライバシー寄りで、Home Assistantは完全なローカル制御と最大のプライバシーを実現します。機器対応・コスト・ロックインも含めた2026年版の徹底比較をお届けします。',
+      'アレクサとGoogle Homeは最も簡単なクラウドファーストのセットアップを提供し、Apple Homeはプライバシー寄りで、Home Assistantはローカル制御とプライバシーを重視する構成です。機器対応・コスト・ロックインも含めた2026年版の徹底比較をお届けします。',
     twitterDescription:
       'Alexa 対 Google 対 Apple Home 対 Home Assistant：プライバシー、ローカル制御、機器、音声、コスト、ロックインを比較。あなたに合うのはどれ？',
     readTime: '9分で読める',
@@ -1461,14 +1461,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '最もプライベートな スマートホーム',
     ],
     leadAnswerBlock:
-      '**Home Assistant は4大エコシステムの中で最もプライベートかつローカル；Amazon Alexa と Google Home はクラウド優先で最も始めやすく；Apple Home はその中間で、より高いプライバシーと一部のローカル制御を備えます。** 利便性とプライバシー／制御のトレードオフで選びましょう。',
+      '**Home Assistant は自分のハードウェアで動くため、4大エコシステムの中で最もプライベートかつローカルだと当サイトは考えます；Amazon Alexa と Google Home はクラウド優先で最も始めやすく；Apple Home はその中間で、より高いプライバシーと一部のローカル制御を備えます。** 利便性とプライバシー／制御のトレードオフで選びましょう。',
     quickAnswerTop: {
       ja: {
         question: 'どのスマートホームエコシステムを選ぶべきですか？',
         answer:
           'プライバシーと完全なローカル制御なら Home Assistant、最も簡単なクラウド優先のセットアップと非常に広い音声対応なら Amazon Alexa か Google Home、Apple の世界でプライバシーと手軽さのバランスを求めるなら Apple Home を選びましょう。判断は主に、利便性に対してプライバシーとローカル制御をどれだけ重視するかで決まります。',
         bullets: [
-          'Home Assistant：最もプライベート、完全ローカル、手間は最大',
+          'Home Assistant：自分の機器で動作、手間は最大',
           'Alexa / Google Home：最も簡単、クラウド優先、機器対応が非常に広い',
           'Apple Home：プライバシー寄りで一部ローカル制御',
           'プライバシーとローカル制御が決め手',
@@ -1491,7 +1491,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '出典', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Home Assistant は最もプライベートでローカルなエコシステム；Alexa と Google Home は最も簡単でクラウド優先；Apple Home はその中間です。' },
+      { type: 'one-sentence', content: 'Home Assistant は自分のハードウェアで動くため、プライバシーとローカル制御で最も強いと当サイトは考えます；Alexa と Google Home は最も簡単でクラウド優先；Apple Home はその中間です。' },
       { type: 'plain-terms', content: '主要なスマートホームプラットフォームは4つあります。Alexa と Google Home は最も設定が簡単ですが企業のクラウド経由で動きます。Apple Home はよりプライバシーに配慮しています。Home Assistant は最も手間がかかりますが、制御とデータを自分の機器にとどめることができます。選択はたいていプライバシー対利便性に行き着きます。' },
     ],
     sections: {
@@ -1500,7 +1500,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '要点まとめ',
         isTldr: true,
         items: [
-          'Home Assistant：最もプライベートでローカル。統合機能による対応機器は非常に幅広い。設定の手間は最大',
+          'Home Assistant：自分の機器で動き、プライバシーとローカル制御を重視。統合機能による対応機器は非常に幅広い。設定の手間は最大',
           'Amazon Alexa：最も簡単な開始、非常に広い音声機器対応、クラウド優先',
           'Google Home：強力な音声と広い対応、クラウド優先',
           'Apple Home：プライバシー寄りで一部ローカル制御、機器の幅は狭め',
@@ -1530,7 +1530,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['基準', '[Amazon Alexa](https://www.amazon.com/alexa)', '[Google Home](https://home.google.com)', '[Apple Home](https://www.apple.com/home-app/)', '[Home Assistant](https://www.home-assistant.io)'],
         rows: [
           { '基準': '対応機器', 'Amazon Alexa': '非常に広い', 'Google Home': '広い', 'Apple Home': 'やや狭い', 'Home Assistant': '非常に広い（統合）' },
-          { '基準': 'プライバシー', 'Amazon Alexa': 'クラウド処理', 'Google Home': 'クラウド処理', 'Apple Home': 'より厳格な初期設定', 'Home Assistant': '最良（ローカル）' },
+          { '基準': 'プライバシー', 'Amazon Alexa': 'クラウド処理', 'Google Home': 'クラウド処理', 'Apple Home': 'より厳格な初期設定', 'Home Assistant': '設計上ローカル' },
           { '基準': 'ローカル制御', 'Amazon Alexa': '限定的', 'Google Home': '一部（一部のMatter）', 'Apple Home': '一部', 'Home Assistant': '完全' },
           { '基準': '音声', 'Amazon Alexa': 'Alexa+（クラウド）', 'Google Home': 'Gemini（クラウド）', 'Apple Home': 'Siri／Siri AI', 'Home Assistant': 'Assist（ローカル可）' },
           { '基準': '費用', 'Amazon Alexa': 'Alexa+：プライムか月¥3,000', 'Google Home': 'Premium：月¥1,000～2,000', 'Apple Home': 'ハブ：HomePod、Apple TV', 'Home Assistant': '無料ソフト＋ハード' },
@@ -1541,7 +1541,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-privacy',
         title: 'プライバシー重視に最適',
         content:
-          '**制御と自動化をすべて自分のハードウェアで実行できるため、プライバシー重視ならHome Assistantが最適です。** メーカー系3社の中では、Appleが公開している音声データの初期設定が最も制限的です。',
+          '**制御と自動化をすべて自分のハードウェアで実行できるため、当サイトの見解では、プライバシー重視ならHome Assistantが最も適しています。** メーカー系3社の中では、Appleが公開している音声データの初期設定が最も制限的です。',
         items: [
           'プライバシーが最優先で、より多くの設定を許容できるなら Home Assistant を。',
           'Home Assistant より簡単なプライバシー寄りの選択肢なら Apple Home を。',
@@ -1576,7 +1576,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'lock-in',
         title: 'ロックインと移行コスト',
         content:
-          '**クラウドエコシステムはロックインが高めです；Home Assistant のオープンな設計は移行コストが最も低く、他を橋渡しすることもできます。** 決める前に、抜けにくさを考慮しましょう。',
+          '**クラウドエコシステムはロックインが高めです；当サイトの見解では Home Assistant のオープンな設計は移行コストが最も低く、他を橋渡しすることもできます。** 決める前に、抜けにくさを考慮しましょう。',
         items: [
           'Alexa、Google、Apple はアカウント、アプリ、対応機器に縛ります。',
           'Home Assistant は多くのエコシステムを統合するため、段階的に移行できます——[クラウドからローカルへの移行](/ja/smart-home/migrating-from-cloud-to-local-smart-home)を参照。',
@@ -1615,9 +1615,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'よくある質問',
         faqs: [
-          { q: '最もプライベートなスマートホームエコシステムはどれですか？', a: 'Home Assistant が最もプライベートです。制御と自動化をメーカーのクラウドなしで自分のハードウェア上で実行できるからです。主流のクラウドエコシステムの中では Apple Home が最もプライバシー重視です。' },
+          { q: '最もプライベートなスマートホームエコシステムはどれですか？', a: '当サイトの見解では Home Assistant です。制御と自動化をメーカーのクラウドなしで自分のハードウェア上で実行できるからです。メーカー系3社の中では、Appleが公開している音声データの初期設定が最も制限的です。' },
           { q: 'オフラインで動くエコシステムはどれですか？', a: 'Home Assistantはローカル機器と自動化がオフラインでも動きます。AlexaとGoogle Homeは音声と多くの定型アクションでクラウドに依存しますが、一部のMatter機器はローカルで操作できます。Alexa+の処理はAmazonのクラウドで行われます。Apple Homeはホームハブ経由で一部のローカル制御が可能です。' },
-          { q: 'スマートホームのエコシステムを混在できますか？', a: 'ある程度はできます。Home Assistant は機器を統合し、Alexa、Google、Apple を橋渡しすることもでき、最も柔軟にエコシステムを混在できます。クラウドエコシステム同士を直接混ぜるのはより限定的です。' },
+          { q: 'スマートホームのエコシステムを混在できますか？', a: 'ある程度はできます。Home Assistant は機器を統合し、Alexa、Google、Apple を橋渡しすることもでき、非常に柔軟にエコシステムを混在できると考えます。クラウドエコシステム同士を直接混ぜるのはより限定的です。' },
           { q: '初心者に最も簡単なエコシステムはどれですか？', a: 'Amazon Alexa と Google Home が初心者に最も簡単です。設定がアプリ案内・クラウド管理だからです。Home Assistant はより高いプライバシーと制御を提供しますが、より多くの手間がかかります。' },
           { q: 'AlexaとGoogleではどちらがプライバシーに配慮していますか？', a: 'どちらもローカル完結の仕組みではありません。AmazonはEchoの音声依頼をクラウドに送り、録音を保存しない設定を用意しています。GoogleはVoice MatchとHome Historyが有効な場合、初期設定でHomeの履歴を18か月保存し、短縮やオフも可能です。両方の設定を確認してください。' },
           { q: 'Apple HomeやHomePodは、AlexaやGoogleアシスタントよりプライバシーに優れていますか？', a: '公開されている初期設定では、そうです。Appleは同意しない限り音声を保存せず、Siri AIの依頼は端末内かPrivate Cloud Computeで処理し、そこにデータは残らないと説明しています。それでもメーカーのプラットフォームであり、Home Assistantなら音声処理を自宅内にとどめられます。' },
@@ -1658,7 +1658,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '@context': 'https://schema.org',
       '@type': 'TechArticle',
       headline: 'スマートホームのエコシステム比較（2026）：Alexa・Google・Apple・HA',
-      description: 'アレクサとGoogle Homeは最も簡単なクラウドファーストのセットアップを提供し、Apple Homeはプライバシー寄りで、Home Assistantは完全なローカル制御と最大のプライバシーを実現します。機器対応・コスト・ロックインも含めた2026年版の徹底比較をお届けします。',
+      description: 'アレクサとGoogle Homeは最も簡単なクラウドファーストのセットアップを提供し、Apple Homeはプライバシー寄りで、Home Assistantはローカル制御とプライバシーを重視する構成です。機器対応・コスト・ロックインも含めた2026年版の徹底比較をお届けします。',
       url: 'https://www.promptquorum.com/ja/smart-home/smart-home-ecosystems-compared',
       inLanguage: 'ja',
       author: { '@type': 'Organization', name: 'PromptQuorum' },
@@ -1699,14 +1699,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'plataforma casa inteligente mais privada',
     ],
     leadAnswerBlock:
-      '**O Home Assistant é o mais privado e local dos quatro grandes ecossistemas; a Amazon Alexa e o Google Home são nuvem-primeiro e os mais fáceis de começar; o Apple Home fica no meio, com mais privacidade e algum controle local.** Escolha com base no equilíbrio entre comodidade e privacidade/controle.',
+      '**O Home Assistant roda no seu próprio hardware e, na nossa avaliação, é o mais privado e local dos quatro grandes ecossistemas; a Amazon Alexa e o Google Home são nuvem-primeiro e os mais fáceis de começar; o Apple Home fica no meio, com mais privacidade e algum controle local.** Escolha com base no equilíbrio entre comodidade e privacidade/controle.',
     quickAnswerTop: {
       pt: {
         question: 'Qual ecossistema de casa inteligente devo escolher?',
         answer:
           'Escolha o Home Assistant por privacidade e controle local total, a Amazon Alexa ou o Google Home pela configuração nuvem-primeiro mais fácil e o suporte de voz muito amplo, e o Apple Home se você quer um equilíbrio de privacidade e simplicidade dentro do mundo Apple. A decisão depende sobretudo de quanto você valoriza privacidade e controle local frente à comodidade plug-and-play.',
         bullets: [
-          'Home Assistant: o mais privado, totalmente local, mais esforço',
+          'Home Assistant: roda no seu hardware, mais esforço',
           'Alexa / Google Home: os mais fáceis, nuvem-primeiro, suporte muito amplo',
           'Apple Home: voltado à privacidade, algum controle local',
           'Privacidade e controle local são os fatores decisivos',
@@ -1729,7 +1729,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Fontes', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'O Home Assistant é o ecossistema mais privado e local; Alexa e Google Home são os mais fáceis e nuvem-primeiro; o Apple Home equilibra os dois.' },
+      { type: 'one-sentence', content: 'O Home Assistant roda no seu hardware, o que na nossa visão o torna o mais forte em privacidade e controle local; Alexa e Google Home são os mais fáceis e nuvem-primeiro; o Apple Home equilibra os dois.' },
       { type: 'plain-terms', content: 'Há quatro grandes plataformas de casa inteligente. Alexa e Google Home são as mais fáceis de configurar, mas funcionam pelas nuvens das empresas. O Apple Home é mais atento à privacidade. O Home Assistant exige mais esforço, mas pode manter o controle e os dados no seu hardware. Sua escolha quase sempre se resume a privacidade versus comodidade.' },
     ],
     sections: {
@@ -1738,7 +1738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Resumo',
         isTldr: true,
         items: [
-          'Home Assistant: a mais privada e local; suporte muito amplo por meio de integrações; maior esforço de configuração',
+          'Home Assistant: roda no seu hardware, feita para privacidade e controle local; suporte muito amplo por meio de integrações; maior esforço de configuração',
           'Amazon Alexa: começo mais fácil, suporte de voz muito amplo, nuvem-primeiro',
           'Google Home: voz forte e amplo suporte, nuvem-primeiro',
           'Apple Home: voltado à privacidade com algum controle local, gama de dispositivos menor',
@@ -1768,7 +1768,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Critério', '[Amazon Alexa](https://www.amazon.com/alexa)', '[Google Home](https://home.google.com)', '[Apple Home](https://www.apple.com/home-app/)', '[Home Assistant](https://www.home-assistant.io)'],
         rows: [
           { 'Critério': 'Suporte a dispositivos', 'Amazon Alexa': 'Muito amplo', 'Google Home': 'Amplo', 'Apple Home': 'Mais restrito', 'Home Assistant': 'Muito amplo (integrações)' },
-          { 'Critério': 'Privacidade', 'Amazon Alexa': 'Processamento na nuvem', 'Google Home': 'Processamento na nuvem', 'Apple Home': 'Padrões mais rígidos', 'Home Assistant': 'A melhor (local)' },
+          { 'Critério': 'Privacidade', 'Amazon Alexa': 'Processamento na nuvem', 'Google Home': 'Processamento na nuvem', 'Apple Home': 'Padrões mais rígidos', 'Home Assistant': 'Local por projeto' },
           { 'Critério': 'Controle local', 'Amazon Alexa': 'Limitado', 'Google Home': 'Parcial (parte do Matter)', 'Apple Home': 'Parcial', 'Home Assistant': 'Completo' },
           { 'Critério': 'Voz', 'Amazon Alexa': 'Alexa+ (nuvem)', 'Google Home': 'Gemini (nuvem)', 'Apple Home': 'Siri / Siri AI', 'Home Assistant': 'Assist (pode ser local)' },
           { 'Critério': 'Custo', 'Amazon Alexa': 'Alexa+: Prime ou R$ 99,90/mês', 'Google Home': 'Premium: US$ 10–20/mês', 'Apple Home': 'Central: HomePod, Apple TV', 'Home Assistant': 'Software livre + hardware' },
@@ -1779,7 +1779,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-privacy',
         title: 'Melhor para privacidade',
         content:
-          '**O Home Assistant é a melhor escolha para privacidade porque o controle e as automações podem rodar inteiramente no seu próprio hardware.** Entre as três plataformas de fabricantes, a Apple publica os padrões de voz mais restritivos.',
+          '**Na nossa avaliação, o Home Assistant é o mais indicado para privacidade porque o controle e as automações podem rodar inteiramente no seu próprio hardware.** Entre as três plataformas de fabricantes, a Apple publica os padrões de voz mais restritivos.',
         items: [
           'Use o Home Assistant se a privacidade é sua prioridade e você aceita mais configuração.',
           'Use o Apple Home para uma opção voltada à privacidade mais fácil que o Home Assistant.',
@@ -1814,7 +1814,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'lock-in',
         title: 'Dependência e custo de saída',
         content:
-          '**Ecossistemas na nuvem trazem maior dependência; o design aberto do Home Assistant tem o menor custo de saída e pode até unir os demais.** Considere o quão difícil é sair antes de se comprometer.',
+          '**Ecossistemas na nuvem trazem maior dependência; na nossa visão o design aberto do Home Assistant tem o menor custo de saída e pode até unir os demais.** Considere o quão difícil é sair antes de se comprometer.',
         items: [
           'Alexa, Google e Apple prendem você a suas contas, aplicativos e dispositivos compatíveis.',
           'O Home Assistant integra muitos ecossistemas, então você pode migrar aos poucos — veja [migrar da nuvem para o local](/pt/smart-home/migrating-from-cloud-to-local-smart-home).',
@@ -1853,9 +1853,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: 'Perguntas frequentes',
         faqs: [
-          { q: 'Qual ecossistema de casa inteligente é mais privado?', a: 'O Home Assistant é o mais privado porque o controle e as automações podem rodar localmente no seu próprio hardware, sem a nuvem do fabricante. Entre os ecossistemas na nuvem populares, o Apple Home é o mais voltado à privacidade.' },
+          { q: 'Qual ecossistema de casa inteligente é mais privado?', a: 'Na nossa avaliação, o Home Assistant, porque o controle e as automações podem rodar localmente no seu próprio hardware, sem a nuvem do fabricante. Entre as três plataformas de fabricantes, a Apple publica os padrões de voz mais restritivos.' },
           { q: 'Qual ecossistema funciona offline?', a: 'O Home Assistant funciona sem internet com aparelhos e automações locais. Alexa e Google Home dependem da nuvem para voz e a maioria das rotinas, embora alguns aparelhos Matter ainda possam ser controlados localmente. A Alexa+ é processada na nuvem da Amazon. O Apple Home mantém algum controle local por meio de uma central.' },
-          { q: 'Posso misturar ecossistemas de casa inteligente?', a: 'Sim, até certo ponto. O Home Assistant pode integrar dispositivos e até unir Alexa, Google e Apple, que é a forma mais flexível de misturar ecossistemas. Misturar ecossistemas na nuvem diretamente é mais limitado.' },
+          { q: 'Posso misturar ecossistemas de casa inteligente?', a: 'Sim, até certo ponto. O Home Assistant pode integrar dispositivos e até unir Alexa, Google e Apple, uma forma que consideramos muito flexível de misturar ecossistemas. Misturar ecossistemas na nuvem diretamente é mais limitado.' },
           { q: 'Qual ecossistema é mais fácil para iniciantes?', a: 'Amazon Alexa e Google Home são os mais fáceis para iniciantes porque a configuração é guiada por aplicativo e gerenciada na nuvem. O Home Assistant oferece mais privacidade e controle, mas exige mais esforço.' },
           { q: 'A Alexa ou o Google é mais privado?', a: 'Nenhum dos dois é um sistema local. A Amazon envia os pedidos de voz do Echo para a nuvem e oferece uma opção para não salvar gravações. O Google guarda a atividade do Home por 18 meses por padrão quando Voice Match e Home History estão ativos, e você pode encurtar ou desligar. Confira as duas configurações.' },
           { q: 'O Apple Home ou o HomePod é melhor em privacidade que a Alexa ou o Google Assistente?', a: 'Pelos padrões publicados, sim: a Apple afirma que o áudio não é guardado sem sua autorização e que os pedidos da Siri AI são processados no aparelho ou no Private Cloud Compute, que segundo a Apple não retém dados. Continua sendo uma plataforma de fabricante; o Home Assistant pode manter a voz no seu hardware.' },
@@ -1937,14 +1937,14 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       '最私密的智能家居平台',
     ],
     leadAnswerBlock:
-      '**Home Assistant 是四大生态系统中最私密、最本地的；Amazon Alexa 和 Google Home 以云端为先、最易上手；Apple Home 居中，隐私更高并带有部分本地控制。** 在便利与隐私/掌控之间权衡来选择。',
+      '**Home Assistant 运行在你自己的硬件上，因此我们认为它是四大生态系统中最私密、最本地的；Amazon Alexa 和 Google Home 以云端为先、最易上手；Apple Home 居中，隐私更高并带有部分本地控制。** 在便利与隐私/掌控之间权衡来选择。',
     quickAnswerTop: {
       zh: {
         question: '我该选择哪个智能家居生态系统？',
         answer:
           '要隐私和完全的本地控制，选 Home Assistant；要最简单的云端优先配置和很广的语音支持，选 Amazon Alexa 或 Google Home；若想在 Apple 世界里兼顾隐私与简便，选 Apple Home。决策主要取决于你在多大程度上看重隐私与本地控制，而非即插即用的便利。',
         bullets: [
-          'Home Assistant：最私密、完全本地、投入最大',
+          'Home Assistant：运行在自有硬件上，投入最大',
           'Alexa / Google Home：最简单、云端优先、设备支持很广',
           'Apple Home：偏重隐私，带部分本地控制',
           '隐私与本地控制是决定性因素',
@@ -1967,7 +1967,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: '参考来源', anchor: 'sources' },
     ],
     snippetBlocks: [
-      { type: 'one-sentence', content: 'Home Assistant 是最私密、最本地的生态系统；Alexa 和 Google Home 最简单且云端优先；Apple Home 兼顾两者。' },
+      { type: 'one-sentence', content: 'Home Assistant 运行在自有硬件上，我们认为它在隐私和本地控制方面最强；Alexa 和 Google Home 最简单且云端优先；Apple Home 兼顾两者。' },
       { type: 'plain-terms', content: '主要的智能家居平台有四个。Alexa 和 Google Home 最易配置，但要经过企业云端。Apple Home 更注重隐私。Home Assistant 投入最大，但可以把控制和数据保留在自己的硬件上。你的选择多半归结为隐私对便利。' },
     ],
     sections: {
@@ -1976,7 +1976,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '要点速览',
         isTldr: true,
         items: [
-          'Home Assistant：最私密、最本地化；通过集成支持的设备非常广泛；设置工作量最大',
+          'Home Assistant：运行在自有硬件上，面向隐私与本地控制；通过集成支持的设备非常广泛；设置工作量最大',
           'Amazon Alexa：上手最易、语音设备支持很广、云端优先',
           'Google Home：语音强大、支持广泛、云端优先',
           'Apple Home：偏重隐私并带部分本地控制，设备范围较窄',
@@ -2006,7 +2006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['标准', '[Amazon Alexa](https://www.amazon.com/alexa)', '[Google Home](https://home.google.com)', '[Apple Home](https://www.apple.com/home-app/)', '[Home Assistant](https://www.home-assistant.io)'],
         rows: [
           { '标准': '设备支持', 'Amazon Alexa': '非常广', 'Google Home': '广', 'Apple Home': '较窄', 'Home Assistant': '非常广（靠集成）' },
-          { '标准': '隐私', 'Amazon Alexa': '云端处理', 'Google Home': '云端处理', 'Apple Home': '默认设置更严格', 'Home Assistant': '最佳（本地）' },
+          { '标准': '隐私', 'Amazon Alexa': '云端处理', 'Google Home': '云端处理', 'Apple Home': '默认设置更严格', 'Home Assistant': '设计上本地' },
           { '标准': '本地控制', 'Amazon Alexa': '有限', 'Google Home': '部分（部分 Matter）', 'Apple Home': '部分', 'Home Assistant': '完全' },
           { '标准': '语音', 'Amazon Alexa': 'Alexa+（云端）', 'Google Home': 'Gemini（云端）', 'Apple Home': 'Siri / Siri AI', 'Home Assistant': 'Assist（可本地运行）' },
           { '标准': '费用', 'Amazon Alexa': 'Alexa+：Prime 或 $19.99/月', 'Google Home': 'Premium：$10–20/月', 'Apple Home': '中枢：HomePod、Apple TV', 'Home Assistant': '免费软件 + 硬件' },
@@ -2017,7 +2017,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'best-privacy',
         title: '隐私最佳',
         content:
-          '**Home Assistant 是隐私首选，因为控制和自动化可以完全在您自己的硬件上运行。** 在三大厂商平台中，苹果公布的语音数据默认设置最为严格。',
+          '**我们认为 Home Assistant 最适合注重隐私的用户，因为控制和自动化可以完全在您自己的硬件上运行。** 在三大厂商平台中，苹果公布的语音数据默认设置最为严格。',
         items: [
           '若隐私是首要、并愿意多做配置，选 Home Assistant。',
           '若想要比 Home Assistant 更简单的隐私导向选项，选 Apple Home。',
@@ -2052,7 +2052,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'lock-in',
         title: '锁定与退出成本',
         content:
-          '**云端生态系统锁定更高；Home Assistant 的开放设计退出成本最低，甚至能桥接其他平台。** 在投入之前先考虑离开的难度。',
+          '**云端生态系统锁定更高；我们认为 Home Assistant 的开放设计退出成本最低，甚至能桥接其他平台。** 在投入之前先考虑离开的难度。',
         items: [
           'Alexa、Google 和 Apple 把你绑定到各自的账户、应用与兼容设备。',
           'Home Assistant 集成众多生态系统，因此你可以逐步迁移——参见[从云端迁移到本地](/zh/smart-home/migrating-from-cloud-to-local-smart-home)。',
@@ -2091,9 +2091,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'faq',
         title: '常见问题',
         faqs: [
-          { q: '哪个智能家居生态系统最私密？', a: 'Home Assistant 最私密，因为控制和自动化可以在你自己的硬件上本地运行，无需厂商云端。在主流云端生态系统中，Apple Home 最注重隐私。' },
+          { q: '哪个智能家居生态系统最私密？', a: '我们认为是 Home Assistant，因为控制和自动化可以在你自己的硬件上本地运行，无需厂商云端。在三大厂商平台中，苹果公布的语音数据默认设置最为严格。' },
           { q: '哪个生态系统能离线工作？', a: 'Home Assistant 的本地设备和自动化可离线运行。Alexa 和 Google Home 的语音和大多数场景依赖云端，不过部分 Matter 设备仍可本地控制。Alexa+ 在亚马逊云端处理。Apple Home 通过家居中枢保留一定的本地控制。' },
-          { q: '我可以混用智能家居生态系统吗？', a: '在一定程度上可以。Home Assistant 能集成设备，甚至桥接 Alexa、Google 和 Apple，这是混用生态系统最灵活的方式。直接混用云端生态系统则更受限。' },
+          { q: '我可以混用智能家居生态系统吗？', a: '在一定程度上可以。Home Assistant 能集成设备，甚至桥接 Alexa、Google 和 Apple，我们认为这是混用生态系统的一种非常灵活的方式。直接混用云端生态系统则更受限。' },
           { q: '哪个生态系统对新手最简单？', a: 'Amazon Alexa 和 Google Home 对新手最简单，因为配置由应用引导、云端托管。Home Assistant 提供更高的隐私与掌控，但需要更多投入。' },
           { q: 'Alexa 和谷歌哪个更注重隐私？', a: '两者都不是本地系统。亚马逊把 Echo 语音请求发到云端，并提供不保存录音的设置。当 Voice Match 和 Home History 开启时，谷歌默认保存 Home 活动 18 个月，可缩短或关闭。两边的设置都应检查。' },
           { q: 'Apple Home 或 HomePod 的隐私是否优于 Alexa 或 Google 助理？', a: '就公布的默认设置而言是的：苹果称除非您同意否则不保存音频，Siri AI 请求在设备上或 Private Cloud Compute 处理，苹果称后者不保留数据。但它仍是厂商平台；Home Assistant 可以把语音处理留在您自己的硬件上。' },
