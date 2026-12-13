@@ -387,8 +387,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[MemoryAI](/power-local-llm/memoryai-review): runs models through llama.cpp and Google LiteRT, with document Q&A, an editable Agent Memory, hands-free voice and a PIN-locked Kid Mode. Limit: closed source, one independent developer.`,
               `[Loci AI](/power-local-llm/loci-ai-review-offline-local-ai): picks llama.cpp or MLX per model, manages phone temperature and syncs memory across chats; can link to a desktop for bigger models. Limit: closed source; the "private" promise can depend on the apps staying offline after setup.`,
               `[On Device LLM](/power-local-llm/on-device-llm-review): free offline chat with GGUF import and an optional local OpenAI-compatible API. Limit: a new app, closed source; Google Play titles it "Local LLM", and it is not the iPhone apps with similar names.`,
-              `[LocalAI: Offline AI Chat LLM](/power-local-llm/localai-apexcreator-review): llama.cpp chat with an optional premium tier, document chat, vision and structured output. Limit: closed source and no public repository found.`,
-              `[Chatty-mini](/power-local-llm/chatty-mini-review): portrait-first GGUF chat from an indie developer. Limit: sparse public documentation, and the license is unconfirmed.`,
+              `[LocalAI: Offline AI Chat LLM](/power-local-llm/localai-apexcreator-review): llama.cpp chat with an optional premium tier, document chat and vision. Limit: closed source and no public repository found.`,
+              `[Chatty-mini](/power-local-llm/chatty-mini-review): portrait-first GGUF chat from an indie developer, with source code on GitHub under AGPL-3.0. Limit: cloud AI is an option with your own API key, so leave it off if you want offline only.`,
               `[Caelum](/power-local-llm/caelum-review): free chat and document assistant that says it runs on the phone, with optional web search through Brave. Limit: no update since August 2025; see the quiet apps chapter.`,
             ],
           },
@@ -603,7 +603,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[Kai 9000](/power-local-llm/kai-9000-review): Apache-2.0 assistant with persistent memory and tools on Android, iOS, desktop and web. It talks to cloud providers by default and can optionally run a downloaded model, including Gemma 4, on the device. Limit: cloud is the default, so switch to on-device deliberately.`,
               `[PicoClaw](/power-local-llm/picoclaw-review): MIT-licensed agent from Sipeed, a single Go program for small boards, Android phones and desktops that forwards requests to a model you configure (a cloud provider, or your Ollama or vLLM server). Limit: the model is not on the phone.`,
               `[Aori](/power-local-llm/aori-ai-personal-agent-review): free beta personal agent with persistent memory, personas and scheduled routines for desktop and Android. Limit: the Android app sends prompts to the provider you connect, and it has been quiet for over three months (see quiet apps).`,
-              `[Atomic Bot](/power-local-llm/atomic-bot-review): one-click packaging of the open-source OpenClaw agent stack, local or on the maker's paid cloud. Limit: the directory lists mobile, but our review found no documented Android build on the maker's site, so verify before you plan around it.`,
             ],
           },
           {
@@ -770,7 +769,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Some apps in the directory have had no upstream update for more than three months.** This is not a statement that the project is dead or unsafe; it is a prompt to check the maker's page, the store listing and the issue tracker before you build a routine around the app. The dates come from the directory entries, which record the latest release or last substantive commit read from a primary source.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Several Android-listed apps in the directory, including MLC Chat, Caelum, ToolNeuron, PAIOS, Aori and Atomic Bot, had no upstream update for more than three months at the time of writing.` },
+          { type: 'one-sentence', text: `Several Android-listed apps in the directory, including MLC Chat, Caelum, ToolNeuron, PAIOS and Aori, had no upstream update for more than three months at the time of writing.` },
           { type: 'plain-terms', text: `A quiet app may still work, but nobody may fix a bug or a security problem soon.` },
         ],
         items: [
@@ -779,7 +778,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ToolNeuron](/power-local-llm/toolneuron-review): a quiet period of several months; a good fit (MIT license, encrypted storage), but check recent activity.`,
           `[PAIOS](/power-local-llm/paios-review): the reviewed release is from spring 2026 and the project labels itself alpha; check that your phone is still supported by AICore.`,
           `[Aori](/power-local-llm/aori-ai-personal-agent-review): a free beta without a recent release; the Android app sends prompts to a cloud provider you connect.`,
-          `[Atomic Bot](/power-local-llm/atomic-bot-review): no recent release, and no documented Android build in our review.`,
         ],
       },
       decisionPath: {
@@ -1335,8 +1333,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[MemoryAI](/de/power-local-llm/memoryai-review): führt Modelle über llama.cpp und Google LiteRT aus, mit Dokumentenfragen, einem editierbaren Agent Memory, freihändiger Sprache und einem PIN-gesperrten Kindermodus. Grenze: Closed Source, ein einzelner unabhängiger Entwickler.`,
               `[Loci AI](/de/power-local-llm/loci-ai-review-offline-local-ai): wählt pro Modell llama.cpp oder MLX, verwaltet die Telefontemperatur und synchronisiert das Gedächtnis über Chats hinweg; kann für größere Modelle mit einem Desktop verbunden werden. Grenze: Closed Source; das Versprechen „privat“ kann davon abhängen, dass die Apps nach der Einrichtung offline bleiben.`,
               `[On Device LLM](/de/power-local-llm/on-device-llm-review): kostenloser Offline-Chat mit GGUF-Import und einer optionalen lokalen OpenAI-kompatiblen API. Grenze: eine neue App, Closed Source; Google Play betitelt sie „Local LLM“, und sie ist nicht dasselbe wie die iPhone-Apps mit ähnlichen Namen.`,
-              `[LocalAI: Offline AI Chat LLM](/de/power-local-llm/localai-apexcreator-review): llama.cpp-Chat mit einer optionalen Premium-Stufe, Dokumenten-Chat, Vision und strukturierter Ausgabe. Grenze: Closed Source, und wir haben kein öffentliches Repository gefunden.`,
-              `[Chatty-mini](/de/power-local-llm/chatty-mini-review): GGUF-Chat im Hochformat von einem Indie-Entwickler. Grenze: spärliche öffentliche Dokumentation, und die Lizenz ist unbestätigt.`,
+              `[LocalAI: Offline AI Chat LLM](/de/power-local-llm/localai-apexcreator-review): llama.cpp-Chat mit einer optionalen Premium-Stufe, Dokumenten-Chat und Vision. Grenze: Closed Source, und wir haben kein öffentliches Repository gefunden.`,
+              `[Chatty-mini](/de/power-local-llm/chatty-mini-review): GGUF-Chat im Hochformat von einem Indie-Entwickler, Quellcode auf GitHub unter AGPL-3.0. Grenze: Cloud-KI ist mit eigenem API-Schlüssel möglich; lassen Sie sie aus, wenn Sie nur offline arbeiten möchten.`,
               `[Caelum](/de/power-local-llm/caelum-review): kostenloser Chat- und Dokumentenassistent, der nach eigener Aussage auf dem Telefon läuft, mit optionaler Websuche über Brave. Grenze: kein Update seit August 2025; siehe das Kapitel zu ruhigen Apps.`,
             ],
           },
@@ -1551,7 +1549,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[Kai 9000](/de/power-local-llm/kai-9000-review): Assistent unter Apache-2.0 mit dauerhaftem Gedächtnis und Werkzeugen auf Android, iOS, Desktop und Web. Er spricht standardmäßig mit Cloud-Anbietern und kann optional ein heruntergeladenes Modell, darunter Gemma 4, auf dem Gerät ausführen. Grenze: Cloud ist die Voreinstellung, schalten Sie also bewusst auf das Gerät um.`,
               `[PicoClaw](/de/power-local-llm/picoclaw-review): Agent unter MIT-Lizenz von Sipeed, ein einzelnes Go-Programm für kleine Boards, Android-Telefone und Desktops, das Anfragen an ein von Ihnen konfiguriertes Modell weiterleitet (einen Cloud-Anbieter oder Ihren Ollama- oder vLLM-Server). Grenze: Das Modell liegt nicht auf dem Telefon.`,
               `[Aori](/de/power-local-llm/aori-ai-personal-agent-review): kostenloser persönlicher Beta-Agent mit dauerhaftem Gedächtnis, Personas und geplanten Routinen für Desktop und Android. Grenze: Die Android-App sendet Prompts an den Anbieter, den Sie anbinden, und sie ist seit über drei Monaten ruhig (siehe ruhige Apps).`,
-              `[Atomic Bot](/de/power-local-llm/atomic-bot-review): Ein-Klick-Paketierung des quelloffenen OpenClaw-Agenten-Stacks, lokal oder in der kostenpflichtigen Cloud des Herstellers. Grenze: Das Verzeichnis listet mobil, aber unsere Review fand auf der Website des Herstellers keinen dokumentierten Android-Build, prüfen Sie also, bevor Sie darauf planen.`,
             ],
           },
           {
@@ -1718,7 +1715,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Einige Apps im Verzeichnis hatten seit mehr als drei Monaten kein Upstream-Update.** Das ist keine Aussage, dass das Projekt tot oder unsicher ist; es ist ein Anlass, die Seite des Herstellers, den Store-Eintrag und den Issue-Tracker zu prüfen, bevor Sie eine Routine um die App aufbauen. Die Daten stammen aus den Verzeichniseinträgen, die die jüngste Veröffentlichung oder den letzten substanziellen Commit aus einer Primärquelle festhalten.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Mehrere im Verzeichnis für Android gelistete Apps, darunter MLC Chat, Caelum, ToolNeuron, PAIOS, Aori und Atomic Bot, hatten zum Zeitpunkt des Schreibens seit mehr als drei Monaten kein Upstream-Update.` },
+          { type: 'one-sentence', text: `Mehrere im Verzeichnis für Android gelistete Apps, darunter MLC Chat, Caelum, ToolNeuron, PAIOS und Aori, hatten zum Zeitpunkt des Schreibens seit mehr als drei Monaten kein Upstream-Update.` },
           { type: 'plain-terms', text: `Eine ruhige App kann weiter funktionieren, aber möglicherweise behebt niemand bald einen Fehler oder ein Sicherheitsproblem.` },
         ],
         items: [
@@ -1727,7 +1724,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ToolNeuron](/de/power-local-llm/toolneuron-review): eine ruhige Phase von mehreren Monaten; eine gute Wahl (MIT-Lizenz, verschlüsselter Speicher), aber prüfen Sie die jüngste Aktivität.`,
           `[PAIOS](/de/power-local-llm/paios-review): Die geprüfte Version stammt vom Frühjahr 2026, und das Projekt bezeichnet sich als Alpha; prüfen Sie, ob Ihr Telefon von AICore weiterhin unterstützt wird.`,
           `[Aori](/de/power-local-llm/aori-ai-personal-agent-review): eine kostenlose Beta ohne jüngste Version; die Android-App sendet Prompts an einen Cloud-Anbieter, den Sie anbinden.`,
-          `[Atomic Bot](/de/power-local-llm/atomic-bot-review): keine jüngste Version und in unserer Review kein dokumentierter Android-Build.`,
         ],
       },
       decisionPath: {
@@ -2283,8 +2279,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[MemoryAI](/fr/power-local-llm/memoryai-review) : exécute des modèles via llama.cpp et Google LiteRT, avec questions sur documents, une Agent Memory modifiable, voix mains libres et un Kid Mode protégé par PIN. Limite : code fermé, un seul développeur indépendant.`,
               `[Loci AI](/fr/power-local-llm/loci-ai-review-offline-local-ai) : choisit llama.cpp ou MLX selon le modèle, gère la température du téléphone et synchronise la mémoire entre les chats ; peut se lier à un ordinateur pour de plus gros modèles. Limite : code fermé ; la promesse de confidentialité peut dépendre du fait que les applications restent hors ligne après la configuration.`,
               `[On Device LLM](/fr/power-local-llm/on-device-llm-review) : chat hors ligne gratuit avec import GGUF et API locale compatible OpenAI facultative. Limite : application récente, code fermé ; Google Play l'intitule « Local LLM », et ce n'est pas l'une des applications iPhone aux noms similaires.`,
-              `[LocalAI: Offline AI Chat LLM](/fr/power-local-llm/localai-apexcreator-review) : chat llama.cpp avec un palier premium facultatif, chat sur documents, vision et sortie structurée. Limite : code fermé et aucun dépôt public trouvé.`,
-              `[Chatty-mini](/fr/power-local-llm/chatty-mini-review) : chat GGUF en mode portrait d'abord, d'un développeur indépendant. Limite : documentation publique clairsemée, et la licence n'est pas confirmée.`,
+              `[LocalAI: Offline AI Chat LLM](/fr/power-local-llm/localai-apexcreator-review) : chat llama.cpp avec un palier premium facultatif, chat sur documents et vision. Limite : code fermé et aucun dépôt public trouvé.`,
+              `[Chatty-mini](/fr/power-local-llm/chatty-mini-review) : chat GGUF en mode portrait d\'abord, d\'un développeur indépendant, code source sur GitHub sous AGPL-3.0. Limite : une IA cloud est possible avec votre propre clé API ; laissez-la désactivée si vous voulez rester hors ligne.`,
               `[Caelum](/fr/power-local-llm/caelum-review) : assistant gratuit de chat et de documents qui dit fonctionner sur le téléphone, avec recherche web facultative via Brave. Limite : aucune mise à jour depuis août 2025 ; voir le chapitre sur les applications peu actives.`,
             ],
           },
@@ -2499,7 +2495,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[Kai 9000](/fr/power-local-llm/kai-9000-review) : assistant Apache-2.0 avec mémoire persistante et outils sur Android, iOS, bureau et web. Il dialogue par défaut avec des fournisseurs cloud et peut facultativement exécuter un modèle téléchargé, dont Gemma 4, sur l'appareil. Limite : le cloud est le choix par défaut ; passez donc à l'embarqué délibérément.`,
               `[PicoClaw](/fr/power-local-llm/picoclaw-review) : agent sous licence MIT de Sipeed, un programme Go unique pour petites cartes, téléphones Android et ordinateurs qui transmet les requêtes à un modèle que vous configurez (un fournisseur cloud, ou votre serveur Ollama ou vLLM). Limite : le modèle n'est pas sur le téléphone.`,
               `[Aori](/fr/power-local-llm/aori-ai-personal-agent-review) : agent personnel gratuit en bêta avec mémoire persistante, personas et routines planifiées pour bureau et Android. Limite : l'application Android envoie les prompts au fournisseur que vous connectez, et elle est restée silencieuse depuis plus de trois mois (voir les applications peu actives).`,
-              `[Atomic Bot](/fr/power-local-llm/atomic-bot-review) : empaquetage en un clic de la pile d'agents open source OpenClaw, en local ou sur le cloud payant de l'éditeur. Limite : le répertoire liste le mobile, mais notre revue n'a trouvé aucun build Android documenté sur le site de l'éditeur ; vérifiez donc avant de construire un projet autour.`,
             ],
           },
           {
@@ -2666,7 +2661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Certaines applications du répertoire n'ont reçu aucune mise à jour en amont depuis plus de trois mois.** Ce n'est pas une affirmation que le projet est mort ou dangereux ; c'est une invitation à vérifier la page de l'éditeur, la fiche du store et le suivi des tickets avant de bâtir une routine autour de l'application. Les dates proviennent des entrées du répertoire, qui consignent la dernière version ou le dernier commit substantiel lu dans une source primaire.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Plusieurs applications du répertoire listées pour Android, dont MLC Chat, Caelum, ToolNeuron, PAIOS, Aori et Atomic Bot, n'avaient reçu aucune mise à jour en amont depuis plus de trois mois au moment de la rédaction.` },
+          { type: 'one-sentence', text: `Plusieurs applications du répertoire listées pour Android, dont MLC Chat, Caelum, ToolNeuron, PAIOS et Aori, n'avaient reçu aucune mise à jour en amont depuis plus de trois mois au moment de la rédaction.` },
           { type: 'plain-terms', text: `Une application peu active peut encore fonctionner, mais il se peut que personne ne corrige bientôt un bogue ou un problème de sécurité.` },
         ],
         items: [
@@ -2675,7 +2670,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ToolNeuron](/fr/power-local-llm/toolneuron-review) : une période calme de plusieurs mois ; un bon choix (licence MIT, stockage chiffré), mais vérifiez l'activité récente.`,
           `[PAIOS](/fr/power-local-llm/paios-review) : la version examinée date du printemps 2026 et le projet se déclare en alpha ; vérifiez que votre téléphone est toujours pris en charge par AICore.`,
           `[Aori](/fr/power-local-llm/aori-ai-personal-agent-review) : une bêta gratuite sans version récente ; l'application Android envoie les prompts à un fournisseur cloud que vous connectez.`,
-          `[Atomic Bot](/fr/power-local-llm/atomic-bot-review) : aucune version récente, et aucun build Android documenté dans notre revue.`,
         ],
       },
       decisionPath: {
@@ -3231,8 +3225,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[MemoryAI](/ja/power-local-llm/memoryai-review)：llama.cppとGoogle LiteRT経由でモデルを動かし、文書への質問、編集可能なAgent Memory、ハンズフリーの音声、PINロック付きのキッズモードを備えます。限界：クローズドソースで、個人の開発者1名です。`,
               `[Loci AI](/ja/power-local-llm/loci-ai-review-offline-local-ai)：モデルごとにllama.cppまたはMLXを選び、スマホの温度を管理し、チャット間でメモリを同期します。より大きなモデルのためにデスクトップとリンクすることもできます。限界：クローズドソースで、「プライベート」という約束は、初期設定後にアプリがオフラインのままであることに左右される場合があります。`,
               `[On Device LLM](/ja/power-local-llm/on-device-llm-review)：GGUFのインポートと、任意のローカルOpenAI互換APIを備えた無料のオフラインチャット。限界：新しいアプリでクローズドソースです。Google Playでは「Local LLM」という名称で、似た名前のiPhoneアプリとは別物です。`,
-              `[LocalAI: Offline AI Chat LLM](/ja/power-local-llm/localai-apexcreator-review)：任意のプレミアム層、文書チャット、画像入力、構造化出力を備えたllama.cppのチャット。限界：クローズドソースで、公開リポジトリは見つかりませんでした。`,
-              `[Chatty-mini](/ja/power-local-llm/chatty-mini-review)：個人開発者によるポートレート中心のGGUFチャット。限界：公開ドキュメントが乏しく、ライセンスも未確認です。`,
+              `[LocalAI: Offline AI Chat LLM](/ja/power-local-llm/localai-apexcreator-review)：任意のプレミアム層、文書チャット、画像入力を備えたllama.cppのチャット。限界：クローズドソースで、公開リポジトリは見つかりませんでした。`,
+              `[Chatty-mini](/ja/power-local-llm/chatty-mini-review)：個人開発者によるポートレート中心のGGUFチャットで、ソースコードはAGPL-3.0でGitHubに公開されています。限界：自分のAPIキーでクラウドAIも使えるため、オフラインのみで使う場合はオフのままにしてください。`,
               `[Caelum](/ja/power-local-llm/caelum-review)：スマホ上で動作するとされる無料のチャットと文書アシスタントで、Braveによる任意のWeb検索を備えます。限界：2025年8月以降更新がありません。更新が止まったアプリの章を参照してください。`,
             ],
           },
@@ -3447,7 +3441,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[Kai 9000](/ja/power-local-llm/kai-9000-review)：Android、iOS、デスクトップ、Webで永続メモリとツールを備えたApache-2.0のアシスタント。デフォルトではクラウドプロバイダーと通信し、任意でGemma 4を含むダウンロードしたモデルをデバイス上で動かせます。限界：デフォルトはクラウドのため、意識的にオンデバイスに切り替えてください。`,
               `[PicoClaw](/ja/power-local-llm/picoclaw-review)：Sipeed製のMITライセンスのエージェントで、小型ボード、Androidスマホ、デスクトップ向けの単一のGoプログラムです。設定したモデル（クラウドプロバイダー、または自分のOllamaやvLLMのサーバー）にリクエストを転送します。限界：モデルはスマホ上にありません。`,
               `[Aori](/ja/power-local-llm/aori-ai-personal-agent-review)：永続メモリ、ペルソナ、スケジュール実行のルーチンを備えた、デスクトップとAndroid向けの無料ベータの個人用エージェント。限界：Androidアプリは、接続したプロバイダーにプロンプトを送信し、3か月を超えて更新がありません（更新が止まったアプリを参照）。`,
-              `[Atomic Bot](/ja/power-local-llm/atomic-bot-review)：オープンソースのOpenClawエージェントスタックを、ローカルまたは開発元の有料クラウドで、ワンクリックでパッケージ化したもの。限界：ディレクトリはモバイルと記載していますが、当方のレビューでは開発元のサイトにAndroidビルドの記載が見つからなかったため、計画に組み込む前に確認してください。`,
             ],
           },
           {
@@ -3614,7 +3607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**ディレクトリのアプリの中には、3か月を超えて上流の更新がないものがあります。** これはプロジェクトが終了した、あるいは安全でないという意味ではありません。アプリを日課に組み込む前に、開発元のページ、ストアの掲載、課題トラッカーを確認するきっかけとしてください。日付はディレクトリの項目に由来し、一次情報から読み取った最新のリリースまたは直近の実質的なコミットを記録しています。`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `MLC Chat、Caelum、ToolNeuron、PAIOS、Aori、Atomic Botを含む、ディレクトリのAndroid対応アプリのいくつかは、執筆時点で3か月を超えて上流の更新がありませんでした。` },
+          { type: 'one-sentence', text: `MLC Chat、Caelum、ToolNeuron、PAIOS、Aoriを含む、ディレクトリのAndroid対応アプリのいくつかは、執筆時点で3か月を超えて上流の更新がありませんでした。` },
           { type: 'plain-terms', text: `更新が止まったアプリもまだ動くかもしれませんが、バグやセキュリティの問題がすぐに直される保証はありません。` },
         ],
         items: [
@@ -3623,7 +3616,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ToolNeuron](/ja/power-local-llm/toolneuron-review)：数か月の更新の空白期間があります。相性のよいアプリですが（MITライセンス、暗号化ストレージ）、最近の活動を確認してください。`,
           `[PAIOS](/ja/power-local-llm/paios-review)：レビューしたリリースは2026年春のもので、プロジェクト自身がアルファ版としています。お使いのスマホがAICoreに引き続き対応しているか確認してください。`,
               `[Aori](/ja/power-local-llm/aori-ai-personal-agent-review)：最近のリリースがない無料ベータで、Androidアプリは接続したクラウドプロバイダーにプロンプトを送信します。`,
-          `[Atomic Bot](/ja/power-local-llm/atomic-bot-review)：最近のリリースがなく、当方のレビューではAndroidビルドの記載もありません。`,
         ],
       },
       decisionPath: {
@@ -4179,8 +4171,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[MemoryAI](/zh/power-local-llm/memoryai-review)：通过 llama.cpp 和 Google LiteRT 运行模型，带有文档问答、可编辑的 Agent Memory、免提语音和 PIN 锁定的儿童模式。局限：闭源，只有一位独立开发者。`,
               `[Loci AI](/zh/power-local-llm/loci-ai-review-offline-local-ai)：按模型选择 llama.cpp 或 MLX，管理手机温度，并在不同对话间同步记忆；可以连接桌面电脑以使用更大的模型。局限：闭源；“私密”的承诺可能取决于应用在设置完成后是否保持离线。`,
               `[On Device LLM](/zh/power-local-llm/on-device-llm-review)：免费的离线聊天，支持 GGUF 导入和可选的本地兼容 OpenAI 的 API。局限：新应用，闭源；Google Play 上的名称是“Local LLM”，它并不是名字相近的那些 iPhone 应用。`,
-              `[LocalAI: Offline AI Chat LLM](/zh/power-local-llm/localai-apexcreator-review)：基于 llama.cpp 的聊天应用，带可选的高级套餐、文档聊天、视觉和结构化输出。局限：闭源，我们没有找到公开的代码仓库。`,
-              `[Chatty-mini](/zh/power-local-llm/chatty-mini-review)：来自独立开发者、以竖屏为先的 GGUF 聊天应用。局限：公开文档稀少，且许可证未得到确认。`,
+              `[LocalAI: Offline AI Chat LLM](/zh/power-local-llm/localai-apexcreator-review)：基于 llama.cpp 的聊天应用，带可选的高级套餐、文档聊天和视觉功能。局限：闭源，我们没有找到公开的代码仓库。`,
+              `[Chatty-mini](/zh/power-local-llm/chatty-mini-review)：来自独立开发者、以竖屏为先的 GGUF 聊天应用，源代码以 AGPL-3.0 许可发布在 GitHub 上。局限：可用自己的 API 密钥启用云端 AI，如果只想离线使用，请保持关闭。`,
               `[Caelum](/zh/power-local-llm/caelum-review)：免费的聊天和文档助手，称其在手机上运行，可选通过 Brave 进行网页搜索。局限：自2025年8月以来没有更新；见沉寂应用一章。`,
             ],
           },
@@ -4395,7 +4387,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[Kai 9000](/zh/power-local-llm/kai-9000-review)：Apache-2.0 的助手，具备持久记忆和工具，支持 Android、iOS、桌面和网页。它默认连接云端提供商，也可以选择在设备上运行下载的模型，包括 Gemma 4。局限：默认是云端，所以请有意识地切换到设备端。`,
               `[PicoClaw](/zh/power-local-llm/picoclaw-review)：来自 Sipeed 的 MIT 许可智能体，是一个单一的 Go 程序，适用于小型开发板、安卓手机和桌面电脑，会把请求转发给您所配置的模型（云端提供商，或您的 Ollama 或 vLLM 服务器）。局限：模型不在手机上。`,
               `[Aori](/zh/power-local-llm/aori-ai-personal-agent-review)：免费测试版的个人智能体，带持久记忆、人设和定时例程，支持桌面和安卓。局限：安卓应用会把提示词发送给您所连接的提供商，并且已有三个多月没有更新（见沉寂应用）。`,
-              `[Atomic Bot](/zh/power-local-llm/atomic-bot-review)：对开源 OpenClaw 智能体栈的一键打包，可本地运行，也可使用开发者的付费云。局限：目录里列有移动端，但我们的评测没有在开发者网站上找到有文档记载的安卓版本，所以在围绕它做计划之前请先核实。`,
             ],
           },
           {
@@ -4562,7 +4553,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**目录中有些应用已超过三个月没有上游更新。** 这并不是说项目已经死亡或不安全；而是提醒您，在围绕这款应用建立日常使用习惯之前，先查看开发者页面、应用商店页面和问题追踪页。这些日期来自目录条目，它们记录的是从一手来源读取的最新发布或最近一次实质性提交。`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `目录中若干列为支持安卓的应用，包括 MLC Chat、Caelum、ToolNeuron、PAIOS、Aori 和 Atomic Bot，在撰写时已超过三个月没有上游更新。` },
+          { type: 'one-sentence', text: `目录中若干列为支持安卓的应用，包括 MLC Chat、Caelum、ToolNeuron、PAIOS 和 Aori，在撰写时已超过三个月没有上游更新。` },
           { type: 'plain-terms', text: `沉寂的应用可能仍然能用，但短期内可能没人修复漏洞或安全问题。` },
         ],
         items: [
@@ -4571,7 +4562,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ToolNeuron](/zh/power-local-llm/toolneuron-review)：已沉寂数月；各方面很合适（MIT 许可、加密存储），但请查看近期的活跃情况。`,
           `[PAIOS](/zh/power-local-llm/paios-review)：评测的版本发布于2026年春季，且项目自称处于 alpha 阶段；请确认您的手机仍受 AICore 支持。`,
           `[Aori](/zh/power-local-llm/aori-ai-personal-agent-review)：没有近期发布的免费测试版；安卓应用会把提示词发送给您所连接的云端提供商。`,
-          `[Atomic Bot](/zh/power-local-llm/atomic-bot-review)：没有近期发布，并且在我们的评测中没有找到有文档记载的安卓版本。`,
         ],
       },
       decisionPath: {
@@ -5127,8 +5117,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[MemoryAI](/es/power-local-llm/memoryai-review): ejecuta modelos mediante llama.cpp y Google LiteRT, con preguntas sobre documentos, una Agent Memory editable, voz manos libres y un Kid Mode protegido con PIN. Límite: código cerrado, un desarrollador independiente.`,
               `[Loci AI](/es/power-local-llm/loci-ai-review-offline-local-ai): elige llama.cpp o MLX según el modelo, gestiona la temperatura del teléfono y sincroniza la memoria entre chats; puede enlazarse con un escritorio para modelos más grandes. Límite: código cerrado; la promesa de "privado" puede depender de que las apps sigan sin conexión tras la configuración.`,
               `[On Device LLM](/es/power-local-llm/on-device-llm-review): chat gratuito sin conexión con importación de GGUF y una API local opcional compatible con OpenAI. Límite: una app nueva, de código cerrado; Google Play la titula "Local LLM", y no son las apps de iPhone con nombres parecidos.`,
-              `[LocalAI: Offline AI Chat LLM](/es/power-local-llm/localai-apexcreator-review): chat con llama.cpp con un nivel premium opcional, chat con documentos, visión y salida estructurada. Límite: código cerrado y no encontramos un repositorio público.`,
-              `[Chatty-mini](/es/power-local-llm/chatty-mini-review): chat GGUF en vertical de un desarrollador independiente. Límite: documentación pública escasa y la licencia no está confirmada.`,
+              `[LocalAI: Offline AI Chat LLM](/es/power-local-llm/localai-apexcreator-review): chat con llama.cpp con un nivel premium opcional, chat con documentos y visión. Límite: código cerrado y no encontramos un repositorio público.`,
+              `[Chatty-mini](/es/power-local-llm/chatty-mini-review): chat GGUF en vertical de un desarrollador independiente, con el código fuente en GitHub bajo AGPL-3.0. Límite: permite IA en la nube con tu propia clave API, así que déjala desactivada si quieres solo uso sin conexión.`,
               `[Caelum](/es/power-local-llm/caelum-review): asistente gratuito de chat y documentos que dice ejecutarse en el teléfono, con búsqueda web opcional mediante Brave. Límite: sin actualización desde agosto de 2025; consulta el capítulo de apps inactivas.`,
             ],
           },
@@ -5343,7 +5333,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[Kai 9000](/es/power-local-llm/kai-9000-review): asistente Apache-2.0 con memoria persistente y herramientas en Android, iOS, escritorio y web. Habla con proveedores en la nube por defecto y opcionalmente puede ejecutar un modelo descargado, incluido Gemma 4, en el dispositivo. Límite: la nube es el valor por defecto, así que cambia a modo en el dispositivo de forma deliberada.`,
               `[PicoClaw](/es/power-local-llm/picoclaw-review): agente con licencia MIT de Sipeed, un único programa en Go para placas pequeñas, teléfonos Android y ordenadores que reenvía las peticiones a un modelo que configuras (un proveedor en la nube, o tu servidor Ollama o vLLM). Límite: el modelo no está en el teléfono.`,
               `[Aori](/es/power-local-llm/aori-ai-personal-agent-review): agente personal en beta gratuita con memoria persistente, personas y rutinas programadas para escritorio y Android. Límite: la app de Android envía los prompts al proveedor que conectes, y lleva más de tres meses inactiva (consulta las apps inactivas).`,
-              `[Atomic Bot](/es/power-local-llm/atomic-bot-review): empaquetado con un clic de la pila de agentes de código abierto OpenClaw, local o en la nube de pago del fabricante. Límite: el directorio lista móvil, pero nuestra reseña no encontró ninguna compilación de Android documentada en el sitio del fabricante, así que verifícalo antes de planificar en torno a ella.`,
             ],
           },
           {
@@ -5510,7 +5499,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Algunas apps del directorio llevan más de tres meses sin una actualización del proyecto original.** Esto no es una afirmación de que el proyecto esté muerto o sea inseguro; es una invitación a revisar la página del fabricante, la ficha de la tienda y el seguimiento de incidencias antes de montar una rutina en torno a la app. Las fechas provienen de las entradas del directorio, que registran la última versión o el último commit sustancial leído de una fuente primaria.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Varias apps del directorio listadas para Android, entre ellas MLC Chat, Caelum, ToolNeuron, PAIOS, Aori y Atomic Bot, llevaban más de tres meses sin una actualización del proyecto original en el momento de escribir esto.` },
+          { type: 'one-sentence', text: `Varias apps del directorio listadas para Android, entre ellas MLC Chat, Caelum, ToolNeuron, PAIOS y Aori, llevaban más de tres meses sin una actualización del proyecto original en el momento de escribir esto.` },
           { type: 'plain-terms', text: `Una app inactiva aún puede funcionar, pero puede que nadie corrija pronto un error o un problema de seguridad.` },
         ],
         items: [
@@ -5519,7 +5508,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ToolNeuron](/es/power-local-llm/toolneuron-review): un periodo inactivo de varios meses; encaja bien (licencia MIT, almacenamiento cifrado), pero revisa la actividad reciente.`,
           `[PAIOS](/es/power-local-llm/paios-review): la versión reseñada es de la primavera de 2026 y el proyecto se califica a sí mismo de alfa; comprueba que AICore siga siendo compatible con tu teléfono.`,
           `[Aori](/es/power-local-llm/aori-ai-personal-agent-review): una beta gratuita sin versión reciente; la app de Android envía los prompts a un proveedor en la nube que conectes.`,
-          `[Atomic Bot](/es/power-local-llm/atomic-bot-review): sin versión reciente, y sin compilación de Android documentada en nuestra reseña.`,
         ],
       },
       decisionPath: {
@@ -6075,8 +6063,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[MemoryAI](/pt/power-local-llm/memoryai-review): executa modelos pelo llama.cpp e pelo Google LiteRT, com perguntas sobre documentos, uma Agent Memory editável, voz com mãos livres e um Modo Infantil protegido por PIN. Limite: código fechado, um único desenvolvedor independente.`,
               `[Loci AI](/pt/power-local-llm/loci-ai-review-offline-local-ai): escolhe llama.cpp ou MLX por modelo, gerencia a temperatura do celular e sincroniza a memória entre conversas; pode se conectar a um desktop para modelos maiores. Limite: código fechado; a promessa de "privado" pode depender de os apps permanecerem offline após a configuração.`,
               `[On Device LLM](/pt/power-local-llm/on-device-llm-review): chat offline gratuito com importação de GGUF e uma API local opcional compatível com OpenAI. Limite: um app novo, de código fechado; o Google Play o intitula "Local LLM", e ele não é os apps de iPhone com nomes parecidos.`,
-              `[LocalAI: Offline AI Chat LLM](/pt/power-local-llm/localai-apexcreator-review): chat com llama.cpp com uma faixa premium opcional, chat com documentos, visão e saída estruturada. Limite: código fechado e nenhum repositório público encontrado.`,
-              `[Chatty-mini](/pt/power-local-llm/chatty-mini-review): chat GGUF em modo retrato de um desenvolvedor independente. Limite: documentação pública escassa e licença não confirmada.`,
+              `[LocalAI: Offline AI Chat LLM](/pt/power-local-llm/localai-apexcreator-review): chat com llama.cpp com uma faixa premium opcional, chat com documentos e visão. Limite: código fechado e nenhum repositório público encontrado.`,
+              `[Chatty-mini](/pt/power-local-llm/chatty-mini-review): chat GGUF em modo retrato de um desenvolvedor independente, com código-fonte no GitHub sob AGPL-3.0. Limite: há IA na nuvem opcional com a sua própria chave de API, então deixe-a desativada se quiser apenas offline.`,
               `[Caelum](/pt/power-local-llm/caelum-review): chat gratuito e assistente de documentos que, segundo o próprio app, roda no celular, com busca na web opcional pelo Brave. Limite: sem atualização desde agosto de 2025; veja o capítulo sobre apps parados.`,
             ],
           },
@@ -6291,7 +6279,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[Kai 9000](/pt/power-local-llm/kai-9000-review): assistente Apache-2.0 com memória persistente e ferramentas em Android, iOS, desktop e web. Fala com provedores de nuvem por padrão e pode, opcionalmente, executar um modelo baixado, incluindo o Gemma 4, no dispositivo. Limite: a nuvem é o padrão, então mude para o dispositivo de forma deliberada.`,
               `[PicoClaw](/pt/power-local-llm/picoclaw-review): agente com licença MIT da Sipeed, um único programa em Go para placas pequenas, celulares Android e desktops que encaminha pedidos a um modelo que você configura (um provedor de nuvem, ou o seu servidor Ollama ou vLLM). Limite: o modelo não está no celular.`,
               `[Aori](/pt/power-local-llm/aori-ai-personal-agent-review): agente pessoal em beta gratuito com memória persistente, personas e rotinas agendadas para desktop e Android. Limite: o app Android envia prompts ao provedor que você conecta, e está parado há mais de três meses (veja os apps parados).`,
-              `[Atomic Bot](/pt/power-local-llm/atomic-bot-review): empacotamento com um clique da pilha de agentes de código aberto OpenClaw, local ou na nuvem paga do desenvolvedor. Limite: o diretório lista mobile, mas a nossa análise não encontrou nenhuma build Android documentada no site do desenvolvedor, então verifique antes de planejar em torno dele.`,
             ],
           },
           {
@@ -6458,7 +6445,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**Alguns apps do diretório ficaram mais de três meses sem atualização do projeto original.** Isso não é uma afirmação de que o projeto está morto ou é inseguro; é um lembrete para conferir a página do desenvolvedor, a página da loja e o rastreador de problemas antes de montar uma rotina em torno do app. As datas vêm das entradas do diretório, que registram a última versão ou o último commit substancial lido de uma fonte primária.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `Vários apps do diretório listados para Android, incluindo MLC Chat, Caelum, ToolNeuron, PAIOS, Aori e Atomic Bot, estavam há mais de três meses sem atualização do projeto original no momento da redação.` },
+          { type: 'one-sentence', text: `Vários apps do diretório listados para Android, incluindo MLC Chat, Caelum, ToolNeuron, PAIOS e Aori, estavam há mais de três meses sem atualização do projeto original no momento da redação.` },
           { type: 'plain-terms', text: `Um app parado ainda pode funcionar, mas talvez ninguém corrija em breve um bug ou um problema de segurança.` },
         ],
         items: [
@@ -6467,7 +6454,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ToolNeuron](/pt/power-local-llm/toolneuron-review): um período parado de vários meses; uma boa opção (licença MIT, armazenamento criptografado), mas confira a atividade recente.`,
           `[PAIOS](/pt/power-local-llm/paios-review): a versão analisada é da primavera de 2026 (hemisfério norte) e o projeto se rotula como alfa; confira se o seu celular ainda é compatível com o AICore.`,
           `[Aori](/pt/power-local-llm/aori-ai-personal-agent-review): um beta gratuito sem versão recente; o app Android envia prompts a um provedor de nuvem que você conecta.`,
-          `[Atomic Bot](/pt/power-local-llm/atomic-bot-review): sem versão recente e sem build Android documentada na nossa análise.`,
         ],
       },
       decisionPath: {
@@ -7023,8 +7009,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[MemoryAI](/ar/power-local-llm/memoryai-review): يشغّل النماذج عبر llama.cpp وGoogle LiteRT، مع أسئلة المستندات وذاكرة وكيل قابلة للتعديل وصوت دون استخدام اليدين ووضع أطفال مقفل برمز PIN. الحد: مغلق المصدر، ومطوّر مستقل واحد.`,
               `[Loci AI](/ar/power-local-llm/loci-ai-review-offline-local-ai): يختار llama.cpp أو MLX لكل نموذج، ويدير حرارة الهاتف ويزامن الذاكرة بين المحادثات؛ ويمكنه الارتباط بحاسوب مكتبي للنماذج الأكبر. الحد: مغلق المصدر؛ وقد يعتمد وعد "الخصوصية" على بقاء التطبيقات دون اتصال بعد الإعداد.`,
               `[On Device LLM](/ar/power-local-llm/on-device-llm-review): دردشة مجانية دون اتصال مع استيراد GGUF وAPI محلية اختيارية متوافقة مع OpenAI. الحد: تطبيق جديد، مغلق المصدر؛ ويسميه Google Play "Local LLM"، وهو ليس تطبيقات iPhone المشابهة الاسم.`,
-              `[LocalAI: Offline AI Chat LLM](/ar/power-local-llm/localai-apexcreator-review): دردشة llama.cpp مع فئة مميزة اختيارية ودردشة مع المستندات والرؤية ومخرجات منظمة. الحد: مغلق المصدر ولم نجد مستودعاً عاماً.`,
-              `[Chatty-mini](/ar/power-local-llm/chatty-mini-review): دردشة GGUF بتصميم طولي من مطوّر مستقل. الحد: وثائق عامة شحيحة، والرخصة غير مؤكدة.`,
+              `[LocalAI: Offline AI Chat LLM](/ar/power-local-llm/localai-apexcreator-review): دردشة llama.cpp مع فئة مميزة اختيارية ودردشة مع المستندات والرؤية. الحد: مغلق المصدر ولم نجد مستودعاً عاماً.`,
+              `[Chatty-mini](/ar/power-local-llm/chatty-mini-review): دردشة GGUF بتصميم طولي من مطوّر مستقل، وشيفرتها المصدرية على GitHub برخصة AGPL-3.0. الحد: يمكن استخدام ذكاء اصطناعي سحابي بمفتاح API خاص بك، فاتركه معطلاً إن أردت العمل دون اتصال فقط.`,
               `[Caelum](/ar/power-local-llm/caelum-review): مساعد دردشة ومستندات مجاني يقول إنه يعمل على الهاتف، مع بحث ويب اختياري عبر Brave. الحد: لا تحديث منذ أغسطس 2025؛ راجع فصل التطبيقات الهادئة.`,
             ],
           },
@@ -7239,7 +7225,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[Kai 9000](/ar/power-local-llm/kai-9000-review): مساعد برخصة Apache-2.0 مع ذاكرة دائمة وأدوات على Android وiOS وسطح المكتب والويب. يتحدث إلى مزوّدي السحابة افتراضياً ويمكنه اختيارياً تشغيل نموذج منزَّل، بما في ذلك Gemma 4، على الجهاز. الحد: السحابة هي الافتراضي، فبدّل إلى الجهاز عن قصد.`,
               `[PicoClaw](/ar/power-local-llm/picoclaw-review): وكيل برخصة MIT من Sipeed، برنامج Go واحد للوحات الصغيرة وهواتف Android وأجهزة سطح المكتب يمرّر الطلبات إلى نموذج تضبطه (مزوّد سحابة أو خادم Ollama أو vLLM الخاص بك). الحد: النموذج ليس على الهاتف.`,
               `[Aori](/ar/power-local-llm/aori-ai-personal-agent-review): وكيل شخصي مجاني بيتا مع ذاكرة دائمة وشخصيات وروتينات مجدولة لسطح المكتب وAndroid. الحد: يرسل تطبيق Android الموجهات إلى المزوّد الذي تربطه، وقد هدأ لأكثر من ثلاثة أشهر (راجع التطبيقات الهادئة).`,
-              `[Atomic Bot](/ar/power-local-llm/atomic-bot-review): تغليف بنقرة واحدة لمجموعة الوكيل مفتوحة المصدر OpenClaw، محلياً أو على سحابة الشركة المطورة المدفوعة. الحد: يدرج الدليل الأجهزة المحمولة، لكن مراجعتنا لم تجد إصدار Android موثّقاً على موقع الشركة المطورة، فتحقق قبل أن تخطط حوله.`,
             ],
           },
           {
@@ -7406,7 +7391,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**بعض التطبيقات في الدليل لم يصدر لها تحديث من المصدر لأكثر من ثلاثة أشهر.** هذا ليس بياناً بأن المشروع ميت أو غير آمن؛ بل تنبيه لتفحص صفحة الشركة المطورة وصفحة المتجر وتتبع المشكلات قبل أن تبني روتيناً حول التطبيق. وتأتي التواريخ من مدخلات الدليل، التي تسجّل أحدث إصدار أو آخر إيداع جوهري قُرئ من مصدر أساسي.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `عدة تطبيقات مدرجة لنظام Android في الدليل، منها MLC Chat وCaelum وToolNeuron وPAIOS وAori وAtomic Bot، لم يصدر لها تحديث من المصدر لأكثر من ثلاثة أشهر وقت الكتابة.` },
+          { type: 'one-sentence', text: `عدة تطبيقات مدرجة لنظام Android في الدليل، منها MLC Chat وCaelum وToolNeuron وPAIOS وAori، لم يصدر لها تحديث من المصدر لأكثر من ثلاثة أشهر وقت الكتابة.` },
           { type: 'plain-terms', text: `قد يظل التطبيق الهادئ يعمل، لكن قد لا يصلح أحد خللاً أو مشكلة أمنية قريباً.` },
         ],
         items: [
@@ -7415,7 +7400,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ToolNeuron](/ar/power-local-llm/toolneuron-review): فترة هدوء من عدة أشهر؛ ملاءمة جيدة (رخصة MIT وتخزين مشفر)، لكن افحص النشاط الأخير.`,
           `[PAIOS](/ar/power-local-llm/paios-review): الإصدار الذي رُوجع من ربيع 2026 ويصنّف المشروع نفسه ألفا؛ فتحقق من أن AICore ما يزال يدعم هاتفك.`,
           `[Aori](/ar/power-local-llm/aori-ai-personal-agent-review): بيتا مجانية دون إصدار حديث؛ ويرسل تطبيق Android الموجهات إلى مزوّد سحابة تربطه.`,
-          `[Atomic Bot](/ar/power-local-llm/atomic-bot-review): لا إصدار حديث، ولا إصدار Android موثّق في مراجعتنا.`,
         ],
       },
       decisionPath: {
@@ -7971,8 +7955,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[MemoryAI](/ko/power-local-llm/memoryai-review): llama.cpp와 Google LiteRT로 모델을 실행하며 문서 Q&A, 편집 가능한 Agent Memory, 핸즈프리 음성, PIN 잠금 키즈 모드를 갖췄습니다. 한계: 클로즈드 소스이며 독립 개발자 한 명입니다.`,
               `[Loci AI](/ko/power-local-llm/loci-ai-review-offline-local-ai): 모델마다 llama.cpp 또는 MLX를 고르고, 스마트폰 온도를 관리하며, 채팅 간 메모리를 동기화합니다. 더 큰 모델을 위해 데스크톱에 연결할 수 있습니다. 한계: 클로즈드 소스이며, "비공개" 약속은 설정 후에도 앱이 오프라인을 유지하는지에 달려 있을 수 있습니다.`,
               `[On Device LLM](/ko/power-local-llm/on-device-llm-review): GGUF 가져오기와 선택적 로컬 OpenAI 호환 API를 갖춘 무료 오프라인 채팅입니다. 한계: 신생 클로즈드 소스 앱이며, Google Play 제목은 "Local LLM"이고 이름이 비슷한 iPhone 앱과는 다릅니다.`,
-              `[LocalAI: Offline AI Chat LLM](/ko/power-local-llm/localai-apexcreator-review): 선택적 프리미엄 등급, 문서 채팅, 비전, 구조화된 출력을 갖춘 llama.cpp 채팅입니다. 한계: 클로즈드 소스이며 공개 저장소를 찾지 못했습니다.`,
-              `[Chatty-mini](/ko/power-local-llm/chatty-mini-review): 인디 개발자가 만든 세로 화면 중심의 GGUF 채팅입니다. 한계: 공개 문서가 부족하고 라이선스가 확인되지 않았습니다.`,
+              `[LocalAI: Offline AI Chat LLM](/ko/power-local-llm/localai-apexcreator-review): 선택적 프리미엄 등급, 문서 채팅과 비전을 갖춘 llama.cpp 채팅입니다. 한계: 클로즈드 소스이며 공개 저장소를 찾지 못했습니다.`,
+              `[Chatty-mini](/ko/power-local-llm/chatty-mini-review): 인디 개발자가 만든 세로 화면 중심의 GGUF 채팅이며, 소스 코드는 AGPL-3.0으로 GitHub에 공개되어 있습니다. 한계: 자신의 API 키로 클라우드 AI를 사용할 수 있으므로 오프라인만 원하면 꺼 두십시오.`,
               `[Caelum](/ko/power-local-llm/caelum-review): 스마트폰에서 실행된다고 밝히는 무료 채팅 및 문서 어시스턴트로, Brave를 통한 선택적 웹 검색을 제공합니다. 한계: 2025년 8월 이후 업데이트가 없습니다. 조용한 앱 장을 참고하십시오.`,
             ],
           },
@@ -8187,7 +8171,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
               `[Kai 9000](/ko/power-local-llm/kai-9000-review): Android, iOS, 데스크톱, 웹에서 영속 메모리와 도구를 갖춘 Apache-2.0 어시스턴트입니다. 기본적으로 클라우드 제공자와 통신하며, 선택적으로 Gemma 4를 포함해 내려받은 모델을 기기에서 실행할 수 있습니다. 한계: 기본값은 클라우드이므로 의도적으로 온디바이스로 전환하십시오.`,
               `[PicoClaw](/ko/power-local-llm/picoclaw-review): Sipeed가 만든 MIT 라이선스 에이전트로, 소형 보드, Android 스마트폰, 데스크톱에서 동작하는 단일 Go 프로그램이며 설정한 모델(클라우드 제공자 또는 자신의 Ollama나 vLLM 서버)로 요청을 전달합니다. 한계: 모델은 스마트폰에 있지 않습니다.`,
               `[Aori](/ko/power-local-llm/aori-ai-personal-agent-review): 영속 메모리, 페르소나, 예약 루틴을 갖춘 데스크톱 및 Android용 무료 베타 개인 에이전트입니다. 한계: Android 앱은 연결한 제공자에 프롬프트를 보내며, 3개월 넘게 조용합니다(조용한 앱 참고).`,
-              `[Atomic Bot](/ko/power-local-llm/atomic-bot-review): 오픈소스 OpenClaw 에이전트 스택을 로컬 또는 개발사의 유료 클라우드에서 원클릭으로 패키징한 것입니다. 한계: 디렉토리는 모바일로 나열하지만 우리 리뷰에서는 개발사 사이트에 문서화된 Android 빌드를 찾지 못했으므로 계획하기 전에 확인하십시오.`,
             ],
           },
           {
@@ -8354,7 +8337,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `**디렉토리의 일부 앱은 3개월 넘게 업스트림 업데이트가 없었습니다.** 이는 프로젝트가 죽었거나 안전하지 않다는 뜻이 아니라, 앱을 기반으로 루틴을 만들기 전에 개발사 페이지, 스토어 설명, 이슈 트래커를 확인하라는 신호입니다. 날짜는 1차 출처에서 읽은 최신 릴리스 또는 마지막 실질적 커밋을 기록한 디렉토리 항목에서 가져왔습니다.`,
         ],
         snippetBlocks: [
-          { type: 'one-sentence', text: `MLC Chat, Caelum, ToolNeuron, PAIOS, Aori, Atomic Bot을 포함해 디렉토리에서 Android로 나열된 여러 앱은 작성 시점에 3개월 넘게 업스트림 업데이트가 없었습니다.` },
+          { type: 'one-sentence', text: `MLC Chat, Caelum, ToolNeuron, PAIOS, Aori를 포함해 디렉토리에서 Android로 나열된 여러 앱은 작성 시점에 3개월 넘게 업스트림 업데이트가 없었습니다.` },
           { type: 'plain-terms', text: `조용한 앱도 여전히 동작할 수 있지만, 버그나 보안 문제를 곧 고쳐 줄 사람이 없을 수 있습니다.` },
         ],
         items: [
@@ -8363,7 +8346,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           `[ToolNeuron](/ko/power-local-llm/toolneuron-review): 수개월간의 조용한 기간. 잘 맞는 앱(MIT 라이선스, 암호화 저장)이지만 최근 활동을 확인하십시오.`,
           `[PAIOS](/ko/power-local-llm/paios-review): 검토한 릴리스는 2026년 봄의 것이며 프로젝트는 스스로를 알파로 표시합니다. 자신의 스마트폰이 여전히 AICore에서 지원되는지 확인하십시오.`,
           `[Aori](/ko/power-local-llm/aori-ai-personal-agent-review): 최근 릴리스가 없는 무료 베타이며, Android 앱은 연결한 클라우드 제공자에 프롬프트를 보냅니다.`,
-          `[Atomic Bot](/ko/power-local-llm/atomic-bot-review): 최근 릴리스가 없으며 우리 리뷰에서 문서화된 Android 빌드가 없었습니다.`,
         ],
       },
       decisionPath: {
