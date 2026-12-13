@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'Apache 2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // per neuml.github.io/txtai/install/ — GPU is optional (default install includes GPU-enabled PyTorch, but a CPU-only PyTorch build is explicitly supported and CPU Docker images are recommended when no GPU is available); no fixed RAM/VRAM floor since it's model-dependent, verified 2026-09-13
-  stars: 12900,
+  stars: 13843,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['build', 'docs'],
@@ -38,7 +38,7 @@ export const app: ToolRecord = {
   // visualBuilder false — README and docs describe only programmatic APIs/embeddings database concepts, no visual builder UI.
   // multiVector confirmed via 11 supported ANN/vector index backends (faiss, hnsw, annoy, ggml, milvus, numpy, torch, turbovec, zvec, pgvector, sqlite-vec) plus custom backends: https://neuml.github.io/txtai/embeddings/configuration/ann/
   compare: { visualBuilder: false, localLlm: true, agents: true, multiVector: true, dockerDeploy: true, apiServer: true },
-  lastVerifiedDate: '2026-09-25',
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2026-12-12', // GitHub API (latest release or push, whichever is newer), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/neuml/txtai',
 }
