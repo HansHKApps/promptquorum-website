@@ -1,0 +1,319 @@
+
+## 2026-12-13 (vs origin/main)
+- **A local smart home processes every device, automation, and voice command on your own hardware — no cloud account, no vendor cloud in the control path, and core automations that keep running when the internet is down.** The stack is a local hub (Home Assistant), local protocols (Matter/Thread, Zigb
+- A local smart home is a setup where the hub, devices, automations, and voice control all run on hardware in your home rather than a manufacturer cloud. It keeps working offline, needs no subscription for core control, and does not have to send usage data to a vendor. Home Assistant is a widely used 
+- No subscription for core control and no vendor cloud in the control path
+- Many smart homes route commands through a manufacturer cloud: you tap a button, the request travels to a company server, and the server tells your device what to do. A local smart home cuts the server out. A hub in your house (usually Home Assistant) talks directly to your devices over local protoco
+- Optional: a local LLM via Ollama can run natural-language control and context-aware automations on the same box
+- **Why the distinction matters:** Local control determines privacy (the command creates no log on a vendor server), reliability (works offline), and longevity (a vendor cloud shutdown does not switch off a locally controlled device).
+- None required for core control
+- **Privacy:** Cloud devices collect usage patterns, voice recordings, and camera feeds. Local control keeps the vendor cloud out of the control path — see [smart home privacy risks](/smart-home/smart-home-privacy-risks).
+- **Local AI is now practical:** Small, capable models run on a mini PC, so a local LLM can act as the automation brain. See [running your smart home on a local LLM](/smart-home/local-llm-smart-home-complete-guide).
+- **Adoption:** Home Assistant passed two million active installations worldwide in 2025, according to the [Open Home Foundation](https://www.openhomefoundation.org/blog/the-first-of-many-our-2025-annual-report/).
+- Optional top layer. A local model turns rigid rules into natural-language control and context-aware automations, running on the same hardware with no cloud. Home Assistant\'s documentation notes that smaller local models make more mistakes, so expose only the devices the assistant needs.
+- **A local smart home trades higher upfront setup effort for no required subscriptions and long-term control.** The honest summary: you spend a weekend and one-time hardware money instead of monthly fees and vendor lock-in.
+- **Effort:** Expect a learning curve setting up Home Assistant, pairing devices, and writing your first automations. The payoff is a system that does not depend on a vendor keeping a cloud service online.
+- **Starting hardware:** [Home Assistant Green](https://www.home-assistant.io/green/) lists at $199 / €179 and the [Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/) radio at $49 / €45 (maker list prices, December 2026; USD before tax, EUR with tax). The ZBT-2 runs Zigbee or Thread, not bot
+- **Voice hardware:** speech-to-text sets the bar. [Home Assistant\'s guide](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) gives about 8 seconds per command for Whisper on a Raspberry Pi 4 and under one second on an Intel NUC. The more limited Speech-to-Phrase engine is fa
+- It takes more effort than a plug-and-play cloud setup, mainly installing Home Assistant and pairing devices. A working hub and a first automation is a realistic weekend project; you can then expand gradually. No coding is required for common setups, though YAML configuration is available for advance
+- Local processing keeps device, voice, and camera data on hardware in your home, which can support GDPR data minimisation. That alone does not make a setup compliant: check cloud integrations and any camera that films other people. See the GDPR-friendly private smart home guide for the EU buyer check
+- Home Assistant is a widely used local-first hub; openHAB and Hubitat Elevation are alternatives built around local processing. Local protocols — Zigbee, Z-Wave, and Matter over Thread — let devices work without a manufacturer cloud, but individual devices and integrations vary, so check each one bef
+- Do local smart home automations run faster than cloud ones?
+- Usually, for simple triggers: the hub sends the command over your own network, with no internet round trip and no waiting on a vendor server. It is not guaranteed. A weak radio mesh, a slow device, slow local speech-to-text or a large local model can add delay. PromptQuorum has not measured latency.
+- How do I check that a device works locally before buying it?
+- Look for Zigbee, Z-Wave or Matter support, or a Home Assistant integration whose page shows a local IoT class. Be careful with Wi-Fi devices that require a vendor account for basic functions. Matter over Thread also needs a Thread border router. After setup, block the device at your router from the 
+- Can I control a local smart home when I am away?
+- Yes, but remote access is something you add. You can use a VPN into your home network, or [Home Assistant Link](https://www.nabucasa.com/pricing/) (formerly Home Assistant Cloud), listed at $6.50 per month or $65 per year in the US before tax, and €7.50 or €75 in euros. Local control at home needs n
+- Which voice assistants process speech locally instead of in the cloud?
+- Home Assistant Assist can, using Whisper or Speech-to-Phrase for speech-to-text and Piper for replies. The [Voice Preview Edition](https://www.home-assistant.io/voice-pe/) speaker lists at $69 / €59; the processing runs on your Home Assistant machine, not inside the speaker. Not every language is su
+- It takes more effort than a cloud setup — mainly installing Home Assistant and pairing devices — but a working hub and a first automation is a realistic weekend project. No coding is required for common setups.
+- Local processing keeps device, voice, and camera data in your home, which can support GDPR data minimisation. That alone does not make a setup compliant.
+- Home Assistant is a widely used local-first hub; openHAB and Hubitat Elevation are alternatives built around local processing. Local protocols — Zigbee, Z-Wave, and Matter over Thread — let devices work without a manufacturer cloud, but individual devices and integrations vary, so check each one bef
+- Do local smart home automations run faster than cloud ones?
+- Usually, for simple triggers: the hub sends the command over your own network, with no internet round trip and no waiting on a vendor server. It is not guaranteed. A weak radio mesh, a slow device, slow local speech-to-text or a large local model can add delay. PromptQuorum has not measured latency.
+- How do I check that a device works locally before buying it?
+- Look for Zigbee, Z-Wave or Matter support, or a Home Assistant integration whose page shows a local IoT class. Be careful with Wi-Fi devices that require a vendor account for basic functions. Matter over Thread also needs a Thread border router. After setup, block the device at your router from the 
+- Can I control a local smart home when I am away?
+- Yes, but remote access is something you add. You can use a VPN into your home network, or Home Assistant Link (formerly Home Assistant Cloud), listed at $6.50 per month or $65 per year in the US before tax, and €7.50 or €75 in euros. Local control at home needs neither.
+- Which voice assistants process speech locally instead of in the cloud?
+- Home Assistant Assist can, using Whisper or Speech-to-Phrase for speech-to-text and Piper for replies. The Voice Preview Edition speaker lists at $69 / €59; the processing runs on your Home Assistant machine, not inside the speaker. Not every language is supported locally, so check yours first.
+- **يعالج المنزل الذكي المحلي كل جهاز وأتمتة وأمر صوتي على أجهزتك الخاصة — لا حساب سحابي، ولا سحابة مورِّد في مسار التحكم، وتستمر الأتمتة الأساسية حتى عند انقطاع الإنترنت.** تتألف البنية من مركز محلي (Home Assistant)، وبروتوكولات محلية (Matter/Thread، وZigbee، وZ-Wave)، وصوت محلي، واختياريًا نموذج لغو
+- المنزل الذكي المحلي هو إعداد يعمل فيه المركز والأجهزة والأتمتة والتحكم الصوتي على أجهزة في منزلك وليس في سحابة مورِّد. يستمر في العمل دون إنترنت، ولا يتطلب اشتراكًا للتحكم الأساسي، ولا يحتاج إلى إرسال بيانات استخدام إلى المورِّد. Home Assistant مركز محلي أولًا واسع الانتشار.
+- لا اشتراك للتحكم الأساسي ولا سحابة مورِّد في مسار التحكم
+- تُوجِّه كثير من المنازل الذكية الأوامر عبر سحابة مورِّد: تضغط زرًا فينتقل الطلب إلى خادم الشركة الذي يخبر جهازك بما يجب فعله. يُزيل المنزل الذكي المحلي الخادم من المعادلة. مركز في منزلك (عادةً Home Assistant) يتحدث مباشرةً إلى أجهزتك عبر البروتوكولات المحلية، لذا تستمر الأتمتة المحلية عند انقطاع الإ
+- اختياري: نموذج لغوي محلي عبر Ollama يمكنه تشغيل التحكم بلغة طبيعية والأتمتة الواعية بالسياق على نفس الجهاز
+- **لماذا يهم الفرق:** التحكم المحلي يحدد الخصوصية (لا ينشئ الأمر سجلًا على خادم المورِّد)، والموثوقية (يعمل دون إنترنت)، والعمر الافتراضي (إيقاف سحابة المورِّد لا يعطّل جهازًا يُتحكَّم فيه محليًا).
+- لا اشتراك إلزاميًا للتحكم الأساسي
+- **الخصوصية:** تجمع الأجهزة السحابية أنماط الاستخدام والتسجيلات الصوتية ومقاطع الكاميرا. التحكم المحلي يُبقي سحابة المورِّد خارج مسار التحكم — راجع [مخاطر خصوصية المنزل الذكي](/ar/smart-home/smart-home-privacy-risks).
+- **الذكاء الاصطناعي المحلي أصبح عمليًا الآن:** نماذج صغيرة قادرة تعمل على جهاز كمبيوتر مصغر، لذا يمكن لنموذج لغوي محلي أن يعمل كعقل الأتمتة. راجع [تشغيل منزلك الذكي بنموذج لغوي محلي](/ar/smart-home/local-llm-smart-home-complete-guide).
+- **الانتشار:** بحسب [Open Home Foundation](https://www.openhomefoundation.org/blog/the-first-of-many-our-2025-annual-report/)، تجاوز Home Assistant مليوني تثبيت نشط حول العالم في 2025.
+- طبقة علوية اختيارية. يحوِّل نموذج محلي القواعد الجامدة إلى تحكم بلغة طبيعية وأتمتة واعية بالسياق، يعمل على نفس الأجهزة بدون سحابة. تشير وثائق Home Assistant إلى أن النماذج المحلية الأصغر أكثر عرضة للخطأ، لذا أتح للمساعد الأجهزة الضرورية فقط.
+- **يتبادل المنزل الذكي المحلي جهد إعداد أولي أعلى مقابل عدم وجود اشتراكات إلزامية وتحكم طويل الأمد.** الملخص الصادق: تقضي عطلة نهاية أسبوع وتكلفة أجهزة لمرة واحدة بدلًا من رسوم شهرية والارتباط بالمورِّد.
+- **الجهد:** توقع منحنى تعلم لإعداد Home Assistant وإقران الأجهزة وكتابة أول أتمتة. العائد هو نظام لا يعتمد على استمرار المورِّد في تشغيل خدمة سحابية.
+- **أجهزة البداية:** السعر المعلن من الشركة لجهاز [Home Assistant Green](https://www.home-assistant.io/green/) هو 199 دولارًا، ولمحوّل الراديو [Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/) هو 49 دولارًا (بالدولار قبل الضريبة، ديسمبر 2026، وقد يختلف السعر في بلدك). يعمل ZBT-2 بشبكة Zigb
+- **أجهزة الصوت:** التعرف على الكلام هو ما يحدد القدرة المطلوبة. يذكر [دليل Home Assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) نحو 8 ثوانٍ لكل أمر مع Whisper على Raspberry Pi 4 وأقل من ثانية على Intel NUC. أما Speech-to-Phrase الأكثر محدودية فسريع حتى على Pi 4.
+- يستغرق جهدًا أكثر من الإعداد السحابي plug-and-play، بشكل رئيسي تثبيت Home Assistant وإقران الأجهزة. تشغيل مركز وأول أتمتة هدف واقعي لعطلة نهاية أسبوع، ثم يمكنك التوسع تدريجيًا. لا يلزم برمجة للإعدادات الشائعة، وإن كان إعداد YAML متاحًا للأتمتة المتقدمة.
+- المعالجة المحلية تحتفظ ببيانات الأجهزة والصوت والكاميرا على أجهزة في منزلك، مما قد يساعد في تقليل البيانات وفق GDPR. هذا وحده لا يجعل الإعداد متوافقًا: راجع التكاملات السحابية وأي كاميرا تصوّر أشخاصًا آخرين. راجع دليل المنزل الذكي الخاص المتوافق مع GDPR لقائمة التحقق للمشترين في الاتحاد الأوروبي.
+- Home Assistant محور محلي أولًا واسع الانتشار، وتُعدّ openHAB وHubitat Elevation بديلين مصمَّمين حول المعالجة المحلية. وتتيح البروتوكولات المحلية — Zigbee وZ-Wave وMatter عبر Thread — عمل الأجهزة دون سحابة المصنّع، لكن الأجهزة والتكاملات تختلف، لذا تحقّق من كل منها قبل الشراء.
+- هل الأتمتة المحلية أسرع من السحابية؟
+- في المشغّلات البسيطة غالبًا نعم: يرسل المركز الأمر عبر شبكتك دون رحلة عبر الإنترنت أو انتظار خادم المورِّد. لكن ذلك غير مضمون؛ فضعف الشبكة اللاسلكية أو بطء الجهاز أو بطء التعرف المحلي على الكلام أو كبر النموذج قد يضيف تأخيرًا. لم تقِس PromptQuorum زمن الاستجابة.
+- كيف أتحقق قبل الشراء من أن الجهاز يعمل محليًا؟
+- ابحث عن دعم Zigbee أو Z-Wave أو Matter، أو تكامل في Home Assistant تُظهر صفحته فئة IoT محلية. احذر أجهزة Wi-Fi التي تشترط حساب المورِّد للوظائف الأساسية. ويحتاج Matter over Thread أيضًا إلى موجّه حدودي Thread. بعد الإعداد احجب وصول الجهاز إلى الإنترنت من الموجّه واختبره.
+- هل يمكنني التحكم في المنزل الذكي المحلي وأنا خارجه؟
+- نعم، لكن الوصول عن بُعد يُضاف بشكل منفصل: عبر VPN إلى شبكتك أو عبر [Home Assistant Link](https://www.nabucasa.com/pricing/) (سابقًا Home Assistant Cloud) بسعر معلن في الولايات المتحدة 6.50 دولارات شهريًا أو 65 دولارًا سنويًا قبل الضريبة. ولا يحتاج التحكم المحلي داخل المنزل إلى أي منهما.
+- ما المساعدات الصوتية التي تعالج الكلام محليًا بدل السحابة؟
+- يستطيع ذلك Home Assistant Assist باستخدام Whisper أو Speech-to-Phrase للتعرف على الكلام وPiper للرد. والسعر المعلن لمكبر الصوت [Voice Preview Edition](https://www.home-assistant.io/voice-pe/) هو 69 دولارًا، وتجري المعالجة على جهاز Home Assistant لا داخل المكبر. ليست كل اللغات مدعومة محليًا، فتحقق من
+- يستغرق جهدًا أكثر من الإعداد السحابي — بشكل رئيسي تثبيت Home Assistant وإقران الأجهزة — لكن تشغيل مركز وأول أتمتة هدف واقعي لعطلة نهاية أسبوع. لا برمجة مطلوبة للإعدادات الشائعة.
+- المعالجة المحلية تحتفظ ببيانات الأجهزة والصوت والكاميرا في منزلك، مما قد يساعد في تقليل البيانات وفق GDPR، لكنه وحده لا يضمن التوافق.
+- Home Assistant محور محلي أولًا واسع الانتشار، وتُعدّ openHAB وHubitat Elevation بديلين مصمَّمين حول المعالجة المحلية. وتتيح البروتوكولات المحلية — Zigbee وZ-Wave وMatter عبر Thread — عمل الأجهزة دون سحابة المصنّع، لكن الأجهزة والتكاملات تختلف، لذا تحقّق من كل منها قبل الشراء.
+- هل الأتمتة المحلية أسرع من السحابية؟
+- في المشغّلات البسيطة غالبًا نعم: يرسل المركز الأمر عبر شبكتك دون رحلة عبر الإنترنت أو انتظار خادم المورِّد. لكن ذلك غير مضمون؛ فضعف الشبكة اللاسلكية أو بطء الجهاز أو بطء التعرف المحلي على الكلام أو كبر النموذج قد يضيف تأخيرًا. لم تقِس PromptQuorum زمن الاستجابة.
+- كيف أتحقق قبل الشراء من أن الجهاز يعمل محليًا؟
+- ابحث عن دعم Zigbee أو Z-Wave أو Matter، أو تكامل في Home Assistant تُظهر صفحته فئة IoT محلية. احذر أجهزة Wi-Fi التي تشترط حساب المورِّد للوظائف الأساسية. ويحتاج Matter over Thread أيضًا إلى موجّه حدودي Thread. بعد الإعداد احجب وصول الجهاز إلى الإنترنت من الموجّه واختبره.
+- هل يمكنني التحكم في المنزل الذكي المحلي وأنا خارجه؟
+- نعم، لكن الوصول عن بُعد يُضاف بشكل منفصل: عبر VPN إلى شبكتك أو عبر Home Assistant Link (سابقًا Home Assistant Cloud) بسعر معلن في الولايات المتحدة 6.50 دولارات شهريًا أو 65 دولارًا سنويًا قبل الضريبة. ولا يحتاج التحكم المحلي داخل المنزل إلى أي منهما.
+- ما المساعدات الصوتية التي تعالج الكلام محليًا بدل السحابة؟
+- يستطيع ذلك Home Assistant Assist باستخدام Whisper أو Speech-to-Phrase للتعرف على الكلام وPiper للرد. والسعر المعلن لمكبر الصوت Voice Preview Edition هو 69 دولارًا، وتجري المعالجة على جهاز Home Assistant لا داخل المكبر. ليست كل اللغات مدعومة محليًا، فتحقق من لغتك أولًا.
+- **Ein lokales Smart Home verarbeitet jedes Gerät, jede Automatisierung und jeden Sprachbefehl auf Ihrer eigenen Hardware – kein Cloud-Konto, keine Hersteller-Cloud im Steuerweg, und zentrale Automatisierungen laufen auch bei Internetausfall weiter.** Der Stack besteht aus einem lokalen Hub (Home Ass
+- Ein lokales Smart Home ist eine Konfiguration, bei der Hub, Geräte, Automatisierungen und Sprachsteuerung auf Hardware bei Ihnen zu Hause laufen statt in einer Hersteller-Cloud. Es funktioniert offline, braucht für die Kernsteuerung kein Abonnement und muss keine Nutzungsdaten an einen Hersteller se
+- Kein Abo für die Kernsteuerung und keine Hersteller-Cloud im Steuerweg
+- Viele Smart Homes leiten Befehle über eine Hersteller-Cloud: Sie tippen auf einen Schalter, die Anfrage geht an einen Firmenserver, und der Server steuert Ihr Gerät. Ein lokales Smart Home schaltet den Server aus. Ein Hub bei Ihnen zu Hause (meist Home Assistant) spricht direkt mit Ihren Geräten übe
+- Optional: Ein lokales LLM via Ollama steuert natürlichsprachlich und führt kontextbewusste Automatisierungen auf derselben Hardware aus
+- **Warum das wichtig ist:** Lokale Steuerung bestimmt Datenschutz (der Befehl erzeugt kein Protokoll auf einem Hersteller-Server), Zuverlässigkeit (offline-fähig) und Langlebigkeit (eine Cloud-Abschaltung legt ein lokal gesteuertes Gerät nicht still).
+- Keine nötig für die Kernsteuerung
+- **Datenschutz:** Cloud-Geräte sammeln Nutzungsmuster, Sprachaufnahmen und Kamerafeeds. Lokale Steuerung hält die Hersteller-Cloud aus dem Steuerweg heraus – siehe [Smart-Home-Datenschutzrisiken](/de/smart-home/smart-home-privacy-risks).
+- **Lokale KI ist jetzt praxistauglich:** Kleine, leistungsfähige Modelle laufen auf einem Mini-PC, sodass ein lokales LLM als Automatisierungs-Gehirn dienen kann. Siehe [Ihr Smart Home mit einem lokalen LLM betreiben](/de/smart-home/local-llm-smart-home-complete-guide).
+- **Verbreitung:** Laut der [Open Home Foundation](https://www.openhomefoundation.org/blog/the-first-of-many-our-2025-annual-report/) hat Home Assistant 2025 weltweit mehr als zwei Millionen aktive Installationen erreicht.
+- Optionale oberste Schicht. Ein lokales Modell macht aus starren Regeln natürlichsprachliche Steuerung und kontextbewusste Automatisierungen, auf derselben Hardware und ohne Cloud. Laut Dokumentation von Home Assistant machen kleinere lokale Modelle mehr Fehler; geben Sie deshalb nur die nötigen Gerä
+- **Ein lokales Smart Home tauscht höheren Einrichtungsaufwand gegen den Verzicht auf Pflicht-Abos und gegen langfristige Kontrolle.** Ehrlich zusammengefasst: Sie investieren ein Wochenende und einmalige Hardwarekosten statt monatlicher Gebühren und Hersteller-Bindung.
+- **Aufwand:** Erwarten Sie eine Lernkurve beim Einrichten von Home Assistant, beim Koppeln von Geräten und beim Schreiben Ihrer ersten Automatisierungen. Der Lohn ist ein System, das nicht davon abhängt, dass ein Hersteller einen Cloud-Dienst weiterbetreibt.
+- **Einstiegs-Hardware:** [Home Assistant Green](https://www.home-assistant.io/green/) kostet laut Hersteller 179 €, der Funkadapter [Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/) 45 € (Listenpreise inkl. Steuer, Dezember 2026). Der ZBT-2 betreibt Zigbee oder Thread, nicht beides gleich
+- **Sprach-Hardware:** Die Spracherkennung setzt die Messlatte. Die [Anleitung von Home Assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) nennt für Whisper etwa 8 Sekunden pro Befehl auf einem Raspberry Pi 4 und unter einer Sekunde auf einem Intel NUC. Das eingeschr
+- Es erfordert mehr Aufwand als eine Plug-and-Play-Cloud-Lösung, vor allem die Installation von Home Assistant und das Koppeln von Geräten. Ein funktionierender Hub und eine erste Automatisierung sind ein realistisches Wochenendprojekt; danach erweitern Sie schrittweise. Für übliche Einrichtungen ist 
+- Lokale Verarbeitung hält Geräte-, Sprach- und Kameradaten auf Hardware bei Ihnen zu Hause, was die Datenminimierung im Sinne der DSGVO unterstützen kann. Allein das macht ein Setup nicht konform: Prüfen Sie Cloud-Integrationen und jede Kamera, die andere Personen filmt. Siehe den Leitfaden zum DSGVO
+- Home Assistant ist ein weit verbreiteter Local-First-Hub; openHAB und Hubitat Elevation sind Alternativen, die auf lokale Verarbeitung ausgelegt sind. Lokale Protokolle – Zigbee, Z-Wave und Matter über Thread – lassen Geräte ohne Hersteller-Cloud arbeiten, einzelne Geräte und Integrationen untersche
+- Laufen lokale Smart-Home-Automatisierungen schneller als Cloud-Automatisierungen?
+- Bei einfachen Auslösern meist ja: Der Hub sendet den Befehl über Ihr eigenes Netzwerk, ohne Internet-Umweg und ohne Warten auf einen Hersteller-Server. Garantiert ist das nicht. Ein schwaches Funk-Mesh, ein träges Gerät, langsame lokale Spracherkennung oder ein großes lokales Modell können verzögern
+- Wie prüfe ich vor dem Kauf, ob ein Gerät lokal funktioniert?
+- Achten Sie auf Zigbee, Z-Wave oder Matter oder auf eine Home-Assistant-Integration, deren Seite eine lokale IoT-Klasse ausweist. Vorsicht bei WLAN-Geräten, die für Grundfunktionen ein Herstellerkonto verlangen. Matter über Thread braucht zusätzlich einen Thread Border Router. Sperren Sie nach der Ei
+- Kann ich ein lokales Smart Home auch von unterwegs steuern?
+- Ja, den Fernzugriff richten Sie zusätzlich ein: per VPN in Ihr Heimnetz oder mit [Home Assistant Link](https://www.nabucasa.com/pricing/) (früher Home Assistant Cloud) für 7,50 € pro Monat oder 75 € pro Jahr. Für die lokale Steuerung zu Hause brauchen Sie beides nicht.
+- Welche Sprachassistenten verarbeiten Befehle lokal statt in der Cloud?
+- Home Assistant Assist kann das: mit Whisper oder Speech-to-Phrase für die Spracherkennung und Piper für die Antworten. Der Lautsprecher [Voice Preview Edition](https://www.home-assistant.io/voice-pe/) kostet laut Hersteller 59 €; die Verarbeitung läuft auf Ihrem Home-Assistant-Rechner, nicht im Laut
+- Es erfordert mehr Aufwand als eine Cloud-Lösung – vor allem die Installation von Home Assistant und das Koppeln von Geräten –, aber ein funktionierender Hub und eine erste Automatisierung sind ein realistisches Wochenendprojekt. Für übliche Einrichtungen ist kein Programmieren nötig.
+- Lokale Verarbeitung hält Geräte-, Sprach- und Kameradaten in Ihrem Zuhause, was die Datenminimierung im Sinne der DSGVO unterstützen kann. Allein das macht ein Setup nicht konform.
+- Home Assistant ist ein weit verbreiteter Local-First-Hub; openHAB und Hubitat Elevation sind Alternativen, die auf lokale Verarbeitung ausgelegt sind. Lokale Protokolle – Zigbee, Z-Wave und Matter über Thread – lassen Geräte ohne Hersteller-Cloud arbeiten, einzelne Geräte und Integrationen untersche
+- Laufen lokale Smart-Home-Automatisierungen schneller als Cloud-Automatisierungen?
+- Bei einfachen Auslösern meist ja: Der Hub sendet den Befehl über Ihr eigenes Netzwerk, ohne Internet-Umweg und ohne Warten auf einen Hersteller-Server. Garantiert ist das nicht. Ein schwaches Funk-Mesh, ein träges Gerät, langsame lokale Spracherkennung oder ein großes lokales Modell können verzögern
+- Wie prüfe ich vor dem Kauf, ob ein Gerät lokal funktioniert?
+- Achten Sie auf Zigbee, Z-Wave oder Matter oder auf eine Home-Assistant-Integration, deren Seite eine lokale IoT-Klasse ausweist. Vorsicht bei WLAN-Geräten, die für Grundfunktionen ein Herstellerkonto verlangen. Matter über Thread braucht zusätzlich einen Thread Border Router. Sperren Sie nach der Ei
+- Kann ich ein lokales Smart Home auch von unterwegs steuern?
+- Ja, den Fernzugriff richten Sie zusätzlich ein: per VPN in Ihr Heimnetz oder mit Home Assistant Link (früher Home Assistant Cloud) für 7,50 € pro Monat oder 75 € pro Jahr. Für die lokale Steuerung zu Hause brauchen Sie beides nicht.
+- Welche Sprachassistenten verarbeiten Befehle lokal statt in der Cloud?
+- Home Assistant Assist kann das: mit Whisper oder Speech-to-Phrase für die Spracherkennung und Piper für die Antworten. Der Lautsprecher Voice Preview Edition kostet laut Hersteller 59 €; die Verarbeitung läuft auf Ihrem Home-Assistant-Rechner, nicht im Lautsprecher. Nicht jede Sprache wird lokal unt
+- **Un smart home local procesa cada dispositivo, automatización y comando de voz en tu propio hardware: sin cuenta en la nube, sin nube del fabricante en la ruta de control y con automatizaciones básicas que siguen funcionando aunque se caiga internet.** La arquitectura es un hub local (Home Assistan
+- Un smart home local es una configuración donde el hub, los dispositivos, las automatizaciones y el control por voz corren en hardware de tu casa en lugar de en la nube de un fabricante. Funciona sin conexión, no requiere suscripción para el control básico y no necesita enviar datos de uso a un fabri
+- Sin suscripción para el control básico ni nube del fabricante en la ruta de control
+- Muchos smart homes envían los comandos a través de la nube de un fabricante: tocas un botón, la petición viaja a un servidor de la empresa y el servidor le dice a tu dispositivo qué hacer. Un smart home local elimina el servidor. Un hub en tu casa (normalmente Home Assistant) habla directamente con 
+- Opcional: un LLM local vía Ollama puede ejecutar control en lenguaje natural y automatizaciones contextuales en el mismo equipo
+- **Por qué importa la distinción:** el control local determina la privacidad (la orden no genera registros en un servidor del fabricante), la fiabilidad (funciona sin conexión) y la longevidad (el cierre de una nube no puede inutilizar el dispositivo).
+- Ninguna obligatoria para el control básico
+- **Privacidad:** los dispositivos en la nube recopilan patrones de uso, grabaciones de voz y vídeo de cámaras. El control local deja la nube del fabricante fuera de la ruta de control: consulta [riesgos de privacidad en el smart home](/es/smart-home/smart-home-privacy-risks).
+- **La IA local ya es práctica:** modelos pequeños y capaces corren en un mini PC, así que un LLM local puede actuar como cerebro de automatización. Consulta [ejecutar tu smart home con un LLM local](/es/smart-home/local-llm-smart-home-complete-guide).
+- **Adopción:** según la [Open Home Foundation](https://www.openhomefoundation.org/blog/the-first-of-many-our-2025-annual-report/), Home Assistant superó en 2025 los dos millones de instalaciones activas en todo el mundo.
+- Capa superior opcional. Un modelo local convierte reglas rígidas en control en lenguaje natural y automatizaciones contextuales, en el mismo equipo y sin nube. La documentación de Home Assistant advierte que los modelos locales pequeños cometen más errores, así que expón solo los dispositivos necesa
+- **Un smart home local cambia más esfuerzo inicial de configuración a cambio de no tener suscripciones obligatorias y de control a largo plazo.** El resumen honesto: inviertes un fin de semana y un coste único de hardware en lugar de cuotas mensuales y dependencia del fabricante.
+- **Esfuerzo:** espera una curva de aprendizaje al configurar Home Assistant, emparejar dispositivos y escribir tus primeras automatizaciones. La recompensa es un sistema que no depende de que un fabricante mantenga activo un servicio en la nube.
+- **Hardware inicial:** [Home Assistant Green](https://www.home-assistant.io/green/) tiene un precio de lista de 179 € y la radio [Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/) de 45 € (con impuestos, diciembre de 2026). El ZBT-2 usa Zigbee o Thread, no ambos a la vez.
+- **Hardware para voz:** el reconocimiento de voz marca el listón. La [guía de Home Assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) indica unos 8 segundos por orden con Whisper en una Raspberry Pi 4 y menos de un segundo en un Intel NUC. El motor Speech-to-Phrase,
+- Requiere más esfuerzo que una configuración en la nube de tipo plug-and-play, sobre todo instalar Home Assistant y emparejar dispositivos. Tener un hub funcionando y una primera automatización es un proyecto realista para un fin de semana; luego puedes ampliar poco a poco. No hace falta programar pa
+- El procesamiento local mantiene los datos de dispositivos, voz y cámara en hardware de tu casa, lo que puede ayudar a la minimización de datos del RGPD. Eso por sí solo no garantiza el cumplimiento: revisa las integraciones en la nube y las cámaras que graben a otras personas. Consulta la guía del s
+- Home Assistant es un hub local-first muy extendido; openHAB y Hubitat Elevation son alternativas diseñadas en torno al procesamiento local. Los protocolos locales (Zigbee, Z-Wave y Matter sobre Thread) permiten que los dispositivos funcionen sin la nube del fabricante, pero los dispositivos y las in
+- ¿Las automatizaciones locales son más rápidas que las de la nube?
+- En disparadores sencillos, normalmente sí: el hub envía la orden por tu propia red, sin viaje por internet ni espera a un servidor del fabricante. No está garantizado. Una red de radio débil, un dispositivo lento, un reconocimiento de voz local lento o un modelo grande pueden añadir retraso. PromptQ
+- ¿Cómo compruebo antes de comprar que un dispositivo funciona en local?
+- Busca Zigbee, Z-Wave o Matter, o una integración de Home Assistant cuya página indique una clase IoT local. Cuidado con los dispositivos Wi-Fi que exigen cuenta del fabricante para funciones básicas. Matter sobre Thread necesita además un Thread Border Router. Tras instalarlo, bloquea su acceso a in
+- ¿Puedo controlar un smart home local cuando estoy fuera?
+- Sí, pero el acceso remoto se añade aparte: con una VPN a tu red o con [Home Assistant Link](https://www.nabucasa.com/pricing/) (antes Home Assistant Cloud), a 7,50 € al mes o 75 € al año. El control local en casa no necesita ninguna de las dos cosas.
+- ¿Qué asistentes de voz procesan la voz en local en vez de en la nube?
+- Home Assistant Assist puede hacerlo, con Whisper o Speech-to-Phrase para reconocer la voz y Piper para responder. El altavoz [Voice Preview Edition](https://www.home-assistant.io/voice-pe/) tiene un precio de lista de 59 €; el procesamiento ocurre en tu equipo con Home Assistant, no en el altavoz. N
+- Requiere más esfuerzo que una configuración en la nube —sobre todo instalar Home Assistant y emparejar dispositivos—, pero tener un hub y una primera automatización es un proyecto realista para un fin de semana. No hace falta programar para configuraciones habituales.
+- El procesamiento local mantiene los datos de dispositivos, voz y cámara en tu casa, lo que puede ayudar a la minimización de datos del RGPD. Eso por sí solo no garantiza el cumplimiento.
+- Home Assistant es un hub local-first muy extendido; openHAB y Hubitat Elevation son alternativas diseñadas en torno al procesamiento local. Los protocolos locales (Zigbee, Z-Wave y Matter sobre Thread) permiten que los dispositivos funcionen sin la nube del fabricante, pero los dispositivos y las in
+- ¿Las automatizaciones locales son más rápidas que las de la nube?
+- En disparadores sencillos, normalmente sí: el hub envía la orden por tu propia red, sin viaje por internet ni espera a un servidor del fabricante. No está garantizado. Una red de radio débil, un dispositivo lento, un reconocimiento de voz local lento o un modelo grande pueden añadir retraso. PromptQ
+- ¿Cómo compruebo antes de comprar que un dispositivo funciona en local?
+- Busca Zigbee, Z-Wave o Matter, o una integración de Home Assistant cuya página indique una clase IoT local. Cuidado con los dispositivos Wi-Fi que exigen cuenta del fabricante para funciones básicas. Matter sobre Thread necesita además un Thread Border Router. Tras instalarlo, bloquea su acceso a in
+- ¿Puedo controlar un smart home local cuando estoy fuera?
+- Sí, pero el acceso remoto se añade aparte: con una VPN a tu red o con Home Assistant Link (antes Home Assistant Cloud), a 7,50 € al mes o 75 € al año. El control local en casa no necesita ninguna de las dos cosas.
+- ¿Qué asistentes de voz procesan la voz en local en vez de en la nube?
+- Home Assistant Assist puede hacerlo, con Whisper o Speech-to-Phrase para reconocer la voz y Piper para responder. El altavoz Voice Preview Edition tiene un precio de lista de 59 €; el procesamiento ocurre en tu equipo con Home Assistant, no en el altavoz. No todos los idiomas funcionan en local: com
+- **로컬 스마트 홈은 모든 기기, 자동화, 음성 명령을 직접 소유한 하드웨어에서 처리합니다. 클라우드 계정 없음, 제어 경로에 제조사 클라우드 없음, 인터넷이 끊겨도 핵심 자동화는 계속 동작합니다.** 아키텍처는 로컬 허브(Home Assistant), 로컬 프로토콜(Matter/Thread, Zigbee, Z-Wave), 로컬 음성, 그리고 선택 사항인 자동화 두뇌로서의 로컬 LLM입니다.
+- 로컬 스마트 홈은 허브, 기기, 자동화, 음성 제어가 제조사 클라우드가 아닌 집의 하드웨어에서 실행되는 구성입니다. 오프라인으로 동작하고, 핵심 제어에는 구독이 필요 없고 사용 데이터를 제조사에 보낼 필요도 없습니다. Home Assistant는 널리 쓰이는 로컬 퍼스트 허브입니다.
+- 핵심 제어에 구독 없음, 제어 경로에 제조사 클라우드 없음
+- 많은 스마트 홈은 제조사 클라우드를 통해 명령을 전송합니다. 버튼을 누르면 요청이 회사 서버로 이동하고, 서버가 기기에 명령을 내립니다. 로컬 스마트 홈은 서버를 제거합니다. 집의 허브(일반적으로 Home Assistant)가 로컬 프로토콜로 기기에 직접 통신하므로 인터넷이 끊겨도 로컬 자동화가 계속 동작하며 로컬 제어는 제조사에 사용 데이터를 보내지 않습니다.
+- 선택 사항: Ollama의 로컬 LLM이 자연어 제어와 문맥 인식 자동화를 동일한 기기에서 실행할 수 있습니다
+- **구분이 중요한 이유:** 로컬 제어는 프라이버시(명령 기록이 제조사 서버에 남지 않음), 안정성(오프라인으로 동작), 지속성(클라우드 서비스가 종료되어도 로컬 제어 기기는 멈추지 않음)을 결정합니다.
+- **프라이버시:** 클라우드 기기는 사용 패턴, 음성 녹음, 카메라 영상을 수집합니다. 로컬 제어는 제조사 클라우드를 제어 경로에서 배제합니다. [스마트 홈 프라이버시 위험](/ko/smart-home/smart-home-privacy-risks)을 참조하십시오.
+- **로컬 AI가 이제 실용적입니다:** 소형 모델이 미니 PC에서 실행되어 로컬 LLM이 자동화 두뇌 역할을 할 수 있습니다. [로컬 LLM으로 스마트 홈 운영하기](/ko/smart-home/local-llm-smart-home-complete-guide)를 참조하십시오.
+- **보급 현황:** [Open Home Foundation](https://www.openhomefoundation.org/blog/the-first-of-many-our-2025-annual-report/)에 따르면 Home Assistant는 2025년 전 세계 활성 설치 수가 200만을 넘었습니다.
+- 선택적인 상위 계층입니다. 로컬 모델이 경직된 규칙을 자연어 제어와 문맥 인식 자동화로 변환하며 동일한 기기에서 클라우드 없이 실행됩니다. Home Assistant 문서는 작은 로컬 모델일수록 실수가 많다고 안내하므로 필요한 기기만 노출하십시오.
+- **로컬 스마트 홈은 더 많은 초기 설정 노력을 필수 구독 없음과 장기 제어권으로 교환합니다.** 솔직한 요약: 월정액과 제조사 의존성 대신 일회 하드웨어 비용과 주말 한 번의 시간을 투자합니다.
+- **노력:** Home Assistant 설정, 기기 페어링, 첫 자동화 작성에 학습 곡선이 있습니다. 보상은 제조사가 클라우드 서비스를 유지하는지에 의존하지 않는 시스템입니다.
+- **시작 하드웨어:** [Home Assistant Green](https://www.home-assistant.io/green/)의 제조사 권장가는 199달러, 무선 어댑터 [Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/)는 49달러입니다(미화, 세금 별도, 2026년 12월 기준이며 국내 판매가는 다를 수 있음). ZBT-2는 Zigbee와 Thread 중 하나만 구동합니다.
+- **음성 하드웨어:** 음성 인식이 필요한 성능을 좌우합니다. [Home Assistant 안내](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)에 따르면 Whisper는 Raspberry Pi 4에서 명령당 약 8초, Intel NUC에서는 1초 미만이 걸립니다. 기능이 제한적인 Speech-to-Phrase는 Pi 4에서도 빠릅니다.
+- 플러그앤플레이 방식의 클라우드 설정보다 더 많은 노력이 필요합니다. 특히 Home Assistant 설치와 기기 페어링이 그렇습니다. 허브를 동작시키고 첫 자동화를 만드는 것은 주말에 해볼 만한 현실적인 목표이며, 이후 점차 확장하면 됩니다. 일반적인 설정에는 프로그래밍이 필요 없지만 고급 자동화를 위한 YAML을 사용할 수 있습니다.
+- 로컬 처리는 기기, 음성, 카메라 데이터를 집의 하드웨어에 유지하여 GDPR 데이터 최소화에 도움이 될 수 있습니다. 다만 그것만으로 준수가 되지는 않으므로 클라우드 연동과 타인을 촬영하는 카메라를 확인하십시오. EU 체크리스트는 GDPR 준수 프라이빗 스마트 홈 가이드를 참조하십시오.
+- Home Assistant는 널리 쓰이는 로컬 퍼스트 허브이며, openHAB과 Hubitat Elevation은 로컬 처리를 중심으로 설계된 대안입니다. Zigbee, Z-Wave, Thread 기반 Matter 같은 로컬 프로토콜은 제조사 클라우드 없이 기기가 동작하게 해 주지만, 기기와 연동마다 차이가 있으므로 구매 전에 하나씩 확인하세요.
+- 단순한 트리거는 대체로 그렇습니다. 허브가 집 안 네트워크로 명령을 보내므로 인터넷 왕복이나 제조사 서버 대기가 없습니다. 다만 보장되지는 않습니다. 약한 무선 메시, 느린 기기, 느린 로컬 음성 인식, 큰 로컬 모델은 지연을 만들 수 있습니다. PromptQuorum은 지연 시간을 측정하지 않았습니다.
+- 구매 전에 기기가 로컬로 동작하는지 어떻게 확인합니까?
+- Zigbee, Z-Wave, Matter 지원 여부나 Home Assistant 통합 페이지의 로컬 IoT 클래스를 확인하십시오. 기본 기능에 제조사 계정을 요구하는 Wi-Fi 기기는 주의해야 합니다. Matter over Thread에는 Thread 보더 라우터도 필요합니다. 설치 후 공유기에서 해당 기기의 인터넷을 차단하고 시험하십시오.
+- 외출 중에도 로컬 스마트 홈을 제어할 수 있습니까?
+- 가능하지만 원격 접속은 따로 추가해야 합니다. 집 네트워크에 VPN으로 접속하거나 [Home Assistant Link](https://www.nabucasa.com/pricing/)(구 Home Assistant Cloud)를 사용합니다. 미국 가격은 세금 별도로 월 6.50달러 또는 연 65달러입니다. 집 안에서의 로컬 제어에는 둘 다 필요 없습니다.
+- 클라우드 대신 로컬에서 음성을 처리하는 음성 비서가 있습니까?
+- Home Assistant Assist가 가능합니다. 음성 인식에는 Whisper나 Speech-to-Phrase를, 응답에는 Piper를 씁니다. [Voice Preview Edition](https://www.home-assistant.io/voice-pe/) 스피커의 제조사 권장가는 69달러이며, 처리는 스피커가 아니라 Home Assistant를 실행하는 기기에서 이뤄집니다. 모든 언어가 로컬을 지원하지는 않으니 먼저 확인하십시오.
+- 클라우드 설정보다 더 많은 노력이 필요하며 특히 Home Assistant 설치와 기기 페어링이 그렇습니다. 허브를 동작시키는 것은 주말에 해볼 만한 목표입니다. 일반적인 설정에는 프로그래밍이 필요 없습니다.
+- 로컬 처리는 기기, 음성, 카메라 데이터를 집에 유지하여 GDPR 데이터 최소화에 도움이 될 수 있지만 그것만으로 준수가 되지는 않습니다.
+- Home Assistant는 널리 쓰이는 로컬 퍼스트 허브이며, openHAB과 Hubitat Elevation은 로컬 처리를 중심으로 설계된 대안입니다. Zigbee, Z-Wave, Thread 기반 Matter 같은 로컬 프로토콜은 제조사 클라우드 없이 기기가 동작하게 해 주지만, 기기와 연동마다 차이가 있으므로 구매 전에 하나씩 확인하세요.
+- 단순한 트리거는 대체로 그렇습니다. 허브가 집 안 네트워크로 명령을 보내므로 인터넷 왕복이나 제조사 서버 대기가 없습니다. 다만 보장되지는 않습니다. 약한 무선 메시, 느린 기기, 느린 로컬 음성 인식, 큰 로컬 모델은 지연을 만들 수 있습니다. PromptQuorum은 지연 시간을 측정하지 않았습니다.
+- 구매 전에 기기가 로컬로 동작하는지 어떻게 확인합니까?
+- Zigbee, Z-Wave, Matter 지원 여부나 Home Assistant 통합 페이지의 로컬 IoT 클래스를 확인하십시오. 기본 기능에 제조사 계정을 요구하는 Wi-Fi 기기는 주의해야 합니다. Matter over Thread에는 Thread 보더 라우터도 필요합니다. 설치 후 공유기에서 해당 기기의 인터넷을 차단하고 시험하십시오.
+- 외출 중에도 로컬 스마트 홈을 제어할 수 있습니까?
+- 가능하지만 원격 접속은 따로 추가해야 합니다. 집 네트워크에 VPN으로 접속하거나 Home Assistant Link(구 Home Assistant Cloud)를 사용합니다. 미국 가격은 세금 별도로 월 6.50달러 또는 연 65달러입니다. 집 안에서의 로컬 제어에는 둘 다 필요 없습니다.
+- 클라우드 대신 로컬에서 음성을 처리하는 음성 비서가 있습니까?
+- Home Assistant Assist가 가능합니다. 음성 인식에는 Whisper나 Speech-to-Phrase를, 응답에는 Piper를 씁니다. Voice Preview Edition 스피커의 제조사 권장가는 69달러이며, 처리는 스피커가 아니라 Home Assistant를 실행하는 기기에서 이뤄집니다. 모든 언어가 로컬을 지원하지는 않으니 먼저 확인하십시오.
+- **Une maison connectée locale traite chaque appareil, automatisation et commande vocale sur votre propre matériel : aucun compte cloud, aucun cloud fabricant dans le chemin de commande, et des automatisations essentielles qui continuent même en cas de coupure internet.** L\'architecture : un hub loc
+- Une maison connectée locale est une configuration où le hub, les appareils, les automatisations et la commande vocale tournent sur du matériel chez vous plutôt que dans le cloud d\'un fabricant. Elle fonctionne hors ligne, ne demande aucun abonnement pour les commandes de base et n\'a pas besoin d\'
+- Aucun abonnement pour les commandes de base, aucun cloud fabricant dans la commande
+- De nombreuses maisons connectées font passer les commandes par le cloud d\'un fabricant : vous appuyez sur un bouton, la requête voyage vers un serveur de l\'entreprise, et le serveur indique à votre appareil quoi faire. Une maison connectée locale supprime le serveur. Un hub chez vous (généralement
+- En option : un LLM local via Ollama peut assurer la commande en langage naturel et des automatisations contextuelles sur la même machine
+- **Pourquoi la distinction compte :** le contrôle local détermine la confidentialité (la commande ne crée aucun journal sur un serveur du fabricant), la fiabilité (fonctionne hors ligne) et la longevité (la fermeture d\'un cloud ne peut pas rendre l\'appareil inutilisable).
+- Aucun obligatoire pour les commandes de base
+- **Confidentialité :** les appareils cloud collectent des habitudes d\'usage, des enregistrements vocaux et des flux de caméra. Le contrôle local tient le cloud du fabricant hors du chemin de commande : voir [risques de confidentialité de la maison connectée](/fr/smart-home/smart-home-privacy-risks).
+- **L\'IA locale est désormais pratique :** des modèles petits et capables tournent sur un mini-PC, donc un LLM local peut servir de cerveau d\'automatisation. Voir [faire tourner votre maison connectée sur un LLM local](/fr/smart-home/local-llm-smart-home-complete-guide).
+- **Adoption :** selon l\'[Open Home Foundation](https://www.openhomefoundation.org/blog/the-first-of-many-our-2025-annual-report/), Home Assistant a dépassé en 2025 les deux millions d\'installations actives dans le monde.
+- Couche supérieure optionnelle. Un modèle local transforme des règles rigides en commande en langage naturel et en automatisations contextuelles, sur le même matériel et sans cloud. La documentation de Home Assistant signale que les petits modèles locaux font plus d\'erreurs : n\'exposez que les appa
+- **Une maison connectée locale échange plus d\'effort de configuration au départ contre l\'absence d\'abonnement obligatoire et un contrôle durable.** Le résumé honnête : vous investissez un week-end et un coût matériel unique au lieu de frais mensuels et d\'une dépendance au fabricant.
+- **Effort :** attendez-vous à une courbe d\'apprentissage pour configurer Home Assistant, appairer les appareils et écrire vos premières automatisations. La récompense : un système qui ne dépend pas du maintien d\'un service cloud par un fabricant.
+- **Matériel de départ :** [Home Assistant Green](https://www.home-assistant.io/green/) est au tarif fabricant de 179 € et la clé radio [Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/) de 45 € (taxes comprises, décembre 2026). La ZBT-2 gère Zigbee ou Thread, pas les deux à la fois.
+- **Matériel pour la voix :** la reconnaissance vocale fixe la barre. Le [guide de Home Assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) indique environ 8 secondes par commande avec Whisper sur un Raspberry Pi 4 et moins d\'une seconde sur un Intel NUC. Speech-to-P
+- Elle demande plus d\'effort qu\'une configuration cloud prête à l\'emploi, surtout l\'installation de Home Assistant et l\'appairage des appareils. Un hub fonctionnel et une première automatisation constituent un projet réaliste pour un week-end ; vous étendez ensuite progressivement. Aucune program
+- Le traitement local conserve les données d\'appareils, de voix et de caméra sur du matériel chez vous, ce qui peut contribuer à la minimisation des données au sens du RGPD. Cela ne suffit pas à rendre l\'installation conforme : vérifiez les intégrations cloud et toute caméra filmant d\'autres person
+- Home Assistant est un hub local-first très répandu ; openHAB et Hubitat Elevation sont des alternatives conçues autour du traitement local. Les protocoles locaux — Zigbee, Z-Wave et Matter sur Thread — permettent aux appareils de fonctionner sans cloud du fabricant, mais les appareils et intégration
+- Les automatisations locales sont-elles plus rapides que celles du cloud ?
+- Pour des déclencheurs simples, généralement oui : le hub envoie la commande sur votre propre réseau, sans aller-retour internet ni attente d\'un serveur fabricant. Ce n\'est pas garanti. Un maillage radio faible, un appareil lent, une reconnaissance vocale locale lente ou un gros modèle peuvent ajou
+- Comment vérifier avant achat qu\'un appareil fonctionne en local ?
+- Cherchez Zigbee, Z-Wave ou Matter, ou une intégration Home Assistant dont la page indique une classe IoT locale. Méfiez-vous des appareils Wi-Fi qui exigent un compte fabricant pour les fonctions de base. Matter sur Thread demande aussi un routeur de bordure Thread. Après installation, bloquez son a
+- Puis-je piloter une maison connectée locale à distance ?
+- Oui, mais l\'accès distant s\'ajoute : via un VPN vers votre réseau ou avec [Home Assistant Link](https://www.nabucasa.com/pricing/) (ex-Home Assistant Cloud), à 7,50 € par mois ou 75 € par an. La commande locale à domicile n\'exige ni l\'un ni l\'autre.
+- Quels assistants vocaux traitent la voix en local plutôt que dans le cloud ?
+- Home Assistant Assist le peut, avec Whisper ou Speech-to-Phrase pour la reconnaissance et Piper pour les réponses. L\'enceinte [Voice Preview Edition](https://www.home-assistant.io/voice-pe/) est au tarif fabricant de 59 € ; le traitement se fait sur votre machine Home Assistant, pas dans l\'enceint
+- Elle demande plus d\'effort qu\'une configuration cloud — surtout installer Home Assistant et appairer les appareils — mais un hub et une première automatisation constituent un projet réaliste pour un week-end. Aucune programmation n\'est requise pour les configurations courantes.
+- Le traitement local conserve les données d\'appareils, de voix et de caméra chez vous, ce qui peut contribuer à la minimisation des données au sens du RGPD. Cela ne suffit pas à assurer la conformité.
+- Home Assistant est un hub local-first très répandu ; openHAB et Hubitat Elevation sont des alternatives conçues autour du traitement local. Les protocoles locaux — Zigbee, Z-Wave et Matter sur Thread — permettent aux appareils de fonctionner sans cloud du fabricant, mais les appareils et intégration
+- Les automatisations locales sont-elles plus rapides que celles du cloud ?
+- Pour des déclencheurs simples, généralement oui : le hub envoie la commande sur votre propre réseau, sans aller-retour internet ni attente d\'un serveur fabricant. Ce n\'est pas garanti. Un maillage radio faible, un appareil lent, une reconnaissance vocale locale lente ou un gros modèle peuvent ajou
+- Comment vérifier avant achat qu\'un appareil fonctionne en local ?
+- Cherchez Zigbee, Z-Wave ou Matter, ou une intégration Home Assistant dont la page indique une classe IoT locale. Méfiez-vous des appareils Wi-Fi qui exigent un compte fabricant pour les fonctions de base. Matter sur Thread demande aussi un routeur de bordure Thread. Après installation, bloquez son a
+- Puis-je piloter une maison connectée locale à distance ?
+- Oui, mais l\'accès distant s\'ajoute : via un VPN vers votre réseau ou avec Home Assistant Link (ex-Home Assistant Cloud), à 7,50 € par mois ou 75 € par an. La commande locale à domicile n\'exige ni l\'un ni l\'autre.
+- Quels assistants vocaux traitent la voix en local plutôt que dans le cloud ?
+- Home Assistant Assist le peut, avec Whisper ou Speech-to-Phrase pour la reconnaissance et Piper pour les réponses. L\'enceinte Voice Preview Edition est au tarif fabricant de 59 € ; le traitement se fait sur votre machine Home Assistant, pas dans l\'enceinte. Toutes les langues ne sont pas prises en
+- **ローカルスマートホームは、すべてのデバイス・自動化・音声コマンドを自分のハードウェアで処理します——クラウドアカウントなし、制御の経路にメーカーのクラウドがなく、インターネットが落ちても基本の自動化は動き続けます。** 構成はローカルハブ（Home Assistant）、ローカルプロトコル（Matter/Thread、Zigbee、Z-Wave）、ローカル音声、そして任意でローカルLLMを自動化の頭脳として使います。
+- ローカルスマートホームとは、ハブ・デバイス・自動化・音声制御がメーカーのクラウドではなく自宅のハードウェアで動く構成です。オフラインで動作し、基本的な制御にサブスクリプションは不要で、利用データをメーカーに送る必要もありません。Home Assistant は広く使われているローカルファーストのハブです。
+- 基本の制御はサブスク不要で、制御経路にメーカーのクラウドなし
+- 多くのスマートホームはコマンドをメーカーのクラウド経由で送ります。ボタンを押すと、リクエストが企業のサーバーへ届き、サーバーがデバイスに指示を出します。ローカルスマートホームはこのサーバーを取り除きます。自宅のハブ（通常は Home Assistant）がローカルプロトコルで直接デバイスと通信するため、インターネットが切れても止まらず、ローカル制御で利用データがメーカーに送られることはありません。
+- 任意：Ollama 経由のローカルLLMが、同じ機器上で自然言語制御と文脈を踏まえた自動化を実行できる
+- **この区別が重要な理由：** ローカル制御はプライバシー（コマンドの記録がメーカーのサーバーに残らない）、信頼性（オフラインで動く）、寿命（クラウドが終了してもローカル制御の機器は止まらない）を左右します。
+- **プライバシー：** クラウドデバイスは利用パターン、音声録音、カメラ映像を収集します。ローカル制御ではメーカーのクラウドが制御経路に入りません——[スマートホームのプライバシーリスク](/ja/smart-home/smart-home-privacy-risks)を参照。
+- **ローカルAIが実用的に：** 小型で高性能なモデルがミニPCで動くため、ローカルLLMを自動化の頭脳にできます。[ローカルLLMでスマートホームを動かす](/ja/smart-home/local-llm-smart-home-complete-guide)を参照。
+- **普及状況：**[Open Home Foundation](https://www.openhomefoundation.org/blog/the-first-of-many-our-2025-annual-report/)によると、Home Assistant は2025年に世界で稼働中のインストール数が200万を超えました。
+- 任意の最上層です。ローカルモデルは硬直したルールを自然言語制御と文脈に応じた自動化に変え、同じ機器上でクラウドなしに動きます。Home Assistant の公式ドキュメントは、小型のローカルモデルは誤りが多くなると注意しているため、公開するデバイスは必要なものに絞ってください。
+- **ローカルスマートホームは、初期の設定の手間を、必須のサブスクがないことと長期的な主導権と引き換えにします。** 率直に言えば、月額料金やメーカー依存ではなく、週末の時間と一度きりのハードウェア費用を投じます。
+- **手間：** Home Assistant の設定、デバイスのペアリング、最初の自動化づくりには学習曲線があります。見返りは、メーカーがクラウドサービスを維持することに依存しないシステムです。
+- **最初のハードウェア：**[Home Assistant Green](https://www.home-assistant.io/green/)のメーカー希望価格は199ドル、無線アダプター[Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/)は49ドルです（米ドル・税別、2026年12月。日本の販売価格は異なります）。ZBT-2 は Zigbee か Thread のどちらか一方で使います。
+- **音声用ハードウェア：**音声認識が要求性能を左右します。[Home Assistant のガイド](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)では、Whisper の処理時間は Raspberry Pi 4 で1コマンド約8秒、Intel NUC で1秒未満です。機能を絞った Speech-to-Phrase は Pi 4 でも高速です。
+- プラグアンドプレイのクラウド構成より手間がかかり、主に Home Assistant のインストールとデバイスのペアリングが必要です。動くハブと最初の自動化は週末で目指せる現実的な目標で、その後少しずつ拡張できます。一般的な設定にプログラミングは不要ですが、高度な自動化には YAML が使えます。
+- ローカル処理はデバイス・音声・カメラのデータを自宅のハードウェアに保つため、GDPR のデータ最小化に役立つ可能性があります。ただしそれだけで準拠になるわけではありません。クラウド連携や他人を映すカメラは確認してください。EU 向けチェックリストは GDPR 配慮のプライベートスマートホームのガイドを参照してください。
+- Home Assistantは広く使われているローカルファーストのハブで、openHABやHubitat Elevationもローカル処理を軸に設計された選択肢です。Zigbee、Z-Wave、Thread上のMatterといったローカルプロトコルを使えば、メーカーのクラウドなしで機器が動作します。ただし機器や連携ごとに異なるため、購入前に個別に確認してください。
+- 単純なトリガーなら多くの場合そうです。ハブが自宅のネットワークで直接指示するため、インターネットの往復もメーカーのサーバー待ちもありません。ただし保証はできません。無線メッシュの弱さ、遅いデバイス、遅いローカル音声認識、大きなモデルは遅延の原因になります。PromptQuorum は遅延を計測していません。
+- 購入前に、ローカルで動くデバイスかどうかを確認するには？
+- Zigbee、Z-Wave、Matter への対応か、Home Assistant の連携ページにローカルの IoT クラスが表示されているかを確認します。基本機能にメーカーのアカウントが必須の Wi-Fi 機器は注意が必要です。Matter over Thread には Thread ボーダールーターも要ります。設置後はルーターでインターネット接続を遮断して試してください。
+- 外出先からローカルスマートホームを操作できますか？
+- できます。ただしリモートアクセスは追加の設定です。自宅ネットワークへの VPN か、[Home Assistant Link](https://www.nabucasa.com/pricing/)（旧 Home Assistant Cloud）を使います。米国価格は税別で月6.50ドルまたは年65ドルです。自宅内のローカル制御にはどちらも不要です。
+- 音声をクラウドではなくローカルで処理する音声アシスタントはありますか？
+- Home Assistant Assist で可能です。音声認識に Whisper か Speech-to-Phrase、応答に Piper を使います。スピーカーの[Voice Preview Edition](https://www.home-assistant.io/voice-pe/)はメーカー希望価格69ドルです。処理はスピーカー内ではなく Home Assistant を動かす機器で行われます。ローカル対応していない言語もあるため、事前に確認してください。
+- クラウド構成より手間がかかり、主に Home Assistant のインストールとデバイスのペアリングが必要ですが、動くハブと最初の自動化は週末で目指せます。一般的な設定にプログラミングは不要です。
+- ローカル処理はデバイス・音声・カメラのデータを自宅に保ち、GDPR のデータ最小化に役立つ可能性がありますが、それだけで準拠にはなりません。
+- Home Assistantは広く使われているローカルファーストのハブで、openHABやHubitat Elevationもローカル処理を軸に設計された選択肢です。Zigbee、Z-Wave、Thread上のMatterといったローカルプロトコルを使えば、メーカーのクラウドなしで機器が動作します。ただし機器や連携ごとに異なるため、購入前に個別に確認してください。
+- 単純なトリガーなら多くの場合そうです。ハブが自宅のネットワークで直接指示するため、インターネットの往復もメーカーのサーバー待ちもありません。ただし保証はできません。無線メッシュの弱さ、遅いデバイス、遅いローカル音声認識、大きなモデルは遅延の原因になります。PromptQuorum は遅延を計測していません。
+- 購入前に、ローカルで動くデバイスかどうかを確認するには？
+- Zigbee、Z-Wave、Matter への対応か、Home Assistant の連携ページにローカルの IoT クラスが表示されているかを確認します。基本機能にメーカーのアカウントが必須の Wi-Fi 機器は注意が必要です。Matter over Thread には Thread ボーダールーターも要ります。設置後はルーターでインターネット接続を遮断して試してください。
+- 外出先からローカルスマートホームを操作できますか？
+- できます。ただしリモートアクセスは追加の設定です。自宅ネットワークへの VPN か、Home Assistant Link（旧 Home Assistant Cloud）を使います。米国価格は税別で月6.50ドルまたは年65ドルです。自宅内のローカル制御にはどちらも不要です。
+- 音声をクラウドではなくローカルで処理する音声アシスタントはありますか？
+- Home Assistant Assist で可能です。音声認識に Whisper か Speech-to-Phrase、応答に Piper を使います。スピーカーのVoice Preview Editionはメーカー希望価格69ドルです。処理はスピーカー内ではなく Home Assistant を動かす機器で行われます。ローカル対応していない言語もあるため、事前に確認してください。
+- **Uma casa inteligente local processa cada dispositivo, automação e comando de voz no seu próprio hardware: sem conta na nuvem, sem nuvem do fabricante no caminho de controle e com automações essenciais que continuam mesmo se a internet cair.** A arquitetura é um hub local (Home Assistant), protocol
+- Uma casa inteligente local é uma configuração em que o hub, os dispositivos, as automações e o controle por voz rodam em hardware na sua casa, e não na nuvem de um fabricante. Funciona offline, não exige assinatura para o controle básico e não precisa enviar dados de uso a um fabricante. O Home Assi
+- Sem assinatura para o controle básico e sem nuvem do fabricante no controle
+- Muitas casas inteligentes enviam os comandos pela nuvem de um fabricante: você toca um botão, a solicitação viaja até um servidor da empresa e o servidor diz ao seu dispositivo o que fazer. Uma casa inteligente local elimina o servidor. Um hub na sua casa (geralmente o Home Assistant) fala diretamen
+- Opcional: um LLM local via Ollama pode rodar controle em linguagem natural e automações contextuais na mesma máquina
+- **Por que a distinção importa:** o controle local define a privacidade (o comando não gera registro em um servidor do fabricante), a confiabilidade (funciona offline) e a longevidade (o encerramento de uma nuvem não inutiliza o dispositivo).
+- Nenhuma obrigatória para o controle básico
+- **Privacidade:** dispositivos na nuvem coletam padrões de uso, gravações de voz e imagens de câmera. O controle local deixa a nuvem do fabricante fora do caminho de controle: veja [riscos de privacidade da casa inteligente](/pt/smart-home/smart-home-privacy-risks).
+- **A IA local já é prática:** modelos pequenos e capazes rodam em um mini PC, então um LLM local pode atuar como cérebro de automação. Veja [rodar sua casa inteligente em um LLM local](/pt/smart-home/local-llm-smart-home-complete-guide).
+- **Adoção:** segundo a [Open Home Foundation](https://www.openhomefoundation.org/blog/the-first-of-many-our-2025-annual-report/), o Home Assistant passou de dois milhões de instalações ativas no mundo em 2025.
+- Camada superior opcional. Um modelo local transforma regras rígidas em controle por linguagem natural e automações contextuais, na mesma máquina e sem nuvem. A documentação do Home Assistant avisa que modelos locais menores erram mais; exponha apenas os dispositivos necessários.
+- **Uma casa inteligente local troca mais esforço inicial de configuração por nenhuma assinatura obrigatória e controle a longo prazo.** O resumo honesto: você investe um fim de semana e um custo único de hardware em vez de taxas mensais e dependência do fabricante.
+- **Esforço:** espere uma curva de aprendizado para configurar o Home Assistant, parear dispositivos e escrever suas primeiras automações. A recompensa é um sistema que não depende de um fabricante manter um serviço em nuvem no ar.
+- **Hardware inicial:** o [Home Assistant Green](https://www.home-assistant.io/green/) tem preço de tabela de US$ 199 e o rádio [Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/) de US$ 49 (sem impostos, dezembro de 2026; o preço no Brasil varia). O ZBT-2 usa Zigbee ou Thread, não os dois a
+- **Hardware para voz:** o reconhecimento de fala define o nível. O [guia do Home Assistant](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/) cita cerca de 8 segundos por comando com Whisper em um Raspberry Pi 4 e menos de um segundo em um Intel NUC. O Speech-to-Phrase, mais 
+- Exige mais esforço do que uma configuração na nuvem do tipo plug-and-play, principalmente instalar o Home Assistant e parear dispositivos. Colocar um hub e uma primeira automação para funcionar é um projeto realista de fim de semana; depois você expande aos poucos. Não é preciso programar para confi
+- O processamento local mantém dados de dispositivos, voz e câmera em hardware na sua casa, o que pode ajudar na minimização de dados prevista no GDPR e na LGPD. Isso sozinho não garante conformidade: revise integrações em nuvem e câmeras que filmem outras pessoas. Veja o guia da casa inteligente priv
+- O Home Assistant é um hub local-first muito difundido; openHAB e Hubitat Elevation são alternativas projetadas em torno do processamento local. Protocolos locais — Zigbee, Z-Wave e Matter sobre Thread — permitem que os dispositivos funcionem sem a nuvem do fabricante, mas dispositivos e integrações 
+- Automações locais são mais rápidas que as da nuvem?
+- Em gatilhos simples, geralmente sim: o hub envia o comando pela sua própria rede, sem ida e volta pela internet nem espera por um servidor do fabricante. Não é garantido. Uma malha de rádio fraca, um dispositivo lento, reconhecimento de fala local lento ou um modelo grande podem atrasar. A PromptQuo
+- Como saber antes de comprar se um dispositivo funciona localmente?
+- Procure Zigbee, Z-Wave ou Matter, ou uma integração do Home Assistant cuja página indique classe IoT local. Cuidado com dispositivos Wi-Fi que exigem conta do fabricante para funções básicas. Matter sobre Thread também precisa de um Thread Border Router. Depois de instalar, bloqueie o acesso à inter
+- Posso controlar a casa inteligente local quando estou fora?
+- Sim, mas o acesso remoto é um acréscimo: por VPN até a sua rede ou pelo [Home Assistant Link](https://www.nabucasa.com/pricing/) (antes Home Assistant Cloud), listado nos EUA por US$ 6,50 por mês ou US$ 65 por ano, sem impostos. O controle local em casa não precisa de nenhum dos dois.
+- Quais assistentes de voz processam a fala localmente, e não na nuvem?
+- O Home Assistant Assist consegue, com Whisper ou Speech-to-Phrase para reconhecer a fala e Piper para responder. O alto-falante [Voice Preview Edition](https://www.home-assistant.io/voice-pe/) tem preço de tabela de US$ 69; o processamento roda na sua máquina com Home Assistant, não no alto-falante.
+- Exige mais esforço do que uma configuração na nuvem — principalmente instalar o Home Assistant e parear dispositivos — mas colocar um hub e uma primeira automação no ar é um projeto realista de fim de semana. Não é preciso programar para configurações comuns.
+- O processamento local mantém dados de dispositivos, voz e câmera na sua casa, o que pode ajudar na minimização de dados prevista no GDPR. Isso sozinho não garante conformidade.
+- O Home Assistant é um hub local-first muito difundido; openHAB e Hubitat Elevation são alternativas projetadas em torno do processamento local. Protocolos locais — Zigbee, Z-Wave e Matter sobre Thread — permitem que os dispositivos funcionem sem a nuvem do fabricante, mas dispositivos e integrações 
+- Automações locais são mais rápidas que as da nuvem?
+- Em gatilhos simples, geralmente sim: o hub envia o comando pela sua própria rede, sem ida e volta pela internet nem espera por um servidor do fabricante. Não é garantido. Uma malha de rádio fraca, um dispositivo lento, reconhecimento de fala local lento ou um modelo grande podem atrasar. A PromptQuo
+- Como saber antes de comprar se um dispositivo funciona localmente?
+- Procure Zigbee, Z-Wave ou Matter, ou uma integração do Home Assistant cuja página indique classe IoT local. Cuidado com dispositivos Wi-Fi que exigem conta do fabricante para funções básicas. Matter sobre Thread também precisa de um Thread Border Router. Depois de instalar, bloqueie o acesso à inter
+- Posso controlar a casa inteligente local quando estou fora?
+- Sim, mas o acesso remoto é um acréscimo: por VPN até a sua rede ou pelo Home Assistant Link (antes Home Assistant Cloud), listado nos EUA por US$ 6,50 por mês ou US$ 65 por ano, sem impostos. O controle local em casa não precisa de nenhum dos dois.
+- Quais assistentes de voz processam a fala localmente, e não na nuvem?
+- O Home Assistant Assist consegue, com Whisper ou Speech-to-Phrase para reconhecer a fala e Piper para responder. O alto-falante Voice Preview Edition tem preço de tabela de US$ 69; o processamento roda na sua máquina com Home Assistant, não no alto-falante. Nem todo idioma funciona localmente: confi
+- **本地智能家居在你自己的硬件上处理每个设备、自动化和语音指令——没有云账户、控制链路中没有厂商云端，即使断网，核心自动化仍能运行。** 其架构是一个本地中枢（Home Assistant）、本地协议（Matter/Thread、Zigbee、Z-Wave）、本地语音，以及可选的、作为自动化大脑的本地LLM。
+- 本地智能家居是一种配置：中枢、设备、自动化和语音控制都在你家中的硬件上运行，而不是在厂商云端。它可离线运行，核心控制无需订阅，也不必向厂商发送使用数据。Home Assistant 是一款应用广泛的本地优先中枢。
+- 许多智能家居通过厂商云端转发指令：你按一个按钮，请求传到公司服务器，服务器再告诉设备做什么。本地智能家居去掉了服务器。你家中的中枢（通常是 Home Assistant）通过本地协议直接与设备通信，因此断网时本地自动化照常运行，本地控制也不会向厂商发送使用数据。
+- 可选：通过 Ollama 的本地LLM可在同一台机器上实现自然语言控制和情境化自动化
+- **为何这一区分重要：** 本地控制决定了隐私（指令不会在厂商服务器上留下记录）、可靠性（可离线运行）和寿命（云端关停不会让本地控制的设备停摆）。
+- **隐私：** 云端设备会收集使用模式、语音录音和摄像头画面。本地控制让厂商云端不进入控制链路——参见[智能家居隐私风险](/zh/smart-home/smart-home-privacy-risks)。
+- **本地AI已实用：** 小而强的模型可在迷你 PC 上运行，因此本地LLM能充当自动化大脑。参见[用本地LLM运行你的智能家居](/zh/smart-home/local-llm-smart-home-complete-guide)。
+- **普及情况：**据 [Open Home Foundation](https://www.openhomefoundation.org/blog/the-first-of-many-our-2025-annual-report/) 介绍，2025 年 Home Assistant 全球活跃安装量超过两百万。
+- 可选的最上层。本地模型把僵硬的规则变成自然语言控制和情境化自动化，在同一台机器上运行且无需云端。Home Assistant 文档指出，较小的本地模型更容易出错，因此只向助手开放必要的设备。
+- **本地智能家居用更多的前期配置投入，换取没有强制订阅和长期掌控。** 坦白说：你投入一个周末和一次性硬件成本，而不是月费和厂商绑定。
+- **投入：** 配置 Home Assistant、配对设备和编写首批自动化会有学习曲线。回报是一套不依赖厂商持续运营云服务的系统。
+- **入门硬件：**[Home Assistant Green](https://www.home-assistant.io/green/) 厂商建议零售价为 199 美元，无线适配器 [Connect ZBT-2](https://www.home-assistant.io/connect/zbt-2/) 为 49 美元（美元、不含税，2026年12月；国内价格可能不同）。ZBT-2 只能运行 Zigbee 或 Thread 之一。
+- **语音硬件：**语音识别决定硬件门槛。[Home Assistant 指南](https://www.home-assistant.io/voice_control/voice_remote_local_assistant/)给出的数据是：Whisper 在树莓派 4 上每条指令约 8 秒，在 Intel NUC 上不到 1 秒。功能较有限的 Speech-to-Phrase 在树莓派 4 上也很快。
+- 比即插即用的云端方案更费功夫，主要是安装 Home Assistant 和配对设备。让中枢和首个自动化跑起来，是一个周末可以完成的现实目标，之后再逐步扩展。常规配置无需编程，高级自动化可使用 YAML。
+- 本地处理把设备、语音和摄像头数据保留在你家中的硬件上，有助于实现 GDPR 的数据最小化。但仅凭这一点并不等于合规：请检查云端集成以及任何会拍到他人的摄像头。欧盟清单参见符合 GDPR 的私密智能家居指南。
+- Home Assistant 是一款应用广泛的本地优先中枢；openHAB 和 Hubitat Elevation 是围绕本地处理设计的替代方案。Zigbee、Z-Wave 以及基于 Thread 的 Matter 等本地协议可让设备在没有厂商云端的情况下工作，但具体设备和集成各不相同，购买前请逐一核实。
+- 简单触发通常更快：中枢通过你自己的网络下发指令，没有互联网往返，也不用等厂商服务器。但这并非必然，无线网格信号弱、设备响应慢、本地语音识别慢或模型过大都会带来延迟。PromptQuorum 没有测量过延迟。
+- 看它是否支持 Zigbee、Z-Wave 或 Matter，或者 Home Assistant 集成页面是否标明本地 IoT 类别。基本功能都要求厂商账户的 Wi-Fi 设备需谨慎。Matter over Thread 还需要 Thread 边界路由器。安装后在路由器上切断它的互联网访问并实测。
+- 可以，但远程访问需要另行添加：通过 VPN 连回家中网络，或使用 [Home Assistant Link](https://www.nabucasa.com/pricing/)（原 Home Assistant Cloud），美国标价为每月 6.50 美元或每年 65 美元（不含税）。在家中本地控制两者都不需要。
+- Home Assistant Assist 可以：用 Whisper 或 Speech-to-Phrase 做语音识别，用 Piper 播报回复。[Voice Preview Edition](https://www.home-assistant.io/voice-pe/) 音箱厂商建议价为 69 美元；语音处理在运行 Home Assistant 的主机上完成，而不是在音箱里。并非所有语言都支持本地处理，请先确认。
+- 比即插即用的云端方案更费功夫，主要是安装 Home Assistant 和配对设备，但让中枢和首个自动化跑起来是一个周末的现实目标。常规配置无需编程。
+- 本地处理把设备、语音和摄像头数据保留在你家中，有助于实现 GDPR 的数据最小化。但仅凭这一点并不等于合规：请检查云端集成以及任何会拍到他人的摄像头。
+- Home Assistant 是一款应用广泛的本地优先中枢；openHAB 和 Hubitat Elevation 是围绕本地处理设计的替代方案。Zigbee、Z-Wave 以及基于 Thread 的 Matter 等本地协议可让设备在没有厂商云端的情况下工作，但具体设备和集成各不相同，购买前请逐一核实。
+- 简单触发通常更快：中枢通过你自己的网络下发指令，没有互联网往返，也不用等厂商服务器。但这并非必然，无线网格信号弱、设备响应慢、本地语音识别慢或模型过大都会带来延迟。PromptQuorum 没有测量过延迟。
+- 看它是否支持 Zigbee、Z-Wave 或 Matter，或者 Home Assistant 集成页面是否标明本地 IoT 类别。基本功能都要求厂商账户的 Wi-Fi 设备需谨慎。Matter over Thread 还需要 Thread 边界路由器。安装后在路由器上切断它的互联网访问并实测。
+- 可以，但远程访问需要另行添加：通过 VPN 连回家中网络，或使用 Home Assistant Link（原 Home Assistant Cloud），美国标价为每月 6.50 美元或每年 65 美元（不含税）。在家中本地控制两者都不需要。
+- Home Assistant Assist 可以：用 Whisper 或 Speech-to-Phrase 做语音识别，用 Piper 播报回复。Voice Preview Edition 音箱厂商建议价为 69 美元；语音处理在运行 Home Assistant 的主机上完成，而不是在音箱里。并非所有语言都支持本地处理，请先确认。
