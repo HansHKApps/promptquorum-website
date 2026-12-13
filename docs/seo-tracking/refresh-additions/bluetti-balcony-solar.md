@@ -1,0 +1,275 @@
+
+## 2026-12-13 (vs origin/main)
+- BLUETTI is a Chinese brand. Its parent company in Shenzhen, Delan Minghai (also known as PowerOak), filed for a Hong Kong stock listing in February 2026. For balconies it offers the grid-connected Balco 260 and Balco 500, announced in May 2026 with France and Germany first, plus a Balco Transfer Hub
+- **BLUETTI is the brand of Shenzhen Delan Minghai New Energy Co., Ltd., a Chinese company also known as PowerOak (Shenzhen Poweroak Newener); Chinese press reports on its February 2026 Hong Kong listing application date the company to 2013 and name Yin Xiangzhu as controlling shareholder with 51.70%.
+- BLUETTI belongs to Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak) in China. BLUETTI\'s own history page dates the R&D team to 2009; Chinese press reports on the Hong Kong listing application date the company to 2013 and name Yin Xiangzhu as controlling shareholder (51.70%).
+- The grid-connected Balco 260 (2.56 kWh, expandable to 15 kWh) and Balco 500 (5.02 kWh, up to 800 W in balcony plug-in mode) were introduced in May 2026, first for France and Germany.
+- AC-series power stations such as the AC180 (1,152 Wh, 500 W maximum solar input, listed at $499 in August 2026) charge their own battery and do not feed the home grid by themselves. The separate Balco Transfer Hub can feed up to 800 W from a portable power station into a balcony system.
+- PromptQuorum found no BLUETTI product with UL 3700 certification, the US standard for plug-in solar. The first certificates we know of went to microinverters from Hoymiles and APsystems.
+- Chinese brand owned by Delan Minghai (PowerOak) in Shenzhen; Hong Kong listing application filed in February 2026.
+- BLUETTI is a Chinese brand owned by Shenzhen Delan Minghai New Energy Co., Ltd., also known as PowerOak (Shenzhen Poweroak Newener). BLUETTI\'s history page dates its R&D team to 2009 in Shenzhen and its first lithium energy storage station to 2011; the company itself is dated to 2013 in [Chinese pr
+- BLUETTI is the balcony solar and portable-power brand of Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), a Chinese company that applied for a Hong Kong listing in February 2026.
+- BLUETTI is a Chinese company that sells portable batteries and, for Europe, balcony storage that connects to the home grid. PromptQuorum found no sign that its shares trade yet.
+- R&D team 2009 and first storage station 2011 per BLUETTI; listing application February 2026; Balco introduced May 2026.
+- BLUETTI\'s history page dates the R&D team to 2009 and its first lithium energy storage station to 2011; secondary sources place the BLUETTI brand launch in 2019 or 2020. The parent filed for a Hong Kong listing on February 15, 2026. BLUETTI [introduced the Balco 260, Balco 500 and Balco Transfer Hu
+- US AC-series pairs with solar panels off-grid (charges a battery); EU Balco series is grid-tied (feeds a wall outlet; German balcony rules limit output to 800W AC).
+- In the US, BLUETTI\'s AC-series portable power stations, such as the AC180 (1,152 Wh, 1,800 W AC, 500 W maximum solar input), can be paired with a solar panel; that charges the station\'s own battery. For balconies, the [Balco 260 and Balco 500](https://www.pv-magazine.com/2026/05/19/bluetti-launche
+- AC-series power stations are off-grid on their own; the grid-connected Balco series started in France and Germany.
+- AC-series power stations are sold in the US; used off-grid, they are not covered by plug-in solar laws. Ten states have signed such laws (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey and California), and New York\'s bill was still awaiting the governor o
+- The balcony solar supply chain has three layers: panel makers, microinverter and battery makers, and kit resellers. BLUETTI sells its own power stations and balcony storage directly to consumers, so it covers more than one layer, much like EcoFlow, Anker SOLIX and Jackery. It keeps two families: gen
+- 800 W limit as stated for the Balco series; PromptQuorum found no published VDE-AR-N 4105 certificate.
+- BLUETTI states that the Balco 260 and Balco 500 meet the [800 W grid feed-in limit](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/); PromptQuorum found no published VDE-AR-N 4105 certificate for them. Some models can be set highe
+- BLUETTI belongs to Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak) in Shenzhen. Chinese press reports on the February 2026 listing application say Yin Xiangzhu and holding platforms he controls own 51.70%. BLUETTI\'s marketing also names co-founders Wonder and James.
+- Not as far as PromptQuorum could find on 13 December 2026. The parent, Delan Minghai, applied on February 15, 2026 to list in Hong Kong; an application is not a listing, so there is no BLUETTI share to buy that we know of. This is not investment advice.
+- Yes, in Europe. The Balco 260 and Balco 500 are storage systems with a built-in inverter that feed the home grid; they started in France and Germany. The Balco Transfer Hub lets portable power stations feed a balcony system.
+- Not while it only charges its own battery: then it is not connected to the home grid. No BLUETTI product we found has UL 3700 certification, so do not plug a power station into a wall outlet to feed power back.
+- PromptQuorum found none. UL 3700 went first, in July 2026, to microinverters from Hoymiles and APsystems (solar.com). Check UL Solutions\' directory for current listings.
+- The AC180 is one of BLUETTI\'s AC-series portable power stations, listed at $499 in August 2026, with 1,152Wh of capacity, 1,800W of AC output (2,700W surge via Power Lifting Mode), and up to 500W of solar input. It is a general-purpose off-grid power station, not a grid-tied balcony solar system.
+- Is the BLUETTI Balco 500 available to buy?
+- BLUETTI introduced it in May 2026, and [CleanTechnica](https://cleantechnica.com/2026/09/11/bluetti-launches-new-energy-solutions-for-work-home-life-on-the-move-at-ifa-2026/) reported in September 2026 that it was scheduled to launch in November 2026. PromptQuorum could not confirm on a BLUETTI stor
+- Is BLUETTI a Chinese company?
+- Yes. BLUETTI is the brand of Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), based in Shenzhen, China. It also runs a US business in Las Vegas.
+- What do the Balco 260 and Balco 500 cost?
+- At the May 2026 launch, [ESS News](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/) reported €849 for the Balco 260, €1,599 for the Balco 500 and €679 for the BC-260 expansion battery. An offer [reported on 2 October 2026](https:/
+- BLUETTI ist eine chinesische Marke. Die Muttergesellschaft in Shenzhen, Delan Minghai (auch PowerOak), hat im Februar 2026 einen Börsengang in Hongkong beantragt. Für Balkone gibt es die netzgekoppelten Speicher Balco 260 und Balco 500, vorgestellt im Mai 2026 und zuerst für Frankreich und Deutschla
+- **BLUETTI ist die Marke der Shenzhen Delan Minghai New Energy Co., Ltd., eines chinesischen Unternehmens, das auch als PowerOak (Shenzhen Poweroak Newener) bekannt ist; chinesische Presseberichte zum Börsenantrag in Hongkong vom Februar 2026 datieren die Firma auf 2013 und nennen Yin Xiangzhu mit 51
+- BLUETTI gehört zur Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak) in China. BLUETTIs Firmengeschichte datiert das Entwicklerteam auf 2009; chinesische Presseberichte zum Börsenantrag datieren die Firma auf 2013 und nennen Yin Xiangzhu als kontrollierenden Aktionär (51,70 %).
+- Die netzgekoppelten Speicher Balco 260 (2,56 kWh, erweiterbar auf 15 kWh) und Balco 500 (5,02 kWh, bis 800 W im Balkonmodus) wurden im Mai 2026 vorgestellt, zuerst für Frankreich und Deutschland.
+- AC-Powerstations wie die AC180 (1.152 Wh, maximal 500 W Solareingang, im August 2026 für 499 $ gelistet) laden ihren eigenen Akku und speisen für sich allein nicht ins Hausnetz. Der separate Balco Transfer Hub kann bis zu 800 W aus einer Powerstation in ein Balkonsystem einspeisen.
+- PromptQuorum hat kein BLUETTI-Produkt mit UL-3700-Zertifizierung gefunden, dem US-Standard für Steckersolar. Die ersten uns bekannten Zertifikate gingen an Mikrowechselrichter von Hoymiles und APsystems.
+- Chinesische Marke von Delan Minghai (PowerOak) aus Shenzhen; Börsenantrag in Hongkong im Februar 2026.
+- BLUETTI ist eine chinesische Marke der Shenzhen Delan Minghai New Energy Co., Ltd., auch PowerOak (Shenzhen Poweroak Newener) genannt. BLUETTIs Firmengeschichte datiert das Entwicklerteam auf 2009 in Shenzhen und die erste Lithium-Speicherstation auf 2011; [chinesische Presseberichte zum Börsenantra
+- BLUETTI ist die Balkonkraftwerk- und Powerstation-Marke der Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), eines chinesischen Unternehmens, das im Februar 2026 den Börsengang in Hongkong beantragt hat.
+- BLUETTI ist ein chinesisches Unternehmen, das mobile Akkus und für Europa netzgekoppelte Balkonspeicher verkauft. Ein Handelsstart der Aktien ist PromptQuorum nicht bekannt.
+- Entwicklerteam 2009 und erste Speicherstation 2011 laut BLUETTI; Börsenantrag Februar 2026; Balco-Vorstellung Mai 2026.
+- BLUETTIs Firmengeschichte datiert das Entwicklerteam auf 2009 und die erste Lithium-Speicherstation auf 2011; Sekundärquellen nennen 2019 oder 2020 als Start der Marke. Die Muttergesellschaft beantragte am 15. Februar 2026 den Börsengang in Hongkong. BLUETTI [stellte Balco 260, Balco 500 und Balco T
+- Die US-AC-Serie wird netzunabhängig mit Solarpanels kombiniert (lädt einen Akku); die EU-Balco-Serie ist netzgekoppelt (speist eine Steckdose; die deutschen Balkonregeln begrenzen die Leistung auf 800 W AC).
+- In den USA lassen sich BLUETTIs AC-Powerstations wie die AC180 (1.152 Wh, 1.800 W AC, maximal 500 W Solareingang) mit einem Solarpanel koppeln; das lädt den Akku der Station. Für Balkone haben [Balco 260 und Balco 500](https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-systems-for-b
+- AC-Powerstations sind für sich netzunabhängig; die netzgekoppelte Balco-Serie startete in Frankreich und Deutschland.
+- AC-Powerstations werden in den USA verkauft; netzunabhängig genutzt fallen sie nicht unter die Steckersolar-Gesetze. Zehn Bundesstaaten haben solche Gesetze unterzeichnet (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey und Kalifornien); New Yorks Entwurf w
+- Die Lieferkette für Balkonkraftwerke hat drei Ebenen: Panelhersteller, Hersteller von Mikrowechselrichtern und Batterien sowie Kit-Wiederverkäufer. BLUETTI verkauft eigene Powerstations und Balkonspeicher direkt an Verbraucher und deckt damit mehr als eine Ebene ab, ähnlich wie EcoFlow, Anker SOLIX 
+- 800-W-Grenze laut Angabe zur Balco-Serie; PromptQuorum fand kein veröffentlichtes VDE-AR-N-4105-Zertifikat.
+- Balco 260 und Balco 500 halten laut Herstellerangaben die [800-W-Einspeisegrenze](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/) ein; ein veröffentlichtes VDE-AR-N-4105-Zertifikat dafür hat PromptQuorum nicht gefunden. Manche Mo
+- BLUETTI gehört zur Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak) in Shenzhen. Chinesischen Presseberichten zum Börsenantrag vom Februar 2026 zufolge halten Yin Xiangzhu und von ihm kontrollierte Beteiligungsgesellschaften 51,70 %. Im Marketing nennt BLUETTI zudem die Mitgründer Wonder und J
+- Nach dem, was PromptQuorum am 13. Dezember 2026 finden konnte, nein. Die Muttergesellschaft Delan Minghai beantragte am 15. Februar 2026 eine Notierung in Hongkong; ein Antrag ist noch keine Notierung, eine handelbare BLUETTI-Aktie ist uns nicht bekannt. Keine Anlageberatung.
+- Ja, in Europa. Balco 260 und Balco 500 sind Speicher mit eingebautem Wechselrichter, die ins Hausnetz einspeisen; sie starteten in Frankreich und Deutschland. Der Balco Transfer Hub bindet Powerstations in ein Balkonsystem ein.
+- Nicht, solange sie nur ihren eigenen Akku lädt: Dann ist sie nicht mit dem Hausnetz verbunden. Wir haben kein BLUETTI-Produkt mit UL-3700-Zertifizierung gefunden, stecken Sie also keine Powerstation zum Einspeisen in eine Wandsteckdose.
+- PromptQuorum hat keine gefunden. UL 3700 ging zuerst im Juli 2026 an Mikrowechselrichter von Hoymiles und APsystems (solar.com). Aktuelle Einträge finden Sie im Verzeichnis von UL Solutions.
+- Die AC180 ist eine tragbare Powerstation aus BLUETTIs AC-Serie, im August 2026 für 499 $ gelistet, mit 1.152 Wh Kapazität, 1.800 W AC-Ausgangsleistung (2.700 W Spitzenleistung im Power-Lifting-Modus) und bis zu 500 W Solareingang. Es handelt sich um eine vielseitig einsetzbare, netzunabhängige Power
+- Kann man den BLUETTI Balco 500 schon kaufen?
+- BLUETTI stellte ihn im Mai 2026 vor, und [CleanTechnica](https://cleantechnica.com/2026/09/11/bluetti-launches-new-energy-solutions-for-work-home-life-on-the-move-at-ifa-2026/) berichtete im September 2026 von einem geplanten Start im November 2026. PromptQuorum konnte auf keiner BLUETTI-Shopseite b
+- Ist BLUETTI ein chinesisches Unternehmen?
+- Ja. BLUETTI ist die Marke der Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak) mit Sitz in Shenzhen, China. Daneben gibt es ein US-Geschäft in Las Vegas.
+- Was kosten Balco 260 und Balco 500?
+- Zum Start im Mai 2026 nannte [ESS News](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/) 849 € für den Balco 260, 1.599 € für den Balco 500 und 679 € für den Zusatzakku BC-260. Ein [am 2. Oktober 2026 berichtetes Angebot](https://
+- BLUETTI est une marque chinoise. Sa maison mère à Shenzhen, Delan Minghai (aussi appelée PowerOak), a demandé en février 2026 une cotation à Hong Kong. Pour les balcons, elle propose les systèmes raccordés au réseau Balco 260 et Balco 500, présentés en mai 2026 d\'abord pour la France et l\'Allemagn
+- **BLUETTI est la marque de Shenzhen Delan Minghai New Energy Co., Ltd., entreprise chinoise également connue sous le nom de PowerOak (Shenzhen Poweroak Newener) ; la presse chinoise, à propos de sa demande de cotation à Hong Kong de février 2026, date l\'entreprise de 2013 et désigne Yin Xiangzhu co
+- BLUETTI appartient à Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), en Chine. L\'historique de BLUETTI date son équipe de R&D de 2009 ; la presse chinoise sur la demande de cotation date l\'entreprise de 2013 et désigne Yin Xiangzhu comme actionnaire de contrôle (51,70 %).
+- Les Balco 260 (2,56 kWh, extensible à 15 kWh) et Balco 500 (5,02 kWh, jusqu\'à 800 W en mode balcon), raccordés au réseau, ont été présentés en mai 2026, d\'abord pour la France et l\'Allemagne.
+- Les stations de la série AC comme l\'AC180 (1 152 Wh, 500 W solaires maximum, affichée à 499 $ en août 2026) chargent leur propre batterie et n\'alimentent pas seules le réseau du logement. Le Balco Transfer Hub, vendu à part, peut injecter jusqu\'à 800 W d\'une station dans un système de balcon.
+- PromptQuorum n\'a trouvé aucun produit BLUETTI certifié UL 3700, la norme américaine du solaire enfichable. Les premiers certificats connus concernent des micro-onduleurs de Hoymiles et APsystems.
+- Marque chinoise de Delan Minghai (PowerOak) à Shenzhen ; demande de cotation à Hong Kong en février 2026.
+- BLUETTI est une marque chinoise de Shenzhen Delan Minghai New Energy Co., Ltd., aussi appelée PowerOak (Shenzhen Poweroak Newener). L\'historique de BLUETTI date son équipe de R&D de 2009 à Shenzhen et sa première station de stockage au lithium de 2011 ; [la presse chinoise sur la demande de cotatio
+- BLUETTI est la marque de solaire de balcon et de stations portables de Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), entreprise chinoise qui a demandé sa cotation à Hong Kong en février 2026.
+- BLUETTI est une entreprise chinoise qui vend des batteries portables et, pour l\'Europe, du stockage de balcon raccordé au réseau. PromptQuorum n\'a vu aucun début de cotation de ses actions.
+- Équipe R&D en 2009 et première station en 2011 selon BLUETTI ; demande de cotation en février 2026 ; Balco présenté en mai 2026.
+- L\'historique de BLUETTI date l\'équipe de R&D de 2009 et la première station de stockage au lithium de 2011 ; des sources secondaires situent le lancement de la marque en 2019 ou 2020. La maison mère a demandé sa cotation à Hong Kong le 15 février 2026. BLUETTI [a présenté les Balco 260, Balco 500 
+- La série AC américaine s\'associe hors réseau à des panneaux solaires (recharge une batterie) ; la série Balco de l\'UE est raccordée au réseau (alimente une prise murale ; les règles allemandes limitent la sortie à 800 W CA).
+- Aux États-Unis, les stations de la série AC comme l\'AC180 (1 152 Wh, 1 800 W AC, 500 W solaires maximum) peuvent être associées à un panneau ; cela charge la batterie de la station. Pour les balcons, les [Balco 260 et Balco 500](https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-sy
+- Seules, les stations AC sont hors réseau ; la série Balco raccordée au réseau a démarré en France et en Allemagne.
+- Les stations de la série AC sont vendues aux États-Unis ; utilisées hors réseau, elles ne relèvent pas des lois sur le solaire enfichable. Dix États ont signé de telles lois (Utah, Maine, Virginie, Maryland, Colorado, Connecticut, Vermont, New Hampshire, New Jersey et Californie) et le texte de New 
+- La chaîne du solaire de balcon compte trois niveaux : fabricants de panneaux, fabricants de micro-onduleurs et de batteries, revendeurs de kits. BLUETTI vend directement ses propres stations et son stockage de balcon et couvre donc plusieurs niveaux, comme EcoFlow, Anker SOLIX et Jackery. La marque 
+- Limite de 800 W annoncée pour la série Balco ; aucun certificat VDE-AR-N 4105 publié trouvé par PromptQuorum.
+- BLUETTI indique que les Balco 260 et Balco 500 respectent la [limite d\'injection de 800 W](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/) ; PromptQuorum n\'a trouvé aucun certificat VDE-AR-N 4105 publié. Certains modèles peuven
+- BLUETTI appartient à Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), à Shenzhen. Selon la presse chinoise sur la demande de cotation de février 2026, Yin Xiangzhu et les holdings qu\'il contrôle détiennent 51,70 %. La communication de BLUETTI cite aussi les cofondateurs Wonder et James.
+- Pas selon ce que PromptQuorum a trouvé au 13 décembre 2026. La maison mère Delan Minghai a demandé le 15 février 2026 une cotation à Hong Kong ; une demande n\'est pas une cotation, et nous ne connaissons pas d\'action BLUETTI à acheter. Ceci n\'est pas un conseil en investissement.
+- Oui, en Europe. Les Balco 260 et Balco 500 sont des systèmes de stockage à onduleur intégré qui injectent dans le réseau du logement ; ils ont démarré en France et en Allemagne. Le Balco Transfer Hub permet à des stations portables d\'alimenter un système de balcon.
+- Pas tant qu\'elle charge seulement sa propre batterie : elle n\'est alors pas reliée au réseau. Nous n\'avons trouvé aucun produit BLUETTI certifié UL 3700 ; ne branchez donc pas une station sur une prise murale pour réinjecter du courant.
+- PromptQuorum n\'en a trouvé aucune. La certification UL 3700 est allée d\'abord, en juillet 2026, à des micro-onduleurs de Hoymiles et APsystems (solar.com). Consultez l\'annuaire d\'UL Solutions.
+- L\'AC180 est l\'une des stations d\'alimentation portables de la série AC de BLUETTI, affichée à 499 $ en août 2026, avec 1 152 Wh de capacité, 1 800 W de sortie CA (2 700 W en pointe via le mode Power Lifting) et jusqu\'à 500 W d\'entrée solaire. C\'est une station d\'alimentation hors réseau à usa
+- Peut-on acheter le BLUETTI Balco 500 ?
+- BLUETTI l\'a présenté en mai 2026 et [CleanTechnica](https://cleantechnica.com/2026/09/11/bluetti-launches-new-energy-solutions-for-work-home-life-on-the-move-at-ifa-2026/) a indiqué en septembre 2026 un lancement prévu en novembre 2026. PromptQuorum n\'a pas pu confirmer sur une boutique BLUETTI qu
+- BLUETTI est-elle une entreprise chinoise ?
+- Oui. BLUETTI est la marque de Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), à Shenzhen, en Chine. Elle a aussi une activité américaine à Las Vegas.
+- Combien coûtent les Balco 260 et Balco 500 ?
+- Au lancement de mai 2026, [ESS News](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/) indiquait 849 € pour le Balco 260, 1 599 € pour le Balco 500 et 679 € pour la batterie d\'extension BC-260. Une [offre signalée le 2 octobre 202
+- BLUETTIは中国のブランドです。深圳の親会社Delan Minghai（PowerOakとも呼ばれる）は2026年2月に香港上場を申請しました。ベランダ向けには系統連系型のBalco 260とBalco 500があり、2026年5月に発表され、まずフランスとドイツで展開されました。ポータブル電源の電力をベランダシステムに送るBalco Transfer Hubもあります。PromptQuorumはこれらの製品を試験していません。
+- **BLUETTIは、PowerOak（Shenzhen Poweroak Newener）の名でも知られる中国企業、Shenzhen Delan Minghai New Energy Co., Ltd.のブランドです。2026年2月の香港上場申請を伝える中国の報道は、同社の設立を2013年とし、支配株主はYin Xiangzhu氏（51.70%）としています。** ベランダ向けのBalco 260とBalco 500は系統連系型の蓄電池で、2026年5月に発表され、まずフランスとドイツ向けに展開されました。米国で販売されるAC180などのACシリーズは自身の電池を充電するもので、単体では家庭
+- BLUETTIは中国のShenzhen Delan Minghai New Energy Co., Ltd.（PowerOak）に属します。BLUETTIの沿革は研究開発チームの発足を2009年とし、上場申請に関する中国の報道は会社の設立を2013年、支配株主をYin Xiangzhu氏（51.70%）としています。
+- 系統連系型のBalco 260（2.56 kWh、15 kWhまで拡張）とBalco 500（5.02 kWh、ベランダモードで最大800 W）は2026年5月に発表され、まずフランスとドイツで展開されました。
+- AC180（1,152 Wh、太陽光入力は最大500 W、2026年8月時点の表示価格499ドル）などのACシリーズは自身の電池を充電するもので、単体では家庭の系統に給電しません。別売のBalco Transfer Hubは、ポータブル電源から最大800 Wをベランダシステムに送れます。
+- 米国のプラグイン太陽光規格UL 3700を取得したBLUETTI製品は、PromptQuorumの調査では見つかりませんでした。把握している最初の認証はHoymilesとAPsystemsのマイクロインバーターです。
+- 深圳のDelan Minghai（PowerOak）の中国ブランド。2026年2月に香港上場を申請。
+- BLUETTIは、PowerOak（Shenzhen Poweroak Newener）とも呼ばれるShenzhen Delan Minghai New Energy Co., Ltd.の中国ブランドです。BLUETTIの沿革は研究開発チームの発足を2009年（深圳）、初のリチウム蓄電ステーションを2011年とし、[上場申請に関する中国の報道](https://news.qq.com/rain/a/20260216A03QHD00)は会社の設立を2013年としています。同社は2026年2月15日に香港メインボードへの上場を申請しました。株式の取引開始を伝える情報は見つかっていません。BLUET
+- BLUETTIは、2026年2月に香港上場を申請した中国企業Shenzhen Delan Minghai New Energy Co., Ltd.（PowerOak）のベランダ太陽光・ポータブル電源ブランドです。
+- BLUETTIはポータブル電源と、欧州向けに系統連系型のベランダ蓄電池を販売する中国企業です。株式の取引開始は確認できていません。
+- BLUETTIによると研究開発は2009年、初の蓄電ステーションは2011年。2026年2月に上場申請、5月にBalco発表。
+- BLUETTIの沿革は研究開発チームを2009年、初のリチウム蓄電ステーションを2011年とし、二次情報はブランド開始を2019年または2020年としています。親会社は2026年2月15日に香港上場を申請しました。BLUETTIは[2026年5月19日にBalco 260、Balco 500、Balco Transfer Hubを発表し](https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-systems-for-balcony-pv/)、[2026年9月のIFA](https://cleantechnica.
+- 米国のACシリーズは太陽光パネルとオフグリッドで組み合わされる(バッテリーを充電)。EUのBalcoシリーズは系統連系型(コンセントに給電。ドイツの規則では出力はAC800Wまで)。
+- 米国では、AC180（1,152 Wh、AC 1,800 W、太陽光入力最大500 W）などのACシリーズをソーラーパネルと組み合わせられますが、充電されるのは本体の電池です。ベランダ向けの[Balco 260とBalco 500](https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-systems-for-balcony-pv/)はインバーターを内蔵します。Balco 260は2.56 kWh（15 kWhまで拡張）で太陽光入力最大2,400 W、Balco 500は5.02 kWhで太陽光入力最大4.36 
+- ACシリーズ単体はオフグリッド。系統連系のBalcoシリーズはフランスとドイツで開始。
+- ACシリーズは米国で販売されており、オフグリッドで使う限りプラグイン太陽光の州法の対象外です。10州（ユタ、メイン、バージニア、メリーランド、コロラド、コネチカット、バーモント、ニューハンプシャー、ニュージャージー、カリフォルニア）が同法に署名し、ニューヨーク州の法案は2026年12月13日時点で知事の署名待ちでした。これらの州向けのBLUETTIベランダ製品は確認できませんでした。Balcoシリーズは[フランスとドイツで始まり、他国は順次とされています](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-
+- ベランダ太陽光の供給網には、パネルメーカー、マイクロインバーターと電池のメーカー、キット再販業者の3層があります。BLUETTIは自社のポータブル電源とベランダ蓄電池を直接販売しており、EcoFlow、Anker SOLIX、Jackeryと同じく複数の層にまたがります。製品は汎用ポータブル電源と、欧州向け系統連系型のBalcoシリーズの2系統です。
+- 800 W上限はBalcoシリーズの説明によるもの。公開されたVDE-AR-N 4105証明書は未確認。
+- BLUETTIはBalco 260とBalco 500が[800 Wの系統給電上限](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/)に適合すると説明しています。公開されたVDE-AR-N 4105証明書は見つかりませんでした。800 Wより高く設定できるモデルもあるため、地域の規則に合わせて設定を確認してください。米国のUL 3700認証は2026年7月に[HoymilesとAPsystemsのマイクロイン
+- BLUETTIは深圳のShenzhen Delan Minghai New Energy Co., Ltd.（PowerOak）のブランドです。2026年2月の上場申請に関する中国の報道では、Yin Xiangzhu氏と同氏が支配する持株会社が51.70%を保有します。BLUETTIは広報で共同創業者としてWonder氏とJames氏も挙げています。
+- 2026年12月13日時点で確認できた限り、上場していません。親会社Delan Minghaiは2026年2月15日に香港上場を申請しましたが、申請は上場ではなく、購入できるBLUETTI株は把握していません。投資助言ではありません。
+- はい、欧州向けにあります。Balco 260とBalco 500はインバーター内蔵の蓄電池で家庭の系統に給電し、フランスとドイツで始まりました。Balco Transfer Hubを使うとポータブル電源をベランダシステムに接続できます。
+- 本体の電池を充電するだけなら系統に接続しないため、対象外です。UL 3700認証のBLUETTI製品は確認できていないため、ポータブル電源を壁のコンセントにつないで逆流させないでください。
+- 見つかりませんでした。UL 3700は2026年7月にHoymilesとAPsystemsのマイクロインバーターが最初に取得しました（solar.com）。最新の一覧はUL Solutionsで確認してください。
+- AC180は、BLUETTIのACシリーズポータブル電源の一つで、2026年8月時点の掲載価格は499ドル、容量は1,152Wh、AC出力は1,800W(Power Liftingモード使用時の瞬間最大出力2,700W)、最大太陽光入力は500Wです。これは汎用のオフグリッド電源であり、系統連系型のベランダ太陽光発電システムではありません。
+- BLUETTIは2026年5月に発表し、[CleanTechnica](https://cleantechnica.com/2026/09/11/bluetti-launches-new-energy-solutions-for-work-home-life-on-the-move-at-ifa-2026/)は2026年9月に11月発売予定と報じました。BLUETTIのストアで販売中であることは確認できていないため、注文前に確認してください。
+- はい。BLUETTIは中国・深圳のShenzhen Delan Minghai New Energy Co., Ltd.（PowerOak）のブランドで、米国ではラスベガスに事業拠点があります。
+- 2026年5月の発表時、[ESS News](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/)はBalco 260を849ユーロ、Balco 500を1,599ユーロ、拡張電池BC-260を679ユーロと伝えました。[2026年10月2日に報じられたセール](https://www.basicthinking.de/blog/2026/10/02/bluetti-balco-260-all-in-one-so
+- BLUETTI（铂陆帝）是中国品牌。其深圳母公司德兰明海（亦称 PowerOak）于2026年2月申请在香港上市。阳台产品有并网的 Balco 260 和 Balco 500，2026年5月发布，首先面向法国和德国；另有 Balco Transfer Hub，可把移动电源的电力接入阳台系统。PromptQuorum 未测试过这些产品。
+- **BLUETTI 是中国公司深圳市德兰明海新能源股份有限公司（亦称 PowerOak / Shenzhen Poweroak Newener）旗下品牌；中国媒体报道其2026年2月赴港上市申请时称公司成立于2013年，尹相柱为控股股东，持股51.70%。** 阳台产品 Balco 260 和 Balco 500 是并网储能，2026年5月发布，首先面向法国和德国。在美国销售的 AC 系列移动电源（如 AC180）给自身电池充电，单独使用不向家庭电网供电。
+- BLUETTI 隶属于中国的深圳市德兰明海新能源股份有限公司（PowerOak）。BLUETTI 官方沿革称研发团队成立于2009年；有关上市申请的中国媒体报道称公司成立于2013年，控股股东为尹相柱（51.70%）。
+- 并网储能 Balco 260（2.56 kWh，可扩展至15 kWh）和 Balco 500（5.02 kWh，阳台插电模式最高800 W）于2026年5月发布，首先面向法国和德国。
+- AC180（1,152 Wh，光伏输入最高500 W，2026年8月标价499美元）等 AC 系列电源给自身电池充电，单独使用不向家庭电网供电。另售的 Balco Transfer Hub 可把移动电源最高800 W接入阳台系统。
+- PromptQuorum 未发现任何通过 UL 3700（美国插电式光伏标准）认证的 BLUETTI 产品。已知最早的认证授予了 Hoymiles 和 APsystems 的微型逆变器。
+- 深圳德兰明海（PowerOak）旗下中国品牌；2026年2月申请香港上市。
+- BLUETTI 是深圳市德兰明海新能源股份有限公司（亦称 PowerOak）旗下的中国品牌。BLUETTI 官方沿革称研发团队2009年成立于深圳，首座锂电储能电站建于2011年；[有关上市申请的中国媒体报道](https://news.qq.com/rain/a/20260216A03QHD00)称公司成立于2013年。公司于2026年2月15日向港交所主板递交上市申请；PromptQuorum 未发现股票已开始交易的消息。BLUETTI 称产品销往120多个国家和地区，在美国拉斯维加斯设有 BLUETTI Power Inc.。
+- BLUETTI 是中国公司德兰明海（PowerOak）旗下的阳台光伏与移动电源品牌，该公司于2026年2月申请在香港上市。
+- BLUETTI 是一家中国企业，销售移动电源，并面向欧洲销售并网阳台储能。PromptQuorum 未发现其股票已开始交易。
+- 据 BLUETTI：研发团队2009年成立，首座储能电站2011年；2026年2月申请上市，5月发布 Balco。
+- BLUETTI 官方沿革称研发团队成立于2009年，首座锂电储能电站建于2011年；二手资料称品牌于2019或2020年推出。母公司2026年2月15日递交香港上市申请。BLUETTI [于2026年5月19日发布 Balco 260、Balco 500 和 Balco Transfer Hub](https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-systems-for-balcony-pv/)，并在[2026年9月的 IFA 展](https://cleantechnica.com/2026/09/11/b
+- 美国市场的AC系列与太阳能板离网搭配使用(为电池充电);欧盟市场的Balco系列为并网系统(为墙壁插座供电；德国规定输出上限为800瓦交流)。
+- 在美国，AC180（1,152 Wh，交流1,800 W，光伏输入最高500 W）等 AC 系列可搭配光伏板，但充的是电源自身电池。阳台用的[Balco 260 和 Balco 500](https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-systems-for-balcony-pv/)内置逆变器：Balco 260 容量2.56 kWh（可扩展至15 kWh），光伏输入最高2,400 W；Balco 500 容量5.02 kWh，光伏输入最高4.36 kW，阳台插电模式最高800 W。Balco Transf
+- AC 系列单独使用为离网；并网的 Balco 系列首先在法国和德国上市。
+- AC 系列在美国销售；离网使用时不受插电式光伏法律约束。已有10个州签署此类法律（犹他、缅因、弗吉尼亚、马里兰、科罗拉多、康涅狄格、佛蒙特、新罕布什尔、新泽西和加利福尼亚），纽约州法案截至2026年12月13日仍待州长签署。PromptQuorum 未发现面向这些州销售的 BLUETTI 阳台系统。Balco 系列[首先在法国和德国上市，其他国家随后](https://www.techradar.com/pro/6-key-takeaways-from-the-bluetti-balco-launch-what-you-need-to-know-about-the-new-plug-and-p
+- 阳台光伏产业链分三层：光伏板厂商、微型逆变器与电池厂商、套装经销商。BLUETTI 直接向消费者销售自家移动电源和阳台储能，因此覆盖不止一层，与 EcoFlow、Anker SOLIX、Jackery 类似。产品分两类：通用移动电源，以及面向欧洲的并网 Balco 系列。
+- 800 W上限为 Balco 系列的官方说法；PromptQuorum 未发现公开的 VDE-AR-N 4105 证书。
+- BLUETTI 称 Balco 260 和 Balco 500 符合[800 W并网馈电上限](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/)；PromptQuorum 未发现公开的 VDE-AR-N 4105 证书。部分型号可设定高于800 W，请按当地规定核对设置。美国首批 UL 3700 认证于2026年7月授予[Hoymiles 和 APsystems 的微型逆变器](https://www.sol
+- BLUETTI 属于深圳市德兰明海新能源股份有限公司（PowerOak）。据中国媒体对2026年2月上市申请的报道，尹相柱及其控制的持股平台合计持股51.70%。BLUETTI 宣传中还提到联合创始人 Wonder 和 James。
+- 就 PromptQuorum 截至2026年12月13日所查，尚未上市。母公司德兰明海于2026年2月15日申请在香港上市；申请不等于上市，我们未见可买的 BLUETTI 股票。本文不构成投资建议。
+- 有，面向欧洲。Balco 260 和 Balco 500 是内置逆变器、向家庭电网供电的储能系统，首先在法国和德国上市。Balco Transfer Hub 可让移动电源接入阳台系统。
+- 只给自身电池充电时并未接入电网，因此不受约束。我们未发现有 UL 3700 认证的 BLUETTI 产品，请勿把移动电源插入墙插向电网反送电。
+- 未发现。UL 3700 于2026年7月首先授予 Hoymiles 和 APsystems 的微型逆变器（solar.com）。最新名录请查询 UL Solutions。
+- AC180是BLUETTI的AC系列便携电源之一,2026年8月标价499美元,容量1,152Wh,交流输出1,800瓦(通过Power Lifting模式可实现2,700瓦峰值输出),最大太阳能输入500瓦。这是一款通用型离网电源,而非并网型阳台光伏系统。
+- BLUETTI Balco 500 现在能买到吗？
+- BLUETTI 于2026年5月发布该机，[CleanTechnica](https://cleantechnica.com/2026/09/11/bluetti-launches-new-energy-solutions-for-work-home-life-on-the-move-at-ifa-2026/)在2026年9月报道称计划11月上市。PromptQuorum 无法在 BLUETTI 官方商店确认其已开售，下单前请核实。
+- 是的。BLUETTI 是中国深圳的德兰明海（PowerOak）旗下品牌，在美国拉斯维加斯也有业务。
+- Balco 260 和 Balco 500 多少钱？
+- 2026年5月发布时，[ESS News](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/)报道 Balco 260 为849欧元、Balco 500 为1,599欧元、BC-260 扩展电池679欧元。[2026年10月2日报道的优惠](https://www.basicthinking.de/blog/2026/10/02/bluetti-balco-260-all-in-one-solarspeiche
+- BLUETTI es una marca china. Su matriz en Shenzhen, Delan Minghai (también llamada PowerOak), solicitó en febrero de 2026 cotizar en la Bolsa de Hong Kong. Para balcones ofrece los sistemas conectados a la red Balco 260 y Balco 500, presentados en mayo de 2026 primero para Francia y Alemania, además 
+- **BLUETTI es la marca de Shenzhen Delan Minghai New Energy Co., Ltd., una empresa china conocida también como PowerOak (Shenzhen Poweroak Newener); la prensa china, sobre su solicitud de salida a bolsa en Hong Kong de febrero de 2026, fecha la empresa en 2013 y señala a Yin Xiangzhu como accionista 
+- BLUETTI pertenece a Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), en China. La historia de BLUETTI fecha su equipo de I+D en 2009; la prensa china sobre la salida a bolsa fecha la empresa en 2013 y señala a Yin Xiangzhu como accionista de control (51,70 %).
+- Las baterías conectadas a la red Balco 260 (2,56 kWh, ampliable a 15 kWh) y Balco 500 (5,02 kWh, hasta 800 W en modo balcón) se presentaron en mayo de 2026, primero para Francia y Alemania.
+- Las estaciones de la serie AC como la AC180 (1.152 Wh, 500 W solares como máximo, listada a 499 $ en agosto de 2026) cargan su propia batería y no alimentan por sí solas la red de casa. El Balco Transfer Hub, aparte, puede inyectar hasta 800 W de una estación en un sistema de balcón.
+- PromptQuorum no encontró ningún producto BLUETTI con certificación UL 3700, la norma estadounidense para solar enchufable. Los primeros certificados que conocemos son de microinversores de Hoymiles y APsystems.
+- Marca china de Delan Minghai (PowerOak), de Shenzhen; solicitud de salida a bolsa en Hong Kong en febrero de 2026.
+- BLUETTI es una marca china de Shenzhen Delan Minghai New Energy Co., Ltd., también llamada PowerOak (Shenzhen Poweroak Newener). La historia de BLUETTI fecha su equipo de I+D en 2009 en Shenzhen y su primera estación de almacenamiento de litio en 2011; [la prensa china sobre la salida a bolsa](https
+- BLUETTI es la marca de solar de balcón y estaciones portátiles de Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), empresa china que solicitó cotizar en Hong Kong en febrero de 2026.
+- BLUETTI es una empresa china que vende baterías portátiles y, para Europa, almacenamiento de balcón conectado a la red. PromptQuorum no ha visto que sus acciones coticen todavía.
+- Equipo de I+D en 2009 y primera estación en 2011 según BLUETTI; solicitud bursátil en febrero de 2026; Balco presentada en mayo de 2026.
+- La historia de BLUETTI fecha el equipo de I+D en 2009 y la primera estación de almacenamiento de litio en 2011; fuentes secundarias sitúan el lanzamiento de la marca en 2019 o 2020. La matriz solicitó salir a bolsa en Hong Kong el 15 de febrero de 2026. BLUETTI [presentó Balco 260, Balco 500 y Balco
+- La serie AC estadounidense se combina fuera de red con paneles solares (carga una batería); la serie Balco de la UE está conectada a la red (alimenta una toma de corriente; las normas alemanas limitan la salida a 800 W CA).
+- En EE. UU., las estaciones de la serie AC como la AC180 (1.152 Wh, 1.800 W AC, 500 W solares como máximo) pueden unirse a un panel; eso carga la batería de la estación. Para balcones, [Balco 260 y Balco 500](https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-systems-for-balcony-pv/)
+- Las estaciones AC son aisladas por sí solas; la serie Balco conectada a la red arrancó en Francia y Alemania.
+- Las estaciones de la serie AC se venden en EE. UU.; usadas aisladas, no entran en las leyes de solar enchufable. Diez estados han firmado esas leyes (Utah, Maine, Virginia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, Nueva Jersey y California) y el proyecto de Nueva York seguía esperand
+- La cadena del solar de balcón tiene tres niveles: fabricantes de paneles, fabricantes de microinversores y baterías, y revendedores de kits. BLUETTI vende directamente sus estaciones y baterías de balcón, así que cubre más de un nivel, como EcoFlow, Anker SOLIX y Jackery. Tiene dos familias: estacio
+- Límite de 800 W declarado para la serie Balco; PromptQuorum no encontró certificado VDE-AR-N 4105 publicado.
+- BLUETTI indica que Balco 260 y Balco 500 cumplen el [límite de inyección de 800 W](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/); PromptQuorum no encontró un certificado VDE-AR-N 4105 publicado. Algunos modelos pueden ajustarse
+- BLUETTI pertenece a Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), de Shenzhen. Según la prensa china sobre la solicitud de febrero de 2026, Yin Xiangzhu y las sociedades que controla tienen el 51,70 %. BLUETTI también menciona en su publicidad a los cofundadores Wonder y James.
+- No, por lo que PromptQuorum pudo encontrar a 13 de diciembre de 2026. La matriz Delan Minghai solicitó el 15 de febrero de 2026 cotizar en Hong Kong; solicitar no es cotizar, y no conocemos acciones de BLUETTI que se puedan comprar. No es asesoramiento de inversión.
+- Sí, en Europa. Balco 260 y Balco 500 son baterías con inversor integrado que inyectan en la red de casa; arrancaron en Francia y Alemania. El Balco Transfer Hub permite que estaciones portátiles alimenten un sistema de balcón.
+- No mientras solo cargue su propia batería: entonces no está conectada a la red. No encontramos productos BLUETTI con certificación UL 3700, así que no enchufes una estación a la pared para inyectar energía.
+- PromptQuorum no encontró ninguna. UL 3700 fue primero, en julio de 2026, para microinversores de Hoymiles y APsystems (solar.com). Consulta el directorio de UL Solutions.
+- La AC180 es una de las estaciones de energía portátiles de la serie AC de BLUETTI, que figuraba a 499 $ en agosto de 2026, con 1.152 Wh de capacidad, 1.800 W de salida CA (2.700 W en pico mediante el modo Power Lifting) y hasta 500 W de entrada solar. Es una estación de energía fuera de red de uso g
+- ¿Ya se puede comprar la BLUETTI Balco 500?
+- BLUETTI la presentó en mayo de 2026 y [CleanTechnica](https://cleantechnica.com/2026/09/11/bluetti-launches-new-energy-solutions-for-work-home-life-on-the-move-at-ifa-2026/) informó en septiembre de 2026 de un lanzamiento previsto para noviembre de 2026. PromptQuorum no pudo confirmar en una tienda 
+- ¿Es BLUETTI una empresa china?
+- Sí. BLUETTI es la marca de Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), de Shenzhen, China. También tiene actividad en EE. UU. desde Las Vegas.
+- ¿Cuánto cuestan las Balco 260 y Balco 500?
+- En el lanzamiento de mayo de 2026, [ESS News](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/) citó 849 € para la Balco 260, 1.599 € para la Balco 500 y 679 € para la batería de ampliación BC-260. Una [oferta publicada el 2 de oct
+- A BLUETTI é uma marca chinesa. A controladora em Shenzhen, Delan Minghai (também chamada PowerOak), pediu em fevereiro de 2026 para listar ações em Hong Kong. Para varandas, oferece os sistemas conectados à rede Balco 260 e Balco 500, apresentados em maio de 2026 primeiro para a França e a Alemanha,
+- **BLUETTI é a marca da Shenzhen Delan Minghai New Energy Co., Ltd., empresa chinesa também conhecida como PowerOak (Shenzhen Poweroak Newener); a imprensa chinesa, ao noticiar o pedido de listagem em Hong Kong de fevereiro de 2026, data a empresa de 2013 e aponta Yin Xiangzhu como acionista controla
+- A BLUETTI pertence à Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), na China. O histórico da BLUETTI data a equipe de P&D de 2009; a imprensa chinesa sobre o pedido de listagem data a empresa de 2013 e aponta Yin Xiangzhu como controlador (51,70%).
+- As baterias conectadas à rede Balco 260 (2,56 kWh, expansível até 15 kWh) e Balco 500 (5,02 kWh, até 800 W no modo varanda) foram apresentadas em maio de 2026, primeiro para França e Alemanha.
+- Estações da série AC como a AC180 (1.152 Wh, no máximo 500 W solares, listada a US$ 499 em agosto de 2026) carregam a própria bateria e sozinhas não alimentam a rede da casa. O Balco Transfer Hub, vendido à parte, pode injetar até 800 W de uma estação num sistema de varanda.
+- A PromptQuorum não encontrou produto BLUETTI com certificação UL 3700, a norma dos EUA para solar plug-in. Os primeiros certificados que conhecemos são de microinversores da Hoymiles e da APsystems.
+- Marca chinesa da Delan Minghai (PowerOak), de Shenzhen; pedido de listagem em Hong Kong em fevereiro de 2026.
+- A BLUETTI é uma marca chinesa da Shenzhen Delan Minghai New Energy Co., Ltd., também chamada PowerOak (Shenzhen Poweroak Newener). O histórico da BLUETTI data a equipe de P&D de 2009 em Shenzhen e a primeira estação de armazenamento de lítio de 2011; [a imprensa chinesa sobre o pedido de listagem](h
+- BLUETTI é a marca de solar de varanda e estações portáteis da Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), empresa chinesa que pediu listagem em Hong Kong em fevereiro de 2026.
+- A BLUETTI é uma empresa chinesa que vende baterias portáteis e, para a Europa, armazenamento de varanda conectado à rede. A PromptQuorum não viu as ações começarem a ser negociadas.
+- Equipe de P&D em 2009 e primeira estação em 2011 segundo a BLUETTI; pedido de listagem em fevereiro de 2026; Balco em maio de 2026.
+- O histórico da BLUETTI data a equipe de P&D de 2009 e a primeira estação de armazenamento de lítio de 2011; fontes secundárias situam o lançamento da marca em 2019 ou 2020. A controladora pediu listagem em Hong Kong em 15 de fevereiro de 2026. A BLUETTI [apresentou o Balco 260, o Balco 500 e o Balco
+- A série AC americana se combina fora da rede com painéis solares (carrega uma bateria); a série Balco da UE é conectada à rede (alimenta uma tomada; as regras alemãs limitam a saída a 800 W CA).
+- Nos EUA, estações da série AC como a AC180 (1.152 Wh, 1.800 W CA, no máximo 500 W solares) podem ser ligadas a um painel; isso carrega a bateria da estação. Para varandas, [Balco 260 e Balco 500](https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-systems-for-balcony-pv/) têm inverso
+- Sozinhas, as estações AC são fora da rede; a série Balco, conectada à rede, começou na França e na Alemanha.
+- As estações da série AC são vendidas nos EUA; usadas fora da rede, não entram nas leis de solar plug-in. Dez estados assinaram essas leis (Utah, Maine, Virgínia, Maryland, Colorado, Connecticut, Vermont, New Hampshire, Nova Jersey e Califórnia) e o projeto de Nova York ainda aguardava a governadora 
+- A cadeia da energia solar de varanda tem três níveis: fabricantes de painéis, fabricantes de microinversores e baterias e revendedores de kits. A BLUETTI vende direto suas estações e baterias de varanda e cobre mais de um nível, como EcoFlow, Anker SOLIX e Jackery. Tem duas famílias: estações portát
+- Limite de 800 W informado para a série Balco; a PromptQuorum não encontrou certificado VDE-AR-N 4105 publicado.
+- A BLUETTI informa que Balco 260 e Balco 500 cumprem o [limite de injeção de 800 W](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/); a PromptQuorum não encontrou certificado VDE-AR-N 4105 publicado. Alguns modelos podem ser ajusta
+- A BLUETTI pertence à Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), de Shenzhen. Segundo a imprensa chinesa sobre o pedido de fevereiro de 2026, Yin Xiangzhu e as holdings que ele controla detêm 51,70%. A BLUETTI também cita na publicidade os cofundadores Wonder e James.
+- Não, pelo que a PromptQuorum encontrou até 13 de dezembro de 2026. A controladora Delan Minghai pediu em 15 de fevereiro de 2026 listagem em Hong Kong; pedido não é listagem, e não conhecemos ações da BLUETTI à venda. Não é recomendação de investimento.
+- Sim, na Europa. Balco 260 e Balco 500 são baterias com inversor integrado que injetam na rede da casa; começaram na França e na Alemanha. O Balco Transfer Hub permite que estações portáteis alimentem um sistema de varanda.
+- Não enquanto ela só carrega a própria bateria: aí não está ligada à rede. Não encontramos produto BLUETTI com certificação UL 3700, portanto não ligue uma estação na tomada para injetar energia.
+- A PromptQuorum não encontrou nenhuma. A UL 3700 foi primeiro, em julho de 2026, para microinversores da Hoymiles e da APsystems (solar.com). Consulte o diretório da UL Solutions.
+- A AC180 é uma das estações de energia portáteis da série AC da BLUETTI, listada por US$ 499 em agosto de 2026, com capacidade de 1.152 Wh, saída CA de 1.800 W (2.700 W de pico via modo Power Lifting) e entrada solar de até 500 W. É uma estação de energia fora da rede de uso geral, não um sistema sol
+- Já dá para comprar o BLUETTI Balco 500?
+- A BLUETTI o apresentou em maio de 2026 e a [CleanTechnica](https://cleantechnica.com/2026/09/11/bluetti-launches-new-energy-solutions-for-work-home-life-on-the-move-at-ifa-2026/) noticiou em setembro de 2026 um lançamento previsto para novembro de 2026. A PromptQuorum não conseguiu confirmar numa lo
+- A BLUETTI é uma empresa chinesa?
+- Sim. BLUETTI é a marca da Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak), de Shenzhen, na China. Também tem operação nos EUA em Las Vegas.
+- Quanto custam o Balco 260 e o Balco 500?
+- No lançamento de maio de 2026, a [ESS News](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/) citou € 849 para o Balco 260, € 1.599 para o Balco 500 e € 679 para a bateria de expansão BC-260. Uma [oferta noticiada em 2 de outubro d
+- BLUETTI علامة صينية. قدّمت الشركة الأم في شنتشن، Delan Minghai (المعروفة أيضًا باسم PowerOak)، في فبراير 2026 طلب إدراج في هونغ كونغ. للشرفات تقدم نظامي التخزين المتصلين بالشبكة Balco 260 و Balco 500، وأُعلنا في مايو 2026 لفرنسا وألمانيا أولًا، إضافة إلى Balco Transfer Hub الذي يضخ طاقة محطة محمولة 
+- **BLUETTI هي علامة شركة Shenzhen Delan Minghai New Energy Co., Ltd. الصينية المعروفة أيضًا باسم PowerOak (Shenzhen Poweroak Newener)؛ وتؤرخ تقارير صحفية صينية عن طلب إدراجها في هونغ كونغ في فبراير 2026 تأسيس الشركة بعام 2013 وتذكر أن Yin Xiangzhu هو المساهم المسيطر بنسبة 51.70%.** للشرفات، يعد Balco
+- تتبع BLUETTI شركة Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak) في الصين. يؤرخ سجل BLUETTI فريق البحث والتطوير بعام 2009، وتؤرخ التقارير الصينية عن طلب الإدراج الشركة بعام 2013 وتذكر Yin Xiangzhu مساهمًا مسيطرًا (51.70%).
+- أُعلن عن النظامين المتصلين بالشبكة Balco 260 (سعة 2.56 kWh قابلة للتوسعة إلى 15 kWh) و Balco 500 (سعة 5.02 kWh، حتى 800 W في وضع الشرفة) في مايو 2026 لفرنسا وألمانيا أولًا.
+- محطات سلسلة AC مثل AC180 (سعة 1,152 Wh ومدخل شمسي أقصاه 500 W، ومدرجة بسعر 499 دولارًا في أغسطس 2026) تشحن بطاريتها ولا تغذي شبكة المنزل بمفردها. ويمكن لـ Balco Transfer Hub المنفصل ضخ حتى 800 W من محطة في منظومة الشرفة.
+- لم تجد PromptQuorum أي منتج من BLUETTI حاصل على اعتماد UL 3700، المعيار الأمريكي للطاقة الشمسية القابلة للتوصيل بالمقبس. أول الشهادات التي نعرفها مُنحت لمحولات دقيقة من Hoymiles و APsystems.
+- علامة صينية تابعة لـ Delan Minghai (PowerOak) في شنتشن؛ طلب إدراج في هونغ كونغ في فبراير 2026.
+- BLUETTI علامة صينية تابعة لشركة Shenzhen Delan Minghai New Energy Co., Ltd. المعروفة أيضًا باسم PowerOak. يؤرخ سجل BLUETTI فريق البحث والتطوير بعام 2009 في شنتشن وأول محطة تخزين ليثيوم بعام 2011، وتؤرخ [التقارير الصينية عن طلب الإدراج](https://news.qq.com/rain/a/20260216A03QHD00) الشركة نفسها بعام 2
+- BLUETTI هي علامة الطاقة الشمسية للشرفات ومحطات الطاقة المحمولة التابعة لشركة Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak) الصينية التي طلبت الإدراج في هونغ كونغ في فبراير 2026.
+- BLUETTI شركة صينية تبيع بطاريات محمولة، ولأوروبا تخزين شرفة متصلًا بالشبكة. لم تجد PromptQuorum ما يدل على بدء تداول أسهمها.
+- فريق البحث 2009 وأول محطة 2011 وفق BLUETTI؛ طلب الإدراج فبراير 2026؛ إعلان Balco مايو 2026.
+- يؤرخ سجل BLUETTI فريق البحث والتطوير بعام 2009 وأول محطة تخزين ليثيوم بعام 2011، وتضع مصادر ثانوية إطلاق العلامة في 2019 أو 2020. تقدمت الشركة الأم بطلب إدراج في هونغ كونغ في 15 فبراير 2026. و[أعلنت BLUETTI عن Balco 260 و Balco 500 و Balco Transfer Hub في 19 مايو 2026](https://www.pv-magazine.com/20
+- سلسلة AC الأمريكية تُقترن بألواح شمسية بشكل غير متصل بالشبكة (تشحن بطارية)؛ سلسلة Balco الأوروبية متصلة بالشبكة (تغذي مقبسًا حائطيًا؛ وتحدد القواعد الألمانية الخرج عند 800 واط تيار متردد).
+- في الولايات المتحدة يمكن ربط محطات سلسلة AC مثل AC180 (سعة 1,152 Wh وخرج 1,800 W ومدخل شمسي أقصاه 500 W) بلوح شمسي، وهذا يشحن بطارية المحطة. وللشرفات يأتي [Balco 260 و Balco 500](https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-systems-for-balcony-pv/) بمحول مدمج: سعة Balco 260 هي
+- محطات AC بمفردها خارج الشبكة؛ وسلسلة Balco المتصلة بالشبكة بدأت في فرنسا وألمانيا.
+- تباع محطات سلسلة AC في الولايات المتحدة، وعند استخدامها خارج الشبكة لا تخضع لقوانين الطاقة الشمسية القابلة للتوصيل بالمقبس. وقّعت عشر ولايات هذه القوانين (يوتا وماين وفيرجينيا وماريلاند وكولورادو وكونيتيكت وفيرمونت ونيوهامبشير ونيوجيرسي وكاليفورنيا)، وكان مشروع نيويورك بانتظار الحاكمة في 13 ديسمبر 2
+- لسلسلة توريد الطاقة الشمسية للشرفات ثلاث طبقات: مصنّعو الألواح، ومصنّعو المحولات الدقيقة والبطاريات، وموزعو الأطقم. تبيع BLUETTI محطاتها ونظم تخزين الشرفة الخاصة بها مباشرة للمستهلك فتغطي أكثر من طبقة، مثل EcoFlow و Anker SOLIX و Jackery. ولديها عائلتان: محطات محمولة للاستخدام العام، وسلسلة Balco ال
+- حد 800 W كما هو معلن لسلسلة Balco؛ لم تجد PromptQuorum شهادة VDE-AR-N 4105 منشورة.
+- تقول BLUETTI إن Balco 260 و Balco 500 يلتزمان [بحد التغذية للشبكة البالغ 800 W](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/)، ولم تجد PromptQuorum شهادة VDE-AR-N 4105 منشورة. بعض الطرازات يمكن ضبطها على أكثر من 800 W، فتحقق من
+- تتبع BLUETTI شركة Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak) في شنتشن. ووفق تقارير صينية عن طلب الإدراج في فبراير 2026 يملك Yin Xiangzhu والكيانات التي يسيطر عليها 51.70%. وتذكر BLUETTI في تسويقها أيضًا المؤسسين المشاركين Wonder و James.
+- لا، وفق ما وجدته PromptQuorum حتى 13 ديسمبر 2026. تقدمت الشركة الأم Delan Minghai في 15 فبراير 2026 بطلب إدراج في هونغ كونغ، والطلب ليس إدراجًا، ولا نعرف سهمًا لـ BLUETTI متاحًا للشراء. هذا ليس نصيحة استثمارية.
+- نعم في أوروبا. Balco 260 و Balco 500 نظاما تخزين بمحول مدمج يغذيان شبكة المنزل، وقد بدآ في فرنسا وألمانيا. ويتيح Balco Transfer Hub للمحطات المحمولة تغذية منظومة الشرفة.
+- ليس ما دامت تشحن بطاريتها فقط، فهي عندئذ غير متصلة بالشبكة. لم نجد منتجًا من BLUETTI معتمدًا وفق UL 3700، فلا توصل محطة بمقبس الحائط لضخ الطاقة.
+- لم تجد PromptQuorum أيًا منها. ذهب اعتماد UL 3700 أولًا في يوليو 2026 إلى محولات دقيقة من Hoymiles و APsystems (solar.com). راجع دليل UL Solutions.
+- AC180 هي إحدى محطات الطاقة المحمولة من سلسلة AC التابعة لـ BLUETTI، وكانت مدرجة بسعر 499 دولارًا في أغسطس 2026، وسعة 1,152 واط ساعة، وخرج تيار متردد 1,800 واط (بذروة 2,700 واط عبر وضع Power Lifting)، وحد أقصى لخرج الطاقة الشمسية يبلغ 500 واط. إنها محطة طاقة غير متصلة بالشبكة متعددة الاستخدامات، وليس
+- هل يمكن شراء BLUETTI Balco 500 الآن؟
+- أعلنت BLUETTI عنه في مايو 2026، وذكرت [CleanTechnica](https://cleantechnica.com/2026/09/11/bluetti-launches-new-energy-solutions-for-work-home-life-on-the-move-at-ifa-2026/) في سبتمبر 2026 أن إطلاقه مقرر في نوفمبر 2026. لم تتمكن PromptQuorum من تأكيد بيعه في متجر BLUETTI، فتحقق قبل الطلب.
+- نعم. BLUETTI علامة شركة Shenzhen Delan Minghai New Energy Co., Ltd. (PowerOak) ومقرها شنتشن بالصين، ولها نشاط أمريكي في لاس فيغاس.
+- كم سعر Balco 260 و Balco 500؟
+- عند الإطلاق في مايو 2026 ذكرت [ESS News](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/) سعر 849 يورو لـ Balco 260 و1,599 يورو لـ Balco 500 و679 يورو لبطارية التوسعة BC-260. و[عرض أُعلن في 2 أكتوبر 2026](https://www.basicthinking
+- BLUETTI는 중국 브랜드입니다. 선전의 모회사 Delan Minghai(PowerOak으로도 불림)는 2026년 2월 홍콩 상장을 신청했습니다. 발코니용으로는 2026년 5월 발표되어 프랑스와 독일에서 먼저 출시된 계통 연계형 Balco 260과 Balco 500이 있고, 휴대용 파워스테이션의 전력을 발코니 시스템에 보내는 Balco Transfer Hub도 있습니다. PromptQuorum은 이 제품들을 시험하지 않았습니다.
+- **BLUETTI는 PowerOak(Shenzhen Poweroak Newener)으로도 알려진 중국 기업 Shenzhen Delan Minghai New Energy Co., Ltd.의 브랜드입니다. 2026년 2월 홍콩 상장 신청을 다룬 중국 언론은 회사 설립을 2013년으로, 지배주주를 Yin Xiangzhu(51.70%)로 전합니다.** 발코니용 Balco 260과 Balco 500은 계통 연계형 저장장치로 2026년 5월 발표되어 프랑스와 독일에서 먼저 출시되었습니다. 미국에서 판매되는 AC180 같은 AC 시리즈는 자체 
+- BLUETTI는 중국의 Shenzhen Delan Minghai New Energy Co., Ltd.(PowerOak)에 속합니다. BLUETTI 연혁은 연구개발팀 출범을 2009년으로, 상장 신청을 다룬 중국 언론은 회사 설립을 2013년, 지배주주를 Yin Xiangzhu(51.70%)로 전합니다.
+- 계통 연계형 Balco 260(2.56 kWh, 15 kWh까지 확장)과 Balco 500(5.02 kWh, 발코니 모드 최대 800 W)은 2026년 5월 발표되어 프랑스와 독일에서 먼저 출시되었습니다.
+- AC180(1,152 Wh, 태양광 입력 최대 500 W, 2026년 8월 표시가 499달러) 같은 AC 시리즈는 자체 배터리를 충전하며 단독으로는 가정 계통에 공급하지 않습니다. 별매품 Balco Transfer Hub는 파워스테이션에서 최대 800 W를 발코니 시스템에 보낼 수 있습니다.
+- 미국 플러그인 태양광 표준 UL 3700 인증을 받은 BLUETTI 제품은 PromptQuorum 조사에서 확인되지 않았습니다. 알려진 첫 인증은 Hoymiles와 APsystems의 마이크로인버터에 부여되었습니다.
+- 선전 Delan Minghai(PowerOak)의 중국 브랜드. 2026년 2월 홍콩 상장 신청.
+- BLUETTI는 PowerOak으로도 불리는 Shenzhen Delan Minghai New Energy Co., Ltd.의 중국 브랜드입니다. BLUETTI 연혁은 2009년 선전에서 연구개발팀이 출범하고 2011년 첫 리튬 저장 스테이션을 만들었다고 밝히며, [상장 신청을 다룬 중국 언론](https://news.qq.com/rain/a/20260216A03QHD00)은 회사 설립을 2013년으로 전합니다. 회사는 2026년 2월 15일 홍콩 메인보드 상장을 신청했고, 주식 거래가 시작되었다는 소식은 확인되지 않았습니다. BLU
+- BLUETTI는 2026년 2월 홍콩 상장을 신청한 중국 기업 Shenzhen Delan Minghai New Energy Co., Ltd.(PowerOak)의 발코니 태양광 및 휴대용 전원 브랜드입니다.
+- BLUETTI는 휴대용 배터리와 유럽용 계통 연계형 발코니 저장장치를 판매하는 중국 기업입니다. 주식 거래가 시작되었다는 정보는 확인되지 않았습니다.
+- BLUETTI에 따르면 연구개발팀 2009년, 첫 저장 스테이션 2011년. 2026년 2월 상장 신청, 5월 Balco 발표.
+- BLUETTI 연혁은 연구개발팀을 2009년, 첫 리튬 저장 스테이션을 2011년으로 밝히며, 2차 자료는 브랜드 출시를 2019년 또는 2020년으로 전합니다. 모회사는 2026년 2월 15일 홍콩 상장을 신청했습니다. BLUETTI는 [2026년 5월 19일 Balco 260, Balco 500, Balco Transfer Hub를 발표](https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-systems-for-balcony-pv/)했고 [2026년 9월 IF
+- 미국의 AC 시리즈는 태양광 패널과 오프그리드로 결합됨(배터리 충전). EU의 Balco 시리즈는 계통 연계형임(콘센트에 전력 공급. 독일 규정상 출력은 AC 800W까지).
+- 미국에서는 AC180(1,152 Wh, AC 1,800 W, 태양광 입력 최대 500 W) 같은 AC 시리즈를 태양광 패널과 함께 쓸 수 있으며 충전되는 것은 본체 배터리입니다. 발코니용 [Balco 260과 Balco 500](https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-systems-for-balcony-pv/)에는 인버터가 내장되어 있습니다. Balco 260은 2.56 kWh(15 kWh까지 확장)에 태양광 입력 최대 2,400 W, Balco 50
+- AC 시리즈 단독은 오프그리드이며, 계통 연계형 Balco 시리즈는 프랑스와 독일에서 시작했습니다.
+- AC 시리즈는 미국에서 판매되며 오프그리드로 쓰면 플러그인 태양광법의 적용을 받지 않습니다. 10개 주(유타, 메인, 버지니아, 메릴랜드, 콜로라도, 코네티컷, 버몬트, 뉴햄프셔, 뉴저지, 캘리포니아)가 해당 법에 서명했고, 뉴욕주 법안은 2026년 12월 13일 현재 주지사 서명을 기다리고 있었습니다. 이들 주를 대상으로 한 BLUETTI 발코니 시스템은 확인되지 않았습니다. Balco 시리즈는 [프랑스와 독일에서 시작했고 다른 국가는 이후 예정입니다](https://www.techradar.com/pro/6-key-takeawa
+- 발코니 태양광 공급망은 패널 제조사, 마이크로인버터·배터리 제조사, 키트 리셀러의 세 층으로 나뉩니다. BLUETTI는 자사 파워스테이션과 발코니 저장장치를 직접 판매하므로 EcoFlow, Anker SOLIX, Jackery처럼 여러 층에 걸쳐 있습니다. 제품은 범용 휴대용 파워스테이션과 유럽용 계통 연계형 Balco 시리즈 두 계열입니다.
+- 800 W 한도는 Balco 시리즈에 대한 업체 설명이며, 공개된 VDE-AR-N 4105 인증서는 확인되지 않았습니다.
+- BLUETTI는 Balco 260과 Balco 500이 [800 W 계통 송전 한도](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/)를 준수한다고 밝힙니다. 공개된 VDE-AR-N 4105 인증서는 PromptQuorum에서 확인하지 못했습니다. 일부 모델은 800 W보다 높게 설정할 수 있으므로 현지 규정에 맞는지 확인하십시오. 미국의 첫 UL 3700 인증은 2026
+- BLUETTI는 선전의 Shenzhen Delan Minghai New Energy Co., Ltd.(PowerOak)에 속합니다. 2026년 2월 상장 신청에 관한 중국 언론에 따르면 Yin Xiangzhu와 그가 지배하는 지주 플랫폼이 51.70%를 보유합니다. BLUETTI는 홍보에서 공동 창업자 Wonder와 James도 언급합니다.
+- 2026년 12월 13일까지 PromptQuorum이 확인한 바로는 아닙니다. 모회사 Delan Minghai가 2026년 2월 15일 홍콩 상장을 신청했지만 신청은 상장이 아니며, 살 수 있는 BLUETTI 주식은 확인되지 않았습니다. 투자 조언이 아닙니다.
+- 네, 유럽용이 있습니다. Balco 260과 Balco 500은 인버터 내장 저장장치로 가정 계통에 전력을 공급하며 프랑스와 독일에서 시작했습니다. Balco Transfer Hub를 쓰면 휴대용 파워스테이션이 발코니 시스템에 전력을 보낼 수 있습니다.
+- 자체 배터리만 충전할 때는 계통에 연결되지 않으므로 해당하지 않습니다. UL 3700 인증 BLUETTI 제품은 확인되지 않았으므로 파워스테이션을 벽면 콘센트에 꽂아 역송전하지 마십시오.
+- 확인되지 않았습니다. UL 3700은 2026년 7월 Hoymiles와 APsystems의 마이크로인버터가 먼저 받았습니다(solar.com). 최신 목록은 UL Solutions에서 확인하십시오.
+- AC180은 BLUETTI의 AC 시리즈 휴대용 전원 중 하나로, 2026년 8월 표시 가격은 499달러이며 용량 1,152Wh, AC 출력 1,800W(Power Lifting 모드 사용 시 순간 최대 2,700W), 최대 태양광 입력 500W를 갖추고 있습니다. 이는 범용 오프그리드 전원이며, 계통 연계형 발코니 태양광 시스템이 아닙니다.
+- BLUETTI Balco 500을 지금 살 수 있습니까?
+- BLUETTI는 2026년 5월 발표했고 [CleanTechnica](https://cleantechnica.com/2026/09/11/bluetti-launches-new-energy-solutions-for-work-home-life-on-the-move-at-ifa-2026/)는 2026년 9월에 11월 출시 예정이라고 보도했습니다. BLUETTI 스토어에서 판매 중인지는 확인하지 못했으므로 주문 전에 확인하십시오.
+- 네. BLUETTI는 중국 선전의 Shenzhen Delan Minghai New Energy Co., Ltd.(PowerOak) 브랜드이며 미국 라스베이거스에도 사업 거점이 있습니다.
+- Balco 260과 Balco 500의 가격은 얼마입니까?
+- 2026년 5월 출시 당시 [ESS News](https://www.ess-news.com/2026/05/19/bluetti-balco-plug-in-storage-launch-from-the-eiffel-tower-to-a-balcony-near-you/)는 Balco 260 849유로, Balco 500 1,599유로, 확장 배터리 BC-260 679유로로 전했습니다. [2026년 10월 2일 보도된 할인](https://www.basicthinking.de/blog/2026/10/02/bluetti-balco-260-all-i
