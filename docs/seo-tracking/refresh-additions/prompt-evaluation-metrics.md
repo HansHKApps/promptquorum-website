@@ -1,0 +1,1614 @@
+
+## 2026-12-13 (vs origin/main)
+- A 90% pass rate means 1 in 10 test cases failed
+- BLEU was published in 2002 as a metric for machine translation
+- Set semantic similarity thresholds from your own labeled examples
+- An LLM judge can score large test sets without manual review of every output
+- A drop of 5 points in pass rate is a practical starting threshold for alerts
+- The same test set can produce different scores on different models
+- LLM-as-judge uses a strong model to score nuanced free-text outputs against a rubric
+- Think of them as unit tests for AI: you define what "correct" looks like, run the prompt on 20+ examples, and score the pass rate. A 95% score on 20 examples means one of them failed.
+- How Do You Score a Prompt\'s Quality?
+- **A prompt score is the share of test cases a prompt passes, or a weighted average of several such scores, measured on a fixed test set.** It describes how the prompt performs with one model on those inputs, not the quality of the text on its own.\n\nScore each check from 0 to 1, weight it by how co
+- Valid JSON, required fields, length limit
+- Answer matches the expected label or value
+- Compare with a labeled test set
+- Claims are supported by the supplied context
+- LLM judge that sees the context
+- Output answers the actual request
+- LLM judge or human review
+- Same input gives the same result again
+- Run each case several times
+- Report a score together with the model, the prompt version and the test set. Without those three it cannot be compared with another score.
+- **Pass rate is the percentage of test inputs where the prompt output meets the defined success criteria — and it is the most actionable metric because it estimates how often similar inputs will fail in production.** A pass rate of 92% means 8% of your test cases failed. Expect a similar rate in prod
+- A pass rate of 90% means 1 in 10 test cases failed. Set your regression threshold by the cost of a failure in production, not by what looks good on a dashboard.
+- **Semantic similarity measures how close two texts are in meaning by computing the cosine similarity of their embeddings.** It outperforms BLEU for paraphrase and rewriting tasks because it captures meaning rather than word choice.\n\nHow it works: embed the model output and the reference using Open
+- OpenAI\'s list price on December 13, 2026 is $0.02 per 1M input tokens for text-embedding-3-small and $0.13 for text-embedding-3-large. For code, test a code-specific embedding model.
+- **LLM-as-judge uses a capable model — typically GPT-6.2 Sol or Claude Opus 5.5 — to score outputs against a rubric.** This scales evaluation to thousands of test cases without human review and handles quality dimensions that binary metrics cannot capture: coherence, tone, completeness, and factual a
+- Same rubric for every case
+- **Track your primary metric per prompt version and alert when it drops more than 5 percentage points from the established baseline.** Run the same test set before and after every prompt change, model update, or temperature adjustment.\n\nWhen you implement [prompt audit and regression risk](/prompt-
+- [How to Test Prompts Across Models](/prompt-engineering/how-to-test-prompts-across-models) — Running the same test set on GPT, Claude, and Gemini
+- Pass rate is the percentage of test inputs where the output meets defined success criteria. It estimates how often similar inputs would fail in production and is usually the most actionable metric for structured output prompts.
+- LLM-as-judge uses a strong model such as GPT-6.2 Sol or Claude Opus 5.5 to score outputs against a rubric at scale. It handles quality dimensions that binary checks miss. The main risk is bias, for example a preference for its own writing, so compare a sample with human scores.
+- Do regulations require prompt evaluation metrics?
+- No law discussed here names a specific metric. The EU AI Act sets testing and documentation duties for high-risk systems, which apply from December 2, 2027 or August 2, 2028 depending on the system. Personal data in test sets falls under data protection law. This is not legal advice.
+- What should a small team measure first?
+- Start with a pass/fail check on 20 or more real inputs for your most-used prompt and record the baseline. Add a judge rubric only where pass or fail cannot express the quality you care about.
+- How do you score a prompt\'s quality?
+- Run the prompt on a fixed test set, score each case with code checks and, where needed, a judge rubric, then report the pass rate or a weighted average. Name the model, prompt version and test set next to the score, because the number only applies to that combination.
+- What is prompt evaluation and how do you test prompts with metrics and judges?
+- Prompt evaluation means running a prompt on a set of test inputs and measuring the outputs against criteria written in advance. Use code checks for anything with a clear rule, such as valid JSON, and an LLM judge or a human for tone and usefulness. Record a baseline, then re-run after every change.
+- What does prompt eval rate mean in Ollama?
+- It is a speed figure, not a quality score. With the --verbose flag, Ollama prints prompt eval rate (how fast input tokens were processed) and eval rate (how fast output tokens were generated) in tokens per second. The API returns the underlying counts and durations.
+- **No law covered here names a specific prompt metric, but documentation and data protection duties can apply to your evaluation records.**\n\n- **EU (AI Act):** Testing and documentation duties for high-risk systems apply from December 2, 2027 (Annex III uses) and August 2, 2028 (AI in regulated pro
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Self-preference bias in LLM judges
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Embedding-based scoring
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Token counts and durations behind eval rates
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Revised AI Act dates
+- 90 % Pass Rate bedeutet: jeder zehnte Testfall ist durchgefallen
+- BLEU wurde 2002 als Metrik für maschinelle Übersetzung veröffentlicht
+- Schwellenwerte für semantische Ähnlichkeit aus eigenen gelabelten Beispielen ableiten
+- Ein LLM-Judge kann große Testsätze bewerten, ohne dass jede Ausgabe von Hand geprüft wird
+- 5 Punkte Rückgang in der Pass Rate sind ein praktikabler Startwert für Alarme
+- Derselbe Testsatz kann bei verschiedenen Modellen unterschiedliche Scores ergeben
+- LLM-as-Judge nutzt ein starkes Modell, um nuancierte Freitextausgaben anhand eines Bewertungsschemas zu bewerten
+- Denken Sie an Unit-Tests für KI: Sie definieren, was „richtig“ ist, führen den Prompt auf 20+ Beispielen aus und bewerten die Pass Rate. 95 % bei 20 Beispielen heißt, dass eines durchgefallen ist.
+- Wie bewertet man die Qualität eines Prompts mit einem Score?
+- **Ein Prompt-Score ist der Anteil bestandener Testfälle oder ein gewichteter Mittelwert mehrerer solcher Werte, gemessen auf einem festen Testsatz.** Er beschreibt, wie der Prompt mit einem bestimmten Modell auf diesen Eingaben abschneidet, nicht die Qualität des Textes allein.\n\nBewerten Sie jede 
+- Gültiges JSON, Pflichtfelder, Längengrenze
+- Prüfung per Code, bestanden oder nicht
+- Antwort trifft erwartetes Label oder Wert
+- Vergleich mit gelabeltem Testsatz
+- Aussagen sind durch den Kontext gedeckt
+- LLM-Judge mit Zugriff auf den Kontext
+- Ausgabe beantwortet die Anfrage
+- LLM-Judge oder menschliche Prüfung
+- Gleiche Eingabe, erneut gleiches Ergebnis
+- Jeden Fall mehrmals ausführen
+- Nennen Sie zu jedem Score das Modell, die Prompt-Version und den Testsatz. Ohne diese drei Angaben lässt er sich nicht mit einem anderen Score vergleichen.
+- **Pass Rate ist der Prozentsatz der Testeingaben, bei denen die Prompt-Ausgabe die definierten Erfolgskriterien erfüllt — und sie ist die aussagekräftigste Metrik, da sie die Fehlerquote bei ähnlichen Eingaben in der Produktion abschätzt.** Eine Pass Rate von 92 % bedeutet, dass 8 % Ihrer Testfälle 
+- Eine Pass Rate von 90 % bedeutet, dass jeder zehnte Testfall durchgefallen ist. Legen Sie den Regressions-Schwellenwert nach den Kosten eines Fehlers in der Produktion fest, nicht nach dem, was im Dashboard gut aussieht.
+- **Semantische Ähnlichkeit misst, wie nahe sich zwei Texte in der Bedeutung sind, durch Berechnung der Cosinus-Ähnlichkeit ihrer Embeddings.** Sie übertrifft BLEU für Paraphrase- und Umschreibungsaufgaben, da sie Bedeutung statt Wortauswahl erfasst.\n\nWie es funktioniert: Embedden Sie die Modellausg
+- Laut OpenAI-Preisliste am 13. Dezember 2026 kostet text-embedding-3-small 0,02 $ und text-embedding-3-large 0,13 $ je 1 Mio. Eingabe-Tokens. Für Code lohnt ein Test mit einem code-spezifischen Embedding-Modell.
+- **LLM-as-Judge nutzt ein leistungsstarkes Modell — typischerweise GPT-6.2 Sol oder Claude Opus 5.5 — zur Bewertung von Ausgaben gegen ein Bewertungsschema.** Dies skaliert die Evaluierung auf Tausende von Testfällen ohne menschliche Überprüfung und behandelt Qualitätsdimensionen, die binäre Metriken
+- Gleiches Bewertungsschema für jeden Fall
+- **Verfolgen Sie Ihre primäre Metrik pro Prompt-Version und alarmieren Sie, wenn sie mehr als 5 Prozentpunkte unter der etablierten Baseline fällt.** Führen Sie denselben Testsatz vor und nach jeder Prompt-Änderung, Model-Update oder Temperatur-Anpassung aus.\n\nWenn Sie [Prompt-Audit und Regressions
+- [Prompts über Modelle hinweg testen](/de/prompt-engineering/how-to-test-prompts-across-models) — Denselben Testsatz auf GPT, Claude und Gemini ausführen
+- Pass Rate ist der Prozentsatz der Testeingaben, bei denen die Ausgabe die definierten Erfolgskriterien erfüllt. Sie schätzt, wie oft ähnliche Eingaben in der Produktion scheitern würden, und ist für strukturierte Ausgaben meist die nützlichste Metrik.
+- LLM-as-Judge nutzt ein starkes Modell wie GPT-6.2 Sol oder Claude Opus 5.5, um Ausgaben in großer Zahl anhand eines Bewertungsschemas zu bewerten. So lassen sich Qualitätsaspekte erfassen, die binäre Prüfungen übersehen. Das Hauptrisiko ist Verzerrung, etwa eine Vorliebe für den eigenen Stil. Vergle
+- Die DSGVO schreibt keine bestimmte Metrik vor. Enthalten Testsätze oder Protokolle personenbezogene Daten, gelten die üblichen Pflichten, gegebenenfalls auch eine Datenschutz-Folgenabschätzung nach Art. 35. Lokale Auswertung vermeidet die Übermittlung an einen API-Anbieter, macht die Verarbeitung ab
+- Beginnen Sie beim meistgenutzten Prompt mit einer Bestehen/Durchfallen-Prüfung auf 20 oder mehr echten Eingaben, etwa bei der Rechnungsextraktion, und halten Sie die Baseline fest. Ein Judge-Schema lohnt sich dort, wo sich Qualität nicht mit Bestehen oder Durchfallen ausdrücken lässt.
+- Wie bewertet man die Qualität eines Prompts?
+- Führen Sie den Prompt auf einem festen Testsatz aus, bewerten Sie jeden Fall mit Code-Prüfungen und bei Bedarf mit einem Judge-Schema und berichten Sie Pass Rate oder gewichteten Mittelwert. Nennen Sie Modell, Prompt-Version und Testsatz dazu, denn die Zahl gilt nur für diese Kombination.
+- Was ist Prompt-Evaluierung und wie testet man Prompts mit Metriken und Judges?
+- Prompt-Evaluierung bedeutet, einen Prompt auf Testeingaben auszuführen und die Ausgaben an vorab formulierten Kriterien zu messen. Nutzen Sie Code-Prüfungen für klare Regeln wie gültiges JSON und einen LLM-Judge oder Menschen für Ton und Nützlichkeit. Halten Sie eine Baseline fest und testen Sie nac
+- Was bedeutet prompt eval rate in Ollama?
+- Das ist ein Geschwindigkeitswert, keine Qualitätsbewertung. Mit dem Flag --verbose zeigt Ollama prompt eval rate (Verarbeitung der Eingabe-Tokens) und eval rate (Erzeugung der Ausgabe-Tokens) in Tokens pro Sekunde. Die API liefert die zugrunde liegenden Anzahlen und Zeiten.
+- **Keines der hier genannten Gesetze schreibt eine bestimmte Prompt-Metrik vor, doch Dokumentations- und Datenschutzpflichten können Ihre Evaluierungsunterlagen betreffen.**\n\n- **EU (AI Act):** Test- und Dokumentationspflichten für Hochrisiko-Systeme gelten nach dem Digital-Omnibus zur KI von 2026 
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Selbstbevorzugung bei LLM-Judges
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Embedding-basierte Bewertung
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Token-Zahlen und Zeiten hinter den Eval-Raten
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Geänderte Fristen des AI Act
+- Un pass rate del 90 % significa que falló 1 de cada 10 casos de prueba
+- BLEU se publicó en 2002 como métrica para la traducción automática
+- Fija los umbrales de similitud semántica con tus propios ejemplos etiquetados
+- Un juez LLM puede puntuar grandes conjuntos sin revisar a mano cada salida
+- Una caída de 5 puntos en el pass rate es un umbral inicial práctico para alertas
+- El mismo conjunto de prueba puede dar puntuaciones distintas según el modelo
+- LLM-as-judge usa un modelo potente para puntuar con una rúbrica salidas de texto libre matizadas
+- Piénsalas como pruebas unitarias para IA: defines qué es "correcto", ejecutas el prompt en 20+ ejemplos y puntúas el pass rate. Un 95 % en 20 ejemplos significa que falló uno.
+- ¿Cómo se puntúa la calidad de un prompt?
+- **La puntuación de un prompt es el porcentaje de casos de prueba que supera, o una media ponderada de varias puntuaciones así, medida sobre un conjunto de prueba fijo.** Describe cómo rinde el prompt con un modelo concreto en esas entradas, no la calidad del texto por sí solo.\n\nPuntúa cada comprob
+- JSON válido, campos obligatorios, longitud
+- Comprobación por código, sí o no
+- La respuesta coincide con la esperada
+- Comparar con un conjunto etiquetado
+- Las afirmaciones se apoyan en el contexto
+- Juez LLM que ve el contexto
+- La salida responde a la petición real
+- Juez LLM o revisión humana
+- La misma entrada da otra vez el mismo resultado
+- Ejecutar cada caso varias veces
+- Acompaña cada puntuación con el modelo, la versión del prompt y el conjunto de prueba. Sin esos tres datos no se puede comparar con otra.
+- **El pass rate es el porcentaje de entradas de prueba donde la salida del prompt cumple los criterios de éxito definidos — y es la métrica más útil porque estima la tasa de fallos con entradas parecidas en producción.** Un pass rate del 92 % significa que falló el 8 % de tus casos de prueba. Solo ca
+- Un pass rate del 90 % significa que falló 1 de cada 10 casos de prueba. Fija el umbral de regresión según el coste de un fallo en producción, no según lo que quede bien en un panel.
+- **La similitud semántica mide qué tan cercanos están dos textos en significado calculando la similitud coseno de sus embeddings.** Supera a BLEU para tareas de paráfrasis y reescritura porque captura el significado en lugar de la elección de palabras.\n\nCómo funciona: embed la salida del modelo y l
+- El precio de lista de OpenAI el 13 de diciembre de 2026 es de 0,02 $ por 1M de tokens de entrada para text-embedding-3-small y 0,13 $ para text-embedding-3-large. Para código, prueba un modelo de embedding específico.
+- **LLM-as-judge usa un modelo capaz — típicamente GPT-6.2 Sol o Claude Opus 5.5 — para puntuar las salidas contra una rúbrica.** Esto escala la evaluación a miles de casos de prueba sin revisión humana y maneja dimensiones de calidad que las métricas binarias no pueden capturar: coherencia, tono, com
+- La misma rúbrica en cada caso
+- **Rastrea tu métrica principal por versión de prompt y alerta cuando caiga más de 5 puntos porcentuales desde la línea base establecida.** Ejecuta el mismo conjunto de prueba antes y después de cada cambio de prompt, actualización del modelo o ajuste de temperature.\n\nSigue este workflow:\n\n1. Reg
+- [Prueba prompts entre modelos](/es/prompt-engineering/how-to-test-prompts-across-models) — Ejecuta el mismo conjunto de prueba en GPT, Claude y Gemini
+- El pass rate es el porcentaje de entradas de prueba en las que la salida cumple los criterios de éxito definidos. Estima con qué frecuencia fallarían entradas parecidas en producción y suele ser la métrica más útil para prompts de salida estructurada.
+- LLM-as-judge usa un modelo potente, como GPT-6.2 Sol o Claude Opus 5.5, para puntuar salidas con una rúbrica a escala. Cubre aspectos de calidad que las comprobaciones binarias no ven. El principal riesgo es el sesgo, por ejemplo la preferencia por su propio estilo, así que compara una muestra con p
+- Ninguna de las normas tratadas aquí impone una métrica concreta. El AI Act fija obligaciones de pruebas y documentación para sistemas de alto riesgo, aplicables desde el 2 de diciembre de 2027 o el 2 de agosto de 2028 según el sistema. Los datos personales en los conjuntos de prueba quedan sujetos a
+- Empieza con una comprobación de aprobado o suspenso sobre 20 o más entradas reales de tu prompt más usado, por ejemplo la extracción de facturas, y registra la línea base. Añade una rúbrica de juez solo donde aprobar o suspender no refleje la calidad que te importa.
+- ¿Cómo se puntúa la calidad de un prompt?
+- Ejecuta el prompt sobre un conjunto de prueba fijo, puntúa cada caso con comprobaciones de código y, si hace falta, con una rúbrica de juez, y presenta el pass rate o una media ponderada. Indica el modelo, la versión del prompt y el conjunto, porque la cifra solo vale para esa combinación.
+- ¿Qué es la evaluación de prompts y cómo se prueban con métricas y jueces?
+- Evaluar un prompt consiste en ejecutarlo sobre entradas de prueba y medir las salidas con criterios escritos de antemano. Usa comprobaciones de código para reglas claras, como un JSON válido, y un juez LLM o una persona para el tono y la utilidad. Registra una línea base y repite la prueba tras cada
+- ¿Qué significa prompt eval rate en Ollama?
+- Es una cifra de velocidad, no de calidad. Con la opción --verbose, Ollama muestra prompt eval rate (rapidez al procesar los tokens de entrada) y eval rate (rapidez al generar los de salida) en tokens por segundo. La API devuelve los recuentos y tiempos subyacentes.
+- **Ninguna de las normas citadas aquí impone una métrica de prompt concreta, pero las obligaciones de documentación y protección de datos pueden afectar a tus registros de evaluación.**\n\n- **UE (AI Act):** Las obligaciones de pruebas y documentación para sistemas de alto riesgo se aplican desde el 
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Sesgo de autopreferencia en jueces LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Puntuación basada en embeddings
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Recuentos y tiempos detrás de las tasas
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Nuevas fechas del AI Act
+- تعلّم أي مقاييس تقييم تناسب مخرجاتك: ⁨Pass Rate⁩ لـ⁨JSON⁩ و⁨BLEU⁩ للترجمة و⁨LLM-as-judge⁩ للنص الحر.
+- pass rate بنسبة 90% يعني فشل حالة اختبار من كل 10
+- نُشر BLEU عام 2002 بوصفه مقياسًا للترجمة الآلية
+- حدّد عتبات التشابه الدلالي من أمثلتك الموسومة
+- يستطيع حَكَم LLM تقييم مجموعات كبيرة دون مراجعة كل مخرج يدويًا
+- انخفاض 5 نقاط في pass rate عتبة عملية مبدئية للتنبيه
+- قد تعطي مجموعة الاختبار نفسها درجات مختلفة باختلاف النموذج
+- LLM-as-judge يستخدم نموذجًا قويًا لتقييم مخرجات النص الحر الدقيقة وفق معايير مكتوبة
+- اعتبرها اختبارات وحدة للذكاء الاصطناعي: تحدد معنى «الصحيح»، وتشغّل البرومبت على 20 مثالًا أو أكثر، وتحسب pass rate. ونسبة 95% على 20 مثالًا تعني فشل مثال واحد.
+- كيف تمنح جودة البرومبت درجة؟
+- **درجة البرومبت هي نسبة حالات الاختبار الناجحة، أو متوسط مرجّح لعدة درجات من هذا النوع، مقيسة على مجموعة اختبار ثابتة.** وهي تصف أداء البرومبت مع نموذج معيّن على تلك المدخلات، لا جودة النص وحده.\n\nقيّم كل فحص من 0 إلى 1، وأعطه وزنًا بحسب كلفة الفشل، ثم اجمع القيم المرجّحة. بأوزان توضيحية: التنسيق 0
+- صلاحية JSON والحقول المطلوبة والطول
+- مطابقة الإجابة للقيمة المتوقعة
+- المقارنة بمجموعة اختبار موسومة
+- استناد الادعاءات إلى السياق المعطى
+- حَكَم LLM يطّلع على السياق
+- استجابة المخرج للطلب الفعلي
+- حَكَم LLM أو مراجعة بشرية
+- تكرار النتيجة للمدخل نفسه
+- اذكر مع كل درجة النموذج وإصدار البرومبت ومجموعة الاختبار. من دون هذه العناصر الثلاثة لا يمكن مقارنتها بدرجة أخرى.
+- **pass rate هو النسبة المئوية لمدخلات الاختبار حيث تفي مخرجات البرومبت بمعايير النجاح المحددة — وهو المقياس الأكثر فائدة لأنه يقدّر معدل الفشل مع المدخلات المشابهة في الإنتاج.** نسبة نجاح 92% تعني أن 8% من حالات اختبارك فشلت. ولا تتوقع نسبة مماثلة في الإنتاج إلا إذا كانت مجموعة الاختبار تشبه المدخلا
+- pass rate بنسبة 90% يعني أن حالة اختبار من كل 10 فشلت. حدّد عتبة الانحدار بحسب كلفة الفشل في الإنتاج، لا بحسب ما يبدو جيدًا في لوحة المتابعة.
+- **التشابه الدلالي يقيس مدى قرب نصّين في المعنى بحساب تشابه جيب التمام لـembeddings الخاصة بهما.** يتفوق على BLEU في مهام الصياغة وإعادة الكتابة لأنه يلتقط المعنى لا اختيار الكلمات.\n\nكيف يعمل: ضمّن مخرجات النموذج والمرجع باستخدام text-embedding-3-small من OpenAI أو نموذج embedding محلي، ثم احسب تشا
+- سعر القائمة لدى OpenAI في 13 ديسمبر 2026 هو 0.02 $ لكل مليون رمز إدخال لنموذج text-embedding-3-small و0.13 $ لنموذج text-embedding-3-large. وللشيفرة جرّب نموذج تضمين مخصصًا للكود.
+- **LLM-as-judge يستخدم نموذجًا قادرًا — عادةً GPT-6.2 Sol أو Claude Opus 5.5 — لتقييم المخرجات مقابل رابطة.** هذا يُوسّع التقييم إلى آلاف حالات الاختبار دون مراجعة بشرية ويتعامل مع أبعاد الجودة التي لا تستطيع المقاييس الثنائية التقاطها: الاتساق والنبرة والاكتمال والدقة الواقعية.\n\nقبل الاعتماد على ا
+- **تتبّع مقياسك الرئيسي حسب إصدار البرومبت وأطلق تنبيهًا حين ينخفض أكثر من 5 نقاط مئوية عن خط الأساس المعتمد.** شغّل نفس مجموعة الاختبار قبل وبعد كل تغيير في البرومبت أو تحديث للنموذج أو تعديل في درجة الحرارة.\n\nاتبع هذا سير العمل:\n\n1. سجّل درجة المقياس الحالية كخط أساسي (مثلًا pass rate = 91%)\n2
+- [اختبر البرومبتات عبر النماذج](/ar/prompt-engineering/how-to-test-prompts-across-models) — شغّل نفس مجموعة الاختبار على GPT وClaude وGemini
+- pass rate هو النسبة المئوية لمدخلات الاختبار التي تفي مخرجاتها بمعايير النجاح المحددة. وهو يقدّر مدى تكرار فشل المدخلات المشابهة في الإنتاج، وعادةً ما يكون المقياس الأكثر فائدة للمخرجات المنظمة.
+- LLM-as-judge يستخدم نموذجًا قويًا مثل GPT-6.2 Sol أو Claude Opus 5.5 لتقييم المخرجات وفق معايير مكتوبة على نطاق واسع، فيغطي جوانب تفوت الفحوص الثنائية. الخطر الرئيسي هو التحيّز، مثل تفضيله لأسلوبه الخاص، لذا قارن عيّنة بتقييم بشري.
+- لا يحدد أي من القوانين المذكورة مقياسًا بعينه. يفرض قانون الذكاء الاصطناعي الأوروبي التزامات اختبار وتوثيق على الأنظمة عالية المخاطر تسري من 2 ديسمبر 2027 أو 2 أغسطس 2028 بحسب النظام، وتخضع البيانات الشخصية في الاختبارات لقوانين حماية البيانات. هذه ليست استشارة قانونية.
+- ابدأ بفحص نجاح أو فشل على 20 مدخلًا حقيقيًا أو أكثر للبرومبت الأكثر استخدامًا، وسجّل الخط الأساسي. وأضف معايير للحَكَم فقط حيث لا يعبّر النجاح أو الفشل عن الجودة المطلوبة.
+- كيف تمنح جودة البرومبت درجة؟
+- شغّل البرومبت على مجموعة اختبار ثابتة، وقيّم كل حالة بفحوص برمجية ومعايير للحَكَم عند الحاجة، ثم اعرض pass rate أو متوسطًا مرجّحًا. واذكر النموذج وإصدار البرومبت ومجموعة الاختبار، فالرقم لا يصدق إلا على هذا المزيج.
+- ما هو تقييم البرومبت وكيف تختبره بالمقاييس والحكّام؟
+- تقييم البرومبت هو تشغيله على مدخلات اختبار وقياس المخرجات وفق معايير مكتوبة مسبقًا. استخدم الفحوص البرمجية للقواعد الواضحة مثل صلاحية JSON، وحَكَم LLM أو إنسانًا للنبرة والفائدة. سجّل خطًا أساسيًا ثم أعد التشغيل بعد كل تغيير.
+- ماذا يعني prompt eval rate في Ollama؟
+- إنه رقم للسرعة لا للجودة. عند استخدام الخيار --verbose يعرض Ollama قيمة prompt eval rate (سرعة معالجة رموز الإدخال) وeval rate (سرعة توليد رموز الإخراج) بالرموز في الثانية. وتعيد الواجهة البرمجية الأعداد والمدد الأساسية.
+- **لا يحدد أي من القوانين المذكورة هنا مقياسًا بعينه للبرومبت، لكن التزامات التوثيق وحماية البيانات قد تشمل سجلات التقييم لديك.**\n\n- **دول الخليج:** إذا تضمنت مجموعات الاختبار بيانات شخصية فراجع قانون حماية البيانات المعمول به، مثل نظام PDPL السعودي.\n\n- **الاتحاد الأوروبي (قانون الذكاء الاصطناعي)
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — تحيّز التفضيل الذاتي لدى حكّام LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — التقييم المعتمد على التضمينات
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — أعداد الرموز والمدد خلف معدلات eval
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — التواريخ المعدّلة لقانون الذكاء الاصطناعي
+- Pass rate de 90% significa que 1 em cada 10 casos de teste falhou
+- O BLEU foi publicado em 2002 como métrica de tradução automática
+- Defina limiares de similaridade semântica com seus próprios exemplos rotulados
+- Um juiz LLM pontua grandes conjuntos sem revisão manual de cada saída
+- Queda de 5 pontos no pass rate é um limiar inicial prático para alertas
+- O mesmo conjunto de teste pode gerar notas diferentes em modelos diferentes
+- LLM-as-judge usa um modelo forte para pontuar com rubrica saídas de texto livre matizadas
+- Pense nelas como testes unitários para IA: você define o que é "correto", executa o prompt em 20+ exemplos e mede o pass rate. 95% em 20 exemplos significa que um falhou.
+- Como pontuar a qualidade de um prompt?
+- **A pontuação de um prompt é a parcela de casos de teste aprovados, ou uma média ponderada de várias pontuações assim, medida em um conjunto de teste fixo.** Ela descreve como o prompt se comporta com um modelo específico nessas entradas, não a qualidade do texto sozinho.\n\nDê a cada verificação um
+- JSON válido, campos obrigatórios, tamanho
+- Verificação por código, sim ou não
+- A resposta bate com o valor esperado
+- Comparar com conjunto rotulado
+- As afirmações se apoiam no contexto
+- Juiz LLM com acesso ao contexto
+- A saída atende ao pedido real
+- Juiz LLM ou revisão humana
+- A mesma entrada dá o mesmo resultado
+- Executar cada caso várias vezes
+- Informe junto com cada pontuação o modelo, a versão do prompt e o conjunto de teste. Sem esses três dados, ela não pode ser comparada com outra.
+- **O pass rate é a porcentagem de entradas de teste onde a saída do prompt atende aos critérios de sucesso definidos — e é a métrica mais útil porque estima a taxa de falhas com entradas parecidas em produção.** Um pass rate de 92% significa que 8% dos seus casos de teste falharam. Só espere uma taxa
+- Um pass rate de 90% significa que 1 em cada 10 casos de teste falhou. Defina o limiar de regressão pelo custo de uma falha em produção, não pelo que fica bonito no painel.
+- **A similaridade semântica mede quão próximos dois textos estão em significado calculando a similaridade cosseno de seus embeddings.** Supera o BLEU para tarefas de paráfrase e reescrita porque captura o significado em vez da escolha de palavras.\n\nComo funciona: embed a saída do modelo e a referên
+- O preço de tabela da OpenAI em 13 de dezembro de 2026 é US$ 0,02 por 1M de tokens de entrada para o text-embedding-3-small e US$ 0,13 para o text-embedding-3-large. Para código, teste um modelo de embedding específico.
+- **LLM-as-judge usa um modelo capaz — tipicamente GPT-6.2 Sol ou Claude Opus 5.5 — para pontuar saídas contra uma rubrica.** Isso escala a avaliação para milhares de casos de teste sem revisão humana e lida com dimensões de qualidade que métricas binárias não conseguem capturar: coerência, tom, compl
+- A mesma rubrica em todos os casos
+- **Rastreie sua métrica principal por versão de prompt e alerte quando cair mais de 5 pontos percentuais desde a linha de base estabelecida.** Execute o mesmo conjunto de teste antes e depois de cada alteração de prompt, atualização de modelo ou ajuste de temperature.\n\nSiga este fluxo de trabalho:\
+- [Teste prompts entre modelos](/pt/prompt-engineering/how-to-test-prompts-across-models) — Execute o mesmo conjunto de teste no GPT, Claude e Gemini
+- O pass rate é a porcentagem de entradas de teste em que a saída atende aos critérios de sucesso definidos. Ele estima com que frequência entradas parecidas falhariam em produção e costuma ser a métrica mais útil para prompts de saída estruturada.
+- LLM-as-judge usa um modelo forte, como GPT-6.2 Sol ou Claude Opus 5.5, para pontuar saídas com uma rubrica em escala. Cobre aspectos que verificações binárias não captam. O principal risco é o viés, como a preferência pelo próprio estilo, então compare uma amostra com notas humanas.
+- A LGPD não exige uma métrica específica. Se houver dados pessoais nos conjuntos de teste ou logs, valem as obrigações usuais, como base legal, minimização e cuidado com transferências para provedores de API. Rodar a avaliação localmente evita esse envio, mas não garante conformidade por si só. Não é
+- Comece com uma verificação de aprovado ou reprovado em 20 ou mais entradas reais do prompt mais usado, por exemplo na extração de notas fiscais, e registre a linha de base. Adicione uma rubrica de juiz só onde aprovado ou reprovado não expressa a qualidade que importa.
+- Como pontuar a qualidade de um prompt?
+- Execute o prompt em um conjunto de teste fixo, pontue cada caso com verificações por código e, se preciso, uma rubrica de juiz, e informe o pass rate ou uma média ponderada. Indique o modelo, a versão do prompt e o conjunto, pois o número só vale para essa combinação.
+- O que é avaliação de prompts e como testar com métricas e juízes?
+- Avaliar um prompt é executá-lo em entradas de teste e medir as saídas com critérios escritos antes. Use verificações por código para regras claras, como JSON válido, e um juiz LLM ou uma pessoa para tom e utilidade. Registre uma linha de base e rode de novo após cada mudança.
+- O que significa prompt eval rate no Ollama?
+- É um número de velocidade, não de qualidade. Com a opção --verbose, o Ollama mostra prompt eval rate (rapidez no processamento dos tokens de entrada) e eval rate (rapidez na geração dos tokens de saída), em tokens por segundo. A API devolve as contagens e durações.
+- **Nenhuma das normas citadas aqui exige uma métrica de prompt específica, mas deveres de documentação e proteção de dados podem alcançar seus registros de avaliação.**\n\n- **Brasil (LGPD/ANPD):** Se os conjuntos de teste ou os logs tiverem dados pessoais, a LGPD se aplica, inclusive à transferência
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Viés de autopreferência em juízes LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Pontuação baseada em embeddings
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Contagens e durações por trás das taxas
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Novas datas do AI Act
+- Un taux de réussite de 90 % signifie qu\'un cas de test sur dix a échoué
+- BLEU a été publié en 2002 comme métrique de traduction automatique
+- Fixez les seuils de similarité sémantique avec vos propres exemples annotés
+- Un juge LLM peut noter de grands jeux de test sans relecture de chaque sortie
+- Une baisse de 5 points est un seuil d\'alerte de départ pratique
+- Un même jeu de test peut donner des scores différents selon le modèle
+- LLM-as-Judge utilise un modèle performant pour noter selon une rubrique les sorties libres nuancées
+- Voyez-les comme des tests unitaires pour l\'IA : vous définissez ce que « correct » signifie, exécutez le prompt sur 20 exemples ou plus et mesurez le taux de réussite. 95 % sur 20 exemples signifie qu\'un seul a échoué.
+- Comment noter la qualité d\'un prompt ?
+- **Le score d\'un prompt est la part des cas de test réussis, ou une moyenne pondérée de plusieurs scores de ce type, mesurée sur un jeu de test fixe.** Il décrit le comportement du prompt avec un modèle donné sur ces entrées, et non la qualité du texte seul.\n\nNotez chaque contrôle de 0 à 1, pondér
+- JSON valide, champs requis, longueur
+- Contrôle par code, réussi ou non
+- La réponse correspond à la valeur attendue
+- Comparer à un jeu de test annoté
+- Les affirmations sont étayées par le contexte
+- Juge LLM ayant accès au contexte
+- La sortie répond à la demande réelle
+- Juge LLM ou relecture humaine
+- La même entrée redonne le même résultat
+- Exécuter chaque cas plusieurs fois
+- Indiquez avec chaque score le modèle, la version du prompt et le jeu de test. Sans ces trois éléments, il n\'est comparable à aucun autre.
+- **Le taux de réussite est le pourcentage d\'entrées de test où la sortie rencontre les critères de succès — et c\'est la métrique la plus utile car elle estime le taux d\'erreur sur des entrées similaires en production.** Un taux de réussite de 92 % signifie que 8 % de vos cas de test ont échoué. Un
+- Un taux de 90 % signifie qu\'un cas de test sur dix a échoué. Fixez le seuil de régression selon le coût d\'un échec en production, pas selon ce qui fait bonne figure sur un tableau de bord.
+- **La similarité sémantique mesure la proximité du sens entre deux textes en calculant la similarité cosinus de leurs embeddings.** Elle surpasse BLEU pour les paraphrases et reformulations car elle capture le sens plutôt que le choix de mots.\n\nComment ça marche : Embeddez la sortie modèle et la ré
+- Au tarif public d\'OpenAI le 13 décembre 2026, text-embedding-3-small coûte 0,02 $ et text-embedding-3-large 0,13 $ par million de tokens en entrée. Pour du code, testez un modèle d\'embedding spécialisé.
+- **LLM-as-Judge utilise un modèle capable — généralement GPT-6.2 Sol ou Claude Opus 5.5 — pour noter les sorties selon une rubrique.** Cela scale l\'évaluation à des milliers de cas sans examen humain et gère les dimensions de qualité que les métriques binaires manquent : cohérence, ton, complétude, 
+- Même rubrique pour chaque cas
+- **Suivez votre métrique primaire par version et alertez si elle baisse de plus de 5 points de la baseline établie.** Exécutez le même ensemble de test avant et après chaque changement de prompt, mise à jour de modèle ou ajustement de température.\n\nQuand vous implémentez [l\'audit de prompts et la 
+- [Tester les prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models) — Exécuter le même ensemble sur GPT, Claude et Gemini
+- Le taux de réussite est le pourcentage d\'entrées de test dont la sortie respecte les critères définis. Il estime à quelle fréquence des entrées similaires échoueraient en production et constitue en général la métrique la plus utile pour les sorties structurées.
+- LLM-as-Judge confie à un modèle performant, comme GPT-6.2 Sol ou Claude Opus 5.5, la notation de sorties selon une rubrique, à grande échelle. Il couvre des aspects que les contrôles binaires manquent. Le principal risque est le biais, par exemple une préférence pour son propre style : comparez un é
+- Le RGPD n\'impose aucune métrique précise. Si les jeux de test ou les journaux contiennent des données personnelles, les obligations habituelles s\'appliquent, y compris le cas échéant une analyse d\'impact (article 35). Une évaluation en local évite l\'envoi à un fournisseur d\'API, sans rendre le 
+- Quels sont les points d\'attention en France ?
+- La CNIL publie des recommandations sur l\'IA et les données personnelles, à consulter si vos jeux de test en contiennent. Évaluez les prompts français sur des textes français et établissez une référence distincte, car les scores obtenus sur du contenu anglais ne se transposent pas.
+- Comment noter la qualité d\'un prompt ?
+- Exécutez le prompt sur un jeu de test fixe, notez chaque cas avec des contrôles par code et, si nécessaire, une rubrique de juge, puis donnez le taux de réussite ou une moyenne pondérée. Précisez le modèle, la version du prompt et le jeu de test, car le chiffre ne vaut que pour cette combinaison.
+- Qu\'est-ce que l\'évaluation de prompts et comment tester avec des métriques et des juges ?
+- Évaluer un prompt consiste à l\'exécuter sur des entrées de test et à mesurer les sorties avec des critères écrits à l\'avance. Utilisez des contrôles par code pour les règles nettes, comme un JSON valide, et un juge LLM ou un humain pour le ton et l\'utilité. Enregistrez une référence, puis relance
+- Que signifie prompt eval rate dans Ollama ?
+- C\'est une mesure de vitesse, pas de qualité. Avec l\'option --verbose, Ollama affiche prompt eval rate (vitesse de traitement des tokens d\'entrée) et eval rate (vitesse de génération des tokens de sortie), en tokens par seconde. L\'API renvoie les nombres et durées correspondants.
+- **Aucun des textes cités ici n\'impose une métrique de prompt précise, mais des obligations de documentation et de protection des données peuvent viser vos dossiers d\'évaluation.**\n\n- **UE (AI Act) :** Les obligations de test et de documentation des systèmes à haut risque s\'appliquent à partir d
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Biais d\'autopréférence des juges LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Notation par embeddings
+- [Ollama API : Usage](https://docs.ollama.com/api/usage) — Nombres de tokens et durées derrière les taux
+- [White & Case : EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Nouvelles échéances de l\'AI Act
+- 合格率90%はテストケース10件に1件の失敗を意味する
+- BLEUは2002年に機械翻訳の指標として発表された
+- 意味的類似度の閾値は自分でラベル付けした例から決める
+- LLM judgeは全出力を人が読まなくても大量のテストを採点できる
+- 同じテストセットでもモデルによってスコアが変わることがある
+- LLM-as-Judgeは高性能なモデルを使い、ルーブリックに沿って微妙な自由記述を採点します
+- AIのユニットテストだと考えてください。「正しい」の定義を決め、20件以上の例でプロンプトを実行して合格率を測ります。20件で95%なら、失敗は1件です。
+- **プロンプトのスコアとは、固定したテストセットで合格したケースの割合、またはそうした複数の値の加重平均です。** 文章そのものの良し悪しではなく、特定のモデルとその入力でプロンプトがどう振る舞うかを表します。\n\n各チェックを0～1で採点し、失敗の損失の大きさに応じて重みを付けて合計します。重みの例：形式0.95 × 0.5 + 正確性0.80 × 0.3 + トーン0.90 × 0.2 = 0.895で、100点満点で約90点です。\n\n必須条件は平均に含めないでください。不正なJSONや機密情報の漏えいは、他の点数にかかわらず不合格にします。
+- スコアには必ずモデル、プロンプトのバージョン、テストセットを添えてください。この3つがないと他のスコアと比較できません。
+- **合格率は、定義された成功基準を満たすテスト入力の割合です。最も実用的な指標です。似た入力の本番での失敗率の目安になるからです。** 92%の合格率はテストケースの8%が失敗したことを意味します。本番で同程度の割合になると見込めるのは、テストセットが実際の入力に似ている場合だけです。\n\n合格率 = 合格出力 / テストケース総数\n\n構造化出力の場合、テスト前に「合格」を正確に定義してください：有効なJSON、必須フィールド存在、列挙値内の値、指定限度以下の長さ。分類の場合、「合格」は正しいラベルが返されたことを意味します。\n\nプロンプトバージョンごとに合格率を追跡します。5ポイン
+- 合格率90%はテストケース10件に1件が失敗したという意味です。ダッシュボードの見栄えではなく、本番で失敗した場合の損失に応じて回帰の閾値を決めてください。
+- **意味的類似度は、埋め込みのコサイン類似度を計算することで、2つのテキストの意味がどの程度近いかを測定します。** 言葉の選択ではなく意味を捉えるため、言い換え・言い直しタスクでBLEUを上回ります。\n\nどこでも通用する合格ラインはありません。値は埋め込みモデルと文章の種類に左右されるため、許容・不許容のラベルを付けた例から閾値を決めてください。BERTScoreは文脈を考慮したトークン埋め込みを比較する関連手法です。\n\n制限事項：意味的類似度は事実正確性をチェックしません、形式違反を検出しません、期待する回答に意味的に類似したハルシネーション内容を高く評点する可能性があります。
+- 2026年12月13日時点のOpenAIの公開価格は、入力100万トークンあたりtext-embedding-3-smallが$0.02、text-embedding-3-largeが$0.13です。コードにはコード向け埋め込みモデルも試してください。
+- **LLM-as-JudgeはGPT-6.2 SolやClaude Opus 5.5などの高性能モデルを使用してルーブリックに基づいて出力を評点します。** これにより評価が数千のテストケースに拡張可能になり、人間の審査なしで、二値指標では捉えられない品質次元を扱います。一貫性、トーン、完全性、事実的正確性。\n\nJudgeアプローチには以下が必要です ：\n\n1. 詳細なルーブリック（次元ごとに評点基準）\n2. 構造化出力形式（例：スコア + 正当性を含むJSON）\n3. [複数モデル間でプロンプトをテストする](/ja/prompt-engineering/how-to-test-
+- **プロンプトバージョンごとに主要指標を追跡し、確立されたベースラインから5ポイント以上低下したらアラートを出します。** プロンプト変更、モデル更新、温度調整のたびに変更前後で同じテストセットを実行します。\n\n[プロンプト監査と回帰リスク](/ja/prompt-engineering/prompt-audit-and-regression-risk)検出を実装するとき、このワークフローに従ってください ：\n\n1. 現在の指標スコアをベースラインとして記録（例：合格率 = 91%）\n2. プロンプト変更を実施\n3. 完全なテストセットを再実行\n4. 新しいスコアをベースラインと
+- [複数モデル間でプロンプトをテストする](/ja/prompt-engineering/how-to-test-prompts-across-models) — GPT、Claude、Geminiで同じテストセットを実行
+- 合格率は、定義した成功基準を満たしたテスト入力の割合です。似た入力が本番で失敗する頻度の目安になり、構造化出力のプロンプトでは通常もっとも使いやすい指標です。
+- LLM-as-Judgeは、GPT-6.2 SolやClaude Opus 5.5のような高性能モデルにルーブリックで出力を大量に採点させる方法です。二値チェックでは見えない品質を扱えます。主なリスクは自分の文体を好むなどの偏りなので、一部を人の採点と比較してください。
+- テストセットやログに個人情報が含まれる場合は、個人情報保護法に基づく利用目的や第三者提供の確認が必要です。ローカルで評価すればAPI事業者への送信は避けられますが、それだけで法令を満たすわけではありません。法的助言ではないため、必要に応じて専門家に確認してください。
+- 国や業種、データの種類ごとに越境移転の規則が異なります。評価ログを国外のクラウドに送る前に適用される規則を確認し、必要ならデータの匿名化やローカル評価を検討してください。
+- 固定したテストセットでプロンプトを実行し、コードによる確認と必要に応じたjudgeのルーブリックで各ケースを採点して、合格率か加重平均を示します。数値はその組み合わせにしか当てはまらないため、モデル、プロンプトのバージョン、テストセットも併記します。
+- プロンプト評価とは何で、指標とjudgeでどうテストしますか？
+- プロンプト評価とは、テスト入力でプロンプトを実行し、事前に決めた基準で出力を測ることです。有効なJSONのような明確な規則はコードで、トーンや有用性はLLM judgeか人が確認します。ベースラインを記録し、変更のたびに再実行してください。
+- Ollamaのprompt eval rateとは何ですか？
+- 品質ではなく速度の値です。--verboseを付けると、Ollamaはprompt eval rate（入力トークンの処理速度）とeval rate（出力トークンの生成速度）をトークン毎秒で表示します。APIはその元になる件数と所要時間を返します。
+- **ここで挙げる規制はいずれも特定のプロンプト指標を指定していませんが、評価記録には文書化や個人データ保護の義務が関わることがあります。**\n\n- **日本：** 総務省と経済産業省の「AI事業者ガイドライン」は法的拘束力のない指針です。テストデータに個人情報が含まれる場合は個人情報保護法に従い、外国の事業者への提供にも注意してください。\n\n- **EU AI Act：** 高リスクAIのテストと文書化の義務は、2026年のAIに関するデジタル・オムニバスにより、附属書IIIの用途は2027年12月2日、規制対象製品に組み込まれるAIは2028年8月2日から適用されます。高リスクかどう
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — LLM judgeの自己選好バイアス
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — 埋め込みに基づく採点
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — eval rateの元になるトークン数と時間
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — AI Actの改定後の適用日
+- LLM judge无需逐条人工审阅即可为大型测试集打分
+- LLM-as-Judge使用强模型按评分标准评判细微的自由文本输出
+- 把它当作AI的单元测试：先定义什么是「正确」，在20个以上示例上运行提示词并统计通过率。20个示例得95%，说明有1个失败。
+- **提示词得分是在固定测试集上通过的用例比例，或多个此类分值的加权平均。** 它反映的是提示词配合某个模型处理这些输入的表现，而不是文字本身写得好坏。\n\n每项检查按0到1评分，按失败代价设定权重后相加。以示例权重计算：格式0.95 × 0.5 + 正确性0.80 × 0.3 + 语气0.90 × 0.2 = 0.895，约合100分中的90分。\n\n一票否决项不要计入平均：无效的JSON或泄露机密，无论其他得分多高都应判为不通过。
+- 报告得分时请同时注明模型、提示词版本和测试集。缺少这三项，就无法与其他得分比较。
+- **通过率是测试输入中满足定义的成功标准的百分比——也是最实用的指标，因为它可用来估计类似输入在生产中的失败率。** 92%的通过率表示你的测试用例中有8%未通过。只有当测试集接近真实输入时，才能预期生产环境中出现类似比例。\n\n通过率 = 合格输出 / 总测试用例\n\n对于结构化输出，在测试前精确定义「合格」：有效JSON、必填字段存在、值在允许的枚举内、长度在指定限制以下。对于分类，「合格」意味着返回了正确的标签。\n\n按提示词版本追踪通过率。下降超过5个百分点是回归。下降超过10个百分点应阻止生产部署。截至2026年4月，PromptQuorum在首次部署时对GPT-5.6 JSO
+- 90%的通过率表示每10个测试用例有1个未通过。回归阈值应按生产环境中失败的代价来定，而不是看仪表板好不好看。
+- **语义相似度通过计算两个文本的嵌入的余弦相似度来测量它们在含义上的接近程度。** 它在改写和言语改述任务中超过BLEU，因为它捕捉意义而非措辞选择。\n\n工作原理：使用OpenAI text-embedding-3-small或本地嵌入模型嵌入模型输出和参考，然后计算余弦相似度。没有通用的及格线：数值取决于嵌入模型和文本类型，应根据你标注为可接受或不可接受的样例来设定阈值。BERTScore是一种相关方法，比较的是带上下文的词元嵌入。\n\n局限性：语义相似度不检查事实准确性，不检测格式违规，如果幻想内容在语义上与预期答案相似，可能对其评分较高。
+- 按OpenAI在2026年12月13日的公开价格，每百万输入token，text-embedding-3-small为$0.02，text-embedding-3-large为$0.13。处理代码时可测试专门的代码嵌入模型。
+- **LLM-as-Judge使用强大的模型（通常是GPT-6.2 Sol或Claude Opus 5.5）根据标准对输出进行评分。** 这将评估扩展到数千个测试用例，无需人工审查，并处理二值指标无法捕捉的质量维度：连贯性、语气、完整性和事实准确性。\n\nJudge方法需要：\n\n1. 详细的标准（每个维度的评分标准）\n2. 结构化的输出格式（例如包含分数和理由的JSON）\n3. 当你[跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models)时，针对你的特定任务将Judge与人工判断相校准\n\n在依赖judg
+- **按提示词版本追踪主要指标，并在其从既定基准下降超过5个百分点时发出警报。** 每次提示词变更、模型更新或温度调整前后运行相同的测试集。\n\n当你实现[提示词审计和回归风险](/zh/prompt-engineering/prompt-audit-and-regression-risk)检测时，遵循此工作流程：\n\n1. 将当前指标分数记录为基准（例如通过率 = 91%）\n2. 进行提示词变更\n3. 重新运行完整测试集\n4. 将新分数与基准进行比较\n5. 如果下降 > 5点：阻止、调查、修复\n\n对于CI/CD中的自动回归检测，[Promptfoo](https://www.p
+- [跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models) — 在GPT、Claude和Gemini上运行相同测试集
+- 通过率是测试输入中输出满足既定成功标准的百分比。它可用来估计类似输入在生产环境中失败的频率，对结构化输出提示词通常是最实用的指标。
+- LLM-as-Judge让GPT-6.2 Sol或Claude Opus 5.5等强模型按评分标准大规模评判输出，能覆盖二值检查漏掉的质量维度。主要风险是偏见，例如偏爱自己的风格，因此应抽样与人工评分对照。
+- 法规并未指定指标。若测试集或日志含个人信息或重要数据，需遵守《个人信息保护法》《数据安全法》等规定，是否需境内存储视数据类别和行业而定。本地评估可避免向API供应商传输数据，但不等于自动合规。本回答不构成法律意见。
+- 各国和各行业对跨境传输的规定不同。把评估日志传到境外云端前，应确认适用规则，必要时先做匿名化或采用本地评估，并就受监管行业征询专业意见。
+- 在固定测试集上运行提示词，用代码检查（必要时加judge评分标准）为每个用例打分，再报告通过率或加权平均。同时注明模型、提示词版本和测试集，因为分数只适用于这一组合。
+- 什么是提示词评估，如何用指标和judge测试提示词？
+- 提示词评估是指在一组测试输入上运行提示词，并按事先写好的标准衡量输出。规则明确的部分（如JSON是否有效）用代码检查，语气和实用性交给LLM judge或人工。先记录基准，每次改动后重新运行。
+- Ollama中的prompt eval rate是什么意思？
+- 它是速度数值，不是质量评分。加上--verbose参数后，Ollama会以每秒token数显示prompt eval rate（处理输入token的速度）和eval rate（生成输出token的速度）。API返回对应的数量和耗时。
+- **下列法规都没有指定具体的提示词指标，但评估记录可能涉及文档留存和数据保护义务。**\n\n- **中国：** 《数据安全法》和《个人信息保护法》对数据处理和跨境提供设有要求；是否必须境内存储取决于数据类别、行业和处理者身份。测试集含个人信息或重要数据时应先做合规评估。\n\n- **欧盟（AI法案）：** 根据2026年的人工智能数字综合法案，高风险系统的测试与文档义务自2027年12月2日（附件三用途）和2028年8月2日（嵌入受监管产品的AI）起适用。是否属于高风险取决于用途。\n\n- **多语言评估：** 各语言版本应分别评估。BLEU分数和相似度阈值不能可靠地跨语言套用。\n\n
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — LLM judge的自我偏好偏差
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — 基于嵌入的评分
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — eval rate背后的token数量和耗时
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — AI法案修订后的适用日期
+- Pass rate 90%는 테스트 케이스 10건 중 1건 실패를 뜻합니다
+- BLEU는 2002년 기계 번역 지표로 발표되었습니다
+- 시맨틱 유사성 임계값은 직접 라벨링한 예시로 정하십시오
+- LLM judge는 모든 출력을 사람이 읽지 않아도 대규모 테스트를 채점할 수 있습니다
+- Pass rate 5포인트 하락은 실용적인 초기 경보 기준입니다
+- 같은 테스트 세트라도 모델에 따라 점수가 달라질 수 있습니다
+- LLM-as-judge는 강력한 모델을 사용해 루브릭에 따라 미묘한 자유 텍스트 출력을 점수화합니다
+- AI를 위한 단위 테스트라고 생각하십시오. "올바름"을 정의하고 20개 이상의 예시에 prompt를 실행해 pass rate를 측정합니다. 20개 중 95%라면 1개가 실패한 것입니다.
+- **Prompt 점수는 고정된 테스트 세트에서 통과한 케이스의 비율, 또는 이러한 여러 값의 가중 평균입니다.** 문장 자체의 품질이 아니라 특정 모델이 해당 입력을 처리할 때 prompt가 보이는 성능을 나타냅니다.\n\n각 검사를 0에서 1로 채점하고 실패 비용에 따라 가중치를 준 뒤 합산합니다. 예시 가중치로 계산하면 형식 0.95 × 0.5 + 정확성 0.80 × 0.3 + 톤 0.90 × 0.2 = 0.895이며, 100점 만점에 약 90점입니다.\n\n필수 조건은 평균에서 제외하십시오. 잘못된 JSON이나 비밀 정보 유출
+- 점수에는 항상 모델, prompt 버전, 테스트 세트를 함께 적으십시오. 이 세 가지가 없으면 다른 점수와 비교할 수 없습니다.
+- **Pass rate는 prompt 출력이 정의된 성공 기준을 충족하는 테스트 입력의 비율입니다 — 비슷한 입력의 프로덕션 실패율을 추정할 수 있기 때문에 가장 실행 가능한 지표입니다.** Pass rate 92%는 테스트 케이스의 8%가 실패했다는 뜻입니다. 테스트 세트가 실제 입력과 비슷할 때에만 프로덕션에서도 비슷한 비율을 예상할 수 있습니다.\n\nPass rate = 통과한 출력 / 총 테스트 케이스\n\n구조화된 출력의 경우, 테스트를 실행하기 전에 "통과"를 정확하게 정의하십시오: 유효한 JSON, 필수 필드 존재, 허
+- Pass rate 90%는 테스트 케이스 10건 중 1건이 실패했다는 뜻입니다. 대시보드에 좋아 보이는 값이 아니라 프로덕션에서의 실패 비용에 따라 회귀 임계값을 정하십시오.
+- **시맨틱 유사성은 임베딩의 코사인 유사성을 계산하여 두 텍스트가 의미상 얼마나 가까운지 측정합니다.** 단어 선택이 아닌 의미를 포착하기 때문에 의역 및 재작성 작업에서 BLEU를 능가합니다.\n\n작동 방식: OpenAI text-embedding-3-small 또는 로컬 임베딩 모델을 사용하여 모델 출력과 참조를 임베딩하고, 코사인 유사성을 계산합니다. 보편적인 합격 기준은 없습니다. 값은 임베딩 모델과 텍스트 유형에 따라 달라지므로, 허용 또는 불허로 라벨을 붙인 예시를 바탕으로 기준을 정하십시오. BERTScore는 문맥 
+- 2026년 12월 13일 기준 OpenAI 정가는 입력 토큰 100만 개당 text-embedding-3-small이 $0.02, text-embedding-3-large가 $0.13입니다. 코드에는 코드 전용 임베딩 모델도 시험해 보십시오.
+- **LLM-as-judge는 유능한 모델 — 일반적으로 GPT-6.2 Sol 또는 Claude Opus 5.5 — 을 사용하여 루브릭에 따라 출력을 점수화합니다.** 이것은 인간 검토 없이 수천 건의 테스트 케이스로 평가를 확장하고 이진 지표가 포착할 수 없는 품질 차원을 처리합니다: 일관성, 톤, 완전성, 사실적 정확성.\n\njudge를 신뢰하기 전에 같은 출력의 일부를 직접 채점해 판정이 얼마나 일치하는지 확인하십시오.
+- **Prompt 버전별 기본 지표를 추적하고 설정된 기준선에서 5포인트 이상 하락할 때 경보를 울리십시오.** 모든 prompt 변경, 모델 업데이트, 또는 temperature 조정 전후에 동일한 테스트 세트를 실행하십시오.\n\n[prompt 감사 및 회귀 위험](/ko/prompt-engineering/prompt-audit-and-regression-risk) 감지를 구현할 때 이 워크플로우를 따르십시오:\n\n1. 현재 지표 점수를 기준선으로 기록합니다 (예: pass rate = 91%)\n2. Prompt 변경을 수행합
+- [모델에 걸쳐 prompt 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models) — GPT, Claude, Gemini에서 동일한 테스트 세트 실행
+- Pass rate는 출력이 정의된 성공 기준을 충족하는 테스트 입력의 비율입니다. 비슷한 입력이 프로덕션에서 실패하는 빈도를 추정하며, 구조화된 출력 prompt에서는 대체로 가장 실행 가능한 지표입니다.
+- LLM-as-judge는 GPT-6.2 Sol이나 Claude Opus 5.5 같은 강력한 모델이 루브릭에 따라 출력을 대규모로 점수화하는 방식입니다. 이진 검사가 놓치는 품질 측면을 다룹니다. 주요 위험은 자신의 문체를 선호하는 것과 같은 편향이므로 일부를 사람의 점수와 비교하십시오.
+- Prompt 평가 지표를 요구하는 규제가 있습니까?
+- 여기서 다루는 법령 중 특정 지표를 지정한 것은 없습니다. EU AI Act는 고위험 시스템에 테스트 및 문서화 의무를 두며, 시스템 유형에 따라 2027년 12월 2일 또는 2028년 8월 2일부터 적용됩니다. 테스트 세트의 개인정보에는 개인정보 보호법이 적용됩니다. 법률 자문이 아닙니다.
+- 가장 많이 쓰는 prompt에 대해 실제 입력 20개 이상으로 통과/실패 검사를 시작하고 기준선을 기록하십시오. 통과 여부만으로 원하는 품질을 표현할 수 없는 부분에만 judge 루브릭을 추가하십시오.
+- 고정된 테스트 세트에서 prompt를 실행하고, 코드 검사와 필요 시 judge 루브릭으로 각 케이스를 채점한 뒤 pass rate 또는 가중 평균을 보고합니다. 수치는 해당 조합에만 적용되므로 모델, prompt 버전, 테스트 세트를 함께 명시하십시오.
+- Prompt 평가란 무엇이며 지표와 judge로 어떻게 테스트합니까?
+- Prompt 평가는 테스트 입력에 prompt를 실행하고 미리 정한 기준으로 출력을 측정하는 것입니다. 유효한 JSON처럼 규칙이 분명한 항목은 코드로, 톤과 유용성은 LLM judge나 사람이 확인합니다. 기준선을 기록한 뒤 변경할 때마다 다시 실행하십시오.
+- Ollama의 prompt eval rate는 무엇입니까?
+- 품질 점수가 아니라 속도 값입니다. --verbose 옵션을 사용하면 Ollama가 prompt eval rate(입력 토큰 처리 속도)와 eval rate(출력 토큰 생성 속도)를 초당 토큰 수로 표시합니다. API는 그 기반이 되는 개수와 소요 시간을 반환합니다.
+- **여기서 다루는 어떤 법령도 특정 prompt 지표를 지정하지 않지만, 평가 기록에는 문서화와 개인정보 보호 의무가 적용될 수 있습니다.**\n\n- **한국:** 테스트 세트나 로그에 개인정보가 있으면 개인정보 보호법(PIPA)이 적용되며, 국외 API로의 이전도 확인해야 합니다.\n\n- **EU (AI Act):** 고위험 시스템의 테스트 및 문서화 의무는 2026년 AI 디지털 옴니버스에 따라 2027년 12월 2일(부속서 III 용도)과 2028년 8월 2일(규제 제품에 내장된 AI)부터 적용됩니다.\n\n- **미국 (
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — LLM judge의 자기 선호 편향
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — 임베딩 기반 채점
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — eval rate의 바탕이 되는 토큰 수와 시간
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — 개정된 AI Act 적용일
+
+## 2026-12-13 (vs origin/main)
+- A 90% pass rate means 1 in 10 test cases failed
+- BLEU was published in 2002 as a metric for machine translation
+- Set semantic similarity thresholds from your own labeled examples
+- An LLM judge can score large test sets without manual review of every output
+- A drop of 5 points in pass rate is a practical starting threshold for alerts
+- The same test set can produce different scores on different models
+- Pass rate (correct outputs / total) is usually the most actionable metric for production prompts with structured outputs
+- Semantic similarity (cosine similarity of embeddings) usually outperforms BLEU for paraphrase and rewriting tasks
+- LLM-as-judge uses a strong model to score nuanced free-text outputs against a rubric
+- Think of them as unit tests for AI: you define what "correct" looks like, run the prompt on 20+ examples, and score the pass rate. A 95% score on 20 examples means one of them failed.
+- How Do You Score a Prompt\'s Quality?
+- **A prompt score is the share of test cases a prompt passes, or a weighted average of several such scores, measured on a fixed test set.** It describes how the prompt performs with one model on those inputs, not the quality of the text on its own.\n\nScore each check from 0 to 1, weight it by how co
+- Valid JSON, required fields, length limit
+- Answer matches the expected label or value
+- Compare with a labeled test set
+- Claims are supported by the supplied context
+- LLM judge that sees the context
+- Output answers the actual request
+- LLM judge or human review
+- Same input gives the same result again
+- Run each case several times
+- Report a score together with the model, the prompt version and the test set. Without those three it cannot be compared with another score.
+- **Pass rate is the percentage of test inputs where the prompt output meets the defined success criteria — and it is usually the most actionable metric because it estimates how often similar inputs will fail in production.** A pass rate of 92% means 8% of your test cases failed. Expect a similar rate
+- A pass rate of 90% means 1 in 10 test cases failed. Set your regression threshold by the cost of a failure in production, not by what looks good on a dashboard.
+- **Semantic similarity measures how close two texts are in meaning by computing the cosine similarity of their embeddings.** It usually outperforms BLEU for paraphrase and rewriting tasks because it captures meaning rather than word choice.\n\nHow it works: embed the model output and the reference us
+- OpenAI\'s list price on December 13, 2026 is $0.02 per 1M input tokens for text-embedding-3-small and $0.13 for text-embedding-3-large. For code, test a code-specific embedding model.
+- **LLM-as-judge uses a capable model — typically GPT-6.2 Sol or Claude Opus 5.5 — to score outputs against a rubric.** This scales evaluation to thousands of test cases without human review and handles quality dimensions that binary metrics cannot capture: coherence, tone, completeness, and factual a
+- Large test sets without manual scoring
+- Same rubric for every case
+- Usually cheaper than human review at scale
+- **Track your primary metric per prompt version and alert when it drops more than 5 percentage points from the established baseline.** Run the same test set before and after every prompt change, model update, or temperature adjustment.\n\nWhen you implement [prompt audit and regression risk](/prompt-
+- Integrate Promptfoo with GitHub Actions to auto-fail PRs when pass rate drops below threshold. This helps keep prompt regressions out of production.
+- [How to Test Prompts Across Models](/prompt-engineering/how-to-test-prompts-across-models) — Running the same test set on GPT, Claude, and Gemini
+- Pass rate is the percentage of test inputs where the output meets defined success criteria. It estimates how often similar inputs would fail in production and is usually the most actionable metric for structured output prompts.
+- BLEU is appropriate for translation and summarization tasks where output should match a reference text. It is misleading for JSON generation, instruction-following, and creative writing because it measures n-gram word overlap, not format compliance or semantic correctness. For example, a JSON extrac
+- LLM-as-judge uses a strong model such as GPT-6.2 Sol or Claude Opus 5.5 to score outputs against a rubric at scale. It handles quality dimensions that binary checks miss. The main risk is bias, for example a preference for its own writing, so compare a sample with human scores.
+- Do regulations require prompt evaluation metrics?
+- No law discussed here names a specific metric. The EU AI Act sets testing and documentation duties for high-risk systems, which apply from December 2, 2027 or August 2, 2028 depending on the system. Personal data in test sets falls under data protection law. This is not legal advice.
+- What should a small team measure first?
+- Start with a pass/fail check on 20 or more real inputs for your most-used prompt and record the baseline. Add a judge rubric only where pass or fail cannot express the quality you care about.
+- How do you score a prompt\'s quality?
+- Run the prompt on a fixed test set, score each case with code checks and, where needed, a judge rubric, then report the pass rate or a weighted average. Name the model, prompt version and test set next to the score, because the number only applies to that combination.
+- What is prompt evaluation and how do you test prompts with metrics and judges?
+- Prompt evaluation means running a prompt on a set of test inputs and measuring the outputs against criteria written in advance. Use code checks for anything with a clear rule, such as valid JSON, and an LLM judge or a human for tone and usefulness. Record a baseline, then re-run after every change.
+- What does prompt eval rate mean in Ollama?
+- It is a speed figure, not a quality score. With the --verbose flag, Ollama prints prompt eval rate (how fast input tokens were processed) and eval rate (how fast output tokens were generated) in tokens per second. The API returns the underlying counts and durations.
+- **No law covered here names a specific prompt metric, but documentation and data protection duties can apply to your evaluation records.**\n\n- **EU (AI Act):** Testing and documentation duties for high-risk systems apply from December 2, 2027 (Annex III uses) and August 2, 2028 (AI in regulated pro
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Self-preference bias in LLM judges
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Embedding-based scoring
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Embedding list prices
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Token counts and durations behind eval rates
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Revised AI Act dates
+- 90 % Pass Rate bedeutet: jeder zehnte Testfall ist durchgefallen
+- BLEU wurde 2002 als Metrik für maschinelle Übersetzung veröffentlicht
+- Schwellenwerte für semantische Ähnlichkeit aus eigenen gelabelten Beispielen ableiten
+- Ein LLM-Judge kann große Testsätze bewerten, ohne dass jede Ausgabe von Hand geprüft wird
+- 5 Punkte Rückgang in der Pass Rate sind ein praktikabler Startwert für Alarme
+- Derselbe Testsatz kann bei verschiedenen Modellen unterschiedliche Scores ergeben
+- Pass Rate (richtige Ausgaben / Gesamtzahl) ist meist die aussagekräftigste Metrik für Produktions-Prompts mit strukturierten Ausgaben
+- Semantische Ähnlichkeit (Cosinus-Ähnlichkeit von Embeddings) übertrifft BLEU meist bei Paraphrase- und Umschreibungsaufgaben
+- LLM-as-Judge nutzt ein starkes Modell, um nuancierte Freitextausgaben anhand eines Bewertungsschemas zu bewerten
+- Denken Sie an Unit-Tests für KI: Sie definieren, was „richtig“ ist, führen den Prompt auf 20+ Beispielen aus und bewerten die Pass Rate. 95 % bei 20 Beispielen heißt, dass eines durchgefallen ist.
+- Ein richtiges Label pro Eingabe.
+- Wie bewertet man die Qualität eines Prompts mit einem Score?
+- **Ein Prompt-Score ist der Anteil bestandener Testfälle oder ein gewichteter Mittelwert mehrerer solcher Werte, gemessen auf einem festen Testsatz.** Er beschreibt, wie der Prompt mit einem bestimmten Modell auf diesen Eingaben abschneidet, nicht die Qualität des Textes allein.\n\nBewerten Sie jede 
+- Gültiges JSON, Pflichtfelder, Längengrenze
+- Prüfung per Code, bestanden oder nicht
+- Antwort trifft erwartetes Label oder Wert
+- Vergleich mit gelabeltem Testsatz
+- Aussagen sind durch den Kontext gedeckt
+- LLM-Judge mit Zugriff auf den Kontext
+- Ausgabe beantwortet die Anfrage
+- LLM-Judge oder menschliche Prüfung
+- Gleiche Eingabe, erneut gleiches Ergebnis
+- Jeden Fall mehrmals ausführen
+- Nennen Sie zu jedem Score das Modell, die Prompt-Version und den Testsatz. Ohne diese drei Angaben lässt er sich nicht mit einem anderen Score vergleichen.
+- **Pass Rate ist der Prozentsatz der Testeingaben, bei denen die Prompt-Ausgabe die definierten Erfolgskriterien erfüllt — und sie ist meist die aussagekräftigste Metrik, da sie die Fehlerquote bei ähnlichen Eingaben in der Produktion abschätzt.** Eine Pass Rate von 92 % bedeutet, dass 8 % Ihrer Test
+- Eine Pass Rate von 90 % bedeutet, dass jeder zehnte Testfall durchgefallen ist. Legen Sie den Regressions-Schwellenwert nach den Kosten eines Fehlers in der Produktion fest, nicht nach dem, was im Dashboard gut aussieht.
+- **Semantische Ähnlichkeit misst, wie nahe sich zwei Texte in der Bedeutung sind, durch Berechnung der Cosinus-Ähnlichkeit ihrer Embeddings.** Sie übertrifft BLEU meist für Paraphrase- und Umschreibungsaufgaben, da sie Bedeutung statt Wortauswahl erfasst.\n\nWie es funktioniert: Embedden Sie die Mode
+- Laut OpenAI-Preisliste am 13. Dezember 2026 kostet text-embedding-3-small 0,02 $ und text-embedding-3-large 0,13 $ je 1 Mio. Eingabe-Tokens. Für Code lohnt ein Test mit einem code-spezifischen Embedding-Modell.
+- **LLM-as-Judge nutzt ein leistungsstarkes Modell — typischerweise GPT-6.2 Sol oder Claude Opus 5.5 — zur Bewertung von Ausgaben gegen ein Bewertungsschema.** Dies skaliert die Evaluierung auf Tausende von Testfällen ohne menschliche Überprüfung und behandelt Qualitätsdimensionen, die binäre Metriken
+- Große Testsätze ohne Handbewertung
+- Gleiches Bewertungsschema für jeden Fall
+- Meist günstiger als Handprüfung bei großen Mengen
+- **Verfolgen Sie Ihre primäre Metrik pro Prompt-Version und alarmieren Sie, wenn sie mehr als 5 Prozentpunkte unter der etablierten Baseline fällt.** Führen Sie denselben Testsatz vor und nach jeder Prompt-Änderung, Model-Update oder Temperatur-Anpassung aus.\n\nWenn Sie [Prompt-Audit und Regressions
+- Integrieren Sie Promptfoo mit GitHub Actions, um PRs automatisch fehlschlagen zu lassen, wenn Pass Rate unter Schwellenwert fällt. So gelangen Prompt-Regressionen seltener in die Produktion.
+- [Prompts über Modelle hinweg testen](/de/prompt-engineering/how-to-test-prompts-across-models) — Denselben Testsatz auf GPT, Claude und Gemini ausführen
+- Pass Rate ist der Prozentsatz der Testeingaben, bei denen die Ausgabe die definierten Erfolgskriterien erfüllt. Sie schätzt, wie oft ähnliche Eingaben in der Produktion scheitern würden, und ist für strukturierte Ausgaben meist die nützlichste Metrik.
+- BLEU eignet sich für Übersetzungs- und Zusammenfassungsaufgaben, bei denen die Ausgabe stark mit einem Referenztext übereinstimmen sollte. Es ist irreführend für JSON-Generierung, Befolgung von Anweisungen und kreatives Schreiben, da es n-Gramm-Wort-Überlap misst, nicht Format-Einhaltung oder semant
+- LLM-as-Judge nutzt ein starkes Modell wie GPT-6.2 Sol oder Claude Opus 5.5, um Ausgaben in großer Zahl anhand eines Bewertungsschemas zu bewerten. So lassen sich Qualitätsaspekte erfassen, die binäre Prüfungen übersehen. Das Hauptrisiko ist Verzerrung, etwa eine Vorliebe für den eigenen Stil. Vergle
+- Nutzen Sie Test-Pass-Rate als Primärmetrik — generieren Sie Code, führen Sie Unit-Tests dagegen aus und berechnen Sie den Prozentsatz, der besteht. Dies ist zuverlässiger als BLEU oder semantische Ähnlichkeit, da Code funktionell korrekt mit völlig anderer Syntax sein kann. Ergänzen Sie mit Analyse-
+- Die DSGVO schreibt keine bestimmte Metrik vor. Enthalten Testsätze oder Protokolle personenbezogene Daten, gelten die üblichen Pflichten, gegebenenfalls auch eine Datenschutz-Folgenabschätzung nach Art. 35. Lokale Auswertung vermeidet die Übermittlung an einen API-Anbieter, macht die Verarbeitung ab
+- Beginnen Sie beim meistgenutzten Prompt mit einer Bestehen/Durchfallen-Prüfung auf 20 oder mehr echten Eingaben, etwa bei der Rechnungsextraktion, und halten Sie die Baseline fest. Ein Judge-Schema lohnt sich dort, wo sich Qualität nicht mit Bestehen oder Durchfallen ausdrücken lässt.
+- Wie bewertet man die Qualität eines Prompts?
+- Führen Sie den Prompt auf einem festen Testsatz aus, bewerten Sie jeden Fall mit Code-Prüfungen und bei Bedarf mit einem Judge-Schema und berichten Sie Pass Rate oder gewichteten Mittelwert. Nennen Sie Modell, Prompt-Version und Testsatz dazu, denn die Zahl gilt nur für diese Kombination.
+- Was ist Prompt-Evaluierung und wie testet man Prompts mit Metriken und Judges?
+- Prompt-Evaluierung bedeutet, einen Prompt auf Testeingaben auszuführen und die Ausgaben an vorab formulierten Kriterien zu messen. Nutzen Sie Code-Prüfungen für klare Regeln wie gültiges JSON und einen LLM-Judge oder Menschen für Ton und Nützlichkeit. Halten Sie eine Baseline fest und testen Sie nac
+- Was bedeutet prompt eval rate in Ollama?
+- Das ist ein Geschwindigkeitswert, keine Qualitätsbewertung. Mit dem Flag --verbose zeigt Ollama prompt eval rate (Verarbeitung der Eingabe-Tokens) und eval rate (Erzeugung der Ausgabe-Tokens) in Tokens pro Sekunde. Die API liefert die zugrunde liegenden Anzahlen und Zeiten.
+- **Keines der hier genannten Gesetze schreibt eine bestimmte Prompt-Metrik vor, doch Dokumentations- und Datenschutzpflichten können Ihre Evaluierungsunterlagen betreffen.**\n\n- **EU (AI Act):** Test- und Dokumentationspflichten für Hochrisiko-Systeme gelten nach dem Digital-Omnibus zur KI von 2026 
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Selbstbevorzugung bei LLM-Judges
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Embedding-basierte Bewertung
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Listenpreise für Embeddings
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Token-Zahlen und Zeiten hinter den Eval-Raten
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Geänderte Fristen des AI Act
+- Un pass rate del 90 % significa que falló 1 de cada 10 casos de prueba
+- BLEU se publicó en 2002 como métrica para la traducción automática
+- Fija los umbrales de similitud semántica con tus propios ejemplos etiquetados
+- Un juez LLM puede puntuar grandes conjuntos sin revisar a mano cada salida
+- Una caída de 5 puntos en el pass rate es un umbral inicial práctico para alertas
+- El mismo conjunto de prueba puede dar puntuaciones distintas según el modelo
+- El pass rate (salidas correctas / total) suele ser la métrica más útil para los prompts de producción con salidas estructuradas
+- La similitud semántica (similitud coseno de embeddings) suele superar a BLEU para tareas de paráfrasis y reescritura
+- LLM-as-judge usa un modelo potente para puntuar con una rúbrica salidas de texto libre matizadas
+- Piénsalas como pruebas unitarias para IA: defines qué es "correcto", ejecutas el prompt en 20+ ejemplos y puntúas el pass rate. Un 95 % en 20 ejemplos significa que falló uno.
+- ¿Cómo se puntúa la calidad de un prompt?
+- **La puntuación de un prompt es el porcentaje de casos de prueba que supera, o una media ponderada de varias puntuaciones así, medida sobre un conjunto de prueba fijo.** Describe cómo rinde el prompt con un modelo concreto en esas entradas, no la calidad del texto por sí solo.\n\nPuntúa cada comprob
+- JSON válido, campos obligatorios, longitud
+- Comprobación por código, sí o no
+- La respuesta coincide con la esperada
+- Comparar con un conjunto etiquetado
+- Las afirmaciones se apoyan en el contexto
+- Juez LLM que ve el contexto
+- La salida responde a la petición real
+- Juez LLM o revisión humana
+- La misma entrada da otra vez el mismo resultado
+- Ejecutar cada caso varias veces
+- Acompaña cada puntuación con el modelo, la versión del prompt y el conjunto de prueba. Sin esos tres datos no se puede comparar con otra.
+- **El pass rate es el porcentaje de entradas de prueba donde la salida del prompt cumple los criterios de éxito definidos — y suele ser la métrica más útil porque estima la tasa de fallos con entradas parecidas en producción.** Un pass rate del 92 % significa que falló el 8 % de tus casos de prueba. 
+- Un pass rate del 90 % significa que falló 1 de cada 10 casos de prueba. Fija el umbral de regresión según el coste de un fallo en producción, no según lo que quede bien en un panel.
+- **La similitud semántica mide qué tan cercanos están dos textos en significado calculando la similitud coseno de sus embeddings.** Suele superar a BLEU para tareas de paráfrasis y reescritura porque captura el significado en lugar de la elección de palabras.\n\nCómo funciona: embed la salida del mod
+- El precio de lista de OpenAI el 13 de diciembre de 2026 es de 0,02 $ por 1M de tokens de entrada para text-embedding-3-small y 0,13 $ para text-embedding-3-large. Para código, prueba un modelo de embedding específico.
+- **LLM-as-judge usa un modelo capaz — típicamente GPT-6.2 Sol o Claude Opus 5.5 — para puntuar las salidas contra una rúbrica.** Esto escala la evaluación a miles de casos de prueba sin revisión humana y maneja dimensiones de calidad que las métricas binarias no pueden capturar: coherencia, tono, com
+- Conjuntos grandes sin puntuar a mano
+- La misma rúbrica en cada caso
+- Suele ser más barato que revisar a mano
+- **Rastrea tu métrica principal por versión de prompt y alerta cuando caiga más de 5 puntos porcentuales desde la línea base establecida.** Ejecuta el mismo conjunto de prueba antes y después de cada cambio de prompt, actualización del modelo o ajuste de temperature.\n\nSigue este workflow:\n\n1. Reg
+- Integra Promptfoo con GitHub Actions para fallar automáticamente los PRs cuando el pass rate caiga por debajo del umbral. Esto ayuda a evitar que las regresiones de prompts lleguen a producción.
+- [Prueba prompts entre modelos](/es/prompt-engineering/how-to-test-prompts-across-models) — Ejecuta el mismo conjunto de prueba en GPT, Claude y Gemini
+- El pass rate es el porcentaje de entradas de prueba en las que la salida cumple los criterios de éxito definidos. Estima con qué frecuencia fallarían entradas parecidas en producción y suele ser la métrica más útil para prompts de salida estructurada.
+- LLM-as-judge usa un modelo potente, como GPT-6.2 Sol o Claude Opus 5.5, para puntuar salidas con una rúbrica a escala. Cubre aspectos de calidad que las comprobaciones binarias no ven. El principal riesgo es el sesgo, por ejemplo la preferencia por su propio estilo, así que compara una muestra con p
+- Ninguna de las normas tratadas aquí impone una métrica concreta. El AI Act fija obligaciones de pruebas y documentación para sistemas de alto riesgo, aplicables desde el 2 de diciembre de 2027 o el 2 de agosto de 2028 según el sistema. Los datos personales en los conjuntos de prueba quedan sujetos a
+- Empieza con una comprobación de aprobado o suspenso sobre 20 o más entradas reales de tu prompt más usado, por ejemplo la extracción de facturas, y registra la línea base. Añade una rúbrica de juez solo donde aprobar o suspender no refleje la calidad que te importa.
+- ¿Cómo se puntúa la calidad de un prompt?
+- Ejecuta el prompt sobre un conjunto de prueba fijo, puntúa cada caso con comprobaciones de código y, si hace falta, con una rúbrica de juez, y presenta el pass rate o una media ponderada. Indica el modelo, la versión del prompt y el conjunto, porque la cifra solo vale para esa combinación.
+- ¿Qué es la evaluación de prompts y cómo se prueban con métricas y jueces?
+- Evaluar un prompt consiste en ejecutarlo sobre entradas de prueba y medir las salidas con criterios escritos de antemano. Usa comprobaciones de código para reglas claras, como un JSON válido, y un juez LLM o una persona para el tono y la utilidad. Registra una línea base y repite la prueba tras cada
+- ¿Qué significa prompt eval rate en Ollama?
+- Es una cifra de velocidad, no de calidad. Con la opción --verbose, Ollama muestra prompt eval rate (rapidez al procesar los tokens de entrada) y eval rate (rapidez al generar los de salida) en tokens por segundo. La API devuelve los recuentos y tiempos subyacentes.
+- **Ninguna de las normas citadas aquí impone una métrica de prompt concreta, pero las obligaciones de documentación y protección de datos pueden afectar a tus registros de evaluación.**\n\n- **UE (AI Act):** Las obligaciones de pruebas y documentación para sistemas de alto riesgo se aplican desde el 
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Sesgo de autopreferencia en jueces LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Puntuación basada en embeddings
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Precios de lista de embeddings
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Recuentos y tiempos detrás de las tasas
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Nuevas fechas del AI Act
+- تعلّم أي مقاييس تقييم تناسب مخرجاتك: ⁨Pass Rate⁩ لـ⁨JSON⁩ و⁨BLEU⁩ للترجمة و⁨LLM-as-judge⁩ للنص الحر.
+- pass rate بنسبة 90% يعني فشل حالة اختبار من كل 10
+- نُشر BLEU عام 2002 بوصفه مقياسًا للترجمة الآلية
+- حدّد عتبات التشابه الدلالي من أمثلتك الموسومة
+- يستطيع حَكَم LLM تقييم مجموعات كبيرة دون مراجعة كل مخرج يدويًا
+- انخفاض 5 نقاط في pass rate عتبة عملية مبدئية للتنبيه
+- قد تعطي مجموعة الاختبار نفسها درجات مختلفة باختلاف النموذج
+- pass rate (المخرجات الصحيحة / الإجمالي) هو عادةً المقياس الأكثر فائدة لبرومبتات الإنتاج ذات المخرجات المنظمة
+- التشابه الدلالي (تشابه جيب التمام للـembeddings) يتفوق عادةً على BLEU في مهام الصياغة وإعادة الكتابة
+- LLM-as-judge يستخدم نموذجًا قويًا لتقييم مخرجات النص الحر الدقيقة وفق معايير مكتوبة
+- اعتبرها اختبارات وحدة للذكاء الاصطناعي: تحدد معنى «الصحيح»، وتشغّل البرومبت على 20 مثالًا أو أكثر، وتحسب pass rate. ونسبة 95% على 20 مثالًا تعني فشل مثال واحد.
+- كيف تمنح جودة البرومبت درجة؟
+- **درجة البرومبت هي نسبة حالات الاختبار الناجحة، أو متوسط مرجّح لعدة درجات من هذا النوع، مقيسة على مجموعة اختبار ثابتة.** وهي تصف أداء البرومبت مع نموذج معيّن على تلك المدخلات، لا جودة النص وحده.\n\nقيّم كل فحص من 0 إلى 1، وأعطه وزنًا بحسب كلفة الفشل، ثم اجمع القيم المرجّحة. بأوزان توضيحية: التنسيق 0
+- صلاحية JSON والحقول المطلوبة والطول
+- مطابقة الإجابة للقيمة المتوقعة
+- المقارنة بمجموعة اختبار موسومة
+- استناد الادعاءات إلى السياق المعطى
+- حَكَم LLM يطّلع على السياق
+- استجابة المخرج للطلب الفعلي
+- حَكَم LLM أو مراجعة بشرية
+- تكرار النتيجة للمدخل نفسه
+- اذكر مع كل درجة النموذج وإصدار البرومبت ومجموعة الاختبار. من دون هذه العناصر الثلاثة لا يمكن مقارنتها بدرجة أخرى.
+- **pass rate هو النسبة المئوية لمدخلات الاختبار حيث تفي مخرجات البرومبت بمعايير النجاح المحددة — وهو عادةً المقياس الأكثر فائدة لأنه يقدّر معدل الفشل مع المدخلات المشابهة في الإنتاج.** نسبة نجاح 92% تعني أن 8% من حالات اختبارك فشلت. ولا تتوقع نسبة مماثلة في الإنتاج إلا إذا كانت مجموعة الاختبار تشبه ا
+- pass rate بنسبة 90% يعني أن حالة اختبار من كل 10 فشلت. حدّد عتبة الانحدار بحسب كلفة الفشل في الإنتاج، لا بحسب ما يبدو جيدًا في لوحة المتابعة.
+- **التشابه الدلالي يقيس مدى قرب نصّين في المعنى بحساب تشابه جيب التمام لـembeddings الخاصة بهما.** يتفوق عادةً على BLEU في مهام الصياغة وإعادة الكتابة لأنه يلتقط المعنى لا اختيار الكلمات.\n\nكيف يعمل: ضمّن مخرجات النموذج والمرجع باستخدام text-embedding-3-small من OpenAI أو نموذج embedding محلي، ثم اح
+- سعر القائمة لدى OpenAI في 13 ديسمبر 2026 هو 0.02 $ لكل مليون رمز إدخال لنموذج text-embedding-3-small و0.13 $ لنموذج text-embedding-3-large. وللشيفرة جرّب نموذج تضمين مخصصًا للكود.
+- **LLM-as-judge يستخدم نموذجًا قادرًا — عادةً GPT-6.2 Sol أو Claude Opus 5.5 — لتقييم المخرجات مقابل رابطة.** هذا يُوسّع التقييم إلى آلاف حالات الاختبار دون مراجعة بشرية ويتعامل مع أبعاد الجودة التي لا تستطيع المقاييس الثنائية التقاطها: الاتساق والنبرة والاكتمال والدقة الواقعية.\n\nقبل الاعتماد على ا
+- مجموعات كبيرة دون تقييم يدوي
+- أرخص عادةً من المراجعة البشرية على نطاق واسع
+- **تتبّع مقياسك الرئيسي حسب إصدار البرومبت وأطلق تنبيهًا حين ينخفض أكثر من 5 نقاط مئوية عن خط الأساس المعتمد.** شغّل نفس مجموعة الاختبار قبل وبعد كل تغيير في البرومبت أو تحديث للنموذج أو تعديل في درجة الحرارة.\n\nاتبع هذا سير العمل:\n\n1. سجّل درجة المقياس الحالية كخط أساسي (مثلًا pass rate = 91%)\n2
+- ادمج Promptfoo مع GitHub Actions لإيقاف PRs تلقائيًا حين ينخفض pass rate عن العتبة. هذا يساعد على منع انحدارات البرومبتات من الوصول إلى الإنتاج.
+- [اختبر البرومبتات عبر النماذج](/ar/prompt-engineering/how-to-test-prompts-across-models) — شغّل نفس مجموعة الاختبار على GPT وClaude وGemini
+- pass rate هو النسبة المئوية لمدخلات الاختبار التي تفي مخرجاتها بمعايير النجاح المحددة. وهو يقدّر مدى تكرار فشل المدخلات المشابهة في الإنتاج، وعادةً ما يكون المقياس الأكثر فائدة للمخرجات المنظمة.
+- LLM-as-judge يستخدم نموذجًا قويًا مثل GPT-6.2 Sol أو Claude Opus 5.5 لتقييم المخرجات وفق معايير مكتوبة على نطاق واسع، فيغطي جوانب تفوت الفحوص الثنائية. الخطر الرئيسي هو التحيّز، مثل تفضيله لأسلوبه الخاص، لذا قارن عيّنة بتقييم بشري.
+- لا يحدد أي من القوانين المذكورة مقياسًا بعينه. يفرض قانون الذكاء الاصطناعي الأوروبي التزامات اختبار وتوثيق على الأنظمة عالية المخاطر تسري من 2 ديسمبر 2027 أو 2 أغسطس 2028 بحسب النظام، وتخضع البيانات الشخصية في الاختبارات لقوانين حماية البيانات. هذه ليست استشارة قانونية.
+- ابدأ بفحص نجاح أو فشل على 20 مدخلًا حقيقيًا أو أكثر للبرومبت الأكثر استخدامًا، وسجّل الخط الأساسي. وأضف معايير للحَكَم فقط حيث لا يعبّر النجاح أو الفشل عن الجودة المطلوبة.
+- كيف تمنح جودة البرومبت درجة؟
+- شغّل البرومبت على مجموعة اختبار ثابتة، وقيّم كل حالة بفحوص برمجية ومعايير للحَكَم عند الحاجة، ثم اعرض pass rate أو متوسطًا مرجّحًا. واذكر النموذج وإصدار البرومبت ومجموعة الاختبار، فالرقم لا يصدق إلا على هذا المزيج.
+- ما هو تقييم البرومبت وكيف تختبره بالمقاييس والحكّام؟
+- تقييم البرومبت هو تشغيله على مدخلات اختبار وقياس المخرجات وفق معايير مكتوبة مسبقًا. استخدم الفحوص البرمجية للقواعد الواضحة مثل صلاحية JSON، وحَكَم LLM أو إنسانًا للنبرة والفائدة. سجّل خطًا أساسيًا ثم أعد التشغيل بعد كل تغيير.
+- ماذا يعني prompt eval rate في Ollama؟
+- إنه رقم للسرعة لا للجودة. عند استخدام الخيار --verbose يعرض Ollama قيمة prompt eval rate (سرعة معالجة رموز الإدخال) وeval rate (سرعة توليد رموز الإخراج) بالرموز في الثانية. وتعيد الواجهة البرمجية الأعداد والمدد الأساسية.
+- **لا يحدد أي من القوانين المذكورة هنا مقياسًا بعينه للبرومبت، لكن التزامات التوثيق وحماية البيانات قد تشمل سجلات التقييم لديك.**\n\n- **دول الخليج:** إذا تضمنت مجموعات الاختبار بيانات شخصية فراجع قانون حماية البيانات المعمول به، مثل نظام PDPL السعودي.\n\n- **الاتحاد الأوروبي (قانون الذكاء الاصطناعي)
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — تحيّز التفضيل الذاتي لدى حكّام LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — التقييم المعتمد على التضمينات
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — أسعار التضمين المعلنة
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — أعداد الرموز والمدد خلف معدلات eval
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — التواريخ المعدّلة لقانون الذكاء الاصطناعي
+- Pass rate de 90% significa que 1 em cada 10 casos de teste falhou
+- O BLEU foi publicado em 2002 como métrica de tradução automática
+- Defina limiares de similaridade semântica com seus próprios exemplos rotulados
+- Um juiz LLM pontua grandes conjuntos sem revisão manual de cada saída
+- Queda de 5 pontos no pass rate é um limiar inicial prático para alertas
+- O mesmo conjunto de teste pode gerar notas diferentes em modelos diferentes
+- O pass rate (saídas corretas / total) costuma ser a métrica mais útil para prompts de produção com saídas estruturadas
+- A similaridade semântica (similaridade cosseno de embeddings) costuma superar o BLEU para tarefas de paráfrase e reescrita
+- LLM-as-judge usa um modelo forte para pontuar com rubrica saídas de texto livre matizadas
+- Pense nelas como testes unitários para IA: você define o que é "correto", executa o prompt em 20+ exemplos e mede o pass rate. 95% em 20 exemplos significa que um falhou.
+- Como pontuar a qualidade de um prompt?
+- **A pontuação de um prompt é a parcela de casos de teste aprovados, ou uma média ponderada de várias pontuações assim, medida em um conjunto de teste fixo.** Ela descreve como o prompt se comporta com um modelo específico nessas entradas, não a qualidade do texto sozinho.\n\nDê a cada verificação um
+- JSON válido, campos obrigatórios, tamanho
+- Verificação por código, sim ou não
+- A resposta bate com o valor esperado
+- Comparar com conjunto rotulado
+- As afirmações se apoiam no contexto
+- Juiz LLM com acesso ao contexto
+- A saída atende ao pedido real
+- Juiz LLM ou revisão humana
+- A mesma entrada dá o mesmo resultado
+- Executar cada caso várias vezes
+- Informe junto com cada pontuação o modelo, a versão do prompt e o conjunto de teste. Sem esses três dados, ela não pode ser comparada com outra.
+- **O pass rate é a porcentagem de entradas de teste onde a saída do prompt atende aos critérios de sucesso definidos — e costuma ser a métrica mais útil porque estima a taxa de falhas com entradas parecidas em produção.** Um pass rate de 92% significa que 8% dos seus casos de teste falharam. Só esper
+- Um pass rate de 90% significa que 1 em cada 10 casos de teste falhou. Defina o limiar de regressão pelo custo de uma falha em produção, não pelo que fica bonito no painel.
+- **A similaridade semântica mede quão próximos dois textos estão em significado calculando a similaridade cosseno de seus embeddings.** Costuma superar o BLEU para tarefas de paráfrase e reescrita porque captura o significado em vez da escolha de palavras.\n\nComo funciona: embed a saída do modelo e 
+- O preço de tabela da OpenAI em 13 de dezembro de 2026 é US$ 0,02 por 1M de tokens de entrada para o text-embedding-3-small e US$ 0,13 para o text-embedding-3-large. Para código, teste um modelo de embedding específico.
+- **LLM-as-judge usa um modelo capaz — tipicamente GPT-6.2 Sol ou Claude Opus 5.5 — para pontuar saídas contra uma rubrica.** Isso escala a avaliação para milhares de casos de teste sem revisão humana e lida com dimensões de qualidade que métricas binárias não conseguem capturar: coerência, tom, compl
+- Conjuntos grandes sem nota manual
+- A mesma rubrica em todos os casos
+- Em geral mais barato que revisão humana
+- **Rastreie sua métrica principal por versão de prompt e alerte quando cair mais de 5 pontos percentuais desde a linha de base estabelecida.** Execute o mesmo conjunto de teste antes e depois de cada alteração de prompt, atualização de modelo ou ajuste de temperature.\n\nSiga este fluxo de trabalho:\
+- Integre Promptfoo com GitHub Actions para reprovar automaticamente PRs quando o pass rate cair abaixo do limiar. Isso ajuda a evitar que regressões de prompts cheguem à produção.
+- [Teste prompts entre modelos](/pt/prompt-engineering/how-to-test-prompts-across-models) — Execute o mesmo conjunto de teste no GPT, Claude e Gemini
+- O pass rate é a porcentagem de entradas de teste em que a saída atende aos critérios de sucesso definidos. Ele estima com que frequência entradas parecidas falhariam em produção e costuma ser a métrica mais útil para prompts de saída estruturada.
+- LLM-as-judge usa um modelo forte, como GPT-6.2 Sol ou Claude Opus 5.5, para pontuar saídas com uma rubrica em escala. Cobre aspectos que verificações binárias não captam. O principal risco é o viés, como a preferência pelo próprio estilo, então compare uma amostra com notas humanas.
+- A LGPD não exige uma métrica específica. Se houver dados pessoais nos conjuntos de teste ou logs, valem as obrigações usuais, como base legal, minimização e cuidado com transferências para provedores de API. Rodar a avaliação localmente evita esse envio, mas não garante conformidade por si só. Não é
+- Comece com uma verificação de aprovado ou reprovado em 20 ou mais entradas reais do prompt mais usado, por exemplo na extração de notas fiscais, e registre a linha de base. Adicione uma rubrica de juiz só onde aprovado ou reprovado não expressa a qualidade que importa.
+- Como pontuar a qualidade de um prompt?
+- Execute o prompt em um conjunto de teste fixo, pontue cada caso com verificações por código e, se preciso, uma rubrica de juiz, e informe o pass rate ou uma média ponderada. Indique o modelo, a versão do prompt e o conjunto, pois o número só vale para essa combinação.
+- O que é avaliação de prompts e como testar com métricas e juízes?
+- Avaliar um prompt é executá-lo em entradas de teste e medir as saídas com critérios escritos antes. Use verificações por código para regras claras, como JSON válido, e um juiz LLM ou uma pessoa para tom e utilidade. Registre uma linha de base e rode de novo após cada mudança.
+- O que significa prompt eval rate no Ollama?
+- É um número de velocidade, não de qualidade. Com a opção --verbose, o Ollama mostra prompt eval rate (rapidez no processamento dos tokens de entrada) e eval rate (rapidez na geração dos tokens de saída), em tokens por segundo. A API devolve as contagens e durações.
+- **Nenhuma das normas citadas aqui exige uma métrica de prompt específica, mas deveres de documentação e proteção de dados podem alcançar seus registros de avaliação.**\n\n- **Brasil (LGPD/ANPD):** Se os conjuntos de teste ou os logs tiverem dados pessoais, a LGPD se aplica, inclusive à transferência
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Viés de autopreferência em juízes LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Pontuação baseada em embeddings
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Preços de tabela de embeddings
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Contagens e durações por trás das taxas
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Novas datas do AI Act
+- Un taux de réussite de 90 % signifie qu\'un cas de test sur dix a échoué
+- BLEU a été publié en 2002 comme métrique de traduction automatique
+- Fixez les seuils de similarité sémantique avec vos propres exemples annotés
+- Un juge LLM peut noter de grands jeux de test sans relecture de chaque sortie
+- Une baisse de 5 points est un seuil d\'alerte de départ pratique
+- Un même jeu de test peut donner des scores différents selon le modèle
+- Taux de réussite est généralement la métrique la plus utile pour les prompts de production à sorties structurées
+- Similarité sémantique surpasse généralement BLEU pour paraphrases et reformulations
+- LLM-as-Judge utilise un modèle performant pour noter selon une rubrique les sorties libres nuancées
+- Voyez-les comme des tests unitaires pour l\'IA : vous définissez ce que « correct » signifie, exécutez le prompt sur 20 exemples ou plus et mesurez le taux de réussite. 95 % sur 20 exemples signifie qu\'un seul a échoué.
+- Comment noter la qualité d\'un prompt ?
+- **Le score d\'un prompt est la part des cas de test réussis, ou une moyenne pondérée de plusieurs scores de ce type, mesurée sur un jeu de test fixe.** Il décrit le comportement du prompt avec un modèle donné sur ces entrées, et non la qualité du texte seul.\n\nNotez chaque contrôle de 0 à 1, pondér
+- JSON valide, champs requis, longueur
+- Contrôle par code, réussi ou non
+- La réponse correspond à la valeur attendue
+- Comparer à un jeu de test annoté
+- Les affirmations sont étayées par le contexte
+- Juge LLM ayant accès au contexte
+- La sortie répond à la demande réelle
+- Juge LLM ou relecture humaine
+- La même entrée redonne le même résultat
+- Exécuter chaque cas plusieurs fois
+- Indiquez avec chaque score le modèle, la version du prompt et le jeu de test. Sans ces trois éléments, il n\'est comparable à aucun autre.
+- **Le taux de réussite est le pourcentage d\'entrées de test où la sortie rencontre les critères de succès — et c\'est généralement la métrique la plus utile car elle estime le taux d\'erreur sur des entrées similaires en production.** Un taux de réussite de 92 % signifie que 8 % de vos cas de test o
+- Un taux de 90 % signifie qu\'un cas de test sur dix a échoué. Fixez le seuil de régression selon le coût d\'un échec en production, pas selon ce qui fait bonne figure sur un tableau de bord.
+- **La similarité sémantique mesure la proximité du sens entre deux textes en calculant la similarité cosinus de leurs embeddings.** Elle surpasse généralement BLEU pour les paraphrases et reformulations car elle capture le sens plutôt que le choix de mots.\n\nComment ça marche : Embeddez la sortie mo
+- Au tarif public d\'OpenAI le 13 décembre 2026, text-embedding-3-small coûte 0,02 $ et text-embedding-3-large 0,13 $ par million de tokens en entrée. Pour du code, testez un modèle d\'embedding spécialisé.
+- **LLM-as-Judge utilise un modèle capable — généralement GPT-6.2 Sol ou Claude Opus 5.5 — pour noter les sorties selon une rubrique.** Cela scale l\'évaluation à des milliers de cas sans examen humain et gère les dimensions de qualité que les métriques binaires manquent : cohérence, ton, complétude, 
+- Grands jeux de test sans notation manuelle
+- Même rubrique pour chaque cas
+- Souvent moins cher que la révision humaine
+- **Suivez votre métrique primaire par version et alertez si elle baisse de plus de 5 points de la baseline établie.** Exécutez le même ensemble de test avant et après chaque changement de prompt, mise à jour de modèle ou ajustement de température.\n\nQuand vous implémentez [l\'audit de prompts et la 
+- Intégrez Promptfoo avec GitHub Actions pour échouer automatiquement les PRs si le taux baisse. Cela aide à éviter les régressions en production.
+- [Tester les prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models) — Exécuter le même ensemble sur GPT, Claude et Gemini
+- Le taux de réussite est le pourcentage d\'entrées de test dont la sortie respecte les critères définis. Il estime à quelle fréquence des entrées similaires échoueraient en production et constitue en général la métrique la plus utile pour les sorties structurées.
+- BLEU convient pour traduction et résumé où la sortie doit correspondre à une référence. Il est trompeur pour JSON, instructions et créatif car il mesure le chevauchement de mots, pas la correction sémantique. Un prompt correct avec formulation différente peut obtenir un score faible malgré la foncti
+- LLM-as-Judge confie à un modèle performant, comme GPT-6.2 Sol ou Claude Opus 5.5, la notation de sorties selon une rubrique, à grande échelle. Il couvre des aspects que les contrôles binaires manquent. Le principal risque est le biais, par exemple une préférence pour son propre style : comparez un é
+- Le RGPD n\'impose aucune métrique précise. Si les jeux de test ou les journaux contiennent des données personnelles, les obligations habituelles s\'appliquent, y compris le cas échéant une analyse d\'impact (article 35). Une évaluation en local évite l\'envoi à un fournisseur d\'API, sans rendre le 
+- Quels sont les points d\'attention en France ?
+- La CNIL publie des recommandations sur l\'IA et les données personnelles, à consulter si vos jeux de test en contiennent. Évaluez les prompts français sur des textes français et établissez une référence distincte, car les scores obtenus sur du contenu anglais ne se transposent pas.
+- Comment noter la qualité d\'un prompt ?
+- Exécutez le prompt sur un jeu de test fixe, notez chaque cas avec des contrôles par code et, si nécessaire, une rubrique de juge, puis donnez le taux de réussite ou une moyenne pondérée. Précisez le modèle, la version du prompt et le jeu de test, car le chiffre ne vaut que pour cette combinaison.
+- Qu\'est-ce que l\'évaluation de prompts et comment tester avec des métriques et des juges ?
+- Évaluer un prompt consiste à l\'exécuter sur des entrées de test et à mesurer les sorties avec des critères écrits à l\'avance. Utilisez des contrôles par code pour les règles nettes, comme un JSON valide, et un juge LLM ou un humain pour le ton et l\'utilité. Enregistrez une référence, puis relance
+- Que signifie prompt eval rate dans Ollama ?
+- C\'est une mesure de vitesse, pas de qualité. Avec l\'option --verbose, Ollama affiche prompt eval rate (vitesse de traitement des tokens d\'entrée) et eval rate (vitesse de génération des tokens de sortie), en tokens par seconde. L\'API renvoie les nombres et durées correspondants.
+- **Aucun des textes cités ici n\'impose une métrique de prompt précise, mais des obligations de documentation et de protection des données peuvent viser vos dossiers d\'évaluation.**\n\n- **UE (AI Act) :** Les obligations de test et de documentation des systèmes à haut risque s\'appliquent à partir d
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Biais d\'autopréférence des juges LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Notation par embeddings
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Tarifs des embeddings
+- [Ollama API : Usage](https://docs.ollama.com/api/usage) — Nombres de tokens et durées derrière les taux
+- [White & Case : EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Nouvelles échéances de l\'AI Act
+- 合格率90%はテストケース10件に1件の失敗を意味する
+- BLEUは2002年に機械翻訳の指標として発表された
+- 意味的類似度の閾値は自分でラベル付けした例から決める
+- LLM judgeは全出力を人が読まなくても大量のテストを採点できる
+- 同じテストセットでもモデルによってスコアが変わることがある
+- 合格率は、構造化出力を持つ本番プロンプトでは通常もっとも実用的な指標です
+- 意味的類似度は言い換えと言い直しタスクでは通常BLEUを上回ります
+- LLM-as-Judgeは高性能なモデルを使い、ルーブリックに沿って微妙な自由記述を採点します
+- AIのユニットテストだと考えてください。「正しい」の定義を決め、20件以上の例でプロンプトを実行して合格率を測ります。20件で95%なら、失敗は1件です。
+- **プロンプトのスコアとは、固定したテストセットで合格したケースの割合、またはそうした複数の値の加重平均です。** 文章そのものの良し悪しではなく、特定のモデルとその入力でプロンプトがどう振る舞うかを表します。\n\n各チェックを0～1で採点し、失敗の損失の大きさに応じて重みを付けて合計します。重みの例：形式0.95 × 0.5 + 正確性0.80 × 0.3 + トーン0.90 × 0.2 = 0.895で、100点満点で約90点です。\n\n必須条件は平均に含めないでください。不正なJSONや機密情報の漏えいは、他の点数にかかわらず不合格にします。
+- スコアには必ずモデル、プロンプトのバージョン、テストセットを添えてください。この3つがないと他のスコアと比較できません。
+- **合格率は、定義された成功基準を満たすテスト入力の割合です。通常もっとも実用的な指標です。似た入力の本番での失敗率の目安になるからです。** 92%の合格率はテストケースの8%が失敗したことを意味します。本番で同程度の割合になると見込めるのは、テストセットが実際の入力に似ている場合だけです。\n\n合格率 = 合格出力 / テストケース総数\n\n構造化出力の場合、テスト前に「合格」を正確に定義してください：有効なJSON、必須フィールド存在、列挙値内の値、指定限度以下の長さ。分類の場合、「合格」は正しいラベルが返されたことを意味します。\n\nプロンプトバージョンごとに合格率を追跡します。
+- 合格率90%はテストケース10件に1件が失敗したという意味です。ダッシュボードの見栄えではなく、本番で失敗した場合の損失に応じて回帰の閾値を決めてください。
+- **意味的類似度は、埋め込みのコサイン類似度を計算することで、2つのテキストの意味がどの程度近いかを測定します。** 言葉の選択ではなく意味を捉えるため、言い換え・言い直しタスクでは通常BLEUを上回ります。\n\nどこでも通用する合格ラインはありません。値は埋め込みモデルと文章の種類に左右されるため、許容・不許容のラベルを付けた例から閾値を決めてください。BERTScoreは文脈を考慮したトークン埋め込みを比較する関連手法です。\n\n制限事項：意味的類似度は事実正確性をチェックしません、形式違反を検出しません、期待する回答に意味的に類似したハルシネーション内容を高く評点する可能性があります
+- 2026年12月13日時点のOpenAIの公開価格は、入力100万トークンあたりtext-embedding-3-smallが$0.02、text-embedding-3-largeが$0.13です。コードにはコード向け埋め込みモデルも試してください。
+- **LLM-as-JudgeはGPT-6.2 SolやClaude Opus 5.5などの高性能モデルを使用してルーブリックに基づいて出力を評点します。** これにより評価が数千のテストケースに拡張可能になり、人間の審査なしで、二値指標では捉えられない品質次元を扱います。一貫性、トーン、完全性、事実的正確性。\n\nJudgeアプローチには以下が必要です ：\n\n1. 詳細なルーブリック（次元ごとに評点基準）\n2. 構造化出力形式（例：スコア + 正当性を含むJSON）\n3. [複数モデル間でプロンプトをテストする](/ja/prompt-engineering/how-to-test-
+- **プロンプトバージョンごとに主要指標を追跡し、確立されたベースラインから5ポイント以上低下したらアラートを出します。** プロンプト変更、モデル更新、温度調整のたびに変更前後で同じテストセットを実行します。\n\n[プロンプト監査と回帰リスク](/ja/prompt-engineering/prompt-audit-and-regression-risk)検出を実装するとき、このワークフローに従ってください ：\n\n1. 現在の指標スコアをベースラインとして記録（例：合格率 = 91%）\n2. プロンプト変更を実施\n3. 完全なテストセットを再実行\n4. 新しいスコアをベースラインと
+- PromptfooをGitHub Actionsと統合して、合格率が閾値を下回ったときPRを自動的に失敗させてください。これはプロンプト回帰が本番環境に到達するのを防ぐのに役立ちます。
+- [複数モデル間でプロンプトをテストする](/ja/prompt-engineering/how-to-test-prompts-across-models) — GPT、Claude、Geminiで同じテストセットを実行
+- 合格率は、定義した成功基準を満たしたテスト入力の割合です。似た入力が本番で失敗する頻度の目安になり、構造化出力のプロンプトでは通常もっとも使いやすい指標です。
+- 翻訳・要約で参照テキストと出力が密接に一致すべき場合に使います。JSON、命令遵守、創作には誤解を招きます。n-gram単語重複を測定し、形式遵守や意味的正確性ではないからです。例：正しい構造を返すが異なるフレーズのJSON抽出プロンプトは、機能的に正確でもBLEUが低くなることがあります。
+- LLM-as-Judgeは、GPT-6.2 SolやClaude Opus 5.5のような高性能モデルにルーブリックで出力を大量に採点させる方法です。二値チェックでは見えない品質を扱えます。主なリスクは自分の文体を好むなどの偏りなので、一部を人の採点と比較してください。
+- テストセットやログに個人情報が含まれる場合は、個人情報保護法に基づく利用目的や第三者提供の確認が必要です。ローカルで評価すればAPI事業者への送信は避けられますが、それだけで法令を満たすわけではありません。法的助言ではないため、必要に応じて専門家に確認してください。
+- 国や業種、データの種類ごとに越境移転の規則が異なります。評価ログを国外のクラウドに送る前に適用される規則を確認し、必要ならデータの匿名化やローカル評価を検討してください。
+- 固定したテストセットでプロンプトを実行し、コードによる確認と必要に応じたjudgeのルーブリックで各ケースを採点して、合格率か加重平均を示します。数値はその組み合わせにしか当てはまらないため、モデル、プロンプトのバージョン、テストセットも併記します。
+- プロンプト評価とは何で、指標とjudgeでどうテストしますか？
+- プロンプト評価とは、テスト入力でプロンプトを実行し、事前に決めた基準で出力を測ることです。有効なJSONのような明確な規則はコードで、トーンや有用性はLLM judgeか人が確認します。ベースラインを記録し、変更のたびに再実行してください。
+- Ollamaのprompt eval rateとは何ですか？
+- 品質ではなく速度の値です。--verboseを付けると、Ollamaはprompt eval rate（入力トークンの処理速度）とeval rate（出力トークンの生成速度）をトークン毎秒で表示します。APIはその元になる件数と所要時間を返します。
+- **ここで挙げる規制はいずれも特定のプロンプト指標を指定していませんが、評価記録には文書化や個人データ保護の義務が関わることがあります。**\n\n- **日本：** 総務省と経済産業省の「AI事業者ガイドライン」は法的拘束力のない指針です。テストデータに個人情報が含まれる場合は個人情報保護法に従い、外国の事業者への提供にも注意してください。\n\n- **EU AI Act：** 高リスクAIのテストと文書化の義務は、2026年のAIに関するデジタル・オムニバスにより、附属書IIIの用途は2027年12月2日、規制対象製品に組み込まれるAIは2028年8月2日から適用されます。高リスクかどう
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — LLM judgeの自己選好バイアス
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — 埋め込みに基づく採点
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — 埋め込みモデルの定価
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — eval rateの元になるトークン数と時間
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — AI Actの改定後の適用日
+- LLM judge无需逐条人工审阅即可为大型测试集打分
+- 通过率通常是具有结构化输出的生产提示词最实用的指标
+- LLM-as-Judge使用强模型按评分标准评判细微的自由文本输出
+- 把它当作AI的单元测试：先定义什么是「正确」，在20个以上示例上运行提示词并统计通过率。20个示例得95%，说明有1个失败。
+- **提示词得分是在固定测试集上通过的用例比例，或多个此类分值的加权平均。** 它反映的是提示词配合某个模型处理这些输入的表现，而不是文字本身写得好坏。\n\n每项检查按0到1评分，按失败代价设定权重后相加。以示例权重计算：格式0.95 × 0.5 + 正确性0.80 × 0.3 + 语气0.90 × 0.2 = 0.895，约合100分中的90分。\n\n一票否决项不要计入平均：无效的JSON或泄露机密，无论其他得分多高都应判为不通过。
+- 报告得分时请同时注明模型、提示词版本和测试集。缺少这三项，就无法与其他得分比较。
+- **通过率是测试输入中满足定义的成功标准的百分比——通常也是最实用的指标，因为它可用来估计类似输入在生产中的失败率。** 92%的通过率表示你的测试用例中有8%未通过。只有当测试集接近真实输入时，才能预期生产环境中出现类似比例。\n\n通过率 = 合格输出 / 总测试用例\n\n对于结构化输出，在测试前精确定义「合格」：有效JSON、必填字段存在、值在允许的枚举内、长度在指定限制以下。对于分类，「合格」意味着返回了正确的标签。\n\n按提示词版本追踪通过率。下降超过5个百分点是回归。下降超过10个百分点应阻止生产部署。截至2026年4月，PromptQuorum在首次部署时对GPT-5.6 J
+- 90%的通过率表示每10个测试用例有1个未通过。回归阈值应按生产环境中失败的代价来定，而不是看仪表板好不好看。
+- **语义相似度通过计算两个文本的嵌入的余弦相似度来测量它们在含义上的接近程度。** 它在改写和言语改述任务中通常超过BLEU，因为它捕捉意义而非措辞选择。\n\n工作原理：使用OpenAI text-embedding-3-small或本地嵌入模型嵌入模型输出和参考，然后计算余弦相似度。没有通用的及格线：数值取决于嵌入模型和文本类型，应根据你标注为可接受或不可接受的样例来设定阈值。BERTScore是一种相关方法，比较的是带上下文的词元嵌入。\n\n局限性：语义相似度不检查事实准确性，不检测格式违规，如果幻想内容在语义上与预期答案相似，可能对其评分较高。
+- 按OpenAI在2026年12月13日的公开价格，每百万输入token，text-embedding-3-small为$0.02，text-embedding-3-large为$0.13。处理代码时可测试专门的代码嵌入模型。
+- **LLM-as-Judge使用强大的模型（通常是GPT-6.2 Sol或Claude Opus 5.5）根据标准对输出进行评分。** 这将评估扩展到数千个测试用例，无需人工审查，并处理二值指标无法捕捉的质量维度：连贯性、语气、完整性和事实准确性。\n\nJudge方法需要：\n\n1. 详细的标准（每个维度的评分标准）\n2. 结构化的输出格式（例如包含分数和理由的JSON）\n3. 当你[跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models)时，针对你的特定任务将Judge与人工判断相校准\n\n在依赖judg
+- **按提示词版本追踪主要指标，并在其从既定基准下降超过5个百分点时发出警报。** 每次提示词变更、模型更新或温度调整前后运行相同的测试集。\n\n当你实现[提示词审计和回归风险](/zh/prompt-engineering/prompt-audit-and-regression-risk)检测时，遵循此工作流程：\n\n1. 将当前指标分数记录为基准（例如通过率 = 91%）\n2. 进行提示词变更\n3. 重新运行完整测试集\n4. 将新分数与基准进行比较\n5. 如果下降 > 5点：阻止、调查、修复\n\n对于CI/CD中的自动回归检测，[Promptfoo](https://www.p
+- 将Promptfoo与GitHub Actions集成以在通过率低于阈值时自动导致PR失败。这有助于防止提示词回归进入生产环境。
+- [跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models) — 在GPT、Claude和Gemini上运行相同测试集
+- 通过率是测试输入中输出满足既定成功标准的百分比。它可用来估计类似输入在生产环境中失败的频率，对结构化输出提示词通常是最实用的指标。
+- 适用于翻译和摘要，其中输出应与参考文本密切匹配。对于JSON、指令和创意来说它是误导的，因为它测量单词n-gram重叠，不是格式合规性或语义正确性。例如，返回正确结构但措辞不同的JSON提取提示词在BLEU上可能得分很低，尽管功能正确。
+- LLM-as-Judge让GPT-6.2 Sol或Claude Opus 5.5等强模型按评分标准大规模评判输出，能覆盖二值检查漏掉的质量维度。主要风险是偏见，例如偏爱自己的风格，因此应抽样与人工评分对照。
+- 法规并未指定指标。若测试集或日志含个人信息或重要数据，需遵守《个人信息保护法》《数据安全法》等规定，是否需境内存储视数据类别和行业而定。本地评估可避免向API供应商传输数据，但不等于自动合规。本回答不构成法律意见。
+- 各国和各行业对跨境传输的规定不同。把评估日志传到境外云端前，应确认适用规则，必要时先做匿名化或采用本地评估，并就受监管行业征询专业意见。
+- 在固定测试集上运行提示词，用代码检查（必要时加judge评分标准）为每个用例打分，再报告通过率或加权平均。同时注明模型、提示词版本和测试集，因为分数只适用于这一组合。
+- 什么是提示词评估，如何用指标和judge测试提示词？
+- 提示词评估是指在一组测试输入上运行提示词，并按事先写好的标准衡量输出。规则明确的部分（如JSON是否有效）用代码检查，语气和实用性交给LLM judge或人工。先记录基准，每次改动后重新运行。
+- Ollama中的prompt eval rate是什么意思？
+- 它是速度数值，不是质量评分。加上--verbose参数后，Ollama会以每秒token数显示prompt eval rate（处理输入token的速度）和eval rate（生成输出token的速度）。API返回对应的数量和耗时。
+- **下列法规都没有指定具体的提示词指标，但评估记录可能涉及文档留存和数据保护义务。**\n\n- **中国：** 《数据安全法》和《个人信息保护法》对数据处理和跨境提供设有要求；是否必须境内存储取决于数据类别、行业和处理者身份。测试集含个人信息或重要数据时应先做合规评估。\n\n- **欧盟（AI法案）：** 根据2026年的人工智能数字综合法案，高风险系统的测试与文档义务自2027年12月2日（附件三用途）和2028年8月2日（嵌入受监管产品的AI）起适用。是否属于高风险取决于用途。\n\n- **多语言评估：** 各语言版本应分别评估。BLEU分数和相似度阈值不能可靠地跨语言套用。\n\n
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — LLM judge的自我偏好偏差
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — 基于嵌入的评分
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — 嵌入模型标价
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — eval rate背后的token数量和耗时
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — AI法案修订后的适用日期
+- Pass rate 90%는 테스트 케이스 10건 중 1건 실패를 뜻합니다
+- BLEU는 2002년 기계 번역 지표로 발표되었습니다
+- 시맨틱 유사성 임계값은 직접 라벨링한 예시로 정하십시오
+- LLM judge는 모든 출력을 사람이 읽지 않아도 대규모 테스트를 채점할 수 있습니다
+- Pass rate 5포인트 하락은 실용적인 초기 경보 기준입니다
+- 같은 테스트 세트라도 모델에 따라 점수가 달라질 수 있습니다
+- Pass rate(올바른 출력 / 총계)는 구조화된 출력이 있는 프로덕션 prompt에 대체로 가장 실행 가능한 지표입니다
+- 시맨틱 유사성(임베딩의 코사인 유사성)은 의역 및 재작성 작업에서 대체로 BLEU를 능가합니다
+- LLM-as-judge는 강력한 모델을 사용해 루브릭에 따라 미묘한 자유 텍스트 출력을 점수화합니다
+- AI를 위한 단위 테스트라고 생각하십시오. "올바름"을 정의하고 20개 이상의 예시에 prompt를 실행해 pass rate를 측정합니다. 20개 중 95%라면 1개가 실패한 것입니다.
+- **Prompt 점수는 고정된 테스트 세트에서 통과한 케이스의 비율, 또는 이러한 여러 값의 가중 평균입니다.** 문장 자체의 품질이 아니라 특정 모델이 해당 입력을 처리할 때 prompt가 보이는 성능을 나타냅니다.\n\n각 검사를 0에서 1로 채점하고 실패 비용에 따라 가중치를 준 뒤 합산합니다. 예시 가중치로 계산하면 형식 0.95 × 0.5 + 정확성 0.80 × 0.3 + 톤 0.90 × 0.2 = 0.895이며, 100점 만점에 약 90점입니다.\n\n필수 조건은 평균에서 제외하십시오. 잘못된 JSON이나 비밀 정보 유출
+- 점수에는 항상 모델, prompt 버전, 테스트 세트를 함께 적으십시오. 이 세 가지가 없으면 다른 점수와 비교할 수 없습니다.
+- **Pass rate는 prompt 출력이 정의된 성공 기준을 충족하는 테스트 입력의 비율입니다 — 비슷한 입력의 프로덕션 실패율을 추정할 수 있기 때문에 대체로 가장 실행 가능한 지표입니다.** Pass rate 92%는 테스트 케이스의 8%가 실패했다는 뜻입니다. 테스트 세트가 실제 입력과 비슷할 때에만 프로덕션에서도 비슷한 비율을 예상할 수 있습니다.\n\nPass rate = 통과한 출력 / 총 테스트 케이스\n\n구조화된 출력의 경우, 테스트를 실행하기 전에 "통과"를 정확하게 정의하십시오: 유효한 JSON, 필수 필드 존
+- Pass rate 90%는 테스트 케이스 10건 중 1건이 실패했다는 뜻입니다. 대시보드에 좋아 보이는 값이 아니라 프로덕션에서의 실패 비용에 따라 회귀 임계값을 정하십시오.
+- **시맨틱 유사성은 임베딩의 코사인 유사성을 계산하여 두 텍스트가 의미상 얼마나 가까운지 측정합니다.** 단어 선택이 아닌 의미를 포착하기 때문에 의역 및 재작성 작업에서 대체로 BLEU를 능가합니다.\n\n작동 방식: OpenAI text-embedding-3-small 또는 로컬 임베딩 모델을 사용하여 모델 출력과 참조를 임베딩하고, 코사인 유사성을 계산합니다. 보편적인 합격 기준은 없습니다. 값은 임베딩 모델과 텍스트 유형에 따라 달라지므로, 허용 또는 불허로 라벨을 붙인 예시를 바탕으로 기준을 정하십시오. BERTScore는
+- 2026년 12월 13일 기준 OpenAI 정가는 입력 토큰 100만 개당 text-embedding-3-small이 $0.02, text-embedding-3-large가 $0.13입니다. 코드에는 코드 전용 임베딩 모델도 시험해 보십시오.
+- **LLM-as-judge는 유능한 모델 — 일반적으로 GPT-6.2 Sol 또는 Claude Opus 5.5 — 을 사용하여 루브릭에 따라 출력을 점수화합니다.** 이것은 인간 검토 없이 수천 건의 테스트 케이스로 평가를 확장하고 이진 지표가 포착할 수 없는 품질 차원을 처리합니다: 일관성, 톤, 완전성, 사실적 정확성.\n\njudge를 신뢰하기 전에 같은 출력의 일부를 직접 채점해 판정이 얼마나 일치하는지 확인하십시오.
+- **Prompt 버전별 기본 지표를 추적하고 설정된 기준선에서 5포인트 이상 하락할 때 경보를 울리십시오.** 모든 prompt 변경, 모델 업데이트, 또는 temperature 조정 전후에 동일한 테스트 세트를 실행하십시오.\n\n[prompt 감사 및 회귀 위험](/ko/prompt-engineering/prompt-audit-and-regression-risk) 감지를 구현할 때 이 워크플로우를 따르십시오:\n\n1. 현재 지표 점수를 기준선으로 기록합니다 (예: pass rate = 91%)\n2. Prompt 변경을 수행합
+- Promptfoo를 GitHub Actions와 통합하여 pass rate가 임계값 아래로 떨어지면 자동으로 PR을 실패시키십시오. 이는 prompt 회귀가 프로덕션에 도달하는 것을 막는 데 도움이 됩니다.
+- [모델에 걸쳐 prompt 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models) — GPT, Claude, Gemini에서 동일한 테스트 세트 실행
+- Pass rate는 출력이 정의된 성공 기준을 충족하는 테스트 입력의 비율입니다. 비슷한 입력이 프로덕션에서 실패하는 빈도를 추정하며, 구조화된 출력 prompt에서는 대체로 가장 실행 가능한 지표입니다.
+- LLM-as-judge는 GPT-6.2 Sol이나 Claude Opus 5.5 같은 강력한 모델이 루브릭에 따라 출력을 대규모로 점수화하는 방식입니다. 이진 검사가 놓치는 품질 측면을 다룹니다. 주요 위험은 자신의 문체를 선호하는 것과 같은 편향이므로 일부를 사람의 점수와 비교하십시오.
+- Prompt 평가 지표를 요구하는 규제가 있습니까?
+- 여기서 다루는 법령 중 특정 지표를 지정한 것은 없습니다. EU AI Act는 고위험 시스템에 테스트 및 문서화 의무를 두며, 시스템 유형에 따라 2027년 12월 2일 또는 2028년 8월 2일부터 적용됩니다. 테스트 세트의 개인정보에는 개인정보 보호법이 적용됩니다. 법률 자문이 아닙니다.
+- 가장 많이 쓰는 prompt에 대해 실제 입력 20개 이상으로 통과/실패 검사를 시작하고 기준선을 기록하십시오. 통과 여부만으로 원하는 품질을 표현할 수 없는 부분에만 judge 루브릭을 추가하십시오.
+- 고정된 테스트 세트에서 prompt를 실행하고, 코드 검사와 필요 시 judge 루브릭으로 각 케이스를 채점한 뒤 pass rate 또는 가중 평균을 보고합니다. 수치는 해당 조합에만 적용되므로 모델, prompt 버전, 테스트 세트를 함께 명시하십시오.
+- Prompt 평가란 무엇이며 지표와 judge로 어떻게 테스트합니까?
+- Prompt 평가는 테스트 입력에 prompt를 실행하고 미리 정한 기준으로 출력을 측정하는 것입니다. 유효한 JSON처럼 규칙이 분명한 항목은 코드로, 톤과 유용성은 LLM judge나 사람이 확인합니다. 기준선을 기록한 뒤 변경할 때마다 다시 실행하십시오.
+- Ollama의 prompt eval rate는 무엇입니까?
+- 품질 점수가 아니라 속도 값입니다. --verbose 옵션을 사용하면 Ollama가 prompt eval rate(입력 토큰 처리 속도)와 eval rate(출력 토큰 생성 속도)를 초당 토큰 수로 표시합니다. API는 그 기반이 되는 개수와 소요 시간을 반환합니다.
+- **여기서 다루는 어떤 법령도 특정 prompt 지표를 지정하지 않지만, 평가 기록에는 문서화와 개인정보 보호 의무가 적용될 수 있습니다.**\n\n- **한국:** 테스트 세트나 로그에 개인정보가 있으면 개인정보 보호법(PIPA)이 적용되며, 국외 API로의 이전도 확인해야 합니다.\n\n- **EU (AI Act):** 고위험 시스템의 테스트 및 문서화 의무는 2026년 AI 디지털 옴니버스에 따라 2027년 12월 2일(부속서 III 용도)과 2028년 8월 2일(규제 제품에 내장된 AI)부터 적용됩니다.\n\n- **미국 (
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — LLM judge의 자기 선호 편향
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — 임베딩 기반 채점
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — 임베딩 정가
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — eval rate의 바탕이 되는 토큰 수와 시간
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — 개정된 AI Act 적용일
+
+## 2026-12-13 (vs origin/main)
+- A 90% pass rate means 1 in 10 test cases failed
+- BLEU was published in 2002 as a metric for machine translation
+- Set semantic similarity thresholds from your own labeled examples
+- An LLM judge can score large test sets without manual review of every output
+- A drop of 5 points in pass rate is a practical starting threshold for alerts
+- The same test set can produce different scores on different models
+- Pass rate (correct outputs / total) is usually the most actionable metric for production prompts with structured outputs
+- Semantic similarity (cosine similarity of embeddings) usually outperforms BLEU for paraphrase and rewriting tasks
+- LLM-as-judge uses a strong model to score nuanced free-text outputs against a rubric
+- Think of them as unit tests for AI: you define what "correct" looks like, run the prompt on 20+ examples, and score the pass rate. A 95% score on 20 examples means one of them failed.
+- How Do You Score a Prompt\'s Quality?
+- **A prompt score is the share of test cases a prompt passes, or a weighted average of several such scores, measured on a fixed test set.** It describes how the prompt performs with one model on those inputs, not the quality of the text on its own.\n\nScore each check from 0 to 1, weight it by how co
+- Valid JSON, required fields, length limit
+- Answer matches the expected label or value
+- Compare with a labeled test set
+- Claims are supported by the supplied context
+- LLM judge that sees the context
+- Output answers the actual request
+- LLM judge or human review
+- Same input gives the same result again
+- Run each case several times
+- Report a score together with the model, the prompt version and the test set. Without those three it cannot be compared with another score.
+- **Pass rate is the percentage of test inputs where the prompt output meets the defined success criteria — and it is usually the most actionable metric because it estimates how often similar inputs will fail in production.** A pass rate of 92% means 8% of your test cases failed. Expect a similar rate
+- A pass rate of 90% means 1 in 10 test cases failed. Set your regression threshold by the cost of a failure in production, not by what looks good on a dashboard.
+- **Semantic similarity measures how close two texts are in meaning by computing the cosine similarity of their embeddings.** It usually outperforms BLEU for paraphrase and rewriting tasks because it captures meaning rather than word choice.\n\nHow it works: embed the model output and the reference us
+- OpenAI\'s list price on December 13, 2026 is $0.02 per 1M input tokens for text-embedding-3-small and $0.13 for text-embedding-3-large. For code, test a code-specific embedding model.
+- **LLM-as-judge uses a capable model — typically GPT-6.2 Sol or Claude Opus 5.5 — to score outputs against a rubric.** This scales evaluation to thousands of test cases without human review and handles quality dimensions that binary metrics cannot capture: coherence, tone, completeness, and factual a
+- Large test sets without manual scoring
+- Same rubric for every case
+- Usually cheaper than human review at scale
+- **Track your primary metric per prompt version and alert when it drops more than 5 percentage points from the established baseline.** Run the same test set before and after every prompt change, model update, or temperature adjustment.\n\nWhen you implement [prompt audit and regression risk](/prompt-
+- Integrate Promptfoo with GitHub Actions to auto-fail PRs when pass rate drops below threshold. This helps keep prompt regressions out of production.
+- Run the metric automatically on every prompt change using Promptfoo or Braintrust.
+- [How to Test Prompts Across Models](/prompt-engineering/how-to-test-prompts-across-models) — Running the same test set on GPT, Claude, and Gemini
+- Pass rate is the percentage of test inputs where the output meets defined success criteria. It estimates how often similar inputs would fail in production and is usually the most actionable metric for structured output prompts.
+- BLEU is appropriate for translation and summarization tasks where output should match a reference text. It is misleading for JSON generation, instruction-following, and creative writing because it measures n-gram word overlap, not format compliance or semantic correctness. For example, a JSON extrac
+- LLM-as-judge uses a strong model such as GPT-6.2 Sol or Claude Opus 5.5 to score outputs against a rubric at scale. It handles quality dimensions that binary checks miss. The main risk is bias, for example a preference for its own writing, so compare a sample with human scores.
+- Do regulations require prompt evaluation metrics?
+- No law discussed here names a specific metric. The EU AI Act sets testing and documentation duties for high-risk systems, which apply from December 2, 2027 or August 2, 2028 depending on the system. Personal data in test sets falls under data protection law. This is not legal advice.
+- What should a small team measure first?
+- Start with a pass/fail check on 20 or more real inputs for your most-used prompt and record the baseline. Add a judge rubric only where pass or fail cannot express the quality you care about.
+- How do you score a prompt\'s quality?
+- Run the prompt on a fixed test set, score each case with code checks and, where needed, a judge rubric, then report the pass rate or a weighted average. Name the model, prompt version and test set next to the score, because the number only applies to that combination.
+- What is prompt evaluation and how do you test prompts with metrics and judges?
+- Prompt evaluation means running a prompt on a set of test inputs and measuring the outputs against criteria written in advance. Use code checks for anything with a clear rule, such as valid JSON, and an LLM judge or a human for tone and usefulness. Record a baseline, then re-run after every change.
+- What does prompt eval rate mean in Ollama?
+- It is a speed figure, not a quality score. With the --verbose flag, Ollama prints prompt eval rate (how fast input tokens were processed) and eval rate (how fast output tokens were generated) in tokens per second. The API returns the underlying counts and durations.
+- **No law covered here names a specific prompt metric, but documentation and data protection duties can apply to your evaluation records.**\n\n- **EU (AI Act):** Testing and documentation duties for high-risk systems apply from December 2, 2027 (Annex III uses) and August 2, 2028 (AI in regulated pro
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Self-preference bias in LLM judges
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Embedding-based scoring
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Embedding list prices
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Token counts and durations behind eval rates
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Revised AI Act dates
+- 90 % Pass Rate bedeutet: jeder zehnte Testfall ist durchgefallen
+- BLEU wurde 2002 als Metrik für maschinelle Übersetzung veröffentlicht
+- Schwellenwerte für semantische Ähnlichkeit aus eigenen gelabelten Beispielen ableiten
+- Ein LLM-Judge kann große Testsätze bewerten, ohne dass jede Ausgabe von Hand geprüft wird
+- 5 Punkte Rückgang in der Pass Rate sind ein praktikabler Startwert für Alarme
+- Derselbe Testsatz kann bei verschiedenen Modellen unterschiedliche Scores ergeben
+- Pass Rate (richtige Ausgaben / Gesamtzahl) ist meist die aussagekräftigste Metrik für Produktions-Prompts mit strukturierten Ausgaben
+- Semantische Ähnlichkeit (Cosinus-Ähnlichkeit von Embeddings) übertrifft BLEU meist bei Paraphrase- und Umschreibungsaufgaben
+- LLM-as-Judge nutzt ein starkes Modell, um nuancierte Freitextausgaben anhand eines Bewertungsschemas zu bewerten
+- Denken Sie an Unit-Tests für KI: Sie definieren, was „richtig“ ist, führen den Prompt auf 20+ Beispielen aus und bewerten die Pass Rate. 95 % bei 20 Beispielen heißt, dass eines durchgefallen ist.
+- Ein richtiges Label pro Eingabe.
+- Wie bewertet man die Qualität eines Prompts mit einem Score?
+- **Ein Prompt-Score ist der Anteil bestandener Testfälle oder ein gewichteter Mittelwert mehrerer solcher Werte, gemessen auf einem festen Testsatz.** Er beschreibt, wie der Prompt mit einem bestimmten Modell auf diesen Eingaben abschneidet, nicht die Qualität des Textes allein.\n\nBewerten Sie jede 
+- Gültiges JSON, Pflichtfelder, Längengrenze
+- Prüfung per Code, bestanden oder nicht
+- Antwort trifft erwartetes Label oder Wert
+- Vergleich mit gelabeltem Testsatz
+- Aussagen sind durch den Kontext gedeckt
+- LLM-Judge mit Zugriff auf den Kontext
+- Ausgabe beantwortet die Anfrage
+- LLM-Judge oder menschliche Prüfung
+- Gleiche Eingabe, erneut gleiches Ergebnis
+- Jeden Fall mehrmals ausführen
+- Nennen Sie zu jedem Score das Modell, die Prompt-Version und den Testsatz. Ohne diese drei Angaben lässt er sich nicht mit einem anderen Score vergleichen.
+- **Pass Rate ist der Prozentsatz der Testeingaben, bei denen die Prompt-Ausgabe die definierten Erfolgskriterien erfüllt — und sie ist meist die aussagekräftigste Metrik, da sie die Fehlerquote bei ähnlichen Eingaben in der Produktion abschätzt.** Eine Pass Rate von 92 % bedeutet, dass 8 % Ihrer Test
+- Eine Pass Rate von 90 % bedeutet, dass jeder zehnte Testfall durchgefallen ist. Legen Sie den Regressions-Schwellenwert nach den Kosten eines Fehlers in der Produktion fest, nicht nach dem, was im Dashboard gut aussieht.
+- **Semantische Ähnlichkeit misst, wie nahe sich zwei Texte in der Bedeutung sind, durch Berechnung der Cosinus-Ähnlichkeit ihrer Embeddings.** Sie übertrifft BLEU meist für Paraphrase- und Umschreibungsaufgaben, da sie Bedeutung statt Wortauswahl erfasst.\n\nWie es funktioniert: Embedden Sie die Mode
+- Laut OpenAI-Preisliste am 13. Dezember 2026 kostet text-embedding-3-small 0,02 $ und text-embedding-3-large 0,13 $ je 1 Mio. Eingabe-Tokens. Für Code lohnt ein Test mit einem code-spezifischen Embedding-Modell.
+- **LLM-as-Judge nutzt ein leistungsstarkes Modell — typischerweise GPT-6.2 Sol oder Claude Opus 5.5 — zur Bewertung von Ausgaben gegen ein Bewertungsschema.** Dies skaliert die Evaluierung auf Tausende von Testfällen ohne menschliche Überprüfung und behandelt Qualitätsdimensionen, die binäre Metriken
+- Große Testsätze ohne Handbewertung
+- Gleiches Bewertungsschema für jeden Fall
+- Meist günstiger als Handprüfung bei großen Mengen
+- **Verfolgen Sie Ihre primäre Metrik pro Prompt-Version und alarmieren Sie, wenn sie mehr als 5 Prozentpunkte unter der etablierten Baseline fällt.** Führen Sie denselben Testsatz vor und nach jeder Prompt-Änderung, Model-Update oder Temperatur-Anpassung aus.\n\nWenn Sie [Prompt-Audit und Regressions
+- Integrieren Sie Promptfoo mit GitHub Actions, um PRs automatisch fehlschlagen zu lassen, wenn Pass Rate unter Schwellenwert fällt. So gelangen Prompt-Regressionen seltener in die Produktion.
+- Führen Sie die Metrik automatisch bei jeder Prompt-Änderung mit Promptfoo oder Braintrust aus.
+- [Prompts über Modelle hinweg testen](/de/prompt-engineering/how-to-test-prompts-across-models) — Denselben Testsatz auf GPT, Claude und Gemini ausführen
+- Pass Rate ist der Prozentsatz der Testeingaben, bei denen die Ausgabe die definierten Erfolgskriterien erfüllt. Sie schätzt, wie oft ähnliche Eingaben in der Produktion scheitern würden, und ist für strukturierte Ausgaben meist die nützlichste Metrik.
+- BLEU eignet sich für Übersetzungs- und Zusammenfassungsaufgaben, bei denen die Ausgabe stark mit einem Referenztext übereinstimmen sollte. Es ist irreführend für JSON-Generierung, Befolgung von Anweisungen und kreatives Schreiben, da es n-Gramm-Wort-Überlap misst, nicht Format-Einhaltung oder semant
+- LLM-as-Judge nutzt ein starkes Modell wie GPT-6.2 Sol oder Claude Opus 5.5, um Ausgaben in großer Zahl anhand eines Bewertungsschemas zu bewerten. So lassen sich Qualitätsaspekte erfassen, die binäre Prüfungen übersehen. Das Hauptrisiko ist Verzerrung, etwa eine Vorliebe für den eigenen Stil. Vergle
+- Nutzen Sie Test-Pass-Rate als Primärmetrik — generieren Sie Code, führen Sie Unit-Tests dagegen aus und berechnen Sie den Prozentsatz, der besteht. Dies ist zuverlässiger als BLEU oder semantische Ähnlichkeit, da Code funktionell korrekt mit völlig anderer Syntax sein kann. Ergänzen Sie mit Analyse-
+- Die DSGVO schreibt keine bestimmte Metrik vor. Enthalten Testsätze oder Protokolle personenbezogene Daten, gelten die üblichen Pflichten, gegebenenfalls auch eine Datenschutz-Folgenabschätzung nach Art. 35. Lokale Auswertung vermeidet die Übermittlung an einen API-Anbieter, macht die Verarbeitung ab
+- Beginnen Sie beim meistgenutzten Prompt mit einer Bestehen/Durchfallen-Prüfung auf 20 oder mehr echten Eingaben, etwa bei der Rechnungsextraktion, und halten Sie die Baseline fest. Ein Judge-Schema lohnt sich dort, wo sich Qualität nicht mit Bestehen oder Durchfallen ausdrücken lässt.
+- Wie bewertet man die Qualität eines Prompts?
+- Führen Sie den Prompt auf einem festen Testsatz aus, bewerten Sie jeden Fall mit Code-Prüfungen und bei Bedarf mit einem Judge-Schema und berichten Sie Pass Rate oder gewichteten Mittelwert. Nennen Sie Modell, Prompt-Version und Testsatz dazu, denn die Zahl gilt nur für diese Kombination.
+- Was ist Prompt-Evaluierung und wie testet man Prompts mit Metriken und Judges?
+- Prompt-Evaluierung bedeutet, einen Prompt auf Testeingaben auszuführen und die Ausgaben an vorab formulierten Kriterien zu messen. Nutzen Sie Code-Prüfungen für klare Regeln wie gültiges JSON und einen LLM-Judge oder Menschen für Ton und Nützlichkeit. Halten Sie eine Baseline fest und testen Sie nac
+- Was bedeutet prompt eval rate in Ollama?
+- Das ist ein Geschwindigkeitswert, keine Qualitätsbewertung. Mit dem Flag --verbose zeigt Ollama prompt eval rate (Verarbeitung der Eingabe-Tokens) und eval rate (Erzeugung der Ausgabe-Tokens) in Tokens pro Sekunde. Die API liefert die zugrunde liegenden Anzahlen und Zeiten.
+- **Keines der hier genannten Gesetze schreibt eine bestimmte Prompt-Metrik vor, doch Dokumentations- und Datenschutzpflichten können Ihre Evaluierungsunterlagen betreffen.**\n\n- **EU (AI Act):** Test- und Dokumentationspflichten für Hochrisiko-Systeme gelten nach dem Digital-Omnibus zur KI von 2026 
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Selbstbevorzugung bei LLM-Judges
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Embedding-basierte Bewertung
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Listenpreise für Embeddings
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Token-Zahlen und Zeiten hinter den Eval-Raten
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Geänderte Fristen des AI Act
+- Un pass rate del 90 % significa que falló 1 de cada 10 casos de prueba
+- BLEU se publicó en 2002 como métrica para la traducción automática
+- Fija los umbrales de similitud semántica con tus propios ejemplos etiquetados
+- Un juez LLM puede puntuar grandes conjuntos sin revisar a mano cada salida
+- Una caída de 5 puntos en el pass rate es un umbral inicial práctico para alertas
+- El mismo conjunto de prueba puede dar puntuaciones distintas según el modelo
+- El pass rate (salidas correctas / total) suele ser la métrica más útil para los prompts de producción con salidas estructuradas
+- La similitud semántica (similitud coseno de embeddings) suele superar a BLEU para tareas de paráfrasis y reescritura
+- LLM-as-judge usa un modelo potente para puntuar con una rúbrica salidas de texto libre matizadas
+- Piénsalas como pruebas unitarias para IA: defines qué es "correcto", ejecutas el prompt en 20+ ejemplos y puntúas el pass rate. Un 95 % en 20 ejemplos significa que falló uno.
+- ¿Cómo se puntúa la calidad de un prompt?
+- **La puntuación de un prompt es el porcentaje de casos de prueba que supera, o una media ponderada de varias puntuaciones así, medida sobre un conjunto de prueba fijo.** Describe cómo rinde el prompt con un modelo concreto en esas entradas, no la calidad del texto por sí solo.\n\nPuntúa cada comprob
+- JSON válido, campos obligatorios, longitud
+- Comprobación por código, sí o no
+- La respuesta coincide con la esperada
+- Comparar con un conjunto etiquetado
+- Las afirmaciones se apoyan en el contexto
+- Juez LLM que ve el contexto
+- La salida responde a la petición real
+- Juez LLM o revisión humana
+- La misma entrada da otra vez el mismo resultado
+- Ejecutar cada caso varias veces
+- Acompaña cada puntuación con el modelo, la versión del prompt y el conjunto de prueba. Sin esos tres datos no se puede comparar con otra.
+- **El pass rate es el porcentaje de entradas de prueba donde la salida del prompt cumple los criterios de éxito definidos — y suele ser la métrica más útil porque estima la tasa de fallos con entradas parecidas en producción.** Un pass rate del 92 % significa que falló el 8 % de tus casos de prueba. 
+- Un pass rate del 90 % significa que falló 1 de cada 10 casos de prueba. Fija el umbral de regresión según el coste de un fallo en producción, no según lo que quede bien en un panel.
+- **La similitud semántica mide qué tan cercanos están dos textos en significado calculando la similitud coseno de sus embeddings.** Suele superar a BLEU para tareas de paráfrasis y reescritura porque captura el significado en lugar de la elección de palabras.\n\nCómo funciona: embed la salida del mod
+- El precio de lista de OpenAI el 13 de diciembre de 2026 es de 0,02 $ por 1M de tokens de entrada para text-embedding-3-small y 0,13 $ para text-embedding-3-large. Para código, prueba un modelo de embedding específico.
+- **LLM-as-judge usa un modelo capaz — típicamente GPT-6.2 Sol o Claude Opus 5.5 — para puntuar las salidas contra una rúbrica.** Esto escala la evaluación a miles de casos de prueba sin revisión humana y maneja dimensiones de calidad que las métricas binarias no pueden capturar: coherencia, tono, com
+- Conjuntos grandes sin puntuar a mano
+- La misma rúbrica en cada caso
+- Suele ser más barato que revisar a mano
+- **Rastrea tu métrica principal por versión de prompt y alerta cuando caiga más de 5 puntos porcentuales desde la línea base establecida.** Ejecuta el mismo conjunto de prueba antes y después de cada cambio de prompt, actualización del modelo o ajuste de temperature.\n\nSigue este workflow:\n\n1. Reg
+- Integra Promptfoo con GitHub Actions para fallar automáticamente los PRs cuando el pass rate caiga por debajo del umbral. Esto ayuda a evitar que las regresiones de prompts lleguen a producción.
+- Ejecuta la métrica automáticamente en cada cambio de prompt usando Promptfoo o Braintrust.
+- [Prueba prompts entre modelos](/es/prompt-engineering/how-to-test-prompts-across-models) — Ejecuta el mismo conjunto de prueba en GPT, Claude y Gemini
+- El pass rate es el porcentaje de entradas de prueba en las que la salida cumple los criterios de éxito definidos. Estima con qué frecuencia fallarían entradas parecidas en producción y suele ser la métrica más útil para prompts de salida estructurada.
+- LLM-as-judge usa un modelo potente, como GPT-6.2 Sol o Claude Opus 5.5, para puntuar salidas con una rúbrica a escala. Cubre aspectos de calidad que las comprobaciones binarias no ven. El principal riesgo es el sesgo, por ejemplo la preferencia por su propio estilo, así que compara una muestra con p
+- Ninguna de las normas tratadas aquí impone una métrica concreta. El AI Act fija obligaciones de pruebas y documentación para sistemas de alto riesgo, aplicables desde el 2 de diciembre de 2027 o el 2 de agosto de 2028 según el sistema. Los datos personales en los conjuntos de prueba quedan sujetos a
+- Empieza con una comprobación de aprobado o suspenso sobre 20 o más entradas reales de tu prompt más usado, por ejemplo la extracción de facturas, y registra la línea base. Añade una rúbrica de juez solo donde aprobar o suspender no refleje la calidad que te importa.
+- ¿Cómo se puntúa la calidad de un prompt?
+- Ejecuta el prompt sobre un conjunto de prueba fijo, puntúa cada caso con comprobaciones de código y, si hace falta, con una rúbrica de juez, y presenta el pass rate o una media ponderada. Indica el modelo, la versión del prompt y el conjunto, porque la cifra solo vale para esa combinación.
+- ¿Qué es la evaluación de prompts y cómo se prueban con métricas y jueces?
+- Evaluar un prompt consiste en ejecutarlo sobre entradas de prueba y medir las salidas con criterios escritos de antemano. Usa comprobaciones de código para reglas claras, como un JSON válido, y un juez LLM o una persona para el tono y la utilidad. Registra una línea base y repite la prueba tras cada
+- ¿Qué significa prompt eval rate en Ollama?
+- Es una cifra de velocidad, no de calidad. Con la opción --verbose, Ollama muestra prompt eval rate (rapidez al procesar los tokens de entrada) y eval rate (rapidez al generar los de salida) en tokens por segundo. La API devuelve los recuentos y tiempos subyacentes.
+- **Ninguna de las normas citadas aquí impone una métrica de prompt concreta, pero las obligaciones de documentación y protección de datos pueden afectar a tus registros de evaluación.**\n\n- **UE (AI Act):** Las obligaciones de pruebas y documentación para sistemas de alto riesgo se aplican desde el 
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Sesgo de autopreferencia en jueces LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Puntuación basada en embeddings
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Precios de lista de embeddings
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Recuentos y tiempos detrás de las tasas
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Nuevas fechas del AI Act
+- تعلّم أي مقاييس تقييم تناسب مخرجاتك: ⁨Pass Rate⁩ لـ⁨JSON⁩ و⁨BLEU⁩ للترجمة و⁨LLM-as-judge⁩ للنص الحر.
+- pass rate بنسبة 90% يعني فشل حالة اختبار من كل 10
+- نُشر BLEU عام 2002 بوصفه مقياسًا للترجمة الآلية
+- حدّد عتبات التشابه الدلالي من أمثلتك الموسومة
+- يستطيع حَكَم LLM تقييم مجموعات كبيرة دون مراجعة كل مخرج يدويًا
+- انخفاض 5 نقاط في pass rate عتبة عملية مبدئية للتنبيه
+- قد تعطي مجموعة الاختبار نفسها درجات مختلفة باختلاف النموذج
+- pass rate (المخرجات الصحيحة / الإجمالي) هو عادةً المقياس الأكثر فائدة لبرومبتات الإنتاج ذات المخرجات المنظمة
+- التشابه الدلالي (تشابه جيب التمام للـembeddings) يتفوق عادةً على BLEU في مهام الصياغة وإعادة الكتابة
+- LLM-as-judge يستخدم نموذجًا قويًا لتقييم مخرجات النص الحر الدقيقة وفق معايير مكتوبة
+- اعتبرها اختبارات وحدة للذكاء الاصطناعي: تحدد معنى «الصحيح»، وتشغّل البرومبت على 20 مثالًا أو أكثر، وتحسب pass rate. ونسبة 95% على 20 مثالًا تعني فشل مثال واحد.
+- كيف تمنح جودة البرومبت درجة؟
+- **درجة البرومبت هي نسبة حالات الاختبار الناجحة، أو متوسط مرجّح لعدة درجات من هذا النوع، مقيسة على مجموعة اختبار ثابتة.** وهي تصف أداء البرومبت مع نموذج معيّن على تلك المدخلات، لا جودة النص وحده.\n\nقيّم كل فحص من 0 إلى 1، وأعطه وزنًا بحسب كلفة الفشل، ثم اجمع القيم المرجّحة. بأوزان توضيحية: التنسيق 0
+- صلاحية JSON والحقول المطلوبة والطول
+- مطابقة الإجابة للقيمة المتوقعة
+- المقارنة بمجموعة اختبار موسومة
+- استناد الادعاءات إلى السياق المعطى
+- حَكَم LLM يطّلع على السياق
+- استجابة المخرج للطلب الفعلي
+- حَكَم LLM أو مراجعة بشرية
+- تكرار النتيجة للمدخل نفسه
+- اذكر مع كل درجة النموذج وإصدار البرومبت ومجموعة الاختبار. من دون هذه العناصر الثلاثة لا يمكن مقارنتها بدرجة أخرى.
+- **pass rate هو النسبة المئوية لمدخلات الاختبار حيث تفي مخرجات البرومبت بمعايير النجاح المحددة — وهو عادةً المقياس الأكثر فائدة لأنه يقدّر معدل الفشل مع المدخلات المشابهة في الإنتاج.** نسبة نجاح 92% تعني أن 8% من حالات اختبارك فشلت. ولا تتوقع نسبة مماثلة في الإنتاج إلا إذا كانت مجموعة الاختبار تشبه ا
+- pass rate بنسبة 90% يعني أن حالة اختبار من كل 10 فشلت. حدّد عتبة الانحدار بحسب كلفة الفشل في الإنتاج، لا بحسب ما يبدو جيدًا في لوحة المتابعة.
+- **التشابه الدلالي يقيس مدى قرب نصّين في المعنى بحساب تشابه جيب التمام لـembeddings الخاصة بهما.** يتفوق عادةً على BLEU في مهام الصياغة وإعادة الكتابة لأنه يلتقط المعنى لا اختيار الكلمات.\n\nكيف يعمل: ضمّن مخرجات النموذج والمرجع باستخدام text-embedding-3-small من OpenAI أو نموذج embedding محلي، ثم اح
+- سعر القائمة لدى OpenAI في 13 ديسمبر 2026 هو 0.02 $ لكل مليون رمز إدخال لنموذج text-embedding-3-small و0.13 $ لنموذج text-embedding-3-large. وللشيفرة جرّب نموذج تضمين مخصصًا للكود.
+- **LLM-as-judge يستخدم نموذجًا قادرًا — عادةً GPT-6.2 Sol أو Claude Opus 5.5 — لتقييم المخرجات مقابل رابطة.** هذا يُوسّع التقييم إلى آلاف حالات الاختبار دون مراجعة بشرية ويتعامل مع أبعاد الجودة التي لا تستطيع المقاييس الثنائية التقاطها: الاتساق والنبرة والاكتمال والدقة الواقعية.\n\nقبل الاعتماد على ا
+- مجموعات كبيرة دون تقييم يدوي
+- أرخص عادةً من المراجعة البشرية على نطاق واسع
+- **تتبّع مقياسك الرئيسي حسب إصدار البرومبت وأطلق تنبيهًا حين ينخفض أكثر من 5 نقاط مئوية عن خط الأساس المعتمد.** شغّل نفس مجموعة الاختبار قبل وبعد كل تغيير في البرومبت أو تحديث للنموذج أو تعديل في درجة الحرارة.\n\nاتبع هذا سير العمل:\n\n1. سجّل درجة المقياس الحالية كخط أساسي (مثلًا pass rate = 91%)\n2
+- ادمج Promptfoo مع GitHub Actions لإيقاف PRs تلقائيًا حين ينخفض pass rate عن العتبة. هذا يساعد على منع انحدارات البرومبتات من الوصول إلى الإنتاج.
+- شغّل المقياس تلقائيًا عند كل تغيير في البرومبت باستخدام Promptfoo أو Braintrust.
+- [اختبر البرومبتات عبر النماذج](/ar/prompt-engineering/how-to-test-prompts-across-models) — شغّل نفس مجموعة الاختبار على GPT وClaude وGemini
+- pass rate هو النسبة المئوية لمدخلات الاختبار التي تفي مخرجاتها بمعايير النجاح المحددة. وهو يقدّر مدى تكرار فشل المدخلات المشابهة في الإنتاج، وعادةً ما يكون المقياس الأكثر فائدة للمخرجات المنظمة.
+- LLM-as-judge يستخدم نموذجًا قويًا مثل GPT-6.2 Sol أو Claude Opus 5.5 لتقييم المخرجات وفق معايير مكتوبة على نطاق واسع، فيغطي جوانب تفوت الفحوص الثنائية. الخطر الرئيسي هو التحيّز، مثل تفضيله لأسلوبه الخاص، لذا قارن عيّنة بتقييم بشري.
+- لا يحدد أي من القوانين المذكورة مقياسًا بعينه. يفرض قانون الذكاء الاصطناعي الأوروبي التزامات اختبار وتوثيق على الأنظمة عالية المخاطر تسري من 2 ديسمبر 2027 أو 2 أغسطس 2028 بحسب النظام، وتخضع البيانات الشخصية في الاختبارات لقوانين حماية البيانات. هذه ليست استشارة قانونية.
+- ابدأ بفحص نجاح أو فشل على 20 مدخلًا حقيقيًا أو أكثر للبرومبت الأكثر استخدامًا، وسجّل الخط الأساسي. وأضف معايير للحَكَم فقط حيث لا يعبّر النجاح أو الفشل عن الجودة المطلوبة.
+- كيف تمنح جودة البرومبت درجة؟
+- شغّل البرومبت على مجموعة اختبار ثابتة، وقيّم كل حالة بفحوص برمجية ومعايير للحَكَم عند الحاجة، ثم اعرض pass rate أو متوسطًا مرجّحًا. واذكر النموذج وإصدار البرومبت ومجموعة الاختبار، فالرقم لا يصدق إلا على هذا المزيج.
+- ما هو تقييم البرومبت وكيف تختبره بالمقاييس والحكّام؟
+- تقييم البرومبت هو تشغيله على مدخلات اختبار وقياس المخرجات وفق معايير مكتوبة مسبقًا. استخدم الفحوص البرمجية للقواعد الواضحة مثل صلاحية JSON، وحَكَم LLM أو إنسانًا للنبرة والفائدة. سجّل خطًا أساسيًا ثم أعد التشغيل بعد كل تغيير.
+- ماذا يعني prompt eval rate في Ollama؟
+- إنه رقم للسرعة لا للجودة. عند استخدام الخيار --verbose يعرض Ollama قيمة prompt eval rate (سرعة معالجة رموز الإدخال) وeval rate (سرعة توليد رموز الإخراج) بالرموز في الثانية. وتعيد الواجهة البرمجية الأعداد والمدد الأساسية.
+- **لا يحدد أي من القوانين المذكورة هنا مقياسًا بعينه للبرومبت، لكن التزامات التوثيق وحماية البيانات قد تشمل سجلات التقييم لديك.**\n\n- **دول الخليج:** إذا تضمنت مجموعات الاختبار بيانات شخصية فراجع قانون حماية البيانات المعمول به، مثل نظام PDPL السعودي.\n\n- **الاتحاد الأوروبي (قانون الذكاء الاصطناعي)
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — تحيّز التفضيل الذاتي لدى حكّام LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — التقييم المعتمد على التضمينات
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — أسعار التضمين المعلنة
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — أعداد الرموز والمدد خلف معدلات eval
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — التواريخ المعدّلة لقانون الذكاء الاصطناعي
+- Pass rate de 90% significa que 1 em cada 10 casos de teste falhou
+- O BLEU foi publicado em 2002 como métrica de tradução automática
+- Defina limiares de similaridade semântica com seus próprios exemplos rotulados
+- Um juiz LLM pontua grandes conjuntos sem revisão manual de cada saída
+- Queda de 5 pontos no pass rate é um limiar inicial prático para alertas
+- O mesmo conjunto de teste pode gerar notas diferentes em modelos diferentes
+- O pass rate (saídas corretas / total) costuma ser a métrica mais útil para prompts de produção com saídas estruturadas
+- A similaridade semântica (similaridade cosseno de embeddings) costuma superar o BLEU para tarefas de paráfrase e reescrita
+- LLM-as-judge usa um modelo forte para pontuar com rubrica saídas de texto livre matizadas
+- Pense nelas como testes unitários para IA: você define o que é "correto", executa o prompt em 20+ exemplos e mede o pass rate. 95% em 20 exemplos significa que um falhou.
+- Como pontuar a qualidade de um prompt?
+- **A pontuação de um prompt é a parcela de casos de teste aprovados, ou uma média ponderada de várias pontuações assim, medida em um conjunto de teste fixo.** Ela descreve como o prompt se comporta com um modelo específico nessas entradas, não a qualidade do texto sozinho.\n\nDê a cada verificação um
+- JSON válido, campos obrigatórios, tamanho
+- Verificação por código, sim ou não
+- A resposta bate com o valor esperado
+- Comparar com conjunto rotulado
+- As afirmações se apoiam no contexto
+- Juiz LLM com acesso ao contexto
+- A saída atende ao pedido real
+- Juiz LLM ou revisão humana
+- A mesma entrada dá o mesmo resultado
+- Executar cada caso várias vezes
+- Informe junto com cada pontuação o modelo, a versão do prompt e o conjunto de teste. Sem esses três dados, ela não pode ser comparada com outra.
+- **O pass rate é a porcentagem de entradas de teste onde a saída do prompt atende aos critérios de sucesso definidos — e costuma ser a métrica mais útil porque estima a taxa de falhas com entradas parecidas em produção.** Um pass rate de 92% significa que 8% dos seus casos de teste falharam. Só esper
+- Um pass rate de 90% significa que 1 em cada 10 casos de teste falhou. Defina o limiar de regressão pelo custo de uma falha em produção, não pelo que fica bonito no painel.
+- **A similaridade semântica mede quão próximos dois textos estão em significado calculando a similaridade cosseno de seus embeddings.** Costuma superar o BLEU para tarefas de paráfrase e reescrita porque captura o significado em vez da escolha de palavras.\n\nComo funciona: embed a saída do modelo e 
+- O preço de tabela da OpenAI em 13 de dezembro de 2026 é US$ 0,02 por 1M de tokens de entrada para o text-embedding-3-small e US$ 0,13 para o text-embedding-3-large. Para código, teste um modelo de embedding específico.
+- **LLM-as-judge usa um modelo capaz — tipicamente GPT-6.2 Sol ou Claude Opus 5.5 — para pontuar saídas contra uma rubrica.** Isso escala a avaliação para milhares de casos de teste sem revisão humana e lida com dimensões de qualidade que métricas binárias não conseguem capturar: coerência, tom, compl
+- Conjuntos grandes sem nota manual
+- A mesma rubrica em todos os casos
+- Em geral mais barato que revisão humana
+- **Rastreie sua métrica principal por versão de prompt e alerte quando cair mais de 5 pontos percentuais desde a linha de base estabelecida.** Execute o mesmo conjunto de teste antes e depois de cada alteração de prompt, atualização de modelo ou ajuste de temperature.\n\nSiga este fluxo de trabalho:\
+- Integre Promptfoo com GitHub Actions para reprovar automaticamente PRs quando o pass rate cair abaixo do limiar. Isso ajuda a evitar que regressões de prompts cheguem à produção.
+- Execute a métrica automaticamente em cada alteração de prompt usando Promptfoo ou Braintrust.
+- [Teste prompts entre modelos](/pt/prompt-engineering/how-to-test-prompts-across-models) — Execute o mesmo conjunto de teste no GPT, Claude e Gemini
+- O pass rate é a porcentagem de entradas de teste em que a saída atende aos critérios de sucesso definidos. Ele estima com que frequência entradas parecidas falhariam em produção e costuma ser a métrica mais útil para prompts de saída estruturada.
+- LLM-as-judge usa um modelo forte, como GPT-6.2 Sol ou Claude Opus 5.5, para pontuar saídas com uma rubrica em escala. Cobre aspectos que verificações binárias não captam. O principal risco é o viés, como a preferência pelo próprio estilo, então compare uma amostra com notas humanas.
+- A LGPD não exige uma métrica específica. Se houver dados pessoais nos conjuntos de teste ou logs, valem as obrigações usuais, como base legal, minimização e cuidado com transferências para provedores de API. Rodar a avaliação localmente evita esse envio, mas não garante conformidade por si só. Não é
+- Comece com uma verificação de aprovado ou reprovado em 20 ou mais entradas reais do prompt mais usado, por exemplo na extração de notas fiscais, e registre a linha de base. Adicione uma rubrica de juiz só onde aprovado ou reprovado não expressa a qualidade que importa.
+- Como pontuar a qualidade de um prompt?
+- Execute o prompt em um conjunto de teste fixo, pontue cada caso com verificações por código e, se preciso, uma rubrica de juiz, e informe o pass rate ou uma média ponderada. Indique o modelo, a versão do prompt e o conjunto, pois o número só vale para essa combinação.
+- O que é avaliação de prompts e como testar com métricas e juízes?
+- Avaliar um prompt é executá-lo em entradas de teste e medir as saídas com critérios escritos antes. Use verificações por código para regras claras, como JSON válido, e um juiz LLM ou uma pessoa para tom e utilidade. Registre uma linha de base e rode de novo após cada mudança.
+- O que significa prompt eval rate no Ollama?
+- É um número de velocidade, não de qualidade. Com a opção --verbose, o Ollama mostra prompt eval rate (rapidez no processamento dos tokens de entrada) e eval rate (rapidez na geração dos tokens de saída), em tokens por segundo. A API devolve as contagens e durações.
+- **Nenhuma das normas citadas aqui exige uma métrica de prompt específica, mas deveres de documentação e proteção de dados podem alcançar seus registros de avaliação.**\n\n- **Brasil (LGPD/ANPD):** Se os conjuntos de teste ou os logs tiverem dados pessoais, a LGPD se aplica, inclusive à transferência
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Viés de autopreferência em juízes LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Pontuação baseada em embeddings
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Preços de tabela de embeddings
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Contagens e durações por trás das taxas
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Novas datas do AI Act
+- Un taux de réussite de 90 % signifie qu\'un cas de test sur dix a échoué
+- BLEU a été publié en 2002 comme métrique de traduction automatique
+- Fixez les seuils de similarité sémantique avec vos propres exemples annotés
+- Un juge LLM peut noter de grands jeux de test sans relecture de chaque sortie
+- Une baisse de 5 points est un seuil d\'alerte de départ pratique
+- Un même jeu de test peut donner des scores différents selon le modèle
+- Taux de réussite est généralement la métrique la plus utile pour les prompts de production à sorties structurées
+- Similarité sémantique surpasse généralement BLEU pour paraphrases et reformulations
+- LLM-as-Judge utilise un modèle performant pour noter selon une rubrique les sorties libres nuancées
+- Voyez-les comme des tests unitaires pour l\'IA : vous définissez ce que « correct » signifie, exécutez le prompt sur 20 exemples ou plus et mesurez le taux de réussite. 95 % sur 20 exemples signifie qu\'un seul a échoué.
+- Comment noter la qualité d\'un prompt ?
+- **Le score d\'un prompt est la part des cas de test réussis, ou une moyenne pondérée de plusieurs scores de ce type, mesurée sur un jeu de test fixe.** Il décrit le comportement du prompt avec un modèle donné sur ces entrées, et non la qualité du texte seul.\n\nNotez chaque contrôle de 0 à 1, pondér
+- JSON valide, champs requis, longueur
+- Contrôle par code, réussi ou non
+- La réponse correspond à la valeur attendue
+- Comparer à un jeu de test annoté
+- Les affirmations sont étayées par le contexte
+- Juge LLM ayant accès au contexte
+- La sortie répond à la demande réelle
+- Juge LLM ou relecture humaine
+- La même entrée redonne le même résultat
+- Exécuter chaque cas plusieurs fois
+- Indiquez avec chaque score le modèle, la version du prompt et le jeu de test. Sans ces trois éléments, il n\'est comparable à aucun autre.
+- **Le taux de réussite est le pourcentage d\'entrées de test où la sortie rencontre les critères de succès — et c\'est généralement la métrique la plus utile car elle estime le taux d\'erreur sur des entrées similaires en production.** Un taux de réussite de 92 % signifie que 8 % de vos cas de test o
+- Un taux de 90 % signifie qu\'un cas de test sur dix a échoué. Fixez le seuil de régression selon le coût d\'un échec en production, pas selon ce qui fait bonne figure sur un tableau de bord.
+- **La similarité sémantique mesure la proximité du sens entre deux textes en calculant la similarité cosinus de leurs embeddings.** Elle surpasse généralement BLEU pour les paraphrases et reformulations car elle capture le sens plutôt que le choix de mots.\n\nComment ça marche : Embeddez la sortie mo
+- Au tarif public d\'OpenAI le 13 décembre 2026, text-embedding-3-small coûte 0,02 $ et text-embedding-3-large 0,13 $ par million de tokens en entrée. Pour du code, testez un modèle d\'embedding spécialisé.
+- **LLM-as-Judge utilise un modèle capable — généralement GPT-6.2 Sol ou Claude Opus 5.5 — pour noter les sorties selon une rubrique.** Cela scale l\'évaluation à des milliers de cas sans examen humain et gère les dimensions de qualité que les métriques binaires manquent : cohérence, ton, complétude, 
+- Grands jeux de test sans notation manuelle
+- Même rubrique pour chaque cas
+- Souvent moins cher que la révision humaine
+- **Suivez votre métrique primaire par version et alertez si elle baisse de plus de 5 points de la baseline établie.** Exécutez le même ensemble de test avant et après chaque changement de prompt, mise à jour de modèle ou ajustement de température.\n\nQuand vous implémentez [l\'audit de prompts et la 
+- Intégrez Promptfoo avec GitHub Actions pour échouer automatiquement les PRs si le taux baisse. Cela aide à éviter les régressions en production.
+- Exécutez les métriques automatiquement sur chaque changement avec Promptfoo ou Braintrust.
+- [Tester les prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models) — Exécuter le même ensemble sur GPT, Claude et Gemini
+- Le taux de réussite est le pourcentage d\'entrées de test dont la sortie respecte les critères définis. Il estime à quelle fréquence des entrées similaires échoueraient en production et constitue en général la métrique la plus utile pour les sorties structurées.
+- BLEU convient pour traduction et résumé où la sortie doit correspondre à une référence. Il est trompeur pour JSON, instructions et créatif car il mesure le chevauchement de mots, pas la correction sémantique. Un prompt correct avec formulation différente peut obtenir un score faible malgré la foncti
+- LLM-as-Judge confie à un modèle performant, comme GPT-6.2 Sol ou Claude Opus 5.5, la notation de sorties selon une rubrique, à grande échelle. Il couvre des aspects que les contrôles binaires manquent. Le principal risque est le biais, par exemple une préférence pour son propre style : comparez un é
+- Le RGPD n\'impose aucune métrique précise. Si les jeux de test ou les journaux contiennent des données personnelles, les obligations habituelles s\'appliquent, y compris le cas échéant une analyse d\'impact (article 35). Une évaluation en local évite l\'envoi à un fournisseur d\'API, sans rendre le 
+- Quels sont les points d\'attention en France ?
+- La CNIL publie des recommandations sur l\'IA et les données personnelles, à consulter si vos jeux de test en contiennent. Évaluez les prompts français sur des textes français et établissez une référence distincte, car les scores obtenus sur du contenu anglais ne se transposent pas.
+- Comment noter la qualité d\'un prompt ?
+- Exécutez le prompt sur un jeu de test fixe, notez chaque cas avec des contrôles par code et, si nécessaire, une rubrique de juge, puis donnez le taux de réussite ou une moyenne pondérée. Précisez le modèle, la version du prompt et le jeu de test, car le chiffre ne vaut que pour cette combinaison.
+- Qu\'est-ce que l\'évaluation de prompts et comment tester avec des métriques et des juges ?
+- Évaluer un prompt consiste à l\'exécuter sur des entrées de test et à mesurer les sorties avec des critères écrits à l\'avance. Utilisez des contrôles par code pour les règles nettes, comme un JSON valide, et un juge LLM ou un humain pour le ton et l\'utilité. Enregistrez une référence, puis relance
+- Que signifie prompt eval rate dans Ollama ?
+- C\'est une mesure de vitesse, pas de qualité. Avec l\'option --verbose, Ollama affiche prompt eval rate (vitesse de traitement des tokens d\'entrée) et eval rate (vitesse de génération des tokens de sortie), en tokens par seconde. L\'API renvoie les nombres et durées correspondants.
+- **Aucun des textes cités ici n\'impose une métrique de prompt précise, mais des obligations de documentation et de protection des données peuvent viser vos dossiers d\'évaluation.**\n\n- **UE (AI Act) :** Les obligations de test et de documentation des systèmes à haut risque s\'appliquent à partir d
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Biais d\'autopréférence des juges LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Notation par embeddings
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Tarifs des embeddings
+- [Ollama API : Usage](https://docs.ollama.com/api/usage) — Nombres de tokens et durées derrière les taux
+- [White & Case : EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Nouvelles échéances de l\'AI Act
+- 合格率90%はテストケース10件に1件の失敗を意味する
+- BLEUは2002年に機械翻訳の指標として発表された
+- 意味的類似度の閾値は自分でラベル付けした例から決める
+- LLM judgeは全出力を人が読まなくても大量のテストを採点できる
+- 同じテストセットでもモデルによってスコアが変わることがある
+- 合格率は、構造化出力を持つ本番プロンプトでは通常もっとも実用的な指標です
+- 意味的類似度は言い換えと言い直しタスクでは通常BLEUを上回ります
+- LLM-as-Judgeは高性能なモデルを使い、ルーブリックに沿って微妙な自由記述を採点します
+- AIのユニットテストだと考えてください。「正しい」の定義を決め、20件以上の例でプロンプトを実行して合格率を測ります。20件で95%なら、失敗は1件です。
+- **プロンプトのスコアとは、固定したテストセットで合格したケースの割合、またはそうした複数の値の加重平均です。** 文章そのものの良し悪しではなく、特定のモデルとその入力でプロンプトがどう振る舞うかを表します。\n\n各チェックを0～1で採点し、失敗の損失の大きさに応じて重みを付けて合計します。重みの例：形式0.95 × 0.5 + 正確性0.80 × 0.3 + トーン0.90 × 0.2 = 0.895で、100点満点で約90点です。\n\n必須条件は平均に含めないでください。不正なJSONや機密情報の漏えいは、他の点数にかかわらず不合格にします。
+- スコアには必ずモデル、プロンプトのバージョン、テストセットを添えてください。この3つがないと他のスコアと比較できません。
+- **合格率は、定義された成功基準を満たすテスト入力の割合です。通常もっとも実用的な指標です。似た入力の本番での失敗率の目安になるからです。** 92%の合格率はテストケースの8%が失敗したことを意味します。本番で同程度の割合になると見込めるのは、テストセットが実際の入力に似ている場合だけです。\n\n合格率 = 合格出力 / テストケース総数\n\n構造化出力の場合、テスト前に「合格」を正確に定義してください：有効なJSON、必須フィールド存在、列挙値内の値、指定限度以下の長さ。分類の場合、「合格」は正しいラベルが返されたことを意味します。\n\nプロンプトバージョンごとに合格率を追跡します。
+- 合格率90%はテストケース10件に1件が失敗したという意味です。ダッシュボードの見栄えではなく、本番で失敗した場合の損失に応じて回帰の閾値を決めてください。
+- **意味的類似度は、埋め込みのコサイン類似度を計算することで、2つのテキストの意味がどの程度近いかを測定します。** 言葉の選択ではなく意味を捉えるため、言い換え・言い直しタスクでは通常BLEUを上回ります。\n\nどこでも通用する合格ラインはありません。値は埋め込みモデルと文章の種類に左右されるため、許容・不許容のラベルを付けた例から閾値を決めてください。BERTScoreは文脈を考慮したトークン埋め込みを比較する関連手法です。\n\n制限事項：意味的類似度は事実正確性をチェックしません、形式違反を検出しません、期待する回答に意味的に類似したハルシネーション内容を高く評点する可能性があります
+- 2026年12月13日時点のOpenAIの公開価格は、入力100万トークンあたりtext-embedding-3-smallが$0.02、text-embedding-3-largeが$0.13です。コードにはコード向け埋め込みモデルも試してください。
+- **LLM-as-JudgeはGPT-6.2 SolやClaude Opus 5.5などの高性能モデルを使用してルーブリックに基づいて出力を評点します。** これにより評価が数千のテストケースに拡張可能になり、人間の審査なしで、二値指標では捉えられない品質次元を扱います。一貫性、トーン、完全性、事実的正確性。\n\nJudgeアプローチには以下が必要です ：\n\n1. 詳細なルーブリック（次元ごとに評点基準）\n2. 構造化出力形式（例：スコア + 正当性を含むJSON）\n3. [複数モデル間でプロンプトをテストする](/ja/prompt-engineering/how-to-test-
+- **プロンプトバージョンごとに主要指標を追跡し、確立されたベースラインから5ポイント以上低下したらアラートを出します。** プロンプト変更、モデル更新、温度調整のたびに変更前後で同じテストセットを実行します。\n\n[プロンプト監査と回帰リスク](/ja/prompt-engineering/prompt-audit-and-regression-risk)検出を実装するとき、このワークフローに従ってください ：\n\n1. 現在の指標スコアをベースラインとして記録（例：合格率 = 91%）\n2. プロンプト変更を実施\n3. 完全なテストセットを再実行\n4. 新しいスコアをベースラインと
+- PromptfooをGitHub Actionsと統合して、合格率が閾値を下回ったときPRを自動的に失敗させてください。これはプロンプト回帰が本番環境に到達するのを防ぐのに役立ちます。
+- PromptfooまたはBraintrustを使用して毎回のプロンプト変更で指標を自動実行。
+- [複数モデル間でプロンプトをテストする](/ja/prompt-engineering/how-to-test-prompts-across-models) — GPT、Claude、Geminiで同じテストセットを実行
+- 合格率は、定義した成功基準を満たしたテスト入力の割合です。似た入力が本番で失敗する頻度の目安になり、構造化出力のプロンプトでは通常もっとも使いやすい指標です。
+- 翻訳・要約で参照テキストと出力が密接に一致すべき場合に使います。JSON、命令遵守、創作には誤解を招きます。n-gram単語重複を測定し、形式遵守や意味的正確性ではないからです。例：正しい構造を返すが異なるフレーズのJSON抽出プロンプトは、機能的に正確でもBLEUが低くなることがあります。
+- LLM-as-Judgeは、GPT-6.2 SolやClaude Opus 5.5のような高性能モデルにルーブリックで出力を大量に採点させる方法です。二値チェックでは見えない品質を扱えます。主なリスクは自分の文体を好むなどの偏りなので、一部を人の採点と比較してください。
+- テストセットやログに個人情報が含まれる場合は、個人情報保護法に基づく利用目的や第三者提供の確認が必要です。ローカルで評価すればAPI事業者への送信は避けられますが、それだけで法令を満たすわけではありません。法的助言ではないため、必要に応じて専門家に確認してください。
+- 国や業種、データの種類ごとに越境移転の規則が異なります。評価ログを国外のクラウドに送る前に適用される規則を確認し、必要ならデータの匿名化やローカル評価を検討してください。
+- 固定したテストセットでプロンプトを実行し、コードによる確認と必要に応じたjudgeのルーブリックで各ケースを採点して、合格率か加重平均を示します。数値はその組み合わせにしか当てはまらないため、モデル、プロンプトのバージョン、テストセットも併記します。
+- プロンプト評価とは何で、指標とjudgeでどうテストしますか？
+- プロンプト評価とは、テスト入力でプロンプトを実行し、事前に決めた基準で出力を測ることです。有効なJSONのような明確な規則はコードで、トーンや有用性はLLM judgeか人が確認します。ベースラインを記録し、変更のたびに再実行してください。
+- Ollamaのprompt eval rateとは何ですか？
+- 品質ではなく速度の値です。--verboseを付けると、Ollamaはprompt eval rate（入力トークンの処理速度）とeval rate（出力トークンの生成速度）をトークン毎秒で表示します。APIはその元になる件数と所要時間を返します。
+- **ここで挙げる規制はいずれも特定のプロンプト指標を指定していませんが、評価記録には文書化や個人データ保護の義務が関わることがあります。**\n\n- **日本：** 総務省と経済産業省の「AI事業者ガイドライン」は法的拘束力のない指針です。テストデータに個人情報が含まれる場合は個人情報保護法に従い、外国の事業者への提供にも注意してください。\n\n- **EU AI Act：** 高リスクAIのテストと文書化の義務は、2026年のAIに関するデジタル・オムニバスにより、附属書IIIの用途は2027年12月2日、規制対象製品に組み込まれるAIは2028年8月2日から適用されます。高リスクかどう
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — LLM judgeの自己選好バイアス
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — 埋め込みに基づく採点
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — 埋め込みモデルの定価
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — eval rateの元になるトークン数と時間
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — AI Actの改定後の適用日
+- LLM judge无需逐条人工审阅即可为大型测试集打分
+- 通过率通常是具有结构化输出的生产提示词最实用的指标
+- LLM-as-Judge使用强模型按评分标准评判细微的自由文本输出
+- 把它当作AI的单元测试：先定义什么是「正确」，在20个以上示例上运行提示词并统计通过率。20个示例得95%，说明有1个失败。
+- **提示词得分是在固定测试集上通过的用例比例，或多个此类分值的加权平均。** 它反映的是提示词配合某个模型处理这些输入的表现，而不是文字本身写得好坏。\n\n每项检查按0到1评分，按失败代价设定权重后相加。以示例权重计算：格式0.95 × 0.5 + 正确性0.80 × 0.3 + 语气0.90 × 0.2 = 0.895，约合100分中的90分。\n\n一票否决项不要计入平均：无效的JSON或泄露机密，无论其他得分多高都应判为不通过。
+- 报告得分时请同时注明模型、提示词版本和测试集。缺少这三项，就无法与其他得分比较。
+- **通过率是测试输入中满足定义的成功标准的百分比——通常也是最实用的指标，因为它可用来估计类似输入在生产中的失败率。** 92%的通过率表示你的测试用例中有8%未通过。只有当测试集接近真实输入时，才能预期生产环境中出现类似比例。\n\n通过率 = 合格输出 / 总测试用例\n\n对于结构化输出，在测试前精确定义「合格」：有效JSON、必填字段存在、值在允许的枚举内、长度在指定限制以下。对于分类，「合格」意味着返回了正确的标签。\n\n按提示词版本追踪通过率。下降超过5个百分点是回归。下降超过10个百分点应阻止生产部署。截至2026年4月，PromptQuorum在首次部署时对GPT-5.6 J
+- 90%的通过率表示每10个测试用例有1个未通过。回归阈值应按生产环境中失败的代价来定，而不是看仪表板好不好看。
+- **语义相似度通过计算两个文本的嵌入的余弦相似度来测量它们在含义上的接近程度。** 它在改写和言语改述任务中通常超过BLEU，因为它捕捉意义而非措辞选择。\n\n工作原理：使用OpenAI text-embedding-3-small或本地嵌入模型嵌入模型输出和参考，然后计算余弦相似度。没有通用的及格线：数值取决于嵌入模型和文本类型，应根据你标注为可接受或不可接受的样例来设定阈值。BERTScore是一种相关方法，比较的是带上下文的词元嵌入。\n\n局限性：语义相似度不检查事实准确性，不检测格式违规，如果幻想内容在语义上与预期答案相似，可能对其评分较高。
+- 按OpenAI在2026年12月13日的公开价格，每百万输入token，text-embedding-3-small为$0.02，text-embedding-3-large为$0.13。处理代码时可测试专门的代码嵌入模型。
+- **LLM-as-Judge使用强大的模型（通常是GPT-6.2 Sol或Claude Opus 5.5）根据标准对输出进行评分。** 这将评估扩展到数千个测试用例，无需人工审查，并处理二值指标无法捕捉的质量维度：连贯性、语气、完整性和事实准确性。\n\nJudge方法需要：\n\n1. 详细的标准（每个维度的评分标准）\n2. 结构化的输出格式（例如包含分数和理由的JSON）\n3. 当你[跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models)时，针对你的特定任务将Judge与人工判断相校准\n\n在依赖judg
+- **按提示词版本追踪主要指标，并在其从既定基准下降超过5个百分点时发出警报。** 每次提示词变更、模型更新或温度调整前后运行相同的测试集。\n\n当你实现[提示词审计和回归风险](/zh/prompt-engineering/prompt-audit-and-regression-risk)检测时，遵循此工作流程：\n\n1. 将当前指标分数记录为基准（例如通过率 = 91%）\n2. 进行提示词变更\n3. 重新运行完整测试集\n4. 将新分数与基准进行比较\n5. 如果下降 > 5点：阻止、调查、修复\n\n对于CI/CD中的自动回归检测，[Promptfoo](https://www.p
+- 将Promptfoo与GitHub Actions集成以在通过率低于阈值时自动导致PR失败。这有助于防止提示词回归进入生产环境。
+- 使用Promptfoo或Braintrust在每次提示词变更时自动运行指标。
+- [跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models) — 在GPT、Claude和Gemini上运行相同测试集
+- 通过率是测试输入中输出满足既定成功标准的百分比。它可用来估计类似输入在生产环境中失败的频率，对结构化输出提示词通常是最实用的指标。
+- 适用于翻译和摘要，其中输出应与参考文本密切匹配。对于JSON、指令和创意来说它是误导的，因为它测量单词n-gram重叠，不是格式合规性或语义正确性。例如，返回正确结构但措辞不同的JSON提取提示词在BLEU上可能得分很低，尽管功能正确。
+- LLM-as-Judge让GPT-6.2 Sol或Claude Opus 5.5等强模型按评分标准大规模评判输出，能覆盖二值检查漏掉的质量维度。主要风险是偏见，例如偏爱自己的风格，因此应抽样与人工评分对照。
+- 法规并未指定指标。若测试集或日志含个人信息或重要数据，需遵守《个人信息保护法》《数据安全法》等规定，是否需境内存储视数据类别和行业而定。本地评估可避免向API供应商传输数据，但不等于自动合规。本回答不构成法律意见。
+- 各国和各行业对跨境传输的规定不同。把评估日志传到境外云端前，应确认适用规则，必要时先做匿名化或采用本地评估，并就受监管行业征询专业意见。
+- 在固定测试集上运行提示词，用代码检查（必要时加judge评分标准）为每个用例打分，再报告通过率或加权平均。同时注明模型、提示词版本和测试集，因为分数只适用于这一组合。
+- 什么是提示词评估，如何用指标和judge测试提示词？
+- 提示词评估是指在一组测试输入上运行提示词，并按事先写好的标准衡量输出。规则明确的部分（如JSON是否有效）用代码检查，语气和实用性交给LLM judge或人工。先记录基准，每次改动后重新运行。
+- Ollama中的prompt eval rate是什么意思？
+- 它是速度数值，不是质量评分。加上--verbose参数后，Ollama会以每秒token数显示prompt eval rate（处理输入token的速度）和eval rate（生成输出token的速度）。API返回对应的数量和耗时。
+- **下列法规都没有指定具体的提示词指标，但评估记录可能涉及文档留存和数据保护义务。**\n\n- **中国：** 《数据安全法》和《个人信息保护法》对数据处理和跨境提供设有要求；是否必须境内存储取决于数据类别、行业和处理者身份。测试集含个人信息或重要数据时应先做合规评估。\n\n- **欧盟（AI法案）：** 根据2026年的人工智能数字综合法案，高风险系统的测试与文档义务自2027年12月2日（附件三用途）和2028年8月2日（嵌入受监管产品的AI）起适用。是否属于高风险取决于用途。\n\n- **多语言评估：** 各语言版本应分别评估。BLEU分数和相似度阈值不能可靠地跨语言套用。\n\n
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — LLM judge的自我偏好偏差
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — 基于嵌入的评分
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — 嵌入模型标价
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — eval rate背后的token数量和耗时
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — AI法案修订后的适用日期
+- Pass rate 90%는 테스트 케이스 10건 중 1건 실패를 뜻합니다
+- BLEU는 2002년 기계 번역 지표로 발표되었습니다
+- 시맨틱 유사성 임계값은 직접 라벨링한 예시로 정하십시오
+- LLM judge는 모든 출력을 사람이 읽지 않아도 대규모 테스트를 채점할 수 있습니다
+- Pass rate 5포인트 하락은 실용적인 초기 경보 기준입니다
+- 같은 테스트 세트라도 모델에 따라 점수가 달라질 수 있습니다
+- Pass rate(올바른 출력 / 총계)는 구조화된 출력이 있는 프로덕션 prompt에 대체로 가장 실행 가능한 지표입니다
+- 시맨틱 유사성(임베딩의 코사인 유사성)은 의역 및 재작성 작업에서 대체로 BLEU를 능가합니다
+- LLM-as-judge는 강력한 모델을 사용해 루브릭에 따라 미묘한 자유 텍스트 출력을 점수화합니다
+- AI를 위한 단위 테스트라고 생각하십시오. "올바름"을 정의하고 20개 이상의 예시에 prompt를 실행해 pass rate를 측정합니다. 20개 중 95%라면 1개가 실패한 것입니다.
+- **Prompt 점수는 고정된 테스트 세트에서 통과한 케이스의 비율, 또는 이러한 여러 값의 가중 평균입니다.** 문장 자체의 품질이 아니라 특정 모델이 해당 입력을 처리할 때 prompt가 보이는 성능을 나타냅니다.\n\n각 검사를 0에서 1로 채점하고 실패 비용에 따라 가중치를 준 뒤 합산합니다. 예시 가중치로 계산하면 형식 0.95 × 0.5 + 정확성 0.80 × 0.3 + 톤 0.90 × 0.2 = 0.895이며, 100점 만점에 약 90점입니다.\n\n필수 조건은 평균에서 제외하십시오. 잘못된 JSON이나 비밀 정보 유출
+- 점수에는 항상 모델, prompt 버전, 테스트 세트를 함께 적으십시오. 이 세 가지가 없으면 다른 점수와 비교할 수 없습니다.
+- **Pass rate는 prompt 출력이 정의된 성공 기준을 충족하는 테스트 입력의 비율입니다 — 비슷한 입력의 프로덕션 실패율을 추정할 수 있기 때문에 대체로 가장 실행 가능한 지표입니다.** Pass rate 92%는 테스트 케이스의 8%가 실패했다는 뜻입니다. 테스트 세트가 실제 입력과 비슷할 때에만 프로덕션에서도 비슷한 비율을 예상할 수 있습니다.\n\nPass rate = 통과한 출력 / 총 테스트 케이스\n\n구조화된 출력의 경우, 테스트를 실행하기 전에 "통과"를 정확하게 정의하십시오: 유효한 JSON, 필수 필드 존
+- Pass rate 90%는 테스트 케이스 10건 중 1건이 실패했다는 뜻입니다. 대시보드에 좋아 보이는 값이 아니라 프로덕션에서의 실패 비용에 따라 회귀 임계값을 정하십시오.
+- **시맨틱 유사성은 임베딩의 코사인 유사성을 계산하여 두 텍스트가 의미상 얼마나 가까운지 측정합니다.** 단어 선택이 아닌 의미를 포착하기 때문에 의역 및 재작성 작업에서 대체로 BLEU를 능가합니다.\n\n작동 방식: OpenAI text-embedding-3-small 또는 로컬 임베딩 모델을 사용하여 모델 출력과 참조를 임베딩하고, 코사인 유사성을 계산합니다. 보편적인 합격 기준은 없습니다. 값은 임베딩 모델과 텍스트 유형에 따라 달라지므로, 허용 또는 불허로 라벨을 붙인 예시를 바탕으로 기준을 정하십시오. BERTScore는
+- 2026년 12월 13일 기준 OpenAI 정가는 입력 토큰 100만 개당 text-embedding-3-small이 $0.02, text-embedding-3-large가 $0.13입니다. 코드에는 코드 전용 임베딩 모델도 시험해 보십시오.
+- **LLM-as-judge는 유능한 모델 — 일반적으로 GPT-6.2 Sol 또는 Claude Opus 5.5 — 을 사용하여 루브릭에 따라 출력을 점수화합니다.** 이것은 인간 검토 없이 수천 건의 테스트 케이스로 평가를 확장하고 이진 지표가 포착할 수 없는 품질 차원을 처리합니다: 일관성, 톤, 완전성, 사실적 정확성.\n\njudge를 신뢰하기 전에 같은 출력의 일부를 직접 채점해 판정이 얼마나 일치하는지 확인하십시오.
+- **Prompt 버전별 기본 지표를 추적하고 설정된 기준선에서 5포인트 이상 하락할 때 경보를 울리십시오.** 모든 prompt 변경, 모델 업데이트, 또는 temperature 조정 전후에 동일한 테스트 세트를 실행하십시오.\n\n[prompt 감사 및 회귀 위험](/ko/prompt-engineering/prompt-audit-and-regression-risk) 감지를 구현할 때 이 워크플로우를 따르십시오:\n\n1. 현재 지표 점수를 기준선으로 기록합니다 (예: pass rate = 91%)\n2. Prompt 변경을 수행합
+- Promptfoo를 GitHub Actions와 통합하여 pass rate가 임계값 아래로 떨어지면 자동으로 PR을 실패시키십시오. 이는 prompt 회귀가 프로덕션에 도달하는 것을 막는 데 도움이 됩니다.
+- Promptfoo 또는 Braintrust를 사용하여 모든 prompt 변경 시 자동으로 지표를 실행하십시오.
+- [모델에 걸쳐 prompt 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models) — GPT, Claude, Gemini에서 동일한 테스트 세트 실행
+- Pass rate는 출력이 정의된 성공 기준을 충족하는 테스트 입력의 비율입니다. 비슷한 입력이 프로덕션에서 실패하는 빈도를 추정하며, 구조화된 출력 prompt에서는 대체로 가장 실행 가능한 지표입니다.
+- LLM-as-judge는 GPT-6.2 Sol이나 Claude Opus 5.5 같은 강력한 모델이 루브릭에 따라 출력을 대규모로 점수화하는 방식입니다. 이진 검사가 놓치는 품질 측면을 다룹니다. 주요 위험은 자신의 문체를 선호하는 것과 같은 편향이므로 일부를 사람의 점수와 비교하십시오.
+- Prompt 평가 지표를 요구하는 규제가 있습니까?
+- 여기서 다루는 법령 중 특정 지표를 지정한 것은 없습니다. EU AI Act는 고위험 시스템에 테스트 및 문서화 의무를 두며, 시스템 유형에 따라 2027년 12월 2일 또는 2028년 8월 2일부터 적용됩니다. 테스트 세트의 개인정보에는 개인정보 보호법이 적용됩니다. 법률 자문이 아닙니다.
+- 가장 많이 쓰는 prompt에 대해 실제 입력 20개 이상으로 통과/실패 검사를 시작하고 기준선을 기록하십시오. 통과 여부만으로 원하는 품질을 표현할 수 없는 부분에만 judge 루브릭을 추가하십시오.
+- 고정된 테스트 세트에서 prompt를 실행하고, 코드 검사와 필요 시 judge 루브릭으로 각 케이스를 채점한 뒤 pass rate 또는 가중 평균을 보고합니다. 수치는 해당 조합에만 적용되므로 모델, prompt 버전, 테스트 세트를 함께 명시하십시오.
+- Prompt 평가란 무엇이며 지표와 judge로 어떻게 테스트합니까?
+- Prompt 평가는 테스트 입력에 prompt를 실행하고 미리 정한 기준으로 출력을 측정하는 것입니다. 유효한 JSON처럼 규칙이 분명한 항목은 코드로, 톤과 유용성은 LLM judge나 사람이 확인합니다. 기준선을 기록한 뒤 변경할 때마다 다시 실행하십시오.
+- Ollama의 prompt eval rate는 무엇입니까?
+- 품질 점수가 아니라 속도 값입니다. --verbose 옵션을 사용하면 Ollama가 prompt eval rate(입력 토큰 처리 속도)와 eval rate(출력 토큰 생성 속도)를 초당 토큰 수로 표시합니다. API는 그 기반이 되는 개수와 소요 시간을 반환합니다.
+- **여기서 다루는 어떤 법령도 특정 prompt 지표를 지정하지 않지만, 평가 기록에는 문서화와 개인정보 보호 의무가 적용될 수 있습니다.**\n\n- **한국:** 테스트 세트나 로그에 개인정보가 있으면 개인정보 보호법(PIPA)이 적용되며, 국외 API로의 이전도 확인해야 합니다.\n\n- **EU (AI Act):** 고위험 시스템의 테스트 및 문서화 의무는 2026년 AI 디지털 옴니버스에 따라 2027년 12월 2일(부속서 III 용도)과 2028년 8월 2일(규제 제품에 내장된 AI)부터 적용됩니다.\n\n- **미국 (
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — LLM judge의 자기 선호 편향
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — 임베딩 기반 채점
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — 임베딩 정가
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — eval rate의 바탕이 되는 토큰 수와 시간
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — 개정된 AI Act 적용일
+
+## 2026-12-13 (vs origin/main)
+- A 90% pass rate means 1 in 10 test cases failed
+- BLEU was published in 2002 as a metric for machine translation
+- Set semantic similarity thresholds from your own labeled examples
+- An LLM judge can score large test sets without manual review of every output
+- A drop of 5 points in pass rate is a practical starting threshold for alerts
+- The same test set can produce different scores on different models
+- Pass rate (correct outputs / total) is usually the most actionable metric for production prompts with structured outputs
+- Semantic similarity (cosine similarity of embeddings) usually outperforms BLEU for paraphrase and rewriting tasks
+- LLM-as-judge uses a strong model to score nuanced free-text outputs against a rubric
+- Think of them as unit tests for AI: you define what "correct" looks like, run the prompt on 20+ examples, and score the pass rate. A 95% score on 20 examples means one of them failed.
+- Output type drives metric choice. A common mistake is applying BLEU to non-translation tasks — it measures word overlap, not format compliance.
+- How Do You Score a Prompt\'s Quality?
+- **A prompt score is the share of test cases a prompt passes, or a weighted average of several such scores, measured on a fixed test set.** It describes how the prompt performs with one model on those inputs, not the quality of the text on its own.\n\nScore each check from 0 to 1, weight it by how co
+- Valid JSON, required fields, length limit
+- Answer matches the expected label or value
+- Compare with a labeled test set
+- Claims are supported by the supplied context
+- LLM judge that sees the context
+- Output answers the actual request
+- LLM judge or human review
+- Same input gives the same result again
+- Run each case several times
+- Report a score together with the model, the prompt version and the test set. Without those three it cannot be compared with another score.
+- What Is Pass Rate and Why Is It So Useful?
+- **Pass rate is the percentage of test inputs where the prompt output meets the defined success criteria — and it is usually the most actionable metric because it estimates how often similar inputs will fail in production.** A pass rate of 92% means 8% of your test cases failed. Expect a similar rate
+- A pass rate of 90% means 1 in 10 test cases failed. Set your regression threshold by the cost of a failure in production, not by what looks good on a dashboard.
+- **Semantic similarity measures how close two texts are in meaning by computing the cosine similarity of their embeddings.** It usually outperforms BLEU for paraphrase and rewriting tasks because it captures meaning rather than word choice.\n\nHow it works: embed the model output and the reference us
+- OpenAI\'s list price on December 13, 2026 is $0.02 per 1M input tokens for text-embedding-3-small and $0.13 for text-embedding-3-large. For code, test a code-specific embedding model.
+- **LLM-as-judge uses a capable model — typically GPT-6.2 Sol or Claude Opus 5.5 — to score outputs against a rubric.** This scales evaluation to thousands of test cases without human review and handles quality dimensions that binary metrics cannot capture: coherence, tone, completeness, and factual a
+- Large test sets without manual scoring
+- Same rubric for every case
+- Usually cheaper than human review at scale
+- **Track your primary metric per prompt version and alert when it drops more than 5 percentage points from the established baseline.** Run the same test set before and after every prompt change, model update, or temperature adjustment.\n\nWhen you implement [prompt audit and regression risk](/prompt-
+- Integrate Promptfoo with GitHub Actions to auto-fail PRs when pass rate drops below threshold. This helps keep prompt regressions out of production.
+- Run the metric automatically on every prompt change using Promptfoo or Braintrust.
+- [How to Test Prompts Across Models](/prompt-engineering/how-to-test-prompts-across-models) — Running the same test set on GPT, Claude, and Gemini
+- Pass rate is the percentage of test inputs where the output meets defined success criteria. It estimates how often similar inputs would fail in production and is usually the most actionable metric for structured output prompts.
+- BLEU is appropriate for translation and summarization tasks where output should match a reference text. It is misleading for JSON generation, instruction-following, and creative writing because it measures n-gram word overlap, not format compliance or semantic correctness. For example, a JSON extrac
+- LLM-as-judge uses a strong model such as GPT-6.2 Sol or Claude Opus 5.5 to score outputs against a rubric at scale. It handles quality dimensions that binary checks miss. The main risk is bias, for example a preference for its own writing, so compare a sample with human scores.
+- Do regulations require prompt evaluation metrics?
+- No law discussed here names a specific metric. The EU AI Act sets testing and documentation duties for high-risk systems, which apply from December 2, 2027 or August 2, 2028 depending on the system. Personal data in test sets falls under data protection law. This is not legal advice.
+- What should a small team measure first?
+- Start with a pass/fail check on 20 or more real inputs for your most-used prompt and record the baseline. Add a judge rubric only where pass or fail cannot express the quality you care about.
+- How do you score a prompt\'s quality?
+- Run the prompt on a fixed test set, score each case with code checks and, where needed, a judge rubric, then report the pass rate or a weighted average. Name the model, prompt version and test set next to the score, because the number only applies to that combination.
+- What is prompt evaluation and how do you test prompts with metrics and judges?
+- Prompt evaluation means running a prompt on a set of test inputs and measuring the outputs against criteria written in advance. Use code checks for anything with a clear rule, such as valid JSON, and an LLM judge or a human for tone and usefulness. Record a baseline, then re-run after every change.
+- What does prompt eval rate mean in Ollama?
+- It is a speed figure, not a quality score. With the --verbose flag, Ollama prints prompt eval rate (how fast input tokens were processed) and eval rate (how fast output tokens were generated) in tokens per second. The API returns the underlying counts and durations.
+- **No law covered here names a specific prompt metric, but documentation and data protection duties can apply to your evaluation records.**\n\n- **EU (AI Act):** Testing and documentation duties for high-risk systems apply from December 2, 2027 (Annex III uses) and August 2, 2028 (AI in regulated pro
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Self-preference bias in LLM judges
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Embedding-based scoring
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Embedding list prices
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Token counts and durations behind eval rates
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Revised AI Act dates
+- 90 % Pass Rate bedeutet: jeder zehnte Testfall ist durchgefallen
+- BLEU wurde 2002 als Metrik für maschinelle Übersetzung veröffentlicht
+- Schwellenwerte für semantische Ähnlichkeit aus eigenen gelabelten Beispielen ableiten
+- Ein LLM-Judge kann große Testsätze bewerten, ohne dass jede Ausgabe von Hand geprüft wird
+- 5 Punkte Rückgang in der Pass Rate sind ein praktikabler Startwert für Alarme
+- Derselbe Testsatz kann bei verschiedenen Modellen unterschiedliche Scores ergeben
+- Pass Rate: Eine Kernmetrik
+- Pass Rate (richtige Ausgaben / Gesamtzahl) ist meist die aussagekräftigste Metrik für Produktions-Prompts mit strukturierten Ausgaben
+- Semantische Ähnlichkeit (Cosinus-Ähnlichkeit von Embeddings) übertrifft BLEU meist bei Paraphrase- und Umschreibungsaufgaben
+- LLM-as-Judge nutzt ein starkes Modell, um nuancierte Freitextausgaben anhand eines Bewertungsschemas zu bewerten
+- Denken Sie an Unit-Tests für KI: Sie definieren, was „richtig“ ist, führen den Prompt auf 20+ Beispielen aus und bewerten die Pass Rate. 95 % bei 20 Beispielen heißt, dass eines durchgefallen ist.
+- Ein richtiges Label pro Eingabe.
+- Der Ausgabetyp bestimmt die Metrik-Wahl. Ein häufiger Fehler ist die Anwendung von BLEU auf nicht-Übersetzungs-Aufgaben — es misst Wort-Überlap, nicht Format-Einhaltung.
+- Wie bewertet man die Qualität eines Prompts mit einem Score?
+- **Ein Prompt-Score ist der Anteil bestandener Testfälle oder ein gewichteter Mittelwert mehrerer solcher Werte, gemessen auf einem festen Testsatz.** Er beschreibt, wie der Prompt mit einem bestimmten Modell auf diesen Eingaben abschneidet, nicht die Qualität des Textes allein.\n\nBewerten Sie jede 
+- Gültiges JSON, Pflichtfelder, Längengrenze
+- Prüfung per Code, bestanden oder nicht
+- Antwort trifft erwartetes Label oder Wert
+- Vergleich mit gelabeltem Testsatz
+- Aussagen sind durch den Kontext gedeckt
+- LLM-Judge mit Zugriff auf den Kontext
+- Ausgabe beantwortet die Anfrage
+- LLM-Judge oder menschliche Prüfung
+- Gleiche Eingabe, erneut gleiches Ergebnis
+- Jeden Fall mehrmals ausführen
+- Nennen Sie zu jedem Score das Modell, die Prompt-Version und den Testsatz. Ohne diese drei Angaben lässt er sich nicht mit einem anderen Score vergleichen.
+- Was ist Pass Rate und warum ist sie so nützlich?
+- **Pass Rate ist der Prozentsatz der Testeingaben, bei denen die Prompt-Ausgabe die definierten Erfolgskriterien erfüllt — und sie ist meist die aussagekräftigste Metrik, da sie die Fehlerquote bei ähnlichen Eingaben in der Produktion abschätzt.** Eine Pass Rate von 92 % bedeutet, dass 8 % Ihrer Test
+- Eine Pass Rate von 90 % bedeutet, dass jeder zehnte Testfall durchgefallen ist. Legen Sie den Regressions-Schwellenwert nach den Kosten eines Fehlers in der Produktion fest, nicht nach dem, was im Dashboard gut aussieht.
+- **Semantische Ähnlichkeit misst, wie nahe sich zwei Texte in der Bedeutung sind, durch Berechnung der Cosinus-Ähnlichkeit ihrer Embeddings.** Sie übertrifft BLEU meist für Paraphrase- und Umschreibungsaufgaben, da sie Bedeutung statt Wortauswahl erfasst.\n\nWie es funktioniert: Embedden Sie die Mode
+- Laut OpenAI-Preisliste am 13. Dezember 2026 kostet text-embedding-3-small 0,02 $ und text-embedding-3-large 0,13 $ je 1 Mio. Eingabe-Tokens. Für Code lohnt ein Test mit einem code-spezifischen Embedding-Modell.
+- **LLM-as-Judge nutzt ein leistungsstarkes Modell — typischerweise GPT-6.2 Sol oder Claude Opus 5.5 — zur Bewertung von Ausgaben gegen ein Bewertungsschema.** Dies skaliert die Evaluierung auf Tausende von Testfällen ohne menschliche Überprüfung und behandelt Qualitätsdimensionen, die binäre Metriken
+- Große Testsätze ohne Handbewertung
+- Gleiches Bewertungsschema für jeden Fall
+- Meist günstiger als Handprüfung bei großen Mengen
+- **Verfolgen Sie Ihre primäre Metrik pro Prompt-Version und alarmieren Sie, wenn sie mehr als 5 Prozentpunkte unter der etablierten Baseline fällt.** Führen Sie denselben Testsatz vor und nach jeder Prompt-Änderung, Model-Update oder Temperatur-Anpassung aus.\n\nWenn Sie [Prompt-Audit und Regressions
+- Integrieren Sie Promptfoo mit GitHub Actions, um PRs automatisch fehlschlagen zu lassen, wenn Pass Rate unter Schwellenwert fällt. So gelangen Prompt-Regressionen seltener in die Produktion.
+- Führen Sie die Metrik automatisch bei jeder Prompt-Änderung mit Promptfoo oder Braintrust aus.
+- [Prompts über Modelle hinweg testen](/de/prompt-engineering/how-to-test-prompts-across-models) — Denselben Testsatz auf GPT, Claude und Gemini ausführen
+- Pass Rate ist der Prozentsatz der Testeingaben, bei denen die Ausgabe die definierten Erfolgskriterien erfüllt. Sie schätzt, wie oft ähnliche Eingaben in der Produktion scheitern würden, und ist für strukturierte Ausgaben meist die nützlichste Metrik.
+- BLEU eignet sich für Übersetzungs- und Zusammenfassungsaufgaben, bei denen die Ausgabe stark mit einem Referenztext übereinstimmen sollte. Es ist irreführend für JSON-Generierung, Befolgung von Anweisungen und kreatives Schreiben, da es n-Gramm-Wort-Überlap misst, nicht Format-Einhaltung oder semant
+- LLM-as-Judge nutzt ein starkes Modell wie GPT-6.2 Sol oder Claude Opus 5.5, um Ausgaben in großer Zahl anhand eines Bewertungsschemas zu bewerten. So lassen sich Qualitätsaspekte erfassen, die binäre Prüfungen übersehen. Das Hauptrisiko ist Verzerrung, etwa eine Vorliebe für den eigenen Stil. Vergle
+- Nutzen Sie Test-Pass-Rate als Primärmetrik — generieren Sie Code, führen Sie Unit-Tests dagegen aus und berechnen Sie den Prozentsatz, der besteht. Dies ist zuverlässiger als BLEU oder semantische Ähnlichkeit, da Code funktionell korrekt mit völlig anderer Syntax sein kann. Ergänzen Sie mit Analyse-
+- Die DSGVO schreibt keine bestimmte Metrik vor. Enthalten Testsätze oder Protokolle personenbezogene Daten, gelten die üblichen Pflichten, gegebenenfalls auch eine Datenschutz-Folgenabschätzung nach Art. 35. Lokale Auswertung vermeidet die Übermittlung an einen API-Anbieter, macht die Verarbeitung ab
+- Beginnen Sie beim meistgenutzten Prompt mit einer Bestehen/Durchfallen-Prüfung auf 20 oder mehr echten Eingaben, etwa bei der Rechnungsextraktion, und halten Sie die Baseline fest. Ein Judge-Schema lohnt sich dort, wo sich Qualität nicht mit Bestehen oder Durchfallen ausdrücken lässt.
+- Wie bewertet man die Qualität eines Prompts?
+- Führen Sie den Prompt auf einem festen Testsatz aus, bewerten Sie jeden Fall mit Code-Prüfungen und bei Bedarf mit einem Judge-Schema und berichten Sie Pass Rate oder gewichteten Mittelwert. Nennen Sie Modell, Prompt-Version und Testsatz dazu, denn die Zahl gilt nur für diese Kombination.
+- Was ist Prompt-Evaluierung und wie testet man Prompts mit Metriken und Judges?
+- Prompt-Evaluierung bedeutet, einen Prompt auf Testeingaben auszuführen und die Ausgaben an vorab formulierten Kriterien zu messen. Nutzen Sie Code-Prüfungen für klare Regeln wie gültiges JSON und einen LLM-Judge oder Menschen für Ton und Nützlichkeit. Halten Sie eine Baseline fest und testen Sie nac
+- Was bedeutet prompt eval rate in Ollama?
+- Das ist ein Geschwindigkeitswert, keine Qualitätsbewertung. Mit dem Flag --verbose zeigt Ollama prompt eval rate (Verarbeitung der Eingabe-Tokens) und eval rate (Erzeugung der Ausgabe-Tokens) in Tokens pro Sekunde. Die API liefert die zugrunde liegenden Anzahlen und Zeiten.
+- **Keines der hier genannten Gesetze schreibt eine bestimmte Prompt-Metrik vor, doch Dokumentations- und Datenschutzpflichten können Ihre Evaluierungsunterlagen betreffen.**\n\n- **EU (AI Act):** Test- und Dokumentationspflichten für Hochrisiko-Systeme gelten nach dem Digital-Omnibus zur KI von 2026 
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Selbstbevorzugung bei LLM-Judges
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Embedding-basierte Bewertung
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Listenpreise für Embeddings
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Token-Zahlen und Zeiten hinter den Eval-Raten
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Geänderte Fristen des AI Act
+- Un pass rate del 90 % significa que falló 1 de cada 10 casos de prueba
+- BLEU se publicó en 2002 como métrica para la traducción automática
+- Fija los umbrales de similitud semántica con tus propios ejemplos etiquetados
+- Un juez LLM puede puntuar grandes conjuntos sin revisar a mano cada salida
+- Una caída de 5 puntos en el pass rate es un umbral inicial práctico para alertas
+- El mismo conjunto de prueba puede dar puntuaciones distintas según el modelo
+- Pass rate: una métrica clave
+- El pass rate (salidas correctas / total) suele ser la métrica más útil para los prompts de producción con salidas estructuradas
+- La similitud semántica (similitud coseno de embeddings) suele superar a BLEU para tareas de paráfrasis y reescritura
+- LLM-as-judge usa un modelo potente para puntuar con una rúbrica salidas de texto libre matizadas
+- Piénsalas como pruebas unitarias para IA: defines qué es "correcto", ejecutas el prompt en 20+ ejemplos y puntúas el pass rate. Un 95 % en 20 ejemplos significa que falló uno.
+- El tipo de salida guía la elección de la métrica. Un error común es aplicar BLEU a tareas que no son de traducción — mide la superposición de palabras, no el cumplimiento del formato.
+- ¿Cómo se puntúa la calidad de un prompt?
+- **La puntuación de un prompt es el porcentaje de casos de prueba que supera, o una media ponderada de varias puntuaciones así, medida sobre un conjunto de prueba fijo.** Describe cómo rinde el prompt con un modelo concreto en esas entradas, no la calidad del texto por sí solo.\n\nPuntúa cada comprob
+- JSON válido, campos obligatorios, longitud
+- Comprobación por código, sí o no
+- La respuesta coincide con la esperada
+- Comparar con un conjunto etiquetado
+- Las afirmaciones se apoyan en el contexto
+- Juez LLM que ve el contexto
+- La salida responde a la petición real
+- Juez LLM o revisión humana
+- La misma entrada da otra vez el mismo resultado
+- Ejecutar cada caso varias veces
+- Acompaña cada puntuación con el modelo, la versión del prompt y el conjunto de prueba. Sin esos tres datos no se puede comparar con otra.
+- ¿Qué es el pass rate y por qué es tan útil?
+- **El pass rate es el porcentaje de entradas de prueba donde la salida del prompt cumple los criterios de éxito definidos — y suele ser la métrica más útil porque estima la tasa de fallos con entradas parecidas en producción.** Un pass rate del 92 % significa que falló el 8 % de tus casos de prueba. 
+- Un pass rate del 90 % significa que falló 1 de cada 10 casos de prueba. Fija el umbral de regresión según el coste de un fallo en producción, no según lo que quede bien en un panel.
+- **La similitud semántica mide qué tan cercanos están dos textos en significado calculando la similitud coseno de sus embeddings.** Suele superar a BLEU para tareas de paráfrasis y reescritura porque captura el significado en lugar de la elección de palabras.\n\nCómo funciona: embed la salida del mod
+- El precio de lista de OpenAI el 13 de diciembre de 2026 es de 0,02 $ por 1M de tokens de entrada para text-embedding-3-small y 0,13 $ para text-embedding-3-large. Para código, prueba un modelo de embedding específico.
+- **LLM-as-judge usa un modelo capaz — típicamente GPT-6.2 Sol o Claude Opus 5.5 — para puntuar las salidas contra una rúbrica.** Esto escala la evaluación a miles de casos de prueba sin revisión humana y maneja dimensiones de calidad que las métricas binarias no pueden capturar: coherencia, tono, com
+- Conjuntos grandes sin puntuar a mano
+- La misma rúbrica en cada caso
+- Suele ser más barato que revisar a mano
+- **Rastrea tu métrica principal por versión de prompt y alerta cuando caiga más de 5 puntos porcentuales desde la línea base establecida.** Ejecuta el mismo conjunto de prueba antes y después de cada cambio de prompt, actualización del modelo o ajuste de temperature.\n\nSigue este workflow:\n\n1. Reg
+- Integra Promptfoo con GitHub Actions para fallar automáticamente los PRs cuando el pass rate caiga por debajo del umbral. Esto ayuda a evitar que las regresiones de prompts lleguen a producción.
+- Ejecuta la métrica automáticamente en cada cambio de prompt usando Promptfoo o Braintrust.
+- [Prueba prompts entre modelos](/es/prompt-engineering/how-to-test-prompts-across-models) — Ejecuta el mismo conjunto de prueba en GPT, Claude y Gemini
+- El pass rate es el porcentaje de entradas de prueba en las que la salida cumple los criterios de éxito definidos. Estima con qué frecuencia fallarían entradas parecidas en producción y suele ser la métrica más útil para prompts de salida estructurada.
+- LLM-as-judge usa un modelo potente, como GPT-6.2 Sol o Claude Opus 5.5, para puntuar salidas con una rúbrica a escala. Cubre aspectos de calidad que las comprobaciones binarias no ven. El principal riesgo es el sesgo, por ejemplo la preferencia por su propio estilo, así que compara una muestra con p
+- Ninguna de las normas tratadas aquí impone una métrica concreta. El AI Act fija obligaciones de pruebas y documentación para sistemas de alto riesgo, aplicables desde el 2 de diciembre de 2027 o el 2 de agosto de 2028 según el sistema. Los datos personales en los conjuntos de prueba quedan sujetos a
+- Empieza con una comprobación de aprobado o suspenso sobre 20 o más entradas reales de tu prompt más usado, por ejemplo la extracción de facturas, y registra la línea base. Añade una rúbrica de juez solo donde aprobar o suspender no refleje la calidad que te importa.
+- ¿Cómo se puntúa la calidad de un prompt?
+- Ejecuta el prompt sobre un conjunto de prueba fijo, puntúa cada caso con comprobaciones de código y, si hace falta, con una rúbrica de juez, y presenta el pass rate o una media ponderada. Indica el modelo, la versión del prompt y el conjunto, porque la cifra solo vale para esa combinación.
+- ¿Qué es la evaluación de prompts y cómo se prueban con métricas y jueces?
+- Evaluar un prompt consiste en ejecutarlo sobre entradas de prueba y medir las salidas con criterios escritos de antemano. Usa comprobaciones de código para reglas claras, como un JSON válido, y un juez LLM o una persona para el tono y la utilidad. Registra una línea base y repite la prueba tras cada
+- ¿Qué significa prompt eval rate en Ollama?
+- Es una cifra de velocidad, no de calidad. Con la opción --verbose, Ollama muestra prompt eval rate (rapidez al procesar los tokens de entrada) y eval rate (rapidez al generar los de salida) en tokens por segundo. La API devuelve los recuentos y tiempos subyacentes.
+- **Ninguna de las normas citadas aquí impone una métrica de prompt concreta, pero las obligaciones de documentación y protección de datos pueden afectar a tus registros de evaluación.**\n\n- **UE (AI Act):** Las obligaciones de pruebas y documentación para sistemas de alto riesgo se aplican desde el 
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Sesgo de autopreferencia en jueces LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Puntuación basada en embeddings
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Precios de lista de embeddings
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Recuentos y tiempos detrás de las tasas
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Nuevas fechas del AI Act
+- تعلّم أي مقاييس تقييم تناسب مخرجاتك: ⁨Pass Rate⁩ لـ⁨JSON⁩ و⁨BLEU⁩ للترجمة و⁨LLM-as-judge⁩ للنص الحر.
+- pass rate بنسبة 90% يعني فشل حالة اختبار من كل 10
+- نُشر BLEU عام 2002 بوصفه مقياسًا للترجمة الآلية
+- حدّد عتبات التشابه الدلالي من أمثلتك الموسومة
+- يستطيع حَكَم LLM تقييم مجموعات كبيرة دون مراجعة كل مخرج يدويًا
+- انخفاض 5 نقاط في pass rate عتبة عملية مبدئية للتنبيه
+- قد تعطي مجموعة الاختبار نفسها درجات مختلفة باختلاف النموذج
+- pass rate (المخرجات الصحيحة / الإجمالي) هو عادةً المقياس الأكثر فائدة لبرومبتات الإنتاج ذات المخرجات المنظمة
+- التشابه الدلالي (تشابه جيب التمام للـembeddings) يتفوق عادةً على BLEU في مهام الصياغة وإعادة الكتابة
+- LLM-as-judge يستخدم نموذجًا قويًا لتقييم مخرجات النص الحر الدقيقة وفق معايير مكتوبة
+- اعتبرها اختبارات وحدة للذكاء الاصطناعي: تحدد معنى «الصحيح»، وتشغّل البرومبت على 20 مثالًا أو أكثر، وتحسب pass rate. ونسبة 95% على 20 مثالًا تعني فشل مثال واحد.
+- نوع المخرجات يوجّه اختيار المقياس. من الأخطاء الشائعة تطبيق BLEU على مهام لا تخص الترجمة — يقيس تداخل الكلمات لا امتثال التنسيق.
+- كيف تمنح جودة البرومبت درجة؟
+- **درجة البرومبت هي نسبة حالات الاختبار الناجحة، أو متوسط مرجّح لعدة درجات من هذا النوع، مقيسة على مجموعة اختبار ثابتة.** وهي تصف أداء البرومبت مع نموذج معيّن على تلك المدخلات، لا جودة النص وحده.\n\nقيّم كل فحص من 0 إلى 1، وأعطه وزنًا بحسب كلفة الفشل، ثم اجمع القيم المرجّحة. بأوزان توضيحية: التنسيق 0
+- صلاحية JSON والحقول المطلوبة والطول
+- مطابقة الإجابة للقيمة المتوقعة
+- المقارنة بمجموعة اختبار موسومة
+- استناد الادعاءات إلى السياق المعطى
+- حَكَم LLM يطّلع على السياق
+- استجابة المخرج للطلب الفعلي
+- حَكَم LLM أو مراجعة بشرية
+- تكرار النتيجة للمدخل نفسه
+- اذكر مع كل درجة النموذج وإصدار البرومبت ومجموعة الاختبار. من دون هذه العناصر الثلاثة لا يمكن مقارنتها بدرجة أخرى.
+- ما هو pass rate ولماذا هو مفيد إلى هذا الحد؟
+- **pass rate هو النسبة المئوية لمدخلات الاختبار حيث تفي مخرجات البرومبت بمعايير النجاح المحددة — وهو عادةً المقياس الأكثر فائدة لأنه يقدّر معدل الفشل مع المدخلات المشابهة في الإنتاج.** نسبة نجاح 92% تعني أن 8% من حالات اختبارك فشلت. ولا تتوقع نسبة مماثلة في الإنتاج إلا إذا كانت مجموعة الاختبار تشبه ا
+- pass rate بنسبة 90% يعني أن حالة اختبار من كل 10 فشلت. حدّد عتبة الانحدار بحسب كلفة الفشل في الإنتاج، لا بحسب ما يبدو جيدًا في لوحة المتابعة.
+- **التشابه الدلالي يقيس مدى قرب نصّين في المعنى بحساب تشابه جيب التمام لـembeddings الخاصة بهما.** يتفوق عادةً على BLEU في مهام الصياغة وإعادة الكتابة لأنه يلتقط المعنى لا اختيار الكلمات.\n\nكيف يعمل: ضمّن مخرجات النموذج والمرجع باستخدام text-embedding-3-small من OpenAI أو نموذج embedding محلي، ثم اح
+- سعر القائمة لدى OpenAI في 13 ديسمبر 2026 هو 0.02 $ لكل مليون رمز إدخال لنموذج text-embedding-3-small و0.13 $ لنموذج text-embedding-3-large. وللشيفرة جرّب نموذج تضمين مخصصًا للكود.
+- **LLM-as-judge يستخدم نموذجًا قادرًا — عادةً GPT-6.2 Sol أو Claude Opus 5.5 — لتقييم المخرجات مقابل رابطة.** هذا يُوسّع التقييم إلى آلاف حالات الاختبار دون مراجعة بشرية ويتعامل مع أبعاد الجودة التي لا تستطيع المقاييس الثنائية التقاطها: الاتساق والنبرة والاكتمال والدقة الواقعية.\n\nقبل الاعتماد على ا
+- مجموعات كبيرة دون تقييم يدوي
+- أرخص عادةً من المراجعة البشرية على نطاق واسع
+- **تتبّع مقياسك الرئيسي حسب إصدار البرومبت وأطلق تنبيهًا حين ينخفض أكثر من 5 نقاط مئوية عن خط الأساس المعتمد.** شغّل نفس مجموعة الاختبار قبل وبعد كل تغيير في البرومبت أو تحديث للنموذج أو تعديل في درجة الحرارة.\n\nاتبع هذا سير العمل:\n\n1. سجّل درجة المقياس الحالية كخط أساسي (مثلًا pass rate = 91%)\n2
+- ادمج Promptfoo مع GitHub Actions لإيقاف PRs تلقائيًا حين ينخفض pass rate عن العتبة. هذا يساعد على منع انحدارات البرومبتات من الوصول إلى الإنتاج.
+- شغّل المقياس تلقائيًا عند كل تغيير في البرومبت باستخدام Promptfoo أو Braintrust.
+- [اختبر البرومبتات عبر النماذج](/ar/prompt-engineering/how-to-test-prompts-across-models) — شغّل نفس مجموعة الاختبار على GPT وClaude وGemini
+- pass rate هو النسبة المئوية لمدخلات الاختبار التي تفي مخرجاتها بمعايير النجاح المحددة. وهو يقدّر مدى تكرار فشل المدخلات المشابهة في الإنتاج، وعادةً ما يكون المقياس الأكثر فائدة للمخرجات المنظمة.
+- LLM-as-judge يستخدم نموذجًا قويًا مثل GPT-6.2 Sol أو Claude Opus 5.5 لتقييم المخرجات وفق معايير مكتوبة على نطاق واسع، فيغطي جوانب تفوت الفحوص الثنائية. الخطر الرئيسي هو التحيّز، مثل تفضيله لأسلوبه الخاص، لذا قارن عيّنة بتقييم بشري.
+- لا يحدد أي من القوانين المذكورة مقياسًا بعينه. يفرض قانون الذكاء الاصطناعي الأوروبي التزامات اختبار وتوثيق على الأنظمة عالية المخاطر تسري من 2 ديسمبر 2027 أو 2 أغسطس 2028 بحسب النظام، وتخضع البيانات الشخصية في الاختبارات لقوانين حماية البيانات. هذه ليست استشارة قانونية.
+- ابدأ بفحص نجاح أو فشل على 20 مدخلًا حقيقيًا أو أكثر للبرومبت الأكثر استخدامًا، وسجّل الخط الأساسي. وأضف معايير للحَكَم فقط حيث لا يعبّر النجاح أو الفشل عن الجودة المطلوبة.
+- كيف تمنح جودة البرومبت درجة؟
+- شغّل البرومبت على مجموعة اختبار ثابتة، وقيّم كل حالة بفحوص برمجية ومعايير للحَكَم عند الحاجة، ثم اعرض pass rate أو متوسطًا مرجّحًا. واذكر النموذج وإصدار البرومبت ومجموعة الاختبار، فالرقم لا يصدق إلا على هذا المزيج.
+- ما هو تقييم البرومبت وكيف تختبره بالمقاييس والحكّام؟
+- تقييم البرومبت هو تشغيله على مدخلات اختبار وقياس المخرجات وفق معايير مكتوبة مسبقًا. استخدم الفحوص البرمجية للقواعد الواضحة مثل صلاحية JSON، وحَكَم LLM أو إنسانًا للنبرة والفائدة. سجّل خطًا أساسيًا ثم أعد التشغيل بعد كل تغيير.
+- ماذا يعني prompt eval rate في Ollama؟
+- إنه رقم للسرعة لا للجودة. عند استخدام الخيار --verbose يعرض Ollama قيمة prompt eval rate (سرعة معالجة رموز الإدخال) وeval rate (سرعة توليد رموز الإخراج) بالرموز في الثانية. وتعيد الواجهة البرمجية الأعداد والمدد الأساسية.
+- **لا يحدد أي من القوانين المذكورة هنا مقياسًا بعينه للبرومبت، لكن التزامات التوثيق وحماية البيانات قد تشمل سجلات التقييم لديك.**\n\n- **دول الخليج:** إذا تضمنت مجموعات الاختبار بيانات شخصية فراجع قانون حماية البيانات المعمول به، مثل نظام PDPL السعودي.\n\n- **الاتحاد الأوروبي (قانون الذكاء الاصطناعي)
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — تحيّز التفضيل الذاتي لدى حكّام LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — التقييم المعتمد على التضمينات
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — أسعار التضمين المعلنة
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — أعداد الرموز والمدد خلف معدلات eval
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — التواريخ المعدّلة لقانون الذكاء الاصطناعي
+- Pass rate de 90% significa que 1 em cada 10 casos de teste falhou
+- O BLEU foi publicado em 2002 como métrica de tradução automática
+- Defina limiares de similaridade semântica com seus próprios exemplos rotulados
+- Um juiz LLM pontua grandes conjuntos sem revisão manual de cada saída
+- Queda de 5 pontos no pass rate é um limiar inicial prático para alertas
+- O mesmo conjunto de teste pode gerar notas diferentes em modelos diferentes
+- Pass rate: uma métrica central
+- O pass rate (saídas corretas / total) costuma ser a métrica mais útil para prompts de produção com saídas estruturadas
+- A similaridade semântica (similaridade cosseno de embeddings) costuma superar o BLEU para tarefas de paráfrase e reescrita
+- LLM-as-judge usa um modelo forte para pontuar com rubrica saídas de texto livre matizadas
+- Pense nelas como testes unitários para IA: você define o que é "correto", executa o prompt em 20+ exemplos e mede o pass rate. 95% em 20 exemplos significa que um falhou.
+- O tipo de saída orienta a escolha da métrica. Um erro comum é aplicar BLEU a tarefas que não são de tradução — ele mede sobreposição de palavras, não conformidade de formato.
+- Como pontuar a qualidade de um prompt?
+- **A pontuação de um prompt é a parcela de casos de teste aprovados, ou uma média ponderada de várias pontuações assim, medida em um conjunto de teste fixo.** Ela descreve como o prompt se comporta com um modelo específico nessas entradas, não a qualidade do texto sozinho.\n\nDê a cada verificação um
+- JSON válido, campos obrigatórios, tamanho
+- Verificação por código, sim ou não
+- A resposta bate com o valor esperado
+- Comparar com conjunto rotulado
+- As afirmações se apoiam no contexto
+- Juiz LLM com acesso ao contexto
+- A saída atende ao pedido real
+- Juiz LLM ou revisão humana
+- A mesma entrada dá o mesmo resultado
+- Executar cada caso várias vezes
+- Informe junto com cada pontuação o modelo, a versão do prompt e o conjunto de teste. Sem esses três dados, ela não pode ser comparada com outra.
+- O que é o pass rate e por que é tão útil?
+- **O pass rate é a porcentagem de entradas de teste onde a saída do prompt atende aos critérios de sucesso definidos — e costuma ser a métrica mais útil porque estima a taxa de falhas com entradas parecidas em produção.** Um pass rate de 92% significa que 8% dos seus casos de teste falharam. Só esper
+- Um pass rate de 90% significa que 1 em cada 10 casos de teste falhou. Defina o limiar de regressão pelo custo de uma falha em produção, não pelo que fica bonito no painel.
+- **A similaridade semântica mede quão próximos dois textos estão em significado calculando a similaridade cosseno de seus embeddings.** Costuma superar o BLEU para tarefas de paráfrase e reescrita porque captura o significado em vez da escolha de palavras.\n\nComo funciona: embed a saída do modelo e 
+- O preço de tabela da OpenAI em 13 de dezembro de 2026 é US$ 0,02 por 1M de tokens de entrada para o text-embedding-3-small e US$ 0,13 para o text-embedding-3-large. Para código, teste um modelo de embedding específico.
+- **LLM-as-judge usa um modelo capaz — tipicamente GPT-6.2 Sol ou Claude Opus 5.5 — para pontuar saídas contra uma rubrica.** Isso escala a avaliação para milhares de casos de teste sem revisão humana e lida com dimensões de qualidade que métricas binárias não conseguem capturar: coerência, tom, compl
+- Conjuntos grandes sem nota manual
+- A mesma rubrica em todos os casos
+- Em geral mais barato que revisão humana
+- **Rastreie sua métrica principal por versão de prompt e alerte quando cair mais de 5 pontos percentuais desde a linha de base estabelecida.** Execute o mesmo conjunto de teste antes e depois de cada alteração de prompt, atualização de modelo ou ajuste de temperature.\n\nSiga este fluxo de trabalho:\
+- Integre Promptfoo com GitHub Actions para reprovar automaticamente PRs quando o pass rate cair abaixo do limiar. Isso ajuda a evitar que regressões de prompts cheguem à produção.
+- Execute a métrica automaticamente em cada alteração de prompt usando Promptfoo ou Braintrust.
+- [Teste prompts entre modelos](/pt/prompt-engineering/how-to-test-prompts-across-models) — Execute o mesmo conjunto de teste no GPT, Claude e Gemini
+- O pass rate é a porcentagem de entradas de teste em que a saída atende aos critérios de sucesso definidos. Ele estima com que frequência entradas parecidas falhariam em produção e costuma ser a métrica mais útil para prompts de saída estruturada.
+- LLM-as-judge usa um modelo forte, como GPT-6.2 Sol ou Claude Opus 5.5, para pontuar saídas com uma rubrica em escala. Cobre aspectos que verificações binárias não captam. O principal risco é o viés, como a preferência pelo próprio estilo, então compare uma amostra com notas humanas.
+- A LGPD não exige uma métrica específica. Se houver dados pessoais nos conjuntos de teste ou logs, valem as obrigações usuais, como base legal, minimização e cuidado com transferências para provedores de API. Rodar a avaliação localmente evita esse envio, mas não garante conformidade por si só. Não é
+- Comece com uma verificação de aprovado ou reprovado em 20 ou mais entradas reais do prompt mais usado, por exemplo na extração de notas fiscais, e registre a linha de base. Adicione uma rubrica de juiz só onde aprovado ou reprovado não expressa a qualidade que importa.
+- Como pontuar a qualidade de um prompt?
+- Execute o prompt em um conjunto de teste fixo, pontue cada caso com verificações por código e, se preciso, uma rubrica de juiz, e informe o pass rate ou uma média ponderada. Indique o modelo, a versão do prompt e o conjunto, pois o número só vale para essa combinação.
+- O que é avaliação de prompts e como testar com métricas e juízes?
+- Avaliar um prompt é executá-lo em entradas de teste e medir as saídas com critérios escritos antes. Use verificações por código para regras claras, como JSON válido, e um juiz LLM ou uma pessoa para tom e utilidade. Registre uma linha de base e rode de novo após cada mudança.
+- O que significa prompt eval rate no Ollama?
+- É um número de velocidade, não de qualidade. Com a opção --verbose, o Ollama mostra prompt eval rate (rapidez no processamento dos tokens de entrada) e eval rate (rapidez na geração dos tokens de saída), em tokens por segundo. A API devolve as contagens e durações.
+- **Nenhuma das normas citadas aqui exige uma métrica de prompt específica, mas deveres de documentação e proteção de dados podem alcançar seus registros de avaliação.**\n\n- **Brasil (LGPD/ANPD):** Se os conjuntos de teste ou os logs tiverem dados pessoais, a LGPD se aplica, inclusive à transferência
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Viés de autopreferência em juízes LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Pontuação baseada em embeddings
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Preços de tabela de embeddings
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — Contagens e durações por trás das taxas
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Novas datas do AI Act
+- Un taux de réussite de 90 % signifie qu\'un cas de test sur dix a échoué
+- BLEU a été publié en 2002 comme métrique de traduction automatique
+- Fixez les seuils de similarité sémantique avec vos propres exemples annotés
+- Un juge LLM peut noter de grands jeux de test sans relecture de chaque sortie
+- Une baisse de 5 points est un seuil d\'alerte de départ pratique
+- Un même jeu de test peut donner des scores différents selon le modèle
+- Taux de réussite : une métrique clé
+- Taux de réussite est généralement la métrique la plus utile pour les prompts de production à sorties structurées
+- Similarité sémantique surpasse généralement BLEU pour paraphrases et reformulations
+- LLM-as-Judge utilise un modèle performant pour noter selon une rubrique les sorties libres nuancées
+- Voyez-les comme des tests unitaires pour l\'IA : vous définissez ce que « correct » signifie, exécutez le prompt sur 20 exemples ou plus et mesurez le taux de réussite. 95 % sur 20 exemples signifie qu\'un seul a échoué.
+- Le type de sortie détermine le choix. Une erreur courante : appliquer BLEU sur non-traduction — il mesure le chevauchement de mots, pas la conformité de format.
+- Comment noter la qualité d\'un prompt ?
+- **Le score d\'un prompt est la part des cas de test réussis, ou une moyenne pondérée de plusieurs scores de ce type, mesurée sur un jeu de test fixe.** Il décrit le comportement du prompt avec un modèle donné sur ces entrées, et non la qualité du texte seul.\n\nNotez chaque contrôle de 0 à 1, pondér
+- JSON valide, champs requis, longueur
+- Contrôle par code, réussi ou non
+- La réponse correspond à la valeur attendue
+- Comparer à un jeu de test annoté
+- Les affirmations sont étayées par le contexte
+- Juge LLM ayant accès au contexte
+- La sortie répond à la demande réelle
+- Juge LLM ou relecture humaine
+- La même entrée redonne le même résultat
+- Exécuter chaque cas plusieurs fois
+- Indiquez avec chaque score le modèle, la version du prompt et le jeu de test. Sans ces trois éléments, il n\'est comparable à aucun autre.
+- **Le taux de réussite est le pourcentage d\'entrées de test où la sortie rencontre les critères de succès — et c\'est généralement la métrique la plus utile car elle estime le taux d\'erreur sur des entrées similaires en production.** Un taux de réussite de 92 % signifie que 8 % de vos cas de test o
+- Un taux de 90 % signifie qu\'un cas de test sur dix a échoué. Fixez le seuil de régression selon le coût d\'un échec en production, pas selon ce qui fait bonne figure sur un tableau de bord.
+- **La similarité sémantique mesure la proximité du sens entre deux textes en calculant la similarité cosinus de leurs embeddings.** Elle surpasse généralement BLEU pour les paraphrases et reformulations car elle capture le sens plutôt que le choix de mots.\n\nComment ça marche : Embeddez la sortie mo
+- Au tarif public d\'OpenAI le 13 décembre 2026, text-embedding-3-small coûte 0,02 $ et text-embedding-3-large 0,13 $ par million de tokens en entrée. Pour du code, testez un modèle d\'embedding spécialisé.
+- **LLM-as-Judge utilise un modèle capable — généralement GPT-6.2 Sol ou Claude Opus 5.5 — pour noter les sorties selon une rubrique.** Cela scale l\'évaluation à des milliers de cas sans examen humain et gère les dimensions de qualité que les métriques binaires manquent : cohérence, ton, complétude, 
+- Grands jeux de test sans notation manuelle
+- Même rubrique pour chaque cas
+- Souvent moins cher que la révision humaine
+- **Suivez votre métrique primaire par version et alertez si elle baisse de plus de 5 points de la baseline établie.** Exécutez le même ensemble de test avant et après chaque changement de prompt, mise à jour de modèle ou ajustement de température.\n\nQuand vous implémentez [l\'audit de prompts et la 
+- Intégrez Promptfoo avec GitHub Actions pour échouer automatiquement les PRs si le taux baisse. Cela aide à éviter les régressions en production.
+- Exécutez les métriques automatiquement sur chaque changement avec Promptfoo ou Braintrust.
+- [Tester les prompts sur plusieurs modèles](/fr/prompt-engineering/how-to-test-prompts-across-models) — Exécuter le même ensemble sur GPT, Claude et Gemini
+- Le taux de réussite est le pourcentage d\'entrées de test dont la sortie respecte les critères définis. Il estime à quelle fréquence des entrées similaires échoueraient en production et constitue en général la métrique la plus utile pour les sorties structurées.
+- BLEU convient pour traduction et résumé où la sortie doit correspondre à une référence. Il est trompeur pour JSON, instructions et créatif car il mesure le chevauchement de mots, pas la correction sémantique. Un prompt correct avec formulation différente peut obtenir un score faible malgré la foncti
+- LLM-as-Judge confie à un modèle performant, comme GPT-6.2 Sol ou Claude Opus 5.5, la notation de sorties selon une rubrique, à grande échelle. Il couvre des aspects que les contrôles binaires manquent. Le principal risque est le biais, par exemple une préférence pour son propre style : comparez un é
+- Le RGPD n\'impose aucune métrique précise. Si les jeux de test ou les journaux contiennent des données personnelles, les obligations habituelles s\'appliquent, y compris le cas échéant une analyse d\'impact (article 35). Une évaluation en local évite l\'envoi à un fournisseur d\'API, sans rendre le 
+- Quels sont les points d\'attention en France ?
+- La CNIL publie des recommandations sur l\'IA et les données personnelles, à consulter si vos jeux de test en contiennent. Évaluez les prompts français sur des textes français et établissez une référence distincte, car les scores obtenus sur du contenu anglais ne se transposent pas.
+- Comment noter la qualité d\'un prompt ?
+- Exécutez le prompt sur un jeu de test fixe, notez chaque cas avec des contrôles par code et, si nécessaire, une rubrique de juge, puis donnez le taux de réussite ou une moyenne pondérée. Précisez le modèle, la version du prompt et le jeu de test, car le chiffre ne vaut que pour cette combinaison.
+- Qu\'est-ce que l\'évaluation de prompts et comment tester avec des métriques et des juges ?
+- Évaluer un prompt consiste à l\'exécuter sur des entrées de test et à mesurer les sorties avec des critères écrits à l\'avance. Utilisez des contrôles par code pour les règles nettes, comme un JSON valide, et un juge LLM ou un humain pour le ton et l\'utilité. Enregistrez une référence, puis relance
+- Que signifie prompt eval rate dans Ollama ?
+- C\'est une mesure de vitesse, pas de qualité. Avec l\'option --verbose, Ollama affiche prompt eval rate (vitesse de traitement des tokens d\'entrée) et eval rate (vitesse de génération des tokens de sortie), en tokens par seconde. L\'API renvoie les nombres et durées correspondants.
+- **Aucun des textes cités ici n\'impose une métrique de prompt précise, mais des obligations de documentation et de protection des données peuvent viser vos dossiers d\'évaluation.**\n\n- **UE (AI Act) :** Les obligations de test et de documentation des systèmes à haut risque s\'appliquent à partir d
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — Biais d\'autopréférence des juges LLM
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — Notation par embeddings
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — Tarifs des embeddings
+- [Ollama API : Usage](https://docs.ollama.com/api/usage) — Nombres de tokens et durées derrière les taux
+- [White & Case : EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — Nouvelles échéances de l\'AI Act
+- 合格率90%はテストケース10件に1件の失敗を意味する
+- BLEUは2002年に機械翻訳の指標として発表された
+- 意味的類似度の閾値は自分でラベル付けした例から決める
+- LLM judgeは全出力を人が読まなくても大量のテストを採点できる
+- 同じテストセットでもモデルによってスコアが変わることがある
+- 合格率は、構造化出力を持つ本番プロンプトでは通常もっとも実用的な指標です
+- 意味的類似度は言い換えと言い直しタスクでは通常BLEUを上回ります
+- LLM-as-Judgeは高性能なモデルを使い、ルーブリックに沿って微妙な自由記述を採点します
+- AIのユニットテストだと考えてください。「正しい」の定義を決め、20件以上の例でプロンプトを実行して合格率を測ります。20件で95%なら、失敗は1件です。
+- 出力タイプが選択を駆動します。よくある誤りは非翻訳タスクにBLEUを適用することです—単語重複を測定し、形式遵守ではなく。
+- **プロンプトのスコアとは、固定したテストセットで合格したケースの割合、またはそうした複数の値の加重平均です。** 文章そのものの良し悪しではなく、特定のモデルとその入力でプロンプトがどう振る舞うかを表します。\n\n各チェックを0～1で採点し、失敗の損失の大きさに応じて重みを付けて合計します。重みの例：形式0.95 × 0.5 + 正確性0.80 × 0.3 + トーン0.90 × 0.2 = 0.895で、100点満点で約90点です。\n\n必須条件は平均に含めないでください。不正なJSONや機密情報の漏えいは、他の点数にかかわらず不合格にします。
+- スコアには必ずモデル、プロンプトのバージョン、テストセットを添えてください。この3つがないと他のスコアと比較できません。
+- **合格率は、定義された成功基準を満たすテスト入力の割合です。通常もっとも実用的な指標です。似た入力の本番での失敗率の目安になるからです。** 92%の合格率はテストケースの8%が失敗したことを意味します。本番で同程度の割合になると見込めるのは、テストセットが実際の入力に似ている場合だけです。\n\n合格率 = 合格出力 / テストケース総数\n\n構造化出力の場合、テスト前に「合格」を正確に定義してください：有効なJSON、必須フィールド存在、列挙値内の値、指定限度以下の長さ。分類の場合、「合格」は正しいラベルが返されたことを意味します。\n\nプロンプトバージョンごとに合格率を追跡します。
+- 合格率90%はテストケース10件に1件が失敗したという意味です。ダッシュボードの見栄えではなく、本番で失敗した場合の損失に応じて回帰の閾値を決めてください。
+- **意味的類似度は、埋め込みのコサイン類似度を計算することで、2つのテキストの意味がどの程度近いかを測定します。** 言葉の選択ではなく意味を捉えるため、言い換え・言い直しタスクでは通常BLEUを上回ります。\n\nどこでも通用する合格ラインはありません。値は埋め込みモデルと文章の種類に左右されるため、許容・不許容のラベルを付けた例から閾値を決めてください。BERTScoreは文脈を考慮したトークン埋め込みを比較する関連手法です。\n\n制限事項：意味的類似度は事実正確性をチェックしません、形式違反を検出しません、期待する回答に意味的に類似したハルシネーション内容を高く評点する可能性があります
+- 2026年12月13日時点のOpenAIの公開価格は、入力100万トークンあたりtext-embedding-3-smallが$0.02、text-embedding-3-largeが$0.13です。コードにはコード向け埋め込みモデルも試してください。
+- **LLM-as-JudgeはGPT-6.2 SolやClaude Opus 5.5などの高性能モデルを使用してルーブリックに基づいて出力を評点します。** これにより評価が数千のテストケースに拡張可能になり、人間の審査なしで、二値指標では捉えられない品質次元を扱います。一貫性、トーン、完全性、事実的正確性。\n\nJudgeアプローチには以下が必要です ：\n\n1. 詳細なルーブリック（次元ごとに評点基準）\n2. 構造化出力形式（例：スコア + 正当性を含むJSON）\n3. [複数モデル間でプロンプトをテストする](/ja/prompt-engineering/how-to-test-
+- **プロンプトバージョンごとに主要指標を追跡し、確立されたベースラインから5ポイント以上低下したらアラートを出します。** プロンプト変更、モデル更新、温度調整のたびに変更前後で同じテストセットを実行します。\n\n[プロンプト監査と回帰リスク](/ja/prompt-engineering/prompt-audit-and-regression-risk)検出を実装するとき、このワークフローに従ってください ：\n\n1. 現在の指標スコアをベースラインとして記録（例：合格率 = 91%）\n2. プロンプト変更を実施\n3. 完全なテストセットを再実行\n4. 新しいスコアをベースラインと
+- PromptfooをGitHub Actionsと統合して、合格率が閾値を下回ったときPRを自動的に失敗させてください。これはプロンプト回帰が本番環境に到達するのを防ぐのに役立ちます。
+- PromptfooまたはBraintrustを使用して毎回のプロンプト変更で指標を自動実行。
+- [複数モデル間でプロンプトをテストする](/ja/prompt-engineering/how-to-test-prompts-across-models) — GPT、Claude、Geminiで同じテストセットを実行
+- 合格率は、定義した成功基準を満たしたテスト入力の割合です。似た入力が本番で失敗する頻度の目安になり、構造化出力のプロンプトでは通常もっとも使いやすい指標です。
+- 翻訳・要約で参照テキストと出力が密接に一致すべき場合に使います。JSON、命令遵守、創作には誤解を招きます。n-gram単語重複を測定し、形式遵守や意味的正確性ではないからです。例：正しい構造を返すが異なるフレーズのJSON抽出プロンプトは、機能的に正確でもBLEUが低くなることがあります。
+- LLM-as-Judgeは、GPT-6.2 SolやClaude Opus 5.5のような高性能モデルにルーブリックで出力を大量に採点させる方法です。二値チェックでは見えない品質を扱えます。主なリスクは自分の文体を好むなどの偏りなので、一部を人の採点と比較してください。
+- テストセットやログに個人情報が含まれる場合は、個人情報保護法に基づく利用目的や第三者提供の確認が必要です。ローカルで評価すればAPI事業者への送信は避けられますが、それだけで法令を満たすわけではありません。法的助言ではないため、必要に応じて専門家に確認してください。
+- 国や業種、データの種類ごとに越境移転の規則が異なります。評価ログを国外のクラウドに送る前に適用される規則を確認し、必要ならデータの匿名化やローカル評価を検討してください。
+- 固定したテストセットでプロンプトを実行し、コードによる確認と必要に応じたjudgeのルーブリックで各ケースを採点して、合格率か加重平均を示します。数値はその組み合わせにしか当てはまらないため、モデル、プロンプトのバージョン、テストセットも併記します。
+- プロンプト評価とは何で、指標とjudgeでどうテストしますか？
+- プロンプト評価とは、テスト入力でプロンプトを実行し、事前に決めた基準で出力を測ることです。有効なJSONのような明確な規則はコードで、トーンや有用性はLLM judgeか人が確認します。ベースラインを記録し、変更のたびに再実行してください。
+- Ollamaのprompt eval rateとは何ですか？
+- 品質ではなく速度の値です。--verboseを付けると、Ollamaはprompt eval rate（入力トークンの処理速度）とeval rate（出力トークンの生成速度）をトークン毎秒で表示します。APIはその元になる件数と所要時間を返します。
+- **ここで挙げる規制はいずれも特定のプロンプト指標を指定していませんが、評価記録には文書化や個人データ保護の義務が関わることがあります。**\n\n- **日本：** 総務省と経済産業省の「AI事業者ガイドライン」は法的拘束力のない指針です。テストデータに個人情報が含まれる場合は個人情報保護法に従い、外国の事業者への提供にも注意してください。\n\n- **EU AI Act：** 高リスクAIのテストと文書化の義務は、2026年のAIに関するデジタル・オムニバスにより、附属書IIIの用途は2027年12月2日、規制対象製品に組み込まれるAIは2028年8月2日から適用されます。高リスクかどう
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — LLM judgeの自己選好バイアス
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — 埋め込みに基づく採点
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — 埋め込みモデルの定価
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — eval rateの元になるトークン数と時間
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — AI Actの改定後の適用日
+- LLM judge无需逐条人工审阅即可为大型测试集打分
+- 通过率通常是具有结构化输出的生产提示词最实用的指标
+- LLM-as-Judge使用强模型按评分标准评判细微的自由文本输出
+- 把它当作AI的单元测试：先定义什么是「正确」，在20个以上示例上运行提示词并统计通过率。20个示例得95%，说明有1个失败。
+- 输出类型驱动指标选择。一个常见错误是在非翻译任务上应用BLEU——它测量单词重叠，而非格式合规性。
+- **提示词得分是在固定测试集上通过的用例比例，或多个此类分值的加权平均。** 它反映的是提示词配合某个模型处理这些输入的表现，而不是文字本身写得好坏。\n\n每项检查按0到1评分，按失败代价设定权重后相加。以示例权重计算：格式0.95 × 0.5 + 正确性0.80 × 0.3 + 语气0.90 × 0.2 = 0.895，约合100分中的90分。\n\n一票否决项不要计入平均：无效的JSON或泄露机密，无论其他得分多高都应判为不通过。
+- 报告得分时请同时注明模型、提示词版本和测试集。缺少这三项，就无法与其他得分比较。
+- **通过率是测试输入中满足定义的成功标准的百分比——通常也是最实用的指标，因为它可用来估计类似输入在生产中的失败率。** 92%的通过率表示你的测试用例中有8%未通过。只有当测试集接近真实输入时，才能预期生产环境中出现类似比例。\n\n通过率 = 合格输出 / 总测试用例\n\n对于结构化输出，在测试前精确定义「合格」：有效JSON、必填字段存在、值在允许的枚举内、长度在指定限制以下。对于分类，「合格」意味着返回了正确的标签。\n\n按提示词版本追踪通过率。下降超过5个百分点是回归。下降超过10个百分点应阻止生产部署。截至2026年4月，PromptQuorum在首次部署时对GPT-5.6 J
+- 90%的通过率表示每10个测试用例有1个未通过。回归阈值应按生产环境中失败的代价来定，而不是看仪表板好不好看。
+- **语义相似度通过计算两个文本的嵌入的余弦相似度来测量它们在含义上的接近程度。** 它在改写和言语改述任务中通常超过BLEU，因为它捕捉意义而非措辞选择。\n\n工作原理：使用OpenAI text-embedding-3-small或本地嵌入模型嵌入模型输出和参考，然后计算余弦相似度。没有通用的及格线：数值取决于嵌入模型和文本类型，应根据你标注为可接受或不可接受的样例来设定阈值。BERTScore是一种相关方法，比较的是带上下文的词元嵌入。\n\n局限性：语义相似度不检查事实准确性，不检测格式违规，如果幻想内容在语义上与预期答案相似，可能对其评分较高。
+- 按OpenAI在2026年12月13日的公开价格，每百万输入token，text-embedding-3-small为$0.02，text-embedding-3-large为$0.13。处理代码时可测试专门的代码嵌入模型。
+- **LLM-as-Judge使用强大的模型（通常是GPT-6.2 Sol或Claude Opus 5.5）根据标准对输出进行评分。** 这将评估扩展到数千个测试用例，无需人工审查，并处理二值指标无法捕捉的质量维度：连贯性、语气、完整性和事实准确性。\n\nJudge方法需要：\n\n1. 详细的标准（每个维度的评分标准）\n2. 结构化的输出格式（例如包含分数和理由的JSON）\n3. 当你[跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models)时，针对你的特定任务将Judge与人工判断相校准\n\n在依赖judg
+- **按提示词版本追踪主要指标，并在其从既定基准下降超过5个百分点时发出警报。** 每次提示词变更、模型更新或温度调整前后运行相同的测试集。\n\n当你实现[提示词审计和回归风险](/zh/prompt-engineering/prompt-audit-and-regression-risk)检测时，遵循此工作流程：\n\n1. 将当前指标分数记录为基准（例如通过率 = 91%）\n2. 进行提示词变更\n3. 重新运行完整测试集\n4. 将新分数与基准进行比较\n5. 如果下降 > 5点：阻止、调查、修复\n\n对于CI/CD中的自动回归检测，[Promptfoo](https://www.p
+- 将Promptfoo与GitHub Actions集成以在通过率低于阈值时自动导致PR失败。这有助于防止提示词回归进入生产环境。
+- 使用Promptfoo或Braintrust在每次提示词变更时自动运行指标。
+- [跨模型测试提示词](/zh/prompt-engineering/how-to-test-prompts-across-models) — 在GPT、Claude和Gemini上运行相同测试集
+- 通过率是测试输入中输出满足既定成功标准的百分比。它可用来估计类似输入在生产环境中失败的频率，对结构化输出提示词通常是最实用的指标。
+- 适用于翻译和摘要，其中输出应与参考文本密切匹配。对于JSON、指令和创意来说它是误导的，因为它测量单词n-gram重叠，不是格式合规性或语义正确性。例如，返回正确结构但措辞不同的JSON提取提示词在BLEU上可能得分很低，尽管功能正确。
+- LLM-as-Judge让GPT-6.2 Sol或Claude Opus 5.5等强模型按评分标准大规模评判输出，能覆盖二值检查漏掉的质量维度。主要风险是偏见，例如偏爱自己的风格，因此应抽样与人工评分对照。
+- 法规并未指定指标。若测试集或日志含个人信息或重要数据，需遵守《个人信息保护法》《数据安全法》等规定，是否需境内存储视数据类别和行业而定。本地评估可避免向API供应商传输数据，但不等于自动合规。本回答不构成法律意见。
+- 各国和各行业对跨境传输的规定不同。把评估日志传到境外云端前，应确认适用规则，必要时先做匿名化或采用本地评估，并就受监管行业征询专业意见。
+- 在固定测试集上运行提示词，用代码检查（必要时加judge评分标准）为每个用例打分，再报告通过率或加权平均。同时注明模型、提示词版本和测试集，因为分数只适用于这一组合。
+- 什么是提示词评估，如何用指标和judge测试提示词？
+- 提示词评估是指在一组测试输入上运行提示词，并按事先写好的标准衡量输出。规则明确的部分（如JSON是否有效）用代码检查，语气和实用性交给LLM judge或人工。先记录基准，每次改动后重新运行。
+- Ollama中的prompt eval rate是什么意思？
+- 它是速度数值，不是质量评分。加上--verbose参数后，Ollama会以每秒token数显示prompt eval rate（处理输入token的速度）和eval rate（生成输出token的速度）。API返回对应的数量和耗时。
+- **下列法规都没有指定具体的提示词指标，但评估记录可能涉及文档留存和数据保护义务。**\n\n- **中国：** 《数据安全法》和《个人信息保护法》对数据处理和跨境提供设有要求；是否必须境内存储取决于数据类别、行业和处理者身份。测试集含个人信息或重要数据时应先做合规评估。\n\n- **欧盟（AI法案）：** 根据2026年的人工智能数字综合法案，高风险系统的测试与文档义务自2027年12月2日（附件三用途）和2028年8月2日（嵌入受监管产品的AI）起适用。是否属于高风险取决于用途。\n\n- **多语言评估：** 各语言版本应分别评估。BLEU分数和相似度阈值不能可靠地跨语言套用。\n\n
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — LLM judge的自我偏好偏差
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — 基于嵌入的评分
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — 嵌入模型标价
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — eval rate背后的token数量和耗时
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — AI法案修订后的适用日期
+- Pass rate 90%는 테스트 케이스 10건 중 1건 실패를 뜻합니다
+- BLEU는 2002년 기계 번역 지표로 발표되었습니다
+- 시맨틱 유사성 임계값은 직접 라벨링한 예시로 정하십시오
+- LLM judge는 모든 출력을 사람이 읽지 않아도 대규모 테스트를 채점할 수 있습니다
+- Pass rate 5포인트 하락은 실용적인 초기 경보 기준입니다
+- 같은 테스트 세트라도 모델에 따라 점수가 달라질 수 있습니다
+- Pass rate(올바른 출력 / 총계)는 구조화된 출력이 있는 프로덕션 prompt에 대체로 가장 실행 가능한 지표입니다
+- 시맨틱 유사성(임베딩의 코사인 유사성)은 의역 및 재작성 작업에서 대체로 BLEU를 능가합니다
+- LLM-as-judge는 강력한 모델을 사용해 루브릭에 따라 미묘한 자유 텍스트 출력을 점수화합니다
+- AI를 위한 단위 테스트라고 생각하십시오. "올바름"을 정의하고 20개 이상의 예시에 prompt를 실행해 pass rate를 측정합니다. 20개 중 95%라면 1개가 실패한 것입니다.
+- 출력 유형이 지표 선택을 결정합니다. 흔한 실수는 번역이 아닌 작업에 BLEU를 적용하는 것입니다 — 단어 겹침을 측정하며 형식 준수가 아닙니다.
+- **Prompt 점수는 고정된 테스트 세트에서 통과한 케이스의 비율, 또는 이러한 여러 값의 가중 평균입니다.** 문장 자체의 품질이 아니라 특정 모델이 해당 입력을 처리할 때 prompt가 보이는 성능을 나타냅니다.\n\n각 검사를 0에서 1로 채점하고 실패 비용에 따라 가중치를 준 뒤 합산합니다. 예시 가중치로 계산하면 형식 0.95 × 0.5 + 정확성 0.80 × 0.3 + 톤 0.90 × 0.2 = 0.895이며, 100점 만점에 약 90점입니다.\n\n필수 조건은 평균에서 제외하십시오. 잘못된 JSON이나 비밀 정보 유출
+- 점수에는 항상 모델, prompt 버전, 테스트 세트를 함께 적으십시오. 이 세 가지가 없으면 다른 점수와 비교할 수 없습니다.
+- **Pass rate는 prompt 출력이 정의된 성공 기준을 충족하는 테스트 입력의 비율입니다 — 비슷한 입력의 프로덕션 실패율을 추정할 수 있기 때문에 대체로 가장 실행 가능한 지표입니다.** Pass rate 92%는 테스트 케이스의 8%가 실패했다는 뜻입니다. 테스트 세트가 실제 입력과 비슷할 때에만 프로덕션에서도 비슷한 비율을 예상할 수 있습니다.\n\nPass rate = 통과한 출력 / 총 테스트 케이스\n\n구조화된 출력의 경우, 테스트를 실행하기 전에 "통과"를 정확하게 정의하십시오: 유효한 JSON, 필수 필드 존
+- Pass rate 90%는 테스트 케이스 10건 중 1건이 실패했다는 뜻입니다. 대시보드에 좋아 보이는 값이 아니라 프로덕션에서의 실패 비용에 따라 회귀 임계값을 정하십시오.
+- **시맨틱 유사성은 임베딩의 코사인 유사성을 계산하여 두 텍스트가 의미상 얼마나 가까운지 측정합니다.** 단어 선택이 아닌 의미를 포착하기 때문에 의역 및 재작성 작업에서 대체로 BLEU를 능가합니다.\n\n작동 방식: OpenAI text-embedding-3-small 또는 로컬 임베딩 모델을 사용하여 모델 출력과 참조를 임베딩하고, 코사인 유사성을 계산합니다. 보편적인 합격 기준은 없습니다. 값은 임베딩 모델과 텍스트 유형에 따라 달라지므로, 허용 또는 불허로 라벨을 붙인 예시를 바탕으로 기준을 정하십시오. BERTScore는
+- 2026년 12월 13일 기준 OpenAI 정가는 입력 토큰 100만 개당 text-embedding-3-small이 $0.02, text-embedding-3-large가 $0.13입니다. 코드에는 코드 전용 임베딩 모델도 시험해 보십시오.
+- **LLM-as-judge는 유능한 모델 — 일반적으로 GPT-6.2 Sol 또는 Claude Opus 5.5 — 을 사용하여 루브릭에 따라 출력을 점수화합니다.** 이것은 인간 검토 없이 수천 건의 테스트 케이스로 평가를 확장하고 이진 지표가 포착할 수 없는 품질 차원을 처리합니다: 일관성, 톤, 완전성, 사실적 정확성.\n\njudge를 신뢰하기 전에 같은 출력의 일부를 직접 채점해 판정이 얼마나 일치하는지 확인하십시오.
+- **Prompt 버전별 기본 지표를 추적하고 설정된 기준선에서 5포인트 이상 하락할 때 경보를 울리십시오.** 모든 prompt 변경, 모델 업데이트, 또는 temperature 조정 전후에 동일한 테스트 세트를 실행하십시오.\n\n[prompt 감사 및 회귀 위험](/ko/prompt-engineering/prompt-audit-and-regression-risk) 감지를 구현할 때 이 워크플로우를 따르십시오:\n\n1. 현재 지표 점수를 기준선으로 기록합니다 (예: pass rate = 91%)\n2. Prompt 변경을 수행합
+- Promptfoo를 GitHub Actions와 통합하여 pass rate가 임계값 아래로 떨어지면 자동으로 PR을 실패시키십시오. 이는 prompt 회귀가 프로덕션에 도달하는 것을 막는 데 도움이 됩니다.
+- Promptfoo 또는 Braintrust를 사용하여 모든 prompt 변경 시 자동으로 지표를 실행하십시오.
+- [모델에 걸쳐 prompt 테스트하는 방법](/ko/prompt-engineering/how-to-test-prompts-across-models) — GPT, Claude, Gemini에서 동일한 테스트 세트 실행
+- Pass rate는 출력이 정의된 성공 기준을 충족하는 테스트 입력의 비율입니다. 비슷한 입력이 프로덕션에서 실패하는 빈도를 추정하며, 구조화된 출력 prompt에서는 대체로 가장 실행 가능한 지표입니다.
+- LLM-as-judge는 GPT-6.2 Sol이나 Claude Opus 5.5 같은 강력한 모델이 루브릭에 따라 출력을 대규모로 점수화하는 방식입니다. 이진 검사가 놓치는 품질 측면을 다룹니다. 주요 위험은 자신의 문체를 선호하는 것과 같은 편향이므로 일부를 사람의 점수와 비교하십시오.
+- Prompt 평가 지표를 요구하는 규제가 있습니까?
+- 여기서 다루는 법령 중 특정 지표를 지정한 것은 없습니다. EU AI Act는 고위험 시스템에 테스트 및 문서화 의무를 두며, 시스템 유형에 따라 2027년 12월 2일 또는 2028년 8월 2일부터 적용됩니다. 테스트 세트의 개인정보에는 개인정보 보호법이 적용됩니다. 법률 자문이 아닙니다.
+- 가장 많이 쓰는 prompt에 대해 실제 입력 20개 이상으로 통과/실패 검사를 시작하고 기준선을 기록하십시오. 통과 여부만으로 원하는 품질을 표현할 수 없는 부분에만 judge 루브릭을 추가하십시오.
+- 고정된 테스트 세트에서 prompt를 실행하고, 코드 검사와 필요 시 judge 루브릭으로 각 케이스를 채점한 뒤 pass rate 또는 가중 평균을 보고합니다. 수치는 해당 조합에만 적용되므로 모델, prompt 버전, 테스트 세트를 함께 명시하십시오.
+- Prompt 평가란 무엇이며 지표와 judge로 어떻게 테스트합니까?
+- Prompt 평가는 테스트 입력에 prompt를 실행하고 미리 정한 기준으로 출력을 측정하는 것입니다. 유효한 JSON처럼 규칙이 분명한 항목은 코드로, 톤과 유용성은 LLM judge나 사람이 확인합니다. 기준선을 기록한 뒤 변경할 때마다 다시 실행하십시오.
+- Ollama의 prompt eval rate는 무엇입니까?
+- 품질 점수가 아니라 속도 값입니다. --verbose 옵션을 사용하면 Ollama가 prompt eval rate(입력 토큰 처리 속도)와 eval rate(출력 토큰 생성 속도)를 초당 토큰 수로 표시합니다. API는 그 기반이 되는 개수와 소요 시간을 반환합니다.
+- **여기서 다루는 어떤 법령도 특정 prompt 지표를 지정하지 않지만, 평가 기록에는 문서화와 개인정보 보호 의무가 적용될 수 있습니다.**\n\n- **한국:** 테스트 세트나 로그에 개인정보가 있으면 개인정보 보호법(PIPA)이 적용되며, 국외 API로의 이전도 확인해야 합니다.\n\n- **EU (AI Act):** 고위험 시스템의 테스트 및 문서화 의무는 2026년 AI 디지털 옴니버스에 따라 2027년 12월 2일(부속서 III 용도)과 2028년 8월 2일(규제 제품에 내장된 AI)부터 적용됩니다.\n\n- **미국 (
+- [Panickssery et al., 2024. "LLM Evaluators Recognize and Favor Their Own Generations" (arXiv:2404.13076)](https://arxiv.org/abs/2404.13076) — LLM judge의 자기 선호 편향
+- [Zhang et al., 2019. "BERTScore: Evaluating Text Generation with BERT" (arXiv:1904.09675)](https://arxiv.org/abs/1904.09675) — 임베딩 기반 채점
+- [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing) — 임베딩 정가
+- [Ollama API: Usage](https://docs.ollama.com/api/usage) — eval rate의 바탕이 되는 토큰 수와 시간
+- [White & Case: EU AI Omnibus enters into force](https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act) — 개정된 AI Act 적용일

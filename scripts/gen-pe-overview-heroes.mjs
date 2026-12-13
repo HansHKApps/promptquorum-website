@@ -101,6 +101,7 @@ const PAGES = [
   { slug: 'constrained-prompting', image: 'constrained-prompting-overview', quoteLangs: ['ja', 'zh'], bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'prompt-for-speed', image: 'prompt-for-speed-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'which-framework-to-use', image: 'which-framework-to-use-overview', quoteLangs: LANGS },
+  { slug: 'prompt-evaluation-metrics', image: 'prompt-evaluation-metrics-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
 ]
 
 // Short table cells for the building-blocks quick reference (only these four locales use this image).
