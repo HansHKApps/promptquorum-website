@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 435"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about=""><dc:creator>PromptQuorum</dc:creator><dc:rights>© 2026 PromptQuorum. All rights reserved.</dc:rights><dc:source>https://www.promptquorum.com</dc:source></rdf:Description></rdf:RDF></metadata><style>.t{font-family:system-ui,-apple-system,sans-serif}</style><rect width="900" height="435" fill="#FFFFFF"/>
+<rect x="15" y="20" width="283" height="40" fill="#6750A4" rx="8"/>
+<text x="156.5" y="46" class="t" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">선택: llama.cpp</text>
+<rect x="15" y="70" width="283" height="300" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5" rx="8"/>
+<text x="37" y="115" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="164.5" y="114.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">1인 사용</text>
+<text x="37" y="171" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="164.5" y="170.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">CPU·Mac·작은 GPU</text>
+<text x="37" y="227" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="164.5" y="226.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">웹 채팅 내장</text>
+<text x="37" y="283" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="164.5" y="282.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">GGUF 모델 파일</text>
+<text x="37" y="339" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="164.5" y="338.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Ollama로도 가능</text>
+<rect x="308" y="20" width="284" height="40" fill="#7D5260" rx="8"/>
+<text x="450.0" y="46" class="t" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">선택: vLLM</text>
+<rect x="308" y="70" width="284" height="300" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5" rx="8"/>
+<text x="330" y="115" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="458.0" y="114.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">다수 동시 요청</text>
+<text x="330" y="171" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="458.0" y="170.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">API 서비스</text>
+<text x="330" y="227" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="458.0" y="226.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">CUDA/ROCm/Intel GPU</text>
+<text x="330" y="283" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="458.0" y="282.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Hugging Face 모델</text>
+<text x="330" y="339" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="458.0" y="338.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">Mac: vLLM-Metal</text>
+<rect x="602" y="20" width="283" height="40" fill="#49454F" rx="8"/>
+<text x="743.5" y="46" class="t" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">선택: Text-Generation-WebUI</text>
+<rect x="602" y="70" width="283" height="300" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5" rx="8"/>
+<text x="624" y="115" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="751.5" y="114.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">LoRA 학습</text>
+<text x="624" y="171" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="751.5" y="170.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">백엔드 비교</text>
+<text x="624" y="227" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="751.5" y="226.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">고급 설정</text>
+<text x="624" y="283" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="751.5" y="282.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">데스크톱 앱</text>
+<text x="624" y="339" class="t" font-size="16" font-weight="400" fill="#34A853" text-anchor="middle">✓</text>
+<text x="751.5" y="338.0" class="t" font-size="13" font-weight="400" fill="#1C1B1F" text-anchor="middle">2026년 8월 이후 업데이트 없음</text>
+<text x="450" y="400" class="t" font-size="12" font-weight="400" fill="#49454F" text-anchor="middle">오픈소스·자체 호스팅. 클라우드 API 키 불필요.</text>
+<text x="450" y="422" class="t" font-size="11" font-weight="400" fill="#79747E" text-anchor="middle">promptquorum.com</text>
+</svg>

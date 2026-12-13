@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 365"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about=""><dc:creator>PromptQuorum</dc:creator><dc:rights>© 2026 PromptQuorum. All rights reserved.</dc:rights><dc:source>https://www.promptquorum.com</dc:source></rdf:Description></rdf:RDF></metadata><style>.t{font-family:system-ui,-apple-system,sans-serif;direction:rtl}</style><rect width="800" height="365" fill="#FFFFFF"/>
+<text x="400" y="30" class="t" font-size="18" font-weight="700" fill="#1C1B1F" text-anchor="middle">الإنتاجية: llama.cpp مقابل vLLM</text>
+<text x="400" y="50" class="t" font-size="13" font-weight="400" fill="#49454F" text-anchor="middle">اختبار Red Hat لعام 2025 · Llama 3.1 8B (16 بت) · وحدة NVIDIA H200</text>
+<rect x="20" y="65" width="760" height="26" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="400" y="83" class="t" font-size="13" font-weight="700" fill="#6750A4" text-anchor="middle">مستخدم واحد</text>
+<text x="615" y="119" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">llama.cpp</text>
+<rect x="310" y="100" width="250" height="28" fill="#6750A4" rx="2"/>
+<text x="235" y="119" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">معدل متقارب</text>
+<text x="615" y="157" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">vLLM</text>
+<rect x="310" y="138" width="250" height="28" fill="#7D5260" rx="2"/>
+<text x="235" y="157" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">معدل متقارب</text>
+<rect x="20" y="190" width="760" height="26" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="400" y="208" class="t" font-size="13" font-weight="700" fill="#7D5260" text-anchor="middle">64 مستخدمًا متزامنًا (رموز الإخراج في الثانية، نسبيًا)</text>
+<text x="615" y="245" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">llama.cpp</text>
+<rect x="549" y="226" width="11" height="28" fill="#6750A4" rx="2"/>
+<text x="474" y="245" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">1× (ثابت)</text>
+<text x="615" y="283" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">vLLM</text>
+<rect x="76" y="264" width="484" height="28" fill="#7D5260" rx="2"/>
+<text x="318.0" y="283" class="t" font-size="13" font-weight="600" fill="#FFFFFF" text-anchor="middle">أكثر من 44 ضعفًا</text>
+<text x="400" y="325" class="t" font-size="12" font-weight="400" fill="#49454F" text-anchor="middle">مع الحمل العالي حافظ llama.cpp على فاصل أقل بين الرموز.</text>
+<text x="400" y="350" class="t" font-size="11" font-weight="400" fill="#79747E" text-anchor="middle">promptquorum.com</text>
+</svg>

@@ -1,92 +1,99 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 395">
-  <defs>
-    <style>
-      .t { font-family: system-ui, -apple-system, sans-serif; }
-    </style>
-  </defs>
-
-  <rect width="880" height="395" fill="#FFFFFF"/>
-
-  <text x="440" y="30" class="t" font-size="18" font-weight="700" fill="#1C1B1F" text-anchor="middle">Inference-Engine Funktionsvergleich — 2026</text>
-
-  <rect x="20" y="45" width="140" height="38" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="1.5"/>
-  <text x="90" y="69" class="t" font-size="13" font-weight="700" fill="#49454F" text-anchor="middle">Merkmal</text>
-
-  <rect x="160" y="45" width="238" height="38" fill="#6750A4"/>
-  <text x="279" y="69" class="t" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">llama.cpp</text>
-
-  <rect x="398" y="45" width="240" height="38" fill="#7D5260"/>
-  <text x="518" y="69" class="t" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">vLLM</text>
-
-  <rect x="638" y="45" width="222" height="38" fill="#49454F"/>
-  <text x="749" y="69" class="t" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Text-Generation-WebUI</text>
-
-  <!-- Row 1: Kern -->
-  <rect x="20" y="83" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="30" y="109" class="t" font-size="13" font-weight="600" fill="#1C1B1F">Kern</text>
-  <rect x="160" y="83" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="279" y="109" class="t" font-size="13" fill="#1C1B1F" text-anchor="middle">C++-Bibliothek</text>
-  <rect x="398" y="83" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="518" y="109" class="t" font-size="13" fill="#1C1B1F" text-anchor="middle">Python-Framework</text>
-  <rect x="638" y="83" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="749" y="109" class="t" font-size="13" fill="#1C1B1F" text-anchor="middle">Python-Web-App</text>
-
-  <!-- Row 2: CPU-Support -->
-  <rect x="20" y="125" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="30" y="151" class="t" font-size="13" font-weight="600" fill="#1C1B1F">CPU-Support</text>
-  <rect x="160" y="125" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="279" y="151" class="t" font-size="13" font-weight="600" fill="#34A853" text-anchor="middle">✓ Ausgezeichnet</text>
-  <rect x="398" y="125" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="518" y="151" class="t" font-size="13" font-weight="600" fill="#E67C73" text-anchor="middle">✗ Schlecht (GPU nötig)</text>
-  <rect x="638" y="125" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="749" y="151" class="t" font-size="13" fill="#49454F" text-anchor="middle">△ Nutzbar (langsam)</text>
-
-  <!-- Row 3: GPU-Typen -->
-  <rect x="20" y="167" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="30" y="193" class="t" font-size="13" font-weight="600" fill="#1C1B1F">GPU-Typen</text>
-  <rect x="160" y="167" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="279" y="185" class="t" font-size="12" fill="#1C1B1F" text-anchor="middle">CUDA (NVIDIA)</text>
-  <text x="279" y="201" class="t" font-size="12" fill="#49454F" text-anchor="middle">+ Metal (Apple Silicon)</text>
-  <rect x="398" y="167" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="518" y="185" class="t" font-size="12" fill="#1C1B1F" text-anchor="middle">Nur CUDA</text>
-  <text x="518" y="201" class="t" font-size="12" fill="#E67C73" text-anchor="middle">NVIDIA erforderlich</text>
-  <rect x="638" y="167" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="749" y="185" class="t" font-size="12" fill="#1C1B1F" text-anchor="middle">CUDA (NVIDIA)</text>
-  <text x="749" y="201" class="t" font-size="12" fill="#49454F" text-anchor="middle">+ CPU-Fallback</text>
-
-  <!-- Row 4: Geschwindigkeit -->
-  <rect x="20" y="209" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="30" y="226" class="t" font-size="12" font-weight="600" fill="#1C1B1F">Geschwindigkeit</text>
-  <text x="30" y="242" class="t" font-size="11" fill="#49454F">(GPU, 8B Modell)</text>
-  <rect x="160" y="209" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="279" y="235" class="t" font-size="13" fill="#1C1B1F" text-anchor="middle">50–150 tok/s</text>
-  <rect x="398" y="209" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="518" y="224" class="t" font-size="13" fill="#1C1B1F" text-anchor="middle">100–1000+ tok/s</text>
-  <text x="518" y="241" class="t" font-size="11" fill="#49454F" text-anchor="middle">mit Request-Batching</text>
-  <rect x="638" y="209" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="749" y="235" class="t" font-size="13" fill="#1C1B1F" text-anchor="middle">50–150 tok/s</text>
-
-  <!-- Row 5: Formate -->
-  <rect x="20" y="251" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="30" y="277" class="t" font-size="13" font-weight="600" fill="#1C1B1F">Formate</text>
-  <rect x="160" y="251" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="279" y="277" class="t" font-size="13" fill="#1C1B1F" text-anchor="middle">GGUF</text>
-  <rect x="398" y="251" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="518" y="277" class="t" font-size="13" fill="#1C1B1F" text-anchor="middle">safetensors, AWQ, fp16</text>
-  <rect x="638" y="251" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="749" y="277" class="t" font-size="13" fill="#1C1B1F" text-anchor="middle">GGUF + safetensors</text>
-
-  <!-- Row 6: Geeignet für -->
-  <rect x="20" y="293" width="140" height="50" fill="#6750A4"/>
-  <text x="90" y="323" class="t" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Geeignet für</text>
-  <rect x="160" y="293" width="238" height="50" fill="#EDE7F6" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="279" y="313" class="t" font-size="12" fill="#1C1B1F" text-anchor="middle">Consumer-Geräte</text>
-  <text x="279" y="330" class="t" font-size="12" fill="#1C1B1F" text-anchor="middle">&amp; CLI-Automatisierung</text>
-  <rect x="398" y="293" width="240" height="50" fill="#EDE7F6" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="518" y="323" class="t" font-size="12" fill="#1C1B1F" text-anchor="middle">Production-API-Server</text>
-  <rect x="638" y="293" width="222" height="50" fill="#EDE7F6" stroke="#E8DEF8" stroke-width="0.5"/>
-  <text x="749" y="313" class="t" font-size="12" fill="#1C1B1F" text-anchor="middle">Forschung &amp;</text>
-  <text x="749" y="330" class="t" font-size="12" fill="#1C1B1F" text-anchor="middle">LoRA Fine-Tuning</text>
-
-  <text x="440" y="378" class="t" font-size="11" fill="#79747E" text-anchor="middle">promptquorum.com/local-llms/text-generation-webui-vs-vllm-vs-llamacpp?lang=de · April 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 543"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about=""><dc:creator>PromptQuorum</dc:creator><dc:rights>© 2026 PromptQuorum. All rights reserved.</dc:rights><dc:source>https://www.promptquorum.com</dc:source></rdf:Description></rdf:RDF></metadata><style>.t{font-family:system-ui,-apple-system,sans-serif}</style><rect width="880" height="543" fill="#FFFFFF"/>
+<text x="440" y="30" class="t" font-size="18" font-weight="700" fill="#1C1B1F" text-anchor="middle">Inference-Engines im Funktionsvergleich</text>
+<rect x="20" y="45" width="140" height="38" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<rect x="160" y="45" width="238" height="38" fill="#6750A4" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="69" class="t" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">llama.cpp</text>
+<rect x="398" y="45" width="240" height="38" fill="#7D5260" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="69" class="t" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">vLLM</text>
+<rect x="638" y="45" width="222" height="38" fill="#49454F" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="69" class="t" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Text-Generation-WebUI</text>
+<rect x="20" y="83" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="108.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">Typ</text>
+<rect x="160" y="83" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="108.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">C/C++-Engine und Server</text>
+<rect x="398" y="83" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="108.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Python-Serving-Engine</text>
+<rect x="638" y="83" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="108.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">App mit Weboberfläche</text>
+<rect x="20" y="125" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="150.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">Hardware</text>
+<rect x="160" y="125" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="142.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">CPU, CUDA, Metal,</text>
+<text x="279.0" y="157.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Vulkan, ROCm, SYCL</text>
+<rect x="398" y="125" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="142.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">CUDA, ROCm, Intel XPU,</text>
+<text x="518.0" y="157.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">CPU; Mac via vLLM-Metal</text>
+<rect x="638" y="125" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="150.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">CUDA, ROCm, Vulkan, CPU, macOS</text>
+<rect x="20" y="167" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="192.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">Nur CPU</text>
+<rect x="160" y="167" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="192.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Kernanwendung</text>
+<rect x="398" y="167" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="184.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Unterstützt, vor allem</text>
+<text x="518.0" y="199.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">für Beschleuniger gebaut</text>
+<rect x="638" y="167" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="192.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Über llama.cpp</text>
+<rect x="20" y="209" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="226.5" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">Viele Nutzer</text>
+<text x="90.0" y="241.5" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">gleichzeitig</text>
+<rect x="160" y="209" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="226.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Continuous Batching,</text>
+<text x="279.0" y="241.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">parallele Slots</text>
+<rect x="398" y="209" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="234.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Zentrales Entwurfsziel</text>
+<rect x="638" y="209" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="234.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Abhängig vom Backend</text>
+<rect x="20" y="251" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="276.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">Batching</text>
+<rect x="160" y="251" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="276.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Continuous Batching</text>
+<rect x="398" y="251" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="268.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Continuous Batching</text>
+<text x="518.0" y="283.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">+ PagedAttention</text>
+<rect x="638" y="251" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="276.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Abhängig vom Backend</text>
+<rect x="20" y="293" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="318.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">Eingebaute Web-UI</text>
+<rect x="160" y="293" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="318.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Ja (llama-server)</text>
+<rect x="398" y="293" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="318.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Nein (Open WebUI verbinden)</text>
+<rect x="638" y="293" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="318.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Ja</text>
+<rect x="20" y="335" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="360.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">LoRA</text>
+<rect x="160" y="335" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="360.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Lädt Adapter</text>
+<rect x="398" y="335" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="360.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Stellt Adapter bereit</text>
+<rect x="638" y="335" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="360.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Lädt und trainiert Adapter</text>
+<rect x="20" y="377" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="402.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">Modellformate</text>
+<rect x="160" y="377" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="402.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">GGUF</text>
+<rect x="398" y="377" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="394.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">safetensors, AWQ,</text>
+<text x="518.0" y="409.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">GPTQ; GGUF per Plugin</text>
+<rect x="638" y="377" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="402.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">GGUF, safetensors, EXL3</text>
+<rect x="20" y="419" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="444.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">Einrichtung</text>
+<rect x="160" y="419" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="444.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Binärdatei oder Installer</text>
+<rect x="398" y="419" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="444.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">pip install; GPU-Setup nötig</text>
+<rect x="638" y="419" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="436.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Portable Download</text>
+<text x="749.0" y="451.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">oder Vollinstallation</text>
+<rect x="20" y="461" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="486.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">Lizenz</text>
+<rect x="160" y="461" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="486.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">MIT (kostenlos)</text>
+<rect x="398" y="461" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="486.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Apache 2.0 (kostenlos)</text>
+<rect x="638" y="461" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="486.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">AGPL-3.0 (kostenlos)</text>
+<text x="440" y="528" class="t" font-size="11" font-weight="400" fill="#79747E" text-anchor="middle">promptquorum.com</text>
 </svg>

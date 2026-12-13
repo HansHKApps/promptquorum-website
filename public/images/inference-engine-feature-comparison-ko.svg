@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 543"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description rdf:about=""><dc:creator>PromptQuorum</dc:creator><dc:rights>© 2026 PromptQuorum. All rights reserved.</dc:rights><dc:source>https://www.promptquorum.com</dc:source></rdf:Description></rdf:RDF></metadata><style>.t{font-family:system-ui,-apple-system,sans-serif}</style><rect width="880" height="543" fill="#FFFFFF"/>
+<text x="440" y="30" class="t" font-size="18" font-weight="700" fill="#1C1B1F" text-anchor="middle">추론 엔진 기능 비교</text>
+<rect x="20" y="45" width="140" height="38" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<rect x="160" y="45" width="238" height="38" fill="#6750A4" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="69" class="t" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">llama.cpp</text>
+<rect x="398" y="45" width="240" height="38" fill="#7D5260" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="69" class="t" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">vLLM</text>
+<rect x="638" y="45" width="222" height="38" fill="#49454F" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="69" class="t" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">Text-Generation-WebUI</text>
+<rect x="20" y="83" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="108.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">유형</text>
+<rect x="160" y="83" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="108.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">C/C++ 엔진 및 서버</text>
+<rect x="398" y="83" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="108.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Python 서빙 엔진</text>
+<rect x="638" y="83" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="108.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">웹 UI 앱</text>
+<rect x="20" y="125" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="150.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">하드웨어</text>
+<rect x="160" y="125" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="142.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">CPU, CUDA, Metal,</text>
+<text x="279.0" y="157.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Vulkan, ROCm, SYCL</text>
+<rect x="398" y="125" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="142.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">CUDA, ROCm, Intel XPU,</text>
+<text x="518.0" y="157.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">CPU; Mac은 vLLM-Metal</text>
+<rect x="638" y="125" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="150.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">CUDA, ROCm, Vulkan, CPU, macOS</text>
+<rect x="20" y="167" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="192.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">CPU 전용</text>
+<rect x="160" y="167" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="192.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">핵심 용도</text>
+<rect x="398" y="167" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="192.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">지원하지만 주로 가속기용</text>
+<rect x="638" y="167" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="192.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">llama.cpp를 통해</text>
+<rect x="20" y="209" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="234.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">다수 동시 사용</text>
+<rect x="160" y="209" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="234.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">continuous batching, 병렬 슬롯</text>
+<rect x="398" y="209" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="234.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">주된 설계 목표</text>
+<rect x="638" y="209" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="234.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">백엔드에 따라 다름</text>
+<rect x="20" y="251" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="276.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">배치 처리</text>
+<rect x="160" y="251" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="276.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">continuous batching</text>
+<rect x="398" y="251" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="268.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">continuous batching</text>
+<text x="518.0" y="283.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">+ PagedAttention</text>
+<rect x="638" y="251" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="276.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">백엔드에 따라 다름</text>
+<rect x="20" y="293" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="318.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">내장 웹 UI</text>
+<rect x="160" y="293" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="318.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">있음(llama-server)</text>
+<rect x="398" y="293" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="318.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">없음(Open WebUI 연결)</text>
+<rect x="638" y="293" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="318.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">있음</text>
+<rect x="20" y="335" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="360.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">LoRA</text>
+<rect x="160" y="335" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="360.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">어댑터 로드</text>
+<rect x="398" y="335" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="360.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">어댑터 서빙</text>
+<rect x="638" y="335" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="360.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">로드 및 학습</text>
+<rect x="20" y="377" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="402.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">모델 형식</text>
+<rect x="160" y="377" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="402.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">GGUF</text>
+<rect x="398" y="377" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="394.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">safetensors, AWQ,</text>
+<text x="518.0" y="409.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">GPTQ; GGUF는 플러그인</text>
+<rect x="638" y="377" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="402.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">GGUF, safetensors, EXL3</text>
+<rect x="20" y="419" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="444.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">설치</text>
+<rect x="160" y="419" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="444.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">바이너리 또는 설치 프로그램</text>
+<rect x="398" y="419" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="444.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">pip install, GPU 설정 필요</text>
+<rect x="638" y="419" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="444.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">포터블 버전 또는 전체 설치</text>
+<rect x="20" y="461" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="90.0" y="486.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">라이선스</text>
+<rect x="160" y="461" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="279.0" y="486.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">MIT(무료)</text>
+<rect x="398" y="461" width="240" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="518.0" y="486.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">Apache 2.0(무료)</text>
+<rect x="638" y="461" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
+<text x="749.0" y="486.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">AGPL-3.0(무료)</text>
+<text x="440" y="528" class="t" font-size="11" font-weight="400" fill="#79747E" text-anchor="middle">promptquorum.com</text>
+</svg>
