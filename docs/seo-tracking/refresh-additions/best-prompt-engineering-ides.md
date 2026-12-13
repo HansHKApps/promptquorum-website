@@ -1,0 +1,700 @@
+
+## 2026-12-13 (vs origin/main)
+- Grok Build (formerly Cursor) paid plans start at $8/month; LM Studio is free to use. Six prompt engineering IDEs compared by use case. Which one fits yours?
+- Grok Build, LM Studio, VS Code + Cline, OpenAI Playground, Claude Console, Google AI Studio: six IDE choices, each for a different workflow. Find yours.
+- No single prompt IDE covers everything. Grok Build for code, LM Studio for offline, OpenAI Playground for API testing. How to choose.
+- **TL;DR:** No single prompt engineering IDE covers all workflows. Use Grok Build (formerly Cursor) or VS Code + Cline for development, OpenAI Playground or Claude Console for API testing, Google AI Studio for free multimodal work, and LM Studio for offline. Each of the six tools in this guide is opt
+- Grok Build (formerly Cursor): limited free plan, Plus $8/month, Premium $30/month; Claude and GPT need Premium or higher and are billed separately
+- LM Studio: free for home and work use; local models carry no per-token fee
+- LM Studio: 16 GB RAM and 4 GB VRAM recommended on Windows; on Mac it needs Apple Silicon
+- Grok Build (ex-Cursor): AI-Native IDE
+- Grok Build (formerly Cursor) paid plans start at $8/month; LM Studio is free to use. Six prompt engineering IDEs compared by use case. Which one fits yours?
+- Grok Build (formerly Cursor): AI-Native IDE
+- AI code editor and agent, renamed from Cursor, with built-in chat and codebase-aware context. Best for developers writing both prompts and application code. Limited free plan; paid plans from $8/month.
+- https://platform.claude.com
+- Playground in the Claude Console for testing system prompts and Claude models. Metered billing at Anthropic API rates.
+- Local offline playground for running Llama, Mistral and other open-weight LLMs. Free for home and work use; no per-token fee for local models.
+- Grok Build (formerly Cursor) for AI-native development (built-in chat, autocomplete, model switching)
+- **A good prompt IDE minimizes friction between idea and execution.** You should be able to switch models in seconds, see results immediately, view token counts, save prompt history, and export to code without leaving the tool.\n\nKey features to evaluate:\n\n- **Model switching:** Can you test the s
+- Before choosing an IDE, map your workflow: do you build code alongside prompts (→ Grok Build or VS Code) or just test model behavior (→ cloud playground)? The answer determines the right tool.
+- Grok Build (formerly Cursor): AI-Native Code + Prompt IDE
+- **Grok Build, the desktop app formerly called Cursor, is an AI code editor and agent.** Cursor, which started as a fork of VS Code, was renamed on November 30, 2026, after SpaceX completed its acquisition of the company in August 2026. Built-in chat lets you prompt next to your code, generate code f
+- Plans per month: Free (limited), Plus $8, Premium $30, Super $100, Ultra $200; Plus includes Grok and Composer models
+- Third-party models such as Claude and GPT need Premium or higher and are paid from prepaid credit at API list price
+- Grok Build uses cloud models: your prompts and the code context you include are sent over the internet. Before using personal or confidential data, review the data processing terms for your plan and model provider.
+- **Cline is an open-source coding agent for VS Code that connects to many model providers, including local models.** Its README lists Anthropic, OpenAI, Google Gemini, OpenRouter and any OpenAI-compatible API, plus local models through Ollama and LM Studio. It is also available for JetBrains IDEs, as
+- **OpenAI Playground is a web-based editor for testing OpenAI models such as the GPT-6 family.** It shows token usage and exports your settings as API code (curl, Python, JavaScript). Reusable prompt objects, which stored versioned prompts on the platform, were shut down on November 30, 2026, so keep
+- Best for API testing and token counting before you write code
+- Model selection: GPT-6 tiers (Astra, Sol, Terra, Luna) and earlier models
+- Playground tokens are billed at API rates. At OpenAI list prices on December 13, 2026, a run with 10,000 input and 2,000 output tokens costs about $0.04 on GPT-6.2 Sol ($2 / $10 per million) and about $0.16 on GPT-6.3 Astra ($8 / $40).
+- **The Claude Console ([platform.claude.com](https://platform.claude.com)) has a playground for testing Claude models and system prompts.** It replaced the Workbench in August 2026. You can add a system prompt, rerun a request with other models or settings and export it as SDK code. It does not keep 
+- Current models: Claude Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5
+- Shows token counts and usage per request; your draft stays in the browser
+- Metered billing per million tokens (December 13, 2026): Sonnet 5.5 $2 input / $10 output, Opus 5.5 $4 / $20
+- **Google AI Studio ([aistudio.google.com](https://aistudio.google.com)) is Google\'s no-code playground for Gemini.** A free tier is available for several Gemini models. Multimodal support lets you test prompts with text, images, video and audio. Drag-and-drop interface, no API key required to start
+- Free tier with rate limits; Google uses free-tier content to improve its products
+- Supports quantized models (Q4, Q5, Q8); the model size you can run depends on your RAM and VRAM
+- Cost: free for home and work use; you pay for your own hardware and electricity
+- Large cloud models usually answer faster than a consumer GPU can run a big local model
+- LM Studio speed depends on your hardware, the model size and the quantization. LM Studio recommends 16 GB of RAM and, on Windows, at least 4 GB of dedicated VRAM. CPU-only inference is much slower, which makes long prompts tedious to iterate on.
+- Grok, Composer; others on Premium+
+- GPT, Claude, Gemini, local
+- **Start with your workflow and constraints.** Are you building production code (Grok Build)? Exploring APIs (OpenAI Playground)? Testing Claude specifically (Console)? Want offline development (LM Studio)? Each tool is optimized for a different use case.\n\n**By persona:**\n- **Developer building ap
+- Think of it like choosing a workshop: VS Code + Cline is a fully-equipped workshop (bring your own tools), OpenAI Playground is a rented workbench (pay per use), and LM Studio is a home garage (upfront cost, then free).
+- Start with the cloud playground for your primary LLM provider. Once you know which model you use most, decide whether you need local (LM Studio) or code-integrated (Grok Build/VS Code) support.
+- **IDE choice depends on where you work and which data privacy requirements apply.** Grok Build, OpenAI Playground, the Claude Console and Google AI Studio send prompts to cloud services. LM Studio, and VS Code + Cline with a local Ollama model, run the model on your own machine, so prompts are not s
+- What is the difference between Grok Build (formerly Cursor) and VS Code?
+- Grok Build is the renamed Cursor app, which started as a fork of VS Code and has AI chat and agents built in. VS Code + Cline adds an open-source agent to standard VS Code.
+- LM Studio runs local models itself, and VS Code + Cline can connect to local models through Ollama or LM Studio. Grok Build, OpenAI Playground, Claude Console, and Google AI Studio are cloud-only.
+- Should I use Grok Build or VS Code for prompt engineering?
+- Grok Build if you value integrated AI chat and rapid iteration. VS Code + Cline if you want open-source, local model support, and no vendor lock-in. Both are excellent.
+- Cloud playgrounds offer a code option, such as the code toggle in the Claude Console or Get code in Google AI Studio. Copy the snippet into your project and check the model name and parameters before you use it.
+- Yes. Typical workflow: explore in OpenAI Playground, refine in Claude Console, integrate into Grok Build for production code, test in LM Studio for offline fallback.
+- What is the difference between a playground and a prompt IDE with versioning?
+- A vendor playground is for trying one provider\'s models. Team tools add versions and tests: [Promptfoo](https://github.com/promptfoo/promptfoo) is an MIT-licensed command-line tool that compares models side by side and runs evaluations (it is now part of OpenAI), and [Langfuse](https://langfuse.com
+- Is there a free prompt engineering IDE?
+- Yes, with limits. Cline is open source (Apache-2.0) and works with local models, LM Studio is free for home and work use, Google AI Studio has a free tier (free-tier content is used to improve Google products) and Grok Build has a limited free plan. Cloud API keys used in Cline are billed by the pro
+- [Grok: "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build)
+- [Grok Build: models and pricing](https://docs.grok.com/build/agents-window/models-and-pricing)
+- [Grok: pricing](https://grok.com/pricing)
+- [Continue.dev GitHub](https://github.com/continuedev/continue)
+- [Cline GitHub](https://github.com/cline/cline)
+- [OpenAI: pricing](https://developers.openai.com/api/docs/pricing)
+- [OpenAI: deprecations](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic: models overview](https://platform.claude.com/docs/en/models/overview)
+- [Claude Help Center: Console playground](https://support.claude.com/en/articles/8606378-how-do-i-use-the-workbench)
+- [Anthropic: supported countries](https://platform.claude.com/docs/en/api/supported-regions)
+- [OpenAI: supported countries](https://developers.openai.com/api/docs/supported-countries)
+- [Google: Gemini API pricing](https://aistudio.google.com/docs/pricing)
+- [LM Studio: free for work](https://lmstudio.ai/blog/free-for-work)
+- [LM Studio: system requirements](https://lmstudio.ai/docs/app/system-requirements)
+- [Promptfoo GitHub](https://github.com/promptfoo/promptfoo)
+- [Langfuse: Playground](https://langfuse.com/docs/prompt-management/features/playground)
+- 6 Prompt-Engineering-IDEs im Test: Grok Build (früher Cursor), VS Code + Cline, OpenAI Playground, Claude Console, Google AI Studio, LM Studio.
+- 6 Prompt-IDEs verglichen: Grok Build für Entwicklung, Playground für API-Tests, LM Studio für Offline-Arbeit. Matrix mit Preisen und Modellen.
+- Grok Build vs VS Code vs Playground vs LM Studio: Welche Prompt-IDE passt? 6 Tools im Vergleich mit Feature-Matrix.
+- **TL;DR:** Keine einzige Prompt-Engineering-IDE deckt alle Workflows ab. Nutzen Sie Grok Build (früher Cursor) oder VS Code + Cline für die Entwicklung, OpenAI Playground oder Claude Console für API-Tests, Google AI Studio für kostenlose multimodale Arbeit und LM Studio für den Offline-Betrieb. Jede
+- **Eine Prompt-Engineering-IDE ist ein spezialisierter Editor, der die Reibung zwischen Idee und Umsetzung minimiert: Modellwechsel, Playground-Ausführung, Prompt-Verlauf, Code-Export und Kostentransparenz. Keine einzelne IDE deckt alle sechs Kriterien vollständig ab.**
+- Grok Build (früher Cursor): eingeschränkter Gratis-Tarif, Plus 8 $/Monat, Premium 30 $/Monat; Claude und GPT ab Premium, separat abgerechnet
+- LM Studio: privat und beruflich kostenlos; lokale Modelle ohne Token-Gebühr
+- LM Studio: unter Windows 16 GB RAM und 4 GB VRAM empfohlen; auf dem Mac ist Apple Silicon nötig
+- Grok Build (ex-Cursor): KI-native IDE
+- 6 Prompt-Engineering-IDEs im Vergleich: Grok Build (früher Cursor), VS Code + Cline, OpenAI Playground, Claude Console, Google AI Studio, LM Studio.
+- Grok Build (früher Cursor): KI-native IDE
+- KI-Code-Editor und Agent, früher Cursor, mit integriertem Chat und Codebasis-Kontext. Für Entwickler, die Prompts und Anwendungscode schreiben. Eingeschränkter Gratis-Tarif; bezahlt ab 8 $/Monat.
+- https://platform.claude.com
+- Playground in der Claude Console zum Testen von Systemprompts und Claude-Modellen. Abrechnung nach Verbrauch zu Anthropic-API-Tarifen.
+- Lokale Offline-Umgebung für Llama, Mistral und andere Open-Weight-LLMs. Privat und beruflich kostenlos; keine Token-Gebühr für lokale Modelle.
+- Grok Build (früher Cursor) für KI-native Entwicklung (integrierter Chat, Autovervollständigung, Modellwechsel)
+- **Eine gute Prompt-IDE minimiert die Reibung zwischen Idee und Umsetzung.** Sie sollten in der Lage sein, Modelle in Sekunden zu wechseln, Ergebnisse sofort zu sehen, Token-Zahlen einzusehen, den Prompt-Verlauf zu speichern und in Code zu exportieren, ohne das Tool zu verlassen.\n\nWichtige Kriterie
+- Bevor Sie eine IDE auswählen, analysieren Sie Ihren Workflow: Entwickeln Sie Code zusammen mit Prompts (→ Grok Build oder VS Code), oder testen Sie nur das Modellverhalten (→ Cloud-Playground-Umgebung)? Die Antwort bestimmt das richtige Tool.
+- Grok Build (früher Cursor): KI-native Code- und Prompt-IDE
+- **Grok Build, die früher Cursor genannte Desktop-App, ist ein KI-Code-Editor und Agent.** Cursor, ursprünglich ein Fork von VS Code, wurde am 30. November 2026 umbenannt, nachdem SpaceX die Übernahme im August 2026 abgeschlossen hatte. Der integrierte Chat erlaubt Prompts neben dem Code: Sie schreib
+- Geeignet, wenn Sie Prompts und Anwendungscode schreiben
+- Kontext aus der Codebasis (liest Ihre Projektdateien)
+- Tarife pro Monat: Free (eingeschränkt), Plus 8 $, Premium 30 $, Super 100 $, Ultra 200 $; Plus enthält Grok- und Composer-Modelle
+- Fremdmodelle wie Claude und GPT erfordern Premium oder höher und werden per Prepaid-Guthaben zum API-Listenpreis bezahlt
+- Grok Build nutzt Cloud-Modelle: Prompts und der mitgesendete Code-Kontext werden über das Internet übertragen. Prüfen Sie vor der Verarbeitung personenbezogener oder vertraulicher Daten die Datenverarbeitungsbedingungen Ihres Tarifs und des Modellanbieters (bei Auftragsverarbeitung AVV nach Art. 28 
+- **Cline ist ein Open-Source-Coding-Agent für VS Code, der viele Modellanbieter anbindet, auch lokale Modelle.** Laut README werden Anthropic, OpenAI, Google Gemini, OpenRouter und jede OpenAI-kompatible API unterstützt, dazu lokale Modelle über Ollama und LM Studio. Cline gibt es auch für JetBrains-
+- **OpenAI Playground ist ein webbasierter Editor zum Testen von OpenAI-Modellen wie der GPT-6-Familie.** Er zeigt den Token-Verbrauch und exportiert Einstellungen als API-Code (curl, Python, JavaScript). Die wiederverwendbaren Prompt-Objekte, die versionierte Prompts auf der Plattform speicherten, wu
+- Geeignet für API-Tests und Token-Zählung vor dem Programmieren
+- Abrechnung nach Verbrauch: Jeder Token beim Ausprobieren kostet
+- Modellauswahl: GPT-6-Stufen (Astra, Sol, Terra, Luna) und frühere Modelle
+- Playground-Token werden zu API-Tarifen abgerechnet. Nach den OpenAI-Listenpreisen vom 13. Dezember 2026 kostet ein Lauf mit 10.000 Eingabe- und 2.000 Ausgabe-Token etwa 0,04 $ mit GPT-6.2 Sol (2 $ / 10 $ pro Million) und etwa 0,16 $ mit GPT-6.3 Astra (8 $ / 40 $). Abgerechnet wird in USD.
+- **Die Claude Console ([platform.claude.com](https://platform.claude.com)) hat einen Playground zum Testen von Claude-Modellen und Systemprompts.** Er hat im August 2026 die Workbench ersetzt. Sie können einen Systemprompt hinzufügen, eine Anfrage mit anderen Modellen oder Einstellungen erneut ausfüh
+- Geeignet für Claude-spezifische Entwicklung und Systemprompt-Optimierung
+- Aktuelle Modelle: Claude Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5
+- Zeigt Token-Zahlen und Verbrauch je Anfrage; der Entwurf bleibt im Browser
+- Preise pro Million Token (13. Dezember 2026): Sonnet 5.5 2 $ Eingabe / 10 $ Ausgabe, Opus 5.5 4 $ / 20 $
+- **Google AI Studio ([aistudio.google.com](https://aistudio.google.com)) ist Googles No-Code-Playground für Gemini.** Für mehrere Gemini-Modelle gibt es ein kostenloses Kontingent. Sie testen Prompts mit Text, Bildern, Video und Audio. Drag-and-Drop-Oberfläche, kein API-Schlüssel für den Einstieg nöt
+- Geeignet für Gemini-Erkundung und multimodale Prompt-Tests
+- Gratis-Kontingent mit Ratenlimits; Google nutzt dort Inhalte zur Verbesserung seiner Produkte
+- Drag-and-Drop-Oberfläche, keine Programmierkenntnisse nötig
+- Geeignet für lokale Entwicklung und Offline-Experimente
+- Unterstützt quantisierte Modelle (Q4, Q5, Q8); die mögliche Modellgröße hängt von RAM und VRAM ab
+- Kosten: privat und beruflich kostenlos; Sie zahlen Hardware und Strom
+- Große Cloud-Modelle antworten meist schneller als ein großes lokales Modell auf einer Consumer-GPU
+- Die Geschwindigkeit von LM Studio hängt von Hardware, Modellgröße und Quantisierung ab. LM Studio empfiehlt 16 GB RAM und unter Windows mindestens 4 GB dedizierten VRAM. Reine CPU-Inferenz ist deutlich langsamer, was das Iterieren langer Prompts mühsam macht.
+- **So sieht die Übersicht aus.** In unseren Workflow-Tests dauerte die Einrichtung von Cloud-Playground-Umgebungen für Erstnutzer im Durchschnitt unter 2 Minuten, während LM Studio bei der ersten Installation etwa 45 Minuten benötigte (einschließlich Modell-Download). Anschließende Modell-Downloads d
+- Grok, Composer; andere ab Premium
+- GPT, Claude, Gemini, lokal
+- Gespeicherte Prompts entfernt
+- Nein (nur Browser-Entwurf)
+- **Beginnen Sie mit Ihrem Workflow und Ihren Anforderungen.** Entwickeln Sie Produktionscode (Grok Build)? Erkunden Sie APIs (OpenAI Playground)? Testen Sie speziell Claude (Console)? Benötigen Sie Offline-Entwicklung (LM Studio)? Jedes Tool ist für einen anderen Anwendungsfall optimiert.\n\n**Nach P
+- Stellen Sie sich die Wahl wie bei einem Werkzeugschuppen vor: VS Code + Cline ist eine vollständig ausgestattete Werkstatt (eigene Werkzeuge mitbringen), OpenAI Playground ist ein gemieteter Arbeitsplatz (Abrechnung nach Verbrauch), und LM Studio ist eine Heimgarage (Anfangsinvestition, danach koste
+- Beginnen Sie mit der Cloud-Playground-Umgebung Ihres primären LLM-Anbieters. Sobald Sie wissen, welches Modell Sie am häufigsten verwenden, entscheiden Sie, ob Sie lokale Unterstützung (LM Studio) oder in den Code integrierte Unterstützung (Grok Build/VS Code) benötigen.
+- **Die IDE-Wahl hängt davon ab, wo Sie arbeiten und welche Datenschutzanforderungen gelten.** Grok Build, OpenAI Playground, Claude Console und Google AI Studio senden Prompts an Cloud-Dienste. LM Studio sowie VS Code + Cline mit lokalem Ollama-Modell führen das Modell auf Ihrem Rechner aus, sodass P
+- Was ist der Unterschied zwischen Grok Build (früher Cursor) und VS Code?
+- Grok Build ist die umbenannte Cursor-App, die als Fork von VS Code begann und KI-Chat und Agenten integriert. VS Code + Cline ergänzt das normale VS Code um einen Open-Source-Agenten.
+- LM Studio führt lokale Modelle selbst aus, und VS Code + Cline kann sich über Ollama oder LM Studio mit lokalen Modellen verbinden. Grok Build, OpenAI Playground, Claude Console und Google AI Studio sind ausschließlich cloudbasiert.
+- Soll ich Grok Build oder VS Code für Prompt-Engineering verwenden?
+- Grok Build, wenn Sie integrierten KI-Chat und schnelle Iteration schätzen. VS Code + Cline, wenn Sie Open-Source, lokale Modellunterstützung und keinen Vendor-Lock-in möchten. Beide sind ausgezeichnete Optionen.
+- Cloud-Playgrounds bieten eine Code-Funktion, etwa den Code-Schalter in der Claude Console oder „Get code“ in Google AI Studio. Kopieren Sie den Ausschnitt in Ihr Projekt und prüfen Sie Modellname und Parameter.
+- Ja. Typischer Workflow: In OpenAI Playground erkunden, in Claude Console verfeinern, mit Grok Build in den Produktionscode integrieren, mit LM Studio auf Offline-Fallback testen.
+- Muss ich bei Grok Build oder anderen Cloud-IDEs die DSGVO beachten?
+- Ja, sobald Sie personenbezogene Daten verarbeiten. Grok Build, OpenAI Playground, Claude Console und Google AI Studio senden Prompts an Cloud-Dienste. Prüfen Sie Verarbeitungsbedingungen, Verarbeitungsort und ob ein AVV nach Art. 28 DSGVO nötig ist. Lokale Modelle in LM Studio oder über VS Code + Ol
+- Ja, bei passender Auswahl. LM Studio und VS Code + Cline mit lokalem Modell kommen ohne API-Gebühren aus und halten Prompts auf dem eigenen Rechner. Cloud-IDEs sind möglich, wenn die Datenschutzbedingungen geprüft sind und ein nötiger AVV vorliegt.
+- Was unterscheidet einen Playground von einer Prompt-IDE mit Versionierung?
+- Ein Anbieter-Playground dient zum Ausprobieren der Modelle eines Anbieters. Team-Tools ergänzen Versionen und Tests: [Promptfoo](https://github.com/promptfoo/promptfoo) ist ein Kommandozeilen-Tool unter MIT-Lizenz, das Modelle nebeneinander vergleicht und Evaluierungen ausführt (es gehört jetzt zu O
+- Gibt es eine kostenlose Prompt-Engineering-IDE?
+- Ja, mit Einschränkungen. Cline ist Open Source (Apache-2.0) und arbeitet mit lokalen Modellen, LM Studio ist privat und beruflich kostenlos, Google AI Studio hat ein Gratis-Kontingent (dort werden Inhalte zur Verbesserung der Google-Produkte genutzt) und Grok Build einen eingeschränkten Gratis-Tarif
+- [Grok: "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build)
+- [Grok Build: Modelle und Preise](https://docs.grok.com/build/agents-window/models-and-pricing)
+- [Grok: Preise](https://grok.com/pricing)
+- [Continue.dev GitHub](https://github.com/continuedev/continue)
+- [Cline GitHub](https://github.com/cline/cline)
+- [OpenAI: Preise](https://developers.openai.com/api/docs/pricing)
+- [OpenAI: Abkündigungen](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic: Modellübersicht](https://platform.claude.com/docs/en/models/overview)
+- [Claude Help Center: Console-Playground](https://support.claude.com/en/articles/8606378-how-do-i-use-the-workbench)
+- [Anthropic: unterstützte Länder](https://platform.claude.com/docs/en/api/supported-regions)
+- [OpenAI: unterstützte Länder](https://developers.openai.com/api/docs/supported-countries)
+- [Google: Gemini-API-Preise](https://aistudio.google.com/docs/pricing)
+- [LM Studio: kostenlos für die Arbeit](https://lmstudio.ai/blog/free-for-work)
+- [LM Studio: Systemanforderungen](https://lmstudio.ai/docs/app/system-requirements)
+- [Promptfoo GitHub](https://github.com/promptfoo/promptfoo)
+- [Langfuse: Playground](https://langfuse.com/docs/prompt-management/features/playground)
+- Grok Build (antes Cursor) cuesta desde 8 $/mes; LM Studio es gratis. Seis IDEs de prompt engineering comparados por caso de uso. ¿Cuál te conviene?
+- Grok Build, LM Studio, VS Code + Cline, OpenAI Playground, Claude Console y Google AI Studio: seis opciones, cada una para un flujo distinto.
+- Ningún IDE de prompts lo cubre todo. Grok Build para código, LM Studio offline, OpenAI Playground para probar la API. Cómo elegir.
+- **TL;DR:** Ningún IDE de prompt engineering cubre todos los flujos de trabajo. Usa Grok Build (antes Cursor) o VS Code + Cline para desarrollo, OpenAI Playground o Claude Console para testing de API, Google AI Studio para trabajo multimodal gratuito y LM Studio para offline. Cada una de las seis her
+- **Un IDE de prompt engineering es un editor especializado que reduce la fricción entre la idea y la ejecución: cambio de modelo, ejecución en playground, historial de prompts, exportación a código y visibilidad de costes. Ningún IDE cubre por completo los seis criterios.**
+- Grok Build (antes Cursor): plan gratis limitado, Plus 8 $/mes, Premium 30 $/mes; Claude y GPT desde Premium y se facturan aparte
+- LM Studio: gratis en casa y en el trabajo; los modelos locales no cobran por token
+- LM Studio: en Windows se recomiendan 16 GB de RAM y 4 GB de VRAM; en Mac requiere Apple Silicon
+- Grok Build (antes Cursor): IDE nativo de IA
+- Grok Build (antes Cursor) cuesta desde 8 $/mes; LM Studio es gratis. Seis IDEs de prompt engineering comparados por caso de uso.
+- Grok Build (antes Cursor): IDE nativo de IA
+- Editor de código con IA y agente, antes Cursor, con chat integrado y contexto del código base. Para quien escribe prompts y código. Plan gratis limitado; de pago desde 8 $/mes.
+- https://platform.claude.com
+- Playground de la Claude Console para probar prompts de sistema y modelos Claude. Facturación por uso a tarifas de la API de Anthropic.
+- Playground local sin conexión para Llama, Mistral y otros LLM de pesos abiertos. Gratis en casa y en el trabajo; sin coste por token en modelos locales.
+- Grok Build (antes Cursor) para desarrollo nativo de IA (chat integrado, autocompletado, cambio de modelo)
+- **Un buen IDE de prompts minimiza la fricción entre la idea y la ejecución.** Deberías poder cambiar de modelo en segundos, ver los resultados inmediatamente, ver los conteos de tokens, guardar el historial de prompts y exportar a código sin salir de la herramienta.\n\nCaracterísticas clave a evalua
+- Antes de elegir un IDE, mapea tu flujo de trabajo: ¿construyes código junto a prompts (→ Grok Build o VS Code) o solo testeas el comportamiento del modelo (→ playground en la nube)? La respuesta determina la herramienta correcta.
+- Grok Build (antes Cursor): IDE nativo de IA para código + prompts
+- **Grok Build, la aplicación de escritorio antes llamada Cursor, es un editor de código con IA y agente.** Cursor, que nació como fork de VS Code, cambió de nombre el 30 de noviembre de 2026, después de que SpaceX completara su adquisición en agosto de 2026. El chat integrado permite escribir prompts
+- Ideal si escribes prompts y código de aplicación
+- Incluye contexto del código base (lee tus archivos)
+- Planes al mes: Free (limitado), Plus 8 $, Premium 30 $, Super 100 $, Ultra 200 $; Plus incluye modelos Grok y Composer
+- Modelos de terceros como Claude y GPT requieren Premium o superior y se pagan con crédito prepago al precio de lista de la API
+- Grok Build usa modelos en la nube: tus prompts y el contexto de código que incluyas se envían por internet. Antes de usar datos personales o confidenciales, revisa las condiciones de tratamiento de datos de tu plan y del proveedor del modelo.
+- **Cline es un agente de programación open-source para VS Code que se conecta a muchos proveedores de modelos, incluidos modelos locales.** Su README incluye Anthropic, OpenAI, Google Gemini, OpenRouter y cualquier API compatible con OpenAI, además de modelos locales con Ollama y LM Studio. También e
+- **OpenAI Playground es un editor web para probar modelos de OpenAI como la familia GPT-6.** Muestra el uso de tokens y exporta tu configuración como código de API (curl, Python, JavaScript). Los objetos de prompt reutilizables, que guardaban prompts versionados en la plataforma, se cerraron el 30 de
+- Ideal para probar la API y contar tokens antes de programar
+- Facturación por uso: pagas cada token que usas al explorar
+- Modelos: niveles de GPT-6 (Astra, Sol, Terra, Luna) y modelos anteriores
+- Exporta a curl/Python/JS con un clic
+- Los tokens del Playground se facturan a tarifas de API. Con los precios de lista de OpenAI del 13 de diciembre de 2026, una ejecución con 10.000 tokens de entrada y 2.000 de salida cuesta unos 0,04 $ en GPT-6.2 Sol (2 $ / 10 $ por millón) y unos 0,16 $ en GPT-6.3 Astra (8 $ / 40 $).
+- **La Claude Console ([platform.claude.com](https://platform.claude.com)) tiene un playground para probar modelos Claude y prompts de sistema.** Sustituyó a la Workbench en agosto de 2026. Puedes añadir un prompt de sistema, repetir una solicitud con otros modelos o ajustes y exportarla como código S
+- Ideal para desarrollo con Claude y ajuste de prompts de sistema
+- Modelos actuales: Claude Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5
+- Muestra los tokens y el uso de cada solicitud; el borrador queda en el navegador
+- Precio por millón de tokens (13 de diciembre de 2026): Sonnet 5.5 2 $ entrada / 10 $ salida, Opus 5.5 4 $ / 20 $
+- **Google AI Studio ([aistudio.google.com](https://aistudio.google.com)) es el playground sin código de Google para Gemini.** Hay un nivel gratuito para varios modelos Gemini. Puedes probar prompts con texto, imágenes, vídeo y audio. Interfaz de arrastrar y soltar, sin clave de API para empezar.
+- Ideal para explorar Gemini y probar prompts multimodales
+- Nivel gratuito con límites de uso; Google usa ese contenido para mejorar sus productos
+- Interfaz de arrastrar y soltar, sin programar
+- Ideal para desarrollo local y pruebas sin conexión
+- Admite modelos cuantizados (Q4, Q5, Q8); el tamaño posible depende de tu RAM y VRAM
+- Coste: gratis en casa y en el trabajo; pagas tu hardware y la electricidad
+- Los grandes modelos en la nube suelen responder más rápido que un modelo local grande en una GPU de consumo
+- La velocidad de LM Studio depende del hardware, del tamaño del modelo y de la cuantización. LM Studio recomienda 16 GB de RAM y, en Windows, al menos 4 GB de VRAM dedicada. La inferencia solo con CPU es mucho más lenta y hace pesado iterar con prompts largos.
+- **Este es el desglose.** En nuestras pruebas de flujo de trabajo, la configuración de playgrounds en la nube promedió menos de 2 minutos para usuarios por primera vez, mientras que LM Studio requirió aproximadamente 45 minutos en la primera instalación (incluyendo la descarga del modelo). Las descar
+- Grok, Composer; otros en Premium+
+- GPT, Claude, Gemini, local
+- Prompts guardados retirados
+- **Empieza con tu flujo de trabajo y tus restricciones.** ¿Construyes código de producción (Grok Build)? ¿Exploras APIs (OpenAI Playground)? ¿Testeas Claude específicamente (Console)? ¿Quieres desarrollo offline (LM Studio)? Cada herramienta está optimizada para un caso de uso diferente.\n\n**Por per
+- Piénsalo como elegir un taller: VS Code + Cline es un taller completamente equipado (trae tus propias herramientas), OpenAI Playground es un banco de trabajo alquilado (pago por uso) y LM Studio es un garaje propio (coste inicial, luego gratuito).
+- Empieza con el playground en la nube de tu proveedor principal de LLM. Una vez que sepas qué modelo usas más, decide si necesitas soporte local (LM Studio) o integrado en el código (Grok Build/VS Code).
+- **La elección del IDE depende de dónde trabajas y de tus requisitos de privacidad.** Grok Build, OpenAI Playground, Claude Console y Google AI Studio envían los prompts a servicios en la nube. LM Studio, y VS Code + Cline con un modelo local de Ollama, ejecutan el modelo en tu equipo, así que los pr
+- ¿Cuál es la diferencia entre Grok Build (antes Cursor) y VS Code?
+- Grok Build es la app Cursor renombrada, que nació como fork de VS Code e integra chat y agentes de IA. VS Code + Cline añade un agente open-source al VS Code estándar.
+- LM Studio ejecuta modelos locales por sí mismo, y VS Code + Cline puede conectarse a modelos locales mediante Ollama o LM Studio. Grok Build, OpenAI Playground, Claude Console y Google AI Studio son solo en la nube.
+- ¿Debo usar Grok Build o VS Code para prompt engineering?
+- Grok Build si valoras el chat de IA integrado y la iteración rápida. VS Code + Cline si quieres open-source, soporte de modelos locales y sin vendor lock-in. Ambos son excelentes.
+- Los playgrounds en la nube tienen una opción de código, como el interruptor de código de la Claude Console o «Get code» en Google AI Studio. Copia el fragmento en tu proyecto y comprueba el nombre del modelo y los parámetros.
+- Sí. Flujo de trabajo típico: explorar en OpenAI Playground, refinar en Claude Console, integrar en Grok Build para código de producción, testear en LM Studio para fallback offline.
+- ¿Qué diferencia hay entre un playground y un IDE de prompts con versiones?
+- El playground de un proveedor sirve para probar sus modelos. Las herramientas de equipo añaden versiones y pruebas: [Promptfoo](https://github.com/promptfoo/promptfoo) es una herramienta de línea de comandos con licencia MIT que compara modelos en paralelo y ejecuta evaluaciones (ahora forma parte d
+- ¿Hay un IDE de prompt engineering gratis?
+- Sí, con límites. Cline es open-source (Apache-2.0) y funciona con modelos locales, LM Studio es gratis en casa y en el trabajo, Google AI Studio tiene un nivel gratuito (su contenido se usa para mejorar productos de Google) y Grok Build un plan gratis limitado. Las claves de API en la nube usadas en
+- [Grok: "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build)
+- [Grok Build: modelos y precios](https://docs.grok.com/build/agents-window/models-and-pricing)
+- [Grok: precios](https://grok.com/pricing)
+- [Continue.dev GitHub](https://github.com/continuedev/continue)
+- [Cline GitHub](https://github.com/cline/cline)
+- [OpenAI: precios](https://developers.openai.com/api/docs/pricing)
+- [OpenAI: funciones retiradas](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic: resumen de modelos](https://platform.claude.com/docs/en/models/overview)
+- [Claude Help Center: playground de la Console](https://support.claude.com/en/articles/8606378-how-do-i-use-the-workbench)
+- [Anthropic: países admitidos](https://platform.claude.com/docs/en/api/supported-regions)
+- [OpenAI: países admitidos](https://developers.openai.com/api/docs/supported-countries)
+- [Google: precios de la API de Gemini](https://aistudio.google.com/docs/pricing)
+- [LM Studio: gratis para el trabajo](https://lmstudio.ai/blog/free-for-work)
+- [LM Studio: requisitos del sistema](https://lmstudio.ai/docs/app/system-requirements)
+- [Promptfoo GitHub](https://github.com/promptfoo/promptfoo)
+- [Langfuse: Playground](https://langfuse.com/docs/prompt-management/features/playground)
+- Grok Build (antes Cursor) custa a partir de US$ 8/mês; o LM Studio é gratuito. Seis IDEs de prompt engineering comparados por uso. Qual é o seu?
+- Grok Build, LM Studio, VS Code + Cline, OpenAI Playground, Claude Console e Google AI Studio: seis opções, cada uma para um fluxo diferente.
+- Nenhum IDE de prompts cobre tudo. Grok Build para código, LM Studio offline, OpenAI Playground para testar a API. Como escolher.
+- **TL;DR:** Nenhum IDE de prompt engineering cobre todos os fluxos de trabalho. Use Grok Build (antes Cursor) ou VS Code + Cline para desenvolvimento, OpenAI Playground ou Claude Console para testes de API, Google AI Studio para trabalho multimodal gratuito e LM Studio para offline. Cada uma das seis
+- **Um IDE de prompt engineering é um editor especializado que reduz o atrito entre a ideia e a execução: troca de modelo, execução em playground, histórico de prompts, exportação para código e visibilidade de custos. Nenhum IDE cobre totalmente os seis critérios.**
+- Grok Build (antes Cursor): plano grátis limitado, Plus US$ 8/mês, Premium US$ 30/mês; Claude e GPT só a partir do Premium, cobrados à parte
+- LM Studio: gratuito em casa e no trabalho; modelos locais não cobram por token
+- LM Studio: no Windows recomendam-se 16 GB de RAM e 4 GB de VRAM; no Mac exige Apple Silicon
+- Grok Build (antes Cursor): IDE nativo de IA
+- Grok Build (antes Cursor) custa a partir de US$ 8/mês; o LM Studio é gratuito. Seis IDEs de prompt engineering comparados por uso.
+- Grok Build (antes Cursor): IDE nativo de IA
+- Editor de código com IA e agente, antes Cursor, com chat integrado e contexto do código. Para quem escreve prompts e código. Plano grátis limitado; pagos a partir de US$ 8/mês.
+- https://platform.claude.com
+- Playground do Claude Console para testar prompts de sistema e modelos Claude. Cobrança por uso nas tarifas da API da Anthropic.
+- Playground local offline para Llama, Mistral e outros LLMs de pesos abertos. Gratuito em casa e no trabalho; sem cobrança por token em modelos locais.
+- Grok Build (antes Cursor) para desenvolvimento nativo de IA (chat integrado, autocompletar, troca de modelo)
+- **Um bom IDE de prompts minimiza o atrito entre a ideia e a execução.** Você deve poder trocar de modelo em segundos, ver os resultados imediatamente, ver as contagens de tokens, salvar o histórico de prompts e exportar para código sem sair da ferramenta.\n\nRecursos-chave a avaliar:\n\n- **Troca de
+- Antes de escolher um IDE, mapeie seu fluxo de trabalho: você constrói código junto com prompts (→ Grok Build ou VS Code) ou apenas testa o comportamento do modelo (→ playground na nuvem)? A resposta determina a ferramenta certa.
+- Grok Build (antes Cursor): IDE nativo de IA para código + prompts
+- **O Grok Build, aplicativo de desktop antes chamado Cursor, é um editor de código com IA e agente.** O Cursor, que começou como fork do VS Code, mudou de nome em 30 de novembro de 2026, depois que a SpaceX concluiu a aquisição em agosto de 2026. O chat integrado permite escrever prompts ao lado do c
+- Indicado se você escreve prompts e código de aplicação
+- Inclui contexto do código (lê os arquivos do projeto)
+- Planos por mês: Free (limitado), Plus US$ 8, Premium US$ 30, Super US$ 100, Ultra US$ 200; o Plus inclui modelos Grok e Composer
+- Modelos de terceiros como Claude e GPT exigem Premium ou superior e são pagos com crédito pré-pago ao preço de tabela da API
+- O Grok Build usa modelos na nuvem: seus prompts e o contexto de código incluído são enviados pela internet. Antes de usar dados pessoais ou confidenciais, revise os termos de tratamento de dados do seu plano e do provedor do modelo (LGPD).
+- **Cline é um agente de programação open-source para VS Code que se conecta a muitos provedores de modelos, inclusive modelos locais.** O README lista Anthropic, OpenAI, Google Gemini, OpenRouter e qualquer API compatível com OpenAI, além de modelos locais via Ollama e LM Studio. Também há versão par
+- **O OpenAI Playground é um editor web para testar modelos da OpenAI, como a família GPT-6.** Ele mostra o uso de tokens e exporta sua configuração como código de API (curl, Python, JavaScript). Os objetos de prompt reutilizáveis, que guardavam prompts versionados na plataforma, foram desativados em 
+- Indicado para testar a API e contar tokens antes de programar
+- Cobrança por uso: você paga cada token usado na exploração
+- Modelos: níveis do GPT-6 (Astra, Sol, Terra, Luna) e modelos anteriores
+- Exporta para curl/Python/JS com um clique
+- Tokens do Playground são cobrados nas tarifas da API. Pelos preços de tabela da OpenAI em 13 de dezembro de 2026, uma execução com 10.000 tokens de entrada e 2.000 de saída custa cerca de US$ 0,04 no GPT-6.2 Sol (US$ 2 / US$ 10 por milhão) e cerca de US$ 0,16 no GPT-6.3 Astra (US$ 8 / US$ 40).
+- **O Claude Console ([platform.claude.com](https://platform.claude.com)) tem um playground para testar modelos Claude e prompts de sistema.** Ele substituiu o Workbench em agosto de 2026. Você pode adicionar um prompt de sistema, repetir uma solicitação com outros modelos ou ajustes e exportá-la como
+- Indicado para desenvolvimento com Claude e ajuste de prompts de sistema
+- Modelos atuais: Claude Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5
+- Mostra tokens e uso de cada solicitação; o rascunho fica no navegador
+- Preço por milhão de tokens (13 de dezembro de 2026): Sonnet 5.5 US$ 2 entrada / US$ 10 saída, Opus 5.5 US$ 4 / US$ 20
+- **O Google AI Studio ([aistudio.google.com](https://aistudio.google.com)) é o playground sem código do Google para o Gemini.** Há um nível gratuito para vários modelos Gemini. Você testa prompts com texto, imagens, vídeo e áudio. Interface de arrastar e soltar, sem chave de API para começar.
+- Indicado para explorar o Gemini e testar prompts multimodais
+- Nível gratuito com limites de uso; o Google usa esse conteúdo para melhorar seus produtos
+- Interface de arrastar e soltar, sem programar
+- Indicado para desenvolvimento local e testes offline
+- Suporta modelos quantizados (Q4, Q5, Q8); o tamanho possível depende da RAM e da VRAM
+- Custo: gratuito em casa e no trabalho; você paga o hardware e a energia
+- Grandes modelos na nuvem costumam responder mais rápido que um modelo local grande numa GPU de consumo
+- A velocidade do LM Studio depende do hardware, do tamanho do modelo e da quantização. O LM Studio recomenda 16 GB de RAM e, no Windows, pelo menos 4 GB de VRAM dedicada. A inferência só com CPU é bem mais lenta, o que torna cansativo iterar com prompts longos.
+- **Este é o detalhamento.** Em nossos testes de fluxo de trabalho, a configuração de playgrounds na nuvem teve média de menos de 2 minutos para usuários iniciantes, enquanto o LM Studio exigiu aproximadamente 45 minutos na primeira instalação (incluindo o download do modelo). Os downloads subsequente
+- Grok, Composer; outros no Premium+
+- GPT, Claude, Gemini, local
+- **Comece com seu fluxo de trabalho e suas restrições.** Você constrói código de produção (Grok Build)? Explora APIs (OpenAI Playground)? Testa Claude especificamente (Console)? Quer desenvolvimento offline (LM Studio)? Cada ferramenta é otimizada para um caso de uso diferente.\n\n**Por perfil:**\n- 
+- Pense nisso como escolher uma oficina: VS Code + Cline é uma oficina totalmente equipada (traga suas próprias ferramentas), OpenAI Playground é uma bancada alugada (pagamento por uso) e LM Studio é uma garagem própria (custo inicial, depois gratuito).
+- Comece com o playground na nuvem do seu principal fornecedor de LLM. Uma vez que você saiba qual modelo usa mais, decida se precisa de suporte local (LM Studio) ou integrado no código (Grok Build/VS Code).
+- **A escolha do IDE depende de onde você trabalha e dos requisitos de privacidade.** Grok Build, OpenAI Playground, Claude Console e Google AI Studio enviam prompts a serviços na nuvem. O LM Studio, e o VS Code + Cline com um modelo local do Ollama, executam o modelo no seu computador, então os promp
+- Qual é a diferença entre o Grok Build (antes Cursor) e o VS Code?
+- O Grok Build é o app Cursor renomeado, que começou como fork do VS Code e traz chat e agentes de IA integrados. VS Code + Cline adiciona um agente open-source ao VS Code padrão.
+- O LM Studio executa modelos locais por conta própria, e o VS Code + Cline pode se conectar a modelos locais via Ollama ou LM Studio. Grok Build, OpenAI Playground, Claude Console e Google AI Studio são apenas na nuvem.
+- Devo usar Grok Build ou VS Code para prompt engineering?
+- Grok Build se você valoriza o chat de IA integrado e a iteração rápida. VS Code + Cline se quiser open-source, suporte de modelos locais e sem vendor lock-in. Ambos são excelentes.
+- Os playgrounds na nuvem têm uma opção de código, como o botão de código do Claude Console ou "Get code" no Google AI Studio. Copie o trecho para o projeto e confira o nome do modelo e os parâmetros.
+- Sim. Fluxo de trabalho típico: explorar no OpenAI Playground, refinar no Claude Console, integrar no Grok Build para código de produção, testar no LM Studio para fallback offline.
+- Qual é a diferença entre um playground e um IDE de prompts com versionamento?
+- O playground de um fornecedor serve para testar os modelos dele. Ferramentas de equipe acrescentam versões e testes: o [Promptfoo](https://github.com/promptfoo/promptfoo) é uma ferramenta de linha de comando sob licença MIT que compara modelos lado a lado e roda avaliações (agora faz parte da OpenAI
+- Existe um IDE de prompt engineering gratuito?
+- Sim, com limites. O Cline é open-source (Apache-2.0) e funciona com modelos locais, o LM Studio é gratuito em casa e no trabalho, o Google AI Studio tem um nível gratuito (o conteúdo é usado para melhorar produtos do Google) e o Grok Build tem um plano grátis limitado. Chaves de API na nuvem usadas 
+- [Grok: "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build)
+- [Grok Build: modelos e preços](https://docs.grok.com/build/agents-window/models-and-pricing)
+- [Grok: preços](https://grok.com/pricing)
+- [Continue.dev GitHub](https://github.com/continuedev/continue)
+- [Cline GitHub](https://github.com/cline/cline)
+- [OpenAI: preços](https://developers.openai.com/api/docs/pricing)
+- [OpenAI: recursos descontinuados](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic: visão geral dos modelos](https://platform.claude.com/docs/en/models/overview)
+- [Claude Help Center: playground do Console](https://support.claude.com/en/articles/8606378-how-do-i-use-the-workbench)
+- [Anthropic: países atendidos](https://platform.claude.com/docs/en/api/supported-regions)
+- [OpenAI: países atendidos](https://developers.openai.com/api/docs/supported-countries)
+- [Google: preços da API Gemini](https://aistudio.google.com/docs/pricing)
+- [LM Studio: gratuito no trabalho](https://lmstudio.ai/blog/free-for-work)
+- [LM Studio: requisitos do sistema](https://lmstudio.ai/docs/app/system-requirements)
+- [Promptfoo GitHub](https://github.com/promptfoo/promptfoo)
+- [Langfuse: Playground](https://langfuse.com/docs/prompt-management/features/playground)
+- Grok Build (ex-Cursor) dès 8 $/mois ; LM Studio est gratuit. Six IDE de prompt engineering comparés par usage. Lequel vous convient ?
+- Grok Build, LM Studio, VS Code + Cline, OpenAI Playground, Claude Console et Google AI Studio : six options, chacune pour un workflow différent.
+- Aucun IDE de prompts ne couvre tout. Grok Build pour le code, LM Studio hors ligne, OpenAI Playground pour tester l\'API. Comment choisir.
+- **TL;DR :** Aucun IDE de prompt engineering ne couvre tous les workflows. Utilisez Grok Build (ex-Cursor) ou VS Code + Cline pour le développement, OpenAI Playground ou Claude Console pour les tests d\'API, Google AI Studio pour le multimodal gratuit et LM Studio pour le travail hors ligne. Chacun d
+- **Un IDE de prompt engineering est un éditeur spécialisé qui réduit la friction entre l\'idée et l\'exécution : changement de modèle, exécution en playground, historique des prompts, export vers le code et visibilité des coûts. Aucun IDE ne couvre entièrement ces six critères.**
+- Grok Build (ex-Cursor) : offre gratuite limitée, Plus 8 $/mois, Premium 30 $/mois ; Claude et GPT dès Premium, facturés à part
+- LM Studio : gratuit à la maison et au travail ; aucun frais par token pour les modèles locaux
+- LM Studio : 16 Go de RAM et 4 Go de VRAM recommandés sous Windows ; Apple Silicon requis sur Mac
+- Grok Build (ex-Cursor) : IDE natif IA
+- Grok Build (ex-Cursor) dès 8 $/mois ; LM Studio est gratuit. Six IDE de prompt engineering comparés par usage.
+- Grok Build (ex-Cursor) : IDE natif IA
+- Éditeur de code IA et agent, ex-Cursor, avec chat intégré et contexte du code. Pour qui écrit prompts et code. Offre gratuite limitée ; offres payantes dès 8 $/mois.
+- https://platform.claude.com
+- Playground de la Claude Console pour tester des prompts système et les modèles Claude. Facturation à l\'usage aux tarifs de l\'API Anthropic.
+- Playground local hors ligne pour Llama, Mistral et d\'autres LLM à poids ouverts. Gratuit à la maison et au travail ; aucun frais par token en local.
+- Grok Build (ex-Cursor) pour le développement natif IA (chat intégré, autocomplétion, sélection de modèle)
+- **Un bon IDE de prompt engineering minimise la friction entre idée et exécution.** Vous devez pouvoir changer de modèle en quelques secondes, voir les résultats immédiatement, consulter le nombre de tokens, sauvegarder l\'historique des prompts et exporter en code sans quitter l\'outil.\n\nCritères 
+- Avant de choisir un IDE, analysez votre workflow : développez-vous du code en parallèle des prompts (→ Grok Build ou VS Code) ou testez-vous uniquement le comportement du modèle (→ playground cloud) ? La réponse détermine le bon outil.
+- Grok Build (ex-Cursor) : IDE natif IA pour le code et les prompts
+- **Grok Build, l\'application de bureau auparavant appelée Cursor, est un éditeur de code IA et un agent.** Cursor, né comme fork de VS Code, a changé de nom le 30 novembre 2026, après la finalisation de son acquisition par SpaceX en août 2026. Le chat intégré permet d\'écrire des prompts à côté du c
+- Adapté si vous écrivez prompts et code applicatif
+- Contexte du code (lit vos fichiers de projet)
+- Offres par mois : Free (limitée), Plus 8 $, Premium 30 $, Super 100 $, Ultra 200 $ ; Plus inclut les modèles Grok et Composer
+- Les modèles tiers comme Claude et GPT nécessitent Premium ou plus et se paient sur crédit prépayé au tarif catalogue de l\'API
+- Grok Build utilise des modèles cloud : vos prompts et le contexte de code inclus transitent par internet. Avant d\'utiliser des données personnelles ou confidentielles, examinez les conditions de traitement des données de votre offre et du fournisseur de modèle (RGPD).
+- **Cline est un agent de code open source pour VS Code qui se connecte à de nombreux fournisseurs, y compris des modèles locaux.** Son README cite Anthropic, OpenAI, Google Gemini, OpenRouter et toute API compatible OpenAI, plus les modèles locaux via Ollama et LM Studio. Il existe aussi pour les IDE
+- **OpenAI Playground est un éditeur web pour tester les modèles d\'OpenAI, comme la famille GPT-6.** Il affiche la consommation de tokens et exporte vos réglages en code API (curl, Python, JavaScript). Les objets de prompt réutilisables, qui conservaient des prompts versionnés sur la plateforme, ont 
+- Adapté aux tests d\'API et au comptage de tokens avant de coder
+- Facturation à l\'usage : chaque token d\'exploration est payé
+- Modèles : niveaux GPT-6 (Astra, Sol, Terra, Luna) et modèles antérieurs
+- Les tokens du Playground sont facturés aux tarifs de l\'API. Aux tarifs catalogue d\'OpenAI au 13 décembre 2026, une exécution avec 10 000 tokens en entrée et 2 000 en sortie coûte environ 0,04 $ avec GPT-6.2 Sol (2 $ / 10 $ par million) et environ 0,16 $ avec GPT-6.3 Astra (8 $ / 40 $). La facturat
+- **La Claude Console ([platform.claude.com](https://platform.claude.com)) propose un playground pour tester les modèles Claude et les prompts système.** Il a remplacé la Workbench en août 2026. Vous pouvez ajouter un prompt système, relancer une requête avec d\'autres modèles ou réglages et l\'export
+- Adapté au développement avec Claude et à l\'affinage des prompts système
+- Modèles actuels : Claude Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5
+- Affiche tokens et consommation par requête ; le brouillon reste dans le navigateur
+- Prix par million de tokens (13 décembre 2026) : Sonnet 5.5 2 $ en entrée / 10 $ en sortie, Opus 5.5 4 $ / 20 $
+- **Google AI Studio ([aistudio.google.com](https://aistudio.google.com)) est le playground sans code de Google pour Gemini.** Un niveau gratuit est proposé pour plusieurs modèles Gemini. Vous testez des prompts avec texte, images, vidéo et audio. Interface par glisser-déposer, sans clé API pour comme
+- Adapté à l\'exploration de Gemini et aux tests multimodaux
+- Niveau gratuit avec limites de débit ; Google utilise ces contenus pour améliorer ses produits
+- Interface glisser-déposer, sans coder
+- Adapté au développement local et aux essais hors ligne
+- Prend en charge les modèles quantifiés (Q4, Q5, Q8) ; la taille possible dépend de votre RAM et VRAM
+- Coût : gratuit à la maison et au travail ; vous payez le matériel et l\'électricité
+- Les grands modèles cloud répondent généralement plus vite qu\'un gros modèle local sur un GPU grand public
+- La vitesse de LM Studio dépend du matériel, de la taille du modèle et de la quantification. LM Studio recommande 16 Go de RAM et, sous Windows, au moins 4 Go de VRAM dédiée. L\'inférence sur CPU seul est bien plus lente, ce qui rend l\'itération sur de longs prompts pénible.
+- **Voici le récapitulatif.** Dans nos tests de workflow, la configuration des environnements cloud a pris en moyenne moins de 2 minutes pour les nouveaux utilisateurs, tandis que LM Studio a nécessité environ 45 minutes à la première installation (téléchargement du modèle inclus). Les téléchargements
+- Grok, Composer ; autres dès Premium
+- GPT, Claude, Gemini, local
+- Prompts enregistrés retirés
+- **Commencez par votre workflow et vos contraintes.** Développez-vous du code de production (Grok Build) ? Explorez-vous des API (OpenAI Playground) ? Testez-vous spécifiquement Claude (Console) ? Avez-vous besoin de travailler hors ligne (LM Studio) ? Chaque outil est optimisé pour un cas d\'usage d
+- Imaginez le choix comme celui d\'un atelier : VS Code + Cline est un atelier complet (apportez vos propres outils), OpenAI Playground est un poste loué (paiement à l\'usage) et LM Studio est un garage domestique (investissement initial, puis gratuit).
+- Commencez avec le playground cloud de votre fournisseur LLM principal. Une fois que vous savez quel modèle vous utilisez le plus, décidez si vous avez besoin d\'un support local (LM Studio) ou intégré au code (Grok Build/VS Code).
+- **Le choix de l\'IDE dépend de votre lieu de travail et de vos exigences de confidentialité.** Grok Build, OpenAI Playground, Claude Console et Google AI Studio envoient les prompts à des services cloud. LM Studio, et VS Code + Cline avec un modèle Ollama local, exécutent le modèle sur votre machine
+- Quelle est la différence entre Grok Build (ex-Cursor) et VS Code ?
+- Grok Build est l\'application Cursor renommée, née comme fork de VS Code, avec chat et agents IA intégrés. VS Code + Cline ajoute un agent open source au VS Code standard.
+- LM Studio exécute lui-même des modèles locaux, et VS Code + Cline peut se connecter à des modèles locaux via Ollama ou LM Studio. Grok Build, OpenAI Playground, Claude Console et Google AI Studio sont exclusivement cloud.
+- Faut-il choisir Grok Build ou VS Code pour le prompt engineering ?
+- Grok Build si vous valorisez le chat IA intégré et l\'itération rapide. VS Code + Cline si vous préférez l\'open source, le support des modèles locaux et l\'absence de vendor lock-in. Les deux sont d\'excellents choix.
+- Les playgrounds cloud proposent une option code, comme l\'interrupteur de la Claude Console ou « Get code » dans Google AI Studio. Copiez l\'extrait dans votre projet et vérifiez le nom du modèle et les paramètres.
+- Oui. Workflow typique : exploration sur OpenAI Playground, affinage sur Claude Console, intégration dans Grok Build pour le code de production, test sur LM Studio pour le fallback hors ligne.
+- Quelle différence entre un playground et un IDE de prompts avec versions ?
+- Le playground d\'un fournisseur sert à essayer ses modèles. Les outils d\'équipe ajoutent versions et tests : [Promptfoo](https://github.com/promptfoo/promptfoo) est un outil en ligne de commande sous licence MIT qui compare des modèles côte à côte et lance des évaluations (il fait désormais partie 
+- Existe-t-il un IDE de prompt engineering gratuit ?
+- Oui, avec des limites. Cline est open source (Apache-2.0) et fonctionne avec des modèles locaux, LM Studio est gratuit à la maison et au travail, Google AI Studio a un niveau gratuit (les contenus servent à améliorer les produits Google) et Grok Build une offre gratuite limitée. Les clés API cloud u
+- [Grok: "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build)
+- [Grok Build: modèles et tarifs](https://docs.grok.com/build/agents-window/models-and-pricing)
+- [Grok: tarifs](https://grok.com/pricing)
+- [Continue.dev GitHub](https://github.com/continuedev/continue)
+- [Cline GitHub](https://github.com/cline/cline)
+- [OpenAI: tarifs](https://developers.openai.com/api/docs/pricing)
+- [OpenAI: fonctions retirées](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic: vue d’ensemble des modèles](https://platform.claude.com/docs/en/models/overview)
+- [Claude Help Center: playground de la Console](https://support.claude.com/en/articles/8606378-how-do-i-use-the-workbench)
+- [Anthropic: pays pris en charge](https://platform.claude.com/docs/en/api/supported-regions)
+- [OpenAI: pays pris en charge](https://developers.openai.com/api/docs/supported-countries)
+- [Google: tarifs de l’API Gemini](https://aistudio.google.com/docs/pricing)
+- [LM Studio: gratuit au travail](https://lmstudio.ai/blog/free-for-work)
+- [LM Studio: configuration requise](https://lmstudio.ai/docs/app/system-requirements)
+- [Promptfoo GitHub](https://github.com/promptfoo/promptfoo)
+- [Langfuse: Playground](https://langfuse.com/docs/prompt-management/features/playground)
+- Grok Build（旧Cursor）、VS Code + Cline、OpenAI Playground、Claude Console、Google AI Studio、LM Studioの6つを用途別に比較。
+- プロンプトIDE 6選：開発にGrok Build、APIテストにPlayground、オフラインにLM Studio。機能・価格・モデル対応を一覧。
+- プロンプトIDE 2026年：Grok Build vs VS Code vs LM Studio
+- Grok Build vs VS Code vs Playground vs LM Studio。ワークフロー別プロンプトIDE比較、6ツールの機能表。
+- **プロンプトエンジニアリングIDEとは、アイデアから実行までの摩擦を最小化する専用エディタです。** モデル切り替え、Playground実行、プロンプト履歴、コードエクスポート、コスト可視化を扱います。6つの基準をすべて完全に満たすIDEはありません。
+- Grok Build（旧Cursor）：制限付き無料プラン、Plusは月$8、Premiumは月$30。ClaudeとGPTはPremium以上で別途課金
+- LM Studio：個人・業務とも無料。ローカルモデルはトークン課金なし
+- LM Studio：WindowsはRAM 16GBとVRAM 4GBを推奨。MacはApple Siliconが必要
+- Grok Build（旧Cursor）：AIネイティブIDE
+- Grok Build（旧Cursor）、VS Code + Cline、OpenAI Playground、Claude Console、Google AI Studio、LM Studioの6つを用途別に比較。
+- Grok Build（旧Cursor）：AIネイティブIDE
+- 旧CursorのAIコードエディタ兼エージェント。内蔵チャットとコードベース認識を備え、プロンプトとコードを両方書く開発者向け。制限付き無料プラン、有料は月$8から。
+- https://platform.claude.com
+- システムプロンプトとClaudeモデルを試すClaude Consoleのplayground。Anthropic APIの料金で従量課金。
+- Llama、Mistralなどのオープンウェイトモデルを動かすローカル環境。個人・業務とも無料で、ローカルモデルはトークン課金なし。
+- Grok Build（旧Cursor）：AIネイティブ開発に最適（内蔵チャット、オートコンプリート、モデル切り替え）
+- **優れたプロンプトIDEは、アイデアから実行までの摩擦を最小化します。** 数秒でモデルを切り替え、結果をすぐに確認し、トークン数を把握し、プロンプト履歴を保存し、ツールを離れずにコードとしてエクスポートできることが求められます。\n\n評価すべき主要機能：\n\n- **モデル切り替え：** 一つのツールでGPT、Claude、Geminiを同じプロンプトでテストできますか？\n- **Playgroundモード：** コードを書かずにプロンプトを実行できますか？\n- **トークンカウンター：** 実行前に消費トークン数を確認できますか？（コストは積み重なります — コスト最適化の手法を
+- Grok Build（旧Cursor）：AIネイティブなコード＆プロンプトIDE
+- **Grok Buildは、以前Cursorと呼ばれていたデスクトップアプリで、AIコードエディタ兼エージェントです。** CursorはVS Codeのフォークとして始まり、SpaceXが2026年8月に買収を完了した後、2026年11月30日に改称されました。内蔵チャットでコードの横からプロンプトを書き、コードを生成して両方を改善できます。[プロンプト管理プラットフォーム](/ja/prompt-engineering/best-prompt-management-platforms)を併用するとプロジェクト横断で版管理できます。
+- プロンプトとアプリのコードを両方書く人に向いています
+- 月額プラン：Free（制限あり）、Plus $8、Premium $30、Super $100、Ultra $200。PlusはGrokとComposerのモデルを含みます
+- ClaudeやGPTなどの他社モデルはPremium以上が必要で、前払いクレジットからAPI定価で支払います
+- Grok Buildはクラウドのモデルを使います。プロンプトと含めたコードはインターネット経由で送信されます。個人情報や機密データを扱う前に、利用プランとモデル提供元のデータ処理条件を確認してください。
+- **Clineは、ローカルモデルを含む多くのモデル提供元に接続できる、VS Code向けのオープンソース・コーディングエージェントです。** READMEにはAnthropic、OpenAI、Google Gemini、OpenRouter、OpenAI互換API、さらにOllamaとLM Studio経由のローカルモデルが挙げられています。JetBrains系IDE版、CLI版、デスクトップアプリもあります。自動補完ではなくエージェントで、ファイル作成、コマンド実行、ツール利用ができ、PlanモードとActモードがあります。Continue.devは公式リポジトリの告知によると積極的な保守が
+- **OpenAI Playgroundは、GPT-6ファミリーなどOpenAIのモデルを試すWebエディタです。** トークン使用量を表示し、設定をAPIコード（curl、Python、JavaScript）として書き出せます。版付きプロンプトをプラットフォームに保存する再利用可能なプロンプトオブジェクトは2026年11月30日に廃止されたため、プロンプトは自分のコードやリポジトリで管理してください。
+- コードを書く前のAPIテストとトークン確認に向いています
+- 従量課金：試行で使ったトークンはすべて請求されます
+- モデル：GPT-6の各ティア（Astra、Sol、Terra、Luna）と以前のモデル
+- curl/Python/JSへワンクリックで書き出し
+- PlaygroundのトークンはAPI料金で課金されます。2026年12月13日時点のOpenAIの定価では、入力10,000・出力2,000トークンの1回の実行は、GPT-6.2 Sol（100万あたり$2 / $10）で約$0.04、GPT-6.3 Astra（$8 / $40）で約$0.16です。
+- **Claude Console（[platform.claude.com](https://platform.claude.com)）には、Claudeモデルとシステムプロンプトを試すplaygroundがあります。** 2026年8月にWorkbenchから置き換わりました。システムプロンプトを追加し、別のモデルや設定で再実行し、SDKコードとして書き出せます。プロンプト履歴の保存と評価機能はありません。現行のClaudeモデルはすべて画像入力に対応します。
+- Claude向け開発とシステムプロンプトの改善に向いています
+- 現行モデル：Claude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5
+- リクエストごとのトークン数と使用量を表示。下書きはブラウザに残ります
+- 100万トークンあたりの料金（2026年12月13日）：Sonnet 5.5は入力$2・出力$10、Opus 5.5は$4・$20
+- **Google AI Studio（[aistudio.google.com](https://aistudio.google.com)）は、GoogleのGemini向けノーコードplaygroundです。** 複数のGeminiモデルに無料枠があります。テキスト、画像、動画、音声でプロンプトを試せます。ドラッグ＆ドロップ操作で、始めるのにAPIキーは不要です。
+- Geminiの探索とマルチモーダルなプロンプト検証に向いています
+- 無料枠には利用制限があり、内容はGoogle製品の改善に使われます
+- Python、JavaScript、curlに書き出し
+- 量子化モデル（Q4、Q5、Q8）に対応。動かせる大きさはRAMとVRAMで決まります
+- 費用：個人・業務とも無料。ハードウェアと電気代は自己負担
+- 大規模なクラウドモデルは、民生GPUで大きなローカルモデルを動かすより速いのが一般的です
+- LM Studioの速度はハードウェア、モデルサイズ、量子化で変わります。LM StudioはRAM 16GB、Windowsでは専用VRAM 4GB以上を推奨しています。CPUのみの推論はかなり遅く、長いプロンプトの反復は手間になります。
+- **概要は以下の通りです。** ワークフローテストでは、クラウドPlayground環境の初回セットアップは平均2分未満でした。LM Studioは初回インストール（モデルダウンロード含む）に約45分かかりました。その後のモデルダウンロードは10分（7B Q4、約4GB）から90分以上（70B Q4、約40GB）の範囲でした。
+- Grok、Composer。他はPremium以上
+- **ワークフローと制約から始めましょう。** プロダクションコードを書いていますか（Grok Build）？APIを探索していますか（OpenAI Playground）？Claude専用のテストですか（Console）？オフライン開発が必要ですか（LM Studio）？各ツールは異なるユースケースに最適化されています。\n\n**ペルソナ別：**\n- **アプリとプロンプトを同時に開発する開発者：** CursorまたはVS Code + Cline（コードに統合）\n- **ML研究者・学術関係者：** Google AI Studio（マルチモーダル・無料）またはLM Studio（ロ
+- 工房選びに例えると：VS Code + Clineは完備された工房（道具を持参）、OpenAI Playgroundは借り物の作業台（使った分だけ課金）、LM Studioは自宅のガレージ（初期投資のみ、以降無料）です。
+- まずメインのLLMプロバイダーのクラウドPlaygroundから始めましょう。最もよく使うモデルがわかったら、ローカルサポート（LM Studio）やコード統合（Grok Build/VS Code）が必要かどうかを判断しましょう。
+- **IDEの選択は、働く場所とデータ保護の要件で変わります。** Grok Build、OpenAI Playground、Claude Console、Google AI Studioはプロンプトをクラウドサービスに送ります。LM Studioや、ローカルのOllamaモデルを使うVS Code + Clineは自分の端末でモデルを実行するため、プロンプトはクラウドのモデル提供元に送られません。\n\n**日本 / APPI：** クラウドツールで個人情報を扱う前に、提供元のデータ処理条件と処理場所を確認してください。ローカル実行はその送信を避けられますが、それだけで法令対応が完了するわけで
+- Grok Build（旧Cursor）とVS Codeの違いは何ですか？
+- Grok Buildは改称されたCursorアプリです。VS Codeのフォークとして始まり、AIチャットとエージェントを内蔵します。VS Code + Clineは標準のVS Codeにオープンソースのエージェントを追加します。
+- LM Studioはローカルモデルを自分で実行でき、VS Code + ClineはOllamaまたはLM Studioを通じてローカルモデルに接続できます。Grok Build、OpenAI Playground、Claude Console、Google AI Studioはクラウド専用です。
+- Playgroundのプロンプトをコードに書き出すには？
+- クラウドのplaygroundにはコード出力機能があります（Claude Consoleのコード切り替え、Google AI Studioの「Get code」など）。コードを貼り付け、モデル名とパラメータを確認してください。
+- PlaygroundとバージョンつきのプロンプトIDEの違いは？
+- ベンダーのplaygroundはその会社のモデルを試す場です。チーム向けツールは版管理とテストを加えます。[Promptfoo](https://github.com/promptfoo/promptfoo)はMITライセンスのコマンドラインツールで、モデルを並べて比較し評価を実行します（現在はOpenAIの一部です）。[Langfuse](https://langfuse.com/docs/prompt-management/features/playground)のplaygroundはプロンプトの派生版を並べて実行し、プロンプト管理に保存できます。PromptQuorumはどちらもテスト
+- 無料で使えるプロンプトエンジニアリングIDEはありますか？
+- 制限つきですがあります。Clineはオープンソース（Apache-2.0）でローカルモデルに対応し、LM Studioは個人・業務とも無料です。Google AI Studioには無料枠があり（内容はGoogle製品の改善に使われます）、Grok Buildには制限付きの無料プランがあります。ClineでクラウドのAPIキーを使うと提供元から課金されます。
+- [Grok: "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build)
+- [Grok Build: モデルと料金](https://docs.grok.com/build/agents-window/models-and-pricing)
+- [Grok: 料金](https://grok.com/pricing)
+- [Continue.dev GitHub](https://github.com/continuedev/continue)
+- [Cline GitHub](https://github.com/cline/cline)
+- [OpenAI: 料金](https://developers.openai.com/api/docs/pricing)
+- [OpenAI: 廃止予定](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic: モデル一覧](https://platform.claude.com/docs/en/models/overview)
+- [Claude Help Center: Consoleのplayground](https://support.claude.com/en/articles/8606378-how-do-i-use-the-workbench)
+- [Anthropic: 対応国](https://platform.claude.com/docs/en/api/supported-regions)
+- [OpenAI: 対応国](https://developers.openai.com/api/docs/supported-countries)
+- [Google: Gemini APIの料金](https://aistudio.google.com/docs/pricing)
+- [LM Studio: 業務利用も無料](https://lmstudio.ai/blog/free-for-work)
+- [LM Studio: 動作要件](https://lmstudio.ai/docs/app/system-requirements)
+- [Promptfoo GitHub](https://github.com/promptfoo/promptfoo)
+- [Langfuse: Playground](https://langfuse.com/docs/prompt-management/features/playground)
+- 对比6款提示工程IDE：Grok Build（原Cursor）、VS Code + Cline、OpenAI Playground、Claude Console、Google AI Studio与LM Studio。
+- 6款提示词IDE：开发用Grok Build，API测试用Playground，离线用LM Studio。附功能、价格与模型支持一览。
+- Grok Build、VS Code、Playground还是LM Studio？按工作流对比6款提示词IDE。
+- **提示工程IDE是一种专用编辑器，用来减少从想法到执行的阻力：切换模型、Playground运行、提示历史、导出代码和成本可见性。没有任何一款IDE能完整覆盖这六项标准。**
+- Grok Build（原Cursor）：免费版有限制，Plus每月$8，Premium每月$30；Claude和GPT需Premium及以上并单独计费
+- LM Studio：个人和工作使用均免费；本地模型不按token收费
+- LM Studio：Windows建议16GB内存和4GB显存；Mac需要Apple Silicon
+- Grok Build（原Cursor）：AI原生IDE
+- 对比6款提示工程IDE：Grok Build（原Cursor）、VS Code + Cline、OpenAI Playground、Claude Console、Google AI Studio与LM Studio。
+- Grok Build（原Cursor）：AI原生IDE
+- 原名Cursor的AI代码编辑器与代理，内置对话并理解代码库。适合同时编写提示词和应用代码的开发者。免费版有限制，付费版每月$8起。
+- https://platform.claude.com
+- Claude Console中的playground，用于测试系统提示和Claude模型。按Anthropic API价格按量计费。
+- 运行Llama、Mistral等开放权重模型的本地离线环境。个人和工作使用均免费，本地模型不按token收费。
+- Grok Build（原Cursor）：AI原生开发首选（内置聊天、自动补全、模型切换）
+- **优秀的Prompt IDE能最小化创意到执行的摩擦。** 你需要能在数秒内切换模型、立即查看结果、掌握Token用量、保存Prompt历史，并在不离开工具的情况下导出为代码。\n\n核心评估维度：\n\n- **模型切换：** 能否在一个工具里用GPT、Claude和Gemini测试同一个Prompt？\n- **Playground模式：** 能否不写代码直接执行Prompt？\n- **Token计数器：** 执行前能看到Token消耗吗？（成本会累积——参考Prompt成本优化方法。）\n- **Prompt历史：** 能否在不手动保存文件的情况下回退到之前版本？\n- **代码导出
+- Grok Build（原Cursor）：AI原生代码与Prompt IDE
+- **Grok Build是原名Cursor的桌面应用，是一款AI代码编辑器与代理。** Cursor最初是VS Code的分支，SpaceX于2026年8月完成收购后，它在2026年11月30日改名。内置对话让你在代码旁编写提示词、生成代码并同时改进两者。可配合[提示词管理平台](/zh/prompt-engineering/best-prompt-management-platforms)在项目间做版本管理。
+- 每月套餐：Free（有限制）、Plus $8、Premium $30、Super $100、Ultra $200；Plus包含Grok与Composer模型
+- Claude、GPT等第三方模型需Premium及以上，用预付额度按API标价支付
+- Grok Build使用云端模型：提示词和附带的代码上下文会通过互联网发送。处理个人或机密数据前，请查看所选套餐和模型提供商的数据处理条款。
+- **Cline是VS Code的开源编码代理，可连接多家模型提供商，包括本地模型。** 其README列出Anthropic、OpenAI、Google Gemini、OpenRouter和任何OpenAI兼容API，以及通过Ollama和LM Studio运行的本地模型。它还提供JetBrains版、CLI和桌面应用。它是代理而非自动补全工具：可创建文件、运行命令、调用工具，并有Plan和Act两种模式。根据其代码仓库的公告，Continue.dev已不再积极维护（见[Continue.dev评测](/zh/power-local-llm/continue-dev-review)），因此不建
+- **OpenAI Playground是测试GPT-6系列等OpenAI模型的网页编辑器。** 它显示token用量，并可把设置导出为API代码（curl、Python、JavaScript）。在平台上保存版本化提示的可复用提示对象已于2026年11月30日停用，请把提示词保存在自己的代码或仓库中。
+- 模型：GPT-6各档（Astra、Sol、Terra、Luna）及更早模型
+- Playground按API价格计费。按OpenAI在2026年12月13日的标价，输入10,000、输出2,000 token的一次运行，用GPT-6.2 Sol（每百万$2 / $10）约$0.04，用GPT-6.3 Astra（$8 / $40）约$0.16。
+- **Claude Console（[platform.claude.com](https://platform.claude.com)）提供用于测试Claude模型和系统提示的playground。** 它在2026年8月取代了Workbench。你可以添加系统提示，换模型或设置重新运行请求，并导出为SDK代码。它不保存提示历史，也不运行评估。当前所有Claude模型都支持图像输入。
+- 当前模型：Claude Fable 5.2、Opus 5.5、Sonnet 5.5、Haiku 5.5
+- 显示每次请求的token和用量；草稿保存在浏览器中
+- 每百万token价格（2026年12月13日）：Sonnet 5.5输入$2/输出$10，Opus 5.5为$4/$20
+- **Google AI Studio（[aistudio.google.com](https://aistudio.google.com)）是Google面向Gemini的无代码playground。** 多款Gemini模型提供免费层级。可用文本、图像、视频和音频测试提示词。支持拖放，开始使用无需API密钥。
+- 免费层级有速率限制，且内容会被用于改进Google产品
+- 支持量化模型（Q4、Q5、Q8）；能运行多大的模型取决于内存和显存
+- 大型云端模型通常比消费级显卡上运行的大型本地模型更快
+- LM Studio的速度取决于硬件、模型大小和量化方式。LM Studio建议16GB内存，Windows上至少4GB专用显存。纯CPU推理慢得多，长提示词的反复迭代会很费时。
+- **以下是数据对比。** 工作流测试显示，云端Playground环境的首次配置平均不到2分钟，而LM Studio首次安装（含模型下载）约需45分钟。后续模型下载时间从10分钟（7B Q4，约4GB）到90分钟以上（70B Q4，约40GB）不等。
+- Grok、Composer；其他需Premium+
+- **从你的工作流和限制条件出发。** 你在开发生产代码（Grok Build）？探索API（OpenAI Playground）？专门测试Claude（Console）？需要离线开发（LM Studio）？每款工具都针对不同场景优化。\n\n**按角色分类：**\n- **同时开发应用和Prompt的工程师：** Cursor或VS Code + Cline（与代码集成）\n- **ML研究员/学术人员：** Google AI Studio（多模态、免费）或LM Studio（本地、可复现）。配合[Prompt评估方法](/zh/prompt-engineering/how-to-evalu
+- 可以类比选工作室：VS Code + Cline是全套装备的工作室（自带工具），OpenAI Playground是租用的工位（按用量付费），LM Studio是自家车库（前期投入，之后免费）。
+- 先从你主力LLM提供商的云端Playground开始。确定最常用的模型后，再决定是否需要本地支持（LM Studio）或代码集成（Grok Build/VS Code）。
+- **IDE的选择取决于工作地点和数据隐私要求。** Grok Build、OpenAI Playground、Claude Console和Google AI Studio会把提示发送到云服务。LM Studio，以及使用本地Ollama模型的VS Code + Cline，在本机运行模型，提示不会发送给云端模型提供商。\n\n**中国：** 中国大陆不在[OpenAI](https://developers.openai.com/api/docs/supported-countries)和[Anthropic](https://platform.claude.com/docs/en/api/
+- Grok Build（原Cursor）和VS Code有什么区别？
+- Grok Build是改名后的Cursor应用，最初是VS Code的分支，内置AI对话和代理。VS Code + Cline则是在标准VS Code上增加开源代理。
+- LM Studio自身即可运行本地模型，VS Code + Cline可通过Ollama或LM Studio连接本地模型。Grok Build、OpenAI Playground、Claude Console和Google AI Studio均为纯云端。
+- 云端playground提供代码选项，例如Claude Console的代码开关或Google AI Studio的“Get code”。把代码复制到项目中，并核对模型名称和参数。
+- playground和带版本管理的提示词IDE有什么区别？
+- 厂商playground用于试用自家模型。团队工具增加版本和测试：[Promptfoo](https://github.com/promptfoo/promptfoo)是MIT许可的命令行工具，可并排比较模型并运行评估（现为OpenAI的一部分）；[Langfuse](https://langfuse.com/docs/prompt-management/features/playground)的playground可并排运行提示词变体并保存到其提示管理中。PromptQuorum未测试过这两款工具。
+- 有，但有限制。Cline开源（Apache-2.0）并支持本地模型，LM Studio个人和工作使用均免费，Google AI Studio有免费层级（内容会用于改进Google产品），Grok Build有受限的免费版。在Cline中使用云端API密钥由提供商收费。
+- [Grok: "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build)
+- [Grok Build: 模型与价格](https://docs.grok.com/build/agents-window/models-and-pricing)
+- [Grok: 价格](https://grok.com/pricing)
+- [Continue.dev GitHub](https://github.com/continuedev/continue)
+- [Cline GitHub](https://github.com/cline/cline)
+- [OpenAI: 价格](https://developers.openai.com/api/docs/pricing)
+- [OpenAI: 停用公告](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic: 模型概览](https://platform.claude.com/docs/en/models/overview)
+- [Claude Help Center: Console playground](https://support.claude.com/en/articles/8606378-how-do-i-use-the-workbench)
+- [Anthropic: 支持的国家和地区](https://platform.claude.com/docs/en/api/supported-regions)
+- [OpenAI: 支持的国家和地区](https://developers.openai.com/api/docs/supported-countries)
+- [Google: Gemini API价格](https://aistudio.google.com/docs/pricing)
+- [LM Studio: 工作使用免费](https://lmstudio.ai/blog/free-for-work)
+- [LM Studio: 系统要求](https://lmstudio.ai/docs/app/system-requirements)
+- [Promptfoo GitHub](https://github.com/promptfoo/promptfoo)
+- [Langfuse: Playground](https://langfuse.com/docs/prompt-management/features/playground)
+- ‏Grok Build (‏Cursor سابقاً) من 8 دولارات شهرياً وLM Studio مجاني. مقارنة 6 بيئات تطوير للبرومبت: VS Code + Cline وOpenAI Playground وغيرها.
+- أفضل بيئات تطوير هندسة البرومبت 2026: Grok Build وVS Code والمزيد
+- Grok Build للمطورين، وOpenAI Playground للاختبار السريع، وLM Studio للنماذج المحلية. دليل اختيار بيئة البرومبت المناسبة.
+- مقارنة 6 بيئات تطوير للبرومبت: Grok Build وVS Code وOpenAI Playground وClaude Console وGoogle AI Studio وLM Studio.
+- **لا توجد بيئة تطوير واحدة مثالية لجميع مهام هندسة البرومبت. Grok Build (‏Cursor سابقاً) يُتقن تكامل الكود، وOpenAI Playground مثالي للاختبار السريع، وLM Studio يُتيح العمل مع النماذج المحلية دون الاتصال بالإنترنت. هذا الدليل يقارن 6 بيئات وفق معايير التكامل والسعر ودعم النماذج لمساعدتك في اختيار ال
+- **بيئة تطوير هندسة البرومبت محرر متخصص يقلل المسافة بين الفكرة والتنفيذ: تبديل النماذج، والتشغيل في playground، وسجل البرومبت، وتصدير الكود، ومعرفة التكلفة. ولا توجد بيئة واحدة تغطي المعايير الستة كاملة.**
+- Grok Build (‏Cursor سابقاً): خطة مجانية محدودة، وPlus بـ $8 شهرياً، وPremium بـ $30 شهرياً؛ ونماذج Claude وGPT من Premium وتُحاسَب بشكل منفصل
+- VS Code + Cline مجاني ومفتوح المصدر (Apache-2.0) ويتصل بالنماذج المحلية عبر Ollama أو LM Studio
+- OpenAI Playground وClaude Console وGoogle AI Studio خدمات سحابية؛ وتُحاسَب استدعاءات API حسب الاستخدام، ولدى Google طبقة مجانية
+- LM Studio مجاني للاستخدام الشخصي وفي العمل، ولا رسوم على الـ token للنماذج المحلية
+- LM Studio: يوصى بذاكرة 16GB وذاكرة رسومية 4GB على Windows؛ وعلى Mac يتطلب Apple Silicon
+- Grok Build: تكامل الكود مع الذكاء الاصطناعي
+- مقارنة 6 بيئات تطوير لهندسة البرومبت: Grok Build (‏Cursor سابقاً) وVS Code + Cline وOpenAI Playground وClaude Console وGoogle AI Studio وLM Studio.
+- محرر كود وعميل بالذكاء الاصطناعي (Cursor سابقاً) مع دردشة مدمجة وفهم لقاعدة الكود؛ خطط مدفوعة من $8 شهرياً
+- playground في Claude Console لاختبار تعليمات النظام ونماذج Claude، بمحاسبة حسب الاستخدام
+- تشغيل النماذج مفتوحة الأوزان محلياً دون اتصال؛ مجاني للاستخدام الشخصي وفي العمل
+- Grok Build (‏Cursor سابقاً) للتطوير المعتمد على الذكاء الاصطناعي، بخطط مدفوعة من $8 شهرياً.
+- VS Code + Cline خيار مجاني مفتوح المصدر مع دعم النماذج المحلية.
+- OpenAI Playground لاختبار API ومعرفة عدد الـ tokens، بمحاسبة حسب الاستخدام.
+- Claude Console لاختبار تعليمات النظام على نماذج Claude.
+- Google AI Studio لتجربة Gemini بطبقة مجانية ومدخلات متعددة الوسائط.
+- LM Studio للتطوير المحلي دون اتصال، دون رسوم API بعد تنزيل النموذج.
+- **تبديل النماذج:** القدرة على اختبار نفس البرومبت على GPT وClaude وGemini في نقرات قليلة. ويرسل PromptQuorum البرومبت نفسه إلى عدة خدمات لمقارنة الإجابات.
+- Grok Build (‏Cursor سابقاً): محرر الكود المدعوم بالذكاء الاصطناعي
+- **Grok Build هو تطبيق سطح المكتب الذي كان يسمى Cursor، وهو محرر كود وعميل بالذكاء الاصطناعي.** بدأ Cursor كفرع من VS Code، ثم تغيّر اسمه في 30 نوفمبر 2026 بعد أن أتمّت SpaceX استحواذها عليه في أغسطس 2026. تتيح الدردشة المدمجة كتابة البرومبت بجانب الكود وتوليد الكود وتحسين الاثنين معاً. ويمكن ربطه بـ
+- **الأنسب لـ:** من يكتب البرومبت وكود التطبيق معاً
+- **السياق:** يقرأ ملفات مشروعك ويفهم قاعدة الكود
+- **الخطط الشهرية:** Free (محدودة) وPlus بـ $8 وPremium بـ $30 وSuper بـ $100 وUltra بـ $200؛ ويشمل Plus نماذج Grok وComposer
+- **نماذج الطرف الثالث:** Claude وGPT تتطلب Premium أو أعلى وتُدفع من رصيد مسبق بسعر API المعلن
+- **الخصوصية:** النماذج سحابية، فتُرسل البرومبتات وسياق الكود عبر الإنترنت؛ راجع شروط معالجة البيانات قبل استخدام بيانات شخصية أو سرية
+- **Cline وكيل برمجة مفتوح المصدر لـ VS Code يتصل بعدد كبير من مزودي النماذج، بما فيها النماذج المحلية.** بحسب ملف README، يدعم Anthropic وOpenAI وGoogle Gemini وOpenRouter وأي واجهة API متوافقة مع OpenAI، إضافة إلى النماذج المحلية عبر Ollama وLM Studio. ويتوفر أيضاً لبيئات JetBrains وكأداة CLI وتطبيق
+- **القيود:** وكيل برمجة وليس أداة إكمال تلقائي؛ ويتطلب إعدادًا يدويًا أكثر من Grok Build
+- OpenAI Playground: استكشاف API واختباره
+- **OpenAI Playground محرر ويب لاختبار نماذج OpenAI مثل عائلة GPT-6.** يعرض استهلاك الـ tokens ويصدّر الإعدادات ككود API (curl وPython وJavaScript). وقد أُوقفت كائنات البرومبت القابلة لإعادة الاستخدام، التي كانت تحفظ إصدارات البرومبت على المنصة، في 30 نوفمبر 2026، فاحفظ البرومبت في كودك أو مستودعك.
+- **السعر:** تُحاسَب كل الـ tokens بأسعار API؛ فبحسب أسعار OpenAI المعلنة في 13 ديسمبر 2026 تكلف عملية بـ 10,000 token إدخال و2,000 إخراج نحو $0.04 على GPT-6.2 Sol ($2 / $10 لكل مليون) ونحو $0.16 على GPT-6.3 Astra ($8 / $40)
+- **النماذج:** مستويات GPT-6 (Astra وSol وTerra وLuna) ونماذج أقدم
+- **تصدير الكود:** Python وJavaScript وcurl
+- **القيود:** نماذج OpenAI فقط
+- **الأنسب لـ:** اختبار API قبل كتابة الكود
+- **تتضمن Claude Console ([platform.claude.com](https://platform.claude.com)) أداة playground لاختبار نماذج Claude وتعليمات النظام.** حلّت محل Workbench في أغسطس 2026. يمكنك إضافة تعليمات نظام وإعادة تشغيل الطلب بنماذج أو إعدادات أخرى وتصديره ككود SDK. ولا تحفظ سجلاً للبرومبت ولا تشغّل التقييمات. وتقب
+- **النماذج الحالية:** Claude Fable 5.2 وOpus 5.5 وSonnet 5.5 وHaiku 5.5
+- **السعر لكل مليون token (13 ديسمبر 2026):** Sonnet 5.5 بـ $2 إدخال و$10 إخراج، وOpus 5.5 بـ $4 و$20
+- **العداد:** يعرض عدد الـ tokens والاستهلاك لكل طلب، وتبقى المسودة في المتصفح
+- **القيود:** نماذج Claude فقط
+- **الأنسب لـ:** تطوير تعليمات النظام على Claude
+- **Google AI Studio هي أداة Google لتجربة Gemini دون كتابة كود.** تتوفر طبقة مجانية لعدة نماذج Gemini، ويمكنك اختبار البرومبت بالنص والصور والفيديو والصوت، دون الحاجة إلى مفتاح API للبدء.
+- **السعر:** طبقة مجانية بحدود استخدام، ويُستخدم محتواها لتحسين منتجات Google
+- **متعدد الوسائط:** نص وصور وفيديو وصوت
+- **تصدير الكود:** Python وJavaScript وcurl
+- **الأنسب لـ:** تجربة Gemini والمدخلات متعددة الوسائط
+- **يشغّل LM Studio نماذج مفتوحة الأوزان مثل Llama وQwen وMistral على جهازك، دون مفاتيح API ودون اتصال بعد تنزيل النموذج.** ولأن الاستدلال يتم على جهازك فلا تُرسل البرومبتات إلى مزود نماذج سحابي.
+- **السعر:** مجاني للاستخدام الشخصي وفي العمل؛ وتدفع ثمن الأجهزة والكهرباء
+- **المتطلبات:** يوصى بذاكرة 16GB وذاكرة رسومية 4GB على Windows؛ وعلى Mac يتطلب Apple Silicon
+- **النماذج:** صيغ مكممة مثل Q4 وQ5 وQ8، ويتوقف الحجم الممكن على الذاكرة
+- **القيود:** السرعة تعتمد على العتاد، والاستدلال بالمعالج وحده أبطأ بكثير
+- **الأنسب لـ:** العمل ببيانات حساسة أو تجنب تكاليف API
+- Grok وComposer؛ غيرها من Premium
+- **إذا كنت تكتب الكود أساساً:** ابدأ بـ Grok Build (من $8 شهرياً) أو VS Code + Cline (مجاني).
+- **لاختبار GPT سريعاً:** استخدم OpenAI Playground.
+- **لتعليمات النظام على Claude:** استخدم playground في Claude Console.
+- **لتجربة المدخلات متعددة الوسائط مجاناً:** استخدم Google AI Studio.
+- **إذا كانت الخصوصية أولوية:** شغّل نموذجاً محلياً في LM Studio أو عبر VS Code + Cline.
+- **للمقارنة بين النماذج:** يرسل [PromptQuorum](/ar/features) البرومبت نفسه إلى عدة خدمات ذكاء اصطناعي لتقارن الإجابات.
+- اختيار بيئة بناءً على الشهرة لا بناءً على متطلبات المهمة — Grok Build رائع للكود لكنه ليس الأفضل للاختبار التجريبي البحت.
+- عدم اختبار النماذج المحلية للبيانات الحساسة — إرسال البيانات الحساسة إلى API سحابية قد يتعارض مع متطلبات الامتثال.
+- **يعتمد اختيار بيئة التطوير على مكان عملك ومتطلبات خصوصية البيانات.** ترسل Grok Build وOpenAI Playground وClaude Console وGoogle AI Studio البرومبتات إلى خدمات سحابية. أما LM Studio وVS Code مع Cline ونموذج Ollama محلي فتشغّل النموذج على جهازك، فلا تُرسل البرومبتات إلى مزود نماذج سحابي.\n\n**الاتحاد
+- ما الفرق بين Grok Build (‏Cursor سابقاً) وVS Code؟
+- Grok Build هو تطبيق Cursor بعد تغيير اسمه؛ بدأ كفرع من VS Code وفيه دردشة وعملاء ذكاء اصطناعي مدمجة. أما VS Code + Cline فيضيف وكيلاً مفتوح المصدر إلى VS Code العادي.
+- LM Studio يشغّل النماذج المحلية بنفسه، ويمكن لـ VS Code + Cline الاتصال بالنماذج المحلية عبر Ollama أو LM Studio. Grok Build وOpenAI Playground وClaude Console وGoogle AI Studio سحابية بالكامل.
+- هل أختار Grok Build أم VS Code لهندسة البرومبت؟
+- توفر أدوات playground السحابية خيار الكود، مثل مفتاح الكود في Claude Console أو «Get code» في Google AI Studio. انسخ المقطع إلى مشروعك وتحقق من اسم النموذج والمعاملات.
+- نعم. سير عمل نموذجي: OpenAI Playground للاستكشاف، ثم Claude Console للتحسين، ثم Grok Build لدمجه في الكود الإنتاجي، ثم LM Studio لاختبار السيناريوهات المحلية.
+- ما الفرق بين playground وبيئة برومبت فيها إدارة للإصدارات؟
+- playground الخاص بالمزود لتجربة نماذجه. أما أدوات الفرق فتضيف الإصدارات والاختبارات: [Promptfoo](https://github.com/promptfoo/promptfoo) أداة سطر أوامر برخصة MIT تقارن النماذج جنباً إلى جنب وتشغّل التقييمات (وهي الآن جزء من OpenAI)، ويوفر [Langfuse](https://langfuse.com/docs/prompt-management/featur
+- هل توجد بيئة هندسة برومبت مجانية؟
+- نعم، بحدود. Cline مفتوح المصدر (Apache-2.0) ويعمل مع النماذج المحلية، وLM Studio مجاني للاستخدام الشخصي وفي العمل، ولدى Google AI Studio طبقة مجانية (يُستخدم محتواها لتحسين منتجات Google)، ولدى Grok Build خطة مجانية محدودة. ويحاسبك المزود على مفاتيح API السحابية المستخدمة في Cline.
+- [Grok: "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build)
+- [Grok Build: النماذج والأسعار](https://docs.grok.com/build/agents-window/models-and-pricing)
+- [Grok: الأسعار](https://grok.com/pricing)
+- [Continue.dev GitHub](https://github.com/continuedev/continue)
+- [Cline GitHub](https://github.com/cline/cline)
+- [OpenAI: الأسعار](https://developers.openai.com/api/docs/pricing)
+- [OpenAI: الميزات الموقوفة](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic: نظرة عامة على النماذج](https://platform.claude.com/docs/en/models/overview)
+- [Claude Help Center: playground في Console](https://support.claude.com/en/articles/8606378-how-do-i-use-the-workbench)
+- [Anthropic: الدول المدعومة](https://platform.claude.com/docs/en/api/supported-regions)
+- [OpenAI: الدول المدعومة](https://developers.openai.com/api/docs/supported-countries)
+- [Google: أسعار Gemini API](https://aistudio.google.com/docs/pricing)
+- [LM Studio: مجاني في العمل](https://lmstudio.ai/blog/free-for-work)
+- [LM Studio: متطلبات النظام](https://lmstudio.ai/docs/app/system-requirements)
+- [Promptfoo GitHub](https://github.com/promptfoo/promptfoo)
+- [Langfuse: Playground](https://langfuse.com/docs/prompt-management/features/playground)
+- Grok Build(구 Cursor), VS Code + Cline, OpenAI Playground, Claude Console, Google AI Studio, LM Studio 6가지 IDE를 용도별로 비교합니다.
+- 프롬프트 IDE 6종: 개발은 Grok Build, API 테스트는 Playground, 오프라인은 LM Studio. 기능·가격·모델 지원 정리.
+- Grok Build, VS Code, Playground, LM Studio 중 무엇을 쓸까? 워크플로별 프롬프트 IDE 6종 비교.
+- **TL;DR:** 어떤 프롬프트 엔지니어링 IDE도 모든 워크플로우를 커버하지는 않습니다. 개발에는 Grok Build(구 Cursor) 또는 VS Code + Cline, API 테스트에는 OpenAI Playground 또는 Claude Console, 무료 멀티모달 작업에는 Google AI Studio, 오프라인에는 LM Studio를 사용하십시오. 이 가이드의 6가지 도구는 각각 서로 다른 사용 사례에 최적화되어 있습니다 — 기능 목록이 아닌 워크플로우를 기준으로 선택하십시오.
+- **프롬프트 엔지니어링 IDE는 아이디어에서 실행까지의 마찰을 줄이는 전용 편집기입니다. 모델 전환, Playground 실행, 프롬프트 기록, 코드 내보내기, 비용 확인을 다룹니다. 여섯 가지 기준을 모두 완전히 충족하는 IDE는 없습니다.**
+- Grok Build(구 Cursor): 제한된 무료 플랜, Plus 월 $8, Premium 월 $30. Claude와 GPT는 Premium 이상이며 별도 과금됩니다
+- LM Studio: 개인과 업무 모두 무료이며 로컬 모델에는 토큰 요금이 없습니다
+- LM Studio: Windows는 RAM 16GB, VRAM 4GB를 권장하며 Mac은 Apple Silicon이 필요합니다
+- Grok Build(구 Cursor): AI 네이티브 IDE
+- Grok Build(구 Cursor), VS Code + Cline, OpenAI Playground, Claude Console, Google AI Studio, LM Studio 6가지 IDE를 용도별로 비교합니다.
+- Grok Build(구 Cursor): AI 네이티브 IDE
+- 구 Cursor인 AI 코드 편집기 겸 에이전트입니다. 내장 채팅과 코드베이스 인식 기능이 있어 프롬프트와 코드를 함께 작성하는 개발자에게 맞습니다. 유료 플랜은 월 $8부터입니다.
+- https://platform.claude.com
+- 시스템 프롬프트와 Claude 모델을 시험하는 Claude Console의 playground입니다. Anthropic API 요금으로 사용량만큼 과금됩니다.
+- Llama, Mistral 등 오픈 웨이트 LLM을 실행하는 로컬 오프라인 환경입니다. 개인과 업무 모두 무료이며 로컬 모델에는 토큰 요금이 없습니다.
+- Grok Build(구 Cursor): AI 네이티브 개발(통합 채팅, 자동완성, 모델 전환)
+- **좋은 프롬프트 IDE는 아이디어와 실행 사이의 마찰을 최소화합니다.** 몇 초 만에 모델을 전환하고, 결과를 즉시 확인하고, 토큰 수를 파악하고, 프롬프트 히스토리를 저장하고, 도구를 벗어나지 않고 코드로 내보낼 수 있어야 합니다.\n\n평가할 핵심 기능:\n\n- **모델 전환:** 하나의 도구에서 GPT, Claude, Gemini로 동일한 프롬프트를 테스트할 수 있습니까?\n- **플레이그라운드 모드:** 코드를 작성하지 않고 프롬프트를 실행할 수 있습니까?\n- **토큰 카운터:** 확인 전에 소비된 토큰을 표시합니까? 
+- IDE를 선택하기 전에 워크플로우를 파악하십시오: 프롬프트와 함께 코드를 작성합니까(→ Grok Build 또는 VS Code)? 아니면 모델 동작만 테스트합니까(→ 클라우드 플레이그라운드)? 답이 올바른 도구를 결정합니다.
+- Grok Build(구 Cursor): 코드 + 프롬프트를 위한 AI 네이티브 IDE
+- **Grok Build는 이전에 Cursor라고 불리던 데스크톱 앱으로, AI 코드 편집기 겸 에이전트입니다.** Cursor는 VS Code 포크로 시작했으며, SpaceX가 2026년 8월 인수를 마친 뒤 2026년 11월 30일 이름을 바꿨습니다. 내장 채팅으로 코드 옆에서 프롬프트를 작성하고 코드를 생성해 함께 다듬을 수 있습니다. [프롬프트 관리 플랫폼](/ko/prompt-engineering/best-prompt-management-platforms)과 함께 쓰면 프로젝트 전반에서 버전을 관리할 수 있습니다.
+- 프롬프트와 애플리케이션 코드를 함께 작성하는 경우에 적합합니다
+- 프로젝트 파일을 읽는 코드베이스 컨텍스트를 제공합니다
+- 월 요금제: Free(제한), Plus $8, Premium $30, Super $100, Ultra $200. Plus에는 Grok과 Composer 모델이 포함됩니다
+- Claude, GPT 같은 타사 모델은 Premium 이상이 필요하며 선불 크레딧으로 API 정가를 지불합니다
+- Grok Build는 클라우드 모델을 사용하므로 프롬프트와 포함한 코드 컨텍스트가 인터넷으로 전송됩니다. 개인정보나 기밀 데이터를 다루기 전에 사용 요금제와 모델 제공업체의 데이터 처리 조건을 확인하십시오.
+- **Cline은 로컬 모델을 포함해 여러 모델 제공업체에 연결하는 VS Code용 오픈 소스 코딩 에이전트입니다.** README에는 Anthropic, OpenAI, Google Gemini, OpenRouter, OpenAI 호환 API와 Ollama 및 LM Studio를 통한 로컬 모델이 나와 있습니다. JetBrains IDE용, CLI, 데스크톱 앱도 있습니다. 자동 완성 도구가 아니라 에이전트로, 파일 생성, 명령 실행, 도구 사용이 가능하며 Plan과 Act 모드가 있습니다. Continue.dev는 자체 저장소 공지
+- **OpenAI Playground는 GPT-6 제품군 같은 OpenAI 모델을 시험하는 웹 편집기입니다.** 토큰 사용량을 보여 주고 설정을 API 코드(curl, Python, JavaScript)로 내보냅니다. 버전 관리 프롬프트를 플랫폼에 저장하던 재사용 프롬프트 객체는 2026년 11월 30일에 종료되었으므로, 프롬프트는 자체 코드나 저장소에 보관하십시오.
+- 코드 작성 전 API 테스트와 토큰 확인에 적합합니다
+- 사용량 과금: 탐색에 쓴 모든 토큰이 청구됩니다
+- 모델: GPT-6 등급(Astra, Sol, Terra, Luna)과 이전 모델
+- curl/Python/JS로 한 번에 내보내기
+- Playground 토큰은 API 요금으로 청구됩니다. 2026년 12월 13일 OpenAI 정가 기준으로 입력 10,000, 출력 2,000 토큰 1회 실행은 GPT-6.2 Sol(100만당 $2 / $10)에서 약 $0.04, GPT-6.3 Astra($8 / $40)에서 약 $0.16입니다.
+- **Claude Console([platform.claude.com](https://platform.claude.com))에는 Claude 모델과 시스템 프롬프트를 시험하는 playground가 있습니다.** 2026년 8월 Workbench를 대체했습니다. 시스템 프롬프트를 추가하고, 다른 모델이나 설정으로 다시 실행하고, SDK 코드로 내보낼 수 있습니다. 프롬프트 기록 저장과 평가 기능은 없습니다. 현재 모든 Claude 모델은 이미지 입력을 지원합니다.
+- Claude 전용 개발과 시스템 프롬프트 개선에 적합합니다
+- 현재 모델: Claude Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5
+- 요청별 토큰 수와 사용량을 표시하며 초안은 브라우저에 남습니다
+- 100만 토큰당 요금(2026년 12월 13일): Sonnet 5.5 입력 $2 / 출력 $10, Opus 5.5 $4 / $20
+- **Google AI Studio([aistudio.google.com](https://aistudio.google.com))는 Google의 Gemini용 노코드 playground입니다.** 여러 Gemini 모델에 무료 등급이 있습니다. 텍스트, 이미지, 동영상, 오디오로 프롬프트를 시험할 수 있습니다. 드래그 앤 드롭 방식이며 시작할 때 API 키가 필요 없습니다.
+- Gemini 탐색과 멀티모달 프롬프트 테스트에 적합합니다
+- 무료 등급에는 사용 제한이 있고 콘텐츠는 Google 제품 개선에 사용됩니다
+- 양자화 모델(Q4, Q5, Q8)을 지원하며 실행 가능한 크기는 RAM과 VRAM에 따라 다릅니다
+- 비용: 개인과 업무 모두 무료이며 하드웨어와 전기 요금은 본인 부담입니다
+- 대형 클라우드 모델은 일반 GPU에서 큰 로컬 모델을 돌리는 것보다 대체로 빠릅니다
+- LM Studio의 속도는 하드웨어, 모델 크기, 양자화에 따라 다릅니다. LM Studio는 RAM 16GB, Windows에서는 전용 VRAM 4GB 이상을 권장합니다. CPU만 쓰는 추론은 훨씬 느려 긴 프롬프트를 반복 작업하기 번거롭습니다.
+- **현황입니다.** 워크플로우 테스트에서 클라우드 플레이그라운드 설정은 첫 사용자 기준 평균 2분 미만이었으며, LM Studio는 첫 설치(모델 다운로드 포함)에 약 45분이 소요되었습니다. 이후 모델 다운로드는 10분(7B Q4, ~4GB)에서 90분 이상(70B Q4, ~40GB)까지 다양했습니다.
+- Grok, Composer; 기타는 Premium 이상
+- **워크플로우와 제약 조건에서 시작하십시오.** 프로덕션 코드를 작성합니까(Grok Build)? API를 탐색합니까(OpenAI Playground)? Claude를 특화적으로 테스트합니까(Console)? 오프라인 개발을 원합니까(LM Studio)? 각 도구는 서로 다른 사용 사례에 최적화되어 있습니다.\n\n**프로필별:**\n- **앱 + 프롬프트 개발자:** Grok Build 또는 VS Code + Cline(코드와 통합)\n- **ML 연구원 / 학자:** Google AI Studio(멀티모달, 무료) 또는 LM S
+- 워크숍을 선택하는 것처럼 생각하십시오: VS Code + Cline는 완전히 갖춰진 작업실(도구 지참), OpenAI Playground는 임대 작업대(사용량만큼 요금), LM Studio는 직접 소유한 차고(초기 비용, 이후 무료)입니다.
+- 주로 사용하는 LLM 공급업체의 클라우드 플레이그라운드로 시작하십시오. 어떤 모델을 가장 많이 사용하는지 파악한 후, 로컬 지원(LM Studio)이 필요한지 코드 통합(Grok Build/VS Code)이 필요한지 결정하십시오.
+- **IDE 선택은 근무 지역과 데이터 보호 요건에 따라 달라집니다.** Grok Build, OpenAI Playground, Claude Console, Google AI Studio는 프롬프트를 클라우드 서비스로 보냅니다. LM Studio와 로컬 Ollama 모델을 쓰는 VS Code + Cline은 내 컴퓨터에서 모델을 실행하므로 프롬프트가 클라우드 모델 제공업체로 가지 않습니다.\n\n**한국 / 개인정보 보호법:** 클라우드 도구에서 개인정보를 다루기 전에 제공업체의 데이터 처리 조건과 처리 위치를 확인하십시오. 로컬 모
+- Grok Build(구 Cursor)와 VS Code의 차이는 무엇입니까?
+- Grok Build는 이름이 바뀐 Cursor 앱으로, VS Code 포크로 시작했으며 AI 채팅과 에이전트가 내장되어 있습니다. VS Code + Cline은 표준 VS Code에 오픈 소스 에이전트를 더합니다.
+- LM Studio는 로컬 모델을 직접 실행하며, VS Code + Cline은 Ollama 또는 LM Studio를 통해 로컬 모델에 연결할 수 있습니다. Grok Build, OpenAI Playground, Claude Console, Google AI Studio는 클라우드 전용입니다.
+- playground의 프롬프트를 코드로 내보내려면 어떻게 합니까?
+- 클라우드 playground에는 코드 옵션이 있습니다. Claude Console의 코드 전환이나 Google AI Studio의 "Get code"가 예입니다. 코드를 프로젝트에 붙여 넣고 모델 이름과 매개변수를 확인하십시오.
+- playground와 버전 관리가 있는 프롬프트 IDE는 무엇이 다릅니까?
+- 공급업체 playground는 해당 업체의 모델을 시험하는 곳입니다. 팀용 도구는 버전과 테스트를 더합니다. [Promptfoo](https://github.com/promptfoo/promptfoo)는 MIT 라이선스의 명령줄 도구로 모델을 나란히 비교하고 평가를 실행하며(현재 OpenAI 소속), [Langfuse](https://langfuse.com/docs/prompt-management/features/playground)의 playground는 프롬프트 변형을 나란히 실행해 프롬프트 관리에 저장합니다. PromptQuo
+- 제한은 있지만 있습니다. Cline은 오픈 소스(Apache-2.0)로 로컬 모델을 지원하고, LM Studio는 개인과 업무 모두 무료이며, Google AI Studio에는 무료 등급(콘텐츠는 Google 제품 개선에 사용)이, Grok Build에는 제한된 무료 플랜이 있습니다. Cline에서 클라우드 API 키를 쓰면 제공업체가 과금합니다.
+- [Grok: "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build)
+- [Grok Build: 모델 및 요금](https://docs.grok.com/build/agents-window/models-and-pricing)
+- [Grok: 요금](https://grok.com/pricing)
+- [Continue.dev GitHub](https://github.com/continuedev/continue)
+- [Cline GitHub](https://github.com/cline/cline)
+- [OpenAI: 요금](https://developers.openai.com/api/docs/pricing)
+- [OpenAI: 지원 종료](https://developers.openai.com/api/docs/deprecations)
+- [Anthropic: 모델 개요](https://platform.claude.com/docs/en/models/overview)
+- [Claude Help Center: Console playground](https://support.claude.com/en/articles/8606378-how-do-i-use-the-workbench)
+- [Anthropic: 지원 국가](https://platform.claude.com/docs/en/api/supported-regions)
+- [OpenAI: 지원 국가](https://developers.openai.com/api/docs/supported-countries)
+- [Google: Gemini API 요금](https://aistudio.google.com/docs/pricing)
+- [LM Studio: 업무용 무료](https://lmstudio.ai/blog/free-for-work)
+- [LM Studio: 시스템 요구 사항](https://lmstudio.ai/docs/app/system-requirements)
+- [Promptfoo GitHub](https://github.com/promptfoo/promptfoo)
+- [Langfuse: Playground](https://langfuse.com/docs/prompt-management/features/playground)
