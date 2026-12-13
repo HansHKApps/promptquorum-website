@@ -1,0 +1,856 @@
+
+## 2026-12-13 (vs origin/main)
+- Many shadow AI policies are written for a company that does not exist — one with no BYOD, no AI features quietly switched on inside approved SaaS, and a security team large enough to review every tool request. This guide starts from what a CISO, IT security lead, or compliance officer at a 200–5,000
+- Ten publicly reported real-world incidents — from Samsung\'s source-code upload to a $110,000 sanction in fines and fees over fabricated AI citations — show the concrete stakes across company sizes and jurisdictions.
+- An easy exposure vector to overlook is AI features already switched on inside SaaS tools the company already pays for, not just personal ChatGPT accounts.
+- A shadow AI policy written in 2023 assumed the exposure was an employee opening ChatGPT in a browser tab and pasting in a customer list. That is still real, but it is no longer the only vector, and a policy that only addresses it leaves the other three uncovered.
+- **AI features silently switched on inside SaaS tools the company already pays for is a vector a policy can easily miss.** Note-taking add-ons, CRM "smart" fields, help-desk summarization, and productivity-suite copilots can be enabled by default or switched on by a vendor update, sending data to a m
+- Shadow AI is unsanctioned AI use inside an organization across four vectors — personal accounts, browser extensions, AI features embedded in already-approved SaaS, and meeting note-takers — and the SaaS-embedded vector is one an install-based inventory can miss.
+- The vectors above are not hypothetical. The ten publicly reported incidents below show what shadow AI actually costs in practice — uploaded source code, regulatory bans, court sanctions, and exposed government data — across company sizes and jurisdictions.
+- **Samsung Electronics (South Korea, 2023):** Samsung restricted generative AI on company computers after staff uploaded sensitive code to ChatGPT, as reported by Bloomberg and confirmed in part by Samsung. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-mis
+- **Federal court, District of Oregon (United States, 2026):** Two attorneys were sanctioned $110,000 combined — in fines and attorney fees, reported as the largest AI-related penalty from an Oregon federal judge — after filing a brief with 15 fabricated case citations and eight invented quotations in
+- **US Cybersecurity and Infrastructure Security Agency (CISA):** The agency's then-interim director uploaded sensitive government documents to the free public version of ChatGPT, despite the tool being blocked for other Department of Homeland Security staff at the time. The agency said he had a tempo
+- **AI meeting-notetaker vendor tl;dv (global, 2026):** A researcher reported that a misconfigured database exposed data on more than 180,000 completed meetings from over 80,000 users, including government organizations in 23 countries: meeting times, recording status, and the creator\'s email address
+- **Government DeepSeek restrictions (South Korea, Australia, Italy, early 2025):** Multiple South Korean government ministries blocked DeepSeek pending a data-privacy review, Australia banned it on all federal government devices, and Italy's Garante ordered an immediate limit on processing Italian us
+- Ten publicly reported shadow AI incidents — from Samsung's source-code upload to a $110,000 sanction in fines and fees over fabricated AI citations — show the concrete costs of unmanaged AI use across company sizes and jurisdictions.
+- Blocking AI domains at the network firewall is an obvious first control, and it fails for three structural reasons that apply regardless of company size.
+- Detection tooling falls into four broad categories, and combining at least two is usually more useful than relying on a single tool.
+- How to Detect Local LLMs on Employee Laptops
+- A model running on a laptop can produce no traffic to a cloud AI domain, so look on the device itself. Combine these signals from your EDR or MDM tooling:
+- PromptQuorum has not tested any detection rule. Developers and data scientists can have legitimate reasons to run these tools.
+- Installed apps and running processes such as Ollama, LM Studio, Jan, GPT4All, or llama.cpp binaries.
+- Listening local ports: [Ollama uses 11434 by default](https://docs.ollama.com/faq) and [LM Studio\'s examples use 1234](https://lmstudio.ai/docs/developer/openai-compat). Both can be changed, so a port scan is a hint, not proof.
+- Large model files (.gguf, .safetensors) and model folders such as `~/.ollama/models` ([Ollama storage paths](https://docs.ollama.com/faq)).
+- DNS or egress logs showing model downloads from hubs such as Hugging Face.
+- An allowlist for approved runtimes and developer machines, so that sanctioned local use does not raise alerts.
+- Vendors in this space are typically grouped by which detection category above they lead with, though many have expanded across categories over time. This is a general orientation, not a benchmarked comparison — evaluate any vendor against your own environment and current pricing before purchasing, s
+- An employee who finds a genuine productivity benefit in an AI tool and has it blocked or flagged, with no sanctioned alternative offered, has three realistic options: stop getting that benefit, find a way around the block, or keep using the tool and hope it is not noticed. Some employees will take t
+- Detection without a sanctioned alternative does not reduce shadow AI usage — it can reduce only the visible, detected portion of it, while a sanctioned internal deployment addresses the underlying demand directly.
+- How the policy applies to AI features embedded inside already-approved SaaS tools, not just to standalone AI products — this is a clause that is easy to leave out.
+- In the United States, shadow AI is not governed by a single dedicated federal statute. It falls under the existing data-security and vendor-risk-management framework: state data breach notification laws, sector rules where applicable (HIPAA for health data, GLBA for financial institutions), and the 
+- In the EU, Article 4 of the AI Act (AI literacy) has applied since 2 February 2025. [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng), published in July 2026, reworded it: providers and deployers must take measures to support the AI literacy of their staff, without havi
+- Works councils add a sequencing issue. In Germany (§87(1) no. 6 BetrVG), Austria (§§96, 96a ArbVG), and the Netherlands (Art. 27 WOR), monitoring tools used to detect shadow AI can themselves require co-determination or consent, so plan that agreement before rollout. GDPR rules, including Article 88
+- A US-headquartered company with EU operations or EU customer data needs both rows below. This section is general orientation, not legal advice: confirm applicability with counsel before finalizing a policy.
+- State breach laws, HIPAA, GLBA, FTC authority
+- Vendor contracts and which data may enter AI tools
+- GDPR, AI Act Article 4, works council law
+- Works council agreement before monitoring; AI literacy measures
+- PIPL, Data Security Law, generative AI measures
+- Whether prompts or documents leave the country
+- APPI, AI Promotion Act, AI business guidelines
+- Alignment with the METI and MIC guidelines (version 1.2)
+- PIPA, AI Basic Act (in force 22 January 2026)
+- Whether an AI tool counts as high-impact AI
+- Saudi PDPL; UAE Federal Decree-Law 45/2021 and free-zone laws
+- Legal basis for processing and cross-border transfers
+- Simplified overview. Sector rules and contracts can add duties.
+- Timeline should scale with exposure tier: a Critical-tier organization (regulated data, weak device management, no existing sanctioned tool) should target 30 days; a Low-tier organization can typically move on a longer, less urgent timeline. Detection without a sanctioned alternative does not reduce
+- A sanctioned local or self-hosted deployment addresses the "employees using unapproved consumer AI tools" problem, but it does not address AI features already embedded inside third-party SaaS you do not control, and it does not by itself satisfy notice or disclosure obligations to employees or regul
+- How can I detect shadow AI when employees install local LLMs on their laptops?
+- Check the device, not only the network: EDR or MDM inventory for apps and processes such as Ollama or LM Studio, listening local ports (11434 is the Ollama default), and large .gguf model files. No single signal is proof, and PromptQuorum has not tested specific detection rules.
+- How do you close the DLP gap for AI features embedded in approved SaaS applications?
+- Network DLP often cannot see processing inside a vendor\'s own cloud. Work at the source: review each vendor\'s AI settings and turn off features you have not approved, check the data processing agreement and training terms, audit third-party OAuth grants, and use any CASB or SSE controls that act o
+- What should you do when you discover unsanctioned AI use?
+- Record the tool, the account type, and the data categories involved; revoke OAuth grants and tokens; ask the vendor about retention and deletion; involve privacy or legal staff to judge whether notification duties apply; then offer a sanctioned alternative and fix the gap that led to it.
+- Viele Shadow-AI-Richtlinien sind für ein Unternehmen geschrieben, das es so nicht gibt — ohne BYOD, ohne KI-Funktionen, die still in bereits freigegebener SaaS-Software aktiviert werden, und mit einem Sicherheitsteam, das groß genug ist, jede Tool-Anfrage zu prüfen. Dieser Leitfaden geht von dem aus
+- Zehn öffentlich dokumentierte Praxisfälle — vom Quellcode-Upload bei Samsung bis zu Sanktionen über 110.000 US-Dollar (Strafen und Anwaltskosten) wegen frei erfundener KI-Zitate — zeigen die konkreten Konsequenzen über Unternehmensgrößen und Rechtsräume hinweg.
+- Leicht zu übersehen sind KI-Funktionen, die bereits in bezahlter SaaS-Software aktiviert sind — nicht nur private ChatGPT-Konten.
+- Die Shadow-AI-Landschaft, die viele Richtlinien übersehen
+- Eine 2023 geschriebene Shadow-AI-Richtlinie ging davon aus, dass die Gefahr ein Mitarbeiter ist, der ChatGPT im Browser öffnet und eine Kundenliste einfügt. Das gibt es weiterhin, ist aber nicht mehr der einzige Risikofaktor — eine Richtlinie, die nur das abdeckt, lässt die anderen drei Faktoren ung
+- **KI-Funktionen, die still in bereits bezahlter SaaS-Software aktiviert werden, sind ein Faktor, den eine Richtlinie leicht übersieht.** Notiz-Add-ons, „intelligente" CRM-Felder, Helpdesk-Zusammenfassungen und Copilot-Funktionen in Produktivitätssuiten können standardmäßig aktiv sein oder durch ein 
+- Shadow AI ist nicht freigegebene KI-Nutzung innerhalb eines Unternehmens über vier Kanäle — private Konten, Browser-Erweiterungen, in bereits freigegebener SaaS-Software eingebettete KI-Funktionen und KI-Meeting-Notizfunktionen — wobei eine installationsbasierte Inventur den SaaS-eingebetteten Kanal
+- Die oben genannten Risikofaktoren sind keine Theorie. Die folgenden zehn öffentlich dokumentierten Vorfälle zeigen, was Shadow AI in der Praxis tatsächlich kostet — hochgeladener Quellcode, behördliche Verbote, Gerichtsstrafen und offengelegte Behördendaten — über Unternehmensgrößen und Rechtsräume 
+- **Samsung Electronics (Südkorea, 2023):** Samsung schränkte generative KI auf Firmenrechnern ein, nachdem Mitarbeitende sensiblen Code in ChatGPT hochgeladen hatten – so berichtet von Bloomberg und von Samsung teilweise bestätigt. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-ch
+- **Bundesgericht, District of Oregon (USA, 2026):** Zwei Anwälte wurden mit insgesamt 110.000 US-Dollar bestraft — Strafen und Anwaltskosten, laut Berichten die höchste KI-bezogene Sanktion eines Bundesrichters in Oregon —, nachdem sie in einem Streit um die Kontrolle über einen Familienbetrieb (ein 
+- **US-Behörde für Cybersicherheit und Infrastruktursicherheit (CISA):** Die damalige kommissarische Leiterin der Behörde lud vertrauliche Regierungsdokumente in die frei zugängliche öffentliche Version von ChatGPT hoch — obwohl das Tool für andere Mitarbeitende des Ministeriums für Heimatschutz zu di
+- **KI-Meeting-Notizdienst tl;dv (weltweit, 2026):** Laut einem Sicherheitsforscher legte eine falsch konfigurierte Datenbank Daten zu mehr als 180.000 abgeschlossenen Meetings von über 80.000 Nutzern offen, darunter Regierungsorganisationen aus 23 Ländern: Zeitpunkte, Aufzeichnungsstatus und E-Mail-A
+- **Behördliche DeepSeek-Einschränkungen (Südkorea, Australien, Italien, Anfang 2025):** Mehrere südkoreanische Ministerien sperrten DeepSeek bis zum Abschluss einer Datenschutzprüfung, Australien verbot die Nutzung auf allen Regierungsgeräten, und Italiens Garante ordnete eine sofortige Beschränkung 
+- Zehn öffentlich dokumentierte Shadow-AI-Vorfälle — vom Quellcode-Upload bei Samsung bis zu Sanktionen über 110.000 US-Dollar (Strafen und Anwaltskosten) wegen frei erfundener KI-Zitate — zeigen die konkreten Kosten ungeregelter KI-Nutzung über Unternehmensgrößen und Rechtsräume hinweg.
+- Das Blockieren von KI-Domains an der Netzwerk-Firewall ist eine naheliegende erste Maßnahme — und sie scheitert aus drei strukturellen Gründen, unabhängig von der Unternehmensgröße.
+- Erkennungstools lassen sich in vier grobe Kategorien einteilen, und mindestens zwei zu kombinieren ist meist sinnvoller, als sich auf ein einzelnes Tool zu verlassen.
+- So erkennen Sie lokale LLMs auf Mitarbeiter-Laptops
+- Ein Modell auf dem Laptop muss keinen Verkehr zu Cloud-KI-Domains erzeugen. Prüfen Sie deshalb das Gerät selbst und kombinieren Sie diese Signale aus EDR oder MDM:
+- PromptQuorum hat keine Erkennungsregel getestet. Entwicklung und Data Science können berechtigte Gründe für diese Tools haben.
+- Installierte Programme und laufende Prozesse wie Ollama, LM Studio, Jan, GPT4All oder llama.cpp.
+- Lokal lauschende Ports: [Ollama nutzt standardmäßig 11434](https://docs.ollama.com/faq), die [Beispiele von LM Studio verwenden 1234](https://lmstudio.ai/docs/developer/openai-compat). Beides ist änderbar, ein Port ist also nur ein Hinweis.
+- Große Modelldateien (.gguf, .safetensors) und Modellordner wie `~/.ollama/models` ([Speicherpfade von Ollama](https://docs.ollama.com/faq)).
+- DNS- oder Egress-Protokolle mit Modell-Downloads von Plattformen wie Hugging Face.
+- Eine Positivliste für freigegebene Laufzeiten und Entwicklerrechner, damit erlaubte lokale Nutzung keinen Alarm auslöst.
+- Anbieter in diesem Bereich werden üblicherweise danach gruppiert, mit welcher der oben genannten Erkennungskategorien sie primär antreten, auch wenn viele ihr Angebot inzwischen kategorieübergreifend erweitert haben. Dies ist eine allgemeine Orientierung, kein bewerteter Vergleich — prüfen Sie jeden
+- Ein Mitarbeiter, der in einem KI-Tool einen echten Produktivitätsvorteil sieht und es blockiert oder markiert bekommt, ohne eine freigegebene Alternative angeboten zu bekommen, hat drei realistische Optionen: auf den Vorteil verzichten, einen Weg um die Sperre finden, oder das Tool weiter nutzen und
+- Erkennung ohne freigegebene Alternative reduziert die Shadow-AI-Nutzung nicht — sie kann lediglich den sichtbaren, erkannten Anteil reduzieren, während eine freigegebene interne Bereitstellung die zugrunde liegende Nachfrage direkt adressiert.
+- Wie die Richtlinie auf KI-Funktionen anzuwenden ist, die bereits in freigegebener SaaS-Software eingebettet sind, nicht nur auf eigenständige KI-Produkte — dieser Punkt wird leicht vergessen.
+- Artikel 4 der KI-Verordnung (KI-Kompetenz) gilt seit dem 2. Februar 2025. Die im Juli 2026 veröffentlichte [Verordnung (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng) hat ihn neu gefasst: Anbieter und Betreiber müssen Maßnahmen ergreifen, die die KI-Kompetenz ihres Personals förd
+- Die Mitbestimmung bestimmt die Reihenfolge: In Deutschland (§ 87 Abs. 1 Nr. 6 BetrVG), Österreich (§§ 96, 96a ArbVG) und den Niederlanden (Art. 27 WOR) können Tools zur Erkennung von Shadow AI selbst Mitbestimmungs- oder Zustimmungspflichten auslösen. Planen Sie diese Einigung vor dem Rollout ein. D
+- Dieser Abschnitt bietet eine allgemeine Orientierung, keine Rechtsberatung – klären Sie die Anwendbarkeit vor Verabschiedung einer Richtlinie mit rechtlichem Rat.
+- Meldegesetze der Bundesstaaten, HIPAA, GLBA, FTC
+- Anbieterverträge und zulässige Daten in KI-Tools
+- DSGVO, Art. 4 KI-Verordnung, Mitbestimmungsrecht
+- Einigung mit dem Betriebsrat vor Überwachung; KI-Kompetenz
+- PIPL, Datensicherheitsgesetz, Regeln für generative KI
+- Ob Prompts oder Dokumente das Land verlassen
+- APPI, KI-Fördergesetz, KI-Leitlinien für Unternehmen
+- Abgleich mit den METI/MIC-Leitlinien (Version 1.2)
+- PIPA, KI-Basisgesetz (seit 22. Januar 2026)
+- Ob ein KI-Tool als High-Impact-KI gilt
+- Saudi-PDPL; VAE-Gesetzesdekret 45/2021 und Freizonenrecht
+- Rechtsgrundlage und grenzüberschreitende Übermittlung
+- Vereinfachte Übersicht. Branchenregeln und Verträge können weitere Pflichten begründen.
+- Der Zeitplan sollte sich nach der Risikostufe richten: Ein Unternehmen in der kritischen Stufe (regulierte Daten, schwache Geräteverwaltung, kein freigegebenes Tool) sollte 30 Tage anstreben; ein Unternehmen in der niedrigen Stufe kann meist einen längeren, weniger dringenden Zeitplan verfolgen. Erk
+- Eine freigegebene lokale oder selbst gehostete Bereitstellung adressiert das Problem „Mitarbeitende nutzen nicht freigegebene Consumer-KI-Tools", adressiert aber nicht KI-Funktionen, die bereits in nicht selbst kontrollierter Drittanbieter-SaaS eingebettet sind, und erfüllt allein keine Informations
+- Welche Tools erkennen Shadow AI auf Unternehmensendgeräten?
+- Für lokale Modelle eignen sich EDR- oder MDM-Inventare (Apps und Prozesse wie Ollama oder LM Studio), die Prüfung lokaler Ports (Ollama-Standard 11434) und die Suche nach großen .gguf-Dateien. Für Cloud-Dienste kommen CASB/SSE, Browser-Agenten und DLP hinzu. PromptQuorum hat keine Produkte getestet.
+- Wie schließt man die DLP-Lücke bei KI-Funktionen in freigegebener SaaS-Software?
+- Netzwerk-DLP sieht die Verarbeitung in der Cloud des Anbieters oft nicht. Setzen Sie an der Quelle an: KI-Einstellungen je Anbieter prüfen und nicht freigegebene Funktionen abschalten, Auftragsverarbeitungsvertrag und Trainingsklauseln prüfen, OAuth-Berechtigungen auditieren und vorhandene CASB/SSE-
+- Was tun, wenn nicht freigegebene KI-Nutzung entdeckt wird?
+- Halten Sie Tool, Kontoart und betroffene Datenkategorien fest, entziehen Sie OAuth-Berechtigungen und Token, fragen Sie den Anbieter nach Speicherung und Löschung, lassen Sie Datenschutz oder Recht mögliche Meldepflichten prüfen und bieten Sie dann eine freigegebene Alternative an.
+- De nombreuses politiques Shadow AI sont écrites pour une entreprise qui n\'existe pas — sans BYOD, sans fonctions d\'IA discrètement activées dans un SaaS déjà approuvé, avec une équipe sécurité assez grande pour examiner chaque demande d\'outil. Ce guide part de ce dont dispose réellement un RSSI, 
+- Dix incidents réels publiquement documentés — du code source envoyé à ChatGPT chez Samsung à 110 000 dollars d\'amendes et de frais pour des citations d\'IA inventées — montrent les enjeux concrets, quelle que soit la taille de l\'entreprise ou la juridiction.
+- Un vecteur d\'exposition facile à négliger : les fonctions d\'IA déjà activées dans des outils SaaS que l\'entreprise paie déjà, pas seulement les comptes ChatGPT personnels.
+- Le paysage du Shadow AI que de nombreuses politiques ignorent
+- Une politique Shadow AI écrite en 2023 supposait que le risque était un employé ouvrant ChatGPT dans un onglet de navigateur et y collant une liste de clients. Cela reste réel, mais ce n\'est plus le seul vecteur — une politique qui ne couvre que cela laisse les trois autres vecteurs sans protection
+- **Les fonctions d\'IA discrètement activées dans des outils SaaS que l\'entreprise paie déjà sont un vecteur qu\'une politique peut facilement négliger.** Les modules de prise de notes, les champs « intelligents » de CRM, la synthèse automatique des tickets de support et les copilotes intégrés aux s
+- Le Shadow AI est l\'usage non autorisé d\'outils d\'IA au sein d\'une organisation, via quatre vecteurs — comptes personnels, extensions de navigateur, fonctions d\'IA intégrées à un SaaS déjà approuvé, et preneurs de notes de réunion — un inventaire fondé sur les installations pouvant manquer le ve
+- **Samsung Electronics (Corée du Sud, 2023) :** Samsung a restreint l\'IA générative sur les ordinateurs de l\'entreprise après l\'envoi de code sensible à ChatGPT par des salariés, selon Bloomberg, information confirmée en partie par Samsung. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-o
+- **Tribunal fédéral, district de l\'Oregon (États-Unis, 2026) :** Deux avocats ont été sanctionnés pour un total de 110 000 dollars — amendes et honoraires compris, présentée comme la plus lourde sanction liée à l\'IA prononcée par un juge fédéral de l\'Oregon — après avoir déposé un mémoire contenan
+- **Agence américaine de cybersécurité et de sécurité des infrastructures (CISA) :** La directrice par intérim de l\'agence à l\'époque a téléversé des documents gouvernementaux sensibles dans la version publique gratuite de ChatGPT, alors même que l\'outil était bloqué pour les autres employés du min
+- **Service de notes de réunion IA tl;dv (mondial, 2026) :** selon un chercheur, une base de données mal configurée a exposé des données sur plus de 180 000 réunions terminées de plus de 80 000 utilisateurs, dont des organisations publiques de 23 pays : horaires, état d\'enregistrement et e-mail du cr
+- **Restrictions gouvernementales sur DeepSeek (Corée du Sud, Australie, Italie, début 2025) :** Plusieurs ministères sud-coréens ont bloqué DeepSeek en attendant un examen de la confidentialité des données, l\'Australie l\'a interdit sur tous les appareils gouvernementaux fédéraux, et le Garante ital
+- Dix incidents Shadow AI publiquement documentés — du code source envoyé à ChatGPT chez Samsung à 110 000 dollars d\'amendes et de frais pour des citations d\'IA inventées — montrent le coût concret d\'un usage non maîtrisé de l\'IA, quelle que soit la taille de l\'entreprise ou la juridiction.
+- Bloquer les domaines d\'IA au niveau du pare-feu réseau est un premier réflexe courant, et cela échoue pour trois raisons structurelles, quelle que soit la taille de l\'entreprise.
+- Les outils de détection se répartissent en quatre grandes catégories, et en combiner au moins deux est généralement plus utile que de s\'appuyer sur un seul outil.
+- Détecter les LLM locaux sur les portables des salariés
+- Un modèle exécuté sur un portable peut ne générer aucun trafic vers un domaine d\'IA cloud. Examinez donc l\'appareil et combinez ces signaux de votre EDR ou MDM :
+- PromptQuorum n\'a testé aucune règle de détection. Développeurs et data scientists peuvent avoir des raisons légitimes d\'utiliser ces outils.
+- Applications installées et processus actifs tels qu\'Ollama, LM Studio, Jan, GPT4All ou llama.cpp.
+- Ports locaux à l\'écoute : [Ollama utilise 11434 par défaut](https://docs.ollama.com/faq) et les [exemples de LM Studio le port 1234](https://lmstudio.ai/docs/developer/openai-compat). Les deux sont modifiables : un port est un indice, pas une preuve.
+- Gros fichiers de modèles (.gguf, .safetensors) et dossiers tels que `~/.ollama/models` ([chemins de stockage d\'Ollama](https://docs.ollama.com/faq)).
+- Journaux DNS ou sortants montrant des téléchargements de modèles depuis des plateformes comme Hugging Face.
+- Une liste d\'autorisation pour les moteurs validés et les postes de développement, afin que l\'usage local autorisé ne déclenche pas d\'alerte.
+- Les fournisseurs de ce secteur sont généralement regroupés selon la catégorie de détection ci-dessus par laquelle ils se distinguent, même si beaucoup ont étendu leur offre à d\'autres catégories au fil du temps. Il s\'agit d\'une orientation générale, pas d\'une comparaison chiffrée — évaluez tout 
+- Un employé qui trouve un réel bénéfice de productivité dans un outil d\'IA, et qui le voit bloqué ou signalé sans alternative validée proposée, a trois options réalistes : renoncer à ce bénéfice, trouver un moyen de contourner le blocage, ou continuer à utiliser l\'outil en espérant ne pas se faire 
+- La détection sans alternative validée ne réduit pas l\'usage du Shadow AI — elle peut ne réduire que la part visible et détectée, tandis qu\'un déploiement interne validé traite directement la demande sous-jacente.
+- Comment la politique s\'applique aux fonctions d\'IA intégrées à un SaaS déjà approuvé, pas seulement aux produits d\'IA autonomes — c\'est une clause facile à oublier.
+- L\'article 4 du règlement européen sur l\'IA (maîtrise de l\'IA) s\'applique depuis le 2 février 2025. Le [règlement (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng), publié en juillet 2026, l\'a reformulé : fournisseurs et déployeurs doivent prendre des mesures pour soutenir la m
+- La représentation du personnel impose un ordre : en Allemagne (§ 87, al. 1, n° 6 BetrVG), en Autriche (§§ 96 et 96a ArbVG) et aux Pays-Bas (art. 27 WOR), les outils de détection du Shadow AI peuvent eux-mêmes exiger une codétermination ou un accord. Prévoyez cet accord avant le déploiement. S\'ajout
+- Cette section fournit une orientation générale, pas un avis juridique : faites confirmer l\'applicabilité par un conseil avant de finaliser une politique.
+- Lois des États sur les violations, HIPAA, GLBA, FTC
+- Contrats fournisseurs et données autorisées dans les outils IA
+- RGPD, article 4 du règlement IA, droit de la codétermination
+- Accord du comité avant toute surveillance ; maîtrise de l\'IA
+- PIPL, loi sur la sécurité des données, règles sur l\'IA générative
+- Si des prompts ou documents quittent le pays
+- APPI, loi de promotion de l\'IA, lignes directrices IA
+- Alignement avec les lignes METI/MIC (version 1.2)
+- PIPA, loi-cadre sur l\'IA (en vigueur depuis le 22 janvier 2026)
+- Si un outil relève de l\'IA à fort impact
+- PDPL saoudienne ; décret-loi 45/2021 des EAU et zones franches
+- Base légale et transferts transfrontaliers
+- Aperçu simplifié. Des règles sectorielles et des contrats peuvent ajouter des obligations.
+- Le calendrier doit évoluer avec le niveau de risque : une organisation de niveau critique (données réglementées, gestion des appareils faible, aucun outil validé) devrait viser 30 jours ; une organisation de niveau faible peut généralement suivre un calendrier plus long, moins urgent. La détection s
+- Un déploiement local ou auto-hébergé validé répond au problème « des employés utilisent des outils d\'IA grand public non approuvés », mais il ne traite pas les fonctions d\'IA déjà intégrées à un SaaS tiers que vous ne contrôlez pas, et il ne suffit pas à lui seul pour satisfaire les obligations d\
+- Comment détecter le Shadow AI quand des salariés installent des LLM locaux ?
+- Contrôlez l\'appareil, pas seulement le réseau : inventaire EDR ou MDM des applications et processus (Ollama, LM Studio), ports locaux à l\'écoute (11434 par défaut pour Ollama) et gros fichiers .gguf. Aucun signal ne suffit seul, et PromptQuorum n\'a testé aucune règle de détection.
+- Comment combler la faille DLP des fonctions d\'IA intégrées à un SaaS approuvé ?
+- Le DLP réseau ne voit souvent pas le traitement dans le cloud du fournisseur. Agissez à la source : vérifiez les réglages IA de chaque éditeur et désactivez ce qui n\'est pas approuvé, relisez l\'accord de traitement et les clauses d\'entraînement, auditez les autorisations OAuth et utilisez les con
+- Que faire en cas d\'usage d\'IA non autorisé découvert ?
+- Consignez l\'outil, le type de compte et les catégories de données, révoquez les autorisations et jetons OAuth, demandez au fournisseur la conservation et la suppression, faites évaluer par le juridique d\'éventuelles notifications, puis proposez une alternative validée.
+- Muchas políticas de Shadow AI están escritas para una empresa que no existe: sin BYOD, sin funciones de IA activadas silenciosamente dentro de un SaaS ya aprobado, y con un equipo de seguridad lo bastante grande como para revisar cada solicitud de herramienta. Esta guía parte de lo que realmente tie
+- Diez casos reales documentados públicamente —desde la subida de código fuente en Samsung hasta 110.000 dólares en multas y costas por citas de IA inventadas— muestran las consecuencias concretas en distintos tamaños de empresa y jurisdicciones.
+- Un vector de exposición fácil de pasar por alto son las funciones de IA ya activadas dentro de herramientas SaaS que la empresa ya paga, no solo las cuentas personales de ChatGPT.
+- El panorama del Shadow AI que muchas políticas pasan por alto
+- Una política de Shadow AI escrita en 2023 asumía que la exposición era un empleado abriendo ChatGPT en una pestaña del navegador y pegando una lista de clientes. Eso sigue siendo real, pero ya no es el único vector, y una política que solo lo cubre a él deja los otros tres sin proteger.
+- **Las funciones de IA activadas silenciosamente dentro de herramientas SaaS que la empresa ya paga es un vector que una política puede pasar fácilmente por alto.** Los complementos de toma de notas, los campos "inteligentes" de CRM, la resumización en el servicio de asistencia y los copilotos de las
+- Shadow AI es el uso no autorizado de IA dentro de una organización a través de cuatro vectores —cuentas personales, extensiones de navegador, funciones de IA integradas en un SaaS ya aprobado y tomadores de notas de reuniones—, y un inventario basado en instalaciones puede pasar por alto el vector i
+- **Samsung Electronics (Corea del Sur, 2023):** Samsung restringió la IA generativa en los ordenadores de la empresa después de que empleados subieran código sensible a ChatGPT, según Bloomberg, algo que Samsung confirmó en parte. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-cha
+- **Tribunal federal, distrito de Oregón (Estados Unidos, 2026):** Dos abogados fueron sancionados con 110.000 dólares en total —en multas y honorarios, descrita como la mayor sanción relacionada con IA de un juez federal de Oregón— tras presentar un escrito con 15 citas de jurisprudencia inventadas y
+- **Agencia de Ciberseguridad e Infraestructura de EE. UU. (CISA):** La entonces directora interina de la agencia subió documentos gubernamentales confidenciales a la versión pública gratuita de ChatGPT, aunque la herramienta estaba bloqueada para el resto del personal del Departamento de Seguridad Na
+- **Proveedor de notas de reuniones con IA tl;dv (global, 2026):** según un investigador, una base de datos mal configurada expuso datos de más de 180.000 reuniones finalizadas de más de 80.000 usuarios, incluidos organismos públicos de 23 países: horarios, estado de grabación y correo del creador. En
+- **Restricciones gubernamentales a DeepSeek (Corea del Sur, Australia, Italia, principios de 2025):** Varios ministerios surcoreanos bloquearon DeepSeek a la espera de una revisión de privacidad de datos, Australia lo prohibió en todos los dispositivos del gobierno federal, y el Garante italiano orde
+- Diez casos de Shadow AI documentados públicamente —desde la subida de código fuente en Samsung hasta 110.000 dólares en multas y costas por citas de IA inventadas— muestran el costo concreto del uso no gestionado de IA en distintos tamaños de empresa y jurisdicciones.
+- Bloquear dominios de IA en el firewall de red es un primer control habitual, y falla por tres razones estructurales que se aplican sin importar el tamaño de la empresa.
+- Las herramientas de detección se dividen en cuatro categorías amplias, y combinar al menos dos suele ser más útil que depender de una sola herramienta.
+- Cómo detectar LLM locales en portátiles de empleados
+- Un modelo que se ejecuta en un portátil puede no generar tráfico hacia dominios de IA en la nube. Revisa el propio dispositivo y combina estas señales de tu EDR o MDM:
+- PromptQuorum no ha probado ninguna regla de detección. Desarrolladores y científicos de datos pueden tener motivos legítimos para usar estas herramientas.
+- Aplicaciones instaladas y procesos activos como Ollama, LM Studio, Jan, GPT4All o llama.cpp.
+- Puertos locales en escucha: [Ollama usa 11434 por defecto](https://docs.ollama.com/faq) y los [ejemplos de LM Studio el 1234](https://lmstudio.ai/docs/developer/openai-compat). Ambos se pueden cambiar: un puerto es un indicio, no una prueba.
+- Archivos de modelo grandes (.gguf, .safetensors) y carpetas como `~/.ollama/models` ([rutas de almacenamiento de Ollama](https://docs.ollama.com/faq)).
+- Registros DNS o de salida con descargas de modelos desde plataformas como Hugging Face.
+- Una lista de permitidos para motores aprobados y equipos de desarrollo, para que el uso local autorizado no genere alertas.
+- Los proveedores de este espacio suelen agruparse según con cuál de las categorías de detección anteriores se posicionan principalmente, aunque muchos han ampliado su oferta entre categorías con el tiempo. Esto es una orientación general, no una comparación evaluada — valora cualquier proveedor frent
+- Un empleado que encuentra un beneficio real de productividad en una herramienta de IA y la ve bloqueada o señalada, sin que se le ofrezca una alternativa autorizada, tiene tres opciones realistas: dejar de obtener ese beneficio, encontrar la forma de sortear el bloqueo, o seguir usando la herramient
+- La detección sin una alternativa autorizada no reduce el uso de Shadow AI: puede reducir solo la parte visible y detectada, mientras que un despliegue interno autorizado aborda directamente la demanda subyacente.
+- Cómo se aplica la política a las funciones de IA integradas en herramientas SaaS ya aprobadas, no solo a productos de IA independientes — una cláusula fácil de olvidar.
+- El artículo 4 del Reglamento de IA de la UE (alfabetización en IA) se aplica desde el 2 de febrero de 2025. El [Reglamento (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng), publicado en julio de 2026, lo reformuló: proveedores y responsables del despliegue deben adoptar medidas pa
+- La cogestión marca el orden: en Alemania (§ 87.1 n.º 6 BetrVG), Austria (§§ 96 y 96a ArbVG) y Países Bajos (art. 27 WOR), las herramientas para detectar Shadow AI pueden exigir ellas mismas cogestión o consentimiento. Planifica ese acuerdo antes del despliegue. A esto se suma el RGPD, incluido el ar
+- Esta sección ofrece una orientación general, no asesoría legal: confirma su aplicación con asesoría legal antes de finalizar una política.
+- Leyes estatales de notificación, HIPAA, GLBA, FTC
+- Contratos con proveedores y datos permitidos en la IA
+- RGPD, artículo 4 del Reglamento de IA, derecho de cogestión
+- Acuerdo del comité antes de vigilar; alfabetización en IA
+- PIPL, Ley de Seguridad de Datos, normas de IA generativa
+- Si los prompts o documentos salen del país
+- APPI, Ley de Promoción de la IA, guías de IA para empresas
+- Alineación con las guías METI/MIC (versión 1.2)
+- PIPA, Ley Básica de IA (vigente desde el 22 de enero de 2026)
+- Si una herramienta es IA de alto impacto
+- PDPL saudí; Decreto-ley 45/2021 de EAU y zonas francas
+- Base legal y transferencias internacionales
+- Resumen simplificado. Normas sectoriales y contratos pueden añadir obligaciones.
+- El plazo debe escalar con el nivel de riesgo: una organización de nivel crítico (datos regulados, gestión de dispositivos débil, sin herramienta autorizada) debería apuntar a 30 días; una organización de nivel bajo puede normalmente seguir un plazo más largo y menos urgente. La detección sin una alt
+- Un despliegue local o autoalojado autorizado aborda el problema de "empleados usando herramientas de IA de consumo no aprobadas", pero no aborda las funciones de IA ya integradas en SaaS de terceros que no controlas, y por sí solo no satisface las obligaciones de aviso o divulgación hacia empleados 
+- ¿Cómo detecto Shadow AI si los empleados instalan LLM locales en sus portátiles?
+- Revisa el dispositivo, no solo la red: inventario EDR o MDM de apps y procesos (Ollama, LM Studio), puertos locales en escucha (11434 por defecto en Ollama) y archivos .gguf grandes. Ninguna señal basta por sí sola, y PromptQuorum no ha probado reglas de detección.
+- ¿Cómo cerrar la brecha de DLP en las funciones de IA integradas en SaaS aprobado?
+- El DLP de red a menudo no ve el procesamiento en la nube del proveedor. Actúa en origen: revisa los ajustes de IA de cada proveedor y desactiva lo no aprobado, comprueba el acuerdo de tratamiento y las cláusulas de entrenamiento, audita permisos OAuth y usa controles CASB/SSE por función si existen.
+- ¿Qué hacer al descubrir un uso de IA no autorizado?
+- Registra la herramienta, el tipo de cuenta y las categorías de datos, revoca permisos y tokens OAuth, pregunta al proveedor por conservación y borrado, pide a legal o privacidad que evalúe posibles notificaciones y ofrece después una alternativa autorizada.
+- Muitas políticas de Shadow AI são escritas para uma empresa que não existe — sem BYOD, sem funções de IA ligadas silenciosamente dentro de um SaaS já aprovado, com uma equipe de segurança grande o suficiente para revisar cada pedido de ferramenta. Este guia parte do que um CISO, líder de segurança d
+- Dez casos reais documentados publicamente — do envio de código-fonte na Samsung a US$ 110.000 em multas e custas por citações de IA inventadas — mostram as consequências concretas em diferentes tamanhos de empresa e jurisdições.
+- Um vetor de exposição fácil de deixar passar são as funções de IA já ligadas dentro de ferramentas SaaS que a empresa já paga, não apenas contas pessoais de ChatGPT.
+- O panorama do Shadow AI que muitas políticas ignoram
+- **Funções de IA ligadas silenciosamente dentro de ferramentas SaaS que a empresa já paga são um vetor que uma política pode facilmente deixar passar.** Complementos de anotação, campos "inteligentes" de CRM, resumo automático de tickets de suporte e copilotos de suítes de produtividade podem vir ati
+- Shadow AI é o uso não autorizado de IA dentro de uma organização em quatro vetores — contas pessoais, extensões de navegador, funções de IA embutidas em um SaaS já aprovado e anotadores de reunião —, e um inventário baseado em instalações pode deixar passar o vetor embutido em SaaS.
+- **Samsung Electronics (Coreia do Sul, 2023):** a Samsung restringiu a IA generativa nos computadores da empresa depois que funcionários enviaram código sensível ao ChatGPT, segundo a Bloomberg, o que a Samsung confirmou em parte. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-cha
+- **Tribunal federal, distrito de Oregon (Estados Unidos, 2026):** Dois advogados foram sancionados em um total de US$ 110.000 — em multas e honorários, descrita como a maior penalidade ligada a IA aplicada por um juiz federal do Oregon — após apresentarem uma petição com 15 citações de jurisprudência
+- **Agência de Segurança Cibernética e de Infraestrutura dos EUA (CISA):** A então diretora interina da agência enviou documentos governamentais sensíveis para a versão pública gratuita do ChatGPT, mesmo com a ferramenta bloqueada para os demais funcionários do Departamento de Segurança Interna na épo
+- **Fornecedor de notas de reunião com IA tl;dv (global, 2026):** segundo um pesquisador, um banco de dados mal configurado expôs dados de mais de 180.000 reuniões encerradas de mais de 80.000 usuários, incluindo órgãos públicos de 23 países: horários, status de gravação e e-mail do criador. Nos teste
+- **Restrições governamentais ao DeepSeek (Coreia do Sul, Austrália, Itália, início de 2025):** Vários ministérios sul-coreanos bloquearam o DeepSeek à espera de uma revisão de privacidade de dados, a Austrália o proibiu em todos os dispositivos do governo federal, e o Garante italiano ordenou a limit
+- Dez casos de Shadow AI documentados publicamente — do envio de código-fonte na Samsung a US$ 110.000 em multas e custas por citações de IA inventadas — mostram o custo concreto do uso não gerenciado de IA em diferentes tamanhos de empresa e jurisdições.
+- Bloquear domínios de IA no firewall de rede é um primeiro controle comum, e ele falha por três razões estruturais que valem independentemente do tamanho da empresa.
+- Ferramentas de detecção se dividem em quatro categorias amplas, e combinar pelo menos duas costuma ser mais útil do que depender de uma única ferramenta.
+- Como detectar LLMs locais nos notebooks dos funcionários
+- Um modelo rodando em um notebook pode não gerar tráfego para domínios de IA na nuvem. Examine o próprio dispositivo e combine estes sinais do EDR ou MDM:
+- A PromptQuorum não testou nenhuma regra de detecção. Desenvolvedores e cientistas de dados podem ter motivos legítimos para usar essas ferramentas.
+- Aplicativos instalados e processos ativos como Ollama, LM Studio, Jan, GPT4All ou llama.cpp.
+- Portas locais em escuta: [o Ollama usa 11434 por padrão](https://docs.ollama.com/faq) e os [exemplos do LM Studio usam 1234](https://lmstudio.ai/docs/developer/openai-compat). Ambas podem ser alteradas: uma porta é um indício, não uma prova.
+- Arquivos de modelo grandes (.gguf, .safetensors) e pastas como `~/.ollama/models` ([caminhos de armazenamento do Ollama](https://docs.ollama.com/faq)).
+- Registros de DNS ou de saída com download de modelos de plataformas como o Hugging Face.
+- Uma lista de permissão para motores aprovados e máquinas de desenvolvimento, para que o uso local autorizado não gere alertas.
+- Fornecedores nesse espaço costumam ser agrupados pela categoria de detecção acima em que se destacam, embora muitos tenham expandido sua oferta entre categorias ao longo do tempo. Isso é uma orientação geral, não uma comparação avaliada — avalie qualquer fornecedor frente ao seu próprio ambiente e a
+- Um funcionário que encontra um benefício real de produtividade em uma ferramenta de IA e a vê bloqueada ou sinalizada, sem que uma alternativa autorizada seja oferecida, tem três opções realistas: deixar de obter esse benefício, encontrar um jeito de contornar o bloqueio, ou continuar usando a ferra
+- Detecção sem uma alternativa autorizada não reduz o uso de Shadow AI — pode reduzir só a parte visível e detectada, enquanto uma implantação interna autorizada trata diretamente a demanda subjacente.
+- Como a política se aplica a funções de IA embutidas em ferramentas SaaS já aprovadas, não apenas a produtos de IA independentes — uma cláusula fácil de esquecer.
+- O artigo 4º do Regulamento de IA da UE (alfabetização em IA) se aplica desde 2 de fevereiro de 2025. O [Regulamento (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng), publicado em julho de 2026, mudou o texto: fornecedores e implantadores devem adotar medidas para apoiar a alfabeti
+- A cogestão define a ordem: na Alemanha (§ 87, 1, n.º 6 BetrVG), na Áustria (§§ 96 e 96a ArbVG) e nos Países Baixos (art. 27 WOR), ferramentas para detectar Shadow AI podem, elas mesmas, exigir cogestão ou consentimento. Planeje esse acordo antes da implantação. Soma-se o RGPD, incluindo o artigo 88 
+- Esta seção oferece orientação geral, não aconselhamento jurídico: confirme a aplicabilidade com assessoria jurídica antes de finalizar uma política.
+- Leis estaduais de notificação, HIPAA, GLBA, FTC
+- Contratos com fornecedores e dados permitidos na IA
+- RGPD, artigo 4º do Regulamento de IA, direito de cogestão
+- Acordo do conselho antes de monitorar; alfabetização em IA
+- PIPL, Lei de Segurança de Dados, regras de IA generativa
+- Se prompts ou documentos saem do país
+- APPI, Lei de Promoção da IA, diretrizes de IA para empresas
+- Alinhamento com as diretrizes METI/MIC (versão 1.2)
+- PIPA, Lei Básica de IA (em vigor desde 22 de janeiro de 2026)
+- Se uma ferramenta é IA de alto impacto
+- PDPL saudita; Decreto-lei 45/2021 dos EAU e zonas francas
+- Base legal e transferências internacionais
+- Visão simplificada. Regras setoriais e contratos podem acrescentar obrigações.
+- O prazo deve escalar com o nível de exposição: uma organização de nível crítico (dados regulados, gestão de dispositivos fraca, sem ferramenta autorizada) deve mirar em 30 dias; uma organização de nível baixo pode geralmente seguir um prazo mais longo e menos urgente. Detecção sem uma alternativa au
+- Uma implantação local ou autogerenciada autorizada trata do problema de "funcionários usando ferramentas de IA de consumo não aprovadas", mas não trata funções de IA já embutidas em SaaS de terceiros que você não controla, e por si só não satisfaz obrigações de aviso ou divulgação para funcionários 
+- Como detectar Shadow AI quando funcionários instalam LLMs locais?
+- Verifique o dispositivo, não só a rede: inventário EDR ou MDM de apps e processos (Ollama, LM Studio), portas locais em escuta (11434 é o padrão do Ollama) e arquivos .gguf grandes. Nenhum sinal basta sozinho, e a PromptQuorum não testou regras de detecção.
+- Como fechar a lacuna de DLP nas funções de IA embutidas em SaaS aprovado?
+- O DLP de rede muitas vezes não vê o processamento na nuvem do fornecedor. Aja na origem: revise as configurações de IA de cada fornecedor e desative o que não foi aprovado, confira o contrato de tratamento de dados e as cláusulas de treinamento, audite permissões OAuth e use controles CASB/SSE por f
+- O que fazer ao descobrir um uso de IA não autorizado?
+- Registre a ferramenta, o tipo de conta e as categorias de dados, revogue permissões e tokens OAuth, pergunte ao fornecedor sobre retenção e exclusão, peça ao jurídico que avalie possíveis notificações e ofereça uma alternativa autorizada.
+- 许多 Shadow AI 政策是为一家并不存在的公司写的——没有BYOD（自带设备），没有已获批SaaS工具中悄悄开启的AI功能，安全团队大到足以审查每一次工具申请。本指南从一名200至5000人规模企业的CISO、IT安全负责人或合规负责人实际面对的情况出发，将管控措施与企业规模相匹配，而不是规定一套放之四海而皆准的方案。
+- 十个已被公开报道的真实案例——从三星员工上传源代码到一起因AI编造引文而产生的11万美元的罚款与律师费处罚——展示了不同企业规模和司法辖区下的实际代价。
+- 容易被忽视的风险敞口是企业已经付费使用的SaaS工具中已经开启的AI功能，而不仅仅是员工的个人ChatGPT账号。
+- 一份写于2023年的Shadow AI政策，假设的风险场景是员工在浏览器中打开ChatGPT，粘贴一份客户名单。这种情况依然存在，但它早已不是唯一的风险敞口，而只覆盖这一点的政策会让另外三个敞口毫无防护。
+- **企业已经付费使用的SaaS工具中悄悄开启的AI功能，是政策容易忽略的敞口。** 笔记类插件、CRM中的"智能"字段、工单摘要功能，以及生产力套件中的AI助手，可能默认开启，或在供应商更新后开启，将数据发送给一个安全团队从未评估过的模型——过程中没有安装任何新工具，也不会出现在基于网络流量或新应用注册构建的影子IT清单中。正因为没有"新装"任何东西，基于安装记录的清单可能遗漏这一敞口。
+- Shadow AI是指组织内未经授权的AI使用，涵盖四种敞口——个人账号、浏览器扩展、已嵌入已批准SaaS中的AI功能，以及AI会议记录工具——基于安装记录的清单可能遗漏SaaS内嵌敞口。
+- **三星电子（韩国，2023年）：** 员工将敏感代码上传至ChatGPT后，三星限制在公司电脑上使用生成式AI。该事件由彭博社报道，三星部分予以确认。[CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-misuse-of-chatbot.html)
+- **俄勒冈州联邦地区法院（美国，2026年）：** 两名律师因在一起围绕家族葡萄酒庄控制权的纠纷案中提交了一份包含15条编造判例引文和8条虚构引述的诉状，被合计处以11万美元罚款——该金额包含罚款和律师费，据报道是俄勒冈州联邦法官开出的最高AI相关处罚。[ABA Journal](https://www.abajournal.com/news/article/oregon-federal-judge-hands-down-110000-penalty-for-ai-errors)
+- **美国网络安全和基础设施安全局（CISA）：** 该机构当时的代理局长将敏感的政府文件上传至ChatGPT的免费公开版本，而当时该工具对国土安全部其他员工是被封锁的。该机构表示其拥有附带管控措施的临时例外许可；内部审查认定相关文件仅限公务使用，并非涉密文件。[ITPro](https://www.itpro.com/security/data-protection/cisas-interim-chief-uploaded-sensitive-documents-to-a-public-version-of-chatgpt-security-experts-explain-why-you-sh
+- **AI会议记录厂商tl;dv（全球，2026年）：** 一名研究者称，配置错误的数据库暴露了超过8万名用户的18万余场已结束会议的数据，涉及23个国家的政府机构，包括会议时间、录制状态和创建者邮箱。在测试中，他常常能够加入进行中的会议。[Paubox](https://www.paubox.com/blog/ai-notetaker-flaw-exposes-government-and-corporate-video-calls)
+- **政府层面的DeepSeek限制措施（韩国、澳大利亚、意大利，2025年初）：** 韩国多个部委在完成数据隐私审查前封锁了DeepSeek，澳大利亚在所有联邦政府设备上予以禁用，意大利Garante则下令立即限制处理意大利用户数据并启动调查（[Garante](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10097450)）——这与针对个别员工工具选择的管控逻辑相同，只是这次针对的是一家未经审查的AI供应商本身。[BankInfoSecurity](https://www.bankinfosecurity
+- 十个已被公开报道的Shadow AI事件——从三星员工上传源代码到一起因AI编造引文而产生的11万美元的罚款与律师费处罚——展示了在不同企业规模和司法辖区下，失控的AI使用所带来的具体代价。
+- 在网络防火墙上封锁AI域名，是常见的首要管控措施，但无论企业规模如何，它都会因三个结构性原因而失败。
+- 检测工具大致分为四大类，组合使用至少两类通常比依赖单一工具更有效。
+- 在笔记本上运行的模型可能不会产生任何访问云端AI域名的流量，因此要检查设备本身，并结合EDR或MDM提供的以下信号：
+- PromptQuorum未测试任何检测规则。开发人员和数据科学家使用这些工具可能有正当理由。
+- 已安装的应用和运行中的进程，例如Ollama、LM Studio、Jan、GPT4All或llama.cpp。
+- 本地监听端口：[Ollama默认使用11434](https://docs.ollama.com/faq)，[LM Studio示例使用1234](https://lmstudio.ai/docs/developer/openai-compat)。两者都可修改，端口只是线索而非证据。
+- 大型模型文件（.gguf、.safetensors）和模型目录，如`~/.ollama/models`（[Ollama存储路径](https://docs.ollama.com/faq)）。
+- DNS或出站日志中从Hugging Face等平台下载模型的记录。
+- 为经批准的运行环境和开发机设置白名单，避免合规的本地使用触发告警。
+- 该领域的供应商通常按其主打的上述检测类别分组，尽管许多供应商随着时间推移已扩展到多个类别。这只是一般性方向说明，而非经过评测的比较——在购买前，请根据自身环境及当前定价评估任何供应商，因为这个市场的打包方式和覆盖范围经常变化。
+- 如果一名员工在某个AI工具中获得了真实的效率提升，却发现它被封锁或被标记，同时没有提供任何经批准的替代方案，那么他现实中只有三个选择：放弃这个好处，想办法绕开封锁，或者继续使用该工具并寄望于不被发现。总会有员工选择后两种做法，因此“被发现的”事件数量下降，本身并不能说明未经批准的使用减少了。
+- 没有经批准替代方案的检测，并不能减少Shadow AI的使用——它可能只减少可见、被检测到的那部分，而经批准的内部部署则能直接满足潜在的需求。
+- 该政策如何适用于已嵌入已批准SaaS工具中的AI功能，而不仅仅是独立的AI产品——这是很容易遗漏的条款。
+- 在中国，境外主流消费级AI服务大多无法使用，因此主要风险来自国内消费级AI应用，以及《个人信息保护法》（PIPL）和《数据安全法》下的数据处理与出境问题。《生成式人工智能服务管理暂行办法》针对面向公众提供的服务，具有舆论属性或社会动员能力的服务需进行安全评估和算法备案。
+- 经批准的本地化或私有化部署是常见的替代路径，2025年不少国有企业公开宣布部署DeepSeek。
+- 本节仅为一般性说明，不构成法律意见；定稿政策前请就具体司法辖区、行业和数据类型咨询法律顾问。
+- 各州数据泄露通知法、HIPAA、GLBA、FTC职权
+- GDPR、《人工智能法》第4条、员工代表共同决定权
+- 个人信息保护法、AI基本法（2026年1月22日施行）
+- 沙特PDPL；阿联酋2021年第45号联邦法令及自贸区法规
+- 时间表应随风险等级调整：处于"严重"等级的组织（受监管数据、设备管理薄弱、无现有经批准工具）应以30天为目标；处于"低"等级的组织通常可以采用更长、不那么紧迫的时间表。没有经批准替代方案的检测无法降低潜在使用——可能只降低可见的部分。
+- 经批准的本地或自托管部署，可以应对"员工使用未经批准的消费级AI工具"这一问题，但无法解决已嵌入你无法控制的第三方SaaS中的AI功能问题，也无法单独满足对员工或监管机构的告知或披露义务——这需要单独的步骤。
+- 员工在笔记本上安装本地LLM时，如何发现Shadow AI？
+- 不仅看网络，还要检查设备：用EDR或MDM盘点应用和进程（Ollama、LM Studio），检查本地监听端口（Ollama默认11434）和大型.gguf文件。单一信号都不足以定论，PromptQuorum也未测试具体检测规则。
+- 网络DLP往往看不到供应商自有云内的处理。应从源头入手：检查各供应商的AI设置并关闭未批准的功能，审查数据处理协议和训练条款，审计第三方OAuth授权，并在可用时使用针对具体功能的CASB/SSE控制。
+- 记录工具、账户类型和涉及的数据类别，撤销OAuth授权和令牌，向供应商询问保留与删除情况，请隐私或法务判断是否需要通报，然后提供经批准的替代方案并补上漏洞。
+- 多くのシャドーAIポリシーは、存在しない企業を前提に書かれています——BYODがなく、すでに承認済みのSaaS内でAI機能がひっそりと有効化されることもなく、すべてのツール申請を審査できるほど大きなセキュリティチームを持つ企業です。本ガイドは、従業員200〜5,000人規模の企業のCISO、IT セキュリティ責任者、コンプライアンス責任者が実際に直面している状況から出発し、画一的な導入を押し付けるのではなく、企業規模に応じた対策を組み合わせます。
+- サムスンでのソースコード入力から、AIが捏造した引用をめぐる制裁金と弁護士費用11万ドルの裁判所制裁まで、公開報道された10件の実例が、企業規模や法域を問わない具体的な代償を示しています。
+- 見落としやすいリスク要因は、個人のChatGPTアカウントだけでなく、企業がすでに料金を支払っているSaaSツール内にすでに有効化されているAI機能です。
+- 2023年に書かれたシャドーAIポリシーは、従業員がブラウザでChatGPTを開き、顧客リストを貼り付けることをリスクの想定としていました。それは今も現実ですが、もはや唯一の要因ではなく、それだけに対処するポリシーは他の3つの要因を無防備なままにします。
+- **企業がすでに料金を支払っているSaaSツール内でひっそりと有効化されるAI機能は、ポリシーで見落としやすい要因です。** メモ取りアドオン、CRMの「スマート」フィールド、ヘルプデスクの要約機能、生産性スイートのコパイロット機能は、デフォルトで有効な場合や、ベンダーのアップデートで有効化される場合があり、セキュリティチームが一度も評価していないモデルにデータを送信します。しかも新しいツールが何もインストールされないため、ネットワークの送信先や新規アプリ登録をもとに構築されたシャドーIT台帳にも現れません。何も「インストール」されないため、インストールを基準にした台帳ではこの要因を見落とす可
+- シャドーAIとは、個人アカウント、ブラウザ拡張機能、承認済みSaaSに組み込まれたAI機能、AI議事録ツールという4つの経路にわたる、組織内での未承認AI利用を指し、SaaS組み込み型の経路はインストール基準の台帳では見落とされる可能性があります。
+- **サムスン電子（韓国、2023年）：** 従業員が機密性の高いコードをChatGPTに入力したことを受け、サムスンは社用PCでの生成AI利用を制限しました。Bloombergが報じ、サムスンも一部を認めています。[CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-misuse-of-chatbot.html)
+- **オレゴン州連邦地方裁判所（米国、2026年）：** ワイナリー経営の支配権をめぐる親族間の争いで、15件の架空の判例引用と8件の捏造された引用文を含む準備書面を提出したとして、2人の弁護士に合計11万ドルの制裁金が科されました。金額は制裁金と弁護士費用の合計で、オレゴン州の連邦判事によるAI関連の制裁として最大と報じられています。[ABA Journal](https://www.abajournal.com/news/article/oregon-federal-judge-hands-down-110000-penalty-for-ai-errors)
+- **米国サイバーセキュリティ・インフラセキュリティ庁（CISA）：** 当時の暫定長官が、国土安全保障省の他の職員には利用が禁止されていた無料の一般公開版ChatGPTに、機密の政府文書をアップロードしていたことが判明しました。同庁は、管理策を伴う一時的な例外が認められていたと説明しています。内部調査では、ファイルは公用限定であり機密指定ではありませんでした。[ITPro](https://www.itpro.com/security/data-protection/cisas-interim-chief-uploaded-sensitive-documents-to-a-public-ver
+- **AI議事録サービスtl;dv（世界各地、2026年）：** 研究者の報告によると、設定ミスのあるデータベースから、8万人超の利用者の終了済み会議18万件超のデータ（日時、録画状況、作成者のメールアドレス）が閲覧できる状態でした。23か国の政府機関も含まれ、テストでは進行中の会議に参加できることも多かったといいます。[Paubox](https://www.paubox.com/blog/ai-notetaker-flaw-exposes-government-and-corporate-video-calls)
+- **政府によるDeepSeek規制（韓国、オーストラリア、イタリア、2025年初頭）：** 韓国の複数の省庁がデータプライバシー審査が完了するまでDeepSeekを遮断し、オーストラリアは全連邦政府機器での利用を禁止、イタリアのGaranteはイタリアの利用者データの処理を直ちに制限するよう命じ、調査を開始しました（[Garante](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10097450)）。個々の従業員のツール選択ではなく、未審査のベンダー自体に同じシャドーAIのリスクロジックが適用された例です。
+- サムスンでのソースコード入力から、AIが捏造した引用をめぐる制裁金と弁護士費用11万ドルの裁判所制裁まで、公開報道された10件のシャドーAI事件は、企業規模や法域を問わず、管理されないAI利用がもたらす具体的な代償を示しています。
+- 従業員のノートPCにあるローカルLLMを検知する方法
+- ノートPCで動くモデルは、クラウドAIのドメインへの通信を一切出さない場合があります。端末そのものを調べ、EDRやMDMで次の兆候を組み合わせてください。
+- PromptQuorumは検知ルールをテストしていません。開発者やデータサイエンティストには利用する正当な理由がある場合があります。
+- Ollama、LM Studio、Jan、GPT4All、llama.cppなどのインストール済みアプリと実行中プロセス。
+- ローカルの待ち受けポート。[Ollamaの既定は11434](https://docs.ollama.com/faq)、[LM Studioの例では1234](https://lmstudio.ai/docs/developer/openai-compat)です。どちらも変更できるため、手がかりであって証拠ではありません。
+- 大きなモデルファイル（.gguf、.safetensors）と`~/.ollama/models`などのフォルダ（[Ollamaの保存場所](https://docs.ollama.com/faq)）。
+- Hugging Faceなどからのモデルダウンロードを示すDNSや外向き通信のログ。
+- 承認済みの実行環境と開発用端末の許可リスト。正当なローカル利用で警告が出ないようにします。
+- あるAIツールに本当に生産性の恩恵を感じている従業員が、承認済みの代替手段を提示されないままそのツールをブロックまたはフラグ付けされた場合、現実的な選択肢は3つしかありません。その恩恵を諦める、ブロックを回避する方法を見つける、あるいは気づかれないことを期待してそのツールを使い続けることです。一部の従業員は2番目か3番目を選ぶため、「検知された」インシデントが減っただけでは、未承認利用が減ったとは言えません。
+- 承認済みの代替手段のない検知は、シャドーAIの利用そのものを減らすのではなく、見える形で検知された部分だけを減らすことがあり、承認済みの社内導入は根底にある需要そのものに直接対処します。
+- 日本には、EUのAI法のような罰則を伴う包括的なAI規制はありません。2025年に成立したAI推進法は研究開発と活用を推進する法律で、実務の指針は経済産業省と総務省の「AI事業者ガイドライン」（第1.2版、2026年3月31日公表）です。このガイドラインは法的拘束力のないソフトローです。
+- そのため日本での対応は、ガイドラインに沿ったガバナンス体制の整備が中心になります。リスク評価、経営層の関与、重要な判断への人の監督をシャドーAI対策に組み込みます。個人情報保護法などの既存の法律はAIの利用にも適用されます。
+- 本セクションは一般的な説明であり、法的助言ではありません。ポリシー確定前に、法域・業種・データの種類について弁護士に確認してください。
+- 各州の漏えい通知法、HIPAA、GLBA、FTCの権限
+- 個人情報保護法、AI推進法、AI事業者ガイドライン
+- 個人情報保護法、AI基本法（2026年1月22日施行）
+- サウジPDPL、UAE連邦法令2021年第45号、フリーゾーン法
+- 簡略化した一覧です。業界規制や契約により追加の義務が生じる場合があります。
+- 導入スケジュールはリスクレベルに応じて変えるべきです。重大リスクの組織（規制対象データ、弱いデバイス管理、承認済みツールなし）は30日を目安にすべきであり、低リスクの組織は通常、より長く緊急性の低いスケジュールで進められます。承認済みの代替手段のない検知は、根本的な利用を減らさず、見える部分だけを減らす可能性があります。
+- 承認済みのローカルまたは自己ホスト型導入は、「従業員が未承認のコンシューマー向けAIツールを使う」という問題に対応できますが、管理下にないサードパーティSaaSにすでに組み込まれたAI機能には対処できず、従業員や規制当局への通知・開示義務も単独では満たしません。それには別途の対応が必要です。
+- 従業員がノートPCにローカルLLMを入れた場合、シャドーAIをどう検知しますか？
+- ネットワークだけでなく端末を調べます。EDRやMDMでOllamaやLM Studioのアプリとプロセスを把握し、待ち受けポート（Ollamaの既定は11434）と大きな.ggufファイルを確認します。単独の兆候は証拠にならず、PromptQuorumは検知ルールをテストしていません。
+- 承認済みSaaSに組み込まれたAI機能のDLPの穴はどう塞ぎますか？
+- ネットワークDLPはベンダー側クラウドでの処理を捉えられないことがあります。発生源で対処してください。各ベンダーのAI設定を確認して未承認の機能を無効化し、データ処理契約と学習条項を確認し、OAuth権限を監査し、機能単位で制御できるCASB/SSEがあれば活用します。
+- ツール、アカウント種別、関係するデータ区分を記録し、OAuth権限とトークンを取り消し、ベンダーに保持と削除を確認し、通知義務の要否を法務・プライバシー担当に判断してもらい、承認済みの代替手段を提供します。
+- 많은 Shadow AI 정책은 존재하지 않는 기업을 전제로 작성됩니다 — BYOD가 없고, 이미 승인된 SaaS 안에서 AI 기능이 조용히 켜지는 일도 없으며, 모든 도구 요청을 검토할 만큼 보안팀이 충분히 큰 기업입니다. 이 가이드는 직원 200~5,000명 규모 기업의 CISO, IT 보안 책임자, 컴플라이언스 책임자가 실제로 다뤄야 하는 상황에서 출발하여, 획일적인 도입을 강요하는 대신 기업 규모에 맞춰 통제를 매칭합니다.
+- 삼성의 소스코드 업로드부터 AI가 조작한 인용문으로 인한 벌금과 변호사 비용 11만 달러의 법원 제재까지, 공개적으로 보도된 10건의 실제 사례가 기업 규모와 관할권을 막론하고 구체적인 대가를 보여줍니다.
+- 놓치기 쉬운 노출 경로는 개인 ChatGPT 계정뿐 아니라, 기업이 이미 비용을 지불하고 있는 SaaS 도구 안에 이미 켜져 있는 AI 기능입니다.
+- 2023년에 작성된 Shadow AI 정책은 직원이 브라우저에서 ChatGPT를 열고 고객 목록을 붙여넣는 상황을 위험으로 가정했습니다. 이는 여전히 현실이지만 더 이상 유일한 경로가 아니며, 이것만 다루는 정책은 나머지 세 가지 경로를 무방비 상태로 남겨둡니다.
+- **기업이 이미 비용을 지불하고 있는 SaaS 도구 안에서 조용히 켜지는 AI 기능은 정책에서 놓치기 쉬운 경로입니다.** 메모 작성 애드온, CRM의 "스마트" 필드, 헬프데스크 요약 기능, 생산성 스위트의 코파일럿 기능은 기본값으로 켜져 있거나 벤더 업데이트로 활성화될 수 있어, 보안팀이 한 번도 검토한 적 없는 모델로 데이터를 전송합니다. 새로운 도구가 설치되는 것이 아니고, 네트워크 트래픽이나 신규 앱 가입 기반으로 구축된 섀도 IT 인벤토리에도 나타나지 않습니다. "새로" 설치되는 것이 없기 때문에 설치 기반 인벤토리는 이
+- Shadow AI란 개인 계정, 브라우저 확장 프로그램, 이미 승인된 SaaS에 내장된 AI 기능, AI 회의록 도구라는 네 가지 경로를 통한 조직 내 미승인 AI 사용을 말하며, 설치 기반 인벤토리는 SaaS 내장형 경로를 놓칠 수 있습니다.
+- **삼성전자 (한국, 2023년):** 직원들이 민감한 코드를 ChatGPT에 업로드한 뒤 삼성은 회사 PC에서의 생성형 AI 사용을 제한했습니다. 블룸버그가 보도했고 삼성이 일부를 확인했습니다. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-misuse-of-chatbot.html)
+- **오리건주 연방지방법원 (미국, 2026년):** 와이너리 사업 경영권을 둘러싼 가족 간 분쟁 사건에서 조작된 판례 인용 15건과 허위 인용구 8건이 담긴 서면을 제출한 변호사 2명이 총 11만 달러의 제재를 받았습니다 — 금액은 벌금과 변호사 비용을 합한 것으로, 오리건주 연방판사의 AI 관련 제재 중 최대로 보도되었습니다. [ABA Journal](https://www.abajournal.com/news/article/oregon-federal-judge-hands-down-110000-penalty-for-ai-errors)
+- **미국 사이버보안 및 인프라 보안국 (CISA):** 당시 기관장 대행이 국토안보부의 다른 직원들에게는 차단되어 있던 무료 공개판 ChatGPT에 민감한 정부 문서를 업로드했습니다. 해당 기관은 통제 조치가 있는 임시 예외 허가가 있었다고 밝혔으며, 내부 검토 결과 파일은 공무용 표시 문서로 기밀은 아니었습니다. [ITPro](https://www.itpro.com/security/data-protection/cisas-interim-chief-uploaded-sensitive-documents-to-a-public-version
+- **AI 회의록 서비스 업체 tl;dv (전 세계, 2026년):** 한 연구자에 따르면 설정 오류가 있는 데이터베이스에서 이용자 8만 명 이상의 종료된 회의 18만 건 이상의 데이터(회의 시각, 녹화 상태, 생성자 이메일)가 노출되었으며 23개국 정부 기관도 포함되었습니다. 시험에서는 진행 중인 회의에 참여할 수 있는 경우가 많았습니다. [Paubox](https://www.paubox.com/blog/ai-notetaker-flaw-exposes-government-and-corporate-video-calls)
+- **정부 차원의 DeepSeek 제한 조치 (한국, 호주, 이탈리아, 2025년 초):** 한국의 여러 부처는 데이터 프라이버시 검토가 끝날 때까지 DeepSeek을 차단했고, 호주는 모든 연방 정부 기기에서 사용을 금지했으며, 이탈리아 Garante는 이탈리아 이용자 데이터 처리를 즉시 제한하도록 명령하고 조사에 착수했습니다([Garante](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10097450)) — 개별 직원의 도구 선택이 아니라 검증되지 않은 공
+- 삼성의 소스코드 업로드부터 AI가 조작한 인용문으로 인한 벌금과 변호사 비용 11만 달러의 법원 제재까지, 공개적으로 보도된 10건의 Shadow AI 사고는 기업 규모와 관할권을 막론하고 관리되지 않은 AI 사용이 초래하는 구체적인 대가를 보여줍니다.
+- 네트워크 방화벽에서 AI 도메인을 차단하는 것은 흔히 가장 먼저 시도하는 통제이지만, 기업 규모와 무관하게 세 가지 구조적 이유로 실패합니다.
+- 탐지 도구는 크게 네 가지 범주로 나뉘며, 단일 도구에 의존하기보다 최소 두 가지를 결합하는 편이 일반적으로 유용합니다.
+- 노트북에서 실행되는 모델은 클라우드 AI 도메인으로 트래픽을 전혀 보내지 않을 수 있습니다. 기기 자체를 확인하고 EDR이나 MDM의 다음 신호를 조합하십시오.
+- PromptQuorum은 어떤 탐지 규칙도 시험하지 않았습니다. 개발자와 데이터 과학자는 이러한 도구를 쓸 정당한 이유가 있을 수 있습니다.
+- Ollama, LM Studio, Jan, GPT4All, llama.cpp 등 설치된 앱과 실행 중인 프로세스.
+- 로컬 수신 포트: [Ollama의 기본값은 11434](https://docs.ollama.com/faq), [LM Studio 예제는 1234](https://lmstudio.ai/docs/developer/openai-compat)를 사용합니다. 둘 다 변경할 수 있으므로 단서일 뿐 증거는 아닙니다.
+- 대용량 모델 파일(.gguf, .safetensors)과 `~/.ollama/models` 같은 폴더([Ollama 저장 경로](https://docs.ollama.com/faq)).
+- Hugging Face 등에서 모델을 내려받은 DNS 또는 아웃바운드 로그.
+- 승인된 실행 환경과 개발용 기기의 허용 목록. 정당한 로컬 사용이 경보를 울리지 않게 합니다.
+- 어떤 AI 도구에서 실질적인 생산성 이점을 발견한 직원이 승인된 대안 없이 해당 도구가 차단되거나 플래그가 붙는 것을 본다면, 현실적인 선택지는 세 가지뿐입니다. 그 이점을 포기하거나, 차단을 우회할 방법을 찾거나, 발각되지 않기를 바라며 도구를 계속 사용하는 것입니다. 일부 직원은 두 번째나 세 번째 방법을 택하므로, *탐지된* 사건 수가 줄었다는 것만으로는 미승인 사용이 줄었다고 볼 수 없습니다.
+- 승인된 대안이 없는 탐지는 Shadow AI 사용을 줄이지 못하며, 눈에 보이는 탐지된 부분만 줄이는 데 그칠 수 있습니다. 반면 승인된 사내 배포는 근본적인 수요를 직접적으로 해결합니다.
+- 독립형 AI 제품뿐 아니라 이미 승인된 SaaS 도구에 내장된 AI 기능에도 이 정책이 어떻게 적용되는지 — 빠뜨리기 쉬운 조항.
+- 한국의 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(AI 기본법)은 2026년 1월 22일부터 시행되었습니다. 의무는 주로 AI를 개발하거나 AI 기반 제품·서비스를 제공하는 인공지능사업자를 대상으로 하며, 고영향 AI와 생성형 AI에는 별도의 의무가 있습니다. 과태료는 최소 1년의 계도 기간이 예고되었습니다.
+- 채용 등에 쓰는 사내 AI 도구 때문에 귀사가 사업자에 해당하는지, 해당 도구가 고영향 AI인지는 법률 전문가에게 확인하십시오. Shadow AI 자체를 직접 규율하는 조항은 아니지만, 승인한 도구를 함께 점검할 이유가 됩니다.
+- 본 섹션은 일반적인 설명이며 법률 자문이 아닙니다. 정책을 확정하기 전에 관할권, 업종, 데이터 유형에 대해 전문가와 확인하십시오.
+- 주별 유출 통지법, HIPAA, GLBA, FTC 권한
+- GDPR, AI법 제4조, 근로자 공동결정 법제
+- 모니터링 전 직장평의회 합의, AI 리터러시 조치
+- 개인정보보호법(PIPL), 데이터안전법, 생성형 AI 규정
+- 개인정보보호법, AI 추진법, AI 사업자 가이드라인
+- 경제산업성·총무성 가이드라인(1.2판) 정합성
+- 개인정보 보호법, AI 기본법(2026년 1월 22일 시행)
+- 사우디 PDPL, UAE 연방법령 2021년 제45호와 자유구역 법
+- 간략한 개요입니다. 업종 규정과 계약에 따라 추가 의무가 생길 수 있습니다.
+- 일정은 노출 등급에 따라 조정해야 합니다. 심각 등급 조직(규제 데이터, 취약한 기기 관리, 승인된 도구 없음)은 30일을 목표로 해야 하며, 낮음 등급 조직은 일반적으로 더 길고 덜 시급한 일정으로 진행할 수 있습니다. 승인된 대안이 없는 탐지는 근본적인 사용을 줄이지 못하며, 눈에 보이는 부분만 줄일 수 있습니다.
+- 승인된 로컬 또는 자체 호스팅 배포는 "직원이 미승인 소비자용 AI 도구를 사용하는" 문제에 대응할 수 있지만, 귀사가 통제하지 않는 서드파티 SaaS에 이미 내장된 AI 기능은 해결하지 못하며, 그 자체만으로 직원이나 규제 당국에 대한 고지·공개 의무를 충족하지도 못합니다 — 이를 위해서는 별도의 조치가 필요합니다.
+- 직원이 노트북에 로컬 LLM을 설치하면 Shadow AI를 어떻게 탐지합니까?
+- 네트워크뿐 아니라 기기를 확인하십시오. EDR이나 MDM으로 Ollama, LM Studio 같은 앱과 프로세스를 파악하고, 수신 포트(Ollama 기본값 11434)와 대용량 .gguf 파일을 점검합니다. 신호 하나만으로는 증거가 되지 않으며 PromptQuorum은 탐지 규칙을 시험하지 않았습니다.
+- 승인된 SaaS에 내장된 AI 기능의 DLP 공백은 어떻게 메웁니까?
+- 네트워크 DLP는 공급업체 클라우드 내부의 처리를 보지 못하는 경우가 많습니다. 원천에서 대응하십시오. 공급업체별 AI 설정을 검토해 승인하지 않은 기능을 끄고, 개인정보 처리 계약과 학습 조항을 확인하며, OAuth 권한을 감사하고, 기능 단위 CASB/SSE 통제가 있으면 활용합니다.
+- 미승인 AI 사용을 발견하면 어떻게 해야 합니까?
+- 도구, 계정 유형, 관련 데이터 범주를 기록하고 OAuth 권한과 토큰을 회수하며, 공급업체에 보존과 삭제를 문의하고, 통지 의무 여부를 법무·개인정보 담당자가 판단한 뒤 승인된 대안을 제공합니다.
+- تُكتب كثير من سياسات Shadow AI لشركة غير موجودة فعليًا — شركة بلا سياسة إحضار الأجهزة الشخصية (BYOD)، وبلا ميزات ذكاء اصطناعي تُفعَّل بصمت داخل برمجيات SaaS معتمدة أصلاً، وبفريق أمني كبير بما يكفي لمراجعة كل طلب أداة. يبدأ هذا الدليل من الواقع الذي يتعامل معه فعليًا رئيس أمن المعلومات أو مسؤول أمن ت
+- تُظهر عشر حالات واقعية موثّقة علنًا — من رفع كود مصدري في Samsung إلى عقوبة قضائية من غرامات ورسوم بقيمة 110,000 دولار بسبب استشهادات ذكاء اصطناعي مُلفَّقة — التكاليف الملموسة عبر مختلف أحجام الشركات والولايات القضائية.
+- من مسارات التعرّض التي يسهل إغفالها ميزات الذكاء الاصطناعي المفعّلة أصلاً داخل أدوات SaaS التي تدفع الشركة ثمنها بالفعل، وليس فقط الحسابات الشخصية على ChatGPT.
+- واقع Shadow AI الذي كثيرًا ما تغفل عنه السياسات
+- **ميزات الذكاء الاصطناعي التي تُفعَّل بصمت داخل أدوات SaaS التي تدفع الشركة ثمنها بالفعل مسار يسهل أن تغفل عنه السياسة.** قد تُفعَّل إضافات تدوين الملاحظات وحقول CRM "الذكية" وتلخيص تذاكر الدعم الفني ووظائف المساعد الذكي في حزم الإنتاجية تلقائيًا افتراضيًا أو عبر تحديث من المورّد، فترسل البيانات إلى
+- Shadow AI هو استخدام أدوات ذكاء اصطناعي غير مصرَّح بها داخل مؤسسة عبر أربعة مسارات — حسابات شخصية، وإضافات متصفح، وميزات ذكاء اصطناعي مدمجة في SaaS معتمد أصلاً، وأدوات تدوين ملاحظات اجتماعات بالذكاء الاصطناعي — وقد يغفل الجرد القائم على التثبيت المسار المدمج في SaaS.
+- **Samsung Electronics (كوريا الجنوبية، 2023):** قيّدت Samsung الذكاء الاصطناعي التوليدي على حواسيب الشركة بعد أن رفع موظفون كودًا حساسًا إلى ChatGPT، وفق ما ذكرته Bloomberg وأكدته Samsung جزئيًا. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-misuse-of-cha
+- **محكمة اتحادية، مقاطعة أوريغون (الولايات المتحدة، 2026):** فُرضت على محاميين عقوبة بلغت 110,000 دولار إجمالاً — تشمل الغرامات وأتعاب المحاماة، ووُصفت بأنها أكبر عقوبة متعلقة بالذكاء الاصطناعي يفرضها قاضٍ فيدرالي في أوريغون — بعد تقديمهما مذكرة تضم 15 استشهادًا قضائيًا ملفَّقًا وثمانية اقتباسات مختل
+- **وكالة الأمن السيبراني وأمن البنية التحتية الأمريكية (CISA):** رفعت المديرة بالإنابة للوكالة آنذاك وثائق حكومية حساسة إلى النسخة العامة المجانية من ChatGPT، رغم أن الأداة كانت محظورة على باقي موظفي وزارة الأمن الداخلي في ذلك الوقت. وقالت الوكالة إنها كانت تملك استثناءً مؤقتًا مع ضوابط، وأظهرت مراجع
+- **مزوّد تدوين الاجتماعات بالذكاء الاصطناعي tl;dv (عالميًا، 2026):** ذكر باحث أن قاعدة بيانات مُهيأة بشكل خاطئ كشفت بيانات أكثر من 180,000 اجتماع منتهٍ لأكثر من 80,000 مستخدم، منها جهات حكومية في 23 دولة: أوقات الاجتماعات وحالة التسجيل وبريد منشئها. وفي اختباراته تمكّن كثيرًا من الانضمام إلى اجتماعات
+- **قيود حكومية على DeepSeek (كوريا الجنوبية، أستراليا، إيطاليا، أوائل 2025):** حظرت عدة وزارات كورية جنوبية DeepSeek ريثما تكتمل مراجعة خصوصية البيانات، وحظرته أستراليا على جميع أجهزة الحكومة الفيدرالية، وأمرت هيئة Garante الإيطالية بتقييد فوري لمعالجة بيانات المستخدمين الإيطاليين وفتحت تحقيقًا ([Gar
+- تُظهر عشر حالات لـ Shadow AI موثّقة علنًا — من رفع كود مصدري في Samsung إلى عقوبة قضائية من غرامات ورسوم بقيمة 110,000 دولار بسبب استشهادات ذكاء اصطناعي مُلفَّقة — التكلفة الملموسة للاستخدام غير المُدار للذكاء الاصطناعي عبر مختلف أحجام الشركات والولايات القضائية.
+- حظر نطاقات الذكاء الاصطناعي على مستوى جدار حماية الشبكة هو ضابط أولي شائع، وهو يفشل لثلاثة أسباب هيكلية تنطبق بغض النظر عن حجم الشركة.
+- تنقسم أدوات الكشف إلى أربع فئات عريضة، والجمع بين اثنتين منها على الأقل أجدى عادةً من الاعتماد على أداة واحدة.
+- كيف تكشف النماذج المحلية على حواسيب الموظفين
+- قد لا يولّد النموذج العامل على حاسوب محمول أي حركة نحو نطاقات الذكاء الاصطناعي السحابية، لذا افحص الجهاز نفسه وادمج هذه المؤشرات من أدوات EDR أو MDM:
+- لم تختبر PromptQuorum أي قاعدة كشف. قد تكون لدى المطوّرين وعلماء البيانات أسباب مشروعة لاستخدام هذه الأدوات.
+- التطبيقات المثبّتة والعمليات الجارية مثل Ollama وLM Studio وJan وGPT4All وllama.cpp.
+- المنافذ المحلية المفتوحة: [يستخدم Ollama المنفذ 11434 افتراضيًا](https://docs.ollama.com/faq) و[أمثلة LM Studio المنفذ 1234](https://lmstudio.ai/docs/developer/openai-compat). يمكن تغييرهما، فالمنفذ قرينة لا دليل.
+- ملفات النماذج الكبيرة (.gguf و.safetensors) ومجلدات مثل `~/.ollama/models` ([مسارات التخزين في Ollama](https://docs.ollama.com/faq)).
+- سجلات DNS أو الاتصالات الخارجة التي تُظهر تنزيل نماذج من منصات مثل Hugging Face.
+- قائمة سماح لبيئات التشغيل المعتمدة وأجهزة المطوّرين حتى لا يطلق الاستخدام المحلي المشروع تنبيهات.
+- يُصنَّف موردو هذا المجال عادة حسب فئة الكشف أعلاه التي يتصدرون بها، رغم أن كثيرًا منهم وسّع عرضه عبر الفئات بمرور الوقت. هذا توجيه عام وليس مقارنة مُقيَّمة — قيّم أي مورّد مقابل بيئتك الخاصة والأسعار الحالية قبل الشراء، إذ تتغير الحزم والتغطية بكثرة في هذا السوق.
+- الموظف الذي يجد فائدة إنتاجية حقيقية في أداة ذكاء اصطناعي ويجدها محجوبة أو مُعلَّمة، دون تقديم بديل معتمد، أمامه ثلاثة خيارات واقعية: التوقف عن الحصول على تلك الفائدة، أو إيجاد طريقة للالتفاف حول الحظر، أو الاستمرار في استخدام الأداة على أمل ألا يُلاحَظ ذلك. سيختار بعض الموظفين الطريق الثاني أو الثا
+- الكشف بلا بديل معتمد لا يقلل استخدام Shadow AI — بل قد يقلل فقط الجزء المرئي المكتشف منه، بينما يعالج النشر الداخلي المعتمد الطلب الكامن مباشرة.
+- كيفية تطبيق السياسة على ميزات الذكاء الاصطناعي المدمجة داخل SaaS معتمد أصلاً، لا على منتجات الذكاء الاصطناعي المستقلة فقط — وهو بند يسهل إغفاله.
+- في المملكة العربية السعودية، أعلن مجلس الوزراء عام 2026 «عام الذكاء الاصطناعي»، وتشرف الهيئة السعودية للبيانات والذكاء الاصطناعي (SDAIA) على نظام حماية البيانات الشخصية (PDPL). وأعلنت الهيئة أن لجان النظر في المخالفات أصدرت 48 قرارًا خلال 2025، وهو ما يهم عندما تُدخَل بيانات موظفين أو عملاء في أداة 
+- وفي دولة الإمارات، ينظّم المرسوم بقانون اتحادي رقم 45 لسنة 2021 حماية البيانات الشخصية، وهو نافذ منذ 2 يناير 2022، إلى جانب أطر خاصة بمركز دبي المالي العالمي وسوق أبوظبي العالمي. تحقّق من وضع اللائحة التنفيذية قبل تحديد المواعيد.
+- هذا القسم توجيه عام وليس استشارة قانونية؛ تأكّد من الانطباق مع مستشار قانوني قبل اعتماد أي سياسة.
+- قوانين الإبلاغ بالولايات وHIPAA وGLBA وصلاحيات FTC
+- عقود الموردين والبيانات المسموح إدخالها
+- GDPR والمادة 4 من قانون الذكاء الاصطناعي وقوانين المشاركة العمالية
+- اتفاق مع مجلس العمال قبل المراقبة؛ محو أمية AI
+- PIPL وقانون أمن البيانات وتدابير الذكاء الاصطناعي التوليدي
+- هل تغادر الأوامر أو المستندات البلاد
+- APPI وقانون تعزيز الذكاء الاصطناعي وإرشادات الأعمال
+- التوافق مع إرشادات METI وMIC (الإصدار 1.2)
+- PIPA والقانون الأساسي للذكاء الاصطناعي (نافذ من 22 يناير 2026)
+- هل تُعد الأداة ذكاءً عالي التأثير
+- الخليج (السعودية والإمارات)
+- PDPL السعودي؛ المرسوم 45/2021 الإماراتي وأنظمة المناطق الحرة
+- الأساس القانوني ونقل البيانات عبر الحدود
+- نظرة مبسطة. قد تضيف القواعد القطاعية والعقود التزامات أخرى.
+- ينبغي أن يتناسب الجدول الزمني مع مستوى التعرّض: يجب أن تستهدف المؤسسة ذات المستوى الحرج (بيانات منظَّمة، إدارة أجهزة ضعيفة، لا أداة معتمدة) 30 يومًا؛ بينما يمكن للمؤسسة ذات المستوى المنخفض عادة اتباع جدول زمني أطول وأقل إلحاحًا. الكشف بلا بديل معتمد لا يقلل الاستخدام الكامن — بل قد يقلل فقط الجزء ال
+- يعالج النشر المحلي أو المستضاف ذاتيًا المعتمد مشكلة "الموظفون يستخدمون أدوات ذكاء اصطناعي استهلاكية غير معتمدة"، لكنه لا يعالج ميزات الذكاء الاصطناعي المدمجة أصلاً في SaaS تابع لجهة خارجية لا تتحكم بها، ولا يفي وحده بالتزامات الإشعار أو الإفصاح تجاه الموظفين أو الجهات التنظيمية — وهذا يتطلب خطوات من
+- كيف أكشف Shadow AI عندما يثبّت الموظفون نماذج محلية على حواسيبهم؟
+- افحص الجهاز لا الشبكة فقط: جرد التطبيقات والعمليات عبر EDR أو MDM (مثل Ollama وLM Studio)، والمنافذ المحلية المفتوحة (11434 افتراضي Ollama)، وملفات .gguf الكبيرة. لا يكفي أي مؤشر وحده، ولم تختبر PromptQuorum قواعد كشف بعينها.
+- كيف تُسد ثغرة DLP في ميزات الذكاء الاصطناعي المدمجة في SaaS المعتمد؟
+- غالبًا لا يرى DLP على مستوى الشبكة المعالجة داخل سحابة المورّد. عالج الأمر من المصدر: راجع إعدادات الذكاء الاصطناعي لكل مورّد وأوقف ما لم يُعتمد، ودقق اتفاقية معالجة البيانات وبنود التدريب، وراجع أذونات OAuth، واستخدم ضوابط CASB/SSE على مستوى الميزة إن توفرت.
+- ماذا تفعل عند اكتشاف استخدام ذكاء اصطناعي غير معتمد؟
+- سجّل الأداة ونوع الحساب وفئات البيانات، وألغِ أذونات OAuth والرموز، واسأل المورّد عن الاحتفاظ والحذف، ودع المختص بالخصوصية أو الشؤون القانونية يقيّم الحاجة إلى الإبلاغ، ثم وفّر بديلاً معتمدًا.
+
+## 2026-12-13 (vs origin/main)
+- Many shadow AI policies are written for a company that does not exist — one with no BYOD, no AI features quietly switched on inside approved SaaS, and a security team large enough to review every tool request. This guide starts from what a CISO, IT security lead, or compliance officer at a 200–5,000
+- Ten publicly reported real-world incidents — from Samsung\'s source-code upload to a $110,000 sanction in fines and fees over fabricated AI citations — show the concrete stakes across company sizes and jurisdictions.
+- An easy exposure vector to overlook is AI features already switched on inside SaaS tools the company already pays for, not just personal ChatGPT accounts.
+- A shadow AI policy written in 2023 assumed the exposure was an employee opening ChatGPT in a browser tab and pasting in a customer list. That is still real, but it is no longer the only vector, and a policy that only addresses it leaves the other three uncovered.
+- **AI features silently switched on inside SaaS tools the company already pays for is a vector a policy can easily miss.** Note-taking add-ons, CRM "smart" fields, help-desk summarization, and productivity-suite copilots can be enabled by default or switched on by a vendor update, sending data to a m
+- Shadow AI is unsanctioned AI use inside an organization across four vectors — personal accounts, browser extensions, AI features embedded in already-approved SaaS, and meeting note-takers — and the SaaS-embedded vector is one an install-based inventory can miss.
+- The vectors above are not hypothetical. The ten publicly reported incidents below show what shadow AI actually costs in practice — uploaded source code, regulatory bans, court sanctions, and exposed government data — across company sizes and jurisdictions.
+- **Samsung Electronics (South Korea, 2023):** Samsung restricted generative AI on company computers after staff uploaded sensitive code to ChatGPT, as reported by Bloomberg and confirmed in part by Samsung. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-mis
+- **Federal court, District of Oregon (United States, 2026):** Two attorneys were sanctioned $110,000 combined — in fines and attorney fees, reported as the largest AI-related penalty from an Oregon federal judge — after filing a brief with 15 fabricated case citations and eight invented quotations in
+- **US Cybersecurity and Infrastructure Security Agency (CISA):** The agency's then-interim director uploaded sensitive government documents to the free public version of ChatGPT, despite the tool being blocked for other Department of Homeland Security staff at the time. The agency said he had a tempo
+- **AI meeting-notetaker vendor tl;dv (global, 2026):** A researcher reported that a misconfigured database exposed data on more than 180,000 completed meetings from over 80,000 users, including government organizations in 23 countries: meeting times, recording status, and the creator\'s email address
+- **Government DeepSeek restrictions (South Korea, Australia, Italy, early 2025):** Multiple South Korean government ministries blocked DeepSeek pending a data-privacy review, Australia banned it on all federal government devices, and Italy's Garante ordered an immediate limit on processing Italian us
+- Ten publicly reported shadow AI incidents — from Samsung's source-code upload to a $110,000 sanction in fines and fees over fabricated AI citations — show the concrete costs of unmanaged AI use across company sizes and jurisdictions.
+- Blocking AI domains at the network firewall is an obvious first control, and it fails for three structural reasons that apply regardless of company size.
+- Detection tooling falls into four broad categories, and combining at least two is usually more useful than relying on a single tool.
+- How to Detect Local LLMs on Employee Laptops
+- A model running on a laptop can produce no traffic to a cloud AI domain, so look on the device itself. Combine these signals from your EDR or MDM tooling:
+- PromptQuorum has not tested any detection rule. Developers and data scientists can have legitimate reasons to run these tools.
+- Installed apps and running processes such as Ollama, LM Studio, Jan, GPT4All, or llama.cpp binaries.
+- Listening local ports: [Ollama uses 11434 by default](https://docs.ollama.com/faq) and [LM Studio\'s examples use 1234](https://lmstudio.ai/docs/developer/openai-compat). Both can be changed, so a port scan is a hint, not proof.
+- Large model files (.gguf, .safetensors) and model folders such as `~/.ollama/models` ([Ollama storage paths](https://docs.ollama.com/faq)).
+- DNS or egress logs showing model downloads from hubs such as Hugging Face.
+- An allowlist for approved runtimes and developer machines, so that sanctioned local use does not raise alerts.
+- Vendors in this space are typically grouped by which detection category above they lead with, though many have expanded across categories over time. This is a general orientation, not a benchmarked comparison — evaluate any vendor against your own environment and current pricing before purchasing, s
+- An employee who finds a genuine productivity benefit in an AI tool and has it blocked or flagged, with no sanctioned alternative offered, has three realistic options: stop getting that benefit, find a way around the block, or keep using the tool and hope it is not noticed. Some employees will take t
+- Detection without a sanctioned alternative does not reduce shadow AI usage — it can reduce only the visible, detected portion of it, while a sanctioned internal deployment addresses the underlying demand directly.
+- How the policy applies to AI features embedded inside already-approved SaaS tools, not just to standalone AI products — this is a clause that is easy to leave out.
+- In the United States, shadow AI is not governed by a single dedicated federal statute. It falls under the existing data-security and vendor-risk-management framework: state data breach notification laws, sector rules where applicable (HIPAA for health data, GLBA for financial institutions), and the 
+- In the EU, Article 4 of the AI Act (AI literacy) has applied since 2 February 2025. [Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng), published in July 2026, reworded it: providers and deployers must take measures to support the AI literacy of their staff, without havi
+- Works councils add a sequencing issue. In Germany (§87(1) no. 6 BetrVG), Austria (§§96, 96a ArbVG), and the Netherlands (Art. 27 WOR), monitoring tools used to detect shadow AI can themselves require co-determination or consent, so plan that agreement before rollout. GDPR rules, including Article 88
+- A US-headquartered company with EU operations or EU customer data needs both rows below. This section is general orientation, not legal advice: confirm applicability with counsel before finalizing a policy.
+- State breach laws, HIPAA, GLBA, FTC authority
+- Vendor contracts and which data may enter AI tools
+- GDPR, AI Act Article 4, works council law
+- Works council agreement before monitoring; AI literacy measures
+- PIPL, Data Security Law, generative AI measures
+- Whether prompts or documents leave the country
+- APPI, AI Promotion Act, AI business guidelines
+- Alignment with the METI and MIC guidelines (version 1.2)
+- PIPA, AI Basic Act (in force 22 January 2026)
+- Whether an AI tool counts as high-impact AI
+- Saudi PDPL; UAE Federal Decree-Law 45/2021 and free-zone laws
+- Legal basis for processing and cross-border transfers
+- Simplified overview. Sector rules and contracts can add duties.
+- Timeline should scale with exposure tier: a Critical-tier organization (regulated data, weak device management, no existing sanctioned tool) should target 30 days; a Low-tier organization can typically move on a longer, less urgent timeline. Detection without a sanctioned alternative does not reduce
+- A sanctioned local or self-hosted deployment addresses the "employees using unapproved consumer AI tools" problem, but it does not address AI features already embedded inside third-party SaaS you do not control, and it does not by itself satisfy notice or disclosure obligations to employees or regul
+- How can I detect shadow AI when employees install local LLMs on their laptops?
+- Check the device, not only the network: EDR or MDM inventory for apps and processes such as Ollama or LM Studio, listening local ports (11434 is the Ollama default), and large .gguf model files. No single signal is proof, and PromptQuorum has not tested specific detection rules.
+- How do you close the DLP gap for AI features embedded in approved SaaS applications?
+- Network DLP often cannot see processing inside a vendor\'s own cloud. Work at the source: review each vendor\'s AI settings and turn off features you have not approved, check the data processing agreement and training terms, audit third-party OAuth grants, and use any CASB or SSE controls that act o
+- What should you do when you discover unsanctioned AI use?
+- Record the tool, the account type, and the data categories involved; revoke OAuth grants and tokens; ask the vendor about retention and deletion; involve privacy or legal staff to judge whether notification duties apply; then offer a sanctioned alternative and fix the gap that led to it.
+- Viele Shadow-AI-Richtlinien sind für ein Unternehmen geschrieben, das es so nicht gibt — ohne BYOD, ohne KI-Funktionen, die still in bereits freigegebener SaaS-Software aktiviert werden, und mit einem Sicherheitsteam, das groß genug ist, jede Tool-Anfrage zu prüfen. Dieser Leitfaden geht von dem aus
+- Zehn öffentlich dokumentierte Praxisfälle — vom Quellcode-Upload bei Samsung bis zu Sanktionen über 110.000 US-Dollar (Strafen und Anwaltskosten) wegen frei erfundener KI-Zitate — zeigen die konkreten Konsequenzen über Unternehmensgrößen und Rechtsräume hinweg.
+- Leicht zu übersehen sind KI-Funktionen, die bereits in bezahlter SaaS-Software aktiviert sind — nicht nur private ChatGPT-Konten.
+- Die Shadow-AI-Landschaft, die viele Richtlinien übersehen
+- Eine 2023 geschriebene Shadow-AI-Richtlinie ging davon aus, dass die Gefahr ein Mitarbeiter ist, der ChatGPT im Browser öffnet und eine Kundenliste einfügt. Das gibt es weiterhin, ist aber nicht mehr der einzige Risikofaktor — eine Richtlinie, die nur das abdeckt, lässt die anderen drei Faktoren ung
+- **KI-Funktionen, die still in bereits bezahlter SaaS-Software aktiviert werden, sind ein Faktor, den eine Richtlinie leicht übersieht.** Notiz-Add-ons, „intelligente" CRM-Felder, Helpdesk-Zusammenfassungen und Copilot-Funktionen in Produktivitätssuiten können standardmäßig aktiv sein oder durch ein 
+- Shadow AI ist nicht freigegebene KI-Nutzung innerhalb eines Unternehmens über vier Kanäle — private Konten, Browser-Erweiterungen, in bereits freigegebener SaaS-Software eingebettete KI-Funktionen und KI-Meeting-Notizfunktionen — wobei eine installationsbasierte Inventur den SaaS-eingebetteten Kanal
+- Die oben genannten Risikofaktoren sind keine Theorie. Die folgenden zehn öffentlich dokumentierten Vorfälle zeigen, was Shadow AI in der Praxis tatsächlich kostet — hochgeladener Quellcode, behördliche Verbote, Gerichtsstrafen und offengelegte Behördendaten — über Unternehmensgrößen und Rechtsräume 
+- **Samsung Electronics (Südkorea, 2023):** Samsung schränkte generative KI auf Firmenrechnern ein, nachdem Mitarbeitende sensiblen Code in ChatGPT hochgeladen hatten – so berichtet von Bloomberg und von Samsung teilweise bestätigt. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-ch
+- **Bundesgericht, District of Oregon (USA, 2026):** Zwei Anwälte wurden mit insgesamt 110.000 US-Dollar bestraft — Strafen und Anwaltskosten, laut Berichten die höchste KI-bezogene Sanktion eines Bundesrichters in Oregon —, nachdem sie in einem Streit um die Kontrolle über einen Familienbetrieb (ein 
+- **US-Behörde für Cybersicherheit und Infrastruktursicherheit (CISA):** Der damalige kommissarische Leiter der Behörde lud vertrauliche Regierungsdokumente in die frei zugängliche öffentliche Version von ChatGPT hoch — obwohl das Tool für andere Mitarbeitende des Ministeriums für Heimatschutz zu dies
+- **KI-Meeting-Notizdienst tl;dv (weltweit, 2026):** Laut einem Sicherheitsforscher legte eine falsch konfigurierte Datenbank Daten zu mehr als 180.000 abgeschlossenen Meetings von über 80.000 Nutzern offen, darunter Regierungsorganisationen aus 23 Ländern: Zeitpunkte, Aufzeichnungsstatus und E-Mail-A
+- **Behördliche DeepSeek-Einschränkungen (Südkorea, Australien, Italien, Anfang 2025):** Mehrere südkoreanische Ministerien sperrten DeepSeek bis zum Abschluss einer Datenschutzprüfung, Australien verbot die Nutzung auf allen Regierungsgeräten, und Italiens Garante ordnete eine sofortige Beschränkung 
+- Zehn öffentlich dokumentierte Shadow-AI-Vorfälle — vom Quellcode-Upload bei Samsung bis zu Sanktionen über 110.000 US-Dollar (Strafen und Anwaltskosten) wegen frei erfundener KI-Zitate — zeigen die konkreten Kosten ungeregelter KI-Nutzung über Unternehmensgrößen und Rechtsräume hinweg.
+- Das Blockieren von KI-Domains an der Netzwerk-Firewall ist eine naheliegende erste Maßnahme — und sie scheitert aus drei strukturellen Gründen, unabhängig von der Unternehmensgröße.
+- Erkennungstools lassen sich in vier grobe Kategorien einteilen, und mindestens zwei zu kombinieren ist meist sinnvoller, als sich auf ein einzelnes Tool zu verlassen.
+- So erkennen Sie lokale LLMs auf Mitarbeiter-Laptops
+- Ein Modell auf dem Laptop muss keinen Verkehr zu Cloud-KI-Domains erzeugen. Prüfen Sie deshalb das Gerät selbst und kombinieren Sie diese Signale aus EDR oder MDM:
+- PromptQuorum hat keine Erkennungsregel getestet. Entwicklung und Data Science können berechtigte Gründe für diese Tools haben.
+- Installierte Programme und laufende Prozesse wie Ollama, LM Studio, Jan, GPT4All oder llama.cpp.
+- Lokal lauschende Ports: [Ollama nutzt standardmäßig 11434](https://docs.ollama.com/faq), die [Beispiele von LM Studio verwenden 1234](https://lmstudio.ai/docs/developer/openai-compat). Beides ist änderbar, ein Port ist also nur ein Hinweis.
+- Große Modelldateien (.gguf, .safetensors) und Modellordner wie `~/.ollama/models` ([Speicherpfade von Ollama](https://docs.ollama.com/faq)).
+- DNS- oder Egress-Protokolle mit Modell-Downloads von Plattformen wie Hugging Face.
+- Eine Positivliste für freigegebene Laufzeiten und Entwicklerrechner, damit erlaubte lokale Nutzung keinen Alarm auslöst.
+- Anbieter in diesem Bereich werden üblicherweise danach gruppiert, mit welcher der oben genannten Erkennungskategorien sie primär antreten, auch wenn viele ihr Angebot inzwischen kategorieübergreifend erweitert haben. Dies ist eine allgemeine Orientierung, kein bewerteter Vergleich — prüfen Sie jeden
+- Ein Mitarbeiter, der in einem KI-Tool einen echten Produktivitätsvorteil sieht und es blockiert oder markiert bekommt, ohne eine freigegebene Alternative angeboten zu bekommen, hat drei realistische Optionen: auf den Vorteil verzichten, einen Weg um die Sperre finden, oder das Tool weiter nutzen und
+- Erkennung ohne freigegebene Alternative reduziert die Shadow-AI-Nutzung nicht — sie kann lediglich den sichtbaren, erkannten Anteil reduzieren, während eine freigegebene interne Bereitstellung die zugrunde liegende Nachfrage direkt adressiert.
+- Wie die Richtlinie auf KI-Funktionen anzuwenden ist, die bereits in freigegebener SaaS-Software eingebettet sind, nicht nur auf eigenständige KI-Produkte — dieser Punkt wird leicht vergessen.
+- Artikel 4 der KI-Verordnung (KI-Kompetenz) gilt seit dem 2. Februar 2025. Die im Juli 2026 veröffentlichte [Verordnung (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng) hat ihn neu gefasst: Anbieter und Betreiber müssen Maßnahmen ergreifen, die die KI-Kompetenz ihres Personals förd
+- Die Mitbestimmung bestimmt die Reihenfolge: In Deutschland (§ 87 Abs. 1 Nr. 6 BetrVG), Österreich (§§ 96, 96a ArbVG) und den Niederlanden (Art. 27 WOR) können Tools zur Erkennung von Shadow AI selbst Mitbestimmungs- oder Zustimmungspflichten auslösen. Planen Sie diese Einigung vor dem Rollout ein. D
+- Dieser Abschnitt bietet eine allgemeine Orientierung, keine Rechtsberatung – klären Sie die Anwendbarkeit vor Verabschiedung einer Richtlinie mit rechtlichem Rat.
+- Meldegesetze der Bundesstaaten, HIPAA, GLBA, FTC
+- Anbieterverträge und zulässige Daten in KI-Tools
+- DSGVO, Art. 4 KI-Verordnung, Mitbestimmungsrecht
+- Einigung mit dem Betriebsrat vor Überwachung; KI-Kompetenz
+- PIPL, Datensicherheitsgesetz, Regeln für generative KI
+- Ob Prompts oder Dokumente das Land verlassen
+- APPI, KI-Fördergesetz, KI-Leitlinien für Unternehmen
+- Abgleich mit den METI/MIC-Leitlinien (Version 1.2)
+- PIPA, KI-Basisgesetz (seit 22. Januar 2026)
+- Ob ein KI-Tool als High-Impact-KI gilt
+- Saudi-PDPL; VAE-Gesetzesdekret 45/2021 und Freizonenrecht
+- Rechtsgrundlage und grenzüberschreitende Übermittlung
+- Vereinfachte Übersicht. Branchenregeln und Verträge können weitere Pflichten begründen.
+- Der Zeitplan sollte sich nach der Risikostufe richten: Ein Unternehmen in der kritischen Stufe (regulierte Daten, schwache Geräteverwaltung, kein freigegebenes Tool) sollte 30 Tage anstreben; ein Unternehmen in der niedrigen Stufe kann meist einen längeren, weniger dringenden Zeitplan verfolgen. Erk
+- Eine freigegebene lokale oder selbst gehostete Bereitstellung adressiert das Problem „Mitarbeitende nutzen nicht freigegebene Consumer-KI-Tools", adressiert aber nicht KI-Funktionen, die bereits in nicht selbst kontrollierter Drittanbieter-SaaS eingebettet sind, und erfüllt allein keine Informations
+- Welche Tools erkennen Shadow AI auf Unternehmensendgeräten?
+- Für lokale Modelle eignen sich EDR- oder MDM-Inventare (Apps und Prozesse wie Ollama oder LM Studio), die Prüfung lokaler Ports (Ollama-Standard 11434) und die Suche nach großen .gguf-Dateien. Für Cloud-Dienste kommen CASB/SSE, Browser-Agenten und DLP hinzu. PromptQuorum hat keine Produkte getestet.
+- Wie schließt man die DLP-Lücke bei KI-Funktionen in freigegebener SaaS-Software?
+- Netzwerk-DLP sieht die Verarbeitung in der Cloud des Anbieters oft nicht. Setzen Sie an der Quelle an: KI-Einstellungen je Anbieter prüfen und nicht freigegebene Funktionen abschalten, Auftragsverarbeitungsvertrag und Trainingsklauseln prüfen, OAuth-Berechtigungen auditieren und vorhandene CASB/SSE-
+- Was tun, wenn nicht freigegebene KI-Nutzung entdeckt wird?
+- Halten Sie Tool, Kontoart und betroffene Datenkategorien fest, entziehen Sie OAuth-Berechtigungen und Token, fragen Sie den Anbieter nach Speicherung und Löschung, lassen Sie Datenschutz oder Recht mögliche Meldepflichten prüfen und bieten Sie dann eine freigegebene Alternative an.
+- De nombreuses politiques Shadow AI sont écrites pour une entreprise qui n\'existe pas — sans BYOD, sans fonctions d\'IA discrètement activées dans un SaaS déjà approuvé, avec une équipe sécurité assez grande pour examiner chaque demande d\'outil. Ce guide part de ce dont dispose réellement un RSSI, 
+- Dix incidents réels publiquement documentés — du code source envoyé à ChatGPT chez Samsung à 110 000 dollars d\'amendes et de frais pour des citations d\'IA inventées — montrent les enjeux concrets, quelle que soit la taille de l\'entreprise ou la juridiction.
+- Un vecteur d\'exposition facile à négliger : les fonctions d\'IA déjà activées dans des outils SaaS que l\'entreprise paie déjà, pas seulement les comptes ChatGPT personnels.
+- Le paysage du Shadow AI que de nombreuses politiques ignorent
+- Une politique Shadow AI écrite en 2023 supposait que le risque était un employé ouvrant ChatGPT dans un onglet de navigateur et y collant une liste de clients. Cela reste réel, mais ce n\'est plus le seul vecteur — une politique qui ne couvre que cela laisse les trois autres vecteurs sans protection
+- **Les fonctions d\'IA discrètement activées dans des outils SaaS que l\'entreprise paie déjà sont un vecteur qu\'une politique peut facilement négliger.** Les modules de prise de notes, les champs « intelligents » de CRM, la synthèse automatique des tickets de support et les copilotes intégrés aux s
+- Le Shadow AI est l\'usage non autorisé d\'outils d\'IA au sein d\'une organisation, via quatre vecteurs — comptes personnels, extensions de navigateur, fonctions d\'IA intégrées à un SaaS déjà approuvé, et preneurs de notes de réunion — un inventaire fondé sur les installations pouvant manquer le ve
+- **Samsung Electronics (Corée du Sud, 2023) :** Samsung a restreint l\'IA générative sur les ordinateurs de l\'entreprise après l\'envoi de code sensible à ChatGPT par des salariés, selon Bloomberg, information confirmée en partie par Samsung. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-o
+- **Tribunal fédéral, district de l\'Oregon (États-Unis, 2026) :** Deux avocats ont été sanctionnés pour un total de 110 000 dollars — amendes et honoraires compris, présentée comme la plus lourde sanction liée à l\'IA prononcée par un juge fédéral de l\'Oregon — après avoir déposé un mémoire contenan
+- **Agence américaine de cybersécurité et de sécurité des infrastructures (CISA) :** Le directeur par intérim de l\'agence à l\'époque a téléversé des documents gouvernementaux sensibles dans la version publique gratuite de ChatGPT, alors même que l\'outil était bloqué pour les autres employés du mini
+- **Service de notes de réunion IA tl;dv (mondial, 2026) :** selon un chercheur, une base de données mal configurée a exposé des données sur plus de 180 000 réunions terminées de plus de 80 000 utilisateurs, dont des organisations publiques de 23 pays : horaires, état d\'enregistrement et e-mail du cr
+- **Restrictions gouvernementales sur DeepSeek (Corée du Sud, Australie, Italie, début 2025) :** Plusieurs ministères sud-coréens ont bloqué DeepSeek en attendant un examen de la confidentialité des données, l\'Australie l\'a interdit sur tous les appareils gouvernementaux fédéraux, et le Garante ital
+- Dix incidents Shadow AI publiquement documentés — du code source envoyé à ChatGPT chez Samsung à 110 000 dollars d\'amendes et de frais pour des citations d\'IA inventées — montrent le coût concret d\'un usage non maîtrisé de l\'IA, quelle que soit la taille de l\'entreprise ou la juridiction.
+- Bloquer les domaines d\'IA au niveau du pare-feu réseau est un premier réflexe courant, et cela échoue pour trois raisons structurelles, quelle que soit la taille de l\'entreprise.
+- Les outils de détection se répartissent en quatre grandes catégories, et en combiner au moins deux est généralement plus utile que de s\'appuyer sur un seul outil.
+- Détecter les LLM locaux sur les portables des salariés
+- Un modèle exécuté sur un portable peut ne générer aucun trafic vers un domaine d\'IA cloud. Examinez donc l\'appareil et combinez ces signaux de votre EDR ou MDM :
+- PromptQuorum n\'a testé aucune règle de détection. Développeurs et data scientists peuvent avoir des raisons légitimes d\'utiliser ces outils.
+- Applications installées et processus actifs tels qu\'Ollama, LM Studio, Jan, GPT4All ou llama.cpp.
+- Ports locaux à l\'écoute : [Ollama utilise 11434 par défaut](https://docs.ollama.com/faq) et les [exemples de LM Studio le port 1234](https://lmstudio.ai/docs/developer/openai-compat). Les deux sont modifiables : un port est un indice, pas une preuve.
+- Gros fichiers de modèles (.gguf, .safetensors) et dossiers tels que `~/.ollama/models` ([chemins de stockage d\'Ollama](https://docs.ollama.com/faq)).
+- Journaux DNS ou sortants montrant des téléchargements de modèles depuis des plateformes comme Hugging Face.
+- Une liste d\'autorisation pour les moteurs validés et les postes de développement, afin que l\'usage local autorisé ne déclenche pas d\'alerte.
+- Les fournisseurs de ce secteur sont généralement regroupés selon la catégorie de détection ci-dessus par laquelle ils se distinguent, même si beaucoup ont étendu leur offre à d\'autres catégories au fil du temps. Il s\'agit d\'une orientation générale, pas d\'une comparaison chiffrée — évaluez tout 
+- Un employé qui trouve un réel bénéfice de productivité dans un outil d\'IA, et qui le voit bloqué ou signalé sans alternative validée proposée, a trois options réalistes : renoncer à ce bénéfice, trouver un moyen de contourner le blocage, ou continuer à utiliser l\'outil en espérant ne pas se faire 
+- La détection sans alternative validée ne réduit pas l\'usage du Shadow AI — elle peut ne réduire que la part visible et détectée, tandis qu\'un déploiement interne validé traite directement la demande sous-jacente.
+- Comment la politique s\'applique aux fonctions d\'IA intégrées à un SaaS déjà approuvé, pas seulement aux produits d\'IA autonomes — c\'est une clause facile à oublier.
+- L\'article 4 du règlement européen sur l\'IA (maîtrise de l\'IA) s\'applique depuis le 2 février 2025. Le [règlement (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng), publié en juillet 2026, l\'a reformulé : fournisseurs et déployeurs doivent prendre des mesures pour soutenir la m
+- La représentation du personnel impose un ordre : en Allemagne (§ 87, al. 1, n° 6 BetrVG), en Autriche (§§ 96 et 96a ArbVG) et aux Pays-Bas (art. 27 WOR), les outils de détection du Shadow AI peuvent eux-mêmes exiger une codétermination ou un accord. Prévoyez cet accord avant le déploiement. S\'ajout
+- Cette section fournit une orientation générale, pas un avis juridique : faites confirmer l\'applicabilité par un conseil avant de finaliser une politique.
+- Lois des États sur les violations, HIPAA, GLBA, FTC
+- Contrats fournisseurs et données autorisées dans les outils IA
+- RGPD, article 4 du règlement IA, droit de la codétermination
+- Accord du comité avant toute surveillance ; maîtrise de l\'IA
+- PIPL, loi sur la sécurité des données, règles sur l\'IA générative
+- Si des prompts ou documents quittent le pays
+- APPI, loi de promotion de l\'IA, lignes directrices IA
+- Alignement avec les lignes METI/MIC (version 1.2)
+- PIPA, loi-cadre sur l\'IA (en vigueur depuis le 22 janvier 2026)
+- Si un outil relève de l\'IA à fort impact
+- PDPL saoudienne ; décret-loi 45/2021 des EAU et zones franches
+- Base légale et transferts transfrontaliers
+- Aperçu simplifié. Des règles sectorielles et des contrats peuvent ajouter des obligations.
+- Le calendrier doit évoluer avec le niveau de risque : une organisation de niveau critique (données réglementées, gestion des appareils faible, aucun outil validé) devrait viser 30 jours ; une organisation de niveau faible peut généralement suivre un calendrier plus long, moins urgent. La détection s
+- Un déploiement local ou auto-hébergé validé répond au problème « des employés utilisent des outils d\'IA grand public non approuvés », mais il ne traite pas les fonctions d\'IA déjà intégrées à un SaaS tiers que vous ne contrôlez pas, et il ne suffit pas à lui seul pour satisfaire les obligations d\
+- Comment détecter le Shadow AI quand des salariés installent des LLM locaux ?
+- Contrôlez l\'appareil, pas seulement le réseau : inventaire EDR ou MDM des applications et processus (Ollama, LM Studio), ports locaux à l\'écoute (11434 par défaut pour Ollama) et gros fichiers .gguf. Aucun signal ne suffit seul, et PromptQuorum n\'a testé aucune règle de détection.
+- Comment combler la faille DLP des fonctions d\'IA intégrées à un SaaS approuvé ?
+- Le DLP réseau ne voit souvent pas le traitement dans le cloud du fournisseur. Agissez à la source : vérifiez les réglages IA de chaque éditeur et désactivez ce qui n\'est pas approuvé, relisez l\'accord de traitement et les clauses d\'entraînement, auditez les autorisations OAuth et utilisez les con
+- Que faire en cas d\'usage d\'IA non autorisé découvert ?
+- Consignez l\'outil, le type de compte et les catégories de données, révoquez les autorisations et jetons OAuth, demandez au fournisseur la conservation et la suppression, faites évaluer par le juridique d\'éventuelles notifications, puis proposez une alternative validée.
+- Muchas políticas de Shadow AI están escritas para una empresa que no existe: sin BYOD, sin funciones de IA activadas silenciosamente dentro de un SaaS ya aprobado, y con un equipo de seguridad lo bastante grande como para revisar cada solicitud de herramienta. Esta guía parte de lo que realmente tie
+- Diez casos reales documentados públicamente —desde la subida de código fuente en Samsung hasta 110.000 dólares en multas y costas por citas de IA inventadas— muestran las consecuencias concretas en distintos tamaños de empresa y jurisdicciones.
+- Un vector de exposición fácil de pasar por alto son las funciones de IA ya activadas dentro de herramientas SaaS que la empresa ya paga, no solo las cuentas personales de ChatGPT.
+- El panorama del Shadow AI que muchas políticas pasan por alto
+- Una política de Shadow AI escrita en 2023 asumía que la exposición era un empleado abriendo ChatGPT en una pestaña del navegador y pegando una lista de clientes. Eso sigue siendo real, pero ya no es el único vector, y una política que solo lo cubre a él deja los otros tres sin proteger.
+- **Las funciones de IA activadas silenciosamente dentro de herramientas SaaS que la empresa ya paga es un vector que una política puede pasar fácilmente por alto.** Los complementos de toma de notas, los campos "inteligentes" de CRM, la resumización en el servicio de asistencia y los copilotos de las
+- Shadow AI es el uso no autorizado de IA dentro de una organización a través de cuatro vectores —cuentas personales, extensiones de navegador, funciones de IA integradas en un SaaS ya aprobado y tomadores de notas de reuniones—, y un inventario basado en instalaciones puede pasar por alto el vector i
+- **Samsung Electronics (Corea del Sur, 2023):** Samsung restringió la IA generativa en los ordenadores de la empresa después de que empleados subieran código sensible a ChatGPT, según Bloomberg, algo que Samsung confirmó en parte. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-cha
+- **Tribunal federal, distrito de Oregón (Estados Unidos, 2026):** Dos abogados fueron sancionados con 110.000 dólares en total —en multas y honorarios, descrita como la mayor sanción relacionada con IA de un juez federal de Oregón— tras presentar un escrito con 15 citas de jurisprudencia inventadas y
+- **Agencia de Ciberseguridad e Infraestructura de EE. UU. (CISA):** El entonces director interino de la agencia subió documentos gubernamentales confidenciales a la versión pública gratuita de ChatGPT, aunque la herramienta estaba bloqueada para el resto del personal del Departamento de Seguridad Nac
+- **Proveedor de notas de reuniones con IA tl;dv (global, 2026):** según un investigador, una base de datos mal configurada expuso datos de más de 180.000 reuniones finalizadas de más de 80.000 usuarios, incluidos organismos públicos de 23 países: horarios, estado de grabación y correo del creador. En
+- **Restricciones gubernamentales a DeepSeek (Corea del Sur, Australia, Italia, principios de 2025):** Varios ministerios surcoreanos bloquearon DeepSeek a la espera de una revisión de privacidad de datos, Australia lo prohibió en todos los dispositivos del gobierno federal, y el Garante italiano orde
+- Diez casos de Shadow AI documentados públicamente —desde la subida de código fuente en Samsung hasta 110.000 dólares en multas y costas por citas de IA inventadas— muestran el costo concreto del uso no gestionado de IA en distintos tamaños de empresa y jurisdicciones.
+- Bloquear dominios de IA en el firewall de red es un primer control habitual, y falla por tres razones estructurales que se aplican sin importar el tamaño de la empresa.
+- Las herramientas de detección se dividen en cuatro categorías amplias, y combinar al menos dos suele ser más útil que depender de una sola herramienta.
+- Cómo detectar LLM locales en portátiles de empleados
+- Un modelo que se ejecuta en un portátil puede no generar tráfico hacia dominios de IA en la nube. Revisa el propio dispositivo y combina estas señales de tu EDR o MDM:
+- PromptQuorum no ha probado ninguna regla de detección. Desarrolladores y científicos de datos pueden tener motivos legítimos para usar estas herramientas.
+- Aplicaciones instaladas y procesos activos como Ollama, LM Studio, Jan, GPT4All o llama.cpp.
+- Puertos locales en escucha: [Ollama usa 11434 por defecto](https://docs.ollama.com/faq) y los [ejemplos de LM Studio el 1234](https://lmstudio.ai/docs/developer/openai-compat). Ambos se pueden cambiar: un puerto es un indicio, no una prueba.
+- Archivos de modelo grandes (.gguf, .safetensors) y carpetas como `~/.ollama/models` ([rutas de almacenamiento de Ollama](https://docs.ollama.com/faq)).
+- Registros DNS o de salida con descargas de modelos desde plataformas como Hugging Face.
+- Una lista de permitidos para motores aprobados y equipos de desarrollo, para que el uso local autorizado no genere alertas.
+- Los proveedores de este espacio suelen agruparse según con cuál de las categorías de detección anteriores se posicionan principalmente, aunque muchos han ampliado su oferta entre categorías con el tiempo. Esto es una orientación general, no una comparación evaluada — valora cualquier proveedor frent
+- Un empleado que encuentra un beneficio real de productividad en una herramienta de IA y la ve bloqueada o señalada, sin que se le ofrezca una alternativa autorizada, tiene tres opciones realistas: dejar de obtener ese beneficio, encontrar la forma de sortear el bloqueo, o seguir usando la herramient
+- La detección sin una alternativa autorizada no reduce el uso de Shadow AI: puede reducir solo la parte visible y detectada, mientras que un despliegue interno autorizado aborda directamente la demanda subyacente.
+- Cómo se aplica la política a las funciones de IA integradas en herramientas SaaS ya aprobadas, no solo a productos de IA independientes — una cláusula fácil de olvidar.
+- El artículo 4 del Reglamento de IA de la UE (alfabetización en IA) se aplica desde el 2 de febrero de 2025. El [Reglamento (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng), publicado en julio de 2026, lo reformuló: proveedores y responsables del despliegue deben adoptar medidas pa
+- La cogestión marca el orden: en Alemania (§ 87.1 n.º 6 BetrVG), Austria (§§ 96 y 96a ArbVG) y Países Bajos (art. 27 WOR), las herramientas para detectar Shadow AI pueden exigir ellas mismas cogestión o consentimiento. Planifica ese acuerdo antes del despliegue. A esto se suma el RGPD, incluido el ar
+- Esta sección ofrece una orientación general, no asesoría legal: confirma su aplicación con asesoría legal antes de finalizar una política.
+- Leyes estatales de notificación, HIPAA, GLBA, FTC
+- Contratos con proveedores y datos permitidos en la IA
+- RGPD, artículo 4 del Reglamento de IA, derecho de cogestión
+- Acuerdo del comité antes de vigilar; alfabetización en IA
+- PIPL, Ley de Seguridad de Datos, normas de IA generativa
+- Si los prompts o documentos salen del país
+- APPI, Ley de Promoción de la IA, guías de IA para empresas
+- Alineación con las guías METI/MIC (versión 1.2)
+- PIPA, Ley Básica de IA (vigente desde el 22 de enero de 2026)
+- Si una herramienta es IA de alto impacto
+- PDPL saudí; Decreto-ley 45/2021 de EAU y zonas francas
+- Base legal y transferencias internacionales
+- Resumen simplificado. Normas sectoriales y contratos pueden añadir obligaciones.
+- El plazo debe escalar con el nivel de riesgo: una organización de nivel crítico (datos regulados, gestión de dispositivos débil, sin herramienta autorizada) debería apuntar a 30 días; una organización de nivel bajo puede normalmente seguir un plazo más largo y menos urgente. La detección sin una alt
+- Un despliegue local o autoalojado autorizado aborda el problema de "empleados usando herramientas de IA de consumo no aprobadas", pero no aborda las funciones de IA ya integradas en SaaS de terceros que no controlas, y por sí solo no satisface las obligaciones de aviso o divulgación hacia empleados 
+- ¿Cómo detecto Shadow AI si los empleados instalan LLM locales en sus portátiles?
+- Revisa el dispositivo, no solo la red: inventario EDR o MDM de apps y procesos (Ollama, LM Studio), puertos locales en escucha (11434 por defecto en Ollama) y archivos .gguf grandes. Ninguna señal basta por sí sola, y PromptQuorum no ha probado reglas de detección.
+- ¿Cómo cerrar la brecha de DLP en las funciones de IA integradas en SaaS aprobado?
+- El DLP de red a menudo no ve el procesamiento en la nube del proveedor. Actúa en origen: revisa los ajustes de IA de cada proveedor y desactiva lo no aprobado, comprueba el acuerdo de tratamiento y las cláusulas de entrenamiento, audita permisos OAuth y usa controles CASB/SSE por función si existen.
+- ¿Qué hacer al descubrir un uso de IA no autorizado?
+- Registra la herramienta, el tipo de cuenta y las categorías de datos, revoca permisos y tokens OAuth, pregunta al proveedor por conservación y borrado, pide a legal o privacidad que evalúe posibles notificaciones y ofrece después una alternativa autorizada.
+- Muitas políticas de Shadow AI são escritas para uma empresa que não existe — sem BYOD, sem funções de IA ligadas silenciosamente dentro de um SaaS já aprovado, com uma equipe de segurança grande o suficiente para revisar cada pedido de ferramenta. Este guia parte do que um CISO, líder de segurança d
+- Dez casos reais documentados publicamente — do envio de código-fonte na Samsung a US$ 110.000 em multas e custas por citações de IA inventadas — mostram as consequências concretas em diferentes tamanhos de empresa e jurisdições.
+- Um vetor de exposição fácil de deixar passar são as funções de IA já ligadas dentro de ferramentas SaaS que a empresa já paga, não apenas contas pessoais de ChatGPT.
+- O panorama do Shadow AI que muitas políticas ignoram
+- **Funções de IA ligadas silenciosamente dentro de ferramentas SaaS que a empresa já paga são um vetor que uma política pode facilmente deixar passar.** Complementos de anotação, campos "inteligentes" de CRM, resumo automático de tickets de suporte e copilotos de suítes de produtividade podem vir ati
+- Shadow AI é o uso não autorizado de IA dentro de uma organização em quatro vetores — contas pessoais, extensões de navegador, funções de IA embutidas em um SaaS já aprovado e anotadores de reunião —, e um inventário baseado em instalações pode deixar passar o vetor embutido em SaaS.
+- **Samsung Electronics (Coreia do Sul, 2023):** a Samsung restringiu a IA generativa nos computadores da empresa depois que funcionários enviaram código sensível ao ChatGPT, segundo a Bloomberg, o que a Samsung confirmou em parte. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-cha
+- **Tribunal federal, distrito de Oregon (Estados Unidos, 2026):** Dois advogados foram sancionados em um total de US$ 110.000 — em multas e honorários, descrita como a maior penalidade ligada a IA aplicada por um juiz federal do Oregon — após apresentarem uma petição com 15 citações de jurisprudência
+- **Agência de Segurança Cibernética e de Infraestrutura dos EUA (CISA):** O então diretor interino da agência enviou documentos governamentais sensíveis para a versão pública gratuita do ChatGPT, mesmo com a ferramenta bloqueada para os demais funcionários do Departamento de Segurança Interna na époc
+- **Fornecedor de notas de reunião com IA tl;dv (global, 2026):** segundo um pesquisador, um banco de dados mal configurado expôs dados de mais de 180.000 reuniões encerradas de mais de 80.000 usuários, incluindo órgãos públicos de 23 países: horários, status de gravação e e-mail do criador. Nos teste
+- **Restrições governamentais ao DeepSeek (Coreia do Sul, Austrália, Itália, início de 2025):** Vários ministérios sul-coreanos bloquearam o DeepSeek à espera de uma revisão de privacidade de dados, a Austrália o proibiu em todos os dispositivos do governo federal, e o Garante italiano ordenou a limit
+- Dez casos de Shadow AI documentados publicamente — do envio de código-fonte na Samsung a US$ 110.000 em multas e custas por citações de IA inventadas — mostram o custo concreto do uso não gerenciado de IA em diferentes tamanhos de empresa e jurisdições.
+- Bloquear domínios de IA no firewall de rede é um primeiro controle comum, e ele falha por três razões estruturais que valem independentemente do tamanho da empresa.
+- Ferramentas de detecção se dividem em quatro categorias amplas, e combinar pelo menos duas costuma ser mais útil do que depender de uma única ferramenta.
+- Como detectar LLMs locais nos notebooks dos funcionários
+- Um modelo rodando em um notebook pode não gerar tráfego para domínios de IA na nuvem. Examine o próprio dispositivo e combine estes sinais do EDR ou MDM:
+- A PromptQuorum não testou nenhuma regra de detecção. Desenvolvedores e cientistas de dados podem ter motivos legítimos para usar essas ferramentas.
+- Aplicativos instalados e processos ativos como Ollama, LM Studio, Jan, GPT4All ou llama.cpp.
+- Portas locais em escuta: [o Ollama usa 11434 por padrão](https://docs.ollama.com/faq) e os [exemplos do LM Studio usam 1234](https://lmstudio.ai/docs/developer/openai-compat). Ambas podem ser alteradas: uma porta é um indício, não uma prova.
+- Arquivos de modelo grandes (.gguf, .safetensors) e pastas como `~/.ollama/models` ([caminhos de armazenamento do Ollama](https://docs.ollama.com/faq)).
+- Registros de DNS ou de saída com download de modelos de plataformas como o Hugging Face.
+- Uma lista de permissão para motores aprovados e máquinas de desenvolvimento, para que o uso local autorizado não gere alertas.
+- Fornecedores nesse espaço costumam ser agrupados pela categoria de detecção acima em que se destacam, embora muitos tenham expandido sua oferta entre categorias ao longo do tempo. Isso é uma orientação geral, não uma comparação avaliada — avalie qualquer fornecedor frente ao seu próprio ambiente e a
+- Um funcionário que encontra um benefício real de produtividade em uma ferramenta de IA e a vê bloqueada ou sinalizada, sem que uma alternativa autorizada seja oferecida, tem três opções realistas: deixar de obter esse benefício, encontrar um jeito de contornar o bloqueio, ou continuar usando a ferra
+- Detecção sem uma alternativa autorizada não reduz o uso de Shadow AI — pode reduzir só a parte visível e detectada, enquanto uma implantação interna autorizada trata diretamente a demanda subjacente.
+- Como a política se aplica a funções de IA embutidas em ferramentas SaaS já aprovadas, não apenas a produtos de IA independentes — uma cláusula fácil de esquecer.
+- O artigo 4º do Regulamento de IA da UE (alfabetização em IA) se aplica desde 2 de fevereiro de 2025. O [Regulamento (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng), publicado em julho de 2026, mudou o texto: fornecedores e implantadores devem adotar medidas para apoiar a alfabeti
+- A cogestão define a ordem: na Alemanha (§ 87, 1, n.º 6 BetrVG), na Áustria (§§ 96 e 96a ArbVG) e nos Países Baixos (art. 27 WOR), ferramentas para detectar Shadow AI podem, elas mesmas, exigir cogestão ou consentimento. Planeje esse acordo antes da implantação. Soma-se o RGPD, incluindo o artigo 88 
+- Esta seção oferece orientação geral, não aconselhamento jurídico: confirme a aplicabilidade com assessoria jurídica antes de finalizar uma política.
+- Leis estaduais de notificação, HIPAA, GLBA, FTC
+- Contratos com fornecedores e dados permitidos na IA
+- RGPD, artigo 4º do Regulamento de IA, direito de cogestão
+- Acordo do conselho antes de monitorar; alfabetização em IA
+- PIPL, Lei de Segurança de Dados, regras de IA generativa
+- Se prompts ou documentos saem do país
+- APPI, Lei de Promoção da IA, diretrizes de IA para empresas
+- Alinhamento com as diretrizes METI/MIC (versão 1.2)
+- PIPA, Lei Básica de IA (em vigor desde 22 de janeiro de 2026)
+- Se uma ferramenta é IA de alto impacto
+- PDPL saudita; Decreto-lei 45/2021 dos EAU e zonas francas
+- Base legal e transferências internacionais
+- Visão simplificada. Regras setoriais e contratos podem acrescentar obrigações.
+- O prazo deve escalar com o nível de exposição: uma organização de nível crítico (dados regulados, gestão de dispositivos fraca, sem ferramenta autorizada) deve mirar em 30 dias; uma organização de nível baixo pode geralmente seguir um prazo mais longo e menos urgente. Detecção sem uma alternativa au
+- Uma implantação local ou autogerenciada autorizada trata do problema de "funcionários usando ferramentas de IA de consumo não aprovadas", mas não trata funções de IA já embutidas em SaaS de terceiros que você não controla, e por si só não satisfaz obrigações de aviso ou divulgação para funcionários 
+- Como detectar Shadow AI quando funcionários instalam LLMs locais?
+- Verifique o dispositivo, não só a rede: inventário EDR ou MDM de apps e processos (Ollama, LM Studio), portas locais em escuta (11434 é o padrão do Ollama) e arquivos .gguf grandes. Nenhum sinal basta sozinho, e a PromptQuorum não testou regras de detecção.
+- Como fechar a lacuna de DLP nas funções de IA embutidas em SaaS aprovado?
+- O DLP de rede muitas vezes não vê o processamento na nuvem do fornecedor. Aja na origem: revise as configurações de IA de cada fornecedor e desative o que não foi aprovado, confira o contrato de tratamento de dados e as cláusulas de treinamento, audite permissões OAuth e use controles CASB/SSE por f
+- O que fazer ao descobrir um uso de IA não autorizado?
+- Registre a ferramenta, o tipo de conta e as categorias de dados, revogue permissões e tokens OAuth, pergunte ao fornecedor sobre retenção e exclusão, peça ao jurídico que avalie possíveis notificações e ofereça uma alternativa autorizada.
+- 许多 Shadow AI 政策是为一家并不存在的公司写的——没有BYOD（自带设备），没有已获批SaaS工具中悄悄开启的AI功能，安全团队大到足以审查每一次工具申请。本指南从一名200至5000人规模企业的CISO、IT安全负责人或合规负责人实际面对的情况出发，将管控措施与企业规模相匹配，而不是规定一套放之四海而皆准的方案。
+- 十个已被公开报道的真实案例——从三星员工上传源代码到一起因AI编造引文而产生的11万美元的罚款与律师费处罚——展示了不同企业规模和司法辖区下的实际代价。
+- 容易被忽视的风险敞口是企业已经付费使用的SaaS工具中已经开启的AI功能，而不仅仅是员工的个人ChatGPT账号。
+- 一份写于2023年的Shadow AI政策，假设的风险场景是员工在浏览器中打开ChatGPT，粘贴一份客户名单。这种情况依然存在，但它早已不是唯一的风险敞口，而只覆盖这一点的政策会让另外三个敞口毫无防护。
+- **企业已经付费使用的SaaS工具中悄悄开启的AI功能，是政策容易忽略的敞口。** 笔记类插件、CRM中的"智能"字段、工单摘要功能，以及生产力套件中的AI助手，可能默认开启，或在供应商更新后开启，将数据发送给一个安全团队从未评估过的模型——过程中没有安装任何新工具，也不会出现在基于网络流量或新应用注册构建的影子IT清单中。正因为没有"新装"任何东西，基于安装记录的清单可能遗漏这一敞口。
+- Shadow AI是指组织内未经授权的AI使用，涵盖四种敞口——个人账号、浏览器扩展、已嵌入已批准SaaS中的AI功能，以及AI会议记录工具——基于安装记录的清单可能遗漏SaaS内嵌敞口。
+- **三星电子（韩国，2023年）：** 员工将敏感代码上传至ChatGPT后，三星限制在公司电脑上使用生成式AI。该事件由彭博社报道，三星部分予以确认。[CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-misuse-of-chatbot.html)
+- **俄勒冈州联邦地区法院（美国，2026年）：** 两名律师因在一起围绕家族葡萄酒庄控制权的纠纷案中提交了一份包含15条编造判例引文和8条虚构引述的诉状，被合计处以11万美元罚款——该金额包含罚款和律师费，据报道是俄勒冈州联邦法官开出的最高AI相关处罚。[ABA Journal](https://www.abajournal.com/news/article/oregon-federal-judge-hands-down-110000-penalty-for-ai-errors)
+- **美国网络安全和基础设施安全局（CISA）：** 该机构当时的代理局长将敏感的政府文件上传至ChatGPT的免费公开版本，而当时该工具对国土安全部其他员工是被封锁的。该机构表示其拥有附带管控措施的临时例外许可；内部审查认定相关文件仅限公务使用，并非涉密文件。[ITPro](https://www.itpro.com/security/data-protection/cisas-interim-chief-uploaded-sensitive-documents-to-a-public-version-of-chatgpt-security-experts-explain-why-you-sh
+- **AI会议记录厂商tl;dv（全球，2026年）：** 一名研究者称，配置错误的数据库暴露了超过8万名用户的18万余场已结束会议的数据，涉及23个国家的政府机构，包括会议时间、录制状态和创建者邮箱。在测试中，他常常能够加入进行中的会议。[Paubox](https://www.paubox.com/blog/ai-notetaker-flaw-exposes-government-and-corporate-video-calls)
+- **政府层面的DeepSeek限制措施（韩国、澳大利亚、意大利，2025年初）：** 韩国多个部委在完成数据隐私审查前封锁了DeepSeek，澳大利亚在所有联邦政府设备上予以禁用，意大利Garante则下令立即限制处理意大利用户数据并启动调查（[Garante](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10097450)）——这与针对个别员工工具选择的管控逻辑相同，只是这次针对的是一家未经审查的AI供应商本身。[BankInfoSecurity](https://www.bankinfosecurity
+- 十个已被公开报道的Shadow AI事件——从三星员工上传源代码到一起因AI编造引文而产生的11万美元的罚款与律师费处罚——展示了在不同企业规模和司法辖区下，失控的AI使用所带来的具体代价。
+- 在网络防火墙上封锁AI域名，是常见的首要管控措施，但无论企业规模如何，它都会因三个结构性原因而失败。
+- 检测工具大致分为四大类，组合使用至少两类通常比依赖单一工具更有效。
+- 在笔记本上运行的模型可能不会产生任何访问云端AI域名的流量，因此要检查设备本身，并结合EDR或MDM提供的以下信号：
+- PromptQuorum未测试任何检测规则。开发人员和数据科学家使用这些工具可能有正当理由。
+- 已安装的应用和运行中的进程，例如Ollama、LM Studio、Jan、GPT4All或llama.cpp。
+- 本地监听端口：[Ollama默认使用11434](https://docs.ollama.com/faq)，[LM Studio示例使用1234](https://lmstudio.ai/docs/developer/openai-compat)。两者都可修改，端口只是线索而非证据。
+- 大型模型文件（.gguf、.safetensors）和模型目录，如`~/.ollama/models`（[Ollama存储路径](https://docs.ollama.com/faq)）。
+- DNS或出站日志中从Hugging Face等平台下载模型的记录。
+- 为经批准的运行环境和开发机设置白名单，避免合规的本地使用触发告警。
+- 该领域的供应商通常按其主打的上述检测类别分组，尽管许多供应商随着时间推移已扩展到多个类别。这只是一般性方向说明，而非经过评测的比较——在购买前，请根据自身环境及当前定价评估任何供应商，因为这个市场的打包方式和覆盖范围经常变化。
+- 如果一名员工在某个AI工具中获得了真实的效率提升，却发现它被封锁或被标记，同时没有提供任何经批准的替代方案，那么他现实中只有三个选择：放弃这个好处，想办法绕开封锁，或者继续使用该工具并寄望于不被发现。总会有员工选择后两种做法，因此“被发现的”事件数量下降，本身并不能说明未经批准的使用减少了。
+- 没有经批准替代方案的检测，并不能减少Shadow AI的使用——它可能只减少可见、被检测到的那部分，而经批准的内部部署则能直接满足潜在的需求。
+- 该政策如何适用于已嵌入已批准SaaS工具中的AI功能，而不仅仅是独立的AI产品——这是很容易遗漏的条款。
+- 在中国，境外主流消费级AI服务大多无法使用，因此主要风险来自国内消费级AI应用，以及《个人信息保护法》（PIPL）和《数据安全法》下的数据处理与出境问题。《生成式人工智能服务管理暂行办法》针对面向公众提供的服务，具有舆论属性或社会动员能力的服务需进行安全评估和算法备案。
+- 经批准的本地化或私有化部署是常见的替代路径，2025年不少国有企业公开宣布部署DeepSeek。
+- 本节仅为一般性说明，不构成法律意见；定稿政策前请就具体司法辖区、行业和数据类型咨询法律顾问。
+- 各州数据泄露通知法、HIPAA、GLBA、FTC职权
+- GDPR、《人工智能法》第4条、员工代表共同决定权
+- 个人信息保护法、AI基本法（2026年1月22日施行）
+- 沙特PDPL；阿联酋2021年第45号联邦法令及自贸区法规
+- 时间表应随风险等级调整：处于"严重"等级的组织（受监管数据、设备管理薄弱、无现有经批准工具）应以30天为目标；处于"低"等级的组织通常可以采用更长、不那么紧迫的时间表。没有经批准替代方案的检测无法降低潜在使用——可能只降低可见的部分。
+- 经批准的本地或自托管部署，可以应对"员工使用未经批准的消费级AI工具"这一问题，但无法解决已嵌入你无法控制的第三方SaaS中的AI功能问题，也无法单独满足对员工或监管机构的告知或披露义务——这需要单独的步骤。
+- 员工在笔记本上安装本地LLM时，如何发现Shadow AI？
+- 不仅看网络，还要检查设备：用EDR或MDM盘点应用和进程（Ollama、LM Studio），检查本地监听端口（Ollama默认11434）和大型.gguf文件。单一信号都不足以定论，PromptQuorum也未测试具体检测规则。
+- 网络DLP往往看不到供应商自有云内的处理。应从源头入手：检查各供应商的AI设置并关闭未批准的功能，审查数据处理协议和训练条款，审计第三方OAuth授权，并在可用时使用针对具体功能的CASB/SSE控制。
+- 记录工具、账户类型和涉及的数据类别，撤销OAuth授权和令牌，向供应商询问保留与删除情况，请隐私或法务判断是否需要通报，然后提供经批准的替代方案并补上漏洞。
+- 多くのシャドーAIポリシーは、存在しない企業を前提に書かれています——BYODがなく、すでに承認済みのSaaS内でAI機能がひっそりと有効化されることもなく、すべてのツール申請を審査できるほど大きなセキュリティチームを持つ企業です。本ガイドは、従業員200〜5,000人規模の企業のCISO、IT セキュリティ責任者、コンプライアンス責任者が実際に直面している状況から出発し、画一的な導入を押し付けるのではなく、企業規模に応じた対策を組み合わせます。
+- サムスンでのソースコード入力から、AIが捏造した引用をめぐる制裁金と弁護士費用11万ドルの裁判所制裁まで、公開報道された10件の実例が、企業規模や法域を問わない具体的な代償を示しています。
+- 見落としやすいリスク要因は、個人のChatGPTアカウントだけでなく、企業がすでに料金を支払っているSaaSツール内にすでに有効化されているAI機能です。
+- 2023年に書かれたシャドーAIポリシーは、従業員がブラウザでChatGPTを開き、顧客リストを貼り付けることをリスクの想定としていました。それは今も現実ですが、もはや唯一の要因ではなく、それだけに対処するポリシーは他の3つの要因を無防備なままにします。
+- **企業がすでに料金を支払っているSaaSツール内でひっそりと有効化されるAI機能は、ポリシーで見落としやすい要因です。** メモ取りアドオン、CRMの「スマート」フィールド、ヘルプデスクの要約機能、生産性スイートのコパイロット機能は、デフォルトで有効な場合や、ベンダーのアップデートで有効化される場合があり、セキュリティチームが一度も評価していないモデルにデータを送信します。しかも新しいツールが何もインストールされないため、ネットワークの送信先や新規アプリ登録をもとに構築されたシャドーIT台帳にも現れません。何も「インストール」されないため、インストールを基準にした台帳ではこの要因を見落とす可
+- シャドーAIとは、個人アカウント、ブラウザ拡張機能、承認済みSaaSに組み込まれたAI機能、AI議事録ツールという4つの経路にわたる、組織内での未承認AI利用を指し、SaaS組み込み型の経路はインストール基準の台帳では見落とされる可能性があります。
+- **サムスン電子（韓国、2023年）：** 従業員が機密性の高いコードをChatGPTに入力したことを受け、サムスンは社用PCでの生成AI利用を制限しました。Bloombergが報じ、サムスンも一部を認めています。[CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-misuse-of-chatbot.html)
+- **オレゴン州連邦地方裁判所（米国、2026年）：** ワイナリー経営の支配権をめぐる親族間の争いで、15件の架空の判例引用と8件の捏造された引用文を含む準備書面を提出したとして、2人の弁護士に合計11万ドルの制裁金が科されました。金額は制裁金と弁護士費用の合計で、オレゴン州の連邦判事によるAI関連の制裁として最大と報じられています。[ABA Journal](https://www.abajournal.com/news/article/oregon-federal-judge-hands-down-110000-penalty-for-ai-errors)
+- **米国サイバーセキュリティ・インフラセキュリティ庁（CISA）：** 当時の暫定長官が、国土安全保障省の他の職員には利用が禁止されていた無料の一般公開版ChatGPTに、機密の政府文書をアップロードしていたことが判明しました。同庁は、管理策を伴う一時的な例外が認められていたと説明しています。内部調査では、ファイルは公用限定であり機密指定ではありませんでした。[ITPro](https://www.itpro.com/security/data-protection/cisas-interim-chief-uploaded-sensitive-documents-to-a-public-ver
+- **AI議事録サービスtl;dv（世界各地、2026年）：** 研究者の報告によると、設定ミスのあるデータベースから、8万人超の利用者の終了済み会議18万件超のデータ（日時、録画状況、作成者のメールアドレス）が閲覧できる状態でした。23か国の政府機関も含まれ、テストでは進行中の会議に参加できることも多かったといいます。[Paubox](https://www.paubox.com/blog/ai-notetaker-flaw-exposes-government-and-corporate-video-calls)
+- **政府によるDeepSeek規制（韓国、オーストラリア、イタリア、2025年初頭）：** 韓国の複数の省庁がデータプライバシー審査が完了するまでDeepSeekを遮断し、オーストラリアは全連邦政府機器での利用を禁止、イタリアのGaranteはイタリアの利用者データの処理を直ちに制限するよう命じ、調査を開始しました（[Garante](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10097450)）。個々の従業員のツール選択ではなく、未審査のベンダー自体に同じシャドーAIのリスクロジックが適用された例です。
+- サムスンでのソースコード入力から、AIが捏造した引用をめぐる制裁金と弁護士費用11万ドルの裁判所制裁まで、公開報道された10件のシャドーAI事件は、企業規模や法域を問わず、管理されないAI利用がもたらす具体的な代償を示しています。
+- 従業員のノートPCにあるローカルLLMを検知する方法
+- ノートPCで動くモデルは、クラウドAIのドメインへの通信を一切出さない場合があります。端末そのものを調べ、EDRやMDMで次の兆候を組み合わせてください。
+- PromptQuorumは検知ルールをテストしていません。開発者やデータサイエンティストには利用する正当な理由がある場合があります。
+- Ollama、LM Studio、Jan、GPT4All、llama.cppなどのインストール済みアプリと実行中プロセス。
+- ローカルの待ち受けポート。[Ollamaの既定は11434](https://docs.ollama.com/faq)、[LM Studioの例では1234](https://lmstudio.ai/docs/developer/openai-compat)です。どちらも変更できるため、手がかりであって証拠ではありません。
+- 大きなモデルファイル（.gguf、.safetensors）と`~/.ollama/models`などのフォルダ（[Ollamaの保存場所](https://docs.ollama.com/faq)）。
+- Hugging Faceなどからのモデルダウンロードを示すDNSや外向き通信のログ。
+- 承認済みの実行環境と開発用端末の許可リスト。正当なローカル利用で警告が出ないようにします。
+- あるAIツールに本当に生産性の恩恵を感じている従業員が、承認済みの代替手段を提示されないままそのツールをブロックまたはフラグ付けされた場合、現実的な選択肢は3つしかありません。その恩恵を諦める、ブロックを回避する方法を見つける、あるいは気づかれないことを期待してそのツールを使い続けることです。一部の従業員は2番目か3番目を選ぶため、「検知された」インシデントが減っただけでは、未承認利用が減ったとは言えません。
+- 承認済みの代替手段のない検知は、シャドーAIの利用そのものを減らすのではなく、見える形で検知された部分だけを減らすことがあり、承認済みの社内導入は根底にある需要そのものに直接対処します。
+- 日本には、EUのAI法のような罰則を伴う包括的なAI規制はありません。2025年に成立したAI推進法は研究開発と活用を推進する法律で、実務の指針は経済産業省と総務省の「AI事業者ガイドライン」（第1.2版、2026年3月31日公表）です。このガイドラインは法的拘束力のないソフトローです。
+- そのため日本での対応は、ガイドラインに沿ったガバナンス体制の整備が中心になります。リスク評価、経営層の関与、重要な判断への人の監督をシャドーAI対策に組み込みます。個人情報保護法などの既存の法律はAIの利用にも適用されます。
+- 本セクションは一般的な説明であり、法的助言ではありません。ポリシー確定前に、法域・業種・データの種類について弁護士に確認してください。
+- 各州の漏えい通知法、HIPAA、GLBA、FTCの権限
+- 個人情報保護法、AI推進法、AI事業者ガイドライン
+- 個人情報保護法、AI基本法（2026年1月22日施行）
+- サウジPDPL、UAE連邦法令2021年第45号、フリーゾーン法
+- 簡略化した一覧です。業界規制や契約により追加の義務が生じる場合があります。
+- 導入スケジュールはリスクレベルに応じて変えるべきです。重大リスクの組織（規制対象データ、弱いデバイス管理、承認済みツールなし）は30日を目安にすべきであり、低リスクの組織は通常、より長く緊急性の低いスケジュールで進められます。承認済みの代替手段のない検知は、根本的な利用を減らさず、見える部分だけを減らす可能性があります。
+- 承認済みのローカルまたは自己ホスト型導入は、「従業員が未承認のコンシューマー向けAIツールを使う」という問題に対応できますが、管理下にないサードパーティSaaSにすでに組み込まれたAI機能には対処できず、従業員や規制当局への通知・開示義務も単独では満たしません。それには別途の対応が必要です。
+- 従業員がノートPCにローカルLLMを入れた場合、シャドーAIをどう検知しますか？
+- ネットワークだけでなく端末を調べます。EDRやMDMでOllamaやLM Studioのアプリとプロセスを把握し、待ち受けポート（Ollamaの既定は11434）と大きな.ggufファイルを確認します。単独の兆候は証拠にならず、PromptQuorumは検知ルールをテストしていません。
+- 承認済みSaaSに組み込まれたAI機能のDLPの穴はどう塞ぎますか？
+- ネットワークDLPはベンダー側クラウドでの処理を捉えられないことがあります。発生源で対処してください。各ベンダーのAI設定を確認して未承認の機能を無効化し、データ処理契約と学習条項を確認し、OAuth権限を監査し、機能単位で制御できるCASB/SSEがあれば活用します。
+- ツール、アカウント種別、関係するデータ区分を記録し、OAuth権限とトークンを取り消し、ベンダーに保持と削除を確認し、通知義務の要否を法務・プライバシー担当に判断してもらい、承認済みの代替手段を提供します。
+- 많은 Shadow AI 정책은 존재하지 않는 기업을 전제로 작성됩니다 — BYOD가 없고, 이미 승인된 SaaS 안에서 AI 기능이 조용히 켜지는 일도 없으며, 모든 도구 요청을 검토할 만큼 보안팀이 충분히 큰 기업입니다. 이 가이드는 직원 200~5,000명 규모 기업의 CISO, IT 보안 책임자, 컴플라이언스 책임자가 실제로 다뤄야 하는 상황에서 출발하여, 획일적인 도입을 강요하는 대신 기업 규모에 맞춰 통제를 매칭합니다.
+- 삼성의 소스코드 업로드부터 AI가 조작한 인용문으로 인한 벌금과 변호사 비용 11만 달러의 법원 제재까지, 공개적으로 보도된 10건의 실제 사례가 기업 규모와 관할권을 막론하고 구체적인 대가를 보여줍니다.
+- 놓치기 쉬운 노출 경로는 개인 ChatGPT 계정뿐 아니라, 기업이 이미 비용을 지불하고 있는 SaaS 도구 안에 이미 켜져 있는 AI 기능입니다.
+- 2023년에 작성된 Shadow AI 정책은 직원이 브라우저에서 ChatGPT를 열고 고객 목록을 붙여넣는 상황을 위험으로 가정했습니다. 이는 여전히 현실이지만 더 이상 유일한 경로가 아니며, 이것만 다루는 정책은 나머지 세 가지 경로를 무방비 상태로 남겨둡니다.
+- **기업이 이미 비용을 지불하고 있는 SaaS 도구 안에서 조용히 켜지는 AI 기능은 정책에서 놓치기 쉬운 경로입니다.** 메모 작성 애드온, CRM의 "스마트" 필드, 헬프데스크 요약 기능, 생산성 스위트의 코파일럿 기능은 기본값으로 켜져 있거나 벤더 업데이트로 활성화될 수 있어, 보안팀이 한 번도 검토한 적 없는 모델로 데이터를 전송합니다. 새로운 도구가 설치되는 것이 아니고, 네트워크 트래픽이나 신규 앱 가입 기반으로 구축된 섀도 IT 인벤토리에도 나타나지 않습니다. "새로" 설치되는 것이 없기 때문에 설치 기반 인벤토리는 이
+- Shadow AI란 개인 계정, 브라우저 확장 프로그램, 이미 승인된 SaaS에 내장된 AI 기능, AI 회의록 도구라는 네 가지 경로를 통한 조직 내 미승인 AI 사용을 말하며, 설치 기반 인벤토리는 SaaS 내장형 경로를 놓칠 수 있습니다.
+- **삼성전자 (한국, 2023년):** 직원들이 민감한 코드를 ChatGPT에 업로드한 뒤 삼성은 회사 PC에서의 생성형 AI 사용을 제한했습니다. 블룸버그가 보도했고 삼성이 일부를 확인했습니다. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-misuse-of-chatbot.html)
+- **오리건주 연방지방법원 (미국, 2026년):** 와이너리 사업 경영권을 둘러싼 가족 간 분쟁 사건에서 조작된 판례 인용 15건과 허위 인용구 8건이 담긴 서면을 제출한 변호사 2명이 총 11만 달러의 제재를 받았습니다 — 금액은 벌금과 변호사 비용을 합한 것으로, 오리건주 연방판사의 AI 관련 제재 중 최대로 보도되었습니다. [ABA Journal](https://www.abajournal.com/news/article/oregon-federal-judge-hands-down-110000-penalty-for-ai-errors)
+- **미국 사이버보안 및 인프라 보안국 (CISA):** 당시 기관장 대행이 국토안보부의 다른 직원들에게는 차단되어 있던 무료 공개판 ChatGPT에 민감한 정부 문서를 업로드했습니다. 해당 기관은 통제 조치가 있는 임시 예외 허가가 있었다고 밝혔으며, 내부 검토 결과 파일은 공무용 표시 문서로 기밀은 아니었습니다. [ITPro](https://www.itpro.com/security/data-protection/cisas-interim-chief-uploaded-sensitive-documents-to-a-public-version
+- **AI 회의록 서비스 업체 tl;dv (전 세계, 2026년):** 한 연구자에 따르면 설정 오류가 있는 데이터베이스에서 이용자 8만 명 이상의 종료된 회의 18만 건 이상의 데이터(회의 시각, 녹화 상태, 생성자 이메일)가 노출되었으며 23개국 정부 기관도 포함되었습니다. 시험에서는 진행 중인 회의에 참여할 수 있는 경우가 많았습니다. [Paubox](https://www.paubox.com/blog/ai-notetaker-flaw-exposes-government-and-corporate-video-calls)
+- **정부 차원의 DeepSeek 제한 조치 (한국, 호주, 이탈리아, 2025년 초):** 한국의 여러 부처는 데이터 프라이버시 검토가 끝날 때까지 DeepSeek을 차단했고, 호주는 모든 연방 정부 기기에서 사용을 금지했으며, 이탈리아 Garante는 이탈리아 이용자 데이터 처리를 즉시 제한하도록 명령하고 조사에 착수했습니다([Garante](https://www.garanteprivacy.it/home/docweb/-/docweb-display/docweb/10097450)) — 개별 직원의 도구 선택이 아니라 검증되지 않은 공
+- 삼성의 소스코드 업로드부터 AI가 조작한 인용문으로 인한 벌금과 변호사 비용 11만 달러의 법원 제재까지, 공개적으로 보도된 10건의 Shadow AI 사고는 기업 규모와 관할권을 막론하고 관리되지 않은 AI 사용이 초래하는 구체적인 대가를 보여줍니다.
+- 네트워크 방화벽에서 AI 도메인을 차단하는 것은 흔히 가장 먼저 시도하는 통제이지만, 기업 규모와 무관하게 세 가지 구조적 이유로 실패합니다.
+- 탐지 도구는 크게 네 가지 범주로 나뉘며, 단일 도구에 의존하기보다 최소 두 가지를 결합하는 편이 일반적으로 유용합니다.
+- 노트북에서 실행되는 모델은 클라우드 AI 도메인으로 트래픽을 전혀 보내지 않을 수 있습니다. 기기 자체를 확인하고 EDR이나 MDM의 다음 신호를 조합하십시오.
+- PromptQuorum은 어떤 탐지 규칙도 시험하지 않았습니다. 개발자와 데이터 과학자는 이러한 도구를 쓸 정당한 이유가 있을 수 있습니다.
+- Ollama, LM Studio, Jan, GPT4All, llama.cpp 등 설치된 앱과 실행 중인 프로세스.
+- 로컬 수신 포트: [Ollama의 기본값은 11434](https://docs.ollama.com/faq), [LM Studio 예제는 1234](https://lmstudio.ai/docs/developer/openai-compat)를 사용합니다. 둘 다 변경할 수 있으므로 단서일 뿐 증거는 아닙니다.
+- 대용량 모델 파일(.gguf, .safetensors)과 `~/.ollama/models` 같은 폴더([Ollama 저장 경로](https://docs.ollama.com/faq)).
+- Hugging Face 등에서 모델을 내려받은 DNS 또는 아웃바운드 로그.
+- 승인된 실행 환경과 개발용 기기의 허용 목록. 정당한 로컬 사용이 경보를 울리지 않게 합니다.
+- 어떤 AI 도구에서 실질적인 생산성 이점을 발견한 직원이 승인된 대안 없이 해당 도구가 차단되거나 플래그가 붙는 것을 본다면, 현실적인 선택지는 세 가지뿐입니다. 그 이점을 포기하거나, 차단을 우회할 방법을 찾거나, 발각되지 않기를 바라며 도구를 계속 사용하는 것입니다. 일부 직원은 두 번째나 세 번째 방법을 택하므로, *탐지된* 사건 수가 줄었다는 것만으로는 미승인 사용이 줄었다고 볼 수 없습니다.
+- 승인된 대안이 없는 탐지는 Shadow AI 사용을 줄이지 못하며, 눈에 보이는 탐지된 부분만 줄이는 데 그칠 수 있습니다. 반면 승인된 사내 배포는 근본적인 수요를 직접적으로 해결합니다.
+- 독립형 AI 제품뿐 아니라 이미 승인된 SaaS 도구에 내장된 AI 기능에도 이 정책이 어떻게 적용되는지 — 빠뜨리기 쉬운 조항.
+- 한국의 「인공지능 발전과 신뢰 기반 조성 등에 관한 기본법」(AI 기본법)은 2026년 1월 22일부터 시행되었습니다. 의무는 주로 AI를 개발하거나 AI 기반 제품·서비스를 제공하는 인공지능사업자를 대상으로 하며, 고영향 AI와 생성형 AI에는 별도의 의무가 있습니다. 과태료는 최소 1년의 계도 기간이 예고되었습니다.
+- 채용 등에 쓰는 사내 AI 도구 때문에 귀사가 사업자에 해당하는지, 해당 도구가 고영향 AI인지는 법률 전문가에게 확인하십시오. Shadow AI 자체를 직접 규율하는 조항은 아니지만, 승인한 도구를 함께 점검할 이유가 됩니다.
+- 본 섹션은 일반적인 설명이며 법률 자문이 아닙니다. 정책을 확정하기 전에 관할권, 업종, 데이터 유형에 대해 전문가와 확인하십시오.
+- 주별 유출 통지법, HIPAA, GLBA, FTC 권한
+- GDPR, AI법 제4조, 근로자 공동결정 법제
+- 모니터링 전 직장평의회 합의, AI 리터러시 조치
+- 개인정보보호법(PIPL), 데이터안전법, 생성형 AI 규정
+- 개인정보보호법, AI 추진법, AI 사업자 가이드라인
+- 경제산업성·총무성 가이드라인(1.2판) 정합성
+- 개인정보 보호법, AI 기본법(2026년 1월 22일 시행)
+- 사우디 PDPL, UAE 연방법령 2021년 제45호와 자유구역 법
+- 간략한 개요입니다. 업종 규정과 계약에 따라 추가 의무가 생길 수 있습니다.
+- 일정은 노출 등급에 따라 조정해야 합니다. 심각 등급 조직(규제 데이터, 취약한 기기 관리, 승인된 도구 없음)은 30일을 목표로 해야 하며, 낮음 등급 조직은 일반적으로 더 길고 덜 시급한 일정으로 진행할 수 있습니다. 승인된 대안이 없는 탐지는 근본적인 사용을 줄이지 못하며, 눈에 보이는 부분만 줄일 수 있습니다.
+- 승인된 로컬 또는 자체 호스팅 배포는 "직원이 미승인 소비자용 AI 도구를 사용하는" 문제에 대응할 수 있지만, 귀사가 통제하지 않는 서드파티 SaaS에 이미 내장된 AI 기능은 해결하지 못하며, 그 자체만으로 직원이나 규제 당국에 대한 고지·공개 의무를 충족하지도 못합니다 — 이를 위해서는 별도의 조치가 필요합니다.
+- 직원이 노트북에 로컬 LLM을 설치하면 Shadow AI를 어떻게 탐지합니까?
+- 네트워크뿐 아니라 기기를 확인하십시오. EDR이나 MDM으로 Ollama, LM Studio 같은 앱과 프로세스를 파악하고, 수신 포트(Ollama 기본값 11434)와 대용량 .gguf 파일을 점검합니다. 신호 하나만으로는 증거가 되지 않으며 PromptQuorum은 탐지 규칙을 시험하지 않았습니다.
+- 승인된 SaaS에 내장된 AI 기능의 DLP 공백은 어떻게 메웁니까?
+- 네트워크 DLP는 공급업체 클라우드 내부의 처리를 보지 못하는 경우가 많습니다. 원천에서 대응하십시오. 공급업체별 AI 설정을 검토해 승인하지 않은 기능을 끄고, 개인정보 처리 계약과 학습 조항을 확인하며, OAuth 권한을 감사하고, 기능 단위 CASB/SSE 통제가 있으면 활용합니다.
+- 미승인 AI 사용을 발견하면 어떻게 해야 합니까?
+- 도구, 계정 유형, 관련 데이터 범주를 기록하고 OAuth 권한과 토큰을 회수하며, 공급업체에 보존과 삭제를 문의하고, 통지 의무 여부를 법무·개인정보 담당자가 판단한 뒤 승인된 대안을 제공합니다.
+- تُكتب كثير من سياسات Shadow AI لشركة غير موجودة فعليًا — شركة بلا سياسة إحضار الأجهزة الشخصية (BYOD)، وبلا ميزات ذكاء اصطناعي تُفعَّل بصمت داخل برمجيات SaaS معتمدة أصلاً، وبفريق أمني كبير بما يكفي لمراجعة كل طلب أداة. يبدأ هذا الدليل من الواقع الذي يتعامل معه فعليًا رئيس أمن المعلومات أو مسؤول أمن ت
+- تُظهر عشر حالات واقعية موثّقة علنًا — من رفع كود مصدري في Samsung إلى عقوبة قضائية من غرامات ورسوم بقيمة 110,000 دولار بسبب استشهادات ذكاء اصطناعي مُلفَّقة — التكاليف الملموسة عبر مختلف أحجام الشركات والولايات القضائية.
+- من مسارات التعرّض التي يسهل إغفالها ميزات الذكاء الاصطناعي المفعّلة أصلاً داخل أدوات SaaS التي تدفع الشركة ثمنها بالفعل، وليس فقط الحسابات الشخصية على ChatGPT.
+- واقع Shadow AI الذي كثيرًا ما تغفل عنه السياسات
+- **ميزات الذكاء الاصطناعي التي تُفعَّل بصمت داخل أدوات SaaS التي تدفع الشركة ثمنها بالفعل مسار يسهل أن تغفل عنه السياسة.** قد تُفعَّل إضافات تدوين الملاحظات وحقول CRM "الذكية" وتلخيص تذاكر الدعم الفني ووظائف المساعد الذكي في حزم الإنتاجية تلقائيًا افتراضيًا أو عبر تحديث من المورّد، فترسل البيانات إلى
+- Shadow AI هو استخدام أدوات ذكاء اصطناعي غير مصرَّح بها داخل مؤسسة عبر أربعة مسارات — حسابات شخصية، وإضافات متصفح، وميزات ذكاء اصطناعي مدمجة في SaaS معتمد أصلاً، وأدوات تدوين ملاحظات اجتماعات بالذكاء الاصطناعي — وقد يغفل الجرد القائم على التثبيت المسار المدمج في SaaS.
+- **Samsung Electronics (كوريا الجنوبية، 2023):** قيّدت Samsung الذكاء الاصطناعي التوليدي على حواسيب الشركة بعد أن رفع موظفون كودًا حساسًا إلى ChatGPT، وفق ما ذكرته Bloomberg وأكدته Samsung جزئيًا. [CNBC](https://www.cnbc.com/2023/05/02/samsung-bans-use-of-ai-like-chatgpt-for-staff-after-misuse-of-cha
+- **محكمة اتحادية، مقاطعة أوريغون (الولايات المتحدة، 2026):** فُرضت على محاميين عقوبة بلغت 110,000 دولار إجمالاً — تشمل الغرامات وأتعاب المحاماة، ووُصفت بأنها أكبر عقوبة متعلقة بالذكاء الاصطناعي يفرضها قاضٍ فيدرالي في أوريغون — بعد تقديمهما مذكرة تضم 15 استشهادًا قضائيًا ملفَّقًا وثمانية اقتباسات مختل
+- **وكالة الأمن السيبراني وأمن البنية التحتية الأمريكية (CISA):** رفع المدير بالإنابة للوكالة آنذاك وثائق حكومية حساسة إلى النسخة العامة المجانية من ChatGPT، رغم أن الأداة كانت محظورة على باقي موظفي وزارة الأمن الداخلي في ذلك الوقت. وقالت الوكالة إنه كان يملك استثناءً مؤقتًا مع ضوابط، وأظهرت مراجعة دا
+- **مزوّد تدوين الاجتماعات بالذكاء الاصطناعي tl;dv (عالميًا، 2026):** ذكر باحث أن قاعدة بيانات مُهيأة بشكل خاطئ كشفت بيانات أكثر من 180,000 اجتماع منتهٍ لأكثر من 80,000 مستخدم، منها جهات حكومية في 23 دولة: أوقات الاجتماعات وحالة التسجيل وبريد منشئها. وفي اختباراته تمكّن كثيرًا من الانضمام إلى اجتماعات
+- **قيود حكومية على DeepSeek (كوريا الجنوبية، أستراليا، إيطاليا، أوائل 2025):** حظرت عدة وزارات كورية جنوبية DeepSeek ريثما تكتمل مراجعة خصوصية البيانات، وحظرته أستراليا على جميع أجهزة الحكومة الفيدرالية، وأمرت هيئة Garante الإيطالية بتقييد فوري لمعالجة بيانات المستخدمين الإيطاليين وفتحت تحقيقًا ([Gar
+- تُظهر عشر حالات لـ Shadow AI موثّقة علنًا — من رفع كود مصدري في Samsung إلى عقوبة قضائية من غرامات ورسوم بقيمة 110,000 دولار بسبب استشهادات ذكاء اصطناعي مُلفَّقة — التكلفة الملموسة للاستخدام غير المُدار للذكاء الاصطناعي عبر مختلف أحجام الشركات والولايات القضائية.
+- حظر نطاقات الذكاء الاصطناعي على مستوى جدار حماية الشبكة هو ضابط أولي شائع، وهو يفشل لثلاثة أسباب هيكلية تنطبق بغض النظر عن حجم الشركة.
+- تنقسم أدوات الكشف إلى أربع فئات عريضة، والجمع بين اثنتين منها على الأقل أجدى عادةً من الاعتماد على أداة واحدة.
+- كيف تكشف النماذج المحلية على حواسيب الموظفين
+- قد لا يولّد النموذج العامل على حاسوب محمول أي حركة نحو نطاقات الذكاء الاصطناعي السحابية، لذا افحص الجهاز نفسه وادمج هذه المؤشرات من أدوات EDR أو MDM:
+- لم تختبر PromptQuorum أي قاعدة كشف. قد تكون لدى المطوّرين وعلماء البيانات أسباب مشروعة لاستخدام هذه الأدوات.
+- التطبيقات المثبّتة والعمليات الجارية مثل Ollama وLM Studio وJan وGPT4All وllama.cpp.
+- المنافذ المحلية المفتوحة: [يستخدم Ollama المنفذ 11434 افتراضيًا](https://docs.ollama.com/faq) و[أمثلة LM Studio المنفذ 1234](https://lmstudio.ai/docs/developer/openai-compat). يمكن تغييرهما، فالمنفذ قرينة لا دليل.
+- ملفات النماذج الكبيرة (.gguf و.safetensors) ومجلدات مثل `~/.ollama/models` ([مسارات التخزين في Ollama](https://docs.ollama.com/faq)).
+- سجلات DNS أو الاتصالات الخارجة التي تُظهر تنزيل نماذج من منصات مثل Hugging Face.
+- قائمة سماح لبيئات التشغيل المعتمدة وأجهزة المطوّرين حتى لا يطلق الاستخدام المحلي المشروع تنبيهات.
+- يُصنَّف موردو هذا المجال عادة حسب فئة الكشف أعلاه التي يتصدرون بها، رغم أن كثيرًا منهم وسّع عرضه عبر الفئات بمرور الوقت. هذا توجيه عام وليس مقارنة مُقيَّمة — قيّم أي مورّد مقابل بيئتك الخاصة والأسعار الحالية قبل الشراء، إذ تتغير الحزم والتغطية بكثرة في هذا السوق.
+- الموظف الذي يجد فائدة إنتاجية حقيقية في أداة ذكاء اصطناعي ويجدها محجوبة أو مُعلَّمة، دون تقديم بديل معتمد، أمامه ثلاثة خيارات واقعية: التوقف عن الحصول على تلك الفائدة، أو إيجاد طريقة للالتفاف حول الحظر، أو الاستمرار في استخدام الأداة على أمل ألا يُلاحَظ ذلك. سيختار بعض الموظفين الطريق الثاني أو الثا
+- الكشف بلا بديل معتمد لا يقلل استخدام Shadow AI — بل قد يقلل فقط الجزء المرئي المكتشف منه، بينما يعالج النشر الداخلي المعتمد الطلب الكامن مباشرة.
+- كيفية تطبيق السياسة على ميزات الذكاء الاصطناعي المدمجة داخل SaaS معتمد أصلاً، لا على منتجات الذكاء الاصطناعي المستقلة فقط — وهو بند يسهل إغفاله.
+- في المملكة العربية السعودية، أعلن مجلس الوزراء عام 2026 «عام الذكاء الاصطناعي»، وتشرف الهيئة السعودية للبيانات والذكاء الاصطناعي (SDAIA) على نظام حماية البيانات الشخصية (PDPL). وأعلنت الهيئة أن لجان النظر في المخالفات أصدرت 48 قرارًا خلال 2025، وهو ما يهم عندما تُدخَل بيانات موظفين أو عملاء في أداة 
+- وفي دولة الإمارات، ينظّم المرسوم بقانون اتحادي رقم 45 لسنة 2021 حماية البيانات الشخصية، وهو نافذ منذ 2 يناير 2022، إلى جانب أطر خاصة بمركز دبي المالي العالمي وسوق أبوظبي العالمي. تحقّق من وضع اللائحة التنفيذية قبل تحديد المواعيد.
+- هذا القسم توجيه عام وليس استشارة قانونية؛ تأكّد من الانطباق مع مستشار قانوني قبل اعتماد أي سياسة.
+- قوانين الإبلاغ بالولايات وHIPAA وGLBA وصلاحيات FTC
+- عقود الموردين والبيانات المسموح إدخالها
+- GDPR والمادة 4 من قانون الذكاء الاصطناعي وقوانين المشاركة العمالية
+- اتفاق مع مجلس العمال قبل المراقبة؛ محو أمية AI
+- PIPL وقانون أمن البيانات وتدابير الذكاء الاصطناعي التوليدي
+- هل تغادر الأوامر أو المستندات البلاد
+- APPI وقانون تعزيز الذكاء الاصطناعي وإرشادات الأعمال
+- التوافق مع إرشادات METI وMIC (الإصدار 1.2)
+- PIPA والقانون الأساسي للذكاء الاصطناعي (نافذ من 22 يناير 2026)
+- هل تُعد الأداة ذكاءً عالي التأثير
+- الخليج (السعودية والإمارات)
+- PDPL السعودي؛ المرسوم 45/2021 الإماراتي وأنظمة المناطق الحرة
+- الأساس القانوني ونقل البيانات عبر الحدود
+- نظرة مبسطة. قد تضيف القواعد القطاعية والعقود التزامات أخرى.
+- ينبغي أن يتناسب الجدول الزمني مع مستوى التعرّض: يجب أن تستهدف المؤسسة ذات المستوى الحرج (بيانات منظَّمة، إدارة أجهزة ضعيفة، لا أداة معتمدة) 30 يومًا؛ بينما يمكن للمؤسسة ذات المستوى المنخفض عادة اتباع جدول زمني أطول وأقل إلحاحًا. الكشف بلا بديل معتمد لا يقلل الاستخدام الكامن — بل قد يقلل فقط الجزء ال
+- يعالج النشر المحلي أو المستضاف ذاتيًا المعتمد مشكلة "الموظفون يستخدمون أدوات ذكاء اصطناعي استهلاكية غير معتمدة"، لكنه لا يعالج ميزات الذكاء الاصطناعي المدمجة أصلاً في SaaS تابع لجهة خارجية لا تتحكم بها، ولا يفي وحده بالتزامات الإشعار أو الإفصاح تجاه الموظفين أو الجهات التنظيمية — وهذا يتطلب خطوات من
+- كيف أكشف Shadow AI عندما يثبّت الموظفون نماذج محلية على حواسيبهم؟
+- افحص الجهاز لا الشبكة فقط: جرد التطبيقات والعمليات عبر EDR أو MDM (مثل Ollama وLM Studio)، والمنافذ المحلية المفتوحة (11434 افتراضي Ollama)، وملفات .gguf الكبيرة. لا يكفي أي مؤشر وحده، ولم تختبر PromptQuorum قواعد كشف بعينها.
+- كيف تُسد ثغرة DLP في ميزات الذكاء الاصطناعي المدمجة في SaaS المعتمد؟
+- غالبًا لا يرى DLP على مستوى الشبكة المعالجة داخل سحابة المورّد. عالج الأمر من المصدر: راجع إعدادات الذكاء الاصطناعي لكل مورّد وأوقف ما لم يُعتمد، ودقق اتفاقية معالجة البيانات وبنود التدريب، وراجع أذونات OAuth، واستخدم ضوابط CASB/SSE على مستوى الميزة إن توفرت.
+- ماذا تفعل عند اكتشاف استخدام ذكاء اصطناعي غير معتمد؟
+- سجّل الأداة ونوع الحساب وفئات البيانات، وألغِ أذونات OAuth والرموز، واسأل المورّد عن الاحتفاظ والحذف، ودع المختص بالخصوصية أو الشؤون القانونية يقيّم الحاجة إلى الإبلاغ، ثم وفّر بديلاً معتمدًا.
