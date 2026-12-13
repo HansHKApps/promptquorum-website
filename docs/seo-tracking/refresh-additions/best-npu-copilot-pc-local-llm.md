@@ -1,0 +1,590 @@
+
+## 2026-12-13 (vs origin/main)
+- <strong>Don\'t buy a Copilot+ PC just because it has a powerful NPU.</strong> For local LLMs, prioritize RAM, GPU performance, and memory bandwidth first — the NPU is valuable for Windows AI features like Recall and Live Captions, but Ollama and LM Studio still run models on the CPU or GPU, not the 
+- Which tools can use the NPU?
+- The NPU TOPS number (up to 80 for Snapdragon X2 Elite, 60 for AMD Ryzen AI 400, 50 for Intel Panther Lake) does not predict local-LLM chat speed. Ollama and LM Studio run models on the CPU or GPU.
+- NPU routes exist, but they are separate tools: FastFlowLM or Lemonade on AMD, llama.cpp on Intel and Snapdragon, and Microsoft Foundry Local on Windows.
+- Ollama and LM Studio run models on the CPU or GPU; NPU inference needs other tools such as FastFlowLM, llama.cpp backends or Foundry Local
+- <strong>A Copilot+ PC can have a powerful NPU and still be a mediocre local-LLM machine, because your local LLM is almost certainly running on the CPU or GPU, not the NPU.</strong> Microsoft's Copilot+ architecture uses the NPU for supported on-device AI experiences — Recall, Live Captions translati
+- Ollama has no NPU backend, and LM Studio lists no NPU runtime. To use the NPU you need a tool built for that chip: FastFlowLM or Lemonade on AMD, llama.cpp\'s OpenVINO backend on Intel, llama.cpp\'s Hexagon backend on Snapdragon, or Microsoft\'s [Foundry Local](https://learn.microsoft.com/en-us/wind
+- Which Tools Can Use the NPU?
+- <strong>The NPU is used only by software written for it.</strong> This is the state of the common tools according to their own documentation. PromptQuorum has not tested these NPU routes.
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM) offers a Windows installer and requires AMD NPU driver 32.0.203.311 or newer; [Lemonade](https://lemonade-server.ai/) uses it as its NPU engine. Ryzen 7000, 8000 and 200 chips with the older XDNA 1 NPU are not supported.
+- No NPU backend; models run on the CPU or GPU
+- No NPU runtime listed; CPU or GPU
+- Intel NPU (OpenVINO); Snapdragon Hexagon (build it yourself on Windows)
+- AMD XDNA 2 NPUs (Ryzen AI 300, 400 and Max)
+- NPU model variants where available, for example on Snapdragon
+- If you do want to use the NPU on these AMD chips, the route is FastFlowLM or Lemonade, covered in the tool table above.
+- A laptop can have both: if its processor meets the Copilot+ requirements (an NPU with more than 40 TOPS, among others), a discrete NVIDIA GPU does not replace the NPU-powered Windows features. You simply do not rely on the NPU for the LLM workload.
+- NVIDIA also sells a different kind of Windows laptop: [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs), with up to 128 GB of memory shared by CPU and GPU and native CUDA support, starting at $2,599 in NVIDIA\'s US announcement of 16
+- There is an important local-LLM caveat: ARM software compatibility. Snapdragon\'s ARM cores can run small models on the CPU, and llama.cpp also offers an Adreno GPU build. Its [Hexagon NPU backend](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/windows.md) has to be built 
+- <strong>Intel NPUs can run small models in llama.cpp today, with clear limits.</strong> llama.cpp\'s OpenVINO backend runs GGUF files on Intel CPUs, GPUs and NPUs. The [backend documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md) says llama.cpp releases include 
+- The models validated on the NPU include Llama 3.2 1B and 3B, Llama 3.1 8B, Qwen3 up to 8B, Qwen3.5 up to 9B and Gemma 3 4B; a few models fail. The backend is validated on Core Ultra Series 2 and Series 3 (Panther Lake, up to 50 TOPS), and Ollama and LM Studio do not use this path. Buy an Intel Copil
+- For 70B-class models, move toward a high-memory machine such as Apple Silicon, an RTX Spark laptop or a dedicated NVIDIA desktop system instead of a typical Copilot+ laptop.
+- A rough upper limit for generation speed is memory bandwidth divided by model size: a 5 GB model on a machine with 100 GB/s cannot exceed about 20 tokens per second, and real speed is lower.
+- It is not available today. Ollama has no NPU backend, and the request for Snapdragon NPU support on its GitHub page was still open. If you want NPU inference now, use FastFlowLM or Lemonade (AMD), llama.cpp (Intel, Snapdragon) or Foundry Local. Verify any claim of NPU acceleration in Ollama against 
+- It can run small models on the CPU, and llama.cpp offers an Adreno GPU build. PromptQuorum has not tested it. Check ARM software compatibility for anything CUDA-specific, and note that the 80 TOPS NPU is not used by Ollama or LM Studio.
+- Yes, if the price is meaningfully lower than the current generation. Neither chip's NPU generation changes performance in Ollama or LM Studio, so the buying decision comes down to CPU/GPU capability and RAM, same as with the current generation — a discounted prior-gen machine with more RAM often bea
+- What can I use instead of CUDA for local AI on an Intel Windows PC?
+- CUDA is NVIDIA only. On Intel hardware, llama.cpp offers Vulkan, SYCL and OpenVINO backends, and LM Studio offers a Vulkan runtime. OpenVINO is the llama.cpp backend that can also reach the Intel NPU.
+- Is shared memory on an AI PC enough for a large local model?
+- Integrated graphics and the NPU share system memory with Windows and your apps, so not all of it is free for a model. 16 GB suits small models and 32 GB is the sensible minimum for local AI. More memory lets a larger model load, but memory bandwidth still limits how fast it answers.
+- How can I check whether a model is running on the NPU?
+- Open Task Manager and watch the NPU graph on the Performance tab while the model answers. Close camera apps first, because Windows Studio Effects also use the NPU. If only the CPU or GPU graph moves, the model is not on the NPU.
+- <strong>لا تشترِ جهاز Copilot+ PC لمجرد أنه يمتلك NPU قويًا.</strong> لتشغيل LLM محلي، امنح الأولوية للذاكرة وأداء GPU وعرض النطاق الترددي للذاكرة أولًا — NPU مفيد لميزات Windows AI مثل Recall والترجمة الحية للتسميات، لكن Ollama وLM Studio لا يزالان يشغّلان النماذج على CPU أو GPU وليس NPU. أفضل جهاز
+- رقم TOPS للـ NPU (حتى 80 في Snapdragon X2 Elite و60 في AMD Ryzen AI 400 و50 في Intel Panther Lake) لا يتنبأ بسرعة دردشة LLM المحلي. يشغّل Ollama وLM Studio النماذج على CPU أو GPU.
+- توجد طرق لاستخدام NPU لكنها تحتاج أدوات خاصة: FastFlowLM أو Lemonade مع AMD، وllama.cpp مع Intel وSnapdragon، وMicrosoft Foundry Local على Windows.
+- يشغّل Ollama وLM Studio النماذج على CPU أو GPU؛ ويتطلب الاستدلال على NPU أدوات أخرى مثل FastFlowLM أو واجهات llama.cpp أو Foundry Local
+- <strong>يمكن لجهاز Copilot+ PC أن يمتلك NPU قويًا ويظل جهازًا متوسطًا لتشغيل LLM محلي، لأن نموذجك المحلي يعمل على الأرجح على CPU أو GPU، وليس NPU.</strong> تستخدم منصة Copilot+ من Microsoft وحدة NPU لتجارب ذكاء اصطناعي مدعومة على الجهاز — Recall والترجمة الحية للتسميات وتأثيرات Studio ونماذج Microso
+- لا يملك Ollama واجهة NPU، ولا يعرض LM Studio أي بيئة تشغيل NPU. لاستخدام NPU تحتاج إلى أداة مبنية لتلك الشريحة: FastFlowLM أو Lemonade مع AMD، وواجهة OpenVINO في llama.cpp مع Intel، وواجهة Hexagon في llama.cpp مع Snapdragon، أو [Foundry Local](https://learn.microsoft.com/en-us/windows/ai/foundry-loc
+- ما الأدوات التي يمكنها استخدام NPU؟
+- <strong>لا يستخدم NPU إلا البرنامج المكتوب لأجله.</strong> هذه حالة الأدوات الشائعة بحسب وثائقها الرسمية. لم تختبر PromptQuorum مسارات NPU هذه.
+- يوفر [FastFlowLM](https://github.com/ROCm/FastFlowLM) مثبّتًا لنظام Windows ويتطلب تعريف NPU من AMD بإصدار 32.0.203.311 أو أحدث؛ ويستخدمه [Lemonade](https://lemonade-server.ai/) محركًا لـ NPU. معالجات Ryzen 7000 و8000 و200 ذات XDNA 1 الأقدم غير مدعومة.
+- لا توجد واجهة NPU؛ تعمل النماذج على CPU أو GPU
+- لا توجد بيئة تشغيل NPU معروضة؛ CPU أو GPU
+- Intel NPU (OpenVINO)؛ وSnapdragon Hexagon (تبنيها بنفسك على Windows)
+- وحدات AMD XDNA 2 NPU (Ryzen AI 300 و400 وMax)
+- نسخ NPU من النماذج عند توفرها، مثلًا على Snapdragon
+- إذا أردت استخدام NPU في شرائح AMD هذه فالطريق هو FastFlowLM أو Lemonade، كما في جدول الأدوات أعلاه.
+- يمكن أن يجمع الجهاز بين الأمرين: إذا استوفى معالجه متطلبات Copilot+ (ومنها NPU بأكثر من 40 TOPS) فإن GPU NVIDIA المنفصلة لا تلغي ميزات Windows المعتمدة على NPU. أنت فقط لا تعتمد على NPU في عمل LLM.
+- تبيع NVIDIA أيضًا نوعًا آخر من أجهزة Windows المحمولة: [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) بذاكرة تصل إلى 128 GB مشتركة بين CPU وGPU ودعم أصلي لـ CUDA، بسعر يبدأ من $2,599 بحسب إعلان NVIDIA في الولايات المتحدة بتاريخ 16
+- هناك تحفظ مهم للـ LLM المحلي: توافق البرمجيات مع ARM. تستطيع أنوية ARM في Snapdragon تشغيل النماذج الصغيرة على CPU، ويقدم llama.cpp أيضًا إصدارًا لـ GPU من Adreno. أما [واجهة Hexagon لـ NPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/windows.md) فيجب بناؤها من المصدر ع
+- <strong>تستطيع وحدات Intel NPU تشغيل نماذج صغيرة في llama.cpp اليوم، مع حدود واضحة.</strong> تشغّل واجهة OpenVINO في llama.cpp ملفات GGUF على CPU وGPU وNPU من Intel. بحسب [وثائق الواجهة](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md)، تتضمن إصدارات llama.cpp نسخ OpenVINO
+- تشمل النماذج المتحقق منها على NPU: Llama 3.2 1B و3B وLlama 3.1 8B وQwen3 حتى 8B وQwen3.5 حتى 9B وGemma 3 4B؛ وتفشل نماذج قليلة. جرى التحقق من الواجهة على Core Ultra Series 2 وSeries 3 (Panther Lake، حتى 50 TOPS)، ولا يستخدم Ollama وLM Studio هذا المسار. اشترِ جهاز Intel Copilot+ PC من أجل CPU وGPU و
+- لنماذج فئة 70B، اتجه إلى أجهزة كبيرة الذاكرة مثل Apple Silicon أو جهاز RTX Spark محمول أو حاسوب NVIDIA مكتبي مخصص بدلًا من جهاز Copilot+ محمول عادي.
+- الحد الأعلى التقريبي لسرعة التوليد هو عرض نطاق الذاكرة مقسومًا على حجم النموذج: نموذج بحجم 5 GB على جهاز بسرعة 100 GB/s لا يتجاوز نحو 20 توكن في الثانية، والسرعة الفعلية أقل.
+- غير متاح اليوم. لا يملك Ollama واجهة NPU، وكان طلب دعم Snapdragon NPU على GitHub لا يزال مفتوحًا. إذا أردت الاستدلال على NPU الآن فاستخدم FastFlowLM أو Lemonade (مع AMD) أو llama.cpp (مع Intel وSnapdragon) أو Foundry Local. تحقق من أي ادعاء بتسريع NPU في Ollama من ملاحظات إصداره.
+- يستطيع تشغيل نماذج صغيرة على CPU، ويقدم llama.cpp إصدارًا لـ GPU من Adreno. لم تختبره PromptQuorum. تحقق من توافق ARM لكل ما يعتمد على CUDA، ولا يستخدم Ollama وLM Studio وحدة NPU بقوة 80 TOPS.
+- نعم، إذا كان السعر أقل بشكل ملموس من الجيل الحالي. لا يغيّر جيل NPU في أي من الشريحتين الأداء في Ollama أو LM Studio، لذا يعتمد قرار الشراء على قدرة CPU/GPU والذاكرة، تمامًا كما هو الحال مع الجيل الحالي — غالبًا ما يتفوق جهاز من الجيل السابق بسعر مخفض وذاكرة أكبر على جهاز من الجيل الحالي بذاكرة أقل.
+- ما البديل عن CUDA لتشغيل الذكاء الاصطناعي المحلي على حاسوب Intel بنظام Windows؟
+- CUDA خاصة بـ NVIDIA. على عتاد Intel يقدم llama.cpp واجهات Vulkan وSYCL وOpenVINO، ويقدم LM Studio بيئة تشغيل Vulkan. وOpenVINO هي واجهة llama.cpp التي تصل أيضًا إلى Intel NPU.
+- هل تكفي الذاكرة المشتركة في حاسوب الذكاء الاصطناعي لنموذج محلي كبير؟
+- تتشارك الرسوميات المدمجة وNPU ذاكرة النظام مع Windows وتطبيقاتك، لذا لا تكون كلها متاحة للنموذج. تناسب 16 GB النماذج الصغيرة، و32 GB هي الحد الأدنى المعقول للذكاء الاصطناعي المحلي. الذاكرة الأكبر تسمح بتحميل نموذج أكبر، لكن عرض النطاق يظل يحد السرعة.
+- كيف أتأكد من أن النموذج يعمل على NPU؟
+- افتح مدير المهام وراقب رسم NPU في تبويب الأداء أثناء رد النموذج. أغلق تطبيقات الكاميرا أولًا لأن Windows Studio Effects تستخدم NPU أيضًا. إذا تحرك رسم CPU أو GPU فقط فالنموذج لا يعمل على NPU.
+- <strong>Kaufen Sie einen Copilot+-PC nicht nur, weil er eine starke NPU hat.</strong> Für lokale LLMs zählen RAM, GPU-Leistung und Speicherbandbreite zuerst — die NPU ist wertvoll für Windows-KI-Funktionen wie Recall und Live Captions, aber Ollama und LM Studio führen Modelle weiterhin auf CPU oder 
+- Welche Werkzeuge nutzen die NPU?
+- Die NPU-TOPS-Zahl (bis zu 80 bei Snapdragon X2 Elite, 60 bei AMD Ryzen AI 400, 50 bei Intel Panther Lake) sagt nichts über das Tempo eines lokalen LLM-Chats aus. Ollama und LM Studio rechnen auf CPU oder GPU.
+- Wege zur NPU gibt es, aber über eigene Werkzeuge: FastFlowLM oder Lemonade bei AMD, llama.cpp bei Intel und Snapdragon sowie Microsoft Foundry Local unter Windows.
+- Ollama und LM Studio führen Modelle auf CPU oder GPU aus; für NPU-Inferenz braucht es andere Werkzeuge wie FastFlowLM, llama.cpp-Backends oder Foundry Local
+- <strong>Ein Copilot+-PC kann eine starke NPU haben und trotzdem eine mittelmäßige lokale LLM-Maschine sein, weil Ihr lokales LLM mit ziemlicher Sicherheit auf der CPU oder GPU läuft, nicht auf der NPU.</strong> Microsofts Copilot+-Architektur nutzt die NPU für unterstützte On-Device-KI-Erfahrungen —
+- Ollama hat kein NPU-Backend, und LM Studio führt keine NPU-Laufzeit auf. Für die NPU brauchen Sie ein Werkzeug, das für den jeweiligen Chip gebaut ist: FastFlowLM oder Lemonade bei AMD, das OpenVINO-Backend von llama.cpp bei Intel, das Hexagon-Backend von llama.cpp bei Snapdragon oder Microsofts [Fo
+- Welche Werkzeuge können die NPU nutzen?
+- <strong>Die NPU wird nur von Software genutzt, die für sie geschrieben ist.</strong> Das ist der Stand der gängigen Werkzeuge laut deren eigener Dokumentation. PromptQuorum hat diese NPU-Wege nicht getestet.
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM) bietet ein Windows-Installationsprogramm und verlangt den AMD-NPU-Treiber 32.0.203.311 oder neuer; [Lemonade](https://lemonade-server.ai/) nutzt es als NPU-Engine. Ryzen 7000, 8000 und 200 mit der älteren XDNA-1-NPU werden nicht unterstützt.
+- Kein NPU-Backend; Modelle laufen auf CPU oder GPU
+- Keine NPU-Laufzeit aufgeführt; CPU oder GPU
+- Intel-NPU (OpenVINO); Snapdragon Hexagon (unter Windows selbst bauen)
+- AMD-XDNA-2-NPUs (Ryzen AI 300, 400 und Max)
+- NPU-Modellvarianten, sofern vorhanden, etwa auf Snapdragon
+- Wenn Sie auf diesen AMD-Chips die NPU doch nutzen möchten, führt der Weg über FastFlowLM oder Lemonade, siehe die Werkzeugtabelle oben.
+- Ein Laptop kann beides haben: Erfüllt sein Prozessor die Copilot+-Anforderungen (unter anderem eine NPU mit mehr als 40 TOPS), ersetzt eine diskrete NVIDIA-GPU die NPU-gestützten Windows-Funktionen nicht. Sie verlassen sich nur für die LLM-Last nicht auf die NPU.
+- NVIDIA bietet außerdem eine andere Art von Windows-Laptop an: [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) mit bis zu 128 GB gemeinsamem Speicher für CPU und GPU und nativer CUDA-Unterstützung, laut NVIDIAs US-Ankündigung vom 16
+- Es gibt einen wichtigen Vorbehalt für lokale LLMs: die ARM-Softwarekompatibilität. Snapdragons ARM-Kerne können kleine Modelle auf der CPU ausführen, und llama.cpp bietet zusätzlich einen Build für die Adreno-GPU. Das [Hexagon-NPU-Backend](https://github.com/ggml-org/llama.cpp/blob/master/docs/backe
+- <strong>Intel-NPUs können in llama.cpp heute kleine Modelle ausführen, mit klaren Grenzen.</strong> Das OpenVINO-Backend von llama.cpp führt GGUF-Dateien auf Intel-CPUs, -GPUs und -NPUs aus. Laut [Backend-Dokumentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md) enth
+- Zu den auf der NPU validierten Modellen gehören Llama 3.2 1B und 3B, Llama 3.1 8B, Qwen3 bis 8B, Qwen3.5 bis 9B und Gemma 3 4B; einige wenige Modelle scheitern. Das Backend ist auf Core Ultra Series 2 und Series 3 (Panther Lake, bis zu 50 TOPS) validiert, Ollama und LM Studio nutzen diesen Pfad nich
+- Für Modelle der 70B-Klasse eignen sich eher Geräte mit viel Speicher wie Apple Silicon, ein RTX-Spark-Laptop oder ein dedizierter NVIDIA-Desktop-Rechner als ein typischer Copilot+-Laptop.
+- Eine grobe Obergrenze für das Ausgabetempo ist Speicherbandbreite geteilt durch Modellgröße: Ein 5-GB-Modell auf einem Gerät mit 100 GB/s kommt höchstens auf etwa 20 Token pro Sekunde, real liegt es darunter.
+- Derzeit nicht. Ollama hat kein NPU-Backend, und die Anfrage nach Snapdragon-NPU-Unterstützung auf GitHub war noch offen. Wenn Sie NPU-Inferenz jetzt wollen, nutzen Sie FastFlowLM oder Lemonade (AMD), llama.cpp (Intel, Snapdragon) oder Foundry Local. Prüfen Sie Behauptungen zur NPU-Beschleunigung in 
+- Er kann kleine Modelle auf der CPU ausführen, und llama.cpp bietet einen Build für die Adreno-GPU. PromptQuorum hat ihn nicht getestet. Prüfen Sie bei allem CUDA-Spezifischen die ARM-Softwarekompatibilität; die 80-TOPS-NPU nutzen Ollama und LM Studio nicht.
+- Ja, wenn der Preis spürbar niedriger ist als bei der aktuellen Generation. Die NPU-Generation ändert bei keinem der beiden Chips die Leistung in Ollama oder LM Studio, daher hängt die Kaufentscheidung wie bei der aktuellen Generation von CPU-/GPU-Fähigkeit und RAM ab — ein reduziertes Gerät der Vorg
+- Was kann ich auf einem Intel-Windows-PC statt CUDA für lokale KI nutzen?
+- CUDA gibt es nur für NVIDIA. Für Intel-Hardware bietet llama.cpp die Backends Vulkan, SYCL und OpenVINO, LM Studio eine Vulkan-Laufzeit. OpenVINO ist das llama.cpp-Backend, das auch die Intel-NPU erreicht.
+- Reicht der gemeinsame Speicher eines AI-PCs für ein großes lokales Modell?
+- Integrierte Grafik und NPU teilen sich den Arbeitsspeicher mit Windows und Ihren Programmen, er steht also nicht vollständig für das Modell bereit. 16 GB genügen für kleine Modelle, 32 GB sind das sinnvolle Minimum für lokale KI. Mehr Speicher lässt größere Modelle laden, das Tempo begrenzt weiterhi
+- Wie erkenne ich, ob ein Modell auf der NPU läuft?
+- Öffnen Sie den Task-Manager und beobachten Sie auf der Registerkarte Leistung das NPU-Diagramm, während das Modell antwortet. Schließen Sie vorher Kamera-Apps, denn auch Windows Studio Effects nutzen die NPU. Bewegt sich nur das CPU- oder GPU-Diagramm, läuft das Modell nicht auf der NPU.
+- <strong>No compres una Copilot+ PC solo porque tenga una NPU potente.</strong> Para LLMs locales, prioriza primero la RAM, el rendimiento de GPU y el ancho de banda de memoria — la NPU es valiosa para funciones de IA de Windows como Recall y Live Captions, pero Ollama y LM Studio siguen ejecutando l
+- ¿Qué herramientas usan la NPU?
+- La cifra de TOPS de la NPU (hasta 80 en Snapdragon X2 Elite, 60 en AMD Ryzen AI 400, 50 en Intel Panther Lake) no predice la velocidad de un chat con LLM local. Ollama y LM Studio calculan en la CPU o la GPU.
+- Hay vías para usar la NPU, pero con herramientas propias: FastFlowLM o Lemonade en AMD, llama.cpp en Intel y Snapdragon, y Microsoft Foundry Local en Windows.
+- Ollama y LM Studio ejecutan los modelos en CPU o GPU; la inferencia en NPU requiere otras herramientas como FastFlowLM, backends de llama.cpp o Foundry Local
+- <strong>Una Copilot+ PC puede tener una NPU potente y aun así ser una máquina mediocre para LLM local, porque tu LLM local casi con toda seguridad corre en la CPU o la GPU, no en la NPU.</strong> La arquitectura Copilot+ de Microsoft usa la NPU para experiencias de IA en el dispositivo compatibles —
+- Ollama no tiene backend de NPU y LM Studio no incluye ningún runtime de NPU. Para usar la NPU necesitas una herramienta creada para ese chip: FastFlowLM o Lemonade en AMD, el backend OpenVINO de llama.cpp en Intel, el backend Hexagon de llama.cpp en Snapdragon, o [Foundry Local](https://learn.micros
+- ¿Qué herramientas pueden usar la NPU?
+- <strong>La NPU solo la usa el software escrito para ella.</strong> Este es el estado de las herramientas habituales según su propia documentación. PromptQuorum no ha probado estas vías de NPU.
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM) ofrece un instalador para Windows y requiere el controlador de NPU de AMD 32.0.203.311 o posterior; [Lemonade](https://lemonade-server.ai/) lo usa como motor de NPU. Los Ryzen 7000, 8000 y 200 con la antigua NPU XDNA 1 no son compatibles.
+- Sin backend de NPU; los modelos corren en CPU o GPU
+- No figura ningún runtime de NPU; CPU o GPU
+- NPU de Intel (OpenVINO); Snapdragon Hexagon (se compila en Windows)
+- NPU AMD XDNA 2 (Ryzen AI 300, 400 y Max)
+- Variantes de modelo para NPU si existen, por ejemplo en Snapdragon
+- Si quieres usar la NPU en estos chips AMD, la vía es FastFlowLM o Lemonade, como muestra la tabla de herramientas anterior.
+- Un portátil puede tener ambas cosas: si su procesador cumple los requisitos de Copilot+ (entre otros, una NPU de más de 40 TOPS), una GPU NVIDIA dedicada no sustituye las funciones de Windows impulsadas por la NPU. Simplemente no dependes de la NPU para la carga del LLM.
+- NVIDIA vende además otro tipo de portátil con Windows: [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs), con hasta 128 GB de memoria compartida entre CPU y GPU y soporte nativo de CUDA, desde 2599 USD según el anuncio de NVIDIA en E
+- Hay una salvedad importante para el LLM local: la compatibilidad del software con ARM. Los núcleos ARM de Snapdragon pueden ejecutar modelos pequeños en la CPU, y llama.cpp ofrece además una compilación para la GPU Adreno. Su [backend Hexagon para la NPU](https://github.com/ggml-org/llama.cpp/blob/m
+- <strong>Las NPU de Intel ya pueden ejecutar modelos pequeños en llama.cpp, con límites claros.</strong> El backend OpenVINO de llama.cpp ejecuta archivos GGUF en CPU, GPU y NPU de Intel. Según la [documentación del backend](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md),
+- Entre los modelos validados en la NPU están Llama 3.2 1B y 3B, Llama 3.1 8B, Qwen3 hasta 8B, Qwen3.5 hasta 9B y Gemma 3 4B; unos pocos modelos fallan. El backend está validado en Core Ultra Series 2 y Series 3 (Panther Lake, hasta 50 TOPS), y Ollama y LM Studio no usan esta vía. Compra una Copilot+ 
+- Para modelos de clase 70B, opta por equipos con mucha memoria, como Apple Silicon, un portátil RTX Spark o un sobremesa NVIDIA dedicado, en lugar de un portátil Copilot+ típico.
+- Un límite superior aproximado de la velocidad de generación es el ancho de banda de memoria dividido por el tamaño del modelo: un modelo de 5 GB en un equipo con 100 GB/s no pasa de unos 20 tokens por segundo, y en la práctica es menos.
+- Hoy no está disponible. Ollama no tiene backend de NPU y la petición de soporte para la NPU de Snapdragon en GitHub seguía abierta. Si quieres inferencia en NPU ahora, usa FastFlowLM o Lemonade (AMD), llama.cpp (Intel, Snapdragon) o Foundry Local. Verifica cualquier anuncio de aceleración por NPU en
+- Puede ejecutar modelos pequeños en la CPU, y llama.cpp ofrece una compilación para la GPU Adreno. PromptQuorum no lo ha probado. Comprueba la compatibilidad ARM de todo lo específico de CUDA; Ollama y LM Studio no usan la NPU de 80 TOPS.
+- Sí, si el precio es notablemente más bajo que el de la generación actual. La generación de NPU de ninguno de los dos chips cambia el rendimiento en Ollama o LM Studio, así que la decisión de compra se reduce a la capacidad de CPU/GPU y la RAM, igual que con la generación actual — un equipo de genera
+- ¿Qué puedo usar en lugar de CUDA para IA local en un PC Intel con Windows?
+- CUDA es solo de NVIDIA. En hardware Intel, llama.cpp ofrece los backends Vulkan, SYCL y OpenVINO, y LM Studio un runtime Vulkan. OpenVINO es el backend de llama.cpp que además llega a la NPU de Intel.
+- ¿Basta la memoria compartida de un PC con IA para un modelo local grande?
+- Los gráficos integrados y la NPU comparten la memoria del sistema con Windows y tus programas, así que no toda queda libre para el modelo. 16 GB sirven para modelos pequeños y 32 GB son el mínimo sensato para IA local. Más memoria permite cargar modelos mayores, pero el ancho de banda sigue limitand
+- ¿Cómo sé si un modelo se está ejecutando en la NPU?
+- Abre el Administrador de tareas y observa la gráfica de la NPU en la pestaña Rendimiento mientras responde el modelo. Cierra antes las aplicaciones de cámara, porque Windows Studio Effects también usa la NPU. Si solo se mueve la CPU o la GPU, el modelo no está en la NPU.
+- <strong>N\'achetez pas un PC Copilot+ uniquement parce qu\'il a un NPU puissant.</strong> Pour les LLM locaux, priorisez d\'abord la RAM, la performance GPU et la bande passante mémoire — le NPU est précieux pour les fonctionnalités IA de Windows comme Recall et les sous-titres en direct, mais Ollam
+- Quels outils utilisent le NPU ?
+- Le chiffre TOPS du NPU (jusqu’à 80 pour Snapdragon X2 Elite, 60 pour AMD Ryzen AI 400, 50 pour Intel Panther Lake) ne prédit pas la vitesse d’un chat LLM local. Ollama et LM Studio calculent sur le CPU ou le GPU.
+- Des voies vers le NPU existent, via des outils dédiés : FastFlowLM ou Lemonade chez AMD, llama.cpp chez Intel et Snapdragon, et Microsoft Foundry Local sous Windows.
+- Ollama et LM Studio exécutent les modèles sur CPU ou GPU ; l’inférence sur NPU demande d’autres outils comme FastFlowLM, les backends de llama.cpp ou Foundry Local
+- <strong>Un PC Copilot+ peut avoir un NPU puissant tout en étant une machine médiocre pour les LLM locaux, parce que votre LLM local tourne presque certainement sur le CPU ou le GPU, pas sur le NPU.</strong> L\'architecture Copilot+ de Microsoft utilise le NPU pour les expériences IA sur appareil pri
+- Ollama n’a pas de backend NPU et LM Studio n’affiche aucun runtime NPU. Pour exploiter le NPU, il faut un outil conçu pour la puce : FastFlowLM ou Lemonade chez AMD, le backend OpenVINO de llama.cpp chez Intel, le backend Hexagon de llama.cpp sur Snapdragon, ou [Foundry Local](https://learn.microsof
+- Quels outils peuvent utiliser le NPU ?
+- <strong>Seuls les logiciels écrits pour le NPU l’utilisent.</strong> Voici la situation des outils courants d’après leur propre documentation. PromptQuorum n’a pas testé ces voies NPU.
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM) propose un installateur Windows et exige le pilote NPU AMD 32.0.203.311 ou plus récent ; [Lemonade](https://lemonade-server.ai/) s’en sert comme moteur NPU. Les Ryzen 7000, 8000 et 200 à NPU XDNA 1 ne sont pas pris en charge.
+- Aucun backend NPU ; les modèles tournent sur CPU ou GPU
+- Aucun runtime NPU affiché ; CPU ou GPU
+- NPU Intel (OpenVINO) ; Snapdragon Hexagon (à compiler sous Windows)
+- NPU AMD XDNA 2 (Ryzen AI 300, 400 et Max)
+- Variantes de modèles NPU si disponibles, par exemple sur Snapdragon
+- Si vous voulez exploiter le NPU de ces puces AMD, passez par FastFlowLM ou Lemonade, voir le tableau des outils ci-dessus.
+- Un portable peut avoir les deux : si son processeur remplit les exigences Copilot+ (notamment un NPU de plus de 40 TOPS), un GPU NVIDIA dédié ne remplace pas les fonctions Windows portées par le NPU. Vous ne comptez simplement pas sur le NPU pour la charge LLM.
+- NVIDIA vend aussi un autre type de portable Windows : [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs), avec jusqu’à 128 Go de mémoire partagée entre CPU et GPU et la prise en charge native de CUDA, à partir de 2 599 $ selon l’annon
+- Une réserve importante pour les LLM locaux : la compatibilité logicielle ARM. Les cœurs ARM de Snapdragon peuvent exécuter de petits modèles sur le CPU, et llama.cpp propose aussi un build pour le GPU Adreno. Son [backend NPU Hexagon](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/sn
+- <strong>Les NPU Intel peuvent aujourd’hui exécuter de petits modèles dans llama.cpp, avec des limites nettes.</strong> Le backend OpenVINO de llama.cpp exécute des fichiers GGUF sur CPU, GPU et NPU Intel. Selon la [documentation du backend](https://github.com/ggml-org/llama.cpp/blob/master/docs/back
+- Les modèles validés sur NPU comprennent Llama 3.2 1B et 3B, Llama 3.1 8B, Qwen3 jusqu’à 8B, Qwen3.5 jusqu’à 9B et Gemma 3 4B ; quelques modèles échouent. Le backend est validé sur Core Ultra Series 2 et Series 3 (Panther Lake, jusqu’à 50 TOPS), et Ollama comme LM Studio n’utilisent pas cette voie. A
+- Pour les modèles de classe 70B, préférez une machine à grande mémoire, comme Apple Silicon, un portable RTX Spark ou un PC de bureau NVIDIA dédié, à un portable Copilot+ classique.
+- Une limite haute approximative de la vitesse de génération est la bande passante mémoire divisée par la taille du modèle : un modèle de 5 Go sur une machine à 100 Go/s ne dépasse pas environ 20 tokens par seconde, et fait moins en pratique.
+- Pas aujourd’hui. Ollama n’a pas de backend NPU et la demande de prise en charge du NPU Snapdragon sur GitHub était toujours ouverte. Pour de l’inférence sur NPU dès maintenant, utilisez FastFlowLM ou Lemonade (AMD), llama.cpp (Intel, Snapdragon) ou Foundry Local. Vérifiez toute annonce d’accélératio
+- Il peut exécuter de petits modèles sur le CPU, et llama.cpp propose un build pour le GPU Adreno. PromptQuorum ne l’a pas testé. Vérifiez la compatibilité ARM de tout ce qui dépend de CUDA ; Ollama et LM Studio n’utilisent pas le NPU de 80 TOPS.
+- Oui, si le prix est nettement inférieur à celui de la génération actuelle. La génération de NPU d\'aucune des deux puces ne change la performance dans Ollama ou LM Studio, donc la décision d\'achat se résume à la capacité CPU/GPU et à la RAM, comme pour la génération actuelle — une machine de généra
+- Que puis-je utiliser à la place de CUDA pour l’IA locale sur un PC Intel sous Windows ?
+- CUDA est réservé à NVIDIA. Sur du matériel Intel, llama.cpp propose les backends Vulkan, SYCL et OpenVINO, et LM Studio un runtime Vulkan. OpenVINO est le backend de llama.cpp qui atteint aussi le NPU Intel.
+- La mémoire partagée d’un PC IA suffit-elle pour un grand modèle local ?
+- Le GPU intégré et le NPU partagent la mémoire système avec Windows et vos applications : elle n’est donc pas entièrement libre pour le modèle. 16 Go conviennent aux petits modèles et 32 Go sont le minimum raisonnable pour l’IA locale. Plus de mémoire permet de charger plus gros, mais la bande passan
+- Comment savoir si un modèle tourne sur le NPU ?
+- Ouvrez le Gestionnaire des tâches et observez le graphique NPU de l’onglet Performances pendant la réponse. Fermez d’abord les applications caméra, car Windows Studio Effects utilise aussi le NPU. Si seul le CPU ou le GPU bouge, le modèle n’est pas sur le NPU.
+- <strong>NPUが強力だからという理由だけでCopilot+ PCを選ばないでください。</strong>ローカルLLMではまずRAM、GPU性能、メモリ帯域幅を優先してください——NPUはRecallやライブキャプションなどのWindows AI機能には価値がありますが、OllamaとLM StudioはNPUではなく依然としてCPUかGPUでモデルを実行します。ローカルLLMに最適なCopilot+ PCは実際の用途次第です。統合性を重視するならAMD Ryzen AI機、ローカルLLM性能そのものが優先ならNVIDIA RTX搭載ノートPC、バッテリー持続時間が最重要ならSnapd
+- NPUのTOPS値(Snapdragon X2 Eliteは最大80、AMD Ryzen AI 400は60、Intel Panther Lakeは50)では、ローカルLLMチャットの速度は分かりません。OllamaとLM StudioはCPUかGPUで推論します。
+- NPUを使う方法はありますが、専用ツールが必要です。AMDはFastFlowLMかLemonade、IntelとSnapdragonはllama.cpp、WindowsではMicrosoft Foundry Localです。
+- OllamaとLM StudioはCPUかGPUで動作する。NPU推論にはFastFlowLM、llama.cppのバックエンド、Foundry Localなどが必要
+- <strong>Copilot+ PCが強力なNPUを持っていても、ローカルLLMマシンとしては平凡ということがあります。なぜならローカルLLMはほぼ確実にCPUかGPUで動作し、NPUでは動作しないからです。</strong>MicrosoftのCopilot+アーキテクチャは、対応するオンデバイスAI体験(Recall、ライブキャプション翻訳、Studio Effects、そしてAionのようなMicrosoft自身のオンデバイスモデル)にNPUを使用しており、これらはONNX RuntimeとWindows MLを通じて構築されています。これは、あらゆるローカルLLMアプリケーションが自
+- OllamaにはNPUバックエンドがなく、LM StudioにもNPUランタイムは掲載されていません。NPUを使うには、チップ向けに作られたツールが必要です。AMDはFastFlowLMかLemonade、Intelはllama.cppのOpenVINOバックエンド、Snapdragonはllama.cppのHexagonバックエンド、またはMicrosoftの[Foundry Local](https://learn.microsoft.com/en-us/windows/ai/foundry-local/get-started)(対応モデルがあればNPU版を選びます)。いずれも意図して設定
+- <strong>NPUを使うのは、NPU向けに作られたソフトだけです。</strong>以下は各ツールの公式ドキュメントに基づく状況です。PromptQuorumはこれらのNPU経路をテストしていません。
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM)はWindows用インストーラーがあり、AMD NPUドライバー32.0.203.311以降が必要です。[Lemonade](https://lemonade-server.ai/)はこれをNPUエンジンとして使います。旧世代のXDNA 1 NPUを積むRyzen 7000、8000、200は非対応です。
+- Intel NPU(OpenVINO)、Snapdragon Hexagon(Windowsは自分でビルド)
+- AMD XDNA 2 NPU(Ryzen AI 300、400、Max)
+- 対応モデルがあればNPU版(Snapdragonなど)
+- これらのAMDチップでNPUを使いたい場合は、上のツール表にあるFastFlowLMかLemonadeを使います。
+- 両方を備えたノートPCもあります。プロセッサーがCopilot+の要件(40 TOPS超のNPUなど)を満たしていれば、専用NVIDIA GPUがあってもNPUを使うWindows機能は変わりません。LLMの処理をNPUに頼らないだけです。
+- NVIDIAには別タイプのWindowsノートもあります。[RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs)はCPUとGPUで共有する最大128 GBのメモリとCUDAのネイティブ対応を備え、2026年10月16日のNVIDIA米国発表では$2,599からです。同発表ではCopilot+ PCとは呼んでいません。Armプロセッサーなので、ソフトの互換性を確認してください。PromptQuorumは未検証です。
+- ローカルLLMで重要な注意点はARMのソフト互換性です。SnapdragonのARMコアは小型モデルをCPUで実行でき、llama.cppにはAdreno GPU向けビルドもあります。[Hexagon NPUバックエンド](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/windows.md)は、Windowsではソースからのビルドとテスト署名が必要です。特定のx86アプリやCUDAパッケージに依存する場合は、購入前に互換性を確認してください。
+- <strong>Intel NPUは、llama.cppで小型モデルをすでに実行できますが、制限があります。</strong>llama.cppのOpenVINOバックエンドは、GGUFファイルをIntelのCPU、GPU、NPUで実行します。[バックエンドのドキュメント](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md)によると、llama.cppのリリースにはUbuntuとWindows向けのビルド済みOpenVINO版があります。Intel NPUドライバーは別途インストールし、NPUは
+- NPUで検証済みのモデルには、Llama 3.2 1B/3B、Llama 3.1 8B、8BまでのQwen3、9BまでのQwen3.5、Gemma 3 4Bがあります。一部のモデルは失敗します。検証対象はCore Ultra Series 2とSeries 3(Panther Lake、最大50 TOPS)で、OllamaとLM Studioはこの経路を使いません。Intel搭載Copilot+ PCはCPU、GPU、RAM、価格で選び、NPUでのチャットは試すためのおまけと考えてください。PromptQuorumは未検証です。
+- 70Bクラスのモデルには、一般的なCopilot+ノートではなく、Apple Silicon、RTX Sparkノート、専用NVIDIAデスクトップなど大容量メモリのマシンを検討してください。
+- 生成速度のおおよその上限は「メモリ帯域 ÷ モデルサイズ」です。100 GB/sのマシンで5 GBのモデルなら毎秒約20トークンが上限で、実際はそれより遅くなります。
+- 現時点では使えません。OllamaにはNPUバックエンドがなく、GitHubのSnapdragon NPU対応の要望も未解決のままでした。今すぐNPU推論をしたい場合は、FastFlowLMかLemonade(AMD)、llama.cpp(Intel、Snapdragon)、Foundry Localを使ってください。OllamaのNPU高速化をうたう情報は、公式リリースノートで確認してください。
+- 小型モデルをCPUで実行でき、llama.cppにはAdreno GPU向けビルドもあります。PromptQuorumは未検証です。CUDA依存のものはARM互換性を確認してください。80 TOPSのNPUはOllamaとLM Studioでは使われません。
+- あります。現行世代より価格が大きく安ければです。どちらのチップもNPU世代はOllamaやLM Studioの性能を変えないため、購入判断は現行世代と同様にCPU/GPU性能とRAMに帰結します — 値引きされた旧世代機でRAMが多い方が、RAMの少ない現行世代機より優れていることがよくあります。
+- IntelのWindows PCでローカルAIを動かす場合、CUDAの代わりに何を使えますか?
+- CUDAはNVIDIA専用です。Intelのハードウェアでは、llama.cppにVulkan、SYCL、OpenVINOのバックエンドがあり、LM StudioにはVulkanランタイムがあります。OpenVINOはIntel NPUにも対応するllama.cppのバックエンドです。
+- AI PCの共有メモリは、大きなローカルモデルに足りますか?
+- 内蔵GPUとNPUはシステムメモリをWindowsやアプリと共有するため、全部をモデルに使えるわけではありません。16 GBは小型モデル向け、ローカルAIには32 GBが現実的な最低ラインです。メモリを増やせば大きなモデルを読み込めますが、速度はメモリ帯域で制限されます。
+- タスクマネージャーの「パフォーマンス」でNPUのグラフを見ながら応答させてください。Windows Studio EffectsもNPUを使うため、先にカメラアプリを閉じます。CPUやGPUだけが動くなら、モデルはNPUで動いていません。
+- <strong>NPU가 강력하다는 이유만으로 Copilot+ PC를 사지 마십시오.</strong> 로컬 LLM에는 RAM, GPU 성능, 메모리 대역폭을 먼저 우선하십시오 — NPU는 Recall이나 실시간 자막 같은 Windows AI 기능에는 유용하지만, Ollama와 LM Studio는 여전히 NPU가 아니라 CPU나 GPU에서 모델을 실행합니다. 로컬 LLM에 최적인 Copilot+ PC는 실제 필요에 따라 달라집니다 — 전반적인 통합형 구성에는 AMD Ryzen AI 기기, 로컬 LLM 성능 자체가 우선이라면 NVIDIA
+- NPU의 TOPS 수치(Snapdragon X2 Elite 최대 80, AMD Ryzen AI 400 60, Intel Panther Lake 50)는 로컬 LLM 채팅 속도를 알려주지 않습니다. Ollama와 LM Studio는 CPU나 GPU에서 모델을 실행합니다.
+- NPU를 쓰는 방법은 있지만 전용 도구가 필요합니다. AMD는 FastFlowLM 또는 Lemonade, Intel과 Snapdragon은 llama.cpp, Windows에서는 Microsoft Foundry Local입니다.
+- Ollama와 LM Studio는 CPU나 GPU에서 모델을 실행합니다. NPU 추론에는 FastFlowLM, llama.cpp 백엔드, Foundry Local 같은 다른 도구가 필요합니다
+- <strong>Copilot+ PC가 강력한 NPU를 갖고 있어도 로컬 LLM 머신으로는 평범할 수 있습니다. 로컬 LLM은 거의 확실히 NPU가 아니라 CPU나 GPU에서 실행되기 때문입니다.</strong> Microsoft의 Copilot+ 아키텍처는 Recall, 실시간 자막 번역, Studio Effects, 그리고 Aion 같은 Microsoft 자체 온디바이스 모델 등 지원되는 온디바이스 AI 경험에 NPU를 사용하며, 이는 ONNX Runtime과 Windows ML을 통해 구축됩니다. 이것이 모든 로컬 LLM 애플리
+- Ollama에는 NPU 백엔드가 없고, LM Studio에도 NPU 런타임이 표시되어 있지 않습니다. NPU를 쓰려면 해당 칩용으로 만든 도구가 필요합니다. AMD는 FastFlowLM이나 Lemonade, Intel은 llama.cpp의 OpenVINO 백엔드, Snapdragon은 llama.cpp의 Hexagon 백엔드, 또는 NPU용 모델이 있으면 골라 주는 Microsoft [Foundry Local](https://learn.microsoft.com/en-us/windows/ai/foundry-local/get-start
+- <strong>NPU는 NPU용으로 작성된 소프트웨어만 사용합니다.</strong> 다음은 각 도구의 공식 문서를 기준으로 한 현황입니다. PromptQuorum은 이 NPU 경로를 테스트하지 않았습니다.
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM)은 Windows 설치 프로그램을 제공하며 AMD NPU 드라이버 32.0.203.311 이상이 필요합니다. [Lemonade](https://lemonade-server.ai/)는 이를 NPU 엔진으로 사용합니다. 구형 XDNA 1 NPU를 탑재한 Ryzen 7000, 8000, 200 시리즈는 지원되지 않습니다.
+- NPU 백엔드 없음. CPU 또는 GPU에서 실행
+- NPU 런타임 표시 없음. CPU 또는 GPU
+- Intel NPU(OpenVINO), Snapdragon Hexagon(Windows는 직접 빌드)
+- AMD XDNA 2 NPU(Ryzen AI 300, 400, Max)
+- 해당 버전이 있으면 NPU 모델 사용(예: Snapdragon)
+- 이 AMD 칩에서 NPU를 쓰려면 위 도구 표의 FastFlowLM이나 Lemonade를 사용하십시오.
+- 노트북은 둘 다 갖출 수 있습니다. 프로세서가 Copilot+ 요건(40 TOPS를 넘는 NPU 등)을 충족하면, 별도 NVIDIA GPU가 있어도 NPU 기반 Windows 기능을 대체하지 않습니다. LLM 작업만 NPU에 의존하지 않을 뿐입니다.
+- NVIDIA는 다른 유형의 Windows 노트북도 판매합니다. [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs)는 CPU와 GPU가 공유하는 최대 128 GB 메모리와 CUDA 기본 지원을 갖추었으며, 2026년 10월 16일 NVIDIA 미국 발표 기준 $2,599부터입니다. 이 발표는 Copilot+ PC라고 부르지 않습니다. Arm 프로세서를 사용하므로 소프트웨어 호환성
+- 로컬 LLM에서 중요한 주의점은 ARM 소프트웨어 호환성입니다. Snapdragon의 ARM 코어는 CPU에서 작은 모델을 실행할 수 있고, llama.cpp는 Adreno GPU용 빌드도 제공합니다. [Hexagon NPU 백엔드](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/windows.md)는 Windows에서 소스 빌드와 테스트 서명이 필요합니다. 특정 x86 애플리케이션이나 CUDA 패키지에 의존한다면 구매 전에 호환성을 확인하십시오.
+- <strong>Intel NPU는 지금도 llama.cpp에서 작은 모델을 실행할 수 있지만 제약이 분명합니다.</strong> llama.cpp의 OpenVINO 백엔드는 GGUF 파일을 Intel CPU, GPU, NPU에서 실행합니다. [백엔드 문서](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md)에 따르면 llama.cpp 릴리스에는 Ubuntu와 Windows용 사전 빌드 OpenVINO 버전이 포함되어 있습니다. Intel NPU 드라
+- NPU에서 검증된 모델로는 Llama 3.2 1B와 3B, Llama 3.1 8B, 8B까지의 Qwen3, 9B까지의 Qwen3.5, Gemma 3 4B가 있으며 일부 모델은 실패합니다. 이 백엔드는 Core Ultra Series 2와 Series 3(Panther Lake, 최대 50 TOPS)에서 검증되었고, Ollama와 LM Studio는 이 경로를 사용하지 않습니다. Intel Copilot+ PC는 CPU, GPU, RAM, 가격을 보고 구매하고, NPU 채팅은 실험용 덤으로 생각하십시오. PromptQuorum은 테스
+- 70B급 모델에는 일반 Copilot+ 노트북보다 Apple Silicon, RTX Spark 노트북, 전용 NVIDIA 데스크톱처럼 메모리가 큰 기기를 고려하십시오.
+- 생성 속도의 대략적인 상한은 메모리 대역폭을 모델 크기로 나눈 값입니다. 100 GB/s 기기에서 5 GB 모델은 초당 약 20토큰을 넘지 못하며 실제로는 더 낮습니다.
+- 지금은 지원되지 않습니다. Ollama에는 NPU 백엔드가 없고, GitHub의 Snapdragon NPU 지원 요청도 여전히 열려 있었습니다. 지금 NPU 추론을 원하면 FastFlowLM이나 Lemonade(AMD), llama.cpp(Intel, Snapdragon), Foundry Local을 사용하십시오. Ollama의 NPU 가속 주장은 공식 릴리스 노트로 확인하십시오.
+- CPU에서 작은 모델을 실행할 수 있고, llama.cpp는 Adreno GPU용 빌드를 제공합니다. PromptQuorum은 테스트하지 않았습니다. CUDA에 의존하는 것은 ARM 호환성을 확인하십시오. 80 TOPS NPU는 Ollama와 LM Studio에서 사용되지 않습니다.
+- 네, 가격이 현행 세대보다 상당히 낮다면 그렇습니다. 두 칩 모두 NPU 세대는 Ollama나 LM Studio의 성능을 바꾸지 않으므로, 구매 결정은 현행 세대와 마찬가지로 CPU/GPU 성능과 RAM에 달려 있습니다 — 할인된 구세대 기기가 RAM이 더 많다면, RAM이 적은 현행 세대 기기보다 나은 경우가 흔합니다.
+- Intel Windows PC에서 로컬 AI를 실행할 때 CUDA 대신 무엇을 쓸 수 있습니까?
+- CUDA는 NVIDIA 전용입니다. Intel 하드웨어에서는 llama.cpp가 Vulkan, SYCL, OpenVINO 백엔드를 제공하고 LM Studio는 Vulkan 런타임을 제공합니다. OpenVINO는 Intel NPU까지 사용할 수 있는 llama.cpp 백엔드입니다.
+- AI PC의 공유 메모리로 큰 로컬 모델을 돌릴 수 있습니까?
+- 내장 그래픽과 NPU는 시스템 메모리를 Windows 및 앱과 함께 쓰므로 전부를 모델에 사용할 수는 없습니다. 16 GB는 작은 모델에 적합하고, 로컬 AI에는 32 GB가 합리적인 최소치입니다. 메모리가 많으면 더 큰 모델을 올릴 수 있지만 속도는 여전히 대역폭에 좌우됩니다.
+- 모델이 NPU에서 실행되는지 어떻게 확인합니까?
+- 작업 관리자의 성능 탭에서 모델이 응답하는 동안 NPU 그래프를 확인하십시오. Windows Studio Effects도 NPU를 쓰므로 카메라 앱을 먼저 닫으십시오. CPU나 GPU만 움직이면 모델은 NPU에서 실행되는 것이 아닙니다.
+- <strong>Não compre um PC Copilot+ só porque ele tem uma NPU potente.</strong> Para LLMs locais, priorize primeiro RAM, desempenho de GPU e largura de banda de memória — a NPU é valiosa para recursos de IA do Windows como Recall e Legendas ao Vivo, mas o Ollama e o LM Studio continuam rodando os mode
+- Quais ferramentas usam a NPU?
+- O número de TOPS da NPU (até 80 no Snapdragon X2 Elite, 60 no AMD Ryzen AI 400, 50 no Intel Panther Lake) não prevê a velocidade de um chat com LLM local. Ollama e LM Studio processam na CPU ou GPU.
+- Há caminhos para a NPU, mas com ferramentas próprias: FastFlowLM ou Lemonade na AMD, llama.cpp em Intel e Snapdragon, e Microsoft Foundry Local no Windows.
+- Ollama e LM Studio rodam os modelos na CPU ou GPU; inferência na NPU exige outras ferramentas, como FastFlowLM, backends do llama.cpp ou Foundry Local
+- <strong>Um PC Copilot+ pode ter uma NPU potente e ainda assim ser uma máquina medíocre para LLM local, porque seu LLM local quase certamente roda na CPU ou GPU, não na NPU.</strong> A arquitetura Copilot+ da Microsoft usa a NPU para experiências de IA on-device suportadas — Recall, tradução de Legen
+- O Ollama não tem backend de NPU e o LM Studio não lista nenhum runtime de NPU. Para usar a NPU, você precisa de uma ferramenta feita para o chip: FastFlowLM ou Lemonade na AMD, o backend OpenVINO do llama.cpp na Intel, o backend Hexagon do llama.cpp no Snapdragon, ou o [Foundry Local](https://learn.
+- Quais ferramentas conseguem usar a NPU?
+- <strong>A NPU só é usada por software escrito para ela.</strong> Esta é a situação das ferramentas comuns segundo a própria documentação delas. A PromptQuorum não testou esses caminhos de NPU.
+- O [FastFlowLM](https://github.com/ROCm/FastFlowLM) tem instalador para Windows e exige o driver de NPU da AMD 32.0.203.311 ou mais recente; o [Lemonade](https://lemonade-server.ai/) o usa como motor de NPU. Ryzen 7000, 8000 e 200 com a NPU XDNA 1, mais antiga, não são compatíveis.
+- Sem backend de NPU; os modelos rodam na CPU ou GPU
+- Nenhum runtime de NPU listado; CPU ou GPU
+- NPU Intel (OpenVINO); Snapdragon Hexagon (compilar no Windows)
+- NPUs AMD XDNA 2 (Ryzen AI 300, 400 e Max)
+- Variantes de modelo para NPU quando houver, por exemplo no Snapdragon
+- Se você quiser usar a NPU nesses chips AMD, o caminho é o FastFlowLM ou o Lemonade, veja a tabela de ferramentas acima.
+- Um notebook pode ter os dois: se o processador atende aos requisitos Copilot+ (entre eles, uma NPU com mais de 40 TOPS), uma GPU NVIDIA dedicada não substitui os recursos do Windows movidos pela NPU. Você apenas não depende da NPU para a carga do LLM.
+- A NVIDIA também vende outro tipo de notebook com Windows: o [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs), com até 128 GB de memória compartilhada entre CPU e GPU e suporte nativo a CUDA, a partir de US$ 2.599 segundo o anúncio d
+- Há uma ressalva importante para LLM local: a compatibilidade de software com ARM. Os núcleos ARM do Snapdragon rodam modelos pequenos na CPU, e o llama.cpp também oferece um build para a GPU Adreno. O [backend Hexagon para a NPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdra
+- <strong>As NPUs da Intel já rodam modelos pequenos no llama.cpp, com limites claros.</strong> O backend OpenVINO do llama.cpp executa arquivos GGUF em CPUs, GPUs e NPUs da Intel. Segundo a [documentação do backend](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md), as versõ
+- Entre os modelos validados na NPU estão Llama 3.2 1B e 3B, Llama 3.1 8B, Qwen3 até 8B, Qwen3.5 até 9B e Gemma 3 4B; alguns poucos modelos falham. O backend é validado em Core Ultra Series 2 e Series 3 (Panther Lake, até 50 TOPS), e o Ollama e o LM Studio não usam esse caminho. Compre um PC Copilot+ 
+- Para modelos de classe 70B, prefira uma máquina com muita memória, como Apple Silicon, um notebook RTX Spark ou um desktop NVIDIA dedicado, em vez de um notebook Copilot+ comum.
+- Um limite superior aproximado da velocidade de geração é a largura de banda da memória dividida pelo tamanho do modelo: um modelo de 5 GB em uma máquina com 100 GB/s não passa de cerca de 20 tokens por segundo, e na prática fica abaixo.
+- Hoje não está disponível. O Ollama não tem backend de NPU e o pedido de suporte à NPU do Snapdragon no GitHub continuava aberto. Se você quer inferência na NPU agora, use FastFlowLM ou Lemonade (AMD), llama.cpp (Intel, Snapdragon) ou Foundry Local. Confira qualquer anúncio de aceleração por NPU no O
+- Ele roda modelos pequenos na CPU, e o llama.cpp oferece um build para a GPU Adreno. A PromptQuorum não o testou. Verifique a compatibilidade ARM de tudo que for específico de CUDA; Ollama e LM Studio não usam a NPU de 80 TOPS.
+- Sim, se o preço for significativamente mais baixo que o da geração atual. A geração de NPU de nenhum dos dois chips muda o desempenho no Ollama ou no LM Studio, então a decisão de compra se resume à capacidade de CPU/GPU e RAM, assim como na geração atual — uma máquina de geração anterior com descon
+- O que posso usar no lugar do CUDA para IA local em um PC Intel com Windows?
+- CUDA é só da NVIDIA. Em hardware Intel, o llama.cpp oferece os backends Vulkan, SYCL e OpenVINO, e o LM Studio um runtime Vulkan. O OpenVINO é o backend do llama.cpp que também alcança a NPU Intel.
+- A memória compartilhada de um PC com IA basta para um modelo local grande?
+- Os gráficos integrados e a NPU dividem a memória do sistema com o Windows e seus programas, então nem toda ela fica livre para o modelo. 16 GB servem para modelos pequenos e 32 GB são o mínimo sensato para IA local. Mais memória permite carregar modelos maiores, mas a largura de banda continua limit
+- Como saber se um modelo está rodando na NPU?
+- Abra o Gerenciador de Tarefas e observe o gráfico da NPU na aba Desempenho enquanto o modelo responde. Feche antes os aplicativos de câmera, pois os Efeitos de Estúdio do Windows também usam a NPU. Se só a CPU ou a GPU se mexem, o modelo não está na NPU.
+- <strong>不要仅仅因为 NPU 强大就购买 Copilot+ PC。</strong>运行本地 LLM 时，应优先考虑内存、GPU 性能和内存带宽——NPU 对 Recall、实时字幕等 Windows AI 功能很有价值，但 Ollama 和 LM Studio 仍然在 CPU 或 GPU 上运行模型，而非 NPU。哪款 Copilot+ PC 最适合本地 LLM 取决于你的实际需求：追求整体集成方案选 AMD Ryzen AI 机型，本地 LLM 性能本身是首要考量选 NVIDIA RTX 笔记本电脑，续航最重要则选 Snapdragon X2 Elite 机型。
+- NPU 的 TOPS 数值（Snapdragon X2 Elite 最高 80、AMD Ryzen AI 400 为 60、Intel Panther Lake 为 50）并不能预测本地 LLM 聊天速度。Ollama 和 LM Studio 在 CPU 或 GPU 上运行模型。
+- NPU 并非用不了，但需要专门工具：AMD 用 FastFlowLM 或 Lemonade，Intel 和 Snapdragon 用 llama.cpp，Windows 上还可用 Microsoft Foundry Local。
+- Ollama 和 LM Studio 在 CPU 或 GPU 上运行模型；NPU 推理需要 FastFlowLM、llama.cpp 后端或 Foundry Local 等其他工具
+- <strong>Copilot+ PC 可以拥有强大的 NPU，同时仍是一台平庸的本地 LLM 机器，因为你的本地 LLM 几乎肯定运行在 CPU 或 GPU 上，而非 NPU 上。</strong>微软的 Copilot+ 架构将 NPU 用于受支持的设备端 AI 体验——回忆 Recall、实时字幕翻译、Studio 特效，以及微软自家的设备端模型（如 Aion）——这些都是通过 ONNX Runtime 和 Windows ML 构建的。这并不意味着每个本地 LLM 应用都会自动运行在 NPU 上。
+- Ollama 没有 NPU 后端，LM Studio 也未列出任何 NPU 运行时。要使用 NPU，需要为该芯片编写的工具：AMD 用 FastFlowLM 或 Lemonade，Intel 用 llama.cpp 的 OpenVINO 后端，Snapdragon 用 llama.cpp 的 Hexagon 后端，或使用微软的 [Foundry Local](https://learn.microsoft.com/en-us/windows/ai/foundry-local/get-started)（有 NPU 版模型时会选用）。这些都是需要专门配置的独立路径，不会在执行 `ollama ru
+- <strong>只有专门为 NPU 编写的软件才会使用它。</strong>下表是常见工具根据其官方文档的现状。PromptQuorum 未测试这些 NPU 路径。
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM) 提供 Windows 安装程序，要求 AMD NPU 驱动 32.0.203.311 或更高版本；[Lemonade](https://lemonade-server.ai/) 将其用作 NPU 引擎。搭载旧款 XDNA 1 NPU 的 Ryzen 7000、8000 和 200 系列不受支持。
+- 无 NPU 后端；模型在 CPU 或 GPU 上运行
+- Intel NPU（OpenVINO）；Snapdragon Hexagon（Windows 上需自行编译）
+- AMD XDNA 2 NPU（Ryzen AI 300、400 和 Max）
+- 有对应版本时使用 NPU 模型，例如在 Snapdragon 上
+- 如果想在这些 AMD 芯片上使用 NPU，请用 FastFlowLM 或 Lemonade，见上方工具表。
+- 笔记本可以两者兼有：只要处理器满足 Copilot+ 要求（包括超过 40 TOPS 的 NPU），独立 NVIDIA GPU 并不会取代由 NPU 驱动的 Windows 功能。只是 LLM 负载不依赖 NPU。
+- NVIDIA 还提供另一类 Windows 笔记本：[RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs)，最高 128 GB 的 CPU 与 GPU 共享内存并原生支持 CUDA，据 NVIDIA 2026 年 10 月 16 日的美国公告，起价 $2,599。该公告并未称其为 Copilot+ PC。它采用 Arm 处理器，请先确认软件兼容性。PromptQuorum 未测试过。
+- 本地 LLM 有一个重要限制：ARM 软件兼容性。Snapdragon 的 ARM 核心可以在 CPU 上运行小模型，llama.cpp 还提供面向 Adreno GPU 的版本。其 [Hexagon NPU 后端](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/windows.md)在 Windows 上需要从源码编译并启用测试签名。如果你的工作流依赖特定 x86 应用或 CUDA 软件包，购买前请确认兼容性。
+- <strong>Intel NPU 现在已能在 llama.cpp 中运行小模型，但限制明显。</strong>llama.cpp 的 OpenVINO 后端可在 Intel 的 CPU、GPU 和 NPU 上运行 GGUF 文件。根据[后端文档](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md)，llama.cpp 的发布版本包含适用于 Ubuntu 和 Windows 的预编译 OpenVINO 版本；Intel NPU 驱动需单独安装，NPU 使用较小的上下文窗口（示例使用 `-c 51
+- 已在 NPU 上验证的模型包括 Llama 3.2 1B 和 3B、Llama 3.1 8B、最高 8B 的 Qwen3、最高 9B 的 Qwen3.5 以及 Gemma 3 4B；少数模型会失败。该后端在 Core Ultra Series 2 和 Series 3（Panther Lake，最高 50 TOPS）上验证过，Ollama 和 LM Studio 不使用这条路径。购买 Intel Copilot+ PC 应看重 CPU、GPU、内存和价格，NPU 聊天只当作可尝试的附加功能。PromptQuorum 未测试过。
+- 对于 70B 级别的模型，应选择大内存设备，如 Apple Silicon、RTX Spark 笔记本或专用 NVIDIA 台式机，而不是普通 Copilot+ 笔记本。
+- 生成速度的粗略上限是内存带宽除以模型大小：在 100 GB/s 的机器上运行 5 GB 模型，最多约每秒 20 个 token，实际会更低。
+- 目前还不能。Ollama 没有 NPU 后端，GitHub 上的 Snapdragon NPU 支持请求仍未关闭。现在想用 NPU 推理，请使用 FastFlowLM 或 Lemonade（AMD）、llama.cpp（Intel、Snapdragon）或 Foundry Local。任何关于 Ollama NPU 加速的说法，都应以其发布说明为准。
+- 它可以在 CPU 上运行小模型，llama.cpp 还提供 Adreno GPU 版本。PromptQuorum 未测试过。依赖 CUDA 的内容请先确认 ARM 兼容性；Ollama 和 LM Studio 不会使用那颗 80 TOPS 的 NPU。
+- 值得，前提是价格明显低于现行一代。这两款芯片的 NPU 代际都不会改变 Ollama 或 LM Studio 中的性能，因此购买决策同样归结为 CPU/GPU 性能和内存，与现行一代一样——一台打折的上一代机型如果内存更大，往往会优于内存较小的现行一代机型。
+- 在 Intel Windows 电脑上运行本地 AI，可以用什么替代 CUDA？
+- CUDA 仅限 NVIDIA。在 Intel 硬件上，llama.cpp 提供 Vulkan、SYCL 和 OpenVINO 后端，LM Studio 提供 Vulkan 运行时。OpenVINO 是 llama.cpp 中还能调用 Intel NPU 的后端。
+- 核显和 NPU 与 Windows 及应用共享系统内存，因此并非全部可供模型使用。16 GB 适合小模型，32 GB 是本地 AI 较合理的最低配置。内存越大能加载的模型越大，但回答速度仍受内存带宽限制。
+- 打开任务管理器，在“性能”页观察模型回答时的 NPU 曲线。请先关闭摄像头应用，因为 Windows Studio 特效也会使用 NPU。如果只有 CPU 或 GPU 有变化，模型就没有在 NPU 上运行。
+
+## 2026-12-13 (vs origin/main)
+- <strong>Don\'t buy a Copilot+ PC just because it has a powerful NPU.</strong> For local LLMs, prioritize RAM, GPU performance, and memory bandwidth first — the NPU is valuable for Windows AI features like Recall and Live Captions, but Ollama and LM Studio still run models on the CPU or GPU, not the 
+- Which tools can use the NPU?
+- The NPU TOPS number (up to 80 for Snapdragon X2 Elite, 60 for AMD Ryzen AI 400, 50 for Intel Panther Lake) does not predict local-LLM chat speed. Ollama and LM Studio run models on the CPU or GPU.
+- NPU routes exist, but they are separate tools: FastFlowLM or Lemonade on AMD, llama.cpp on Intel and Snapdragon, and Microsoft Foundry Local on Windows.
+- Ollama and LM Studio run models on the CPU or GPU; NPU inference needs other tools such as FastFlowLM, llama.cpp backends or Foundry Local
+- Best battery life: Snapdragon X2 Elite (80 TOPS NPU) — check ARM software compatibility first (our judgement, not a test result)
+- These picks are our editorial judgement based on vendor specifications and documentation, not on tests of these laptops.
+- <strong>A Copilot+ PC can have a powerful NPU and still be a mediocre local-LLM machine, because your local LLM is almost certainly running on the CPU or GPU, not the NPU.</strong> Microsoft's Copilot+ architecture uses the NPU for supported on-device AI experiences — Recall, Live Captions translati
+- Ollama has no NPU backend, and LM Studio lists no NPU runtime. To use the NPU you need a tool built for that chip: FastFlowLM or Lemonade on AMD, llama.cpp\'s OpenVINO backend on Intel, llama.cpp\'s Hexagon backend on Snapdragon, or Microsoft\'s [Foundry Local](https://learn.microsoft.com/en-us/wind
+- Which Tools Can Use the NPU?
+- <strong>The NPU is used only by software written for it.</strong> This is the state of the common tools according to their own documentation. PromptQuorum has not tested these NPU routes.
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM) ships a Windows installer and needs at least version 32.0.203.311 of the AMD NPU driver; [Lemonade](https://lemonade-server.ai/) uses it as its NPU engine. Ryzen 7000, 8000 and 200 chips with the older XDNA 1 NPU are not supported.
+- No NPU backend; models run on the CPU or GPU
+- No NPU runtime listed; CPU or GPU
+- Intel NPU (OpenVINO); Snapdragon Hexagon (build it yourself on Windows)
+- AMD XDNA 2 NPUs (Ryzen AI 300, 400 and Max)
+- NPU model variants where available, for example on Snapdragon
+- For a Windows laptop without a discrete GPU, AMD's Ryzen AI systems are our current pick. The Ryzen AI 400 series (\"Gorgon Point\"), AMD's current generation, pairs Zen 5 CPU cores with a 60 TOPS XDNA 2 NPU and RDNA 3.5 integrated graphics — the prior Ryzen AI 300 series (50-55 TOPS) is still widel
+- If you do want to use the NPU on these AMD chips, the route is FastFlowLM or Lemonade, covered in the tool table above.
+- A laptop can have both: if its processor meets the Copilot+ requirements (an NPU with more than 40 TOPS, among others), a discrete NVIDIA GPU does not replace the NPU-powered Windows features. You simply do not rely on the NPU for the LLM workload.
+- NVIDIA also sells a different kind of Windows laptop: [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs), with up to 128 GB of memory shared by CPU and GPU and native CUDA support, starting at $2,599 in NVIDIA\'s US announcement of 16
+- There is an important local-LLM caveat: ARM software compatibility. Snapdragon\'s ARM cores can run small models on the CPU, and llama.cpp also offers an Adreno GPU build. Its [Hexagon NPU backend](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/windows.md) has to be built 
+- <strong>Intel NPUs can run small models in llama.cpp today, with clear limits.</strong> llama.cpp\'s OpenVINO backend executes GGUF models on Intel processors, graphics chips and NPUs. The [backend documentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md) says llama.
+- The documentation marks these as working on the NPU: Qwen3 and Qwen3.5 up to 8B and 9B, Gemma 3 4B, and the small Llama 3.2 and 8B Llama 3.1 models. A few models fail. The backend is validated on Core Ultra Series 2 and Series 3 (Panther Lake, up to 50 TOPS), and Ollama and LM Studio do not use this
+- For 70B-class models, move toward a high-memory machine such as Apple Silicon, an RTX Spark laptop or a dedicated NVIDIA desktop system instead of a typical Copilot+ laptop.
+- A rough upper limit for generation speed is memory bandwidth divided by model size: a 5 GB model on a machine with 100 GB/s cannot exceed about 20 tokens per second, and real speed is lower.
+- It is not available today. Ollama has no NPU backend, and the request for Snapdragon NPU support on its GitHub page was still open. If you want NPU inference now, use FastFlowLM or Lemonade (AMD), llama.cpp (Intel, Snapdragon) or Foundry Local. Verify any claim of NPU acceleration in Ollama against 
+- It can run small models on the CPU, and llama.cpp offers an Adreno GPU build. PromptQuorum has not tested it. Check ARM software compatibility for anything CUDA-specific, and note that the 80 TOPS NPU is not used by Ollama or LM Studio.
+- Yes, if the price is meaningfully lower than the current generation. Neither chip's NPU generation changes performance in Ollama or LM Studio, so the buying decision comes down to CPU/GPU capability and RAM, same as with the current generation — a discounted prior-gen machine with more RAM often bea
+- Yes. llama.cpp\'s OpenVINO backend runs GGUF models on Intel NPUs: use a llama.cpp release with OpenVINO, install the Intel NPU driver and set `GGML_OPENVINO_DEVICE=NPU`. Keep the context small. If the NPU is unavailable, it stops with an error instead of falling back to the CPU. Expect small models
+- What can I use instead of CUDA for local AI on an Intel Windows PC?
+- CUDA is NVIDIA only. On Intel hardware, llama.cpp offers Vulkan, SYCL and OpenVINO backends, and LM Studio offers a Vulkan runtime. OpenVINO is the llama.cpp backend that can also reach the Intel NPU.
+- Is shared memory on an AI PC enough for a large local model?
+- Integrated graphics and the NPU share system memory with Windows and your apps, so not all of it is free for a model. 16 GB suits small models and 32 GB is the sensible minimum for local AI. More memory lets a larger model load, but memory bandwidth still limits how fast it answers.
+- How can I check whether a model is running on the NPU?
+- Open Task Manager and watch the NPU graph on the Performance tab while the model answers. Close camera apps first, because Windows Studio Effects also use the NPU. If only the CPU or GPU graph moves, the model is not on the NPU.
+- <strong>لا تشترِ جهاز Copilot+ PC لمجرد أنه يمتلك NPU قويًا.</strong> لتشغيل LLM محلي، امنح الأولوية للذاكرة وأداء GPU وعرض النطاق الترددي للذاكرة أولًا — NPU مفيد لميزات Windows AI مثل Recall والترجمة الحية للتسميات، لكن Ollama وLM Studio لا يزالان يشغّلان النماذج على CPU أو GPU وليس NPU. أفضل جهاز
+- رقم TOPS للـ NPU (حتى 80 في Snapdragon X2 Elite و60 في AMD Ryzen AI 400 و50 في Intel Panther Lake) لا يتنبأ بسرعة دردشة LLM المحلي. يشغّل Ollama وLM Studio النماذج على CPU أو GPU.
+- توجد طرق لاستخدام NPU لكنها تحتاج أدوات خاصة: FastFlowLM أو Lemonade مع AMD، وllama.cpp مع Intel وSnapdragon، وMicrosoft Foundry Local على Windows.
+- يشغّل Ollama وLM Studio النماذج على CPU أو GPU؛ ويتطلب الاستدلال على NPU أدوات أخرى مثل FastFlowLM أو واجهات llama.cpp أو Foundry Local
+- الأفضل لعمر البطارية: Snapdragon X2 Elite (NPU بقوة 80 TOPS) — تحقق من توافق برمجيات ARM أولًا (تقديرنا، وليست نتيجة اختبار)
+- هذه الترشيحات رأي تحريري لنا مبني على مواصفات ووثائق الشركات المصنّعة، لا على اختبارات لهذه الأجهزة.
+- <strong>يمكن لجهاز Copilot+ PC أن يمتلك NPU قويًا ويظل جهازًا متوسطًا لتشغيل LLM محلي، لأن نموذجك المحلي يعمل على الأرجح على CPU أو GPU، وليس NPU.</strong> تستخدم منصة Copilot+ من Microsoft وحدة NPU لتجارب ذكاء اصطناعي مدعومة على الجهاز — Recall والترجمة الحية للتسميات وتأثيرات Studio ونماذج Microso
+- لا يملك Ollama واجهة NPU، ولا يعرض LM Studio أي بيئة تشغيل NPU. لاستخدام NPU تحتاج إلى أداة مبنية لتلك الشريحة: FastFlowLM أو Lemonade مع AMD، وواجهة OpenVINO في llama.cpp مع Intel، وواجهة Hexagon في llama.cpp مع Snapdragon، أو [Foundry Local](https://learn.microsoft.com/en-us/windows/ai/foundry-loc
+- ما الأدوات التي يمكنها استخدام NPU؟
+- <strong>لا يستخدم NPU إلا البرنامج المكتوب لأجله.</strong> هذه حالة الأدوات الشائعة بحسب وثائقها الرسمية. لم تختبر PromptQuorum مسارات NPU هذه.
+- يوفر [FastFlowLM](https://github.com/ROCm/FastFlowLM) مثبّتًا لنظام Windows ويتطلب تعريف NPU من AMD بإصدار 32.0.203.311 أو أحدث؛ ويستخدمه [Lemonade](https://lemonade-server.ai/) محركًا لـ NPU. معالجات Ryzen 7000 و8000 و200 ذات XDNA 1 الأقدم غير مدعومة.
+- لا توجد واجهة NPU؛ تعمل النماذج على CPU أو GPU
+- لا توجد بيئة تشغيل NPU معروضة؛ CPU أو GPU
+- Intel NPU (OpenVINO)؛ وSnapdragon Hexagon (تبنيها بنفسك على Windows)
+- وحدات AMD XDNA 2 NPU (Ryzen AI 300 و400 وMax)
+- نسخ NPU من النماذج عند توفرها، مثلًا على Snapdragon
+- بالنسبة لجهاز Windows بدون وحدة رسومات منفصلة، تُعد أنظمة AMD Ryzen AI خيارنا الحالي. تجمع سلسلة Ryzen AI 400 ("Gorgon Point")، الجيل الحالي من AMD، بين أنوية معالج Zen 5 وNPU بقوة 60 TOPS من طراز XDNA 2 ورسومات مدمجة RDNA 3.5 — لا تزال سلسلة Ryzen AI 300 السابقة (50-55 TOPS) تُباع على نطاق واسع وغا
+- إذا أردت استخدام NPU في شرائح AMD هذه فالطريق هو FastFlowLM أو Lemonade، كما في جدول الأدوات أعلاه.
+- يمكن أن يجمع الجهاز بين الأمرين: إذا استوفى معالجه متطلبات Copilot+ (ومنها NPU بأكثر من 40 TOPS) فإن GPU NVIDIA المنفصلة لا تلغي ميزات Windows المعتمدة على NPU. أنت فقط لا تعتمد على NPU في عمل LLM.
+- تبيع NVIDIA أيضًا نوعًا آخر من أجهزة Windows المحمولة: [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) بذاكرة تصل إلى 128 GB مشتركة بين CPU وGPU ودعم أصلي لـ CUDA، بسعر يبدأ من $2,599 بحسب إعلان NVIDIA في الولايات المتحدة بتاريخ 16
+- هناك تحفظ مهم للـ LLM المحلي: توافق البرمجيات مع ARM. تستطيع أنوية ARM في Snapdragon تشغيل النماذج الصغيرة على CPU، ويقدم llama.cpp أيضًا إصدارًا لـ GPU من Adreno. أما [واجهة Hexagon لـ NPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/windows.md) فيجب بناؤها من المصدر ع
+- <strong>تستطيع وحدات Intel NPU تشغيل نماذج صغيرة في llama.cpp اليوم، مع حدود واضحة.</strong> تشغّل واجهة OpenVINO في llama.cpp ملفات GGUF على CPU وGPU وNPU من Intel. بحسب [وثائق الواجهة](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md)، تتضمن إصدارات llama.cpp نسخ OpenVINO
+- تشمل النماذج المتحقق منها على NPU: Llama 3.2 1B و3B وLlama 3.1 8B وQwen3 حتى 8B وQwen3.5 حتى 9B وGemma 3 4B؛ وتفشل نماذج قليلة. جرى التحقق من الواجهة على Core Ultra Series 2 وSeries 3 (Panther Lake، حتى 50 TOPS)، ولا يستخدم Ollama وLM Studio هذا المسار. اشترِ جهاز Intel Copilot+ PC من أجل CPU وGPU و
+- لنماذج فئة 70B، اتجه إلى أجهزة كبيرة الذاكرة مثل Apple Silicon أو جهاز RTX Spark محمول أو حاسوب NVIDIA مكتبي مخصص بدلًا من جهاز Copilot+ محمول عادي.
+- الحد الأعلى التقريبي لسرعة التوليد هو عرض نطاق الذاكرة مقسومًا على حجم النموذج: نموذج بحجم 5 GB على جهاز بسرعة 100 GB/s لا يتجاوز نحو 20 توكن في الثانية، والسرعة الفعلية أقل.
+- غير متاح اليوم. لا يملك Ollama واجهة NPU، وكان طلب دعم Snapdragon NPU على GitHub لا يزال مفتوحًا. إذا أردت الاستدلال على NPU الآن فاستخدم FastFlowLM أو Lemonade (مع AMD) أو llama.cpp (مع Intel وSnapdragon) أو Foundry Local. تحقق من أي ادعاء بتسريع NPU في Ollama من ملاحظات إصداره.
+- يستطيع تشغيل نماذج صغيرة على CPU، ويقدم llama.cpp إصدارًا لـ GPU من Adreno. لم تختبره PromptQuorum. تحقق من توافق ARM لكل ما يعتمد على CUDA، ولا يستخدم Ollama وLM Studio وحدة NPU بقوة 80 TOPS.
+- نعم، إذا كان السعر أقل بشكل ملموس من الجيل الحالي. لا يغيّر جيل NPU في أي من الشريحتين الأداء في Ollama أو LM Studio، لذا يعتمد قرار الشراء على قدرة CPU/GPU والذاكرة، تمامًا كما هو الحال مع الجيل الحالي — غالبًا ما يتفوق جهاز من الجيل السابق بسعر مخفض وذاكرة أكبر على جهاز من الجيل الحالي بذاكرة أقل.
+- نعم. تشغّل واجهة OpenVINO في llama.cpp نماذج GGUF على Intel NPU: استخدم إصدار llama.cpp المزود بـ OpenVINO، وثبّت تعريف Intel NPU، واضبط `GGML_OPENVINO_DEVICE=NPU`. اجعل السياق صغيرًا. إذا لم تتوفر NPU يتوقف بخطأ بدلًا من الانتقال إلى CPU. توقّع نماذج صغيرة لا فئة 70B.
+- ما البديل عن CUDA لتشغيل الذكاء الاصطناعي المحلي على حاسوب Intel بنظام Windows؟
+- CUDA خاصة بـ NVIDIA. على عتاد Intel يقدم llama.cpp واجهات Vulkan وSYCL وOpenVINO، ويقدم LM Studio بيئة تشغيل Vulkan. وOpenVINO هي واجهة llama.cpp التي تصل أيضًا إلى Intel NPU.
+- هل تكفي الذاكرة المشتركة في حاسوب الذكاء الاصطناعي لنموذج محلي كبير؟
+- تتشارك الرسوميات المدمجة وNPU ذاكرة النظام مع Windows وتطبيقاتك، لذا لا تكون كلها متاحة للنموذج. تناسب 16 GB النماذج الصغيرة، و32 GB هي الحد الأدنى المعقول للذكاء الاصطناعي المحلي. الذاكرة الأكبر تسمح بتحميل نموذج أكبر، لكن عرض النطاق يظل يحد السرعة.
+- كيف أتأكد من أن النموذج يعمل على NPU؟
+- افتح مدير المهام وراقب رسم NPU في تبويب الأداء أثناء رد النموذج. أغلق تطبيقات الكاميرا أولًا لأن Windows Studio Effects تستخدم NPU أيضًا. إذا تحرك رسم CPU أو GPU فقط فالنموذج لا يعمل على NPU.
+- <strong>Kaufen Sie einen Copilot+-PC nicht nur, weil er eine starke NPU hat.</strong> Für lokale LLMs zählen RAM, GPU-Leistung und Speicherbandbreite zuerst — die NPU ist wertvoll für Windows-KI-Funktionen wie Recall und Live Captions, aber Ollama und LM Studio führen Modelle weiterhin auf CPU oder 
+- Welche Werkzeuge nutzen die NPU?
+- Die NPU-TOPS-Zahl (bis zu 80 bei Snapdragon X2 Elite, 60 bei AMD Ryzen AI 400, 50 bei Intel Panther Lake) sagt nichts über das Tempo eines lokalen LLM-Chats aus. Ollama und LM Studio rechnen auf CPU oder GPU.
+- Wege zur NPU gibt es, aber über eigene Werkzeuge: FastFlowLM oder Lemonade bei AMD, llama.cpp bei Intel und Snapdragon sowie Microsoft Foundry Local unter Windows.
+- Ollama und LM Studio führen Modelle auf CPU oder GPU aus; für NPU-Inferenz braucht es andere Werkzeuge wie FastFlowLM, llama.cpp-Backends oder Foundry Local
+- Beste Akkulaufzeit: Snapdragon X2 Elite (80-TOPS-NPU) — ARM-Softwarekompatibilität vorher prüfen (unsere Einschätzung, kein Testergebnis)
+- Diese Empfehlungen sind unsere redaktionelle Einschätzung auf Basis von Herstellerangaben und Dokumentation, nicht von Tests dieser Laptops.
+- <strong>Ein Copilot+-PC kann eine starke NPU haben und trotzdem eine mittelmäßige lokale LLM-Maschine sein, weil Ihr lokales LLM mit ziemlicher Sicherheit auf der CPU oder GPU läuft, nicht auf der NPU.</strong> Microsofts Copilot+-Architektur nutzt die NPU für unterstützte On-Device-KI-Erfahrungen —
+- Ollama hat kein NPU-Backend, und LM Studio führt keine NPU-Laufzeit auf. Für die NPU brauchen Sie ein Werkzeug, das für den jeweiligen Chip gebaut ist: FastFlowLM oder Lemonade bei AMD, das OpenVINO-Backend von llama.cpp bei Intel, das Hexagon-Backend von llama.cpp bei Snapdragon oder Microsofts [Fo
+- Welche Werkzeuge können die NPU nutzen?
+- <strong>Die NPU wird nur von Software genutzt, die für sie geschrieben ist.</strong> Das ist der Stand der gängigen Werkzeuge laut deren eigener Dokumentation. PromptQuorum hat diese NPU-Wege nicht getestet.
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM) bietet ein Windows-Installationsprogramm und verlangt den AMD-NPU-Treiber 32.0.203.311 oder neuer; [Lemonade](https://lemonade-server.ai/) nutzt es als NPU-Engine. Ryzen 7000, 8000 und 200 mit der älteren XDNA-1-NPU werden nicht unterstützt.
+- Kein NPU-Backend; Modelle laufen auf CPU oder GPU
+- Keine NPU-Laufzeit aufgeführt; CPU oder GPU
+- Intel-NPU (OpenVINO); Snapdragon Hexagon (unter Windows selbst bauen)
+- AMD-XDNA-2-NPUs (Ryzen AI 300, 400 und Max)
+- NPU-Modellvarianten, sofern vorhanden, etwa auf Snapdragon
+- Für einen Windows-Laptop ohne diskrete GPU sind AMDs Ryzen-AI-Systeme aktuell unsere Wahl. Die Ryzen-AI-400er-Serie („Gorgon Point"), AMDs aktuelle Generation, kombiniert Zen-5-CPU-Kerne mit einer 60-TOPS-XDNA-2-NPU und RDNA-3.5-Grafik — die vorherige Ryzen-AI-300er-Serie (50–55 TOPS) wird weiterhin
+- Wenn Sie auf diesen AMD-Chips die NPU doch nutzen möchten, führt der Weg über FastFlowLM oder Lemonade, siehe die Werkzeugtabelle oben.
+- Ein Laptop kann beides haben: Erfüllt sein Prozessor die Copilot+-Anforderungen (unter anderem eine NPU mit mehr als 40 TOPS), ersetzt eine diskrete NVIDIA-GPU die NPU-gestützten Windows-Funktionen nicht. Sie verlassen sich nur für die LLM-Last nicht auf die NPU.
+- NVIDIA bietet außerdem eine andere Art von Windows-Laptop an: [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs) mit bis zu 128 GB gemeinsamem Speicher für CPU und GPU und nativer CUDA-Unterstützung, laut NVIDIAs US-Ankündigung vom 16
+- Es gibt einen wichtigen Vorbehalt für lokale LLMs: die ARM-Softwarekompatibilität. Snapdragons ARM-Kerne können kleine Modelle auf der CPU ausführen, und llama.cpp bietet zusätzlich einen Build für die Adreno-GPU. Das [Hexagon-NPU-Backend](https://github.com/ggml-org/llama.cpp/blob/master/docs/backe
+- <strong>Intel-NPUs können in llama.cpp heute kleine Modelle ausführen, mit klaren Grenzen.</strong> Das OpenVINO-Backend von llama.cpp führt GGUF-Dateien auf Intel-CPUs, -GPUs und -NPUs aus. Laut [Backend-Dokumentation](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md) enth
+- Zu den auf der NPU validierten Modellen gehören Llama 3.2 1B und 3B, Llama 3.1 8B, Qwen3 bis 8B, Qwen3.5 bis 9B und Gemma 3 4B; einige wenige Modelle scheitern. Das Backend ist auf Core Ultra Series 2 und Series 3 (Panther Lake, bis zu 50 TOPS) validiert, Ollama und LM Studio nutzen diesen Pfad nich
+- Für Modelle der 70B-Klasse eignen sich eher Geräte mit viel Speicher wie Apple Silicon, ein RTX-Spark-Laptop oder ein dedizierter NVIDIA-Desktop-Rechner als ein typischer Copilot+-Laptop.
+- Eine grobe Obergrenze für das Ausgabetempo ist Speicherbandbreite geteilt durch Modellgröße: Ein 5-GB-Modell auf einem Gerät mit 100 GB/s kommt höchstens auf etwa 20 Token pro Sekunde, real liegt es darunter.
+- Derzeit nicht. Ollama hat kein NPU-Backend, und die Anfrage nach Snapdragon-NPU-Unterstützung auf GitHub war noch offen. Wenn Sie NPU-Inferenz jetzt wollen, nutzen Sie FastFlowLM oder Lemonade (AMD), llama.cpp (Intel, Snapdragon) oder Foundry Local. Prüfen Sie Behauptungen zur NPU-Beschleunigung in 
+- Er kann kleine Modelle auf der CPU ausführen, und llama.cpp bietet einen Build für die Adreno-GPU. PromptQuorum hat ihn nicht getestet. Prüfen Sie bei allem CUDA-Spezifischen die ARM-Softwarekompatibilität; die 80-TOPS-NPU nutzen Ollama und LM Studio nicht.
+- Ja, wenn der Preis spürbar niedriger ist als bei der aktuellen Generation. Die NPU-Generation ändert bei keinem der beiden Chips die Leistung in Ollama oder LM Studio, daher hängt die Kaufentscheidung wie bei der aktuellen Generation von CPU-/GPU-Fähigkeit und RAM ab — ein reduziertes Gerät der Vorg
+- Ja. Das OpenVINO-Backend von llama.cpp führt GGUF-Modelle auf Intel-NPUs aus: Nehmen Sie ein llama.cpp-Release mit OpenVINO, installieren Sie den Intel-NPU-Treiber und setzen Sie `GGML_OPENVINO_DEVICE=NPU`. Halten Sie den Kontext klein. Ist die NPU nicht verfügbar, bricht es mit einem Fehler ab, sta
+- Was kann ich auf einem Intel-Windows-PC statt CUDA für lokale KI nutzen?
+- CUDA gibt es nur für NVIDIA. Für Intel-Hardware bietet llama.cpp die Backends Vulkan, SYCL und OpenVINO, LM Studio eine Vulkan-Laufzeit. OpenVINO ist das llama.cpp-Backend, das auch die Intel-NPU erreicht.
+- Reicht der gemeinsame Speicher eines AI-PCs für ein großes lokales Modell?
+- Integrierte Grafik und NPU teilen sich den Arbeitsspeicher mit Windows und Ihren Programmen, er steht also nicht vollständig für das Modell bereit. 16 GB genügen für kleine Modelle, 32 GB sind das sinnvolle Minimum für lokale KI. Mehr Speicher lässt größere Modelle laden, das Tempo begrenzt weiterhi
+- Wie erkenne ich, ob ein Modell auf der NPU läuft?
+- Öffnen Sie den Task-Manager und beobachten Sie auf der Registerkarte Leistung das NPU-Diagramm, während das Modell antwortet. Schließen Sie vorher Kamera-Apps, denn auch Windows Studio Effects nutzen die NPU. Bewegt sich nur das CPU- oder GPU-Diagramm, läuft das Modell nicht auf der NPU.
+- <strong>No compres una Copilot+ PC solo porque tenga una NPU potente.</strong> Para LLMs locales, prioriza primero la RAM, el rendimiento de GPU y el ancho de banda de memoria — la NPU es valiosa para funciones de IA de Windows como Recall y Live Captions, pero Ollama y LM Studio siguen ejecutando l
+- ¿Qué herramientas usan la NPU?
+- La cifra de TOPS de la NPU (hasta 80 en Snapdragon X2 Elite, 60 en AMD Ryzen AI 400, 50 en Intel Panther Lake) no predice la velocidad de un chat con LLM local. Ollama y LM Studio calculan en la CPU o la GPU.
+- Hay vías para usar la NPU, pero con herramientas propias: FastFlowLM o Lemonade en AMD, llama.cpp en Intel y Snapdragon, y Microsoft Foundry Local en Windows.
+- Ollama y LM Studio ejecutan los modelos en CPU o GPU; la inferencia en NPU requiere otras herramientas como FastFlowLM, backends de llama.cpp o Foundry Local
+- Mejor duración de batería: Snapdragon X2 Elite (NPU de 80 TOPS) — verifica antes la compatibilidad de software ARM (nuestro criterio, no un resultado de prueba)
+- Estas recomendaciones son nuestro criterio editorial basado en especificaciones y documentación de los fabricantes, no en pruebas de estos portátiles.
+- <strong>Una Copilot+ PC puede tener una NPU potente y aun así ser una máquina mediocre para LLM local, porque tu LLM local casi con toda seguridad corre en la CPU o la GPU, no en la NPU.</strong> La arquitectura Copilot+ de Microsoft usa la NPU para experiencias de IA en el dispositivo compatibles —
+- Ollama no tiene backend de NPU y LM Studio no incluye ningún runtime de NPU. Para usar la NPU necesitas una herramienta creada para ese chip: FastFlowLM o Lemonade en AMD, el backend OpenVINO de llama.cpp en Intel, el backend Hexagon de llama.cpp en Snapdragon, o [Foundry Local](https://learn.micros
+- ¿Qué herramientas pueden usar la NPU?
+- <strong>La NPU solo la usa el software escrito para ella.</strong> Este es el estado de las herramientas habituales según su propia documentación. PromptQuorum no ha probado estas vías de NPU.
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM) ofrece un instalador para Windows y requiere el controlador de NPU de AMD 32.0.203.311 o posterior; [Lemonade](https://lemonade-server.ai/) lo usa como motor de NPU. Los Ryzen 7000, 8000 y 200 con la antigua NPU XDNA 1 no son compatibles.
+- Sin backend de NPU; los modelos corren en CPU o GPU
+- No figura ningún runtime de NPU; CPU o GPU
+- NPU de Intel (OpenVINO); Snapdragon Hexagon (se compila en Windows)
+- NPU AMD XDNA 2 (Ryzen AI 300, 400 y Max)
+- Variantes de modelo para NPU si existen, por ejemplo en Snapdragon
+- Para un portátil Windows sin GPU discreta, los sistemas AMD Ryzen AI son actualmente nuestra elección. La serie Ryzen AI 400 ("Gorgon Point"), la generación actual de AMD, combina núcleos de CPU Zen 5 con una NPU XDNA 2 de 60 TOPS y gráficos integrados RDNA 3.5 — la serie Ryzen AI 300 anterior (50-5
+- Si quieres usar la NPU en estos chips AMD, la vía es FastFlowLM o Lemonade, como muestra la tabla de herramientas anterior.
+- Un portátil puede tener ambas cosas: si su procesador cumple los requisitos de Copilot+ (entre otros, una NPU de más de 40 TOPS), una GPU NVIDIA dedicada no sustituye las funciones de Windows impulsadas por la NPU. Simplemente no dependes de la NPU para la carga del LLM.
+- NVIDIA vende además otro tipo de portátil con Windows: [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs), con hasta 128 GB de memoria compartida entre CPU y GPU y soporte nativo de CUDA, desde 2599 USD según el anuncio de NVIDIA en E
+- Hay una salvedad importante para el LLM local: la compatibilidad del software con ARM. Los núcleos ARM de Snapdragon pueden ejecutar modelos pequeños en la CPU, y llama.cpp ofrece además una compilación para la GPU Adreno. Su [backend Hexagon para la NPU](https://github.com/ggml-org/llama.cpp/blob/m
+- <strong>Las NPU de Intel ya pueden ejecutar modelos pequeños en llama.cpp, con límites claros.</strong> El backend OpenVINO de llama.cpp ejecuta archivos GGUF en CPU, GPU y NPU de Intel. Según la [documentación del backend](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md),
+- Entre los modelos validados en la NPU están Llama 3.2 1B y 3B, Llama 3.1 8B, Qwen3 hasta 8B, Qwen3.5 hasta 9B y Gemma 3 4B; unos pocos modelos fallan. El backend está validado en Core Ultra Series 2 y Series 3 (Panther Lake, hasta 50 TOPS), y Ollama y LM Studio no usan esta vía. Compra una Copilot+ 
+- Para modelos de clase 70B, opta por equipos con mucha memoria, como Apple Silicon, un portátil RTX Spark o un sobremesa NVIDIA dedicado, en lugar de un portátil Copilot+ típico.
+- Un límite superior aproximado de la velocidad de generación es el ancho de banda de memoria dividido por el tamaño del modelo: un modelo de 5 GB en un equipo con 100 GB/s no pasa de unos 20 tokens por segundo, y en la práctica es menos.
+- Hoy no está disponible. Ollama no tiene backend de NPU y la petición de soporte para la NPU de Snapdragon en GitHub seguía abierta. Si quieres inferencia en NPU ahora, usa FastFlowLM o Lemonade (AMD), llama.cpp (Intel, Snapdragon) o Foundry Local. Verifica cualquier anuncio de aceleración por NPU en
+- Puede ejecutar modelos pequeños en la CPU, y llama.cpp ofrece una compilación para la GPU Adreno. PromptQuorum no lo ha probado. Comprueba la compatibilidad ARM de todo lo específico de CUDA; Ollama y LM Studio no usan la NPU de 80 TOPS.
+- Sí, si el precio es notablemente más bajo que el de la generación actual. La generación de NPU de ninguno de los dos chips cambia el rendimiento en Ollama o LM Studio, así que la decisión de compra se reduce a la capacidad de CPU/GPU y la RAM, igual que con la generación actual — un equipo de genera
+- Sí. El backend OpenVINO de llama.cpp ejecuta modelos GGUF en las NPU de Intel: usa una versión de llama.cpp con OpenVINO, instala el controlador de la NPU de Intel y define `GGML_OPENVINO_DEVICE=NPU`. Mantén el contexto pequeño. Si la NPU no está disponible, se detiene con un error en lugar de pasar
+- ¿Qué puedo usar en lugar de CUDA para IA local en un PC Intel con Windows?
+- CUDA es solo de NVIDIA. En hardware Intel, llama.cpp ofrece los backends Vulkan, SYCL y OpenVINO, y LM Studio un runtime Vulkan. OpenVINO es el backend de llama.cpp que además llega a la NPU de Intel.
+- ¿Basta la memoria compartida de un PC con IA para un modelo local grande?
+- Los gráficos integrados y la NPU comparten la memoria del sistema con Windows y tus programas, así que no toda queda libre para el modelo. 16 GB sirven para modelos pequeños y 32 GB son el mínimo sensato para IA local. Más memoria permite cargar modelos mayores, pero el ancho de banda sigue limitand
+- ¿Cómo sé si un modelo se está ejecutando en la NPU?
+- Abre el Administrador de tareas y observa la gráfica de la NPU en la pestaña Rendimiento mientras responde el modelo. Cierra antes las aplicaciones de cámara, porque Windows Studio Effects también usa la NPU. Si solo se mueve la CPU o la GPU, el modelo no está en la NPU.
+- <strong>N\'achetez pas un PC Copilot+ uniquement parce qu\'il a un NPU puissant.</strong> Pour les LLM locaux, priorisez d\'abord la RAM, la performance GPU et la bande passante mémoire — le NPU est précieux pour les fonctionnalités IA de Windows comme Recall et les sous-titres en direct, mais Ollam
+- Quels outils utilisent le NPU ?
+- Le chiffre TOPS du NPU (jusqu’à 80 pour Snapdragon X2 Elite, 60 pour AMD Ryzen AI 400, 50 pour Intel Panther Lake) ne prédit pas la vitesse d’un chat LLM local. Ollama et LM Studio calculent sur le CPU ou le GPU.
+- Des voies vers le NPU existent, via des outils dédiés : FastFlowLM ou Lemonade chez AMD, llama.cpp chez Intel et Snapdragon, et Microsoft Foundry Local sous Windows.
+- Ollama et LM Studio exécutent les modèles sur CPU ou GPU ; l’inférence sur NPU demande d’autres outils comme FastFlowLM, les backends de llama.cpp ou Foundry Local
+- Meilleure autonomie : Snapdragon X2 Elite (NPU de 80 TOPS) — vérifiez d\'abord la compatibilité logicielle ARM (notre jugement, pas un résultat de test)
+- Ces choix relèvent de notre jugement éditorial, fondé sur les spécifications et la documentation des fabricants, et non sur des tests de ces portables.
+- <strong>Un PC Copilot+ peut avoir un NPU puissant tout en étant une machine médiocre pour les LLM locaux, parce que votre LLM local tourne presque certainement sur le CPU ou le GPU, pas sur le NPU.</strong> L\'architecture Copilot+ de Microsoft utilise le NPU pour les expériences IA sur appareil pri
+- Ollama n’a pas de backend NPU et LM Studio n’affiche aucun runtime NPU. Pour exploiter le NPU, il faut un outil conçu pour la puce : FastFlowLM ou Lemonade chez AMD, le backend OpenVINO de llama.cpp chez Intel, le backend Hexagon de llama.cpp sur Snapdragon, ou [Foundry Local](https://learn.microsof
+- Quels outils peuvent utiliser le NPU ?
+- <strong>Seuls les logiciels écrits pour le NPU l’utilisent.</strong> Voici la situation des outils courants d’après leur propre documentation. PromptQuorum n’a pas testé ces voies NPU.
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM) propose un installateur Windows et exige le pilote NPU AMD 32.0.203.311 ou plus récent ; [Lemonade](https://lemonade-server.ai/) s’en sert comme moteur NPU. Les Ryzen 7000, 8000 et 200 à NPU XDNA 1 ne sont pas pris en charge.
+- Aucun backend NPU ; les modèles tournent sur CPU ou GPU
+- Aucun runtime NPU affiché ; CPU ou GPU
+- NPU Intel (OpenVINO) ; Snapdragon Hexagon (à compiler sous Windows)
+- NPU AMD XDNA 2 (Ryzen AI 300, 400 et Max)
+- Variantes de modèles NPU si disponibles, par exemple sur Snapdragon
+- Pour un portable Windows sans GPU dédié, les systèmes AMD Ryzen AI sont actuellement notre choix. La série Ryzen AI 400 (« Gorgon Point »), la génération actuelle d\'AMD, associe des cœurs CPU Zen 5 à un NPU XDNA 2 de 60 TOPS et à des graphismes intégrés RDNA 3.5 — la série Ryzen AI 300 précédente (
+- Si vous voulez exploiter le NPU de ces puces AMD, passez par FastFlowLM ou Lemonade, voir le tableau des outils ci-dessus.
+- Un portable peut avoir les deux : si son processeur remplit les exigences Copilot+ (notamment un NPU de plus de 40 TOPS), un GPU NVIDIA dédié ne remplace pas les fonctions Windows portées par le NPU. Vous ne comptez simplement pas sur le NPU pour la charge LLM.
+- NVIDIA vend aussi un autre type de portable Windows : [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs), avec jusqu’à 128 Go de mémoire partagée entre CPU et GPU et la prise en charge native de CUDA, à partir de 2 599 $ selon l’annon
+- Une réserve importante pour les LLM locaux : la compatibilité logicielle ARM. Les cœurs ARM de Snapdragon peuvent exécuter de petits modèles sur le CPU, et llama.cpp propose aussi un build pour le GPU Adreno. Son [backend NPU Hexagon](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/sn
+- <strong>Les NPU Intel peuvent aujourd’hui exécuter de petits modèles dans llama.cpp, avec des limites nettes.</strong> Le backend OpenVINO de llama.cpp exécute des fichiers GGUF sur CPU, GPU et NPU Intel. Selon la [documentation du backend](https://github.com/ggml-org/llama.cpp/blob/master/docs/back
+- Les modèles validés sur NPU comprennent Llama 3.2 1B et 3B, Llama 3.1 8B, Qwen3 jusqu’à 8B, Qwen3.5 jusqu’à 9B et Gemma 3 4B ; quelques modèles échouent. Le backend est validé sur Core Ultra Series 2 et Series 3 (Panther Lake, jusqu’à 50 TOPS), et Ollama comme LM Studio n’utilisent pas cette voie. A
+- Pour les modèles de classe 70B, préférez une machine à grande mémoire, comme Apple Silicon, un portable RTX Spark ou un PC de bureau NVIDIA dédié, à un portable Copilot+ classique.
+- Une limite haute approximative de la vitesse de génération est la bande passante mémoire divisée par la taille du modèle : un modèle de 5 Go sur une machine à 100 Go/s ne dépasse pas environ 20 tokens par seconde, et fait moins en pratique.
+- Pas aujourd’hui. Ollama n’a pas de backend NPU et la demande de prise en charge du NPU Snapdragon sur GitHub était toujours ouverte. Pour de l’inférence sur NPU dès maintenant, utilisez FastFlowLM ou Lemonade (AMD), llama.cpp (Intel, Snapdragon) ou Foundry Local. Vérifiez toute annonce d’accélératio
+- Il peut exécuter de petits modèles sur le CPU, et llama.cpp propose un build pour le GPU Adreno. PromptQuorum ne l’a pas testé. Vérifiez la compatibilité ARM de tout ce qui dépend de CUDA ; Ollama et LM Studio n’utilisent pas le NPU de 80 TOPS.
+- Oui, si le prix est nettement inférieur à celui de la génération actuelle. La génération de NPU d\'aucune des deux puces ne change la performance dans Ollama ou LM Studio, donc la décision d\'achat se résume à la capacité CPU/GPU et à la RAM, comme pour la génération actuelle — une machine de généra
+- Oui. Le backend OpenVINO de llama.cpp exécute des modèles GGUF sur les NPU Intel : prenez une version de llama.cpp avec OpenVINO, installez le pilote NPU Intel et définissez `GGML_OPENVINO_DEVICE=NPU`. Gardez un contexte réduit. Si le NPU est indisponible, il s’arrête avec une erreur au lieu de basc
+- Que puis-je utiliser à la place de CUDA pour l’IA locale sur un PC Intel sous Windows ?
+- CUDA est réservé à NVIDIA. Sur du matériel Intel, llama.cpp propose les backends Vulkan, SYCL et OpenVINO, et LM Studio un runtime Vulkan. OpenVINO est le backend de llama.cpp qui atteint aussi le NPU Intel.
+- La mémoire partagée d’un PC IA suffit-elle pour un grand modèle local ?
+- Le GPU intégré et le NPU partagent la mémoire système avec Windows et vos applications : elle n’est donc pas entièrement libre pour le modèle. 16 Go conviennent aux petits modèles et 32 Go sont le minimum raisonnable pour l’IA locale. Plus de mémoire permet de charger plus gros, mais la bande passan
+- Comment savoir si un modèle tourne sur le NPU ?
+- Ouvrez le Gestionnaire des tâches et observez le graphique NPU de l’onglet Performances pendant la réponse. Fermez d’abord les applications caméra, car Windows Studio Effects utilise aussi le NPU. Si seul le CPU ou le GPU bouge, le modèle n’est pas sur le NPU.
+- <strong>NPUが強力だからという理由だけでCopilot+ PCを選ばないでください。</strong>ローカルLLMではまずRAM、GPU性能、メモリ帯域幅を優先してください——NPUはRecallやライブキャプションなどのWindows AI機能には価値がありますが、OllamaとLM StudioはNPUではなく依然としてCPUかGPUでモデルを実行します。ローカルLLMに最適なCopilot+ PCは実際の用途次第です。統合性を重視するならAMD Ryzen AI機、ローカルLLM性能そのものが優先ならNVIDIA RTX搭載ノートPC、バッテリー持続時間が最重要ならSnapd
+- NPUのTOPS値(Snapdragon X2 Eliteは最大80、AMD Ryzen AI 400は60、Intel Panther Lakeは50)では、ローカルLLMチャットの速度は分かりません。OllamaとLM StudioはCPUかGPUで推論します。
+- NPUを使う方法はありますが、専用ツールが必要です。AMDはFastFlowLMかLemonade、IntelとSnapdragonはllama.cpp、WindowsではMicrosoft Foundry Localです。
+- OllamaとLM StudioはCPUかGPUで動作する。NPU推論にはFastFlowLM、llama.cppのバックエンド、Foundry Localなどが必要
+- バッテリー持続で最良: Snapdragon X2 Elite(80 TOPSのNPU) — 事前にARMソフトウェア互換性を確認(テスト結果ではなく当編集部の判断)
+- これらのおすすめは、テストではなく、メーカーの仕様と公式ドキュメントに基づく編集部の判断です。
+- <strong>Copilot+ PCが強力なNPUを持っていても、ローカルLLMマシンとしては平凡ということがあります。なぜならローカルLLMはほぼ確実にCPUかGPUで動作し、NPUでは動作しないからです。</strong>MicrosoftのCopilot+アーキテクチャは、対応するオンデバイスAI体験(Recall、ライブキャプション翻訳、Studio Effects、そしてAionのようなMicrosoft自身のオンデバイスモデル)にNPUを使用しており、これらはONNX RuntimeとWindows MLを通じて構築されています。これは、あらゆるローカルLLMアプリケーションが自
+- OllamaにはNPUバックエンドがなく、LM StudioにもNPUランタイムは掲載されていません。NPUを使うには、チップ向けに作られたツールが必要です。AMDはFastFlowLMかLemonade、Intelはllama.cppのOpenVINOバックエンド、Snapdragonはllama.cppのHexagonバックエンド、またはMicrosoftの[Foundry Local](https://learn.microsoft.com/en-us/windows/ai/foundry-local/get-started)(対応モデルがあればNPU版を選びます)。いずれも意図して設定
+- <strong>NPUを使うのは、NPU向けに作られたソフトだけです。</strong>以下は各ツールの公式ドキュメントに基づく状況です。PromptQuorumはこれらのNPU経路をテストしていません。
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM)はWindows用インストーラーがあり、AMD NPUドライバー32.0.203.311以降が必要です。[Lemonade](https://lemonade-server.ai/)はこれをNPUエンジンとして使います。旧世代のXDNA 1 NPUを積むRyzen 7000、8000、200は非対応です。
+- Intel NPU(OpenVINO)、Snapdragon Hexagon(Windowsは自分でビルド)
+- AMD XDNA 2 NPU(Ryzen AI 300、400、Max)
+- 対応モデルがあればNPU版(Snapdragonなど)
+- 専用GPUのないWindowsノートPCでは、AMDのRyzen AIシステムが現時点の私たちのおすすめです。AMDの現行世代であるRyzen AI 400シリーズ(「Gorgon Point」)は、Zen 5 CPUコアと60 TOPSのXDNA 2 NPU、RDNA 3.5統合グラフィックスを組み合わせています — 前世代のRyzen AI 300シリーズ(50~55 TOPS)は依然として広く販売されており、しばしば値引きされているため、価格差が大きい場合は妥当な選択肢です。
+- これらのAMDチップでNPUを使いたい場合は、上のツール表にあるFastFlowLMかLemonadeを使います。
+- 両方を備えたノートPCもあります。プロセッサーがCopilot+の要件(40 TOPS超のNPUなど)を満たしていれば、専用NVIDIA GPUがあってもNPUを使うWindows機能は変わりません。LLMの処理をNPUに頼らないだけです。
+- NVIDIAには別タイプのWindowsノートもあります。[RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs)はCPUとGPUで共有する最大128 GBのメモリとCUDAのネイティブ対応を備え、2026年10月16日のNVIDIA米国発表では$2,599からです。同発表ではCopilot+ PCとは呼んでいません。Armプロセッサーなので、ソフトの互換性を確認してください。PromptQuorumは未検証です。
+- ローカルLLMで重要な注意点はARMのソフト互換性です。SnapdragonのARMコアは小型モデルをCPUで実行でき、llama.cppにはAdreno GPU向けビルドもあります。[Hexagon NPUバックエンド](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/windows.md)は、Windowsではソースからのビルドとテスト署名が必要です。特定のx86アプリやCUDAパッケージに依存する場合は、購入前に互換性を確認してください。
+- <strong>Intel NPUは、llama.cppで小型モデルをすでに実行できますが、制限があります。</strong>llama.cppのOpenVINOバックエンドは、GGUFファイルをIntelのCPU、GPU、NPUで実行します。[バックエンドのドキュメント](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md)によると、llama.cppのリリースにはUbuntuとWindows向けのビルド済みOpenVINO版があります。Intel NPUドライバーは別途インストールし、NPUは
+- NPUで検証済みのモデルには、Llama 3.2 1B/3B、Llama 3.1 8B、8BまでのQwen3、9BまでのQwen3.5、Gemma 3 4Bがあります。一部のモデルは失敗します。検証対象はCore Ultra Series 2とSeries 3(Panther Lake、最大50 TOPS)で、OllamaとLM Studioはこの経路を使いません。Intel搭載Copilot+ PCはCPU、GPU、RAM、価格で選び、NPUでのチャットは試すためのおまけと考えてください。PromptQuorumは未検証です。
+- 70Bクラスのモデルには、一般的なCopilot+ノートではなく、Apple Silicon、RTX Sparkノート、専用NVIDIAデスクトップなど大容量メモリのマシンを検討してください。
+- 生成速度のおおよその上限は「メモリ帯域 ÷ モデルサイズ」です。100 GB/sのマシンで5 GBのモデルなら毎秒約20トークンが上限で、実際はそれより遅くなります。
+- 現時点では使えません。OllamaにはNPUバックエンドがなく、GitHubのSnapdragon NPU対応の要望も未解決のままでした。今すぐNPU推論をしたい場合は、FastFlowLMかLemonade(AMD)、llama.cpp(Intel、Snapdragon)、Foundry Localを使ってください。OllamaのNPU高速化をうたう情報は、公式リリースノートで確認してください。
+- 小型モデルをCPUで実行でき、llama.cppにはAdreno GPU向けビルドもあります。PromptQuorumは未検証です。CUDA依存のものはARM互換性を確認してください。80 TOPSのNPUはOllamaとLM Studioでは使われません。
+- あります。現行世代より価格が大きく安ければです。どちらのチップもNPU世代はOllamaやLM Studioの性能を変えないため、購入判断は現行世代と同様にCPU/GPU性能とRAMに帰結します — 値引きされた旧世代機でRAMが多い方が、RAMの少ない現行世代機より優れていることがよくあります。
+- はい。llama.cppのOpenVINOバックエンドは、GGUFモデルをIntel NPUで実行します。OpenVINO対応のllama.cppリリースを使い、Intel NPUドライバーをインストールして`GGML_OPENVINO_DEVICE=NPU`を設定してください。コンテキストは小さくします。NPUが使えない場合はCPUに切り替わらず、エラーで停止します。対象は小型モデルで、70Bクラスではありません。
+- IntelのWindows PCでローカルAIを動かす場合、CUDAの代わりに何を使えますか?
+- CUDAはNVIDIA専用です。Intelのハードウェアでは、llama.cppにVulkan、SYCL、OpenVINOのバックエンドがあり、LM StudioにはVulkanランタイムがあります。OpenVINOはIntel NPUにも対応するllama.cppのバックエンドです。
+- AI PCの共有メモリは、大きなローカルモデルに足りますか?
+- 内蔵GPUとNPUはシステムメモリをWindowsやアプリと共有するため、全部をモデルに使えるわけではありません。16 GBは小型モデル向け、ローカルAIには32 GBが現実的な最低ラインです。メモリを増やせば大きなモデルを読み込めますが、速度はメモリ帯域で制限されます。
+- タスクマネージャーの「パフォーマンス」でNPUのグラフを見ながら応答させてください。Windows Studio EffectsもNPUを使うため、先にカメラアプリを閉じます。CPUやGPUだけが動くなら、モデルはNPUで動いていません。
+- <strong>NPU가 강력하다는 이유만으로 Copilot+ PC를 사지 마십시오.</strong> 로컬 LLM에는 RAM, GPU 성능, 메모리 대역폭을 먼저 우선하십시오 — NPU는 Recall이나 실시간 자막 같은 Windows AI 기능에는 유용하지만, Ollama와 LM Studio는 여전히 NPU가 아니라 CPU나 GPU에서 모델을 실행합니다. 로컬 LLM에 최적인 Copilot+ PC는 실제 필요에 따라 달라집니다 — 전반적인 통합형 구성에는 AMD Ryzen AI 기기, 로컬 LLM 성능 자체가 우선이라면 NVIDIA
+- NPU의 TOPS 수치(Snapdragon X2 Elite 최대 80, AMD Ryzen AI 400 60, Intel Panther Lake 50)는 로컬 LLM 채팅 속도를 알려주지 않습니다. Ollama와 LM Studio는 CPU나 GPU에서 모델을 실행합니다.
+- NPU를 쓰는 방법은 있지만 전용 도구가 필요합니다. AMD는 FastFlowLM 또는 Lemonade, Intel과 Snapdragon은 llama.cpp, Windows에서는 Microsoft Foundry Local입니다.
+- Ollama와 LM Studio는 CPU나 GPU에서 모델을 실행합니다. NPU 추론에는 FastFlowLM, llama.cpp 백엔드, Foundry Local 같은 다른 도구가 필요합니다
+- 배터리 수명 최적: Snapdragon X2 Elite(80 TOPS NPU) — ARM 소프트웨어 호환성을 먼저 확인하십시오 (테스트 결과가 아닌 편집부 판단)
+- 이 추천은 해당 노트북을 테스트한 결과가 아니라 제조사 사양과 공식 문서를 바탕으로 한 편집부의 판단입니다.
+- <strong>Copilot+ PC가 강력한 NPU를 갖고 있어도 로컬 LLM 머신으로는 평범할 수 있습니다. 로컬 LLM은 거의 확실히 NPU가 아니라 CPU나 GPU에서 실행되기 때문입니다.</strong> Microsoft의 Copilot+ 아키텍처는 Recall, 실시간 자막 번역, Studio Effects, 그리고 Aion 같은 Microsoft 자체 온디바이스 모델 등 지원되는 온디바이스 AI 경험에 NPU를 사용하며, 이는 ONNX Runtime과 Windows ML을 통해 구축됩니다. 이것이 모든 로컬 LLM 애플리
+- Ollama에는 NPU 백엔드가 없고, LM Studio에도 NPU 런타임이 표시되어 있지 않습니다. NPU를 쓰려면 해당 칩용으로 만든 도구가 필요합니다. AMD는 FastFlowLM이나 Lemonade, Intel은 llama.cpp의 OpenVINO 백엔드, Snapdragon은 llama.cpp의 Hexagon 백엔드, 또는 NPU용 모델이 있으면 골라 주는 Microsoft [Foundry Local](https://learn.microsoft.com/en-us/windows/ai/foundry-local/get-start
+- <strong>NPU는 NPU용으로 작성된 소프트웨어만 사용합니다.</strong> 다음은 각 도구의 공식 문서를 기준으로 한 현황입니다. PromptQuorum은 이 NPU 경로를 테스트하지 않았습니다.
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM)은 Windows 설치 프로그램을 제공하며 AMD NPU 드라이버 32.0.203.311 이상이 필요합니다. [Lemonade](https://lemonade-server.ai/)는 이를 NPU 엔진으로 사용합니다. 구형 XDNA 1 NPU를 탑재한 Ryzen 7000, 8000, 200 시리즈는 지원되지 않습니다.
+- NPU 백엔드 없음. CPU 또는 GPU에서 실행
+- NPU 런타임 표시 없음. CPU 또는 GPU
+- Intel NPU(OpenVINO), Snapdragon Hexagon(Windows는 직접 빌드)
+- AMD XDNA 2 NPU(Ryzen AI 300, 400, Max)
+- 해당 버전이 있으면 NPU 모델 사용(예: Snapdragon)
+- 전용 GPU가 없는 Windows 노트북이라면 현재 저희가 고르는 것은 AMD의 Ryzen AI 시스템입니다. AMD의 현행 세대인 Ryzen AI 400 시리즈("Gorgon Point")는 Zen 5 CPU 코어에 60 TOPS XDNA 2 NPU와 RDNA 3.5 통합 그래픽을 결합합니다 — 이전 세대인 Ryzen AI 300 시리즈(50~55 TOPS)는 여전히 널리 판매되고 있고 종종 할인되므로, 가격 차이가 의미 있다면 여전히 합리적인 선택입니다.
+- 이 AMD 칩에서 NPU를 쓰려면 위 도구 표의 FastFlowLM이나 Lemonade를 사용하십시오.
+- 노트북은 둘 다 갖출 수 있습니다. 프로세서가 Copilot+ 요건(40 TOPS를 넘는 NPU 등)을 충족하면, 별도 NVIDIA GPU가 있어도 NPU 기반 Windows 기능을 대체하지 않습니다. LLM 작업만 NPU에 의존하지 않을 뿐입니다.
+- NVIDIA는 다른 유형의 Windows 노트북도 판매합니다. [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs)는 CPU와 GPU가 공유하는 최대 128 GB 메모리와 CUDA 기본 지원을 갖추었으며, 2026년 10월 16일 NVIDIA 미국 발표 기준 $2,599부터입니다. 이 발표는 Copilot+ PC라고 부르지 않습니다. Arm 프로세서를 사용하므로 소프트웨어 호환성
+- 로컬 LLM에서 중요한 주의점은 ARM 소프트웨어 호환성입니다. Snapdragon의 ARM 코어는 CPU에서 작은 모델을 실행할 수 있고, llama.cpp는 Adreno GPU용 빌드도 제공합니다. [Hexagon NPU 백엔드](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/windows.md)는 Windows에서 소스 빌드와 테스트 서명이 필요합니다. 특정 x86 애플리케이션이나 CUDA 패키지에 의존한다면 구매 전에 호환성을 확인하십시오.
+- <strong>Intel NPU는 지금도 llama.cpp에서 작은 모델을 실행할 수 있지만 제약이 분명합니다.</strong> llama.cpp의 OpenVINO 백엔드는 GGUF 파일을 Intel CPU, GPU, NPU에서 실행합니다. [백엔드 문서](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md)에 따르면 llama.cpp 릴리스에는 Ubuntu와 Windows용 사전 빌드 OpenVINO 버전이 포함되어 있습니다. Intel NPU 드라
+- NPU에서 검증된 모델로는 Llama 3.2 1B와 3B, Llama 3.1 8B, 8B까지의 Qwen3, 9B까지의 Qwen3.5, Gemma 3 4B가 있으며 일부 모델은 실패합니다. 이 백엔드는 Core Ultra Series 2와 Series 3(Panther Lake, 최대 50 TOPS)에서 검증되었고, Ollama와 LM Studio는 이 경로를 사용하지 않습니다. Intel Copilot+ PC는 CPU, GPU, RAM, 가격을 보고 구매하고, NPU 채팅은 실험용 덤으로 생각하십시오. PromptQuorum은 테스
+- 70B급 모델에는 일반 Copilot+ 노트북보다 Apple Silicon, RTX Spark 노트북, 전용 NVIDIA 데스크톱처럼 메모리가 큰 기기를 고려하십시오.
+- 생성 속도의 대략적인 상한은 메모리 대역폭을 모델 크기로 나눈 값입니다. 100 GB/s 기기에서 5 GB 모델은 초당 약 20토큰을 넘지 못하며 실제로는 더 낮습니다.
+- 지금은 지원되지 않습니다. Ollama에는 NPU 백엔드가 없고, GitHub의 Snapdragon NPU 지원 요청도 여전히 열려 있었습니다. 지금 NPU 추론을 원하면 FastFlowLM이나 Lemonade(AMD), llama.cpp(Intel, Snapdragon), Foundry Local을 사용하십시오. Ollama의 NPU 가속 주장은 공식 릴리스 노트로 확인하십시오.
+- CPU에서 작은 모델을 실행할 수 있고, llama.cpp는 Adreno GPU용 빌드를 제공합니다. PromptQuorum은 테스트하지 않았습니다. CUDA에 의존하는 것은 ARM 호환성을 확인하십시오. 80 TOPS NPU는 Ollama와 LM Studio에서 사용되지 않습니다.
+- 네, 가격이 현행 세대보다 상당히 낮다면 그렇습니다. 두 칩 모두 NPU 세대는 Ollama나 LM Studio의 성능을 바꾸지 않으므로, 구매 결정은 현행 세대와 마찬가지로 CPU/GPU 성능과 RAM에 달려 있습니다 — 할인된 구세대 기기가 RAM이 더 많다면, RAM이 적은 현행 세대 기기보다 나은 경우가 흔합니다.
+- 네. llama.cpp의 OpenVINO 백엔드는 Intel NPU에서 GGUF 모델을 실행합니다. OpenVINO가 포함된 llama.cpp 릴리스를 사용하고 Intel NPU 드라이버를 설치한 뒤 `GGML_OPENVINO_DEVICE=NPU`를 설정하십시오. 컨텍스트는 작게 유지하십시오. NPU를 사용할 수 없으면 CPU로 넘어가지 않고 오류와 함께 중단됩니다. 70B급이 아닌 작은 모델을 예상하십시오.
+- Intel Windows PC에서 로컬 AI를 실행할 때 CUDA 대신 무엇을 쓸 수 있습니까?
+- CUDA는 NVIDIA 전용입니다. Intel 하드웨어에서는 llama.cpp가 Vulkan, SYCL, OpenVINO 백엔드를 제공하고 LM Studio는 Vulkan 런타임을 제공합니다. OpenVINO는 Intel NPU까지 사용할 수 있는 llama.cpp 백엔드입니다.
+- AI PC의 공유 메모리로 큰 로컬 모델을 돌릴 수 있습니까?
+- 내장 그래픽과 NPU는 시스템 메모리를 Windows 및 앱과 함께 쓰므로 전부를 모델에 사용할 수는 없습니다. 16 GB는 작은 모델에 적합하고, 로컬 AI에는 32 GB가 합리적인 최소치입니다. 메모리가 많으면 더 큰 모델을 올릴 수 있지만 속도는 여전히 대역폭에 좌우됩니다.
+- 모델이 NPU에서 실행되는지 어떻게 확인합니까?
+- 작업 관리자의 성능 탭에서 모델이 응답하는 동안 NPU 그래프를 확인하십시오. Windows Studio Effects도 NPU를 쓰므로 카메라 앱을 먼저 닫으십시오. CPU나 GPU만 움직이면 모델은 NPU에서 실행되는 것이 아닙니다.
+- <strong>Não compre um PC Copilot+ só porque ele tem uma NPU potente.</strong> Para LLMs locais, priorize primeiro RAM, desempenho de GPU e largura de banda de memória — a NPU é valiosa para recursos de IA do Windows como Recall e Legendas ao Vivo, mas o Ollama e o LM Studio continuam rodando os mode
+- Quais ferramentas usam a NPU?
+- O número de TOPS da NPU (até 80 no Snapdragon X2 Elite, 60 no AMD Ryzen AI 400, 50 no Intel Panther Lake) não prevê a velocidade de um chat com LLM local. Ollama e LM Studio processam na CPU ou GPU.
+- Há caminhos para a NPU, mas com ferramentas próprias: FastFlowLM ou Lemonade na AMD, llama.cpp em Intel e Snapdragon, e Microsoft Foundry Local no Windows.
+- Ollama e LM Studio rodam os modelos na CPU ou GPU; inferência na NPU exige outras ferramentas, como FastFlowLM, backends do llama.cpp ou Foundry Local
+- Melhor duração de bateria: Snapdragon X2 Elite (NPU de 80 TOPS) — verifique antes a compatibilidade de software ARM (nosso julgamento, não um resultado de teste)
+- Essas escolhas são nosso julgamento editorial com base em especificações e documentação dos fabricantes, não em testes desses notebooks.
+- <strong>Um PC Copilot+ pode ter uma NPU potente e ainda assim ser uma máquina medíocre para LLM local, porque seu LLM local quase certamente roda na CPU ou GPU, não na NPU.</strong> A arquitetura Copilot+ da Microsoft usa a NPU para experiências de IA on-device suportadas — Recall, tradução de Legen
+- O Ollama não tem backend de NPU e o LM Studio não lista nenhum runtime de NPU. Para usar a NPU, você precisa de uma ferramenta feita para o chip: FastFlowLM ou Lemonade na AMD, o backend OpenVINO do llama.cpp na Intel, o backend Hexagon do llama.cpp no Snapdragon, ou o [Foundry Local](https://learn.
+- Quais ferramentas conseguem usar a NPU?
+- <strong>A NPU só é usada por software escrito para ela.</strong> Esta é a situação das ferramentas comuns segundo a própria documentação delas. A PromptQuorum não testou esses caminhos de NPU.
+- O [FastFlowLM](https://github.com/ROCm/FastFlowLM) tem instalador para Windows e exige o driver de NPU da AMD 32.0.203.311 ou mais recente; o [Lemonade](https://lemonade-server.ai/) o usa como motor de NPU. Ryzen 7000, 8000 e 200 com a NPU XDNA 1, mais antiga, não são compatíveis.
+- Sem backend de NPU; os modelos rodam na CPU ou GPU
+- Nenhum runtime de NPU listado; CPU ou GPU
+- NPU Intel (OpenVINO); Snapdragon Hexagon (compilar no Windows)
+- NPUs AMD XDNA 2 (Ryzen AI 300, 400 e Max)
+- Variantes de modelo para NPU quando houver, por exemplo no Snapdragon
+- Para um notebook Windows sem GPU dedicada, os sistemas AMD Ryzen AI são atualmente a nossa escolha. A série Ryzen AI 400 ("Gorgon Point"), a geração atual da AMD, combina núcleos de CPU Zen 5 com uma NPU XDNA 2 de 60 TOPS e gráficos integrados RDNA 3.5 — a série Ryzen AI 300 anterior (50-55 TOPS) ai
+- Se você quiser usar a NPU nesses chips AMD, o caminho é o FastFlowLM ou o Lemonade, veja a tabela de ferramentas acima.
+- Um notebook pode ter os dois: se o processador atende aos requisitos Copilot+ (entre eles, uma NPU com mais de 40 TOPS), uma GPU NVIDIA dedicada não substitui os recursos do Windows movidos pela NPU. Você apenas não depende da NPU para a carga do LLM.
+- A NVIDIA também vende outro tipo de notebook com Windows: o [RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs), com até 128 GB de memória compartilhada entre CPU e GPU e suporte nativo a CUDA, a partir de US$ 2.599 segundo o anúncio d
+- Há uma ressalva importante para LLM local: a compatibilidade de software com ARM. Os núcleos ARM do Snapdragon rodam modelos pequenos na CPU, e o llama.cpp também oferece um build para a GPU Adreno. O [backend Hexagon para a NPU](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdra
+- <strong>As NPUs da Intel já rodam modelos pequenos no llama.cpp, com limites claros.</strong> O backend OpenVINO do llama.cpp executa arquivos GGUF em CPUs, GPUs e NPUs da Intel. Segundo a [documentação do backend](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md), as versõ
+- Entre os modelos validados na NPU estão Llama 3.2 1B e 3B, Llama 3.1 8B, Qwen3 até 8B, Qwen3.5 até 9B e Gemma 3 4B; alguns poucos modelos falham. O backend é validado em Core Ultra Series 2 e Series 3 (Panther Lake, até 50 TOPS), e o Ollama e o LM Studio não usam esse caminho. Compre um PC Copilot+ 
+- Para modelos de classe 70B, prefira uma máquina com muita memória, como Apple Silicon, um notebook RTX Spark ou um desktop NVIDIA dedicado, em vez de um notebook Copilot+ comum.
+- Um limite superior aproximado da velocidade de geração é a largura de banda da memória dividida pelo tamanho do modelo: um modelo de 5 GB em uma máquina com 100 GB/s não passa de cerca de 20 tokens por segundo, e na prática fica abaixo.
+- Hoje não está disponível. O Ollama não tem backend de NPU e o pedido de suporte à NPU do Snapdragon no GitHub continuava aberto. Se você quer inferência na NPU agora, use FastFlowLM ou Lemonade (AMD), llama.cpp (Intel, Snapdragon) ou Foundry Local. Confira qualquer anúncio de aceleração por NPU no O
+- Ele roda modelos pequenos na CPU, e o llama.cpp oferece um build para a GPU Adreno. A PromptQuorum não o testou. Verifique a compatibilidade ARM de tudo que for específico de CUDA; Ollama e LM Studio não usam a NPU de 80 TOPS.
+- Sim, se o preço for significativamente mais baixo que o da geração atual. A geração de NPU de nenhum dos dois chips muda o desempenho no Ollama ou no LM Studio, então a decisão de compra se resume à capacidade de CPU/GPU e RAM, assim como na geração atual — uma máquina de geração anterior com descon
+- Sim. O backend OpenVINO do llama.cpp roda modelos GGUF em NPUs Intel: use uma versão do llama.cpp com OpenVINO, instale o driver da NPU Intel e defina `GGML_OPENVINO_DEVICE=NPU`. Mantenha o contexto pequeno. Se a NPU não estiver disponível, ele para com erro em vez de recorrer à CPU. Espere modelos 
+- O que posso usar no lugar do CUDA para IA local em um PC Intel com Windows?
+- CUDA é só da NVIDIA. Em hardware Intel, o llama.cpp oferece os backends Vulkan, SYCL e OpenVINO, e o LM Studio um runtime Vulkan. O OpenVINO é o backend do llama.cpp que também alcança a NPU Intel.
+- A memória compartilhada de um PC com IA basta para um modelo local grande?
+- Os gráficos integrados e a NPU dividem a memória do sistema com o Windows e seus programas, então nem toda ela fica livre para o modelo. 16 GB servem para modelos pequenos e 32 GB são o mínimo sensato para IA local. Mais memória permite carregar modelos maiores, mas a largura de banda continua limit
+- Como saber se um modelo está rodando na NPU?
+- Abra o Gerenciador de Tarefas e observe o gráfico da NPU na aba Desempenho enquanto o modelo responde. Feche antes os aplicativos de câmera, pois os Efeitos de Estúdio do Windows também usam a NPU. Se só a CPU ou a GPU se mexem, o modelo não está na NPU.
+- <strong>不要仅仅因为 NPU 强大就购买 Copilot+ PC。</strong>运行本地 LLM 时，应优先考虑内存、GPU 性能和内存带宽——NPU 对 Recall、实时字幕等 Windows AI 功能很有价值，但 Ollama 和 LM Studio 仍然在 CPU 或 GPU 上运行模型，而非 NPU。哪款 Copilot+ PC 最适合本地 LLM 取决于你的实际需求：追求整体集成方案选 AMD Ryzen AI 机型，本地 LLM 性能本身是首要考量选 NVIDIA RTX 笔记本电脑，续航最重要则选 Snapdragon X2 Elite 机型。
+- NPU 的 TOPS 数值（Snapdragon X2 Elite 最高 80、AMD Ryzen AI 400 为 60、Intel Panther Lake 为 50）并不能预测本地 LLM 聊天速度。Ollama 和 LM Studio 在 CPU 或 GPU 上运行模型。
+- NPU 并非用不了，但需要专门工具：AMD 用 FastFlowLM 或 Lemonade，Intel 和 Snapdragon 用 llama.cpp，Windows 上还可用 Microsoft Foundry Local。
+- Ollama 和 LM Studio 在 CPU 或 GPU 上运行模型；NPU 推理需要 FastFlowLM、llama.cpp 后端或 Foundry Local 等其他工具
+- 续航最佳：Snapdragon X2 Elite（80 TOPS NPU）——请先核实 ARM 软件兼容性（我们的判断，非实测结果）
+- 以上推荐是我们基于厂商规格和官方文档的编辑判断，并非对这些笔记本的实测。
+- <strong>Copilot+ PC 可以拥有强大的 NPU，同时仍是一台平庸的本地 LLM 机器，因为你的本地 LLM 几乎肯定运行在 CPU 或 GPU 上，而非 NPU 上。</strong>微软的 Copilot+ 架构将 NPU 用于受支持的设备端 AI 体验——回忆 Recall、实时字幕翻译、Studio 特效，以及微软自家的设备端模型（如 Aion）——这些都是通过 ONNX Runtime 和 Windows ML 构建的。这并不意味着每个本地 LLM 应用都会自动运行在 NPU 上。
+- Ollama 没有 NPU 后端，LM Studio 也未列出任何 NPU 运行时。要使用 NPU，需要为该芯片编写的工具：AMD 用 FastFlowLM 或 Lemonade，Intel 用 llama.cpp 的 OpenVINO 后端，Snapdragon 用 llama.cpp 的 Hexagon 后端，或使用微软的 [Foundry Local](https://learn.microsoft.com/en-us/windows/ai/foundry-local/get-started)（有 NPU 版模型时会选用）。这些都是需要专门配置的独立路径，不会在执行 `ollama ru
+- <strong>只有专门为 NPU 编写的软件才会使用它。</strong>下表是常见工具根据其官方文档的现状。PromptQuorum 未测试这些 NPU 路径。
+- [FastFlowLM](https://github.com/ROCm/FastFlowLM) 提供 Windows 安装程序，要求 AMD NPU 驱动 32.0.203.311 或更高版本；[Lemonade](https://lemonade-server.ai/) 将其用作 NPU 引擎。搭载旧款 XDNA 1 NPU 的 Ryzen 7000、8000 和 200 系列不受支持。
+- 无 NPU 后端；模型在 CPU 或 GPU 上运行
+- Intel NPU（OpenVINO）；Snapdragon Hexagon（Windows 上需自行编译）
+- AMD XDNA 2 NPU（Ryzen AI 300、400 和 Max）
+- 有对应版本时使用 NPU 模型，例如在 Snapdragon 上
+- 对于没有独立 GPU 的 Windows 笔记本电脑，AMD 的 Ryzen AI 系统是我们目前的首选。AMD 现行的 Ryzen AI 400 系列（"Gorgon Point"）将 Zen 5 CPU 核心与 60 TOPS 的 XDNA 2 NPU 和 RDNA 3.5 集成显卡结合在一起——上一代的 Ryzen AI 300 系列（50-55 TOPS）仍在广泛销售，且经常有折扣，如果价差明显，它仍是合理的选择。
+- 如果想在这些 AMD 芯片上使用 NPU，请用 FastFlowLM 或 Lemonade，见上方工具表。
+- 笔记本可以两者兼有：只要处理器满足 Copilot+ 要求（包括超过 40 TOPS 的 NPU），独立 NVIDIA GPU 并不会取代由 NPU 驱动的 Windows 功能。只是 LLM 负载不依赖 NPU。
+- NVIDIA 还提供另一类 Windows 笔记本：[RTX Spark](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs)，最高 128 GB 的 CPU 与 GPU 共享内存并原生支持 CUDA，据 NVIDIA 2026 年 10 月 16 日的美国公告，起价 $2,599。该公告并未称其为 Copilot+ PC。它采用 Arm 处理器，请先确认软件兼容性。PromptQuorum 未测试过。
+- 本地 LLM 有一个重要限制：ARM 软件兼容性。Snapdragon 的 ARM 核心可以在 CPU 上运行小模型，llama.cpp 还提供面向 Adreno GPU 的版本。其 [Hexagon NPU 后端](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/snapdragon/windows.md)在 Windows 上需要从源码编译并启用测试签名。如果你的工作流依赖特定 x86 应用或 CUDA 软件包，购买前请确认兼容性。
+- <strong>Intel NPU 现在已能在 llama.cpp 中运行小模型，但限制明显。</strong>llama.cpp 的 OpenVINO 后端可在 Intel 的 CPU、GPU 和 NPU 上运行 GGUF 文件。根据[后端文档](https://github.com/ggml-org/llama.cpp/blob/master/docs/backend/OPENVINO.md)，llama.cpp 的发布版本包含适用于 Ubuntu 和 Windows 的预编译 OpenVINO 版本；Intel NPU 驱动需单独安装，NPU 使用较小的上下文窗口（示例使用 `-c 51
+- 已在 NPU 上验证的模型包括 Llama 3.2 1B 和 3B、Llama 3.1 8B、最高 8B 的 Qwen3、最高 9B 的 Qwen3.5 以及 Gemma 3 4B；少数模型会失败。该后端在 Core Ultra Series 2 和 Series 3（Panther Lake，最高 50 TOPS）上验证过，Ollama 和 LM Studio 不使用这条路径。购买 Intel Copilot+ PC 应看重 CPU、GPU、内存和价格，NPU 聊天只当作可尝试的附加功能。PromptQuorum 未测试过。
+- 对于 70B 级别的模型，应选择大内存设备，如 Apple Silicon、RTX Spark 笔记本或专用 NVIDIA 台式机，而不是普通 Copilot+ 笔记本。
+- 生成速度的粗略上限是内存带宽除以模型大小：在 100 GB/s 的机器上运行 5 GB 模型，最多约每秒 20 个 token，实际会更低。
+- 目前还不能。Ollama 没有 NPU 后端，GitHub 上的 Snapdragon NPU 支持请求仍未关闭。现在想用 NPU 推理，请使用 FastFlowLM 或 Lemonade（AMD）、llama.cpp（Intel、Snapdragon）或 Foundry Local。任何关于 Ollama NPU 加速的说法，都应以其发布说明为准。
+- 它可以在 CPU 上运行小模型，llama.cpp 还提供 Adreno GPU 版本。PromptQuorum 未测试过。依赖 CUDA 的内容请先确认 ARM 兼容性；Ollama 和 LM Studio 不会使用那颗 80 TOPS 的 NPU。
+- 值得，前提是价格明显低于现行一代。这两款芯片的 NPU 代际都不会改变 Ollama 或 LM Studio 中的性能，因此购买决策同样归结为 CPU/GPU 性能和内存，与现行一代一样——一台打折的上一代机型如果内存更大，往往会优于内存较小的现行一代机型。
+- 可以。llama.cpp 的 OpenVINO 后端能在 Intel NPU 上运行 GGUF 模型：使用带 OpenVINO 的 llama.cpp 发布版本，安装 Intel NPU 驱动并设置 `GGML_OPENVINO_DEVICE=NPU`。上下文要设得小。如果 NPU 不可用，它会报错停止，而不是退回 CPU。适合小模型，而非 70B 级别。
+- 在 Intel Windows 电脑上运行本地 AI，可以用什么替代 CUDA？
+- CUDA 仅限 NVIDIA。在 Intel 硬件上，llama.cpp 提供 Vulkan、SYCL 和 OpenVINO 后端，LM Studio 提供 Vulkan 运行时。OpenVINO 是 llama.cpp 中还能调用 Intel NPU 的后端。
+- 核显和 NPU 与 Windows 及应用共享系统内存，因此并非全部可供模型使用。16 GB 适合小模型，32 GB 是本地 AI 较合理的最低配置。内存越大能加载的模型越大，但回答速度仍受内存带宽限制。
+- 打开任务管理器，在“性能”页观察模型回答时的 NPU 曲线。请先关闭摄像头应用，因为 Windows Studio 特效也会使用 NPU。如果只有 CPU 或 GPU 有变化，模型就没有在 NPU 上运行。
