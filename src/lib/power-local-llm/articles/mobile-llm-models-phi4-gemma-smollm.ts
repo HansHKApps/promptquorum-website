@@ -473,7 +473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'For the app side of the equation, see the iPhone and Android sister guides — they cover which apps actually expose each of these models on each platform. App availability sometimes lags model availability: Gemma 3 4B was on Hugging Face six months before PocketPal AI added a one-tap downloader for it. If a model is missing from your app\'s curated list, it can usually be sideloaded as a GGUF from Hugging Face.',
+            text: 'For the app side of the equation, see the iPhone and Android sister guides — they cover which apps actually expose each of these models on each platform. App availability sometimes lags model availability. If a model is missing from your app\'s curated list, it can usually be sideloaded as a GGUF from Hugging Face.',
           },
         ],
         image: '/images/mobile-llm-models-per-tier-verdict-en.svg',
@@ -535,7 +535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Downloading multiple quantisation variants of the same model.** Pick Q4_K_M and stop. Five GB of redundant Q5/Q6 variants on a 256 GB phone is wasted space, and the quality differences are not perceptible in everyday chat.',
           '**Using SmolLM 2 1.7B for multi-step reasoning.** It is the fastest model but not the smartest. For chain-of-thought tasks (math, planning, complex reasoning), use Phi-4 Mini even if the slower tokens/sec feels frustrating. Speed without quality is just a faster wrong answer.',
           '**Asking Phi-4 Mini for non-English output without a multilingual prompt prefix.** Output quality can differ by language, and this guide reports no measured comparison. State the output language in the prompt, and if the result is weak, try Qwen3 1.7B.',
-          '**Expecting cloud-AI quality from any of these models.** All six are 1B–4B, which means roughly 60–80% of the capability of GPT-5.5 on chat tasks and far less on complex reasoning. Use them for what they are good at (private chat, summarisation, drafting, translation) and use cloud or remote-connect for what requires a 70B+ model.',
+          '**Expecting cloud-AI quality from any of these models.** All six are 1B–4B, so expect clearly weaker results than from large cloud models, especially on complex reasoning. Use them for what they are good at (private chat, summarisation, drafting, translation) and use cloud or remote-connect for what requires a 70B+ model.',
           '**Confusing Phi-4 Mini (3.8B) with the older Phi-3 Mini (3.8B).** They share a parameter count but Phi-4 Mini\'s training data and chat template are different. Always confirm the model identifier in the GGUF filename — `phi-4-mini-instruct` not `phi-3-mini-4k-instruct`.',
         ],
       },
@@ -578,7 +578,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Does Phi-4 Mini really beat 7B models on phone?',
-            a: 'It beats older 7B models (Llama 3.1 8B, Mistral Small v0.1) on standard benchmarks like MMLU and reasoning tasks despite being half the size. It does NOT beat current 7B models (Llama 3.1 8B, Mistral Small v0.3) on raw capability — those still lead on broad knowledge and complex reasoning. The reason Phi-4 Mini punches above its weight is Microsoft\'s training-data mix (heavy on synthetic reasoning chains and high-quality text). On phone, 7B models are usually too slow to be practical anyway, so Phi-4 Mini wins by default.',
+            a: 'The answer depends on which 7B model you compare with, and this guide has not measured Phi-4 Mini against any of them. Microsoft’s technical report on the Phi-4 family reports strong reasoning results for its size, thanks to a training mix heavy in synthetic data. Newer 7B–8B models may still be ahead on broad knowledge. On a phone, 7B models are usually too slow to be practical, so test Phi-4 Mini with your own prompts.',
           },
           {
             q: 'Can SmolLM 2 run on a 4-year-old phone?',
@@ -1153,7 +1153,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Para la parte de la app, consulta las guías hermanas de iPhone y Android — cubren qué apps exponen cada uno de estos modelos en cada plataforma. La disponibilidad de apps a veces va por detrás de la disponibilidad del modelo: Gemma 3 4B estuvo en Hugging Face seis meses antes de que PocketPal AI añadiera un descargador de un toque para él. Si un modelo no está en la lista curada de tu app, normalmente se puede cargar como GGUF desde Hugging Face.',
+            text: 'Para la parte de la app, consulta las guías hermanas de iPhone y Android — cubren qué apps exponen cada uno de estos modelos en cada plataforma. La disponibilidad de apps a veces va por detrás de la disponibilidad del modelo. Si un modelo no está en la lista curada de tu app, normalmente se puede cargar como GGUF desde Hugging Face.',
           },
         ],
         image: '/images/mobile-llm-models-per-tier-verdict-es.svg',
@@ -1215,7 +1215,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Descargar múltiples variantes de cuantización del mismo modelo.** Elige Q4_K_M y para ahí. Cinco GB de variantes redundantes de Q5/Q6 en un teléfono de 256 GB es espacio desperdiciado, y las diferencias de calidad no son perceptibles en chat diario.',
           '**Usar SmolLM 2 1.7B para razonamiento multi-paso.** Es el modelo más rápido pero no el más inteligente. Para tareas chain-of-thought (matemáticas, planificación, razonamiento complejo), usa Phi-4 Mini aunque los tokens/seg más lentos resulten frustrantes. Velocidad sin calidad es solo una respuesta incorrecta más rápida.',
           '**Pedir a Phi-4 Mini salida en otro idioma sin un prefijo de prompt multilingüe.** La calidad puede variar según el idioma y esta guía no ofrece una comparación medida. Indica el idioma de salida en el prompt y, si el resultado es flojo, prueba Qwen3 1.7B.',
-          '**Esperar calidad de IA en la nube de estos modelos.** Los seis son de 1B–4B, lo que significa aproximadamente el 60–80% de la capacidad de GPT-5.5 en tareas de chat y mucho menos en razonamiento complejo. Úsalos para lo que hacen bien (chat privado, resumen, redacción, traducción) y usa la nube o conexión remota para lo que requiere un modelo de 70B+.',
+          '**Esperar calidad de IA en la nube de estos modelos.** Los seis son de 1B–4B, así que espera resultados claramente inferiores a los de los grandes modelos en la nube, sobre todo en razonamiento complejo. Úsalos para lo que hacen bien (chat privado, resumen, redacción, traducción) y usa la nube o conexión remota para lo que requiere un modelo de 70B+.',
           '**Confundir Phi-4 Mini (3,8B) con el antiguo Phi-3 Mini (3,8B).** Comparten un recuento de parámetros pero los datos de entrenamiento y la plantilla de chat de Phi-4 Mini son diferentes. Siempre confirma el identificador del modelo en el nombre del archivo GGUF — `phi-4-mini-instruct` y no `phi-3-mini-4k-instruct`.',
         ],
       },
@@ -1258,7 +1258,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Phi-4 Mini realmente supera a los modelos de 7B en el teléfono?',
-            a: 'Supera a los modelos de 7B más antiguos (Llama 3.1 8B, Mistral Small v0.1) en benchmarks estándar como MMLU y tareas de razonamiento a pesar de tener la mitad del tamaño. NO supera a los modelos de 7B actuales (Llama 3.1 8B, Mistral Small v0.3) en capacidad bruta — estos aún lideran en conocimiento amplio y razonamiento complejo. La razón por la que Phi-4 Mini rinde por encima de su peso es la mezcla de datos de entrenamiento de Microsoft (con mucho contenido de cadenas de razonamiento sintéticas y texto de alta calidad). En teléfonos, los modelos de 7B suelen ser demasiado lentos para ser prácticos de todas formas, así que Phi-4 Mini gana por defecto.',
+            a: 'Depende del modelo de 7B con el que lo compares, y esta guía no ha medido Phi-4 Mini frente a ninguno. El informe técnico de Microsoft sobre la familia Phi-4 presenta buenos resultados de razonamiento para su tamaño, gracias a una mezcla de entrenamiento con muchos datos sintéticos. Los modelos más recientes de 7B–8B aún pueden ir por delante en conocimiento general. En un teléfono, los modelos de 7B suelen ser demasiado lentos para ser prácticos, así que prueba Phi-4 Mini con tus propias peticiones.',
           },
           {
             q: '¿Puede SmolLM 2 ejecutarse en un teléfono de hace 4 años?',
@@ -1846,7 +1846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Para a parte do app, veja os guias irmãos de iPhone e Android — eles cobrem quais apps expõem cada um desses modelos em cada plataforma. A disponibilidade de apps às vezes fica atrás da disponibilidade do modelo: o Gemma 3 4B esteve no Hugging Face seis meses antes de o PocketPal AI adicionar um downloader de um toque para ele. Se um modelo não estiver na lista curada do seu app, normalmente pode ser carregado como GGUF do Hugging Face.',
+            text: 'Para a parte do app, veja os guias irmãos de iPhone e Android — eles cobrem quais apps expõem cada um desses modelos em cada plataforma. A disponibilidade de apps às vezes fica atrás da disponibilidade do modelo. Se um modelo não estiver na lista curada do seu app, normalmente pode ser carregado como GGUF do Hugging Face.',
           },
         ],
         image: '/images/mobile-llm-models-per-tier-verdict-en.svg',
@@ -1908,7 +1908,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Baixar múltiplas variantes de quantização do mesmo modelo.** Escolha Q4_K_M e pare aí. Cinco GB de variantes redundantes de Q5/Q6 em um celular de 256 GB é espaço desperdiçado, e as diferenças de qualidade não são perceptíveis em chat diário.',
           '**Usar o SmolLM 2 1.7B para raciocínio multietapas.** É o modelo mais rápido, mas não o mais inteligente. Para tarefas chain-of-thought (matemática, planejamento, raciocínio complexo), use o Phi-4 Mini mesmo que os tokens/seg mais lentos sejam frustrantes. Velocidade sem qualidade é só uma resposta errada mais rápida.',
           '**Pedir ao Phi-4 Mini saída em outro idioma sem um prefixo de prompt multilíngue.** A qualidade pode variar conforme o idioma, e este guia não traz uma comparação medida. Indique o idioma de saída no prompt e, se o resultado for fraco, teste o Qwen3 1.7B.',
-          '**Esperar qualidade de IA na nuvem desses modelos.** Os seis são de 1B–4B, o que significa aproximadamente 60–80% da capacidade do GPT-5.5 em tarefas de chat e muito menos em raciocínio complexo. Use-os para o que fazem bem (chat privado, resumo, redação, tradução) e use a nuvem ou conexão remota para o que requer um modelo de 70B+.',
+          '**Esperar qualidade de IA na nuvem desses modelos.** Os seis são de 1B–4B, então espere resultados claramente inferiores aos dos grandes modelos na nuvem, principalmente em raciocínio complexo. Use-os para o que fazem bem (chat privado, resumo, redação, tradução) e use a nuvem ou conexão remota para o que requer um modelo de 70B+.',
           '**Confundir o Phi-4 Mini (3,8B) com o antigo Phi-3 Mini (3,8B).** Eles compartilham uma contagem de parâmetros, mas os dados de treinamento e o template de chat do Phi-4 Mini são diferentes. Sempre confirme o identificador do modelo no nome do arquivo GGUF — `phi-4-mini-instruct` e não `phi-3-mini-4k-instruct`.',
         ],
       },
@@ -1951,7 +1951,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'O Phi-4 Mini realmente supera os modelos de 7B no celular?',
-            a: 'Ele supera os modelos de 7B mais antigos (Llama 3.1 8B, Mistral Small v0.1) em benchmarks padrão como MMLU e tarefas de raciocínio apesar de ter metade do tamanho. NÃO supera os modelos de 7B atuais (Llama 3.1 8B, Mistral Small v0.3) em capacidade bruta — esses ainda lideram em conhecimento amplo e raciocínio complexo. A razão pela qual o Phi-4 Mini rende acima do seu peso é a mistura de dados de treinamento da Microsoft (com muito conteúdo de cadeias de raciocínio sintéticas e texto de alta qualidade). Em celulares, os modelos de 7B costumam ser lentos demais para serem práticos de qualquer forma, então o Phi-4 Mini vence por padrão.',
+            a: 'Depende do modelo de 7B com o qual você compara, e este guia não mediu o Phi-4 Mini contra nenhum deles. O relatório técnico da Microsoft sobre a família Phi-4 apresenta bons resultados de raciocínio para o tamanho, graças a uma mistura de treinamento rica em dados sintéticos. Modelos mais novos de 7B–8B ainda podem estar à frente em conhecimento geral. No celular, modelos de 7B costumam ser lentos demais para serem práticos, então teste o Phi-4 Mini com seus próprios prompts.',
           },
           {
             q: 'O SmolLM 2 consegue rodar em um celular de 4 anos atrás?',
@@ -2540,7 +2540,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: 'Für die App-Seite lesen Sie die iPhone- und Android-Parallelführer – sie zeigen, welche Apps diese Modelle auf welcher Plattform tatsächlich anbieten. App-Verfügbarkeit hinkt der Modellverfügbarkeit manchmal hinterher: Gemma 3 4B war sechs Monate vor PocketPal AIs Ein-Tap-Downloader auf Hugging Face verfügbar. Wenn ein Modell nicht in der kuratierten Liste Ihrer App aufgeführt ist, kann es in der Regel als GGUF von Hugging Face sideloadet werden.',
+            text: 'Für die App-Seite lesen Sie die iPhone- und Android-Parallelführer – sie zeigen, welche Apps diese Modelle auf welcher Plattform tatsächlich anbieten. App-Verfügbarkeit hinkt der Modellverfügbarkeit manchmal hinterher. Wenn ein Modell nicht in der kuratierten Liste Ihrer App aufgeführt ist, kann es in der Regel als GGUF von Hugging Face sideloadet werden.',
           },
         ],
         image: '/images/mobile-llm-models-per-tier-verdict-de.svg',
@@ -2602,7 +2602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Mehrere Quantisierungsvarianten desselben Modells herunterladen.** Wählen Sie Q4_K_M und hören Sie auf. Fünf GB redundanter Q5/Q6-Varianten auf einem 256-GB-Smartphone sind verschwendeter Speicherplatz, und die Qualitätsunterschiede sind im alltäglichen Chat nicht wahrnehmbar.',
           '**SmolLM 2 1.7B für mehrstufige Schlussfolgerung verwenden.** Es ist das schnellste Modell, aber nicht das klügste. Für Chain-of-Thought-Aufgaben (Mathematik, Planung, komplexe Schlussfolgerung) verwenden Sie Phi-4 Mini, auch wenn die langsameren Tokens/Sek. frustrierend wirken. Geschwindigkeit ohne Qualität ist nur eine schnellere falsche Antwort.',
           '**Phi-4 Mini für nicht-englische Ausgabe ohne mehrsprachigen Prompt-Präfix verwenden.** Die Qualität kann je nach Sprache abweichen, und dieser Leitfaden enthält dazu keine Messung. Nennen Sie die Ausgabesprache im Prompt und probieren Sie bei schwachem Ergebnis Qwen3 1.7B.',
-          '**Cloud-KI-Qualität von diesen Modellen erwarten.** Alle sechs sind 1B–4B, was ca. 60–80 % der Fähigkeiten von GPT-5.5 bei Chat-Aufgaben bedeutet und weit weniger bei komplexer Schlussfolgerung. Nutzen Sie sie wofür sie geeignet sind (privater Chat, Zusammenfassung, Textentwurf, Übersetzung) und verwenden Sie Cloud oder Remote-Verbindung für alles, was ein 70B+-Modell erfordert.',
+          '**Cloud-KI-Qualität von diesen Modellen erwarten.** Alle sechs sind 1B–4B, erwarten Sie daher deutlich schwächere Ergebnisse als von großen Cloud-Modellen, besonders bei komplexen Schlussfolgerungen. Nutzen Sie sie wofür sie geeignet sind (privater Chat, Zusammenfassung, Textentwurf, Übersetzung) und verwenden Sie Cloud oder Remote-Verbindung für alles, was ein 70B+-Modell erfordert.',
           '**Phi-4 Mini (3.8B) mit dem älteren Phi-3 Mini (3.8B) verwechseln.** Sie teilen sich eine Parameteranzahl, aber Phi-4 Minis Trainingsdaten und Chat-Template sind anders. Bestätigen Sie immer die Modell-ID im GGUF-Dateinamen – `phi-4-mini-instruct`, nicht `phi-3-mini-4k-instruct`.',
         ],
       },
@@ -2645,7 +2645,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Übertrifft Phi-4 Mini wirklich 7B-Modelle auf dem Smartphone?',
-            a: 'Es übertrifft ältere 7B-Modelle (Llama 3.1 8B, Mistral Small v0.1) auf Standardbenchmarks wie MMLU und Schlussfolgerungsaufgaben trotz seiner halben Größe. Es übertrifft NICHT aktuelle 7B-Modelle (Llama 3.1 8B, Mistral Small v0.3) bei der Rohleistung – diese führen noch bei breitem Wissen und komplexer Schlussfolgerung. Der Grund, warum Phi-4 Mini über seinen Gewicht kämpft, ist Microsofts Trainings-Datenmix (reich an synthetischen Schlussfolgerungsketten und hochwertigem Text). Auf Smartphones sind 7B-Modelle meist zu langsam für die Praxis, sodass Phi-4 Mini standardmäßig gewinnt.',
+            a: 'Das hängt davon ab, mit welchem 7B-Modell Sie vergleichen, und dieser Leitfaden hat Phi-4 Mini gegen keines gemessen. Der technische Bericht von Microsoft zur Phi-4-Familie berichtet starke Schlussfolgerungsergebnisse für diese Größe, dank eines Trainingsmixes mit vielen synthetischen Daten. Neuere 7B–8B-Modelle können beim breiten Wissen weiterhin vorne liegen. Auf Smartphones sind 7B-Modelle meist zu langsam für die Praxis, testen Sie Phi-4 Mini daher mit Ihren eigenen Prompts.',
           },
           {
             q: 'Läuft SmolLM 2 auf einem 4 Jahre alten Smartphone?',
@@ -2721,7 +2721,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Muss ich bei der Nutzung lokaler LLM-Modelle auf dem Smartphone die DSGVO beachten?',
-            a: 'Für private Nutzung ohne Verarbeitung personenbezogener Daten Dritter bestehen keine DSGVO-Pflichten. Alle sechs Modelle können vollständig On-Device laufen; sofern auch die App selbst keine Daten überträgt, verlassen die Eingaben das Gerät nicht. Für gewerbliche oder berufliche Anwendungen – etwa wenn Sie Kundendaten oder Mitarbeiterdokumente durch das Modell verarbeiten – gelten die Pflichten der DSGVO weiterhin, etwa zu Rechtsgrundlage und Datensicherheit. Findet die Inferenz ausschließlich lokal statt, ist für diesen Schritt kein Auftragsverarbeitungsvertrag (Artikel 28) mit einem Cloud-Anbieter nötig.',
+            a: 'Das hängt von Ihrer Nutzung ab. Rein private oder familiäre Tätigkeiten fallen in der Regel unter die Haushaltsausnahme der DSGVO (Art. 2 Abs. 2 lit. c); dies ist keine Rechtsberatung. Alle sechs Modelle können vollständig On-Device laufen; sofern auch die App selbst keine Daten überträgt, verlassen die Eingaben das Gerät nicht. Für gewerbliche oder berufliche Anwendungen – etwa wenn Sie Kundendaten oder Mitarbeiterdokumente durch das Modell verarbeiten – gelten die Pflichten der DSGVO weiterhin, etwa zu Rechtsgrundlage und Datensicherheit. Findet die Inferenz ausschließlich lokal statt, ist für diesen Schritt in der Regel kein Auftragsverarbeitungsvertrag (Artikel 28) mit einem Cloud-Anbieter nötig. Klären Sie Ihren Fall mit Ihrem Datenschutzbeauftragten.',
           },
           {
             q: 'Sind diese mobilen KI-Modelle für den deutschen Mittelstand geeignet?',
@@ -3290,7 +3290,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Télécharger plusieurs variantes de quantisation du même modèle.** Choisissez Q4_K_M et arrêtez-vous là. Cinq Go de variantes Q5/Q6 redondantes sont du stockage gaspillé, et les différences de qualité sont imperceptibles en chat quotidien.',
           '**Utiliser SmolLM 2 1.7B pour le raisonnement multi-étapes.** C\'est le modèle le plus rapide, pas le plus intelligent. Pour les tâches chain-of-thought (maths, planification, raisonnement complexe), utilisez Phi-4 Mini même si les tokens/sec plus lents semblent frustrants.',
           '**Demander une sortie non-anglophone à Phi-4 Mini sans préfixe multilingue.** La qualité peut varier selon la langue, et ce guide ne présente aucune comparaison mesurée. Indiquez la langue de sortie dans le prompt et, si le résultat est faible, essayez Qwen3 1.7B.',
-          '**Attendre une qualité cloud de ces modèles.** Les six sont des modèles 1B–4B, soit environ 60–80 % des capacités de GPT-5.5 sur les tâches de chat. Utilisez-les pour ce qu\'ils font bien (chat privé, résumé, rédaction, traduction) et le cloud pour ce qui nécessite un modèle 70B+.',
+          '**Attendre une qualité cloud de ces modèles.** Les six sont des modèles 1B–4B, attendez-vous donc à des résultats nettement inférieurs à ceux des grands modèles cloud, surtout en raisonnement complexe. Utilisez-les pour ce qu\'ils font bien (chat privé, résumé, rédaction, traduction) et le cloud pour ce qui nécessite un modèle 70B+.',
           '**Confondre Phi-4 Mini (3.8B) avec l\'ancien Phi-3 Mini (3.8B).** Ils partagent un nombre de paramètres mais le mix de données et le chat template de Phi-4 Mini sont différents. Vérifiez toujours l\'identifiant du modèle dans le nom de fichier GGUF — `phi-4-mini-instruct` et non `phi-3-mini-4k-instruct`.',
         ],
       },
@@ -3333,7 +3333,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Phi-4 Mini surpasse-t-il vraiment les modèles 7B sur smartphone ?',
-            a: 'Il surpasse les anciens modèles 7B (Llama 3.1 8B, Mistral Small v0.1) sur les benchmarks standard comme MMLU malgré sa taille deux fois inférieure. Il ne surpasse PAS les modèles 7B actuels (Llama 3.1 8B, Mistral Small v0.3) en capacité brute. La raison pour laquelle Phi-4 Mini se bat au-dessus de sa catégorie est le mix de données d\'entraînement Microsoft, riche en chaînes de raisonnement synthétiques. Sur smartphone, les modèles 7B sont généralement trop lents pour être pratiques, donc Phi-4 Mini gagne par défaut.',
+            a: 'Cela dépend du modèle 7B auquel vous le comparez, et ce guide n’a mesuré Phi-4 Mini face à aucun d’eux. Le rapport technique de Microsoft sur la famille Phi-4 fait état de bons résultats de raisonnement pour sa taille, grâce à un mélange d’entraînement riche en données synthétiques. Des modèles 7B–8B plus récents peuvent rester devant sur les connaissances générales. Sur smartphone, les modèles 7B sont généralement trop lents pour être pratiques : testez Phi-4 Mini avec vos propres requêtes.',
           },
           {
             q: 'SmolLM 2 peut-il tourner sur un téléphone de 4 ans ?',
@@ -3970,7 +3970,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**同じモデルの複数の量子化バリアントをダウンロードする。** Q4_K_Mを選んで止めてください。256GBのスマートフォンに5GB以上の冗長なQ5/Q6バリアントは無駄なストレージであり、品質の差は日常のチャットでは知覚できません。',
           '**多段階推論にSmolLM 2 1.7Bを使用する。** 最速のモデルですが、最も賢いわけではありません。chain-of-thoughtタスク（数学、計画、複雑な推論）では、遅いtokens/secが気になっても、Phi-4 Miniを使用してください。品質のない速度はただ速い間違いの答えです。',
           '**多言語プロンプトプレフィックスなしでPhi-4 Miniに英語以外の出力を求める。** 品質は言語によって異なる可能性があり、このガイドには実測した比較結果がありません。プロンプトで出力言語を指定し、結果が弱い場合はQwen3 1.7Bを試してください。',
-          '**これらのモデルにクラウドAI品質を期待する。** 6つすべてが1B〜4Bであり、チャットタスクでGPT-5.5の能力の約60〜80%、複雑な推論ではそれよりはるかに少ないです。得意なこと（プライベートチャット、要約、下書き、翻訳）に使用し、70B以上のモデルが必要なことにはクラウドまたはリモート接続を使用してください。',
+          '**これらのモデルにクラウドAI品質を期待する。** 6つすべてが1B〜4Bであり、大型のクラウドモデルに比べて明らかに劣る結果を想定してください。特に複雑な推論で差が出ます。得意なこと（プライベートチャット、要約、下書き、翻訳）に使用し、70B以上のモデルが必要なことにはクラウドまたはリモート接続を使用してください。',
           '**Phi-4 Mini（3.8B）を古いPhi-3 Mini（3.8B）と混同する。** パラメータ数は共有していますが、Phi-4 Miniの学習データとchat templateは異なります。GGUFファイル名のモデル識別子を常に確認してください — `phi-3-mini-4k-instruct`ではなく`phi-4-mini-instruct`。',
         ],
       },
@@ -4013,7 +4013,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Phi-4 MiniはiPhone上で7Bモデルを本当に上回りますか？',
-            a: '半分のサイズにもかかわらず、MMULや推論タスクなどの標準ベンチマークで古い7Bモデル（Llama 3.1 8B、Mistral Small v0.1）を上回ります。現在の7Bモデル（Llama 3.1 8B、Mistral Small v0.3）の生の能力は上回りません — それらはまだ広い知識と複雑な推論でリードしています。Phi-4 Miniが重量以上に戦える理由はMicrosoftの学習データミックス（合成推論チェーンと高品質テキストに豊富）です。スマートフォンでは7Bモデルは通常実用的には遅すぎるため、Phi-4 Miniがデフォルトで勝ちます。',
+            a: '比較する7Bモデルによって異なり、本ガイドではPhi-4 Miniをいずれのモデルとも実測比較していません。MicrosoftのPhi-4ファミリーの技術報告書は、合成データを多く含む学習データにより、サイズの割に高い推論性能を報告しています。新しい7B〜8Bモデルは幅広い知識では依然として上回る可能性があります。スマートフォンでは7Bモデルは通常遅すぎて実用的でないため、Phi-4 Miniを自分のプロンプトで試してください。',
           },
           {
             q: 'SmolLM 2は4年前のスマートフォンで動作しますか？',
@@ -4588,7 +4588,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'tip',
-            text: '关于应用侧，请查阅iPhone和Android姐妹指南——它们介绍了哪些应用实际上在每个平台上支持这些模型。应用可用性有时滞后于模型可用性：Gemma 3 4B在PocketPal AI添加一键下载器的六个月前就已上线Hugging Face。如果模型不在应用的精选列表中，通常可以从Hugging Face以GGUF格式旁加载。',
+            text: '关于应用侧，请查阅iPhone和Android姐妹指南——它们介绍了哪些应用实际上在每个平台上支持这些模型。应用可用性有时滞后于模型可用性。如果模型不在应用的精选列表中，通常可以从Hugging Face以GGUF格式旁加载。',
           },
         ],
         image: '/images/mobile-llm-models-per-tier-verdict-zh.svg',
@@ -4650,7 +4650,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**下载同一模型的多个量化版本。** 选择Q4_K_M就停手。256GB手机上5GB以上的冗余Q5/Q6版本是浪费空间，日常聊天中质量差异根本感知不到。',
           '**用SmolLM 2 1.7B进行多步推理。** 它是最快的模型，但不是最智能的。对于chain-of-thought任务（数学、规划、复杂推理），即使较慢的tokens/sec让人沮丧也要使用Phi-4 Mini。没有质量的速度只是更快地给出错误答案。',
           '**不加多语言提示前缀就让Phi-4 Mini输出非英语内容。** 输出质量可能因语言而异，本指南没有提供实测对比。请在提示词中指明输出语言；如果结果较弱，可以试试 Qwen3 1.7B。',
-          '**期望这些模型达到云端AI质量。** 六款模型都是1B–4B，在聊天任务上大约是GPT-5.5能力的60–80%，复杂推理上差距更大。将它们用于擅长的场景（私人聊天、摘要、写作、翻译），需要70B以上模型的任务使用云端或远程连接。',
+          '**期望这些模型达到云端AI质量。** 六款模型都是1B–4B，其效果应明显弱于大型云端模型，复杂推理上尤其如此。将它们用于擅长的场景（私人聊天、摘要、写作、翻译），需要70B以上模型的任务使用云端或远程连接。',
           '**将Phi-4 Mini（3.8B）与旧款Phi-3 Mini（3.8B）混淆。** 两者参数量相同，但Phi-4 Mini的训练数据和chat template不同。始终确认GGUF文件名中的模型标识符——是`phi-4-mini-instruct`而非`phi-3-mini-4k-instruct`。',
         ],
       },
@@ -4693,7 +4693,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Phi-4 Mini真的能在手机上超越7B模型吗？',
-            a: '它在MMLU和推理任务等标准基准测试上超越旧款7B模型（Llama 3.1 8B、Mistral Small v0.1），尽管只有一半大小。它不能超越当前7B模型（Llama 3.1 8B、Mistral Small v0.3）的原始能力——后者在广泛知识和复杂推理上仍然领先。Phi-4 Mini能超重发挥的原因是微软的训练数据组合（富含合成推理链和高质量文本）。在手机上，7B模型通常太慢而不实用，所以Phi-4 Mini默认胜出。',
+            a: '这取决于你拿哪款7B模型来比较，本指南没有将Phi-4 Mini与任何7B模型进行实测对比。微软关于Phi-4系列的技术报告称，得益于以合成数据为主的训练组合，其推理成绩相对于体量表现出色。较新的7B–8B模型在知识广度上仍可能领先。在手机上，7B模型通常太慢而不实用，建议用你自己的提示词测试Phi-4 Mini。',
           },
           {
             q: 'SmolLM 2能在4年前的手机上运行吗？',
@@ -5225,7 +5225,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**تنزيل نسخ تكميم متعددة من نفس النموذج.** اختر Q4_K_M وتوقف. نسخ Q5/Q6 الزائدة على هاتف بذاكرة 256 جيجابايت تُضيّع المساحة، والفرق في الجودة لا يُلاحَظ في محادثة عادية.',
           '**استخدام SmolLM 2 1.7B في الاستدلال متعدد الخطوات.** هو الأسرع لكن ليس الأذكى. للمهام التي تستلزم التفكير بسلاسل المنطق (الرياضيات، التخطيط، الاستدلال المعقد)، استخدم Phi-4 Mini حتى لو كانت الرموز/الثانية أبطأ. السرعة بلا جودة تعني الوصول إلى إجابات خاطئة بسرعة أكبر فحسب.',
           '**توقع إخراج غير إنجليزي من Phi-4 Mini بدون بادئة متعددة اللغات.** Phi-4 Mini يتعامل مع اللغات الأوروبية الشائعة بصعوبة، لكن إخراجه باللغة العربية أو الصينية أو اليابانية متقطع. للاستخدام متعدد اللغات، ثبّت Qwen3 1.7B جنبًا إلى جنب مع Phi-4 Mini وبدّل بحسب اللغة.',
-          '**توقع جودة ذكاء اصطناعي سحابي من هذه النماذج.** النماذج الستة كلها 1B–4B، وهي تُنتج ما بين 60–80% من قدرة نماذج 70B أو أكثر في مهام الدردشة، وأقل من ذلك في الاستدلال المعقد. استخدمها فيما تُتقنه (دردشة خاصة، تلخيص، كتابة، ترجمة)، واستخدم السحابة أو الاتصال عن بُعد للمهام التي تتطلب نماذج 70B أو أكبر.',
+          '**توقع جودة ذكاء اصطناعي سحابي من هذه النماذج.** النماذج الستة كلها 1B–4B، لذا توقّع نتائج أضعف بوضوح من نتائج النماذج السحابية الكبيرة، خاصةً في الاستدلال المعقد. استخدمها فيما تُتقنه (دردشة خاصة، تلخيص، كتابة، ترجمة)، واستخدم السحابة أو الاتصال عن بُعد للمهام التي تتطلب نماذج 70B أو أكبر.',
           '**الخلط بين Phi-4 Mini (3.8B) وPhi-3 Mini القديم (3.8B).** حجم المعاملات متطابق لكن بيانات التدريب وقالب الدردشة مختلفان. تأكد دائمًا من معرف النموذج في اسم ملف GGUF — "phi-4-mini-instruct" وليس "phi-3-mini-4k-instruct".',
         ],
       },
@@ -5268,7 +5268,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يتفوق Phi-4 Mini فعلًا على نماذج 7B على الهاتف؟',
-            a: 'يتفوق على نماذج 7B أقدم (Llama 3.1 8B وMistral Small v0.1) في المعايير القياسية كـ MMLU ومهام الاستدلال رغم أنه نصف الحجم. لا يتفوق على نماذج 7B حديثة (Llama 3.1 8B وMistral Small v0.3) في القدرة الخام — تلك لا تزال تتقدم في المعرفة الواسعة والاستدلال المعقد. سبب تفوق Phi-4 Mini النسبي هو مزيج بيانات التدريب من Microsoft (غني بسلاسل التفكير الاصطناعية والنصوص عالية الجودة). على الهاتف، نماذج 7B بطيئة جدًا في الغالب لتكون عملية، فيفوز Phi-4 Mini تلقائيًا.',
+            a: 'يعتمد ذلك على نموذج 7B الذي تقارن به، ولم يقِس هذا الدليل أداء Phi-4 Mini مقابل أيٍّ منها. يفيد التقرير التقني من Microsoft عن عائلة Phi-4 بنتائج قوية في الاستدلال قياساً إلى الحجم، بفضل مزيج تدريب غني بالبيانات الاصطناعية. وقد تظل نماذج 7B–8B الأحدث متقدمة في المعرفة العامة. على الهاتف تكون نماذج 7B عادةً أبطأ من أن تكون عملية، لذا جرّب Phi-4 Mini بموجّهاتك الخاصة.',
           },
           {
             q: 'هل يعمل SmolLM 2 على هاتف عمره 4 سنوات؟',
@@ -5920,7 +5920,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**같은 모델의 여러 양자화 변형 다운로드.** Q4_K_M을 선택하고 거기서 멈추십시오. 일상 채팅에서 품질 차이는 인지되지 않습니다.',
           '**다단계 추론에 SmolLM 2 1.7B 사용.** 가장 빠른 모델이지만 가장 스마트한 모델이 아닙니다. 복잡한 추론에는 Phi-4 Mini를 사용하십시오. 품질 없는 속도는 그냥 더 빠른 오답일 뿐입니다.',
           '**다국어 프리픽스 없이 Phi-4 Mini에 다른 언어 출력 요청.** 품질은 언어에 따라 다를 수 있으며 이 가이드에는 실측 비교가 없습니다. 프롬프트에 출력 언어를 지정하고, 결과가 약하면 Qwen3 1.7B를 시험해 보십시오.',
-          '**이 모델들에서 클라우드 AI 수준의 품질 기대.** 채팅 작업에서 GPT-5.5 용량의 약 60–80%입니다. 잘하는 것(비공개 채팅, 요약, 작성, 번역)에 사용하고 70B 이상이 필요한 것에는 클라우드를 사용하십시오.',
+          '**이 모델들에서 클라우드 AI 수준의 품질 기대.** 대형 클라우드 모델보다 결과가 눈에 띄게 떨어질 수 있으며, 특히 복잡한 추론에서 그렇습니다. 잘하는 것(비공개 채팅, 요약, 작성, 번역)에 사용하고 70B 이상이 필요한 것에는 클라우드를 사용하십시오.',
           '**Phi-4 Mini (3.8B)를 구형 Phi-3 Mini (3.8B)와 혼동.** 파라미터 수는 같지만 훈련 데이터와 채팅 템플릿이 다릅니다. GGUF 파일 이름에서 모델 식별자를 항상 확인하십시오.',
         ],
       },
@@ -5963,7 +5963,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Phi-4 Mini가 정말 폰에서 7B 모델을 능가합니까?',
-            a: '구형 7B 모델보다는 표준 벤치마크에서 능가합니다. 최신 7B 모델보다는 원시 용량에서 여전히 뒤집니다. Phi-4 Mini가 크기 이상의 성능을 내는 이유는 Microsoft의 훈련 데이터 조합입니다. 폰에서 7B 모델은 어차피 실용적이지 않을 정도로 느리기 때문에 Phi-4 Mini가 기본적으로 승리합니다.',
+            a: '어떤 7B 모델과 비교하느냐에 따라 다르며, 이 가이드는 Phi-4 Mini를 어떤 7B 모델과도 직접 측정 비교하지 않았습니다. Microsoft의 Phi-4 제품군 기술 보고서는 합성 데이터가 많은 학습 구성 덕분에 크기에 비해 추론 성능이 우수하다고 보고합니다. 최신 7B–8B 모델은 폭넓은 지식에서 여전히 앞설 수 있습니다. 스마트폰에서 7B 모델은 대체로 너무 느려 실용적이지 않으므로, 자신의 프롬프트로 Phi-4 Mini를 시험해 보십시오.',
           },
           {
             q: 'SmolLM 2가 4년 된 폰에서 구동됩니까?',

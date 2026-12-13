@@ -442,7 +442,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '**ControlNet**', 'Link': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', 'Description': 'Precise control over image generation with spatial guidance — no releases, push 2024 (2+ yrs)', 'License': 'Apache 2.0', 'Stars': '34.1k'},
           { 'Tool': '**Real-ESRGAN**', 'Link': '[github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)', 'Description': 'AI upscaler for high-quality image enlargement — no release since 2022 (4+ yrs)', 'License': 'BSD 3-Clause', 'Stars': '36.7k'},
           { 'Tool': '**AnimateDiff**', 'Link': '[github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)', 'Description': 'Video generation from Stable Diffusion text prompts — no releases, push 2024 (2+ yrs)', 'License': 'Apache 2.0', 'Stars': '12.2k'},
-          { 'Tool': '**DALL-E 3 Local (via Ollama Vision)**', 'Link': '[ollama.com](https://ollama.com)', 'Description': 'Local image generation via compatible Ollama models', 'License': 'Unspecified' },
           { 'Tool': '[**DiffusionBee**](/power-local-llm/diffusionbee-review)', 'Link': '[diffusionbee.com](https://diffusionbee.com)', 'Description': 'One-click Mac app for local Stable Diffusion', 'License': 'AGPL 3.0', 'Stars': '13.6k'},
           { 'Tool': '[**DiffusionBear**](/power-local-llm/diffusionbear-review)', 'Link': '[diffusionbear.com](https://www.diffusionbear.com)', 'Description': 'Free MIT-licensed image studio for Apple silicon Macs, built on MLX', 'License': 'MIT', 'Stars': '34'},
           { 'Tool': '[**Modly**](/power-local-llm/modly-review)', 'Link': '[modly3d.app](https://modly3d.app)', 'Description': 'Desktop image-to-3D and prompt-to-3D generator on your own GPU, models as extensions, exports GLB, OBJ, STL, PLY', 'License': 'MIT' },
@@ -563,7 +562,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Which tools support multi-user / team setups?',
-            a: 'Open WebUI, LibreChat, h2oGPT, AnythingLLM (with admin features enabled), and Dify are designed for multi-user use, with role-based access and per-user conversation history. vLLM is the right serving layer underneath when concurrent inference matters — it batches requests across users for throughput unattainable on Ollama at concurrency above ~3.',
+            a: 'Open WebUI, LibreChat, h2oGPT, AnythingLLM (with admin features enabled), and Dify are designed for multi-user use, with role-based access and per-user conversation history. vLLM is the right serving layer underneath when concurrent inference matters — it batches requests across users and is built for higher throughput than Ollama under many simultaneous requests.',
           },
           {
             q: 'How often does this directory get updated?',
@@ -1054,7 +1053,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '**ControlNet**', 'Link': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', 'Beschreibung': 'Präzise Steuerung der Bildgenerierung mit räumlicher Führung — keine Releases, letzter Push 2024 (2+ Jahren)', 'Lizenz': 'Apache 2.0', 'Sterne': '34.1k'},
           { 'Tool': '**Real-ESRGAN**', 'Link': '[github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)', 'Beschreibung': 'KI-Upscaler für hochwertige Bildvergrößerung — kein Release seit 2022 (4+ Jahren)', 'Lizenz': 'BSD 3-Clause', 'Sterne': '36.7k'},
           { 'Tool': '**AnimateDiff**', 'Link': '[github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)', 'Beschreibung': 'Videogenerierung aus Stable-Diffusion-Textprompts — keine Releases, letzter Push 2024 (2+ Jahren)', 'Lizenz': 'Apache 2.0', 'Sterne': '12.2k'},
-          { 'Tool': '**DALL-E 3 Local (via Ollama Vision)**', 'Link': '[ollama.com](https://ollama.com)', 'Beschreibung': 'Lokale Bildgenerierung über kompatible Ollama-Modelle', 'Lizenz': 'Unspecified' },
           { 'Tool': '[**DiffusionBee**](/de/power-local-llm/diffusionbee-review)', 'Link': '[diffusionbee.com](https://diffusionbee.com)', 'Beschreibung': 'Mac-App per Klick für lokales Stable Diffusion', 'Lizenz': 'AGPL 3.0', 'Sterne': '13.6k'},
           { 'Tool': '[**DiffusionBear**](/de/power-local-llm/diffusionbear-review)', 'Link': '[diffusionbear.com](https://www.diffusionbear.com)', 'Beschreibung': 'Kostenloses MIT-lizenziertes Bildstudio für Apple-Silicon-Macs auf MLX-Basis', 'Lizenz': 'MIT', 'Sterne': '34'},
           { 'Tool': '[**Modly**](/de/power-local-llm/modly-review)', 'Link': '[modly3d.app](https://modly3d.app)', 'Beschreibung': 'Desktop-Generator für Bild-zu-3D und Prompt-zu-3D auf Ihrer eigenen GPU, Modelle als Erweiterungen, Export als GLB, OBJ, STL, PLY', 'Lizenz': 'MIT' },
@@ -1121,7 +1119,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-current',
         title: 'Aktualität des Verzeichnisses',
         content:
-          '**Einträge werden aktualisiert, wenn sich Projekte, Preise, Lizenzen, Plattformen oder Hardware-Anforderungen ändern.** Größere strukturelle Überprüfungen finden vierteljährlich statt. Ruhige Projekte bleiben gelistet, damit Sie sie weiterhin finden, sind aber gekennzeichnet: Liegt das bekannte letzte Update einer App mehr als 3 Monate zurück, erhält sie eine Warnung; nach 6 Monaten wird sie als wahrscheinlich inaktiv ausgegraut. Fehlt uns eine datierte Quelle für das letzte Update, wird keine Warnung angezeigt. Prüfen Sie die Seite des Projekts, bevor Sie sich darauf verlassen. Einen Vorschlag können Sie als Issue oder Pull Request im PromptQuorum-Repository einreichen, mit Projekt-URL, Lizenz und einer Beschreibung in einem Satz.\n\n**Hinweis für DACH-Unternehmen:** Für Organisationen in Deutschland, Österreich und der Schweiz empfiehlt sich der Einsatz von Tools mit MIT- oder Apache-2.0-Lizenz, da diese die klarste Rechtsgrundlage für den kommerziellen Einsatz bieten. Bei der Verarbeitung personenbezogener Daten ist zu prüfen, ob lokale Inferenz als Auftragsverarbeitung im Sinne von Art. 28 DSGVO einzustufen ist — in der Regel liegt sie außerhalb des Anwendungsbereichs, solange keine Daten das lokale System verlassen. Der BSI-Grundschutz-Katalog (insbesondere die Bausteine SYS und APP) bietet einen praxisnahen Rahmen für die Absicherung von Self-Hosted-LLM-Infrastruktur in deutschen Unternehmen. Diese Einschätzung ersetzt keine Rechtsberatung — für eine rechtsverbindliche Bewertung Ihrer konkreten Verarbeitungssituation konsultieren Sie einen auf DSGVO spezialisierten Rechtsanwalt oder Ihren Datenschutzbeauftragten.',
+          '**Einträge werden aktualisiert, wenn sich Projekte, Preise, Lizenzen, Plattformen oder Hardware-Anforderungen ändern.** Größere strukturelle Überprüfungen finden vierteljährlich statt. Ruhige Projekte bleiben gelistet, damit Sie sie weiterhin finden, sind aber gekennzeichnet: Liegt das bekannte letzte Update einer App mehr als 3 Monate zurück, erhält sie eine Warnung; nach 6 Monaten wird sie als wahrscheinlich inaktiv ausgegraut. Fehlt uns eine datierte Quelle für das letzte Update, wird keine Warnung angezeigt. Prüfen Sie die Seite des Projekts, bevor Sie sich darauf verlassen. Einen Vorschlag können Sie als Issue oder Pull Request im PromptQuorum-Repository einreichen, mit Projekt-URL, Lizenz und einer Beschreibung in einem Satz.\n\n**Hinweis für DACH-Unternehmen:** Für Organisationen in Deutschland, Österreich und der Schweiz empfiehlt sich der Einsatz von Tools mit MIT- oder Apache-2.0-Lizenz, da diese die klarste Rechtsgrundlage für den kommerziellen Einsatz bieten. Bei der Verarbeitung personenbezogener Daten ist zu prüfen, ob eine Auftragsverarbeitung im Sinne von Art. 28 DSGVO vorliegt — das ist in der Regel nicht der Fall, solange kein externer Dienstleister die Infrastruktur betreibt. Die DSGVO selbst gilt für die Verarbeitung personenbezogener Daten auch bei lokaler Inferenz. Der BSI-Grundschutz-Katalog (insbesondere die Bausteine SYS und APP) bietet einen praxisnahen Rahmen für die Absicherung von Self-Hosted-LLM-Infrastruktur in deutschen Unternehmen. Diese Einschätzung ersetzt keine Rechtsberatung — für eine rechtsverbindliche Bewertung Ihrer konkreten Verarbeitungssituation konsultieren Sie einen auf DSGVO spezialisierten Rechtsanwalt oder Ihren Datenschutzbeauftragten.',
       },
       sources: {
         id: 'sources',
@@ -1173,7 +1171,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Welche Tools unterstützen Multi-User- / Team-Setups?',
-            a: 'Open WebUI, LibreChat, h2oGPT, AnythingLLM (mit aktivierten Admin-Funktionen) und Dify sind für den Multi-User-Einsatz ausgelegt, mit rollenbasiertem Zugriff und nutzerspezifischem Gesprächsverlauf. vLLM ist die richtige Serving-Schicht darunter, wenn gleichzeitige Inferenz relevant ist — es bündelt Anfragen mehrerer Nutzer für einen Durchsatz, der mit Ollama bei mehr als ~3 gleichzeitigen Anfragen nicht erreichbar ist.',
+            a: 'Open WebUI, LibreChat, h2oGPT, AnythingLLM (mit aktivierten Admin-Funktionen) und Dify sind für den Multi-User-Einsatz ausgelegt, mit rollenbasiertem Zugriff und nutzerspezifischem Gesprächsverlauf. vLLM ist die richtige Serving-Schicht darunter, wenn gleichzeitige Inferenz relevant ist — es bündelt Anfragen mehrerer Nutzer und ist bei vielen gleichzeitigen Anfragen auf höheren Durchsatz als Ollama ausgelegt.',
           },
           {
             q: 'Wie häufig wird dieses Verzeichnis aktualisiert?',
@@ -1189,7 +1187,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Sind diese Tools für den deutschen Mittelstand geeignet?',
-            a: 'Ja — für mittelständische Unternehmen in Deutschland, Österreich und der Schweiz bieten lokale LLM-Stacks konkrete Vorteile: Datensouveränität (keine Cloud-Abhängigkeit, keine Datenübermittlung an US-Anbieter), planbare Kosten (keine token-basierten Nutzungsgebühren) und Anpassbarkeit (Feinabstimmung auf Branchensprache möglich). Empfohlene Einstiegskonfiguration für den Mittelstand: Ollama als Laufzeitumgebung, Open WebUI für den Team-Chat, AnythingLLM für interne Wissensdatenbanken. Für IT-Sicherheitsanforderungen nach BSI-Grundschutz empfiehlt sich der Einsatz von Tools mit MIT- oder Apache-2.0-Lizenz und eine Netzwerksegmentierung des LLM-Servers vom Produktionsnetz.',
+            a: 'Ja — für mittelständische Unternehmen in Deutschland, Österreich und der Schweiz bieten lokale LLM-Stacks konkrete Vorteile: Datensouveränität (bei rein lokaler Einrichtung keine Cloud-Abhängigkeit und keine Übermittlung der Eingaben an Cloud-Anbieter), planbare Kosten (keine token-basierten Nutzungsgebühren) und Anpassbarkeit (Feinabstimmung auf Branchensprache möglich). Empfohlene Einstiegskonfiguration für den Mittelstand: Ollama als Laufzeitumgebung, Open WebUI für den Team-Chat, AnythingLLM für interne Wissensdatenbanken. Für IT-Sicherheitsanforderungen nach BSI-Grundschutz empfiehlt sich der Einsatz von Tools mit MIT- oder Apache-2.0-Lizenz und eine Netzwerksegmentierung des LLM-Servers vom Produktionsnetz.',
           },
           {
             q: 'Welche lokalen LLM-Tools laufen auf Android und iOS?',
@@ -1670,7 +1668,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '**ControlNet**', 'Link': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', 'Description': 'Contrôle précis de la génération d\'images par guidage spatial', 'Licence': 'Apache 2.0', 'Étoiles': '34.1k'},
           { 'Tool': '**Real-ESRGAN**', 'Link': '[github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)', 'Description': 'Upscaler IA pour l\'agrandissement d\'images haute qualité', 'Licence': 'BSD 3-Clause', 'Étoiles': '36.7k'},
           { 'Tool': '**AnimateDiff**', 'Link': '[github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)', 'Description': 'Génération vidéo à partir de prompts texte Stable Diffusion', 'Licence': 'Apache 2.0', 'Étoiles': '12.2k'},
-          { 'Tool': '**DALL-E 3 Local (via Ollama Vision)**', 'Link': '[ollama.com](https://ollama.com)', 'Description': 'Génération d\'images locale via des modèles Ollama compatibles', 'Licence': 'Unspecified' },
           { 'Tool': '[**DiffusionBee**](/fr/power-local-llm/diffusionbee-review)', 'Link': '[diffusionbee.com](https://diffusionbee.com)', 'Description': 'App Mac en un clic pour Stable Diffusion local', 'Licence': 'AGPL 3.0', 'Étoiles': '13.6k'},
           { 'Tool': '[**DiffusionBear**](/fr/power-local-llm/diffusionbear-review)', 'Link': '[diffusionbear.com](https://www.diffusionbear.com)', 'Description': 'Studio d’images gratuit sous licence MIT pour Mac Apple silicon, basé sur MLX', 'Licence': 'MIT', 'Étoiles': '34'},
           { 'Tool': '[**Modly**](/fr/power-local-llm/modly-review)', 'Link': '[modly3d.app](https://modly3d.app)', 'Description': 'Générateur de bureau image-vers-3D et prompt-vers-3D sur votre propre GPU, modèles sous forme d\'extensions, export GLB, OBJ, STL, PLY', 'Licence': 'MIT' },
@@ -1736,7 +1733,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-current',
         title: 'Mise à jour du répertoire',
         content:
-          '**Les fiches sont mises à jour lorsque les projets, les prix, les licences, les plateformes ou la configuration matérielle requise changent.** Des révisions structurelles plus larges ont lieu chaque trimestre. Les projets peu actifs restent listés pour que vous puissiez les trouver, mais ils sont signalés : une application dont la dernière mise à jour connue date de plus de 3 mois porte un avertissement, et après 6 mois elle est grisée comme probablement inactive. Si nous n’avons pas de source datée pour la dernière mise à jour, aucun avertissement n’est affiché. Vérifiez la page du projet avant de vous y fier. Pour proposer un projet, ouvrez une issue ou une PR sur le dépôt PromptQuorum avec l’URL, la licence et une description en une phrase.\n\nLa CNIL recommande le recours à l\'IA locale pour le traitement de données professionnelles sensibles (données médicales, juridiques, financières) afin de limiter les transferts hors de l\'espace économique européen.',
+          '**Les fiches sont mises à jour lorsque les projets, les prix, les licences, les plateformes ou la configuration matérielle requise changent.** Des révisions structurelles plus larges ont lieu chaque trimestre. Les projets peu actifs restent listés pour que vous puissiez les trouver, mais ils sont signalés : une application dont la dernière mise à jour connue date de plus de 3 mois porte un avertissement, et après 6 mois elle est grisée comme probablement inactive. Si nous n’avons pas de source datée pour la dernière mise à jour, aucun avertissement n’est affiché. Vérifiez la page du projet avant de vous y fier. Pour proposer un projet, ouvrez une issue ou une PR sur le dépôt PromptQuorum avec l’URL, la licence et une description en une phrase.\n\nPour les données professionnelles sensibles (données médicales, juridiques, financières), l’inférence locale peut aider à limiter les transferts hors de l’Espace économique européen ; elle ne dispense pas de respecter le RGPD. Ceci ne constitue pas un avis juridique.',
       },
       sources: {
         id: 'sources',
@@ -1788,7 +1785,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quels outils supportent les setups multi-utilisateurs / équipe ?',
-            a: 'Open WebUI, LibreChat, h2oGPT, AnythingLLM (avec les fonctionnalités admin activées) et Dify sont conçus pour un usage multi-utilisateurs, avec contrôle d\'accès basé sur les rôles et historique de conversations par utilisateur. vLLM est la bonne couche de serving en dessous lorsque l\'inférence simultanée est importante — il regroupe les requêtes de plusieurs utilisateurs pour un débit inatteignable avec Ollama au-delà de ~3 requêtes simultanées.',
+            a: 'Open WebUI, LibreChat, h2oGPT, AnythingLLM (avec les fonctionnalités admin activées) et Dify sont conçus pour un usage multi-utilisateurs, avec contrôle d\'accès basé sur les rôles et historique de conversations par utilisateur. vLLM est la bonne couche de serving en dessous lorsque l\'inférence simultanée est importante — il regroupe les requêtes de plusieurs utilisateurs et est conçu pour un débit supérieur à celui d’Ollama lorsque les requêtes simultanées sont nombreuses.',
           },
           {
             q: 'À quelle fréquence ce répertoire est-il mis à jour ?',
@@ -2278,7 +2275,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '**ControlNet**', 'Link': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', '概要': '空間的ガイダンスによる画像生成の精密制御 — リリースなし、2024年にpush（2年以上）', 'ライセンス': 'Apache 2.0', 'スター': '34.1k'},
           { 'Tool': '**Real-ESRGAN**', 'Link': '[github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)', '概要': '高品質な画像拡大のためのAIアップスケーラー — 2022年以降リリースなし（4年以上）', 'ライセンス': 'BSD 3-Clause', 'スター': '36.7k'},
           { 'Tool': '**AnimateDiff**', 'Link': '[github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)', '概要': 'Stable Diffusionのテキストプロンプトからの動画生成 — リリースなし、2024年にpush（2年以上）', 'ライセンス': 'Apache 2.0', 'スター': '12.2k'},
-          { 'Tool': '**DALL-E 3 Local (via Ollama Vision)**', 'Link': '[ollama.com](https://ollama.com)', '概要': '対応するOllamaモデルによるローカル画像生成', 'ライセンス': 'Unspecified' },
           { 'Tool': '[**DiffusionBee**](/ja/power-local-llm/diffusionbee-review)', 'Link': '[diffusionbee.com](https://diffusionbee.com)', '概要': 'ローカルStable Diffusion向けワンクリックMacアプリ', 'ライセンス': 'AGPL 3.0', 'スター': '13.6k'},
           { 'Tool': '[**DiffusionBear**](/ja/power-local-llm/diffusionbear-review)', 'Link': '[diffusionbear.com](https://www.diffusionbear.com)', '概要': 'MLXベースの、Apple silicon Mac向け無料MITライセンス画像スタジオ', 'ライセンス': 'MIT', 'スター': '34'},
           { 'Tool': '[**Modly**](/ja/power-local-llm/modly-review)', 'Link': '[modly3d.app](https://modly3d.app)', '概要': 'ご自身のGPUで画像や文章から3Dを生成するデスクトップアプリ。モデルは拡張機能として追加し、GLB・OBJ・STL・PLYで書き出し', 'ライセンス': 'MIT' },
@@ -2345,7 +2341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'how-current',
         title: 'ディレクトリの最新性について',
         content:
-          '**プロジェクト、価格、ライセンス、対応プラットフォーム、ハードウェア要件が変わると、各エントリーを更新します。** より大きな構造的見直しは四半期ごとに行います。更新が止まっているプロジェクトも検索できるように掲載を続けますが、表示で区別します。確認できた最終更新から3か月を超えるアプリには警告が付き、6か月を超えると活動停止の可能性が高いものとしてグレー表示になります。最終更新日の根拠となる情報がない場合、警告は表示されません。利用前にプロジェクトの公式ページをご確認ください。掲載の提案は、プロジェクトURL、ライセンス、一文の説明を添えて、PromptQuorumリポジトリのissueまたはPRでお送りください。\n\n**日本・アジア太平洋地域のご利用について：** 経済産業省（METI）の「AI事業者ガイドライン」（2024年）は、企業がAI活用においてデータガバナンスとリスク管理を適切に実施することを求めています。ローカル推論はデータを自社システム内に留めるため、個人情報保護法（APPI）およびアジア太平洋地域のデータ越境規制（日本・シンガポール・マレーシア・韓国）への準拠において構造的に有利な構成です。エンタープライズ展開では、METIガイドラインに基づくリスク評価と、使用ツールのライセンス確認（特に商用利用時のAGPL条項）を推奨します。',
+          '**プロジェクト、価格、ライセンス、対応プラットフォーム、ハードウェア要件が変わると、各エントリーを更新します。** より大きな構造的見直しは四半期ごとに行います。更新が止まっているプロジェクトも検索できるように掲載を続けますが、表示で区別します。確認できた最終更新から3か月を超えるアプリには警告が付き、6か月を超えると活動停止の可能性が高いものとしてグレー表示になります。最終更新日の根拠となる情報がない場合、警告は表示されません。利用前にプロジェクトの公式ページをご確認ください。掲載の提案は、プロジェクトURL、ライセンス、一文の説明を添えて、PromptQuorumリポジトリのissueまたはPRでお送りください。\n\n**日本・アジア太平洋地域のご利用について：** 経済産業省（METI）の「AI事業者ガイドライン」（2024年）は、企業がAI活用においてデータガバナンスとリスク管理を適切に実施することを求めています。ローカル推論はデータを自社システム内に留めるため、個人情報保護法（APPI）やアジア太平洋地域のデータ越境規制への対応を進めやすい構成になり得ますが、それだけで準拠が保証されるわけではありません。エンタープライズ展開では、METIガイドラインに基づくリスク評価と、使用ツールのライセンス確認（特に商用利用時のAGPL条項）を推奨します。本内容は法的助言ではありません。',
       },
       sources: {
         id: 'sources',
@@ -2397,7 +2393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'マルチユーザー / チーム設定をサポートするツールはどれですか？',
-            a: 'Open WebUI、LibreChat、h2oGPT、AnythingLLM（管理機能有効時）、Difyはロールベースアクセスとユーザー別会話履歴を持つマルチユーザー向けに設計されています。同時推論が重要な場合、vLLMが適切なサービング層です — Ollamaでは同時接続3件超で達成できないスループットで複数ユーザーのリクエストをバッチ処理します。',
+            a: 'Open WebUI、LibreChat、h2oGPT、AnythingLLM（管理機能有効時）、Difyはロールベースアクセスとユーザー別会話履歴を持つマルチユーザー向けに設計されています。同時推論が重要な場合、vLLMが適切なサービング層です — 複数ユーザーのリクエストをバッチ処理し、同時リクエストが多い場合にOllamaより高いスループットを出せるように設計されています。',
           },
           {
             q: 'このディレクトリはどのくらいの頻度で更新されますか？',
@@ -2887,7 +2883,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '**ControlNet**', 'Link': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', '描述': '通过空间引导实现图像生成的精确控制——无新版本发布，最后一次代码推送在2024年（2年以上）', '许可证': 'Apache 2.0', '星标': '34.1k'},
           { 'Tool': '**Real-ESRGAN**', 'Link': '[github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)', '描述': 'AI图像放大工具，实现高质量图像放大——自2022年起无新版本发布（4年以上）', '许可证': 'BSD 3-Clause', '星标': '36.7k'},
           { 'Tool': '**AnimateDiff**', 'Link': '[github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)', '描述': '基于Stable Diffusion文本提示生成视频——无新版本发布，最后一次代码推送在2024年（2年以上）', '许可证': 'Apache 2.0', '星标': '12.2k'},
-          { 'Tool': '**DALL-E 3 Local (via Ollama Vision)**', 'Link': '[ollama.com](https://ollama.com)', '描述': '通过兼容的Ollama模型进行本地图像生成', '许可证': 'Unspecified' },
           { 'Tool': '[**DiffusionBee**](/zh/power-local-llm/diffusionbee-review)', 'Link': '[diffusionbee.com](https://diffusionbee.com)', '描述': '本地Stable Diffusion的一键式Mac应用', '许可证': 'AGPL 3.0', '星标': '13.6k'},
           { 'Tool': '[**DiffusionBear**](/zh/power-local-llm/diffusionbear-review)', 'Link': '[diffusionbear.com](https://www.diffusionbear.com)', '描述': '基于MLX、面向Apple silicon Mac的免费MIT许可图像工作室', '许可证': 'MIT', '星标': '34'},
           { 'Tool': '[**Modly**](/zh/power-local-llm/modly-review)', 'Link': '[modly3d.app](https://modly3d.app)', '描述': '在您自己的 GPU 上由图片或提示词生成 3D 的桌面应用，模型以扩展形式安装，可导出 GLB、OBJ、STL、PLY', '许可证': 'MIT' },
@@ -3006,7 +3001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '哪些工具支持多用户/团队使用场景？',
-            a: 'Open WebUI、LibreChat、h2oGPT、AnythingLLM（启用管理功能时）和Dify专为多用户设计，具备基于角色的访问控制和用户独立的对话历史。当并发推理性能至关重要时，vLLM是合适的服务层——它通过批处理多用户请求实现Ollama在并发超过约3个时无法达到的吞吐量。',
+            a: 'Open WebUI、LibreChat、h2oGPT、AnythingLLM（启用管理功能时）和Dify专为多用户设计，具备基于角色的访问控制和用户独立的对话历史。当并发推理性能至关重要时，vLLM是合适的服务层——它对多个用户的请求进行批处理，在大量并发请求下的设计吞吐量高于Ollama。',
           },
           {
             q: '本目录多久更新一次？',
@@ -3496,7 +3491,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Tool': '**ControlNet**', 'Link': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', 'Descripción': 'Control preciso sobre la generación de imágenes con guía espacial — sin lanzamientos, push 2024 (2+ años)', 'Licencia': 'Apache 2.0', 'Estrellas': '34.1k'},
           { 'Tool': '**Real-ESRGAN**', 'Link': '[github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)', 'Descripción': 'Escalador de imágenes con IA para ampliación de alta calidad — sin lanzamientos desde 2022 (4+ años)', 'Licencia': 'BSD 3-Clause', 'Estrellas': '36.7k'},
           { 'Tool': '**AnimateDiff**', 'Link': '[github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)', 'Descripción': 'Video generado desde prompts de texto de Stable Diffusion — sin lanzamientos, push 2024 (2+ años)', 'Licencia': 'Apache 2.0', 'Estrellas': '12.2k'},
-          { 'Tool': '**DALL-E 3 Local (via Ollama Vision)**', 'Link': '[ollama.com](https://ollama.com)', 'Descripción': 'Generación de imágenes local mediante modelos Ollama compatibles', 'Licencia': 'Unspecified' },
           { 'Tool': '[**DiffusionBee**](/es/power-local-llm/diffusionbee-review)', 'Link': '[diffusionbee.com](https://diffusionbee.com)', 'Descripción': 'App de Mac de un clic para Stable Diffusion local', 'Licencia': 'AGPL 3.0', 'Estrellas': '13.6k'},
           { 'Tool': '[**DiffusionBear**](/es/power-local-llm/diffusionbear-review)', 'Link': '[diffusionbear.com](https://www.diffusionbear.com)', 'Descripción': 'Estudio de imágenes gratuito con licencia MIT para Macs Apple silicon, basado en MLX', 'Licencia': 'MIT', 'Estrellas': '34'},
           { 'Tool': '[**Modly**](/es/power-local-llm/modly-review)', 'Link': '[modly3d.app](https://modly3d.app)', 'Descripción': 'Generador de escritorio de imagen a 3D y de prompt a 3D en tu propia GPU, modelos como extensiones, exporta GLB, OBJ, STL y PLY', 'Licencia': 'MIT' },
@@ -3615,7 +3609,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Qué herramientas soportan configuraciones multiusuario / de equipo?',
-            a: 'Open WebUI, LibreChat, h2oGPT, AnythingLLM (con funciones de administrador habilitadas) y Dify están diseñados para uso multiusuario, con control de acceso basado en roles e historial de conversaciones por usuario. vLLM es la capa de serving correcta por debajo cuando la inferencia concurrente importa — agrupa solicitudes de múltiples usuarios para un rendimiento inalcanzable con Ollama a una concurrencia por encima de ~3.',
+            a: 'Open WebUI, LibreChat, h2oGPT, AnythingLLM (con funciones de administrador habilitadas) y Dify están diseñados para uso multiusuario, con control de acceso basado en roles e historial de conversaciones por usuario. vLLM es la capa de serving correcta por debajo cuando la inferencia concurrente importa — agrupa solicitudes de múltiples usuarios y está diseñado para un rendimiento superior al de Ollama cuando hay muchas solicitudes simultáneas.',
           },
           {
             q: '¿Con qué frecuencia se actualiza este directorio?',
@@ -4119,7 +4113,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'Ferramenta': '**ControlNet**', 'Link': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', 'Descrição': 'Controle preciso sobre geração de imagens com orientação espacial — sem lançamentos, push 2024 (2+ anos)', 'Licença': 'Apache 2.0', 'Estrelas': '34.1k'},
           { 'Ferramenta': '**Real-ESRGAN**', 'Link': '[github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)', 'Descrição': 'Upscaler de IA para ampliação de imagens de alta qualidade — sem lançamento desde 2022 (4+ anos)', 'Licença': 'BSD 3-Clause', 'Estrelas': '36.7k'},
           { 'Ferramenta': '**AnimateDiff**', 'Link': '[github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)', 'Descrição': 'Geração de vídeo a partir de prompts de texto do Stable Diffusion — sem lançamentos, push 2024 (2+ anos)', 'Licença': 'Apache 2.0', 'Estrelas': '12.2k'},
-          { 'Ferramenta': '**DALL-E 3 Local (via Ollama Vision)**', 'Link': '[ollama.com](https://ollama.com)', 'Descrição': 'Geração de imagens local via modelos Ollama compatíveis', 'Licença': 'Unspecified' },
           { 'Ferramenta': '[**DiffusionBee**](/pt/power-local-llm/diffusionbee-review)', 'Link': '[diffusionbee.com](https://diffusionbee.com)', 'Descrição': 'App de Mac de um clique para Stable Diffusion local', 'Licença': 'AGPL 3.0', 'Estrelas': '13.6k'},
           { 'Ferramenta': '[**DiffusionBear**](/pt/power-local-llm/diffusionbear-review)', 'Link': '[diffusionbear.com](https://www.diffusionbear.com)', 'Descrição': 'Estúdio de imagens gratuito com licença MIT para Macs Apple silicon, baseado em MLX', 'Licença': 'MIT', 'Estrelas': '34'},
           { 'Ferramenta': '[**Modly**](/pt/power-local-llm/modly-review)', 'Link': '[modly3d.app](https://modly3d.app)', 'Descrição': 'Gerador de desktop de imagem para 3D e de prompt para 3D na sua própria GPU, modelos como extensões, exporta GLB, OBJ, STL e PLY', 'Licença': 'MIT' },
@@ -4238,7 +4231,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Quais ferramentas suportam configurações multiusuário / de equipe?',
-            a: 'Open WebUI, LibreChat, h2oGPT, AnythingLLM (com recursos de administrador habilitados) e Dify são projetados para uso multiusuário, com controle de acesso baseado em funções e histórico de conversas por usuário. vLLM é a camada de serving correta por baixo quando a inferência concorrente importa — ele agrupa solicitações de múltiplos usuários para um desempenho inatingível com Ollama em concorrência acima de ~3.',
+            a: 'Open WebUI, LibreChat, h2oGPT, AnythingLLM (com recursos de administrador habilitados) e Dify são projetados para uso multiusuário, com controle de acesso baseado em funções e histórico de conversas por usuário. vLLM é a camada de serving correta por baixo quando a inferência concorrente importa — ele agrupa solicitações de múltiplos usuários e foi projetado para uma vazão maior que a do Ollama quando há muitas solicitações simultâneas.',
           },
           {
             q: 'Com que frequência este diretório é atualizado?',
@@ -4741,7 +4734,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { 'الأداة': '**ControlNet**', 'الرابط': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', 'الوصف': 'تحكم دقيق في توليد الصور بتوجيه مكاني — لا إصدارات، آخر push في 2024 (عامان+)', 'الترخيص': 'Apache 2.0', 'النجوم': '34.1k'},
           { 'الأداة': '**Real-ESRGAN**', 'الرابط': '[github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)', 'الوصف': 'مُكبِّر صور بالذكاء الاصطناعي لتحسين جودة الصور — لا إصدار منذ 2022 (4 أعوام+)', 'الترخيص': 'BSD 3-Clause', 'النجوم': '36.7k'},
           { 'الأداة': '**AnimateDiff**', 'الرابط': '[github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)', 'الوصف': 'توليد فيديو من أوامر نصية عبر Stable Diffusion — لا إصدارات، آخر push في 2024 (عامان+)', 'الترخيص': 'Apache 2.0', 'النجوم': '12.2k'},
-          { 'الأداة': '**DALL-E 3 Local (via Ollama Vision)**', 'الرابط': '[ollama.com](https://ollama.com)', 'الوصف': 'توليد صور محلي عبر نماذج Ollama متوافقة', 'الترخيص': 'Unspecified' },
           { 'الأداة': '[**DiffusionBee**](/ar/power-local-llm/diffusionbee-review)', 'الرابط': '[diffusionbee.com](https://diffusionbee.com)', 'الوصف': 'تطبيق Mac بنقرة واحدة لتشغيل Stable Diffusion محليًا', 'الترخيص': 'AGPL 3.0', 'النجوم': '13.6k'},
           { 'الأداة': '[**DiffusionBear**](/ar/power-local-llm/diffusionbear-review)', 'Link': '[diffusionbear.com](https://www.diffusionbear.com)', 'الوصف': 'استوديو صور مجاني برخصة MIT لأجهزة Mac بمعالج Apple silicon، مبني على MLX', 'الترخيص': 'MIT', 'النجوم': '34'},
           { 'الأداة': '[**Modly**](/ar/power-local-llm/modly-review)', 'الرابط': '[modly3d.app](https://modly3d.app)', 'الوصف': 'مولّد لسطح المكتب من صورة أو وصف نصي إلى مجسم ثلاثي الأبعاد على بطاقتك الرسومية، النماذج كإضافات، تصدير GLB وOBJ وSTL وPLY', 'الترخيص': 'MIT' },
@@ -5367,7 +5359,6 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           { '도구': '**ControlNet**', '링크': '[github.com/lllyasviel/ControlNet](https://github.com/lllyasviel/ControlNet)', '설명': '공간적 가이드로 이미지 생성을 정밀 제어 — 릴리스 없음, 2024년 마지막 커밋(2년 이상)', '라이선스': 'Apache 2.0', '스타': '34.1k'},
           { '도구': '**Real-ESRGAN**', '링크': '[github.com/xinntao/Real-ESRGAN](https://github.com/xinntao/Real-ESRGAN)', '설명': '고품질 이미지 확대를 위한 AI 업스케일러 — 2022년 이후 릴리스 없음(4년 이상)', '라이선스': 'BSD 3-Clause', '스타': '36.7k'},
           { '도구': '**AnimateDiff**', '링크': '[github.com/guoyww/AnimateDiff](https://github.com/guoyww/AnimateDiff)', '설명': 'Stable Diffusion 텍스트 프롬프트 기반 영상 생성 — 릴리스 없음, 2024년 마지막 커밋(2년 이상)', '라이선스': 'Apache 2.0', '스타': '12.2k'},
-          { '도구': '**DALL-E 3 Local (via Ollama Vision)**', '링크': '[ollama.com](https://ollama.com)', '설명': '호환되는 Ollama 모델을 통한 로컬 이미지 생성', '라이선스': 'Unspecified' },
           { '도구': '[**DiffusionBee**](/ko/power-local-llm/diffusionbee-review)', '링크': '[diffusionbee.com](https://diffusionbee.com)', '설명': '로컬 Stable Diffusion을 위한 원클릭 Mac 앱', '라이선스': 'AGPL 3.0', '스타': '13.6k'},
           { '도구': '[**DiffusionBear**](/ko/power-local-llm/diffusionbear-review)', 'Link': '[diffusionbear.com](https://www.diffusionbear.com)', '설명': 'MLX 기반의 Apple silicon Mac용 무료 MIT 라이선스 이미지 스튜디오', '라이선스': 'MIT', '스타': '34'},
           { '도구': '[**Modly**](/ko/power-local-llm/modly-review)', '링크': '[modly3d.app](https://modly3d.app)', '설명': '내 GPU에서 이미지나 프롬프트로 3D를 생성하는 데스크톱 앱, 모델은 확장으로 추가, GLB·OBJ·STL·PLY 내보내기', '라이선스': 'MIT' },
@@ -5486,7 +5477,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '멀티유저 / 팀 설정을 지원하는 도구는 무엇입니까?',
-            a: 'Open WebUI, LibreChat, h2oGPT, AnythingLLM(관리자 기능 활성화 시), Dify는 역할 기반 접근 제어 및 사용자별 대화 기록이 있는 멀티유저 사용을 위해 설계되었습니다. vLLM은 동시 추론이 중요할 때 하부의 올바른 서빙 레이어입니다 — ~3 이상의 동시성에서 Ollama로는 달성할 수 없는 성능을 위해 여러 사용자의 요청을 배치 처리합니다.',
+            a: 'Open WebUI, LibreChat, h2oGPT, AnythingLLM(관리자 기능 활성화 시), Dify는 역할 기반 접근 제어 및 사용자별 대화 기록이 있는 멀티유저 사용을 위해 설계되었습니다. vLLM은 동시 추론이 중요할 때 하부의 올바른 서빙 레이어입니다 — 여러 사용자의 요청을 배치 처리하며, 동시 요청이 많을 때 Ollama보다 높은 처리량을 내도록 설계되었습니다.',
           },
           {
             q: '이 디렉토리는 얼마나 자주 업데이트됩니까?',
