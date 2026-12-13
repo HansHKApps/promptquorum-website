@@ -1,0 +1,1009 @@
+
+## 2026-12-13 (vs origin/main)
+- **For a Saudi-built local model, start with ALLaM 7B (NCAI/SDAIA, now under HUMAIN, Apache 2.0): it scored 74% on AraLingBench versus 51.3% for Qwen2.5-7B-Instruct, and it runs in Ollama through community GGUF files. Outside the Saudi line, also test Jais 3 (Abu Dhabi, October 2026). AceGPT and AceG
+- ALLaM 7B (Apache 2.0) is a Saudi Arabic-first model with public weights; it scored 74% on AraLingBench versus 51.3% for Qwen2.5-7B-Instruct.
+- If you want a Saudi Arabic AI on your own computer, ALLaM 7B is the free model to try first. Global models can write correct Arabic and still miss dialect or cultural context, so test with your own prompts.
+- **ALLaM 7B is the Saudi model you can host yourself:** built by NCAI/SDAIA (now under HUMAIN), Apache 2.0, with community GGUF files for Ollama and llama.cpp.
+- **Benchmark gap:** ALLaM-7B-Instruct scored 74% on AraLingBench, while Qwen2.5-7B-Instruct scored 51.3%, a gap of 22.7 percentage points.
+- **AceGPT (KAUST + CUHKSZ + SRIBD) is an older alternative:** the 7B/13B repository was last updated in February 2024 and the AceGPT-v2 (8B/32B/70B) repository in November 2024.
+- **Fluent is not the same as faithful:** in a 2026 dialogue study, the tested open models often answered in the wrong dialect; ALLaM-7B had the highest dialect accuracy among them, at 0.36.
+- **The benchmark evidence favors Arabic-focused models on linguistic tasks.** AraLingBench is a 150-question test of Arabic spelling, syntax, morphology, grammar and reading. ALLaM-7B-Instruct scored 74.0%, tied with its fine-tune Yehia-7B. Qwen2.5-7B-Instruct scored 51.3% and Qwen2.5-14B-Instruct 58
+- **Fine-tuning is not a free fix.** A 2026 dialogue study ([arXiv 2605.00119](https://arxiv.org/abs/2605.00119)) found that fine-tuning multilingual models raised judged answer quality, especially in Modern Standard Arabic (MSA), but lowered how often they actually replied in MSA. For country dialect
+- **Dialect handling is where models break down most visibly.** In the same study, strict dialect accuracy for the tested open models ran from 0.016 (Hala-9B) to 0.36 (ALLaM-7B), and GPT-5 reached 0.45. The same paper found ALLaM-7B behind some newer Arabic models on multiple-choice cultural questions
+- **Cultural and religious context is a documented weak point.** A survey of Arabic LLMs ([arXiv 2506.01340](https://arxiv.org/abs/2506.01340)) notes that English data "introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities", which can affect
+- **Check grammatical gender agreement yourself:** Arabic applies gender agreement to verbs, adjectives and pronouns differently from many European languages, so include it in your test prompts.
+- **ALLaM** was built by the National Center for AI (NCAI) at SDAIA and is now developed under HUMAIN, launched in May 2025. [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) is published under Apache 2.0 with a 4,096-token context. The 34B model powers HUMAIN Cha
+- **AceGPT** is a joint project of KAUST, the Chinese University of Hong Kong Shenzhen (CUHKSZ) and the Shenzhen Research Institute of Big Data (SRIBD). The original 7B/13B models are built on LLaMA 2 (tagged Apache 2.0; check the Llama 2 terms too) and were last updated on GitHub in February 2024. **
+- **Qwen2.5** is a multilingual alternative with broad language coverage, but its 7B and 14B versions trail ALLaM-7B on AraLingBench. The newer Qwen3 family is worth testing too.
+- **Jais 3** is **UAE-origin** (MBZUAI and Inception42, Abu Dhabi), not Saudi. It was released in October 2026 under Apache 2.0; the [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) Q4_K_M file is about 5.6 GB. It is not part of the AraLingBench results, so compare it on your own data. See 
+- **Also worth knowing:** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) is Navid AI\'s Apache 2.0 fine-tune of ALLaM-7B. HUMAIN announced humain-m3 in September 2026, a 428B-parameter mixture-of-experts model built on MiniMax M3; we found no downloadable weights, and at that size it is 
+- AraLingBench: ALLaM-7B-Instruct scored 74.0% and Qwen2.5-7B-Instruct 51.3%, a gap of 22.7 percentage points.
+- **ALLaM 7B has no official GGUF, but community conversions on Hugging Face run in Ollama.** The shortest route is one command: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. PromptQuorum has not tested it. For manual control, follow these steps.
+- Open the community repository bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF on Hugging Face and download ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf (about 4.3 GB).
+- Create a plain text file named Modelfile containing a single line: FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. This tells Ollama where to find the weights.
+- **Alternative, llama.cpp directly:** llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv for an interactive chat with control over context length and sampling. For a browser chat window, connect Open WebUI to Ollama.
+- ALLaM is a family of Arabic and English language models built by the National Center for AI (NCAI) at SDAIA and now developed under HUMAIN. ALLaM-7B-Instruct-preview is publicly available under Apache 2.0. HUMAIN Chat runs on a 34B version for which we found no public weights.
+- Yes. Community GGUF conversions of ALLaM-7B-Instruct-preview run in Ollama and llama.cpp on a GPU with about 8 GB of VRAM or Apple Silicon with 16 GB unified memory. We found no downloadable weights for the 34B behind HUMAIN Chat.
+- AceGPT is an Arabic model family from KAUST, CUHKSZ and SRIBD, with 7B/13B versions and the newer AceGPT-v2 (8B/32B/70B, NeurIPS 2024). Neither GitHub repository has had an update since 2024 (February for version 1, November for version 2), so treat both as quiet projects and test newer models as we
+- On AraLingBench, ALLaM-7B-Instruct scored 74.0%, compared with 51.3% for Qwen2.5-7B-Instruct and 58.7% for Qwen2.5-14B-Instruct. This test measures linguistic skill only; other benchmarks can rank them differently.
+- They are often fluent but weaker on dialect and culture. In a 2026 dialogue study, strict dialect accuracy of the tested open models ranged from 0.016 to 0.36, and fine-tuning improved answer quality while lowering how often multilingual models replied in MSA. English training data can also bring cu
+- No. Jais is UAE-origin, developed in Abu Dhabi; Jais 3 comes from MBZUAI and Inception42 and was released in October 2026 under Apache 2.0. It is listed here as a comparison option.
+- HUMAIN is a Saudi AI company launched by the Public Investment Fund in May 2025. It develops ALLaM and runs HUMAIN Chat. Since 1 November 2026, PIF owns 51% and Aramco 49%. In August 2026, HUMAIN and Microsoft announced plans to bring ALLaM to Microsoft Foundry and later Microsoft 365 Copilot.
+- Which local open-weight model should I use for Arabic and English office tasks?
+- Test ALLaM-7B (Arabic and English, small, 4,096-token context) against Jais 3 and Qwen3 on your own letters, summaries and emails. For long documents, ALLaM\'s short context is a limit.
+- What hardware do I need for local Arabic voice tasks?
+- ALLaM-7B handles text only. Add a speech recognition model that supports Arabic, such as [Whisper](https://github.com/openai/whisper): its README lists about 6 GB of VRAM for turbo and 10 GB for large, on top of the 6–8 GB for a 7B text model.
+- ALLaM-2-7B-Instruct is the name under which hosted services, including Microsoft Azure AI, list an ALLaM 7B version. For your own hardware, use the Hugging Face release ALLaM-7B-Instruct-preview.
+- [Best Arabic Local LLMs](/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM and Fanar compared.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — model card
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — community GGUF files
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — Arabic linguistic benchmark
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — Arabic culture and dialect dialogue study
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — survey of Arabic LLMs
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — Arabic dialect and culture benchmark, COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — repository
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — repository, NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — model files
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIF and Aramco close the HUMAIN transaction
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — Microsoft and HUMAIN partnership
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — humain-m3 announcement
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat and ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026 Year of Artificial Intelligence
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — model card
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — speech recognition, VRAM table
+- A Saudi Arabic-first model with public weights (NCAI/SDAIA, now HUMAIN), Apache 2.0, 74% on AraLingBench, runs in Ollama through community GGUF files.
+- Apache 2.0 Arabic models from KAUST, CUHKSZ and SRIBD; neither GitHub repository has been updated since 2024.
+- A multilingual alternative with broad coverage; Qwen2.5-7B-Instruct scored 51.3% on AraLingBench.
+- **للحصول على نموذج محلي مطوَّر في السعودية، ابدأ بـ ALLaM 7B (من NCAI/SDAIA، ويتبع الآن HUMAIN، برخصة Apache 2.0): سجّل 74% في AraLingBench مقابل 51.3% لنموذج Qwen2.5-7B-Instruct، ويعمل في Ollama عبر ملفات GGUF من إعداد المجتمع. وخارج السلالة السعودية جرّب أيضاً Jais 3 (أبوظبي، أكتوبر 2026). أما Ace
+- ALLaM 7B (رخصة Apache 2.0) نموذج سعودي يركّز على العربية وأوزانه متاحة علناً؛ سجّل 74% في AraLingBench مقابل 51.3% لنموذج Qwen2.5-7B-Instruct.
+- إذا أردت ذكاءً اصطناعياً بالعربية السعودية على جهازك الخاص، فجرّب أولاً ALLaM 7B المجاني. قد تكتب النماذج العالمية عربية صحيحة ومع ذلك تخطئ في اللهجة أو السياق الثقافي، فاختبرها بموجّهاتك الخاصة.
+- **ALLaM 7B هو النموذج السعودي الذي يمكنك استضافته بنفسك:** بناه NCAI/SDAIA (ويتبع الآن HUMAIN)، برخصة Apache 2.0، مع ملفات GGUF من المجتمع لـ Ollama وllama.cpp.
+- **الفارق في المعيار:** سجّل ALLaM-7B-Instruct نسبة 74% في AraLingBench وسجّل Qwen2.5-7B-Instruct نسبة 51.3%، بفارق 22.7 نقطة مئوية.
+- **AceGPT (KAUST + CUHKSZ + SRIBD) بديل أقدم:** آخر تحديث لمستودع 7B/13B كان في فبراير 2024 ولمستودع AceGPT-v2 (8B/32B/70B) في نوفمبر 2024.
+- **الطلاقة ليست أمانة:** في دراسة حوارية من 2026 أجابت النماذج المفتوحة المختبَرة كثيراً باللهجة الخاطئة؛ وحقق ALLaM-7B بينها أعلى دقة لهجية، 0.36.
+- **في المهام اللغوية تميل الأدلة المعيارية لصالح النماذج المركّزة على العربية.** AraLingBench اختبار من 150 سؤالاً في الإملاء والنحو والصرف والقواعد والفهم القرائي. سجّل ALLaM-7B-Instruct نسبة 74.0% متعادلاً مع النموذج المشتق منه Yehia-7B. وسجّل Qwen2.5-7B-Instruct نسبة 51.3% وQwen2.5-14B-Instruct نس
+- **الضبط الدقيق ليس حلاً مجانياً.** وجدت دراسة حوارية من 2026 ([arXiv 2605.00119](https://arxiv.org/abs/2605.00119)) أن ضبط النماذج متعددة اللغات رفع جودة الإجابات المقيَّمة، خاصة في العربية الفصحى الحديثة (MSA)، لكنه قلّل عدد المرات التي أجابت فيها فعلاً بالفصحى. وفي اللهجات القُطرية ساعد في المتوسط
+- **اللهجة هي أوضح موضع لإخفاق النماذج.** في الدراسة نفسها تراوحت الدقة اللهجية الصارمة للنماذج المفتوحة المختبَرة بين 0.016 (Hala-9B) و0.36 (ALLaM-7B)، وبلغ GPT-5 نحو 0.45. كما وجد العمل ذاته أن ALLaM-7B يتأخر عن بعض النماذج العربية الأحدث في أسئلة ثقافية متعددة الخيارات. ووضع معيار AraDiCE (COLING 2
+- **السياق الثقافي والديني نقطة ضعف موثَّقة.** يلاحظ مسح لنماذج LLM العربية ([arXiv 2506.01340](https://arxiv.org/abs/2506.01340)) أن البيانات الإنجليزية "introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities"، أي أنها تُدخل تحيزات ثقافية قد
+- **تحقّق بنفسك من توافق الجنس النحوي:** تطبّق العربية توافق الجنس على الأفعال والصفات والضمائر بطريقة تختلف عن كثير من اللغات الأوروبية، فأدرج ذلك في موجّهات الاختبار.
+- **ALLaM** بناه المركز الوطني للذكاء الاصطناعي (NCAI) في SDAIA ويُطوَّر الآن تحت مظلة HUMAIN التي أُطلقت في مايو 2025. يُنشر [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) برخصة Apache 2.0 بسياق 4,096 رمزاً. ويشغّل نموذج 34B خدمة HUMAIN Chat؛ ولم نجد أوزاناً ع
+- **AceGPT** مشروع مشترك بين KAUST وجامعة هونغ كونغ الصينية بشنتشن (CUHKSZ) ومعهد شنتشن لأبحاث البيانات الضخمة (SRIBD). بُني نموذجا 7B/13B الأصليان على LLaMA 2 (موسومان برخصة Apache 2.0؛ راجع أيضاً شروط Llama 2) وكان آخر تحديث لهما على GitHub في فبراير 2024. ويعلن **AceGPT-v2** (8B/32B/70B، برخصة Apac
+- **Qwen2.5** بديل متعدد اللغات واسع التغطية، لكن نسختيه 7B و14B تتأخران عن ALLaM-7B في AraLingBench. وتستحق عائلة Qwen3 الأحدث التجربة أيضاً.
+- **Jais 3** **إماراتي المنشأ** (MBZUAI وInception42، أبوظبي) وليس سعودياً. صدر في أكتوبر 2026 برخصة Apache 2.0؛ وحجم ملف Q4_K_M من [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) نحو 5.6 GB. وهو غير وارد في نتائج AraLingBench، فقارنه على بياناتك. انظر [أفضل نماذج LLM المحلية العربية](/ar/
+- **ومن المفيد أيضاً:** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) ضبط دقيق لنموذج ALLaM-7B برخصة Apache 2.0 من Navid AI. وأعلنت HUMAIN في سبتمبر 2026 عن humain-m3، وهو نموذج mixture-of-experts بحجم 428 مليار معامل مبني على MiniMax M3؛ لم نجد أوزاناً قابلة للتنزيل، وبهذا الحجم ليس نم
+- AraLingBench: سجّل ALLaM-7B-Instruct نسبة 74.0% وQwen2.5-7B-Instruct نسبة 51.3%، بفارق 22.7 نقطة مئوية.
+- **لا يملك ALLaM 7B ملف GGUF رسمياً، لكن تحويلات المجتمع على Hugging Face تعمل في Ollama.** أقصر طريق أمر واحد: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. لم تختبره PromptQuorum. ولمزيد من التحكم اتبع هذه الخطوات.
+- افتح على Hugging Face المستودع المجتمعي bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF ونزّل الملف ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf (نحو 4.3 GB).
+- أنشئ ملفاً نصياً باسم Modelfile يحتوي على سطر واحد: FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. بذلك يعرف Ollama مكان الأوزان.
+- **بديل، llama.cpp مباشرة:** يفتح الأمر llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv محادثة تفاعلية مع التحكم في طول السياق والمعاينة. ولمحادثة في المتصفح صِل Open WebUI بـ Ollama.
+- ALLaM عائلة من نماذج اللغة بالعربية والإنجليزية بناها المركز الوطني للذكاء الاصطناعي (NCAI) في SDAIA وتُطوَّر الآن تحت مظلة HUMAIN. ويتاح ALLaM-7B-Instruct-preview علناً برخصة Apache 2.0. وتعمل HUMAIN Chat بنسخة 34B لم نجد لها أوزاناً علنية.
+- نعم. تعمل تحويلات GGUF المجتمعية لنموذج ALLaM-7B-Instruct-preview في Ollama وllama.cpp على وحدة GPU بنحو 8 GB من VRAM أو على Apple Silicon بذاكرة موحَّدة 16 GB. ولم نجد أوزاناً قابلة للتنزيل لنسخة 34B الخاصة بـ HUMAIN Chat.
+- AceGPT عائلة نماذج عربية من KAUST وCUHKSZ وSRIBD، تضم نسختي 7B/13B والأحدث AceGPT-v2 (8B/32B/70B، NeurIPS 2024). لم يُحدَّث أي من المستودعين على GitHub منذ 2024 (فبراير للإصدار الأول ونوفمبر للثاني)، فاعتبرهما مشروعين راكدين وجرّب نماذج أحدث.
+- في AraLingBench سجّل ALLaM-7B-Instruct نسبة 74.0% مقابل 51.3% لنموذج Qwen2.5-7B-Instruct و58.7% لنموذج Qwen2.5-14B-Instruct. يقيس الاختبار المهارة اللغوية فقط؛ وقد ترتبها معايير أخرى بشكل مختلف.
+- تكون غالباً طليقة لكنها أضعف في اللهجة والثقافة. في دراسة حوارية من 2026 تراوحت الدقة اللهجية الصارمة للنماذج المفتوحة بين 0.016 و0.36، وحسّن الضبط الدقيق جودة الإجابات لكنه قلّل عدد المرات التي أجابت فيها النماذج متعددة اللغات بالفصحى. كما قد تُدخل البيانات الإنجليزية تحيزاً ثقافياً.
+- لا. Jais إماراتي المنشأ طُوّر في أبوظبي؛ وJais 3 من MBZUAI وInception42 وصدر في أكتوبر 2026 برخصة Apache 2.0. وهو مدرج هنا خياراً للمقارنة.
+- HUMAIN شركة ذكاء اصطناعي سعودية أطلقها صندوق الاستثمارات العامة في مايو 2025. تطوّر ALLaM وتشغّل HUMAIN Chat. ومنذ 1 نوفمبر 2026 يملك الصندوق 51% وتملك Aramco 49%. وفي أغسطس 2026 أعلنت HUMAIN وMicrosoft عن خطط لإتاحة ALLaM في Microsoft Foundry ثم في Microsoft 365 Copilot.
+- أي نموذج محلي مفتوح الأوزان يناسب المهام المكتبية بالعربية والإنجليزية؟
+- قارن ALLaM-7B (عربي وإنجليزي، صغير، سياق 4,096 رمزاً) مع Jais 3 وQwen3 على رسائلك وملخصاتك وبريدك. وفي المستندات الطويلة يمثّل سياق ALLaM القصير قيداً.
+- ما العتاد اللازم لمهام الصوت العربي محلياً؟
+- يتعامل ALLaM-7B مع النص فقط. أضف نموذج تعرّف على الكلام يدعم العربية مثل [Whisper](https://github.com/openai/whisper): يذكر ملف README نحو 6 GB من VRAM لنسخة turbo و10 GB لنسخة large، إضافة إلى 6–8 GB لنموذج نصي 7B.
+- ALLaM-2-7B-Instruct هو الاسم الذي تعرض به خدمات مستضافة، منها Microsoft Azure AI، نسخة من ALLaM 7B. أما على أجهزتك فاستخدم إصدار Hugging Face المسمى ALLaM-7B-Instruct-preview.
+- [أفضل نماذج LLM المحلية العربية](/ar/local-llms/best-arabic-local-llms-2026) — مقارنة Jais وFalcon وALLaM وFanar.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — بطاقة النموذج
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — ملفات GGUF من المجتمع
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — المعيار اللغوي العربي
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — دراسة حوارية حول الثقافة واللهجات العربية
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — مسح لنماذج LLM العربية
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — معيار اللهجات والثقافة العربية، COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — المستودع
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — المستودع، NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — ملفات النموذج
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — إتمام صفقة HUMAIN بين صندوق الاستثمارات العامة وAramco
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — شراكة Microsoft وHUMAIN
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — إعلان humain-m3
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat وALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026 عام الذكاء الاصطناعي
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — بطاقة النموذج
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — التعرّف على الكلام، جدول VRAM
+- نموذج سعودي يركّز على العربية بأوزان علنية (NCAI/SDAIA، والآن HUMAIN)، برخصة Apache 2.0، سجّل 74% في AraLingBench، ويعمل في Ollama عبر GGUF من المجتمع.
+- نماذج عربية برخصة Apache 2.0 من KAUST وCUHKSZ وSRIBD؛ لم يُحدَّث أي من المستودعين على GitHub منذ 2024.
+- بديل متعدد اللغات واسع التغطية؛ سجّل Qwen2.5-7B-Instruct نسبة 51.3% في AraLingBench.
+- **Für ein in Saudi-Arabien entwickeltes lokales Modell beginnen Sie mit ALLaM 7B (NCAI/SDAIA, heute unter HUMAIN, Apache 2.0): Es erreichte 74 % bei AraLingBench gegenüber 51,3 % für Qwen2.5-7B-Instruct und läuft mit Community-GGUF-Dateien in Ollama. Testen Sie außerhalb der saudischen Linie auch Ja
+- ALLaM 7B (Apache 2.0) ist ein saudisches, auf Arabisch ausgerichtetes Modell mit öffentlichen Gewichten; es erreichte 74 % bei AraLingBench gegenüber 51,3 % für Qwen2.5-7B-Instruct.
+- Wenn Sie eine saudisch-arabische KI auf dem eigenen Rechner wollen, probieren Sie zuerst das kostenlose ALLaM 7B. Globale Modelle können korrektes Arabisch schreiben und trotzdem Dialekt oder kulturellen Kontext verfehlen, testen Sie deshalb mit eigenen Prompts.
+- **ALLaM 7B ist das saudische Modell zum Selbsthosten:** von NCAI/SDAIA entwickelt (heute unter HUMAIN), Apache 2.0, mit Community-GGUF-Dateien für Ollama und llama.cpp.
+- **Abstand im Benchmark:** ALLaM-7B-Instruct erreichte 74 % bei AraLingBench, Qwen2.5-7B-Instruct 51,3 %, ein Abstand von 22,7 Prozentpunkten.
+- **AceGPT (KAUST + CUHKSZ + SRIBD) ist eine ältere Alternative:** Das Repository zu 7B/13B wurde zuletzt im Februar 2024 aktualisiert, das zu AceGPT-v2 (8B/32B/70B) im November 2024.
+- **Flüssig heißt nicht treffend:** In einer Dialogstudie von 2026 antworteten die getesteten offenen Modelle oft im falschen Dialekt; ALLaM-7B hatte unter ihnen mit 0,36 die höchste Dialektgenauigkeit.
+- **Bei sprachlichen Aufgaben sprechen die Benchmark-Daten für arabisch ausgerichtete Modelle.** AraLingBench ist ein Test mit 150 Fragen zu arabischer Rechtschreibung, Syntax, Morphologie, Grammatik und Lesen. ALLaM-7B-Instruct erreichte 74,0 %, gleichauf mit dem daraus abgeleiteten Yehia-7B. Qwen2.5
+- **Feinabstimmung ist keine einfache Lösung.** Eine Dialogstudie von 2026 ([arXiv 2605.00119](https://arxiv.org/abs/2605.00119)) ergab, dass Feinabstimmung mehrsprachiger Modelle die bewertete Antwortqualität hob, vor allem im modernen Hocharabisch (MSA), sie aber seltener tatsächlich in MSA antworte
+- **Beim Dialekt versagen Modelle am sichtbarsten.** In derselben Studie reichte die strikte Dialektgenauigkeit der getesteten offenen Modelle von 0,016 (Hala-9B) bis 0,36 (ALLaM-7B), GPT-5 erreichte 0,45. Bei Multiple-Choice-Kulturfragen lag ALLaM-7B laut derselben Arbeit hinter einigen neueren arabi
+- **Kultureller und religiöser Kontext ist eine dokumentierte Schwachstelle.** Eine Übersicht zu arabischen LLMs ([arXiv 2506.01340](https://arxiv.org/abs/2506.01340)) hält fest, dass englische Daten "introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speakin
+- **Prüfen Sie die Genuskongruenz selbst:** Arabisch gleicht Verben, Adjektive und Pronomen anders an das Geschlecht an als viele europäische Sprachen, nehmen Sie das in Ihre Testprompts auf.
+- **ALLaM** wurde vom National Center for AI (NCAI) bei SDAIA entwickelt und wird heute unter HUMAIN (gestartet im Mai 2025) weitergeführt. [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) steht unter Apache 2.0 bereit, mit 4.096 Token Kontext. Das 34B-Modell bet
+- **AceGPT** ist ein Gemeinschaftsprojekt von KAUST, der Chinese University of Hong Kong Shenzhen (CUHKSZ) und dem Shenzhen Research Institute of Big Data (SRIBD). Die ursprünglichen 7B/13B-Modelle basieren auf LLaMA 2 (als Apache 2.0 gekennzeichnet; prüfen Sie auch die Llama-2-Bedingungen) und wurden
+- **Qwen2.5** ist eine mehrsprachige Alternative mit breiter Abdeckung, liegt aber in den 7B- und 14B-Versionen bei AraLingBench hinter ALLaM-7B. Auch die neuere Qwen3-Familie ist einen Test wert.
+- **Jais 3** stammt **aus den VAE** (MBZUAI und Inception42, Abu Dhabi), nicht aus Saudi-Arabien. Es erschien im Oktober 2026 unter Apache 2.0; die Q4_K_M-Datei von [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) ist rund 5,6 GB groß. In den AraLingBench-Ergebnissen fehlt es, vergleichen S
+- **Außerdem:** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) ist eine Apache-2.0-Feinabstimmung von ALLaM-7B durch Navid AI. HUMAIN kündigte im September 2026 humain-m3 an, ein Mixture-of-Experts-Modell mit 428 Mrd. Parametern auf Basis von MiniMax M3; herunterladbare Gewichte haben wi
+- Keine öffentlichen Gewichte
+- AraLingBench: ALLaM-7B-Instruct erreichte 74,0 %, Qwen2.5-7B-Instruct 51,3 %, ein Abstand von 22,7 Prozentpunkten.
+- **ALLaM 7B hat keine offizielle GGUF-Datei, Community-Konvertierungen auf Hugging Face laufen aber in Ollama.** Der kürzeste Weg ist ein Befehl: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. PromptQuorum hat ihn nicht getestet. Für mehr Kontrolle folgen Sie diesen Schrit
+- Öffnen Sie auf Hugging Face das Community-Repository bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF und laden Sie ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf herunter (rund 4,3 GB).
+- Erstellen Sie eine Textdatei namens Modelfile mit einer Zeile: FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. So findet Ollama die Gewichte.
+- **Alternative, llama.cpp direkt:** llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv startet einen interaktiven Chat mit Kontrolle über Kontextlänge und Sampling. Für ein Chatfenster im Browser verbinden Sie Open WebUI mit Ollama.
+- ALLaM ist eine Familie arabisch-englischer Sprachmodelle, entwickelt vom National Center for AI (NCAI) bei SDAIA und heute unter HUMAIN weitergeführt. ALLaM-7B-Instruct-preview ist öffentlich unter Apache 2.0 verfügbar. HUMAIN Chat läuft mit einer 34B-Version, für die wir keine öffentlichen Gewichte
+- Ja. Community-GGUF-Konvertierungen von ALLaM-7B-Instruct-preview laufen in Ollama und llama.cpp auf einer GPU mit rund 8 GB VRAM oder auf Apple Silicon mit 16 GB Unified Memory. Für das 34B hinter HUMAIN Chat haben wir keine herunterladbaren Gewichte gefunden.
+- AceGPT ist eine arabische Modellfamilie von KAUST, CUHKSZ und SRIBD mit 7B/13B und dem neueren AceGPT-v2 (8B/32B/70B, NeurIPS 2024). Keines der beiden GitHub-Repositories wurde seit 2024 aktualisiert (Februar bei Version 1, November bei Version 2). Behandeln Sie beide als ruhende Projekte und testen
+- Bei AraLingBench erreichte ALLaM-7B-Instruct 74,0 %, Qwen2.5-7B-Instruct 51,3 % und Qwen2.5-14B-Instruct 58,7 %. Der Test misst nur sprachliches Können; andere Benchmarks können anders reihen.
+- Sie sind oft flüssig, aber schwächer bei Dialekt und Kultur. In einer Dialogstudie von 2026 lag die strikte Dialektgenauigkeit der offenen Modelle zwischen 0,016 und 0,36, und Feinabstimmung hob die Antwortqualität, senkte aber, wie oft mehrsprachige Modelle in MSA antworteten. Englische Trainingsda
+- Nein. Jais stammt aus den VAE und wurde in Abu Dhabi entwickelt; Jais 3 kommt von MBZUAI und Inception42 und erschien im Oktober 2026 unter Apache 2.0. Es steht hier als Vergleichsoption.
+- HUMAIN ist ein saudisches KI-Unternehmen, das der Public Investment Fund (PIF) im Mai 2025 gegründet hat. Es entwickelt ALLaM und betreibt HUMAIN Chat. Seit dem 1. November 2026 hält der PIF 51 % und Aramco 49 %. Im August 2026 kündigten HUMAIN und Microsoft an, ALLaM in Microsoft Foundry und später
+- Werden personenbezogene Daten verarbeitet, kann die DSGVO unabhängig vom Modell gelten. Ein lokaler Betrieb kann die Weitergabe an Drittanbieter-APIs vermeiden, ersetzt aber weder Rechtsgrundlage noch technische und organisatorische Maßnahmen; der BSI-Grundschutz bietet dafür Orientierung. Dies ist 
+- Es kann passen, etwa für Mittelständler mit Geschäft in Saudi-Arabien oder am Golf und arabischsprachigem Kundenkontakt. Testen Sie vorher mit eigenen Texten. Ein Betrieb vor Ort kann helfen, sensible Daten im Haus zu halten, je nach Aufbau des gesamten Systems.
+- Welches lokale Open-Weight-Modell eignet sich für arabische und englische Büroaufgaben?
+- Testen Sie ALLaM-7B (Arabisch und Englisch, klein, 4.096 Token Kontext) gegen Jais 3 und Qwen3 mit eigenen Briefen, Zusammenfassungen und E-Mails. Bei langen Dokumenten begrenzt der kurze Kontext von ALLaM.
+- Welche Hardware brauche ich für lokale arabische Sprachaufgaben mit Audio?
+- ALLaM-7B verarbeitet nur Text. Ergänzen Sie ein Spracherkennungsmodell mit Arabisch, etwa [Whisper](https://github.com/openai/whisper): Laut README braucht turbo rund 6 GB VRAM und large rund 10 GB, zusätzlich zu den 6–8 GB für ein 7B-Textmodell.
+- ALLaM-2-7B-Instruct ist der Name, unter dem gehostete Dienste, darunter Microsoft Azure AI, eine ALLaM-7B-Version führen. Für eigene Hardware nutzen Sie die Hugging-Face-Veröffentlichung ALLaM-7B-Instruct-preview.
+- [Beste arabische lokale LLMs](/de/local-llms/best-arabic-local-llms-2026) – Jais, Falcon, ALLaM und Fanar im Vergleich.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — Modellkarte
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — Community-GGUF-Dateien
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — arabischer Sprachbenchmark
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — Dialogstudie zu arabischer Kultur und Dialekten
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — Übersicht zu arabischen LLMs
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — Benchmark für arabische Dialekte und Kultur, COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — Repository
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — Repository, NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — Modelldateien
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIF und Aramco schließen die HUMAIN-Transaktion ab
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — Partnerschaft von Microsoft und HUMAIN
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — Ankündigung von humain-m3
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat und ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — Jahr der künstlichen Intelligenz 2026
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — Modellkarte
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — Spracherkennung, VRAM-Tabelle
+- Saudisches, auf Arabisch ausgerichtetes Modell mit öffentlichen Gewichten (NCAI/SDAIA, heute HUMAIN), Apache 2.0, 74 % bei AraLingBench, läuft mit Community-GGUF-Dateien in Ollama.
+- Arabische Apache-2.0-Modelle von KAUST, CUHKSZ und SRIBD; beide GitHub-Repositories wurden seit 2024 nicht aktualisiert.
+- Mehrsprachige Alternative mit breiter Abdeckung; Qwen2.5-7B-Instruct erreichte 51,3 % bei AraLingBench.
+- **Para un modelo local creado en Arabia Saudí, empieza por ALLaM 7B (NCAI/SDAIA, hoy bajo HUMAIN, Apache 2.0): obtuvo un 74% en AraLingBench frente al 51.3% de Qwen2.5-7B-Instruct y funciona en Ollama con archivos GGUF de la comunidad. Fuera de la línea saudí, prueba también Jais 3 (Abu Dabi, octubr
+- ALLaM 7B (Apache 2.0) es un modelo saudí centrado en árabe con pesos públicos; obtuvo un 74% en AraLingBench frente al 51.3% de Qwen2.5-7B-Instruct.
+- Si quieres una IA en árabe saudí en tu propio equipo, prueba primero ALLaM 7B, que es gratuito. Los modelos globales pueden escribir árabe correcto y aun así fallar en dialecto o contexto cultural, así que pruébalos con tus propios prompts.
+- **ALLaM 7B es el modelo saudí que puedes alojar tú mismo:** creado por NCAI/SDAIA (hoy bajo HUMAIN), Apache 2.0, con archivos GGUF de la comunidad para Ollama y llama.cpp.
+- **Diferencia en el benchmark:** ALLaM-7B-Instruct obtuvo un 74% en AraLingBench y Qwen2.5-7B-Instruct un 51.3%, una distancia de 22.7 puntos porcentuales.
+- **AceGPT (KAUST + CUHKSZ + SRIBD) es una alternativa más antigua:** el repositorio de 7B/13B se actualizó por última vez en febrero de 2024 y el de AceGPT-v2 (8B/32B/70B) en noviembre de 2024.
+- **Fluidez no es fidelidad:** en un estudio de diálogos de 2026, los modelos abiertos probados respondieron a menudo en el dialecto equivocado; ALLaM-7B tuvo entre ellos la mayor precisión dialectal, 0.36.
+- **En tareas lingüísticas, los datos favorecen a los modelos centrados en árabe.** AraLingBench es una prueba de 150 preguntas sobre ortografía, sintaxis, morfología, gramática y lectura en árabe. ALLaM-7B-Instruct obtuvo un 74.0%, empatado con su derivado Yehia-7B. Qwen2.5-7B-Instruct logró un 51.3%
+- **El ajuste fino no es una solución gratis.** Un estudio de diálogos de 2026 ([arXiv 2605.00119](https://arxiv.org/abs/2605.00119)) halló que el ajuste fino de modelos multilingües subió la calidad valorada de las respuestas, sobre todo en árabe estándar moderno (MSA), pero redujo la frecuencia con 
+- **El dialecto es donde los modelos fallan de forma más visible.** En el mismo estudio, la precisión dialectal estricta de los modelos abiertos probados fue de 0.016 (Hala-9B) a 0.36 (ALLaM-7B), y GPT-5 llegó a 0.45. El mismo trabajo vio a ALLaM-7B por detrás de algunos modelos árabes más nuevos en p
+- **El contexto cultural y religioso es un punto débil documentado.** Una revisión sobre LLM árabes ([arXiv 2506.01340](https://arxiv.org/abs/2506.01340)) señala que los datos en inglés "introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities"
+- **Comprueba tú mismo la concordancia de género:** el árabe concuerda verbos, adjetivos y pronombres en género de forma distinta a muchas lenguas europeas, así que inclúyelo en tus prompts de prueba.
+- **ALLaM** fue creado por el National Center for AI (NCAI) de SDAIA y hoy se desarrolla bajo HUMAIN, lanzada en mayo de 2025. [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) se publica con Apache 2.0 y 4.096 tokens de contexto. El modelo 34B impulsa HUMAIN Chat
+- **AceGPT** es un proyecto conjunto de KAUST, la Chinese University of Hong Kong Shenzhen (CUHKSZ) y el Shenzhen Research Institute of Big Data (SRIBD). Los modelos originales 7B/13B se basan en LLaMA 2 (etiquetados como Apache 2.0; revisa también los términos de Llama 2) y su última actualización en
+- **Qwen2.5** es una alternativa multilingüe de amplia cobertura, pero sus versiones 7B y 14B quedan por detrás de ALLaM-7B en AraLingBench. La familia Qwen3, más nueva, también merece una prueba.
+- **Jais 3** es **de origen emiratí** (MBZUAI e Inception42, Abu Dabi), no saudí. Se publicó en octubre de 2026 con Apache 2.0; el archivo Q4_K_M de [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) ocupa unos 5.6 GB. No figura en los resultados de AraLingBench, así que compáralo con tus dat
+- **También conviene saber:** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) es un ajuste fino de ALLaM-7B con Apache 2.0, de Navid AI. HUMAIN anunció en septiembre de 2026 humain-m3, un modelo mixture-of-experts de 428B parámetros basado en MiniMax M3; no encontramos pesos descargables 
+- AraLingBench: ALLaM-7B-Instruct obtuvo un 74.0% y Qwen2.5-7B-Instruct un 51.3%, una distancia de 22.7 puntos porcentuales.
+- **ALLaM 7B no tiene GGUF oficial, pero las conversiones de la comunidad en Hugging Face funcionan en Ollama.** La vía más corta es un comando: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. PromptQuorum no lo ha probado. Para más control, sigue estos pasos.
+- Abre en Hugging Face el repositorio comunitario bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF y descarga ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf (unos 4.3 GB).
+- Crea un archivo de texto llamado Modelfile con una sola línea: FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. Así Ollama sabe dónde están los pesos.
+- **Alternativa, llama.cpp directamente:** llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv abre un chat interactivo con control del contexto y del muestreo. Para un chat en el navegador, conecta Open WebUI a Ollama.
+- ALLaM es una familia de modelos en árabe e inglés creada por el National Center for AI (NCAI) de SDAIA y hoy desarrollada bajo HUMAIN. ALLaM-7B-Instruct-preview está disponible públicamente con Apache 2.0. HUMAIN Chat usa una versión 34B de la que no encontramos pesos públicos.
+- Sí. Las conversiones GGUF comunitarias de ALLaM-7B-Instruct-preview funcionan en Ollama y llama.cpp con una GPU de unos 8 GB de VRAM o un Apple Silicon con 16 GB de memoria unificada. No encontramos pesos descargables del 34B de HUMAIN Chat.
+- AceGPT es una familia de modelos árabes de KAUST, CUHKSZ y SRIBD, con versiones 7B/13B y el más reciente AceGPT-v2 (8B/32B/70B, NeurIPS 2024). Ninguno de los dos repositorios de GitHub se ha actualizado desde 2024 (febrero la versión 1, noviembre la 2), así que trátalos como proyectos inactivos y pr
+- En AraLingBench, ALLaM-7B-Instruct obtuvo un 74.0%, frente al 51.3% de Qwen2.5-7B-Instruct y el 58.7% de Qwen2.5-14B-Instruct. La prueba mide solo destreza lingüística; otros benchmarks pueden ordenarlos de otro modo.
+- Suelen ser fluidos pero más débiles en dialecto y cultura. En un estudio de diálogos de 2026, la precisión dialectal estricta de los modelos abiertos fue de 0.016 a 0.36, y el ajuste fino mejoró la calidad pero redujo la frecuencia con que los multilingües respondían en MSA. Los datos en inglés tamb
+- No. Jais es de origen emiratí, desarrollado en Abu Dabi; Jais 3 es de MBZUAI e Inception42 y salió en octubre de 2026 con Apache 2.0. Aparece aquí como opción de comparación.
+- HUMAIN es una empresa saudí de IA lanzada por el Public Investment Fund (PIF) en mayo de 2025. Desarrolla ALLaM y opera HUMAIN Chat. Desde el 1 de noviembre de 2026, el PIF tiene el 51% y Aramco el 49%. En agosto de 2026, HUMAIN y Microsoft anunciaron planes para llevar ALLaM a Microsoft Foundry y m
+- ¿Qué modelo local de pesos abiertos conviene para tareas de oficina en árabe e inglés?
+- Compara ALLaM-7B (árabe e inglés, pequeño, 4.096 tokens de contexto) con Jais 3 y Qwen3 usando tus cartas, resúmenes y correos. En documentos largos, el contexto corto de ALLaM es un límite.
+- ¿Qué hardware necesito para tareas de voz en árabe en local?
+- ALLaM-7B solo procesa texto. Añade un modelo de reconocimiento de voz con árabe, como [Whisper](https://github.com/openai/whisper): su README indica unos 6 GB de VRAM para turbo y 10 GB para large, además de los 6–8 GB de un modelo de texto 7B.
+- ALLaM-2-7B-Instruct es el nombre con el que servicios alojados, entre ellos Microsoft Azure AI, ofrecen una versión de ALLaM 7B. Para tu propio hardware usa la publicación de Hugging Face ALLaM-7B-Instruct-preview.
+- [Mejores LLM locales en árabe](/es/local-llms/best-arabic-local-llms-2026) — comparación de Jais, Falcon, ALLaM y Fanar.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — ficha del modelo
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — archivos GGUF de la comunidad
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — benchmark lingüístico árabe
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — estudio de diálogos sobre cultura y dialectos árabes
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — revisión de los LLM árabes
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — benchmark de dialectos y cultura árabe, COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — repositorio
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — repositorio, NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — archivos del modelo
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIF y Aramco cierran la operación de HUMAIN
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — alianza de Microsoft y HUMAIN
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — anuncio de humain-m3
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat y ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026, Año de la Inteligencia Artificial
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — ficha del modelo
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — reconocimiento de voz, tabla de VRAM
+- Modelo saudí centrado en árabe con pesos públicos (NCAI/SDAIA, hoy HUMAIN), Apache 2.0, 74% en AraLingBench, funciona en Ollama con GGUF comunitario.
+- Modelos árabes Apache 2.0 de KAUST, CUHKSZ y SRIBD; ningún repositorio de GitHub se actualiza desde 2024.
+- Alternativa multilingüe de amplia cobertura; Qwen2.5-7B-Instruct obtuvo un 51.3% en AraLingBench.
+- **Pour un modèle local conçu en Arabie saoudite, commencez par ALLaM 7B (NCAI/SDAIA, désormais sous HUMAIN, Apache 2.0) : il a obtenu 74 % à AraLingBench contre 51,3 % pour Qwen2.5-7B-Instruct et fonctionne dans Ollama avec des fichiers GGUF communautaires. Hors lignée saoudienne, testez aussi Jais 
+- ALLaM 7B (Apache 2.0) est un modèle saoudien axé sur l\'arabe, aux poids publics ; il a obtenu 74 % à AraLingBench contre 51,3 % pour Qwen2.5-7B-Instruct.
+- Pour une IA en arabe saoudien sur votre propre ordinateur, essayez d\'abord ALLaM 7B, gratuit. Les modèles mondiaux peuvent écrire un arabe correct tout en manquant le dialecte ou le contexte culturel : testez avec vos propres prompts.
+- **ALLaM 7B est le modèle saoudien que vous pouvez héberger :** conçu par NCAI/SDAIA (désormais sous HUMAIN), Apache 2.0, avec des fichiers GGUF communautaires pour Ollama et llama.cpp.
+- **Écart au benchmark :** ALLaM-7B-Instruct a obtenu 74 % à AraLingBench et Qwen2.5-7B-Instruct 51,3 %, soit 22,7 points d\'écart.
+- **AceGPT (KAUST + CUHKSZ + SRIBD) est une alternative plus ancienne :** le dépôt 7B/13B a été mis à jour pour la dernière fois en février 2024, celui d\'AceGPT-v2 (8B/32B/70B) en novembre 2024.
+- **Fluidité n\'est pas fidélité :** dans une étude de dialogues de 2026, les modèles ouverts testés ont souvent répondu dans le mauvais dialecte ; ALLaM-7B avait parmi eux la meilleure précision dialectale, 0,36.
+- **Sur les tâches linguistiques, les mesures favorisent les modèles axés sur l\'arabe.** AraLingBench est un test de 150 questions sur l\'orthographe, la syntaxe, la morphologie, la grammaire et la lecture en arabe. ALLaM-7B-Instruct a obtenu 74,0 %, à égalité avec son dérivé Yehia-7B. Qwen2.5-7B-Ins
+- **L\'affinage n\'est pas une solution gratuite.** Une étude de dialogues de 2026 ([arXiv 2605.00119](https://arxiv.org/abs/2605.00119)) a constaté que l\'affinage de modèles multilingues améliorait la qualité jugée des réponses, surtout en arabe standard moderne (MSA), mais réduisait la fréquence à 
+- **C\'est sur le dialecte que les modèles échouent le plus visiblement.** Dans la même étude, la précision dialectale stricte des modèles ouverts testés allait de 0,016 (Hala-9B) à 0,36 (ALLaM-7B), GPT-5 atteignant 0,45. Ce travail plaçait aussi ALLaM-7B derrière certains modèles arabes plus récents 
+- **Le contexte culturel et religieux est un point faible documenté.** Une synthèse sur les LLM arabes ([arXiv 2506.01340](https://arxiv.org/abs/2506.01340)) note que les données anglaises « introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communit
+- **Vérifiez vous-même l\'accord en genre :** l\'arabe accorde verbes, adjectifs et pronoms autrement que beaucoup de langues européennes, ajoutez-le à vos prompts de test.
+- **ALLaM** a été conçu par le National Center for AI (NCAI) de la SDAIA et est désormais développé sous HUMAIN, lancée en mai 2025. [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) est publié sous Apache 2.0 avec 4 096 tokens de contexte. Le modèle 34B fait tour
+- **AceGPT** est un projet commun de KAUST, de la Chinese University of Hong Kong Shenzhen (CUHKSZ) et du Shenzhen Research Institute of Big Data (SRIBD). Les modèles 7B/13B d\'origine reposent sur LLaMA 2 (étiquetés Apache 2.0 ; vérifiez aussi les conditions de Llama 2) et leur dernière mise à jour G
+- **Qwen2.5** est une alternative multilingue à large couverture, mais ses versions 7B et 14B restent derrière ALLaM-7B à AraLingBench. La famille Qwen3, plus récente, mérite aussi un essai.
+- **Jais 3** est **d\'origine émiratie** (MBZUAI et Inception42, Abou Dabi), pas saoudienne. Il est sorti en octobre 2026 sous Apache 2.0 ; le fichier Q4_K_M de [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) pèse environ 5,6 Go. Il ne figure pas dans les résultats AraLingBench : comparez-
+- **À connaître aussi :** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) est un affinage d\'ALLaM-7B sous Apache 2.0 par Navid AI. HUMAIN a annoncé en septembre 2026 humain-m3, un modèle mixture-of-experts de 428 milliards de paramètres basé sur MiniMax M3 ; nous n\'avons pas trouvé de p
+- AraLingBench : ALLaM-7B-Instruct a obtenu 74,0 % et Qwen2.5-7B-Instruct 51,3 %, soit 22,7 points d\'écart.
+- **ALLaM 7B n\'a pas de GGUF officiel, mais les conversions communautaires sur Hugging Face fonctionnent dans Ollama.** Le plus court est une commande : ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. PromptQuorum ne l\'a pas testée. Pour plus de contrôle, suivez ces étapes
+- Ouvrez sur Hugging Face le dépôt communautaire bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF et téléchargez ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf (environ 4,3 Go).
+- Créez un fichier texte nommé Modelfile contenant une seule ligne : FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. Ollama sait ainsi où trouver les poids.
+- **Autre voie, llama.cpp directement :** llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv ouvre un chat interactif avec contrôle du contexte et de l\'échantillonnage. Pour un chat dans le navigateur, reliez Open WebUI à Ollama.
+- ALLaM est une famille de modèles arabes et anglais conçue par le National Center for AI (NCAI) de la SDAIA et désormais développée sous HUMAIN. ALLaM-7B-Instruct-preview est disponible publiquement sous Apache 2.0. HUMAIN Chat utilise une version 34B dont nous n\'avons pas trouvé de poids publics.
+- Oui. Les conversions GGUF communautaires d\'ALLaM-7B-Instruct-preview fonctionnent dans Ollama et llama.cpp avec un GPU d\'environ 8 Go de VRAM ou un Apple Silicon à 16 Go de mémoire unifiée. Nous n\'avons pas trouvé de poids téléchargeables pour le 34B de HUMAIN Chat.
+- AceGPT est une famille de modèles arabes de KAUST, CUHKSZ et SRIBD, avec des versions 7B/13B et le plus récent AceGPT-v2 (8B/32B/70B, NeurIPS 2024). Aucun des deux dépôts GitHub n\'a été mis à jour depuis 2024 (février pour la version 1, novembre pour la 2) : considérez-les comme des projets en somm
+- À AraLingBench, ALLaM-7B-Instruct a obtenu 74,0 %, contre 51,3 % pour Qwen2.5-7B-Instruct et 58,7 % pour Qwen2.5-14B-Instruct. Ce test ne mesure que la maîtrise linguistique ; d\'autres benchmarks peuvent les classer autrement.
+- Ils sont souvent fluides mais plus faibles sur le dialecte et la culture. Dans une étude de dialogues de 2026, la précision dialectale stricte des modèles ouverts allait de 0,016 à 0,36, et l\'affinage améliorait la qualité mais réduisait la fréquence des réponses en MSA des modèles multilingues. Le
+- Non. Jais est d\'origine émiratie, développé à Abou Dabi ; Jais 3 vient de MBZUAI et d\'Inception42 et est sorti en octobre 2026 sous Apache 2.0. Il figure ici comme point de comparaison.
+- HUMAIN est une entreprise saoudienne d\'IA lancée par le Public Investment Fund (PIF) en mai 2025. Elle développe ALLaM et exploite HUMAIN Chat. Depuis le 1er novembre 2026, le PIF détient 51 % et Aramco 49 %. En août 2026, HUMAIN et Microsoft ont annoncé leur intention de proposer ALLaM dans Micros
+- Quel modèle local à poids ouverts pour des tâches de bureau en arabe et en anglais ?
+- Comparez ALLaM-7B (arabe et anglais, petit, 4 096 tokens de contexte) à Jais 3 et Qwen3 sur vos courriers, résumés et e-mails. Pour les longs documents, le contexte court d\'ALLaM est une limite.
+- Quel matériel pour des tâches vocales en arabe en local ?
+- ALLaM-7B ne traite que le texte. Ajoutez un modèle de reconnaissance vocale gérant l\'arabe, comme [Whisper](https://github.com/openai/whisper) : son README indique environ 6 Go de VRAM pour turbo et 10 Go pour large, en plus des 6–8 Go d\'un modèle texte 7B.
+- Qu\'est-ce qu\'ALLaM-2-7B ?
+- ALLaM-2-7B-Instruct est le nom sous lequel des services hébergés, dont Microsoft Azure AI, proposent une version d\'ALLaM 7B. Sur votre matériel, utilisez la publication Hugging Face ALLaM-7B-Instruct-preview.
+- [Les meilleurs LLM locaux en arabe](/fr/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM et Fanar comparés.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — fiche du modèle
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — fichiers GGUF communautaires
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — benchmark linguistique arabe
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — étude de dialogues sur la culture et les dialectes arabes
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — synthèse sur les LLM arabes
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — benchmark des dialectes et de la culture arabes, COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — dépôt
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — dépôt, NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — fichiers du modèle
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — le PIF et Aramco finalisent l\'opération HUMAIN
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — partenariat Microsoft et HUMAIN
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — annonce de humain-m3
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat et ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026, année de l\'intelligence artificielle
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — fiche du modèle
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — reconnaissance vocale, tableau VRAM
+- Modèle saoudien axé sur l\'arabe, aux poids publics (NCAI/SDAIA, désormais HUMAIN), Apache 2.0, 74 % à AraLingBench, utilisable dans Ollama via GGUF communautaire.
+- Modèles arabes Apache 2.0 de KAUST, CUHKSZ et SRIBD ; aucun dépôt GitHub mis à jour depuis 2024.
+- Alternative multilingue à large couverture ; Qwen2.5-7B-Instruct a obtenu 51,3 % à AraLingBench.
+- **サウジアラビアで開発されたローカルモデルなら、まずALLaM 7B（NCAI/SDAIA開発、現在はHUMAIN傘下、Apache 2.0）です。AraLingBenchで74%（Qwen2.5-7B-Instructは51.3%）を記録し、コミュニティ製のGGUFファイルを使ってOllamaで動きます。サウジ系以外ではJais 3（アブダビ、2026年10月）も試してください。AceGPTとAceGPT-v2は、GitHubリポジトリが2024年以降更新されていない古めの選択肢です。**
+- ALLaM 7B（Apache 2.0）は重みが公開されたサウジのアラビア語重視モデルで、AraLingBenchで74%（Qwen2.5-7B-Instructは51.3%）でした。
+- 自分のPCでサウジのアラビア語AIを使うなら、まず無料のALLaM 7Bを試してください。グローバルモデルは文法が正しくても方言や文化的文脈を外すことがあるため、自分のプロンプトで確認しましょう。
+- **ALLaM 7Bは自分でホストできるサウジのモデルです：**NCAI/SDAIAが開発（現在はHUMAIN傘下）、Apache 2.0、Ollamaとllama.cpp向けのコミュニティ製GGUFがあります。
+- **ベンチマークの差：**ALLaM-7B-InstructはAraLingBenchで74%、Qwen2.5-7B-Instructは51.3%で、22.7ポイントの差があります。
+- **AceGPT（KAUST + CUHKSZ + SRIBD）は古めの代替候補です：**7B/13Bのリポジトリの最終更新は2024年2月、AceGPT-v2（8B/32B/70B）は2024年11月です。
+- **流暢さと忠実さは別物です：**2026年の対話研究では、試験されたオープンモデルは誤った方言で答えることが多く、その中でALLaM-7Bの方言精度が最も高い0.36でした。
+- **言語タスクでは、アラビア語重視モデルを支持するデータがあります。**AraLingBenchはアラビア語の綴り、統語、形態、文法、読解を問う150問のテストです。ALLaM-7B-Instructは74.0%で、その派生モデルYehia-7Bと同点でした。Qwen2.5-7B-Instructは51.3%、Qwen2.5-14B-Instructは58.7%で、Qwen系は40〜62%の範囲でした。
+- **ファインチューニングは万能ではありません。**2026年の対話研究（[arXiv 2605.00119](https://arxiv.org/abs/2605.00119)）では、多言語モデルのファインチューニングで回答の評価品質（特に現代標準アラビア語、MSA）は上がった一方、実際にMSAで答える割合は下がりました。各国の方言では平均的に改善しましたが、差は大きいままでした。
+- **方言でモデルの弱点が最も目立ちます。**同じ研究で、試験されたオープンモデルの厳密な方言精度は0.016（Hala-9B）から0.36（ALLaM-7B）で、GPT-5は0.45でした。同論文では、文化に関する選択式問題でALLaM-7Bは一部の新しいアラビア語モデルに後れを取っています。AraDiCEベンチマーク（COLING 2025）では、方言タスクでJaisとAceGPTが多言語モデルを上回りました。
+- **文化・宗教の文脈は弱点として指摘されています。**アラビア語LLMのサーベイ（[arXiv 2506.01340](https://arxiv.org/abs/2506.01340)）は、英語データが「introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities」と述べています。つまり文化的バイアスが入り、イスラムの話題、丁寧な呼びかけ、社会的慣習に影響しうるということです。
+- **性の一致は自分で確認してください：**アラビア語は動詞、形容詞、代名詞の性の一致が多くの欧州言語と異なるため、テスト用プロンプトに含めましょう。
+- **ALLaM**はSDAIAのNational Center for AI（NCAI）が開発し、現在は2025年5月に発足したHUMAINのもとで開発されています。[ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)はApache 2.0で公開され、コンテキストは4,096トークンです。HUMAIN Chatは34Bモデルで動いていますが、34Bの公開重みは見つかりませんでした。
+- **AceGPT**はKAUST、香港中文大学（深圳、CUHKSZ）、深圳ビッグデータ研究院（SRIBD）の共同プロジェクトです。当初の7B/13BはLLaMA 2ベースで（Apache 2.0タグ。Llama 2の条件も確認してください）、GitHubの最終更新は2024年2月です。**AceGPT-v2**（8B/32B/70B、Apache 2.0、NeurIPS 2024）はバージョン1より高いArabicMMLUとEXAMSのスコアを報告していますが、リポジトリの最終更新は2024年11月で、どちらも動きのないプロジェクトです。GGUFはコミュニティ製です。
+- **Qwen2.5**は対応言語の広い多言語の代替候補ですが、AraLingBenchでは7B版と14B版がALLaM-7Bを下回ります。新しいQwen3系も試す価値があります。
+- **Jais 3**はサウジではなく**UAE発**（MBZUAIとInception42、アブダビ）です。2026年10月にApache 2.0で公開され、[Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF)のQ4_K_Mファイルは約5.6 GBです。AraLingBenchの結果には含まれないため、自分のデータで比較してください。[アラビア語対応ローカルLLM](/ja/local-llms/best-arabic-local-llms-2026)も参照してください。
+- **ほかに知っておきたいもの：**[Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview)はNavid AIがALLaM-7BをファインチューニングしたApache 2.0モデルです。HUMAINは2026年9月にMiniMax M3ベースの4,280億パラメータのMoEモデルhumain-m3を発表しましたが、ダウンロード可能な重みは見つからず、この規模はデスクトップ向けではありません。
+- AraLingBench：ALLaM-7B-Instructは74.0%、Qwen2.5-7B-Instructは51.3%で、22.7ポイント差です。
+- **ALLaM 7Bに公式GGUFはありませんが、Hugging Faceのコミュニティ変換版はOllamaで動きます。**最短は1コマンドです：ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M。PromptQuorumはこのコマンドを検証していません。細かく制御するには次の手順に従ってください。
+- Hugging Faceのコミュニティリポジトリbartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUFを開き、ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf（約4.3 GB）をダウンロードします。
+- Modelfileという名前のテキストファイルを作り、次の1行を書きます：FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf。これでOllamaが重みの場所を認識します。
+- **別の方法（llama.cppを直接使う）：**llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv で、コンテキスト長やサンプリングを調整できる対話が始まります。ブラウザで使うならOpen WebUIをOllamaに接続します。
+- ALLaMは、SDAIAのNational Center for AI（NCAI）が開発し、現在はHUMAINのもとで開発されているアラビア語・英語の言語モデル群です。ALLaM-7B-Instruct-previewはApache 2.0で公開されています。HUMAIN Chatは34B版で動いていますが、公開重みは見つかりませんでした。
+- はい。ALLaM-7B-Instruct-previewのコミュニティ製GGUFは、約8 GBのVRAMを持つGPUか16 GBユニファイドメモリのApple Siliconで、Ollamaとllama.cppで動きます。HUMAIN Chatの34Bはダウンロード可能な重みが見つかりませんでした。
+- AceGPTはKAUST、CUHKSZ、SRIBDのアラビア語モデル群で、7B/13Bと、新しいAceGPT-v2（8B/32B/70B、NeurIPS 2024）があります。GitHubのリポジトリはどちらも2024年以降更新されていない（バージョン1は2月、2は11月）ため、動きのないプロジェクトと考え、新しいモデルも試してください。
+- AraLingBenchでALLaM-7B-Instructは74.0%、Qwen2.5-7B-Instructは51.3%、Qwen2.5-14B-Instructは58.7%でした。このテストは言語能力のみを測るため、他のベンチマークでは順位が変わることがあります。
+- 流暢でも方言や文化に弱いことが多いためです。2026年の対話研究では、オープンモデルの厳密な方言精度は0.016〜0.36で、ファインチューニングは品質を上げる一方、多言語モデルがMSAで答える割合を下げました。英語の学習データが文化的バイアスを持ち込むこともあります。
+- いいえ。JaisはUAE発でアブダビで開発されました。Jais 3はMBZUAIとInception42が2026年10月にApache 2.0で公開したもので、比較対象として掲載しています。
+- HUMAINは、Public Investment Fund（PIF）が2025年5月に立ち上げたサウジのAI企業です。ALLaMを開発し、HUMAIN Chatを運営しています。2026年11月1日以降の持分はPIFが51%、Aramcoが49%です。2026年8月、HUMAINとMicrosoftはALLaMをMicrosoft Foundry、のちにMicrosoft 365 Copilotで提供する計画を発表しました。
+- アラビア語と英語のオフィス業務には、どのローカルのオープンウェイトモデルがよいですか？
+- ALLaM-7B（アラビア語と英語、小型、コンテキスト4,096トークン）を、Jais 3やQwen3と自社の手紙、要約、メールで比較してください。長い文書ではALLaMの短いコンテキストが制約になります。
+- アラビア語の音声処理をローカルで行うには、どんなハードウェアが必要ですか？
+- ALLaM-7Bはテキスト専用です。[Whisper](https://github.com/openai/whisper)などアラビア語対応の音声認識モデルを追加してください。READMEではturboが約6 GB、largeが約10 GBのVRAMで、7Bテキストモデルの6〜8 GBに加えて必要です。
+- ALLaM-2-7B-Instructは、Microsoft Azure AIなどのホスト型サービスがALLaM 7Bの版を提供する際の名称です。自分のハードウェアではHugging FaceのALLaM-7B-Instruct-previewを使ってください。
+- [アラビア語対応ローカルLLM](/ja/local-llms/best-arabic-local-llms-2026) — Jais、Falcon、ALLaM、Fanarの比較。
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — モデルカード
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — コミュニティ製GGUFファイル
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — アラビア語言語ベンチマーク
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — アラブ文化と方言の対話研究
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — アラビア語LLMのサーベイ
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — アラビア語の方言・文化ベンチマーク、COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — リポジトリ
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — リポジトリ、NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — モデルファイル
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIFとAramcoがHUMAINの取引を完了
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — MicrosoftとHUMAINの提携
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — humain-m3の発表
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN ChatとALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026年は人工知能の年
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — モデルカード
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — 音声認識、VRAM表
+- 重みが公開されたサウジのアラビア語重視モデル（NCAI/SDAIA、現HUMAIN）。Apache 2.0、AraLingBench 74%、コミュニティ製GGUFでOllamaで動作。
+- KAUST、CUHKSZ、SRIBDのApache 2.0アラビア語モデル。GitHubはどちらも2024年以降更新なし。
+- 対応の広い多言語の代替候補。Qwen2.5-7B-InstructはAraLingBenchで51.3%。
+- **Para um modelo local criado na Arábia Saudita, comece pelo ALLaM 7B (NCAI/SDAIA, hoje sob a HUMAIN, Apache 2.0): ele obteve 74% no AraLingBench contra 51.3% do Qwen2.5-7B-Instruct e roda no Ollama com arquivos GGUF da comunidade. Fora da linha saudita, teste também o Jais 3 (Abu Dhabi, outubro de 
+- O ALLaM 7B (Apache 2.0) é um modelo saudita focado em árabe com pesos públicos; obteve 74% no AraLingBench contra 51.3% do Qwen2.5-7B-Instruct.
+- Se você quer uma IA em árabe saudita no seu próprio computador, experimente primeiro o ALLaM 7B, gratuito. Modelos globais podem escrever árabe correto e ainda errar dialeto ou contexto cultural, então teste com seus próprios prompts.
+- **O ALLaM 7B é o modelo saudita que você pode hospedar:** criado pelo NCAI/SDAIA (hoje sob a HUMAIN), Apache 2.0, com arquivos GGUF da comunidade para Ollama e llama.cpp.
+- **Diferença no benchmark:** o ALLaM-7B-Instruct obteve 74% no AraLingBench e o Qwen2.5-7B-Instruct 51.3%, uma distância de 22.7 pontos percentuais.
+- **AceGPT (KAUST + CUHKSZ + SRIBD) é uma alternativa mais antiga:** o repositório 7B/13B foi atualizado pela última vez em fevereiro de 2024 e o do AceGPT-v2 (8B/32B/70B) em novembro de 2024.
+- **Fluência não é fidelidade:** em um estudo de diálogos de 2026, os modelos abertos testados responderam com frequência no dialeto errado; o ALLaM-7B teve entre eles a maior precisão dialetal, 0.36.
+- **Em tarefas linguísticas, os dados favorecem modelos focados em árabe.** O AraLingBench é um teste de 150 perguntas sobre ortografia, sintaxe, morfologia, gramática e leitura em árabe. O ALLaM-7B-Instruct obteve 74.0%, empatado com seu derivado Yehia-7B. O Qwen2.5-7B-Instruct fez 51.3% e o Qwen2.5-
+- **Ajuste fino não é solução gratuita.** Um estudo de diálogos de 2026 ([arXiv 2605.00119](https://arxiv.org/abs/2605.00119)) constatou que o ajuste fino de modelos multilíngues elevou a qualidade avaliada das respostas, sobretudo em árabe padrão moderno (MSA), mas reduziu a frequência com que eles d
+- **É no dialeto que os modelos falham de forma mais visível.** No mesmo estudo, a precisão dialetal estrita dos modelos abertos testados foi de 0.016 (Hala-9B) a 0.36 (ALLaM-7B), e o GPT-5 chegou a 0.45. O mesmo trabalho viu o ALLaM-7B atrás de alguns modelos árabes mais novos em perguntas culturais 
+- **Contexto cultural e religioso é um ponto fraco documentado.** Uma revisão sobre LLMs árabes ([arXiv 2506.01340](https://arxiv.org/abs/2506.01340)) observa que dados em inglês "introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities", ou se
+- **Verifique você mesmo a concordância de gênero:** o árabe concorda verbos, adjetivos e pronomes em gênero de forma diferente de muitas línguas europeias, então inclua isso nos prompts de teste.
+- **ALLaM** foi criado pelo National Center for AI (NCAI) da SDAIA e hoje é desenvolvido sob a HUMAIN, lançada em maio de 2025. O [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) é publicado sob Apache 2.0 com 4.096 tokens de contexto. O modelo 34B opera o HUMAIN
+- **AceGPT** é um projeto conjunto da KAUST, da Chinese University of Hong Kong Shenzhen (CUHKSZ) e do Shenzhen Research Institute of Big Data (SRIBD). Os modelos originais 7B/13B são baseados no LLaMA 2 (marcados como Apache 2.0; confira também os termos do Llama 2) e a última atualização no GitHub f
+- **Qwen2.5** é uma alternativa multilíngue de ampla cobertura, mas as versões 7B e 14B ficam atrás do ALLaM-7B no AraLingBench. A família Qwen3, mais nova, também merece um teste.
+- **Jais 3** é **de origem emiradense** (MBZUAI e Inception42, Abu Dhabi), não saudita. Foi lançado em outubro de 2026 sob Apache 2.0; o arquivo Q4_K_M do [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) tem cerca de 5.6 GB. Ele não aparece nos resultados do AraLingBench, então compare com 
+- **Vale saber também:** o [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) é um ajuste fino do ALLaM-7B sob Apache 2.0, da Navid AI. A HUMAIN anunciou em setembro de 2026 o humain-m3, um modelo mixture-of-experts de 428 bilhões de parâmetros baseado no MiniMax M3; não encontramos pesos pa
+- AraLingBench: o ALLaM-7B-Instruct obteve 74.0% e o Qwen2.5-7B-Instruct 51.3%, uma distância de 22.7 pontos percentuais.
+- **O ALLaM 7B não tem GGUF oficial, mas conversões da comunidade no Hugging Face rodam no Ollama.** O caminho mais curto é um comando: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. A PromptQuorum não o testou. Para mais controle, siga estes passos.
+- Abra no Hugging Face o repositório comunitário bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF e baixe o ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf (cerca de 4.3 GB).
+- Crie um arquivo de texto chamado Modelfile com uma única linha: FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. Assim o Ollama encontra os pesos.
+- **Alternativa, llama.cpp direto:** llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv abre um chat interativo com controle de contexto e amostragem. Para um chat no navegador, conecte o Open WebUI ao Ollama.
+- ALLaM é uma família de modelos em árabe e inglês criada pelo National Center for AI (NCAI) da SDAIA e hoje desenvolvida sob a HUMAIN. O ALLaM-7B-Instruct-preview está disponível publicamente sob Apache 2.0. O HUMAIN Chat usa uma versão 34B da qual não encontramos pesos públicos.
+- Sim. Conversões GGUF da comunidade do ALLaM-7B-Instruct-preview rodam no Ollama e no llama.cpp com GPU de cerca de 8 GB de VRAM ou Apple Silicon com 16 GB de memória unificada. Não encontramos pesos para download do 34B do HUMAIN Chat.
+- AceGPT é uma família de modelos árabes da KAUST, CUHKSZ e SRIBD, com versões 7B/13B e o mais novo AceGPT-v2 (8B/32B/70B, NeurIPS 2024). Nenhum dos dois repositórios no GitHub foi atualizado desde 2024 (fevereiro na versão 1, novembro na 2), então trate-os como projetos parados e teste também modelos
+- No AraLingBench, o ALLaM-7B-Instruct obteve 74.0%, contra 51.3% do Qwen2.5-7B-Instruct e 58.7% do Qwen2.5-14B-Instruct. O teste mede apenas habilidade linguística; outros benchmarks podem ordená-los de outra forma.
+- Costumam ser fluentes, mas mais fracos em dialeto e cultura. Em um estudo de diálogos de 2026, a precisão dialetal estrita dos modelos abertos foi de 0.016 a 0.36, e o ajuste fino melhorou a qualidade, mas reduziu a frequência com que os multilíngues respondiam em MSA. Dados em inglês também podem t
+- Não. O Jais é de origem emiradense, desenvolvido em Abu Dhabi; o Jais 3 é da MBZUAI e da Inception42 e saiu em outubro de 2026 sob Apache 2.0. Ele aparece aqui como opção de comparação.
+- A HUMAIN é uma empresa saudita de IA lançada pelo Public Investment Fund (PIF) em maio de 2025. Ela desenvolve o ALLaM e opera o HUMAIN Chat. Desde 1º de novembro de 2026, o PIF detém 51% e a Aramco 49%. Em agosto de 2026, HUMAIN e Microsoft anunciaram planos de levar o ALLaM ao Microsoft Foundry e 
+- Que modelo local de pesos abertos usar em tarefas de escritório em árabe e inglês?
+- Compare o ALLaM-7B (árabe e inglês, pequeno, 4.096 tokens de contexto) com o Jais 3 e o Qwen3 usando suas cartas, resumos e e-mails. Em documentos longos, o contexto curto do ALLaM é um limite.
+- Que hardware preciso para tarefas de voz em árabe localmente?
+- O ALLaM-7B trata apenas texto. Adicione um modelo de reconhecimento de fala com árabe, como o [Whisper](https://github.com/openai/whisper): o README indica cerca de 6 GB de VRAM para o turbo e 10 GB para o large, além dos 6–8 GB de um modelo de texto 7B.
+- ALLaM-2-7B-Instruct é o nome com que serviços hospedados, incluindo o Microsoft Azure AI, oferecem uma versão do ALLaM 7B. No seu hardware, use a publicação do Hugging Face ALLaM-7B-Instruct-preview.
+- [Melhores LLMs locais em árabe](/pt/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM e Fanar comparados.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — ficha do modelo
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — arquivos GGUF da comunidade
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — benchmark linguístico árabe
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — estudo de diálogos sobre cultura e dialetos árabes
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — revisão sobre LLMs árabes
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — benchmark de dialetos e cultura árabe, COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — repositório
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — repositório, NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — arquivos do modelo
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIF e Aramco concluem a transação da HUMAIN
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — parceria entre Microsoft e HUMAIN
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — anúncio do humain-m3
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat e ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026, Ano da Inteligência Artificial
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — ficha do modelo
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — reconhecimento de fala, tabela de VRAM
+- Modelo saudita focado em árabe com pesos públicos (NCAI/SDAIA, hoje HUMAIN), Apache 2.0, 74% no AraLingBench, roda no Ollama com GGUF da comunidade.
+- Modelos árabes Apache 2.0 da KAUST, CUHKSZ e SRIBD; nenhum repositório no GitHub atualizado desde 2024.
+- Alternativa multilíngue de ampla cobertura; o Qwen2.5-7B-Instruct obteve 51.3% no AraLingBench.
+- **如果要选沙特开发的本地模型，先试 ALLaM 7B（由 NCAI/SDAIA 开发，现归 HUMAIN，Apache 2.0）：它在 AraLingBench 上得分 74%，Qwen2.5-7B-Instruct 为 51.3%，并可借助社区 GGUF 文件在 Ollama 中运行。沙特系列之外也可测试 Jais 3（阿布扎比，2026年10月）。AceGPT 和 AceGPT-v2 是较旧的选择，其 GitHub 仓库自 2024 年以来未再更新。**
+- ALLaM 7B（Apache 2.0）是权重公开、专注阿拉伯语的沙特模型，AraLingBench 得分 74%，Qwen2.5-7B-Instruct 为 51.3%。
+- 想在自己的电脑上使用沙特阿拉伯语 AI，可以先试免费的 ALLaM 7B。全球模型即使语法正确，也可能在方言或文化语境上出错，请用自己的提示词测试。
+- **ALLaM 7B 是可以自行部署的沙特模型：**由 NCAI/SDAIA 开发（现归 HUMAIN），Apache 2.0，有面向 Ollama 和 llama.cpp 的社区 GGUF 文件。
+- **基准差距：**ALLaM-7B-Instruct 在 AraLingBench 上得分 74%，Qwen2.5-7B-Instruct 为 51.3%，相差 22.7 个百分点。
+- **AceGPT（KAUST + CUHKSZ + SRIBD）是较旧的备选：**7B/13B 仓库最后更新于 2024年2月，AceGPT-v2（8B/32B/70B）仓库为 2024年11月。
+- **流畅不等于贴切：**2026年的一项对话研究中，受测开源模型常用错方言作答；其中 ALLaM-7B 的方言准确率最高，为 0.36。
+- **在语言类任务上，数据支持专注阿拉伯语的模型。**AraLingBench 是包含 150 题的阿拉伯语拼写、句法、词法、语法和阅读测试。ALLaM-7B-Instruct 得分 74.0%，与其衍生模型 Yehia-7B 并列。Qwen2.5-7B-Instruct 为 51.3%，Qwen2.5-14B-Instruct 为 58.7%；各 Qwen 版本介于 40% 到 62%。
+- **微调并非一劳永逸。**2026年的一项对话研究（[arXiv 2605.00119](https://arxiv.org/abs/2605.00119)）发现，对多语言模型微调提高了回答的评分质量，尤其是现代标准阿拉伯语（MSA），但模型实际用 MSA 回答的比例下降了。对各国方言平均有帮助，但差距仍然很大。
+- **方言是模型失误最明显之处。**同一研究中，受测开源模型的严格方言准确率从 0.016（Hala-9B）到 0.36（ALLaM-7B），GPT-5 为 0.45。该论文还发现，在文化选择题上 ALLaM-7B 落后于一些较新的阿拉伯语模型。AraDiCE 基准（COLING 2025）显示，Jais 和 AceGPT 在方言任务上领先多语言模型。
+- **文化和宗教语境是有记录的薄弱点。**一篇阿拉伯语大模型综述（[arXiv 2506.01340](https://arxiv.org/abs/2506.01340)）指出，英语数据 “introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities”，即带来文化偏见，可能影响伊斯兰话题、正式称呼和社会习俗。
+- **请自行检查性别一致：**阿拉伯语在动词、形容词和代词上的性别一致与许多欧洲语言不同，应写进测试提示词。
+- **ALLaM** 由 SDAIA 的国家人工智能中心（NCAI）开发，现由 2025年5月成立的 HUMAIN 继续发展。[ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) 以 Apache 2.0 发布，上下文为 4,096 token。34B 模型支撑 HUMAIN Chat；我们未找到公开的 34B 权重。
+- **AceGPT** 是 KAUST、香港中文大学（深圳，CUHKSZ）和深圳市大数据研究院（SRIBD）的合作项目。最初的 7B/13B 基于 LLaMA 2（标注 Apache 2.0，请同时查看 Llama 2 条款），GitHub 最后更新于 2024年2月。**AceGPT-v2**（8B/32B/70B，Apache 2.0，NeurIPS 2024）报告的 ArabicMMLU 和 EXAMS 分数高于第一版，但仓库最后更新于 2024年11月，两者都已沉寂。GGUF 文件来自社区。
+- **Qwen2.5** 是语言覆盖面广的多语言备选，但其 7B 和 14B 版本在 AraLingBench 上落后于 ALLaM-7B。较新的 Qwen3 系列也值得测试。
+- **Jais 3** **来自阿联酋**（MBZUAI 与 Inception42，阿布扎比），并非沙特模型。它于 2026年10月以 Apache 2.0 发布，[Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) 的 Q4_K_M 文件约 5.6 GB。AraLingBench 结果中没有它，请用自己的数据比较。参见[阿拉伯语本地大模型](/zh/local-llms/best-arabic-local-llms-2026)。
+- **另外值得了解：**[Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) 是 Navid AI 基于 ALLaM-7B 微调的 Apache 2.0 模型。HUMAIN 于 2026年9月发布 humain-m3，一个基于 MiniMax M3 的 4280 亿参数混合专家模型；我们未找到可下载的权重，且这个规模不适合台式机。
+- AraLingBench：ALLaM-7B-Instruct 得分 74.0%，Qwen2.5-7B-Instruct 为 51.3%，相差 22.7 个百分点。
+- **ALLaM 7B 没有官方 GGUF，但 Hugging Face 上的社区转换版可在 Ollama 中运行。**最简单的方式是一条命令：ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M。PromptQuorum 未测试过该命令。需要更多控制时，请按以下步骤操作。
+- 在 Hugging Face 打开社区仓库 bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF，下载 ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf（约 4.3 GB）。
+- 新建一个名为 Modelfile 的文本文件，只写一行：FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf。这样 Ollama 就知道权重在哪里。
+- **另一种方式，直接用 llama.cpp：**llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv 可启动交互对话，并控制上下文长度和采样。需要浏览器界面时，将 Open WebUI 连接到 Ollama。
+- ALLaM 是由 SDAIA 国家人工智能中心（NCAI）开发、现由 HUMAIN 继续发展的阿拉伯语和英语模型系列。ALLaM-7B-Instruct-preview 以 Apache 2.0 公开发布。HUMAIN Chat 使用 34B 版本，我们未找到其公开权重。
+- 可以。ALLaM-7B-Instruct-preview 的社区 GGUF 版本可在约 8 GB 显存的 GPU 或 16 GB 统一内存的 Apple Silicon 上用 Ollama 和 llama.cpp 运行。HUMAIN Chat 所用的 34B 没有找到可下载的权重。
+- AceGPT 是 KAUST、CUHKSZ 和 SRIBD 的阿拉伯语模型系列，包括 7B/13B 和较新的 AceGPT-v2（8B/32B/70B，NeurIPS 2024）。两个 GitHub 仓库自 2024 年以来都未更新（第一版为 2月，第二版为 11月），应视为沉寂项目，同时测试更新的模型。
+- 在 AraLingBench 上，ALLaM-7B-Instruct 得 74.0%，Qwen2.5-7B-Instruct 得 51.3%，Qwen2.5-14B-Instruct 得 58.7%。该测试只衡量语言能力，其他基准的排名可能不同。
+- 它们往往流畅，但在方言和文化上较弱。2026年的一项对话研究中，开源模型的严格方言准确率为 0.016 到 0.36；微调提高了质量，却降低了多语言模型用 MSA 回答的比例。英语训练数据还可能带来文化偏见。
+- 不是。Jais 来自阿联酋，在阿布扎比开发；Jais 3 由 MBZUAI 和 Inception42 于 2026年10月以 Apache 2.0 发布。本页将其作为对比选项。
+- HUMAIN 是沙特公共投资基金（PIF）于 2025年5月成立的人工智能公司，开发 ALLaM 并运营 HUMAIN Chat。自 2026年11月1日起，PIF 持股 51%，Aramco 持股 49%。2026年8月，HUMAIN 与 Microsoft 宣布计划将 ALLaM 引入 Microsoft Foundry，之后引入 Microsoft 365 Copilot。
+- 阿拉伯语和英语办公任务适合用哪个本地开源权重模型？
+- 用自己的信函、摘要和邮件，将 ALLaM-7B（阿拉伯语和英语，体积小，上下文 4,096 token）与 Jais 3、Qwen3 对比。处理长文档时，ALLaM 的短上下文是限制。
+- ALLaM-7B 只处理文本。需另加支持阿拉伯语的语音识别模型，如 [Whisper](https://github.com/openai/whisper)：其 README 列出 turbo 约需 6 GB 显存、large 约 10 GB，另加 7B 文本模型的 6–8 GB。
+- ALLaM-2-7B-Instruct 是包括 Microsoft Azure AI 在内的托管服务提供 ALLaM 7B 版本时使用的名称。在自己的硬件上请使用 Hugging Face 发布的 ALLaM-7B-Instruct-preview。
+- [阿拉伯语本地大模型](/zh/local-llms/best-arabic-local-llms-2026) — Jais、Falcon、ALLaM 与 Fanar 对比。
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — 模型卡
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — 社区 GGUF 文件
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — 阿拉伯语语言能力基准
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — 阿拉伯文化与方言对话研究
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — 阿拉伯语大模型综述
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — 阿拉伯语方言与文化基准，COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — 代码仓库
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — 代码仓库，NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — 模型文件
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIF 与 Aramco 完成 HUMAIN 交易
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — Microsoft 与 HUMAIN 合作
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — humain-m3 发布
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat 与 ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026 人工智能年
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — 模型卡
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — 语音识别，显存表
+- 权重公开、专注阿拉伯语的沙特模型（NCAI/SDAIA，现 HUMAIN），Apache 2.0，AraLingBench 74%，借助社区 GGUF 在 Ollama 运行。
+- KAUST、CUHKSZ 和 SRIBD 的 Apache 2.0 阿拉伯语模型；两个 GitHub 仓库自 2024 年以来未更新。
+- 覆盖面广的多语言备选；Qwen2.5-7B-Instruct 在 AraLingBench 上得 51.3%。
+- **사우디에서 개발한 로컬 모델이 필요하다면 ALLaM 7B(NCAI/SDAIA 개발, 현재 HUMAIN 산하, Apache 2.0)부터 시작하십시오. AraLingBench에서 74%를 기록했으며(Qwen2.5-7B-Instruct는 51.3%), 커뮤니티 GGUF 파일로 Ollama에서 실행됩니다. 사우디 계열 외에는 Jais 3(아부다비, 2026년 10월)도 시험해 보십시오. AceGPT와 AceGPT-v2는 GitHub 저장소가 2024년 이후 업데이트되지 않은 오래된 선택지입니다.**
+- ALLaM 7B(Apache 2.0)는 가중치가 공개된 사우디의 아랍어 중심 모델로, AraLingBench에서 74%를 기록했습니다(Qwen2.5-7B-Instruct는 51.3%).
+- 내 컴퓨터에서 사우디 아랍어 AI를 쓰려면 먼저 무료인 ALLaM 7B를 사용해 보십시오. 글로벌 모델은 문법이 맞아도 방언이나 문화적 맥락을 놓칠 수 있으므로 직접 만든 프롬프트로 시험하십시오.
+- **ALLaM 7B는 직접 호스팅할 수 있는 사우디 모델입니다:** NCAI/SDAIA가 개발했고(현재 HUMAIN 산하) Apache 2.0이며, Ollama와 llama.cpp용 커뮤니티 GGUF 파일이 있습니다.
+- **벤치마크 격차:** ALLaM-7B-Instruct는 AraLingBench에서 74%, Qwen2.5-7B-Instruct는 51.3%로 22.7퍼센트포인트 차이입니다.
+- **AceGPT(KAUST + CUHKSZ + SRIBD)는 오래된 대안입니다:** 7B/13B 저장소의 마지막 업데이트는 2024년 2월, AceGPT-v2(8B/32B/70B)는 2024년 11월입니다.
+- **유창함과 충실함은 다릅니다:** 2026년 대화 연구에서 시험한 오픈 모델은 자주 잘못된 방언으로 답했고, 그중 ALLaM-7B의 방언 정확도가 0.36으로 가장 높았습니다.
+- **언어 과제에서는 아랍어 중심 모델을 지지하는 데이터가 있습니다.** AraLingBench는 아랍어 철자, 통사, 형태, 문법, 독해를 묻는 150문항 시험입니다. ALLaM-7B-Instruct는 74.0%로 파생 모델 Yehia-7B와 동률이었습니다. Qwen2.5-7B-Instruct는 51.3%, Qwen2.5-14B-Instruct는 58.7%였고, Qwen 계열은 40%에서 62% 사이였습니다.
+- **파인튜닝은 만능이 아닙니다.** 2026년 대화 연구([arXiv 2605.00119](https://arxiv.org/abs/2605.00119))에서 다국어 모델을 파인튜닝하면 특히 현대 표준 아랍어(MSA)에서 답변 품질 평가는 올랐지만 실제로 MSA로 답하는 비율은 낮아졌습니다. 국가별 방언에는 평균적으로 도움이 됐으나 격차는 여전히 컸습니다.
+- **방언에서 모델의 약점이 가장 뚜렷합니다.** 같은 연구에서 시험한 오픈 모델의 엄격한 방언 정확도는 0.016(Hala-9B)에서 0.36(ALLaM-7B)이었고, GPT-5는 0.45였습니다. 같은 논문에서 문화 관련 객관식 문항은 ALLaM-7B가 일부 최신 아랍어 모델에 뒤졌습니다. AraDiCE 벤치마크(COLING 2025)에서는 방언 과제에서 Jais와 AceGPT가 다국어 모델을 앞섰습니다.
+- **문화·종교적 맥락은 문서화된 약점입니다.** 아랍어 LLM 조사 논문([arXiv 2506.01340](https://arxiv.org/abs/2506.01340))은 영어 데이터가 "introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities"라고 지적합니다. 즉 문화적 편향이 들어와 이슬람 주제, 격식 호칭, 사회적 관습에 영향을 줄 수 있습니다.
+- **성 일치는 직접 확인하십시오:** 아랍어는 동사, 형용사, 대명사의 성 일치가 여러 유럽 언어와 다르므로 시험 프롬프트에 포함하십시오.
+- **ALLaM**은 SDAIA의 National Center for AI(NCAI)가 개발했고, 현재는 2025년 5월 출범한 HUMAIN에서 개발하고 있습니다. [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)는 Apache 2.0으로 공개되며 컨텍스트는 4,096토큰입니다. 34B 모델은 HUMAIN Chat을 구동하지만 34B 공개 가중치는 찾지 못했습니다.
+- **AceGPT**는 KAUST, 홍콩중문대학(선전, CUHKSZ), 선전 빅데이터연구원(SRIBD)의 공동 프로젝트입니다. 최초의 7B/13B는 LLaMA 2 기반이며(Apache 2.0 태그, Llama 2 조건도 확인하십시오) GitHub 마지막 업데이트는 2024년 2월입니다. **AceGPT-v2**(8B/32B/70B, Apache 2.0, NeurIPS 2024)는 1버전보다 높은 ArabicMMLU와 EXAMS 점수를 발표했지만 저장소의 마지막 업데이트는 2024년 11월이어서 두 프로젝트 모두 정체 상태입니다. GG
+- **Qwen2.5**는 언어 지원이 넓은 다국어 대안이지만 7B와 14B 버전은 AraLingBench에서 ALLaM-7B에 뒤집니다. 더 새로운 Qwen3 계열도 시험해 볼 만합니다.
+- **Jais 3**는 사우디가 아닌 **UAE산**(MBZUAI와 Inception42, 아부다비)입니다. 2026년 10월 Apache 2.0으로 출시됐고 [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF)의 Q4_K_M 파일은 약 5.6 GB입니다. AraLingBench 결과에는 없으므로 자체 데이터로 비교하십시오. [아랍어 로컬 LLM](/ko/local-llms/best-arabic-local-llms-2026)도 참고하십시오.
+- **함께 알아둘 것:** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview)는 Navid AI가 ALLaM-7B를 파인튜닝한 Apache 2.0 모델입니다. HUMAIN은 2026년 9월 MiniMax M3 기반의 4,280억 매개변수 MoE 모델 humain-m3를 발표했으나 내려받을 수 있는 가중치는 찾지 못했고, 이 규모는 데스크톱용이 아닙니다.
+- AraLingBench: ALLaM-7B-Instruct 74.0%, Qwen2.5-7B-Instruct 51.3%로 22.7퍼센트포인트 차이입니다.
+- **ALLaM 7B에는 공식 GGUF가 없지만 Hugging Face의 커뮤니티 변환본은 Ollama에서 실행됩니다.** 가장 간단한 방법은 명령 한 줄입니다: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. PromptQuorum은 이 명령을 테스트하지 않았습니다. 더 세밀하게 제어하려면 다음 단계를 따르십시오.
+- Hugging Face에서 커뮤니티 저장소 bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF를 열고 ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf(약 4.3 GB)를 내려받으십시오.
+- Modelfile이라는 텍스트 파일을 만들고 한 줄을 입력하십시오: FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. 이렇게 하면 Ollama가 가중치 위치를 알게 됩니다.
+- **대안, llama.cpp 직접 사용:** llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv 명령은 컨텍스트 길이와 샘플링을 조절할 수 있는 대화를 시작합니다. 브라우저에서 쓰려면 Open WebUI를 Ollama에 연결하십시오.
+- ALLaM은 SDAIA의 National Center for AI(NCAI)가 개발하고 현재 HUMAIN에서 개발 중인 아랍어·영어 언어 모델 계열입니다. ALLaM-7B-Instruct-preview는 Apache 2.0으로 공개되어 있습니다. HUMAIN Chat은 34B 버전으로 구동되며 그 공개 가중치는 찾지 못했습니다.
+- 가능합니다. ALLaM-7B-Instruct-preview의 커뮤니티 GGUF는 VRAM 약 8 GB의 GPU나 통합 메모리 16 GB의 Apple Silicon에서 Ollama와 llama.cpp로 실행됩니다. HUMAIN Chat의 34B는 내려받을 수 있는 가중치를 찾지 못했습니다.
+- AceGPT는 KAUST, CUHKSZ, SRIBD의 아랍어 모델 계열로 7B/13B와 더 새로운 AceGPT-v2(8B/32B/70B, NeurIPS 2024)가 있습니다. 두 GitHub 저장소 모두 2024년 이후 업데이트되지 않았으므로(1버전 2월, 2버전 11월) 정체된 프로젝트로 보고 최신 모델도 시험하십시오.
+- AraLingBench에서 ALLaM-7B-Instruct는 74.0%, Qwen2.5-7B-Instruct는 51.3%, Qwen2.5-14B-Instruct는 58.7%였습니다. 이 시험은 언어 능력만 측정하므로 다른 벤치마크에서는 순위가 달라질 수 있습니다.
+- 대체로 유창하지만 방언과 문화에 약합니다. 2026년 대화 연구에서 오픈 모델의 엄격한 방언 정확도는 0.016에서 0.36이었고, 파인튜닝은 품질을 높였지만 다국어 모델이 MSA로 답하는 비율은 낮췄습니다. 영어 학습 데이터가 문화적 편향을 가져올 수도 있습니다.
+- 아닙니다. Jais는 아부다비에서 개발된 UAE산 모델이며, Jais 3는 MBZUAI와 Inception42가 2026년 10월 Apache 2.0으로 출시했습니다. 비교 대상으로 실었습니다.
+- HUMAIN은 Public Investment Fund(PIF)가 2025년 5월 출범시킨 사우디 AI 기업으로, ALLaM을 개발하고 HUMAIN Chat을 운영합니다. 2026년 11월 1일부터 지분은 PIF 51%, Aramco 49%입니다. 2026년 8월 HUMAIN과 Microsoft는 ALLaM을 Microsoft Foundry에, 이후 Microsoft 365 Copilot에 제공할 계획을 발표했습니다.
+- 아랍어·영어 사무 업무에는 어떤 로컬 오픈 웨이트 모델이 적합합니까?
+- ALLaM-7B(아랍어·영어, 소형, 컨텍스트 4,096토큰)를 Jais 3, Qwen3와 함께 실제 서신, 요약, 이메일로 비교하십시오. 긴 문서에서는 ALLaM의 짧은 컨텍스트가 제약이 됩니다.
+- 아랍어 음성 작업을 로컬에서 하려면 어떤 하드웨어가 필요합니까?
+- ALLaM-7B는 텍스트만 처리합니다. [Whisper](https://github.com/openai/whisper)처럼 아랍어를 지원하는 음성 인식 모델을 추가하십시오. README 기준 turbo는 VRAM 약 6 GB, large는 약 10 GB이며 7B 텍스트 모델의 6–8 GB가 별도로 필요합니다.
+- ALLaM-2-7B-Instruct는 Microsoft Azure AI 등 호스팅 서비스가 ALLaM 7B 버전을 제공할 때 쓰는 이름입니다. 자체 하드웨어에서는 Hugging Face의 ALLaM-7B-Instruct-preview를 사용하십시오.
+- [아랍어 로컬 LLM](/ko/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM, Fanar 비교.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — 모델 카드
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — 커뮤니티 GGUF 파일
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — 아랍어 언어 벤치마크
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — 아랍 문화·방언 대화 연구
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — 아랍어 LLM 조사 논문
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — 아랍어 방언·문화 벤치마크, COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — 저장소
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — 저장소, NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — 모델 파일
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIF와 Aramco의 HUMAIN 거래 완료
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — Microsoft와 HUMAIN의 파트너십
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — humain-m3 발표
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat과 ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026년 인공지능의 해
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — 모델 카드
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — 음성 인식, VRAM 표
+- 가중치가 공개된 사우디의 아랍어 중심 모델(NCAI/SDAIA, 현 HUMAIN), Apache 2.0, AraLingBench 74%, 커뮤니티 GGUF로 Ollama에서 실행.
+- KAUST, CUHKSZ, SRIBD의 Apache 2.0 아랍어 모델; 두 GitHub 저장소 모두 2024년 이후 업데이트 없음.
+- 지원 범위가 넓은 다국어 대안; Qwen2.5-7B-Instruct는 AraLingBench에서 51.3%.
+
+## 2026-12-13 (vs origin/main)
+- Saudi Arabia\'s AI-first ambitions — including HUMAIN\'s ALLaM models and 2026\'s official Year of Artificial Intelligence — are producing a new generation of Arabic-native local LLMs. But choosing a model for Arabic workloads is not just a parameter-count question: multilingual models from global v
+- **For a Saudi-built local model, start with ALLaM 7B (NCAI/SDAIA, now under HUMAIN, Apache 2.0): it scored 74% on AraLingBench versus 51.3% for Qwen2.5-7B-Instruct, and it runs in Ollama through community GGUF files. Outside the Saudi line, also test Jais 3 (Abu Dhabi, October 2026). AceGPT and AceG
+- ALLaM 7B (Apache 2.0) is a Saudi Arabic-first model with public weights; it scored 74% on AraLingBench versus 51.3% for Qwen2.5-7B-Instruct.
+- If you want a Saudi Arabic AI on your own computer, ALLaM 7B is the free model to try first. Global models can write correct Arabic and still miss dialect or cultural context, so test with your own prompts.
+- **ALLaM 7B is the Saudi model you can host yourself:** built by NCAI/SDAIA (now under HUMAIN), Apache 2.0, with community GGUF files for Ollama and llama.cpp.
+- **Benchmark gap:** ALLaM-7B-Instruct scored 74% on AraLingBench, while Qwen2.5-7B-Instruct scored 51.3%, a gap of 22.7 percentage points.
+- **AceGPT (KAUST + CUHKSZ + SRIBD) is an older alternative:** the 7B/13B repository was last updated on 29 February 2024 and the AceGPT-v2 (8B/32B/70B) repository on 14 November 2024.
+- **Fluent is not the same as faithful:** in a 2026 dialogue study, the tested open models often answered in the wrong dialect; ALLaM-7B had the highest dialect accuracy among them, at 0.36.
+- **ALLaM 34B is proprietary** — it powers HUMAIN Chat, and we found no public weights, so only the 7B is self-hostable today.
+- **The benchmark evidence favors Arabic-focused models on linguistic tasks.** AraLingBench is a 150-question test of Arabic spelling, syntax, morphology, grammar and reading. ALLaM-7B-Instruct scored 74.0%, tied with its fine-tune Yehia-7B. Qwen2.5-7B-Instruct scored 51.3% and Qwen2.5-14B-Instruct 58
+- **Fine-tuning is not a free fix.** A 2026 dialogue study ([arXiv 2605.00119](https://arxiv.org/abs/2605.00119)) found that fine-tuning multilingual models raised judged answer quality, especially in Modern Standard Arabic (MSA), but lowered how often they actually replied in MSA. For country dialect
+- **Dialect handling is where models break down most visibly.** In the same study, strict dialect accuracy for the tested open models ran from 0.016 (Hala-9B) to 0.36 (ALLaM-7B), and GPT-5 reached 0.45. The same paper found ALLaM-7B behind some newer Arabic models on multiple-choice cultural questions
+- **Cultural and religious context is a documented weak point.** A survey of Arabic LLMs ([arXiv 2506.01340](https://arxiv.org/abs/2506.01340)) notes that English data "introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities", which can affect
+- **Check grammatical gender agreement yourself:** Arabic applies gender agreement to verbs, adjectives and pronouns differently from many European languages, so include it in your test prompts.
+- **ALLaM** was built by the National Center for AI (NCAI) at SDAIA and is now developed under HUMAIN, launched in May 2025. [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) is published under Apache 2.0 with a 4,096-token context. The 34B model powers HUMAIN Cha
+- **AceGPT** is a joint project of KAUST, the Chinese University of Hong Kong Shenzhen (CUHKSZ) and the Shenzhen Research Institute of Big Data (SRIBD). The original 7B/13B models are built on LLaMA 2 (tagged Apache 2.0; check the Llama 2 terms too) and were last updated on GitHub on 29 February 2024.
+- **Qwen2.5** is a multilingual alternative with broad language coverage, but its 7B and 14B versions trail ALLaM-7B on AraLingBench. The newer Qwen3 family is worth testing too.
+- **Jais 3** is **UAE-origin** (MBZUAI and Inception42, Abu Dhabi), not Saudi. It was released in October 2026 under Apache 2.0; the [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) Q4_K_M file is about 5.6 GB. It is not part of the AraLingBench results, so compare it on your own data. See 
+- **Also worth knowing:** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) is Navid AI\'s Apache 2.0 fine-tune of ALLaM-7B. HUMAIN announced humain-m3 in September 2026, a 428B-parameter mixture-of-experts model built on MiniMax M3; we found no downloadable weights, and at that size it is 
+- AraLingBench: ALLaM-7B-Instruct scored 74.0% and Qwen2.5-7B-Instruct 51.3%, a gap of 22.7 percentage points.
+- **ALLaM 7B has no official GGUF, but community conversions on Hugging Face run in Ollama.** The shortest route is one command: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. PromptQuorum has not tested it. For manual control, follow these steps.
+- Open the community repository bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF on Hugging Face and download ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf (about 4.3 GB).
+- Create a plain text file named Modelfile containing a single line: FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. This tells Ollama where to find the weights.
+- **Alternative, llama.cpp directly:** llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv for an interactive chat with control over context length and sampling. For a browser chat window, connect Open WebUI to Ollama.
+- ALLaM is a family of Arabic and English language models built by the National Center for AI (NCAI) at SDAIA and now developed under HUMAIN. ALLaM-7B-Instruct-preview is publicly available under Apache 2.0. HUMAIN Chat runs on a 34B version for which we found no public weights.
+- Yes. Community GGUF conversions of ALLaM-7B-Instruct-preview run in Ollama and llama.cpp on a GPU with about 8 GB of VRAM or Apple Silicon with 16 GB unified memory. We found no downloadable weights for the 34B behind HUMAIN Chat.
+- AceGPT is an Arabic model family from KAUST, CUHKSZ and SRIBD, with 7B/13B versions and the newer AceGPT-v2 (8B/32B/70B, NeurIPS 2024). Neither GitHub repository has had an update since 2024 (last pushes: 29 February 2024 for version 1, 14 November 2024 for version 2), so treat both as quiet project
+- On AraLingBench, ALLaM-7B-Instruct scored 74.0%, compared with 51.3% for Qwen2.5-7B-Instruct and 58.7% for Qwen2.5-14B-Instruct. This test measures linguistic skill only; other benchmarks can rank them differently.
+- They are often fluent but weaker on dialect and culture. In a 2026 dialogue study, strict dialect accuracy of the tested open models ranged from 0.016 to 0.36, and fine-tuning improved answer quality while lowering how often multilingual models replied in MSA. English training data can also bring cu
+- No. Jais is UAE-origin, developed in Abu Dhabi; Jais 3 comes from MBZUAI and Inception42 and was released in October 2026 under Apache 2.0. It is listed here as a comparison option.
+- For local deployment, use the 7B — we found no public weights for the 34B. Start with ALLaM 7B on your own hardware, and if you need the 34B\'s capability, access it through the HUMAIN Chat product rather than expecting downloadable weights.
+- HUMAIN is a Saudi AI company launched by the Public Investment Fund in May 2025. It develops ALLaM and runs HUMAIN Chat. Since 1 November 2026, PIF owns 51% and Aramco 49%. In August 2026, HUMAIN and Microsoft announced plans to bring ALLaM to Microsoft Foundry and later Microsoft 365 Copilot.
+- Which local open-weight model should I use for Arabic and English office tasks?
+- Test ALLaM-7B (Arabic and English, small, 4,096-token context) against Jais 3 and Qwen3 on your own letters, summaries and emails. For long documents, ALLaM\'s short context is a limit.
+- What hardware do I need for local Arabic voice tasks?
+- ALLaM-7B handles text only. Add a speech recognition model that supports Arabic, such as [Whisper](https://github.com/openai/whisper): its README lists about 6 GB of VRAM for turbo and 10 GB for large, on top of the 6–8 GB for a 7B text model.
+- ALLaM-2-7B-Instruct is the name under which hosted services, including Microsoft Azure AI, list an ALLaM 7B version. For your own hardware, use the Hugging Face release ALLaM-7B-Instruct-preview.
+- [Best Arabic Local LLMs](/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM and Fanar compared.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — model card
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — community GGUF files
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — Arabic linguistic benchmark
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — Arabic culture and dialect dialogue study
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — survey of Arabic LLMs
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — Arabic dialect and culture benchmark, COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — repository
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — repository, NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — model files
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIF and Aramco close the HUMAIN transaction
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — Microsoft and HUMAIN partnership
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — humain-m3 announcement
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat and ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026 Year of Artificial Intelligence
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — model card
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — speech recognition, VRAM table
+- A Saudi Arabic-first model with public weights (NCAI/SDAIA, now HUMAIN), Apache 2.0, 74% on AraLingBench, runs in Ollama through community GGUF files.
+- Apache 2.0 Arabic models from KAUST, CUHKSZ and SRIBD; neither GitHub repository has been updated since 2024.
+- A multilingual alternative with broad coverage; Qwen2.5-7B-Instruct scored 51.3% on AraLingBench.
+- تنتج طموحات السعودية القائمة على الذكاء الاصطناعي أولاً — بما في ذلك نماذج ALLaM من HUMAIN وعام 2026 الرسمي عاماً للذكاء الاصطناعي — جيلاً جديداً من نماذج LLM المحلية العربية الأصلية. لكن اختيار نموذج لأعباء العمل العربية ليس مجرد مسألة عدد معاملات: قد تسجّل النماذج متعددة اللغات من المزودين العالمي
+- **للحصول على نموذج محلي مطوَّر في السعودية، ابدأ بـ ALLaM 7B (من NCAI/SDAIA، ويتبع الآن HUMAIN، برخصة Apache 2.0): سجّل 74% في AraLingBench مقابل 51.3% لنموذج Qwen2.5-7B-Instruct، ويعمل في Ollama عبر ملفات GGUF من إعداد المجتمع. وخارج السلالة السعودية جرّب أيضاً Jais 3 (أبوظبي، أكتوبر 2026). أما Ace
+- ALLaM 7B (رخصة Apache 2.0) نموذج سعودي يركّز على العربية وأوزانه متاحة علناً؛ سجّل 74% في AraLingBench مقابل 51.3% لنموذج Qwen2.5-7B-Instruct.
+- إذا أردت ذكاءً اصطناعياً بالعربية السعودية على جهازك الخاص، فجرّب أولاً ALLaM 7B المجاني. قد تكتب النماذج العالمية عربية صحيحة ومع ذلك تخطئ في اللهجة أو السياق الثقافي، فاختبرها بموجّهاتك الخاصة.
+- **ALLaM 7B هو النموذج السعودي الذي يمكنك استضافته بنفسك:** بناه NCAI/SDAIA (ويتبع الآن HUMAIN)، برخصة Apache 2.0، مع ملفات GGUF من المجتمع لـ Ollama وllama.cpp.
+- **الفارق في المعيار:** سجّل ALLaM-7B-Instruct نسبة 74% في AraLingBench وسجّل Qwen2.5-7B-Instruct نسبة 51.3%، بفارق 22.7 نقطة مئوية.
+- **AceGPT (KAUST + CUHKSZ + SRIBD) بديل أقدم:** آخر تحديث لمستودع 7B/13B كان في 29 فبراير 2024 ولمستودع AceGPT-v2 (8B/32B/70B) في 14 نوفمبر 2024.
+- **الطلاقة ليست أمانة:** في دراسة حوارية من 2026 أجابت النماذج المفتوحة المختبَرة كثيراً باللهجة الخاطئة؛ وحقق ALLaM-7B بينها أعلى دقة لهجية، 0.36.
+- **ALLaM 34B مملوك حصرياً** — يشغّل HUMAIN Chat ولم نعثر على أوزان علنية له، لذا فإن النسخة 7B وحدها قابلة للاستضافة الذاتية اليوم.
+- **في المهام اللغوية تميل الأدلة المعيارية لصالح النماذج المركّزة على العربية.** AraLingBench اختبار من 150 سؤالاً في الإملاء والنحو والصرف والقواعد والفهم القرائي. سجّل ALLaM-7B-Instruct نسبة 74.0% متعادلاً مع النموذج المشتق منه Yehia-7B. وسجّل Qwen2.5-7B-Instruct نسبة 51.3% وQwen2.5-14B-Instruct نس
+- **الضبط الدقيق ليس حلاً مجانياً.** وجدت دراسة حوارية من 2026 ([arXiv 2605.00119](https://arxiv.org/abs/2605.00119)) أن ضبط النماذج متعددة اللغات رفع جودة الإجابات المقيَّمة، خاصة في العربية الفصحى الحديثة (MSA)، لكنه قلّل عدد المرات التي أجابت فيها فعلاً بالفصحى. وفي اللهجات القُطرية ساعد في المتوسط
+- **اللهجة هي أوضح موضع لإخفاق النماذج.** في الدراسة نفسها تراوحت الدقة اللهجية الصارمة للنماذج المفتوحة المختبَرة بين 0.016 (Hala-9B) و0.36 (ALLaM-7B)، وبلغ GPT-5 نحو 0.45. كما وجد العمل ذاته أن ALLaM-7B يتأخر عن بعض النماذج العربية الأحدث في أسئلة ثقافية متعددة الخيارات. ووضع معيار AraDiCE (COLING 2
+- **السياق الثقافي والديني نقطة ضعف موثَّقة.** يلاحظ مسح لنماذج LLM العربية ([arXiv 2506.01340](https://arxiv.org/abs/2506.01340)) أن البيانات الإنجليزية "introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities"، أي أنها تُدخل تحيزات ثقافية قد
+- **تحقّق بنفسك من توافق الجنس النحوي:** تطبّق العربية توافق الجنس على الأفعال والصفات والضمائر بطريقة تختلف عن كثير من اللغات الأوروبية، فأدرج ذلك في موجّهات الاختبار.
+- **ALLaM** بناه المركز الوطني للذكاء الاصطناعي (NCAI) في SDAIA ويُطوَّر الآن تحت مظلة HUMAIN التي أُطلقت في مايو 2025. يُنشر [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) برخصة Apache 2.0 بسياق 4,096 رمزاً. ويشغّل نموذج 34B خدمة HUMAIN Chat؛ ولم نجد أوزاناً ع
+- **AceGPT** مشروع مشترك بين KAUST وجامعة هونغ كونغ الصينية بشنتشن (CUHKSZ) ومعهد شنتشن لأبحاث البيانات الضخمة (SRIBD). بُني نموذجا 7B/13B الأصليان على LLaMA 2 (موسومان برخصة Apache 2.0؛ راجع أيضاً شروط Llama 2) وكان آخر تحديث لهما على GitHub في 29 فبراير 2024. ويعلن **AceGPT-v2** (8B/32B/70B، برخصة A
+- **Qwen2.5** بديل متعدد اللغات واسع التغطية، لكن نسختيه 7B و14B تتأخران عن ALLaM-7B في AraLingBench. وتستحق عائلة Qwen3 الأحدث التجربة أيضاً.
+- **Jais 3** **إماراتي المنشأ** (MBZUAI وInception42، أبوظبي) وليس سعودياً. صدر في أكتوبر 2026 برخصة Apache 2.0؛ وحجم ملف Q4_K_M من [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) نحو 5.6 GB. وهو غير وارد في نتائج AraLingBench، فقارنه على بياناتك. انظر [أفضل نماذج LLM المحلية العربية](/ar/
+- **ومن المفيد أيضاً:** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) ضبط دقيق لنموذج ALLaM-7B برخصة Apache 2.0 من Navid AI. وأعلنت HUMAIN في سبتمبر 2026 عن humain-m3، وهو نموذج mixture-of-experts بحجم 428 مليار معامل مبني على MiniMax M3؛ لم نجد أوزاناً قابلة للتنزيل، وبهذا الحجم ليس نم
+- AraLingBench: سجّل ALLaM-7B-Instruct نسبة 74.0% وQwen2.5-7B-Instruct نسبة 51.3%، بفارق 22.7 نقطة مئوية.
+- **لا يملك ALLaM 7B ملف GGUF رسمياً، لكن تحويلات المجتمع على Hugging Face تعمل في Ollama.** أقصر طريق أمر واحد: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. لم تختبره PromptQuorum. ولمزيد من التحكم اتبع هذه الخطوات.
+- افتح على Hugging Face المستودع المجتمعي bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF ونزّل الملف ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf (نحو 4.3 GB).
+- أنشئ ملفاً نصياً باسم Modelfile يحتوي على سطر واحد: FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. بذلك يعرف Ollama مكان الأوزان.
+- **بديل، llama.cpp مباشرة:** يفتح الأمر llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv محادثة تفاعلية مع التحكم في طول السياق والمعاينة. ولمحادثة في المتصفح صِل Open WebUI بـ Ollama.
+- ALLaM عائلة من نماذج اللغة بالعربية والإنجليزية بناها المركز الوطني للذكاء الاصطناعي (NCAI) في SDAIA وتُطوَّر الآن تحت مظلة HUMAIN. ويتاح ALLaM-7B-Instruct-preview علناً برخصة Apache 2.0. وتعمل HUMAIN Chat بنسخة 34B لم نجد لها أوزاناً علنية.
+- نعم. تعمل تحويلات GGUF المجتمعية لنموذج ALLaM-7B-Instruct-preview في Ollama وllama.cpp على وحدة GPU بنحو 8 GB من VRAM أو على Apple Silicon بذاكرة موحَّدة 16 GB. ولم نجد أوزاناً قابلة للتنزيل لنسخة 34B الخاصة بـ HUMAIN Chat.
+- AceGPT عائلة نماذج عربية من KAUST وCUHKSZ وSRIBD، تضم نسختي 7B/13B والأحدث AceGPT-v2 (8B/32B/70B، NeurIPS 2024). لم يُحدَّث أي من المستودعين على GitHub منذ 2024 (29 فبراير 2024 للإصدار الأول و14 نوفمبر 2024 للثاني)، فاعتبرهما مشروعين راكدين وجرّب نماذج أحدث.
+- في AraLingBench سجّل ALLaM-7B-Instruct نسبة 74.0% مقابل 51.3% لنموذج Qwen2.5-7B-Instruct و58.7% لنموذج Qwen2.5-14B-Instruct. يقيس الاختبار المهارة اللغوية فقط؛ وقد ترتبها معايير أخرى بشكل مختلف.
+- تكون غالباً طليقة لكنها أضعف في اللهجة والثقافة. في دراسة حوارية من 2026 تراوحت الدقة اللهجية الصارمة للنماذج المفتوحة بين 0.016 و0.36، وحسّن الضبط الدقيق جودة الإجابات لكنه قلّل عدد المرات التي أجابت فيها النماذج متعددة اللغات بالفصحى. كما قد تُدخل البيانات الإنجليزية تحيزاً ثقافياً.
+- لا. Jais إماراتي المنشأ طُوّر في أبوظبي؛ وJais 3 من MBZUAI وInception42 وصدر في أكتوبر 2026 برخصة Apache 2.0. وهو مدرج هنا خياراً للمقارنة.
+- للنشر المحلي، استخدم النسخة 7B — فلم نعثر على أوزان علنية للنسخة 34B. ابدأ بـ ALLaM 7B على أجهزتك الخاصة، وإذا احتجت قدرة النسخة 34B فاصل إليها عبر منتج HUMAIN Chat بدلاً من توقّع أوزان قابلة للتنزيل.
+- HUMAIN شركة ذكاء اصطناعي سعودية أطلقها صندوق الاستثمارات العامة في مايو 2025. تطوّر ALLaM وتشغّل HUMAIN Chat. ومنذ 1 نوفمبر 2026 يملك الصندوق 51% وتملك Aramco 49%. وفي أغسطس 2026 أعلنت HUMAIN وMicrosoft عن خطط لإتاحة ALLaM في Microsoft Foundry ثم في Microsoft 365 Copilot.
+- أي نموذج محلي مفتوح الأوزان يناسب المهام المكتبية بالعربية والإنجليزية؟
+- قارن ALLaM-7B (عربي وإنجليزي، صغير، سياق 4,096 رمزاً) مع Jais 3 وQwen3 على رسائلك وملخصاتك وبريدك. وفي المستندات الطويلة يمثّل سياق ALLaM القصير قيداً.
+- ما العتاد اللازم لمهام الصوت العربي محلياً؟
+- يتعامل ALLaM-7B مع النص فقط. أضف نموذج تعرّف على الكلام يدعم العربية مثل [Whisper](https://github.com/openai/whisper): يذكر ملف README نحو 6 GB من VRAM لنسخة turbo و10 GB لنسخة large، إضافة إلى 6–8 GB لنموذج نصي 7B.
+- ALLaM-2-7B-Instruct هو الاسم الذي تعرض به خدمات مستضافة، منها Microsoft Azure AI، نسخة من ALLaM 7B. أما على أجهزتك فاستخدم إصدار Hugging Face المسمى ALLaM-7B-Instruct-preview.
+- [أفضل نماذج LLM المحلية العربية](/ar/local-llms/best-arabic-local-llms-2026) — مقارنة Jais وFalcon وALLaM وFanar.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — بطاقة النموذج
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — ملفات GGUF من المجتمع
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — المعيار اللغوي العربي
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — دراسة حوارية حول الثقافة واللهجات العربية
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — مسح لنماذج LLM العربية
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — معيار اللهجات والثقافة العربية، COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — المستودع
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — المستودع، NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — ملفات النموذج
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — إتمام صفقة HUMAIN بين صندوق الاستثمارات العامة وAramco
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — شراكة Microsoft وHUMAIN
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — إعلان humain-m3
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat وALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026 عام الذكاء الاصطناعي
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — بطاقة النموذج
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — التعرّف على الكلام، جدول VRAM
+- نموذج سعودي يركّز على العربية بأوزان علنية (NCAI/SDAIA، والآن HUMAIN)، برخصة Apache 2.0، سجّل 74% في AraLingBench، ويعمل في Ollama عبر GGUF من المجتمع.
+- نماذج عربية برخصة Apache 2.0 من KAUST وCUHKSZ وSRIBD؛ لم يُحدَّث أي من المستودعين على GitHub منذ 2024.
+- بديل متعدد اللغات واسع التغطية؛ سجّل Qwen2.5-7B-Instruct نسبة 51.3% في AraLingBench.
+- Saudi-Arabiens KI-orientierte Ambitionen – darunter HUMAINs ALLaM-Modelle und das offizielle Jahr der künstlichen Intelligenz 2026 – bringen eine neue Generation arabisch-nativer lokaler LLMs hervor. Doch die Wahl eines Modells für arabische Arbeitslasten ist nicht nur eine Frage der Parameterzahl: 
+- **Für ein in Saudi-Arabien entwickeltes lokales Modell beginnen Sie mit ALLaM 7B (NCAI/SDAIA, heute unter HUMAIN, Apache 2.0): Es erreichte 74 % bei AraLingBench gegenüber 51,3 % für Qwen2.5-7B-Instruct und läuft mit Community-GGUF-Dateien in Ollama. Testen Sie außerhalb der saudischen Linie auch Ja
+- ALLaM 7B (Apache 2.0) ist ein saudisches, auf Arabisch ausgerichtetes Modell mit öffentlichen Gewichten; es erreichte 74 % bei AraLingBench gegenüber 51,3 % für Qwen2.5-7B-Instruct.
+- Wenn Sie eine saudisch-arabische KI auf dem eigenen Rechner wollen, probieren Sie zuerst das kostenlose ALLaM 7B. Globale Modelle können korrektes Arabisch schreiben und trotzdem Dialekt oder kulturellen Kontext verfehlen, testen Sie deshalb mit eigenen Prompts.
+- **ALLaM 7B ist das saudische Modell zum Selbsthosten:** von NCAI/SDAIA entwickelt (heute unter HUMAIN), Apache 2.0, mit Community-GGUF-Dateien für Ollama und llama.cpp.
+- **Abstand im Benchmark:** ALLaM-7B-Instruct erreichte 74 % bei AraLingBench, Qwen2.5-7B-Instruct 51,3 %, ein Abstand von 22,7 Prozentpunkten.
+- **AceGPT (KAUST + CUHKSZ + SRIBD) ist eine ältere Alternative:** Das Repository zu 7B/13B wurde zuletzt am 29. Februar 2024 aktualisiert, das zu AceGPT-v2 (8B/32B/70B) am 14. November 2024.
+- **Flüssig heißt nicht treffend:** In einer Dialogstudie von 2026 antworteten die getesteten offenen Modelle oft im falschen Dialekt; ALLaM-7B hatte unter ihnen mit 0,36 die höchste Dialektgenauigkeit.
+- **ALLaM 34B ist proprietär** – es treibt HUMAIN Chat an, öffentliche Gewichte haben wir nicht gefunden, sodass heute nur das 7B selbst-hostbar ist.
+- **Bei sprachlichen Aufgaben sprechen die Benchmark-Daten für arabisch ausgerichtete Modelle.** AraLingBench ist ein Test mit 150 Fragen zu arabischer Rechtschreibung, Syntax, Morphologie, Grammatik und Lesen. ALLaM-7B-Instruct erreichte 74,0 %, gleichauf mit dem daraus abgeleiteten Yehia-7B. Qwen2.5
+- **Feinabstimmung ist keine einfache Lösung.** Eine Dialogstudie von 2026 ([arXiv 2605.00119](https://arxiv.org/abs/2605.00119)) ergab, dass Feinabstimmung mehrsprachiger Modelle die bewertete Antwortqualität hob, vor allem im modernen Hocharabisch (MSA), sie aber seltener tatsächlich in MSA antworte
+- **Beim Dialekt versagen Modelle am sichtbarsten.** In derselben Studie reichte die strikte Dialektgenauigkeit der getesteten offenen Modelle von 0,016 (Hala-9B) bis 0,36 (ALLaM-7B), GPT-5 erreichte 0,45. Bei Multiple-Choice-Kulturfragen lag ALLaM-7B laut derselben Arbeit hinter einigen neueren arabi
+- **Kultureller und religiöser Kontext ist eine dokumentierte Schwachstelle.** Eine Übersicht zu arabischen LLMs ([arXiv 2506.01340](https://arxiv.org/abs/2506.01340)) hält fest, dass englische Daten "introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speakin
+- **Prüfen Sie die Genuskongruenz selbst:** Arabisch gleicht Verben, Adjektive und Pronomen anders an das Geschlecht an als viele europäische Sprachen, nehmen Sie das in Ihre Testprompts auf.
+- **ALLaM** wurde vom National Center for AI (NCAI) bei SDAIA entwickelt und wird heute unter HUMAIN (gestartet im Mai 2025) weitergeführt. [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) steht unter Apache 2.0 bereit, mit 4.096 Token Kontext. Das 34B-Modell bet
+- **AceGPT** ist ein Gemeinschaftsprojekt von KAUST, der Chinese University of Hong Kong Shenzhen (CUHKSZ) und dem Shenzhen Research Institute of Big Data (SRIBD). Die ursprünglichen 7B/13B-Modelle basieren auf LLaMA 2 (als Apache 2.0 gekennzeichnet; prüfen Sie auch die Llama-2-Bedingungen) und wurden
+- **Qwen2.5** ist eine mehrsprachige Alternative mit breiter Abdeckung, liegt aber in den 7B- und 14B-Versionen bei AraLingBench hinter ALLaM-7B. Auch die neuere Qwen3-Familie ist einen Test wert.
+- **Jais 3** stammt **aus den VAE** (MBZUAI und Inception42, Abu Dhabi), nicht aus Saudi-Arabien. Es erschien im Oktober 2026 unter Apache 2.0; die Q4_K_M-Datei von [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) ist rund 5,6 GB groß. In den AraLingBench-Ergebnissen fehlt es, vergleichen S
+- **Außerdem:** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) ist eine Apache-2.0-Feinabstimmung von ALLaM-7B durch Navid AI. HUMAIN kündigte im September 2026 humain-m3 an, ein Mixture-of-Experts-Modell mit 428 Mrd. Parametern auf Basis von MiniMax M3; herunterladbare Gewichte haben wi
+- Keine öffentlichen Gewichte
+- AraLingBench: ALLaM-7B-Instruct erreichte 74,0 %, Qwen2.5-7B-Instruct 51,3 %, ein Abstand von 22,7 Prozentpunkten.
+- **ALLaM 7B hat keine offizielle GGUF-Datei, Community-Konvertierungen auf Hugging Face laufen aber in Ollama.** Der kürzeste Weg ist ein Befehl: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. PromptQuorum hat ihn nicht getestet. Für mehr Kontrolle folgen Sie diesen Schrit
+- Öffnen Sie auf Hugging Face das Community-Repository bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF und laden Sie ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf herunter (rund 4,3 GB).
+- Erstellen Sie eine Textdatei namens Modelfile mit einer Zeile: FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. So findet Ollama die Gewichte.
+- **Alternative, llama.cpp direkt:** llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv startet einen interaktiven Chat mit Kontrolle über Kontextlänge und Sampling. Für ein Chatfenster im Browser verbinden Sie Open WebUI mit Ollama.
+- ALLaM ist eine Familie arabisch-englischer Sprachmodelle, entwickelt vom National Center for AI (NCAI) bei SDAIA und heute unter HUMAIN weitergeführt. ALLaM-7B-Instruct-preview ist öffentlich unter Apache 2.0 verfügbar. HUMAIN Chat läuft mit einer 34B-Version, für die wir keine öffentlichen Gewichte
+- Ja. Community-GGUF-Konvertierungen von ALLaM-7B-Instruct-preview laufen in Ollama und llama.cpp auf einer GPU mit rund 8 GB VRAM oder auf Apple Silicon mit 16 GB Unified Memory. Für das 34B hinter HUMAIN Chat haben wir keine herunterladbaren Gewichte gefunden.
+- AceGPT ist eine arabische Modellfamilie von KAUST, CUHKSZ und SRIBD mit 7B/13B und dem neueren AceGPT-v2 (8B/32B/70B, NeurIPS 2024). Keines der beiden GitHub-Repositories wurde seit 2024 aktualisiert (29. Februar 2024 bei Version 1, 14. November 2024 bei Version 2). Behandeln Sie beide als ruhende P
+- Bei AraLingBench erreichte ALLaM-7B-Instruct 74,0 %, Qwen2.5-7B-Instruct 51,3 % und Qwen2.5-14B-Instruct 58,7 %. Der Test misst nur sprachliches Können; andere Benchmarks können anders reihen.
+- Sie sind oft flüssig, aber schwächer bei Dialekt und Kultur. In einer Dialogstudie von 2026 lag die strikte Dialektgenauigkeit der offenen Modelle zwischen 0,016 und 0,36, und Feinabstimmung hob die Antwortqualität, senkte aber, wie oft mehrsprachige Modelle in MSA antworteten. Englische Trainingsda
+- Nein. Jais stammt aus den VAE und wurde in Abu Dhabi entwickelt; Jais 3 kommt von MBZUAI und Inception42 und erschien im Oktober 2026 unter Apache 2.0. Es steht hier als Vergleichsoption.
+- Für den lokalen Einsatz verwenden Sie das 7B – für das 34B haben wir keine öffentlichen Gewichte gefunden. Beginnen Sie mit ALLaM 7B auf Ihrer eigenen Hardware, und wenn Sie die Leistungsfähigkeit des 34B benötigen, greifen Sie über das Produkt HUMAIN Chat darauf zu, anstatt herunterladbare Gewichte
+- HUMAIN ist ein saudisches KI-Unternehmen, das der Public Investment Fund (PIF) im Mai 2025 gegründet hat. Es entwickelt ALLaM und betreibt HUMAIN Chat. Seit dem 1. November 2026 hält der PIF 51 % und Aramco 49 %. Im August 2026 kündigten HUMAIN und Microsoft an, ALLaM in Microsoft Foundry und später
+- Werden personenbezogene Daten verarbeitet, kann die DSGVO unabhängig vom Modell gelten. Ein lokaler Betrieb kann die Weitergabe an Drittanbieter-APIs vermeiden, ersetzt aber weder Rechtsgrundlage noch technische und organisatorische Maßnahmen; der BSI-Grundschutz bietet dafür Orientierung. Dies ist 
+- Es kann passen, etwa für Mittelständler mit Geschäft in Saudi-Arabien oder am Golf und arabischsprachigem Kundenkontakt. Testen Sie vorher mit eigenen Texten. Ein Betrieb vor Ort kann helfen, sensible Daten im Haus zu halten, je nach Aufbau des gesamten Systems.
+- Welches lokale Open-Weight-Modell eignet sich für arabische und englische Büroaufgaben?
+- Testen Sie ALLaM-7B (Arabisch und Englisch, klein, 4.096 Token Kontext) gegen Jais 3 und Qwen3 mit eigenen Briefen, Zusammenfassungen und E-Mails. Bei langen Dokumenten begrenzt der kurze Kontext von ALLaM.
+- Welche Hardware brauche ich für lokale arabische Sprachaufgaben mit Audio?
+- ALLaM-7B verarbeitet nur Text. Ergänzen Sie ein Spracherkennungsmodell mit Arabisch, etwa [Whisper](https://github.com/openai/whisper): Laut README braucht turbo rund 6 GB VRAM und large rund 10 GB, zusätzlich zu den 6–8 GB für ein 7B-Textmodell.
+- ALLaM-2-7B-Instruct ist der Name, unter dem gehostete Dienste, darunter Microsoft Azure AI, eine ALLaM-7B-Version führen. Für eigene Hardware nutzen Sie die Hugging-Face-Veröffentlichung ALLaM-7B-Instruct-preview.
+- [Beste arabische lokale LLMs](/de/local-llms/best-arabic-local-llms-2026) – Jais, Falcon, ALLaM und Fanar im Vergleich.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — Modellkarte
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — Community-GGUF-Dateien
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — arabischer Sprachbenchmark
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — Dialogstudie zu arabischer Kultur und Dialekten
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — Übersicht zu arabischen LLMs
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — Benchmark für arabische Dialekte und Kultur, COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — Repository
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — Repository, NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — Modelldateien
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIF und Aramco schließen die HUMAIN-Transaktion ab
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — Partnerschaft von Microsoft und HUMAIN
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — Ankündigung von humain-m3
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat und ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — Jahr der künstlichen Intelligenz 2026
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — Modellkarte
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — Spracherkennung, VRAM-Tabelle
+- Saudisches, auf Arabisch ausgerichtetes Modell mit öffentlichen Gewichten (NCAI/SDAIA, heute HUMAIN), Apache 2.0, 74 % bei AraLingBench, läuft mit Community-GGUF-Dateien in Ollama.
+- Arabische Apache-2.0-Modelle von KAUST, CUHKSZ und SRIBD; beide GitHub-Repositories wurden seit 2024 nicht aktualisiert.
+- Mehrsprachige Alternative mit breiter Abdeckung; Qwen2.5-7B-Instruct erreichte 51,3 % bei AraLingBench.
+- Las ambiciones AI-first de Arabia Saudí —incluidos los modelos ALLaM de HUMAIN y el Año de la Inteligencia Artificial oficial de 2026— están produciendo una nueva generación de LLM locales nativos en árabe. Pero elegir un modelo para cargas de trabajo en árabe no es solo una cuestión de número de pa
+- **Para un modelo local creado en Arabia Saudí, empieza por ALLaM 7B (NCAI/SDAIA, hoy bajo HUMAIN, Apache 2.0): obtuvo un 74% en AraLingBench frente al 51.3% de Qwen2.5-7B-Instruct y funciona en Ollama con archivos GGUF de la comunidad. Fuera de la línea saudí, prueba también Jais 3 (Abu Dabi, octubr
+- ALLaM 7B (Apache 2.0) es un modelo saudí centrado en árabe con pesos públicos; obtuvo un 74% en AraLingBench frente al 51.3% de Qwen2.5-7B-Instruct.
+- Si quieres una IA en árabe saudí en tu propio equipo, prueba primero ALLaM 7B, que es gratuito. Los modelos globales pueden escribir árabe correcto y aun así fallar en dialecto o contexto cultural, así que pruébalos con tus propios prompts.
+- **ALLaM 7B es el modelo saudí que puedes alojar tú mismo:** creado por NCAI/SDAIA (hoy bajo HUMAIN), Apache 2.0, con archivos GGUF de la comunidad para Ollama y llama.cpp.
+- **Diferencia en el benchmark:** ALLaM-7B-Instruct obtuvo un 74% en AraLingBench y Qwen2.5-7B-Instruct un 51.3%, una distancia de 22.7 puntos porcentuales.
+- **AceGPT (KAUST + CUHKSZ + SRIBD) es una alternativa más antigua:** el repositorio de 7B/13B se actualizó por última vez el 29 de febrero de 2024 y el de AceGPT-v2 (8B/32B/70B) el 14 de noviembre de 2024.
+- **Fluidez no es fidelidad:** en un estudio de diálogos de 2026, los modelos abiertos probados respondieron a menudo en el dialecto equivocado; ALLaM-7B tuvo entre ellos la mayor precisión dialectal, 0.36.
+- **ALLaM 34B es propietario**: impulsa HUMAIN Chat, pero no hemos encontrado pesos públicos, por lo que hoy solo el 7B es autoalojable.
+- **En tareas lingüísticas, los datos favorecen a los modelos centrados en árabe.** AraLingBench es una prueba de 150 preguntas sobre ortografía, sintaxis, morfología, gramática y lectura en árabe. ALLaM-7B-Instruct obtuvo un 74.0%, empatado con su derivado Yehia-7B. Qwen2.5-7B-Instruct logró un 51.3%
+- **El ajuste fino no es una solución gratis.** Un estudio de diálogos de 2026 ([arXiv 2605.00119](https://arxiv.org/abs/2605.00119)) halló que el ajuste fino de modelos multilingües subió la calidad valorada de las respuestas, sobre todo en árabe estándar moderno (MSA), pero redujo la frecuencia con 
+- **El dialecto es donde los modelos fallan de forma más visible.** En el mismo estudio, la precisión dialectal estricta de los modelos abiertos probados fue de 0.016 (Hala-9B) a 0.36 (ALLaM-7B), y GPT-5 llegó a 0.45. El mismo trabajo vio a ALLaM-7B por detrás de algunos modelos árabes más nuevos en p
+- **El contexto cultural y religioso es un punto débil documentado.** Una revisión sobre LLM árabes ([arXiv 2506.01340](https://arxiv.org/abs/2506.01340)) señala que los datos en inglés "introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities"
+- **Comprueba tú mismo la concordancia de género:** el árabe concuerda verbos, adjetivos y pronombres en género de forma distinta a muchas lenguas europeas, así que inclúyelo en tus prompts de prueba.
+- **ALLaM** fue creado por el National Center for AI (NCAI) de SDAIA y hoy se desarrolla bajo HUMAIN, lanzada en mayo de 2025. [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) se publica con Apache 2.0 y 4.096 tokens de contexto. El modelo 34B impulsa HUMAIN Chat
+- **AceGPT** es un proyecto conjunto de KAUST, la Chinese University of Hong Kong Shenzhen (CUHKSZ) y el Shenzhen Research Institute of Big Data (SRIBD). Los modelos originales 7B/13B se basan en LLaMA 2 (etiquetados como Apache 2.0; revisa también los términos de Llama 2) y su última actualización en
+- **Qwen2.5** es una alternativa multilingüe de amplia cobertura, pero sus versiones 7B y 14B quedan por detrás de ALLaM-7B en AraLingBench. La familia Qwen3, más nueva, también merece una prueba.
+- **Jais 3** es **de origen emiratí** (MBZUAI e Inception42, Abu Dabi), no saudí. Se publicó en octubre de 2026 con Apache 2.0; el archivo Q4_K_M de [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) ocupa unos 5.6 GB. No figura en los resultados de AraLingBench, así que compáralo con tus dat
+- **También conviene saber:** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) es un ajuste fino de ALLaM-7B con Apache 2.0, de Navid AI. HUMAIN anunció en septiembre de 2026 humain-m3, un modelo mixture-of-experts de 428B parámetros basado en MiniMax M3; no encontramos pesos descargables 
+- AraLingBench: ALLaM-7B-Instruct obtuvo un 74.0% y Qwen2.5-7B-Instruct un 51.3%, una distancia de 22.7 puntos porcentuales.
+- **ALLaM 7B no tiene GGUF oficial, pero las conversiones de la comunidad en Hugging Face funcionan en Ollama.** La vía más corta es un comando: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. PromptQuorum no lo ha probado. Para más control, sigue estos pasos.
+- Abre en Hugging Face el repositorio comunitario bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF y descarga ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf (unos 4.3 GB).
+- Crea un archivo de texto llamado Modelfile con una sola línea: FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. Así Ollama sabe dónde están los pesos.
+- **Alternativa, llama.cpp directamente:** llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv abre un chat interactivo con control del contexto y del muestreo. Para un chat en el navegador, conecta Open WebUI a Ollama.
+- ALLaM es una familia de modelos en árabe e inglés creada por el National Center for AI (NCAI) de SDAIA y hoy desarrollada bajo HUMAIN. ALLaM-7B-Instruct-preview está disponible públicamente con Apache 2.0. HUMAIN Chat usa una versión 34B de la que no encontramos pesos públicos.
+- Sí. Las conversiones GGUF comunitarias de ALLaM-7B-Instruct-preview funcionan en Ollama y llama.cpp con una GPU de unos 8 GB de VRAM o un Apple Silicon con 16 GB de memoria unificada. No encontramos pesos descargables del 34B de HUMAIN Chat.
+- AceGPT es una familia de modelos árabes de KAUST, CUHKSZ y SRIBD, con versiones 7B/13B y el más reciente AceGPT-v2 (8B/32B/70B, NeurIPS 2024). Ninguno de los dos repositorios de GitHub se ha actualizado desde 2024 (el 29 de febrero de 2024 la versión 1, el 14 de noviembre de 2024 la 2), así que trát
+- En AraLingBench, ALLaM-7B-Instruct obtuvo un 74.0%, frente al 51.3% de Qwen2.5-7B-Instruct y el 58.7% de Qwen2.5-14B-Instruct. La prueba mide solo destreza lingüística; otros benchmarks pueden ordenarlos de otro modo.
+- Suelen ser fluidos pero más débiles en dialecto y cultura. En un estudio de diálogos de 2026, la precisión dialectal estricta de los modelos abiertos fue de 0.016 a 0.36, y el ajuste fino mejoró la calidad pero redujo la frecuencia con que los multilingües respondían en MSA. Los datos en inglés tamb
+- No. Jais es de origen emiratí, desarrollado en Abu Dabi; Jais 3 es de MBZUAI e Inception42 y salió en octubre de 2026 con Apache 2.0. Aparece aquí como opción de comparación.
+- Para despliegue local, usa el 7B: no hemos encontrado pesos públicos del 34B. Empieza con ALLaM 7B en tu propio hardware y, si necesitas la capacidad del 34B, accede a él a través del producto HUMAIN Chat en lugar de esperar pesos descargables.
+- HUMAIN es una empresa saudí de IA lanzada por el Public Investment Fund (PIF) en mayo de 2025. Desarrolla ALLaM y opera HUMAIN Chat. Desde el 1 de noviembre de 2026, el PIF tiene el 51% y Aramco el 49%. En agosto de 2026, HUMAIN y Microsoft anunciaron planes para llevar ALLaM a Microsoft Foundry y m
+- ¿Qué modelo local de pesos abiertos conviene para tareas de oficina en árabe e inglés?
+- Compara ALLaM-7B (árabe e inglés, pequeño, 4.096 tokens de contexto) con Jais 3 y Qwen3 usando tus cartas, resúmenes y correos. En documentos largos, el contexto corto de ALLaM es un límite.
+- ¿Qué hardware necesito para tareas de voz en árabe en local?
+- ALLaM-7B solo procesa texto. Añade un modelo de reconocimiento de voz con árabe, como [Whisper](https://github.com/openai/whisper): su README indica unos 6 GB de VRAM para turbo y 10 GB para large, además de los 6–8 GB de un modelo de texto 7B.
+- ALLaM-2-7B-Instruct es el nombre con el que servicios alojados, entre ellos Microsoft Azure AI, ofrecen una versión de ALLaM 7B. Para tu propio hardware usa la publicación de Hugging Face ALLaM-7B-Instruct-preview.
+- [Mejores LLM locales en árabe](/es/local-llms/best-arabic-local-llms-2026) — comparación de Jais, Falcon, ALLaM y Fanar.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — ficha del modelo
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — archivos GGUF de la comunidad
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — benchmark lingüístico árabe
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — estudio de diálogos sobre cultura y dialectos árabes
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — revisión de los LLM árabes
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — benchmark de dialectos y cultura árabe, COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — repositorio
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — repositorio, NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — archivos del modelo
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIF y Aramco cierran la operación de HUMAIN
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — alianza de Microsoft y HUMAIN
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — anuncio de humain-m3
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat y ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026, Año de la Inteligencia Artificial
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — ficha del modelo
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — reconocimiento de voz, tabla de VRAM
+- Modelo saudí centrado en árabe con pesos públicos (NCAI/SDAIA, hoy HUMAIN), Apache 2.0, 74% en AraLingBench, funciona en Ollama con GGUF comunitario.
+- Modelos árabes Apache 2.0 de KAUST, CUHKSZ y SRIBD; ningún repositorio de GitHub se actualiza desde 2024.
+- Alternativa multilingüe de amplia cobertura; Qwen2.5-7B-Instruct obtuvo un 51.3% en AraLingBench.
+- Les ambitions de l\'Arabie saoudite axées sur l\'IA — y compris les modèles ALLaM de HUMAIN et l\'Année officielle de l\'intelligence artificielle 2026 — produisent une nouvelle génération de LLM locaux nativement arabes. Mais choisir un modèle pour les charges de travail arabes n\'est pas qu\'une q
+- **Pour un modèle local conçu en Arabie saoudite, commencez par ALLaM 7B (NCAI/SDAIA, désormais sous HUMAIN, Apache 2.0) : il a obtenu 74 % à AraLingBench contre 51,3 % pour Qwen2.5-7B-Instruct et fonctionne dans Ollama avec des fichiers GGUF communautaires. Hors lignée saoudienne, testez aussi Jais 
+- ALLaM 7B (Apache 2.0) est un modèle saoudien axé sur l\'arabe, aux poids publics ; il a obtenu 74 % à AraLingBench contre 51,3 % pour Qwen2.5-7B-Instruct.
+- Pour une IA en arabe saoudien sur votre propre ordinateur, essayez d\'abord ALLaM 7B, gratuit. Les modèles mondiaux peuvent écrire un arabe correct tout en manquant le dialecte ou le contexte culturel : testez avec vos propres prompts.
+- **ALLaM 7B est le modèle saoudien que vous pouvez héberger :** conçu par NCAI/SDAIA (désormais sous HUMAIN), Apache 2.0, avec des fichiers GGUF communautaires pour Ollama et llama.cpp.
+- **Écart au benchmark :** ALLaM-7B-Instruct a obtenu 74 % à AraLingBench et Qwen2.5-7B-Instruct 51,3 %, soit 22,7 points d\'écart.
+- **AceGPT (KAUST + CUHKSZ + SRIBD) est une alternative plus ancienne :** le dépôt 7B/13B a été mis à jour pour la dernière fois le 29 février 2024, celui d\'AceGPT-v2 (8B/32B/70B) le 14 novembre 2024.
+- **Fluidité n\'est pas fidélité :** dans une étude de dialogues de 2026, les modèles ouverts testés ont souvent répondu dans le mauvais dialecte ; ALLaM-7B avait parmi eux la meilleure précision dialectale, 0,36.
+- **ALLaM 34B est propriétaire** — il alimente HUMAIN Chat, mais nous n\'avons pas trouvé de poids publics, donc seul le 7B est auto-hébergeable aujourd\'hui.
+- **Sur les tâches linguistiques, les mesures favorisent les modèles axés sur l\'arabe.** AraLingBench est un test de 150 questions sur l\'orthographe, la syntaxe, la morphologie, la grammaire et la lecture en arabe. ALLaM-7B-Instruct a obtenu 74,0 %, à égalité avec son dérivé Yehia-7B. Qwen2.5-7B-Ins
+- **L\'affinage n\'est pas une solution gratuite.** Une étude de dialogues de 2026 ([arXiv 2605.00119](https://arxiv.org/abs/2605.00119)) a constaté que l\'affinage de modèles multilingues améliorait la qualité jugée des réponses, surtout en arabe standard moderne (MSA), mais réduisait la fréquence à 
+- **C\'est sur le dialecte que les modèles échouent le plus visiblement.** Dans la même étude, la précision dialectale stricte des modèles ouverts testés allait de 0,016 (Hala-9B) à 0,36 (ALLaM-7B), GPT-5 atteignant 0,45. Ce travail plaçait aussi ALLaM-7B derrière certains modèles arabes plus récents 
+- **Le contexte culturel et religieux est un point faible documenté.** Une synthèse sur les LLM arabes ([arXiv 2506.01340](https://arxiv.org/abs/2506.01340)) note que les données anglaises « introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communit
+- **Vérifiez vous-même l\'accord en genre :** l\'arabe accorde verbes, adjectifs et pronoms autrement que beaucoup de langues européennes, ajoutez-le à vos prompts de test.
+- **ALLaM** a été conçu par le National Center for AI (NCAI) de la SDAIA et est désormais développé sous HUMAIN, lancée en mai 2025. [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) est publié sous Apache 2.0 avec 4 096 tokens de contexte. Le modèle 34B fait tour
+- **AceGPT** est un projet commun de KAUST, de la Chinese University of Hong Kong Shenzhen (CUHKSZ) et du Shenzhen Research Institute of Big Data (SRIBD). Les modèles 7B/13B d\'origine reposent sur LLaMA 2 (étiquetés Apache 2.0 ; vérifiez aussi les conditions de Llama 2) et leur dernière mise à jour G
+- **Qwen2.5** est une alternative multilingue à large couverture, mais ses versions 7B et 14B restent derrière ALLaM-7B à AraLingBench. La famille Qwen3, plus récente, mérite aussi un essai.
+- **Jais 3** est **d\'origine émiratie** (MBZUAI et Inception42, Abou Dabi), pas saoudienne. Il est sorti en octobre 2026 sous Apache 2.0 ; le fichier Q4_K_M de [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) pèse environ 5,6 Go. Il ne figure pas dans les résultats AraLingBench : comparez-
+- **À connaître aussi :** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) est un affinage d\'ALLaM-7B sous Apache 2.0 par Navid AI. HUMAIN a annoncé en septembre 2026 humain-m3, un modèle mixture-of-experts de 428 milliards de paramètres basé sur MiniMax M3 ; nous n\'avons pas trouvé de p
+- AraLingBench : ALLaM-7B-Instruct a obtenu 74,0 % et Qwen2.5-7B-Instruct 51,3 %, soit 22,7 points d\'écart.
+- **ALLaM 7B n\'a pas de GGUF officiel, mais les conversions communautaires sur Hugging Face fonctionnent dans Ollama.** Le plus court est une commande : ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. PromptQuorum ne l\'a pas testée. Pour plus de contrôle, suivez ces étapes
+- Ouvrez sur Hugging Face le dépôt communautaire bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF et téléchargez ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf (environ 4,3 Go).
+- Créez un fichier texte nommé Modelfile contenant une seule ligne : FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. Ollama sait ainsi où trouver les poids.
+- **Autre voie, llama.cpp directement :** llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv ouvre un chat interactif avec contrôle du contexte et de l\'échantillonnage. Pour un chat dans le navigateur, reliez Open WebUI à Ollama.
+- ALLaM est une famille de modèles arabes et anglais conçue par le National Center for AI (NCAI) de la SDAIA et désormais développée sous HUMAIN. ALLaM-7B-Instruct-preview est disponible publiquement sous Apache 2.0. HUMAIN Chat utilise une version 34B dont nous n\'avons pas trouvé de poids publics.
+- Oui. Les conversions GGUF communautaires d\'ALLaM-7B-Instruct-preview fonctionnent dans Ollama et llama.cpp avec un GPU d\'environ 8 Go de VRAM ou un Apple Silicon à 16 Go de mémoire unifiée. Nous n\'avons pas trouvé de poids téléchargeables pour le 34B de HUMAIN Chat.
+- AceGPT est une famille de modèles arabes de KAUST, CUHKSZ et SRIBD, avec des versions 7B/13B et le plus récent AceGPT-v2 (8B/32B/70B, NeurIPS 2024). Aucun des deux dépôts GitHub n\'a été mis à jour depuis 2024 (29 février 2024 pour la version 1, 14 novembre 2024 pour la 2) : considérez-les comme des
+- À AraLingBench, ALLaM-7B-Instruct a obtenu 74,0 %, contre 51,3 % pour Qwen2.5-7B-Instruct et 58,7 % pour Qwen2.5-14B-Instruct. Ce test ne mesure que la maîtrise linguistique ; d\'autres benchmarks peuvent les classer autrement.
+- Ils sont souvent fluides mais plus faibles sur le dialecte et la culture. Dans une étude de dialogues de 2026, la précision dialectale stricte des modèles ouverts allait de 0,016 à 0,36, et l\'affinage améliorait la qualité mais réduisait la fréquence des réponses en MSA des modèles multilingues. Le
+- Non. Jais est d\'origine émiratie, développé à Abou Dabi ; Jais 3 vient de MBZUAI et d\'Inception42 et est sorti en octobre 2026 sous Apache 2.0. Il figure ici comme point de comparaison.
+- Pour un déploiement local, utilisez le 7B — nous n\'avons pas trouvé de poids publics pour le 34B. Commencez avec ALLaM 7B sur votre propre matériel, et si vous avez besoin de la capacité du 34B, accédez-y via le produit HUMAIN Chat plutôt que d\'attendre des poids téléchargeables.
+- HUMAIN est une entreprise saoudienne d\'IA lancée par le Public Investment Fund (PIF) en mai 2025. Elle développe ALLaM et exploite HUMAIN Chat. Depuis le 1er novembre 2026, le PIF détient 51 % et Aramco 49 %. En août 2026, HUMAIN et Microsoft ont annoncé leur intention de proposer ALLaM dans Micros
+- Quel modèle local à poids ouverts pour des tâches de bureau en arabe et en anglais ?
+- Comparez ALLaM-7B (arabe et anglais, petit, 4 096 tokens de contexte) à Jais 3 et Qwen3 sur vos courriers, résumés et e-mails. Pour les longs documents, le contexte court d\'ALLaM est une limite.
+- Quel matériel pour des tâches vocales en arabe en local ?
+- ALLaM-7B ne traite que le texte. Ajoutez un modèle de reconnaissance vocale gérant l\'arabe, comme [Whisper](https://github.com/openai/whisper) : son README indique environ 6 Go de VRAM pour turbo et 10 Go pour large, en plus des 6–8 Go d\'un modèle texte 7B.
+- Qu\'est-ce qu\'ALLaM-2-7B ?
+- ALLaM-2-7B-Instruct est le nom sous lequel des services hébergés, dont Microsoft Azure AI, proposent une version d\'ALLaM 7B. Sur votre matériel, utilisez la publication Hugging Face ALLaM-7B-Instruct-preview.
+- [Les meilleurs LLM locaux en arabe](/fr/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM et Fanar comparés.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — fiche du modèle
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — fichiers GGUF communautaires
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — benchmark linguistique arabe
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — étude de dialogues sur la culture et les dialectes arabes
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — synthèse sur les LLM arabes
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — benchmark des dialectes et de la culture arabes, COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — dépôt
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — dépôt, NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — fichiers du modèle
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — le PIF et Aramco finalisent l\'opération HUMAIN
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — partenariat Microsoft et HUMAIN
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — annonce de humain-m3
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat et ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026, année de l\'intelligence artificielle
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — fiche du modèle
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — reconnaissance vocale, tableau VRAM
+- Modèle saoudien axé sur l\'arabe, aux poids publics (NCAI/SDAIA, désormais HUMAIN), Apache 2.0, 74 % à AraLingBench, utilisable dans Ollama via GGUF communautaire.
+- Modèles arabes Apache 2.0 de KAUST, CUHKSZ et SRIBD ; aucun dépôt GitHub mis à jour depuis 2024.
+- Alternative multilingue à large couverture ; Qwen2.5-7B-Instruct a obtenu 51,3 % à AraLingBench.
+- サウジアラビアのAIファースト戦略 — HUMAINのALLaMモデルや2026年の公式「人工知能の年」を含む — は、アラビア語ネイティブのローカルLLMの新世代を生み出しています。しかし、アラビア語ワークロード向けのモデル選びは、単なるパラメータ数の問題ではありません。グローバルベンダーのマルチリンガルモデルは、文法的には流暢であっても、文化的・方言的タスクではアラビア語特化モデルよりも低いスコアになる場合があります。本ガイドでは、ALLaM (HUMAIN/NCAI)、AceGPT (KAUST + CUHKSZ)、そして主要なマルチリンガルの代替案を、検証済みのベンチマークデータ、VR
+- **サウジアラビアで開発されたローカルモデルなら、まずALLaM 7B（NCAI/SDAIA開発、現在はHUMAIN傘下、Apache 2.0）です。AraLingBenchで74%（Qwen2.5-7B-Instructは51.3%）を記録し、コミュニティ製のGGUFファイルを使ってOllamaで動きます。サウジ系以外ではJais 3（アブダビ、2026年10月）も試してください。AceGPTとAceGPT-v2は、GitHubリポジトリが2024年以降更新されていない古めの選択肢です。**
+- ALLaM 7B（Apache 2.0）は重みが公開されたサウジのアラビア語重視モデルで、AraLingBenchで74%（Qwen2.5-7B-Instructは51.3%）でした。
+- 自分のPCでサウジのアラビア語AIを使うなら、まず無料のALLaM 7Bを試してください。グローバルモデルは文法が正しくても方言や文化的文脈を外すことがあるため、自分のプロンプトで確認しましょう。
+- **ALLaM 7Bは自分でホストできるサウジのモデルです：**NCAI/SDAIAが開発（現在はHUMAIN傘下）、Apache 2.0、Ollamaとllama.cpp向けのコミュニティ製GGUFがあります。
+- **ベンチマークの差：**ALLaM-7B-InstructはAraLingBenchで74%、Qwen2.5-7B-Instructは51.3%で、22.7ポイントの差があります。
+- **AceGPT（KAUST + CUHKSZ + SRIBD）は古めの代替候補です：**7B/13Bのリポジトリの最終更新は2024年2月29日、AceGPT-v2（8B/32B/70B）は2024年11月14日です。
+- **流暢さと忠実さは別物です：**2026年の対話研究では、試験されたオープンモデルは誤った方言で答えることが多く、その中でALLaM-7Bの方言精度が最も高い0.36でした。
+- **ALLaM 34Bはプロプライエタリです** — HUMAIN Chatを支えていますが、公開された重みは見つからなかったため、現在セルフホスト可能なのは7Bのみです。
+- **言語タスクでは、アラビア語重視モデルを支持するデータがあります。**AraLingBenchはアラビア語の綴り、統語、形態、文法、読解を問う150問のテストです。ALLaM-7B-Instructは74.0%で、その派生モデルYehia-7Bと同点でした。Qwen2.5-7B-Instructは51.3%、Qwen2.5-14B-Instructは58.7%で、Qwen系は40〜62%の範囲でした。
+- **ファインチューニングは万能ではありません。**2026年の対話研究（[arXiv 2605.00119](https://arxiv.org/abs/2605.00119)）では、多言語モデルのファインチューニングで回答の評価品質（特に現代標準アラビア語、MSA）は上がった一方、実際にMSAで答える割合は下がりました。各国の方言では平均的に改善しましたが、差は大きいままでした。
+- **方言でモデルの弱点が最も目立ちます。**同じ研究で、試験されたオープンモデルの厳密な方言精度は0.016（Hala-9B）から0.36（ALLaM-7B）で、GPT-5は0.45でした。同論文では、文化に関する選択式問題でALLaM-7Bは一部の新しいアラビア語モデルに後れを取っています。AraDiCEベンチマーク（COLING 2025）では、方言タスクでJaisとAceGPTが多言語モデルを上回りました。
+- **文化・宗教の文脈は弱点として指摘されています。**アラビア語LLMのサーベイ（[arXiv 2506.01340](https://arxiv.org/abs/2506.01340)）は、英語データが「introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities」と述べています。つまり文化的バイアスが入り、イスラムの話題、丁寧な呼びかけ、社会的慣習に影響しうるということです。
+- **性の一致は自分で確認してください：**アラビア語は動詞、形容詞、代名詞の性の一致が多くの欧州言語と異なるため、テスト用プロンプトに含めましょう。
+- **ALLaM**はSDAIAのNational Center for AI（NCAI）が開発し、現在は2025年5月に発足したHUMAINのもとで開発されています。[ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)はApache 2.0で公開され、コンテキストは4,096トークンです。HUMAIN Chatは34Bモデルで動いていますが、34Bの公開重みは見つかりませんでした。
+- **AceGPT**はKAUST、香港中文大学（深圳、CUHKSZ）、深圳ビッグデータ研究院（SRIBD）の共同プロジェクトです。当初の7B/13BはLLaMA 2ベースで（Apache 2.0タグ。Llama 2の条件も確認してください）、GitHubの最終更新は2024年2月29日です。**AceGPT-v2**（8B/32B/70B、Apache 2.0、NeurIPS 2024）はバージョン1より高いArabicMMLUとEXAMSのスコアを報告していますが、リポジトリの最終更新は2024年11月14日で、どちらも動きのないプロジェクトです。GGUFはコミュニティ製です。
+- **Qwen2.5**は対応言語の広い多言語の代替候補ですが、AraLingBenchでは7B版と14B版がALLaM-7Bを下回ります。新しいQwen3系も試す価値があります。
+- **Jais 3**はサウジではなく**UAE発**（MBZUAIとInception42、アブダビ）です。2026年10月にApache 2.0で公開され、[Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF)のQ4_K_Mファイルは約5.6 GBです。AraLingBenchの結果には含まれないため、自分のデータで比較してください。[アラビア語対応ローカルLLM](/ja/local-llms/best-arabic-local-llms-2026)も参照してください。
+- **ほかに知っておきたいもの：**[Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview)はNavid AIがALLaM-7BをファインチューニングしたApache 2.0モデルです。HUMAINは2026年9月にMiniMax M3ベースの4,280億パラメータのMoEモデルhumain-m3を発表しましたが、ダウンロード可能な重みは見つからず、この規模はデスクトップ向けではありません。
+- AraLingBench：ALLaM-7B-Instructは74.0%、Qwen2.5-7B-Instructは51.3%で、22.7ポイント差です。
+- **ALLaM 7Bに公式GGUFはありませんが、Hugging Faceのコミュニティ変換版はOllamaで動きます。**最短は1コマンドです：ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M。PromptQuorumはこのコマンドを検証していません。細かく制御するには次の手順に従ってください。
+- Hugging Faceのコミュニティリポジトリbartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUFを開き、ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf（約4.3 GB）をダウンロードします。
+- Modelfileという名前のテキストファイルを作り、次の1行を書きます：FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf。これでOllamaが重みの場所を認識します。
+- **別の方法（llama.cppを直接使う）：**llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv で、コンテキスト長やサンプリングを調整できる対話が始まります。ブラウザで使うならOpen WebUIをOllamaに接続します。
+- ALLaMは、SDAIAのNational Center for AI（NCAI）が開発し、現在はHUMAINのもとで開発されているアラビア語・英語の言語モデル群です。ALLaM-7B-Instruct-previewはApache 2.0で公開されています。HUMAIN Chatは34B版で動いていますが、公開重みは見つかりませんでした。
+- はい。ALLaM-7B-Instruct-previewのコミュニティ製GGUFは、約8 GBのVRAMを持つGPUか16 GBユニファイドメモリのApple Siliconで、Ollamaとllama.cppで動きます。HUMAIN Chatの34Bはダウンロード可能な重みが見つかりませんでした。
+- AceGPTはKAUST、CUHKSZ、SRIBDのアラビア語モデル群で、7B/13Bと、新しいAceGPT-v2（8B/32B/70B、NeurIPS 2024）があります。GitHubのリポジトリはどちらも2024年以降更新されていない（バージョン1は2024年2月29日、2は2024年11月14日）ため、動きのないプロジェクトと考え、新しいモデルも試してください。
+- AraLingBenchでALLaM-7B-Instructは74.0%、Qwen2.5-7B-Instructは51.3%、Qwen2.5-14B-Instructは58.7%でした。このテストは言語能力のみを測るため、他のベンチマークでは順位が変わることがあります。
+- 流暢でも方言や文化に弱いことが多いためです。2026年の対話研究では、オープンモデルの厳密な方言精度は0.016〜0.36で、ファインチューニングは品質を上げる一方、多言語モデルがMSAで答える割合を下げました。英語の学習データが文化的バイアスを持ち込むこともあります。
+- いいえ。JaisはUAE発でアブダビで開発されました。Jais 3はMBZUAIとInception42が2026年10月にApache 2.0で公開したもので、比較対象として掲載しています。
+- ローカル展開には7Bを使用してください — 34Bの公開された重みは見つかりませんでした。まず自分のハードウェアでALLaM 7Bから始め、34Bの能力が必要な場合は、ダウンロード可能な重みを期待するのではなく、HUMAIN Chat製品を通じてアクセスしてください。
+- HUMAINは、Public Investment Fund（PIF）が2025年5月に立ち上げたサウジのAI企業です。ALLaMを開発し、HUMAIN Chatを運営しています。2026年11月1日以降の持分はPIFが51%、Aramcoが49%です。2026年8月、HUMAINとMicrosoftはALLaMをMicrosoft Foundry、のちにMicrosoft 365 Copilotで提供する計画を発表しました。
+- アラビア語と英語のオフィス業務には、どのローカルのオープンウェイトモデルがよいですか？
+- ALLaM-7B（アラビア語と英語、小型、コンテキスト4,096トークン）を、Jais 3やQwen3と自社の手紙、要約、メールで比較してください。長い文書ではALLaMの短いコンテキストが制約になります。
+- アラビア語の音声処理をローカルで行うには、どんなハードウェアが必要ですか？
+- ALLaM-7Bはテキスト専用です。[Whisper](https://github.com/openai/whisper)などアラビア語対応の音声認識モデルを追加してください。READMEではturboが約6 GB、largeが約10 GBのVRAMで、7Bテキストモデルの6〜8 GBに加えて必要です。
+- ALLaM-2-7B-Instructは、Microsoft Azure AIなどのホスト型サービスがALLaM 7Bの版を提供する際の名称です。自分のハードウェアではHugging FaceのALLaM-7B-Instruct-previewを使ってください。
+- [アラビア語対応ローカルLLM](/ja/local-llms/best-arabic-local-llms-2026) — Jais、Falcon、ALLaM、Fanarの比較。
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — モデルカード
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — コミュニティ製GGUFファイル
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — アラビア語言語ベンチマーク
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — アラブ文化と方言の対話研究
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — アラビア語LLMのサーベイ
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — アラビア語の方言・文化ベンチマーク、COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — リポジトリ
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — リポジトリ、NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — モデルファイル
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIFとAramcoがHUMAINの取引を完了
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — MicrosoftとHUMAINの提携
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — humain-m3の発表
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN ChatとALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026年は人工知能の年
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — モデルカード
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — 音声認識、VRAM表
+- 重みが公開されたサウジのアラビア語重視モデル（NCAI/SDAIA、現HUMAIN）。Apache 2.0、AraLingBench 74%、コミュニティ製GGUFでOllamaで動作。
+- KAUST、CUHKSZ、SRIBDのApache 2.0アラビア語モデル。GitHubはどちらも2024年以降更新なし。
+- 対応の広い多言語の代替候補。Qwen2.5-7B-InstructはAraLingBenchで51.3%。
+- As ambições focadas em IA da Arábia Saudita — incluindo os modelos ALLaM da HUMAIN e o Ano oficial da Inteligência Artificial de 2026 — estão produzindo uma nova geração de LLMs locais nativos em árabe. Mas escolher um modelo para cargas de trabalho em árabe não é apenas uma questão de quantidade de
+- **Para um modelo local criado na Arábia Saudita, comece pelo ALLaM 7B (NCAI/SDAIA, hoje sob a HUMAIN, Apache 2.0): ele obteve 74% no AraLingBench contra 51.3% do Qwen2.5-7B-Instruct e roda no Ollama com arquivos GGUF da comunidade. Fora da linha saudita, teste também o Jais 3 (Abu Dhabi, outubro de 
+- O ALLaM 7B (Apache 2.0) é um modelo saudita focado em árabe com pesos públicos; obteve 74% no AraLingBench contra 51.3% do Qwen2.5-7B-Instruct.
+- Se você quer uma IA em árabe saudita no seu próprio computador, experimente primeiro o ALLaM 7B, gratuito. Modelos globais podem escrever árabe correto e ainda errar dialeto ou contexto cultural, então teste com seus próprios prompts.
+- **O ALLaM 7B é o modelo saudita que você pode hospedar:** criado pelo NCAI/SDAIA (hoje sob a HUMAIN), Apache 2.0, com arquivos GGUF da comunidade para Ollama e llama.cpp.
+- **Diferença no benchmark:** o ALLaM-7B-Instruct obteve 74% no AraLingBench e o Qwen2.5-7B-Instruct 51.3%, uma distância de 22.7 pontos percentuais.
+- **AceGPT (KAUST + CUHKSZ + SRIBD) é uma alternativa mais antiga:** o repositório 7B/13B foi atualizado pela última vez em 29 de fevereiro de 2024 e o do AceGPT-v2 (8B/32B/70B) em 14 de novembro de 2024.
+- **Fluência não é fidelidade:** em um estudo de diálogos de 2026, os modelos abertos testados responderam com frequência no dialeto errado; o ALLaM-7B teve entre eles a maior precisão dialetal, 0.36.
+- **O ALLaM 34B é proprietário** — ele alimenta o HUMAIN Chat, mas não encontramos pesos públicos, então apenas o 7B é auto-hospedável hoje.
+- **Em tarefas linguísticas, os dados favorecem modelos focados em árabe.** O AraLingBench é um teste de 150 perguntas sobre ortografia, sintaxe, morfologia, gramática e leitura em árabe. O ALLaM-7B-Instruct obteve 74.0%, empatado com seu derivado Yehia-7B. O Qwen2.5-7B-Instruct fez 51.3% e o Qwen2.5-
+- **Ajuste fino não é solução gratuita.** Um estudo de diálogos de 2026 ([arXiv 2605.00119](https://arxiv.org/abs/2605.00119)) constatou que o ajuste fino de modelos multilíngues elevou a qualidade avaliada das respostas, sobretudo em árabe padrão moderno (MSA), mas reduziu a frequência com que eles d
+- **É no dialeto que os modelos falham de forma mais visível.** No mesmo estudo, a precisão dialetal estrita dos modelos abertos testados foi de 0.016 (Hala-9B) a 0.36 (ALLaM-7B), e o GPT-5 chegou a 0.45. O mesmo trabalho viu o ALLaM-7B atrás de alguns modelos árabes mais novos em perguntas culturais 
+- **Contexto cultural e religioso é um ponto fraco documentado.** Uma revisão sobre LLMs árabes ([arXiv 2506.01340](https://arxiv.org/abs/2506.01340)) observa que dados em inglês "introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities", ou se
+- **Verifique você mesmo a concordância de gênero:** o árabe concorda verbos, adjetivos e pronomes em gênero de forma diferente de muitas línguas europeias, então inclua isso nos prompts de teste.
+- **ALLaM** foi criado pelo National Center for AI (NCAI) da SDAIA e hoje é desenvolvido sob a HUMAIN, lançada em maio de 2025. O [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) é publicado sob Apache 2.0 com 4.096 tokens de contexto. O modelo 34B opera o HUMAIN
+- **AceGPT** é um projeto conjunto da KAUST, da Chinese University of Hong Kong Shenzhen (CUHKSZ) e do Shenzhen Research Institute of Big Data (SRIBD). Os modelos originais 7B/13B são baseados no LLaMA 2 (marcados como Apache 2.0; confira também os termos do Llama 2) e a última atualização no GitHub f
+- **Qwen2.5** é uma alternativa multilíngue de ampla cobertura, mas as versões 7B e 14B ficam atrás do ALLaM-7B no AraLingBench. A família Qwen3, mais nova, também merece um teste.
+- **Jais 3** é **de origem emiradense** (MBZUAI e Inception42, Abu Dhabi), não saudita. Foi lançado em outubro de 2026 sob Apache 2.0; o arquivo Q4_K_M do [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) tem cerca de 5.6 GB. Ele não aparece nos resultados do AraLingBench, então compare com 
+- **Vale saber também:** o [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) é um ajuste fino do ALLaM-7B sob Apache 2.0, da Navid AI. A HUMAIN anunciou em setembro de 2026 o humain-m3, um modelo mixture-of-experts de 428 bilhões de parâmetros baseado no MiniMax M3; não encontramos pesos pa
+- AraLingBench: o ALLaM-7B-Instruct obteve 74.0% e o Qwen2.5-7B-Instruct 51.3%, uma distância de 22.7 pontos percentuais.
+- **O ALLaM 7B não tem GGUF oficial, mas conversões da comunidade no Hugging Face rodam no Ollama.** O caminho mais curto é um comando: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. A PromptQuorum não o testou. Para mais controle, siga estes passos.
+- Abra no Hugging Face o repositório comunitário bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF e baixe o ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf (cerca de 4.3 GB).
+- Crie um arquivo de texto chamado Modelfile com uma única linha: FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. Assim o Ollama encontra os pesos.
+- **Alternativa, llama.cpp direto:** llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv abre um chat interativo com controle de contexto e amostragem. Para um chat no navegador, conecte o Open WebUI ao Ollama.
+- ALLaM é uma família de modelos em árabe e inglês criada pelo National Center for AI (NCAI) da SDAIA e hoje desenvolvida sob a HUMAIN. O ALLaM-7B-Instruct-preview está disponível publicamente sob Apache 2.0. O HUMAIN Chat usa uma versão 34B da qual não encontramos pesos públicos.
+- Sim. Conversões GGUF da comunidade do ALLaM-7B-Instruct-preview rodam no Ollama e no llama.cpp com GPU de cerca de 8 GB de VRAM ou Apple Silicon com 16 GB de memória unificada. Não encontramos pesos para download do 34B do HUMAIN Chat.
+- AceGPT é uma família de modelos árabes da KAUST, CUHKSZ e SRIBD, com versões 7B/13B e o mais novo AceGPT-v2 (8B/32B/70B, NeurIPS 2024). Nenhum dos dois repositórios no GitHub foi atualizado desde 2024 (29 de fevereiro de 2024 na versão 1, 14 de novembro de 2024 na 2), então trate-os como projetos pa
+- No AraLingBench, o ALLaM-7B-Instruct obteve 74.0%, contra 51.3% do Qwen2.5-7B-Instruct e 58.7% do Qwen2.5-14B-Instruct. O teste mede apenas habilidade linguística; outros benchmarks podem ordená-los de outra forma.
+- Costumam ser fluentes, mas mais fracos em dialeto e cultura. Em um estudo de diálogos de 2026, a precisão dialetal estrita dos modelos abertos foi de 0.016 a 0.36, e o ajuste fino melhorou a qualidade, mas reduziu a frequência com que os multilíngues respondiam em MSA. Dados em inglês também podem t
+- Não. O Jais é de origem emiradense, desenvolvido em Abu Dhabi; o Jais 3 é da MBZUAI e da Inception42 e saiu em outubro de 2026 sob Apache 2.0. Ele aparece aqui como opção de comparação.
+- Para implantação local, use o 7B — não encontramos pesos públicos do 34B. Comece com o ALLaM 7B no seu próprio hardware e, se você precisar da capacidade do 34B, acesse-o por meio do produto HUMAIN Chat em vez de esperar pesos para download.
+- A HUMAIN é uma empresa saudita de IA lançada pelo Public Investment Fund (PIF) em maio de 2025. Ela desenvolve o ALLaM e opera o HUMAIN Chat. Desde 1º de novembro de 2026, o PIF detém 51% e a Aramco 49%. Em agosto de 2026, HUMAIN e Microsoft anunciaram planos de levar o ALLaM ao Microsoft Foundry e 
+- Que modelo local de pesos abertos usar em tarefas de escritório em árabe e inglês?
+- Compare o ALLaM-7B (árabe e inglês, pequeno, 4.096 tokens de contexto) com o Jais 3 e o Qwen3 usando suas cartas, resumos e e-mails. Em documentos longos, o contexto curto do ALLaM é um limite.
+- Que hardware preciso para tarefas de voz em árabe localmente?
+- O ALLaM-7B trata apenas texto. Adicione um modelo de reconhecimento de fala com árabe, como o [Whisper](https://github.com/openai/whisper): o README indica cerca de 6 GB de VRAM para o turbo e 10 GB para o large, além dos 6–8 GB de um modelo de texto 7B.
+- ALLaM-2-7B-Instruct é o nome com que serviços hospedados, incluindo o Microsoft Azure AI, oferecem uma versão do ALLaM 7B. No seu hardware, use a publicação do Hugging Face ALLaM-7B-Instruct-preview.
+- [Melhores LLMs locais em árabe](/pt/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM e Fanar comparados.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — ficha do modelo
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — arquivos GGUF da comunidade
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — benchmark linguístico árabe
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — estudo de diálogos sobre cultura e dialetos árabes
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — revisão sobre LLMs árabes
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — benchmark de dialetos e cultura árabe, COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — repositório
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — repositório, NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — arquivos do modelo
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIF e Aramco concluem a transação da HUMAIN
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — parceria entre Microsoft e HUMAIN
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — anúncio do humain-m3
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat e ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026, Ano da Inteligência Artificial
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — ficha do modelo
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — reconhecimento de fala, tabela de VRAM
+- Modelo saudita focado em árabe com pesos públicos (NCAI/SDAIA, hoje HUMAIN), Apache 2.0, 74% no AraLingBench, roda no Ollama com GGUF da comunidade.
+- Modelos árabes Apache 2.0 da KAUST, CUHKSZ e SRIBD; nenhum repositório no GitHub atualizado desde 2024.
+- Alternativa multilíngue de ampla cobertura; o Qwen2.5-7B-Instruct obteve 51.3% no AraLingBench.
+- 沙特阿拉伯以 AI 为先的雄心——包括 HUMAIN 的 ALLaM 模型以及 2026 年官方的“人工智能年”——正在催生新一代阿拉伯语原生本地大模型。但为阿拉伯语工作负载选择模型不仅仅是参数量的问题：来自全球厂商的多语言模型尽管在语法上流畅，但在文化和方言任务上的得分可能低于阿拉伯语专用模型。本指南涵盖 ALLaM (HUMAIN/NCAI)、AceGPT (KAUST + CUHKSZ) 以及顶级多语言替代方案——附有经过验证的基准测试数据、VRAM 需求，以及使用 Ollama 在本地运行 ALLaM 的分步指南。
+- **如果要选沙特开发的本地模型，先试 ALLaM 7B（由 NCAI/SDAIA 开发，现归 HUMAIN，Apache 2.0）：它在 AraLingBench 上得分 74%，Qwen2.5-7B-Instruct 为 51.3%，并可借助社区 GGUF 文件在 Ollama 中运行。沙特系列之外也可测试 Jais 3（阿布扎比，2026年10月）。AceGPT 和 AceGPT-v2 是较旧的选择，其 GitHub 仓库自 2024 年以来未再更新。**
+- ALLaM 7B（Apache 2.0）是权重公开、专注阿拉伯语的沙特模型，AraLingBench 得分 74%，Qwen2.5-7B-Instruct 为 51.3%。
+- 想在自己的电脑上使用沙特阿拉伯语 AI，可以先试免费的 ALLaM 7B。全球模型即使语法正确，也可能在方言或文化语境上出错，请用自己的提示词测试。
+- **ALLaM 7B 是可以自行部署的沙特模型：**由 NCAI/SDAIA 开发（现归 HUMAIN），Apache 2.0，有面向 Ollama 和 llama.cpp 的社区 GGUF 文件。
+- **基准差距：**ALLaM-7B-Instruct 在 AraLingBench 上得分 74%，Qwen2.5-7B-Instruct 为 51.3%，相差 22.7 个百分点。
+- **AceGPT（KAUST + CUHKSZ + SRIBD）是较旧的备选：**7B/13B 仓库最后更新于 2024年2月29日，AceGPT-v2（8B/32B/70B）仓库为 2024年11月14日。
+- **流畅不等于贴切：**2026年的一项对话研究中，受测开源模型常用错方言作答；其中 ALLaM-7B 的方言准确率最高，为 0.36。
+- **ALLaM 34B 是专有的**——它为 HUMAIN Chat 提供支持，但我们未找到公开权重，因此目前只有 7B 可自托管。
+- **在语言类任务上，数据支持专注阿拉伯语的模型。**AraLingBench 是包含 150 题的阿拉伯语拼写、句法、词法、语法和阅读测试。ALLaM-7B-Instruct 得分 74.0%，与其衍生模型 Yehia-7B 并列。Qwen2.5-7B-Instruct 为 51.3%，Qwen2.5-14B-Instruct 为 58.7%；各 Qwen 版本介于 40% 到 62%。
+- **微调并非一劳永逸。**2026年的一项对话研究（[arXiv 2605.00119](https://arxiv.org/abs/2605.00119)）发现，对多语言模型微调提高了回答的评分质量，尤其是现代标准阿拉伯语（MSA），但模型实际用 MSA 回答的比例下降了。对各国方言平均有帮助，但差距仍然很大。
+- **方言是模型失误最明显之处。**同一研究中，受测开源模型的严格方言准确率从 0.016（Hala-9B）到 0.36（ALLaM-7B），GPT-5 为 0.45。该论文还发现，在文化选择题上 ALLaM-7B 落后于一些较新的阿拉伯语模型。AraDiCE 基准（COLING 2025）显示，Jais 和 AceGPT 在方言任务上领先多语言模型。
+- **文化和宗教语境是有记录的薄弱点。**一篇阿拉伯语大模型综述（[arXiv 2506.01340](https://arxiv.org/abs/2506.01340)）指出，英语数据 “introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities”，即带来文化偏见，可能影响伊斯兰话题、正式称呼和社会习俗。
+- **请自行检查性别一致：**阿拉伯语在动词、形容词和代词上的性别一致与许多欧洲语言不同，应写进测试提示词。
+- **ALLaM** 由 SDAIA 的国家人工智能中心（NCAI）开发，现由 2025年5月成立的 HUMAIN 继续发展。[ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) 以 Apache 2.0 发布，上下文为 4,096 token。34B 模型支撑 HUMAIN Chat；我们未找到公开的 34B 权重。
+- **AceGPT** 是 KAUST、香港中文大学（深圳，CUHKSZ）和深圳市大数据研究院（SRIBD）的合作项目。最初的 7B/13B 基于 LLaMA 2（标注 Apache 2.0，请同时查看 Llama 2 条款），GitHub 最后更新于 2024年2月29日。**AceGPT-v2**（8B/32B/70B，Apache 2.0，NeurIPS 2024）报告的 ArabicMMLU 和 EXAMS 分数高于第一版，但仓库最后更新于 2024年11月14日，两者都已沉寂。GGUF 文件来自社区。
+- **Qwen2.5** 是语言覆盖面广的多语言备选，但其 7B 和 14B 版本在 AraLingBench 上落后于 ALLaM-7B。较新的 Qwen3 系列也值得测试。
+- **Jais 3** **来自阿联酋**（MBZUAI 与 Inception42，阿布扎比），并非沙特模型。它于 2026年10月以 Apache 2.0 发布，[Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) 的 Q4_K_M 文件约 5.6 GB。AraLingBench 结果中没有它，请用自己的数据比较。参见[阿拉伯语本地大模型](/zh/local-llms/best-arabic-local-llms-2026)。
+- **另外值得了解：**[Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) 是 Navid AI 基于 ALLaM-7B 微调的 Apache 2.0 模型。HUMAIN 于 2026年9月发布 humain-m3，一个基于 MiniMax M3 的 4280 亿参数混合专家模型；我们未找到可下载的权重，且这个规模不适合台式机。
+- AraLingBench：ALLaM-7B-Instruct 得分 74.0%，Qwen2.5-7B-Instruct 为 51.3%，相差 22.7 个百分点。
+- **ALLaM 7B 没有官方 GGUF，但 Hugging Face 上的社区转换版可在 Ollama 中运行。**最简单的方式是一条命令：ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M。PromptQuorum 未测试过该命令。需要更多控制时，请按以下步骤操作。
+- 在 Hugging Face 打开社区仓库 bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF，下载 ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf（约 4.3 GB）。
+- 新建一个名为 Modelfile 的文本文件，只写一行：FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf。这样 Ollama 就知道权重在哪里。
+- **另一种方式，直接用 llama.cpp：**llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv 可启动交互对话，并控制上下文长度和采样。需要浏览器界面时，将 Open WebUI 连接到 Ollama。
+- ALLaM 是由 SDAIA 国家人工智能中心（NCAI）开发、现由 HUMAIN 继续发展的阿拉伯语和英语模型系列。ALLaM-7B-Instruct-preview 以 Apache 2.0 公开发布。HUMAIN Chat 使用 34B 版本，我们未找到其公开权重。
+- 可以。ALLaM-7B-Instruct-preview 的社区 GGUF 版本可在约 8 GB 显存的 GPU 或 16 GB 统一内存的 Apple Silicon 上用 Ollama 和 llama.cpp 运行。HUMAIN Chat 所用的 34B 没有找到可下载的权重。
+- AceGPT 是 KAUST、CUHKSZ 和 SRIBD 的阿拉伯语模型系列，包括 7B/13B 和较新的 AceGPT-v2（8B/32B/70B，NeurIPS 2024）。两个 GitHub 仓库自 2024 年以来都未更新（第一版为 2024年2月29日，第二版为 2024年11月14日），应视为沉寂项目，同时测试更新的模型。
+- 在 AraLingBench 上，ALLaM-7B-Instruct 得 74.0%，Qwen2.5-7B-Instruct 得 51.3%，Qwen2.5-14B-Instruct 得 58.7%。该测试只衡量语言能力，其他基准的排名可能不同。
+- 它们往往流畅，但在方言和文化上较弱。2026年的一项对话研究中，开源模型的严格方言准确率为 0.016 到 0.36；微调提高了质量，却降低了多语言模型用 MSA 回答的比例。英语训练数据还可能带来文化偏见。
+- 不是。Jais 来自阿联酋，在阿布扎比开发；Jais 3 由 MBZUAI 和 Inception42 于 2026年10月以 Apache 2.0 发布。本页将其作为对比选项。
+- 对于本地部署，请使用 7B——我们未找到 34B 的公开权重。从在你自己硬件上运行的 ALLaM 7B 开始，如果你需要 34B 的能力，请通过 HUMAIN Chat 产品来访问它，而不要期望获得可下载的权重。
+- HUMAIN 是沙特公共投资基金（PIF）于 2025年5月成立的人工智能公司，开发 ALLaM 并运营 HUMAIN Chat。自 2026年11月1日起，PIF 持股 51%，Aramco 持股 49%。2026年8月，HUMAIN 与 Microsoft 宣布计划将 ALLaM 引入 Microsoft Foundry，之后引入 Microsoft 365 Copilot。
+- 阿拉伯语和英语办公任务适合用哪个本地开源权重模型？
+- 用自己的信函、摘要和邮件，将 ALLaM-7B（阿拉伯语和英语，体积小，上下文 4,096 token）与 Jais 3、Qwen3 对比。处理长文档时，ALLaM 的短上下文是限制。
+- ALLaM-7B 只处理文本。需另加支持阿拉伯语的语音识别模型，如 [Whisper](https://github.com/openai/whisper)：其 README 列出 turbo 约需 6 GB 显存、large 约 10 GB，另加 7B 文本模型的 6–8 GB。
+- ALLaM-2-7B-Instruct 是包括 Microsoft Azure AI 在内的托管服务提供 ALLaM 7B 版本时使用的名称。在自己的硬件上请使用 Hugging Face 发布的 ALLaM-7B-Instruct-preview。
+- [阿拉伯语本地大模型](/zh/local-llms/best-arabic-local-llms-2026) — Jais、Falcon、ALLaM 与 Fanar 对比。
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — 模型卡
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — 社区 GGUF 文件
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — 阿拉伯语语言能力基准
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — 阿拉伯文化与方言对话研究
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — 阿拉伯语大模型综述
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — 阿拉伯语方言与文化基准，COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — 代码仓库
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — 代码仓库，NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — 模型文件
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIF 与 Aramco 完成 HUMAIN 交易
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — Microsoft 与 HUMAIN 合作
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — humain-m3 发布
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat 与 ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026 人工智能年
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — 模型卡
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — 语音识别，显存表
+- 权重公开、专注阿拉伯语的沙特模型（NCAI/SDAIA，现 HUMAIN），Apache 2.0，AraLingBench 74%，借助社区 GGUF 在 Ollama 运行。
+- KAUST、CUHKSZ 和 SRIBD 的 Apache 2.0 阿拉伯语模型；两个 GitHub 仓库自 2024 年以来未更新。
+- 覆盖面广的多语言备选；Qwen2.5-7B-Instruct 在 AraLingBench 上得 51.3%。
+- HUMAIN의 ALLaM 모델과 공식적인 2026년 인공지능의 해를 포함한 사우디아라비아의 AI 우선 야망은 새로운 세대의 아랍어 네이티브 로컬 LLM을 만들어내고 있습니다. 그러나 아랍어 작업용 모델을 선택하는 것은 단순히 파라미터 수의 문제가 아닙니다. 글로벌 공급업체의 다국어 모델은 문법적으로 유창하더라도 문화 및 방언 작업에서 아랍어 특화 모델보다 낮은 점수를 받을 수 있습니다. 이 가이드는 ALLaM (HUMAIN/NCAI), AceGPT (KAUST + CUHKSZ), 그리고 최고의 다국어 대안을 검증된 벤치마크 데이터,
+- **사우디에서 개발한 로컬 모델이 필요하다면 ALLaM 7B(NCAI/SDAIA 개발, 현재 HUMAIN 산하, Apache 2.0)부터 시작하십시오. AraLingBench에서 74%를 기록했으며(Qwen2.5-7B-Instruct는 51.3%), 커뮤니티 GGUF 파일로 Ollama에서 실행됩니다. 사우디 계열 외에는 Jais 3(아부다비, 2026년 10월)도 시험해 보십시오. AceGPT와 AceGPT-v2는 GitHub 저장소가 2024년 이후 업데이트되지 않은 오래된 선택지입니다.**
+- ALLaM 7B(Apache 2.0)는 가중치가 공개된 사우디의 아랍어 중심 모델로, AraLingBench에서 74%를 기록했습니다(Qwen2.5-7B-Instruct는 51.3%).
+- 내 컴퓨터에서 사우디 아랍어 AI를 쓰려면 먼저 무료인 ALLaM 7B를 사용해 보십시오. 글로벌 모델은 문법이 맞아도 방언이나 문화적 맥락을 놓칠 수 있으므로 직접 만든 프롬프트로 시험하십시오.
+- **ALLaM 7B는 직접 호스팅할 수 있는 사우디 모델입니다:** NCAI/SDAIA가 개발했고(현재 HUMAIN 산하) Apache 2.0이며, Ollama와 llama.cpp용 커뮤니티 GGUF 파일이 있습니다.
+- **벤치마크 격차:** ALLaM-7B-Instruct는 AraLingBench에서 74%, Qwen2.5-7B-Instruct는 51.3%로 22.7퍼센트포인트 차이입니다.
+- **AceGPT(KAUST + CUHKSZ + SRIBD)는 오래된 대안입니다:** 7B/13B 저장소의 마지막 업데이트는 2024년 2월 29일, AceGPT-v2(8B/32B/70B)는 2024년 11월 14일입니다.
+- **유창함과 충실함은 다릅니다:** 2026년 대화 연구에서 시험한 오픈 모델은 자주 잘못된 방언으로 답했고, 그중 ALLaM-7B의 방언 정확도가 0.36으로 가장 높았습니다.
+- **ALLaM 34B는 독점입니다** — HUMAIN Chat을 구동하지만 공개 가중치를 찾지 못했으므로, 오늘날 자체 호스팅 가능한 것은 7B뿐입니다.
+- **언어 과제에서는 아랍어 중심 모델을 지지하는 데이터가 있습니다.** AraLingBench는 아랍어 철자, 통사, 형태, 문법, 독해를 묻는 150문항 시험입니다. ALLaM-7B-Instruct는 74.0%로 파생 모델 Yehia-7B와 동률이었습니다. Qwen2.5-7B-Instruct는 51.3%, Qwen2.5-14B-Instruct는 58.7%였고, Qwen 계열은 40%에서 62% 사이였습니다.
+- **파인튜닝은 만능이 아닙니다.** 2026년 대화 연구([arXiv 2605.00119](https://arxiv.org/abs/2605.00119))에서 다국어 모델을 파인튜닝하면 특히 현대 표준 아랍어(MSA)에서 답변 품질 평가는 올랐지만 실제로 MSA로 답하는 비율은 낮아졌습니다. 국가별 방언에는 평균적으로 도움이 됐으나 격차는 여전히 컸습니다.
+- **방언에서 모델의 약점이 가장 뚜렷합니다.** 같은 연구에서 시험한 오픈 모델의 엄격한 방언 정확도는 0.016(Hala-9B)에서 0.36(ALLaM-7B)이었고, GPT-5는 0.45였습니다. 같은 논문에서 문화 관련 객관식 문항은 ALLaM-7B가 일부 최신 아랍어 모델에 뒤졌습니다. AraDiCE 벤치마크(COLING 2025)에서는 방언 과제에서 Jais와 AceGPT가 다국어 모델을 앞섰습니다.
+- **문화·종교적 맥락은 문서화된 약점입니다.** 아랍어 LLM 조사 논문([arXiv 2506.01340](https://arxiv.org/abs/2506.01340))은 영어 데이터가 "introduces cultural biases that can misalign ALLMs with the values and expectations of Arabic-speaking communities"라고 지적합니다. 즉 문화적 편향이 들어와 이슬람 주제, 격식 호칭, 사회적 관습에 영향을 줄 수 있습니다.
+- **성 일치는 직접 확인하십시오:** 아랍어는 동사, 형용사, 대명사의 성 일치가 여러 유럽 언어와 다르므로 시험 프롬프트에 포함하십시오.
+- **ALLaM**은 SDAIA의 National Center for AI(NCAI)가 개발했고, 현재는 2025년 5월 출범한 HUMAIN에서 개발하고 있습니다. [ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview)는 Apache 2.0으로 공개되며 컨텍스트는 4,096토큰입니다. 34B 모델은 HUMAIN Chat을 구동하지만 34B 공개 가중치는 찾지 못했습니다.
+- **AceGPT**는 KAUST, 홍콩중문대학(선전, CUHKSZ), 선전 빅데이터연구원(SRIBD)의 공동 프로젝트입니다. 최초의 7B/13B는 LLaMA 2 기반이며(Apache 2.0 태그, Llama 2 조건도 확인하십시오) GitHub 마지막 업데이트는 2024년 2월 29일입니다. **AceGPT-v2**(8B/32B/70B, Apache 2.0, NeurIPS 2024)는 1버전보다 높은 ArabicMMLU와 EXAMS 점수를 발표했지만 저장소의 마지막 업데이트는 2024년 11월 14일이어서 두 프로젝트 모두 정체 상
+- **Qwen2.5**는 언어 지원이 넓은 다국어 대안이지만 7B와 14B 버전은 AraLingBench에서 ALLaM-7B에 뒤집니다. 더 새로운 Qwen3 계열도 시험해 볼 만합니다.
+- **Jais 3**는 사우디가 아닌 **UAE산**(MBZUAI와 Inception42, 아부다비)입니다. 2026년 10월 Apache 2.0으로 출시됐고 [Jais-3-7B GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF)의 Q4_K_M 파일은 약 5.6 GB입니다. AraLingBench 결과에는 없으므로 자체 데이터로 비교하십시오. [아랍어 로컬 LLM](/ko/local-llms/best-arabic-local-llms-2026)도 참고하십시오.
+- **함께 알아둘 것:** [Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview)는 Navid AI가 ALLaM-7B를 파인튜닝한 Apache 2.0 모델입니다. HUMAIN은 2026년 9월 MiniMax M3 기반의 4,280억 매개변수 MoE 모델 humain-m3를 발표했으나 내려받을 수 있는 가중치는 찾지 못했고, 이 규모는 데스크톱용이 아닙니다.
+- AraLingBench: ALLaM-7B-Instruct 74.0%, Qwen2.5-7B-Instruct 51.3%로 22.7퍼센트포인트 차이입니다.
+- **ALLaM 7B에는 공식 GGUF가 없지만 Hugging Face의 커뮤니티 변환본은 Ollama에서 실행됩니다.** 가장 간단한 방법은 명령 한 줄입니다: ollama run hf.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF:Q4_K_M. PromptQuorum은 이 명령을 테스트하지 않았습니다. 더 세밀하게 제어하려면 다음 단계를 따르십시오.
+- Hugging Face에서 커뮤니티 저장소 bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF를 열고 ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf(약 4.3 GB)를 내려받으십시오.
+- Modelfile이라는 텍스트 파일을 만들고 한 줄을 입력하십시오: FROM ./ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf. 이렇게 하면 Ollama가 가중치 위치를 알게 됩니다.
+- **대안, llama.cpp 직접 사용:** llama-cli -m ALLaM-AI_ALLaM-7B-Instruct-preview-Q4_K_M.gguf -cnv 명령은 컨텍스트 길이와 샘플링을 조절할 수 있는 대화를 시작합니다. 브라우저에서 쓰려면 Open WebUI를 Ollama에 연결하십시오.
+- ALLaM은 SDAIA의 National Center for AI(NCAI)가 개발하고 현재 HUMAIN에서 개발 중인 아랍어·영어 언어 모델 계열입니다. ALLaM-7B-Instruct-preview는 Apache 2.0으로 공개되어 있습니다. HUMAIN Chat은 34B 버전으로 구동되며 그 공개 가중치는 찾지 못했습니다.
+- 가능합니다. ALLaM-7B-Instruct-preview의 커뮤니티 GGUF는 VRAM 약 8 GB의 GPU나 통합 메모리 16 GB의 Apple Silicon에서 Ollama와 llama.cpp로 실행됩니다. HUMAIN Chat의 34B는 내려받을 수 있는 가중치를 찾지 못했습니다.
+- AceGPT는 KAUST, CUHKSZ, SRIBD의 아랍어 모델 계열로 7B/13B와 더 새로운 AceGPT-v2(8B/32B/70B, NeurIPS 2024)가 있습니다. 두 GitHub 저장소 모두 2024년 이후 업데이트되지 않았으므로(1버전 2024년 2월 29일, 2버전 2024년 11월 14일) 정체된 프로젝트로 보고 최신 모델도 시험하십시오.
+- AraLingBench에서 ALLaM-7B-Instruct는 74.0%, Qwen2.5-7B-Instruct는 51.3%, Qwen2.5-14B-Instruct는 58.7%였습니다. 이 시험은 언어 능력만 측정하므로 다른 벤치마크에서는 순위가 달라질 수 있습니다.
+- 대체로 유창하지만 방언과 문화에 약합니다. 2026년 대화 연구에서 오픈 모델의 엄격한 방언 정확도는 0.016에서 0.36이었고, 파인튜닝은 품질을 높였지만 다국어 모델이 MSA로 답하는 비율은 낮췄습니다. 영어 학습 데이터가 문화적 편향을 가져올 수도 있습니다.
+- 아닙니다. Jais는 아부다비에서 개발된 UAE산 모델이며, Jais 3는 MBZUAI와 Inception42가 2026년 10월 Apache 2.0으로 출시했습니다. 비교 대상으로 실었습니다.
+- 로컬 배포의 경우 7B를 사용하십시오 — 34B의 공개 가중치는 찾지 못했습니다. 자체 하드웨어에서 ALLaM 7B로 시작하고, 34B 역량이 필요하다면 다운로드 가능한 가중치를 기대하기보다는 HUMAIN Chat 제품을 통해 접근하십시오.
+- HUMAIN은 Public Investment Fund(PIF)가 2025년 5월 출범시킨 사우디 AI 기업으로, ALLaM을 개발하고 HUMAIN Chat을 운영합니다. 2026년 11월 1일부터 지분은 PIF 51%, Aramco 49%입니다. 2026년 8월 HUMAIN과 Microsoft는 ALLaM을 Microsoft Foundry에, 이후 Microsoft 365 Copilot에 제공할 계획을 발표했습니다.
+- 아랍어·영어 사무 업무에는 어떤 로컬 오픈 웨이트 모델이 적합합니까?
+- ALLaM-7B(아랍어·영어, 소형, 컨텍스트 4,096토큰)를 Jais 3, Qwen3와 함께 실제 서신, 요약, 이메일로 비교하십시오. 긴 문서에서는 ALLaM의 짧은 컨텍스트가 제약이 됩니다.
+- 아랍어 음성 작업을 로컬에서 하려면 어떤 하드웨어가 필요합니까?
+- ALLaM-7B는 텍스트만 처리합니다. [Whisper](https://github.com/openai/whisper)처럼 아랍어를 지원하는 음성 인식 모델을 추가하십시오. README 기준 turbo는 VRAM 약 6 GB, large는 약 10 GB이며 7B 텍스트 모델의 6–8 GB가 별도로 필요합니다.
+- ALLaM-2-7B-Instruct는 Microsoft Azure AI 등 호스팅 서비스가 ALLaM 7B 버전을 제공할 때 쓰는 이름입니다. 자체 하드웨어에서는 Hugging Face의 ALLaM-7B-Instruct-preview를 사용하십시오.
+- [아랍어 로컬 LLM](/ko/local-llms/best-arabic-local-llms-2026) — Jais, Falcon, ALLaM, Fanar 비교.
+- [Hugging Face, ALLaM-7B-Instruct-preview](https://huggingface.co/humain-ai/ALLaM-7B-Instruct-preview) — 모델 카드
+- [Hugging Face, bartowski ALLaM GGUF](https://huggingface.co/bartowski/ALLaM-AI_ALLaM-7B-Instruct-preview-GGUF) — 커뮤니티 GGUF 파일
+- [AraLingBench, arXiv 2511.14295](https://arxiv.org/abs/2511.14295) — 아랍어 언어 벤치마크
+- [ArabCulture-Dialogue, arXiv 2605.00119](https://arxiv.org/abs/2605.00119) — 아랍 문화·방언 대화 연구
+- [Al-Khalifa et al., arXiv 2506.01340](https://arxiv.org/abs/2506.01340) — 아랍어 LLM 조사 논문
+- [AraDiCE, arXiv 2409.11404](https://arxiv.org/abs/2409.11404) — 아랍어 방언·문화 벤치마크, COLING 2025
+- [GitHub, AceGPT](https://github.com/FreedomIntelligence/AceGPT) — 저장소
+- [GitHub, AceGPT-v2](https://github.com/FreedomIntelligence/AceGPT-v2) — 저장소, NeurIPS 2024
+- [Hugging Face, IFM Jais-3-7B-GGUF](https://huggingface.co/IFM/Jais-3-7B-GGUF) — 모델 파일
+- [PIF](https://www.pif.gov.sa/en/news-and-insights/press-releases/2026/pif-and-aramco-close-humain-transaction-to-accelerate-humain-global-growth/) — PIF와 Aramco의 HUMAIN 거래 완료
+- [Benzinga](https://www.benzinga.com/markets/tech/26/08/61430916/microsoft-expands-middle-east-ai-footprint-through-long-term-humain-deal) — Microsoft와 HUMAIN의 파트너십
+- [Zawya](https://www.zawya.com/en/press-release/companies-news/humain-unveils-humain-m3-a-frontier-arabic-language-model-developed-by-minimax-in-research-preview-on-humain-node-478053) — humain-m3 발표
+- [Arab News](https://www.arabnews.com/node/2614195/amp) — HUMAIN Chat과 ALLaM 34B
+- [Saudipedia](https://saudipedia.com/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-2026) — 2026년 인공지능의 해
+- [Hugging Face, Navid-AI Yehia-7B](https://huggingface.co/Navid-AI/Yehia-7B-preview) — 모델 카드
+- [GitHub, OpenAI Whisper](https://github.com/openai/whisper) — 음성 인식, VRAM 표
+- 가중치가 공개된 사우디의 아랍어 중심 모델(NCAI/SDAIA, 현 HUMAIN), Apache 2.0, AraLingBench 74%, 커뮤니티 GGUF로 Ollama에서 실행.
+- KAUST, CUHKSZ, SRIBD의 Apache 2.0 아랍어 모델; 두 GitHub 저장소 모두 2024년 이후 업데이트 없음.
+- 지원 범위가 넓은 다국어 대안; Qwen2.5-7B-Instruct는 AraLingBench에서 51.3%.
