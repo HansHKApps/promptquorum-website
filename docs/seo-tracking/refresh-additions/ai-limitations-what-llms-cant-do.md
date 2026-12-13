@@ -1,0 +1,1874 @@
+
+## 2026-12-13 (vs origin/main)
+- Large language models have eight hard limits that no amount of fine-tuning, scaling, or prompt engineering can eliminate: no real-time data, confident hallucinations, weak multi-step reasoning, context window caps, no memory, no real-world actions, training bias, and no self-verification. Every mode
+- Root cause: transformer attention has a hard token cap. Severity: medium for long documents. Context caps: GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Workaround: RAG, chunking, summarization.
+- Root cause: LLMs output text only by default. Severity: high for autonomous tasks. Workaround: tool use / function calling available in GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Neon.
+- Root cause: training corpus is primarily English-language and Western internet content. Severity: medium, varies by language and domain. Workaround: provide domain-specific context, terminology, and examples explicitly in the prompt.
+- Context windows cap every session: GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens
+- Needs a separate image model, such as GPT Image or Nano Banana
+- Runs on your own hardware
+- **Every LLM has a training cutoff date, and the model has no knowledge of events, prices, papers, or product versions released after that date unless external retrieval is added.** OpenAI lists a cutoff of 18 May 2026 for GPT-6.3 Astra. Anthropic lists a reliable knowledge cutoff of June 2026 for Cl
+- Models also have sparse knowledge of events *close to* their cutoff, because less has been written about them when the training data is collected. A model with a May 2026 cutoff may have thin coverage of the spring 2026 months.
+- **LLMs generate statistically plausible tokens, not verified facts — when the training signal for a specific fact is thin, the model produces a confident-sounding fabrication.** This applies to every model including GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Neon. For a deep dive, see [AI Hallucin
+- **Every LLM session has a hard token limit — GPT-6.3 Astra at 1.05M tokens, Claude Opus 5.5 and Gemini 4 Neon at 1M tokens — and accuracy on earlier content can degrade as the window fills.** See [Context Windows Explained](/prompt-engineering/context-windows-explained-why-ai-forgets) for a full bre
+- Tool use (also called function calling) — available in GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Neon — lets a model output structured function calls that an application intercepts and executes. The model still cannot take action on its own; it can only emit structured text that triggers external
+- **LLMs inherit the biases, gaps, and skews of their training data — primarily English-language and Western internet content.** Performance on non-English queries, non-Western cultural contexts, and minority-language topics is structurally weaker.
+- This is relevant for international teams: GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Neon all produce stronger outputs in English than in lower-resource languages. Technical terminology in niche domains (specific industries, local legal systems, regional dialects) may be poorly represented in trai
+- **The eight structural limitations are real, but each has at least one scenario where the conventional warning overstates the problem — or where newer reasoning methods have partially closed the gap.** Knowing the exceptions is as important as knowing the rule.
+- **Knowledge cutoff matters little for stable-domain questions.** It matters for current events, recent releases, and changing prices. For established physics, mathematics, classical literature, and long-stable software APIs, a cutoff in 2026 carries little practical penalty, so retrieval is often un
+- **Reasoning modes have narrowed the reasoning gap.** GPT-6.3 Astra offers reasoning effort levels from low to max, and Claude Opus 5.5 uses adaptive thinking. Both spend extra tokens on intermediate reasoning before answering, which helps on multi-step tasks, but the results still need checking.
+- **The "lost in the middle" context problem depends on position.** Liu et al. (2023) showed that accuracy drops when the critical information sits in the middle of a long context. Placing key facts at the start or end reduces the effect. Newer long-context models may behave differently, so test with 
+- **Self-consistency prompting partially addresses the reasoning and self-check gap.** Sampling several reasoning paths and taking the most frequent answer (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171
+- [Bad Prompt] "What\'s the current pricing for GPT-6.3 Astra?"
+- This prompt ignores the knowledge cutoff limitation. OpenAI lists a cutoff of 18 May 2026 for GPT-6.3 Astra, and pricing may have changed since then. The model can generate an answer that sounds authoritative but is out of date.
+- [Good Prompt] "Explain the typical pricing structure OpenAI uses for GPT-6.3 Astra (input tokens, output tokens, batching). Note: I know your training data may not reflect the latest rates — I\'ll verify the exact current numbers at platform.openai.com after reading your explanation."
+- **Instruct the model to signal uncertainty.** Add a line like: "If you are not certain about a specific fact, say so explicitly rather than guessing." This lowers the risk of confident guesses but does not remove it.
+- **[Knowledge Cutoff](/prompt-engineering/prompt-engineering-glossary)** — The date beyond which a model has no training data. Any event, pricing change, or release after this date is invisible to the model unless you paste it into the prompt or give it a search tool. GPT-6.3 Astra: May 2026; Claude 
+- **[Context Window](/prompt-engineering/prompt-engineering-glossary#core-concepts)** — The maximum number of tokens (words + punctuation) the model can process at once, including system prompt, conversation history, and retrieved documents. GPT-6.3 Astra: 1.05M tokens; Claude Opus 5.5 and Gemini 4 Ne
+- **[Training Bias](/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Systematic skew in model outputs caused by imbalances in training data — primarily English-language and Western internet content. Non-English and niche-domain tasks are structurally weaker across all major models
+- **LLM limitations are universal in structure but vary in severity by language, region, and regulatory environment.** The EU AI Act requires providers of high-risk AI systems to describe capabilities and limitations in the instructions for use ([Article 13](https://artificialintelligenceact.eu/articl
+- Models developed in China, such as Baidu ERNIE and Alibaba Qwen, share the same structural limits. Their strength on Chinese-language topics does not remove knowledge cutoffs, hallucination, or reasoning constraints.
+- Japanese-developed models such as Fujitsu Takane and Korean models such as NAVER HyperCLOVA X are built with their home languages in mind. Cutoff dates, hallucination, context windows, and the lack of real-world action apply to them as well.
+- LLMs cannot access real-time data, verify their own outputs, retain memory across sessions, take real-world actions without tool scaffolding, or reason reliably through multi-step logic without chain-of-thought prompting. These are structural limits applying to every model — GPT-6.3 Astra, Claude Op
+- Can GPT-6.3 Astra access the internet?
+- Not by itself: its training data ends on 18 May 2026. Through the OpenAI API it searches the web only when you enable the web search tool, and ChatGPT can search the web when a question calls for it. Confirm which of these applies before you assume an answer is current.
+- How do knowledge cutoffs differ between GPT-6.3, Claude, and Gemini?
+- The vendors list 18 May 2026 for GPT-6.3 Astra, June 2026 for Claude Opus 5.5 (reliable knowledge cutoff), and March 2026 for Gemini 4. Knowledge of events close to a cutoff can be imprecise because less was written about them when the training data was collected.
+- Yes. Fine-tuning adjusts style, domain focus, or instruction-following behavior — it does not add real-time data access, true reasoning, or persistent memory. A fine-tuned GPT-6.3 Astra retains the same knowledge cutoff and hallucination risk as the base model.
+- No model removes any of the eight structural limits. GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Neon all offer context windows of about 1M tokens, so context size no longer separates them, and Claude Opus 5.5 lists the latest cutoff of the three (June 2026). Test on your own task and choose by the 
+- How do limitations differ between open-weight and proprietary models?
+- Open-weight models (Llama 4, Mistral, Qwen) and proprietary models (GPT-6.3, Claude, Gemini) share the same structural limits. Open-weight models can run on your own hardware, but you add retrieval and tools yourself, and cutoffs differ widely: Meta lists August 2024 for Llama 4 Scout.
+- Can LLMs generate or read images?
+- A text-only LLM outputs text. Many current models also accept images as input, but reading them has limits: [Anthropic\'s vision documentation](https://platform.claude.com/docs/en/build-with-claude/vision) says Claude can miscount objects, gives only approximate positions, and can err on low-quality
+- Can LLMs do long arithmetic reliably?
+- Not on their own. A model predicts digits from patterns rather than running a calculation procedure, so long multiplication or column arithmetic can go wrong. Asking for step-by-step working helps; for exact results, let the model write code and run it in a code execution tool.
+- Is the context window the same as the knowledge cutoff?
+- No. The knowledge cutoff is the date the training data ends. The context window is how much text the model can read in one request, including your prompt and pasted documents. Pasting newer documents works around the cutoff for those facts, but does not move the cutoff.
+- Why do LLMs refuse some topics?
+- Refusals are not one of the eight structural limits. They come from safety training and the provider\'s rules, such as the [Anthropic usage policy](https://www.anthropic.com/legal/aup) and the [OpenAI usage policies](https://openai.com/policies/usage-policies/). For legitimate work, state the contex
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — context windows and knowledge cutoffs
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — context window, cutoff and tools for GPT-6.3 Astra
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — context window and March 2026 cutoff
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — context length and data cutoff
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — documented limits of image understanding
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — self-consistency results
+- Große Sprachmodelle haben acht harte Grenzen, die kein Fine-Tuning, kein Skalieren und kein Prompt Engineering beseitigen kann: kein Echtzeitzugriff, Halluzinationen, schwaches mehrstufiges Reasoning, Kontextfenster-Limits, kein Gedächtnis, keine Aktionen, Trainingsbias und keine Selbstverifikation.
+- Ursache: Transformer-Attention hat ein hartes Token-Limit. Schweregrad: mittel für lange Dokumente. Kontextlimits: GPT-6.3 Astra 1,05 Mio., Claude Opus 5.5 1 Mio., Gemini 4 Neon 1 Mio. Tokens. Workaround: RAG, Chunking, Zusammenfassung.
+- Ursache: LLMs geben standardmäßig nur Text aus. Schweregrad: hoch für autonome Aufgaben. Workaround: Tool-Use / Function Calling verfügbar in GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon.
+- Ursache: Trainingskorpus ist primär englischsprachige und westliche Internetinhalte. Schweregrad: mittel, variiert je nach Sprache und Domäne. Workaround: domänenspezifischen Kontext, Terminologie und Beispiele explizit im Prompt bereitstellen.
+- Kontextfenster begrenzen jede Sitzung: GPT-6.3 Astra 1,05 Mio., Claude Opus 5.5 1 Mio., Gemini 4 Neon 1 Mio. Tokens
+- Braucht ein eigenes Bildmodell, z. B. GPT Image oder Nano Banana
+- Läuft auf eigener Hardware
+- **Jedes LLM hat ein Trainings-Cutoff-Datum, und das Modell weiß nichts über Ereignisse, Preise, Forschungsarbeiten oder Produktversionen danach, sofern kein externes Retrieval hinzugefügt wird.** OpenAI nennt für GPT-6.3 Astra den 18. Mai 2026. Anthropic nennt für Claude Opus 5.5 einen zuverlässigen
+- Auch über Ereignisse *kurz vor* dem Cutoff wissen Modelle wenig, weil darüber bei der Datensammlung noch wenig geschrieben war. Ein Modell mit Cutoff Mai 2026 kann das Frühjahr 2026 nur dünn abdecken.
+- **LLMs generieren statistisch plausible Tokens, keine verifizierten Fakten — wenn das Trainings-Signal für einen spezifischen Fakt dünn ist, produziert das Modell eine selbstbewusst klingende Erfindung.** Dies gilt für jedes Modell, einschließlich GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon. Fü
+- **Jede LLM-Sitzung hat ein hartes Token-Limit — GPT-6.3 Astra bei 1,05 Mio. Tokens, Claude Opus 5.5 und Gemini 4 Neon bei 1 Mio. Tokens — und die Genauigkeit bei früheren Inhalten kann sinken, wenn sich das Fenster füllt.** Siehe [Kontextfenster erklärt](/de/prompt-engineering/context-windows-explai
+- Tool-Use (auch Function Calling genannt) — verfügbar in GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon — lässt ein Modell strukturierte Funktionsaufrufe ausgeben, die eine Anwendung abfängt und ausführt. Das Modell kann immer noch keine Aktionen eigenständig durchführen; es kann nur strukturierten
+- **LLMs erben die Biases, Lücken und Verzerrungen ihrer Trainingsdaten — primär englischsprachige und westliche Internetinhalte.** Die Leistung bei nicht-englischen Anfragen, nicht-westlichen kulturellen Kontexten und Minderheitensprachthemen ist strukturell schwächer.
+- Das ist relevant für internationale Teams: GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon produzieren alle stärkere Ausgaben auf Englisch als in ressourcenärmeren Sprachen. Technische Terminologie in Nischendomänen (spezifische Branchen, lokale Rechtssysteme, regionale Dialekte) kann in den Traini
+- **Die acht strukturellen Einschränkungen sind real, aber jede hat mindestens ein Szenario, in dem die konventionelle Warnung das Problem übertreibt — oder wo neuere Reasoning-Methoden die Lücke teilweise geschlossen hat.** Die Ausnahmen zu kennen ist genauso wichtig wie die Regel zu kennen.
+- **Bei stabilen Wissensgebieten spielt der Cutoff kaum eine Rolle.** Er zählt bei aktuellen Ereignissen, neuen Releases und veränderlichen Preisen. Bei etablierter Physik, Mathematik, klassischer Literatur und lange stabilen Software-APIs schadet ein Cutoff aus 2026 in der Praxis wenig, Retrieval ist
+- **Reasoning-Modi haben die Schlussfolgerungslücke verringert.** GPT-6.3 Astra bietet Reasoning-Stufen von low bis max, Claude Opus 5.5 nutzt adaptives Thinking. Beide verbrauchen vor der Antwort zusätzliche Tokens für Zwischenschritte. Das hilft bei mehrstufigen Aufgaben, die Ergebnisse müssen Sie t
+- **Das „Lost in the Middle“-Problem hängt von der Position ab.** Liu et al. (2023) zeigten, dass die Genauigkeit sinkt, wenn die entscheidende Information in der Mitte eines langen Kontexts steht. Wichtige Fakten an Anfang oder Ende zu setzen mindert den Effekt. Neuere Long-Context-Modelle können sic
+- **Self-Consistency-Prompting schließt die Prüflücke teilweise.** Mehrere Lösungswege zu erzeugen und die häufigste Antwort zu wählen (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)), steigerte im Pape
+- [Bad Prompt] "What\'s the current pricing for GPT-6.3 Astra?"
+- Dieser Prompt ignoriert den Wissens-Cutoff. OpenAI nennt für GPT-6.3 Astra den 18. Mai 2026, die Preise können sich seitdem geändert haben. Das Modell kann eine überzeugend klingende, aber veraltete Antwort liefern.
+- [Guter Prompt] "Erklären Sie die typische Preisstruktur von OpenAI für GPT-6.3 Astra (Input-Tokens, Output-Tokens, Batching). Hinweis: Ihre Trainingsdaten bilden möglicherweise nicht die neuesten Tarife ab — ich prüfe die genauen aktuellen Zahlen nach Ihrer Erklärung auf platform.openai.com."
+- **Weisen Sie das Modell an, Unsicherheit zu signalisieren.** Ergänzen Sie z. B.: „Wenn Sie sich bei einem Fakt nicht sicher sind, sagen Sie das ausdrücklich, statt zu raten.“ Das senkt das Risiko selbstbewusster Vermutungen, beseitigt es aber nicht.
+- **[Wissens-Cutoff](/de/prompt-engineering/prompt-engineering-glossary)** — Das Datum, ab dem ein Modell keine Trainingsdaten mehr hat. Ereignisse, Preisänderungen oder Releases danach sind unsichtbar, sofern Sie sie nicht in den Prompt einfügen oder ein Such-Tool bereitstellen. GPT-6.3 Astra: Mai 20
+- **[Kontextfenster](/de/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Die maximale Zahl von Tokens (Wörter + Satzzeichen), die das Modell gleichzeitig verarbeiten kann, inklusive System-Prompt, Gesprächsverlauf und abgerufener Dokumente. GPT-6.3 Astra: 1,05 Mio. Tokens; Claude Opu
+- **[Trainings-Bias](/de/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Systematische Verzerrung in Modellausgaben, verursacht durch Ungleichgewichte in Trainingsdaten — primär englischsprachige und westliche Internetinhalte. Nicht-englische und Nischendomänen-Aufgaben sind struk
+- **LLM-Einschränkungen sind strukturell universell, ihr Gewicht hängt aber von Sprache, Region und Regulierung ab.** Der EU AI Act verlangt von Anbietern hochriskanter KI-Systeme, Fähigkeiten und Grenzen in der Betriebsanleitung zu beschreiben ([Artikel 13](https://artificialintelligenceact.eu/articl
+- In China entwickelte Modelle wie Baidu ERNIE und Alibaba Qwen haben dieselben strukturellen Grenzen. Stärken bei chinesischsprachigen Themen beseitigen weder Wissens-Cutoff noch Halluzinationen oder Reasoning-Schwächen.
+- Japanische Modelle wie Fujitsu Takane und koreanische wie NAVER HyperCLOVA X sind auf ihre Landessprachen ausgerichtet. Cutoff-Daten, Halluzination, Kontextfenster und fehlende Echtwelt-Aktionen gelten auch für sie.
+- LLMs können nicht auf Echtzeitdaten zugreifen, ihre eigenen Ausgaben überprüfen, Gedächtnis über Sitzungen hinweg behalten, ohne Tool-Gerüst Echtwelt-Aktionen durchführen oder zuverlässig durch mehrstufige Logik ohne Chain-of-Thought-Prompting schlussfolgern. Dies sind strukturelle Grenzen, die für 
+- Kann GPT-6.3 Astra auf das Internet zugreifen?
+- Nicht von selbst: Die Trainingsdaten enden am 18. Mai 2026. Über die OpenAI-API durchsucht das Modell das Web nur, wenn Sie das Websuche-Tool aktivieren; ChatGPT kann bei passenden Fragen im Web suchen. Klären Sie, was zutrifft, bevor Sie eine Antwort für aktuell halten.
+- Wie unterscheiden sich die Wissens-Cutoffs von GPT-6.3, Claude und Gemini?
+- Die Anbieter nennen den 18. Mai 2026 für GPT-6.3 Astra, Juni 2026 für Claude Opus 5.5 (zuverlässiger Wissens-Cutoff) und März 2026 für Gemini 4. Wissen über Ereignisse nahe am Cutoff kann ungenau sein, weil darüber bei der Datensammlung noch wenig geschrieben war.
+- Ja. Fine-Tuning passt Stil, Domänenfokus oder instruktionsfolgendes Verhalten an — es fügt keinen Echtzeit-Datenzugang, echtes Schlussfolgern oder dauerhaftes Gedächtnis hinzu. Ein fein abgestimmtes GPT-6.3 Astra behält den gleichen Wissens-Cutoff und das gleiche Halluzinationsrisiko wie das Basismo
+- Kein Modell beseitigt eine der acht strukturellen Grenzen. GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon bieten alle Kontextfenster von etwa 1 Mio. Tokens, die Kontextgröße trennt sie also nicht mehr; Claude Opus 5.5 nennt den jüngsten Cutoff der drei (Juni 2026). Testen Sie mit Ihrer Aufgabe und
+- Wie unterscheiden sich die Grenzen von Open-Weight- und proprietären Modellen?
+- Open-Weight-Modelle (Llama 4, Mistral, Qwen) und proprietäre Modelle (GPT-6.3, Claude, Gemini) haben dieselben strukturellen Grenzen. Open-Weight-Modelle können auf eigener Hardware laufen, Retrieval und Tools ergänzen Sie dann selbst. Die Cutoffs liegen weit auseinander: Meta nennt für Llama 4 Scou
+- Können LLMs Bilder erzeugen oder lesen?
+- Ein reines Text-LLM gibt nur Text aus. Viele aktuelle Modelle nehmen auch Bilder als Eingabe, mit Grenzen: Laut [Anthropics Vision-Dokumentation](https://platform.claude.com/docs/en/build-with-claude/vision) kann Claude Objekte falsch zählen, Positionen nur ungefähr angeben und bei schlechten, gedre
+- Können LLMs zuverlässig schriftlich rechnen?
+- Nicht allein. Ein Modell sagt Ziffern aus Mustern voraus, statt ein Rechenverfahren auszuführen; lange Multiplikationen oder Spaltenrechnungen können daher falsch sein. Schrittweises Rechnen hilft; für exakte Ergebnisse lassen Sie das Modell Code schreiben und in einem Code-Ausführungs-Tool laufen.
+- Ist das Kontextfenster dasselbe wie der Wissens-Cutoff?
+- Nein. Der Wissens-Cutoff ist das Datum, an dem die Trainingsdaten enden. Das Kontextfenster ist die Textmenge, die das Modell in einer Anfrage lesen kann, inklusive Prompt und eingefügter Dokumente. Neuere Dokumente einzufügen umgeht den Cutoff für diese Fakten, verschiebt ihn aber nicht.
+- Warum lehnen LLMs manche Themen ab?
+- Ablehnungen gehören nicht zu den acht strukturellen Grenzen. Sie kommen aus dem Sicherheitstraining und den Regeln des Anbieters, etwa der [Anthropic Usage Policy](https://www.anthropic.com/legal/aup) und den [OpenAI-Nutzungsrichtlinien](https://openai.com/policies/usage-policies/). Nennen Sie bei l
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — Kontextfenster und Wissens-Cutoffs
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — Kontextfenster, Cutoff und Tools von GPT-6.3 Astra
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — Kontextfenster und Cutoff März 2026
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — Kontextlänge und Datenstand
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — dokumentierte Grenzen beim Bildverstehen
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — Ergebnisse zu Self-Consistency
+- Los grandes modelos de lenguaje tienen ocho límites estrictos que ninguna cantidad de fine-tuning, escala o prompt engineering puede eliminar: sin datos en tiempo real, alucinaciones confiadas, razonamiento débil de varios pasos, límites del context window, sin memoria, sin acciones en el mundo real
+- Causa raíz: la atención del transformer tiene un límite estricto de tokens. Severidad: media para documentos largos. Límites: GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Workaround: RAG, chunking, resumen.
+- Causa raíz: los LLMs por defecto solo producen texto. Severidad: alta para tareas autónomas. Workaround: uso de herramientas/function calling disponible en GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Neon.
+- Causa raíz: el corpus de entrenamiento es principalmente contenido en inglés y occidental de internet. Severidad: media, varía según el idioma y el dominio. Workaround: proporcionar contexto, terminología y ejemplos específicos del dominio explícitamente en el prompt.
+- Estas restricciones aplican universalmente: GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon, Llama 4 Scout, Mistral Large y todos los modelos de código abierto son igualmente afectados. El prompt engineering puede mitigar el impacto de estas limitaciones pero no puede eliminarlas.
+- Ningún modelo — GPT-6.3 Astra, Claude, Gemini u open-source — elimina estas restricciones
+- Las 8 limitaciones de un vistazo
+- Tabla rápida antes del detalle.
+- Pegar contexto actual o usar RAG
+- Fundamentar prompts; validar salidas
+- Guardar el estado en la app
+- Tool use / function calling
+- Contrastar con fuentes primarias
+- /images/ai-limitations-what-llms-cant-do-quick-reference-hero-es.webp
+- 8 límites de los LLM de un vistazo
+- ¿Puede un LLM hacer X? — Respuestas rápidas
+- Tareas que se suelen pedir a un LLM y si la arquitectura actual puede con ellas.
+- Genera código plausible, pero no lo prueba sin herramientas
+- Necesita una capa de herramientas
+- Sin estado; la app debe inyectar la memoria
+- Cálculo simple sí; varios pasos requieren código
+- Sin acceso a la verdad; solo compara patrones
+- Requiere un modelo de imagen como GPT Image o Nano Banana
+- Capta el obvio; falla con matices culturales
+- Sin experiencia real ni responsabilidad legal
+- /images/ai-limitations-what-llms-cant-do-can-llms-do-x-hero-es.webp
+- ¿Puede un LLM hacer X? Capacidad del modelo base, sin herramientas
+- Cómo cambian las limitaciones según el modelo (2026)
+- Los ocho límites se aplican a todos; cambian las fechas, el contexto y las herramientas.
+- Hasta 10M (cifra de Meta)
+- Cortes de conocimiento publicados: GPT-6.3 Astra (OpenAI): 18 de mayo de 2026. Claude Opus 5.5 (Anthropic): junio de 2026 (corte fiable). Gemini 4 (Google DeepMind): marzo de 2026.
+- **Workaround: Tool calling / function calling.** Las APIs de LLM modernas (GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon) admiten tool use, donde el modelo puede solicitar la ejecución de funciones definidas por el desarrollador. El modelo genera una llamada a herramienta estructurada; tu código eje
+- **El corpus de entrenamiento de cada LLM de propósito general es predominantemente contenido de internet en inglés.** Esto crea sesgos sistemáticos en el conocimiento del modelo, el estilo de razonamiento y las suposiciones culturales.
+- Limitaciones de los LLM en resumen
+- Los ocho límites por causa, gravedad y solución principal.
+- Predice tokens, no consulta hechos
+- Razonamiento en varios pasos
+- Tool use / function calling
+- Cuándo las limitaciones pesan menos — Casos límite
+- **Los ocho límites son reales, pero cada uno tiene situaciones en las que el aviso habitual exagera el problema.** Conocer las excepciones es tan útil como conocer la regla.
+- **El corte importa poco en temas estables.** Pesa en actualidad, lanzamientos y precios cambiantes. En física y matemáticas establecidas, literatura clásica o API de software estables desde hace años, un corte en 2026 apenas penaliza y a menudo no hace falta recuperación.
+- **La alucinación es útil en tareas generativas.** El mismo mecanismo que inventa citas produce metáforas, nombres y variantes creativas. El problema aparece al tratar lo generado como un hecho: separa la creación de la consulta de datos.
+- **Los modos de razonamiento han reducido la brecha.** GPT-6.3 Astra ofrece niveles de esfuerzo de low a max y Claude Opus 5.5 usa pensamiento adaptativo. Ambos gastan tokens en pasos intermedios antes de responder, lo que ayuda en tareas de varios pasos, pero el resultado sigue necesitando revisión.
+- **El problema de «perdido en el medio» depende de la posición.** Liu et al. (2023) mostraron que la precisión cae cuando la información clave está en mitad de un contexto largo. Ponerla al principio o al final reduce el efecto. Los modelos nuevos de contexto largo pueden comportarse distinto: pruéba
+- **El prompting de autoconsistencia cubre en parte la falta de verificación.** Generar varios razonamientos y quedarse con la respuesta más frecuente (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)) su
+- Prompts frente a las limitaciones — Malo y bueno
+- La misma petición falla si ignora las limitaciones y funciona si las tiene en cuenta.
+- [Mal prompt] "¿Cuál es el precio actual de GPT-6.3 Astra?"
+- Este prompt presupone un conocimiento en tiempo real que el modelo no tiene.
+- Este prompt ignora el corte de conocimiento. OpenAI indica el 18 de mayo de 2026 para GPT-6.3 Astra y los precios pueden haber cambiado desde entonces. El modelo puede responder con seguridad y estar desactualizado.
+- Un enfoque mejor tiene en cuenta la limitación:
+- [Buen prompt] "Explica la estructura de precios habitual de OpenAI para GPT-6.3 Astra (tokens de entrada, de salida, batch). Sé que tus datos pueden no reflejar las tarifas actuales: comprobaré las cifras exactas en platform.openai.com después de leer tu explicación."
+- Cómo diseñar prompts que tengan en cuenta las limitaciones
+- Dos técnicas muy útiles son el [chain-of-thought](/es/prompt-engineering/chain-of-thought-prompting) y [RAG](/es/prompt-engineering/rag-explained).
+- **Identifica qué limitación afecta a tu tarea antes de escribir.** Datos factuales: corte y alucinación. Varios pasos: razonamiento. Documentos largos: contexto. Varias sesiones: memoria.
+- **Aporta contexto explícito.** Pega los hechos, documentos o datos necesarios y no supongas conocimiento actual o del dominio.
+- **Usa chain-of-thought en tareas de razonamiento.** Añade «Piensa paso a paso» o numera las etapas.
+- **Pide al modelo que señale la incertidumbre.** Añade algo como: «Si no estás seguro de un dato concreto, dilo en lugar de adivinar». Reduce el riesgo de respuestas seguras pero falsas, sin eliminarlo.
+- **Valida antes de publicar.** Comprueba cifras, fechas, citas y especificaciones con fuentes primarias.
+- Definiciones de los conceptos del artículo, enlazadas al [glosario de prompt engineering](/es/prompt-engineering/prompt-engineering-glossary).
+- **[Corte de conocimiento](/es/prompt-engineering/prompt-engineering-glossary)** — La fecha a partir de la cual el modelo no tiene datos de entrenamiento. Lo posterior le es invisible salvo que lo pegues en el prompt o le des una herramienta de búsqueda. GPT-6.3 Astra: mayo de 2026; Claude Opus 5.5: 
+- **[Alucinación](/es/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Salida segura pero falsa o inventada, por predecir tokens en vez de consultar hechos.
+- **[Ventana de contexto](/es/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Máximo de tokens (palabras y puntuación) que el modelo procesa a la vez, incluidos system prompt, historial y documentos recuperados. GPT-6.3 Astra: 1.05M; Claude Opus 5.5 y Gemini 4 Neon: 1M.
+- **[Tool use / function calling](/es/prompt-engineering/prompt-engineering-glossary#agents-orchestration)** — Permite al modelo invocar funciones externas, como búsqueda o ejecución de código.
+- **[Chain-of-thought (CoT)](/es/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Pedir al modelo que razone paso a paso antes de responder.
+- **[RAG (Retrieval-Augmented Generation)](/es/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Recuperar documentos externos e inyectarlos en el prompt.
+- **[Sesgo de entrenamiento](/es/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Desviación sistemática por desequilibrios en los datos.
+- **Las limitaciones de los LLMs son estructuralmente universales, pero su gravedad varía según el idioma, la región y la regulación.** La Ley de IA de la UE exige a los proveedores de sistemas de alto riesgo describir capacidades y límites en las instrucciones de uso ([artículo 13](https://artificial
+- Los modelos desarrollados en China, como Baidu ERNIE y Alibaba Qwen, tienen los mismos límites estructurales. Su soltura en temas en chino no elimina los cortes, las alucinaciones ni las limitaciones de razonamiento.
+- Modelos japoneses como Fujitsu Takane y coreanos como NAVER HyperCLOVA X están pensados para sus idiomas. Los cortes, las alucinaciones, la ventana de contexto y la falta de acciones reales también se les aplican.
+- ¿Puede GPT-6.3 Astra acceder a internet?
+- No por sí solo: sus datos de entrenamiento terminan el 18 de mayo de 2026. A través de la API de OpenAI solo busca en la web si activas la herramienta de búsqueda, y ChatGPT puede buscar cuando la pregunta lo requiere. Confirma cuál es tu caso antes de dar por actual una respuesta.
+- ¿Cómo difieren los cortes de conocimiento entre GPT-6.3, Claude y Gemini?
+- Los proveedores indican el 18 de mayo de 2026 para GPT-6.3 Astra, junio de 2026 para Claude Opus 5.5 (corte fiable) y marzo de 2026 para Gemini 4. Lo ocurrido cerca del corte puede conocerse mal, porque había poco texto sobre ello al recopilar los datos.
+- Sí. El fine-tuning ajusta el estilo, el enfoque del dominio o el comportamiento de seguimiento de instrucciones — no añade acceso a datos en tiempo real, razonamiento real o memoria persistente. Un GPT-6.3 Astra ajustado retiene el mismo corte de conocimiento y el mismo riesgo de alucinación que el 
+- ¿Qué LLM tiene menos limitaciones?
+- Ningún modelo elimina ninguno de los ocho límites estructurales. GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Neon ofrecen alrededor de 1M de tokens de contexto, así que ese dato ya no los separa; Claude Opus 5.5 indica el corte más reciente de los tres (junio de 2026). Prueba con tu tarea y elige segú
+- ¿En qué se diferencian las limitaciones de los modelos de pesos abiertos y los propietarios?
+- Los modelos de pesos abiertos (Llama 4, Mistral, Qwen) y los propietarios (GPT-6.3, Claude, Gemini) comparten los mismos límites estructurales. Los abiertos pueden ejecutarse en tu hardware, pero tú añades la recuperación y las herramientas, y los cortes varían mucho: Meta indica agosto de 2024 para
+- ¿Pueden los LLMs generar o leer imágenes?
+- Un LLM solo de texto produce texto. Muchos modelos actuales también aceptan imágenes, con límites: según la [documentación de visión de Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision), Claude puede contar mal los objetos, da posiciones aproximadas y puede fallar con imágenes
+- ¿Pueden los LLMs hacer cálculos largos de forma fiable?
+- No por sí solos. El modelo predice cifras a partir de patrones en lugar de ejecutar un procedimiento de cálculo, así que una multiplicación larga puede salir mal. Pedir el desarrollo paso a paso ayuda; para resultados exactos, que escriba código y ejecútalo con una herramienta de ejecución.
+- ¿Es lo mismo la ventana de contexto que el corte de conocimiento?
+- No. El corte es la fecha en que terminan los datos de entrenamiento. La ventana de contexto es cuánto texto puede leer el modelo en una petición, incluidos tu prompt y los documentos pegados. Pegar documentos recientes sortea el corte para esos datos, pero no lo mueve.
+- ¿Por qué los LLMs rechazan algunos temas?
+- Los rechazos no forman parte de los ocho límites estructurales. Vienen del entrenamiento de seguridad y de las normas del proveedor, como la [política de uso de Anthropic](https://www.anthropic.com/legal/aup) y las [políticas de uso de OpenAI](https://openai.com/policies/usage-policies/). Para un tr
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — ventanas de contexto y cortes
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — contexto, corte y herramientas de GPT-6.3 Astra
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — contexto y corte de marzo de 2026
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — longitud de contexto y fecha de los datos
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — límites documentados de la comprensión de imágenes
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — resultados de autoconsistencia
+- للنماذج اللغوية الكبيرة ثمانية قيود صارمة لا يمكن لأي قدر من الضبط الدقيق أو التوسع أو هندسة التعليمات إزالتها: لا بيانات في الوقت الحقيقي، وهلوسات واثقة، واستدلال ضعيف متعدد الخطوات، وقيود نافذة السياق، ولا ذاكرة، ولا إجراءات في العالم الحقيقي، وتحيز التدريب، ولا تحقق ذاتي. كل نموذج — GPT-6.3 Astra
+- السبب الجذري: لانتباه المحوّل حد صارم من الرموز. الخطورة: متوسطة للمستندات الطويلة. الحدود: GPT-6.3 Astra ‏1.05M، وClaude Opus 5.5 ‏1M، وGemini 4 Neon ‏1M رمز. الحل: RAG والتقطيع والتلخيص.
+- السبب الجذري: النماذج اللغوية الكبيرة تُنتج نصًا فقط افتراضيًا. الخطورة: عالية للمهام المستقلة. الحل: استخدام الأدوات/استدعاء الدوال المتاح في GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Neon.
+- السبب الجذري: يتكون المجموعة التدريبية أساسًا من محتوى إنجليزي غربي من الإنترنت. الخطورة: متوسطة، تتفاوت حسب اللغة والمجال. الحل: تقديم السياق والمصطلحات والأمثلة الخاصة بالمجال صراحةً في التعليمة.
+- تُطبَّق هذه القيود بشكل شامل: GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Neon وLlama 4 Scout وMistral Large وجميع النماذج مفتوحة المصدر متأثرة بالقدر ذاته. يمكن لهندسة التعليمات أن تُخفِّف من تأثير هذه القيود لكن لا تستطيع إزالتها.
+- لا نموذج — GPT-6.3 Astra أو Claude أو Gemini أو مفتوح المصدر — يُزيل هذه القيود
+- الصق السياق الحالي أو استخدم RAG
+- أسّس التعليمة وتحقق من المخرجات
+- استخدام الأدوات / استدعاء الدوال
+- /images/ai-limitations-what-llms-cant-do-quick-reference-hero-ar.webp
+- قيود النماذج اللغوية الثمانية في لمحة
+- هل تستطيع النماذج اللغوية فعل كذا؟ — إجابات سريعة
+- مهام شائعة تُطلب من النماذج، وهل تقدر عليها البنية الحالية.
+- تولّد كودًا معقولًا لكنها لا تختبره دون أدوات
+- عديمة الحالة؛ على التطبيق حقن الذاكرة
+- البسيط نعم؛ متعدد الخطوات يحتاج كودًا
+- لا وصول إلى الحقيقة؛ تقارن الأنماط فقط
+- يلزم نموذج صور مثل GPT Image أو Nano Banana
+- تلتقط الواضح وتفوتها الفروق الثقافية
+- لا خبرة واقعية ولا مسؤولية قانونية
+- /images/ai-limitations-what-llms-cant-do-can-llms-do-x-hero-ar.webp
+- هل تستطيع النماذج فعل كذا؟ قدرة النموذج الأساسي دون أدوات
+- كيف تختلف القيود حسب النموذج (2026)
+- تنطبق القيود الثمانية على الجميع، وتختلف التواريخ والسياق والأدوات.
+- تواريخ قطع المعرفة المعلنة: GPT-6.3 Astra (OpenAI): 18 مايو 2026. Claude Opus 5.5 (Anthropic): يونيو 2026 (قطع موثوق). Gemini 4 (Google DeepMind): مارس 2026.
+- **الحل: استدعاء الأدوات/الدوال.** تدعم واجهات API الحديثة للنماذج اللغوية الكبيرة (GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Neon) استخدام الأدوات، حيث يستطيع النموذج طلب تنفيذ دوال يُعرِّفها المطوِّر. يولِّد النموذج استدعاء أداة منظَّمًا؛ يُنفِّذ كودك الإجراء الحقيقي ويُعيد النتيجة للنموذج.
+- **يتكون مجموعة التدريب لكل نموذج لغوي كبير للأغراض العامة أساسًا من محتوى إنترنت إنجليزي.** هذا يُفرز تحيزات منهجية في معرفة النموذج وأسلوب استدلاله وافتراضاته الثقافية.
+- ملخص قيود النماذج اللغوية الكبيرة
+- القيود الثمانية حسب السبب والخطورة والحل الرئيسي.
+- تنبؤ بالرموز لا بحث عن الحقيقة
+- متى يقل أثر القيود — حالات خاصة
+- **القيود الثمانية حقيقية، لكن لكل منها حالات يبالغ فيها التحذير المعتاد.** معرفة الاستثناءات مفيدة كمعرفة القاعدة.
+- **قطع المعرفة قليل الأثر في المجالات المستقرة.** يهم في الأحداث الجارية والإصدارات الجديدة والأسعار المتغيرة. أما الفيزياء والرياضيات الراسخة والأدب الكلاسيكي وواجهات البرمجة المستقرة منذ سنوات فلا يضرها كثيرًا قطع في 2026، وغالبًا لا حاجة إلى الاسترجاع.
+- **الهلوسة مفيدة في المهام التوليدية.** الآلية التي تختلق الاستشهادات هي نفسها التي تنتج الاستعارات والأسماء والصيغ الإبداعية. المشكلة حين يُعامل الناتج كحقيقة، فافصل بين الإبداع والبحث عن الوقائع.
+- **أنماط الاستدلال قلّصت الفجوة.** يوفر GPT-6.3 Astra مستويات جهد من low إلى max، ويستخدم Claude Opus 5.5 التفكير التكيفي. كلاهما ينفق رموزًا إضافية في خطوات وسيطة قبل الإجابة، وهذا يفيد المهام متعددة الخطوات، لكن النتيجة تبقى بحاجة إلى تحقق.
+- **مشكلة «الضياع في المنتصف» تعتمد على الموضع.** بيّن Liu et al. (2023) أن الدقة تتراجع حين تقع المعلومة الأساسية وسط سياق طويل. وضعها في البداية أو النهاية يخفف الأثر. قد تتصرف النماذج الأحدث ذات السياق الطويل بشكل مختلف، فاختبرها على مستنداتك.
+- **صياغة الاتساق الذاتي تسد جزءًا من فجوة التحقق.** توليد عدة مسارات استدلال واختيار الإجابة الأكثر تكرارًا (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)) رفع في الورقة دقة GSM8K بمقدار 17.9 نقطة مئو
+- صياغة التعليمات حول القيود — مثال سيئ وآخر جيد
+- الطلب نفسه يفشل إذا تجاهل القيود وينجح إذا راعاها.
+- [تعليمة سيئة] "ما السعر الحالي لنموذج GPT-6.3 Astra؟"
+- تفترض هذه التعليمة معرفة آنية لا يملكها النموذج.
+- تتجاهل هذه التعليمة قطع المعرفة. تذكر OpenAI تاريخ 18 مايو 2026 لنموذج GPT-6.3 Astra، وقد تكون الأسعار تغيرت منذئذ. قد يجيب النموذج بثقة بمعلومة قديمة.
+- النهج الأفضل يراعي القيد صراحةً:
+- [تعليمة جيدة] "اشرح هيكل التسعير المعتاد لدى OpenAI لنموذج GPT-6.3 Astra (رموز الإدخال والإخراج والدُفعات). أعلم أن بيانات تدريبك قد لا تعكس أحدث الأسعار، وسأتحقق من الأرقام الدقيقة على platform.openai.com بعد قراءة شرحك."
+- كيف تصمم تعليمات تراعي القيود
+- من أنفع التقنيات [سلسلة التفكير](/ar/prompt-engineering/chain-of-thought-prompting) و[RAG](/ar/prompt-engineering/rag-explained).
+- **حدد القيد الذي يمس مهمتك قبل الكتابة.** الوقائع: القطع والهلوسة. الخطوات المتعددة: الاستدلال. المستندات الطويلة: السياق. الجلسات المتعددة: الذاكرة.
+- **قدّم سياقًا صريحًا.** الصق الحقائق أو المستندات اللازمة ولا تفترض معرفة حديثة أو متخصصة.
+- **استخدم سلسلة التفكير في مهام الاستدلال.** أضف «فكّر خطوة بخطوة» أو رقّم المراحل.
+- **اطلب من النموذج الإشارة إلى عدم اليقين.** أضف مثلًا: «إذا لم تكن متأكدًا من حقيقة معينة فقل ذلك بدل التخمين». يقلل هذا خطر التخمين الواثق ولا يلغيه.
+- **تحقق قبل النشر.** راجع الأرقام والتواريخ والاستشهادات والمواصفات في المصادر الأولية.
+- تعريفات مفاهيم المقال مع رابط إلى [مسرد هندسة التعليمات](/ar/prompt-engineering/prompt-engineering-glossary).
+- **[قطع المعرفة](/ar/prompt-engineering/prompt-engineering-glossary)** — التاريخ الذي لا يملك النموذج بعده بيانات تدريب. ما يحدث بعده غير مرئي له ما لم تلصقه في التعليمة أو تمنحه أداة بحث. GPT-6.3 Astra: مايو 2026؛ Claude Opus 5.5: يونيو 2026؛ Gemini 4: مارس 2026.
+- **[الهلوسة](/ar/prompt-engineering/prompt-engineering-glossary#core-concepts)** — مخرج واثق لكنه خاطئ أو مختلق، لأن النموذج يتنبأ بالرموز ولا يبحث عن الحقيقة.
+- **[نافذة السياق](/ar/prompt-engineering/prompt-engineering-glossary#core-concepts)** — أقصى عدد من الرموز (كلمات وعلامات ترقيم) يعالجه النموذج دفعة واحدة، بما فيها التعليمة النظامية والمحادثة والمستندات المسترجعة. GPT-6.3 Astra: ‏1.05M؛ Claude Opus 5.5 وGemini 4 Neon: ‏1M.
+- **[Tool use / function calling](/ar/prompt-engineering/prompt-engineering-glossary#agents-orchestration)** — يتيح للنموذج استدعاء دوال خارجية مثل البحث أو تنفيذ الكود.
+- **[سلسلة التفكير (CoT)](/ar/prompt-engineering/prompt-engineering-glossary#core-concepts)** — أن تطلب من النموذج الاستدلال خطوة بخطوة قبل الإجابة.
+- **[RAG](/ar/prompt-engineering/prompt-engineering-glossary#core-concepts)** — استرجاع مستندات خارجية وإدراجها في التعليمة.
+- **[تحيز التدريب](/ar/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — انحراف منهجي سببه اختلال بيانات التدريب.
+- **قيود النماذج اللغوية الكبيرة شاملة هيكليًا، لكن خطورتها تتفاوت حسب اللغة والمنطقة والتنظيم.** يُلزم قانون الذكاء الاصطناعي الأوروبي مزوّدي الأنظمة عالية الخطورة بوصف القدرات والقيود في تعليمات الاستخدام ([المادة 13](https://artificialintelligenceact.eu/article/13/)). تحقق من مواعيد التطبيق لحالتك.
+- تشترك النماذج المطوَّرة في الصين، مثل Baidu ERNIE وAlibaba Qwen، في القيود الهيكلية نفسها. وقوتها في الموضوعات الصينية لا تزيل قطع المعرفة ولا الهلوسة ولا حدود الاستدلال.
+- صُممت نماذج يابانية مثل Fujitsu Takane وكورية مثل NAVER HyperCLOVA X للغاتها. وتنطبق عليها أيضًا تواريخ القطع والهلوسة وحدود السياق وغياب الإجراءات الفعلية.
+- هل يستطيع GPT-6.3 Astra الوصول إلى الإنترنت؟
+- ليس بمفرده: تنتهي بيانات تدريبه في 18 مايو 2026. عبر API من OpenAI لا يبحث في الويب إلا إذا فعّلت أداة البحث، ويمكن لـ ChatGPT البحث حين يتطلب السؤال ذلك. تأكد من حالتك قبل اعتبار الإجابة حديثة.
+- كيف تختلف تواريخ قطع المعرفة بين GPT-6.3 وClaude وGemini؟
+- تذكر الشركات 18 مايو 2026 لنموذج GPT-6.3 Astra، ويونيو 2026 لنموذج Claude Opus 5.5 (قطع موثوق)، ومارس 2026 لنماذج Gemini 4. قد تكون المعرفة بالأحداث القريبة من القطع غير دقيقة لقلة النصوص عنها وقت جمع البيانات.
+- نعم. الضبط الدقيق يُعدِّل الأسلوب وتركيز المجال أو سلوك اتباع التعليمات — لا يُضيف وصولًا للبيانات في الوقت الحقيقي أو استدلالًا حقيقيًا أو ذاكرة مستمرة. GPT-6.3 Astra المضبوط دقيقًا يحتفظ بقطع المعرفة ذاته وخطر الهلوسة ذاته كالنموذج الأساسي.
+- أي نموذج لغوي كبير لديه أقل القيود؟
+- لا يزيل أي نموذج أيًا من القيود الهيكلية الثمانية. يوفر GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Neon نحو 1M رمز من السياق، فلم يعد ذلك يفرّق بينها؛ ويعلن Claude Opus 5.5 أحدث قطع بين الثلاثة (يونيو 2026). اختبر على مهمتك واختر بحسب القيد الأكثر تأثيرًا عليك.
+- كيف تختلف قيود النماذج ذات الأوزان المفتوحة عن النماذج الخاصة؟
+- تشترك النماذج ذات الأوزان المفتوحة (Llama 4 وMistral وQwen) والنماذج الخاصة (GPT-6.3 وClaude وGemini) في القيود الهيكلية نفسها. يمكن تشغيل المفتوحة على أجهزتك، لكنك تضيف الاسترجاع والأدوات بنفسك، وتتباين تواريخ القطع كثيرًا: تذكر Meta أغسطس 2024 لنموذج Llama 4 Scout.
+- هل تستطيع النماذج اللغوية الكبيرة إنشاء الصور أو قراءتها؟
+- النموذج النصي البحت يُخرج نصًا. كثير من النماذج الحالية يقبل الصور أيضًا، لكن بحدود: تذكر [وثائق الرؤية لدى Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision) أن Claude قد يخطئ في عدّ الأشياء، ويعطي مواضع تقريبية، وقد يخطئ مع الصور منخفضة الجودة أو المدوَّرة أو الصغيرة جدًا. أم
+- هل تجري النماذج اللغوية الكبيرة العمليات الحسابية الطويلة بموثوقية؟
+- ليس بمفردها. يتنبأ النموذج بالأرقام من الأنماط بدل تنفيذ خطوات حسابية، لذا قد تخطئ عملية ضرب طويلة. طلب الخطوات يساعد، وللحصول على نتيجة دقيقة اطلب منه كتابة كود وشغّله بأداة تنفيذ الكود.
+- هل نافذة السياق هي نفسها قطع المعرفة؟
+- لا. قطع المعرفة هو التاريخ الذي تنتهي عنده بيانات التدريب، أما نافذة السياق فهي كمية النص التي يقرأها النموذج في طلب واحد، بما فيها تعليمتك والمستندات الملصقة. لصق مستندات أحدث يتجاوز القطع لتلك الحقائق دون أن يغيّره.
+- لماذا ترفض النماذج اللغوية الكبيرة بعض المواضيع؟
+- الرفض ليس من القيود الهيكلية الثمانية. إنه ناتج عن تدريب السلامة وقواعد المزوّد، مثل [سياسة الاستخدام لدى Anthropic](https://www.anthropic.com/legal/aup) و[سياسات الاستخدام لدى OpenAI](https://openai.com/policies/usage-policies/). في العمل المشروع اذكر السياق والغرض بوضوح، وراجع السياسة إذا استمر ال
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — نوافذ السياق وتواريخ القطع
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — سياق GPT-6.3 Astra وقطعه وأدواته
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — نافذة السياق وقطع مارس 2026
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — طول السياق وتاريخ البيانات
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — القيود الموثقة لفهم الصور
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — نتائج الاتساق الذاتي
+- Os grandes modelos de linguagem têm oito limites rígidos que nenhuma quantidade de fine-tuning, escala ou prompt engineering pode eliminar: sem dados em tempo real, alucinações confiantes, raciocínio fraco de múltiplas etapas, limites da janela de contexto, sem memória, sem ações no mundo real, viés
+- Causa raiz: a atenção do transformer tem um limite rígido de tokens. Gravidade: média em documentos longos. Limites: GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Workaround: RAG, chunking, resumo.
+- Causa raiz: os LLMs por padrão produzem apenas texto. Gravidade: alta para tarefas autônomas. Workaround: uso de ferramentas/chamada de função disponível no GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Neon.
+- Causa raiz: o corpus de treinamento é principalmente conteúdo em inglês e ocidental da internet. Gravidade: média, varia por idioma e domínio. Workaround: fornecer contexto, terminologia e exemplos específicos do domínio explicitamente no prompt.
+- Essas restrições se aplicam universalmente: GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon, Llama 4 Scout, Mistral Large e todos os modelos de código aberto são igualmente afetados. O prompt engineering pode mitigar o impacto dessas limitações, mas não pode eliminá-las.
+- Nenhum modelo — GPT-6.3 Astra, Claude, Gemini ou código aberto — elimina essas restrições
+- As 8 limitações em um relance
+- Tabela rápida antes dos detalhes.
+- Colar contexto atual ou usar RAG
+- Fundamentar prompts; validar saídas
+- Tool use / function calling
+- Fornecer contexto do domínio
+- Conferir em fontes primárias
+- /images/ai-limitations-what-llms-cant-do-quick-reference-hero-pt.webp
+- 8 limites dos LLMs em um relance
+- LLMs conseguem fazer X? — Respostas rápidas
+- Tarefas comumente pedidas a LLMs e se a arquitetura atual dá conta delas.
+- Gera código plausível, mas não testa sem ferramentas
+- Precisa de uma camada de ferramentas
+- Sem estado; o app precisa injetar a memória
+- Conta simples sim; várias etapas pedem código
+- Sem acesso à verdade; só compara padrões
+- Exige um modelo de imagem como GPT Image ou Nano Banana
+- Pega o óbvio; falha em nuances culturais
+- Substituir um especialista
+- Sem vivência real nem responsabilidade legal
+- /images/ai-limitations-what-llms-cant-do-can-llms-do-x-hero-pt.webp
+- LLMs conseguem fazer X? Capacidade do modelo base, sem ferramentas
+- Como as limitações mudam por modelo (2026)
+- Os oito limites valem para todos; mudam as datas, o contexto e as ferramentas.
+- Cortes de conhecimento publicados: GPT-6.3 Astra (OpenAI): 18 de maio de 2026. Claude Opus 5.5 (Anthropic): junho de 2026 (corte confiável). Gemini 4 (Google DeepMind): março de 2026.
+- **Workaround: Chamada de ferramentas / chamada de função.** As APIs de LLM modernas (GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon) suportam uso de ferramentas, onde o modelo pode solicitar a execução de funções definidas pelo desenvolvedor. O modelo gera uma chamada de ferramenta estruturada; seu c
+- **O corpus de treinamento de cada LLM de propósito geral é predominantemente conteúdo da internet em inglês.** Isso cria vieses sistemáticos no conhecimento do modelo, no estilo de raciocínio e nas suposições culturais.
+- Resumo das limitações dos LLMs
+- Os oito limites por causa, gravidade e solução principal.
+- Prevê tokens, não consulta fatos
+- Alta em dados específicos
+- Alta em tarefas autônomas
+- Tool use / function calling
+- Corpus não representativo
+- Quando as limitações pesam menos — Casos especiais
+- **Os oito limites são reais, mas cada um tem situações em que o alerta comum exagera o problema.** Conhecer as exceções é tão útil quanto conhecer a regra.
+- **O corte pesa pouco em temas estáveis.** Ele importa em atualidades, lançamentos e preços que mudam. Em física e matemática consolidadas, literatura clássica ou APIs estáveis há anos, um corte em 2026 quase não atrapalha e muitas vezes dispensa recuperação.
+- **A alucinação ajuda em tarefas generativas.** O mesmo mecanismo que inventa citações produz metáforas, nomes e variações criativas. O problema surge ao tratar o que foi gerado como fato: separe criação de consulta de dados.
+- **Os modos de raciocínio reduziram a lacuna.** O GPT-6.3 Astra oferece níveis de esforço de low a max e o Claude Opus 5.5 usa pensamento adaptativo. Ambos gastam tokens em etapas intermediárias antes de responder, o que ajuda em tarefas de várias etapas, mas o resultado ainda precisa de conferência.
+- **O problema de informação perdida no meio depende da posição.** Liu et al. (2023) mostraram que a precisão cai quando a informação principal fica no meio de um contexto longo. Colocá-la no início ou no fim reduz o efeito. Modelos novos de contexto longo podem se comportar de outro modo: teste com s
+- **O prompting de autoconsistência cobre em parte a falta de verificação.** Gerar vários raciocínios e ficar com a resposta mais frequente (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)) elevou no art
+- Prompts diante das limitações — Ruim e bom
+- O mesmo pedido falha se ignora as limitações e funciona se as considera.
+- [Prompt ruim] "Qual é o preço atual do GPT-6.3 Astra?"
+- Esse prompt presume um conhecimento em tempo real que o modelo não tem.
+- Esse prompt ignora o corte de conhecimento. A OpenAI indica 18 de maio de 2026 para o GPT-6.3 Astra, e os preços podem ter mudado. O modelo pode responder com segurança e estar desatualizado.
+- Uma abordagem melhor considera a limitação:
+- [Bom prompt] "Explique a estrutura de preços que a OpenAI costuma usar no GPT-6.3 Astra (tokens de entrada, de saída, batch). Sei que seus dados podem não refletir os valores atuais: vou conferir os números exatos em platform.openai.com depois de ler sua explicação."
+- Como criar prompts que consideram as limitações
+- Duas técnicas muito úteis são o [chain-of-thought](/pt/prompt-engineering/chain-of-thought-prompting) e o [RAG](/pt/prompt-engineering/rag-explained).
+- **Identifique qual limitação afeta a tarefa antes de escrever.** Fatos: corte e alucinação. Várias etapas: raciocínio. Documentos longos: contexto. Várias sessões: memória.
+- **Forneça contexto explícito.** Cole os fatos, documentos ou dados necessários e não presuma conhecimento atual ou do domínio.
+- **Use chain-of-thought em tarefas de raciocínio.** Acrescente "Pense passo a passo" ou numere as etapas.
+- **Peça ao modelo que sinalize incerteza.** Acrescente algo como: "Se não tiver certeza de um fato, diga isso em vez de adivinhar." Isso reduz o risco de respostas confiantes e erradas, sem eliminá-lo.
+- **Valide antes de publicar.** Confira números, datas, citações e especificações em fontes primárias.
+- Definições dos conceitos do artigo, com link para o [glossário de prompt engineering](/pt/prompt-engineering/prompt-engineering-glossary).
+- **[Corte de conhecimento](/pt/prompt-engineering/prompt-engineering-glossary)** — A data depois da qual o modelo não tem dados de treinamento. O que vem depois é invisível, a menos que você cole no prompt ou ofereça uma ferramenta de busca. GPT-6.3 Astra: maio de 2026; Claude Opus 5.5: junho de 2026
+- **[Alucinação](/pt/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Saída confiante, porém falsa ou inventada, por prever tokens em vez de consultar fatos.
+- **[Janela de contexto](/pt/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Máximo de tokens (palavras e pontuação) que o modelo processa de uma vez, incluindo system prompt, histórico e documentos recuperados. GPT-6.3 Astra: 1.05M; Claude Opus 5.5 e Gemini 4 Neon: 1M.
+- **[Tool use / function calling](/pt/prompt-engineering/prompt-engineering-glossary#agents-orchestration)** — Permite ao modelo acionar funções externas, como busca ou execução de código.
+- **[Chain-of-thought (CoT)](/pt/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Pedir ao modelo que raciocine passo a passo antes de responder.
+- **[RAG (Retrieval-Augmented Generation)](/pt/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Recuperar documentos externos e inseri-los no prompt.
+- **[Viés de treinamento](/pt/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Desvio sistemático causado por desequilíbrios nos dados.
+- **As limitações dos LLMs são estruturalmente universais, mas a gravidade varia conforme idioma, região e regulação.** A Lei de IA da UE exige que fornecedores de sistemas de alto risco descrevam capacidades e limitações nas instruções de uso ([artigo 13](https://artificialintelligenceact.eu/article/
+- No Brasil, quem usa IA com dados pessoais deve avaliar as obrigações da LGPD e acompanhar as orientações da ANPD, registrando alucinações e vieses como riscos.
+- Modelos japoneses como o Fujitsu Takane e coreanos como o NAVER HyperCLOVA X são voltados aos seus idiomas. Cortes, alucinações, janela de contexto e ausência de ações reais também valem para eles.
+- O GPT-6.3 Astra pode acessar a internet?
+- Não sozinho: os dados de treinamento vão até 18 de maio de 2026. Pela API da OpenAI ele só busca na web se você ativar a ferramenta de busca, e o ChatGPT pode buscar quando a pergunta exige. Confirme qual é o seu caso antes de tratar uma resposta como atual.
+- Como os cortes de conhecimento diferem entre GPT-6.3, Claude e Gemini?
+- Os fornecedores indicam 18 de maio de 2026 para o GPT-6.3 Astra, junho de 2026 para o Claude Opus 5.5 (corte confiável) e março de 2026 para o Gemini 4. Fatos próximos do corte podem ser mal conhecidos, porque havia pouco texto sobre eles na coleta dos dados.
+- Sim. O fine-tuning ajusta o estilo, o foco do domínio ou o comportamento de seguimento de instruções — não adiciona acesso a dados em tempo real, raciocínio real ou memória persistente. Um GPT-6.3 Astra ajustado retém o mesmo corte de conhecimento e o mesmo risco de alucinação que o modelo base.
+- Nenhum modelo elimina qualquer um dos oito limites estruturais. GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Neon oferecem cerca de 1M de tokens de contexto, então esse dado já não os separa; o Claude Opus 5.5 indica o corte mais recente dos três (junho de 2026). Teste com a sua tarefa e escolha pelo l
+- Como as limitações de modelos de pesos abertos e proprietários diferem?
+- Modelos de pesos abertos (Llama 4, Mistral, Qwen) e proprietários (GPT-6.3, Claude, Gemini) têm os mesmos limites estruturais. Os abertos podem rodar no seu hardware, mas você mesmo adiciona recuperação e ferramentas, e os cortes variam muito: a Meta indica agosto de 2024 para o Llama 4 Scout.
+- LLMs conseguem gerar ou ler imagens?
+- Um LLM só de texto produz texto. Muitos modelos atuais também aceitam imagens, com limites: segundo a [documentação de visão da Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision), o Claude pode contar objetos errado, dá posições aproximadas e pode falhar com imagens de baixa qu
+- LLMs fazem contas longas de forma confiável?
+- Não sozinhos. O modelo prevê dígitos a partir de padrões em vez de executar um procedimento de cálculo, então uma multiplicação longa pode sair errada. Pedir o passo a passo ajuda; para resultado exato, peça código e execute-o em uma ferramenta de execução.
+- Janela de contexto é o mesmo que corte de conhecimento?
+- Não. O corte é a data em que terminam os dados de treinamento. A janela de contexto é quanto texto o modelo lê em uma solicitação, incluindo o prompt e documentos colados. Colar documentos recentes contorna o corte para esses fatos, mas não muda o corte.
+- Por que LLMs recusam alguns assuntos?
+- Recusas não fazem parte dos oito limites estruturais. Elas vêm do treinamento de segurança e das regras do fornecedor, como a [política de uso da Anthropic](https://www.anthropic.com/legal/aup) e as [políticas de uso da OpenAI](https://openai.com/policies/usage-policies/). Em um trabalho legítimo, e
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — janelas de contexto e cortes
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — contexto, corte e ferramentas do GPT-6.3 Astra
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — contexto e corte de março de 2026
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — tamanho do contexto e data dos dados
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — limites documentados na compreensão de imagens
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — resultados de autoconsistência
+- Les grands modèles de langage ont huit limites structurelles qu\'aucun fine-tuning, mise à l\'échelle ou ingénierie des prompts ne peut éliminer : pas d\'accès en temps réel, hallucinations, raisonnement multi-étapes peu fiable, limites de contexte, pas de mémoire, pas d\'actions, biais d\'entraînem
+- Cause : l\'attention du transformer a une limite stricte de tokens. Sévérité : moyenne pour les longs documents. Limites : GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Solution : RAG, découpage, résumé.
+- Cause : les LLMs ne produisent que du texte par défaut. Sévérité : élevée pour les tâches autonomes. Solution : utilisation d\'outils disponible dans GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon.
+- Cause : le corpus d\'entraînement est principalement en anglais, occidental et issu d\'internet. Sévérité : moyenne, varie selon la langue et le domaine. Solution : fournir explicitement du contexte, de la terminologie et des exemples spécifiques au domaine.
+- Les fenêtres de contexte limitent chaque session : GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens
+- Il faut un modèle d\'image séparé, par ex. GPT Image ou Nano Banana
+- Jusqu\'à 10M (selon Meta)
+- Tourne sur votre matériel
+- **Chaque LLM a une date limite d\'entraînement, et le modèle ignore les événements, prix, articles ou versions parus après cette date sauf si une récupération externe est ajoutée.** OpenAI indique le 18 mai 2026 pour GPT-6.3 Astra. Anthropic indique une coupure de connaissance fiable de juin 2026 po
+- Les modèles connaissent aussi mal les événements *proches* de leur coupure, car peu de textes les décrivaient lors de la collecte. Un modèle arrêté en mai 2026 peut couvrir faiblement le printemps 2026.
+- **Les LLMs génèrent des tokens statistiquement plausibles, pas des faits vérifiés — quand le signal d\'entraînement pour un fait spécifique est faible, le modèle produit une fabrication qui sonne assurée.** Cela s\'applique à chaque modèle, y compris GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon. 
+- **Chaque session LLM a une limite stricte de tokens — 1.05M pour GPT-6.3 Astra, 1M pour Claude Opus 5.5 et Gemini 4 Neon — et la précision sur le contenu antérieur peut baisser à mesure que la fenêtre se remplit.** Voir [Fenêtres de contexte expliquées](/fr/prompt-engineering/context-windows-explain
+- L\'utilisation d\'outils (aussi appelée appel de fonctions) — disponible dans GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon — permet à un modèle d\'émettre des appels de fonctions structurés qu\'une application intercepte et exécute. Le modèle ne peut toujours pas agir de manière autonome ; il peu
+- **Les LLMs héritent des biais, lacunes et distorsions de leurs données d\'entraînement — principalement du contenu internet anglophone et occidental.** Les performances sur les requêtes non anglophones, les contextes culturels non occidentaux et les sujets en langues minoritaires sont structurelleme
+- C\'est pertinent pour les équipes internationales : GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon produisent tous des sorties plus fortes en anglais que dans les langues à moins de ressources. La terminologie technique dans les domaines de niche (industries spécifiques, systèmes juridiques locaux,
+- **Les huit limitations structurelles sont réelles, mais chacune a au moins un scénario où l\'avertissement conventionnel surestime le problème — ou où les méthodes récentes ont partiellement comblé l\'écart.** Connaître les exceptions est aussi important que connaître la règle.
+- **La coupure pèse peu pour les domaines stables.** Elle compte pour l\'actualité, les nouvelles versions et les prix qui changent. En physique établie, mathématiques, littérature classique ou API logicielles stables depuis longtemps, une coupure en 2026 pénalise peu, et la récupération est souvent i
+- **Les modes de raisonnement ont réduit l\'écart.** GPT-6.3 Astra propose des niveaux d\'effort de low à max et Claude Opus 5.5 utilise une réflexion adaptative. Les deux dépensent des tokens en étapes intermédiaires avant de répondre, ce qui aide sur les tâches en plusieurs étapes, mais le résultat 
+- **Le problème « perdu au milieu » dépend de la position.** Liu et al. (2023) ont montré que la précision chute quand l\'information clé est au milieu d\'un long contexte. La placer au début ou à la fin atténue l\'effet. Les modèles récents à long contexte peuvent se comporter autrement : testez avec
+- **Le prompting par auto-cohérence comble en partie l\'écart de vérification.** Générer plusieurs raisonnements et retenir la réponse la plus fréquente (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)) 
+- [Mauvais Prompt] « Quel est le tarif actuel de GPT-6.3 Astra ? »
+- Ce prompt ignore la coupure de connaissance. OpenAI indique le 18 mai 2026 pour GPT-6.3 Astra, et les tarifs ont pu changer depuis. Le modèle peut produire une réponse assurée mais périmée.
+- [Bon prompt] "Expliquez la structure tarifaire habituelle d\'OpenAI pour GPT-6.3 Astra (tokens en entrée, en sortie, batch). Note : vos données d\'entraînement ne reflètent peut-être pas les derniers tarifs — je vérifierai les montants exacts sur platform.openai.com après votre explication."
+- **Demandez au modèle de signaler l\'incertitude.** Ajoutez par exemple : « Si vous n\'êtes pas certain d\'un fait précis, dites-le au lieu de deviner. » Cela réduit le risque de réponses assurées mais fausses sans le supprimer.
+- **[Coupure de connaissance](/fr/prompt-engineering/prompt-engineering-glossary)** — La date au-delà de laquelle un modèle n\'a plus de données d\'entraînement. Tout événement, changement de prix ou sortie postérieur lui est invisible, sauf si vous l\'ajoutez au prompt ou fournissez un outil de reche
+- **[Fenêtre de contexte](/fr/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Le nombre maximal de tokens (mots + ponctuation) que le modèle traite en une fois, prompt système, historique et documents récupérés compris. GPT-6.3 Astra : 1.05M ; Claude Opus 5.5 et Gemini 4 Neon : 1M.
+- **[Biais d\'entraînement](/fr/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Distorsion systématique dans les sorties du modèle causée par des déséquilibres dans les données d\'entraînement — principalement du contenu internet anglophone et occidental. Les tâches en langues non
+- **Les limites des LLM sont structurellement universelles, mais leur gravité dépend de la langue, de la région et de la réglementation.** Le règlement européen sur l\'IA impose aux fournisseurs de systèmes à haut risque de décrire capacités et limites dans la notice d\'utilisation ([article 13](https
+- Les modèles développés en Chine, comme Baidu ERNIE et Alibaba Qwen, ont les mêmes limites structurelles. Leur aisance sur les sujets en chinois ne supprime ni la coupure de connaissance, ni les hallucinations, ni les limites de raisonnement.
+- Les modèles japonais comme Fujitsu Takane et coréens comme NAVER HyperCLOVA X sont conçus pour leurs langues nationales. Coupures, hallucinations, fenêtres de contexte et absence d\'action réelle s\'appliquent aussi à eux.
+- Les LLMs ne peuvent pas accéder aux données en temps réel, vérifier leurs propres sorties, retenir la mémoire entre sessions, effectuer des actions réelles sans infrastructure d\'outils, ni raisonner de manière fiable à travers une logique multi-étapes sans prompting chaîne-de-pensée. Ce sont des li
+- GPT-6.3 Astra peut-il accéder à Internet ?
+- Pas tout seul : ses données d\'entraînement s\'arrêtent au 18 mai 2026. Via l\'API d\'OpenAI, il ne cherche sur le web que si vous activez l\'outil de recherche, et ChatGPT peut chercher quand la question le demande. Vérifiez lequel s\'applique avant de juger une réponse actuelle.
+- Comment les coupures de connaissance diffèrent-elles entre GPT-6.3, Claude et Gemini ?
+- Les éditeurs indiquent le 18 mai 2026 pour GPT-6.3 Astra, juin 2026 pour Claude Opus 5.5 (coupure fiable) et mars 2026 pour Gemini 4. Les événements proches de la coupure peuvent être mal connus, car peu de textes les décrivaient lors de la collecte.
+- Oui. L\'affinage ajuste le style, le focus du domaine ou le comportement de suivi des instructions — il n\'ajoute pas l\'accès aux données en temps réel, un vrai raisonnement ou une mémoire persistante. Un GPT-6.3 Astra affiné conserve la même coupure de connaissance et le même risque d\'hallucinati
+- Quel LLM a le moins de limites ?
+- Aucun modèle ne supprime l\'une des huit limites structurelles. GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon offrent tous environ 1M de tokens de contexte, ce critère ne les départage donc plus ; Claude Opus 5.5 annonce la coupure la plus récente des trois (juin 2026). Testez sur votre tâche et c
+- En quoi les limites des modèles à poids ouverts et propriétaires diffèrent-elles ?
+- Les modèles à poids ouverts (Llama 4, Mistral, Qwen) et propriétaires (GPT-6.3, Claude, Gemini) partagent les mêmes limites structurelles. Les premiers peuvent tourner sur votre matériel, mais vous ajoutez vous-même récupération et outils, et les coupures varient fortement : Meta indique août 2024 p
+- Les LLM peuvent-ils générer ou lire des images ?
+- Un LLM purement textuel ne produit que du texte. Beaucoup de modèles actuels acceptent aussi des images en entrée, avec des limites : selon la [documentation vision d\'Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision), Claude peut mal compter des objets, ne donne que des posit
+- Les LLM font-ils de longs calculs de façon fiable ?
+- Pas seuls. Le modèle prédit des chiffres à partir de motifs au lieu d\'exécuter une procédure de calcul ; une longue multiplication posée peut donc être fausse. Demander les étapes aide ; pour un résultat exact, faites écrire du code et exécutez-le avec un outil d\'exécution.
+- La fenêtre de contexte est-elle la même chose que la coupure de connaissance ?
+- Non. La coupure est la date où s\'arrêtent les données d\'entraînement. La fenêtre de contexte est la quantité de texte lisible en une requête, prompt et documents collés compris. Coller des documents récents contourne la coupure pour ces faits sans la déplacer.
+- Pourquoi les LLM refusent-ils certains sujets ?
+- Les refus ne font pas partie des huit limites structurelles. Ils viennent de l\'entraînement de sécurité et des règles du fournisseur, comme la [politique d\'usage d\'Anthropic](https://www.anthropic.com/legal/aup) et les [règles d\'utilisation d\'OpenAI](https://openai.com/policies/usage-policies/)
+- [Anthropic : Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — fenêtres de contexte et coupures
+- [OpenAI : API models](https://developers.openai.com/api/docs/models) — contexte, coupure et outils de GPT-6.3 Astra
+- [Google DeepMind : Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — contexte et coupure de mars 2026
+- [Meta : Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — longueur de contexte et date des données
+- [Anthropic : Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — limites documentées de la compréhension d\'images
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — résultats sur l\'auto-cohérence
+- 大規模言語モデルには、ファインチューニング、スケーリング、プロンプトエンジニアリングのいずれによっても排除できない8つの硬い制限があります：リアルタイムデータへのアクセス不可、幻覚、不安定な複数ステップ推論、コンテキストウィンドウの上限、記憶なし、現実世界のアクション不可、学習バイアス、自己検証の不可能性。すべてのモデル — GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonとオープンソースの代替品 — がこれらの構造的制約を共有しています。このガイドでは、各制限について本番環境で機能するエンジニアリング上の回避策と合わせて説明します。
+- 根本原因：トランスフォーマーのアテンションにはトークン上限があります。重大度：長文では中。上限：GPT-6.3 Astra 105万、Claude Opus 5.5 100万、Gemini 4 Neon 100万トークン。回避策：RAG、チャンク分割、要約。
+- 根本原因：LLMはデフォルトではテキストのみを出力する。重大度：自律的なタスク対して高い。回避方法：GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonで利用可能なツール使用/関数呼び出し。
+- 根本原因：トレーニングコーパスは主に英語圏・西洋のインターネットコンテンツ。重大度：中程度、言語とドメインによって異なる。回避方法：プロンプトでドメイン固有のコンテキスト、用語、例を明示的に提供する。
+- コンテキストウィンドウはすべてのセッションを上限に制限します：GPT-6.3 Astra 105万、Claude Opus 5.5 100万、Gemini 4 Neon 100万トークン
+- GPT ImageやNano Bananaなど別の画像モデルが必要です
+- **どのLLMにも学習データの締切日があり、外部検索を追加しない限り、それ以降の出来事、価格、論文、製品版は知りません。** OpenAIはGPT-6.3 Astraを2026年5月18日としています。AnthropicはClaude Opus 5.5の信頼できる知識カットオフを2026年6月としています。Google DeepMindのモデルカードはGemini 4を2026年3月と記載しています。
+- カットオフに*近い*出来事の知識も薄くなります。データ収集の時点では、それについて書かれた文章がまだ少ないためです。2026年5月がカットオフのモデルは、2026年春の情報が手薄な場合があります。
+- **LLMは検証された事実ではなく、統計的にもっともらしいトークンを生成します — 特定の事実のトレーニング信号が薄いとき、モデルは確信を持った虚偽を生成します。** これはGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonを含むすべてのモデルに適用されます。詳細については、[AI幻覚 — AIが物事を作り出す理由](/ja/prompt-engineering/ai-hallucinations-why-ai-makes-things-up)を参照してください。
+- **どのLLMセッションにも厳格なトークン上限があります。GPT-6.3 Astraは105万、Claude Opus 5.5とGemini 4 Neonは100万トークンです。ウィンドウが埋まると前半の内容の精度が下がることがあります。** 詳しくは[コンテキストウィンドウの解説](/ja/prompt-engineering/context-windows-explained-why-ai-forgets)をご覧ください。
+- ツール使用（関数呼び出しとも呼ばれる）— GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonで利用可能です — モデルがアプリケーションが傍受して実行する構造化関数呼び出しを出力できるようにします。モデルは独立してアクションを実行することはできず、外部実行をトリガーする構造化テキストのみを出力できます。
+- **LLMはトレーニングデータのバイアス、ギャップ、スキューを継承します — 主に英語圏・西洋のインターネットコンテンツ。** 非英語クエリ、非西洋文化コンテキスト、少数言語トピックのパフォーマンスは構造的に弱い。
+- これは国際チームに関連します：GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonは、低リソース言語よりも英語でより強力な出力を生成します。ニッチドメイン（特定の業界、ローカル法制度、地域方言）の技術用語は、トレーニングデータに不十分に表現されている可能性があります。
+- **8つの構造的な制限は実在していますが、各々には、従来の警告が問題を過度に述べるか、新しい推論手法が部分的にギャップを閉じたシナリオが少なくとも1つあります。** 例外を知ることは、ルールを知ることと同じくらい重要です。
+- **安定した分野の質問では、カットオフはあまり影響しません。** 影響するのは時事、新製品、変動する価格です。確立した物理学や数学、古典文学、長年安定したソフトウェアAPIなら、2026年のカットオフでも実害は小さく、検索は不要なことが多いです。
+- **推論モードによって推論の弱点は縮まりました。** GPT-6.3 Astraはlowからmaxまでの推論レベルを備え、Claude Opus 5.5は適応型思考を使います。回答前の中間推論にトークンを使うため多段階の課題に有効ですが、結果の確認は必要です。
+- **「中間で見失う」問題は位置に依存します。** Liu et al. (2023)は、重要な情報が長いコンテキストの中ほどにあると精度が下がることを示しました。重要な事実は冒頭か末尾に置くと影響が減ります。新しい長文対応モデルは挙動が異なる可能性があるため、自分の文書で試してください。
+- **自己一貫性プロンプティングは検証の弱点を部分的に補います。** 複数の推論経路を生成して最も多い回答を選ぶ方法（Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)）は、論文ではGSM8Kの正答率を通常の思考連鎖より17.9ポイント高めました。外部検証の代わりにはなりません。
+- [悪いプロンプト] 「GPT-6.3 Astraの現在の価格は?」
+- このプロンプトは知識カットオフを考慮していません。OpenAIはGPT-6.3 Astraのカットオフを2026年5月18日としており、価格はその後変わった可能性があります。モデルは自信ありげに古い回答を返すことがあります。
+- [良いプロンプト]「OpenAIがGPT-6.3 Astraで採用する一般的な料金体系（入力トークン、出力トークン、バッチ）を説明してください。学習データが最新の料金を反映していない可能性は承知しています。説明を読んだ後、正確な金額はplatform.openai.comで確認します。」
+- **モデルに不確実性を示すよう指示します。** 「特定の事実に確信がない場合は、推測せずそう明示してください」と加えます。自信ありげな推測のリスクは下がりますが、なくなりません。
+- **[知識カットオフ](/ja/prompt-engineering/prompt-engineering-glossary)** — モデルが学習データを持たなくなる日付です。それ以降の出来事、価格変更、リリースは、プロンプトに貼るか検索ツールを与えない限り見えません。GPT-6.3 Astra：2026年5月、Claude Opus 5.5：2026年6月、Gemini 4：2026年3月。
+- **[コンテキストウィンドウ](/ja/prompt-engineering/prompt-engineering-glossary#core-concepts)** — モデルが一度に処理できるトークン（単語と記号）の最大数で、システムプロンプト、会話履歴、検索した文書を含みます。GPT-6.3 Astra：105万、Claude Opus 5.5とGemini 4 Neon：100万。
+- **[トレーニングバイアス](/ja/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — トレーニングデータのバランス不均衡によるモデル出力の体系的なスキュー — 主に英語圏・西洋のインターネットコンテンツ。非英語とニッチドメインのタスクは、すべての主要なモデル間で構造的に弱い。
+- **日本のAI開発ではFujitsu Takaneなど日本語向けモデルもありますが、カットオフ、幻覚、コンテキスト上限、現実の操作ができない点は同じです。** 企業で導入する際は、経済産業省などのAI事業者向けガイドラインを確認し、モデルの限界を運用文書に記録してください。
+- 韓国のNAVER HyperCLOVA Xや中国のBaidu ERNIE、Alibaba Qwenも同じ構造的な制限を持ちます。自国語の話題に強くても、知識カットオフと幻覚はなくなりません。
+- 高リスクAIを提供する場合、EU AI法は利用説明書に能力と限界を記載するよう提供者に求めます（[第13条](https://artificialintelligenceact.eu/article/13/)）。適用時期は自社の用途ごとに確認してください。
+- LLMはリアルタイムデータにアクセスできず、独自の出力を検証できず、セッション間でメモリを保持できず、ツールスキャフォルディングなしで実世界のアクションを実行できず、chain-of-thoughtプロンプトなしで複数ステップのロジックを確実に推論できません。これらは、すべてのモデル（GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neon、およびオープンソースの代替案など）に適用される構造的な制限です。
+- GPT-6.3 Astraはインターネットにアクセスできますか？
+- 単体ではできません。学習データは2026年5月18日までです。OpenAIのAPIではWeb検索ツールを有効にした場合のみ検索し、ChatGPTは質問に応じて検索することがあります。回答が最新だと考える前に、どちらの状況かを確認してください。
+- GPT-6.3、Claude、Geminiの知識カットオフはどう違いますか？
+- 各社はGPT-6.3 Astraを2026年5月18日、Claude Opus 5.5を2026年6月（信頼できる知識カットオフ）、Gemini 4を2026年3月としています。カットオフ直前の出来事は、収集時点で文章が少なく不正確な場合があります。
+- はい。ファインチューニングはスタイル、ドメインフォーカス、または指示追従の動作を調整します — リアルタイムのデータアクセス、真の推論、または永続的なメモリを追加しません。ファインチューニングされたGPT-6.3 Astraは、ベースモデルと同じ知識カットオフと幻覚リスクを保持しています。
+- 8つの構造的制限をなくせるモデルはありません。GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonはいずれも約100万トークンのため、コンテキストの大きさでは差がつきません。3つの中で公表カットオフが最も新しいのはClaude Opus 5.5（2026年6月）です。自分の課題で試し、最も困る制限を基準に選んでください。
+- 重み公開モデルと非公開モデルで制限はどう違いますか？
+- 重み公開モデル（Llama 4、Mistral、Qwen）と非公開モデル（GPT-6.3、Claude、Gemini）は同じ構造的制限を持ちます。重み公開モデルは自分の機器で動かせますが、検索やツールは自分で追加します。カットオフの差も大きく、MetaはLlama 4 Scoutを2024年8月としています。
+- テキスト専用のLLMが出力するのはテキストです。画像を入力できる現行モデルも多いですが限界があります。[Anthropicの画像認識ドキュメント](https://platform.claude.com/docs/en/build-with-claude/vision)によると、Claudeは物の数え間違いがあり、位置は概算で、低画質、回転、非常に小さい画像では誤ることがあります。画像の生成には[OpenAIのGPT Image](https://developers.openai.com/api/docs/guides/image-generation)やGoogleのNano Banana
+- 単体では信頼できません。モデルは計算手順を実行するのではなくパターンから数字を予測するため、大きな掛け算や筆算は誤ることがあります。途中式を書かせると改善します。正確な結果が必要なら、コードを書かせてコード実行ツールで実行してください。
+- コンテキストウィンドウと知識カットオフは同じものですか？
+- 違います。知識カットオフは学習データが終わる日付です。コンテキストウィンドウは1回のリクエストで読める文章量で、プロンプトや貼り付けた文書を含みます。新しい文書を貼れば、その事実についてはカットオフを回避できますが、カットオフ自体は変わりません。
+- 拒否は8つの構造的制限には含まれません。安全性の訓練と提供元の規約（[Anthropicの利用ポリシー](https://www.anthropic.com/legal/aup)、[OpenAIの利用ポリシー](https://openai.com/policies/usage-policies/)など）によるものです。正当な作業なら目的と状況を明確に伝え、それでも断られる場合は規約を確認してください。
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — コンテキストと知識カットオフ
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — GPT-6.3 Astraのコンテキスト、カットオフ、ツール
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — コンテキストと2026年3月のカットオフ
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — コンテキスト長とデータの時点
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — 画像理解の既知の限界
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — 自己一貫性の結果
+- 大语言模型有八个硬性限制，无论是微调、扩展规模还是提示工程都无法消除：无法访问实时数据、产生幻觉、多步骤推理不可靠、上下文窗口上限、无持久记忆、无现实世界行动能力、训练偏差以及无法自我验证输出。每个模型——GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neon以及开源替代方案——都共享这些结构性限制。本指南涵盖每个限制及其在生产环境中可行的工程解决方案。
+- 根本原因：Transformer 注意力有硬性令牌上限。严重程度：长文档为中等。上限：GPT-6.3 Astra 105 万、Claude Opus 5.5 100 万、Gemini 4 Neon 100 万令牌。解决方案：RAG、分块、摘要。
+- 根本原因：大语言模型默认仅输出文本。严重程度：对自主任务为高。解决方案：在 GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 中可用的工具使用/函数调用。
+- 根本原因：训练语料库主要是英文和西方互联网内容。严重程度：中等，因语言和领域而异。解决方案：在提示词中明确提供特定领域的上下文、术语和示例。
+- 上下文窗口限制每个会话：GPT-6.3 Astra 105 万、Claude Opus 5.5 100 万、Gemini 4 Neon 100 万令牌
+- 需要单独的图像模型，例如 GPT Image 或 Nano Banana
+- **每个大语言模型都有训练截止日期，除非接入外部检索，否则对此后的事件、价格、论文或产品版本一无所知。** OpenAI 标明 GPT-6.3 Astra 为 2026 年 5 月 18 日；Anthropic 标明 Claude Opus 5.5 的可靠知识截止为 2026 年 6 月；Google DeepMind 的模型卡标明 Gemini 4 为 2026 年 3 月。
+- 模型对*接近*截止日期的事件了解也较少，因为采集数据时相关文字还不多。截止于 2026 年 5 月的模型，对 2026 年春季的覆盖可能较薄。
+- **大语言模型生成统计上合理的令牌，而非已验证的事实 — 当特定事实的训练信号很少时，模型生成有信心但虚假的说法。** 这适用于每个模型，包括 GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon。深入了解，请参见[AI 幻觉 — 为什么 AI 编造东西](/zh/prompt-engineering/ai-hallucinations-why-ai-makes-things-up)。
+- **每个大语言模型会话都有硬性令牌上限：GPT-6.3 Astra 为 105 万，Claude Opus 5.5 和 Gemini 4 Neon 为 100 万令牌；窗口越满，前面内容的准确率可能越低。** 完整说明见[上下文窗口详解](/zh/prompt-engineering/context-windows-explained-why-ai-forgets)。
+- 工具使用（也称函数调用） — 在 GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 中可用 — 让模型输出应用拦截和执行的结构化函数调用。模型仍然无法独立采取行动；它只能发出触发外部执行的结构化文本。
+- **大语言模型继承其训练数据的偏见、间隙和偏斜 — 主要是英文和西方的互联网内容。** 非英语查询、非西方文化背景和少数民族语言主题的性能在结构上更弱。
+- 这与国际团队相关：GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 都在英语中比在低资源语言中生成更强的输出。技术术语处于利基域（特定行业、本地法律制度、地区方言）可能在训练数据中的代表性很差。
+- **八个结构性限制是真实的，但每个至少有一个常规警告过度陈述问题的场景 — 或者 较新的推理方法已部分缩小差距。** 了解例外与了解规则一样重要。
+- **对稳定领域的问题，知识截止影响很小。** 它主要影响时事、新版本和变动的价格。对成熟的物理、数学、古典文学和长期稳定的软件 API，2026 年的截止日期几乎没有实际损失，通常无需检索。
+- **推理模式缩小了推理差距。** GPT-6.3 Astra 提供从 low 到 max 的推理档位，Claude Opus 5.5 采用自适应思考。两者在回答前用额外令牌做中间推理，有助于多步任务，但结果仍需核对。
+- **“中间遗忘”问题与位置有关。** Liu 等（2023）表明，关键信息位于长上下文中部时准确率下降。把关键事实放在开头或结尾可减轻影响。较新的长上下文模型表现可能不同，请用自己的文档测试。
+- **自我一致性提示可部分弥补核验差距。** 生成多条推理路径并选出现最多的答案（Wang 等，2023，"Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)），论文中在 GSM8K 上比普通思维链高 17.9 个百分点。它不能替代外部核验。
+- [坏提示词] "GPT-6.3 Astra 的当前价格是什么？"
+- 该提示词忽略了知识截止限制。OpenAI 标明 GPT-6.3 Astra 的截止日期为 2026 年 5 月 18 日，此后价格可能已变化。模型可能给出语气肯定但已过时的答案。
+- [好提示词]“请说明 OpenAI 对 GPT-6.3 Astra 通常采用的定价结构（输入令牌、输出令牌、批处理）。我知道你的训练数据可能不含最新价格，看完说明后我会到 platform.openai.com 核对当前数字。”
+- **要求模型表明不确定性。** 加一句：“如果对某个事实不确定，请直接说明，不要猜测。”这能降低自信乱猜的风险，但无法消除。
+- **[知识截断](/zh/prompt-engineering/prompt-engineering-glossary)** — 模型不再有训练数据的日期。此后的事件、价格变化或发布，除非写进提示词或给模型搜索工具，否则它看不到。GPT-6.3 Astra：2026 年 5 月；Claude Opus 5.5：2026 年 6 月；Gemini 4：2026 年 3 月。
+- **[上下文窗口](/zh/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 模型一次可处理的最大令牌数（词和标点），包括系统提示、对话历史和检索到的文档。GPT-6.3 Astra：105 万；Claude Opus 5.5 和 Gemini 4 Neon：100 万。
+- **[训练偏见](/zh/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — 由训练数据中的不平衡导致的模型输出系统性偏斜 — 主要是英文和西方的互联网内容。非英语和利基域任务在所有主要模型上结构上更弱。
+- **大语言模型的局限在结构上是普遍的，但严重程度因语言、地区和监管环境而异。** 百度文心、阿里通义千问等中国模型同样存在知识截止、幻觉和推理限制，中文话题上的优势并不能消除它们。
+- 在中国部署涉及个人信息或重要数据时，应评估《数据安全法》《个人信息保护法》的要求，并把模型局限写入内部文档。
+- 欧盟《人工智能法》要求高风险人工智能系统的提供者在使用说明中写明能力和局限（[第 13 条](https://artificialintelligenceact.eu/article/13/)）。请按自身用途核对适用时间。
+- 大语言模型无法获取实时数据、验证自己的输出、在会话间保留内存、在没有工具支架的情况下采取现实世界的操作，或在没有思维链提示词的情况下可靠地进行多步逻辑推理。这些是适用于每个模型的结构性限制 — GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neon 和开源替代品。
+- 模型本身不能：训练数据截至 2026 年 5 月 18 日。通过 OpenAI API 时，只有启用网页搜索工具才会联网；ChatGPT 可按问题需要进行搜索。在认定答案是最新的之前，请先确认属于哪种情况。
+- GPT-6.3、Claude 和 Gemini 的知识截止有何不同？
+- 厂商标明 GPT-6.3 Astra 为 2026 年 5 月 18 日，Claude Opus 5.5 为 2026 年 6 月（可靠知识截止），Gemini 4 为 2026 年 3 月。接近截止日期的事件，因采集时资料较少，可能不够准确。
+- 是的。微调调整风格、领域焦点或指令遵循行为 — 它不添加实时数据访问、真正推理或持久内存。微调的 GPT-6.3 Astra 保留与基础模型相同的知识截断和幻觉风险。
+- 没有模型能消除八项结构性限制中的任何一项。GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 的上下文都约为 100 万令牌，这一项已无法区分它们；三者中公布截止日期最新的是 Claude Opus 5.5（2026 年 6 月）。请用自己的任务测试，按最影响你的限制来选择。
+- 开放权重模型（Llama 4、Mistral、Qwen）与闭源模型（GPT-6.3、Claude、Gemini）有相同的结构性限制。开放权重模型可在自有硬件运行，但检索和工具需自行接入，截止日期差异也很大：Meta 标明 Llama 4 Scout 为 2024 年 8 月。
+- 纯文本模型只输出文本。许多现有模型也接受图像输入，但识别能力有局限：[Anthropic 视觉文档](https://platform.claude.com/docs/en/build-with-claude/vision)指出，Claude 可能数错物体，位置只是近似，对低质量、旋转或极小的图像可能出错。生成图片需要图像模型，例如 [OpenAI 的 GPT Image](https://developers.openai.com/api/docs/guides/image-generation) 或 Google 的 Nano Banana，聊天应用可将其作为工具调用。
+- 单靠模型并不可靠。它按模式预测数字，而不是执行计算步骤，因此大数乘法或竖式计算可能出错。要求分步书写会有帮助；需要精确结果时，让模型写代码并用代码执行工具运行。
+- 不是。知识截止是训练数据结束的日期；上下文窗口是一次请求中模型能读取的文本量，包括提示词和粘贴的文档。粘贴较新的文档可以为这些事实绕开截止限制，但不会改变截止日期。
+- 拒答不属于八项结构性限制。它来自安全训练和服务商规则，例如 [Anthropic 使用政策](https://www.anthropic.com/legal/aup)和 [OpenAI 使用政策](https://openai.com/policies/usage-policies/)。正当工作请写清背景和目的；如仍被拒绝，请查阅相关政策。
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — 上下文窗口和知识截止
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — GPT-6.3 Astra 的上下文、截止日期和工具
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — 上下文与 2026 年 3 月截止
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — 上下文长度和数据时间
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — 图像理解的已知局限
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — 自我一致性结果
+- 대형 언어 모델에는 파인튜닝, 스케일링, 프롬프트 엔지니어링으로도 제거할 수 없는 여덟 가지 근본적인 한계가 있습니다. 실시간 데이터 없음, 자신만만한 환각, 약한 다단계 추론, 컨텍스트 윈도우 제한, 메모리 없음, 실제 행동 불가, 학습 데이터 편향, 자기 검증 불가. GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon 및 오픈소스 대안 모두 이러한 구조적 제약을 공유합니다. 이 가이드는 각 한계와 프로덕션에서 효과적인 엔지니어링 우회법을 다룹니다.
+- 대형 언어 모델의 여덟 가지 구조적 한계: 지식 컷오프, 환각, 실시간 데이터 없음, 컨텍스트 윈도우, 지속적 메모리 없음, 편향, 출력 검증 불가.
+- 근본 원인: 사실 조회가 아닌 토큰 예측. 우회법: 근거 자료 제공과 출력 검증.
+- 근본 원인: 작업 메모리 없음. 우회법: chain-of-thought 또는 코드 실행.
+- 근본 원인: 트랜스포머 어텐션에는 엄격한 토큰 한도가 있습니다. 심각도: 긴 문서에서 중간. 한도: GPT-6.3 Astra 105만, Claude Opus 5.5 100만, Gemini 4 Neon 100만 토큰. 우회법: RAG, 청킹, 요약.
+- 근본 원인: 무상태 구조. 우회법: 애플리케이션에서 메모리 주입.
+- 근본 원인: 기본적으로 텍스트만 출력. 우회법: 도구 사용/함수 호출.
+- 근본 원인: 대표성이 부족한 학습 데이터. 우회법: 도메인 맥락 제공.
+- 근본 원인: 진실에 대한 접근 없음. 우회법: 1차 소스로 외부 검증.
+- 프롬프트를 작성하기 전에 적용되는 한계를 파악합니다: 지식 컷오프, 추론, 메모리, 또는 출력 검증.
+- 이러한 제약사항은 보편적으로 적용됩니다: GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon, Llama 4 Scout, Mistral Large 및 모든 오픈소스 모델이 동등하게 영향을 받습니다. 프롬프트 엔지니어링은 이러한 한계의 영향을 완화할 수 있지만 제거할 수는 없습니다.
+- LLM에는 8가지 보편적 구조적 한계가 있습니다: 지식 컷오프, 환각, 약한 다단계 추론, 컨텍스트 윈도우 제한, 지속적 메모리 없음, 실제 세계 행동 불가, 학습 데이터 편향, 자기 검증 불가
+- 어떤 모델도 — GPT-6.3 Astra, Claude, Gemini 또는 오픈소스 — 이러한 제약사항을 제거하지 않습니다
+- 각 한계에는 검증된 프로덕션 우회법이 있습니다: 지식 컷오프에는 RAG, 추론에는 chain-of-thought, 행동에는 도구 호출
+- /images/ai-limitations-what-llms-cant-do-quick-reference-hero-ko.webp
+- LLM에 자주 맡기는 작업과 현재 구조로 가능한지를 정리했습니다.
+- 그럴듯한 코드를 만들지만 도구 없이는 시험 못함
+- GPT Image, Nano Banana 같은 이미지 모델 필요
+- /images/ai-limitations-what-llms-cant-do-can-llms-do-x-hero-ko.webp
+- LLM은 X를 할 수 있을까? 도구 없는 기본 모델 기준
+- 여덟 가지 한계는 모두에 적용되며 날짜, 컨텍스트, 도구가 다릅니다.
+- **LLM은 특정 최종 날짜가 있는 데이터로 학습됩니다 — 지식 컷오프 또는 학습 컷오프라고 알려져 있습니다.** 그 날짜 이후의 모든 이벤트, 가격 변동, 신제품 출시 또는 규정 업데이트는 모델에게 보이지 않습니다.
+- 공개된 지식 컷오프: GPT-6.3 Astra(OpenAI)는 2026년 5월 18일, Claude Opus 5.5(Anthropic)는 2026년 6월(신뢰할 수 있는 컷오프), Gemini 4(Google DeepMind)는 2026년 3월입니다.
+- **LLM은 통계적 확률을 기반으로 다음 토큰을 예측합니다 — 어떤 데이터베이스에도 사실을 확인하지 않습니다.** 이로 인해 환각이 발생합니다: 완전한 자신감으로 전달되는 허위 또는 조작된 주장. 꾸며낸 인용, 가짜 URL, 잘못된 통계, 잘못된 전기적 세부 사항이 일반적인 형태입니다.
+- **LLM에는 실제 작업 메모리가 없습니다 — 토큰 예측 사이에 중간 결과를 유지할 수 없습니다.** 산술, 논리, 추론 작업에서 이는 누적 오류를 생성합니다: 모델이 3단계에서 잘못 계산하고 4-8단계의 잘못된 기반 위에 구축할 수 있습니다.
+- **주요 우회법: Chain-of-thought 프롬프팅.** "최종 답을 주기 전에 단계별로 생각하세요"를 추가하거나 단계를 명시적으로 번호를 매깁니다. 이는 추론을 모델의 컨텍스트 윈도우로 외부화하여 중간 단계를 볼 수 있고 검증 가능하게 만듭니다.
+- **우회법: 도구 호출/함수 호출.** 최신 LLM API(GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon)는 도구 사용을 지원하며 모델이 개발자 정의 함수 실행을 요청할 수 있습니다. 모델은 구조화된 도구 호출을 생성하고, 코드가 실제 행동을 실행하여 결과를 모델에 반환합니다.
+- **범용 LLM의 학습 말뭉치는 주로 영어 인터넷 콘텐츠로 구성됩니다.** 이는 모델의 지식, 추론 스타일, 문화적 가정에 체계적인 편향을 만듭니다.
+- **LLM은 기본 진실에 대한 접근이 없습니다.** 생성하는 것이 사실적으로 정확한지 검증할 수 없습니다 — 학습 패턴과 일관성이 있는지만 평가할 수 있습니다. 잘못된 주장은 올바른 주장만큼 내부적으로 일관될 수 있습니다.
+- **보조 우회법: 자기 비판 프롬프팅.** 초기 출력 후 모델에게 불일치에 대해 자체 출력을 검토하도록 요청합니다: "답변을 검토하세요. 제공된 컨텍스트에서 잘못되었거나 검증할 수 없는 주장을 식별하세요." 모델은 성찰을 요청받을 때 자신의 오류를 자주 감지합니다.
+- 원인, 심각도, 주요 해결책으로 정리한 여덟 가지 한계입니다.
+- **여덟 가지 한계는 실재하지만, 일반적인 경고가 문제를 과장하는 상황도 있습니다.** 예외를 아는 것은 원칙을 아는 것만큼 유용합니다.
+- **안정적인 분야에서는 컷오프의 영향이 작습니다.** 컷오프는 시사, 새 출시, 바뀌는 가격에서 중요합니다. 정립된 물리학과 수학, 고전 문학, 오랫동안 안정적인 소프트웨어 API는 2026년 컷오프여도 실질적 손해가 작아 검색이 필요 없는 경우가 많습니다.
+- **환각은 생성 작업에서는 장점이 됩니다.** 인용을 지어내는 그 원리가 비유, 이름, 창의적 변형도 만듭니다. 생성물을 사실로 다룰 때 문제가 되므로 창작과 사실 조회를 분리하십시오.
+- **추론 모드가 추론 격차를 줄였습니다.** GPT-6.3 Astra는 low부터 max까지 추론 강도를 제공하고 Claude Opus 5.5는 적응형 사고를 사용합니다. 둘 다 답하기 전에 중간 추론에 토큰을 더 써서 다단계 작업에 도움이 되지만, 결과는 여전히 확인해야 합니다.
+- **중간 정보 손실 문제는 위치에 따라 다릅니다.** Liu et al. (2023)은 핵심 정보가 긴 컨텍스트 중간에 있으면 정확도가 떨어짐을 보였습니다. 처음이나 끝에 두면 영향이 줄어듭니다. 최신 장문 모델은 다르게 동작할 수 있으므로 자신의 문서로 시험하십시오.
+- **자기 일관성 프롬프팅은 검증 격차를 일부 메웁니다.** 여러 추론 경로를 만들고 가장 많이 나온 답을 고르는 방법(Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171))은 논문에서 GSM8K 정확도를 일반 chain-of-thought보다 17.9퍼센트포인트 높였습니다. 외부 검증을 대신하지는 않습니다.
+- 한계를 고려한 프롬프트 — 나쁜 예와 좋은 예
+- 같은 요청도 한계를 무시하면 실패하고 고려하면 성공합니다.
+- [나쁜 프롬프트] "GPT-6.3 Astra의 현재 가격은?"
+- 이 프롬프트는 모델에게 없는 실시간 지식을 전제합니다.
+- 이 프롬프트는 지식 컷오프를 무시합니다. OpenAI는 GPT-6.3 Astra를 2026년 5월 18일로 밝히며 그 뒤 가격이 바뀌었을 수 있습니다. 모델은 자신 있게 오래된 답을 낼 수 있습니다.
+- [좋은 프롬프트] "OpenAI가 GPT-6.3 Astra에 일반적으로 적용하는 요금 구조(입력 토큰, 출력 토큰, 배치)를 설명해 주세요. 학습 데이터가 최신 요금을 반영하지 않을 수 있음을 알고 있으며, 설명을 읽은 뒤 platform.openai.com에서 정확한 수치를 확인하겠습니다."
+- 특히 유용한 기법은 [chain-of-thought](/ko/prompt-engineering/chain-of-thought-prompting)와 [RAG](/ko/prompt-engineering/rag-explained)입니다.
+- **프롬프트를 쓰기 전에 해당하는 한계를 파악하십시오.** 사실 확인은 컷오프와 환각, 다단계는 추론, 긴 문서는 컨텍스트, 여러 세션은 메모리입니다.
+- **맥락을 명시적으로 제공하십시오.** 필요한 사실과 문서를 붙여 넣고 최신 지식을 가정하지 마십시오.
+- **추론 작업에는 chain-of-thought를 쓰십시오.** "단계별로 생각하세요"를 덧붙입니다.
+- **모델에게 불확실성을 표시하게 하십시오.** "특정 사실이 확실하지 않으면 추측하지 말고 그렇다고 말하세요"라고 덧붙입니다. 자신 있는 추측의 위험은 줄지만 없어지지는 않습니다.
+- **게시 전에 검증하십시오.** 수치, 날짜, 인용, 사양을 1차 소스로 확인합니다.
+- 본문의 개념 정의이며 [프롬프트 엔지니어링 용어집](/ko/prompt-engineering/prompt-engineering-glossary)으로 연결됩니다.
+- **[지식 컷오프](/ko/prompt-engineering/prompt-engineering-glossary)** — 그 이후의 학습 데이터가 없는 날짜입니다. 이후의 일은 프롬프트에 붙여 넣거나 검색 도구를 주지 않으면 모델이 알 수 없습니다. GPT-6.3 Astra: 2026년 5월, Claude Opus 5.5: 2026년 6월, Gemini 4: 2026년 3월.
+- **[환각](/ko/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 사실 조회가 아닌 토큰 예측 때문에 생기는, 자신 있지만 틀리거나 지어낸 출력입니다.
+- **[컨텍스트 윈도우](/ko/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 시스템 프롬프트, 대화 기록, 검색 문서를 포함해 모델이 한 번에 처리할 수 있는 최대 토큰 수입니다. GPT-6.3 Astra: 105만, Claude Opus 5.5와 Gemini 4 Neon: 100만.
+- **[Tool use / function calling](/ko/prompt-engineering/prompt-engineering-glossary#agents-orchestration)** — 검색이나 코드 실행 같은 외부 함수를 호출하는 기능입니다.
+- **[Chain-of-thought (CoT)](/ko/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 답하기 전에 단계별로 추론하게 하는 기법입니다.
+- **[RAG](/ko/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 외부 문서를 검색해 프롬프트에 넣는 구조입니다.
+- **[학습 편향](/ko/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — 학습 데이터 불균형에서 생기는 체계적 왜곡입니다.
+- **LLM의 한계는 구조적으로 보편적이지만 언어, 지역, 규제에 따라 심각도가 다릅니다.** EU AI Act는 고위험 AI 시스템 제공자에게 사용 설명서에 능력과 한계를 기재하도록 요구합니다([제13조](https://artificialintelligenceact.eu/article/13/)). 적용 시점은 사례별로 확인해야 합니다.
+- 한국에서는 개인정보를 다룰 때 개인정보 보호법(PIPA)상 의무와 개인정보보호위원회의 안내를 검토하고, 환각과 편향 위험을 내부 문서에 남기는 것이 좋습니다.
+- 일본어 중심의 Fujitsu Takane이나 한국어 중심의 NAVER HyperCLOVA X에도 컷오프, 환각, 컨텍스트 한도, 실제 행동 불가라는 제약은 동일하게 적용됩니다.
+- [RAG 설명](/ko/prompt-engineering/rag-explained) — 지식 컷오프 및 환각에 대한 주요 우회법
+- [AI 환각 — AI가 내용을 지어내는 이유](/ko/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — 한계 2에 대한 심층 분석
+- [LLM이 실제로 작동하는 방식](/ko/prompt-engineering/how-llms-actually-work) — 이러한 한계를 만드는 트랜스포머 아키텍처, 토크나이제이션, RLHF
+- LLM은 실시간 데이터에 접근하거나, 자체 출력을 검증하거나, 세션 간 메모리를 유지하거나, 스캐폴딩 도구 없이 실제 세계 행동을 수행하거나, chain-of-thought 프롬프팅 없이 다단계 논리를 통해 안정적으로 추론할 수 없습니다. 이것들은 모든 모델에 적용되는 구조적 제약사항입니다.
+- GPT-6.3 Astra는 인터넷에 접속할 수 있습니까?
+- 모델 자체로는 접속할 수 없습니다. 학습 데이터는 2026년 5월 18일까지입니다. OpenAI API에서는 웹 검색 도구를 켠 경우에만 검색하며, ChatGPT는 질문에 필요하면 검색할 수 있습니다. 답을 최신 정보로 보기 전에 어느 경우인지 확인해야 합니다.
+- GPT-6.3, Claude, Gemini의 지식 컷오프는 어떻게 다릅니까?
+- 각 업체는 GPT-6.3 Astra를 2026년 5월 18일, Claude Opus 5.5를 2026년 6월(신뢰할 수 있는 지식 컷오프), Gemini 4를 2026년 3월로 밝힙니다. 컷오프에 가까운 사건은 수집 당시 관련 글이 적어 부정확할 수 있습니다.
+- 프롬프팅은 한계의 영향을 줄이지만 제거하지는 않습니다. Chain-of-thought 프롬프팅은 추론 정확도를 개선합니다. 프롬프트에 사실을 제공하면 지식 컷오프를 완화합니다. 명시적 불확실성 지시는 환각 자신감을 줄입니다. 그러나 프롬프팅은 모델에게 실시간 데이터 접근, 실제 메모리, 또는 실제 세계 행동 능력을 부여할 수 없습니다.
+- 네. 파인튜닝은 스타일, 도메인 초점, 또는 지시 따르기 동작을 조정합니다 — 실시간 데이터 접근, 실제 추론 또는 지속적 메모리를 추가하지 않습니다. 파인튜닝된 GPT-6.3 Astra는 기본 모델과 동일한 지식 컷오프와 환각 위험을 유지합니다.
+- 버그는 소프트웨어 업데이트로 수정할 수 있는 의도하지 않은 결함입니다. 한계는 모델이 작동하는 방식의 구조적 특성입니다. 환각, 지식 컷오프, 컨텍스트 윈도우 제한은 한계입니다 — 트랜스포머 아키텍처와 학습 프로세스에서 발생하며 패치로 수정할 수 없고 시스템 설계를 통해서만 해결할 수 있습니다.
+- 여덟 가지 구조적 한계를 없애는 모델은 없습니다. GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon은 모두 약 100만 토큰의 컨텍스트를 제공하므로 이 항목으로는 차이가 나지 않으며, 세 모델 중 공개 컷오프가 가장 최근인 것은 Claude Opus 5.5(2026년 6월)입니다. 직접 작업으로 시험하고 가장 문제가 되는 한계를 기준으로 고르십시오.
+- 오픈 웨이트 모델과 독점 모델의 한계는 어떻게 다릅니까?
+- 오픈 웨이트 모델(Llama 4, Mistral, Qwen)과 독점 모델(GPT-6.3, Claude, Gemini)은 같은 구조적 한계를 가집니다. 오픈 웨이트 모델은 자체 하드웨어에서 실행할 수 있지만 검색과 도구는 직접 붙여야 하며, 컷오프 차이도 큽니다. Meta는 Llama 4 Scout를 2024년 8월로 밝힙니다.
+- LLM은 이미지를 생성하거나 읽을 수 있습니까?
+- 텍스트 전용 LLM은 텍스트만 출력합니다. 현재 많은 모델이 이미지 입력도 받지만 한계가 있습니다. [Anthropic의 비전 문서](https://platform.claude.com/docs/en/build-with-claude/vision)에 따르면 Claude는 물체 수를 잘못 셀 수 있고, 위치는 대략적이며, 화질이 낮거나 회전되었거나 매우 작은 이미지에서 틀릴 수 있습니다. 이미지 생성에는 [OpenAI의 GPT Image](https://developers.openai.com/api/docs/guides/image-gen
+- LLM은 긴 계산을 정확하게 할 수 있습니까?
+- 단독으로는 믿기 어렵습니다. 모델은 계산 절차를 실행하는 것이 아니라 패턴으로 숫자를 예측하므로 큰 곱셈이나 세로셈이 틀릴 수 있습니다. 풀이 과정을 요청하면 도움이 되며, 정확한 결과가 필요하면 코드를 작성하게 해 코드 실행 도구로 돌리십시오.
+- 컨텍스트 윈도우와 지식 컷오프는 같은 것입니까?
+- 아닙니다. 지식 컷오프는 학습 데이터가 끝나는 날짜입니다. 컨텍스트 윈도우는 한 번의 요청에서 모델이 읽을 수 있는 글의 양으로, 프롬프트와 붙여 넣은 문서를 포함합니다. 최신 문서를 붙여 넣으면 그 사실에 대해서는 컷오프를 우회할 수 있지만 컷오프 자체는 바뀌지 않습니다.
+- 거절은 여덟 가지 구조적 한계에 해당하지 않습니다. 안전성 학습과 제공업체 규정, 예를 들어 [Anthropic 사용 정책](https://www.anthropic.com/legal/aup)과 [OpenAI 사용 정책](https://openai.com/policies/usage-policies/)에서 비롯됩니다. 정당한 작업이라면 맥락과 목적을 분명히 밝히고, 계속 거절되면 정책을 확인하십시오.
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — 컨텍스트 윈도우와 지식 컷오프
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — GPT-6.3 Astra의 컨텍스트, 컷오프, 도구
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — 컨텍스트와 2026년 3월 컷오프
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — 컨텍스트 길이와 데이터 시점
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — 이미지 이해의 알려진 한계
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — 자기 일관성 결과
+
+## 2026-12-13 (vs origin/main)
+- Large language models have eight hard limits that no amount of fine-tuning, scaling, or prompt engineering can eliminate: no real-time data, confident hallucinations, weak multi-step reasoning, context window caps, no memory, no real-world actions, training bias, and no self-verification. Every mode
+- Root cause: transformer attention has a hard token cap. Severity: medium for long documents. Context caps: GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Workaround: RAG, chunking, summarization.
+- Root cause: LLMs output text only by default. Severity: high for autonomous tasks. Workaround: tool use / function calling available in GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Neon.
+- Root cause: training corpus is primarily English-language and Western internet content. Severity: medium, varies by language and domain. Workaround: provide domain-specific context, terminology, and examples explicitly in the prompt.
+- Context windows cap every session: GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens
+- Needs a separate image model, such as GPT Image or Nano Banana
+- Runs on your own hardware
+- **Every LLM has a training cutoff date, and the model has no knowledge of events, prices, papers, or product versions released after that date unless external retrieval is added.** OpenAI lists a cutoff of 18 May 2026 for GPT-6.3 Astra. Anthropic lists a reliable knowledge cutoff of June 2026 for Cl
+- Models also have sparse knowledge of events *close to* their cutoff, because less has been written about them when the training data is collected. A model with a May 2026 cutoff may have thin coverage of the spring 2026 months.
+- **LLMs generate statistically plausible tokens, not verified facts — when the training signal for a specific fact is thin, the model produces a confident-sounding fabrication.** This applies to every model including GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Neon. For a deep dive, see [AI Hallucin
+- **Every LLM session has a hard token limit — GPT-6.3 Astra at 1.05M tokens, Claude Opus 5.5 and Gemini 4 Neon at 1M tokens — and accuracy on earlier content can degrade as the window fills.** See [Context Windows Explained](/prompt-engineering/context-windows-explained-why-ai-forgets) for a full bre
+- The "lost in the middle" problem: Liu et al. (2023) found that the models they tested retrieved information from the middle of a long context markedly less accurately than from the beginning or end. A 1M token window does not mean uniform attention across all 1M tokens.
+- Performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts, even for explicitly long-context models.
+- Tool use (also called function calling) — available in GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Neon — lets a model output structured function calls that an application intercepts and executes. The model still cannot take action on its own; it can only emit structured text that triggers external
+- **LLMs inherit the biases, gaps, and skews of their training data — primarily English-language and Western internet content.** Performance on non-English queries, non-Western cultural contexts, and minority-language topics is structurally weaker.
+- This is relevant for international teams: GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Neon can be expected to produce stronger outputs in English than in lower-resource languages. Technical terminology in niche domains (specific industries, local legal systems, regional dialects) may be poorly repr
+- **The eight structural limitations are real, but each has at least one scenario where the conventional warning overstates the problem — or where newer reasoning methods have partially closed the gap.** Knowing the exceptions is as important as knowing the rule.
+- **Knowledge cutoff matters little for stable-domain questions.** It matters for current events, recent releases, and changing prices. For established physics, mathematics, classical literature, and long-stable software APIs, a cutoff in 2026 carries little practical penalty, so retrieval is often un
+- **Hallucination is a feature for generative tasks.** The same token-prediction mechanism that fabricates citations also generates novel metaphors, product names, and creative variations that no retrieval system could produce. Designers, copywriters, and product teams often want LLM "confabulation" —
+- **Reasoning modes have narrowed the reasoning gap.** GPT-6.3 Astra offers reasoning effort levels from low to max, and Claude Opus 5.5 uses adaptive thinking. Both spend extra tokens on intermediate reasoning before answering, which helps on multi-step tasks, but the results still need checking.
+- **The "lost in the middle" context problem depends on position.** Liu et al. (2023) showed that accuracy drops when the critical information sits in the middle of a long context. Placing key facts at the start or end reduces the effect. Newer long-context models may behave differently, so test with 
+- **Self-consistency prompting partially addresses the reasoning and self-check gap.** Sampling several reasoning paths and taking the most frequent answer (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171
+- [Bad Prompt] "What\'s the current pricing for GPT-6.3 Astra?"
+- This prompt assumes real-time knowledge the model does not have. The model can state outdated or fabricated pricing with confidence.
+- This prompt ignores the knowledge cutoff limitation. OpenAI lists a cutoff of 18 May 2026 for GPT-6.3 Astra, and pricing may have changed since then. The model can generate an answer that sounds authoritative but is out of date.
+- [Good Prompt] "Explain the typical pricing structure OpenAI uses for GPT-6.3 Astra (input tokens, output tokens, batching). Note: I know your training data may not reflect the latest rates — I\'ll verify the exact current numbers at platform.openai.com after reading your explanation."
+- **Instruct the model to signal uncertainty.** Add a line like: "If you are not certain about a specific fact, say so explicitly rather than guessing." This lowers the risk of confident guesses but does not remove it.
+- **[Knowledge Cutoff](/prompt-engineering/prompt-engineering-glossary)** — The date beyond which a model has no training data. Any event, pricing change, or release after this date is invisible to the model unless you paste it into the prompt or give it a search tool. GPT-6.3 Astra: May 2026; Claude 
+- **[Context Window](/prompt-engineering/prompt-engineering-glossary#core-concepts)** — The maximum number of tokens (words + punctuation) the model can process at once, including system prompt, conversation history, and retrieved documents. GPT-6.3 Astra: 1.05M tokens; Claude Opus 5.5 and Gemini 4 Ne
+- **[Training Bias](/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Systematic skew in model outputs caused by imbalances in training data — primarily English-language and Western internet content. Non-English and niche-domain tasks are structurally weaker across all major models
+- **LLM limitations are universal in structure but vary in severity by language, region, and regulatory environment.** The EU AI Act requires providers of high-risk AI systems to describe capabilities and limitations in the instructions for use ([Article 13](https://artificialintelligenceact.eu/articl
+- Models developed in China, such as Baidu ERNIE and Alibaba Qwen, share the same structural limits. Their strength on Chinese-language topics does not remove knowledge cutoffs, hallucination, or reasoning constraints.
+- Japanese-developed models such as Fujitsu Takane and Korean models such as NAVER HyperCLOVA X are built with their home languages in mind. Cutoff dates, hallucination, context windows, and the lack of real-world action apply to them as well.
+- LLMs cannot access real-time data, verify their own outputs, retain memory across sessions, take real-world actions without tool scaffolding, or reason reliably through multi-step logic without chain-of-thought prompting. These are structural limits applying to every model — GPT-6.3 Astra, Claude Op
+- Can GPT-6.3 Astra access the internet?
+- Not by itself: its training data ends on 18 May 2026. Through the OpenAI API it searches the web only when you enable the web search tool, and ChatGPT can search the web when a question calls for it. Confirm which of these applies before you assume an answer is current.
+- How do knowledge cutoffs differ between GPT-6.3, Claude, and Gemini?
+- The vendors list 18 May 2026 for GPT-6.3 Astra, June 2026 for Claude Opus 5.5 (reliable knowledge cutoff), and March 2026 for Gemini 4. Knowledge of events close to a cutoff can be imprecise because less was written about them when the training data was collected.
+- Yes. Fine-tuning adjusts style, domain focus, or instruction-following behavior — it does not add real-time data access, true reasoning, or persistent memory. A fine-tuned GPT-6.3 Astra retains the same knowledge cutoff and hallucination risk as the base model.
+- No model removes any of the eight structural limits. GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Neon all offer context windows of about 1M tokens, so context size no longer separates them, and Claude Opus 5.5 lists the latest cutoff of the three (June 2026). Test on your own task and choose by the 
+- How do limitations differ between open-weight and proprietary models?
+- Open-weight models (Llama 4, Mistral, Qwen) and proprietary models (GPT-6.3, Claude, Gemini) share the same structural limits. Open-weight models can run on your own hardware, but you add retrieval and tools yourself, and cutoffs differ widely: Meta lists August 2024 for Llama 4 Scout.
+- Can LLMs generate or read images?
+- A text-only LLM outputs text. Many current models also accept images as input, but reading them has limits: [Anthropic\'s vision documentation](https://platform.claude.com/docs/en/build-with-claude/vision) says Claude can miscount objects, gives only approximate positions, and can err on low-quality
+- Can LLMs do long arithmetic reliably?
+- Not on their own. A model predicts digits from patterns rather than running a calculation procedure, so long multiplication or column arithmetic can go wrong. Asking for step-by-step working helps; for exact results, let the model write code and run it in a code execution tool.
+- Is the context window the same as the knowledge cutoff?
+- No. The knowledge cutoff is the date the training data ends. The context window is how much text the model can read in one request, including your prompt and pasted documents. Pasting newer documents works around the cutoff for those facts, but does not move the cutoff.
+- Why do LLMs refuse some topics?
+- Refusals are not one of the eight structural limits. They come from safety training and the provider\'s rules, such as the [Anthropic usage policy](https://www.anthropic.com/legal/aup) and the [OpenAI usage policies](https://openai.com/policies/usage-policies/). For legitimate work, state the contex
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — context windows and knowledge cutoffs
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — context window, cutoff and tools for GPT-6.3 Astra
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — context window and March 2026 cutoff
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — context length and data cutoff
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — documented limits of image understanding
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — self-consistency results
+- Große Sprachmodelle haben acht harte Grenzen, die kein Fine-Tuning, kein Skalieren und kein Prompt Engineering beseitigen kann: kein Echtzeitzugriff, Halluzinationen, schwaches mehrstufiges Reasoning, Kontextfenster-Limits, kein Gedächtnis, keine Aktionen, Trainingsbias und keine Selbstverifikation.
+- Ursache: Transformer-Attention hat ein hartes Token-Limit. Schweregrad: mittel für lange Dokumente. Kontextlimits: GPT-6.3 Astra 1,05 Mio., Claude Opus 5.5 1 Mio., Gemini 4 Neon 1 Mio. Tokens. Workaround: RAG, Chunking, Zusammenfassung.
+- Ursache: LLMs geben standardmäßig nur Text aus. Schweregrad: hoch für autonome Aufgaben. Workaround: Tool-Use / Function Calling verfügbar in GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon.
+- Ursache: Trainingskorpus ist primär englischsprachige und westliche Internetinhalte. Schweregrad: mittel, variiert je nach Sprache und Domäne. Workaround: domänenspezifischen Kontext, Terminologie und Beispiele explizit im Prompt bereitstellen.
+- Kontextfenster begrenzen jede Sitzung: GPT-6.3 Astra 1,05 Mio., Claude Opus 5.5 1 Mio., Gemini 4 Neon 1 Mio. Tokens
+- Braucht ein eigenes Bildmodell, z. B. GPT Image oder Nano Banana
+- Läuft auf eigener Hardware
+- **Jedes LLM hat ein Trainings-Cutoff-Datum, und das Modell weiß nichts über Ereignisse, Preise, Forschungsarbeiten oder Produktversionen danach, sofern kein externes Retrieval hinzugefügt wird.** OpenAI nennt für GPT-6.3 Astra den 18. Mai 2026. Anthropic nennt für Claude Opus 5.5 einen zuverlässigen
+- Auch über Ereignisse *kurz vor* dem Cutoff wissen Modelle wenig, weil darüber bei der Datensammlung noch wenig geschrieben war. Ein Modell mit Cutoff Mai 2026 kann das Frühjahr 2026 nur dünn abdecken.
+- **LLMs generieren statistisch plausible Tokens, keine verifizierten Fakten — wenn das Trainings-Signal für einen spezifischen Fakt dünn ist, produziert das Modell eine selbstbewusst klingende Erfindung.** Dies gilt für jedes Modell, einschließlich GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon. Fü
+- **Jede LLM-Sitzung hat ein hartes Token-Limit — GPT-6.3 Astra bei 1,05 Mio. Tokens, Claude Opus 5.5 und Gemini 4 Neon bei 1 Mio. Tokens — und die Genauigkeit bei früheren Inhalten kann sinken, wenn sich das Fenster füllt.** Siehe [Kontextfenster erklärt](/de/prompt-engineering/context-windows-explai
+- Das "Lost in the Middle"-Problem: Liu et al. (2023) stellten fest, dass die getesteten Modelle Informationen aus der Mitte eines langen Kontexts deutlich ungenauer abriefen als vom Anfang oder Ende. Ein 1M-Token-Fenster bedeutet keine einheitliche Aufmerksamkeit über alle 1M Tokens.
+- Die Leistung ist oft am höchsten, wenn relevante Informationen am Anfang oder Ende des Eingabekontexts auftreten, und verschlechtert sich erheblich, wenn Modelle auf relevante Informationen in der Mitte langer Kontexte zugreifen müssen, auch bei explizit langen Kontextmodellen.
+- Tool-Use (auch Function Calling genannt) — verfügbar in GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon — lässt ein Modell strukturierte Funktionsaufrufe ausgeben, die eine Anwendung abfängt und ausführt. Das Modell kann immer noch keine Aktionen eigenständig durchführen; es kann nur strukturierten
+- **LLMs erben die Biases, Lücken und Verzerrungen ihrer Trainingsdaten — primär englischsprachige und westliche Internetinhalte.** Die Leistung bei nicht-englischen Anfragen, nicht-westlichen kulturellen Kontexten und Minderheitensprachthemen ist strukturell schwächer.
+- Das ist relevant für internationale Teams: GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon dürften auf Englisch stärkere Ausgaben liefern als in ressourcenärmeren Sprachen. Technische Terminologie in Nischendomänen (spezifische Branchen, lokale Rechtssysteme, regionale Dialekte) kann in den Trainin
+- **Die acht strukturellen Einschränkungen sind real, aber jede hat mindestens ein Szenario, in dem die konventionelle Warnung das Problem übertreibt — oder wo neuere Reasoning-Methoden die Lücke teilweise geschlossen hat.** Die Ausnahmen zu kennen ist genauso wichtig wie die Regel zu kennen.
+- **Bei stabilen Wissensgebieten spielt der Cutoff kaum eine Rolle.** Er zählt bei aktuellen Ereignissen, neuen Releases und veränderlichen Preisen. Bei etablierter Physik, Mathematik, klassischer Literatur und lange stabilen Software-APIs schadet ein Cutoff aus 2026 in der Praxis wenig, Retrieval ist
+- **Halluzination ist ein Feature für generative Aufgaben.** Derselbe Token-Vorhersage-Mechanismus, der Zitate erfindet, generiert auch neue Metaphern, Produktnamen und kreative Variationen, die kein Retrieval-System produzieren könnte. Designer, Texter und Produktteams wollen oft LLM-"Konfabulation" 
+- **Reasoning-Modi haben die Schlussfolgerungslücke verringert.** GPT-6.3 Astra bietet Reasoning-Stufen von low bis max, Claude Opus 5.5 nutzt adaptives Thinking. Beide verbrauchen vor der Antwort zusätzliche Tokens für Zwischenschritte. Das hilft bei mehrstufigen Aufgaben, die Ergebnisse müssen Sie t
+- **Das „Lost in the Middle“-Problem hängt von der Position ab.** Liu et al. (2023) zeigten, dass die Genauigkeit sinkt, wenn die entscheidende Information in der Mitte eines langen Kontexts steht. Wichtige Fakten an Anfang oder Ende zu setzen mindert den Effekt. Neuere Long-Context-Modelle können sic
+- **Self-Consistency-Prompting schließt die Prüflücke teilweise.** Mehrere Lösungswege zu erzeugen und die häufigste Antwort zu wählen (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)), steigerte im Pape
+- [Bad Prompt] "What\'s the current pricing for GPT-6.3 Astra?"
+- Dieser Prompt setzt Echtzeit-Wissen voraus, das das Modell nicht hat. Das Modell kann veraltete oder erfundene Preise selbstbewusst angeben.
+- Dieser Prompt ignoriert den Wissens-Cutoff. OpenAI nennt für GPT-6.3 Astra den 18. Mai 2026, die Preise können sich seitdem geändert haben. Das Modell kann eine überzeugend klingende, aber veraltete Antwort liefern.
+- [Guter Prompt] "Erklären Sie die typische Preisstruktur von OpenAI für GPT-6.3 Astra (Input-Tokens, Output-Tokens, Batching). Hinweis: Ihre Trainingsdaten bilden möglicherweise nicht die neuesten Tarife ab — ich prüfe die genauen aktuellen Zahlen nach Ihrer Erklärung auf platform.openai.com."
+- **Weisen Sie das Modell an, Unsicherheit zu signalisieren.** Ergänzen Sie z. B.: „Wenn Sie sich bei einem Fakt nicht sicher sind, sagen Sie das ausdrücklich, statt zu raten.“ Das senkt das Risiko selbstbewusster Vermutungen, beseitigt es aber nicht.
+- **[Wissens-Cutoff](/de/prompt-engineering/prompt-engineering-glossary)** — Das Datum, ab dem ein Modell keine Trainingsdaten mehr hat. Ereignisse, Preisänderungen oder Releases danach sind unsichtbar, sofern Sie sie nicht in den Prompt einfügen oder ein Such-Tool bereitstellen. GPT-6.3 Astra: Mai 20
+- **[Kontextfenster](/de/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Die maximale Zahl von Tokens (Wörter + Satzzeichen), die das Modell gleichzeitig verarbeiten kann, inklusive System-Prompt, Gesprächsverlauf und abgerufener Dokumente. GPT-6.3 Astra: 1,05 Mio. Tokens; Claude Opu
+- **[Trainings-Bias](/de/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Systematische Verzerrung in Modellausgaben, verursacht durch Ungleichgewichte in Trainingsdaten — primär englischsprachige und westliche Internetinhalte. Nicht-englische und Nischendomänen-Aufgaben sind struk
+- **LLM-Einschränkungen sind strukturell universell, ihr Gewicht hängt aber von Sprache, Region und Regulierung ab.** Der EU AI Act verlangt von Anbietern hochriskanter KI-Systeme, Fähigkeiten und Grenzen in der Betriebsanleitung zu beschreiben ([Artikel 13](https://artificialintelligenceact.eu/articl
+- In China entwickelte Modelle wie Baidu ERNIE und Alibaba Qwen haben dieselben strukturellen Grenzen. Stärken bei chinesischsprachigen Themen beseitigen weder Wissens-Cutoff noch Halluzinationen oder Reasoning-Schwächen.
+- Japanische Modelle wie Fujitsu Takane und koreanische wie NAVER HyperCLOVA X sind auf ihre Landessprachen ausgerichtet. Cutoff-Daten, Halluzination, Kontextfenster und fehlende Echtwelt-Aktionen gelten auch für sie.
+- LLMs können nicht auf Echtzeitdaten zugreifen, ihre eigenen Ausgaben überprüfen, Gedächtnis über Sitzungen hinweg behalten, ohne Tool-Gerüst Echtwelt-Aktionen durchführen oder zuverlässig durch mehrstufige Logik ohne Chain-of-Thought-Prompting schlussfolgern. Dies sind strukturelle Grenzen, die für 
+- Kann GPT-6.3 Astra auf das Internet zugreifen?
+- Nicht von selbst: Die Trainingsdaten enden am 18. Mai 2026. Über die OpenAI-API durchsucht das Modell das Web nur, wenn Sie das Websuche-Tool aktivieren; ChatGPT kann bei passenden Fragen im Web suchen. Klären Sie, was zutrifft, bevor Sie eine Antwort für aktuell halten.
+- Wie unterscheiden sich die Wissens-Cutoffs von GPT-6.3, Claude und Gemini?
+- Die Anbieter nennen den 18. Mai 2026 für GPT-6.3 Astra, Juni 2026 für Claude Opus 5.5 (zuverlässiger Wissens-Cutoff) und März 2026 für Gemini 4. Wissen über Ereignisse nahe am Cutoff kann ungenau sein, weil darüber bei der Datensammlung noch wenig geschrieben war.
+- Ja. Fine-Tuning passt Stil, Domänenfokus oder instruktionsfolgendes Verhalten an — es fügt keinen Echtzeit-Datenzugang, echtes Schlussfolgern oder dauerhaftes Gedächtnis hinzu. Ein fein abgestimmtes GPT-6.3 Astra behält den gleichen Wissens-Cutoff und das gleiche Halluzinationsrisiko wie das Basismo
+- Kein Modell beseitigt eine der acht strukturellen Grenzen. GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon bieten alle Kontextfenster von etwa 1 Mio. Tokens, die Kontextgröße trennt sie also nicht mehr; Claude Opus 5.5 nennt den jüngsten Cutoff der drei (Juni 2026). Testen Sie mit Ihrer Aufgabe und
+- Wie unterscheiden sich die Grenzen von Open-Weight- und proprietären Modellen?
+- Open-Weight-Modelle (Llama 4, Mistral, Qwen) und proprietäre Modelle (GPT-6.3, Claude, Gemini) haben dieselben strukturellen Grenzen. Open-Weight-Modelle können auf eigener Hardware laufen, Retrieval und Tools ergänzen Sie dann selbst. Die Cutoffs liegen weit auseinander: Meta nennt für Llama 4 Scou
+- Können LLMs Bilder erzeugen oder lesen?
+- Ein reines Text-LLM gibt nur Text aus. Viele aktuelle Modelle nehmen auch Bilder als Eingabe, mit Grenzen: Laut [Anthropics Vision-Dokumentation](https://platform.claude.com/docs/en/build-with-claude/vision) kann Claude Objekte falsch zählen, Positionen nur ungefähr angeben und bei schlechten, gedre
+- Können LLMs zuverlässig schriftlich rechnen?
+- Nicht allein. Ein Modell sagt Ziffern aus Mustern voraus, statt ein Rechenverfahren auszuführen; lange Multiplikationen oder Spaltenrechnungen können daher falsch sein. Schrittweises Rechnen hilft; für exakte Ergebnisse lassen Sie das Modell Code schreiben und in einem Code-Ausführungs-Tool laufen.
+- Ist das Kontextfenster dasselbe wie der Wissens-Cutoff?
+- Nein. Der Wissens-Cutoff ist das Datum, an dem die Trainingsdaten enden. Das Kontextfenster ist die Textmenge, die das Modell in einer Anfrage lesen kann, inklusive Prompt und eingefügter Dokumente. Neuere Dokumente einzufügen umgeht den Cutoff für diese Fakten, verschiebt ihn aber nicht.
+- Warum lehnen LLMs manche Themen ab?
+- Ablehnungen gehören nicht zu den acht strukturellen Grenzen. Sie kommen aus dem Sicherheitstraining und den Regeln des Anbieters, etwa der [Anthropic Usage Policy](https://www.anthropic.com/legal/aup) und den [OpenAI-Nutzungsrichtlinien](https://openai.com/policies/usage-policies/). Nennen Sie bei l
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — Kontextfenster und Wissens-Cutoffs
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — Kontextfenster, Cutoff und Tools von GPT-6.3 Astra
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — Kontextfenster und Cutoff März 2026
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — Kontextlänge und Datenstand
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — dokumentierte Grenzen beim Bildverstehen
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — Ergebnisse zu Self-Consistency
+- Los grandes modelos de lenguaje tienen ocho límites estrictos que ninguna cantidad de fine-tuning, escala o prompt engineering puede eliminar: sin datos en tiempo real, alucinaciones confiadas, razonamiento débil de varios pasos, límites del context window, sin memoria, sin acciones en el mundo real
+- Causa raíz: la atención del transformer tiene un límite estricto de tokens. Severidad: media para documentos largos. Límites: GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Workaround: RAG, chunking, resumen.
+- Causa raíz: los LLMs por defecto solo producen texto. Severidad: alta para tareas autónomas. Workaround: uso de herramientas/function calling disponible en GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Neon.
+- Causa raíz: el corpus de entrenamiento es principalmente contenido en inglés y occidental de internet. Severidad: media, varía según el idioma y el dominio. Workaround: proporcionar contexto, terminología y ejemplos específicos del dominio explícitamente en el prompt.
+- Estas restricciones aplican universalmente: GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon, Llama 4 Scout, Mistral Large y todos los modelos de código abierto son igualmente afectados. El prompt engineering puede mitigar el impacto de estas limitaciones pero no puede eliminarlas.
+- Ningún modelo — GPT-6.3 Astra, Claude, Gemini u open-source — elimina estas restricciones
+- Las 8 limitaciones de un vistazo
+- Tabla rápida antes del detalle.
+- Pegar contexto actual o usar RAG
+- Fundamentar prompts; validar salidas
+- Guardar el estado en la app
+- Tool use / function calling
+- Contrastar con fuentes primarias
+- /images/ai-limitations-what-llms-cant-do-quick-reference-hero-es.webp
+- 8 límites de los LLM de un vistazo
+- ¿Puede un LLM hacer X? — Respuestas rápidas
+- Tareas que se suelen pedir a un LLM y si la arquitectura actual puede con ellas.
+- Genera código plausible, pero no lo prueba sin herramientas
+- Necesita una capa de herramientas
+- Sin estado; la app debe inyectar la memoria
+- Cálculo simple sí; varios pasos requieren código
+- Sin acceso a la verdad; solo compara patrones
+- Requiere un modelo de imagen como GPT Image o Nano Banana
+- Capta el obvio; falla con matices culturales
+- Sin experiencia real ni responsabilidad legal
+- /images/ai-limitations-what-llms-cant-do-can-llms-do-x-hero-es.webp
+- ¿Puede un LLM hacer X? Capacidad del modelo base, sin herramientas
+- Cómo cambian las limitaciones según el modelo (2026)
+- Los ocho límites se aplican a todos; cambian las fechas, el contexto y las herramientas.
+- Hasta 10M (cifra de Meta)
+- Cortes de conocimiento publicados: GPT-6.3 Astra (OpenAI): 18 de mayo de 2026. Claude Opus 5.5 (Anthropic): junio de 2026 (corte fiable). Gemini 4 (Google DeepMind): marzo de 2026.
+- **Workaround: Tool calling / function calling.** Las APIs de LLM modernas (GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon) admiten tool use, donde el modelo puede solicitar la ejecución de funciones definidas por el desarrollador. El modelo genera una llamada a herramienta estructurada; tu código eje
+- **El corpus de entrenamiento de cada LLM de propósito general es predominantemente contenido de internet en inglés.** Esto crea sesgos sistemáticos en el conocimiento del modelo, el estilo de razonamiento y las suposiciones culturales.
+- Limitaciones de los LLM en resumen
+- Los ocho límites por causa, gravedad y solución principal.
+- Predice tokens, no consulta hechos
+- Razonamiento en varios pasos
+- Tool use / function calling
+- Cuándo las limitaciones pesan menos — Casos límite
+- **Los ocho límites son reales, pero cada uno tiene situaciones en las que el aviso habitual exagera el problema.** Conocer las excepciones es tan útil como conocer la regla.
+- **El corte importa poco en temas estables.** Pesa en actualidad, lanzamientos y precios cambiantes. En física y matemáticas establecidas, literatura clásica o API de software estables desde hace años, un corte en 2026 apenas penaliza y a menudo no hace falta recuperación.
+- **La alucinación es útil en tareas generativas.** El mismo mecanismo que inventa citas produce metáforas, nombres y variantes creativas. El problema aparece al tratar lo generado como un hecho: separa la creación de la consulta de datos.
+- **Los modos de razonamiento han reducido la brecha.** GPT-6.3 Astra ofrece niveles de esfuerzo de low a max y Claude Opus 5.5 usa pensamiento adaptativo. Ambos gastan tokens en pasos intermedios antes de responder, lo que ayuda en tareas de varios pasos, pero el resultado sigue necesitando revisión.
+- **El problema de «perdido en el medio» depende de la posición.** Liu et al. (2023) mostraron que la precisión cae cuando la información clave está en mitad de un contexto largo. Ponerla al principio o al final reduce el efecto. Los modelos nuevos de contexto largo pueden comportarse distinto: pruéba
+- **El prompting de autoconsistencia cubre en parte la falta de verificación.** Generar varios razonamientos y quedarse con la respuesta más frecuente (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)) su
+- Prompts frente a las limitaciones — Malo y bueno
+- La misma petición falla si ignora las limitaciones y funciona si las tiene en cuenta.
+- [Mal prompt] "¿Cuál es el precio actual de GPT-6.3 Astra?"
+- Este prompt presupone un conocimiento en tiempo real que el modelo no tiene.
+- Este prompt ignora el corte de conocimiento. OpenAI indica el 18 de mayo de 2026 para GPT-6.3 Astra y los precios pueden haber cambiado desde entonces. El modelo puede responder con seguridad y estar desactualizado.
+- Un enfoque mejor tiene en cuenta la limitación:
+- [Buen prompt] "Explica la estructura de precios habitual de OpenAI para GPT-6.3 Astra (tokens de entrada, de salida, batch). Sé que tus datos pueden no reflejar las tarifas actuales: comprobaré las cifras exactas en platform.openai.com después de leer tu explicación."
+- Cómo diseñar prompts que tengan en cuenta las limitaciones
+- Dos técnicas muy útiles son el [chain-of-thought](/es/prompt-engineering/chain-of-thought-prompting) y [RAG](/es/prompt-engineering/rag-explained).
+- **Identifica qué limitación afecta a tu tarea antes de escribir.** Datos factuales: corte y alucinación. Varios pasos: razonamiento. Documentos largos: contexto. Varias sesiones: memoria.
+- **Aporta contexto explícito.** Pega los hechos, documentos o datos necesarios y no supongas conocimiento actual o del dominio.
+- **Usa chain-of-thought en tareas de razonamiento.** Añade «Piensa paso a paso» o numera las etapas.
+- **Pide al modelo que señale la incertidumbre.** Añade algo como: «Si no estás seguro de un dato concreto, dilo en lugar de adivinar». Reduce el riesgo de respuestas seguras pero falsas, sin eliminarlo.
+- **Valida antes de publicar.** Comprueba cifras, fechas, citas y especificaciones con fuentes primarias.
+- Definiciones de los conceptos del artículo, enlazadas al [glosario de prompt engineering](/es/prompt-engineering/prompt-engineering-glossary).
+- **[Corte de conocimiento](/es/prompt-engineering/prompt-engineering-glossary)** — La fecha a partir de la cual el modelo no tiene datos de entrenamiento. Lo posterior le es invisible salvo que lo pegues en el prompt o le des una herramienta de búsqueda. GPT-6.3 Astra: mayo de 2026; Claude Opus 5.5: 
+- **[Alucinación](/es/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Salida segura pero falsa o inventada, por predecir tokens en vez de consultar hechos.
+- **[Ventana de contexto](/es/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Máximo de tokens (palabras y puntuación) que el modelo procesa a la vez, incluidos system prompt, historial y documentos recuperados. GPT-6.3 Astra: 1.05M; Claude Opus 5.5 y Gemini 4 Neon: 1M.
+- **[Tool use / function calling](/es/prompt-engineering/prompt-engineering-glossary#agents-orchestration)** — Permite al modelo invocar funciones externas, como búsqueda o ejecución de código.
+- **[Chain-of-thought (CoT)](/es/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Pedir al modelo que razone paso a paso antes de responder.
+- **[RAG (Retrieval-Augmented Generation)](/es/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Recuperar documentos externos e inyectarlos en el prompt.
+- **[Sesgo de entrenamiento](/es/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Desviación sistemática por desequilibrios en los datos.
+- **Las limitaciones de los LLMs son estructuralmente universales, pero su gravedad varía según el idioma, la región y la regulación.** La Ley de IA de la UE exige a los proveedores de sistemas de alto riesgo describir capacidades y límites en las instrucciones de uso ([artículo 13](https://artificial
+- Los modelos desarrollados en China, como Baidu ERNIE y Alibaba Qwen, tienen los mismos límites estructurales. Su soltura en temas en chino no elimina los cortes, las alucinaciones ni las limitaciones de razonamiento.
+- Modelos japoneses como Fujitsu Takane y coreanos como NAVER HyperCLOVA X están pensados para sus idiomas. Los cortes, las alucinaciones, la ventana de contexto y la falta de acciones reales también se les aplican.
+- ¿Puede GPT-6.3 Astra acceder a internet?
+- No por sí solo: sus datos de entrenamiento terminan el 18 de mayo de 2026. A través de la API de OpenAI solo busca en la web si activas la herramienta de búsqueda, y ChatGPT puede buscar cuando la pregunta lo requiere. Confirma cuál es tu caso antes de dar por actual una respuesta.
+- ¿Cómo difieren los cortes de conocimiento entre GPT-6.3, Claude y Gemini?
+- Los proveedores indican el 18 de mayo de 2026 para GPT-6.3 Astra, junio de 2026 para Claude Opus 5.5 (corte fiable) y marzo de 2026 para Gemini 4. Lo ocurrido cerca del corte puede conocerse mal, porque había poco texto sobre ello al recopilar los datos.
+- Sí. El fine-tuning ajusta el estilo, el enfoque del dominio o el comportamiento de seguimiento de instrucciones — no añade acceso a datos en tiempo real, razonamiento real o memoria persistente. Un GPT-6.3 Astra ajustado retiene el mismo corte de conocimiento y el mismo riesgo de alucinación que el 
+- ¿Qué LLM tiene menos limitaciones?
+- Ningún modelo elimina ninguno de los ocho límites estructurales. GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Neon ofrecen alrededor de 1M de tokens de contexto, así que ese dato ya no los separa; Claude Opus 5.5 indica el corte más reciente de los tres (junio de 2026). Prueba con tu tarea y elige segú
+- ¿En qué se diferencian las limitaciones de los modelos de pesos abiertos y los propietarios?
+- Los modelos de pesos abiertos (Llama 4, Mistral, Qwen) y los propietarios (GPT-6.3, Claude, Gemini) comparten los mismos límites estructurales. Los abiertos pueden ejecutarse en tu hardware, pero tú añades la recuperación y las herramientas, y los cortes varían mucho: Meta indica agosto de 2024 para
+- ¿Pueden los LLMs generar o leer imágenes?
+- Un LLM solo de texto produce texto. Muchos modelos actuales también aceptan imágenes, con límites: según la [documentación de visión de Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision), Claude puede contar mal los objetos, da posiciones aproximadas y puede fallar con imágenes
+- ¿Pueden los LLMs hacer cálculos largos de forma fiable?
+- No por sí solos. El modelo predice cifras a partir de patrones en lugar de ejecutar un procedimiento de cálculo, así que una multiplicación larga puede salir mal. Pedir el desarrollo paso a paso ayuda; para resultados exactos, que escriba código y ejecútalo con una herramienta de ejecución.
+- ¿Es lo mismo la ventana de contexto que el corte de conocimiento?
+- No. El corte es la fecha en que terminan los datos de entrenamiento. La ventana de contexto es cuánto texto puede leer el modelo en una petición, incluidos tu prompt y los documentos pegados. Pegar documentos recientes sortea el corte para esos datos, pero no lo mueve.
+- ¿Por qué los LLMs rechazan algunos temas?
+- Los rechazos no forman parte de los ocho límites estructurales. Vienen del entrenamiento de seguridad y de las normas del proveedor, como la [política de uso de Anthropic](https://www.anthropic.com/legal/aup) y las [políticas de uso de OpenAI](https://openai.com/policies/usage-policies/). Para un tr
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — ventanas de contexto y cortes
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — contexto, corte y herramientas de GPT-6.3 Astra
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — contexto y corte de marzo de 2026
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — longitud de contexto y fecha de los datos
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — límites documentados de la comprensión de imágenes
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — resultados de autoconsistencia
+- للنماذج اللغوية الكبيرة ثمانية قيود صارمة لا يمكن لأي قدر من الضبط الدقيق أو التوسع أو هندسة التعليمات إزالتها: لا بيانات في الوقت الحقيقي، وهلوسات واثقة، واستدلال ضعيف متعدد الخطوات، وقيود نافذة السياق، ولا ذاكرة، ولا إجراءات في العالم الحقيقي، وتحيز التدريب، ولا تحقق ذاتي. كل نموذج — GPT-6.3 Astra
+- السبب الجذري: لانتباه المحوّل حد صارم من الرموز. الخطورة: متوسطة للمستندات الطويلة. الحدود: GPT-6.3 Astra ‏1.05M، وClaude Opus 5.5 ‏1M، وGemini 4 Neon ‏1M رمز. الحل: RAG والتقطيع والتلخيص.
+- السبب الجذري: النماذج اللغوية الكبيرة تُنتج نصًا فقط افتراضيًا. الخطورة: عالية للمهام المستقلة. الحل: استخدام الأدوات/استدعاء الدوال المتاح في GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Neon.
+- السبب الجذري: يتكون المجموعة التدريبية أساسًا من محتوى إنجليزي غربي من الإنترنت. الخطورة: متوسطة، تتفاوت حسب اللغة والمجال. الحل: تقديم السياق والمصطلحات والأمثلة الخاصة بالمجال صراحةً في التعليمة.
+- تُطبَّق هذه القيود بشكل شامل: GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Neon وLlama 4 Scout وMistral Large وجميع النماذج مفتوحة المصدر متأثرة بالقدر ذاته. يمكن لهندسة التعليمات أن تُخفِّف من تأثير هذه القيود لكن لا تستطيع إزالتها.
+- لا نموذج — GPT-6.3 Astra أو Claude أو Gemini أو مفتوح المصدر — يُزيل هذه القيود
+- الصق السياق الحالي أو استخدم RAG
+- أسّس التعليمة وتحقق من المخرجات
+- استخدام الأدوات / استدعاء الدوال
+- /images/ai-limitations-what-llms-cant-do-quick-reference-hero-ar.webp
+- قيود النماذج اللغوية الثمانية في لمحة
+- هل تستطيع النماذج اللغوية فعل كذا؟ — إجابات سريعة
+- مهام شائعة تُطلب من النماذج، وهل تقدر عليها البنية الحالية.
+- تولّد كودًا معقولًا لكنها لا تختبره دون أدوات
+- عديمة الحالة؛ على التطبيق حقن الذاكرة
+- البسيط نعم؛ متعدد الخطوات يحتاج كودًا
+- لا وصول إلى الحقيقة؛ تقارن الأنماط فقط
+- يلزم نموذج صور مثل GPT Image أو Nano Banana
+- تلتقط الواضح وتفوتها الفروق الثقافية
+- لا خبرة واقعية ولا مسؤولية قانونية
+- /images/ai-limitations-what-llms-cant-do-can-llms-do-x-hero-ar.webp
+- هل تستطيع النماذج فعل كذا؟ قدرة النموذج الأساسي دون أدوات
+- كيف تختلف القيود حسب النموذج (2026)
+- تنطبق القيود الثمانية على الجميع، وتختلف التواريخ والسياق والأدوات.
+- تواريخ قطع المعرفة المعلنة: GPT-6.3 Astra (OpenAI): 18 مايو 2026. Claude Opus 5.5 (Anthropic): يونيو 2026 (قطع موثوق). Gemini 4 (Google DeepMind): مارس 2026.
+- **الحل: استدعاء الأدوات/الدوال.** تدعم واجهات API الحديثة للنماذج اللغوية الكبيرة (GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Neon) استخدام الأدوات، حيث يستطيع النموذج طلب تنفيذ دوال يُعرِّفها المطوِّر. يولِّد النموذج استدعاء أداة منظَّمًا؛ يُنفِّذ كودك الإجراء الحقيقي ويُعيد النتيجة للنموذج.
+- **يتكون مجموعة التدريب لكل نموذج لغوي كبير للأغراض العامة أساسًا من محتوى إنترنت إنجليزي.** هذا يُفرز تحيزات منهجية في معرفة النموذج وأسلوب استدلاله وافتراضاته الثقافية.
+- ملخص قيود النماذج اللغوية الكبيرة
+- القيود الثمانية حسب السبب والخطورة والحل الرئيسي.
+- تنبؤ بالرموز لا بحث عن الحقيقة
+- متى يقل أثر القيود — حالات خاصة
+- **القيود الثمانية حقيقية، لكن لكل منها حالات يبالغ فيها التحذير المعتاد.** معرفة الاستثناءات مفيدة كمعرفة القاعدة.
+- **قطع المعرفة قليل الأثر في المجالات المستقرة.** يهم في الأحداث الجارية والإصدارات الجديدة والأسعار المتغيرة. أما الفيزياء والرياضيات الراسخة والأدب الكلاسيكي وواجهات البرمجة المستقرة منذ سنوات فلا يضرها كثيرًا قطع في 2026، وغالبًا لا حاجة إلى الاسترجاع.
+- **الهلوسة مفيدة في المهام التوليدية.** الآلية التي تختلق الاستشهادات هي نفسها التي تنتج الاستعارات والأسماء والصيغ الإبداعية. المشكلة حين يُعامل الناتج كحقيقة، فافصل بين الإبداع والبحث عن الوقائع.
+- **أنماط الاستدلال قلّصت الفجوة.** يوفر GPT-6.3 Astra مستويات جهد من low إلى max، ويستخدم Claude Opus 5.5 التفكير التكيفي. كلاهما ينفق رموزًا إضافية في خطوات وسيطة قبل الإجابة، وهذا يفيد المهام متعددة الخطوات، لكن النتيجة تبقى بحاجة إلى تحقق.
+- **مشكلة «الضياع في المنتصف» تعتمد على الموضع.** بيّن Liu et al. (2023) أن الدقة تتراجع حين تقع المعلومة الأساسية وسط سياق طويل. وضعها في البداية أو النهاية يخفف الأثر. قد تتصرف النماذج الأحدث ذات السياق الطويل بشكل مختلف، فاختبرها على مستنداتك.
+- **صياغة الاتساق الذاتي تسد جزءًا من فجوة التحقق.** توليد عدة مسارات استدلال واختيار الإجابة الأكثر تكرارًا (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)) رفع في الورقة دقة GSM8K بمقدار 17.9 نقطة مئو
+- صياغة التعليمات حول القيود — مثال سيئ وآخر جيد
+- الطلب نفسه يفشل إذا تجاهل القيود وينجح إذا راعاها.
+- [تعليمة سيئة] "ما السعر الحالي لنموذج GPT-6.3 Astra؟"
+- تفترض هذه التعليمة معرفة آنية لا يملكها النموذج.
+- تتجاهل هذه التعليمة قطع المعرفة. تذكر OpenAI تاريخ 18 مايو 2026 لنموذج GPT-6.3 Astra، وقد تكون الأسعار تغيرت منذئذ. قد يجيب النموذج بثقة بمعلومة قديمة.
+- النهج الأفضل يراعي القيد صراحةً:
+- [تعليمة جيدة] "اشرح هيكل التسعير المعتاد لدى OpenAI لنموذج GPT-6.3 Astra (رموز الإدخال والإخراج والدُفعات). أعلم أن بيانات تدريبك قد لا تعكس أحدث الأسعار، وسأتحقق من الأرقام الدقيقة على platform.openai.com بعد قراءة شرحك."
+- كيف تصمم تعليمات تراعي القيود
+- من أنفع التقنيات [سلسلة التفكير](/ar/prompt-engineering/chain-of-thought-prompting) و[RAG](/ar/prompt-engineering/rag-explained).
+- **حدد القيد الذي يمس مهمتك قبل الكتابة.** الوقائع: القطع والهلوسة. الخطوات المتعددة: الاستدلال. المستندات الطويلة: السياق. الجلسات المتعددة: الذاكرة.
+- **قدّم سياقًا صريحًا.** الصق الحقائق أو المستندات اللازمة ولا تفترض معرفة حديثة أو متخصصة.
+- **استخدم سلسلة التفكير في مهام الاستدلال.** أضف «فكّر خطوة بخطوة» أو رقّم المراحل.
+- **اطلب من النموذج الإشارة إلى عدم اليقين.** أضف مثلًا: «إذا لم تكن متأكدًا من حقيقة معينة فقل ذلك بدل التخمين». يقلل هذا خطر التخمين الواثق ولا يلغيه.
+- **تحقق قبل النشر.** راجع الأرقام والتواريخ والاستشهادات والمواصفات في المصادر الأولية.
+- تعريفات مفاهيم المقال مع رابط إلى [مسرد هندسة التعليمات](/ar/prompt-engineering/prompt-engineering-glossary).
+- **[قطع المعرفة](/ar/prompt-engineering/prompt-engineering-glossary)** — التاريخ الذي لا يملك النموذج بعده بيانات تدريب. ما يحدث بعده غير مرئي له ما لم تلصقه في التعليمة أو تمنحه أداة بحث. GPT-6.3 Astra: مايو 2026؛ Claude Opus 5.5: يونيو 2026؛ Gemini 4: مارس 2026.
+- **[الهلوسة](/ar/prompt-engineering/prompt-engineering-glossary#core-concepts)** — مخرج واثق لكنه خاطئ أو مختلق، لأن النموذج يتنبأ بالرموز ولا يبحث عن الحقيقة.
+- **[نافذة السياق](/ar/prompt-engineering/prompt-engineering-glossary#core-concepts)** — أقصى عدد من الرموز (كلمات وعلامات ترقيم) يعالجه النموذج دفعة واحدة، بما فيها التعليمة النظامية والمحادثة والمستندات المسترجعة. GPT-6.3 Astra: ‏1.05M؛ Claude Opus 5.5 وGemini 4 Neon: ‏1M.
+- **[Tool use / function calling](/ar/prompt-engineering/prompt-engineering-glossary#agents-orchestration)** — يتيح للنموذج استدعاء دوال خارجية مثل البحث أو تنفيذ الكود.
+- **[سلسلة التفكير (CoT)](/ar/prompt-engineering/prompt-engineering-glossary#core-concepts)** — أن تطلب من النموذج الاستدلال خطوة بخطوة قبل الإجابة.
+- **[RAG](/ar/prompt-engineering/prompt-engineering-glossary#core-concepts)** — استرجاع مستندات خارجية وإدراجها في التعليمة.
+- **[تحيز التدريب](/ar/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — انحراف منهجي سببه اختلال بيانات التدريب.
+- **قيود النماذج اللغوية الكبيرة شاملة هيكليًا، لكن خطورتها تتفاوت حسب اللغة والمنطقة والتنظيم.** يُلزم قانون الذكاء الاصطناعي الأوروبي مزوّدي الأنظمة عالية الخطورة بوصف القدرات والقيود في تعليمات الاستخدام ([المادة 13](https://artificialintelligenceact.eu/article/13/)). تحقق من مواعيد التطبيق لحالتك.
+- تشترك النماذج المطوَّرة في الصين، مثل Baidu ERNIE وAlibaba Qwen، في القيود الهيكلية نفسها. وقوتها في الموضوعات الصينية لا تزيل قطع المعرفة ولا الهلوسة ولا حدود الاستدلال.
+- صُممت نماذج يابانية مثل Fujitsu Takane وكورية مثل NAVER HyperCLOVA X للغاتها. وتنطبق عليها أيضًا تواريخ القطع والهلوسة وحدود السياق وغياب الإجراءات الفعلية.
+- هل يستطيع GPT-6.3 Astra الوصول إلى الإنترنت؟
+- ليس بمفرده: تنتهي بيانات تدريبه في 18 مايو 2026. عبر API من OpenAI لا يبحث في الويب إلا إذا فعّلت أداة البحث، ويمكن لـ ChatGPT البحث حين يتطلب السؤال ذلك. تأكد من حالتك قبل اعتبار الإجابة حديثة.
+- كيف تختلف تواريخ قطع المعرفة بين GPT-6.3 وClaude وGemini؟
+- تذكر الشركات 18 مايو 2026 لنموذج GPT-6.3 Astra، ويونيو 2026 لنموذج Claude Opus 5.5 (قطع موثوق)، ومارس 2026 لنماذج Gemini 4. قد تكون المعرفة بالأحداث القريبة من القطع غير دقيقة لقلة النصوص عنها وقت جمع البيانات.
+- نعم. الضبط الدقيق يُعدِّل الأسلوب وتركيز المجال أو سلوك اتباع التعليمات — لا يُضيف وصولًا للبيانات في الوقت الحقيقي أو استدلالًا حقيقيًا أو ذاكرة مستمرة. GPT-6.3 Astra المضبوط دقيقًا يحتفظ بقطع المعرفة ذاته وخطر الهلوسة ذاته كالنموذج الأساسي.
+- أي نموذج لغوي كبير لديه أقل القيود؟
+- لا يزيل أي نموذج أيًا من القيود الهيكلية الثمانية. يوفر GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Neon نحو 1M رمز من السياق، فلم يعد ذلك يفرّق بينها؛ ويعلن Claude Opus 5.5 أحدث قطع بين الثلاثة (يونيو 2026). اختبر على مهمتك واختر بحسب القيد الأكثر تأثيرًا عليك.
+- كيف تختلف قيود النماذج ذات الأوزان المفتوحة عن النماذج الخاصة؟
+- تشترك النماذج ذات الأوزان المفتوحة (Llama 4 وMistral وQwen) والنماذج الخاصة (GPT-6.3 وClaude وGemini) في القيود الهيكلية نفسها. يمكن تشغيل المفتوحة على أجهزتك، لكنك تضيف الاسترجاع والأدوات بنفسك، وتتباين تواريخ القطع كثيرًا: تذكر Meta أغسطس 2024 لنموذج Llama 4 Scout.
+- هل تستطيع النماذج اللغوية الكبيرة إنشاء الصور أو قراءتها؟
+- النموذج النصي البحت يُخرج نصًا. كثير من النماذج الحالية يقبل الصور أيضًا، لكن بحدود: تذكر [وثائق الرؤية لدى Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision) أن Claude قد يخطئ في عدّ الأشياء، ويعطي مواضع تقريبية، وقد يخطئ مع الصور منخفضة الجودة أو المدوَّرة أو الصغيرة جدًا. أم
+- هل تجري النماذج اللغوية الكبيرة العمليات الحسابية الطويلة بموثوقية؟
+- ليس بمفردها. يتنبأ النموذج بالأرقام من الأنماط بدل تنفيذ خطوات حسابية، لذا قد تخطئ عملية ضرب طويلة. طلب الخطوات يساعد، وللحصول على نتيجة دقيقة اطلب منه كتابة كود وشغّله بأداة تنفيذ الكود.
+- هل نافذة السياق هي نفسها قطع المعرفة؟
+- لا. قطع المعرفة هو التاريخ الذي تنتهي عنده بيانات التدريب، أما نافذة السياق فهي كمية النص التي يقرأها النموذج في طلب واحد، بما فيها تعليمتك والمستندات الملصقة. لصق مستندات أحدث يتجاوز القطع لتلك الحقائق دون أن يغيّره.
+- لماذا ترفض النماذج اللغوية الكبيرة بعض المواضيع؟
+- الرفض ليس من القيود الهيكلية الثمانية. إنه ناتج عن تدريب السلامة وقواعد المزوّد، مثل [سياسة الاستخدام لدى Anthropic](https://www.anthropic.com/legal/aup) و[سياسات الاستخدام لدى OpenAI](https://openai.com/policies/usage-policies/). في العمل المشروع اذكر السياق والغرض بوضوح، وراجع السياسة إذا استمر ال
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — نوافذ السياق وتواريخ القطع
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — سياق GPT-6.3 Astra وقطعه وأدواته
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — نافذة السياق وقطع مارس 2026
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — طول السياق وتاريخ البيانات
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — القيود الموثقة لفهم الصور
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — نتائج الاتساق الذاتي
+- Os grandes modelos de linguagem têm oito limites rígidos que nenhuma quantidade de fine-tuning, escala ou prompt engineering pode eliminar: sem dados em tempo real, alucinações confiantes, raciocínio fraco de múltiplas etapas, limites da janela de contexto, sem memória, sem ações no mundo real, viés
+- Causa raiz: a atenção do transformer tem um limite rígido de tokens. Gravidade: média em documentos longos. Limites: GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Workaround: RAG, chunking, resumo.
+- Causa raiz: os LLMs por padrão produzem apenas texto. Gravidade: alta para tarefas autônomas. Workaround: uso de ferramentas/chamada de função disponível no GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Neon.
+- Causa raiz: o corpus de treinamento é principalmente conteúdo em inglês e ocidental da internet. Gravidade: média, varia por idioma e domínio. Workaround: fornecer contexto, terminologia e exemplos específicos do domínio explicitamente no prompt.
+- Essas restrições se aplicam universalmente: GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon, Llama 4 Scout, Mistral Large e todos os modelos de código aberto são igualmente afetados. O prompt engineering pode mitigar o impacto dessas limitações, mas não pode eliminá-las.
+- Nenhum modelo — GPT-6.3 Astra, Claude, Gemini ou código aberto — elimina essas restrições
+- As 8 limitações em um relance
+- Tabela rápida antes dos detalhes.
+- Colar contexto atual ou usar RAG
+- Fundamentar prompts; validar saídas
+- Tool use / function calling
+- Fornecer contexto do domínio
+- Conferir em fontes primárias
+- /images/ai-limitations-what-llms-cant-do-quick-reference-hero-pt.webp
+- 8 limites dos LLMs em um relance
+- LLMs conseguem fazer X? — Respostas rápidas
+- Tarefas comumente pedidas a LLMs e se a arquitetura atual dá conta delas.
+- Gera código plausível, mas não testa sem ferramentas
+- Precisa de uma camada de ferramentas
+- Sem estado; o app precisa injetar a memória
+- Conta simples sim; várias etapas pedem código
+- Sem acesso à verdade; só compara padrões
+- Exige um modelo de imagem como GPT Image ou Nano Banana
+- Pega o óbvio; falha em nuances culturais
+- Substituir um especialista
+- Sem vivência real nem responsabilidade legal
+- /images/ai-limitations-what-llms-cant-do-can-llms-do-x-hero-pt.webp
+- LLMs conseguem fazer X? Capacidade do modelo base, sem ferramentas
+- Como as limitações mudam por modelo (2026)
+- Os oito limites valem para todos; mudam as datas, o contexto e as ferramentas.
+- Cortes de conhecimento publicados: GPT-6.3 Astra (OpenAI): 18 de maio de 2026. Claude Opus 5.5 (Anthropic): junho de 2026 (corte confiável). Gemini 4 (Google DeepMind): março de 2026.
+- **Workaround: Chamada de ferramentas / chamada de função.** As APIs de LLM modernas (GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon) suportam uso de ferramentas, onde o modelo pode solicitar a execução de funções definidas pelo desenvolvedor. O modelo gera uma chamada de ferramenta estruturada; seu c
+- **O corpus de treinamento de cada LLM de propósito geral é predominantemente conteúdo da internet em inglês.** Isso cria vieses sistemáticos no conhecimento do modelo, no estilo de raciocínio e nas suposições culturais.
+- Resumo das limitações dos LLMs
+- Os oito limites por causa, gravidade e solução principal.
+- Prevê tokens, não consulta fatos
+- Alta em dados específicos
+- Alta em tarefas autônomas
+- Tool use / function calling
+- Corpus não representativo
+- Quando as limitações pesam menos — Casos especiais
+- **Os oito limites são reais, mas cada um tem situações em que o alerta comum exagera o problema.** Conhecer as exceções é tão útil quanto conhecer a regra.
+- **O corte pesa pouco em temas estáveis.** Ele importa em atualidades, lançamentos e preços que mudam. Em física e matemática consolidadas, literatura clássica ou APIs estáveis há anos, um corte em 2026 quase não atrapalha e muitas vezes dispensa recuperação.
+- **A alucinação ajuda em tarefas generativas.** O mesmo mecanismo que inventa citações produz metáforas, nomes e variações criativas. O problema surge ao tratar o que foi gerado como fato: separe criação de consulta de dados.
+- **Os modos de raciocínio reduziram a lacuna.** O GPT-6.3 Astra oferece níveis de esforço de low a max e o Claude Opus 5.5 usa pensamento adaptativo. Ambos gastam tokens em etapas intermediárias antes de responder, o que ajuda em tarefas de várias etapas, mas o resultado ainda precisa de conferência.
+- **O problema de informação perdida no meio depende da posição.** Liu et al. (2023) mostraram que a precisão cai quando a informação principal fica no meio de um contexto longo. Colocá-la no início ou no fim reduz o efeito. Modelos novos de contexto longo podem se comportar de outro modo: teste com s
+- **O prompting de autoconsistência cobre em parte a falta de verificação.** Gerar vários raciocínios e ficar com a resposta mais frequente (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)) elevou no art
+- Prompts diante das limitações — Ruim e bom
+- O mesmo pedido falha se ignora as limitações e funciona se as considera.
+- [Prompt ruim] "Qual é o preço atual do GPT-6.3 Astra?"
+- Esse prompt presume um conhecimento em tempo real que o modelo não tem.
+- Esse prompt ignora o corte de conhecimento. A OpenAI indica 18 de maio de 2026 para o GPT-6.3 Astra, e os preços podem ter mudado. O modelo pode responder com segurança e estar desatualizado.
+- Uma abordagem melhor considera a limitação:
+- [Bom prompt] "Explique a estrutura de preços que a OpenAI costuma usar no GPT-6.3 Astra (tokens de entrada, de saída, batch). Sei que seus dados podem não refletir os valores atuais: vou conferir os números exatos em platform.openai.com depois de ler sua explicação."
+- Como criar prompts que consideram as limitações
+- Duas técnicas muito úteis são o [chain-of-thought](/pt/prompt-engineering/chain-of-thought-prompting) e o [RAG](/pt/prompt-engineering/rag-explained).
+- **Identifique qual limitação afeta a tarefa antes de escrever.** Fatos: corte e alucinação. Várias etapas: raciocínio. Documentos longos: contexto. Várias sessões: memória.
+- **Forneça contexto explícito.** Cole os fatos, documentos ou dados necessários e não presuma conhecimento atual ou do domínio.
+- **Use chain-of-thought em tarefas de raciocínio.** Acrescente "Pense passo a passo" ou numere as etapas.
+- **Peça ao modelo que sinalize incerteza.** Acrescente algo como: "Se não tiver certeza de um fato, diga isso em vez de adivinhar." Isso reduz o risco de respostas confiantes e erradas, sem eliminá-lo.
+- **Valide antes de publicar.** Confira números, datas, citações e especificações em fontes primárias.
+- Definições dos conceitos do artigo, com link para o [glossário de prompt engineering](/pt/prompt-engineering/prompt-engineering-glossary).
+- **[Corte de conhecimento](/pt/prompt-engineering/prompt-engineering-glossary)** — A data depois da qual o modelo não tem dados de treinamento. O que vem depois é invisível, a menos que você cole no prompt ou ofereça uma ferramenta de busca. GPT-6.3 Astra: maio de 2026; Claude Opus 5.5: junho de 2026
+- **[Alucinação](/pt/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Saída confiante, porém falsa ou inventada, por prever tokens em vez de consultar fatos.
+- **[Janela de contexto](/pt/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Máximo de tokens (palavras e pontuação) que o modelo processa de uma vez, incluindo system prompt, histórico e documentos recuperados. GPT-6.3 Astra: 1.05M; Claude Opus 5.5 e Gemini 4 Neon: 1M.
+- **[Tool use / function calling](/pt/prompt-engineering/prompt-engineering-glossary#agents-orchestration)** — Permite ao modelo acionar funções externas, como busca ou execução de código.
+- **[Chain-of-thought (CoT)](/pt/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Pedir ao modelo que raciocine passo a passo antes de responder.
+- **[RAG (Retrieval-Augmented Generation)](/pt/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Recuperar documentos externos e inseri-los no prompt.
+- **[Viés de treinamento](/pt/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Desvio sistemático causado por desequilíbrios nos dados.
+- **As limitações dos LLMs são estruturalmente universais, mas a gravidade varia conforme idioma, região e regulação.** A Lei de IA da UE exige que fornecedores de sistemas de alto risco descrevam capacidades e limitações nas instruções de uso ([artigo 13](https://artificialintelligenceact.eu/article/
+- No Brasil, quem usa IA com dados pessoais deve avaliar as obrigações da LGPD e acompanhar as orientações da ANPD, registrando alucinações e vieses como riscos.
+- Modelos japoneses como o Fujitsu Takane e coreanos como o NAVER HyperCLOVA X são voltados aos seus idiomas. Cortes, alucinações, janela de contexto e ausência de ações reais também valem para eles.
+- O GPT-6.3 Astra pode acessar a internet?
+- Não sozinho: os dados de treinamento vão até 18 de maio de 2026. Pela API da OpenAI ele só busca na web se você ativar a ferramenta de busca, e o ChatGPT pode buscar quando a pergunta exige. Confirme qual é o seu caso antes de tratar uma resposta como atual.
+- Como os cortes de conhecimento diferem entre GPT-6.3, Claude e Gemini?
+- Os fornecedores indicam 18 de maio de 2026 para o GPT-6.3 Astra, junho de 2026 para o Claude Opus 5.5 (corte confiável) e março de 2026 para o Gemini 4. Fatos próximos do corte podem ser mal conhecidos, porque havia pouco texto sobre eles na coleta dos dados.
+- Sim. O fine-tuning ajusta o estilo, o foco do domínio ou o comportamento de seguimento de instruções — não adiciona acesso a dados em tempo real, raciocínio real ou memória persistente. Um GPT-6.3 Astra ajustado retém o mesmo corte de conhecimento e o mesmo risco de alucinação que o modelo base.
+- Nenhum modelo elimina qualquer um dos oito limites estruturais. GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Neon oferecem cerca de 1M de tokens de contexto, então esse dado já não os separa; o Claude Opus 5.5 indica o corte mais recente dos três (junho de 2026). Teste com a sua tarefa e escolha pelo l
+- Como as limitações de modelos de pesos abertos e proprietários diferem?
+- Modelos de pesos abertos (Llama 4, Mistral, Qwen) e proprietários (GPT-6.3, Claude, Gemini) têm os mesmos limites estruturais. Os abertos podem rodar no seu hardware, mas você mesmo adiciona recuperação e ferramentas, e os cortes variam muito: a Meta indica agosto de 2024 para o Llama 4 Scout.
+- LLMs conseguem gerar ou ler imagens?
+- Um LLM só de texto produz texto. Muitos modelos atuais também aceitam imagens, com limites: segundo a [documentação de visão da Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision), o Claude pode contar objetos errado, dá posições aproximadas e pode falhar com imagens de baixa qu
+- LLMs fazem contas longas de forma confiável?
+- Não sozinhos. O modelo prevê dígitos a partir de padrões em vez de executar um procedimento de cálculo, então uma multiplicação longa pode sair errada. Pedir o passo a passo ajuda; para resultado exato, peça código e execute-o em uma ferramenta de execução.
+- Janela de contexto é o mesmo que corte de conhecimento?
+- Não. O corte é a data em que terminam os dados de treinamento. A janela de contexto é quanto texto o modelo lê em uma solicitação, incluindo o prompt e documentos colados. Colar documentos recentes contorna o corte para esses fatos, mas não muda o corte.
+- Por que LLMs recusam alguns assuntos?
+- Recusas não fazem parte dos oito limites estruturais. Elas vêm do treinamento de segurança e das regras do fornecedor, como a [política de uso da Anthropic](https://www.anthropic.com/legal/aup) e as [políticas de uso da OpenAI](https://openai.com/policies/usage-policies/). Em um trabalho legítimo, e
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — janelas de contexto e cortes
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — contexto, corte e ferramentas do GPT-6.3 Astra
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — contexto e corte de março de 2026
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — tamanho do contexto e data dos dados
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — limites documentados na compreensão de imagens
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — resultados de autoconsistência
+- Les grands modèles de langage ont huit limites structurelles qu\'aucun fine-tuning, mise à l\'échelle ou ingénierie des prompts ne peut éliminer : pas d\'accès en temps réel, hallucinations, raisonnement multi-étapes peu fiable, limites de contexte, pas de mémoire, pas d\'actions, biais d\'entraînem
+- Cause : l\'attention du transformer a une limite stricte de tokens. Sévérité : moyenne pour les longs documents. Limites : GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Solution : RAG, découpage, résumé.
+- Cause : les LLMs ne produisent que du texte par défaut. Sévérité : élevée pour les tâches autonomes. Solution : utilisation d\'outils disponible dans GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon.
+- Cause : le corpus d\'entraînement est principalement en anglais, occidental et issu d\'internet. Sévérité : moyenne, varie selon la langue et le domaine. Solution : fournir explicitement du contexte, de la terminologie et des exemples spécifiques au domaine.
+- Les fenêtres de contexte limitent chaque session : GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens
+- Il faut un modèle d\'image séparé, par ex. GPT Image ou Nano Banana
+- Jusqu\'à 10M (selon Meta)
+- Tourne sur votre matériel
+- **Chaque LLM a une date limite d\'entraînement, et le modèle ignore les événements, prix, articles ou versions parus après cette date sauf si une récupération externe est ajoutée.** OpenAI indique le 18 mai 2026 pour GPT-6.3 Astra. Anthropic indique une coupure de connaissance fiable de juin 2026 po
+- Les modèles connaissent aussi mal les événements *proches* de leur coupure, car peu de textes les décrivaient lors de la collecte. Un modèle arrêté en mai 2026 peut couvrir faiblement le printemps 2026.
+- **Les LLMs génèrent des tokens statistiquement plausibles, pas des faits vérifiés — quand le signal d\'entraînement pour un fait spécifique est faible, le modèle produit une fabrication qui sonne assurée.** Cela s\'applique à chaque modèle, y compris GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon. 
+- **Chaque session LLM a une limite stricte de tokens — 1.05M pour GPT-6.3 Astra, 1M pour Claude Opus 5.5 et Gemini 4 Neon — et la précision sur le contenu antérieur peut baisser à mesure que la fenêtre se remplit.** Voir [Fenêtres de contexte expliquées](/fr/prompt-engineering/context-windows-explain
+- Le problème « perdu au milieu » : Liu et al. (2023) ont constaté que les modèles testés récupéraient les informations situées au milieu d\'un long contexte nettement moins bien qu\'au début ou à la fin. Une fenêtre de 1M tokens ne signifie pas une attention uniforme sur tous les 1M tokens.
+- Les performances sont souvent les plus élevées lorsque les informations pertinentes se trouvent au début ou à la fin du contexte d\'entrée, et se dégradent significativement lorsque les modèles doivent accéder à des informations pertinentes au milieu de longs contextes, même pour les modèles à conte
+- L\'utilisation d\'outils (aussi appelée appel de fonctions) — disponible dans GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon — permet à un modèle d\'émettre des appels de fonctions structurés qu\'une application intercepte et exécute. Le modèle ne peut toujours pas agir de manière autonome ; il peu
+- **Les LLMs héritent des biais, lacunes et distorsions de leurs données d\'entraînement — principalement du contenu internet anglophone et occidental.** Les performances sur les requêtes non anglophones, les contextes culturels non occidentaux et les sujets en langues minoritaires sont structurelleme
+- C\'est pertinent pour les équipes internationales : GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon produisent généralement des sorties plus fortes en anglais que dans les langues à moins de ressources. La terminologie technique dans les domaines de niche (industries spécifiques, systèmes juridiques
+- **Les huit limitations structurelles sont réelles, mais chacune a au moins un scénario où l\'avertissement conventionnel surestime le problème — ou où les méthodes récentes ont partiellement comblé l\'écart.** Connaître les exceptions est aussi important que connaître la règle.
+- **La coupure pèse peu pour les domaines stables.** Elle compte pour l\'actualité, les nouvelles versions et les prix qui changent. En physique établie, mathématiques, littérature classique ou API logicielles stables depuis longtemps, une coupure en 2026 pénalise peu, et la récupération est souvent i
+- **L\'hallucination est une fonctionnalité pour les tâches génératives.** Le même mécanisme de prédiction de tokens qui fabrique des citations génère aussi de nouvelles métaphores, noms de produits et variations créatives qu\'aucun système de récupération ne pourrait produire. Les designers, rédacteu
+- **Les modes de raisonnement ont réduit l\'écart.** GPT-6.3 Astra propose des niveaux d\'effort de low à max et Claude Opus 5.5 utilise une réflexion adaptative. Les deux dépensent des tokens en étapes intermédiaires avant de répondre, ce qui aide sur les tâches en plusieurs étapes, mais le résultat 
+- **Le problème « perdu au milieu » dépend de la position.** Liu et al. (2023) ont montré que la précision chute quand l\'information clé est au milieu d\'un long contexte. La placer au début ou à la fin atténue l\'effet. Les modèles récents à long contexte peuvent se comporter autrement : testez avec
+- **Le prompting par auto-cohérence comble en partie l\'écart de vérification.** Générer plusieurs raisonnements et retenir la réponse la plus fréquente (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)) 
+- [Mauvais Prompt] « Quel est le tarif actuel de GPT-6.3 Astra ? »
+- Ce prompt suppose que le modèle dispose de connaissances en temps réel qu\'il n\'a pas. Le modèle peut affirmer avec assurance des tarifs obsolètes ou inventés.
+- Ce prompt ignore la coupure de connaissance. OpenAI indique le 18 mai 2026 pour GPT-6.3 Astra, et les tarifs ont pu changer depuis. Le modèle peut produire une réponse assurée mais périmée.
+- [Bon prompt] "Expliquez la structure tarifaire habituelle d\'OpenAI pour GPT-6.3 Astra (tokens en entrée, en sortie, batch). Note : vos données d\'entraînement ne reflètent peut-être pas les derniers tarifs — je vérifierai les montants exacts sur platform.openai.com après votre explication."
+- **Demandez au modèle de signaler l\'incertitude.** Ajoutez par exemple : « Si vous n\'êtes pas certain d\'un fait précis, dites-le au lieu de deviner. » Cela réduit le risque de réponses assurées mais fausses sans le supprimer.
+- **[Coupure de connaissance](/fr/prompt-engineering/prompt-engineering-glossary)** — La date au-delà de laquelle un modèle n\'a plus de données d\'entraînement. Tout événement, changement de prix ou sortie postérieur lui est invisible, sauf si vous l\'ajoutez au prompt ou fournissez un outil de reche
+- **[Fenêtre de contexte](/fr/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Le nombre maximal de tokens (mots + ponctuation) que le modèle traite en une fois, prompt système, historique et documents récupérés compris. GPT-6.3 Astra : 1.05M ; Claude Opus 5.5 et Gemini 4 Neon : 1M.
+- **[Biais d\'entraînement](/fr/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Distorsion systématique dans les sorties du modèle causée par des déséquilibres dans les données d\'entraînement — principalement du contenu internet anglophone et occidental. Les tâches en langues non
+- **Les limites des LLM sont structurellement universelles, mais leur gravité dépend de la langue, de la région et de la réglementation.** Le règlement européen sur l\'IA impose aux fournisseurs de systèmes à haut risque de décrire capacités et limites dans la notice d\'utilisation ([article 13](https
+- Les modèles développés en Chine, comme Baidu ERNIE et Alibaba Qwen, ont les mêmes limites structurelles. Leur aisance sur les sujets en chinois ne supprime ni la coupure de connaissance, ni les hallucinations, ni les limites de raisonnement.
+- Les modèles japonais comme Fujitsu Takane et coréens comme NAVER HyperCLOVA X sont conçus pour leurs langues nationales. Coupures, hallucinations, fenêtres de contexte et absence d\'action réelle s\'appliquent aussi à eux.
+- Les LLMs ne peuvent pas accéder aux données en temps réel, vérifier leurs propres sorties, retenir la mémoire entre sessions, effectuer des actions réelles sans infrastructure d\'outils, ni raisonner de manière fiable à travers une logique multi-étapes sans prompting chaîne-de-pensée. Ce sont des li
+- GPT-6.3 Astra peut-il accéder à Internet ?
+- Pas tout seul : ses données d\'entraînement s\'arrêtent au 18 mai 2026. Via l\'API d\'OpenAI, il ne cherche sur le web que si vous activez l\'outil de recherche, et ChatGPT peut chercher quand la question le demande. Vérifiez lequel s\'applique avant de juger une réponse actuelle.
+- Comment les coupures de connaissance diffèrent-elles entre GPT-6.3, Claude et Gemini ?
+- Les éditeurs indiquent le 18 mai 2026 pour GPT-6.3 Astra, juin 2026 pour Claude Opus 5.5 (coupure fiable) et mars 2026 pour Gemini 4. Les événements proches de la coupure peuvent être mal connus, car peu de textes les décrivaient lors de la collecte.
+- Oui. L\'affinage ajuste le style, le focus du domaine ou le comportement de suivi des instructions — il n\'ajoute pas l\'accès aux données en temps réel, un vrai raisonnement ou une mémoire persistante. Un GPT-6.3 Astra affiné conserve la même coupure de connaissance et le même risque d\'hallucinati
+- Quel LLM a le moins de limites ?
+- Aucun modèle ne supprime l\'une des huit limites structurelles. GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon offrent tous environ 1M de tokens de contexte, ce critère ne les départage donc plus ; Claude Opus 5.5 annonce la coupure la plus récente des trois (juin 2026). Testez sur votre tâche et c
+- En quoi les limites des modèles à poids ouverts et propriétaires diffèrent-elles ?
+- Les modèles à poids ouverts (Llama 4, Mistral, Qwen) et propriétaires (GPT-6.3, Claude, Gemini) partagent les mêmes limites structurelles. Les premiers peuvent tourner sur votre matériel, mais vous ajoutez vous-même récupération et outils, et les coupures varient fortement : Meta indique août 2024 p
+- Les LLM peuvent-ils générer ou lire des images ?
+- Un LLM purement textuel ne produit que du texte. Beaucoup de modèles actuels acceptent aussi des images en entrée, avec des limites : selon la [documentation vision d\'Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision), Claude peut mal compter des objets, ne donne que des posit
+- Les LLM font-ils de longs calculs de façon fiable ?
+- Pas seuls. Le modèle prédit des chiffres à partir de motifs au lieu d\'exécuter une procédure de calcul ; une longue multiplication posée peut donc être fausse. Demander les étapes aide ; pour un résultat exact, faites écrire du code et exécutez-le avec un outil d\'exécution.
+- La fenêtre de contexte est-elle la même chose que la coupure de connaissance ?
+- Non. La coupure est la date où s\'arrêtent les données d\'entraînement. La fenêtre de contexte est la quantité de texte lisible en une requête, prompt et documents collés compris. Coller des documents récents contourne la coupure pour ces faits sans la déplacer.
+- Pourquoi les LLM refusent-ils certains sujets ?
+- Les refus ne font pas partie des huit limites structurelles. Ils viennent de l\'entraînement de sécurité et des règles du fournisseur, comme la [politique d\'usage d\'Anthropic](https://www.anthropic.com/legal/aup) et les [règles d\'utilisation d\'OpenAI](https://openai.com/policies/usage-policies/)
+- [Anthropic : Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — fenêtres de contexte et coupures
+- [OpenAI : API models](https://developers.openai.com/api/docs/models) — contexte, coupure et outils de GPT-6.3 Astra
+- [Google DeepMind : Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — contexte et coupure de mars 2026
+- [Meta : Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — longueur de contexte et date des données
+- [Anthropic : Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — limites documentées de la compréhension d\'images
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — résultats sur l\'auto-cohérence
+- 大規模言語モデルには、ファインチューニング、スケーリング、プロンプトエンジニアリングのいずれによっても排除できない8つの硬い制限があります：リアルタイムデータへのアクセス不可、幻覚、不安定な複数ステップ推論、コンテキストウィンドウの上限、記憶なし、現実世界のアクション不可、学習バイアス、自己検証の不可能性。すべてのモデル — GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonとオープンソースの代替品 — がこれらの構造的制約を共有しています。このガイドでは、各制限について本番環境で機能するエンジニアリング上の回避策と合わせて説明します。
+- 根本原因：トランスフォーマーのアテンションにはトークン上限があります。重大度：長文では中。上限：GPT-6.3 Astra 105万、Claude Opus 5.5 100万、Gemini 4 Neon 100万トークン。回避策：RAG、チャンク分割、要約。
+- 根本原因：LLMはデフォルトではテキストのみを出力する。重大度：自律的なタスク対して高い。回避方法：GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonで利用可能なツール使用/関数呼び出し。
+- 根本原因：トレーニングコーパスは主に英語圏・西洋のインターネットコンテンツ。重大度：中程度、言語とドメインによって異なる。回避方法：プロンプトでドメイン固有のコンテキスト、用語、例を明示的に提供する。
+- コンテキストウィンドウはすべてのセッションを上限に制限します：GPT-6.3 Astra 105万、Claude Opus 5.5 100万、Gemini 4 Neon 100万トークン
+- GPT ImageやNano Bananaなど別の画像モデルが必要です
+- **どのLLMにも学習データの締切日があり、外部検索を追加しない限り、それ以降の出来事、価格、論文、製品版は知りません。** OpenAIはGPT-6.3 Astraを2026年5月18日としています。AnthropicはClaude Opus 5.5の信頼できる知識カットオフを2026年6月としています。Google DeepMindのモデルカードはGemini 4を2026年3月と記載しています。
+- カットオフに*近い*出来事の知識も薄くなります。データ収集の時点では、それについて書かれた文章がまだ少ないためです。2026年5月がカットオフのモデルは、2026年春の情報が手薄な場合があります。
+- **LLMは検証された事実ではなく、統計的にもっともらしいトークンを生成します — 特定の事実のトレーニング信号が薄いとき、モデルは確信を持った虚偽を生成します。** これはGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonを含むすべてのモデルに適用されます。詳細については、[AI幻覚 — AIが物事を作り出す理由](/ja/prompt-engineering/ai-hallucinations-why-ai-makes-things-up)を参照してください。
+- **どのLLMセッションにも厳格なトークン上限があります。GPT-6.3 Astraは105万、Claude Opus 5.5とGemini 4 Neonは100万トークンです。ウィンドウが埋まると前半の内容の精度が下がることがあります。** 詳しくは[コンテキストウィンドウの解説](/ja/prompt-engineering/context-windows-explained-why-ai-forgets)をご覧ください。
+- 「中間で失われる」問題：Liu et al.（2023）は、テストしたモデルでは、長いコンテキストの中間にある情報の取得精度が、冒頭や末尾に比べて大幅に低いことを示しました。1Mトークンウィンドウは、すべての1Mトークンに対して均一な注意が広がることを意味しません。
+- パフォーマンスは、関連情報が入力コンテキストの開始または終了で発生したときに最も高く、明示的に長いコンテキストモデル用でも、モデルが長いコンテキストの中間にある関連情報にアクセスする必要があるときに大幅に低下します。
+- ツール使用（関数呼び出しとも呼ばれる）— GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonで利用可能です — モデルがアプリケーションが傍受して実行する構造化関数呼び出しを出力できるようにします。モデルは独立してアクションを実行することはできず、外部実行をトリガーする構造化テキストのみを出力できます。
+- **LLMはトレーニングデータのバイアス、ギャップ、スキューを継承します — 主に英語圏・西洋のインターネットコンテンツ。** 非英語クエリ、非西洋文化コンテキスト、少数言語トピックのパフォーマンスは構造的に弱い。
+- これは国際チームに関連します：GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonは一般に、低リソース言語よりも英語でより強力な出力を生成します。ニッチドメイン（特定の業界、ローカル法制度、地域方言）の技術用語は、トレーニングデータに不十分に表現されている可能性があります。
+- **8つの構造的な制限は実在していますが、各々には、従来の警告が問題を過度に述べるか、新しい推論手法が部分的にギャップを閉じたシナリオが少なくとも1つあります。** 例外を知ることは、ルールを知ることと同じくらい重要です。
+- **安定した分野の質問では、カットオフはあまり影響しません。** 影響するのは時事、新製品、変動する価格です。確立した物理学や数学、古典文学、長年安定したソフトウェアAPIなら、2026年のカットオフでも実害は小さく、検索は不要なことが多いです。
+- **幻覚は生成的なタスクの機能です。** 引用を捏造する同じトークン予測メカニズムも、取得システムが生成できない新しい隠喩、製品名、および創造的な変数を生成します。デザイナー、コピーライター、製品チームは、しばしばLLMの「虚偽」が実際に求めるもので、問題は、生成されたコンテンツを事実として扱う場合にのみ発生します。生成タスクと事実検索タスクを分離することで、創造性を抑制することなく、幻覚リスクの多くを避けられる。
+- **推論モードによって推論の弱点は縮まりました。** GPT-6.3 Astraはlowからmaxまでの推論レベルを備え、Claude Opus 5.5は適応型思考を使います。回答前の中間推論にトークンを使うため多段階の課題に有効ですが、結果の確認は必要です。
+- **「中間で見失う」問題は位置に依存します。** Liu et al. (2023)は、重要な情報が長いコンテキストの中ほどにあると精度が下がることを示しました。重要な事実は冒頭か末尾に置くと影響が減ります。新しい長文対応モデルは挙動が異なる可能性があるため、自分の文書で試してください。
+- **自己一貫性プロンプティングは検証の弱点を部分的に補います。** 複数の推論経路を生成して最も多い回答を選ぶ方法（Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)）は、論文ではGSM8Kの正答率を通常の思考連鎖より17.9ポイント高めました。外部検証の代わりにはなりません。
+- [悪いプロンプト] 「GPT-6.3 Astraの現在の価格は?」
+- このプロンプトはモデルが持っていないリアルタイムの知識を仮定しています。モデルは古い、またはでっちあげられた価格を確信を持って述べることがあります。
+- このプロンプトは知識カットオフを考慮していません。OpenAIはGPT-6.3 Astraのカットオフを2026年5月18日としており、価格はその後変わった可能性があります。モデルは自信ありげに古い回答を返すことがあります。
+- [良いプロンプト]「OpenAIがGPT-6.3 Astraで採用する一般的な料金体系（入力トークン、出力トークン、バッチ）を説明してください。学習データが最新の料金を反映していない可能性は承知しています。説明を読んだ後、正確な金額はplatform.openai.comで確認します。」
+- **モデルに不確実性を示すよう指示します。** 「特定の事実に確信がない場合は、推測せずそう明示してください」と加えます。自信ありげな推測のリスクは下がりますが、なくなりません。
+- **[知識カットオフ](/ja/prompt-engineering/prompt-engineering-glossary)** — モデルが学習データを持たなくなる日付です。それ以降の出来事、価格変更、リリースは、プロンプトに貼るか検索ツールを与えない限り見えません。GPT-6.3 Astra：2026年5月、Claude Opus 5.5：2026年6月、Gemini 4：2026年3月。
+- **[コンテキストウィンドウ](/ja/prompt-engineering/prompt-engineering-glossary#core-concepts)** — モデルが一度に処理できるトークン（単語と記号）の最大数で、システムプロンプト、会話履歴、検索した文書を含みます。GPT-6.3 Astra：105万、Claude Opus 5.5とGemini 4 Neon：100万。
+- **[トレーニングバイアス](/ja/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — トレーニングデータのバランス不均衡によるモデル出力の体系的なスキュー — 主に英語圏・西洋のインターネットコンテンツ。非英語とニッチドメインのタスクは、すべての主要なモデル間で構造的に弱い。
+- **日本のAI開発ではFujitsu Takaneなど日本語向けモデルもありますが、カットオフ、幻覚、コンテキスト上限、現実の操作ができない点は同じです。** 企業で導入する際は、経済産業省などのAI事業者向けガイドラインを確認し、モデルの限界を運用文書に記録してください。
+- 韓国のNAVER HyperCLOVA Xや中国のBaidu ERNIE、Alibaba Qwenも同じ構造的な制限を持ちます。自国語の話題に強くても、知識カットオフと幻覚はなくなりません。
+- 高リスクAIを提供する場合、EU AI法は利用説明書に能力と限界を記載するよう提供者に求めます（[第13条](https://artificialintelligenceact.eu/article/13/)）。適用時期は自社の用途ごとに確認してください。
+- LLMはリアルタイムデータにアクセスできず、独自の出力を検証できず、セッション間でメモリを保持できず、ツールスキャフォルディングなしで実世界のアクションを実行できず、chain-of-thoughtプロンプトなしで複数ステップのロジックを確実に推論できません。これらは、すべてのモデル（GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neon、およびオープンソースの代替案など）に適用される構造的な制限です。
+- GPT-6.3 Astraはインターネットにアクセスできますか？
+- 単体ではできません。学習データは2026年5月18日までです。OpenAIのAPIではWeb検索ツールを有効にした場合のみ検索し、ChatGPTは質問に応じて検索することがあります。回答が最新だと考える前に、どちらの状況かを確認してください。
+- GPT-6.3、Claude、Geminiの知識カットオフはどう違いますか？
+- 各社はGPT-6.3 Astraを2026年5月18日、Claude Opus 5.5を2026年6月（信頼できる知識カットオフ）、Gemini 4を2026年3月としています。カットオフ直前の出来事は、収集時点で文章が少なく不正確な場合があります。
+- はい。ファインチューニングはスタイル、ドメインフォーカス、または指示追従の動作を調整します — リアルタイムのデータアクセス、真の推論、または永続的なメモリを追加しません。ファインチューニングされたGPT-6.3 Astraは、ベースモデルと同じ知識カットオフと幻覚リスクを保持しています。
+- 8つの構造的制限をなくせるモデルはありません。GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonはいずれも約100万トークンのため、コンテキストの大きさでは差がつきません。3つの中で公表カットオフが最も新しいのはClaude Opus 5.5（2026年6月）です。自分の課題で試し、最も困る制限を基準に選んでください。
+- 重み公開モデルと非公開モデルで制限はどう違いますか？
+- 重み公開モデル（Llama 4、Mistral、Qwen）と非公開モデル（GPT-6.3、Claude、Gemini）は同じ構造的制限を持ちます。重み公開モデルは自分の機器で動かせますが、検索やツールは自分で追加します。カットオフの差も大きく、MetaはLlama 4 Scoutを2024年8月としています。
+- テキスト専用のLLMが出力するのはテキストです。画像を入力できる現行モデルも多いですが限界があります。[Anthropicの画像認識ドキュメント](https://platform.claude.com/docs/en/build-with-claude/vision)によると、Claudeは物の数え間違いがあり、位置は概算で、低画質、回転、非常に小さい画像では誤ることがあります。画像の生成には[OpenAIのGPT Image](https://developers.openai.com/api/docs/guides/image-generation)やGoogleのNano Banana
+- 単体では信頼できません。モデルは計算手順を実行するのではなくパターンから数字を予測するため、大きな掛け算や筆算は誤ることがあります。途中式を書かせると改善します。正確な結果が必要なら、コードを書かせてコード実行ツールで実行してください。
+- コンテキストウィンドウと知識カットオフは同じものですか？
+- 違います。知識カットオフは学習データが終わる日付です。コンテキストウィンドウは1回のリクエストで読める文章量で、プロンプトや貼り付けた文書を含みます。新しい文書を貼れば、その事実についてはカットオフを回避できますが、カットオフ自体は変わりません。
+- 拒否は8つの構造的制限には含まれません。安全性の訓練と提供元の規約（[Anthropicの利用ポリシー](https://www.anthropic.com/legal/aup)、[OpenAIの利用ポリシー](https://openai.com/policies/usage-policies/)など）によるものです。正当な作業なら目的と状況を明確に伝え、それでも断られる場合は規約を確認してください。
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — コンテキストと知識カットオフ
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — GPT-6.3 Astraのコンテキスト、カットオフ、ツール
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — コンテキストと2026年3月のカットオフ
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — コンテキスト長とデータの時点
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — 画像理解の既知の限界
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — 自己一貫性の結果
+- 大语言模型有八个硬性限制，无论是微调、扩展规模还是提示工程都无法消除：无法访问实时数据、产生幻觉、多步骤推理不可靠、上下文窗口上限、无持久记忆、无现实世界行动能力、训练偏差以及无法自我验证输出。每个模型——GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neon以及开源替代方案——都共享这些结构性限制。本指南涵盖每个限制及其在生产环境中可行的工程解决方案。
+- 根本原因：Transformer 注意力有硬性令牌上限。严重程度：长文档为中等。上限：GPT-6.3 Astra 105 万、Claude Opus 5.5 100 万、Gemini 4 Neon 100 万令牌。解决方案：RAG、分块、摘要。
+- 根本原因：大语言模型默认仅输出文本。严重程度：对自主任务为高。解决方案：在 GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 中可用的工具使用/函数调用。
+- 根本原因：训练语料库主要是英文和西方互联网内容。严重程度：中等，因语言和领域而异。解决方案：在提示词中明确提供特定领域的上下文、术语和示例。
+- 上下文窗口限制每个会话：GPT-6.3 Astra 105 万、Claude Opus 5.5 100 万、Gemini 4 Neon 100 万令牌
+- 需要单独的图像模型，例如 GPT Image 或 Nano Banana
+- **每个大语言模型都有训练截止日期，除非接入外部检索，否则对此后的事件、价格、论文或产品版本一无所知。** OpenAI 标明 GPT-6.3 Astra 为 2026 年 5 月 18 日；Anthropic 标明 Claude Opus 5.5 的可靠知识截止为 2026 年 6 月；Google DeepMind 的模型卡标明 Gemini 4 为 2026 年 3 月。
+- 模型对*接近*截止日期的事件了解也较少，因为采集数据时相关文字还不多。截止于 2026 年 5 月的模型，对 2026 年春季的覆盖可能较薄。
+- **大语言模型生成统计上合理的令牌，而非已验证的事实 — 当特定事实的训练信号很少时，模型生成有信心但虚假的说法。** 这适用于每个模型，包括 GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon。深入了解，请参见[AI 幻觉 — 为什么 AI 编造东西](/zh/prompt-engineering/ai-hallucinations-why-ai-makes-things-up)。
+- **每个大语言模型会话都有硬性令牌上限：GPT-6.3 Astra 为 105 万，Claude Opus 5.5 和 Gemini 4 Neon 为 100 万令牌；窗口越满，前面内容的准确率可能越低。** 完整说明见[上下文窗口详解](/zh/prompt-engineering/context-windows-explained-why-ai-forgets)。
+- "中间遗忘"问题：Liu 等人（2023）发现，所测试的模型从长上下文中间检索信息的准确性明显低于从开头或结尾检索。1M 令牌窗口不意味着对所有 1M 令牌的统一注意。
+- 当相关信息出现在输入上下文的开始或结束时，性能通常最高，当模型必须访问长上下文中间的相关信息时，性能显著下降，即使对于明确的长上下文模型。
+- 工具使用（也称函数调用） — 在 GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 中可用 — 让模型输出应用拦截和执行的结构化函数调用。模型仍然无法独立采取行动；它只能发出触发外部执行的结构化文本。
+- **大语言模型继承其训练数据的偏见、间隙和偏斜 — 主要是英文和西方的互联网内容。** 非英语查询、非西方文化背景和少数民族语言主题的性能在结构上更弱。
+- 这与国际团队相关：GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 在英语中的输出通常强于低资源语言。技术术语处于利基域（特定行业、本地法律制度、地区方言）可能在训练数据中的代表性很差。
+- **八个结构性限制是真实的，但每个至少有一个常规警告过度陈述问题的场景 — 或者 较新的推理方法已部分缩小差距。** 了解例外与了解规则一样重要。
+- **对稳定领域的问题，知识截止影响很小。** 它主要影响时事、新版本和变动的价格。对成熟的物理、数学、古典文学和长期稳定的软件 API，2026 年的截止日期几乎没有实际损失，通常无需检索。
+- **推理模式缩小了推理差距。** GPT-6.3 Astra 提供从 low 到 max 的推理档位，Claude Opus 5.5 采用自适应思考。两者在回答前用额外令牌做中间推理，有助于多步任务，但结果仍需核对。
+- **“中间遗忘”问题与位置有关。** Liu 等（2023）表明，关键信息位于长上下文中部时准确率下降。把关键事实放在开头或结尾可减轻影响。较新的长上下文模型表现可能不同，请用自己的文档测试。
+- **自我一致性提示可部分弥补核验差距。** 生成多条推理路径并选出现最多的答案（Wang 等，2023，"Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)），论文中在 GSM8K 上比普通思维链高 17.9 个百分点。它不能替代外部核验。
+- [坏提示词] "GPT-6.3 Astra 的当前价格是什么？"
+- 此提示词假设模型没有的实时知识。模型可能自信地陈述过时或虚构的价格。
+- 该提示词忽略了知识截止限制。OpenAI 标明 GPT-6.3 Astra 的截止日期为 2026 年 5 月 18 日，此后价格可能已变化。模型可能给出语气肯定但已过时的答案。
+- [好提示词]“请说明 OpenAI 对 GPT-6.3 Astra 通常采用的定价结构（输入令牌、输出令牌、批处理）。我知道你的训练数据可能不含最新价格，看完说明后我会到 platform.openai.com 核对当前数字。”
+- **要求模型表明不确定性。** 加一句：“如果对某个事实不确定，请直接说明，不要猜测。”这能降低自信乱猜的风险，但无法消除。
+- **[知识截断](/zh/prompt-engineering/prompt-engineering-glossary)** — 模型不再有训练数据的日期。此后的事件、价格变化或发布，除非写进提示词或给模型搜索工具，否则它看不到。GPT-6.3 Astra：2026 年 5 月；Claude Opus 5.5：2026 年 6 月；Gemini 4：2026 年 3 月。
+- **[上下文窗口](/zh/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 模型一次可处理的最大令牌数（词和标点），包括系统提示、对话历史和检索到的文档。GPT-6.3 Astra：105 万；Claude Opus 5.5 和 Gemini 4 Neon：100 万。
+- **[训练偏见](/zh/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — 由训练数据中的不平衡导致的模型输出系统性偏斜 — 主要是英文和西方的互联网内容。非英语和利基域任务在所有主要模型上结构上更弱。
+- **大语言模型的局限在结构上是普遍的，但严重程度因语言、地区和监管环境而异。** 百度文心、阿里通义千问等中国模型同样存在知识截止、幻觉和推理限制，中文话题上的优势并不能消除它们。
+- 在中国部署涉及个人信息或重要数据时，应评估《数据安全法》《个人信息保护法》的要求，并把模型局限写入内部文档。
+- 欧盟《人工智能法》要求高风险人工智能系统的提供者在使用说明中写明能力和局限（[第 13 条](https://artificialintelligenceact.eu/article/13/)）。请按自身用途核对适用时间。
+- 大语言模型无法获取实时数据、验证自己的输出、在会话间保留内存、在没有工具支架的情况下采取现实世界的操作，或在没有思维链提示词的情况下可靠地进行多步逻辑推理。这些是适用于每个模型的结构性限制 — GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neon 和开源替代品。
+- 模型本身不能：训练数据截至 2026 年 5 月 18 日。通过 OpenAI API 时，只有启用网页搜索工具才会联网；ChatGPT 可按问题需要进行搜索。在认定答案是最新的之前，请先确认属于哪种情况。
+- GPT-6.3、Claude 和 Gemini 的知识截止有何不同？
+- 厂商标明 GPT-6.3 Astra 为 2026 年 5 月 18 日，Claude Opus 5.5 为 2026 年 6 月（可靠知识截止），Gemini 4 为 2026 年 3 月。接近截止日期的事件，因采集时资料较少，可能不够准确。
+- 是的。微调调整风格、领域焦点或指令遵循行为 — 它不添加实时数据访问、真正推理或持久内存。微调的 GPT-6.3 Astra 保留与基础模型相同的知识截断和幻觉风险。
+- 没有模型能消除八项结构性限制中的任何一项。GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 的上下文都约为 100 万令牌，这一项已无法区分它们；三者中公布截止日期最新的是 Claude Opus 5.5（2026 年 6 月）。请用自己的任务测试，按最影响你的限制来选择。
+- 开放权重模型（Llama 4、Mistral、Qwen）与闭源模型（GPT-6.3、Claude、Gemini）有相同的结构性限制。开放权重模型可在自有硬件运行，但检索和工具需自行接入，截止日期差异也很大：Meta 标明 Llama 4 Scout 为 2024 年 8 月。
+- 纯文本模型只输出文本。许多现有模型也接受图像输入，但识别能力有局限：[Anthropic 视觉文档](https://platform.claude.com/docs/en/build-with-claude/vision)指出，Claude 可能数错物体，位置只是近似，对低质量、旋转或极小的图像可能出错。生成图片需要图像模型，例如 [OpenAI 的 GPT Image](https://developers.openai.com/api/docs/guides/image-generation) 或 Google 的 Nano Banana，聊天应用可将其作为工具调用。
+- 单靠模型并不可靠。它按模式预测数字，而不是执行计算步骤，因此大数乘法或竖式计算可能出错。要求分步书写会有帮助；需要精确结果时，让模型写代码并用代码执行工具运行。
+- 不是。知识截止是训练数据结束的日期；上下文窗口是一次请求中模型能读取的文本量，包括提示词和粘贴的文档。粘贴较新的文档可以为这些事实绕开截止限制，但不会改变截止日期。
+- 拒答不属于八项结构性限制。它来自安全训练和服务商规则，例如 [Anthropic 使用政策](https://www.anthropic.com/legal/aup)和 [OpenAI 使用政策](https://openai.com/policies/usage-policies/)。正当工作请写清背景和目的；如仍被拒绝，请查阅相关政策。
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — 上下文窗口和知识截止
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — GPT-6.3 Astra 的上下文、截止日期和工具
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — 上下文与 2026 年 3 月截止
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — 上下文长度和数据时间
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — 图像理解的已知局限
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — 自我一致性结果
+- 대형 언어 모델에는 파인튜닝, 스케일링, 프롬프트 엔지니어링으로도 제거할 수 없는 여덟 가지 근본적인 한계가 있습니다. 실시간 데이터 없음, 자신만만한 환각, 약한 다단계 추론, 컨텍스트 윈도우 제한, 메모리 없음, 실제 행동 불가, 학습 데이터 편향, 자기 검증 불가. GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon 및 오픈소스 대안 모두 이러한 구조적 제약을 공유합니다. 이 가이드는 각 한계와 프로덕션에서 효과적인 엔지니어링 우회법을 다룹니다.
+- 대형 언어 모델의 여덟 가지 구조적 한계: 지식 컷오프, 환각, 실시간 데이터 없음, 컨텍스트 윈도우, 지속적 메모리 없음, 편향, 출력 검증 불가.
+- 근본 원인: 사실 조회가 아닌 토큰 예측. 우회법: 근거 자료 제공과 출력 검증.
+- 근본 원인: 작업 메모리 없음. 우회법: chain-of-thought 또는 코드 실행.
+- 근본 원인: 트랜스포머 어텐션에는 엄격한 토큰 한도가 있습니다. 심각도: 긴 문서에서 중간. 한도: GPT-6.3 Astra 105만, Claude Opus 5.5 100만, Gemini 4 Neon 100만 토큰. 우회법: RAG, 청킹, 요약.
+- 근본 원인: 무상태 구조. 우회법: 애플리케이션에서 메모리 주입.
+- 근본 원인: 기본적으로 텍스트만 출력. 우회법: 도구 사용/함수 호출.
+- 근본 원인: 대표성이 부족한 학습 데이터. 우회법: 도메인 맥락 제공.
+- 근본 원인: 진실에 대한 접근 없음. 우회법: 1차 소스로 외부 검증.
+- 프롬프트를 작성하기 전에 적용되는 한계를 파악합니다: 지식 컷오프, 추론, 메모리, 또는 출력 검증.
+- 이러한 제약사항은 보편적으로 적용됩니다: GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon, Llama 4 Scout, Mistral Large 및 모든 오픈소스 모델이 동등하게 영향을 받습니다. 프롬프트 엔지니어링은 이러한 한계의 영향을 완화할 수 있지만 제거할 수는 없습니다.
+- LLM에는 8가지 보편적 구조적 한계가 있습니다: 지식 컷오프, 환각, 약한 다단계 추론, 컨텍스트 윈도우 제한, 지속적 메모리 없음, 실제 세계 행동 불가, 학습 데이터 편향, 자기 검증 불가
+- 어떤 모델도 — GPT-6.3 Astra, Claude, Gemini 또는 오픈소스 — 이러한 제약사항을 제거하지 않습니다
+- 각 한계에는 검증된 프로덕션 우회법이 있습니다: 지식 컷오프에는 RAG, 추론에는 chain-of-thought, 행동에는 도구 호출
+- /images/ai-limitations-what-llms-cant-do-quick-reference-hero-ko.webp
+- LLM에 자주 맡기는 작업과 현재 구조로 가능한지를 정리했습니다.
+- 그럴듯한 코드를 만들지만 도구 없이는 시험 못함
+- GPT Image, Nano Banana 같은 이미지 모델 필요
+- /images/ai-limitations-what-llms-cant-do-can-llms-do-x-hero-ko.webp
+- LLM은 X를 할 수 있을까? 도구 없는 기본 모델 기준
+- 여덟 가지 한계는 모두에 적용되며 날짜, 컨텍스트, 도구가 다릅니다.
+- **LLM은 특정 최종 날짜가 있는 데이터로 학습됩니다 — 지식 컷오프 또는 학습 컷오프라고 알려져 있습니다.** 그 날짜 이후의 모든 이벤트, 가격 변동, 신제품 출시 또는 규정 업데이트는 모델에게 보이지 않습니다.
+- 공개된 지식 컷오프: GPT-6.3 Astra(OpenAI)는 2026년 5월 18일, Claude Opus 5.5(Anthropic)는 2026년 6월(신뢰할 수 있는 컷오프), Gemini 4(Google DeepMind)는 2026년 3월입니다.
+- **LLM은 통계적 확률을 기반으로 다음 토큰을 예측합니다 — 어떤 데이터베이스에도 사실을 확인하지 않습니다.** 이로 인해 환각이 발생합니다: 완전한 자신감으로 전달되는 허위 또는 조작된 주장. 꾸며낸 인용, 가짜 URL, 잘못된 통계, 잘못된 전기적 세부 사항이 일반적인 형태입니다.
+- **LLM에는 실제 작업 메모리가 없습니다 — 토큰 예측 사이에 중간 결과를 유지할 수 없습니다.** 산술, 논리, 추론 작업에서 이는 누적 오류를 생성합니다: 모델이 3단계에서 잘못 계산하고 4-8단계의 잘못된 기반 위에 구축할 수 있습니다.
+- **주요 우회법: Chain-of-thought 프롬프팅.** "최종 답을 주기 전에 단계별로 생각하세요"를 추가하거나 단계를 명시적으로 번호를 매깁니다. 이는 추론을 모델의 컨텍스트 윈도우로 외부화하여 중간 단계를 볼 수 있고 검증 가능하게 만듭니다.
+- **우회법: 도구 호출/함수 호출.** 최신 LLM API(GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon)는 도구 사용을 지원하며 모델이 개발자 정의 함수 실행을 요청할 수 있습니다. 모델은 구조화된 도구 호출을 생성하고, 코드가 실제 행동을 실행하여 결과를 모델에 반환합니다.
+- **범용 LLM의 학습 말뭉치는 주로 영어 인터넷 콘텐츠로 구성됩니다.** 이는 모델의 지식, 추론 스타일, 문화적 가정에 체계적인 편향을 만듭니다.
+- **LLM은 기본 진실에 대한 접근이 없습니다.** 생성하는 것이 사실적으로 정확한지 검증할 수 없습니다 — 학습 패턴과 일관성이 있는지만 평가할 수 있습니다. 잘못된 주장은 올바른 주장만큼 내부적으로 일관될 수 있습니다.
+- **보조 우회법: 자기 비판 프롬프팅.** 초기 출력 후 모델에게 불일치에 대해 자체 출력을 검토하도록 요청합니다: "답변을 검토하세요. 제공된 컨텍스트에서 잘못되었거나 검증할 수 없는 주장을 식별하세요." 모델은 성찰을 요청받을 때 자신의 오류를 자주 감지합니다.
+- 원인, 심각도, 주요 해결책으로 정리한 여덟 가지 한계입니다.
+- **여덟 가지 한계는 실재하지만, 일반적인 경고가 문제를 과장하는 상황도 있습니다.** 예외를 아는 것은 원칙을 아는 것만큼 유용합니다.
+- **안정적인 분야에서는 컷오프의 영향이 작습니다.** 컷오프는 시사, 새 출시, 바뀌는 가격에서 중요합니다. 정립된 물리학과 수학, 고전 문학, 오랫동안 안정적인 소프트웨어 API는 2026년 컷오프여도 실질적 손해가 작아 검색이 필요 없는 경우가 많습니다.
+- **환각은 생성 작업에서는 장점이 됩니다.** 인용을 지어내는 그 원리가 비유, 이름, 창의적 변형도 만듭니다. 생성물을 사실로 다룰 때 문제가 되므로 창작과 사실 조회를 분리하십시오.
+- **추론 모드가 추론 격차를 줄였습니다.** GPT-6.3 Astra는 low부터 max까지 추론 강도를 제공하고 Claude Opus 5.5는 적응형 사고를 사용합니다. 둘 다 답하기 전에 중간 추론에 토큰을 더 써서 다단계 작업에 도움이 되지만, 결과는 여전히 확인해야 합니다.
+- **중간 정보 손실 문제는 위치에 따라 다릅니다.** Liu et al. (2023)은 핵심 정보가 긴 컨텍스트 중간에 있으면 정확도가 떨어짐을 보였습니다. 처음이나 끝에 두면 영향이 줄어듭니다. 최신 장문 모델은 다르게 동작할 수 있으므로 자신의 문서로 시험하십시오.
+- **자기 일관성 프롬프팅은 검증 격차를 일부 메웁니다.** 여러 추론 경로를 만들고 가장 많이 나온 답을 고르는 방법(Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171))은 논문에서 GSM8K 정확도를 일반 chain-of-thought보다 17.9퍼센트포인트 높였습니다. 외부 검증을 대신하지는 않습니다.
+- 한계를 고려한 프롬프트 — 나쁜 예와 좋은 예
+- 같은 요청도 한계를 무시하면 실패하고 고려하면 성공합니다.
+- [나쁜 프롬프트] "GPT-6.3 Astra의 현재 가격은?"
+- 이 프롬프트는 모델에게 없는 실시간 지식을 전제합니다.
+- 이 프롬프트는 지식 컷오프를 무시합니다. OpenAI는 GPT-6.3 Astra를 2026년 5월 18일로 밝히며 그 뒤 가격이 바뀌었을 수 있습니다. 모델은 자신 있게 오래된 답을 낼 수 있습니다.
+- [좋은 프롬프트] "OpenAI가 GPT-6.3 Astra에 일반적으로 적용하는 요금 구조(입력 토큰, 출력 토큰, 배치)를 설명해 주세요. 학습 데이터가 최신 요금을 반영하지 않을 수 있음을 알고 있으며, 설명을 읽은 뒤 platform.openai.com에서 정확한 수치를 확인하겠습니다."
+- 특히 유용한 기법은 [chain-of-thought](/ko/prompt-engineering/chain-of-thought-prompting)와 [RAG](/ko/prompt-engineering/rag-explained)입니다.
+- **프롬프트를 쓰기 전에 해당하는 한계를 파악하십시오.** 사실 확인은 컷오프와 환각, 다단계는 추론, 긴 문서는 컨텍스트, 여러 세션은 메모리입니다.
+- **맥락을 명시적으로 제공하십시오.** 필요한 사실과 문서를 붙여 넣고 최신 지식을 가정하지 마십시오.
+- **추론 작업에는 chain-of-thought를 쓰십시오.** "단계별로 생각하세요"를 덧붙입니다.
+- **모델에게 불확실성을 표시하게 하십시오.** "특정 사실이 확실하지 않으면 추측하지 말고 그렇다고 말하세요"라고 덧붙입니다. 자신 있는 추측의 위험은 줄지만 없어지지는 않습니다.
+- **게시 전에 검증하십시오.** 수치, 날짜, 인용, 사양을 1차 소스로 확인합니다.
+- 본문의 개념 정의이며 [프롬프트 엔지니어링 용어집](/ko/prompt-engineering/prompt-engineering-glossary)으로 연결됩니다.
+- **[지식 컷오프](/ko/prompt-engineering/prompt-engineering-glossary)** — 그 이후의 학습 데이터가 없는 날짜입니다. 이후의 일은 프롬프트에 붙여 넣거나 검색 도구를 주지 않으면 모델이 알 수 없습니다. GPT-6.3 Astra: 2026년 5월, Claude Opus 5.5: 2026년 6월, Gemini 4: 2026년 3월.
+- **[환각](/ko/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 사실 조회가 아닌 토큰 예측 때문에 생기는, 자신 있지만 틀리거나 지어낸 출력입니다.
+- **[컨텍스트 윈도우](/ko/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 시스템 프롬프트, 대화 기록, 검색 문서를 포함해 모델이 한 번에 처리할 수 있는 최대 토큰 수입니다. GPT-6.3 Astra: 105만, Claude Opus 5.5와 Gemini 4 Neon: 100만.
+- **[Tool use / function calling](/ko/prompt-engineering/prompt-engineering-glossary#agents-orchestration)** — 검색이나 코드 실행 같은 외부 함수를 호출하는 기능입니다.
+- **[Chain-of-thought (CoT)](/ko/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 답하기 전에 단계별로 추론하게 하는 기법입니다.
+- **[RAG](/ko/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 외부 문서를 검색해 프롬프트에 넣는 구조입니다.
+- **[학습 편향](/ko/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — 학습 데이터 불균형에서 생기는 체계적 왜곡입니다.
+- **LLM의 한계는 구조적으로 보편적이지만 언어, 지역, 규제에 따라 심각도가 다릅니다.** EU AI Act는 고위험 AI 시스템 제공자에게 사용 설명서에 능력과 한계를 기재하도록 요구합니다([제13조](https://artificialintelligenceact.eu/article/13/)). 적용 시점은 사례별로 확인해야 합니다.
+- 한국에서는 개인정보를 다룰 때 개인정보 보호법(PIPA)상 의무와 개인정보보호위원회의 안내를 검토하고, 환각과 편향 위험을 내부 문서에 남기는 것이 좋습니다.
+- 일본어 중심의 Fujitsu Takane이나 한국어 중심의 NAVER HyperCLOVA X에도 컷오프, 환각, 컨텍스트 한도, 실제 행동 불가라는 제약은 동일하게 적용됩니다.
+- [RAG 설명](/ko/prompt-engineering/rag-explained) — 지식 컷오프 및 환각에 대한 주요 우회법
+- [AI 환각 — AI가 내용을 지어내는 이유](/ko/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — 한계 2에 대한 심층 분석
+- [LLM이 실제로 작동하는 방식](/ko/prompt-engineering/how-llms-actually-work) — 이러한 한계를 만드는 트랜스포머 아키텍처, 토크나이제이션, RLHF
+- LLM은 실시간 데이터에 접근하거나, 자체 출력을 검증하거나, 세션 간 메모리를 유지하거나, 스캐폴딩 도구 없이 실제 세계 행동을 수행하거나, chain-of-thought 프롬프팅 없이 다단계 논리를 통해 안정적으로 추론할 수 없습니다. 이것들은 모든 모델에 적용되는 구조적 제약사항입니다.
+- GPT-6.3 Astra는 인터넷에 접속할 수 있습니까?
+- 모델 자체로는 접속할 수 없습니다. 학습 데이터는 2026년 5월 18일까지입니다. OpenAI API에서는 웹 검색 도구를 켠 경우에만 검색하며, ChatGPT는 질문에 필요하면 검색할 수 있습니다. 답을 최신 정보로 보기 전에 어느 경우인지 확인해야 합니다.
+- GPT-6.3, Claude, Gemini의 지식 컷오프는 어떻게 다릅니까?
+- 각 업체는 GPT-6.3 Astra를 2026년 5월 18일, Claude Opus 5.5를 2026년 6월(신뢰할 수 있는 지식 컷오프), Gemini 4를 2026년 3월로 밝힙니다. 컷오프에 가까운 사건은 수집 당시 관련 글이 적어 부정확할 수 있습니다.
+- 프롬프팅은 한계의 영향을 줄이지만 제거하지는 않습니다. Chain-of-thought 프롬프팅은 추론 정확도를 개선합니다. 프롬프트에 사실을 제공하면 지식 컷오프를 완화합니다. 명시적 불확실성 지시는 환각 자신감을 줄입니다. 그러나 프롬프팅은 모델에게 실시간 데이터 접근, 실제 메모리, 또는 실제 세계 행동 능력을 부여할 수 없습니다.
+- 네. 파인튜닝은 스타일, 도메인 초점, 또는 지시 따르기 동작을 조정합니다 — 실시간 데이터 접근, 실제 추론 또는 지속적 메모리를 추가하지 않습니다. 파인튜닝된 GPT-6.3 Astra는 기본 모델과 동일한 지식 컷오프와 환각 위험을 유지합니다.
+- 버그는 소프트웨어 업데이트로 수정할 수 있는 의도하지 않은 결함입니다. 한계는 모델이 작동하는 방식의 구조적 특성입니다. 환각, 지식 컷오프, 컨텍스트 윈도우 제한은 한계입니다 — 트랜스포머 아키텍처와 학습 프로세스에서 발생하며 패치로 수정할 수 없고 시스템 설계를 통해서만 해결할 수 있습니다.
+- 여덟 가지 구조적 한계를 없애는 모델은 없습니다. GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon은 모두 약 100만 토큰의 컨텍스트를 제공하므로 이 항목으로는 차이가 나지 않으며, 세 모델 중 공개 컷오프가 가장 최근인 것은 Claude Opus 5.5(2026년 6월)입니다. 직접 작업으로 시험하고 가장 문제가 되는 한계를 기준으로 고르십시오.
+- 오픈 웨이트 모델과 독점 모델의 한계는 어떻게 다릅니까?
+- 오픈 웨이트 모델(Llama 4, Mistral, Qwen)과 독점 모델(GPT-6.3, Claude, Gemini)은 같은 구조적 한계를 가집니다. 오픈 웨이트 모델은 자체 하드웨어에서 실행할 수 있지만 검색과 도구는 직접 붙여야 하며, 컷오프 차이도 큽니다. Meta는 Llama 4 Scout를 2024년 8월로 밝힙니다.
+- LLM은 이미지를 생성하거나 읽을 수 있습니까?
+- 텍스트 전용 LLM은 텍스트만 출력합니다. 현재 많은 모델이 이미지 입력도 받지만 한계가 있습니다. [Anthropic의 비전 문서](https://platform.claude.com/docs/en/build-with-claude/vision)에 따르면 Claude는 물체 수를 잘못 셀 수 있고, 위치는 대략적이며, 화질이 낮거나 회전되었거나 매우 작은 이미지에서 틀릴 수 있습니다. 이미지 생성에는 [OpenAI의 GPT Image](https://developers.openai.com/api/docs/guides/image-gen
+- LLM은 긴 계산을 정확하게 할 수 있습니까?
+- 단독으로는 믿기 어렵습니다. 모델은 계산 절차를 실행하는 것이 아니라 패턴으로 숫자를 예측하므로 큰 곱셈이나 세로셈이 틀릴 수 있습니다. 풀이 과정을 요청하면 도움이 되며, 정확한 결과가 필요하면 코드를 작성하게 해 코드 실행 도구로 돌리십시오.
+- 컨텍스트 윈도우와 지식 컷오프는 같은 것입니까?
+- 아닙니다. 지식 컷오프는 학습 데이터가 끝나는 날짜입니다. 컨텍스트 윈도우는 한 번의 요청에서 모델이 읽을 수 있는 글의 양으로, 프롬프트와 붙여 넣은 문서를 포함합니다. 최신 문서를 붙여 넣으면 그 사실에 대해서는 컷오프를 우회할 수 있지만 컷오프 자체는 바뀌지 않습니다.
+- 거절은 여덟 가지 구조적 한계에 해당하지 않습니다. 안전성 학습과 제공업체 규정, 예를 들어 [Anthropic 사용 정책](https://www.anthropic.com/legal/aup)과 [OpenAI 사용 정책](https://openai.com/policies/usage-policies/)에서 비롯됩니다. 정당한 작업이라면 맥락과 목적을 분명히 밝히고, 계속 거절되면 정책을 확인하십시오.
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — 컨텍스트 윈도우와 지식 컷오프
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — GPT-6.3 Astra의 컨텍스트, 컷오프, 도구
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — 컨텍스트와 2026년 3월 컷오프
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — 컨텍스트 길이와 데이터 시점
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — 이미지 이해의 알려진 한계
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — 자기 일관성 결과
+
+## 2026-12-13 (vs origin/main)
+- Large language models have eight hard limits that no amount of fine-tuning, scaling, or prompt engineering can eliminate: no real-time data, confident hallucinations, weak multi-step reasoning, context window caps, no memory, no real-world actions, training bias, and no self-verification. Every mode
+- Root cause: transformer attention has a hard token cap. Severity: medium for long documents. Context caps: GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Workaround: RAG, chunking, summarization.
+- Root cause: LLMs output text only by default. Severity: high for autonomous tasks. Workaround: tool use / function calling available in GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Neon.
+- Root cause: training corpus is primarily English-language and Western internet content. Severity: medium, varies by language and domain. Workaround: provide domain-specific context, terminology, and examples explicitly in the prompt.
+- Context windows cap every session: GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens
+- Needs a separate image model, such as GPT Image or Nano Banana
+- Runs on your own hardware
+- **Every LLM has a training cutoff date, and the model has no knowledge of events, prices, papers, or product versions released after that date unless external retrieval is added.** OpenAI lists a cutoff of 18 May 2026 for GPT-6.3 Astra. Anthropic lists a reliable knowledge cutoff of June 2026 for Cl
+- Models also have sparse knowledge of events *close to* their cutoff, because less has been written about them when the training data is collected. A model with a May 2026 cutoff may have thin coverage of the spring 2026 months.
+- **LLMs generate statistically plausible tokens, not verified facts — when the training signal for a specific fact is thin, the model produces a confident-sounding fabrication.** This applies to every model including GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Neon. For a deep dive, see [AI Hallucin
+- **Every LLM session has a hard token limit — GPT-6.3 Astra at 1.05M tokens, Claude Opus 5.5 and Gemini 4 Neon at 1M tokens — and accuracy on earlier content can degrade as the window fills.** See [Context Windows Explained](/prompt-engineering/context-windows-explained-why-ai-forgets) for a full bre
+- The "lost in the middle" problem: Liu et al. (2023) found that the models they tested retrieved information from the middle of a long context markedly less accurately than from the beginning or end. A 1M token window does not mean uniform attention across all 1M tokens.
+- Performance is often highest when relevant information occurs at the beginning or end of the input context, and significantly degrades when models must access relevant information in the middle of long contexts, even for explicitly long-context models.
+- Tool use (also called function calling) — available in GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Neon — lets a model output structured function calls that an application intercepts and executes. The model still cannot take action on its own; it can only emit structured text that triggers external
+- **LLMs inherit the biases, gaps, and skews of their training data — primarily English-language and Western internet content.** Performance on non-English queries, non-Western cultural contexts, and minority-language topics is structurally weaker.
+- This is relevant for international teams: GPT-6.3 Astra, Claude Opus 5.5, and Gemini 4 Neon can be expected to produce stronger outputs in English than in lower-resource languages. Technical terminology in niche domains (specific industries, local legal systems, regional dialects) may be poorly repr
+- **The eight structural limitations are real, but each has at least one scenario where the conventional warning overstates the problem — or where newer reasoning methods have partially closed the gap.** Knowing the exceptions is as important as knowing the rule.
+- **Knowledge cutoff matters little for stable-domain questions.** It matters for current events, recent releases, and changing prices. For established physics, mathematics, classical literature, and long-stable software APIs, a cutoff in 2026 carries little practical penalty, so retrieval is often un
+- **Hallucination is a feature for generative tasks.** The same token-prediction mechanism that fabricates citations also generates novel metaphors, product names, and creative variations that no retrieval system could produce. Designers, copywriters, and product teams often want LLM "confabulation" —
+- **Reasoning modes have narrowed the reasoning gap.** GPT-6.3 Astra offers reasoning effort levels from low to max, and Claude Opus 5.5 uses adaptive thinking. Both spend extra tokens on intermediate reasoning before answering, which helps on multi-step tasks, but the results still need checking.
+- **The "lost in the middle" context problem depends on position.** Liu et al. (2023) showed that accuracy drops when the critical information sits in the middle of a long context. Placing key facts at the start or end reduces the effect. Newer long-context models may behave differently, so test with 
+- **Self-consistency prompting partially addresses the reasoning and self-check gap.** Sampling several reasoning paths and taking the most frequent answer (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171
+- [Bad Prompt] "What\'s the current pricing for GPT-6.3 Astra?"
+- This prompt assumes real-time knowledge the model does not have. The model can state outdated or fabricated pricing with confidence.
+- This prompt ignores the knowledge cutoff limitation. OpenAI lists a cutoff of 18 May 2026 for GPT-6.3 Astra, and pricing may have changed since then. The model can generate an answer that sounds authoritative but is out of date.
+- [Good Prompt] "Explain the typical pricing structure OpenAI uses for GPT-6.3 Astra (input tokens, output tokens, batching). Note: I know your training data may not reflect the latest rates — I\'ll verify the exact current numbers at platform.openai.com after reading your explanation."
+- **Instruct the model to signal uncertainty.** Add a line like: "If you are not certain about a specific fact, say so explicitly rather than guessing." This lowers the risk of confident guesses but does not remove it.
+- **[Knowledge Cutoff](/prompt-engineering/prompt-engineering-glossary)** — The date beyond which a model has no training data. Any event, pricing change, or release after this date is invisible to the model unless you paste it into the prompt or give it a search tool. GPT-6.3 Astra: May 2026; Claude 
+- **[Context Window](/prompt-engineering/prompt-engineering-glossary#core-concepts)** — The maximum number of tokens (words + punctuation) the model can process at once, including system prompt, conversation history, and retrieved documents. GPT-6.3 Astra: 1.05M tokens; Claude Opus 5.5 and Gemini 4 Ne
+- **[Training Bias](/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Systematic skew in model outputs caused by imbalances in training data — primarily English-language and Western internet content. Non-English and niche-domain tasks are structurally weaker across all major models
+- **LLM limitations are universal in structure but vary in severity by language, region, and regulatory environment.** The EU AI Act requires providers of high-risk AI systems to describe capabilities and limitations in the instructions for use ([Article 13](https://artificialintelligenceact.eu/articl
+- Models developed in China, such as Baidu ERNIE and Alibaba Qwen, share the same structural limits. Their strength on Chinese-language topics does not remove knowledge cutoffs, hallucination, or reasoning constraints.
+- Japanese-developed models such as Fujitsu Takane and Korean models such as NAVER HyperCLOVA X are built with their home languages in mind. Cutoff dates, hallucination, context windows, and the lack of real-world action apply to them as well.
+- LLMs cannot access real-time data, verify their own outputs, retain memory across sessions, take real-world actions without tool scaffolding, or reason reliably through multi-step logic without chain-of-thought prompting. These are structural limits applying to every model — GPT-6.3 Astra, Claude Op
+- Can GPT-6.3 Astra access the internet?
+- Not by itself: its training data ends on 18 May 2026. Through the OpenAI API it searches the web only when you enable the web search tool, and ChatGPT can search the web when a question calls for it. Confirm which of these applies before you assume an answer is current.
+- How do knowledge cutoffs differ between GPT-6.3, Claude, and Gemini?
+- The vendors list 18 May 2026 for GPT-6.3 Astra, June 2026 for Claude Opus 5.5 (reliable knowledge cutoff), and March 2026 for Gemini 4. Knowledge of events close to a cutoff can be imprecise because less was written about them when the training data was collected.
+- Yes. Fine-tuning adjusts style, domain focus, or instruction-following behavior — it does not add real-time data access, true reasoning, or persistent memory. A fine-tuned GPT-6.3 Astra retains the same knowledge cutoff and hallucination risk as the base model.
+- No model removes any of the eight structural limits. GPT-6.3 Astra, Claude Opus 5.5 and Gemini 4 Neon all offer context windows of about 1M tokens, so context size no longer separates them, and Claude Opus 5.5 lists the latest cutoff of the three (June 2026). Test on your own task and choose by the 
+- How do limitations differ between open-weight and proprietary models?
+- Open-weight models (Llama 4, Mistral, Qwen) and proprietary models (GPT-6.3, Claude, Gemini) share the same structural limits. Open-weight models can run on your own hardware, but you add retrieval and tools yourself, and cutoffs differ widely: Meta lists August 2024 for Llama 4 Scout.
+- Can LLMs generate or read images?
+- A text-only LLM outputs text. Many current models also accept images as input, but reading them has limits: [Anthropic\'s vision documentation](https://platform.claude.com/docs/en/build-with-claude/vision) says Claude can miscount objects, gives only approximate positions, and can err on low-quality
+- Can LLMs do long arithmetic reliably?
+- Not on their own. A model predicts digits from patterns rather than running a calculation procedure, so long multiplication or column arithmetic can go wrong. Asking for step-by-step working helps; for exact results, let the model write code and run it in a code execution tool.
+- Is the context window the same as the knowledge cutoff?
+- No. The knowledge cutoff is the date the training data ends. The context window is how much text the model can read in one request, including your prompt and pasted documents. Pasting newer documents works around the cutoff for those facts, but does not move the cutoff.
+- Why do LLMs refuse some topics?
+- Refusals are not one of the eight structural limits. They come from safety training and the provider\'s rules, such as the [Anthropic usage policy](https://www.anthropic.com/legal/aup) and the [OpenAI usage policies](https://openai.com/policies/usage-policies/). For legitimate work, state the contex
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — context windows and knowledge cutoffs
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — context window, cutoff and tools for GPT-6.3 Astra
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — context window and March 2026 cutoff
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — context length and data cutoff
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — documented limits of image understanding
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — self-consistency results
+- Große Sprachmodelle haben acht harte Grenzen, die kein Fine-Tuning, kein Skalieren und kein Prompt Engineering beseitigen kann: kein Echtzeitzugriff, Halluzinationen, schwaches mehrstufiges Reasoning, Kontextfenster-Limits, kein Gedächtnis, keine Aktionen, Trainingsbias und keine Selbstverifikation.
+- Ursache: Transformer-Attention hat ein hartes Token-Limit. Schweregrad: mittel für lange Dokumente. Kontextlimits: GPT-6.3 Astra 1,05 Mio., Claude Opus 5.5 1 Mio., Gemini 4 Neon 1 Mio. Tokens. Workaround: RAG, Chunking, Zusammenfassung.
+- Ursache: LLMs geben standardmäßig nur Text aus. Schweregrad: hoch für autonome Aufgaben. Workaround: Tool-Use / Function Calling verfügbar in GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon.
+- Ursache: Trainingskorpus ist primär englischsprachige und westliche Internetinhalte. Schweregrad: mittel, variiert je nach Sprache und Domäne. Workaround: domänenspezifischen Kontext, Terminologie und Beispiele explizit im Prompt bereitstellen.
+- Kontextfenster begrenzen jede Sitzung: GPT-6.3 Astra 1,05 Mio., Claude Opus 5.5 1 Mio., Gemini 4 Neon 1 Mio. Tokens
+- Braucht ein eigenes Bildmodell, z. B. GPT Image oder Nano Banana
+- Läuft auf eigener Hardware
+- **Jedes LLM hat ein Trainings-Cutoff-Datum, und das Modell weiß nichts über Ereignisse, Preise, Forschungsarbeiten oder Produktversionen danach, sofern kein externes Retrieval hinzugefügt wird.** OpenAI nennt für GPT-6.3 Astra den 18. Mai 2026. Anthropic nennt für Claude Opus 5.5 einen zuverlässigen
+- Auch über Ereignisse *kurz vor* dem Cutoff wissen Modelle wenig, weil darüber bei der Datensammlung noch wenig geschrieben war. Ein Modell mit Cutoff Mai 2026 kann das Frühjahr 2026 nur dünn abdecken.
+- **LLMs generieren statistisch plausible Tokens, keine verifizierten Fakten — wenn das Trainings-Signal für einen spezifischen Fakt dünn ist, produziert das Modell eine selbstbewusst klingende Erfindung.** Dies gilt für jedes Modell, einschließlich GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon. Fü
+- **Jede LLM-Sitzung hat ein hartes Token-Limit — GPT-6.3 Astra bei 1,05 Mio. Tokens, Claude Opus 5.5 und Gemini 4 Neon bei 1 Mio. Tokens — und die Genauigkeit bei früheren Inhalten kann sinken, wenn sich das Fenster füllt.** Siehe [Kontextfenster erklärt](/de/prompt-engineering/context-windows-explai
+- Das "Lost in the Middle"-Problem: Liu et al. (2023) stellten fest, dass die getesteten Modelle Informationen aus der Mitte eines langen Kontexts deutlich ungenauer abriefen als vom Anfang oder Ende. Ein 1M-Token-Fenster bedeutet keine einheitliche Aufmerksamkeit über alle 1M Tokens.
+- Die Leistung ist oft am höchsten, wenn relevante Informationen am Anfang oder Ende des Eingabekontexts auftreten, und verschlechtert sich erheblich, wenn Modelle auf relevante Informationen in der Mitte langer Kontexte zugreifen müssen, auch bei explizit langen Kontextmodellen.
+- Tool-Use (auch Function Calling genannt) — verfügbar in GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon — lässt ein Modell strukturierte Funktionsaufrufe ausgeben, die eine Anwendung abfängt und ausführt. Das Modell kann immer noch keine Aktionen eigenständig durchführen; es kann nur strukturierten
+- **LLMs erben die Biases, Lücken und Verzerrungen ihrer Trainingsdaten — primär englischsprachige und westliche Internetinhalte.** Die Leistung bei nicht-englischen Anfragen, nicht-westlichen kulturellen Kontexten und Minderheitensprachthemen ist strukturell schwächer.
+- Das ist relevant für internationale Teams: GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon dürften auf Englisch stärkere Ausgaben liefern als in ressourcenärmeren Sprachen. Technische Terminologie in Nischendomänen (spezifische Branchen, lokale Rechtssysteme, regionale Dialekte) kann in den Trainin
+- **Die acht strukturellen Einschränkungen sind real, aber jede hat mindestens ein Szenario, in dem die konventionelle Warnung das Problem übertreibt — oder wo neuere Reasoning-Methoden die Lücke teilweise geschlossen hat.** Die Ausnahmen zu kennen ist genauso wichtig wie die Regel zu kennen.
+- **Bei stabilen Wissensgebieten spielt der Cutoff kaum eine Rolle.** Er zählt bei aktuellen Ereignissen, neuen Releases und veränderlichen Preisen. Bei etablierter Physik, Mathematik, klassischer Literatur und lange stabilen Software-APIs schadet ein Cutoff aus 2026 in der Praxis wenig, Retrieval ist
+- **Halluzination ist ein Feature für generative Aufgaben.** Derselbe Token-Vorhersage-Mechanismus, der Zitate erfindet, generiert auch neue Metaphern, Produktnamen und kreative Variationen, die kein Retrieval-System produzieren könnte. Designer, Texter und Produktteams wollen oft LLM-"Konfabulation" 
+- **Reasoning-Modi haben die Schlussfolgerungslücke verringert.** GPT-6.3 Astra bietet Reasoning-Stufen von low bis max, Claude Opus 5.5 nutzt adaptives Thinking. Beide verbrauchen vor der Antwort zusätzliche Tokens für Zwischenschritte. Das hilft bei mehrstufigen Aufgaben, die Ergebnisse müssen Sie t
+- **Das „Lost in the Middle“-Problem hängt von der Position ab.** Liu et al. (2023) zeigten, dass die Genauigkeit sinkt, wenn die entscheidende Information in der Mitte eines langen Kontexts steht. Wichtige Fakten an Anfang oder Ende zu setzen mindert den Effekt. Neuere Long-Context-Modelle können sic
+- **Self-Consistency-Prompting schließt die Prüflücke teilweise.** Mehrere Lösungswege zu erzeugen und die häufigste Antwort zu wählen (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)), steigerte im Pape
+- [Bad Prompt] "What\'s the current pricing for GPT-6.3 Astra?"
+- Dieser Prompt setzt Echtzeit-Wissen voraus, das das Modell nicht hat. Das Modell kann veraltete oder erfundene Preise selbstbewusst angeben.
+- Dieser Prompt ignoriert den Wissens-Cutoff. OpenAI nennt für GPT-6.3 Astra den 18. Mai 2026, die Preise können sich seitdem geändert haben. Das Modell kann eine überzeugend klingende, aber veraltete Antwort liefern.
+- [Guter Prompt] "Erklären Sie die typische Preisstruktur von OpenAI für GPT-6.3 Astra (Input-Tokens, Output-Tokens, Batching). Hinweis: Ihre Trainingsdaten bilden möglicherweise nicht die neuesten Tarife ab — ich prüfe die genauen aktuellen Zahlen nach Ihrer Erklärung auf platform.openai.com."
+- **Weisen Sie das Modell an, Unsicherheit zu signalisieren.** Ergänzen Sie z. B.: „Wenn Sie sich bei einem Fakt nicht sicher sind, sagen Sie das ausdrücklich, statt zu raten.“ Das senkt das Risiko selbstbewusster Vermutungen, beseitigt es aber nicht.
+- **[Wissens-Cutoff](/de/prompt-engineering/prompt-engineering-glossary)** — Das Datum, ab dem ein Modell keine Trainingsdaten mehr hat. Ereignisse, Preisänderungen oder Releases danach sind unsichtbar, sofern Sie sie nicht in den Prompt einfügen oder ein Such-Tool bereitstellen. GPT-6.3 Astra: Mai 20
+- **[Kontextfenster](/de/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Die maximale Zahl von Tokens (Wörter + Satzzeichen), die das Modell gleichzeitig verarbeiten kann, inklusive System-Prompt, Gesprächsverlauf und abgerufener Dokumente. GPT-6.3 Astra: 1,05 Mio. Tokens; Claude Opu
+- **[Trainings-Bias](/de/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Systematische Verzerrung in Modellausgaben, verursacht durch Ungleichgewichte in Trainingsdaten — primär englischsprachige und westliche Internetinhalte. Nicht-englische und Nischendomänen-Aufgaben sind struk
+- **LLM-Einschränkungen sind strukturell universell, ihr Gewicht hängt aber von Sprache, Region und Regulierung ab.** Der EU AI Act verlangt von Anbietern hochriskanter KI-Systeme, Fähigkeiten und Grenzen in der Betriebsanleitung zu beschreiben ([Artikel 13](https://artificialintelligenceact.eu/articl
+- In China entwickelte Modelle wie Baidu ERNIE und Alibaba Qwen haben dieselben strukturellen Grenzen. Stärken bei chinesischsprachigen Themen beseitigen weder Wissens-Cutoff noch Halluzinationen oder Reasoning-Schwächen.
+- Japanische Modelle wie Fujitsu Takane und koreanische wie NAVER HyperCLOVA X sind auf ihre Landessprachen ausgerichtet. Cutoff-Daten, Halluzination, Kontextfenster und fehlende Echtwelt-Aktionen gelten auch für sie.
+- LLMs können nicht auf Echtzeitdaten zugreifen, ihre eigenen Ausgaben überprüfen, Gedächtnis über Sitzungen hinweg behalten, ohne Tool-Gerüst Echtwelt-Aktionen durchführen oder zuverlässig durch mehrstufige Logik ohne Chain-of-Thought-Prompting schlussfolgern. Dies sind strukturelle Grenzen, die für 
+- Kann GPT-6.3 Astra auf das Internet zugreifen?
+- Nicht von selbst: Die Trainingsdaten enden am 18. Mai 2026. Über die OpenAI-API durchsucht das Modell das Web nur, wenn Sie das Websuche-Tool aktivieren; ChatGPT kann bei passenden Fragen im Web suchen. Klären Sie, was zutrifft, bevor Sie eine Antwort für aktuell halten.
+- Wie unterscheiden sich die Wissens-Cutoffs von GPT-6.3, Claude und Gemini?
+- Die Anbieter nennen den 18. Mai 2026 für GPT-6.3 Astra, Juni 2026 für Claude Opus 5.5 (zuverlässiger Wissens-Cutoff) und März 2026 für Gemini 4. Wissen über Ereignisse nahe am Cutoff kann ungenau sein, weil darüber bei der Datensammlung noch wenig geschrieben war.
+- Ja. Fine-Tuning passt Stil, Domänenfokus oder instruktionsfolgendes Verhalten an — es fügt keinen Echtzeit-Datenzugang, echtes Schlussfolgern oder dauerhaftes Gedächtnis hinzu. Ein fein abgestimmtes GPT-6.3 Astra behält den gleichen Wissens-Cutoff und das gleiche Halluzinationsrisiko wie das Basismo
+- Kein Modell beseitigt eine der acht strukturellen Grenzen. GPT-6.3 Astra, Claude Opus 5.5 und Gemini 4 Neon bieten alle Kontextfenster von etwa 1 Mio. Tokens, die Kontextgröße trennt sie also nicht mehr; Claude Opus 5.5 nennt den jüngsten Cutoff der drei (Juni 2026). Testen Sie mit Ihrer Aufgabe und
+- Wie unterscheiden sich die Grenzen von Open-Weight- und proprietären Modellen?
+- Open-Weight-Modelle (Llama 4, Mistral, Qwen) und proprietäre Modelle (GPT-6.3, Claude, Gemini) haben dieselben strukturellen Grenzen. Open-Weight-Modelle können auf eigener Hardware laufen, Retrieval und Tools ergänzen Sie dann selbst. Die Cutoffs liegen weit auseinander: Meta nennt für Llama 4 Scou
+- Können LLMs Bilder erzeugen oder lesen?
+- Ein reines Text-LLM gibt nur Text aus. Viele aktuelle Modelle nehmen auch Bilder als Eingabe, mit Grenzen: Laut [Anthropics Vision-Dokumentation](https://platform.claude.com/docs/en/build-with-claude/vision) kann Claude Objekte falsch zählen, Positionen nur ungefähr angeben und bei schlechten, gedre
+- Können LLMs zuverlässig schriftlich rechnen?
+- Nicht allein. Ein Modell sagt Ziffern aus Mustern voraus, statt ein Rechenverfahren auszuführen; lange Multiplikationen oder Spaltenrechnungen können daher falsch sein. Schrittweises Rechnen hilft; für exakte Ergebnisse lassen Sie das Modell Code schreiben und in einem Code-Ausführungs-Tool laufen.
+- Ist das Kontextfenster dasselbe wie der Wissens-Cutoff?
+- Nein. Der Wissens-Cutoff ist das Datum, an dem die Trainingsdaten enden. Das Kontextfenster ist die Textmenge, die das Modell in einer Anfrage lesen kann, inklusive Prompt und eingefügter Dokumente. Neuere Dokumente einzufügen umgeht den Cutoff für diese Fakten, verschiebt ihn aber nicht.
+- Warum lehnen LLMs manche Themen ab?
+- Ablehnungen gehören nicht zu den acht strukturellen Grenzen. Sie kommen aus dem Sicherheitstraining und den Regeln des Anbieters, etwa der [Anthropic Usage Policy](https://www.anthropic.com/legal/aup) und den [OpenAI-Nutzungsrichtlinien](https://openai.com/policies/usage-policies/). Nennen Sie bei l
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — Kontextfenster und Wissens-Cutoffs
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — Kontextfenster, Cutoff und Tools von GPT-6.3 Astra
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — Kontextfenster und Cutoff März 2026
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — Kontextlänge und Datenstand
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — dokumentierte Grenzen beim Bildverstehen
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — Ergebnisse zu Self-Consistency
+- Los grandes modelos de lenguaje tienen ocho límites estrictos que ninguna cantidad de fine-tuning, escala o prompt engineering puede eliminar: sin datos en tiempo real, alucinaciones confiadas, razonamiento débil de varios pasos, límites del context window, sin memoria, sin acciones en el mundo real
+- Causa raíz: la atención del transformer tiene un límite estricto de tokens. Severidad: media para documentos largos. Límites: GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Workaround: RAG, chunking, resumen.
+- Causa raíz: los LLMs por defecto solo producen texto. Severidad: alta para tareas autónomas. Workaround: uso de herramientas/function calling disponible en GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Neon.
+- Causa raíz: el corpus de entrenamiento es principalmente contenido en inglés y occidental de internet. Severidad: media, varía según el idioma y el dominio. Workaround: proporcionar contexto, terminología y ejemplos específicos del dominio explícitamente en el prompt.
+- Estas restricciones aplican universalmente: GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon, Llama 4 Scout, Mistral Large y todos los modelos de código abierto son igualmente afectados. El prompt engineering puede mitigar el impacto de estas limitaciones pero no puede eliminarlas.
+- Ningún modelo — GPT-6.3 Astra, Claude, Gemini u open-source — elimina estas restricciones
+- Las 8 limitaciones de un vistazo
+- Tabla rápida antes del detalle.
+- Pegar contexto actual o usar RAG
+- Fundamentar prompts; validar salidas
+- Guardar el estado en la app
+- Tool use / function calling
+- Contrastar con fuentes primarias
+- /images/ai-limitations-what-llms-cant-do-quick-reference-hero-es.webp
+- 8 límites de los LLM de un vistazo
+- ¿Puede un LLM hacer X? — Respuestas rápidas
+- Tareas que se suelen pedir a un LLM y si la arquitectura actual puede con ellas.
+- Genera código plausible, pero no lo prueba sin herramientas
+- Necesita una capa de herramientas
+- Sin estado; la app debe inyectar la memoria
+- Cálculo simple sí; varios pasos requieren código
+- Sin acceso a la verdad; solo compara patrones
+- Requiere un modelo de imagen como GPT Image o Nano Banana
+- Capta el obvio; falla con matices culturales
+- Sin experiencia real ni responsabilidad legal
+- /images/ai-limitations-what-llms-cant-do-can-llms-do-x-hero-es.webp
+- ¿Puede un LLM hacer X? Capacidad del modelo base, sin herramientas
+- Cómo cambian las limitaciones según el modelo (2026)
+- Los ocho límites se aplican a todos; cambian las fechas, el contexto y las herramientas.
+- Hasta 10M (cifra de Meta)
+- Cortes de conocimiento publicados: GPT-6.3 Astra (OpenAI): 18 de mayo de 2026. Claude Opus 5.5 (Anthropic): junio de 2026 (corte fiable). Gemini 4 (Google DeepMind): marzo de 2026.
+- **Workaround: Tool calling / function calling.** Las APIs de LLM modernas (GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon) admiten tool use, donde el modelo puede solicitar la ejecución de funciones definidas por el desarrollador. El modelo genera una llamada a herramienta estructurada; tu código eje
+- **El corpus de entrenamiento de cada LLM de propósito general es predominantemente contenido de internet en inglés.** Esto crea sesgos sistemáticos en el conocimiento del modelo, el estilo de razonamiento y las suposiciones culturales.
+- Limitaciones de los LLM en resumen
+- Los ocho límites por causa, gravedad y solución principal.
+- Predice tokens, no consulta hechos
+- Razonamiento en varios pasos
+- Tool use / function calling
+- Cuándo las limitaciones pesan menos — Casos límite
+- **Los ocho límites son reales, pero cada uno tiene situaciones en las que el aviso habitual exagera el problema.** Conocer las excepciones es tan útil como conocer la regla.
+- **El corte importa poco en temas estables.** Pesa en actualidad, lanzamientos y precios cambiantes. En física y matemáticas establecidas, literatura clásica o API de software estables desde hace años, un corte en 2026 apenas penaliza y a menudo no hace falta recuperación.
+- **La alucinación es útil en tareas generativas.** El mismo mecanismo que inventa citas produce metáforas, nombres y variantes creativas. El problema aparece al tratar lo generado como un hecho: separa la creación de la consulta de datos.
+- **Los modos de razonamiento han reducido la brecha.** GPT-6.3 Astra ofrece niveles de esfuerzo de low a max y Claude Opus 5.5 usa pensamiento adaptativo. Ambos gastan tokens en pasos intermedios antes de responder, lo que ayuda en tareas de varios pasos, pero el resultado sigue necesitando revisión.
+- **El problema de «perdido en el medio» depende de la posición.** Liu et al. (2023) mostraron que la precisión cae cuando la información clave está en mitad de un contexto largo. Ponerla al principio o al final reduce el efecto. Los modelos nuevos de contexto largo pueden comportarse distinto: pruéba
+- **El prompting de autoconsistencia cubre en parte la falta de verificación.** Generar varios razonamientos y quedarse con la respuesta más frecuente (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)) su
+- Prompts frente a las limitaciones — Malo y bueno
+- La misma petición falla si ignora las limitaciones y funciona si las tiene en cuenta.
+- [Mal prompt] "¿Cuál es el precio actual de GPT-6.3 Astra?"
+- Este prompt presupone un conocimiento en tiempo real que el modelo no tiene.
+- Este prompt ignora el corte de conocimiento. OpenAI indica el 18 de mayo de 2026 para GPT-6.3 Astra y los precios pueden haber cambiado desde entonces. El modelo puede responder con seguridad y estar desactualizado.
+- Un enfoque mejor tiene en cuenta la limitación:
+- [Buen prompt] "Explica la estructura de precios habitual de OpenAI para GPT-6.3 Astra (tokens de entrada, de salida, batch). Sé que tus datos pueden no reflejar las tarifas actuales: comprobaré las cifras exactas en platform.openai.com después de leer tu explicación."
+- Cómo diseñar prompts que tengan en cuenta las limitaciones
+- Dos técnicas muy útiles son el [chain-of-thought](/es/prompt-engineering/chain-of-thought-prompting) y [RAG](/es/prompt-engineering/rag-explained).
+- **Identifica qué limitación afecta a tu tarea antes de escribir.** Datos factuales: corte y alucinación. Varios pasos: razonamiento. Documentos largos: contexto. Varias sesiones: memoria.
+- **Aporta contexto explícito.** Pega los hechos, documentos o datos necesarios y no supongas conocimiento actual o del dominio.
+- **Usa chain-of-thought en tareas de razonamiento.** Añade «Piensa paso a paso» o numera las etapas.
+- **Pide al modelo que señale la incertidumbre.** Añade algo como: «Si no estás seguro de un dato concreto, dilo en lugar de adivinar». Reduce el riesgo de respuestas seguras pero falsas, sin eliminarlo.
+- **Valida antes de publicar.** Comprueba cifras, fechas, citas y especificaciones con fuentes primarias.
+- Definiciones de los conceptos del artículo, enlazadas al [glosario de prompt engineering](/es/prompt-engineering/prompt-engineering-glossary).
+- **[Corte de conocimiento](/es/prompt-engineering/prompt-engineering-glossary)** — La fecha a partir de la cual el modelo no tiene datos de entrenamiento. Lo posterior le es invisible salvo que lo pegues en el prompt o le des una herramienta de búsqueda. GPT-6.3 Astra: mayo de 2026; Claude Opus 5.5: 
+- **[Alucinación](/es/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Salida segura pero falsa o inventada, por predecir tokens en vez de consultar hechos.
+- **[Ventana de contexto](/es/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Máximo de tokens (palabras y puntuación) que el modelo procesa a la vez, incluidos system prompt, historial y documentos recuperados. GPT-6.3 Astra: 1.05M; Claude Opus 5.5 y Gemini 4 Neon: 1M.
+- **[Tool use / function calling](/es/prompt-engineering/prompt-engineering-glossary#agents-orchestration)** — Permite al modelo invocar funciones externas, como búsqueda o ejecución de código.
+- **[Chain-of-thought (CoT)](/es/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Pedir al modelo que razone paso a paso antes de responder.
+- **[RAG (Retrieval-Augmented Generation)](/es/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Recuperar documentos externos e inyectarlos en el prompt.
+- **[Sesgo de entrenamiento](/es/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Desviación sistemática por desequilibrios en los datos.
+- **Las limitaciones de los LLMs son estructuralmente universales, pero su gravedad varía según el idioma, la región y la regulación.** La Ley de IA de la UE exige a los proveedores de sistemas de alto riesgo describir capacidades y límites en las instrucciones de uso ([artículo 13](https://artificial
+- Los modelos desarrollados en China, como Baidu ERNIE y Alibaba Qwen, tienen los mismos límites estructurales. Su soltura en temas en chino no elimina los cortes, las alucinaciones ni las limitaciones de razonamiento.
+- Modelos japoneses como Fujitsu Takane y coreanos como NAVER HyperCLOVA X están pensados para sus idiomas. Los cortes, las alucinaciones, la ventana de contexto y la falta de acciones reales también se les aplican.
+- ¿Puede GPT-6.3 Astra acceder a internet?
+- No por sí solo: sus datos de entrenamiento terminan el 18 de mayo de 2026. A través de la API de OpenAI solo busca en la web si activas la herramienta de búsqueda, y ChatGPT puede buscar cuando la pregunta lo requiere. Confirma cuál es tu caso antes de dar por actual una respuesta.
+- ¿Cómo difieren los cortes de conocimiento entre GPT-6.3, Claude y Gemini?
+- Los proveedores indican el 18 de mayo de 2026 para GPT-6.3 Astra, junio de 2026 para Claude Opus 5.5 (corte fiable) y marzo de 2026 para Gemini 4. Lo ocurrido cerca del corte puede conocerse mal, porque había poco texto sobre ello al recopilar los datos.
+- Sí. El fine-tuning ajusta el estilo, el enfoque del dominio o el comportamiento de seguimiento de instrucciones — no añade acceso a datos en tiempo real, razonamiento real o memoria persistente. Un GPT-6.3 Astra ajustado retiene el mismo corte de conocimiento y el mismo riesgo de alucinación que el 
+- ¿Qué LLM tiene menos limitaciones?
+- Ningún modelo elimina ninguno de los ocho límites estructurales. GPT-6.3 Astra, Claude Opus 5.5 y Gemini 4 Neon ofrecen alrededor de 1M de tokens de contexto, así que ese dato ya no los separa; Claude Opus 5.5 indica el corte más reciente de los tres (junio de 2026). Prueba con tu tarea y elige segú
+- ¿En qué se diferencian las limitaciones de los modelos de pesos abiertos y los propietarios?
+- Los modelos de pesos abiertos (Llama 4, Mistral, Qwen) y los propietarios (GPT-6.3, Claude, Gemini) comparten los mismos límites estructurales. Los abiertos pueden ejecutarse en tu hardware, pero tú añades la recuperación y las herramientas, y los cortes varían mucho: Meta indica agosto de 2024 para
+- ¿Pueden los LLMs generar o leer imágenes?
+- Un LLM solo de texto produce texto. Muchos modelos actuales también aceptan imágenes, con límites: según la [documentación de visión de Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision), Claude puede contar mal los objetos, da posiciones aproximadas y puede fallar con imágenes
+- ¿Pueden los LLMs hacer cálculos largos de forma fiable?
+- No por sí solos. El modelo predice cifras a partir de patrones en lugar de ejecutar un procedimiento de cálculo, así que una multiplicación larga puede salir mal. Pedir el desarrollo paso a paso ayuda; para resultados exactos, que escriba código y ejecútalo con una herramienta de ejecución.
+- ¿Es lo mismo la ventana de contexto que el corte de conocimiento?
+- No. El corte es la fecha en que terminan los datos de entrenamiento. La ventana de contexto es cuánto texto puede leer el modelo en una petición, incluidos tu prompt y los documentos pegados. Pegar documentos recientes sortea el corte para esos datos, pero no lo mueve.
+- ¿Por qué los LLMs rechazan algunos temas?
+- Los rechazos no forman parte de los ocho límites estructurales. Vienen del entrenamiento de seguridad y de las normas del proveedor, como la [política de uso de Anthropic](https://www.anthropic.com/legal/aup) y las [políticas de uso de OpenAI](https://openai.com/policies/usage-policies/). Para un tr
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — ventanas de contexto y cortes
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — contexto, corte y herramientas de GPT-6.3 Astra
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — contexto y corte de marzo de 2026
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — longitud de contexto y fecha de los datos
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — límites documentados de la comprensión de imágenes
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — resultados de autoconsistencia
+- للنماذج اللغوية الكبيرة ثمانية قيود صارمة لا يمكن لأي قدر من الضبط الدقيق أو التوسع أو هندسة التعليمات إزالتها: لا بيانات في الوقت الحقيقي، وهلوسات واثقة، واستدلال ضعيف متعدد الخطوات، وقيود نافذة السياق، ولا ذاكرة، ولا إجراءات في العالم الحقيقي، وتحيز التدريب، ولا تحقق ذاتي. كل نموذج — GPT-6.3 Astra
+- السبب الجذري: لانتباه المحوّل حد صارم من الرموز. الخطورة: متوسطة للمستندات الطويلة. الحدود: GPT-6.3 Astra ‏1.05M، وClaude Opus 5.5 ‏1M، وGemini 4 Neon ‏1M رمز. الحل: RAG والتقطيع والتلخيص.
+- السبب الجذري: النماذج اللغوية الكبيرة تُنتج نصًا فقط افتراضيًا. الخطورة: عالية للمهام المستقلة. الحل: استخدام الأدوات/استدعاء الدوال المتاح في GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Neon.
+- السبب الجذري: يتكون المجموعة التدريبية أساسًا من محتوى إنجليزي غربي من الإنترنت. الخطورة: متوسطة، تتفاوت حسب اللغة والمجال. الحل: تقديم السياق والمصطلحات والأمثلة الخاصة بالمجال صراحةً في التعليمة.
+- تُطبَّق هذه القيود بشكل شامل: GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Neon وLlama 4 Scout وMistral Large وجميع النماذج مفتوحة المصدر متأثرة بالقدر ذاته. يمكن لهندسة التعليمات أن تُخفِّف من تأثير هذه القيود لكن لا تستطيع إزالتها.
+- لا نموذج — GPT-6.3 Astra أو Claude أو Gemini أو مفتوح المصدر — يُزيل هذه القيود
+- الصق السياق الحالي أو استخدم RAG
+- أسّس التعليمة وتحقق من المخرجات
+- استخدام الأدوات / استدعاء الدوال
+- /images/ai-limitations-what-llms-cant-do-quick-reference-hero-ar.webp
+- قيود النماذج اللغوية الثمانية في لمحة
+- هل تستطيع النماذج اللغوية فعل كذا؟ — إجابات سريعة
+- مهام شائعة تُطلب من النماذج، وهل تقدر عليها البنية الحالية.
+- تولّد كودًا معقولًا لكنها لا تختبره دون أدوات
+- عديمة الحالة؛ على التطبيق حقن الذاكرة
+- البسيط نعم؛ متعدد الخطوات يحتاج كودًا
+- لا وصول إلى الحقيقة؛ تقارن الأنماط فقط
+- يلزم نموذج صور مثل GPT Image أو Nano Banana
+- تلتقط الواضح وتفوتها الفروق الثقافية
+- لا خبرة واقعية ولا مسؤولية قانونية
+- /images/ai-limitations-what-llms-cant-do-can-llms-do-x-hero-ar.webp
+- هل تستطيع النماذج فعل كذا؟ قدرة النموذج الأساسي دون أدوات
+- كيف تختلف القيود حسب النموذج (2026)
+- تنطبق القيود الثمانية على الجميع، وتختلف التواريخ والسياق والأدوات.
+- تواريخ قطع المعرفة المعلنة: GPT-6.3 Astra (OpenAI): 18 مايو 2026. Claude Opus 5.5 (Anthropic): يونيو 2026 (قطع موثوق). Gemini 4 (Google DeepMind): مارس 2026.
+- **الحل: استدعاء الأدوات/الدوال.** تدعم واجهات API الحديثة للنماذج اللغوية الكبيرة (GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Neon) استخدام الأدوات، حيث يستطيع النموذج طلب تنفيذ دوال يُعرِّفها المطوِّر. يولِّد النموذج استدعاء أداة منظَّمًا؛ يُنفِّذ كودك الإجراء الحقيقي ويُعيد النتيجة للنموذج.
+- **يتكون مجموعة التدريب لكل نموذج لغوي كبير للأغراض العامة أساسًا من محتوى إنترنت إنجليزي.** هذا يُفرز تحيزات منهجية في معرفة النموذج وأسلوب استدلاله وافتراضاته الثقافية.
+- ملخص قيود النماذج اللغوية الكبيرة
+- القيود الثمانية حسب السبب والخطورة والحل الرئيسي.
+- تنبؤ بالرموز لا بحث عن الحقيقة
+- متى يقل أثر القيود — حالات خاصة
+- **القيود الثمانية حقيقية، لكن لكل منها حالات يبالغ فيها التحذير المعتاد.** معرفة الاستثناءات مفيدة كمعرفة القاعدة.
+- **قطع المعرفة قليل الأثر في المجالات المستقرة.** يهم في الأحداث الجارية والإصدارات الجديدة والأسعار المتغيرة. أما الفيزياء والرياضيات الراسخة والأدب الكلاسيكي وواجهات البرمجة المستقرة منذ سنوات فلا يضرها كثيرًا قطع في 2026، وغالبًا لا حاجة إلى الاسترجاع.
+- **الهلوسة مفيدة في المهام التوليدية.** الآلية التي تختلق الاستشهادات هي نفسها التي تنتج الاستعارات والأسماء والصيغ الإبداعية. المشكلة حين يُعامل الناتج كحقيقة، فافصل بين الإبداع والبحث عن الوقائع.
+- **أنماط الاستدلال قلّصت الفجوة.** يوفر GPT-6.3 Astra مستويات جهد من low إلى max، ويستخدم Claude Opus 5.5 التفكير التكيفي. كلاهما ينفق رموزًا إضافية في خطوات وسيطة قبل الإجابة، وهذا يفيد المهام متعددة الخطوات، لكن النتيجة تبقى بحاجة إلى تحقق.
+- **مشكلة «الضياع في المنتصف» تعتمد على الموضع.** بيّن Liu et al. (2023) أن الدقة تتراجع حين تقع المعلومة الأساسية وسط سياق طويل. وضعها في البداية أو النهاية يخفف الأثر. قد تتصرف النماذج الأحدث ذات السياق الطويل بشكل مختلف، فاختبرها على مستنداتك.
+- **صياغة الاتساق الذاتي تسد جزءًا من فجوة التحقق.** توليد عدة مسارات استدلال واختيار الإجابة الأكثر تكرارًا (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)) رفع في الورقة دقة GSM8K بمقدار 17.9 نقطة مئو
+- صياغة التعليمات حول القيود — مثال سيئ وآخر جيد
+- الطلب نفسه يفشل إذا تجاهل القيود وينجح إذا راعاها.
+- [تعليمة سيئة] "ما السعر الحالي لنموذج GPT-6.3 Astra؟"
+- تفترض هذه التعليمة معرفة آنية لا يملكها النموذج.
+- تتجاهل هذه التعليمة قطع المعرفة. تذكر OpenAI تاريخ 18 مايو 2026 لنموذج GPT-6.3 Astra، وقد تكون الأسعار تغيرت منذئذ. قد يجيب النموذج بثقة بمعلومة قديمة.
+- النهج الأفضل يراعي القيد صراحةً:
+- [تعليمة جيدة] "اشرح هيكل التسعير المعتاد لدى OpenAI لنموذج GPT-6.3 Astra (رموز الإدخال والإخراج والدُفعات). أعلم أن بيانات تدريبك قد لا تعكس أحدث الأسعار، وسأتحقق من الأرقام الدقيقة على platform.openai.com بعد قراءة شرحك."
+- كيف تصمم تعليمات تراعي القيود
+- من أنفع التقنيات [سلسلة التفكير](/ar/prompt-engineering/chain-of-thought-prompting) و[RAG](/ar/prompt-engineering/rag-explained).
+- **حدد القيد الذي يمس مهمتك قبل الكتابة.** الوقائع: القطع والهلوسة. الخطوات المتعددة: الاستدلال. المستندات الطويلة: السياق. الجلسات المتعددة: الذاكرة.
+- **قدّم سياقًا صريحًا.** الصق الحقائق أو المستندات اللازمة ولا تفترض معرفة حديثة أو متخصصة.
+- **استخدم سلسلة التفكير في مهام الاستدلال.** أضف «فكّر خطوة بخطوة» أو رقّم المراحل.
+- **اطلب من النموذج الإشارة إلى عدم اليقين.** أضف مثلًا: «إذا لم تكن متأكدًا من حقيقة معينة فقل ذلك بدل التخمين». يقلل هذا خطر التخمين الواثق ولا يلغيه.
+- **تحقق قبل النشر.** راجع الأرقام والتواريخ والاستشهادات والمواصفات في المصادر الأولية.
+- تعريفات مفاهيم المقال مع رابط إلى [مسرد هندسة التعليمات](/ar/prompt-engineering/prompt-engineering-glossary).
+- **[قطع المعرفة](/ar/prompt-engineering/prompt-engineering-glossary)** — التاريخ الذي لا يملك النموذج بعده بيانات تدريب. ما يحدث بعده غير مرئي له ما لم تلصقه في التعليمة أو تمنحه أداة بحث. GPT-6.3 Astra: مايو 2026؛ Claude Opus 5.5: يونيو 2026؛ Gemini 4: مارس 2026.
+- **[الهلوسة](/ar/prompt-engineering/prompt-engineering-glossary#core-concepts)** — مخرج واثق لكنه خاطئ أو مختلق، لأن النموذج يتنبأ بالرموز ولا يبحث عن الحقيقة.
+- **[نافذة السياق](/ar/prompt-engineering/prompt-engineering-glossary#core-concepts)** — أقصى عدد من الرموز (كلمات وعلامات ترقيم) يعالجه النموذج دفعة واحدة، بما فيها التعليمة النظامية والمحادثة والمستندات المسترجعة. GPT-6.3 Astra: ‏1.05M؛ Claude Opus 5.5 وGemini 4 Neon: ‏1M.
+- **[Tool use / function calling](/ar/prompt-engineering/prompt-engineering-glossary#agents-orchestration)** — يتيح للنموذج استدعاء دوال خارجية مثل البحث أو تنفيذ الكود.
+- **[سلسلة التفكير (CoT)](/ar/prompt-engineering/prompt-engineering-glossary#core-concepts)** — أن تطلب من النموذج الاستدلال خطوة بخطوة قبل الإجابة.
+- **[RAG](/ar/prompt-engineering/prompt-engineering-glossary#core-concepts)** — استرجاع مستندات خارجية وإدراجها في التعليمة.
+- **[تحيز التدريب](/ar/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — انحراف منهجي سببه اختلال بيانات التدريب.
+- **قيود النماذج اللغوية الكبيرة شاملة هيكليًا، لكن خطورتها تتفاوت حسب اللغة والمنطقة والتنظيم.** يُلزم قانون الذكاء الاصطناعي الأوروبي مزوّدي الأنظمة عالية الخطورة بوصف القدرات والقيود في تعليمات الاستخدام ([المادة 13](https://artificialintelligenceact.eu/article/13/)). تحقق من مواعيد التطبيق لحالتك.
+- تشترك النماذج المطوَّرة في الصين، مثل Baidu ERNIE وAlibaba Qwen، في القيود الهيكلية نفسها. وقوتها في الموضوعات الصينية لا تزيل قطع المعرفة ولا الهلوسة ولا حدود الاستدلال.
+- صُممت نماذج يابانية مثل Fujitsu Takane وكورية مثل NAVER HyperCLOVA X للغاتها. وتنطبق عليها أيضًا تواريخ القطع والهلوسة وحدود السياق وغياب الإجراءات الفعلية.
+- هل يستطيع GPT-6.3 Astra الوصول إلى الإنترنت؟
+- ليس بمفرده: تنتهي بيانات تدريبه في 18 مايو 2026. عبر API من OpenAI لا يبحث في الويب إلا إذا فعّلت أداة البحث، ويمكن لـ ChatGPT البحث حين يتطلب السؤال ذلك. تأكد من حالتك قبل اعتبار الإجابة حديثة.
+- كيف تختلف تواريخ قطع المعرفة بين GPT-6.3 وClaude وGemini؟
+- تذكر الشركات 18 مايو 2026 لنموذج GPT-6.3 Astra، ويونيو 2026 لنموذج Claude Opus 5.5 (قطع موثوق)، ومارس 2026 لنماذج Gemini 4. قد تكون المعرفة بالأحداث القريبة من القطع غير دقيقة لقلة النصوص عنها وقت جمع البيانات.
+- نعم. الضبط الدقيق يُعدِّل الأسلوب وتركيز المجال أو سلوك اتباع التعليمات — لا يُضيف وصولًا للبيانات في الوقت الحقيقي أو استدلالًا حقيقيًا أو ذاكرة مستمرة. GPT-6.3 Astra المضبوط دقيقًا يحتفظ بقطع المعرفة ذاته وخطر الهلوسة ذاته كالنموذج الأساسي.
+- أي نموذج لغوي كبير لديه أقل القيود؟
+- لا يزيل أي نموذج أيًا من القيود الهيكلية الثمانية. يوفر GPT-6.3 Astra وClaude Opus 5.5 وGemini 4 Neon نحو 1M رمز من السياق، فلم يعد ذلك يفرّق بينها؛ ويعلن Claude Opus 5.5 أحدث قطع بين الثلاثة (يونيو 2026). اختبر على مهمتك واختر بحسب القيد الأكثر تأثيرًا عليك.
+- كيف تختلف قيود النماذج ذات الأوزان المفتوحة عن النماذج الخاصة؟
+- تشترك النماذج ذات الأوزان المفتوحة (Llama 4 وMistral وQwen) والنماذج الخاصة (GPT-6.3 وClaude وGemini) في القيود الهيكلية نفسها. يمكن تشغيل المفتوحة على أجهزتك، لكنك تضيف الاسترجاع والأدوات بنفسك، وتتباين تواريخ القطع كثيرًا: تذكر Meta أغسطس 2024 لنموذج Llama 4 Scout.
+- هل تستطيع النماذج اللغوية الكبيرة إنشاء الصور أو قراءتها؟
+- النموذج النصي البحت يُخرج نصًا. كثير من النماذج الحالية يقبل الصور أيضًا، لكن بحدود: تذكر [وثائق الرؤية لدى Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision) أن Claude قد يخطئ في عدّ الأشياء، ويعطي مواضع تقريبية، وقد يخطئ مع الصور منخفضة الجودة أو المدوَّرة أو الصغيرة جدًا. أم
+- هل تجري النماذج اللغوية الكبيرة العمليات الحسابية الطويلة بموثوقية؟
+- ليس بمفردها. يتنبأ النموذج بالأرقام من الأنماط بدل تنفيذ خطوات حسابية، لذا قد تخطئ عملية ضرب طويلة. طلب الخطوات يساعد، وللحصول على نتيجة دقيقة اطلب منه كتابة كود وشغّله بأداة تنفيذ الكود.
+- هل نافذة السياق هي نفسها قطع المعرفة؟
+- لا. قطع المعرفة هو التاريخ الذي تنتهي عنده بيانات التدريب، أما نافذة السياق فهي كمية النص التي يقرأها النموذج في طلب واحد، بما فيها تعليمتك والمستندات الملصقة. لصق مستندات أحدث يتجاوز القطع لتلك الحقائق دون أن يغيّره.
+- لماذا ترفض النماذج اللغوية الكبيرة بعض المواضيع؟
+- الرفض ليس من القيود الهيكلية الثمانية. إنه ناتج عن تدريب السلامة وقواعد المزوّد، مثل [سياسة الاستخدام لدى Anthropic](https://www.anthropic.com/legal/aup) و[سياسات الاستخدام لدى OpenAI](https://openai.com/policies/usage-policies/). في العمل المشروع اذكر السياق والغرض بوضوح، وراجع السياسة إذا استمر ال
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — نوافذ السياق وتواريخ القطع
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — سياق GPT-6.3 Astra وقطعه وأدواته
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — نافذة السياق وقطع مارس 2026
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — طول السياق وتاريخ البيانات
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — القيود الموثقة لفهم الصور
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — نتائج الاتساق الذاتي
+- Os grandes modelos de linguagem têm oito limites rígidos que nenhuma quantidade de fine-tuning, escala ou prompt engineering pode eliminar: sem dados em tempo real, alucinações confiantes, raciocínio fraco de múltiplas etapas, limites da janela de contexto, sem memória, sem ações no mundo real, viés
+- Causa raiz: a atenção do transformer tem um limite rígido de tokens. Gravidade: média em documentos longos. Limites: GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Workaround: RAG, chunking, resumo.
+- Causa raiz: os LLMs por padrão produzem apenas texto. Gravidade: alta para tarefas autônomas. Workaround: uso de ferramentas/chamada de função disponível no GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Neon.
+- Causa raiz: o corpus de treinamento é principalmente conteúdo em inglês e ocidental da internet. Gravidade: média, varia por idioma e domínio. Workaround: fornecer contexto, terminologia e exemplos específicos do domínio explicitamente no prompt.
+- Essas restrições se aplicam universalmente: GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon, Llama 4 Scout, Mistral Large e todos os modelos de código aberto são igualmente afetados. O prompt engineering pode mitigar o impacto dessas limitações, mas não pode eliminá-las.
+- Nenhum modelo — GPT-6.3 Astra, Claude, Gemini ou código aberto — elimina essas restrições
+- As 8 limitações em um relance
+- Tabela rápida antes dos detalhes.
+- Colar contexto atual ou usar RAG
+- Fundamentar prompts; validar saídas
+- Tool use / function calling
+- Fornecer contexto do domínio
+- Conferir em fontes primárias
+- /images/ai-limitations-what-llms-cant-do-quick-reference-hero-pt.webp
+- 8 limites dos LLMs em um relance
+- LLMs conseguem fazer X? — Respostas rápidas
+- Tarefas comumente pedidas a LLMs e se a arquitetura atual dá conta delas.
+- Gera código plausível, mas não testa sem ferramentas
+- Precisa de uma camada de ferramentas
+- Sem estado; o app precisa injetar a memória
+- Conta simples sim; várias etapas pedem código
+- Sem acesso à verdade; só compara padrões
+- Exige um modelo de imagem como GPT Image ou Nano Banana
+- Pega o óbvio; falha em nuances culturais
+- Substituir um especialista
+- Sem vivência real nem responsabilidade legal
+- /images/ai-limitations-what-llms-cant-do-can-llms-do-x-hero-pt.webp
+- LLMs conseguem fazer X? Capacidade do modelo base, sem ferramentas
+- Como as limitações mudam por modelo (2026)
+- Os oito limites valem para todos; mudam as datas, o contexto e as ferramentas.
+- Cortes de conhecimento publicados: GPT-6.3 Astra (OpenAI): 18 de maio de 2026. Claude Opus 5.5 (Anthropic): junho de 2026 (corte confiável). Gemini 4 (Google DeepMind): março de 2026.
+- **Workaround: Chamada de ferramentas / chamada de função.** As APIs de LLM modernas (GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon) suportam uso de ferramentas, onde o modelo pode solicitar a execução de funções definidas pelo desenvolvedor. O modelo gera uma chamada de ferramenta estruturada; seu c
+- **O corpus de treinamento de cada LLM de propósito geral é predominantemente conteúdo da internet em inglês.** Isso cria vieses sistemáticos no conhecimento do modelo, no estilo de raciocínio e nas suposições culturais.
+- Resumo das limitações dos LLMs
+- Os oito limites por causa, gravidade e solução principal.
+- Prevê tokens, não consulta fatos
+- Alta em dados específicos
+- Alta em tarefas autônomas
+- Tool use / function calling
+- Corpus não representativo
+- Quando as limitações pesam menos — Casos especiais
+- **Os oito limites são reais, mas cada um tem situações em que o alerta comum exagera o problema.** Conhecer as exceções é tão útil quanto conhecer a regra.
+- **O corte pesa pouco em temas estáveis.** Ele importa em atualidades, lançamentos e preços que mudam. Em física e matemática consolidadas, literatura clássica ou APIs estáveis há anos, um corte em 2026 quase não atrapalha e muitas vezes dispensa recuperação.
+- **A alucinação ajuda em tarefas generativas.** O mesmo mecanismo que inventa citações produz metáforas, nomes e variações criativas. O problema surge ao tratar o que foi gerado como fato: separe criação de consulta de dados.
+- **Os modos de raciocínio reduziram a lacuna.** O GPT-6.3 Astra oferece níveis de esforço de low a max e o Claude Opus 5.5 usa pensamento adaptativo. Ambos gastam tokens em etapas intermediárias antes de responder, o que ajuda em tarefas de várias etapas, mas o resultado ainda precisa de conferência.
+- **O problema de informação perdida no meio depende da posição.** Liu et al. (2023) mostraram que a precisão cai quando a informação principal fica no meio de um contexto longo. Colocá-la no início ou no fim reduz o efeito. Modelos novos de contexto longo podem se comportar de outro modo: teste com s
+- **O prompting de autoconsistência cobre em parte a falta de verificação.** Gerar vários raciocínios e ficar com a resposta mais frequente (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)) elevou no art
+- Prompts diante das limitações — Ruim e bom
+- O mesmo pedido falha se ignora as limitações e funciona se as considera.
+- [Prompt ruim] "Qual é o preço atual do GPT-6.3 Astra?"
+- Esse prompt presume um conhecimento em tempo real que o modelo não tem.
+- Esse prompt ignora o corte de conhecimento. A OpenAI indica 18 de maio de 2026 para o GPT-6.3 Astra, e os preços podem ter mudado. O modelo pode responder com segurança e estar desatualizado.
+- Uma abordagem melhor considera a limitação:
+- [Bom prompt] "Explique a estrutura de preços que a OpenAI costuma usar no GPT-6.3 Astra (tokens de entrada, de saída, batch). Sei que seus dados podem não refletir os valores atuais: vou conferir os números exatos em platform.openai.com depois de ler sua explicação."
+- Como criar prompts que consideram as limitações
+- Duas técnicas muito úteis são o [chain-of-thought](/pt/prompt-engineering/chain-of-thought-prompting) e o [RAG](/pt/prompt-engineering/rag-explained).
+- **Identifique qual limitação afeta a tarefa antes de escrever.** Fatos: corte e alucinação. Várias etapas: raciocínio. Documentos longos: contexto. Várias sessões: memória.
+- **Forneça contexto explícito.** Cole os fatos, documentos ou dados necessários e não presuma conhecimento atual ou do domínio.
+- **Use chain-of-thought em tarefas de raciocínio.** Acrescente "Pense passo a passo" ou numere as etapas.
+- **Peça ao modelo que sinalize incerteza.** Acrescente algo como: "Se não tiver certeza de um fato, diga isso em vez de adivinhar." Isso reduz o risco de respostas confiantes e erradas, sem eliminá-lo.
+- **Valide antes de publicar.** Confira números, datas, citações e especificações em fontes primárias.
+- Definições dos conceitos do artigo, com link para o [glossário de prompt engineering](/pt/prompt-engineering/prompt-engineering-glossary).
+- **[Corte de conhecimento](/pt/prompt-engineering/prompt-engineering-glossary)** — A data depois da qual o modelo não tem dados de treinamento. O que vem depois é invisível, a menos que você cole no prompt ou ofereça uma ferramenta de busca. GPT-6.3 Astra: maio de 2026; Claude Opus 5.5: junho de 2026
+- **[Alucinação](/pt/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Saída confiante, porém falsa ou inventada, por prever tokens em vez de consultar fatos.
+- **[Janela de contexto](/pt/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Máximo de tokens (palavras e pontuação) que o modelo processa de uma vez, incluindo system prompt, histórico e documentos recuperados. GPT-6.3 Astra: 1.05M; Claude Opus 5.5 e Gemini 4 Neon: 1M.
+- **[Tool use / function calling](/pt/prompt-engineering/prompt-engineering-glossary#agents-orchestration)** — Permite ao modelo acionar funções externas, como busca ou execução de código.
+- **[Chain-of-thought (CoT)](/pt/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Pedir ao modelo que raciocine passo a passo antes de responder.
+- **[RAG (Retrieval-Augmented Generation)](/pt/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Recuperar documentos externos e inseri-los no prompt.
+- **[Viés de treinamento](/pt/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Desvio sistemático causado por desequilíbrios nos dados.
+- **As limitações dos LLMs são estruturalmente universais, mas a gravidade varia conforme idioma, região e regulação.** A Lei de IA da UE exige que fornecedores de sistemas de alto risco descrevam capacidades e limitações nas instruções de uso ([artigo 13](https://artificialintelligenceact.eu/article/
+- No Brasil, quem usa IA com dados pessoais deve avaliar as obrigações da LGPD e acompanhar as orientações da ANPD, registrando alucinações e vieses como riscos.
+- Modelos japoneses como o Fujitsu Takane e coreanos como o NAVER HyperCLOVA X são voltados aos seus idiomas. Cortes, alucinações, janela de contexto e ausência de ações reais também valem para eles.
+- O GPT-6.3 Astra pode acessar a internet?
+- Não sozinho: os dados de treinamento vão até 18 de maio de 2026. Pela API da OpenAI ele só busca na web se você ativar a ferramenta de busca, e o ChatGPT pode buscar quando a pergunta exige. Confirme qual é o seu caso antes de tratar uma resposta como atual.
+- Como os cortes de conhecimento diferem entre GPT-6.3, Claude e Gemini?
+- Os fornecedores indicam 18 de maio de 2026 para o GPT-6.3 Astra, junho de 2026 para o Claude Opus 5.5 (corte confiável) e março de 2026 para o Gemini 4. Fatos próximos do corte podem ser mal conhecidos, porque havia pouco texto sobre eles na coleta dos dados.
+- Sim. O fine-tuning ajusta o estilo, o foco do domínio ou o comportamento de seguimento de instruções — não adiciona acesso a dados em tempo real, raciocínio real ou memória persistente. Um GPT-6.3 Astra ajustado retém o mesmo corte de conhecimento e o mesmo risco de alucinação que o modelo base.
+- Nenhum modelo elimina qualquer um dos oito limites estruturais. GPT-6.3 Astra, Claude Opus 5.5 e Gemini 4 Neon oferecem cerca de 1M de tokens de contexto, então esse dado já não os separa; o Claude Opus 5.5 indica o corte mais recente dos três (junho de 2026). Teste com a sua tarefa e escolha pelo l
+- Como as limitações de modelos de pesos abertos e proprietários diferem?
+- Modelos de pesos abertos (Llama 4, Mistral, Qwen) e proprietários (GPT-6.3, Claude, Gemini) têm os mesmos limites estruturais. Os abertos podem rodar no seu hardware, mas você mesmo adiciona recuperação e ferramentas, e os cortes variam muito: a Meta indica agosto de 2024 para o Llama 4 Scout.
+- LLMs conseguem gerar ou ler imagens?
+- Um LLM só de texto produz texto. Muitos modelos atuais também aceitam imagens, com limites: segundo a [documentação de visão da Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision), o Claude pode contar objetos errado, dá posições aproximadas e pode falhar com imagens de baixa qu
+- LLMs fazem contas longas de forma confiável?
+- Não sozinhos. O modelo prevê dígitos a partir de padrões em vez de executar um procedimento de cálculo, então uma multiplicação longa pode sair errada. Pedir o passo a passo ajuda; para resultado exato, peça código e execute-o em uma ferramenta de execução.
+- Janela de contexto é o mesmo que corte de conhecimento?
+- Não. O corte é a data em que terminam os dados de treinamento. A janela de contexto é quanto texto o modelo lê em uma solicitação, incluindo o prompt e documentos colados. Colar documentos recentes contorna o corte para esses fatos, mas não muda o corte.
+- Por que LLMs recusam alguns assuntos?
+- Recusas não fazem parte dos oito limites estruturais. Elas vêm do treinamento de segurança e das regras do fornecedor, como a [política de uso da Anthropic](https://www.anthropic.com/legal/aup) e as [políticas de uso da OpenAI](https://openai.com/policies/usage-policies/). Em um trabalho legítimo, e
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — janelas de contexto e cortes
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — contexto, corte e ferramentas do GPT-6.3 Astra
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — contexto e corte de março de 2026
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — tamanho do contexto e data dos dados
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — limites documentados na compreensão de imagens
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — resultados de autoconsistência
+- Les grands modèles de langage ont huit limites structurelles qu\'aucun fine-tuning, mise à l\'échelle ou ingénierie des prompts ne peut éliminer : pas d\'accès en temps réel, hallucinations, raisonnement multi-étapes peu fiable, limites de contexte, pas de mémoire, pas d\'actions, biais d\'entraînem
+- Cause : l\'attention du transformer a une limite stricte de tokens. Sévérité : moyenne pour les longs documents. Limites : GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens. Solution : RAG, découpage, résumé.
+- Cause : les LLMs ne produisent que du texte par défaut. Sévérité : élevée pour les tâches autonomes. Solution : utilisation d\'outils disponible dans GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon.
+- Cause : le corpus d\'entraînement est principalement en anglais, occidental et issu d\'internet. Sévérité : moyenne, varie selon la langue et le domaine. Solution : fournir explicitement du contexte, de la terminologie et des exemples spécifiques au domaine.
+- Les fenêtres de contexte limitent chaque session : GPT-6.3 Astra 1.05M, Claude Opus 5.5 1M, Gemini 4 Neon 1M tokens
+- Il faut un modèle d\'image séparé, par ex. GPT Image ou Nano Banana
+- Jusqu\'à 10M (selon Meta)
+- Tourne sur votre matériel
+- **Chaque LLM a une date limite d\'entraînement, et le modèle ignore les événements, prix, articles ou versions parus après cette date sauf si une récupération externe est ajoutée.** OpenAI indique le 18 mai 2026 pour GPT-6.3 Astra. Anthropic indique une coupure de connaissance fiable de juin 2026 po
+- Les modèles connaissent aussi mal les événements *proches* de leur coupure, car peu de textes les décrivaient lors de la collecte. Un modèle arrêté en mai 2026 peut couvrir faiblement le printemps 2026.
+- **Les LLMs génèrent des tokens statistiquement plausibles, pas des faits vérifiés — quand le signal d\'entraînement pour un fait spécifique est faible, le modèle produit une fabrication qui sonne assurée.** Cela s\'applique à chaque modèle, y compris GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon. 
+- **Chaque session LLM a une limite stricte de tokens — 1.05M pour GPT-6.3 Astra, 1M pour Claude Opus 5.5 et Gemini 4 Neon — et la précision sur le contenu antérieur peut baisser à mesure que la fenêtre se remplit.** Voir [Fenêtres de contexte expliquées](/fr/prompt-engineering/context-windows-explain
+- Le problème « perdu au milieu » : Liu et al. (2023) ont constaté que les modèles testés récupéraient les informations situées au milieu d\'un long contexte nettement moins bien qu\'au début ou à la fin. Une fenêtre de 1M tokens ne signifie pas une attention uniforme sur tous les 1M tokens.
+- Les performances sont souvent les plus élevées lorsque les informations pertinentes se trouvent au début ou à la fin du contexte d\'entrée, et se dégradent significativement lorsque les modèles doivent accéder à des informations pertinentes au milieu de longs contextes, même pour les modèles à conte
+- L\'utilisation d\'outils (aussi appelée appel de fonctions) — disponible dans GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon — permet à un modèle d\'émettre des appels de fonctions structurés qu\'une application intercepte et exécute. Le modèle ne peut toujours pas agir de manière autonome ; il peu
+- **Les LLMs héritent des biais, lacunes et distorsions de leurs données d\'entraînement — principalement du contenu internet anglophone et occidental.** Les performances sur les requêtes non anglophones, les contextes culturels non occidentaux et les sujets en langues minoritaires sont structurelleme
+- C\'est pertinent pour les équipes internationales : GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon produisent généralement des sorties plus fortes en anglais que dans les langues à moins de ressources. La terminologie technique dans les domaines de niche (industries spécifiques, systèmes juridiques
+- **Les huit limitations structurelles sont réelles, mais chacune a au moins un scénario où l\'avertissement conventionnel surestime le problème — ou où les méthodes récentes ont partiellement comblé l\'écart.** Connaître les exceptions est aussi important que connaître la règle.
+- **La coupure pèse peu pour les domaines stables.** Elle compte pour l\'actualité, les nouvelles versions et les prix qui changent. En physique établie, mathématiques, littérature classique ou API logicielles stables depuis longtemps, une coupure en 2026 pénalise peu, et la récupération est souvent i
+- **L\'hallucination est une fonctionnalité pour les tâches génératives.** Le même mécanisme de prédiction de tokens qui fabrique des citations génère aussi de nouvelles métaphores, noms de produits et variations créatives qu\'aucun système de récupération ne pourrait produire. Les designers, rédacteu
+- **Les modes de raisonnement ont réduit l\'écart.** GPT-6.3 Astra propose des niveaux d\'effort de low à max et Claude Opus 5.5 utilise une réflexion adaptative. Les deux dépensent des tokens en étapes intermédiaires avant de répondre, ce qui aide sur les tâches en plusieurs étapes, mais le résultat 
+- **Le problème « perdu au milieu » dépend de la position.** Liu et al. (2023) ont montré que la précision chute quand l\'information clé est au milieu d\'un long contexte. La placer au début ou à la fin atténue l\'effet. Les modèles récents à long contexte peuvent se comporter autrement : testez avec
+- **Le prompting par auto-cohérence comble en partie l\'écart de vérification.** Générer plusieurs raisonnements et retenir la réponse la plus fréquente (Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)) 
+- [Mauvais Prompt] « Quel est le tarif actuel de GPT-6.3 Astra ? »
+- Ce prompt suppose que le modèle dispose de connaissances en temps réel qu\'il n\'a pas. Le modèle peut affirmer avec assurance des tarifs obsolètes ou inventés.
+- Ce prompt ignore la coupure de connaissance. OpenAI indique le 18 mai 2026 pour GPT-6.3 Astra, et les tarifs ont pu changer depuis. Le modèle peut produire une réponse assurée mais périmée.
+- [Bon prompt] "Expliquez la structure tarifaire habituelle d\'OpenAI pour GPT-6.3 Astra (tokens en entrée, en sortie, batch). Note : vos données d\'entraînement ne reflètent peut-être pas les derniers tarifs — je vérifierai les montants exacts sur platform.openai.com après votre explication."
+- **Demandez au modèle de signaler l\'incertitude.** Ajoutez par exemple : « Si vous n\'êtes pas certain d\'un fait précis, dites-le au lieu de deviner. » Cela réduit le risque de réponses assurées mais fausses sans le supprimer.
+- **[Coupure de connaissance](/fr/prompt-engineering/prompt-engineering-glossary)** — La date au-delà de laquelle un modèle n\'a plus de données d\'entraînement. Tout événement, changement de prix ou sortie postérieur lui est invisible, sauf si vous l\'ajoutez au prompt ou fournissez un outil de reche
+- **[Fenêtre de contexte](/fr/prompt-engineering/prompt-engineering-glossary#core-concepts)** — Le nombre maximal de tokens (mots + ponctuation) que le modèle traite en une fois, prompt système, historique et documents récupérés compris. GPT-6.3 Astra : 1.05M ; Claude Opus 5.5 et Gemini 4 Neon : 1M.
+- **[Biais d\'entraînement](/fr/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — Distorsion systématique dans les sorties du modèle causée par des déséquilibres dans les données d\'entraînement — principalement du contenu internet anglophone et occidental. Les tâches en langues non
+- **Les limites des LLM sont structurellement universelles, mais leur gravité dépend de la langue, de la région et de la réglementation.** Le règlement européen sur l\'IA impose aux fournisseurs de systèmes à haut risque de décrire capacités et limites dans la notice d\'utilisation ([article 13](https
+- Les modèles développés en Chine, comme Baidu ERNIE et Alibaba Qwen, ont les mêmes limites structurelles. Leur aisance sur les sujets en chinois ne supprime ni la coupure de connaissance, ni les hallucinations, ni les limites de raisonnement.
+- Les modèles japonais comme Fujitsu Takane et coréens comme NAVER HyperCLOVA X sont conçus pour leurs langues nationales. Coupures, hallucinations, fenêtres de contexte et absence d\'action réelle s\'appliquent aussi à eux.
+- Les LLMs ne peuvent pas accéder aux données en temps réel, vérifier leurs propres sorties, retenir la mémoire entre sessions, effectuer des actions réelles sans infrastructure d\'outils, ni raisonner de manière fiable à travers une logique multi-étapes sans prompting chaîne-de-pensée. Ce sont des li
+- GPT-6.3 Astra peut-il accéder à Internet ?
+- Pas tout seul : ses données d\'entraînement s\'arrêtent au 18 mai 2026. Via l\'API d\'OpenAI, il ne cherche sur le web que si vous activez l\'outil de recherche, et ChatGPT peut chercher quand la question le demande. Vérifiez lequel s\'applique avant de juger une réponse actuelle.
+- Comment les coupures de connaissance diffèrent-elles entre GPT-6.3, Claude et Gemini ?
+- Les éditeurs indiquent le 18 mai 2026 pour GPT-6.3 Astra, juin 2026 pour Claude Opus 5.5 (coupure fiable) et mars 2026 pour Gemini 4. Les événements proches de la coupure peuvent être mal connus, car peu de textes les décrivaient lors de la collecte.
+- Oui. L\'affinage ajuste le style, le focus du domaine ou le comportement de suivi des instructions — il n\'ajoute pas l\'accès aux données en temps réel, un vrai raisonnement ou une mémoire persistante. Un GPT-6.3 Astra affiné conserve la même coupure de connaissance et le même risque d\'hallucinati
+- Quel LLM a le moins de limites ?
+- Aucun modèle ne supprime l\'une des huit limites structurelles. GPT-6.3 Astra, Claude Opus 5.5 et Gemini 4 Neon offrent tous environ 1M de tokens de contexte, ce critère ne les départage donc plus ; Claude Opus 5.5 annonce la coupure la plus récente des trois (juin 2026). Testez sur votre tâche et c
+- En quoi les limites des modèles à poids ouverts et propriétaires diffèrent-elles ?
+- Les modèles à poids ouverts (Llama 4, Mistral, Qwen) et propriétaires (GPT-6.3, Claude, Gemini) partagent les mêmes limites structurelles. Les premiers peuvent tourner sur votre matériel, mais vous ajoutez vous-même récupération et outils, et les coupures varient fortement : Meta indique août 2024 p
+- Les LLM peuvent-ils générer ou lire des images ?
+- Un LLM purement textuel ne produit que du texte. Beaucoup de modèles actuels acceptent aussi des images en entrée, avec des limites : selon la [documentation vision d\'Anthropic](https://platform.claude.com/docs/en/build-with-claude/vision), Claude peut mal compter des objets, ne donne que des posit
+- Les LLM font-ils de longs calculs de façon fiable ?
+- Pas seuls. Le modèle prédit des chiffres à partir de motifs au lieu d\'exécuter une procédure de calcul ; une longue multiplication posée peut donc être fausse. Demander les étapes aide ; pour un résultat exact, faites écrire du code et exécutez-le avec un outil d\'exécution.
+- La fenêtre de contexte est-elle la même chose que la coupure de connaissance ?
+- Non. La coupure est la date où s\'arrêtent les données d\'entraînement. La fenêtre de contexte est la quantité de texte lisible en une requête, prompt et documents collés compris. Coller des documents récents contourne la coupure pour ces faits sans la déplacer.
+- Pourquoi les LLM refusent-ils certains sujets ?
+- Les refus ne font pas partie des huit limites structurelles. Ils viennent de l\'entraînement de sécurité et des règles du fournisseur, comme la [politique d\'usage d\'Anthropic](https://www.anthropic.com/legal/aup) et les [règles d\'utilisation d\'OpenAI](https://openai.com/policies/usage-policies/)
+- [Anthropic : Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — fenêtres de contexte et coupures
+- [OpenAI : API models](https://developers.openai.com/api/docs/models) — contexte, coupure et outils de GPT-6.3 Astra
+- [Google DeepMind : Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — contexte et coupure de mars 2026
+- [Meta : Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — longueur de contexte et date des données
+- [Anthropic : Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — limites documentées de la compréhension d\'images
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — résultats sur l\'auto-cohérence
+- 大規模言語モデルには、ファインチューニング、スケーリング、プロンプトエンジニアリングのいずれによっても排除できない8つの硬い制限があります：リアルタイムデータへのアクセス不可、幻覚、不安定な複数ステップ推論、コンテキストウィンドウの上限、記憶なし、現実世界のアクション不可、学習バイアス、自己検証の不可能性。すべてのモデル — GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonとオープンソースの代替品 — がこれらの構造的制約を共有しています。このガイドでは、各制限について本番環境で機能するエンジニアリング上の回避策と合わせて説明します。
+- 根本原因：トランスフォーマーのアテンションにはトークン上限があります。重大度：長文では中。上限：GPT-6.3 Astra 105万、Claude Opus 5.5 100万、Gemini 4 Neon 100万トークン。回避策：RAG、チャンク分割、要約。
+- 根本原因：LLMはデフォルトではテキストのみを出力する。重大度：自律的なタスク対して高い。回避方法：GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonで利用可能なツール使用/関数呼び出し。
+- 根本原因：トレーニングコーパスは主に英語圏・西洋のインターネットコンテンツ。重大度：中程度、言語とドメインによって異なる。回避方法：プロンプトでドメイン固有のコンテキスト、用語、例を明示的に提供する。
+- コンテキストウィンドウはすべてのセッションを上限に制限します：GPT-6.3 Astra 105万、Claude Opus 5.5 100万、Gemini 4 Neon 100万トークン
+- GPT ImageやNano Bananaなど別の画像モデルが必要です
+- **どのLLMにも学習データの締切日があり、外部検索を追加しない限り、それ以降の出来事、価格、論文、製品版は知りません。** OpenAIはGPT-6.3 Astraを2026年5月18日としています。AnthropicはClaude Opus 5.5の信頼できる知識カットオフを2026年6月としています。Google DeepMindのモデルカードはGemini 4を2026年3月と記載しています。
+- カットオフに*近い*出来事の知識も薄くなります。データ収集の時点では、それについて書かれた文章がまだ少ないためです。2026年5月がカットオフのモデルは、2026年春の情報が手薄な場合があります。
+- **LLMは検証された事実ではなく、統計的にもっともらしいトークンを生成します — 特定の事実のトレーニング信号が薄いとき、モデルは確信を持った虚偽を生成します。** これはGPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonを含むすべてのモデルに適用されます。詳細については、[AI幻覚 — AIが物事を作り出す理由](/ja/prompt-engineering/ai-hallucinations-why-ai-makes-things-up)を参照してください。
+- **どのLLMセッションにも厳格なトークン上限があります。GPT-6.3 Astraは105万、Claude Opus 5.5とGemini 4 Neonは100万トークンです。ウィンドウが埋まると前半の内容の精度が下がることがあります。** 詳しくは[コンテキストウィンドウの解説](/ja/prompt-engineering/context-windows-explained-why-ai-forgets)をご覧ください。
+- 「中間で失われる」問題：Liu et al.（2023）は、テストしたモデルでは、長いコンテキストの中間にある情報の取得精度が、冒頭や末尾に比べて大幅に低いことを示しました。1Mトークンウィンドウは、すべての1Mトークンに対して均一な注意が広がることを意味しません。
+- パフォーマンスは、関連情報が入力コンテキストの開始または終了で発生したときに最も高く、明示的に長いコンテキストモデル用でも、モデルが長いコンテキストの中間にある関連情報にアクセスする必要があるときに大幅に低下します。
+- ツール使用（関数呼び出しとも呼ばれる）— GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonで利用可能です — モデルがアプリケーションが傍受して実行する構造化関数呼び出しを出力できるようにします。モデルは独立してアクションを実行することはできず、外部実行をトリガーする構造化テキストのみを出力できます。
+- **LLMはトレーニングデータのバイアス、ギャップ、スキューを継承します — 主に英語圏・西洋のインターネットコンテンツ。** 非英語クエリ、非西洋文化コンテキスト、少数言語トピックのパフォーマンスは構造的に弱い。
+- これは国際チームに関連します：GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonは一般に、低リソース言語よりも英語でより強力な出力を生成します。ニッチドメイン（特定の業界、ローカル法制度、地域方言）の技術用語は、トレーニングデータに不十分に表現されている可能性があります。
+- **8つの構造的な制限は実在していますが、各々には、従来の警告が問題を過度に述べるか、新しい推論手法が部分的にギャップを閉じたシナリオが少なくとも1つあります。** 例外を知ることは、ルールを知ることと同じくらい重要です。
+- **安定した分野の質問では、カットオフはあまり影響しません。** 影響するのは時事、新製品、変動する価格です。確立した物理学や数学、古典文学、長年安定したソフトウェアAPIなら、2026年のカットオフでも実害は小さく、検索は不要なことが多いです。
+- **幻覚は生成的なタスクの機能です。** 引用を捏造する同じトークン予測メカニズムも、取得システムが生成できない新しい隠喩、製品名、および創造的な変数を生成します。デザイナー、コピーライター、製品チームは、しばしばLLMの「虚偽」が実際に求めるもので、問題は、生成されたコンテンツを事実として扱う場合にのみ発生します。生成タスクと事実検索タスクを分離することで、創造性を抑制することなく、幻覚リスクの多くを避けられる。
+- **推論モードによって推論の弱点は縮まりました。** GPT-6.3 Astraはlowからmaxまでの推論レベルを備え、Claude Opus 5.5は適応型思考を使います。回答前の中間推論にトークンを使うため多段階の課題に有効ですが、結果の確認は必要です。
+- **「中間で見失う」問題は位置に依存します。** Liu et al. (2023)は、重要な情報が長いコンテキストの中ほどにあると精度が下がることを示しました。重要な事実は冒頭か末尾に置くと影響が減ります。新しい長文対応モデルは挙動が異なる可能性があるため、自分の文書で試してください。
+- **自己一貫性プロンプティングは検証の弱点を部分的に補います。** 複数の推論経路を生成して最も多い回答を選ぶ方法（Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)）は、論文ではGSM8Kの正答率を通常の思考連鎖より17.9ポイント高めました。外部検証の代わりにはなりません。
+- [悪いプロンプト] 「GPT-6.3 Astraの現在の価格は?」
+- このプロンプトはモデルが持っていないリアルタイムの知識を仮定しています。モデルは古い、またはでっちあげられた価格を確信を持って述べることがあります。
+- このプロンプトは知識カットオフを考慮していません。OpenAIはGPT-6.3 Astraのカットオフを2026年5月18日としており、価格はその後変わった可能性があります。モデルは自信ありげに古い回答を返すことがあります。
+- [良いプロンプト]「OpenAIがGPT-6.3 Astraで採用する一般的な料金体系（入力トークン、出力トークン、バッチ）を説明してください。学習データが最新の料金を反映していない可能性は承知しています。説明を読んだ後、正確な金額はplatform.openai.comで確認します。」
+- **モデルに不確実性を示すよう指示します。** 「特定の事実に確信がない場合は、推測せずそう明示してください」と加えます。自信ありげな推測のリスクは下がりますが、なくなりません。
+- **[知識カットオフ](/ja/prompt-engineering/prompt-engineering-glossary)** — モデルが学習データを持たなくなる日付です。それ以降の出来事、価格変更、リリースは、プロンプトに貼るか検索ツールを与えない限り見えません。GPT-6.3 Astra：2026年5月、Claude Opus 5.5：2026年6月、Gemini 4：2026年3月。
+- **[コンテキストウィンドウ](/ja/prompt-engineering/prompt-engineering-glossary#core-concepts)** — モデルが一度に処理できるトークン（単語と記号）の最大数で、システムプロンプト、会話履歴、検索した文書を含みます。GPT-6.3 Astra：105万、Claude Opus 5.5とGemini 4 Neon：100万。
+- **[トレーニングバイアス](/ja/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — トレーニングデータのバランス不均衡によるモデル出力の体系的なスキュー — 主に英語圏・西洋のインターネットコンテンツ。非英語とニッチドメインのタスクは、すべての主要なモデル間で構造的に弱い。
+- **日本のAI開発ではFujitsu Takaneなど日本語向けモデルもありますが、カットオフ、幻覚、コンテキスト上限、現実の操作ができない点は同じです。** 企業で導入する際は、経済産業省などのAI事業者向けガイドラインを確認し、モデルの限界を運用文書に記録してください。
+- 韓国のNAVER HyperCLOVA Xや中国のBaidu ERNIE、Alibaba Qwenも同じ構造的な制限を持ちます。自国語の話題に強くても、知識カットオフと幻覚はなくなりません。
+- 高リスクAIを提供する場合、EU AI法は利用説明書に能力と限界を記載するよう提供者に求めます（[第13条](https://artificialintelligenceact.eu/article/13/)）。適用時期は自社の用途ごとに確認してください。
+- LLMはリアルタイムデータにアクセスできず、独自の出力を検証できず、セッション間でメモリを保持できず、ツールスキャフォルディングなしで実世界のアクションを実行できず、chain-of-thoughtプロンプトなしで複数ステップのロジックを確実に推論できません。これらは、すべてのモデル（GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neon、およびオープンソースの代替案など）に適用される構造的な制限です。
+- GPT-6.3 Astraはインターネットにアクセスできますか？
+- 単体ではできません。学習データは2026年5月18日までです。OpenAIのAPIではWeb検索ツールを有効にした場合のみ検索し、ChatGPTは質問に応じて検索することがあります。回答が最新だと考える前に、どちらの状況かを確認してください。
+- GPT-6.3、Claude、Geminiの知識カットオフはどう違いますか？
+- 各社はGPT-6.3 Astraを2026年5月18日、Claude Opus 5.5を2026年6月（信頼できる知識カットオフ）、Gemini 4を2026年3月としています。カットオフ直前の出来事は、収集時点で文章が少なく不正確な場合があります。
+- はい。ファインチューニングはスタイル、ドメインフォーカス、または指示追従の動作を調整します — リアルタイムのデータアクセス、真の推論、または永続的なメモリを追加しません。ファインチューニングされたGPT-6.3 Astraは、ベースモデルと同じ知識カットオフと幻覚リスクを保持しています。
+- 8つの構造的制限をなくせるモデルはありません。GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neonはいずれも約100万トークンのため、コンテキストの大きさでは差がつきません。3つの中で公表カットオフが最も新しいのはClaude Opus 5.5（2026年6月）です。自分の課題で試し、最も困る制限を基準に選んでください。
+- 重み公開モデルと非公開モデルで制限はどう違いますか？
+- 重み公開モデル（Llama 4、Mistral、Qwen）と非公開モデル（GPT-6.3、Claude、Gemini）は同じ構造的制限を持ちます。重み公開モデルは自分の機器で動かせますが、検索やツールは自分で追加します。カットオフの差も大きく、MetaはLlama 4 Scoutを2024年8月としています。
+- テキスト専用のLLMが出力するのはテキストです。画像を入力できる現行モデルも多いですが限界があります。[Anthropicの画像認識ドキュメント](https://platform.claude.com/docs/en/build-with-claude/vision)によると、Claudeは物の数え間違いがあり、位置は概算で、低画質、回転、非常に小さい画像では誤ることがあります。画像の生成には[OpenAIのGPT Image](https://developers.openai.com/api/docs/guides/image-generation)やGoogleのNano Banana
+- 単体では信頼できません。モデルは計算手順を実行するのではなくパターンから数字を予測するため、大きな掛け算や筆算は誤ることがあります。途中式を書かせると改善します。正確な結果が必要なら、コードを書かせてコード実行ツールで実行してください。
+- コンテキストウィンドウと知識カットオフは同じものですか？
+- 違います。知識カットオフは学習データが終わる日付です。コンテキストウィンドウは1回のリクエストで読める文章量で、プロンプトや貼り付けた文書を含みます。新しい文書を貼れば、その事実についてはカットオフを回避できますが、カットオフ自体は変わりません。
+- 拒否は8つの構造的制限には含まれません。安全性の訓練と提供元の規約（[Anthropicの利用ポリシー](https://www.anthropic.com/legal/aup)、[OpenAIの利用ポリシー](https://openai.com/policies/usage-policies/)など）によるものです。正当な作業なら目的と状況を明確に伝え、それでも断られる場合は規約を確認してください。
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — コンテキストと知識カットオフ
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — GPT-6.3 Astraのコンテキスト、カットオフ、ツール
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — コンテキストと2026年3月のカットオフ
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — コンテキスト長とデータの時点
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — 画像理解の既知の限界
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — 自己一貫性の結果
+- 大语言模型有八个硬性限制，无论是微调、扩展规模还是提示工程都无法消除：无法访问实时数据、产生幻觉、多步骤推理不可靠、上下文窗口上限、无持久记忆、无现实世界行动能力、训练偏差以及无法自我验证输出。每个模型——GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neon以及开源替代方案——都共享这些结构性限制。本指南涵盖每个限制及其在生产环境中可行的工程解决方案。
+- 根本原因：Transformer 注意力有硬性令牌上限。严重程度：长文档为中等。上限：GPT-6.3 Astra 105 万、Claude Opus 5.5 100 万、Gemini 4 Neon 100 万令牌。解决方案：RAG、分块、摘要。
+- 根本原因：大语言模型默认仅输出文本。严重程度：对自主任务为高。解决方案：在 GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 中可用的工具使用/函数调用。
+- 根本原因：训练语料库主要是英文和西方互联网内容。严重程度：中等，因语言和领域而异。解决方案：在提示词中明确提供特定领域的上下文、术语和示例。
+- 上下文窗口限制每个会话：GPT-6.3 Astra 105 万、Claude Opus 5.5 100 万、Gemini 4 Neon 100 万令牌
+- 需要单独的图像模型，例如 GPT Image 或 Nano Banana
+- **每个大语言模型都有训练截止日期，除非接入外部检索，否则对此后的事件、价格、论文或产品版本一无所知。** OpenAI 标明 GPT-6.3 Astra 为 2026 年 5 月 18 日；Anthropic 标明 Claude Opus 5.5 的可靠知识截止为 2026 年 6 月；Google DeepMind 的模型卡标明 Gemini 4 为 2026 年 3 月。
+- 模型对*接近*截止日期的事件了解也较少，因为采集数据时相关文字还不多。截止于 2026 年 5 月的模型，对 2026 年春季的覆盖可能较薄。
+- **大语言模型生成统计上合理的令牌，而非已验证的事实 — 当特定事实的训练信号很少时，模型生成有信心但虚假的说法。** 这适用于每个模型，包括 GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon。深入了解，请参见[AI 幻觉 — 为什么 AI 编造东西](/zh/prompt-engineering/ai-hallucinations-why-ai-makes-things-up)。
+- **每个大语言模型会话都有硬性令牌上限：GPT-6.3 Astra 为 105 万，Claude Opus 5.5 和 Gemini 4 Neon 为 100 万令牌；窗口越满，前面内容的准确率可能越低。** 完整说明见[上下文窗口详解](/zh/prompt-engineering/context-windows-explained-why-ai-forgets)。
+- "中间遗忘"问题：Liu 等人（2023）发现，所测试的模型从长上下文中间检索信息的准确性明显低于从开头或结尾检索。1M 令牌窗口不意味着对所有 1M 令牌的统一注意。
+- 当相关信息出现在输入上下文的开始或结束时，性能通常最高，当模型必须访问长上下文中间的相关信息时，性能显著下降，即使对于明确的长上下文模型。
+- 工具使用（也称函数调用） — 在 GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 中可用 — 让模型输出应用拦截和执行的结构化函数调用。模型仍然无法独立采取行动；它只能发出触发外部执行的结构化文本。
+- **大语言模型继承其训练数据的偏见、间隙和偏斜 — 主要是英文和西方的互联网内容。** 非英语查询、非西方文化背景和少数民族语言主题的性能在结构上更弱。
+- 这与国际团队相关：GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 在英语中的输出通常强于低资源语言。技术术语处于利基域（特定行业、本地法律制度、地区方言）可能在训练数据中的代表性很差。
+- **八个结构性限制是真实的，但每个至少有一个常规警告过度陈述问题的场景 — 或者 较新的推理方法已部分缩小差距。** 了解例外与了解规则一样重要。
+- **对稳定领域的问题，知识截止影响很小。** 它主要影响时事、新版本和变动的价格。对成熟的物理、数学、古典文学和长期稳定的软件 API，2026 年的截止日期几乎没有实际损失，通常无需检索。
+- **推理模式缩小了推理差距。** GPT-6.3 Astra 提供从 low 到 max 的推理档位，Claude Opus 5.5 采用自适应思考。两者在回答前用额外令牌做中间推理，有助于多步任务，但结果仍需核对。
+- **“中间遗忘”问题与位置有关。** Liu 等（2023）表明，关键信息位于长上下文中部时准确率下降。把关键事实放在开头或结尾可减轻影响。较新的长上下文模型表现可能不同，请用自己的文档测试。
+- **自我一致性提示可部分弥补核验差距。** 生成多条推理路径并选出现最多的答案（Wang 等，2023，"Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171)），论文中在 GSM8K 上比普通思维链高 17.9 个百分点。它不能替代外部核验。
+- [坏提示词] "GPT-6.3 Astra 的当前价格是什么？"
+- 此提示词假设模型没有的实时知识。模型可能自信地陈述过时或虚构的价格。
+- 该提示词忽略了知识截止限制。OpenAI 标明 GPT-6.3 Astra 的截止日期为 2026 年 5 月 18 日，此后价格可能已变化。模型可能给出语气肯定但已过时的答案。
+- [好提示词]“请说明 OpenAI 对 GPT-6.3 Astra 通常采用的定价结构（输入令牌、输出令牌、批处理）。我知道你的训练数据可能不含最新价格，看完说明后我会到 platform.openai.com 核对当前数字。”
+- **要求模型表明不确定性。** 加一句：“如果对某个事实不确定，请直接说明，不要猜测。”这能降低自信乱猜的风险，但无法消除。
+- **[知识截断](/zh/prompt-engineering/prompt-engineering-glossary)** — 模型不再有训练数据的日期。此后的事件、价格变化或发布，除非写进提示词或给模型搜索工具，否则它看不到。GPT-6.3 Astra：2026 年 5 月；Claude Opus 5.5：2026 年 6 月；Gemini 4：2026 年 3 月。
+- **[上下文窗口](/zh/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 模型一次可处理的最大令牌数（词和标点），包括系统提示、对话历史和检索到的文档。GPT-6.3 Astra：105 万；Claude Opus 5.5 和 Gemini 4 Neon：100 万。
+- **[训练偏见](/zh/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — 由训练数据中的不平衡导致的模型输出系统性偏斜 — 主要是英文和西方的互联网内容。非英语和利基域任务在所有主要模型上结构上更弱。
+- **大语言模型的局限在结构上是普遍的，但严重程度因语言、地区和监管环境而异。** 百度文心、阿里通义千问等中国模型同样存在知识截止、幻觉和推理限制，中文话题上的优势并不能消除它们。
+- 在中国部署涉及个人信息或重要数据时，应评估《数据安全法》《个人信息保护法》的要求，并把模型局限写入内部文档。
+- 欧盟《人工智能法》要求高风险人工智能系统的提供者在使用说明中写明能力和局限（[第 13 条](https://artificialintelligenceact.eu/article/13/)）。请按自身用途核对适用时间。
+- 大语言模型无法获取实时数据、验证自己的输出、在会话间保留内存、在没有工具支架的情况下采取现实世界的操作，或在没有思维链提示词的情况下可靠地进行多步逻辑推理。这些是适用于每个模型的结构性限制 — GPT-6.3 Astra、Claude Opus 5.5、Gemini 4 Neon 和开源替代品。
+- 模型本身不能：训练数据截至 2026 年 5 月 18 日。通过 OpenAI API 时，只有启用网页搜索工具才会联网；ChatGPT 可按问题需要进行搜索。在认定答案是最新的之前，请先确认属于哪种情况。
+- GPT-6.3、Claude 和 Gemini 的知识截止有何不同？
+- 厂商标明 GPT-6.3 Astra 为 2026 年 5 月 18 日，Claude Opus 5.5 为 2026 年 6 月（可靠知识截止），Gemini 4 为 2026 年 3 月。接近截止日期的事件，因采集时资料较少，可能不够准确。
+- 是的。微调调整风格、领域焦点或指令遵循行为 — 它不添加实时数据访问、真正推理或持久内存。微调的 GPT-6.3 Astra 保留与基础模型相同的知识截断和幻觉风险。
+- 没有模型能消除八项结构性限制中的任何一项。GPT-6.3 Astra、Claude Opus 5.5 和 Gemini 4 Neon 的上下文都约为 100 万令牌，这一项已无法区分它们；三者中公布截止日期最新的是 Claude Opus 5.5（2026 年 6 月）。请用自己的任务测试，按最影响你的限制来选择。
+- 开放权重模型（Llama 4、Mistral、Qwen）与闭源模型（GPT-6.3、Claude、Gemini）有相同的结构性限制。开放权重模型可在自有硬件运行，但检索和工具需自行接入，截止日期差异也很大：Meta 标明 Llama 4 Scout 为 2024 年 8 月。
+- 纯文本模型只输出文本。许多现有模型也接受图像输入，但识别能力有局限：[Anthropic 视觉文档](https://platform.claude.com/docs/en/build-with-claude/vision)指出，Claude 可能数错物体，位置只是近似，对低质量、旋转或极小的图像可能出错。生成图片需要图像模型，例如 [OpenAI 的 GPT Image](https://developers.openai.com/api/docs/guides/image-generation) 或 Google 的 Nano Banana，聊天应用可将其作为工具调用。
+- 单靠模型并不可靠。它按模式预测数字，而不是执行计算步骤，因此大数乘法或竖式计算可能出错。要求分步书写会有帮助；需要精确结果时，让模型写代码并用代码执行工具运行。
+- 不是。知识截止是训练数据结束的日期；上下文窗口是一次请求中模型能读取的文本量，包括提示词和粘贴的文档。粘贴较新的文档可以为这些事实绕开截止限制，但不会改变截止日期。
+- 拒答不属于八项结构性限制。它来自安全训练和服务商规则，例如 [Anthropic 使用政策](https://www.anthropic.com/legal/aup)和 [OpenAI 使用政策](https://openai.com/policies/usage-policies/)。正当工作请写清背景和目的；如仍被拒绝，请查阅相关政策。
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — 上下文窗口和知识截止
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — GPT-6.3 Astra 的上下文、截止日期和工具
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — 上下文与 2026 年 3 月截止
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — 上下文长度和数据时间
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — 图像理解的已知局限
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — 自我一致性结果
+- 대형 언어 모델에는 파인튜닝, 스케일링, 프롬프트 엔지니어링으로도 제거할 수 없는 여덟 가지 근본적인 한계가 있습니다. 실시간 데이터 없음, 자신만만한 환각, 약한 다단계 추론, 컨텍스트 윈도우 제한, 메모리 없음, 실제 행동 불가, 학습 데이터 편향, 자기 검증 불가. GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon 및 오픈소스 대안 모두 이러한 구조적 제약을 공유합니다. 이 가이드는 각 한계와 프로덕션에서 효과적인 엔지니어링 우회법을 다룹니다.
+- 대형 언어 모델의 여덟 가지 구조적 한계: 지식 컷오프, 환각, 실시간 데이터 없음, 컨텍스트 윈도우, 지속적 메모리 없음, 편향, 출력 검증 불가.
+- 근본 원인: 사실 조회가 아닌 토큰 예측. 우회법: 근거 자료 제공과 출력 검증.
+- 근본 원인: 작업 메모리 없음. 우회법: chain-of-thought 또는 코드 실행.
+- 근본 원인: 트랜스포머 어텐션에는 엄격한 토큰 한도가 있습니다. 심각도: 긴 문서에서 중간. 한도: GPT-6.3 Astra 105만, Claude Opus 5.5 100만, Gemini 4 Neon 100만 토큰. 우회법: RAG, 청킹, 요약.
+- 근본 원인: 무상태 구조. 우회법: 애플리케이션에서 메모리 주입.
+- 근본 원인: 기본적으로 텍스트만 출력. 우회법: 도구 사용/함수 호출.
+- 근본 원인: 대표성이 부족한 학습 데이터. 우회법: 도메인 맥락 제공.
+- 근본 원인: 진실에 대한 접근 없음. 우회법: 1차 소스로 외부 검증.
+- 프롬프트를 작성하기 전에 적용되는 한계를 파악합니다: 지식 컷오프, 추론, 메모리, 또는 출력 검증.
+- 이러한 제약사항은 보편적으로 적용됩니다: GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon, Llama 4 Scout, Mistral Large 및 모든 오픈소스 모델이 동등하게 영향을 받습니다. 프롬프트 엔지니어링은 이러한 한계의 영향을 완화할 수 있지만 제거할 수는 없습니다.
+- LLM에는 8가지 보편적 구조적 한계가 있습니다: 지식 컷오프, 환각, 약한 다단계 추론, 컨텍스트 윈도우 제한, 지속적 메모리 없음, 실제 세계 행동 불가, 학습 데이터 편향, 자기 검증 불가
+- 어떤 모델도 — GPT-6.3 Astra, Claude, Gemini 또는 오픈소스 — 이러한 제약사항을 제거하지 않습니다
+- 각 한계에는 검증된 프로덕션 우회법이 있습니다: 지식 컷오프에는 RAG, 추론에는 chain-of-thought, 행동에는 도구 호출
+- /images/ai-limitations-what-llms-cant-do-quick-reference-hero-ko.webp
+- LLM에 자주 맡기는 작업과 현재 구조로 가능한지를 정리했습니다.
+- 그럴듯한 코드를 만들지만 도구 없이는 시험 못함
+- GPT Image, Nano Banana 같은 이미지 모델 필요
+- /images/ai-limitations-what-llms-cant-do-can-llms-do-x-hero-ko.webp
+- LLM은 X를 할 수 있을까? 도구 없는 기본 모델 기준
+- 여덟 가지 한계는 모두에 적용되며 날짜, 컨텍스트, 도구가 다릅니다.
+- **LLM은 특정 최종 날짜가 있는 데이터로 학습됩니다 — 지식 컷오프 또는 학습 컷오프라고 알려져 있습니다.** 그 날짜 이후의 모든 이벤트, 가격 변동, 신제품 출시 또는 규정 업데이트는 모델에게 보이지 않습니다.
+- 공개된 지식 컷오프: GPT-6.3 Astra(OpenAI)는 2026년 5월 18일, Claude Opus 5.5(Anthropic)는 2026년 6월(신뢰할 수 있는 컷오프), Gemini 4(Google DeepMind)는 2026년 3월입니다.
+- **LLM은 통계적 확률을 기반으로 다음 토큰을 예측합니다 — 어떤 데이터베이스에도 사실을 확인하지 않습니다.** 이로 인해 환각이 발생합니다: 완전한 자신감으로 전달되는 허위 또는 조작된 주장. 꾸며낸 인용, 가짜 URL, 잘못된 통계, 잘못된 전기적 세부 사항이 일반적인 형태입니다.
+- **LLM에는 실제 작업 메모리가 없습니다 — 토큰 예측 사이에 중간 결과를 유지할 수 없습니다.** 산술, 논리, 추론 작업에서 이는 누적 오류를 생성합니다: 모델이 3단계에서 잘못 계산하고 4-8단계의 잘못된 기반 위에 구축할 수 있습니다.
+- **주요 우회법: Chain-of-thought 프롬프팅.** "최종 답을 주기 전에 단계별로 생각하세요"를 추가하거나 단계를 명시적으로 번호를 매깁니다. 이는 추론을 모델의 컨텍스트 윈도우로 외부화하여 중간 단계를 볼 수 있고 검증 가능하게 만듭니다.
+- **우회법: 도구 호출/함수 호출.** 최신 LLM API(GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon)는 도구 사용을 지원하며 모델이 개발자 정의 함수 실행을 요청할 수 있습니다. 모델은 구조화된 도구 호출을 생성하고, 코드가 실제 행동을 실행하여 결과를 모델에 반환합니다.
+- **범용 LLM의 학습 말뭉치는 주로 영어 인터넷 콘텐츠로 구성됩니다.** 이는 모델의 지식, 추론 스타일, 문화적 가정에 체계적인 편향을 만듭니다.
+- **LLM은 기본 진실에 대한 접근이 없습니다.** 생성하는 것이 사실적으로 정확한지 검증할 수 없습니다 — 학습 패턴과 일관성이 있는지만 평가할 수 있습니다. 잘못된 주장은 올바른 주장만큼 내부적으로 일관될 수 있습니다.
+- **보조 우회법: 자기 비판 프롬프팅.** 초기 출력 후 모델에게 불일치에 대해 자체 출력을 검토하도록 요청합니다: "답변을 검토하세요. 제공된 컨텍스트에서 잘못되었거나 검증할 수 없는 주장을 식별하세요." 모델은 성찰을 요청받을 때 자신의 오류를 자주 감지합니다.
+- 원인, 심각도, 주요 해결책으로 정리한 여덟 가지 한계입니다.
+- **여덟 가지 한계는 실재하지만, 일반적인 경고가 문제를 과장하는 상황도 있습니다.** 예외를 아는 것은 원칙을 아는 것만큼 유용합니다.
+- **안정적인 분야에서는 컷오프의 영향이 작습니다.** 컷오프는 시사, 새 출시, 바뀌는 가격에서 중요합니다. 정립된 물리학과 수학, 고전 문학, 오랫동안 안정적인 소프트웨어 API는 2026년 컷오프여도 실질적 손해가 작아 검색이 필요 없는 경우가 많습니다.
+- **환각은 생성 작업에서는 장점이 됩니다.** 인용을 지어내는 그 원리가 비유, 이름, 창의적 변형도 만듭니다. 생성물을 사실로 다룰 때 문제가 되므로 창작과 사실 조회를 분리하십시오.
+- **추론 모드가 추론 격차를 줄였습니다.** GPT-6.3 Astra는 low부터 max까지 추론 강도를 제공하고 Claude Opus 5.5는 적응형 사고를 사용합니다. 둘 다 답하기 전에 중간 추론에 토큰을 더 써서 다단계 작업에 도움이 되지만, 결과는 여전히 확인해야 합니다.
+- **중간 정보 손실 문제는 위치에 따라 다릅니다.** Liu et al. (2023)은 핵심 정보가 긴 컨텍스트 중간에 있으면 정확도가 떨어짐을 보였습니다. 처음이나 끝에 두면 영향이 줄어듭니다. 최신 장문 모델은 다르게 동작할 수 있으므로 자신의 문서로 시험하십시오.
+- **자기 일관성 프롬프팅은 검증 격차를 일부 메웁니다.** 여러 추론 경로를 만들고 가장 많이 나온 답을 고르는 방법(Wang et al., 2023, "Self-Consistency Improves Chain of Thought Reasoning in Language Models," [arXiv:2203.11171](https://arxiv.org/abs/2203.11171))은 논문에서 GSM8K 정확도를 일반 chain-of-thought보다 17.9퍼센트포인트 높였습니다. 외부 검증을 대신하지는 않습니다.
+- 한계를 고려한 프롬프트 — 나쁜 예와 좋은 예
+- 같은 요청도 한계를 무시하면 실패하고 고려하면 성공합니다.
+- [나쁜 프롬프트] "GPT-6.3 Astra의 현재 가격은?"
+- 이 프롬프트는 모델에게 없는 실시간 지식을 전제합니다.
+- 이 프롬프트는 지식 컷오프를 무시합니다. OpenAI는 GPT-6.3 Astra를 2026년 5월 18일로 밝히며 그 뒤 가격이 바뀌었을 수 있습니다. 모델은 자신 있게 오래된 답을 낼 수 있습니다.
+- [좋은 프롬프트] "OpenAI가 GPT-6.3 Astra에 일반적으로 적용하는 요금 구조(입력 토큰, 출력 토큰, 배치)를 설명해 주세요. 학습 데이터가 최신 요금을 반영하지 않을 수 있음을 알고 있으며, 설명을 읽은 뒤 platform.openai.com에서 정확한 수치를 확인하겠습니다."
+- 특히 유용한 기법은 [chain-of-thought](/ko/prompt-engineering/chain-of-thought-prompting)와 [RAG](/ko/prompt-engineering/rag-explained)입니다.
+- **프롬프트를 쓰기 전에 해당하는 한계를 파악하십시오.** 사실 확인은 컷오프와 환각, 다단계는 추론, 긴 문서는 컨텍스트, 여러 세션은 메모리입니다.
+- **맥락을 명시적으로 제공하십시오.** 필요한 사실과 문서를 붙여 넣고 최신 지식을 가정하지 마십시오.
+- **추론 작업에는 chain-of-thought를 쓰십시오.** "단계별로 생각하세요"를 덧붙입니다.
+- **모델에게 불확실성을 표시하게 하십시오.** "특정 사실이 확실하지 않으면 추측하지 말고 그렇다고 말하세요"라고 덧붙입니다. 자신 있는 추측의 위험은 줄지만 없어지지는 않습니다.
+- **게시 전에 검증하십시오.** 수치, 날짜, 인용, 사양을 1차 소스로 확인합니다.
+- 본문의 개념 정의이며 [프롬프트 엔지니어링 용어집](/ko/prompt-engineering/prompt-engineering-glossary)으로 연결됩니다.
+- **[지식 컷오프](/ko/prompt-engineering/prompt-engineering-glossary)** — 그 이후의 학습 데이터가 없는 날짜입니다. 이후의 일은 프롬프트에 붙여 넣거나 검색 도구를 주지 않으면 모델이 알 수 없습니다. GPT-6.3 Astra: 2026년 5월, Claude Opus 5.5: 2026년 6월, Gemini 4: 2026년 3월.
+- **[환각](/ko/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 사실 조회가 아닌 토큰 예측 때문에 생기는, 자신 있지만 틀리거나 지어낸 출력입니다.
+- **[컨텍스트 윈도우](/ko/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 시스템 프롬프트, 대화 기록, 검색 문서를 포함해 모델이 한 번에 처리할 수 있는 최대 토큰 수입니다. GPT-6.3 Astra: 105만, Claude Opus 5.5와 Gemini 4 Neon: 100만.
+- **[Tool use / function calling](/ko/prompt-engineering/prompt-engineering-glossary#agents-orchestration)** — 검색이나 코드 실행 같은 외부 함수를 호출하는 기능입니다.
+- **[Chain-of-thought (CoT)](/ko/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 답하기 전에 단계별로 추론하게 하는 기법입니다.
+- **[RAG](/ko/prompt-engineering/prompt-engineering-glossary#core-concepts)** — 외부 문서를 검색해 프롬프트에 넣는 구조입니다.
+- **[학습 편향](/ko/prompt-engineering/prompt-engineering-glossary#safety-alignment)** — 학습 데이터 불균형에서 생기는 체계적 왜곡입니다.
+- **LLM의 한계는 구조적으로 보편적이지만 언어, 지역, 규제에 따라 심각도가 다릅니다.** EU AI Act는 고위험 AI 시스템 제공자에게 사용 설명서에 능력과 한계를 기재하도록 요구합니다([제13조](https://artificialintelligenceact.eu/article/13/)). 적용 시점은 사례별로 확인해야 합니다.
+- 한국에서는 개인정보를 다룰 때 개인정보 보호법(PIPA)상 의무와 개인정보보호위원회의 안내를 검토하고, 환각과 편향 위험을 내부 문서에 남기는 것이 좋습니다.
+- 일본어 중심의 Fujitsu Takane이나 한국어 중심의 NAVER HyperCLOVA X에도 컷오프, 환각, 컨텍스트 한도, 실제 행동 불가라는 제약은 동일하게 적용됩니다.
+- [RAG 설명](/ko/prompt-engineering/rag-explained) — 지식 컷오프 및 환각에 대한 주요 우회법
+- [AI 환각 — AI가 내용을 지어내는 이유](/ko/prompt-engineering/ai-hallucinations-why-ai-makes-things-up) — 한계 2에 대한 심층 분석
+- [LLM이 실제로 작동하는 방식](/ko/prompt-engineering/how-llms-actually-work) — 이러한 한계를 만드는 트랜스포머 아키텍처, 토크나이제이션, RLHF
+- LLM은 실시간 데이터에 접근하거나, 자체 출력을 검증하거나, 세션 간 메모리를 유지하거나, 스캐폴딩 도구 없이 실제 세계 행동을 수행하거나, chain-of-thought 프롬프팅 없이 다단계 논리를 통해 안정적으로 추론할 수 없습니다. 이것들은 모든 모델에 적용되는 구조적 제약사항입니다.
+- GPT-6.3 Astra는 인터넷에 접속할 수 있습니까?
+- 모델 자체로는 접속할 수 없습니다. 학습 데이터는 2026년 5월 18일까지입니다. OpenAI API에서는 웹 검색 도구를 켠 경우에만 검색하며, ChatGPT는 질문에 필요하면 검색할 수 있습니다. 답을 최신 정보로 보기 전에 어느 경우인지 확인해야 합니다.
+- GPT-6.3, Claude, Gemini의 지식 컷오프는 어떻게 다릅니까?
+- 각 업체는 GPT-6.3 Astra를 2026년 5월 18일, Claude Opus 5.5를 2026년 6월(신뢰할 수 있는 지식 컷오프), Gemini 4를 2026년 3월로 밝힙니다. 컷오프에 가까운 사건은 수집 당시 관련 글이 적어 부정확할 수 있습니다.
+- 프롬프팅은 한계의 영향을 줄이지만 제거하지는 않습니다. Chain-of-thought 프롬프팅은 추론 정확도를 개선합니다. 프롬프트에 사실을 제공하면 지식 컷오프를 완화합니다. 명시적 불확실성 지시는 환각 자신감을 줄입니다. 그러나 프롬프팅은 모델에게 실시간 데이터 접근, 실제 메모리, 또는 실제 세계 행동 능력을 부여할 수 없습니다.
+- 네. 파인튜닝은 스타일, 도메인 초점, 또는 지시 따르기 동작을 조정합니다 — 실시간 데이터 접근, 실제 추론 또는 지속적 메모리를 추가하지 않습니다. 파인튜닝된 GPT-6.3 Astra는 기본 모델과 동일한 지식 컷오프와 환각 위험을 유지합니다.
+- 버그는 소프트웨어 업데이트로 수정할 수 있는 의도하지 않은 결함입니다. 한계는 모델이 작동하는 방식의 구조적 특성입니다. 환각, 지식 컷오프, 컨텍스트 윈도우 제한은 한계입니다 — 트랜스포머 아키텍처와 학습 프로세스에서 발생하며 패치로 수정할 수 없고 시스템 설계를 통해서만 해결할 수 있습니다.
+- 여덟 가지 구조적 한계를 없애는 모델은 없습니다. GPT-6.3 Astra, Claude Opus 5.5, Gemini 4 Neon은 모두 약 100만 토큰의 컨텍스트를 제공하므로 이 항목으로는 차이가 나지 않으며, 세 모델 중 공개 컷오프가 가장 최근인 것은 Claude Opus 5.5(2026년 6월)입니다. 직접 작업으로 시험하고 가장 문제가 되는 한계를 기준으로 고르십시오.
+- 오픈 웨이트 모델과 독점 모델의 한계는 어떻게 다릅니까?
+- 오픈 웨이트 모델(Llama 4, Mistral, Qwen)과 독점 모델(GPT-6.3, Claude, Gemini)은 같은 구조적 한계를 가집니다. 오픈 웨이트 모델은 자체 하드웨어에서 실행할 수 있지만 검색과 도구는 직접 붙여야 하며, 컷오프 차이도 큽니다. Meta는 Llama 4 Scout를 2024년 8월로 밝힙니다.
+- LLM은 이미지를 생성하거나 읽을 수 있습니까?
+- 텍스트 전용 LLM은 텍스트만 출력합니다. 현재 많은 모델이 이미지 입력도 받지만 한계가 있습니다. [Anthropic의 비전 문서](https://platform.claude.com/docs/en/build-with-claude/vision)에 따르면 Claude는 물체 수를 잘못 셀 수 있고, 위치는 대략적이며, 화질이 낮거나 회전되었거나 매우 작은 이미지에서 틀릴 수 있습니다. 이미지 생성에는 [OpenAI의 GPT Image](https://developers.openai.com/api/docs/guides/image-gen
+- LLM은 긴 계산을 정확하게 할 수 있습니까?
+- 단독으로는 믿기 어렵습니다. 모델은 계산 절차를 실행하는 것이 아니라 패턴으로 숫자를 예측하므로 큰 곱셈이나 세로셈이 틀릴 수 있습니다. 풀이 과정을 요청하면 도움이 되며, 정확한 결과가 필요하면 코드를 작성하게 해 코드 실행 도구로 돌리십시오.
+- 컨텍스트 윈도우와 지식 컷오프는 같은 것입니까?
+- 아닙니다. 지식 컷오프는 학습 데이터가 끝나는 날짜입니다. 컨텍스트 윈도우는 한 번의 요청에서 모델이 읽을 수 있는 글의 양으로, 프롬프트와 붙여 넣은 문서를 포함합니다. 최신 문서를 붙여 넣으면 그 사실에 대해서는 컷오프를 우회할 수 있지만 컷오프 자체는 바뀌지 않습니다.
+- 거절은 여덟 가지 구조적 한계에 해당하지 않습니다. 안전성 학습과 제공업체 규정, 예를 들어 [Anthropic 사용 정책](https://www.anthropic.com/legal/aup)과 [OpenAI 사용 정책](https://openai.com/policies/usage-policies/)에서 비롯됩니다. 정당한 작업이라면 맥락과 목적을 분명히 밝히고, 계속 거절되면 정책을 확인하십시오.
+- [Anthropic: Claude models overview](https://platform.claude.com/docs/en/about-claude/models/overview) — 컨텍스트 윈도우와 지식 컷오프
+- [OpenAI: API models](https://developers.openai.com/api/docs/models) — GPT-6.3 Astra의 컨텍스트, 컷오프, 도구
+- [Google DeepMind: Gemini 4 Argon model card](https://deepmind.google/models/model-cards/gemini-4-argon/) — 컨텍스트와 2026년 3월 컷오프
+- [Meta: Llama 4 Scout model card](https://huggingface.co/meta-llama/Llama-4-Scout-17B-16E-Instruct) — 컨텍스트 길이와 데이터 시점
+- [Anthropic: Vision](https://platform.claude.com/docs/en/build-with-claude/vision) — 이미지 이해의 알려진 한계
+- [Wang, X. et al. (2023). "Self-Consistency Improves Chain of Thought Reasoning in Language Models." arXiv:2203.11171.](https://arxiv.org/abs/2203.11171) — 자기 일관성 결과
