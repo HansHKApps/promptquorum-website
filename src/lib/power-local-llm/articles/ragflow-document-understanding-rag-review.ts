@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Developers and technical teams evaluating self-hosted RAG tools for business documents with real structure — scanned contracts, financial tables, footnoted reports — where citation-grade retrieval matters more than the simplest possible setup',
     primaryTerm: 'RAGFlow',
@@ -37,7 +37,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Layout-aware parsing for tables, scans, complex PDFs',
           'Grounded citations trace every answer to its source chunk',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -105,11 +105,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       differentiation: {
         id: 'ragflow-vs-alternatives',
         title: 'How Does RAGFlow Differ From Quivr, Dify, and LlamaIndex?',
-        content: 'All four tools touch retrieval-augmented generation, but they solve different problems. RAGFlow should be evaluated against ready-to-use document Q&A applications like Quivr, not against a vector database or a code framework — they compete for the same "point it at my documents and ask questions" buying decision.',
+        content: 'All four tools touch retrieval-augmented generation, but they solve different problems. RAGFlow should be evaluated against ready-to-use document Q&A applications, not against a vector database or a code framework — they compete for the same "point it at my documents and ask questions" buying decision.',
         subsections: [
           {
             title: 'RAGFlow vs. Quivr',
-            content: 'Quivr is a ready-to-use, self-hosted RAG application with a simpler setup and a lighter resource footprint. Its strength is fast time-to-first-answer on straightforward text documents. RAGFlow trades some of that simplicity for a layout-aware parser and citation traceability — the gap widens as document complexity increases (tables, scans, multi-column layouts), and narrows to nothing on plain text files, where the extra parsing sophistication has nothing to do.',
+            content: 'Quivr V2 is no longer a ready-to-use document chat app. It is an MIT-licensed, self-hosted engine for search and alerts that your own software calls through an HTTP API, and it returns matching passages rather than written answers. It reads selectable PDF text only, with no OCR for scans. Choose RAGFlow for document Q&A with layout-aware parsing and a web interface; consider Quivr if you need search and alerts over a steady stream of content.',
           },
           {
             title: 'RAGFlow vs. Dify',
@@ -170,7 +170,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Interface', 'Document parsing', 'Citations', 'License'],
         rows: [
           { 'Tool': '[RAGFlow](https://ragflow.io)', 'Interface': 'Web app + visual agent builder', 'Document parsing': 'Layout-aware / tables & scans', 'Citations': 'Traceable to source chunk', 'License': 'Apache 2.0' },
-          { 'Tool': '[Quivr](https://github.com/QuivrHQ/quivr)', 'Interface': 'Web app', 'Document parsing': 'General-purpose text extraction', 'Citations': 'Source references', 'License': 'Open source' },
+          { 'Tool': '[Quivr](https://github.com/The-Vibe-Company/quivr)', 'Interface': 'API and CLI, no chat app', 'Document parsing': 'Selectable PDF text only, no OCR', 'Citations': 'Matching passages with source document', 'License': 'MIT' },
           { 'Tool': '[Dify](https://dify.ai)', 'Interface': 'Web app + workflow builder', 'Document parsing': 'General-purpose (RAG is one module)', 'Citations': 'Source references', 'License': 'Open source' },
           { 'Tool': '[LlamaIndex](https://llamaindex.ai)', 'Interface': 'Code framework, no built-in UI', 'Document parsing': 'Configurable via loaders you choose', 'Citations': 'You implement it', 'License': 'MIT' },
         ],
@@ -238,7 +238,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Entwickler und technische Teams, die selbst gehostete RAG-Tools für Geschäftsdokumente mit echter Struktur evaluieren — gescannte Verträge, Finanztabellen, Berichte mit Fußnoten —, bei denen zitierfähige Retrieval-Qualität wichtiger ist als das einfachste mögliche Setup',
     primaryTerm: 'RAGFlow',
@@ -266,7 +266,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Layoutbewusstes Parsing für Tabellen, Scans, komplexe PDFs',
           'Nachvollziehbare Zitate verweisen auf den Quell-Chunk jeder Antwort',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -334,11 +334,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       differentiation: {
         id: 'ragflow-vs-alternatives',
         title: 'Wie unterscheidet sich RAGFlow von Quivr, Dify und LlamaIndex?',
-        content: 'Alle vier Tools berühren Retrieval-Augmented Generation, lösen aber unterschiedliche Probleme. RAGFlow sollte gegen fertige Dokumenten-Q&A-Anwendungen wie Quivr bewertet werden, nicht gegen eine Vektordatenbank oder ein Code-Framework — sie konkurrieren um dieselbe Kaufentscheidung: "auf meine Dokumente zeigen und Fragen stellen".',
+        content: 'Alle vier Tools berühren Retrieval-Augmented Generation, lösen aber unterschiedliche Probleme. RAGFlow sollte gegen fertige Dokumenten-Q&A-Anwendungen bewertet werden, nicht gegen eine Vektordatenbank oder ein Code-Framework — sie konkurrieren um dieselbe Kaufentscheidung: "auf meine Dokumente zeigen und Fragen stellen".',
         subsections: [
           {
             title: 'RAGFlow vs. Quivr',
-            content: 'Quivr ist eine fertige, selbst gehostete RAG-Anwendung mit einfacherem Setup und geringerem Ressourcenbedarf. Ihre Stärke ist schnelle Time-to-First-Answer bei unkomplizierten Textdokumenten. RAGFlow tauscht einen Teil dieser Einfachheit gegen einen layoutbewussten Parser und Zitat-Nachvollziehbarkeit — der Abstand wächst mit steigender Dokumentkomplexität (Tabellen, Scans, mehrspaltige Layouts) und schrumpft bei reinen Textdateien auf null, wo die zusätzliche Parsing-Raffinesse keine Rolle spielt.',
+            content: 'Quivr V2 ist keine fertige Chat-App für Dokumente mehr. Es ist eine selbst gehostete Engine mit MIT-Lizenz für Suche und Alerts, die Ihre eigene Software über eine HTTP-API anspricht, und liefert passende Textstellen statt ausformulierter Antworten. Aus PDFs liest es nur markierbaren Text, ohne OCR für Scans. Wählen Sie RAGFlow für Dokumenten-Q&A mit layoutbewusstem Parsing und Weboberfläche; Quivr kommt infrage, wenn Sie Suche und Alerts über einen laufenden Strom von Inhalten brauchen.',
           },
           {
             title: 'RAGFlow vs. Dify',
@@ -399,7 +399,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Tool', 'Oberfläche', 'Dokumenten-Parsing', 'Zitate', 'Lizenz'],
         rows: [
           { 'Tool': '[RAGFlow](https://ragflow.io)', 'Oberfläche': 'Web-App + visueller Agent-Builder', 'Dokumenten-Parsing': 'Layoutbewusst / Tabellen & Scans', 'Zitate': 'Nachvollziehbar bis Quell-Chunk', 'Lizenz': 'Apache 2.0' },
-          { 'Tool': '[Quivr](https://github.com/QuivrHQ/quivr)', 'Oberfläche': 'Web-App', 'Dokumenten-Parsing': 'Allgemeine Textextraktion', 'Zitate': 'Quellverweise', 'Lizenz': 'Open Source' },
+          { 'Tool': '[Quivr](https://github.com/The-Vibe-Company/quivr)', 'Oberfläche': 'API und CLI, keine Chat-App', 'Dokumenten-Parsing': 'Nur markierbarer PDF-Text, kein OCR', 'Zitate': 'Passende Textstellen mit Quelldokument', 'Lizenz': 'MIT' },
           { 'Tool': '[Dify](https://dify.ai)', 'Oberfläche': 'Web-App + Workflow-Builder', 'Dokumenten-Parsing': 'Allgemein (RAG ist ein Modul)', 'Zitate': 'Quellverweise', 'Lizenz': 'Open Source' },
           { 'Tool': '[LlamaIndex](https://llamaindex.ai)', 'Oberfläche': 'Code-Framework, keine UI', 'Dokumenten-Parsing': 'Konfigurierbar über eigene Loader', 'Zitate': 'Selbst implementieren', 'Lizenz': 'MIT' },
         ],
@@ -469,7 +469,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: "Développeurs et équipes techniques évaluant des outils RAG auto-hébergés pour des documents professionnels réellement structurés — contrats scannés, tableaux financiers, rapports avec notes de bas de page — où la qualité de récupération vérifiable compte plus que la simplicité d'installation",
     primaryTerm: 'RAGFlow',
@@ -497,7 +497,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Analyse sensible à la mise en page pour tableaux, scans, PDF complexes',
           'Citations vérifiables : chaque réponse remonte à son chunk source',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -565,11 +565,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       differentiation: {
         id: 'ragflow-vs-alternatives',
         title: 'En quoi RAGFlow diffère-t-il de Quivr, Dify et LlamaIndex ?',
-        content: "Les quatre outils touchent à la génération augmentée par récupération, mais résolvent des problèmes différents. RAGFlow doit être comparé à des applications de questions-réponses documentaires prêtes à l'emploi comme Quivr, pas à une base de données vectorielle ou à un framework de code — ils se disputent la même décision d'achat : \"pointer sur mes documents et poser des questions\".",
+        content: "Les quatre outils touchent à la génération augmentée par récupération, mais résolvent des problèmes différents. RAGFlow doit être comparé à des applications de questions-réponses documentaires prêtes à l'emploi, pas à une base de données vectorielle ou à un framework de code — ils se disputent la même décision d'achat : \"pointer sur mes documents et poser des questions\".",
         subsections: [
           {
             title: 'RAGFlow vs. Quivr',
-            content: "Quivr est une application RAG auto-hébergée prête à l'emploi, avec une installation plus simple et une empreinte matérielle plus légère. Sa force est un temps de première réponse rapide sur des documents texte simples. RAGFlow échange une partie de cette simplicité contre un analyseur sensible à la mise en page et une traçabilité des citations — l'écart se creuse à mesure que la complexité documentaire augmente (tableaux, scans, mises en page multi-colonnes), et s'annule sur des fichiers texte brut, où la sophistication d'analyse supplémentaire ne sert à rien.",
+            content: 'Quivr V2 n\'est plus une application de chat documentaire prête à l\'emploi. C\'est un moteur auto-hébergé sous licence MIT pour la recherche et les alertes, que votre propre logiciel interroge via une API HTTP, et qui renvoie des passages correspondants plutôt que des réponses rédigées. Des PDF, il ne lit que le texte sélectionnable, sans OCR pour les scans. Choisissez RAGFlow pour des questions-réponses sur documents avec analyse de la mise en page et interface web ; envisagez Quivr si vous avez besoin de recherche et d\'alertes sur un flux continu de contenus.',
           },
           {
             title: 'RAGFlow vs. Dify',
@@ -630,7 +630,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Outil', 'Interface', 'Analyse documentaire', 'Citations', 'Licence'],
         rows: [
           { 'Outil': '[RAGFlow](https://ragflow.io)', 'Interface': 'App web + constructeur d\'agents', 'Analyse documentaire': 'Sensible à la mise en page / tableaux & scans', 'Citations': 'Traçables jusqu\'au chunk source', 'Licence': 'Apache 2.0' },
-          { 'Outil': '[Quivr](https://github.com/QuivrHQ/quivr)', 'Interface': 'App web', 'Analyse documentaire': 'Extraction de texte générique', 'Citations': 'Références sources', 'Licence': 'Open source' },
+          { 'Outil': '[Quivr](https://github.com/The-Vibe-Company/quivr)', 'Interface': 'API et CLI, sans appli de chat', 'Analyse documentaire': 'Texte PDF sélectionnable seul, sans OCR', 'Citations': 'Passages correspondants et document source', 'Licence': 'MIT' },
           { 'Outil': '[Dify](https://dify.ai)', 'Interface': 'App web + constructeur de workflow', 'Analyse documentaire': 'Générique (RAG est un module)', 'Citations': 'Références sources', 'Licence': 'Open source' },
           { 'Outil': '[LlamaIndex](https://llamaindex.ai)', 'Interface': 'Framework de code, pas d\'UI', 'Analyse documentaire': 'Configurable via vos propres loaders', 'Citations': 'À implémenter vous-même', 'Licence': 'MIT' },
         ],
@@ -698,7 +698,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Desarrolladores y equipos técnicos que evalúan herramientas RAG autoalojadas para documentos empresariales con estructura real — contratos escaneados, tablas financieras, informes con notas al pie — donde la calidad de recuperación verificable importa más que la instalación más simple posible',
     primaryTerm: 'RAGFlow',
@@ -726,7 +726,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Análisis sensible al diseño para tablas, escaneos, PDFs complejos',
           'Citas verificables enlazan cada respuesta a su fragmento fuente',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -794,11 +794,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       differentiation: {
         id: 'ragflow-vs-alternatives',
         title: '¿En qué se diferencia RAGFlow de Quivr, Dify y LlamaIndex?',
-        content: 'Las cuatro herramientas tocan la generación aumentada por recuperación, pero resuelven problemas distintos. RAGFlow debe evaluarse frente a aplicaciones de Q&A documental listas para usar como Quivr, no frente a una base de datos vectorial o un framework de código — compiten por la misma decisión de compra: "apúntalo a mis documentos y haz preguntas".',
+        content: 'Las cuatro herramientas tocan la generación aumentada por recuperación, pero resuelven problemas distintos. RAGFlow debe evaluarse frente a aplicaciones de Q&A documental listas para usar, no frente a una base de datos vectorial o un framework de código — compiten por la misma decisión de compra: "apúntalo a mis documentos y haz preguntas".',
         subsections: [
           {
             title: 'RAGFlow vs. Quivr',
-            content: 'Quivr es una aplicación RAG autoalojada y lista para usar, con una instalación más simple y una huella de recursos más ligera. Su fortaleza es un tiempo rápido hasta la primera respuesta en documentos de texto sencillos. RAGFlow cambia parte de esa simplicidad por un analizador sensible al diseño y trazabilidad de citas — la brecha crece a medida que aumenta la complejidad del documento (tablas, escaneos, diseños multicolumna) y se reduce a cero en archivos de texto plano, donde la sofisticación extra del análisis no aporta nada.',
+            content: 'Quivr V2 ya no es una app de chat con documentos lista para usar. Es un motor autoalojado con licencia MIT para búsqueda y alertas, que tu propio software consulta mediante una API HTTP, y devuelve pasajes coincidentes en lugar de respuestas redactadas. De los PDF solo lee el texto seleccionable, sin OCR para escaneos. Elige RAGFlow para preguntas y respuestas sobre documentos con análisis del diseño e interfaz web; considera Quivr si necesitas búsqueda y alertas sobre un flujo continuo de contenidos.',
           },
           {
             title: 'RAGFlow vs. Dify',
@@ -859,7 +859,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Herramienta', 'Interfaz', 'Análisis documental', 'Citas', 'Licencia'],
         rows: [
           { 'Herramienta': '[RAGFlow](https://ragflow.io)', 'Interfaz': 'App web + constructor de agentes', 'Análisis documental': 'Sensible al diseño / tablas y escaneos', 'Citas': 'Trazables al fragmento fuente', 'Licencia': 'Apache 2.0' },
-          { 'Herramienta': '[Quivr](https://github.com/QuivrHQ/quivr)', 'Interfaz': 'App web', 'Análisis documental': 'Extracción de texto genérica', 'Citas': 'Referencias fuente', 'Licencia': 'Código abierto' },
+          { 'Herramienta': '[Quivr](https://github.com/The-Vibe-Company/quivr)', 'Interfaz': 'API y CLI, sin app de chat', 'Análisis documental': 'Solo texto PDF seleccionable, sin OCR', 'Citas': 'Pasajes coincidentes con documento fuente', 'Licencia': 'MIT' },
           { 'Herramienta': '[Dify](https://dify.ai)', 'Interfaz': 'App web + constructor de flujos', 'Análisis documental': 'Genérico (RAG es un módulo)', 'Citas': 'Referencias fuente', 'Licencia': 'Código abierto' },
           { 'Herramienta': '[LlamaIndex](https://llamaindex.ai)', 'Interfaz': 'Framework de código, sin UI', 'Análisis documental': 'Configurable con tus propios loaders', 'Citas': 'Las implementas tú', 'Licencia': 'MIT' },
         ],
@@ -927,7 +927,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'スキャン契約書や財務表、脚注付きレポートなど本当に構造を持つビジネス文書向けにセルフホスト型RAGツールを評価する開発者・技術チーム。最もシンプルなセットアップより引用可能な検索品質を重視する場合。',
     primaryTerm: 'RAGFlow',
@@ -955,7 +955,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '表・スキャン・複雑なPDFに対応するレイアウト認識解析',
           '根拠のある引用が各回答をソースチャンクまで追跡',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1023,11 +1023,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       differentiation: {
         id: 'ragflow-vs-alternatives',
         title: 'RAGFlowはQuivr・Dify・LlamaIndexとどう違うか？',
-        content: '4つのツールはいずれも検索拡張生成に関わりますが、解決する問題は異なります。RAGFlowはベクターデータベースやコードフレームワークではなく、Quivrのようなすぐに使える文書Q&Aアプリケーションと比較評価すべきです。両者は「自分の文書を指定して質問する」という同じ購入判断を争っています。',
+        content: '4つのツールはいずれも検索拡張生成に関わりますが、解決する問題は異なります。RAGFlowはベクターデータベースやコードフレームワークではなく、すぐに使える文書Q&Aアプリケーションと比較評価すべきです。両者は「自分の文書を指定して質問する」という同じ購入判断を争っています。',
         subsections: [
           {
             title: 'RAGFlow vs. Quivr',
-            content: 'Quivrはすぐに使えるセルフホスト型RAGアプリケーションで、セットアップがよりシンプルでリソース消費も軽量です。強みは、シンプルなテキスト文書での初回回答までの速さです。RAGFlowはそのシンプルさの一部を、レイアウト認識パーサーと引用の追跡性と引き換えにしています。文書の複雑さ（表、スキャン、複数列レイアウト）が増すほどこの差は広がり、プレーンテキストファイルでは差がゼロになります — そこでは追加の解析の高度さが役に立たないためです。',
+            content: 'Quivr V2は、もはやすぐに使える文書チャットアプリではありません。MITライセンスの自前ホスト型の検索・アラートエンジンで、自分のソフトウェアからHTTP APIで呼び出し、文章化された回答ではなく該当する箇所を返します。PDFは選択可能なテキストのみを読み取り、スキャンのOCRには対応しません。レイアウト認識の解析とWeb画面を備えた文書Q&AにはRAGFlowを、流れ続けるコンテンツの検索とアラートが必要な場合はQuivrを検討してください。',
           },
           {
             title: 'RAGFlow vs. Dify',
@@ -1088,7 +1088,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['ツール', 'インターフェース', '文書解析', '引用', 'ライセンス'],
         rows: [
           { 'ツール': '[RAGFlow](https://ragflow.io)', 'インターフェース': 'Webアプリ + ビジュアルエージェントビルダー', '文書解析': 'レイアウト認識 / 表・スキャン対応', '引用': 'ソースチャンクまで追跡可能', 'ライセンス': 'Apache 2.0' },
-          { 'ツール': '[Quivr](https://github.com/QuivrHQ/quivr)', 'インターフェース': 'Webアプリ', '文書解析': '汎用テキスト抽出', '引用': 'ソース参照', 'ライセンス': 'オープンソース' },
+          { 'ツール': '[Quivr](https://github.com/The-Vibe-Company/quivr)', 'インターフェース': 'APIとCLI（チャットアプリなし）', '文書解析': 'PDFの選択可能テキストのみ、OCRなし', '引用': '該当箇所と出典文書', 'ライセンス': 'MIT' },
           { 'ツール': '[Dify](https://dify.ai)', 'インターフェース': 'Webアプリ + ワークフロービルダー', '文書解析': '汎用（RAGは一モジュール）', '引用': 'ソース参照', 'ライセンス': 'オープンソース' },
           { 'ツール': '[LlamaIndex](https://llamaindex.ai)', 'インターフェース': 'コードフレームワーク、UIなし', '文書解析': '自前のローダーで設定可能', '引用': '自分で実装', 'ライセンス': 'MIT' },
         ],
@@ -1156,7 +1156,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: '为扫描合同、财务表格、带脚注的报告等具有真实结构的商业文档评估自托管RAG工具的开发者与技术团队——更看重可引用溯源的检索质量而非最简安装流程',
     primaryTerm: 'RAGFlow',
@@ -1184,7 +1184,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '版面感知解析,支持表格、扫描件、复杂 PDF',
           '可溯源引用将每条回答链接到其来源片段',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1252,11 +1252,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       differentiation: {
         id: 'ragflow-vs-alternatives',
         title: 'RAGFlow 与 Quivr、Dify、LlamaIndex 有何不同？',
-        content: '这四款工具都涉及检索增强生成,但解决的是不同的问题。RAGFlow 应该与 Quivr 这类开箱即用的文档问答应用相比较,而不是与向量数据库或代码框架相比——它们争夺的是同一类购买决策:"指向我的文档并提问"。',
+        content: '这四款工具都涉及检索增强生成,但解决的是不同的问题。RAGFlow 应该与开箱即用的文档问答应用相比较,而不是与向量数据库或代码框架相比——它们争夺的是同一类购买决策:"指向我的文档并提问"。',
         subsections: [
           {
             title: 'RAGFlow 对比 Quivr',
-            content: 'Quivr 是一款开箱即用的自托管 RAG 应用,安装更简单,资源占用更轻,其优势在于对简单文本文档能快速给出首个答案。RAGFlow 用一部分简洁性换取了版面感知解析器与引用可追溯性——文档复杂度越高(表格、扫描件、多栏版面),这一差距就越大;而在纯文本文件上,这一差距会缩小为零,因为额外的解析能力在此毫无用武之地。',
+            content: 'Quivr V2 已不再是开箱即用的文档聊天应用。它是 MIT 许可的自托管搜索与提醒引擎，由你自己的软件通过 HTTP API 调用，返回匹配的段落，而不是生成好的回答。PDF 只读取可选中的文本，不对扫描件做 OCR。需要版面感知解析和网页界面的文档问答，请选 RAGFlow；需要对持续流入的内容做搜索与提醒，可以考虑 Quivr。',
           },
           {
             title: 'RAGFlow 对比 Dify',
@@ -1317,7 +1317,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['工具', '界面', '文档解析', '引用', '许可证'],
         rows: [
           { '工具': '[RAGFlow](https://ragflow.io)', '界面': 'Web 应用 + 可视化智能体构建器', '文档解析': '版面感知 / 表格与扫描件', '引用': '可追溯至来源片段', '许可证': 'Apache 2.0' },
-          { '工具': '[Quivr](https://github.com/QuivrHQ/quivr)', '界面': 'Web 应用', '文档解析': '通用文本提取', '引用': '来源引用', '许可证': '开源' },
+          { '工具': '[Quivr](https://github.com/The-Vibe-Company/quivr)', '界面': 'API 与 CLI，无聊天应用', '文档解析': '仅 PDF 可选中文本，无 OCR', '引用': '匹配段落及来源文档', '许可证': 'MIT' },
           { '工具': '[Dify](https://dify.ai)', '界面': 'Web 应用 + 工作流构建器', '文档解析': '通用(RAG 是其中一个模块)', '引用': '来源引用', '许可证': '开源' },
           { '工具': '[LlamaIndex](https://llamaindex.ai)', '界面': '代码框架,无内置 UI', '文档解析': '通过自选加载器配置', '引用': '需自行实现', '许可证': 'MIT' },
         ],
@@ -1385,7 +1385,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Desenvolvedores e equipes técnicas avaliando ferramentas RAG auto-hospedadas para documentos corporativos com estrutura real — contratos escaneados, tabelas financeiras, relatórios com notas de rodapé — onde qualidade de recuperação rastreável importa mais que a instalação mais simples possível',
     primaryTerm: 'RAGFlow',
@@ -1413,7 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Análise sensível ao layout para tabelas, digitalizações, PDFs complexos',
           'Citações rastreáveis conectam cada resposta ao seu trecho-fonte',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1481,11 +1481,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       differentiation: {
         id: 'ragflow-vs-alternatives',
         title: 'Como o RAGFlow se diferencia do Quivr, Dify e LlamaIndex?',
-        content: 'As quatro ferramentas tocam em geração aumentada por recuperação, mas resolvem problemas diferentes. O RAGFlow deve ser avaliado frente a aplicações prontas de Q&A sobre documentos como o Quivr, não frente a um banco de dados vetorial ou um framework de código — elas competem pela mesma decisão de compra: "apontar para meus documentos e fazer perguntas".',
+        content: 'As quatro ferramentas tocam em geração aumentada por recuperação, mas resolvem problemas diferentes. O RAGFlow deve ser avaliado frente a aplicações prontas de Q&A sobre documentos, não frente a um banco de dados vetorial ou um framework de código — elas competem pela mesma decisão de compra: "apontar para meus documentos e fazer perguntas".',
         subsections: [
           {
             title: 'RAGFlow vs. Quivr',
-            content: 'O Quivr é uma aplicação RAG auto-hospedada e pronta para uso, com instalação mais simples e menor consumo de recursos. Seu ponto forte é o tempo rápido até a primeira resposta em documentos de texto simples. O RAGFlow troca parte dessa simplicidade por um analisador sensível ao layout e rastreabilidade de citações — a diferença cresce conforme a complexidade do documento aumenta (tabelas, digitalizações, layouts com múltiplas colunas) e desaparece em arquivos de texto simples, onde a sofisticação extra de análise não faz diferença.',
+            content: 'O Quivr V2 já não é um app de chat com documentos pronto para uso. É um motor auto-hospedado, sob licença MIT, de busca e alertas, que o seu próprio software consulta por uma API HTTP, e devolve trechos correspondentes em vez de respostas redigidas. Dos PDFs, lê apenas o texto selecionável, sem OCR para digitalizações. Escolha o RAGFlow para perguntas e respostas sobre documentos com análise de layout e interface web; considere o Quivr se precisar de busca e alertas sobre um fluxo contínuo de conteúdo.',
           },
           {
             title: 'RAGFlow vs. Dify',
@@ -1546,7 +1546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['Ferramenta', 'Interface', 'Análise de documentos', 'Citações', 'Licença'],
         rows: [
           { 'Ferramenta': '[RAGFlow](https://ragflow.io)', 'Interface': 'App web + construtor visual de agentes', 'Análise de documentos': 'Sensível ao layout / tabelas e digitalizações', 'Citações': 'Rastreáveis até o trecho-fonte', 'Licença': 'Apache 2.0' },
-          { 'Ferramenta': '[Quivr](https://github.com/QuivrHQ/quivr)', 'Interface': 'App web', 'Análise de documentos': 'Extração de texto genérica', 'Citações': 'Referências de fonte', 'Licença': 'Open source' },
+          { 'Ferramenta': '[Quivr](https://github.com/The-Vibe-Company/quivr)', 'Interface': 'API e CLI, sem app de chat', 'Análise de documentos': 'Só texto selecionável de PDF, sem OCR', 'Citações': 'Trechos correspondentes com documento-fonte', 'Licença': 'MIT' },
           { 'Ferramenta': '[Dify](https://dify.ai)', 'Interface': 'App web + construtor de fluxos', 'Análise de documentos': 'Genérica (RAG é um módulo)', 'Citações': 'Referências de fonte', 'Licença': 'Open source' },
           { 'Ferramenta': '[LlamaIndex](https://llamaindex.ai)', 'Interface': 'Framework de código, sem UI', 'Análise de documentos': 'Configurável via seus próprios loaders', 'Citações': 'Você implementa', 'Licença': 'MIT' },
         ],
@@ -1615,7 +1615,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'المطورون والفرق التقنية التي تُقيّم أدوات RAG ذاتية الاستضافة للمستندات المؤسسية ذات البنية الحقيقية — العقود الممسوحة ضوئيًا، الجداول المالية، التقارير ذات الحواشي — حيث جودة الاسترجاع القابلة للتتبع أهم من أبسط إعداد ممكن',
     primaryTerm: 'RAGFlow',
@@ -1643,7 +1643,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تحليل واعٍ بالتخطيط للجداول والمسح الضوئي وملفات PDF المعقدة',
           'استشهادات موثوقة تربط كل إجابة بمقطعها المصدر',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1711,11 +1711,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       differentiation: {
         id: 'ragflow-vs-alternatives',
         title: 'كيف يختلف RAGFlow عن Quivr وDify وLlamaIndex؟',
-        content: 'تلامس الأدوات الأربع جميعها التوليد المعزّز بالاسترجاع، لكنها تحل مشكلات مختلفة. يجب تقييم RAGFlow مقابل تطبيقات أسئلة وأجوبة جاهزة للاستخدام على المستندات مثل Quivr، لا مقابل قاعدة بيانات متجهية أو إطار عمل برمجي — فهي تتنافس على نفس قرار الشراء: "أشِر إلى مستنداتي واطرح الأسئلة".',
+        content: 'تلامس الأدوات الأربع جميعها التوليد المعزّز بالاسترجاع، لكنها تحل مشكلات مختلفة. يجب تقييم RAGFlow مقابل تطبيقات أسئلة وأجوبة جاهزة للاستخدام على المستندات، لا مقابل قاعدة بيانات متجهية أو إطار عمل برمجي — فهي تتنافس على نفس قرار الشراء: "أشِر إلى مستنداتي واطرح الأسئلة".',
         subsections: [
           {
             title: 'RAGFlow مقابل Quivr',
-            content: 'Quivr تطبيق RAG جاهز للاستخدام وذاتي الاستضافة، بإعداد أبسط وبصمة موارد أخف. تكمن قوته في سرعة الوصول إلى أول إجابة على مستندات نصية بسيطة. يتنازل RAGFlow عن جزء من هذه البساطة مقابل محلل واعٍ بالتخطيط وقابلية تتبع الاستشهادات — تتسع الفجوة مع زيادة تعقيد المستند (الجداول، المسح الضوئي، التخطيطات متعددة الأعمدة)، وتنعدم في ملفات النص العادي، حيث لا فائدة إضافية من التحليل المتطور.',
+            content: 'لم يعد Quivr V2 تطبيق دردشة مع المستندات جاهزاً للاستخدام. إنه محرك مستضاف ذاتياً برخصة MIT للبحث والتنبيهات، تستدعيه برمجياتك عبر واجهة HTTP API، ويعيد المقاطع المطابقة بدلاً من إجابات مصوغة. ولا يقرأ من ملفات PDF إلا النص القابل للتحديد، دون OCR للمستندات الممسوحة. اختر RAGFlow للأسئلة والأجوبة على المستندات مع تحليل واعٍ بالتخطيط وواجهة ويب؛ وفكّر في Quivr إذا كنت تحتاج إلى البحث والتنبيهات على تدفق مستمر من المحتوى.',
           },
           {
             title: 'RAGFlow مقابل Dify',
@@ -1776,7 +1776,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['الأداة', 'الواجهة', 'تحليل المستندات', 'الاستشهادات', 'الترخيص'],
         rows: [
           { 'الأداة': '[RAGFlow](https://ragflow.io)', 'الواجهة': 'تطبيق ويب + أداة بناء وكلاء مرئية', 'تحليل المستندات': 'واعٍ بالتخطيط / جداول ومسح ضوئي', 'الاستشهادات': 'قابلة للتتبع حتى المقطع المصدر', 'الترخيص': 'Apache 2.0' },
-          { 'الأداة': '[Quivr](https://github.com/QuivrHQ/quivr)', 'الواجهة': 'تطبيق ويب', 'تحليل المستندات': 'استخراج نص عام الغرض', 'الاستشهادات': 'مراجع مصدرية', 'الترخيص': 'مفتوح المصدر' },
+          { 'الأداة': '[Quivr](https://github.com/The-Vibe-Company/quivr)', 'الواجهة': 'API وCLI، دون تطبيق دردشة', 'تحليل المستندات': 'نص PDF القابل للتحديد فقط، دون OCR', 'الاستشهادات': 'مقاطع مطابقة مع المستند المصدر', 'الترخيص': 'MIT' },
           { 'الأداة': '[Dify](https://dify.ai)', 'الواجهة': 'تطبيق ويب + أداة بناء سير عمل', 'تحليل المستندات': 'عام الغرض (RAG وحدة واحدة)', 'الاستشهادات': 'مراجع مصدرية', 'الترخيص': 'مفتوح المصدر' },
           { 'الأداة': '[LlamaIndex](https://llamaindex.ai)', 'الواجهة': 'إطار عمل برمجي، بلا واجهة', 'تحليل المستندات': 'قابل للتهيئة عبر محمّلاتك الخاصة', 'الاستشهادات': 'تنفّذها بنفسك', 'الترخيص': 'MIT' },
         ],
@@ -1844,7 +1844,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-02',
     publishDate: '2026-09-02',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: '스캔한 계약서, 재무 표, 각주가 있는 보고서 등 실제 구조를 가진 비즈니스 문서를 위해 셀프호스팅 RAG 도구를 평가하는 개발자와 기술팀. 가장 단순한 설치보다 인용 가능한 검색 품질을 중시하는 경우',
     primaryTerm: 'RAGFlow',
@@ -1872,7 +1872,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '표, 스캔본, 복잡한 PDF를 위한 레이아웃 인식 분석',
           '근거 기반 인용이 모든 답변을 출처 청크까지 추적',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1940,11 +1940,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       differentiation: {
         id: 'ragflow-vs-alternatives',
         title: 'RAGFlow는 Quivr, Dify, LlamaIndex와 어떻게 다른가?',
-        content: '네 도구 모두 검색 증강 생성을 다루지만 해결하는 문제는 다릅니다. RAGFlow는 벡터 데이터베이스나 코드 프레임워크가 아니라 Quivr 같은 즉시 사용 가능한 문서 질의응답 애플리케이션과 비교 평가해야 합니다 — 이들은 "내 문서를 가리키고 질문하기"라는 동일한 구매 결정을 두고 경쟁합니다.',
+        content: '네 도구 모두 검색 증강 생성을 다루지만 해결하는 문제는 다릅니다. RAGFlow는 벡터 데이터베이스나 코드 프레임워크가 아니라 즉시 사용 가능한 문서 질의응답 애플리케이션과 비교 평가해야 합니다 — 이들은 "내 문서를 가리키고 질문하기"라는 동일한 구매 결정을 두고 경쟁합니다.',
         subsections: [
           {
             title: 'RAGFlow vs. Quivr',
-            content: 'Quivr는 즉시 사용 가능한 셀프호스팅 RAG 애플리케이션으로, 설치가 더 단순하고 리소스 사용량도 가볍습니다. 강점은 단순한 텍스트 문서에서 첫 답변까지 빠른 속도입니다. RAGFlow는 이러한 단순함의 일부를 레이아웃 인식 파서와 인용 추적성과 맞바꿉니다 — 문서 복잡도(표, 스캔본, 다단 레이아웃)가 높아질수록 그 격차는 커지고, 순수 텍스트 파일에서는 추가적인 분석 정교함이 아무런 의미가 없어 격차가 사라집니다.',
+            content: 'Quivr V2는 더 이상 바로 쓸 수 있는 문서 채팅 앱이 아닙니다. MIT 라이선스의 자체 호스팅 검색·알림 엔진으로, 사용자의 소프트웨어가 HTTP API로 호출하며, 작성된 답변이 아니라 일치하는 구절을 돌려줍니다. PDF는 선택 가능한 텍스트만 읽고 스캔본 OCR은 지원하지 않습니다. 레이아웃 인식 분석과 웹 화면을 갖춘 문서 질의응답에는 RAGFlow를, 계속 들어오는 콘텐츠의 검색과 알림이 필요하면 Quivr를 검토하세요.',
           },
           {
             title: 'RAGFlow vs. Dify',
@@ -2005,7 +2005,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         columns: ['도구', '인터페이스', '문서 분석', '인용', '라이선스'],
         rows: [
           { '도구': '[RAGFlow](https://ragflow.io)', '인터페이스': '웹 앱 + 시각적 에이전트 빌더', '문서 분석': '레이아웃 인식 / 표·스캔본 대응', '인용': '출처 청크까지 추적 가능', '라이선스': 'Apache 2.0' },
-          { '도구': '[Quivr](https://github.com/QuivrHQ/quivr)', '인터페이스': '웹 앱', '문서 분석': '범용 텍스트 추출', '인용': '출처 참조', '라이선스': '오픈소스' },
+          { '도구': '[Quivr](https://github.com/The-Vibe-Company/quivr)', '인터페이스': 'API와 CLI, 채팅 앱 없음', '문서 분석': 'PDF의 선택 가능한 텍스트만, OCR 없음', '인용': '일치 구절과 출처 문서', '라이선스': 'MIT' },
           { '도구': '[Dify](https://dify.ai)', '인터페이스': '웹 앱 + 워크플로 빌더', '문서 분석': '범용(RAG는 하나의 모듈)', '인용': '출처 참조', '라이선스': '오픈소스' },
           { '도구': '[LlamaIndex](https://llamaindex.ai)', '인터페이스': '코드 프레임워크, UI 없음', '문서 분석': '자체 로더로 구성 가능', '인용': '직접 구현', '라이선스': 'MIT' },
         ],
