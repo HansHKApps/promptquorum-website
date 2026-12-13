@@ -1,0 +1,483 @@
+
+## 2026-12-13 (vs origin/main)
+- **Bodega One Code is worth evaluating if you want one local application that combines a code editor, AI chat, and an autonomous coding agent, and you want to choose which LLM powers it rather than being locked to a single vendor.** It supports Bring Your Own LLM (BYOLLM) with local runtimes such as 
+- Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.
+- Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.
+- Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.
+- Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.
+- Latest Version and Requirements
+- Monaco-based editor (the same open-source editor component that powers VS Code), tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools.
+- Air-gap mode uses 27 enforcement layers as of beta.55 to block the app\'s outbound network paths, according to Bodega One Code.
+- Free during the open beta for personal and commercial work: no license key, no tiers, no machine limits, no subscription.
+- Closed source. The releases repository README mentions a Business Source License after distribution; the changelog says the source licensing is still being decided.
+- Which Version Is Current and What Does It Need?
+- **The latest release is v1.0.0-beta.55, published on December 11, 2026** ([GitHub releases](https://github.com/BodegaoneAI/bodegaone-releases/releases)). The app is updated often and is still a beta.
+- It runs on Windows 10 or later (64-bit), macOS 12 or later, and Linux. The vendor names 8 GB of RAM as the minimum, 16–32 GB for comfortable agent runs with mid-size local models, and 10 GB of free disk. A GPU is not required, but small models on CPU are limited.
+- **Bodega One Code ships with built-in provider presets for both local inference runtimes and cloud APIs; its changelog counted 36 presets in beta.38.** Selecting a preset points the editor, chat, and agent at that provider, and the vendor states the change takes effect without a restart. A custom Op
+- The table lists a selection. Later presets include xAI, Cerebras, SambaNova, DeepInfra, Novita, Nebius, TabbyAPI, and SGLang ([changelog](https://bodegaone.ai/changelog)). Presets can change between releases.
+- **34+ built-in tools** — the vendor docs list tools for file operations, shell commands, web search, memory, and more, which the agent can call during a task.
+- **MCP, CLI, and parallel agents** — MCP servers add more tools, a command-line version (Bodega One Code CLI) is available, and sub-agents can work in their own copy of the project, with changes waiting for your review.
+- **Bodega One Code describes a verification loop, the Quality Enforcement Layer (QEL), that checks agent-made code with compiler and test commands.** According to the [vendor docs](https://bodegaone.ai/docs/code/qel-verification), it builds a checklist from your request, scores the output, runs compi
+- The Quality Enforcement Layer and the agentic orchestration around it are proprietary. A missing toolchain is scored as neutral and languages without a proof gate are reported as not verified, so a pass is not a guarantee.
+- **Bodega One Code offers an air-gap mode that, according to the vendor, checks 27 separate network paths as of beta.55, including web tools, update checks, cloud models, Git pushes, and remote MCP servers.** It is meant for work where code and prompts must stay on the local machine, so model endpoin
+- PromptQuorum has not tested these layers. The vendor itself notes that air-gap mode sets no operating-system firewall rules, that network shell commands are blocked by pattern (a script that downloads on its own is not caught), and that its attestation is evidence, not proof ([air-gap page](https://
+- **Bodega One Code is in open beta, and the vendor states it is free to use for personal and commercial work.** No license key, account tier, or machine limit is listed. Cloud model providers charge you directly for API use. Some directory listings still show a one-time $39 Pro price; the [changelog]
+- Personal and commercial use; no license key
+- The vendor announces the full launch for later this year
+- The app is closed source. The only restriction the changelog names is not to redistribute, resell, or rebrand it, and source licensing is still being decided. Confirm current terms on [bodegaone.ai](https://bodegaone.ai/pricing), since beta terms can change.
+- The open beta is free for personal and commercial work, and there is no subscription.
+- The vendor does not say whether the app stays free after the full launch.
+- 34+ built-in tools plus MCP
+- File, shell, and web tools work out of the box, and MCP servers can add more.
+- More tools mean more permissions to review; in Act mode the agent runs without approval prompts.
+- Open-source extension for VS Code and JetBrains; repository no longer maintained
+- Adds AI to an editor you already use. Its [repository](https://github.com/continuedev/continue) says 2.0.0 was the final release.
+- **Users who do not want a subscription.** The app is currently free in open beta, and there is no subscription; cloud API usage is billed by the model provider.
+- **Developers who want to stay inside VS Code itself.** Bodega One Code is a separate application, not a VS Code extension. If you want AI features in your existing VS Code setup, Cline fits that model better.
+- **Anyone who needs the verification loop or air-gap claims independently audited before relying on them.** This review reports what Bodega One Code publishes; PromptQuorum has not benchmarked the verification loop or security-tested air-gap mode. Regulated or high-security environments should run th
+- **Developers who want a mature terminal tool with open source code.** Bodega One Code now has a command-line version, but its source is private; Aider is an open-source terminal tool.
+- **Anyone who needs a long-term price commitment.** The app is free in open beta, but the vendor does not state the terms after the full launch.
+- Yes, during the open beta. The vendor states it is free for personal and commercial work, with no license key, tiers, or machine limits. It does not say whether that stays the case after the full launch, which it announces for later this year. You pay cloud model providers directly.
+- No. The app is developed in a private repository. The releases repository README mentions a Business Source License after distribution and keeps the Quality Enforcement Layer and agentic orchestration proprietary, while the changelog says the source licensing is still being decided. For open-source 
+- Bodega One Code is built on Monaco, the same open-source editor component used by Visual Studio Code, and adds tab autocomplete, Git integration, and 34+ built-in tools for the agent.
+- Air-gap mode is a setting that, according to the vendor, checks 27 separate network paths as of beta.55 to block outbound connections. It sets no operating-system firewall rules, and PromptQuorum has not tested it, so verify this yourself where no data may leave the machine.
+- Cline is an open-source agent extension for VS Code that also offers a command-line version. Continue.dev is an open-source extension whose repository says it is no longer actively maintained. Aider is an open-source terminal tool. Bodega One Code is a standalone, closed-source application that bund
+- Yes, if you use a local model (for example through Ollama, LM Studio, llama.cpp, vLLM, or Jan) and enable air-gap mode, which the vendor says blocks the app\'s outbound connections through 27 layers as of beta.55. Cloud models need an internet connection and are refused while air-gap mode is on.
+- Does Bodega One Code support MCP?
+- Yes. The vendor documentation says tools from connected MCP (Model Context Protocol) servers are registered alongside the built-in tools, and air-gap mode refuses remote and network-dependent MCP servers.
+- Which systems does Bodega One Code run on?
+- The [download page](https://bodegaone.ai/download) lists Windows 10 or later (64-bit), macOS 12 or later (Apple Silicon and Intel), and Linux (AppImage or .deb). It names 8 GB of RAM as the minimum, 16–32 GB for comfortable agent runs with mid-size local models, and 10 GB of free disk.
+- Does Bodega One Code send telemetry or need an account?
+- The vendor documentation states there is no usage analytics and no crash reporting. Beta builds ask for an email address on an activation screen and add it to the beta mailing list; air-gap mode disables that. With a cloud model, your prompts and code context go to that provider.
+- Bodega One Code\'s core idea — one local application that bundles an editor, AI chat, and an autonomous agent, with the model provider left up to the developer — suits developers who do not want to assemble that setup from extensions. The provider list covers the major local runtimes and cloud APIs,
+- [Bodega One Code pricing](https://bodegaone.ai/pricing) and [download page](https://bodegaone.ai/download) — beta terms, platforms, and system requirements.
+- [Bodega One Code docs](https://bodegaone.ai/docs), [air-gap page](https://bodegaone.ai/air-gap), and [changelog](https://bodegaone.ai/changelog) — tools, verification, air-gap mode, and release history.
+- **Bodega One Code ist einen Blick wert, wenn Sie eine lokale Anwendung mit Code-Editor, KI-Chat und autonomem Coding-Agenten wollen und selbst wählen möchten, welches LLM sie antreibt.** Die App unterstützt Bring Your Own LLM (BYOLLM) mit lokalen Laufzeiten wie Ollama, LM Studio, llama.cpp und vLLM 
+- Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.
+- Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.
+- Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.
+- Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.
+- Monaco-basierter Editor, Tab-Autovervollständigung, Git-Integration, MCP-Server und laut Hersteller-Doku mehr als 34 eingebaute Agenten-Tools.
+- Vom Hersteller beschriebene Verifikationsschleife (Kompilierprüfung, Tests, Reparatur) und Air-Gap-Modus mit 27 Schutzebenen (Stand beta.55); PromptQuorum hat beides nicht getestet.
+- In der offenen Beta kostenlos für private und kommerzielle Arbeit, ohne Lizenzschlüssel und Abo. Cloud-Modellanbieter rechnen direkt ab.
+- Closed Source: Die App wird in einem privaten Repository entwickelt; laut Changelog ist die Quellcode-Lizenzierung noch nicht entschieden.
+- Aktuelle Version und Anforderungen
+- Monaco-basierter Editor (dieselbe Open-Source-Komponente wie in VS Code), Tab-Autovervollständigung, Git-Integration, MCP-Server und mehr als 34 eingebaute Agenten-Tools.
+- Der Air-Gap-Modus nutzt laut Bodega One Code 27 Schutzebenen (Stand beta.55), um ausgehende Netzwerkpfade der App zu blockieren.
+- In der offenen Beta kostenlos für private und kommerzielle Arbeit: kein Lizenzschlüssel, keine Stufen, kein Gerätelimit, kein Abo.
+- Closed Source. Die README des Release-Repositorys nennt eine Business Source License nach der Distribution; laut Changelog ist die Quellcode-Lizenzierung noch offen.
+- Welche Version ist aktuell und was braucht sie?
+- **Die neueste Version ist v1.0.0-beta.55 vom 11. Dezember 2026** ([GitHub-Releases](https://github.com/BodegaoneAI/bodegaone-releases/releases)). Die App wird häufig aktualisiert und ist noch eine Beta.
+- Sie läuft unter Windows 10 oder neuer (64 Bit), macOS 12 oder neuer und Linux. Der Hersteller nennt 8 GB RAM als Minimum, 16–32 GB für flüssige Agentenläufe mit mittelgroßen lokalen Modellen und 10 GB freien Speicherplatz. Eine GPU ist nicht vorgeschrieben, auf der CPU sind aber nur kleine Modelle s
+- **Bodega One Code bringt Anbieter-Presets für lokale Laufzeiten und Cloud-APIs mit; das Changelog zählte in beta.38 bereits 36 Presets.** Ein Preset richtet Editor, Chat und Agent auf diesen Anbieter aus; laut Hersteller wirkt der Wechsel ohne Neustart. Auch ein eigener OpenAI-kompatibler Endpunkt l
+- Die Tabelle zeigt eine Auswahl. Später hinzugekommene Presets sind unter anderem xAI, Cerebras, SambaNova, DeepInfra, Novita, Nebius, TabbyAPI und SGLang ([Changelog](https://bodegaone.ai/changelog)). Presets können sich zwischen Versionen ändern.
+- **Mehr als 34 eingebaute Tools** — die Hersteller-Doku nennt Tools für Dateien, Shell-Befehle, Websuche, Gedächtnis und mehr, die der Agent bei einer Aufgabe aufrufen kann.
+- **MCP, CLI und parallele Agenten** — MCP-Server ergänzen weitere Tools, es gibt eine Kommandozeilen-Version (Bodega One Code CLI), und Sub-Agenten können in einer eigenen Projektkopie arbeiten; ihre Änderungen warten auf Ihre Prüfung.
+- **Bodega One Code beschreibt eine Verifikationsschleife, die Quality Enforcement Layer (QEL), die Agenten-Code mit Compiler- und Testbefehlen prüft.** Laut [Hersteller-Doku](https://bodegaone.ai/docs/code/qel-verification) leitet sie aus der Anfrage eine Checkliste ab, bewertet das Ergebnis, führt f
+- Die Quality Enforcement Layer und die agentische Orchestrierung sind proprietär. Eine fehlende Toolchain wird neutral gewertet, und Sprachen ohne Prüfung gelten als nicht verifiziert; ein Bestehen ist also keine Garantie.
+- **Bodega One Code bietet einen Air-Gap-Modus, der laut Hersteller (Stand beta.55) 27 einzelne Netzwerkpfade prüft, darunter Web-Tools, Update-Checks, Cloud-Modelle, Git-Pushes und entfernte MCP-Server.** Gedacht ist er für Arbeit, bei der Code und Prompts auf dem eigenen Rechner bleiben sollen; Mode
+- PromptQuorum hat diese Ebenen nicht getestet. Der Hersteller weist selbst darauf hin, dass der Modus keine Firewall-Regeln im Betriebssystem setzt, Netzwerkbefehle in der Shell nur nach Muster blockiert werden (ein selbst herunterladendes Skript wird nicht erfasst) und die Attestierung ein Indiz, ab
+- **Bodega One Code ist in der offenen Beta und laut Hersteller kostenlos für private und kommerzielle Arbeit.** Lizenzschlüssel, Kontostufen oder Gerätelimits werden nicht genannt. Die Nutzung von Cloud-APIs berechnet der jeweilige Modellanbieter. Manche Verzeichniseinträge nennen noch einen einmalig
+- Private und kommerzielle Nutzung; kein Lizenzschlüssel
+- Der Hersteller kündigt den vollen Start für später in diesem Jahr an
+- Die App ist Closed Source. Als Einschränkung nennt das Changelog nur: nicht weiterverteilen, weiterverkaufen oder umbenennen; die Quellcode-Lizenz ist noch offen. Aktuelle Bedingungen auf [bodegaone.ai](https://bodegaone.ai/pricing) prüfen, da sich Beta-Bedingungen ändern können.
+- Die offene Beta ist für private und kommerzielle Arbeit kostenlos, ein Abo gibt es nicht.
+- Ob die App nach dem vollen Start kostenlos bleibt, sagt der Hersteller nicht.
+- Mehr als 34 Tools plus MCP
+- Datei-, Shell- und Web-Tools funktionieren sofort, MCP-Server ergänzen weitere.
+- Mehr Tools bedeuten mehr zu prüfende Rechte; im Act-Modus arbeitet der Agent ohne Rückfragen.
+- Open-Source-Erweiterung für VS Code und JetBrains; Repository nicht mehr gepflegt
+- Ergänzt einen vorhandenen Editor um KI. Laut [Repository](https://github.com/continuedev/continue) war 2.0.0 das letzte Release.
+- **Nutzer, die kein Abo wollen.** Die App ist derzeit in der offenen Beta kostenlos und ohne Abo; die Nutzung von Cloud-APIs rechnet der Modellanbieter ab.
+- **Entwickler, die in VS Code bleiben wollen.** Bodega One Code ist eine eigene Anwendung, keine VS-Code-Erweiterung. Wer KI-Funktionen im vorhandenen VS Code möchte, ist mit Cline besser bedient.
+- **Wer eine unabhängige Prüfung der Aussagen zu Verifikationsschleife oder Air-Gap-Modus braucht.** Diese Rezension gibt die Angaben von Bodega One Code wieder; PromptQuorum hat weder die Schleife gemessen noch den Air-Gap-Modus auf Sicherheit getestet. Regulierte Umgebungen sollten selbst prüfen.
+- **Entwickler, die ein etabliertes Terminal-Tool mit offenem Quellcode wollen.** Bodega One Code hat inzwischen eine Kommandozeilen-Version, der Quellcode ist aber privat; Aider ist ein Open-Source-Terminal-Tool.
+- **Wer eine langfristige Preiszusage braucht.** In der offenen Beta ist die App kostenlos, die Bedingungen nach dem vollen Start nennt der Hersteller nicht.
+- Ja, während der offenen Beta. Laut Hersteller ist die App für private und kommerzielle Arbeit kostenlos, ohne Lizenzschlüssel, Stufen oder Gerätelimit. Ob das nach dem vollen Start gilt, der für später in diesem Jahr angekündigt ist, sagt er nicht. Cloud-Modellanbieter rechnen direkt ab.
+- Nein. Die App wird in einem privaten Repository entwickelt. Die README des Release-Repositorys nennt eine Business Source License nach der Distribution und hält Quality Enforcement Layer und agentische Orchestrierung proprietär; laut Changelog ist die Quellcode-Lizenzierung noch offen. Open-Source-A
+- Bodega One Code basiert auf Monaco, derselben Open-Source-Editor-Komponente wie Visual Studio Code, und ergänzt Tab-Autovervollständigung, Git-Integration und mehr als 34 eingebaute Agenten-Tools.
+- Der Air-Gap-Modus ist eine Einstellung, die laut Hersteller (Stand beta.55) 27 Netzwerkpfade prüft, um ausgehende Verbindungen zu blockieren. Er setzt keine Firewall-Regeln im Betriebssystem, und PromptQuorum hat ihn nicht getestet; wo keine Daten den Rechner verlassen dürfen, prüfen Sie das selbst.
+- Cline ist eine Open-Source-Agenten-Erweiterung für VS Code, die es auch als Kommandozeilen-Version gibt. Continue.dev ist eine Open-Source-Erweiterung, deren Repository nicht mehr aktiv gepflegt wird. Aider ist ein Open-Source-Terminal-Tool. Bodega One Code ist eine eigenständige Closed-Source-Anwen
+- Ja, wenn Sie ein lokales Modell nutzen (etwa über Ollama, LM Studio, llama.cpp, vLLM oder Jan) und den Air-Gap-Modus aktivieren, der laut Hersteller ausgehende Verbindungen der App über 27 Ebenen (Stand beta.55) blockiert. Cloud-Modelle brauchen Internet und werden im Air-Gap-Modus abgelehnt.
+- Unterstützt Bodega One Code MCP?
+- Ja. Laut Hersteller-Doku werden Tools verbundener MCP-Server (Model Context Protocol) neben den eingebauten Tools registriert; im Air-Gap-Modus werden entfernte und netzwerkabhängige MCP-Server abgelehnt.
+- Auf welchen Systemen läuft Bodega One Code?
+- Die [Download-Seite](https://bodegaone.ai/download) nennt Windows 10 oder neuer (64 Bit), macOS 12 oder neuer (Apple Silicon und Intel) und Linux (AppImage oder .deb). Als Minimum gelten 8 GB RAM, für flüssige Agentenläufe mit mittelgroßen lokalen Modellen 16–32 GB, dazu 10 GB freier Speicherplatz.
+- Sendet Bodega One Code Telemetrie oder braucht es ein Konto?
+- Laut Hersteller-Doku gibt es keine Nutzungsanalyse und keine Absturzberichte. Beta-Versionen fragen auf einem Aktivierungsbildschirm eine E-Mail-Adresse ab und nehmen sie in die Beta-Mailingliste auf; der Air-Gap-Modus deaktiviert das. Bei Cloud-Modellen gehen Prompts und Code-Kontext an den Anbiete
+- Die Kernidee von Bodega One Code — eine lokale Anwendung mit Editor, KI-Chat und autonomem Agenten, bei der der Modellanbieter frei wählbar bleibt — passt zu Entwicklern, die sich das nicht aus Erweiterungen zusammenbauen wollen. Die Anbieterliste deckt die wichtigen lokalen Laufzeiten und Cloud-API
+- [Preisseite](https://bodegaone.ai/pricing) und [Download-Seite](https://bodegaone.ai/download) von Bodega One Code — Beta-Bedingungen, Plattformen und Systemanforderungen.
+- [Doku](https://bodegaone.ai/docs), [Air-Gap-Seite](https://bodegaone.ai/air-gap) und [Changelog](https://bodegaone.ai/changelog) — Tools, Verifikation, Air-Gap-Modus und Versionsgeschichte.
+- **Bodega One Code mérite un essai si vous voulez une seule application locale réunissant éditeur de code, chat IA et agent de programmation autonome, en choisissant vous-même le LLM.** Elle prend en charge le BYOLLM avec des moteurs locaux (Ollama, LM Studio, llama.cpp, vLLM) et des API cloud (OpenA
+- Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.
+- Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.
+- Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.
+- Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.
+- Éditeur basé sur Monaco, autocomplétion par tabulation, Git, serveurs MCP et plus de 34 outils d\'agent intégrés selon la documentation.
+- Boucle de vérification décrite par l\'éditeur (compilation, tests, correction) et mode air-gap à 27 couches (beta.55) ; PromptQuorum n\'a testé ni l\'une ni l\'autre.
+- Gratuit pendant la bêta ouverte, usage personnel et commercial, sans clé de licence ni abonnement. Les API cloud sont facturées par leur fournisseur.
+- Code fermé : l\'application est développée dans un dépôt privé et, selon le journal des versions, la licence du code n\'est pas encore arrêtée.
+- Version actuelle et configuration
+- Éditeur basé sur Monaco (le composant open source de VS Code), autocomplétion par tabulation, Git, serveurs MCP et plus de 34 outils d\'agent intégrés.
+- Selon Bodega One Code, le mode air-gap utilise 27 couches (beta.55) pour bloquer les accès réseau sortants de l\'application.
+- Gratuit pendant la bêta ouverte pour un usage personnel et commercial : sans clé de licence, palier, limite de machines ni abonnement.
+- Code fermé. Le README du dépôt de versions mentionne une Business Source License après distribution ; le journal indique que la licence du code reste à décider.
+- Quelle est la version actuelle et que faut-il ?
+- **La dernière version est la v1.0.0-beta.55, publiée le 11 décembre 2026** ([versions GitHub](https://github.com/BodegaoneAI/bodegaone-releases/releases)). L\'application évolue souvent et reste en bêta.
+- Elle fonctionne sous Windows 10 ou ultérieur (64 bits), macOS 12 ou ultérieur et Linux. L\'éditeur indique 8 GB de RAM au minimum, 16–32 GB pour des agents confortables avec des modèles locaux moyens et 10 GB de disque libre. Un GPU n\'est pas obligatoire, mais sur CPU seuls de petits modèles resten
+- **Bodega One Code intègre des préréglages pour des moteurs locaux et des API cloud ; le journal des versions en comptait 36 dès la beta.38.** Choisir un préréglage dirige l\'éditeur, le chat et l\'agent vers ce fournisseur, et l\'éditeur affirme que le changement s\'applique sans redémarrage. Un poi
+- Le tableau en présente une sélection. Des préréglages ajoutés ensuite incluent xAI, Cerebras, SambaNova, DeepInfra, Novita, Nebius, TabbyAPI et SGLang ([journal des versions](https://bodegaone.ai/changelog)). La liste peut évoluer.
+- **Plus de 34 outils intégrés** — la documentation cite des outils de fichiers, commandes shell, recherche web, mémoire et autres, que l\'agent peut appeler pendant une tâche.
+- **MCP, CLI et agents en parallèle** — des serveurs MCP ajoutent des outils, une version en ligne de commande (Bodega One Code CLI) existe, et des sous-agents peuvent travailler dans leur propre copie du projet, leurs changements attendant votre relecture.
+- **Bodega One Code décrit une boucle de vérification, la Quality Enforcement Layer (QEL), qui contrôle le code de l\'agent avec des commandes de compilation et de test.** Selon la [documentation](https://bodegaone.ai/docs/code/qel-verification), elle tire une liste de contrôle de votre demande, note 
+- La Quality Enforcement Layer et l\'orchestration agentique sont propriétaires. Une chaîne d\'outils absente est notée comme neutre et les langages sans contrôle sont signalés comme non vérifiés : une réussite n\'est donc pas une garantie.
+- **Bodega One Code propose un mode air-gap qui, selon l\'éditeur, contrôle 27 chemins réseau distincts (beta.55), dont les outils web, les mises à jour, les modèles cloud, les push Git et les serveurs MCP distants.** Il vise les travaux où code et prompts doivent rester sur la machine ; les modèles d
+- PromptQuorum n\'a pas testé ces couches. L\'éditeur précise lui-même que ce mode ne crée aucune règle de pare-feu système, que les commandes réseau du shell sont bloquées par motif (un script qui télécharge seul n\'est pas détecté) et que son attestation est un indice, pas une preuve ([page air-gap]
+- **Bodega One Code est en bêta ouverte et, selon l\'éditeur, gratuit pour un usage personnel et commercial.** Aucune clé de licence, formule de compte ou limite de machines n\'est mentionnée. Les fournisseurs de modèles cloud facturent directement l\'usage de leurs API. Certains annuaires affichent e
+- Usage personnel et commercial ; sans clé de licence
+- L’éditeur annonce le lancement complet pour plus tard dans l’année
+- L\'application est à code fermé. La seule restriction citée dans le journal est de ne pas la redistribuer, revendre ou renommer, et la licence du code reste à décider. Vérifiez les conditions sur [bodegaone.ai](https://bodegaone.ai/pricing), elles peuvent changer pendant la bêta.
+- La bêta ouverte est gratuite pour un usage personnel et commercial, sans abonnement.
+- L\'éditeur ne dit pas si l\'application restera gratuite après le lancement complet.
+- Les outils fichiers, shell et web fonctionnent d\'emblée ; des serveurs MCP en ajoutent.
+- Plus d\'outils, plus de droits à surveiller ; en mode Act, l\'agent agit sans demander d\'approbation.
+- Extension open source pour VS Code et JetBrains ; dépôt non maintenu
+- Ajoute l\'IA à votre éditeur. Son [dépôt](https://github.com/continuedev/continue) indique que la 2.0.0 est la dernière version.
+- **Les utilisateurs qui ne veulent pas d\'abonnement.** L\'application est gratuite pendant la bêta ouverte, sans abonnement ; l\'usage des API cloud est facturé par le fournisseur.
+- **Les développeurs qui veulent rester dans VS Code.** Bodega One Code est une application distincte, pas une extension. Pour ajouter l\'IA à votre VS Code, Cline convient mieux.
+- **Ceux qui exigent un audit indépendant de la boucle de vérification ou du mode air-gap.** Cet article rapporte les déclarations de Bodega One Code ; PromptQuorum n\'a ni mesuré la boucle ni testé la sécurité du mode air-gap. Les environnements réglementés doivent vérifier eux-mêmes.
+- **Les développeurs qui veulent un outil terminal éprouvé et open source.** Bodega One Code a désormais une version en ligne de commande, mais son code est privé ; Aider est un outil terminal open source.
+- **Ceux qui ont besoin d\'un engagement tarifaire durable.** L\'application est gratuite en bêta ouverte, mais les conditions après le lancement complet ne sont pas indiquées.
+- Oui, pendant la bêta ouverte. L\'éditeur la déclare gratuite pour un usage personnel et commercial, sans clé de licence, palier ni limite de machines. Il ne dit pas si cela restera le cas après le lancement complet, annoncé pour plus tard dans l\'année. Les modèles cloud sont facturés par leur fourn
+- Non. L\'application est développée dans un dépôt privé. Le README du dépôt de versions mentionne une Business Source License après distribution et garde propriétaires la Quality Enforcement Layer et l\'orchestration agentique ; le journal indique que la licence du code reste à décider. Pour de l\'op
+- Bodega One Code repose sur Monaco, le composant open source de Visual Studio Code, avec autocomplétion par tabulation, intégration Git et plus de 34 outils intégrés pour l\'agent.
+- Le mode air-gap est un réglage qui, selon l\'éditeur, contrôle 27 chemins réseau (beta.55) pour bloquer les connexions sortantes. Il ne crée aucune règle de pare-feu et PromptQuorum ne l\'a pas testé : vérifiez vous-même si aucune donnée ne doit quitter la machine.
+- Cline est une extension d\'agent open source pour VS Code, également disponible en ligne de commande. Continue.dev est une extension open source dont le dépôt n\'est plus activement maintenu. Aider est un outil terminal open source. Bodega One Code est une application autonome à code fermé réunissan
+- Oui, avec un modèle local (via Ollama, LM Studio, llama.cpp, vLLM ou Jan, par exemple) et le mode air-gap, qui selon l\'éditeur bloque les connexions sortantes de l\'application par 27 couches (beta.55). Les modèles cloud exigent Internet et sont refusés en mode air-gap.
+- Bodega One Code prend-il en charge MCP ?
+- Oui. La documentation indique que les outils des serveurs MCP (Model Context Protocol) connectés s\'ajoutent aux outils intégrés ; le mode air-gap refuse les serveurs MCP distants ou dépendants du réseau.
+- Sur quels systèmes fonctionne Bodega One Code ?
+- La [page de téléchargement](https://bodegaone.ai/download) cite Windows 10 ou ultérieur (64 bits), macOS 12 ou ultérieur (Apple Silicon et Intel) et Linux (AppImage ou .deb). Elle indique 8 GB de RAM au minimum, 16–32 GB pour des agents confortables avec des modèles locaux moyens, et 10 GB d\'espace
+- Bodega One Code envoie-t-il de la télémétrie ou exige-t-il un compte ?
+- Selon la documentation, il n\'y a ni analyse d\'usage ni rapport de plantage. Les versions bêta demandent une adresse e-mail à l\'activation et l\'ajoutent à la liste de diffusion bêta ; le mode air-gap désactive cela. Avec un modèle cloud, vos prompts et le contexte de code partent chez ce fourniss
+- L\'idée centrale de Bodega One Code — une application locale réunissant éditeur, chat IA et agent autonome, avec un fournisseur de modèle au choix — convient aux développeurs qui ne veulent pas assembler cela avec des extensions. La liste des fournisseurs couvre les principaux moteurs locaux et API 
+- [Tarifs](https://bodegaone.ai/pricing) et [téléchargement](https://bodegaone.ai/download) de Bodega One Code — conditions de la bêta, plateformes et configuration requise.
+- [Documentation](https://bodegaone.ai/docs), [page air-gap](https://bodegaone.ai/air-gap) et [journal des versions](https://bodegaone.ai/changelog) — outils, vérification, mode air-gap et historique.
+- **Vale la pena evaluar Bodega One Code si quieres una sola aplicación local con editor de código, chat de IA y agente de programación autónomo, y elegir tú qué LLM la impulsa.** Admite BYOLLM con motores locales como Ollama, LM Studio, llama.cpp y vLLM, y API en la nube como OpenAI y Anthropic; segú
+- Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.
+- Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.
+- Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.
+- Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.
+- Editor basado en Monaco, autocompletado con Tab, Git, servidores MCP y más de 34 herramientas de agente integradas según la documentación.
+- Bucle de verificación descrito por el fabricante (compilación, pruebas, corrección) y modo air-gap de 27 capas (beta.55); PromptQuorum no ha probado ninguno.
+- Gratis durante la beta abierta para uso personal y comercial, sin clave de licencia ni suscripción. Las API en la nube las cobra cada proveedor.
+- Código cerrado: la app se desarrolla en un repositorio privado y, según el registro de cambios, la licencia del código aún se está decidiendo.
+- Versión actual y requisitos
+- Editor basado en Monaco (el componente de código abierto de VS Code), autocompletado con Tab, Git, servidores MCP y más de 34 herramientas de agente integradas.
+- Según Bodega One Code, el modo air-gap usa 27 capas (beta.55) para bloquear las conexiones salientes de la aplicación.
+- Gratis durante la beta abierta para uso personal y comercial: sin clave de licencia, niveles, límite de equipos ni suscripción.
+- Código cerrado. El README del repositorio de versiones menciona una Business Source License tras la distribución; el registro de cambios dice que la licencia sigue por decidir.
+- ¿Cuál es la versión actual y qué necesita?
+- **La última versión es la v1.0.0-beta.55, publicada el 11 de diciembre de 2026** ([versiones en GitHub](https://github.com/BodegaoneAI/bodegaone-releases/releases)). La app se actualiza a menudo y sigue en beta.
+- Funciona en Windows 10 o posterior (64 bits), macOS 12 o posterior y Linux. El fabricante indica 8 GB de RAM como mínimo, 16–32 GB para agentes fluidos con modelos locales medianos y 10 GB de disco libre. No exige GPU, pero con CPU solo rinden modelos pequeños.
+- **Bodega One Code incluye preajustes para motores locales y API en la nube; su registro de cambios ya contaba 36 en la beta.38.** Al elegir uno, el editor, el chat y el agente usan ese proveedor, y según el fabricante el cambio se aplica sin reiniciar. También se puede añadir un endpoint compatible 
+- La tabla muestra una selección. Preajustes añadidos después incluyen xAI, Cerebras, SambaNova, DeepInfra, Novita, Nebius, TabbyAPI y SGLang ([registro de cambios](https://bodegaone.ai/changelog)). La lista puede cambiar entre versiones.
+- **Más de 34 herramientas integradas** — la documentación enumera herramientas de archivos, comandos de shell, búsqueda web, memoria y más, que el agente puede usar en una tarea.
+- **MCP, CLI y agentes en paralelo** — los servidores MCP añaden herramientas, existe una versión de línea de comandos (Bodega One Code CLI) y los subagentes pueden trabajar en su propia copia del proyecto, con cambios que esperan tu revisión.
+- **Bodega One Code describe un bucle de verificación, la Quality Enforcement Layer (QEL), que revisa el código del agente con comandos de compilación y prueba.** Según la [documentación](https://bodegaone.ai/docs/code/qel-verification), crea una lista de control a partir de tu petición, puntúa el res
+- La Quality Enforcement Layer y la orquestación agéntica son propietarias. Si falta la cadena de herramientas se puntúa como neutral y los lenguajes sin comprobación figuran como no verificados, así que aprobar no es una garantía.
+- **Bodega One Code ofrece un modo air-gap que, según el fabricante, comprueba 27 rutas de red distintas (beta.55), entre ellas herramientas web, actualizaciones, modelos en la nube, envíos Git y servidores MCP remotos.** Está pensado para trabajos en los que el código y los prompts deben quedarse en 
+- PromptQuorum no ha probado estas capas. El propio fabricante advierte que el modo no crea reglas de cortafuegos del sistema, que los comandos de red del shell se bloquean por patrón (un script que descarga por su cuenta no se detecta) y que su certificación es un indicio, no una prueba ([página air-
+- **Bodega One Code está en beta abierta y, según el fabricante, es gratis para uso personal y comercial.** No se mencionan claves de licencia, niveles de cuenta ni límites de equipos. Los proveedores de modelos en la nube cobran directamente el uso de sus API. Algunos directorios aún muestran un prec
+- Uso personal y comercial; sin clave de licencia
+- El fabricante anuncia el lanzamiento completo para más adelante este año
+- La aplicación es de código cerrado. La única restricción que cita el registro de cambios es no redistribuirla, revenderla ni cambiarle la marca, y la licencia del código sigue por decidir. Confirma las condiciones en [bodegaone.ai](https://bodegaone.ai/pricing), pueden cambiar en la beta.
+- La beta abierta es gratis para uso personal y comercial, sin suscripción.
+- El fabricante no dice si la app seguirá siendo gratis tras el lanzamiento completo.
+- Más de 34 herramientas y MCP
+- Las herramientas de archivos, shell y web vienen listas y los servidores MCP añaden más.
+- Más herramientas implican más permisos que vigilar; en modo Act el agente actúa sin pedir aprobación.
+- Extensión de código abierto para VS Code y JetBrains; repositorio sin mantenimiento
+- Añade IA al editor que ya usas. Su [repositorio](https://github.com/continuedev/continue) indica que la 2.0.0 fue la última versión.
+- **Quienes no quieren suscripciones.** La app es gratis en beta abierta y no tiene suscripción; el uso de API en la nube lo cobra el proveedor.
+- **Desarrolladores que quieren seguir en VS Code.** Bodega One Code es una aplicación aparte, no una extensión. Para añadir IA a tu VS Code, Cline encaja mejor.
+- **Quien necesite una auditoría independiente del bucle de verificación o del modo air-gap.** Esta reseña recoge lo que publica Bodega One Code; PromptQuorum no ha medido el bucle ni probado la seguridad del air-gap. Los entornos regulados deben comprobarlo por su cuenta.
+- **Desarrolladores que quieren una herramienta de terminal consolidada y de código abierto.** Bodega One Code ya tiene versión de línea de comandos, pero su código es privado; Aider es una herramienta de terminal de código abierto.
+- **Quien necesite un compromiso de precio a largo plazo.** La app es gratis en beta abierta, pero el fabricante no indica las condiciones tras el lanzamiento completo.
+- Sí, durante la beta abierta. El fabricante indica que es gratis para uso personal y comercial, sin clave de licencia, niveles ni límite de equipos. No dice si seguirá así tras el lanzamiento completo, anunciado para más adelante este año. Los modelos en la nube los cobra cada proveedor.
+- No. La app se desarrolla en un repositorio privado. El README del repositorio de versiones menciona una Business Source License tras la distribución y mantiene propietarias la Quality Enforcement Layer y la orquestación agéntica; el registro de cambios dice que la licencia sigue por decidir. Para có
+- Bodega One Code se basa en Monaco, el componente de código abierto de Visual Studio Code, y añade autocompletado con Tab, integración con Git y más de 34 herramientas integradas para el agente.
+- El modo air-gap es un ajuste que, según el fabricante, comprueba 27 rutas de red (beta.55) para bloquear conexiones salientes. No crea reglas de cortafuegos y PromptQuorum no lo ha probado; verifícalo si ningún dato puede salir del equipo.
+- Cline es una extensión de agente de código abierto para VS Code, también disponible en línea de comandos. Continue.dev es una extensión de código abierto cuyo repositorio ya no se mantiene activamente. Aider es una herramienta de terminal de código abierto. Bodega One Code es una aplicación independ
+- Sí, con un modelo local (por ejemplo mediante Ollama, LM Studio, llama.cpp, vLLM o Jan) y el modo air-gap, que según el fabricante bloquea las conexiones salientes de la app con 27 capas (beta.55). Los modelos en la nube necesitan Internet y se rechazan con el modo activo.
+- ¿Bodega One Code admite MCP?
+- Sí. La documentación indica que las herramientas de los servidores MCP (Model Context Protocol) conectados se suman a las integradas; el modo air-gap rechaza servidores MCP remotos o que dependan de la red.
+- ¿En qué sistemas funciona Bodega One Code?
+- La [página de descargas](https://bodegaone.ai/download) indica Windows 10 o posterior (64 bits), macOS 12 o posterior (Apple Silicon e Intel) y Linux (AppImage o .deb). Señala 8 GB de RAM como mínimo, 16–32 GB para agentes fluidos con modelos locales medianos y 10 GB de disco libre.
+- ¿Bodega One Code envía telemetría o requiere cuenta?
+- Según la documentación, no hay analítica de uso ni informes de fallos. Las versiones beta piden un correo en la pantalla de activación y lo añaden a la lista de la beta; el modo air-gap lo desactiva. Con un modelo en la nube, tus prompts y el contexto del código van a ese proveedor.
+- La idea central de Bodega One Code — una aplicación local con editor, chat de IA y agente autónomo, dejando el proveedor de modelos a tu elección — encaja con quienes no quieren montarlo con extensiones. La lista de proveedores cubre los principales motores locales y API en la nube, los servidores M
+- [Precios](https://bodegaone.ai/pricing) y [descargas](https://bodegaone.ai/download) de Bodega One Code — condiciones de la beta, plataformas y requisitos.
+- [Documentación](https://bodegaone.ai/docs), [página air-gap](https://bodegaone.ai/air-gap) y [registro de cambios](https://bodegaone.ai/changelog) — herramientas, verificación, modo air-gap e historial.
+- **Vale a pena avaliar o Bodega One Code se você quer um único aplicativo local com editor de código, chat de IA e agente de programação autônomo, escolhendo qual LLM o alimenta.** Ele aceita BYOLLM com motores locais como Ollama, LM Studio, llama.cpp e vLLM e APIs em nuvem como OpenAI e Anthropic; s
+- Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.
+- Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.
+- Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.
+- Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.
+- Editor baseado no Monaco, preenchimento com Tab, Git, servidores MCP e mais de 34 ferramentas de agente integradas, segundo a documentação.
+- Ciclo de verificação descrito pelo fabricante (compilação, testes, correção) e modo air-gap de 27 camadas (beta.55); o PromptQuorum não testou nenhum dos dois.
+- Gratuito no beta aberto para uso pessoal e comercial, sem chave de licença nem assinatura. APIs em nuvem são cobradas pelo provedor.
+- Código fechado: o app é desenvolvido em repositório privado e, segundo o registro de mudanças, a licença do código ainda está em decisão.
+- Versão atual e requisitos
+- Editor baseado no Monaco (componente de código aberto do VS Code), preenchimento com Tab, Git, servidores MCP e mais de 34 ferramentas de agente integradas.
+- Segundo o Bodega One Code, o modo air-gap usa 27 camadas (beta.55) para bloquear as conexões de saída do aplicativo.
+- Gratuito no beta aberto para uso pessoal e comercial: sem chave de licença, planos, limite de máquinas ou assinatura.
+- Código fechado. O README do repositório de versões cita uma Business Source License após a distribuição; o registro de mudanças diz que a licença ainda está em decisão.
+- Qual é a versão atual e o que ela exige?
+- **A versão mais recente é a v1.0.0-beta.55, publicada em 11 de dezembro de 2026** ([versões no GitHub](https://github.com/BodegaoneAI/bodegaone-releases/releases)). O app é atualizado com frequência e ainda é um beta.
+- Roda em Windows 10 ou mais recente (64 bits), macOS 12 ou mais recente e Linux. O fabricante indica 8 GB de RAM como mínimo, 16–32 GB para agentes confortáveis com modelos locais médios e 10 GB de disco livre. GPU não é obrigatória, mas só na CPU funcionam bem apenas modelos pequenos.
+- **O Bodega One Code traz predefinições para motores locais e APIs em nuvem; o registro de mudanças já contava 36 no beta.38.** Ao escolher uma, editor, chat e agente passam a usar aquele provedor, e segundo o fabricante a troca vale sem reiniciar. Também é possível adicionar um endpoint compatível c
+- A tabela mostra uma seleção. Predefinições adicionadas depois incluem xAI, Cerebras, SambaNova, DeepInfra, Novita, Nebius, TabbyAPI e SGLang ([registro de mudanças](https://bodegaone.ai/changelog)). A lista pode mudar entre versões.
+- **Mais de 34 ferramentas integradas** — a documentação lista ferramentas de arquivos, comandos de shell, busca na web, memória e outras, que o agente pode chamar numa tarefa.
+- **MCP, CLI e agentes em paralelo** — servidores MCP adicionam ferramentas, há uma versão de linha de comando (Bodega One Code CLI) e subagentes podem trabalhar em uma cópia própria do projeto, com mudanças aguardando sua revisão.
+- **O Bodega One Code descreve um ciclo de verificação, a Quality Enforcement Layer (QEL), que confere o código do agente com comandos de compilação e teste.** Segundo a [documentação](https://bodegaone.ai/docs/code/qel-verification), ela monta uma lista a partir do seu pedido, pontua o resultado, rod
+- A Quality Enforcement Layer e a orquestração agêntica são proprietárias. Uma ferramenta ausente conta como neutra e linguagens sem verificação aparecem como não verificadas, então passar não é garantia.
+- **O Bodega One Code oferece um modo air-gap que, segundo o fabricante, verifica 27 caminhos de rede distintos (beta.55), incluindo ferramentas web, atualizações, modelos em nuvem, envios Git e servidores MCP remotos.** Serve para trabalhos em que código e prompts devem ficar na máquina; os modelos p
+- O PromptQuorum não testou essas camadas. O próprio fabricante avisa que o modo não cria regras de firewall no sistema, que comandos de rede no shell são bloqueados por padrão de texto (um script que baixa por conta própria não é detectado) e que o atestado é um indício, não uma prova ([página air-ga
+- **O Bodega One Code está em beta aberto e, segundo o fabricante, é gratuito para uso pessoal e comercial.** Não há menção a chave de licença, planos de conta ou limite de máquinas. Os provedores de modelos em nuvem cobram diretamente pelo uso das APIs. Alguns diretórios ainda mostram um preço Pro ún
+- Uso pessoal e comercial; sem chave de licença
+- O fabricante anuncia o lançamento completo para mais adiante neste ano
+- O aplicativo é de código fechado. A única restrição citada no registro de mudanças é não redistribuir, revender ou mudar a marca, e a licença do código segue em decisão. Confirme as condições em [bodegaone.ai](https://bodegaone.ai/pricing), pois podem mudar no beta.
+- O beta aberto é gratuito para uso pessoal e comercial, sem assinatura.
+- O fabricante não diz se o app continuará gratuito após o lançamento completo.
+- Mais de 34 ferramentas e MCP
+- Ferramentas de arquivos, shell e web já vêm prontas e servidores MCP adicionam outras.
+- Mais ferramentas significam mais permissões a revisar; no modo Act o agente age sem pedir aprovação.
+- Extensão de código aberto para VS Code e JetBrains; repositório sem manutenção
+- Adiciona IA ao editor que você já usa. Seu [repositório](https://github.com/continuedev/continue) diz que a 2.0.0 foi a versão final.
+- **Quem não quer assinatura.** O app é gratuito no beta aberto e não tem assinatura; o uso de APIs em nuvem é cobrado pelo provedor.
+- **Desenvolvedores que querem continuar no VS Code.** O Bodega One Code é um aplicativo separado, não uma extensão. Para ter IA no seu VS Code, o Cline se encaixa melhor.
+- **Quem precisa de auditoria independente do ciclo de verificação ou do modo air-gap.** Esta análise relata o que o Bodega One Code publica; o PromptQuorum não mediu o ciclo nem testou a segurança do air-gap. Ambientes regulados devem verificar por conta própria.
+- **Desenvolvedores que querem uma ferramenta de terminal consolidada e de código aberto.** O Bodega One Code já tem versão de linha de comando, mas o código é privado; o Aider é uma ferramenta de terminal de código aberto.
+- **Quem precisa de um compromisso de preço de longo prazo.** O app é gratuito no beta aberto, mas o fabricante não informa as condições após o lançamento completo.
+- Sim, durante o beta aberto. O fabricante informa que é gratuito para uso pessoal e comercial, sem chave de licença, planos ou limite de máquinas. Não diz se continuará assim após o lançamento completo, anunciado para mais adiante neste ano. Modelos em nuvem são cobrados pelo provedor.
+- Não. O app é desenvolvido em repositório privado. O README do repositório de versões cita uma Business Source License após a distribuição e mantém proprietárias a Quality Enforcement Layer e a orquestração agêntica; o registro de mudanças diz que a licença ainda está em decisão. Para código aberto, 
+- O Bodega One Code é baseado no Monaco, componente de código aberto do Visual Studio Code, e adiciona preenchimento com Tab, integração com Git e mais de 34 ferramentas integradas para o agente.
+- O modo air-gap é uma configuração que, segundo o fabricante, verifica 27 caminhos de rede (beta.55) para bloquear conexões de saída. Não cria regras de firewall e o PromptQuorum não o testou; verifique se nenhum dado puder sair da máquina.
+- O Cline é uma extensão de agente de código aberto para VS Code, também disponível em linha de comando. O Continue.dev é uma extensão de código aberto cujo repositório não é mais mantido ativamente. O Aider é uma ferramenta de terminal de código aberto. O Bodega One Code é um aplicativo independente 
+- Sim, com um modelo local (por exemplo via Ollama, LM Studio, llama.cpp, vLLM ou Jan) e o modo air-gap, que segundo o fabricante bloqueia as conexões de saída do app com 27 camadas (beta.55). Modelos em nuvem precisam de internet e são recusados com o modo ativo.
+- O Bodega One Code é compatível com MCP?
+- Sim. A documentação informa que as ferramentas de servidores MCP (Model Context Protocol) conectados se somam às integradas; o modo air-gap recusa servidores MCP remotos ou dependentes de rede.
+- Em quais sistemas o Bodega One Code funciona?
+- A [página de download](https://bodegaone.ai/download) indica Windows 10 ou mais recente (64 bits), macOS 12 ou mais recente (Apple Silicon e Intel) e Linux (AppImage ou .deb). Cita 8 GB de RAM como mínimo, 16–32 GB para agentes confortáveis com modelos locais médios e 10 GB de disco livre.
+- O Bodega One Code envia telemetria ou exige conta?
+- Segundo a documentação, não há análise de uso nem relatórios de falha. As versões beta pedem um e-mail na tela de ativação e o incluem na lista do beta; o modo air-gap desativa isso. Com um modelo em nuvem, seus prompts e o contexto do código vão para esse provedor.
+- A ideia central do Bodega One Code — um aplicativo local com editor, chat de IA e agente autônomo, deixando o provedor de modelos à sua escolha — serve a quem não quer montar isso com extensões. A lista de provedores cobre os principais motores locais e APIs em nuvem, servidores MCP ampliam as ferra
+- [Preços](https://bodegaone.ai/pricing) e [download](https://bodegaone.ai/download) do Bodega One Code — condições do beta, plataformas e requisitos.
+- [Documentação](https://bodegaone.ai/docs), [página air-gap](https://bodegaone.ai/air-gap) e [registro de mudanças](https://bodegaone.ai/changelog) — ferramentas, verificação, modo air-gap e histórico.
+- **Bodega One Code は、コードエディタ、AIチャット、自律型コーディングエージェントをまとめたローカルアプリを1つ使いたく、動かす LLM を自分で選びたい人に検討の価値があります。** Ollama、LM Studio、llama.cpp、vLLM などのローカル実行環境と、OpenAI や Anthropic などのクラウドAPIに対応する BYOLLM 型で、開発元によると再起動なしで切り替えられます。現在はオープンベータで、[開発元の料金ページ](https://bodegaone.ai/pricing)は個人・商用ともに無料、ライセンスキーやプラン区分、台数制限なしと
+- Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.
+- Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.
+- Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.
+- Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.
+- Monaco ベースのエディタ、Tab 補完、Git 連携、MCP サーバー対応、開発元ドキュメントによる34以上の内蔵エージェントツール。
+- 開発元が説明する検証ループ（コンパイル確認、テスト、修正）と、27層のエアギャップモード（beta.55時点）。PromptQuorum はいずれも未テストです。
+- オープンベータ中は個人・商用とも無料で、ライセンスキーもサブスクもありません。クラウドAPIの料金は各提供元に支払います。
+- クローズドソースです。非公開リポジトリで開発され、変更履歴によるとソースのライセンス方針は検討中です。
+- Monaco ベースのエディタ（VS Code のオープンソース部品）、Tab 補完、Git 連携、MCP サーバー対応、34以上の内蔵エージェントツール。
+- 開発元によると、エアギャップモードは27層（beta.55時点）でアプリの外向き通信を遮断します。
+- オープンベータ中は個人・商用とも無料。ライセンスキー、プラン区分、台数制限、サブスクはありません。
+- クローズドソースです。リリース用リポジトリの README は配布後の Business Source License に触れていますが、変更履歴ではライセンス方針は検討中です。
+- **最新版は2026年12月11日公開の v1.0.0-beta.55 です**（[GitHub リリース](https://github.com/BodegaoneAI/bodegaone-releases/releases)）。更新は頻繁で、まだベータ版です。
+- Windows 10 以降（64ビット）、macOS 12 以降、Linux で動きます。開発元は最低 RAM を8 GB、中規模ローカルモデルで快適に使うには16〜32 GB、空き容量10 GBとしています。GPU は必須ではありませんが、CPU では小さなモデルが中心になります。
+- **Bodega One Code にはローカル実行環境とクラウドAPIのプリセットが内蔵され、変更履歴では beta.38 の時点で36件でした。** プリセットを選ぶとエディタ、チャット、エージェントがその提供元を使い、開発元によると再起動は不要です。OpenAI 互換の独自エンドポイントも追加できます。
+- 表は一部です。後から追加されたプリセットには xAI、Cerebras、SambaNova、DeepInfra、Novita、Nebius、TabbyAPI、SGLang などがあります（[変更履歴](https://bodegaone.ai/changelog)）。内容はバージョンで変わる場合があります。
+- **34以上の内蔵ツール** — 開発元ドキュメントには、ファイル操作、シェルコマンド、Web検索、メモリなどのツールがあり、エージェントが作業中に呼び出せます。
+- **MCP、CLI、並列エージェント** — MCP サーバーでツールを追加でき、コマンドライン版（Bodega One Code CLI）もあります。サブエージェントはプロジェクトの専用コピーで作業し、変更はレビュー待ちになります。
+- **Bodega One Code は、エージェントが書いたコードをコンパイルやテストのコマンドで確認する検証ループ「Quality Enforcement Layer（QEL）」を説明しています。** [開発元ドキュメント](https://bodegaone.ai/docs/code/qel-verification)によると、依頼内容からチェックリストを作り、出力を採点し、対応言語ではコンパイルとテストを実行し、点数が低ければ修正指示を出します。精度、誤検知、作業時間への影響は PromptQuorum では測定していません。
+- Quality Enforcement Layer とエージェントの制御部分は非公開のプロプライエタリです。ツールチェーンがない場合は中立扱い、検証手段のない言語は未検証と表示されるため、合格は保証ではありません。
+- **Bodega One Code のエアギャップモードは、開発元によると27の通信経路（beta.55時点）を個別に確認します。Webツール、更新確認、クラウドモデル、Git push、リモート MCP サーバーなどが対象です。** コードやプロンプトをPC内に留める作業向けで、モデルはローカル（Ollama、LM Studio、llama.cpp など）である必要があります。
+- PromptQuorum はこれらの層をテストしていません。開発元自身も、OS のファイアウォール規則は設定しないこと、シェルの通信コマンドはパターンで遮断するため自前でダウンロードするスクリプトは検出できないこと、証明出力は証拠であって立証ではないことを述べています（[エアギャップのページ](https://bodegaone.ai/air-gap)）。外部送信が許されない場合は、ファイアウォールや通信監視で確認してください。
+- **Bodega One Code はオープンベータ中で、開発元によると個人・商用とも無料です。** ライセンスキー、アカウントのプラン、台数制限の記載はありません。クラウドモデルのAPI利用料は各提供元が請求します。 一部の紹介サイトには買い切り39ドルの Pro 価格が残っていますが、[変更履歴](https://bodegaone.ai/changelog)によるとこの記載は beta.39 で削除されました。
+- アプリはクローズドソースです。変更履歴が挙げる制限は再配布・再販・別ブランド化の禁止で、ソースのライセンス方針は検討中です。ベータの条件は変わる可能性があるため、[bodegaone.ai](https://bodegaone.ai/pricing)で確認してください。
+- オープンベータは個人・商用とも無料で、サブスクはありません。
+- 正式公開後も無料かどうか、開発元は明らかにしていません。
+- ファイル、シェル、Web のツールがすぐ使え、MCP サーバーで追加できます。
+- ツールが多いほど権限の確認が必要です。Act モードでは承認なしで実行されます。
+- VS Code / JetBrains 向けオープンソース拡張。リポジトリは保守終了
+- 使い慣れたエディタに AI を追加します。[リポジトリ](https://github.com/continuedev/continue)は 2.0.0 が最終版と記載。
+- **サブスクを避けたい人。** オープンベータ中は無料でサブスクもありません。クラウドAPIの利用料は提供元が請求します。
+- **VS Code のまま使いたい開発者。** Bodega One Code は VS Code 拡張ではなく独立したアプリです。既存の VS Code に AI を足すなら Cline が向いています。
+- **検証ループやエアギャップの説明を第三者監査してから使いたい人。** 本レビューは開発元の公表内容を紹介するもので、PromptQuorum はループの測定もエアギャップの安全性テストもしていません。規制環境では自身で検証してください。
+- **実績のあるオープンソースのターミナルツールが欲しい開発者。** Bodega One Code にもコマンドライン版はありますがソースは非公開です。Aider はオープンソースのターミナルツールです。
+- **長期の価格保証が必要な人。** オープンベータ中は無料ですが、正式公開後の条件は示されていません。
+- はい、オープンベータ中は無料です。開発元は個人・商用とも無料で、ライセンスキー、プラン区分、台数制限はないとしています。年内の後日とされる正式公開後も同じかは述べていません。クラウドモデルの料金は提供元に支払います。
+- いいえ。非公開リポジトリで開発されています。リリース用リポジトリの README は配布後の Business Source License に触れ、Quality Enforcement Layer とエージェント制御はプロプライエタリとしていますが、変更履歴ではソースのライセンス方針は検討中です。オープンソースなら Cline や Aider があります。
+- Bodega One Code は Visual Studio Code と同じオープンソース部品 Monaco を基盤にし、Tab 補完、Git 連携、エージェント向けの34以上の内蔵ツールを備えます。
+- エアギャップモードは、開発元によると27の通信経路（beta.55時点）を確認して外向き接続を遮断する設定です。OS のファイアウォール規則は作らず、PromptQuorum は未テストです。データを一切外に出せない場合はご自身で確認してください。
+- Cline は VS Code 向けのオープンソースのエージェント拡張で、コマンドライン版もあります。Continue.dev はオープンソース拡張ですが、リポジトリは現在積極的に保守されていません。Aider はオープンソースのターミナルツールです。Bodega One Code はエディタ、チャット、エージェントをまとめた独立型のクローズドソースアプリです。
+- はい。ローカルモデル（Ollama、LM Studio、llama.cpp、vLLM、Jan など）を使いエアギャップモードを有効にします。開発元によると27層（beta.55時点）でアプリの外向き通信を遮断します。クラウドモデルはインターネットが必要で、このモードでは拒否されます。
+- Bodega One Code は MCP に対応していますか？
+- はい。開発元ドキュメントによると、接続した MCP（Model Context Protocol）サーバーのツールが内蔵ツールと並んで登録されます。エアギャップモードでは、リモートや通信が必要な MCP サーバーは拒否されます。
+- Bodega One Code はどの環境で動きますか？
+- [ダウンロードページ](https://bodegaone.ai/download)には Windows 10 以降（64ビット）、macOS 12 以降（Apple Silicon と Intel）、Linux（AppImage または .deb）とあります。RAM は最低8 GB、中規模ローカルモデルでエージェントを快適に使うには16〜32 GB、空き容量は10 GBが目安です。
+- Bodega One Code はテレメトリを送りますか。アカウントは必要ですか？
+- 開発元ドキュメントによると、利用状況の分析もクラッシュ報告もありません。ベータ版は起動時の認証画面でメールアドレスを求め、ベータ用メーリングリストに追加します。エアギャップモードではこれが無効になります。クラウドモデルを使う場合、プロンプトとコードの文脈はその提供元に送られます。
+- エディタ、AIチャット、自律型エージェントを1つのローカルアプリにまとめ、モデル提供元を開発者が選べるという Bodega One Code の考え方は、拡張機能を組み合わせたくない人に合います。主要なローカル実行環境とクラウドAPIに対応し、MCP サーバーでツールを増やせ、オープンベータ中は商用も含め無料です。一方、検証ループと27層のエアギャップは開発元の説明で PromptQuorum は未テストであり、ソースは非公開、正式公開後の条件も未定です。それを受け入れられる人はベータを試せます。オープンソースを求める人や VS Code を使い続けたい人には Cline や Aider が適
+- Bodega One Code の[料金](https://bodegaone.ai/pricing)と[ダウンロード](https://bodegaone.ai/download)のページ — ベータ条件、対応環境、動作要件。
+- [ドキュメント](https://bodegaone.ai/docs)、[エアギャップ](https://bodegaone.ai/air-gap)、[変更履歴](https://bodegaone.ai/changelog) — ツール、検証、エアギャップ、リリース履歴。
+- **如果你想用一个本地应用同时获得代码编辑器、AI 聊天和自主编码智能体，并自己决定使用哪个 LLM，Bodega One Code 值得试用。** 它支持 BYOLLM，可连接 Ollama、LM Studio、llama.cpp、vLLM 等本地运行时以及 OpenAI、Anthropic 等云端 API，厂商称切换提供商无需重启。它目前处于公开测试阶段，[厂商价格页](https://bodegaone.ai/pricing)称个人和商业使用均免费，无需许可证密钥、没有分级和设备数量限制。该页面未说明正式发布后是否继续免费。
+- Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.
+- Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.
+- Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.
+- Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.
+- 基于 Monaco 的编辑器、Tab 补全、Git 集成、MCP 服务器支持，厂商文档称内置 34 个以上智能体工具。
+- 厂商描述的验证循环（编译检查、测试、修复）和 27 层气隙模式（beta.55）；PromptQuorum 均未测试。
+- 公开测试期间个人和商业使用免费，无需许可证密钥和订阅。云端模型费用由各提供商收取。
+- 闭源：应用在私有仓库中开发，厂商更新日志称源代码许可方式仍在决定中。
+- 基于 Monaco 的编辑器（VS Code 使用的开源组件）、Tab 补全、Git 集成、MCP 服务器支持和 34 个以上内置智能体工具。
+- 据 Bodega One Code 称，气隙模式用 27 层（beta.55）阻断应用的对外网络路径。
+- 公开测试期间个人和商业使用免费：无许可证密钥、无分级、无设备限制、无订阅。
+- 闭源。发布仓库的 README 提到分发后适用 Business Source License；更新日志称源代码许可方式仍在决定中。
+- **最新版本是 2026年12月11日发布的 v1.0.0-beta.55**（[GitHub 发布页](https://github.com/BodegaoneAI/bodegaone-releases/releases)）。该应用更新频繁，目前仍是测试版。
+- 支持 Windows 10 及以上（64 位）、macOS 12 及以上和 Linux。厂商给出的最低内存为 8 GB，用中等规模本地模型流畅运行智能体建议 16–32 GB，可用磁盘 10 GB。GPU 不是必需的，但仅用 CPU 时适合小模型。
+- **Bodega One Code 内置本地运行时和云端 API 的提供商预设，更新日志在 beta.38 时已统计为 36 个。** 选择预设后，编辑器、聊天和智能体都使用该提供商，厂商称切换无需重启。也可以添加自定义的 OpenAI 兼容端点。
+- 表格仅列出部分。后续新增的预设包括 xAI、Cerebras、SambaNova、DeepInfra、Novita、Nebius、TabbyAPI 和 SGLang（[更新日志](https://bodegaone.ai/changelog)）。预设可能随版本变化。
+- **34 个以上内置工具** — 厂商文档列出文件操作、shell 命令、网页搜索、记忆等工具，智能体可在任务中调用。
+- **MCP、CLI 与并行智能体** — MCP 服务器可增加工具，另有命令行版本（Bodega One Code CLI），子智能体可在项目的独立副本中工作，改动等待你审查。
+- **Bodega One Code 描述了一套验证循环 Quality Enforcement Layer（QEL），用编译和测试命令检查智能体编写的代码。** 据[厂商文档](https://bodegaone.ai/docs/code/qel-verification)，它根据你的请求生成清单、给结果打分、对支持的语言执行编译和测试关卡，分数过低时发出修复指令。PromptQuorum 未测量其准确率、误报率或对任务耗时的影响。
+- Quality Enforcement Layer 及其智能体编排层是专有的。缺少工具链按中性计分，没有验证关卡的语言会标为未验证，因此通过并不等于保证。
+- **Bodega One Code 提供气隙模式，厂商称它逐一检查 27 条网络路径（beta.55），包括网页工具、更新检查、云端模型、Git 推送和远程 MCP 服务器。** 它面向代码和提示词必须留在本机的工作，因此模型端点必须是本地的（如 Ollama、LM Studio 或 llama.cpp）。
+- PromptQuorum 未测试这些层。厂商自己也说明：该模式不设置操作系统防火墙规则，shell 网络命令按模式匹配拦截（自行下载的脚本不会被发现），其证明记录只是证据而非证明（[气隙页面](https://bodegaone.ai/air-gap)）。如确有不得外传的要求，请用防火墙或网络监控工具自行验证。
+- **Bodega One Code 处于公开测试阶段，厂商称个人和商业使用免费。** 未列出许可证密钥、账户分级或设备限制。云端模型的 API 费用由提供商直接收取。 部分目录网站仍显示一次性 39 美元的 Pro 价格；据[更新日志](https://bodegaone.ai/changelog)，该说法已在 beta.39 中删除。
+- 该应用为闭源。更新日志列出的限制仅为不得再分发、转售或改换品牌，源代码许可方式仍在决定中。测试期条款可能变化，请在 [bodegaone.ai](https://bodegaone.ai/pricing) 确认。
+- 文件、shell 和网页工具开箱即用，MCP 服务器可再扩展。
+- 工具越多，需要审查的权限越多；Act 模式下智能体不弹出审批。
+- 面向 VS Code 和 JetBrains 的开源扩展；仓库已停止维护
+- 为现有编辑器添加 AI。其[仓库](https://github.com/continuedev/continue)说明 2.0.0 是最终版本。
+- **不想订阅的用户。** 应用在公开测试期间免费且无订阅；云端 API 用量由模型提供商收费。
+- **想继续使用 VS Code 的开发者。** Bodega One Code 是独立应用，不是 VS Code 扩展。若要在现有 VS Code 中加入 AI，Cline 更合适。
+- **需要先对验证循环或气隙模式做独立审计的人。** 本评测转述 Bodega One Code 的公开说明；PromptQuorum 未对循环做基准测试，也未对气隙模式做安全测试。受监管环境应自行验证。
+- **想要成熟的开源终端工具的开发者。** Bodega One Code 现在有命令行版本，但源代码不公开；Aider 是开源终端工具。
+- **需要长期价格承诺的人。** 公开测试期间免费，但厂商未说明正式发布后的条款。
+- 是的，在公开测试期间免费。厂商称个人和商业使用免费，无许可证密钥、分级或设备限制。对于今年晚些时候正式发布后是否仍然如此，厂商没有说明。云端模型费用直接付给提供商。
+- 不是。应用在私有仓库中开发。发布仓库的 README 提到分发后适用 Business Source License，并将 Quality Enforcement Layer 和智能体编排保留为专有；更新日志称源代码许可方式仍在决定中。需要开源可考虑 Cline 或 Aider。
+- Bodega One Code 基于 Visual Studio Code 同款开源组件 Monaco，并提供 Tab 补全、Git 集成和 34 个以上供智能体使用的内置工具。
+- 气隙模式是一项设置，厂商称它检查 27 条网络路径（beta.55）以阻断对外连接。它不设置操作系统防火墙规则，PromptQuorum 也未测试；若数据绝对不能离开本机，请自行验证。
+- Cline 是 VS Code 的开源智能体扩展，也提供命令行版本。Continue.dev 是开源扩展，但其仓库已不再积极维护。Aider 是开源终端工具。Bodega One Code 是把编辑器、聊天和智能体整合在一起的独立闭源应用。
+- 可以。使用本地模型（如通过 Ollama、LM Studio、llama.cpp、vLLM 或 Jan）并开启气隙模式，厂商称它用 27 层（beta.55）阻断应用的对外连接。云端模型需要联网，在气隙模式下会被拒绝。
+- Bodega One Code 支持 MCP 吗？
+- 支持。厂商文档称，已连接的 MCP（Model Context Protocol）服务器的工具会与内置工具一起注册；气隙模式会拒绝远程或依赖网络的 MCP 服务器。
+- Bodega One Code 能在哪些系统上运行？
+- [下载页面](https://bodegaone.ai/download)列出 Windows 10 及以上（64 位）、macOS 12 及以上（Apple Silicon 和 Intel）以及 Linux（AppImage 或 .deb）。最低内存 8 GB，用中等规模本地模型流畅运行智能体建议 16–32 GB，可用磁盘 10 GB。
+- Bodega One Code 会发送遥测数据或需要账户吗？
+- 厂商文档称没有使用情况分析，也没有崩溃报告。测试版会在激活界面要求填写邮箱并将其加入测试邮件列表，气隙模式会停用这一步。使用云端模型时，你的提示词和代码上下文会发送给该提供商。
+- Bodega One Code 的核心思路是把编辑器、AI 聊天和自主智能体放进一个本地应用，并由开发者自选模型提供商，适合不想用多个扩展拼装环境的人。它覆盖主流本地运行时和云端 API，可用 MCP 服务器扩展工具，公开测试期间商业使用也免费。验证循环和 27 层气隙模式是厂商说法，PromptQuorum 未测试；源代码不公开，正式发布后的条款未知。能接受这些的开发者可以在测试期试用；需要开源方案或想留在 VS Code 的开发者更适合 Cline 或 Aider。
+- Bodega One Code [价格页](https://bodegaone.ai/pricing)与[下载页](https://bodegaone.ai/download) — 测试期条款、平台和系统要求。
+- [文档](https://bodegaone.ai/docs)、[气隙页面](https://bodegaone.ai/air-gap)和[更新日志](https://bodegaone.ai/changelog) — 工具、验证、气隙模式和版本历史。
+- **يستحق Bodega One Code التجربة إذا كنت تريد تطبيقًا محليًا واحدًا يجمع محرر شيفرة ومحادثة ذكاء اصطناعي ووكيل برمجة مستقلًا، وتختار بنفسك نموذج LLM الذي يشغّله.** يدعم BYOLLM مع بيئات محلية مثل Ollama وLM Studio وllama.cpp وvLLM وواجهات سحابية مثل OpenAI وAnthropic، وتقول الشركة إن تبديل المزوّد لا 
+- Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.
+- Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.
+- Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.
+- Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.
+- محرر مبني على Monaco، وإكمال بمفتاح Tab، وتكامل Git، ودعم خوادم MCP، وأكثر من 34 أداة مدمجة للوكيل وفق وثائق الشركة.
+- حلقة تحقق تصفها الشركة (ترجمة واختبارات وإصلاح) ووضع عزل شبكي من 27 طبقة (beta.55)، ولم يختبر PromptQuorum أيًّا منهما.
+- مجاني خلال النسخة التجريبية المفتوحة للاستخدام الشخصي والتجاري بلا مفتاح ترخيص ولا اشتراك. ويحاسبك مزوّدو النماذج السحابية مباشرة.
+- مغلق المصدر: يُطوَّر في مستودع خاص، ويذكر سجل التغييرات أن ترخيص الشيفرة لم يُحسم بعد.
+- محرر مبني على Monaco (المكوّن مفتوح المصدر المستخدم في VS Code)، وإكمال بمفتاح Tab، وتكامل Git، ودعم خوادم MCP، وأكثر من 34 أداة مدمجة للوكيل.
+- وفق Bodega One Code يستخدم وضع العزل 27 طبقة (beta.55) لحجب اتصالات التطبيق الصادرة.
+- مجاني خلال النسخة التجريبية المفتوحة للاستخدام الشخصي والتجاري: بلا مفتاح ترخيص ولا فئات ولا حد للأجهزة ولا اشتراك.
+- مغلق المصدر. يذكر ملف README في مستودع الإصدارات رخصة Business Source License بعد التوزيع، ويقول سجل التغييرات إن ترخيص الشيفرة لم يُحسم.
+- ما الإصدار الحالي وما الذي يحتاجه؟
+- **أحدث إصدار هو v1.0.0-beta.55 المنشور في 11 ديسمبر 2026** ([إصدارات GitHub](https://github.com/BodegaoneAI/bodegaone-releases/releases)). يُحدَّث التطبيق كثيرًا ولا يزال تجريبيًا.
+- يعمل على Windows 10 أو أحدث (64 بت) وmacOS 12 أو أحدث وLinux. تذكر الشركة 8 GB ذاكرة حدًا أدنى، و16–32 GB لتشغيل مريح للوكيل مع نماذج محلية متوسطة، و10 GB مساحة حرة. لا يُشترط GPU، لكن المعالج وحده يناسب النماذج الصغيرة.
+- **يتضمن Bodega One Code إعدادات مسبقة لبيئات محلية وواجهات سحابية، وأحصى سجل التغييرات 36 إعدادًا في beta.38.** عند اختيار أحدها يستخدم المحرر والمحادثة والوكيل ذلك المزوّد، وتقول الشركة إن التغيير يسري دون إعادة تشغيل. ويمكن أيضًا إضافة نقطة اتصال متوافقة مع OpenAI.
+- الجدول يعرض مختارات. ومن الإعدادات المضافة لاحقًا xAI وCerebras وSambaNova وDeepInfra وNovita وNebius وTabbyAPI وSGLang ([سجل التغييرات](https://bodegaone.ai/changelog)). وقد تتغير القائمة بين الإصدارات.
+- **أكثر من 34 أداة مدمجة** — تذكر وثائق الشركة أدوات للملفات وأوامر الصدفة والبحث على الويب والذاكرة وغيرها، يستدعيها الوكيل أثناء المهمة.
+- **MCP وCLI ووكلاء متوازيون** — تضيف خوادم MCP أدوات أخرى، وهناك نسخة لسطر الأوامر (Bodega One Code CLI)، ويمكن للوكلاء الفرعيين العمل على نسخة خاصة من المشروع وتنتظر تغييراتهم مراجعتك.
+- **تصف Bodega One Code حلقة تحقق باسم Quality Enforcement Layer (QEL) تفحص شيفرة الوكيل بأوامر الترجمة والاختبار.** وفق [وثائق الشركة](https://bodegaone.ai/docs/code/qel-verification) تبني قائمة فحص من طلبك، وتقيّم الناتج، وتشغّل بوابات الترجمة والاختبار للغات المدعومة، وترسل تعليمات إصلاح إذا كانت ا
+- طبقة Quality Enforcement Layer وتنسيق الوكيل ملكية خاصة. وغياب سلسلة الأدوات يُحتسب محايدًا، واللغات التي لا بوابة لها تظهر بوصفها غير متحقق منها، فالنجاح ليس ضمانًا.
+- **يوفّر Bodega One Code وضع عزل شبكي تقول الشركة إنه يفحص 27 مسارًا منفصلًا (beta.55)، منها أدوات الويب والتحديثات والنماذج السحابية ودفع Git وخوادم MCP البعيدة.** وهو موجّه للعمل الذي يجب أن تبقى فيه الشيفرة والأوامر على الجهاز، لذا يجب أن تكون النماذج محلية (مثل Ollama أو LM Studio أو llama.cpp).
+- لم يختبر PromptQuorum هذه الطبقات. وتذكر الشركة نفسها أن الوضع لا يضبط قواعد جدار الحماية في نظام التشغيل، وأن أوامر الشبكة في الصدفة تُحجب حسب النمط (فلا يُكتشف برنامج نصي يقوم بالتنزيل بنفسه)، وأن شهادته قرينة وليست دليلًا قاطعًا ([صفحة العزل](https://bodegaone.ai/air-gap)). إذا كان خروج البيانات 
+- **Bodega One Code في مرحلة تجريبية مفتوحة، وتقول الشركة إنه مجاني للاستخدام الشخصي والتجاري.** لا يُذكر مفتاح ترخيص ولا فئات حسابات ولا حد للأجهزة. ويحاسبك مزوّدو النماذج السحابية على استخدام واجهاتهم مباشرة. لا تزال بعض الأدلة تعرض سعر Pro لمرة واحدة قدره 39 دولارًا، ويذكر [سجل التغييرات](https://b
+- التجريبية المفتوحة (الآن)
+- استخدام شخصي وتجاري بلا مفتاح ترخيص
+- تعلن الشركة الإطلاق الكامل لاحقًا هذا العام
+- التطبيق مغلق المصدر. والقيد الوحيد المذكور في سجل التغييرات هو عدم إعادة توزيعه أو بيعه أو تغيير علامته، وترخيص الشيفرة لم يُحسم. قد تتغير شروط النسخة التجريبية، فتحقق منها على [bodegaone.ai](https://bodegaone.ai/pricing).
+- النسخة التجريبية المفتوحة مجانية للاستخدام الشخصي والتجاري بلا اشتراك.
+- لا تقول الشركة إن كان التطبيق سيبقى مجانيًا بعد الإطلاق الكامل.
+- أدوات الملفات والصدفة والويب جاهزة، وتضيف خوادم MCP غيرها.
+- كثرة الأدوات تعني صلاحيات أكثر للمراجعة، وفي وضع Act ينفّذ الوكيل دون طلب موافقة.
+- إضافة مفتوحة المصدر لـ VS Code وJetBrains، ومستودعها لم يعد يُصان
+- تضيف الذكاء الاصطناعي لمحررك الحالي. يذكر [مستودعها](https://github.com/continuedev/continue) أن 2.0.0 هو الإصدار الأخير.
+- **من لا يريد اشتراكًا.** التطبيق مجاني خلال التجربة المفتوحة وبلا اشتراك، ويحاسبك مزوّد النموذج على استخدام واجهته السحابية.
+- **المطورون الذين يريدون البقاء داخل VS Code.** Bodega One Code تطبيق مستقل وليس إضافة. إن أردت الذكاء الاصطناعي في VS Code الحالي فـ Cline أنسب.
+- **من يحتاج إلى تدقيق مستقل لحلقة التحقق أو وضع العزل قبل الاعتماد عليهما.** تنقل هذه المراجعة ما تنشره الشركة، ولم يقِس PromptQuorum الحلقة ولم يختبر أمان وضع العزل. على البيئات المنظَّمة التحقق بنفسها.
+- **من يريد أداة طرفية راسخة مفتوحة المصدر.** صار لـ Bodega One Code نسخة لسطر الأوامر لكن شيفرته خاصة، أما Aider فأداة طرفية مفتوحة المصدر.
+- **من يحتاج إلى التزام سعري طويل الأمد.** التطبيق مجاني خلال التجربة المفتوحة، ولا تذكر الشركة شروط ما بعد الإطلاق الكامل.
+- نعم خلال النسخة التجريبية المفتوحة. تقول الشركة إنه مجاني للاستخدام الشخصي والتجاري بلا مفتاح ترخيص ولا فئات ولا حد للأجهزة. ولا تذكر إن كان ذلك سيستمر بعد الإطلاق الكامل المعلن لاحقًا هذا العام. وتدفع لمزوّدي النماذج السحابية مباشرة.
+- لا. يُطوَّر التطبيق في مستودع خاص. يذكر ملف README في مستودع الإصدارات رخصة Business Source License بعد التوزيع ويبقي Quality Enforcement Layer وتنسيق الوكيل ملكية خاصة، بينما يقول سجل التغييرات إن ترخيص الشيفرة لم يُحسم. للبدائل مفتوحة المصدر انظر Cline أو Aider.
+- يعتمد Bodega One Code على Monaco، المكوّن مفتوح المصدر نفسه في Visual Studio Code، ويضيف الإكمال بمفتاح Tab وتكامل Git وأكثر من 34 أداة مدمجة للوكيل.
+- وضع العزل إعداد تقول الشركة إنه يفحص 27 مسارًا للشبكة (beta.55) لحجب الاتصالات الصادرة. وهو لا ينشئ قواعد جدار حماية، ولم يختبره PromptQuorum، فتحقق بنفسك إن كان خروج البيانات ممنوعًا.
+- Cline إضافة وكيل مفتوحة المصدر لـ VS Code ولها نسخة لسطر الأوامر. وContinue.dev إضافة مفتوحة المصدر لم يعد مستودعها يُصان بنشاط. وAider أداة طرفية مفتوحة المصدر. أما Bodega One Code فتطبيق مستقل مغلق المصدر يجمع المحرر والمحادثة والوكيل.
+- نعم، باستخدام نموذج محلي (مثلًا عبر Ollama أو LM Studio أو llama.cpp أو vLLM أو Jan) وتفعيل وضع العزل الذي تقول الشركة إنه يحجب اتصالات التطبيق الصادرة عبر 27 طبقة (beta.55). النماذج السحابية تحتاج الإنترنت وتُرفض أثناء العزل.
+- هل يدعم Bodega One Code بروتوكول MCP؟
+- نعم. تذكر وثائق الشركة أن أدوات خوادم MCP (Model Context Protocol) المتصلة تُسجَّل مع الأدوات المدمجة، ويرفض وضع العزل خوادم MCP البعيدة أو المعتمدة على الشبكة.
+- على أي أنظمة يعمل Bodega One Code؟
+- تذكر [صفحة التنزيل](https://bodegaone.ai/download) نظام Windows 10 أو أحدث (64 بت) وmacOS 12 أو أحدث (Apple Silicon وIntel) وLinux (بصيغة AppImage أو .deb). الحد الأدنى للذاكرة 8 GB، و16–32 GB لتشغيل مريح للوكيل مع نماذج محلية متوسطة، و10 GB مساحة قرص حرة.
+- هل يرسل Bodega One Code بيانات قياس أو يتطلب حسابًا؟
+- تقول وثائق الشركة إنه لا توجد تحليلات استخدام ولا تقارير أعطال. تطلب النسخ التجريبية بريدًا إلكترونيًا في شاشة التفعيل وتضيفه إلى القائمة البريدية للتجربة، ووضع العزل يعطّل ذلك. ومع نموذج سحابي تُرسَل أوامرك وسياق الشيفرة إلى ذلك المزوّد.
+- الفكرة الأساسية في Bodega One Code هي تطبيق محلي واحد يضم المحرر ومحادثة الذكاء الاصطناعي ووكيلًا مستقلًا مع ترك اختيار مزوّد النموذج للمطور، وهي تناسب من لا يريد تجميع ذلك من إضافات. تغطي القائمة أهم البيئات المحلية والواجهات السحابية، وتوسّع خوادم MCP الأدوات، والتطبيق مجاني خلال التجربة المفتوحة 
+- صفحتا [الأسعار](https://bodegaone.ai/pricing) و[التنزيل](https://bodegaone.ai/download) لـ Bodega One Code — شروط التجربة والمنصات ومتطلبات النظام.
+- [الوثائق](https://bodegaone.ai/docs) و[صفحة العزل](https://bodegaone.ai/air-gap) و[سجل التغييرات](https://bodegaone.ai/changelog) — الأدوات والتحقق ووضع العزل وتاريخ الإصدارات.
+- **코드 편집기, AI 채팅, 자율 코딩 에이전트를 하나의 로컬 앱으로 쓰면서 어떤 LLM을 사용할지 직접 고르고 싶다면 Bodega One Code를 검토할 만합니다.** Ollama, LM Studio, llama.cpp, vLLM 같은 로컬 런타임과 OpenAI, Anthropic 같은 클라우드 API를 지원하는 BYOLLM 방식이며, 제조사에 따르면 재시작 없이 제공업체를 바꿀 수 있습니다. 현재 오픈 베타이고, [제조사 가격 페이지](https://bodegaone.ai/pricing)는 개인·상업 용도 모두 무료이며 라이
+- Monaco-based editor, tab autocomplete, Git integration, MCP server support, and 34+ built-in agent tools according to the vendor docs.
+- Vendor-described verification loop (compile checks, tests, repair) and an air-gap mode with 27 enforcement layers as of beta.55; PromptQuorum has not tested either.
+- Free during the open beta for personal and commercial work, with no license key or subscription. Cloud model providers bill you directly.
+- Closed source: the app is developed in a private repository, and the vendor changelog says the source licensing is still being decided.
+- Monaco 기반 편집기, Tab 자동완성, Git 연동, MCP 서버 지원, 제조사 문서 기준 34개 이상의 내장 에이전트 도구.
+- 제조사가 설명하는 검증 루프(컴파일 확인, 테스트, 수정)와 27계층 에어갭 모드(beta.55). PromptQuorum은 둘 다 테스트하지 않았습니다.
+- 오픈 베타 기간에는 개인·상업 용도 모두 무료이며 라이선스 키와 구독이 없습니다. 클라우드 API 비용은 각 제공업체에 지불합니다.
+- 비공개 소스입니다. 비공개 저장소에서 개발되며, 변경 내역에 따르면 소스 라이선스 방식은 아직 결정 중입니다.
+- Monaco 기반 편집기(VS Code에 쓰이는 오픈소스 컴포넌트), Tab 자동완성, Git 연동, MCP 서버 지원, 34개 이상의 내장 에이전트 도구.
+- Bodega One Code에 따르면 에어갭 모드는 27개 계층(beta.55)으로 앱의 외부 네트워크 경로를 차단합니다.
+- 오픈 베타 기간에는 개인·상업 용도 모두 무료입니다. 라이선스 키, 등급, 기기 제한, 구독이 없습니다.
+- 비공개 소스입니다. 릴리스 저장소 README는 배포 후 Business Source License를 언급하지만, 변경 내역은 소스 라이선스를 결정 중이라고 밝힙니다.
+- **최신 릴리스는 2026년 12월 11일에 공개된 v1.0.0-beta.55입니다**([GitHub 릴리스](https://github.com/BodegaoneAI/bodegaone-releases/releases)). 업데이트가 잦으며 아직 베타입니다.
+- Windows 10 이상(64비트), macOS 12 이상, Linux에서 실행됩니다. 제조사는 최소 RAM 8 GB, 중간 크기 로컬 모델에는 16–32 GB, 여유 디스크 10 GB를 제시합니다. GPU는 필수가 아니지만 CPU만으로는 작은 모델이 적합합니다.
+- **Bodega One Code에는 로컬 런타임과 클라우드 API 제공업체 프리셋이 내장되어 있으며, 변경 내역은 beta.38 시점에 36개로 집계했습니다.** 프리셋을 선택하면 편집기, 채팅, 에이전트가 해당 제공업체를 사용하고, 제조사에 따르면 재시작이 필요 없습니다. OpenAI 호환 엔드포인트를 직접 추가할 수도 있습니다.
+- 표는 일부만 보여 줍니다. 이후 추가된 프리셋에는 xAI, Cerebras, SambaNova, DeepInfra, Novita, Nebius, TabbyAPI, SGLang 등이 있습니다([변경 내역](https://bodegaone.ai/changelog)). 목록은 버전에 따라 달라질 수 있습니다.
+- **34개 이상의 내장 도구** — 제조사 문서에는 파일 작업, 셸 명령, 웹 검색, 메모리 등의 도구가 있으며 에이전트가 작업 중에 호출할 수 있습니다.
+- **MCP, CLI, 병렬 에이전트** — MCP 서버로 도구를 추가할 수 있고 명령줄 버전(Bodega One Code CLI)도 있습니다. 하위 에이전트는 프로젝트의 별도 사본에서 작업하며 변경 사항은 검토를 기다립니다.
+- **Bodega One Code는 에이전트가 작성한 코드를 컴파일·테스트 명령으로 확인하는 검증 루프인 Quality Enforcement Layer(QEL)를 설명합니다.** [제조사 문서](https://bodegaone.ai/docs/code/qel-verification)에 따르면 요청에서 체크리스트를 만들고 결과에 점수를 매긴 뒤, 지원 언어에서 컴파일과 테스트를 실행하고 점수가 낮으면 수정 지시를 보냅니다. PromptQuorum은 정확도, 오탐, 작업 시간 영향을 측정하지 않았습니다.
+- Quality Enforcement Layer와 에이전트 오케스트레이션은 독점 구성 요소입니다. 도구 체인이 없으면 중립으로 처리되고 검증 수단이 없는 언어는 미검증으로 표시되므로, 통과가 보장을 뜻하지는 않습니다.
+- **Bodega One Code의 에어갭 모드는 제조사에 따르면 27개의 네트워크 경로(beta.55)를 각각 점검하며, 웹 도구, 업데이트 확인, 클라우드 모델, Git push, 원격 MCP 서버가 포함됩니다.** 코드와 프롬프트가 기기에 남아야 하는 작업용이므로 모델 엔드포인트는 로컬(Ollama, LM Studio, llama.cpp 등)이어야 합니다.
+- PromptQuorum은 이 계층들을 테스트하지 않았습니다. 제조사도 이 모드가 운영체제 방화벽 규칙을 설정하지 않고, 셸의 네트워크 명령은 패턴으로 차단해 스스로 다운로드하는 스크립트는 잡지 못하며, 증명 기록은 증거일 뿐 입증은 아니라고 설명합니다([에어갭 페이지](https://bodegaone.ai/air-gap)). 외부 전송이 절대 안 되는 환경이라면 방화벽이나 네트워크 모니터로 직접 확인하십시오.
+- **Bodega One Code는 오픈 베타 상태이며, 제조사에 따르면 개인·상업 용도 모두 무료입니다.** 라이선스 키, 계정 등급, 기기 제한은 명시되어 있지 않습니다. 클라우드 모델 API 비용은 해당 제공업체가 청구합니다. 일부 디렉터리에는 39달러 일회성 Pro 가격이 남아 있지만, [변경 내역](https://bodegaone.ai/changelog)에 따르면 이 문구는 beta.39에서 삭제되었습니다.
+- 앱은 비공개 소스입니다. 변경 내역이 밝힌 제한은 재배포, 재판매, 브랜드 변경 금지뿐이며 소스 라이선스는 결정 중입니다. 베타 조건은 바뀔 수 있으므로 [bodegaone.ai](https://bodegaone.ai/pricing)에서 확인하십시오.
+- 오픈 베타는 개인·상업 용도 모두 무료이며 구독이 없습니다.
+- 정식 출시 후에도 무료인지는 제조사가 밝히지 않았습니다.
+- 파일, 셸, 웹 도구를 바로 쓸 수 있고 MCP 서버로 더 추가할 수 있습니다.
+- 도구가 많을수록 확인할 권한도 늘며, Act 모드에서는 승인 없이 실행됩니다.
+- VS Code·JetBrains용 오픈소스 확장, 저장소는 유지보수 종료
+- 기존 편집기에 AI를 더합니다. [저장소](https://github.com/continuedev/continue)는 2.0.0이 마지막 버전이라고 밝힙니다.
+- **구독을 원하지 않는 사용자.** 오픈 베타 동안 무료이고 구독이 없으며, 클라우드 API 사용료는 모델 제공업체가 청구합니다.
+- **VS Code를 계속 쓰려는 개발자.** Bodega One Code는 VS Code 확장이 아닌 별도 앱입니다. 기존 VS Code에 AI를 더하려면 Cline이 더 적합합니다.
+- **검증 루프나 에어갭 설명에 대한 독립 감사가 먼저 필요한 사람.** 이 리뷰는 Bodega One Code의 공개 내용을 전하며, PromptQuorum은 루프를 벤치마크하거나 에어갭 모드의 보안을 테스트하지 않았습니다. 규제 환경에서는 직접 검증해야 합니다.
+- **검증된 오픈소스 터미널 도구를 원하는 개발자.** Bodega One Code에도 명령줄 버전이 있지만 소스는 비공개입니다. Aider는 오픈소스 터미널 도구입니다.
+- **장기 가격 약속이 필요한 사람.** 오픈 베타에서는 무료지만 정식 출시 후 조건은 밝혀지지 않았습니다.
+- 네, 오픈 베타 기간에는 무료입니다. 제조사는 개인·상업 용도 모두 무료이며 라이선스 키, 등급, 기기 제한이 없다고 밝힙니다. 올해 후반으로 예고한 정식 출시 후에도 같은지는 말하지 않습니다. 클라우드 모델 비용은 제공업체에 직접 지불합니다.
+- 아니요. 비공개 저장소에서 개발됩니다. 릴리스 저장소 README는 배포 후 Business Source License를 언급하고 Quality Enforcement Layer와 에이전트 오케스트레이션은 독점으로 둔다고 하며, 변경 내역은 소스 라이선스를 결정 중이라고 밝힙니다. 오픈소스를 원하면 Cline이나 Aider를 보십시오.
+- Bodega One Code는 Visual Studio Code와 같은 오픈소스 컴포넌트인 Monaco를 기반으로 하며 Tab 자동완성, Git 연동, 에이전트용 34개 이상의 내장 도구를 제공합니다.
+- 에어갭 모드는 제조사에 따르면 27개 네트워크 경로(beta.55)를 점검해 외부 연결을 차단하는 설정입니다. 운영체제 방화벽 규칙을 만들지 않으며 PromptQuorum은 테스트하지 않았으므로, 데이터가 기기를 벗어나면 안 된다면 직접 확인하십시오.
+- Cline은 VS Code용 오픈소스 에이전트 확장이며 명령줄 버전도 있습니다. Continue.dev는 오픈소스 확장이지만 저장소가 더 이상 적극적으로 유지보수되지 않습니다. Aider는 오픈소스 터미널 도구입니다. Bodega One Code는 편집기, 채팅, 에이전트를 묶은 독립형 비공개 소스 앱입니다.
+- 네. 로컬 모델(Ollama, LM Studio, llama.cpp, vLLM, Jan 등)을 사용하고 에어갭 모드를 켜면 됩니다. 제조사는 27개 계층(beta.55)으로 앱의 외부 연결을 차단한다고 설명합니다. 클라우드 모델은 인터넷이 필요하며 에어갭 모드에서는 거부됩니다.
+- Bodega One Code는 MCP를 지원합니까?
+- 네. 제조사 문서에 따르면 연결한 MCP(Model Context Protocol) 서버의 도구가 내장 도구와 함께 등록되며, 에어갭 모드에서는 원격 또는 네트워크가 필요한 MCP 서버가 거부됩니다.
+- Bodega One Code는 어떤 시스템에서 실행됩니까?
+- [다운로드 페이지](https://bodegaone.ai/download)는 Windows 10 이상(64비트), macOS 12 이상(Apple Silicon 및 Intel), Linux(AppImage 또는 .deb)를 안내합니다. 최소 RAM은 8 GB, 중간 크기 로컬 모델로 에이전트를 원활히 쓰려면 16–32 GB, 여유 디스크는 10 GB입니다.
+- Bodega One Code는 원격 측정 데이터를 보내거나 계정이 필요합니까?
+- 제조사 문서에 따르면 사용 분석과 충돌 보고가 없습니다. 베타 빌드는 활성화 화면에서 이메일 주소를 요청해 베타 메일링 목록에 추가하며, 에어갭 모드에서는 비활성화됩니다. 클라우드 모델을 쓰면 프롬프트와 코드 맥락이 해당 제공업체로 전송됩니다.
+- 편집기, AI 채팅, 자율 에이전트를 하나의 로컬 앱에 담고 모델 제공업체는 개발자가 고르게 한다는 Bodega One Code의 방향은 확장 기능을 조합하고 싶지 않은 개발자에게 맞습니다. 주요 로컬 런타임과 클라우드 API를 지원하고 MCP 서버로 도구를 늘릴 수 있으며, 오픈 베타에서는 상업 용도까지 무료입니다. 검증 루프와 27계층 에어갭 모드는 PromptQuorum이 테스트하지 않은 제조사 설명이고, 소스는 비공개이며 정식 출시 후 조건은 알려지지 않았습니다. 이를 받아들일 수 있다면 베타를 써 보고, 오픈소스가 필요하거
+- Bodega One Code [가격](https://bodegaone.ai/pricing) 및 [다운로드](https://bodegaone.ai/download) 페이지 — 베타 조건, 플랫폼, 시스템 요구 사항.
+- [문서](https://bodegaone.ai/docs), [에어갭 페이지](https://bodegaone.ai/air-gap), [변경 내역](https://bodegaone.ai/changelog) — 도구, 검증, 에어갭 모드, 릴리스 기록.
