@@ -1,0 +1,1033 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- Unsloth is free and open source with multi-GPU support, Axolotl adds multi-node training, Together.ai lists LoRA tuning from $0.34/M tokens.
+- **Unsloth is the best fine-tuning framework for most developers in 2026: the Apache-2.0 library is free, it now covers multi-GPU setups and NVIDIA, AMD, Intel, CPU and Vulkan backends across Windows, Linux, WSL and macOS, and it ships a desktop app. Axolotl is the better choice once you outgrow a si
+- **Managed job priced per token:** Together.ai — LoRA from $0.34/M tokens, $4 minimum on small models
+- **Cloud route for your own training loop:** Fireworks.ai Training API — no extra serving fee beyond deployment time
+- Which open-weight models can you fine-tune?
+- Unsloth alternatives and other platforms
+- **Unsloth** — ${st_en('unsloth')} GitHub stars, Apache-2.0 core (Studio UI: AGPL-3.0). Its README states support for multi-GPU setups, NVIDIA, AMD and Intel GPUs, CPUs and the Vulkan backend on Windows, Linux, WSL and macOS, with desktop builds.
+- **Axolotl** — 12.8k stars, Apache-2.0. Documents multi-node training (Torchrun, Ray), ND parallelism and a long list of training methods on NVIDIA or AMD GPUs.
+- **MLX-LM** — ${st_en('mlx-lm')} stars, MIT, from Apple's \`ml-explore\` organisation. LoRA and full fine-tuning on Apple silicon, including distributed training through \`mx.distributed\`.
+- **Together.ai** — prices per model: supervised LoRA fine-tuning is $0.34 per million tokens on Llama 3.1 8B and $2.03 on Llama 3.3 70B; full fine-tuning is $0.38 and $2.24. A minimum charge of $4.00 applies to these jobs.
+- **Fireworks.ai** — according to its documentation, new managed SFT or DPO work can no longer be submitted there. Training now runs through its Training API: per token on shared serverless trainers, or from $8.00 per GPU-hour dedicated.
+- **OpenAI** stops accepting new self-serve fine-tuning jobs on 15 December 2026, so it is not an option for a new project.
+- **Predibase** is no longer a standalone product: Rubrik announced the acquisition on 25 June 2025, and predibase.com redirects to Rubrik\'s Agent Cloud page.
+- We found no public affiliate or referral programme for Together.ai or Fireworks.ai. Every link on this page is unpaid.
+- **You do not own a GPU and do not want to rent one** → Together.ai for a managed job at a published per-token price, or the Fireworks.ai Training API if you are prepared to write the training loop yourself.
+- From $0.34/M tokens LoRA SFT (Llama 3.1 8B); $4 minimum
+- Training API per token, or from $8.00 per GPU-hour
+- **Unsloth, Axolotl and MLX-LM are three strong choices for local fine-tuning, and the lines between them have moved.** Unsloth now covers far more than single-GPU CUDA, Axolotl\'s claim is depth in distributed training, and MLX-LM is a lean option on Apple silicon. All three are free and open source
+- Apple silicon (as documented)
+- Older comparisons describe multi-GPU as an Unsloth paid feature, or Axolotl as NVIDIA-only. The current READMEs say otherwise on both points, so check the date of anything you read elsewhere.
+- Unsloth rewrites attention and gradient kernels to cut VRAM use and speed up LoRA and QLoRA training; the project states 2x faster training with 70% less VRAM, a developer figure PromptQuorum has not tested. Its README states support for multi-GPU setups across NVIDIA, AMD and Intel GPUs, CPUs and t
+- We found no published price for any paid Unsloth tier, so treat dollar figures quoted elsewhere as unverified
+- Free; core Apache-2.0, Studio UI AGPL-3.0
+- Its requirements list NVIDIA or AMD GPUs, so it is not the choice for Apple silicon or Intel GPUs
+- MLX-LM is a Python package for generating text and fine-tuning language models on Apple silicon with MLX. It integrates with the Hugging Face Hub, supports quantizing and uploading models, and handles low-rank and full fine-tuning, including on quantized models. It also supports distributed inferenc
+- Documented for Apple silicon — on Windows or Linux use Unsloth or Axolotl
+- Smallest community of the three at ${st_en('mlx-lm')} stars, so fewer worked examples
+- **Together.ai publishes a per-token price for each model; Fireworks.ai now sells training through a Training API.** Rates below come from each vendor\'s public pricing page, price date 2026-12-13. Training and serving are billed separately.
+- **Preference tuning (DPO)** on Together.ai costs about 2.5 times the SFT rate: $0.84 per million tokens for LoRA on Llama 3.1 8B.
+- **Serving on Together.ai** is billed per minute for the dedicated endpoint hardware, separately from training, until you stop or delete the endpoint.
+- **Fireworks Serverless Training API** bills prefill, sampled and trained tokens. Listed training rates include $2.14 per million for Qwen 3.6 35B A3B, $4.103 for Qwen 3.8 27B and $4.98 for DeepSeek V4.1 Flash.
+- **Fireworks Dedicated Training** is billed by GPU-time (from $8.00 an hour on H100 or H200) and covers full-parameter training and longer context.
+- **Serving on Fireworks:** its pricing page says serving a trained model costs no extra beyond the deployment, billed by the GPU-second, plus the training job.
+- Older comparisons, including tiered tables such as "$0.48 up to 16B" for Together.ai or "$0.50 up to 16B" for Fireworks.ai, no longer match either pricing page. Budget from the vendor page.
+- Choose Together.ai for a managed fine-tuning job with a price you can compute in advance. Choose Fireworks.ai if you want to control the training loop or use reinforcement learning and then serve on the same platform.
+- **Predibase is no longer a standalone self-serve fine-tuning platform, and any guide still sending you to sign up there is out of date.** Rubrik announced the acquisition on 25 June 2025, reported by TechCrunch and confirmed by Rubrik\'s own newsroom.\n\nRequesting predibase.com returns an HTTP 301 
+- Which open-weight models can you fine-tune?
+- **Pick the smallest open-weight model that passes your own test set, then check its licence before you train.** Larger models cost more per token and need more memory to serve. The options below all appear in Together.ai\'s fine-tuning price list; PromptQuorum has not tested fine-tunes of them.
+- **Llama 3.1 8B or Qwen3.5 9B** — low-cost starting points at $0.34 per million tokens. Qwen3.5 9B is Apache-2.0; Llama uses Meta\'s community licence.
+- **Qwen3.5 27B or Gemma 4 31B** — mid-size options at $1.05 per million tokens, both under Apache-2.0.
+- **gpt-oss-20B** — OpenAI\'s open-weight model under Apache-2.0, $0.40 per million tokens.
+- **Llama 3.3 70B** — for tasks small models fail, at $2.03 per million tokens under the Llama 3.3 community licence.
+- Unsloth alternatives and other platforms
+- **The closest free alternatives to Unsloth are Axolotl, Hugging Face TRL and LLaMA-Factory; the managed alternatives are the cloud providers.** PromptQuorum has not tested the services in this list.
+- **[Hugging Face TRL](https://github.com/huggingface/trl)** — Apache-2.0 library with SFT, DPO and GRPO trainers; you write the training script and supply the GPU.
+- **[LLaMA-Factory](https://github.com/hiyouga/LlamaFactory)** — Apache-2.0 toolkit for fine-tuning many open-weight and vision-language models.
+- **[Tinker](https://thinkingmachines.ai/tinker/)** from Thinking Machines Lab — a training API billed per token; you control the loop, they run the GPUs.
+- **[Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/custom-models.html), [Google Cloud](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning) and [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/fine-tuning-overview)** — mod
+- **OpenAI** — [ends new self-serve fine-tuning jobs](https://developers.openai.com/api/docs/deprecations) on 15 December 2026. Existing fine-tuned models keep running until their base models shut down.
+- **A small instruction-tuning job costs a few dollars in the cloud and little beyond electricity on a GPU you own, so setup time often decides it.** Take 10,000 examples averaging 300 tokens each: 3M training tokens, or about 9M tokens processed across three epochs. The table is arithmetic on the pub
+- Together.ai, LoRA, Llama 3.1 8B
+- $3.06, so the $4.00 minimum applies
+- Together.ai, full SFT, Llama 3.1 8B
+- $3.42, so the $4.00 minimum applies
+- Together.ai, LoRA, Llama 3.3 70B
+- Fireworks.ai, Qwen 3.6 35B A3B
+- $19.26, plus prefill and sampling
+- Rented H100 (Together.ai)
+- Depends on run time, plus setup
+- **Startup shipping a tuned model to production** → Together.ai for a managed job and a dedicated endpoint, or Fireworks.ai if your team can run its own training loop and wants serving on the same platform. See also [running local LLMs in production](/local-llms/scaling-local-llms-enterprise).
+- Cloud fine-tuning uploads your training data to whoever runs the job. That makes the local-versus-cloud choice a data-governance decision, not only a cost comparison. This is not legal advice.
+- **European Union:** a training set built from customer records or support tickets can contain personal data under the GDPR. A US-hosted service then needs a processor agreement (Article 28) and a valid transfer basis (Articles 44 to 49). Data absorbed into weights is harder to remove than a single p
+- **Japan:** Article 30-4 of the Copyright Act is comparatively permissive for machine learning, so governance is often the tighter limit. A training config kept in version control, such as an Axolotl YAML, helps you show which dataset produced which checkpoint.
+- **China:** the Data Security Law (数据安全法) and the CAC\'s cross-border transfer rules can restrict sending a proprietary corpus to a foreign platform. Check with counsel; local training on an open-weight model avoids the transfer. See [running local LLMs in China](/local-llms/deepseek-local-china-data
+- If you must be able to state where your training data went, fine-tune on infrastructure you control.
+- Budgeting from an old price table
+- Together.ai now prices fine-tuning per model, and Fireworks.ai no longer accepts new managed SFT or DPO jobs. Tiered prices copied from older comparisons give the wrong budget, so open the vendor page before you estimate.
+- The Unsloth core library is free under Apache-2.0 (the Studio UI is AGPL-3.0), and its README lists multi-GPU support with no paid gate. We found no published price for any paid tier, so treat dollar figures quoted elsewhere as unverified.
+- On Together.ai, supervised LoRA fine-tuning is $0.34 per million tokens on Llama 3.1 8B, $1.05 on Qwen3.5 27B and $2.03 on Llama 3.3 70B, with a $4.00 minimum for these models. Full fine-tuning is $0.38, $1.16 and $2.24. Fireworks.ai lists serverless training rates from $2.14 per million trained tok
+- Not as documented. MLX-LM\'s README describes it for Apple silicon. The MLX framework has a Linux CUDA backend, but on Windows or Linux use Unsloth or Axolotl. Unsloth also ships macOS builds, so on a Mac you can choose between the two.
+- Rubrik announced its acquisition of Predibase on 25 June 2025. predibase.com now returns an HTTP 301 redirect to Rubrik\'s Agent Cloud page instead of a standalone product. Confirm current availability with Rubrik before relying on it.
+- We found no public affiliate or referral programme for either. PromptQuorum earns nothing from the links on this page.
+- What is the best platform for LLM fine-tuning?
+- It depends on who should run the training loop. If you want a managed job and a price you can read per token, start with Together.ai. For custom loops or reinforcement learning, look at the Fireworks.ai Training API or Tinker. If your data cannot leave your machines, use Unsloth or Axolotl on your o
+- Which open-source models are good for fine-tuning?
+- Start small: Llama 3.1 8B or Qwen3.5 9B for classification, extraction and fixed output formats, then Qwen3.5 27B, Gemma 4 31B or Llama 3.3 70B if the small model fails your test set. Check each licence before training.
+- What are the alternatives to Unsloth?
+- Axolotl for multi-node training, Hugging Face TRL if you want to write the training script, LLaMA-Factory for a toolkit covering many models, and MLX-LM on Apple silicon. Managed services such as Together.ai remove the hardware step.
+- Can you still fine-tune models with OpenAI?
+- Not for new projects. OpenAI stops accepting new self-serve fine-tuning jobs on 15 December 2026. Models already fine-tuned keep serving until their base models are shut down.
+- **Use Together.ai or Fireworks.ai if** you would rather not own a GPU — next step: price your own dataset against the vendor\'s current rate for the exact model and method, and add the serving cost.
+- [Unsloth — GitHub](https://github.com/unslothai/unsloth) — Licence, releases and README statements on hardware and OS support
+- [Axolotl — GitHub](https://github.com/axolotl-ai-cloud/axolotl) — Licence, releases, multi-node, ND parallelism and training methods
+- [MLX-LM — GitHub](https://github.com/ml-explore/mlx-lm) — Licence, releases, LoRA and full fine-tuning, distributed training
+- [Together AI — Pricing](https://www.together.ai/pricing) — Per-model fine-tuning rates, minimum charges and GPU prices
+- [Together AI — Docs](https://docs.together.ai/docs/fine-tuning/pricing) — Billing rules and serving costs
+- [Fireworks AI — Pricing](https://fireworks.ai/pricing) — Training API rates, GPU rates and the serving statement
+- [Fireworks AI — Docs](https://docs.fireworks.ai/fine-tuning/managed-finetuning-intro) — Notice that managed SFT and DPO accept no new jobs
+- [OpenAI — Deprecations](https://developers.openai.com/api/docs/deprecations) — Dates for the end of self-serve fine-tuning
+- [TechCrunch — Predibase](https://techcrunch.com/2025/06/25/rubrik-acquires-predibase-to-accelerate-adoption-of-ai-agents/) — Acquisition announcement, 25 June 2025
+- [Rubrik — Press release](https://www.rubrik.com/company/newsroom/press-releases/25/rubrik-to-acquire-predibase-to-accelerate-agentic-ai-adoption) — Vendor announcement of the acquisition
+- Compares Unsloth, Axolotl and MLX-LM for local fine-tuning with the Together.ai and Fireworks.ai cloud services, with pricing, licences and capability claims from primary sources.
+- Best LLM fine-tuning frameworks and platforms
+- Managed fine-tuning billed per training token — LoRA from $0.34 per million tokens, $4 minimum on small models
+- Training API with per-token or per-GPU-hour billing; no extra serving fee beyond deployment time
+- Unsloth ist kostenlos und quelloffen mit Multi-GPU, Axolotl ergänzt Multi-Node-Training, Together.ai berechnet LoRA-Finetuning ab 0,34 $/Mio. Token.
+- **Unsloth ist 2026 für die meisten Entwickler das beste Finetuning-Framework: Die Apache-2.0-Bibliothek ist kostenlos, deckt inzwischen Multi-GPU-Setups sowie NVIDIA-, AMD-, Intel-, CPU- und Vulkan-Backends unter Windows, Linux, WSL und macOS ab und bringt eine Desktop-App mit. Axolotl ist die besse
+- **Cloud-Job mit öffentlichem Token-Preis:** Together.ai — LoRA ab 0,34 $/Mio. Token, 4 $ Minimum bei kleinen Modellen
+- **Cloud-Weg für eine eigene Trainingsschleife:** Fireworks.ai Training API — keine Serving-Zusatzgebühr über die Laufzeit hinaus
+- Welche Open-Weight-Modelle lassen sich feinabstimmen?
+- Unsloth-Alternativen und weitere Plattformen
+- **Unsloth** — ${st_de('unsloth')} GitHub-Sterne, Kern unter Apache-2.0 (Studio-UI: AGPL-3.0). Die README nennt Multi-GPU-Setups, NVIDIA-, AMD- und Intel-GPUs, CPUs und das Vulkan-Backend unter Windows, Linux, WSL und macOS, mit Desktop-Builds.
+- **Axolotl** — 12,8k Sterne, Apache-2.0. Dokumentiert Multi-Node-Training (Torchrun, Ray), ND-Parallelität und eine lange Liste von Trainingsmethoden auf NVIDIA- oder AMD-GPUs.
+- **MLX-LM** — ${st_de('mlx-lm')} Sterne, MIT, aus Apples Organisation \`ml-explore\`. LoRA und vollständiges Finetuning auf Apple Silicon, auch verteilt über \`mx.distributed\`.
+- **Together.ai** — Preise je Modell: überwachtes LoRA-Finetuning kostet 0,34 $ pro Million Token bei Llama 3.1 8B und 2,03 $ bei Llama 3.3 70B, vollständiges Finetuning 0,38 $ und 2,24 $. Für diese Jobs gilt ein Mindestbetrag von 4,00 $.
+- **Fireworks.ai** — laut eigener Dokumentation: Die verwalteten SFT- und DPO-Jobs nehmen keine neuen Aufträge mehr an. Trainiert wird jetzt über die Training API: pro Token auf gemeinsamen Serverless-Trainern oder dediziert ab 8,00 $ pro GPU-Stunde.
+- **OpenAI** nimmt ab dem 15. Dezember 2026 keine neuen Self-Service-Finetuning-Jobs mehr an und scheidet damit für neue Projekte aus.
+- **Predibase** ist kein eigenständiges Produkt mehr: Rubrik gab die Übernahme am 25. Juni 2025 bekannt, und predibase.com leitet auf Rubriks Agent-Cloud-Seite weiter.
+- Für Together.ai und Fireworks.ai haben wir kein öffentliches Affiliate- oder Empfehlungsprogramm gefunden. Sämtliche Links auf dieser Seite sind unvergütet.
+- **Sie besitzen keine GPU und wollen auch keine mieten** → Together.ai für einen verwalteten Job mit veröffentlichtem Token-Preis oder die Training API von Fireworks.ai, wenn Sie die Trainingsschleife selbst schreiben.
+- Ab 0,34 $/Mio. Token LoRA-SFT (Llama 3.1 8B); 4 $ Minimum
+- Training API pro Token oder ab 8,00 $ pro GPU-Stunde
+- **Unsloth, Axolotl und MLX-LM sind drei starke Optionen für lokales Finetuning, und die Grenzen zwischen ihnen haben sich verschoben.** Unsloth deckt heute weit mehr ab als eine einzelne CUDA-GPU, Axolotls Argument ist die Tiefe im verteilten Training, und MLX-LM ist eine schlanke Option auf Apple S
+- Apple Silicon (laut Doku)
+- Ältere Vergleiche beschreiben Multi-GPU als kostenpflichtiges Unsloth-Feature oder Axolotl als reines NVIDIA-Werkzeug. Die aktuellen READMEs widersprechen beidem, prüfen Sie also das Datum anderer Quellen.
+- Unsloth schreibt Attention- und Gradienten-Kernel neu, um den VRAM-Bedarf zu senken und LoRA- sowie QLoRA-Training zu beschleunigen; das Projekt gibt 2x schnelleres Training bei 70 % weniger VRAM an, eine Entwicklerangabe, die PromptQuorum nicht getestet hat. Die README nennt Multi-GPU-Setups über N
+- Für kostenpflichtige Unsloth-Stufen haben wir keinen veröffentlichten Preis gefunden; anderswo genannte Beträge gelten als ungeprüft
+- Kostenlos; Kern Apache-2.0, Studio-UI AGPL-3.0
+- Die Anforderungen nennen NVIDIA- oder AMD-GPUs, damit ist es nicht die Wahl für Apple Silicon oder Intel-GPUs
+- MLX-LM ist ein Python-Paket zur Textgenerierung und zum Feinabstimmen von Sprachmodellen auf Apple Silicon mit MLX. Es bindet den Hugging Face Hub an, unterstützt das Quantisieren und Hochladen von Modellen und beherrscht Low-Rank- wie vollständiges Finetuning, auch bei quantisierten Modellen. Verte
+- Für Apple Silicon dokumentiert — unter Windows oder Linux Unsloth oder Axolotl nutzen
+- Mit ${st_de('mlx-lm')} Sternen die kleinste Community der drei, entsprechend weniger ausgearbeitete Beispiele
+- **Together.ai veröffentlicht für jedes Modell einen Token-Preis; Fireworks.ai verkauft Training inzwischen über eine Training API.** Die Sätze stammen von den öffentlichen Preisseiten, Stand 13. Dezember 2026. Training und Betrieb werden getrennt abgerechnet.
+- Volles SFT / 1 Mio. Token
+- Volles SFT / 1 Mio. Token
+- Volles SFT / 1 Mio. Token
+- Volles SFT / 1 Mio. Token
+- Volles SFT / 1 Mio. Token
+- Volles SFT / 1 Mio. Token
+- Volles SFT / 1 Mio. Token
+- Volles SFT / 1 Mio. Token
+- **Preference Tuning (DPO)** kostet bei Together.ai etwa das 2,5-Fache des SFT-Satzes: 0,84 $ pro Million Token für LoRA auf Llama 3.1 8B.
+- **Serving bei Together.ai** wird pro Minute für die dedizierte Endpunkt-Hardware abgerechnet, getrennt vom Training, bis Sie den Endpunkt stoppen oder löschen.
+- **Fireworks Serverless Training API** berechnet Prefill-, Sample- und Trainings-Token. Gelistete Trainingssätze sind etwa 2,14 $ pro Million für Qwen 3.6 35B A3B, 4,103 $ für Qwen 3.8 27B und 4,98 $ für DeepSeek V4.1 Flash.
+- **Fireworks Dedicated Training** beginnt bei 8,00 $ pro GPU-Stunde (H100 oder H200) und deckt vollparametrisches Training und längeren Kontext ab.
+- **Serving bei Fireworks:** Laut Preisseite kostet der Betrieb eines trainierten Modells nichts extra über das Deployment (Abrechnung pro GPU-Sekunde) und den Trainingsjob hinaus.
+- Ältere Vergleiche mit Stufentabellen wie „0,48 $ bis 16B“ für Together.ai oder „0,50 $ bis 16B“ für Fireworks.ai passen zu keiner der beiden Preisseiten mehr. Kalkulieren Sie anhand der Anbieterseite.
+- Wählen Sie Together.ai für einen verwalteten Finetuning-Job mit vorab berechenbarem Preis. Wählen Sie Fireworks.ai, wenn Sie die Trainingsschleife selbst steuern oder Reinforcement Learning nutzen und auf derselben Plattform betreiben wollen.
+- **Predibase ist keine eigenständige Self-Service-Plattform für Finetuning mehr, und jeder Ratgeber, der Sie dort noch zur Anmeldung schickt, ist veraltet.** Rubrik gab die Übernahme am 25. Juni 2025 bekannt, berichtet von TechCrunch und bestätigt durch Rubriks Newsroom.\n\npredibase.com beantwortet 
+- Welche Open-Weight-Modelle lassen sich feinabstimmen?
+- **Nehmen Sie das kleinste Open-Weight-Modell, das Ihren eigenen Testsatz besteht, und prüfen Sie vor dem Training die Lizenz.** Größere Modelle kosten mehr pro Token und brauchen beim Betrieb mehr Speicher. Alle folgenden Modelle stehen in der Finetuning-Preisliste von Together.ai; PromptQuorum hat 
+- **Llama 3.1 8B oder Qwen3.5 9B** — günstige Einstiege für 0,34 $ pro Million Token. Qwen3.5 9B steht unter Apache-2.0, Llama unter Metas Community-Lizenz.
+- **Qwen3.5 27B oder Gemma 4 31B** — mittlere Größe für 1,05 $ pro Million Token, beide unter Apache-2.0.
+- **gpt-oss-20B** — OpenAIs Open-Weight-Modell unter Apache-2.0, 0,40 $ pro Million Token.
+- **Llama 3.3 70B** — für Aufgaben, an denen kleine Modelle scheitern, 2,03 $ pro Million Token unter der Llama-3.3-Community-Lizenz.
+- Unsloth-Alternativen und weitere Plattformen
+- **Die naheliegenden kostenlosen Alternativen zu Unsloth sind Axolotl, Hugging Face TRL und LLaMA-Factory; verwaltet übernehmen das die Cloud-Anbieter.** PromptQuorum hat die Dienste in dieser Liste nicht getestet.
+- **[Hugging Face TRL](https://github.com/huggingface/trl)** — Apache-2.0-Bibliothek mit SFT-, DPO- und GRPO-Trainern; Skript und GPU stellen Sie selbst.
+- **[LLaMA-Factory](https://github.com/hiyouga/LlamaFactory)** — Apache-2.0-Toolkit zum Finetuning vieler Open-Weight- und Vision-Language-Modelle.
+- **[Tinker](https://thinkingmachines.ai/tinker/)** von Thinking Machines Lab — Trainings-API mit Abrechnung pro Token; Sie steuern die Schleife, der Anbieter betreibt die GPUs.
+- **[Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/custom-models.html), [Google Cloud](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning) und [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/fine-tuning-overview)** — Mod
+- **OpenAI** — [beendet neue Self-Service-Finetuning-Jobs](https://developers.openai.com/api/docs/deprecations) am 15. Dezember 2026. Bereits abgestimmte Modelle laufen weiter, bis ihre Basismodelle abgeschaltet werden.
+- **Ein kleiner Instruction-Tuning-Job kostet in der Cloud wenige Dollar und auf eigener GPU kaum mehr als Strom, weshalb oft die Einrichtungszeit entscheidet.** Nehmen Sie 10.000 Beispiele mit durchschnittlich 300 Token: 3 Mio. Trainings-Token, über drei Epochen rund 9 Mio. verarbeitete Token. Die Ta
+- Together.ai, LoRA, Llama 3.1 8B
+- 3,06 $, also gilt das Minimum von 4,00 $
+- Together.ai, volles SFT, Llama 3.1 8B
+- 3,42 $, also gilt das Minimum von 4,00 $
+- Together.ai, LoRA, Llama 3.3 70B
+- Fireworks.ai, Qwen 3.6 35B A3B
+- 2,14 $ / 1 Mio. trainiert
+- 19,26 $, plus Prefill und Sampling
+- Gemietete H100 (Together.ai)
+- Je nach Laufzeit, plus Einrichtung
+- **Start-up, das ein abgestimmtes Modell in Produktion bringt** → Together.ai für einen verwalteten Job mit dediziertem Endpunkt oder Fireworks.ai, wenn Ihr Team eine eigene Trainingsschleife betreiben kann und auf derselben Plattform servieren will. Siehe auch [lokale LLMs in Produktion betreiben](/
+- Beim Cloud-Finetuning laden Sie Ihre Trainingsdaten zu demjenigen hoch, der den Job ausführt. Damit ist die Wahl zwischen lokal und Cloud eine Frage der Datenkontrolle und nicht nur der Kosten. Dies ist keine Rechtsberatung.
+- **Europäische Union:** Ein Trainingsdatensatz aus Kundendaten oder Support-Tickets kann personenbezogene Daten im Sinne der DSGVO enthalten. Bei einem in den USA gehosteten Dienst brauchen Sie dann einen Auftragsverarbeitungsvertrag (Artikel 28) und eine gültige Übermittlungsgrundlage (Artikel 44 bi
+- **Japan:** Artikel 30-4 des Urheberrechtsgesetzes ist für maschinelles Lernen vergleichsweise freizügig, enger ist oft die Governance. Eine versionierte Trainingskonfiguration, etwa eine Axolotl-YAML, hilft nachzuweisen, welcher Datensatz welchen Checkpoint erzeugt hat.
+- **China:** Datensicherheitsgesetz (数据安全法) und die CAC-Regeln zur grenzüberschreitenden Übermittlung können das Senden eines proprietären Korpus an eine ausländische Plattform einschränken. Lassen Sie das rechtlich prüfen; lokales Training mit einem Open-Weight-Modell vermeidet die Übermittlung. Sieh
+- Müssen Sie angeben können, wohin Ihre Trainingsdaten gegangen sind, stimmen Sie auf Infrastruktur ab, die Sie selbst kontrollieren.
+- Mit einer alten Preistabelle kalkulieren
+- Together.ai berechnet Finetuning inzwischen je Modell, und Fireworks.ai nimmt keine neuen verwalteten SFT- oder DPO-Jobs mehr an. Aus älteren Vergleichen kopierte Stufenpreise ergeben ein falsches Budget; öffnen Sie vor der Schätzung die Anbieterseite.
+- Die Unsloth-Kernbibliothek ist unter Apache-2.0 kostenlos (Studio-UI: AGPL-3.0), und die README nennt Multi-GPU-Unterstützung ohne Bezahlschranke. Für kostenpflichtige Stufen haben wir keinen veröffentlichten Preis gefunden; anderswo genannte Beträge gelten als ungeprüft.
+- Bei Together.ai kostet überwachtes LoRA-Finetuning 0,34 $ pro Million Token bei Llama 3.1 8B, 1,05 $ bei Qwen3.5 27B und 2,03 $ bei Llama 3.3 70B, mit 4,00 $ Mindestbetrag für diese Modelle. Vollständiges Finetuning kostet 0,38 $, 1,16 $ und 2,24 $. Fireworks.ai listet Serverless-Trainingssätze ab 2
+- Nicht laut Dokumentation. Die README von MLX-LM beschreibt es für Apple Silicon. Das MLX-Framework hat ein CUDA-Backend für Linux, unter Windows oder Linux sollten Sie aber Unsloth oder Axolotl nutzen. Unsloth liefert auch macOS-Builds, am Mac haben Sie also die Wahl.
+- Rubrik gab die Übernahme von Predibase am 25. Juni 2025 bekannt. predibase.com antwortet inzwischen mit einer HTTP-301-Weiterleitung auf Rubriks Agent-Cloud-Seite statt mit einem eigenständigen Produkt. Klären Sie die Verfügbarkeit mit Rubrik, bevor Sie sich darauf verlassen.
+- Wir haben für keines der beiden ein öffentliches Affiliate- oder Empfehlungsprogramm gefunden. PromptQuorum verdient an den Links auf dieser Seite nichts.
+- Möglich, aber aufwendiger als lokales Training. Enthält der Datensatz personenbezogene Daten, brauchen Sie einen Auftragsverarbeitungsvertrag (Artikel 28), eine Grundlage für die Übermittlung (Artikel 44 bis 49) und gegebenenfalls eine Datenschutz-Folgenabschätzung. Trainingsdaten gehen in die Gewic
+- Ein guter Einstieg ist Unsloth auf einer einzelnen Workstation mit einer Karte der 24-GB-Klasse. Die Einrichtung ist vergleichsweise einfach, der Kern steht unter Apache-2.0 (Studio-UI: AGPL-3.0), und das Training kann lokal bleiben. Axolotl lohnt sich, wenn Sie tatsächlich über mehrere Maschinen tr
+- Welche Plattform ist die beste für LLM-Finetuning?
+- Das hängt davon ab, wer die Trainingsschleife betreiben soll. Für einen verwalteten Job mit veröffentlichtem Token-Preis beginnen Sie mit Together.ai. Für eigene Schleifen oder Reinforcement Learning kommen die Training API von Fireworks.ai oder Tinker infrage. Dürfen die Daten Ihre Rechner nicht ve
+- Welche Open-Source-Modelle eignen sich zum Finetuning?
+- Klein anfangen: Llama 3.1 8B oder Qwen3.5 9B für Klassifikation, Extraktion und feste Ausgabeformate, dann Qwen3.5 27B, Gemma 4 31B oder Llama 3.3 70B, wenn das kleine Modell Ihren Testsatz nicht besteht. Prüfen Sie vor dem Training die Lizenz.
+- Welche Alternativen gibt es zu Unsloth?
+- Axolotl für Multi-Node-Training, Hugging Face TRL für eigene Trainingsskripte, LLaMA-Factory als Toolkit für viele Modelle und MLX-LM auf Apple Silicon. Verwaltete Dienste wie Together.ai ersparen die Hardware.
+- Kann man Modelle noch bei OpenAI feinabstimmen?
+- Nicht für neue Projekte. OpenAI nimmt ab dem 15. Dezember 2026 keine neuen Self-Service-Finetuning-Jobs mehr an. Bereits abgestimmte Modelle laufen weiter, bis ihre Basismodelle abgeschaltet werden.
+- **Nutzen Sie Together.ai oder Fireworks.ai, wenn** Sie lieber keine GPU besitzen — nächster Schritt: Ihren Datensatz mit dem aktuellen Satz für genau dieses Modell und Verfahren rechnen und die Serving-Kosten addieren.
+- [Unsloth — GitHub](https://github.com/unslothai/unsloth) — Lizenz, Releases und README-Angaben zu Hardware und Betriebssystemen
+- [Axolotl — GitHub](https://github.com/axolotl-ai-cloud/axolotl) — Lizenz, Releases, Multi-Node, ND-Parallelität und Trainingsmethoden
+- [MLX-LM — GitHub](https://github.com/ml-explore/mlx-lm) — Lizenz, Releases, LoRA und vollständiges Finetuning, verteiltes Training
+- [Together AI — Pricing](https://www.together.ai/pricing) — Finetuning-Sätze je Modell, Mindestbeträge und GPU-Preise
+- [Together AI — Docs](https://docs.together.ai/docs/fine-tuning/pricing) — Abrechnungsregeln und Serving-Kosten
+- [Fireworks AI — Pricing](https://fireworks.ai/pricing) — Sätze der Training API, GPU-Preise und Angabe zum Serving
+- [Fireworks AI — Docs](https://docs.fireworks.ai/fine-tuning/managed-finetuning-intro) — Hinweis, dass verwaltetes SFT und DPO keine neuen Jobs annehmen
+- [OpenAI — Deprecations](https://developers.openai.com/api/docs/deprecations) — Termine zum Ende des Self-Service-Finetunings
+- [TechCrunch — Predibase](https://techcrunch.com/2025/06/25/rubrik-acquires-predibase-to-accelerate-adoption-of-ai-agents/) — Ankündigung der Übernahme vom 25. Juni 2025
+- [Rubrik — Press release](https://www.rubrik.com/company/newsroom/press-releases/25/rubrik-to-acquire-predibase-to-accelerate-agentic-ai-adoption) — Ankündigung des Anbieters zur Übernahme
+- Vergleicht Unsloth, Axolotl und MLX-LM für lokales Finetuning mit den Cloud-Diensten von Together.ai und Fireworks.ai, mit Preisen, Lizenzen und Funktionsangaben aus Primärquellen.
+- Beste LLM-Finetuning-Frameworks und -Plattformen
+- Verwaltetes Finetuning mit öffentlichem Token-Preis — LoRA ab 0,34 $ pro Million Token, 4 $ Minimum bei kleinen Modellen
+- Training API mit Abrechnung pro Token oder GPU-Stunde; keine Serving-Zusatzgebühr über das Deployment hinaus
+- Unsloth es gratuito y de código abierto con multi-GPU, Axolotl añade entrenamiento multinodo y Together.ai cobra LoRA desde 0,34 $/M tokens.
+- **Unsloth es el mejor framework de fine-tuning para la mayoría de desarrolladores en 2026: la biblioteca Apache-2.0 es gratuita, ya cubre configuraciones multi-GPU y los backends de NVIDIA, AMD, Intel, CPU y Vulkan en Windows, Linux, WSL y macOS, y ofrece aplicación de escritorio. Axolotl es la mejo
+- **Trabajo en la nube con precio público por token:** Together.ai — LoRA desde 0,34 $/M tokens, mínimo de 4 $ en modelos pequeños
+- **Nube para tu propio bucle de entrenamiento:** Training API de Fireworks.ai — sin recargo por servir más allá del despliegue
+- ¿Qué modelos de pesos abiertos se pueden ajustar?
+- Alternativas a Unsloth y otras plataformas
+- **Unsloth** — ${st_es('unsloth')} estrellas en GitHub, núcleo Apache-2.0 (Studio UI: AGPL-3.0). Su README declara soporte para multi-GPU, GPU NVIDIA, AMD e Intel, CPU y el backend Vulkan en Windows, Linux, WSL y macOS, con versiones de escritorio.
+- **Axolotl** — 12,8k estrellas, Apache-2.0. Documenta entrenamiento multinodo (Torchrun, Ray), paralelismo ND y una larga lista de métodos sobre GPU NVIDIA o AMD.
+- **MLX-LM** — ${st_es('mlx-lm')} estrellas, MIT, de la organización \`ml-explore\` de Apple. LoRA y fine-tuning completo en Apple Silicon, también distribuido con \`mx.distributed\`.
+- **Together.ai** — precios por modelo: el fine-tuning supervisado LoRA cuesta 0,34 $ por millón de tokens en Llama 3.1 8B y 2,03 $ en Llama 3.3 70B; el completo, 0,38 $ y 2,24 $. Se aplica un mínimo de 4,00 $ en estos trabajos.
+- **Fireworks.ai** — según su documentación, sus trabajos gestionados de SFT y DPO ya no aceptan envíos nuevos. Ahora se entrena mediante su Training API: por token en entrenadores serverless compartidos o desde 8,00 $ por hora de GPU dedicada.
+- **OpenAI** deja de aceptar nuevos trabajos de fine-tuning de autoservicio el 15 de diciembre de 2026, así que no sirve para un proyecto nuevo.
+- **Predibase** ya no es un producto independiente: Rubrik anunció su adquisición el 25 de junio de 2025 y predibase.com redirige a la página de Agent Cloud de Rubrik.
+- No hemos encontrado ningún programa público de afiliados o referidos de Together.ai ni de Fireworks.ai. Ningún enlace de esta página es de pago.
+- **No tienes GPU y no quieres alquilar una** → Together.ai para un trabajo gestionado con precio publicado por token, o la Training API de Fireworks.ai si vas a escribir tú el bucle de entrenamiento.
+- Desde 0,34 $/M tokens LoRA SFT (Llama 3.1 8B); mínimo 4 $
+- Training API por token o desde 8,00 $ por hora de GPU
+- **Unsloth, Axolotl y MLX-LM son tres opciones sólidas para el fine-tuning local, y las fronteras entre ellas se han movido.** Unsloth ya cubre mucho más que una sola GPU CUDA, el argumento de Axolotl es la profundidad en entrenamiento distribuido y MLX-LM es una opción ligera en Apple Silicon. Las t
+- La vía más rápida en tu hardware
+- Trabajo ligero con MLX en Mac
+- Sí, en el proyecto abierto
+- Apple Silicon (según la doc.)
+- Linux y WSL en la práctica
+- Dificultad de puesta en marcha
+- Baja — instalador y app de escritorio
+- Media — configuración YAML
+- Comparativas antiguas presentan multi-GPU como función de pago de Unsloth o Axolotl como exclusivo de NVIDIA. Los README actuales dicen lo contrario en ambos casos; comprueba la fecha de lo que leas.
+- Unsloth reescribe los kernels de atención y gradiente para reducir la VRAM y acelerar el entrenamiento LoRA y QLoRA; el proyecto declara un entrenamiento 2 veces más rápido con un 70 % menos de VRAM, una cifra del desarrollador que PromptQuorum no ha probado. Su README declara multi-GPU en GPU NVIDI
+- No hemos encontrado precios publicados de niveles de pago de Unsloth; considera no verificadas las cifras citadas en otros sitios
+- Gratuito; núcleo Apache-2.0, Studio UI AGPL-3.0
+- Sus requisitos indican GPU NVIDIA o AMD, así que no es la opción para Apple Silicon ni GPU Intel
+- MLX-LM es un paquete de Python para generar texto y ajustar modelos de lenguaje en Apple Silicon con MLX. Se integra con Hugging Face Hub, permite cuantizar y subir modelos y admite fine-tuning de bajo rango y completo, también sobre modelos cuantizados. La inferencia y el ajuste distribuidos funcio
+- Documentado para Apple Silicon: en Windows o Linux usa Unsloth o Axolotl
+- La comunidad más pequeña de los tres, con ${st_es('mlx-lm')} estrellas y menos ejemplos desarrollados
+- **Together.ai publica un precio por token para cada modelo; Fireworks.ai vende ahora el entrenamiento a través de una Training API.** Las tarifas proceden de las páginas de precios públicas, consultadas el 13 de diciembre de 2026. Entrenar y servir se facturan por separado.
+- **El ajuste por preferencias (DPO)** cuesta en Together.ai unas 2,5 veces la tarifa SFT: 0,84 $ por millón de tokens con LoRA en Llama 3.1 8B.
+- **Servir en Together.ai** se factura por minuto según el hardware del endpoint dedicado, aparte del entrenamiento, hasta que lo detengas o borres.
+- **Fireworks Serverless Training API** factura tokens de prefill, muestreo y entrenamiento. Entre las tarifas de entrenamiento publicadas: 2,14 $ por millón para Qwen 3.6 35B A3B, 4,103 $ para Qwen 3.8 27B y 4,98 $ para DeepSeek V4.1 Flash.
+- **Fireworks Dedicated Training** parte de 8,00 $ por hora de GPU (H100 o H200) y cubre el entrenamiento de todos los parámetros y contextos más largos.
+- **Servir en Fireworks:** su página de precios indica que servir un modelo entrenado no tiene coste extra más allá del despliegue, facturado por segundo de GPU, y del trabajo de entrenamiento.
+- Las comparativas antiguas con tramos como «0,48 $ hasta 16B» en Together.ai o «0,50 $ hasta 16B» en Fireworks.ai ya no coinciden con ninguna de las dos páginas de precios. Presupuesta con la página del proveedor.
+- Elige Together.ai para un trabajo gestionado con un precio calculable de antemano. Elige Fireworks.ai si quieres controlar el bucle de entrenamiento o usar aprendizaje por refuerzo y servir en la misma plataforma.
+- **Predibase ya no es una plataforma de fine-tuning de autoservicio independiente, y cualquier guía que aún te mande a registrarte allí está desfasada.** Rubrik anunció la adquisición el 25 de junio de 2025, recogida por TechCrunch y confirmada por la sala de prensa de Rubrik.\n\npredibase.com respon
+- ¿Qué modelos de pesos abiertos se pueden ajustar?
+- **Elige el modelo de pesos abiertos más pequeño que supere tu propio conjunto de pruebas y revisa su licencia antes de entrenar.** Los modelos grandes cuestan más por token y necesitan más memoria para servirse. Todos los siguientes figuran en la lista de precios de fine-tuning de Together.ai; Promp
+- **Llama 3.1 8B o Qwen3.5 9B** — puntos de partida económicos a 0,34 $ por millón de tokens. Qwen3.5 9B es Apache-2.0; Llama usa la licencia comunitaria de Meta.
+- **Qwen3.5 27B o Gemma 4 31B** — tamaño medio a 1,05 $ por millón de tokens, ambos bajo Apache-2.0.
+- **gpt-oss-20B** — modelo de pesos abiertos de OpenAI bajo Apache-2.0, a 0,40 $ por millón de tokens.
+- **Llama 3.3 70B** — para tareas que los modelos pequeños no resuelven, a 2,03 $ por millón de tokens con la licencia comunitaria Llama 3.3.
+- Alternativas a Unsloth y otras plataformas
+- **Las alternativas gratuitas más cercanas a Unsloth son Axolotl, Hugging Face TRL y LLaMA-Factory; las gestionadas son los proveedores en la nube.** PromptQuorum no ha probado los servicios de esta lista.
+- **[Hugging Face TRL](https://github.com/huggingface/trl)** — biblioteca Apache-2.0 con entrenadores SFT, DPO y GRPO; tú escribes el script y aportas la GPU.
+- **[LLaMA-Factory](https://github.com/hiyouga/LlamaFactory)** — kit Apache-2.0 para ajustar muchos modelos de pesos abiertos y de visión y lenguaje.
+- **[Tinker](https://thinkingmachines.ai/tinker/)** de Thinking Machines Lab — API de entrenamiento facturada por token; tú controlas el bucle y ellos las GPU.
+- **[Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/custom-models.html), [Google Cloud](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning) y [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/fine-tuning-overview)** — perso
+- **OpenAI** — [deja de admitir nuevos trabajos de autoservicio](https://developers.openai.com/api/docs/deprecations) el 15 de diciembre de 2026. Los modelos ya ajustados siguen funcionando hasta que se retiren sus modelos base.
+- **Un trabajo pequeño de ajuste por instrucciones cuesta unos pocos dólares en la nube y poco más que electricidad en tu propia GPU, así que a menudo decide el tiempo de puesta en marcha.** Toma 10.000 ejemplos de 300 tokens de media: 3M de tokens de entrenamiento, unos 9M procesados en tres épocas. 
+- Together.ai, LoRA, Llama 3.1 8B
+- 3,06 $: se aplica el mínimo de 4,00 $
+- Together.ai, SFT completo, Llama 3.1 8B
+- 3,42 $: se aplica el mínimo de 4,00 $
+- Together.ai, LoRA, Llama 3.3 70B
+- Fireworks.ai, Qwen 3.6 35B A3B
+- 19,26 $, más prefill y muestreo
+- H100 alquilada (Together.ai)
+- Según la duración, más la puesta en marcha
+- **Startup que lleva un modelo ajustado a producción** → Together.ai para un trabajo gestionado y un endpoint dedicado, o Fireworks.ai si tu equipo puede llevar su propio bucle de entrenamiento y quiere servir en la misma plataforma. Consulta también [ejecutar LLM locales en producción](/es/local-llm
+- El fine-tuning en la nube sube tus datos de entrenamiento a quien ejecuta el trabajo. Por eso elegir entre local y nube es una decisión de gobierno de datos y no solo de coste. Esto no es asesoramiento jurídico.
+- **Unión Europea:** un conjunto de entrenamiento con registros de clientes o tickets de soporte puede contener datos personales según el RGPD. Un servicio alojado en EE. UU. exige entonces un contrato de encargado del tratamiento (artículo 28) y una base válida de transferencia (artículos 44 a 49). L
+- **Japón:** el artículo 30-4 de la ley de derechos de autor es relativamente permisivo con el aprendizaje automático, así que el límite suele ser la gobernanza. Una configuración versionada, como un YAML de Axolotl, ayuda a demostrar qué datos produjeron cada checkpoint.
+- **China:** la Ley de Seguridad de Datos (数据安全法) y las normas de la CAC sobre transferencias transfronterizas pueden restringir el envío de un corpus propio a una plataforma extranjera. Consúltalo con un abogado; entrenar en local un modelo de pesos abiertos evita la transferencia. Consulta [LLM loca
+- Si debes poder indicar adónde fueron tus datos de entrenamiento, ajusta en infraestructura que controles.
+- Presupuestar con una tabla de precios antigua
+- Together.ai cobra ahora el fine-tuning por modelo y Fireworks.ai ya no acepta nuevos trabajos gestionados de SFT o DPO. Los tramos copiados de comparativas antiguas dan un presupuesto erróneo; abre la página del proveedor antes de estimar.
+- ¿Es gratuito Unsloth y admite multi-GPU la versión gratuita?
+- La biblioteca núcleo de Unsloth es gratuita bajo Apache-2.0 (Studio UI: AGPL-3.0) y su README indica soporte multi-GPU sin barrera de pago. No hemos encontrado precios publicados de niveles de pago; considera no verificadas las cifras de otras fuentes.
+- En Together.ai el fine-tuning supervisado LoRA cuesta 0,34 $ por millón de tokens en Llama 3.1 8B, 1,05 $ en Qwen3.5 27B y 2,03 $ en Llama 3.3 70B, con un mínimo de 4,00 $ en estos modelos. El completo cuesta 0,38 $, 1,16 $ y 2,24 $. Fireworks.ai publica entrenamiento serverless desde 2,14 $ por mil
+- No según la documentación. El README de MLX-LM lo describe para Apple Silicon. El framework MLX tiene un backend CUDA para Linux, pero en Windows o Linux usa Unsloth o Axolotl. Unsloth también publica versiones para macOS, así que en Mac puedes elegir.
+- Rubrik anunció la adquisición de Predibase el 25 de junio de 2025. predibase.com responde ahora con una redirección HTTP 301 a la página Agent Cloud de Rubrik en lugar de un producto independiente. Confirma la disponibilidad con Rubrik antes de depender de ella.
+- No hemos encontrado ningún programa público de afiliados o referidos de ninguno de los dos. PromptQuorum no gana nada con los enlaces de esta página.
+- La biblioteca Unsloth es gratuita bajo Apache-2.0 y su README enumera soporte multi-GPU sin muro de pago en el repositorio.
+- ¿Cuál es la mejor plataforma para el fine-tuning de LLM?
+- Depende de quién deba llevar el bucle de entrenamiento. Para un trabajo gestionado con precio publicado por token, empieza por Together.ai. Para bucles propios o aprendizaje por refuerzo, mira la Training API de Fireworks.ai o Tinker. Si los datos no pueden salir de tus equipos, usa Unsloth o Axolot
+- ¿Qué modelos de código abierto son buenos para fine-tuning?
+- Empieza pequeño: Llama 3.1 8B o Qwen3.5 9B para clasificación, extracción y formatos fijos; después Qwen3.5 27B, Gemma 4 31B o Llama 3.3 70B si el pequeño no supera tus pruebas. Revisa cada licencia antes de entrenar.
+- ¿Qué alternativas hay a Unsloth?
+- Axolotl para entrenamiento multinodo, Hugging Face TRL si quieres escribir el script, LLaMA-Factory como kit para muchos modelos y MLX-LM en Apple Silicon. Los servicios gestionados como Together.ai evitan comprar hardware.
+- ¿Se puede seguir haciendo fine-tuning con OpenAI?
+- No para proyectos nuevos. OpenAI deja de aceptar nuevos trabajos de autoservicio el 15 de diciembre de 2026. Los modelos ya ajustados siguen sirviéndose hasta que se retiren sus modelos base.
+- **Usa Together.ai o Fireworks.ai si** prefieres no tener GPU — siguiente paso: calcula tu conjunto con la tarifa actual del modelo y método exactos y suma el coste de servirlo.
+- [Unsloth — GitHub](https://github.com/unslothai/unsloth) — Licencia, versiones y declaraciones del README sobre hardware y sistemas
+- [Axolotl — GitHub](https://github.com/axolotl-ai-cloud/axolotl) — Licencia, versiones, multinodo, paralelismo ND y métodos
+- [MLX-LM — GitHub](https://github.com/ml-explore/mlx-lm) — Licencia, versiones, LoRA y fine-tuning completo, entrenamiento distribuido
+- [Together AI — Pricing](https://www.together.ai/pricing) — Tarifas de fine-tuning por modelo, mínimos y precios de GPU
+- [Together AI — Docs](https://docs.together.ai/docs/fine-tuning/pricing) — Reglas de facturación y coste de servir
+- [Fireworks AI — Pricing](https://fireworks.ai/pricing) — Tarifas de la Training API, precios de GPU y nota sobre el servicio
+- [Fireworks AI — Docs](https://docs.fireworks.ai/fine-tuning/managed-finetuning-intro) — Aviso de que SFT y DPO gestionados no admiten trabajos nuevos
+- [OpenAI — Deprecations](https://developers.openai.com/api/docs/deprecations) — Fechas del fin del fine-tuning de autoservicio
+- [TechCrunch — Predibase](https://techcrunch.com/2025/06/25/rubrik-acquires-predibase-to-accelerate-adoption-of-ai-agents/) — Anuncio de la adquisición, 25 de junio de 2025
+- [Rubrik — Press release](https://www.rubrik.com/company/newsroom/press-releases/25/rubrik-to-acquire-predibase-to-accelerate-agentic-ai-adoption) — Anuncio del proveedor sobre la adquisición
+- Compara Unsloth, Axolotl y MLX-LM para fine-tuning local con los servicios en la nube de Together.ai y Fireworks.ai, con precios, licencias y capacidades de fuentes primarias.
+- Mejores frameworks y plataformas de fine-tuning de LLM
+- Fine-tuning gestionado con precio público por token — LoRA desde 0,34 $ por millón, mínimo de 4 $ en modelos pequeños
+- Training API con facturación por token o por hora de GPU; sin recargo por servir más allá del despliegue
+- Unsloth est gratuit, open source et multi-GPU, Axolotl ajoute l’entraînement multi-nœud et Together.ai facture le LoRA dès 0,34 $/M tokens.
+- Ingénieurs ML et développeurs qui affinent des LLM
+- coût fine-tuning Together.ai
+- **Unsloth est le meilleur framework de fine-tuning pour la plupart des developpeurs en 2026 : la bibliotheque Apache-2.0 est gratuite, elle couvre desormais les configurations multi-GPU ainsi que les backends NVIDIA, AMD, Intel, CPU et Vulkan sous Windows, Linux, WSL et macOS, et elle propose une ap
+- **Commencez par Unsloth si vous entraînez sur votre propre matériel, passez à Axolotl quand il vous faut plus d\'une machine, et utilisez Together.ai ou Fireworks.ai si vous préférez ne pas posséder de GPU du tout.** La vraie décision n\'est pas de savoir quelle bibliothèque à le plus d\'étoiles, ma
+- **Meilleur pour dépasser une machine :** Axolotl — multi-noeud via Torchrun et Ray, parallélisme ND, la plus large palette de méthodes
+- **Le plus léger sur Apple Silicon :** MLX-LM — licence MIT, construit sur MLX d\'Apple, entraînement distribué via mx.distributed
+- **Tâche cloud à prix public par token :** Together.ai — LoRA dès 0,34 $/M tokens, minimum de 4 $ sur les petits modèles
+- **Cloud pour votre propre boucle d’entraînement :** Training API de Fireworks.ai — aucun supplément de service au-delà du déploiement
+- **Renoncez au fine-tuning** si le vrai problème est que le modèle ne connait pas vos documents : c\'est un problème de recherche documentaire
+- Axolotl : le choix pour passer à l\'échelle
+- Plateformes cloud et tarifs réels
+- Quels modèles à poids ouverts peut-on affiner ?
+- Alternatives à Unsloth et autres plateformes
+- Ce que coûte vraiment un fine-tuning 7B
+- **Unsloth** — ${st_fr('unsloth')} étoiles GitHub, cœur sous Apache-2.0 (Studio UI : AGPL-3.0). Son README annonce le multi-GPU, les GPU NVIDIA, AMD et Intel, les CPU et le backend Vulkan sous Windows, Linux, WSL et macOS, avec des versions de bureau.
+- **Axolotl** — 12,8k étoiles, Apache-2.0. Il documente l’entraînement multi-nœud (Torchrun, Ray), le parallélisme ND et une longue liste de méthodes sur GPU NVIDIA ou AMD.
+- **MLX-LM** — ${st_fr('mlx-lm')} étoiles, MIT, issu de l’organisation \`ml-explore\` d’Apple. LoRA et fine-tuning complet sur Apple Silicon, aussi en distribué avec \`mx.distributed\`.
+- **Together.ai** — tarifs par modèle : le fine-tuning supervisé LoRA coûte 0,34 $ par million de tokens sur Llama 3.1 8B et 2,03 $ sur Llama 3.3 70B ; le fine-tuning complet 0,38 $ et 2,24 $. Un minimum de 4,00 $ s’applique à ces tâches.
+- **Fireworks.ai** — selon sa documentation, ses tâches gérées SFT et DPO n’acceptent plus de nouvelles demandes. L’entraînement passe désormais par sa Training API : au token sur des entraîneurs serverless partagés, ou dès 8,00 $ par heure de GPU dédié.
+- **OpenAI** n’acceptera plus de nouvelles tâches de fine-tuning en libre-service à partir du 15 décembre 2026 : ce n’est pas une option pour un nouveau projet.
+- **Predibase** n’est plus un produit autonome : Rubrik a annoncé son rachat le 25 juin 2025 et predibase.com redirige vers la page Agent Cloud de Rubrik.
+- Nous n’avons trouvé aucun programme public d’affiliation ou de parrainage chez Together.ai ou Fireworks.ai. Aucun lien de cette page n’est rémunéré.
+- **La ligne de partage qui compte est de savoir si vous exécutez l\'entraînement ou si vous payez quelqu\'un pour le faire.** Parcourez cette liste et arretez-vous à la première ligne qui vous décrit.
+- **Vous possédez un GPU capable et voulez le chemin le plus court vers un fine-tuning fonctionnel** → Unsloth. Gratuit, Apache-2.0 (cœur ; Studio UI : AGPL-3.0), et désormais compatible multi-GPU et matériel non NVIDIA : l\'ancienne raison de le quitter à largement disparu.
+- **Votre entraînement ne tient plus sur une machine** → Axolotl. Le multi-noeud via Torchrun et Ray plus le parallélisme ND constitue la vraie ligne de partage avec Unsloth en 2026.
+- **Vous travaillez sur un Mac à puce M** → MLX-LM si vous voulez la voie la plus légère et native MLX, mais Unsloth tourne aussi sous macOS désormais : c\'est donc une préférence et non plus la seule option.
+- **Vous avez besoin de DPO, ORPO, KTO, GRPO ou de modélisation de récompense** → Axolotl. Sa palette de méthodes documentée est de loin la plus large des trois.
+- **Vous n’avez pas de GPU et ne voulez pas en louer** → Together.ai pour une tâche gérée à prix publié par token, ou la Training API de Fireworks.ai si vous écrivez vous-même la boucle d’entraînement.
+- Dès 0,34 $/M tokens LoRA SFT (Llama 3.1 8B) ; minimum 4 $
+- Training API au token ou dès 8,00 $ par heure de GPU
+- **Affinez en local si vous disposez déjà d\'un GPU capable et comptez itérer ; utilisez une API cloud si vous n\'avez pas de matériel, ou si vous affinez assez rarement pour que la facturation à la tâche revienne moins cher que votre propre temps d\'installation.** Cette question précède celle du fr
+- Affinez en local quand vous possédez un GPU capable et itérez souvent, et utilisez une API de fine-tuning cloud quand vous n\'avez pas de matériel ou affinez assez rarement pour que le tarif à la tâche coûte moins que votre propre temps d\'installation.
+- Posséder le matériel rend chaque exécution quasi gratuite mais vous coûte l\'installation. Louer le service coûte quelques dollars par exécution mais vous démarrez en quelques minutes. Le moins cher dépend uniquement de votre fréquence d\'entraînement.
+- **Entraînez en local si** vous avez une carte de classe RTX 3090/4090 ou supérieure, itérez chaque semaine sur le même jeu de données, ou si les données d\'entraînement ne peuvent quitter votre machine pour des raisons de confidentialité ou de propriété intellectuelle.
+- **Utilisez une API cloud si** vous n\'avez pas de GPU, avez besoin d\'un modèle plus grand que ce que votre matériel peut contenir même en 4 bits, ou voulez un service géré fourni avec l\'entraînement.
+- **Les deux conviennent si** vous affinez mensuellement un modèle 7B : à ce rythme, l\'écart de coût est assez faible pour que le confort tranche.
+- Tranchez cela d\'abord. Choisir un framework avant d\'avoir arbitre entre local et cloud, c\'est ainsi que des équipes finissent par apprendre un système de configuration dont elles n\'avaient nul besoin.
+- **Unsloth, Axolotl et MLX-LM sont trois choix solides pour le fine-tuning local, et les frontières entre eux ont bougé.** Unsloth couvre désormais bien plus qu’un seul GPU CUDA, l’atout d’Axolotl est la profondeur en entraînement distribué, et MLX-LM est une option légère sur Apple Silicon. Les troi
+- Cœur : Apache-2.0 / Studio UI : AGPL-3.0
+- La voie la plus rapide sur vos machines
+- Dépasser une seule machine
+- Travail MLX léger sur Mac
+- Non documenté dans le README
+- Apple Silicon (documenté)
+- Difficulté d’installation
+- Faible — installateur et app de bureau
+- Moyenne — configuration YAML
+- D’anciens comparatifs présentent le multi-GPU comme une option payante d’Unsloth ou Axolotl comme réservé à NVIDIA. Les README actuels contredisent les deux ; vérifiez la date de ce que vous lisez.
+- **C\'est par Unsloth que la plupart devraient commencer, et les raisons se sont multipliees plutôt que réduites.** Il est de loin le plus étoile des trois, son cœur est sous Apache-2.0 (la Studio UI optionnelle est sous AGPL-3.0), et sa couverture matérielle et système est aujourd\'hui la plus large
+- Unsloth réécrit les noyaux d’attention et de gradient pour réduire la VRAM et accélérer l’entraînement LoRA et QLoRA ; le projet annonce un entraînement 2 fois plus rapide avec 70 % de VRAM en moins, un chiffre de l’éditeur que PromptQuorum n’a pas testé. Son README annonce le multi-GPU sur GPU NVID
+- La plus large couverture matérielle ici : NVIDIA, AMD, Intel, CPU et Vulkan
+- Le moindre effort d\'installation des trois — un installeur plutôt qu\'un arbre de configuration
+- L\'entraînement multi-noeud n\'est pas documente dans le README ; Axolotl est plus clair ici
+- Nous n’avons trouvé aucun prix publié pour une offre payante d’Unsloth ; les montants cités ailleurs sont non vérifiés
+- Le périmètre grandissant représente plus de surface qu\'il n\'en faut à une équipe voulant seulement une bibliothèque d\'entraînement
+- Gratuit ; cœur Apache-2.0, Studio UI AGPL-3.0
+- Unsloth — dépôt open source
+- Utilisez Unsloth si vous entraînez sur du matériel que vous maîtrisez et voulez le chemin le plus court vers une exécution fonctionnelle. La raison de regarder ailleurs est l\'échelle entre machines, pas la capacité sur une seule.
+- Axolotl : le choix pour passer à l\'échelle
+- **Axolotl mérite sa place par l\'entraînement distribué et l\'ampleur des méthodes, non par le multi-GPU seul.** Maintenant qu\'Unsloth couvre plusieurs GPU dans un même boîtier, la ligne de partage honnête se situe la ou un boîtier ne suffit plus.
+- Axolotl — meilleur pour dépasser une machine
+- Multi-noeud via Torchrun et Ray, parallélisme ND, et la plus large palette de méthodes
+- Axolotl se pilote par fichiers de configuration, ce qui est exactement ce qu\'on veut dès lors qu\'un entraînement doit être reproductible sur un cluster plutôt que reconstitué depuis un carnet. Son README documente le multi-GPU via FSDP1, FSDP2 et DeepSpeed, le multi-noeud via Torchrun et Ray, et u
+- Entraînement multi-noeud documente via Torchrun et Ray
+- Parallélisme ND combinant contexte, tenseurs et données fragmentées
+- La plus large palette de méthodes : DPO, IPO, KTO, ORPO, GRPO, GDPO et modélisation de récompense
+- Les exécutions pilotées par configuration sont reproductibles et relisables, ce qui compte en équipe
+- Courbe d\'apprentissage plus raide — prévoyez un vrai temps de lecture avant la première réussite
+- Ses prérequis citent des GPU NVIDIA ou AMD : ce n’est pas le choix pour Apple Silicon ni les GPU Intel
+- Plus de machinerie qu\'il n\'en faut à une personne seule affinant un unique modèle 7B
+- Axolotl — dépôt open source
+- Utilisez Axolotl quand les exécutions doivent s\'étendre sur plusieurs machines ou quand il vous faut une méthode d\'alignement qu\'Unsloth ne couvre pas. N\'adoptez pas son système de configuration pour un LoRA mono-GPU que vous pourriez terminer ce soir avec Unsloth.
+- **MLX-LM est la manière la plus légère d\'affiner sur un Mac à puce M, construite directement sur le framework de tableaux MLX d\'Apple plutôt qu\'adaptée à lui.** Une précision s\'impose : l\'organisation `ml-explore` qui le maintient se décrit comme « by Apple », il s\'agit donc du travail d\'appr
+- MLX-LM — meilleure option légère sur Apple Silicon
+- Licence MIT, integration au Hugging Face Hub, entraînement distribué via mx.distributed
+- MLX-LM est un paquet Python pour générer du texte et affiner des modèles de langage sur Apple Silicon avec MLX. Il s’intègre à Hugging Face Hub, permet de quantifier et de publier des modèles et gère le fine-tuning de bas rang comme complet, y compris sur des modèles quantifiés. L’inférence et l’aff
+- Construit nativement sur MLX et la mémoire unifiee d\'Apple Silicon plutôt que porte
+- Inférence et affinage distribués via mx.distributed
+- Integration au Hugging Face Hub pour récupérer comme pour publier des modèles
+- Documenté pour Apple Silicon : sous Windows ou Linux, prenez Unsloth ou Axolotl
+- La plus petite communauté des trois avec ${st_fr('mlx-lm')} étoiles, donc moins d’exemples aboutis
+- Plus la seule option Mac depuis qu\'Unsloth publié des versions macOS
+- MLX-LM — dépôt open source
+- Utilisez MLX-LM sur Mac quand vous voulez la voie la plus directe vers MLX. Comparez-le à la version macOS d\'Unsloth plutôt que de supposer qu\'il est votre seul choix.
+- Plateformes cloud et tarifs réels
+- **Together.ai publie un prix par token pour chaque modèle ; Fireworks.ai vend désormais l’entraînement via une Training API.** Les tarifs viennent des pages de prix publiques, relevés le 13 décembre 2026. L’entraînement et le service sont facturés séparément.
+- **Le réglage par préférences (DPO)** coûte chez Together.ai environ 2,5 fois le tarif SFT : 0,84 $ par million de tokens en LoRA sur Llama 3.1 8B.
+- **Le service chez Together.ai** est facturé à la minute selon le matériel du point de terminaison dédié, en plus de l’entraînement, jusqu’à son arrêt ou sa suppression.
+- **La Serverless Training API de Fireworks** facture les tokens de prefill, d’échantillonnage et d’entraînement. Parmi les tarifs d’entraînement : 2,14 $ par million pour Qwen 3.6 35B A3B, 4,103 $ pour Qwen 3.8 27B et 4,98 $ pour DeepSeek V4.1 Flash.
+- **Fireworks Dedicated Training** démarre à 8,00 $ par heure de GPU (H100 ou H200) et couvre l’entraînement de tous les paramètres et les contextes plus longs.
+- **Service chez Fireworks :** sa page de prix indique que servir un modèle entraîné ne coûte rien de plus que le déploiement, facturé à la seconde de GPU, et la tâche d’entraînement.
+- Les anciens comparatifs à paliers, du type « 0,48 $ jusqu’à 16B » chez Together.ai ou « 0,50 $ jusqu’à 16B » chez Fireworks.ai, ne correspondent plus à aucune des deux pages de prix. Budgétez d’après la page du fournisseur.
+- Choisissez Together.ai pour une tâche gérée au prix calculable d’avance. Choisissez Fireworks.ai si vous voulez maîtriser la boucle d’entraînement ou l’apprentissage par renforcement, puis servir sur la même plateforme.
+- **Predibase n’est plus une plateforme de fine-tuning en libre-service autonome, et tout guide qui vous y envoie encore vous inscrire est périmé.** Rubrik a annoncé le rachat le 25 juin 2025, relayé par TechCrunch et confirmé par la salle de presse de Rubrik.\n\npredibase.com répond par une redirecti
+- C\'est un rappel utile pour tout comparatif de plateformes cloud : un produit qui constituait une recommandation solide il y a dix-huit mois peut aujourd\'hui être un lien mort. Revérifiez le statut du fournisseur a chaque mise à jour plutôt que de reconduire une recommandation de mémoire.
+- Nous ne recommandons pas Predibase, et ne le ferions pas davantage si un partenariat était propose, car nous ne pouvons pas vérifier le produit sur lequel un lecteur atterrirait.
+- Quels modèles à poids ouverts peut-on affiner ?
+- **Prenez le plus petit modèle à poids ouverts qui réussit votre propre jeu de tests, puis vérifiez sa licence avant d’entraîner.** Les gros modèles coûtent plus cher par token et demandent plus de mémoire à l’usage. Tous ceux ci-dessous figurent dans la grille de fine-tuning de Together.ai ; PromptQ
+- **Llama 3.1 8B ou Qwen3.5 9B** — points de départ économiques à 0,34 $ par million de tokens. Qwen3.5 9B est sous Apache-2.0 ; Llama sous la licence communautaire de Meta.
+- **Qwen3.5 27B ou Gemma 4 31B** — taille moyenne à 1,05 $ par million de tokens, tous deux sous Apache-2.0.
+- **gpt-oss-20B** — modèle à poids ouverts d’OpenAI sous Apache-2.0, à 0,40 $ par million de tokens.
+- **Llama 3.3 70B** — pour les tâches où les petits modèles échouent, à 2,03 $ par million de tokens sous licence communautaire Llama 3.3.
+- Alternatives à Unsloth et autres plateformes
+- **Les alternatives gratuites les plus proches d’Unsloth sont Axolotl, Hugging Face TRL et LLaMA-Factory ; les services gérés sont proposés par les fournisseurs cloud.** PromptQuorum n’a pas testé les services de cette liste.
+- **[Hugging Face TRL](https://github.com/huggingface/trl)** — bibliothèque Apache-2.0 avec entraîneurs SFT, DPO et GRPO ; vous écrivez le script et fournissez le GPU.
+- **[LLaMA-Factory](https://github.com/hiyouga/LlamaFactory)** — boîte à outils Apache-2.0 pour affiner de nombreux modèles à poids ouverts et vision-langage.
+- **[Tinker](https://thinkingmachines.ai/tinker/)** de Thinking Machines Lab — API d’entraînement facturée au token ; vous gérez la boucle, eux les GPU.
+- **[Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/custom-models.html), [Google Cloud](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning) et [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/fine-tuning-overview)** — pers
+- **OpenAI** — [met fin aux nouvelles tâches en libre-service](https://developers.openai.com/api/docs/deprecations) le 15 décembre 2026. Les modèles déjà affinés restent actifs jusqu’à l’arrêt de leurs modèles de base.
+- Ce que coûte vraiment un fine-tuning 7B
+- **Une petite tâche de réglage par instructions coûte quelques dollars dans le cloud et guère plus que l’électricité sur votre propre GPU : c’est souvent le temps d’installation qui tranche.** Prenez 10 000 exemples de 300 tokens en moyenne : 3M tokens d’entraînement, environ 9M traités sur trois épo
+- Together.ai, LoRA, Llama 3.1 8B
+- 3,06 $ : le minimum de 4,00 $ s’applique
+- Together.ai, SFT complet, Llama 3.1 8B
+- 3,42 $ : le minimum de 4,00 $ s’applique
+- Together.ai, LoRA, Llama 3.3 70B
+- Fireworks.ai, Qwen 3.6 35B A3B
+- 19,26 $, plus prefill et échantillonnage
+- Selon la durée, plus l’installation
+- Les montants cloud ici sont si faibles que, pour une expérience unique, le facteur décisif n\'est presque jamais l\'argent. Il s\'agit de savoir si vous préférez consacrer une soirée à l\'installation ou cinq dollars. Comptez honnêtement votre temps et la réponse devient généralement évidente.
+- Sur du matériel déjà possède, le local l\'emporte à chaque exécution après la première. Pour des exécutions occasionnelles sur matériel loue, comparez location plus installation au tarif fixe au token pour la taille réelle de votre jeu de données.
+- **Votre fréquence d\'entraînement et le fait de posséder ou non du matériel tranchent la question, pas le nombre d\'étoiles.** Quatre profils couvrent la plupart des lecteurs.
+- **Amateur menant une seule expérience** → Together.ai pour éviter entièrement l\'infrastructure, ou Unsloth sur un GPU loue. N\'achetez pas de matériel pour une expérience unique.
+- **Ingénieur ML itérant chaque semaine** → Unsloth sur matériel possède. La facturation au token s\'accumule vite à haute fréquence, et Unsloth couvre désormais le multi-GPU sans offre payante.
+- **Équipe entraînant sur plusieurs machines** → Axolotl, pour le multi-noeud et le parallélisme ND, et parce que les exécutions pilotées par configuration sont reproductibles et relisables comme les carnets ne le sont pas.
+- **Start-up qui met un modèle affiné en production** → Together.ai pour une tâche gérée et un point de terminaison dédié, ou Fireworks.ai si votre équipe peut gérer sa propre boucle et veut servir sur la même plateforme. Voir aussi [exploiter des LLM locaux en production](/fr/local-llms/scaling-local
+- Fine-tuning dans l’UE, au Japon et en Chine
+- Le fine-tuning cloud envoie vos données d’entraînement à celui qui exécute la tâche. Le choix entre local et cloud est donc aussi une décision de gouvernance des données, pas seulement de coût. Ceci n’est pas un avis juridique.
+- **Union européenne :** un jeu d’entraînement tiré de dossiers clients ou de tickets peut contenir des données personnelles au sens du RGPD. Un service hébergé aux États-Unis exige alors un contrat de sous-traitance (article 28) et une base de transfert valable (articles 44 à 49). Ce qui entre dans l
+- **Japon :** l’article 30-4 de la loi sur le droit d’auteur est assez permissif pour l’apprentissage automatique ; la limite vient souvent de la gouvernance. Une configuration versionnée, comme un YAML Axolotl, aide à montrer quel jeu a produit quel checkpoint.
+- **Chine :** la loi sur la sécurité des données (数据安全法) et les règles de la CAC sur les transferts transfrontaliers peuvent restreindre l’envoi d’un corpus propriétaire à une plateforme étrangère. Consultez un juriste ; affiner localement un modèle à poids ouverts évite le transfert. Voir [les LLM lo
+- Si vous devez pouvoir indiquer où sont allées vos données d’entraînement, affinez sur une infrastructure que vous contrôlez.
+- Erreurs courantes au moment de choisir sa chaîne de fine-tuning
+- Cette idée a beaucoup circule et se trouve contredite par le README actuel du projet, qui mentionne la prise en charge du multi-GPU aux cotes des backends AMD, Intel, CPU et Vulkan sans aucun mur payant dans le dépôt open source. Des équipes ont adopté un framework plus lourd uniquement pour obtenir
+- Budgéter avec une ancienne grille tarifaire
+- Together.ai facture désormais le fine-tuning par modèle et Fireworks.ai n’accepte plus de nouvelles tâches gérées SFT ou DPO. Des paliers recopiés d’anciens comparatifs faussent le budget ; ouvrez la page du fournisseur avant d’estimer.
+- Rubrik l\'a acquis en juin 2025 et predibase.com redirige désormais en 301. Tout guide décrivant encore une inscription en libre-service chez Predibase n\'a pas été revérifié depuis l\'acquisition.
+- L\'organisation `ml-explore` décrit son travail comme « by Apple ». L\'écarter comme un portage communautaire conduit à le rejeter pour un risque de maintenance qui n\'existe pas.
+- Affiner alors que la recherche documentaire était la réponse
+- Le fine-tuning enseigne un format, un ton et des compétences étroites. C\'est un moyen médiocre et coûteux d\'injecter des faits changeants, puisque les mettre à jour suppose de réentraîner. Les faits appartiennent à une chaîne de recherche documentaire — voir [RAG local sur vos documents](/fr/local
+- **Si votre grief est que le modèle ne connaît pas les documents de votre entreprise, le fine-tuning est le mauvais outil et il vous en coûtera un cycle d\'entraînement pour le découvrir.** C\'est un problème de recherche documentaire. Une chaîne RAG bien construite répond à partir de documents que v
+- Un test pratique : si vous pouvez écrire la bonne réponse et la coller dans l\'invite, vous avez un problème de recherche documentaire ou d\'invite. Si vous ne pouvez décrire que la forme d\'une bonne réponse et non son contenu, alors c\'est bien un problème de fine-tuning.
+- Unsloth pour la plupart de ceux qui entraînent sur leur propre matériel, car la bibliothèque Apache-2.0 est gratuite et couvre désormais les configurations multi-GPU sur NVIDIA, AMD, Intel, CPU et Vulkan sous Windows, Linux, WSL et macOS. Axolotl devient préférable dès que l\'entraînement s\'étend s
+- Unsloth est-il gratuit, et la version gratuite gère-t-elle le multi-GPU ?
+- La bibliothèque centrale d’Unsloth est gratuite sous Apache-2.0 (Studio UI : AGPL-3.0) et son README annonce le multi-GPU sans barrière payante. Nous n’avons trouvé aucun prix publié pour une offre payante ; les montants cités ailleurs sont non vérifiés.
+- Combien coûte le fine-tuning cloud par million de tokens ?
+- Chez Together.ai, le fine-tuning supervisé LoRA coûte 0,34 $ par million de tokens sur Llama 3.1 8B, 1,05 $ sur Qwen3.5 27B et 2,03 $ sur Llama 3.3 70B, avec un minimum de 4,00 $ pour ces modèles. Le complet coûte 0,38 $, 1,16 $ et 2,24 $. Fireworks.ai affiche l’entraînement serverless dès 2,14 $ pa
+- Pas selon la documentation. Le README de MLX-LM le décrit pour Apple Silicon. Le framework MLX a un backend CUDA sous Linux, mais sous Windows ou Linux utilisez Unsloth ou Axolotl. Unsloth propose aussi des versions macOS : sur Mac, vous avez le choix.
+- Rubrik a annoncé le rachat de Predibase le 25 juin 2025. predibase.com renvoie désormais une redirection HTTP 301 vers la page Agent Cloud de Rubrik au lieu d’un produit autonome. Confirmez la disponibilité auprès de Rubrik avant de vous y fier.
+- Nous n’avons trouvé aucun programme public d’affiliation ou de parrainage pour l’un ou l’autre. PromptQuorum ne gagne rien sur les liens de cette page.
+- Cela dépend de votre fréquence d\'entraînement. Pour une exécution unique sur un petit jeu de données, les frais cloud se comptent en quelques dollars, généralement moins que la valeur d\'une soirée passée à configurer l\'environnement. Pour une itération fréquente sur du matériel déjà possède, le l
+- Ai-je besoin du multi-GPU pour affiner un modèle 7B ?
+- En général non. Une seule carte de classe 24 Go géré confortablement un modèle 7B avec QLoRA. Le multi-GPU compte davantage pour des modèles plus grands ou un fine-tuning complet sans LoRA. Consultez le [guide des besoins matériels](/fr/prompt-bites/fine-tuning-7b-model-locally-hardware) pour le dim
+- Quelle est la meilleure plateforme de fine-tuning LLM ?
+- Tout dépend de qui doit piloter la boucle d’entraînement. Pour une tâche gérée à prix publié par token, commencez par Together.ai. Pour vos propres boucles ou le renforcement, regardez la Training API de Fireworks.ai ou Tinker. Si les données ne doivent pas quitter vos machines, utilisez Unsloth ou 
+- Quels modèles open source se prêtent bien au fine-tuning ?
+- Commencez petit : Llama 3.1 8B ou Qwen3.5 9B pour la classification, l’extraction et les formats fixes, puis Qwen3.5 27B, Gemma 4 31B ou Llama 3.3 70B si le petit échoue à vos tests. Vérifiez chaque licence avant d’entraîner.
+- Quelles sont les alternatives à Unsloth ?
+- Axolotl pour le multi-nœud, Hugging Face TRL pour écrire votre script, LLaMA-Factory comme boîte à outils multi-modèles et MLX-LM sur Apple Silicon. Les services gérés comme Together.ai évitent l’achat de matériel.
+- Peut-on encore affiner des modèles chez OpenAI ?
+- Pas pour un nouveau projet. OpenAI n’acceptera plus de nouvelles tâches en libre-service à partir du 15 décembre 2026. Les modèles déjà affinés restent servis jusqu’à l’arrêt de leurs modèles de base.
+- **Utilisez Unsloth si** vous entraînez sur du matériel que vous possédez et voulez le chemin le plus court vers une exécution fonctionnelle — étape suivante : installez-le et menez un fine-tuning QLoRA avant d\'évaluer plus lourd.
+- **Utilisez Axolotl si** votre entraînement doit s\'étendre sur plusieurs machines ou s\'il vous faut DPO, ORPO, KTO, GRPO ou la modélisation de récompense — étape suivante : lisez la documentation multi-noeud avant de vous engager, car le système de configuration est le vrai coût d\'entree.
+- **Utilisez MLX-LM si** vous travaillez sur Apple Silicon et voulez la voie la plus directe vers MLX — étape suivante : comparez-le à la version macOS d\'Unsloth plutôt que de le tenir pour votre seule option.
+- **Utilisez Together.ai ou Fireworks.ai si** vous préférez ne pas posséder de GPU — étape suivante : chiffrez votre jeu avec le tarif actuel du modèle et de la méthode exacts, puis ajoutez le coût du service.
+- **Renoncez au fine-tuning si** le modèle ignore simplement vos documents — étape suivante : construisez plutôt une chaîne de recherche documentaire, corrigeable sans réentraînement.
+- Tous les liens produit de cette page menent au site ou au dépôt du fournisseur. Nous n\'avons trouve de programme d\'affiliation pour aucun de ces cinq produits, et PromptQuorum ne gagne rien sur ces liens.
+- [Unsloth — GitHub](https://github.com/unslothai/unsloth) — Licence, versions et indications du README sur le matériel et les systèmes
+- [Axolotl — GitHub](https://github.com/axolotl-ai-cloud/axolotl) — Licence, versions, multi-nœud, parallélisme ND et méthodes
+- [MLX-LM — GitHub](https://github.com/ml-explore/mlx-lm) — Licence, versions, LoRA et fine-tuning complet, entraînement distribué
+- [Together AI — Pricing](https://www.together.ai/pricing) — Tarifs de fine-tuning par modèle, minimums et prix des GPU
+- [Together AI — Docs](https://docs.together.ai/docs/fine-tuning/pricing) — Règles de facturation et coût du service
+- [Fireworks AI — Pricing](https://fireworks.ai/pricing) — Tarifs de la Training API, prix des GPU et mention sur le service
+- [Fireworks AI — Docs](https://docs.fireworks.ai/fine-tuning/managed-finetuning-intro) — Avis : SFT et DPO gérés n’acceptent plus de nouvelles tâches
+- [OpenAI — Deprecations](https://developers.openai.com/api/docs/deprecations) — Dates de fin du fine-tuning en libre-service
+- [TechCrunch — Predibase](https://techcrunch.com/2025/06/25/rubrik-acquires-predibase-to-accelerate-adoption-of-ai-agents/) — Annonce du rachat, 25 juin 2025
+- [Rubrik — Press release](https://www.rubrik.com/company/newsroom/press-releases/25/rubrik-to-acquire-predibase-to-accelerate-agentic-ai-adoption) — Annonce du fournisseur sur le rachat
+- [Besoins matériels pour affiner un modèle 7B](/fr/prompt-bites/fine-tuning-7b-model-locally-hardware) — le dimensionnement VRAM et GPU que cette page laisse volontairement de cote
+- [LoRA face au fine-tuning complet](/fr/prompt-bites/lora-vs-full-fine-tuning) — quelle méthode vous devriez chiffrer en premier lieu
+- [Meilleur GPU cloud pour le fine-tuning à moins de 1 $ l\'heure](/fr/prompt-bites/best-cloud-gpu-for-fine-tuning-under-1-per-hour) — la voie locative entre local et géré
+- [Affiner des LLM locaux avec LoRA](/fr/local-llms/fine-tuning-local-llms-lora) — le parcours complet sur votre propre matériel
+- Compare Unsloth, Axolotl et MLX-LM pour le fine-tuning local avec les services cloud Together.ai et Fireworks.ai : prix, licences et fonctions issus de sources primaires.
+- Meilleurs frameworks et plateformes de fine-tuning LLM
+- Meilleur pour dépasser une machine — multi-noeud via Torchrun et Ray, parallélisme ND, la plus large palette de méthodes
+- Meilleure option légère sur Apple Silicon — licence MIT, construit sur MLX d\'Apple, entraînement distribué via mx.distributed
+- Fine-tuning géré à prix public par token — LoRA dès 0,34 $ par million, minimum de 4 $ sur les petits modèles
+- Training API facturée au token ou à l’heure de GPU ; aucun supplément de service au-delà du déploiement
+- O Unsloth é gratuito, aberto e tem multi-GPU, o Axolotl acrescenta treino multinó e a Together.ai cobra LoRA desde US$ 0,34/M tokens.
+- preços fine-tuning na nuvem
+- **O Unsloth é o melhor framework de fine-tuning para a maioria dos desenvolvedores em 2026: a biblioteca Apache-2.0 é gratuita, já cobre configurações multi-GPU e os backends NVIDIA, AMD, Intel, CPU e Vulkan em Windows, Linux, WSL e macOS, e traz um aplicativo de desktop. O Axolotl é a melhor escolh
+- Qual framework de fine-tuning de LLM é o melhor em 2026?
+- **Comece com o Unsloth se treinar no próprio hardware, migre para o Axolotl quando precisar de mais de uma máquina e use Together.ai ou Fireworks.ai se preferir não ter GPU alguma.** A decisão real não é qual biblioteca tem mais estrelas, e sim se você quer executar o treino. Com uma GPU capaz, trei
+- **Melhor para escalar além de uma máquina:** Axolotl — multinó via Torchrun e Ray, paralelismo ND, a mais ampla gama de métodos
+- **Mais enxuto em Apple Silicon:** MLX-LM — licença MIT, construido sobre o MLX da Apple, treino distribuido via mx.distributed
+- **Job na nuvem com preço público por token:** Together.ai — LoRA desde US$ 0,34/M tokens, mínimo de US$ 4 em modelos pequenos
+- **Nuvem para o seu próprio loop de treino:** Training API da Fireworks.ai — sem taxa extra para servir além da implantação
+- **Dispense o fine-tuning** se o problema real é que o modelo não conhece seus documentos: isso é um problema de recuperação
+- Os três frameworks locais comparados
+- Unsloth: a escolha local padrão
+- Plataformas na nuvem e preços reais
+- Quais modelos de pesos abertos dá para ajustar?
+- Alternativas ao Unsloth e outras plataformas
+- Contexto regional: UE, Japão, China
+- **Unsloth** — ${st_pt('unsloth')} estrelas no GitHub, núcleo sob Apache-2.0 (Studio UI: AGPL-3.0). O README declara suporte a multi-GPU, GPUs NVIDIA, AMD e Intel, CPUs e backend Vulkan em Windows, Linux, WSL e macOS, com versões de desktop.
+- **Axolotl** — 12,8k estrelas, Apache-2.0. Documenta treino multinó (Torchrun, Ray), paralelismo ND e uma longa lista de métodos em GPUs NVIDIA ou AMD.
+- **MLX-LM** — ${st_pt('mlx-lm')} estrelas, MIT, da organização \`ml-explore\` da Apple. LoRA e fine-tuning completo em Apple Silicon, também distribuído com \`mx.distributed\`.
+- **Together.ai** — preço por modelo: o fine-tuning supervisionado LoRA custa US$ 0,34 por milhão de tokens no Llama 3.1 8B e US$ 2,03 no Llama 3.3 70B; o completo, US$ 0,38 e US$ 2,24. Há mínimo de US$ 4,00 nesses jobs.
+- **Fireworks.ai** — segundo sua documentação, os jobs gerenciados de SFT e DPO não aceitam mais novos envios. O treino agora passa pela Training API: por token em treinadores serverless compartilhados ou a partir de US$ 8,00 por hora de GPU dedicada.
+- **OpenAI** deixa de aceitar novos jobs de fine-tuning self-service em 15 de dezembro de 2026, então não serve para um projeto novo.
+- **Predibase** não é mais um produto independente: a Rubrik anunciou a aquisição em 25 de junho de 2025 e predibase.com redireciona para a página Agent Cloud da Rubrik.
+- Não encontramos programa público de afiliados ou indicação da Together.ai nem da Fireworks.ai. Nenhum link desta página é pago.
+- **A divisão que importa é se você executa o treino ou paga alguem para executa-lo.** Leia a lista e pare na primeira linha que descreva você.
+- **Você tem uma GPU capaz e quer o caminho mais curto até um ajuste funcional** → Unsloth. Gratuito, Apache-2.0 (núcleo; Studio UI: AGPL-3.0) e agora com multi-GPU e hardware não NVIDIA, de modo que o antigo motivo para abandoná-lo praticamente desapareceu.
+- **Seu treino não cabe mais em uma máquina** → Axolotl. O multinó via Torchrun e Ray somado ao paralelismo ND é a verdadeira linha divisória em relação ao Unsloth em 2026.
+- **Você está em um Mac com chip da serie M** → MLX-LM se quiser a via mais enxuta é nativa de MLX, embora o Unsloth já rode em macOS também, o que torna isso uma preferência e não mais a única opção.
+- **Você precisa de DPO, ORPO, KTO, GRPO ou modelagem de recompensa** → Axolotl. Sua gama documentada de métodos é de longe a mais ampla dos três.
+- **Você não tem GPU e não quer alugar** → Together.ai para um job gerenciado com preço publicado por token, ou a Training API da Fireworks.ai se você mesmo for escrever o loop de treino.
+- Desde US$ 0,34/M tokens LoRA SFT (Llama 3.1 8B); mínimo US$ 4
+- Together.ai — ver preços de fine-tuning
+- Training API por token ou desde US$ 8,00 por hora de GPU
+- Fireworks.ai — ver preços de fine-tuning
+- **Ajuste localmente se já tem uma GPU capaz e pretende iterar; use uma API na nuvem se não tem hardware ou se ajusta tão raramente que a cobrança por job sai mais barata que o seu próprio tempo de configuração.** Essa pergunta vem antes de "qual framework", porque decide qual metade desta página se 
+- Ajuste localmente quando tiver uma GPU capaz e iterar com frequencia, e use uma API de fine-tuning na nuvem quando não tiver hardware ou treinar tão pouco que a tarifa por job custe menos que o seu próprio tempo de configuração.
+- Ter o hardware torna cada execução quase gratuita, mas custa a configuração. Alugar o serviço custa alguns dólares por execução, mas você comeca em minutos. Qual sai mais barato depende só da frequencia com que você treina.
+- **Treine localmente se** tiver uma placa da classe RTX 3090/4090 ou superior, iterar semanalmente sobre o mesmo conjunto de dados, ou se os dados de treino não puderem sair da sua máquina por privacidade ou propriedade intelectual.
+- **Use uma API na nuvem se** não tiver GPU, precisar de um modelo maior do que seu hardware comporta mesmo em 4 bits, ou quiser serving gerenciado junto com o treino.
+- **Qualquer uma serve se** você ajusta mensalmente um modelo 7B: nessa cadencia a diferença de custo é pequena o bastante para a conveniência decidir.
+- Resolva isso primeiro. Escolher framework antes de decidir entre local e nuvem e como times acabam aprendendo um sistema de configuração de que nunca precisaram.
+- Os três frameworks locais comparados
+- **Unsloth, Axolotl e MLX-LM são três boas opções de fine-tuning local, e as fronteiras entre eles mudaram.** O Unsloth hoje cobre muito mais que uma única GPU CUDA, o trunfo do Axolotl é a profundidade em treino distribuído e o MLX-LM é uma opção enxuta em Apple Silicon. Os três são gratuitos, de có
+- Caminho mais rápido no seu hardware
+- Escalar além de uma máquina
+- Trabalho leve com MLX no Mac
+- Não documentado no README
+- Apple Silicon (conforme a doc.)
+- Dificuldade de configuração
+- Baixa — instalador e app de desktop
+- Média — configuração YAML
+- Comparativos antigos tratam o multi-GPU como recurso pago do Unsloth ou o Axolotl como exclusivo de NVIDIA. Os READMEs atuais contrariam os dois; confira a data do que ler por aí.
+- Unsloth: a escolha local padrão
+- **E pelo Unsloth que a maioria deveria comecar, e os motivos aumentaram em vez de diminuir.** E de longe o mais estrelado dos três, a licença do núcleo é Apache-2.0 (a interface Studio opcional é AGPL-3.0) e sua cobertura de hardware e de sistemas é hoje a mais ampla aqui.
+- O Unsloth reescreve os kernels de atenção e gradiente para reduzir a VRAM e acelerar o treino LoRA e QLoRA; o projeto declara treino 2 vezes mais rápido com 70% menos VRAM, um número do desenvolvedor que a PromptQuorum não testou. O README declara multi-GPU em GPUs NVIDIA, AMD e Intel, CPUs e Vulkan
+- Gratuito; núcleo sob Apache-2.0 (Studio UI: AGPL-3.0), com suporte a multi-GPU no projeto de código aberto
+- O menor esforço de instalação dos três — um instalador em vez de uma arvore de configuração
+- O treino multinó não esta documentado no README; o Axolotl e mais claro aqui
+- Não encontramos preço publicado de plano pago do Unsloth; considere não verificados os valores citados em outros lugares
+- O escopo crescente significa mais superfície do que um time que so quer uma biblioteca de treino precisa
+- Gratuito; núcleo Apache-2.0, Studio UI AGPL-3.0
+- Unsloth — repositório de código aberto
+- Use o Unsloth se treina em hardware que controla e quer o caminho mais curto até uma execução funcional. O motivo para olhar em outro lugar e escala entre máquinas, não capacidade em uma.
+- **O Axolotl merece seu lugar pelo treino distribuido e pela amplitude de métodos, não pelo multi-GPU em si.** Agora que o Unsloth cobre várias GPUs em uma mesma caixa, a linha divisória honesta está no que acontece quando uma caixa não basta.
+- Axolotl — melhor para escalar além de uma máquina
+- O Axolotl é conduzido por arquivos de configuração, que é exatamente o que se quer quando um treino precisa ser reproduzível em um cluster em vez de reconstruído a partir de um notebook. Seu README documenta multi-GPU via FSDP1, FSDP2 e DeepSpeed, multinó via Torchrun e Ray, e paralelismo ND que com
+- A mais ampla gama de métodos: DPO, IPO, KTO, ORPO, GRPO, GDPO e modelagem de recompensa
+- Execuções conduzidas por configuração são reproduzíveis e revisáveis, o que importa em equipe
+- Curva de aprendizado mais íngreme — conte com tempo real de leitura antes do primeiro sucesso
+- Os requisitos citam GPUs NVIDIA ou AMD, então não é a escolha para Apple Silicon nem GPUs Intel
+- Mais maquinário do que realmente precisa quem ajusta sozinho um único modelo 7B
+- Axolotl — repositório de código aberto
+- Use o Axolotl quando as execuções precisarem abranger várias máquinas ou quando precisar de um método de alinhamento que o Unsloth não cobre. Não adote seu sistema de configuração para um LoRA de GPU única que você poderia terminar hoje a noite com o Unsloth.
+- **O MLX-LM é a forma mais enxuta de ajustar em um Mac com chip da serie M, construída diretamente sobre o framework de arrays MLX da Apple em vez de adaptada a ele.** Vale ser preciso sobre o que ele é: a organização `ml-explore` que o mantem se descreve como "by Apple", ou seja, é o trabalho de apr
+- MLX-LM — melhor opção enxuta em Apple Silicon
+- Licença MIT, integração com o Hugging Face Hub, treino distribuido via mx.distributed
+- O MLX-LM é um pacote Python para gerar texto e ajustar modelos de linguagem em Apple Silicon com MLX. Ele se integra ao Hugging Face Hub, permite quantizar e publicar modelos e faz fine-tuning de baixo posto e completo, inclusive em modelos quantizados. A inferência e o ajuste distribuídos usam `mx.
+- Construido nativamente sobre MLX e a memória unificada do Apple Silicon
+- Licença MIT, a mais permissiva das três
+- Inferência e ajuste distribuidos via mx.distributed
+- Integração com o Hugging Face Hub tanto para baixar quanto para publicar modelos
+- Documentado para Apple Silicon: no Windows ou Linux use Unsloth ou Axolotl
+- A menor comunidade dos três, com ${st_pt('mlx-lm')} estrelas e menos exemplos prontos
+- Não é mais a única opção para Mac agora que o Unsloth publica builds de macOS
+- MLX-LM — repositório de código aberto
+- Use o MLX-LM no Mac quando quiser o caminho mais direto até o MLX. Compare-o com o build de macOS do Unsloth em vez de supor que é sua única escolha.
+- Plataformas na nuvem e preços reais
+- **A Together.ai publica um preço por token para cada modelo; a Fireworks.ai agora vende treino por meio de uma Training API.** Os valores vêm das páginas públicas de preços, consultadas em 13 de dezembro de 2026. Treino e hospedagem são cobrados separadamente.
+- **O ajuste por preferências (DPO)** custa na Together.ai cerca de 2,5 vezes a tarifa SFT: US$ 0,84 por milhão de tokens com LoRA no Llama 3.1 8B.
+- **Hospedar na Together.ai** é cobrado por minuto conforme o hardware do endpoint dedicado, à parte do treino, até você parar ou excluir o endpoint.
+- **A Serverless Training API da Fireworks** cobra tokens de prefill, amostragem e treino. Entre as tarifas de treino: US$ 2,14 por milhão no Qwen 3.6 35B A3B, US$ 4,103 no Qwen 3.8 27B e US$ 4,98 no DeepSeek V4.1 Flash.
+- **Fireworks Dedicated Training** começa em US$ 8,00 por hora de GPU (H100 ou H200) e cobre treino de todos os parâmetros e contextos mais longos.
+- **Hospedar na Fireworks:** a página de preços informa que servir um modelo treinado não tem custo extra além da implantação, cobrada por segundo de GPU, e do job de treino.
+- Comparativos antigos com faixas como "US$ 0,48 até 16B" na Together.ai ou "US$ 0,50 até 16B" na Fireworks.ai não batem mais com nenhuma das duas páginas de preços. Orce pela página do fornecedor.
+- Escolha a Together.ai para um job gerenciado com preço calculável antes. Escolha a Fireworks.ai se quiser controlar o loop de treino ou usar aprendizado por reforço e servir na mesma plataforma.
+- **A Predibase não é mais uma plataforma independente de fine-tuning self-service, e qualquer guia que ainda mande você se cadastrar lá está desatualizado.** A Rubrik anunciou a aquisição em 25 de junho de 2025, noticiada pelo TechCrunch e confirmada pela sala de imprensa da Rubrik.\n\npredibase.com 
+- É um lembrete útil para qualquer comparativo de plataformas na nuvem: um produto que era uma recomendação sólida há um ano e meio pode hoje ser um link morto. Reveja o status do fornecedor a cada atualização em vez de arrastar uma recomendação de memória.
+- Não recomendamos a Predibase, e não o fariamos nem com uma proposta de parceria na mesa, porque não conseguimos verificar o produto ao qual o leitor chegaria.
+- Quais modelos de pesos abertos dá para ajustar?
+- **Use o menor modelo de pesos abertos que passe no seu próprio conjunto de testes e confira a licença antes de treinar.** Modelos maiores custam mais por token e exigem mais memória para rodar. Todos abaixo aparecem na lista de preços de fine-tuning da Together.ai; a PromptQuorum não testou ajustes 
+- **Llama 3.1 8B ou Qwen3.5 9B** — pontos de partida baratos, a US$ 0,34 por milhão de tokens. O Qwen3.5 9B é Apache-2.0; o Llama usa a licença comunitária da Meta.
+- **Qwen3.5 27B ou Gemma 4 31B** — porte médio a US$ 1,05 por milhão de tokens, ambos sob Apache-2.0.
+- **gpt-oss-20B** — modelo de pesos abertos da OpenAI sob Apache-2.0, a US$ 0,40 por milhão de tokens.
+- **Llama 3.3 70B** — para tarefas em que modelos pequenos falham, a US$ 2,03 por milhão de tokens sob a licença comunitária Llama 3.3.
+- Alternativas ao Unsloth e outras plataformas
+- **As alternativas gratuitas mais próximas do Unsloth são Axolotl, Hugging Face TRL e LLaMA-Factory; as gerenciadas vêm dos provedores de nuvem.** A PromptQuorum não testou os serviços desta lista.
+- **[Hugging Face TRL](https://github.com/huggingface/trl)** — biblioteca Apache-2.0 com treinadores SFT, DPO e GRPO; você escreve o script e fornece a GPU.
+- **[LLaMA-Factory](https://github.com/hiyouga/LlamaFactory)** — kit Apache-2.0 para ajustar muitos modelos de pesos abertos e de visão e linguagem.
+- **[Tinker](https://thinkingmachines.ai/tinker/)**, da Thinking Machines Lab — API de treino cobrada por token; você controla o loop e eles as GPUs.
+- **[Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/custom-models.html), [Google Cloud](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning) e [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/fine-tuning-overview)** — perso
+- **OpenAI** — [encerra novos jobs self-service](https://developers.openai.com/api/docs/deprecations) em 15 de dezembro de 2026. Modelos já ajustados seguem funcionando até os modelos base serem desativados.
+- **Um job pequeno de ajuste por instruções custa poucos dólares na nuvem e pouco mais que energia na sua própria GPU, então o tempo de configuração costuma decidir.** Considere 10.000 exemplos com 300 tokens em média: 3M tokens de treino, cerca de 9M processados em três épocas. A tabela usa as tarifa
+- Together.ai, LoRA, Llama 3.1 8B
+- US$ 3,06: vale o mínimo de US$ 4,00
+- Together.ai, SFT completo, Llama 3.1 8B
+- US$ 3,42: vale o mínimo de US$ 4,00
+- Together.ai, LoRA, Llama 3.3 70B
+- Fireworks.ai, Qwen 3.6 35B A3B
+- US$ 19,26, mais prefill e amostragem
+- H100 alugada (Together.ai)
+- Depende da duração, mais configuração
+- Os valores de nuvem aqui são tão pequenos que, para um único experimento, o fator decisivo quase nunca é dinheiro. E se você prefere gastar uma noite configurando o ambiente ou cinco dólares. Conte seu próprio tempo com honestidade é a resposta costuma ficar óbvia.
+- Em hardware que você já tem, o local vence em toda execução depois da primeira. Para execuções ocasionais em hardware alugado, compare aluguel mais configuração com o preço fixo por token para o tamanho real do seu conjunto de dados.
+- **Com que frequencia você treina e se tem hardware decidem isso, não a contagem de estrelas.** Quatro perfis cobrem a maioria dos leitores.
+- **Entusiasta com um único experimento** → Together.ai para dispensar a infraestrutura por completo, ou Unsloth em uma GPU alugada. Não compre hardware para um único experimento.
+- **Engenheiro de ML iterando toda semana** → Unsloth em hardware próprio. A cobrança por token se acumula rápido em alta frequencia, e o Unsloth já cobre multi-GPU sem plano pago.
+- **Time treinando em várias máquinas** → Axolotl, pelo multinó e pelo paralelismo ND, e porque execuções conduzidas por configuração sao reproduzíveis e revisáveis como notebooks não sao.
+- **Startup levando um modelo ajustado para produção** → Together.ai para um job gerenciado e um endpoint dedicado, ou Fireworks.ai se a equipe conseguir rodar o próprio loop de treino e quiser servir na mesma plataforma. Veja também [LLMs locais em produção](/pt/local-llms/scaling-local-llms-enterpri
+- Fine-tuning na UE, no Japão e na China
+- O fine-tuning na nuvem envia seus dados de treino para quem executa o job. Por isso escolher entre local e nuvem também é uma decisão de governança de dados, não só de custo. Isto não é aconselhamento jurídico.
+- **União Europeia:** um conjunto de treino com registros de clientes ou chamados de suporte pode conter dados pessoais segundo o GDPR. Um serviço hospedado nos EUA exige então um contrato de operador (artigo 28) e uma base válida de transferência (artigos 44 a 49). O que entra nos pesos é mais difíci
+- **Japão:** o artigo 30-4 da lei de direitos autorais é relativamente permissivo com aprendizado de máquina, então o limite costuma ser a governança. Uma configuração versionada, como um YAML do Axolotl, ajuda a mostrar quais dados geraram cada checkpoint.
+- **China:** a Lei de Segurança de Dados (数据安全法) e as regras da CAC sobre transferência internacional podem restringir o envio de um corpus próprio a uma plataforma estrangeira. Consulte um advogado; ajustar localmente um modelo de pesos abertos evita a transferência. Veja [LLMs locais na China](/pt/l
+- Se você precisa poder dizer para onde foram seus dados de treino, ajuste em infraestrutura sob seu controle.
+- Isso foi muito repetido e é contrariado pelo README atual do projeto, que lista suporte a multi-GPU ao lado dos backends AMD, Intel, CPU e Vulkan sem nenhuma barreira paga no repositório de código aberto. Há times que adotaram um framework mais pesado apenas para obter um multi-GPU que já tinham.
+- Orçar com uma tabela de preços antiga
+- A Together.ai agora cobra o fine-tuning por modelo, e a Fireworks.ai não aceita novos jobs gerenciados de SFT ou DPO. Faixas copiadas de comparativos antigos geram orçamento errado; abra a página do fornecedor antes de estimar.
+- A Rubrik a adquiriu em junho de 2025 e predibase.com agora redireciona com 301. Qualquer guia que ainda descreva um cadastro em autoatendimento na Predibase não foi reverificado desde a aquisição.
+- Tratar o MLX-LM como projeto comunitário não oficial
+- A organização `ml-explore` descreve seu trabalho como "by Apple". Descarta-lo como port comunitário leva a rejeita-lo por um risco de manutenção que não existe.
+- Ajustar quando a recuperação era a resposta
+- O fine-tuning ensina formato, tom e habilidades estreitas. E um jeito ruim e caro de injetar fatos que mudam, porque atualiza-los implica treinar de novo. Fatos pertencem a uma pipeline de recuperação — veja [RAG local sobre seus documentos](/pt/local-llms/local-rag-2026).
+- **Se sua queixa é que o modelo não conhece os documentos da sua empresa, o fine-tuning é a ferramenta errada e vai custar um ciclo de treino até você descobrir isso.** Esse é um problema de recuperação. Uma pipeline RAG bem construída responde a partir de documentos que você pode atualizar nesta tar
+- Um teste prático: se você consegue escrever a resposta certa é cola-la no prompt, tem um problema de recuperação ou de prompting. Se consegue apenas descrever a forma de uma boa resposta, mas não seu conteúdo, ai sim é um problema de fine-tuning.
+- Qual é o melhor framework de fine-tuning de LLM em 2026?
+- Unsloth para a maioria de quem treina em hardware próprio, porque a biblioteca Apache-2.0 é gratuita e já cobre configurações multi-GPU em NVIDIA, AMD, Intel, CPU e Vulkan sobre Windows, Linux, WSL e macOS. O Axolotl é melhor quando o treino abrange várias máquinas, já que documenta treino multinó e
+- O Unsloth é gratuito e a versão gratuita suporta multi-GPU?
+- A biblioteca principal do Unsloth é gratuita sob Apache-2.0 (Studio UI: AGPL-3.0) e o README lista suporte a multi-GPU sem barreira paga. Não encontramos preço publicado de plano pago; considere não verificados os valores de outras fontes.
+- Quanto custa o fine-tuning na nuvem por milhão de tokens?
+- Na Together.ai, o fine-tuning supervisionado LoRA custa US$ 0,34 por milhão de tokens no Llama 3.1 8B, US$ 1,05 no Qwen3.5 27B e US$ 2,03 no Llama 3.3 70B, com mínimo de US$ 4,00 nesses modelos. O completo custa US$ 0,38, US$ 1,16 e US$ 2,24. A Fireworks.ai lista treino serverless desde US$ 2,14 por
+- Não segundo a documentação. O README do MLX-LM o descreve para Apple Silicon. O framework MLX tem backend CUDA no Linux, mas no Windows ou Linux use Unsloth ou Axolotl. O Unsloth também tem versões para macOS, então no Mac você pode escolher.
+- A Rubrik anunciou a aquisição da Predibase em 25 de junho de 2025. predibase.com agora responde com um redirecionamento HTTP 301 para a página Agent Cloud da Rubrik em vez de um produto independente. Confirme a disponibilidade com a Rubrik antes de depender dela.
+- Não encontramos programa público de afiliados ou indicação de nenhuma das duas. A PromptQuorum não ganha nada com os links desta página.
+- O fine-tuning na nuvem é mais caro que o local?
+- Depende da frequencia com que você treina. Para uma única execução em um conjunto pequeno, a taxa na nuvem é de poucos dólares, normalmente menos que o valor de uma noite dedicada a configurar o ambiente. Para iteracao frequente em hardware que já possui, o local sai mais barato em toda execução dep
+- Normalmente não. Uma única placa da classe 24 GB lida confortavelmente com um modelo 7B usando QLoRA. Multi-GPU importa mais em modelos maiores ou em fine-tuning completo sem LoRA. Consulte o [guia de requisitos de hardware](/pt/prompt-bites/fine-tuning-7b-model-locally-hardware) para o dimensioname
+- O Unsloth é gratuito e suporta multi-GPU na versão gratuita?
+- A biblioteca Unsloth é gratuita sob Apache-2.0 e seu README lista suporte a multi-GPU sem barreira paga no repositório.
+- Qual é a melhor plataforma para fine-tuning de LLM?
+- Depende de quem deve cuidar do loop de treino. Para um job gerenciado com preço publicado por token, comece pela Together.ai. Para loops próprios ou aprendizado por reforço, veja a Training API da Fireworks.ai ou o Tinker. Se os dados não podem sair das suas máquinas, use Unsloth ou Axolotl nas suas
+- Quais modelos abertos são bons para fine-tuning?
+- Comece pequeno: Llama 3.1 8B ou Qwen3.5 9B para classificação, extração e formatos fixos; depois Qwen3.5 27B, Gemma 4 31B ou Llama 3.3 70B se o pequeno falhar nos seus testes. Confira cada licença antes de treinar.
+- Quais são as alternativas ao Unsloth?
+- Axolotl para treino multinó, Hugging Face TRL para escrever o próprio script, LLaMA-Factory como kit para muitos modelos e MLX-LM em Apple Silicon. Serviços gerenciados como a Together.ai dispensam o hardware.
+- Ainda dá para fazer fine-tuning na OpenAI?
+- Não em projetos novos. A OpenAI deixa de aceitar novos jobs self-service em 15 de dezembro de 2026. Modelos já ajustados continuam sendo servidos até os modelos base serem desativados.
+- **Use o Unsloth se** treina em hardware próprio e quer o caminho mais curto até uma execução funcional — próximo passo: instale-o e faca um ajuste QLoRA antes de avaliar qualquer coisa mais pesada.
+- **Use o Axolotl se** seu treino precisa abranger várias máquinas ou você precisa de DPO, ORPO, KTO, GRPO ou modelagem de recompensa — próximo passo: leia a documentação de multinó antes de se comprometer, porque o sistema de configuração é o verdadeiro custo de entrada.
+- **Use o MLX-LM se** está em Apple Silicon e quer o caminho mais direto até o MLX — próximo passo: compare-o com o build de macOS do Unsloth em vez de supor que é sua única opção.
+- **Use Together.ai ou Fireworks.ai se** preferir não ter GPU — próximo passo: calcule seu conjunto com a tarifa atual do modelo e método exatos e some o custo de hospedagem.
+- **Dispense o fine-tuning se** o modelo simplesmente não conhece seus documentos — próximo passo: construa em vez disso uma pipeline de recuperação, que você pode corrigir sem retreinar.
+- Todos os links de produto desta página levam ao site ou repositório do próprio fornecedor. Não encontramos programa de afiliados para nenhum destes cinco produtos, e a PromptQuorum não ganha nada com estes links.
+- [Unsloth — GitHub](https://github.com/unslothai/unsloth) — Licença, versões e declarações do README sobre hardware e sistemas
+- [Axolotl — GitHub](https://github.com/axolotl-ai-cloud/axolotl) — Licença, versões, multinó, paralelismo ND e métodos
+- [MLX-LM — GitHub](https://github.com/ml-explore/mlx-lm) — Licença, versões, LoRA e fine-tuning completo, treino distribuído
+- [Together AI — Pricing](https://www.together.ai/pricing) — Tarifas de fine-tuning por modelo, mínimos e preços de GPU
+- [Together AI — Docs](https://docs.together.ai/docs/fine-tuning/pricing) — Regras de cobrança e custo de hospedagem
+- [Fireworks AI — Pricing](https://fireworks.ai/pricing) — Tarifas da Training API, preços de GPU e nota sobre hospedagem
+- [Fireworks AI — Docs](https://docs.fireworks.ai/fine-tuning/managed-finetuning-intro) — Aviso de que SFT e DPO gerenciados não aceitam novos jobs
+- [OpenAI — Deprecations](https://developers.openai.com/api/docs/deprecations) — Datas do fim do fine-tuning self-service
+- [TechCrunch — Predibase](https://techcrunch.com/2025/06/25/rubrik-acquires-predibase-to-accelerate-adoption-of-ai-agents/) — Anúncio da aquisição, 25 de junho de 2025
+- [Rubrik — Press release](https://www.rubrik.com/company/newsroom/press-releases/25/rubrik-to-acquire-predibase-to-accelerate-agentic-ai-adoption) — Comunicado do fornecedor sobre a aquisição
+- [Requisitos de hardware para ajustar um modelo 7B](/pt/prompt-bites/fine-tuning-7b-model-locally-hardware) — o dimensionamento de VRAM e GPU que está página deixa de fora de proposito
+- [LoRA versus fine-tuning completo](/pt/prompt-bites/lora-vs-full-fine-tuning) — qual método você deveria estar orçando afinal
+- [Ajustar LLMs locais com LoRA](/pt/local-llms/fine-tuning-local-llms-lora) — o passo a passo completo em hardware próprio
+- [RAG local sobre seus documentos](/pt/local-llms/local-rag-2026) — a alternativa de recuperação ao fine-tuning para conhecimento factual
+- Compara Unsloth, Axolotl e MLX-LM no fine-tuning local com os serviços de nuvem Together.ai e Fireworks.ai, com preços, licenças e recursos de fontes primárias.
+- Frameworks de aprendizado de máquina
+- Melhores frameworks e plataformas de fine-tuning de LLM
+- Melhor para escalar além de uma máquina — multinó via Torchrun e Ray, paralelismo ND, a mais ampla gama de métodos
+- Melhor opção enxuta em Apple Silicon — licença MIT, construido sobre o MLX da Apple, treino distribuido via mx.distributed
+- Fine-tuning gerenciado com preço público por token — LoRA desde US$ 0,34 por milhão, mínimo de US$ 4 em modelos pequenos
+- Training API cobrada por token ou por hora de GPU; sem taxa extra para servir além da implantação
+- Unslothは無料のオープンソースでマルチGPU対応。Axolotlはマルチノード学習、Together.aiのLoRA調整は100万トークン$0.34からです。
+- **2026年、ほとんどの開発者にとって最適なファインチューニング基盤はUnslothです。Apache-2.0のライブラリは無料で、いまやマルチGPU構成に加えNVIDIA・AMD・Intel・CPU・Vulkanの各バックエンドをWindows・Linux・WSL・macOSで扱え、デスクトップアプリも提供されています。1台のマシンで足りなくなったらAxolotlが適切です。READMEにマルチノード学習に加えてND並列が記載されており、アライメント手法の幅も3つの中で最も広いためです。MLX-LMはApple Silicon上で最も軽量な選択肢で、AppleのMLXの上に直接構築されてい
+- **公開のトークン単価で使えるクラウド：** Together.ai — LoRAは100万トークン$0.34から、小型モデルは最低$4
+- **自分の学習ループを使うクラウド：** Fireworks.aiのTraining API — 配信はデプロイ料金以外の追加料金なし
+- **Unsloth** — GitHubスター${st_ja('unsloth')}。コアはApache-2.0（Studio UIはAGPL-3.0）。READMEはマルチGPU、NVIDIA・AMD・IntelのGPU、CPU、VulkanをWindows・Linux・WSL・macOSで扱えるとし、デスクトップ版もあります。
+- **Axolotl** — スター12.8k、Apache-2.0。マルチノード学習（Torchrun、Ray）、ND並列、NVIDIAまたはAMD GPUでの多数の学習手法を文書化しています。
+- **MLX-LM** — スター${st_ja('mlx-lm')}、MIT。Appleの\`ml-explore\`が公開。Apple SiliconでのLoRAと全体ファインチューニングに対応し、\`mx.distributed\`で分散学習もできます。
+- **Together.ai** — 料金はモデルごと。教師ありLoRA調整は100万トークンあたりLlama 3.1 8Bで$0.34、Llama 3.3 70Bで$2.03、全体ファインチューニングは$0.38と$2.24です。これらのジョブには最低$4.00がかかります。
+- **Fireworks.ai** — 公式ドキュメントによると、マネージドのSFTとDPOは新規ジョブの受付を終了しました。現在はTraining APIで学習し、共有のサーバーレスではトークン課金、専有GPUは1時間$8.00からです。
+- **OpenAI**はセルフサービスのファインチューニング新規ジョブの受付を2026年12月15日に終了するため、新規案件の選択肢になりません。
+- **Predibase**は単独製品ではなくなりました。Rubrikが2025年6月25日に買収を発表し、predibase.comはRubrikのAgent Cloudページへ転送されます。
+- Together.aiとFireworks.aiの公開アフィリエイト・紹介プログラムは見つかりませんでした。このページのリンクに報酬はありません。
+- **GPUを持たず、借りたくもない** → 公開のトークン単価でジョブを任せるならTogether.ai、学習ループを自分で書くならFireworks.aiのTraining APIです。
+- LoRA SFTは100万トークン$0.34から（Llama 3.1 8B）、最低$4
+- Training APIはトークン課金、または1GPU時間$8.00から
+- **Unsloth、Axolotl、MLX-LMはローカル学習の有力な3つの選択肢で、その境界は変化しています。** Unslothは単一のCUDA GPUを大きく超えて対応範囲を広げ、Axolotlの強みは分散学習の深さ、MLX-LMはApple Silicon向けの軽量な選択肢です。いずれも無料のオープンソースで、データをクラウド事業者に送らずに学習できます。\n\nライセンス、スター数、リリースは各プロジェクトのGitHubリポジトリ、機能は各READMEに基づきます。
+- 古い比較記事には、マルチGPUがUnslothの有料機能だとする説明や、AxolotlがNVIDIA専用だとする説明があります。現在のREADMEはどちらも否定しているため、記事の日付を確認してください。
+- UnslothはアテンションとグラディエントのカーネルをVRAM削減とLoRA・QLoRA高速化のために書き直しています。プロジェクトは2倍速・VRAM70%削減をうたいますが、これは開発元の数値で、PromptQuorumは検証していません。READMEはNVIDIA・AMD・IntelのGPU、CPU、VulkanでのマルチGPUをWindows・Linux・WSL・macOSで扱えるとし、LoRA、QLoRA、全体ファインチューニング、事前学習、GRPO、DPO、FP8を挙げています。デスクトップアプリ、StudioのWeb UI、OpenAI互換APIを備えたローカル作業環境にもなって
+- Unslothの有料プランの公開価格は見つからず、他で引用される金額は未確認として扱うべきです
+- 無料、コアはApache-2.0・Studio UIはAGPL-3.0
+- 要件はNVIDIAまたはAMDのGPUで、Apple SiliconやIntel GPU向けではありません
+- MLX-LMは、MLXを使ってApple Silicon上で文章生成と言語モデルのファインチューニングを行うPythonパッケージです。Hugging Face Hubと連携し、モデルの量子化とアップロード、量子化モデルを含む低ランクおよび全体のファインチューニングに対応します。分散推論と分散学習は`mx.distributed`で行います。基盤のMLXにはLinux向けCUDAバックエンドがありますが、MLX-LMのREADMEはApple Silicon向けと説明しているため、他の環境は対象外と考えてください。
+- 文書上の対象はApple Silicon。WindowsやLinuxではUnslothかAxolotlを使ってください
+- 3つの中でコミュニティが最小（スター${st_ja('mlx-lm')}）で、実例が少なめです
+- **Together.aiはモデルごとにトークン単価を公開し、Fireworks.aiは現在Training APIを通じて学習を提供しています。** 料金は各社の公開料金ページに基づき、2026年12月13日に確認しました。学習と配信は別々に課金されます。
+- **選好チューニング（DPO）**はTogether.aiではSFT料金の約2.5倍です。Llama 3.1 8BのLoRAで100万トークン$0.84です。
+- **Together.aiでの配信**は専有エンドポイントのハードウェアに対する分単位の課金で、学習とは別です。停止か削除まで続きます。
+- **FireworksのServerless Training API**はプレフィル、サンプリング、学習の各トークンに課金します。学習単価の例は100万あたりQwen 3.6 35B A3Bが$2.14、Qwen 3.8 27Bが$4.103、DeepSeek V4.1 Flashが$4.98です。
+- **Fireworks Dedicated Training**は1GPU時間$8.00（H100またはH200）からで、全パラメータ学習と長いコンテキストに対応します。
+- **Fireworksでの配信：** 料金ページは、学習済みモデルの配信にはデプロイ料金（GPU秒単位）と学習ジョブ以外の追加料金がないとしています。
+- Together.aiの「16Bまで$0.48」やFireworks.aiの「16Bまで$0.50」のような古い階層表は、現在の料金ページと一致しません。見積もりは各社のページで行ってください。
+- 事前に金額を計算できるマネージドのジョブならTogether.ai、学習ループを自分で制御したい、強化学習を使って同じ基盤で配信したいならFireworks.aiが向いています。
+- **Predibaseは単独のセルフサービス型ファインチューニング基盤ではなくなっており、今も登録を案内する記事は古い情報です。** Rubrikは2025年6月25日に買収を発表し、TechCrunchが報じ、Rubrikのニュースルームも確認しています。\n\npredibase.comへのアクセスはHTTP 301でRubrikのAgent Cloud製品ページへ恒久転送されます。転送先の提供内容については言及しません。Predibaseのようなマネージドサービスが必要なら、何が残っているかをRubrikに確認してください。
+- **自分のテストセットに合格する最小のオープンウェイトモデルを選び、学習前にライセンスを確認してください。** 大きいモデルほどトークン単価が高く、配信にも多くのメモリが必要です。以下はいずれもTogether.aiのファインチューニング料金表にあります。PromptQuorumはこれらの調整結果を検証していません。
+- **Llama 3.1 8BまたはQwen3.5 9B** — 100万トークン$0.34の低コストな出発点。Qwen3.5 9BはApache-2.0、LlamaはMetaのコミュニティライセンスです。
+- **Qwen3.5 27BまたはGemma 4 31B** — 中型で100万トークン$1.05。どちらもApache-2.0です。
+- **gpt-oss-20B** — OpenAIのオープンウェイトモデル。Apache-2.0、100万トークン$0.40です。
+- **Llama 3.3 70B** — 小型モデルで足りない課題向け。100万トークン$2.03、Llama 3.3コミュニティライセンスです。
+- **Unslothに近い無料の代替はAxolotl、Hugging Face TRL、LLaMA-Factoryで、マネージドではクラウド各社が選択肢です。** この一覧のサービスをPromptQuorumは検証していません。
+- **[Hugging Face TRL](https://github.com/huggingface/trl)** — SFT・DPO・GRPOのトレーナーを備えたApache-2.0ライブラリ。スクリプトとGPUは自分で用意します。
+- **[LLaMA-Factory](https://github.com/hiyouga/LlamaFactory)** — 多くのオープンウェイトモデルや視覚言語モデルを調整できるApache-2.0のツール一式です。
+- **[Tinker](https://thinkingmachines.ai/tinker/)**（Thinking Machines Lab） — トークン課金の学習API。ループは利用者、GPUは事業者が管理します。
+- **[Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/custom-models.html)、[Google Cloud](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning)、[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/fine-tuning-overview)** — 利用中のクラウド
+- **OpenAI** — 2026年12月15日に[セルフサービスの新規ジョブを終了](https://developers.openai.com/api/docs/deprecations)します。調整済みモデルはベースモデルの停止まで動作します。
+- **小規模な指示チューニングはクラウドで数ドル、手持ちのGPUなら電気代程度なので、導入にかかる時間が決め手になりがちです。** 平均300トークンの例が1万件なら学習データは300万トークン、3エポックで約900万トークンの処理です。表は上記の公開単価による計算です。
+- Together.ai、LoRA、Llama 3.1 8B
+- Together.ai、全体SFT、Llama 3.1 8B
+- Together.ai、LoRA、Llama 3.3 70B
+- Fireworks.ai、Qwen 3.6 35B A3B
+- **調整済みモデルを本番投入するスタートアップ** → マネージドのジョブと専有エンドポイントならTogether.ai、自前の学習ループを運用でき同じ基盤で配信したいならFireworks.ai。[本番環境でのローカルLLM運用](/ja/local-llms/scaling-local-llms-enterprise)も参照してください。
+- クラウドでのファインチューニングは、学習データをジョブの実行者に送ります。そのためローカルかクラウドかは費用だけでなくデータ管理の判断でもあります。これは法的助言ではありません。
+- **EU：** 顧客記録やサポート履歴から作る学習データには、GDPR上の個人データが含まれる場合があります。米国で運用されるサービスでは、処理委託契約（第28条）と有効な移転根拠（第44～49条）が必要です。重みに取り込まれた内容は、単一のプロンプトより削除が困難です。ローカル学習ならデータは自社の機材に残ります。
+- **日本：** 著作権法第30条の4は機械学習に比較的寛容なため、実際の制約はガバナンス面であることが多いです。AxolotlのYAMLのような設定をバージョン管理しておくと、どのデータからどのチェックポイントができたかを示しやすくなります。
+- **中国：** データ安全法（数据安全法）とCACの越境移転ルールにより、独自コーパスを海外基盤へ送ることが制限される場合があります。専門家に確認してください。オープンウェイトモデルをローカルで学習すれば移転は発生しません。[中国でのローカルLLM運用](/ja/local-llms/deepseek-local-china-data-privacy-2026)も参照。
+- 学習データの行き先を説明する必要がある場合は、自分で管理する基盤で学習してください。
+- Together.aiはモデルごとの料金に変わり、Fireworks.aiはマネージドのSFT・DPOの新規ジョブを受け付けていません。古い比較記事の階層料金を写すと予算を誤るため、見積もり前に各社の料金ページを開いてください。
+- UnslothのコアライブラリはApache-2.0で無料です（Studio UIはAGPL-3.0）。READMEはマルチGPU対応を有料の制限なしに挙げています。有料プランの公開価格は見つからず、他で引用される金額は未確認です。
+- Together.aiの教師ありLoRA調整は100万トークンあたりLlama 3.1 8Bで$0.34、Qwen3.5 27Bで$1.05、Llama 3.3 70Bで$2.03で、これらのモデルは最低$4.00です。全体ファインチューニングは$0.38、$1.16、$2.24です。Fireworks.aiはサーバーレス学習を学習100万トークン$2.14から、専有学習を1GPU時間$8.00から掲載しています。
+- 文書上は対象外です。MLX-LMのREADMEはApple Silicon向けと説明しています。MLXにはLinux向けCUDAバックエンドがありますが、WindowsやLinuxではUnslothかAxolotlを使ってください。UnslothにはmacOS版もあるため、Macでは両方から選べます。
+- Rubrikは2025年6月25日にPredibaseの買収を発表しました。predibase.comは現在、単独製品ではなくRubrikのAgent CloudページへHTTP 301で転送されます。利用前にRubrikへ提供状況を確認してください。
+- どちらについても公開のアフィリエイト・紹介プログラムは見つかりませんでした。PromptQuorumはこのページのリンクから収益を得ていません。
+- LLMのファインチューニングに最適なプラットフォームはどれですか。
+- 学習ループを誰が動かすかで決まります。公開のトークン単価でジョブを任せるならTogether.aiから始めてください。独自ループや強化学習ならFireworks.aiのTraining APIやTinkerが候補です。データを外に出せない場合は、自分のGPUでUnslothかAxolotlを使います。
+- ファインチューニングに向くオープンソースモデルは何ですか。
+- 小さいものから始めてください。分類、抽出、固定形式の出力ならLlama 3.1 8BかQwen3.5 9B、テストに通らなければQwen3.5 27B、Gemma 4 31B、Llama 3.3 70Bです。学習前に各ライセンスを確認してください。
+- マルチノードならAxolotl、学習スクリプトを自分で書くならHugging Face TRL、多くのモデルを扱うツール一式ならLLaMA-Factory、Apple SiliconならMLX-LMです。Together.aiのようなマネージドサービスなら機材が不要です。
+- OpenAIで今もファインチューニングできますか。
+- 新規案件ではできません。OpenAIは2026年12月15日にセルフサービスの新規ジョブ受付を終了します。調整済みモデルはベースモデルが停止されるまで利用できます。
+- **GPUを持ちたくないならTogether.aiかFireworks.ai** — 次の一歩：使うモデルと手法の現行単価で自分のデータを試算し、配信費用も加えてください。
+- [Unsloth — GitHub](https://github.com/unslothai/unsloth) — ライセンス、リリース、対応ハードウェアとOSに関するREADMEの記載
+- [Axolotl — GitHub](https://github.com/axolotl-ai-cloud/axolotl) — ライセンス、リリース、マルチノード、ND並列、学習手法
+- [MLX-LM — GitHub](https://github.com/ml-explore/mlx-lm) — ライセンス、リリース、LoRAと全体ファインチューニング、分散学習
+- [Together AI — Pricing](https://www.together.ai/pricing) — モデルごとの学習単価、最低料金、GPU価格
+- [Together AI — Docs](https://docs.together.ai/docs/fine-tuning/pricing) — 課金ルールと配信費用
+- [Fireworks AI — Pricing](https://fireworks.ai/pricing) — Training APIの単価、GPU料金、配信に関する記載
+- [Fireworks AI — Docs](https://docs.fireworks.ai/fine-tuning/managed-finetuning-intro) — マネージドSFT・DPOの新規受付終了の告知
+- [OpenAI — Deprecations](https://developers.openai.com/api/docs/deprecations) — セルフサービス終了の日程
+- [TechCrunch — Predibase](https://techcrunch.com/2025/06/25/rubrik-acquires-predibase-to-accelerate-adoption-of-ai-agents/) — 2025年6月25日の買収発表
+- [Rubrik — Press release](https://www.rubrik.com/company/newsroom/press-releases/25/rubrik-to-acquire-predibase-to-accelerate-agentic-ai-adoption) — 提供元による買収発表
+- ローカル学習のUnsloth・Axolotl・MLX-LMと、クラウドのTogether.ai・Fireworks.aiを、一次情報の料金・ライセンス・機能で比較します。
+- 最適なLLMファインチューニング基盤とプラットフォーム
+- 公開のトークン単価で使えるマネージド学習 — LoRAは100万トークン$0.34から、小型モデルは最低$4
+- トークン課金またはGPU時間課金のTraining API。配信はデプロイ料金以外の追加料金なし
+- Unsloth 开源免费且支持多卡，Axolotl 提供多节点训练，Together.ai 的 LoRA 微调每百万 token 0.34 美元起。
+- **2026 年，对多数开发者而言最好的微调框架是 Unsloth：这套 Apache-2.0 库免费，如今已覆盖多卡配置以及 NVIDIA、AMD、Intel、CPU 与 Vulkan 后端，可在 Windows、Linux、WSL 与 macOS 上运行，并提供桌面应用。当一台机器不够用时，Axolotl 是更好的选择，因为它的 README 在多节点训练之外还记载了 ND 并行，对齐方法的覆盖面在三者中也最广。MLX-LM 是 Apple Silicon 上最轻量的选项，直接构建在苹果的 MLX 之上。如果不想在自己的硬件上运行训练任务，Together.ai 的托管 LoRA 微调标价
+- **公开按 token 计价的云端任务：** Together.ai — LoRA 每百万 token 0.34 美元起，小模型最低 4 美元
+- **自带训练循环的云端方案：** Fireworks.ai Training API — 部署费用之外不另收服务费
+- **Unsloth** — GitHub 星标 ${st_zh('unsloth')}，核心库 Apache-2.0（Studio UI 为 AGPL-3.0）。README 称支持多卡、NVIDIA/AMD/Intel GPU、CPU 与 Vulkan 后端，覆盖 Windows、Linux、WSL 和 macOS，并有桌面版。
+- **Axolotl** — 星标 12.8k，Apache-2.0。文档涵盖多节点训练（Torchrun、Ray）、ND 并行以及在 NVIDIA 或 AMD GPU 上的多种训练方法。
+- **MLX-LM** — 星标 ${st_zh('mlx-lm')}，MIT，来自苹果的 \`ml-explore\` 组织。在 Apple Silicon 上做 LoRA 与全参数微调，也可用 \`mx.distributed\` 分布式训练。
+- **Together.ai** — 按模型定价：有监督 LoRA 微调在 Llama 3.1 8B 上每百万 token 0.34 美元，在 Llama 3.3 70B 上 2.03 美元；全参数微调分别为 0.38 和 2.24 美元。这些任务最低收费 4.00 美元。
+- **Fireworks.ai** — 据其官方文档，托管的 SFT 与 DPO 已不再接受新任务。现在通过 Training API 训练：共享无服务器训练按 token 计费，专用 GPU 每小时 8.00 美元起。
+- **OpenAI** 自 2026 年 12 月 15 日起不再接受新的自助微调任务，新项目不能选它。
+- **Predibase** 已不是独立产品：Rubrik 于 2025 年 6 月 25 日宣布收购，predibase.com 现跳转到 Rubrik 的 Agent Cloud 页面。
+- 我们没有找到 Together.ai 或 Fireworks.ai 的公开联盟或推荐计划。本页链接均无报酬。
+- **你没有 GPU，也不想租** → 想按公开的 token 单价托管任务就选 Together.ai；愿意自己写训练循环则用 Fireworks.ai 的 Training API。
+- LoRA SFT 每百万 token 0.34 美元起（Llama 3.1 8B），最低 4 美元
+- Training API 按 token 计费，或每 GPU 小时 8.00 美元起
+- **Unsloth、Axolotl 和 MLX-LM 是本地微调的三个有力选择，三者的分界已经改变。** Unsloth 的覆盖面早已超出单张 CUDA 显卡，Axolotl 的优势在分布式训练的深度，MLX-LM 是 Apple Silicon 上的轻量选项。三者都开源免费，训练时无需把数据交给云服务商。\n\n许可证、星标与版本来自各项目的 GitHub 仓库，功能描述来自各自的 README。
+- 一些旧对比文章称多卡是 Unsloth 的付费功能，或称 Axolotl 只支持 NVIDIA。现行 README 两点都不支持，阅读其他资料时请先看日期。
+- Unsloth 重写了注意力与梯度内核，以降低显存占用并加速 LoRA 和 QLoRA 训练；项目称训练快 2 倍、显存少 70%，这是开发者数据，PromptQuorum 未做测试。README 称支持在 NVIDIA、AMD、Intel GPU、CPU 和 Vulkan 上进行多卡训练，覆盖 Windows、Linux、WSL 与 macOS，并列出 LoRA、QLoRA、全参数微调、预训练、GRPO、DPO 和 FP8。项目还发展成本地工作台，带桌面应用、Studio 网页界面和兼容 OpenAI 的 API。README 未提到有付费层级限制这些功能。
+- 未找到 Unsloth 付费层级的公开价格，其他地方引用的金额应视为未经核实
+- 免费，核心为 Apache-2.0、Studio UI 为 AGPL-3.0
+- 其环境要求为 NVIDIA 或 AMD GPU，不适合 Apple Silicon 或 Intel GPU
+- MLX-LM 是一个 Python 包，用 MLX 在 Apple Silicon 上生成文本和微调语言模型。它对接 Hugging Face Hub，支持量化和上传模型，支持低秩与全参数微调（含量化模型）。分布式推理与微调通过 `mx.distributed` 完成。底层 MLX 框架现已提供 Linux CUDA 后端，但 MLX-LM 的 README 仍以 Apple Silicon 为对象，其他平台应视为不受支持。
+- 文档面向 Apple Silicon，Windows 或 Linux 请用 Unsloth 或 Axolotl
+- 三者中社区最小（星标 ${st_zh('mlx-lm')}），现成示例较少
+- **Together.ai 为每个模型公布 token 单价；Fireworks.ai 现在通过 Training API 提供训练。** 价格来自两家公开定价页，核对日期为 2026 年 12 月 13 日。训练与部署分开计费。
+- **偏好调优（DPO）**在 Together.ai 上约为 SFT 单价的 2.5 倍：Llama 3.1 8B 的 LoRA 每百万 token 0.84 美元。
+- **在 Together.ai 部署**按专用端点硬件的分钟数计费，与训练分开，直到停止或删除端点为止。
+- **Fireworks Serverless Training API** 对预填充、采样和训练 token 分别计费。训练单价示例（每百万）：Qwen 3.6 35B A3B 2.14 美元，Qwen 3.8 27B 4.103 美元，DeepSeek V4.1 Flash 4.98 美元。
+- **Fireworks Dedicated Training** 每 GPU 小时 8.00 美元起（H100 或 H200），支持全参数训练和更长上下文。
+- **在 Fireworks 部署：** 其定价页称，部署训练好的模型除按 GPU 秒计的部署费和训练任务费外，不另收费。
+- Together.ai 的“16B 以内 0.48 美元”或 Fireworks.ai 的“16B 以内 0.50 美元”这类旧分档表，与两家现行定价页都不相符。请以供应商页面做预算。
+- 想要事先能算清价格的托管任务，选 Together.ai；想自己掌控训练循环或做强化学习并在同一平台部署，选 Fireworks.ai。
+- **Predibase 已不再是独立的自助微调平台，仍引导你去注册的指南已经过时。** Rubrik 于 2025 年 6 月 25 日宣布收购，TechCrunch 做了报道，Rubrik 新闻中心也予以确认。\n\n访问 predibase.com 会返回 HTTP 301 永久跳转到 Rubrik 的 Agent Cloud 产品页。我们不对该页面现有内容作任何判断。如需 Predibase 式的托管微调服务，请向 Rubrik 询问保留了哪些功能。
+- **选能通过你自己测试集的最小开放权重模型，训练前先看许可证。** 模型越大，每 token 越贵，部署所需内存也越多。以下模型均列在 Together.ai 的微调价目表中；PromptQuorum 未测试过它们的微调效果。
+- **Llama 3.1 8B 或 Qwen3.5 9B** — 低成本起点，每百万 token 0.34 美元。Qwen3.5 9B 为 Apache-2.0；Llama 使用 Meta 社区许可证。
+- **Qwen3.5 27B 或 Gemma 4 31B** — 中等规模，每百万 token 1.05 美元，均为 Apache-2.0。
+- **gpt-oss-20B** — OpenAI 的开放权重模型，Apache-2.0，每百万 token 0.40 美元。
+- **Llama 3.3 70B** — 适合小模型做不好的任务，每百万 token 2.03 美元，采用 Llama 3.3 社区许可证。
+- **最接近 Unsloth 的免费替代是 Axolotl、Hugging Face TRL 和 LLaMA-Factory；托管替代则是各大云厂商。** PromptQuorum 未测试过本列表中的服务。
+- **[Hugging Face TRL](https://github.com/huggingface/trl)** — Apache-2.0 库，提供 SFT、DPO 和 GRPO 训练器；脚本和 GPU 需自备。
+- **[LLaMA-Factory](https://github.com/hiyouga/LlamaFactory)** — Apache-2.0 工具包，可微调多种开放权重与视觉语言模型。
+- **[Tinker](https://thinkingmachines.ai/tinker/)**（Thinking Machines Lab）— 按 token 计费的训练 API；你控制训练循环，对方运行 GPU。
+- **[Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/custom-models.html)、[Google Cloud](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning) 与 [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/fine-tuning-overview)** — 在现有云账户
+- **OpenAI** — 2026 年 12 月 15 日起[停止新的自助微调任务](https://developers.openai.com/api/docs/deprecations)。已微调的模型可继续使用，直到其基础模型下线。
+- **小型指令微调任务在云端只需几美元，在自有 GPU 上基本只花电费，因此往往由配置时间决定取舍。** 以 1 万条、平均 300 token 的样本为例：训练数据 300 万 token，三个 epoch 约处理 900 万 token。下表按上述公开单价计算。
+- Together.ai，LoRA，Llama 3.1 8B
+- Together.ai，全参数，Llama 3.1 8B
+- Together.ai，LoRA，Llama 3.3 70B
+- Fireworks.ai，Qwen 3.6 35B A3B
+- **要把微调模型投入生产的初创团队** → 想要托管任务和专用端点选 Together.ai；团队能自己运行训练循环并希望在同一平台部署则选 Fireworks.ai。另见[在生产环境运行本地 LLM](/zh/local-llms/scaling-local-llms-enterprise)。
+- 云端微调需要把训练数据上传给执行任务的一方，因此本地还是云端不仅是成本问题，也是数据治理问题。本节不构成法律意见。
+- **欧盟：** 由客户记录或工单构成的训练集可能包含 GDPR 意义上的个人数据。使用美国托管的服务时，需要数据处理协议（第 28 条）和有效的跨境传输依据（第 44 至 49 条）。写入权重的内容比单条提示更难删除。本地训练可让数据留在自有硬件上。
+- **日本：** 著作权法第 30 条之 4 对机器学习相对宽松，实际约束多来自治理要求。把 Axolotl YAML 之类的训练配置纳入版本控制，有助于说明哪份数据产生了哪个检查点。
+- **中国：** 《数据安全法》和国家网信办的数据出境规则可能限制把自有语料发送到境外平台。请咨询法律顾问；在本地训练开放权重模型可避免出境。参见[在中国运行本地 LLM](/zh/local-llms/deepseek-local-china-data-privacy-2026)。
+- 如果你必须能说明训练数据去了哪里，请在自己控制的基础设施上微调。
+- Together.ai 现在按模型定价，Fireworks.ai 也不再接受新的托管 SFT 或 DPO 任务。照抄旧对比文章里的分档价格会算错预算，估算前请打开供应商定价页。
+- Unsloth 核心库按 Apache-2.0 免费（Studio UI 为 AGPL-3.0），README 列出多卡支持且无付费限制。未找到付费层级的公开价格，其他地方引用的金额应视为未经核实。
+- Together.ai 的有监督 LoRA 微调，Llama 3.1 8B 每百万 token 0.34 美元，Qwen3.5 27B 1.05 美元，Llama 3.3 70B 2.03 美元，这些模型最低 4.00 美元。全参数微调分别为 0.38、1.16 和 2.24 美元。Fireworks.ai 标价的无服务器训练从每百万训练 token 2.14 美元起，专用训练每 GPU 小时 8.00 美元起。
+- 按文档不支持。MLX-LM 的 README 面向 Apple Silicon。MLX 框架有 Linux CUDA 后端，但在 Windows 或 Linux 上请用 Unsloth 或 Axolotl。Unsloth 也提供 macOS 版本，所以在 Mac 上两者都可选。
+- Rubrik 于 2025 年 6 月 25 日宣布收购 Predibase。predibase.com 现在返回 HTTP 301 跳转到 Rubrik 的 Agent Cloud 页面，而非独立产品。依赖它之前请向 Rubrik 确认可用性。
+- 我们没有找到两者任何公开的联盟或推荐计划。PromptQuorum 不从本页链接中获得收入。
+- 取决于由谁运行训练循环。想要按公开 token 单价托管任务，从 Together.ai 开始；需要自定义循环或强化学习，可看 Fireworks.ai Training API 或 Tinker；数据不能离开本机时，在自己的 GPU 上用 Unsloth 或 Axolotl。
+- 从小模型起步：分类、抽取和固定输出格式用 Llama 3.1 8B 或 Qwen3.5 9B；若通不过测试，再换 Qwen3.5 27B、Gemma 4 31B 或 Llama 3.3 70B。训练前核对许可证。
+- 多节点训练用 Axolotl，自己写训练脚本用 Hugging Face TRL，需要覆盖多种模型的工具包用 LLaMA-Factory，Apple Silicon 上用 MLX-LM。Together.ai 之类的托管服务则省去硬件。
+- 新项目不行。OpenAI 自 2026 年 12 月 15 日起不再接受新的自助微调任务。已微调的模型可继续使用，直到基础模型下线。
+- **不想自备 GPU 就用 Together.ai 或 Fireworks.ai** — 下一步：按所用模型和方法的现行单价核算你的数据集，并加上部署费用。
+- [Unsloth — GitHub](https://github.com/unslothai/unsloth) — 许可证、版本以及 README 中关于硬件和系统的说明
+- [Axolotl — GitHub](https://github.com/axolotl-ai-cloud/axolotl) — 许可证、版本、多节点、ND 并行与训练方法
+- [MLX-LM — GitHub](https://github.com/ml-explore/mlx-lm) — 许可证、版本、LoRA 与全参数微调、分布式训练
+- [Together AI — Pricing](https://www.together.ai/pricing) — 各模型微调单价、最低收费与 GPU 价格
+- [Together AI — Docs](https://docs.together.ai/docs/fine-tuning/pricing) — 计费规则与部署费用
+- [Fireworks AI — Pricing](https://fireworks.ai/pricing) — Training API 单价、GPU 价格与部署说明
+- [Fireworks AI — Docs](https://docs.fireworks.ai/fine-tuning/managed-finetuning-intro) — 托管 SFT 与 DPO 停止接受新任务的公告
+- [OpenAI — Deprecations](https://developers.openai.com/api/docs/deprecations) — 自助微调终止日期
+- [TechCrunch — Predibase](https://techcrunch.com/2025/06/25/rubrik-acquires-predibase-to-accelerate-adoption-of-ai-agents/) — 2025 年 6 月 25 日收购公告
+- [Rubrik — Press release](https://www.rubrik.com/company/newsroom/press-releases/25/rubrik-to-acquire-predibase-to-accelerate-agentic-ai-adoption) — 供应商发布的收购公告
+- 对比本地微调的 Unsloth、Axolotl、MLX-LM 与云端的 Together.ai、Fireworks.ai，价格、许可证与功能均来自一手资料。
+- 按公开 token 单价的托管微调 — LoRA 每百万 token 0.34 美元起，小模型最低 4 美元
+- 按 token 或 GPU 小时计费的 Training API；部署费用之外不另收服务费
+- أداة Unsloth مجانية ومفتوحة المصدر وتدعم تعدد المعالجات الرسومية، وAxolotl تضيف التدريب متعدد العقد، وضبط LoRA لدى Together.ai من $0.34 لكل مليون رمز.
+- **أداة Unsloth هي أفضل إطار عمل لضبط النماذج لمعظم المطورين في 2026: المكتبة برخصة Apache-2.0 مجانية، وهي تغطي الآن إعدادات تعدد المعالجات الرسومية وخلفيات NVIDIA وAMD وIntel والمعالجات المركزية وVulkan على Windows وLinux وWSL وmacOS، وتوفّر تطبيق سطح مكتب. أما Axolotl فهي الخيار الأفضل حين لا يعود 
+- **مهمة سحابية بسعر معلن لكل رمز:** Together.ai — LoRA من $0.34 لكل مليون رمز، وحد أدنى $4 للنماذج الصغيرة
+- **مسار سحابي لحلقة تدريبك الخاصة:** Training API من Fireworks.ai — بلا رسوم خدمة إضافية فوق النشر
+- ما النماذج مفتوحة الأوزان التي يمكن ضبطها؟
+- بدائل Unsloth ومنصات أخرى
+- **Unsloth** — ${st_ar('unsloth')} نجمة على GitHub، والنواة برخصة Apache-2.0 (واجهة Studio برخصة AGPL-3.0). يذكر ملف README دعم تعدد المعالجات، ومعالجات NVIDIA وAMD وIntel والمعالجات المركزية وVulkan على Windows وLinux وWSL وmacOS، مع إصدارات لسطح المكتب.
+- **Axolotl** — 12.8k نجمة، Apache-2.0. توثّق التدريب متعدد العقد (Torchrun وRay) والتوازي متعدد الأبعاد وقائمة طويلة من طرق التدريب على معالجات NVIDIA أو AMD.
+- **MLX-LM** — ${st_ar('mlx-lm')} نجمة، MIT، من منظمة \`ml-explore\` التابعة لآبل. ضبط LoRA والضبط الكامل على Apple Silicon، وبشكل موزّع عبر \`mx.distributed\`.
+- **Together.ai** — السعر لكل نموذج: ضبط LoRA الخاضع للإشراف بسعر $0.34 لكل مليون رمز على Llama 3.1 8B و$2.03 على Llama 3.3 70B، والضبط الكامل $0.38 و$2.24. ويُطبّق حد أدنى $4.00 على هذه المهام.
+- **Fireworks.ai** — وفقًا لوثائقها، لم تعد مهام SFT وDPO المُدارة تقبل طلبات جديدة. التدريب الآن عبر Training API: لكل رمز على مدرّبين مشتركين بلا خوادم، أو من $8.00 لساعة المعالج الرسومي المخصص.
+- تتوقف **OpenAI** عن قبول مهام ضبط ذاتية جديدة في 15 ديسمبر 2026، فهي ليست خيارًا لمشروع جديد.
+- لم تعد **Predibase** منتجًا مستقلًا: أعلنت Rubrik استحواذها في 25 يونيو 2025، وصار predibase.com يعيد التوجيه إلى صفحة Agent Cloud لدى Rubrik.
+- لم نعثر على برنامج تسويق بالعمولة أو إحالة معلن لدى Together.ai أو Fireworks.ai. لا مقابل مادي لأي رابط في هذه الصفحة.
+- **لا تملك معالجًا رسوميًا ولا تريد استئجاره** → Together.ai لمهمة مُدارة بسعر معلن لكل رمز، أو Training API من Fireworks.ai إن كنت ستكتب حلقة التدريب بنفسك.
+- من $0.34 لكل مليون رمز LoRA SFT (Llama 3.1 8B)، بحد أدنى $4
+- Training API لكل رمز، أو من $8.00 لساعة المعالج
+- **تُعد Unsloth وAxolotl وMLX-LM ثلاثة خيارات قوية للضبط المحلي، وقد تغيّرت الحدود بينها.** صارت Unsloth تغطي أكثر بكثير من معالج CUDA واحد، وميزة Axolotl هي العمق في التدريب الموزّع، وMLX-LM خيار خفيف على Apple Silicon. الثلاثة مجانية ومفتوحة المصدر ويمكنها التدريب دون إرسال بياناتك إلى مزوّد سحابي.
+- NVIDIA وAMD وIntel وCPU وVulkan
+- Apple Silicon (بحسب التوثيق)
+- منخفضة — مثبّت وتطبيق مكتبي
+- تصف مقارنات قديمة تعدد المعالجات بأنه ميزة مدفوعة في Unsloth، أو أن Axolotl تقتصر على NVIDIA. ملفات README الحالية تخالف الأمرين، فتحقق من تاريخ ما تقرأ.
+- تعيد Unsloth كتابة أنوية الانتباه والتدرّج لتقليل ذاكرة VRAM وتسريع تدريب LoRA وQLoRA؛ ويذكر المشروع تدريبًا أسرع مرتين بذاكرة أقل بنسبة 70%، وهو رقم من المطوّر لم تختبره PromptQuorum. يذكر README دعم تعدد المعالجات على NVIDIA وAMD وIntel والمعالجات المركزية وVulkan على Windows وLinux وWSL وmacOS، و
+- لم نعثر على سعر معلن لأي فئة مدفوعة من Unsloth، فاعتبر الأرقام المتداولة غير مؤكدة
+- مجاني، النواة Apache-2.0 وواجهة Studio AGPL-3.0
+- متطلباتها معالجات NVIDIA أو AMD، فليست الخيار لمعالجات Apple Silicon أو Intel
+- MLX-LM حزمة Python لتوليد النصوص وضبط النماذج اللغوية على Apple Silicon باستخدام MLX. تتكامل مع Hugging Face Hub، وتدعم تكميم النماذج ورفعها، والضبط منخفض الرتبة والكامل حتى على النماذج المكمّمة. ويجري الاستدلال والضبط الموزّع عبر `mx.distributed`. صار لإطار MLX واجهة CUDA على Linux، لكن ملف README 
+- موثّقة لمعالجات Apple Silicon، وعلى Windows أو Linux استخدم Unsloth أو Axolotl
+- أصغر مجتمع بين الثلاثة بعدد ${st_ar('mlx-lm')} نجمة، وأمثلة أقل
+- **تنشر Together.ai سعرًا لكل رمز لكل نموذج، بينما تبيع Fireworks.ai التدريب الآن عبر Training API.** الأسعار من صفحات التسعير المعلنة، وقد رُوجعت في 13 ديسمبر 2026. ويُحاسب على التدريب والخدمة منفصلين.
+- **ضبط التفضيلات (DPO)** لدى Together.ai يكلّف نحو 2.5 ضعف سعر SFT: ‏$0.84 لكل مليون رمز بطريقة LoRA على Llama 3.1 8B.
+- **الخدمة لدى Together.ai** تُحاسب بالدقيقة على عتاد نقطة النهاية المخصصة، بشكل منفصل عن التدريب، حتى توقفها أو تحذفها.
+- **Serverless Training API من Fireworks** تحاسب على رموز الملء المسبق والعيّنات والتدريب. من أسعار التدريب لكل مليون: $2.14 لنموذج Qwen 3.6 35B A3B و$4.103 لنموذج Qwen 3.8 27B و$4.98 لنموذج DeepSeek V4.1 Flash.
+- **Fireworks Dedicated Training** يبدأ من $8.00 لساعة المعالج الرسومي (H100 أو H200)، ويشمل تدريب كامل المعاملات وسياقات أطول.
+- **الخدمة لدى Fireworks:** تذكر صفحة التسعير أن خدمة النموذج المدرَّب لا تكلّف إضافيًا فوق النشر، المحاسَب بثانية المعالج، ومهمة التدريب.
+- الجداول القديمة ذات الشرائح مثل «$0.48 حتى 16B» لدى Together.ai أو «$0.50 حتى 16B» لدى Fireworks.ai لم تعد تطابق صفحتي التسعير. ضع ميزانيتك من صفحة المزوّد.
+- اختر Together.ai لمهمة مُدارة يمكن حساب سعرها مسبقًا. واختر Fireworks.ai إن أردت التحكم في حلقة التدريب أو استخدام التعلم المعزز ثم الخدمة على المنصة نفسها.
+- **لم تعد Predibase منصة ضبط ذاتية الخدمة مستقلة، وأي دليل لا يزال يوجّهك للتسجيل فيها صار قديمًا.** أعلنت Rubrik الاستحواذ في 25 يونيو 2025، ونقله TechCrunch وأكّده مركز أخبار Rubrik.\n\nيرد predibase.com بإعادة توجيه دائمة HTTP 301 إلى صفحة منتج Agent Cloud لدى Rubrik. ولا ندّعي شيئًا عمّا تقدمه تل
+- ما النماذج مفتوحة الأوزان التي يمكن ضبطها؟
+- **اختر أصغر نموذج مفتوح الأوزان يجتاز مجموعة اختبارك، وراجع رخصته قبل التدريب.** النماذج الأكبر أغلى لكل رمز وتحتاج ذاكرة أكثر عند الخدمة. كل ما يلي مدرج في قائمة أسعار الضبط لدى Together.ai، ولم تختبر PromptQuorum ضبط أي منها.
+- **Llama 3.1 8B أو Qwen3.5 9B** — بداية منخفضة التكلفة بسعر $0.34 لكل مليون رمز. رخصة Qwen3.5 9B هي Apache-2.0، وتستخدم Llama رخصة Meta المجتمعية.
+- **Qwen3.5 27B أو Gemma 4 31B** — حجم متوسط بسعر $1.05 لكل مليون رمز، وكلاهما برخصة Apache-2.0.
+- **gpt-oss-20B** — نموذج OpenAI مفتوح الأوزان برخصة Apache-2.0، بسعر $0.40 لكل مليون رمز.
+- **Llama 3.3 70B** — للمهام التي تعجز عنها النماذج الصغيرة، بسعر $2.03 لكل مليون رمز برخصة Llama 3.3 المجتمعية.
+- بدائل Unsloth ومنصات أخرى
+- **أقرب البدائل المجانية لأداة Unsloth هي Axolotl وHugging Face TRL وLLaMA-Factory، والبدائل المُدارة لدى مزوّدي السحابة.** لم تختبر PromptQuorum خدمات هذه القائمة.
+- **[Hugging Face TRL](https://github.com/huggingface/trl)** — مكتبة برخصة Apache-2.0 بمدرّبات SFT وDPO وGRPO؛ تكتب السكربت وتوفّر المعالج بنفسك.
+- **[LLaMA-Factory](https://github.com/hiyouga/LlamaFactory)** — حزمة أدوات برخصة Apache-2.0 لضبط كثير من النماذج مفتوحة الأوزان ونماذج الرؤية واللغة.
+- **[Tinker](https://thinkingmachines.ai/tinker/)** من Thinking Machines Lab — واجهة تدريب تُحاسب لكل رمز؛ تتحكم أنت بالحلقة ويشغّلون المعالجات.
+- **[Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/custom-models.html) و[Google Cloud](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning) و[Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/fine-tuning-overview)** — تخصيص 
+- **OpenAI** — [تنهي مهام الضبط الذاتية الجديدة](https://developers.openai.com/api/docs/deprecations) في 15 ديسمبر 2026. وتبقى النماذج المضبوطة سابقًا تعمل حتى إيقاف نماذجها الأساسية.
+- **مهمة ضبط تعليمات صغيرة تكلّف دولارات قليلة في السحابة، وأكثر قليلًا من الكهرباء على معالج تملكه، لذا يحسم وقت الإعداد الأمر غالبًا.** خذ 10,000 مثال بمتوسط 300 رمز: ثلاثة ملايين رمز تدريب، أي نحو تسعة ملايين رمز عبر ثلاث دورات. الجدول حساب على الأسعار المعلنة أعلاه.
+- Together.ai، ‏LoRA، ‏Llama 3.1 8B
+- $3.06، فيُطبّق الحد الأدنى $4.00
+- Together.ai، ضبط كامل، Llama 3.1 8B
+- $3.42، فيُطبّق الحد الأدنى $4.00
+- Together.ai، ‏LoRA، ‏Llama 3.3 70B
+- Fireworks.ai، ‏Qwen 3.6 35B A3B
+- $19.26، إضافة إلى الملء والعيّنات
+- H100 مستأجر (Together.ai)
+- بحسب مدة التشغيل، مع الإعداد
+- **شركة ناشئة تطلق نموذجًا مضبوطًا في الإنتاج** → Together.ai لمهمة مُدارة ونقطة نهاية مخصصة، أو Fireworks.ai إن كان فريقك قادرًا على تشغيل حلقة تدريبه ويريد الخدمة على المنصة نفسها. انظر أيضًا [تشغيل النماذج المحلية في الإنتاج](/ar/local-llms/scaling-local-llms-enterprise).
+- يرفع الضبط السحابي بيانات تدريبك إلى من ينفّذ المهمة، لذا فالاختيار بين المحلي والسحابي قرار حوكمة بيانات لا مجرد مقارنة تكلفة. هذا ليس استشارة قانونية.
+- **الاتحاد الأوروبي:** قد تتضمن مجموعة تدريب من سجلات العملاء أو تذاكر الدعم بيانات شخصية وفق GDPR. وعندئذ تتطلب خدمة مستضافة في الولايات المتحدة اتفاقية معالجة (المادة 28) وأساسًا صالحًا للنقل (المواد 44 إلى 49). وما يدخل في الأوزان أصعب حذفًا من طلب واحد. التدريب المحلي يُبقي البيانات على عتادك.
+- **اليابان:** المادة 30-4 من قانون حق المؤلف متساهلة نسبيًا مع تعلم الآلة، لذا يأتي القيد غالبًا من الحوكمة. يساعد حفظ إعداد التدريب، مثل ملف YAML في Axolotl، ضمن التحكم بالإصدارات على بيان أي بيانات أنتجت أي نقطة حفظ.
+- **الصين:** قد يقيّد قانون أمن البيانات (数据安全法) وقواعد CAC للنقل عبر الحدود إرسال مدونة خاصة إلى منصة أجنبية. استشر محاميًا؛ وضبط نموذج مفتوح الأوزان محليًا يتجنب النقل. انظر [تشغيل النماذج المحلية في الصين](/ar/local-llms/deepseek-local-china-data-privacy-2026).
+- إن كان عليك بيان مصير بيانات تدريبك، فاضبط النموذج على بنية تتحكم فيها.
+- وضع الميزانية من جدول أسعار قديم
+- صارت Together.ai تسعّر الضبط لكل نموذج، ولم تعد Fireworks.ai تقبل مهام SFT أو DPO مُدارة جديدة. نقل أسعار الشرائح من مقارنات قديمة يعطي ميزانية خاطئة، فافتح صفحة المزوّد قبل التقدير.
+- هل Unsloth مجانية، وهل تدعم النسخة المجانية تعدد المعالجات؟
+- مكتبة Unsloth الأساسية مجانية برخصة Apache-2.0 (واجهة Studio برخصة AGPL-3.0)، ويذكر README دعم تعدد المعالجات دون قيد مدفوع. لم نعثر على سعر معلن لأي فئة مدفوعة، فاعتبر الأرقام المتداولة غير مؤكدة.
+- لدى Together.ai يكلّف ضبط LoRA الخاضع للإشراف $0.34 لكل مليون رمز على Llama 3.1 8B و$1.05 على Qwen3.5 27B و$2.03 على Llama 3.3 70B، بحد أدنى $4.00 لهذه النماذج. والضبط الكامل $0.38 و$1.16 و$2.24. وتعرض Fireworks.ai تدريبًا بلا خوادم من $2.14 لكل مليون رمز مدرَّب، ومخصصًا من $8.00 لساعة المعالج.
+- ليس بحسب التوثيق. يصف README الأداة لمعالجات Apple Silicon. لإطار MLX واجهة CUDA على Linux، لكن على Windows أو Linux استخدم Unsloth أو Axolotl. وتوفّر Unsloth إصدارات macOS أيضًا، فلديك خياران على Mac.
+- أعلنت Rubrik استحواذها على Predibase في 25 يونيو 2025. ويرد predibase.com الآن بإعادة توجيه HTTP 301 إلى صفحة Agent Cloud لدى Rubrik بدل منتج مستقل. تأكد من التوفر لدى Rubrik قبل الاعتماد عليها.
+- لم نعثر على برنامج عمولة أو إحالة معلن لأي منهما. لا تكسب PromptQuorum شيئًا من روابط هذه الصفحة.
+- ما أفضل منصة للضبط الدقيق للنماذج اللغوية؟
+- يعتمد على من يشغّل حلقة التدريب. لمهمة مُدارة بسعر معلن لكل رمز ابدأ بـ Together.ai. ولحلقات خاصة أو تعلم معزز انظر Training API من Fireworks.ai أو Tinker. وإن لم يجز أن تغادر البيانات أجهزتك فاستخدم Unsloth أو Axolotl على معالجاتك.
+- ما النماذج مفتوحة المصدر الجيدة للضبط الدقيق؟
+- ابدأ صغيرًا: Llama 3.1 8B أو Qwen3.5 9B للتصنيف والاستخراج والصيغ الثابتة، ثم Qwen3.5 27B أو Gemma 4 31B أو Llama 3.3 70B إن أخفق الصغير في اختباراتك. وراجع الرخصة قبل التدريب.
+- Axolotl للتدريب متعدد العقد، وHugging Face TRL لمن يريد كتابة السكربت، وLLaMA-Factory حزمة لنماذج كثيرة، وMLX-LM على Apple Silicon. والخدمات المُدارة مثل Together.ai تغني عن العتاد.
+- هل ما زال الضبط الدقيق ممكنًا لدى OpenAI؟
+- ليس للمشاريع الجديدة. تتوقف OpenAI عن قبول مهام ذاتية جديدة في 15 ديسمبر 2026. وتبقى النماذج المضبوطة تعمل حتى إيقاف نماذجها الأساسية.
+- **استخدم Together.ai أو Fireworks.ai إن** كنت لا تريد امتلاك معالج — الخطوة التالية: احسب بياناتك بالسعر الحالي للنموذج والطريقة تحديدًا، ثم أضف تكلفة الخدمة.
+- [Unsloth — GitHub](https://github.com/unslothai/unsloth) — الرخصة والإصدارات وبيانات README عن العتاد والأنظمة
+- [Axolotl — GitHub](https://github.com/axolotl-ai-cloud/axolotl) — الرخصة والإصدارات وتعدد العقد والتوازي وطرق التدريب
+- [MLX-LM — GitHub](https://github.com/ml-explore/mlx-lm) — الرخصة والإصدارات وضبط LoRA والكامل والتدريب الموزّع
+- [Together AI — Pricing](https://www.together.ai/pricing) — أسعار الضبط لكل نموذج والحدود الدنيا وأسعار المعالجات
+- [Together AI — Docs](https://docs.together.ai/docs/fine-tuning/pricing) — قواعد الفوترة وتكلفة الخدمة
+- [Fireworks AI — Pricing](https://fireworks.ai/pricing) — أسعار Training API والمعالجات وبيان الخدمة
+- [Fireworks AI — Docs](https://docs.fireworks.ai/fine-tuning/managed-finetuning-intro) — إشعار بتوقف قبول مهام SFT وDPO المُدارة
+- [OpenAI — Deprecations](https://developers.openai.com/api/docs/deprecations) — مواعيد إنهاء الضبط ذاتي الخدمة
+- [TechCrunch — Predibase](https://techcrunch.com/2025/06/25/rubrik-acquires-predibase-to-accelerate-adoption-of-ai-agents/) — إعلان الاستحواذ في 25 يونيو 2025
+- [Rubrik — Press release](https://www.rubrik.com/company/newsroom/press-releases/25/rubrik-to-acquire-predibase-to-accelerate-agentic-ai-adoption) — إعلان المزوّد عن الاستحواذ
+- مقارنة Unsloth وAxolotl وMLX-LM للضبط المحلي بخدمتي Together.ai وFireworks.ai السحابيتين، بأسعار وتراخيص وقدرات من مصادر أولية.
+- أفضل أطر ومنصات ضبط النماذج اللغوية
+- ضبط مُدار بسعر معلن لكل رمز — LoRA من $0.34 لكل مليون رمز، وحد أدنى $4 للنماذج الصغيرة
+- Training API تُحاسب لكل رمز أو لساعة المعالج، بلا رسوم خدمة إضافية فوق النشر
+- Unsloth는 무료 오픈소스이며 멀티 GPU를 지원하고, Axolotl은 멀티노드 학습을 더하며, Together.ai의 LoRA 튜닝은 100만 토큰당 $0.34부터입니다.
+- **2026년 대부분의 개발자에게 가장 좋은 파인튜닝 프레임워크는 Unsloth입니다. Apache-2.0 라이브러리가 무료이고, 이제 멀티 GPU 구성과 함께 NVIDIA·AMD·Intel·CPU·Vulkan 백엔드를 Windows·Linux·WSL·macOS에서 지원하며 데스크톱 앱도 제공합니다. 한 대로 부족해지면 Axolotl이 더 나은 선택입니다. README에 멀티노드 학습과 함께 ND 병렬이 문서화되어 있고 정렬 기법의 폭도 셋 중 가장 넓기 때문입니다. MLX-LM은 Apple Silicon에서 가장 가벼운 선택지로,
+- **토큰 단가가 공개된 클라우드 작업:** Together.ai — LoRA 100만 토큰당 $0.34부터, 소형 모델 최소 $4
+- **자체 학습 루프용 클라우드:** Fireworks.ai Training API — 배포 비용 외 추가 서빙 요금 없음
+- 어떤 오픈 웨이트 모델을 파인튜닝할 수 있습니까?
+- **Unsloth** — GitHub 스타 ${st_ko('unsloth')}, 코어는 Apache-2.0(Studio UI는 AGPL-3.0)입니다. README는 멀티 GPU, NVIDIA·AMD·Intel GPU, CPU, Vulkan 백엔드를 Windows·Linux·WSL·macOS에서 지원한다고 밝히며 데스크톱 빌드도 있습니다.
+- **Axolotl** — 스타 12.8k, Apache-2.0. 멀티노드 학습(Torchrun, Ray), ND 병렬, NVIDIA 또는 AMD GPU에서의 다양한 학습 기법을 문서화합니다.
+- **MLX-LM** — 스타 ${st_ko('mlx-lm')}, MIT, Apple의 \`ml-explore\` 조직에서 공개합니다. Apple Silicon에서 LoRA와 전체 파인튜닝을 지원하며 \`mx.distributed\`로 분산 학습도 가능합니다.
+- **Together.ai** — 모델별 요금입니다. 지도 LoRA 파인튜닝은 100만 토큰당 Llama 3.1 8B $0.34, Llama 3.3 70B $2.03이며, 전체 파인튜닝은 $0.38과 $2.24입니다. 이들 작업에는 최소 $4.00가 적용됩니다.
+- **Fireworks.ai** — 공식 문서에 따르면 관리형 SFT와 DPO는 새 작업을 더 받지 않습니다. 이제 Training API로 학습하며, 공유 서버리스는 토큰당, 전용 GPU는 시간당 $8.00부터입니다.
+- **OpenAI**는 2026년 12월 15일부터 새로운 셀프서비스 파인튜닝 작업을 받지 않으므로 신규 프로젝트의 선택지가 아닙니다.
+- **Predibase**는 더 이상 독립 제품이 아닙니다. Rubrik이 2025년 6월 25일 인수를 발표했고 predibase.com은 Rubrik의 Agent Cloud 페이지로 리디렉션됩니다.
+- Together.ai와 Fireworks.ai의 공개 제휴·추천 프로그램은 찾지 못했습니다. 이 페이지의 링크는 모두 무보수입니다.
+- **GPU가 없고 빌리고 싶지도 않은 경우** → 공개 토큰 단가의 관리형 작업은 Together.ai, 학습 루프를 직접 작성한다면 Fireworks.ai의 Training API가 적합합니다.
+- LoRA SFT 100만 토큰당 $0.34부터(Llama 3.1 8B), 최소 $4
+- Training API 토큰당 과금 또는 GPU 시간당 $8.00부터
+- **Unsloth, Axolotl, MLX-LM은 로컬 파인튜닝의 강력한 세 가지 선택지이며 경계가 달라졌습니다.** Unsloth는 CUDA GPU 한 장을 훨씬 넘어섰고, Axolotl의 강점은 분산 학습의 깊이이며, MLX-LM은 Apple Silicon의 가벼운 선택지입니다. 셋 모두 무료 오픈소스이고 데이터를 클라우드 사업자에게 보내지 않고 학습할 수 있습니다.\n\n라이선스, 스타 수, 릴리스는 각 프로젝트의 GitHub 저장소에서, 기능 설명은 각 README에서 가져왔습니다.
+- 과거 비교 글에는 멀티 GPU가 Unsloth의 유료 기능이라거나 Axolotl이 NVIDIA 전용이라는 설명이 있습니다. 현재 README는 둘 다 사실이 아니라고 보여 주므로 글의 날짜를 확인하십시오.
+- Unsloth는 어텐션과 그래디언트 커널을 다시 작성해 VRAM 사용을 줄이고 LoRA·QLoRA 학습을 빠르게 합니다. 프로젝트는 VRAM을 70% 덜 쓰며 2배 빠르다고 밝히지만 이는 개발사 수치이며 PromptQuorum은 검증하지 않았습니다. README는 NVIDIA·AMD·Intel GPU, CPU, Vulkan의 멀티 GPU를 Windows·Linux·WSL·macOS에서 지원한다고 하며 LoRA, QLoRA, 전체 파인튜닝, 사전학습, GRPO, DPO, FP8을 나열합니다. 데스크톱 앱, Studio 웹 UI, Op
+- Unsloth 유료 등급의 공개 가격은 찾지 못했으므로 다른 곳의 금액은 미확인으로 보아야 합니다
+- 무료, 코어 Apache-2.0·Studio UI AGPL-3.0
+- 요구 사항이 NVIDIA 또는 AMD GPU이므로 Apple Silicon이나 Intel GPU용은 아닙니다
+- MLX-LM은 MLX로 Apple Silicon에서 텍스트 생성과 언어 모델 파인튜닝을 수행하는 Python 패키지입니다. Hugging Face Hub와 연동되고 모델 양자화와 업로드를 지원하며, 양자화 모델을 포함한 저랭크 및 전체 파인튜닝이 가능합니다. 분산 추론과 학습은 `mx.distributed`를 사용합니다. 기반인 MLX 프레임워크에는 Linux용 CUDA 백엔드가 있지만 MLX-LM README는 Apple Silicon용으로 설명하므로 다른 플랫폼은 지원 대상이 아니라고 보십시오.
+- 문서상 Apple Silicon용입니다. Windows나 Linux에서는 Unsloth 또는 Axolotl을 사용하십시오
+- 스타 ${st_ko('mlx-lm')}로 셋 중 커뮤니티가 가장 작아 예제가 적습니다
+- **Together.ai는 모델별 토큰 단가를 공개하고, Fireworks.ai는 이제 Training API를 통해 학습을 판매합니다.** 요금은 각 사의 공개 요금 페이지 기준이며 2026년 12월 13일에 확인했습니다. 학습과 서빙은 따로 과금됩니다.
+- **선호 튜닝(DPO)**은 Together.ai에서 SFT 단가의 약 2.5배입니다. Llama 3.1 8B LoRA는 100만 토큰당 $0.84입니다.
+- **Together.ai 서빙**은 전용 엔드포인트 하드웨어를 분 단위로 과금하며, 학습과 별도로 중지하거나 삭제할 때까지 이어집니다.
+- **Fireworks Serverless Training API**는 프리필, 샘플링, 학습 토큰에 과금합니다. 학습 단가 예시(100만당)는 Qwen 3.6 35B A3B $2.14, Qwen 3.8 27B $4.103, DeepSeek V4.1 Flash $4.98입니다.
+- **Fireworks Dedicated Training**은 GPU 시간당 $8.00(H100 또는 H200)부터이며 전체 파라미터 학습과 긴 컨텍스트를 지원합니다.
+- **Fireworks 서빙:** 요금 페이지는 학습한 모델의 서빙에 배포 비용(GPU 초 단위)과 학습 작업 외 추가 요금이 없다고 밝힙니다.
+- Together.ai "16B까지 $0.48"이나 Fireworks.ai "16B까지 $0.50" 같은 과거 구간표는 현재 두 요금 페이지와 맞지 않습니다. 예산은 공급사 페이지를 기준으로 잡으십시오.
+- 미리 금액을 계산할 수 있는 관리형 작업은 Together.ai, 학습 루프를 직접 제어하거나 강화학습 후 같은 플랫폼에서 서빙하려면 Fireworks.ai를 선택하십시오.
+- **Predibase는 더 이상 독립적인 셀프서비스 파인튜닝 플랫폼이 아니며, 여전히 가입을 안내하는 글은 오래된 정보입니다.** Rubrik은 2025년 6월 25일 인수를 발표했고 TechCrunch가 보도했으며 Rubrik 뉴스룸에서도 확인됩니다.\n\npredibase.com은 HTTP 301 영구 리디렉션으로 Rubrik의 Agent Cloud 제품 페이지로 연결됩니다. 해당 페이지의 제공 내용에 대해서는 주장하지 않습니다. Predibase 방식의 관리형 서비스가 필요하면 무엇이 남았는지 Rubrik에 문의하십시오.
+- 어떤 오픈 웨이트 모델을 파인튜닝할 수 있습니까?
+- **자신의 테스트 세트를 통과하는 가장 작은 오픈 웨이트 모델을 고르고 학습 전에 라이선스를 확인하십시오.** 큰 모델일수록 토큰 단가가 높고 서빙에 더 많은 메모리가 필요합니다. 아래 모델은 모두 Together.ai 파인튜닝 요금표에 있으며 PromptQuorum은 이들의 튜닝을 검증하지 않았습니다.
+- **Llama 3.1 8B 또는 Qwen3.5 9B** — 100만 토큰당 $0.34의 저비용 출발점입니다. Qwen3.5 9B는 Apache-2.0, Llama는 Meta 커뮤니티 라이선스입니다.
+- **Qwen3.5 27B 또는 Gemma 4 31B** — 중형 모델로 100만 토큰당 $1.05이며 둘 다 Apache-2.0입니다.
+- **gpt-oss-20B** — OpenAI의 오픈 웨이트 모델로 Apache-2.0, 100만 토큰당 $0.40입니다.
+- **Llama 3.3 70B** — 소형 모델이 실패하는 작업용이며 100만 토큰당 $2.03, Llama 3.3 커뮤니티 라이선스입니다.
+- **Unsloth에 가장 가까운 무료 대안은 Axolotl, Hugging Face TRL, LLaMA-Factory이며 관리형 대안은 클라우드 사업자입니다.** PromptQuorum은 이 목록의 서비스를 검증하지 않았습니다.
+- **[Hugging Face TRL](https://github.com/huggingface/trl)** — SFT, DPO, GRPO 트레이너를 제공하는 Apache-2.0 라이브러리로 스크립트와 GPU는 직접 준비합니다.
+- **[LLaMA-Factory](https://github.com/hiyouga/LlamaFactory)** — 다양한 오픈 웨이트 및 비전-언어 모델을 튜닝하는 Apache-2.0 툴킷입니다.
+- **[Tinker](https://thinkingmachines.ai/tinker/)**(Thinking Machines Lab) — 토큰당 과금 학습 API로, 루프는 사용자가 제어하고 GPU는 사업자가 운영합니다.
+- **[Amazon Bedrock](https://docs.aws.amazon.com/bedrock/latest/userguide/custom-models.html), [Google Cloud](https://docs.cloud.google.com/gemini/platform/models/capabilities/tuning), [Microsoft Foundry](https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/fine-tuning-overview)** — 기존 클라우
+- **OpenAI** — 2026년 12월 15일에 [신규 셀프서비스 작업을 종료](https://developers.openai.com/api/docs/deprecations)합니다. 이미 튜닝한 모델은 기본 모델이 종료될 때까지 동작합니다.
+- **작은 지시 튜닝 작업은 클라우드에서 몇 달러, 보유한 GPU에서는 전기료 수준이므로 설정 시간이 결정 요인이 되는 경우가 많습니다.** 평균 300토큰 예제 1만 건이면 학습 토큰 300만 개, 3에폭 처리량은 약 900만 개입니다. 표는 위 공개 단가로 계산했습니다.
+- Together.ai, LoRA, Llama 3.1 8B
+- Together.ai, 전체 SFT, Llama 3.1 8B
+- Together.ai, LoRA, Llama 3.3 70B
+- Fireworks.ai, Qwen 3.6 35B A3B
+- **튜닝한 모델을 운영에 올리는 스타트업** → 관리형 작업과 전용 엔드포인트는 Together.ai, 자체 학습 루프를 운영할 수 있고 같은 플랫폼에서 서빙하려면 Fireworks.ai입니다. [운영 환경에서 로컬 LLM 실행](/ko/local-llms/scaling-local-llms-enterprise)도 참고하십시오.
+- 클라우드 파인튜닝은 학습 데이터를 작업을 실행하는 쪽에 업로드합니다. 따라서 로컬과 클라우드의 선택은 비용뿐 아니라 데이터 거버넌스 결정입니다. 이 내용은 법률 자문이 아닙니다.
+- **유럽연합:** 고객 기록이나 지원 티켓으로 만든 학습 세트에는 GDPR상 개인정보가 포함될 수 있습니다. 미국에서 운영하는 서비스라면 처리 위탁 계약(제28조)과 유효한 이전 근거(제44~49조)가 필요합니다. 가중치에 흡수된 내용은 프롬프트 하나보다 삭제하기 어렵습니다. 로컬 학습은 데이터를 자체 장비에 둡니다.
+- **일본:** 저작권법 제30조의4는 기계학습에 비교적 관대하므로 실제 제약은 거버넌스인 경우가 많습니다. Axolotl YAML 같은 학습 설정을 버전 관리하면 어떤 데이터가 어떤 체크포인트를 만들었는지 보이기 쉽습니다.
+- **중국:** 데이터 보안법(数据安全法)과 CAC의 국외 이전 규정은 자체 말뭉치를 해외 플랫폼에 보내는 것을 제한할 수 있습니다. 법률 전문가에게 확인하십시오. 오픈 웨이트 모델을 로컬에서 학습하면 이전이 발생하지 않습니다. [중국에서 로컬 LLM 실행](/ko/local-llms/deepseek-local-china-data-privacy-2026)을 참고하십시오.
+- 학습 데이터가 어디로 갔는지 설명해야 한다면 직접 통제하는 인프라에서 파인튜닝하십시오.
+- Together.ai는 이제 모델별로 과금하고 Fireworks.ai는 새 관리형 SFT·DPO 작업을 받지 않습니다. 과거 비교 글의 구간 요금을 옮기면 예산이 틀리므로 견적 전에 공급사 페이지를 여십시오.
+- Unsloth는 무료이며 무료 버전도 멀티 GPU를 지원합니까?
+- Unsloth 코어 라이브러리는 Apache-2.0으로 무료이며(Studio UI는 AGPL-3.0) README는 유료 제한 없이 멀티 GPU 지원을 명시합니다. 유료 등급의 공개 가격은 찾지 못했으므로 다른 곳의 금액은 미확인입니다.
+- Together.ai의 지도 LoRA 파인튜닝은 100만 토큰당 Llama 3.1 8B $0.34, Qwen3.5 27B $1.05, Llama 3.3 70B $2.03이며 이들 모델의 최소 금액은 $4.00입니다. 전체 파인튜닝은 $0.38, $1.16, $2.24입니다. Fireworks.ai는 서버리스 학습을 학습 100만 토큰당 $2.14부터, 전용 학습을 GPU 시간당 $8.00부터 게시합니다.
+- 문서상 지원 대상이 아닙니다. MLX-LM README는 Apple Silicon용으로 설명합니다. MLX 프레임워크에는 Linux CUDA 백엔드가 있지만 Windows나 Linux에서는 Unsloth 또는 Axolotl을 사용하십시오. Unsloth는 macOS 빌드도 제공하므로 Mac에서는 선택할 수 있습니다.
+- Rubrik은 2025년 6월 25일 Predibase 인수를 발표했습니다. 현재 predibase.com은 독립 제품이 아니라 Rubrik의 Agent Cloud 페이지로 HTTP 301 리디렉션합니다. 의존하기 전에 Rubrik에 제공 여부를 확인하십시오.
+- 두 곳 모두 공개 제휴·추천 프로그램을 찾지 못했습니다. PromptQuorum은 이 페이지의 링크로 수익을 얻지 않습니다.
+- LLM 파인튜닝에 가장 좋은 플랫폼은 무엇입니까?
+- 누가 학습 루프를 운영하느냐에 달려 있습니다. 공개 토큰 단가의 관리형 작업은 Together.ai부터 시작하십시오. 자체 루프나 강화학습은 Fireworks.ai Training API나 Tinker를 살펴보십시오. 데이터가 장비를 벗어날 수 없다면 보유 GPU에서 Unsloth나 Axolotl을 사용하십시오.
+- 파인튜닝에 적합한 오픈소스 모델은 무엇입니까?
+- 작게 시작하십시오. 분류, 추출, 고정 출력 형식은 Llama 3.1 8B나 Qwen3.5 9B, 테스트를 통과하지 못하면 Qwen3.5 27B, Gemma 4 31B, Llama 3.3 70B입니다. 학습 전에 라이선스를 확인하십시오.
+- 멀티노드는 Axolotl, 학습 스크립트를 직접 쓰려면 Hugging Face TRL, 여러 모델용 툴킷은 LLaMA-Factory, Apple Silicon은 MLX-LM입니다. Together.ai 같은 관리형 서비스는 하드웨어가 필요 없습니다.
+- 지금도 OpenAI에서 파인튜닝할 수 있습니까?
+- 신규 프로젝트는 불가능합니다. OpenAI는 2026년 12월 15일부터 새 셀프서비스 작업을 받지 않습니다. 이미 튜닝한 모델은 기본 모델이 종료될 때까지 제공됩니다.
+- **GPU를 보유하고 싶지 않다면 Together.ai 또는 Fireworks.ai** — 다음 단계: 사용할 모델과 기법의 현재 단가로 데이터 비용을 계산하고 서빙 비용을 더하십시오.
+- [Unsloth — GitHub](https://github.com/unslothai/unsloth) — 라이선스, 릴리스, 하드웨어·OS에 관한 README 설명
+- [Axolotl — GitHub](https://github.com/axolotl-ai-cloud/axolotl) — 라이선스, 릴리스, 멀티노드, ND 병렬, 학습 기법
+- [MLX-LM — GitHub](https://github.com/ml-explore/mlx-lm) — 라이선스, 릴리스, LoRA 및 전체 파인튜닝, 분산 학습
+- [Together AI — Pricing](https://www.together.ai/pricing) — 모델별 파인튜닝 요금, 최소 금액, GPU 가격
+- [Together AI — Docs](https://docs.together.ai/docs/fine-tuning/pricing) — 과금 규칙과 서빙 비용
+- [Fireworks AI — Pricing](https://fireworks.ai/pricing) — Training API 요금, GPU 가격, 서빙 안내
+- [Fireworks AI — Docs](https://docs.fireworks.ai/fine-tuning/managed-finetuning-intro) — 관리형 SFT·DPO 신규 접수 중단 공지
+- [OpenAI — Deprecations](https://developers.openai.com/api/docs/deprecations) — 셀프서비스 파인튜닝 종료 일정
+- [TechCrunch — Predibase](https://techcrunch.com/2025/06/25/rubrik-acquires-predibase-to-accelerate-adoption-of-ai-agents/) — 2025년 6월 25일 인수 발표
+- [Rubrik — Press release](https://www.rubrik.com/company/newsroom/press-releases/25/rubrik-to-acquire-predibase-to-accelerate-agentic-ai-adoption) — 공급사의 인수 발표
+- 로컬 파인튜닝 도구 Unsloth, Axolotl, MLX-LM과 클라우드 서비스 Together.ai, Fireworks.ai를 1차 자료의 요금, 라이선스, 기능으로 비교합니다.
+- 토큰 단가가 공개된 관리형 파인튜닝 — LoRA 100만 토큰당 $0.34부터, 소형 모델 최소 $4
+- 토큰당 또는 GPU 시간당 과금하는 Training API, 배포 비용 외 추가 서빙 요금 없음
