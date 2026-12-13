@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -510,9 +510,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Backends:** Open WebUI, LibreChat (beta), direct OpenAI-compatible endpoints, Ollama, OpenRouter and Hermes agents; only on iPhone, Apple\'s on-device model (iOS 26) runs on the phone itself.',
           '**Features:** Streaming chat, file and image attachments, voice input and a voice-call mode, home-screen widgets and a share sheet.',
-          '**Requirements and price:** iOS 16.0+ (Apple\'s on-device model needs iOS 26). Paid on the App Store ($3.99 on the US storefront); the website says the app is free, and the sources do not explain the difference.',
+          '**Requirements and price:** iOS 16.0+ (Apple\'s on-device model needs iOS 26). Paid on the App Store ($3.99 on the US storefront; 3,99 € in Germany, France and Spain); on Google Play the Android app is free.',
           '**Privacy and licence:** The privacy policy says no backend of the developer receives your content; an optional push relay carries only encrypted notifications. GPL-3.0 source code.',
-          '**Install path:** App Store. The App Store lists version 4.3.1, released on 11 November 2026.',
+          '**Install path:** App Store. The App Store lists version 4.3.2, released on 23 November 2026; the newest GitHub release is 4.3.4 (8 December 2026).',
         ],
         callouts: [
           {
@@ -766,7 +766,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -1267,9 +1267,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Backends:** Open WebUI, LibreChat (Beta), direkte OpenAI-kompatible Endpunkte, Ollama, OpenRouter und Hermes-Agenten; nur auf dem iPhone läuft Apples On-Device-Modell (iOS 26) auf dem Telefon selbst.',
           '**Funktionen:** Streaming-Chat, Datei- und Bildanhänge, Spracheingabe und Sprachanruf-Modus, Widgets auf dem Startbildschirm und ein Teilen-Menü.',
-          '**Anforderungen und Preis:** iOS 16.0 oder neuer (Apples On-Device-Modell braucht iOS 26). Im App Store kostenpflichtig (3,99 € im deutschen Store); die Website nennt die App kostenlos, und die Quellen erklären den Unterschied nicht.',
+          '**Anforderungen und Preis:** iOS 16.0 oder neuer (Apples On-Device-Modell braucht iOS 26). Im App Store kostenpflichtig (3,99 € im deutschen Store); bei Google Play ist die Android-App kostenlos.',
           '**Datenschutz und Lizenz:** Laut Datenschutzerklärung erhält kein Backend des Entwicklers Ihre Inhalte; ein optionales Push-Relay leitet nur verschlüsselte Benachrichtigungen weiter. Quellcode unter GPL-3.0.',
-          '**Installationsweg:** App Store. Der App Store nennt Version 4.3.1, veröffentlicht am 11. November 2026.',
+          '**Installationsweg:** App Store. Der App Store nennt Version 4.3.2, veröffentlicht am 23. November 2026; das neueste GitHub-Release ist 4.3.4 (8. Dezember 2026).',
         ],
         callouts: [
           {
@@ -1531,7 +1531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -2032,9 +2032,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**接続先：**Open WebUI、LibreChat（ベータ）、OpenAI互換エンドポイントへの直接接続、Ollama、OpenRouter、Hermesエージェント。スマートフォン上で動くのは、iPhoneのAppleオンデバイスモデル（iOS 26）だけです。',
           '**機能：**ストリーミングチャット、ファイルと画像の添付、音声入力と音声通話モード、ホーム画面ウィジェット、共有シート。',
-          '**動作要件と価格：**iOS 16.0以降（AppleのオンデバイスモデルにはiOS 26が必要）。App Storeでは有料（日本のApp Storeで¥600）で、公式サイトは無料としており、この違いは情報源では説明されていません。',
+          '**動作要件と価格：**iOS 16.0以降（AppleのオンデバイスモデルにはiOS 26が必要）。App Storeでは有料（日本のApp Storeで¥600）です。Google PlayのAndroid版は無料です。',
           '**プライバシーとライセンス：**プライバシーポリシーは、開発者のバックエンドがコンテンツを受け取ることはないとしており、任意のプッシュリレーは暗号化済みの通知だけを中継します。ソースコードはGPL-3.0です。',
-          '**入手経路：**App Store。App Storeにはバージョン4.3.1（2026年11月11日公開）と表示されています。',
+          '**入手経路：**App Store。App Storeにはバージョン4.3.2（2026年11月23日公開）と表示されています。GitHubの最新リリースは4.3.4（2026年12月8日）です。',
         ],
         callouts: [
           {
@@ -2288,7 +2288,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -2789,9 +2789,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Serveurs :** Open WebUI, LibreChat (bêta), points d’accès directs compatibles OpenAI, Ollama, OpenRouter et agents Hermes ; seul l’iPhone exécute le modèle sur l’appareil d’Apple (iOS 26) sur le téléphone lui-même.',
           '**Fonctions :** Chat en streaming, pièces jointes fichiers et images, saisie vocale et mode appel vocal, widgets sur l’écran d’accueil et feuille de partage.',
-          '**Configuration et prix :** iOS 16.0 ou ultérieur (le modèle sur l’appareil d’Apple exige iOS 26). Payant sur l’App Store (3,99 € sur le store français) ; le site dit que l’appli est gratuite, et les sources n’expliquent pas l’écart.',
+          '**Configuration et prix :** iOS 16.0 ou ultérieur (le modèle sur l’appareil d’Apple exige iOS 26). Payant sur l’App Store (3,99 € sur le store français) ; sur Google Play, l’appli Android est gratuite.',
           '**Confidentialité et licence :** La politique de confidentialité indique qu’aucun serveur du développeur ne reçoit vos contenus ; un relais push facultatif ne transporte que des notifications chiffrées. Code source sous GPL-3.0.',
-          '**Voie d’installation :** App Store. L’App Store indique la version 4.3.1, publiée le 11 novembre 2026.',
+          '**Voie d’installation :** App Store. L’App Store indique la version 4.3.2, publiée le 23 novembre 2026 ; la dernière version sur GitHub est la 4.3.4 (8 décembre 2026).',
         ],
         callouts: [
           {
@@ -3045,7 +3045,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -3546,9 +3546,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**后端：**Open WebUI、LibreChat（测试版）、直连兼容 OpenAI 的接口、Ollama、OpenRouter 和 Hermes 智能体；只有 iPhone 上的 Apple 设备端模型（iOS 26）在手机本机运行。',
           '**功能：**流式聊天、文件和图片附件、语音输入和语音通话模式、主屏幕小组件和分享菜单。',
-          '**要求与价格：**iOS 16.0 或更高（Apple 设备端模型需要 iOS 26）。App Store 中为付费下载（美国区 $3.99）；官网称该应用免费，资料没有解释这一差异。',
+          '**要求与价格：**iOS 16.0 或更高（Apple 设备端模型需要 iOS 26）。App Store 中为付费下载（美国区 $3.99）；Google Play 上的 Android 版免费。',
           '**隐私与许可：**隐私政策称开发者没有任何后端接收你的内容；可选的推送中继只转发加密通知。源代码为 GPL-3.0。',
-          '**安装途径：**App Store。App Store 显示 4.3.1 版，发布于 2026 年 11 月 11 日。',
+          '**安装途径：**App Store。App Store 显示 4.3.2 版，发布于 2026 年 11 月 23 日；GitHub 上的最新版本是 4.3.4（2026 年 12 月 8 日）。',
         ],
         callouts: [
           {
@@ -3802,7 +3802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -4303,9 +4303,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Backends:** Open WebUI, LibreChat (beta), endpoints directos compatibles con OpenAI, Ollama, OpenRouter y agentes Hermes; solo en iPhone, el modelo en el dispositivo de Apple (iOS 26) se ejecuta en el propio teléfono.',
           '**Funciones:** Chat con streaming, archivos e imágenes adjuntos, entrada de voz y modo de llamada de voz, widgets en la pantalla de inicio y menú de compartir.',
-          '**Requisitos y precio:** iOS 16.0 o posterior (el modelo en el dispositivo de Apple requiere iOS 26). De pago en la App Store (3,99 € en la tienda de España); el sitio web dice que la app es gratis, y las fuentes no explican la diferencia.',
+          '**Requisitos y precio:** iOS 16.0 o posterior (el modelo en el dispositivo de Apple requiere iOS 26). De pago en la App Store (3,99 € en la tienda de España); en Google Play la app para Android es gratis.',
           '**Privacidad y licencia:** La política de privacidad dice que ningún backend del desarrollador recibe tu contenido; un relé push opcional solo transporta notificaciones cifradas. Código fuente bajo GPL-3.0.',
-          '**Vía de instalación:** App Store. La App Store indica la versión 4.3.1, publicada el 11 de noviembre de 2026.',
+          '**Vía de instalación:** App Store. La App Store indica la versión 4.3.2, publicada el 23 de noviembre de 2026; la versión más reciente en GitHub es la 4.3.4 (8 de diciembre de 2026).',
         ],
         callouts: [
           {
@@ -4559,7 +4559,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -5062,9 +5062,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**백엔드:** Open WebUI, LibreChat(베타), OpenAI 호환 엔드포인트 직접 연결, Ollama, OpenRouter, Hermes 에이전트. 휴대폰 자체에서 실행되는 것은 iPhone의 Apple 기기 내 모델(iOS 26)뿐입니다.',
           '**기능:** 스트리밍 채팅, 파일·이미지 첨부, 음성 입력과 음성 통화 모드, 홈 화면 위젯, 공유 시트.',
-          '**요구 사항과 가격:** iOS 16.0 이상(Apple 기기 내 모델은 iOS 26 필요). App Store에서는 유료(한국 App Store ₩6,600)이며 웹사이트는 무료라고 하는데, 출처는 이 차이를 설명하지 않습니다.',
+          '**요구 사항과 가격:** iOS 16.0 이상(Apple 기기 내 모델은 iOS 26 필요). App Store에서는 유료(한국 App Store ₩6,600)이며, Google Play의 Android 앱은 무료입니다.',
           '**개인정보와 라이선스:** 개인정보 처리방침은 개발자의 백엔드가 콘텐츠를 받지 않으며 선택형 푸시 릴레이는 암호화된 알림만 전달한다고 밝힙니다. 소스 코드는 GPL-3.0입니다.',
-          '**설치 경로:** App Store. App Store에는 2026년 11월 11일에 출시된 버전 4.3.1이 표시됩니다.',
+          '**설치 경로:** App Store. App Store에는 2026년 11월 23일에 출시된 버전 4.3.2가 표시됩니다. GitHub의 최신 릴리스는 4.3.4(2026년 12월 8일)입니다.',
         ],
         callouts: [
           {
@@ -5321,7 +5321,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -5822,9 +5822,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Backends:** Open WebUI, LibreChat (beta), endpoints diretos compatíveis com OpenAI, Ollama, OpenRouter e agentes Hermes; só no iPhone o modelo no aparelho da Apple (iOS 26) roda no próprio celular.',
           '**Recursos:** Chat com streaming, anexos de arquivos e imagens, entrada por voz e modo de chamada de voz, widgets na tela inicial e menu de compartilhamento.',
-          '**Requisitos e preço:** iOS 16.0 ou superior (o modelo no aparelho da Apple exige iOS 26). Pago na App Store (R$ 24,90 na loja do Brasil); o site diz que o app é grátis, e as fontes não explicam a diferença.',
+          '**Requisitos e preço:** iOS 16.0 ou superior (o modelo no aparelho da Apple exige iOS 26). Pago na App Store (R$ 24,90 na loja do Brasil); no Google Play o app Android é grátis.',
           '**Privacidade e licença:** A política de privacidade diz que nenhum backend do desenvolvedor recebe o seu conteúdo; um relé push opcional só transporta notificações criptografadas. Código-fonte sob GPL-3.0.',
-          '**Caminho de instalação:** App Store. A App Store indica a versão 4.3.1, lançada em 11 de novembro de 2026.',
+          '**Caminho de instalação:** App Store. A App Store indica a versão 4.3.2, lançada em 23 de novembro de 2026; a versão mais recente no GitHub é a 4.3.4 (8 de dezembro de 2026).',
         ],
         callouts: [
           {
@@ -6078,7 +6078,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-05-08',
-    dateModified: '2026-12-12',
+    dateModified: '2026-12-13',
     last_full_refresh: '2026-10-23',
     next_refresh_due: '2027-04-23',
     theme: 'Mobile & Edge LLMs',
@@ -6579,9 +6579,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**الخوادم:** Open WebUI وLibreChat (تجريبي) ونقاط نهاية مباشرة متوافقة مع OpenAI وOllama وOpenRouter ووكلاء Hermes؛ وعلى iPhone فقط يعمل نموذج Apple على الجهاز (iOS 26) على الهاتف نفسه.',
           '**الميزات:** دردشة ببث مباشر، ومرفقات الملفات والصور، وإدخال صوتي ووضع مكالمة صوتية، وأدوات على الشاشة الرئيسية، وقائمة مشاركة.',
-          '**المتطلبات والسعر:** iOS 16.0 أو أحدث (نموذج Apple على الجهاز يتطلب iOS 26). مدفوع في App Store (3.99 دولارًا في المتجر الأمريكي)؛ ويقول الموقع إن التطبيق مجاني، ولا تشرح المصادر هذا الفرق.',
+          '**المتطلبات والسعر:** iOS 16.0 أو أحدث (نموذج Apple على الجهاز يتطلب iOS 26). مدفوع في App Store (3.99 دولارًا في المتجر الأمريكي)؛ أما تطبيق Android على Google Play فمجاني.',
           '**الخصوصية والترخيص:** تقول سياسة الخصوصية إن أي خادم للمطوّر لا يستقبل محتواك؛ ولا ينقل مرحّل الإشعارات الاختياري سوى إشعارات مشفّرة. الشيفرة المصدرية بترخيص GPL-3.0.',
-          '**طريقة التثبيت:** App Store. يذكر App Store الإصدار 4.3.1 الذي صدر في 11 نوفمبر 2026.',
+          '**طريقة التثبيت:** App Store. يذكر App Store الإصدار 4.3.2 الذي صدر في 23 نوفمبر 2026؛ وأحدث إصدار على GitHub هو 4.3.4 (8 ديسمبر 2026).',
         ],
         callouts: [
           {
