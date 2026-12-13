@@ -1,0 +1,233 @@
+
+## 2026-12-13 (vs origin/main)
+- History of home automation and smart homes: ECHO IV (1966), X10 (1975), Z-Wave, Zigbee, Nest and Echo, Matter 1.6, and the swing back to local AI.
+- **ECHO IV, a one-off home computer built in 1966 by Westinghouse engineer Jim Sutherland, is often cited as the first smart home: it was designed to control household systems, but it never reached the market.** Home automation as a product category only began about a decade later.
+- **Earlier roots (1885):** Albert Butz patented a furnace regulator, a forerunner of the modern thermostat, and launched the company that became Honeywell.
+- **X10 (1975):** developed by Pico Electronics, it let switches and modules communicate over powerlines. From 1978, RadioShack and Sears sold X10 gear in their stores.
+- **Z-Wave (2004):** a low-power mesh protocol for home-control devices. The Danish company Zensys introduced it in 1999, and adoption grew in North America around 2005, when the Z-Wave Alliance formed.
+- Later releases: Matter 1.5.1 (March 2026) made camera streaming more efficient, and Matter 1.6 (June 2026) added NFC-based setup and Joint Fabric, which lets several controllers share one Matter network.
+- Concrete cases: Nest shut down the Revolv hub in May 2016. Insteon went offline reportedly without notice in April 2022; new owners restored services in October 2022. Google ended app support for 1st- and 2nd-generation Nest Learning Thermostats on October 25, 2025; on-device controls and schedules 
+- Notable cases are the Revolv hub (shut down by Nest in May 2016), Insteon (offline reportedly without notice in April 2022, restored by new owners in October 2022) and Nest Learning Thermostats of the 1st and 2nd generation (app and remote control ended October 25, 2025; on-device controls still wor
+- When did smart devices first appear?
+- Early steps came before the consumer products. ECHO IV automated parts of one house from 1966, X10 put remote-controlled modules in shops in 1978, and in the early 1980s a Coke machine at Carnegie Mellon University could report its contents over a network, which IBM describes as the first IoT device
+- What role did Honeywell play in smart home history?
+- Honeywell\'s line starts with Albert Butz\'s 1885 furnace regulator, a forerunner of the thermostat. In 1969 Neiman Marcus offered the Honeywell-based Kitchen Computer. In 2018 Honeywell spun off its Homes business as Resideo, so today\'s connected-home products under the Honeywell Home name come fr
+- [What Is a Smart Home?](/smart-home/what-is-a-smart-home) — the basics behind the terms in this history
+- [Computer History Museum: The ECHO IV Home Computer: 50 Years Later](https://computerhistory.org/blog/the-echo-iv-home-computer-50-years-later/)
+- [Honeywell: company history since 1885](https://www.honeywell.com/us/en/company/history)
+- [Honeywell: completion of the Resideo spin-off (2018)](https://www.honeywell.com/us/en/press/2018/10/honeywell-completes-spin-off-of-resideo-technologies-incpt)
+- [Wikipedia: Honeywell 316 and the Kitchen Computer](https://en.wikipedia.org/wiki/Honeywell_316)
+- [Wikipedia: X10](https://en.wikipedia.org/wiki/X10_%28industry_standard%29)
+- [Wikipedia: Z-Wave](https://en.wikipedia.org/wiki/Z-Wave)
+- [Wikipedia: Insteon](https://en.wikipedia.org/wiki/Insteon)
+- [Wikipedia: Revolv](https://en.wikipedia.org/wiki/Revolv)
+- [Google Nest Help: end of support for 1st and 2nd gen thermostats](https://support.google.com/googlenest/answer/16233096)
+- [IBM: the first IoT device](https://www.ibm.com/think/topics/iot-first-device)
+- [Wikipedia: Matter](https://en.wikipedia.org/wiki/Matter_%28standard%29)
+- [MacRumors: Matter 1.6 announcement](https://www.macrumors.com/2026/06/17/matter-1-6-specification/)
+- History of home automation and smart homes: ECHO IV (1966), X10 (1975), Z-Wave, Zigbee, Nest and Echo, Matter 1.6, and the swing back to local AI.
+- تاريخ أتمتة المنزل والمنازل الذكية: ECHO IV (1966) وX10 (1975) وZ-Wave وZigbee وNest وEcho وMatter 1.6 والعودة إلى الذكاء الاصطناعي المحلي.
+- **كثيرًا ما يُذكر ECHO IV، وهو حاسوب منزلي فريد بناه عام 1966 المهندس في Westinghouse جيم ساذرلاند، بوصفه أول منزل ذكي: صُمِّم للتحكم في أنظمة المنزل، لكنه لم يصل إلى السوق قط.** ولم تبدأ أتمتة المنزل كفئة منتجات إلا بعد نحو عقد من الزمن.
+- **جذور أقدم (1885):** حصل ألبرت بوتز على براءة اختراع منظّم للأفران، وهو سلف الثرموستات الحديث، وأطلق الشركة التي أصبحت Honeywell.
+- **X10 (1975):** طورته Pico Electronics، جعل المفاتيح والوحدات تتواصل عبر الأسلاك الكهربائية. وبدأت منتجات X10 تظهر في متاجر RadioShack وSears عام 1978.
+- **Z-Wave (2004):** بروتوكول شبكة متشابكة منخفض الطاقة لأجهزة التحكم المنزلية. قدّمته الشركة الدنماركية Zensys عام 1999، واتسع اعتماده في أمريكا الشمالية نحو عام 2005 مع تأسيس Z-Wave Alliance.
+- إصدارات لاحقة: جعل Matter 1.5.1 (مارس 2026) بث الكاميرات أكثر كفاءة، وأضاف Matter 1.6 (يونيو 2026) الإعداد عبر NFC وJoint Fabric الذي يتيح لعدة وحدات تحكم مشاركة شبكة Matter واحدة.
+- حالات ملموسة: أوقفت Nest موزّع Revolv في مايو 2016. وتوقفت Insteon عن العمل بحسب التقارير دون إنذار في أبريل 2022، ثم أعاد مالكون جدد الخدمة في أكتوبر 2022. وأنهت Google في 25 أكتوبر 2025 دعم التطبيق لثرموستات Nest Learning من الجيلين الأول والثاني، بينما لا تزال أزرار الجهاز وجداوله تعمل.
+- من الحالات البارزة موزّع Revolv (أوقفته Nest في مايو 2016)، وInsteon (توقفت بحسب التقارير دون إنذار في أبريل 2022 ثم أعادها مالكون جدد في أكتوبر 2022)، وثرموستات Nest Learning من الجيلين الأول والثاني (انتهى التحكم عبر التطبيق وعن بُعد في 25 أكتوبر 2025، ولا يزال التحكم من الجهاز نفسه يعمل).
+- متى ظهرت الأجهزة الذكية لأول مرة؟
+- سبقت المنتجاتِ الاستهلاكيةَ خطواتٌ أولى. فقد أتمت ECHO IV أجزاءً من أحد المنازل منذ 1966، ووضع X10 وحدات تُدار عن بُعد في المتاجر عام 1978، وفي مطلع الثمانينيات كانت آلة بيع مشروبات في جامعة كارنيجي ميلون تُبلغ عن محتواها عبر الشبكة، وتصفها IBM بأنها أول جهاز إنترنت أشياء. ثم انتشرت الأجهزة الذكية ع
+- ما دور Honeywell في تاريخ المنزل الذكي؟
+- يبدأ مسار Honeywell بمنظّم الأفران الذي ابتكره ألبرت بوتز عام 1885، وهو سلف الثرموستات. وفي 1969 عرضت Neiman Marcus حاسوب Kitchen Computer المبني على Honeywell. وفي 2018 فصلت Honeywell نشاطها المنزلي باسم Resideo، ومن هذا النشاط تأتي المنتجات المتصلة التي تحمل اليوم اسم Honeywell Home.
+- [ما هو المنزل الذكي؟](/ar/smart-home/what-is-a-smart-home) — أساسيات المصطلحات الواردة في هذا التاريخ
+- [Computer History Museum: الحاسوب المنزلي ECHO IV بعد 50 عامًا (بالإنجليزية)](https://computerhistory.org/blog/the-echo-iv-home-computer-50-years-later/)
+- [Honeywell: تاريخ الشركة منذ 1885 (بالإنجليزية)](https://www.honeywell.com/us/en/company/history)
+- [Honeywell: اكتمال فصل Resideo عام 2018 (بالإنجليزية)](https://www.honeywell.com/us/en/press/2018/10/honeywell-completes-spin-off-of-resideo-technologies-incpt)
+- [Wikipedia: جهاز Honeywell 316 وKitchen Computer (بالإنجليزية)](https://en.wikipedia.org/wiki/Honeywell_316)
+- [Wikipedia: X10 (بالإنجليزية)](https://en.wikipedia.org/wiki/X10_%28industry_standard%29)
+- [Wikipedia: Z-Wave (بالإنجليزية)](https://en.wikipedia.org/wiki/Z-Wave)
+- [Wikipedia: Insteon (بالإنجليزية)](https://en.wikipedia.org/wiki/Insteon)
+- [Wikipedia: Revolv (بالإنجليزية)](https://en.wikipedia.org/wiki/Revolv)
+- [مساعدة Google Nest: انتهاء دعم ثرموستات الجيلين الأول والثاني](https://support.google.com/googlenest/answer/16233096)
+- [IBM: أول جهاز إنترنت أشياء (بالإنجليزية)](https://www.ibm.com/think/topics/iot-first-device)
+- [Wikipedia: Matter (بالإنجليزية)](https://en.wikipedia.org/wiki/Matter_%28standard%29)
+- [MacRumors: الإعلان عن Matter 1.6 (بالإنجليزية)](https://www.macrumors.com/2026/06/17/matter-1-6-specification/)
+- تاريخ أتمتة المنزل والمنازل الذكية: ECHO IV (1966) وX10 (1975) وZ-Wave وZigbee وNest وEcho وMatter 1.6 والعودة إلى الذكاء الاصطناعي المحلي.
+- Geschichte der Hausautomation und Smart Homes: ECHO IV (1966), X10 (1975), Z-Wave, Zigbee, Nest und Echo, Matter 1.6 und die Rückkehr zur lokalen KI.
+- **ECHO IV, ein 1966 vom Westinghouse-Ingenieur Jim Sutherland gebauter Heimcomputer, wird oft als erstes Smart Home genannt: Er sollte Haushaltssysteme steuern, kam aber nie auf den Markt.** Hausautomation als Produktkategorie entstand erst etwa ein Jahrzehnt später.
+- **Frühere Wurzeln (1885):** Albert Butz ließ einen Heizungsregler patentieren, einen Vorläufer des modernen Thermostats, und gründete damit das Unternehmen, aus dem Honeywell wurde.
+- **X10 (1975):** von Pico Electronics entwickelt, ließ es Schalter und Module über Stromleitungen kommunizieren. X10-Produkte tauchten 1978 in den Läden von RadioShack und Sears auf.
+- **Z-Wave (2004):** ein stromsparendes Mesh-Protokoll für Steuergeräte im Haus. Die dänische Firma Zensys stellte es 1999 vor; in Nordamerika verbreitete es sich um 2005, als die Z-Wave Alliance entstand.
+- Spätere Versionen: Matter 1.5.1 (März 2026) machte das Kamerastreaming effizienter, Matter 1.6 (Juni 2026) brachte die Einrichtung per NFC und Joint Fabric, mit dem sich mehrere Controller ein Matter-Netz teilen.
+- Konkrete Fälle: Nest schaltete den Revolv-Hub im Mai 2016 ab. Insteon ging im April 2022 laut Berichten ohne Vorwarnung offline; neue Eigentümer stellten die Dienste im Oktober 2022 wieder her. Google beendete am 25. Oktober 2025 die App-Unterstützung für Nest Learning Thermostats der 1. und 2. Gene
+- Bekannte Fälle sind der Revolv-Hub (von Nest im Mai 2016 abgeschaltet), Insteon (im April 2022 laut Berichten ohne Vorwarnung offline, im Oktober 2022 von neuen Eigentümern wiederhergestellt) und die Nest Learning Thermostats der 1. und 2. Generation (App- und Fernsteuerung seit dem 25. Oktober 2025
+- Seit wann gibt es smarte Geräte?
+- Erste Schritte gab es vor den Verbraucherprodukten. ECHO IV automatisierte ab 1966 Teile eines Hauses, X10 brachte 1978 fernsteuerbare Module in den Handel, und Anfang der 1980er konnte ein Cola-Automat an der Carnegie Mellon University seinen Füllstand über ein Netzwerk melden – laut IBM das erste 
+- Welche Rolle spielte Honeywell in der Smart-Home-Geschichte?
+- Die Linie von Honeywell beginnt 1885 mit dem Heizungsregler von Albert Butz, einem Vorläufer des Thermostats. 1969 bot Neiman Marcus den Kitchen Computer auf Honeywell-Basis an. 2018 gliederte Honeywell sein Homes-Geschäft als Resideo aus; die heutigen vernetzten Produkte unter dem Namen Honeywell H
+- [Was ist ein Smart Home?](/de/smart-home/what-is-a-smart-home) – die Grundlagen zu den Begriffen dieser Geschichte
+- [Computer History Museum: Der Heimcomputer ECHO IV, 50 Jahre später (Englisch)](https://computerhistory.org/blog/the-echo-iv-home-computer-50-years-later/)
+- [Honeywell: Unternehmensgeschichte seit 1885 (Englisch)](https://www.honeywell.com/us/en/company/history)
+- [Honeywell: Abschluss der Resideo-Ausgliederung 2018 (Englisch)](https://www.honeywell.com/us/en/press/2018/10/honeywell-completes-spin-off-of-resideo-technologies-incpt)
+- [Wikipedia: Honeywell 316 und der Kitchen Computer (Englisch)](https://en.wikipedia.org/wiki/Honeywell_316)
+- [Wikipedia: X10 (Englisch)](https://en.wikipedia.org/wiki/X10_%28industry_standard%29)
+- [Wikipedia: Z-Wave (Englisch)](https://en.wikipedia.org/wiki/Z-Wave)
+- [Wikipedia: Insteon (Englisch)](https://en.wikipedia.org/wiki/Insteon)
+- [Wikipedia: Revolv (Englisch)](https://en.wikipedia.org/wiki/Revolv)
+- [Google Nest Hilfe: Supportende für Thermostate der 1. und 2. Generation](https://support.google.com/googlenest/answer/16233096)
+- [IBM: das erste IoT-Gerät (Englisch)](https://www.ibm.com/think/topics/iot-first-device)
+- [Wikipedia: Matter (Englisch)](https://en.wikipedia.org/wiki/Matter_%28standard%29)
+- [MacRumors: Ankündigung von Matter 1.6 (Englisch)](https://www.macrumors.com/2026/06/17/matter-1-6-specification/)
+- Geschichte der Hausautomation und Smart Homes: ECHO IV (1966), X10 (1975), Z-Wave, Zigbee, Nest und Echo, Matter 1.6 und die Rückkehr zur lokalen KI.
+- Historia de la domótica y las casas inteligentes: ECHO IV (1966), X10 (1975), Z-Wave, Zigbee, Nest y Echo, Matter 1.6 y el regreso a la IA local.
+- **ECHO IV, un ordenador doméstico único construido en 1966 por el ingeniero de Westinghouse Jim Sutherland, suele citarse como la primera casa inteligente: estaba pensado para controlar sistemas del hogar, pero nunca llegó al mercado.** La domótica como categoría de producto solo empezó una década d
+- **Raíces anteriores (1885):** Albert Butz patentó un regulador de calefacción, precursor del termostato moderno, y puso en marcha la empresa que acabaría siendo Honeywell.
+- **X10 (1975):** desarrollado por Pico Electronics, permitía que interruptores y módulos se comunicaran por líneas eléctricas. Los productos X10 empezaron a aparecer en las tiendas RadioShack y Sears en 1978.
+- **Z-Wave (2004):** un protocolo mesh de bajo consumo para dispositivos de control del hogar. La empresa danesa Zensys lo presentó en 1999 y su adopción creció en Norteamérica hacia 2005, cuando se formó la Z-Wave Alliance.
+- Versiones posteriores: Matter 1.5.1 (marzo de 2026) hizo más eficiente el streaming de cámaras, y Matter 1.6 (junio de 2026) añadió la configuración por NFC y Joint Fabric, que permite que varios controladores compartan una red Matter.
+- Casos concretos: Nest apagó el hub Revolv en mayo de 2016. Insteon se desconectó según las informaciones sin aviso en abril de 2022; nuevos propietarios restablecieron el servicio en octubre de 2022. Google retiró el 25 de octubre de 2025 el soporte en la app de los termostatos Nest Learning de 1.ª 
+- Casos notables son el hub Revolv (apagado por Nest en mayo de 2016), Insteon (sin conexión y según las informaciones sin aviso en abril de 2022, restablecido por nuevos propietarios en octubre de 2022) y los termostatos Nest Learning de 1.ª y 2.ª generación (sin control por app ni remoto desde el 25
+- ¿Cuándo aparecieron los primeros dispositivos inteligentes?
+- Hubo pasos previos a los productos de consumo. ECHO IV automatizó partes de una casa desde 1966, X10 llevó a las tiendas módulos controlados a distancia en 1978 y, a principios de los años 80, una máquina de Coca-Cola de la Universidad Carnegie Mellon podía informar de su contenido por red, lo que I
+- ¿Qué papel tuvo Honeywell en la historia de la casa inteligente?
+- La línea de Honeywell empieza en 1885 con el regulador de calefacción de Albert Butz, precursor del termostato. En 1969 Neiman Marcus ofreció el Kitchen Computer basado en Honeywell. En 2018 Honeywell escindió su negocio del hogar como Resideo, de cuya línea proceden los productos conectados actuale
+- [¿Qué es una casa inteligente?](/es/smart-home/what-is-a-smart-home) — los conceptos básicos de esta historia
+- [Computer History Museum: el ordenador doméstico ECHO IV, 50 años después (en inglés)](https://computerhistory.org/blog/the-echo-iv-home-computer-50-years-later/)
+- [Honeywell: historia de la empresa desde 1885 (en inglés)](https://www.honeywell.com/us/en/company/history)
+- [Honeywell: culminación de la escisión de Resideo en 2018 (en inglés)](https://www.honeywell.com/us/en/press/2018/10/honeywell-completes-spin-off-of-resideo-technologies-incpt)
+- [Wikipedia: Honeywell 316 y el Kitchen Computer (en inglés)](https://en.wikipedia.org/wiki/Honeywell_316)
+- [Wikipedia: X10 (en inglés)](https://en.wikipedia.org/wiki/X10_%28industry_standard%29)
+- [Wikipedia: Z-Wave (en inglés)](https://en.wikipedia.org/wiki/Z-Wave)
+- [Wikipedia: Insteon (en inglés)](https://en.wikipedia.org/wiki/Insteon)
+- [Wikipedia: Revolv (en inglés)](https://en.wikipedia.org/wiki/Revolv)
+- [Ayuda de Google Nest: fin del soporte de termostatos de 1.ª y 2.ª generación](https://support.google.com/googlenest/answer/16233096)
+- [IBM: el primer dispositivo IoT (en inglés)](https://www.ibm.com/think/topics/iot-first-device)
+- [Wikipedia: Matter (en inglés)](https://en.wikipedia.org/wiki/Matter_%28standard%29)
+- [MacRumors: anuncio de Matter 1.6 (en inglés)](https://www.macrumors.com/2026/06/17/matter-1-6-specification/)
+- Historia de la domótica y las casas inteligentes: ECHO IV (1966), X10 (1975), Z-Wave, Zigbee, Nest y Echo, Matter 1.6 y el regreso a la IA local.
+- 홈 오토메이션과 스마트홈의 역사: ECHO IV(1966), X10(1975), Z-Wave, Zigbee, Nest와 Echo, Matter 1.6, 그리고 로컬 AI로의 회귀.
+- **1966년 웨스팅하우스 엔지니어 짐 서덜랜드가 만든 단 한 대의 가정용 컴퓨터 ECHO IV는 흔히 최초의 스마트홈으로 꼽힙니다. 가정 내 시스템을 제어하도록 만들어졌지만 시장에는 나오지 않았습니다.** 홈 오토메이션이 제품 범주가 된 것은 약 10년 뒤입니다.
+- **더 이른 뿌리(1885년):** 앨버트 버츠는 현대 온도 조절기의 전신인 난방로 조절 장치로 특허를 받고, 훗날 Honeywell이 된 회사를 시작했습니다.
+- **X10(1975):** Pico Electronics가 개발하였으며 스위치와 모듈이 전력선을 통해 통신하도록 하였습니다. X10 제품은 1978년부터 RadioShack과 Sears 매장에 등장했습니다.
+- **Z-Wave(2004):** 가정용 제어 기기를 위한 저전력 메시 프로토콜입니다. 덴마크 기업 Zensys가 1999년에 선보였고, Z-Wave Alliance가 결성된 2005년 무렵 북미에서 보급이 늘었습니다.
+- 이후 버전: Matter 1.5.1(2026년 3월)은 카메라 스트리밍 효율을 높였고, Matter 1.6(2026년 6월)은 NFC 기반 설정과 여러 컨트롤러가 하나의 Matter 네트워크를 공유하는 Joint Fabric을 추가했습니다.
+- 구체적 사례: Nest는 2016년 5월 Revolv 허브를 종료했습니다. Insteon은 보도에 따르면 2022년 4월 예고 없이 오프라인이 되었고, 2022년 10월 새 소유주가 서비스를 복구했습니다. Google은 2025년 10월 25일 1·2세대 Nest Learning Thermostat의 앱 지원을 종료했지만, 기기 자체 조작과 일정은 계속 작동합니다.
+- 대표적인 사례는 Nest가 종료한 Revolv 허브(2016년 5월), 보도에 따르면 예고 없이 오프라인이 되었다가 2022년 10월 새 소유주가 복구한 Insteon(2022년 4월), 2025년 10월 25일 앱·원격 제어가 끝난 1·2세대 Nest Learning Thermostat(기기 자체 조작은 가능)입니다.
+- 소비자 제품 이전에도 단계가 있었습니다. ECHO IV는 1966년부터 한 집의 일부를 자동화했고, X10은 1978년 원격 제어 모듈을 매장에 내놓았으며, 1980년대 초 카네기 멜런 대학교의 콜라 자판기는 네트워크로 재고 상태를 알릴 수 있었습니다. IBM은 이를 최초의 IoT 기기로 소개합니다. 대중적인 스마트 기기는 2010년대 Nest 온도 조절기와 Amazon Echo로 확산되었습니다.
+- 스마트홈 역사에서 Honeywell은 어떤 역할을 했나요?
+- Honeywell의 계보는 온도 조절기의 전신인 1885년 앨버트 버츠의 난방로 조절 장치에서 시작합니다. 1969년 Neiman Marcus는 Honeywell 기반의 Kitchen Computer를 내놓았습니다. 2018년 Honeywell은 주택 사업을 Resideo로 분사했으며, 오늘날 Honeywell Home 이름의 커넥티드 제품은 이 사업에서 이어집니다.
+- [스마트홈이란?](/ko/smart-home/what-is-a-smart-home) — 이 역사에 나오는 용어의 기초
+- [Computer History Museum: 가정용 컴퓨터 ECHO IV, 50년 후(영어)](https://computerhistory.org/blog/the-echo-iv-home-computer-50-years-later/)
+- [Honeywell: 1885년부터의 회사 연혁(영어)](https://www.honeywell.com/us/en/company/history)
+- [Honeywell: Resideo 분사 완료(2018년, 영어)](https://www.honeywell.com/us/en/press/2018/10/honeywell-completes-spin-off-of-resideo-technologies-incpt)
+- [Wikipedia: Honeywell 316과 Kitchen Computer(영어)](https://en.wikipedia.org/wiki/Honeywell_316)
+- [Wikipedia: X10(영어)](https://en.wikipedia.org/wiki/X10_%28industry_standard%29)
+- [Wikipedia: Z-Wave(영어)](https://en.wikipedia.org/wiki/Z-Wave)
+- [Wikipedia: Insteon(영어)](https://en.wikipedia.org/wiki/Insteon)
+- [Wikipedia: Revolv(영어)](https://en.wikipedia.org/wiki/Revolv)
+- [Google Nest 고객센터: 1·2세대 온도 조절기 지원 종료](https://support.google.com/googlenest/answer/16233096)
+- [IBM: 최초의 IoT 기기(영어)](https://www.ibm.com/think/topics/iot-first-device)
+- [Wikipedia: Matter(영어)](https://en.wikipedia.org/wiki/Matter_%28standard%29)
+- [MacRumors: Matter 1.6 발표(영어)](https://www.macrumors.com/2026/06/17/matter-1-6-specification/)
+- 홈 오토메이션과 스마트홈의 역사: ECHO IV(1966), X10(1975), Z-Wave, Zigbee, Nest와 Echo, Matter 1.6, 그리고 로컬 AI로의 회귀.
+- Histoire de la domotique et des maisons connectées : ECHO IV (1966), X10 (1975), Z-Wave, Zigbee, Nest et Echo, Matter 1.6 et le retour à l’IA locale.
+- **ECHO IV, un ordinateur domestique unique construit en 1966 par l’ingénieur de Westinghouse Jim Sutherland, est souvent cité comme la première maison connectée : il devait piloter des systèmes domestiques, mais n’a jamais été commercialisé.** La domotique comme catégorie de produits n’est apparue q
+- **Des racines plus anciennes (1885) :** Albert Butz a breveté un régulateur de chaudière, précurseur du thermostat moderne, et lancé l’entreprise devenue Honeywell.
+- **X10 (1975) :** développé par Pico Electronics, il permettait aux interrupteurs et modules de communiquer par courant porteur. Les produits X10 ont commencé à apparaître dans les magasins RadioShack et Sears en 1978.
+- **Z-Wave (2004) :** un protocole mesh basse consommation pour les appareils de commande de la maison. La société danoise Zensys l’a présenté en 1999, et son adoption a progressé en Amérique du Nord vers 2005, à la création de la Z-Wave Alliance.
+- Versions suivantes : Matter 1.5.1 (mars 2026) a rendu la diffusion vidéo des caméras plus efficace, et Matter 1.6 (juin 2026) a ajouté la configuration par NFC et Joint Fabric, qui permet à plusieurs contrôleurs de partager un même réseau Matter.
+- Cas concrets : Nest a désactivé le hub Revolv en mai 2016. Insteon s’est arrêté selon des témoignages sans préavis en avril 2022 ; de nouveaux propriétaires ont rétabli le service en octobre 2022. Google a mis fin le 25 octobre 2025 à la prise en charge dans l’application des thermostats Nest Learni
+- Les cas notables sont le hub Revolv (désactivé par Nest en mai 2016), Insteon (hors ligne selon des témoignages sans préavis en avril 2022, rétabli par de nouveaux propriétaires en octobre 2022) et les thermostats Nest Learning de 1re et 2e génération (fin du contrôle par application et à distance l
+- Quand les premiers objets connectés sont-ils apparus ?
+- Des étapes ont précédé les produits grand public. ECHO IV a automatisé une partie d’une maison à partir de 1966, X10 a mis en magasin des modules télécommandés en 1978 et, au début des années 1980, un distributeur de Coca-Cola de l’université Carnegie Mellon pouvait signaler son contenu sur un résea
+- Quel rôle Honeywell a-t-il joué dans l’histoire de la maison connectée ?
+- La lignée d’Honeywell commence en 1885 avec le régulateur de chaudière d’Albert Butz, précurseur du thermostat. En 1969, Neiman Marcus a proposé le Kitchen Computer à base Honeywell. En 2018, Honeywell a scindé son activité résidentielle sous le nom de Resideo, d’où proviennent les produits connecté
+- [Qu’est-ce qu’une maison connectée ?](/fr/smart-home/what-is-a-smart-home) — les bases des notions de cette histoire
+- [Computer History Museum : l’ordinateur domestique ECHO IV, 50 ans après (en anglais)](https://computerhistory.org/blog/the-echo-iv-home-computer-50-years-later/)
+- [Honeywell : histoire de l’entreprise depuis 1885 (en anglais)](https://www.honeywell.com/us/en/company/history)
+- [Honeywell : finalisation de la scission de Resideo en 2018 (en anglais)](https://www.honeywell.com/us/en/press/2018/10/honeywell-completes-spin-off-of-resideo-technologies-incpt)
+- [Wikipedia : Honeywell 316 et le Kitchen Computer (en anglais)](https://en.wikipedia.org/wiki/Honeywell_316)
+- [Wikipedia : X10 (en anglais)](https://en.wikipedia.org/wiki/X10_%28industry_standard%29)
+- [Wikipedia : Z-Wave (en anglais)](https://en.wikipedia.org/wiki/Z-Wave)
+- [Wikipedia : Insteon (en anglais)](https://en.wikipedia.org/wiki/Insteon)
+- [Wikipedia : Revolv (en anglais)](https://en.wikipedia.org/wiki/Revolv)
+- [Aide Google Nest : fin de prise en charge des thermostats de 1re et 2e génération](https://support.google.com/googlenest/answer/16233096)
+- [IBM : le premier objet IoT (en anglais)](https://www.ibm.com/think/topics/iot-first-device)
+- [Wikipedia : Matter (en anglais)](https://en.wikipedia.org/wiki/Matter_%28standard%29)
+- [MacRumors : annonce de Matter 1.6 (en anglais)](https://www.macrumors.com/2026/06/17/matter-1-6-specification/)
+- Histoire de la domotique et des maisons connectées : ECHO IV (1966), X10 (1975), Z-Wave, Zigbee, Nest et Echo, Matter 1.6 et le retour à l’IA locale.
+- ホームオートメーションとスマートホームの歴史：ECHO IV（1966年）、X10（1975年）、Z-Wave、Zigbee、NestとEcho、Matter 1.6、そしてローカルAIへの回帰。
+- **1966年にウェスティングハウスの技術者ジム・サザーランドが作った一点物の家庭用コンピューターECHO IVは、最初のスマートホームとしてよく挙げられます。家庭内の設備を制御する目的で作られましたが、市販はされませんでした。** ホームオートメーションが製品カテゴリーになるのは約10年後です。
+- **さらに古いルーツ（1885年）：** アルバート・バッツは現代のサーモスタットの先駆けとなる暖房炉の調整装置の特許を取得し、のちのHoneywellとなる会社を興しました。
+- **X10（1975）：** Pico Electronics が開発し、スイッチやモジュールが電力線で通信できるようにした。 X10製品は1978年にRadioShackやSearsの店頭に並び始めました。
+- **Z-Wave（2004）：** 家庭の制御機器向けの低消費電力メッシュプロトコルです。デンマークのZensysが1999年に発表し、Z-Wave Allianceが結成された2005年頃に北米で採用が広がりました。
+- その後の版では、Matter 1.5.1（2026年3月）がカメラのストリーミングを効率化し、Matter 1.6（2026年6月）がNFCによる設定と、複数のコントローラーで1つのMatterネットワークを共有するJoint Fabricを追加しました。
+- 具体例：Nestは2016年5月にRevolvハブを停止しました。Insteonは2022年4月、報道によれば予告なくオフラインになり、2022年10月に新しいオーナーがサービスを再開しました。Googleは2025年10月25日にNest Learning Thermostat第1・第2世代のアプリ対応を終了しましたが、本体での操作とスケジュールは引き続き使えます。
+- 代表例は、Nestが停止したRevolvハブ（2016年5月）、報道によれば予告なくオフラインになり2022年10月に新オーナーが再開したInsteon（2022年4月）、2025年10月25日にアプリ操作と遠隔操作が終了したNest Learning Thermostat第1・第2世代（本体での操作は可能）です。
+- 消費者向け製品の前にも歩みがありました。ECHO IVは1966年から家の一部を自動化し、X10は1978年に遠隔操作できるモジュールを店頭に並べ、1980年代初めにはカーネギーメロン大学のコーラ自販機が中身の状況をネットワークで知らせました。IBMはこれを最初のIoT機器と紹介しています。大衆向けのスマート機器は2010年代のNestサーモスタットとAmazon Echoで広がりました。
+- スマートホームの歴史でHoneywellはどんな役割を果たしましたか？
+- Honeywellの系譜は、1885年のアルバート・バッツによる暖房炉の調整装置（サーモスタットの先駆け）に始まります。1969年にはNeiman MarcusがHoneywell製をベースにしたKitchen Computerを販売品目に載せました。2018年にHoneywellは住宅事業をResideoとして分離し、現在のHoneywell Home名のコネクテッド製品はこの事業の流れにあります。
+- [スマートホームとは？](/ja/smart-home/what-is-a-smart-home) — この歴史に出てくる用語の基礎
+- [Computer History Museum：家庭用コンピューターECHO IV、50年後（英語）](https://computerhistory.org/blog/the-echo-iv-home-computer-50-years-later/)
+- [Honeywell：1885年からの社史（英語）](https://www.honeywell.com/us/en/company/history)
+- [Honeywell：Resideoの分離完了（2018年、英語）](https://www.honeywell.com/us/en/press/2018/10/honeywell-completes-spin-off-of-resideo-technologies-incpt)
+- [Wikipedia：Honeywell 316とKitchen Computer（英語）](https://en.wikipedia.org/wiki/Honeywell_316)
+- [Wikipedia：X10（英語）](https://en.wikipedia.org/wiki/X10_%28industry_standard%29)
+- [Wikipedia：Z-Wave（英語）](https://en.wikipedia.org/wiki/Z-Wave)
+- [Wikipedia：Insteon（英語）](https://en.wikipedia.org/wiki/Insteon)
+- [Wikipedia：Revolv（英語）](https://en.wikipedia.org/wiki/Revolv)
+- [Google Nestヘルプ：第1・第2世代サーモスタットのサポート終了](https://support.google.com/googlenest/answer/16233096)
+- [IBM：最初のIoT機器（英語）](https://www.ibm.com/think/topics/iot-first-device)
+- [Wikipedia：Matter（英語）](https://en.wikipedia.org/wiki/Matter_%28standard%29)
+- [MacRumors：Matter 1.6の発表（英語）](https://www.macrumors.com/2026/06/17/matter-1-6-specification/)
+- ホームオートメーションとスマートホームの歴史：ECHO IV（1966年）、X10（1975年）、Z-Wave、Zigbee、NestとEcho、Matter 1.6、そしてローカルAIへの回帰。
+- História da automação residencial e das casas inteligentes: ECHO IV (1966), X10 (1975), Z-Wave, Zigbee, Nest e Echo, Matter 1.6 e a volta à IA local.
+- **O ECHO IV, um computador doméstico único construído em 1966 pelo engenheiro da Westinghouse Jim Sutherland, costuma ser citado como a primeira casa inteligente: foi projetado para controlar sistemas da casa, mas nunca chegou ao mercado.** A automação residencial como categoria de produto só começo
+- **Raízes anteriores (1885):** Albert Butz patenteou um regulador de aquecimento, precursor do termostato moderno, e lançou a empresa que se tornaria a Honeywell.
+- **X10 (1975):** desenvolvido pela Pico Electronics, permitia que interruptores e módulos se comunicassem por linhas elétricas. Os produtos X10 começaram a aparecer nas lojas RadioShack e Sears em 1978.
+- **Z-Wave (2004):** um protocolo mesh de baixo consumo para dispositivos de controle da casa. A empresa dinamarquesa Zensys o apresentou em 1999, e a adoção cresceu na América do Norte por volta de 2005, quando a Z-Wave Alliance foi formada.
+- Versões posteriores: o Matter 1.5.1 (março de 2026) tornou o streaming de câmeras mais eficiente, e o Matter 1.6 (junho de 2026) adicionou a configuração por NFC e o Joint Fabric, que permite que vários controladores compartilhem uma rede Matter.
+- Casos concretos: a Nest desligou o hub Revolv em maio de 2016. A Insteon saiu do ar segundo relatos sem aviso em abril de 2022; novos donos restabeleceram o serviço em outubro de 2022. O Google encerrou em 25 de outubro de 2025 o suporte no app aos termostatos Nest Learning de 1ª e 2ª geração; os co
+- Casos notáveis são o hub Revolv (desligado pela Nest em maio de 2016), a Insteon (fora do ar segundo relatos sem aviso em abril de 2022, restabelecida por novos donos em outubro de 2022) e os termostatos Nest Learning de 1ª e 2ª geração (controle pelo app e remoto encerrado em 25 de outubro de 2025;
+- Quando surgiram os primeiros dispositivos inteligentes?
+- Houve passos antes dos produtos de consumo. O ECHO IV automatizou partes de uma casa a partir de 1966, o X10 levou às lojas módulos controlados à distância em 1978 e, no início dos anos 1980, uma máquina de Coca-Cola da Universidade Carnegie Mellon conseguia informar seu conteúdo por uma rede, o que
+- Qual foi o papel da Honeywell na história da casa inteligente?
+- A linha da Honeywell começa em 1885 com o regulador de aquecimento de Albert Butz, precursor do termostato. Em 1969, a Neiman Marcus ofereceu o Kitchen Computer baseado em Honeywell. Em 2018, a Honeywell separou o negócio residencial como Resideo, de onde vêm os produtos conectados atuais com o nome
+- [O que é uma casa inteligente?](/pt/smart-home/what-is-a-smart-home) — o básico por trás dos termos desta história
+- [Computer History Museum: o computador doméstico ECHO IV, 50 anos depois (em inglês)](https://computerhistory.org/blog/the-echo-iv-home-computer-50-years-later/)
+- [Honeywell: história da empresa desde 1885 (em inglês)](https://www.honeywell.com/us/en/company/history)
+- [Honeywell: conclusão da separação da Resideo em 2018 (em inglês)](https://www.honeywell.com/us/en/press/2018/10/honeywell-completes-spin-off-of-resideo-technologies-incpt)
+- [Wikipedia: Honeywell 316 e o Kitchen Computer (em inglês)](https://en.wikipedia.org/wiki/Honeywell_316)
+- [Wikipedia: X10 (em inglês)](https://en.wikipedia.org/wiki/X10_%28industry_standard%29)
+- [Wikipedia: Z-Wave (em inglês)](https://en.wikipedia.org/wiki/Z-Wave)
+- [Wikipedia: Insteon (em inglês)](https://en.wikipedia.org/wiki/Insteon)
+- [Wikipedia: Revolv (em inglês)](https://en.wikipedia.org/wiki/Revolv)
+- [Ajuda do Google Nest: fim do suporte a termostatos de 1ª e 2ª geração](https://support.google.com/googlenest/answer/16233096)
+- [IBM: o primeiro dispositivo IoT (em inglês)](https://www.ibm.com/think/topics/iot-first-device)
+- [Wikipedia: Matter (em inglês)](https://en.wikipedia.org/wiki/Matter_%28standard%29)
+- [MacRumors: anúncio do Matter 1.6 (em inglês)](https://www.macrumors.com/2026/06/17/matter-1-6-specification/)
+- História da automação residencial e das casas inteligentes: ECHO IV (1966), X10 (1975), Z-Wave, Zigbee, Nest e Echo, Matter 1.6 e a volta à IA local.
+- 家庭自动化与智能家居的历史：ECHO IV（1966年）、X10（1975年）、Z-Wave、Zigbee、Nest 与 Echo、Matter 1.6，以及回归本地AI。
+- **西屋公司工程师 Jim Sutherland 于 1966 年制造的独一无二的家用电脑 ECHO IV，常被称为第一个智能家居：它用于控制家中设备，但从未上市销售。** 家庭自动化成为一个产品类别，是大约十年之后的事。
+- **更早的起源（1885 年）：** Albert Butz 为一种锅炉调节器申请了专利，它是现代温控器的前身，并由此创办了后来的 Honeywell 公司。
+- **X10（1975）：** 由 Pico Electronics 开发，让开关与模块经电力线通信。 X10 产品于 1978 年开始出现在 RadioShack 和 Sears 的门店中。
+- **Z-Wave（2004）：** 一种用于家居控制设备的低功耗网状网络协议。丹麦公司 Zensys 于 1999 年推出该技术，2005 年前后 Z-Wave Alliance 成立，它在北美的应用随之增长。
+- 后续版本：Matter 1.5.1（2026 年 3 月）让摄像头串流更高效，Matter 1.6（2026 年 6 月）加入了基于 NFC 的配置和 Joint Fabric，后者让多个控制器共享同一个 Matter 网络。
+- 具体案例：Nest 于 2016 年 5 月关停 Revolv 中枢。据报道，Insteon 于 2022 年 4 月未经通知下线，新的所有者于 2022 年 10 月恢复了服务。Google 于 2025 年 10 月 25 日终止了第一代和第二代 Nest Learning Thermostat 的应用支持；设备本机的操作和日程仍然可用。
+- 典型案例包括 Revolv 中枢（Nest 于 2016 年 5 月关停）、Insteon（据报道于 2022 年 4 月未经通知下线，2022 年 10 月由新所有者恢复），以及第一代和第二代 Nest Learning Thermostat（应用和远程控制于 2025 年 10 月 25 日终止，本机操作仍可用）。
+- 在消费产品之前已有若干步骤。ECHO IV 从 1966 年起让一所住宅的部分功能实现自动化，X10 于 1978 年把可遥控的模块摆上货架，1980 年代初卡内基梅隆大学的一台可乐售货机能通过网络报告存货情况，IBM 称其为首个物联网设备。面向大众的智能设备则在 2010 年代随 Nest 温控器和 Amazon Echo 普及。
+- Honeywell 在智能家居历史上扮演了什么角色？
+- Honeywell 的脉络始于 1885 年 Albert Butz 的锅炉调节器，它是温控器的前身。1969 年 Neiman Marcus 推出过基于 Honeywell 的 Kitchen Computer。2018 年 Honeywell 将家居业务分拆为 Resideo，如今以 Honeywell Home 名称销售的联网产品即延续自这项业务。
+- [什么是智能家居？](/zh/smart-home/what-is-a-smart-home) — 理解本段历史所需的基础概念
+- [Computer History Museum：家用电脑 ECHO IV 五十年回顾（英文）](https://computerhistory.org/blog/the-echo-iv-home-computer-50-years-later/)
+- [Honeywell：1885 年以来的公司历史（英文）](https://www.honeywell.com/us/en/company/history)
+- [Honeywell：完成分拆 Resideo（2018 年，英文）](https://www.honeywell.com/us/en/press/2018/10/honeywell-completes-spin-off-of-resideo-technologies-incpt)
+- [Wikipedia：Honeywell 316 与 Kitchen Computer（英文）](https://en.wikipedia.org/wiki/Honeywell_316)
+- [Wikipedia：X10（英文）](https://en.wikipedia.org/wiki/X10_%28industry_standard%29)
+- [Wikipedia：Z-Wave（英文）](https://en.wikipedia.org/wiki/Z-Wave)
+- [Wikipedia：Insteon（英文）](https://en.wikipedia.org/wiki/Insteon)
+- [Wikipedia：Revolv（英文）](https://en.wikipedia.org/wiki/Revolv)
+- [Google Nest 帮助：第一代和第二代温控器终止支持](https://support.google.com/googlenest/answer/16233096)
+- [IBM：首个物联网设备（英文）](https://www.ibm.com/think/topics/iot-first-device)
+- [Wikipedia：Matter（英文）](https://en.wikipedia.org/wiki/Matter_%28standard%29)
+- [MacRumors：Matter 1.6 发布（英文）](https://www.macrumors.com/2026/06/17/matter-1-6-specification/)
+- 家庭自动化与智能家居的历史：ECHO IV（1966年）、X10（1975年）、Z-Wave、Zigbee、Nest 与 Echo、Matter 1.6，以及回归本地AI。
