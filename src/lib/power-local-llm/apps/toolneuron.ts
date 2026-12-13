@@ -19,7 +19,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null, variesByModel: true }, // per github.com/Siddhesh2377/ToolNeuron README, checked 2026-09-13 — states minSdk 31/compileSdk 37 and arm64-v8a/x86_64 ABIs but no minimum device RAM; on-device GGUF model loaded by the user determines the real floor, no fixed floor of its own
-  stars: 467, // GitHub stars, per api.github.com/repos/Siddhesh2377/ToolNeuron, 2026-09-12
+  stars: 488, // GitHub stars, per api.github.com/repos/Siddhesh2377/ToolNeuron, 2026-12-13
   addedDate: '2026-09-12',
   status: 'listed',
   uses: ['phone', 'chat', 'docs', 'image', 'audio'],
@@ -46,6 +46,6 @@ export const app: ToolRecord = {
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { apiServer: true, voice: true, offline: true, importModels: true, visionInput: true },
   lastVerifiedDate: null,
-  lastUpstreamUpdate: '2026-05-18', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-11-26', // GitHub API (latest push 2026-11-26; latest release v3.0 2026-05-16), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/Siddhesh2377/ToolNeuron',
 }
