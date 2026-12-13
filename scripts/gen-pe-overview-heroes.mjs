@@ -86,8 +86,66 @@ const CODE_REVIEW = {
   ]
 }
 
+const BUILD_CHECKS = {
+  "en": [
+    "AI code can call unreal APIs, import fake packages and break requirements",
+    "Layer the gates: pre-commit, pull request, CI, security and runtime",
+    "A package that exists is not automatically safe: check it and lock it",
+    "Prove each gate blocks a bad merge and measure false positives"
+  ],
+  "de": [
+    "KI-Code kann APIs erfinden, falsche Pakete laden und Anforderungen verletzen",
+    "Gates schichten: Pre-Commit, Pull Request, CI, Sicherheit und Laufzeit",
+    "Ein existierendes Paket ist nicht automatisch sicher: prüfen und fixieren",
+    "Belegen, dass jedes Gate blockiert, und False Positives messen"
+  ],
+  "es": [
+    "El código de IA puede inventar APIs y paquetes e incumplir requisitos",
+    "Gates por capas: pre-commit, pull request, CI, seguridad y ejecución",
+    "Que un paquete exista no lo hace seguro: revísalo y fíjalo",
+    "Demuestra que cada gate bloquea y mide los falsos positivos"
+  ],
+  "fr": [
+    "Le code IA peut inventer des API et des packages et violer les exigences",
+    "Gates par couches : pre-commit, pull request, CI, sécurité et production",
+    "Un package existant n’est pas forcément sûr : vérifiez-le et verrouillez-le",
+    "Prouvez que chaque gate bloque et mesurez les faux positifs"
+  ],
+  "ja": [
+    "AI生成コードは架空のAPIやパッケージを使い、要件を破ることがある",
+    "ゲートを重ねる：プリコミット、PR、CI、セキュリティ、ランタイム",
+    "実在するパッケージでも安全とは限らない：確認して固定する",
+    "各ゲートがマージを止めることを確かめ、偽陽性を測る"
+  ],
+  "pt": [
+    "Código de IA pode inventar APIs e pacotes e violar requisitos",
+    "Gates em camadas: pre-commit, pull request, CI, segurança e execução",
+    "Um pacote existir não o torna seguro: verifique e fixe a versão",
+    "Prove que cada gate bloqueia e meça os falsos positivos"
+  ],
+  "ar": [
+    "قد يخترع كود الذكاء الاصطناعي واجهات وحزمًا ويخالف المتطلبات",
+    "بوابات متعددة الطبقات: pre-commit وطلب السحب وCI والأمان والتشغيل",
+    "وجود الحزمة لا يعني أنها آمنة: دقّقها وثبّت إصدارها",
+    "أثبت أن كل بوابة تمنع الدمج وقِس الإيجابيات الكاذبة"
+  ],
+  "zh": [
+    "AI代码可能调用不存在的API、引入虚假软件包并违背需求",
+    "分层门控：预提交、拉取请求、CI、安全和运行时",
+    "软件包存在并不代表安全：核查并锁定版本",
+    "验证每道门控确实能阻止合并，并测量误报"
+  ],
+  "ko": [
+    "AI 코드는 없는 API와 패키지를 쓰고 요구사항을 어길 수 있습니다",
+    "게이트 계층화: pre-commit, PR, CI, 보안, 런타임",
+    "패키지가 있다고 안전하지는 않습니다: 확인하고 버전을 고정하십시오",
+    "각 게이트가 병합을 막는지 확인하고 오탐을 측정하십시오"
+  ]
+}
+
 const PAGES = [
   { slug: 'build-a-prompt-library', image: 'build-a-prompt-library-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
+  { slug: 'build-quality-checks', image: 'build-quality-checks-overview', bullets: (_a, lang) => BUILD_CHECKS[lang] },
   { slug: 'tokens-costs-limits', image: 'tokens-costs-limits-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'ai-code-review', image: 'ai-code-review-overview', bullets: (_a, lang) => CODE_REVIEW[lang] },
   { slug: 'fundamentals-of-prompt-optimization', image: 'fundamentals-of-prompt-optimization-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
