@@ -9,14 +9,15 @@ import type { PEArticle } from "@/lib/prompt-engineering/types";
 export const article: Partial<Record<Language, PEArticle>> = {
     en: {
       freshness_tier: 'semi_annual',
-      last_full_refresh: '2026-08-31',
-      next_refresh_due: '2027-02-28',
+      last_full_refresh: '2026-12-13',
+      next_refresh_due: '2027-06-13',
       theme: 'Frameworks',
       designSkin: 'hub',
       heroImage: '/images/which-framework-to-use-overview-hero-en.webp',
       title: 'Which Prompt Framework Should You Use?',
       intro: 'The right prompt framework depends on your task, your experience level, and whether you are optimizing for creativity, precision, or reliable reasoning. PromptQuorum makes this choice easier by including multiple frameworks, an automatic selector, and a custom framework builder directly in the app.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       seoTitle: 'Choose the Right Prompt Framework for Your Task 2026',
       metaDescription: 'Compare prompt frameworks: Chain-of-Thought, ReAct, Tree-of-Thought. Learn pros/cons for each use case and pick the best for your LLM application.',
       readTime: '9 min read',
@@ -26,11 +27,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         headline: 'Which Prompt Framework Should You Use?',
-        description: 'How to choose the right prompt framework for GPT-5.6, Claude Opus 5, Gemini 3.1 Pro, and local models — and how PromptQuorum automates framework selection.',
+        description: 'How to choose the right prompt framework for GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro, and local models — and how PromptQuorum automates framework selection.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
+        dateModified: '2026-12-13',
         'url': 'https://www.promptquorum.com/prompt-engineering/which-prompt-framework-should-you-use',
-        keywords: ['prompt frameworks', 'prompt engineering', 'GPT-5.6', 'Claude Opus 5', 'Gemini 3.1 Pro', 'PromptQuorum'],
+        keywords: ['prompt frameworks', 'prompt engineering', 'GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 3.1 Pro', 'PromptQuorum'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate',
@@ -41,8 +42,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         mentions: [
           { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-          { '@type': 'SoftwareApplication', name: 'GPT-5.6', url: 'https://openai.com' },
-          { '@type': 'SoftwareApplication', name: 'Claude Opus 5', url: 'https://www.anthropic.com' },
+          { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra', url: 'https://openai.com' },
+          { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5', url: 'https://www.anthropic.com' },
           { '@type': 'SoftwareApplication', name: 'Gemini 3.1 Pro', url: 'https://deepmind.google' },
           { '@type': 'SoftwareApplication', name: 'Ollama', url: 'https://ollama.com' },
           { '@type': 'SoftwareApplication', name: 'LM Studio', url: 'https://lmstudio.ai' },
@@ -54,7 +55,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'name': 'Choose the Right Prompt Framework',
         'step': [
           { '@type': 'HowToStep', 'name': 'Identify Your Task Type', 'text': 'Determine if you need structured reasoning (Chain-of-Thought), tool use (ReAct), multi-step thinking (Tree-of-Thought), or creative output. Task type drives framework choice.' },
-          { '@type': 'HowToStep', 'name': 'Check Model Compatibility', 'text': 'Some frameworks work better with specific models. GPT-5.6 and Claude Opus 5 handle complex frameworks. Local models via Ollama may prefer simpler structures.' },
+          { '@type': 'HowToStep', 'name': 'Check Model Compatibility', 'text': 'Some frameworks work better with specific models. GPT-6.3 Astra and Claude Opus 5.5 handle complex frameworks. Local models via Ollama may prefer simpler structures.' },
           { '@type': 'HowToStep', 'name': 'Test Framework on Your Data', 'text': 'Run your task with 2–3 candidate frameworks. Measure output quality, latency, and cost. Pick the framework with the best results for your use case.' },
           { '@type': 'HowToStep', 'name': 'Document Your Choice', 'text': 'Record which framework you chose and why in your prompt library. This makes results reproducible across teams and models.' }
         ]
@@ -71,7 +72,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             '@type': 'Question',
             'name': 'Do prompt frameworks work with local LLMs like Ollama?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Yes. Frameworks work with GPT-5.6, Claude Opus 5, Gemini 3.1 Pro, and local models via Ollama or LM Studio. Some complex frameworks (e.g., Tree-of-Thought) may require larger local models (13B+).' }
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Yes. Frameworks work with GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro, and local models via Ollama or LM Studio. Some complex frameworks (e.g., Tree-of-Thought) may work poorly on small local models.' }
           },
           {
             '@type': 'Question',
@@ -88,7 +89,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { type: 'in-plain-terms', text: 'The letters are a memory aid, not a spell. Every framework is asking the same handful of questions in a different order — which is why arguing about which acronym is best matters far less than actually answering them.' },
           ],
           content: [
-            '**Prompt frameworks give you a repeatable structure for prompts so that GPT-5.6, Claude Opus 5, Gemini 3.1 Pro, and other models know exactly what role to take, what context to use, and how to format outputs.** A framework is not a model feature; it is a template that controls how you talk to the model. When you use a consistent framework, you reduce hallucination risk because the model receives clearer objectives, constraints, and output formats.',
+            '**Prompt frameworks give you a repeatable structure for prompts so that GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro, and other models know exactly what role to take, what context to use, and how to format outputs.** A framework is not a model feature; it is a template that controls how you talk to the model. When you use a consistent framework, you can reduce hallucination risk because the model receives clearer objectives, constraints, and output formats.',
             'Most frameworks decompose a prompt into building blocks such as objective, role, context, constraints, and format. This structure turns a vague request like "help me with this" into a well-specified task with measurable quality. In practice, frameworks are especially helpful when you need reproducible outputs across different models and providers such as OpenAI, Anthropic, and Google DeepMind.',
           ],
         },
@@ -106,22 +107,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         frameworksAtAGlance: {
           title: 'The Major Prompt Frameworks at a Glance',
           content: [
-            '**The main prompt frameworks differ in their focus: some optimize for structured reasoning, others for creativity, and others for crisp specifications.** For multi-model work across GPT-5.6, Claude Opus 5, Gemini 3.1 Pro, and local models via Ollama or LM Studio, you will usually rotate between a small set of well-tested frameworks.',
+            '**The main prompt frameworks differ in their focus: some optimize for structured reasoning, others for creativity, and others for crisp specifications.** For multi-model work across GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro, and local models via Ollama or LM Studio, you will usually rotate between a small set of well-tested frameworks.',
             'Here are the most common frameworks and what they are best for:',
           ],
           columns: ['Framework', 'Best for', 'Core idea'],
           rows: [
             { 'Framework': 'CO-STAR', 'Best for': 'Complex tasks', 'Core idea': 'Break tasks into Context, Objective, Style, Tone, Audience, Response' },
-            { 'Framework': 'CRAFT',   'Best for': 'Creative work', 'Core idea': 'Focus on role, format, audience, and testing variations' },
+            { 'Framework': 'CRAFT',   'Best for': 'Creative work', 'Core idea': 'State Context, Role, Audience, Format and Tone' },
             { 'Framework': 'SPECS',   'Best for': 'Precise outputs', 'Core idea': 'Specify Scope, Purpose, Examples, Constraints, Steps' },
             { 'Framework': 'RISEN',   'Best for': 'Iteration', 'Core idea': 'Rapidly refine prompts over multiple turns' },
-            { 'Framework': 'TRACE',   'Best for': 'Reasoning', 'Core idea': 'Force the model to show Thought, Reasoning, Analysis, Conclusion, Evaluation' },
+            { 'Framework': 'TRACE',   'Best for': 'Reasoning', 'Core idea': 'Show the steps: Think, Reason, Analyze, Conclude, Explain' },
+            { 'Framework': 'RTF', 'Best for': 'Routine tasks', 'Core idea': 'Name the Role, the Task and the output Format' },
+            { 'Framework': 'APE', 'Best for': 'Short reasoning tasks', 'Core idea': 'Analyze the problem, Plan an approach, then Execute it' },
           ],
         },
         reasoningStrategies: {
           title: 'Structure Frameworks vs Reasoning Strategies',
           content: [
             '**The frameworks above govern how you lay a prompt out; reasoning strategies govern how you ask the model to work through it.** They sit at different layers, which is why "CO-STAR or Chain-of-Thought?" is the wrong question — you can and usually should use both at once.',
+            'One caveat for reasoning models: [OpenAI\'s reasoning guide](https://developers.openai.com/api/docs/guides/reasoning-best-practices) advises against "think step by step" instructions, because these models already reason internally. State the goal and constraints instead, and add Chain-of-Thought wording only if your own tests show it helps.',
             'The three reasoning strategies you will meet most often:',
           ],
           columns: ['Strategy', 'Best for', 'Core idea'],
@@ -154,15 +158,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Clear signals that a different framework is better suited:',
           ],
           items: [
-            'You need strict JSON with fixed fields across GPT-5.6 and Gemini 3.1 Pro, which points to a specification-heavy framework like SPECS.',
+            'You need strict JSON with fixed fields across GPT-6.3 Astra and Gemini 3.1 Pro, which points to a specification-heavy framework like SPECS.',
             'You are exploring product positioning ideas and care more about divergent options than strict structure, which points to CRAFT.',
-            'You are debugging a complex reasoning failure in Claude Opus 5 and need explicit step-by-step thinking, which points to TRACE or a chain-of-thought style framework.',
+            'You are debugging a complex reasoning failure in Claude Opus 5.5 and need explicit step-by-step thinking, which points to TRACE or a chain-of-thought style framework.',
           ],
         },
         howPQHandlesFrameworks: {
           title: 'How PromptQuorum Handles Frameworks for You',
           content: [
-            '**PromptQuorum is a multi-model AI dispatch tool that includes the main prompt frameworks, an automatic framework selector, and a custom framework editor so that you do not have to manage templates manually.** PromptQuorum can send one prompt, structured with your chosen framework, to GPT-5.6, Claude Opus 5, Gemini 3.1 Pro, and local models via Ollama or LM Studio in parallel.',
+            '**PromptQuorum is a multi-model AI dispatch tool that includes the main prompt frameworks, an automatic framework selector, and a custom framework editor so that you do not have to manage templates manually.** PromptQuorum can send one prompt, structured with your chosen framework, to GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro, and local models via Ollama or LM Studio in parallel.',
             'Inside PromptQuorum, you can:',
           ],
           items: [
@@ -203,7 +207,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '"Look at this data and tell me what you think."',
             '**[Good Prompt]**',
             '"You are a data analyst. Scope: Analyze the attached sales data for Q1 2026 in the EU market. Purpose: Identify the three most important trends that a VP of Sales should know before planning Q2. Examples: Structure insights as numbered findings with one sentence per finding. Constraints: Do not invent data; if a metric is missing, say "not in dataset". Steps: 1) Describe overall trend, 2) Highlight country-level outliers, 3) Suggest one concrete action per finding."',
-            'In PromptQuorum, you can store this structure as a reusable framework and apply it to GPT-5.6, Claude Opus 5, and Gemini 3.1 Pro in parallel, then compare how each model handles the same specification.',
+            'In PromptQuorum, you can store this structure as a reusable framework and apply it to GPT-6.3 Astra, Claude Opus 5.5, and Gemini 3.1 Pro in parallel, then compare how each model handles the same specification.',
           ],
         },
         conclusion: {
@@ -226,7 +230,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Map your task type to a framework: reasoning (CoT), specification (SPECS), role-based (Persona), structured output (JSON-mode), or multi-step (Chaining).** Different frameworks solve different problems. CoT for logic, SPECS for structured requirements, Persona for tone/style, JSON-mode for data extraction, Chaining for multi-step workflows.',
             '**Test your task with 2–3 frameworks on the same prompts and compare outputs.** For \'summarize this document,\' try CoT (reason first, then summarize) vs. direct summarization vs. prompt chaining (extract key points → synthesize). See which produces the best output for your use case.',
             '**For complex tasks, layer frameworks: use Persona to set tone, SPECS to define constraints, and CoT to reason through edge cases.** You don\'t have to stick with one framework. Combine them to match your task\'s complexity.',
-            '**Document why you chose a framework for each prompt in your library.** Example: \'For bug analysis, we use CoT because the model needs to trace execution before identifying the error. For code generation, we use SPECS because we need deterministic, constraint-respecting output.\'',
+            '**Document why you chose a framework for each prompt in your library.** Example: \'For bug analysis, we use CoT because the model needs to trace execution before identifying the error. For code generation, we use SPECS because we need consistent output that respects the constraints.\'',
             '**Revisit framework choice when task requirements change.** If your summarization task shifts from \'extracting facts\' to \'synthesizing three perspectives,\' you might move from a direct summary (faster) to Chaining (more nuanced). Framework choice is iterative, not permanent.',
           ],
         },
@@ -236,6 +240,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[CO-STAR Prompt Framework](/prompt-engineering/co-star-framework)',
             '[RISEN Framework](/prompt-engineering/risen-framework)',
             '[RTF Framework: Role, Task, Format](/prompt-engineering/rtf-framework)',
+            '[APE Framework: Analyze, Plan, Execute](/prompt-engineering/ape-framework)',
             '[SPECS Framework](/prompt-engineering/specs-framework)',
             '[Build Your Own Prompt Framework](/prompt-engineering/build-your-own-prompt-framework)',
             '[CRAFT Framework](/prompt-engineering/craft-framework)',
@@ -249,13 +254,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Frequently Asked Questions',
           faqs: [
             { q: 'What is the best prompt framework for all tasks?', a: 'There is no universal best framework. Chain-of-Thought works for reasoning, ReAct for tool use, Tree-of-Thought for complex multi-step tasks. Test frameworks on your specific task to find the best fit.' },
-            { q: 'Do prompt frameworks work with local LLMs like Ollama?', a: 'Yes. Frameworks work with GPT-5.6, Claude Opus 5, Gemini 3.1 Pro, and local models via Ollama or LM Studio. Some complex frameworks (e.g., Tree-of-Thought) may require larger local models (13B+).' },
+            { q: 'Do prompt frameworks work with local LLMs like Ollama?', a: 'Yes. Frameworks work with GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro, and local models via Ollama or LM Studio. Some complex frameworks (e.g., Tree-of-Thought) may work poorly on small local models.' },
             { q: 'Can I switch frameworks for the same task?', a: 'Yes. Framework choice is iterative. If Chain-of-Thought produces slow results, switch to a simpler method. If outputs lack detail, upgrade to Tree-of-Thought. Test and iterate based on results.' },
             { q: 'How do I know which framework is best for my task?', a: 'Start by identifying your task type: Are you optimizing for reasoning depth, creativity, speed, or precise structured output? Then match it to a framework (CoT for reasoning, CRAFT for creativity, SPECS for precision). Test 2–3 frameworks and compare outputs.' },
             { q: 'Can I combine multiple frameworks in one prompt?', a: 'Yes. Layering frameworks is common. Use CO-STAR to set context and audience, then add Chain-of-Thought for reasoning, then SPECS for output constraints. The key is clarity—make sure the model understands each component.' },
             { q: 'Does framework choice affect token consumption?', a: 'Yes. Complex frameworks like Tree-of-Thought generate more reasoning steps and cost more tokens. Simple structures like direct prompts cost less but may produce lower-quality results. Framework choice involves a tradeoff between quality and cost.' },
             { q: 'Should I stick with one framework or rotate between them?', a: 'Mix both approaches. Build a small set of tested frameworks (3–5) for different task types and use those consistently. But revisit your choices when task requirements or model capabilities change.' },
             { q: 'How do prompt frameworks relate to PromptQuorum\'s automatic selector?', a: 'PromptQuorum\'s selector analyzes your task and recommends a framework based on your description. You can override it, test alternatives, or build a custom framework tailored to your exact needs.' },
+            { q: 'What is a prompt framework?', a: 'A prompt framework is a reusable set of fields, such as role, context, task, constraints and output format, that you fill in before sending a prompt. It is a writing checklist, not a model feature, so you can use it with any chat model.' },
+            { q: 'How does a prompt framework differ from a prompt template?', a: 'A framework names the fields a prompt should cover, for example Context, Objective and Audience in CO-STAR. A template is a finished prompt for one recurring task with placeholders to swap. You often build a template by filling in a framework.' },
           ],
         },
       },
@@ -267,6 +274,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Welches Prompt-Framework ist das richtige für Sie? (2026)',
       intro: 'Die Wahl des richtigen Prompt-Frameworks hängt von Ihrer Aufgabe, Ihrem Erfahrungsgrad und davon ab, ob Sie Kreativität, Präzision oder zuverlässiges Reasoning optimieren. PromptQuorum erleichtert diese Entscheidung mit mehreren integrierten Frameworks, einem automatischen Selektor und einem benutzerdefinierten Framework-Builder.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       readTime: '9 Min. Lesezeit',
       seoTitle: 'Prompt-Framework 2026: Welches passt zu Ihrer Aufgabe?',
       metaDescription: 'Chain-of-Thought, ReAct, Tree-of-Thought: Welches Framework passt zu Ihrem LLM-Projekt? Vergleich, Vor- und Nachteile und konkrete Entscheidungshilfen.',
@@ -277,10 +285,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@type': 'TechArticle',
         'url': 'https://www.promptquorum.com/de/prompt-engineering/which-prompt-framework-should-you-use',
         headline: 'Welches Prompt-Framework ist das richtige für Sie? (2026)',
-        description: 'Vergleich der wichtigsten Prompt-Frameworks: CO-STAR, CRAFT, SPECS, RISEN, TRACE. Wählen Sie das richtige Framework für GPT-5.6, Claude Opus 5, Gemini 3.1 Pro und lokale Modelle.',
+        description: 'Vergleich der wichtigsten Prompt-Frameworks: CO-STAR, CRAFT, SPECS, RISEN, TRACE. Wählen Sie das richtige Framework für GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro und lokale Modelle.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
-        keywords: ['Prompt-Frameworks', 'Prompt Engineering', 'GPT-5.6', 'Claude Opus 5', 'Gemini 3.1 Pro', 'PromptQuorum'],
+        dateModified: '2026-12-13',
+        keywords: ['Prompt-Frameworks', 'Prompt Engineering', 'GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 3.1 Pro', 'PromptQuorum'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate',
@@ -291,7 +299,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'name': 'Das richtige Prompt-Framework wählen',
         'step': [
           { '@type': 'HowToStep', 'name': 'Identifizieren Sie Ihren Aufgabentyp', 'text': 'Bestimmen Sie, ob Sie strukturiertes Reasoning (Chain-of-Thought), Werkzeugnutzung (ReAct), mehrstufiges Denken (Tree-of-Thought) oder kreative Ausgaben benötigen. Der Aufgabentyp bestimmt die Framework-Wahl.' },
-          { '@type': 'HowToStep', 'name': 'Überprüfen Sie die Modellkompatibilität', 'text': 'Einige Frameworks funktionieren besser mit bestimmten Modellen. GPT-5.6 und Claude Opus 5 handhaben komplexe Frameworks. Lokale Modelle via Ollama bevorzugen einfachere Strukturen.' },
+          { '@type': 'HowToStep', 'name': 'Überprüfen Sie die Modellkompatibilität', 'text': 'Einige Frameworks funktionieren besser mit bestimmten Modellen. GPT-6.3 Astra und Claude Opus 5.5 handhaben komplexe Frameworks. Lokale Modelle via Ollama bevorzugen einfachere Strukturen.' },
           { '@type': 'HowToStep', 'name': 'Testen Sie das Framework mit Ihren Daten', 'text': 'Testen Sie Ihre Aufgabe mit 2–3 Kandidaten-Frameworks. Messen Sie Ausgabequalität, Latenz und Kosten. Wählen Sie das Framework mit den besten Ergebnissen.' },
           { '@type': 'HowToStep', 'name': 'Dokumentieren Sie Ihre Wahl', 'text': 'Verzeichnen Sie, welches Framework Sie gewählt haben und warum, in Ihrer Prompt-Bibliothek. So werden Ergebnisse über Teams und Modelle hinweg reproduzierbar.' }
         ]
@@ -308,7 +316,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             '@type': 'Question',
             'name': 'Funktionieren Prompt-Frameworks mit lokalen LLMs wie Ollama?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja. Frameworks funktionieren mit GPT-5.6, Claude Opus 5, Gemini 3.1 Pro und lokalen Modellen via Ollama oder LM Studio. Einige komplexe Frameworks benötigen größere lokale Modelle (13B+).' }
+            'acceptedAnswer': { '@type': 'Answer', 'text': 'Ja. Frameworks funktionieren mit GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro und lokalen Modellen via Ollama oder LM Studio. Einige komplexe Frameworks funktionieren auf kleinen lokalen Modellen möglicherweise schlecht.' }
           },
           {
             '@type': 'Question',
@@ -325,7 +333,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { type: 'in-plain-terms', text: 'Die Buchstaben sind eine Merkhilfe, kein Zauberspruch. Jedes Framework stellt dieselbe Handvoll Fragen in anderer Reihenfolge. Deshalb ist der Streit darüber, welches Akronym das beste sei, weit weniger wichtig, als die Fragen tatsächlich zu beantworten.' },
           ],
           content: [
-            '**Prompt-Frameworks geben Ihnen eine wiederholbare Struktur für Prompts, sodass GPT-5.6, Claude Opus 5, Gemini 3.1 Pro und andere Modelle genau wissen, welche Rolle sie einnehmen, welchen Kontext sie verwenden und wie sie Ausgaben formatieren sollen.** Ein Framework ist kein Modellemerkmal; es ist eine Vorlage, die steuert, wie Sie mit dem Modell sprechen. Wenn Sie ein konsistentes Framework verwenden, reduzieren Sie das Halluzinationsrisiko, da das Modell klarere Ziele, Einschränkungen und Ausgabeformate erhält.',
+            '**Prompt-Frameworks geben Ihnen eine wiederholbare Struktur für Prompts, sodass GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro und andere Modelle genau wissen, welche Rolle sie einnehmen, welchen Kontext sie verwenden und wie sie Ausgaben formatieren sollen.** Ein Framework ist kein Modellemerkmal; es ist eine Vorlage, die steuert, wie Sie mit dem Modell sprechen. Wenn Sie ein konsistentes Framework verwenden, können Sie das Halluzinationsrisiko verringern, da das Modell klarere Ziele, Einschränkungen und Ausgabeformate erhält.',
             'Die meisten Frameworks zerlegen einen Prompt in Bausteine wie Ziel, Rolle, Kontext, Einschränkungen und Format. Diese Struktur verwandelt eine vage Anfrage wie „hilf mir damit" in eine klar spezifizierte Aufgabe mit messbarer Qualität. In der Praxis sind Frameworks besonders hilfreich, wenn Sie reproduzierbare Ausgaben über verschiedene Modelle und Anbieter wie OpenAI, Anthropic und Google DeepMind hinweg benötigen.',
           ],
         },
@@ -343,22 +351,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         frameworksAtAGlance: {
           title: 'Die wichtigsten Prompt-Frameworks im Überblick',
           content: [
-            '**Die wichtigsten Prompt-Frameworks unterscheiden sich in ihrem Fokus: Einige optimieren für strukturiertes Reasoning, andere für Kreativität, wieder andere für präzise Spezifikationen.** Bei der Arbeit mit mehreren Modellen — GPT-5.6, Claude Opus 5, Gemini 3.1 Pro und lokalen Modellen über Ollama oder LM Studio — wechseln Sie in der Regel zwischen einer kleinen Auswahl erprobter Frameworks.',
+            '**Die wichtigsten Prompt-Frameworks unterscheiden sich in ihrem Fokus: Einige optimieren für strukturiertes Reasoning, andere für Kreativität, wieder andere für präzise Spezifikationen.** Bei der Arbeit mit mehreren Modellen — GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro und lokalen Modellen über Ollama oder LM Studio — wechseln Sie in der Regel zwischen einer kleinen Auswahl erprobter Frameworks.',
             'Hier sind die gängigsten Frameworks und ihre optimalen Einsatzgebiete:',
           ],
           columns: ['Framework', 'Am besten für', 'Kernidee'],
           rows: [
             { 'Framework': 'CO-STAR', 'Am besten für': 'Komplexe Aufgaben', 'Kernidee': 'Aufgaben in Kontext, Ziel, Stil, Ton, Zielgruppe und Antwort gliedern' },
-            { 'Framework': 'CRAFT',   'Am besten für': 'Kreative Arbeit',   'Kernidee': 'Fokus auf Rolle, Format, Zielgruppe und Variationstests' },
+            { 'Framework': 'CRAFT',   'Am besten für': 'Kreative Arbeit',   'Kernidee': 'Kontext, Rolle, Zielgruppe, Format und Ton festlegen' },
             { 'Framework': 'SPECS',   'Am besten für': 'Präzise Ausgaben',  'Kernidee': 'Umfang, Zweck, Beispiele, Einschränkungen und Schritte definieren' },
             { 'Framework': 'RISEN',   'Am besten für': 'Iteration',         'Kernidee': 'Prompts über mehrere Runden schnell verfeinern' },
-            { 'Framework': 'TRACE',   'Am besten für': 'Reasoning',         'Kernidee': 'Modell zur Darstellung von Gedankengang, Reasoning, Analyse, Schlussfolgerung und Bewertung zwingen' },
+            { 'Framework': 'TRACE',   'Am besten für': 'Reasoning',         'Kernidee': 'Schritte zeigen: Denken, Begründen, Analysieren, Folgern, Erklären' },
+            { 'Framework': 'RTF', 'Am besten für': 'Routineaufgaben', 'Kernidee': 'Rolle, Aufgabe und Ausgabeformat benennen' },
+            { 'Framework': 'APE', 'Am besten für': 'Kurze Denkaufgaben', 'Kernidee': 'Problem analysieren, Vorgehen planen, dann ausführen' },
           ],
         },
         reasoningStrategies: {
           title: 'Struktur-Frameworks vs. Reasoning-Strategien',
           content: [
             '**Die obigen Frameworks bestimmen den Aufbau Ihres Prompts; Reasoning-Strategien bestimmen, wie das Modell die Aufgabe durcharbeiten soll.** Sie liegen auf unterschiedlichen Ebenen — deshalb ist „CO-STAR oder Chain-of-Thought?" die falsche Frage: Sie können und sollten meist beides gleichzeitig einsetzen.',
+            'Eine Einschränkung bei Reasoning-Modellen: [OpenAIs Reasoning-Leitfaden](https://developers.openai.com/api/docs/guides/reasoning-best-practices) rät von Anweisungen wie „think step by step“ (denke Schritt für Schritt) ab, weil diese Modelle bereits intern schlussfolgern. Nennen Sie stattdessen Ziel und Einschränkungen und ergänzen Sie Chain-of-Thought-Formulierungen nur, wenn Ihre eigenen Tests einen Nutzen zeigen.',
             'Die drei Reasoning-Strategien, die Ihnen am häufigsten begegnen:',
           ],
           columns: ['Strategie', 'Am besten für', 'Kernidee'],
@@ -391,15 +402,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Klare Signale, dass ein anderes Framework besser geeignet ist:',
           ],
           items: [
-            'Sie benötigen striktes JSON mit festen Feldern über GPT-5.6 und Gemini 3.1 Pro hinweg — das deutet auf ein spezifikationslastiges Framework wie SPECS hin.',
+            'Sie benötigen striktes JSON mit festen Feldern über GPT-6.3 Astra und Gemini 3.1 Pro hinweg — das deutet auf ein spezifikationslastiges Framework wie SPECS hin.',
             'Sie erkunden Produkt-Positionierungsideen und legen mehr Wert auf divergente Optionen als auf strikte Struktur — das deutet auf CRAFT hin.',
-            'Sie debuggen einen komplexen Reasoning-Fehler in Claude Opus 5 und benötigen explizites Schritt-für-Schritt-Denken — das deutet auf TRACE oder ein Chain-of-Thought-Framework hin.',
+            'Sie debuggen einen komplexen Reasoning-Fehler in Claude Opus 5.5 und benötigen explizites Schritt-für-Schritt-Denken — das deutet auf TRACE oder ein Chain-of-Thought-Framework hin.',
           ],
         },
         howPQHandlesFrameworks: {
           title: 'Wie PromptQuorum Frameworks für Sie verwaltet',
           content: [
-            '**PromptQuorum ist ein Multi-Modell-KI-Dispatch-Tool mit den wichtigsten Prompt-Frameworks, einem automatischen Framework-Selektor und einem benutzerdefinierten Framework-Editor, damit Sie Vorlagen nicht manuell pflegen müssen.** PromptQuorum kann einen Prompt, strukturiert mit Ihrem gewählten Framework, gleichzeitig an GPT-5.6, Claude Opus 5, Gemini 3.1 Pro und lokale Modelle über Ollama oder LM Studio senden.',
+            '**PromptQuorum ist ein Multi-Modell-KI-Dispatch-Tool mit den wichtigsten Prompt-Frameworks, einem automatischen Framework-Selektor und einem benutzerdefinierten Framework-Editor, damit Sie Vorlagen nicht manuell pflegen müssen.** PromptQuorum kann einen Prompt, strukturiert mit Ihrem gewählten Framework, gleichzeitig an GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro und lokale Modelle über Ollama oder LM Studio senden.',
             'In PromptQuorum können Sie:',
           ],
           items: [
@@ -440,7 +451,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '"Schau dir diese Daten an und sag mir, was du denkst."',
             '**[Guter Prompt]**',
             '"Du bist Datenanalyst. Umfang: Analysiere die beigefügten Umsatzdaten für Q1 2026 im EU-Markt. Zweck: Identifiziere die drei wichtigsten Trends, die ein VP Sales vor der Q2-Planung kennen sollte. Beispiele: Strukturiere Erkenntnisse als nummerierte Befunde mit einem Satz pro Befund. Einschränkungen: Erfinde keine Daten; wenn eine Kennzahl fehlt, schreibe nicht im Datensatz. Schritte: 1) Gesamttrend beschreiben, 2) Länderspezifische Ausreißer hervorheben, 3) Eine konkrete Maßnahme pro Befund vorschlagen."',
-            'In PromptQuorum können Sie diese Struktur als wiederverwendbares Framework speichern und gleichzeitig auf GPT-5.6, Claude Opus 5 und Gemini 3.1 Pro anwenden, um zu vergleichen, wie jedes Modell mit derselben Spezifikation umgeht.',
+            'In PromptQuorum können Sie diese Struktur als wiederverwendbares Framework speichern und gleichzeitig auf GPT-6.3 Astra, Claude Opus 5.5 und Gemini 3.1 Pro anwenden, um zu vergleichen, wie jedes Modell mit derselben Spezifikation umgeht.',
           ],
         },
         conclusion: {
@@ -462,7 +473,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Aufgabentyp einem Framework zuordnen: Reasoning (CoT), Spezifikation (SPECS), rollenbasiert (Persona), strukturierte Ausgabe (JSON-Modus) oder mehrstufig (Chaining).** Verschiedene Frameworks lösen verschiedene Probleme. CoT für Logik, SPECS für strukturierte Anforderungen, Persona für Ton/Stil, JSON-Modus für Datenextraktion, Chaining für mehrstufige Workflows.',
             '**Testen Sie Ihre Aufgabe mit 2–3 Frameworks auf denselben Prompts und vergleichen Sie die Ausgaben.** Für "dieses Dokument zusammenfassen": Versuchen Sie CoT (erst Reasoning, dann Zusammenfassung) vs. direkte Zusammenfassung vs. Prompt-Chaining (Kernpunkte extrahieren → synthetisieren). Sehen Sie, welches die besten Ergebnisse liefert.',
             '**Für komplexe Aufgaben Frameworks kombinieren: Persona für Ton, SPECS für Einschränkungen und CoT für Edge Cases.** Sie müssen nicht bei einem Framework bleiben. Kombinieren Sie sie, um die Komplexität Ihrer Aufgabe abzubilden.',
-            '**Dokumentieren Sie, warum Sie für jeden Prompt in Ihrer Bibliothek ein bestimmtes Framework gewählt haben.** Beispiel: "Für Fehleranalyse verwenden wir CoT, weil das Modell die Ausführung verfolgen muss. Für Code-Generierung verwenden wir SPECS, weil wir deterministische, anforderungskonforme Ausgabe benötigen."',
+            '**Dokumentieren Sie, warum Sie für jeden Prompt in Ihrer Bibliothek ein bestimmtes Framework gewählt haben.** Beispiel: "Für Fehleranalyse verwenden wir CoT, weil das Modell die Ausführung verfolgen muss. Für Code-Generierung verwenden wir SPECS, weil wir konsistente, anforderungskonforme Ausgabe benötigen."',
             '**Überprüfen Sie die Framework-Wahl, wenn sich Aufgabenanforderungen ändern.** Wenn Ihre Zusammenfassungsaufgabe von "Fakten extrahieren" zu "drei Perspektiven synthetisieren" wechselt, könnten Sie von direkter Zusammenfassung (schneller) zu Chaining (differenzierter) wechseln. Framework-Wahl ist iterativ, nicht dauerhaft.',
           ],
         },
@@ -472,6 +483,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[CO-STAR Prompt-Framework](/de/prompt-engineering/co-star-framework)',
             '[RISEN-Framework](/de/prompt-engineering/risen-framework)',
             '[RTF-Framework: Role, Task, Format](/de/prompt-engineering/rtf-framework)',
+            '[APE-Framework: Analyze, Plan, Execute](/de/prompt-engineering/ape-framework)',
             '[SPECS-Framework](/de/prompt-engineering/specs-framework)',
             '[Ihr eigenes Prompt-Framework erstellen](/de/prompt-engineering/build-your-own-prompt-framework)',
             '[CRAFT-Framework](/de/prompt-engineering/craft-framework)',
@@ -485,13 +497,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Häufig Gestellte Fragen',
           faqs: [
             { q: 'Was ist das beste Prompt-Framework für alle Aufgaben?', a: 'Es gibt kein universelles bestes Framework. Chain-of-Thought funktioniert für Reasoning, ReAct für Tool-Nutzung, Tree-of-Thought für komplexe mehrstufige Aufgaben. Testen Sie Frameworks auf Ihrer spezifischen Aufgabe, um die beste Lösung zu finden.' },
-            { q: 'Funktionieren Prompt-Frameworks mit lokalen LLMs wie Ollama?', a: 'Ja. Frameworks funktionieren mit GPT-5.6, Claude Opus 5, Gemini 3.1 Pro und lokalen Modellen via Ollama oder LM Studio. Einige komplexe Frameworks (z.B. Tree-of-Thought) erfordern möglicherweise größere lokale Modelle (13B+).' },
+            { q: 'Funktionieren Prompt-Frameworks mit lokalen LLMs wie Ollama?', a: 'Ja. Frameworks funktionieren mit GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro und lokalen Modellen via Ollama oder LM Studio. Einige komplexe Frameworks (z.B. Tree-of-Thought) funktionieren auf kleinen lokalen Modellen möglicherweise schlecht.' },
             { q: 'Kann ich Frameworks für die gleiche Aufgabe wechseln?', a: 'Ja. Framework-Wahl ist iterativ. Wenn Chain-of-Thought langsame Ergebnisse liefert, wechseln Sie zu einer einfacheren Methode. Wenn Ausgaben zu wenig Detail haben, upgraden Sie auf Tree-of-Thought. Testen und iterieren Sie basierend auf Ergebnissen.' },
             { q: 'Wie weiß ich, welches Framework das beste für meine Aufgabe ist?', a: 'Beginnen Sie damit, Ihren Aufgabentyp zu identifizieren: Optimieren Sie für Reasoning-Tiefe, Kreativität, Geschwindigkeit oder präzise strukturierte Ausgabe? Dann ordnen Sie ihn einem Framework zu (CoT für Reasoning, CRAFT für Kreativität, SPECS für Präzision). Testen Sie 2–3 Frameworks und vergleichen Sie Ausgaben.' },
             { q: 'Kann ich mehrere Frameworks in einem Prompt kombinieren?', a: 'Ja. Das Schichten von Frameworks ist üblich. Verwenden Sie CO-STAR zur Festlegung von Kontext und Audience, fügen Sie dann Chain-of-Thought für Reasoning hinzu, dann SPECS für Output-Einschränkungen. Das Wichtigste ist Klarheit—stellen Sie sicher, dass das Modell jede Komponente versteht.' },
             { q: 'Beeinflusst die Framework-Wahl den Token-Verbrauch?', a: 'Ja. Komplexe Frameworks wie Tree-of-Thought generieren mehr Reasoning-Schritte und kosten mehr Token. Einfache Strukturen wie direkte Prompts kosten weniger, aber können niedrigere Qualität liefern. Framework-Wahl beinhaltet einen Kompromiss zwischen Qualität und Kosten.' },
             { q: 'Sollte ich mich auf ein Framework beschränken oder zwischen ihnen rotieren?', a: 'Mischen Sie beide Ansätze. Bauen Sie einen kleinen Satz getesteter Frameworks (3–5) für verschiedene Aufgabentypen auf und verwenden Sie diese konsistent. Aber überprüfen Sie Ihre Wahlen, wenn sich Aufgabenanforderungen oder Modell-Fähigkeiten ändern.' },
             { q: 'Wie beziehen sich Prompt-Frameworks auf PromptQuorums automatischen Selektor?', a: 'PromptQuorums Selektor analysiert Ihre Aufgabe und empfiehlt ein Framework basierend auf Ihrer Beschreibung. Sie können es überschreiben, Alternativen testen oder ein maßgeschneidertes Framework bauen.' },
+            { q: 'Was ist ein Prompt-Framework?', a: 'Ein Prompt-Framework ist ein wiederverwendbarer Satz von Feldern wie Rolle, Kontext, Aufgabe, Einschränkungen und Ausgabeformat, die Sie vor dem Absenden ausfüllen. Es ist eine Schreib-Checkliste, keine Modellfunktion, und lässt sich daher mit jedem Chat-Modell nutzen.' },
+            { q: 'Was ist der Unterschied zwischen Prompt-Framework und Prompt-Vorlage?', a: 'Ein Framework benennt die Felder, die ein Prompt abdecken soll, etwa Kontext, Ziel und Zielgruppe bei CO-STAR. Eine Vorlage ist ein fertiger Prompt für eine wiederkehrende Aufgabe mit austauschbaren Platzhaltern. Oft entsteht eine Vorlage, indem man ein Framework ausfüllt.' },
           ],
         },
       },
@@ -504,6 +518,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: '¿Qué framework de prompts deberías usar?',
       intro: 'El framework de prompt correcto depende de tu tarea, tu nivel de experiencia y si estás optimizando para creatividad, precisión o razonamiento fiable. PromptQuorum facilita esta elección al incluir múltiples frameworks, un selector automático y un constructor de frameworks personalizados directamente en la app.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       seoTitle: 'Elige el Framework de Prompts Correcto para tu Tarea 2026',
       metaDescription: 'Compara frameworks de prompts: Chain-of-Thought, ReAct, Tree-of-Thought. Aprende pros/contras para cada caso de uso y elige el mejor para tu aplicación LLM.',
       readTime: '9 min de lectura',
@@ -515,10 +530,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
         url: 'https://www.promptquorum.com/es/prompt-engineering/which-prompt-framework-should-you-use',
         inLanguage: 'es',
         headline: '¿Qué framework de prompts deberías usar?',
-        description: 'Cómo elegir el framework de prompt correcto para GPT-5.6, Claude Opus 5, Gemini 3.1 Pro y modelos locales — y cómo PromptQuorum automatiza la selección de frameworks.',
+        description: 'Cómo elegir el framework de prompt correcto para GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro y modelos locales — y cómo PromptQuorum automatiza la selección de frameworks.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
-        keywords: ['frameworks de prompt', 'prompt engineering', 'GPT-5.6', 'Claude Opus 5', 'Gemini 3.1 Pro', 'PromptQuorum'],
+        dateModified: '2026-12-13',
+        keywords: ['frameworks de prompt', 'prompt engineering', 'GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 3.1 Pro', 'PromptQuorum'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate',
@@ -529,8 +544,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         mentions: [
           { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-          { '@type': 'SoftwareApplication', name: 'GPT-5.6', url: 'https://openai.com' },
-          { '@type': 'SoftwareApplication', name: 'Claude Opus 5', url: 'https://www.anthropic.com' },
+          { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra', url: 'https://openai.com' },
+          { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5', url: 'https://www.anthropic.com' },
           { '@type': 'SoftwareApplication', name: 'Gemini 3.1 Pro', url: 'https://deepmind.google' },
           { '@type': 'SoftwareApplication', name: 'Ollama', url: 'https://ollama.com' },
           { '@type': 'SoftwareApplication', name: 'LM Studio', url: 'https://lmstudio.ai' },
@@ -542,7 +557,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         name: 'Elegir el Framework de Prompt Correcto',
         step: [
           { '@type': 'HowToStep', name: 'Identifica tu tipo de tarea', text: 'Determina si necesitas razonamiento estructurado (Chain-of-Thought), uso de herramientas (ReAct), pensamiento multi-paso (Tree-of-Thought) o output creativo. El tipo de tarea guía la elección del framework.' },
-          { '@type': 'HowToStep', name: 'Verifica la compatibilidad con el modelo', text: 'Algunos frameworks funcionan mejor con modelos específicos. GPT-5.6 y Claude Opus 5 manejan frameworks complejos. Los modelos locales via Ollama pueden preferir estructuras más simples.' },
+          { '@type': 'HowToStep', name: 'Verifica la compatibilidad con el modelo', text: 'Algunos frameworks funcionan mejor con modelos específicos. GPT-6.3 Astra y Claude Opus 5.5 manejan frameworks complejos. Los modelos locales via Ollama pueden preferir estructuras más simples.' },
           { '@type': 'HowToStep', name: 'Prueba el framework con tus datos', text: 'Ejecuta tu tarea con 2-3 frameworks candidatos. Mide la calidad del output, latencia y costo. Elige el framework con mejores resultados para tu caso de uso.' },
           { '@type': 'HowToStep', name: 'Documenta tu elección', text: 'Registra qué framework elegiste y por qué en tu biblioteca de prompts. Esto hace los resultados reproducibles entre equipos y modelos.' }
         ]
@@ -560,7 +575,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             '@type': 'Question',
             name: '¿Los frameworks de prompt funcionan con LLMs locales como Ollama?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Sí. Los frameworks funcionan con GPT-5.6, Claude Opus 5, Gemini 3.1 Pro y modelos locales via Ollama o LM Studio. Algunos frameworks complejos (ej., Tree-of-Thought) pueden requerir modelos locales más grandes (13B+).' }
+            acceptedAnswer: { '@type': 'Answer', text: 'Sí. Los frameworks funcionan con GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro y modelos locales via Ollama o LM Studio. Algunos frameworks complejos (ej., Tree-of-Thought) pueden funcionar mal en modelos locales pequeños.' }
           },
           {
             '@type': 'Question',
@@ -577,7 +592,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { type: 'in-plain-terms', text: 'Las letras son una ayuda para la memoria, no un conjuro. Todos los frameworks hacen el mismo puñado de preguntas en distinto orden: por eso discutir qué acrónimo es mejor importa mucho menos que responderlas de verdad.' },
           ],
           content: [
-            '**Los frameworks de prompt te dan una estructura repetible para los prompts para que GPT-5.6, Claude Opus 5, Gemini 3.1 Pro y otros modelos sepan exactamente qué rol adoptar, qué contexto usar y cómo formatear los outputs.** Un framework no es una característica del modelo; es una plantilla que controla cómo hablas con el modelo. Cuando usas un framework consistente, reduces el riesgo de alucinaciones porque el modelo recibe objetivos, restricciones y formatos de output más claros.',
+            '**Los frameworks de prompt te dan una estructura repetible para los prompts para que GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro y otros modelos sepan exactamente qué rol adoptar, qué contexto usar y cómo formatear los outputs.** Un framework no es una característica del modelo; es una plantilla que controla cómo hablas con el modelo. Cuando usas un framework consistente, puedes reducir el riesgo de alucinaciones porque el modelo recibe objetivos, restricciones y formatos de output más claros.',
             'La mayoría de los frameworks descomponen un prompt en bloques de construcción como objetivo, rol, contexto, restricciones y formato. Esta estructura convierte una solicitud vaga como "ayúdame con esto" en una tarea bien especificada con calidad medible. En la práctica, los frameworks son especialmente útiles cuando necesitas outputs reproducibles en diferentes modelos y proveedores como OpenAI, Anthropic y Google DeepMind.',
           ],
         },
@@ -595,22 +610,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         frameworksAtAGlance: {
           title: 'Los principales frameworks de prompt de un vistazo',
           content: [
-            '**Los principales frameworks de prompt difieren en su enfoque: algunos optimizan el razonamiento estructurado, otros la creatividad y otros las especificaciones precisas.** Para trabajo multi-modelo entre GPT-5.6, Claude Opus 5, Gemini 3.1 Pro y modelos locales via Ollama o LM Studio, generalmente rotarás entre un pequeño conjunto de frameworks bien probados.',
+            '**Los principales frameworks de prompt difieren en su enfoque: algunos optimizan el razonamiento estructurado, otros la creatividad y otros las especificaciones precisas.** Para trabajo multi-modelo entre GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro y modelos locales via Ollama o LM Studio, generalmente rotarás entre un pequeño conjunto de frameworks bien probados.',
             'Aquí están los frameworks más comunes y para qué son mejores:',
           ],
           columns: ['Framework', 'Mejor para', 'Idea central'],
           rows: [
             { 'Framework': 'CO-STAR', 'Mejor para': 'Tareas complejas', 'Idea central': 'Divide las tareas en Contexto, Objetivo, Estilo, Tono, Audiencia, Respuesta' },
-            { 'Framework': 'CRAFT',   'Mejor para': 'Trabajo creativo', 'Idea central': 'Enfoca en rol, formato, audiencia y pruebas de variaciones' },
+            { 'Framework': 'CRAFT',   'Mejor para': 'Trabajo creativo', 'Idea central': 'Define contexto, rol, audiencia, formato y tono' },
             { 'Framework': 'SPECS',   'Mejor para': 'Outputs precisos', 'Idea central': 'Especifica Alcance, Propósito, Ejemplos, Restricciones, Pasos' },
             { 'Framework': 'RISEN',   'Mejor para': 'Iteración', 'Idea central': 'Refina prompts rápidamente a través de múltiples turnos' },
-            { 'Framework': 'TRACE',   'Mejor para': 'Razonamiento', 'Idea central': 'Obliga al modelo a mostrar Pensamiento, Razonamiento, Análisis, Conclusión, Evaluación' },
+            { 'Framework': 'TRACE',   'Mejor para': 'Razonamiento', 'Idea central': 'Muestra los pasos: pensar, razonar, analizar, concluir, explicar' },
+            { 'Framework': 'RTF', 'Mejor para': 'Tareas rutinarias', 'Idea central': 'Indica el rol, la tarea y el formato de salida' },
+            { 'Framework': 'APE', 'Mejor para': 'Razonamientos breves', 'Idea central': 'Analiza el problema, planifica el enfoque y ejecútalo' },
           ],
         },
         reasoningStrategies: {
           title: 'Frameworks de Estructura vs Estrategias de Razonamiento',
           content: [
             '**Los frameworks anteriores rigen cómo organizas el prompt; las estrategias de razonamiento rigen cómo le pides al modelo que lo resuelva.** Están en capas distintas, y por eso «¿CO-STAR o Chain-of-Thought?» es la pregunta equivocada: puedes, y normalmente debes, usar ambos a la vez.',
+            'Una salvedad con los modelos de razonamiento: la [guía de razonamiento de OpenAI](https://developers.openai.com/api/docs/guides/reasoning-best-practices) desaconseja instrucciones como «think step by step» (piensa paso a paso), porque estos modelos ya razonan internamente. Indica el objetivo y las restricciones, y añade fórmulas de Chain-of-Thought solo si tus propias pruebas muestran que ayudan.',
             'Las tres estrategias de razonamiento que encontrarás con más frecuencia:',
           ],
           columns: ['Estrategia', 'Mejor para', 'Idea central'],
@@ -643,15 +661,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Señales claras de que un framework diferente es más adecuado:',
           ],
           items: [
-            'Necesitas JSON estricto con campos fijos en GPT-5.6 y Gemini 3.1 Pro, lo que apunta a un framework con muchas especificaciones como SPECS.',
+            'Necesitas JSON estricto con campos fijos en GPT-6.3 Astra y Gemini 3.1 Pro, lo que apunta a un framework con muchas especificaciones como SPECS.',
             'Estás explorando ideas de posicionamiento de producto y te importan más las opciones divergentes que la estructura estricta, lo que apunta a CRAFT.',
-            'Estás depurando un fallo de razonamiento complejo en Claude Opus 5 y necesitas pensamiento paso a paso explícito, lo que apunta a TRACE o un framework de estilo chain-of-thought.',
+            'Estás depurando un fallo de razonamiento complejo en Claude Opus 5.5 y necesitas pensamiento paso a paso explícito, lo que apunta a TRACE o un framework de estilo chain-of-thought.',
           ],
         },
         howPQHandlesFrameworks: {
           title: 'Cómo PromptQuorum maneja los frameworks por ti',
           content: [
-            '**PromptQuorum es una herramienta de despacho de IA multi-modelo que incluye los principales frameworks de prompt, un selector automático de frameworks y un editor de frameworks personalizados para que no tengas que gestionar plantillas manualmente.** PromptQuorum puede enviar un prompt, estructurado con tu framework elegido, a GPT-5.6, Claude Opus 5, Gemini 3.1 Pro y modelos locales via Ollama o LM Studio en paralelo.',
+            '**PromptQuorum es una herramienta de despacho de IA multi-modelo que incluye los principales frameworks de prompt, un selector automático de frameworks y un editor de frameworks personalizados para que no tengas que gestionar plantillas manualmente.** PromptQuorum puede enviar un prompt, estructurado con tu framework elegido, a GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro y modelos locales via Ollama o LM Studio en paralelo.',
             'Dentro de PromptQuorum, puedes:',
           ],
           items: [
@@ -692,7 +710,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '"Mira estos datos y dime qué piensas."',
             '**[Prompt Bueno]**',
             '"Eres un analista de datos. Alcance: Analiza los datos de ventas adjuntos del Q1 2026 en el mercado UE. Propósito: Identifica las tres tendencias más importantes que un VP de Ventas debería conocer antes de planificar el Q2. Ejemplos: Estructura los insights como hallazgos numerados con una oración por hallazgo. Restricciones: No inventes datos; si falta una métrica, di \'no está en el conjunto de datos\'. Pasos: 1) Describe la tendencia general, 2) Destaca los valores atípicos a nivel de país, 3) Sugiere una acción concreta por hallazgo."',
-            'En PromptQuorum, puedes almacenar esta estructura como un framework reutilizable y aplicarla a GPT-5.6, Claude Opus 5 y Gemini 3.1 Pro en paralelo, luego comparar cómo cada modelo maneja la misma especificación.',
+            'En PromptQuorum, puedes almacenar esta estructura como un framework reutilizable y aplicarla a GPT-6.3 Astra, Claude Opus 5.5 y Gemini 3.1 Pro en paralelo, luego comparar cómo cada modelo maneja la misma especificación.',
           ],
         },
         conclusion: {
@@ -715,7 +733,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Mapea tu tipo de tarea a un framework: razonamiento (CoT), especificación (SPECS), basado en rol (Persona), output estructurado (modo JSON) o multi-paso (Chaining).** Diferentes frameworks resuelven diferentes problemas. CoT para lógica, SPECS para requisitos estructurados, Persona para tono/estilo, modo JSON para extracción de datos, Chaining para flujos de trabajo multi-paso.',
             '**Prueba tu tarea con 2-3 frameworks en los mismos prompts y compara los outputs.** Para "resume este documento", prueba CoT (razona primero, luego resume) vs resumir directamente vs prompt chaining (extrae puntos clave → sintetiza). Ve cuál produce el mejor output para tu caso de uso.',
             '**Para tareas complejas, combina frameworks: usa Persona para el tono, SPECS para restricciones y CoT para razonar casos límite.** No tienes que quedarte con un solo framework. Combínalos para que coincidan con la complejidad de tu tarea.',
-            '**Documenta por qué elegiste un framework para cada prompt en tu biblioteca.** Ejemplo: "Para análisis de errores, usamos CoT porque el modelo necesita rastrear la ejecución antes de identificar el error. Para generación de código, usamos SPECS porque necesitamos output determinístico que respete las restricciones."',
+            '**Documenta por qué elegiste un framework para cada prompt en tu biblioteca.** Ejemplo: "Para análisis de errores, usamos CoT porque el modelo necesita rastrear la ejecución antes de identificar el error. Para generación de código, usamos SPECS porque necesitamos output consistente que respete las restricciones."',
             '**Revisa la elección del framework cuando cambien los requisitos de la tarea.** Si tu tarea de resumen pasa de "extraer hechos" a "sintetizar tres perspectivas", podrías pasar del resumen directo (más rápido) al Chaining (más matizado). La elección del framework es iterativa, no permanente.',
           ],
         },
@@ -725,6 +743,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Framework de prompts CO-STAR](/es/prompt-engineering/co-star-framework)',
             '[Framework RISEN](/es/prompt-engineering/risen-framework)',
             '[Framework RTF: Role, Task, Format](/es/prompt-engineering/rtf-framework)',
+            '[Framework APE: Analyze, Plan, Execute](/es/prompt-engineering/ape-framework)',
             '[Framework SPECS](/es/prompt-engineering/specs-framework)',
             '[Crea tu propio framework de prompts](/es/prompt-engineering/build-your-own-prompt-framework)',
             '[Framework CRAFT](/es/prompt-engineering/craft-framework)',
@@ -738,13 +757,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Preguntas frecuentes',
           faqs: [
             { q: '¿Cuál es el mejor framework de prompt para todas las tareas?', a: 'No hay un mejor framework universal. Chain-of-Thought funciona para el razonamiento, ReAct para el uso de herramientas, Tree-of-Thought para tareas complejas multi-paso. Prueba frameworks en tu tarea específica para encontrar el mejor ajuste.' },
-            { q: '¿Los frameworks de prompt funcionan con LLMs locales como Ollama?', a: 'Sí. Los frameworks funcionan con GPT-5.6, Claude Opus 5, Gemini 3.1 Pro y modelos locales via Ollama o LM Studio. Algunos frameworks complejos (ej., Tree-of-Thought) pueden requerir modelos locales más grandes (13B+).' },
+            { q: '¿Los frameworks de prompt funcionan con LLMs locales como Ollama?', a: 'Sí. Los frameworks funcionan con GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro y modelos locales via Ollama o LM Studio. Algunos frameworks complejos (ej., Tree-of-Thought) pueden funcionar mal en modelos locales pequeños.' },
             { q: '¿Puedo cambiar de framework para la misma tarea?', a: 'Sí. La elección del framework es iterativa. Si Chain-of-Thought produce resultados lentos, cambia a un método más simple. Si los outputs carecen de detalle, actualiza a Tree-of-Thought. Prueba e itera según los resultados.' },
             { q: '¿Cómo sé qué framework es el mejor para mi tarea?', a: 'Empieza identificando tu tipo de tarea: ¿Estás optimizando para profundidad de razonamiento, creatividad, velocidad o output estructurado preciso? Luego emparéjalo con un framework (CoT para razonamiento, CRAFT para creatividad, SPECS para precisión). Prueba 2-3 frameworks y compara outputs.' },
             { q: '¿Puedo combinar múltiples frameworks en un solo prompt?', a: 'Sí. Combinar frameworks es común. Usa CO-STAR para establecer contexto y audiencia, luego añade Chain-of-Thought para el razonamiento, luego SPECS para restricciones de output. La clave es la claridad — asegúrate de que el modelo entienda cada componente.' },
             { q: '¿Afecta la elección del framework al consumo de tokens?', a: 'Sí. Los frameworks complejos como Tree-of-Thought generan más pasos de razonamiento y cuestan más tokens. Las estructuras simples como los prompts directos cuestan menos pero pueden producir resultados de menor calidad. La elección del framework implica un compromiso entre calidad y costo.' },
             { q: '¿Debo quedarme con un framework o rotar entre ellos?', a: 'Combina ambos enfoques. Construye un pequeño conjunto de frameworks probados (3-5) para diferentes tipos de tareas y úsalos consistentemente. Pero revisa tus elecciones cuando cambien los requisitos de la tarea o las capacidades del modelo.' },
             { q: '¿Cómo se relacionan los frameworks de prompt con el selector automático de PromptQuorum?', a: 'El selector de PromptQuorum analiza tu tarea y recomienda un framework basándose en tu descripción. Puedes anularlo, probar alternativas o construir un framework personalizado adaptado exactamente a tus necesidades.' },
+            { q: '¿Qué es un framework de prompt?', a: 'Un framework de prompt es un conjunto reutilizable de campos, como rol, contexto, tarea, restricciones y formato de salida, que rellenas antes de enviar el prompt. Es una lista de comprobación de redacción, no una función del modelo, así que sirve con cualquier modelo de chat.' },
+            { q: '¿En qué se diferencia un framework de prompt de una plantilla?', a: 'Un framework nombra los campos que debe cubrir un prompt, por ejemplo Context, Objective y Audience en CO-STAR. Una plantilla es un prompt ya escrito para una tarea recurrente, con huecos que se sustituyen. A menudo creas una plantilla rellenando un framework.' },
           ],
         },
       },
@@ -757,8 +778,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'أي إطار طلب يجب استخدامه؟',
       intro: 'يعتمد إطار الطلب الصحيح على مهمتك ومستوى خبرتك وما إذا كنت تُحسّن للإبداع أو الدقة أو الاستدلال الموثوق. PromptQuorum يُسهّل هذا الاختيار بتضمين أطر متعددة ومحدد تلقائي وباني أطر مخصصة مباشرة في التطبيق.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       seoTitle: 'أطر الطلبات ⁨2026⁩: اختر الإطار الأنسب لمهمتك',
-      metaDescription: 'قارن بين ⁨5⁩ أطر طلبات: ⁨Chain-of-Thought⁩ و⁨CO-STAR⁩ و⁨CRAFT⁩ و⁨SPECS⁩ و⁨TRACE⁩. تعلّم متى تستخدم كل إطار مع ⁨LLMs⁩ مثل ⁨GPT-5.6⁩ و⁨Claude⁩ و⁨Gemini⁩.',
+      metaDescription: 'قارن بين ⁨5⁩ أطر طلبات: ⁨Chain-of-Thought⁩ و⁨CO-STAR⁩ و⁨CRAFT⁩ و⁨SPECS⁩ و⁨TRACE⁩. تعلّم متى تستخدم كل إطار مع ⁨LLMs⁩ مثل ⁨GPT-6.3 Astra⁩ و⁨Claude⁩ و⁨Gemini⁩.',
       readTime: '٩ دقائق للقراءة',
       educationalLevel: 'متوسط',
       leadAnswerBlock: 'لا يوجد إطار عمل واحد أفضل للمطالبات. اختر إطار بنية — CO-STAR أو CRAFT أو SPECS أو RISEN أو TRACE — لطريقة تنظيم مطالبتك، واختر استراتيجية استدلال — Chain-of-Thought أو ReAct أو Tree-of-Thought — لطريقة معالجة النموذج للمهمة. معظم المهام تحتاج واحدًا من كل نوع، لا واحدًا من الاثنين.',
@@ -768,10 +790,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
         url: 'https://www.promptquorum.com/ar/prompt-engineering/which-prompt-framework-should-you-use',
         inLanguage: 'ar',
         headline: 'أي إطار طلب يجب استخدامه؟',
-        description: 'كيف تختار إطار الطلب الصحيح لـ GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro والنماذج المحلية — وكيف تُؤتمت PromptQuorum اختيار الأطر.',
+        description: 'كيف تختار إطار الطلب الصحيح لـ GPT-6.3 Astra وClaude Opus 5.5 وGemini 3.1 Pro والنماذج المحلية — وكيف تُؤتمت PromptQuorum اختيار الأطر.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
-        keywords: ['أطر الطلبات', 'هندسة الطلبات', 'GPT-5.6', 'Claude Opus 5', 'Gemini 3.1 Pro', 'PromptQuorum'],
+        dateModified: '2026-12-13',
+        keywords: ['أطر الطلبات', 'هندسة الطلبات', 'GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 3.1 Pro', 'PromptQuorum'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         'proficiencyLevel': 'متوسط',
@@ -782,8 +804,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         mentions: [
           { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-          { '@type': 'SoftwareApplication', name: 'GPT-5.6', url: 'https://openai.com' },
-          { '@type': 'SoftwareApplication', name: 'Claude Opus 5', url: 'https://www.anthropic.com' },
+          { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra', url: 'https://openai.com' },
+          { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5', url: 'https://www.anthropic.com' },
           { '@type': 'SoftwareApplication', name: 'Gemini 3.1 Pro', url: 'https://deepmind.google' },
           { '@type': 'SoftwareApplication', name: 'Ollama', url: 'https://ollama.com' },
           { '@type': 'SoftwareApplication', name: 'LM Studio', url: 'https://lmstudio.ai' },
@@ -795,7 +817,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         name: 'اختيار إطار الطلب الصحيح',
         step: [
           { '@type': 'HowToStep', name: 'حدد نوع مهمتك', text: 'حدد ما إذا كنت تحتاج إلى استدلال منظم (Chain-of-Thought) أو استخدام أدوات (ReAct) أو تفكير متعدد الخطوات (Tree-of-Thought) أو مخرجات إبداعية. نوع المهمة يوجّه اختيار الإطار.' },
-          { '@type': 'HowToStep', name: 'تحقق من توافق النموذج', text: 'بعض الأطر تعمل بشكل أفضل مع نماذج محددة. GPT-5.6 وClaude Opus 5 يتعاملان مع الأطر المعقدة. النماذج المحلية عبر Ollama قد تفضل بنى أبسط.' },
+          { '@type': 'HowToStep', name: 'تحقق من توافق النموذج', text: 'بعض الأطر تعمل بشكل أفضل مع نماذج محددة. GPT-6.3 Astra وClaude Opus 5.5 يتعاملان مع الأطر المعقدة. النماذج المحلية عبر Ollama قد تفضل بنى أبسط.' },
           { '@type': 'HowToStep', name: 'اختبر الإطار مع بياناتك', text: 'شغّل مهمتك مع 2-3 أطر مرشحة. قِس جودة المخرجات والكمون والتكلفة. اختر الإطار الذي يُنتج أفضل النتائج لحالة استخدامك.' },
           { '@type': 'HowToStep', name: 'وثّق اختيارك', text: 'سجّل أي إطار اخترته ولماذا في مكتبة طلباتك. هذا يجعل النتائج قابلة للتكرار بين الفرق والنماذج.' }
         ]
@@ -813,7 +835,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             '@type': 'Question',
             name: 'هل تعمل أطر الطلبات مع نماذج LLM المحلية مثل Ollama؟',
-            acceptedAnswer: { '@type': 'Answer', text: 'نعم. الأطر تعمل مع GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro والنماذج المحلية عبر Ollama أو LM Studio. بعض الأطر المعقدة (مثل Tree-of-Thought) قد تتطلب نماذج محلية أكبر (13B+).' }
+            acceptedAnswer: { '@type': 'Answer', text: 'نعم. الأطر تعمل مع GPT-6.3 Astra وClaude Opus 5.5 وGemini 3.1 Pro والنماذج المحلية عبر Ollama أو LM Studio. بعض الأطر المعقدة (مثل Tree-of-Thought) قد يكون أداؤها ضعيفًا على النماذج المحلية الصغيرة.' }
           },
           {
             '@type': 'Question',
@@ -830,7 +852,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { type: 'in-plain-terms', text: 'الحروف وسيلة تذكّر لا تعويذة. كل إطار يطرح الأسئلة القليلة نفسها بترتيب مختلف؛ ولهذا فالجدال حول أي اختصار أفضل أقل أهمية بكثير من الإجابة عن تلك الأسئلة فعلاً.' },
           ],
           content: [
-            '**أطر الطلبات تمنحك بنية متكررة للطلبات حتى يعرف GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro وغيرها من النماذج بالضبط أي دور يتبنّون وأي سياق يستخدمون وكيف يُنسّقون المخرجات.** الإطار ليس ميزة في النموذج؛ إنه قالب يتحكم في طريقة حديثك مع النموذج. عند استخدام إطار متسق، تقلّل خطر الهلوسة لأن النموذج يتلقى أهدافًا وقيودًا وتنسيقات مخرجات أوضح.',
+            '**أطر الطلبات تمنحك بنية متكررة للطلبات حتى يعرف GPT-6.3 Astra وClaude Opus 5.5 وGemini 3.1 Pro وغيرها من النماذج بالضبط أي دور يتبنّون وأي سياق يستخدمون وكيف يُنسّقون المخرجات.** الإطار ليس ميزة في النموذج؛ إنه قالب يتحكم في طريقة حديثك مع النموذج. عند استخدام إطار متسق، تقلّل خطر الهلوسة لأن النموذج يتلقى أهدافًا وقيودًا وتنسيقات مخرجات أوضح.',
             'معظم الأطر تُقسّم الطلب إلى عناصر بناء كالهدف والدور والسياق والقيود والتنسيق. هذه البنية تحوّل طلبًا مبهمًا كـ"ساعدني في هذا" إلى مهمة مُحددة جيدًا بجودة قابلة للقياس. عمليًا، الأطر مفيدة بشكل خاص عندما تحتاج إلى مخرجات قابلة للتكرار عبر نماذج ومزودين مختلفين كـ OpenAI وAnthropic وGoogle DeepMind.',
           ],
         },
@@ -848,22 +870,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         frameworksAtAGlance: {
           title: 'أطر الطلبات الرئيسية في لمحة',
           content: [
-            '**أطر الطلبات الرئيسية تختلف في تركيزها: بعضها يُحسّن الاستدلال المنظم، وآخر الإبداع، وآخر المواصفات الدقيقة.** للعمل متعدد النماذج بين GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro والنماذج المحلية عبر Ollama أو LM Studio، ستتنقل عادةً بين مجموعة صغيرة من الأطر المجربة جيدًا.',
+            '**أطر الطلبات الرئيسية تختلف في تركيزها: بعضها يُحسّن الاستدلال المنظم، وآخر الإبداع، وآخر المواصفات الدقيقة.** للعمل متعدد النماذج بين GPT-6.3 Astra وClaude Opus 5.5 وGemini 3.1 Pro والنماذج المحلية عبر Ollama أو LM Studio، ستتنقل عادةً بين مجموعة صغيرة من الأطر المجربة جيدًا.',
             'إليك الأطر الأكثر شيوعًا وأفضل استخداماتها:',
           ],
           columns: ['الإطار', 'الأفضل لـ', 'الفكرة الجوهرية'],
           rows: [
             { 'الإطار': 'CO-STAR', 'الأفضل لـ': 'المهام المعقدة', 'الفكرة الجوهرية': 'يُقسّم المهام إلى سياق وهدف وأسلوب ونبرة وجمهور وإجابة' },
-            { 'الإطار': 'CRAFT',   'الأفضل لـ': 'العمل الإبداعي', 'الفكرة الجوهرية': 'يركز على الدور والتنسيق والجمهور واختبار التنويعات' },
+            { 'الإطار': 'CRAFT',   'الأفضل لـ': 'العمل الإبداعي', 'الفكرة الجوهرية': 'حدّد السياق والدور والجمهور والتنسيق والنبرة' },
             { 'الإطار': 'SPECS',   'الأفضل لـ': 'المخرجات الدقيقة', 'الفكرة الجوهرية': 'يحدد النطاق والغرض والأمثلة والقيود والخطوات' },
             { 'الإطار': 'RISEN',   'الأفضل لـ': 'التكرار', 'الفكرة الجوهرية': 'يُنقّح الطلبات بسرعة عبر جولات متعددة' },
-            { 'الإطار': 'TRACE',   'الأفضل لـ': 'الاستدلال', 'الفكرة الجوهرية': 'يُلزم النموذج بإظهار التفكير والاستدلال والتحليل والاستنتاج والتقييم' },
+            { 'الإطار': 'TRACE',   'الأفضل لـ': 'الاستدلال', 'الفكرة الجوهرية': 'اعرض الخطوات: التفكير، التعليل، التحليل، الاستنتاج، الشرح' },
+            { 'الإطار': 'RTF', 'الأفضل لـ': 'المهام الروتينية', 'الفكرة الجوهرية': 'حدّد الدور والمهمة وتنسيق المخرجات' },
+            { 'الإطار': 'APE', 'الأفضل لـ': 'مهام استدلال قصيرة', 'الفكرة الجوهرية': 'حلّل المشكلة ثم خطّط للحل ثم نفّذه' },
           ],
         },
         reasoningStrategies: {
           title: 'أطر البنية مقابل استراتيجيات الاستدلال',
           content: [
             '**الأطر الواردة أعلاه تحكم طريقة تنظيم مطالبتك، أما استراتيجيات الاستدلال فتحكم الطريقة التي تطلب بها من النموذج معالجة المهمة.** وهما طبقتان مختلفتان، ولذلك فإن سؤال «CO-STAR أم Chain-of-Thought؟» سؤال خاطئ: يمكنك، بل ينبغي عادةً، استخدام الاثنين معًا.',
+            'تنبيه بخصوص نماذج الاستدلال: ينصح [دليل الاستدلال من OpenAI](https://developers.openai.com/api/docs/guides/reasoning-best-practices) بتجنّب تعليمات مثل «think step by step» (فكّر خطوة بخطوة)، لأن هذه النماذج تستدل داخليًا أصلًا. اذكر الهدف والقيود بدلًا من ذلك، ولا تضف صيغ Chain-of-Thought إلا إذا أظهرت اختباراتك أنها تفيد.',
             'أكثر ثلاث استراتيجيات استدلال ستصادفها:',
           ],
           columns: ['الاستراتيجية', 'الأفضل لـ', 'الفكرة الأساسية'],
@@ -896,15 +921,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'علامات واضحة على أن إطارًا مختلفًا أنسب:',
           ],
           items: [
-            'تحتاج إلى JSON صارم مع حقول ثابتة في GPT-5.6 وGemini 3.1 Pro، مما يشير إلى إطار غني بالمواصفات كـ SPECS.',
+            'تحتاج إلى JSON صارم مع حقول ثابتة في GPT-6.3 Astra وGemini 3.1 Pro، مما يشير إلى إطار غني بالمواصفات كـ SPECS.',
             'تستكشف أفكار تموضع المنتج وتهمك الخيارات المتباينة أكثر من البنية الصارمة، مما يشير إلى CRAFT.',
-            'تُصحّح فشل استدلال معقد في Claude Opus 5 وتحتاج إلى تفكير خطوة بخطوة صريح، مما يشير إلى TRACE أو إطار بأسلوب chain-of-thought.',
+            'تُصحّح فشل استدلال معقد في Claude Opus 5.5 وتحتاج إلى تفكير خطوة بخطوة صريح، مما يشير إلى TRACE أو إطار بأسلوب chain-of-thought.',
           ],
         },
         howPQHandlesFrameworks: {
           title: 'كيف تتولى PromptQuorum الأطر عنك',
           content: [
-            '**PromptQuorum هي أداة إرسال ذكاء اصطناعي متعددة النماذج تتضمن أطر الطلبات الرئيسية ومحددًا تلقائيًا للأطر ومحررًا للأطر المخصصة حتى لا تحتاج إلى إدارة القوالب يدويًا.** يمكن لـ PromptQuorum إرسال طلب، مبني بإطارك المختار، إلى GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro والنماذج المحلية عبر Ollama أو LM Studio بالتوازي.',
+            '**PromptQuorum هي أداة إرسال ذكاء اصطناعي متعددة النماذج تتضمن أطر الطلبات الرئيسية ومحددًا تلقائيًا للأطر ومحررًا للأطر المخصصة حتى لا تحتاج إلى إدارة القوالب يدويًا.** يمكن لـ PromptQuorum إرسال طلب، مبني بإطارك المختار، إلى GPT-6.3 Astra وClaude Opus 5.5 وGemini 3.1 Pro والنماذج المحلية عبر Ollama أو LM Studio بالتوازي.',
             'داخل PromptQuorum، يمكنك:',
           ],
           items: [
@@ -945,7 +970,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '"انظر إلى هذه البيانات وأخبرني برأيك."',
             '**[طلب جيد]**',
             '"أنت محلل بيانات. النطاق: حلّل بيانات المبيعات المرفقة للربع الأول 2026 في السوق الأوروبية. الغرض: حدد أبرز ثلاثة اتجاهات يجب أن يعرفها نائب رئيس المبيعات قبل التخطيط للربع الثاني. الأمثلة: نظّم الرؤى كنتائج مرقّمة بجملة واحدة لكل نتيجة. القيود: لا تخترع بيانات؛ إذا كانت مقياسة مفقودة قل \'غير موجود في مجموعة البيانات\'. الخطوات: 1) صف الاتجاه العام، 2) أبرز القيم الشاذة على مستوى الدولة، 3) اقترح إجراءً ملموسًا لكل نتيجة."',
-            'في PromptQuorum، يمكنك تخزين هذه البنية كإطار قابل لإعادة الاستخدام وتطبيقها على GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro بالتوازي، ثم مقارنة كيفية تعامل كل نموذج مع نفس المواصفة.',
+            'في PromptQuorum، يمكنك تخزين هذه البنية كإطار قابل لإعادة الاستخدام وتطبيقها على GPT-6.3 Astra وClaude Opus 5.5 وGemini 3.1 Pro بالتوازي، ثم مقارنة كيفية تعامل كل نموذج مع نفس المواصفة.',
           ],
         },
         conclusion: {
@@ -968,7 +993,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**طابق نوع مهمتك مع إطار: استدلال (CoT) أو مواصفات (SPECS) أو قائم على دور (Persona) أو مخرجات منظمة (وضع JSON) أو متعدد الخطوات (Chaining).** أطر مختلفة تحل مشاكل مختلفة. CoT للمنطق، SPECS للمتطلبات المنظمة، Persona للنبرة/الأسلوب، وضع JSON لاستخراج البيانات، Chaining لمسارات العمل متعددة الخطوات.',
             '**اختبر مهمتك مع 2-3 أطر على نفس الطلبات وقارن المخرجات.** لـ"لخّص هذا المستند"، جرّب CoT (الاستدلال أولًا ثم التلخيص) مقابل التلخيص المباشر مقابل prompt chaining (استخلص النقاط الرئيسية → اجمعها). انظر أيٌّها يُنتج أفضل مخرجات لحالة استخدامك.',
             '**للمهام المعقدة، ادمج الأطر: استخدم Persona للنبرة وSPECS للقيود وCoT للاستدلال على الحالات الحدية.** لا يجب الالتزام بإطار واحد. ادمجها لتتناسب مع تعقيد مهمتك.',
-            '**وثّق سبب اختيارك إطارًا لكل طلب في مكتبتك.** مثال: "لتحليل الأخطاء، نستخدم CoT لأن النموذج يحتاج إلى تتبع التنفيذ قبل تحديد الخطأ. لتوليد الكود، نستخدم SPECS لأننا نحتاج مخرجات حتمية تحترم القيود."',
+            '**وثّق سبب اختيارك إطارًا لكل طلب في مكتبتك.** مثال: "لتحليل الأخطاء، نستخدم CoT لأن النموذج يحتاج إلى تتبع التنفيذ قبل تحديد الخطأ. لتوليد الكود، نستخدم SPECS لأننا نحتاج مخرجات متسقة تحترم القيود."',
             '**راجع اختيار الإطار عندما تتغير متطلبات المهمة.** إذا انتقلت مهمة التلخيص من "استخلاص الحقائق" إلى "تجميع ثلاثة منظورات"، قد تنتقل من التلخيص المباشر (أسرع) إلى Chaining (أكثر دقة). اختيار الإطار تكراري، لا دائم.',
           ],
         },
@@ -978,6 +1003,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[إطار CO-STAR للطلبات](/ar/prompt-engineering/co-star-framework)',
             '[إطار RISEN](/ar/prompt-engineering/risen-framework)',
             '[إطار RTF: الدور والمهمة والتنسيق](/ar/prompt-engineering/rtf-framework)',
+            '[إطار APE: ‏Analyze, Plan, Execute](/ar/prompt-engineering/ape-framework)',
             '[إطار SPECS](/ar/prompt-engineering/specs-framework)',
             '[ابنِ إطار الطلبات الخاص بك](/ar/prompt-engineering/build-your-own-prompt-framework)',
             '[إطار CRAFT](/ar/prompt-engineering/craft-framework)',
@@ -991,13 +1017,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'الأسئلة الشائعة',
           faqs: [
             { q: 'ما أفضل إطار طلب لجميع المهام؟', a: 'لا يوجد إطار أفضل شامل. Chain-of-Thought يعمل للاستدلال، ReAct لاستخدام الأدوات، Tree-of-Thought للمهام المعقدة متعددة الخطوات. جرّب الأطر على مهمتك المحددة للعثور على الأنسب.' },
-            { q: 'هل تعمل أطر الطلبات مع نماذج LLM المحلية مثل Ollama؟', a: 'نعم. الأطر تعمل مع GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro والنماذج المحلية عبر Ollama أو LM Studio. بعض الأطر المعقدة (مثل Tree-of-Thought) قد تتطلب نماذج محلية أكبر (13B+).' },
+            { q: 'هل تعمل أطر الطلبات مع نماذج LLM المحلية مثل Ollama؟', a: 'نعم. الأطر تعمل مع GPT-6.3 Astra وClaude Opus 5.5 وGemini 3.1 Pro والنماذج المحلية عبر Ollama أو LM Studio. بعض الأطر المعقدة (مثل Tree-of-Thought) قد يكون أداؤها ضعيفًا على النماذج المحلية الصغيرة.' },
             { q: 'هل يمكنني تغيير الإطار لنفس المهمة؟', a: 'نعم. اختيار الإطار تكراري. إذا أنتج Chain-of-Thought نتائج بطيئة، انتقل إلى أسلوب أبسط. إذا افتقرت المخرجات إلى التفصيل، ارقَّ إلى Tree-of-Thought. جرّب وكرّر بناءً على النتائج.' },
             { q: 'كيف أعرف أي إطار الأفضل لمهمتي؟', a: 'ابدأ بتحديد نوع مهمتك: هل تُحسّن لعمق الاستدلال أم الإبداع أم السرعة أم المخرجات المنظمة الدقيقة؟ ثم طابقها مع إطار (CoT للاستدلال، CRAFT للإبداع، SPECS للدقة). جرّب 2-3 أطر وقارن المخرجات.' },
             { q: 'هل يمكنني الجمع بين أطر متعددة في طلب واحد؟', a: 'نعم. دمج الأطر شائع. استخدم CO-STAR لتأسيس السياق والجمهور، ثم أضف Chain-of-Thought للاستدلال، ثم SPECS لقيود المخرجات. المفتاح هو الوضوح — تأكد من أن النموذج يفهم كل مكوّن.' },
             { q: 'هل يؤثر اختيار الإطار على استهلاك الرموز؟', a: 'نعم. الأطر المعقدة كـ Tree-of-Thought تُولّد خطوات استدلال أكثر وتكلف رموزًا أكثر. البنى البسيطة كالطلبات المباشرة تكلف أقل لكنها قد تُنتج نتائج أدنى جودة. اختيار الإطار ينطوي على مقايضة بين الجودة والتكلفة.' },
             { q: 'هل يجب البقاء مع إطار واحد أم التناوب بينها؟', a: 'ادمج كلا النهجين. ابنِ مجموعة صغيرة من الأطر المجربة (3-5) لأنواع مختلفة من المهام واستخدمها باتساق. لكن راجع اختياراتك عندما تتغير متطلبات المهمة أو قدرات النموذج.' },
             { q: 'كيف ترتبط أطر الطلبات بالمحدد التلقائي في PromptQuorum؟', a: 'محدد PromptQuorum يُحلّل مهمتك ويوصي بإطار بناءً على وصفك. يمكنك تجاوزه وتجربة بدائل أو بناء إطار مخصص مُكيَّف بالضبط لاحتياجاتك.' },
+            { q: 'ما هو إطار الطلبات؟', a: 'إطار الطلبات مجموعة حقول قابلة لإعادة الاستخدام، مثل الدور والسياق والمهمة والقيود وتنسيق المخرجات، تملؤها قبل إرسال الطلب. إنه قائمة تحقق للكتابة وليس ميزة في النموذج، لذا يمكن استخدامه مع أي نموذج محادثة.' },
+            { q: 'ما الفرق بين إطار الطلبات وقالب الطلب؟', a: 'الإطار يحدد الحقول التي ينبغي أن يغطيها الطلب، مثل Context وObjective وAudience في CO-STAR. أما القالب فهو طلب جاهز لمهمة متكررة يحتوي على خانات تُستبدل. وكثيرًا ما تبني القالب بملء أحد الأطر.' },
           ],
         },
       },
@@ -1009,6 +1037,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Qual framework de prompt você deve usar?',
       intro: 'O framework de prompt correto depende da sua tarefa, do seu nível de experiência e se você está otimizando para criatividade, precisão ou raciocínio confiável. O PromptQuorum facilita essa escolha ao incluir múltiplos frameworks, um seletor automático e um construtor de frameworks personalizados diretamente no aplicativo.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       seoTitle: 'Escolha o Framework de Prompt Certo para sua Tarefa 2026',
       metaDescription: 'Compare frameworks de prompt: Chain-of-Thought, ReAct, Tree-of-Thought. Aprenda prós/contras para cada caso de uso e escolha o melhor para sua aplicação LLM.',
       readTime: '9 min de leitura',
@@ -1020,10 +1049,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
         url: 'https://www.promptquorum.com/pt/prompt-engineering/which-prompt-framework-should-you-use',
         inLanguage: 'pt-BR',
         headline: 'Qual framework de prompt você deve usar?',
-        description: 'Como escolher o framework de prompt certo para GPT-5.6, Claude Opus 5, Gemini 3.1 Pro e modelos locais — e como o PromptQuorum automatiza a seleção de frameworks.',
+        description: 'Como escolher o framework de prompt certo para GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro e modelos locais — e como o PromptQuorum automatiza a seleção de frameworks.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
-        keywords: ['frameworks de prompt', 'prompt engineering', 'GPT-5.6', 'Claude Opus 5', 'Gemini 3.1 Pro', 'PromptQuorum'],
+        dateModified: '2026-12-13',
+        keywords: ['frameworks de prompt', 'prompt engineering', 'GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 3.1 Pro', 'PromptQuorum'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate',
@@ -1034,8 +1063,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         mentions: [
           { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-          { '@type': 'SoftwareApplication', name: 'GPT-5.6', url: 'https://openai.com' },
-          { '@type': 'SoftwareApplication', name: 'Claude Opus 5', url: 'https://www.anthropic.com' },
+          { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra', url: 'https://openai.com' },
+          { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5', url: 'https://www.anthropic.com' },
           { '@type': 'SoftwareApplication', name: 'Gemini 3.1 Pro', url: 'https://deepmind.google' },
           { '@type': 'SoftwareApplication', name: 'Ollama', url: 'https://ollama.com' },
           { '@type': 'SoftwareApplication', name: 'LM Studio', url: 'https://lmstudio.ai' },
@@ -1047,7 +1076,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         name: 'Escolher o Framework de Prompt Certo',
         step: [
           { '@type': 'HowToStep', name: 'Identifique seu tipo de tarefa', text: 'Determine se você precisa de raciocínio estruturado (Chain-of-Thought), uso de ferramentas (ReAct), pensamento de múltiplas etapas (Tree-of-Thought) ou output criativo. O tipo de tarefa orienta a escolha do framework.' },
-          { '@type': 'HowToStep', name: 'Verifique a compatibilidade com o modelo', text: 'Alguns frameworks funcionam melhor com modelos específicos. GPT-5.6 e Claude Opus 5 lidam com frameworks complexos. Modelos locais via Ollama podem preferir estruturas mais simples.' },
+          { '@type': 'HowToStep', name: 'Verifique a compatibilidade com o modelo', text: 'Alguns frameworks funcionam melhor com modelos específicos. GPT-6.3 Astra e Claude Opus 5.5 lidam com frameworks complexos. Modelos locais via Ollama podem preferir estruturas mais simples.' },
           { '@type': 'HowToStep', name: 'Teste o framework com seus dados', text: 'Execute sua tarefa com 2–3 frameworks candidatos. Meça qualidade de output, latência e custo. Escolha o framework com melhores resultados para seu caso de uso.' },
           { '@type': 'HowToStep', name: 'Documente sua escolha', text: 'Registre qual framework você escolheu e por quê na sua biblioteca de prompts. Isso torna os resultados reproduzíveis entre equipes e modelos.' }
         ]
@@ -1065,7 +1094,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             '@type': 'Question',
             name: 'Os frameworks de prompt funcionam com LLMs locais como Ollama?',
-            acceptedAnswer: { '@type': 'Answer', text: 'Sim. Frameworks funcionam com GPT-5.6, Claude Opus 5, Gemini 3.1 Pro e modelos locais via Ollama ou LM Studio. Alguns frameworks complexos (ex.: Tree-of-Thought) podem exigir modelos locais maiores (13B+).' }
+            acceptedAnswer: { '@type': 'Answer', text: 'Sim. Frameworks funcionam com GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro e modelos locais via Ollama ou LM Studio. Alguns frameworks complexos (ex.: Tree-of-Thought) podem funcionar mal em modelos locais pequenos.' }
           },
           {
             '@type': 'Question',
@@ -1082,7 +1111,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { type: 'in-plain-terms', text: 'As letras são um apoio de memória, não um feitiço. Todo framework faz o mesmo punhado de perguntas em ordem diferente — por isso discutir qual acrônimo é melhor importa muito menos do que de fato respondê-las.' },
           ],
           content: [
-            '**Frameworks de prompt fornecem uma estrutura repetível para prompts para que GPT-5.6, Claude Opus 5, Gemini 3.1 Pro e outros modelos saibam exatamente qual papel adotar, qual contexto usar e como formatar os outputs.** Um framework não é uma funcionalidade do modelo; é um modelo que controla como você fala com o modelo. Ao usar um framework consistente, você reduz o risco de alucinações porque o modelo recebe objetivos, restrições e formatos de output mais claros.',
+            '**Frameworks de prompt fornecem uma estrutura repetível para prompts para que GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro e outros modelos saibam exatamente qual papel adotar, qual contexto usar e como formatar os outputs.** Um framework não é uma funcionalidade do modelo; é um modelo que controla como você fala com o modelo. Ao usar um framework consistente, você pode reduzir o risco de alucinações porque o modelo recebe objetivos, restrições e formatos de output mais claros.',
             'A maioria dos frameworks decompõe um prompt em blocos de construção como objetivo, função, contexto, restrições e formato. Essa estrutura transforma uma solicitação vaga como "me ajude com isso" em uma tarefa bem especificada com qualidade mensurável.',
           ],
         },
@@ -1106,16 +1135,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
           columns: ['Framework', 'Melhor para', 'Ideia central'],
           rows: [
             { 'Framework': 'CO-STAR', 'Melhor para': 'Tarefas complexas', 'Ideia central': 'Divide tarefas em Contexto, Objetivo, Estilo, Tom, Público, Resposta' },
-            { 'Framework': 'CRAFT',   'Melhor para': 'Trabalho criativo', 'Ideia central': 'Foca em função, formato, público e testes de variações' },
+            { 'Framework': 'CRAFT',   'Melhor para': 'Trabalho criativo', 'Ideia central': 'Defina contexto, papel, público, formato e tom' },
             { 'Framework': 'SPECS',   'Melhor para': 'Outputs precisos', 'Ideia central': 'Especifica Escopo, Propósito, Exemplos, Restrições, Passos' },
             { 'Framework': 'RISEN',   'Melhor para': 'Iteração', 'Ideia central': 'Refina prompts rapidamente em múltiplos turnos' },
-            { 'Framework': 'TRACE',   'Melhor para': 'Raciocínio', 'Ideia central': 'Obriga o modelo a mostrar Pensamento, Raciocínio, Análise, Conclusão, Avaliação' },
+            { 'Framework': 'TRACE',   'Melhor para': 'Raciocínio', 'Ideia central': 'Mostre os passos: pensar, raciocinar, analisar, concluir, explicar' },
+            { 'Framework': 'RTF', 'Melhor para': 'Tarefas rotineiras', 'Ideia central': 'Indique o papel, a tarefa e o formato de saída' },
+            { 'Framework': 'APE', 'Melhor para': 'Raciocínios curtos', 'Ideia central': 'Analise o problema, planeje a abordagem e execute' },
           ],
         },
         reasoningStrategies: {
           title: 'Frameworks de Estrutura vs Estratégias de Raciocínio',
           content: [
             '**Os frameworks acima governam como você organiza o prompt; as estratégias de raciocínio governam como você pede ao modelo que percorra a tarefa.** Eles ficam em camadas diferentes, e é por isso que "CO-STAR ou Chain-of-Thought?" é a pergunta errada: você pode, e normalmente deve, usar os dois ao mesmo tempo.',
+            'Uma ressalva sobre modelos de raciocínio: o [guia de raciocínio da OpenAI](https://developers.openai.com/api/docs/guides/reasoning-best-practices) desaconselha instruções como "think step by step" (pense passo a passo), porque esses modelos já raciocinam internamente. Informe o objetivo e as restrições e só acrescente fórmulas de Chain-of-Thought se os seus próprios testes mostrarem ganho.',
             'As três estratégias de raciocínio que você mais vai encontrar:',
           ],
           columns: ['Estratégia', 'Melhor para', 'Ideia central'],
@@ -1148,9 +1180,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Sinais claros de que um framework diferente é mais adequado:',
           ],
           items: [
-            'Você precisa de JSON estrito com campos fixos no GPT-5.6 e Gemini 3.1 Pro, o que aponta para um framework com muitas especificações como SPECS.',
+            'Você precisa de JSON estrito com campos fixos no GPT-6.3 Astra e Gemini 3.1 Pro, o que aponta para um framework com muitas especificações como SPECS.',
             'Você está explorando ideias de posicionamento de produto e se importa mais com opções divergentes do que com estrutura estrita, o que aponta para CRAFT.',
-            'Você está depurando uma falha de raciocínio complexo no Claude Opus 5 e precisa de pensamento passo a passo explícito, o que aponta para TRACE ou um framework estilo chain-of-thought.',
+            'Você está depurando uma falha de raciocínio complexo no Claude Opus 5.5 e precisa de pensamento passo a passo explícito, o que aponta para TRACE ou um framework estilo chain-of-thought.',
           ],
         },
         howPQHandlesFrameworks: {
@@ -1197,7 +1229,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '"Olhe para esses dados e me diga o que você acha."',
             '**[Prompt Bom]**',
             '"Você é um analista de dados. Escopo: Analise os dados de vendas do T1 2026 no mercado UE. Propósito: Identifique as três tendências mais importantes que um VP de Vendas deveria saber antes de planejar o T2. Exemplos: Estruture os insights como descobertas numeradas com uma frase por descoberta. Restrições: Não invente dados; se uma métrica estiver faltando, diga \'não está no conjunto de dados\'. Passos: 1) Descreva a tendência geral, 2) Destaque outliers por país, 3) Sugira uma ação concreta por descoberta."',
-            'No PromptQuorum, você pode armazenar essa estrutura como um framework reutilizável e aplicá-la ao GPT-5.6, Claude Opus 5 e Gemini 3.1 Pro em paralelo.',
+            'No PromptQuorum, você pode armazenar essa estrutura como um framework reutilizável e aplicá-la ao GPT-6.3 Astra, Claude Opus 5.5 e Gemini 3.1 Pro em paralelo.',
           ],
         },
         conclusion: {
@@ -1219,7 +1251,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Mapeie seu tipo de tarefa para um framework: raciocínio (CoT), especificação (SPECS), baseado em função (Persona), output estruturado (modo JSON) ou múltiplas etapas (Chaining).** Diferentes frameworks resolvem diferentes problemas.',
             '**Teste sua tarefa com 2–3 frameworks nos mesmos prompts e compare os outputs.** Para "resuma este documento", experimente CoT vs. resumo direto vs. encadeamento de prompts. Veja qual produz o melhor output para seu caso de uso.',
             '**Para tarefas complexas, combine frameworks: use Persona para tom, SPECS para restrições e CoT para raciocinar sobre casos extremos.** Você não precisa se limitar a um único framework.',
-            '**Documente por que você escolheu um framework para cada prompt na sua biblioteca.** Exemplo: "Para análise de erros, usamos CoT porque o modelo precisa rastrear a execução antes de identificar o erro."',
+            '**Documente por que você escolheu um framework para cada prompt na sua biblioteca.** Exemplo: "Para análise de erros, usamos CoT porque o modelo precisa rastrear a execução antes de identificar o erro. Para geração de código, usamos SPECS porque precisamos de output consistente que respeite as restrições."',
             '**Revise a escolha do framework quando os requisitos da tarefa mudarem.** A escolha do framework é iterativa, não permanente.',
           ],
         },
@@ -1229,6 +1261,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Framework de prompt CO-STAR](/pt/prompt-engineering/co-star-framework)',
             '[Framework RISEN](/pt/prompt-engineering/risen-framework)',
             '[Framework RTF: Role, Task, Format](/pt/prompt-engineering/rtf-framework)',
+            '[Framework APE: Analyze, Plan, Execute](/pt/prompt-engineering/ape-framework)',
             '[Framework SPECS](/pt/prompt-engineering/specs-framework)',
             '[Crie seu próprio framework de prompt](/pt/prompt-engineering/build-your-own-prompt-framework)',
             '[Framework CRAFT](/pt/prompt-engineering/craft-framework)',
@@ -1242,13 +1275,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Perguntas frequentes',
           faqs: [
             { q: 'Qual é o melhor framework de prompt para todas as tarefas?', a: 'Não há um melhor framework universal. Chain-of-Thought funciona para raciocínio, ReAct para uso de ferramentas, Tree-of-Thought para tarefas complexas de múltiplas etapas. Teste frameworks na sua tarefa específica para encontrar o melhor ajuste.' },
-            { q: 'Os frameworks de prompt funcionam com LLMs locais como Ollama?', a: 'Sim. Frameworks funcionam com GPT-5.6, Claude Opus 5, Gemini 3.1 Pro e modelos locais via Ollama ou LM Studio. Alguns frameworks complexos (ex.: Tree-of-Thought) podem exigir modelos locais maiores (13B+).' },
+            { q: 'Os frameworks de prompt funcionam com LLMs locais como Ollama?', a: 'Sim. Frameworks funcionam com GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro e modelos locais via Ollama ou LM Studio. Alguns frameworks complexos (ex.: Tree-of-Thought) podem funcionar mal em modelos locais pequenos.' },
             { q: 'Posso trocar de framework para a mesma tarefa?', a: 'Sim. A escolha do framework é iterativa. Teste e itere com base nos resultados.' },
             { q: 'Como sei qual framework é melhor para minha tarefa?', a: 'Comece identificando seu tipo de tarefa: você está otimizando para profundidade de raciocínio, criatividade, velocidade ou output estruturado preciso? Então combine com um framework (CoT para raciocínio, CRAFT para criatividade, SPECS para precisão). Teste 2–3 frameworks e compare outputs.' },
             { q: 'Posso combinar múltiplos frameworks em um único prompt?', a: 'Sim. Combinar frameworks é comum. Use CO-STAR para estabelecer contexto e público, então adicione Chain-of-Thought para raciocínio, então SPECS para restrições de output.' },
             { q: 'A escolha do framework afeta o consumo de tokens?', a: 'Sim. Frameworks complexos como Tree-of-Thought geram mais etapas de raciocínio e custam mais tokens. Estruturas simples custam menos, mas podem produzir resultados de menor qualidade.' },
             { q: 'Devo ficar com um framework ou alternar entre eles?', a: 'Combine ambas as abordagens. Construa um pequeno conjunto de frameworks testados (3–5) para diferentes tipos de tarefas e use-os consistentemente. Mas revise suas escolhas quando os requisitos da tarefa ou as capacidades do modelo mudarem.' },
             { q: 'Como os frameworks de prompt se relacionam com o seletor automático do PromptQuorum?', a: 'O seletor do PromptQuorum analisa sua tarefa e recomenda um framework com base na sua descrição. Você pode substituí-lo, experimentar alternativas ou criar um framework personalizado adaptado exatamente às suas necessidades.' },
+            { q: 'O que é um framework de prompt?', a: 'Um framework de prompt é um conjunto reutilizável de campos, como papel, contexto, tarefa, restrições e formato de saída, que você preenche antes de enviar o prompt. É uma lista de verificação para escrever, não um recurso do modelo, e por isso funciona com qualquer modelo de chat.' },
+            { q: 'Qual é a diferença entre framework de prompt e template de prompt?', a: 'Um framework nomeia os campos que o prompt deve cobrir, por exemplo Context, Objective e Audience no CO-STAR. Um template é um prompt pronto para uma tarefa recorrente, com espaços a substituir. Muitas vezes você cria um template preenchendo um framework.' },
           ],
         },
       },
@@ -1260,9 +1295,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'Quel framework de prompt choisir ? (2026)',
       intro: 'Le bon framework de prompt dépend de votre tâche, de votre niveau d\'expérience et de ce que vous optimisez : créativité, précision ou raisonnement fiable. PromptQuorum simplifie ce choix avec plusieurs frameworks intégrés, un sélecteur automatique et un éditeur de frameworks personnalisés.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       readTime: '9 min de lecture',
       seoTitle: 'Quel Framework de Prompt 2026 ? Comparatif complet',
-      metaDescription: 'Choisir le bon framework de prompts pour GPT-5.6, Claude Opus 5 et Gemini 3.1 Pro. Comparez Chain-of-Thought, ReAct, Tree-of-Thought. Guide pratique avec cas d\'usage et conseils décisionnels pour tous les niveaux.',
+      metaDescription: 'Choisir le bon framework de prompts pour GPT-6.3 Astra, Claude Opus 5.5 et Gemini 3.1 Pro. Comparez Chain-of-Thought, ReAct, Tree-of-Thought. Guide pratique avec cas d\'usage et conseils décisionnels pour tous les niveaux.',
       educationalLevel: 'Intermediate',
       leadAnswerBlock: 'Il n\'existe pas de meilleur framework de prompt unique. Choisis un framework de structure — CO-STAR, CRAFT, SPECS, RISEN ou TRACE — pour la façon dont tu organises ton prompt, et une stratégie de raisonnement — Chain-of-Thought, ReAct ou Tree-of-Thought — pour la façon dont le modèle traite la tâche. La plupart des tâches ont besoin d\'un de chaque, pas d\'un des deux.',
       schema: {
@@ -1270,10 +1306,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@type': 'TechArticle',
         'url': 'https://www.promptquorum.com/fr/prompt-engineering/which-prompt-framework-should-you-use',
         headline: 'Quel framework de prompt choisir ? (2026)',
-        description: 'Comparaison des frameworks de prompt majeurs : CO-STAR, CRAFT, SPECS, RISEN, TRACE. Choisissez le bon framework pour GPT-5.6, Claude Opus 5, Gemini 3.1 Pro et modèles locaux.',
+        description: 'Comparaison des frameworks de prompt majeurs : CO-STAR, CRAFT, SPECS, RISEN, TRACE. Choisissez le bon framework pour GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro et modèles locaux.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
-        keywords: ['frameworks de prompt', 'prompt engineering', 'GPT-5.6', 'Claude Opus 5', 'Gemini 3.1 Pro', 'PromptQuorum'],
+        dateModified: '2026-12-13',
+        keywords: ['frameworks de prompt', 'prompt engineering', 'GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 3.1 Pro', 'PromptQuorum'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate',
@@ -1284,7 +1320,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'name': 'Choisir le bon framework de prompt',
         'step': [
           { '@type': 'HowToStep', 'name': 'Identifiez votre type de tâche', 'text': 'Déterminez si vous avez besoin de raisonnement structuré (Chain-of-Thought), d\'utilisation d\'outils (ReAct), de pensée multi-étapes (Tree-of-Thought) ou de créativité. Le type de tâche détermine le choix du framework.' },
-          { '@type': 'HowToStep', 'name': 'Vérifiez la compatibilité du modèle', 'text': 'Certains frameworks fonctionnent mieux avec des modèles spécifiques. GPT-5.6 et Claude Opus 5 gèrent les frameworks complexes. Les modèles locaux via Ollama préfèrent les structures plus simples.' },
+          { '@type': 'HowToStep', 'name': 'Vérifiez la compatibilité du modèle', 'text': 'Certains frameworks fonctionnent mieux avec des modèles spécifiques. GPT-6.3 Astra et Claude Opus 5.5 gèrent les frameworks complexes. Les modèles locaux via Ollama préfèrent les structures plus simples.' },
           { '@type': 'HowToStep', 'name': 'Testez le framework avec vos données', 'text': 'Testez votre tâche avec 2–3 frameworks candidats. Mesurez la qualité, la latence et le coût. Choisissez le framework avec les meilleurs résultats.' },
           { '@type': 'HowToStep', 'name': 'Documentez votre choix', 'text': 'Enregistrez quel framework vous avez choisi et pourquoi, dans votre bibliothèque de prompts. Cela rend les résultats reproductibles sur les équipes et les modèles.' }
         ]
@@ -1306,7 +1342,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Les frameworks de prompt fonctionnent-ils avec les LLMs locaux comme Ollama ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Oui. Les frameworks fonctionnent avec GPT-5.6, Claude Opus 5, Gemini 3.1 Pro et les modèles locaux via Ollama ou LM Studio. Certains frameworks complexes (par exemple, Tree-of-Thought) peuvent nécessiter des modèles locaux plus grands (13B+).',
+              'text': 'Oui. Les frameworks fonctionnent avec GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro et les modèles locaux via Ollama ou LM Studio. Certains frameworks complexes (par exemple, Tree-of-Thought) peuvent mal fonctionner sur de petits modèles locaux.',
             },
           },
           {
@@ -1367,7 +1403,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { type: 'in-plain-terms', text: 'Les lettres sont un aide-mémoire, pas une formule magique. Tous les frameworks posent la même poignée de questions dans un ordre différent : débattre du meilleur acronyme compte donc bien moins que d\'y répondre vraiment.' },
           ],
           content: [
-            '**Les frameworks de prompt vous donnent une structure répétable pour que GPT-5.6, Claude Opus 5, Gemini 3.1 Pro et autres modèles sachent exactement quel rôle adopter, quel contexte utiliser et comment formater les sorties.** Un framework n\'est pas une fonctionnalité du modèle : c\'est un gabarit qui contrôle la façon dont vous communiquez avec lui. Un framework cohérent réduit le risque d\'hallucination car le modèle reçoit des objectifs, des contraintes et des formats de sortie plus clairs.',
+            '**Les frameworks de prompt vous donnent une structure répétable pour que GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro et autres modèles sachent exactement quel rôle adopter, quel contexte utiliser et comment formater les sorties.** Un framework n\'est pas une fonctionnalité du modèle : c\'est un gabarit qui contrôle la façon dont vous communiquez avec lui. Un framework cohérent peut réduire le risque d\'hallucination car le modèle reçoit des objectifs, des contraintes et des formats de sortie plus clairs.',
             'La plupart des frameworks décomposent un prompt en blocs : objectif, rôle, contexte, contraintes et format. Cette structure transforme une demande vague comme « aide-moi avec ça » en tâche précise à qualité mesurable.',
           ],
         },
@@ -1385,22 +1421,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         frameworksAtAGlance: {
           title: 'Les principaux frameworks de prompt en un coup d\'œil',
           content: [
-            '**Les frameworks se distinguent par leur approche : certains optimisent le raisonnement structuré, d\'autres la créativité, d\'autres encore la précision des spécifications.** Pour un travail multi-modèles (GPT-5.6, Claude Opus 5, Gemini 3.1 Pro, modèles locaux via Ollama), vous alternerez généralement entre quelques frameworks éprouvés.',
+            '**Les frameworks se distinguent par leur approche : certains optimisent le raisonnement structuré, d\'autres la créativité, d\'autres encore la précision des spécifications.** Pour un travail multi-modèles (GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro, modèles locaux via Ollama), vous alternerez généralement entre quelques frameworks éprouvés.',
             'Les frameworks les plus courants et leurs usages optimaux :',
           ],
           columns: ['Framework', 'Idéal pour', 'Concept clé'],
           rows: [
             { 'Framework': 'CO-STAR', 'Idéal pour': 'Tâches complexes', 'Concept clé': 'Décomposer en Contexte, Objectif, Style, Ton, Audience, Réponse' },
-            { 'Framework': 'CRAFT',   'Idéal pour': 'Travail créatif',  'Concept clé': 'Accent sur le rôle, le format, l\'audience et les variations' },
+            { 'Framework': 'CRAFT',   'Idéal pour': 'Travail créatif',  'Concept clé': 'Préciser contexte, rôle, audience, format et ton' },
             { 'Framework': 'SPECS',   'Idéal pour': 'Sorties précises', 'Concept clé': 'Définir Périmètre, Objectif, Exemples, Contraintes, Étapes' },
             { 'Framework': 'RISEN',   'Idéal pour': 'Itération',        'Concept clé': 'Affiner rapidement les prompts sur plusieurs tours' },
-            { 'Framework': 'TRACE',   'Idéal pour': 'Raisonnement',     'Concept clé': 'Forcer le modèle à montrer Pensée, Raisonnement, Analyse, Conclusion, Évaluation' },
+            { 'Framework': 'TRACE',   'Idéal pour': 'Raisonnement',     'Concept clé': 'Montrer les étapes : penser, raisonner, analyser, conclure, expliquer' },
+            { 'Framework': 'RTF', 'Idéal pour': 'Tâches courantes', 'Concept clé': 'Indiquer le rôle, la tâche et le format de sortie' },
+            { 'Framework': 'APE', 'Idéal pour': 'Raisonnements courts', 'Concept clé': 'Analyser le problème, planifier, puis exécuter' },
           ],
         },
         reasoningStrategies: {
           title: 'Frameworks de structure vs stratégies de raisonnement',
           content: [
             '**Les frameworks ci-dessus régissent la façon dont tu organises ton prompt ; les stratégies de raisonnement régissent la façon dont tu demandes au modèle de le traiter.** Ils se situent à des couches différentes, et c\'est pourquoi « CO-STAR ou Chain-of-Thought ? » est la mauvaise question : tu peux, et tu devrais généralement, utiliser les deux à la fois.',
+            'Une réserve pour les modèles de raisonnement : le [guide de raisonnement d\'OpenAI](https://developers.openai.com/api/docs/guides/reasoning-best-practices) déconseille les consignes du type « think step by step » (réfléchis étape par étape), car ces modèles raisonnent déjà en interne. Indiquez plutôt l\'objectif et les contraintes, et n\'ajoutez une formulation Chain-of-Thought que si vos propres tests montrent un gain.',
             'Les trois stratégies de raisonnement que tu rencontreras le plus souvent :',
           ],
           columns: ['Stratégie', 'Idéal pour', 'Idée centrale'],
@@ -1433,15 +1472,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'Signaux clairs qu\'un autre framework est plus adapté :',
           ],
           items: [
-            'Vous avez besoin de JSON strict avec des champs fixes sur GPT-5.6 et Gemini 3.1 Pro → framework lourd en spécifications comme SPECS.',
+            'Vous avez besoin de JSON strict avec des champs fixes sur GPT-6.3 Astra et Gemini 3.1 Pro → framework lourd en spécifications comme SPECS.',
             'Vous explorez des idées de positionnement produit et valorisez les options divergentes plutôt que la structure stricte → CRAFT.',
-            'Vous déboguez un raisonnement complexe dans Claude Opus 5 et avez besoin d\'un raisonnement pas-à-pas explicite → TRACE ou framework chain-of-thought.',
+            'Vous déboguez un raisonnement complexe dans Claude Opus 5.5 et avez besoin d\'un raisonnement pas-à-pas explicite → TRACE ou framework chain-of-thought.',
           ],
         },
         howPQHandlesFrameworks: {
           title: 'Comment PromptQuorum gère les frameworks',
           content: [
-            '**PromptQuorum est un outil de dispatch IA multi-modèles avec les principaux frameworks intégrés, un sélecteur automatique et un éditeur personnalisé — sans gestion manuelle des gabarits.** PromptQuorum peut envoyer un prompt structuré avec votre framework choisi simultanément à GPT-5.6, Claude Opus 5, Gemini 3.1 Pro et aux modèles locaux via Ollama ou LM Studio.',
+            '**PromptQuorum est un outil de dispatch IA multi-modèles avec les principaux frameworks intégrés, un sélecteur automatique et un éditeur personnalisé — sans gestion manuelle des gabarits.** PromptQuorum peut envoyer un prompt structuré avec votre framework choisi simultanément à GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro et aux modèles locaux via Ollama ou LM Studio.',
             'Dans PromptQuorum, vous pouvez :',
           ],
           items: [
@@ -1482,7 +1521,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '« Regarde ces données et dis-moi ce que tu en penses. »',
             '**[Bon prompt]**',
             '« Tu es analyste de données. Périmètre : analyse les données de ventes Q1 2026 sur le marché UE. Objectif : identifie les trois tendances les plus importantes qu\'un VP Ventes doit connaître avant de planifier le Q2. Exemples : structure les insights en constats numérotés, une phrase par constat. Contraintes : n\'invente pas de données ; si une métrique manque, écris "absent du jeu de données". Étapes : 1) décrire la tendance globale, 2) mettre en évidence les outliers par pays, 3) proposer une action concrète par constat. »',
-            'Dans PromptQuorum, vous pouvez stocker cette structure comme framework réutilisable et l\'appliquer en parallèle à GPT-5.6, Claude Opus 5 et Gemini 3.1 Pro.',
+            'Dans PromptQuorum, vous pouvez stocker cette structure comme framework réutilisable et l\'appliquer en parallèle à GPT-6.3 Astra, Claude Opus 5.5 et Gemini 3.1 Pro.',
           ],
         },
         conclusion: {
@@ -1504,7 +1543,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**Associez votre type de tâche à un framework : raisonnement (CoT), spécification (SPECS), basé sur un rôle (Persona), sortie structurée (mode JSON) ou multi-étapes (Chaining).** CoT pour la logique, SPECS pour les exigences structurées, Persona pour le ton/style, mode JSON pour l\'extraction de données, Chaining pour les workflows multi-étapes.',
             '**Testez votre tâche avec 2–3 frameworks sur les mêmes prompts et comparez les sorties.** Pour « résumer ce document » : essayez CoT (raisonner d\'abord, puis résumer) vs résumé direct vs prompt chaining (extraire les points clés → synthétiser). Voyez lequel produit le meilleur résultat.',
             '**Pour les tâches complexes, combinez les frameworks : Persona pour le ton, SPECS pour les contraintes, CoT pour les cas limites.** Vous n\'êtes pas obligé de vous cantonner à un seul framework. Combinez-les pour correspondre à la complexité de la tâche.',
-            '**Documentez pourquoi vous avez choisi un framework pour chaque prompt de votre bibliothèque.** Exemple : « Pour l\'analyse de bugs, on utilise CoT car le modèle doit retracer l\'exécution. Pour la génération de code, on utilise SPECS car on a besoin d\'une sortie déterministe. »',
+            '**Documentez pourquoi vous avez choisi un framework pour chaque prompt de votre bibliothèque.** Exemple : « Pour l\'analyse de bugs, on utilise CoT car le modèle doit retracer l\'exécution. Pour la génération de code, on utilise SPECS car on a besoin d\'une sortie cohérente. »',
             '**Réévaluez le choix du framework quand les exigences de la tâche changent.** Si votre tâche de synthèse passe de « extraire des faits » à « synthétiser trois perspectives », vous passerez peut-être du résumé direct (plus rapide) au Chaining (plus nuancé). Le choix du framework est itératif, pas permanent.',
           ],
         },
@@ -1514,6 +1553,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[Framework de prompt CO-STAR](/fr/prompt-engineering/co-star-framework)',
             '[Framework RISEN](/fr/prompt-engineering/risen-framework)',
             '[Framework RTF : Role, Task, Format](/fr/prompt-engineering/rtf-framework)',
+            '[Framework APE : Analyze, Plan, Execute](/fr/prompt-engineering/ape-framework)',
             '[Framework SPECS](/fr/prompt-engineering/specs-framework)',
             '[Créez votre propre framework de prompt](/fr/prompt-engineering/build-your-own-prompt-framework)',
             '[Framework CRAFT](/fr/prompt-engineering/craft-framework)',
@@ -1527,13 +1567,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Questions Fréquemment Posées',
           faqs: [
             { q: 'Quel est le meilleur framework de prompt pour toutes les tâches ?', a: 'Il n\'y a pas de meilleur framework universel. Chain-of-Thought fonctionne pour le raisonnement, ReAct pour l\'utilisation d\'outils, Tree-of-Thought pour les tâches complexes multi-étapes. Testez les frameworks sur votre tâche spécifique pour trouver la meilleure solution.' },
-            { q: 'Les frameworks de prompt fonctionnent-ils avec les LLMs locaux comme Ollama ?', a: 'Oui. Les frameworks fonctionnent avec GPT-5.6, Claude Opus 5, Gemini 3.1 Pro et les modèles locaux via Ollama ou LM Studio. Certains frameworks complexes (par exemple, Tree-of-Thought) peuvent nécessiter des modèles locaux plus grands (13B+).' },
+            { q: 'Les frameworks de prompt fonctionnent-ils avec les LLMs locaux comme Ollama ?', a: 'Oui. Les frameworks fonctionnent avec GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro et les modèles locaux via Ollama ou LM Studio. Certains frameworks complexes (par exemple, Tree-of-Thought) peuvent mal fonctionner sur de petits modèles locaux.' },
             { q: 'Puis-je changer de framework pour la même tâche ?', a: 'Oui. Le choix du framework est itératif. Si Chain-of-Thought produit des résultats lents, passez à une méthode plus simple. Si les résultats manquent de détails, passez à Tree-of-Thought. Testez et itérez en fonction des résultats.' },
             { q: 'Comment savoir quel framework est le meilleur pour ma tâche ?', a: 'Commencez par identifier le type de votre tâche : Optimisez-vous pour la profondeur du raisonnement, la créativité, la vitesse ou une sortie structurée précise ? Ensuite, associez-le à un framework (CoT pour le raisonnement, CRAFT pour la créativité, SPECS pour la précision). Testez 2–3 frameworks et comparez les résultats.' },
             { q: 'Puis-je combiner plusieurs frameworks dans un seul prompt ?', a: 'Oui. Superposer les frameworks est courant. Utilisez CO-STAR pour définir le contexte et l\'audience, puis ajoutez Chain-of-Thought pour le raisonnement, puis SPECS pour les contraintes de sortie. L\'essentiel est la clarté—assurez-vous que le modèle comprend chaque composant.' },
             { q: 'Le choix du framework affecte-t-il la consommation de tokens ?', a: 'Oui. Les frameworks complexes comme Tree-of-Thought génèrent plus d\'étapes de raisonnement et coûtent plus de tokens. Les structures simples comme les prompts directs coûtent moins cher mais peuvent produire une qualité inférieure. Le choix du framework implique un compromis entre la qualité et le coût.' },
             { q: 'Dois-je m\'en tenir à un framework ou en alterner entre plusieurs ?', a: 'Mélangez les deux approches. Constituez un petit ensemble de frameworks testés (3–5) pour différents types de tâches et utilisez-les régulièrement. Mais réexaminez vos choix lorsque les exigences de la tâche ou les capacités du modèle changent.' },
             { q: 'Comment les frameworks de prompt se rapportent-ils au sélecteur automatique de PromptQuorum ?', a: 'Le sélecteur de PromptQuorum analyse votre tâche et recommande un framework basé sur votre description. Vous pouvez le contourner, tester des alternatives ou créer un framework personnalisé adapté à vos besoins exacts.' },
+            { q: 'Qu\'est-ce qu\'un framework de prompt ?', a: 'Un framework de prompt est un ensemble réutilisable de champs, comme le rôle, le contexte, la tâche, les contraintes et le format de sortie, à remplir avant d\'envoyer le prompt. C\'est une liste de contrôle pour la rédaction, pas une fonction du modèle : il s\'utilise avec tout modèle conversationnel.' },
+            { q: 'Quelle différence entre un framework de prompt et un modèle de prompt ?', a: 'Un framework nomme les champs qu\'un prompt doit couvrir, par exemple Context, Objective et Audience dans CO-STAR. Un modèle est un prompt déjà rédigé pour une tâche récurrente, avec des emplacements à remplacer. On crée souvent un modèle en remplissant un framework.' },
           ],
         },
       },
@@ -1545,11 +1587,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: 'どのPromptフレームワークを使うべきか？（2026）',
       intro: '適切なプロンプトフレームワークは、タスク、経験レベル、そして創造性・精度・信頼性の高い推論のいずれを最適化するかによって異なります。PromptQuorumは複数のフレームワーク、自動セレクター、カスタムフレームワークビルダーをアプリに直接組み込み、この選択を容易にします。',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       readTime: '9分で読める',
       educationalLevel: 'Intermediate',
       leadAnswerBlock: '唯一最良のプロンプトフレームワークは存在しません。プロンプトの組み立て方には構造フレームワーク（CO-STAR、CRAFT、SPECS、RISEN、TRACE）を、モデルに考えさせる進め方には推論戦略（Chain-of-Thought、ReAct、Tree-of-Thought）を選びます。多くのタスクでは、どちらか一方ではなく、両方から1つずつ組み合わせます。',
       seoTitle: '2026年プロンプトフレームワーク完全ガイド：Chain-of-Thought選択方法と実践活用法',
-      metaDescription: 'Chain-of-Thought、ReAct、Tree-of-Thoughtなどプロンプトフレームワークの完全ガイド。GPT-5.6、Claude Opus 5、Gemini 3.1 Pro、Ollama各モデルでの使い方やタスク別選択方法、各フレームワークのメリット・デメリット比較を詳しく解説。',
+      metaDescription: 'Chain-of-Thought、ReAct、Tree-of-Thoughtなどプロンプトフレームワークの完全ガイド。GPT-6.3 Astra、Claude Opus 5.5、Gemini 3.1 Pro、Ollama各モデルでの使い方やタスク別選択方法、各フレームワークのメリット・デメリット比較を詳しく解説。',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
@@ -1557,8 +1600,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: 'どのプロンプトフレームワーク？2026年比較',
         description: 'Chain-of-Thought、ReAct、Tree-of-Thoughtを比較。ユースケース別に選べるフレームワーク。メリット・デメリット解説。',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
-        keywords: ['プロンプトフレームワーク', 'プロンプトエンジニアリング', 'GPT-5.6', 'Claude Opus 5', 'Gemini 3.1 Pro', 'PromptQuorum'],
+        dateModified: '2026-12-13',
+        keywords: ['プロンプトフレームワーク', 'プロンプトエンジニアリング', 'GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 3.1 Pro', 'PromptQuorum'],
         author: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate',
@@ -1569,7 +1612,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'name': '適切なプロンプトフレームワークを選択する',
         'step': [
           { '@type': 'HowToStep', 'name': 'タスクタイプを特定する', 'text': '構造化推論（Chain-of-Thought）、ツール使用（ReAct）、多段階思考（Tree-of-Thought）、または創造的出力が必要かを判断します。タスクタイプがフレームワーク選択を決定します。' },
-          { '@type': 'HowToStep', 'name': 'モデルの互換性を確認する', 'text': '一部のフレームワークは特定のモデルでより効果的です。GPT-5.6とClaude Opus 5は複雑なフレームワークに対応します。Ollamaのローカルモデルはシンプルな構造を好みます。' },
+          { '@type': 'HowToStep', 'name': 'モデルの互換性を確認する', 'text': '一部のフレームワークは特定のモデルでより効果的です。GPT-6.3 AstraとClaude Opus 5.5は複雑なフレームワークに対応します。Ollamaのローカルモデルはシンプルな構造を好みます。' },
           { '@type': 'HowToStep', 'name': 'データでフレームワークをテストする', 'text': '2–3個の候補フレームワークでタスクをテストします。出力品質、レイテンシ、コストを測定します。最良の結果が得られたフレームワークを選択します。' },
           { '@type': 'HowToStep', 'name': '選択を文書化する', 'text': 'プロンプトライブラリに、選択したフレームワークと理由を記録します。これにより、チームとモデル全体で結果が再現可能になります。' }
         ]
@@ -1591,7 +1634,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'プロンプトフレームワークはOllamaなどのローカルLLMで機能しますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'はい。フレームワークはGPT-5.6、Claude Opus 5、Gemini 3.1 Pro、およびOllamaまたはLM Studio経由のローカルモデルで機能します。一部の複雑なフレームワーク（例：Tree-of-Thought）では、より大きなローカルモデル（13B以上）が必要な場合があります。',
+              'text': 'はい。フレームワークはGPT-6.3 Astra、Claude Opus 5.5、Gemini 3.1 Pro、およびOllamaまたはLM Studio経由のローカルモデルで機能します。一部の複雑なフレームワーク（例：Tree-of-Thought）は、小型のローカルモデルではうまく機能しない場合があります。',
             },
           },
           {
@@ -1652,7 +1695,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { type: 'in-plain-terms', text: 'あの頭文字は覚えるための手がかりであって、呪文ではありません。どのフレームワークも同じ数個の問いを順番を変えて尋ねているだけです。だからこそ、どの略語が最良かを論じるより、実際に問いへ答えるほうがはるかに重要です。' },
           ],
           content: [
-            '**プロンプトフレームワークは、GPT-5.6、Claude Opus 5、Gemini 3.1 Proおよびその他のモデルが、どの役割を担うべきか、どのコンテキストを使用すべきか、出力をどのようにフォーマットすべきかを正確に把握できるよう、プロンプトに繰り返し使える構造を提供します。** フレームワークはモデルの機能ではなく、モデルとのコミュニケーション方法を制御するテンプレートです。一貫したフレームワークを使用すると、モデルがより明確な目標、制約、出力形式を受け取るため、幻覚リスクが低減されます。',
+            '**プロンプトフレームワークは、GPT-6.3 Astra、Claude Opus 5.5、Gemini 3.1 Proおよびその他のモデルが、どの役割を担うべきか、どのコンテキストを使用すべきか、出力をどのようにフォーマットすべきかを正確に把握できるよう、プロンプトに繰り返し使える構造を提供します。** フレームワークはモデルの機能ではなく、モデルとのコミュニケーション方法を制御するテンプレートです。一貫したフレームワークを使用すると、モデルがより明確な目標、制約、出力形式を受け取るため、幻覚リスクが低減されます。',
             'ほとんどのフレームワークは、プロンプトを目的、役割、コンテキスト、制約、フォーマットなどの構成要素に分解します。この構造により、「これを手伝って」のような曖昧なリクエストが、測定可能な品質を持つ明確に指定されたタスクに変換されます。',
           ],
         },
@@ -1670,22 +1713,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         frameworksAtAGlance: {
           title: '主要なプロンプトフレームワーク一覧',
           content: [
-            '**主要なプロンプトフレームワークはその焦点が異なります。構造的な推論を最適化するもの、創造性を重視するもの、精確な仕様記述を優先するものがあります。** GPT-5.6、Claude Opus 5、Gemini 3.1 Pro、OllamaやLM Studio経由のローカルモデルなど複数モデルで作業する場合、少数の実績あるフレームワークを使い分けることが一般的です。',
+            '**主要なプロンプトフレームワークはその焦点が異なります。構造的な推論を最適化するもの、創造性を重視するもの、精確な仕様記述を優先するものがあります。** GPT-6.3 Astra、Claude Opus 5.5、Gemini 3.1 Pro、OllamaやLM Studio経由のローカルモデルなど複数モデルで作業する場合、少数の実績あるフレームワークを使い分けることが一般的です。',
             '最も一般的なフレームワークとその最適な用途：',
           ],
           columns: ['フレームワーク', '最適な用途', 'コアアイデア'],
           rows: [
             { 'フレームワーク': 'CO-STAR', '最適な用途': '複雑なタスク',     'コアアイデア': 'コンテキスト・目的・スタイル・トーン・対象者・レスポンスに分解する' },
-            { 'フレームワーク': 'CRAFT',   '最適な用途': 'クリエイティブ作業', 'コアアイデア': '役割・フォーマット・対象者・バリエーションテストに重点を置く' },
+            { 'フレームワーク': 'CRAFT',   '最適な用途': 'クリエイティブ作業', 'コアアイデア': '文脈・役割・対象者・形式・トーンを指定する' },
             { 'フレームワーク': 'SPECS',   '最適な用途': '精確な出力',        'コアアイデア': 'スコープ・目的・例・制約・手順を指定する' },
             { 'フレームワーク': 'RISEN',   '最適な用途': '反復改善',          'コアアイデア': '複数ターンにわたってプロンプトを素早く洗練させる' },
-            { 'フレームワーク': 'TRACE',   '最適な用途': '推論',              'コアアイデア': '思考・推論・分析・結論・評価を示すようモデルに要求する' },
+            { 'フレームワーク': 'TRACE',   '最適な用途': '推論',              'コアアイデア': '思考・推論・分析・結論・説明の順に過程を示させる' },
+            { 'フレームワーク': 'RTF', '最適な用途': '定型的なタスク', 'コアアイデア': '役割・タスク・出力形式を指定する' },
+            { 'フレームワーク': 'APE', '最適な用途': '短い推論タスク', 'コアアイデア': '問題を分析し、方針を立ててから実行する' },
           ],
         },
         reasoningStrategies: {
           title: '構造フレームワークと推論戦略の違い',
           content: [
             '**上記のフレームワークはプロンプトの組み立て方を決めるものであり、推論戦略はモデルにどう考え進めさせるかを決めるものです。** レイヤーが異なるため、「CO-STARかChain-of-Thoughtか」という問い自体が適切ではありません。両方を同時に使えますし、通常はそうすべきです。',
+            '推論モデルでは注意が必要です。[OpenAIの推論モデル向けガイド](https://developers.openai.com/api/docs/guides/reasoning-best-practices)は、これらのモデルがすでに内部で推論するため、「think step by step（段階的に考えて）」のような指示を避けるよう勧めています。代わりに目標と制約を伝え、Chain-of-Thoughtの文言は自分のテストで効果が確認できた場合にだけ加えてください。',
             '最もよく使われる3つの推論戦略は次のとおりです。',
           ],
           columns: ['戦略', '適した用途', '基本的な考え方'],
@@ -1718,15 +1764,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '別のフレームワークが適している明確なサイン：',
           ],
           items: [
-            'GPT-5.6とGemini 3.1 Proで固定フィールドの厳格なJSONが必要 → SPECS のような仕様重視フレームワーク',
+            'GPT-6.3 AstraとGemini 3.1 Proで固定フィールドの厳格なJSONが必要 → SPECS のような仕様重視フレームワーク',
             '製品ポジショニングのアイデアを探索しており、厳格な構造より多様な選択肢を重視 → CRAFT',
-            'Claude Opus 5で複雑な推論エラーをデバッグしており、明示的なステップバイステップの思考が必要 → TRACEまたはチェーン・オブ・ソートフレームワーク',
+            'Claude Opus 5.5で複雑な推論エラーをデバッグしており、明示的なステップバイステップの思考が必要 → TRACEまたはチェーン・オブ・ソートフレームワーク',
           ],
         },
         howPQHandlesFrameworks: {
           title: 'PromptQuorumによるフレームワーク管理',
           content: [
-            '**PromptQuorumは、主要なプロンプトフレームワーク、自動フレームワークセレクター、カスタムフレームワークエディターを備えたマルチモデルAIディスパッチツールで、テンプレートの手動管理が不要です。** 選択したフレームワークで構造化したプロンプトを、GPT-5.6、Claude Opus 5、Gemini 3.1 Pro、OllamaやLM Studio経由のローカルモデルに同時に送信できます。',
+            '**PromptQuorumは、主要なプロンプトフレームワーク、自動フレームワークセレクター、カスタムフレームワークエディターを備えたマルチモデルAIディスパッチツールで、テンプレートの手動管理が不要です。** 選択したフレームワークで構造化したプロンプトを、GPT-6.3 Astra、Claude Opus 5.5、Gemini 3.1 Pro、OllamaやLM Studio経由のローカルモデルに同時に送信できます。',
             'PromptQuorumでできること：',
           ],
           items: [
@@ -1767,7 +1813,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '「このデータを見て、どう思うか教えて。」',
             '**【良いプロンプト】**',
             '「あなたはデータアナリストです。スコープ：EU市場の2026年Q1の売上データを分析する。目的：VP営業がQ2計画前に知るべき最も重要な3つのトレンドを特定する。例：各発見事項を番号付きで、1文ずつ記述する。制約：データを捏造しない。指標がない場合は「データセットに存在しない」と記載する。手順：1）全体トレンドを説明する、2）国別の外れ値をハイライトする、3）各発見事項に対して1つの具体的なアクションを提案する。」',
-            'PromptQuorumでは、この構造を再利用可能なフレームワークとして保存し、GPT-5.6、Claude Opus 5、Gemini 3.1 Proに同時に適用して、各モデルが同じ仕様をどのように処理するかを比較できます。',
+            'PromptQuorumでは、この構造を再利用可能なフレームワークとして保存し、GPT-6.3 Astra、Claude Opus 5.5、Gemini 3.1 Proに同時に適用して、各モデルが同じ仕様をどのように処理するかを比較できます。',
           ],
         },
         conclusion: {
@@ -1789,7 +1835,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**タスクタイプをフレームワークにマッピングする：推論（CoT）、仕様（SPECS）、役割ベース（ペルソナ）、構造化出力（JSONモード）、マルチステップ（チェーニング）。** 論理にはCoT、構造化要件にはSPECS、トーン/スタイルにはペルソナ、データ抽出にはJSONモード、マルチステップワークフローにはチェーニング。',
             '**同じプロンプトで2〜3のフレームワークをテストして出力を比較する。** 「このドキュメントを要約する」の場合：CoT（先に推論、次に要約）vs直接要約vsプロンプトチェーニング（要点抽出→統合）を試す。ユースケースに最適なものを確認する。',
             '**複雑なタスクにはフレームワークを組み合わせる：トーンにペルソナ、制約にSPECS、エッジケースの推論にCoT。** 1つのフレームワークに縛られる必要はない。タスクの複雑さに合わせて組み合わせる。',
-            '**ライブラリの各プロンプトでフレームワークを選んだ理由を記録する。** 例：「バグ分析にはCoTを使う（モデルが実行を追う必要があるため）。コード生成にはSPECSを使う（決定論的で制約に沿った出力が必要なため）。」',
+            '**ライブラリの各プロンプトでフレームワークを選んだ理由を記録する。** 例：「バグ分析にはCoTを使う（モデルが実行を追う必要があるため）。コード生成にはSPECSを使う（一貫していて制約に沿った出力が必要なため）。」',
             '**タスク要件が変わったらフレームワークの選択を見直す。** 要約タスクが「事実の抽出」から「3つの視点の統合」に変わったら、直接要約（より速い）からチェーニング（より細かい）に移行するかもしれない。フレームワークの選択は反復的なもの。',
           ],
         },
@@ -1799,6 +1845,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[CO-STARプロンプトフレームワーク](/ja/prompt-engineering/co-star-framework)',
             '[RISENフレームワーク](/ja/prompt-engineering/risen-framework)',
             '[RTFフレームワーク：Role, Task, Format](/ja/prompt-engineering/rtf-framework)',
+            '[APEフレームワーク：Analyze, Plan, Execute](/ja/prompt-engineering/ape-framework)',
             '[SPECSフレームワーク](/ja/prompt-engineering/specs-framework)',
             '[独自のプロンプトフレームワークを作る](/ja/prompt-engineering/build-your-own-prompt-framework)',
             '[CRAFTフレームワーク](/ja/prompt-engineering/craft-framework)',
@@ -1812,13 +1859,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'よくある質問',
           faqs: [
             { q: 'すべてのタスクに最適なプロンプトフレームワークは何ですか？', a: 'すべてのタスクに対する普遍的な最適なフレームワークはありません。Chain-of-Thoughtは推論に機能し、ReActはツールの使用に、Tree-of-Thoughtは複雑なマルチステップタスクに機能します。特定のタスクでフレームワークをテストして、最適なものを見つけてください。' },
-            { q: 'プロンプトフレームワークはOllamaなどのローカルLLMで機能しますか？', a: 'はい。フレームワークはGPT-5.6、Claude Opus 5、Gemini 3.1 Pro、およびOllamaまたはLM Studio経由のローカルモデルで機能します。一部の複雑なフレームワーク（例：Tree-of-Thought）では、より大きなローカルモデル（13B以上）が必要な場合があります。' },
+            { q: 'プロンプトフレームワークはOllamaなどのローカルLLMで機能しますか？', a: 'はい。フレームワークはGPT-6.3 Astra、Claude Opus 5.5、Gemini 3.1 Pro、およびOllamaまたはLM Studio経由のローカルモデルで機能します。一部の複雑なフレームワーク（例：Tree-of-Thought）は、小型のローカルモデルではうまく機能しない場合があります。' },
             { q: '同じタスクでフレームワークを切り替えることはできますか？', a: 'はい。フレームワークの選択は反復的です。Chain-of-Thoughtが遅い結果を生成する場合は、より単純な方法に切り替えます。出力が詳細に欠ける場合は、Tree-of-Thoughtにアップグレードします。結果に基づいてテストと反復を行います。' },
             { q: 'タスクに最適なフレームワークをどのようにして知ることができますか？', a: 'タスクタイプを特定することから始めます：推論の深さ、創造性、速度、または正確な構造化出力を最適化していますか？次に、フレームワーク（推論用CoT、創造性用CRAFT、精度用SPECS）にマップします。2～3のフレームワークをテストして、出力を比較します。' },
             { q: '1つのプロンプトに複数のフレームワークを組み合わせることはできますか？', a: 'はい。フレームワークをレイヤーリングするのは一般的です。CO-STARを使用してコンテキストとオーディエンスを設定し、Chain-of-Thoughtで推論を追加し、SPECS出力制約を追加します。重要なのは明確性です。モデルが各コンポーネントを理解していることを確認してください。' },
             { q: 'フレームワークの選択はトークン消費に影響しますか？', a: 'はい。Tree-of-Thoughtのような複雑なフレームワークはより多くの推論ステップを生成し、より多くのトークンがかかります。直接プロンプトのようなシンプルな構造はコストが低いですが、低い品質の結果が出る可能性があります。フレームワークの選択には品質とコストのトレードオフが関わります。' },
             { q: '1つのフレームワークに固執すべきか、それとも切り替えるべきか？', a: '両方のアプローチを混ぜます。異なるタスクタイプ（3～5）のテスト済みフレームワークの小さなセットを構築し、それらを一貫して使用します。ただし、タスク要件またはモデル機能が変わったときは、選択を再検討してください。' },
             { q: 'プロンプトフレームワークはPromptQuorumの自動セレクターとどのように関連していますか？', a: 'PromptQuorumのセレクターはタスクを分析し、説明に基づいてフレームワークを推奨します。これを上書きしてか、代替案をテストするか、正確なニーズに合わせたカスタムフレームワークを構築することもできます。' },
+            { q: 'プロンプトフレームワークとは何ですか？', a: 'プロンプトフレームワークとは、役割、文脈、タスク、制約、出力形式など、送信前に埋める項目を再利用できる形にまとめたものです。モデルの機能ではなく書くためのチェックリストなので、どのチャットモデルでも使えます。' },
+            { q: 'プロンプトフレームワークとテンプレートの違いは何ですか？', a: 'フレームワークは、CO-STARのContext、Objective、Audienceのように、プロンプトで扱うべき項目を示します。テンプレートは、繰り返し行う作業向けに書き上げた、差し替え箇所のあるプロンプトです。フレームワークを埋めてテンプレートを作ることもよくあります。' },
           ],
         },
       },
@@ -1830,11 +1879,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: '应该选择哪种提示词框架？（2026）',
       intro: '合适的提示词框架取决于您的任务、经验水平以及您是在优化创造力、精确性还是可靠推理。PromptQuorum通过在应用中直接集成多个框架、自动选择器和自定义框架构建器，使这一选择更加简单。',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       readTime: '阅读约9分钟',
       educationalLevel: 'Intermediate',
       leadAnswerBlock: '不存在唯一最好的提示词框架。用结构框架（CO-STAR、CRAFT、SPECS、RISEN、TRACE）决定提示词怎么组织，用推理策略（Chain-of-Thought、ReAct、Tree-of-Thought）决定模型怎么推进任务。大多数任务需要两类各取其一，而不是二选一。',
-      seoTitle: '2026年提示词框架完全指南：选择方法、应用场景与GPT-5.6 Claude Gemini活用方法指南',
-      metaDescription: 'Chain-of-Thought、ReAct、Tree-of-Thought等主流提示词框架的完全对比与应用指南。涵盖GPT-5.6、Claude Opus 5、Gemini 3.1 Pro、Ollama等主流大语言模型的应用建议。框架优缺点深度分析与对比，企业场景选择方案，实战技巧与最佳实践详细讲解。',
+      seoTitle: '2026年提示词框架完全指南：选择方法、应用场景与GPT-6.3 Astra Claude Gemini活用方法指南',
+      metaDescription: 'Chain-of-Thought、ReAct、Tree-of-Thought等主流提示词框架的完全对比与应用指南。涵盖GPT-6.3 Astra、Claude Opus 5.5、Gemini 3.1 Pro、Ollama等主流大语言模型的应用建议。框架优缺点深度分析与对比，企业场景选择方案，实战技巧与最佳实践详细讲解。',
       schema: {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
@@ -1842,8 +1892,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         headline: '选择哪个提示框架？2026年对比',
         description: 'Chain-of-Thought vs ReAct vs Tree-of-Thought框架对比。按用例选择。优缺点解析，推荐决策指南。',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
-        keywords: ['提示框架', '提示工程', 'GPT-5.6', 'Claude Opus 5', 'Gemini 3.1 Pro', 'PromptQuorum'],
+        dateModified: '2026-12-13',
+        keywords: ['提示框架', '提示工程', 'GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 3.1 Pro', 'PromptQuorum'],
         author: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate',
@@ -1854,7 +1904,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'name': '选择正确的提示词框架',
         'step': [
           { '@type': 'HowToStep', 'name': '确定您的任务类型', 'text': '判断您是否需要结构化推理（Chain-of-Thought）、工具使用（ReAct）、多步思维（Tree-of-Thought）或创意输出。任务类型决定框架选择。' },
-          { '@type': 'HowToStep', 'name': '检查模型兼容性', 'text': '某些框架在特定模型上效果更好。GPT-5.6和Claude Opus 5支持复杂框架。通过Ollama的本地模型可能更喜欢简单结构。' },
+          { '@type': 'HowToStep', 'name': '检查模型兼容性', 'text': '某些框架在特定模型上效果更好。GPT-6.3 Astra和Claude Opus 5.5支持复杂框架。通过Ollama的本地模型可能更喜欢简单结构。' },
           { '@type': 'HowToStep', 'name': '用您的数据测试框架', 'text': '用2–3个候选框架测试任务。测量输出质量、延迟和成本。选择效果最佳的框架。' },
           { '@type': 'HowToStep', 'name': '文档化您的选择', 'text': '在提示词库中记录选择的框架及原因。这使结果在团队和模型中可复现。' }
         ]
@@ -1876,7 +1926,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': '提示词框架能在Ollama等本地LLM上使用吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '可以。框架适用于GPT-5.6、Claude Opus 5、Gemini 3.1 Pro以及通过Ollama或LM Studio的本地模型。某些复杂框架（例如Tree-of-Thought）可能需要更大的本地模型（13B+）。',
+              'text': '可以。框架适用于GPT-6.3 Astra、Claude Opus 5.5、Gemini 3.1 Pro以及通过Ollama或LM Studio的本地模型。某些复杂框架（例如Tree-of-Thought）在小型本地模型上可能效果不佳。',
             },
           },
           {
@@ -1945,7 +1995,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { type: 'in-plain-terms', text: '那几个字母是记忆辅助，不是咒语。所有框架问的都是同样几个问题，只是顺序不同——所以争论哪个缩写更好，远不如真正把这些问题回答清楚来得重要。' },
           ],
           content: [
-            '**提示词框架为您的提示词提供可重复的结构，使GPT-5.6、Claude Opus 5、Gemini 3.1 Pro和其他模型确切知道应扮演什么角色、使用什么上下文以及如何格式化输出。** 框架不是模型功能，而是控制您与模型通信方式的模板。使用一致的框架可以降低幻觉风险，因为模型接收到更清晰的目标、约束和输出格式。',
+            '**提示词框架为您的提示词提供可重复的结构，使GPT-6.3 Astra、Claude Opus 5.5、Gemini 3.1 Pro和其他模型确切知道应扮演什么角色、使用什么上下文以及如何格式化输出。** 框架不是模型功能，而是控制您与模型通信方式的模板。使用一致的框架可以降低幻觉风险，因为模型接收到更清晰的目标、约束和输出格式。',
             '大多数框架将提示词分解为目标、角色、上下文、约束和格式等构建块。这种结构将"帮我处理这个"之类的模糊请求转变为具有可测量质量的明确指定任务。',
           ],
         },
@@ -1963,22 +2013,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         frameworksAtAGlance: {
           title: '主要提示词框架一览',
           content: [
-            '**主要提示词框架在侧重点上各有不同：有些优化结构化推理，有些注重创造力，还有一些强调精确规范。** 对于跨GPT-5.6、Claude Opus 5、Gemini 3.1 Pro和本地模型（通过Ollama或LM Studio）的多模型工作，通常在少数经过验证的框架之间切换。',
+            '**主要提示词框架在侧重点上各有不同：有些优化结构化推理，有些注重创造力，还有一些强调精确规范。** 对于跨GPT-6.3 Astra、Claude Opus 5.5、Gemini 3.1 Pro和本地模型（通过Ollama或LM Studio）的多模型工作，通常在少数经过验证的框架之间切换。',
             '最常用的框架及其最适用场景：',
           ],
           columns: ['框架', '最适用于', '核心理念'],
           rows: [
             { '框架': 'CO-STAR', '最适用于': '复杂任务',   '核心理念': '将任务分解为上下文、目标、风格、语气、受众、响应' },
-            { '框架': 'CRAFT',   '最适用于': '创意工作',   '核心理念': '注重角色、格式、受众和测试变体' },
+            { '框架': 'CRAFT',   '最适用于': '创意工作',   '核心理念': '明确背景、角色、受众、格式和语气' },
             { '框架': 'SPECS',   '最适用于': '精确输出',   '核心理念': '指定范围、目的、示例、约束、步骤' },
             { '框架': 'RISEN',   '最适用于': '迭代改进',   '核心理念': '通过多轮对话快速精炼提示词' },
-            { '框架': 'TRACE',   '最适用于': '推理任务',   '核心理念': '强制模型展示思维、推理、分析、结论、评估' },
+            { '框架': 'TRACE',   '最适用于': '推理任务',   '核心理念': '按思考、推理、分析、结论、解释的顺序展示过程' },
+            { '框架': 'RTF', '最适用于': '日常任务', '核心理念': '指定角色、任务和输出格式' },
+            { '框架': 'APE', '最适用于': '简短的推理任务', '核心理念': '先分析问题，再制定计划，然后执行' },
           ],
         },
         reasoningStrategies: {
           title: '结构框架与推理策略的区别',
           content: [
             '**上面的框架决定提示词怎么组织，推理策略则决定你让模型怎么推进任务。** 二者处在不同层面，所以"该用 CO-STAR 还是 Chain-of-Thought"本身就是个错问题——你可以、通常也应该同时使用。',
+            '使用推理模型时需注意：[OpenAI推理模型指南](https://developers.openai.com/api/docs/guides/reasoning-best-practices)建议不要加入“think step by step”（一步步思考）之类的指令，因为这些模型本身已在内部推理。应直接说明目标和约束，只有当您自己的测试表明有帮助时，再加入Chain-of-Thought式措辞。',
             '最常遇到的三种推理策略：',
           ],
           columns: ['策略', '适用场景', '核心思路'],
@@ -2011,15 +2064,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '需要切换框架的明确信号：',
           ],
           items: [
-            '需要跨GPT-5.6和Gemini 3.1 Pro使用固定字段的严格JSON → 规范密集型框架如SPECS',
+            '需要跨GPT-6.3 Astra和Gemini 3.1 Pro使用固定字段的严格JSON → 规范密集型框架如SPECS',
             '正在探索产品定位想法，更注重发散性选项而非严格结构 → CRAFT',
-            '在Claude Opus 5中调试复杂推理失败，需要明确的逐步思考 → TRACE或思维链框架',
+            '在Claude Opus 5.5中调试复杂推理失败，需要明确的逐步思考 → TRACE或思维链框架',
           ],
         },
         howPQHandlesFrameworks: {
           title: 'PromptQuorum如何为您管理框架',
           content: [
-            '**PromptQuorum是一款多模型AI调度工具，内置主要提示词框架、自动框架选择器和自定义框架编辑器，无需手动管理模板。** PromptQuorum可将用所选框架结构化的一个提示词同时发送到GPT-5.6、Claude Opus 5、Gemini 3.1 Pro以及通过Ollama或LM Studio的本地模型。',
+            '**PromptQuorum是一款多模型AI调度工具，内置主要提示词框架、自动框架选择器和自定义框架编辑器，无需手动管理模板。** PromptQuorum可将用所选框架结构化的一个提示词同时发送到GPT-6.3 Astra、Claude Opus 5.5、Gemini 3.1 Pro以及通过Ollama或LM Studio的本地模型。',
             '在PromptQuorum中，您可以：',
           ],
           items: [
@@ -2060,7 +2113,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '"看看这些数据，告诉我你的看法。"',
             '**【高效提示词】**',
             '"你是数据分析师。范围：分析2026年Q1欧盟市场的附件销售数据。目的：识别VP销售在规划Q2前需要了解的三个最重要趋势。示例：将洞察结构化为编号发现，每条发现一句话。约束：不要编造数据；如果某项指标缺失，请说明"数据集中不存在"。步骤：1）描述整体趋势，2）突出国别异常，3）为每条发现建议一个具体行动。"',
-            '在PromptQuorum中，您可以将此结构保存为可复用框架，同时应用于GPT-5.6、Claude Opus 5和Gemini 3.1 Pro，然后比较每个模型如何处理相同规范。',
+            '在PromptQuorum中，您可以将此结构保存为可复用框架，同时应用于GPT-6.3 Astra、Claude Opus 5.5和Gemini 3.1 Pro，然后比较每个模型如何处理相同规范。',
           ],
         },
         conclusion: {
@@ -2082,7 +2135,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**将任务类型映射到框架：推理（CoT）、规范（SPECS）、角色型（角色扮演）、结构化输出（JSON模式）或多步骤（链式）。** 逻辑用CoT，结构化需求用SPECS，语气/风格用角色扮演，数据提取用JSON模式，多步骤工作流用链式提示。',
             '**在相同提示词上用2-3个框架测试您的任务并比较输出。** 对于"总结此文档"：尝试CoT（先推理再总结）vs直接总结vs提示词链式（提取要点→综合）。查看哪种方式最适合您的用例。',
             '**对于复杂任务，组合框架：用角色扮演设定语气，SPECS定义约束，CoT处理边缘情况。** 不必局限于一个框架，根据任务复杂度组合使用。',
-            '**记录为库中每个提示词选择框架的原因。** 示例："错误分析使用CoT（因为模型需要追踪执行流程）；代码生成使用SPECS（因为需要确定性的、符合约束的输出）。"',
+            '**记录为库中每个提示词选择框架的原因。** 示例："错误分析使用CoT（因为模型需要追踪执行流程）；代码生成使用SPECS（因为需要一致的、符合约束的输出）。"',
             '**任务需求变化时重新评估框架选择。** 如果摘要任务从"提取事实"转变为"综合三个视角"，可能会从直接摘要（更快）转移到链式（更细致）。框架选择是迭代的，而非永久的。',
           ],
         },
@@ -2092,6 +2145,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[CO-STAR提示词框架](/zh/prompt-engineering/co-star-framework)',
             '[RISEN框架](/zh/prompt-engineering/risen-framework)',
             '[RTF框架：Role, Task, Format](/zh/prompt-engineering/rtf-framework)',
+            '[APE框架：Analyze, Plan, Execute](/zh/prompt-engineering/ape-framework)',
             '[SPECS框架](/zh/prompt-engineering/specs-framework)',
             '[构建你自己的提示词框架](/zh/prompt-engineering/build-your-own-prompt-framework)',
             '[CRAFT 框架](/zh/prompt-engineering/craft-framework)',
@@ -2105,13 +2159,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '常见问题',
           faqs: [
             { q: '所有任务最好的提示词框架是什么？', a: '没有通用最佳框架。Chain-of-Thought适合推理，ReAct适合工具使用，Tree-of-Thought适合复杂的多步骤任务。在您的特定任务上测试框架，找到最合适的。' },
-            { q: '提示词框架能在Ollama等本地LLM上使用吗？', a: '可以。框架适用于GPT-5.6、Claude Opus 5、Gemini 3.1 Pro以及通过Ollama或LM Studio的本地模型。某些复杂框架（例如Tree-of-Thought）可能需要更大的本地模型（13B+）。' },
+            { q: '提示词框架能在Ollama等本地LLM上使用吗？', a: '可以。框架适用于GPT-6.3 Astra、Claude Opus 5.5、Gemini 3.1 Pro以及通过Ollama或LM Studio的本地模型。某些复杂框架（例如Tree-of-Thought）在小型本地模型上可能效果不佳。' },
             { q: '我可以针对同一任务切换框架吗？', a: '可以。框架选择是迭代的。如果Chain-of-Thought生成缓慢的结果，切换到更简单的方法。如果输出缺乏细节，升级为Tree-of-Thought。根据结果进行测试和迭代。' },
             { q: '我如何知道哪个框架最适合我的任务？', a: '首先识别您的任务类型：是否在优化推理深度、创意、速度或精确的结构化输出？然后匹配到框架（推理用CoT、创意用CRAFT、精度用SPECS）。测试2-3个框架并比较输出。' },
             { q: '我可以在一个提示词中组合多个框架吗？', a: '可以。框架分层很常见。使用CO-STAR设置上下文和受众，添加Chain-of-Thought进行推理，再添加SPECS输出约束。关键是明确性——确保模型理解每个组件。' },
             { q: '框架选择是否影响token消耗？', a: '是的。像Tree-of-Thought这样的复杂框架生成更多推理步骤，消耗更多token。直接提示等简单结构成本低但可能输出质量较低。框架选择涉及质量与成本的权衡。' },
             { q: '我应该坚持一个框架还是在不同框架间切换？', a: '两种方法都混合使用。为不同任务类型构建一个小的已测试框架集（3-5个）并一致地使用它们。但当任务需求或模型能力改变时重新评估您的选择。' },
             { q: '提示词框架与PromptQuorum自动选择器如何关联？', a: 'PromptQuorum的选择器分析您的任务并根据您的描述推荐一个框架。您可以覆盖它、测试替代方案或构建一个针对您的确切需求的自定义框架。' },
+            { q: '什么是提示词框架？', a: '提示词框架是一组可重复使用的字段，例如角色、背景、任务、约束和输出格式，发送提示词之前逐项填写。它是写作清单，而不是模型功能，因此可用于任何对话模型。' },
+            { q: '提示词框架和提示词模板有什么区别？', a: '框架规定提示词应涵盖哪些字段，例如CO-STAR中的Context、Objective和Audience。模板则是为某项重复任务写好的提示词，留有可替换的占位内容。模板常常是通过填写某个框架得到的。' },
           ],
         },
       },
@@ -2124,6 +2180,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       title: '어떤 프롬프트 프레임워크를 사용해야 합니까?',
       intro: '올바른 프롬프트 프레임워크는 작업 유형, 경험 수준, 그리고 창의성·정밀도·안정적 추론 중 무엇을 최적화하느냐에 따라 달라집니다. PromptQuorum은 다양한 프레임워크, 자동 선택기, 커스텀 프레임워크 빌더를 앱 내에 직접 제공하여 이 선택을 더욱 쉽게 해 줍니다.',
       publishDate: '2026-03-24',
+      dateModified: '2026-12-13',
       seoTitle: '2026년 작업에 맞는 프롬프트 프레임워크 선택하기',
       metaDescription: '프롬프트 프레임워크 비교: Chain-of-Thought, ReAct, Tree-of-Thought. 각 사용 사례별 장단점을 알아보고 LLM 애플리케이션에 가장 적합한 프레임워크를 선택하십시오.',
       readTime: '9분 읽기',
@@ -2133,12 +2190,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         '@context': 'https://schema.org',
         '@type': 'TechArticle',
         headline: '어떤 프롬프트 프레임워크를 사용해야 합니까?',
-        description: 'GPT-5.6, Claude Opus 5, Gemini 3.1 Pro 및 로컬 모델에 적합한 프롬프트 프레임워크 선택 방법과 PromptQuorum의 프레임워크 자동 선택 기능을 소개합니다.',
+        description: 'GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro 및 로컬 모델에 적합한 프롬프트 프레임워크 선택 방법과 PromptQuorum의 프레임워크 자동 선택 기능을 소개합니다.',
         datePublished: '2026-03-24',
-        dateModified: '2026-08-31',
+        dateModified: '2026-12-13',
         'url': 'https://www.promptquorum.com/ko/prompt-engineering/which-prompt-framework-should-you-use',
         inLanguage: 'ko',
-        keywords: ['프롬프트 프레임워크', '프롬프트 엔지니어링', 'GPT-5.6', 'Claude Opus 5', 'Gemini 3.1 Pro', 'PromptQuorum'],
+        keywords: ['프롬프트 프레임워크', '프롬프트 엔지니어링', 'GPT-6.3 Astra', 'Claude Opus 5.5', 'Gemini 3.1 Pro', 'PromptQuorum'],
         author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
         publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
         'proficiencyLevel': 'Intermediate',
@@ -2149,8 +2206,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
         ],
         mentions: [
           { '@type': 'SoftwareApplication', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
-          { '@type': 'SoftwareApplication', name: 'GPT-5.6', url: 'https://openai.com' },
-          { '@type': 'SoftwareApplication', name: 'Claude Opus 5', url: 'https://www.anthropic.com' },
+          { '@type': 'SoftwareApplication', name: 'GPT-6.3 Astra', url: 'https://openai.com' },
+          { '@type': 'SoftwareApplication', name: 'Claude Opus 5.5', url: 'https://www.anthropic.com' },
           { '@type': 'SoftwareApplication', name: 'Gemini 3.1 Pro', url: 'https://deepmind.google' },
           { '@type': 'SoftwareApplication', name: 'Ollama', url: 'https://ollama.com' },
           { '@type': 'SoftwareApplication', name: 'LM Studio', url: 'https://lmstudio.ai' },
@@ -2162,7 +2219,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         'name': '올바른 프롬프트 프레임워크 선택하기',
         'step': [
           { '@type': 'HowToStep', 'name': '작업 유형 파악', 'text': '구조적 추론(Chain-of-Thought), 도구 사용(ReAct), 다단계 사고(Tree-of-Thought), 또는 창의적 출력 중 무엇이 필요한지 결정하십시오. 작업 유형이 프레임워크 선택을 결정합니다.' },
-          { '@type': 'HowToStep', 'name': '모델 호환성 확인', 'text': '일부 프레임워크는 특정 모델에서 더 잘 작동합니다. GPT-5.6와 Claude Opus 5은 복잡한 프레임워크를 처리합니다. Ollama를 통한 로컬 모델은 더 간단한 구조를 선호할 수 있습니다.' },
+          { '@type': 'HowToStep', 'name': '모델 호환성 확인', 'text': '일부 프레임워크는 특정 모델에서 더 잘 작동합니다. GPT-6.3 Astra와 Claude Opus 5.5은 복잡한 프레임워크를 처리합니다. Ollama를 통한 로컬 모델은 더 간단한 구조를 선호할 수 있습니다.' },
           { '@type': 'HowToStep', 'name': '데이터로 프레임워크 테스트', 'text': '2~3개의 후보 프레임워크로 작업을 실행하십시오. 출력 품질, 지연 시간, 비용을 측정하고 사용 사례에 가장 좋은 결과를 내는 프레임워크를 선택하십시오.' },
           { '@type': 'HowToStep', 'name': '선택 사항 문서화', 'text': '어떤 프레임워크를 선택했는지와 그 이유를 프롬프트 라이브러리에 기록하십시오. 이를 통해 팀과 모델 전반에서 결과를 재현할 수 있습니다.' }
         ]
@@ -2180,7 +2237,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           {
             '@type': 'Question',
             'name': '프롬프트 프레임워크는 Ollama 같은 로컬 LLM에서도 작동합니까?',
-            'acceptedAnswer': { '@type': 'Answer', 'text': '그렇습니다. 프레임워크는 GPT-5.6, Claude Opus 5, Gemini 3.1 Pro뿐만 아니라 Ollama나 LM Studio를 통한 로컬 모델에서도 작동합니다. 일부 복잡한 프레임워크(예: Tree-of-Thought)는 더 큰 로컬 모델(13B 이상)을 필요로 할 수 있습니다.' }
+            'acceptedAnswer': { '@type': 'Answer', 'text': '그렇습니다. 프레임워크는 GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro뿐만 아니라 Ollama나 LM Studio를 통한 로컬 모델에서도 작동합니다. 일부 복잡한 프레임워크(예: Tree-of-Thought)는 작은 로컬 모델에서는 잘 작동하지 않을 수 있습니다.' }
           },
           {
             '@type': 'Question',
@@ -2197,7 +2254,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { type: 'in-plain-terms', text: '그 글자들은 기억을 돕는 장치이지 주문이 아닙니다. 어떤 프레임워크든 같은 몇 가지 질문을 순서만 바꿔 묻고 있습니다. 그래서 어떤 약어가 더 나은지 다투는 일은, 그 질문에 실제로 답하는 것보다 훨씬 덜 중요합니다.' },
           ],
           content: [
-            '**프롬프트 프레임워크는 GPT-5.6, Claude Opus 5, Gemini 3.1 Pro 및 기타 모델이 어떤 역할을 맡아야 하는지, 어떤 맥락을 사용해야 하는지, 출력 형식을 어떻게 지정해야 하는지 정확히 알 수 있도록 반복 가능한 프롬프트 구조를 제공합니다.** 프레임워크는 모델 기능이 아닙니다. 모델과 소통하는 방식을 제어하는 템플릿입니다. 일관된 프레임워크를 사용하면 모델이 더 명확한 목표, 제약 조건, 출력 형식을 받게 되어 환각 위험을 줄일 수 있습니다.',
+            '**프롬프트 프레임워크는 GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro 및 기타 모델이 어떤 역할을 맡아야 하는지, 어떤 맥락을 사용해야 하는지, 출력 형식을 어떻게 지정해야 하는지 정확히 알 수 있도록 반복 가능한 프롬프트 구조를 제공합니다.** 프레임워크는 모델 기능이 아닙니다. 모델과 소통하는 방식을 제어하는 템플릿입니다. 일관된 프레임워크를 사용하면 모델이 더 명확한 목표, 제약 조건, 출력 형식을 받게 되어 환각 위험을 줄일 수 있습니다.',
             '대부분의 프레임워크는 프롬프트를 목표, 역할, 맥락, 제약 조건, 형식과 같은 구성 요소로 분해합니다. 이 구조는 "이것을 도와주세요"와 같은 모호한 요청을 측정 가능한 품질의 명확하게 지정된 작업으로 전환합니다. 실제로 프레임워크는 OpenAI, Anthropic, Google DeepMind와 같은 다양한 모델 및 제공업체에서 재현 가능한 출력이 필요할 때 특히 유용합니다.',
           ],
         },
@@ -2215,22 +2272,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         frameworksAtAGlance: {
           title: '주요 프롬프트 프레임워크 한눈에 보기',
           content: [
-            '**주요 프롬프트 프레임워크는 초점에 따라 다릅니다. 일부는 구조적 추론을 최적화하고, 다른 것들은 창의성을, 또 다른 것들은 간결한 명세를 위해 설계되었습니다.** GPT-5.6, Claude Opus 5, Gemini 3.1 Pro 및 Ollama나 LM Studio를 통한 로컬 모델에 걸친 멀티 모델 작업에서는 보통 소수의 검증된 프레임워크를 번갈아 사용하게 됩니다.',
+            '**주요 프롬프트 프레임워크는 초점에 따라 다릅니다. 일부는 구조적 추론을 최적화하고, 다른 것들은 창의성을, 또 다른 것들은 간결한 명세를 위해 설계되었습니다.** GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro 및 Ollama나 LM Studio를 통한 로컬 모델에 걸친 멀티 모델 작업에서는 보통 소수의 검증된 프레임워크를 번갈아 사용하게 됩니다.',
             '가장 일반적인 프레임워크와 각각의 최적 사용 사례는 다음과 같습니다:',
           ],
           columns: ['프레임워크', '최적 용도', '핵심 아이디어'],
           rows: [
             { '프레임워크': 'CO-STAR', '최적 용도': '복잡한 작업', '핵심 아이디어': '작업을 맥락(Context), 목표(Objective), 스타일(Style), 어조(Tone), 독자(Audience), 응답(Response)으로 분해합니다' },
-            { '프레임워크': 'CRAFT',   '최적 용도': '창의적 작업', '핵심 아이디어': '역할, 형식, 독자, 변형 테스트에 집중합니다' },
+            { '프레임워크': 'CRAFT',   '최적 용도': '창의적 작업', '핵심 아이디어': '맥락, 역할, 독자, 형식, 어조를 지정합니다' },
             { '프레임워크': 'SPECS',   '최적 용도': '정밀한 출력', '핵심 아이디어': '범위(Scope), 목적(Purpose), 예시(Examples), 제약 조건(Constraints), 단계(Steps)를 명세합니다' },
             { '프레임워크': 'RISEN',   '최적 용도': '반복 개선', '핵심 아이디어': '여러 차례에 걸쳐 프롬프트를 신속하게 개선합니다' },
-            { '프레임워크': 'TRACE',   '최적 용도': '추론', '핵심 아이디어': '모델이 사고(Thought), 추론(Reasoning), 분석(Analysis), 결론(Conclusion), 평가(Evaluation)를 순서대로 보여 주도록 강제합니다' },
+            { '프레임워크': 'TRACE',   '최적 용도': '추론', '핵심 아이디어': '사고, 추론, 분석, 결론, 설명 순서로 과정을 보여 주게 합니다' },
+            { '프레임워크': 'RTF', '최적 용도': '일상적인 작업', '핵심 아이디어': '역할, 작업, 출력 형식을 지정합니다' },
+            { '프레임워크': 'APE', '최적 용도': '짧은 추론 작업', '핵심 아이디어': '문제를 분석하고 계획을 세운 뒤 실행합니다' },
           ],
         },
         reasoningStrategies: {
           title: '구조 프레임워크와 추론 전략의 차이',
           content: [
             '**위의 프레임워크들은 프롬프트를 어떻게 구성할지를 정하고, 추론 전략은 모델에게 어떻게 풀어 나가게 할지를 정합니다.** 서로 다른 층위에 있기 때문에 "CO-STAR냐 Chain-of-Thought냐"는 잘못된 질문입니다. 둘을 동시에 쓸 수 있고, 보통은 그렇게 해야 합니다.',
+            '추론 모델에는 한 가지 주의할 점이 있습니다. [OpenAI의 추론 모델 가이드](https://developers.openai.com/api/docs/guides/reasoning-best-practices)는 이 모델들이 이미 내부에서 추론하므로 "think step by step"(단계별로 생각해) 같은 지시를 피하라고 권합니다. 대신 목표와 제약 조건을 제시하고, 직접 테스트해 효과가 확인될 때만 Chain-of-Thought 문구를 추가하십시오.',
             '가장 자주 만나게 되는 세 가지 추론 전략은 다음과 같습니다.',
           ],
           columns: ['전략', '적합한 용도', '핵심 아이디어'],
@@ -2263,15 +2323,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '다른 프레임워크가 더 적합하다는 명확한 신호:',
           ],
           items: [
-            'GPT-5.6와 Gemini 3.1 Pro 전반에서 고정 필드를 갖는 엄격한 JSON이 필요한 경우 — SPECS와 같은 명세 중심 프레임워크를 고려하십시오.',
+            'GPT-6.3 Astra와 Gemini 3.1 Pro 전반에서 고정 필드를 갖는 엄격한 JSON이 필요한 경우 — SPECS와 같은 명세 중심 프레임워크를 고려하십시오.',
             '엄격한 구조보다 발산적 옵션을 더 중시하면서 제품 포지셔닝 아이디어를 탐색하는 경우 — CRAFT를 고려하십시오.',
-            'Claude Opus 5의 복잡한 추론 실패를 디버깅하고 명시적인 단계별 사고가 필요한 경우 — TRACE 또는 chain-of-thought 스타일 프레임워크를 고려하십시오.',
+            'Claude Opus 5.5의 복잡한 추론 실패를 디버깅하고 명시적인 단계별 사고가 필요한 경우 — TRACE 또는 chain-of-thought 스타일 프레임워크를 고려하십시오.',
           ],
         },
         howPQHandlesFrameworks: {
           title: 'PromptQuorum이 프레임워크를 처리하는 방법',
           content: [
-            '**PromptQuorum은 주요 프롬프트 프레임워크, 자동 프레임워크 선택기, 커스텀 프레임워크 편집기를 포함하는 멀티 모델 AI 디스패치 도구로, 템플릿을 수동으로 관리할 필요가 없습니다.** PromptQuorum은 선택한 프레임워크로 구조화된 하나의 프롬프트를 GPT-5.6, Claude Opus 5, Gemini 3.1 Pro 및 Ollama나 LM Studio를 통한 로컬 모델에 동시에 전송할 수 있습니다.',
+            '**PromptQuorum은 주요 프롬프트 프레임워크, 자동 프레임워크 선택기, 커스텀 프레임워크 편집기를 포함하는 멀티 모델 AI 디스패치 도구로, 템플릿을 수동으로 관리할 필요가 없습니다.** PromptQuorum은 선택한 프레임워크로 구조화된 하나의 프롬프트를 GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro 및 Ollama나 LM Studio를 통한 로컬 모델에 동시에 전송할 수 있습니다.',
             'PromptQuorum 내에서 할 수 있는 작업:',
           ],
           items: [
@@ -2312,7 +2372,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '"이 데이터를 보고 어떻게 생각하시나요?"',
             '**[좋은 프롬프트]**',
             '"당신은 데이터 분석가입니다. 범위: EU 시장의 2026년 1분기 첨부 판매 데이터를 분석하십시오. 목적: VP of Sales가 2분기 계획 전에 알아야 할 세 가지 가장 중요한 트렌드를 파악하십시오. 예시: 각 인사이트를 항목당 한 문장씩 번호가 매겨진 결과로 구조화하십시오. 제약 조건: 데이터를 임의로 생성하지 마십시오. 지표가 없는 경우 \'데이터셋에 없음\'이라고 명시하십시오. 단계: 1) 전체 트렌드 설명, 2) 국가별 이상치 강조, 3) 각 결과에 대해 구체적인 실행 항목 하나씩 제안."',
-            'PromptQuorum에서는 이 구조를 재사용 가능한 프레임워크로 저장하고 GPT-5.6, Claude Opus 5, Gemini 3.1 Pro에 동시에 적용한 다음, 각 모델이 동일한 명세를 어떻게 처리하는지 비교할 수 있습니다.',
+            'PromptQuorum에서는 이 구조를 재사용 가능한 프레임워크로 저장하고 GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro에 동시에 적용한 다음, 각 모델이 동일한 명세를 어떻게 처리하는지 비교할 수 있습니다.',
           ],
         },
         conclusion: {
@@ -2335,7 +2395,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '**작업 유형을 프레임워크에 매핑하십시오: 추론(CoT), 명세(SPECS), 역할 기반(Persona), 구조화된 출력(JSON-mode), 다단계(Chaining).** 프레임워크마다 해결하는 문제가 다릅니다. CoT는 논리 추론에, SPECS는 구조화된 요구사항에, Persona는 어조/스타일에, JSON-mode는 데이터 추출에, Chaining은 다단계 워크플로우에 적합합니다.',
             '**동일한 프롬프트에 2~3개의 프레임워크를 테스트하고 출력을 비교하십시오.** \'이 문서를 요약해 주세요\'의 경우 CoT(먼저 추론한 다음 요약) vs. 직접 요약 vs. 프롬프트 체이닝(핵심 포인트 추출 → 종합)을 시도해 보십시오. 사용 사례에 가장 좋은 출력을 내는 방법을 확인하십시오.',
             '**복잡한 작업의 경우 프레임워크를 계층화하십시오: Persona로 어조를 설정하고, SPECS로 제약 조건을 정의하고, CoT로 엣지 케이스를 추론하십시오.** 하나의 프레임워크만 고수할 필요가 없습니다. 작업의 복잡성에 맞게 조합하십시오.',
-            '**라이브러리의 각 프롬프트에 프레임워크를 선택한 이유를 문서화하십시오.** 예: \'버그 분석에는 CoT를 사용합니다. 모델이 오류를 파악하기 전에 실행을 추적해야 하기 때문입니다. 코드 생성에는 SPECS를 사용합니다. 결정론적이고 제약 조건을 준수하는 출력이 필요하기 때문입니다.\'',
+            '**라이브러리의 각 프롬프트에 프레임워크를 선택한 이유를 문서화하십시오.** 예: \'버그 분석에는 CoT를 사용합니다. 모델이 오류를 파악하기 전에 실행을 추적해야 하기 때문입니다. 코드 생성에는 SPECS를 사용합니다. 일관되고 제약 조건을 준수하는 출력이 필요하기 때문입니다.\'',
             '**작업 요구사항이 변경되면 프레임워크 선택을 재검토하십시오.** 요약 작업이 \'사실 추출\'에서 \'세 가지 관점 종합\'으로 전환되면 직접 요약(더 빠름)에서 Chaining(더 세밀함)으로 이동할 수 있습니다. 프레임워크 선택은 반복적이며 영구적이지 않습니다.',
           ],
         },
@@ -2345,6 +2405,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '[CO-STAR 프롬프트 프레임워크](/ko/prompt-engineering/co-star-framework)',
             '[RISEN 프레임워크](/ko/prompt-engineering/risen-framework)',
             '[RTF 프레임워크: 역할, 과제, 형식](/ko/prompt-engineering/rtf-framework)',
+            '[APE 프레임워크: Analyze, Plan, Execute](/ko/prompt-engineering/ape-framework)',
             '[SPECS 프레임워크](/ko/prompt-engineering/specs-framework)',
             '[나만의 프롬프트 프레임워크 만들기](/ko/prompt-engineering/build-your-own-prompt-framework)',
             '[CRAFT 프레임워크](/ko/prompt-engineering/craft-framework)',
@@ -2358,13 +2419,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '자주 묻는 질문',
           faqs: [
             { q: '모든 작업에 가장 좋은 프롬프트 프레임워크는 무엇입니까?', a: '모든 경우에 통용되는 최고의 프레임워크는 없습니다. Chain-of-Thought는 추론에, ReAct는 도구 사용에, Tree-of-Thought는 복잡한 다단계 작업에 적합합니다. 특정 작업에 프레임워크를 테스트하여 최적의 적합성을 찾으십시오.' },
-            { q: '프롬프트 프레임워크는 Ollama 같은 로컬 LLM에서도 작동합니까?', a: '그렇습니다. 프레임워크는 GPT-5.6, Claude Opus 5, Gemini 3.1 Pro뿐만 아니라 Ollama나 LM Studio를 통한 로컬 모델에서도 작동합니다. 일부 복잡한 프레임워크(예: Tree-of-Thought)는 더 큰 로컬 모델(13B 이상)을 필요로 할 수 있습니다.' },
+            { q: '프롬프트 프레임워크는 Ollama 같은 로컬 LLM에서도 작동합니까?', a: '그렇습니다. 프레임워크는 GPT-6.3 Astra, Claude Opus 5.5, Gemini 3.1 Pro뿐만 아니라 Ollama나 LM Studio를 통한 로컬 모델에서도 작동합니다. 일부 복잡한 프레임워크(예: Tree-of-Thought)는 작은 로컬 모델에서는 잘 작동하지 않을 수 있습니다.' },
             { q: '같은 작업에 프레임워크를 전환할 수 있습니까?', a: '그렇습니다. 프레임워크 선택은 반복적입니다. Chain-of-Thought가 느린 결과를 낳으면 더 간단한 방법으로 전환하십시오. 출력이 충분한 세부 정보를 담지 못하면 Tree-of-Thought로 업그레이드하십시오. 결과를 바탕으로 테스트하고 반복하십시오.' },
             { q: '내 작업에 어떤 프레임워크가 가장 좋은지 어떻게 알 수 있습니까?', a: '작업 유형을 먼저 파악하십시오: 추론 깊이, 창의성, 속도, 정밀한 구조화 출력 중 무엇을 최적화하려고 합니까? 그런 다음 프레임워크에 매핑하십시오(추론에는 CoT, 창의성에는 CRAFT, 정밀도에는 SPECS). 2~3개의 프레임워크를 테스트하고 출력을 비교하십시오.' },
             { q: '하나의 프롬프트에 여러 프레임워크를 결합할 수 있습니까?', a: '그렇습니다. 프레임워크 계층화는 일반적입니다. CO-STAR로 맥락과 독자를 설정하고, Chain-of-Thought로 추론을 추가하고, SPECS로 출력 제약 조건을 지정하십시오. 핵심은 명확성입니다. 모델이 각 구성 요소를 이해할 수 있도록 하십시오.' },
             { q: '프레임워크 선택이 토큰 소비에 영향을 줍니까?', a: '그렇습니다. Tree-of-Thought와 같은 복잡한 프레임워크는 더 많은 추론 단계를 생성하여 더 많은 토큰이 소비됩니다. 직접 프롬프트와 같은 단순한 구조는 비용이 덜 들지만 더 낮은 품질의 결과를 낼 수 있습니다. 프레임워크 선택은 품질과 비용 간의 트레이드오프를 수반합니다.' },
             { q: '하나의 프레임워크를 고수해야 합니까, 아니면 번갈아 사용해야 합니까?', a: '두 가지 접근 방식을 혼합하십시오. 다양한 작업 유형에 대해 검증된 소수의 프레임워크(3~5개)를 구축하고 일관되게 사용하십시오. 그러나 작업 요구사항이나 모델 기능이 변경되면 선택을 재검토하십시오.' },
             { q: '프롬프트 프레임워크는 PromptQuorum의 자동 선택기와 어떤 관계입니까?', a: 'PromptQuorum의 선택기는 작업 설명을 분석하고 이를 기반으로 프레임워크를 추천합니다. 재정의하거나 대안을 테스트하거나 정확한 요구사항에 맞게 커스텀 프레임워크를 구축할 수 있습니다.' },
+            { q: '프롬프트 프레임워크란 무엇입니까?', a: '프롬프트 프레임워크는 역할, 맥락, 작업, 제약 조건, 출력 형식처럼 프롬프트를 보내기 전에 채우는 항목을 재사용할 수 있게 정리한 것입니다. 모델 기능이 아니라 작성용 체크리스트이므로 어떤 채팅 모델에서도 사용할 수 있습니다.' },
+            { q: '프롬프트 프레임워크와 프롬프트 템플릿은 어떻게 다릅니까?', a: '프레임워크는 CO-STAR의 Context, Objective, Audience처럼 프롬프트가 다뤄야 할 항목을 정해 줍니다. 템플릿은 반복 작업을 위해 완성해 둔 프롬프트로, 바꿔 넣을 자리가 있습니다. 프레임워크를 채워 템플릿을 만드는 경우가 많습니다.' },
           ],
         },
       },
