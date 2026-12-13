@@ -1,0 +1,653 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- LLM Farm is a free, MIT-licensed, open-source app for iOS and macOS that runs GGUF language models directly on the device via a Swift wrapper around [ggml](https://github.com/ggerganov/ggml) and llama.cpp. It was created by developer Artem Savkin (GitHub handle [guinmoon](https://github.com/guinmoon
+- LLM Farm review: the MIT-licensed GGUF app for iOS and macOS is off the App Store. What the developer said, how to build it, and what LoRA does today.
+- LLM Farm review 2026: the open-source iOS/macOS GGUF app is off the App Store and buildable from source only. Developer statement, build steps, LoRA status.
+- Technically comfortable iOS and macOS users who want an open-source, on-device GGUF runtime and are willing to build the app from source.
+- **LLM Farm is a free, open-source (MIT license) iOS and macOS app that runs GGUF language models on the device, and it currently cannot be installed from the App Store or TestFlight.** Built by developer Artem Savkin ([guinmoon](https://github.com/guinmoon) on GitHub), it has ${starsFor('en')('llm-f
+- Not from the App Store or TestFlight. The developer [stated on November 19, 2025](https://github.com/guinmoon/LLMFarm/issues/132) that there were problems with the developer account; no new store release has followed, and the project has had no update since January 30, 2026. You can build the open-s
+- Not installable from the App Store or TestFlight; the developer cited problems with the developer account.
+- No project update since January 30, 2026; the latest tagged release is 1.4.3 from January 27, 2025.
+- LoRA fine-tuning, merging and adapter loading are commented out in the public source code.
+- Runs GGUF models across 16+ architectures (LLaMA, Gemma, Qwen, Phi, Mixtral, DeepSeek and more) with a ggml/llama.cpp-based engine.
+- Does LoRA Fine-Tuning Work in LLM Farm?
+- The App Store listing is gone; the developer [cited problems with the developer account](https://github.com/guinmoon/LLMFarm/issues/132) and the README still says the app is "temporarily unavailable."
+- The wiki describes LoRA loading, fine-tuning and merging, but that code is commented out in the public source.
+- No app update since January 30, 2026. LLM Farm may be unmaintained: the last code change was on December 9, 2025 and the latest tagged release is 1.4.3 from January 27, 2025. Check the repository before relying on it.
+- This review is based on the public [GitHub repository](https://github.com/guinmoon/LLMFarm) (README, wiki, license, source code, issues and release history) and Apple\'s App Store listing status. PromptQuorum has not built or tested LLM Farm for this review; performance figures below are general loc
+- LLM Farm cannot currently be installed from the App Store or TestFlight. The former listing at `apps.apple.com/app/llm-farm/id6461209867` no longer resolves. To run the app, you have to build it from source with Xcode and sign it with your own Apple account.
+- LLM Farm supports many model architectures beyond the LLaMA family, including GPT-2, Starcoder, Falcon, MPT, Bloom, StableLM and RWKV, alongside multimodal vision-language models such as LLaVA and Moondream. Its wiki also describes LoRA tools; see the LoRA section below for what the current source c
+- The project is maintained independently rather than by a funded company. The [GitHub repository](https://github.com/guinmoon/LLMFarm) was created in June 2023 and has ${starsFor('en')('llm-farm')} stars. The developer [wrote in July 2025](https://github.com/guinmoon/LLMFarm/issues/129) that the proj
+- ${starsFor('en')('llm-farm')} GitHub stars and an issue tracker where store and TestFlight requests remain open.
+- Development pace: no update since January 30, 2026; no tagged release since version 1.4.3 (January 27, 2025).
+- **No. LLM Farm is not currently available from the Apple App Store, and its TestFlight beta does not accept new testers.** The app was first published on December 13, 2023. The former listing at `apps.apple.com/app/llm-farm/id6461209867` no longer resolves.
+- On [November 19, 2025 the developer wrote](https://github.com/guinmoon/LLMFarm/issues/132): "I have problems with my developer account, I will upload the app again as soon as I create a new one." No new store release has appeared since. The [README](https://github.com/guinmoon/LLMFarm) describes bot
+- App Store: no listing; Apple\'s lookup service returns no result for the app.
+- TestFlight: the [public invite link](https://testflight.apple.com/join/6SpPLIVM) says the beta is not accepting new testers.
+- Reason given: problems with the developer account, per the developer\'s GitHub comment. The date of removal is not published.
+- The old project domain llmfarm.space now shows a domain-for-sale page, so do not rely on older links to it.
+- **LLM Farm is not on the App Store, so running it means building the project from source with Xcode, which is a much higher bar than downloading an app.** The steps follow the project\'s [GitHub repository](https://github.com/guinmoon/LLMFarm) and the build configuration of its core library.
+- Build the llama.cpp XCFramework
+- The core library expects `llama.cpp/build-apple/llama.xcframework`, which is not committed. Run `build-xcframework.sh` inside `llmfarm_core.swift/llama.cpp`; it needs Xcode and CMake.
+- This assumes familiarity with Xcode and code signing. With a free Apple account, [provisioning profiles expire after 7 days](https://developer.apple.com/support/compare-memberships/) and you have to rebuild. If you do not want that, use a tap-to-install app such as PocketPal AI or Private LLM.
+- Older and niche architectures listed in the README
+- Minimum macOS version 13, per the project README; native macOS support alongside iOS/iPadOS is listed in the same codebase. The README says Metal does not work on Intel Macs.
+- **Build tooling:** Xcode is free but needs a Mac. A free Apple account signs builds that [expire after 7 days](https://developer.apple.com/support/compare-memberships/) (up to 3 apps per device); the Apple Developer Program costs [US$99 per year](https://developer.apple.com/programs/whats-included/)
+- **Broad architecture support.** The README lists more than 16 model architectures, including Starcoder, Falcon, MPT, Bloom, RWKV and GPTNeoX.
+- **Model setting templates and context restoration.** Saved configurations per model, and the ability to restore a conversation\'s context state rather than reprocessing it from scratch. The core library README marks context-state restore as not done.
+- Does LoRA Fine-Tuning Work in LLM Farm?
+- **The project wiki describes LoRA adapter loading, fine-tuning and merging, but the public source code does not run them.** In the [core library](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift) the fine-tune and export functions are commented out, 
+- The [wiki page](https://github.com/guinmoon/LLMFarm/wiki/lora) is still online and describes a `lora_adapters` folder, FineTune and Merge Lora menus, and training limited to about 3B-parameter models on iOS. The app\'s chat settings still list adapter files, and the fine-tune screens exist in the co
+- Do not choose LLM Farm for on-device fine-tuning unless you are ready to restore that code yourself.
+- Adapter files can still be selected in chat settings, but the code that applies them is commented out.
+- Wiki statement for the earlier implementation: memory mapping cannot be used with an adapter, so RAM use is higher.
+- For a current fine-tuning workflow, train on a computer and load a merged GGUF model on the phone.
+- This is a reading of the public source code. PromptQuorum has not built the app, so it has not observed the behaviour at runtime.
+- On iPhone, iPad and Apple Silicon Macs, LLM Farm uses Metal acceleration for inference, which generally improves speed over CPU-only execution on Apple Silicon hardware. The app requires iOS 16 or macOS 13 as a minimum, per the project README, so older devices that cannot run those OS versions canno
+- Larger than 3B parameters: the wiki says the Extended Virtual Addressing and increased memory limit entitlements are needed, or the app may crash.
+- **Developers who want to study or restore the LoRA code.** The fine-tune and export sources are still in the repository, although they are commented out.
+- **Users who want a wide choice of model architectures on a mobile device.** The README lists more than 16, including niche ones (RWKV, Mamba, GPTNeoX).
+- **Anyone who does not want to build an iOS or macOS app from source.** This is the biggest reason to skip LLM Farm: there is no App Store install and TestFlight takes no new testers.
+- **Users who need a maintained app.** There has been no update since January 30, 2026 and no tagged release since January 2025.
+- **Users who need support or a defined roadmap.** LLM Farm is maintained by one developer, who has not given a date for a return to the App Store.
+- Paid, one-time (US $4.99); closed source
+- iPhone/iPad/Mac (Apple only)
+- App Store, tap-to-install
+- [Locally AI](/power-local-llm/locally-ai-review)
+- Paid store app / free limited APK
+- App Store (US $19.99), Google Play or the developer\'s APK
+- Availability changes often in this category. Check each project\'s own page before assuming a link or price is still current.
+- Not as an installable app. The source code is public on GitHub, but there is no App Store listing, TestFlight takes no new testers, and the project has had no update since January 30, 2026. The only route is building it from source in Xcode.
+- The developer [wrote on November 19, 2025](https://github.com/guinmoon/LLMFarm/issues/132) that there were problems with the developer account and that the app would be uploaded again after a new account was created. Apple has not published a statement, and the removal date is not documented.
+- Not with the public source code as it stands. The wiki describes LoRA loading, fine-tuning and merging, but the functions that do this are commented out in the core library. PromptQuorum has not built the app to observe this at runtime.
+- Clone the [repository](https://github.com/guinmoon/LLMFarm) with `git clone --recurse-submodules`, build the llama.cpp XCFramework with `build-xcframework.sh` (needs Xcode and CMake), open the project in Xcode, sign it with your own Apple account and build it for your device.
+- PocketPal AI and LLM Farm are both free and MIT-licensed, but PocketPal AI installs from the App Store and Google Play and is actively updated, while LLM Farm has to be built from source and has had no update since January 30, 2026. Private LLM is paid and closed source. See the comparison table abo
+- Does LLM Farm work on iPad?
+- Yes, the project targets iPhone, iPad and Mac, with iOS 16 or macOS 13 as the stated minimum. There is no App Store install, so on an iPad you also have to build it from source in Xcode on a Mac.
+- Can I download LLM Farm as a TestFlight build or IPA?
+- Not from an official source PromptQuorum could confirm. The TestFlight invite takes no new testers and GitHub releases from version 1.0 on contain no app files. Be careful with IPA files from third-party sites: you cannot check what they contain.
+- Why does a model fail to load or crash in LLM Farm?
+- The project wiki names three causes: the wrong inference type in chat settings or an old model format (load error), too small a context size (eval error), and too little memory (crash). Try a smaller quantized model first.
+- LLM Farm is an open-source GGUF client with support for many model architectures, but it is hard to recommend today. It is off the App Store and TestFlight, the project has had no update since January 30, 2026, and the LoRA tools its wiki describes are commented out in the public source. It still ma
+- [GitHub issue #132: "Where is the app"](https://github.com/guinmoon/LLMFarm/issues/132): the developer\'s statement of November 19, 2025 about the developer account.
+- [LLM Farm TestFlight invite](https://testflight.apple.com/join/6SpPLIVM): the beta does not accept new testers.
+- [llmfarm_core.swift: LLaMA_FineTune.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift) and [LLaMa.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMa.swift): the commented-out LoRA code.
+- [Apple: compare memberships](https://developer.apple.com/support/compare-memberships/) and [Developer Program](https://developer.apple.com/programs/whats-included/): signing limits and the yearly fee.
+- LLM Farm review: the MIT-licensed GGUF app for iOS and macOS is off the App Store. What the developer said, how to build it, and what LoRA does today.
+- LLM Farm ist eine kostenlose, quelloffene App unter MIT-Lizenz für iOS und macOS, die GGUF-Sprachmodelle über einen Swift-Wrapper um [ggml](https://github.com/ggerganov/ggml) und llama.cpp direkt auf dem Gerät ausführt. Entwickelt hat sie Artem Savkin (auf GitHub [guinmoon](https://github.com/guinmo
+- LLM-Farm-Test: Die MIT-lizenzierte GGUF-App für iOS und macOS fehlt im App Store. Was der Entwickler sagt, wie man sie baut und was LoRA heute kann.
+- LLM-Farm-Rezension 2026: Die quelloffene GGUF-App für iOS und macOS fehlt im App Store. Aussage des Entwicklers, Build-Schritte und LoRA-Stand.
+- Technisch versierte iOS- und macOS-Nutzer, die eine quelloffene GGUF-Runtime auf dem Gerät möchten und bereit sind, die App selbst zu bauen.
+- **LLM Farm ist eine kostenlose, quelloffene (MIT-Lizenz) App für iOS und macOS, die GGUF-Sprachmodelle auf dem Gerät ausführt, und sie lässt sich derzeit weder über den App Store noch über TestFlight installieren.** Entwickelt von Artem Savkin ([guinmoon](https://github.com/guinmoon) auf GitHub), ha
+- Nicht über den App Store oder TestFlight. Der Entwickler [erklärte am 19. November 2025](https://github.com/guinmoon/LLMFarm/issues/132), es gebe Probleme mit dem Entwicklerkonto; seitdem ist keine neue Store-Version erschienen, und seit dem 30. Januar 2026 gab es kein Update. Mit Mac und Apple-Acco
+- Nicht über App Store oder TestFlight installierbar; der Entwickler nannte Probleme mit dem Entwicklerkonto.
+- Seit dem 30. Januar 2026 kein Projekt-Update; die letzte getaggte Version ist 1.4.3 vom 27. Januar 2025.
+- LoRA-Finetuning, Zusammenführen und Laden von Adaptern sind im öffentlichen Quellcode auskommentiert.
+- Führt GGUF-Modelle aus mehr als 16 Architekturen aus (LLaMA, Gemma, Qwen, Phi, Mixtral, DeepSeek und weitere), mit einer ggml/llama.cpp-basierten Engine.
+- Funktioniert LoRA-Finetuning in LLM Farm?
+- Der App-Store-Eintrag ist weg; der Entwickler [nannte Probleme mit dem Entwicklerkonto](https://github.com/guinmoon/LLMFarm/issues/132), und das README bezeichnet die App weiterhin als „vorübergehend nicht verfügbar“.
+- Das Wiki beschreibt das Laden, Finetuning und Zusammenführen von LoRA, doch dieser Code ist im öffentlichen Quelltext auskommentiert.
+- Seit dem 30. Januar 2026 kein App-Update. LLM Farm wird möglicherweise nicht mehr gepflegt: Die letzte Codeänderung stammt vom 9. Dezember 2025, die letzte getaggte Version ist 1.4.3 vom 27. Januar 2025. Prüfen Sie das Repository, bevor Sie sich darauf verlassen.
+- Diese Rezension stützt sich auf das öffentliche [GitHub-Repository](https://github.com/guinmoon/LLMFarm) (README, Wiki, Lizenz, Quellcode, Issues und Versionsverlauf) und den Status im Apple App Store. PromptQuorum hat LLM Farm für diese Rezension weder gebaut noch getestet; die Leistungsangaben unt
+- LLM Farm lässt sich derzeit weder aus dem App Store noch über TestFlight installieren. Der frühere Eintrag unter `apps.apple.com/app/llm-farm/id6461209867` ist nicht mehr erreichbar. Sie müssen die App aus dem Quellcode mit Xcode bauen und mit Ihrem eigenen Apple-Account signieren.
+- LLM Farm unterstützt viele Modellarchitekturen jenseits der LLaMA-Familie, darunter GPT-2, Starcoder, Falcon, MPT, Bloom, StableLM und RWKV, dazu multimodale Vision-Language-Modelle wie LLaVA und Moondream. Das Wiki beschreibt außerdem LoRA-Werkzeuge; was der aktuelle Quellcode davon enthält, steht 
+- Das Projekt wird unabhängig gepflegt, nicht von einem finanzierten Unternehmen. Das [GitHub-Repository](https://github.com/guinmoon/LLMFarm) wurde im Juni 2023 angelegt und hat ${starsFor('de')('llm-farm')} Sterne. Der Entwickler [schrieb im Juli 2025](https://github.com/guinmoon/LLMFarm/issues/129)
+- ${starsFor('de')('llm-farm')} GitHub-Sterne und ein Issue-Tracker, in dem Anfragen zu Store und TestFlight offen sind.
+- Entwicklungstempo: seit dem 30. Januar 2026 kein Update; keine getaggte Version seit 1.4.3 (27. Januar 2025).
+- **Nein. LLM Farm ist derzeit nicht im Apple App Store erhältlich, und die TestFlight-Beta nimmt keine neuen Tester auf.** Die App erschien erstmals am 13. Dezember 2023. Der frühere Eintrag unter `apps.apple.com/app/llm-farm/id6461209867` ist nicht mehr erreichbar.
+- Am [19. November 2025 schrieb der Entwickler](https://github.com/guinmoon/LLMFarm/issues/132): „I have problems with my developer account, I will upload the app again as soon as I create a new one.“ Sinngemäß: Es gibt Probleme mit dem Entwicklerkonto, die App wird nach Anlage eines neuen Kontos wied
+- App Store: kein Eintrag; Apples Abfragedienst liefert für die App kein Ergebnis.
+- TestFlight: Der [öffentliche Einladungslink](https://testflight.apple.com/join/6SpPLIVM) meldet, dass die Beta keine neuen Tester aufnimmt.
+- Genannter Grund: Probleme mit dem Entwicklerkonto laut GitHub-Kommentar des Entwicklers. Das Entfernungsdatum ist nicht veröffentlicht.
+- Die alte Projektdomain llmfarm.space zeigt jetzt eine Verkaufsseite; verlassen Sie sich nicht auf ältere Links dorthin.
+- **LLM Farm ist nicht im App Store, Sie müssen das Projekt also mit Xcode aus dem Quellcode bauen, was deutlich aufwendiger ist als ein App-Download.** Die Schritte folgen dem [GitHub-Repository](https://github.com/guinmoon/LLMFarm) und der Build-Konfiguration der Kernbibliothek.
+- Das llama.cpp-XCFramework bauen
+- Die Kernbibliothek erwartet `llama.cpp/build-apple/llama.xcframework`, das nicht eingecheckt ist. Führen Sie `build-xcframework.sh` in `llmfarm_core.swift/llama.cpp` aus; dafür sind Xcode und CMake nötig.
+- Vorausgesetzt werden Kenntnisse in Xcode und Code-Signierung. Mit kostenlosem Apple-Account [laufen Provisioning-Profile nach 7 Tagen ab](https://developer.apple.com/support/compare-memberships/), dann müssen Sie neu bauen. Wenn Sie das nicht möchten, nehmen Sie eine direkt installierbare App wie Po
+- Ältere und Nischen-Architekturen laut README
+- Mindestens macOS 13 laut Projekt-README; native macOS-Unterstützung neben iOS/iPadOS ist in derselben Codebasis vorhanden. Laut README funktioniert Metal nicht auf Intel-Macs.
+- **Build-Werkzeuge:** Xcode ist kostenlos, braucht aber einen Mac. Mit kostenlosem Apple-Account laufen Builds [nach 7 Tagen ab](https://developer.apple.com/support/compare-memberships/) (bis zu 3 Apps pro Gerät); das Apple Developer Program kostet [99 US-Dollar pro Jahr](https://developer.apple.com/
+- **Breite Architekturunterstützung.** Die README nennt mehr als 16 Modellarchitekturen, darunter Starcoder, Falcon, MPT, Bloom, RWKV und GPTNeoX.
+- **Modell-Einstellungsvorlagen und Kontext-Wiederherstellung.** Gespeicherte Konfigurationen pro Modell sowie die Möglichkeit, den Kontextzustand einer Unterhaltung wiederherzustellen, statt ihn neu zu verarbeiten. Die README der Kernbibliothek führt die Wiederherstellung des Kontextzustands als nich
+- Funktioniert LoRA-Finetuning in LLM Farm?
+- **Das Projekt-Wiki beschreibt das Laden, Finetuning und Zusammenführen von LoRA-Adaptern, doch der öffentliche Quellcode führt diese Funktionen nicht aus.** In der [Kernbibliothek](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift) sind Finetuning- un
+- Die [Wiki-Seite](https://github.com/guinmoon/LLMFarm/wiki/lora) ist weiterhin online und beschreibt einen Ordner `lora_adapters`, die Menüs FineTune und Merge Lora sowie ein Training, das auf iOS auf Modelle mit etwa 3B Parametern begrenzt ist. Die Chat-Einstellungen listen weiterhin Adapterdateien,
+- Wählen Sie LLM Farm nicht für Finetuning auf dem Gerät, sofern Sie den Code nicht selbst wiederherstellen wollen.
+- Adapterdateien lassen sich in den Chat-Einstellungen wählen, der Code zu ihrer Anwendung ist jedoch auskommentiert.
+- Angabe im Wiki zur früheren Umsetzung: Mit Adapter ist kein Memory Mapping möglich, der RAM-Bedarf steigt.
+- Für aktuelles Finetuning: am Computer trainieren und ein zusammengeführtes GGUF-Modell auf dem Telefon laden.
+- Dies beruht auf dem Lesen des öffentlichen Quellcodes. PromptQuorum hat die App nicht gebaut und das Verhalten nicht zur Laufzeit beobachtet.
+- Auf iPhone, iPad und Macs mit Apple Silicon nutzt LLM Farm Metal-Beschleunigung für die Inferenz, was die Geschwindigkeit gegenüber reiner CPU-Ausführung auf Apple-Silicon-Hardware in der Regel verbessert. Die App benötigt laut Projekt-README mindestens iOS 16 oder macOS 13 — ältere Geräte, die dies
+- Größer als 3B Parameter: Laut Wiki sind die Entitlements Extended Virtual Addressing und Increased Memory Limit nötig, sonst kann die App abstürzen.
+- **Entwickler, die den LoRA-Code studieren oder wiederherstellen möchten.** Die Quellen für Finetuning und Export liegen im Repository, sind aber auskommentiert.
+- **Nutzer, die auf einem Mobilgerät viele Modellarchitekturen wollen.** Die README nennt mehr als 16, auch Nischen-Architekturen (RWKV, Mamba, GPTNeoX).
+- **Alle, die keine iOS- oder macOS-App aus dem Quellcode bauen möchten.** Das ist der wichtigste Grund gegen LLM Farm: keine App-Store-Installation, und TestFlight nimmt keine neuen Tester auf.
+- **Nutzer, die eine gepflegte App brauchen.** Seit dem 30. Januar 2026 gab es kein Update und seit Januar 2025 keine getaggte Version.
+- **Nutzer, die Support oder eine Roadmap brauchen.** LLM Farm wird von einem Entwickler gepflegt, der keinen Termin für eine Rückkehr in den App Store genannt hat.
+- Einmalkauf (USA: 4,99 $); Closed Source
+- iPhone/iPad/Mac (nur Apple)
+- App Store, direkt installierbar
+- [Locally AI](/de/power-local-llm/locally-ai-review)
+- Kaufversion / kostenlose APK mit Limits
+- App Store (USA: 19,99 $), Google Play oder APK des Entwicklers
+- Die Verfügbarkeit ändert sich in dieser Kategorie häufig. Prüfen Sie die Seite des jeweiligen Projekts, bevor Sie Link oder Preis als aktuell annehmen.
+- Nicht als installierbare App. Der Quellcode liegt öffentlich auf GitHub, aber es gibt keinen App-Store-Eintrag, TestFlight nimmt keine neuen Tester auf, und seit dem 30. Januar 2026 gab es kein Update. Es bleibt nur der Eigenbau in Xcode.
+- Der Entwickler [schrieb am 19. November 2025](https://github.com/guinmoon/LLMFarm/issues/132), es gebe Probleme mit dem Entwicklerkonto und die App werde nach Anlage eines neuen Kontos wieder hochgeladen. Von Apple gibt es keine veröffentlichte Erklärung, und das Entfernungsdatum ist nicht dokumenti
+- Nicht mit dem öffentlichen Quellcode in seinem jetzigen Stand. Das Wiki beschreibt LoRA-Laden, Finetuning und Zusammenführen, aber die zuständigen Funktionen der Kernbibliothek sind auskommentiert. PromptQuorum hat die App nicht gebaut und das nicht zur Laufzeit beobachtet.
+- Klonen Sie das [Repository](https://github.com/guinmoon/LLMFarm) mit `git clone --recurse-submodules`, bauen Sie das llama.cpp-XCFramework mit `build-xcframework.sh` (Xcode und CMake nötig), öffnen Sie das Projekt in Xcode, signieren Sie es mit Ihrem Apple-Account und bauen Sie es für Ihr Gerät.
+- PocketPal AI und LLM Farm sind beide kostenlos und MIT-lizenziert. PocketPal AI lässt sich jedoch aus App Store und Google Play installieren und wird laufend aktualisiert, LLM Farm muss aus dem Quellcode gebaut werden und hat seit dem 30. Januar 2026 kein Update. Private LLM ist kostenpflichtig und 
+- Läuft LLM Farm auf dem iPad?
+- Ja, das Projekt zielt auf iPhone, iPad und Mac, als Mindestversion sind iOS 16 bzw. macOS 13 angegeben. Eine Installation aus dem App Store gibt es nicht, auch auf dem iPad müssen Sie die App auf einem Mac mit Xcode bauen.
+- Kann ich LLM Farm über TestFlight oder als IPA herunterladen?
+- Aus keiner offiziellen Quelle, die PromptQuorum bestätigen konnte. Die TestFlight-Einladung nimmt keine neuen Tester auf, und die GitHub-Releases ab Version 1.0 enthalten keine App-Dateien. Vorsicht bei IPA-Dateien von Drittseiten: Ihr Inhalt lässt sich nicht prüfen.
+- Warum lädt ein Modell nicht oder stürzt LLM Farm ab?
+- Das Projekt-Wiki nennt drei Ursachen: falscher Inferenztyp in den Chat-Einstellungen oder altes Modellformat (Ladefehler), zu kleine Kontextgröße (Eval-Fehler) und zu wenig Speicher (Absturz). Probieren Sie zuerst ein kleineres quantisiertes Modell.
+- LLM Farm ist ein quelloffener GGUF-Client mit Unterstützung vieler Modellarchitekturen, derzeit aber schwer zu empfehlen. Die App fehlt in App Store und TestFlight, das Projekt hat seit dem 30. Januar 2026 kein Update, und die im Wiki beschriebenen LoRA-Werkzeuge sind im öffentlichen Quellcode ausko
+- [GitHub-Issue #132: „Where is the app“](https://github.com/guinmoon/LLMFarm/issues/132): Aussage des Entwicklers vom 19. November 2025 zum Entwicklerkonto.
+- [TestFlight-Einladung für LLM Farm](https://testflight.apple.com/join/6SpPLIVM): Die Beta nimmt keine neuen Tester auf.
+- [llmfarm_core.swift: LLaMA_FineTune.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift) und [LLaMa.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMa.swift): der auskommentierte LoRA-Code.
+- [Apple: Mitgliedschaften im Vergleich](https://developer.apple.com/support/compare-memberships/) und [Developer Program](https://developer.apple.com/programs/whats-included/): Signierlimits und Jahresgebühr.
+- LLM-Farm-Test: Die MIT-lizenzierte GGUF-App für iOS und macOS fehlt im App Store. Was der Entwickler sagt, wie man sie baut und was LoRA heute kann.
+- LLM Farm est une application gratuite et open source (licence MIT) pour iOS et macOS qui exécute des modèles de langage GGUF directement sur l\'appareil, via une surcouche Swift autour de [ggml](https://github.com/ggerganov/ggml) et llama.cpp. Créée par Artem Savkin ([guinmoon](https://github.com/gu
+- Avis LLM Farm : l\'app GGUF sous licence MIT pour iOS et macOS n\'est plus sur l\'App Store. Explication du développeur, compilation et état de LoRA.
+- Avis LLM Farm 2026 : l\'app GGUF open source a quitté l\'App Store et se compile depuis les sources. Explication du développeur et état de LoRA.
+- Utilisateurs iOS et macOS à l\'aise techniquement qui veulent un moteur GGUF open source sur l\'appareil et acceptent de compiler l\'application.
+- **LLM Farm est une application gratuite et open source (licence MIT) pour iOS et macOS qui exécute des modèles GGUF sur l'appareil, et elle ne peut actuellement être installée ni depuis l'App Store ni via TestFlight.** Développée par Artem Savkin ([guinmoon](https://github.com/guinmoon) sur GitHub),
+- Pas depuis l\'App Store ni TestFlight. Le développeur [a indiqué le 19 novembre 2025](https://github.com/guinmoon/LLMFarm/issues/132) des problèmes avec son compte développeur ; aucune nouvelle version n\'a suivi et le projet n\'a plus été mis à jour depuis le 30 janvier 2026. Avec un Mac et un comp
+- Impossible à installer via l\'App Store ou TestFlight ; le développeur a invoqué des problèmes de compte développeur.
+- Aucune mise à jour du projet depuis le 30 janvier 2026 ; dernière version étiquetée : 1.4.3 du 27 janvier 2025.
+- Le fine-tuning LoRA, la fusion et le chargement d\'adaptateurs sont mis en commentaire dans le code public.
+- Exécute des modèles GGUF de plus de 16 architectures (LLaMA, Gemma, Qwen, Phi, Mixtral, DeepSeek, etc.) avec un moteur fondé sur ggml/llama.cpp.
+- Le fine-tuning LoRA fonctionne-t-il dans LLM Farm ?
+- La fiche App Store a disparu ; le développeur [a invoqué des problèmes de compte développeur](https://github.com/guinmoon/LLMFarm/issues/132) et le README indique toujours que l\'app est « temporairement indisponible ».
+- Le wiki décrit le chargement, le fine-tuning et la fusion LoRA, mais ce code est mis en commentaire dans les sources publiques.
+- Aucune mise à jour de l\'application depuis le 30 janvier 2026. LLM Farm n\'est peut-être plus maintenue : la dernière modification du code date du 9 décembre 2025 et la dernière version étiquetée est la 1.4.3 du 27 janvier 2025. Consultez le dépôt avant de vous y fier.
+- Cet avis s\'appuie sur le [dépôt GitHub](https://github.com/guinmoon/LLMFarm) public (README, wiki, licence, code source, tickets, versions) et sur l\'état de la fiche App Store. PromptQuorum n\'a ni compilé ni testé LLM Farm pour cet avis ; les chiffres de performance ci-dessous sont des repères gé
+- LLM Farm ne peut actuellement être installée ni depuis l\'App Store ni via TestFlight. L\'ancienne fiche `apps.apple.com/app/llm-farm/id6461209867` ne répond plus. Il faut compiler l\'application avec Xcode et la signer avec votre propre compte Apple.
+- LLM Farm prend en charge de nombreuses architectures au-delà de la famille LLaMA, dont GPT-2, Starcoder, Falcon, MPT, Bloom, StableLM et RWKV, ainsi que des modèles multimodaux comme LLaVA et Moondream. Son wiki décrit aussi des outils LoRA ; la section LoRA ci-dessous indique ce que contient le cod
+- Le projet est maintenu de manière indépendante, sans entreprise financée derrière lui. Le [dépôt GitHub](https://github.com/guinmoon/LLMFarm), créé en juin 2023, compte ${starsFor('fr')('llm-farm')} étoiles. Le développeur [a écrit en juillet 2025](https://github.com/guinmoon/LLMFarm/issues/129) que
+- ${starsFor('fr')('llm-farm')} étoiles GitHub et un suivi des tickets où les demandes sur la boutique et TestFlight restent ouvertes.
+- Rythme de développement : aucune mise à jour depuis le 30 janvier 2026 ; aucune version étiquetée depuis la 1.4.3 (27 janvier 2025).
+- **Non. LLM Farm n\'est actuellement pas disponible sur l\'App Store d\'Apple, et sa bêta TestFlight n\'accepte plus de nouveaux testeurs.** L\'application a été publiée pour la première fois le 13 décembre 2023. L\'ancienne fiche `apps.apple.com/app/llm-farm/id6461209867` ne répond plus.
+- Le [19 novembre 2025, le développeur a écrit](https://github.com/guinmoon/LLMFarm/issues/132) : « I have problems with my developer account, I will upload the app again as soon as I create a new one. » Autrement dit, des problèmes de compte développeur et une nouvelle mise en ligne après création d\
+- App Store : aucune fiche ; le service de recherche d\'Apple ne renvoie aucun résultat pour l\'application.
+- TestFlight : le [lien d\'invitation public](https://testflight.apple.com/join/6SpPLIVM) indique que la bêta n\'accepte pas de nouveaux testeurs.
+- Motif donné : des problèmes de compte développeur, selon le commentaire GitHub du développeur. La date de retrait n\'est pas publiée.
+- L\'ancien domaine llmfarm.space affiche désormais une page de vente de domaine : ne vous fiez pas aux anciens liens.
+- **LLM Farm n\'est pas sur l\'App Store : pour l\'utiliser, il faut compiler le projet avec Xcode, ce qui est bien plus exigeant que télécharger une application.** Les étapes suivent le [dépôt GitHub](https://github.com/guinmoon/LLMFarm) et la configuration de compilation de sa bibliothèque centrale.
+- Compiler le XCFramework de llama.cpp
+- La bibliothèque centrale attend `llama.cpp/build-apple/llama.xcframework`, qui n\'est pas versionné. Lancez `build-xcframework.sh` dans `llmfarm_core.swift/llama.cpp` ; Xcode et CMake sont requis.
+- Cela suppose de connaître Xcode et la signature de code. Avec un compte Apple gratuit, les [profils de provisionnement expirent après 7 jours](https://developer.apple.com/support/compare-memberships/) et il faut recompiler. Sinon, préférez une application installable directement, comme PocketPal AI 
+- Architectures anciennes et de niche citées dans le README
+- macOS 13 minimum, selon le README du projet ; une prise en charge native de macOS aux côtés d\'iOS/iPadOS figure dans la même base de code. Selon le README, Metal ne fonctionne pas sur les Mac Intel.
+- **Outils de compilation :** Xcode est gratuit mais nécessite un Mac. Avec un compte gratuit, les builds [expirent après 7 jours](https://developer.apple.com/support/compare-memberships/) (jusqu\'à 3 apps par appareil) ; l\'Apple Developer Program coûte [99 $ US par an](https://developer.apple.com/pr
+- **Large prise en charge d\'architectures.** Le README cite plus de 16 architectures, dont Starcoder, Falcon, MPT, Bloom, RWKV et GPTNeoX.
+- **Modèles de paramètres et restauration de contexte.** Configurations enregistrées par modèle, et possibilité de restaurer l\'état de contexte d\'une conversation plutôt que de le retraiter depuis le début. Le README de la bibliothèque centrale indique que la restauration de l\'état du contexte n\'e
+- Le fine-tuning LoRA fonctionne-t-il dans LLM Farm ?
+- **Le wiki du projet décrit le chargement, le fine-tuning et la fusion d\'adaptateurs LoRA, mais le code source public ne les exécute pas.** Dans la [bibliothèque centrale](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift), les fonctions de fine-tunin
+- La [page du wiki](https://github.com/guinmoon/LLMFarm/wiki/lora) reste en ligne : elle décrit un dossier `lora_adapters`, des menus FineTune et Merge Lora, et un entraînement limité sur iOS à des modèles d\'environ 3B paramètres. Les réglages de chat listent toujours les fichiers d\'adaptateurs, et 
+- Ne choisissez pas LLM Farm pour le fine-tuning sur l\'appareil, sauf si vous comptez rétablir ce code vous-même.
+- Les fichiers d\'adaptateurs restent sélectionnables dans les réglages, mais le code qui les applique est en commentaire.
+- Selon le wiki, pour l\'ancienne implémentation : pas de memory mapping avec un adaptateur, donc plus de RAM.
+- Pour un fine-tuning actuel, entraînez sur ordinateur puis chargez un modèle GGUF fusionné sur le téléphone.
+- Ce constat vient de la lecture du code public. PromptQuorum n\'a pas compilé l\'application et n\'a pas observé son comportement à l\'exécution.
+- Sur iPhone, iPad et Mac Apple Silicon, LLM Farm utilise l\'accélération Metal pour l\'inférence, ce qui améliore généralement la vitesse par rapport à une exécution CPU seule sur du matériel Apple Silicon. L\'app nécessite au minimum iOS 16 ou macOS 13, selon le README du projet ; les appareils plus
+- Au-delà de 3B paramètres : selon le wiki, les entitlements Extended Virtual Addressing et mémoire étendue sont nécessaires, sinon risque de plantage.
+- **Les développeurs qui veulent étudier ou rétablir le code LoRA.** Les sources du fine-tuning et de l\'export sont dans le dépôt, mais mises en commentaire.
+- **Les utilisateurs qui veulent un large choix d\'architectures sur mobile.** Le README en cite plus de 16, dont des architectures de niche (RWKV, Mamba, GPTNeoX).
+- **Toute personne qui ne veut pas compiler une application iOS ou macOS.** C\'est la principale raison d\'écarter LLM Farm : pas d\'installation par l\'App Store et TestFlight fermé aux nouveaux testeurs.
+- **Les utilisateurs qui ont besoin d\'une application maintenue.** Aucune mise à jour depuis le 30 janvier 2026 et aucune version étiquetée depuis janvier 2025.
+- **Les utilisateurs qui ont besoin d\'assistance ou d\'une feuille de route.** LLM Farm est maintenue par un seul développeur, qui n\'a pas donné de date de retour sur l\'App Store.
+- Achat unique (États-Unis : 4,99 $) ; closed source
+- iPhone/iPad/Mac (Apple uniquement)
+- App Store, installation directe
+- [Locally AI](/fr/power-local-llm/locally-ai-review)
+- App payante / APK gratuit limité
+- App Store (États-Unis : 19,99 $), Google Play ou APK de l\'éditeur
+- La disponibilité change souvent dans cette catégorie. Vérifiez la page de chaque projet avant de considérer un lien ou un prix comme actuel.
+- Pas sous forme d\'application installable. Le code est public sur GitHub, mais il n\'y a pas de fiche App Store, TestFlight n\'accepte plus de testeurs et le projet n\'a pas été mis à jour depuis le 30 janvier 2026. Il reste la compilation dans Xcode.
+- Le développeur [a écrit le 19 novembre 2025](https://github.com/guinmoon/LLMFarm/issues/132) qu\'il avait des problèmes avec son compte développeur et qu\'il republierait l\'application après en avoir créé un nouveau. Apple n\'a rien publié, et la date de retrait n\'est pas documentée.
+- Pas avec le code public en l\'état. Le wiki décrit le chargement, le fine-tuning et la fusion LoRA, mais les fonctions correspondantes sont mises en commentaire dans la bibliothèque centrale. PromptQuorum n\'a pas compilé l\'application pour l\'observer à l\'exécution.
+- Clonez le [dépôt](https://github.com/guinmoon/LLMFarm) avec `git clone --recurse-submodules`, compilez le XCFramework de llama.cpp avec `build-xcframework.sh` (Xcode et CMake requis), ouvrez le projet dans Xcode, signez-le avec votre compte Apple et compilez-le pour votre appareil.
+- PocketPal AI et LLM Farm sont tous deux gratuits et sous licence MIT, mais PocketPal AI s\'installe depuis l\'App Store et Google Play et reste mis à jour, alors que LLM Farm doit être compilée et n\'a plus été mise à jour depuis le 30 janvier 2026. Private LLM est payante et closed source. Voir le 
+- LLM Farm fonctionne-t-elle sur iPad ?
+- Oui, le projet vise iPhone, iPad et Mac, avec iOS 16 ou macOS 13 au minimum. Faute d\'installation par l\'App Store, il faut aussi, pour un iPad, compiler l\'application sur un Mac avec Xcode.
+- Peut-on télécharger LLM Farm via TestFlight ou en IPA ?
+- Pas depuis une source officielle que PromptQuorum ait pu confirmer. L\'invitation TestFlight n\'accepte plus de testeurs et les releases GitHub à partir de la version 1.0 ne contiennent pas de fichier d\'application. Méfiez-vous des IPA de sites tiers : leur contenu est invérifiable.
+- Pourquoi un modèle ne se charge-t-il pas ou l\'application plante-t-elle ?
+- Le wiki du projet cite trois causes : mauvais type d\'inférence dans les réglages ou ancien format de modèle (erreur de chargement), contexte trop petit (erreur d\'évaluation) et mémoire insuffisante (plantage). Essayez d\'abord un modèle quantifié plus petit.
+- LLM Farm est un client GGUF open source qui prend en charge de nombreuses architectures, mais elle est aujourd\'hui difficile à recommander. Elle est absente de l\'App Store et de TestFlight, le projet n\'a pas été mis à jour depuis le 30 janvier 2026 et les outils LoRA décrits dans le wiki sont mis
+- [Ticket GitHub #132 « Where is the app »](https://github.com/guinmoon/LLMFarm/issues/132) : déclaration du développeur du 19 novembre 2025 sur son compte.
+- [Invitation TestFlight de LLM Farm](https://testflight.apple.com/join/6SpPLIVM) : la bêta n\'accepte pas de nouveaux testeurs.
+- [llmfarm_core.swift : LLaMA_FineTune.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift) et [LLaMa.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMa.swift) : le code LoRA mis en commentaire.
+- [Apple : comparaison des adhésions](https://developer.apple.com/support/compare-memberships/) et [Developer Program](https://developer.apple.com/programs/whats-included/) : limites de signature et cotisation annuelle.
+- Avis LLM Farm : l\'app GGUF sous licence MIT pour iOS et macOS n\'est plus sur l\'App Store. Explication du développeur, compilation et état de LoRA.
+- LLM Farm es una app gratuita y de código abierto (licencia MIT) para iOS y macOS que ejecuta modelos de lenguaje GGUF directamente en el dispositivo mediante una capa en Swift sobre [ggml](https://github.com/ggerganov/ggml) y llama.cpp. La creó Artem Savkin ([guinmoon](https://github.com/guinmoon) e
+- Análisis de LLM Farm: la app GGUF con licencia MIT para iOS y macOS ya no está en el App Store. Lo que dijo el autor, cómo compilarla y el estado de LoRA.
+- Análisis de LLM Farm 2026: la app GGUF de código abierto salió del App Store y solo se compila desde el código. Declaración del autor y estado de LoRA.
+- Usuarios de iOS y macOS con soltura técnica que quieren un motor GGUF de código abierto en el dispositivo y están dispuestos a compilar la app.
+- **LLM Farm es una app gratuita y de código abierto (licencia MIT) para iOS y macOS que ejecuta modelos GGUF en el dispositivo, y ahora no se puede instalar desde el App Store ni desde TestFlight.** Desarrollada por Artem Savkin ([guinmoon](https://github.com/guinmoon) en GitHub), tiene ${starsFor('e
+- Ni desde el App Store ni desde TestFlight. El desarrollador [señaló el 19 de noviembre de 2025](https://github.com/guinmoon/LLMFarm/issues/132) problemas con su cuenta de desarrollador; no ha salido ninguna versión nueva en la tienda y el proyecto no se actualiza desde el 30 de enero de 2026. Con un
+- No se puede instalar desde el App Store ni TestFlight; el desarrollador citó problemas con su cuenta.
+- Sin actualizaciones del proyecto desde el 30 de enero de 2026; la última versión etiquetada es la 1.4.3 del 27 de enero de 2025.
+- El ajuste fino LoRA, la fusión y la carga de adaptadores están comentados en el código público.
+- Ejecuta modelos GGUF de más de 16 arquitecturas (LLaMA, Gemma, Qwen, Phi, Mixtral, DeepSeek y más) con un motor basado en ggml/llama.cpp.
+- ¿Funciona el ajuste fino LoRA en LLM Farm?
+- La ficha del App Store desapareció; el desarrollador [citó problemas con su cuenta](https://github.com/guinmoon/LLMFarm/issues/132) y el README aún dice que la app está «temporalmente no disponible».
+- La wiki describe la carga, el ajuste fino y la fusión LoRA, pero ese código está comentado en las fuentes públicas.
+- Sin actualizaciones de la app desde el 30 de enero de 2026. LLM Farm puede estar sin mantenimiento: el último cambio de código es del 9 de diciembre de 2025 y la última versión etiquetada es la 1.4.3 del 27 de enero de 2025. Revisa el repositorio antes de depender de ella.
+- Este análisis se basa en el [repositorio de GitHub](https://github.com/guinmoon/LLMFarm) (README, wiki, licencia, código, incidencias y versiones) y en el estado de la ficha del App Store. PromptQuorum no ha compilado ni probado LLM Farm para este análisis; las cifras de rendimiento de abajo son ori
+- Ahora no se puede instalar LLM Farm desde el App Store ni desde TestFlight. La antigua ficha `apps.apple.com/app/llm-farm/id6461209867` ya no responde. Para usarla tienes que compilarla con Xcode y firmarla con tu propia cuenta de Apple.
+- LLM Farm admite muchas arquitecturas además de la familia LLaMA, como GPT-2, Starcoder, Falcon, MPT, Bloom, StableLM y RWKV, junto a modelos multimodales como LLaVA y Moondream. Su wiki también describe herramientas LoRA; en la sección LoRA de abajo ves qué contiene el código actual.
+- El proyecto se mantiene de forma independiente, sin una empresa financiada detrás. El [repositorio de GitHub](https://github.com/guinmoon/LLMFarm) se creó en junio de 2023 y tiene ${starsFor('es')('llm-farm')} estrellas. El desarrollador [escribió en julio de 2025](https://github.com/guinmoon/LLMFar
+- ${starsFor('es')('llm-farm')} estrellas en GitHub y un registro de incidencias con peticiones sobre la tienda y TestFlight abiertas.
+- Ritmo de desarrollo: sin actualizaciones desde el 30 de enero de 2026; sin versión etiquetada desde la 1.4.3 (27 de enero de 2025).
+- **No. LLM Farm no está disponible ahora en el App Store de Apple y su beta de TestFlight no admite nuevos probadores.** La app se publicó por primera vez el 13 de diciembre de 2023. La antigua ficha `apps.apple.com/app/llm-farm/id6461209867` ya no responde.
+- El [19 de noviembre de 2025 el desarrollador escribió](https://github.com/guinmoon/LLMFarm/issues/132): «I have problems with my developer account, I will upload the app again as soon as I create a new one.» Es decir, problemas con su cuenta de desarrollador y una nueva subida cuando cree otra. Desd
+- App Store: sin ficha; el servicio de búsqueda de Apple no devuelve resultados para la app.
+- TestFlight: el [enlace público de invitación](https://testflight.apple.com/join/6SpPLIVM) indica que la beta no admite nuevos probadores.
+- Motivo indicado: problemas con la cuenta de desarrollador, según su comentario en GitHub. La fecha de retirada no se ha publicado.
+- El antiguo dominio llmfarm.space muestra ahora una página de venta de dominios; no te fíes de enlaces antiguos.
+- **LLM Farm no está en el App Store, así que para usarla hay que compilar el proyecto con Xcode, algo mucho más exigente que descargar una app.** Los pasos siguen el [repositorio de GitHub](https://github.com/guinmoon/LLMFarm) y la configuración de compilación de su biblioteca principal.
+- Compila el XCFramework de llama.cpp
+- La biblioteca principal espera `llama.cpp/build-apple/llama.xcframework`, que no está en el repositorio. Ejecuta `build-xcframework.sh` dentro de `llmfarm_core.swift/llama.cpp`; necesita Xcode y CMake.
+- Se da por hecho que conoces Xcode y la firma de código. Con una cuenta de Apple gratuita, los [perfiles de aprovisionamiento caducan a los 7 días](https://developer.apple.com/support/compare-memberships/) y hay que recompilar. Si no quieres eso, usa una app instalable como PocketPal AI o Private LLM
+- Arquitecturas antiguas y de nicho que cita el README
+- macOS 13 como mínimo, según el README del proyecto; hay compatibilidad nativa con macOS junto a iOS/iPadOS en la misma base de código. Según el README, Metal no funciona en Mac con Intel.
+- **Herramientas de compilación:** Xcode es gratis pero requiere un Mac. Con cuenta gratuita las compilaciones [caducan a los 7 días](https://developer.apple.com/support/compare-memberships/) (hasta 3 apps por dispositivo); el Apple Developer Program cuesta [99 USD al año](https://developer.apple.com/
+- **Amplio soporte de arquitecturas.** El README cita más de 16 arquitecturas, entre ellas Starcoder, Falcon, MPT, Bloom, RWKV y GPTNeoX.
+- **Plantillas de configuración de modelo y restauración de contexto.** Configuraciones guardadas por modelo, y la posibilidad de restaurar el estado de contexto de una conversación en lugar de reprocesarlo desde cero. El README de la biblioteca principal marca la restauración del contexto como no imp
+- ¿Funciona el ajuste fino LoRA en LLM Farm?
+- **La wiki del proyecto describe la carga, el ajuste fino y la fusión de adaptadores LoRA, pero el código público no los ejecuta.** En la [biblioteca principal](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift) las funciones de ajuste fino y exportaci
+- La [página de la wiki](https://github.com/guinmoon/LLMFarm/wiki/lora) sigue en línea y describe una carpeta `lora_adapters`, los menús FineTune y Merge Lora y un entrenamiento limitado en iOS a modelos de unos 3B parámetros. Los ajustes del chat aún muestran archivos de adaptadores, y las pantallas 
+- No elijas LLM Farm para ajuste fino en el dispositivo salvo que quieras restaurar ese código tú mismo.
+- Aún puedes elegir archivos de adaptador en los ajustes, pero el código que los aplica está comentado.
+- Según la wiki, para la implementación anterior: con adaptador no hay memory mapping, así que se usa más RAM.
+- Para ajustar modelos hoy, entrena en un ordenador y carga en el teléfono un GGUF ya fusionado.
+- Esto se basa en la lectura del código público. PromptQuorum no ha compilado la app ni ha observado su comportamiento en ejecución.
+- En iPhone, iPad y Mac con Apple Silicon, LLM Farm usa aceleración Metal para la inferencia, lo que generalmente mejora la velocidad frente a la ejecución solo en CPU en hardware Apple Silicon. La app requiere como mínimo iOS 16 o macOS 13, según el README del proyecto, por lo que los dispositivos má
+- Más de 3B parámetros: según la wiki hacen falta los permisos Extended Virtual Addressing y límite de memoria ampliado; si no, puede cerrarse.
+- **Desarrolladores que quieran estudiar o restaurar el código LoRA.** Las fuentes de ajuste fino y exportación siguen en el repositorio, aunque comentadas.
+- **Quien quiera muchas arquitecturas de modelos en un dispositivo móvil.** El README cita más de 16, incluidas las de nicho (RWKV, Mamba, GPTNeoX).
+- **Quien no quiera compilar una app de iOS o macOS.** Es la principal razón para descartar LLM Farm: no hay instalación desde el App Store y TestFlight no admite nuevos probadores.
+- **Quien necesite una app mantenida.** No hay actualizaciones desde el 30 de enero de 2026 ni versión etiquetada desde enero de 2025.
+- **Quien necesite soporte o una hoja de ruta.** LLM Farm la mantiene un solo desarrollador, que no ha dado fecha de regreso al App Store.
+- Pago único (EE. UU.: 4,99 $); código cerrado
+- iPhone/iPad/Mac (solo Apple)
+- App Store, instalación directa
+- [Locally AI](/es/power-local-llm/locally-ai-review)
+- App de pago / APK gratis limitada
+- App Store (EE. UU.: 19,99 $), Google Play o la APK del autor
+- La disponibilidad cambia a menudo en esta categoría. Revisa la página de cada proyecto antes de dar por actual un enlace o un precio.
+- No como app instalable. El código está en GitHub, pero no hay ficha en el App Store, TestFlight no admite nuevos probadores y el proyecto no se actualiza desde el 30 de enero de 2026. Solo queda compilarla en Xcode.
+- El desarrollador [escribió el 19 de noviembre de 2025](https://github.com/guinmoon/LLMFarm/issues/132) que tenía problemas con su cuenta de desarrollador y que volvería a subir la app al crear una nueva. Apple no ha publicado ninguna explicación y la fecha de retirada no está documentada.
+- No con el código público tal como está. La wiki describe la carga, el ajuste fino y la fusión LoRA, pero las funciones correspondientes están comentadas en la biblioteca principal. PromptQuorum no ha compilado la app para observarlo en ejecución.
+- Clona el [repositorio](https://github.com/guinmoon/LLMFarm) con `git clone --recurse-submodules`, compila el XCFramework de llama.cpp con `build-xcframework.sh` (necesita Xcode y CMake), abre el proyecto en Xcode, fírmalo con tu cuenta de Apple y compílalo para tu dispositivo.
+- PocketPal AI y LLM Farm son gratuitas y con licencia MIT, pero PocketPal AI se instala desde el App Store y Google Play y sigue actualizándose, mientras que LLM Farm hay que compilarla y no se actualiza desde el 30 de enero de 2026. Private LLM es de pago y de código cerrado. Mira la tabla de arriba
+- ¿LLM Farm funciona en iPad?
+- Sí, el proyecto está pensado para iPhone, iPad y Mac, con iOS 16 o macOS 13 como mínimo. Como no hay instalación desde el App Store, en un iPad también tienes que compilarla en un Mac con Xcode.
+- ¿Puedo descargar LLM Farm por TestFlight o como IPA?
+- No desde una fuente oficial que PromptQuorum haya podido confirmar. La invitación de TestFlight no admite nuevos probadores y las releases de GitHub desde la versión 1.0 no incluyen archivos de la app. Cuidado con los IPA de terceros: no puedes comprobar qué contienen.
+- ¿Por qué un modelo no carga o LLM Farm se cierra?
+- La wiki del proyecto cita tres causas: tipo de inferencia incorrecto en los ajustes o formato de modelo antiguo (error de carga), contexto demasiado pequeño (error de evaluación) y falta de memoria (cierre). Prueba antes un modelo cuantizado más pequeño.
+- LLM Farm es un cliente GGUF de código abierto compatible con muchas arquitecturas, pero hoy cuesta recomendarlo. No está en el App Store ni en TestFlight, el proyecto no se actualiza desde el 30 de enero de 2026 y las herramientas LoRA que describe la wiki están comentadas en el código público. Sigu
+- [Incidencia #132 de GitHub: «Where is the app»](https://github.com/guinmoon/LLMFarm/issues/132): declaración del desarrollador del 19 de noviembre de 2025 sobre su cuenta.
+- [Invitación de TestFlight de LLM Farm](https://testflight.apple.com/join/6SpPLIVM): la beta no admite nuevos probadores.
+- [llmfarm_core.swift: LLaMA_FineTune.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift) y [LLaMa.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMa.swift): el código LoRA comentado.
+- [Apple: comparación de membresías](https://developer.apple.com/support/compare-memberships/) y [Developer Program](https://developer.apple.com/programs/whats-included/): límites de firma y cuota anual.
+- Análisis de LLM Farm: la app GGUF con licencia MIT para iOS y macOS ya no está en el App Store. Lo que dijo el autor, cómo compilarla y el estado de LoRA.
+- LLM Farmは、[ggml](https://github.com/ggerganov/ggml)とllama.cppをSwiftで包み、GGUF形式の言語モデルを端末上で直接動かすiOS・macOS向けの無料オープンソースアプリ（MITライセンス）です。開発者はArtem Savkin氏（GitHubでは[guinmoon](https://github.com/guinmoon)）で、2023年12月にApp Storeで公開されました。現在はApp StoreからもTestFlightからもインストールできず、2026年1月30日以降プロジェクトの更新がありません。このレビューでは、
+- LLM Farmレビュー：MITライセンスのiOS・macOS向けGGUFアプリはApp Storeから消えています。開発者の説明、ビルド方法、LoRAの現状を解説します。
+- LLM Farmレビュー2026：オープンソースのGGUFアプリはApp Storeになく、ソースからのビルドが必要です。開発者の説明とLoRAの現状。
+- 端末上で動くオープンソースのGGUFランタイムが欲しく、アプリをソースからビルドする意欲がある技術に慣れたiOS・macOSユーザー。
+- **LLM Farmは、GGUF形式の言語モデルを端末上で動かすiOS・macOS向けの無料オープンソースアプリ（MITライセンス）ですが、現在はApp StoreからもTestFlightからもインストールできません。** 開発者はArtem Savkin氏（GitHubの[guinmoon](https://github.com/guinmoon)）で、GitHubスターは${starsFor('ja')('llm-farm')}です。2026年1月30日以降更新がないため、メンテナンスされていない可能性があります。利用する前に確認してください。開発者は[2025年11月19日にGitHu
+- App StoreとTestFlightからは入手できません。開発者は[2025年11月19日に](https://github.com/guinmoon/LLMFarm/issues/132)開発者アカウントの問題を挙げましたが、その後ストアの新版は出ておらず、2026年1月30日以降更新もありません。MacとAppleアカウントがあればXcodeで自分でビルドできます。タップするだけで入れたい場合は、PocketPal AI、Private LLM、Locally AIがApp Storeにあります。
+- MITライセンスの無料オープンソースで、開発者はArtem Savkin氏（GitHubの[guinmoon](https://github.com/guinmoon/LLMFarm)）です。
+- App StoreとTestFlightからはインストールできません。開発者はアカウントの問題を理由に挙げています。
+- 2026年1月30日以降プロジェクトの更新はありません。最新のタグ付きリリースは2025年1月27日の1.4.3です。
+- LoRAのファインチューニング、マージ、アダプター読み込みは、公開ソースコードではコメントアウトされています。
+- ggml/llama.cppベースのエンジンで、16種類以上のアーキテクチャ（LLaMA、Gemma、Qwen、Phi、Mixtral、DeepSeekなど）のGGUFモデルを実行します。
+- LLM FarmでLoRAファインチューニングは使えますか？
+- App Storeの掲載はなくなりました。開発者は[開発者アカウントの問題を挙げており](https://github.com/guinmoon/LLMFarm/issues/132)、READMEは今も「一時的に利用できない」と記しています。
+- WikiはLoRAの読み込み・ファインチューニング・マージを説明していますが、公開ソースではそのコードがコメントアウトされています。
+- 2026年1月30日以降アプリの更新がありません。LLM Farmはメンテナンスされていない可能性があります。最後のコード変更は2025年12月9日、最新のタグ付きリリースは2025年1月27日の1.4.3です。利用する前にリポジトリを確認してください。
+- このレビューは、公開されている[GitHubリポジトリ](https://github.com/guinmoon/LLMFarm)（README、Wiki、ライセンス、ソースコード、Issue、リリース履歴）とApp Storeの掲載状況に基づきます。PromptQuorumは今回LLM Farmをビルドもテストもしていません。以下の性能の目安は一般的なローカルLLMの指針で、このアプリの実測値ではありません。
+- LLM Farmは現在、App StoreとTestFlightのどちらからもインストールできません。以前の掲載ページ `apps.apple.com/app/llm-farm/id6461209867` は開けません。使うにはXcodeでソースからビルドし、自分のAppleアカウントで署名する必要があります。
+- LLM FarmはLLaMA系以外にも、GPT-2、Starcoder、Falcon、MPT、Bloom、StableLM、RWKVなど多くのアーキテクチャと、LLaVAやMoondreamなどの視覚言語モデルに対応しています。WikiにはLoRA機能の説明もあります。現在のソースコードの内容は下のLoRAの項目をご覧ください。
+- このプロジェクトは資金提供を受けた企業ではなく、個人が独立して運営しています。[GitHubリポジトリ](https://github.com/guinmoon/LLMFarm)は2023年6月に作成され、スターは${starsFor('ja')('llm-farm')}です。開発者は[2025年7月に](https://github.com/guinmoon/LLMFarm/issues/129)、プロジェクトは生きているが時間不足で進みが遅いと書いています。最後のコード変更は2025年12月9日のllama.cpp更新で、その後2026年1月30日にREADMEが変更されました。最新のタグ
+- GitHubスターは${starsFor('ja')('llm-farm')}。ストアやTestFlightに関するIssueが未解決のまま残っています。
+- 開発状況：2026年1月30日以降更新なし。1.4.3（2025年1月27日）以降タグ付きリリースはありません。
+- **いいえ。LLM Farmは現在AppleのApp Storeで配信されておらず、TestFlightのベータ版も新規テスターを受け付けていません。** 初公開は2023年12月13日です。以前の掲載ページ `apps.apple.com/app/llm-farm/id6461209867` は開けません。
+- 開発者は[2025年11月19日に次のように書いています](https://github.com/guinmoon/LLMFarm/issues/132)。「I have problems with my developer account, I will upload the app again as soon as I create a new one.」つまり、開発者アカウントに問題があり、新しいアカウントを作り次第再アップロードするという内容です。以降、ストアの新版は出ていません。[README](https://github.com/guinmoon/LLMFarm)はTestFli
+- App Store：掲載なし。Appleの検索サービスでもこのアプリは結果が返りません。
+- TestFlight：[公開招待リンク](https://testflight.apple.com/join/6SpPLIVM)には、新規テスターを受け付けていないと表示されます。
+- 示された理由：開発者のGitHubコメントによれば開発者アカウントの問題です。削除日は公表されていません。
+- 旧プロジェクトドメインのllmfarm.spaceは現在ドメイン販売ページです。古いリンクを信用しないでください。
+- **LLM FarmはApp Storeにないため、使うにはXcodeでソースからビルドする必要があり、アプリのダウンロードよりずっと手間がかかります。** 手順は[GitHubリポジトリ](https://github.com/guinmoon/LLMFarm)とコアライブラリのビルド設定に沿っています。
+- llama.cppのXCFrameworkをビルドする
+- コアライブラリは、リポジトリに含まれない `llama.cpp/build-apple/llama.xcframework` を参照します。`llmfarm_core.swift/llama.cpp` で `build-xcframework.sh` を実行してください。XcodeとCMakeが必要です。
+- Xcodeとコード署名の知識が前提です。無料のAppleアカウントでは[プロビジョニングプロファイルが7日で失効し](https://developer.apple.com/support/compare-memberships/)、再ビルドが必要です。それを避けたい場合は、PocketPal AIやPrivate LLMなど直接インストールできるアプリを使ってください。
+- プロジェクトREADMEによると最低macOS 13が必要。同じコードベースにiOS/iPadOSと並んでネイティブのmacOSサポートが含まれる。READMEによると、MetalはIntel Macでは動作しません。
+- **ビルド環境：** Xcodeは無料ですがMacが必要です。無料アカウントのビルドは[7日で失効します](https://developer.apple.com/support/compare-memberships/)（端末あたり3アプリまで）。Apple Developer Programは[年間99米ドル](https://developer.apple.com/programs/whats-included/)、または現地通貨の相当額です。
+- **幅広いアーキテクチャ対応。** READMEにはStarcoder、Falcon、MPT、Bloom、RWKV、GPTNeoXを含む16種類以上が記載されています。
+- **モデル設定テンプレートとコンテキスト復元。** モデルごとに設定を保存でき、会話のコンテキスト状態を最初から再処理せずに復元できる。コアライブラリのREADMEでは、コンテキスト状態の復元は未対応とされています。
+- LLM FarmでLoRAファインチューニングは使えますか？
+- **プロジェクトのWikiはLoRAアダプターの読み込み、ファインチューニング、マージを説明していますが、公開ソースコードではこれらは実行されません。** [コアライブラリ](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift)ではファインチューニングと書き出しの関数がコメントアウトされ、[モデルローダー](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm
+- [Wikiのページ](https://github.com/guinmoon/LLMFarm/wiki/lora)は今も公開されており、`lora_adapters`フォルダー、FineTuneとMerge Loraのメニュー、iOSでは約3Bパラメータのモデルまでという学習の制限を説明しています。チャット設定には今もアダプターファイルの一覧があり、ファインチューニング画面もコードに残っていますが、それを開くメニューはありません。
+- コードを自分で復元するつもりがなければ、端末上のファインチューニング目的でLLM Farmを選ばないでください。
+- チャット設定でアダプターファイルは選べますが、適用するコードはコメントアウトされています。
+- Wikiの旧実装の説明：アダプター使用時はmmapが使えないため、RAM使用量が増えます。
+- 現在ファインチューニングするなら、PCで学習し、マージ済みGGUFモデルをスマホに読み込みます。
+- これは公開ソースコードを読んだ結果です。PromptQuorumはアプリをビルドしておらず、実行時の挙動は確認していません。
+- iPhone、iPad、Apple Silicon搭載MacではLLM FarmはMetalアクセラレーションを使って推論を行い、これはApple Silicon搭載機ではCPUのみでの実行より一般的に速度が向上します。プロジェクトREADMEによると、アプリには最低でもiOS 16またはmacOS 13が必要で、それらのOSバージョンを実行できない古い端末は、RAM容量にかかわらずアプリを使用できません。
+- 3Bパラメータを超える場合：WikiによるとExtended Virtual Addressingとメモリ上限拡大のentitlementが必要で、ないと落ちることがあります。
+- **LoRAのコードを調べたり復元したりしたい開発者。** ファインチューニングと書き出しのソースはリポジトリにありますが、コメントアウトされています。
+- **モバイル端末で多くのアーキテクチャを使いたい人。** READMEには、RWKV、Mamba、GPTNeoXなどのニッチなものを含む16種類以上が記載されています。
+- **iOSやmacOSアプリをソースからビルドしたくない人。** これがLLM Farmを避ける最大の理由です。App Storeからのインストールはできず、TestFlightは新規テスターを受け付けていません。
+- **メンテナンスされているアプリが必要な人。** 2026年1月30日以降更新がなく、2025年1月以降タグ付きリリースもありません。
+- **サポートや明確なロードマップが必要な人。** LLM Farmは開発者1人が運営しており、App Storeに戻る時期は示されていません。
+- [Locally AI](/ja/power-local-llm/locally-ai-review)
+- AndroidとiOS（[layla-network.ai](https://www.layla-network.ai)による）
+- App Store（米国19.99ドル）、Google Play、開発元のAPK
+- この分野では配信状況がよく変わります。リンクや価格が最新と判断する前に、各プロジェクトのページを確認してください。
+- インストールできるアプリとしては入手できません。ソースコードはGitHubで公開されていますが、App Storeの掲載はなく、TestFlightは新規テスターを受け付けず、2026年1月30日以降更新もありません。Xcodeでのビルドが唯一の方法です。
+- 開発者は[2025年11月19日に](https://github.com/guinmoon/LLMFarm/issues/132)、開発者アカウントに問題があり、新しいアカウントを作り次第再アップロードすると書いています。Appleからの公式な説明はなく、削除日も記録されていません。
+- 現状の公開ソースコードでは使えません。WikiはLoRAの読み込み、ファインチューニング、マージを説明していますが、該当する関数はコアライブラリでコメントアウトされています。PromptQuorumはビルドして実行時の挙動を確認してはいません。
+- `git clone --recurse-submodules`で[リポジトリ](https://github.com/guinmoon/LLMFarm)を取得し、`build-xcframework.sh`でllama.cppのXCFrameworkをビルドします（XcodeとCMakeが必要）。次にXcodeでプロジェクトを開き、自分のAppleアカウントで署名して端末向けにビルドします。
+- PocketPal AIとLLM Farmはどちらも無料でMITライセンスですが、PocketPal AIはApp StoreとGoogle Playから導入でき、更新も続いています。LLM Farmはソースからのビルドが必要で、2026年1月30日以降更新がありません。Private LLMは有料のクローズドソースです。上の比較表もご覧ください。
+- はい。プロジェクトはiPhone、iPad、Macを対象とし、最低要件はiOS 16またはmacOS 13です。App Storeから導入できないため、iPadの場合もMacのXcodeでビルドする必要があります。
+- LLM FarmをTestFlightやIPAでダウンロードできますか？
+- PromptQuorumが確認できた公式な入手元はありません。TestFlightの招待は新規テスターを受け付けず、GitHubのバージョン1.0以降のリリースにもアプリファイルはありません。第三者サイトのIPAは中身を確認できないため注意してください。
+- モデルが読み込めない、アプリが落ちるのはなぜですか？
+- プロジェクトのWikiは3つの原因を挙げています。チャット設定の推論タイプが違うかモデル形式が古い（読み込みエラー）、コンテキストサイズが小さすぎる（evalエラー）、メモリ不足（クラッシュ）です。まず小さい量子化モデルを試してください。
+- LLM Farmは多くのモデルアーキテクチャに対応するオープンソースのGGUFクライアントですが、現時点ではおすすめしにくいアプリです。App StoreにもTestFlightにもなく、2026年1月30日以降更新がなく、Wikiが説明するLoRA機能は公開ソースでコメントアウトされています。SwiftのllamaCPPラッパーを読んだり改造したりしたい開発者には今も意味があります。スマホで手軽にプライベートなチャットをしたいだけなら、PocketPal AIやPrivate LLMのように導入でき、更新が続くアプリを選んでください。
+- [GitHub Issue #132「Where is the app」](https://github.com/guinmoon/LLMFarm/issues/132)：開発者アカウントに関する2025年11月19日の開発者の発言。
+- [LLM FarmのTestFlight招待](https://testflight.apple.com/join/6SpPLIVM)：新規テスターを受け付けていません。
+- [llmfarm_core.swift：LLaMA_FineTune.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift)と[LLaMa.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMa.swift)：コメントアウトされたLoRAコード。
+- [Apple：メンバーシップの比較](https://developer.apple.com/support/compare-memberships/)と[Developer Program](https://developer.apple.com/programs/whats-included/)：署名の制限と年会費。
+- LLM Farmレビュー：MITライセンスのiOS・macOS向けGGUFアプリはApp Storeから消えています。開発者の説明、ビルド方法、LoRAの現状を解説します。
+- O LLM Farm é um app gratuito e de código aberto (licença MIT) para iOS e macOS que executa modelos de linguagem GGUF direto no aparelho, por meio de uma camada em Swift sobre o [ggml](https://github.com/ggerganov/ggml) e o llama.cpp. Foi criado por Artem Savkin ([guinmoon](https://github.com/guinmoo
+- Análise do LLM Farm: o app GGUF com licença MIT para iOS e macOS saiu da App Store. O que o autor disse, como compilar e o estado do LoRA.
+- Análise do LLM Farm 2026: o app GGUF de código aberto saiu da App Store e só pode ser compilado do código. Declaração do autor e estado do LoRA.
+- Usuários de iOS e macOS com conforto técnico que querem um motor GGUF de código aberto no aparelho e aceitam compilar o app.
+- **O LLM Farm é um app gratuito e de código aberto (licença MIT) para iOS e macOS que executa modelos GGUF no aparelho, e hoje não pode ser instalado pela App Store nem pelo TestFlight.** Desenvolvido por Artem Savkin ([guinmoon](https://github.com/guinmoon) no GitHub), tem ${starsFor('pt')('llm-farm
+- Não pela App Store nem pelo TestFlight. O desenvolvedor [informou em 19 de novembro de 2025](https://github.com/guinmoon/LLMFarm/issues/132) problemas com a conta de desenvolvedor; nenhuma versão nova saiu na loja e o projeto não é atualizado desde 30 de janeiro de 2026. Com um Mac e uma conta Apple
+- Não instalável pela App Store nem pelo TestFlight; o desenvolvedor citou problemas com a conta.
+- Sem atualização do projeto desde 30 de janeiro de 2026; a última versão marcada é a 1.4.3, de 27 de janeiro de 2025.
+- Fine-tuning LoRA, mesclagem e carregamento de adaptadores estão comentados no código público.
+- Executa modelos GGUF de mais de 16 arquiteturas (LLaMA, Gemma, Qwen, Phi, Mixtral, DeepSeek e outras) com um motor baseado em ggml/llama.cpp.
+- O fine-tuning LoRA funciona no LLM Farm?
+- A página na App Store sumiu; o desenvolvedor [citou problemas com a conta](https://github.com/guinmoon/LLMFarm/issues/132) e o README ainda diz que o app está “temporariamente indisponível”.
+- A wiki descreve carregamento, fine-tuning e mesclagem LoRA, mas esse código está comentado nas fontes públicas.
+- Sem atualização do app desde 30 de janeiro de 2026. O LLM Farm pode estar sem manutenção: a última mudança de código é de 9 de dezembro de 2025 e a última versão marcada é a 1.4.3, de 27 de janeiro de 2025. Confira o repositório antes de depender dele.
+- Esta análise se baseia no [repositório no GitHub](https://github.com/guinmoon/LLMFarm) (README, wiki, licença, código, issues e versões) e na situação da página na App Store. A PromptQuorum não compilou nem testou o LLM Farm para esta análise; os números de desempenho abaixo são referências gerais p
+- Hoje não é possível instalar o LLM Farm pela App Store nem pelo TestFlight. A antiga página `apps.apple.com/app/llm-farm/id6461209867` não responde mais. Para usar o app, é preciso compilá-lo no Xcode e assiná-lo com sua própria conta Apple.
+- O LLM Farm oferece suporte a muitas arquiteturas além da família LLaMA, como GPT-2, Starcoder, Falcon, MPT, Bloom, StableLM e RWKV, além de modelos multimodais como LLaVA e Moondream. A wiki também descreve ferramentas LoRA; na seção LoRA abaixo está o que o código atual contém.
+- O projeto é mantido de forma independente, sem uma empresa financiada por trás. O [repositório no GitHub](https://github.com/guinmoon/LLMFarm) foi criado em junho de 2023 e tem ${starsFor('pt')('llm-farm')} estrelas. O desenvolvedor [escreveu em julho de 2025](https://github.com/guinmoon/LLMFarm/iss
+- ${starsFor('pt')('llm-farm')} estrelas no GitHub e um rastreador de issues com pedidos sobre loja e TestFlight em aberto.
+- Ritmo de desenvolvimento: sem atualização desde 30 de janeiro de 2026; sem versão marcada desde a 1.4.3 (27 de janeiro de 2025).
+- **Não. O LLM Farm não está disponível na App Store da Apple no momento, e a beta no TestFlight não aceita novos testadores.** O app foi publicado pela primeira vez em 13 de dezembro de 2023. A antiga página `apps.apple.com/app/llm-farm/id6461209867` não responde mais.
+- Em [19 de novembro de 2025 o desenvolvedor escreveu](https://github.com/guinmoon/LLMFarm/issues/132): “I have problems with my developer account, I will upload the app again as soon as I create a new one.” Ou seja, problemas com a conta de desenvolvedor e novo envio depois de criar outra. Desde entã
+- App Store: sem página; o serviço de consulta da Apple não retorna resultado para o app.
+- TestFlight: o [link público de convite](https://testflight.apple.com/join/6SpPLIVM) informa que a beta não aceita novos testadores.
+- Motivo informado: problemas com a conta de desenvolvedor, segundo o comentário no GitHub. A data da remoção não foi publicada.
+- O antigo domínio llmfarm.space agora exibe uma página de venda de domínio; não confie em links antigos para ele.
+- **O LLM Farm não está na App Store, então usá-lo exige compilar o projeto no Xcode, algo bem mais trabalhoso do que baixar um app.** Os passos seguem o [repositório no GitHub](https://github.com/guinmoon/LLMFarm) e a configuração de build da biblioteca principal.
+- Compile o XCFramework do llama.cpp
+- A biblioteca principal espera `llama.cpp/build-apple/llama.xcframework`, que não está no repositório. Execute `build-xcframework.sh` em `llmfarm_core.swift/llama.cpp`; são necessários Xcode e CMake.
+- Isso pressupõe familiaridade com Xcode e assinatura de código. Com conta Apple gratuita, os [perfis de provisionamento expiram em 7 dias](https://developer.apple.com/support/compare-memberships/) e é preciso recompilar. Se não quiser isso, use um app instalável como PocketPal AI ou Private LLM.
+- Arquiteturas antigas e de nicho citadas no README
+- macOS 13 no mínimo, segundo o README do projeto; suporte nativo ao macOS junto com iOS/iPadOS está presente na mesma base de código. Segundo o README, o Metal não funciona em Macs com Intel.
+- **Ferramentas de build:** o Xcode é gratuito, mas exige um Mac. Com conta gratuita os builds [expiram em 7 dias](https://developer.apple.com/support/compare-memberships/) (até 3 apps por aparelho); o Apple Developer Program custa [US$ 99 por ano](https://developer.apple.com/programs/whats-included/)
+- **Amplo suporte a arquiteturas.** O README cita mais de 16 arquiteturas, entre elas Starcoder, Falcon, MPT, Bloom, RWKV e GPTNeoX.
+- **Modelos de configuração e restauração de contexto.** Configurações salvas por modelo, e a possibilidade de restaurar o estado de contexto de uma conversa em vez de reprocessá-lo do zero. O README da biblioteca principal marca a restauração do contexto como não implementada.
+- O fine-tuning LoRA funciona no LLM Farm?
+- **A wiki do projeto descreve carregamento, fine-tuning e mesclagem de adaptadores LoRA, mas o código público não os executa.** Na [biblioteca principal](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift), as funções de fine-tuning e exportação estão c
+- A [página da wiki](https://github.com/guinmoon/LLMFarm/wiki/lora) continua no ar e descreve uma pasta `lora_adapters`, os menus FineTune e Merge Lora e um treino limitado no iOS a modelos de cerca de 3B parâmetros. As configurações do chat ainda listam arquivos de adaptador, e as telas de fine-tunin
+- Não escolha o LLM Farm para fine-tuning no aparelho, a menos que queira restaurar esse código você mesmo.
+- Ainda dá para escolher arquivos de adaptador nas configurações, mas o código que os aplica está comentado.
+- Segundo a wiki, na implementação anterior: com adaptador não há memory mapping, então o uso de RAM é maior.
+- Para ajustar modelos hoje, treine em um computador e carregue no celular um GGUF já mesclado.
+- Isso vem da leitura do código público. A PromptQuorum não compilou o app nem observou o comportamento em execução.
+- No iPhone, iPad e Macs com Apple Silicon, o LLM Farm usa aceleração Metal para inferência, o que geralmente melhora a velocidade em relação à execução somente em CPU em hardware Apple Silicon. O app exige, no mínimo, iOS 16 ou macOS 13, segundo o README do projeto, então dispositivos mais antigos qu
+- Acima de 3B parâmetros: segundo a wiki, são necessários os entitlements Extended Virtual Addressing e limite de memória ampliado, senão pode travar.
+- **Desenvolvedores que queiram estudar ou restaurar o código LoRA.** As fontes de fine-tuning e exportação continuam no repositório, embora comentadas.
+- **Quem quer muitas arquiteturas de modelos em um dispositivo móvel.** O README cita mais de 16, incluindo as de nicho (RWKV, Mamba, GPTNeoX).
+- **Quem não quer compilar um app de iOS ou macOS.** É o principal motivo para descartar o LLM Farm: não há instalação pela App Store e o TestFlight não aceita novos testadores.
+- **Quem precisa de um app mantido.** Não há atualização desde 30 de janeiro de 2026 nem versão marcada desde janeiro de 2025.
+- **Quem precisa de suporte ou de um roteiro definido.** O LLM Farm é mantido por um único desenvolvedor, que não deu data de retorno à App Store.
+- Pagamento único (EUA: US$ 4,99); código fechado
+- [Locally AI](/pt/power-local-llm/locally-ai-review)
+- iPhone/iPad/Mac (só Apple)
+- App Store, instalação direta
+- App pago / APK grátis limitado
+- App Store (EUA: US$ 19,99), Google Play ou APK do autor
+- A disponibilidade muda com frequência nesta categoria. Confira a página de cada projeto antes de considerar um link ou preço atual.
+- Não como app instalável. O código está no GitHub, mas não há página na App Store, o TestFlight não aceita novos testadores e o projeto não é atualizado desde 30 de janeiro de 2026. Resta compilar no Xcode.
+- O desenvolvedor [escreveu em 19 de novembro de 2025](https://github.com/guinmoon/LLMFarm/issues/132) que tinha problemas com a conta de desenvolvedor e que enviaria o app de novo após criar outra. A Apple não publicou explicação e a data da remoção não está documentada.
+- Não com o código público como está. A wiki descreve carregamento, fine-tuning e mesclagem LoRA, mas as funções correspondentes estão comentadas na biblioteca principal. A PromptQuorum não compilou o app para observar isso em execução.
+- Clone o [repositório](https://github.com/guinmoon/LLMFarm) com `git clone --recurse-submodules`, compile o XCFramework do llama.cpp com `build-xcframework.sh` (precisa de Xcode e CMake), abra o projeto no Xcode, assine com sua conta Apple e compile para o seu aparelho.
+- PocketPal AI e LLM Farm são gratuitos e têm licença MIT, mas o PocketPal AI se instala pela App Store e Google Play e segue sendo atualizado, enquanto o LLM Farm precisa ser compilado e não é atualizado desde 30 de janeiro de 2026. O Private LLM é pago e de código fechado. Veja a tabela acima.
+- O LLM Farm funciona no iPad?
+- Sim, o projeto é voltado a iPhone, iPad e Mac, com iOS 16 ou macOS 13 como mínimo. Como não há instalação pela App Store, no iPad você também precisa compilar o app em um Mac com Xcode.
+- Posso baixar o LLM Farm pelo TestFlight ou como IPA?
+- Não de uma fonte oficial que a PromptQuorum tenha conseguido confirmar. O convite do TestFlight não aceita novos testadores e os releases no GitHub a partir da versão 1.0 não trazem arquivos do app. Cuidado com IPAs de sites de terceiros: não dá para conferir o conteúdo.
+- Por que um modelo não carrega ou o LLM Farm trava?
+- A wiki do projeto cita três causas: tipo de inferência errado nas configurações ou formato de modelo antigo (erro de carregamento), contexto pequeno demais (erro de avaliação) e pouca memória (travamento). Tente primeiro um modelo quantizado menor.
+- O LLM Farm é um cliente GGUF de código aberto com suporte a muitas arquiteturas, mas hoje é difícil recomendá-lo. Ele está fora da App Store e do TestFlight, o projeto não é atualizado desde 30 de janeiro de 2026 e as ferramentas LoRA descritas na wiki estão comentadas no código público. Ainda faz s
+- [Issue #132 no GitHub: “Where is the app”](https://github.com/guinmoon/LLMFarm/issues/132): declaração do desenvolvedor de 19 de novembro de 2025 sobre a conta.
+- [Convite do TestFlight do LLM Farm](https://testflight.apple.com/join/6SpPLIVM): a beta não aceita novos testadores.
+- [llmfarm_core.swift: LLaMA_FineTune.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift) e [LLaMa.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMa.swift): o código LoRA comentado.
+- [Apple: comparação de adesões](https://developer.apple.com/support/compare-memberships/) e [Developer Program](https://developer.apple.com/programs/whats-included/): limites de assinatura e anuidade.
+- Análise do LLM Farm: o app GGUF com licença MIT para iOS e macOS saiu da App Store. O que o autor disse, como compilar e o estado do LoRA.
+- LLM Farm 是一款免费的开源应用（MIT 许可证），适用于 iOS 和 macOS，通过对 [ggml](https://github.com/ggerganov/ggml) 和 llama.cpp 的 Swift 封装在设备上直接运行 GGUF 语言模型。开发者是 Artem Savkin（GitHub 账号 [guinmoon](https://github.com/guinmoon)），该应用于 2023 年 12 月在 App Store 首次上架。目前无法通过 App Store 或 TestFlight 安装，且项目自 2026 年 1 月 30 日起没有任何更新。本评测介绍
+- LLM Farm 评测：这款 MIT 许可的 iOS/macOS GGUF 应用已从 App Store 消失。开发者的说明、如何编译，以及 LoRA 功能现状。
+- LLM Farm 评测 2026：开源 GGUF 应用已不在 App Store，只能从源码编译。开发者说明与 LoRA 现状。
+- 熟悉技术、想要开源的设备端 GGUF 运行环境，并愿意从源码编译应用的 iOS 和 macOS 用户。
+- **LLM Farm 是一款免费开源（MIT 许可证）的 iOS 和 macOS 应用，可在设备上运行 GGUF 语言模型，但目前无法通过 App Store 或 TestFlight 安装。** 开发者是 Artem Savkin（GitHub 的 [guinmoon](https://github.com/guinmoon)），项目获得 ${starsFor('zh')('llm-farm')} 个 GitHub star。自 2026 年 1 月 30 日起没有任何更新，项目可能已无人维护，使用前请先确认。开发者[于 2025 年 11 月 19 日在 GitHub 上写道](https
+- App Store 和 TestFlight 都不行。开发者[在 2025 年 11 月 19 日](https://github.com/guinmoon/LLMFarm/issues/132)提到开发者账号问题，此后商店没有新版本，项目自 2026 年 1 月 30 日起未更新。如果你有 Mac 和 Apple 账号，可以在 Xcode 中自行编译。想一键安装的话，PocketPal AI、Private LLM 和 Locally AI 都在 App Store 上。
+- MIT 许可证的免费开源应用，开发者为 Artem Savkin（GitHub 的 [guinmoon](https://github.com/guinmoon/LLMFarm)）。
+- 无法通过 App Store 或 TestFlight 安装；开发者提到的原因是开发者账号问题。
+- 项目自 2026 年 1 月 30 日起未更新；最新的标记版本是 2025 年 1 月 27 日的 1.4.3。
+- 公开源代码中，LoRA 微调、合并和适配器加载的代码已被注释掉。
+- 基于 ggml/llama.cpp 引擎运行 16 种以上架构的 GGUF 模型（LLaMA、Gemma、Qwen、Phi、Mixtral、DeepSeek 等）。
+- App Store 页面已消失；开发者[提到开发者账号问题](https://github.com/guinmoon/LLMFarm/issues/132)，README 仍写着应用“暂时不可用”。
+- Wiki 介绍了 LoRA 加载、微调和合并，但公开源码中相关代码已被注释掉。
+- 自 2026 年 1 月 30 日起应用没有更新。LLM Farm 可能已无人维护：最后一次代码修改是 2025 年 12 月 9 日，最新的标记版本是 2025 年 1 月 27 日的 1.4.3。使用前请查看代码仓库。
+- 本评测基于公开的 [GitHub 仓库](https://github.com/guinmoon/LLMFarm)（README、Wiki、许可证、源代码、Issue 和版本记录）以及 App Store 上架状态。PromptQuorum 未为本评测编译或测试 LLM Farm；下文性能数字是本地 LLM 的一般参考，并非本应用的实测结果。
+- 目前无法通过 App Store 或 TestFlight 安装 LLM Farm。原上架页面 `apps.apple.com/app/llm-farm/id6461209867` 已无法打开。要使用该应用，需用 Xcode 从源码编译并用自己的 Apple 账号签名。
+- 除 LLaMA 系列外，LLM Farm 还支持多种架构，包括 GPT-2、Starcoder、Falcon、MPT、Bloom、StableLM 和 RWKV，以及 LLaVA、Moondream 等视觉语言模型。其 Wiki 还介绍了 LoRA 工具；当前源码中的实际情况见下文 LoRA 部分。
+- 该项目由个人独立维护，背后没有获得融资的公司。[GitHub 仓库](https://github.com/guinmoon/LLMFarm)创建于 2023 年 6 月，现有 ${starsFor('zh')('llm-farm')} 个 star。开发者[在 2025 年 7 月写道](https://github.com/guinmoon/LLMFarm/issues/129)：项目还活着，只是因为时间不足进展缓慢。最后一次代码修改是 2025 年 12 月 9 日的 llama.cpp 更新，之后 2026 年 1 月 30 日修改了 README。最新的标记版本是 2025 年 1 
+- ${starsFor('zh')('llm-farm')} 个 GitHub star，Issue 列表中关于商店和 TestFlight 的请求仍未关闭。
+- 开发节奏：自 2026 年 1 月 30 日起无更新；1.4.3（2025 年 1 月 27 日）之后没有标记版本。
+- **不在。LLM Farm 目前无法从 Apple App Store 下载，TestFlight 测试版也不再接受新测试者。** 应用首次上架时间为 2023 年 12 月 13 日。原页面 `apps.apple.com/app/llm-farm/id6461209867` 已无法打开。
+- 开发者[在 2025 年 11 月 19 日写道](https://github.com/guinmoon/LLMFarm/issues/132)：“I have problems with my developer account, I will upload the app again as soon as I create a new one.” 即开发者账号出了问题，创建新账号后会重新上传。此后商店没有出现新版本。[README](https://github.com/guinmoon/LLMFarm) 写明应用在 TestFlight 和 App Store 暂时不可用。旧版 Wik
+- App Store：无上架页面；Apple 的查询接口对该应用没有返回结果。
+- TestFlight：[公开邀请链接](https://testflight.apple.com/join/6SpPLIVM)显示测试版不接受新测试者。
+- 给出的原因：开发者在 GitHub 评论中称是开发者账号问题。下架日期未公布。
+- 旧项目域名 llmfarm.space 现在显示域名出售页面，请勿依赖指向它的旧链接。
+- **LLM Farm 不在 App Store 上，使用它需要用 Xcode 从源码编译，门槛远高于下载应用。** 步骤依据 [GitHub 仓库](https://github.com/guinmoon/LLMFarm)及其核心库的编译配置。
+- 编译 llama.cpp 的 XCFramework
+- 核心库需要仓库中未提交的 `llama.cpp/build-apple/llama.xcframework`。请在 `llmfarm_core.swift/llama.cpp` 中运行 `build-xcframework.sh`，需要 Xcode 和 CMake。
+- 这要求熟悉 Xcode 和代码签名。免费 Apple 账号的[描述文件 7 天后过期](https://developer.apple.com/support/compare-memberships/)，需要重新编译。如果不想这样，请选择 PocketPal AI 或 Private LLM 等可直接安装的应用。
+- 根据项目 README,最低需要 macOS 13;同一代码库中包含与 iOS/iPadOS 并列的原生 macOS 支持。README 称 Metal 在 Intel Mac 上无法运行。
+- **编译工具：** Xcode 免费，但需要 Mac。免费账号编译的版本[7 天后过期](https://developer.apple.com/support/compare-memberships/)（每台设备最多 3 个应用）；Apple Developer Program 费用为[每年 99 美元](https://developer.apple.com/programs/whats-included/)或当地货币等值金额。
+- **架构支持广泛。** README 列出 16 种以上架构，包括 Starcoder、Falcon、MPT、Bloom、RWKV 和 GPTNeoX。
+- **模型设置模板与上下文恢复。** 可以为每个模型保存配置,并能够恢复对话的上下文状态,而不必从头重新处理。核心库的 README 将上下文状态恢复标记为尚未实现。
+- **项目 Wiki 介绍了 LoRA 适配器的加载、微调和合并，但公开源代码并不会执行这些功能。** 在[核心库](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift)中，微调和导出函数已被注释掉；[模型加载器](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMa.swift)中应用适配器的代码也同样被注释掉。版本 1.4.3 所引用的
+- [Wiki 页面](https://github.com/guinmoon/LLMFarm/wiki/lora)仍在线，介绍了 `lora_adapters` 文件夹、FineTune 和 Merge Lora 菜单，以及 iOS 上仅限约 3B 参数模型的训练限制。聊天设置中仍会列出适配器文件，代码里也保留了微调界面，但没有任何菜单能打开它们。
+- 除非你打算自己恢复这些代码，否则不要为了设备端微调而选择 LLM Farm。
+- 聊天设置中仍可选择适配器文件，但应用适配器的代码已被注释掉。
+- Wiki 对旧实现的说明：挂载适配器时无法使用 mmap，因此内存占用更高。
+- 当前若要微调，请在电脑上训练，再把合并后的 GGUF 模型载入手机。
+- 以上结论来自阅读公开源代码。PromptQuorum 未编译该应用，也未观察其运行行为。
+- 在 iPhone、iPad 和搭载 Apple Silicon 的 Mac 上,LLM Farm 使用 Metal 加速进行推理,这在 Apple Silicon 硬件上通常比纯 CPU 执行速度更快。根据项目 README,该应用最低需要 iOS 16 或 macOS 13,因此无法运行这些系统版本的旧设备,无论 RAM 多大都无法运行该应用。
+- 超过 3B 参数：Wiki 称需要 Extended Virtual Addressing 和提高内存上限的授权（entitlement），否则应用可能崩溃。
+- **想研究或恢复 LoRA 代码的开发者。** 微调和导出的源码仍在仓库中，但已被注释掉。
+- **想在移动设备上使用多种模型架构的用户。** README 列出 16 种以上架构，包括 RWKV、Mamba、GPTNeoX 等小众架构。
+- **不想从源码编译 iOS 或 macOS 应用的人。** 这是不选 LLM Farm 的最主要原因：无法从 App Store 安装，TestFlight 也不接受新测试者。
+- **需要持续维护应用的用户。** 自 2026 年 1 月 30 日起没有更新，2025 年 1 月之后没有标记版本。
+- **需要支持或明确路线图的用户。** LLM Farm 由一名开发者维护，尚未给出重返 App Store 的时间。
+- [Locally AI](/zh/power-local-llm/locally-ai-review)
+- Android 和 iOS（据 [layla-network.ai](https://www.layla-network.ai)）
+- App Store（美区 19.99 美元）、Google Play 或开发者 APK
+- 这一类别的可用性经常变化。在认定链接或价格仍然有效之前，请查看各项目官方页面。
+- 无法作为可安装应用使用。源代码在 GitHub 公开，但没有 App Store 页面，TestFlight 不接受新测试者，项目自 2026 年 1 月 30 日起未更新。只能用 Xcode 编译。
+- 开发者[在 2025 年 11 月 19 日写道](https://github.com/guinmoon/LLMFarm/issues/132)：开发者账号出了问题，创建新账号后会重新上传应用。Apple 没有发布说明，下架日期也没有记录。
+- 按目前的公开源代码不能。Wiki 介绍了 LoRA 加载、微调和合并，但核心库中对应的函数已被注释掉。PromptQuorum 未编译应用来观察运行情况。
+- 用 `git clone --recurse-submodules` 克隆[仓库](https://github.com/guinmoon/LLMFarm)，运行 `build-xcframework.sh` 编译 llama.cpp 的 XCFramework（需要 Xcode 和 CMake），然后在 Xcode 中打开项目，用自己的 Apple 账号签名并为设备编译。
+- PocketPal AI 和 LLM Farm 都是免费的 MIT 许可应用，但 PocketPal AI 可从 App Store 和 Google Play 安装且持续更新，而 LLM Farm 需要自行编译，并且自 2026 年 1 月 30 日起未更新。Private LLM 是付费闭源应用。详见上方对比表。
+- 能。项目面向 iPhone、iPad 和 Mac，最低要求为 iOS 16 或 macOS 13。由于无法从 App Store 安装，iPad 用户同样需要在 Mac 上用 Xcode 编译。
+- 可以通过 TestFlight 或 IPA 下载 LLM Farm 吗？
+- PromptQuorum 未能确认任何官方渠道。TestFlight 邀请不接受新测试者，GitHub 上 1.0 及以后的版本也不提供应用文件。请谨慎对待第三方网站的 IPA 文件：你无法核实其内容。
+- 项目 Wiki 列出三种原因：聊天设置中的推理类型错误或模型格式过旧（加载错误）、上下文大小过小（eval 错误）、内存不足（崩溃）。可先换用更小的量化模型。
+- LLM Farm 是一款支持多种模型架构的开源 GGUF 客户端，但目前很难推荐。它不在 App Store 和 TestFlight 上，项目自 2026 年 1 月 30 日起未更新，Wiki 介绍的 LoRA 工具在公开源码中已被注释掉。对想阅读或修改 llama.cpp Swift 封装的开发者仍有价值。如果只是想在手机上私密聊天，请选择可直接安装且仍在更新的应用，如 PocketPal AI 或 Private LLM。
+- [GitHub Issue #132 “Where is the app”](https://github.com/guinmoon/LLMFarm/issues/132)：开发者 2025 年 11 月 19 日关于开发者账号的说明。
+- [LLM Farm 的 TestFlight 邀请](https://testflight.apple.com/join/6SpPLIVM)：测试版不接受新测试者。
+- [llmfarm_core.swift：LLaMA_FineTune.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift) 和 [LLaMa.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMa.swift)：被注释掉的 LoRA 代码。
+- [Apple：会员类型比较](https://developer.apple.com/support/compare-memberships/)和 [Developer Program](https://developer.apple.com/programs/whats-included/)：签名限制与年费。
+- LLM Farm 评测：这款 MIT 许可的 iOS/macOS GGUF 应用已从 App Store 消失。开发者的说明、如何编译，以及 LoRA 功能现状。
+- LLM Farm은 [ggml](https://github.com/ggerganov/ggml)과 llama.cpp를 Swift로 감싸 GGUF 언어 모델을 기기에서 직접 실행하는 iOS·macOS용 무료 오픈소스 앱(MIT 라이선스)입니다. 개발자 Artem Savkin(GitHub 계정 [guinmoon](https://github.com/guinmoon))이 만들었으며 2023년 12월 App Store에 처음 출시했습니다. 현재는 App Store와 TestFlight 어느 쪽으로도 설치할 수 없고, 2026년 1월 30일 이후
+- LLM Farm 리뷰: MIT 라이선스의 iOS·macOS GGUF 앱은 App Store에서 사라졌습니다. 개발자의 설명, 빌드 방법, LoRA 현황을 정리했습니다.
+- LLM Farm 리뷰 2026: 오픈소스 GGUF 앱은 App Store에 없으며 소스 빌드만 가능합니다. 개발자 설명과 LoRA 현황.
+- 기기에서 동작하는 오픈소스 GGUF 런타임을 원하고 앱을 소스에서 빌드할 의향이 있는 기술에 익숙한 iOS·macOS 사용자.
+- **LLM Farm은 GGUF 언어 모델을 기기에서 실행하는 iOS·macOS용 무료 오픈소스(MIT 라이선스) 앱이지만, 현재 App Store와 TestFlight로는 설치할 수 없습니다.** 개발자는 Artem Savkin(GitHub의 [guinmoon](https://github.com/guinmoon))이며 GitHub 스타는 ${starsFor('ko')('llm-farm')}개입니다. 2026년 1월 30일 이후 업데이트가 없어 유지보수가 중단되었을 수 있으니, 사용하기 전에 확인하시기 바랍니다. 개발자는 [2025년
+- App Store와 TestFlight로는 설치할 수 없습니다. 개발자는 [2025년 11월 19일](https://github.com/guinmoon/LLMFarm/issues/132) 개발자 계정 문제를 언급했지만 이후 스토어에 새 버전이 나오지 않았고, 2026년 1월 30일 이후 업데이트도 없습니다. Mac과 Apple 계정이 있다면 Xcode에서 직접 빌드할 수 있습니다. 탭 한 번으로 설치하려면 App Store의 PocketPal AI, Private LLM, Locally AI를 고려하십시오.
+- MIT 라이선스의 무료 오픈소스이며 개발자는 Artem Savkin(GitHub의 [guinmoon](https://github.com/guinmoon/LLMFarm))입니다.
+- App Store와 TestFlight로 설치할 수 없습니다. 개발자는 개발자 계정 문제를 사유로 들었습니다.
+- 2026년 1월 30일 이후 프로젝트 업데이트가 없으며, 최신 태그 릴리스는 2025년 1월 27일의 1.4.3입니다.
+- 공개 소스 코드에서 LoRA 파인튜닝, 병합, 어댑터 로딩 코드는 주석 처리되어 있습니다.
+- ggml/llama.cpp 기반 엔진으로 16개 이상의 아키텍처(LLaMA, Gemma, Qwen, Phi, Mixtral, DeepSeek 등)의 GGUF 모델을 실행합니다.
+- LLM Farm에서 LoRA 파인튜닝이 동작합니까?
+- App Store 등록이 사라졌습니다. 개발자는 [개발자 계정 문제를 언급했고](https://github.com/guinmoon/LLMFarm/issues/132) README는 여전히 앱이 "일시적으로 이용 불가"라고 안내합니다.
+- 위키는 LoRA 로딩·파인튜닝·병합을 설명하지만 공개 소스에서는 해당 코드가 주석 처리되어 있습니다.
+- 2026년 1월 30일 이후 앱 업데이트가 없습니다. LLM Farm은 유지보수가 중단되었을 수 있습니다. 마지막 코드 변경은 2025년 12월 9일이고 최신 태그 릴리스는 2025년 1월 27일의 1.4.3입니다. 사용하기 전에 저장소를 확인하십시오.
+- 이 리뷰는 공개 [GitHub 저장소](https://github.com/guinmoon/LLMFarm)(README, 위키, 라이선스, 소스 코드, 이슈, 릴리스 기록)와 App Store 등록 상태를 바탕으로 합니다. PromptQuorum은 이 리뷰를 위해 LLM Farm을 빌드하거나 테스트하지 않았습니다. 아래 성능 수치는 로컬 LLM의 일반적인 기준이며 이 앱의 측정값이 아닙니다.
+- 현재 LLM Farm은 App Store와 TestFlight로 설치할 수 없습니다. 이전 등록 페이지 `apps.apple.com/app/llm-farm/id6461209867`는 더 이상 열리지 않습니다. 앱을 쓰려면 Xcode로 소스를 빌드하고 본인의 Apple 계정으로 서명해야 합니다.
+- LLM Farm은 LLaMA 계열 외에도 GPT-2, Starcoder, Falcon, MPT, Bloom, StableLM, RWKV 등 다양한 아키텍처와 LLaVA, Moondream 같은 비전 언어 모델을 지원합니다. 위키에는 LoRA 도구 설명도 있습니다. 현재 소스 코드의 실제 상태는 아래 LoRA 항목을 참고하십시오.
+- 이 프로젝트는 투자받은 회사가 아니라 개인이 독립적으로 유지합니다. [GitHub 저장소](https://github.com/guinmoon/LLMFarm)는 2023년 6월에 만들어졌고 스타는 ${starsFor('ko')('llm-farm')}개입니다. 개발자는 [2025년 7월에](https://github.com/guinmoon/LLMFarm/issues/129) 프로젝트는 살아 있지만 시간이 부족해 진행이 느리다고 적었습니다. 마지막 코드 변경은 2025년 12월 9일의 llama.cpp 업데이트였고, 2026년 1월 30
+- GitHub 스타 ${starsFor('ko')('llm-farm')}개이며, 스토어와 TestFlight 관련 요청 이슈가 열려 있습니다.
+- 개발 속도: 2026년 1월 30일 이후 업데이트 없음. 1.4.3(2025년 1월 27일) 이후 태그 릴리스 없음.
+- **아닙니다. LLM Farm은 현재 Apple App Store에서 받을 수 없으며, TestFlight 베타는 새 테스터를 받지 않습니다.** 첫 출시일은 2023년 12월 13일입니다. 이전 등록 페이지 `apps.apple.com/app/llm-farm/id6461209867`는 더 이상 열리지 않습니다.
+- 개발자는 [2025년 11월 19일에 다음과 같이 적었습니다](https://github.com/guinmoon/LLMFarm/issues/132): "I have problems with my developer account, I will upload the app again as soon as I create a new one." 개발자 계정에 문제가 있으며 새 계정을 만든 뒤 다시 올리겠다는 뜻입니다. 이후 스토어에 새 버전은 나오지 않았습니다. [README](https://github.com/guinmoon/LLMFarm)
+- App Store: 등록 없음. Apple 조회 서비스에서 이 앱의 결과가 나오지 않습니다.
+- TestFlight: [공개 초대 링크](https://testflight.apple.com/join/6SpPLIVM)는 베타가 새 테스터를 받지 않는다고 표시합니다.
+- 제시된 사유: 개발자의 GitHub 댓글에 따르면 개발자 계정 문제입니다. 삭제 날짜는 공개되지 않았습니다.
+- 이전 프로젝트 도메인 llmfarm.space는 현재 도메인 판매 페이지입니다. 오래된 링크를 믿지 마십시오.
+- **LLM Farm은 App Store에 없으므로 Xcode로 소스를 빌드해야 하며, 앱을 내려받는 것보다 훨씬 어렵습니다.** 아래 단계는 [GitHub 저장소](https://github.com/guinmoon/LLMFarm)와 코어 라이브러리의 빌드 설정을 따릅니다.
+- 코어 라이브러리는 저장소에 포함되지 않은 `llama.cpp/build-apple/llama.xcframework`를 요구합니다. `llmfarm_core.swift/llama.cpp`에서 `build-xcframework.sh`를 실행하십시오. Xcode와 CMake가 필요합니다.
+- Xcode와 코드 서명에 익숙해야 합니다. 무료 Apple 계정의 [프로비저닝 프로파일은 7일 후 만료](https://developer.apple.com/support/compare-memberships/)되어 다시 빌드해야 합니다. 원하지 않는다면 PocketPal AI나 Private LLM처럼 바로 설치할 수 있는 앱을 사용하십시오.
+- 프로젝트 README에 따르면 최소 macOS 13 필요; 동일한 코드베이스에 iOS/iPadOS와 나란히 네이티브 macOS 지원이 포함됨. README에 따르면 Metal은 Intel Mac에서 동작하지 않습니다.
+- **빌드 도구:** Xcode는 무료지만 Mac이 필요합니다. 무료 계정 빌드는 [7일 후 만료](https://developer.apple.com/support/compare-memberships/)되며 기기당 앱 3개까지입니다. Apple Developer Program은 [연 99달러(USD)](https://developer.apple.com/programs/whats-included/) 또는 현지 통화 상당액입니다.
+- **폭넓은 아키텍처 지원.** README는 Starcoder, Falcon, MPT, Bloom, RWKV, GPTNeoX를 포함해 16개 이상의 아키텍처를 명시합니다.
+- **모델 설정 템플릿과 컨텍스트 복원.** 모델별로 설정을 저장할 수 있고, 대화의 컨텍스트 상태를 처음부터 다시 처리하지 않고 복원할 수 있음. 코어 라이브러리 README는 컨텍스트 상태 복원을 미구현으로 표시합니다.
+- LLM Farm에서 LoRA 파인튜닝이 동작합니까?
+- **프로젝트 위키는 LoRA 어댑터 로딩, 파인튜닝, 병합을 설명하지만 공개 소스 코드는 이를 실행하지 않습니다.** [코어 라이브러리](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift)에서 파인튜닝과 내보내기 함수가 주석 처리되어 있고, [모델 로더](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMa.sw
+- [위키 페이지](https://github.com/guinmoon/LLMFarm/wiki/lora)는 여전히 공개되어 있으며 `lora_adapters` 폴더, FineTune 및 Merge Lora 메뉴, iOS에서 약 3B 파라미터 모델로 제한되는 학습을 설명합니다. 채팅 설정에는 어댑터 파일 목록이 남아 있고 파인튜닝 화면 코드도 있지만, 이를 여는 메뉴는 없습니다.
+- 코드를 직접 복원할 생각이 없다면 기기 내 파인튜닝 목적으로 LLM Farm을 고르지 마십시오.
+- 채팅 설정에서 어댑터 파일을 고를 수는 있지만 적용 코드는 주석 처리되어 있습니다.
+- 이전 구현에 대한 위키 설명: 어댑터를 쓰면 mmap을 사용할 수 없어 RAM 사용량이 늘어납니다.
+- 지금 파인튜닝하려면 컴퓨터에서 학습한 뒤 병합한 GGUF 모델을 휴대폰에 불러오십시오.
+- 이 내용은 공개 소스 코드를 읽은 결과입니다. PromptQuorum은 앱을 빌드하지 않았으며 실행 중 동작은 확인하지 않았습니다.
+- 아이폰, 아이패드, Apple Silicon 맥에서 LLM Farm은 추론에 Metal 가속을 사용하며, 이는 일반적으로 Apple Silicon 하드웨어에서 CPU만 사용하는 실행보다 속도를 향상시킵니다. 프로젝트 README에 따르면 이 앱은 최소 iOS 16 또는 macOS 13이 필요하므로, 이러한 OS 버전을 실행할 수 없는 구형 기기는 RAM과 관계없이 이 앱을 사용할 수 없습니다.
+- 3B 파라미터 초과: 위키에 따르면 Extended Virtual Addressing과 메모리 한도 확장 entitlement가 필요하며, 없으면 앱이 종료될 수 있습니다.
+- **LoRA 코드를 살펴보거나 복원하려는 개발자.** 파인튜닝과 내보내기 소스는 저장소에 있지만 주석 처리되어 있습니다.
+- **모바일 기기에서 다양한 모델 아키텍처를 쓰려는 사용자.** README는 RWKV, Mamba, GPTNeoX 같은 틈새 아키텍처를 포함해 16개 이상을 명시합니다.
+- **iOS나 macOS 앱을 소스에서 빌드하고 싶지 않은 사용자.** LLM Farm을 피해야 할 가장 큰 이유입니다. App Store 설치가 불가능하고 TestFlight는 새 테스터를 받지 않습니다.
+- **유지보수되는 앱이 필요한 사용자.** 2026년 1월 30일 이후 업데이트가 없고 2025년 1월 이후 태그 릴리스도 없습니다.
+- **지원이나 명확한 로드맵이 필요한 사용자.** LLM Farm은 개발자 한 명이 유지하며 App Store 복귀 일정은 제시되지 않았습니다.
+- [Locally AI](/ko/power-local-llm/locally-ai-review)
+- iPhone/iPad/Mac(Apple 전용)
+- Android와 iOS([layla-network.ai](https://www.layla-network.ai) 기준)
+- App Store(미국 19.99달러), Google Play 또는 개발사 APK
+- 이 분야는 제공 상태가 자주 바뀝니다. 링크나 가격이 최신이라고 판단하기 전에 각 프로젝트 페이지를 확인하십시오.
+- 설치 가능한 앱으로는 이용할 수 없습니다. 소스 코드는 GitHub에 공개되어 있지만 App Store 등록이 없고, TestFlight는 새 테스터를 받지 않으며, 2026년 1월 30일 이후 업데이트가 없습니다. Xcode 빌드만 남습니다.
+- 개발자는 [2025년 11월 19일](https://github.com/guinmoon/LLMFarm/issues/132) 개발자 계정에 문제가 있으며 새 계정을 만든 뒤 앱을 다시 올리겠다고 적었습니다. Apple이 공개한 설명은 없고 삭제 날짜도 기록되어 있지 않습니다.
+- 현재 공개 소스 코드로는 동작하지 않습니다. 위키는 LoRA 로딩, 파인튜닝, 병합을 설명하지만 해당 함수는 코어 라이브러리에서 주석 처리되어 있습니다. PromptQuorum은 앱을 빌드해 실행 동작을 확인하지는 않았습니다.
+- `git clone --recurse-submodules`로 [저장소](https://github.com/guinmoon/LLMFarm)를 받고, `build-xcframework.sh`로 llama.cpp XCFramework를 빌드한 뒤(Xcode와 CMake 필요) Xcode에서 프로젝트를 열어 본인의 Apple 계정으로 서명하고 기기용으로 빌드합니다.
+- PocketPal AI와 LLM Farm은 모두 무료이며 MIT 라이선스입니다. 다만 PocketPal AI는 App Store와 Google Play에서 설치할 수 있고 계속 업데이트되는 반면, LLM Farm은 직접 빌드해야 하며 2026년 1월 30일 이후 업데이트가 없습니다. Private LLM은 유료 비공개 소스입니다. 위의 비교표를 참고하십시오.
+- 예. 프로젝트는 iPhone, iPad, Mac을 대상으로 하며 최소 요구 사항은 iOS 16 또는 macOS 13입니다. App Store 설치가 불가능하므로 iPad에서도 Mac의 Xcode로 빌드해야 합니다.
+- TestFlight나 IPA로 LLM Farm을 받을 수 있습니까?
+- PromptQuorum이 확인할 수 있는 공식 경로는 없습니다. TestFlight 초대는 새 테스터를 받지 않고 GitHub의 1.0 이후 릴리스에도 앱 파일이 없습니다. 제3자 사이트의 IPA는 내용을 확인할 수 없으니 주의하십시오.
+- 모델이 로드되지 않거나 앱이 종료되는 이유는 무엇입니까?
+- 프로젝트 위키는 세 가지 원인을 듭니다. 채팅 설정의 추론 유형이 틀리거나 모델 형식이 오래된 경우(로드 오류), 컨텍스트 크기가 너무 작은 경우(eval 오류), 메모리 부족(종료)입니다. 먼저 더 작은 양자화 모델을 시도하십시오.
+- LLM Farm은 여러 모델 아키텍처를 지원하는 오픈소스 GGUF 클라이언트지만 현재는 추천하기 어렵습니다. App Store와 TestFlight에 없고, 2026년 1월 30일 이후 업데이트가 없으며, 위키가 설명하는 LoRA 도구는 공개 소스에서 주석 처리되어 있습니다. llama.cpp의 Swift 래퍼를 읽거나 수정하려는 개발자에게는 여전히 의미가 있습니다. 휴대폰에서 비공개로 대화만 하고 싶다면 PocketPal AI나 Private LLM처럼 설치할 수 있고 계속 업데이트되는 앱을 선택하십시오.
+- [GitHub 이슈 #132 "Where is the app"](https://github.com/guinmoon/LLMFarm/issues/132): 개발자 계정에 관한 2025년 11월 19일 개발자의 설명.
+- [LLM Farm TestFlight 초대](https://testflight.apple.com/join/6SpPLIVM): 베타가 새 테스터를 받지 않습니다.
+- [llmfarm_core.swift: LLaMA_FineTune.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift) 및 [LLaMa.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMa.swift): 주석 처리된 LoRA 코드.
+- [Apple: 멤버십 비교](https://developer.apple.com/support/compare-memberships/) 및 [Developer Program](https://developer.apple.com/programs/whats-included/): 서명 제한과 연회비.
+- LLM Farm 리뷰: MIT 라이선스의 iOS·macOS GGUF 앱은 App Store에서 사라졌습니다. 개발자의 설명, 빌드 방법, LoRA 현황을 정리했습니다.
+- LLM Farm تطبيق مجاني مفتوح المصدر برخصة MIT لنظامَي iOS وmacOS، يشغّل نماذج GGUF اللغوية على الجهاز مباشرةً عبر غلاف Swift حول [ggml](https://github.com/ggerganov/ggml) وllama.cpp. طوّره Artem Savkin (اسمه على GitHub هو [guinmoon](https://github.com/guinmoon)) ونُشر أول مرة على App Store في ديسمبر 2
+- مراجعة LLM Farm: تطبيق GGUF برخصة MIT لنظامَي iOS وmacOS لم يعد على App Store. ما قاله المطوّر، وكيفية بنائه، ووضع LoRA.
+- مراجعة LLM Farm 2026: تطبيق GGUF مفتوح المصدر غاب عن App Store ولا يُبنى إلا من المصدر. تصريح المطوّر ووضع LoRA.
+- مستخدمو iOS وmacOS ذوو الخبرة التقنية الذين يريدون محرك GGUF مفتوح المصدر على الجهاز ومستعدون لبناء التطبيق بأنفسهم.
+- **LLM Farm تطبيق مجاني مفتوح المصدر (رخصة MIT) لنظامَي iOS وmacOS يشغّل نماذج GGUF على الجهاز، ولا يمكن حالياً تثبيته من App Store أو TestFlight.** طوّره Artem Savkin ([guinmoon](https://github.com/guinmoon) على GitHub)، ولديه ${starsFor('ar')('llm-farm')} نجمة على GitHub. لم يتلقَّ المشروع أي تحديث
+- لا عبر App Store ولا TestFlight. ذكر المطوّر [في 19 نوفمبر 2025](https://github.com/guinmoon/LLMFarm/issues/132) مشكلات في حساب المطوّر، ولم يظهر إصدار جديد في المتجر منذ ذلك الحين، ولا تحديث للمشروع منذ 30 يناير 2026. إن كان لديك Mac وحساب Apple يمكنك بناء التطبيق في Xcode. أما للتثبيت بلمسة واحدة 
+- لا يمكن تثبيته من App Store أو TestFlight؛ وعزا المطوّر ذلك إلى مشكلات في حساب المطوّر.
+- لا تحديث للمشروع منذ 30 يناير 2026؛ وآخر إصدار موسوم هو 1.4.3 بتاريخ 27 يناير 2025.
+- شيفرة الضبط الدقيق ودمج المحولات وتحميلها بتقنية LoRA معلّقة (commented out) في المصدر العام.
+- يشغّل نماذج GGUF من أكثر من 16 معمارية (LLaMA وGemma وQwen وPhi وMixtral وDeepSeek وغيرها) بمحرك قائم على ggml/llama.cpp.
+- هل يعمل الضبط الدقيق LoRA في LLM Farm؟
+- اختفى الإدراج من App Store؛ وذكر المطوّر [مشكلات في حساب المطوّر](https://github.com/guinmoon/LLMFarm/issues/132)، ولا يزال ملف README يصف التطبيق بأنه «غير متاح مؤقتاً».
+- يصف الويكي تحميل LoRA وضبطها الدقيق ودمجها، لكن تلك الشيفرة معلّقة في المصدر العام.
+- لا يوجد تحديث للتطبيق منذ 30 يناير 2026. قد لا يكون LLM Farm مصاناً: آخر تغيير في الشيفرة كان في 9 ديسمبر 2025، وآخر إصدار موسوم هو 1.4.3 بتاريخ 27 يناير 2025. راجع المستودع قبل الاعتماد عليه.
+- تستند هذه المراجعة إلى [مستودع GitHub](https://github.com/guinmoon/LLMFarm) العام (ملف README والويكي والرخصة والشيفرة والمشكلات وسجل الإصدارات) وإلى حالة الإدراج على App Store. لم يقم PromptQuorum ببناء LLM Farm أو اختباره لهذه المراجعة؛ وأرقام الأداء أدناه إرشادات عامة للنماذج المحلية وليست قياسات
+- لا يمكن حالياً تثبيت LLM Farm من App Store أو TestFlight. صفحة الإدراج السابقة `apps.apple.com/app/llm-farm/id6461209867` لم تعد تعمل. لتشغيله يجب بناؤه من المصدر عبر Xcode وتوقيعه بحساب Apple الخاص بك.
+- يدعم LLM Farm معماريات كثيرة خارج عائلة LLaMA، منها GPT-2 وStarcoder وFalcon وMPT وBloom وStableLM وRWKV، إضافة إلى نماذج رؤية ولغة مثل LLaVA وMoondream. ويصف الويكي أيضاً أدوات LoRA؛ راجع قسم LoRA أدناه لمعرفة ما تحتويه الشيفرة الحالية.
+- يصون المشروع مطوّر مستقل لا شركة ممولة. أُنشئ [مستودع GitHub](https://github.com/guinmoon/LLMFarm) في يونيو 2023 ولديه ${starsFor('ar')('llm-farm')} نجمة. كتب المطوّر [في يوليو 2025](https://github.com/guinmoon/LLMFarm/issues/129) أن المشروع حيّ لكنه يتقدم ببطء لضيق الوقت. آخر تغيير في الشيفرة كان ت
+- ${starsFor('ar')('llm-farm')} نجمة على GitHub، ومتعقب مشكلات ما زالت فيه طلبات المتجر وTestFlight مفتوحة.
+- وتيرة التطوير: لا تحديث منذ 30 يناير 2026، ولا إصدار موسوم منذ 1.4.3 (27 يناير 2025).
+- **لا. LLM Farm غير متاح حالياً على App Store، ونسخة TestFlight التجريبية لا تقبل مختبرين جدداً.** نُشر التطبيق لأول مرة في 13 ديسمبر 2023. وصفحة الإدراج السابقة `apps.apple.com/app/llm-farm/id6461209867` لم تعد تعمل.
+- في [19 نوفمبر 2025 كتب المطوّر](https://github.com/guinmoon/LLMFarm/issues/132): "I have problems with my developer account, I will upload the app again as soon as I create a new one." أي أن هناك مشكلات في حساب المطوّر وأنه سيعيد رفع التطبيق بعد إنشاء حساب جديد. ولم يظهر إصدار جديد في المتجر منذ ذلك
+- App Store: لا يوجد إدراج؛ وخدمة البحث لدى Apple لا تُرجع أي نتيجة للتطبيق.
+- TestFlight: يفيد [رابط الدعوة العام](https://testflight.apple.com/join/6SpPLIVM) بأن النسخة التجريبية لا تقبل مختبرين جدداً.
+- السبب المذكور: مشكلات في حساب المطوّر بحسب تعليقه على GitHub. ولم يُنشر تاريخ الإزالة.
+- نطاق المشروع القديم llmfarm.space يعرض الآن صفحة بيع نطاق، فلا تعتمد على الروابط القديمة إليه.
+- **LLM Farm غير موجود على App Store، لذا يتطلب تشغيله بناء المشروع من المصدر باستخدام Xcode، وهذا أصعب بكثير من تنزيل تطبيق.** تتبع الخطوات [مستودع GitHub](https://github.com/guinmoon/LLMFarm) وإعدادات البناء في مكتبته الأساسية.
+- ابنِ XCFramework الخاص بـ llama.cpp
+- تتوقع المكتبة الأساسية الملف `llama.cpp/build-apple/llama.xcframework` غير الموجود في المستودع. شغّل `build-xcframework.sh` داخل `llmfarm_core.swift/llama.cpp`؛ ويلزم Xcode وCMake.
+- يفترض ذلك معرفة بـ Xcode وتوقيع الشيفرة. مع حساب Apple المجاني [تنتهي ملفات التزويد بعد 7 أيام](https://developer.apple.com/support/compare-memberships/) وعليك إعادة البناء. إن لم ترغب في ذلك فاستخدم تطبيقاً يُثبَّت مباشرة مثل PocketPal AI أو Private LLM.
+- معماريات قديمة ومتخصصة مذكورة في README
+- يتطلب macOS 13 كحد أدنى بحسب ملف README الخاص بالمشروع؛ يوجد دعم أصلي لـmacOS جنبًا إلى جنب مع iOS/iPadOS ضمن قاعدة الشيفرة نفسها. ويذكر ملف README أن Metal لا يعمل على أجهزة Mac بمعالجات Intel.
+- **أدوات البناء:** Xcode مجاني لكنه يتطلب Mac. مع الحساب المجاني [تنتهي النسخ المبنية بعد 7 أيام](https://developer.apple.com/support/compare-memberships/) (حتى 3 تطبيقات لكل جهاز)؛ ورسوم Apple Developer Program هي [99 دولاراً أمريكياً سنوياً](https://developer.apple.com/programs/whats-included/) أو 
+- **دعم واسع للمعماريات.** يذكر ملف README أكثر من 16 معمارية، منها Starcoder وFalcon وMPT وBloom وRWKV وGPTNeoX.
+- **قوالب إعدادات النموذج واستعادة السياق.** إعدادات محفوظة لكل نموذج، وإمكانية استعادة حالة سياق محادثة بدلًا من إعادة معالجتها من الصفر. ويشير ملف README للمكتبة الأساسية إلى أن استعادة حالة السياق غير منجزة.
+- هل يعمل الضبط الدقيق LoRA في LLM Farm؟
+- **يصف ويكي المشروع تحميل محولات LoRA وضبطها الدقيق ودمجها، لكن الشيفرة العامة لا تنفّذ ذلك.** في [المكتبة الأساسية](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift) دالّتا الضبط الدقيق والتصدير معلّقتان، وكذلك شيفرة تطبيق المحوّل في [محمّل النموذج](
+- لا تزال [صفحة الويكي](https://github.com/guinmoon/LLMFarm/wiki/lora) منشورة وتصف مجلد `lora_adapters` وقائمتَي FineTune وMerge Lora وتدريباً محصوراً في iOS بنماذج تقارب 3B معامل. ولا تزال إعدادات المحادثة تعرض ملفات المحولات، وشاشات الضبط الدقيق موجودة في الشيفرة لكن لا قائمة تفتحها.
+- لا تختر LLM Farm للضبط الدقيق على الجهاز ما لم تكن تنوي استعادة هذه الشيفرة بنفسك.
+- يمكن اختيار ملفات المحولات في الإعدادات، لكن الشيفرة التي تطبّقها معلّقة.
+- بحسب الويكي للتنفيذ السابق: لا يمكن استخدام mmap مع محوّل، فيزيد استهلاك RAM.
+- للضبط الدقيق حالياً، درّب على حاسوب ثم حمّل نموذج GGUF مدمجاً على الهاتف.
+- هذه قراءة للشيفرة العامة. لم يقم PromptQuorum ببناء التطبيق ولم يلاحظ سلوكه أثناء التشغيل.
+- على iPhone وiPad وأجهزة Mac بمعالجات Apple Silicon، يستخدم LLM Farm تسريع Metal للاستدلال، وهو ما يحسّن عمومًا السرعة مقارنة بالتنفيذ على المعالج المركزي وحده على عتاد Apple Silicon. يتطلب التطبيق حدًا أدنى من iOS 16 أو macOS 13، بحسب ملف README الخاص بالمشروع، لذا فإن الأجهزة الأقدم التي لا يمكنها 
+- أكثر من 3B معامل: يفيد الويكي بضرورة صلاحيتَي Extended Virtual Addressing وزيادة حد الذاكرة، وإلا قد يتعطل التطبيق.
+- **المطوّرون الراغبون في دراسة شيفرة LoRA أو استعادتها.** شيفرة الضبط الدقيق والتصدير ما زالت في المستودع لكنها معلّقة.
+- **من يريد خيارات واسعة من معماريات النماذج على جهاز محمول.** يذكر ملف README أكثر من 16 منها، بما فيها المتخصصة (RWKV وMamba وGPTNeoX).
+- **من لا يريد بناء تطبيق iOS أو macOS من المصدر.** هذا أهم سبب لتجنّب LLM Farm: لا تثبيت من App Store وTestFlight لا يقبل مختبرين جدداً.
+- **من يحتاج إلى تطبيق مصان.** لا تحديث منذ 30 يناير 2026 ولا إصدار موسوم منذ يناير 2025.
+- **من يحتاج إلى دعم أو خارطة طريق.** يصون LLM Farm مطوّر واحد لم يحدد موعداً للعودة إلى App Store.
+- شراء لمرة واحدة (أمريكا 4.99$)؛ مغلق المصدر
+- [Locally AI](/ar/power-local-llm/locally-ai-review)
+- iPhone/iPad/Mac (Apple فقط)
+- تطبيق مدفوع / APK مجاني محدود
+- App Store (أمريكا 19.99$) أو Google Play أو APK المطوّر
+- يتغير التوافر كثيراً في هذه الفئة. راجع صفحة كل مشروع قبل اعتبار رابط أو سعر ما حالياً.
+- ليس بصفته تطبيقاً قابلاً للتثبيت. الشيفرة منشورة على GitHub، لكن لا إدراج في App Store، وTestFlight لا يقبل مختبرين جدداً، ولا تحديث منذ 30 يناير 2026. يبقى البناء في Xcode.
+- كتب المطوّر [في 19 نوفمبر 2025](https://github.com/guinmoon/LLMFarm/issues/132) أن لديه مشكلات في حساب المطوّر وأنه سيعيد رفع التطبيق بعد إنشاء حساب جديد. لم تنشر Apple أي تفسير، وتاريخ الإزالة غير موثّق.
+- ليس بالشيفرة العامة بحالتها الحالية. يصف الويكي تحميل LoRA والضبط الدقيق والدمج، لكن الدوال المعنية معلّقة في المكتبة الأساسية. ولم يقم PromptQuorum ببناء التطبيق لملاحظة ذلك أثناء التشغيل.
+- انسخ [المستودع](https://github.com/guinmoon/LLMFarm) بالأمر `git clone --recurse-submodules`، وابنِ XCFramework الخاص بـ llama.cpp عبر `build-xcframework.sh` (يلزم Xcode وCMake)، ثم افتح المشروع في Xcode ووقّعه بحساب Apple الخاص بك وابنِه لجهازك.
+- كلا التطبيقين PocketPal AI وLLM Farm مجاني وبرخصة MIT، لكن PocketPal AI يُثبَّت من App Store وGoogle Play وما زال يُحدَّث، بينما يجب بناء LLM Farm من المصدر ولم يُحدَّث منذ 30 يناير 2026. أما Private LLM فمدفوع ومغلق المصدر. راجع جدول المقارنة أعلاه.
+- هل يعمل LLM Farm على iPad؟
+- نعم، المشروع موجه لأجهزة iPhone وiPad وMac، والحد الأدنى المذكور iOS 16 أو macOS 13. ولأنه لا يُثبَّت من App Store فعليك بناؤه على Mac باستخدام Xcode حتى لجهاز iPad.
+- هل يمكنني تنزيل LLM Farm عبر TestFlight أو بصيغة IPA؟
+- لا من مصدر رسمي تمكّن PromptQuorum من تأكيده. دعوة TestFlight لا تقبل مختبرين جدداً، وإصدارات GitHub من النسخة 1.0 فصاعداً لا تتضمن ملفات للتطبيق. احذر ملفات IPA من مواقع خارجية: لا يمكنك التحقق من محتواها.
+- لماذا لا يُحمَّل النموذج أو يتعطل LLM Farm؟
+- يذكر ويكي المشروع ثلاثة أسباب: نوع استدلال خاطئ في إعدادات المحادثة أو صيغة نموذج قديمة (خطأ تحميل)، وحجم سياق صغير جداً (خطأ eval)، وذاكرة غير كافية (تعطل). جرّب أولاً نموذجاً مكمّماً أصغر.
+- LLM Farm عميل GGUF مفتوح المصدر يدعم معماريات نماذج كثيرة، لكن يصعب التوصية به حالياً. فهو غائب عن App Store وTestFlight، ولم يُحدَّث المشروع منذ 30 يناير 2026، وأدوات LoRA التي يصفها الويكي معلّقة في الشيفرة العامة. يبقى مفيداً للمطوّرين الراغبين في قراءة أو تعديل غلاف Swift لمكتبة llama.cpp. أما إ
+- [مشكلة GitHub رقم 132 بعنوان "Where is the app"](https://github.com/guinmoon/LLMFarm/issues/132): تصريح المطوّر في 19 نوفمبر 2025 بشأن حسابه.
+- [دعوة TestFlight لتطبيق LLM Farm](https://testflight.apple.com/join/6SpPLIVM): النسخة التجريبية لا تقبل مختبرين جدداً.
+- [llmfarm_core.swift: LLaMA_FineTune.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMA_FineTune.swift) و[LLaMa.swift](https://github.com/guinmoon/llmfarm_core.swift/blob/main/Sources/llmfarm_core/LLaMa.swift): شيفرة LoRA المعلّقة.
+- [Apple: مقارنة العضويات](https://developer.apple.com/support/compare-memberships/) و[Developer Program](https://developer.apple.com/programs/whats-included/): حدود التوقيع والرسوم السنوية.
+- مراجعة LLM Farm: تطبيق GGUF برخصة MIT لنظامَي iOS وmacOS لم يعد على App Store. ما قاله المطوّر، وكيفية بنائه، ووضع LoRA.
