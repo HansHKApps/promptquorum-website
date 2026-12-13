@@ -106,7 +106,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       { label: 'Latency Reality', anchor: '#latency' },
       { label: 'Hardware Requirements', anchor: '#hardware' },
       { label: 'Multi-Model Dispatch Strategy', anchor: '#dispatch-strategy' },
-      { label: 'PromptQuorum Integration', anchor: '#promptquorum' },
+      { label: 'Example Routing Rules', anchor: '#promptquorum' },
       { label: 'Related Reading', anchor: '#related-reading' },
       { label: 'FAQ', anchor: '#faq' },
     ],
@@ -245,7 +245,7 @@ ollama run qwen36-local`,
           { 'Task Type': 'Private code (client data)', 'Recommended Model': 'Qwen3.6 27B (local)', Why: 'Code stays on your hardware' },
           { 'Task Type': 'Autocomplete (interactive)', 'Recommended Model': 'Devstral Small 2 (local)', Why: 'Lighter model, no network round trip' },
           { 'Task Type': 'Code review (non-sensitive)', 'Recommended Model': 'DeepSeek API', Why: '$0.15/1M input off-peak, high throughput' },
-          { 'Task Type': 'Complex refactoring (multi-file)', 'Recommended Model': 'Qwen3.6 27B (local) + PromptQuorum consensus', Why: 'Strongest local SWE-bench figure, code stays local' },
+          { 'Task Type': 'Complex refactoring (multi-file)', 'Recommended Model': 'Qwen3.6 27B (local)', Why: 'Strongest local SWE-bench figure, code stays local' },
           { 'Task Type': 'Batch test generation', 'Recommended Model': 'DeepSeek API', Why: 'Cost-optimised for non-sensitive volume' },
         ],
         columns: ['Task Type', 'Recommended Model', 'Why'],
@@ -253,10 +253,10 @@ ollama run qwen36-local`,
       },
       promptquorum: {
         id: 'promptquorum',
-        title: 'PromptQuorum Integration',
-        content: 'PromptQuorum routes code tasks across local Qwen, local Devstral, and cloud APIs based on task classification rules you define. This eliminates manual model switching and implements the dispatch matrix above automatically.',
-        codeBlock: `# PromptQuorum routing config for coding workloads
-# Set in your PromptQuorum settings or .env file
+        title: 'Example Routing Rules',
+        content: 'You can write the dispatch matrix above down as routing rules and apply them in your own script or gateway. The example below is illustrative pseudo-configuration, not the file format of PromptQuorum or any other product. PromptQuorum sends one prompt to several models so you can compare their answers.',
+        codeBlock: `# Illustrative pseudo-configuration (not a product file format)
+# Example routing rules for coding workloads
 
 # Local models (via Ollama)
 LOCAL_OLLAMA_URL=http://localhost:11434/v1
@@ -267,14 +267,14 @@ LOCAL_AUTOCOMPLETE_MODEL=devstral-small-2     # Devstral Small 2 24B
 DEEPSEEK_API_KEY=your_key_here
 DEEPSEEK_MODEL=deepseek-flash
 
-# Routing rules (PromptQuorum dispatch)
+# Routing rules (example)
 # route: task_contains("private") OR task_contains("customer") → qwen36-local (local)
 # route: task_type == "autocomplete" → devstral-small-2 (local)
 # route: token_count > 50000 → deepseek-flash (cloud, non-sensitive only)
 # default → qwen36-local (local)`,
         codeLanguage: 'bash',
         snippetBlocks: [
-          { type: 'one-sentence', text: 'PromptQuorum routes coding tasks to local Qwen3.6 for sensitive code and to a DeepSeek API for non-sensitive bulk generation.' },
+          { type: 'one-sentence', text: 'In this example, private and customer code stays on local Qwen3.6, and only non-sensitive bulk generation goes to a DeepSeek API.' },
         ],
       },
       relatedReading: {
@@ -325,7 +325,7 @@ DEEPSEEK_MODEL=deepseek-flash
         { label: 'Latenz in der Praxis', anchor: '#latency' },
         { label: 'Hardware-Anforderungen', anchor: '#hardware' },
         { label: 'Multi-Modell-Dispatch-Strategie', anchor: '#dispatch-strategy' },
-        { label: 'PromptQuorum-Integration', anchor: '#promptquorum' },
+        { label: 'Beispiel für Routing-Regeln', anchor: '#promptquorum' },
         { label: 'Weiterführende Artikel', anchor: '#related-reading' },
         { label: 'FAQ', anchor: '#faq' },
       ],
@@ -464,7 +464,7 @@ ollama run qwen36-local`,
             { Aufgabentyp: 'Privater Code (Kundendaten)', 'Empfohlenes Modell': 'Qwen3.6 27B (lokal)', Warum: 'Der Code bleibt auf Ihrer Hardware' },
             { Aufgabentyp: 'Autovervollständigung (interaktiv)', 'Empfohlenes Modell': 'Devstral Small 2 (lokal)', Warum: 'Leichteres Modell, kein Netzwerk-Roundtrip' },
             { Aufgabentyp: 'Code-Review (nicht sensibel)', 'Empfohlenes Modell': 'DeepSeek-API', Warum: '0,15 $/1M Input außerhalb der Spitzenzeiten, hoher Durchsatz' },
-            { Aufgabentyp: 'Komplexes Refactoring (mehrere Dateien)', 'Empfohlenes Modell': 'Qwen3.6 27B (lokal) + PromptQuorum-Konsens', Warum: 'Stärkster lokaler SWE-bench-Wert, Code bleibt lokal' },
+            { Aufgabentyp: 'Komplexes Refactoring (mehrere Dateien)', 'Empfohlenes Modell': 'Qwen3.6 27B (lokal)', Warum: 'Stärkster lokaler SWE-bench-Wert, Code bleibt lokal' },
             { Aufgabentyp: 'Batch-Testgenerierung', 'Empfohlenes Modell': 'DeepSeek-API', Warum: 'Kostenoptimiert für nicht sensibles Volumen' },
           ],
           columns: ['Aufgabentyp', 'Empfohlenes Modell', 'Warum'],
@@ -472,10 +472,10 @@ ollama run qwen36-local`,
         },
         promptquorum: {
           id: 'promptquorum',
-          title: 'PromptQuorum-Integration',
-          content: 'PromptQuorum verteilt Coding-Aufgaben anhand von Ihnen definierter Klassifizierungsregeln auf lokales Qwen, lokales Devstral und Cloud-APIs. Das ersetzt manuelles Modellwechseln und setzt die Dispatch-Matrix oben automatisch um.',
-          codeBlock: `# PromptQuorum routing config for coding workloads
-# Set in your PromptQuorum settings or .env file
+        title: 'Beispiel für Routing-Regeln',
+        content: 'Die Dispatch-Matrix oben lässt sich als Routing-Regeln festhalten und in einem eigenen Skript oder Gateway anwenden. Das folgende Beispiel ist eine illustrative Pseudo-Konfiguration, nicht das Dateiformat von PromptQuorum oder eines anderen Produkts. PromptQuorum sendet einen Prompt an mehrere Modelle, damit Sie die Antworten vergleichen können.',
+        codeBlock: `# Illustrative Pseudo-Konfiguration (kein Dateiformat eines Produkts)
+# Beispielhafte Routing-Regeln für Coding-Aufgaben
 
 # Local models (via Ollama)
 LOCAL_OLLAMA_URL=http://localhost:11434/v1
@@ -486,14 +486,14 @@ LOCAL_AUTOCOMPLETE_MODEL=devstral-small-2     # Devstral Small 2 24B
 DEEPSEEK_API_KEY=your_key_here
 DEEPSEEK_MODEL=deepseek-flash
 
-# Routing rules (PromptQuorum dispatch)
+# Routing-Regeln (Beispiel)
 # route: task_contains("private") OR task_contains("customer") → qwen36-local (local)
 # route: task_type == "autocomplete" → devstral-small-2 (local)
 # route: token_count > 50000 → deepseek-flash (cloud, non-sensitive only)
 # default → qwen36-local (local)`,
           codeLanguage: 'bash',
           snippetBlocks: [
-            { type: 'one-sentence', text: 'PromptQuorum leitet Coding-Aufgaben für sensiblen Code an lokales Qwen3.6 und für nicht sensible Massengenerierung an eine DeepSeek-API.' },
+          { type: 'one-sentence', text: 'In diesem Beispiel bleibt privater Code und Kundencode beim lokalen Qwen3.6; nur nicht sensible Massengenerierung geht an eine DeepSeek-API.' },
           ],
         },
         relatedReading: {
@@ -544,7 +544,7 @@ DEEPSEEK_MODEL=deepseek-flash
       { label: 'Réalité de la latence', anchor: '#latency' },
       { label: 'Configuration matérielle requise', anchor: '#hardware' },
       { label: 'Stratégie de dispatch multi-modèles', anchor: '#dispatch-strategy' },
-      { label: 'Intégration PromptQuorum', anchor: '#promptquorum' },
+      { label: 'Exemple de règles de routage', anchor: '#promptquorum' },
       { label: 'Lectures complémentaires', anchor: '#related-reading' },
       { label: 'FAQ', anchor: '#faq' },
     ],
@@ -683,7 +683,7 @@ ollama run qwen36-local`,
           { 'Type de tâche': 'Code privé (données clients)', 'Modèle recommandé': 'Qwen3.6 27B (local)', Raison: 'Le code reste sur votre matériel' },
           { 'Type de tâche': 'Autocomplétion (interactive)', 'Modèle recommandé': 'Devstral Small 2 (local)', Raison: 'Modèle plus léger, pas d\'aller-retour réseau' },
           { 'Type de tâche': 'Revue de code (non sensible)', 'Modèle recommandé': 'API DeepSeek', Raison: '0,15 $/1M en entrée hors pointe, haut débit' },
-          { 'Type de tâche': 'Refactoring complexe (multi-fichiers)', 'Modèle recommandé': 'Qwen3.6 27B (local) + consensus PromptQuorum', Raison: 'Meilleur chiffre SWE-bench local, code local' },
+          { 'Type de tâche': 'Refactoring complexe (multi-fichiers)', 'Modèle recommandé': 'Qwen3.6 27B (local)', Raison: 'Meilleur chiffre SWE-bench local, code local' },
           { 'Type de tâche': 'Génération de tests par lots', 'Modèle recommandé': 'API DeepSeek', Raison: 'Optimisé en coût pour le volume non sensible' },
         ],
         columns: ['Type de tâche', 'Modèle recommandé', 'Raison'],
@@ -691,10 +691,10 @@ ollama run qwen36-local`,
       },
       promptquorum: {
         id: 'promptquorum',
-        title: 'Intégration PromptQuorum',
-        content: 'PromptQuorum route les tâches de code entre Qwen local, Devstral local et les API cloud selon des règles de classification que vous définissez. Cela élimine les changements manuels de modèle et implémente automatiquement la matrice de dispatch ci-dessus.',
-        codeBlock: `# PromptQuorum routing config for coding workloads
-# Set in your PromptQuorum settings or .env file
+        title: 'Exemple de règles de routage',
+        content: 'Vous pouvez transcrire la matrice de dispatch ci-dessus en règles de routage et les appliquer dans votre propre script ou passerelle. L’exemple ci-dessous est une pseudo-configuration illustrative, et non le format de fichier de PromptQuorum ou d’un autre produit. PromptQuorum envoie un même prompt à plusieurs modèles pour comparer leurs réponses.',
+        codeBlock: `# Pseudo-configuration illustrative (pas un format de produit)
+# Exemple de règles de routage pour le code
 
 # Local models (via Ollama)
 LOCAL_OLLAMA_URL=http://localhost:11434/v1
@@ -705,14 +705,14 @@ LOCAL_AUTOCOMPLETE_MODEL=devstral-small-2     # Devstral Small 2 24B
 DEEPSEEK_API_KEY=your_key_here
 DEEPSEEK_MODEL=deepseek-flash
 
-# Routing rules (PromptQuorum dispatch)
+# Règles de routage (exemple)
 # route: task_contains("private") OR task_contains("customer") → qwen36-local (local)
 # route: task_type == "autocomplete" → devstral-small-2 (local)
 # route: token_count > 50000 → deepseek-flash (cloud, non-sensitive only)
 # default → qwen36-local (local)`,
         codeLanguage: 'bash',
         snippetBlocks: [
-          { type: 'one-sentence', text: 'PromptQuorum route les tâches de code vers Qwen3.6 local pour le code sensible et vers une API DeepSeek pour la génération en volume non sensible.' },
+          { type: 'one-sentence', text: 'Dans cet exemple, le code privé ou client reste sur Qwen3.6 en local, et seule la génération en volume non sensible part vers une API DeepSeek.' },
         ],
       },
       relatedReading: {
@@ -763,7 +763,7 @@ DEEPSEEK_MODEL=deepseek-flash
         { label: 'レイテンシの実際', anchor: '#latency' },
         { label: 'ハードウェア要件', anchor: '#hardware' },
         { label: 'マルチモデル ディスパッチ戦略', anchor: '#dispatch-strategy' },
-        { label: 'PromptQuorum連携', anchor: '#promptquorum' },
+        { label: 'ルーティングルールの例', anchor: '#promptquorum' },
         { label: '関連記事', anchor: '#related-reading' },
         { label: 'FAQ', anchor: '#faq' },
       ],
@@ -902,7 +902,7 @@ ollama run qwen36-local`,
             { 'タスクの種類': '非公開コード（顧客データ）', '推奨モデル': 'Qwen3.6 27B（ローカル）', '理由': 'コードが手元のハードウェアに留まる' },
             { 'タスクの種類': '自動補完（対話型）', '推奨モデル': 'Devstral Small 2（ローカル）', '理由': 'より軽量で、ネットワークの往復なし' },
             { 'タスクの種類': 'コードレビュー（機密でない）', '推奨モデル': 'DeepSeek API', '理由': 'オフピーク入力$0.15/1M、高スループット' },
-            { 'タスクの種類': '複雑なリファクタリング（複数ファイル）', '推奨モデル': 'Qwen3.6 27B（ローカル）＋PromptQuorumコンセンサス', '理由': 'ローカル最強のSWE-bench値、コードはローカルのまま' },
+            { 'タスクの種類': '複雑なリファクタリング（複数ファイル）', '推奨モデル': 'Qwen3.6 27B（ローカル）', '理由': 'ローカル最強のSWE-bench値、コードはローカルのまま' },
             { 'タスクの種類': 'バッチのテスト生成', '推奨モデル': 'DeepSeek API', '理由': '機密でない大量処理向けにコスト最適化' },
           ],
           columns: ['タスクの種類', '推奨モデル', '理由'],
@@ -910,10 +910,10 @@ ollama run qwen36-local`,
         },
         promptquorum: {
           id: 'promptquorum',
-          title: 'PromptQuorum連携',
-          content: 'PromptQuorumは、定義した分類ルールに基づいて、コーディングタスクをローカルのQwen、ローカルのDevstral、クラウドAPIに振り分けます。手動のモデル切り替えが不要になり、上記のディスパッチ・マトリクスが自動的に実装されます。',
-          codeBlock: `# PromptQuorum routing config for coding workloads
-# Set in your PromptQuorum settings or .env file
+        title: 'ルーティングルールの例',
+        content: '上のディスパッチ・マトリクスはルーティングルールとして書き出し、自作のスクリプトやゲートウェイで適用できます。下の例は説明用の疑似設定で、PromptQuorumなどの製品の設定ファイル形式ではありません。PromptQuorumは1つのプロンプトを複数のモデルに送り、回答を比較できるようにします。',
+        codeBlock: `# 説明用の疑似設定（製品の設定ファイル形式ではありません）
+# コーディング向けルーティングルールの例
 
 # Local models (via Ollama)
 LOCAL_OLLAMA_URL=http://localhost:11434/v1
@@ -924,14 +924,14 @@ LOCAL_AUTOCOMPLETE_MODEL=devstral-small-2     # Devstral Small 2 24B
 DEEPSEEK_API_KEY=your_key_here
 DEEPSEEK_MODEL=deepseek-flash
 
-# Routing rules (PromptQuorum dispatch)
+# ルーティングルール（例）
 # route: task_contains("private") OR task_contains("customer") → qwen36-local (local)
 # route: task_type == "autocomplete" → devstral-small-2 (local)
 # route: token_count > 50000 → deepseek-flash (cloud, non-sensitive only)
 # default → qwen36-local (local)`,
           codeLanguage: 'bash',
           snippetBlocks: [
-            { type: 'one-sentence', text: 'PromptQuorumは、コーディングタスクのうち機密コードはローカルのQwen3.6へ、機密でない大量生成はDeepSeek APIへ振り分けます。' },
+          { type: 'one-sentence', text: 'この例では、非公開コードや顧客コードはローカルのQwen3.6に残し、機密でない大量生成だけをDeepSeek APIに送ります。' },
           ],
         },
         relatedReading: {
@@ -982,7 +982,7 @@ DEEPSEEK_MODEL=deepseek-flash
         { label: '延迟实况', anchor: '#latency' },
         { label: '硬件要求', anchor: '#hardware' },
         { label: '多模型调度策略', anchor: '#dispatch-strategy' },
-        { label: 'PromptQuorum 集成', anchor: '#promptquorum' },
+        { label: '路由规则示例', anchor: '#promptquorum' },
         { label: '相关阅读', anchor: '#related-reading' },
         { label: '常见问题', anchor: '#faq' },
       ],
@@ -1121,7 +1121,7 @@ ollama run qwen36-local`,
             { '任务类型': '私有代码（客户数据）', '推荐模型': 'Qwen3.6 27B（本地）', '原因': '代码留在您的硬件上' },
             { '任务类型': '自动补全（交互式）', '推荐模型': 'Devstral Small 2（本地）', '原因': '更轻量，没有网络往返' },
             { '任务类型': '代码审查（非敏感）', '推荐模型': 'DeepSeek API', '原因': '非高峰输入 $0.15/1M，吞吐量高' },
-            { '任务类型': '复杂重构（多文件）', '推荐模型': 'Qwen3.6 27B（本地）+ PromptQuorum 共识', '原因': '本地最强的 SWE-bench 数字，代码留在本地' },
+            { '任务类型': '复杂重构（多文件）', '推荐模型': 'Qwen3.6 27B（本地）', '原因': '本地最强的 SWE-bench 数字，代码留在本地' },
             { '任务类型': '批量测试生成', '推荐模型': 'DeepSeek API', '原因': '针对非敏感大批量任务优化成本' },
           ],
           columns: ['任务类型', '推荐模型', '原因'],
@@ -1129,10 +1129,10 @@ ollama run qwen36-local`,
         },
         promptquorum: {
           id: 'promptquorum',
-          title: 'PromptQuorum 集成',
-          content: 'PromptQuorum 根据您定义的分类规则，把编程任务路由到本地 Qwen、本地 Devstral 和云 API。这省去了手动切换模型，并自动实现上面的调度矩阵。',
-          codeBlock: `# PromptQuorum routing config for coding workloads
-# Set in your PromptQuorum settings or .env file
+        title: '路由规则示例',
+        content: '可以把上面的调度矩阵写成路由规则，在自己的脚本或网关中执行。下面的示例是示意性的伪配置，并非 PromptQuorum 或任何其他产品的配置文件格式。PromptQuorum 把同一条提示词发给多个模型，便于比较回答。',
+        codeBlock: `# 示意性伪配置（并非任何产品的文件格式）
+# 编程任务的路由规则示例
 
 # Local models (via Ollama)
 LOCAL_OLLAMA_URL=http://localhost:11434/v1
@@ -1143,14 +1143,14 @@ LOCAL_AUTOCOMPLETE_MODEL=devstral-small-2     # Devstral Small 2 24B
 DEEPSEEK_API_KEY=your_key_here
 DEEPSEEK_MODEL=deepseek-flash
 
-# Routing rules (PromptQuorum dispatch)
+# 路由规则（示例）
 # route: task_contains("private") OR task_contains("customer") → qwen36-local (local)
 # route: task_type == "autocomplete" → devstral-small-2 (local)
 # route: token_count > 50000 → deepseek-flash (cloud, non-sensitive only)
 # default → qwen36-local (local)`,
           codeLanguage: 'bash',
           snippetBlocks: [
-            { type: 'one-sentence', text: 'PromptQuorum 把编程任务中的敏感代码路由到本地 Qwen3.6，把非敏感的大批量生成路由到 DeepSeek API。' },
+          { type: 'one-sentence', text: '在本示例中，私有代码和客户代码留在本地 Qwen3.6，只有非敏感的大批量生成发送到 DeepSeek API。' },
           ],
         },
         relatedReading: {
@@ -1201,7 +1201,7 @@ DEEPSEEK_MODEL=deepseek-flash
       { label: 'Realidad de la latencia', anchor: '#latency' },
       { label: 'Requisitos de hardware', anchor: '#hardware' },
       { label: 'Estrategia de despacho multi-modelo', anchor: '#dispatch-strategy' },
-      { label: 'Integración con PromptQuorum', anchor: '#promptquorum' },
+      { label: 'Ejemplo de reglas de enrutamiento', anchor: '#promptquorum' },
       { label: 'Lecturas relacionadas', anchor: '#related-reading' },
       { label: 'FAQ', anchor: '#faq' },
     ],
@@ -1340,7 +1340,7 @@ ollama run qwen36-local`,
           { 'Tipo de tarea': 'Código privado (datos de clientes)', 'Modelo recomendado': 'Qwen3.6 27B (local)', 'Por qué': 'El código permanece en tu hardware' },
           { 'Tipo de tarea': 'Autocompletado (interactivo)', 'Modelo recomendado': 'Devstral Small 2 (local)', 'Por qué': 'Modelo más ligero, sin viaje por la red' },
           { 'Tipo de tarea': 'Revisión de código (no sensible)', 'Modelo recomendado': 'API de DeepSeek', 'Por qué': '0,15 $/1M de entrada fuera de horas punta, alto rendimiento' },
-          { 'Tipo de tarea': 'Refactorización compleja (multi-archivo)', 'Modelo recomendado': 'Qwen3.6 27B (local) + consenso PromptQuorum', 'Por qué': 'Mejor cifra local de SWE-bench, código local' },
+          { 'Tipo de tarea': 'Refactorización compleja (multi-archivo)', 'Modelo recomendado': 'Qwen3.6 27B (local)', 'Por qué': 'Mejor cifra local de SWE-bench, código local' },
           { 'Tipo de tarea': 'Generación de tests por lotes', 'Modelo recomendado': 'API de DeepSeek', 'Por qué': 'Optimizado en coste para volumen no sensible' },
         ],
         columns: ['Tipo de tarea', 'Modelo recomendado', 'Por qué'],
@@ -1348,10 +1348,10 @@ ollama run qwen36-local`,
       },
       promptquorum: {
         id: 'promptquorum',
-        title: 'Integración con PromptQuorum',
-        content: 'PromptQuorum enruta las tareas de código entre Qwen local, Devstral local y APIs cloud según reglas de clasificación que tú defines. Esto elimina el cambio manual de modelos e implementa automáticamente la matriz de despacho anterior.',
-        codeBlock: `# Configuración de enrutamiento PromptQuorum para cargas de trabajo de código
-# Establécelo en los ajustes de PromptQuorum o en el archivo .env
+        title: 'Ejemplo de reglas de enrutamiento',
+        content: 'Puedes escribir la matriz de despacho anterior como reglas de enrutamiento y aplicarlas en tu propio script o gateway. El ejemplo siguiente es una pseudoconfiguración ilustrativa, no el formato de archivo de PromptQuorum ni de otro producto. PromptQuorum envía un mismo prompt a varios modelos para que compares sus respuestas.',
+        codeBlock: `# Pseudoconfiguración ilustrativa (no es el formato de ningún producto)
+# Ejemplo de reglas de enrutamiento para tareas de código
 
 # Modelos locales (vía Ollama)
 LOCAL_OLLAMA_URL=http://localhost:11434/v1
@@ -1362,14 +1362,14 @@ LOCAL_AUTOCOMPLETE_MODEL=devstral-small-2     # Devstral Small 2 24B
 DEEPSEEK_API_KEY=tu_clave_aqui
 DEEPSEEK_MODEL=deepseek-flash
 
-# Reglas de enrutamiento (despacho PromptQuorum)
+# Reglas de enrutamiento (ejemplo)
 # route: task_contains("private") OR task_contains("customer") → qwen36-local (local)
 # route: task_type == "autocomplete" → devstral-small-2 (local)
 # route: token_count > 50000 → deepseek-flash (cloud, solo no sensible)
 # default → qwen36-local (local)`,
         codeLanguage: 'bash',
         snippetBlocks: [
-          { type: 'one-sentence', text: 'PromptQuorum enruta las tareas de código a Qwen3.6 local para código sensible y a una API de DeepSeek para generación masiva no sensible.' },
+          { type: 'one-sentence', text: 'En este ejemplo, el código privado y de clientes se queda en Qwen3.6 local, y solo la generación masiva no sensible va a una API de DeepSeek.' },
         ],
       },
       relatedReading: {
@@ -1420,7 +1420,7 @@ DEEPSEEK_MODEL=deepseek-flash
       { label: 'واقع الكمون', anchor: '#latency' },
       { label: 'متطلبات الأجهزة', anchor: '#hardware' },
       { label: 'استراتيجية التوزيع متعدد النماذج', anchor: '#dispatch-strategy' },
-      { label: 'التكامل مع PromptQuorum', anchor: '#promptquorum' },
+      { label: 'مثال على قواعد التوجيه', anchor: '#promptquorum' },
       { label: 'قراءات ذات صلة', anchor: '#related-reading' },
       { label: 'الأسئلة الشائعة', anchor: '#faq' },
     ],
@@ -1559,7 +1559,7 @@ ollama run qwen36-local`,
           { 'نوع المهمة': 'شيفرة خاصة (بيانات العملاء)', 'النموذج الموصى به': 'Qwen3.6 27B (محلي)', 'السبب': 'تبقى الشيفرة على عتادك' },
           { 'نوع المهمة': 'إكمال تلقائي (تفاعلي)', 'النموذج الموصى به': 'Devstral Small 2 (محلي)', 'السبب': 'نموذج أخف ودون ذهاب وإياب عبر الشبكة' },
           { 'نوع المهمة': 'مراجعة شيفرة (غير حساسة)', 'النموذج الموصى به': 'DeepSeek API', 'السبب': '0.15 دولار/مليون إدخال خارج الذروة، إنتاجية عالية' },
-          { 'نوع المهمة': 'إعادة هيكلة معقدة (عدة ملفات)', 'النموذج الموصى به': 'Qwen3.6 27B (محلي) + إجماع PromptQuorum', 'السبب': 'أقوى رقم SWE-bench محلي، والشيفرة تبقى محلية' },
+          { 'نوع المهمة': 'إعادة هيكلة معقدة (عدة ملفات)', 'النموذج الموصى به': 'Qwen3.6 27B (محلي)', 'السبب': 'أقوى رقم SWE-bench محلي، والشيفرة تبقى محلية' },
           { 'نوع المهمة': 'توليد اختبارات دُفعي', 'النموذج الموصى به': 'DeepSeek API', 'السبب': 'محسّن التكلفة للحجم غير الحساس' },
         ],
         columns: ['نوع المهمة', 'النموذج الموصى به', 'السبب'],
@@ -1567,10 +1567,10 @@ ollama run qwen36-local`,
       },
       promptquorum: {
         id: 'promptquorum',
-        title: 'التكامل مع PromptQuorum',
-        content: 'يُوجّه PromptQuorum مهام الكود بين Qwen المحلي وDevstral المحلي وواجهات API السحابية وفق قواعد تصنيف تحددها أنت. هذا يلغي التبديل اليدوي للنماذج ويُنفّذ مصفوفة التوزيع أعلاه تلقائيًا.',
-        codeBlock: `# Configuración de enrutamiento PromptQuorum para cargas de trabajo de código
-# Establécelo en los ajustes de PromptQuorum o en el archivo .env
+        title: 'مثال على قواعد التوجيه',
+        content: 'يمكنك كتابة مصفوفة التوزيع أعلاه على شكل قواعد توجيه وتطبيقها في سكربت أو بوابة خاصة بك. المثال التالي إعداد توضيحي زائف، وليس صيغة ملفات PromptQuorum أو أي منتج آخر. ترسل PromptQuorum الطلب نفسه إلى عدة نماذج لتقارن إجاباتها.',
+        codeBlock: `# إعداد توضيحي زائف (ليس صيغة ملفات لأي منتج)
+# مثال على قواعد توجيه لمهام البرمجة
 
 # Modelos locales (vía Ollama)
 LOCAL_OLLAMA_URL=http://localhost:11434/v1
@@ -1581,14 +1581,14 @@ LOCAL_AUTOCOMPLETE_MODEL=devstral-small-2     # Devstral Small 2 24B
 DEEPSEEK_API_KEY=tu_clave_aqui
 DEEPSEEK_MODEL=deepseek-flash
 
-# Reglas de enrutamiento (despacho PromptQuorum)
+# قواعد التوجيه (مثال)
 # route: task_contains("private") OR task_contains("customer") → qwen36-local (local)
 # route: task_type == "autocomplete" → devstral-small-2 (local)
 # route: token_count > 50000 → deepseek-flash (cloud, solo no sensible)
 # default → qwen36-local (local)`,
         codeLanguage: 'bash',
         snippetBlocks: [
-          { type: 'one-sentence', text: 'توجّه PromptQuorum مهام البرمجة إلى Qwen3.6 المحلي للشيفرة الحساسة وإلى DeepSeek API للتوليد الضخم غير الحساس.' },
+          { type: 'one-sentence', text: 'في هذا المثال تبقى الشيفرة الخاصة وشيفرة العملاء على Qwen3.6 المحلي، ولا يذهب إلى DeepSeek API إلا التوليد الضخم غير الحساس.' },
         ],
       },
       relatedReading: {
@@ -1654,7 +1654,7 @@ DEEPSEEK_MODEL=deepseek-flash
       { label: 'A realidade da latência', anchor: '#latency' },
       { label: 'Requisitos de hardware', anchor: '#hardware' },
       { label: 'Estratégia de despacho multimodelo', anchor: '#dispatch-strategy' },
-      { label: 'Integração com o PromptQuorum', anchor: '#promptquorum' },
+      { label: 'Exemplo de regras de roteamento', anchor: '#promptquorum' },
       { label: 'Leituras relacionadas', anchor: '#related-reading' },
       { label: 'Perguntas frequentes', anchor: '#faq' },
     ],
@@ -1793,7 +1793,7 @@ ollama run qwen36-local`,
           { 'Tipo de tarefa': 'Código privado (dados de clientes)', 'Modelo recomendado': 'Qwen3.6 27B (local)', 'Por quê': 'O código permanece no seu hardware' },
           { 'Tipo de tarefa': 'Autocompletar (interativo)', 'Modelo recomendado': 'Devstral Small 2 (local)', 'Por quê': 'Modelo mais leve, sem ida e volta pela rede' },
           { 'Tipo de tarefa': 'Revisão de código (não sensível)', 'Modelo recomendado': 'API do DeepSeek', 'Por quê': 'US$ 0,15/1M de entrada fora do pico, alto desempenho' },
-          { 'Tipo de tarefa': 'Refatoração complexa (vários arquivos)', 'Modelo recomendado': 'Qwen3.6 27B (local) + consenso PromptQuorum', 'Por quê': 'Melhor número local de SWE-bench, código local' },
+          { 'Tipo de tarefa': 'Refatoração complexa (vários arquivos)', 'Modelo recomendado': 'Qwen3.6 27B (local)', 'Por quê': 'Melhor número local de SWE-bench, código local' },
           { 'Tipo de tarefa': 'Geração de testes em lote', 'Modelo recomendado': 'API do DeepSeek', 'Por quê': 'Otimizado em custo para volume não sensível' },
         ],
         columns: ['Tipo de tarefa', 'Modelo recomendado', 'Por quê'],
@@ -1801,10 +1801,10 @@ ollama run qwen36-local`,
       },
       promptquorum: {
         id: 'promptquorum',
-        title: 'Integração com o PromptQuorum',
-        content: 'O PromptQuorum roteia as tarefas de código entre o Qwen local, o Devstral local e APIs em nuvem conforme regras de classificação que você define. Isso elimina a troca manual de modelos e implementa automaticamente a matriz de despacho acima.',
-        codeBlock: `# Configuração de roteamento do PromptQuorum para cargas de trabalho de código
-# Defina nas configurações do PromptQuorum ou no arquivo .env
+        title: 'Exemplo de regras de roteamento',
+        content: 'Você pode escrever a matriz de despacho acima como regras de roteamento e aplicá-las no seu próprio script ou gateway. O exemplo abaixo é uma pseudoconfiguração ilustrativa, não o formato de arquivo da PromptQuorum nem de outro produto. A PromptQuorum envia um mesmo prompt a vários modelos para você comparar as respostas.',
+        codeBlock: `# Pseudoconfiguração ilustrativa (não é o formato de nenhum produto)
+# Exemplo de regras de roteamento para tarefas de código
 
 # Modelos locais (via Ollama)
 LOCAL_OLLAMA_URL=http://localhost:11434/v1
@@ -1815,14 +1815,14 @@ LOCAL_AUTOCOMPLETE_MODEL=devstral-small-2     # Devstral Small 2 24B
 DEEPSEEK_API_KEY=sua_chave_aqui
 DEEPSEEK_MODEL=deepseek-flash
 
-# Regras de roteamento (despacho PromptQuorum)
+# Regras de roteamento (exemplo)
 # route: task_contains("private") OR task_contains("customer") -> qwen36-local (local)
 # route: task_type == "autocomplete" -> devstral (local)
 # route: token_count > 50000 -> deepseek-chat (nuvem, apenas nao sensivel)
 # default -> qwen36-local (local)`,
         codeLanguage: 'bash',
         snippetBlocks: [
-          { type: 'one-sentence', text: 'A PromptQuorum roteia tarefas de código para o Qwen3.6 local em código sensível e para uma API do DeepSeek na geração em massa não sensível.' },
+          { type: 'one-sentence', text: 'Neste exemplo, código privado e de clientes fica no Qwen3.6 local, e só a geração em massa não sensível vai para uma API do DeepSeek.' },
         ],
       },
       relatedReading: {
@@ -1887,7 +1887,7 @@ DEEPSEEK_MODEL=deepseek-flash
       { label: '실제 지연 시간', anchor: '#latency' },
       { label: '하드웨어 요구 사항', anchor: '#hardware' },
       { label: '멀티 모델 디스패치 전략', anchor: '#dispatch-strategy' },
-      { label: 'PromptQuorum 연동', anchor: '#promptquorum' },
+      { label: '라우팅 규칙 예시', anchor: '#promptquorum' },
       { label: '관련 자료', anchor: '#related-reading' },
       { label: '자주 묻는 질문', anchor: '#faq' },
     ],
@@ -2026,7 +2026,7 @@ ollama run qwen36-local`,
           { '작업 유형': '비공개 코드 (고객 데이터)', '추천 모델': 'Qwen3.6 27B (로컬)', '이유': '코드가 내 하드웨어에 남음' },
           { '작업 유형': '자동 완성 (대화형)', '추천 모델': 'Devstral Small 2 (로컬)', '이유': '더 가벼운 모델, 네트워크 왕복 없음' },
           { '작업 유형': '코드 리뷰 (민감하지 않음)', '추천 모델': 'DeepSeek API', '이유': '비피크 입력 $0.15/1M, 높은 처리량' },
-          { '작업 유형': '복잡한 리팩터링 (여러 파일)', '추천 모델': 'Qwen3.6 27B (로컬) + PromptQuorum 합의', '이유': '가장 강력한 로컬 SWE-bench 수치, 코드는 로컬' },
+          { '작업 유형': '복잡한 리팩터링 (여러 파일)', '추천 모델': 'Qwen3.6 27B (로컬)', '이유': '가장 강력한 로컬 SWE-bench 수치, 코드는 로컬' },
           { '작업 유형': '배치 테스트 생성', '추천 모델': 'DeepSeek API', '이유': '민감하지 않은 대량 작업에 비용 최적화' },
         ],
         columns: ['작업 유형', '추천 모델', '이유'],
@@ -2034,10 +2034,10 @@ ollama run qwen36-local`,
       },
       promptquorum: {
         id: 'promptquorum',
-        title: 'PromptQuorum 연동',
-        content: 'PromptQuorum은 사용자가 정의한 작업 분류 규칙에 따라 로컬 Qwen, 로컬 Devstral, 클라우드 API로 코드 작업을 라우팅합니다. 이를 통해 수동 모델 전환이 불필요해지며 위의 디스패치 매트릭스가 자동으로 구현됩니다.',
-        codeBlock: `# 코딩 워크로드를 위한 PromptQuorum 라우팅 설정
-# PromptQuorum 설정 또는 .env 파일에 지정하십시오
+        title: '라우팅 규칙 예시',
+        content: '위의 디스패치 매트릭스는 라우팅 규칙으로 정리해 자체 스크립트나 게이트웨이에서 적용할 수 있습니다. 아래 예시는 설명용 의사 설정이며 PromptQuorum이나 다른 제품의 설정 파일 형식이 아닙니다. PromptQuorum은 하나의 프롬프트를 여러 모델에 보내 답변을 비교할 수 있게 합니다.',
+        codeBlock: `# 설명용 의사 설정(제품의 설정 파일 형식이 아님)
+# 코딩 작업용 라우팅 규칙 예시
 
 # 로컬 모델 (Ollama를 통해)
 LOCAL_OLLAMA_URL=http://localhost:11434/v1
@@ -2048,14 +2048,14 @@ LOCAL_AUTOCOMPLETE_MODEL=devstral-small-2     # Devstral Small 2 24B
 DEEPSEEK_API_KEY=your_key_here
 DEEPSEEK_MODEL=deepseek-flash
 
-# 라우팅 규칙 (PromptQuorum 디스패치)
+# 라우팅 규칙(예시)
 # route: task_contains("private") OR task_contains("customer") → qwen36-local (로컬)
 # route: task_type == "autocomplete" → devstral (로컬)
 # route: token_count > 50000 → deepseek-chat (클라우드, 비민감 전용)
 # default → qwen36-local (로컬)`,
         codeLanguage: 'bash',
         snippetBlocks: [
-          { type: 'one-sentence', text: 'PromptQuorum은 코딩 작업을 민감한 코드는 로컬 Qwen3.6으로, 민감하지 않은 대량 생성은 DeepSeek API로 라우팅합니다.' },
+          { type: 'one-sentence', text: '이 예시에서는 비공개 코드와 고객 코드는 로컬 Qwen3.6에 두고, 민감하지 않은 대량 생성만 DeepSeek API로 보냅니다.' },
         ],
       },
       relatedReading: {

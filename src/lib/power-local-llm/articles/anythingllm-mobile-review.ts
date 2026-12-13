@@ -388,7 +388,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'How does AnythingLLM Mobile compare to PocketPal AI or Private LLM?',
-            a: 'PocketPal AI and Private LLM are on-device-only mobile chat apps with no server-connection mode; AnythingLLM Mobile is the only app in this comparison with a genuine dual design — standalone on-device inference plus an optional connected mode to a self-hosted or cloud AnythingLLM instance. Choose AnythingLLM Mobile if you want that flexibility or already use desktop AnythingLLM; choose PocketPal AI (free, iPhone/Android) or Private LLM (paid, Apple-only) if you specifically want an iPhone app, since AnythingLLM Mobile is Android-only.',
+            a: 'PocketPal AI and Private LLM are on-device-only mobile chat apps with no server-connection mode; AnythingLLM Mobile and RikkaHub are the two apps in this comparison with a genuine dual design; AnythingLLM Mobile offers — standalone on-device inference plus an optional connected mode to a self-hosted or cloud AnythingLLM instance. Choose AnythingLLM Mobile if you want that flexibility or already use desktop AnythingLLM; choose PocketPal AI (free, iPhone/Android) or Private LLM (paid, Apple-only) if you specifically want an iPhone app, since AnythingLLM Mobile is Android-only.',
           },
           { q: "What is the latest version of AnythingLLM Mobile?", a: "The latest release of AnythingLLM Mobile on GitHub is 1.4.0, published on 8 December 2026, according to the [project Releases page](https://github.com/Mintplex-Labs/anythingllm-mobile/releases/tag/v1.4.0) (checked 12 December 2026). PromptQuorum has not tested this version." },
         ],
@@ -839,7 +839,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Wie schneidet AnythingLLM Mobile im Vergleich zu PocketPal AI oder Private LLM ab?',
-            a: 'PocketPal AI und Private LLM sind reine On-Device-Chat-Apps ohne Server-Verbindungsmodus; AnythingLLM Mobile ist in diesem Vergleich die einzige App mit einem echten dualen Design — eigenständige On-Device-Inferenz plus optionalem verbundenem Modus zu einer selbst gehosteten oder Cloud-AnythingLLM-Instanz. Wählen Sie AnythingLLM Mobile, wenn Sie diese Flexibilität möchten oder bereits AnythingLLM auf dem Desktop nutzen; wählen Sie PocketPal AI (kostenlos, iPhone/Android) oder Private LLM (kostenpflichtig, nur Apple), wenn Sie speziell eine iPhone-App suchen, da AnythingLLM Mobile nur für Android verfügbar ist.',
+            a: 'PocketPal AI und Private LLM sind reine On-Device-Chat-Apps ohne Server-Verbindungsmodus; AnythingLLM Mobile und RikkaHub sind in diesem Vergleich die beiden Apps mit einem echten dualen Design; AnythingLLM Mobile bietet — eigenständige On-Device-Inferenz plus optionalem verbundenem Modus zu einer selbst gehosteten oder Cloud-AnythingLLM-Instanz. Wählen Sie AnythingLLM Mobile, wenn Sie diese Flexibilität möchten oder bereits AnythingLLM auf dem Desktop nutzen; wählen Sie PocketPal AI (kostenlos, iPhone/Android) oder Private LLM (kostenpflichtig, nur Apple), wenn Sie speziell eine iPhone-App suchen, da AnythingLLM Mobile nur für Android verfügbar ist.',
           },
           {
             q: 'Muss ich bei der Verwendung von AnythingLLM Mobile die DSGVO beachten?',
@@ -1298,7 +1298,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Cómo se compara AnythingLLM Mobile con PocketPal AI o Private LLM?',
-            a: 'PocketPal AI y Private LLM son apps de chat móvil exclusivamente en el dispositivo, sin modo de conexión a servidor; AnythingLLM Mobile es la única app de esta comparación con un diseño dual real: inferencia autónoma en el dispositivo más un modo conectado opcional a una instancia autoalojada o en la nube de AnythingLLM. Elige AnythingLLM Mobile si quieres esa flexibilidad o ya usas AnythingLLM en escritorio; elige PocketPal AI (gratis, iPhone/Android) o Private LLM (de pago, solo Apple) si buscas específicamente una app para iPhone, ya que AnythingLLM Mobile solo está disponible para Android.',
+            a: 'PocketPal AI y Private LLM son apps de chat móvil exclusivamente en el dispositivo, sin modo de conexión a servidor; AnythingLLM Mobile y RikkaHub son las dos apps de esta comparación con un diseño dual real; AnythingLLM Mobile ofrece inferencia autónoma en el dispositivo más un modo conectado opcional a una instancia autoalojada o en la nube de AnythingLLM. Elige AnythingLLM Mobile si quieres esa flexibilidad o ya usas AnythingLLM en escritorio; elige PocketPal AI (gratis, iPhone/Android) o Private LLM (de pago, solo Apple) si buscas específicamente una app para iPhone, ya que AnythingLLM Mobile solo está disponible para Android.',
           },
           { q: "¿Cuál es la última versión de AnythingLLM Mobile?", a: "La última versión de AnythingLLM Mobile en GitHub es la 1.4.0, publicada el 8 de diciembre de 2026, según la [página de Releases del proyecto](https://github.com/Mintplex-Labs/anythingllm-mobile/releases/tag/v1.4.0) (comprobado el 12 de diciembre de 2026). PromptQuorum no ha probado esta versión." },
         ],
@@ -1749,7 +1749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Comment AnythingLLM Mobile se compare-t-il à PocketPal AI ou Private LLM ?',
-            a: 'PocketPal AI et Private LLM sont des applications de chat mobile exclusivement sur l\'appareil, sans mode de connexion à un serveur ; AnythingLLM Mobile est la seule application de cette comparaison à avoir une véritable double conception — inférence autonome sur l\'appareil plus mode connecté optionnel vers une instance AnythingLLM auto-hébergée ou cloud. Choisissez AnythingLLM Mobile si vous voulez cette flexibilité ou utilisez déjà AnythingLLM sur ordinateur ; choisissez PocketPal AI (gratuite, iPhone/Android) ou Private LLM (payante, Apple uniquement) si vous cherchez spécifiquement une application iPhone, puisqu\'AnythingLLM Mobile n\'est disponible que sur Android.',
+            a: 'PocketPal AI et Private LLM sont des applications de chat mobile exclusivement sur l\'appareil, sans mode de connexion à un serveur ; AnythingLLM Mobile et RikkaHub sont les deux applications de cette comparaison à avoir une véritable double conception ; AnythingLLM Mobile propose — inférence autonome sur l\'appareil plus mode connecté optionnel vers une instance AnythingLLM auto-hébergée ou cloud. Choisissez AnythingLLM Mobile si vous voulez cette flexibilité ou utilisez déjà AnythingLLM sur ordinateur ; choisissez PocketPal AI (gratuite, iPhone/Android) ou Private LLM (payante, Apple uniquement) si vous cherchez spécifiquement une application iPhone, puisqu\'AnythingLLM Mobile n\'est disponible que sur Android.',
           },
           { q: "Quelle est la dernière version de AnythingLLM Mobile ?", a: "La dernière version de AnythingLLM Mobile sur GitHub est la 1.4.0, publiée le 8 décembre 2026, selon la [page des Releases du projet](https://github.com/Mintplex-Labs/anythingllm-mobile/releases/tag/v1.4.0) (vérifié le 12 décembre 2026). PromptQuorum n'a pas testé cette version." },
         ],
@@ -2200,7 +2200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'AnythingLLM MobileはPocketPal AIやPrivate LLMと比べてどうですか？',
-            a: 'PocketPal AIとPrivate LLMは、サーバー接続モードのない、オンデバイス専用のモバイルチャットアプリです。AnythingLLM Mobileは、この比較の中で唯一、オンデバイス単独推論と、自前ホストまたはクラウドのAnythingLLMインスタンスへの任意の接続モードを組み合わせた本物の二重設計を持つアプリです。この柔軟性が欲しい、またはすでにデスクトップ版AnythingLLMを使っている場合はAnythingLLM Mobileを選び、AnythingLLM Mobileはandroid限定であるため、特にiPhoneアプリが欲しい場合はPocketPal AI（無料、iPhone/Android）またはPrivate LLM（有料、Appleのみ）を選んでください。',
+            a: 'PocketPal AIとPrivate LLMは、サーバー接続モードのない、オンデバイス専用のモバイルチャットアプリです。この比較で本物の二重設計を持つアプリは、AnythingLLM MobileとRikkaHubの2つです。AnythingLLM Mobileは、オンデバイス単独推論と、自前ホストまたはクラウドのAnythingLLMインスタンスへの任意の接続モードを組み合わせています。この柔軟性が欲しい、またはすでにデスクトップ版AnythingLLMを使っている場合はAnythingLLM Mobileを選び、AnythingLLM Mobileはandroid限定であるため、特にiPhoneアプリが欲しい場合はPocketPal AI（無料、iPhone/Android）またはPrivate LLM（有料、Appleのみ）を選んでください。',
           },
           { q: "AnythingLLM Mobileの最新バージョンは何ですか？", a: "プロジェクトの[Releasesページ](https://github.com/Mintplex-Labs/anythingllm-mobile/releases/tag/v1.4.0)によれば、GitHub上のAnythingLLM Mobileの最新リリースは1.4.0で、2026年12月8日に公開されています（2026年12月12日確認）。PromptQuorumはこのバージョンをテストしていません。" },
         ],
@@ -2652,7 +2652,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Como o AnythingLLM Mobile se compara ao PocketPal AI ou ao Private LLM?',
-            a: 'O PocketPal AI e o Private LLM são apps de chat móvel exclusivamente no aparelho, sem modo de conexão a servidor; o AnythingLLM Mobile é o único app desta comparação com um design duplo genuíno — inferência autônoma no aparelho mais um modo conectado opcional a uma instância auto-hospedada ou na nuvem do AnythingLLM. Escolha o AnythingLLM Mobile se quiser essa flexibilidade ou já usar o AnythingLLM no desktop; escolha o PocketPal AI (gratuito, iPhone/Android) ou o Private LLM (pago, só Apple) se estiver procurando especificamente um app para iPhone, já que o AnythingLLM Mobile só está disponível para Android.',
+            a: 'O PocketPal AI e o Private LLM são apps de chat móvel exclusivamente no aparelho, sem modo de conexão a servidor; o AnythingLLM Mobile e o RikkaHub são os dois apps desta comparação com um design duplo genuíno; o AnythingLLM Mobile oferece inferência autônoma no aparelho mais um modo conectado opcional a uma instância auto-hospedada ou na nuvem do AnythingLLM. Escolha o AnythingLLM Mobile se quiser essa flexibilidade ou já usar o AnythingLLM no desktop; escolha o PocketPal AI (gratuito, iPhone/Android) ou o Private LLM (pago, só Apple) se estiver procurando especificamente um app para iPhone, já que o AnythingLLM Mobile só está disponível para Android.',
           },
           { q: "Qual é a versão mais recente do AnythingLLM Mobile?", a: "A versão mais recente do AnythingLLM Mobile no GitHub é a 1.4.0, publicada em 8 de dezembro de 2026, segundo a [página de Releases do projeto](https://github.com/Mintplex-Labs/anythingllm-mobile/releases/tag/v1.4.0) (verificado em 12 de dezembro de 2026). A PromptQuorum não testou esta versão." },
         ],
@@ -3103,7 +3103,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'كيف يقارن AnythingLLM Mobile بـ PocketPal AI أو Private LLM؟',
-            a: 'PocketPal AI وPrivate LLM تطبيقا محادثة جوال يعملان حصريًا على الجهاز دون وضع اتصال بخادم؛ أما AnythingLLM Mobile فهو التطبيق الوحيد في هذه المقارنة الذي يتمتع بتصميم مزدوج حقيقي — استدلال مستقل على الجهاز بالإضافة إلى وضع متصل اختياري بنسخة AnythingLLM مستضافة ذاتيًا أو سحابية. اختر AnythingLLM Mobile إذا أردت هذه المرونة أو كنت تستخدم بالفعل AnythingLLM على سطح المكتب؛ واختر PocketPal AI (مجاني، iPhone/Android) أو Private LLM (مدفوع، Apple فقط) إذا كنت تبحث تحديدًا عن تطبيق لـ iPhone، لأن AnythingLLM Mobile متاح فقط لأندرويد.',
+            a: 'PocketPal AI وPrivate LLM تطبيقا محادثة جوال يعملان حصريًا على الجهاز دون وضع اتصال بخادم؛ أما AnythingLLM Mobile وRikkaHub فهما التطبيقان في هذه المقارنة اللذان يتمتعان بتصميم مزدوج حقيقي، ويقدم AnythingLLM Mobile استدلالًا مستقلًا على الجهاز بالإضافة إلى وضع متصل اختياري بنسخة AnythingLLM مستضافة ذاتيًا أو سحابية. اختر AnythingLLM Mobile إذا أردت هذه المرونة أو كنت تستخدم بالفعل AnythingLLM على سطح المكتب؛ واختر PocketPal AI (مجاني، iPhone/Android) أو Private LLM (مدفوع، Apple فقط) إذا كنت تبحث تحديدًا عن تطبيق لـ iPhone، لأن AnythingLLM Mobile متاح فقط لأندرويد.',
           },
           { q: "ما أحدث إصدار من AnythingLLM Mobile؟", a: "أحدث إصدار من AnythingLLM Mobile على GitHub هو 1.4.0، نُشر في 8 ديسمبر 2026، وفقًا لـ[صفحة الإصدارات الخاصة بالمشروع](https://github.com/Mintplex-Labs/anythingllm-mobile/releases/tag/v1.4.0) (تم التحقق في 12 ديسمبر 2026). لم تختبر PromptQuorum هذا الإصدار." },
         ],
@@ -3554,7 +3554,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'AnythingLLM Mobile与PocketPal AI或Private LLM相比如何？',
-            a: 'PocketPal AI和Private LLM是纯设备端的移动聊天应用，没有服务器连接模式；而AnythingLLM Mobile是本对比中唯一采用真正双重设计的应用——既有设备端独立推理，又有可选的连接模式，可连接自托管或云端的AnythingLLM实例。如果你需要这种灵活性，或者已经在桌面上使用AnythingLLM，就选择AnythingLLM Mobile；如果你专门需要一款iPhone应用，由于AnythingLLM Mobile仅支持Android，请选择PocketPal AI（免费，iPhone/Android）或Private LLM（付费，仅限Apple）。',
+            a: 'PocketPal AI和Private LLM是纯设备端的移动聊天应用，没有服务器连接模式；而本对比中采用真正双重设计的应用是AnythingLLM Mobile和RikkaHub这两款；AnythingLLM Mobile既有设备端独立推理，又有可选的连接模式，可连接自托管或云端的AnythingLLM实例。如果你需要这种灵活性，或者已经在桌面上使用AnythingLLM，就选择AnythingLLM Mobile；如果你专门需要一款iPhone应用，由于AnythingLLM Mobile仅支持Android，请选择PocketPal AI（免费，iPhone/Android）或Private LLM（付费，仅限Apple）。',
           },
           { q: "AnythingLLM Mobile的最新版本是什么？", a: "根据项目的[Releases页面](https://github.com/Mintplex-Labs/anythingllm-mobile/releases/tag/v1.4.0)，AnythingLLM Mobile在GitHub上的最新版本为1.4.0，发布于2026年12月8日（2026年12月12日核对）。PromptQuorum未测试此版本。" },
         ],
@@ -4006,7 +4006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'AnythingLLM Mobile은 PocketPal AI나 Private LLM과 비교하면 어떤가요?',
-            a: 'PocketPal AI와 Private LLM은 서버 연결 모드가 없는 순수 온디바이스 모바일 채팅 앱입니다; AnythingLLM Mobile은 이 비교에서 유일하게 진정한 이중 설계 — 온디바이스 독립형 추론과, 자체 호스팅되거나 클라우드에 있는 AnythingLLM 인스턴스로의 선택적 연결 모드 — 를 갖춘 앱입니다. 이러한 유연성을 원하거나 이미 데스크톱에서 AnythingLLM을 사용 중이라면 AnythingLLM Mobile을 선택하고, AnythingLLM Mobile이 Android 전용이므로 특히 iPhone 앱이 필요하다면 PocketPal AI(무료, iPhone/Android) 또는 Private LLM(유료, Apple 전용)을 선택하세요.',
+            a: 'PocketPal AI와 Private LLM은 서버 연결 모드가 없는 순수 온디바이스 모바일 채팅 앱입니다; 이 비교에서 진정한 이중 설계를 갖춘 앱은 AnythingLLM Mobile과 RikkaHub 두 가지입니다. AnythingLLM Mobile은 온디바이스 독립형 추론과, 자체 호스팅되거나 클라우드에 있는 AnythingLLM 인스턴스로의 선택적 연결 모드를 제공합니다. 이러한 유연성을 원하거나 이미 데스크톱에서 AnythingLLM을 사용 중이라면 AnythingLLM Mobile을 선택하고, AnythingLLM Mobile이 Android 전용이므로 특히 iPhone 앱이 필요하다면 PocketPal AI(무료, iPhone/Android) 또는 Private LLM(유료, Apple 전용)을 선택하세요.',
           },
           { q: "AnythingLLM Mobile의 최신 버전은 무엇인가요?", a: "프로젝트의 [Releases 페이지](https://github.com/Mintplex-Labs/anythingllm-mobile/releases/tag/v1.4.0)에 따르면 GitHub의 AnythingLLM Mobile 최신 릴리스는 2026년 12월 8일에 공개된 1.4.0입니다(2026년 12월 12일 확인). PromptQuorum은 이 버전을 테스트하지 않았습니다." },
         ],
