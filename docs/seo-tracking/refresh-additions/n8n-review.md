@@ -1,0 +1,599 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- GitHub: [n8n-io/n8n](https://github.com/n8n-io/n8n), ${st('en')('n8n')} stars; latest stable release 3.5.6 (December 10, 2026)
+- Self-hosted Community edition is free; Cloud Starter and Pro, self-hosted Business and Enterprise are paid
+- From n8n 3.0, self-hosting runs on Docker (npm installs ended); n8n Cloud is the managed option
+- GitHub: [n8n-io/n8n](https://github.com/n8n-io/n8n) has ${st('en')('n8n')} stars. Latest stable release: 3.5.6 (December 10, 2026). Last upstream update: December 13, 2026
+- Self-hosted Community is free. Paid plans on [n8n\'s pricing page](https://n8n.io/pricing), billed annually: Starter €20, Pro €50, Business €667 per month; Enterprise on request
+- n8n\'s homepage says it is trusted by Fortune 500 companies. That is a vendor marketing claim PromptQuorum has not independently verified
+- 500+ native integrations, according to [n8n\'s homepage](https://n8n.io), plus generic HTTP Request and Webhook nodes for services without a dedicated node
+- Self-hostable: runs as a Docker container on your own machine or server (from n8n 3.0 npm installs are no longer supported), so workflow data is stored on infrastructure you control
+- Without a commercial agreement you may not host n8n as a service where your clients build workflows, or white-label it. n8n\'s [license FAQ](https://docs.n8n.io/n8n-community-license/community-license/license-faq) allows building automations for clients on your instance if they cannot create or edit
+- Paid features sit behind a license key. Source files with `.ee.` in their name fall under the separate n8n Enterprise License, not the Sustainable Use License
+- **n8n is a server platform you self-host with Docker, or use as the managed n8n Cloud service.** There is no desktop installer. From n8n 3.0, the `npm` and `npx n8n` routes are no longer supported.
+- One-line setup: with Docker running, `curl -fsSL https://get.n8n.io | sh` writes the configuration and starts n8n at `http://localhost:5678` ([one-line setup docs](https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup)). Read a script before you pipe it into a shell.
+- Docker Compose: for a team or production instance, follow the [Docker Compose guide](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose). It starts with SQLite; n8n recommends PostgreSQL for production.
+- Coming from npm: the `n8n` package on npm stays on the last 2.x release. Before moving to 3.x, run **Settings > Migration Report** on your 2.x instance and read the [v3.0 breaking changes](https://docs.n8n.io/changelog/v30-breaking-changes).
+- With local AI included: n8n\'s [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) is a Docker Compose template that starts n8n, Ollama, Qdrant and PostgreSQL.
+- Managed alternative: use [n8n Cloud](https://n8n.io/cloud) if you would rather not operate the server, database and updates yourself.
+- System needs: Docker Engine (or Docker Desktop) with Compose v2, a persistent volume for data, and port 5678. See the [production requirements](https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements).
+- No, not for self-hosting current versions. From n8n 3.0 you need a Docker-based deployment (Docker, Docker Compose or Kubernetes). `npm install n8n -g` still installs the last 2.x release. n8n Cloud needs no installation.
+- **n8n connects to local models through its Ollama Chat Model node.** The default base URL is `http://localhost:11434`, the port [Ollama](https://ollama.com) listens on. Inside Docker, `localhost` means the n8n container itself, so most Docker setups need a different address.
+- Install and run [Ollama](https://ollama.com) on the n8n machine or one it can reach, and pull at least one model, for example `ollama pull llama3.2`
+- In n8n, add an **Ollama Chat Model** node and create an [Ollama credential](https://docs.n8n.io/integrations/builtin/credentials/ollama). Ollama on the host and n8n in Docker: `http://host.docker.internal:11434`. Both as containers on one Docker network: `http://ollama:11434`. No Docker: `http://loc
+- Pick one of your pulled models and set temperature, Top K and Top P on the node
+- Connect the node to a **Basic LLM Chain** for prompt-and-response, or to an **AI Agent** node when the model should call tools. For agents, pick a model that Ollama lists with tool support
+- Swap in an **OpenAI Chat Model** or **Anthropic Chat Model** node for steps that need a cloud model; the rest of the workflow stays the same
+- For models and a vector database together, use the [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit). On Apple Silicon, Docker cannot use the GPU, so its README suggests running Ollama natively and pointing n8n at `host.docker.internal:11434`
+- A node that uses a locally pulled Ollama model keeps its prompt and response on the machine running Ollama. Ollama cloud models or an `ollama.com` base URL send data to Ollama\'s servers. A workflow is local end to end only if every AI node uses a local model.
+- Connection failing? On Linux, n8n in Docker needs `--add-host host.docker.internal:host-gateway`, and Ollama must listen on `0.0.0.0`. For `ECONNREFUSED ::1:11434`, use `127.0.0.1` instead of `localhost`. See [common issues](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-
+- **Self-hosting the Community edition is free under the Sustainable Use License.** n8n\'s paid plans are priced in euros and limited by workflow executions per month; the figures below are for annual billing.
+- Community (self-hosted): free. Registering the instance by email is also free and adds folders, debugging in the editor and custom execution data
+- Starter (hosted by n8n): €20 per month billed annually, 2,500 executions per month, 5 concurrent executions
+- Pro (hosted by n8n): €50 per month billed annually, 10,000 executions per month
+- Business (self-hosted): €667 per month billed annually, 40,000 executions per month, adds SSO, LDAP, environments, queue mode and Git version control. n8n offers 50% off to companies with under 20 employees
+- Enterprise: price on request from [n8n](https://n8n.io/enterprise); hosted or self-hosted, with custom execution volume
+- One execution is one run of a whole workflow, however many steps it has. A workflow scheduled every 15 minutes runs 2,880 times in 30 days, which is more than the Starter allowance
+- €50/mo, 10,000 executions
+- €667/mo, 40,000 executions
+- Prices as listed on [n8n\'s pricing page](https://n8n.io/pricing) on December 13, 2026, per month with annual billing. Taxes, plan limits and prices can change.
+- You are comfortable self-hosting with Docker, or are willing to pay for the managed n8n Cloud service instead
+- You want neither self-hosting work nor a monthly execution limit: n8n Cloud plans cap executions per month
+- **[Flowise](/power-local-llm/flowise-ai-visual-workflow-builder-review)**: a visual builder for LLM chains and agents with Ollama support and an Apache 2.0 core. The project is archived, with no upstream update since August 13, 2026, so check that before choosing it
+- Choose a visual tool (n8n or Dify) when non-developers on the team need to read or edit the automation, and a code-first framework (LangChain, CrewAI) when the team writes and version-controls Python or JavaScript.
+- Self-hosting the Community edition is free under the Sustainable Use License, including for your own internal business use. n8n also sells hosted Cloud plans (Starter €20 and Pro €50 per month, billed annually), a self-hosted Business plan and a custom-priced Enterprise plan.
+- Install Docker, then run `curl -fsSL https://get.n8n.io | sh`, or follow the [Docker Compose guide](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose). From n8n 3.0, `npm install n8n` and `npx n8n` are no longer supported. n8n Cloud needs no installation.
+- The [n8n-io/n8n](https://github.com/n8n-io/n8n) repository has ${st('en')('n8n')} GitHub stars.
+- n8n\'s homepage says it is trusted by Fortune 500 companies. This is a claim n8n publishes about itself; PromptQuorum has not independently verified it.
+- Not without a commercial agreement with n8n. The Sustainable Use License covers your own internal business, personal and non-commercial use. n8n\'s [license FAQ](https://docs.n8n.io/n8n-community-license/community-license/license-faq) rules out hosting n8n as a service where clients build workflows,
+- All three are visual workflow builders with Ollama support. Flowise focuses on LLM chains and agents, but its project is archived. Dify combines a RAG pipeline and agent framework with its workflow builder under a modified Apache 2.0 license. n8n is a general automation platform under its own Sustai
+- What are n8n\'s system requirements?
+- For self-hosting n8n 3.x you need Docker Engine or Docker Desktop with Compose v2, persistent storage and port 5678. n8n\'s [OEM sizing example]( https://docs.n8n.io/deploy/host-n8n/deploy-as-an-oem-integration/prerequisites) lists 320 MB to 2 GB of memory and calls itself illustrative. A local mode
+- Why can\'t n8n connect to Ollama?
+- Usually because n8n runs in Docker, where `localhost` points to the n8n container. Use `http://host.docker.internal:11434` for Ollama on the host, or `http://ollama:11434` for an Ollama container named `ollama` on the same network. See n8n\'s [troubleshooting page](https://docs.n8n.io/integrations/b
+- How much does n8n Cloud cost?
+- n8n lists Starter at €20 per month for 2,500 executions and Pro at €50 per month for 10,000 executions, both billed annually. The Business plan at €667 per month is self-hosted. Prices are from [n8n\'s pricing page](https://n8n.io/pricing) on December 13, 2026.
+- n8n vs Ollama: what is the difference?
+- They do different jobs and work together. Ollama runs language models on your machine and serves them over an API. n8n is the workflow tool that calls such a model and passes the result to other apps. n8n does not replace Ollama, and Ollama does not build workflows with app integrations.
+- Official docs covering self-hosting and nodes.
+- https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup
+- The Docker-based install command for new instances.
+- https://docs.n8n.io/changelog/v30-breaking-changes
+- n8n v3.0 Breaking Changes
+- Why npm installs ended and what to check before upgrading.
+- https://docs.n8n.io/integrations/builtin/credentials/ollama
+- Base URL settings, including Docker setups.
+- https://docs.n8n.io/n8n-community-license/community-license/license-faq
+- What the Sustainable Use License allows and rules out.
+- Plans, prices and execution limits.
+- [Flowise Review](/power-local-llm/flowise-ai-visual-workflow-builder-review): the visual LLM workflow builder whose project is now archived, with what that means for users.
+- [Self-hosted AI Starter Kit Review](/power-local-llm/self-hosted-ai-starter-kit-review): the n8n, Ollama and Qdrant Docker Compose template covered on its own.
+- GitHub: [n8n-io/n8n](https://github.com/n8n-io/n8n), ${st('de')('n8n')} Sterne; neueste stabile Version 3.5.6 (10. Dezember 2026)
+- Die selbst gehostete Community-Edition ist kostenlos; Cloud Starter und Pro sowie die selbst gehosteten Pläne Business und Enterprise sind kostenpflichtig
+- Ab n8n 3.0 läuft Selbsthosting über Docker (npm-Installationen sind eingestellt); n8n Cloud ist die verwaltete Variante
+- GitHub: [n8n-io/n8n](https://github.com/n8n-io/n8n) hat ${st('de')('n8n')} Sterne. Neueste stabile Version: 3.5.6 (10. Dezember 2026). Letztes Update am Projekt: 13. Dezember 2026
+- Die selbst gehostete Community-Edition ist kostenlos. Bezahlpläne laut [n8n-Preisseite](https://n8n.io/pricing) bei jährlicher Abrechnung: Starter 20 €, Pro 50 €, Business 667 € pro Monat; Enterprise auf Anfrage
+- Auf der n8n-Startseite heißt es, Fortune-500-Unternehmen vertrauten n8n. Das ist eine Marketingaussage des Herstellers, die PromptQuorum nicht unabhängig geprüft hat
+- Mehr als 500 native Integrationen laut [n8n-Startseite](https://n8n.io), dazu allgemeine HTTP-Request- und Webhook-Knoten für Dienste ohne eigenen Knoten
+- Selbst hostbar: läuft als Docker-Container auf dem eigenen Rechner oder Server (ab n8n 3.0 keine npm-Installation mehr), sodass die Workflow-Daten auf Infrastruktur liegen, die Sie kontrollieren
+- Ohne kommerzielle Vereinbarung dürfen Sie n8n nicht als Dienst hosten, in dem Kunden selbst Workflows bauen, und es nicht als White-Label anbieten. Laut n8ns [Lizenz-FAQ](https://docs.n8n.io/n8n-community-license/community-license/license-faq) dürfen Sie auf Ihrer Instanz Automatisierungen für Kunde
+- Bezahlfunktionen sind durch einen Lizenzschlüssel freigeschaltet. Quelldateien mit `.ee.` im Namen fallen unter die separate n8n Enterprise License, nicht unter die Sustainable Use License
+- **n8n ist eine Serverplattform, die Sie mit Docker selbst hosten oder als verwalteten Dienst n8n Cloud nutzen.** Einen Desktop-Installer gibt es nicht. Ab n8n 3.0 werden die Wege über `npm` und `npx n8n` nicht mehr unterstützt.
+- Ein-Befehl-Installation: Bei laufendem Docker schreibt `curl -fsSL https://get.n8n.io | sh` die Konfiguration und startet n8n unter `http://localhost:5678` ([Anleitung](https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup)). Lesen Sie ein Skript, bevor Sie es an eine Shell weiterleiten
+- Docker Compose: Für Team- oder Produktivbetrieb folgen Sie der [Docker-Compose-Anleitung](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose). Sie startet mit SQLite; für den Produktivbetrieb empfiehlt n8n PostgreSQL.
+- Umstieg von npm: Das Paket `n8n` auf npm bleibt auf der letzten 2.x-Version. Führen Sie vor dem Wechsel auf 3.x in Ihrer 2.x-Instanz **Settings > Migration Report** aus und lesen Sie die [Breaking Changes von v3.0](https://docs.n8n.io/changelog/v30-breaking-changes).
+- Mit lokaler KI: n8ns [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) ist eine Docker-Compose-Vorlage, die n8n, Ollama, Qdrant und PostgreSQL startet.
+- Verwaltete Alternative: Nutzen Sie [n8n Cloud](https://n8n.io/cloud), wenn Sie Server, Datenbank und Updates nicht selbst betreiben möchten.
+- Systembedarf: Docker Engine (oder Docker Desktop) mit Compose v2, ein persistentes Volume für die Daten und Port 5678. Siehe die [Anforderungen für den Produktivbetrieb](https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements).
+- Nein, nicht für das Selbsthosten aktueller Versionen. Ab n8n 3.0 brauchen Sie eine Docker-basierte Bereitstellung (Docker, Docker Compose oder Kubernetes). `npm install n8n -g` installiert weiterhin nur die letzte 2.x-Version. Für n8n Cloud ist keine Installation nötig.
+- **n8n verbindet sich über den Knoten Ollama Chat Model mit lokalen Modellen.** Die voreingestellte Basis-URL ist `http://localhost:11434`, der Port von [Ollama](https://ollama.com). In Docker meint `localhost` den n8n-Container selbst, daher brauchen die meisten Docker-Setups eine andere Adresse.
+- Installieren und starten Sie [Ollama](https://ollama.com) auf dem n8n-Rechner oder einem erreichbaren Rechner und laden Sie mindestens ein Modell, zum Beispiel mit `ollama pull llama3.2`
+- Fügen Sie in n8n den Knoten **Ollama Chat Model** hinzu und legen Sie [Ollama-Zugangsdaten](https://docs.n8n.io/integrations/builtin/credentials/ollama) an. Ollama auf dem Host, n8n in Docker: `http://host.docker.internal:11434`. Beide als Container im selben Docker-Netzwerk: `http://ollama:11434`. 
+- Wählen Sie eines Ihrer geladenen Modelle und stellen Sie Temperature, Top K und Top P am Knoten ein
+- Verbinden Sie den Knoten mit einer **Basic LLM Chain** für Prompt und Antwort oder mit einem **AI-Agent**-Knoten, wenn das Modell Tools aufrufen soll. Wählen Sie für Agenten ein Modell, das Ollama mit Tool-Unterstützung führt
+- Für Schritte, die ein Cloud-Modell brauchen, setzen Sie einen **OpenAI-Chat-Model**- oder **Anthropic-Chat-Model**-Knoten ein; der übrige Workflow bleibt gleich
+- Für Modelle und Vektordatenbank zusammen nutzen Sie das [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit). Auf Apple Silicon kann Docker die GPU nicht nutzen; die README schlägt vor, Ollama nativ zu betreiben und n8n auf `host.docker.internal:11434` zu richten
+- Ein Knoten mit einem lokal geladenen Ollama-Modell hält Prompt und Antwort auf dem Rechner, auf dem Ollama läuft. Cloud-Modelle von Ollama oder eine Basis-URL auf `ollama.com` senden Daten an Ollamas Server. Lokal von Anfang bis Ende ist ein Workflow nur, wenn jeder KI-Knoten ein lokales Modell nutz
+- Keine Verbindung? Unter Linux braucht n8n in Docker `--add-host host.docker.internal:host-gateway`, und Ollama muss auf `0.0.0.0` lauschen. Bei `ECONNREFUSED ::1:11434` verwenden Sie `127.0.0.1` statt `localhost`. Siehe [häufige Probleme](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-no
+- **Das Selbsthosten der Community-Edition ist unter der Sustainable Use License kostenlos.** Die Bezahlpläne von n8n sind in Euro ausgepreist und nach Workflow-Ausführungen pro Monat begrenzt; die Werte unten gelten bei jährlicher Abrechnung.
+- Community (selbst gehostet): kostenlos. Die kostenlose Registrierung der Instanz per E-Mail ergänzt Ordner, Debugging im Editor und eigene Ausführungsdaten
+- Starter (von n8n gehostet): 20 € pro Monat bei jährlicher Abrechnung, 2.500 Ausführungen pro Monat, 5 gleichzeitige Ausführungen
+- Pro (von n8n gehostet): 50 € pro Monat bei jährlicher Abrechnung, 10.000 Ausführungen pro Monat
+- Business (selbst gehostet): 667 € pro Monat bei jährlicher Abrechnung, 40.000 Ausführungen pro Monat, zusätzlich SSO, LDAP, Umgebungen, Queue-Modus und Git-Versionierung. Firmen mit unter 20 Beschäftigten bietet n8n 50 % Rabatt
+- Enterprise: Preis auf Anfrage bei [n8n](https://n8n.io/enterprise); gehostet oder selbst gehostet, mit individuellem Ausführungsvolumen
+- Eine Ausführung ist ein Durchlauf eines ganzen Workflows, egal wie viele Schritte er hat. Ein alle 15 Minuten geplanter Workflow läuft in 30 Tagen 2.880-mal und übersteigt damit das Starter-Kontingent
+- 20 €/Monat, 2.500 Ausführungen
+- 50 €/Monat, 10.000 Ausführungen
+- 667 €/Monat, 40.000 Ausführungen
+- Preise laut [n8n-Preisseite](https://n8n.io/pricing) am 13. Dezember 2026, pro Monat bei jährlicher Abrechnung. Steuern, Limits und Preise können sich ändern.
+- Sie mit Selbsthosting per Docker vertraut sind oder bereit sind, stattdessen für den verwalteten Dienst n8n Cloud zu zahlen
+- Sie weder Selbsthosting-Aufwand noch ein monatliches Ausführungslimit wollen: Die n8n-Cloud-Pläne begrenzen die Ausführungen pro Monat
+- Ollama; Projekt archiviert
+- **[Flowise](/de/power-local-llm/flowise-ai-visual-workflow-builder-review)**: ein visueller Builder für LLM-Chains und Agenten mit Ollama-Unterstützung und Apache-2.0-Kern. Das Projekt ist archiviert, ohne Update seit dem 13. August 2026. Prüfen Sie das, bevor Sie sich dafür entscheiden
+- Wählen Sie ein visuelles Tool (n8n oder Dify), wenn auch Nicht-Entwickler die Automatisierung lesen oder bearbeiten müssen, und ein Code-Framework (LangChain, CrewAI), wenn das Team Python oder JavaScript schreibt und versioniert.
+- Das Selbsthosten der Community-Edition ist unter der Sustainable Use License kostenlos, auch für die eigene interne Geschäftsnutzung. n8n verkauft außerdem Cloud-Pläne (Starter 20 € und Pro 50 € pro Monat bei jährlicher Abrechnung), einen selbst gehosteten Business-Plan und einen Enterprise-Plan mit
+- Installieren Sie Docker und führen Sie `curl -fsSL https://get.n8n.io | sh` aus, oder folgen Sie der [Docker-Compose-Anleitung](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose). Ab n8n 3.0 werden `npm install n8n` und `npx n8n` nicht mehr unterstützt. Für n8n Cloud i
+- Das Repository [n8n-io/n8n](https://github.com/n8n-io/n8n) hat ${st('de')('n8n')} GitHub-Sterne.
+- Auf der n8n-Startseite heißt es, Fortune-500-Unternehmen vertrauten n8n. Das ist eine Aussage von n8n über sich selbst; PromptQuorum hat sie nicht unabhängig geprüft.
+- Nicht ohne kommerzielle Vereinbarung mit n8n. Die Sustainable Use License deckt die eigene interne, private und nicht kommerzielle Nutzung ab. Laut n8ns [Lizenz-FAQ](https://docs.n8n.io/n8n-community-license/community-license/license-faq) ist es nicht erlaubt, n8n als Dienst zu hosten, in dem Kunden
+- Alle drei sind visuelle Workflow-Builder mit Ollama-Unterstützung. Flowise konzentriert sich auf LLM-Chains und Agenten, das Projekt ist aber archiviert. Dify verbindet RAG-Pipeline und Agenten-Framework mit seinem Workflow-Builder unter einer angepassten Apache-2.0-Lizenz. n8n ist eine allgemeine A
+- Welche Systemanforderungen hat n8n?
+- Für das Selbsthosten von n8n 3.x brauchen Sie Docker Engine oder Docker Desktop mit Compose v2, persistenten Speicher und Port 5678. n8ns [Beispiel zur OEM-Dimensionierung](https://docs.n8n.io/deploy/host-n8n/deploy-as-an-oem-integration/prerequisites) nennt 320 MB bis 2 GB Arbeitsspeicher und verst
+- Warum verbindet sich n8n nicht mit Ollama?
+- Meist, weil n8n in Docker läuft und `localhost` dort auf den n8n-Container zeigt. Nutzen Sie `http://host.docker.internal:11434` für Ollama auf dem Host oder `http://ollama:11434` für einen Ollama-Container namens `ollama` im selben Netzwerk. Siehe n8ns [Fehlerbehebung](https://docs.n8n.io/integrati
+- n8n listet Starter mit 20 € pro Monat für 2.500 Ausführungen und Pro mit 50 € pro Monat für 10.000 Ausführungen, jeweils bei jährlicher Abrechnung. Der Business-Plan für 667 € pro Monat wird selbst gehostet. Stand der [n8n-Preisseite](https://n8n.io/pricing): 13. Dezember 2026.
+- n8n oder Ollama: Was ist der Unterschied?
+- Beide haben verschiedene Aufgaben und ergänzen sich. Ollama führt Sprachmodelle auf Ihrem Rechner aus und stellt sie über eine API bereit. n8n ist das Workflow-Werkzeug, das ein solches Modell aufruft und das Ergebnis an andere Apps weitergibt. n8n ersetzt Ollama nicht, und Ollama baut keine Workflo
+- Offizielle Dokumentation zu Selbsthosting und Knoten.
+- https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup
+- n8n Ein-Befehl-Installation
+- Der Docker-basierte Installationsbefehl für neue Instanzen.
+- https://docs.n8n.io/changelog/v30-breaking-changes
+- n8n v3.0 Breaking Changes
+- Warum npm-Installationen entfallen und was vor dem Upgrade zu prüfen ist.
+- https://docs.n8n.io/integrations/builtin/credentials/ollama
+- Einstellungen der Basis-URL, auch für Docker.
+- https://docs.n8n.io/n8n-community-license/community-license/license-faq
+- Was die Sustainable Use License erlaubt und ausschließt.
+- Pläne, Preise und Ausführungslimits.
+- [Flowise-Rezension](/de/power-local-llm/flowise-ai-visual-workflow-builder-review): der visuelle LLM-Workflow-Builder, dessen Projekt inzwischen archiviert ist, und was das für Nutzer bedeutet.
+- [Self-hosted AI Starter Kit im Test](/de/power-local-llm/self-hosted-ai-starter-kit-review): die Docker-Compose-Vorlage mit n8n, Ollama und Qdrant im Detail.
+- GitHub : [n8n-io/n8n](https://github.com/n8n-io/n8n), ${st('fr')('n8n')} étoiles ; dernière version stable 3.5.6 (10 décembre 2026)
+- L’édition Community auto-hébergée est gratuite ; Cloud Starter et Pro ainsi que les offres auto-hébergées Business et Enterprise sont payantes
+- Depuis n8n 3.0, l’auto-hébergement passe par Docker (fin des installations npm) ; n8n Cloud est la variante gérée
+- GitHub : [n8n-io/n8n](https://github.com/n8n-io/n8n) compte ${st('fr')('n8n')} étoiles. Dernière version stable : 3.5.6 (10 décembre 2026). Dernière mise à jour du projet : 13 décembre 2026
+- L’édition Community auto-hébergée est gratuite. Offres payantes selon la [page tarifs de n8n](https://n8n.io/pricing), en facturation annuelle : Starter 20 €, Pro 50 €, Business 667 € par mois ; Enterprise sur demande
+- La page d’accueil de n8n indique que des entreprises du Fortune 500 lui font confiance. Il s’agit d’une affirmation marketing de l’éditeur que PromptQuorum n’a pas vérifiée de façon indépendante
+- Plus de 500 intégrations natives selon la [page d’accueil de n8n](https://n8n.io), plus des nœuds HTTP Request et Webhook pour les services sans nœud dédié
+- Auto-hébergeable : fonctionne en conteneur Docker sur votre machine ou serveur (plus d’installation npm depuis n8n 3.0), les données des workflows restant sur une infrastructure que vous contrôlez
+- Sans accord commercial, vous ne pouvez pas héberger n8n comme un service où vos clients créent des workflows, ni le proposer en marque blanche. La [FAQ licence](https://docs.n8n.io/n8n-community-license/community-license/license-faq) de n8n autorise les automatisations créées pour des clients sur vo
+- Les fonctions payantes sont activées par une clé de licence. Les fichiers source contenant `.ee.` dans leur nom relèvent de la n8n Enterprise License, distincte de la Sustainable Use License
+- **n8n est une plateforme serveur que vous auto-hébergez avec Docker, ou que vous utilisez via le service géré n8n Cloud.** Il n’existe pas d’installateur de bureau. Depuis n8n 3.0, les voies `npm` et `npx n8n` ne sont plus prises en charge.
+- Installation en une commande : avec Docker démarré, `curl -fsSL https://get.n8n.io | sh` écrit la configuration et lance n8n sur `http://localhost:5678` ([documentation](https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup)). Lisez un script avant de le transmettre à un shell.
+- Docker Compose : pour une instance d’équipe ou de production, suivez le [guide Docker Compose](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose). Il démarre avec SQLite ; n8n recommande PostgreSQL en production.
+- Depuis npm : le paquet `n8n` sur npm reste sur la dernière version 2.x. Avant de passer à la 3.x, lancez **Settings > Migration Report** sur votre instance 2.x et lisez les [changements incompatibles de la v3.0](https://docs.n8n.io/changelog/v30-breaking-changes).
+- Avec l’IA locale incluse : le [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) de n8n est un modèle Docker Compose qui lance n8n, Ollama, Qdrant et PostgreSQL.
+- Alternative gérée : utilisez [n8n Cloud](https://n8n.io/cloud) si vous ne souhaitez pas exploiter vous-même le serveur, la base de données et les mises à jour.
+- Besoins système : Docker Engine (ou Docker Desktop) avec Compose v2, un volume persistant pour les données et le port 5678. Voir les [exigences de production](https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements).
+- Non, pas pour auto-héberger les versions actuelles. Depuis n8n 3.0, il faut un déploiement basé sur Docker (Docker, Docker Compose ou Kubernetes). `npm install n8n -g` installe toujours la dernière version 2.x. n8n Cloud ne demande aucune installation.
+- **n8n se connecte aux modèles locaux via son nœud Ollama Chat Model.** L’URL de base par défaut est `http://localhost:11434`, le port d’écoute d’[Ollama](https://ollama.com). Dans Docker, `localhost` désigne le conteneur n8n lui-même : la plupart des installations Docker exigent donc une autre adres
+- Installez et lancez [Ollama](https://ollama.com) sur la machine de n8n ou une machine accessible, et téléchargez au moins un modèle, par exemple avec `ollama pull llama3.2`
+- Dans n8n, ajoutez un nœud **Ollama Chat Model** et créez un [identifiant Ollama](https://docs.n8n.io/integrations/builtin/credentials/ollama). Ollama sur l’hôte et n8n dans Docker : `http://host.docker.internal:11434`. Deux conteneurs sur un même réseau Docker : `http://ollama:11434`. Sans Docker : 
+- Choisissez l’un de vos modèles téléchargés et réglez Temperature, Top K et Top P sur le nœud
+- Reliez le nœud à une **Basic LLM Chain** pour un simple échange, ou à un nœud **AI Agent** quand le modèle doit appeler des outils. Pour un agent, choisissez un modèle qu’Ollama signale comme compatible avec les outils
+- Placez un nœud **OpenAI Chat Model** ou **Anthropic Chat Model** pour les étapes qui exigent un modèle cloud ; le reste du workflow ne change pas
+- Pour réunir modèles et base vectorielle, utilisez le [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit). Sur Apple Silicon, Docker ne peut pas utiliser le GPU : son README propose de lancer Ollama en natif et de pointer n8n vers `host.docker.internal:11434`
+- Un nœud qui utilise un modèle Ollama téléchargé en local garde l’invite et la réponse sur la machine qui exécute Ollama. Les modèles cloud d’Ollama ou une URL de base `ollama.com` envoient les données aux serveurs d’Ollama. Un workflow n’est local de bout en bout que si chaque nœud IA utilise un mod
+- Connexion impossible ? Sous Linux, n8n dans Docker a besoin de `--add-host host.docker.internal:host-gateway` et Ollama doit écouter sur `0.0.0.0`. En cas de `ECONNREFUSED ::1:11434`, remplacez `localhost` par `127.0.0.1`. Voir les [problèmes courants](https://docs.n8n.io/integrations/builtin/cluste
+- **L’auto-hébergement de l’édition Community est gratuit sous la Sustainable Use License.** Les offres payantes de n8n sont tarifées en euros et limitées en exécutions de workflows par mois ; les montants ci-dessous valent en facturation annuelle.
+- Community (auto-hébergée) : gratuite. L’enregistrement gratuit de l’instance par e-mail ajoute les dossiers, le débogage dans l’éditeur et des données d’exécution personnalisées
+- Starter (hébergé par n8n) : 20 € par mois en facturation annuelle, 2 500 exécutions par mois, 5 exécutions simultanées
+- Pro (hébergé par n8n) : 50 € par mois en facturation annuelle, 10 000 exécutions par mois
+- Business (auto-hébergé) : 667 € par mois en facturation annuelle, 40 000 exécutions par mois, avec SSO, LDAP, environnements, mode file d’attente et versionnage Git. n8n propose 50 % de remise aux entreprises de moins de 20 salariés
+- Enterprise : prix sur demande auprès de [n8n](https://n8n.io/enterprise) ; hébergé ou auto-hébergé, avec volume d’exécutions sur mesure
+- Une exécution correspond à un passage complet d’un workflow, quel que soit son nombre d’étapes. Un workflow planifié toutes les 15 minutes s’exécute 2 880 fois en 30 jours, soit plus que le quota Starter
+- 20 €/mois, 2 500 exécutions
+- 50 €/mois, 10 000 exécutions
+- 667 €/mois, 40 000 exécutions
+- Sur mesure (contacter les ventes)
+- Tarifs affichés sur la [page tarifs de n8n](https://n8n.io/pricing) le 13 décembre 2026, par mois en facturation annuelle. Taxes, limites et prix peuvent changer.
+- Vous êtes à l’aise avec l’auto-hébergement sous Docker, ou acceptez de payer le service géré n8n Cloud
+- Vous ne voulez ni auto-hébergement ni limite mensuelle d’exécutions : les offres n8n Cloud plafonnent les exécutions par mois
+- **[Flowise](/fr/power-local-llm/flowise-ai-visual-workflow-builder-review)** : un éditeur visuel de chaînes et d’agents LLM, compatible Ollama, avec un cœur sous Apache 2.0. Le projet est archivé, sans mise à jour depuis le 13 août 2026 : tenez-en compte avant de le choisir
+- Choisissez un outil visuel (n8n ou Dify) quand des non-développeurs doivent lire ou modifier l’automatisation, et un framework de code (LangChain, CrewAI) quand l’équipe écrit et versionne du Python ou du JavaScript.
+- L’auto-hébergement de l’édition Community est gratuit sous la Sustainable Use License, y compris pour l’usage interne de votre entreprise. n8n vend aussi des offres Cloud (Starter 20 € et Pro 50 € par mois en facturation annuelle), une offre Business auto-hébergée et une offre Enterprise à prix sur 
+- Installez Docker puis lancez `curl -fsSL https://get.n8n.io | sh`, ou suivez le [guide Docker Compose](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose). Depuis n8n 3.0, `npm install n8n` et `npx n8n` ne sont plus pris en charge. n8n Cloud ne demande aucune installati
+- Le dépôt [n8n-io/n8n](https://github.com/n8n-io/n8n) compte ${st('fr')('n8n')} étoiles GitHub.
+- La page d’accueil de n8n indique que des entreprises du Fortune 500 lui font confiance. C’est une affirmation de n8n sur lui-même ; PromptQuorum ne l’a pas vérifiée de façon indépendante.
+- Pas sans accord commercial avec n8n. La Sustainable Use License couvre l’usage interne de votre entreprise, l’usage personnel et non commercial. La [FAQ licence](https://docs.n8n.io/n8n-community-license/community-license/license-faq) de n8n exclut d’héberger n8n comme un service où des clients crée
+- Les trois sont des éditeurs visuels de workflows compatibles Ollama. Flowise se concentre sur les chaînes et agents LLM, mais son projet est archivé. Dify associe pipeline RAG et framework d’agents à son éditeur, sous une licence Apache 2.0 modifiée. n8n est une plateforme d’automatisation générale 
+- Quelle configuration n8n exige-t-il ?
+- Pour auto-héberger n8n 3.x, il faut Docker Engine ou Docker Desktop avec Compose v2, un stockage persistant et le port 5678. L’[exemple de dimensionnement OEM](https://docs.n8n.io/deploy/host-n8n/deploy-as-an-oem-integration/prerequisites) de n8n indique 320 Mo à 2 Go de mémoire, à titre illustratif
+- Pourquoi n8n ne se connecte-t-il pas à Ollama ?
+- Le plus souvent parce que n8n tourne dans Docker, où `localhost` désigne le conteneur n8n. Utilisez `http://host.docker.internal:11434` pour un Ollama sur l’hôte, ou `http://ollama:11434` pour un conteneur Ollama nommé `ollama` sur le même réseau. Voir la [page de dépannage](https://docs.n8n.io/inte
+- Combien coûte n8n Cloud ?
+- n8n affiche Starter à 20 € par mois pour 2 500 exécutions et Pro à 50 € par mois pour 10 000 exécutions, en facturation annuelle. L’offre Business à 667 € par mois est auto-hébergée. Tarifs de la [page de n8n](https://n8n.io/pricing) au 13 décembre 2026.
+- n8n ou Ollama : quelle différence ?
+- Ils ont des rôles différents et se complètent. Ollama exécute des modèles de langage sur votre machine et les expose via une API. n8n est l’outil de workflow qui appelle un tel modèle et transmet le résultat à d’autres applications. n8n ne remplace pas Ollama, et Ollama ne construit pas de workflows
+- Documentation officielle sur l’auto-hébergement et les nœuds.
+- https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup
+- n8n : installation en une commande
+- La commande d’installation via Docker pour une nouvelle instance.
+- https://docs.n8n.io/changelog/v30-breaking-changes
+- n8n v3.0 : changements incompatibles
+- Fin des installations npm et points à vérifier avant la mise à niveau.
+- https://docs.n8n.io/integrations/builtin/credentials/ollama
+- Identifiants Ollama dans n8n
+- Réglages de l’URL de base, y compris avec Docker.
+- https://docs.n8n.io/n8n-community-license/community-license/license-faq
+- Ce que la Sustainable Use License autorise et exclut.
+- Offres, prix et limites d’exécutions.
+- [Test de Flowise](/fr/power-local-llm/flowise-ai-visual-workflow-builder-review) : l’éditeur visuel de workflows LLM dont le projet est désormais archivé, et ce que cela implique.
+- [Test du Self-hosted AI Starter Kit](/fr/power-local-llm/self-hosted-ai-starter-kit-review) : le modèle Docker Compose réunissant n8n, Ollama et Qdrant, en détail.
+- GitHub: [n8n-io/n8n](https://github.com/n8n-io/n8n), ${st('es')('n8n')} estrellas; última versión estable 3.5.6 (10 de diciembre de 2026)
+- La edición Community autoalojada es gratuita; Cloud Starter y Pro, y los planes autoalojados Business y Enterprise son de pago
+- Desde n8n 3.0 el autoalojamiento funciona con Docker (se acabó la instalación por npm); n8n Cloud es la opción gestionada
+- GitHub: [n8n-io/n8n](https://github.com/n8n-io/n8n) tiene ${st('es')('n8n')} estrellas. Última versión estable: 3.5.6 (10 de diciembre de 2026). Última actualización del proyecto: 13 de diciembre de 2026
+- La edición Community autoalojada es gratuita. Planes de pago según la [página de precios de n8n](https://n8n.io/pricing), con facturación anual: Starter 20 €, Pro 50 €, Business 667 € al mes; Enterprise bajo consulta
+- La portada de n8n afirma que empresas del Fortune 500 confían en la plataforma. Es una afirmación comercial del proveedor que PromptQuorum no ha verificado de forma independiente
+- Más de 500 integraciones nativas según la [portada de n8n](https://n8n.io), además de nodos HTTP Request y Webhook para servicios sin nodo propio
+- Autoalojable: se ejecuta como contenedor Docker en tu equipo o servidor (desde n8n 3.0 ya no se admite npm), así que los datos de los flujos quedan en una infraestructura que controlas
+- Sin un acuerdo comercial no puedes alojar n8n como un servicio donde tus clientes creen flujos, ni ofrecerlo como marca blanca. Las [preguntas sobre la licencia](https://docs.n8n.io/n8n-community-license/community-license/license-faq) de n8n permiten crear automatizaciones para clientes en tu instan
+- Las funciones de pago se activan con una clave de licencia. Los archivos de código con `.ee.` en el nombre se rigen por la n8n Enterprise License, no por la Sustainable Use License
+- **n8n es una plataforma de servidor que autoalojas con Docker o usas como servicio gestionado n8n Cloud.** No hay instalador de escritorio. Desde n8n 3.0 ya no se admiten las vías `npm` ni `npx n8n`.
+- Instalación en una línea: con Docker en marcha, `curl -fsSL https://get.n8n.io | sh` escribe la configuración y arranca n8n en `http://localhost:5678` ([documentación](https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup)). Lee un script antes de enviarlo a una shell.
+- Docker Compose: para un equipo o producción, sigue la [guía de Docker Compose](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose). Empieza con SQLite; n8n recomienda PostgreSQL en producción.
+- Si vienes de npm: el paquete `n8n` de npm se queda en la última versión 2.x. Antes de pasar a 3.x, ejecuta **Settings > Migration Report** en tu instancia 2.x y lee los [cambios incompatibles de v3.0](https://docs.n8n.io/changelog/v30-breaking-changes).
+- Con IA local incluida: el [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) de n8n es una plantilla de Docker Compose que arranca n8n, Ollama, Qdrant y PostgreSQL.
+- Alternativa gestionada: usa [n8n Cloud](https://n8n.io/cloud) si prefieres no operar el servidor, la base de datos ni las actualizaciones.
+- Requisitos: Docker Engine (o Docker Desktop) con Compose v2, un volumen persistente para los datos y el puerto 5678. Consulta los [requisitos de producción](https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements).
+- No, no para autoalojar las versiones actuales. Desde n8n 3.0 necesitas un despliegue basado en Docker (Docker, Docker Compose o Kubernetes). `npm install n8n -g` sigue instalando la última 2.x. n8n Cloud no requiere instalación.
+- **n8n se conecta a modelos locales mediante el nodo Ollama Chat Model.** La URL base predeterminada es `http://localhost:11434`, el puerto de [Ollama](https://ollama.com). Dentro de Docker, `localhost` es el propio contenedor de n8n, así que la mayoría de instalaciones con Docker necesitan otra dire
+- Instala y ejecuta [Ollama](https://ollama.com) en el equipo de n8n o en uno accesible y descarga al menos un modelo, por ejemplo con `ollama pull llama3.2`
+- En n8n, añade un nodo **Ollama Chat Model** y crea una [credencial de Ollama](https://docs.n8n.io/integrations/builtin/credentials/ollama). Ollama en el anfitrión y n8n en Docker: `http://host.docker.internal:11434`. Ambos como contenedores en una misma red Docker: `http://ollama:11434`. Sin Docker:
+- Elige uno de los modelos descargados y ajusta Temperature, Top K y Top P en el nodo
+- Conecta el nodo a una **Basic LLM Chain** para pregunta y respuesta, o a un nodo **AI Agent** cuando el modelo deba llamar herramientas. Para agentes, elige un modelo que Ollama marque como compatible con herramientas
+- Coloca un nodo **OpenAI Chat Model** o **Anthropic Chat Model** en los pasos que necesiten un modelo en la nube; el resto del flujo no cambia
+- Para tener modelos y base vectorial juntos, usa el [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit). En Apple Silicon, Docker no puede usar la GPU, así que su README propone ejecutar Ollama de forma nativa y apuntar n8n a `host.docker.internal:11434`
+- Un nodo que usa un modelo de Ollama descargado en local mantiene el prompt y la respuesta en el equipo que ejecuta Ollama. Los modelos en la nube de Ollama o una URL base en `ollama.com` envían datos a los servidores de Ollama. Un flujo es local de principio a fin solo si todos sus nodos de IA usan 
+- ¿No conecta? En Linux, n8n en Docker necesita `--add-host host.docker.internal:host-gateway` y Ollama debe escuchar en `0.0.0.0`. Ante `ECONNREFUSED ::1:11434`, usa `127.0.0.1` en lugar de `localhost`. Consulta los [problemas habituales](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nod
+- **Autoalojar la edición Community es gratis bajo la Sustainable Use License.** Los planes de pago de n8n tienen precio en euros y se limitan por ejecuciones de flujos al mes; las cifras siguientes son con facturación anual.
+- Community (autoalojada): gratis. Registrar la instancia por correo, también gratis, añade carpetas, depuración en el editor y datos de ejecución personalizados
+- Starter (alojado por n8n): 20 € al mes con facturación anual, 2.500 ejecuciones al mes, 5 ejecuciones simultáneas
+- Pro (alojado por n8n): 50 € al mes con facturación anual, 10.000 ejecuciones al mes
+- Business (autoalojado): 667 € al mes con facturación anual, 40.000 ejecuciones al mes, con SSO, LDAP, entornos, modo de colas y control de versiones con Git. n8n ofrece un 50 % de descuento a empresas con menos de 20 empleados
+- Enterprise: precio bajo consulta a [n8n](https://n8n.io/enterprise); alojado o autoalojado, con volumen de ejecuciones a medida
+- Una ejecución es una pasada completa de un flujo, tenga los pasos que tenga. Un flujo programado cada 15 minutos se ejecuta 2.880 veces en 30 días, más de lo que incluye Starter
+- 20 €/mes, 2.500 ejecuciones
+- 50 €/mes, 10.000 ejecuciones
+- 667 €/mes, 40.000 ejecuciones
+- A medida (contactar con ventas)
+- Precios publicados en la [página de precios de n8n](https://n8n.io/pricing) el 13 de diciembre de 2026, por mes con facturación anual. Impuestos, límites y precios pueden cambiar.
+- Te manejas con el autoalojamiento en Docker o estás dispuesto a pagar el servicio gestionado n8n Cloud
+- No quieres ni autoalojar ni un límite mensual de ejecuciones: los planes de n8n Cloud limitan las ejecuciones al mes
+- Ollama; proyecto archivado
+- **[Flowise](/es/power-local-llm/flowise-ai-visual-workflow-builder-review)**: un constructor visual de cadenas y agentes LLM, compatible con Ollama y con núcleo Apache 2.0. El proyecto está archivado, sin actualizaciones desde el 13 de agosto de 2026; tenlo en cuenta antes de elegirlo
+- Elige una herramienta visual (n8n o Dify) cuando personas que no programan deban leer o editar la automatización, y un framework de código (LangChain, CrewAI) cuando el equipo escriba y versione Python o JavaScript.
+- Autoalojar la edición Community es gratis bajo la Sustainable Use License, también para el uso interno de tu empresa. n8n vende además planes Cloud (Starter 20 € y Pro 50 € al mes con facturación anual), un plan Business autoalojado y un plan Enterprise a medida.
+- Instala Docker y ejecuta `curl -fsSL https://get.n8n.io | sh`, o sigue la [guía de Docker Compose](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose). Desde n8n 3.0 ya no se admiten `npm install n8n` ni `npx n8n`. n8n Cloud no requiere instalación.
+- El repositorio [n8n-io/n8n](https://github.com/n8n-io/n8n) tiene ${st('es')('n8n')} estrellas en GitHub.
+- La portada de n8n afirma que empresas del Fortune 500 confían en la plataforma. Es una afirmación de n8n sobre sí misma; PromptQuorum no la ha verificado de forma independiente.
+- No sin un acuerdo comercial con n8n. La Sustainable Use License cubre el uso interno de tu empresa, el personal y el no comercial. Las [preguntas sobre la licencia](https://docs.n8n.io/n8n-community-license/community-license/license-faq) de n8n excluyen alojar n8n como servicio donde los clientes cr
+- Los tres son constructores visuales de flujos compatibles con Ollama. Flowise se centra en cadenas y agentes LLM, pero su proyecto está archivado. Dify combina un pipeline RAG y un framework de agentes con su constructor, bajo una licencia Apache 2.0 modificada. n8n es una plataforma de automatizaci
+- ¿Qué requisitos tiene n8n?
+- Para autoalojar n8n 3.x necesitas Docker Engine o Docker Desktop con Compose v2, almacenamiento persistente y el puerto 5678. El [ejemplo de dimensionamiento OEM](https://docs.n8n.io/deploy/host-n8n/deploy-as-an-oem-integration/prerequisites) de n8n indica de 320 MB a 2 GB de memoria, a título orien
+- ¿Por qué n8n no se conecta con Ollama?
+- Normalmente porque n8n se ejecuta en Docker, donde `localhost` apunta al contenedor de n8n. Usa `http://host.docker.internal:11434` para Ollama en el anfitrión, o `http://ollama:11434` para un contenedor llamado `ollama` en la misma red. Consulta la [solución de problemas](https://docs.n8n.io/integr
+- ¿Cuánto cuesta n8n Cloud?
+- n8n publica Starter a 20 € al mes con 2.500 ejecuciones y Pro a 50 € al mes con 10.000, ambos con facturación anual. El plan Business, de 667 € al mes, es autoalojado. Precios de la [página de n8n](https://n8n.io/pricing) a 13 de diciembre de 2026.
+- n8n u Ollama: ¿en qué se diferencian?
+- Hacen cosas distintas y se complementan. Ollama ejecuta modelos de lenguaje en tu equipo y los ofrece mediante una API. n8n es la herramienta de flujos que llama a ese modelo y pasa el resultado a otras aplicaciones. n8n no sustituye a Ollama, y Ollama no crea flujos con integraciones.
+- Documentación oficial sobre autoalojamiento y nodos.
+- https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup
+- n8n: instalación en una línea
+- El comando de instalación con Docker para instancias nuevas.
+- https://docs.n8n.io/changelog/v30-breaking-changes
+- n8n v3.0: cambios incompatibles
+- Fin de la instalación por npm y qué revisar antes de actualizar.
+- https://docs.n8n.io/integrations/builtin/credentials/ollama
+- Credenciales de Ollama en n8n
+- Ajustes de la URL base, también con Docker.
+- https://docs.n8n.io/n8n-community-license/community-license/license-faq
+- Preguntas sobre la licencia de n8n
+- Qué permite y qué excluye la Sustainable Use License.
+- Planes, precios y límites de ejecuciones.
+- [Análisis de Flowise](/es/power-local-llm/flowise-ai-visual-workflow-builder-review): el constructor visual de flujos LLM cuyo proyecto está archivado, y lo que eso supone.
+- [Análisis del Self-hosted AI Starter Kit](/es/power-local-llm/self-hosted-ai-starter-kit-review): la plantilla Docker Compose con n8n, Ollama y Qdrant, en detalle.
+- GitHub: [n8n-io/n8n](https://github.com/n8n-io/n8n), ${st('pt')('n8n')} estrelas; versão estável mais recente 3.5.6 (10 de dezembro de 2026)
+- A edição Community auto-hospedada é gratuita; Cloud Starter e Pro e os planos auto-hospedados Business e Enterprise são pagos
+- A partir do n8n 3.0, a auto-hospedagem usa Docker (fim da instalação via npm); o n8n Cloud é a opção gerenciada
+- GitHub: [n8n-io/n8n](https://github.com/n8n-io/n8n) tem ${st('pt')('n8n')} estrelas. Versão estável mais recente: 3.5.6 (10 de dezembro de 2026). Última atualização do projeto: 13 de dezembro de 2026
+- A edição Community auto-hospedada é gratuita. Planos pagos na [página de preços do n8n](https://n8n.io/pricing), com cobrança anual: Starter 20 €, Pro 50 €, Business 667 € por mês; Enterprise sob consulta
+- A página inicial do n8n diz que empresas da Fortune 500 confiam na plataforma. É uma afirmação de marketing do fornecedor que o PromptQuorum não verificou de forma independente
+- Mais de 500 integrações nativas segundo a [página inicial do n8n](https://n8n.io), além dos nós HTTP Request e Webhook para serviços sem nó próprio
+- Auto-hospedável: roda como contêiner Docker no seu computador ou servidor (a partir do n8n 3.0 não há mais instalação via npm), e os dados dos fluxos ficam em uma infraestrutura que você controla
+- Sem acordo comercial, você não pode hospedar o n8n como serviço em que clientes criam fluxos, nem oferecê-lo como marca própria. O [FAQ de licença](https://docs.n8n.io/n8n-community-license/community-license/license-faq) do n8n permite criar automações para clientes na sua instância se eles não pude
+- Os recursos pagos são liberados por chave de licença. Arquivos de código com `.ee.` no nome seguem a n8n Enterprise License, e não a Sustainable Use License
+- **O n8n é uma plataforma de servidor que você auto-hospeda com Docker ou usa como o serviço gerenciado n8n Cloud.** Não há instalador de desktop. A partir do n8n 3.0, os caminhos `npm` e `npx n8n` não são mais suportados.
+- Instalação em uma linha: com o Docker rodando, `curl -fsSL https://get.n8n.io | sh` grava a configuração e inicia o n8n em `http://localhost:5678` ([documentação](https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup)). Leia um script antes de enviá-lo para um shell.
+- Docker Compose: para equipe ou produção, siga o [guia do Docker Compose](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose). Ele começa com SQLite; o n8n recomenda PostgreSQL em produção.
+- Vindo do npm: o pacote `n8n` no npm permanece na última versão 2.x. Antes de ir para a 3.x, rode **Settings > Migration Report** na sua instância 2.x e leia as [mudanças incompatíveis da v3.0](https://docs.n8n.io/changelog/v30-breaking-changes).
+- Com IA local incluída: o [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) do n8n é um modelo Docker Compose que inicia n8n, Ollama, Qdrant e PostgreSQL.
+- Alternativa gerenciada: use o [n8n Cloud](https://n8n.io/cloud) se preferir não operar o servidor, o banco de dados e as atualizações.
+- Requisitos: Docker Engine (ou Docker Desktop) com Compose v2, um volume persistente para os dados e a porta 5678. Veja os [requisitos de produção](https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements).
+- Não, não para auto-hospedar as versões atuais. A partir do n8n 3.0 é preciso uma implantação baseada em Docker (Docker, Docker Compose ou Kubernetes). `npm install n8n -g` ainda instala a última 2.x. O n8n Cloud não exige instalação.
+- **O n8n se conecta a modelos locais pelo nó Ollama Chat Model.** A URL base padrão é `http://localhost:11434`, a porta do [Ollama](https://ollama.com). Dentro do Docker, `localhost` é o próprio contêiner do n8n, então a maioria das instalações em Docker precisa de outro endereço.
+- Instale e rode o [Ollama](https://ollama.com) na máquina do n8n ou em uma acessível e baixe pelo menos um modelo, por exemplo com `ollama pull llama3.2`
+- No n8n, adicione um nó **Ollama Chat Model** e crie uma [credencial do Ollama](https://docs.n8n.io/integrations/builtin/credentials/ollama). Ollama no host e n8n no Docker: `http://host.docker.internal:11434`. Os dois em contêineres na mesma rede Docker: `http://ollama:11434`. Sem Docker: `http://lo
+- Escolha um dos modelos baixados e ajuste Temperature, Top K e Top P no nó
+- Ligue o nó a uma **Basic LLM Chain** para pergunta e resposta, ou a um nó **AI Agent** quando o modelo precisar chamar ferramentas. Para agentes, escolha um modelo que o Ollama liste com suporte a ferramentas
+- Use um nó **OpenAI Chat Model** ou **Anthropic Chat Model** nas etapas que exigem um modelo na nuvem; o restante do fluxo não muda
+- Para ter modelos e banco vetorial juntos, use o [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit). No Apple Silicon, o Docker não usa a GPU, por isso o README sugere rodar o Ollama nativamente e apontar o n8n para `host.docker.internal:11434`
+- Um nó que usa um modelo do Ollama baixado localmente mantém o prompt e a resposta na máquina que roda o Ollama. Modelos em nuvem do Ollama ou uma URL base em `ollama.com` enviam dados aos servidores do Ollama. Um fluxo é local de ponta a ponta só se todos os nós de IA usarem modelos locais.
+- Não conecta? No Linux, o n8n em Docker precisa de `--add-host host.docker.internal:host-gateway`, e o Ollama deve escutar em `0.0.0.0`. Em caso de `ECONNREFUSED ::1:11434`, use `127.0.0.1` em vez de `localhost`. Veja os [problemas comuns](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-no
+- **Auto-hospedar a edição Community é gratuito sob a Sustainable Use License.** Os planos pagos do n8n têm preço em euros e são limitados por execuções de fluxos por mês; os valores abaixo são com cobrança anual.
+- Community (auto-hospedada): gratuita. Registrar a instância por e-mail, também de graça, adiciona pastas, depuração no editor e dados de execução personalizados
+- Starter (hospedado pelo n8n): 20 € por mês com cobrança anual, 2.500 execuções por mês, 5 execuções simultâneas
+- Pro (hospedado pelo n8n): 50 € por mês com cobrança anual, 10.000 execuções por mês
+- Business (auto-hospedado): 667 € por mês com cobrança anual, 40.000 execuções por mês, com SSO, LDAP, ambientes, modo de fila e versionamento com Git. O n8n oferece 50% de desconto a empresas com menos de 20 funcionários
+- Enterprise: preço sob consulta ao [n8n](https://n8n.io/enterprise); hospedado ou auto-hospedado, com volume de execuções sob medida
+- Uma execução é uma passagem completa de um fluxo, com quantas etapas tiver. Um fluxo agendado a cada 15 minutos roda 2.880 vezes em 30 dias, mais do que o limite do Starter
+- 20 €/mês, 2.500 execuções
+- 50 €/mês, 10.000 execuções
+- 667 €/mês, 40.000 execuções
+- Auto-hospedado ou gerenciado
+- Sob medida (falar com vendas)
+- Preços publicados na [página de preços do n8n](https://n8n.io/pricing) em 13 de dezembro de 2026, por mês com cobrança anual. Impostos, limites e preços podem mudar.
+- Você se sente à vontade para auto-hospedar com Docker ou aceita pagar pelo serviço gerenciado n8n Cloud
+- Você não quer auto-hospedar nem ter limite mensal de execuções: os planos do n8n Cloud limitam as execuções por mês
+- Ollama; projeto arquivado
+- **[Flowise](/pt/power-local-llm/flowise-ai-visual-workflow-builder-review)**: um construtor visual de cadeias e agentes LLM, com suporte a Ollama e núcleo Apache 2.0. O projeto está arquivado, sem atualizações desde 13 de agosto de 2026; considere isso antes de escolhê-lo
+- Escolha uma ferramenta visual (n8n ou Dify) quando pessoas que não programam precisarem ler ou editar a automação, e um framework de código (LangChain, CrewAI) quando a equipe escrever e versionar Python ou JavaScript.
+- Auto-hospedar a edição Community é gratuito sob a Sustainable Use License, inclusive para o uso interno da sua empresa. O n8n também vende planos Cloud (Starter 20 € e Pro 50 € por mês com cobrança anual), um plano Business auto-hospedado e um plano Enterprise sob medida.
+- Instale o Docker e rode `curl -fsSL https://get.n8n.io | sh`, ou siga o [guia do Docker Compose](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose). A partir do n8n 3.0, `npm install n8n` e `npx n8n` não são mais suportados. O n8n Cloud não exige instalação.
+- O repositório [n8n-io/n8n](https://github.com/n8n-io/n8n) tem ${st('pt')('n8n')} estrelas no GitHub.
+- A página inicial do n8n diz que empresas da Fortune 500 confiam na plataforma. É uma afirmação do próprio n8n; o PromptQuorum não a verificou de forma independente.
+- Não sem um acordo comercial com o n8n. A Sustainable Use License cobre o uso interno da sua empresa, o pessoal e o não comercial. O [FAQ de licença](https://docs.n8n.io/n8n-community-license/community-license/license-faq) do n8n exclui hospedar o n8n como serviço em que clientes criam fluxos e ofere
+- Os três são construtores visuais de fluxos com suporte a Ollama. O Flowise foca em cadeias e agentes LLM, mas o projeto está arquivado. O Dify reúne pipeline RAG e framework de agentes ao seu construtor, sob uma licença Apache 2.0 modificada. O n8n é uma plataforma de automação geral com sua própria
+- Quais são os requisitos do n8n?
+- Para auto-hospedar o n8n 3.x é preciso Docker Engine ou Docker Desktop com Compose v2, armazenamento persistente e a porta 5678. O [exemplo de dimensionamento OEM](https://docs.n8n.io/deploy/host-n8n/deploy-as-an-oem-integration/prerequisites) do n8n cita de 320 MB a 2 GB de memória, como ilustração
+- Por que o n8n não conecta ao Ollama?
+- Em geral porque o n8n roda no Docker, onde `localhost` aponta para o contêiner do n8n. Use `http://host.docker.internal:11434` para o Ollama no host, ou `http://ollama:11434` para um contêiner chamado `ollama` na mesma rede. Veja a [solução de problemas](https://docs.n8n.io/integrations/builtin/clus
+- Quanto custa o n8n Cloud?
+- O n8n lista o Starter a 20 € por mês com 2.500 execuções e o Pro a 50 € por mês com 10.000, ambos com cobrança anual. O plano Business, de 667 € por mês, é auto-hospedado. Preços da [página do n8n](https://n8n.io/pricing) em 13 de dezembro de 2026.
+- n8n ou Ollama: qual é a diferença?
+- Eles têm funções diferentes e se complementam. O Ollama roda modelos de linguagem na sua máquina e os disponibiliza por uma API. O n8n é a ferramenta de fluxos que chama esse modelo e leva o resultado a outros aplicativos. O n8n não substitui o Ollama, e o Ollama não cria fluxos com integrações.
+- Documentação oficial sobre auto-hospedagem e nós.
+- https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup
+- n8n: instalação em uma linha
+- O comando de instalação com Docker para instâncias novas.
+- https://docs.n8n.io/changelog/v30-breaking-changes
+- n8n v3.0: mudanças incompatíveis
+- Fim da instalação via npm e o que verificar antes de atualizar.
+- https://docs.n8n.io/integrations/builtin/credentials/ollama
+- Credenciais do Ollama no n8n
+- Ajustes da URL base, inclusive com Docker.
+- https://docs.n8n.io/n8n-community-license/community-license/license-faq
+- O que a Sustainable Use License permite e exclui.
+- Planos, preços e limites de execuções.
+- [Análise do Flowise](/pt/power-local-llm/flowise-ai-visual-workflow-builder-review): o construtor visual de fluxos LLM cujo projeto está arquivado, e o que isso significa.
+- [Análise do Self-hosted AI Starter Kit](/pt/power-local-llm/self-hosted-ai-starter-kit-review): o modelo Docker Compose com n8n, Ollama e Qdrant, em detalhe.
+- GitHub：[n8n-io/n8n](https://github.com/n8n-io/n8n)、スター数 ${st('ja')('n8n')}。最新の安定版は3.5.6（2026年12月10日）
+- セルフホストのCommunity版は無料。Cloud StarterとPro、セルフホスト型のBusinessとEnterpriseは有料
+- n8n 3.0以降、セルフホストはDockerで実行（npmでのインストールは終了）。マネージド版はn8n Cloud
+- GitHub：[n8n-io/n8n](https://github.com/n8n-io/n8n)のスター数は${st('ja')('n8n')}。最新の安定版は3.5.6（2026年12月10日）、プロジェクトの最終更新は2026年12月13日
+- セルフホストのCommunity版は無料。有料プランは[n8nの料金ページ](https://n8n.io/pricing)によると年払いでStarterが月€20、Proが月€50、Businessが月€667、Enterpriseは要問い合わせ
+- n8nのトップページは、Fortune 500企業に信頼されているとうたっています。これはベンダーの宣伝上の主張で、PromptQuorumは独自に検証していません
+- [n8nのトップページ](https://n8n.io)によると500以上のネイティブ連携があり、専用ノードがないサービスにはHTTP RequestノードとWebhookノードを使えます
+- セルフホスト可能：自分のマシンやサーバー上のDockerコンテナとして動作します（n8n 3.0以降npmは非対応）。ワークフローのデータは自分で管理する環境に保存されます
+- 商用契約がなければ、顧客がワークフローを作るサービスとしてn8nをホストすることや、ホワイトラベルでの提供はできません。n8nの[ライセンスFAQ](https://docs.n8n.io/n8n-community-license/community-license/license-faq)では、顧客が作成・編集できない形で自社インスタンス上に顧客向けの自動化を構築することや、導入支援・コンサルティングの料金請求は認められています
+- 有料機能はライセンスキーで有効になります。名前に`.ee.`を含むソースファイルはSustainable Use Licenseではなく、別のn8n Enterprise Licenseの対象です
+- **n8nは、Dockerでセルフホストするか、マネージドサービスのn8n Cloudとして使うサーバー型プラットフォームです。** デスクトップ用インストーラーはありません。n8n 3.0以降、`npm`と`npx n8n`による導入はサポートされていません。
+- ワンライン・セットアップ：Dockerを起動した状態で`curl -fsSL https://get.n8n.io | sh`を実行すると、設定が書き込まれ、n8nが`http://localhost:5678`で起動します（[手順](https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup)）。スクリプトはシェルに渡す前に内容を確認してください。
+- Docker Compose：チーム利用や本番環境では[Docker Composeガイド](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose)に従います。初期構成はSQLiteで、本番ではPostgreSQLが推奨されています。
+- npmからの移行：npmの`n8n`パッケージは2.x系の最終版にとどまります。3.xへ移る前に、2.xのインスタンスで**Settings > Migration Report**を実行し、[v3.0の破壊的変更](https://docs.n8n.io/changelog/v30-breaking-changes)を確認してください。
+- ローカルAI込みで始める：n8nの[Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit)は、n8n、Ollama、Qdrant、PostgreSQLを起動するDocker Composeテンプレートです。
+- マネージドの選択肢：サーバー、データベース、更新を自分で運用したくない場合は[n8n Cloud](https://n8n.io/cloud)を使います。
+- 必要な環境：Compose v2を備えたDocker Engine（またはDocker Desktop）、データ用の永続ボリューム、ポート5678。[本番環境の要件](https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements)を参照してください。
+- 現行版をセルフホストする場合はできません。n8n 3.0以降はDockerベースの構成（Docker、Docker Compose、Kubernetes）が必要です。`npm install n8n -g`で入るのは2.x系の最終版です。n8n Cloudはインストール不要です。
+- **n8nはOllama Chat Modelノードでローカルモデルに接続します。** 既定のベースURLは[Ollama](https://ollama.com)が待ち受ける`http://localhost:11434`です。Docker内の`localhost`はn8nコンテナ自身を指すため、多くのDocker構成では別のアドレスが必要です。
+- n8nと同じマシン、または接続できるマシンに[Ollama](https://ollama.com)を入れて起動し、`ollama pull llama3.2`などで少なくとも1つモデルを取得します
+- n8nで**Ollama Chat Model**ノードを追加し、[Ollamaの認証情報](https://docs.n8n.io/integrations/builtin/credentials/ollama)を作成します。Ollamaがホスト、n8nがDockerなら`http://host.docker.internal:11434`、同じDockerネットワークのコンテナ同士なら`http://ollama:11434`、Docker不使用なら`http://localhost:11434`
+- 取得済みモデルを1つ選び、ノードでTemperature、Top K、Top Pを設定します
+- 単純な応答なら**Basic LLM Chain**に、モデルにツールを呼ばせる場合は**AI Agent**ノードに接続します。エージェントには、Ollamaでツール対応とされているモデルを選びます
+- クラウドモデルが必要な工程には**OpenAI Chat Model**または**Anthropic Chat Model**ノードを使います。ワークフローの他の部分は変わりません
+- モデルとベクトルデータベースをまとめて使うなら[Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit)が使えます。Apple SiliconではDockerがGPUを使えないため、READMEはOllamaをネイティブで動かし、n8nを`host.docker.internal:11434`に向ける方法を案内しています
+- ローカルに取得したOllamaモデルを使うノードでは、プロンプトと応答はOllamaが動くマシンに留まります。OllamaのクラウドモデルやベースURLに`ollama.com`を指定した場合は、データがOllamaのサーバーに送られます。全体がローカルになるのは、すべてのAIノードがローカルモデルを使う場合だけです。
+- 接続できない場合：LinuxでDocker上のn8nを使うには`--add-host host.docker.internal:host-gateway`が必要で、Ollamaは`0.0.0.0`で待ち受ける必要があります。`ECONNREFUSED ::1:11434`が出たら`localhost`の代わりに`127.0.0.1`を使います。[よくある問題](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues)を参照。
+- **Community版のセルフホストはSustainable Use Licenseのもとで無料です。** 有料プランはユーロ建てで、月あたりのワークフロー実行数に上限があります。以下は年払いの金額です。
+- Community（セルフホスト）：無料。メール登録（無料）でフォルダ、エディタ内デバッグ、独自の実行データが追加されます
+- Starter（n8nがホスト）：年払いで月€20、月2,500実行、同時実行5
+- Pro（n8nがホスト）：年払いで月€50、月10,000実行
+- Business（セルフホスト）：年払いで月€667、月40,000実行。SSO、LDAP、環境分離、キューモード、Gitによるバージョン管理が加わります。従業員20人未満の企業には50%割引があります
+- Enterprise：料金は[n8n](https://n8n.io/enterprise)に要問い合わせ。ホスト型またはセルフホスト型で、実行数は個別設定
+- 1実行は、ステップ数に関係なくワークフロー全体の1回の実行です。15分ごとに動くワークフローは30日で2,880回となり、Starterの上限を超えます
+- 料金は2026年12月13日時点の[n8n料金ページ](https://n8n.io/pricing)の表示で、年払いの月額です。税金、上限、価格は変わる場合があります。
+- Dockerでのセルフホストに抵抗がない、またはマネージドのn8n Cloudに料金を払える
+- セルフホストの手間も月間の実行上限も避けたい：n8n Cloudの各プランには月間実行数の上限があります
+- **[Flowise](/ja/power-local-llm/flowise-ai-visual-workflow-builder-review)**：Ollamaに対応した、LLMチェーンとエージェントのビジュアルビルダーで、コアはApache 2.0です。プロジェクトはアーカイブ済みで2026年8月13日以降更新がないため、選ぶ前に確認してください
+- 非開発者が自動化を読んだり編集したりする必要があるならビジュアルツール（n8nやDify）、チームがPythonやJavaScriptを書いてバージョン管理するならコード型フレームワーク（LangChain、CrewAI）を選びます。
+- Community版のセルフホストはSustainable Use Licenseのもとで無料で、自社の社内業務にも使えます。ほかにCloudプラン（年払いでStarter月€20、Pro月€50）、セルフホスト型のBusinessプラン、個別価格のEnterpriseプランがあります。
+- Dockerを入れて`curl -fsSL https://get.n8n.io | sh`を実行するか、[Docker Composeガイド](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose)に従います。n8n 3.0以降、`npm install n8n`と`npx n8n`はサポートされていません。n8n Cloudはインストール不要です。
+- [n8n-io/n8n](https://github.com/n8n-io/n8n)リポジトリのGitHubスター数は${st('ja')('n8n')}です。
+- n8nのトップページは、Fortune 500企業に信頼されているとうたっています。これはn8n自身の主張で、PromptQuorumは独自に検証していません。
+- n8nとの商用契約がなければできません。Sustainable Use Licenseが対象とするのは、社内業務、個人利用、非商用利用です。n8nの[ライセンスFAQ](https://docs.n8n.io/n8n-community-license/community-license/license-faq)は、顧客がワークフローを作るサービスとしてのホストと、ホワイトラベル提供を認めていません。
+- 3つともOllamaに対応したビジュアルワークフロービルダーです。FlowiseはLLMチェーンとエージェントに特化していますが、プロジェクトはアーカイブされています。Difyはワークフロービルダーに加えてRAGパイプラインとエージェント基盤を備え、修正版Apache 2.0ライセンスです。n8nは独自のSustainable Use Licenseを持つ汎用自動化プラットフォームで、AI以外の連携も多数あります。
+- n8n 3.xのセルフホストには、Compose v2を備えたDocker EngineかDocker Desktop、永続ストレージ、ポート5678が必要です。n8nの[OEM向けサイジング例](https://docs.n8n.io/deploy/host-n8n/deploy-as-an-oem-integration/prerequisites)ではメモリ320 MB〜2 GBとされていますが、あくまで例です。Ollamaのローカルモデルには別途RAMかVRAMが必要です。
+- 多くの場合、n8nがDocker内で動いていて、`localhost`がn8nコンテナを指すためです。ホスト上のOllamaには`http://host.docker.internal:11434`、同じネットワークの`ollama`という名前のコンテナには`http://ollama:11434`を使います。n8nの[トラブルシューティング](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues)も参照してください。
+- n8nの表示ではStarterが月€20で2,500実行、Proが月€50で10,000実行（いずれも年払い）です。月€667のBusinessプランはセルフホスト型です。2026年12月13日時点の[料金ページ](https://n8n.io/pricing)の情報です。
+- 役割が異なり、組み合わせて使います。Ollamaは自分のマシンで言語モデルを実行し、APIで提供します。n8nはそのモデルを呼び出し、結果をほかのアプリに渡すワークフローツールです。n8nはOllamaの代わりにはならず、Ollamaにはアプリ連携のワークフローを組む機能はありません。
+- https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup
+- 新規インスタンス向けのDockerベースの導入コマンド。
+- https://docs.n8n.io/changelog/v30-breaking-changes
+- https://docs.n8n.io/integrations/builtin/credentials/ollama
+- https://docs.n8n.io/n8n-community-license/community-license/license-faq
+- Sustainable Use Licenseで可能なことと不可のこと。
+- [Flowiseレビュー](/ja/power-local-llm/flowise-ai-visual-workflow-builder-review)：現在はアーカイブされたビジュアルLLMワークフロービルダーと、利用者への影響。
+- [Self-hosted AI Starter Kitレビュー](/ja/power-local-llm/self-hosted-ai-starter-kit-review)：n8n、Ollama、QdrantのDocker Composeテンプレートを詳しく解説。
+- GitHub：[n8n-io/n8n](https://github.com/n8n-io/n8n)，${st('zh')('n8n')} 星标；最新稳定版 3.5.6（2026年12月10日）
+- 自托管社区版免费；Cloud Starter 与 Pro，以及自托管的 Business 和 Enterprise 方案收费
+- 从 n8n 3.0 起，自托管通过 Docker 运行（不再支持 npm 安装）；n8n Cloud 是托管版本
+- GitHub：[n8n-io/n8n](https://github.com/n8n-io/n8n) 拥有 ${st('zh')('n8n')} 星标。最新稳定版：3.5.6（2026年12月10日）。项目最近一次更新：2026年12月13日
+- 自托管社区版免费。按 [n8n 价格页面](https://n8n.io/pricing)，年付时付费方案为：Starter 每月 €20、Pro 每月 €50、Business 每月 €667；Enterprise 需询价
+- n8n 首页称其受到财富500强企业信赖。这是厂商的营销说法，PromptQuorum 未做独立核实
+- 据 [n8n 首页](https://n8n.io)，原生集成超过 500 个，另有通用的 HTTP Request 和 Webhook 节点用于没有专用节点的服务
+- 可自托管：以 Docker 容器运行在你自己的电脑或服务器上（n8n 3.0 起不再支持 npm），工作流数据存放在你控制的基础设施上
+- 没有商业协议时，不得把 n8n 作为让客户自建工作流的服务来托管，也不得做白标销售。n8n 的[许可常见问题](https://docs.n8n.io/n8n-community-license/community-license/license-faq)允许：在你的实例上为客户搭建他们无法创建或编辑的自动化，以及收取部署或咨询费用
+- 付费功能需许可证密钥启用。文件名中带 `.ee.` 的源代码文件适用单独的 n8n Enterprise License，而非 Sustainable Use License
+- **n8n 是一个服务器平台：可用 Docker 自托管，或使用托管服务 n8n Cloud。** 它没有桌面安装程序。从 n8n 3.0 起，`npm` 和 `npx n8n` 方式不再受支持。
+- 一行命令安装：在 Docker 运行时执行 `curl -fsSL https://get.n8n.io | sh`，它会写入配置并在 `http://localhost:5678` 启动 n8n（[文档](https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup)）。把脚本交给 shell 之前请先阅读内容。
+- Docker Compose：团队或生产环境请按 [Docker Compose 指南](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose) 部署。默认使用 SQLite，n8n 建议生产环境用 PostgreSQL。
+- 从 npm 迁移：npm 上的 `n8n` 包停留在最后一个 2.x 版本。升级到 3.x 前，请在 2.x 实例中运行 **Settings > Migration Report**，并阅读 [v3.0 破坏性变更](https://docs.n8n.io/changelog/v30-breaking-changes)。
+- 自带本地 AI：n8n 的 [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) 是一个 Docker Compose 模板，会启动 n8n、Ollama、Qdrant 和 PostgreSQL。
+- 托管替代方案：如果不想自己运维服务器、数据库和升级，可使用 [n8n Cloud](https://n8n.io/cloud)。
+- 系统要求：带 Compose v2 的 Docker Engine（或 Docker Desktop）、用于数据的持久化卷和 5678 端口。参见[生产环境要求](https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements)。
+- 自托管当前版本时不行。从 n8n 3.0 起需要基于 Docker 的部署（Docker、Docker Compose 或 Kubernetes）。`npm install n8n -g` 装到的仍是最后的 2.x 版本。n8n Cloud 无需安装。
+- **n8n 通过 Ollama Chat Model 节点连接本地模型。** 默认基础 URL 是 `http://localhost:11434`，即 [Ollama](https://ollama.com) 的监听端口。在 Docker 内，`localhost` 指 n8n 容器本身，因此多数 Docker 部署需要换一个地址。
+- 在 n8n 所在机器或它能访问的机器上安装并运行 [Ollama](https://ollama.com)，至少拉取一个模型，例如 `ollama pull llama3.2`
+- 在 n8n 中添加 **Ollama Chat Model** 节点并创建 [Ollama 凭据](https://docs.n8n.io/integrations/builtin/credentials/ollama)。Ollama 在宿主机、n8n 在 Docker：`http://host.docker.internal:11434`；两者为同一 Docker 网络中的容器：`http://ollama:11434`；不用 Docker：`http://localhost:11434`
+- 选择一个已拉取的模型，在节点上设置 Temperature、Top K 和 Top P
+- 简单问答接到 **Basic LLM Chain**；需要模型调用工具时接到 **AI Agent** 节点。做智能体时，请选 Ollama 标注支持工具调用的模型
+- 需要云端模型的步骤换用 **OpenAI Chat Model** 或 **Anthropic Chat Model** 节点，工作流其余部分不变
+- 想同时运行模型和向量数据库，可用 [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit)。在 Apple Silicon 上 Docker 无法使用 GPU，其 README 建议原生运行 Ollama，并让 n8n 指向 `host.docker.internal:11434`
+- 使用本地拉取的 Ollama 模型的节点，提示词和回复留在运行 Ollama 的机器上。若使用 Ollama 云端模型或把基础 URL 设为 `ollama.com`，数据会发送到 Ollama 的服务器。只有每个 AI 节点都用本地模型，工作流才是全程本地。
+- 连接失败？在 Linux 上，Docker 中的 n8n 需要 `--add-host host.docker.internal:host-gateway`，且 Ollama 要监听 `0.0.0.0`。遇到 `ECONNREFUSED ::1:11434` 时，用 `127.0.0.1` 代替 `localhost`。参见[常见问题](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues)。
+- **在 Sustainable Use License 下，自托管社区版免费。** n8n 的付费方案以欧元标价，按每月工作流执行次数设上限；以下为年付价格。
+- 社区版（自托管）：免费。用邮箱免费注册实例后，还会增加文件夹、编辑器内调试和自定义执行数据
+- Starter（n8n 托管）：年付每月 €20，每月 2,500 次执行，并发 5
+- Pro（n8n 托管）：年付每月 €50，每月 10,000 次执行
+- Business（自托管）：年付每月 €667，每月 40,000 次执行，增加 SSO、LDAP、多环境、队列模式和 Git 版本控制。员工少于20人的公司可享五折
+- Enterprise：价格向 [n8n](https://n8n.io/enterprise) 询价；托管或自托管，执行量定制
+- 一次执行指整个工作流运行一次，不论步骤多少。每15分钟定时运行的工作流在30天内执行 2,880 次，超过 Starter 的额度
+- 价格为 2026年12月13日 [n8n 价格页面](https://n8n.io/pricing)所列的年付月价。税费、限额和价格可能变动。
+- 你能用 Docker 自托管，或愿意为托管服务 n8n Cloud 付费
+- 既不想自托管，也不想受每月执行次数限制：n8n Cloud 各方案都有月度执行上限
+- **[Flowise](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review)**：支持 Ollama 的可视化 LLM 链与智能体构建器，核心为 Apache 2.0。项目已归档，2026年8月13日之后没有更新，选用前请考虑这一点
+- 如果非开发人员也要阅读或修改自动化流程，选可视化工具（n8n 或 Dify）；如果团队编写并版本管理 Python 或 JavaScript，选代码框架（LangChain、CrewAI）。
+- 在 Sustainable Use License 下自托管社区版免费，包括企业内部业务使用。n8n 还销售 Cloud 方案（年付 Starter 每月 €20、Pro 每月 €50）、自托管 Business 方案和定价定制的 Enterprise 方案。
+- 安装 Docker 后运行 `curl -fsSL https://get.n8n.io | sh`，或按 [Docker Compose 指南](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose) 操作。从 n8n 3.0 起不再支持 `npm install n8n` 和 `npx n8n`。n8n Cloud 无需安装。
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) 仓库的 GitHub 星标数为 ${st('zh')('n8n')}。
+- n8n 首页称其受到财富500强企业信赖。这是 n8n 对自身的说法，PromptQuorum 未做独立核实。
+- 没有与 n8n 签订商业协议就不行。Sustainable Use License 涵盖企业内部业务、个人和非商业用途。n8n 的[许可常见问题](https://docs.n8n.io/n8n-community-license/community-license/license-faq)不允许把 n8n 作为客户自建工作流的服务来托管，也不允许白标销售。
+- 三者都是支持 Ollama 的可视化工作流构建器。Flowise 专注 LLM 链和智能体，但项目已归档。Dify 在工作流构建器之外结合了 RAG 流水线和智能体框架，采用修改版 Apache 2.0 许可。n8n 是通用自动化平台，使用自有的 Sustainable Use License，并有大量非 AI 集成。
+- 自托管 n8n 3.x 需要带 Compose v2 的 Docker Engine 或 Docker Desktop、持久化存储和 5678 端口。n8n 的 [OEM 规格示例](https://docs.n8n.io/deploy/host-n8n/deploy-as-an-oem-integration/prerequisites)列出 320 MB 到 2 GB 内存，仅作示例。Ollama 中的本地模型还需要额外的内存或显存。
+- 通常是因为 n8n 运行在 Docker 里，`localhost` 指向 n8n 容器。Ollama 在宿主机时用 `http://host.docker.internal:11434`；同一网络中名为 `ollama` 的容器用 `http://ollama:11434`。参见 n8n 的[故障排查](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues)。
+- n8n 标价：Starter 每月 €20、2,500 次执行，Pro 每月 €50、10,000 次执行，均为年付。每月 €667 的 Business 方案为自托管。以上为 2026年12月13日[价格页面](https://n8n.io/pricing)信息。
+- 两者分工不同，可以配合使用。Ollama 在你的电脑上运行语言模型，并通过 API 提供调用。n8n 是工作流工具，负责调用这样的模型并把结果传给其他应用。n8n 不能替代 Ollama，Ollama 也不用于搭建带应用集成的工作流。
+- https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup
+- https://docs.n8n.io/changelog/v30-breaking-changes
+- https://docs.n8n.io/integrations/builtin/credentials/ollama
+- https://docs.n8n.io/n8n-community-license/community-license/license-faq
+- Sustainable Use License 允许和禁止的情形。
+- [Flowise 评测](/zh/power-local-llm/flowise-ai-visual-workflow-builder-review)：这款可视化 LLM 工作流工具的项目已归档，以及对用户的影响。
+- [Self-hosted AI Starter Kit 评测](/zh/power-local-llm/self-hosted-ai-starter-kit-review)：详解 n8n、Ollama 与 Qdrant 的 Docker Compose 模板。
+- GitHub: [n8n-io/n8n](https://github.com/n8n-io/n8n)، عدد النجوم ${st('ar')('n8n')}؛ أحدث إصدار مستقر 3.5.6 (10 ديسمبر 2026)
+- إصدار Community المستضاف ذاتيًا مجاني؛ أما Cloud Starter وPro وخطتا Business وEnterprise المستضافتان ذاتيًا فمدفوعة
+- بدءًا من n8n 3.0 تعمل الاستضافة الذاتية عبر Docker (انتهى التثبيت عبر npm)؛ وn8n Cloud هو الخيار المُدار
+- GitHub: لدى [n8n-io/n8n](https://github.com/n8n-io/n8n) ‏${st('ar')('n8n')} نجمة. أحدث إصدار مستقر: 3.5.6 (10 ديسمبر 2026). آخر تحديث للمشروع: 13 ديسمبر 2026
+- إصدار Community المستضاف ذاتيًا مجاني. الخطط المدفوعة وفق [صفحة أسعار n8n](https://n8n.io/pricing) بالدفع السنوي: Starter بسعر €20 وPro بسعر €50 وBusiness بسعر €667 شهريًا؛ وEnterprise عند الطلب
+- تقول الصفحة الرئيسية لـ n8n إن شركات Fortune 500 تثق بها. هذا ادعاء تسويقي من المورّد لم يتحقق منه PromptQuorum بشكل مستقل
+- أكثر من 500 تكامل أصلي وفق [الصفحة الرئيسية لـ n8n](https://n8n.io)، إضافة إلى عقدتي HTTP Request وWebhook للخدمات التي لا توجد لها عقدة مخصصة
+- قابلة للاستضافة الذاتية: تعمل كحاوية Docker على جهازك أو خادمك (لم يعد npm مدعومًا منذ n8n 3.0)، فتبقى بيانات سير العمل على بنية تحتية تتحكم فيها
+- بدون اتفاقية تجارية لا يجوز استضافة n8n كخدمة يبني فيها عملاؤك سير العمل، ولا تقديمه بعلامة بيضاء. تسمح [أسئلة الترخيص](https://docs.n8n.io/n8n-community-license/community-license/license-faq) لدى n8n ببناء أتمتة للعملاء على نسختك إذا لم يكن بإمكانهم إنشاؤها أو تعديلها، وبتقاضي رسوم الإعداد أو الاست
+- تُفعَّل الميزات المدفوعة بمفتاح ترخيص. ملفات المصدر التي تحتوي `.ee.` في اسمها تخضع لترخيص n8n Enterprise License المنفصل لا لترخيص Sustainable Use License
+- **n8n منصة خادم تستضيفها ذاتيًا عبر Docker، أو تستخدمها كخدمة n8n Cloud المُدارة.** لا يوجد مثبّت لسطح المكتب. وبدءًا من n8n 3.0 لم يعد التثبيت عبر `npm` أو `npx n8n` مدعومًا.
+- التثبيت بأمر واحد: مع تشغيل Docker، يكتب الأمر `curl -fsSL https://get.n8n.io | sh` الإعدادات ويشغّل n8n على `http://localhost:5678` ([التوثيق](https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup)). اقرأ أي سكربت قبل تمريره إلى الطرفية.
+- Docker Compose: لبيئة الفريق أو الإنتاج اتبع [دليل Docker Compose](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose). يبدأ بقاعدة SQLite، وتوصي n8n باستخدام PostgreSQL في الإنتاج.
+- الانتقال من npm: تبقى حزمة `n8n` على npm عند آخر إصدار 2.x. قبل الانتقال إلى 3.x شغّل **Settings > Migration Report** في نسخة 2.x واقرأ [التغييرات غير المتوافقة في v3.0](https://docs.n8n.io/changelog/v30-breaking-changes).
+- مع ذكاء اصطناعي محلي: [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit) من n8n قالب Docker Compose يشغّل n8n وOllama وQdrant وPostgreSQL.
+- البديل المُدار: استخدم [n8n Cloud](https://n8n.io/cloud) إذا كنت لا تريد تشغيل الخادم وقاعدة البيانات والتحديثات بنفسك.
+- متطلبات النظام: Docker Engine (أو Docker Desktop) مع Compose v2، ووحدة تخزين دائمة للبيانات، والمنفذ 5678. راجع [متطلبات الإنتاج](https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements).
+- لا، ليس لاستضافة الإصدارات الحالية ذاتيًا. بدءًا من n8n 3.0 تحتاج إلى نشر قائم على Docker (Docker أو Docker Compose أو Kubernetes). ولا يزال `npm install n8n -g` يثبّت آخر إصدار 2.x. أما n8n Cloud فلا يحتاج إلى تثبيت.
+- **يتصل n8n بالنماذج المحلية عبر عقدة Ollama Chat Model.** عنوان URL الأساسي الافتراضي هو `http://localhost:11434`، وهو منفذ [Ollama](https://ollama.com). داخل Docker تعني `localhost` حاوية n8n نفسها، لذا تحتاج معظم إعدادات Docker إلى عنوان مختلف.
+- ثبّت [Ollama](https://ollama.com) وشغّله على جهاز n8n أو على جهاز يمكنه الوصول إليه، ونزّل نموذجًا واحدًا على الأقل، مثلًا عبر `ollama pull llama3.2`
+- في n8n أضف عقدة **Ollama Chat Model** وأنشئ [بيانات اعتماد Ollama](https://docs.n8n.io/integrations/builtin/credentials/ollama). إذا كان Ollama على المضيف وn8n في Docker: `http://host.docker.internal:11434`. وإذا كانا حاويتين في شبكة Docker واحدة: `http://ollama:11434`. وبدون Docker: `http://localho
+- اختر أحد النماذج المنزّلة واضبط Temperature وTop K وTop P على العقدة
+- صِل العقدة بـ **Basic LLM Chain** للسؤال والجواب، أو بعقدة **AI Agent** عندما يجب على النموذج استدعاء أدوات. وللوكلاء اختر نموذجًا يذكر Ollama أنه يدعم الأدوات
+- استخدم عقدة **OpenAI Chat Model** أو **Anthropic Chat Model** في الخطوات التي تحتاج نموذجًا سحابيًا، ويبقى باقي سير العمل كما هو
+- لجمع النماذج وقاعدة البيانات المتجهية استخدم [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit). على Apple Silicon لا يستطيع Docker استخدام GPU، لذا يقترح ملف README تشغيل Ollama مباشرة على النظام وتوجيه n8n إلى `host.docker.internal:11434`
+- العقدة التي تستخدم نموذج Ollama منزّلًا محليًا تبقي المُدخل والرد على الجهاز الذي يشغّل Ollama. أما نماذج Ollama السحابية أو عنوان أساسي على `ollama.com` فترسل البيانات إلى خوادم Ollama. لا يكون سير العمل محليًا بالكامل إلا إذا استخدمت كل عقد الذكاء الاصطناعي نماذج محلية.
+- تعذّر الاتصال؟ على Linux يحتاج n8n داخل Docker إلى `--add-host host.docker.internal:host-gateway`، ويجب أن يستمع Ollama على `0.0.0.0`. وعند ظهور `ECONNREFUSED ::1:11434` استخدم `127.0.0.1` بدل `localhost`. راجع [المشكلات الشائعة](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-n
+- **استضافة إصدار Community ذاتيًا مجانية بموجب Sustainable Use License.** خطط n8n المدفوعة مسعّرة باليورو ومحددة بعدد عمليات تنفيذ سير العمل شهريًا؛ والأرقام أدناه بالدفع السنوي.
+- Community (استضافة ذاتية): مجاني. تسجيل النسخة بالبريد الإلكتروني مجانًا يضيف المجلدات وتصحيح الأخطاء في المحرر وبيانات تنفيذ مخصصة
+- Starter (تستضيفه n8n): €20 شهريًا بالدفع السنوي، 2,500 عملية تنفيذ شهريًا، و5 عمليات متزامنة
+- Pro (تستضيفه n8n): €50 شهريًا بالدفع السنوي، 10,000 عملية تنفيذ شهريًا
+- Business (استضافة ذاتية): €667 شهريًا بالدفع السنوي، 40,000 عملية تنفيذ شهريًا، مع SSO وLDAP والبيئات ووضع الطوابير وإدارة الإصدارات عبر Git. وتمنح n8n خصم 50% للشركات التي يقل عدد موظفيها عن 20
+- Enterprise: السعر عند الطلب من [n8n](https://n8n.io/enterprise)؛ مستضاف أو ذاتي الاستضافة، بحجم تنفيذ مخصص
+- عملية التنفيذ الواحدة هي تشغيل كامل لسير العمل مهما كان عدد خطواته. سير العمل المجدول كل 15 دقيقة يعمل 2,880 مرة خلال 30 يومًا، وهو أكثر من حصة Starter
+- €667 شهريًا، 40,000 تنفيذ
+- الأسعار كما وردت في [صفحة أسعار n8n](https://n8n.io/pricing) بتاريخ 13 ديسمبر 2026، شهريًا بالدفع السنوي. قد تتغير الضرائب والحدود والأسعار.
+- كنت مرتاحًا للاستضافة الذاتية عبر Docker، أو مستعدًا للدفع مقابل خدمة n8n Cloud المُدارة
+- كنت لا تريد عناء الاستضافة الذاتية ولا حدًا شهريًا للتنفيذ: خطط n8n Cloud تحدد عدد العمليات شهريًا
+- **[Flowise](/ar/power-local-llm/flowise-ai-visual-workflow-builder-review)**: أداة مرئية لبناء سلاسل ووكلاء LLM تدعم Ollama ونواتها بترخيص Apache 2.0. المشروع مؤرشف ولم يُحدَّث منذ 13 أغسطس 2026، فراعِ ذلك قبل اختياره
+- اختر أداة مرئية (n8n أو Dify) إذا كان على غير المطورين قراءة الأتمتة أو تعديلها، وإطار عمل برمجي (LangChain أو CrewAI) إذا كان الفريق يكتب Python أو JavaScript ويدير إصداراته.
+- استضافة إصدار Community ذاتيًا مجانية بموجب Sustainable Use License، بما في ذلك الاستخدام الداخلي لشركتك. وتبيع n8n أيضًا خطط Cloud (Starter بسعر €20 وPro بسعر €50 شهريًا بالدفع السنوي)، وخطة Business ذاتية الاستضافة، وخطة Enterprise بسعر مخصص.
+- ثبّت Docker ثم شغّل `curl -fsSL https://get.n8n.io | sh`، أو اتبع [دليل Docker Compose](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose). بدءًا من n8n 3.0 لم يعد `npm install n8n` ولا `npx n8n` مدعومين. ولا يحتاج n8n Cloud إلى تثبيت.
+- لدى مستودع [n8n-io/n8n](https://github.com/n8n-io/n8n) ‏${st('ar')('n8n')} نجمة على GitHub.
+- تقول الصفحة الرئيسية لـ n8n إن شركات Fortune 500 تثق بها. هذا ادعاء تنشره n8n عن نفسها، ولم يتحقق منه PromptQuorum بشكل مستقل.
+- ليس دون اتفاقية تجارية مع n8n. يغطي Sustainable Use License الاستخدام الداخلي لأعمالك والاستخدام الشخصي وغير التجاري. وتمنع [أسئلة الترخيص](https://docs.n8n.io/n8n-community-license/community-license/license-faq) استضافة n8n كخدمة يبني فيها العملاء سير العمل، وتقديمه بعلامة بيضاء.
+- الثلاثة أدوات مرئية لبناء سير العمل تدعم Ollama. يركز Flowise على سلاسل ووكلاء LLM لكن مشروعه مؤرشف. ويجمع Dify بين مسار RAG وإطار وكلاء وبين أداة البناء بترخيص Apache 2.0 معدّل. أما n8n فمنصة أتمتة عامة بترخيصها Sustainable Use License ولديها تكاملات كثيرة خارج الذكاء الاصطناعي.
+- لاستضافة n8n 3.x ذاتيًا تحتاج إلى Docker Engine أو Docker Desktop مع Compose v2، وتخزين دائم، والمنفذ 5678. يذكر [مثال n8n لتقدير الموارد في OEM](https://docs.n8n.io/deploy/host-n8n/deploy-as-an-oem-integration/prerequisites) ذاكرة من 320 MB إلى 2 GB على سبيل المثال فقط. ويحتاج النموذج المحلي في Oll
+- لماذا لا يتصل n8n بـ Ollama؟
+- غالبًا لأن n8n يعمل داخل Docker حيث تشير `localhost` إلى حاوية n8n. استخدم `http://host.docker.internal:11434` إذا كان Ollama على المضيف، أو `http://ollama:11434` لحاوية باسم `ollama` في الشبكة نفسها. راجع [صفحة استكشاف الأخطاء](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-no
+- تعرض n8n خطة Starter بسعر €20 شهريًا مع 2,500 تنفيذ، وPro بسعر €50 شهريًا مع 10,000 تنفيذ، كلتاهما بالدفع السنوي. أما خطة Business بسعر €667 شهريًا فذاتية الاستضافة. الأسعار من [صفحة n8n](https://n8n.io/pricing) بتاريخ 13 ديسمبر 2026.
+- ما الفرق بين n8n وOllama؟
+- لكل منهما وظيفة مختلفة ويعملان معًا. يشغّل Ollama النماذج اللغوية على جهازك ويتيحها عبر API. أما n8n فأداة سير العمل التي تستدعي هذا النموذج وتمرر النتيجة إلى تطبيقات أخرى. لا يحل n8n محل Ollama، ولا يبني Ollama سير عمل مع تكاملات التطبيقات.
+- التوثيق الرسمي للاستضافة الذاتية والعقد.
+- https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup
+- أمر التثبيت عبر Docker للنسخ الجديدة.
+- https://docs.n8n.io/changelog/v30-breaking-changes
+- التغييرات غير المتوافقة في n8n v3.0
+- انتهاء التثبيت عبر npm وما يجب فحصه قبل الترقية.
+- https://docs.n8n.io/integrations/builtin/credentials/ollama
+- بيانات اعتماد Ollama في n8n
+- إعدادات العنوان الأساسي، بما فيها Docker.
+- https://docs.n8n.io/n8n-community-license/community-license/license-faq
+- ما يسمح به Sustainable Use License وما يمنعه.
+- الخطط والأسعار وحدود التنفيذ.
+- [مراجعة Flowise](/ar/power-local-llm/flowise-ai-visual-workflow-builder-review): أداة بناء سير عمل LLM المرئية التي أُرشف مشروعها، وما يعنيه ذلك للمستخدمين.
+- [مراجعة Self-hosted AI Starter Kit](/ar/power-local-llm/self-hosted-ai-starter-kit-review): قالب Docker Compose الذي يجمع n8n وOllama وQdrant بالتفصيل.
+- GitHub: [n8n-io/n8n](https://github.com/n8n-io/n8n), 스타 ${st('ko')('n8n')}개. 최신 안정 버전 3.5.6(2026년 12월 10일)
+- 자체 호스팅 Community 에디션은 무료이며, Cloud Starter·Pro와 자체 호스팅 Business·Enterprise 요금제는 유료입니다
+- n8n 3.0부터 자체 호스팅은 Docker로 실행합니다(npm 설치 지원 종료). 관리형은 n8n Cloud입니다
+- GitHub: [n8n-io/n8n](https://github.com/n8n-io/n8n) 스타는 ${st('ko')('n8n')}개입니다. 최신 안정 버전은 3.5.6(2026년 12월 10일), 프로젝트의 마지막 업데이트는 2026년 12월 13일입니다
+- 자체 호스팅 Community는 무료입니다. 유료 요금제는 [n8n 요금 페이지](https://n8n.io/pricing) 기준 연간 결제 시 Starter 월 €20, Pro 월 €50, Business 월 €667이며 Enterprise는 문의해야 합니다
+- n8n 홈페이지는 Fortune 500 기업이 신뢰한다고 밝힙니다. 이는 공급사의 마케팅 주장이며 PromptQuorum은 독립적으로 검증하지 않았습니다
+- [n8n 홈페이지](https://n8n.io)에 따르면 네이티브 통합이 500개 이상이며, 전용 노드가 없는 서비스에는 HTTP Request·Webhook 노드를 사용합니다
+- 자체 호스팅 가능: 내 컴퓨터나 서버에서 Docker 컨테이너로 실행되며(n8n 3.0부터 npm 미지원), 워크플로 데이터는 직접 관리하는 인프라에 저장됩니다
+- 상업 계약 없이는 고객이 워크플로를 만드는 서비스로 n8n을 호스팅하거나 화이트라벨로 제공할 수 없습니다. n8n의 [라이선스 FAQ](https://docs.n8n.io/n8n-community-license/community-license/license-faq)는 고객이 만들거나 수정할 수 없는 형태로 내 인스턴스에서 고객용 자동화를 구축하는 것과 설치·컨설팅 비용 청구를 허용합니다
+- 유료 기능은 라이선스 키로 활성화됩니다. 이름에 `.ee.`가 포함된 소스 파일은 Sustainable Use License가 아니라 별도의 n8n Enterprise License가 적용됩니다
+- **n8n은 Docker로 자체 호스팅하거나 관리형 서비스 n8n Cloud로 사용하는 서버 플랫폼입니다.** 데스크톱 설치 프로그램은 없습니다. n8n 3.0부터 `npm`과 `npx n8n` 방식은 지원되지 않습니다.
+- 한 줄 설치: Docker가 실행 중일 때 `curl -fsSL https://get.n8n.io | sh`를 실행하면 설정을 생성하고 `http://localhost:5678`에서 n8n을 시작합니다([문서](https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup)). 스크립트는 셸에 넘기기 전에 내용을 확인하십시오.
+- Docker Compose: 팀 또는 운영 환경에서는 [Docker Compose 가이드](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose)를 따르십시오. 기본은 SQLite이며, n8n은 운영 환경에 PostgreSQL을 권장합니다.
+- npm에서 옮기는 경우: npm의 `n8n` 패키지는 마지막 2.x 버전에 머뭅니다. 3.x로 가기 전에 2.x 인스턴스에서 **Settings > Migration Report**를 실행하고 [v3.0 호환성 변경 사항](https://docs.n8n.io/changelog/v30-breaking-changes)을 확인하십시오.
+- 로컬 AI 포함: n8n의 [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit)은 n8n, Ollama, Qdrant, PostgreSQL을 실행하는 Docker Compose 템플릿입니다.
+- 관리형 대안: 서버, 데이터베이스, 업데이트를 직접 운영하고 싶지 않다면 [n8n Cloud](https://n8n.io/cloud)를 사용하십시오.
+- 시스템 요구 사항: Compose v2가 포함된 Docker Engine(또는 Docker Desktop), 데이터용 영구 볼륨, 5678 포트입니다. [운영 환경 요구 사항](https://docs.n8n.io/deploy/host-n8n/install-options/production-requirements)을 참고하십시오.
+- 현재 버전을 자체 호스팅한다면 불가능합니다. n8n 3.0부터는 Docker 기반 배포(Docker, Docker Compose, Kubernetes)가 필요합니다. `npm install n8n -g`는 마지막 2.x 버전만 설치합니다. n8n Cloud는 설치가 필요 없습니다.
+- **n8n은 Ollama Chat Model 노드로 로컬 모델에 연결합니다.** 기본 Base URL은 [Ollama](https://ollama.com)가 수신 대기하는 `http://localhost:11434`입니다. Docker 안에서 `localhost`는 n8n 컨테이너 자체를 뜻하므로 대부분의 Docker 구성에는 다른 주소가 필요합니다.
+- n8n과 같은 컴퓨터나 접속 가능한 컴퓨터에 [Ollama](https://ollama.com)를 설치해 실행하고, `ollama pull llama3.2` 등으로 모델을 하나 이상 내려받으십시오
+- n8n에서 **Ollama Chat Model** 노드를 추가하고 [Ollama 자격 증명](https://docs.n8n.io/integrations/builtin/credentials/ollama)을 만드십시오. Ollama가 호스트, n8n이 Docker라면 `http://host.docker.internal:11434`, 같은 Docker 네트워크의 컨테이너끼리라면 `http://ollama:11434`, Docker를 쓰지 않으면 `http://localhost:11434`
+- 내려받은 모델 하나를 선택하고 노드에서 Temperature, Top K, Top P를 설정합니다
+- 단순 질의응답은 **Basic LLM Chain**에, 모델이 도구를 호출해야 하면 **AI Agent** 노드에 연결합니다. 에이전트에는 Ollama가 도구 지원으로 표시한 모델을 고르십시오
+- 클라우드 모델이 필요한 단계에는 **OpenAI Chat Model** 또는 **Anthropic Chat Model** 노드를 넣으면 됩니다. 나머지 워크플로는 그대로입니다
+- 모델과 벡터 데이터베이스를 함께 쓰려면 [Self-hosted AI Starter Kit](https://github.com/n8n-io/self-hosted-ai-starter-kit)을 사용하십시오. Apple Silicon에서는 Docker가 GPU를 쓸 수 없어, README는 Ollama를 네이티브로 실행하고 n8n을 `host.docker.internal:11434`로 연결하는 방법을 안내합니다
+- 로컬에 내려받은 Ollama 모델을 쓰는 노드는 프롬프트와 응답이 Ollama가 실행되는 컴퓨터에 남습니다. Ollama 클라우드 모델이나 `ollama.com` Base URL을 쓰면 데이터가 Ollama 서버로 전송됩니다. 모든 AI 노드가 로컬 모델을 써야 워크플로 전체가 로컬입니다.
+- 연결이 안 되나요? Linux에서 Docker의 n8n에는 `--add-host host.docker.internal:host-gateway`가 필요하고 Ollama는 `0.0.0.0`에서 수신해야 합니다. `ECONNREFUSED ::1:11434`가 나오면 `localhost` 대신 `127.0.0.1`을 사용하십시오. [자주 발생하는 문제](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-
+- **Community 에디션의 자체 호스팅은 Sustainable Use License에 따라 무료입니다.** n8n의 유료 요금제는 유로로 표시되며 월 워크플로 실행 횟수에 상한이 있습니다. 아래 금액은 연간 결제 기준입니다.
+- Community(자체 호스팅): 무료. 이메일로 인스턴스를 무료 등록하면 폴더, 편집기 내 디버깅, 사용자 정의 실행 데이터가 추가됩니다
+- Starter(n8n 호스팅): 연간 결제 시 월 €20, 월 2,500회 실행, 동시 실행 5
+- Pro(n8n 호스팅): 연간 결제 시 월 €50, 월 10,000회 실행
+- Business(자체 호스팅): 연간 결제 시 월 €667, 월 40,000회 실행. SSO, LDAP, 환경 분리, 큐 모드, Git 버전 관리가 추가됩니다. 직원 20명 미만 기업에는 50% 할인을 제공합니다
+- Enterprise: 가격은 [n8n](https://n8n.io/enterprise)에 문의. 호스팅형 또는 자체 호스팅형이며 실행량은 맞춤 설정입니다
+- 실행 1회는 단계 수와 관계없이 워크플로 전체를 한 번 돌리는 것입니다. 15분마다 예약된 워크플로는 30일에 2,880회 실행되어 Starter 한도를 넘습니다
+- 가격은 2026년 12월 13일 [n8n 요금 페이지](https://n8n.io/pricing)에 표시된 연간 결제 월 요금입니다. 세금, 한도, 가격은 변경될 수 있습니다.
+- Docker 자체 호스팅이 익숙하거나 관리형 n8n Cloud에 비용을 낼 의향이 있는 경우
+- 자체 호스팅 부담도 월간 실행 한도도 원하지 않는 경우: n8n Cloud 요금제에는 월 실행 상한이 있습니다
+- **[Flowise](/ko/power-local-llm/flowise-ai-visual-workflow-builder-review)**: Ollama를 지원하는 LLM 체인·에이전트 시각 빌더이며 코어는 Apache 2.0입니다. 프로젝트는 보관 처리되어 2026년 8월 13일 이후 업데이트가 없으므로 선택 전에 확인하십시오
+- 비개발자도 자동화를 읽거나 수정해야 하면 시각 도구(n8n 또는 Dify)를, 팀이 Python이나 JavaScript를 작성하고 버전 관리한다면 코드 프레임워크(LangChain, CrewAI)를 선택하십시오.
+- Community 에디션의 자체 호스팅은 Sustainable Use License에 따라 무료이며 사내 업무에도 쓸 수 있습니다. 그 외에 Cloud 요금제(연간 결제 시 Starter 월 €20, Pro 월 €50), 자체 호스팅 Business 요금제, 맞춤 가격의 Enterprise 요금제가 있습니다.
+- Docker를 설치한 뒤 `curl -fsSL https://get.n8n.io | sh`를 실행하거나 [Docker Compose 가이드](https://docs.n8n.io/deploy/host-n8n/install-options/install-using-docker-compose)를 따르십시오. n8n 3.0부터 `npm install n8n`과 `npx n8n`은 지원되지 않습니다. n8n Cloud는 설치가 필요 없습니다.
+- [n8n-io/n8n](https://github.com/n8n-io/n8n) 저장소의 GitHub 스타는 ${st('ko')('n8n')}개입니다.
+- n8n 홈페이지는 Fortune 500 기업이 신뢰한다고 밝힙니다. 이는 n8n 스스로의 주장이며 PromptQuorum은 독립적으로 검증하지 않았습니다.
+- n8n과 상업 계약을 맺지 않으면 안 됩니다. Sustainable Use License는 사내 업무, 개인, 비상업적 용도를 대상으로 합니다. n8n의 [라이선스 FAQ](https://docs.n8n.io/n8n-community-license/community-license/license-faq)는 고객이 워크플로를 만드는 서비스로 호스팅하는 것과 화이트라벨 제공을 허용하지 않습니다.
+- 셋 다 Ollama를 지원하는 시각적 워크플로 빌더입니다. Flowise는 LLM 체인과 에이전트에 집중하지만 프로젝트가 보관 처리되었습니다. Dify는 워크플로 빌더에 RAG 파이프라인과 에이전트 프레임워크를 결합했으며 수정된 Apache 2.0 라이선스입니다. n8n은 자체 Sustainable Use License를 쓰는 범용 자동화 플랫폼으로 AI 외 통합이 많습니다.
+- n8n 3.x를 자체 호스팅하려면 Compose v2가 포함된 Docker Engine 또는 Docker Desktop, 영구 저장소, 5678 포트가 필요합니다. n8n의 [OEM 용량 산정 예시](https://docs.n8n.io/deploy/host-n8n/deploy-as-an-oem-integration/prerequisites)는 메모리 320 MB~2 GB를 제시하지만 예시일 뿐입니다. Ollama의 로컬 모델에는 별도의 RAM이나 VRAM이 필요합니다.
+- n8n이 Ollama에 연결되지 않는 이유는 무엇입니까?
+- 대개 n8n이 Docker에서 실행되어 `localhost`가 n8n 컨테이너를 가리키기 때문입니다. 호스트의 Ollama에는 `http://host.docker.internal:11434`, 같은 네트워크의 `ollama` 컨테이너에는 `http://ollama:11434`를 사용하십시오. n8n의 [문제 해결 문서](https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatollama/common-issues)를 참고하십시오
+- n8n은 연간 결제 기준으로 Starter를 월 €20에 2,500회 실행, Pro를 월 €50에 10,000회 실행으로 표시합니다. 월 €667의 Business 요금제는 자체 호스팅입니다. 2026년 12월 13일 [요금 페이지](https://n8n.io/pricing) 기준입니다.
+- 역할이 다르며 함께 사용합니다. Ollama는 내 컴퓨터에서 언어 모델을 실행해 API로 제공합니다. n8n은 그런 모델을 호출하고 결과를 다른 앱으로 전달하는 워크플로 도구입니다. n8n은 Ollama를 대체하지 않으며, Ollama는 앱 연동 워크플로를 만들지 않습니다.
+- https://docs.n8n.io/deploy/host-n8n/install-options/one-line-setup
+- https://docs.n8n.io/changelog/v30-breaking-changes
+- npm 설치 종료와 업그레이드 전 확인 사항.
+- https://docs.n8n.io/integrations/builtin/credentials/ollama
+- Docker 구성을 포함한 Base URL 설정.
+- https://docs.n8n.io/n8n-community-license/community-license/license-faq
+- Sustainable Use License의 허용 및 금지 범위.
+- [Flowise 리뷰](/ko/power-local-llm/flowise-ai-visual-workflow-builder-review): 프로젝트가 보관 처리된 시각적 LLM 워크플로 빌더와 사용자에게 미치는 영향.
+- [Self-hosted AI Starter Kit 리뷰](/ko/power-local-llm/self-hosted-ai-starter-kit-review): n8n, Ollama, Qdrant Docker Compose 템플릿 상세 분석.
