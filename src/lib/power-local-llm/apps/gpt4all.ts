@@ -18,7 +18,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: 8, vramGb: null, cpuOnly: true }, // per github.com/nomic-ai/gpt4all gpt4all-chat/system_requirements.md: 8GB RAM minimum for 3B-class LLMs (16GB general recommendation); minimum GPU spec is "any Direct3D 11/12 or OpenGL 2.1 capable" device — i.e. no discrete GPU required, CPU inference is the default path, verified 2026-09-13
-  stars: 77346,
+  stars: 77326,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['chat'],
@@ -43,8 +43,8 @@ export const app: ToolRecord = {
   reviewSlug: 'gpt4all-review', // dedicated PromptQuorum review — pinned to #1 in the article index
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { desktopApp: true, builtInEngine: true, fileChat: true },
-  lastVerifiedDate: '2026-10-24', // official page, GitHub API (releases + repo) read 2026-10-24
-  lastUpstreamUpdate: '2025-05-27', // GitHub API: last push 2025-05-27 (newer than latest release v3.10.0, 2025-02-25), read 2026-10-24
+  lastVerifiedDate: '2026-12-13', // official page, GitHub API (releases + repo) read 2026-12-13
+  lastUpstreamUpdate: '2025-05-27', // GitHub API: last push 2025-05-27 (newer than latest release v3.10.0, 2025-02-25), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/nomic-ai/gpt4all',
-  pqReview: { date: '2026-10-24', version: 'v3.10.0', versionSourceUrl: 'https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0' },
+  pqReview: { date: '2026-12-13', version: 'v3.10.0', versionSourceUrl: 'https://github.com/nomic-ai/gpt4all/releases/tag/v3.10.0' },
 }
