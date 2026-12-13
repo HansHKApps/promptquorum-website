@@ -478,7 +478,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Ist das CO-STAR-Framework DSGVO-konform?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Das CO-STAR-Framework selbst ist ein Prompt-Engineering-Konzept und unterliegt nicht direkt der DSGVO. Wenn Sie jedoch mit lokalen Modellen (wie Ollama) oder selbstgehosteten KI-Systemen arbeiten, können Sie sicherstellen, dass personenbezogene Daten lokal verbleiben. Dies erfüllt DSGVO-Anforderungen an Datenresidenz und -verarbeitung. BSI-Grundschutz-Kataloge empfehlen für sensitive Daten die Verwendung von lokalen Inferenzbasis-Systemen, die CO-STAR unterstützt.',
+              'text': 'Das CO-STAR-Framework selbst ist ein Prompt-Engineering-Konzept und unterliegt nicht direkt der DSGVO. Wenn Sie jedoch mit lokalen Modellen (wie Ollama) oder selbstgehosteten KI-Systemen arbeiten, können die Prompt-Daten auf Ihrem Rechner bleiben, sofern keine Cloud-Dienste eingebunden sind. Ob die Verarbeitung DSGVO-konform ist, hängt aber unter anderem von Rechtsgrundlage, Zweck und technischen und organisatorischen Maßnahmen ab, nicht vom Framework. Dies ist keine Rechtsberatung; klären Sie den Einzelfall mit Ihrem Datenschutzbeauftragten.',
             },
           },
           {
@@ -486,7 +486,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Ist das CO-STAR-Framework für den deutschen Mittelstand geeignet?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ja, besonders für den Mittelstand. Viele mittelständische Unternehmen in Deutschland, Österreich und der Schweiz nutzen CO-STAR für interne Dokumentation, Kundenkommunikation und Team-Workflows. Das Framework passt zu bestehenden IT-Sicherheitsstandards (BSI-Grundschutz) und ermöglicht es KMUs, KI-Prompts strukturiert und zuverlässig zu verwenden, ohne externe Abhängigkeiten. PromptQuorum bietet CO-STAR als integrierte Option, die mit lokalen Alternativen kompatibel ist.',
+              'text': 'Es kann gut passen: CO-STAR eignet sich für interne Dokumentation, Kundenkommunikation und Team-Workflows, weil es Prompts einheitlich strukturiert und keine eigene Software braucht. Die IT-Sicherheit und der Datenschutz hängen vom eingesetzten KI-System ab, nicht vom Framework. PromptQuorum bietet CO-STAR als integrierte Option, die mit lokalen Alternativen kompatibel ist.',
             },
           },
           {
@@ -771,11 +771,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Ist das CO-STAR-Framework DSGVO-konform?',
-              a: 'Das CO-STAR-Framework selbst ist ein Prompt-Engineering-Konzept und unterliegt nicht direkt der DSGVO. Wenn Sie jedoch mit lokalen Modellen (wie Ollama) oder selbstgehosteten KI-Systemen arbeiten, können Sie sicherstellen, dass personenbezogene Daten lokal verbleiben. Dies erfüllt DSGVO-Anforderungen an Datenresidenz und -verarbeitung. BSI-Grundschutz-Kataloge empfehlen für sensitive Daten die Verwendung von lokalen Inferenzbasis-Systemen, die CO-STAR unterstützt.'
+              a: 'Das CO-STAR-Framework selbst ist ein Prompt-Engineering-Konzept und unterliegt nicht direkt der DSGVO. Wenn Sie jedoch mit lokalen Modellen (wie Ollama) oder selbstgehosteten KI-Systemen arbeiten, können die Prompt-Daten auf Ihrem Rechner bleiben, sofern keine Cloud-Dienste eingebunden sind. Ob die Verarbeitung DSGVO-konform ist, hängt aber unter anderem von Rechtsgrundlage, Zweck und technischen und organisatorischen Maßnahmen ab, nicht vom Framework. Dies ist keine Rechtsberatung; klären Sie den Einzelfall mit Ihrem Datenschutzbeauftragten.'
             },
             {
               q: 'Ist das CO-STAR-Framework für den deutschen Mittelstand geeignet?',
-              a: 'Ja, besonders für den Mittelstand. Viele mittelständische Unternehmen in Deutschland, Österreich und der Schweiz nutzen CO-STAR für interne Dokumentation, Kundenkommunikation und Team-Workflows. Das Framework passt zu bestehenden IT-Sicherheitsstandards (BSI-Grundschutz) und ermöglicht es KMUs, KI-Prompts strukturiert und zuverlässig zu verwenden, ohne externe Abhängigkeiten. PromptQuorum bietet CO-STAR als integrierte Option, die mit lokalen Alternativen kompatibel ist.'
+              a: 'Es kann gut passen: CO-STAR eignet sich für interne Dokumentation, Kundenkommunikation und Team-Workflows, weil es Prompts einheitlich strukturiert und keine eigene Software braucht. Die IT-Sicherheit und der Datenschutz hängen vom eingesetzten KI-System ab, nicht vom Framework. PromptQuorum bietet CO-STAR als integrierte Option, die mit lokalen Alternativen kompatibel ist.'
             },
           ],
         },
@@ -2459,7 +2459,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'CO-STAR est-il pertinent pour le marché français et francophone ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Absolument. Les entreprises et équipes en France, Belgique et pays francophones utilisent CO-STAR pour documentation produit, communication client et workflows internes. L\'approche structurée améliore la clarté et la cohérence — particulièrement précieuse dans les contextes multilingues et les grandes organisations.',
+              'text': 'Oui, il peut convenir aux entreprises et équipes en France, en Belgique et dans les pays francophones pour la documentation produit, la communication client et les workflows internes. L\'approche structurée améliore la clarté et la cohérence — particulièrement précieuse dans les contextes multilingues et les grandes organisations.',
             },
           },
         ]
@@ -2713,7 +2713,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'Dois-je placer les éléments CO-STAR dans un ordre spécifique?', a: 'Aucun ordre strict requis. Commencez par Objective pour que le modèle sache ce que vous voulez. Puis ajoutez Contexte, Audience, Style et Ton selon les besoins. Response peut être placé n\'importe où où cela a du sens. Expérimentez pour trouver ce qui fonctionne pour votre cas d\'usage.' },
             { q: 'Ai-je besoin de tous les six composants CO-STAR?', a: 'Non. Contexte et Objectif sont essentiels. Style, Ton, Audience et Response améliorent la qualité mais peuvent être omis pour les tâches simples. Commencez avec Context + Objective + Response comme prompt CO-STAR minimal viable, puis ajoutez Style, Ton et Audience quand la sortie nécessite un calibrage.' },
             { q: 'CO-STAR fonctionne-t-il avec les modèles locaux comme Ollama?', a: 'Absolument. CO-STAR est une technique au niveau du prompt — elle fonctionne avec n\'importe quel modèle qui suit les instructions. Les modèles locaux répondent à la même structure à six éléments. Les modèles plus petits peuvent gérer moins de contraintes simultanément, donc priorisez les 3–4 composants les plus importants avec des modèles sous 7B paramètres.' },
-            { q: 'CO-STAR est-il pertinent pour le marché français et francophone ?', a: 'Absolument. Les entreprises et équipes en France, Belgique et pays francophones utilisent CO-STAR pour documentation produit, communication client et workflows internes. L\'approche structurée améliore la clarté et la cohérence — particulièrement précieuse dans les contextes multilingues et les grandes organisations.' },
+            { q: 'CO-STAR est-il pertinent pour le marché français et francophone ?', a: 'Oui, il peut convenir aux entreprises et équipes en France, en Belgique et dans les pays francophones pour la documentation produit, la communication client et les workflows internes. L\'approche structurée améliore la clarté et la cohérence — particulièrement précieuse dans les contextes multilingues et les grandes organisations.' },
           ],
         },
       },
@@ -2829,7 +2829,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': '日本企業でCO-STARは使用されていますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'はい。日本企業の多くが内部ドキュメント、顧客コミュニケーション、チームワークフローに使用しています。構造化されたアプローチは品質基準に適合し、AIプロンプトの一貫性と信頼性を向上させます。',
+              'text': 'CO-STARは社内ドキュメント、顧客コミュニケーション、チームワークフローに活用できます。構造化されたアプローチにより、AIプロンプトの一貫性を高めやすくなります。',
             },
           },
           {
@@ -3123,7 +3123,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '日本企業でCO-STARは使用されていますか？',
-              a: 'はい。日本企業の多くが内部ドキュメント、顧客コミュニケーション、チームワークフローに使用しています。構造化されたアプローチは品質基準に適合し、AIプロンプトの一貫性と信頼性を向上させます。'
+              a: 'CO-STARは社内ドキュメント、顧客コミュニケーション、チームワークフローに活用できます。構造化されたアプローチにより、AIプロンプトの一貫性を高めやすくなります。'
             },
             {
               q: 'CO-STARのすべての要素を毎回使用する必要はありますか？',
@@ -3445,10 +3445,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '地区合规和企业部署',
           content: [
             '## 中国（数据安全法）',
-            '中国的2021年数据安全法要求个人数据和敏感业务数据保留在中国境内。使用本地推理（Local Inference）或在Alibaba Cloud、Tencent Cloud或Huawei Cloud上运行模型可以满足这些要求。CO-STAR框架在背景组件中支持明确的数据处理说明，使企业能够在保持合规性的同时获得AI的好处。',
+            '中国的《数据安全法》《个人信息保护法》等对部分数据的存储和出境有要求，具体取决于数据类型和企业身份。本地推理可以让提示数据留在自己的设备上，但这本身并不代表合规。可以在CO-STAR的背景组件中写明数据处理要求。以上不构成法律建议。',
             '',
             '## 亚太地区（数据跨境）',
-            '许多亚太地区（日本、韩国、新加坡、澳大利亚）有数据本地化要求。使用CO-STAR框架时，在背景组件中明确指定"本地处理"或"欧盟/亚太地区数据中心"可以确保AI处理符合当地法规。',
+            '日本、韩国、新加坡、澳大利亚等地对个人数据及其跨境传输各有规定。在背景组件中写明"本地处理"等要求只是给模型的说明，并不能确保合规；实际处理地点和方式需另行核实，并咨询法律专业人士。',
             '',
             '## 企业部署',
             '金融、医疗和法律部门需要特别的治理。使用CO-STAR框架的企业应在背景组件中包含：(1)适用的合规框架（GDPR、HIPAA、PII处理），(2)数据处理位置，(3)审计和日志记录要求。这样可以使AI输出与企业政策保持一致。',
@@ -3555,8 +3555,6 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '来源和资料',
           items: [
             '数据来自May 2026年AI提示工程最佳实践和行业标准',
-            'Structured prompting研究表明，明确框架将输出质量提高60-80%',
-            'PromptQuorum内部用户研究显示，CO-STAR用户报告精确度提高，重复次数减少',
           ],
         },
         'relatedReading': {

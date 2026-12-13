@@ -17,7 +17,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       readTime: '6 min read',
       seoTitle: 'RTF Framework: Role, Task, Format Prompt Structure',
-      metaDescription: 'RTF = Role + Task + Format. The 3-field prompt structure that beats verbose approaches on routine tasks. Templates, examples, and upgrade guide.',
+      metaDescription: 'RTF = Role + Task + Format. A 3-field prompt structure for routine tasks. Templates, examples, and upgrade guide.',
       ogDescription: 'RTF: 3-component prompt framework. Role, Task, Format. Learn why.',
       twitterDescription: 'RTF = Role + Task + Format. Simplest prompt structure for routine tasks. Why teams choose this over complex frameworks.',
       leadAnswerBlock: '**RTF = Role, Task, Format. Three components, zero overhead. Define who the model is, what it should do, and how the answer should look. Use it as your default for routine tasks — summaries, code reviews, emails, meeting notes. Switch to CO-STAR when tone/audience matter, SPECS when schema matters, TRACE when reasoning matters. RTF is the lightest framework that still enforces structure.**',
@@ -218,7 +218,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Can RTF enforce strict constraints like JSON output?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Partially. RTF can request "JSON format" in the Format field, and modern models (GPT-5.6, Claude) usually comply. For 100% strict schema enforcement, use SPECS (which includes explicit constraints) or structured output APIs.',
+              'text': 'Partially. RTF can request "JSON format" in the Format field, and modern models (GPT-5.6, Claude) usually comply. SPECS states constraints more explicitly, but only structured output APIs can enforce a schema.',
             },
           },
           {
@@ -264,7 +264,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'RTF = Role (who the model is), Task (what to do), Format (how to output). Three simple components.',
             'Use RTF as your default for routine tasks: summaries, code reviews, emails, reports, meeting notes.',
             'The Format field is where RTF adds the most value—explicit structure produces dramatically more consistent output.',
-            'RTF handles 80% of everyday LLM tasks. Upgrade to CO-STAR (tone/audience), SPECS (constraints), or TRACE (reasoning) only when RTF hits a limit.',
+            'RTF handles most everyday LLM tasks. Upgrade to CO-STAR (tone/audience), SPECS (constraints), or TRACE (reasoning) only when RTF hits a limit.',
             'Well-written RTF prompts are reusable templates. Save them and reuse 52 times a year instead of rewriting each week.',
             'Works across GPT-5.6, Claude Opus 5, Gemini 3.1 Pro, and local models (Ollama, LM Studio).',
             'Use PromptQuorum to test the same RTF prompt across multiple models side by side.',
@@ -275,7 +275,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'What Is the RTF Framework?',
           snippets: [
             { type: 'in-one-sentence', text: 'RTF is a three-part prompt skeleton — Role, Task, Format — that gives the model just enough structure for routine tasks without the overhead of larger frameworks.' },
-            { type: 'in-plain-terms', text: 'Tell the AI who to be (Role), what to do (Task), and how to format the answer (Format). That\'s it. Three things. Works for 80% of everyday tasks. When it stops being enough, you graduate to CO-STAR or SPECS.' },
+            { type: 'in-plain-terms', text: 'Tell the AI who to be (Role), what to do (Task), and how to format the answer (Format). That\'s it. Three things. Works for most everyday tasks. When it stops being enough, you graduate to CO-STAR or SPECS.' },
           ],
           content: [
             '**The RTF Framework is a three-part prompt pattern that tells the model who it is, what to do, and exactly how the answer should look.** Instead of sending a loose question, you specify Role, Task, and Format explicitly. This works across GPT-5.6, Claude Opus 5, Gemini 3.1 Pro, and local models you run via Ollama or LM Studio.',
@@ -472,7 +472,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               mistake: 'Missing Format entirely',
-              problem: 'Without an explicit Format, the model defaults to prose paragraphs — which may not be what you need. This is the #1 cause of "the AI gave me a wall of text."',
+              problem: 'Without an explicit Format, the model defaults to prose paragraphs — which may not be what you need. This is a common cause of "the AI gave me a wall of text."',
               fix: 'Always specify Format. Even "Format: 3 bullet points" is better than nothing.',
             },
             {
@@ -521,7 +521,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'What is the most common RTF mistake?', a: 'Leaving Format implicit or vague. Without an explicit Format field (e.g., "3 bullet points, max 50 words each"), models default to prose paragraphs. Always specify Format.' },
             { q: 'How does RTF help with consistency?', a: 'By specifying Role, Task, and Format explicitly, you reduce the model\'s ambiguity about what you want. This makes output more consistent across models, runs, and team members reusing the prompt.' },
             { q: 'Should I save RTF prompts?', a: 'Yes. A well-written RTF prompt for a recurring task (weekly summary, code review, email draft) should be saved as a template and reused. This is RTF\'s biggest advantage over writing prompts from scratch each time.' },
-            { q: 'Can RTF enforce strict constraints like JSON output?', a: 'Partially. RTF can request "JSON format" in the Format field, and modern models (GPT-5.6, Claude) usually comply. For 100% strict schema enforcement, use SPECS (which includes explicit constraints) or structured output APIs.' },
+            { q: 'Can RTF enforce strict constraints like JSON output?', a: 'Partially. RTF can request "JSON format" in the Format field, and modern models (GPT-5.6, Claude) usually comply. SPECS states constraints more explicitly, but only structured output APIs can enforce a schema.' },
             { q: 'How does PromptQuorum use RTF?', a: 'PromptQuorum includes RTF as a built-in framework template. Users fill in Role, Task, and Format fields, and PromptQuorum dispatches the same prompt across 25+ models (GPT-5.6, Claude, Gemini, local models) for comparison and A/B testing.' },
             { q: 'What does the RTF framework help you do when prompting AI?', a: 'RTF helps you structure prompts consistently by separating concerns into three fields: who the model is (Role), what task it solves (Task), and how the output should be formatted (Format). This eliminates vagueness and makes prompts reusable templates.' },
             { q: 'What does RTF stand for in prompt engineering?', a: 'RTF stands for Role, Task, Format—the three essential components of a lightweight prompt structure. Role defines the model\'s persona, Task defines the action, and Format defines the output structure. Together they create the minimal framework needed for consistent results.' },
@@ -541,7 +541,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           id: 'sources',
           items: [
-            'Schulhoff, L., et al. (2024). Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
+            'DAIR.AI. Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
             'Brown, T. B., et al. (2020). "Language Models are Few-Shot Learners." OpenAI. arXiv:2005.14165',
             'OpenAI. (2026). Prompt Engineering Best Practices. [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)',
             'Anthropic. (2026). Prompt Engineering — Claude API Documentation. [https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering)',
@@ -732,7 +732,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Kann RTF strikte Constraints wie JSON-Ausgabe erzwingen?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Teilweise. RTF kann im Format-Feld „JSON-Format" anfordern, und moderne Modelle (GPT-5.6, Claude) halten sich normalerweise daran. Für 100%ige strikte Schema-Erzwingung verwenden Sie SPECS (mit expliziten Constraints) oder strukturierte Output-APIs.',
+              'text': 'Teilweise. RTF kann im Format-Feld „JSON-Format" anfordern, und moderne Modelle (GPT-5.6, Claude) halten sich normalerweise daran. SPECS formuliert Constraints expliziter, erzwingen können ein Schema aber nur strukturierte Output-APIs.',
             },
           },
           {
@@ -748,7 +748,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Muss ich bei der Verwendung von RTF die DSGVO beachten?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Ja. RTF-Prompts, die sensible Daten enthalten, müssen DSGVO-konform sein. Verwenden Sie RTF mit Datenschutzvorkehrungen: Vermeiden Sie die Speicherung persönlicher Daten in Prompt-Templates, nutzen Sie lokale Modelle für sensitive Daten und dokumentieren Sie die Verarbeitung nach DSGVO Artikel 28 und BSI-Grundschutz-Katalogen.',
+              'text': 'Ja, sobald Prompts personenbezogene Daten enthalten, gilt die DSGVO, unabhängig vom Framework. Speichern Sie keine personenbezogenen Daten in Prompt-Templates, prüfen Sie Rechtsgrundlage und gegebenenfalls Auftragsverarbeitungsverträge mit dem Anbieter und erwägen Sie lokale Modelle für sensible Daten. Dies ist keine Rechtsberatung; klären Sie den Einzelfall mit Ihrem Datenschutzbeauftragten.',
             },
           },
           {
@@ -756,7 +756,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Ist RTF für den deutschen Mittelstand geeignet?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Absolut. RTF ist ideal für Mittelstands-Unternehmen: Es erzwingt strukturierte, präzise Kommunikation (die deutsche Unternehmen schätzen), funktioniert mit lokalen Modellen für Datenschutz, und ist einfach genug, damit Mitarbeiter es ohne umfangreiches Training nutzen können. DSGVO- und BSI-Grundschutz-konforme Nutzung ist durch die Struktur von RTF natürlich unterstützt.',
+              'text': 'Es kann gut passen: RTF sorgt für strukturierte, präzise Prompts, funktioniert auch mit lokalen Modellen und ist einfach genug, um es ohne umfangreiches Training zu nutzen. Ob die Nutzung datenschutzkonform ist, hängt vom eingesetzten System und den Prozessen ab, nicht von RTF.',
             },
           },
         ],
@@ -770,7 +770,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'RTF = Role (wer das Modell ist), Task (was zu tun ist), Format (wie die Ausgabe aussieht). Drei einfache Komponenten.',
             'Verwenden Sie RTF als Standard für Routine-Aufgaben: Zusammenfassungen, Code-Reviews, E-Mails, Berichte, Meeting-Notizen.',
             'Das Format-Feld ist das Kraftpaket von RTF — explizite Struktur erzeugt dramatisch konsistentere Ausgaben.',
-            'RTF bewältigt 80% der alltäglichen LLM-Aufgaben. Aktualisieren Sie zu CO-STAR (Ton/Zielgruppe), SPECS (Constraints) oder TRACE (Begründung) nur wenn RTF an Grenzen stößt.',
+            'RTF bewältigt die meisten alltäglichen LLM-Aufgaben. Aktualisieren Sie zu CO-STAR (Ton/Zielgruppe), SPECS (Constraints) oder TRACE (Begründung) nur wenn RTF an Grenzen stößt.',
             'Gut geschriebene RTF-Prompts sind wiederverwendbare Vorlagen. Speichern Sie sie und verwenden Sie sie 52 Mal pro Jahr, statt sie jede Woche neu zu schreiben.',
             'Funktioniert über GPT-5.6, Claude Opus 5, Gemini 3.1 Pro und lokale Modelle (Ollama, LM Studio).',
             'Verwenden Sie PromptQuorum, um denselben RTF-Prompt über mehrere Modelle nebeneinander zu testen.',
@@ -781,7 +781,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Was ist das RTF-Framework?',
           snippets: [
             { type: 'in-one-sentence', text: 'RTF ist ein dreiteiliges Prompt-Gerüst — Role, Task, Format — das dem Modell gerade genug Struktur gibt, um Routine-Aufgaben ohne den Aufwand größerer Frameworks zu bewältigen.' },
-            { type: 'in-plain-terms', text: 'Sagen Sie der KI, wer sie sein soll (Role), was sie tun soll (Task) und wie sie die Antwort formatieren soll (Format). Das war\'s. Drei Dinge. Funktioniert für 80% der alltäglichen Aufgaben. Wenn das nicht mehr ausreicht, wechseln Sie zu CO-STAR oder SPECS.' },
+            { type: 'in-plain-terms', text: 'Sagen Sie der KI, wer sie sein soll (Role), was sie tun soll (Task) und wie sie die Antwort formatieren soll (Format). Das war\'s. Drei Dinge. Funktioniert für die meisten alltäglichen Aufgaben. Wenn das nicht mehr ausreicht, wechseln Sie zu CO-STAR oder SPECS.' },
           ],
           content: [
             '**Das RTF-Framework ist ein dreiteiliges Prompt-Muster, das dem Modell sagt, wer es ist, was es tun soll und wie die Antwort genau aussehen soll.** Statt eine lose Frage zu stellen, geben Sie Role, Task und Format explizit an. Dies funktioniert über GPT-5.6, Claude Opus 5, Gemini 3.1 Pro und lokale Modelle, die Sie über Ollama oder LM Studio ausführen.',
@@ -978,7 +978,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               mistake: 'Format komplett auslassen',
-              problem: 'Ohne ein explizites Format-Feld wählt das Modell standardmäßig Prosa-Absätze — was möglicherweise nicht das ist, was Sie brauchen. Das ist die #1 Ursache für „die KI hat mir einen Text-Wand gegeben."',
+              problem: 'Ohne ein explizites Format-Feld wählt das Modell standardmäßig Prosa-Absätze — was möglicherweise nicht das ist, was Sie brauchen. Das ist eine häufige Ursache für „die KI hat mir einen Text-Wand gegeben."',
               fix: 'Geben Sie immer Format an. Selbst „Format: 3 Aufzählungspunkte" ist besser als nichts.',
             },
             {
@@ -1027,10 +1027,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'Was ist der häufigste RTF-Fehler?', a: 'Format implicit oder vage zu lassen. Ohne ein explizites Format-Feld (z. B. „3 Aufzählungspunkte, maximal 50 Wörter pro Punkt") wählen Modelle standardmäßig Prosa-Absätze. Geben Sie immer Format an.' },
             { q: 'Wie hilft RTF bei der Konsistenz?', a: 'Durch die explizite Spezifikation von Role, Task und Format reduzieren Sie die Mehrdeutigkeit des Modells über das, was Sie möchten. Dies macht die Ausgabe konsistenter über Modelle, Durchläufe und Teamkollegen, die den Prompt wiederverwenden.' },
             { q: 'Sollte ich RTF-Prompts speichern?', a: 'Ja. Ein gut geschriebener RTF-Prompt für eine wiederkehrende Aufgabe (wöchentliche Zusammenfassung, Code-Review, E-Mail-Entwurf) sollte als Vorlage gespeichert und wiederverwendet werden. Das ist RTFs größter Vorteil gegenüber dem Schreiben von Prompts von Grund auf.' },
-            { q: 'Kann RTF strikte Constraints wie JSON-Ausgabe erzwingen?', a: 'Teilweise. RTF kann im Format-Feld „JSON-Format" anfordern, und moderne Modelle (GPT-5.6, Claude) halten sich normalerweise daran. Für 100%ige strikte Schema-Erzwingung verwenden Sie SPECS (mit expliziten Constraints) oder strukturierte Output-APIs.' },
+            { q: 'Kann RTF strikte Constraints wie JSON-Ausgabe erzwingen?', a: 'Teilweise. RTF kann im Format-Feld „JSON-Format" anfordern, und moderne Modelle (GPT-5.6, Claude) halten sich normalerweise daran. SPECS formuliert Constraints expliziter, erzwingen können ein Schema aber nur strukturierte Output-APIs.' },
             { q: 'Wie verwendet PromptQuorum RTF?', a: 'PromptQuorum enthält RTF als integrierte Framework-Vorlage. Benutzer füllen die Felder Role, Task und Format aus, und PromptQuorum sendet denselben Prompt über 25+ Modelle (GPT-5.6, Claude, Gemini, lokale Modelle) für Vergleich und A/B-Tests.' },
-            { q: 'Muss ich bei der Verwendung von RTF die DSGVO beachten?', a: 'Ja. RTF-Prompts, die sensible Daten enthalten, müssen DSGVO-konform sein. Verwenden Sie RTF mit Datenschutzvorkehrungen: Vermeiden Sie die Speicherung persönlicher Daten in Prompt-Templates, nutzen Sie lokale Modelle für sensitive Daten und dokumentieren Sie die Verarbeitung nach DSGVO Artikel 28 und BSI-Grundschutz-Katalogen.' },
-            { q: 'Ist RTF für den deutschen Mittelstand geeignet?', a: 'Absolut. RTF ist ideal für Mittelstands-Unternehmen: Es erzwingt strukturierte, präzise Kommunikation (die deutsche Unternehmen schätzen), funktioniert mit lokalen Modellen für Datenschutz, und ist einfach genug, damit Mitarbeiter es ohne umfangreiches Training nutzen können. DSGVO- und BSI-Grundschutz-konforme Nutzung ist durch die Struktur von RTF natürlich unterstützt.' },
+            { q: 'Muss ich bei der Verwendung von RTF die DSGVO beachten?', a: 'Ja, sobald Prompts personenbezogene Daten enthalten, gilt die DSGVO, unabhängig vom Framework. Speichern Sie keine personenbezogenen Daten in Prompt-Templates, prüfen Sie Rechtsgrundlage und gegebenenfalls Auftragsverarbeitungsverträge mit dem Anbieter und erwägen Sie lokale Modelle für sensible Daten. Dies ist keine Rechtsberatung; klären Sie den Einzelfall mit Ihrem Datenschutzbeauftragten.' },
+            { q: 'Ist RTF für den deutschen Mittelstand geeignet?', a: 'Es kann gut passen: RTF sorgt für strukturierte, präzise Prompts, funktioniert auch mit lokalen Modellen und ist einfach genug, um es ohne umfangreiches Training zu nutzen. Ob die Nutzung datenschutzkonform ist, hängt vom eingesetzten System und den Prozessen ab, nicht von RTF.' },
           ],
         },
         relatedReading: {
@@ -1045,7 +1045,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         sources: {
           items: [
-            'Schulhoff, L., et al. (2024). Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
+            'DAIR.AI. Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
             'Brown, T. B., et al. (2020). „Language Models are Few-Shot Learners." OpenAI. arXiv:2005.14165',
             'OpenAI. (2026). Prompt Engineering Best Practices. [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)',
             'Anthropic. (2026). Prompt Engineering — Claude API Documentation. [https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering)',
@@ -1063,7 +1063,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       readTime: '6 min de lectura',
       seoTitle: 'Framework RTF: Estructura de Prompt Rol, Tarea, Formato',
-      metaDescription: 'RTF = Rol + Tarea + Formato. La estructura de prompt de 3 campos que supera a los enfoques verbosos en tareas rutinarias. Plantillas y ejemplos.',
+      metaDescription: 'RTF = Rol + Tarea + Formato. Una estructura de prompt de 3 campos para tareas rutinarias. Plantillas y ejemplos.',
       ogDescription: 'RTF: framework de prompt de 3 componentes. Rol, Tarea, Formato. Aprende por qué.',
       twitterDescription: 'RTF = Rol + Tarea + Formato. Estructura de prompt más simple para tareas rutinarias. Por qué los equipos eligen esto sobre frameworks complejos.',
       leadAnswerBlock: '**RTF = Rol, Tarea, Formato. Tres componentes, cero sobrecarga. Define quién es el modelo, qué debe hacer y cómo debe verse la respuesta. Úsalo como predeterminado para tareas rutinarias — resúmenes, revisiones de código, emails, notas de reuniones. Cambia a CO-STAR cuando el tono/audiencia importan, SPECS cuando el esquema importa, TRACE cuando el razonamiento importa. RTF es el framework más liviano que aún impone estructura.**',
@@ -1138,7 +1138,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '@type': 'Question', name: '¿Cuál es el error más común de RTF?', acceptedAnswer: { '@type': 'Answer', text: 'Dejar el Formato implícito o vago. Sin un campo de Formato explícito (ej., "3 puntos de bala, máx 50 palabras cada uno"), los modelos usan prosa por defecto. Siempre especifica el Formato.' } },
           { '@type': 'Question', name: '¿Cómo ayuda RTF con la consistencia?', acceptedAnswer: { '@type': 'Answer', text: 'Al especificar Rol, Tarea y Formato explícitamente, reduces la ambigüedad del modelo sobre lo que quieres. Esto hace el output más consistente entre modelos, ejecuciones y miembros del equipo que reutilicen el prompt.' } },
           { '@type': 'Question', name: '¿Debo guardar los prompts RTF?', acceptedAnswer: { '@type': 'Answer', text: 'Sí. Un prompt RTF bien escrito para una tarea recurrente (resumen semanal, revisión de código, borrador de email) debe guardarse como plantilla y reutilizarse. Esta es la mayor ventaja de RTF sobre escribir prompts desde cero cada vez.' } },
-          { '@type': 'Question', name: '¿Puede RTF imponer restricciones estrictas como output JSON?', acceptedAnswer: { '@type': 'Answer', text: 'Parcialmente. RTF puede solicitar "formato JSON" en el campo Formato, y los modelos modernos (GPT-5.6, Claude) generalmente cumplen. Para imposición de esquema 100% estricta, usa SPECS (que incluye restricciones explícitas) o APIs de output estructurado.' } },
+          { '@type': 'Question', name: '¿Puede RTF imponer restricciones estrictas como output JSON?', acceptedAnswer: { '@type': 'Answer', text: 'Parcialmente. RTF puede solicitar "formato JSON" en el campo Formato, y los modelos modernos (GPT-5.6, Claude) generalmente cumplen. SPECS expresa las restricciones de forma más explícita, pero solo las APIs de output estructurado pueden imponer un esquema.' } },
           { '@type': 'Question', name: '¿Cómo usa PromptQuorum RTF?', acceptedAnswer: { '@type': 'Answer', text: 'PromptQuorum incluye RTF como plantilla de framework integrada. Los usuarios completan los campos Rol, Tarea y Formato, y PromptQuorum despacha el mismo prompt en 25+ modelos (GPT-5.6, Claude, Gemini, modelos locales) para comparación y pruebas A/B.' } },
           { '@type': 'Question', name: '¿Qué te ayuda a hacer el framework RTF al hacer prompts de IA?', acceptedAnswer: { '@type': 'Answer', text: 'RTF te ayuda a estructurar prompts consistentemente al separar las preocupaciones en tres campos: quién es el modelo (Rol), qué tarea resuelve (Tarea), y cómo debe formatearse el output (Formato). Esto elimina la vaguedad y hace los prompts plantillas reutilizables.' } },
           { '@type': 'Question', name: '¿Qué significa RTF en prompt engineering?', acceptedAnswer: { '@type': 'Answer', text: 'RTF significa Rol, Tarea, Formato — los tres componentes esenciales de una estructura de prompt liviana. Rol define la persona del modelo, Tarea define la acción y Formato define la estructura del output. Juntos crean el framework mínimo necesario para resultados consistentes.' } },
@@ -1154,7 +1154,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'RTF = Rol (quién es el modelo), Tarea (qué hacer), Formato (cómo producir el output). Tres componentes simples.',
             'Usa RTF como predeterminado para tareas rutinarias: resúmenes, revisiones de código, emails, informes, notas de reuniones.',
             'El campo Formato es donde RTF añade más valor — la estructura explícita produce output dramáticamente más consistente.',
-            'RTF maneja el 80% de las tareas LLM cotidianas. Pasa a CO-STAR (tono/audiencia), SPECS (restricciones) o TRACE (razonamiento) solo cuando RTF llegue a un límite.',
+            'RTF maneja la mayoría de las tareas LLM cotidianas. Pasa a CO-STAR (tono/audiencia), SPECS (restricciones) o TRACE (razonamiento) solo cuando RTF llegue a un límite.',
             'Los prompts RTF bien escritos son plantillas reutilizables. Guárdalos y reutilízalos 52 veces al año en lugar de reescribir cada semana.',
             'Funciona en GPT-5.6, Claude Opus 5, Gemini 3.1 Pro y modelos locales (Ollama, LM Studio).',
             'Usa PromptQuorum para probar el mismo prompt RTF en múltiples modelos lado a lado.',
@@ -1165,7 +1165,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '¿Qué es el Framework RTF?',
           snippets: [
             { type: 'in-one-sentence', text: 'RTF es un esqueleto de prompt de tres partes — Rol, Tarea, Formato — que le da al modelo justo la estructura suficiente para tareas rutinarias sin la sobrecarga de frameworks más grandes.' },
-            { type: 'in-plain-terms', text: 'Dile a la IA quién ser (Rol), qué hacer (Tarea) y cómo formatear la respuesta (Formato). Eso es todo. Tres cosas. Funciona para el 80% de las tareas cotidianas. Cuando deje de ser suficiente, pasas a CO-STAR o SPECS.' },
+            { type: 'in-plain-terms', text: 'Dile a la IA quién ser (Rol), qué hacer (Tarea) y cómo formatear la respuesta (Formato). Eso es todo. Tres cosas. Funciona para la mayoría de las tareas cotidianas. Cuando deje de ser suficiente, pasas a CO-STAR o SPECS.' },
           ],
           content: [
             '**El Framework RTF es un patrón de prompt de tres partes que le dice al modelo quién es, qué hacer y exactamente cómo debe verse la respuesta.** En lugar de enviar una pregunta suelta, especificas Rol, Tarea y Formato explícitamente. Esto funciona en GPT-5.6, Claude Opus 5, Gemini 3.1 Pro y modelos locales que ejecutas via Ollama o LM Studio.',
@@ -1384,7 +1384,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: '¿Cuál es el error más común de RTF?', a: 'Dejar el Formato implícito o vago. Sin un campo de Formato explícito (ej., "3 puntos de bala, máx 50 palabras cada uno"), los modelos usan prosa por defecto. Siempre especifica el Formato.' },
             { q: '¿Cómo ayuda RTF con la consistencia?', a: 'Al especificar Rol, Tarea y Formato explícitamente, reduces la ambigüedad del modelo sobre lo que quieres. Esto hace el output más consistente entre modelos, ejecuciones y miembros del equipo que reutilicen el prompt.' },
             { q: '¿Debo guardar los prompts RTF?', a: 'Sí. Un prompt RTF bien escrito para una tarea recurrente (resumen semanal, revisión de código, borrador de email) debe guardarse como plantilla y reutilizarse. Esta es la mayor ventaja de RTF sobre escribir prompts desde cero cada vez.' },
-            { q: '¿Puede RTF imponer restricciones estrictas como output JSON?', a: 'Parcialmente. RTF puede solicitar "formato JSON" en el campo Formato, y los modelos modernos (GPT-5.6, Claude) generalmente cumplen. Para imposición de esquema 100% estricta, usa SPECS (que incluye restricciones explícitas) o APIs de output estructurado.' },
+            { q: '¿Puede RTF imponer restricciones estrictas como output JSON?', a: 'Parcialmente. RTF puede solicitar "formato JSON" en el campo Formato, y los modelos modernos (GPT-5.6, Claude) generalmente cumplen. SPECS expresa las restricciones de forma más explícita, pero solo las APIs de output estructurado pueden imponer un esquema.' },
             { q: '¿Cómo usa PromptQuorum RTF?', a: 'PromptQuorum incluye RTF como plantilla de framework integrada. Los usuarios completan los campos Rol, Tarea y Formato, y PromptQuorum despacha el mismo prompt en 25+ modelos (GPT-5.6, Claude, Gemini, modelos locales) para comparación y pruebas A/B.' },
             { q: '¿Qué te ayuda a hacer el framework RTF al hacer prompts de IA?', a: 'RTF te ayuda a estructurar prompts consistentemente al separar las preocupaciones en tres campos: quién es el modelo (Rol), qué tarea resuelve (Tarea), y cómo debe formatearse el output (Formato). Esto elimina la vaguedad y hace los prompts plantillas reutilizables.' },
             { q: '¿Qué significa RTF en prompt engineering?', a: 'RTF significa Rol, Tarea, Formato — los tres componentes esenciales de una estructura de prompt liviana. Rol define la persona del modelo, Tarea define la acción y Formato define la estructura del output. Juntos crean el framework mínimo necesario para resultados consistentes.' },
@@ -1405,7 +1405,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           id: 'sources',
           items: [
-            'Schulhoff, L., et al. (2024). Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
+            'DAIR.AI. Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
             'Brown, T. B., et al. (2020). "Language Models are Few-Shot Learners." OpenAI. arXiv:2005.14165',
             'OpenAI. (2026). Prompt Engineering Best Practices. [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)',
             'Anthropic. (2026). Prompt Engineering — Claude API Documentation. [https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering)',
@@ -1423,7 +1423,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       readTime: '٦ دقائق للقراءة',
       seoTitle: 'إطار ⁨RTF⁩: دور + مهمة + تنسيق لبرومبت فعّال',
-      metaDescription: '⁨RTF⁩ هو الإطار الأخف بـ ⁨3⁩ مكونات فقط: الدور والمهمة والتنسيق. يتفوق على الأساليب المطوّلة في المهام الروتينية. قوالب وأمثلة ودليل الترقية.',
+      metaDescription: '⁨RTF⁩ هو الإطار الأخف بـ ⁨3⁩ مكونات فقط: الدور والمهمة والتنسيق. مناسب للمهام الروتينية. قوالب وأمثلة ودليل الترقية.',
       ogDescription: 'RTF: إطار برومبت من 3 مكونات. الدور والمهمة والتنسيق. تعلّم السبب.',
       twitterDescription: '⁨RTF⁩ = الدور + المهمة + التنسيق. أبسط بنية برومبت للمهام الروتينية. لماذا تختار الفرق هذا بدلاً من الأطر المعقدة.',
       leadAnswerBlock: '**RTF = الدور والمهمة والتنسيق. ثلاثة مكونات، بلا تعقيد. حدّد من يكون النموذج وما يجب فعله وكيف يجب أن تبدو الاستجابة. استخدمه كخيار افتراضي للمهام الروتينية — الملخصات ومراجعات الكود والبريد الإلكتروني وملاحظات الاجتماعات. انتقل إلى CO-STAR عندما تهم النبرة/الجمهور، وSPECS عندما يهم المخطط، وTRACE عندما يهم الاستدلال. RTF هو الإطار الأخف الذي لا يزال يفرض البنية.**',
@@ -1499,7 +1499,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { '@type': 'Question', name: 'ما أكثر خطأ شائع في RTF؟', acceptedAnswer: { '@type': 'Answer', text: 'ترك التنسيق ضمنياً أو مبهماً. بدون حقل تنسيق صريح (مثلاً "3 نقاط، بحد أقصى 50 كلمة لكل منها")، تستخدم النماذج النثر بشكل افتراضي. حدّد التنسيق دائماً.' } },
           { '@type': 'Question', name: 'كيف يُساعد RTF في الاتساق؟', acceptedAnswer: { '@type': 'Answer', text: 'بتحديد الدور والمهمة والتنسيق بشكل صريح، تُقلل من غموض النموذج حول ما تريده. هذا يجعل المخرج أكثر اتساقاً عبر النماذج وعمليات التشغيل وأعضاء الفريق الذين يُعيدون استخدام البرومبت.' } },
           { '@type': 'Question', name: 'هل يجب حفظ برومبتات RTF؟', acceptedAnswer: { '@type': 'Answer', text: 'نعم. برومبت RTF المكتوب جيداً لمهمة متكررة (ملخص أسبوعي، مراجعة كود، مسودة بريد إلكتروني) يجب حفظه كقالب وإعادة استخدامه. هذه أكبر ميزة لـ RTF على كتابة البرومبتات من الصفر في كل مرة.' } },
-          { '@type': 'Question', name: 'هل يمكن لـ RTF فرض قيود صارمة مثل مخرج JSON؟', acceptedAnswer: { '@type': 'Answer', text: 'جزئياً. يمكن لـ RTF طلب "تنسيق JSON" في حقل التنسيق، والنماذج الحديثة (GPT-5.6 وClaude) تمتثل عادةً. لفرض مخطط صارم 100٪، استخدم SPECS (الذي يتضمن قيوداً صريحة) أو واجهات برمجة مخرجات منظمة.' } },
+          { '@type': 'Question', name: 'هل يمكن لـ RTF فرض قيود صارمة مثل مخرج JSON؟', acceptedAnswer: { '@type': 'Answer', text: 'جزئياً. يمكن لـ RTF طلب "تنسيق JSON" في حقل التنسيق، والنماذج الحديثة (GPT-5.6 وClaude) تمتثل عادةً. يصوغ SPECS القيود بصورة أوضح، لكن واجهات برمجة المخرجات المنظمة وحدها تستطيع فرض المخطط.' } },
           { '@type': 'Question', name: 'كيف يستخدم PromptQuorum إطار RTF؟', acceptedAnswer: { '@type': 'Answer', text: 'PromptQuorum يتضمن RTF كقالب إطار مدمج. يملأ المستخدمون حقول الدور والمهمة والتنسيق، ويُرسل PromptQuorum البرومبت نفسه عبر 25+ نموذج (GPT-5.6 وClaude وGemini والنماذج المحلية) للمقارنة واختبار A/B.' } },
           { '@type': 'Question', name: 'ماذا يساعدك إطار RTF على فعله عند برمجة الذكاء الاصطناعي؟', acceptedAnswer: { '@type': 'Answer', text: 'RTF يساعدك على هيكلة البرومبتات باتساق بالفصل بين المخاوف في ثلاثة حقول: هوية النموذج (الدور) والمهمة التي يحلها (المهمة) وكيفية تنسيق المخرج (التنسيق). هذا يُزيل الغموض ويجعل البرومبتات قوالب قابلة لإعادة الاستخدام.' } },
           { '@type': 'Question', name: 'ماذا يعني RTF في هندسة البرومبت؟', acceptedAnswer: { '@type': 'Answer', text: 'RTF تعني الدور والمهمة والتنسيق — المكونات الثلاثة الأساسية لبنية برومبت خفيفة. الدور يحدد شخصية النموذج، والمهمة تحدد الإجراء، والتنسيق يحدد بنية المخرج. معاً تُنشئ الحد الأدنى الضروري للإطار لنتائج متسقة.' } },
@@ -1515,7 +1515,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'RTF = الدور (من يكون النموذج) والمهمة (ما يجب فعله) والتنسيق (كيفية إنتاج المخرج). ثلاثة مكونات بسيطة.',
             'استخدم RTF كخيار افتراضي للمهام الروتينية: الملخصات ومراجعات الكود والبريد الإلكتروني والتقارير وملاحظات الاجتماعات.',
             'حقل التنسيق هو المكان الذي يُضيف فيه RTF أكثر قيمة — البنية الصريحة تُنتج مخرجاً أكثر اتساقاً بشكل ملحوظ.',
-            'RTF يتعامل مع 80٪ من مهام LLM اليومية. انتقل إلى CO-STAR (النبرة/الجمهور) أو SPECS (القيود) أو TRACE (الاستدلال) فقط عندما يصل RTF إلى حد.',
+            'RTF يتعامل مع معظم مهام LLM اليومية. انتقل إلى CO-STAR (النبرة/الجمهور) أو SPECS (القيود) أو TRACE (الاستدلال) فقط عندما يصل RTF إلى حد.',
             'برومبتات RTF المكتوبة جيداً هي قوالب قابلة لإعادة الاستخدام. احفظها وأعد استخدامها 52 مرة في السنة بدلاً من إعادة الكتابة كل أسبوع.',
             'يعمل مع GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro والنماذج المحلية (Ollama وLM Studio).',
             'استخدم PromptQuorum لاختبار برومبت RTF نفسه على نماذج متعددة جنباً إلى جنب.',
@@ -1526,7 +1526,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'ما هو إطار RTF؟',
           snippets: [
             { type: 'in-one-sentence', text: 'RTF هو هيكل برومبت من ثلاثة أجزاء — الدور والمهمة والتنسيق — يعطي النموذج البنية الكافية فقط للمهام الروتينية دون عبء الأطر الأكبر.' },
-            { type: 'in-plain-terms', text: 'أخبر الذكاء الاصطناعي من يكون (الدور) وما يجب فعله (المهمة) وكيفية تنسيق الإجابة (التنسيق). هذا كل شيء. ثلاثة أشياء. يعمل لـ 80٪ من المهام اليومية. عندما لا يكفي، تنتقل إلى CO-STAR أو SPECS.' },
+            { type: 'in-plain-terms', text: 'أخبر الذكاء الاصطناعي من يكون (الدور) وما يجب فعله (المهمة) وكيفية تنسيق الإجابة (التنسيق). هذا كل شيء. ثلاثة أشياء. يعمل لمعظم المهام اليومية. عندما لا يكفي، تنتقل إلى CO-STAR أو SPECS.' },
           ],
           content: [
             '**إطار RTF هو نمط برومبت من ثلاثة أجزاء يُخبر النموذج بهويته وما يجب فعله وكيف يجب أن تبدو الإجابة بالضبط.** بدلاً من إرسال سؤال فضفاض، تُحدد الدور والمهمة والتنسيق بشكل صريح. يعمل هذا مع GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro والنماذج المحلية التي تشغّلها عبر Ollama أو LM Studio.',
@@ -1745,7 +1745,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'ما أكثر خطأ شائع في RTF؟', a: 'ترك التنسيق ضمنياً أو مبهماً. بدون حقل تنسيق صريح (مثلاً "3 نقاط، بحد أقصى 50 كلمة لكل منها")، تستخدم النماذج النثر بشكل افتراضي. حدّد التنسيق دائماً.' },
             { q: 'كيف يُساعد RTF في الاتساق؟', a: 'بتحديد الدور والمهمة والتنسيق بشكل صريح، تُقلل من غموض النموذج حول ما تريده. هذا يجعل المخرج أكثر اتساقاً عبر النماذج وعمليات التشغيل وأعضاء الفريق الذين يُعيدون استخدام البرومبت.' },
             { q: 'هل يجب حفظ برومبتات RTF؟', a: 'نعم. برومبت RTF المكتوب جيداً لمهمة متكررة (ملخص أسبوعي، مراجعة كود، مسودة بريد إلكتروني) يجب حفظه كقالب وإعادة استخدامه. هذه أكبر ميزة لـ RTF على كتابة البرومبتات من الصفر في كل مرة.' },
-            { q: 'هل يمكن لـ RTF فرض قيود صارمة مثل مخرج JSON؟', a: 'جزئياً. يمكن لـ RTF طلب "تنسيق JSON" في حقل التنسيق، والنماذج الحديثة (GPT-5.6 وClaude) تمتثل عادةً. لفرض مخطط صارم 100٪، استخدم SPECS (الذي يتضمن قيوداً صريحة) أو واجهات برمجة مخرجات منظمة.' },
+            { q: 'هل يمكن لـ RTF فرض قيود صارمة مثل مخرج JSON؟', a: 'جزئياً. يمكن لـ RTF طلب "تنسيق JSON" في حقل التنسيق، والنماذج الحديثة (GPT-5.6 وClaude) تمتثل عادةً. يصوغ SPECS القيود بصورة أوضح، لكن واجهات برمجة المخرجات المنظمة وحدها تستطيع فرض المخطط.' },
             { q: 'كيف يستخدم PromptQuorum إطار RTF؟', a: 'PromptQuorum يتضمن RTF كقالب إطار مدمج. يملأ المستخدمون حقول الدور والمهمة والتنسيق، ويُرسل PromptQuorum البرومبت نفسه عبر 25+ نموذج (GPT-5.6 وClaude وGemini والنماذج المحلية) للمقارنة واختبار A/B.' },
             { q: 'ماذا يساعدك إطار RTF على فعله عند برمجة الذكاء الاصطناعي؟', a: 'RTF يساعدك على هيكلة البرومبتات باتساق بالفصل بين المخاوف في ثلاثة حقول: هوية النموذج (الدور) والمهمة التي يحلها (المهمة) وكيفية تنسيق المخرج (التنسيق). هذا يُزيل الغموض ويجعل البرومبتات قوالب قابلة لإعادة الاستخدام.' },
             { q: 'ماذا يعني RTF في هندسة البرومبت؟', a: 'RTF تعني الدور والمهمة والتنسيق — المكونات الثلاثة الأساسية لبنية برومبت خفيفة. الدور يحدد شخصية النموذج، والمهمة تحدد الإجراء، والتنسيق يحدد بنية المخرج. معاً تُنشئ الحد الأدنى الضروري للإطار لنتائج متسقة.' },
@@ -1766,7 +1766,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           id: 'sources',
           items: [
-            'Schulhoff, L., et al. (2024). Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
+            'DAIR.AI. Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
             'Brown, T. B., et al. (2020). "Language Models are Few-Shot Learners." OpenAI. arXiv:2005.14165',
             'OpenAI. (2026). Prompt Engineering Best Practices. [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)',
             'Anthropic. (2026). Prompt Engineering — Claude API Documentation. [https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering)',
@@ -1782,7 +1782,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       publishDate: '2026-03-24',
       readTime: '6 min de leitura',
       seoTitle: 'Framework RTF: Estrutura de Prompt Papel, Tarefa, Formato',
-      metaDescription: 'RTF = Papel + Tarefa + Formato. A estrutura de prompt de 3 campos que supera abordagens verbosas em tarefas rotineiras. Templates, exemplos e guia de migração.',
+      metaDescription: 'RTF = Papel + Tarefa + Formato. Uma estrutura de prompt de 3 campos para tarefas rotineiras. Templates, exemplos e guia de migração.',
       ogDescription: 'RTF: framework de prompt de 3 componentes. Papel, Tarefa, Formato. Aprenda por quê.',
       twitterDescription: 'RTF = Papel + Tarefa + Formato. Estrutura de prompt mais simples para tarefas rotineiras. Por que equipes escolhem isso em vez de frameworks complexos.',
       leadAnswerBlock: '**RTF = Papel, Tarefa, Formato. Três componentes, zero sobrecarga. Defina quem é o modelo, o que deve fazer e como a resposta deve parecer. Use-o como padrão para tarefas rotineiras — resumos, revisões de código, e-mails, notas de reunião. Mude para CO-STAR quando tom/audiência importam, SPECS quando schema importa, TRACE quando raciocínio importa. RTF é o framework mais leve que ainda impõe estrutura.**',
@@ -1873,7 +1873,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'RTF = Papel (quem é o modelo), Tarefa (o que fazer), Formato (como produzir a saída). Três componentes simples.',
             'Use RTF como padrão para tarefas rotineiras: resumos, revisões de código, e-mails, relatórios, notas de reunião.',
             'O campo Formato é onde RTF agrega mais valor — estrutura explícita produz saída dramaticamente mais consistente.',
-            'RTF lida com 80% das tarefas LLM cotidianas. Migre para CO-STAR (tom/audiência), SPECS (restrições) ou TRACE (raciocínio) somente quando RTF atingir um limite.',
+            'RTF lida com a maioria das tarefas LLM cotidianas. Migre para CO-STAR (tom/audiência), SPECS (restrições) ou TRACE (raciocínio) somente quando RTF atingir um limite.',
             'Prompts RTF bem escritos são templates reutilizáveis. Salve-os e reutilize 52 vezes por ano em vez de reescrever toda semana.',
             'Funciona com GPT-5.6, Claude Opus 5, Gemini 3.1 Pro e modelos locais (Ollama, LM Studio).',
             'Use o PromptQuorum para testar o mesmo prompt RTF em vários modelos lado a lado.',
@@ -1884,7 +1884,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'O que é o Framework RTF?',
           snippets: [
             { type: 'in-one-sentence', text: 'RTF é um esqueleto de prompt de três partes — Papel, Tarefa, Formato — que dá ao modelo estrutura suficiente para tarefas rotineiras sem a sobrecarga de frameworks maiores.' },
-            { type: 'in-plain-terms', text: 'Diga à IA quem ser (Papel), o que fazer (Tarefa) e como formatar a resposta (Formato). É isso. Três coisas. Funciona para 80% das tarefas cotidianas. Quando não for mais suficiente, você migra para CO-STAR ou SPECS.' },
+            { type: 'in-plain-terms', text: 'Diga à IA quem ser (Papel), o que fazer (Tarefa) e como formatar a resposta (Formato). É isso. Três coisas. Funciona para a maioria das tarefas cotidianas. Quando não for mais suficiente, você migra para CO-STAR ou SPECS.' },
           ],
           content: [
             '**O Framework RTF é um padrão de prompt de três partes que diz ao modelo quem ele é, o que fazer e exatamente como a resposta deve parecer.** Em vez de enviar uma pergunta solta, você especifica Papel, Tarefa e Formato explicitamente. Isso funciona com GPT-5.6, Claude Opus 5, Gemini 3.1 Pro e modelos locais que você executa via Ollama ou LM Studio.',
@@ -2174,7 +2174,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           id: 'sources',
           items: [
-            'Schulhoff, L., et al. (2024). Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
+            'DAIR.AI. Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
             'Brown, T. B., et al. (2020). "Language Models are Few-Shot Learners." OpenAI. arXiv:2005.14165',
             'OpenAI. (2026). Prompt Engineering Best Practices. [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)',
             'Anthropic. (2026). Prompt Engineering — Claude API Documentation. [https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering)',
@@ -2357,7 +2357,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'RTF peut-il imposer des contraintes strictes comme la sortie JSON ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Partiellement. RTF peut demander « format JSON » dans le champ Format, et les modèles modernes (GPT-5.6, Claude) s\'y conforment généralement. Pour 100% d\'imposition stricte de schéma, utilisez SPECS ou les APIs de sortie structurée.',
+              'text': 'Partiellement. RTF peut demander « format JSON » dans le champ Format, et les modèles modernes (GPT-5.6, Claude) s\'y conforment généralement. SPECS formule les contraintes plus explicitement, mais seules les APIs de sortie structurée peuvent imposer un schéma.',
             },
           },
           {
@@ -2379,7 +2379,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'RTF = Role (qui est le modèle), Task (quoi faire), Format (comment formater). Trois composants simples.',
             'Utilisez RTF comme défaut pour les tâches courantes : résumés, revues de code, e-mails, rapports, notes de réunion.',
             'Le champ Format est la force de RTF — une structure explicite produit une sortie dramatiquement plus cohérente.',
-            'RTF gère 80% des tâches LLM quotidiennes. Passez à CO-STAR (ton/audience), SPECS (contraintes) ou TRACE (raisonnement) seulement si RTF atteint ses limites.',
+            'RTF gère la plupart des tâches LLM quotidiennes. Passez à CO-STAR (ton/audience), SPECS (contraintes) ou TRACE (raisonnement) seulement si RTF atteint ses limites.',
             'Les bons prompts RTF sont des modèles réutilisables. Enregistrez-les et réutilisez 52 fois par an au lieu de les réécrire chaque semaine.',
             'Fonctionne sur GPT-5.6, Claude Opus 5, Gemini 3.1 Pro et les modèles locaux (Ollama, LM Studio).',
             'Utilisez PromptQuorum pour tester le même prompt RTF sur plusieurs modèles côte à côte.',
@@ -2390,7 +2390,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'Qu\'est-ce que le Framework RTF ?',
           snippets: [
             { type: 'in-one-sentence', text: 'RTF est un squelette de prompt à trois parties — Role, Task, Format — qui donne au modèle juste assez de structure pour les tâches courantes sans surcharge des frameworks plus larges.' },
-            { type: 'in-plain-terms', text: 'Dites à l\'IA qui être (Role), quoi faire (Task) et comment formater la réponse (Format). C\'est tout. Trois choses. Fonctionne pour 80% des tâches quotidiennes. Quand ce n\'est plus suffisant, passez à CO-STAR ou SPECS.' },
+            { type: 'in-plain-terms', text: 'Dites à l\'IA qui être (Role), quoi faire (Task) et comment formater la réponse (Format). C\'est tout. Trois choses. Fonctionne pour la plupart des tâches quotidiennes. Quand ce n\'est plus suffisant, passez à CO-STAR ou SPECS.' },
           ],
           content: [
             '**Le Framework RTF est un modèle de prompt à trois parties qui dit au modèle qui il est, quoi faire et exactement comment la réponse doit ressembler.** Au lieu d\'envoyer une question vague, vous spécifiez explicitement Role, Task et Format. Cela fonctionne sur GPT-5.6, Claude Opus 5, Gemini 3.1 Pro et les modèles locaux que vous exécutez via Ollama ou LM Studio.',
@@ -2587,7 +2587,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               mistake: 'Complètement omettre le Format',
-              problem: 'Sans champ Format explicite, le modèle défaut aux paragraphes prose — ce que vous pourriez ne pas vouloir. C\'est la #1 cause de « l\'IA m\'a donné un mur de texte. »',
+              problem: 'Sans champ Format explicite, le modèle défaut aux paragraphes prose — ce que vous pourriez ne pas vouloir. C\'est une cause fréquente de « l\'IA m\'a donné un mur de texte. »',
               fix: 'Spécifiez toujours Format. Même « Format : 3 points clés » est mieux que rien.',
             },
             {
@@ -2635,7 +2635,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'Puis-je utiliser RTF avec des modèles locaux comme Ollama ?', a: 'Oui. RTF fonctionne avec n\'importe quel LLM, y compris les modèles locaux exécutés via Ollama ou LM Studio. Les modèles plus simples peuvent être moins cohérents avec des champs Format complexes, mais RTF améliore toujours la qualité de sortie.' },
             { q: 'Quelle est l\'erreur RTF la plus courante ?', a: 'Laisser le Format implicite ou vague. Sans champ Format explicite (par exemple « 3 points à retenir, max 50 mots chacun »), les modèles par défaut produisent des paragraphes en prose. Spécifiez toujours le Format.' },
             { q: 'Dois-je enregistrer les prompts RTF ?', a: 'Oui. Un bon prompt RTF pour une tâche récurrente (résumé hebdomadaire, revue de code, brouillon d\'e-mail) doit être enregistré comme modèle et réutilisé. C\'est l\'avantage majeur de RTF par rapport à écrire des prompts à partir de zéro.' },
-            { q: 'RTF peut-il imposer des contraintes strictes comme la sortie JSON ?', a: 'Partiellement. RTF peut demander « format JSON » dans le champ Format, et les modèles modernes (GPT-5.6, Claude) s\'y conforment généralement. Pour 100% d\'imposition stricte de schéma, utilisez SPECS ou les APIs de sortie structurée.' },
+            { q: 'RTF peut-il imposer des contraintes strictes comme la sortie JSON ?', a: 'Partiellement. RTF peut demander « format JSON » dans le champ Format, et les modèles modernes (GPT-5.6, Claude) s\'y conforment généralement. SPECS formule les contraintes plus explicitement, mais seules les APIs de sortie structurée peuvent imposer un schéma.' },
             { q: 'Comment PromptQuorum utilise RTF ?', a: 'PromptQuorum inclut RTF comme modèle de framework intégré. Les utilisateurs remplissent les champs Role, Task et Format, et PromptQuorum distribue le même prompt sur 25+ modèles pour comparaison et tests A/B.' },
           ],
         },
@@ -2651,7 +2651,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         sources: {
           items: [
-            'Schulhoff, L., et al. (2024). Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
+            'DAIR.AI. Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
             'Brown, T. B., et al. (2020). « Language Models are Few-Shot Learners. » OpenAI. arXiv:2005.14165',
             'OpenAI. (2026). Prompt Engineering Best Practices. [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)',
             'Anthropic. (2026). Prompt Engineering — Claude API Documentation. [https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering)',
@@ -2842,7 +2842,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'RTFはJSON出力のような厳密なConstraintを強制できますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'ある程度。Format フィールドで「JSONフォーマット」をリクエストでき、最新モデル（GPT-5.6、Claude）は通常対応します。100%の厳密スキーマ強制にはSPECSまたは構造化出力APIを使用してください。',
+              'text': 'ある程度。Format フィールドで「JSONフォーマット」をリクエストでき、最新モデル（GPT-5.6、Claude）は通常対応します。SPECSは制約をより明示的に記述できますが、スキーマを強制できるのは構造化出力APIだけです。',
             },
           },
           {
@@ -2864,7 +2864,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'RTF = Role（モデルの役割）、Task（何をするか）、Format（どう出力するか）。3つのシンプル要素。',
             'ルーティンタスク（要約、コードレビュー、メール、レポート、会議メモ）に標準として使用します。',
             'Format フィールドはRTFの力。明示的な構造は劇的に一貫性の高い出力を生成します。',
-            'RTFは日常的なLLMタスク80%に対応。CO-STAR（トーン/オーディエンス）、SPECS（constraints）、TRACE（推論）へはRTFが限界に達した場合のみ。',
+            'RTFは日常的なLLMタスクの多くに対応。CO-STAR（トーン/オーディエンス）、SPECS（constraints）、TRACE（推論）へはRTFが限界に達した場合のみ。',
             '良いRTFプロンプトは再利用可能なテンプレート。毎週ゼロから書き直す代わりに、年間52回再利用します。',
             'GPT-5.6、Claude Opus 5、Gemini 3.1 Pro、ローカルモデル（Ollama、LM Studio）で動作。',
             'PromptQuorumで複数モデルを並べてRTFプロンプトをテストします。',
@@ -2875,7 +2875,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'RTFフレームワークとは',
           snippets: [
             { type: 'in-one-sentence', text: 'RTFは3つの部分のプロンプトスケルトン（Role、Task、Format）で、より大きなフレームワークのオーバーヘッドなしにルーティンタスクに適度な構造を提供します。' },
-            { type: 'in-plain-terms', text: 'AIに誰になるか（Role）、何をするか（Task）、答えをどう形式化するか（Format）を伝える。それだけ。3つのこと。日常タスク80%で機能。それ以上が必要になったらCO-STARやSPECSに移行します。' },
+            { type: 'in-plain-terms', text: 'AIに誰になるか（Role）、何をするか（Task）、答えをどう形式化するか（Format）を伝える。それだけ。3つのこと。日常タスクの多くで機能。それ以上が必要になったらCO-STARやSPECSに移行します。' },
           ],
           content: [
             '**RTFフレームワークは3つの部分のプロンプトパターンで、モデルに誰なのか、何をするのか、答えがどう見えるべきかを正確に伝えます。** ぼんやりした質問を送る代わりに、Role、Task、Formatを明示的に指定します。これはGPT-5.6、Claude Opus 5、Gemini 3.1 Pro、OllamaやLM Studioで実行するローカルモデルで動作します。',
@@ -3071,7 +3071,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               mistake: 'Format完全に省略',
-              problem: '明示的なFormat指定なし＝モデルは散文段落がデフォルト。必ずしも何を必要としているか。「AIが壁のようなテキストをくれた」の#1原因。',
+              problem: '明示的なFormat指定なし＝モデルは散文段落がデフォルト。必ずしも何を必要としているか。「AIが壁のようなテキストをくれた」のよくある原因。',
               fix: 'Format指定は常に。「3ポイント」さえ、何もないより良い。',
             },
             {
@@ -3120,7 +3120,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'RTFの最も一般的なミスは何ですか？', a: 'Formatを曖昧または暗黙的にすること。明示的なFormat指定（例：「各3ポイント、最大50語」）がないと、モデルはデフォルトで散文段落を出力します。常にFormatを指定してください。' },
             { q: 'RTFはどう一貫性を高めますか？', a: 'Role、Task、Formatを明示的に指定することで、モデルの曖昧性が減ります。結果として、複数モデル、複数実行、チームメンバー再利用での出力の一貫性が向上します。' },
             { q: 'RTFプロンプトを保存すべきですか？', a: 'はい。定期的なタスク（週次サマリー、コードレビュー、メール下書き）のRTFプロンプトはテンプレートとして保存・再利用すべきです。毎回ゼロから書くより大きな利点です。' },
-            { q: 'RTFはJSON出力のような厳密なConstraintを強制できますか？', a: 'ある程度。Format フィールドで「JSONフォーマット」をリクエストでき、最新モデル（GPT-5.6、Claude）は通常対応します。100%の厳密スキーマ強制にはSPECSまたは構造化出力APIを使用してください。' },
+            { q: 'RTFはJSON出力のような厳密なConstraintを強制できますか？', a: 'ある程度。Format フィールドで「JSONフォーマット」をリクエストでき、最新モデル（GPT-5.6、Claude）は通常対応します。SPECSは制約をより明示的に記述できますが、スキーマを強制できるのは構造化出力APIだけです。' },
             { q: 'PromptQuorumはRTFをどう使用していますか？', a: 'PromptQuorumはRTFを組み込みフレームワークテンプレートとして含みます。ユーザーはRole、Task、Formatフィールドを入力し、PromptQuorumは同じプロンプトを25+のモデルにディスパッチして比較・A/Bテストします。' },
           ],
         },
@@ -3136,7 +3136,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         },
         sources: {
           items: [
-            'Schulhoff, L., et al. (2024). Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
+            'DAIR.AI. Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
             'Brown, T. B., et al. (2020). 「Language Models are Few-Shot Learners.」OpenAI. arXiv:2005.14165',
             'OpenAI. (2026). Prompt Engineering Best Practices. [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)',
             'Anthropic. (2026). Prompt Engineering — Claude API Documentation. [https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering)',
@@ -3354,7 +3354,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'RTF能否强制执行严格的约束，如JSON输出？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '部分可以。RTF可以在Format字段中请求"JSON格式"，现代模型（GPT-5.6、Claude）通常会遵守。为了100%严格的模式强制执行，使用SPECS（包含显式约束）或结构化输出API。',
+              'text': '部分可以。RTF可以在Format字段中请求"JSON格式"，现代模型（GPT-5.6、Claude）通常会遵守。SPECS能更明确地写出约束，但只有结构化输出API才能强制执行模式。',
             },
           },
           {
@@ -3370,15 +3370,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': '使用RTF和本地模型部署需要遵守数据安全法吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '是的。中国2021年数据安全法要求企业在处理敏感数据时采取保护措施。本地推理（通过Ollama、LM Studio等本地运行模型）满足数据安全法的关键合规要求，因为数据在组织内部处理，不会跨境传输。使用RTF框架定义清晰的数据处理角色和格式有助于确保符合合规要求。',
+              'text': '是的，处理相关数据时仍需遵守《数据安全法》等规定。通过Ollama、LM Studio等本地运行模型，可以让提示数据留在组织内部，但这本身并不代表合规。RTF框架可以帮助写清数据处理要求，但不能确保合规。以上不构成法律建议。',
             },
           },
           {
             '@type': 'Question',
-            'name': '本地RTF提示词如何满足企业合规要求？',
+            'name': '本地RTF提示词对企业合规有何帮助？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '金融、医疗、法律等行业的企业需要处理受监管的数据。RTF框架通过明确定义数据处理的角色（谁在处理）、任务（处理什么）和格式（输出如何管理）来支持合规。本地推理确保数据不离开企业网络，结合明确的RTF提示词结构，企业可以满足中国CAC（网络安全审查）、网络安全法和行业特定合规要求。',
+              'text': '金融、医疗、法律等行业的企业需要处理受监管的数据。RTF提示词可以写明角色、任务和输出格式，本地推理可以让数据留在企业网络内。但提示词结构和部署方式本身并不能满足《网络安全法》或行业监管要求，需要访问控制、审计等措施，并咨询法律专业人士。以上不构成法律建议。',
             },
           },
         ],
@@ -3392,7 +3392,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'RTF = Role（模型是谁）、Task（要做什么）、Format（如何输出）。三个简单的组件。',
             '将RTF用作日常任务的默认框架：摘要、代码审查、电子邮件、报告、会议记录。',
             'Format字段是RTF增加最大价值的地方 — 显式结构产生更加一致的输出。',
-            'RTF处理80%的日常LLM任务。仅当RTF达到限制时才升级到CO-STAR（语气/受众）、SPECS（约束）或TRACE（推理）。',
+            'RTF可处理大多数日常LLM任务。仅当RTF达到限制时才升级到CO-STAR（语气/受众）、SPECS（约束）或TRACE（推理）。',
             '编写良好的RTF提示词是可重复使用的模板。保存它们，一年重复使用52次，而不是每周重写一次。',
             '适用于GPT-5.6、Claude Opus 5、Gemini 3.1 Pro和本地模型（Ollama、LM Studio）。',
             '使用PromptQuorum在多个模型之间并排测试相同的RTF提示词。',
@@ -3403,7 +3403,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'RTF框架是什么',
           snippets: [
             { type: 'in-one-sentence', text: 'RTF是一个三部分提示词骨架 — Role、Task、Format — 为日常任务提供刚好足够的结构，而没有更大框架的开销。' },
-            { type: 'in-plain-terms', text: '告诉AI它是谁（Role）、要做什么（Task）以及如何格式化答案（Format）。就这样。三件事。适用于80%的日常任务。当不再足够时，您就升级到CO-STAR或SPECS。' },
+            { type: 'in-plain-terms', text: '告诉AI它是谁（Role）、要做什么（Task）以及如何格式化答案（Format）。就这样。三件事。适用于大多数日常任务。当不再足够时，您就升级到CO-STAR或SPECS。' },
           ],
           content: [
             '**RTF框架是一个三部分提示词模式，告诉模型它是谁、要做什么，以及答案应该如何显示。** 与其发送一个松散的问题，您可以显式指定Role、Task和Format。这适用于GPT-5.6、Claude Opus 5、Gemini 3.1 Pro和您通过Ollama或LM Studio运行的本地模型。',
@@ -3599,7 +3599,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               mistake: '完全缺少Format',
-              problem: '没有显式的Format，模型默认为散文段落 — 这可能不是您需要的。这是"AI给我一堵文字"的#1原因。',
+              problem: '没有显式的Format，模型默认为散文段落 — 这可能不是您需要的。这是"AI给我一堵文字"的常见原因。',
               fix: '始终指定Format。即使"Format：3个要点"也比什么都没有好。',
             },
             {
@@ -3632,19 +3632,19 @@ export const article: Partial<Record<Language, PEArticle>> = {
           id: 'regional-context',
           title: '中国企业应用方案',
           content: [
-            '**在中国，遵守数据安全法、网络安全法和行业特定合规要求对于处理敏感信息的企业至关重要。** RTF框架与本地推理（通过Ollama、LM Studio等本地模型）结合，为企业提供了一种结构化、合规的方式来部署AI能力。',
+            '**在中国，遵守数据安全法、网络安全法和行业特定合规要求对于处理敏感信息的企业至关重要。** RTF框架与本地推理（通过Ollama、LM Studio等本地模型）结合，为企业提供了一种结构化的方式来部署AI能力；是否合规取决于具体数据和流程，以上不构成法律建议。',
           ],
         },
         dataSecurity: {
           title: '数据安全法与RTF',
           content: [
-            '中国2021年数据安全法要求企业对数据处理采取安全措施。本地推理确保企业数据不通过公共API传输，符合数据本地存储和处理的核心要求。',
-            '通过使用RTF框架定义清晰的Role（谁处理数据）、Task（处理什么）和Format（如何输出），企业可以建立可审计的数据处理流程，满足监管检查和内部治理要求。',
+            '中国2021年数据安全法要求企业对数据处理采取安全措施。纯本地推理可以避免通过公共API传输企业数据，但这本身并不代表合规。',
+            '通过使用RTF框架定义清晰的Role（谁处理数据）、Task（处理什么）和Format（如何输出），企业可以让数据处理流程更清晰，便于内部治理和审计。',
           ],
           items: [
             '**本地推理**：数据保留在企业网络内，不跨境传输',
             '**清晰的角色定义**：RTF的Role字段定义谁有权访问和处理敏感数据',
-            '**输出格式控制**：Format字段确保敏感信息按照合规要求输出（例如，日志记录、审计跟踪）',
+            '**输出格式控制**：Format字段可以说明敏感信息应如何输出（例如，日志记录、审计跟踪）',
             '**任务边界**：Task字段明确定义允许的操作范围',
           ],
         },
@@ -3652,7 +3652,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: '亚太地区跨境数据框架',
           content: [
             '如果企业在中国、东南亚或亚太地区多地运营，理解跨境数据流框架很重要。RTF框架帮助企业在不同地区明确定义数据处理政策。',
-            '中国CAC（网络安全审查）框架、泰国PDPA（个人数据保护法）和其他地区法规都要求企业对数据处理有明确的治理。RTF提示词通过显式定义数据处理逻辑来支持这些要求。',
+            '中国CAC（网络安全审查）框架、泰国PDPA（个人数据保护法）和其他地区法规都要求企业对数据处理有明确的治理。RTF提示词可以写明数据处理逻辑，但不能代替治理措施。',
           ],
         },
         enterpriseDeployment: {
@@ -3661,10 +3661,9 @@ export const article: Partial<Record<Language, PEArticle>> = {
             '金融机构、医疗保健提供商和律师事务所处理高度受管制的数据（PCI-DSS、HIPAA等价物、行业保密标准）。RTF框架与本地模型部署相结合，为这些行业提供了可审计、可控的AI能力。',
           ],
           items: [
-            '**金融服务**：使用RTF定义交易分析、风险评估、法规报告的提示词，确保输出符合金融监管要求',
-            '**医疗保健**：RTF的Format字段确保患者信息按照行业标准（如医疗记录保密性）输出',
-            '**法律服务**：定义清晰的Role和Task确保法律咨询、合同审查提示词遵循专业道德和客户保密要求',
-            '**常见做法**：大型企业（如阿里巴巴、腾讯、华为、百度）使用类似的结构化提示词框架来管理内部AI部署，确保合规性和可追溯性',
+            '**金融服务**：使用RTF定义交易分析、风险评估、法规报告的提示词，并由人工核对输出是否符合金融监管要求',
+            '**医疗保健**：RTF的Format字段可以说明患者信息的输出要求（如医疗记录保密性）',
+            '**法律服务**：定义清晰的Role和Task有助于在法律咨询、合同审查提示词中写明专业道德和客户保密要求',
           ],
         },
         faqSection: {
@@ -3687,10 +3686,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: '最常见的RTF错误是什么？', a: '让Format含糊不清或隐含。没有显式的Format字段（例如"3个要点，每个最多50个词"），模型默认为散文段落。始终指定Format。' },
             { q: 'RTF如何帮助提高一致性？', a: '通过显式指定Role、Task和Format，您减少了模型对您想要什么的歧义。这使输出跨模型、运行和重复使用提示词的团队成员更加一致。' },
             { q: '我应该保存RTF提示词吗？', a: '应该。编写好的RTF提示词来处理定期任务（每周摘要、代码审查、电子邮件草稿）应该保存为模板并重复使用。这是RTF相对于每次从头写提示词的最大优势。' },
-            { q: 'RTF能否强制执行严格的约束，如JSON输出？', a: '部分可以。RTF可以在Format字段中请求"JSON格式"，现代模型（GPT-5.6、Claude）通常会遵守。为了100%严格的模式强制执行，使用SPECS（包含显式约束）或结构化输出API。' },
+            { q: 'RTF能否强制执行严格的约束，如JSON输出？', a: '部分可以。RTF可以在Format字段中请求"JSON格式"，现代模型（GPT-5.6、Claude）通常会遵守。SPECS能更明确地写出约束，但只有结构化输出API才能强制执行模式。' },
             { q: 'PromptQuorum如何使用RTF？', a: 'PromptQuorum将RTF作为内置框架模板包含在内。用户填入Role、Task和Format字段，PromptQuorum将相同的提示词分发到25个以上的模型（GPT-5.6、Claude、Gemini、本地模型），用于比较和A/B测试。' },
-            { q: '使用RTF和本地模型部署需要遵守数据安全法吗？', a: '是的。中国2021年数据安全法要求企业在处理敏感数据时采取保护措施。本地推理（通过Ollama、LM Studio等本地运行模型）满足数据安全法的关键合规要求，因为数据在组织内部处理，不会跨境传输。使用RTF框架定义清晰的数据处理角色和格式有助于确保符合合规要求。' },
-            { q: '本地RTF提示词如何满足企业合规要求？', a: '金融、医疗、法律等行业的企业需要处理受监管的数据。RTF框架通过明确定义数据处理的角色（谁在处理）、任务（处理什么）和格式（输出如何管理）来支持合规。本地推理确保数据不离开企业网络，结合明确的RTF提示词结构，企业可以满足中国CAC（网络安全审查）、网络安全法和行业特定合规要求。' },
+            { q: '使用RTF和本地模型部署需要遵守数据安全法吗？', a: '是的，处理相关数据时仍需遵守《数据安全法》等规定。通过Ollama、LM Studio等本地运行模型，可以让提示数据留在组织内部，但这本身并不代表合规。RTF框架可以帮助写清数据处理要求，但不能确保合规。以上不构成法律建议。' },
+            { q: '本地RTF提示词对企业合规有何帮助？', a: '金融、医疗、法律等行业的企业需要处理受监管的数据。RTF提示词可以写明角色、任务和输出格式，本地推理可以让数据留在企业网络内。但提示词结构和部署方式本身并不能满足《网络安全法》或行业监管要求，需要访问控制、审计等措施，并咨询法律专业人士。以上不构成法律建议。' },
           ],
         },
         relatedReading: {
@@ -3706,7 +3705,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           id: 'sources',
           items: [
-            'Schulhoff, L., et al. (2024). Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
+            'DAIR.AI. Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
             'Brown, T. B., et al. (2020). "Language Models are Few-Shot Learners." OpenAI. arXiv:2005.14165',
             'OpenAI. (2026). Prompt Engineering Best Practices. [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)',
             'Anthropic. (2026). Prompt Engineering — Claude API Documentation. [https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering)',
@@ -3724,7 +3723,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       dateModified: '2026-12-13',
       readTime: '6분 읽기',
       seoTitle: 'RTF 프레임워크: Role, Task, Format 프롬프트 구조',
-      metaDescription: 'RTF = Role + Task + Format. 일상적인 작업에서 장황한 접근법을 능가하는 3개 필드 프롬프트 구조. 템플릿, 예시, 업그레이드 가이드.',
+      metaDescription: 'RTF = Role + Task + Format. 일상적인 작업을 위한 3개 필드 프롬프트 구조. 템플릿, 예시, 업그레이드 가이드.',
       ogDescription: 'RTF: 3가지 구성 요소의 프롬프트 프레임워크. Role, Task, Format. 그 이유를 알아보십시오.',
       twitterDescription: 'RTF = Role + Task + Format. 일상 작업을 위한 가장 간단한 프롬프트 구조. 팀이 복잡한 프레임워크 대신 이것을 선택하는 이유.',
       leadAnswerBlock: '**RTF = Role, Task, Format. 세 가지 구성 요소, 오버헤드 없음. 모델의 역할, 수행할 작업, 답변의 형식을 정의하십시오. 요약, 코드 리뷰, 이메일, 회의록 등 일상적인 작업의 기본값으로 사용하십시오. 어조/대상이 중요할 때는 CO-STAR로, 스키마가 중요할 때는 SPECS로, 추론이 중요할 때는 TRACE로 전환하십시오. RTF는 구조를 강제하면서도 가장 가벼운 프레임워크입니다.**',
@@ -3925,7 +3924,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'RTF는 JSON 출력과 같은 엄격한 제약을 적용할 수 있습니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '부분적으로 가능합니다. RTF는 Format 필드에서 "JSON 형식"을 요청할 수 있으며, 최신 모델(GPT-5.6, Claude)은 일반적으로 이에 따릅니다. 100% 엄격한 스키마 적용을 위해서는 SPECS(명시적 제약 필드 포함) 또는 구조화된 출력 API를 사용하십시오.',
+              'text': '부분적으로 가능합니다. RTF는 Format 필드에서 "JSON 형식"을 요청할 수 있으며, 최신 모델(GPT-5.6, Claude)은 일반적으로 이에 따릅니다. SPECS는 제약을 더 명시적으로 기술하지만, 스키마를 강제할 수 있는 것은 구조화된 출력 API뿐입니다.',
             },
           },
           {
@@ -3971,7 +3970,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'RTF = Role(모델의 역할), Task(수행할 작업), Format(출력 방식). 세 가지 간단한 구성 요소.',
             '일상 작업의 기본값으로 RTF를 사용하십시오: 요약, 코드 리뷰, 이메일, 보고서, 회의록.',
             'Format 필드는 RTF가 가장 많은 가치를 더하는 곳으로, 명시적인 구조는 훨씬 더 일관된 출력을 만들어 냅니다.',
-            'RTF는 일상적인 LLM 작업의 80%를 처리합니다. RTF의 한계에 부딪혔을 때만 CO-STAR(어조/대상), SPECS(제약), TRACE(추론)로 업그레이드하십시오.',
+            'RTF는 일상적인 LLM 작업 대부분을 처리합니다. RTF의 한계에 부딪혔을 때만 CO-STAR(어조/대상), SPECS(제약), TRACE(추론)로 업그레이드하십시오.',
             '잘 작성된 RTF 프롬프트는 재사용 가능한 템플릿입니다. 저장해 두고 매주 다시 작성하는 대신 연간 52번 재사용하십시오.',
             'GPT-5.6, Claude Opus 5, Gemini 3.1 Pro 및 로컬 모델(Ollama, LM Studio) 전반에서 작동합니다.',
             'PromptQuorum을 사용하여 동일한 RTF 프롬프트를 여러 모델에서 나란히 테스트하십시오.',
@@ -3982,7 +3981,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           title: 'RTF 프레임워크란 무엇인가?',
           snippets: [
             { type: 'in-one-sentence', text: 'RTF는 Role, Task, Format이라는 세 부분으로 구성된 프롬프트 기본 구조로, 더 큰 프레임워크의 오버헤드 없이 일상 작업에 필요한 최소한의 구조를 모델에 제공합니다.' },
-            { type: 'in-plain-terms', text: 'AI에게 누구여야 하는지(Role), 무엇을 해야 하는지(Task), 그리고 답변을 어떻게 형식화해야 하는지(Format)를 알려 주십시오. 그것이 전부입니다. 세 가지. 일상 작업의 80%에 효과적입니다. 충분하지 않을 때는 CO-STAR나 SPECS로 넘어가십시오.' },
+            { type: 'in-plain-terms', text: 'AI에게 누구여야 하는지(Role), 무엇을 해야 하는지(Task), 그리고 답변을 어떻게 형식화해야 하는지(Format)를 알려 주십시오. 그것이 전부입니다. 세 가지. 대부분의 일상 작업에 효과적입니다. 충분하지 않을 때는 CO-STAR나 SPECS로 넘어가십시오.' },
           ],
           content: [
             '**RTF 프레임워크는 모델에게 자신이 누구인지, 무엇을 해야 하는지, 그리고 답변이 어떻게 보여야 하는지를 알려 주는 세 부분으로 구성된 프롬프트 패턴입니다.** 느슨한 질문을 보내는 대신 Role, Task, Format을 명시적으로 지정합니다. 이는 GPT-5.6, Claude Opus 5, Gemini 3.1 Pro 및 Ollama나 LM Studio를 통해 실행하는 로컬 모델 전반에서 작동합니다.',
@@ -4179,7 +4178,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               mistake: 'Format이 완전히 누락됨',
-              problem: '명시적인 Format 없이는 모델이 기본적으로 산문 단락을 사용합니다. 이것이 "AI가 텍스트 덩어리를 줬다"는 #1 원인입니다.',
+              problem: '명시적인 Format 없이는 모델이 기본적으로 산문 단락을 사용합니다. 이것이 "AI가 텍스트 덩어리를 줬다"는 흔한 원인입니다.',
               fix: '항상 Format을 지정하십시오. "Format: 3개의 글머리표"라도 없는 것보다 낫습니다.',
             },
             {
@@ -4228,7 +4227,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'RTF에서 가장 흔한 실수는 무엇입니까?', a: 'Format을 암묵적으로 두거나 모호하게 남겨 두는 것입니다. 명시적인 Format 필드(예: "최대 50단어씩 3개의 글머리표")가 없으면 모델은 산문 단락을 기본값으로 사용합니다. 항상 Format을 지정하십시오.' },
             { q: 'RTF는 일관성에 어떻게 도움이 됩니까?', a: 'Role, Task, Format을 명시적으로 지정함으로써 모델이 원하는 것에 대한 모호함을 줄입니다. 이를 통해 모델, 실행, 그리고 프롬프트를 재사용하는 팀원 전반에 걸쳐 출력이 더 일관성 있게 됩니다.' },
             { q: 'RTF 프롬프트를 저장해야 합니까?', a: '예. 반복 작업(주간 요약, 코드 리뷰, 이메일 초안)을 위해 잘 작성된 RTF 프롬프트는 템플릿으로 저장하여 재사용해야 합니다. 이것이 매번 프롬프트를 처음부터 작성하는 것에 비해 RTF의 가장 큰 장점입니다.' },
-            { q: 'RTF는 JSON 출력과 같은 엄격한 제약을 적용할 수 있습니까?', a: '부분적으로 가능합니다. RTF는 Format 필드에서 "JSON 형식"을 요청할 수 있으며, 최신 모델(GPT-5.6, Claude)은 일반적으로 이에 따릅니다. 100% 엄격한 스키마 적용을 위해서는 SPECS(명시적 제약 필드 포함) 또는 구조화된 출력 API를 사용하십시오.' },
+            { q: 'RTF는 JSON 출력과 같은 엄격한 제약을 적용할 수 있습니까?', a: '부분적으로 가능합니다. RTF는 Format 필드에서 "JSON 형식"을 요청할 수 있으며, 최신 모델(GPT-5.6, Claude)은 일반적으로 이에 따릅니다. SPECS는 제약을 더 명시적으로 기술하지만, 스키마를 강제할 수 있는 것은 구조화된 출력 API뿐입니다.' },
             { q: 'PromptQuorum은 RTF를 어떻게 사용합니까?', a: 'PromptQuorum은 RTF를 내장 프레임워크 템플릿으로 포함합니다. 사용자는 Role, Task, Format 필드를 작성하고, PromptQuorum은 비교 및 A/B 테스트를 위해 동일한 프롬프트를 25개 이상의 모델(GPT-5.6, Claude, Gemini, 로컬 모델)에 디스패치합니다.' },
             { q: 'RTF 프레임워크는 AI 프롬프팅 시 무엇을 도와줍니까?', a: 'RTF는 세 가지 필드로 관심사를 분리하여 프롬프트를 일관성 있게 구조화하도록 도와줍니다. 모델의 역할(Role), 해결할 작업(Task), 그리고 출력의 형식화 방식(Format)입니다. 이를 통해 모호함이 제거되고 프롬프트가 재사용 가능한 템플릿이 됩니다.' },
             { q: '프롬프트 엔지니어링에서 RTF는 무엇을 의미합니까?', a: 'RTF는 Role, Task, Format을 의미합니다. 경량 프롬프트 구조의 세 가지 필수 구성 요소입니다. Role은 모델의 페르소나를 정의하고, Task는 행동을 정의하며, Format은 출력 구조를 정의합니다. 함께 일관된 결과를 위해 필요한 최소한의 프레임워크를 만들어 냅니다.' },
@@ -4248,7 +4247,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         sources: {
           id: 'sources',
           items: [
-            'Schulhoff, L., et al. (2024). Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
+            'DAIR.AI. Prompt Engineering Guide. [https://www.promptingguide.ai](https://www.promptingguide.ai)',
             'Brown, T. B., et al. (2020). "Language Models are Few-Shot Learners." OpenAI. arXiv:2005.14165',
             'OpenAI. (2026). Prompt Engineering Best Practices. [https://platform.openai.com/docs/guides/prompt-engineering](https://platform.openai.com/docs/guides/prompt-engineering)',
             'Anthropic. (2026). Prompt Engineering — Claude API Documentation. [https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering](https://docs.anthropic.com/en/docs/build-with-claude/prompt-engineering)',

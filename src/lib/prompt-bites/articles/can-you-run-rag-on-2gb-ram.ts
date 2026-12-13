@@ -92,7 +92,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'What Breaks at 2 GB',
         content: [
           '<strong>The most common failure is the LLM exceeding available RAM during context window expansion.</strong> At 2 GB, cap the context at 2k–4k tokens (llama.cpp: -c 2048): the Llama 3.2 1B KV cache costs roughly 32 KB per token at fp16 (about 128 MB at 4k), and anything beyond free RAM makes the OS swap. Loading a 7B or larger model fails immediately — Llama 3 8B Q4_K_M requires ~5 GB alone.',
-          'The second failure mode is vector store growth. A Chroma database for 500 PDF pages uses approximately 400–600 MB depending on chunk size. Combined with the LLM and embedding model, total RAM exceeds 2 GB. The fix: limit ingestion to under 150 pages, use 256-token chunks, and prune the store after each session.',
+          'The second failure mode is vector store growth. A Chroma database grows with page count and chunk size, so large PDF sets can push total RAM, including the LLM and embedding model, past 2 GB. The fix: limit ingestion to under 150 pages, use 256-token chunks, and prune the store after each session.',
         ],
       },
       body3: {
@@ -114,7 +114,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'What\'s the smallest LLM that works for RAG?',
-            a: 'Llama 3.2 1B Q4_K_M (~810 MB) is the smallest instruction-tuned model that produces coherent answers for retrieval-augmented tasks. Phi-3 Mini (3.8B) is a better choice if you have 3–4 GB available — its 4k context handles longer retrieved passages. Below 1B parameters, output quality degrades sharply for RAG-style question answering.',
+            a: 'Llama 3.2 1B Q4_K_M (~810 MB) is one of the smallest instruction-tuned models that produces coherent answers for retrieval-augmented tasks. Phi-3 Mini (3.8B) is a better choice if you have 3–4 GB available — its 4k context handles longer retrieved passages. Below 1B parameters, output quality degrades sharply for RAG-style question answering.',
           },
           {
             q: 'Can I use Ollama on 2 GB RAM?',
@@ -179,7 +179,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Was bei 2 GB Scheitert',
         content: [
           '<strong>Das häufigste Versagen ist, dass das LLM den verfügbaren RAM bei der Kontextfenster-Erweiterung überschreitet.</strong> Bei 2 GB sollte der Kontext auf 2k–4k Tokens begrenzt werden (llama.cpp: -c 2048): Der KV-Cache von Llama 3.2 1B kostet bei fp16 etwa 32 KB pro Token (ca. 128 MB bei 4k), und alles über dem freien RAM lässt das Betriebssystem swappen. Das Laden eines 7B- oder größeren Modells schlägt sofort fehl — Llama 3 8B Q4_K_M benötigt allein ~5 GB.',
-          'Das zweite Versagensmuster ist das Wachstum des Vektorspeichers. Eine Chroma-Datenbank für 500 PDF-Seiten verwendet je nach Chunk-Größe etwa 400–600 MB. In Kombination mit LLM und Embedding-Modell überschreitet der Gesamt-RAM 2 GB. Die Lösung: Eingabe auf unter 150 Seiten begrenzen, 256-Token-Chunks verwenden und den Speicher nach jeder Sitzung bereinigen.',
+          'Das zweite Versagensmuster ist das Wachstum des Vektorspeichers. Eine Chroma-Datenbank wächst mit Seitenzahl und Chunk-Größe, sodass große PDF-Bestände den Gesamt-RAM inklusive LLM und Embedding-Modell über 2 GB treiben können. Die Lösung: Eingabe auf unter 150 Seiten begrenzen, 256-Token-Chunks verwenden und den Speicher nach jeder Sitzung bereinigen.',
         ],
       },
       body3: {
@@ -201,7 +201,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Was ist das kleinste LLM, das für RAG funktioniert?',
-            a: 'Llama 3.2 1B Q4_K_M (~810 MB) ist das kleinste instruction-tuned Modell, das kohärente Antworten für retrieval-augmentierte Aufgaben erzeugt. Phi-3 Mini (3.8B) ist die bessere Wahl bei 3–4 GB verfügbarem RAM — sein 4k-Kontext verarbeitet längere abgerufene Passagen. Unter 1B Parametern sinkt die Ausgabequalität für RAG-Frage-Antwort-Aufgaben stark ab.',
+            a: 'Llama 3.2 1B Q4_K_M (~810 MB) ist eines der kleinsten instruction-tuned Modelle, die kohärente Antworten für retrieval-augmentierte Aufgaben erzeugen. Phi-3 Mini (3.8B) ist die bessere Wahl bei 3–4 GB verfügbarem RAM — sein 4k-Kontext verarbeitet längere abgerufene Passagen. Unter 1B Parametern sinkt die Ausgabequalität für RAG-Frage-Antwort-Aufgaben stark ab.',
           },
           {
             q: 'Kann ich Ollama mit 2 GB RAM verwenden?',
@@ -266,7 +266,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Ce Qui Échoue à 2 Go',
         content: [
           '<strong>L\'échec le plus courant est que le LLM dépasse la RAM disponible lors de l\'expansion de la fenêtre de contexte.</strong> Avec 2 Go, limitez le contexte à 2k–4k tokens (llama.cpp : -c 2048) : le cache KV de Llama 3.2 1B coûte environ 32 Ko par token en fp16 (≈128 Mo à 4k), et tout ce qui dépasse la RAM libre fait swapper l\'OS. Le chargement d\'un modèle 7B ou plus grand échoue immédiatement — Llama 3 8B Q4_K_M nécessite ~5 Go à lui seul.',
-          'Le second mode d\'échec est la croissance du vector store. Une base de données Chroma pour 500 pages PDF utilise environ 400 à 600 Mo selon la taille des chunks. Combiné avec le LLM et le modèle d\'embedding, la RAM totale dépasse 2 Go. La solution : limiter l\'ingestion à moins de 150 pages, utiliser des chunks de 256 tokens et purger le store après chaque session.',
+          'Le second mode d\'échec est la croissance du vector store. Une base Chroma grossit avec le nombre de pages et la taille des chunks : de grands ensembles de PDF peuvent porter la RAM totale, LLM et modèle d\'embedding compris, au-delà de 2 Go. La solution : limiter l\'ingestion à moins de 150 pages, utiliser des chunks de 256 tokens et purger le store après chaque session.',
         ],
       },
       body3: {
@@ -288,7 +288,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Quel est le plus petit LLM qui fonctionne pour RAG ?',
-            a: 'Llama 3.2 1B Q4_K_M (~810 Mo) est le plus petit modèle instruction-tuned produisant des réponses cohérentes pour les tâches d\'augmentation par récupération. Phi-3 Mini (3.8B) est un meilleur choix si vous disposez de 3 à 4 Go — son contexte 4k gère les passages récupérés plus longs. En dessous de 1B paramètres, la qualité des réponses se dégrade fortement pour les questions RAG.',
+            a: 'Llama 3.2 1B Q4_K_M (~810 Mo) est l\'un des plus petits modèles instruction-tuned produisant des réponses cohérentes pour les tâches d\'augmentation par récupération. Phi-3 Mini (3.8B) est un meilleur choix si vous disposez de 3 à 4 Go — son contexte 4k gère les passages récupérés plus longs. En dessous de 1B paramètres, la qualité des réponses se dégrade fortement pour les questions RAG.',
           },
           {
             q: 'Puis-je utiliser Ollama avec 2 Go de RAM ?',
@@ -353,7 +353,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '2 GBで失敗するもの',
         content: [
           '<strong>最も一般的な失敗は、コンテキストウィンドウ拡張時にLLMが利用可能なRAMを超えることです。</strong> 2 GBではコンテキストを2k〜4kトークンに制限してください（llama.cpp：-c 2048）。Llama 3.2 1BのKVキャッシュはfp16で1トークンあたり約32 KB（4kで約128 MB）で、空きRAMを超えるとOSがスワップを始めます。7B以上のモデルのロードは即座に失敗します — Llama 3 8B Q4_K_Mだけで~5 GBが必要です。',
-          '2番目の失敗パターンはベクターストアの成長です。500ページのPDF用のChromaデータベースはチャンクサイズによって約400–600 MBを使用します。LLMと埋め込みモデルと合わせると、合計RAMが2 GBを超えます。解決策：インジェストを150ページ未満に制限し、256トークンチャンクを使用し、各セッション後にストアをプルーニングします。',
+          '2番目の失敗パターンはベクターストアの成長です。Chromaデータベースはページ数とチャンクサイズに応じて大きくなるため、PDFが多いとLLMと埋め込みモデルを含む合計RAMが2 GBを超えることがあります。解決策：インジェストを150ページ未満に制限し、256トークンチャンクを使用し、各セッション後にストアをプルーニングします。',
         ],
       },
       body3: {
@@ -375,7 +375,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'RAGに機能する最小のLLMは何ですか？',
-            a: 'Llama 3.2 1B Q4_K_M（~810 MB）は、検索拡張タスクに対して一貫した回答を生成する最小のinstruction-tunedモデルです。3–4 GBが利用できる場合はPhi-3 Mini（3.8B）がより良い選択です — その4kコンテキストはより長い検索済みパッセージを処理します。1B未満のパラメータでは、RAGスタイルの質問応答の出力品質が急激に低下します。',
+            a: 'Llama 3.2 1B Q4_K_M（~810 MB）は、検索拡張タスクに対して一貫した回答を生成する最小クラスのinstruction-tunedモデルの一つです。3–4 GBが利用できる場合はPhi-3 Mini（3.8B）がより良い選択です — その4kコンテキストはより長い検索済みパッセージを処理します。1B未満のパラメータでは、RAGスタイルの質問応答の出力品質が急激に低下します。',
           },
           {
             q: 'Ollamaを2 GB RAMで使用できますか？',
@@ -440,7 +440,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'O que Falha com 2 GB de RAM',
         content: [
           '<strong>A falha mais comum é o LLM ultrapassar a RAM disponível ao expandir a janela de contexto.</strong> Com 2 GB, limite o contexto a 2k–4k tokens (llama.cpp: -c 2048): o cache KV do Llama 3.2 1B custa cerca de 32 KB por token em fp16 (≈128 MB a 4k), e tudo que passar da RAM livre faz o SO usar swap. Carregar um modelo 7B ou maior falha imediatamente — Llama 3 8B Q4_K_M requer ~5 GB sozinho.',
-          'O segundo modo de falha é o crescimento do vector store. Um banco de dados Chroma para 500 páginas PDF usa aproximadamente 400–600 MB dependendo do tamanho do chunk. Combinado com o LLM e o modelo de embeddings, a RAM total ultrapassa 2 GB. A solução: limitar a ingestão a menos de 150 páginas, usar chunks de 256 tokens e limpar o store após cada sessão.',
+          'O segundo modo de falha é o crescimento do vector store. Um banco de dados Chroma cresce com o número de páginas e o tamanho do chunk, então grandes conjuntos de PDFs podem levar a RAM total, com o LLM e o modelo de embeddings, além de 2 GB. A solução: limitar a ingestão a menos de 150 páginas, usar chunks de 256 tokens e limpar o store após cada sessão.',
         ],
       },
       body3: {
@@ -462,7 +462,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'Qual é o menor LLM que funciona para RAG?',
-            a: 'Llama 3.2 1B Q4_K_M (~810 MB) é o menor modelo instruction-tuned que produz respostas coerentes para tarefas de recuperação aumentada. Phi-3 Mini (3,8B) é melhor se você tiver 3–4 GB disponíveis — seu contexto de 4k lida melhor com passagens recuperadas mais longas. Abaixo de 1B parâmetros, a qualidade das respostas cai drasticamente para perguntas no estilo RAG.',
+            a: 'Llama 3.2 1B Q4_K_M (~810 MB) é um dos menores modelos instruction-tuned que produzem respostas coerentes para tarefas de recuperação aumentada. Phi-3 Mini (3,8B) é melhor se você tiver 3–4 GB disponíveis — seu contexto de 4k lida melhor com passagens recuperadas mais longas. Abaixo de 1B parâmetros, a qualidade das respostas cai drasticamente para perguntas no estilo RAG.',
           },
           {
             q: 'Posso usar Ollama com 2 GB de RAM?',
@@ -527,7 +527,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'Qué Falla con 2 GB de RAM',
         content: [
           '<strong>El fallo más común es que el LLM supere la RAM disponible al expandir la ventana de contexto.</strong> Con 2 GB, limita el contexto a 2k–4k tokens (llama.cpp: -c 2048): la caché KV de Llama 3.2 1B cuesta unos 32 KB por token en fp16 (≈128 MB a 4k), y todo lo que supere la RAM libre hace que el SO use swap. Cargar un modelo 7B o más grande falla de inmediato — Llama 3 8B Q4_K_M requiere ~5 GB solo.',
-          'El segundo modo de fallo es el crecimiento del vector store. Una base de datos Chroma para 500 páginas PDF usa aproximadamente 400–600 MB según el tamaño del chunk. Combinado con el LLM y el modelo de embeddings, la RAM total supera los 2 GB. La solución: limitar la ingesta a menos de 150 páginas, usar chunks de 256 tokens y limpiar el store después de cada sesión.',
+          'El segundo modo de fallo es el crecimiento del vector store. Una base de datos Chroma crece con el número de páginas y el tamaño del chunk, así que grandes conjuntos de PDF pueden llevar la RAM total, con el LLM y el modelo de embeddings, por encima de 2 GB. La solución: limitar la ingesta a menos de 150 páginas, usar chunks de 256 tokens y limpiar el store después de cada sesión.',
         ],
       },
       body3: {
@@ -549,7 +549,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '¿Cuál es el LLM más pequeño que funciona para RAG?',
-            a: 'Llama 3.2 1B Q4_K_M (~810 MB) es el modelo instruction-tuned más pequeño que produce respuestas coherentes para tareas de recuperación aumentada. Phi-3 Mini (3.8B) es mejor si tienes 3–4 GB disponibles — su contexto de 4k maneja pasajes recuperados más largos. Por debajo de 1B parámetros, la calidad de las respuestas cae drásticamente para preguntas estilo RAG.',
+            a: 'Llama 3.2 1B Q4_K_M (~810 MB) es uno de los modelos instruction-tuned más pequeños que producen respuestas coherentes para tareas de recuperación aumentada. Phi-3 Mini (3.8B) es mejor si tienes 3–4 GB disponibles — su contexto de 4k maneja pasajes recuperados más largos. Por debajo de 1B parámetros, la calidad de las respuestas cae drásticamente para preguntas estilo RAG.',
           },
           {
             q: '¿Puedo usar Ollama con 2 GB de RAM?',
@@ -614,7 +614,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '2 GB 下会出问题的情况',
         content: [
           '<strong>最常见的失败是 LLM 在上下文窗口扩展时超出可用内存。</strong> 在 2 GB 下，请将上下文限制在 2k–4k token（llama.cpp：-c 2048）：Llama 3.2 1B 的 KV 缓存在 fp16 下约为每 token 32 KB（4k 时约 128 MB），超出可用内存后操作系统就会开始交换。加载 7B 或更大的模型会立即失败——Llama 3 8B Q4_K_M 单独就需要 ~5 GB。',
-          '第二个失败模式是向量数据库的增长。500 个 PDF 页面的 Chroma 数据库根据 chunk 大小使用约 400–600 MB。加上 LLM 和嵌入模型，总内存超过 2 GB。解决方法：将摄入限制在 150 页以下，使用 256 token chunk，并在每次会话后清理数据库。',
+          '第二个失败模式是向量数据库的增长。Chroma 数据库会随页数和 chunk 大小增长，因此大量 PDF 可能使包括 LLM 和嵌入模型在内的总内存超过 2 GB。解决方法：将摄入限制在 150 页以下，使用 256 token chunk，并在每次会话后清理数据库。',
         ],
       },
       body3: {
@@ -636,7 +636,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: '适合 RAG 的最小 LLM 是什么？',
-            a: 'Llama 3.2 1B Q4_K_M（~810 MB）是能为检索增强任务生成连贯回答的最小 instruction-tuned 模型。如果有 3–4 GB 可用，Phi-3 Mini（3.8B）是更好的选择——其 4k 上下文可处理更长的检索段落。低于 1B 参数时，RAG 式问答的输出质量会急剧下降。',
+            a: 'Llama 3.2 1B Q4_K_M（~810 MB）是能为检索增强任务生成连贯回答的最小型 instruction-tuned 模型之一。如果有 3–4 GB 可用，Phi-3 Mini（3.8B）是更好的选择——其 4k 上下文可处理更长的检索段落。低于 1B 参数时，RAG 式问答的输出质量会急剧下降。',
           },
           {
             q: '2 GB 内存能使用 Ollama 吗？',
@@ -701,7 +701,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: 'ما الذي يفشل على 2 GB RAM',
         content: [
           '<strong>الفشل الأكثر شيوعًا هو تجاوز نموذج LLM للذاكرة المتاحة عند توسيع نافذة السياق.</strong> على 2 GB، حدّد السياق بين 2k و4k رمز (llama.cpp: -c 2048): تكلّف ذاكرة KV المؤقتة في Llama 3.2 1B نحو 32 KB لكل رمز بدقة fp16 (حوالي 128 MB عند 4k)، وأي زيادة عن الذاكرة الحرة تدفع نظام التشغيل إلى استخدام مساحة التبادل. تحميل نموذج 7B أو أكبر يفشل فورًا — Llama 3 8B Q4_K_M وحده يتطلب ~5 GB.',
-          'نمط الفشل الثاني هو نمو مخزن المتجهات. قاعدة بيانات Chroma لـ 500 صفحة PDF تستخدم تقريبًا 400-600 MB حسب حجم القطعة. مجتمعةً مع نموذج LLM ونموذج التضمين، يتجاوز إجمالي الذاكرة 2 GB. الحل: قصر الاستيعاب على أقل من 150 صفحة، استخدام قطع 256 رمزًا، وتقليم المخزن بعد كل جلسة.',
+          'نمط الفشل الثاني هو نمو مخزن المتجهات. تكبر قاعدة بيانات Chroma مع عدد الصفحات وحجم القطعة، لذا قد تدفع مجموعات PDF الكبيرة إجمالي الذاكرة، مع نموذج LLM ونموذج التضمين، إلى ما يتجاوز 2 GB. الحل: قصر الاستيعاب على أقل من 150 صفحة، استخدام قطع 256 رمزًا، وتقليم المخزن بعد كل جلسة.',
         ],
       },
       body3: {
@@ -723,7 +723,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'ما أصغر نموذج LLM يعمل مع RAG؟',
-            a: 'Llama 3.2 1B Q4_K_M (~810 MB) هو أصغر نموذج instruction-tuned ينتج إجابات متماسكة لمهام الاسترجاع المعزَّز. Phi-3 Mini (3.8B) خيار أفضل إذا كانت لديك 3-4 GB متاحة — سياقه البالغ 4k يتعامل مع الفقرات المسترجعة الأطول. دون 1B معامل، تتراجع جودة المخرجات بشكل حاد في الإجابة على أسئلة بأسلوب RAG.',
+            a: 'Llama 3.2 1B Q4_K_M (~810 MB) هو من أصغر نماذج instruction-tuned التي تنتج إجابات متماسكة لمهام الاسترجاع المعزَّز. Phi-3 Mini (3.8B) خيار أفضل إذا كانت لديك 3-4 GB متاحة — سياقه البالغ 4k يتعامل مع الفقرات المسترجعة الأطول. دون 1B معامل، تتراجع جودة المخرجات بشكل حاد في الإجابة على أسئلة بأسلوب RAG.',
           },
           {
             q: 'هل يمكنني استخدام Ollama على 2 GB RAM؟',
@@ -824,7 +824,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         title: '2 GB에서 문제가 생기는 경우',
         content: [
           '<strong>가장 흔한 실패는 LLM이 컨텍스트 윈도우 확장 시 사용 가능한 RAM을 초과하는 것입니다.</strong> 2 GB에서는 컨텍스트를 2k-4k 토큰으로 제한하십시오(llama.cpp: -c 2048). Llama 3.2 1B의 KV 캐시는 fp16에서 토큰당 약 32 KB(4k에서 약 128 MB)이며, 여유 RAM을 넘으면 OS가 스왑을 시작합니다. 7B 이상 모델 로딩은 즉시 실패합니다. Llama 3 8B Q4_K_M은 단독으로 ~5 GB가 필요합니다.',
-          '두 번째 실패 유형은 벡터 스토어 증가입니다. PDF 500페이지에 대한 Chroma 데이터베이스는 청크 크기에 따라 약 400-600 MB를 사용합니다. LLM과 임베딩 모델을 합치면 총 RAM이 2 GB를 초과합니다. 해결책: 수집을 150페이지 미만으로 제한하고, 256 토큰 청크를 사용하며, 각 세션 후 스토어를 정리하십시오.',
+          '두 번째 실패 유형은 벡터 스토어 증가입니다. Chroma 데이터베이스는 페이지 수와 청크 크기에 따라 커지므로, PDF가 많으면 LLM과 임베딩 모델을 포함한 총 RAM이 2 GB를 넘을 수 있습니다. 해결책: 수집을 150페이지 미만으로 제한하고, 256 토큰 청크를 사용하며, 각 세션 후 스토어를 정리하십시오.',
         ],
       },
       body3: {
@@ -846,7 +846,7 @@ export const article: Partial<Record<Language, PromptBiteArticle>> = {
         faqs: [
           {
             q: 'RAG에 사용할 수 있는 가장 작은 LLM은 무엇입니까?',
-            a: 'Llama 3.2 1B Q4_K_M(~810 MB)은 검색 증강 작업에 일관된 답변을 생성하는 가장 작은 instruction-tuned 모델입니다. 3-4 GB를 사용할 수 있다면 Phi-3 Mini(3.8B)가 더 나은 선택입니다. 4k 컨텍스트가 더 긴 검색 문단을 처리합니다. 1B 파라미터 미만에서는 RAG 스타일 질의에 대한 출력 품질이 급격히 저하됩니다.',
+            a: 'Llama 3.2 1B Q4_K_M(~810 MB)은 검색 증강 작업에 일관된 답변을 생성하는 가장 작은 축에 속하는 instruction-tuned 모델입니다. 3-4 GB를 사용할 수 있다면 Phi-3 Mini(3.8B)가 더 나은 선택입니다. 4k 컨텍스트가 더 긴 검색 문단을 처리합니다. 1B 파라미터 미만에서는 RAG 스타일 질의에 대한 출력 품질이 급격히 저하됩니다.',
           },
           {
             q: '2 GB RAM에서 Ollama를 사용할 수 있습니까?',
