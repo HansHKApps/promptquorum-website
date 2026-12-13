@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'CC-BY-4.0 / MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // per github.com/microsoft/autogen README: only states "Python 3.10 or later" — no RAM/GPU floor documented; depends entirely on the LLM backend the user configures; verified 2026-09-13
-  stars: 60800,
+  stars: 61999,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['build', 'agent'],
@@ -34,10 +34,11 @@ export const app: ToolRecord = {
     ko: 'Microsoft의 멀티에이전트 오케스트레이션 프레임워크',
   },
   reviewSlug: 'autogen-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  pqReview: { date: '2026-09-20', version: 'python-v0.7.5', versionSourceUrl: 'https://github.com/microsoft/autogen/releases/tag/python-v0.7.5' },
+  pqReview: { date: '2026-12-13', version: 'python-v0.7.5', versionSourceUrl: 'https://github.com/microsoft/autogen/releases/tag/python-v0.7.5' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { mcp: true, multiAgent: true, toolCalling: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-04-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
-  lastUpstreamUpdateSource: 'https://github.com/microsoft/autogen',
+  upstreamStatus: { state: 'archived', since: '2026-10-16' }, // README notice and GitHub archived flag, read 2026-12-13
+  lastUpstreamUpdate: '2026-03-26', // last code commit; later commits are maintenance/archive notices; read 2026-12-13
+  lastUpstreamUpdateSource: 'https://github.com/microsoft/autogen/commits/main',
 }
