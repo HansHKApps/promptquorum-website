@@ -87,6 +87,7 @@ const CODE_REVIEW = {
 }
 
 const PAGES = [
+  { slug: 'rag-explained', image: 'rag-explained-overview', quote: true },
   { slug: 'build-a-prompt-library', image: 'build-a-prompt-library-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'tokens-costs-limits', image: 'tokens-costs-limits-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'ai-code-review', image: 'ai-code-review-overview', bullets: (_a, lang) => CODE_REVIEW[lang] },

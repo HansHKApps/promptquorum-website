@@ -1,0 +1,679 @@
+
+## 2026-12-13 (vs origin/main)
+- Retrieval-Augmented Generation (RAG) solves the three biggest failures of standalone LLMs: outdated knowledge, hallucinated facts, and inability to reference your private data. By separating retrieval from generation, RAG lets you update your knowledge base without retraining — and keeps sensitive d
+- RAG (Retrieval-Augmented Generation) explained: how the 4-stage pipeline works, vector database choice and a RAG vs fine-tuning decision guide.
+- How the RAG pipeline works: vector retrieval plus LLM generation.
+- RAG explained: how the 4-stage pipeline works and how it compares with fine-tuning.
+- Relevance threshold: 0.7 cosine similarity is only a starting value; calibrate it for your embedding model
+- Privacy: documents stay in your own store, but retrieved snippets go to whichever model you call
+- Improving Retrieval: Hybrid Search and Reranking
+- Keeping the Knowledge Base Current and Trustworthy
+- Check that retrieved passages contain the answer before the model writes. Add a relevance threshold and a "not found" fallback. Start around 0.7 cosine similarity, then adjust it for your embedding model using test questions.
+- RAG: Updated once changed documents are re-indexed. Fine-tuning: static — requires retraining to update.
+- RAG: Stored by you; retrieved snippets go to the answering model. Fine-tuning: absorbed into model weights permanently.
+- RAG: Answers can cite the source documents. Fine-tuning: no clear provenance for generated text.
+- RAG = retrieval + generation: a retriever finds relevant passages and a generator writes the answer from them, instead of relying on training data alone
+- A common starting point is 200–500 word chunks with 10–20% overlap; calibrate any similarity threshold on your own test queries
+- RAG works with cloud models (GPT, Claude, Gemini) and with local models through Ollama or LM Studio
+- This is different from a plain language model call, where the model answers from its internal parameters alone. In RAG, the model is "reading" fresh context every time you ask a question. RAG is a common architecture for enterprise AI systems that need to answer from proprietary documents, recent da
+- When the documents you want to retrieve cannot leave your infrastructure, the entire RAG pipeline can run on your own hardware. For architecture under GDPR, audit logging, and deployment patterns, see [Local RAG for Business Data](/power-local-llm/local-rag-for-private-business-data).
+- RAG is reversible — re-index the changed documents and answers can use them, without retraining. Fine-tuning is permanent — it modifies model parameters and requires a new training run to undo. Start with RAG. Add fine-tuning only when RAG cannot produce consistent behavior changes through prompting
+- Updated once changed documents are re-indexed
+- Stored by you; retrieved snippets go to the answering model
+- Answers can cite the source documents
+- **Choosing a vector database depends on your scale, data residency needs and how much operations work you want to do yourself.** The table below compares six widely used options.
+- Prices come from the vendor pricing pages (13 December 2026). Check them before you buy.
+- Fast start, production use with little ops work
+- On paid plans (free Starter: US only)
+- Free Starter; Builder $20/mo; Standard from $50/mo
+- Flexible schema, hybrid search
+- Self-hosted or cloud region
+- Free tier; Flex from $45/mo
+- Local development, prototypes, small document sets
+- Very large enterprise workloads
+- Self-hosted; check Zilliz Cloud regions
+- Free (open source); Zilliz Cloud has a free tier
+- Self-hosted or cloud region
+- Free tier; paid cloud is usage-based
+- Teams already on PostgreSQL
+- Models differ in how closely they stick to retrieved context and in how readily they answer "not in the provided documents". Run the same questions against several models with PromptQuorum and compare the answers with your sources.
+- **RAG keeps your documents out of model weights, which helps with data protection, but it does not make a system compliant by itself.**
+- **EU / GDPR:** Your documents can stay in your own infrastructure, but every retrieved snippet is sent to the model that answers. If that model runs at an outside provider and the snippet contains personal data, processor and international-transfer rules (including Art. 28 and Art. 46) still apply. 
+- **Japan:** Government AI guidelines ask organizations to be transparent about how AI-assisted results are produced. Logging which documents were retrieved for each answer gives you a record you can review.
+- **China:** The 2023 Interim Measures for generative AI services set requirements for providers that serve the public, including lawful data sources. Data localization duties can also apply to the store and the model. Get local legal advice for your case.
+- Improving Retrieval: Hybrid Search and Reranking
+- **When answers are wrong, look at retrieval first.** Vector search matches meaning, while keyword search (BM25) catches exact terms such as error codes or product names. Hybrid search runs both and merges the results.
+- A reranker is a second model that rescores the top candidates so that the best passages reach the prompt. In [Anthropic\'s own tests](https://www.anthropic.com/news/contextual-retrieval) (September 2024), adding short context to each chunk, plus BM25 and reranking, reduced failed retrievals by 67%. 
+- Measure retrieval and answers separately: check whether the right passage is in the top results, then whether the answer follows it. For embedding choices, see [Best Embedding Models for Local RAG](/power-local-llm/best-embedding-models-local-rag-2026).
+- Keeping the Knowledge Base Current and Trustworthy
+- **A RAG system is only as current as its index.** Editing a source file changes nothing until that file is indexed again.
+- Re-index changed documents on a schedule or whenever they are saved, and delete the chunks of withdrawn documents.
+- Store a date and version with each chunk so newer passages can be preferred and old ones filtered out.
+- Apply the reader\'s access rights at retrieval time, so nobody receives passages from files they may not open.
+- Show the source of each passage in the answer so readers can verify it.
+- Set a minimum similarity score and return "not found in the knowledge base" when nothing passes. 0.7 cosine similarity is a common first try, but scores differ between embedding models, so calibrate on your own questions.
+- **Check that retrieved passages contain the answer before the model writes.** Add a relevance threshold and a "not found" fallback. Start around 0.7 cosine similarity, then adjust it for your embedding model using test questions.
+- Anthropic (2024). "Introducing Contextual Retrieval." [anthropic.com/news/contextual-retrieval](https://www.anthropic.com/news/contextual-retrieval)
+- Vendor pricing pages: [Pinecone](https://www.pinecone.io/pricing/), [Weaviate](https://weaviate.io/pricing), [Zilliz Cloud](https://zilliz.com/pricing), [Qdrant](https://qdrant.tech/pricing/)
+- What is RAG and how does it work?
+- RAG (Retrieval-Augmented Generation) searches a knowledge base for passages that match the question and passes them to a language model together with the question. The model then writes its answer from that material.
+- It gives the model real source text and an instruction to answer only from it and to say when the answer is missing. This lowers the risk of invented details but does not remove it.
+- RAG adds knowledge at query time and you update it by changing documents. Fine-tuning changes model parameters through training and suits consistent style or behavior.
+- Yes. Fine-tune for tone, format or domain behavior and use RAG to supply current facts.
+- Is RAG the same as semantic search?
+- No. Semantic search returns passages that are close in meaning. RAG uses such a search as its retrieval step and then has a model write an answer from the results.
+- For large or changing collections usually yes, because only the relevant passages are sent. For a few short documents, pasting them in full can be simpler.
+- Does RAG work with any language model?
+- Any model that accepts context in a prompt can use it, including GPT, Claude, Gemini and open-weight models. How closely each one follows the context differs, so test it.
+- Can I run RAG with local LLMs such as Ollama?
+- Yes. Use a local embedding model, a local vector store and a model in Ollama or LM Studio, and the data can stay on your machine. Check memory needs with the [local LLM VRAM calculator](/local-llms/vram-calculator-local-llm).
+- What chunk size should I use?
+- 200–500 words with 10–20% overlap is a common starting point. Very small chunks lose context and very large ones dilute the match, so test on your own questions.
+- What is a relevance threshold?
+- A minimum similarity score a passage needs before it reaches the model. 0.7 cosine similarity is a starting value only; it is not a percentage of correctness and differs between embedding models.
+- Do I need a vector database?
+- Not always. BM25 keyword search can be enough for small collections. A vector database helps when you need search by meaning over larger sets.
+- Which vector databases are common for RAG?
+- Pinecone (managed), Weaviate, Qdrant and Milvus (open source or managed), Chroma (local) and pgvector (PostgreSQL). See the comparison table above.
+- What are the steps of a production RAG pipeline?
+- Ingestion, chunking, embedding, storage, query embedding, search, optional reranking and filtering, prompt construction, generation and an answer with sources.
+- What are the main problems with RAG?
+- Retrieval misses the right passage, the index goes out of date, the model ignores or misreads the context, and the extra steps add latency, cost and maintenance.
+- What if the knowledge base is out of date?
+- Re-index changed files, remove withdrawn ones, store dates with every chunk and show sources so readers can spot old material.
+- How does RAG affect token costs?
+- Retrieved passages make each prompt longer. It is cheaper than sending a whole large collection, but more expensive than asking without any context.
+- How do I reduce prompt injection risk in RAG?
+- Treat retrieved text as data, not as instructions: separate it clearly, restrict which sources are indexed, limit what the model may trigger and review outputs. No single measure blocks it fully. See [Prompt Injection & Security](/prompt-engineering/prompt-injection-and-security).
+- Is RAG automatically GDPR compliant?
+- No. Retrieved snippets are processed by the answering model, so legal basis, access control and any transfer to a provider still need to be checked.
+- Retrieval-Augmented Generation (RAG) löst die drei größten Schwachstellen isolierter LLMs: veraltetes Wissen, erfundene Fakten und Unmöglichkeit, auf private Daten zuzugreifen. Durch die Entkopplung von Abruf und Generierung können Sie Ihre Wissensdatenbank aktualisieren, ohne zu retrainieren — und 
+- Relevanzschwelle: 0,7 Kosinus-Ähnlichkeit ist nur ein Startwert; kalibrieren Sie ihn für Ihr Embedding-Modell
+- Datenschutz: Dokumente bleiben in Ihrem eigenen Store, abgerufene Ausschnitte gehen aber an das Modell, das Sie aufrufen
+- Abruf verbessern: hybride Suche und Reranking
+- Die Wissensdatenbank aktuell und verlässlich halten
+- Prüfen Sie, ob die abgerufenen Abschnitte die Antwort enthalten, bevor das Modell schreibt. Ergänzen Sie eine Relevanzschwelle und eine „nicht gefunden"-Antwort. Beginnen Sie etwa bei 0,7 Kosinus-Ähnlichkeit und passen Sie den Wert mit Testfragen an Ihr Embedding-Modell an.
+- RAG: Aktuell, sobald geänderte Dokumente neu indexiert sind. Fine-Tuning: Statisch — erfordert erneutes Training zur Aktualisierung.
+- RAG: Bei Ihnen gespeichert; Ausschnitte gehen an das Modell. Fine-Tuning: Wird dauerhaft in Modellgewichten absorbiert.
+- RAG: Antworten können die Quelldokumente nennen. Fine-Tuning: Keine klare Herkunft für generierte Texte.
+- RAG = Abruf + Generierung: Ein Retriever findet passende Abschnitte, ein Generator schreibt daraus die Antwort, statt sich nur auf Trainingsdaten zu stützen
+- Üblicher Startpunkt sind 200–500 Wörter pro Chunk mit 10–20% Überlappung; Ähnlichkeitsschwellen kalibrieren Sie mit eigenen Testfragen
+- RAG funktioniert mit Cloud-Modellen (GPT, Claude, Gemini) und mit lokalen Modellen über Ollama oder LM Studio
+- Dies unterscheidet sich von einem einfachen Sprachmodellaufruf, bei dem das Modell allein aus seinen internen Parametern antwortet. In RAG "liest" das Modell bei jeder Frage aktuellen Kontext. RAG ist eine verbreitete Architektur für unternehmensweite KI-Systeme, die von geschützten Dokumenten, aktu
+- Wenn die Dokumente, die Sie abrufen wollen, Ihre Infrastruktur nicht verlassen dürfen, kann die gesamte RAG-Pipeline auf Ihrer eigenen Hardware laufen. Für Architektur unter der DSGVO, Audit-Protokollierung und Deployment-Muster siehe [Lokales RAG für Geschäftsdaten](/de/power-local-llm/local-rag-fo
+- RAG ist reversibel — indexieren Sie geänderte Dokumente neu, dann kann die Antwort sie nutzen, ohne erneutes Training. Fine-Tuning ist dauerhaft — es ändert die Modellparameter und erfordert einen neuen Trainingslauf zum Rückgängigmachen. Beginnen Sie mit RAG. Fügen Sie Fine-Tuning nur hinzu, wenn R
+- Aktuell, sobald geänderte Dokumente neu indexiert sind
+- Bei Ihnen gespeichert; Ausschnitte gehen an das Modell
+- Antworten können die Quelldokumente nennen
+- **Welche Vektor-Datenbank passt, hängt von Datenmenge, Anforderungen an den Speicherort und eigenem Betriebsaufwand ab.** Die Tabelle vergleicht sechs verbreitete Optionen.
+- Preise laut den Preisseiten der Anbieter, Stand 13. Dezember 2026, in US-Dollar. Bitte vor dem Kauf prüfen.
+- Schneller Start, Produktion mit wenig Betriebsaufwand
+- In Bezahltarifen (Starter: nur USA)
+- Starter gratis; Builder 20 $/Mo.; Standard ab 50 $/Mo.
+- Flexibles Schema, hybride Suche
+- Selbstgehostet oder Cloud-Region
+- Gratis-Stufe; Flex ab 45 $/Mo.
+- Lokale Entwicklung, Prototypen, kleine Bestände
+- Sehr große Unternehmens-Workloads
+- Selbstgehostet; Zilliz-Regionen prüfen
+- Kostenlos (Open Source); Zilliz Cloud mit Gratis-Stufe
+- Selbstgehostet oder Cloud-Region
+- Gratis-Stufe; bezahlte Cloud nach Verbrauch
+- Teams mit vorhandenem PostgreSQL
+- Modelle unterscheiden sich darin, wie eng sie am abgerufenen Kontext bleiben und wie schnell sie „steht nicht in den Dokumenten" antworten. Stellen Sie mit PromptQuorum dieselben Fragen an mehrere Modelle und prüfen Sie die Antworten gegen Ihre Quellen.
+- **RAG hält Ihre Dokumente aus den Modellgewichten heraus. Das hilft beim Datenschutz, macht ein System aber nicht von selbst rechtskonform.**
+- **EU / DSGVO:** Ihre Dokumente können in Ihrer eigenen Infrastruktur bleiben, doch jeder abgerufene Ausschnitt geht an das antwortende Modell. Läuft dieses bei einem externen Anbieter und enthält der Ausschnitt personenbezogene Daten, gelten die Regeln zu Auftragsverarbeitung und Drittlandtransfer w
+- **Japan:** Die staatlichen KI-Leitlinien fordern Transparenz darüber, wie KI-gestützte Ergebnisse entstehen. Wird protokolliert, welche Dokumente je Antwort abgerufen wurden, lässt sich das nachprüfen.
+- **China:** Die vorläufigen Maßnahmen von 2023 für generative KI-Dienste stellen Anforderungen an Anbieter, die sich an die Öffentlichkeit richten, darunter rechtmäßige Datenquellen. Für Speicher und Modell können zudem Pflichten zur Datenlokalisierung gelten. Holen Sie dazu rechtlichen Rat ein.
+- Abruf verbessern: hybride Suche und Reranking
+- **Bei falschen Antworten prüfen Sie zuerst den Abruf.** Die Vektorsuche findet Bedeutung, die Stichwortsuche (BM25) exakte Begriffe wie Fehlercodes oder Produktnamen. Die hybride Suche nutzt beide und führt die Treffer zusammen.
+- Ein Reranker ist ein zweites Modell, das die besten Kandidaten neu bewertet, damit die passendsten Abschnitte im Prompt landen. In [eigenen Tests von Anthropic](https://www.anthropic.com/news/contextual-retrieval) (September 2024) senkten Kontextzusätze je Chunk zusammen mit BM25 und Reranking die f
+- Messen Sie Abruf und Antwort getrennt: erst, ob der richtige Abschnitt unter den Top-Treffern ist, dann, ob die Antwort ihm folgt. Zur Wahl des Embedding-Modells siehe [Embedding-Modelle für lokales RAG](/de/power-local-llm/best-embedding-models-local-rag-2026).
+- Die Wissensdatenbank aktuell und verlässlich halten
+- **Ein RAG-System ist nur so aktuell wie sein Index.** Eine geänderte Datei wirkt erst, wenn sie neu indexiert wurde.
+- Geänderte Dokumente regelmäßig oder beim Speichern neu indexieren und Chunks zurückgezogener Dokumente löschen.
+- Datum und Version je Chunk speichern, damit neuere Abschnitte bevorzugt und alte ausgefiltert werden können.
+- Zugriffsrechte beim Abruf anwenden, damit niemand Abschnitte aus Dateien erhält, die er nicht öffnen darf.
+- Die Quelle jedes Abschnitts in der Antwort anzeigen, damit sie prüfbar ist.
+- Legen Sie eine Mindestähnlichkeit fest und antworten Sie „nicht in der Wissensdatenbank gefunden", wenn nichts sie erreicht. 0,7 Kosinus-Ähnlichkeit ist ein üblicher erster Versuch, doch die Werte unterscheiden sich je nach Embedding-Modell: mit eigenen Fragen kalibrieren.
+- **Prüfen Sie, ob die abgerufenen Abschnitte die Antwort enthalten, bevor das Modell schreibt.** Ergänzen Sie eine Relevanzschwelle und eine „nicht gefunden"-Antwort. Beginnen Sie etwa bei 0,7 Kosinus-Ähnlichkeit und passen Sie den Wert mit Testfragen an Ihr Embedding-Modell an.
+- Anthropic (2024). „Introducing Contextual Retrieval". [anthropic.com/news/contextual-retrieval](https://www.anthropic.com/news/contextual-retrieval)
+- Preisseiten der Anbieter: [Pinecone](https://www.pinecone.io/pricing/), [Weaviate](https://weaviate.io/pricing), [Zilliz Cloud](https://zilliz.com/pricing), [Qdrant](https://qdrant.tech/pricing/)
+- Was ist RAG und wie funktioniert es?
+- RAG (Retrieval-Augmented Generation) sucht in einer Wissensdatenbank nach passenden Abschnitten und gibt sie zusammen mit der Frage an ein Sprachmodell. Dieses formuliert die Antwort aus diesem Material.
+- Das Modell erhält echte Quelltexte und die Anweisung, nur daraus zu antworten und Lücken zu benennen. Das senkt das Risiko erfundener Details, beseitigt es aber nicht.
+- RAG ergänzt Wissen zur Abfragezeit, aktualisiert wird über die Dokumente. Fine-Tuning verändert Modellparameter durch Training und eignet sich für gleichbleibenden Stil oder Verhalten.
+- Ja. Fine-Tuning für Ton, Format oder Fachverhalten, RAG für aktuelle Fakten.
+- Ist RAG dasselbe wie semantische Suche?
+- Nein. Die semantische Suche liefert bedeutungsähnliche Abschnitte. RAG nutzt sie als Abrufschritt und lässt danach ein Modell daraus eine Antwort schreiben.
+- Bei großen oder wechselnden Beständen meist ja, weil nur passende Abschnitte gesendet werden. Bei wenigen kurzen Dokumenten kann der komplette Text einfacher sein.
+- Jedes Modell, das Kontext im Prompt annimmt, kann es nutzen, etwa GPT, Claude, Gemini und offene Modelle. Wie streng sie dem Kontext folgen, ist unterschiedlich: testen Sie es.
+- Kann ich RAG mit lokalen LLMs wie Ollama betreiben?
+- Ja. Mit lokalem Embedding-Modell, lokalem Vektorspeicher und einem Modell in Ollama oder LM Studio können die Daten auf Ihrem Rechner bleiben. Den Speicherbedarf zeigt der [VRAM-Rechner für lokale LLMs](/de/local-llms/vram-calculator-local-llm).
+- Welche Chunk-Größe ist sinnvoll?
+- 200–500 Wörter mit 10–20% Überlappung sind ein üblicher Startpunkt. Sehr kleine Chunks verlieren Kontext, sehr große verwässern die Treffer: mit eigenen Fragen testen.
+- Was ist eine Relevanzschwelle?
+- Die Mindestähnlichkeit, ab der ein Abschnitt an das Modell geht. 0,7 Kosinus-Ähnlichkeit ist nur ein Startwert, kein Prozentsatz an Richtigkeit, und je nach Embedding-Modell verschieden.
+- Brauche ich eine Vektor-Datenbank?
+- Nicht immer. Für kleine Bestände kann die BM25-Stichwortsuche genügen. Eine Vektor-Datenbank hilft, wenn größere Bestände nach Bedeutung durchsucht werden sollen.
+- Welche Vektor-Datenbanken sind für RAG verbreitet?
+- Pinecone (verwaltet), Weaviate, Qdrant und Milvus (Open Source oder verwaltet), Chroma (lokal) und pgvector (PostgreSQL). Siehe die Vergleichstabelle oben.
+- Welche Schritte hat eine RAG-Pipeline in der Produktion?
+- Aufnahme, Chunking, Embedding, Speicherung, Abfrage-Embedding, Suche, optional Reranking und Filter, Prompt-Aufbau, Generierung und Antwort mit Quellen.
+- Was sind die häufigsten Probleme von RAG?
+- Der Abruf verfehlt den richtigen Abschnitt, der Index veraltet, das Modell übergeht oder verliest den Kontext, und die Zusatzschritte kosten Zeit, Geld und Pflege.
+- Was tun, wenn die Wissensdatenbank veraltet ist?
+- Geänderte Dateien neu indexieren, zurückgezogene entfernen, je Chunk ein Datum speichern und Quellen anzeigen, damit alte Inhalte auffallen.
+- Wie wirkt sich RAG auf die Token-Kosten aus?
+- Abgerufene Abschnitte verlängern jeden Prompt. Das ist günstiger als ein großer Gesamtbestand, aber teurer als eine Frage ohne Kontext.
+- Wie senke ich das Risiko von Prompt Injection in RAG?
+- Abgerufenen Text als Daten behandeln, nicht als Anweisung: klar abgrenzen, indexierte Quellen beschränken, Aktionen des Modells begrenzen und Ausgaben prüfen. Kein einzelnes Mittel schützt vollständig. Siehe [Prompt Injection und Sicherheit](/de/prompt-engineering/prompt-injection-and-security).
+- Ist RAG automatisch DSGVO-konform?
+- Nein. Abgerufene Ausschnitte verarbeitet das antwortende Modell. Rechtsgrundlage, Zugriffsrechte und eine Übermittlung an Anbieter müssen Sie weiterhin prüfen.
+- RAG (Retrieval-Augmented Generation) resuelve los tres mayores fallos de los LLMs aislados: conocimiento desactualizado, hechos alucinados e incapacidad de acceder a tus datos privados. Al separar la recuperación de la generación, puedes actualizar tu base de conocimientos sin reentrenar — y mantien
+- Umbral de relevancia: 0,7 de similitud coseno es solo un valor inicial; calíbralo para tu modelo de embeddings
+- Privacidad: los documentos se quedan en tu propio almacén, pero los fragmentos recuperados van al modelo que llames
+- Mejorar la recuperación: búsqueda híbrida y reordenación
+- Mantener la base de conocimiento actualizada y fiable
+- Comprueba que los pasajes recuperados contienen la respuesta antes de que el modelo escriba. Añade un umbral de relevancia y una respuesta de «no encontrado». Empieza cerca de 0,7 de similitud coseno y ajústalo con preguntas de prueba.
+- RAG: Al día cuando se reindexan los documentos modificados. Fine-tuning: estático — requiere reentrenamiento para actualizar.
+- RAG: Los guardas tú; los fragmentos van al modelo que responde. Fine-tuning: absorbidos en los pesos del modelo de forma permanente.
+- RAG: Las respuestas pueden citar los documentos fuente. Fine-tuning: no hay procedencia clara para el texto generado.
+- RAG = recuperación + generación: un recuperador encuentra pasajes relevantes y un generador redacta la respuesta a partir de ellos, sin depender solo del entrenamiento
+- Un punto de partida habitual son fragmentos de 200–500 palabras con 10–20% de solapamiento; calibra el umbral de similitud con tus preguntas de prueba
+- RAG funciona con modelos en la nube (GPT, Claude, Gemini) y con modelos locales mediante Ollama o LM Studio
+- Esto es diferente de una llamada a un modelo de lenguaje simple, donde el modelo responde solo desde sus parámetros internos. En RAG, el modelo "lee" contexto fresco cada vez que haces una pregunta. RAG es una arquitectura habitual para sistemas de IA empresarial que necesitan responder a partir de 
+- Al día cuando se reindexan los documentos modificados
+- Los guardas tú; los fragmentos van al modelo que responde
+- Las respuestas pueden citar los documentos fuente
+- **La elección de base de datos vectorial depende de tu escala, del lugar donde deben estar los datos y del trabajo de operación que quieras asumir.** La tabla compara seis opciones muy usadas.
+- Precios según las páginas oficiales de cada proveedor a 13 de diciembre de 2026, en dólares. Compruébalos antes de contratar.
+- Arranque rápido, producción con poca operación
+- En planes de pago (Starter: solo EE. UU.)
+- Starter gratis; Builder 20 $/mes; Standard desde 50 $/mes
+- Código abierto / gestionada
+- Esquema flexible, búsqueda híbrida
+- Autoalojada o región en la nube
+- Nivel gratis; Flex desde 45 $/mes
+- Desarrollo local, prototipos, pocos documentos
+- Código abierto / gestionada
+- Cargas empresariales muy grandes
+- Autoalojada; ver regiones de Zilliz
+- Gratis (código abierto); Zilliz Cloud tiene nivel gratis
+- Código abierto / gestionada
+- Búsqueda vectorial con filtros
+- Autoalojada o región en la nube
+- Nivel gratis; la nube de pago va por consumo
+- Equipos que ya usan PostgreSQL
+- **RAG mantiene tus documentos fuera de los pesos del modelo, lo que ayuda a proteger datos, pero no hace que un sistema cumpla la normativa por sí solo.**
+- **UE / RGPD:** Tus documentos pueden permanecer en tu infraestructura, pero cada fragmento recuperado se envía al modelo que responde. Si ese modelo está en un proveedor externo y el fragmento contiene datos personales, siguen aplicándose las reglas sobre encargados y transferencias internacionales 
+- **Japón:** Las directrices gubernamentales de IA piden transparencia sobre cómo se obtienen los resultados asistidos por IA. Registrar qué documentos se recuperaron en cada respuesta deja un rastro revisable.
+- **China:** Las medidas provisionales de 2023 sobre servicios de IA generativa imponen requisitos a quienes ofrecen servicios al público, incluidas fuentes de datos lícitas. También pueden aplicarse obligaciones de localización de datos al almacén y al modelo. Busca asesoramiento legal para tu caso.
+- Mejorar la recuperación: búsqueda híbrida y reordenación
+- **Si las respuestas fallan, revisa primero la recuperación.** La búsqueda vectorial capta el significado; la búsqueda por palabras clave (BM25) encuentra términos exactos como códigos de error o nombres de producto. La búsqueda híbrida combina ambas.
+- Un reordenador (reranker) es un segundo modelo que puntúa de nuevo los mejores candidatos para que lleguen al prompt los pasajes más útiles. En [pruebas propias de Anthropic](https://www.anthropic.com/news/contextual-retrieval) (septiembre de 2024), añadir contexto a cada fragmento, junto con BM25 y
+- Mide por separado la recuperación y la respuesta: primero si el pasaje correcto aparece arriba y después si la respuesta lo respeta. Sobre modelos de embeddings, consulta [modelos de embeddings para RAG local](/es/power-local-llm/best-embedding-models-local-rag-2026).
+- Mantener la base de conocimiento actualizada y fiable
+- **Un sistema RAG solo está tan al día como su índice.** Cambiar un archivo no tiene efecto hasta que se vuelve a indexar.
+- Reindexa los documentos modificados de forma periódica o al guardarlos y borra los fragmentos de los retirados.
+- Guarda fecha y versión en cada fragmento para preferir lo nuevo y filtrar lo antiguo.
+- Aplica los permisos del usuario al recuperar, para que nadie reciba pasajes de archivos que no puede abrir.
+- Muestra la fuente de cada pasaje en la respuesta para que pueda verificarse.
+- Fija una similitud mínima y responde «no encontrado en la base de conocimiento» si nada la alcanza. 0,7 de similitud coseno es un primer intento habitual, pero las puntuaciones cambian según el modelo de embeddings: calíbrala con tus preguntas.
+- **Comprueba que los pasajes recuperados contienen la respuesta antes de que el modelo escriba.** Añade un umbral de relevancia y una respuesta de «no encontrado». Empieza cerca de 0,7 de similitud coseno y ajústalo con preguntas de prueba.
+- [¿Qué es el prompt engineering?](/es/prompt-engineering/what-is-prompt-engineering)
+- [Inyección de prompts y seguridad](/es/prompt-engineering/prompt-injection-and-security)
+- [Fine-tuning y prompt engineering](/es/prompt-engineering/prompt-engineering-vs-fine-tuning)
+- [RAG local en tus PDF paso a paso](/es/power-local-llm/local-rag-on-your-pdfs-step-by-step)
+- Anthropic (2024). «Introducing Contextual Retrieval». [anthropic.com/news/contextual-retrieval](https://www.anthropic.com/news/contextual-retrieval)
+- Páginas de precios de los proveedores: [Pinecone](https://www.pinecone.io/pricing/), [Weaviate](https://weaviate.io/pricing), [Zilliz Cloud](https://zilliz.com/pricing), [Qdrant](https://qdrant.tech/pricing/)
+- ¿Qué es RAG y cómo funciona?
+- RAG (Retrieval-Augmented Generation) busca en una base de conocimiento los pasajes que encajan con la pregunta y los pasa a un modelo de lenguaje junto con ella. El modelo redacta la respuesta a partir de ese material.
+- Da al modelo texto real y la instrucción de responder solo con él y de decir cuándo falta la respuesta. Esto baja el riesgo de datos inventados, pero no lo elimina.
+- ¿En qué se diferencian RAG y el fine-tuning?
+- RAG añade conocimiento en el momento de la consulta y se actualiza cambiando documentos. El fine-tuning modifica parámetros mediante entrenamiento y sirve para un estilo o comportamiento estable.
+- Sí. Fine-tuning para tono, formato o comportamiento de dominio, y RAG para los hechos actuales.
+- ¿RAG es lo mismo que la búsqueda semántica?
+- No. La búsqueda semántica devuelve pasajes parecidos en significado. RAG la usa como paso de recuperación y después un modelo redacta una respuesta con ellos.
+- Con colecciones grandes o cambiantes, normalmente sí, porque solo se envían los pasajes relevantes. Con pocos documentos cortos, pegarlos enteros puede ser más sencillo.
+- Cualquier modelo que acepte contexto en el prompt puede usarlo, como GPT, Claude, Gemini y modelos abiertos. No todos siguen el contexto igual de bien, así que pruébalo.
+- Sí. Con embeddings locales, un almacén vectorial local y un modelo en Ollama o LM Studio, los datos pueden quedarse en tu equipo. Calcula la memoria con la [calculadora de VRAM](/es/local-llms/vram-calculator-local-llm).
+- ¿Qué tamaño de fragmento conviene?
+- 200–500 palabras con 10–20% de solapamiento es un punto de partida habitual. Los fragmentos muy pequeños pierden contexto y los muy grandes diluyen la coincidencia: pruébalo.
+- ¿Qué es un umbral de relevancia?
+- La similitud mínima para que un pasaje llegue al modelo. 0,7 de similitud coseno es solo un valor inicial, no un porcentaje de acierto, y varía según el modelo de embeddings.
+- ¿Necesito una base de datos vectorial?
+- No siempre. Con pocos documentos puede bastar la búsqueda BM25. La base vectorial ayuda al buscar por significado en colecciones grandes.
+- ¿Qué bases de datos vectoriales se usan para RAG?
+- Pinecone (gestionada), Weaviate, Qdrant y Milvus (código abierto o gestionadas), Chroma (local) y pgvector (PostgreSQL). Consulta la tabla comparativa.
+- ¿Qué pasos tiene un pipeline RAG en producción?
+- Ingestión, fragmentación, embeddings, almacenamiento, embedding de la consulta, búsqueda, reordenación y filtros opcionales, construcción del prompt, generación y respuesta con fuentes.
+- ¿Cuáles son los principales problemas de RAG?
+- La recuperación no encuentra el pasaje correcto, el índice se queda antiguo, el modelo ignora o malinterpreta el contexto y los pasos extra añaden latencia, coste y mantenimiento.
+- ¿Qué hago si la base de conocimiento está desactualizada?
+- Reindexa los archivos cambiados, elimina los retirados, guarda la fecha en cada fragmento y muestra las fuentes para detectar material antiguo.
+- ¿Cómo afecta RAG al coste en tokens?
+- Los pasajes recuperados alargan cada prompt. Es más barato que enviar una colección entera, pero más caro que preguntar sin contexto.
+- ¿Cómo reduzco el riesgo de inyección de prompts en RAG?
+- Trata el texto recuperado como datos y no como órdenes: sepáralo con claridad, limita las fuentes indexadas y las acciones del modelo y revisa las salidas. Ninguna medida protege por completo. Ver [inyección de prompts y seguridad](/es/prompt-engineering/prompt-injection-and-security).
+- ¿RAG cumple el RGPD automáticamente?
+- No. El modelo que responde procesa los fragmentos recuperados; la base legal, los permisos y el envío a proveedores siguen siendo cuestiones que debes revisar.
+- يحل التوليد المُعزَّز بالاسترجاع (RAG) أكبر ثلاثة إخفاقات في النماذج اللغوية الكبيرة المعزولة: المعرفة القديمة، والحقائق المُهلوَسة، وعدم القدرة على الوصول إلى بياناتك الخاصة. من خلال الفصل بين الاسترجاع والتوليد، يمكنك تحديث قاعدة معرفتك دون إعادة التدريب — وتُبقي البيانات الحساسة خارج معاملات النم
+- شرح RAG (التوليد المعزز بالاسترجاع): كيف يعمل الأنبوب ذو المراحل الأربع، واختيار قاعدة البيانات المتجهية، ومقارنة RAG بالضبط الدقيق.
+- عتبة الصلة: تشابه جيب التمام 0.7 قيمة أولية فقط؛ اضبطها وفق نموذج التضمين لديك
+- الخصوصية: تبقى المستندات في مخزنك، لكن المقاطع المسترجعة تُرسل إلى النموذج الذي تستدعيه
+- تحسين الاسترجاع: البحث الهجين وإعادة الترتيب
+- إبقاء قاعدة المعرفة محدَّثة وموثوقة
+- تأكد من أن المقاطع المسترجعة تحتوي الإجابة قبل أن يكتب النموذج. أضف عتبة صلة ورداً بديلاً «غير موجود». ابدأ بنحو 0.7 ثم عدّلها بأسئلة اختبارية.
+- RAG: يتحدث بعد إعادة فهرسة المستندات المعدلة. الضبط الدقيق: ثابت — يتطلب إعادة التدريب للتحديث.
+- RAG: تخزنها أنت؛ والمقاطع تُرسل إلى النموذج المجيب. الضبط الدقيق: تُمتَص في أوزان النموذج بشكل دائم.
+- RAG: يمكن للإجابات ذكر المستندات المصدر. الضبط الدقيق: لا يوجد مصدر واضح للنص المُولَّد.
+- RAG = استرجاع + توليد: يجد المسترجع المقاطع ذات الصلة ويكتب المولّد الإجابة منها بدلاً من الاعتماد على بيانات التدريب وحدها
+- نقطة انطلاق شائعة: شظايا من 200-500 كلمة بتداخل 10-20٪؛ واضبط عتبة التشابه على أسئلة اختبارك
+- يعمل RAG مع النماذج السحابية (GPT وClaude وGemini) ومع النماذج المحلية عبر Ollama أو LM Studio
+- يتحدث بعد إعادة فهرسة المستندات المعدلة
+- تخزنها أنت؛ والمقاطع تُرسل إلى النموذج المجيب
+- يمكن للإجابات ذكر المستندات المصدر
+- **يعتمد اختيار قاعدة البيانات المتجهية على حجم البيانات ومكان تخزينها المطلوب ومقدار العمل التشغيلي الذي تتحمله.** يقارن الجدول ستة خيارات شائعة.
+- الأسعار من صفحات أسعار المزودين بتاريخ 13 ديسمبر 2026 بالدولار الأمريكي. تحقق منها قبل الشراء.
+- بدء سريع وإنتاج بجهد تشغيلي قليل
+- في الخطط المدفوعة (المجانية: أمريكا فقط)
+- Starter مجاني؛ Builder $20 شهرياً؛ Standard من $50
+- استضافة ذاتية أو منطقة سحابية
+- طبقة مجانية؛ Flex من $45 شهرياً
+- تطوير محلي ونماذج أولية ومستندات قليلة
+- مجاني (مفتوح المصدر)؛ Zilliz Cloud بطبقة مجانية
+- استضافة ذاتية أو منطقة سحابية
+- طبقة مجانية؛ السحابة المدفوعة حسب الاستخدام
+- **يُبقي RAG مستنداتك خارج أوزان النموذج، وهذا يفيد حماية البيانات، لكنه لا يجعل النظام ممتثلاً للقانون من تلقاء نفسه.**
+- **الاتحاد الأوروبي / اللائحة العامة لحماية البيانات:** يمكن أن تبقى مستنداتك في بنيتك التحتية، لكن كل مقطع مسترجع يُرسل إلى النموذج الذي يجيب. إذا كان النموذج لدى مزود خارجي واحتوى المقطع بيانات شخصية، فتظل قواعد المعالجة بالنيابة والنقل الدولي سارية (ومنها المادتان 28 و46). تشغيل النموذج على أجهزتك
+- **اليابان:** تطلب الإرشادات الحكومية للذكاء الاصطناعي الشفافية في كيفية إنتاج النتائج. تسجيل المستندات المسترجعة لكل إجابة يتيح مراجعتها لاحقاً.
+- **الصين:** تفرض التدابير المؤقتة لعام 2023 بشأن خدمات الذكاء الاصطناعي التوليدي متطلبات على من يقدمون خدمات للجمهور، منها مشروعية مصادر البيانات. وقد تنطبق أيضاً التزامات توطين البيانات على المخزن والنموذج. اطلب مشورة قانونية لحالتك.
+- تحسين الاسترجاع: البحث الهجين وإعادة الترتيب
+- **عند خطأ الإجابات، افحص الاسترجاع أولاً.** البحث المتجهي يلتقط المعنى، والبحث بالكلمات المفتاحية (BM25) يلتقط المصطلحات الدقيقة مثل رموز الأخطاء وأسماء المنتجات. والبحث الهجين يجمع بينهما.
+- مُعيد الترتيب نموذج ثانٍ يعيد تقييم أفضل المرشحين لتصل المقاطع الأنسب إلى البرومبت. في [اختبارات Anthropic الخاصة](https://www.anthropic.com/news/contextual-retrieval) (سبتمبر 2024) أدت إضافة سياق قصير لكل شظية مع BM25 وإعادة الترتيب إلى خفض حالات فشل الاسترجاع بنسبة 67٪. يقيس الرقم فشل الاسترجاع عل
+- قِس الاسترجاع والإجابة كلاً على حدة: هل المقطع الصحيح في الصدارة، ثم هل تلتزم الإجابة به. لنماذج التضمين راجع [نماذج التضمين لـ RAG المحلي](/ar/power-local-llm/best-embedding-models-local-rag-2026).
+- إبقاء قاعدة المعرفة محدَّثة وموثوقة
+- **حداثة نظام RAG من حداثة فهرسه.** تعديل ملف لا يغيّر شيئاً حتى تعاد فهرسته.
+- أعد فهرسة المستندات المعدَّلة دورياً أو عند الحفظ، واحذف شظايا المستندات المسحوبة.
+- خزّن تاريخاً وإصداراً لكل شظية لتفضيل الأحدث واستبعاد القديم.
+- طبّق صلاحيات المستخدم عند الاسترجاع كي لا يتلقى مقاطع من ملفات لا يحق له فتحها.
+- اعرض مصدر كل مقطع في الإجابة ليمكن التحقق منه.
+- حدد حداً أدنى للتشابه وأجب «غير موجود في قاعدة المعرفة» إذا لم يبلغه شيء. تشابه 0.7 محاولة أولى شائعة، لكن القيم تختلف بين نماذج التضمين، فاضبطها على أسئلتك.
+- **تأكد من أن المقاطع المسترجعة تحتوي الإجابة قبل أن يكتب النموذج.** أضف عتبة صلة ورداً بديلاً «غير موجود». ابدأ بنحو 0.7 ثم عدّلها بأسئلة اختبارية.
+- [ما هي هندسة البرومبت؟](/ar/prompt-engineering/what-is-prompt-engineering)
+- [حقن البرومبت والأمان](/ar/prompt-engineering/prompt-injection-and-security)
+- [الضبط الدقيق وهندسة البرومبت](/ar/prompt-engineering/prompt-engineering-vs-fine-tuning)
+- [RAG محلي على ملفات PDF خطوة بخطوة](/ar/power-local-llm/local-rag-on-your-pdfs-step-by-step)
+- Anthropic (2024). «Introducing Contextual Retrieval». [anthropic.com/news/contextual-retrieval](https://www.anthropic.com/news/contextual-retrieval)
+- صفحات أسعار المزودين: [Pinecone](https://www.pinecone.io/pricing/)، [Weaviate](https://weaviate.io/pricing)، [Zilliz Cloud](https://zilliz.com/pricing)، [Qdrant](https://qdrant.tech/pricing/)
+- يبحث RAG (التوليد المعزز بالاسترجاع) في قاعدة معرفة عن مقاطع تطابق السؤال، ويمررها مع السؤال إلى نموذج لغوي يكتب الإجابة منها.
+- يقدم للنموذج نصاً حقيقياً ويطلب منه الإجابة منه فقط والتصريح عند غيابها. يقل خطر الاختلاق ولا يزول.
+- يضيف RAG المعرفة وقت الاستعلام ويُحدَّث بتغيير المستندات. أما الضبط الدقيق فيغيّر معاملات النموذج بالتدريب ويناسب أسلوباً أو سلوكاً ثابتاً.
+- هل يمكن الجمع بين RAG والضبط الدقيق؟
+- نعم. الضبط الدقيق للأسلوب والتنسيق وسلوك المجال، وRAG للحقائق الحالية.
+- هل RAG هو البحث الدلالي نفسه؟
+- لا. يعيد البحث الدلالي مقاطع متقاربة المعنى، ويستخدمه RAG خطوةً للاسترجاع ثم يكتب نموذج إجابة منها.
+- مع المجموعات الكبيرة أو المتغيرة غالباً نعم لأنه يرسل المقاطع ذات الصلة فقط. ومع مستندات قصيرة قليلة قد يكون لصقها كاملة أبسط.
+- أي نموذج يقبل سياقاً في البرومبت يستطيع استخدامه، مثل GPT وClaude وGemini والنماذج المفتوحة. يختلف التزامها بالسياق فاختبرها.
+- هل يمكن تشغيل RAG مع نماذج محلية مثل Ollama؟
+- نعم. بتضمينات محلية ومخزن متجهي محلي ونموذج في Ollama أو LM Studio يمكن أن تبقى البيانات على جهازك. قدّر الذاكرة بـ [حاسبة VRAM](/ar/local-llms/vram-calculator-local-llm).
+- 200-500 كلمة بتداخل 10-20٪ بداية شائعة. الصغيرة جداً تفقد السياق والكبيرة جداً تُضعف المطابقة، فاختبر.
+- أدنى تشابه يلزم ليصل المقطع إلى النموذج. قيمة 0.7 أولية فقط وليست نسبة صحة، وتختلف بين نماذج التضمين.
+- هل أحتاج إلى قاعدة بيانات متجهية؟
+- ليس دائماً. قد يكفي بحث BM25 للمجموعات الصغيرة، وتفيد القاعدة المتجهية عند البحث بالمعنى في مجموعات كبيرة.
+- ما قواعد البيانات المتجهية الشائعة لـ RAG؟
+- Pinecone (مُدارة)، وWeaviate وQdrant وMilvus (مفتوحة المصدر أو مُدارة)، وChroma (محلية)، وpgvector (PostgreSQL). انظر جدول المقارنة.
+- ما خطوات أنبوب RAG في الإنتاج؟
+- الاستيعاب، التقطيع، التضمين، التخزين، تضمين الاستعلام، البحث، إعادة ترتيب وتصفية اختيارية، بناء البرومبت، التوليد، ثم إجابة بمصادرها.
+- عدم العثور على المقطع الصحيح، وتقادم الفهرس، وتجاهل النموذج للسياق أو سوء قراءته، وما تضيفه الخطوات من زمن وكلفة وصيانة.
+- ماذا أفعل إذا كانت قاعدة المعرفة قديمة؟
+- أعد فهرسة الملفات المعدلة واحذف المسحوبة وأضف تاريخاً لكل شظية واعرض المصادر لاكتشاف القديم.
+- كيف يؤثر RAG في كلفة الرموز؟
+- المقاطع المسترجعة تطيل كل برومبت. هذا أرخص من إرسال مجموعة كاملة، وأغلى من السؤال دون سياق.
+- كيف أقلل خطر حقن البرومبت في RAG؟
+- تعامل مع النص المسترجع على أنه بيانات لا أوامر: افصله بوضوح، وقيّد المصادر المفهرسة وما يستطيع النموذج تنفيذه، وراجع المخرجات. لا يمنعه إجراء واحد تماماً. انظر [حقن البرومبت والأمان](/ar/prompt-engineering/prompt-injection-and-security).
+- هل يمتثل RAG تلقائياً للائحة حماية البيانات؟
+- لا. النموذج المجيب يعالج المقاطع المسترجعة، فيجب التحقق من الأساس القانوني والصلاحيات والإرسال إلى المزودين.
+- A Geração Aumentada por Recuperação (RAG) resolve as três maiores falhas dos LLMs isolados: conhecimento desatualizado, fatos alucinados e incapacidade de acessar os seus dados privados. Ao separar a recuperação da geração, você atualiza sua base de conhecimento sem retreinar — e mantém dados sensív
+- Limiar de relevância: 0,7 de similaridade de cosseno é só um valor inicial; calibre para o seu modelo de embeddings
+- Privacidade: os documentos ficam no seu próprio armazenamento, mas os trechos recuperados vão para o modelo chamado
+- Melhorando a recuperação: busca híbrida e reranking
+- Mantendo a base de conhecimento atual e confiável
+- Verifique se os trechos recuperados contêm a resposta antes de o modelo escrever. Adicione um limiar de relevância e uma resposta de "não encontrado". Comece perto de 0,7 de cosseno e ajuste com perguntas de teste.
+- RAG: Atualizado após reindexar os documentos alterados. Fine-tuning: estático — requer retreinamento para atualizar.
+- RAG: Ficam com você; os trechos vão ao modelo que responde. Fine-tuning: absorvidos nos pesos do modelo permanentemente.
+- RAG: As respostas podem citar os documentos fonte. Fine-tuning: sem proveniência clara para o texto gerado.
+- RAG = recuperação + geração: um recuperador encontra trechos relevantes e um gerador escreve a resposta a partir deles, sem depender só do treinamento
+- Um ponto de partida comum são fragmentos de 200–500 palavras com 10–20% de sobreposição; calibre o limiar de similaridade com suas perguntas de teste
+- RAG funciona com modelos na nuvem (GPT, Claude, Gemini) e com modelos locais via Ollama ou LM Studio
+- Isso é diferente de uma chamada simples a um modelo de linguagem, em que o modelo responde apenas a partir de seus parâmetros internos. No RAG, o modelo "lê" contexto atualizado toda vez que você faz uma pergunta. RAG é uma arquitetura comum para sistemas de IA empresarial que precisam responder a p
+- Atualizado após reindexar os documentos alterados
+- Ficam com você; os trechos vão ao modelo que responde
+- As respostas podem citar os documentos fonte
+- **A escolha do banco vetorial depende do volume, de onde os dados precisam ficar e de quanto trabalho de operação você quer assumir.** A tabela compara seis opções muito usadas.
+- Preços conforme as páginas oficiais de cada fornecedor em 13 de dezembro de 2026, em dólares. Confira antes de contratar.
+- Início rápido, produção com pouca operação
+- Planos pagos (Starter: só EUA)
+- Starter grátis; Builder US$ 20/mês; Standard de US$ 50/mês
+- Esquema flexível, busca híbrida
+- Auto-hospedado ou região na nuvem
+- Plano grátis; Flex a partir de US$ 45/mês
+- Desenvolvimento local, protótipos, poucos documentos
+- Cargas empresariais muito grandes
+- Auto-hospedado; ver regiões Zilliz
+- Grátis (open source); Zilliz Cloud tem plano grátis
+- Busca vetorial com filtros
+- Auto-hospedado ou região na nuvem
+- Plano grátis; nuvem paga por uso
+- Equipes que já usam PostgreSQL
+- **RAG mantém seus documentos fora dos pesos do modelo, o que ajuda na proteção de dados, mas não torna um sistema conforme por si só.**
+- **Brasil (LGPD):** os documentos podem ficar na sua infraestrutura, mas cada trecho recuperado é enviado ao modelo que responde. Se o modelo for de um provedor externo e o trecho tiver dados pessoais, as regras da LGPD sobre operadores e transferência internacional continuam valendo. Rodar o modelo 
+- **UE / RGPD:** o mesmo vale para o RGPD, inclusive os art. 28 e 46. Para sistemas de alto risco, o Regulamento de IA da UE exige documentação técnica; um acervo versionado pode alimentá-la, mas não a substitui.
+- **Japão e China:** as diretrizes japonesas de IA pedem transparência sobre como os resultados são produzidos. As medidas provisórias chinesas de 2023 impõem requisitos a serviços oferecidos ao público, incluindo fontes de dados lícitas, e podem existir obrigações de localização de dados.
+- Melhorando a recuperação: busca híbrida e reranking
+- **Se as respostas estiverem erradas, olhe primeiro a recuperação.** A busca vetorial capta o sentido; a busca por palavra-chave (BM25) acha termos exatos, como códigos de erro ou nomes de produto. A busca híbrida combina as duas.
+- Um reranker é um segundo modelo que reavalia os melhores candidatos para que os trechos mais úteis entrem no prompt. Em [testes da própria Anthropic](https://www.anthropic.com/news/contextual-retrieval) (setembro de 2024), adicionar contexto a cada fragmento, com BM25 e reranking, reduziu em 67% as 
+- Meça recuperação e resposta separadamente: primeiro se o trecho certo aparece no topo, depois se a resposta o segue. Sobre embeddings, veja [modelos de embeddings para RAG local](/pt/power-local-llm/best-embedding-models-local-rag-2026).
+- Mantendo a base de conhecimento atual e confiável
+- **Um sistema RAG só é tão atual quanto o índice.** Alterar um arquivo não muda nada até ele ser indexado de novo.
+- Reindexe documentos alterados periodicamente ou ao salvar e apague os fragmentos dos retirados.
+- Guarde data e versão em cada fragmento para priorizar o novo e filtrar o antigo.
+- Aplique as permissões do usuário na recuperação, para ninguém receber trechos de arquivos que não pode abrir.
+- Mostre a fonte de cada trecho na resposta para permitir a conferência.
+- Defina uma similaridade mínima e responda "não encontrado na base" se nada a atingir. 0,7 de cosseno é uma primeira tentativa comum, mas as pontuações mudam conforme o modelo de embeddings: calibre com suas perguntas.
+- **Verifique se os trechos recuperados contêm a resposta antes de o modelo escrever.** Adicione um limiar de relevância e uma resposta de "não encontrado". Comece perto de 0,7 de cosseno e ajuste com perguntas de teste.
+- [O que é prompt engineering?](/pt/prompt-engineering/what-is-prompt-engineering)
+- [Injeção de prompt e segurança](/pt/prompt-engineering/prompt-injection-and-security)
+- [Fine-tuning e prompt engineering](/pt/prompt-engineering/prompt-engineering-vs-fine-tuning)
+- [RAG local nos seus PDFs passo a passo](/pt/power-local-llm/local-rag-on-your-pdfs-step-by-step)
+- Anthropic (2024). "Introducing Contextual Retrieval". [anthropic.com/news/contextual-retrieval](https://www.anthropic.com/news/contextual-retrieval)
+- Páginas de preços dos fornecedores: [Pinecone](https://www.pinecone.io/pricing/), [Weaviate](https://weaviate.io/pricing), [Zilliz Cloud](https://zilliz.com/pricing), [Qdrant](https://qdrant.tech/pricing/)
+- O que é RAG e como funciona?
+- RAG (Retrieval-Augmented Generation) busca em uma base de conhecimento os trechos ligados à pergunta e os entrega junto com ela a um modelo de linguagem, que escreve a resposta com esse material.
+- O modelo recebe texto real e a instrução de responder só com ele e avisar quando faltar a resposta. O risco de invenção diminui, mas não desaparece.
+- Qual a diferença entre RAG e fine-tuning?
+- O RAG acrescenta conhecimento na hora da consulta e é atualizado trocando documentos. O fine-tuning altera parâmetros por treinamento e serve para estilo ou comportamento estável.
+- Sim. Fine-tuning para tom, formato ou comportamento de domínio e RAG para os fatos atuais.
+- RAG é o mesmo que busca semântica?
+- Não. A busca semântica devolve trechos parecidos em sentido. O RAG a usa na recuperação e depois um modelo redige a resposta a partir deles.
+- RAG é melhor que uma janela de contexto grande?
+- Em acervos grandes ou que mudam, geralmente sim, pois só os trechos relevantes são enviados. Para poucos documentos curtos, colar tudo pode ser mais simples.
+- O RAG funciona com qualquer modelo?
+- Qualquer modelo que aceite contexto no prompt pode usá-lo, como GPT, Claude, Gemini e modelos abertos. A fidelidade ao contexto varia, então teste.
+- Sim. Com embeddings locais, armazenamento vetorial local e um modelo no Ollama ou LM Studio, os dados podem ficar na sua máquina. Calcule a memória na [calculadora de VRAM](/pt/local-llms/vram-calculator-local-llm).
+- Qual tamanho de fragmento usar?
+- 200–500 palavras com 10–20% de sobreposição é um começo comum. Muito pequeno perde contexto; muito grande dilui a correspondência. Teste.
+- O que é um limiar de relevância?
+- A similaridade mínima para um trecho chegar ao modelo. 0,7 de cosseno é só um valor inicial, não uma porcentagem de acerto, e varia conforme o modelo de embeddings.
+- Preciso de um banco de dados vetorial?
+- Nem sempre. Para poucos documentos, a busca BM25 pode bastar. O banco vetorial ajuda a buscar por sentido em acervos grandes.
+- Quais bancos vetoriais são usados em RAG?
+- Pinecone (gerenciado), Weaviate, Qdrant e Milvus (open source ou gerenciados), Chroma (local) e pgvector (PostgreSQL). Veja a tabela comparativa.
+- Quais as etapas de um pipeline RAG em produção?
+- Ingestão, fragmentação, embeddings, armazenamento, embedding da consulta, busca, reranking e filtros opcionais, montagem do prompt, geração e resposta com fontes.
+- Quais os principais problemas do RAG?
+- A recuperação não acha o trecho certo, o índice envelhece, o modelo ignora ou lê mal o contexto, e as etapas extras somam latência, custo e manutenção.
+- E se a base de conhecimento estiver desatualizada?
+- Reindexe os arquivos alterados, remova os retirados, date cada fragmento e mostre as fontes para identificar material antigo.
+- Como o RAG afeta o custo em tokens?
+- Os trechos recuperados alongam cada prompt. Sai mais barato que enviar um acervo inteiro, mas mais caro que perguntar sem contexto.
+- Como reduzir o risco de injeção de prompt no RAG?
+- Trate o texto recuperado como dado, não como ordem: separe-o com clareza, limite fontes indexadas e ações do modelo e revise as saídas. Nenhuma medida protege totalmente. Veja [injeção de prompt e segurança](/pt/prompt-engineering/prompt-injection-and-security).
+- RAG é automaticamente conforme à LGPD?
+- Não. O modelo que responde processa os trechos recuperados; base legal, permissões e envio a provedores ainda precisam ser verificados.
+- RAG (Retrieval-Augmented Generation) résout les trois plus grands défauts des LLMs isolés : connaissances obsolètes, hallucinations et incapacité à accéder à vos données privées. En découplant la récupération et la génération, vous mettez à jour votre base de connaissances sans réentraîner — et gard
+- Seuil de pertinence : 0,7 de similarité cosinus n\'est qu\'une valeur de départ, à calibrer pour votre modèle d\'embedding
+- Confidentialité : les documents restent dans votre stockage, mais les extraits retrouvés partent vers le modèle appelé
+- Améliorer la récupération : recherche hybride et reranking
+- Garder la base de connaissances à jour et fiable
+- Vérifiez que les passages retrouvés contiennent la réponse avant la rédaction. Ajoutez un seuil de pertinence et une réponse « introuvable ». Partez d\'environ 0,7 de similarité cosinus puis ajustez avec des questions de test.
+- RAG : À jour après réindexation des documents modifiés. Fine-Tuning : statique — réentraînement nécessaire.
+- RAG : Stockées chez vous ; les extraits vont au modèle. Fine-Tuning : absorbées dans les poids du modèle.
+- RAG : Les réponses peuvent citer les sources. Fine-Tuning : pas de provenance claire.
+- RAG = récupération + génération : un retriever trouve les passages utiles et un générateur rédige la réponse à partir d\'eux, sans se limiter à son entraînement
+- Point de départ courant : des fragments de 200–500 mots avec 10–20 % de chevauchement ; calibrez le seuil de similarité sur vos questions de test
+- RAG fonctionne avec les modèles cloud (GPT, Claude, Gemini) et les modèles locaux via Ollama ou LM Studio
+- Lorsque les documents que vous voulez interroger ne peuvent pas quitter votre infrastructure, le pipeline RAG complet peut s\'exécuter sur votre propre matériel. Pour l\'architecture sous le RGPD, la journalisation d\'audit et les schémas de déploiement, voir [RAG local pour les données métier](/fr/
+- Beaucoup d\'échecs RAG viennent de la récupération : mauvais documents ou aucun au-dessus du seuil. Testez d\'abord le retriever seul avec des questions représentatives.
+- À jour après réindexation des documents modifiés
+- Stockées chez vous ; les extraits vont au modèle
+- Les réponses peuvent citer les sources
+- **Le choix d\'une base vectorielle dépend de votre volume, du lieu où les données doivent rester et du travail d\'exploitation que vous acceptez.** Le tableau compare six options répandues.
+- Prix relevés sur les pages tarifaires des éditeurs au 13 décembre 2026, en dollars. Vérifiez-les avant de souscrire.
+- Démarrage rapide, production avec peu d\'exploitation
+- Offres payantes (Starter : États-Unis)
+- Starter gratuit ; Builder 20 $/mois ; Standard dès 50 $/mois
+- Schéma flexible, recherche hybride
+- Auto-hébergé ou région cloud
+- Offre gratuite ; Flex dès 45 $/mois
+- Développement local, prototypes, petits corpus
+- Très gros volumes d\'entreprise
+- Auto-hébergé ; voir régions Zilliz
+- Gratuit (open source) ; offre gratuite Zilliz Cloud
+- Recherche vectorielle filtrée
+- Auto-hébergé ou région cloud
+- Offre gratuite ; cloud payant à l\'usage
+- Équipes déjà sur PostgreSQL
+- Gratuit (extension PostgreSQL)
+- Les modèles diffèrent dans leur fidélité au contexte retrouvé et dans leur propension à répondre « absent des documents ». Posez les mêmes questions à plusieurs modèles avec PromptQuorum et comparez les réponses à vos sources.
+- **RAG garde vos documents hors des poids du modèle, ce qui aide à protéger les données, mais ne rend pas un système conforme à lui seul.**
+- **UE / RGPD :** vos documents peuvent rester dans votre infrastructure, mais chaque extrait retrouvé est envoyé au modèle qui répond. Si ce modèle est chez un prestataire externe et que l\'extrait contient des données personnelles, les règles sur la sous-traitance et les transferts (notamment les ar
+- **Japon :** les lignes directrices publiques sur l\'IA demandent de la transparence sur la façon dont les résultats assistés par IA sont produits. Journaliser les documents retrouvés pour chaque réponse permet de le vérifier.
+- **Chine :** les mesures provisoires de 2023 sur les services d\'IA générative imposent des exigences aux services destinés au public, dont des sources de données licites. Des obligations de localisation peuvent aussi viser le stockage et le modèle. Demandez un conseil juridique pour votre cas.
+- Améliorer la récupération : recherche hybride et reranking
+- **Quand les réponses sont fausses, regardez d\'abord la récupération.** La recherche vectorielle saisit le sens ; la recherche par mots-clés (BM25) retrouve les termes exacts comme un code d\'erreur ou un nom de produit. La recherche hybride combine les deux.
+- Un reranker est un second modèle qui renote les meilleurs candidats pour que les passages les plus utiles entrent dans le prompt. Dans les [tests d\'Anthropic](https://www.anthropic.com/news/contextual-retrieval) (septembre 2024), ajouter du contexte à chaque fragment, avec BM25 et reranking, a rédu
+- Mesurez séparément la récupération et la réponse : d\'abord la présence du bon passage en tête, puis la fidélité de la réponse. Pour les embeddings, voir [les modèles d\'embedding pour le RAG local](/fr/power-local-llm/best-embedding-models-local-rag-2026).
+- Garder la base de connaissances à jour et fiable
+- **Un système RAG n\'est pas plus à jour que son index.** Modifier un fichier n\'a aucun effet tant qu\'il n\'est pas réindexé.
+- Réindexez les documents modifiés régulièrement ou à l\'enregistrement et supprimez les fragments des documents retirés.
+- Conservez date et version pour chaque fragment afin de privilégier le récent et filtrer l\'ancien.
+- Appliquez les droits de l\'utilisateur à la récupération pour ne jamais livrer un passage d\'un fichier interdit.
+- Affichez la source de chaque passage dans la réponse pour permettre la vérification.
+- Fixez une similarité minimale et répondez « introuvable dans la base » si rien ne l\'atteint. 0,7 de similarité cosinus est un premier essai courant, mais les scores varient selon le modèle d\'embedding : calibrez avec vos questions.
+- **Vérifiez que les passages retrouvés contiennent la réponse avant la rédaction.** Ajoutez un seuil de pertinence et une réponse « introuvable ». Partez d\'environ 0,7 de similarité cosinus puis ajustez avec des questions de test.
+- Anthropic (2024). « Introducing Contextual Retrieval ». [anthropic.com/news/contextual-retrieval](https://www.anthropic.com/news/contextual-retrieval)
+- Pages tarifaires des éditeurs : [Pinecone](https://www.pinecone.io/pricing/), [Weaviate](https://weaviate.io/pricing), [Zilliz Cloud](https://zilliz.com/pricing), [Qdrant](https://qdrant.tech/pricing/)
+- Qu\'est-ce que RAG et comment ça fonctionne ?
+- RAG (Retrieval-Augmented Generation) cherche dans une base de connaissances les passages liés à la question et les transmet avec elle à un modèle de langage, qui rédige la réponse à partir de ces éléments.
+- Le modèle reçoit du texte réel et la consigne de ne répondre qu\'à partir de lui et de signaler les manques. Le risque d\'invention baisse sans disparaître.
+- Quelle différence entre RAG et fine-tuning ?
+- RAG ajoute des connaissances au moment de la requête et se met à jour via les documents. Le fine-tuning modifie les paramètres par entraînement et convient à un style ou un comportement stable.
+- Peut-on combiner RAG et fine-tuning ?
+- Oui. Fine-tuning pour le ton, le format ou le métier, RAG pour les faits actuels.
+- RAG et recherche sémantique, est-ce pareil ?
+- Non. La recherche sémantique renvoie des passages proches par le sens. RAG s\'en sert pour récupérer, puis un modèle rédige une réponse à partir d\'eux.
+- RAG vaut-il mieux qu\'une grande fenêtre de contexte ?
+- Pour de gros corpus changeants, le plus souvent oui, car seuls les passages utiles sont envoyés. Pour quelques documents courts, les coller en entier peut suffire.
+- RAG fonctionne-t-il avec tous les modèles ?
+- Tout modèle acceptant du contexte dans le prompt peut l\'utiliser : GPT, Claude, Gemini ou modèles ouverts. Leur fidélité au contexte varie, donc testez.
+- Peut-on faire du RAG avec des LLM locaux comme Ollama ?
+- Oui. Avec des embeddings locaux, un stockage vectoriel local et un modèle dans Ollama ou LM Studio, les données peuvent rester sur votre machine. Estimez la mémoire avec le [calculateur de VRAM](/fr/local-llms/vram-calculator-local-llm).
+- Quelle taille de fragment choisir ?
+- 200–500 mots avec 10–20 % de chevauchement est un départ courant. Trop petit, on perd le contexte ; trop grand, la correspondance se dilue. Testez.
+- Qu\'est-ce qu\'un seuil de pertinence ?
+- La similarité minimale pour qu\'un passage parvienne au modèle. 0,7 en cosinus n\'est qu\'une valeur de départ, pas un pourcentage d\'exactitude, et elle dépend du modèle d\'embedding.
+- Faut-il une base de données vectorielle ?
+- Pas toujours. Pour un petit corpus, la recherche BM25 peut suffire. La base vectorielle aide à chercher par le sens dans de grands volumes.
+- Quelles bases vectorielles pour RAG ?
+- Pinecone (géré), Weaviate, Qdrant et Milvus (open source ou gérés), Chroma (local) et pgvector (PostgreSQL). Voir le tableau comparatif.
+- Quelles sont les étapes d\'un pipeline RAG en production ?
+- Ingestion, découpage, embeddings, stockage, embedding de la requête, recherche, reranking et filtres facultatifs, construction du prompt, génération et réponse sourcée.
+- Quels sont les principaux problèmes de RAG ?
+- Le bon passage n\'est pas trouvé, l\'index vieillit, le modèle ignore ou lit mal le contexte, et les étapes ajoutées coûtent en latence, argent et maintenance.
+- Que faire si la base de connaissances est périmée ?
+- Réindexez les fichiers modifiés, retirez les obsolètes, datez chaque fragment et affichez les sources pour repérer l\'ancien.
+- Quel effet de RAG sur le coût en tokens ?
+- Les passages retrouvés allongent chaque prompt. C\'est moins cher que d\'envoyer tout un corpus, mais plus que de poser la question sans contexte.
+- Comment limiter l\'injection de prompts avec RAG ?
+- Traitez le texte retrouvé comme des données et non des ordres : séparez-le, limitez les sources indexées et les actions du modèle, contrôlez les sorties. Aucune mesure ne protège totalement. Voir [injection de prompts et sécurité](/fr/prompt-engineering/prompt-injection-and-security).
+- RAG est-il automatiquement conforme au RGPD ?
+- Non. Le modèle qui répond traite les extraits retrouvés ; base légale, droits d\'accès et envoi à un prestataire restent à vérifier.
+- Retrieval-Augmented Generation（RAG）は、スタンドアロン LLM の3つの最大の欠点を解決します：知識の陳腐化、ハルシネーション（幻覚）、プライベートデータへのアクセス不可。検索と生成を分離することで、再トレーニングなしに知識ベースを更新できます。また、機密データはモデルパラメータから完全に遮断されます。RAGは、非公開や最新の文書をもとに回答する必要がある業務向けAIでよく使われるアーキテクチャです。
+- 関連性しきい値：コサイン類似度0.7は出発点にすぎません。使う埋め込みモデルに合わせて調整します
+- プライバシー：文書は自社の保存先に残りますが、検索された抜粋は呼び出すモデルに送られます
+- 生成の前に、検索した箇所に答えが含まれるか確認します。 関連性しきい値と「見つかりません」の応答を用意します。コサイン類似度0.7前後から始め、テスト質問で調整してください。
+- RAG：変更文書を再索引すると反映。ファインチューニング：静的—更新に再トレーニング必要。
+- RAG：保存は自社、抜粋は回答モデルに送信。ファインチューニング：モデル重みに永続的に吸収。
+- RAG：回答に出典文書を示せる。ファインチューニング：生成テキストに明確な出処なし。
+- RAG = 検索 + 生成：検索側が関連する箇所を探し、生成側がそれをもとに回答を書きます。学習データだけに頼りません
+- よくある出発点は200〜500語のチャンクと10〜20%の重複です。類似度しきい値は自分のテスト質問で調整します
+- RAGはクラウドモデル（GPT、Claude、Gemini）でも、OllamaやLM Studioのローカルモデルでも使えます
+- 取得したい文書がインフラ外に出せない場合、RAG パイプライン全体を自分のハードウェアで動かすことができます。GDPR を踏まえたアーキテクチャ、監査ログ、デプロイパターンについては、[業務データのためのローカル RAG](/ja/power-local-llm/local-rag-for-private-business-data)を参照してください。
+- RAGの失敗の多くは検索で起きます。誤った文書が返る、しきい値を超える文書がない、などです。全体を評価する前に、代表的な質問で検索だけを試してください。
+- **ベクトルデータベースは、規模、データの置き場所の要件、自分で担う運用の量で選びます。** 表はよく使われる6つの選択肢を比較しています。
+- 価格は各社の料金ページ（2026年12月13日時点、米ドル）によります。契約前にご確認ください。
+- Starter無料、Builder月$20、Standard月$50から
+- 無料（オープンソース）、Zilliz Cloudに無料枠
+- モデルによって、検索された文脈にどれだけ忠実か、「文書にありません」と答えやすいかが違います。PromptQuorumで同じ質問を複数のモデルに投げ、回答を情報源と照らし合わせてください。
+- **RAGは文書をモデルの重みに取り込まないためデータ保護に役立ちますが、それだけで法令に適合するわけではありません。**
+- **EU / GDPR：** 文書は自社インフラに置けますが、検索された抜粋は回答するモデルに送られます。そのモデルが外部事業者のもので抜粋に個人データが含まれる場合、委託先や域外移転の規定（第28条、第46条など）は引き続き適用されます。自社ハードウェアでモデルを動かせばこの送信は生じません。高リスクシステムにはEU AI法が技術文書を求めます。版管理した文書群は材料になりますが、代わりにはなりません。
+- **日本：** 政府のAIガイドラインは、AIを使った結果がどう作られたかの透明性を求めています。回答ごとに検索した文書を記録すれば、後から確認できます。
+- **中国：** 生成AIサービスに関する2023年の暫定弁法は、一般向けサービスの提供者に、適法なデータ源などの要件を課しています。保存先やモデルにデータの国内保管義務がかかる場合もあります。個別の法律相談を受けてください。
+- **回答がおかしいときは、まず検索を確認します。** ベクトル検索は意味を、キーワード検索（BM25）はエラーコードや製品名などの正確な語を拾います。ハイブリッド検索は両方を使います。
+- リランカーは上位候補を採点し直す第2のモデルで、より適切な箇所をプロンプトに入れます。[Anthropic社の自社テスト](https://www.anthropic.com/news/contextual-retrieval)（2024年9月）では、各チャンクに短い文脈を付け、BM25とリランキングを併用すると検索失敗が67%減りました。これは同社のテストデータでの検索失敗の数値で、ハルシネーションの削減率ではありません。結果は環境で変わります。
+- 検索と回答は分けて測ります。まず正しい箇所が上位にあるか、次に回答がそれに沿うかを確認します。埋め込みモデルは[ローカルRAG向け埋め込みモデル](/ja/power-local-llm/best-embedding-models-local-rag-2026)をご覧ください。
+- **RAGの鮮度は索引の鮮度で決まります。** ファイルを直しても、索引し直すまで回答は変わりません。
+- 更新された文書は定期的か保存時に再索引し、取り下げた文書のチャンクは削除します。
+- チャンクごとに日付と版を持たせ、新しいものを優先し古いものを除外します。
+- 検索時に利用者の権限を適用し、開けないファイルの内容が渡らないようにします。
+- 回答に各箇所の出典を表示し、確認できるようにします。
+- 最低類似度を決め、届くものがなければ「ナレッジベースに見つかりません」と返します。コサイン類似度0.7はよくある初期値ですが、数値は埋め込みモデルによって違うため、自分の質問で調整してください。
+- **生成の前に、検索した箇所に答えが含まれるか確認します。** 関連性しきい値と「見つかりません」の応答を用意します。コサイン類似度0.7前後から始め、テスト質問で調整してください。
+- Anthropic（2024年）「Introducing Contextual Retrieval」[anthropic.com/news/contextual-retrieval](https://www.anthropic.com/news/contextual-retrieval)
+- 各社の料金ページ：[Pinecone](https://www.pinecone.io/pricing/)、[Weaviate](https://weaviate.io/pricing)、[Zilliz Cloud](https://zilliz.com/pricing)、[Qdrant](https://qdrant.tech/pricing/)
+- RAG（検索拡張生成）は、ナレッジベースから質問に合う箇所を探し、質問と一緒に言語モデルへ渡します。モデルはその内容をもとに回答します。
+- RAGはどうやってハルシネーションを減らしますか？
+- 実際の原文を渡し、その範囲で答え、ない場合はそう伝えるよう指示します。作り話のリスクは下がりますが、なくなりません。
+- RAGは質問時に知識を加え、文書の差し替えで更新します。ファインチューニングは学習でパラメータを変え、一貫した文体や振る舞いに向きます。
+- できます。口調や形式、専門的な振る舞いはファインチューニング、最新の事実はRAGで補います。
+- 違います。意味検索は意味の近い箇所を返します。RAGはそれを検索段階に使い、モデルが回答文を作ります。
+- 大きなコンテキストウィンドウよりRAGが良いですか？
+- 大量や変化する文書では、関連箇所だけ送るため多くの場合有利です。短い文書が少しなら、全文を貼る方が簡単なこともあります。
+- プロンプトの文脈を受け取れるモデルなら使えます。GPT、Claude、Gemini、公開モデルなどです。忠実さは異なるので試してください。
+- OllamaなどのローカルLLMでRAGを使えますか？
+- 使えます。ローカルの埋め込み、ベクトル保存先、OllamaやLM Studioのモデルを使えば、データを手元に置けます。必要メモリは[VRAM計算ツール](/ja/local-llms/vram-calculator-local-llm)で確認できます。
+- 200〜500語と10〜20%の重複がよくある出発点です。小さすぎると文脈が失われ、大きすぎると一致がぼやけます。
+- 箇所がモデルに渡るための最低類似度です。コサイン類似度0.7は初期値にすぎず、正解率ではなく、埋め込みモデルで異なります。
+- 必須ではありません。少量ならBM25のキーワード検索で足りる場合があります。大量の文書を意味で探すときに役立ちます。
+- Pinecone（マネージド）、Weaviate、Qdrant、Milvus（オープンソースまたはマネージド）、Chroma（ローカル）、pgvector（PostgreSQL）です。比較表をご覧ください。
+- 取り込み、分割、埋め込み、保存、質問の埋め込み、検索、必要に応じたリランキングと絞り込み、プロンプト作成、生成、出典付き回答です。
+- 正しい箇所が検索されない、索引が古くなる、モデルが文脈を無視や誤読する、手順が増えて遅延・費用・保守が増える、などです。
+- 変更ファイルを再索引し、廃止分を削除し、チャンクに日付を持たせ、出典を表示して古い内容に気づけるようにします。
+- 検索した箇所の分だけプロンプトが長くなります。大量の文書を丸ごと送るより安く、文脈なしの質問より高くなります。
+- RAGのプロンプトインジェクションのリスクはどう下げますか？
+- 検索した文章は命令ではなくデータとして扱い、区切りを明確にし、索引対象とモデルの操作を制限し、出力を確認します。単独で防ぎ切る方法はありません。[プロンプトインジェクション対策](/ja/prompt-engineering/prompt-injection-and-security)もご覧ください。
+- いいえ。回答するモデルが抜粋を処理するため、法的根拠、アクセス権、事業者への送信は別途確認が必要です。
+- 检索增强生成（RAG）解决了独立LLM的三大核心缺陷：知识陈旧、幻觉生成和无法访问私有数据。通过分离检索和生成，你可以在无需重新训练的情况下更新知识库，同时将敏感数据排除在模型参数之外。对于需要基于私有或最新文档作答的企业AI，RAG是一种常见架构。
+- 相关性阈值：余弦相似度0.7只是起始值，需针对你的嵌入模型校准
+- 隐私：文档留在你自己的存储中，但检索到的片段会发送给所调用的模型
+- 在模型作答前确认检索到的段落确实包含答案。 加入相关性阈值和“未找到”的兜底回复。从0.7左右的余弦相似度开始，再用测试问题调整。
+- RAG：改动文档重新索引后生效。微调：静态—需要重新训练更新。
+- RAG：由你保存；检索片段会发给作答模型。微调：永久吸收到模型权重中。
+- RAG：答案可标注来源文档。微调：生成文本无明确来源。
+- RAG = 检索 + 生成：检索器找到相关段落，生成器据此写出答案，而不只依赖训练数据
+- 常见起点是200–500字的分块加10–20%重叠；相似度阈值请用自己的测试问题校准
+- RAG可用于云端模型（GPT、Claude、Gemini），也可用于通过Ollama或LM Studio运行的本地模型
+- 当您要检索的文档不能离开自己的基础设施时，整条 RAG 管线都可以在自己的硬件上运行。要查看 GDPR 下的架构、审计日志和部署模式，请参阅[面向企业数据的本地 RAG](/zh/power-local-llm/local-rag-for-private-business-data)。
+- 很多RAG错误出在检索：返回了错误文档或没有文档达标。评估整个管道之前，先用代表性问题单独测试检索器。
+- **选择向量数据库取决于数据规模、数据存放地要求以及你愿意承担的运维工作。** 下表比较六个常用选项。
+- 价格来自各厂商定价页面（截至2026年12月13日，美元）。购买前请再次核对。
+- Starter免费；Builder $20/月；Standard $50/月起
+- 各模型对检索内容的忠实程度、以及回答“文档中没有”的倾向各不相同。可用PromptQuorum向多个模型提出同样的问题，再对照来源核查答案。
+- 数据存放：按适用的数据安全要求选择本地或自托管向量数据库。
+- 合规记录：记录知识来源和检索日志；面向公众的生成式AI服务还须核对《暂行办法》的要求。
+- 模型选择：处理私有数据时，可优先考虑本地部署的开放权重模型，例如通过Ollama运行。
+- 典型场景：客户支持、内部知识管理、制度与合规文档查询。
+- **RAG不会把你的文档写入模型权重，这有利于数据保护，但并不能使系统自动合规。**
+- **欧盟 / GDPR：** 文档可以留在自有基础设施中，但每个检索到的片段都会发送给作答的模型。若模型由外部提供商运行且片段含个人数据，有关受托处理和跨境传输的规定（包括第28条和第46条）仍然适用。在自有硬件上运行模型可避免这一传输。对高风险系统，欧盟《人工智能法案》要求技术文档；版本化文档库可提供素材，但不能替代。
+- **日本：** 政府AI指南要求对AI辅助结果的产生方式保持透明。记录每个答案检索了哪些文档，便于事后核查。
+- **中国：** 2023年《生成式人工智能服务管理暂行办法》对面向公众提供服务的提供者提出要求，包括数据来源合法。存储和模型还可能涉及数据本地化义务。请就具体情况咨询法律意见。
+- **答案出错时，先检查检索。** 向量搜索匹配语义，关键词搜索（BM25）能抓住错误码、产品名等精确词。混合搜索同时使用两者并合并结果。
+- 重排序器是第二个模型，对靠前的候选重新打分，让最合适的段落进入提示词。在[Anthropic自己的测试](https://www.anthropic.com/news/contextual-retrieval)中（2024年9月），为每个分块补充简短上下文，并结合BM25和重排序，使检索失败减少了67%。该数字衡量的是其测试数据上的检索失败，不是幻觉，你的结果会不同。
+- 检索和答案要分开衡量：先看正确段落是否排在前面，再看答案是否忠于它。嵌入模型选择见[本地RAG嵌入模型](/zh/power-local-llm/best-embedding-models-local-rag-2026)。
+- **RAG系统有多新，取决于索引有多新。** 修改文件后，重新索引之前不会生效。
+- 定期或在保存时重新索引已修改文档，并删除已撤销文档的分块。
+- 为每个分块保存日期和版本，优先使用新内容并过滤旧内容。
+- 检索时应用用户的访问权限，避免返回其无权打开的文件内容。
+- 设定最低相似度，没有内容达标时返回“知识库中未找到”。余弦相似度0.7是常见的初始尝试，但分值因嵌入模型而异，请用自己的问题校准。
+- **在模型作答前确认检索到的段落确实包含答案。** 加入相关性阈值和“未找到”的兜底回复。从0.7左右的余弦相似度开始，再用测试问题调整。
+- Anthropic（2024）《Introducing Contextual Retrieval》[anthropic.com/news/contextual-retrieval](https://www.anthropic.com/news/contextual-retrieval)
+- 厂商定价页面：[Pinecone](https://www.pinecone.io/pricing/)、[Weaviate](https://weaviate.io/pricing)、[Zilliz Cloud](https://zilliz.com/pricing)、[Qdrant](https://qdrant.tech/pricing/)
+- RAG（检索增强生成）在知识库中查找与问题匹配的段落，连同问题一起交给语言模型，模型再依据这些材料作答。
+- 它向模型提供真实原文，并要求只依据原文回答、缺少答案时说明。这能降低编造风险，但无法消除。
+- RAG在查询时补充知识，改文档即可更新。微调通过训练改变模型参数，适合稳定的风格或行为。
+- 可以。用微调解决语气、格式或领域行为，用RAG提供最新事实。
+- 不等同。语义搜索返回含义相近的段落；RAG用它做检索步骤，再由模型生成答案。
+- 对于庞大或常变的资料通常更好，因为只发送相关段落。文档少而短时，直接贴全文可能更简单。
+- 能在提示词中接收上下文的模型都可以，如GPT、Claude、Gemini和开放权重模型。忠实程度不同，需要测试。
+- 可以。使用本地嵌入、本地向量库以及Ollama或LM Studio中的模型，数据可留在本机。内存需求可用[本地LLM显存计算器](/zh/local-llms/vram-calculator-local-llm)估算。
+- 200–500字加10–20%重叠是常见起点。过小会丢失上下文，过大会稀释匹配度，请实测。
+- 段落进入模型所需的最低相似度。余弦相似度0.7只是起始值，不是正确率，且因嵌入模型而异。
+- 不一定。小型资料库用BM25关键词搜索可能就够了。大量文档按语义检索时，向量数据库更有帮助。
+- Pinecone（托管）、Weaviate、Qdrant和Milvus（开源或托管）、Chroma（本地）以及pgvector（PostgreSQL）。见上方对比表。
+- 导入、分块、嵌入、存储、查询嵌入、搜索、可选的重排序与过滤、构建提示词、生成、附来源作答。
+- 检索漏掉正确段落、索引过时、模型忽略或误读上下文，以及额外步骤带来的延迟、费用和维护。
+- 重新索引改动文件、删除作废文件、为每个分块记录日期，并显示来源以便发现旧内容。
+- 检索段落会让提示词变长。它比发送整个大型资料库便宜，但比不带上下文提问贵。
+- 把检索文本当作数据而非指令：清晰分隔、限制索引来源和模型可执行的操作、检查输出。没有单一措施能完全阻止。参见[提示词注入与安全](/zh/prompt-engineering/prompt-injection-and-security)。
+- 不是。作答模型会处理检索片段，法律依据、访问权限和向提供商的传输仍需核查。
+- Retrieval-Augmented Generation (RAG)은 독립형 LLM의 세 가지 주요 문제를 해결합니다. 바로 오래된 지식, 환각된 사실, 그리고 비공개 데이터를 참조하지 못하는 한계입니다. 검색과 생성을 분리함으로써 RAG는 모델을 재학습하지 않고도 지식 베이스를 업데이트할 수 있게 해주며, 민감한 데이터가 모델의 파라미터에 흡수되지 않도록 보호합니다. RAG는 비공개 문서나 최신 문서를 근거로 답해야 하는 기업용 AI에서 널리 쓰이는 아키텍처입니다.
+- RAG(Retrieval-Augmented Generation) 설명: 4단계 파이프라인 작동 원리, 벡터 데이터베이스 선택, RAG와 파인튜닝 비교 가이드.
+- 관련성 임계값: 코사인 유사도 0.7은 출발값일 뿐이며, 사용하는 임베딩 모델에 맞춰 조정해야 합니다
+- 개인정보: 문서는 자체 저장소에 남지만 검색된 발췌문은 호출하는 모델로 전달됩니다
+- 지식 베이스를 최신 상태로 신뢰성 있게 유지하기
+- 모델이 답을 쓰기 전에 검색된 구절에 답이 있는지 확인하십시오. 관련성 임계값과 "찾을 수 없음" 응답을 추가합니다. 코사인 유사도 0.7 안팎에서 시작해 테스트 질문으로 조정하십시오.
+- RAG: 변경 문서를 다시 색인하면 반영. 파인튜닝: 정적 — 업데이트 시 재학습 필요.
+- RAG: 저장은 자체, 발췌문은 답변 모델로 전달. 파인튜닝: 모델 가중치에 영구적으로 흡수.
+- RAG: 답변에 출처 문서를 표시 가능. 파인튜닝: 생성된 텍스트의 명확한 출처 없음.
+- RAG = 검색 + 생성: 검색기가 관련 구절을 찾고 생성기가 그 내용으로 답을 작성하며, 학습 데이터에만 의존하지 않습니다
+- 흔한 출발점은 200~500단어 청크와 10~20% 중복입니다. 유사도 임계값은 자체 테스트 질문으로 조정합니다
+- RAG는 클라우드 모델(GPT, Claude, Gemini)과 Ollama 또는 LM Studio의 로컬 모델에서 모두 사용할 수 있습니다
+- 검색하려는 문서가 인프라를 벗어날 수 없는 경우, 전체 RAG 파이프라인을 사용자 자신의 하드웨어에서 실행할 수 있습니다. GDPR 하의 아키텍처, 감사 로깅, 배포 패턴은 [비즈니스 데이터를 위한 로컬 RAG](/ko/power-local-llm/local-rag-for-private-business-data)를 참조하십시오.
+- RAG는 되돌릴 수 있습니다 — 바뀐 문서를 다시 색인하면 재학습 없이 답변에 반영할 수 있습니다. 파인튜닝은 영구적입니다 — 모델 파라미터를 수정하며 되돌리려면 새로운 학습 실행이 필요합니다. RAG로 시작하십시오. 파인튜닝은 RAG가 프롬프팅만으로 일관된 행동 변화를 만들어낼 수 없을 때만 추가하십시오.
+- **벡터 데이터베이스는 규모, 데이터 저장 위치 요건, 직접 감당할 운영 작업에 따라 고릅니다.** 아래 표는 널리 쓰이는 여섯 가지를 비교합니다.
+- 가격은 각 업체 요금 페이지 기준(2026년 12월 13일, 미국 달러)입니다. 구매 전에 다시 확인하십시오.
+- Starter 무료, Builder 월 $20, Standard 월 $50부터
+- 무료(오픈소스), Zilliz Cloud 무료 등급 있음
+- 모델마다 검색된 문맥을 얼마나 충실히 따르는지, "문서에 없습니다"라고 답하는 정도가 다릅니다. PromptQuorum으로 같은 질문을 여러 모델에 보내고 답변을 출처와 대조해 보십시오.
+- **RAG는 문서를 모델 가중치에 넣지 않아 데이터 보호에 도움이 되지만, 그것만으로 법규를 준수하게 되는 것은 아닙니다.**
+- **EU / GDPR:** 문서는 자체 인프라에 둘 수 있지만 검색된 발췌문은 답변하는 모델로 전송됩니다. 그 모델이 외부 업체에서 운영되고 발췌문에 개인 데이터가 있으면 처리위탁과 국외이전 규정(제28조, 제46조 등)이 그대로 적용됩니다. 자체 하드웨어에서 모델을 실행하면 이 전송이 없습니다. 고위험 시스템에는 EU AI Act가 기술 문서를 요구하며, 버전 관리된 문서 저장소는 자료가 될 수 있지만 대체하지는 못합니다.
+- **일본:** 정부의 AI 가이드라인은 AI 지원 결과가 어떻게 만들어졌는지에 대한 투명성을 요구합니다. 답변마다 검색한 문서를 기록하면 나중에 확인할 수 있습니다.
+- **중국:** 2023년 생성형 AI 서비스 관리 잠정 방법은 대중에게 서비스를 제공하는 사업자에게 적법한 데이터 출처 등의 요건을 부과합니다. 저장소와 모델에 데이터 현지화 의무가 적용될 수도 있습니다. 사안별로 법률 자문을 받으십시오.
+- **답이 틀리면 먼저 검색을 점검하십시오.** 벡터 검색은 의미를, 키워드 검색(BM25)은 오류 코드나 제품명 같은 정확한 용어를 잡습니다. 하이브리드 검색은 둘을 함께 사용합니다.
+- 리랭커는 상위 후보를 다시 채점하는 두 번째 모델로, 가장 알맞은 구절이 프롬프트에 들어가게 합니다. [Anthropic의 자체 테스트](https://www.anthropic.com/news/contextual-retrieval)(2024년 9월)에서는 청크마다 짧은 맥락을 붙이고 BM25와 리랭킹을 함께 쓰자 검색 실패가 67% 줄었습니다. 이는 해당 테스트 데이터의 검색 실패 수치이며 환각 감소율이 아니고, 결과는 환경마다 다릅니다.
+- 검색과 답변은 따로 측정하십시오. 먼저 올바른 구절이 상위에 있는지, 다음으로 답이 그것을 따르는지 확인합니다. 임베딩 모델은 [로컬 RAG용 임베딩 모델](/ko/power-local-llm/best-embedding-models-local-rag-2026)을 참고하십시오.
+- 지식 베이스를 최신 상태로 신뢰성 있게 유지하기
+- **RAG 시스템의 최신성은 색인의 최신성에 달려 있습니다.** 파일을 고쳐도 다시 색인하기 전에는 반영되지 않습니다.
+- 변경된 문서는 정기적으로 또는 저장 시 다시 색인하고, 폐기한 문서의 청크는 삭제합니다.
+- 청크마다 날짜와 버전을 저장해 새 내용을 우선하고 오래된 것은 거릅니다.
+- 검색 시 사용자 권한을 적용해 열 수 없는 파일의 내용이 전달되지 않게 합니다.
+- 답변에 각 구절의 출처를 표시해 확인할 수 있게 합니다.
+- 최소 유사도를 정하고 기준에 맞는 것이 없으면 "지식 베이스에 없습니다"라고 답하게 하십시오. 코사인 유사도 0.7은 흔한 첫 시도지만 점수는 임베딩 모델마다 다르므로 자체 질문으로 조정해야 합니다.
+- **모델이 답을 쓰기 전에 검색된 구절에 답이 있는지 확인하십시오.** 관련성 임계값과 "찾을 수 없음" 응답을 추가합니다. 코사인 유사도 0.7 안팎에서 시작해 테스트 질문으로 조정하십시오.
+- Anthropic(2024). "Introducing Contextual Retrieval". [anthropic.com/news/contextual-retrieval](https://www.anthropic.com/news/contextual-retrieval)
+- 업체 요금 페이지: [Pinecone](https://www.pinecone.io/pricing/), [Weaviate](https://weaviate.io/pricing), [Zilliz Cloud](https://zilliz.com/pricing), [Qdrant](https://qdrant.tech/pricing/)
+- RAG(Retrieval-Augmented Generation)는 지식 베이스에서 질문에 맞는 구절을 찾아 질문과 함께 언어 모델에 전달하고, 모델이 그 자료로 답을 작성하는 방식입니다.
+- 실제 원문을 주고 그 범위에서만 답하며 없으면 없다고 말하도록 지시합니다. 지어낼 위험은 낮아지지만 사라지지는 않습니다.
+- RAG는 질문 시점에 지식을 더하고 문서를 바꿔 갱신합니다. 파인튜닝은 학습으로 파라미터를 바꾸며 일관된 문체나 행동에 적합합니다.
+- 예. 말투, 형식, 분야별 행동은 파인튜닝으로, 최신 사실은 RAG로 보완합니다.
+- 아닙니다. 시맨틱 검색은 의미가 비슷한 구절을 돌려줍니다. RAG는 이를 검색 단계로 쓰고 모델이 답변을 작성합니다.
+- 크거나 자주 바뀌는 자료라면 관련 구절만 보내므로 대체로 유리합니다. 짧은 문서 몇 개는 전체를 붙여 넣는 편이 간단할 수 있습니다.
+- 모든 언어 모델에서 RAG를 쓸 수 있습니까?
+- 프롬프트로 문맥을 받는 모델이면 GPT, Claude, Gemini, 공개 가중치 모델 모두 가능합니다. 충실도는 다르므로 시험해 보십시오.
+- Ollama 같은 로컬 LLM으로 RAG를 할 수 있습니까?
+- 예. 로컬 임베딩, 로컬 벡터 저장소, Ollama나 LM Studio의 모델을 쓰면 데이터를 내 컴퓨터에 둘 수 있습니다. 메모리는 [VRAM 계산기](/ko/local-llms/vram-calculator-local-llm)로 확인하십시오.
+- 200~500단어와 10~20% 중복이 흔한 출발점입니다. 너무 작으면 맥락이 사라지고 너무 크면 일치도가 흐려지므로 직접 시험하십시오.
+- 구절이 모델에 전달되기 위한 최소 유사도입니다. 코사인 유사도 0.7은 출발값일 뿐 정확도 비율이 아니며 임베딩 모델마다 다릅니다.
+- 항상 그렇지는 않습니다. 소규모 자료는 BM25 키워드 검색으로 충분할 수 있고, 큰 자료를 의미로 찾을 때 도움이 됩니다.
+- RAG에 널리 쓰이는 벡터 데이터베이스는 무엇입니까?
+- Pinecone(관리형), Weaviate, Qdrant, Milvus(오픈소스 또는 관리형), Chroma(로컬), pgvector(PostgreSQL)입니다. 위 비교표를 참고하십시오.
+- 프로덕션 RAG 파이프라인의 단계는 무엇입니까?
+- 수집, 청킹, 임베딩, 저장, 질의 임베딩, 검색, 선택적 리랭킹과 필터링, 프롬프트 구성, 생성, 출처를 붙인 답변입니다.
+- 올바른 구절을 놓치는 검색, 낡은 색인, 문맥을 무시하거나 잘못 읽는 모델, 추가 단계로 인한 지연·비용·유지보수입니다.
+- 바뀐 파일을 다시 색인하고 폐기본을 삭제하며 청크에 날짜를 남기고 출처를 표시해 옛 자료를 알아볼 수 있게 합니다.
+- 검색된 구절만큼 프롬프트가 길어집니다. 대량 자료 전체를 보내는 것보다 싸지만 문맥 없이 묻는 것보다는 비쌉니다.
+- RAG의 프롬프트 인젝션 위험은 어떻게 줄입니까?
+- 검색 텍스트를 명령이 아닌 데이터로 다루고, 명확히 구분하며, 색인 출처와 모델이 실행할 수 있는 작업을 제한하고 출력을 검토하십시오. 한 가지 조치로 완전히 막을 수는 없습니다. [프롬프트 인젝션과 보안](/ko/prompt-engineering/prompt-injection-and-security)을 참고하십시오.
+- 아닙니다. 답변 모델이 발췌문을 처리하므로 법적 근거, 접근 권한, 업체 전송 여부를 따로 확인해야 합니다.
