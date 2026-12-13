@@ -19,26 +19,26 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: 16, vramGb: null, cpuOnly: false }, // per github.com/amd/gaia README: minimum AMD Ryzen AI 300-series NPU (recommended Ryzen AI Max+ 395), 16GB RAM minimum / 64GB recommended, Windows 11 or Linux — requires AMD's NPU+iGPU, not a discrete-GPU VRAM figure; verified 2026-09-13
-  stars: 1539, // github.com/amd/gaia, verified via GitHub API 2026-09-05
+  stars: 1682, // github.com/amd/gaia, verified via GitHub API 2026-12-13
   addedDate: '2026-09-05',
   status: 'listed',
   uses: ['agent', 'chat'],
   url: 'amd-gaia.ai',
   reviewSlug: 'amd-gaia-review', // dedicated PromptQuorum review
   tagline: {
-    en: 'Local AI agents accelerated by AMD Ryzen AI NPU and iGPU hardware',
-    de: 'Lokale KI-Agenten, beschleunigt durch AMD Ryzen AI NPU- und iGPU-Hardware',
-    fr: 'Agents IA locaux accélérés par le NPU et l\'iGPU AMD Ryzen AI',
-    ja: 'AMD Ryzen AI NPUとiGPUハードウェアで高速化されたローカルAIエージェント',
-    zh: '由AMD Ryzen AI NPU和集成显卡加速的本地AI代理',
-    es: 'Agentes de IA locales acelerados por el NPU e iGPU de AMD Ryzen AI',
-    pt: 'Agentes de IA locais acelerados pelo NPU e iGPU do AMD Ryzen AI',
-    ar: 'وكلاء ذكاء اصطناعي محليون مسرَّعون بواسطة معالج NPU والرسومات المدمجة في AMD Ryzen AI',
-    ko: 'AMD Ryzen AI NPU 및 iGPU 하드웨어로 가속되는 로컬 AI 에이전트',
+    en: 'Local AI agents for AMD Ryzen AI PCs, running on the GPU or NPU',
+    de: 'Lokale KI-Agenten für AMD-Ryzen-AI-PCs, auf GPU oder NPU',
+    fr: 'Agents IA locaux pour PC AMD Ryzen AI, sur GPU ou NPU',
+    ja: 'AMD Ryzen AI PC向けローカルAIエージェント(GPUまたはNPUで動作)',
+    zh: '面向AMD Ryzen AI电脑的本地AI代理,运行于GPU或NPU',
+    es: 'Agentes de IA locales para PC AMD Ryzen AI, en GPU o NPU',
+    pt: 'Agentes de IA locais para PCs AMD Ryzen AI, na GPU ou NPU',
+    ar: 'وكلاء ذكاء اصطناعي محليون لأجهزة AMD Ryzen AI على GPU أو NPU',
+    ko: 'AMD Ryzen AI PC용 로컬 AI 에이전트(GPU 또는 NPU 실행)',
   },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-21; a missing key = not stated there, never false.
   compare: { localLlm: true, mcp: true, memory: true, toolCalling: true },
   lastVerifiedDate: null, // TODO: not yet founder-verified
-  lastUpstreamUpdate: '2026-10-16', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-13', // GitHub API (latest release or push, whichever is newer), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/amd/gaia',
 }
