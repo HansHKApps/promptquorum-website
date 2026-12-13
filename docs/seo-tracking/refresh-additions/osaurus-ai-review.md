@@ -1,0 +1,545 @@
+
+## 2026-12-13 (vs origin/main)
+- Osaurus is a free, native Swift app for Apple Silicon Macs that runs open-source AI models on your computer — no account and no subscription. The Mac app is open source under the MIT license (per the project repository), and a native Windows 11 app is available from the Microsoft Store (per [osaurus
+- Osaurus is a free native Swift app for Apple Silicon Macs running macOS 15.5 or later that runs open-source AI models locally through MLX; according to [osaurus.ai](https://osaurus.ai), with a local model the model runs on your computer, while cloud models and connected services receive what you sen
+- Yes. According to [osaurus.ai](https://osaurus.ai), Osaurus is free with no account requirement, and the Mac app is open source under the MIT license (per the project repository) — you download it, choose a local model at first launch, and start chatting. The Mac app is a native Swift application bu
+- No cost and no usage caps for local use; only Osaurus Cloud credits and team Workspaces are paid
+- Is There an Osaurus App for Windows or iPhone?
+- Which Models Does Osaurus Run, and How Much Memory Do You Need?
+- Local models run through the built-in MLX runtime on Mac; Ollama and LM Studio can be connected as providers (per the [project README](https://github.com/osaurus-ai/osaurus#readme))
+- Optional cloud providers: OpenAI, Anthropic, Google Gemini, xAI, OpenRouter and others, if you configure them (per the project README)
+- Per the project README, anonymous usage analytics and crash reports are on by default in the Mac app and each can be switched off
+- Osaurus is a free, native Swift application published at [osaurus.ai](https://osaurus.ai) that runs open-source AI models on Apple Silicon Macs, with a native Windows 11 app alongside it. The latest Mac release is version 1.0.21, dated December 11, 2026 ([release page](https://github.com/osaurus-ai/
+- Runs local models itself (MLX acceleration on Mac, per [osaurus.ai](https://osaurus.ai)) and can also connect to Ollama or LM Studio
+- Osaurus runs local models itself and can also connect to other providers. The Mac app needs Apple Silicon and macOS 15.5 or later; according to [osaurus.ai](https://osaurus.ai), there is also a Windows 11 app for x64 and ARM64 PCs, and an iPhone and iPad app in beta.
+- MLX is Apple\'s machine learning framework for Apple Silicon, and Osaurus uses it to run local models itself, so no separate backend is needed. Its models are designed to take advantage of the unified memory of M-series chips.
+- Osaurus can also connect to cloud providers — OpenAI, Anthropic, Google Gemini, xAI, OpenRouter and others (per the [project README](https://github.com/osaurus-ai/osaurus#readme)) — or to its optional paid Osaurus Cloud. This is opt-in: local use needs no cloud provider, and each provider\'s own dat
+- Diagnostics on Mac: per the project README, anonymous usage analytics (Aptabase) and crash reports (Sentry) are on by default, exclude chats, prompts, files and keys, and can be switched off in Settings → Privacy & Security
+- The [privacy policy](https://osaurus.ai/privacy) (last updated October 23, 2026) describes diagnostic and usage data as opt-in, while the [project README](https://github.com/osaurus-ai/osaurus#privacy-and-telemetry) says both switches are on by default in the Mac app. Check the two switches yourself
+- Sandbox, Apple apps and browser
+- According to the project README, agents can run code in an isolated Linux VM (macOS 26 or later), use Apple apps such as Calendar, Mail and Notes as tools, and control a browser or the Mac; browser and computer use are off by default.
+- MCP and a local API server
+- Osaurus works as both an MCP server and an MCP client, and runs a local server at 127.0.0.1:1337 with OpenAI-, Anthropic- and Ollama-compatible endpoints (per the [project README](https://github.com/osaurus-ai/osaurus#readme)), so existing tools can point at it.
+- Voice, images and workflows
+- The README also lists on-device voice transcription, local image generation and editing, and saved workflows that can run on a schedule or when a folder changes.
+- Is There an Osaurus App for Windows or iPhone?
+- Yes for Windows, and in beta for iPhone and iPad (per [osaurus.ai/windows](https://osaurus.ai/windows)).
+- Windows: a native Windows 11 app for x64 and ARM64 PCs, free on the Microsoft Store; local models use NVIDIA CUDA, then Vulkan, then the CPU
+- Windows local models: the vendor lists 8 GB of video memory or more and 16 GB of RAM; without that you can use cloud models
+- iPhone and iPad: a free companion app in beta on TestFlight that pairs with Osaurus on your computer, where the models keep running
+- PromptQuorum has not tested the Windows or iPhone app
+- Which Models Does Osaurus Run, and How Much Memory Do You Need?
+- Memory need depends on the model you pick, not on the app. The vendor lists these examples on its [models page](https://osaurus.ai/models) and README.
+- Raptor: the project\'s small agent model, which osaurus.ai says runs on Macs with as little as 8 GB of memory
+- Allosaurus v0.2: a large model that osaurus.ai lists for Macs with 48 GB of memory or more
+- Other open models: Gemma, Qwen, gpt-oss, Llama, LFM and more through MLX (per the README)
+- Apple Foundation Models: available on macOS 26 or later with Apple Intelligence
+- Getting Osaurus running takes a few steps and no account or payment. According to the [project README](https://github.com/osaurus-ai/osaurus#readme), at first launch you choose how it runs: a private model on your Mac, Osaurus Cloud, or an AI account you already have.
+- At first launch, choose a private model on this Mac to stay local; a separate Ollama or LM Studio install is not required.
+- Download the model Osaurus offers, or reuse models you already have from Hugging Face or LM Studio, and start chatting.
+- Optional: add Ollama, LM Studio or a cloud provider under the app\'s settings if you want more models — this is not required.
+- No. Osaurus runs local models itself through MLX (per the [project README](https://github.com/osaurus-ai/osaurus#readme)). Ollama and LM Studio are optional extra providers.
+- You want one app that runs local models itself and can also use Ollama or LM Studio models you already have
+- You need a Windows app whose source code you can inspect — osaurus.ai states open source for the Mac app only
+- Most friction with Osaurus comes from assuming how it gets its models: it runs local models itself through MLX and can also connect to Ollama or LM Studio — check which setup you are using.
+- According to [osaurus.ai](https://osaurus.ai), Osaurus offers local models itself and can also connect to Ollama or LM Studio. If you want to use one of those two, install it and download at least one model first; otherwise Osaurus has nothing to connect to there.
+- According to [osaurus.ai](https://osaurus.ai), the Mac app requires Apple Silicon (M1 or later) and macOS 15.5 or later, and there is a Windows 11 app; the iPhone app is a beta companion to your computer. Intel-based Macs and Linux are not listed on osaurus.ai.
+- According to [osaurus.ai](https://osaurus.ai): Apple Silicon Macs (macOS 15.5 or later) and Windows 11 (x64 and ARM64), plus an iPhone and iPad companion app in beta. Intel-based Macs and Linux are not listed.
+- Is there an Osaurus app for iPhone (iOS)?
+- There is an iPhone and iPad beta on TestFlight. According to [osaurus.ai/windows](https://osaurus.ai/windows), it pairs with Osaurus on your computer, and the models run there rather than on the phone.
+- What is the difference between Osaurus and Ollama?
+- Ollama is mainly a model runtime with a local API; Osaurus is a native app with agents, memory and tools that runs models itself and can also use Ollama as a provider (per the [project README](https://github.com/osaurus-ai/osaurus#readme)). PromptQuorum has not benchmarked one against the other.
+- How much RAM does Osaurus need?
+- It depends on the model. The vendor says its small Raptor model runs on 8 GB Macs and its large Allosaurus model needs 48 GB. PromptQuorum has not tested these figures.
+- Where does the name Osaurus come from?
+- The developers write on [osaurus.ai/about](https://osaurus.ai/about) that Osaurus began with a dinosaur: before it they built Dinoki, a pixel-art AI companion for the Mac.
+- https://github.com/osaurus-ai/osaurus#readme
+- Models, providers, requirements, agent features and telemetry.
+- https://osaurus.ai/windows
+- Windows 11 app, local model requirements and iPhone beta.
+- https://osaurus.ai/privacy
+- Local and cloud data handling and diagnostics.
+- https://github.com/osaurus-ai/osaurus/releases/latest
+- Osaurus — GitHub Releases
+- Current Mac version and release date.
+- Osaurus ist eine kostenlose, native Swift-App für Apple-Silicon-Macs, die Open-Source-KI-Modelle auf Ihrem Computer ausführt — ohne Konto und ohne Abonnement. Die Mac-App ist laut Projekt-Repository quelloffen unter der MIT-Lizenz, und eine native Windows-11-App gibt es im Microsoft Store (laut [osa
+- Osaurus ist eine kostenlose native Swift-App für Apple-Silicon-Macs unter macOS 15.5 oder neuer, die Open-Source-KI-Modelle über MLX lokal ausführt; laut [osaurus.ai](https://osaurus.ai) läuft bei einem lokalen Modell das Modell auf Ihrem Computer, während Cloud-Modelle und verbundene Dienste erhalt
+- Ja. Laut [osaurus.ai](https://osaurus.ai) ist Osaurus kostenlos und ohne Kontopflicht nutzbar, und die Mac-App ist laut Projekt-Repository quelloffen unter der MIT-Lizenz — Sie laden die App herunter, wählen beim ersten Start ein lokales Modell und beginnen zu chatten. Die Mac-App ist eine native, f
+- Lokale Nutzung ohne Kosten und ohne Limits; kostenpflichtig sind nur Osaurus-Cloud-Guthaben und Team-Workspaces
+- Gibt es Osaurus für Windows oder das iPhone?
+- Welche Modelle führt Osaurus aus, und wie viel Speicher braucht man?
+- Lokale Modelle laufen auf dem Mac über die integrierte MLX-Laufzeit; Ollama und LM Studio lassen sich als Anbieter verbinden (laut [Projekt-README](https://github.com/osaurus-ai/osaurus#readme))
+- Optionale Cloud-Anbieter: OpenAI, Anthropic, Google Gemini, xAI, OpenRouter und weitere, sofern eingerichtet (laut Projekt-README)
+- Laut Projekt-README sind anonyme Nutzungsstatistik und Absturzberichte in der Mac-App standardmäßig aktiv und jeweils abschaltbar
+- Osaurus ist eine kostenlose, native Swift-Anwendung, veröffentlicht auf [osaurus.ai](https://osaurus.ai), die Open-Source-KI-Modelle auf Apple-Silicon-Macs ausführt; daneben gibt es eine native Windows-11-App. Das neueste Mac-Release ist Version 1.0.21 vom 11. Dezember 2026 ([Release-Seite](https://
+- Führt lokale Modelle selbst aus (MLX-Beschleunigung auf dem Mac, laut [osaurus.ai](https://osaurus.ai)) und kann sich auch mit Ollama oder LM Studio verbinden
+- Osaurus führt lokale Modelle selbst aus und kann sich zusätzlich mit anderen Anbietern verbinden. Die Mac-App benötigt Apple Silicon und macOS 15.5 oder neuer; laut [osaurus.ai](https://osaurus.ai) gibt es außerdem eine Windows-11-App für x64- und ARM64-PCs sowie eine iPhone- und iPad-App als Beta.
+- MLX ist Apples Machine-Learning-Framework für Apple Silicon; Osaurus führt damit lokale Modelle selbst aus, ein separates Backend ist nicht nötig. Die Modelle sind darauf ausgelegt, den Unified Memory der M-Chips zu nutzen.
+- Osaurus kann sich auch mit Cloud-Anbietern verbinden — OpenAI, Anthropic, Google Gemini, xAI, OpenRouter und weiteren (laut [Projekt-README](https://github.com/osaurus-ai/osaurus#readme)) — oder mit dem optionalen, kostenpflichtigen Dienst Osaurus Cloud. Das ist freiwillig: Die lokale Nutzung brauch
+- Diagnose auf dem Mac: Laut Projekt-README sind anonyme Nutzungsstatistik (Aptabase) und Absturzberichte (Sentry) standardmäßig aktiv, enthalten keine Chats, Prompts, Dateien oder Schlüssel und lassen sich unter Einstellungen → Datenschutz & Sicherheit abschalten
+- Die [Datenschutzerklärung](https://osaurus.ai/privacy) (zuletzt aktualisiert am 23. Oktober 2026) beschreibt Diagnose- und Nutzungsdaten als Opt-in, während laut [Projekt-README](https://github.com/osaurus-ai/osaurus#privacy-and-telemetry) beide Schalter in der Mac-App standardmäßig aktiv sind. Prüf
+- Sandbox, Apple-Apps und Browser
+- Laut Projekt-README können Agenten Code in einer isolierten Linux-VM ausführen (ab macOS 26), Apple-Apps wie Kalender, Mail und Notizen als Tools nutzen und einen Browser oder den Mac steuern; Browser- und Computer-Steuerung sind standardmäßig aus.
+- MCP und lokaler API-Server
+- Osaurus ist sowohl MCP-Server als auch MCP-Client und betreibt einen lokalen Server unter 127.0.0.1:1337 mit OpenAI-, Anthropic- und Ollama-kompatiblen Endpunkten (laut [Projekt-README](https://github.com/osaurus-ai/osaurus#readme)), sodass vorhandene Tools darauf zeigen können.
+- Sprache, Bilder und Workflows
+- Das README nennt außerdem Spracherkennung auf dem Gerät, lokale Bilderzeugung und -bearbeitung sowie gespeicherte Workflows, die nach Zeitplan oder bei Ordneränderungen laufen.
+- Gibt es Osaurus für Windows oder das iPhone?
+- Für Windows ja, für iPhone und iPad als Beta (laut [osaurus.ai/windows](https://osaurus.ai/windows)).
+- Windows: native Windows-11-App für x64- und ARM64-PCs, kostenlos im Microsoft Store; lokale Modelle nutzen NVIDIA CUDA, dann Vulkan, dann die CPU
+- Lokale Modelle unter Windows: Der Hersteller nennt 8 GB Videospeicher oder mehr und 16 GB RAM; ohne diese Ausstattung bleiben Cloud-Modelle
+- iPhone und iPad: kostenlose Begleit-App als Beta über TestFlight, gekoppelt mit Osaurus auf Ihrem Computer, auf dem die Modelle laufen
+- PromptQuorum hat die Windows- und die iPhone-App nicht getestet
+- Welche Modelle führt Osaurus aus, und wie viel Speicher braucht man?
+- Der Speicherbedarf hängt vom gewählten Modell ab, nicht von der App. Der Hersteller nennt auf seiner [Modellseite](https://osaurus.ai/models) und im README diese Beispiele.
+- Raptor: das kleine Agenten-Modell des Projekts, das laut osaurus.ai auf Macs mit nur 8 GB Speicher läuft
+- Allosaurus v0.2: ein großes Modell, das osaurus.ai für Macs ab 48 GB Speicher angibt
+- Weitere offene Modelle: Gemma, Qwen, gpt-oss, Llama, LFM und mehr über MLX (laut README)
+- Apple Foundation Models: ab macOS 26 mit Apple Intelligence verfügbar
+- Osaurus einzurichten braucht nur wenige Schritte und weder Konto noch Zahlung. Laut [Projekt-README](https://github.com/osaurus-ai/osaurus#readme) wählen Sie beim ersten Start, wie die App läuft: privates Modell auf Ihrem Mac, Osaurus Cloud oder ein KI-Konto, das Sie bereits haben.
+- Wählen Sie beim ersten Start ein privates Modell auf diesem Mac, um lokal zu bleiben; eine separate Installation von Ollama oder LM Studio ist nicht nötig.
+- Laden Sie das von Osaurus angebotene Modell oder nutzen Sie vorhandene Modelle aus Hugging Face oder LM Studio und beginnen Sie zu chatten.
+- Optional: Fügen Sie in den Einstellungen Ollama, LM Studio oder einen Cloud-Anbieter hinzu, wenn Sie mehr Modelle möchten — nötig ist das nicht.
+- Nein. Osaurus führt lokale Modelle selbst über MLX aus (laut [Projekt-README](https://github.com/osaurus-ai/osaurus#readme)). Ollama und LM Studio sind optionale zusätzliche Anbieter.
+- Sie eine App möchten, die lokale Modelle selbst ausführt und auch Ihre vorhandenen Ollama- oder LM-Studio-Modelle nutzen kann
+- Sie eine Windows-App brauchen, deren Quellcode Sie prüfen können — osaurus.ai nennt Open Source nur für die Mac-App
+- Kostenlos (Cloud-Abos kosten)
+- Kostenlos (Cloud-Abos kosten)
+- Die meisten Schwierigkeiten mit Osaurus entstehen durch Annahmen darüber, woher die App ihre Modelle bezieht: Sie führt lokale Modelle selbst über MLX aus und kann sich auch mit Ollama oder LM Studio verbinden — prüfen Sie, welches Setup Sie nutzen.
+- Laut [osaurus.ai](https://osaurus.ai) bietet Osaurus selbst lokale Modelle an und kann sich auch mit Ollama oder LM Studio verbinden. Wenn Sie eines davon nutzen möchten, installieren Sie es und laden Sie zuerst mindestens ein Modell herunter; andernfalls hat Osaurus dort nichts, womit es sich verbi
+- Laut [osaurus.ai](https://osaurus.ai) benötigt die Mac-App Apple Silicon (M1 oder neuer) und macOS 15.5 oder neuer, und es gibt eine Windows-11-App; die iPhone-App ist eine Beta-Begleitung zu Ihrem Computer. Intel-Macs und Linux sind auf osaurus.ai nicht aufgeführt.
+- Laut [osaurus.ai](https://osaurus.ai): Apple-Silicon-Macs (macOS 15.5 oder neuer) und Windows 11 (x64 und ARM64) sowie eine iPhone- und iPad-Begleit-App als Beta. Intel-Macs und Linux sind nicht aufgeführt.
+- Bei rein lokaler Modellausführung läuft das Modell laut Herstellerangabe auf Ihrem Mac; laut Projekt-README sind anonyme Nutzungsstatistik und Absturzberichte dennoch standardmäßig aktiv und abschaltbar. Dadurch kann sich der Kreis der beteiligten Auftragsverarbeiter nach DSGVO-Artikel 28 verringern
+- Gibt es Osaurus für das iPhone (iOS)?
+- Es gibt eine Beta für iPhone und iPad über TestFlight. Laut [osaurus.ai/windows](https://osaurus.ai/windows) koppelt sie sich mit Osaurus auf Ihrem Computer; die Modelle laufen dort und nicht auf dem Telefon.
+- Was ist der Unterschied zwischen Osaurus und Ollama?
+- Ollama ist vor allem eine Modell-Laufzeit mit lokaler API; Osaurus ist eine native App mit Agenten, Speicher und Tools, die Modelle selbst ausführt und Ollama auch als Anbieter nutzen kann (laut [Projekt-README](https://github.com/osaurus-ai/osaurus#readme)). PromptQuorum hat beide nicht gegeneinand
+- Wie viel RAM braucht Osaurus?
+- Das hängt vom Modell ab. Laut Hersteller läuft das kleine Raptor-Modell auf Macs mit 8 GB, das große Allosaurus-Modell braucht 48 GB. PromptQuorum hat diese Angaben nicht getestet.
+- Woher kommt der Name Osaurus?
+- Die Entwickler schreiben auf [osaurus.ai/about](https://osaurus.ai/about), dass Osaurus mit einem Dinosaurier begann: Davor bauten sie Dinoki, einen KI-Begleiter in Pixelart für den Mac.
+- https://github.com/osaurus-ai/osaurus#readme
+- Modelle, Anbieter, Voraussetzungen, Agenten-Funktionen und Telemetrie.
+- https://osaurus.ai/windows
+- Windows-11-App, Anforderungen für lokale Modelle und iPhone-Beta.
+- https://osaurus.ai/privacy
+- Osaurus — Datenschutzerklärung
+- Umgang mit lokalen und Cloud-Daten sowie Diagnosedaten.
+- https://github.com/osaurus-ai/osaurus/releases/latest
+- Osaurus — GitHub-Releases
+- Aktuelle Mac-Version und Release-Datum.
+- Osaurus est une application Swift native et gratuite pour les Mac Apple Silicon qui exécute des modèles d\'IA open source sur votre ordinateur — sans compte ni abonnement. L\'application Mac est open source sous licence MIT (selon le dépôt du projet) et une application native Windows 11 est disponib
+- Osaurus est une application Swift native et gratuite pour les Mac Apple Silicon sous macOS 15.5 ou version ultérieure qui exécute en local des modèles d\'IA open source via MLX ; selon [osaurus.ai](https://osaurus.ai), avec un modèle local, le modèle tourne sur votre ordinateur, tandis que les modèl
+- Oui. Selon [osaurus.ai](https://osaurus.ai), Osaurus est gratuit et sans compte, et l\'application Mac est open source sous licence MIT (selon le dépôt du projet) : vous la téléchargez, choisissez un modèle local au premier lancement et commencez à discuter. L\'application Mac est une application Sw
+- Aucun coût ni limite pour l\'usage local ; seuls les crédits Osaurus Cloud et les Workspaces d\'équipe sont payants
+- Osaurus existe-t-il sur Windows ou iPhone ?
+- Quels modèles Osaurus exécute-t-il et de combien de mémoire a-t-on besoin ?
+- Les modèles locaux tournent sur Mac grâce au moteur MLX intégré ; Ollama et LM Studio peuvent être connectés comme fournisseurs (selon le [README du projet](https://github.com/osaurus-ai/osaurus#readme))
+- Fournisseurs cloud en option : OpenAI, Anthropic, Google Gemini, xAI, OpenRouter et d\'autres, si vous les configurez (selon le README)
+- Selon le README, les statistiques d\'usage anonymes et les rapports de plantage sont activés par défaut dans l\'app Mac et désactivables séparément
+- Osaurus est une application Swift native et gratuite, publiée sur [osaurus.ai](https://osaurus.ai), qui exécute des modèles d\'IA open source sur les Mac Apple Silicon ; une application native Windows 11 existe aussi. La dernière version Mac est la 1.0.21, datée du 11 décembre 2026 ([page des versio
+- Exécute lui-même les modèles locaux (accélération MLX sur Mac, selon [osaurus.ai](https://osaurus.ai)) et peut aussi se connecter à Ollama ou LM Studio
+- Osaurus exécute lui-même les modèles locaux et peut aussi se connecter à d\'autres fournisseurs. L\'application Mac exige Apple Silicon et macOS 15.5 ou version ultérieure ; selon [osaurus.ai](https://osaurus.ai), il existe aussi une application Windows 11 pour PC x64 et ARM64, et une application iP
+- MLX est le framework d\'apprentissage automatique d\'Apple pour Apple Silicon ; Osaurus s\'en sert pour exécuter lui-même les modèles locaux, sans backend séparé. Ces modèles sont conçus pour exploiter la mémoire unifiée des puces de la série M.
+- Osaurus peut aussi se connecter à des fournisseurs cloud — OpenAI, Anthropic, Google Gemini, xAI, OpenRouter et d\'autres (selon le [README](https://github.com/osaurus-ai/osaurus#readme)) — ou à son service payant et facultatif Osaurus Cloud. C\'est un choix : l\'usage local ne nécessite aucun fourn
+- Diagnostics sur Mac : selon le README, les statistiques d\'usage anonymes (Aptabase) et les rapports de plantage (Sentry) sont activés par défaut, excluent discussions, prompts, fichiers et clés, et se désactivent dans Réglages → Confidentialité et sécurité
+- La [politique de confidentialité](https://osaurus.ai/privacy) (mise à jour le 23 octobre 2026) décrit les données de diagnostic et d\'usage comme soumises à consentement préalable, alors que selon le [README](https://github.com/osaurus-ai/osaurus#privacy-and-telemetry) les deux options sont activées
+- Bac à sable, apps Apple et navigateur
+- Selon le README, les agents peuvent exécuter du code dans une VM Linux isolée (macOS 26 ou plus), utiliser des apps Apple comme Calendrier, Mail et Notes, et piloter un navigateur ou le Mac ; le pilotage du navigateur et de l\'ordinateur est désactivé par défaut.
+- MCP et serveur d\'API local
+- Osaurus est à la fois serveur et client MCP et lance un serveur local sur 127.0.0.1:1337 avec des points d\'accès compatibles OpenAI, Anthropic et Ollama (selon le [README](https://github.com/osaurus-ai/osaurus#readme)), que vos outils existants peuvent utiliser.
+- Voix, images et workflows
+- Le README mentionne aussi la transcription vocale sur l\'appareil, la génération et la retouche d\'images en local, et des workflows enregistrés, exécutables selon un planning ou lorsqu\'un dossier change.
+- Osaurus existe-t-il sur Windows ou iPhone ?
+- Oui sur Windows, et en bêta sur iPhone et iPad (selon [osaurus.ai/windows](https://osaurus.ai/windows)).
+- Windows : application native Windows 11 pour PC x64 et ARM64, gratuite sur le Microsoft Store ; les modèles locaux utilisent NVIDIA CUDA, puis Vulkan, puis le processeur
+- Modèles locaux sous Windows : l\'éditeur indique au moins 8 Go de mémoire vidéo et 16 Go de RAM ; sinon, restent les modèles cloud
+- iPhone et iPad : application compagnon gratuite en bêta sur TestFlight, appairée à Osaurus sur votre ordinateur, où tournent les modèles
+- PromptQuorum n\'a pas testé les applications Windows et iPhone
+- Quels modèles Osaurus exécute-t-il et de combien de mémoire a-t-on besoin ?
+- Le besoin en mémoire dépend du modèle choisi, pas de l\'application. L\'éditeur cite ces exemples sur sa [page des modèles](https://osaurus.ai/models) et dans le README.
+- Raptor : le petit modèle d\'agent du projet, qui fonctionne selon osaurus.ai sur des Mac avec seulement 8 Go de mémoire
+- Allosaurus v0.2 : un grand modèle qu\'osaurus.ai réserve aux Mac dotés de 48 Go de mémoire ou plus
+- Autres modèles ouverts : Gemma, Qwen, gpt-oss, Llama, LFM et d\'autres via MLX (selon le README)
+- Apple Foundation Models : disponibles sous macOS 26 ou plus avec Apple Intelligence
+- La mise en route d\'Osaurus prend quelques étapes, sans compte ni paiement. Selon le [README](https://github.com/osaurus-ai/osaurus#readme), au premier lancement vous choisissez son mode de fonctionnement : un modèle privé sur votre Mac, Osaurus Cloud ou un compte d\'IA que vous avez déjà.
+- Au premier lancement, choisissez un modèle privé sur ce Mac pour rester en local ; il n\'est pas nécessaire d\'installer Ollama ou LM Studio.
+- Téléchargez le modèle proposé par Osaurus, ou réutilisez vos modèles Hugging Face ou LM Studio, puis commencez à discuter.
+- Facultatif : ajoutez Ollama, LM Studio ou un fournisseur cloud dans les réglages pour disposer de plus de modèles — ce n\'est pas obligatoire.
+- Non. Osaurus exécute lui-même les modèles locaux via MLX (selon le [README](https://github.com/osaurus-ai/osaurus#readme)). Ollama et LM Studio sont des fournisseurs supplémentaires facultatifs.
+- Vous voulez une seule app qui exécute les modèles locaux et peut aussi utiliser vos modèles Ollama ou LM Studio
+- Vous avez besoin d\'une app Windows au code source consultable — osaurus.ai n\'annonce l\'open source que pour l\'app Mac
+- Gratuit (offres cloud payantes)
+- Gratuit (offres cloud payantes)
+- Les difficultés avec Osaurus viennent surtout d\'idées fausses sur l\'origine des modèles : il exécute lui-même les modèles locaux via MLX et peut aussi se connecter à Ollama ou LM Studio — vérifiez quelle configuration vous utilisez.
+- Selon [osaurus.ai](https://osaurus.ai), Osaurus propose ses propres modèles locaux et peut aussi se connecter à Ollama ou LM Studio. Pour utiliser l\'un de ces deux outils, installez-le et téléchargez d\'abord au moins un modèle ; sinon Osaurus n\'a rien à quoi se connecter de ce côté.
+- Selon [osaurus.ai](https://osaurus.ai), l\'application Mac exige Apple Silicon (M1 ou plus) et macOS 15.5 ou plus, et une application Windows 11 existe ; l\'application iPhone est un compagnon en bêta de votre ordinateur. Les Mac Intel et Linux ne sont pas mentionnés sur osaurus.ai.
+- Selon [osaurus.ai](https://osaurus.ai) : les Mac Apple Silicon (macOS 15.5 ou plus) et Windows 11 (x64 et ARM64), plus une application compagnon iPhone et iPad en bêta. Les Mac Intel et Linux ne sont pas mentionnés.
+- Existe-t-il une application Osaurus pour iPhone (iOS) ?
+- Une bêta pour iPhone et iPad est proposée sur TestFlight. Selon [osaurus.ai/windows](https://osaurus.ai/windows), elle s\'appaire avec Osaurus sur votre ordinateur, où tournent les modèles, et non sur le téléphone.
+- Quelle est la différence entre Osaurus et Ollama ?
+- Ollama est surtout un moteur d\'exécution de modèles avec une API locale ; Osaurus est une application native avec agents, mémoire et outils, qui exécute elle-même les modèles et peut aussi utiliser Ollama comme fournisseur (selon le [README](https://github.com/osaurus-ai/osaurus#readme)). PromptQuo
+- De combien de RAM Osaurus a-t-il besoin ?
+- Cela dépend du modèle. Selon l\'éditeur, le petit modèle Raptor tourne sur un Mac de 8 Go et le grand modèle Allosaurus exige 48 Go. PromptQuorum n\'a pas testé ces chiffres.
+- D\'où vient le nom Osaurus ?
+- Les développeurs écrivent sur [osaurus.ai/about](https://osaurus.ai/about) qu\'Osaurus est né d\'un dinosaure : auparavant, ils avaient créé Dinoki, un compagnon d\'IA en pixel art pour Mac.
+- https://github.com/osaurus-ai/osaurus#readme
+- Osaurus — README du projet
+- Modèles, fournisseurs, configuration requise, fonctions d\'agent et télémétrie.
+- https://osaurus.ai/windows
+- Application Windows 11, exigences des modèles locaux et bêta iPhone.
+- https://osaurus.ai/privacy
+- Osaurus — Politique de confidentialité
+- Traitement des données locales et cloud, diagnostics.
+- https://github.com/osaurus-ai/osaurus/releases/latest
+- Osaurus — Versions sur GitHub
+- Version Mac actuelle et date de publication.
+- Osaurusは、オープンソースのAIモデルをお使いのコンピューター上で実行する、Apple Silicon搭載Mac向けの無料のネイティブSwiftアプリです。アカウントもサブスクリプションも不要です。Mac版は（プロジェクトのリポジトリによると）MITライセンスのオープンソースで、ネイティブのWindows 11版もMicrosoft Storeで配布されています（[osaurus.ai/windows](https://osaurus.ai/windows)による）。ローカルモデルはMLXで自ら実行し、Ollama、LM Studio、またはOpenAI・Anthropic・Google
+- OsaurusはmacOS 15.5以降のApple Silicon搭載Macで、オープンソースのAIモデルをMLXによりローカル実行する無料のネイティブSwiftアプリです。[osaurus.ai](https://osaurus.ai)によると、ローカルモデルの場合モデルはお使いのコンピューター上で動作し、クラウドモデルや接続サービスには送信した内容が渡ります。Mac版はMITライセンスのオープンソースで（リポジトリによる）、ネイティブのWindows 11版はMicrosoft Storeで無料です。OllamaやLM Studioにも接続でき、エージェント機能（ファイル読み取り、ツール
+- はい。[osaurus.ai](https://osaurus.ai)によるとOsaurusは無料でアカウントも不要で、Mac版は（リポジトリによると）MITライセンスのオープンソースです。ダウンロードして初回起動時にローカルモデルを選べば、チャットを始められます。Mac版はApple Silicon向けのネイティブSwiftアプリで、osaurus.aiによるとネイティブのWindows 11版も案内されています。
+- ローカル利用は無料で上限なし。有料なのはOsaurus Cloudのクレジットとチーム向けWorkspacesのみ
+- WindowsやiPhone向けのOsaurusはある？
+- ローカルモデルはMac内蔵のMLXランタイムで実行。OllamaとLM Studioはプロバイダーとして接続可能（[プロジェクトのREADME](https://github.com/osaurus-ai/osaurus#readme)による）
+- 任意のクラウド事業者：OpenAI、Anthropic、Google Gemini、xAI、OpenRouterなど、設定した場合のみ（READMEによる）
+- READMEによると、Mac版の匿名利用統計とクラッシュレポートは初期状態で有効で、それぞれオフにできます
+- Osaurusは[osaurus.ai](https://osaurus.ai)で公開されている無料のネイティブSwiftアプリで、Apple Silicon搭載MacでオープンソースのAIモデルを実行します。ネイティブのWindows 11版もあります。Mac版の最新リリースは2026年12月11日付のバージョン1.0.21で（[リリースページ](https://github.com/osaurus-ai/osaurus/releases/latest)）、開発は活発に続いています。
+- ローカルモデルを自ら実行し（[osaurus.ai](https://osaurus.ai)によるとMacではMLXで高速化）、OllamaやLM Studioにも接続可能
+- Osaurusはローカルモデルを自ら実行し、他のプロバイダーにも接続できます。Mac版にはApple SiliconとmacOS 15.5以降が必要です。[osaurus.ai](https://osaurus.ai)によると、x64とARM64のPC向けWindows 11版と、ベータ版のiPhone・iPadアプリもあります。
+- MLXはApple Silicon向けのAppleの機械学習フレームワークです。Osaurusはこれでローカルモデルを自ら実行するため、別のバックエンドは不要です。モデルはMシリーズチップのユニファイドメモリを活かす設計です。
+- Osaurusはクラウド事業者（OpenAI、Anthropic、Google Gemini、xAI、OpenRouterなど、[README](https://github.com/osaurus-ai/osaurus#readme)による）や、任意の有料サービスOsaurus Cloudにも接続できます。利用は任意で、ローカル利用にクラウド事業者は不要です。その通信には各事業者の条件が適用されます。
+- Macでの診断情報：READMEによると、匿名の利用統計（Aptabase）とクラッシュレポート（Sentry）は初期状態で有効で、チャット、プロンプト、ファイル、キーは含まれず、設定 → プライバシーとセキュリティでオフにできます
+- [プライバシーポリシー](https://osaurus.ai/privacy)（2026年10月23日更新）は診断・利用データを同意した場合のみ収集すると説明していますが、[README](https://github.com/osaurus-ai/osaurus#privacy-and-telemetry)ではMac版の2つの設定は初期状態で有効とされています。インストール後にご自身で確認してください。
+- READMEによると、エージェントは隔離されたLinux VM（macOS 26以降）でコードを実行し、カレンダー、メール、メモなどのAppleアプリをツールとして使い、ブラウザやMacを操作できます。ブラウザとコンピューターの操作は初期状態でオフです。
+- OsaurusはMCPサーバーにもMCPクライアントにもなり、127.0.0.1:1337でOpenAI・Anthropic・Ollama互換のエンドポイントを持つローカルサーバーを動かします（[README](https://github.com/osaurus-ai/osaurus#readme)による）。既存のツールをそこに向けられます。
+- READMEには、端末上の音声文字起こし、ローカルでの画像生成・編集、スケジュールやフォルダの変化で実行できる保存ワークフローも挙げられています。
+- WindowsやiPhone向けのOsaurusはある？
+- Windows版があり、iPhoneとiPad向けはベータ版です（[osaurus.ai/windows](https://osaurus.ai/windows)による）。
+- Windows：x64とARM64のPC向けネイティブWindows 11アプリで、Microsoft Storeで無料。ローカルモデルはNVIDIA CUDA、Vulkan、CPUの順に利用
+- Windowsのローカルモデル：提供元はビデオメモリ8GB以上とRAM 16GBを挙げています。満たさない場合はクラウドモデルを利用
+- iPhoneとiPad：TestFlightで配布中の無料コンパニオンアプリ（ベータ版）。コンピューター上のOsaurusとペアリングし、モデルはそちらで動作
+- PromptQuorumはWindows版とiPhone版をテストしていません
+- 必要なメモリはアプリではなく選ぶモデルで決まります。提供元は[モデルページ](https://osaurus.ai/models)とREADMEで次の例を挙げています。
+- Raptor：プロジェクト独自の小型エージェントモデル。osaurus.aiによると8GBメモリのMacでも動作
+- Allosaurus v0.2：大型モデル。osaurus.aiは48GB以上のMac向けとしています
+- その他のオープンモデル：Gemma、Qwen、gpt-oss、Llama、LFMなどをMLXで実行（READMEによる）
+- Apple Foundation Models：Apple Intelligenceが使えるmacOS 26以降で利用可能
+- Osaurusは数ステップで使い始められ、アカウントも支払いも不要です。[README](https://github.com/osaurus-ai/osaurus#readme)によると、初回起動時に動かし方を選びます：Mac上のプライベートなモデル、Osaurus Cloud、またはすでに持っているAIアカウントです。
+- ローカルで使うには、初回起動時に「このMac上のプライベートなモデル」を選びます。OllamaやLM Studioを別途インストールする必要はありません。
+- Osaurusが提示するモデルをダウンロードするか、Hugging FaceやLM Studioにある手持ちのモデルを再利用して、チャットを始めます。
+- 任意：モデルを増やしたい場合は設定でOllama、LM Studio、クラウド事業者を追加します。必須ではありません。
+- いいえ。OsaurusはローカルモデルをMLXで自ら実行します（[README](https://github.com/osaurus-ai/osaurus#readme)による）。OllamaとLM Studioは任意の追加プロバイダーです。
+- ローカルモデルを自ら実行し、手持ちのOllamaやLM Studioのモデルも使える1つのアプリがほしい
+- ソースコードを確認できるWindowsアプリが必要（osaurus.aiがオープンソースと明記しているのはMac版のみ）
+- Osaurusでのつまずきの多くは、モデルの入手元の思い込みから生じます。ローカルモデルはMLXで自ら実行し、OllamaやLM Studioにも接続できるため、どの構成を使っているか確認してください。
+- [osaurus.ai](https://osaurus.ai)によると、Osaurusは自らローカルモデルを提供し、OllamaやLM Studioにも接続できます。この2つを使う場合は、先にインストールしてモデルを1つ以上ダウンロードしてください。そうしないと接続先がありません。
+- [osaurus.ai](https://osaurus.ai)によると、Mac版にはApple Silicon（M1以降）とmacOS 15.5以降が必要で、Windows 11版もあります。iPhoneアプリはコンピューターと連携するベータ版です。Intel MacとLinuxはosaurus.aiに記載されていません。
+- [osaurus.ai](https://osaurus.ai)によると、Apple Silicon搭載Mac（macOS 15.5以降）とWindows 11（x64とARM64）、さらにベータ版のiPhone・iPadコンパニオンアプリです。Intel MacとLinuxは記載されていません。
+- iPhone（iOS）向けのOsaurusアプリはありますか？
+- TestFlightでiPhoneとiPad向けのベータ版が配布されています。[osaurus.ai/windows](https://osaurus.ai/windows)によると、コンピューター上のOsaurusとペアリングし、モデルはスマートフォンではなくコンピューター側で動きます。
+- Ollamaは主にローカルAPIを持つモデル実行ランタイムです。Osaurusはエージェント、メモリ、ツールを備えたネイティブアプリで、モデルを自ら実行し、Ollamaをプロバイダーとして使うこともできます（[README](https://github.com/osaurus-ai/osaurus#readme)による）。PromptQuorumは両者のベンチマーク比較をしていません。
+- モデルによります。提供元によると、小型のRaptorは8GBのMacで動き、大型のAllosaurusには48GBが必要です。PromptQuorumはこれらの数値をテストしていません。
+- 開発者は[osaurus.ai/about](https://osaurus.ai/about)で、Osaurusは一匹の恐竜から始まったと述べています。以前はMac向けのドット絵AIコンパニオン「Dinoki」を作っていました。
+- https://github.com/osaurus-ai/osaurus#readme
+- モデル、プロバイダー、要件、エージェント機能、テレメトリ。
+- https://osaurus.ai/windows
+- Windows 11版、ローカルモデルの要件、iPhoneベータ版。
+- https://osaurus.ai/privacy
+- https://github.com/osaurus-ai/osaurus/releases/latest
+- Osaurus 是一款面向 Apple Silicon Mac 的免费原生 Swift 应用，在你的电脑上运行开源 AI 模型，无需账户，也无需订阅。据项目仓库，Mac 版以 MIT 许可证开源；Microsoft Store 上另有原生 Windows 11 版（据 [osaurus.ai/windows](https://osaurus.ai/windows)）。它通过 MLX 自行运行本地模型，也可连接 Ollama、LM Studio 或 OpenAI、Anthropic、Google Gemini 等云服务商（据[项目 README](https://github.com/osaur
+- Osaurus 是一款面向 Apple Silicon Mac（macOS 15.5 或更高版本）的免费原生 Swift 应用，通过 MLX 在本地运行开源 AI 模型。据 [osaurus.ai](https://osaurus.ai)，使用本地模型时模型在你的电脑上运行，而云端模型和联网服务会收到你发送的内容。Mac 版以 MIT 许可证开源（据项目仓库），原生 Windows 11 版在 Microsoft Store 免费提供。它还可连接 Ollama 或 LM Studio，具备智能体功能（读取文件、执行工具、自主任务、跨模型共享记忆），并可选用云服务商。据 osaurus.ai，无
+- 是的。据 [osaurus.ai](https://osaurus.ai)，Osaurus 免费且无需账户，Mac 版以 MIT 许可证开源（据项目仓库）：下载后在首次启动时选择本地模型即可开始对话。Mac 版是面向 Apple Silicon 的原生 Swift 应用；据 osaurus.ai，还提供原生 Windows 11 版。
+- 本地使用免费且无上限；仅 Osaurus Cloud 额度和团队 Workspaces 收费
+- Osaurus 有 Windows 或 iPhone 版吗？
+- 本地模型在 Mac 上由内置的 MLX 运行时执行；可将 Ollama 和 LM Studio 作为提供方连接（据[项目 README](https://github.com/osaurus-ai/osaurus#readme)）
+- 可选云服务商：OpenAI、Anthropic、Google Gemini、xAI、OpenRouter 等，仅在你配置后启用（据 README）
+- 据 README，Mac 版的匿名使用统计和崩溃报告默认开启，均可分别关闭
+- Osaurus 是发布于 [osaurus.ai](https://osaurus.ai) 的免费原生 Swift 应用，可在 Apple Silicon Mac 上运行开源 AI 模型，另有原生 Windows 11 版。Mac 版最新发行版为 2026年12月11日的 1.0.21（[发行页面](https://github.com/osaurus-ai/osaurus/releases/latest)），项目仍在积极开发。
+- 自行运行本地模型（据 [osaurus.ai](https://osaurus.ai)，Mac 上由 MLX 加速），也可连接 Ollama 或 LM Studio
+- Osaurus 自行运行本地模型，也可连接其他提供方。Mac 版需要 Apple Silicon 和 macOS 15.5 或更高版本；据 [osaurus.ai](https://osaurus.ai)，还有面向 x64 和 ARM64 电脑的 Windows 11 版，以及处于测试阶段的 iPhone 和 iPad 应用。
+- MLX 是 Apple 面向 Apple Silicon 的机器学习框架，Osaurus 用它自行运行本地模型，无需另装后端。这类模型旨在利用 M 系列芯片的统一内存。
+- Osaurus 还可连接云服务商（OpenAI、Anthropic、Google Gemini、xAI、OpenRouter 等，据 [README](https://github.com/osaurus-ai/osaurus#readme)），或其可选的付费服务 Osaurus Cloud。是否使用由你决定：本地使用无需任何云服务商，该部分流量适用各服务商自己的条款。
+- Mac 版诊断数据：据 README，匿名使用统计（Aptabase）和崩溃报告（Sentry）默认开启，不含聊天、提示词、文件和密钥，可在“设置 → 隐私与安全”中关闭
+- [隐私政策](https://osaurus.ai/privacy)（2026年10月23日更新）称诊断与使用数据需用户主动同意才收集，而 [README](https://github.com/osaurus-ai/osaurus#privacy-and-telemetry) 称 Mac 版的两个开关默认开启。安装后请自行检查。
+- 据 README，智能体可在隔离的 Linux 虚拟机中运行代码（macOS 26 或更高版本），把日历、邮件、备忘录等 Apple 应用当作工具使用，并控制浏览器或 Mac；浏览器与电脑控制默认关闭。
+- Osaurus 既是 MCP 服务器也是 MCP 客户端，并在 127.0.0.1:1337 运行本地服务器，提供兼容 OpenAI、Anthropic 和 Ollama 的端点（据 [README](https://github.com/osaurus-ai/osaurus#readme)），现有工具可直接指向它。
+- README 还列出设备端语音转写、本地图像生成与编辑，以及可按计划或在文件夹变化时运行的已保存工作流。
+- Osaurus 有 Windows 或 iPhone 版吗？
+- 有 Windows 版，iPhone 和 iPad 版处于测试阶段（据 [osaurus.ai/windows](https://osaurus.ai/windows)）。
+- Windows：面向 x64 和 ARM64 电脑的原生 Windows 11 应用，在 Microsoft Store 免费；本地模型依次使用 NVIDIA CUDA、Vulkan、CPU
+- Windows 本地模型：厂商列出 8 GB 及以上显存和 16 GB 内存；达不到时可用云端模型
+- iPhone 和 iPad：TestFlight 上的免费配套应用（测试版），与电脑上的 Osaurus 配对，模型在电脑上运行
+- PromptQuorum 未测试过 Windows 版和 iPhone 版
+- 所需内存取决于所选模型，而不是应用本身。厂商在[模型页面](https://osaurus.ai/models)和 README 中给出以下例子。
+- Raptor：项目自有的小型智能体模型，osaurus.ai 称在仅 8 GB 内存的 Mac 上即可运行
+- Allosaurus v0.2：大型模型，osaurus.ai 标注需要 48 GB 及以上内存的 Mac
+- 其他开放模型：通过 MLX 运行 Gemma、Qwen、gpt-oss、Llama、LFM 等（据 README）
+- Apple Foundation Models：在支持 Apple Intelligence 的 macOS 26 或更高版本上可用
+- 让 Osaurus 运行起来只需几步，无需账户或付款。据 [README](https://github.com/osaurus-ai/osaurus#readme)，首次启动时你选择运行方式：Mac 上的私有模型、Osaurus Cloud，或你已有的 AI 账户。
+- 首次启动时选择“本机私有模型”即可保持本地运行；无需另外安装 Ollama 或 LM Studio。
+- 下载 Osaurus 提供的模型，或复用你在 Hugging Face 或 LM Studio 中已有的模型，然后开始对话。
+- 可选：若想要更多模型，可在设置中添加 Ollama、LM Studio 或云服务商，并非必需。
+- 不需要。Osaurus 通过 MLX 自行运行本地模型（据 [README](https://github.com/osaurus-ai/osaurus#readme)）。Ollama 和 LM Studio 是可选的额外提供方。
+- 想要一款既能自行运行本地模型、又能使用现有 Ollama 或 LM Studio 模型的应用
+- 需要可审查源代码的 Windows 应用——osaurus.ai 只标明 Mac 版开源
+- 使用 Osaurus 时的多数问题来自对模型来源的误解：它通过 MLX 自行运行本地模型，也可连接 Ollama 或 LM Studio——请确认你用的是哪种配置。
+- 据 [osaurus.ai](https://osaurus.ai)，Osaurus 自身提供本地模型，也可连接 Ollama 或 LM Studio。若要使用这两者之一，请先安装并至少下载一个模型，否则 Osaurus 在那一侧没有可连接的对象。
+- 据 [osaurus.ai](https://osaurus.ai)，Mac 版需要 Apple Silicon（M1 或更高）和 macOS 15.5 或更高版本，另有 Windows 11 版；iPhone 应用是配合电脑使用的测试版。osaurus.ai 未列出 Intel Mac 和 Linux。
+- 据 [osaurus.ai](https://osaurus.ai)：Apple Silicon Mac（macOS 15.5 或更高版本）和 Windows 11（x64 和 ARM64），另有测试版的 iPhone 和 iPad 配套应用。未列出 Intel Mac 和 Linux。
+- Osaurus 有 iPhone（iOS）应用吗？
+- TestFlight 上提供 iPhone 和 iPad 测试版。据 [osaurus.ai/windows](https://osaurus.ai/windows)，它与电脑上的 Osaurus 配对，模型在电脑而不是手机上运行。
+- Ollama 主要是带本地 API 的模型运行时；Osaurus 是带智能体、记忆和工具的原生应用，自行运行模型，也能把 Ollama 当作提供方（据 [README](https://github.com/osaurus-ai/osaurus#readme)）。PromptQuorum 未对两者做过基准对比。
+- 取决于模型。厂商称其小型 Raptor 模型可在 8 GB 的 Mac 上运行，大型 Allosaurus 模型需要 48 GB。PromptQuorum 未测试过这些数字。
+- 开发者在 [osaurus.ai/about](https://osaurus.ai/about) 写道，Osaurus 始于一只恐龙：此前他们做过 Dinoki，一款 Mac 上的像素风 AI 伙伴。
+- https://github.com/osaurus-ai/osaurus#readme
+- https://osaurus.ai/windows
+- Windows 11 应用、本地模型要求和 iPhone 测试版。
+- https://osaurus.ai/privacy
+- https://github.com/osaurus-ai/osaurus/releases/latest
+- Osaurus es una app nativa en Swift y gratuita para Mac con Apple Silicon que ejecuta modelos de IA de código abierto en tu ordenador, sin cuenta ni suscripción. La app para Mac es de código abierto con licencia MIT (según el repositorio del proyecto) y hay una app nativa para Windows 11 en Microsoft
+- Osaurus es una app nativa en Swift y gratuita para Mac con Apple Silicon y macOS 15.5 o posterior que ejecuta localmente modelos de IA de código abierto mediante MLX; según [osaurus.ai](https://osaurus.ai), con un modelo local el modelo se ejecuta en tu ordenador, mientras que los modelos en la nube
+- Sí. Según [osaurus.ai](https://osaurus.ai), Osaurus es gratis y no exige cuenta, y la app para Mac es de código abierto con licencia MIT (según el repositorio): la descargas, eliges un modelo local en el primer arranque y empiezas a chatear. La app para Mac es una aplicación nativa en Swift para App
+- Sin coste ni límites para el uso local; solo se pagan los créditos de Osaurus Cloud y los Workspaces de equipo
+- ¿Hay Osaurus para Windows o iPhone?
+- ¿Qué modelos ejecuta Osaurus y cuánta memoria necesitas?
+- Los modelos locales se ejecutan en Mac con el motor MLX integrado; Ollama y LM Studio se pueden conectar como proveedores (según el [README del proyecto](https://github.com/osaurus-ai/osaurus#readme))
+- Proveedores en la nube opcionales: OpenAI, Anthropic, Google Gemini, xAI, OpenRouter y otros, si los configuras (según el README)
+- Según el README, las estadísticas anónimas de uso y los informes de fallos vienen activados en la app para Mac y se pueden desactivar
+- Osaurus es una aplicación nativa en Swift y gratuita, publicada en [osaurus.ai](https://osaurus.ai), que ejecuta modelos de IA de código abierto en Mac con Apple Silicon; además existe una app nativa para Windows 11. La última versión para Mac es la 1.0.21, del 11 de diciembre de 2026 ([página de ve
+- Ejecuta él mismo los modelos locales (aceleración MLX en Mac, según [osaurus.ai](https://osaurus.ai)) y también puede conectarse a Ollama o LM Studio
+- Osaurus ejecuta él mismo los modelos locales y también puede conectarse a otros proveedores. La app para Mac necesita Apple Silicon y macOS 15.5 o posterior; según [osaurus.ai](https://osaurus.ai), existe además una app para Windows 11 en PC x64 y ARM64, y una app para iPhone y iPad en beta.
+- MLX es el framework de aprendizaje automático de Apple para Apple Silicon; Osaurus lo usa para ejecutar los modelos locales sin un backend aparte. Esos modelos están pensados para aprovechar la memoria unificada de los chips de la serie M.
+- Osaurus también puede conectarse a proveedores en la nube — OpenAI, Anthropic, Google Gemini, xAI, OpenRouter y otros (según el [README](https://github.com/osaurus-ai/osaurus#readme)) — o a su servicio opcional de pago Osaurus Cloud. Es voluntario: el uso local no necesita ningún proveedor en la nub
+- Diagnósticos en Mac: según el README, las estadísticas anónimas de uso (Aptabase) y los informes de fallos (Sentry) vienen activados, no incluyen chats, prompts, archivos ni claves y se desactivan en Ajustes → Privacidad y seguridad
+- La [política de privacidad](https://osaurus.ai/privacy) (actualizada el 23 de octubre de 2026) describe los datos de diagnóstico y uso como opcionales con consentimiento previo, mientras que según el [README](https://github.com/osaurus-ai/osaurus#privacy-and-telemetry) ambos ajustes vienen activados
+- Sandbox, apps de Apple y navegador
+- Según el README, los agentes pueden ejecutar código en una máquina virtual Linux aislada (macOS 26 o posterior), usar apps de Apple como Calendario, Mail y Notas, y controlar un navegador o el Mac; el control del navegador y del ordenador viene desactivado.
+- MCP y servidor de API local
+- Osaurus es servidor y cliente MCP y ofrece un servidor local en 127.0.0.1:1337 con endpoints compatibles con OpenAI, Anthropic y Ollama (según el [README](https://github.com/osaurus-ai/osaurus#readme)), para que tus herramientas actuales lo usen.
+- Voz, imágenes y flujos de trabajo
+- El README menciona además transcripción de voz en el dispositivo, generación y edición de imágenes en local y flujos de trabajo guardados que se ejecutan según un horario o cuando cambia una carpeta.
+- ¿Hay Osaurus para Windows o iPhone?
+- Sí para Windows, y en beta para iPhone y iPad (según [osaurus.ai/windows](https://osaurus.ai/windows)).
+- Windows: app nativa para Windows 11 en PC x64 y ARM64, gratis en Microsoft Store; los modelos locales usan NVIDIA CUDA, después Vulkan y después la CPU
+- Modelos locales en Windows: el fabricante indica 8 GB de memoria de vídeo o más y 16 GB de RAM; sin eso, quedan los modelos en la nube
+- iPhone y iPad: app complementaria gratuita en beta en TestFlight, emparejada con Osaurus en tu ordenador, donde se ejecutan los modelos
+- PromptQuorum no ha probado las apps para Windows y iPhone
+- ¿Qué modelos ejecuta Osaurus y cuánta memoria necesitas?
+- La memoria necesaria depende del modelo elegido, no de la app. El fabricante cita estos ejemplos en su [página de modelos](https://osaurus.ai/models) y en el README.
+- Raptor: el modelo pequeño de agente del proyecto, que según osaurus.ai funciona en Mac con solo 8 GB de memoria
+- Allosaurus v0.2: un modelo grande que osaurus.ai indica para Mac con 48 GB de memoria o más
+- Otros modelos abiertos: Gemma, Qwen, gpt-oss, Llama, LFM y más mediante MLX (según el README)
+- Apple Foundation Models: disponibles en macOS 26 o posterior con Apple Intelligence
+- Poner en marcha Osaurus requiere pocos pasos, sin cuenta ni pago. Según el [README](https://github.com/osaurus-ai/osaurus#readme), en el primer arranque eliges cómo funciona: un modelo privado en tu Mac, Osaurus Cloud o una cuenta de IA que ya tengas.
+- En el primer arranque, elige un modelo privado en este Mac para quedarte en local; no hace falta instalar Ollama ni LM Studio.
+- Descarga el modelo que ofrece Osaurus, o reutiliza modelos que ya tengas de Hugging Face o LM Studio, y empieza a chatear.
+- Opcional: añade Ollama, LM Studio o un proveedor en la nube en los ajustes si quieres más modelos; no es necesario.
+- No. Osaurus ejecuta él mismo los modelos locales mediante MLX (según el [README](https://github.com/osaurus-ai/osaurus#readme)). Ollama y LM Studio son proveedores adicionales opcionales.
+- Quieres una sola app que ejecute modelos locales y que además pueda usar tus modelos de Ollama o LM Studio
+- Necesitas una app para Windows con código fuente revisable: osaurus.ai solo declara código abierto para la app de Mac
+- Gratis (planes en la nube de pago)
+- Gratis (planes en la nube de pago)
+- La mayoría de los problemas con Osaurus vienen de suponer de dónde saca los modelos: ejecuta él mismo los modelos locales mediante MLX y también puede conectarse a Ollama o LM Studio; comprueba qué configuración usas.
+- Según [osaurus.ai](https://osaurus.ai), Osaurus ofrece sus propios modelos locales y también puede conectarse a Ollama o LM Studio. Si quieres usar uno de esos dos, instálalo y descarga antes al menos un modelo; si no, Osaurus no tiene nada a lo que conectarse ahí.
+- Según [osaurus.ai](https://osaurus.ai), la app para Mac requiere Apple Silicon (M1 o posterior) y macOS 15.5 o posterior, y hay una app para Windows 11; la app para iPhone es un complemento en beta de tu ordenador. Los Mac Intel y Linux no figuran en osaurus.ai.
+- Según [osaurus.ai](https://osaurus.ai): Mac con Apple Silicon (macOS 15.5 o posterior) y Windows 11 (x64 y ARM64), además de una app complementaria para iPhone y iPad en beta. No figuran los Mac Intel ni Linux.
+- ¿Hay una app de Osaurus para iPhone (iOS)?
+- Hay una beta para iPhone y iPad en TestFlight. Según [osaurus.ai/windows](https://osaurus.ai/windows), se empareja con Osaurus en tu ordenador, y los modelos se ejecutan allí, no en el teléfono.
+- ¿En qué se diferencian Osaurus y Ollama?
+- Ollama es sobre todo un motor para ejecutar modelos con una API local; Osaurus es una app nativa con agentes, memoria y herramientas que ejecuta modelos por sí misma y también puede usar Ollama como proveedor (según el [README](https://github.com/osaurus-ai/osaurus#readme)). PromptQuorum no los ha c
+- ¿Cuánta RAM necesita Osaurus?
+- Depende del modelo. Según el fabricante, su modelo pequeño Raptor funciona en Mac de 8 GB y el grande Allosaurus necesita 48 GB. PromptQuorum no ha probado estas cifras.
+- ¿De dónde viene el nombre Osaurus?
+- Los desarrolladores escriben en [osaurus.ai/about](https://osaurus.ai/about) que Osaurus empezó con un dinosaurio: antes crearon Dinoki, un compañero de IA en pixel art para Mac.
+- https://github.com/osaurus-ai/osaurus#readme
+- Osaurus — README del proyecto
+- Modelos, proveedores, requisitos, funciones de agente y telemetría.
+- https://osaurus.ai/windows
+- App para Windows 11, requisitos de modelos locales y beta de iPhone.
+- https://osaurus.ai/privacy
+- Osaurus — Política de privacidad
+- Tratamiento de datos locales y en la nube y diagnósticos.
+- https://github.com/osaurus-ai/osaurus/releases/latest
+- Osaurus — Versiones en GitHub
+- Versión actual para Mac y fecha de publicación.
+- Osaurus é um app nativo em Swift e gratuito para Macs com Apple Silicon que executa modelos de IA de código aberto no seu computador, sem conta nem assinatura. O app para Mac é de código aberto sob a licença MIT (segundo o repositório do projeto) e há um app nativo para Windows 11 na Microsoft Store
+- Osaurus é um app nativo em Swift e gratuito para Macs com Apple Silicon e macOS 15.5 ou posterior que executa localmente modelos de IA de código aberto via MLX; segundo [osaurus.ai](https://osaurus.ai), com um modelo local o modelo roda no seu computador, enquanto os modelos em nuvem e os serviços c
+- Sim. Segundo [osaurus.ai](https://osaurus.ai), o Osaurus é gratuito e não exige conta, e o app para Mac é de código aberto sob a licença MIT (segundo o repositório): você baixa, escolhe um modelo local na primeira abertura e começa a conversar. O app para Mac é um aplicativo nativo em Swift para App
+- Sem custo e sem limites no uso local; só os créditos do Osaurus Cloud e os Workspaces de equipe são pagos
+- Existe Osaurus para Windows ou iPhone?
+- Quais modelos o Osaurus executa e quanta memória é preciso?
+- Os modelos locais rodam no Mac pelo mecanismo MLX integrado; Ollama e LM Studio podem ser conectados como provedores (segundo o [README do projeto](https://github.com/osaurus-ai/osaurus#readme))
+- Provedores em nuvem opcionais: OpenAI, Anthropic, Google Gemini, xAI, OpenRouter e outros, se você configurar (segundo o README)
+- Segundo o README, estatísticas anônimas de uso e relatórios de falhas vêm ativados no app para Mac e podem ser desativados
+- Osaurus é um aplicativo nativo em Swift e gratuito, publicado em [osaurus.ai](https://osaurus.ai), que executa modelos de IA de código aberto em Macs com Apple Silicon; há também um app nativo para Windows 11. A versão mais recente para Mac é a 1.0.21, de 11 de dezembro de 2026 ([página de versões](
+- Executa os modelos locais por conta própria (aceleração MLX no Mac, segundo [osaurus.ai](https://osaurus.ai)) e também pode se conectar ao Ollama ou ao LM Studio
+- Osaurus executa os modelos locais por conta própria e também pode se conectar a outros provedores. O app para Mac exige Apple Silicon e macOS 15.5 ou posterior; segundo [osaurus.ai](https://osaurus.ai), há ainda um app para Windows 11 em PCs x64 e ARM64 e um app para iPhone e iPad em beta.
+- MLX é o framework de aprendizado de máquina da Apple para Apple Silicon; o Osaurus o usa para executar os modelos locais, sem backend separado. Esses modelos são feitos para aproveitar a memória unificada dos chips da série M.
+- O Osaurus também pode se conectar a provedores em nuvem — OpenAI, Anthropic, Google Gemini, xAI, OpenRouter e outros (segundo o [README](https://github.com/osaurus-ai/osaurus#readme)) — ou ao serviço pago e opcional Osaurus Cloud. É uma escolha: o uso local não precisa de provedor em nuvem, e a esse
+- Diagnóstico no Mac: segundo o README, estatísticas anônimas de uso (Aptabase) e relatórios de falhas (Sentry) vêm ativados, não incluem chats, prompts, arquivos nem chaves e podem ser desativados em Ajustes → Privacidade e Segurança
+- A [política de privacidade](https://osaurus.ai/privacy) (atualizada em 23 de outubro de 2026) descreve os dados de diagnóstico e uso como opt-in, enquanto o [README](https://github.com/osaurus-ai/osaurus#privacy-and-telemetry) informa que as duas opções vêm ativadas no app para Mac. Confira as duas 
+- Sandbox, apps da Apple e navegador
+- Segundo o README, os agentes podem executar código em uma VM Linux isolada (macOS 26 ou posterior), usar apps da Apple como Calendário, Mail e Notas e controlar um navegador ou o Mac; o controle do navegador e do computador vem desativado.
+- MCP e servidor de API local
+- O Osaurus é servidor e cliente MCP e mantém um servidor local em 127.0.0.1:1337 com endpoints compatíveis com OpenAI, Anthropic e Ollama (segundo o [README](https://github.com/osaurus-ai/osaurus#readme)), para suas ferramentas atuais usarem.
+- Voz, imagens e fluxos de trabalho
+- O README também cita transcrição de voz no dispositivo, geração e edição local de imagens e fluxos de trabalho salvos que rodam por agendamento ou quando uma pasta muda.
+- Existe Osaurus para Windows ou iPhone?
+- Sim para Windows, e em beta para iPhone e iPad (segundo [osaurus.ai/windows](https://osaurus.ai/windows)).
+- Windows: app nativo para Windows 11 em PCs x64 e ARM64, grátis na Microsoft Store; os modelos locais usam NVIDIA CUDA, depois Vulkan e depois a CPU
+- Modelos locais no Windows: o fabricante indica 8 GB de memória de vídeo ou mais e 16 GB de RAM; sem isso, restam os modelos em nuvem
+- iPhone e iPad: app complementar gratuito em beta no TestFlight, pareado com o Osaurus no seu computador, onde os modelos rodam
+- A PromptQuorum não testou os apps para Windows e iPhone
+- Quais modelos o Osaurus executa e quanta memória é preciso?
+- A memória necessária depende do modelo escolhido, não do app. O fabricante cita estes exemplos na [página de modelos](https://osaurus.ai/models) e no README.
+- Raptor: o pequeno modelo de agente do projeto, que segundo osaurus.ai roda em Macs com apenas 8 GB de memória
+- Allosaurus v0.2: um modelo grande que osaurus.ai indica para Macs com 48 GB de memória ou mais
+- Outros modelos abertos: Gemma, Qwen, gpt-oss, Llama, LFM e mais via MLX (segundo o README)
+- Apple Foundation Models: disponíveis no macOS 26 ou posterior com Apple Intelligence
+- Colocar o Osaurus para funcionar leva poucos passos, sem conta nem pagamento. Segundo o [README](https://github.com/osaurus-ai/osaurus#readme), na primeira abertura você escolhe como ele roda: um modelo privado no seu Mac, Osaurus Cloud ou uma conta de IA que você já tem.
+- Na primeira abertura, escolha um modelo privado neste Mac para ficar local; não é preciso instalar Ollama nem LM Studio.
+- Baixe o modelo oferecido pelo Osaurus, ou reaproveite modelos que você já tem do Hugging Face ou do LM Studio, e comece a conversar.
+- Opcional: adicione Ollama, LM Studio ou um provedor em nuvem nas configurações se quiser mais modelos; não é obrigatório.
+- Não. O Osaurus executa os modelos locais por conta própria via MLX (segundo o [README](https://github.com/osaurus-ai/osaurus#readme)). Ollama e LM Studio são provedores extras opcionais.
+- Você quer um único app que rode modelos locais e também use seus modelos do Ollama ou do LM Studio
+- Você precisa de um app para Windows com código-fonte auditável: osaurus.ai declara código aberto só para o app de Mac
+- Grátis (planos em nuvem pagos)
+- Grátis (planos em nuvem pagos)
+- A maioria das dificuldades com o Osaurus vem de suposições sobre a origem dos modelos: ele executa os modelos locais via MLX e também pode se conectar ao Ollama ou ao LM Studio; confira qual configuração você usa.
+- Segundo [osaurus.ai](https://osaurus.ai), o Osaurus oferece modelos locais próprios e também pode se conectar ao Ollama ou ao LM Studio. Se quiser usar um deles, instale-o e baixe antes pelo menos um modelo; caso contrário, o Osaurus não tem a que se conectar ali.
+- Segundo [osaurus.ai](https://osaurus.ai), o app para Mac exige Apple Silicon (M1 ou posterior) e macOS 15.5 ou posterior, e há um app para Windows 11; o app para iPhone é um complemento em beta do seu computador. Macs Intel e Linux não são listados em osaurus.ai.
+- Segundo [osaurus.ai](https://osaurus.ai): Macs com Apple Silicon (macOS 15.5 ou posterior) e Windows 11 (x64 e ARM64), além de um app complementar para iPhone e iPad em beta. Macs Intel e Linux não são listados.
+- Existe um app do Osaurus para iPhone (iOS)?
+- Há uma versão beta para iPhone e iPad no TestFlight. Segundo [osaurus.ai/windows](https://osaurus.ai/windows), ela se pareia com o Osaurus no seu computador, e os modelos rodam nele, não no celular.
+- Qual é a diferença entre Osaurus e Ollama?
+- O Ollama é principalmente um mecanismo para rodar modelos com API local; o Osaurus é um app nativo com agentes, memória e ferramentas que executa modelos por conta própria e também pode usar o Ollama como provedor (segundo o [README](https://github.com/osaurus-ai/osaurus#readme)). A PromptQuorum não
+- Quanta RAM o Osaurus precisa?
+- Depende do modelo. Segundo o fabricante, o modelo pequeno Raptor roda em Macs de 8 GB e o grande Allosaurus exige 48 GB. A PromptQuorum não testou esses números.
+- De onde vem o nome Osaurus?
+- Os desenvolvedores escrevem em [osaurus.ai/about](https://osaurus.ai/about) que o Osaurus começou com um dinossauro: antes dele criaram o Dinoki, um companheiro de IA em pixel art para Mac.
+- https://github.com/osaurus-ai/osaurus#readme
+- Osaurus — README do projeto
+- Modelos, provedores, requisitos, recursos de agente e telemetria.
+- https://osaurus.ai/windows
+- App para Windows 11, requisitos de modelos locais e beta para iPhone.
+- https://osaurus.ai/privacy
+- Osaurus — Política de Privacidade
+- Tratamento de dados locais e em nuvem e diagnóstico.
+- https://github.com/osaurus-ai/osaurus/releases/latest
+- Osaurus — Versões no GitHub
+- Versão atual para Mac e data de lançamento.
+- Osaurus تطبيق Swift أصلي ومجاني لأجهزة Mac بمعالج Apple Silicon يشغّل نماذج ذكاء اصطناعي مفتوحة المصدر على حاسوبك، دون حساب ودون اشتراك. تطبيق Mac مفتوح المصدر برخصة MIT (وفق مستودع المشروع)، ويتوفر تطبيق أصلي لنظام Windows 11 في Microsoft Store (وفق [osaurus.ai/windows](https://osaurus.ai/windows))
+- Osaurus تطبيق Swift أصلي ومجاني لأجهزة Mac بمعالج Apple Silicon بنظام macOS 15.5 أو أحدث، يشغّل محلياً نماذج ذكاء اصطناعي مفتوحة المصدر عبر MLX. وفق [osaurus.ai](https://osaurus.ai)، مع النموذج المحلي يعمل النموذج على حاسوبك، بينما تستلم النماذج السحابية والخدمات المتصلة ما ترسله إليها. تطبيق Mac مف
+- نعم. وفق [osaurus.ai](https://osaurus.ai)، Osaurus مجاني ولا يتطلب حساباً، وتطبيق Mac مفتوح المصدر برخصة MIT (وفق مستودع المشروع): تنزّله وتختار نموذجاً محلياً عند التشغيل الأول ثم تبدأ المحادثة. تطبيق Mac تطبيق Swift أصلي لمعالجات Apple Silicon؛ ووفق osaurus.ai توجد أيضاً نسخة أصلية لنظام Windows 1
+- لا تكلفة ولا حدود للاستخدام المحلي؛ المدفوع فقط رصيد Osaurus Cloud ومساحات عمل الفرق (Workspaces)
+- هل يتوفر Osaurus على Windows أو iPhone؟
+- ما النماذج التي يشغّلها Osaurus وكم تحتاج من الذاكرة؟
+- تعمل النماذج المحلية على Mac عبر محرك MLX المدمج، ويمكن ربط Ollama وLM Studio كمزودين (وفق [ملف README](https://github.com/osaurus-ai/osaurus#readme))
+- مزودون سحابيون اختياريون: OpenAI وAnthropic وGoogle Gemini وxAI وOpenRouter وغيرهم، إذا أعددتهم (وفق README)
+- وفق README، إحصاءات الاستخدام المجهولة وتقارير الأعطال مفعّلة افتراضياً في تطبيق Mac ويمكن إيقاف كل منها
+- Osaurus تطبيق Swift أصلي ومجاني منشور على [osaurus.ai](https://osaurus.ai) يشغّل نماذج ذكاء اصطناعي مفتوحة المصدر على أجهزة Mac بمعالج Apple Silicon، ويوجد أيضاً تطبيق أصلي لنظام Windows 11. أحدث إصدار لـ Mac هو 1.0.21 بتاريخ 11 ديسمبر 2026 ([صفحة الإصدارات](https://github.com/osaurus-ai/osaurus/rel
+- يشغّل النماذج المحلية بنفسه (تسريع MLX على Mac، وفق [osaurus.ai](https://osaurus.ai)) ويمكنه أيضاً الاتصال بـ Ollama أو LM Studio
+- يشغّل Osaurus النماذج المحلية بنفسه ويمكنه أيضاً الاتصال بمزودين آخرين. يتطلب تطبيق Mac معالج Apple Silicon ونظام macOS 15.5 أو أحدث؛ ووفق [osaurus.ai](https://osaurus.ai) يوجد أيضاً تطبيق Windows 11 لأجهزة x64 وARM64، وتطبيق iPhone وiPad بنسخة تجريبية.
+- MLX هو إطار Apple للتعلم الآلي المخصص لـ Apple Silicon، ويستخدمه Osaurus لتشغيل النماذج المحلية بنفسه دون خلفية منفصلة. صُممت هذه النماذج للاستفادة من الذاكرة الموحدة في رقاقات الفئة M.
+- يمكن لـ Osaurus أيضاً الاتصال بمزودين سحابيين (OpenAI وAnthropic وGoogle Gemini وxAI وOpenRouter وغيرهم، وفق [README](https://github.com/osaurus-ai/osaurus#readme))، أو بخدمته الاختيارية المدفوعة Osaurus Cloud. هذا اختياري: الاستخدام المحلي لا يحتاج إلى أي مزود سحابي، وتسري شروط كل مزود على تلك البي
+- بيانات التشخيص على Mac: وفق README، إحصاءات الاستخدام المجهولة (Aptabase) وتقارير الأعطال (Sentry) مفعّلة افتراضياً، ولا تتضمن المحادثات أو المطالبات أو الملفات أو المفاتيح، ويمكن إيقافها من الإعدادات → الخصوصية والأمان
+- تصف [سياسة الخصوصية](https://osaurus.ai/privacy) (آخر تحديث 23 أكتوبر 2026) بيانات التشخيص والاستخدام بأنها تتطلب موافقة مسبقة، بينما يذكر [README](https://github.com/osaurus-ai/osaurus#privacy-and-telemetry) أن الخيارين مفعّلان افتراضياً في تطبيق Mac. تحقق منهما بنفسك بعد التثبيت.
+- بيئة معزولة وتطبيقات Apple والمتصفح
+- وفق README، يمكن للوكلاء تشغيل الشيفرة في جهاز Linux افتراضي معزول (macOS 26 أو أحدث)، واستخدام تطبيقات Apple مثل التقويم والبريد والملاحظات كأدوات، والتحكم في متصفح أو في Mac؛ والتحكم في المتصفح والحاسوب متوقف افتراضياً.
+- يعمل Osaurus خادماً وعميلاً لـ MCP، ويشغّل خادماً محلياً على 127.0.0.1:1337 بنقاط وصول متوافقة مع OpenAI وAnthropic وOllama (وفق [README](https://github.com/osaurus-ai/osaurus#readme))، فتستطيع أدواتك الحالية استخدامه.
+- يذكر README أيضاً تحويل الكلام إلى نص على الجهاز، وتوليد الصور وتعديلها محلياً، ومسارات عمل محفوظة تعمل وفق جدول أو عند تغيّر مجلد.
+- هل يتوفر Osaurus على Windows أو iPhone؟
+- نعم على Windows، وبنسخة تجريبية على iPhone وiPad (وفق [osaurus.ai/windows](https://osaurus.ai/windows)).
+- Windows: تطبيق أصلي لنظام Windows 11 لأجهزة x64 وARM64، مجاني في Microsoft Store؛ تستخدم النماذج المحلية NVIDIA CUDA ثم Vulkan ثم المعالج
+- النماذج المحلية على Windows: يذكر المطور ذاكرة رسوميات 8 GB أو أكثر و16 GB من RAM؛ ودون ذلك تبقى النماذج السحابية
+- iPhone وiPad: تطبيق مرافق مجاني بنسخة تجريبية عبر TestFlight، يقترن بـ Osaurus على حاسوبك حيث تعمل النماذج
+- لم تختبر PromptQuorum تطبيقي Windows وiPhone
+- ما النماذج التي يشغّلها Osaurus وكم تحتاج من الذاكرة؟
+- تعتمد الذاكرة المطلوبة على النموذج المختار لا على التطبيق. يذكر المطور هذه الأمثلة في [صفحة النماذج](https://osaurus.ai/models) وملف README.
+- Raptor: نموذج الوكيل الصغير الخاص بالمشروع، ويقول osaurus.ai إنه يعمل على أجهزة Mac بذاكرة 8 GB فقط
+- Allosaurus v0.2: نموذج كبير يحدده osaurus.ai لأجهزة Mac بذاكرة 48 GB أو أكثر
+- نماذج مفتوحة أخرى: Gemma وQwen وgpt-oss وLlama وLFM وغيرها عبر MLX (وفق README)
+- Apple Foundation Models: متاحة على macOS 26 أو أحدث مع Apple Intelligence
+- يتطلب تشغيل Osaurus خطوات قليلة دون حساب أو دفع. ووفق [README](https://github.com/osaurus-ai/osaurus#readme)، تختار عند التشغيل الأول طريقة عمله: نموذج خاص على جهاز Mac، أو Osaurus Cloud، أو حساب ذكاء اصطناعي تملكه.
+- عند التشغيل الأول اختر نموذجاً خاصاً على هذا الـ Mac للبقاء محلياً؛ لا يلزم تثبيت Ollama أو LM Studio بشكل منفصل.
+- نزّل النموذج الذي يعرضه Osaurus، أو أعد استخدام نماذج لديك من Hugging Face أو LM Studio، وابدأ المحادثة.
+- اختياري: أضف Ollama أو LM Studio أو مزوداً سحابياً من الإعدادات إذا أردت نماذج أكثر؛ هذا غير مطلوب.
+- لا. يشغّل Osaurus النماذج المحلية بنفسه عبر MLX (وفق [README](https://github.com/osaurus-ai/osaurus#readme)). ‏Ollama وLM Studio مزودان إضافيان اختياريان.
+- تريد تطبيقاً واحداً يشغّل النماذج المحلية بنفسه ويستخدم أيضاً نماذج Ollama أو LM Studio لديك
+- تحتاج إلى تطبيق Windows يمكن فحص شيفرته — يذكر osaurus.ai أن تطبيق Mac وحده مفتوح المصدر
+- مجاني (خطط سحابية مدفوعة)
+- مجاني (خطط سحابية مدفوعة)
+- تنشأ معظم الصعوبات مع Osaurus من افتراضات حول مصدر النماذج: فهو يشغّل النماذج المحلية بنفسه عبر MLX ويمكنه أيضاً الاتصال بـ Ollama أو LM Studio؛ تحقق من الإعداد الذي تستخدمه.
+- وفق [osaurus.ai](https://osaurus.ai)، يوفّر Osaurus نماذج محلية بنفسه ويمكنه أيضاً الاتصال بـ Ollama أو LM Studio. إذا أردت استخدام أحدهما فثبّته ونزّل نموذجاً واحداً على الأقل أولاً، وإلا فلن يجد Osaurus ما يتصل به هناك.
+- وفق [osaurus.ai](https://osaurus.ai)، يتطلب تطبيق Mac معالج Apple Silicon (‏M1 أو أحدث) ونظام macOS 15.5 أو أحدث، ويوجد تطبيق Windows 11؛ أما تطبيق iPhone فمرافق تجريبي لحاسوبك. لا ترد أجهزة Mac بمعالج Intel ولا Linux في osaurus.ai.
+- وفق [osaurus.ai](https://osaurus.ai): أجهزة Mac بمعالج Apple Silicon (بنظام macOS 15.5 أو أحدث) وWindows 11 (x64 وARM64)، إضافة إلى تطبيق مرافق لـ iPhone وiPad بنسخة تجريبية. لا ترد أجهزة Mac بمعالج Intel ولا Linux.
+- هل يوجد تطبيق Osaurus لـ iPhone (iOS)؟
+- توجد نسخة تجريبية لـ iPhone وiPad عبر TestFlight. ووفق [osaurus.ai/windows](https://osaurus.ai/windows) تقترن بـ Osaurus على حاسوبك، وتعمل النماذج هناك لا على الهاتف.
+- ما الفرق بين Osaurus وOllama؟
+- Ollama أساساً بيئة لتشغيل النماذج مع API محلي؛ أما Osaurus فتطبيق أصلي بوكلاء وذاكرة وأدوات يشغّل النماذج بنفسه ويمكنه أيضاً استخدام Ollama كمزود (وفق [README](https://github.com/osaurus-ai/osaurus#readme)). لم تقارن PromptQuorum بينهما باختبارات أداء.
+- يعتمد على النموذج. يقول المطور إن نموذج Raptor الصغير يعمل على أجهزة Mac بذاكرة 8 GB وإن نموذج Allosaurus الكبير يحتاج إلى 48 GB. لم تختبر PromptQuorum هذه الأرقام.
+- يكتب المطورون في [osaurus.ai/about](https://osaurus.ai/about) أن Osaurus بدأ بديناصور: فقبله صنعوا Dinoki، وهو رفيق ذكاء اصطناعي بفن البكسل لأجهزة Mac.
+- https://github.com/osaurus-ai/osaurus#readme
+- Osaurus — ملف README للمشروع
+- النماذج والمزودون والمتطلبات وميزات الوكيل وبيانات القياس.
+- https://osaurus.ai/windows
+- تطبيق Windows 11 ومتطلبات النماذج المحلية ونسخة iPhone التجريبية.
+- https://osaurus.ai/privacy
+- التعامل مع البيانات المحلية والسحابية وبيانات التشخيص.
+- https://github.com/osaurus-ai/osaurus/releases/latest
+- الإصدار الحالي لـ Mac وتاريخه.
+- Osaurus는 Apple Silicon Mac에서 오픈소스 AI 모델을 사용자의 컴퓨터에서 실행하는 무료 네이티브 Swift 앱으로, 계정과 구독이 필요 없습니다. Mac 앱은 (프로젝트 저장소에 따르면) MIT 라이선스 오픈소스이며, 네이티브 Windows 11 앱도 Microsoft Store에서 제공됩니다([osaurus.ai/windows](https://osaurus.ai/windows) 기준). 로컬 모델은 MLX로 직접 실행하고, Ollama, LM Studio 또는 OpenAI·Anthropic·Google Gemi
+- Osaurus는 macOS 15.5 이상의 Apple Silicon Mac에서 오픈소스 AI 모델을 MLX로 로컬 실행하는 무료 네이티브 Swift 앱입니다. [osaurus.ai](https://osaurus.ai)에 따르면 로컬 모델은 사용자의 컴퓨터에서 실행되며, 클라우드 모델과 연결된 서비스는 사용자가 보낸 내용을 받습니다. Mac 앱은 MIT 라이선스 오픈소스이고(저장소 기준), 네이티브 Windows 11 앱은 Microsoft Store에서 무료입니다. Ollama나 LM Studio에도 연결할 수 있으며, 에이전트 기
+- 네. [osaurus.ai](https://osaurus.ai)에 따르면 Osaurus는 무료이고 계정이 필요 없으며, Mac 앱은 (프로젝트 저장소 기준) MIT 라이선스 오픈소스입니다. 내려받아 첫 실행 때 로컬 모델을 선택하면 바로 대화할 수 있습니다. Mac 앱은 Apple Silicon용 네이티브 Swift 앱이며, osaurus.ai에 따르면 네이티브 Windows 11 버전도 안내되어 있습니다.
+- 로컬 사용은 무료이며 제한이 없고, 유료는 Osaurus Cloud 크레딧과 팀용 Workspaces뿐입니다
+- Windows나 iPhone용 Osaurus가 있나요?
+- Osaurus는 어떤 모델을 실행하며 메모리는 얼마나 필요한가요?
+- 로컬 모델은 Mac에 내장된 MLX 런타임으로 실행되며, Ollama와 LM Studio를 제공자로 연결할 수 있습니다([프로젝트 README](https://github.com/osaurus-ai/osaurus#readme) 기준)
+- 선택형 클라우드 제공업체: OpenAI, Anthropic, Google Gemini, xAI, OpenRouter 등, 설정한 경우에만 사용(README 기준)
+- README에 따르면 Mac 앱의 익명 사용 통계와 충돌 보고는 기본으로 켜져 있으며 각각 끌 수 있습니다
+- Osaurus는 [osaurus.ai](https://osaurus.ai)에서 배포하는 무료 네이티브 Swift 앱으로 Apple Silicon Mac에서 오픈소스 AI 모델을 실행하며, 네이티브 Windows 11 앱도 있습니다. Mac 최신 릴리스는 2026년 12월 11일의 1.0.21 버전으로([릴리스 페이지](https://github.com/osaurus-ai/osaurus/releases/latest)), 프로젝트는 활발히 개발되고 있습니다.
+- 로컬 모델을 직접 실행하며([osaurus.ai](https://osaurus.ai) 기준 Mac에서는 MLX 가속), Ollama나 LM Studio에도 연결할 수 있습니다
+- Osaurus는 로컬 모델을 직접 실행하며 다른 제공자에도 연결할 수 있습니다. Mac 앱에는 Apple Silicon과 macOS 15.5 이상이 필요합니다. [osaurus.ai](https://osaurus.ai)에 따르면 x64 및 ARM64 PC용 Windows 11 앱과 베타 단계의 iPhone·iPad 앱도 있습니다.
+- MLX는 Apple Silicon을 위한 Apple의 머신러닝 프레임워크입니다. Osaurus는 이를 사용해 로컬 모델을 직접 실행하므로 별도 백엔드가 필요 없습니다. 이 모델들은 M 시리즈 칩의 통합 메모리를 활용하도록 설계되었습니다.
+- Osaurus는 클라우드 제공업체(OpenAI, Anthropic, Google Gemini, xAI, OpenRouter 등, [README](https://github.com/osaurus-ai/osaurus#readme) 기준)나 선택형 유료 서비스 Osaurus Cloud에도 연결할 수 있습니다. 선택 사항이며 로컬 사용에는 클라우드 제공업체가 필요 없습니다. 해당 통신에는 각 제공업체의 약관이 적용됩니다.
+- Mac의 진단 데이터: README에 따르면 익명 사용 통계(Aptabase)와 충돌 보고(Sentry)는 기본으로 켜져 있고 채팅, 프롬프트, 파일, 키는 포함되지 않으며, 설정 → 개인정보 보호 및 보안에서 끌 수 있습니다
+- [개인정보 처리방침](https://osaurus.ai/privacy)(2026년 10월 23일 업데이트)은 진단·사용 데이터를 사전 동의 방식으로 설명하지만, [README](https://github.com/osaurus-ai/osaurus#privacy-and-telemetry)는 Mac 앱에서 두 스위치가 기본으로 켜져 있다고 안내합니다. 설치 후 직접 확인하십시오.
+- README에 따르면 에이전트는 격리된 Linux VM(macOS 26 이상)에서 코드를 실행하고, 캘린더·메일·메모 같은 Apple 앱을 도구로 사용하며, 브라우저나 Mac을 제어할 수 있습니다. 브라우저와 컴퓨터 제어는 기본으로 꺼져 있습니다.
+- Osaurus는 MCP 서버이자 클라이언트이며, 127.0.0.1:1337에서 OpenAI·Anthropic·Ollama 호환 엔드포인트를 가진 로컬 서버를 실행합니다([README](https://github.com/osaurus-ai/osaurus#readme) 기준). 기존 도구를 그대로 연결할 수 있습니다.
+- README에는 기기 내 음성 받아쓰기, 로컬 이미지 생성·편집, 일정이나 폴더 변경 시 실행되는 저장 워크플로도 나와 있습니다.
+- Windows나 iPhone용 Osaurus가 있나요?
+- Windows 앱이 있으며 iPhone과 iPad용은 베타입니다([osaurus.ai/windows](https://osaurus.ai/windows) 기준).
+- Windows: x64 및 ARM64 PC용 네이티브 Windows 11 앱으로 Microsoft Store에서 무료이며, 로컬 모델은 NVIDIA CUDA, Vulkan, CPU 순으로 사용합니다
+- Windows 로컬 모델: 제공업체는 8 GB 이상의 비디오 메모리와 16 GB RAM을 안내합니다. 미달이면 클라우드 모델을 사용합니다
+- iPhone과 iPad: TestFlight의 무료 컴패니언 앱(베타)으로 컴퓨터의 Osaurus와 페어링하며, 모델은 컴퓨터에서 실행됩니다
+- PromptQuorum은 Windows 앱과 iPhone 앱을 테스트하지 않았습니다
+- Osaurus는 어떤 모델을 실행하며 메모리는 얼마나 필요한가요?
+- 필요한 메모리는 앱이 아니라 선택한 모델에 따라 달라집니다. 제공업체는 [모델 페이지](https://osaurus.ai/models)와 README에서 다음 예를 듭니다.
+- Raptor: 프로젝트의 소형 에이전트 모델로, osaurus.ai에 따르면 8 GB 메모리 Mac에서도 실행됩니다
+- Allosaurus v0.2: osaurus.ai가 48 GB 이상 Mac용으로 안내하는 대형 모델입니다
+- 기타 공개 모델: Gemma, Qwen, gpt-oss, Llama, LFM 등을 MLX로 실행합니다(README 기준)
+- Apple Foundation Models: Apple Intelligence를 지원하는 macOS 26 이상에서 사용할 수 있습니다
+- Osaurus는 몇 단계로 시작할 수 있으며 계정이나 결제가 필요 없습니다. [README](https://github.com/osaurus-ai/osaurus#readme)에 따르면 첫 실행 때 작동 방식을 선택합니다: Mac의 비공개 모델, Osaurus Cloud, 또는 이미 보유한 AI 계정입니다.
+- 로컬로 사용하려면 첫 실행 때 이 Mac의 비공개 모델을 선택하십시오. Ollama나 LM Studio를 따로 설치할 필요가 없습니다.
+- Osaurus가 제공하는 모델을 내려받거나 Hugging Face 또는 LM Studio에 이미 있는 모델을 재사용해 대화를 시작하십시오.
+- 선택 사항: 더 많은 모델이 필요하면 설정에서 Ollama, LM Studio 또는 클라우드 제공업체를 추가하십시오. 필수는 아닙니다.
+- 아닙니다. Osaurus는 MLX로 로컬 모델을 직접 실행합니다([README](https://github.com/osaurus-ai/osaurus#readme) 기준). Ollama와 LM Studio는 선택형 추가 제공자입니다.
+- 로컬 모델을 직접 실행하면서 기존 Ollama나 LM Studio 모델도 쓸 수 있는 앱 하나를 원하는 경우
+- 소스 코드를 검토할 수 있는 Windows 앱이 필요한 경우 — osaurus.ai는 Mac 앱만 오픈소스로 명시합니다
+- Osaurus에서 겪는 어려움은 대부분 모델을 어디서 가져오는지에 대한 오해에서 생깁니다. 로컬 모델은 MLX로 직접 실행하고 Ollama나 LM Studio에도 연결할 수 있으므로, 어떤 구성을 쓰는지 확인하십시오.
+- [osaurus.ai](https://osaurus.ai)에 따르면 Osaurus는 자체적으로 로컬 모델을 제공하며 Ollama나 LM Studio에도 연결할 수 있습니다. 둘 중 하나를 쓰려면 먼저 설치하고 모델을 하나 이상 내려받으십시오. 그렇지 않으면 연결할 대상이 없습니다.
+- [osaurus.ai](https://osaurus.ai)에 따르면 Mac 앱에는 Apple Silicon(M1 이상)과 macOS 15.5 이상이 필요하며 Windows 11 앱도 있습니다. iPhone 앱은 컴퓨터와 함께 쓰는 베타 컴패니언입니다. Intel Mac과 Linux는 osaurus.ai에 명시되어 있지 않습니다.
+- [osaurus.ai](https://osaurus.ai)에 따르면 Apple Silicon Mac(macOS 15.5 이상)과 Windows 11(x64 및 ARM64), 그리고 베타 단계의 iPhone·iPad 컴패니언 앱입니다. Intel Mac과 Linux는 명시되어 있지 않습니다.
+- iPhone(iOS)용 Osaurus 앱이 있나요?
+- TestFlight에서 iPhone과 iPad용 베타를 제공합니다. [osaurus.ai/windows](https://osaurus.ai/windows)에 따르면 컴퓨터의 Osaurus와 페어링하며, 모델은 휴대전화가 아닌 컴퓨터에서 실행됩니다.
+- Osaurus와 Ollama의 차이는 무엇인가요?
+- Ollama는 주로 로컬 API를 갖춘 모델 실행 런타임이고, Osaurus는 에이전트·메모리·도구를 갖춘 네이티브 앱으로 모델을 직접 실행하며 Ollama를 제공자로 쓸 수도 있습니다([README](https://github.com/osaurus-ai/osaurus#readme) 기준). PromptQuorum은 둘을 벤치마크로 비교하지 않았습니다.
+- Osaurus에는 RAM이 얼마나 필요한가요?
+- 모델에 따라 다릅니다. 제공업체에 따르면 소형 Raptor 모델은 8 GB Mac에서 실행되고 대형 Allosaurus 모델은 48 GB가 필요합니다. PromptQuorum은 이 수치를 테스트하지 않았습니다.
+- 개발자들은 [osaurus.ai/about](https://osaurus.ai/about)에서 Osaurus가 공룡 한 마리에서 시작되었다고 밝힙니다. 그전에는 Mac용 픽셀 아트 AI 동반자 Dinoki를 만들었습니다.
+- https://github.com/osaurus-ai/osaurus#readme
+- 모델, 제공자, 요구 사항, 에이전트 기능, 원격 분석.
+- https://osaurus.ai/windows
+- Windows 11 앱, 로컬 모델 요구 사항, iPhone 베타.
+- https://osaurus.ai/privacy
+- 로컬 및 클라우드 데이터 처리와 진단 데이터.
+- https://github.com/osaurus-ai/osaurus/releases/latest
