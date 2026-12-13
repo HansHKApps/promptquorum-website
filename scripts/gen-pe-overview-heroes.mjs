@@ -17,7 +17,14 @@ const TMP = fs.mkdtempSync(path.join(os.tmpdir(), 'pe-heroes-'))
 async function loadArticle(slug) {
   const source = fs.readFileSync(path.join(ROOT, `src/lib/prompt-engineering/articles/${slug}.ts`), 'utf8')
   const file = path.join(TMP, `${slug}.mts`)
-  fs.writeFileSync(file, 'const keyToSlug=(k:string)=>k; const buildOgImageObject=(..._a:unknown[])=>({});\n' + source.replace(/^import .*$/gm, ''))
+  fs.writeFileSync(file, 'const keyToSlug=(k:string)=>k; const buildOgImageObject=(..._a:unknown[])=>({});\n' + source.replace(/^import .*$/gm, (line) => {
+    // Keep section translations that live in a sibling *Translations.ts file.
+    const m = line.match(/^import \{(.+)\} from ["']@\/lib\/prompt-engineering\/(\w+Translations)["']/)
+    if (!m) return ''
+    const tr = fs.readFileSync(path.join(ROOT, `src/lib/prompt-engineering/${m[2]}.ts`), 'utf8')
+    fs.writeFileSync(path.join(TMP, `${m[2]}.mts`), tr.replace(/^import .*$/gm, ''))
+    return `import {${m[1]}} from './${m[2]}.mts';`
+  }))
   return (await import(pathToFileURL(file).href)).article
 }
 
@@ -89,6 +96,7 @@ const PAGES = [
   { slug: 'best-prompt-optimization-tools-teams', image: 'best-prompt-optimization-tools-teams-overview', quote: true },
   { slug: 'best-tools-structured-output', image: 'best-tools-structured-output-overview', quote: true },
   { slug: 'chain-of-thought-prompting', image: 'chain-of-thought-prompting-overview', quote: true },
+  { slug: 'prompt-with-images', image: 'prompt-with-images-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'constrained-prompting', image: 'constrained-prompting-overview', quoteLangs: ['ja', 'zh'], bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'prompt-for-speed', image: 'prompt-for-speed-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
 ]
