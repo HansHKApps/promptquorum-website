@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'Apache 2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // per github.com/zylon-ai/private-gpt README + docs.privategpt.dev: PrivateGPT does not run models itself, it connects to an external OpenAI-compatible inference server (Ollama/vLLM/llama.cpp/etc.); no hardware floor stated for the app layer itself beyond Python 3.11-3.13. Verified 2026-09-13
-  stars: 57500,
+  stars: 57680,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['docs'],
