@@ -1,0 +1,378 @@
+
+## 2026-12-13 (vs origin/main)
+- Aori AI review: a local-first personal agent with memory, personas, and routines for desktop and Android. See when the model runs locally via Ollama and when it depends on cloud providers.
+- ⚠️ **No update since July 25, 2026: the latest Aori release (0.4.1) is more than three months old, so the project may be unmaintained. Check it before relying on it.** **Aori suits you if you want one personal AI agent with memory, personas, and scheduled routines on desktop and Android, and you bri
+- Aori is free to download; you pay your LLM provider. Latest release: 0.4.1 (July 25, 2026).
+- According to Aori\'s website, Aori is a local-first desktop and mobile personal AI agent that keeps API keys and chat history on your device (we have not audited this), but keeps model processing on your machine only when you choose Ollama as the model backend on desktop.
+- No update since July 25, 2026: the latest Aori release (0.4.1) is more than three months old, so the project may be unmaintained. Check it before relying on it.
+- Aori is free to download. You bring your own API key and pay the provider directly; some providers, such as [Groq](https://groq.com), offer a free tier.
+- Local model processing is limited to desktop with Ollama selected — every other configuration, including the Android app, depends on an internet connection to a cloud provider.
+- The latest release is version 0.4.1, published on July 25, 2026, and the app is still labelled a public beta. There has been no newer release for more than three months.
+- On desktop, Aori adds a second path: [Ollama](https://ollama.com) support, which lets you run open-weight models (check each model\'s licence) on your own hardware without a cloud LLM provider. This path is desktop-only — the Android app has no local-model option and always depends on a cloud provid
+- **Aori\'s feature set centers on making one agent feel consistent across time, topics, and channels — not on giving you a bigger model to talk to.** The features below are the ones that differentiate it from a plain chat interface in front of an LLM API.
+- **Google Account connection**: optionally connect Gmail and Google Calendar. According to Aori, sensitive actions such as sending email, writing calendar events, updating Notion, or overwriting files need your approval first, and a STOP control halts the agent.
+- **A caution on WhatsApp**: Aori links to a real WhatsApp account, and its developer recommends a separate SIM card and account. Aori’s terms warn that automation software can put an account at risk, so read WhatsApp’s own rules before connecting.
+- Requires Windows 10 or 11 (64-bit), macOS 12 or later (Apple Silicon or Intel build), or Ubuntu 20.04+ and compatible Linux. Model processing stays on your computer only with Ollama and a model your hardware can run.
+- Android 8.0 or later, installed from an APK file. No Ollama or local-model support: every chat depends on an internet connection to your provider.
+- Free to download (public beta); no paid plan is listed.
+- You pay the provider you connect. Some, such as [Groq](https://groq.com), offer a free tier; the others bill your own account.
+- Setting up Aori takes a download, one model provider, and a first message; channels and routines are optional.
+- Download the app: get the installer for your system from the [Aori download page](https://www.aori-ai.app/download). On Android, you have to allow installation of an APK file.
+- Connect a model provider: open Settings, then AI Models, choose a provider, paste your API key, and save.
+- Or use Ollama on desktop: install Ollama, run `ollama pull llama3.2`, then choose Ollama in AI Models and keep the default address `http://localhost:11434`.
+- Send a first message in the Chat tab to check that the model answers.
+- Optional: connect Telegram or WhatsApp under Settings, then Channels.
+- Optional: describe a routine in the Routines tab, check how Aori interpreted it, and confirm.
+- **Users who want one agent on both desktop and Android.** Aori is available on both, but data is stored on each device and its documentation does not describe syncing memory or routines between them.
+- **Users who want a fully offline app with no cloud option at all.** Aori processes prompts locally only on desktop with Ollama selected, and connected channels and services still use the internet. Aori’s Ollama guide also notes that local models may be weaker on tool-heavy tasks.
+- **Users who need a paid support contract or a stable release.** Aori is a public beta run by an individual developer, and its terms warn that beta versions can have bugs, lose local data, or drop features. Keep backups.
+- Not by default. Aori is hybrid: according to Aori it stores your API keys and conversations on your device rather than on its own server (we have not audited this), but responses come from a cloud provider unless you select Ollama on desktop. Even then, connected channels and cloud services still se
+- Aori is free to download, and its website lists no paid plan. Your actual cost comes from the model provider you connect. Some, such as [Groq](https://groq.com), offer a free tier, while OpenAI, Anthropic, Gemini, DeepSeek, and OpenRouter bill your own account. With Ollama there is no provider fee, 
+- Aori is a personal AI agent app for Windows, macOS, Linux, and Android with persistent memory, personas, routines, and chat through Telegram or WhatsApp. It is in public beta, and according to its privacy policy it is operated by Robert Meliksetyan, an individual based in Portugal.
+- Is Aori still being updated?
+- The latest release we found is version 0.4.1 from July 25, 2026. There has been no newer release for more than three months, so check the [release list](https://github.com/R0bert75/Aori-AI-Releases/releases) before relying on the app.
+- Do Aori routines run when my computer is off?
+- No. Aori runs on your own device and has no backend server for your app data, so a switched-off device cannot run a routine. The routines guide says to check that the background service is running and, on Android, to disable battery optimization for Aori.
+- Does Aori sync between desktop and Android?
+- Aori’s documentation does not describe any sync. Conversations, memory, and settings are stored locally, so treat each device as separate unless the developer states otherwise.
+- What are alternatives to Aori?
+- PromptQuorum has also reviewed [OpenClaw](/power-local-llm/openclaw-review), [Hermes Agent](/power-local-llm/hermes-agent-review), and [Khoj](/power-local-llm/khoj-ai-second-brain-review). We have not compared them with Aori in hands-on tests, so read each review for platforms, licence, and local mo
+- **Aori is a well-scoped personal-agent app if you evaluate it as hybrid, not as a privacy-by-default local AI tool.** The combination of persistent memory, slash-command personas, multi-channel chat (Telegram and WhatsApp with isolated histories), Obsidian/Notion knowledge integration, and plain-Eng
+- [Ollama](https://ollama.com) — the local-model runtime Aori uses on desktop for local inference.
+- [Aori FAQ](https://www.aori-ai.app/faq) and [download page](https://www.aori-ai.app/download): price, platforms, system requirements, version.
+- [Aori Ollama guide](https://www.aori-ai.app/providers/ollama/) and [routines guide](https://www.aori-ai.app/guides/routines): local model setup and routines.
+- [Aori privacy policy](https://www.aori-ai.app/privacy) and [terms of use](https://www.aori-ai.app/terms): operator, data flow, beta terms.
+- [Aori releases on GitHub](https://github.com/R0bert75/Aori-AI-Releases/releases): release dates.
+- مراجعة Aori AI: وكيل شخصي محلي أولاً بذاكرة وشخصيات وروتينات لسطح المكتب و Android. تعرف متى يعمل النموذج محلياً عبر Ollama ومتى يعتمد على مزودي السحابة.
+- ⚠️ **لا يوجد تحديث منذ 25 يوليو 2026: أحدث إصدار من Aori (0.4.1) عمره أكثر من ثلاثة أشهر، لذا قد يكون المشروع بلا صيانة. تحقق منه قبل الاعتماد عليه.** **يناسبك Aori إذا أردت وكيل ذكاء اصطناعي شخصياً واحداً بذاكرة وشخصيات وروتينات مجدولة على سطح المكتب و Android، مع إحضار مفتاح API الخاص بك لنموذج LL
+- تنزيل Aori مجاني؛ وتدفع لمزود LLM. أحدث إصدار: 0.4.1 (25 يوليو 2026).
+- بحسب موقع Aori، Aori هو وكيل ذكاء اصطناعي شخصي محلي أولاً لسطح المكتب والهاتف يحتفظ بمفاتيح API وسجل المحادثات على جهازك (لم ندقق ذلك)، لكنه يعالج النموذج على جهازك فقط عند اختيار Ollama كخلفية النموذج على سطح المكتب.
+- لا يوجد تحديث منذ 25 يوليو 2026: أحدث إصدار من Aori (0.4.1) عمره أكثر من ثلاثة أشهر، لذا قد يكون المشروع بلا صيانة. تحقق منه قبل الاعتماد عليه.
+- تنزيل Aori مجاني. تستخدم مفتاح API الخاص بك وتدفع للمزود مباشرة؛ ويقدّم بعض المزودين، مثل [Groq](https://groq.com)، مستوى مجانياً.
+- معالجة النموذج محلياً تقتصر على سطح المكتب مع اختيار Ollama — أي إعداد آخر، بما في ذلك تطبيق Android، يعتمد على اتصال إنترنت بمزود سحابي.
+- أحدث إصدار هو 0.4.1 المنشور في 25 يوليو 2026، وما زال التطبيق في مرحلة البيتا العامة. لم يصدر إصدار أحدث منذ أكثر من ثلاثة أشهر.
+- على سطح المكتب، تضيف Aori مساراً ثانياً: دعم [Ollama](https://ollama.com)، الذي يتيح لك تشغيل نماذج مفتوحة الأوزان (تحقق من ترخيص كل نموذج) على عتادك الخاص دون مزود LLM سحابي. هذا المسار متاح فقط على سطح المكتب — تطبيق Android لا يملك خيار نموذج محلي ويعتمد دائماً على مزود سحابي.
+- **تتمحور ميزات Aori حول جعل وكيل واحد يبدو متسقاً عبر الزمن والمواضيع والقنوات — وليس على إعطائك نموذجاً أكبر للتحدث معه.** الميزات أدناه هي ما يميّزه عن واجهة محادثة عادية أمام واجهة برمجة تطبيقات LLM.
+- **ربط حساب Google**: يمكنك ربط Gmail وتقويم Google اختيارياً. وبحسب Aori، تتطلب الإجراءات الحساسة مثل إرسال البريد وكتابة المواعيد وتعديل Notion أو الكتابة فوق الملفات موافقتك أولاً، ويوقف زر STOP الوكيل.
+- **تنبيه بشأن WhatsApp**: يرتبط Aori بحساب WhatsApp حقيقي، ويوصي مطوّره بشريحة وحساب منفصلين. وتحذّر شروط Aori من أن برامج الأتمتة قد تعرّض الحساب للخطر، فاقرأ قواعد WhatsApp قبل الربط.
+- يتطلب Windows 10 أو 11 (64 بت)، أو macOS 12 أو أحدث (نسخة Apple Silicon أو Intel)، أو Ubuntu 20.04+ وأنظمة Linux المتوافقة. تبقى المعالجة على جهازك فقط مع Ollama ونموذج يستطيع عتادك تشغيله.
+- Android 8.0 أو أحدث، ويُثبَّت من ملف APK. لا دعم لـ Ollama أو النماذج المحلية: كل محادثة تحتاج اتصالاً بالمزود.
+- تنزيل مجاني (بيتا عامة)؛ لا توجد خطة مدفوعة مذكورة.
+- تدفع للمزود الذي تربطه. بعضهم، مثل [Groq](https://groq.com)، لديه مستوى مجاني، والباقون يحاسبون حسابك.
+- يتطلب إعداد Aori تنزيل التطبيق وربط مزود نماذج وإرسال رسالة أولى؛ أما القنوات والروتينات فاختيارية.
+- نزّل التطبيق: احصل على مثبّت نظامك من [صفحة تنزيل Aori](https://www.aori-ai.app/download). على Android يجب السماح بتثبيت ملف APK.
+- اربط مزود نماذج: افتح الإعدادات ثم AI Models، واختر مزوداً والصق مفتاح API ثم احفظ.
+- أو استخدم Ollama على سطح المكتب: ثبّت Ollama ونفّذ `ollama pull llama3.2`، ثم اختر Ollama في AI Models وأبقِ العنوان الافتراضي `http://localhost:11434`.
+- أرسل رسالة أولى في تبويب Chat للتأكد من أن النموذج يجيب.
+- اختياري: اربط Telegram أو WhatsApp من الإعدادات ثم Channels.
+- اختياري: صف روتيناً في تبويب Routines، وراجع تفسير Aori له ثم أكّده.
+- **المستخدمون الذين يريدون وكيلاً واحداً على سطح المكتب و Android.** يتوفر Aori على المنصتين، لكن البيانات تُخزَّن على كل جهاز على حدة، ولا تصف الوثائق مزامنة للذاكرة أو الروتينات بينهما.
+- **المستخدمون الذين يريدون تطبيقاً يعمل دون إنترنت تماماً بلا أي خيار سحابي.** يعالج Aori المطالبات محلياً فقط على سطح المكتب مع Ollama، وتبقى القنوات والخدمات المربوطة تستخدم الإنترنت. ويشير دليل Ollama الخاص بـ Aori أيضاً إلى أن النماذج المحلية قد تكون أضعف في المهام كثيفة الأدوات.
+- **المستخدمون الذين يحتاجون عقد دعم مدفوعاً أو إصداراً مستقراً.** Aori بيتا عامة لمطوّر فرد، وتحذّر شروطه من أن إصدارات البيتا قد تحتوي أخطاء أو تفقد بيانات محلية أو تلغي ميزات. احتفظ بنسخ احتياطية.
+- ليس افتراضياً. Aori هجين: بحسب Aori تُخزَّن مفاتيح API والمحادثات على جهازك لا على خادم خاص به (لم ندقق ذلك)، لكن الردود تأتي من مزود سحابي ما لم تختر Ollama على سطح المكتب. وحتى عندئذ ترسل القنوات والخدمات السحابية المربوطة بيانات عبر الإنترنت.
+- تنزيل Aori مجاني، ولا يذكر موقعه خطة مدفوعة. تأتي تكلفتك الفعلية من مزود النماذج الذي تربطه. لدى بعضهم، مثل [Groq](https://groq.com)، مستوى مجاني، بينما تحاسب OpenAI و Anthropic و Gemini و DeepSeek و OpenRouter حسابك الخاص. مع Ollama لا توجد رسوم مزود، لكنك تحتاج عتاداً مناسباً.
+- Aori تطبيق وكيل ذكاء اصطناعي شخصي لأنظمة Windows و macOS و Linux و Android، بذاكرة دائمة وشخصيات وروتينات ومحادثة عبر Telegram أو WhatsApp. هو في مرحلة البيتا العامة، وتذكر سياسة الخصوصية أن من يشغّله هو Robert Meliksetyan، وهو فرد مقيم في البرتغال.
+- أحدث إصدار وجدناه هو 0.4.1 بتاريخ 25 يوليو 2026. لم يصدر أحدث منه منذ أكثر من ثلاثة أشهر، لذا راجع [قائمة الإصدارات](https://github.com/R0bert75/Aori-AI-Releases/releases) قبل الاعتماد على التطبيق.
+- هل تعمل روتينات Aori والحاسوب مطفأ؟
+- لا. يعمل Aori على جهازك ولا يملك خادماً خلفياً لبيانات التطبيق، فلا يستطيع جهاز مطفأ تشغيل روتين. ويوصي دليل الروتينات بالتأكد من عمل خدمة الخلفية، وعلى Android بتعطيل تحسين البطارية لتطبيق Aori.
+- هل يزامن Aori بين سطح المكتب و Android؟
+- لا تصف وثائق Aori أي مزامنة. تُخزَّن المحادثات والذاكرة والإعدادات محلياً، فاعتبر كل جهاز مستقلاً ما لم يذكر المطوّر خلاف ذلك.
+- راجعت PromptQuorum أيضاً [OpenClaw](/ar/power-local-llm/openclaw-review) و [Hermes Agent](/ar/power-local-llm/hermes-agent-review) و [Khoj](/ar/power-local-llm/khoj-ai-second-brain-review). لم نقارنها بـ Aori في اختبارات عملية؛ اطلع على كل مراجعة لمعرفة المنصات والترخيص ودعم النماذج المحلية.
+- **Aori تطبيق وكيل شخصي محدد النطاق بشكل جيد إذا قيّمته كأداة هجينة، لا كأداة ذكاء اصطناعي محلية خصوصيتها افتراضية.** الجمع بين الذاكرة الدائمة وشخصيات أوامر الشرطة المائلة والمحادثة متعددة القنوات (Telegram و WhatsApp بسجلات معزولة) وتكامل معرفة Obsidian/Notion والروتينات الاستباقية بلغة عادية يشكّل
+- [Ollama](https://ollama.com) — بيئة تشغيل النماذج المحلية التي يستخدمها Aori على سطح المكتب للاستدلال المحلي.
+- [الأسئلة الشائعة لـ Aori](https://www.aori-ai.app/faq) و [صفحة التنزيل](https://www.aori-ai.app/download): السعر والمنصات ومتطلبات النظام والإصدار.
+- [دليل Ollama](https://www.aori-ai.app/providers/ollama/) و [دليل الروتينات](https://www.aori-ai.app/guides/routines) من Aori: النماذج المحلية والروتينات.
+- [سياسة الخصوصية](https://www.aori-ai.app/privacy) و [شروط الاستخدام](https://www.aori-ai.app/terms): المشغّل وتدفق البيانات وشروط البيتا.
+- [إصدارات Aori على GitHub](https://github.com/R0bert75/Aori-AI-Releases/releases): تواريخ النشر.
+- Aori-AI-Rezension: ein local-first persönlicher Agent mit Gedächtnis, Personas und Routinen für Desktop und Android. Wann läuft das Modell lokal über Ollama, wann hängt er von Cloud-Anbietern ab?
+- ⚠️ **Kein Update seit dem 25. Juli 2026: Die neueste Aori-Version (0.4.1) ist mehr als drei Monate alt, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie es, bevor Sie sich darauf verlassen.** **Aori passt, wenn Sie einen persönlichen KI-Agenten mit Gedächtnis, Personas und geplanten R
+- Aori ist kostenlos herunterladbar; bezahlt wird der LLM-Anbieter. Neueste Version: 0.4.1 (25. Juli 2026).
+- Laut der Website von Aori ist Aori ein local-first persönlicher KI-Agent für Desktop und Mobilgeräte, der API-Schlüssel und Chatverlauf auf Ihrem Gerät hält (von uns nicht geprüft), das Modell aber nur dann auf Ihrem Rechner ausführt, wenn Sie auf dem Desktop Ollama als Modell-Backend wählen.
+- Kein Update seit dem 25. Juli 2026: Die neueste Aori-Version (0.4.1) ist mehr als drei Monate alt, das Projekt wird möglicherweise nicht mehr gepflegt. Prüfen Sie es, bevor Sie sich darauf verlassen.
+- Aori kann kostenlos heruntergeladen werden. Sie bringen Ihren eigenen API-Schlüssel mit und bezahlen den Anbieter direkt; einige Anbieter wie [Groq](https://groq.com) haben eine kostenlose Stufe.
+- Lokal verarbeitet wird das Modell nur auf dem Desktop mit ausgewähltem Ollama — jede andere Konfiguration, einschließlich der Android-App, hängt von einer Internetverbindung zu einem Cloud-Anbieter ab.
+- Die neueste Version ist 0.4.1 vom 25. Juli 2026, die App ist weiterhin als öffentliche Beta gekennzeichnet. Seit mehr als drei Monaten ist keine neuere Version erschienen.
+- Auf dem Desktop kommt ein zweiter Weg hinzu: die Unterstützung von [Ollama](https://ollama.com), mit der Sie Open-Weight-Modelle (Lizenz des jeweiligen Modells prüfen) vollständig auf Ihrer eigenen Hardware ausführen können, ohne Cloud-LLM-Anbieter. Dieser Weg ist nur auf dem Desktop verfügbar — die
+- **Der Funktionsumfang von Aori zielt darauf ab, dass sich ein Agent über Zeit, Themen und Kanäle hinweg konsistent anfühlt — nicht darauf, Ihnen ein größeres Modell zum Reden zu geben.** Die folgenden Funktionen unterscheiden Aori von einer reinen Chat-Oberfläche vor einer LLM-API.
+- **Anbindung eines Google-Kontos**: Optional lassen sich Gmail und Google Kalender verbinden. Laut Aori brauchen sensible Aktionen wie E-Mails senden, Kalendereinträge schreiben, Notion ändern oder Dateien überschreiben vorher Ihre Freigabe, und eine STOP-Schaltfläche hält den Agenten an.
+- **Vorsicht bei WhatsApp**: Aori verknüpft sich mit einem echten WhatsApp-Konto, und der Entwickler empfiehlt dafür eine separate SIM-Karte und ein separates Konto. Die Nutzungsbedingungen von Aori warnen, dass Automatisierungssoftware ein Konto gefährden kann. Lesen Sie vorher die Regeln von WhatsAp
+- Benötigt Windows 10 oder 11 (64 Bit), macOS 12 oder neuer (Version für Apple Silicon oder Intel) oder Ubuntu 20.04+ bzw. kompatibles Linux. Die Modellverarbeitung bleibt nur mit Ollama und einem für Ihre Hardware geeigneten Modell lokal.
+- Android 8.0 oder neuer, Installation per APK-Datei. Kein Ollama und keine lokalen Modelle: Jeder Chat braucht eine Internetverbindung zum Anbieter.
+- Kostenloser Download (öffentliche Beta); kein Bezahltarif angegeben.
+- Sie bezahlen den angebundenen Anbieter. Einige wie [Groq](https://groq.com) haben eine kostenlose Stufe, die anderen rechnen über Ihr eigenes Konto ab.
+- Für die Einrichtung braucht es den Download, einen Modellanbieter und eine erste Nachricht; Kanäle und Routinen sind optional.
+- App herunterladen: Holen Sie das Installationspaket für Ihr System von der [Aori-Downloadseite](https://www.aori-ai.app/download). Unter Android müssen Sie die Installation einer APK-Datei erlauben.
+- Modellanbieter verbinden: Öffnen Sie die Einstellungen und dann AI Models, wählen Sie einen Anbieter, fügen Sie den API-Schlüssel ein und speichern Sie.
+- Oder Ollama auf dem Desktop nutzen: Ollama installieren, `ollama pull llama3.2` ausführen, dann in AI Models Ollama wählen und die Standardadresse `http://localhost:11434` beibehalten.
+- Erste Nachricht im Chat-Tab senden, um zu prüfen, ob das Modell antwortet.
+- Optional: Telegram oder WhatsApp unter Einstellungen und Channels verbinden.
+- Optional: Eine Routine im Tab Routines beschreiben, die Interpretation von Aori prüfen und bestätigen.
+- **Nutzer, die einen Agenten auf Desktop und Android wollen.** Aori gibt es für beide, die Daten liegen aber auf dem jeweiligen Gerät, und die Dokumentation beschreibt keine Synchronisation von Gedächtnis oder Routinen.
+- **Nutzer, die eine vollständig offline arbeitende App ohne jede Cloud-Option wollen.** Aori verarbeitet Prompts nur auf dem Desktop mit Ollama lokal, und verbundene Kanäle und Dienste nutzen weiterhin das Internet. Die Ollama-Anleitung von Aori weist zudem darauf hin, dass lokale Modelle bei werkzeu
+- **Nutzer, die einen bezahlten Supportvertrag oder eine stabile Version brauchen.** Aori ist eine öffentliche Beta eines Einzelentwicklers, und die Nutzungsbedingungen warnen, dass Beta-Versionen Fehler haben, lokale Daten verlieren oder Funktionen streichen können. Legen Sie Sicherungen an.
+- Nicht standardmäßig. Aori ist hybrid: Laut Aori werden API-Schlüssel und Unterhaltungen auf Ihrem Gerät statt auf einem eigenen Server gespeichert (wir haben das nicht geprüft), die Antworten kommen jedoch von einem Cloud-Anbieter, sofern Sie nicht auf dem Desktop Ollama wählen. Auch dann senden ver
+- Aori kann kostenlos heruntergeladen werden, und die Website nennt keinen Bezahltarif. Ihre tatsächlichen Kosten entstehen beim angebundenen Modellanbieter. Einige wie [Groq](https://groq.com) haben eine kostenlose Stufe, während OpenAI, Anthropic, Gemini, DeepSeek und OpenRouter über Ihr eigenes Kon
+- Aori ist eine App für einen persönlichen KI-Agenten unter Windows, macOS, Linux und Android mit dauerhaftem Gedächtnis, Personas, Routinen und Chat über Telegram oder WhatsApp. Sie ist eine öffentliche Beta und wird laut Datenschutzerklärung von Robert Meliksetyan, einer Einzelperson mit Sitz in Por
+- Wird Aori noch weiterentwickelt?
+- Die neueste Version, die wir gefunden haben, ist 0.4.1 vom 25. Juli 2026. Seit mehr als drei Monaten ist nichts Neueres erschienen. Prüfen Sie daher die [Release-Liste](https://github.com/R0bert75/Aori-AI-Releases/releases), bevor Sie sich auf die App verlassen.
+- Laufen Aori-Routinen bei ausgeschaltetem Computer?
+- Nein. Aori läuft auf Ihrem eigenen Gerät und hat keinen Backend-Server für Ihre App-Daten, ein ausgeschaltetes Gerät kann also keine Routine ausführen. Laut Routinen-Anleitung sollte der Hintergrunddienst laufen, unter Android zusätzlich die Akkuoptimierung für Aori deaktiviert sein.
+- Synchronisiert Aori zwischen Desktop und Android?
+- Die Dokumentation von Aori beschreibt keine Synchronisation. Unterhaltungen, Gedächtnis und Einstellungen liegen lokal, betrachten Sie die Geräte also als getrennt, solange der Entwickler nichts anderes angibt.
+- Welche Alternativen zu Aori gibt es?
+- PromptQuorum hat außerdem [OpenClaw](/de/power-local-llm/openclaw-review), [Hermes Agent](/de/power-local-llm/hermes-agent-review) und [Khoj](/de/power-local-llm/khoj-ai-second-brain-review) vorgestellt. Wir haben sie nicht in Praxistests mit Aori verglichen; Plattformen, Lizenz und lokale Modelle s
+- **Aori ist eine gut abgegrenzte App für einen persönlichen Agenten, wenn Sie sie als Hybrid bewerten — nicht als standardmäßig private lokale KI.** Die Kombination aus dauerhaftem Gedächtnis, Personas per Slash-Befehl, Multi-Channel-Chat (Telegram und WhatsApp mit isolierten Verläufen), Obsidian/Not
+- [Ollama](https://ollama.com) — die Laufzeitumgebung für lokale Modelle, die Aori auf dem Desktop für lokale Inferenz nutzt.
+- [Aori-FAQ](https://www.aori-ai.app/faq) und [Downloadseite](https://www.aori-ai.app/download): Preis, Plattformen, Systemanforderungen, Version.
+- [Aori-Anleitung zu Ollama](https://www.aori-ai.app/providers/ollama/) und [zu Routinen](https://www.aori-ai.app/guides/routines): lokale Modelle und Routinen.
+- [Datenschutzerklärung](https://www.aori-ai.app/privacy) und [Nutzungsbedingungen](https://www.aori-ai.app/terms): Betreiber, Datenfluss, Beta-Bedingungen.
+- [Aori-Releases auf GitHub](https://github.com/R0bert75/Aori-AI-Releases/releases): Veröffentlichungsdaten.
+- Reseña de Aori AI: un agente personal local-first con memoria, personas y rutinas para escritorio y Android. Cuándo el modelo se ejecuta en local vía Ollama y cuándo depende de proveedores en la nube.
+- ⚠️ **Sin actualizaciones desde el 25 de julio de 2026: la última versión de Aori (0.4.1) tiene más de tres meses, por lo que el proyecto puede estar sin mantenimiento. Compruébalo antes de depender de él.** **Aori te sirve si quieres un solo agente de IA personal con memoria, personas y rutinas prog
+- Aori se descarga gratis; pagas a tu proveedor de LLM. Última versión: 0.4.1 (25 de julio de 2026).
+- Según el sitio web de Aori, Aori es un agente de IA personal local-first para escritorio y móvil que mantiene las claves de API y el historial de chat en tu dispositivo (no lo hemos auditado), pero solo procesa el modelo en tu equipo cuando eliges Ollama como backend de modelo en escritorio.
+- Sin actualizaciones desde el 25 de julio de 2026: la última versión de Aori (0.4.1) tiene más de tres meses, por lo que el proyecto puede estar sin mantenimiento. Compruébalo antes de depender de él.
+- Aori se descarga gratis. Aportas tu propia clave API y pagas directamente al proveedor; algunos, como [Groq](https://groq.com), tienen un nivel gratuito.
+- El procesamiento local del modelo se limita a escritorio con Ollama seleccionado — cualquier otra configuración, incluida la app de Android, depende de una conexión a internet con un proveedor en la nube.
+- La última versión es la 0.4.1, publicada el 25 de julio de 2026, y la app sigue marcada como beta pública. Hace más de tres meses que no aparece ninguna versión nueva.
+- En escritorio, Aori añade una segunda vía: soporte de [Ollama](https://ollama.com), que te permite ejecutar modelos de pesos abiertos (revisa la licencia de cada modelo) totalmente en tu propio hardware, sin un proveedor de LLM en la nube. Esta vía es exclusiva de escritorio: la app de Android no ti
+- **El conjunto de funciones de Aori se centra en hacer que un agente se sienta consistente a través del tiempo, los temas y los canales, no en darte un modelo más grande con el que hablar.** Las funciones siguientes son las que lo diferencian de una simple interfaz de chat frente a una API de LLM.
+- **Conexión con la cuenta de Google**: puedes conectar Gmail y Google Calendar. Según Aori, las acciones sensibles como enviar correos, escribir eventos, actualizar Notion o sobrescribir archivos requieren tu aprobación previa, y un control STOP detiene al agente.
+- **Precaución con WhatsApp**: Aori se vincula a una cuenta real de WhatsApp y su desarrollador recomienda usar una SIM y una cuenta separadas. Las condiciones de Aori advierten que el software de automatización puede poner en riesgo una cuenta, así que lee las normas de WhatsApp antes de conectarla.
+- Requiere Windows 10 u 11 (64 bits), macOS 12 o posterior (versión para Apple Silicon o Intel) o Ubuntu 20.04+ y Linux compatibles. El modelo se procesa en tu equipo solo con Ollama y un modelo que tu hardware pueda ejecutar.
+- Android 8.0 o posterior, instalado desde un archivo APK. Sin Ollama ni modelos locales: cada chat depende de internet y de tu proveedor.
+- Descarga gratuita (beta pública); no figura ningún plan de pago.
+- Pagas al proveedor que conectes. Algunos, como [Groq](https://groq.com), tienen nivel gratuito; los demás facturan a tu cuenta.
+- Configurar Aori requiere descargarlo, conectar un proveedor de modelos y enviar un primer mensaje; los canales y las rutinas son opcionales.
+- Descarga la app: obtén el instalador de tu sistema en la [página de descarga de Aori](https://www.aori-ai.app/download). En Android debes permitir la instalación de un archivo APK.
+- Conecta un proveedor de modelos: abre Ajustes, luego AI Models, elige un proveedor, pega tu clave API y guarda.
+- O usa Ollama en escritorio: instala Ollama, ejecuta `ollama pull llama3.2`, elige Ollama en AI Models y conserva la dirección predeterminada `http://localhost:11434`.
+- Envía un primer mensaje en la pestaña Chat para comprobar que el modelo responde.
+- Opcional: conecta Telegram o WhatsApp en Ajustes y Channels.
+- Opcional: describe una rutina en la pestaña Routines, revisa cómo la interpreta Aori y confírmala.
+- **Quienes quieren un mismo agente en escritorio y Android.** Aori existe en ambos, pero los datos se guardan en cada dispositivo y su documentación no describe la sincronización de memoria ni rutinas entre ellos.
+- **Quienes quieren una app totalmente sin conexión y sin opción en la nube.** Aori procesa los prompts en local solo en escritorio con Ollama, y los canales y servicios conectados siguen usando internet. La guía de Ollama de Aori advierte además que los modelos locales pueden rendir menos en tareas c
+- **Quienes necesitan un contrato de soporte de pago o una versión estable.** Aori es una beta pública de un desarrollador individual, y sus condiciones advierten que las versiones beta pueden tener fallos, perder datos locales o eliminar funciones. Haz copias de seguridad.
+- No por defecto. Aori es híbrido: según Aori, guarda tus claves API y conversaciones en tu dispositivo y no en un servidor propio (no lo hemos auditado), pero las respuestas llegan de un proveedor en la nube salvo que elijas Ollama en escritorio. Incluso entonces, los canales y servicios en la nube c
+- Aori se descarga gratis y su web no menciona ningún plan de pago. El coste real viene del proveedor de modelos que conectes. Algunos, como [Groq](https://groq.com), tienen nivel gratuito, mientras que OpenAI, Anthropic, Gemini, DeepSeek y OpenRouter facturan a tu propia cuenta. Con Ollama no hay cuo
+- Aori es una app de agente de IA personal para Windows, macOS, Linux y Android con memoria persistente, personas, rutinas y chat por Telegram o WhatsApp. Está en beta pública y, según su política de privacidad, la opera Robert Meliksetyan, un particular con sede en Portugal.
+- ¿Aori sigue actualizándose?
+- La última versión que hemos encontrado es la 0.4.1, del 25 de julio de 2026. Hace más de tres meses que no sale otra, así que revisa la [lista de versiones](https://github.com/R0bert75/Aori-AI-Releases/releases) antes de depender de la app.
+- ¿Las rutinas de Aori funcionan con el ordenador apagado?
+- No. Aori se ejecuta en tu propio dispositivo y no tiene un servidor para los datos de la app, así que un equipo apagado no puede ejecutar rutinas. La guía indica comprobar que el servicio en segundo plano esté activo y, en Android, desactivar la optimización de batería para Aori.
+- ¿Aori sincroniza entre escritorio y Android?
+- La documentación de Aori no describe ninguna sincronización. Las conversaciones, la memoria y los ajustes se guardan en local, así que considera cada dispositivo por separado salvo que el desarrollador indique otra cosa.
+- ¿Qué alternativas hay a Aori?
+- PromptQuorum también ha reseñado [OpenClaw](/es/power-local-llm/openclaw-review), [Hermes Agent](/es/power-local-llm/hermes-agent-review) y [Khoj](/es/power-local-llm/khoj-ai-second-brain-review). No los hemos comparado con Aori en pruebas prácticas; consulta cada análisis para ver plataformas, lice
+- **Aori es una app de agente personal bien delimitada si la evalúas como híbrida, no como una herramienta de IA local con privacidad por defecto.** La combinación de memoria persistente, personas por comandos slash, chat multicanal (Telegram y WhatsApp con historiales aislados), integración de conoci
+- [Ollama](https://ollama.com) — el runtime de modelos locales que Aori usa en escritorio para inferencia local.
+- [Preguntas frecuentes de Aori](https://www.aori-ai.app/faq) y [página de descarga](https://www.aori-ai.app/download): precio, plataformas, requisitos, versión.
+- [Guía de Ollama](https://www.aori-ai.app/providers/ollama/) y [de rutinas](https://www.aori-ai.app/guides/routines) de Aori: modelos locales y rutinas.
+- [Política de privacidad](https://www.aori-ai.app/privacy) y [condiciones de uso](https://www.aori-ai.app/terms): operador, flujo de datos, condiciones de la beta.
+- [Versiones de Aori en GitHub](https://github.com/R0bert75/Aori-AI-Releases/releases): fechas de publicación.
+- Avis Aori AI : un agent personnel local-first avec mémoire, personas et routines pour ordinateur et Android. Quand le modèle tourne-t-il en local via Ollama, et quand dépend-il du cloud ?
+- ⚠️ **Aucune mise à jour depuis le 25 juillet 2026 : la dernière version d’Aori (0.4.1) a plus de trois mois, le projet n’est peut-être plus maintenu. Vérifiez-le avant de vous y fier.** **Aori vous convient si vous voulez un seul agent IA personnel avec mémoire, personas et routines planifiées sur o
+- Aori se télécharge gratuitement ; vous payez votre fournisseur LLM. Dernière version : 0.4.1 (25 juillet 2026).
+- Selon le site web d\'Aori, Aori est un agent IA personnel local-first pour ordinateur et mobile qui conserve les clés API et l\'historique de discussion sur votre appareil (nous ne l\'avons pas audité), mais ne traite le modèle sur votre machine que si vous choisissez Ollama comme backend de modèle 
+- Aucune mise à jour depuis le 25 juillet 2026 : la dernière version d’Aori (0.4.1) a plus de trois mois, le projet n’est peut-être plus maintenu. Vérifiez-le avant de vous y fier.
+- Aori se télécharge gratuitement. Vous apportez votre clé API et payez directement le fournisseur ; certains, comme [Groq](https://groq.com), proposent une offre gratuite.
+- Le traitement local du modèle se limite à l\'ordinateur avec Ollama sélectionné — toute autre configuration, y compris l\'application Android, dépend d\'une connexion internet vers un fournisseur cloud.
+- La dernière version est la 0.4.1, publiée le 25 juillet 2026, et l’application reste une bêta publique. Aucune version plus récente n’est parue depuis plus de trois mois.
+- Sur ordinateur, Aori ajoute une seconde voie : la prise en charge d\'[Ollama](https://ollama.com), qui permet d\'exécuter des modèles à poids ouverts (vérifiez la licence de chaque modèle) sur votre propre matériel, sans fournisseur LLM cloud. Cette voie est réservée à l\'ordinateur — l\'application
+- **L\'ensemble des fonctionnalités d\'Aori vise à faire en sorte qu\'un agent unique reste cohérent dans le temps, entre les sujets et les canaux — pas à vous donner un modèle plus gros à qui parler.** Les fonctionnalités ci-dessous sont celles qui le distinguent d\'une simple interface de discussion
+- **Connexion au compte Google** : Gmail et Google Agenda peuvent être reliés en option. Selon Aori, les actions sensibles comme envoyer un e-mail, créer un événement, modifier Notion ou écraser un fichier demandent d’abord votre accord, et une commande STOP arrête l’agent.
+- **Prudence avec WhatsApp** : Aori se lie à un vrai compte WhatsApp et son développeur recommande une carte SIM et un compte séparés. Les conditions d’Aori avertissent qu’un logiciel d’automatisation peut mettre un compte en danger ; lisez les règles de WhatsApp avant de connecter.
+- Nécessite Windows 10 ou 11 (64 bits), macOS 12 ou plus récent (version Apple Silicon ou Intel), ou Ubuntu 20.04+ et Linux compatibles. Le modèle tourne sur votre ordinateur seulement avec Ollama et un modèle adapté à votre matériel.
+- Android 8.0 ou plus récent, installation par fichier APK. Ni Ollama ni modèles locaux : chaque discussion nécessite internet et un fournisseur.
+- Téléchargement gratuit (bêta publique) ; aucune offre payante indiquée.
+- Vous payez le fournisseur connecté. Certains, comme [Groq](https://groq.com), ont une offre gratuite ; les autres facturent votre compte.
+- La mise en route demande un téléchargement, un fournisseur de modèles et un premier message ; les canaux et les routines sont facultatifs.
+- Téléchargez l’application : récupérez l’installeur de votre système sur la [page de téléchargement d’Aori](https://www.aori-ai.app/download). Sur Android, il faut autoriser l’installation d’un fichier APK.
+- Connectez un fournisseur : ouvrez les réglages, puis AI Models, choisissez un fournisseur, collez votre clé API et enregistrez.
+- Ou utilisez Ollama sur ordinateur : installez Ollama, lancez `ollama pull llama3.2`, choisissez Ollama dans AI Models et gardez l’adresse par défaut `http://localhost:11434`.
+- Envoyez un premier message dans l’onglet Chat pour vérifier que le modèle répond.
+- Facultatif : reliez Telegram ou WhatsApp dans les réglages, rubrique Channels.
+- Facultatif : décrivez une routine dans l’onglet Routines, vérifiez l’interprétation d’Aori et confirmez.
+- **Utilisateurs voulant un même agent sur ordinateur et Android.** Aori existe sur les deux, mais les données sont stockées sur chaque appareil et la documentation ne décrit aucune synchronisation de la mémoire ou des routines.
+- **Utilisateurs voulant une application entièrement hors ligne sans aucune option cloud.** Aori ne traite les prompts en local que sur ordinateur avec Ollama, et les canaux et services connectés utilisent toujours internet. Le guide Ollama d’Aori signale aussi que les modèles locaux peuvent être moin
+- **Utilisateurs qui ont besoin d’un contrat d’assistance payant ou d’une version stable.** Aori est une bêta publique d’un développeur individuel, et ses conditions préviennent que les versions bêta peuvent contenir des bugs, perdre des données locales ou retirer des fonctions. Faites des sauvegardes
+- Pas par défaut. Aori est hybride : selon Aori, vos clés API et conversations sont stockées sur votre appareil et non sur un serveur à lui (nous ne l’avons pas audité), mais les réponses viennent d’un fournisseur cloud sauf si vous choisissez Ollama sur ordinateur. Même dans ce cas, les canaux et ser
+- Aori se télécharge gratuitement et son site n’indique aucune offre payante. Le coût réel vient du fournisseur de modèles connecté. Certains, comme [Groq](https://groq.com), proposent une offre gratuite, tandis qu’OpenAI, Anthropic, Gemini, DeepSeek et OpenRouter facturent votre propre compte. Avec O
+- Aori est une application d’agent IA personnel pour Windows, macOS, Linux et Android avec mémoire persistante, personas, routines et discussion via Telegram ou WhatsApp. Elle est en bêta publique et, selon sa politique de confidentialité, exploitée par Robert Meliksetyan, un particulier établi au Por
+- Aori est-il encore mis à jour ?
+- La dernière version trouvée est la 0.4.1 du 25 juillet 2026. Rien de plus récent n’est sorti depuis plus de trois mois ; consultez la [liste des versions](https://github.com/R0bert75/Aori-AI-Releases/releases) avant de compter sur l’application.
+- Les routines Aori fonctionnent-elles ordinateur éteint ?
+- Non. Aori s’exécute sur votre appareil et n’a pas de serveur pour vos données d’application ; un appareil éteint ne peut donc pas lancer de routine. Le guide conseille de vérifier que le service en arrière-plan tourne et, sur Android, de désactiver l’optimisation de la batterie pour Aori.
+- Aori se synchronise-t-il entre ordinateur et Android ?
+- La documentation d’Aori ne décrit aucune synchronisation. Les conversations, la mémoire et les réglages sont stockés localement ; considérez chaque appareil séparément tant que le développeur n’indique pas le contraire.
+- Quelles sont les alternatives à Aori ?
+- PromptQuorum a aussi présenté [OpenClaw](/fr/power-local-llm/openclaw-review), [Hermes Agent](/fr/power-local-llm/hermes-agent-review) et [Khoj](/fr/power-local-llm/khoj-ai-second-brain-review). Nous ne les avons pas comparés à Aori en tests pratiques ; consultez chaque avis pour les plateformes, la
+- **Aori est une application d\'agent personnel bien délimitée si vous l\'évaluez comme hybride, et non comme un outil d\'IA locale privé par défaut.** La combinaison de mémoire persistante, de personas via commandes slash, de discussion multicanal (Telegram et WhatsApp avec historiques isolés), d\'in
+- [Ollama](https://ollama.com) — le runtime de modèles locaux qu\'Aori utilise sur ordinateur pour l\'inférence locale.
+- [FAQ d’Aori](https://www.aori-ai.app/faq) et [page de téléchargement](https://www.aori-ai.app/download) : prix, plateformes, configuration requise, version.
+- [Guide Ollama](https://www.aori-ai.app/providers/ollama/) et [guide des routines](https://www.aori-ai.app/guides/routines) d’Aori : modèles locaux et routines.
+- [Politique de confidentialité](https://www.aori-ai.app/privacy) et [conditions d’utilisation](https://www.aori-ai.app/terms) : exploitant, flux de données, bêta.
+- [Versions d’Aori sur GitHub](https://github.com/R0bert75/Aori-AI-Releases/releases) : dates de publication.
+- Aori AIレビュー:デスクトップとAndroid向けの記憶・ペルソナ・ルーティンを備えたローカルファースト個人エージェント。Ollamaでモデルがローカル動作する条件とクラウド依存する条件を解説。
+- ⚠️ **2026年7月25日以降、更新がありません。Aoriの最新版(0.4.1)は3か月以上前のもので、開発が止まっている可能性があります。利用する前にご確認ください。** **Aoriは、記憶・ペルソナ・予約ルーティンを備えた1つの個人向けAIエージェントをデスクトップとAndroidで使いたく、自分のLLM APIキーを用意できるか、デスクトップでOllamaを使う方に向いています。** ダウンロードは無料です。モデルの処理が手元のマシン内にとどまるのは、デスクトップで[Ollama](https://ollama.com)をバックエンドにした場合だけです。Androidアプリや各クラ
+- Aoriは無料でダウンロードでき、料金はLLMプロバイダーに支払います。最新版は0.4.1(2026年7月25日)です。
+- Aoriの公式サイトによると、AoriはAPIキーとチャット履歴を端末に保持するデスクトップ・モバイル向けローカルファースト個人AIエージェントだが(当社は監査していません)、デスクトップでOllamaをモデルバックエンドに選んだ場合にのみ、モデル処理が端末内で行われる。
+- 2026年7月25日以降、更新がありません。Aoriの最新版(0.4.1)は3か月以上前のもので、開発が止まっている可能性があります。利用する前にご確認ください。
+- Aoriは無料でダウンロードできます。自分のAPIキーを使い、料金はプロバイダーに直接支払います。[Groq](https://groq.com)のように無料枠を持つプロバイダーもあります。
+- ローカルでのモデル処理はOllamaを選択したデスクトップに限られる — Androidアプリを含む他のすべての構成は、クラウドプロバイダーへのインターネット接続に依存する。
+- 最新版は2026年7月25日公開のバージョン0.4.1で、現在も公開ベータ版です。3か月以上、新しいバージョンは出ていません。
+- デスクトップでは、Aoriはもう一つの経路を追加しています。[Ollama](https://ollama.com)への対応により、クラウドのLLMプロバイダーを介さずオープンウェイトモデル(各モデルのライセンスを確認してください)を完全に自分のハードウェア上で実行できます。この経路はデスクトップ限定で、Androidアプリにはローカルモデルの選択肢がなく、常にクラウドプロバイダーに依存します。
+- **Aoriの機能セットは、より大きなモデルと話すことではなく、時間・トピック・チャンネルを超えて1つのエージェントが一貫して感じられるようにすることに主眼を置いています。** 以下の機能が、LLM APIの前に置かれた単なるチャットインターフェースとの違いです。
+- **Googleアカウント連携**: GmailとGoogleカレンダーを任意で接続できます。Aoriによると、メール送信、予定の書き込み、Notionの更新、ファイルの上書きといった重要な操作には事前の承認が必要で、STOP操作でエージェントを停止できます。
+- **WhatsAppの注意点**: Aoriは実在のWhatsAppアカウントと連携し、開発者は別のSIMと別アカウントの利用を勧めています。Aoriの利用規約は自動化ソフトによってアカウントに危険が及ぶ可能性を警告しているため、接続前にWhatsAppの規約を確認してください。
+- Windows 10/11(64ビット)、macOS 12以降(Apple Silicon版またはIntel版)、Ubuntu 20.04以降などのLinuxが必要です。モデル処理が端末内にとどまるのは、Ollamaと端末で動くモデルを使う場合だけです。
+- Android 8.0以降で、APKファイルからインストールします。Ollamaもローカルモデルも非対応で、チャットにはプロバイダーへのネット接続が必要です。
+- 無料ダウンロード(公開ベータ)。有料プランの記載はありません。
+- 接続したプロバイダーに支払います。[Groq](https://groq.com)のように無料枠があるものもあり、他は自分のアカウントに請求されます。
+- 設定はダウンロード、モデルプロバイダーの接続、最初のメッセージで完了します。チャンネルとルーティンは任意です。
+- アプリをダウンロード: [Aoriのダウンロードページ](https://www.aori-ai.app/download)からお使いのOS用のインストーラーを入手します。AndroidではAPKファイルのインストールを許可する必要があります。
+- モデルプロバイダーを接続: 設定のAI Modelsでプロバイダーを選び、APIキーを貼り付けて保存します。
+- またはデスクトップでOllamaを使う: Ollamaをインストールして `ollama pull llama3.2` を実行し、AI ModelsでOllamaを選んで既定のアドレス `http://localhost:11434` のままにします。
+- Chatタブで最初のメッセージを送り、モデルが応答することを確認します。
+- 任意: 設定のChannelsでTelegramやWhatsAppを接続します。
+- 任意: Routinesタブでルーティンを文章で説明し、Aoriの解釈を確認して確定します。
+- **デスクトップとAndroidで同じエージェントを使いたい方。** Aoriは両方に対応していますが、データは各端末に保存され、記憶やルーティンの同期は公式ドキュメントに記載がありません。
+- **クラウドの選択肢がない完全オフラインのアプリを求める方。** Aoriがプロンプトをローカル処理するのはデスクトップでOllamaを選んだ場合だけで、接続したチャンネルやサービスは引き続きインターネットを使います。AoriのOllamaガイドは、ツールを多用する作業ではローカルモデルが劣る場合があるとも述べています。
+- **有償サポート契約や安定版を必要とする方。** Aoriは個人開発者による公開ベータ版で、利用規約はベータ版に不具合、ローカルデータの消失、機能削除の可能性があると警告しています。バックアップを取ってください。
+- 既定ではそうではありません。Aoriはハイブリッドです。Aoriによると、APIキーと会話は自社サーバーではなく端末に保存されますが(当サイトは監査していません)、デスクトップでOllamaを選ばない限り、応答はクラウドプロバイダーから返ります。その場合でも、接続したチャンネルやクラウドサービスはインターネット経由でデータを送ります。
+- Aoriは無料でダウンロードでき、公式サイトに有料プランの記載はありません。実際の費用は接続するモデルプロバイダーによります。[Groq](https://groq.com)のように無料枠があるものもあれば、OpenAI、Anthropic、Gemini、DeepSeek、OpenRouterは自分のアカウントに請求されます。Ollamaならプロバイダー料金はかかりませんが、対応できるハードウェアが必要です。
+- AoriはWindows、macOS、Linux、Android向けの個人向けAIエージェントアプリで、永続的な記憶、ペルソナ、ルーティン、TelegramやWhatsAppでのチャットに対応します。公開ベータ版で、プライバシーポリシーによると、ポルトガルを拠点とする個人のRobert Meliksetyan氏が運営しています。
+- 確認できた最新版は2026年7月25日の0.4.1です。3か月以上新しい版は出ていないため、利用前に[リリース一覧](https://github.com/R0bert75/Aori-AI-Releases/releases)をご確認ください。
+- パソコンの電源が切れていてもルーティンは動きますか?
+- 動きません。Aoriは自分の端末上で動作し、アプリのデータを扱うバックエンドサーバーがないため、電源の切れた端末ではルーティンを実行できません。ルーティンのガイドは、バックグラウンドサービスの稼働確認と、AndroidではAoriのバッテリー最適化の無効化を案内しています。
+- Aoriのドキュメントに同期の説明はありません。会話、記憶、設定は端末内に保存されるため、開発者の案内がない限り、端末ごとに別々と考えてください。
+- PromptQuorumは[OpenClaw](/ja/power-local-llm/openclaw-review)、[Hermes Agent](/ja/power-local-llm/hermes-agent-review)、[Khoj](/ja/power-local-llm/khoj-ai-second-brain-review)もレビューしています。Aoriとの実機比較は行っていません。対応OS、ライセンス、ローカルモデル対応は各レビューをご覧ください。
+- **Aoriをデフォルトでプライベートなローカルツールとしてではなく、ハイブリッドとして評価するなら、これは用途の範囲がよく絞られた個人向けエージェントアプリです。** 永続的な記憶、スラッシュコマンドによるペルソナ、マルチチャンネルチャット(履歴が分離されたTelegramとWhatsApp)、Obsidian/Notionのナレッジ連携、平易な言葉によるプロアクティブなルーティンの組み合わせは、1つのエージェントを様々な文脈で一貫して感じさせることを狙った一貫性のある機能セットです。Aoriが運営するバックエンドを使わずAPIキーと会話をローカルに保存することは、選んだモデルバックエンドに
+- [Ollama](https://ollama.com) — Aoriがデスクトップでローカル推論に使用するローカルモデルのランタイム。
+- [AoriのFAQ](https://www.aori-ai.app/faq)と[ダウンロードページ](https://www.aori-ai.app/download): 料金、対応OS、動作要件、バージョン。
+- Aoriの[Ollamaガイド](https://www.aori-ai.app/providers/ollama/)と[ルーティンガイド](https://www.aori-ai.app/guides/routines): ローカルモデルとルーティン。
+- [プライバシーポリシー](https://www.aori-ai.app/privacy)と[利用規約](https://www.aori-ai.app/terms): 運営者、データの流れ、ベータ条件。
+- [GitHubのAoriリリース](https://github.com/R0bert75/Aori-AI-Releases/releases): 公開日。
+- Aori AI 리뷰: 데스크톱과 Android용 기억, 페르소나, 루틴을 갖춘 로컬 퍼스트 개인 에이전트. Ollama로 모델이 로컬에서 실행되는 경우와 클라우드에 의존하는 경우를 확인하세요.
+- ⚠️ **2026년 7월 25일 이후 업데이트가 없습니다. Aori의 최신 버전(0.4.1)은 3개월이 넘어 프로젝트가 더 이상 유지되지 않을 수 있습니다. 의존하기 전에 확인하시기 바랍니다.** **Aori는 데스크톱과 Android에서 메모리, 페르소나, 예약 루틴을 갖춘 개인 AI 에이전트 하나를 원하고, 본인의 LLM API 키를 사용하거나 데스크톱에서 Ollama를 실행하는 분에게 맞습니다.** 다운로드는 무료입니다. 데스크톱에서 [Ollama](https://ollama.com)를 백엔드로 쓸 때만 모델 처리가 사용자 기
+- Aori는 무료로 다운로드하며, 요금은 LLM 제공업체에 지불합니다. 최신 버전은 0.4.1(2026년 7월 25일)입니다.
+- Aori 웹사이트에 따르면 Aori는 API 키와 채팅 기록을 기기에 보관하는 데스크톱/모바일용 로컬 퍼스트 개인 AI 에이전트지만(당사는 이를 감사하지 않았습니다), 데스크톱에서 Ollama를 모델 백엔드로 선택했을 때만 모델 처리가 기기 안에서 이루어집니다.
+- 2026년 7월 25일 이후 업데이트가 없습니다. Aori의 최신 버전(0.4.1)은 3개월이 넘어 프로젝트가 더 이상 유지되지 않을 수 있습니다. 의존하기 전에 확인하시기 바랍니다.
+- Aori는 무료로 다운로드할 수 있습니다. 본인의 API 키를 사용하고 제공업체에 직접 지불합니다. [Groq](https://groq.com)처럼 무료 등급을 제공하는 곳도 있습니다.
+- 로컬 모델 처리는 Ollama를 선택한 데스크톱으로 제한됩니다 — Android 앱을 포함한 다른 모든 구성은 클라우드 제공업체로의 인터넷 연결에 의존합니다.
+- 최신 버전은 2026년 7월 25일에 공개된 0.4.1이며, 앱은 여전히 공개 베타입니다. 3개월 넘게 새 버전이 나오지 않았습니다.
+- 데스크톱에서 Aori는 두 번째 경로를 추가합니다. [Ollama](https://ollama.com) 지원을 통해 클라우드 LLM 제공업체를 거치지 않고 자신의 하드웨어에서 완전히 오픈 웨이트 모델(각 모델의 라이선스를 확인하세요)을 실행할 수 있습니다. 이 경로는 데스크톱 전용이며, Android 앱에는 로컬 모델 옵션이 없어 항상 클라우드 제공업체에 의존합니다.
+- **Aori의 기능은 더 큰 모델과 대화하게 해주는 것이 아니라, 시간·주제·채널에 걸쳐 하나의 에이전트가 일관되게 느껴지도록 만드는 데 중점을 둡니다.** 아래 기능은 LLM API 앞에 놓인 단순한 채팅 인터페이스와 Aori를 구별해주는 요소입니다.
+- **Google 계정 연결**: Gmail과 Google 캘린더를 선택적으로 연결할 수 있습니다. Aori에 따르면 이메일 발송, 일정 작성, Notion 수정, 파일 덮어쓰기 같은 민감한 작업은 먼저 승인이 필요하며, STOP 기능으로 에이전트를 멈출 수 있습니다.
+- **WhatsApp 주의 사항**: Aori는 실제 WhatsApp 계정에 연결되며, 개발자는 별도의 SIM과 계정을 권장합니다. Aori 약관은 자동화 소프트웨어가 계정을 위험에 빠뜨릴 수 있다고 경고하므로, 연결하기 전에 WhatsApp 규정을 확인하십시오.
+- Windows 10/11(64비트), macOS 12 이상(Apple Silicon 또는 Intel 빌드), Ubuntu 20.04 이상 등 호환 Linux가 필요합니다. Ollama와 하드웨어가 감당할 모델을 쓸 때만 모델이 내 컴퓨터에서 처리됩니다.
+- Android 8.0 이상에서 APK 파일로 설치합니다. Ollama와 로컬 모델은 지원하지 않으며, 모든 대화에는 제공업체와의 인터넷 연결이 필요합니다.
+- 무료 다운로드(공개 베타). 유료 요금제는 안내되어 있지 않습니다.
+- 연결한 제공업체에 지불합니다. [Groq](https://groq.com)처럼 무료 등급이 있는 곳도 있고, 그 외에는 본인 계정으로 청구됩니다.
+- Aori 설정은 다운로드, 모델 제공업체 연결, 첫 메시지 전송이면 됩니다. 채널과 루틴은 선택 사항입니다.
+- 앱 다운로드: [Aori 다운로드 페이지](https://www.aori-ai.app/download)에서 사용하는 운영체제용 설치 파일을 받습니다. Android에서는 APK 파일 설치를 허용해야 합니다.
+- 모델 제공업체 연결: 설정의 AI Models에서 제공업체를 선택하고 API 키를 붙여 넣은 뒤 저장합니다.
+- 또는 데스크톱에서 Ollama 사용: Ollama를 설치하고 `ollama pull llama3.2`를 실행한 다음, AI Models에서 Ollama를 선택하고 기본 주소 `http://localhost:11434`를 유지합니다.
+- Chat 탭에서 첫 메시지를 보내 모델이 응답하는지 확인합니다.
+- 선택: 설정의 Channels에서 Telegram 또는 WhatsApp을 연결합니다.
+- 선택: Routines 탭에서 루틴을 문장으로 설명하고, Aori의 해석을 확인한 뒤 확정합니다.
+- **데스크톱과 Android에서 같은 에이전트를 원하는 사용자.** Aori는 양쪽에서 제공되지만 데이터는 각 기기에 저장되며, 메모리나 루틴의 기기 간 동기화는 문서에 설명되어 있지 않습니다.
+- **클라우드 옵션이 전혀 없는 완전 오프라인 앱을 원하는 사용자.** Aori는 데스크톱에서 Ollama를 선택한 경우에만 프롬프트를 로컬에서 처리하며, 연결한 채널과 서비스는 여전히 인터넷을 사용합니다. Aori의 Ollama 안내는 도구를 많이 쓰는 작업에서 로컬 모델이 약할 수 있다고도 밝힙니다.
+- **유료 지원 계약이나 안정 버전이 필요한 사용자.** Aori는 개인 개발자의 공개 베타이며, 약관은 베타 버전에 버그, 로컬 데이터 손실, 기능 삭제가 있을 수 있다고 경고합니다. 백업해 두십시오.
+- 기본적으로는 아닙니다. Aori는 하이브리드입니다. Aori에 따르면 API 키와 대화는 자체 서버가 아닌 기기에 저장되지만(당사는 감사하지 않았습니다), 데스크톱에서 Ollama를 선택하지 않으면 응답은 클라우드 제공업체에서 옵니다. 그 경우에도 연결한 채널과 클라우드 서비스는 인터넷으로 데이터를 보냅니다.
+- Aori는 무료로 다운로드할 수 있으며 웹사이트에 유료 요금제는 없습니다. 실제 비용은 연결한 모델 제공업체에서 발생합니다. [Groq](https://groq.com)처럼 무료 등급이 있는 곳도 있고, OpenAI, Anthropic, Gemini, DeepSeek, OpenRouter는 본인 계정으로 청구합니다. Ollama를 쓰면 제공업체 요금은 없지만 적합한 하드웨어가 필요합니다.
+- Aori는 Windows, macOS, Linux, Android용 개인 AI 에이전트 앱으로, 지속 메모리, 페르소나, 루틴, Telegram 또는 WhatsApp 대화를 지원합니다. 공개 베타이며, 개인정보 처리방침에 따르면 포르투갈에 거주하는 개인 Robert Meliksetyan이 운영합니다.
+- 확인한 최신 버전은 2026년 7월 25일의 0.4.1입니다. 3개월 넘게 새 버전이 없으므로, 의존하기 전에 [릴리스 목록](https://github.com/R0bert75/Aori-AI-Releases/releases)을 확인하십시오.
+- 컴퓨터가 꺼져 있어도 Aori 루틴이 실행됩니까?
+- 아닙니다. Aori는 사용자의 기기에서 실행되고 앱 데이터를 처리하는 백엔드 서버가 없어, 꺼진 기기에서는 루틴을 실행할 수 없습니다. 루틴 안내는 백그라운드 서비스가 실행 중인지 확인하고, Android에서는 Aori의 배터리 최적화를 끄라고 설명합니다.
+- Aori는 데스크톱과 Android 간에 동기화됩니까?
+- Aori 문서에는 동기화에 대한 설명이 없습니다. 대화, 메모리, 설정은 로컬에 저장되므로, 개발자가 달리 안내하지 않는 한 기기별로 별개라고 보십시오.
+- PromptQuorum은 [OpenClaw](/ko/power-local-llm/openclaw-review), [Hermes Agent](/ko/power-local-llm/hermes-agent-review), [Khoj](/ko/power-local-llm/khoj-ai-second-brain-review)도 리뷰했습니다. Aori와의 직접 비교 테스트는 하지 않았으므로, 플랫폼, 라이선스, 로컬 모델 지원은 각 리뷰를 참고하십시오.
+- **Aori를 기본적으로 프라이버시가 보장되는 로컬 AI 도구가 아니라 하이브리드로 평가한다면, 이는 범위가 잘 설정된 개인 에이전트 앱입니다.** 지속적인 기억, 슬래시 명령 페르소나, 멀티채널 채팅(기록이 분리된 Telegram과 WhatsApp), Obsidian/Notion 지식 연동, 평이한 언어의 능동적 루틴의 조합은 하나의 에이전트가 여러 맥락에서 일관되게 느껴지도록 만드는 것을 목표로 한 일관된 기능 세트입니다. Aori가 운영하는 백엔드 없이 API 키와 대화를 로컬로 저장하는 것은 선택한 모델 백엔드와 무관하게 개
+- [Ollama](https://ollama.com) — Aori가 데스크톱에서 로컬 추론에 사용하는 로컬 모델 런타임.
+- [Aori FAQ](https://www.aori-ai.app/faq)와 [다운로드 페이지](https://www.aori-ai.app/download): 가격, 플랫폼, 시스템 요구 사항, 버전.
+- Aori의 [Ollama 안내](https://www.aori-ai.app/providers/ollama/)와 [루틴 안내](https://www.aori-ai.app/guides/routines): 로컬 모델과 루틴.
+- [개인정보 처리방침](https://www.aori-ai.app/privacy)과 [이용약관](https://www.aori-ai.app/terms): 운영자, 데이터 흐름, 베타 조건.
+- [GitHub의 Aori 릴리스](https://github.com/R0bert75/Aori-AI-Releases/releases): 공개 날짜.
+- Avaliação do Aori AI: um agente pessoal local-first com memória, personas e rotinas para desktop e Android. Veja quando o modelo roda localmente via Ollama e quando depende de provedores em nuvem.
+- ⚠️ **Sem atualização desde 25 de julho de 2026: a versão mais recente do Aori (0.4.1) tem mais de três meses, então o projeto pode estar sem manutenção. Verifique antes de depender dele.** **O Aori serve para quem quer um único agente de IA pessoal com memória, personas e rotinas agendadas no comput
+- O download do Aori é gratuito; você paga o provedor de LLM. Versão mais recente: 0.4.1 (25 de julho de 2026).
+- Segundo o site do Aori, o Aori é um agente de IA pessoal local-first para desktop e mobile que mantém chaves de API e histórico de chat no seu dispositivo (não auditamos isso), mas só processa o modelo na sua máquina quando você escolhe o Ollama como backend de modelo no desktop.
+- Sem atualização desde 25 de julho de 2026: a versão mais recente do Aori (0.4.1) tem mais de três meses, então o projeto pode estar sem manutenção. Verifique antes de depender dele.
+- O download do Aori é gratuito. Você usa sua própria chave de API e paga o provedor diretamente; alguns, como o [Groq](https://groq.com), têm plano gratuito.
+- O processamento local do modelo se limita ao desktop com Ollama selecionado — qualquer outra configuração, incluindo o aplicativo Android, depende de uma conexão com a internet a um provedor em nuvem.
+- A versão mais recente é a 0.4.1, publicada em 25 de julho de 2026, e o app ainda é uma beta pública. Não há versão mais nova há mais de três meses.
+- No desktop, o Aori adiciona um segundo caminho: suporte ao [Ollama](https://ollama.com), que permite rodar modelos de pesos abertos (confira a licença de cada modelo) no seu próprio hardware, sem um provedor de LLM na nuvem. Esse caminho é exclusivo do desktop — o aplicativo Android não tem opção de
+- **O conjunto de recursos do Aori foca em fazer um único agente parecer consistente ao longo do tempo, dos temas e dos canais — não em dar a você um modelo maior para conversar.** Os recursos abaixo são os que o diferenciam de uma simples interface de chat na frente de uma API de LLM.
+- **Conexão com a conta do Google**: é possível conectar o Gmail e o Google Agenda. Segundo o Aori, ações sensíveis como enviar e-mails, criar eventos, atualizar o Notion ou sobrescrever arquivos exigem sua aprovação antes, e um controle STOP interrompe o agente.
+- **Cuidado com o WhatsApp**: o Aori se vincula a uma conta real do WhatsApp, e o desenvolvedor recomenda usar chip e conta separados. Os termos do Aori alertam que software de automação pode colocar a conta em risco, então leia as regras do WhatsApp antes de conectar.
+- Requer Windows 10 ou 11 (64 bits), macOS 12 ou superior (versão para Apple Silicon ou Intel) ou Ubuntu 20.04+ e Linux compatível. O modelo roda no seu computador somente com Ollama e um modelo que seu hardware aguente.
+- Android 8.0 ou superior, instalado por arquivo APK. Sem Ollama nem modelos locais: cada conversa depende da internet e do provedor.
+- Download gratuito (beta pública); nenhum plano pago listado.
+- Você paga o provedor conectado. Alguns, como o [Groq](https://groq.com), têm plano gratuito; os demais cobram na sua conta.
+- Para configurar o Aori, baixe o app, conecte um provedor de modelos e envie uma primeira mensagem; canais e rotinas são opcionais.
+- Baixe o app: pegue o instalador do seu sistema na [página de download do Aori](https://www.aori-ai.app/download). No Android, é preciso permitir a instalação de um arquivo APK.
+- Conecte um provedor de modelos: abra as configurações, depois AI Models, escolha um provedor, cole sua chave de API e salve.
+- Ou use o Ollama no computador: instale o Ollama, rode `ollama pull llama3.2`, escolha Ollama em AI Models e mantenha o endereço padrão `http://localhost:11434`.
+- Envie uma primeira mensagem na aba Chat para conferir se o modelo responde.
+- Opcional: conecte o Telegram ou o WhatsApp em Configurações e Channels.
+- Opcional: descreva uma rotina na aba Routines, confira como o Aori interpretou e confirme.
+- **Quem quer um mesmo agente no computador e no Android.** O Aori existe nos dois, mas os dados ficam em cada aparelho, e a documentação não descreve sincronização de memória ou rotinas entre eles.
+- **Quem quer um app totalmente offline e sem nenhuma opção de nuvem.** O Aori processa os prompts localmente só no computador com Ollama, e canais e serviços conectados continuam usando a internet. O guia de Ollama do Aori também avisa que modelos locais podem render menos em tarefas com muitas ferra
+- **Quem precisa de contrato de suporte pago ou de uma versão estável.** O Aori é uma beta pública de um desenvolvedor individual, e os termos avisam que versões beta podem ter bugs, perder dados locais ou remover recursos. Faça backups.
+- Não por padrão. O Aori é híbrido: segundo o Aori, chaves de API e conversas ficam no seu aparelho e não em um servidor próprio (não auditamos isso), mas as respostas vêm de um provedor de nuvem, a menos que você escolha o Ollama no computador. Mesmo assim, canais e serviços de nuvem conectados envia
+- O download do Aori é gratuito e o site não lista plano pago. O custo real vem do provedor de modelos conectado. Alguns, como o [Groq](https://groq.com), têm plano gratuito, enquanto OpenAI, Anthropic, Gemini, DeepSeek e OpenRouter cobram na sua própria conta. Com o Ollama não há taxa de provedor, ma
+- O Aori é um app de agente de IA pessoal para Windows, macOS, Linux e Android com memória persistente, personas, rotinas e conversa por Telegram ou WhatsApp. Está em beta pública e, segundo a política de privacidade, é operado por Robert Meliksetyan, uma pessoa física sediada em Portugal.
+- O Aori continua sendo atualizado?
+- A versão mais recente que encontramos é a 0.4.1, de 25 de julho de 2026. Não saiu nada mais novo há mais de três meses; confira a [lista de versões](https://github.com/R0bert75/Aori-AI-Releases/releases) antes de depender do app.
+- As rotinas do Aori rodam com o computador desligado?
+- Não. O Aori roda no seu próprio aparelho e não tem servidor para os dados do app, então um aparelho desligado não executa rotinas. O guia pede para verificar se o serviço em segundo plano está ativo e, no Android, desativar a otimização de bateria para o Aori.
+- O Aori sincroniza entre computador e Android?
+- A documentação do Aori não descreve nenhuma sincronização. Conversas, memória e configurações ficam armazenadas localmente, então trate cada aparelho separadamente, a menos que o desenvolvedor informe o contrário.
+- Quais são as alternativas ao Aori?
+- A PromptQuorum também analisou o [OpenClaw](/pt/power-local-llm/openclaw-review), o [Hermes Agent](/pt/power-local-llm/hermes-agent-review) e o [Khoj](/pt/power-local-llm/khoj-ai-second-brain-review). Não os comparamos com o Aori em testes práticos; veja em cada análise plataformas, licença e modelo
+- **O Aori é um aplicativo de agente pessoal bem delimitado se você o avaliar como híbrido, não como uma ferramenta de IA local com privacidade por padrão.** A combinação de memória persistente, personas por comandos de barra, chat multicanal (Telegram e WhatsApp com históricos isolados), integração d
+- [Ollama](https://ollama.com) — o runtime de modelos locais que o Aori usa no desktop para inferência local.
+- [FAQ do Aori](https://www.aori-ai.app/faq) e [página de download](https://www.aori-ai.app/download): preço, plataformas, requisitos, versão.
+- [Guia de Ollama](https://www.aori-ai.app/providers/ollama/) e [de rotinas](https://www.aori-ai.app/guides/routines) do Aori: modelos locais e rotinas.
+- [Política de privacidade](https://www.aori-ai.app/privacy) e [termos de uso](https://www.aori-ai.app/terms): operador, fluxo de dados, beta.
+- [Versões do Aori no GitHub](https://github.com/R0bert75/Aori-AI-Releases/releases): datas de publicação.
+- Aori AI 评测:一款面向桌面和 Android 的本地优先个人代理,具备记忆、人设和例行任务功能。了解模型何时通过 Ollama 在本地运行,何时依赖云端提供商。
+- ⚠️ **自2026年7月25日以来没有更新:Aori 最新版本(0.4.1)已超过三个月,项目可能已停止维护。使用前请先确认。** **如果你想在桌面和 Android 上用同一个带记忆、人设和定时例行任务的个人 AI 代理,并自带 LLM API 密钥或在桌面端运行 Ollama,Aori 比较合适。** 下载免费。只有在桌面端以 [Ollama](https://ollama.com) 作为后端时,模型处理才留在你的设备上;Android 应用和任何云端提供商都会通过互联网收到你的提示词,不过 Aori 表示不在自己的服务器上保留副本。
+- Aori 可免费下载;费用付给 LLM 提供商。最新版本:0.4.1(2026年7月25日)。
+- 据 Aori 官网称,Aori 是一款面向桌面和移动端的本地优先个人 AI 代理,将 API 密钥和聊天记录保存在你的设备上(我们未审计),但只有在桌面端选择 Ollama 作为模型后端时,模型处理才留在本机。
+- 自2026年7月25日以来没有更新:Aori 最新版本(0.4.1)已超过三个月,项目可能已停止维护。使用前请先确认。
+- Aori 可免费下载。你使用自己的 API 密钥并直接向提供商付费;部分提供商(如 [Groq](https://groq.com))有免费额度。
+- 本地模型处理仅限于选择 Ollama 的桌面端 —— 其他任何配置,包括 Android 应用,都依赖于与云端提供商的互联网连接。
+- 最新版本为2026年7月25日发布的 0.4.1,应用仍标为公开测试版。三个多月来没有更新的版本。
+- 在桌面端,Aori 还提供第二条路径:支持 [Ollama](https://ollama.com),让你在自己的硬件上运行开放权重模型(请查看各模型的许可证),无需云端 LLM 提供商。这条路径仅限桌面端 —— Android 应用没有本地模型选项,始终依赖云端提供商。
+- **Aori 的功能集重点在于让一个代理在时间、话题和渠道之间保持一致的体验 —— 而不是给你一个更大的模型去对话。** 以下功能是它区别于普通 LLM API 前端聊天界面的关键所在。
+- **Google 账户连接**:可选择连接 Gmail 和 Google 日历。Aori 称,发送邮件、写入日程、更新 Notion 或覆盖文件等敏感操作需要你先批准,并有 STOP 控制可停止代理。
+- **WhatsApp 注意事项**:Aori 会连接一个真实的 WhatsApp 账户,开发者建议使用单独的 SIM 卡和账户。Aori 条款警告自动化软件可能危及账户,连接前请阅读 WhatsApp 的规则。
+- 需要 Windows 10/11(64 位)、macOS 12 及以上(Apple 芯片或 Intel 版本),或 Ubuntu 20.04+ 等兼容 Linux。只有使用 Ollama 和硬件带得动的模型时,模型处理才在本机完成。
+- 需要 Android 8.0 及以上,通过 APK 文件安装。不支持 Ollama 或本地模型,每次对话都需联网连接提供商。
+- 费用付给所连接的提供商。部分(如 [Groq](https://groq.com))有免费额度,其余按你的账户计费。
+- 设置 Aori 只需下载应用、连接模型提供商并发送第一条消息;频道和例行任务为可选项。
+- 下载应用:在 [Aori 下载页](https://www.aori-ai.app/download)获取适合你系统的安装包。Android 上需要允许安装 APK 文件。
+- 连接模型提供商:打开设置中的 AI Models,选择提供商,粘贴 API 密钥并保存。
+- 或在桌面端使用 Ollama:安装 Ollama,运行 `ollama pull llama3.2`,然后在 AI Models 中选择 Ollama,保留默认地址 `http://localhost:11434`。
+- 在 Chat 标签页发送第一条消息,确认模型有回应。
+- 可选:在设置的 Channels 中连接 Telegram 或 WhatsApp。
+- 可选:在 Routines 标签页用文字描述例行任务,核对 Aori 的理解后确认。
+- **想在桌面和 Android 上使用同一个代理的用户。** 两端都有 Aori,但数据分别存储在各设备上,官方文档未说明记忆或例行任务会在设备间同步。
+- **想要完全离线、完全没有云端选项的用户。** 只有桌面端选择 Ollama 时,Aori 才在本地处理提示词,已连接的频道和服务仍会使用互联网。Aori 的 Ollama 指南还指出,本地模型在大量调用工具的任务上可能较弱。
+- **需要付费支持合同或稳定版本的用户。** Aori 是个人开发者的公开测试版,条款警告测试版可能有错误、丢失本地数据或删减功能,请做好备份。
+- 默认不是。Aori 是混合型:据 Aori 称,API 密钥和对话存在你的设备上而非它自己的服务器(我们未做审计),但除非在桌面端选择 Ollama,回复都来自云端提供商。即便如此,已连接的频道和云服务仍会通过互联网发送数据。
+- Aori 可免费下载,官网未列出付费方案。实际费用来自你连接的模型提供商。部分(如 [Groq](https://groq.com))有免费额度,OpenAI、Anthropic、Gemini、DeepSeek 和 OpenRouter 则按你自己的账户计费。使用 Ollama 没有提供商费用,但需要合适的硬件。
+- Aori 是适用于 Windows、macOS、Linux 和 Android 的个人 AI 代理应用,具有持久记忆、人设、例行任务,并可通过 Telegram 或 WhatsApp 对话。它处于公开测试阶段;据隐私政策,由居住在葡萄牙的个人 Robert Meliksetyan 运营。
+- 我们找到的最新版本是2026年7月25日的 0.4.1。三个多月没有新版本,依赖它之前请查看[版本列表](https://github.com/R0bert75/Aori-AI-Releases/releases)。
+- 不会。Aori 运行在你自己的设备上,没有处理应用数据的后端服务器,关机的设备无法执行任务。例行任务指南建议确认后台服务正在运行,Android 上还要为 Aori 关闭电池优化。
+- Aori 能在桌面和 Android 之间同步吗?
+- Aori 的文档没有说明任何同步功能。对话、记忆和设置都保存在本地,除非开发者另有说明,请把每台设备视为独立的。
+- PromptQuorum 还评测过 [OpenClaw](/zh/power-local-llm/openclaw-review)、[Hermes Agent](/zh/power-local-llm/hermes-agent-review) 和 [Khoj](/zh/power-local-llm/khoj-ai-second-brain-review)。我们未将它们与 Aori 做过实测对比,平台、许可和本地模型支持请看各自评测。
+- **如果将 Aori 作为一款混合工具而非默认隐私优先的本地 AI 工具来评估,它是一款定位清晰的个人代理应用。** 持久记忆、斜杠命令人设、多渠道聊天(记录相互隔离的 Telegram 和 WhatsApp)、Obsidian/Notion 知识集成,以及用简单语言描述的主动例行任务,这些功能组合在一起,构成了一套连贯的功能集,目标是让一个代理在不同场景下保持一致的体验。无论你选择哪种模型后端,将 API 密钥和对话保存在本地、且没有 Aori 运营的后端,都是开发商所声明的隐私特性(我们未审计 Aori 的网络流量)。但本地模型处理仅适用于一种确切配置:选择 Ollama 的桌面端。其他任
+- [Ollama](https://ollama.com) —— Aori 在桌面端用于实现本地推理的模型运行环境。
+- [Aori 常见问题](https://www.aori-ai.app/faq)和[下载页](https://www.aori-ai.app/download):价格、平台、系统要求、版本。
+- Aori 的 [Ollama 指南](https://www.aori-ai.app/providers/ollama/)和[例行任务指南](https://www.aori-ai.app/guides/routines):本地模型与例行任务。
+- [隐私政策](https://www.aori-ai.app/privacy)和[使用条款](https://www.aori-ai.app/terms):运营者、数据流向、测试版条款。
+- [GitHub 上的 Aori 版本](https://github.com/R0bert75/Aori-AI-Releases/releases):发布日期。
