@@ -14,7 +14,7 @@
   "page_title": "Msty Studio Test",
   "dek": "Hands-on test on an M3 Mac with 24 GB. Existing Ollama models appeared without a second download. No image was generated.",
   "seo": {
-    "title": "Msty Studio Hands-on Test: Ollama Models Found at Once",
+    "title": "Msty Studio Mac Hands-on Test: Ollama Models Found",
     "description": "Hands-on test of Msty Studio on a 24 GB Mac: Ollama models appeared at once, a file upload looped, no local image model worked in Media Studio."
   },
   "faq": [

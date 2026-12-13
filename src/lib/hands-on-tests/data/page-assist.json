@@ -17,7 +17,7 @@
   "page_title": "Page Assist Test",
   "dek": "Hands-on test of the Ollama-based browser extension on an M3 Pro Mac. The toolbar icon opened a full-screen page instead of a sidebar. Once the sidebar was found, it counted words but did not read a Search Console page or act on a page.",
   "seo": {
-    "title": "Page Assist Hands-on Test: Sidebar Found by Right-Click",
+    "title": "Page Assist Mac Hands-on Test: Sidebar by Right-Click",
     "description": "Hands-on test of Page Assist with Ollama on a 24 GB MacBook Pro (M3 Pro): counting words worked, a Search Console page was not understood."
   },
   "faq": [

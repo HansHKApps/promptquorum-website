@@ -14,7 +14,7 @@
   "page_title": "Draw Things 테스트",
   "dek": "M3 Pro 탑재 MacBook Pro에서 진행한 직접 사용 테스트입니다. 첫 프롬프트는 회색 정사각형을 반환했고, 두 번째 모델은 제대로 작동했습니다.",
   "seo": {
-    "title": "Draw Things 직접 테스트: 24 GB, 맞는 모델이면 빠름",
+    "title": "Draw Things 모델 목록 직접 테스트: 24 GB Mac",
     "description": "24 GB MacBook Pro(M3 Pro)에서 Draw Things를 직접 테스트했습니다. 적합한 모델에서는 좋은 이미지가 나왔지만 모델 목록에 하드웨어 안내가 없습니다."
   },
   "faq": [

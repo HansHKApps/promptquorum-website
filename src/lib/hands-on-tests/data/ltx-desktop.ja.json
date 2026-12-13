@@ -17,7 +17,7 @@
   "page_title": "LTX Desktop Test",
   "dek": "24 GBのMacでの実機テストです。アプリの起動は滑らかでしたが、セットアップ画面で129.1 GBのモデルダウンロードを求められ、テスターは断念しました。彼によれば、24 GBのメモリではこのアプリには足りません。",
   "seo": {
-    "title": "LTX Desktop実機テスト：24 GBのMacでセットアップ中断",
+    "title": "LTX Desktop Mac実機テスト：24 GBでセットアップ中断",
     "description": "24 GBのMacでLTX Desktopを実機テスト。セットアップは129.1 GBのモデルを要求し、ベンダーのメモリ下限にも届かず、テストはそこで終了。"
   },
   "faq": [
