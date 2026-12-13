@@ -1,0 +1,305 @@
+
+## 2026-12-13 (vs origin/main)
+- A 1.5B model at 9.45 tok/s in a 2.1W envelope can beat a bigger model on a GPU when the constraint is joules per token. Jetson Thor vs Hailo-10H vs Orin, compared for shipping products.
+- There is no single right chip — there is a right hardware class for a given power budget, model size, and service-life requirement. A dedicated M.2 accelerator like the Hailo-10H fits a sub-5W, battery-constrained product running a 1.5–2B model. An integrated edge SoC like the NVIDIA Jetson Orin fam
+- Decode Ceiling by Memory Bandwidth
+- Module Availability Dates
+- **Integrated edge SoC** — a single chip combining CPU, GPU or NPU, and I/O on one die, sized for a specific power envelope. The NVIDIA Jetson Orin family (Orin Nano Super, Orin NX, AGX Orin) and the Rockchip RK3588 are widely used in robotics and camera products.
+- **Thermal design point, not peak spec.** A datasheet\'s rated TOPS figure typically assumes airflow that most sealed, fan-less enclosures do not have. What matters is sustained throughput at the highest ambient temperature the product must tolerate, inside the actual housing — under thermal throttli
+- **Industrial temperature range and part lifecycle, not benchmark charts.** Availability commitments differ by years between parts (see the lifecycle table below). A product with a 10-year service life needs a part with a matching supply commitment and temperature rating; a part that cannot be re-sou
+- **Vendor-documented specifications for the platforms named in this guide.** Peak compute figures use different precisions, so do not compare TOPS across vendors as if they measured the same thing.
+- 157 TOPS (16GB) / 117 TOPS (8GB)
+- 40 TOPS INT4 / 20 TOPS INT8
+- 4 or 8 GB LPDDR4/4X on module
+- Announced at CES 2026, multi-stream vision
+- See the drone video article
+- NVIDIA lists 4×25GbE on the Jetson AGX Thor module (QSFP28 port on the developer kit), up to 32 cameras via virtual channels, and states 7.5x the AI compute and 3.5x the energy efficiency of Jetson AGX Orin. Those comparisons are NVIDIA\'s own, not an independent benchmark.
+- How Fast Can Each Module Decode in Theory?
+- **Memory bandwidth divided by model size gives a rough upper bound on decode speed, because each generated token reads the model weights once.** The figures below assume 5 GB of weights (about an 8B model at 4-bit). This is arithmetic, not a measurement: real throughput is lower.
+- Jetson Orin NX 16GB / Nano Super
+- Bandwidth figures from NVIDIA ([Jetson Orin](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/), [Jetson Thor](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/)).
+- How Long Will Each Module Be Available?
+- **Vendors publish availability dates, and they belong in the specification.** NVIDIA lists these on its [Jetson lifecycle page](https://developer.nvidia.com/embedded/lifecycle); Raspberry Pi states the AI HAT+ 2 date on its [product page](https://www.raspberrypi.com/products/ai-hat-plus-2/). Confirm
+- Jetson Orin Nano / Orin NX / AGX Orin
+- Jetson AGX Orin Industrial
+- **Hailo published a measured result for Qwen2-1.5B-Instruct running on the Hailo-10H that illustrates the whole thesis of this guide: 9.45 tokens per second at 2.1W average power.** On a desktop rubric, 9.45 tok/s from a 1.5B model is unremarkable. On an embedded rubric — an M.2 module drawing about
+- **Raspberry Pi AI HAT+ 2** — Hailo-10H with 8 GB of on-board RAM, US list price $200 ([product page](https://www.raspberrypi.com/products/ai-hat-plus-2/)). It is the way to prototype the SBC + NPU hat class with an LLM; the earlier AI HAT+ (Hailo-8/8L) targets vision workloads. Check model support f
+- **The EU [Machinery Regulation (2023/1230)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) applies from 20 January 2027, and the 2026 Digital Omnibus on AI ([Regulation (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)) changed how it meets the EU AI Act.** Machinery moved from Sectio
+- The practical question is whether an edge inference result (an object classification, a planning decision, a video alert) drives a safety function. Annex I Part A of the Machinery Regulation lists safety components with fully or partially self-evolving behaviour based on machine learning, which need
+- It is an extended operating range (well beyond typical consumer 0–40°C ratings) that a part is rated and sourced for over a multi-year commitment. A part whose supply commitment ends before the product\'s service life does forces a mid-life hardware redesign.
+- What does local AI add to a product\'s bill of materials?
+- At least four lines: the compute module or accelerator, its memory, thermal parts, and changes to the power supply or carrier board. One public price anchor is the Raspberry Pi AI HAT+ 2 (Hailo-10H, 8 GB) at a US list price of $200 ([product page](https://www.raspberrypi.com/products/ai-hat-plus-2/)
+- Are there affordable edge AI boards for prototyping?
+- Yes. The AI HAT+ 2, fitted to a Raspberry Pi 5, covers the SBC + NPU hat class (the HAT alone has a US list price of $200, [product page](https://www.raspberrypi.com/products/ai-hat-plus-2/)), and a Jetson Orin Nano Super developer kit covers the integrated edge SoC class. PromptQuorum has not teste
+- Is an NPU always faster than the CPU for a local LLM?
+- No. [Jeff Geerling\'s test of the AI HAT+ 2](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2) reported that the Raspberry Pi 5 CPU outran the Hailo-10H on most models he tried, while the Hailo was somewhat more power-efficient. PromptQuorum has not tested this. Benchmark your own model 
+- What real-world throughput can an edge AI module deliver for a robot?
+- We found no like-for-like public benchmark across these modules, and peak TOPS does not predict it. A rough upper bound for a 5 GB model is memory bandwidth divided by 5: about 55 tokens per second on Jetson T5000 and 41 on AGX Orin 64GB. Perception shares the same memory, so measure tokens per seco
+- A 1.5B model at 9.45 tok/s in a 2.1W envelope can beat a bigger model on a GPU when the constraint is joules per token. Jetson Thor vs Hailo-10H vs Orin, compared for shipping products.
+- Ein 1,5B-Modell mit 9,45 Tok/s bei 2,1 W kann ein größeres GPU-Modell schlagen, wenn Joule pro Token die Beschränkung ist. Jetson Thor vs. Hailo-10H vs. Orin für Serienprodukte im Vergleich.
+- Es gibt nicht den einen richtigen Chip — es gibt die richtige Hardwareklasse für ein gegebenes Leistungsbudget, eine Modellgröße und eine Lebensdauer-Anforderung. Ein dedizierter M.2-Beschleuniger wie der Hailo-10H passt zu einem batteriebeschränkten Produkt unter 5 W mit einem 1,5–2B-Modell. Ein in
+- Decodier-Obergrenze nach Speicherbandbreite
+- **Integriertes Edge-SoC** — ein einzelner Chip, der CPU, GPU oder NPU und I/O auf einem Die vereint, dimensioniert für ein bestimmtes Leistungsbudget. Die NVIDIA-Jetson-Orin-Familie (Orin Nano Super, Orin NX, AGX Orin) und der Rockchip RK3588 sind in Robotik- und Kameraprodukten weit verbreitet.
+- **Thermischer Auslegungspunkt statt Spitzenspezifikation.** Der im Datenblatt angegebene TOPS-Wert setzt üblicherweise Luftstrom voraus, den die meisten geschlossenen, lüfterlosen Gehäuse nicht haben. Entscheidend ist der anhaltende Durchsatz bei der höchsten Umgebungstemperatur, die das Produkt aus
+- **Industrieller Temperaturbereich und Bauteil-Lebenszyklus, nicht Benchmark-Tabellen.** Die Verfügbarkeitszusagen der Bauteile liegen Jahre auseinander (siehe Lebenszyklustabelle unten). Ein Produkt mit 10 Jahren Betriebsdauer braucht ein Bauteil mit passender Liefergarantie und Temperaturfreigabe; 
+- **Herstellerdokumentierte Spezifikationen der in diesem Leitfaden genannten Plattformen.** Die Spitzenwerte verwenden unterschiedliche Rechengenauigkeiten — vergleichen Sie TOPS verschiedener Hersteller nicht, als würden sie dasselbe messen.
+- 157 TOPS (16GB) / 117 TOPS (8GB)
+- 40 TOPS INT4 / 20 TOPS INT8
+- 4 oder 8 GB LPDDR4/4X auf dem Modul
+- Zur CES 2026 vorgestellt, Multi-Stream-Video
+- Siehe Drohnen-Video-Artikel
+- NVIDIA nennt 4×25GbE am Jetson-AGX-Thor-Modul (QSFP28-Port am Developer Kit), bis zu 32 Kameras über virtuelle Kanäle sowie 7,5-fache KI-Rechenleistung und 3,5-fache Energieeffizienz gegenüber Jetson AGX Orin. Diese Vergleiche stammen von NVIDIA selbst, nicht aus einem unabhängigen Benchmark.
+- Wie schnell kann jedes Modul theoretisch decodieren?
+- **Speicherbandbreite geteilt durch Modellgröße ergibt eine grobe Obergrenze für die Decodier-Geschwindigkeit, weil jedes erzeugte Token die Modellgewichte einmal liest.** Die Werte unten gehen von 5 GB Gewichten aus (etwa ein 8B-Modell mit 4 Bit). Das ist Rechenarbeit, keine Messung: Der reale Durch
+- Jetson Orin NX 16GB / Nano Super
+- Bandbreitenangaben von NVIDIA ([Jetson Orin](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/), [Jetson Thor](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/)).
+- Wie lange ist jedes Modul verfügbar?
+- **Hersteller veröffentlichen Verfügbarkeitsdaten, und sie gehören ins Lastenheft.** NVIDIA führt sie auf der [Jetson-Lifecycle-Seite](https://developer.nvidia.com/embedded/lifecycle); Raspberry Pi nennt das Datum des AI HAT+ 2 auf der [Produktseite](https://www.raspberrypi.com/products/ai-hat-plus-2
+- Jetson Orin Nano / Orin NX / AGX Orin
+- Jetson AGX Orin Industrial
+- **Hailo hat ein gemessenes Ergebnis für Qwen2-1.5B-Instruct auf dem Hailo-10H veröffentlicht, das die zentrale These dieses Leitfadens illustriert: 9,45 Token pro Sekunde bei durchschnittlich 2,1 W.** Nach Desktop-Maßstäben ist das ein unauffälliges Ergebnis für ein 1,5B-Modell. Nach eingebetteten M
+- **Raspberry Pi AI HAT+ 2** — Hailo-10H mit 8 GB eigenem RAM, US-Listenpreis 200 US-Dollar ([Produktseite](https://www.raspberrypi.com/products/ai-hat-plus-2/)). Damit prototypisieren Sie die Klasse SBC + NPU-Hat mit einem LLM; der frühere AI HAT+ (Hailo-8/8L) zielt auf Bildverarbeitung. Prüfen Sie z
+- **Die EU-[Maschinenverordnung (2023/1230)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) gilt ab dem 20. Januar 2027, und der digitale Omnibus zur KI von 2026 ([Verordnung (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)) hat ihr Verhältnis zum EU AI Act geändert.** Maschinen wurden
+- Die praktische Frage ist, ob ein Edge-Inferenzergebnis (eine Objektklassifikation, eine Planungsentscheidung, ein Videoalarm) eine Sicherheitsfunktion steuert. Anhang I Teil A der Maschinenverordnung nennt Sicherheitsbauteile mit vollständig oder teilweise selbstentwickelndem Verhalten auf Basis mas
+- Für den deutschen und DACH-Kontext kommt hinzu: das BSI-IT-Grundschutz-Kompendium und branchenspezifische Normen (etwa IEC 61508 für funktionale Sicherheit) laufen parallel zur Maschinenverordnung und dem AI Act und sollten in derselben frühen Spezifikationsphase mitgeprüft werden, insbesondere für 
+- Das ist ein erweiterter Betriebsbereich (deutlich über den üblichen Consumer-Werten von 0–40 °C), für den ein Bauteil über eine mehrjährige Zusage hinweg spezifiziert und beschafft wird. Ein Bauteil, dessen Lieferzusage vor dem Ende der Produktlebensdauer ausläuft, erzwingt ein Hardware-Redesign zur
+- Was bringt lokale KI zusätzlich auf die Stückliste eines Produkts?
+- Mindestens vier Positionen: Rechenmodul oder Beschleuniger, dessen Speicher, Kühlteile sowie Änderungen an Stromversorgung oder Trägerplatine. Ein öffentlicher Preisanker ist der Raspberry Pi AI HAT+ 2 (Hailo-10H, 8 GB) mit einem US-Listenpreis von 200 US-Dollar ([Produktseite](https://www.raspberry
+- Gibt es günstige Edge-AI-Boards zum Prototyping?
+- Ja. Ein Raspberry Pi 5 mit AI HAT+ 2 deckt die Klasse SBC + NPU-Hat ab (der HAT allein hat einen US-Listenpreis von 200 US-Dollar, [Produktseite](https://www.raspberrypi.com/products/ai-hat-plus-2/)), ein Jetson-Orin-Nano-Super-Entwicklungskit die Klasse integriertes Edge-SoC. PromptQuorum hat keine
+- Ist eine NPU bei lokalen LLMs immer schneller als die CPU?
+- Nein. [Jeff Geerlings Test des AI HAT+ 2](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2) ergab, dass die CPU des Raspberry Pi 5 den Hailo-10H bei den meisten getesteten Modellen überholte, während der Hailo etwas energieeffizienter war. PromptQuorum hat das nicht getestet. Messen Sie 
+- Welchen realen Durchsatz liefert ein Edge-AI-Modul für einen Roboter?
+- Wir haben keinen öffentlichen Benchmark gefunden, der diese Module unter gleichen Bedingungen vergleicht, und Spitzen-TOPS sagen ihn nicht voraus. Eine grobe Obergrenze für ein 5-GB-Modell ist die Speicherbandbreite geteilt durch 5: etwa 55 Token pro Sekunde auf dem Jetson T5000 und 41 auf dem AGX O
+- Wenn das Edge-Produkt personenbezogene Daten verarbeitet (etwa Kamera- oder Sensordaten mit Personenbezug), gelten die DSGVO-Grundsätze unabhängig davon, ob die Inferenz lokal oder in der Cloud läuft. Lokale Inferenz kann die Erfüllung von Art. 28 DSGVO (Auftragsverarbeitung) erleichtern, da Rohdate
+- Ein 1,5B-Modell mit 9,45 Tok/s bei 2,1 W kann ein größeres GPU-Modell schlagen, wenn Joule pro Token die Beschränkung ist. Jetson Thor vs. Hailo-10H vs. Orin für Serienprodukte im Vergleich.
+- Un modèle 1,5B à 9,45 tok/s pour 2,1 W peut battre un modèle GPU plus grand quand la contrainte est le joule par token. Jetson Thor, Hailo-10H et Orin comparés pour des produits en série.
+- Il n'existe pas une puce unique — il existe une classe de matériel adaptée à un budget de puissance, une taille de modèle et une exigence de durée de vie donnés. Un accélérateur M.2 dédié comme le Hailo-10H convient à un produit sur batterie sous 5 W exécutant un modèle de 1,5 à 2 Md de paramètres. 
+- Plafond de décodage selon la bande passante
+- Disponibilité des modules
+- **SoC embarqué intégré** — une puce unique combinant CPU, GPU ou NPU et E/S sur un même die, dimensionnée pour une enveloppe de puissance donnée. La famille NVIDIA Jetson Orin (Orin Nano Super, Orin NX, AGX Orin) et le Rockchip RK3588 sont largement utilisés dans les produits de robotique et de camé
+- **Point de conception thermique, pas spécification crête.** Le TOPS annoncé sur une fiche technique suppose généralement un flux d'air que la plupart des boîtiers scellés et sans ventilateur n'ont pas. Ce qui compte, c'est le débit soutenu à la température ambiante la plus élevée que le produit doit
+- **Plage de température industrielle et cycle de vie du composant, pas les tableaux de benchmark.** Les engagements de disponibilité diffèrent de plusieurs années selon les composants (voir le tableau de cycle de vie ci-dessous). Un produit prévu pour 10 ans de service exige un composant dont l\'enga
+- **Spécifications documentées par les fabricants pour les plateformes citées dans ce guide.** Les puissances de crête utilisent des précisions différentes : ne comparez pas les TOPS de fabricants différents comme s\'ils mesuraient la même chose.
+- 157 TOPS (16GB) / 117 TOPS (8GB)
+- 40 TOPS INT4 / 20 TOPS INT8
+- 4 ou 8 Go LPDDR4/4X sur le module
+- Annoncé au CES 2026, vision multi-flux
+- Voir l\'article vidéo pour drones
+- NVIDIA indique 4×25GbE sur le module Jetson AGX Thor (port QSFP28 sur le kit de développement), jusqu\'à 32 caméras via des canaux virtuels, et 7,5 fois la puissance IA et 3,5 fois l\'efficacité énergétique du Jetson AGX Orin. Ces comparaisons sont celles de NVIDIA, pas un benchmark indépendant.
+- À quelle vitesse chaque module peut-il décoder en théorie ?
+- **La bande passante mémoire divisée par la taille du modèle donne une borne supérieure approximative de la vitesse de décodage, car chaque token généré relit les poids une fois.** Les valeurs ci-dessous supposent 5 Go de poids (environ un modèle 8B en 4 bits). C\'est un calcul, pas une mesure : le d
+- Jetson Orin NX 16GB / Nano Super
+- Bandes passantes selon NVIDIA ([Jetson Orin](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/), [Jetson Thor](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/)).
+- Combien de temps chaque module reste-t-il disponible ?
+- **Les fabricants publient des dates de disponibilité, à inscrire au cahier des charges.** NVIDIA les liste sur sa [page cycle de vie Jetson](https://developer.nvidia.com/embedded/lifecycle) ; Raspberry Pi indique celle de l\'AI HAT+ 2 sur sa [page produit](https://www.raspberrypi.com/products/ai-hat
+- Jetson Orin Nano / Orin NX / AGX Orin
+- Jetson AGX Orin Industrial
+- **Hailo a publié un résultat mesuré pour Qwen2-1.5B-Instruct sur le Hailo-10H qui illustre toute la thèse de ce guide : 9,45 tokens par seconde à 2,1 W en moyenne.** Selon les critères de bureau, 9,45 tok/s pour un modèle 1,5B n'a rien d'exceptionnel. Selon les critères embarqués — un module M.2 qui
+- **Raspberry Pi AI HAT+ 2** — Hailo-10H avec 8 Go de RAM embarquée, prix catalogue américain de 200 $ ([page produit](https://www.raspberrypi.com/products/ai-hat-plus-2/)). C\'est le moyen de prototyper la classe SBC + NPU avec un LLM ; l\'ancien AI HAT+ (Hailo-8/8L) vise la vision. Vérifiez d\'abord
+- **Le [règlement européen sur les machines (2023/1230)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) s\'applique à partir du 20 janvier 2027, et l\'omnibus numérique sur l\'IA de 2026 ([règlement (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)) a modifié son articulation avec l\'AI
+- La question pratique est de savoir si un résultat d\'inférence embarquée (classification d\'objet, décision de planification, alerte vidéo) commande une fonction de sécurité. L\'annexe I, partie A, du règlement machines cite les composants de sécurité au comportement totalement ou partiellement auto
+- La CNIL publie par ailleurs des recommandations sur l\'IA et les données personnelles ; traiter localement des données professionnelles sensibles (financières, médicales, juridiques) peut limiter les transferts, sans dispenser des obligations du RGPD.
+- C'est une plage de fonctionnement étendue (bien au-delà des 0–40 °C habituels du grand public) pour laquelle une puce est qualifiée et approvisionnée sur un engagement pluriannuel. Un composant dont l’engagement de fourniture s’arrête avant la fin de vie du produit impose une refonte matérielle à mi
+- Qu\'ajoute l\'IA locale à la nomenclature d\'un produit ?
+- Au moins quatre lignes : le module de calcul ou l\'accélérateur, sa mémoire, les pièces thermiques et les modifications de l\'alimentation ou de la carte porteuse. Un repère public : le Raspberry Pi AI HAT+ 2 (Hailo-10H, 8 Go) au prix catalogue américain de 200 $ ([page produit](https://www.raspberr
+- Existe-t-il des cartes d\'IA embarquée abordables pour prototyper ?
+- Oui. Un Raspberry Pi 5 avec l\'AI HAT+ 2 couvre la classe SBC + NPU (le HAT seul a un prix catalogue américain de 200 $, [page produit](https://www.raspberrypi.com/products/ai-hat-plus-2/)), et un kit de développement Jetson Orin Nano Super couvre la classe SoC intégré. PromptQuorum n\'a testé ni l\
+- Une NPU est-elle toujours plus rapide que le CPU pour un LLM local ?
+- Non. [Le test de l\'AI HAT+ 2 par Jeff Geerling](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2) indique que le CPU du Raspberry Pi 5 a devancé le Hailo-10H sur la plupart des modèles essayés, le Hailo étant un peu plus économe en énergie. PromptQuorum n\'a pas testé cela. Mesurez votr
+- Quel débit réel un module d\'IA embarquée peut-il offrir à un robot ?
+- Nous n\'avons trouvé aucun benchmark public comparant ces modules à conditions égales, et les TOPS de crête ne le prédisent pas. Une borne approximative pour un modèle de 5 Go est la bande passante divisée par 5 : environ 55 tokens par seconde sur Jetson T5000 et 41 sur AGX Orin 64GB. La perception 
+- Un modèle 1,5B à 9,45 tok/s pour 2,1 W peut battre un modèle GPU plus grand quand la contrainte est le joule par token. Jetson Thor, Hailo-10H et Orin comparés pour des produits en série.
+- 2.1Wの電力枠で9.45 tok/sを出す1.5Bモデルは、ジュール/トークンが制約となる場面ではGPU上の大型モデルに勝ることがあります。Jetson ThorとHailo-10H、Orinを量産製品の観点で比較します。
+- 唯一絶対に正しいチップというものは存在しません——与えられた電力予算、モデルサイズ、サービス寿命要件に対して正しいハードウェアクラスがあるだけです。Hailo-10Hのような専用M.2アクセラレータは、5W未満のバッテリー制約製品で1.5～2Bモデルを動かす場合に適します。NVIDIA Jetson Orinファミリーのような統合エッジSoCは、7～60Wのロボティクスやカメラ製品で最大30Bクラスのモデルを動かす場合に適します。Jetson AGX Thorのような組み込みGPUモジュールは、マルチカメラ知覚スタックなど、本当にデスクトップ級のスループットを必要とする40～130W製品に適し
+- **統合エッジSoC** — CPU、GPUまたはNPU、I/Oを1つのダイに統合したチップで、特定の電力枠に合わせて設計されています。NVIDIA Jetson Orinファミリー（Orin Nano Super、Orin NX、AGX Orin）とRockchip RK3588は、ロボティクスやカメラ製品で広く使われています。
+- **熱設計基準点であり、ピーク仕様ではない。** データシート記載のTOPS値は、多くの密閉・ファンレス筐体にはない通気を前提としています。重要なのは実際の筐体内、製品が耐える必要のある最高周囲温度で、実際の筐体内で出せる持続スループットです。サーマルスロットリング下では、実スループットがデータシートのピーク値を大きく下回ることがあります。
+- **ベンチマーク表ではなく、産業用温度範囲と部品ライフサイクル。** 供給保証の期限は部品によって何年も異なります（下の供給期間の表を参照）。10年のサービス寿命を持つ製品には、それに見合う供給保証と温度定格を持つ部品が必要です。4年目に調達できなくなる部品を使えば、寿命途中でのハードウェア再設計を強いられます。
+- **本ガイドで挙げるプラットフォームの、ベンダー公表仕様です。** ピーク性能は演算精度がそれぞれ異なるため、異なるベンダーのTOPSを同じ指標として比較しないでください。
+- 157 TOPS (16GB) / 117 TOPS (8GB)
+- 40 TOPS INT4 / 20 TOPS INT8
+- NVIDIAはJetson AGX Thorモジュールに4×25GbE（開発キットではQSFP28ポート）、仮想チャネル経由で最大32台のカメラ、Jetson AGX Orin比で7.5倍のAI演算性能と3.5倍のエネルギー効率を掲げています。この比較はNVIDIA自身のもので、独立ベンチマークではありません。
+- 各モジュールの理論上のデコード速度はどれくらいか？
+- **生成トークンごとにモデルの重みを一度読むため、メモリ帯域をモデルサイズで割るとデコード速度のおおよその上限が分かります。** 下表は重み5GB（4bitの8Bモデル相当）を前提とします。これは計算値であり実測ではありません。実際のスループットはこれを下回ります。
+- Jetson Orin NX 16GB / Nano Super
+- 帯域の値はNVIDIA公表値です（[Jetson Orin](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/)、[Jetson Thor](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/)）。
+- **ベンダーは供給期限を公表しており、仕様書に記載すべき項目です。** NVIDIAは[Jetsonライフサイクルページ](https://developer.nvidia.com/embedded/lifecycle)に、Raspberry PiはAI HAT+ 2の期限を[製品ページ](https://www.raspberrypi.com/products/ai-hat-plus-2/)に掲載しています。設計に組み込む前に、実際の型番の期限を確認してください。
+- Jetson Orin Nano / Orin NX / AGX Orin
+- Jetson AGX Orin Industrial
+- **Hailoは、本ガイドの主旨をそのまま示す実測結果——Qwen2-1.5B-InstructをHailo-10Hで動かした際、平均電力2.1Wで9.45トークン/秒——を公表しています。** デスクトップの物差しでは、1.5Bモデルの9.45 tok/sは平凡です。組み込みの物差しでは——生成中の消費が約2WのM.2モジュール——それは小型バッテリーで動く製品と、大きな筐体とファンが必要な製品との差になります。これは生成1トークンあたり約0.22 J（2.1W ÷ 9.45 tok/s）に相当し、200トークンの応答には約21秒、デコードに約44 Jかかります。
+- **Raspberry Pi AI HAT+ 2** — Hailo-10Hと8GBのオンボードRAMを搭載し、米国定価は200ドルです（[製品ページ](https://www.raspberrypi.com/products/ai-hat-plus-2/)）。LLMを使ってSBC＋NPU HATクラスを試作する手段です。先行のAI HAT+（Hailo-8/8L）は画像認識向けです。まず対応モデルを確認してください。このNPUはHailo向けにコンパイルしたモデルのみを実行し、Hailoが公開したQwen2-1.5Bの例は2,048トークンのKVキャッシュを使います。
+- **EUの[機械規則（2023/1230）](https://eur-lex.europa.eu/eli/reg/2023/1230/oj)は2027年1月20日から適用され、2026年のAIデジタル・オムニバス（[規則（EU）2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)）によりEU AI Actとの関係が変わりました。** 機械はAI Act附属書IのA区分からB区分へ移され、機械内のAIはAI Actの高リスク要件の直接の対象ではなくなりました。代わりに欧州委員会が、2028年8月2日までに適用される委任法令でAI関連
+- 実務上の論点は、エッジ推論の結果（物体分類、計画判断、映像アラート）が安全機能を動かすかどうかです。機械規則の附属書I Part Aは、機械学習により完全または部分的に自己進化する挙動を持つ安全コンポーネントを挙げており、第三者による適合性評価が必要です。重みが固定されたモデルがこの文言に当たるかは、専門家に確認すべき問題です。
+- 一般的なコンシューマ規格（0～40℃程度）を大きく超える拡張動作範囲のことで、複数年にわたる保証のもとで部品が規定・調達されます。供給保証が製品のサービス寿命より先に切れる部品を使うと、寿命途中でのハードウェア再設計が必要になります。
+- 少なくとも4項目です。演算モジュールまたはアクセラレータ、そのメモリ、放熱部品、電源やキャリア基板の変更です。公開価格の目安はRaspberry Pi AI HAT+ 2（Hailo-10H、8GB）の米国定価200ドルです（[製品ページ](https://www.raspberrypi.com/products/ai-hat-plus-2/)）。量産モジュールの価格は数量によるため、必要数で見積もりを取ってください。
+- あります。Raspberry Pi 5とAI HAT+ 2でSBC＋NPU HATクラスを（HAT単体の米国定価は200ドル、[製品ページ](https://www.raspberrypi.com/products/ai-hat-plus-2/)）、Jetson Orin Nano Super開発キットで統合エッジSoCクラスを試せます。PromptQuorumは本ガイドのためにどちらもテストしていません。
+- ローカルLLMではNPUは常にCPUより速いのですか？
+- いいえ。[Jeff Geerling氏のAI HAT+ 2の検証](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2)では、試した大半のモデルでRaspberry Pi 5のCPUがHailo-10Hを上回り、Hailoはやや電力効率に優れていました。PromptQuorumはこれをテストしていません。採用を決める前に、両方で自分のモデルを測定してください。
+- ロボット向けのエッジAIモジュールは実際にどれくらいのスループットを出せますか？
+- これらのモジュールを同一条件で比較した公開ベンチマークは見つかりませんでした。ピークTOPSからは予測できません。5GBモデルのおおよその上限はメモリ帯域÷5で、Jetson T5000は約55トークン/秒、AGX Orin 64GBは約41トークン/秒です。認識処理も同じメモリを使うため、全負荷をかけた状態で筐体内のトークン/秒とジュール/トークンを測定してください。
+- 2.1Wの電力枠で9.45 tok/sを出す1.5Bモデルは、ジュール/トークンが制約となる場面ではGPU上の大型モデルに勝ることがあります。Jetson ThorとHailo-10H、Orinを量産製品の観点で比較します。
+- 在2.1W功耗下跑出9.45 tok/s的1.5B模型,在"每token焦耳数"这一约束下可能胜过GPU上的大模型。本文对比Jetson Thor、Hailo-10H与Orin在量产产品中的实际表现。
+- 不存在唯一"正确"的芯片——只存在与给定功耗预算、模型规模和使用寿命要求相匹配的硬件类别。像Hailo-10H这样的专用M.2加速卡,适合功耗低于5W、电池受限、运行1.5～2B模型的产品。像NVIDIA Jetson Orin系列这样的集成边缘SoC,适合功耗7～60W、运行规模最高达30B模型的机器人和摄像头产品。像Jetson AGX Thor这样的嵌入式GPU模块,适合功耗40～130W、确实需要桌面级吞吐量的产品,例如多摄像头感知系统。在比较具体芯片之前,先要让硬件类别匹配约束条件。
+- **集成边缘SoC** — 将CPU、GPU或NPU与I/O整合在同一芯片上,按特定功耗范围设计。NVIDIA Jetson Orin系列(Orin Nano Super、Orin NX、AGX Orin)和Rockchip RK3588,在机器人和摄像头产品中应用广泛。
+- **热设计工作点,而非峰值参数。** 数据表标注的TOPS值通常假设有气流,而大多数密封、无风扇外壳并不具备这一条件。真正重要的是在实际外壳内、产品须承受的最高环境温度下的持续吞吐量——在热降频状态下,实际吞吐量可能远低于数据表峰值。
+- **应看工业温度范围和芯片生命周期,而非跑分表。** 不同芯片的供货承诺期限可相差数年(见下方供货期表)。服务寿命10年的产品需要供货承诺和温度等级都匹配的芯片;一颗第四年就无法再采购的芯片,会迫使产品在寿命中期重新设计硬件。
+- **本指南所列平台的厂商公开规格。** 各家峰值算力采用的计算精度不同,不要把不同厂商的TOPS当作同一指标直接比较。
+- 157 TOPS (16GB) / 117 TOPS (8GB)
+- 40 TOPS INT4 / 20 TOPS INT8
+- NVIDIA称Jetson AGX Thor模块提供4×25GbE(开发套件上为QSFP28端口),通过虚拟通道最多支持32路摄像头,AI算力是Jetson AGX Orin的7.5倍、能效为3.5倍。以上对比出自NVIDIA自身,并非独立评测。
+- **每生成一个token都要读取一次模型权重,因此内存带宽除以模型大小可得出解码速度的大致上限。** 下表假设权重为5GB(约为4bit的8B模型)。这是推算而非实测,实际吞吐量会更低。
+- Jetson Orin NX 16GB / Nano Super
+- 带宽数据来自NVIDIA([Jetson Orin](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/)、[Jetson Thor](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/))。
+- **厂商会公布供货期限,应写入规格书。** NVIDIA列在[Jetson生命周期页面](https://developer.nvidia.com/embedded/lifecycle),Raspberry Pi在[产品页面](https://www.raspberrypi.com/products/ai-hat-plus-2/)注明AI HAT+ 2的期限。定型前请核实你所用具体料号的日期。
+- Jetson Orin Nano / Orin NX / AGX Orin
+- Jetson AGX Orin Industrial
+- **Hailo公布了Qwen2-1.5B-Instruct在Hailo-10H上的实测结果,恰好印证了本指南的核心论点:平均功耗2.1W时达到每秒9.45个token。** 按桌面标准衡量,1.5B模型跑出9.45 tok/s平淡无奇。按嵌入式标准衡量——一块生成时功耗约2W的M.2模块——这就是产品能用小电池供电、还是需要更大外壳和风扇的区别。折算下来,每生成一个token约0.22 J(2.1W ÷ 9.45 tok/s),200个token的回复约需21秒、约44 J解码能量。
+- **Raspberry Pi AI HAT+ 2** — 搭载Hailo-10H和8GB板载内存,美国标价200美元([产品页面](https://www.raspberrypi.com/products/ai-hat-plus-2/))。它可用于用LLM验证SBC＋NPU扩展板类别;此前的AI HAT+(Hailo-8/8L)面向视觉任务。请先确认模型支持:该NPU只运行为Hailo编译的模型,Hailo公布的Qwen2-1.5B示例使用2,048 token的KV缓存。
+- **从中国监管视角看,首先值得关注的现实约束是获取领先西方AI芯片的渠道受限,这正在推动国产NPU和高度量化小模型的发展——这恰恰预演了本文核心论点所描述的"效率受限"设计路径:在功耗预算固定的情况下,精心量化的小模型往往优于未经优化的大模型。下面的欧盟规则则是另一项独立的约束。**
+- 欧盟[《机械条例》(2023/1230)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj)自2027年1月20日起适用。2026年的AI数字综合法案([(EU) 2026/1744号条例](https://eur-lex.europa.eu/eli/reg/2026/1744/oj))把机械从欧盟《AI法案》附件一A部分移至B部分,机械中的AI不再直接适用《AI法案》的高风险要求,改由欧盟委员会通过授权法案(最迟2028年8月2日适用)把AI相关安全要求写入《机械条例》。若边缘推理结果驱动安全功能,请注意该条例附件一A部分列有基于机器学习、具有完
+- 它指的是远超消费级常见0～40℃规格的扩展工作温度范围,芯片需要在多年供货承诺下按此规格认证和采购。如果芯片的供货承诺早于产品服务寿命结束,就必然导致寿命中期的硬件重新设计。
+- 至少四项:计算模块或加速卡、其内存、散热部件,以及电源或载板的改动。一个公开价格参照是Raspberry Pi AI HAT+ 2(Hailo-10H,8GB),美国标价200美元([产品页面](https://www.raspberrypi.com/products/ai-hat-plus-2/))。量产模块价格取决于数量,请按你的用量询价。
+- 有。Raspberry Pi 5搭配AI HAT+ 2可覆盖SBC＋NPU扩展板类别(仅HAT的美国标价为200美元,[产品页面](https://www.raspberrypi.com/products/ai-hat-plus-2/)),Jetson Orin Nano Super开发套件可覆盖集成边缘SoC类别。PromptQuorum未为本指南测试过这两者。
+- 不一定。[Jeff Geerling对AI HAT+ 2的测试](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2)显示,在他试过的多数模型上,Raspberry Pi 5的CPU快于Hailo-10H,而Hailo能效略好。PromptQuorum未测试过这一点。决定之前,请在两者上测试你自己的模型。
+- 我们没有找到在同等条件下比较这些模块的公开基准,峰值TOPS也无法预测。5GB模型的大致上限是内存带宽除以5:Jetson T5000约每秒55个token,AGX Orin 64GB约41个。感知任务共用同一内存,因此应在外壳内带全部负载实测每秒token数和每token焦耳数。
+- 在2.1W功耗下跑出9.45 tok/s的1.5B模型,在"每token焦耳数"这一约束下可能胜过GPU上的大模型。本文对比Jetson Thor、Hailo-10H与Orin在量产产品中的实际表现。
+- Un modelo de 1.5B a 9.45 tok/s en un envolvente de 2.1W puede superar a un modelo GPU más grande cuando la restricción es julios por token. Comparamos Jetson Thor, Hailo-10H y Orin para productos en producción.
+- No existe un único chip correcto — existe una clase de hardware adecuada para un presupuesto de potencia, un tamaño de modelo y un requisito de vida útil determinados. Un acelerador M.2 dedicado como el Hailo-10H encaja en un producto limitado por batería por debajo de 5W que ejecuta un modelo de 1.
+- Techo de decodificación según ancho de banda
+- Disponibilidad de los módulos
+- **SoC de borde integrado** — un único chip que combina CPU, GPU o NPU y E/S en un mismo dado, dimensionado para un envolvente de potencia específico. La familia NVIDIA Jetson Orin (Orin Nano Super, Orin NX, AGX Orin) y el Rockchip RK3588 se usan ampliamente en productos de robótica y cámaras.
+- **Punto de diseño térmico, no especificación pico.** La cifra de TOPS de una ficha técnica suele asumir un flujo de aire que la mayoría de las carcasas selladas y sin ventilador no tienen. Lo que importa es el rendimiento sostenido a la temperatura ambiente más alta que el producto debe soportar, de
+- **Rango de temperatura industrial y ciclo de vida del componente, no tablas de benchmark.** Los compromisos de disponibilidad difieren en años entre componentes (consulta la tabla de ciclo de vida más abajo). Un producto con 10 años de vida útil necesita un componente con un compromiso de suministro
+- **Especificaciones documentadas por los fabricantes para las plataformas citadas en esta guía.** Las cifras de cómputo pico usan precisiones distintas: no compares los TOPS de distintos fabricantes como si midieran lo mismo.
+- 157 TOPS (16GB) / 117 TOPS (8GB)
+- 40 TOPS INT4 / 20 TOPS INT8
+- 4 u 8 GB LPDDR4/4X en el módulo
+- Anunciado en CES 2026, visión multiflujo
+- Ver el artículo de vídeo en drones
+- NVIDIA indica 4×25GbE en el módulo Jetson AGX Thor (puerto QSFP28 en el kit de desarrollo), hasta 32 cámaras mediante canales virtuales, y 7,5 veces el cómputo de IA y 3,5 veces la eficiencia energética de Jetson AGX Orin. Son comparaciones de la propia NVIDIA, no un benchmark independiente.
+- ¿A qué velocidad puede decodificar cada módulo en teoría?
+- **El ancho de banda de memoria dividido por el tamaño del modelo da un límite superior aproximado de la velocidad de decodificación, porque cada token generado lee los pesos una vez.** Las cifras suponen 5 GB de pesos (aproximadamente un modelo 8B en 4 bits). Es un cálculo, no una medición: el rendi
+- Jetson Orin NX 16GB / Nano Super
+- Anchos de banda según NVIDIA ([Jetson Orin](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/), [Jetson Thor](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/)).
+- ¿Cuánto tiempo estará disponible cada módulo?
+- **Los fabricantes publican fechas de disponibilidad y deben figurar en la especificación.** NVIDIA las lista en su [página de ciclo de vida de Jetson](https://developer.nvidia.com/embedded/lifecycle); Raspberry Pi indica la del AI HAT+ 2 en su [página del producto](https://www.raspberrypi.com/produc
+- Jetson Orin Nano / Orin NX / AGX Orin
+- Jetson AGX Orin Industrial
+- **Hailo publicó un resultado medido para Qwen2-1.5B-Instruct ejecutándose en el Hailo-10H que ilustra toda la tesis de esta guía: 9,45 tokens por segundo con 2,1W de potencia media.** Con criterios de escritorio, 9,45 tok/s de un modelo de 1.5B no tiene nada de especial. Con criterios embebidos — un
+- **Raspberry Pi AI HAT+ 2** — Hailo-10H con 8 GB de RAM propia, precio de lista en EE. UU. de 200 USD ([página del producto](https://www.raspberrypi.com/products/ai-hat-plus-2/)). Es la forma de prototipar la clase SBC + HAT NPU con un LLM; el anterior AI HAT+ (Hailo-8/8L) está orientado a visión. Co
+- **El [Reglamento de Máquinas de la UE (2023/1230)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) se aplica desde el 20 de enero de 2027, y el ómnibus digital sobre IA de 2026 ([Reglamento (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)) cambió su relación con el Reglamento de IA.**
+- La cuestión práctica es si un resultado de inferencia en el borde (una clasificación de objetos, una decisión de planificación, una alerta de vídeo) acciona una función de seguridad. El anexo I, parte A, del Reglamento de Máquinas incluye componentes de seguridad con comportamiento total o parcialme
+- Es un rango de funcionamiento extendido (muy por encima de los 0–40 °C habituales de consumo) para el que un componente está calificado y aprovisionado durante un compromiso plurianual. Un componente cuyo compromiso de suministro termina antes que la vida útil del producto obliga a rediseñar el hard
+- ¿Qué añade la IA local a la lista de materiales de un producto?
+- Al menos cuatro partidas: el módulo de cómputo o acelerador, su memoria, las piezas térmicas y los cambios en la alimentación o la placa portadora. Una referencia pública es el Raspberry Pi AI HAT+ 2 (Hailo-10H, 8 GB), con un precio de lista en EE. UU. de 200 USD ([página del producto](https://www.r
+- ¿Hay placas de IA en el borde asequibles para prototipar?
+- Sí. Una Raspberry Pi 5 con el AI HAT+ 2 cubre la clase SBC + HAT NPU (el HAT solo tiene un precio de lista en EE. UU. de 200 USD, [página del producto](https://www.raspberrypi.com/products/ai-hat-plus-2/)), y un kit Jetson Orin Nano Super cubre la clase SoC integrado. PromptQuorum no ha probado ning
+- ¿Es siempre una NPU más rápida que la CPU con un LLM local?
+- No. [La prueba del AI HAT+ 2 de Jeff Geerling](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2) indicó que la CPU de la Raspberry Pi 5 superó al Hailo-10H en la mayoría de los modelos que probó, mientras que el Hailo fue algo más eficiente. PromptQuorum no lo ha probado. Mide tu propio 
+- ¿Qué rendimiento real puede dar un módulo de IA en el borde a un robot?
+- No encontramos ningún benchmark público que compare estos módulos en igualdad de condiciones, y los TOPS pico no lo predicen. Un límite aproximado para un modelo de 5 GB es el ancho de banda dividido por 5: unos 55 tokens por segundo en Jetson T5000 y 41 en AGX Orin 64GB. La percepción comparte la m
+- Un modelo de 1.5B a 9.45 tok/s en un envolvente de 2.1W puede superar a un modelo GPU más grande cuando la restricción es julios por token. Comparamos Jetson Thor, Hailo-10H y Orin para productos en producción.
+- Um modelo de 1.5B a 9.45 tok/s em um envelope de 2.1W pode superar um modelo GPU maior quando a restrição é joules por token. Comparamos Jetson Thor, Hailo-10H e Orin para produtos de produção.
+- Não existe um único chip certo — existe uma classe de hardware certa para um determinado orçamento de energia, tamanho de modelo e requisito de vida útil. Um acelerador M.2 dedicado como o Hailo-10H se encaixa num produto limitado por bateria abaixo de 5W rodando um modelo de 1.5–2B. Um SoC de borda
+- Teto de decodificação pela largura de banda
+- Disponibilidade dos módulos
+- **SoC de borda integrado** — um único chip combinando CPU, GPU ou NPU e E/S num mesmo die, dimensionado para um envelope de energia específico. A família NVIDIA Jetson Orin (Orin Nano Super, Orin NX, AGX Orin) e o Rockchip RK3588 são amplamente usados em produtos de robótica e câmeras.
+- **Ponto de projeto térmico, não especificação de pico.** O valor de TOPS de uma ficha técnica geralmente assume um fluxo de ar que a maioria dos gabinetes selados e sem ventoinha não tem. O que importa é o throughput sustentado na temperatura ambiente mais alta que o produto precisa suportar, dentro
+- **Faixa de temperatura industrial e ciclo de vida do componente, não tabelas de benchmark.** Os compromissos de disponibilidade diferem em anos entre componentes (veja a tabela de ciclo de vida abaixo). Um produto com 10 anos de vida útil precisa de um componente com compromisso de fornecimento e cl
+- **Especificações documentadas pelos fabricantes para as plataformas citadas neste guia.** Os valores de pico usam precisões diferentes: não compare TOPS de fabricantes distintos como se medissem a mesma coisa.
+- 157 TOPS (16GB) / 117 TOPS (8GB)
+- 40 TOPS INT4 / 20 TOPS INT8
+- 4 ou 8 GB LPDDR4/4X no módulo
+- Anunciado na CES 2026, visão multistream
+- Veja o artigo de vídeo em drones
+- A NVIDIA informa 4×25GbE no módulo Jetson AGX Thor (porta QSFP28 no kit de desenvolvimento), até 32 câmeras por canais virtuais e 7,5 vezes a computação de IA e 3,5 vezes a eficiência energética do Jetson AGX Orin. São comparações da própria NVIDIA, não um benchmark independente.
+- Qual a velocidade teórica de decodificação de cada módulo?
+- **A largura de banda da memória dividida pelo tamanho do modelo dá um limite superior aproximado da velocidade de decodificação, porque cada token gerado lê os pesos uma vez.** Os valores assumem 5 GB de pesos (cerca de um modelo 8B em 4 bits). É uma conta, não uma medição: o throughput real é menor
+- Jetson Orin NX 16GB / Nano Super
+- Larguras de banda segundo a NVIDIA ([Jetson Orin](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/), [Jetson Thor](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/)).
+- Por quanto tempo cada módulo estará disponível?
+- **Os fabricantes publicam datas de disponibilidade, e elas devem entrar na especificação.** A NVIDIA as lista na [página de ciclo de vida do Jetson](https://developer.nvidia.com/embedded/lifecycle); a Raspberry Pi informa a do AI HAT+ 2 na [página do produto](https://www.raspberrypi.com/products/ai-
+- Jetson Orin Nano / Orin NX / AGX Orin
+- Jetson AGX Orin Industrial
+- Pelo menos janeiro de 2036
+- **A Hailo publicou um resultado medido para o Qwen2-1.5B-Instruct rodando no Hailo-10H que ilustra toda a tese deste guia: 9,45 tokens por segundo com 2,1W de potência média.** Pelos critérios de desktop, 9,45 tok/s de um modelo de 1.5B é resultado sem graça. Pelos critérios embarcados — um módulo M
+- **Raspberry Pi AI HAT+ 2** — Hailo-10H com 8 GB de RAM própria, preço de tabela nos EUA de US$ 200 ([página do produto](https://www.raspberrypi.com/products/ai-hat-plus-2/)). É a forma de prototipar a classe SBC + HAT NPU com um LLM; o AI HAT+ anterior (Hailo-8/8L) é voltado para visão. Verifique an
+- **O [Regulamento de Máquinas da UE (2023/1230)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) se aplica a partir de 20 de janeiro de 2027, e o omnibus digital sobre IA de 2026 ([Regulamento (UE) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)) mudou sua relação com o AI Act.** As máquin
+- A questão prática é se um resultado de inferência de borda (uma classificação de objeto, uma decisão de planejamento, um alerta de vídeo) aciona uma função de segurança. O Anexo I, parte A, do Regulamento de Máquinas lista componentes de segurança com comportamento total ou parcialmente autoevolutiv
+- É uma faixa de operação estendida (bem além dos 0–40 °C típicos de consumo) para a qual um componente é qualificado e adquirido ao longo de um compromisso plurianual. Um componente cujo compromisso de fornecimento termina antes da vida útil do produto força um redesenho de hardware no meio do caminh
+- O que a IA local acrescenta à lista de materiais de um produto?
+- Pelo menos quatro itens: o módulo de computação ou acelerador, sua memória, as peças térmicas e as mudanças na fonte ou na placa portadora. Uma referência pública é o Raspberry Pi AI HAT+ 2 (Hailo-10H, 8 GB), com preço de tabela nos EUA de US$ 200 ([página do produto](https://www.raspberrypi.com/pro
+- Há placas de IA de borda acessíveis para prototipar?
+- Sim. Uma Raspberry Pi 5 com o AI HAT+ 2 cobre a classe SBC + HAT NPU (só o HAT tem preço de tabela nos EUA de US$ 200, [página do produto](https://www.raspberrypi.com/products/ai-hat-plus-2/)), e um kit Jetson Orin Nano Super cobre a classe SoC integrado. O PromptQuorum não testou nenhum dos dois pa
+- Uma NPU é sempre mais rápida que a CPU em um LLM local?
+- Não. [O teste do AI HAT+ 2 feito por Jeff Geerling](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2) relatou que a CPU da Raspberry Pi 5 superou o Hailo-10H na maioria dos modelos testados, enquanto o Hailo foi um pouco mais eficiente. O PromptQuorum não testou isso. Meça o seu modelo n
+- Que throughput real um módulo de IA de borda entrega a um robô?
+- Não encontramos benchmark público que compare esses módulos em condições iguais, e os TOPS de pico não o preveem. Um limite aproximado para um modelo de 5 GB é a largura de banda dividida por 5: cerca de 55 tokens por segundo no Jetson T5000 e 41 no AGX Orin 64GB. A percepção divide a mesma memória:
+- Um modelo de 1.5B a 9.45 tok/s em um envelope de 2.1W pode superar um modelo GPU maior quando a restrição é joules por token. Comparamos Jetson Thor, Hailo-10H e Orin para produtos de produção.
+- نموذج بحجم 1.5B يعمل بمعدل 9.45 رمزاً/ثانية ضمن ميزانية طاقة 2.1 واط قد يتفوق على نموذج GPU أكبر عندما يكون القيد هو الجول لكل رمز. مقارنة Jetson Thor وHailo-10H وOrin للمنتجات الجاهزة للشحن.
+- لا توجد شريحة واحدة صحيحة — توجد فئة عتاد مناسبة لميزانية طاقة معينة، وحجم نموذج، ومتطلبات عمر خدمة محددة. مسرّع M.2 مخصص مثل Hailo-10H يناسب منتجاً محدوداً بالبطارية أقل من 5 واط يشغّل نموذجاً بحجم 1.5–2B. شريحة SoC طرفية متكاملة مثل عائلة NVIDIA Jetson Orin تناسب منتجات الروبوتات والكاميرات بقدرة 
+- الحد الأقصى لفك الترميز حسب عرض النطاق
+- **شريحة SoC طرفية متكاملة** — شريحة واحدة تجمع CPU وGPU أو NPU ومنافذ الإدخال والإخراج على قالب واحد، مصممة لغلاف طاقة محدد. عائلة NVIDIA Jetson Orin (Orin Nano Super وOrin NX وAGX Orin) وRockchip RK3588 واسعة الاستخدام في منتجات الروبوتات والكاميرات.
+- **المهم هو نطاق درجة الحرارة الصناعي ودورة حياة الشريحة، لا جداول القياس.** تختلف التزامات التوفر بين المكونات بسنوات (انظر جدول دورة الحياة أدناه). المنتج ذو عمر الخدمة 10 سنوات يحتاج إلى مكوّن بالتزام توريد وتصنيف حراري مطابقين؛ فالمكوّن الذي لا يمكن شراؤه في السنة الرابعة يفرض إعادة تصميم العتاد 
+- **مواصفات موثقة من الشركات المصنّعة للمنصات المذكورة في هذا الدليل.** تستخدم أرقام الذروة دقّات حسابية مختلفة، فلا تقارن TOPS بين شركات مختلفة كأنها تقيس الشيء نفسه.
+- 64 غيغابايت LPDDR5, 204.8 غيغابايت/ثانية
+- 157 TOPS (16GB) / 117 TOPS (8GB)
+- 8/16 غيغابايت LPDDR5, 102 غيغابايت/ثانية
+- 8 غيغابايت LPDDR5, 102 غيغابايت/ثانية
+- 40 TOPS INT4 / 20 TOPS INT8
+- 2.5 واط نموذجياً (الشريحة)
+- 4 أو 8 غيغابايت LPDDR4/4X على الوحدة
+- أُعلن في CES 2026، رؤية متعددة البث
+- انظر مقال فيديو الطائرات المسيّرة
+- تذكر NVIDIA توفر 4×25GbE في وحدة Jetson AGX Thor (منفذ QSFP28 في حزمة المطوّرين)، وحتى 32 كاميرا عبر قنوات افتراضية، و7.5 أضعاف حوسبة الذكاء الاصطناعي و3.5 أضعاف كفاءة الطاقة مقارنة بـ Jetson AGX Orin. هذه مقارنات NVIDIA نفسها وليست اختباراً مستقلاً.
+- ما السرعة النظرية لفك الترميز في كل وحدة؟
+- **قسمة عرض نطاق الذاكرة على حجم النموذج تعطي حداً أعلى تقريبياً لسرعة فك الترميز، لأن كل رمز مولَّد يقرأ أوزان النموذج مرة واحدة.** تفترض الأرقام أدناه أوزاناً بحجم 5 غيغابايت (نموذج 8B تقريباً بدقة 4 بت). هذا حساب وليس قياساً: الإنتاجية الفعلية أقل.
+- Jetson Orin NX 16GB / Nano Super
+- أرقام عرض النطاق من NVIDIA ([Jetson Orin](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/)، [Jetson Thor](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/)).
+- إلى متى ستبقى كل وحدة متوفرة؟
+- **تنشر الشركات المصنّعة تواريخ التوفر، وينبغي إدراجها في المواصفات.** تعرضها NVIDIA في [صفحة دورة حياة Jetson](https://developer.nvidia.com/embedded/lifecycle)، وتذكر Raspberry Pi تاريخ AI HAT+ 2 في [صفحة المنتج](https://www.raspberrypi.com/products/ai-hat-plus-2/). تأكد من تاريخ رقم القطعة المحدد ق
+- Jetson Orin Nano / Orin NX / AGX Orin
+- Jetson AGX Orin Industrial
+- **نشرت Hailo نتيجة قياس فعلي لنموذج Qwen2-1.5B-Instruct يعمل على Hailo-10H توضّح جوهر أطروحة هذا الدليل: 9.45 رمزاً في الثانية بمتوسط طاقة 2.1 واط.** وفق معايير سطح المكتب، فإن 9.45 رمزاً/ثانية من نموذج 1.5B نتيجة عادية. أما وفق معايير التطبيق المدمج — وحدة M.2 تستهلك نحو 2 واط أثناء التوليد — فهذا 
+- **Raspberry Pi AI HAT+ 2** — يضم Hailo-10H وذاكرة مدمجة بسعة 8 غيغابايت، وسعره المعلن في الولايات المتحدة 200 دولار ([صفحة المنتج](https://www.raspberrypi.com/products/ai-hat-plus-2/)). وهو طريقة صنع نموذج أولي لفئة SBC + NPU مع نموذج لغة؛ أما AI HAT+ السابق (Hailo-8/8L) فموجّه للرؤية الحاسوبية. تحق
+- **تسري [لائحة الآلات الأوروبية (2023/1230)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj) اعتباراً من 20 يناير 2027، وقد غيّرت حزمة التبسيط الرقمي للذكاء الاصطناعي لعام 2026 ([اللائحة (EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj)) علاقتها بقانون الذكاء الاصطناعي الأوروبي.** نُقلت
+- السؤال العملي هو ما إذا كانت نتيجة الاستدلال الطرفي (تصنيف جسم، قرار تخطيط، تنبيه فيديو) تشغّل وظيفة سلامة. يذكر الملحق الأول، الجزء A، من لائحة الآلات مكونات السلامة ذات السلوك المتطور ذاتياً كلياً أو جزئياً القائم على التعلم الآلي، وهي تحتاج إلى تقييم مطابقة من طرف ثالث. أما دخول نموذج ثابت الأوزا
+- هو نطاق تشغيل موسّع (يتجاوز بكثير نطاق 0–40 درجة مئوية الاستهلاكي المعتاد) تُصنَّف الشريحة وتُوَرَّد من أجله ضمن التزام متعدد السنوات. المكوّن الذي ينتهي التزام توريده قبل انتهاء عمر خدمة المنتج يفرض إعادة تصميم للعتاد في منتصف العمر.
+- ماذا يضيف الذكاء الاصطناعي المحلي إلى قائمة مكونات المنتج؟
+- أربعة بنود على الأقل: وحدة الحوسبة أو المسرّع، وذاكرتها، وأجزاء التبريد، وتعديلات مزود الطاقة أو اللوحة الحاملة. مرجع سعري معلن هو Raspberry Pi AI HAT+ 2 (Hailo-10H، 8 غيغابايت) بسعر معلن في الولايات المتحدة قدره 200 دولار ([صفحة المنتج](https://www.raspberrypi.com/products/ai-hat-plus-2/)). يعتمد س
+- هل توجد لوحات ذكاء اصطناعي طرفية ميسورة للنماذج الأولية؟
+- نعم. تغطي Raspberry Pi 5 مع AI HAT+ 2 فئة SBC + NPU (سعر الإضافة وحدها المعلن في الولايات المتحدة 200 دولار، [صفحة المنتج](https://www.raspberrypi.com/products/ai-hat-plus-2/))، وتغطي حزمة Jetson Orin Nano Super فئة SoC المتكاملة. لم يختبر PromptQuorum أياً منهما لهذا الدليل.
+- هل وحدة NPU أسرع دائماً من المعالج مع نموذج لغة محلي؟
+- لا. أفاد [اختبار Jeff Geerling لـ AI HAT+ 2](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2) بأن معالج Raspberry Pi 5 تفوّق على Hailo-10H في معظم النماذج التي جرّبها، بينما كان Hailo أكفأ قليلاً في الطاقة. لم يختبر PromptQuorum ذلك. قِس نموذجك على الاثنين قبل أن تقرر.
+- ما الإنتاجية الفعلية التي تقدمها وحدة ذكاء اصطناعي طرفية لروبوت؟
+- لم نجد اختباراً معلناً يقارن هذه الوحدات في ظروف متساوية، ولا تتنبأ أرقام TOPS القصوى بذلك. الحد الأعلى التقريبي لنموذج بحجم 5 غيغابايت هو عرض النطاق مقسوماً على 5: نحو 55 رمزاً في الثانية على Jetson T5000 و41 على AGX Orin 64GB. يتشارك الإدراك الذاكرة نفسها، لذا قِس الرموز في الثانية والجول لكل رمز 
+- نموذج بحجم 1.5B يعمل بمعدل 9.45 رمزاً/ثانية ضمن ميزانية طاقة 2.1 واط قد يتفوق على نموذج GPU أكبر عندما يكون القيد هو الجول لكل رمز. مقارنة Jetson Thor وHailo-10H وOrin للمنتجات الجاهزة للشحن.
+- 2.1W 전력 범위에서 9.45 tok/s를 내는 1.5B 모델은, 제약 조건이 토큰당 줄(J)일 때 더 큰 GPU 모델을 능가할 수 있습니다. Jetson Thor, Hailo-10H, Orin을 양산 제품 관점에서 비교합니다.
+- 유일하게 옳은 칩은 존재하지 않습니다. 주어진 전력 예산, 모델 크기, 서비스 수명 요건에 맞는 하드웨어 클래스가 있을 뿐입니다. Hailo-10H 같은 전용 M.2 가속기는 5W 미만의 배터리 제약 제품에서 1.5~2B 모델을 구동하는 데 적합합니다. NVIDIA Jetson Orin 계열 같은 통합 엣지 SoC는 7~60W의 로보틱스 및 카메라 제품에서 최대 30B급 모델을 구동하는 데 적합합니다. Jetson AGX Thor 같은 임베디드 GPU 모듈은 멀티 카메라 인식 스택처럼 실제로 데스크톱급 처리량이 필요한 40~130W
+- **통합 엣지 SoC** — CPU, GPU 또는 NPU, I/O를 하나의 다이에 통합한 단일 칩으로, 특정 전력 범위에 맞춰 설계됩니다. NVIDIA Jetson Orin 계열(Orin Nano Super, Orin NX, AGX Orin)과 Rockchip RK3588은 로보틱스 및 카메라 제품에서 널리 사용됩니다.
+- **최고 사양이 아니라 열설계 기준점.** 데이터시트에 표기된 TOPS 수치는 대개 대부분의 밀폐형·팬리스 인클로저에는 없는 통풍을 전제로 합니다. 중요한 것은 실제 인클로저 내부, 제품이 견뎌야 하는 최고 주변 온도에서의 지속 처리량입니다. 열 스로틀링 상태에서는 실제 처리량이 데이터시트 최고치를 크게 밑돌 수 있습니다.
+- **벤치마크 표가 아니라 산업용 온도 범위와 부품 수명 주기입니다.** 부품에 따라 공급 약속 기한이 몇 년씩 다릅니다(아래 수명 주기 표 참조). 서비스 수명 10년인 제품에는 그에 맞는 공급 약속과 온도 등급을 갖춘 부품이 필요합니다. 4년 차에 더 이상 조달할 수 없는 부품은 수명 중반의 하드웨어 재설계를 강제합니다.
+- **본 가이드에 언급한 플랫폼의 제조사 공개 사양입니다.** 최대 연산 수치는 정밀도가 서로 다르므로, 제조사가 다른 TOPS를 같은 지표처럼 비교하지 마십시오.
+- 157 TOPS (16GB) / 117 TOPS (8GB)
+- 40 TOPS INT4 / 20 TOPS INT8
+- NVIDIA는 Jetson AGX Thor 모듈의 4×25GbE(개발자 키트의 QSFP28 포트), 가상 채널을 통한 최대 32대 카메라, Jetson AGX Orin 대비 7.5배의 AI 연산과 3.5배의 에너지 효율을 제시합니다. 이 비교는 NVIDIA 자체 수치이며 독립 벤치마크가 아닙니다.
+- **생성되는 토큰마다 모델 가중치를 한 번 읽으므로, 메모리 대역폭을 모델 크기로 나누면 디코딩 속도의 대략적인 상한이 나옵니다.** 아래 수치는 가중치 5GB(4비트 8B 모델 수준)를 가정합니다. 측정이 아닌 계산이며 실제 처리량은 더 낮습니다.
+- Jetson Orin NX 16GB / Nano Super
+- 대역폭 수치는 NVIDIA 공개 자료입니다([Jetson Orin](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-orin/), [Jetson Thor](https://www.nvidia.com/en-us/autonomous-machines/embedded-systems/jetson-thor/)).
+- **제조사는 공급 기한을 공개하며, 이는 사양서에 넣어야 합니다.** NVIDIA는 [Jetson 수명 주기 페이지](https://developer.nvidia.com/embedded/lifecycle)에, Raspberry Pi는 AI HAT+ 2의 기한을 [제품 페이지](https://www.raspberrypi.com/products/ai-hat-plus-2/)에 표기합니다. 설계에 반영하기 전에 정확한 부품 번호의 날짜를 확인하십시오.
+- Jetson Orin Nano / Orin NX / AGX Orin
+- Jetson AGX Orin Industrial
+- **Hailo는 Hailo-10H에서 Qwen2-1.5B-Instruct를 구동한 실측 결과를 공개했으며, 이는 본 가이드의 핵심 논지를 그대로 보여줍니다: 평균 전력 2.1W에서 초당 9.45토큰.** 데스크톱 기준으로 보면 1.5B 모델의 9.45 tok/s는 평범한 결과입니다. 임베디드 기준으로 보면 — 생성 중 약 2W를 쓰는 M.2 모듈이라면 — 이는 소형 배터리로 구동되는 제품과 더 큰 인클로저와 팬이 필요한 제품 사이의 차이를 만듭니다. 이는 생성 토큰당 약 0.22 J(2.1W ÷ 9.45 tok/s)에 해당하며, 2
+- **Raspberry Pi AI HAT+ 2** — Hailo-10H와 8GB 온보드 RAM을 갖추었으며 미국 정가는 200달러입니다([제품 페이지](https://www.raspberrypi.com/products/ai-hat-plus-2/)). LLM으로 SBC+NPU HAT 클래스를 프로토타이핑하는 방법입니다. 이전의 AI HAT+(Hailo-8/8L)는 비전 작업용입니다. 먼저 모델 지원을 확인하세요. 이 NPU는 Hailo용으로 컴파일한 모델만 실행하며, Hailo가 공개한 Qwen2-1.5B 예시는 2,048토큰 KV 캐
+- **EU [기계류 규정(2023/1230)](https://eur-lex.europa.eu/eli/reg/2023/1230/oj)은 2027년 1월 20일부터 적용되며, 2026년 AI 디지털 옴니버스([규정(EU) 2026/1744](https://eur-lex.europa.eu/eli/reg/2026/1744/oj))로 EU AI 법과의 관계가 바뀌었습니다.** 기계류는 AI 법 부속서 I의 A절에서 B절로 옮겨졌으므로, 기계 내 AI는 더 이상 AI 법의 고위험 요건을 직접 적용받지 않습니다. 대신 유럽연합 집행위원회가 늦어도
+- 실무상의 질문은 엣지 추론 결과(물체 분류, 계획 결정, 영상 경고)가 안전 기능을 작동시키는가입니다. 기계류 규정 부속서 I의 A부는 머신러닝 기반으로 전부 또는 일부 자기 진화하는 동작을 가진 안전 부품을 열거하며, 이 부품은 제3자 적합성 평가가 필요합니다. 가중치가 고정된 모델이 이 문구에 해당하는지는 법률 전문가에게 확인할 문제입니다.
+- 일반 소비자용 0~40°C 규격을 훨씬 넘어서는 확장 동작 범위로, 여러 해에 걸친 약속 아래 부품이 이 규격으로 인증되고 조달됩니다. 공급 약속이 제품의 서비스 수명보다 먼저 끝나는 부품은 수명 중반의 하드웨어 재설계를 강제합니다.
+- 로컬 AI는 제품 부품 명세서에 무엇을 추가합니까?
+- 최소 네 항목입니다. 연산 모듈 또는 가속기, 그 메모리, 방열 부품, 전원이나 캐리어 보드 변경입니다. 공개 가격 기준으로는 Raspberry Pi AI HAT+ 2(Hailo-10H, 8GB)의 미국 정가 200달러가 있습니다([제품 페이지](https://www.raspberrypi.com/products/ai-hat-plus-2/)). 양산 모듈 가격은 수량에 따라 다르므로 필요한 수량으로 견적을 받으십시오.
+- 프로토타이핑용으로 저렴한 엣지 AI 보드가 있습니까?
+- 있습니다. Raspberry Pi 5와 AI HAT+ 2는 SBC+NPU HAT 클래스를(HAT 단품의 미국 정가 200달러, [제품 페이지](https://www.raspberrypi.com/products/ai-hat-plus-2/)), Jetson Orin Nano Super 개발자 키트는 통합 엣지 SoC 클래스를 다룹니다. PromptQuorum은 본 가이드를 위해 두 제품 모두 테스트하지 않았습니다.
+- 로컬 LLM에서 NPU는 항상 CPU보다 빠릅니까?
+- 아닙니다. [Jeff Geerling의 AI HAT+ 2 테스트](https://www.jeffgeerling.com/blog/2026/raspberry-pi-ai-hat-2)에서는 시험한 대부분의 모델에서 Raspberry Pi 5의 CPU가 Hailo-10H를 앞섰고, Hailo는 전력 효율이 약간 더 좋았습니다. PromptQuorum은 이를 테스트하지 않았습니다. 결정하기 전에 두 환경에서 직접 모델을 측정하십시오.
+- 로봇용 엣지 AI 모듈은 실제로 어느 정도의 처리량을 냅니까?
+- 이 모듈들을 같은 조건에서 비교한 공개 벤치마크는 찾지 못했으며, 최대 TOPS로는 예측할 수 없습니다. 5GB 모델의 대략적인 상한은 메모리 대역폭 ÷ 5로, Jetson T5000은 초당 약 55토큰, AGX Orin 64GB는 약 41토큰입니다. 인식 작업이 같은 메모리를 함께 쓰므로, 전체 부하를 건 상태로 케이스 안에서 초당 토큰과 토큰당 줄을 측정하십시오.
+- 2.1W 전력 범위에서 9.45 tok/s를 내는 1.5B 모델은, 제약 조건이 토큰당 줄(J)일 때 더 큰 GPU 모델을 능가할 수 있습니다. Jetson Thor, Hailo-10H, Orin을 양산 제품 관점에서 비교합니다.
