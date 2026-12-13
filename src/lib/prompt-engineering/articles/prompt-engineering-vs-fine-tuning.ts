@@ -275,7 +275,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'Cost Optimization for LLMs', url: '/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting' },
           { title: 'Building RAG Systems', url: '/prompt-engineering/rag-explained' },
           { title: 'Model Selection Guide', url: '/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model' },
-          { title: 'Prompt Engineering vs RAG', url: '/prompt-engineering/prompt-engineering-vs-rag' },
+          { title: 'Prompt Engineering vs RAG', url: '/prompt-engineering/prompt-engineering-vs-rag-decision' },
         ],
       },
       regionalContext: {
@@ -563,7 +563,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'Kostenoptimierung für LLMs', url: '/de/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting' },
           { title: 'RAG-Systeme aufbauen', url: '/de/prompt-engineering/rag-explained' },
           { title: 'Modellauswahlhandbuch', url: '/de/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model' },
-          { title: 'Prompt Engineering vs RAG', url: '/de/prompt-engineering/prompt-engineering-vs-rag' },
+          { title: 'Prompt Engineering vs RAG', url: '/de/prompt-engineering/prompt-engineering-vs-rag-decision' },
         ],
       },
       regionalContext: {
@@ -851,7 +851,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'Optimización de costes para LLMs', url: '/es/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting' },
           { title: 'Construir sistemas RAG', url: '/es/prompt-engineering/rag-explained' },
           { title: 'Guía de selección de modelo', url: '/es/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model' },
-          { title: 'Prompt Engineering vs RAG', url: '/es/prompt-engineering/prompt-engineering-vs-rag' },
+          { title: 'Prompt Engineering vs RAG', url: '/es/prompt-engineering/prompt-engineering-vs-rag-decision' },
         ],
       },
       regionalContext: {
@@ -1137,7 +1137,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'Otimização de custos para LLMs', url: '/pt/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting' },
           { title: 'Construir sistemas RAG', url: '/pt/prompt-engineering/rag-explained' },
           { title: 'Guia de seleção de modelo', url: '/pt/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model' },
-          { title: 'Prompt Engineering vs RAG', url: '/pt/prompt-engineering/prompt-engineering-vs-rag' },
+          { title: 'Prompt Engineering vs RAG', url: '/pt/prompt-engineering/prompt-engineering-vs-rag-decision' },
         ],
       },
       regionalContext: {
@@ -1425,7 +1425,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'Optimisation des coûts pour les LLMs', url: '/fr/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting' },
           { title: 'Construire des systèmes RAG', url: '/fr/prompt-engineering/rag-explained' },
           { title: 'Guide de sélection de modèle', url: '/fr/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model' },
-          { title: 'Prompt Engineering vs RAG', url: '/fr/prompt-engineering/prompt-engineering-vs-rag' },
+          { title: 'Prompt Engineering vs RAG', url: '/fr/prompt-engineering/prompt-engineering-vs-rag-decision' },
         ],
       },
       regionalContext: {
@@ -1713,7 +1713,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'LLMのコスト最適化', url: '/ja/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting' },
           { title: 'RAG システムの構築', url: '/ja/prompt-engineering/rag-explained' },
           { title: 'モデル選択ガイド', url: '/ja/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model' },
-          { title: 'プロンプトエンジニアリング vs RAG', url: '/ja/prompt-engineering/prompt-engineering-vs-rag' },
+          { title: 'プロンプトエンジニアリング vs RAG', url: '/ja/prompt-engineering/prompt-engineering-vs-rag-decision' },
         ],
       },
       regionalContext: {
@@ -2291,7 +2291,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'LLM을 위한 비용 최적화', url: '/ko/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting' },
           { title: 'RAG 시스템 구축', url: '/ko/prompt-engineering/rag-explained' },
           { title: '모델 선택 가이드', url: '/ko/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model' },
-          { title: 'Prompt Engineering vs RAG', url: '/ko/prompt-engineering/prompt-engineering-vs-rag' },
+          { title: 'Prompt Engineering vs RAG', url: '/ko/prompt-engineering/prompt-engineering-vs-rag-decision' },
         ],
       },
       regionalContext: {
@@ -2579,7 +2579,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           { title: 'تحسين تكاليف نماذج اللغة الكبيرة', url: '/ar/prompt-engineering/tokens-costs-limits-economics-of-ai-prompting' },
           { title: 'بناء أنظمة RAG', url: '/ar/prompt-engineering/rag-explained' },
           { title: 'دليل اختيار النموذج', url: '/ar/prompt-engineering/gpt-claude-or-gemini-how-to-pick-the-right-model' },
-          { title: 'هندسة الأوامر مقابل RAG', url: '/ar/prompt-engineering/prompt-engineering-vs-rag' },
+          { title: 'هندسة الأوامر مقابل RAG', url: '/ar/prompt-engineering/prompt-engineering-vs-rag-decision' },
         ],
       },
       regionalContext: {
