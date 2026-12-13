@@ -1,6 +1,7 @@
 import type { Language } from "@/lib/blog/blogContent";
 import type { PEArticle } from "@/lib/prompt-engineering/types";
 import { keyToSlug } from "@/lib/prompt-engineering/slugs";
+import { authorPerson } from "@/lib/author";
 import { buildOgImageObject } from "@/lib/imageObjectSchema";
 
 const OG_SLUG = keyToSlug('prompts-to-repeatable-workflows');
@@ -8,9 +9,9 @@ const OG_SLUG = keyToSlug('prompts-to-repeatable-workflows');
 export const article: Partial<Record<Language, PEArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
-    last_full_refresh: '2026-08-31',
-    current_models_mentioned: ['GPT-6.2 Astra', 'Claude Sonnet 5.5', 'Gemini 4 Argon'],
+    next_refresh_due: '2027-06-01',
+    last_full_refresh: '2026-12-13',
+    current_models_mentioned: ['GPT-6.3 Astra', 'Claude Sonnet 5.5', 'Gemini 4 Carbon'],
     theme: 'Workflows & Automation',
     designSkin: 'hub',
     heroImage: '/images/prompts-to-repeatable-workflows-overview-hero-en.webp',
@@ -18,10 +19,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
     seoTitle: 'Prompts to Repeatable Workflows: Automation Templates',
     intro: 'A single prompt that runs when someone remembers to run it is not a system — it is a task. This guide shows how to convert prompts into repeatable workflows with defined triggering conditions, state management, and four production-ready templates covering document processing, research pipelines, code review, and customer triage.',
     metaDescription: 'Convert prompts to automated workflows: triggers, state management, error handling. 4 templates: document processing, research, code review, triage.',
-    ogDescription: '4 production workflow templates: document processing (n8n + GPT), research (LangChain), code review (GitHub Actions + Claude), triage (Make + PromptQuorum).',
+    ogDescription: '4 production workflow templates: document processing (n8n + GPT), research (LangChain), code review (GitHub Actions + Claude), triage (Make + model APIs).',
     twitterDescription: 'A prompt you run manually is a task. A prompt with a trigger, routing, and error handling is a workflow. 4 production templates inside.',
     publishDate: '2026-05-02',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '11 min read',
     educationalLevel: 'Advanced',
     primaryTerm: 'Repeatable Prompt Workflows',
@@ -29,14 +30,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
     quickFacts: [
       'Automate when frequency exceeds 5 runs per week with structured inputs',
       '3 trigger types: event-based (webhook), schedule-based (cron), threshold-based (metric)',
-      'Make is $0 for 1,000 credits/month and $9/month for 10,000 credits; self-hosted n8n stays free',
+      'Make is $0 for 1,000 credits/month; Core is $11/month billed annually for 10,000 credits; self-hosted n8n stays free',
       'JSON output schema required at every step boundary — never pass raw unstructured text',
-      'Most production teams reach 70–80% automation with 20–30% human review on edge cases',
+      'A hybrid is common: automate the structured steps and keep human review for edge cases',
       '4 templates: document processing, research pipeline, code review, customer triage',
     ],
     toc: [
       { label: 'The Difference Between a Prompt and a Workflow', anchor: 'prompt_vs_workflow' },
       { label: 'Triggering Conditions and State Management', anchor: 'triggering' },
+      { label: 'Parameterize and Version Prompt Templates', anchor: 'parameterize' },
       { label: '4 Workflow Templates for Production Teams', anchor: 'four_templates' },
       { label: 'Tools for Building Prompt Workflows', anchor: 'tools' },
       { label: 'When to Automate vs. Stay Manual', anchor: 'when_to_automate' },
@@ -53,12 +55,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'From Prompts to Repeatable Workflows: Automation Templates for Production Teams',
       description: 'Convert prompts into automated workflows with triggers, state management, and error handling. 4 templates: document processing, research, code review, triage.',
       datePublished: '2026-05-02',
-      dateModified: '2026-08-31',
+      dateModified: '2026-12-13',
       keywords: ['prompt workflows', 'automation templates', 'repeatable prompts', 'LangChain workflow', 'n8n prompts', 'Make automation', 'production AI workflow'],
       mentions: [
-        { '@type': 'Thing', name: 'GPT-6.2 Astra' },
+        { '@type': 'Thing', name: 'GPT-6.3 Astra' },
         { '@type': 'Thing', name: 'Claude Sonnet 5.5' },
-        { '@type': 'Thing', name: 'Gemini 4 Argon' },
+        { '@type': 'Thing', name: 'Gemini 4 Carbon' },
         { '@type': 'Thing', name: 'LangChain' },
         { '@type': 'Thing', name: 'n8n' },
         { '@type': 'Thing', name: 'Make' },
@@ -66,7 +68,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { '@type': 'Thing', name: 'Braintrust' },
         { '@type': 'Thing', name: 'Promptfoo' },
       ],
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
       image: buildOgImageObject(OG_SLUG, 'en'),
       'proficiencyLevel': 'Advanced',
@@ -75,7 +77,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         title: 'TL;DR',
-        content: 'A workflow is a prompt with a trigger, output routing, and error handling — not just a prompt run automatically. Automate when frequency exceeds 5 runs per week, inputs are structured, and output always routes to the same next step. Four production templates cover the most common use cases: document processing, research pipeline, code review, and customer triage.',
+        content: 'A workflow is a prompt with a trigger, output routing, and error handling — not just a prompt run automatically. Automate when frequency exceeds 5 runs per week, inputs are structured, and output always routes to the same next step. Four production templates cover common use cases: document processing, research pipeline, code review, and customer triage.',
       },
       prompt_vs_workflow: {
         id: 'prompt_vs_workflow',
@@ -99,23 +101,32 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Three trigger types cover almost all production prompt workflows: event-based, schedule-based, and threshold-based.** Choosing the wrong trigger type is one of the main reasons workflows run too often, not often enough, or on stale data.',
           'Event-based triggers fire on a specific event: a webhook fires when a file is uploaded, a form is submitted, or an API call arrives. Schedule-based triggers fire on a cron — "run every Monday at 09:00" or "run every 6 hours." Threshold-based triggers fire when a metric crosses a value — error rate exceeds 5%, ticket queue depth exceeds 100, sentiment score drops below 0.4.',
-          'State management is how output from one step is passed to the next without losing context. Define a JSON output schema at each step boundary. Store intermediate results in a variable store (n8n workflow data, LangChain memory, or a database field). Never pass raw unstructured model output as the input to the next step — parse it first.',
+          'State management is how output from one step is passed to the next without losing context. Define a JSON output schema at each step boundary. Store intermediate results in a variable store (n8n workflow data, a LangGraph checkpoint, or a database field). Never pass raw unstructured model output as the input to the next step — parse it first.',
         ],
         callouts: [
-          { type: 'warning', label: 'State management failure', text: 'Passing raw unstructured model output between steps is the most common cause of silent workflow failures. Always define a JSON schema at every step boundary and validate before routing.' },
+          { type: 'warning', label: 'State management failure', text: 'Passing raw unstructured model output between steps is a common cause of silent workflow failures. Always define a JSON schema at every step boundary and validate before routing.' },
+        ],
+      },
+      parameterize: {
+        id: 'parameterize',
+        title: 'Parameterize and Version Prompt Templates',
+        content: [
+          '**Parameterize a prompt by replacing everything that changes between runs with a named variable, and version the template separately from the workflow that calls it.** The workflow then passes in values, and you can change the wording without rebuilding the automation.',
+          'Example template: "Extract the parties, dates and amounts from this {{document_type}}. Return JSON that matches {{output_schema}}. Document: {{document_text}}". One template can serve invoices, contracts and purchase orders, because only the variable values change. Syntax differs by tool: Langfuse uses {{variable}}, LangChain prompt templates use {variable} by default, and n8n fills fields with its own {{ }} expressions.',
+          'Keep one copy of each template in a registry or a Git repository instead of pasting it into each workflow. Store the model name and settings with the version, move a label such as "production" to release or roll back, and re-run your test examples before you move it. For shared instructions, such as tone or output rules, use one reusable block that several templates reference.',
         ],
       },
       four_templates: {
         id: 'four_templates',
         title: '4 Workflow Templates for Production Teams',
         content: [
-          '**Four templates cover the most common production use cases: document processing, research pipeline, code review, and customer triage.** Each template defines the trigger, the prompt chain, the output routing, and the recommended tools.',
+          '**Four templates cover common production use cases: document processing, research pipeline, code review, and customer triage.** Each template defines the trigger, the prompt chain, the output routing, and the recommended tools.',
         ],
         numberedItems: [
-          'Document Processing — trigger: new PDF upload → extract key data (dates, parties, amounts) → classify document type → route to assigned reviewer queue. Tools: n8n for orchestration + GPT-6.2 Astra for extraction and classification. Output: structured JSON record written to a shared database.',
+          'Document Processing — trigger: new PDF upload → extract key data (dates, parties, amounts) → classify document type → route to assigned reviewer queue. Tools: n8n for orchestration + GPT-6.3 Astra for extraction and classification. Output: structured JSON record written to a shared database.',
           'Research Pipeline — trigger: topic list submitted → search web sources → summarize each source → synthesize into a structured report. Tools: LangChain for multi-step orchestration + Perplexity API for web search. Output: markdown report with citations, stored in a shared folder.',
           'Code Review Loop — trigger: pull request opened → analyze diff → generate inline review comments categorized by severity → post comments to the PR. Tools: GitHub Actions for trigger + Claude Sonnet 5.5 for diff analysis. Output: PR comments posted via GitHub API.',
-          'Customer Triage — trigger: new support ticket received → classify severity (P1/P2/P3) → route to the correct queue → generate a draft first-response. Tools: Make for orchestration + PromptQuorum for multi-model dispatch (dispatch to GPT-6.2 Astra for classification, Claude Sonnet 5.5 for draft generation). Output: ticket updated with severity label and draft response.',
+          'Customer Triage — trigger: new support ticket received → classify severity (P1/P2/P3) → route to the correct queue → generate a draft first-response. Tools: Make for orchestration + the model providers\' APIs (GPT-6.3 Astra for classification, Claude Sonnet 5.5 for draft generation). Output: ticket updated with severity label and draft response.',
         ],
       },
       tools: {
@@ -123,11 +134,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Tools for Building Prompt Workflows',
         content: [
           '**The right tool depends on whether your team prefers visual automation, code-first pipelines, or multi-model dispatch.** Use one primary tool and add PromptQuorum for model-layer decisions.',
-          'Make (formerly Integromat) is a visual, no-code workflow builder. Cost: $0 for up to 1,000 credits/month, then $9/month on the Core plan for 10,000 credits (Pro is $16 for the same allowance). Make now bills in credits rather than operations, but most module actions still consume exactly one credit, so per-run cost estimates carry over unchanged — only AI-provider actions cost more. Best for: non-technical teams, CRM and email integrations, straightforward trigger-action pipelines. Limitation: complex branching logic is harder to maintain visually at scale.',
-          'n8n is open-source and free to self-host under its fair-code Sustainable Use License; managed n8n Cloud starts at €20/month (billed annually) for 2,500 workflow executions. It supports code nodes for custom logic alongside visual flow building. Best for: engineering teams that want full control and data privacy. LangChain (Python and JavaScript) is a code-first framework for building multi-step prompt pipelines with memory, agents, and tool use. Best for: developers building custom applications. PromptQuorum adds multi-model dispatch and side-by-side output comparison across GPT-6.2 Astra, Claude Sonnet 5.5, and Gemini 4 Argon — use it at any step where model selection affects output quality.',
+          'Make (formerly Integromat) is a visual, no-code workflow builder. The Free plan covers 1,000 credits/month with two active scenarios and a 15-minute minimum run interval. Core is $11/month billed annually for 10,000 credits, and Pro is $20; monthly billing costs more. With your own AI provider connection, an AI module uses one credit per operation and the provider bills the tokens; with Make\'s own AI Provider, credits also depend on token use. Best for: non-technical teams, CRM and email integrations, straightforward trigger-action pipelines. Limitation: complex branching logic is harder to maintain visually at scale.',
+          'n8n is source-available and free to self-host under its fair-code Sustainable Use License; managed n8n Cloud starts at €20/month (billed annually) for 2,500 workflow executions. It supports code nodes for custom logic alongside visual flow building. Best for: engineering teams that want control over hosting and data. LangChain (Python and JavaScript) is a code-first framework for building multi-step prompt pipelines with memory, agents, and tool use. Best for: developers building custom applications. PromptQuorum is not a workflow orchestrator. Use it while you design and test a prompt: send the prompt to several models side by side, compare the answers, then wire the model you chose into Make, n8n or your own code.',
         ],
         callouts: [
-          { type: 'tip', label: 'Tool selection rule', text: 'Start with Make or n8n for orchestration and add PromptQuorum at any step where you need to compare model outputs or dispatch to the best model for that step type.' },
+          { type: 'tip', label: 'Tool selection rule', text: 'Start with Make or n8n for orchestration. Before you wire a step in, compare model outputs for that prompt, for example in PromptQuorum, then call the chosen model from the workflow.' },
         ],
       },
       when_to_automate: {
@@ -136,7 +147,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Automate a prompt workflow when: frequency exceeds 5 runs per week, inputs are structured and predictable, and output routes to a defined next step every time.** All three conditions must be true for automation to pay off.',
           'Stay manual when inputs vary unpredictably (e.g., ad hoc research questions with no fixed format), when human judgment is required in every case rather than just edge cases, or when the current volume is below 5 runs per week — the overhead of building and maintaining the automation exceeds the time saved.',
-          'A third category is hybrid: automate the structured steps (data extraction, classification, routing) and keep the judgment step manual (final approval, escalation decision). Most production teams land here — 70–80% automated, 20–30% human review on edge cases.',
+          'A third category is hybrid: automate the structured steps (data extraction, classification, routing) and keep the judgment step manual (final approval, escalation decision). People then review the edge cases.',
         ],
       },
       common_mistakes: {
@@ -145,7 +156,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           { mistake: 'Building workflows before validating the prompt', problem: 'If the underlying prompt fails, the workflow amplifies the failure at scale', fix: 'Test and validate the core prompt against 10+ real examples before wiring it into a workflow' },
           { mistake: 'No error handling or fallback path', problem: 'When the model returns unexpected output, the workflow silently fails or produces corrupt downstream data', fix: 'Always add an output validation step and a fallback route (human review queue or retry with alternate model)' },
-          { mistake: 'Single-model workflow with no failover', problem: 'If the primary model\'s API is down, the entire workflow stops', fix: 'Design workflows with a fallback model route. PromptQuorum multi-model dispatch makes this straightforward.' },
+          { mistake: 'Single-model workflow with no failover', problem: 'If the primary model\'s API is down, the entire workflow stops', fix: 'Design workflows with a fallback route to a second model or provider, and test that model on the same examples first.' },
           { mistake: 'No monitoring on automated workflows', problem: 'Workflows run silently — you don\'t know output quality is degrading until downstream damage accumulates', fix: 'Log pass rate per run. Alert on quality drops >5% week-over-week.' },
         ],
       },
@@ -156,8 +167,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Automate when frequency >5/week, inputs are structured, and output always routes to the same next step',
           'Three trigger types: event-based (webhook/upload), schedule-based (cron), threshold-based (metric crossing)',
           'Define a JSON output schema at every step boundary — never pass raw unstructured text between steps',
-          '4 production templates: document processing (n8n + GPT-6.2 Astra), research (LangChain + Perplexity), code review (GitHub Actions + Claude Sonnet 5.5), customer triage (Make + PromptQuorum)',
-          'Most teams reach 70–80% automation with 20–30% human review on edge cases',
+          '4 production templates: document processing (n8n + GPT-6.3 Astra), research (LangChain + Perplexity), code review (GitHub Actions + Claude Sonnet 5.5), customer triage (Make + model APIs)',
+          'A hybrid is common: automate the structured steps and keep human review for edge cases',
         ],
       },
       faq: {
@@ -165,10 +176,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Frequently Asked Questions',
         faqs: [
           { q: 'What is a repeatable prompt workflow?', a: 'A repeatable prompt workflow is a prompt-based process that runs automatically when a defined triggering condition is met, routes output to the next step, and handles errors without manual intervention. Unlike a one-off prompt, a workflow does not require a human to decide when to run it or what to do with the result.' },
-          { q: 'What tools are best for building prompt workflows?', a: 'n8n is best for self-hosted, open-source workflows at $0 cost. Make (formerly Integromat) is best for visual, no-code workflows at $0–$16/month. LangChain is best for Python or JavaScript code-based pipelines with full control. PromptQuorum adds multi-model dispatch and comparison across GPT-6.2 Astra, Claude Sonnet 5.5, and Gemini 4 Argon.' },
+          { q: 'What tools are best for building prompt workflows?', a: 'n8n suits self-hosted, source-available workflows (free to self-host under its Sustainable Use License; n8n Cloud from €20/month billed annually). Make (formerly Integromat) suits visual, no-code workflows: a free plan with 1,000 credits/month, and Core from $11/month billed annually for 10,000 credits. LangChain suits Python or JavaScript pipelines where you want full control in code. PromptQuorum helps you compare models side by side while you design a prompt; it does not run the automation.' },
           { q: 'What is the minimum viable workflow structure?', a: 'A minimum viable workflow has 4 components: a trigger (scheduled, event-driven, or API call), a prompt execution step (calls the LLM API with the formatted prompt), an output validation step (checks format and quality requirements), and a routing step (sends output to the next system or flags for human review). Add state management and error handling as complexity grows.' },
-          { q: 'How do I choose between Make, n8n, and LangChain for prompt workflows?', a: 'Use Make (formerly Integromat) for teams that need a visual no-code interface with 1,000+ app integrations — best for business automation without coding. Use n8n for teams that want no-code with self-hosted control and source access — better privacy, more flexibility. Use LangChain for developers building complex multi-step chains with memory, retrieval, and tool use in Python or JavaScript.' },
+          { q: 'How do I choose between Make, n8n, and LangChain for prompt workflows?', a: 'Use Make (formerly Integromat) for teams that need a visual no-code interface with 1,000+ app integrations — best for business automation without coding. Use n8n for teams that want no-code with self-hosted control and source access — more control over where data is processed, and more flexibility. Use LangChain for developers building complex multi-step chains with memory, retrieval, and tool use in Python or JavaScript.' },
           { q: 'When should I automate a prompt workflow vs keep it manual?', a: 'Automate when: the prompt runs more than 5 times per week, the inputs follow a predictable format, the output feeds directly into another system, and the pass rate on a test set exceeds 90%. Keep manual when: the inputs are highly varied, the task requires judgment that cannot be scored automatically, or the output affects irreversible decisions (legal, financial, medical).' },
+          { q: 'How do I parameterize and version prompt templates across workflows?', a: 'Replace every changing value with a named variable, such as {{document_type}}, and keep one copy of the template in a prompt registry or Git. Give each change a new version, keep model settings with it, and have workflows fetch the version labeled for production. To roll back, point the label to the previous version.' },
+          { q: 'How do I turn a prompt I repeat every week into an automation?', a: 'Save the prompt as a template with variables, test it on real examples, and define the output format. Then choose the trigger (a schedule or an event such as a new file), call the model through your automation tool, validate the output, and send failures to a person for review.' },
         ],
       },
       related_reading: {
@@ -187,9 +200,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'n8n Documentation', url: 'https://docs.n8n.io' },
           { title: 'Make (Integromat) Documentation', url: 'https://www.make.com/en/help' },
-          { title: 'LangChain Documentation', url: 'https://python.langchain.com/docs' },
+          { title: 'LangChain Documentation', url: 'https://docs.langchain.com' },
           { title: 'Make Pricing', url: 'https://www.make.com/en/pricing' },
           { title: 'n8n Pricing', url: 'https://n8n.io/pricing/' },
+          { title: 'Langfuse: Prompt management at scale', url: 'https://langfuse.com/resources/engineering/prompt-management-at-scale' },
+          { title: 'AWS Generative AI Lens: Implement prompt template management', url: 'https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html' },
+          { title: 'Make Help: Credits', url: 'https://help.make.com/credits' },
+          { title: 'n8n License', url: 'https://github.com/n8n-io/n8n/blob/master/LICENSE.md' },
+          { title: 'LangGraph Persistence', url: 'https://docs.langchain.com/oss/python/langgraph/persistence' },
+          { title: 'Anthropic: Building effective agents', url: 'https://www.anthropic.com/engineering/building-effective-agents' },
+          { title: 'OpenAI Models', url: 'https://developers.openai.com/api/docs/models' },
+          { title: 'Claude Models Overview', url: 'https://platform.claude.com/docs/en/about-claude/models/overview' },
+          { title: 'Google Gemini Models', url: 'https://ai.google.dev/gemini-api/docs/models' },
         ],
       },
     },
@@ -197,7 +219,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
   de: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
+    next_refresh_due: '2027-06-01',
     theme: 'Workflows & Automatisierung',
     designSkin: 'hub',
     heroImage: '/images/prompts-to-repeatable-workflows-overview-hero-de.webp',
@@ -205,10 +227,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
     seoTitle: 'Wiederholbare Workflows: Automatisierungsvorlagen',
     intro: 'Ein einzelner Prompt, der nur dann ausgeführt wird, wenn jemand daran denkt, ist kein System — es ist eine Aufgabe. Dieser Leitfaden zeigt, wie Sie Prompts in wiederholbare Workflows mit definierten Auslösebedingungen, State Management und vier produktionsreifen Vorlagen umwandeln.',
     metaDescription: 'Prompts in automatisierte Workflows umwandeln: Trigger, State Management, Fehlerbehandlung. 4 Vorlagen: Dokumente, Recherche, Code-Review, Triage.',
-    ogDescription: '4 Produktions-Workflow-Vorlagen: Dokumentenverarbeitung (n8n + GPT), Recherche (LangChain), Code-Review (GitHub Actions + Claude), Triage (Make + PromptQuorum).',
+    ogDescription: '4 Produktions-Workflow-Vorlagen: Dokumentenverarbeitung (n8n + GPT), Recherche (LangChain), Code-Review (GitHub Actions + Claude), Triage (Make + Modell-APIs).',
     twitterDescription: 'Ein manuell ausgeführter Prompt ist eine Aufgabe. Ein Prompt mit Auslöser, Routing und Fehlerbehandlung ist ein Workflow. 4 Produktionsvorlagen.',
     publishDate: '2026-05-02',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '11 Min. Lesezeit',
     educationalLevel: 'Advanced',
     primaryTerm: 'Wiederholbare Prompt-Workflows',
@@ -216,14 +238,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
     quickFacts: [
       'Automatisieren Sie, wenn die Häufigkeit 5 Ausführungen pro Woche übersteigt und die Eingaben strukturiert sind',
       '3 Auslösertypen: ereignisbasiert (Webhook), zeitplanbasiert (Cron), schwellenwertbasiert (Metrik)',
-      'Make kostet 0 $ für 1.000 Credits/Monat und 9 $/Monat für 10.000 Credits; selbst gehostetes n8n bleibt kostenlos',
+      'Make: 0 $ für 1.000 Credits/Monat, Core 11 $/Monat (jährlich abgerechnet) für 10.000 Credits; selbst gehostetes n8n bleibt kostenlos',
       'JSON-Ausgabeschema an jeder Schrittgrenze erforderlich — niemals unstrukturierten Text weitergeben',
-      'Die meisten Produktionsteams erreichen 70–80 % Automatisierung mit 20–30 % menschlichem Review',
+      'Verbreitet ist die Hybridlösung: strukturierte Schritte automatisieren, Randfälle von Menschen prüfen lassen',
       '4 Vorlagen: Dokumentenverarbeitung, Recherche-Pipeline, Code-Review, Kundentriage',
     ],
     toc: [
       { label: 'Der Unterschied zwischen einem Prompt und einem Workflow', anchor: 'prompt_vs_workflow' },
       { label: 'Auslösebedingungen und State Management', anchor: 'triggering' },
+      { label: 'Prompt-Vorlagen parametrisieren und versionieren', anchor: 'parameterize' },
       { label: '4 Workflow-Vorlagen für Produktionsteams', anchor: 'four_templates' },
       { label: 'Tools für die Erstellung von Prompt-Workflows', anchor: 'tools' },
       { label: 'Wann automatisieren, wann manuell bleiben', anchor: 'when_to_automate' },
@@ -240,18 +263,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Von Prompts zu automatisierten Workflows: 4 Vorlagen',
       description: 'Prompts in automatisierte Workflows umwandeln: Auslösebedingungen, State Management, Fehlerbehandlung. 4 Vorlagen: Dokumentenverarbeitung, Recherche, Code-Review, Triage.',
       datePublished: '2026-05-02',
-      dateModified: '2026-08-31',
+      dateModified: '2026-12-13',
       keywords: ['Prompt-Workflows', 'Automatisierungsvorlagen', 'wiederholbare Prompts', 'LangChain Workflow', 'n8n Prompts', 'Produktions-KI-Workflow'],
       mentions: [
-        { '@type': 'Thing', name: 'GPT-6.2 Astra' },
+        { '@type': 'Thing', name: 'GPT-6.3 Astra' },
         { '@type': 'Thing', name: 'Claude Sonnet 5.5' },
-        { '@type': 'Thing', name: 'Gemini 4 Argon' },
+        { '@type': 'Thing', name: 'Gemini 4 Carbon' },
         { '@type': 'Thing', name: 'LangChain' },
         { '@type': 'Thing', name: 'n8n' },
         { '@type': 'Thing', name: 'Make' },
         { '@type': 'Thing', name: 'PromptQuorum' },
       ],
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
       image: buildOgImageObject(OG_SLUG, 'de'),
       'proficiencyLevel': 'Advanced',
@@ -260,7 +283,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         title: 'Kurzfassung',
-        content: 'Ein Workflow ist ein Prompt mit einem Auslöser, Output-Routing und Fehlerbehandlung — nicht nur ein automatisch ausgeführter Prompt. Automatisieren Sie bei mehr als 5 Ausführungen pro Woche mit strukturierten Eingaben. Vier Produktionsvorlagen decken die häufigsten Anwendungsfälle ab.',
+        content: 'Ein Workflow ist ein Prompt mit einem Auslöser, Output-Routing und Fehlerbehandlung — nicht nur ein automatisch ausgeführter Prompt. Automatisieren Sie bei mehr als 5 Ausführungen pro Woche mit strukturierten Eingaben. Vier Produktionsvorlagen decken verbreitete Anwendungsfälle ab.',
       },
       prompt_vs_workflow: {
         id: 'prompt_vs_workflow',
@@ -287,20 +310,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'State Management bezeichnet, wie Ausgaben von einem Schritt ohne Kontextverlust an den nächsten übergeben werden. Definieren Sie an jeder Schrittgrenze ein JSON-Ausgabeschema. Speichern Sie Zwischenergebnisse in einem Variablenspeicher. Übergeben Sie niemals unstrukturierte Modellausgaben als Eingabe zum nächsten Schritt — parsen Sie sie zuerst.',
         ],
         callouts: [
-          { type: 'warning', label: 'State-Management-Fehler', text: 'Das Weitergeben von rohen, unstrukturierten Modellausgaben zwischen Schritten ist die häufigste Ursache für stille Workflow-Fehler. Definieren Sie immer ein JSON-Schema an jeder Schrittgrenze.' },
+          { type: 'warning', label: 'State-Management-Fehler', text: 'Das Weitergeben von rohen, unstrukturierten Modellausgaben zwischen Schritten ist eine häufige Ursache für stille Workflow-Fehler. Definieren Sie immer ein JSON-Schema an jeder Schrittgrenze.' },
+        ],
+      },
+      parameterize: {
+        id: 'parameterize',
+        title: 'Prompt-Vorlagen parametrisieren und versionieren',
+        content: [
+          '**Parametrisieren Sie einen Prompt, indem Sie alles, was sich zwischen Ausführungen ändert, durch benannte Variablen ersetzen, und versionieren Sie die Vorlage getrennt vom Workflow, der sie aufruft.** Der Workflow übergibt dann die Werte, und Sie können die Formulierung ändern, ohne die Automatisierung neu zu bauen.',
+          'Beispielvorlage: „Extrahiere Parteien, Daten und Beträge aus diesem Dokument vom Typ {{document_type}}. Gib JSON nach {{output_schema}} zurück. Dokument: {{document_text}}". Eine Vorlage kann Rechnungen, Verträge und Bestellungen abdecken, weil sich nur die Werte ändern. Die Syntax hängt vom Tool ab: Langfuse verwendet {{variable}}, LangChain-Prompt-Templates standardmäßig {variable}, und n8n füllt Felder mit eigenen {{ }}-Ausdrücken.',
+          'Halten Sie jede Vorlage nur einmal in einer Registry oder einem Git-Repository, statt sie in jeden Workflow zu kopieren. Speichern Sie Modellname und Einstellungen mit der Version, verschieben Sie ein Label wie „production", um zu veröffentlichen oder zurückzurollen, und lassen Sie vorher Ihre Testbeispiele laufen. Gemeinsame Anweisungen wie Ton oder Ausgaberegeln gehören in einen wiederverwendbaren Baustein, auf den mehrere Vorlagen verweisen.',
         ],
       },
       four_templates: {
         id: 'four_templates',
         title: '4 Workflow-Vorlagen für Produktionsteams',
         content: [
-          '**Vier Vorlagen decken die häufigsten Produktionsanwendungsfälle ab: Dokumentenverarbeitung, Recherche-Pipeline, Code-Review und Kundentriage.**',
+          '**Vier Vorlagen decken verbreitete Anwendungsfälle in der Produktion ab: Dokumentenverarbeitung, Recherche-Pipeline, Code-Review und Kundentriage.**',
         ],
         numberedItems: [
-          'Dokumentenverarbeitung — Auslöser: neues PDF hochgeladen → Kerndaten extrahieren (Daten, Parteien, Beträge) → Dokumenttyp klassifizieren → an Reviewer-Warteschlange weiterleiten. Tools: n8n + GPT-6.2 Astra. Ausgabe: strukturierter JSON-Datensatz in einer gemeinsamen Datenbank.',
+          'Dokumentenverarbeitung — Auslöser: neues PDF hochgeladen → Kerndaten extrahieren (Daten, Parteien, Beträge) → Dokumenttyp klassifizieren → an Reviewer-Warteschlange weiterleiten. Tools: n8n + GPT-6.3 Astra. Ausgabe: strukturierter JSON-Datensatz in einer gemeinsamen Datenbank.',
           'Recherche-Pipeline — Auslöser: Themenliste eingereicht → Webquellen suchen → jede Quelle zusammenfassen → strukturierten Bericht erstellen. Tools: LangChain + Perplexity API. Ausgabe: Markdown-Bericht mit Quellenangaben.',
           'Code-Review-Schleife — Auslöser: Pull Request geöffnet → Diff analysieren → Review-Kommentare nach Schweregrad erstellen → Kommentare im PR veröffentlichen. Tools: GitHub Actions + Claude Sonnet 5.5. Ausgabe: PR-Kommentare über GitHub API.',
-          'Kundentriage — Auslöser: neues Support-Ticket eingegangen → Schweregrad klassifizieren (P1/P2/P3) → an richtigen Kanal weiterleiten → Erstentwurf einer Antwort generieren. Tools: Make + PromptQuorum. Ausgabe: Ticket mit Schweregradlabel und Antwortentwurf aktualisiert.',
+          'Kundentriage — Auslöser: neues Support-Ticket eingegangen → Schweregrad klassifizieren (P1/P2/P3) → an richtigen Kanal weiterleiten → Erstentwurf einer Antwort generieren. Tools: Make zur Orchestrierung + APIs der Modellanbieter (GPT-6.3 Astra zur Klassifizierung, Claude Sonnet 5.5 für den Entwurf). Ausgabe: Ticket mit Schweregradlabel und Antwortentwurf aktualisiert.',
         ],
       },
       tools: {
@@ -308,11 +340,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Tools für die Erstellung von Prompt-Workflows',
         content: [
           '**Das richtige Tool hängt davon ab, ob Ihr Team visuelle Automatisierung, codebasierte Pipelines oder Multi-Modell-Dispatch bevorzugt.**',
-          'Make ist ein visueller No-Code-Workflow-Builder. Kosten: 0 $ für bis zu 1.000 Credits/Monat, 9 $/Monat im Core-Tarif für 10.000 Credits (Pro kostet 16 $ bei gleichem Kontingent). Make rechnet inzwischen in Credits statt in Operationen ab, die meisten Modulaktionen verbrauchen aber weiterhin genau einen Credit — nur KI-Aktionen kosten mehr. Am besten für: nicht-technische Teams, CRM- und E-Mail-Integrationen. n8n ist Open Source und unter der fair-code Sustainable Use License kostenlos selbst hostbar; die verwaltete n8n Cloud beginnt bei 20 €/Monat (jährliche Abrechnung) für 2.500 Workflow-Ausführungen. LangChain (Python und JavaScript) ist ein codebasiertes Framework für mehrstufige Prompt-Pipelines.',
-          'PromptQuorum ergänzt jedes dieser Tools um Multi-Modell-Dispatch und den direkten Vergleich von Ausgaben zwischen GPT-6.2 Astra, Claude Sonnet 5.5 und Gemini 4 Argon. Verwenden Sie es an Schritten, bei denen die Modellwahl die Ausgabequalität beeinflusst.',
+          'Make (früher Integromat) ist ein visueller No-Code-Workflow-Builder. Der Free-Tarif umfasst 1.000 Credits/Monat mit zwei aktiven Szenarien und mindestens 15 Minuten Abstand zwischen Ausführungen. Core kostet bei jährlicher Abrechnung 11 $/Monat für 10.000 Credits, Pro 20 $; monatliche Abrechnung ist teurer. Mit eigener KI-Anbieter-Verbindung verbraucht ein KI-Modul einen Credit pro Operation, die Tokens rechnet der Anbieter ab; beim AI Provider von Make hängen die Credits auch vom Token-Verbrauch ab. Am besten für: nicht-technische Teams, CRM- und E-Mail-Integrationen. n8n ist source-available und unter der fair-code Sustainable Use License kostenlos selbst hostbar; die verwaltete n8n Cloud beginnt bei 20 €/Monat (jährliche Abrechnung) für 2.500 Workflow-Ausführungen. LangChain (Python und JavaScript) ist ein codebasiertes Framework für mehrstufige Prompt-Pipelines.',
+          'PromptQuorum ist kein Workflow-Orchestrator. Nutzen Sie es beim Entwerfen und Testen eines Prompts: Senden Sie den Prompt parallel an mehrere Modelle, vergleichen Sie die Antworten und binden Sie das gewählte Modell dann in Make, n8n oder eigenen Code ein.',
         ],
         callouts: [
-          { type: 'tip', label: 'Tool-Auswahlregel', text: 'Beginnen Sie mit Make oder n8n für die Orchestrierung und fügen Sie PromptQuorum an Schritten hinzu, an denen Sie Modellausgaben vergleichen oder das beste Modell dispatchen möchten.' },
+          { type: 'tip', label: 'Tool-Auswahlregel', text: 'Beginnen Sie mit Make oder n8n für die Orchestrierung. Vergleichen Sie vor dem Einbau eines Schritts die Modellausgaben für diesen Prompt, zum Beispiel in PromptQuorum, und rufen Sie dann das gewählte Modell aus dem Workflow auf.' },
         ],
       },
       when_to_automate: {
@@ -321,7 +353,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Automatisieren Sie einen Prompt-Workflow, wenn: die Häufigkeit 5 Ausführungen pro Woche überschreitet, Eingaben strukturiert und vorhersehbar sind und die Ausgabe jedes Mal an einen definierten nächsten Schritt weitergeleitet wird.** Alle drei Bedingungen müssen erfüllt sein.',
           'Bleiben Sie bei manuellen Prompts, wenn Eingaben unvorhersehbar variieren, wenn menschliches Urteilsvermögen in jedem Fall (nicht nur in Ausnahmefällen) erforderlich ist oder wenn das aktuelle Volumen unter 5 Ausführungen pro Woche liegt.',
-          'Eine dritte Kategorie ist hybrid: Die strukturierten Schritte (Datenextraktion, Klassifizierung, Weiterleitung) automatisieren und den Beurteilungsschritt (endgültige Genehmigung, Eskalationsentscheidung) manuell behalten. Die meisten Produktionsteams landen hier — 70–80 % automatisiert, 20–30 % manuelle Überprüfung bei Randfällen.',
+          'Eine dritte Kategorie ist hybrid: Die strukturierten Schritte (Datenextraktion, Klassifizierung, Weiterleitung) automatisieren und den Beurteilungsschritt (endgültige Genehmigung, Eskalationsentscheidung) manuell behalten. Randfälle prüfen dann Menschen.',
         ],
       },
       common_mistakes: {
@@ -330,7 +362,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           { mistake: 'Workflow vor der Validierung des Prompts aufbauen', problem: 'Wenn der zugrunde liegende Prompt fehlschlägt, verstärkt der Workflow den Fehler im großen Maßstab', fix: 'Testen und validieren Sie den Kern-Prompt an 10+ realen Beispielen, bevor Sie ihn in einen Workflow integrieren' },
           { mistake: 'Keine Fehlerbehandlung oder kein Fallback-Pfad', problem: 'Wenn das Modell unerwartete Ausgaben liefert, schlägt der Workflow still fehl oder erzeugt korrumpierte nachgelagerte Daten', fix: 'Fügen Sie immer einen Ausgabevalidierungsschritt und eine Fallback-Route hinzu (menschliche Review-Warteschlange oder Wiederholungsversuch mit alternativem Modell)' },
-          { mistake: 'Single-Modell-Workflow ohne Failover', problem: 'Wenn die API des primären Modells ausfällt, stoppt der gesamte Workflow', fix: 'Gestalten Sie Workflows mit einer Fallback-Modellroute. PromptQuorum Multi-Modell-Dispatch macht dies unkompliziert.' },
+          { mistake: 'Single-Modell-Workflow ohne Failover', problem: 'Wenn die API des primären Modells ausfällt, stoppt der gesamte Workflow', fix: 'Planen Sie eine Fallback-Route zu einem zweiten Modell oder Anbieter ein und testen Sie dieses Modell vorher mit denselben Beispielen.' },
           { mistake: 'Kein Monitoring für automatisierte Workflows', problem: 'Workflows laufen still — Sie erkennen nicht, dass die Ausgabequalität sinkt, bis nachgelagerte Schäden entstanden sind', fix: 'Protokollieren Sie die Bestehensrate pro Lauf. Alarmieren Sie bei Qualitätsrückgängen >5 % Woche-zu-Woche.' },
         ],
       },
@@ -341,7 +373,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Automatisieren Sie bei Häufigkeit >5/Woche, strukturierten Eingaben und konstantem Output-Routing',
           'Drei Auslöser-Typen: ereignisbasiert (Webhook/Upload), zeitplanbasiert (Cron), schwellenwertbasiert (Metrik)',
           'JSON-Ausgabeschema an jeder Schrittgrenze definieren — niemals unstrukturierte Rohdaten weitergeben',
-          '4 Produktionsvorlagen: Dokumentenverarbeitung (n8n + GPT-6.2 Astra), Recherche (LangChain + Perplexity), Code-Review (GitHub Actions + Claude Sonnet 5.5), Kundentriage (Make + PromptQuorum)',
+          '4 Produktionsvorlagen: Dokumentenverarbeitung (n8n + GPT-6.3 Astra), Recherche (LangChain + Perplexity), Code-Review (GitHub Actions + Claude Sonnet 5.5), Kundentriage (Make + Modell-APIs)',
+          'Verbreitet ist die Hybridlösung: strukturierte Schritte automatisieren, Randfälle von Menschen prüfen lassen',
         ],
       },
       faq: {
@@ -349,10 +382,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Häufig gestellte Fragen',
         faqs: [
           { q: 'Was ist ein wiederholbarer Prompt-Workflow?', a: 'Ein wiederholbarer Prompt-Workflow ist ein promptbasierter Prozess, der automatisch ausgelöst wird, wenn eine definierte Bedingung erfüllt ist, die Ausgabe an den nächsten Schritt weiterleitet und Fehler ohne manuellen Eingriff behandelt.' },
-          { q: 'Welche Tools eignen sich am besten für Prompt-Workflows?', a: 'n8n ist am besten für selbst gehostete Open-Source-Workflows — unter der fair-code-Lizenz kostenlos, die verwaltete n8n Cloud ab 20 €/Monat. Make (früher Integromat) ist am besten für visuelle No-Code-Workflows: 0 $ für 1.000 Credits/Monat, 9 $/Monat für 10.000 Credits. LangChain ist am besten für code-basierte Pipelines in Python oder JavaScript mit voller Kontrolle. PromptQuorum ergänzt Multi-Modell-Dispatch und den Vergleich über GPT-6.2 Astra, Claude Sonnet 5.5 und Gemini 4 Argon.' },
+          { q: 'Welche Tools eignen sich am besten für Prompt-Workflows?', a: 'n8n eignet sich für selbst gehostete Workflows mit einsehbarem Quellcode (Self-Hosting kostenlos unter der Sustainable Use License; n8n Cloud ab 20 €/Monat bei jährlicher Abrechnung). Make (früher Integromat) eignet sich für visuelle No-Code-Workflows: Free-Tarif mit 1.000 Credits/Monat, Core ab 11 $/Monat bei jährlicher Abrechnung für 10.000 Credits. LangChain eignet sich für Pipelines in Python oder JavaScript mit voller Kontrolle im Code. PromptQuorum hilft beim Entwurf, Modelle nebeneinander zu vergleichen; die Automatisierung führt es nicht aus.' },
           { q: 'Was ist die minimale Workflow-Struktur?', a: 'Ein minimaler Workflow hat 4 Komponenten: einen Auslöser, einen Prompt-Ausführungsschritt, einen Ausgabevalidierungsschritt und einen Routing-Schritt. State Management und Fehlerbehandlung ergänzen Sie je nach Komplexität.' },
           { q: 'Wie wähle ich zwischen Make, n8n und LangChain?', a: 'Verwenden Sie Make für Teams, die eine visuelle No-Code-Oberfläche mit 1.000+ App-Integrationen benötigen. Verwenden Sie n8n für Teams, die No-Code mit selbst gehostetem Zugriff wünschen. Verwenden Sie LangChain für Entwickler, die komplexe mehrstufige Ketten in Python oder JavaScript aufbauen.' },
           { q: 'Wann automatisieren vs. manuell halten?', a: 'Automatisieren Sie, wenn der Prompt mehr als 5-mal pro Woche ausgeführt wird, die Eingaben einem vorhersehbaren Format folgen und die Bestehensrate auf einem Testset 90 % übersteigt. Halten Sie manuell, wenn die Eingaben sehr variabel sind oder die Ausgabe unwiderrufliche Entscheidungen betrifft.' },
+          { q: 'Wie parametrisiere und versioniere ich Prompt-Vorlagen über mehrere Workflows?', a: 'Ersetzen Sie jeden veränderlichen Wert durch eine benannte Variable wie {{document_type}} und halten Sie die Vorlage nur einmal in einer Prompt-Registry oder in Git. Jede Änderung bekommt eine neue Version samt Modelleinstellungen, und die Workflows laden die Version mit dem Produktions-Label. Zum Zurückrollen setzen Sie das Label auf die vorherige Version.' },
+          { q: 'Wie mache ich aus einem wöchentlich wiederholten Prompt eine Automatisierung?', a: 'Speichern Sie den Prompt als Vorlage mit Variablen, testen Sie ihn mit echten Beispielen und legen Sie das Ausgabeformat fest. Wählen Sie dann den Auslöser (Zeitplan oder Ereignis wie eine neue Datei), rufen Sie das Modell über Ihr Automatisierungstool auf, prüfen Sie die Ausgabe und leiten Sie Fehlerfälle an einen Menschen weiter.' },
         ],
       },
       related_reading: {
@@ -372,9 +407,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'n8n Documentation', url: 'https://docs.n8n.io' },
           { title: 'Make (Integromat) Documentation', url: 'https://www.make.com/en/help' },
-          { title: 'LangChain Documentation', url: 'https://python.langchain.com/docs' },
+          { title: 'LangChain Documentation', url: 'https://docs.langchain.com' },
           { title: 'Make Pricing', url: 'https://www.make.com/en/pricing' },
           { title: 'n8n Pricing', url: 'https://n8n.io/pricing/' },
+          { title: 'Langfuse: Prompt management at scale', url: 'https://langfuse.com/resources/engineering/prompt-management-at-scale' },
+          { title: 'AWS Generative AI Lens: Implement prompt template management', url: 'https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html' },
+          { title: 'Make Help: Credits', url: 'https://help.make.com/credits' },
+          { title: 'n8n License', url: 'https://github.com/n8n-io/n8n/blob/master/LICENSE.md' },
+          { title: 'LangGraph Persistence', url: 'https://docs.langchain.com/oss/python/langgraph/persistence' },
+          { title: 'Anthropic: Building effective agents', url: 'https://www.anthropic.com/engineering/building-effective-agents' },
+          { title: 'OpenAI Models', url: 'https://developers.openai.com/api/docs/models' },
+          { title: 'Claude Models Overview', url: 'https://platform.claude.com/docs/en/about-claude/models/overview' },
+          { title: 'Google Gemini Models', url: 'https://ai.google.dev/gemini-api/docs/models' },
         ],
       },
     },
@@ -382,7 +426,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
   es: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
+    next_refresh_due: '2027-06-01',
     theme: 'Workflows & Automatización',
     designSkin: 'hub',
     heroImage: '/images/prompts-to-repeatable-workflows-overview-hero-es.webp',
@@ -390,10 +434,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
     seoTitle: 'Prompts a flujos de trabajo repetibles: 4 plantillas',
     intro: 'Un único prompt que se ejecuta cuando alguien recuerda ejecutarlo no es un sistema — es una tarea. Esta guía muestra cómo convertir prompts en flujos de trabajo repetibles con condiciones de activación definidas, gestión de estado y cuatro plantillas listas para producción que cubren procesamiento de documentos, pipelines de investigación, revisión de código y triage de clientes.',
     metaDescription: 'Convierte prompts en flujos automatizados: activadores, estado y manejo de errores. 4 plantillas: documentos, investigación, revisión de código y triage.',
-    ogDescription: '4 plantillas de flujos de trabajo de producción: procesamiento de documentos (n8n + GPT), investigación (LangChain), revisión de código (GitHub Actions + Claude), triage (Make + PromptQuorum).',
+    ogDescription: '4 plantillas de flujos de trabajo de producción: procesamiento de documentos (n8n + GPT), investigación (LangChain), revisión de código (GitHub Actions + Claude), triage (Make + APIs de modelos).',
     twitterDescription: 'Un prompt que ejecutas manualmente es una tarea. Un prompt con un activador, enrutamiento y manejo de errores es un flujo de trabajo. 4 plantillas de producción.',
     publishDate: '2026-05-02',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '11 min de lectura',
     educationalLevel: 'Advanced',
     primaryTerm: 'Flujos de trabajo de prompts repetibles',
@@ -401,14 +445,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
     quickFacts: [
       'Automatiza cuando la frecuencia supera 5 ejecuciones por semana con entradas estructuradas',
       '3 tipos de activadores: basado en eventos (webhook), basado en programación (cron), basado en umbrales (métrica)',
-      'Make cuesta $0 por 1.000 créditos/mes y $9/mes por 10.000 créditos; n8n autoalojado sigue siendo gratuito',
+      'Make cuesta $0 por 1.000 créditos/mes; Core, $11/mes con facturación anual por 10.000 créditos; n8n autoalojado sigue siendo gratuito',
       'Se requiere esquema de salida JSON en cada límite de paso — nunca pases texto sin estructura',
-      'La mayoría de los equipos de producción alcanzan el 70–80% de automatización con el 20–30% de revisión humana en casos límite',
+      'Es habitual un híbrido: automatiza los pasos estructurados y deja la revisión humana para los casos límite',
       '4 plantillas: procesamiento de documentos, pipeline de investigación, revisión de código, triage de clientes',
     ],
     toc: [
       { label: 'La diferencia entre un prompt y un flujo de trabajo', anchor: 'prompt_vs_workflow' },
       { label: 'Condiciones de activación y gestión de estado', anchor: 'triggering' },
+      { label: 'Parametrizar y versionar plantillas de prompts', anchor: 'parameterize' },
       { label: '4 plantillas de flujos de trabajo para equipos de producción', anchor: 'four_templates' },
       { label: 'Herramientas para construir flujos de trabajo de prompts', anchor: 'tools' },
       { label: 'Cuándo automatizar vs mantener manual', anchor: 'when_to_automate' },
@@ -425,18 +470,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'De prompts a flujos de trabajo repetibles: plantillas de automatización para equipos en producción',
       description: 'Convierte prompts en flujos de trabajo automatizados con activadores, gestión de estado y manejo de errores. 4 plantillas: procesamiento de documentos, investigación, revisión de código, triage.',
       datePublished: '2026-05-02',
-      dateModified: '2026-08-31',
+      dateModified: '2026-12-13',
       keywords: ['flujos de trabajo de prompts', 'plantillas de automatización', 'prompts repetibles', 'LangChain workflow', 'n8n prompts', 'Make automatización'],
       mentions: [
-        { '@type': 'Thing', name: 'GPT-6.2 Astra' },
+        { '@type': 'Thing', name: 'GPT-6.3 Astra' },
         { '@type': 'Thing', name: 'Claude Sonnet 5.5' },
-        { '@type': 'Thing', name: 'Gemini 4 Argon' },
+        { '@type': 'Thing', name: 'Gemini 4 Carbon' },
         { '@type': 'Thing', name: 'LangChain' },
         { '@type': 'Thing', name: 'n8n' },
         { '@type': 'Thing', name: 'Make' },
         { '@type': 'Thing', name: 'PromptQuorum' },
       ],
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       image: buildOgImageObject(OG_SLUG, 'es'),
       'proficiencyLevel': 'Advanced',
@@ -445,7 +490,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         title: 'TL;DR',
-        content: 'Un flujo de trabajo es un prompt con un activador, enrutamiento de salida y manejo de errores — no solo un prompt ejecutado automáticamente. Automatiza cuando la frecuencia supera 5 ejecuciones por semana con entradas estructuradas. Cuatro plantillas de producción cubren los casos de uso más comunes.',
+        content: 'Un flujo de trabajo es un prompt con un activador, enrutamiento de salida y manejo de errores — no solo un prompt ejecutado automáticamente. Automatiza cuando la frecuencia supera 5 ejecuciones por semana con entradas estructuradas. Cuatro plantillas de producción cubren casos de uso habituales.',
       },
       prompt_vs_workflow: {
         id: 'prompt_vs_workflow',
@@ -472,20 +517,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'La gestión de estado es cómo la salida de un paso se pasa al siguiente sin perder contexto. Define un esquema de salida JSON en cada límite de paso. Almacena los resultados intermedios en un almacén de variables. Nunca pases la salida del modelo sin estructura como entrada al siguiente paso — parsea primero.',
         ],
         callouts: [
-          { type: 'warning', label: 'Fallo de gestión de estado', text: 'Pasar la salida del modelo sin estructura entre pasos es la causa más común de fallos silenciosos en flujos de trabajo. Siempre define un esquema JSON en cada límite de paso y valida antes de enrutar.' },
+          { type: 'warning', label: 'Fallo de gestión de estado', text: 'Pasar la salida del modelo sin estructura entre pasos es una causa habitual de fallos silenciosos en flujos de trabajo. Siempre define un esquema JSON en cada límite de paso y valida antes de enrutar.' },
+        ],
+      },
+      parameterize: {
+        id: 'parameterize',
+        title: 'Parametrizar y versionar plantillas de prompts',
+        content: [
+          '**Para parametrizar un prompt, sustituye todo lo que cambia entre ejecuciones por variables con nombre, y versiona la plantilla por separado del flujo que la usa.** Así el flujo solo pasa valores y puedes cambiar la redacción sin rehacer la automatización.',
+          'Plantilla de ejemplo: «Extrae las partes, fechas e importes de este documento de tipo {{document_type}}. Devuelve un JSON que cumpla {{output_schema}}. Documento: {{document_text}}». Una sola plantilla sirve para facturas, contratos y pedidos porque solo cambian los valores. La sintaxis depende de la herramienta: Langfuse usa {{variable}}, las plantillas de LangChain usan {variable} por defecto y n8n rellena campos con sus propias expresiones {{ }}.',
+          'Guarda una única copia de cada plantilla en un registro o repositorio Git en lugar de pegarla en cada flujo. Guarda con la versión el nombre del modelo y sus ajustes, mueve una etiqueta como «production» para publicar o revertir y vuelve a ejecutar tus ejemplos de prueba antes de moverla. Las instrucciones comunes, como el tono o las reglas de salida, van en un bloque reutilizable al que varias plantillas hacen referencia.',
         ],
       },
       four_templates: {
         id: 'four_templates',
         title: '4 plantillas de flujos de trabajo para equipos de producción',
         content: [
-          '**Cuatro plantillas cubren los casos de uso de producción más comunes: procesamiento de documentos, pipeline de investigación, revisión de código y triage de clientes.**',
+          '**Cuatro plantillas cubren casos de uso habituales en producción: procesamiento de documentos, pipeline de investigación, revisión de código y triage de clientes.**',
         ],
         numberedItems: [
-          'Procesamiento de documentos — activador: nuevo PDF cargado → extraer datos clave (fechas, partes, importes) → clasificar tipo de documento → enrutar a la cola del revisor asignado. Herramientas: n8n para orquestación + GPT-6.2 Astra para extracción y clasificación. Salida: registro JSON estructurado escrito en una base de datos compartida.',
+          'Procesamiento de documentos — activador: nuevo PDF cargado → extraer datos clave (fechas, partes, importes) → clasificar tipo de documento → enrutar a la cola del revisor asignado. Herramientas: n8n para orquestación + GPT-6.3 Astra para extracción y clasificación. Salida: registro JSON estructurado escrito en una base de datos compartida.',
           'Pipeline de investigación — activador: lista de temas enviada → buscar fuentes web → resumir cada fuente → sintetizar en un informe estructurado. Herramientas: LangChain para orquestación multi-paso + API de Perplexity para búsqueda web. Salida: informe markdown con citas, almacenado en una carpeta compartida.',
           'Bucle de revisión de código — activador: pull request abierto → analizar diff → generar comentarios de revisión inline categorizados por severidad → publicar comentarios en el PR. Herramientas: GitHub Actions para el activador + Claude Sonnet 5.5 para el análisis del diff. Salida: comentarios de PR publicados a través de la API de GitHub.',
-          'Triage de clientes — activador: nuevo ticket de soporte recibido → clasificar severidad (P1/P2/P3) → enrutar a la cola correcta → generar un borrador de primera respuesta. Herramientas: Make para orquestación + PromptQuorum para despacho multi-modelo (despacha a GPT-6.2 Astra para clasificación, Claude Sonnet 5.5 para generación de borrador). Salida: ticket actualizado con etiqueta de severidad y respuesta borrador.',
+          'Triage de clientes — activador: nuevo ticket de soporte recibido → clasificar severidad (P1/P2/P3) → enrutar a la cola correcta → generar un borrador de primera respuesta. Herramientas: Make para orquestación + las API de los proveedores de modelos (GPT-6.3 Astra para clasificar, Claude Sonnet 5.5 para redactar el borrador). Salida: ticket actualizado con etiqueta de severidad y respuesta borrador.',
         ],
       },
       tools: {
@@ -493,11 +547,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Herramientas para construir flujos de trabajo de prompts',
         content: [
           '**La herramienta correcta depende de si tu equipo prefiere automatización visual, pipelines de código primero o despacho multi-modelo.**',
-          'Make (anteriormente Integromat) es un constructor de flujos de trabajo visual sin código. Coste: $0 para hasta 1.000 créditos/mes y $9/mes en el plan Core para 10.000 créditos (Pro cuesta $16 con la misma cuota). Make ahora factura en créditos en lugar de operaciones, pero la mayoría de las acciones de módulo siguen consumiendo exactamente un crédito, así que tus estimaciones de coste por ejecución se mantienen. Mejor para: equipos no técnicos, integraciones de CRM y email, pipelines de acción-activador sencillos. n8n es de código abierto y gratuito de autoalojar bajo su licencia fair-code Sustainable Use; n8n Cloud gestionado empieza en 20 €/mes (facturación anual) por 2.500 ejecuciones de flujo. LangChain (Python y JavaScript) es un framework de código primero para construir pipelines de prompts de múltiples pasos con memoria, agentes y uso de herramientas.',
-          'PromptQuorum añade despacho multi-modelo y comparación de salidas en paralelo entre GPT-6.2 Astra, Claude Sonnet 5.5 y Gemini 4 Argon — úsalo en cualquier paso donde la selección del modelo afecte la calidad de la salida.',
+          'Make (anteriormente Integromat) es un constructor visual de flujos de trabajo sin código. El plan Free incluye 1.000 créditos/mes con dos escenarios activos y un intervalo mínimo de 15 minutos entre ejecuciones. Core cuesta $11/mes con facturación anual por 10.000 créditos y Pro $20; la facturación mensual es más cara. Con tu propia conexión al proveedor de IA, un módulo de IA consume un crédito por operación y el proveedor cobra los tokens; con el AI Provider de Make, los créditos dependen además de los tokens. Mejor para: equipos no técnicos, integraciones de CRM y email, pipelines sencillos de activador y acción. n8n tiene el código disponible y es gratuito de autoalojar bajo su licencia fair-code Sustainable Use; n8n Cloud gestionado empieza en 20 €/mes (facturación anual) por 2.500 ejecuciones de flujo. LangChain (Python y JavaScript) es un framework de código primero para construir pipelines de prompts de múltiples pasos con memoria, agentes y uso de herramientas.',
+          'PromptQuorum no es un orquestador de flujos de trabajo. Úsalo mientras diseñas y pruebas un prompt: envíalo en paralelo a varios modelos, compara las respuestas y después conecta el modelo elegido en Make, n8n o tu propio código.',
         ],
         callouts: [
-          { type: 'tip', label: 'Regla de selección de herramienta', text: 'Comienza con Make o n8n para la orquestación y añade PromptQuorum en cualquier paso donde necesites comparar salidas de modelos o despachar al mejor modelo para ese tipo de paso.' },
+          { type: 'tip', label: 'Regla de selección de herramienta', text: 'Empieza con Make o n8n para la orquestación. Antes de conectar un paso, compara las salidas de los modelos para ese prompt, por ejemplo en PromptQuorum, y luego llama desde el flujo al modelo elegido.' },
         ],
       },
       when_to_automate: {
@@ -506,7 +560,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Automatiza un flujo de trabajo de prompts cuando: la frecuencia supera 5 ejecuciones por semana, las entradas son estructuradas y predecibles, y la salida se enruta a un siguiente paso definido cada vez.** Las tres condiciones deben ser verdaderas para que la automatización sea rentable.',
           'Mantén manual cuando las entradas varían de forma impredecible, cuando se requiere juicio humano en cada caso en lugar de solo en casos límite, o cuando el volumen actual está por debajo de 5 ejecuciones por semana.',
-          'Una tercera categoría es híbrida: automatiza los pasos estructurados (extracción de datos, clasificación, enrutamiento) y mantén el paso de juicio manual (aprobación final, decisión de escalación). La mayoría de los equipos de producción aterrizan aquí — 70–80% automatizado, 20–30% revisión humana en casos límite.',
+          'Una tercera categoría es híbrida: automatiza los pasos estructurados (extracción de datos, clasificación, enrutamiento) y mantén el paso de juicio manual (aprobación final, decisión de escalación). Las personas revisan después los casos límite.',
         ],
       },
       common_mistakes: {
@@ -515,7 +569,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           { mistake: 'Construir flujos de trabajo antes de validar el prompt', problem: 'Si el prompt subyacente falla, el flujo de trabajo amplifica el fallo a escala', fix: 'Prueba y valida el prompt principal en 10+ ejemplos reales antes de conectarlo a un flujo de trabajo' },
           { mistake: 'Sin manejo de errores ni ruta de fallback', problem: 'Cuando el modelo devuelve una salida inesperada, el flujo de trabajo falla silenciosamente o produce datos corruptos en los pasos siguientes', fix: 'Siempre añade un paso de validación de salida y una ruta de fallback (cola de revisión humana o reintento con modelo alternativo)' },
-          { mistake: 'Flujo de trabajo de un solo modelo sin failover', problem: 'Si la API del modelo principal está caída, todo el flujo de trabajo se detiene', fix: 'Diseña flujos de trabajo con una ruta de modelo de respaldo. El despacho multi-modelo de PromptQuorum lo hace sencillo.' },
+          { mistake: 'Flujo de trabajo de un solo modelo sin failover', problem: 'Si la API del modelo principal está caída, todo el flujo de trabajo se detiene', fix: 'Diseña una ruta de respaldo hacia un segundo modelo o proveedor y prueba antes ese modelo con los mismos ejemplos.' },
           { mistake: 'Sin monitoreo en flujos de trabajo automatizados', problem: 'Los flujos de trabajo se ejecutan silenciosamente — no sabes que la calidad de salida se está degradando hasta que el daño en los pasos siguientes se acumula', fix: 'Registra la tasa de aprobación por ejecución. Alerta sobre caídas de calidad >5% semana a semana.' },
         ],
       },
@@ -526,7 +580,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Automatiza cuando la frecuencia >5/semana, las entradas son estructuradas y la salida siempre se enruta al mismo siguiente paso',
           'Tres tipos de activadores: basado en eventos (webhook/carga), basado en programación (cron), basado en umbrales (métrica)',
           'Define un esquema de salida JSON en cada límite de paso — nunca pases texto sin estructura entre pasos',
-          '4 plantillas de producción: procesamiento de documentos (n8n + GPT-6.2 Astra), investigación (LangChain + Perplexity), revisión de código (GitHub Actions + Claude Sonnet 5.5), triage de clientes (Make + PromptQuorum)',
+          '4 plantillas de producción: procesamiento de documentos (n8n + GPT-6.3 Astra), investigación (LangChain + Perplexity), revisión de código (GitHub Actions + Claude Sonnet 5.5), triage de clientes (Make + APIs de modelos)',
+          'Es habitual un híbrido: automatiza los pasos estructurados y deja la revisión humana para los casos límite',
         ],
       },
       faq: {
@@ -534,10 +589,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
           { q: '¿Qué es un flujo de trabajo de prompts repetible?', a: 'Un flujo de trabajo de prompts repetible es un proceso basado en prompts que se ejecuta automáticamente cuando se cumple una condición de activación definida, enruta la salida al siguiente paso y maneja los errores sin intervención manual. A diferencia de un prompt de una sola vez, un flujo de trabajo no requiere que un humano decida cuándo ejecutarlo o qué hacer con el resultado.' },
-          { q: '¿Qué herramientas son mejores para construir flujos de trabajo de prompts?', a: 'n8n es la mejor opción para flujos de trabajo open-source autoalojados: gratuito bajo su licencia fair-code, con n8n Cloud gestionado desde 20 €/mes. Make (anteriormente Integromat) es la mejor opción para flujos visuales sin código: $0 por 1.000 créditos/mes y $9/mes por 10.000 créditos. LangChain es la mejor opción para pipelines de código en Python o JavaScript con control total. PromptQuorum añade despacho multi-modelo y comparación entre GPT-6.2 Astra, Claude Sonnet 5.5 y Gemini 4 Argon.' },
+          { q: '¿Qué herramientas son mejores para construir flujos de trabajo de prompts?', a: 'n8n encaja en flujos autoalojados con código fuente disponible (autoalojar es gratuito bajo su Sustainable Use License; n8n Cloud desde 20 €/mes con facturación anual). Make (anteriormente Integromat) encaja en flujos visuales sin código: plan Free con 1.000 créditos/mes y Core desde $11/mes con facturación anual por 10.000 créditos. LangChain encaja en pipelines en Python o JavaScript con control total en código. PromptQuorum ayuda a comparar modelos en paralelo mientras diseñas un prompt; no ejecuta la automatización.' },
           { q: '¿Cuál es la estructura mínima viable de un flujo de trabajo?', a: 'Un flujo de trabajo mínimo tiene 4 componentes: un activador (programado, dirigido por eventos o llamada a API), un paso de ejecución del prompt (llama a la API LLM con el prompt formateado), un paso de validación de salida (verifica los requisitos de formato y calidad) y un paso de enrutamiento (envía la salida al siguiente sistema o marca para revisión humana).' },
           { q: '¿Cómo elijo entre Make, n8n y LangChain para flujos de trabajo de prompts?', a: 'Usa Make para equipos que necesitan una interfaz visual sin código con 1.000+ integraciones de apps. Usa n8n para equipos que quieren control auto-alojado y acceso al código fuente. Usa LangChain para desarrolladores que construyen cadenas complejas de múltiples pasos con memoria, recuperación y uso de herramientas en Python o JavaScript.' },
           { q: '¿Cuándo debo automatizar un flujo de trabajo de prompts vs mantenerlo manual?', a: 'Automatiza cuando: el prompt se ejecuta más de 5 veces por semana, las entradas siguen un formato predecible, la salida se alimenta directamente a otro sistema y la tasa de aprobación en un conjunto de pruebas supera el 90%. Mantén manual cuando: las entradas son muy variadas, la tarea requiere juicio que no puede puntuarse automáticamente, o la salida afecta decisiones irreversibles (legales, financieras, médicas).' },
+          { q: '¿Cómo parametrizo y versiono plantillas de prompts entre flujos de trabajo?', a: 'Sustituye cada valor que cambia por una variable con nombre, como {{document_type}}, y mantén una sola copia de la plantilla en un registro de prompts o en Git. Cada cambio crea una versión nueva con sus ajustes de modelo, y los flujos cargan la versión etiquetada para producción. Para revertir, devuelve la etiqueta a la versión anterior.' },
+          { q: '¿Cómo convierto en automatización un prompt que repito cada semana?', a: 'Guarda el prompt como plantilla con variables, pruébalo con ejemplos reales y define el formato de salida. Después elige el activador (una programación o un evento, como un archivo nuevo), llama al modelo desde tu herramienta de automatización, valida la salida y envía los fallos a una persona para revisarlos.' },
         ],
       },
       related_reading: {
@@ -557,9 +614,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'n8n Documentation', url: 'https://docs.n8n.io' },
           { title: 'Make (Integromat) Documentation', url: 'https://www.make.com/en/help' },
-          { title: 'LangChain Documentation', url: 'https://python.langchain.com/docs' },
+          { title: 'LangChain Documentation', url: 'https://docs.langchain.com' },
           { title: 'Make Pricing', url: 'https://www.make.com/en/pricing' },
           { title: 'n8n Pricing', url: 'https://n8n.io/pricing/' },
+          { title: 'Langfuse: Prompt management at scale', url: 'https://langfuse.com/resources/engineering/prompt-management-at-scale' },
+          { title: 'AWS Generative AI Lens: Implement prompt template management', url: 'https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html' },
+          { title: 'Make Help: Credits', url: 'https://help.make.com/credits' },
+          { title: 'n8n License', url: 'https://github.com/n8n-io/n8n/blob/master/LICENSE.md' },
+          { title: 'LangGraph Persistence', url: 'https://docs.langchain.com/oss/python/langgraph/persistence' },
+          { title: 'Anthropic: Building effective agents', url: 'https://www.anthropic.com/engineering/building-effective-agents' },
+          { title: 'OpenAI Models', url: 'https://developers.openai.com/api/docs/models' },
+          { title: 'Claude Models Overview', url: 'https://platform.claude.com/docs/en/about-claude/models/overview' },
+          { title: 'Google Gemini Models', url: 'https://ai.google.dev/gemini-api/docs/models' },
         ],
       },
     },
@@ -567,7 +633,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
   ar: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
+    next_refresh_due: '2027-06-01',
     theme: 'Workflows & Automation',
     designSkin: 'hub',
     heroImage: '/images/prompts-to-repeatable-workflows-overview-hero-ar.webp',
@@ -575,10 +641,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
     seoTitle: 'سير عمل البرومبتات القابلة للتكرار: ⁨4⁩ قوالب أتمتة',
     intro: 'أمر واحد يُشغَّل فقط عندما يتذكر شخص ما تشغيله ليس نظاماً — إنه مجرد مهمة. يوضح هذا الدليل كيفية تحويل الأوامر إلى سير عمل قابلة للتكرار مع شروط تشغيل محددة وإدارة الحالة وأربعة قوالب جاهزة للإنتاج تغطي معالجة المستندات وخطوط أنابيب البحث ومراجعة الكود وفرز العملاء.',
     metaDescription: '⁨4⁩ قوالب إنتاجية جاهزة: معالجة المستندات والبحث ومراجعة الكود وفرز العملاء. حوّل البرومبتات إلى سير عمل آلي بمشغّلات وإدارة حالة ومعالجة أخطاء.',
-    ogDescription: '4 قوالب لسير العمل الإنتاجي: معالجة المستندات (n8n + GPT)، البحث (LangChain)، مراجعة الكود (GitHub Actions + Claude)، الفرز (Make + PromptQuorum).',
+    ogDescription: '4 قوالب لسير العمل الإنتاجي: معالجة المستندات (n8n + GPT)، البحث (LangChain)، مراجعة الكود (GitHub Actions + Claude)، الفرز (Make + واجهات API للنماذج).',
     twitterDescription: 'الأمر الذي تشغّله يدوياً هو مهمة. الأمر الذي له مشغّل وتوجيه ومعالجة أخطاء هو سير عمل. ⁨4⁩ قوالب إنتاجية في الداخل.',
     publishDate: '2026-05-02',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '11 دقيقة للقراءة',
     educationalLevel: 'Advanced',
     primaryTerm: 'سير عمل الأوامر القابلة للتكرار',
@@ -586,14 +652,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
     quickFacts: [
       'أتمت عندما يتجاوز التكرار 5 مرات في الأسبوع مع مدخلات منظمة',
       '3 أنواع للمشغّلات: قائم على الأحداث (webhook)، قائم على الجدول (cron)، قائم على العتبة (مقياس)',
-      'تكلفة Make: 0 دولار لـ1,000 رصيد (credit) شهرياً و9 دولارات شهرياً لـ10,000 رصيد؛ وn8n المستضاف ذاتياً يبقى مجانياً',
+      'تكلفة Make: 0 دولار لـ1,000 رصيد (credit) شهرياً، وخطة Core ‏11 دولاراً شهرياً بفوترة سنوية لـ10,000 رصيد؛ وn8n المستضاف ذاتياً يبقى مجانياً',
       'مخطط إخراج JSON مطلوب عند كل حد خطوة — لا تمرر نصاً غير منظم أبداً',
-      'معظم فرق الإنتاج تصل إلى 70-80% أتمتة مع 20-30% مراجعة بشرية',
+      'الحل الهجين شائع: أتمت الخطوات المنظمة واترك الحالات الحافة لمراجعة بشرية',
       '4 قوالب: معالجة المستندات، خط أنابيب البحث، مراجعة الكود، فرز العملاء',
     ],
     toc: [
       { label: 'الفرق بين الأمر وسير العمل', anchor: 'prompt_vs_workflow' },
       { label: 'شروط التشغيل وإدارة الحالة', anchor: 'triggering' },
+      { label: 'تحديد متغيرات قوالب الأوامر وإدارة إصداراتها', anchor: 'parameterize' },
       { label: '4 قوالب لسير العمل لفرق الإنتاج', anchor: 'four_templates' },
       { label: 'أدوات بناء سير عمل الأوامر', anchor: 'tools' },
       { label: 'متى تُؤتمت مقابل البقاء يدوياً', anchor: 'when_to_automate' },
@@ -610,18 +677,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'من الأوامر إلى سير العمل القابلة للتكرار: قوالب أتمتة لفرق الإنتاج',
       description: 'تحويل الأوامر إلى سير عمل آلي مع المشغّلات وإدارة الحالة ومعالجة الأخطاء. 4 قوالب: معالجة المستندات، البحث، مراجعة الكود، الفرز.',
       datePublished: '2026-05-02',
-      dateModified: '2026-08-31',
+      dateModified: '2026-12-13',
       keywords: ['سير عمل الأوامر', 'قوالب أتمتة', 'أوامر قابلة للتكرار', 'LangChain workflow', 'n8n prompts', 'Make automation'],
       mentions: [
-        { '@type': 'Thing', name: 'GPT-6.2 Astra' },
+        { '@type': 'Thing', name: 'GPT-6.3 Astra' },
         { '@type': 'Thing', name: 'Claude Sonnet 5.5' },
-        { '@type': 'Thing', name: 'Gemini 4 Argon' },
+        { '@type': 'Thing', name: 'Gemini 4 Carbon' },
         { '@type': 'Thing', name: 'LangChain' },
         { '@type': 'Thing', name: 'n8n' },
         { '@type': 'Thing', name: 'Make' },
         { '@type': 'Thing', name: 'PromptQuorum' },
       ],
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       image: buildOgImageObject(OG_SLUG, 'ar'),
       'proficiencyLevel': 'Advanced',
@@ -630,7 +697,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         title: 'ملخص',
-        content: 'سير العمل هو أمر له مشغّل وتوجيه للمخرجات ومعالجة أخطاء — وليس مجرد أمر يُشغَّل تلقائياً. أتمت عندما يتجاوز التكرار 5 مرات في الأسبوع مع مدخلات منظمة. أربعة قوالب إنتاجية تغطي أكثر حالات الاستخدام شيوعاً.',
+        content: 'سير العمل هو أمر له مشغّل وتوجيه للمخرجات ومعالجة أخطاء — وليس مجرد أمر يُشغَّل تلقائياً. أتمت عندما يتجاوز التكرار 5 مرات في الأسبوع مع مدخلات منظمة. أربعة قوالب إنتاجية تغطي حالات استخدام شائعة.',
       },
       prompt_vs_workflow: {
         id: 'prompt_vs_workflow',
@@ -657,20 +724,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'إدارة الحالة هي كيفية نقل مخرجات خطوة إلى الخطوة التالية دون فقدان السياق. حدّد مخطط إخراج JSON عند كل حد خطوة. خزّن النتائج الوسيطة في مخزن المتغيرات. لا تمرر أبداً مخرجات النموذج الخام غير المنظمة كمدخل للخطوة التالية — حلّلها أولاً.',
         ],
         callouts: [
-          { type: 'warning', label: 'إخفاق إدارة الحالة', text: 'تمرير مخرجات النموذج الخام غير المنظمة بين الخطوات هو السبب الأكثر شيوعاً لإخفاقات سير العمل الصامتة. حدّد دائماً مخطط JSON عند كل حد خطوة وتحقق منه قبل التوجيه.' },
+          { type: 'warning', label: 'إخفاق إدارة الحالة', text: 'تمرير مخرجات النموذج الخام غير المنظمة بين الخطوات هو سبب شائع لإخفاقات سير العمل الصامتة. حدّد دائماً مخطط JSON عند كل حد خطوة وتحقق منه قبل التوجيه.' },
+        ],
+      },
+      parameterize: {
+        id: 'parameterize',
+        title: 'تحديد متغيرات قوالب الأوامر وإدارة إصداراتها',
+        content: [
+          '**لتحديد متغيرات الأمر، استبدل كل ما يتغير بين عمليات التشغيل بمتغير له اسم، وأدِر إصدارات القالب بمعزل عن سير العمل الذي يستدعيه.** عندها يمرر سير العمل القيم فقط، ويمكنك تغيير الصياغة دون إعادة بناء الأتمتة.',
+          'مثال على قالب: "استخرج الأطراف والتواريخ والمبالغ من مستند من نوع {{document_type}}. أعد JSON يطابق {{output_schema}}. المستند: {{document_text}}". يصلح قالب واحد للفواتير والعقود وأوامر الشراء لأن القيم وحدها تتغير. تختلف الصيغة حسب الأداة: يستخدم Langfuse الشكل {{variable}}، وتستخدم قوالب LangChain الشكل {variable} افتراضياً، ويملأ n8n الحقول بتعبيرات {{ }} الخاصة به.',
+          'احتفظ بنسخة واحدة من كل قالب في سجل أوامر أو مستودع Git بدل لصقه في كل سير عمل. احفظ اسم النموذج وإعداداته مع الإصدار، وانقل وسماً مثل "production" للنشر أو للتراجع، وأعد تشغيل أمثلة الاختبار قبل نقله. أما التعليمات المشتركة مثل النبرة وقواعد المخرجات فضعها في مقطع قابل لإعادة الاستخدام تشير إليه عدة قوالب.',
         ],
       },
       four_templates: {
         id: 'four_templates',
         title: '4 قوالب لسير العمل لفرق الإنتاج',
         content: [
-          '**أربعة قوالب تغطي أكثر حالات الاستخدام الإنتاجية شيوعاً: معالجة المستندات وخط أنابيب البحث ومراجعة الكود وفرز العملاء.**',
+          '**أربعة قوالب تغطي حالات استخدام إنتاجية شائعة: معالجة المستندات وخط أنابيب البحث ومراجعة الكود وفرز العملاء.**',
         ],
         numberedItems: [
-          'معالجة المستندات — المشغّل: ملف PDF جديد مرفوع ← استخراج البيانات الرئيسية (التواريخ، الأطراف، المبالغ) ← تصنيف نوع المستند ← التوجيه إلى قائمة انتظار المراجع. الأدوات: n8n + GPT-6.2 Astra. المخرجات: سجل JSON منظم مكتوب في قاعدة بيانات مشتركة.',
+          'معالجة المستندات — المشغّل: ملف PDF جديد مرفوع ← استخراج البيانات الرئيسية (التواريخ، الأطراف، المبالغ) ← تصنيف نوع المستند ← التوجيه إلى قائمة انتظار المراجع. الأدوات: n8n + GPT-6.3 Astra. المخرجات: سجل JSON منظم مكتوب في قاعدة بيانات مشتركة.',
           'خط أنابيب البحث — المشغّل: قائمة مواضيع مُرسَلة ← البحث في مصادر الويب ← تلخيص كل مصدر ← إنشاء تقرير منظم. الأدوات: LangChain + Perplexity API. المخرجات: تقرير Markdown مع الاستشهادات.',
           'حلقة مراجعة الكود — المشغّل: فتح طلب سحب ← تحليل الفروق ← إنشاء تعليقات مراجعة مصنّفة حسب الخطورة ← نشر التعليقات على طلب السحب. الأدوات: GitHub Actions + Claude Sonnet 5.5. المخرجات: تعليقات طلب السحب منشورة عبر GitHub API.',
-          'فرز العملاء — المشغّل: تذكرة دعم جديدة مستلمة ← تصنيف الخطورة (P1/P2/P3) ← التوجيه إلى القائمة الصحيحة ← إنشاء مسودة الرد الأول. الأدوات: Make + PromptQuorum. المخرجات: تذكرة مُحدَّثة بتسمية الخطورة ومسودة الرد.',
+          'فرز العملاء — المشغّل: تذكرة دعم جديدة مستلمة ← تصنيف الخطورة (P1/P2/P3) ← التوجيه إلى القائمة الصحيحة ← إنشاء مسودة الرد الأول. الأدوات: Make للتنسيق + واجهات API لمزوّدي النماذج (GPT-6.3 Astra للتصنيف وClaude Sonnet 5.5 لكتابة المسودة). المخرجات: تذكرة مُحدَّثة بتسمية الخطورة ومسودة الرد.',
         ],
       },
       tools: {
@@ -678,11 +754,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'أدوات بناء سير عمل الأوامر',
         content: [
           '**الأداة المناسبة تعتمد على ما إذا كان فريقك يفضّل الأتمتة المرئية أو خطوط الأنابيب البرمجية أو التوزيع متعدد النماذج.**',
-          'Make هو منشئ سير عمل مرئي بدون كود. التكلفة: 0 دولار لـ1,000 رصيد (credit) شهرياً، و9 دولارات شهرياً في خطة Core لـ10,000 رصيد (وخطة Pro بـ16 دولاراً للحصة نفسها). أصبح Make يحاسب بالأرصدة بدلاً من العمليات، لكن معظم إجراءات الوحدات ما زالت تستهلك رصيداً واحداً بالضبط، لذا تبقى تقديرات التكلفة لكل تشغيل كما هي. n8n مفتوح المصدر ومجاني للاستضافة الذاتية بموجب رخصة fair-code Sustainable Use؛ وتبدأ خدمة n8n Cloud المُدارة من 20 يورو شهرياً (فوترة سنوية) مقابل 2,500 تنفيذ لسير العمل. LangChain (Python وJavaScript) هو إطار عمل برمجي لبناء خطوط أنابيب أوامر متعددة الخطوات.',
-          'يضيف PromptQuorum التوزيع متعدد النماذج والمقارنة المتوازية للمخرجات بين GPT-6.2 Astra وClaude Sonnet 5.5 وGemini 4 Argon. استخدمه في أي خطوة يؤثر فيها اختيار النموذج على جودة المخرجات.',
+          'Make (سابقاً Integromat) منشئ سير عمل مرئي بدون كود. تتضمن الخطة المجانية 1,000 رصيد شهرياً مع سيناريوهين نشطين وفاصل لا يقل عن 15 دقيقة بين عمليات التشغيل. تبلغ خطة Core ‏11 دولاراً شهرياً عند الفوترة السنوية مقابل 10,000 رصيد، وخطة Pro ‏20 دولاراً، والفوترة الشهرية أعلى. عند ربط حسابك لدى مزوّد الذكاء الاصطناعي تستهلك وحدة الذكاء الاصطناعي رصيداً واحداً لكل عملية ويحاسبك المزوّد على الرموز، أما مع AI Provider الخاص بـMake فيتوقف استهلاك الأرصدة أيضاً على عدد الرموز. الأنسب لـ: الفرق غير التقنية وتكاملات CRM والبريد الإلكتروني. n8n متاح المصدر ومجاني للاستضافة الذاتية بموجب رخصة fair-code Sustainable Use؛ وتبدأ خدمة n8n Cloud المُدارة من 20 يورو شهرياً (فوترة سنوية) مقابل 2,500 تنفيذ لسير العمل. LangChain (Python وJavaScript) هو إطار عمل برمجي لبناء خطوط أنابيب أوامر متعددة الخطوات.',
+          'يضيف PromptQuorum ليس أداة لتنسيق سير العمل. استخدمه أثناء تصميم الأمر واختباره: أرسل الأمر إلى عدة نماذج بالتوازي وقارن الإجابات، ثم اربط النموذج الذي اخترته في Make أو n8n أو في الكود الخاص بك.',
         ],
         callouts: [
-          { type: 'tip', label: 'قاعدة اختيار الأداة', text: 'ابدأ بـMake أو n8n للتنسيق وأضف PromptQuorum في أي خطوة تحتاج فيها إلى مقارنة مخرجات النماذج أو التوزيع على أفضل نموذج.' },
+          { type: 'tip', label: 'قاعدة اختيار الأداة', text: 'ابدأ بـMake أو n8n للتنسيق. قبل ربط أي خطوة، قارن مخرجات النماذج لهذا الأمر، مثلاً في PromptQuorum، ثم استدعِ النموذج المختار من سير العمل.' },
         ],
       },
       when_to_automate: {
@@ -691,7 +767,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**أتمت سير عمل الأوامر عندما: يتجاوز التكرار 5 مرات في الأسبوع، والمدخلات منظمة ومتوقعة، وتُوجَّه المخرجات إلى خطوة تالية محددة في كل مرة.** يجب أن تصح الشروط الثلاثة حتى تكون الأتمتة مجدية.',
           'ابقَ يدوياً عندما تتباين المدخلات بشكل غير متوقع، عندما يكون الحكم البشري مطلوباً في كل حالة وليس فقط في الحالات الحافة، أو عندما يكون الحجم الحالي أقل من 5 مرات في الأسبوع.',
-          'الفئة الثالثة هي الهجين: أتمت الخطوات المنظمة (استخراج البيانات والتصنيف والتوجيه) وأبقِ خطوة الحكم يدوية (الموافقة النهائية وقرارات التصعيد). معظم فرق الإنتاج تصل إلى هذا الوضع — 70-80% أتمتة، 20-30% مراجعة بشرية في الحالات الحافة.',
+          'الفئة الثالثة هي الهجين: أتمت الخطوات المنظمة (استخراج البيانات والتصنيف والتوجيه) وأبقِ خطوة الحكم يدوية (الموافقة النهائية وقرارات التصعيد). ثم يراجع البشر الحالات الحافة.',
         ],
       },
       common_mistakes: {
@@ -700,7 +776,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           { mistake: 'بناء سير العمل قبل التحقق من الأمر', problem: 'إذا فشل الأمر الأساسي، يُضخّم سير العمل الإخفاق على نطاق واسع', fix: 'اختبر وتحقق من الأمر الأساسي على 10 أمثلة حقيقية أو أكثر قبل ربطه بسير العمل' },
           { mistake: 'لا توجد معالجة أخطاء أو مسار احتياطي', problem: 'عندما يُرجع النموذج مخرجات غير متوقعة، يفشل سير العمل بصمت أو ينتج بيانات تالفة في المراحل التالية', fix: 'أضف دائماً خطوة التحقق من المخرجات ومساراً احتياطياً (قائمة انتظار المراجعة البشرية أو إعادة المحاولة بنموذج بديل)' },
-          { mistake: 'سير عمل بنموذج واحد بدون تحويل عند الإخفاق', problem: 'إذا انقطع API النموذج الأساسي، يتوقف سير العمل بأكمله', fix: 'صمّم سير العمل مع مسار نموذج احتياطي. يجعل التوزيع متعدد النماذج في PromptQuorum ذلك بسيطاً.' },
+          { mistake: 'سير عمل بنموذج واحد بدون تحويل عند الإخفاق', problem: 'إذا انقطع API النموذج الأساسي، يتوقف سير العمل بأكمله', fix: 'صمّم مساراً احتياطياً إلى نموذج أو مزوّد ثانٍ، واختبر ذلك النموذج أولاً على الأمثلة نفسها.' },
           { mistake: 'لا مراقبة لسير العمل الآلي', problem: 'سير العمل يعمل بصمت — لا تعلم أن جودة المخرجات تتدهور حتى تتراكم الأضرار في المراحل التالية', fix: 'سجّل معدل النجاح لكل تشغيل. أنشئ تنبيهات لانخفاضات الجودة >5% من أسبوع لآخر.' },
         ],
       },
@@ -711,7 +787,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'أتمت عندما يكون التكرار >5/أسبوع والمدخلات منظمة والمخرجات توجَّه دائماً للخطوة التالية ذاتها',
           'ثلاثة أنواع للمشغّلات: قائم على الأحداث (webhook/رفع)، قائم على الجدول (cron)، قائم على العتبة (مقياس)',
           'حدّد مخطط إخراج JSON عند كل حد خطوة — لا تمرر نصاً غير منظم بين الخطوات',
-          '4 قوالب إنتاجية: معالجة المستندات (n8n + GPT-6.2 Astra)، البحث (LangChain + Perplexity)، مراجعة الكود (GitHub Actions + Claude Sonnet 5.5)، فرز العملاء (Make + PromptQuorum)',
+          '4 قوالب إنتاجية: معالجة المستندات (n8n + GPT-6.3 Astra)، البحث (LangChain + Perplexity)، مراجعة الكود (GitHub Actions + Claude Sonnet 5.5)، فرز العملاء (Make + واجهات API للنماذج)',
+          'الحل الهجين شائع: أتمت الخطوات المنظمة واترك الحالات الحافة لمراجعة بشرية',
         ],
       },
       faq: {
@@ -719,10 +796,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
           { q: 'ما هو سير العمل القابل للتكرار؟', a: 'سير العمل القابل للتكرار هو عملية قائمة على الأوامر تعمل تلقائياً عند تحقق شرط تشغيل محدد، وتوجّه المخرجات إلى الخطوة التالية، وتعالج الأخطاء دون تدخل بشري. خلافاً للأمر الفردي، لا يحتاج سير العمل إلى إنسان يقرر متى يشغّله أو ماذا يفعل بالنتيجة.' },
-          { q: 'ما هي أفضل الأدوات لبناء سير عمل الأوامر؟', a: 'n8n هو الأفضل لسير العمل مفتوح المصدر المستضاف ذاتياً — مجاني بموجب رخصة fair-code، وتبدأ خدمة n8n Cloud المُدارة من 20 يورو شهرياً. وMake (سابقاً Integromat) هو الأفضل لسير العمل المرئي بدون كود: 0 دولار لـ1,000 رصيد شهرياً، و9 دولارات شهرياً لـ10,000 رصيد. وLangChain هو الأفضل لخطوط الأنابيب البرمجية بلغة Python أو JavaScript مع تحكم كامل. ويضيف PromptQuorum التوزيع متعدد النماذج والمقارنة بين GPT-6.2 Astra وClaude Sonnet 5.5 وGemini 4 Argon.' },
+          { q: 'ما هي أفضل الأدوات لبناء سير عمل الأوامر؟', a: 'يناسب n8n سير العمل المستضاف ذاتياً مع إتاحة الكود المصدري (الاستضافة الذاتية مجانية بموجب رخصة Sustainable Use، وتبدأ n8n Cloud من 20 يورو شهرياً بفوترة سنوية). ويناسب Make (سابقاً Integromat) سير العمل المرئي بدون كود: خطة مجانية بـ1,000 رصيد شهرياً، وخطة Core من 11 دولاراً شهرياً بفوترة سنوية مقابل 10,000 رصيد. ويناسب LangChain خطوط الأنابيب بلغة Python أو JavaScript مع تحكم كامل في الكود. أما PromptQuorum فيساعد على مقارنة النماذج جنباً إلى جنب أثناء تصميم الأمر، ولا يشغّل الأتمتة.' },
           { q: 'ما هو هيكل سير العمل الأدنى القابل للتطبيق؟', a: 'لسير العمل الأدنى 4 مكونات: مشغّل، خطوة تنفيذ الأمر، خطوة التحقق من المخرجات، وخطوة التوجيه. أضف إدارة الحالة ومعالجة الأخطاء مع نمو التعقيد.' },
           { q: 'كيف أختار بين Make وn8n وLangChain؟', a: 'استخدم Make للفرق التي تحتاج إلى واجهة مرئية بدون كود. استخدم n8n للفرق التي تريد التحكم في الاستضافة الذاتية. استخدم LangChain للمطورين الذين يبنون سلاسل متعددة الخطوات المعقدة بPython أو JavaScript.' },
           { q: 'متى يجب أتمتة سير عمل الأوامر مقابل الإبقاء عليه يدوياً؟', a: 'أتمت عندما يُشغَّل الأمر أكثر من 5 مرات أسبوعياً والمدخلات متوقعة والمخرجات تُغذّي نظاماً آخر مباشرة. أبقِ يدوياً عندما تكون المدخلات متباينة جداً أو تؤثر المخرجات على قرارات لا يمكن التراجع عنها.' },
+          { q: 'كيف أحدد متغيرات قوالب الأوامر وأدير إصداراتها عبر عدة مسارات عمل؟', a: 'استبدل كل قيمة متغيرة بمتغير له اسم مثل {{document_type}}، واحتفظ بنسخة واحدة من القالب في سجل أوامر أو في Git. امنح كل تغيير إصداراً جديداً مع إعدادات النموذج، واجعل مسارات العمل تحمّل الإصدار الموسوم للإنتاج. وللتراجع أعد الوسم إلى الإصدار السابق.' },
+          { q: 'كيف أحوّل أمراً أكرره كل أسبوع إلى أتمتة؟', a: 'احفظ الأمر قالباً بمتغيرات واختبره على أمثلة حقيقية وحدد صيغة المخرجات. ثم اختر المشغّل (جدول زمني أو حدث مثل ملف جديد)، واستدعِ النموذج من أداة الأتمتة، وتحقق من المخرجات، وأرسل حالات الإخفاق إلى شخص لمراجعتها.' },
         ],
       },
       related_reading: {
@@ -742,9 +821,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'n8n Documentation', url: 'https://docs.n8n.io' },
           { title: 'Make (Integromat) Documentation', url: 'https://www.make.com/en/help' },
-          { title: 'LangChain Documentation', url: 'https://python.langchain.com/docs' },
+          { title: 'LangChain Documentation', url: 'https://docs.langchain.com' },
           { title: 'Make Pricing', url: 'https://www.make.com/en/pricing' },
           { title: 'n8n Pricing', url: 'https://n8n.io/pricing/' },
+          { title: 'Langfuse: Prompt management at scale', url: 'https://langfuse.com/resources/engineering/prompt-management-at-scale' },
+          { title: 'AWS Generative AI Lens: Implement prompt template management', url: 'https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html' },
+          { title: 'Make Help: Credits', url: 'https://help.make.com/credits' },
+          { title: 'n8n License', url: 'https://github.com/n8n-io/n8n/blob/master/LICENSE.md' },
+          { title: 'LangGraph Persistence', url: 'https://docs.langchain.com/oss/python/langgraph/persistence' },
+          { title: 'Anthropic: Building effective agents', url: 'https://www.anthropic.com/engineering/building-effective-agents' },
+          { title: 'OpenAI Models', url: 'https://developers.openai.com/api/docs/models' },
+          { title: 'Claude Models Overview', url: 'https://platform.claude.com/docs/en/about-claude/models/overview' },
+          { title: 'Google Gemini Models', url: 'https://ai.google.dev/gemini-api/docs/models' },
         ],
       },
     },
@@ -752,7 +840,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
   pt: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
+    next_refresh_due: '2027-06-01',
     theme: 'Workflows & Automação',
     designSkin: 'hub',
     heroImage: '/images/prompts-to-repeatable-workflows-overview-hero-pt.webp',
@@ -760,10 +848,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
     seoTitle: 'Prompts a fluxos de trabalho repetíveis: 4 modelos',
     intro: 'Um único prompt executado apenas quando alguém se lembra de rodá-lo não é um sistema — é uma tarefa. Este guia mostra como transformar prompts em fluxos de trabalho repetíveis com condições de acionamento definidas, gerenciamento de estado e quatro modelos prontos para produção que cobrem processamento de documentos, pipelines de pesquisa, revisão de código e triagem de clientes.',
     metaDescription: 'Converta prompts em fluxos automatizados: acionadores, estado e tratamento de erros. 4 modelos: documentos, pesquisa, revisão de código e triagem.',
-    ogDescription: '4 modelos de fluxos de trabalho em produção: processamento de documentos (n8n + GPT), pesquisa (LangChain), revisão de código (GitHub Actions + Claude), triagem (Make + PromptQuorum).',
+    ogDescription: '4 modelos de fluxos de trabalho em produção: processamento de documentos (n8n + GPT), pesquisa (LangChain), revisão de código (GitHub Actions + Claude), triagem (Make + APIs de modelos).',
     twitterDescription: 'Um prompt executado manualmente é uma tarefa. Um prompt com acionador, roteamento e tratamento de erros é um fluxo de trabalho. 4 modelos de produção.',
     publishDate: '2026-05-02',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '11 min de leitura',
     educationalLevel: 'Advanced',
     primaryTerm: 'Fluxos de trabalho de prompts repetíveis',
@@ -771,14 +859,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
     quickFacts: [
       'Automatize quando a frequência ultrapassar 5 execuções por semana com entradas estruturadas',
       '3 tipos de acionadores: baseado em eventos (webhook), baseado em agendamento (cron), baseado em limiar (métrica)',
-      'Make custa $0 por 1.000 créditos/mês e $9/mês por 10.000 créditos (cobrado em USD); n8n auto-hospedado continua gratuito',
+      'Make custa $0 por 1.000 créditos/mês; o Core, $11/mês na cobrança anual para 10.000 créditos (em USD); n8n auto-hospedado continua gratuito',
       'Schema de saída JSON é obrigatório em cada limite de etapa — nunca passe texto sem estrutura',
-      'A maioria das equipes de produção alcança 70–80% de automação com 20–30% de revisão humana em casos limite',
+      'O híbrido é comum: automatize as etapas estruturadas e mantenha revisão humana nos casos limite',
       '4 modelos: processamento de documentos, pipeline de pesquisa, revisão de código, triagem de clientes',
     ],
     toc: [
       { label: 'A diferença entre um prompt e um fluxo de trabalho', anchor: 'prompt_vs_workflow' },
       { label: 'Condições de acionamento e gerenciamento de estado', anchor: 'triggering' },
+      { label: 'Parametrizar e versionar modelos de prompt', anchor: 'parameterize' },
       { label: '4 modelos de fluxos de trabalho para equipes de produção', anchor: 'four_templates' },
       { label: 'Ferramentas para construir fluxos de trabalho de prompts', anchor: 'tools' },
       { label: 'Quando automatizar vs manter manual', anchor: 'when_to_automate' },
@@ -795,18 +884,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'De prompts a fluxos de trabalho repetíveis: modelos de automação para equipes em produção',
       description: 'Converta prompts em fluxos de trabalho automatizados com acionadores, gerenciamento de estado e tratamento de erros. 4 modelos: processamento de documentos, pesquisa, revisão de código, triagem.',
       datePublished: '2026-05-02',
-      dateModified: '2026-08-31',
+      dateModified: '2026-12-13',
       keywords: ['fluxos de trabalho de prompts', 'modelos de automação', 'prompts repetíveis', 'LangChain workflow', 'n8n prompts', 'Make automação'],
       mentions: [
-        { '@type': 'Thing', name: 'GPT-6.2 Astra' },
+        { '@type': 'Thing', name: 'GPT-6.3 Astra' },
         { '@type': 'Thing', name: 'Claude Sonnet 5.5' },
-        { '@type': 'Thing', name: 'Gemini 4 Argon' },
+        { '@type': 'Thing', name: 'Gemini 4 Carbon' },
         { '@type': 'Thing', name: 'LangChain' },
         { '@type': 'Thing', name: 'n8n' },
         { '@type': 'Thing', name: 'Make' },
         { '@type': 'Thing', name: 'PromptQuorum' },
       ],
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       image: buildOgImageObject(OG_SLUG, 'pt'),
       'proficiencyLevel': 'Advanced',
@@ -815,7 +904,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         title: 'TL;DR',
-        content: 'Um fluxo de trabalho é um prompt com um acionador, roteamento de saída e tratamento de erros — não apenas um prompt executado automaticamente. Automatize quando a frequência ultrapassar 5 execuções por semana com entradas estruturadas. Quatro modelos de produção cobrem os casos de uso mais comuns.',
+        content: 'Um fluxo de trabalho é um prompt com um acionador, roteamento de saída e tratamento de erros — não apenas um prompt executado automaticamente. Automatize quando a frequência ultrapassar 5 execuções por semana com entradas estruturadas. Quatro modelos de produção cobrem casos de uso comuns.',
       },
       prompt_vs_workflow: {
         id: 'prompt_vs_workflow',
@@ -842,20 +931,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'O gerenciamento de estado é como a saída de uma etapa é passada para a próxima sem perder o contexto. Defina um schema de saída JSON em cada limite de etapa. Armazene resultados intermediários em um repositório de variáveis. Nunca passe a saída bruta do modelo sem estrutura como entrada para a próxima etapa — analise primeiro.',
         ],
         callouts: [
-          { type: 'warning', label: 'Falha no gerenciamento de estado', text: 'Passar saída do modelo sem estrutura entre etapas é a causa mais comum de falhas silenciosas em fluxos de trabalho. Sempre defina um schema JSON em cada limite de etapa e valide antes de rotear.' },
+          { type: 'warning', label: 'Falha no gerenciamento de estado', text: 'Passar saída do modelo sem estrutura entre etapas é uma causa frequente de falhas silenciosas em fluxos de trabalho. Sempre defina um schema JSON em cada limite de etapa e valide antes de rotear.' },
+        ],
+      },
+      parameterize: {
+        id: 'parameterize',
+        title: 'Parametrizar e versionar modelos de prompt',
+        content: [
+          '**Para parametrizar um prompt, troque tudo o que muda entre execuções por variáveis nomeadas e versione o modelo separadamente do fluxo que o chama.** O fluxo passa apenas os valores, e você pode mudar o texto sem reconstruir a automação.',
+          'Modelo de exemplo: "Extraia partes, datas e valores deste documento do tipo {{document_type}}. Retorne um JSON compatível com {{output_schema}}. Documento: {{document_text}}". Um único modelo atende notas fiscais, contratos e pedidos de compra, porque só os valores mudam. A sintaxe depende da ferramenta: o Langfuse usa {{variable}}, os modelos de prompt do LangChain usam {variable} por padrão e o n8n preenche campos com as próprias expressões {{ }}.',
+          'Mantenha uma única cópia de cada modelo em um registro de prompts ou repositório Git, em vez de colá-lo em cada fluxo. Guarde com a versão o nome do modelo de IA e as configurações, mova um rótulo como "production" para publicar ou reverter e rode seus exemplos de teste antes de movê-lo. Instruções comuns, como tom ou regras de saída, ficam em um bloco reutilizável referenciado por vários modelos.',
         ],
       },
       four_templates: {
         id: 'four_templates',
         title: '4 modelos de fluxos de trabalho para equipes de produção',
         content: [
-          '**Quatro modelos cobrem os casos de uso de produção mais comuns: processamento de documentos, pipeline de pesquisa, revisão de código e triagem de clientes.**',
+          '**Quatro modelos cobrem casos de uso comuns em produção: processamento de documentos, pipeline de pesquisa, revisão de código e triagem de clientes.**',
         ],
         numberedItems: [
-          'Processamento de documentos — acionador: novo PDF carregado → extrair dados principais (datas, partes, valores) → classificar tipo de documento → rotear para a fila do revisor designado. Ferramentas: n8n para orquestração + GPT-6.2 Astra para extração e classificação. Saída: registro JSON estruturado gravado em um banco de dados compartilhado.',
+          'Processamento de documentos — acionador: novo PDF carregado → extrair dados principais (datas, partes, valores) → classificar tipo de documento → rotear para a fila do revisor designado. Ferramentas: n8n para orquestração + GPT-6.3 Astra para extração e classificação. Saída: registro JSON estruturado gravado em um banco de dados compartilhado.',
           'Pipeline de pesquisa — acionador: lista de tópicos enviada → pesquisar fontes na web → resumir cada fonte → sintetizar em um relatório estruturado. Ferramentas: LangChain para orquestração de múltiplas etapas + API do Perplexity para pesquisa na web. Saída: relatório markdown com citações, armazenado em uma pasta compartilhada.',
           'Loop de revisão de código — acionador: pull request aberto → analisar diff → gerar comentários de revisão inline categorizados por severidade → publicar comentários no PR. Ferramentas: GitHub Actions para o acionador + Claude Sonnet 5.5 para análise do diff. Saída: comentários de PR publicados via API do GitHub.',
-          'Triagem de clientes — acionador: novo ticket de suporte recebido → classificar severidade (P1/P2/P3) → rotear para a fila correta → gerar um rascunho de primeira resposta. Ferramentas: Make para orquestração + PromptQuorum para despacho multi-modelo (despacha para GPT-6.2 Astra para classificação, Claude Sonnet 5.5 para geração de rascunho). Saída: ticket atualizado com rótulo de severidade e resposta em rascunho.',
+          'Triagem de clientes — acionador: novo ticket de suporte recebido → classificar severidade (P1/P2/P3) → rotear para a fila correta → gerar um rascunho de primeira resposta. Ferramentas: Make para orquestração + as APIs dos provedores de modelos (GPT-6.3 Astra para classificação, Claude Sonnet 5.5 para o rascunho). Saída: ticket atualizado com rótulo de severidade e resposta em rascunho.',
         ],
       },
       tools: {
@@ -863,11 +961,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Ferramentas para construir fluxos de trabalho de prompts',
         content: [
           '**A ferramenta certa depende de se sua equipe prefere automação visual, pipelines code-first ou despacho multi-modelo.**',
-          'Make (anteriormente Integromat) é um construtor de fluxos de trabalho visual sem código. Custo: $0 para até 1.000 créditos/mês e $9/mês no plano Core para 10.000 créditos (o Pro custa $16 pela mesma cota) — a Make cobra em dólar, então some IOF e variação cambial na conta. A Make agora fatura em créditos em vez de operações, mas a maioria das ações de módulo ainda consome exatamente um crédito, então suas estimativas de custo por execução continuam válidas. Melhor para: equipes não técnicas, integrações de CRM e e-mail, pipelines de ação-acionador simples. n8n é open-source e gratuito para auto-hospedar sob a licença fair-code Sustainable Use; o n8n Cloud gerenciado começa em 20 €/mês (cobrança anual) para 2.500 execuções de fluxo. LangChain (Python e JavaScript) é um framework code-first para construir pipelines de prompts de múltiplas etapas com memória, agentes e uso de ferramentas.',
-          'PromptQuorum adiciona despacho multi-modelo e comparação de saídas em paralelo entre GPT-6.2 Astra, Claude Sonnet 5.5 e Gemini 4 Argon — use-o em qualquer etapa onde a seleção do modelo afeta a qualidade da saída.',
+          'Make (anteriormente Integromat) é um construtor visual de fluxos de trabalho sem código. O plano Free inclui 1.000 créditos/mês com dois cenários ativos e intervalo mínimo de 15 minutos entre execuções. O Core custa $11/mês na cobrança anual para 10.000 créditos e o Pro, $20; a cobrança mensal sai mais cara. A Make cobra em dólar, então some IOF e variação cambial. Com a sua própria conexão ao provedor de IA, um módulo de IA consome um crédito por operação e o provedor cobra os tokens; no AI Provider da Make, os créditos também dependem dos tokens. Melhor para: equipes não técnicas, integrações de CRM e e-mail, pipelines simples de acionador e ação. n8n tem código-fonte disponível e é gratuito para auto-hospedar sob a licença fair-code Sustainable Use; o n8n Cloud gerenciado começa em 20 €/mês (cobrança anual) para 2.500 execuções de fluxo. LangChain (Python e JavaScript) é um framework code-first para construir pipelines de prompts de múltiplas etapas com memória, agentes e uso de ferramentas.',
+          'O PromptQuorum não é um orquestrador de fluxos de trabalho. Use-o enquanto projeta e testa um prompt: envie o prompt em paralelo a vários modelos, compare as respostas e depois conecte o modelo escolhido ao Make, ao n8n ou ao seu próprio código.',
         ],
         callouts: [
-          { type: 'tip', label: 'Regra de seleção de ferramenta', text: 'Comece com Make ou n8n para orquestração e adicione PromptQuorum em qualquer etapa onde você precisa comparar saídas de modelos ou despachar para o melhor modelo.' },
+          { type: 'tip', label: 'Regra de seleção de ferramenta', text: 'Comece com Make ou n8n para a orquestração. Antes de conectar uma etapa, compare as saídas dos modelos para esse prompt, por exemplo no PromptQuorum, e depois chame o modelo escolhido a partir do fluxo.' },
         ],
       },
       when_to_automate: {
@@ -876,7 +974,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Automatize um fluxo de trabalho de prompts quando: a frequência ultrapassar 5 execuções por semana, as entradas forem estruturadas e previsíveis, e a saída for roteada para uma próxima etapa definida a cada vez.** As três condições devem ser verdadeiras para que a automação seja rentável.',
           'Mantenha manual quando as entradas variam de forma imprevisível, quando o julgamento humano é necessário em cada caso em vez de apenas em casos limite, ou quando o volume atual está abaixo de 5 execuções por semana.',
-          'Uma terceira categoria é híbrida: automatize as etapas estruturadas (extração de dados, classificação, roteamento) e mantenha a etapa de julgamento manual (aprovação final, decisão de escalonamento). A maioria das equipes de produção chega aqui — 70–80% automatizado, 20–30% de revisão humana em casos limite.',
+          'Uma terceira categoria é híbrida: automatize as etapas estruturadas (extração de dados, classificação, roteamento) e mantenha a etapa de julgamento manual (aprovação final, decisão de escalonamento). Depois, pessoas revisam os casos limite.',
         ],
       },
       common_mistakes: {
@@ -885,7 +983,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           { mistake: 'Construir fluxos de trabalho antes de validar o prompt', problem: 'Se o prompt subjacente falha, o fluxo de trabalho amplifica a falha em escala', fix: 'Teste e valide o prompt principal em 10+ exemplos reais antes de conectá-lo a um fluxo de trabalho' },
           { mistake: 'Sem tratamento de erros nem rota de fallback', problem: 'Quando o modelo retorna uma saída inesperada, o fluxo de trabalho falha silenciosamente ou produz dados corrompidos nas etapas seguintes', fix: 'Sempre adicione uma etapa de validação de saída e uma rota de fallback (fila de revisão humana ou nova tentativa com modelo alternativo)' },
-          { mistake: 'Fluxo de trabalho de modelo único sem failover', problem: 'Se a API do modelo principal estiver indisponível, todo o fluxo de trabalho para', fix: 'Projete fluxos de trabalho com uma rota de modelo de backup. O despacho multi-modelo do PromptQuorum torna isso simples.' },
+          { mistake: 'Fluxo de trabalho de modelo único sem failover', problem: 'Se a API do modelo principal estiver indisponível, todo o fluxo de trabalho para', fix: 'Crie uma rota de fallback para um segundo modelo ou provedor e teste esse modelo antes com os mesmos exemplos.' },
           { mistake: 'Sem monitoramento em fluxos de trabalho automatizados', problem: 'Os fluxos de trabalho são executados silenciosamente — você não sabe que a qualidade da saída está se degradando até que o dano nas etapas seguintes se acumule', fix: 'Registre a taxa de aprovação por execução. Alerte sobre quedas de qualidade >5% semana a semana.' },
         ],
       },
@@ -896,7 +994,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Automatize quando a frequência >5/semana, as entradas são estruturadas e a saída sempre é roteada para a mesma próxima etapa',
           'Três tipos de acionadores: baseado em eventos (webhook/upload), baseado em agendamento (cron), baseado em limiar (métrica)',
           'Defina um schema de saída JSON em cada limite de etapa — nunca passe texto sem estrutura entre etapas',
-          '4 modelos de produção: processamento de documentos (n8n + GPT-6.2 Astra), pesquisa (LangChain + Perplexity), revisão de código (GitHub Actions + Claude Sonnet 5.5), triagem de clientes (Make + PromptQuorum)',
+          '4 modelos de produção: processamento de documentos (n8n + GPT-6.3 Astra), pesquisa (LangChain + Perplexity), revisão de código (GitHub Actions + Claude Sonnet 5.5), triagem de clientes (Make + APIs de modelos)',
+          'O híbrido é comum: automatize as etapas estruturadas e mantenha revisão humana nos casos limite',
         ],
       },
       faq: {
@@ -904,10 +1003,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
           { q: 'O que é um fluxo de trabalho de prompts repetível?', a: 'Um fluxo de trabalho de prompts repetível é um processo baseado em prompts que é executado automaticamente quando uma condição de acionamento definida é satisfeita, roteia a saída para a próxima etapa e trata erros sem intervenção manual. Diferente de um prompt único, um fluxo de trabalho não exige que um humano decida quando executá-lo ou o que fazer com o resultado.' },
-          { q: 'Quais ferramentas são melhores para construir fluxos de trabalho de prompts?', a: 'O n8n é a melhor opção para fluxos open-source auto-hospedados — gratuito sob a licença fair-code, com o n8n Cloud gerenciado a partir de 20 €/mês. A Make (anteriormente Integromat) é a melhor opção para fluxos visuais sem código: $0 por 1.000 créditos/mês e $9/mês por 10.000 créditos, cobrados em dólar. O LangChain é a melhor opção para pipelines em código Python ou JavaScript com controle total. O PromptQuorum adiciona despacho multi-modelo e comparação entre GPT-6.2 Astra, Claude Sonnet 5.5 e Gemini 4 Argon.' },
+          { q: 'Quais ferramentas são melhores para construir fluxos de trabalho de prompts?', a: 'O n8n atende fluxos auto-hospedados com código-fonte disponível (auto-hospedar é gratuito sob a Sustainable Use License; o n8n Cloud começa em 20 €/mês na cobrança anual). A Make (anteriormente Integromat) atende fluxos visuais sem código: plano Free com 1.000 créditos/mês e Core a partir de $11/mês na cobrança anual para 10.000 créditos, cobrados em dólar. O LangChain atende pipelines em Python ou JavaScript com controle total no código. O PromptQuorum ajuda a comparar modelos lado a lado enquanto você projeta um prompt; ele não executa a automação.' },
           { q: 'Qual é a estrutura mínima viável de um fluxo de trabalho?', a: 'Um fluxo de trabalho mínimo tem 4 componentes: um acionador (agendado, orientado por eventos ou chamada de API), uma etapa de execução do prompt (chama a API LLM com o prompt formatado), uma etapa de validação de saída (verifica requisitos de formato e qualidade) e uma etapa de roteamento (envia a saída para o próximo sistema ou marca para revisão humana).' },
           { q: 'Como escolher entre Make, n8n e LangChain para fluxos de trabalho de prompts?', a: 'Use Make para equipes que precisam de uma interface visual sem código com 1.000+ integrações de aplicativos. Use n8n para equipes que querem controle auto-hospedado e acesso ao código-fonte. Use LangChain para desenvolvedores que constroem cadeias complexas de múltiplas etapas com memória, recuperação e uso de ferramentas em Python ou JavaScript.' },
           { q: 'Quando devo automatizar um fluxo de trabalho de prompts vs manter manual?', a: 'Automatize quando: o prompt é executado mais de 5 vezes por semana, as entradas seguem um formato previsível, a saída se alimenta diretamente de outro sistema e a taxa de aprovação em um conjunto de testes supera 90%. Mantenha manual quando: as entradas são muito variadas, a tarefa requer julgamento que não pode ser pontuado automaticamente, ou a saída afeta decisões irreversíveis (legais, financeiras, médicas).' },
+          { q: 'Como parametrizar e versionar modelos de prompt entre fluxos de trabalho?', a: 'Troque cada valor variável por uma variável nomeada, como {{document_type}}, e mantenha uma única cópia do modelo em um registro de prompts ou no Git. Cada alteração gera uma nova versão com as configurações do modelo de IA, e os fluxos carregam a versão rotulada para produção. Para reverter, volte o rótulo à versão anterior.' },
+          { q: 'Como transformar em automação um prompt que repito toda semana?', a: 'Salve o prompt como modelo com variáveis, teste com exemplos reais e defina o formato de saída. Depois escolha o acionador (um agendamento ou um evento, como um arquivo novo), chame o modelo de IA pela sua ferramenta de automação, valide a saída e envie as falhas para revisão humana.' },
         ],
       },
       related_reading: {
@@ -927,9 +1028,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'n8n Documentation', url: 'https://docs.n8n.io' },
           { title: 'Make (Integromat) Documentation', url: 'https://www.make.com/en/help' },
-          { title: 'LangChain Documentation', url: 'https://python.langchain.com/docs' },
+          { title: 'LangChain Documentation', url: 'https://docs.langchain.com' },
           { title: 'Make Pricing', url: 'https://www.make.com/en/pricing' },
           { title: 'n8n Pricing', url: 'https://n8n.io/pricing/' },
+          { title: 'Langfuse: Prompt management at scale', url: 'https://langfuse.com/resources/engineering/prompt-management-at-scale' },
+          { title: 'AWS Generative AI Lens: Implement prompt template management', url: 'https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html' },
+          { title: 'Make Help: Credits', url: 'https://help.make.com/credits' },
+          { title: 'n8n License', url: 'https://github.com/n8n-io/n8n/blob/master/LICENSE.md' },
+          { title: 'LangGraph Persistence', url: 'https://docs.langchain.com/oss/python/langgraph/persistence' },
+          { title: 'Anthropic: Building effective agents', url: 'https://www.anthropic.com/engineering/building-effective-agents' },
+          { title: 'OpenAI Models', url: 'https://developers.openai.com/api/docs/models' },
+          { title: 'Claude Models Overview', url: 'https://platform.claude.com/docs/en/about-claude/models/overview' },
+          { title: 'Google Gemini Models', url: 'https://ai.google.dev/gemini-api/docs/models' },
         ],
       },
     },
@@ -937,7 +1047,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
   fr: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
+    next_refresh_due: '2027-06-01',
     theme: 'Workflows & Automatisation',
     designSkin: 'hub',
     heroImage: '/images/prompts-to-repeatable-workflows-overview-hero-fr.webp',
@@ -945,10 +1055,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
     seoTitle: 'Prompts vers workflows répétables : modèles d\'automatisation',
     intro: 'Un prompt unique exécuté uniquement quand quelqu\'un s\'en souvient n\'est pas un système — c\'est une tâche. Ce guide explique comment convertir des prompts en workflows répétables avec des conditions de déclenchement définies, une gestion d\'état, et quatre modèles prêts pour la production.',
     metaDescription: 'Convertir des prompts en workflows automatisés avec déclencheurs, gestion d\'état et gestion des erreurs. 4 modèles : traitement de documents, recherche, revue de code, triage.',
-    ogDescription: '4 modèles de workflows de production : traitement de documents (n8n + GPT), recherche (LangChain), revue de code (GitHub Actions + Claude), triage (Make + PromptQuorum).',
+    ogDescription: '4 modèles de workflows de production : traitement de documents (n8n + GPT), recherche (LangChain), revue de code (GitHub Actions + Claude), triage (Make + API des modèles).',
     twitterDescription: 'Un prompt exécuté manuellement est une tâche. Un prompt avec déclencheur, routage et gestion des erreurs est un workflow. 4 modèles de production.',
     publishDate: '2026-05-02',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '11 min de lecture',
     educationalLevel: 'Advanced',
     primaryTerm: 'Workflows de prompts répétables',
@@ -956,14 +1066,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
     quickFacts: [
       'Automatisez quand la fréquence dépasse 5 exécutions par semaine avec des entrées structurées',
       '3 types de déclencheurs : événementiel (webhook), planifié (cron), par seuil (métrique)',
-      'Make coûte 0 $ pour 1 000 crédits/mois et 9 $/mois pour 10 000 crédits ; n8n auto-hébergé reste gratuit',
+      'Make : 0 $ pour 1 000 crédits/mois, Core 11 $/mois en facturation annuelle pour 10 000 crédits ; n8n auto-hébergé reste gratuit',
       'Schéma de sortie JSON requis à chaque frontière d\'étape — ne jamais passer de texte brut',
-      'La plupart des équipes atteignent 70–80 % d\'automatisation avec 20–30 % de révision humaine',
+      'L\'hybride est courant : automatisez les étapes structurées et gardez une revue humaine pour les cas limites',
       '4 modèles : traitement de documents, pipeline de recherche, revue de code, triage client',
     ],
     toc: [
       { label: 'La différence entre un prompt et un workflow', anchor: 'prompt_vs_workflow' },
       { label: 'Conditions de déclenchement et gestion de l\'état', anchor: 'triggering' },
+      { label: 'Paramétrer et versionner les modèles de prompt', anchor: 'parameterize' },
       { label: '4 modèles de workflows pour les équipes en production', anchor: 'four_templates' },
       { label: 'Outils pour créer des workflows de prompts', anchor: 'tools' },
       { label: 'Quand automatiser vs rester manuel', anchor: 'when_to_automate' },
@@ -980,18 +1091,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'Des prompts aux workflows répétables : modèles d\'automatisation pour les équipes en production',
       description: 'Convertir des prompts en workflows automatisés avec déclencheurs, gestion d\'état et gestion des erreurs. 4 modèles : traitement de documents, recherche, revue de code, triage.',
       datePublished: '2026-05-02',
-      dateModified: '2026-08-31',
+      dateModified: '2026-12-13',
       keywords: ['workflows de prompts', 'automatisation', 'prompts répétables', 'LangChain workflow', 'n8n prompts', 'Make automatisation'],
       mentions: [
-        { '@type': 'Thing', name: 'GPT-6.2 Astra' },
+        { '@type': 'Thing', name: 'GPT-6.3 Astra' },
         { '@type': 'Thing', name: 'Claude Sonnet 5.5' },
-        { '@type': 'Thing', name: 'Gemini 4 Argon' },
+        { '@type': 'Thing', name: 'Gemini 4 Carbon' },
         { '@type': 'Thing', name: 'LangChain' },
         { '@type': 'Thing', name: 'n8n' },
         { '@type': 'Thing', name: 'Make' },
         { '@type': 'Thing', name: 'PromptQuorum' },
       ],
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
       image: buildOgImageObject(OG_SLUG, 'fr'),
       'proficiencyLevel': 'Advanced',
@@ -1000,7 +1111,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         title: 'En bref',
-        content: 'Un workflow est un prompt avec un déclencheur, un routage de sortie et une gestion des erreurs — pas seulement un prompt exécuté automatiquement. Automatisez quand la fréquence dépasse 5 exécutions par semaine avec des entrées structurées. Quatre modèles de production couvrent les cas d\'usage les plus courants.',
+        content: 'Un workflow est un prompt avec un déclencheur, un routage de sortie et une gestion des erreurs — pas seulement un prompt exécuté automatiquement. Automatisez quand la fréquence dépasse 5 exécutions par semaine avec des entrées structurées. Quatre modèles de production couvrent des cas d\'usage courants.',
       },
       prompt_vs_workflow: {
         id: 'prompt_vs_workflow',
@@ -1027,20 +1138,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'La gestion d\'état désigne la manière dont la sortie d\'une étape est transmise à la suivante sans perdre le contexte. Définissez un schéma de sortie JSON à chaque frontière d\'étape. Ne transmettez jamais une sortie de modèle brute non structurée comme entrée à l\'étape suivante.',
         ],
         callouts: [
-          { type: 'warning', label: 'Échec de gestion d\'état', text: 'Transmettre des sorties de modèle brutes non structurées entre les étapes est la cause la plus courante d\'échecs silencieux de workflow. Définissez toujours un schéma JSON à chaque frontière d\'étape.' },
+          { type: 'warning', label: 'Échec de gestion d\'état', text: 'Transmettre des sorties de modèle brutes non structurées entre les étapes est une cause fréquente d\'échecs silencieux de workflow. Définissez toujours un schéma JSON à chaque frontière d\'étape.' },
+        ],
+      },
+      parameterize: {
+        id: 'parameterize',
+        title: 'Paramétrer et versionner les modèles de prompt',
+        content: [
+          '**Pour paramétrer un prompt, remplacez tout ce qui change d\'une exécution à l\'autre par des variables nommées, et versionnez le modèle séparément du workflow qui l\'appelle.** Le workflow ne transmet que les valeurs, et vous pouvez modifier la formulation sans reconstruire l\'automatisation.',
+          'Modèle d\'exemple : « Extrais les parties, dates et montants de ce document de type {{document_type}}. Renvoie un JSON conforme à {{output_schema}}. Document : {{document_text}} ». Un seul modèle couvre factures, contrats et bons de commande, car seules les valeurs changent. La syntaxe dépend de l\'outil : Langfuse utilise {{variable}}, les modèles de prompt LangChain utilisent {variable} par défaut et n8n remplit les champs avec ses propres expressions {{ }}.',
+          'Conservez une seule copie de chaque modèle dans un registre de prompts ou un dépôt Git au lieu de la coller dans chaque workflow. Enregistrez avec la version le nom du modèle d\'IA et ses réglages, déplacez une étiquette comme « production » pour publier ou revenir en arrière, et relancez vos exemples de test avant de la déplacer. Les consignes communes, comme le ton ou les règles de sortie, vont dans un bloc réutilisable référencé par plusieurs modèles.',
         ],
       },
       four_templates: {
         id: 'four_templates',
         title: '4 modèles de workflows pour les équipes en production',
         content: [
-          '**Quatre modèles couvrent les cas d\'usage les plus courants : traitement de documents, pipeline de recherche, revue de code et triage client.**',
+          '**Quatre modèles couvrent des cas d\'usage courants : traitement de documents, pipeline de recherche, revue de code et triage client.**',
         ],
         numberedItems: [
-          'Traitement de documents — déclencheur : nouveau PDF téléchargé → extraire les données clés → classifier le type de document → acheminer vers la file de révision. Outils : n8n + GPT-6.2 Astra. Sortie : enregistrement JSON structuré écrit dans une base de données partagée.',
+          'Traitement de documents — déclencheur : nouveau PDF téléchargé → extraire les données clés → classifier le type de document → acheminer vers la file de révision. Outils : n8n + GPT-6.3 Astra. Sortie : enregistrement JSON structuré écrit dans une base de données partagée.',
           'Pipeline de recherche — déclencheur : liste de sujets soumise → rechercher des sources web → résumer chaque source → générer un rapport structuré. Outils : LangChain + API Perplexity. Sortie : rapport Markdown avec citations.',
           'Boucle de revue de code — déclencheur : pull request ouverte → analyser le diff → générer des commentaires catégorisés par sévérité → publier les commentaires sur la PR. Outils : GitHub Actions + Claude Sonnet 5.5. Sortie : commentaires PR publiés via l\'API GitHub.',
-          'Triage client — déclencheur : nouveau ticket de support reçu → classifier la sévérité (P1/P2/P3) → acheminer vers la bonne file → générer un brouillon de première réponse. Outils : Make + PromptQuorum. Sortie : ticket mis à jour avec label de sévérité et brouillon de réponse.',
+          'Triage client — déclencheur : nouveau ticket de support reçu → classifier la sévérité (P1/P2/P3) → acheminer vers la bonne file → générer un brouillon de première réponse. Outils : Make pour l\'orchestration + les API des fournisseurs de modèles (GPT-6.3 Astra pour la classification, Claude Sonnet 5.5 pour le brouillon). Sortie : ticket mis à jour avec label de sévérité et brouillon de réponse.',
         ],
       },
       tools: {
@@ -1048,11 +1168,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Outils pour créer des workflows de prompts',
         content: [
           '**Le bon outil dépend de si votre équipe préfère l\'automatisation visuelle, les pipelines basés sur le code, ou le dispatch multi-modèle.**',
-          'Make est un générateur de workflows visuel sans code. Coût : 0 $ pour 1 000 crédits/mois, puis 9 $/mois avec le plan Core pour 10 000 crédits (le plan Pro coûte 16 $ pour le même quota). Make facture désormais en crédits et non plus en opérations, mais la plupart des actions de module consomment toujours exactement un crédit : vos estimations de coût par exécution restent valables. n8n est open-source et gratuit à auto-héberger sous sa licence fair-code Sustainable Use ; n8n Cloud managé démarre à 20 €/mois (facturation annuelle) pour 2 500 exécutions de workflow. LangChain (Python et JavaScript) est un framework basé sur le code pour des pipelines de prompts multi-étapes.',
-          'PromptQuorum ajoute le dispatch multi-modèle et la comparaison côte à côte des sorties entre GPT-6.2 Astra, Claude Sonnet 5.5 et Gemini 4 Argon. Utilisez-le à toute étape où le choix du modèle affecte la qualité de la sortie.',
+          'Make (anciennement Integromat) est un générateur de workflows visuel sans code. Le plan Free comprend 1 000 crédits/mois avec deux scénarios actifs et un intervalle minimal de 15 minutes entre les exécutions. Core coûte 11 $/mois en facturation annuelle pour 10 000 crédits et Pro 20 $ ; la facturation mensuelle est plus chère. Avec votre propre connexion au fournisseur d\'IA, un module d\'IA consomme un crédit par opération et le fournisseur facture les tokens ; avec l\'AI Provider de Make, les crédits dépendent aussi des tokens. Idéal pour : les équipes non techniques, les intégrations CRM et e-mail. n8n est « source-available » et gratuit à auto-héberger sous sa licence fair-code Sustainable Use ; n8n Cloud managé démarre à 20 €/mois (facturation annuelle) pour 2 500 exécutions de workflow. LangChain (Python et JavaScript) est un framework basé sur le code pour des pipelines de prompts multi-étapes.',
+          'PromptQuorum n\'est pas un orchestrateur de workflows. Utilisez-le pendant la conception et le test d\'un prompt : envoyez-le en parallèle à plusieurs modèles, comparez les réponses, puis branchez le modèle retenu dans Make, n8n ou votre propre code.',
         ],
         callouts: [
-          { type: 'tip', label: 'Règle de sélection d\'outil', text: 'Commencez avec Make ou n8n pour l\'orchestration et ajoutez PromptQuorum aux étapes où vous avez besoin de comparer les sorties des modèles ou de dispatcher vers le meilleur modèle.' },
+          { type: 'tip', label: 'Règle de sélection d\'outil', text: 'Commencez avec Make ou n8n pour l\'orchestration. Avant de brancher une étape, comparez les sorties des modèles pour ce prompt, par exemple dans PromptQuorum, puis appelez le modèle retenu depuis le workflow.' },
         ],
       },
       when_to_automate: {
@@ -1061,7 +1181,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**Automatisez un workflow de prompts lorsque : la fréquence dépasse 5 exécutions par semaine, les entrées sont structurées et prévisibles, et la sortie est acheminée vers une étape suivante définie à chaque fois.** Les trois conditions doivent être vraies pour que l\'automatisation soit rentable.',
           'Restez manuel lorsque les entrées varient de façon imprévisible, lorsqu\'un jugement humain est requis dans chaque cas, ou lorsque le volume actuel est inférieur à 5 exécutions par semaine.',
-          'Une troisième catégorie est hybride : automatiser les étapes structurées et garder l\'étape de jugement manuelle. La plupart des équipes en production arrivent ici — 70–80 % automatisé, 20–30 % de révision humaine pour les cas limites.',
+          'Une troisième catégorie est hybride : automatiser les étapes structurées et garder l\'étape de jugement manuelle. Des personnes vérifient ensuite les cas limites.',
         ],
       },
       common_mistakes: {
@@ -1070,7 +1190,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           { mistake: 'Construire des workflows avant de valider le prompt', problem: 'Si le prompt sous-jacent échoue, le workflow amplifie l\'échec à grande échelle', fix: 'Testez et validez le prompt principal sur 10+ exemples réels avant de l\'intégrer dans un workflow' },
           { mistake: 'Pas de gestion des erreurs ou de chemin de secours', problem: 'Quand le modèle retourne une sortie inattendue, le workflow échoue silencieusement ou produit des données corrompues en aval', fix: 'Ajoutez toujours une étape de validation de sortie et une route de secours (file de révision humaine ou nouvelle tentative avec un modèle alternatif)' },
-          { mistake: 'Workflow mono-modèle sans basculement', problem: 'Si l\'API du modèle principal est indisponible, tout le workflow s\'arrête', fix: 'Concevez des workflows avec une route de modèle de secours. Le dispatch multi-modèle de PromptQuorum rend cela simple.' },
+          { mistake: 'Workflow mono-modèle sans basculement', problem: 'Si l\'API du modèle principal est indisponible, tout le workflow s\'arrête', fix: 'Prévoyez une route de secours vers un second modèle ou fournisseur et testez d\'abord ce modèle sur les mêmes exemples.' },
           { mistake: 'Aucune surveillance sur les workflows automatisés', problem: 'Les workflows s\'exécutent silencieusement — vous ne savez pas que la qualité des sorties se dégrade jusqu\'à ce que des dommages en aval s\'accumulent', fix: 'Enregistrez le taux de réussite par exécution. Alertez sur les baisses de qualité >5 % semaine après semaine.' },
         ],
       },
@@ -1081,7 +1201,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           'Automatisez quand la fréquence >5/semaine, les entrées sont structurées et la sortie est toujours acheminée vers la même étape suivante',
           'Trois types de déclencheurs : événementiel (webhook/envoi), planifié (cron), par seuil (métrique)',
           'Définir un schéma de sortie JSON à chaque frontière d\'étape — ne jamais transmettre du texte brut non structuré',
-          '4 modèles de production : traitement de documents (n8n + GPT-6.2 Astra), recherche (LangChain + Perplexity), revue de code (GitHub Actions + Claude Sonnet 5.5), triage client (Make + PromptQuorum)',
+          '4 modèles de production : traitement de documents (n8n + GPT-6.3 Astra), recherche (LangChain + Perplexity), revue de code (GitHub Actions + Claude Sonnet 5.5), triage client (Make + API des modèles)',
+          'L\'hybride est courant : automatisez les étapes structurées et gardez une revue humaine pour les cas limites',
         ],
       },
       faq: {
@@ -1089,10 +1210,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Questions fréquentes',
         faqs: [
           { q: 'Qu\'est-ce qu\'un workflow de prompts répétable ?', a: 'Un workflow de prompts répétable est un processus basé sur des prompts qui s\'exécute automatiquement lorsqu\'une condition de déclenchement définie est remplie, achemine la sortie et gère les erreurs sans intervention manuelle.' },
-          { q: 'Quels outils choisir pour construire des workflows de prompts ?', a: 'n8n est le meilleur choix pour des workflows open-source auto-hébergés : gratuit sous licence fair-code, avec n8n Cloud managé à partir de 20 €/mois. Make (anciennement Integromat) est le meilleur choix pour des workflows visuels sans code : 0 $ pour 1 000 crédits/mois et 9 $/mois pour 10 000 crédits. LangChain est le meilleur choix pour des pipelines en code Python ou JavaScript avec un contrôle total. PromptQuorum ajoute le dispatch multi-modèle et la comparaison entre GPT-6.2 Astra, Claude Sonnet 5.5 et Gemini 4 Argon.' },
+          { q: 'Quels outils choisir pour construire des workflows de prompts ?', a: 'n8n convient aux workflows auto-hébergés avec code source disponible (auto-hébergement gratuit sous sa Sustainable Use License ; n8n Cloud à partir de 20 €/mois en facturation annuelle). Make (anciennement Integromat) convient aux workflows visuels sans code : plan Free avec 1 000 crédits/mois, puis Core à partir de 11 $/mois en facturation annuelle pour 10 000 crédits. LangChain convient aux pipelines Python ou JavaScript avec un contrôle complet dans le code. PromptQuorum aide à comparer des modèles côte à côte pendant la conception d\'un prompt ; il n\'exécute pas l\'automatisation.' },
           { q: 'Quelle est la structure minimale d\'un workflow ?', a: 'Un workflow minimal comprend 4 composants : un déclencheur, une étape d\'exécution du prompt, une étape de validation de la sortie, et une étape de routage.' },
           { q: 'Comment choisir entre Make, n8n et LangChain ?', a: 'Utilisez Make pour les équipes qui ont besoin d\'une interface visuelle sans code. Utilisez n8n pour le contrôle auto-hébergé. Utilisez LangChain pour les développeurs construisant des chaînes complexes en Python ou JavaScript.' },
           { q: 'Quand automatiser vs garder manuel ?', a: 'Automatisez quand le prompt s\'exécute plus de 5 fois par semaine avec des entrées prévisibles et une sortie qui alimente un autre système. Gardez manuel quand les entrées sont très variées ou que la sortie affecte des décisions irréversibles.' },
+          { q: 'Comment paramétrer et versionner des modèles de prompt entre plusieurs workflows ?', a: 'Remplacez chaque valeur changeante par une variable nommée, comme {{document_type}}, et gardez une seule copie du modèle dans un registre de prompts ou dans Git. Chaque modification crée une version avec ses réglages, et les workflows chargent la version étiquetée pour la production. Pour revenir en arrière, replacez l\'étiquette sur la version précédente.' },
+          { q: 'Comment automatiser un prompt que je répète chaque semaine ?', a: 'Enregistrez le prompt comme modèle avec des variables, testez-le sur des exemples réels et fixez le format de sortie. Choisissez ensuite le déclencheur (une planification ou un événement, comme un nouveau fichier), appelez le modèle depuis votre outil d\'automatisation, validez la sortie et envoyez les échecs à une personne pour vérification.' },
         ],
       },
       related_reading: {
@@ -1111,9 +1234,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'n8n Documentation', url: 'https://docs.n8n.io' },
           { title: 'Make (Integromat) Documentation', url: 'https://www.make.com/en/help' },
-          { title: 'LangChain Documentation', url: 'https://python.langchain.com/docs' },
+          { title: 'LangChain Documentation', url: 'https://docs.langchain.com' },
           { title: 'Make Pricing', url: 'https://www.make.com/en/pricing' },
           { title: 'n8n Pricing', url: 'https://n8n.io/pricing/' },
+          { title: 'Langfuse: Prompt management at scale', url: 'https://langfuse.com/resources/engineering/prompt-management-at-scale' },
+          { title: 'AWS Generative AI Lens: Implement prompt template management', url: 'https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html' },
+          { title: 'Make Help: Credits', url: 'https://help.make.com/credits' },
+          { title: 'n8n License', url: 'https://github.com/n8n-io/n8n/blob/master/LICENSE.md' },
+          { title: 'LangGraph Persistence', url: 'https://docs.langchain.com/oss/python/langgraph/persistence' },
+          { title: 'Anthropic: Building effective agents', url: 'https://www.anthropic.com/engineering/building-effective-agents' },
+          { title: 'OpenAI Models', url: 'https://developers.openai.com/api/docs/models' },
+          { title: 'Claude Models Overview', url: 'https://platform.claude.com/docs/en/about-claude/models/overview' },
+          { title: 'Google Gemini Models', url: 'https://ai.google.dev/gemini-api/docs/models' },
         ],
       },
     },
@@ -1121,7 +1253,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
   ja: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
+    next_refresh_due: '2027-06-01',
     theme: 'ワークフローと自動化',
     designSkin: 'hub',
     heroImage: '/images/prompts-to-repeatable-workflows-overview-hero-ja.webp',
@@ -1129,10 +1261,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
     seoTitle: 'プロンプトから繰り返し可能なワークフローへ：自動化テンプレート',
     intro: '誰かが覚えているときだけ実行される単独のプロンプトはシステムではありません——それはタスクです。このガイドでは、明確なトリガー条件、状態管理、そして4つの本番対応テンプレートを使用して、プロンプトを繰り返し可能なワークフローに変換する方法を解説します。',
     metaDescription: 'トリガー、状態管理、エラー処理でプロンプトを自動化ワークフローに変換します。4つの本番対応テンプレート：文書処理、リサーチパイプライン、コードレビュー、トリアージ。',
-    ogDescription: '4つの本番ワークフローテンプレート：文書処理（n8n + GPT）、リサーチ（LangChain）、コードレビュー（GitHub Actions + Claude）、トリアージ（Make + PromptQuorum）。',
+    ogDescription: '4つの本番ワークフローテンプレート：文書処理（n8n + GPT）、リサーチ（LangChain）、コードレビュー（GitHub Actions + Claude）、トリアージ（Make + モデルAPI）。',
     twitterDescription: '手動で実行するプロンプトはタスクです。トリガー、ルーティング、エラー処理を持つプロンプトはワークフローです。4つの本番テンプレートを紹介。',
     publishDate: '2026-05-02',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '11分で読める',
     educationalLevel: 'Advanced',
     primaryTerm: '繰り返し可能なプロンプトワークフロー',
@@ -1140,14 +1272,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
     quickFacts: [
       '週5回以上の頻度で構造化された入力がある場合に自動化する',
       '3つのトリガータイプ：イベントベース（Webhook）、スケジュールベース（cron）、しきい値ベース（メトリクス）',
-      'Makeは月1,000クレジットまで0ドル、10,000クレジットで月9ドル；セルフホストのn8nは無料',
+      'Makeは月1,000クレジットまで0ドル、Coreは年払いで月11ドル（10,000クレジット）；セルフホストのn8nは無料',
       'すべてのステップ境界でJSON出力スキーマが必要——非構造化テキストを渡さない',
-      'ほとんどの本番チームは70〜80%の自動化と20〜30%の人間によるレビューに落ち着く',
+      'よくあるのはハイブリッド構成：構造化ステップを自動化し、例外は人がレビューする',
       '4つのテンプレート：文書処理、リサーチパイプライン、コードレビュー、顧客トリアージ',
     ],
     toc: [
       { label: 'プロンプトとワークフローの違い', anchor: 'prompt_vs_workflow' },
       { label: 'トリガー条件と状態管理', anchor: 'triggering' },
+      { label: 'プロンプトテンプレートの変数化とバージョン管理', anchor: 'parameterize' },
       { label: '本番チーム向け4つのワークフローテンプレート', anchor: 'four_templates' },
       { label: 'プロンプトワークフロー構築のためのツール', anchor: 'tools' },
       { label: '自動化すべき状況と手動で行うべき状況', anchor: 'when_to_automate' },
@@ -1164,18 +1297,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: 'プロンプトから繰り返し可能なワークフローへ：本番チーム向け自動化テンプレート',
       description: 'トリガー、状態管理、エラー処理を使ってプロンプトを自動化ワークフローに変換。4つのテンプレート：文書処理、リサーチ、コードレビュー、トリアージ。',
       datePublished: '2026-05-02',
-      dateModified: '2026-08-31',
+      dateModified: '2026-12-13',
       keywords: ['プロンプトワークフロー', '自動化テンプレート', '繰り返し可能なプロンプト', 'LangChainワークフロー', 'n8nプロンプト'],
       mentions: [
-        { '@type': 'Thing', name: 'GPT-6.2 Astra' },
+        { '@type': 'Thing', name: 'GPT-6.3 Astra' },
         { '@type': 'Thing', name: 'Claude Sonnet 5.5' },
-        { '@type': 'Thing', name: 'Gemini 4 Argon' },
+        { '@type': 'Thing', name: 'Gemini 4 Carbon' },
         { '@type': 'Thing', name: 'LangChain' },
         { '@type': 'Thing', name: 'n8n' },
         { '@type': 'Thing', name: 'Make' },
         { '@type': 'Thing', name: 'PromptQuorum' },
       ],
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
       image: buildOgImageObject(OG_SLUG, 'ja'),
       'proficiencyLevel': 'Advanced',
@@ -1184,7 +1317,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         title: '要点',
-        content: 'ワークフローはトリガー、出力ルーティング、エラー処理を持つプロンプトです——単に自動実行されるプロンプトではありません。週5回以上の頻度で構造化された入力がある場合に自動化します。4つの本番テンプレートが最も一般的なユースケースをカバーします。',
+        content: 'ワークフローはトリガー、出力ルーティング、エラー処理を持つプロンプトです——単に自動実行されるプロンプトではありません。週5回以上の頻度で構造化された入力がある場合に自動化します。4つの本番テンプレートがよくあるユースケースをカバーします。',
       },
       prompt_vs_workflow: {
         id: 'prompt_vs_workflow',
@@ -1211,20 +1344,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '状態管理とは、コンテキストを失わずに一つのステップの出力を次のステップに渡す方法です。各ステップの境界でJSON出力スキーマを定義します。変数ストアに中間結果を保存します。非構造化モデル出力を次のステップの入力として渡さないでください——まず解析してください。',
         ],
         callouts: [
-          { type: 'warning', label: '状態管理の失敗', text: 'ステップ間で生の非構造化モデル出力を渡すことが、ワークフローのサイレント失敗の最も一般的な原因です。すべてのステップ境界でJSONスキーマを定義し、ルーティング前に検証してください。' },
+          { type: 'warning', label: '状態管理の失敗', text: 'ステップ間で生の非構造化モデル出力を渡すことが、ワークフローのサイレント失敗のよくある原因です。すべてのステップ境界でJSONスキーマを定義し、ルーティング前に検証してください。' },
+        ],
+      },
+      parameterize: {
+        id: 'parameterize',
+        title: 'プロンプトテンプレートの変数化とバージョン管理',
+        content: [
+          '**実行のたびに変わる部分を名前付き変数に置き換えてプロンプトを変数化し、テンプレートは呼び出すワークフローとは別にバージョン管理します。** ワークフローは値を渡すだけになり、自動化を作り直さずに文面を変更できます。',
+          'テンプレート例：「この{{document_type}}から当事者、日付、金額を抽出してください。{{output_schema}}に沿ったJSONを返してください。文書：{{document_text}}」。変わるのは値だけなので、請求書、契約書、発注書を1つのテンプレートで扱えます。記法はツールによって異なり、Langfuseは{{variable}}、LangChainのプロンプトテンプレートは既定で{variable}を使い、n8nは独自の{{ }}式で項目を埋めます。',
+          'テンプレートは各ワークフローに貼り付けず、プロンプトレジストリかGitリポジトリに1つだけ置きます。モデル名と設定はバージョンと一緒に保存し、「production」などのラベルを移して公開やロールバックを行います。移す前にテスト例を再実行してください。口調や出力ルールなどの共通指示は、複数のテンプレートから参照する再利用ブロックにまとめます。',
         ],
       },
       four_templates: {
         id: 'four_templates',
         title: '本番チーム向け4つのワークフローテンプレート',
         content: [
-          '**4つのテンプレートが最も一般的な本番ユースケースをカバーします：文書処理、リサーチパイプライン、コードレビュー、顧客トリアージ。**',
+          '**4つのテンプレートが本番でよくあるユースケースをカバーします：文書処理、リサーチパイプライン、コードレビュー、顧客トリアージ。**',
         ],
         numberedItems: [
-          '文書処理 — トリガー：新しいPDFアップロード → 主要データを抽出（日付、当事者、金額）→ 文書タイプを分類 → レビュアーキューにルーティング。ツール：n8n + GPT-6.2 Astra。出力：共有データベースに書き込まれた構造化JSONレコード。',
+          '文書処理 — トリガー：新しいPDFアップロード → 主要データを抽出（日付、当事者、金額）→ 文書タイプを分類 → レビュアーキューにルーティング。ツール：n8n + GPT-6.3 Astra。出力：共有データベースに書き込まれた構造化JSONレコード。',
           'リサーチパイプライン — トリガー：トピックリスト送信 → ウェブソースを検索 → 各ソースを要約 → 構造化レポートを生成。ツール：LangChain + Perplexity API。出力：引用付きMarkdownレポート。',
           'コードレビューループ — トリガー：プルリクエストが開かれる → diff分析 → 重大度別にレビューコメントを生成 → PRにコメントを投稿。ツール：GitHub Actions + Claude Sonnet 5.5。出力：GitHub APIを介して投稿されたPRコメント。',
-          '顧客トリアージ — トリガー：新しいサポートチケット受信 → 重大度を分類（P1/P2/P3）→ 適切なキューにルーティング → 最初の応答の下書きを生成。ツール：Make + PromptQuorum。出力：重大度ラベルと応答下書きで更新されたチケット。',
+          '顧客トリアージ — トリガー：新しいサポートチケット受信 → 重大度を分類（P1/P2/P3）→ 適切なキューにルーティング → 最初の応答の下書きを生成。ツール：オーケストレーションにMake + モデル提供元のAPI（分類にGPT-6.3 Astra、下書き生成にClaude Sonnet 5.5）。出力：重大度ラベルと応答下書きで更新されたチケット。',
         ],
       },
       tools: {
@@ -1232,11 +1374,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'プロンプトワークフロー構築のためのツール',
         content: [
           '**適切なツールは、チームがビジュアル自動化、コードファーストパイプライン、またはマルチモデルディスパッチを好むかどうかによって異なります。**',
-          'Makeはビジュアルなノーコードワークフロービルダーです。コスト：月1,000クレジットまで0ドル、Coreプランなら10,000クレジットで月9ドル（Proプランは同じ枠で16ドル）。Makeの課金単位はオペレーションからクレジットに変わりましたが、ほとんどのモジュールアクションは従来どおり1クレジットしか消費しないため、実行あたりのコスト試算はそのまま使えます。n8nはオープンソースで、fair-codeのSustainable Use Licenseの下で無料で自己ホストできます。マネージドのn8n Cloudは月2,500回のワークフロー実行で月20ユーロ（年額請求）からです。LangChain（PythonとJavaScript）はメモリ、エージェント、ツール使用を備えたマルチステッププロンプトパイプライン向けのコードファーストフレームワークです。',
-          'PromptQuorumはGPT-6.2 Astra、Claude Sonnet 5.5、Gemini 4 Argonへのマルチモデルディスパッチと出力の並列比較を追加します。モデルの選択が出力品質に影響するステップで使用してください。',
+          'Make（旧Integromat）はビジュアルなノーコードのワークフロービルダーです。Freeプランは月1,000クレジット、有効なシナリオは2つ、実行間隔は最短15分です。Coreは年払いで月11ドル（10,000クレジット）、Proは月20ドルで、月払いはこれより高くなります。自分のAIプロバイダー接続を使う場合、AIモジュールは1オペレーションあたり1クレジットを消費し、トークン料金はプロバイダーが請求します。MakeのAI Providerではクレジットがトークン使用量にも左右されます。非技術チーム、CRMやメールの連携に向いています。n8nはソースコードが公開されており、fair-codeのSustainable Use Licenseの下で無料で自己ホストできます。マネージドのn8n Cloudは月2,500回のワークフロー実行で月20ユーロ（年額請求）からです。LangChain（PythonとJavaScript）はメモリ、エージェント、ツール使用を備えたマルチステッププロンプトパイプライン向けのコードファーストフレームワークです。',
+          'PromptQuorumはワークフローのオーケストレーターではありません。プロンプトの設計とテストの段階で使います。複数のモデルに並列で送信して回答を比較し、選んだモデルをMake、n8n、または自作コードに組み込みます。',
         ],
         callouts: [
-          { type: 'tip', label: 'ツール選択ルール', text: 'オーケストレーションにはMakeまたはn8nから始め、モデル出力を比較したり最適なモデルにディスパッチしたいステップでPromptQuorumを追加してください。' },
+          { type: 'tip', label: 'ツール選択ルール', text: 'オーケストレーションはMakeかn8nから始めます。ステップを組み込む前に、そのプロンプトのモデル出力を（たとえばPromptQuorumで）比較し、選んだモデルをワークフローから呼び出してください。' },
         ],
       },
       when_to_automate: {
@@ -1245,7 +1387,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**プロンプトワークフローを自動化する条件：頻度が週5回を超える、入力が構造化されて予測可能、出力が毎回定義された次のステップにルーティングされる。** 自動化が効果を発揮するには3つの条件すべてが真でなければなりません。',
           '入力が予測不可能に変化する場合、例外ではなくすべてのケースで人間の判断が必要な場合、または現在のボリュームが週5回未満の場合は手動のままにしてください。',
-          '3つ目のカテゴリはハイブリッドです：構造化されたステップ（データ抽出、分類、ルーティング）を自動化し、判断ステップ（最終承認、エスカレーション決定）は手動に保ちます。ほとんどの本番チームはここに落ち着きます——70〜80%自動化、20〜30%はエッジケースで人間のレビュー。',
+          '3つ目のカテゴリはハイブリッドです：構造化されたステップ（データ抽出、分類、ルーティング）を自動化し、判断ステップ（最終承認、エスカレーション決定）は手動に保ちます。例外的なケースは人が確認します。',
         ],
       },
       common_mistakes: {
@@ -1254,7 +1396,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           { mistake: 'プロンプトを検証する前にワークフローを構築する', problem: '基礎となるプロンプトが失敗すると、ワークフローはその失敗を大規模に増幅する', fix: 'ワークフローに組み込む前に、10以上の実際の例に対してコアプロンプトをテストして検証する' },
           { mistake: 'エラー処理またはフォールバックパスがない', problem: 'モデルが予期しない出力を返すと、ワークフローはサイレントに失敗するか、下流のデータが破損する', fix: '常に出力検証ステップとフォールバックルート（人間のレビューキューまたは代替モデルでの再試行）を追加する' },
-          { mistake: 'フェイルオーバーなしのシングルモデルワークフロー', problem: 'プライマリモデルのAPIがダウンすると、ワークフロー全体が停止する', fix: 'フォールバックモデルルートを持つワークフローを設計する。PromptQuorumのマルチモデルディスパッチがこれを簡単にする。' },
+          { mistake: 'フェイルオーバーなしのシングルモデルワークフロー', problem: 'プライマリモデルのAPIがダウンすると、ワークフロー全体が停止する', fix: '第2のモデルや提供元へのフォールバック経路を設計し、そのモデルを事前に同じ例でテストする。' },
           { mistake: '自動化ワークフローの監視なし', problem: 'ワークフローはサイレントに実行される——下流のダメージが蓄積するまで出力品質が低下していることに気づかない', fix: '実行ごとに合格率をログに記録する。週対週で>5%の品質低下についてアラートを設定する。' },
         ],
       },
@@ -1265,7 +1407,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '週5回以上の頻度、構造化された入力、一定の出力ルーティングがある場合は自動化する',
           '3つのトリガータイプ：イベントベース（Webhook/アップロード）、スケジュールベース（cron）、しきい値ベース（メトリクス）',
           '各ステップの境界でJSON出力スキーマを定義——非構造化テキストを渡さない',
-          '4つの本番テンプレート：文書処理（n8n + GPT-6.2 Astra）、リサーチ（LangChain + Perplexity）、コードレビュー（GitHub Actions + Claude Sonnet 5.5）、顧客トリアージ（Make + PromptQuorum）',
+          '4つの本番テンプレート：文書処理（n8n + GPT-6.3 Astra）、リサーチ（LangChain + Perplexity）、コードレビュー（GitHub Actions + Claude Sonnet 5.5）、顧客トリアージ（Make + モデルAPI）',
+          'よくあるのはハイブリッド構成：構造化ステップを自動化し、例外は人がレビューする',
         ],
       },
       faq: {
@@ -1273,10 +1416,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'よくある質問',
         faqs: [
           { q: '繰り返し可能なプロンプトワークフローとは何ですか？', a: '繰り返し可能なプロンプトワークフローとは、定義されたトリガー条件が満たされると自動的に実行され、出力を次のステップにルーティングし、手動介入なしにエラーを処理するプロンプトベースのプロセスです。' },
-          { q: 'プロンプトワークフローの構築に最適なツールは何ですか？', a: 'セルフホストのオープンソースワークフローにはn8nが最適です。fair-codeライセンスの下で無料、マネージドのn8n Cloudは月20ユーロからです。ビジュアルなノーコードワークフローにはMake（旧Integromat）が最適で、月1,000クレジットまで0ドル、10,000クレジットで月9ドルです。PythonまたはJavaScriptのコードベースのパイプラインを完全に制御したい場合はLangChainが最適です。PromptQuorumはGPT-6.2 Astra、Claude Sonnet 5.5、Gemini 4 Argonへのマルチモデルディスパッチと比較を追加します。' },
+          { q: 'プロンプトワークフローの構築に最適なツールは何ですか？', a: 'n8nはソースコードを確認できるセルフホスト型ワークフローに向いています（Sustainable Use Licenseの下でセルフホストは無料、n8n Cloudは年払いで月20ユーロから）。Make（旧Integromat）はビジュアルなノーコードに向いています（Freeプランは月1,000クレジット、Coreは年払いで月11ドルから10,000クレジット）。LangChainはPythonやJavaScriptでコードから細かく制御したいパイプライン向けです。PromptQuorumはプロンプト設計時にモデルを並べて比較するためのもので、自動化は実行しません。' },
           { q: '最小限のワークフロー構造とは何ですか？', a: '最小限のワークフローには4つのコンポーネントがあります：トリガー、プロンプト実行ステップ、出力検証ステップ、ルーティングステップ。複雑さに応じて状態管理とエラー処理を追加します。' },
           { q: 'Make、n8n、LangChainの選択方法は？', a: '1,000以上のアプリ統合を持つビジュアルなノーコードインターフェースが必要なチームにはMakeを使用します。自己ホストコントロールを求めるチームにはn8nを使用します。PythonまたはJavaScriptで複雑なマルチステップチェーンを構築する開発者にはLangChainを使用します。' },
           { q: 'いつ自動化してどのような場合に手動で行うべきですか？', a: 'プロンプトが週5回以上実行され、入力が予測可能で、出力が別のシステムに直接フィードされる場合に自動化します。入力が非常に多様な場合や出力が取り消せない決定に影響する場合は手動のままにします。' },
+          { q: '複数のワークフローでプロンプトテンプレートを変数化・バージョン管理するには？', a: '変わる値はすべて{{document_type}}のような名前付き変数にし、テンプレートはプロンプトレジストリかGitに1つだけ置きます。変更のたびにモデル設定と合わせて新しいバージョンを作り、ワークフローは本番ラベルの付いたバージョンを読み込みます。戻すときはラベルを以前のバージョンに付け替えます。' },
+          { q: '毎週繰り返すプロンプトを自動化するには？', a: '変数付きのテンプレートとして保存し、実例でテストして出力形式を決めます。次にトリガー（スケジュール、または新しいファイルなどのイベント）を選び、自動化ツールからモデルを呼び出して出力を検証し、失敗した場合は人の確認に回します。' },
         ],
       },
       related_reading: {
@@ -1296,9 +1441,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'n8n Documentation', url: 'https://docs.n8n.io' },
           { title: 'Make (Integromat) Documentation', url: 'https://www.make.com/en/help' },
-          { title: 'LangChain Documentation', url: 'https://python.langchain.com/docs' },
+          { title: 'LangChain Documentation', url: 'https://docs.langchain.com' },
           { title: 'Make Pricing', url: 'https://www.make.com/en/pricing' },
           { title: 'n8n Pricing', url: 'https://n8n.io/pricing/' },
+          { title: 'Langfuse: Prompt management at scale', url: 'https://langfuse.com/resources/engineering/prompt-management-at-scale' },
+          { title: 'AWS Generative AI Lens: Implement prompt template management', url: 'https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html' },
+          { title: 'Make Help: Credits', url: 'https://help.make.com/credits' },
+          { title: 'n8n License', url: 'https://github.com/n8n-io/n8n/blob/master/LICENSE.md' },
+          { title: 'LangGraph Persistence', url: 'https://docs.langchain.com/oss/python/langgraph/persistence' },
+          { title: 'Anthropic: Building effective agents', url: 'https://www.anthropic.com/engineering/building-effective-agents' },
+          { title: 'OpenAI Models', url: 'https://developers.openai.com/api/docs/models' },
+          { title: 'Claude Models Overview', url: 'https://platform.claude.com/docs/en/about-claude/models/overview' },
+          { title: 'Google Gemini Models', url: 'https://ai.google.dev/gemini-api/docs/models' },
         ],
       },
     },
@@ -1306,7 +1460,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
 
   zh: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
+    next_refresh_due: '2027-06-01',
     theme: '工作流与自动化',
     designSkin: 'hub',
     heroImage: '/images/prompts-to-repeatable-workflows-overview-hero-zh.webp',
@@ -1314,10 +1468,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
     seoTitle: 'Prompt到可重复工作流：自动化模板',
     intro: '只有在有人记得运行时才执行的单个Prompt不是一个系统——它只是一个任务。本指南展示如何将Prompt转化为具有明确触发条件、状态管理和四个生产就绪模板的可重复工作流。',
     metaDescription: '使用触发器、状态管理和错误处理将提示词转化为自动化工作流。4个生产级模板：文档处理、研究流程、代码审查、客户分诊。',
-    ogDescription: '4个生产工作流模板：文档处理（n8n + GPT）、研究（LangChain）、代码审查（GitHub Actions + Claude）、分诊（Make + PromptQuorum）。',
+    ogDescription: '4个生产工作流模板：文档处理（n8n + GPT）、研究（LangChain）、代码审查（GitHub Actions + Claude）、分诊（Make + 模型 API）。',
     twitterDescription: '手动运行的Prompt是任务。带有触发器、路由和错误处理的Prompt是工作流。4个生产模板。',
     publishDate: '2026-05-02',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '11分钟阅读',
     educationalLevel: 'Advanced',
     primaryTerm: '可重复Prompt工作流',
@@ -1325,14 +1479,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
     quickFacts: [
       '当频率超过每周5次且输入结构化时进行自动化',
       '3种触发类型：基于事件（Webhook）、基于计划（cron）、基于阈值（指标）',
-      'Make每月1,000积分免费，10,000积分每月9美元；自托管n8n免费',
+      'Make每月1,000积分免费，Core按年付费每月11美元含10,000积分；自托管n8n免费',
       '每个步骤边界都需要JSON输出架构——永远不要传递非结构化文本',
-      '大多数生产团队实现70–80%自动化，20–30%人工审查',
+      '常见做法是混合模式：自动化结构化步骤，边缘情况保留人工审查',
       '4个模板：文档处理、研究管道、代码审查、客户分诊',
     ],
     toc: [
       { label: 'Prompt和工作流之间的区别', anchor: 'prompt_vs_workflow' },
       { label: '触发条件和状态管理', anchor: 'triggering' },
+      { label: 'Prompt模板的参数化与版本管理', anchor: 'parameterize' },
       { label: '生产团队的4个工作流模板', anchor: 'four_templates' },
       { label: '构建Prompt工作流的工具', anchor: 'tools' },
       { label: '何时自动化与手动操作', anchor: 'when_to_automate' },
@@ -1349,18 +1504,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: '从Prompt到可重复工作流：生产团队的自动化模板',
       description: '使用触发器、状态管理和错误处理将Prompt转化为自动化工作流。4个模板：文档处理、研究、代码审查、分诊。',
       datePublished: '2026-05-02',
-      dateModified: '2026-08-31',
+      dateModified: '2026-12-13',
       keywords: ['Prompt工作流', '自动化模板', '可重复Prompt', 'LangChain工作流', 'n8n Prompt', '生产AI工作流'],
       mentions: [
-        { '@type': 'Thing', name: 'GPT-6.2 Astra' },
+        { '@type': 'Thing', name: 'GPT-6.3 Astra' },
         { '@type': 'Thing', name: 'Claude Sonnet 5.5' },
-        { '@type': 'Thing', name: 'Gemini 4 Argon' },
+        { '@type': 'Thing', name: 'Gemini 4 Carbon' },
         { '@type': 'Thing', name: 'LangChain' },
         { '@type': 'Thing', name: 'n8n' },
         { '@type': 'Thing', name: 'Make' },
         { '@type': 'Thing', name: 'PromptQuorum' },
       ],
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
       image: buildOgImageObject(OG_SLUG, 'zh'),
       'proficiencyLevel': 'Advanced',
@@ -1369,7 +1524,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         title: '摘要',
-        content: '工作流是带有触发器、输出路由和错误处理的Prompt——而不仅仅是自动运行的Prompt。当频率超过每周5次且输入结构化时进行自动化。四个生产模板涵盖最常见的用例。',
+        content: '工作流是带有触发器、输出路由和错误处理的Prompt——而不仅仅是自动运行的Prompt。当频率超过每周5次且输入结构化时进行自动化。四个生产模板涵盖常见用例。',
       },
       prompt_vs_workflow: {
         id: 'prompt_vs_workflow',
@@ -1396,20 +1551,29 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '状态管理是指如何在不丢失上下文的情况下将一个步骤的输出传递到下一步。在每个步骤边界定义JSON输出架构。将中间结果存储在变量存储中。永远不要将原始非结构化模型输出作为下一步的输入传递——先解析它。',
         ],
         callouts: [
-          { type: 'warning', label: '状态管理失败', text: '在步骤之间传递原始非结构化模型输出是工作流静默失败的最常见原因。始终在每个步骤边界定义JSON架构并在路由前进行验证。' },
+          { type: 'warning', label: '状态管理失败', text: '在步骤之间传递原始非结构化模型输出是工作流静默失败的常见原因。始终在每个步骤边界定义JSON架构并在路由前进行验证。' },
+        ],
+      },
+      parameterize: {
+        id: 'parameterize',
+        title: 'Prompt模板的参数化与版本管理',
+        content: [
+          '**把每次运行都会变化的内容换成命名变量，即完成Prompt参数化；模板的版本应与调用它的工作流分开管理。** 工作流只负责传入数值，修改措辞时无需重建自动化。',
+          '示例模板：“从这份{{document_type}}中提取当事方、日期和金额，返回符合{{output_schema}}的JSON。文档：{{document_text}}”。由于只有变量值不同，一个模板即可处理发票、合同和采购订单。语法因工具而异：Langfuse使用{{variable}}，LangChain的Prompt模板默认使用{variable}，n8n则用自己的{{ }}表达式填充字段。',
+          '每个模板只在Prompt注册表或Git仓库中保留一份，不要复制到各个工作流里。把模型名称和参数与版本一起保存，通过移动“production”之类的标签来发布或回滚，移动前先重新运行测试样例。语气、输出规则等通用指令放进一个可复用的片段，供多个模板引用。',
         ],
       },
       four_templates: {
         id: 'four_templates',
         title: '生产团队的4个工作流模板',
         content: [
-          '**4个模板涵盖最常见的生产用例：文档处理、研究管道、代码审查和客户分诊。**',
+          '**4个模板涵盖常见的生产用例：文档处理、研究管道、代码审查和客户分诊。**',
         ],
         numberedItems: [
-          '文档处理——触发：新PDF上传 → 提取关键数据（日期、当事方、金额）→ 分类文档类型 → 路由到审阅者队列。工具：n8n + GPT-6.2 Astra。输出：写入共享数据库的结构化JSON记录。',
+          '文档处理——触发：新PDF上传 → 提取关键数据（日期、当事方、金额）→ 分类文档类型 → 路由到审阅者队列。工具：n8n + GPT-6.3 Astra。输出：写入共享数据库的结构化JSON记录。',
           '研究管道——触发：提交主题列表 → 搜索网络来源 → 汇总每个来源 → 生成结构化报告。工具：LangChain + Perplexity API。输出：带引用的Markdown报告。',
           '代码审查循环——触发：拉取请求打开 → 分析差异 → 按严重程度生成内联审查评论 → 将评论发布到PR。工具：GitHub Actions + Claude Sonnet 5.5。输出：通过GitHub API发布的PR评论。',
-          '客户分诊——触发：收到新支持工单 → 分类严重程度（P1/P2/P3）→ 路由到正确队列 → 生成初始回复草稿。工具：Make + PromptQuorum。输出：更新了严重程度标签和回复草稿的工单。',
+          '客户分诊——触发：收到新支持工单 → 分类严重程度（P1/P2/P3）→ 路由到正确队列 → 生成初始回复草稿。工具：用Make编排 + 模型服务商的API（GPT-6.3 Astra用于分类，Claude Sonnet 5.5用于起草）。输出：更新了严重程度标签和回复草稿的工单。',
         ],
       },
       tools: {
@@ -1417,11 +1581,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '构建Prompt工作流的工具',
         content: [
           '**正确的工具取决于你的团队偏好可视化自动化、代码优先管道还是多模型调度。**',
-          'Make是一个可视化无代码工作流构建器。成本：每月1,000积分以内免费，Core套餐每月9美元含10,000积分（Pro套餐同样额度为16美元）。Make的计费单位已从操作次数改为积分，但大多数模块动作仍只消耗1个积分，因此单次运行的成本估算依然适用。n8n是开源的，遵循fair-code Sustainable Use许可，可免费自托管；托管版n8n Cloud起价为每月20欧元（按年计费），包含2,500次工作流执行。LangChain（Python和JavaScript）是一个用于构建多步骤Prompt管道的代码优先框架。',
-          'PromptQuorum为GPT-6.2 Astra、Claude Sonnet 5.5和Gemini 4 Argon添加多模型调度和并排输出比较。在模型选择影响输出质量的任何步骤中使用它。',
+          'Make（原Integromat）是一个可视化无代码工作流构建器。Free套餐每月1,000积分，可启用2个场景，运行间隔最短15分钟。Core按年付费每月11美元，含10,000积分，Pro为每月20美元；按月付费更贵。使用自己的AI服务商连接时，AI模块每次操作消耗1个积分，token费用由服务商收取；使用Make自带的AI Provider时，积分还取决于token用量。适合非技术团队以及CRM和邮件集成。n8n是源代码可见的工具，遵循fair-code Sustainable Use许可，可免费自托管；托管版n8n Cloud起价为每月20欧元（按年计费），包含2,500次工作流执行。LangChain（Python和JavaScript）是一个用于构建多步骤Prompt管道的代码优先框架。',
+          'PromptQuorum不是工作流编排工具。请在设计和测试Prompt时使用它：把Prompt并行发送给多个模型，比较回答，然后把选定的模型接入Make、n8n或你自己的代码。',
         ],
         callouts: [
-          { type: 'tip', label: '工具选择规则', text: '从Make或n8n开始进行编排，并在需要比较模型输出或调度到最佳模型的步骤添加PromptQuorum。' },
+          { type: 'tip', label: '工具选择规则', text: '编排从Make或n8n开始。接入某个步骤之前，先比较该Prompt在不同模型上的输出（例如用PromptQuorum），再从工作流中调用选定的模型。' },
         ],
       },
       when_to_automate: {
@@ -1430,7 +1594,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**自动化Prompt工作流的条件：频率超过每周5次、输入结构化且可预测、输出每次都路由到定义好的下一步。** 自动化要回报成本，三个条件都必须成立。',
           '当输入变化不可预测、每种情况（而非仅边缘情况）都需要人工判断，或当前量低于每周5次时，保持手动。',
-          '第三类是混合型：自动化结构化步骤（数据提取、分类、路由），保持判断步骤手动（最终批准、升级决定）。大多数生产团队在这里落地——70–80%自动化，20–30%在边缘情况进行人工审查。',
+          '第三类是混合型：自动化结构化步骤（数据提取、分类、路由），保持判断步骤手动（最终批准、升级决定）。边缘情况则由人审查。',
         ],
       },
       common_mistakes: {
@@ -1439,7 +1603,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           { mistake: '在验证Prompt之前构建工作流', problem: '如果底层Prompt失败，工作流会在大规模上放大失败', fix: '在将其接入工作流之前，针对10+个真实示例测试和验证核心Prompt' },
           { mistake: '没有错误处理或回退路径', problem: '当模型返回意外输出时，工作流静默失败或产生损坏的下游数据', fix: '始终添加输出验证步骤和回退路由（人工审查队列或使用备用模型重试）' },
-          { mistake: '没有故障转移的单模型工作流', problem: '如果主模型的API宕机，整个工作流停止', fix: '设计具有回退模型路由的工作流。PromptQuorum的多模型调度使这变得简单。' },
+          { mistake: '没有故障转移的单模型工作流', problem: '如果主模型的API宕机，整个工作流停止', fix: '设计通向第二个模型或服务商的回退路径，并先用相同样例测试该模型。' },
           { mistake: '自动化工作流没有监控', problem: '工作流静默运行——你不知道输出质量正在下降，直到下游损害积累', fix: '记录每次运行的通过率。对每周超过5%的质量下降发出警报。' },
         ],
       },
@@ -1450,7 +1614,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '当频率>每周5次、输入结构化、输出始终路由到相同下一步时自动化',
           '三种触发类型：基于事件（Webhook/上传）、基于计划（cron）、基于阈值（指标）',
           '在每个步骤边界定义JSON输出架构——永远不要传递非结构化文本',
-          '4个生产模板：文档处理（n8n + GPT-6.2 Astra）、研究（LangChain + Perplexity）、代码审查（GitHub Actions + Claude Sonnet 5.5）、客户分诊（Make + PromptQuorum）',
+          '4个生产模板：文档处理（n8n + GPT-6.3 Astra）、研究（LangChain + Perplexity）、代码审查（GitHub Actions + Claude Sonnet 5.5）、客户分诊（Make + 模型 API）',
+          '常见做法是混合模式：自动化结构化步骤，边缘情况保留人工审查',
         ],
       },
       faq: {
@@ -1458,10 +1623,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '常见问题',
         faqs: [
           { q: '什么是可重复的Prompt工作流？', a: '可重复的Prompt工作流是一个基于Prompt的流程，当定义的触发条件满足时自动运行，将输出路由到下一步，并在无需人工干预的情况下处理错误。' },
-          { q: '构建Prompt工作流最好用哪些工具？', a: '自托管的开源工作流首选n8n：遵循fair-code许可可免费使用，托管版n8n Cloud起价为每月20欧元。可视化无代码工作流首选Make（原Integromat）：每月1,000积分以内免费，10,000积分每月9美元。需要在Python或JavaScript中完全掌控代码管道时首选LangChain。PromptQuorum则补充了跨GPT-6.2 Astra、Claude Sonnet 5.5和Gemini 4 Argon的多模型调度与对比。' },
+          { q: '构建Prompt工作流最好用哪些工具？', a: 'n8n适合源代码可见的自托管工作流（在Sustainable Use License下可免费自托管；n8n Cloud按年付费每月20欧元起）。Make（原Integromat）适合可视化无代码工作流：Free套餐每月1,000积分，Core按年付费每月11美元起，含10,000积分。LangChain适合需要在Python或JavaScript代码中完全掌控的管道。PromptQuorum用于在设计Prompt时并排比较模型，并不运行自动化。' },
           { q: '最小可行工作流结构是什么？', a: '最小可行工作流有4个组件：触发器、Prompt执行步骤、输出验证步骤和路由步骤。随着复杂性增长添加状态管理和错误处理。' },
           { q: '如何在Make、n8n和LangChain之间选择？', a: '对需要可视化无代码界面的团队使用Make。对想要自托管控制的团队使用n8n。对在Python或JavaScript中构建复杂多步骤链的开发者使用LangChain。' },
           { q: '何时应该自动化Prompt工作流vs保持手动？', a: '当Prompt每周运行超过5次且输入可预测时自动化。当输入高度变化或输出影响不可撤销的决定（法律、财务、医疗）时保持手动。' },
+          { q: '如何在多个工作流中对Prompt模板做参数化和版本管理？', a: '把每个变化的值换成{{document_type}}这样的命名变量，并在Prompt注册表或Git中只保留一份模板。每次修改生成新版本并连同模型参数一起保存，工作流读取带生产标签的版本；需要回滚时，把标签指回上一个版本即可。' },
+          { q: '如何把每周都要重复的Prompt变成自动化？', a: '把它保存为带变量的模板，用真实样例测试并确定输出格式。然后选择触发方式（定时，或新文件之类的事件），在自动化工具中调用模型，校验输出，失败的情况交给人处理。' },
         ],
       },
       related_reading: {
@@ -1481,16 +1648,25 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'n8n Documentation', url: 'https://docs.n8n.io' },
           { title: 'Make (Integromat) Documentation', url: 'https://www.make.com/en/help' },
-          { title: 'LangChain Documentation', url: 'https://python.langchain.com/docs' },
+          { title: 'LangChain Documentation', url: 'https://docs.langchain.com' },
           { title: 'Make Pricing', url: 'https://www.make.com/en/pricing' },
           { title: 'n8n Pricing', url: 'https://n8n.io/pricing/' },
+          { title: 'Langfuse: Prompt management at scale', url: 'https://langfuse.com/resources/engineering/prompt-management-at-scale' },
+          { title: 'AWS Generative AI Lens: Implement prompt template management', url: 'https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html' },
+          { title: 'Make Help: Credits', url: 'https://help.make.com/credits' },
+          { title: 'n8n License', url: 'https://github.com/n8n-io/n8n/blob/master/LICENSE.md' },
+          { title: 'LangGraph Persistence', url: 'https://docs.langchain.com/oss/python/langgraph/persistence' },
+          { title: 'Anthropic: Building effective agents', url: 'https://www.anthropic.com/engineering/building-effective-agents' },
+          { title: 'OpenAI Models', url: 'https://developers.openai.com/api/docs/models' },
+          { title: 'Claude Models Overview', url: 'https://platform.claude.com/docs/en/about-claude/models/overview' },
+          { title: 'Google Gemini Models', url: 'https://ai.google.dev/gemini-api/docs/models' },
         ],
       },
     },
   },
   ko: {
     freshness_tier: 'semi_annual',
-    next_refresh_due: '2027-03-01',
+    next_refresh_due: '2027-06-01',
     theme: 'Workflows & Automation',
     designSkin: 'hub',
     heroImage: '/images/prompts-to-repeatable-workflows-overview-hero-ko.webp',
@@ -1498,10 +1674,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
     seoTitle: '프롬프트에서 반복 가능한 워크플로우로: 자동화 템플릿',
     intro: '누군가가 기억할 때만 실행되는 단일 프롬프트는 시스템이 아니라 작업입니다. 이 가이드는 정의된 트리거 조건, 상태 관리, 그리고 문서 처리, 리서치 파이프라인, 코드 리뷰, 고객 분류를 다루는 네 가지 프로덕션 준비 완료 템플릿을 통해 프롬프트를 반복 가능한 워크플로우로 전환하는 방법을 설명합니다.',
     metaDescription: '프롬프트를 자동화 워크플로우로 전환: 트리거, 상태 관리, 오류 처리. 4가지 템플릿: 문서 처리, 리서치, 코드 리뷰, 분류.',
-    ogDescription: '4가지 프로덕션 워크플로우 템플릿: 문서 처리(n8n + GPT), 리서치(LangChain), 코드 리뷰(GitHub Actions + Claude), 분류(Make + PromptQuorum).',
+    ogDescription: '4가지 프로덕션 워크플로우 템플릿: 문서 처리(n8n + GPT), 리서치(LangChain), 코드 리뷰(GitHub Actions + Claude), 분류(Make + 모델 API).',
     twitterDescription: '수동으로 실행하는 프롬프트는 작업입니다. 트리거, 라우팅, 오류 처리가 갖춰진 프롬프트는 워크플로우입니다. 내부에 4가지 프로덕션 템플릿이 있습니다.',
     publishDate: '2026-05-02',
-    dateModified: '2026-08-31',
+    dateModified: '2026-12-13',
     readTime: '11분 읽기',
     educationalLevel: 'Advanced',
     primaryTerm: '반복 가능한 프롬프트 워크플로우',
@@ -1509,14 +1685,15 @@ export const article: Partial<Record<Language, PEArticle>> = {
     quickFacts: [
       '주 5회 이상 구조화된 입력으로 실행 시 자동화 적용',
       '3가지 트리거 유형: 이벤트 기반(webhook), 일정 기반(cron), 임계값 기반(지표)',
-      'Make는 월 1,000크레딧까지 $0, 10,000크레딧에 월 $9; 자가 호스팅 n8n은 무료',
+      'Make는 월 1,000크레딧까지 $0, Core는 연간 청구 시 10,000크레딧에 월 $11; 자가 호스팅 n8n은 무료',
       '모든 단계 경계에서 JSON 출력 스키마 필요 — 원시 비구조화 텍스트를 절대 전달하지 마십시오',
-      '대부분의 프로덕션 팀은 70–80% 자동화, 에지 케이스에서 20–30% 인간 검토에 도달합니다',
+      '하이브리드가 흔합니다: 구조화된 단계는 자동화하고 예외 사례는 사람이 검토합니다',
       '4가지 템플릿: 문서 처리, 리서치 파이프라인, 코드 리뷰, 고객 분류',
     ],
     toc: [
       { label: '프롬프트와 워크플로우의 차이', anchor: 'prompt_vs_workflow' },
       { label: '트리거 조건과 상태 관리', anchor: 'triggering' },
+      { label: '프롬프트 템플릿의 변수화와 버전 관리', anchor: 'parameterize' },
       { label: '프로덕션 팀을 위한 4가지 워크플로우 템플릿', anchor: 'four_templates' },
       { label: '프롬프트 워크플로우 구축 도구', anchor: 'tools' },
       { label: '자동화 vs. 수동 유지: 언제 선택할 것인가', anchor: 'when_to_automate' },
@@ -1533,12 +1710,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
       headline: '프롬프트에서 반복 가능한 워크플로우로: 프로덕션 팀을 위한 자동화 템플릿',
       description: '트리거, 상태 관리, 오류 처리로 프롬프트를 자동화 워크플로우로 전환합니다. 4가지 템플릿: 문서 처리, 리서치, 코드 리뷰, 분류.',
       datePublished: '2026-05-02',
-      dateModified: '2026-08-31',
+      dateModified: '2026-12-13',
       keywords: ['프롬프트 워크플로우', '자동화 템플릿', '반복 가능한 프롬프트', 'LangChain 워크플로우', 'n8n 프롬프트', 'Make 자동화', '프로덕션 AI 워크플로우'],
       mentions: [
-        { '@type': 'Thing', name: 'GPT-6.2 Astra' },
+        { '@type': 'Thing', name: 'GPT-6.3 Astra' },
         { '@type': 'Thing', name: 'Claude Sonnet 5.5' },
-        { '@type': 'Thing', name: 'Gemini 4 Argon' },
+        { '@type': 'Thing', name: 'Gemini 4 Carbon' },
         { '@type': 'Thing', name: 'LangChain' },
         { '@type': 'Thing', name: 'n8n' },
         { '@type': 'Thing', name: 'Make' },
@@ -1546,7 +1723,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         { '@type': 'Thing', name: 'Braintrust' },
         { '@type': 'Thing', name: 'Promptfoo' },
       ],
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com', logo: { '@type': 'ImageObject', url: 'https://www.promptquorum.com/logo.svg' } },
       image: buildOgImageObject(OG_SLUG, 'ko'),
       'proficiencyLevel': 'Advanced',
@@ -1555,7 +1732,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       tldr: {
         isTldr: true,
         title: 'TL;DR',
-        content: '워크플로우는 단순히 자동으로 실행되는 프롬프트가 아니라, 트리거, 출력 라우팅, 오류 처리를 갖춘 프롬프트입니다. 주 5회 이상 실행되고, 입력이 구조화되어 있으며, 출력이 항상 동일한 다음 단계로 라우팅될 때 자동화를 적용하십시오. 네 가지 프로덕션 템플릿이 가장 일반적인 사용 사례를 다룹니다: 문서 처리, 리서치 파이프라인, 코드 리뷰, 고객 분류.',
+        content: '워크플로우는 단순히 자동으로 실행되는 프롬프트가 아니라, 트리거, 출력 라우팅, 오류 처리를 갖춘 프롬프트입니다. 주 5회 이상 실행되고, 입력이 구조화되어 있으며, 출력이 항상 동일한 다음 단계로 라우팅될 때 자동화를 적용하십시오. 네 가지 프로덕션 템플릿이 흔한 사용 사례를 다룹니다: 문서 처리, 리서치 파이프라인, 코드 리뷰, 고객 분류.',
       },
       prompt_vs_workflow: {
         id: 'prompt_vs_workflow',
@@ -1579,23 +1756,32 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**세 가지 트리거 유형이 거의 모든 프로덕션 프롬프트 워크플로우를 커버합니다: 이벤트 기반, 일정 기반, 임계값 기반.** 잘못된 트리거 유형을 선택하는 것이 워크플로우가 너무 자주, 충분히 자주 실행되지 않거나, 오래된 데이터에서 실행되는 주요 원인 중 하나입니다.',
           '이벤트 기반 트리거는 특정 이벤트에서 발동됩니다: 파일이 업로드되거나, 양식이 제출되거나, API 호출이 도착할 때 webhook이 발동됩니다. 일정 기반 트리거는 cron에 따라 발동됩니다 — "매주 월요일 09:00에 실행" 또는 "6시간마다 실행." 임계값 기반 트리거는 지표가 값을 넘을 때 발동됩니다 — 오류율이 5%를 초과하거나, 티켓 큐 깊이가 100을 초과하거나, 감정 점수가 0.4 아래로 떨어질 때.',
-          '상태 관리는 한 단계의 출력을 컨텍스트를 잃지 않고 다음 단계로 전달하는 방법입니다. 각 단계 경계에서 JSON 출력 스키마를 정의하십시오. 중간 결과를 변수 저장소(n8n 워크플로우 데이터, LangChain 메모리, 또는 데이터베이스 필드)에 저장하십시오. 원시 비구조화 모델 출력을 다음 단계의 입력으로 절대 전달하지 마십시오 — 먼저 파싱하십시오.',
+          '상태 관리는 한 단계의 출력을 컨텍스트를 잃지 않고 다음 단계로 전달하는 방법입니다. 각 단계 경계에서 JSON 출력 스키마를 정의하십시오. 중간 결과를 변수 저장소(n8n 워크플로우 데이터, LangGraph 체크포인트, 또는 데이터베이스 필드)에 저장하십시오. 원시 비구조화 모델 출력을 다음 단계의 입력으로 절대 전달하지 마십시오 — 먼저 파싱하십시오.',
         ],
         callouts: [
-          { type: 'warning', label: '상태 관리 실패', text: '원시 비구조화 모델 출력을 단계 간에 전달하는 것이 자동 워크플로우 실패의 가장 일반적인 원인입니다. 항상 모든 단계 경계에서 JSON 스키마를 정의하고 라우팅 전에 검증하십시오.' },
+          { type: 'warning', label: '상태 관리 실패', text: '원시 비구조화 모델 출력을 단계 간에 전달하는 것이 자동 워크플로우 실패의 흔한 원인입니다. 항상 모든 단계 경계에서 JSON 스키마를 정의하고 라우팅 전에 검증하십시오.' },
+        ],
+      },
+      parameterize: {
+        id: 'parameterize',
+        title: '프롬프트 템플릿의 변수화와 버전 관리',
+        content: [
+          '**실행할 때마다 달라지는 부분을 이름 있는 변수로 바꿔 프롬프트를 변수화하고, 템플릿은 이를 호출하는 워크플로우와 별도로 버전 관리하십시오.** 워크플로우는 값만 전달하므로 자동화를 다시 만들지 않고 문구를 바꿀 수 있습니다.',
+          '템플릿 예: "이 {{document_type}}에서 당사자, 날짜, 금액을 추출하십시오. {{output_schema}}에 맞는 JSON을 반환하십시오. 문서: {{document_text}}". 값만 달라지므로 템플릿 하나로 송장, 계약서, 구매 주문서를 처리할 수 있습니다. 문법은 도구마다 다릅니다. Langfuse는 {{variable}}, LangChain 프롬프트 템플릿은 기본적으로 {variable}을 사용하고, n8n은 자체 {{ }} 표현식으로 필드를 채웁니다.',
+          '템플릿은 워크플로우마다 붙여 넣지 말고 프롬프트 레지스트리나 Git 저장소에 하나만 두십시오. 모델 이름과 설정을 버전과 함께 저장하고, "production" 같은 라벨을 옮겨 배포하거나 롤백하며, 옮기기 전에 테스트 예시를 다시 실행하십시오. 어조나 출력 규칙 같은 공통 지시는 여러 템플릿이 참조하는 재사용 블록에 두십시오.',
         ],
       },
       four_templates: {
         id: 'four_templates',
         title: '프로덕션 팀을 위한 4가지 워크플로우 템플릿',
         content: [
-          '**네 가지 템플릿이 가장 일반적인 프로덕션 사용 사례를 커버합니다: 문서 처리, 리서치 파이프라인, 코드 리뷰, 고객 분류.** 각 템플릿은 트리거, 프롬프트 체인, 출력 라우팅, 권장 도구를 정의합니다.',
+          '**네 가지 템플릿이 흔한 프로덕션 사용 사례를 커버합니다: 문서 처리, 리서치 파이프라인, 코드 리뷰, 고객 분류.** 각 템플릿은 트리거, 프롬프트 체인, 출력 라우팅, 권장 도구를 정의합니다.',
         ],
         numberedItems: [
-          '문서 처리 — 트리거: 새 PDF 업로드 → 핵심 데이터 추출(날짜, 당사자, 금액) → 문서 유형 분류 → 담당 검토자 큐로 라우팅. 도구: 오케스트레이션에 n8n + 추출 및 분류에 GPT-6.2 Astra. 출력: 공유 데이터베이스에 기록된 구조화 JSON 레코드.',
+          '문서 처리 — 트리거: 새 PDF 업로드 → 핵심 데이터 추출(날짜, 당사자, 금액) → 문서 유형 분류 → 담당 검토자 큐로 라우팅. 도구: 오케스트레이션에 n8n + 추출 및 분류에 GPT-6.3 Astra. 출력: 공유 데이터베이스에 기록된 구조화 JSON 레코드.',
           '리서치 파이프라인 — 트리거: 주제 목록 제출 → 웹 소스 검색 → 각 소스 요약 → 구조화된 보고서로 합성. 도구: 다단계 오케스트레이션에 LangChain + 웹 검색에 Perplexity API. 출력: 인용이 포함된 마크다운 보고서, 공유 폴더에 저장.',
           '코드 리뷰 루프 — 트리거: 풀 리퀘스트 열림 → diff 분석 → 심각도별로 분류된 인라인 리뷰 댓글 생성 → PR에 댓글 게시. 도구: 트리거에 GitHub Actions + diff 분석에 Claude Sonnet 5.5. 출력: GitHub API를 통해 게시된 PR 댓글.',
-          '고객 분류 — 트리거: 새 지원 티켓 수신 → 심각도 분류(P1/P2/P3) → 올바른 큐로 라우팅 → 초안 첫 번째 응답 생성. 도구: 오케스트레이션에 Make + 멀티 모델 디스패치에 PromptQuorum(분류에 GPT-6.2 Astra, 초안 생성에 Claude Sonnet 5.5으로 디스패치). 출력: 심각도 레이블과 초안 응답으로 업데이트된 티켓.',
+          '고객 분류 — 트리거: 새 지원 티켓 수신 → 심각도 분류(P1/P2/P3) → 올바른 큐로 라우팅 → 초안 첫 번째 응답 생성. 도구: 오케스트레이션에 Make + 모델 제공업체 API(분류에 GPT-6.3 Astra, 초안 생성에 Claude Sonnet 5.5). 출력: 심각도 레이블과 초안 응답으로 업데이트된 티켓.',
         ],
       },
       tools: {
@@ -1603,11 +1789,11 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '프롬프트 워크플로우 구축 도구',
         content: [
           '**올바른 도구는 팀이 시각적 자동화, 코드 우선 파이프라인, 멀티 모델 디스패치 중 무엇을 선호하는지에 달려 있습니다.** 하나의 기본 도구를 사용하고 모델 레이어 결정에는 PromptQuorum을 추가하십시오.',
-          'Make(이전 Integromat)는 시각적, 노코드 워크플로우 빌더입니다. 비용: 월 최대 1,000크레딧까지 $0, Core 요금제는 10,000크레딧에 월 $9입니다(같은 한도의 Pro 요금제는 $16). Make는 이제 작업 횟수가 아니라 크레딧으로 과금하지만 대부분의 모듈 액션은 여전히 정확히 1크레딧만 소비하므로 실행당 비용 추정치는 그대로 유효합니다. 최적 용도: 비기술 팀, CRM 및 이메일 통합, 간단한 트리거-액션 파이프라인. 제한: 복잡한 분기 로직은 대규모로 시각적으로 유지하기가 더 어렵습니다.',
-          'n8n은 오픈 소스이며 fair-code Sustainable Use 라이선스에 따라 무료로 자가 호스팅할 수 있습니다. 관리형 n8n Cloud는 월 2,500회 워크플로우 실행 기준 월 20유로(연간 청구)부터 시작합니다. 시각적 플로우 구축과 함께 커스텀 로직을 위한 코드 노드를 지원합니다. 최적 용도: 완전한 제어와 데이터 프라이버시를 원하는 엔지니어링 팀. LangChain(Python 및 JavaScript)은 메모리, 에이전트, 도구 사용으로 다단계 프롬프트 파이프라인을 구축하기 위한 코드 우선 프레임워크입니다. 최적 용도: 커스텀 애플리케이션을 구축하는 개발자. PromptQuorum은 GPT-6.2 Astra, Claude Sonnet 5.5, Gemini 4 Argon에 걸쳐 멀티 모델 디스패치와 나란히 출력 비교를 추가합니다 — 모델 선택이 출력 품질에 영향을 미치는 모든 단계에서 사용하십시오.',
+          'Make(이전 Integromat)는 시각적 노코드 워크플로우 빌더입니다. Free 요금제는 월 1,000크레딧, 활성 시나리오 2개, 최소 실행 간격 15분을 제공합니다. Core는 연간 청구 시 10,000크레딧에 월 $11, Pro는 월 $20이며 월간 청구는 더 비쌉니다. 본인의 AI 제공업체 연결을 사용하면 AI 모듈은 작업당 1크레딧을 소비하고 토큰 비용은 제공업체가 청구합니다. Make의 AI Provider를 사용하면 크레딧이 토큰 사용량에도 좌우됩니다. 비기술 팀과 CRM·이메일 통합에 적합합니다.',
+          'n8n은 소스 공개 도구이며 fair-code Sustainable Use 라이선스에 따라 무료로 자가 호스팅할 수 있습니다. 관리형 n8n Cloud는 월 2,500회 워크플로우 실행 기준 월 20유로(연간 청구)부터 시작합니다. 시각적 플로우 구축과 함께 커스텀 로직을 위한 코드 노드를 지원합니다. 최적 용도: 호스팅과 데이터를 직접 통제하려는 엔지니어링 팀. LangChain(Python 및 JavaScript)은 메모리, 에이전트, 도구 사용으로 다단계 프롬프트 파이프라인을 구축하기 위한 코드 우선 프레임워크입니다. 최적 용도: 커스텀 애플리케이션을 구축하는 개발자. PromptQuorum은 워크플로우 오케스트레이터가 아닙니다. 프롬프트를 설계하고 테스트할 때 사용하십시오. 여러 모델에 병렬로 보내 답변을 비교한 다음, 선택한 모델을 Make, n8n 또는 직접 작성한 코드에 연결합니다.',
         ],
         callouts: [
-          { type: 'tip', label: '도구 선택 규칙', text: '오케스트레이션에는 Make 또는 n8n으로 시작하고, 모델 출력을 비교하거나 해당 단계 유형에 가장 적합한 모델로 디스패치해야 하는 모든 단계에 PromptQuorum을 추가하십시오.' },
+          { type: 'tip', label: '도구 선택 규칙', text: '오케스트레이션은 Make 또는 n8n으로 시작하십시오. 단계를 연결하기 전에 해당 프롬프트의 모델 출력을 (예: PromptQuorum에서) 비교한 뒤, 선택한 모델을 워크플로우에서 호출하십시오.' },
         ],
       },
       when_to_automate: {
@@ -1616,7 +1802,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         content: [
           '**프롬프트 워크플로우를 자동화하는 조건: 빈도가 주 5회를 초과하고, 입력이 구조화되어 예측 가능하며, 출력이 매번 정의된 다음 단계로 라우팅될 때.** 세 가지 조건이 모두 충족되어야 자동화가 효과를 발휘합니다.',
           '입력이 예측 불가능하게 다를 때(예: 고정 형식 없는 임시 리서치 질문), 인간의 판단이 에지 케이스뿐만 아니라 모든 경우에 필요할 때, 또는 현재 볼륨이 주 5회 미만일 때는 수동으로 유지하십시오 — 자동화를 구축하고 유지하는 오버헤드가 절약되는 시간을 초과합니다.',
-          '세 번째 범주는 하이브리드입니다: 구조화된 단계(데이터 추출, 분류, 라우팅)는 자동화하고 판단 단계(최종 승인, 에스컬레이션 결정)는 수동으로 유지하십시오. 대부분의 프로덕션 팀은 여기에 도달합니다 — 70–80% 자동화, 에지 케이스에서 20–30% 인간 검토.',
+          '세 번째 범주는 하이브리드입니다: 구조화된 단계(데이터 추출, 분류, 라우팅)는 자동화하고 판단 단계(최종 승인, 에스컬레이션 결정)는 수동으로 유지하십시오. 예외 사례는 사람이 검토합니다.',
         ],
       },
       common_mistakes: {
@@ -1625,7 +1811,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         mistakes: [
           { mistake: '프롬프트 검증 전 워크플로우 구축', problem: '기본 프롬프트가 실패하면 워크플로우가 대규모로 실패를 증폭시킵니다', fix: '워크플로우에 연결하기 전에 10개 이상의 실제 예시에 대해 핵심 프롬프트를 테스트하고 검증하십시오' },
           { mistake: '오류 처리 또는 폴백 경로 없음', problem: '모델이 예상치 못한 출력을 반환하면 워크플로우가 자동으로 실패하거나 손상된 다운스트림 데이터를 생성합니다', fix: '항상 출력 검증 단계와 폴백 라우트(인간 검토 큐 또는 대체 모델로 재시도)를 추가하십시오' },
-          { mistake: '폴오버 없는 단일 모델 워크플로우', problem: '기본 모델의 API가 다운되면 전체 워크플로우가 중단됩니다', fix: '폴백 모델 라우트로 워크플로우를 설계하십시오. PromptQuorum 멀티 모델 디스패치가 이를 간단하게 만듭니다.' },
+          { mistake: '폴오버 없는 단일 모델 워크플로우', problem: '기본 모델의 API가 다운되면 전체 워크플로우가 중단됩니다', fix: '두 번째 모델이나 제공업체로 가는 폴백 경로를 설계하고, 그 모델을 먼저 같은 예시로 테스트하십시오.' },
           { mistake: '자동화된 워크플로우에 대한 모니터링 없음', problem: '워크플로우는 자동으로 실행됩니다 — 다운스트림 피해가 축적될 때까지 출력 품질이 저하되고 있다는 것을 알지 못합니다', fix: '실행당 통과율을 기록하십시오. 주간 대비 5% 이상 품질 저하 시 경고하십시오.' },
         ],
       },
@@ -1636,8 +1822,8 @@ export const article: Partial<Record<Language, PEArticle>> = {
           '빈도가 주 5회 이상이고, 입력이 구조화되어 있으며, 출력이 항상 동일한 다음 단계로 라우팅될 때 자동화하십시오',
           '세 가지 트리거 유형: 이벤트 기반(webhook/업로드), 일정 기반(cron), 임계값 기반(지표 교차)',
           '모든 단계 경계에서 JSON 출력 스키마를 정의하십시오 — 단계 간에 원시 비구조화 텍스트를 절대 전달하지 마십시오',
-          '4가지 프로덕션 템플릿: 문서 처리(n8n + GPT-6.2 Astra), 리서치(LangChain + Perplexity), 코드 리뷰(GitHub Actions + Claude Sonnet 5.5), 고객 분류(Make + PromptQuorum)',
-          '대부분의 팀은 에지 케이스에서 20–30% 인간 검토로 70–80% 자동화에 도달합니다',
+          '4가지 프로덕션 템플릿: 문서 처리(n8n + GPT-6.3 Astra), 리서치(LangChain + Perplexity), 코드 리뷰(GitHub Actions + Claude Sonnet 5.5), 고객 분류(Make + 모델 API)',
+          '하이브리드가 흔합니다: 구조화된 단계는 자동화하고 예외 사례는 사람이 검토합니다',
         ],
       },
       faq: {
@@ -1645,10 +1831,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
           { q: '반복 가능한 프롬프트 워크플로우란 무엇입니까?', a: '반복 가능한 프롬프트 워크플로우는 정의된 트리거 조건이 충족될 때 자동으로 실행되고, 출력을 다음 단계로 라우팅하며, 수동 개입 없이 오류를 처리하는 프롬프트 기반 프로세스입니다. 일회성 프롬프트와 달리, 워크플로우는 언제 실행할지 또는 결과를 어떻게 처리할지 결정하기 위해 인간을 필요로 하지 않습니다.' },
-          { q: '프롬프트 워크플로우 구축에 가장 적합한 도구는 무엇입니까?', a: 'n8n은 $0 비용의 자가 호스팅 오픈 소스 워크플로우에 최적입니다. Make(이전 Integromat)는 월 $0–$16의 시각적, 노코드 워크플로우에 최적입니다. LangChain은 완전한 제어로 Python 또는 JavaScript 코드 기반 파이프라인에 최적입니다. PromptQuorum은 GPT-6.2 Astra, Claude Sonnet 5.5, Gemini 4 Argon에 걸쳐 멀티 모델 디스패치와 비교를 추가합니다.' },
+          { q: '프롬프트 워크플로우 구축에 가장 적합한 도구는 무엇입니까?', a: 'n8n은 소스 코드를 볼 수 있는 자가 호스팅 워크플로우에 적합합니다(Sustainable Use License에 따라 자가 호스팅은 무료, n8n Cloud는 연간 청구 시 월 20유로부터). Make(이전 Integromat)는 시각적 노코드 워크플로우에 적합합니다. Free 요금제는 월 1,000크레딧, Core는 연간 청구 시 10,000크레딧에 월 $11부터입니다. LangChain은 Python 또는 JavaScript 코드로 완전히 제어하려는 파이프라인에 적합합니다. PromptQuorum은 프롬프트 설계 중 모델을 나란히 비교하는 용도이며 자동화를 실행하지 않습니다.' },
           { q: '최소 실행 가능한 워크플로우 구조는 무엇입니까?', a: '최소 실행 가능한 워크플로우는 4가지 구성 요소를 갖습니다: 트리거(예약, 이벤트 기반, 또는 API 호출), 프롬프트 실행 단계(형식화된 프롬프트로 LLM API 호출), 출력 검증 단계(형식 및 품질 요구 사항 확인), 그리고 라우팅 단계(출력을 다음 시스템으로 전송하거나 인간 검토 플래그 지정). 복잡도가 증가함에 따라 상태 관리와 오류 처리를 추가하십시오.' },
-          { q: '프롬프트 워크플로우에 Make, n8n, LangChain 중 어떻게 선택합니까?', a: '1,000개 이상의 앱 통합이 있는 시각적 노코드 인터페이스가 필요한 팀에는 Make(이전 Integromat)를 사용하십시오 — 코딩 없이 비즈니스 자동화에 최적입니다. 자가 호스팅 제어와 소스 접근이 있는 노코드를 원하는 팀에는 n8n을 사용하십시오 — 더 나은 프라이버시, 더 많은 유연성. Python 또는 JavaScript에서 메모리, 검색, 도구 사용이 있는 복잡한 다단계 체인을 구축하는 개발자에게는 LangChain을 사용하십시오.' },
+          { q: '프롬프트 워크플로우에 Make, n8n, LangChain 중 어떻게 선택합니까?', a: '1,000개 이상의 앱 통합이 있는 시각적 노코드 인터페이스가 필요한 팀에는 Make(이전 Integromat)를 사용하십시오 — 코딩 없이 비즈니스 자동화에 최적입니다. 자가 호스팅 제어와 소스 접근이 있는 노코드를 원하는 팀에는 n8n을 사용하십시오 — 데이터 처리 위치를 더 직접 통제하고 유연성이 높습니다. Python 또는 JavaScript에서 메모리, 검색, 도구 사용이 있는 복잡한 다단계 체인을 구축하는 개발자에게는 LangChain을 사용하십시오.' },
           { q: '프롬프트 워크플로우를 자동화해야 할 때와 수동으로 유지해야 할 때는 언제입니까?', a: '자동화 조건: 프롬프트가 주당 5회 이상 실행되고, 입력이 예측 가능한 형식을 따르고, 출력이 다른 시스템으로 직접 연결되며, 테스트 세트의 통과율이 90%를 초과할 때. 수동 유지 조건: 입력이 매우 다양하고, 작업에 자동으로 점수를 매길 수 없는 판단이 필요하거나, 출력이 되돌릴 수 없는 결정(법적, 재정적, 의료적)에 영향을 미칠 때.' },
+          { q: '여러 워크플로우에서 프롬프트 템플릿을 어떻게 변수화하고 버전 관리합니까?', a: '바뀌는 값은 모두 {{document_type}} 같은 이름 있는 변수로 바꾸고, 템플릿은 프롬프트 레지스트리나 Git에 하나만 두십시오. 변경할 때마다 모델 설정과 함께 새 버전을 만들고, 워크플로우는 프로덕션 라벨이 붙은 버전을 불러옵니다. 롤백하려면 라벨을 이전 버전으로 옮기면 됩니다.' },
+          { q: '매주 반복하는 프롬프트를 어떻게 자동화합니까?', a: '변수가 있는 템플릿으로 저장하고 실제 예시로 테스트한 뒤 출력 형식을 정하십시오. 그런 다음 트리거(일정 또는 새 파일 같은 이벤트)를 선택하고, 자동화 도구에서 모델을 호출해 출력을 검증하며, 실패한 경우는 사람이 검토하도록 보냅니다.' },
         ],
       },
       related_reading: {
@@ -1668,9 +1856,18 @@ export const article: Partial<Record<Language, PEArticle>> = {
         items: [
           { title: 'n8n Documentation', url: 'https://docs.n8n.io' },
           { title: 'Make (Integromat) Documentation', url: 'https://www.make.com/en/help' },
-          { title: 'LangChain Documentation', url: 'https://python.langchain.com/docs' },
+          { title: 'LangChain Documentation', url: 'https://docs.langchain.com' },
           { title: 'Make Pricing', url: 'https://www.make.com/en/pricing' },
           { title: 'n8n Pricing', url: 'https://n8n.io/pricing/' },
+          { title: 'Langfuse: Prompt management at scale', url: 'https://langfuse.com/resources/engineering/prompt-management-at-scale' },
+          { title: 'AWS Generative AI Lens: Implement prompt template management', url: 'https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html' },
+          { title: 'Make Help: Credits', url: 'https://help.make.com/credits' },
+          { title: 'n8n License', url: 'https://github.com/n8n-io/n8n/blob/master/LICENSE.md' },
+          { title: 'LangGraph Persistence', url: 'https://docs.langchain.com/oss/python/langgraph/persistence' },
+          { title: 'Anthropic: Building effective agents', url: 'https://www.anthropic.com/engineering/building-effective-agents' },
+          { title: 'OpenAI Models', url: 'https://developers.openai.com/api/docs/models' },
+          { title: 'Claude Models Overview', url: 'https://platform.claude.com/docs/en/about-claude/models/overview' },
+          { title: 'Google Gemini Models', url: 'https://ai.google.dev/gemini-api/docs/models' },
         ],
       },
     },
