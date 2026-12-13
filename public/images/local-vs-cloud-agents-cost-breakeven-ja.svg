@@ -13,7 +13,7 @@
   <!-- Row 1 -->
   <text x="40" y="115" font-size="12" fill="#1C1B1F" font-family="system-ui, sans-serif">100万トークン/月</text>
   <text x="240" y="115" font-size="12" font-weight="600" fill="#34A853" font-family="'SF Mono', Monaco, monospace">$20</text>
-  <text x="480" y="115" font-size="12" fill="#49454F" font-family="'SF Mono', Monaco, monospace">$50 (ハード)</text>
+  <text x="480" y="115" font-size="12" fill="#49454F" font-family="'SF Mono', Monaco, monospace">¥11,000〜 (ハード)</text>
   <circle cx="730" cy="111" r="12" fill="#34A853"/>
   <text x="730" y="116" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="system-ui, sans-serif">Cloud</text>
   <line x1="18" y1="128" x2="782" y2="128" stroke="#F7F2FA" stroke-width="1"/>
@@ -21,7 +21,7 @@
   <!-- Row 2 -->
   <text x="40" y="155" font-size="12" fill="#1C1B1F" font-family="system-ui, sans-serif">1000万トークン/月</text>
   <text x="240" y="155" font-size="12" font-weight="600" fill="#34A853" font-family="'SF Mono', Monaco, monospace">$200</text>
-  <text x="480" y="155" font-size="12" fill="#49454F" font-family="'SF Mono', Monaco, monospace">$50 + 電力</text>
+  <text x="480" y="155" font-size="12" fill="#49454F" font-family="'SF Mono', Monaco, monospace">¥11,000〜 + 電力</text>
   <circle cx="730" cy="151" r="12" fill="#34A853"/>
   <text x="730" y="156" font-size="10" font-weight="700" fill="#FFFFFF" text-anchor="middle" font-family="system-ui, sans-serif">Cloud</text>
   <line x1="18" y1="168" x2="782" y2="168" stroke="#F7F2FA" stroke-width="1"/>
