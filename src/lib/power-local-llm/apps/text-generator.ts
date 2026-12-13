@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'freemium',
   hardware: { ramGb: null, vramGb: null, cpuOnly: null }, // per github.com/nhaouari/obsidian-textgenerator-plugin README, checked 2026-09-13 — no hardware/system-requirements section; it's a thin Obsidian plugin, depends entirely on the LLM backend the user configures, no fixed floor of its own
-  stars: 2000,
+  stars: 1999,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['docs'],
