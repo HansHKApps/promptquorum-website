@@ -1,0 +1,332 @@
+
+## 2026-12-13 (vs origin/main)
+- h2oGPT ([github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)) is a free, Apache 2.0-licensed tool for private, self-hosted document chat and RAG, with ${starsFor('en')('h2ogpt')} GitHub stars — but H2O.ai archived the repository (made it read-only) on February 26, 2026, so it no longer receive
+- Apache 2.0 license; ${starsFor('en')('h2ogpt')} GitHub stars and about 1,300 forks
+- Supported RAG over documents, images, audio, and video; local and hosted inference backends including Ollama, vLLM, llama.cpp, and Hugging Face TGI; vision and voice models; an OpenAI-compatible API
+- Last upstream code update: ${formatDisplayDate('2025-10-09', 'en')}; last tagged release: 0.2.1 (${formatDisplayDate('2024-06-04', 'en')})
+- Apache 2.0 license, ${starsFor('en')('h2ogpt')} GitHub stars and about 1,300 forks
+- Local and hosted inference backends: Ollama, Hugging Face TGI, vLLM, llama.cpp/GGML, ExLLaMa, plus OpenAI, Azure OpenAI, Anthropic, Google, MistralAI, and Groq for API-based models
+- No code update since ${formatDisplayDate('2025-10-09', 'en')}, and the repository has been archived since ${formatDisplayDate('2026-02-26', 'en')}: treat h2oGPT as unmaintained. Do not plan a production deployment around it — evaluate h2oGPTe or another actively maintained tool, and review the code 
+- h2oGPT is an open-source application from H2O.ai for private chat and document question-answering: you point it at a local or API-based LLM, upload files, and ask questions grounded in that content instead of the model's general training data. The project is hosted at github.com/h2oai/h2ogpt and has
+- Vector stores: Chroma, Weaviate, or an in-memory FAISS index, with semantic chunking (which needs a GPU) and HYDE (Hypothetical Document Embeddings) to improve retrieval quality
+- Multi-user support: native username/password authentication plus Google OAuth, with per-user state preservation in the UI
+- The design goal, per H2O.ai\'s own framing, was privacy: a document Q&A and chat system that can run 100% offline with no data leaving your infrastructure — the opposite of sending sensitive documents to a third-party API. One setting to know: the project\'s offline guide says the UI reports clicked
+- Voice: streaming speech-to-text via Whisper, plus text-to-speech using Microsoft SpeechT5 (MIT-licensed per the README) and an MPL2-licensed TTS package with voice cloning
+- Extras beyond chat: web lookups inside conversations and over your own files; task agents that can research, answer from documents, run Python, and work with CSV spreadsheets; a bake-off mode for comparing several models side by side; command-line use; JSON output; and the option to put Open WebUI i
+- Set up a Python 3.10 environment and install from requirements.txt, or use Docker, which the README recommends for full capabilities. The prebuilt image gcr.io/vorvan/h2oai/h2ogpt-runtime:0.2.1 expects CUDA drivers that handle 12.1 or higher for GPU use.
+- Launch the application with the project\'s generate.py entry point, or start the Docker Compose stack, then open the web interface at http://localhost:7860.
+- Turn off UI analytics: set the environment variable H2OGPT_ENABLE_HEAP_ANALYTICS=False or pass --enable-heap-analytics=False. The project\'s offline guide says only interface element IDs are recorded, not your inputs or documents.
+- Yes. h2oGPT can be configured to use only local inference backends (llama.cpp, a locally run Hugging Face model, or Ollama) with no calls to external API providers, which matches the project\'s original privacy-first design goal. Disable the UI analytics too (--enable-heap-analytics=False), and foll
+- Actively developed; v1.7.6 released ${formatDisplayDate('2026-11-12', 'en')}
+- Managed cloud, on-premises, own cloud, or air-gapped
+- If you need a supported product with a roadmap, evaluate h2oGPTe directly at [h2ogpte.genai.h2o.ai](https://h2ogpte.genai.h2o.ai) rather than assuming the open-source h2oGPT repository will receive the same attention.
+- Open WebUI License (branding clause)
+- API layer for private AI apps
+- H2O.ai launched h2oGPT and the companion fine-tuning framework H2O LLM Studio on May 11, 2023, framing both as tools for organizations that wanted to control their own LLM instead of sending data to a third-party API. Sri Ambati said at launch: "Every company needs its own GPT." He also described th
+- H2O.ai documented the project's design and evaluation in an academic paper, "h2oGPT: Democratizing Large Language Models" (arXiv:2306.08161). The repository has ${starsFor('en')('h2ogpt')} GitHub stars and about 1,300 forks. H2O.ai archived it on February 26, 2026, at which point the company's devel
+- No. H2O.ai archived the github.com/h2oai/h2ogpt repository (made it read-only) on February 26, 2026. The code still works and can be forked under Apache 2.0, but it no longer receives official commits, patches, or issue triage. The last code update to the repository was on ${formatDisplayDate('2025-
+- Yes, when configured to use only local inference backends (llama.cpp, a locally run Hugging Face model, or Ollama) instead of hosted APIs — this offline-first design was the project\'s original goal. The web interface\'s click analytics are on by default, so switch them off as well.
+- ${starsFor('en')('h2ogpt')} stars and about 1,300 forks on github.com/h2oai/h2ogpt. The repository has been archived since ${formatDisplayDate('2026-02-26', 'en')}; check it directly for the current count.
+- Does h2oGPT send usage data?
+- By default the web interface uses Heap analytics to record which interface elements are clicked; the project says no inputs or data are included. To switch it off, set H2OGPT_ENABLE_HEAP_ANALYTICS=False or pass --enable-heap-analytics=False.
+- https://docs.h2o.ai/enterprise-h2ogpte/changelog/v1.7
+- Enterprise h2oGPTe 1.7 changelog
+- Release history of the commercial product, including v1.7.6.
+- https://h2o.ai/platform/enterprise-h2ogpte/
+- Enterprise h2oGPTe product page
+- Deployment options: managed cloud and self-run hybrid cloud, including air-gapped.
+- https://github.com/h2oai/h2ogpt/blob/main/docs/README_offline.md
+- h2oGPT offline mode guide
+- Offline setup, firewall advice, and how to disable UI analytics.
+- h2oGPT ([github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)) ist ein kostenloses, Apache-2.0-lizenziertes Tool für privaten, selbst gehosteten Dokumenten-Chat und RAG mit ${starsFor('de')('h2ogpt')} GitHub-Stars — aber H2O.ai hat das Repository am 26. Februar 2026 archiviert (nur lesbar gemac
+- Apache-2.0-Lizenz; ${starsFor('de')('h2ogpt')} GitHub-Stars und rund 1.300 Forks
+- RAG über Dokumente, Bilder, Audio und Video; lokale und gehostete Inferenz-Backends, darunter Ollama, vLLM, llama.cpp und Hugging Face TGI; Vision- und Sprachmodelle; eine OpenAI-kompatible API
+- Letztes Code-Update: ${formatDisplayDate('2025-10-09', 'de')}; letztes getaggtes Release: 0.2.1 (${formatDisplayDate('2024-06-04', 'de')})
+- Apache-2.0-Lizenz, ${starsFor('de')('h2ogpt')} GitHub-Stars und rund 1.300 Forks
+- Lokale und gehostete Inferenz-Backends: Ollama, Hugging Face TGI, vLLM, llama.cpp/GGML, ExLLaMa, plus OpenAI, Azure OpenAI, Anthropic, Google, MistralAI und Groq für API-basierte Modelle
+- Seit dem ${formatDisplayDate('2025-10-09', 'de')} gab es kein Code-Update, und das Repository ist seit dem ${formatDisplayDate('2026-02-26', 'de')} archiviert: Behandeln Sie h2oGPT als nicht mehr gepflegt. Planen Sie keinen Produktivbetrieb damit — prüfen Sie h2oGPTe oder ein anderes aktiv gepflegte
+- h2oGPT ist eine Open-Source-Anwendung von H2O.ai für privaten Chat und Dokumenten-Frage-Antwort: Sie verbinden es mit einem lokalen oder API-basierten LLM, laden Dateien hoch und stellen Fragen, die auf diesem Inhalt basieren statt auf dem allgemeinen Trainingswissen des Modells. Das Projekt liegt u
+- Vektorspeicher: Chroma, Weaviate oder ein In-Memory-FAISS-Index, mit semantischem Chunking (benötigt eine GPU) und HYDE (Hypothetical Document Embeddings) zur Verbesserung der Retrieval-Qualität
+- Multi-User-Unterstützung: native Benutzername-/Passwort-Authentifizierung plus Google OAuth, mit gespeichertem Zustand je Benutzer in der Oberfläche
+- Das Designziel war laut H2O.ais eigener Darstellung Privatsphäre: ein Dokumenten-Q&A- und Chat-System, das zu 100 % offline laufen kann, ohne dass Daten Ihre Infrastruktur verlassen — das Gegenteil davon, sensible Dokumente an eine Drittanbieter-API zu senden. Eine Einstellung sollten Sie kennen: La
+- Sprache: Streaming-Speech-to-Text via Whisper, plus Text-to-Speech mit Microsoft SpeechT5 (laut README MIT-lizenziert) und einem MPL2-lizenzierten TTS-Paket mit Stimmklonen
+- Suche, Agenten und Vergleich: Websuche in Chat und Dokumenten-Q&A; Agenten für Suche, Dokumenten-Q&A, Python-Code und CSV-Daten; ein Bake-off-Modus für mehrere Modelle nebeneinander; eine Kommandozeilen-Oberfläche; ein JSON-Ausgabemodus; außerdem kann Open WebUI h2oGPT als Backend nutzen
+- Eine Umgebung mit Python 3.10 anlegen und aus requirements.txt installieren, oder Docker nutzen, das die README für den vollen Funktionsumfang empfiehlt. Das fertige Image gcr.io/vorvan/h2oai/h2ogpt-runtime:0.2.1 setzt für den GPU-Betrieb CUDA-Treiber ab Version 12.1 voraus.
+- Die Anwendung über den generate.py-Einstiegspunkt des Projekts starten oder den Docker-Compose-Stack hochfahren und dann die Weboberfläche unter http://localhost:7860 öffnen.
+- UI-Analyse abschalten: die Umgebungsvariable H2OGPT_ENABLE_HEAP_ANALYTICS=False setzen oder --enable-heap-analytics=False übergeben. Laut Offline-Leitfaden des Projekts werden nur IDs von Oberflächenelementen erfasst, nicht Ihre Eingaben oder Dokumente.
+- Ja. h2oGPT lässt sich so konfigurieren, dass es ausschließlich lokale Inferenz-Backends (llama.cpp, ein lokal ausgeführtes Hugging-Face-Modell oder Ollama) ohne Aufrufe externer API-Anbieter nutzt — das entspricht dem ursprünglichen, privatsphärenorientierten Designziel des Projekts. Schalten Sie zu
+- Aktiv entwickelt; v1.7.6 erschien am ${formatDisplayDate('2026-11-12', 'de')}
+- Managed Cloud, On-Premises, eigene Cloud oder air-gapped
+- Wenn Sie ein unterstütztes Produkt mit Roadmap benötigen, prüfen Sie h2oGPTe direkt unter [h2ogpte.genai.h2o.ai](https://h2ogpte.genai.h2o.ai), statt anzunehmen, dass das Open-Source-Repository h2oGPT dieselbe Aufmerksamkeit erhält.
+- Open WebUI License (Branding-Klausel)
+- API-Schicht für private KI-Apps
+- H2O.ai brachte h2oGPT und das begleitende Fine-Tuning-Framework H2O LLM Studio am 11. Mai 2023 auf den Markt und positionierte beide als Tools für Organisationen, die ihr eigenes LLM kontrollieren wollten, statt Daten an eine Drittanbieter-API zu senden. Sri Ambati sagte zum Launch: "Every company n
+- H2O.ai dokumentierte Design und Evaluierung des Projekts in einem wissenschaftlichen Paper, "h2oGPT: Democratizing Large Language Models" (arXiv:2306.08161). Das Repository wuchs auf ${starsFor('de')('h2ogpt')} GitHub-Stars und 1.300 Forks, bevor H2O.ai es am 26. Februar 2026 archivierte — zu diesem
+- Nein. H2O.ai hat das Repository github.com/h2oai/h2ogpt am 26. Februar 2026 archiviert (nur lesbar gemacht). Der Code funktioniert weiterhin und kann unter Apache 2.0 geforkt werden, erhält aber keine offiziellen Commits, Patches oder Issue-Bearbeitung mehr. Das letzte Code-Update im Repository stam
+- Ja, wenn es so konfiguriert wird, dass es ausschließlich lokale Inferenz-Backends (llama.cpp, ein lokal ausgeführtes Hugging-Face-Modell oder Ollama) statt gehosteter APIs nutzt — dieses Offline-First-Design war das ursprüngliche Ziel des Projekts. Die Klick-Analyse der Weboberfläche ist standardmäß
+- ${starsFor('de')('h2ogpt')} Stars und rund 1.300 Forks auf github.com/h2oai/h2ogpt. Das Repository ist seit dem ${formatDisplayDate('2026-02-26', 'de')} archiviert; die aktuelle Zahl sehen Sie direkt dort.
+- Sendet h2oGPT Nutzungsdaten?
+- Standardmäßig erfasst die Weboberfläche über Heap Analytics, welche Oberflächenelemente angeklickt werden; laut Projekt sind weder Eingaben noch Daten enthalten. Zum Abschalten setzen Sie H2OGPT_ENABLE_HEAP_ANALYTICS=False oder übergeben --enable-heap-analytics=False.
+- Ja, sofern Sie personenbezogene Daten verarbeiten — die DSGVO gilt unabhängig davon, ob ein Tool aktiv gepflegt wird. Nutzen Sie ausschließlich lokale Inferenz-Backends, gehen Ihre Dokumente nicht an einen externen KI-Anbieter; Rechtsgrundlage, Zugriffsschutz und Löschkonzept bleiben dennoch Ihre Au
+- Als Lernressource oder für einzelne, intern gepflegte Pilotprojekte ja — der Apache-2.0-Code lässt sich frei einsetzen. Für einen dauerhaften Produktivbetrieb im Mittelstand ist die Archivierung jedoch ein reales Risiko: Ohne eigene IT-Ressourcen für Patches und Abhängigkeits-Updates ist h2oGPTe (En
+- https://docs.h2o.ai/enterprise-h2ogpte/changelog/v1.7
+- Changelog Enterprise h2oGPTe 1.7
+- Release-Verlauf des kommerziellen Produkts einschließlich v1.7.6.
+- https://h2o.ai/platform/enterprise-h2ogpte/
+- Produktseite Enterprise h2oGPTe
+- Bereitstellungsoptionen: Managed Cloud und selbst betriebene Hybrid Cloud, auch air-gapped.
+- https://github.com/h2oai/h2ogpt/blob/main/docs/README_offline.md
+- h2oGPT-Leitfaden zum Offline-Modus
+- Offline-Setup, Firewall-Hinweise und Abschalten der UI-Analyse.
+- h2oGPT ([github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)) est un outil gratuit sous licence Apache 2.0 pour le chat documentaire privé et auto-hébergé, avec ${starsFor('fr')('h2ogpt')} étoiles GitHub — mais H2O.ai a archivé le dépôt (mis en lecture seule) le 26 février 2026, il ne reçoit d
+- Licence Apache 2.0 ; ${starsFor('fr')('h2ogpt')} étoiles GitHub et environ 1 300 forks
+- RAG sur documents, images, audio et vidéo ; backends d\'inférence locaux et hébergés dont Ollama, vLLM, llama.cpp et Hugging Face TGI ; modèles de vision et de voix ; une API compatible OpenAI
+- Dernière mise à jour du code : ${formatDisplayDate('2025-10-09', 'fr')} ; dernière version taguée : 0.2.1 (${formatDisplayDate('2024-06-04', 'fr')})
+- Licence Apache 2.0, ${starsFor('fr')('h2ogpt')} étoiles GitHub et environ 1 300 forks
+- Backends d\'inférence locaux et hébergés : Ollama, Hugging Face TGI, vLLM, llama.cpp/GGML, ExLLaMa, plus OpenAI, Azure OpenAI, Anthropic, Google, MistralAI et Groq pour les modèles via API
+- Aucune mise à jour du code depuis le ${formatDisplayDate('2025-10-09', 'fr')} et dépôt archivé depuis le ${formatDisplayDate('2026-02-26', 'fr')} : considérez h2oGPT comme non maintenu. Ne bâtissez pas un déploiement en production dessus — évaluez h2oGPTe ou un autre outil activement maintenu, et ex
+- h2oGPT est une application open source de H2O.ai pour le chat privé et les questions-réponses documentaires : vous la connectez à un LLM local ou via API, importez des fichiers, et posez des questions ancrées dans ce contenu plutôt que dans les connaissances générales du modèle. Le projet est héberg
+- Bases vectorielles : Chroma, Weaviate, ou un index FAISS en mémoire, avec chunking sémantique (qui nécessite un GPU) et HYDE (Hypothetical Document Embeddings) pour améliorer la qualité de récupération
+- Support multi-utilisateurs : authentification native par nom d\'utilisateur et mot de passe plus Google OAuth, avec conservation de l\'état de chaque utilisateur dans l\'interface
+- Selon le positionnement de H2O.ai lui-même, l\'objectif de conception était la confidentialité : un système de questions-réponses documentaires et de chat capable de fonctionner à 100 % hors ligne, sans qu\'aucune donnée ne quitte votre infrastructure — l\'inverse d\'envoyer des documents sensibles 
+- Voix : reconnaissance vocale en streaming via Whisper, plus synthèse vocale avec Microsoft SpeechT5 (sous licence MIT selon le README) et un paquet TTS sous licence MPL2 avec clonage de voix
+- Recherche, agents et comparaison : recherche web dans le chat et les questions-réponses documentaires ; agents pour la recherche, les documents, le code Python et les données CSV ; un mode « bake-off » qui lance plusieurs modèles côte à côte ; une interface en ligne de commande ; un mode de sortie J
+- Créer un environnement Python 3.10 et installer depuis requirements.txt, ou utiliser Docker, que le README recommande pour disposer de toutes les fonctions. L\'image prête à l\'emploi gcr.io/vorvan/h2oai/h2ogpt-runtime:0.2.1 exige, pour le GPU, des pilotes CUDA compatibles 12.1 ou plus.
+- Lancer l\'application via le point d\'entrée generate.py du projet, ou démarrer la pile Docker Compose, puis ouvrir l\'interface web sur http://localhost:7860.
+- Désactiver l\'analyse de l\'interface : définir la variable d\'environnement H2OGPT_ENABLE_HEAP_ANALYTICS=False ou passer --enable-heap-analytics=False. Selon le guide hors ligne du projet, seuls les identifiants des éléments d\'interface sont enregistrés, pas vos saisies ni vos documents.
+- Oui. h2oGPT peut être configuré pour n\'utiliser que des backends d\'inférence locaux (llama.cpp, un modèle Hugging Face exécuté localement, ou Ollama), sans appel à des fournisseurs d\'API externes — conformément à l\'objectif de conception initial du projet, centré sur la confidentialité. Désactiv
+- Développé activement ; v1.7.6 publiée le ${formatDisplayDate('2026-11-12', 'fr')}
+- Cloud géré, sur site, votre cloud ou air-gapped
+- Si vous avez besoin d\'un produit supporté avec une feuille de route, évaluez h2oGPTe directement sur [h2ogpte.genai.h2o.ai](https://h2ogpte.genai.h2o.ai) plutôt que de supposer que le dépôt open source h2oGPT recevra la même attention.
+- Open WebUI License (clause de marque)
+- Couche API pour apps d\'IA privées
+- H2O.ai a lancé h2oGPT et le framework de fine-tuning associé H2O LLM Studio le 11 mai 2023, présentant les deux comme des outils pour les organisations souhaitant contrôler leur propre LLM plutôt que d\'envoyer des données à une API tierce. Sri Ambati a déclaré au lancement : « Every company needs i
+- H2O.ai a documenté la conception et l'évaluation du projet dans un article académique, « h2oGPT: Democratizing Large Language Models » (arXiv:2306.08161). Le dépôt a atteint ${starsFor('fr')('h2ogpt')} étoiles GitHub et 1 300 forks avant que H2O.ai ne l'archive le 26 février 2026, moment où l'effort
+- Non. H2O.ai a archivé le dépôt github.com/h2oai/h2ogpt (mis en lecture seule) le 26 février 2026. Le code fonctionne toujours et reste forkable sous Apache 2.0, mais il ne reçoit plus de commits, correctifs ou traitement d'issues officiels. La dernière mise à jour du code du dépôt date du ${formatDi
+- Oui, lorsqu\'il est configuré pour n\'utiliser que des backends d\'inférence locaux (llama.cpp, un modèle Hugging Face exécuté localement, ou Ollama) plutôt que des API hébergées — cette conception hors-ligne-d\'abord était l\'objectif initial du projet. L\'analyse des clics de l\'interface web est 
+- ${starsFor('fr')('h2ogpt')} étoiles et environ 1 300 forks sur github.com/h2oai/h2ogpt. Le dépôt est archivé depuis le ${formatDisplayDate('2026-02-26', 'fr')} ; consultez-le pour le chiffre actuel.
+- h2oGPT envoie-t-il des données d\'usage ?
+- Par défaut, l\'interface web utilise Heap Analytics pour enregistrer les éléments cliqués ; selon le projet, ni les saisies ni les données ne sont incluses. Pour désactiver cela, définissez H2OGPT_ENABLE_HEAP_ANALYTICS=False ou passez --enable-heap-analytics=False.
+- https://docs.h2o.ai/enterprise-h2ogpte/changelog/v1.7
+- Journal des versions Enterprise h2oGPTe 1.7
+- Historique des versions du produit commercial, dont la v1.7.6.
+- https://h2o.ai/platform/enterprise-h2ogpte/
+- Page produit Enterprise h2oGPTe
+- Options de déploiement : cloud géré et cloud hybride autogéré, y compris air-gapped.
+- https://github.com/h2oai/h2ogpt/blob/main/docs/README_offline.md
+- Guide du mode hors ligne de h2oGPT
+- Installation hors ligne, conseils pare-feu et désactivation de l\'analyse de l\'interface.
+- h2oGPT ([github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)) es una herramienta gratuita bajo licencia Apache 2.0 para chat documental privado y autoalojado, con ${starsFor('es')('h2ogpt')} estrellas en GitHub — pero H2O.ai archivó el repositorio (lo dejó en solo lectura) el 26 de febrero de 
+- Licencia Apache 2.0; ${starsFor('es')('h2ogpt')} estrellas en GitHub y unos 1.300 forks
+- RAG sobre documentos, imágenes, audio y video; backends de inferencia locales y alojados, incluidos Ollama, vLLM, llama.cpp y Hugging Face TGI; modelos de visión y voz; una API compatible con OpenAI
+- Última actualización del código: ${formatDisplayDate('2025-10-09', 'es')}; última versión etiquetada: 0.2.1 (${formatDisplayDate('2024-06-04', 'es')})
+- Licencia Apache 2.0, ${starsFor('es')('h2ogpt')} estrellas en GitHub y unos 1.300 forks
+- Backends de inferencia locales y alojados: Ollama, Hugging Face TGI, vLLM, llama.cpp/GGML, ExLLaMa, además de OpenAI, Azure OpenAI, Anthropic, Google, MistralAI y Groq para modelos por API
+- No hay actualizaciones de código desde el ${formatDisplayDate('2025-10-09', 'es')} y el repositorio está archivado desde el ${formatDisplayDate('2026-02-26', 'es')}: trata h2oGPT como un proyecto sin mantenimiento. No planifiques un despliegue en producción sobre él — evalúa h2oGPTe u otra herramien
+- h2oGPT es una aplicación open source de H2O.ai para chat privado y preguntas-respuestas documentales: la conectas a un LLM local o por API, subes archivos y haces preguntas basadas en ese contenido en lugar del conocimiento general del modelo. El proyecto está alojado en github.com/h2oai/h2ogpt y al
+- Almacenes vectoriales: Chroma, Weaviate, o un índice FAISS en memoria, con chunking semántico (que requiere una GPU) y HYDE (Hypothetical Document Embeddings) para mejorar la calidad de recuperación
+- Soporte multiusuario: autenticación nativa de usuario y contraseña más Google OAuth, con conservación del estado de cada usuario en la interfaz
+- El objetivo de diseño, según el propio planteamiento de H2O.ai, era la privacidad: un sistema de preguntas-respuestas documentales y chat capaz de funcionar 100% sin conexión, sin que ningún dato salga de tu infraestructura — lo opuesto a enviar documentos sensibles a una API de terceros. Un ajuste 
+- Voz: transcripción en streaming vía Whisper, más síntesis de voz con Microsoft SpeechT5 (licencia MIT según el README) y un paquete TTS con licencia MPL2 que clona voces
+- Búsqueda, agentes y comparación: búsqueda web en el chat y en las preguntas sobre documentos; agentes para búsqueda, documentos, código Python y datos CSV; un modo «bake-off» que ejecuta varios modelos en paralelo; una interfaz de línea de comandos; un modo de salida JSON; además, Open WebUI puede u
+- Prepara un entorno con Python 3.10 e instala desde requirements.txt, o usa Docker, que el README recomienda para tener todas las funciones. La imagen precompilada gcr.io/vorvan/h2oai/h2ogpt-runtime:0.2.1 requiere, para usar GPU, controladores CUDA compatibles con 12.1 o superior.
+- Lanza la aplicación con el punto de entrada generate.py del proyecto, o inicia la pila de Docker Compose, y abre la interfaz web en http://localhost:7860.
+- Desactiva la analítica de la interfaz: define la variable de entorno H2OGPT_ENABLE_HEAP_ANALYTICS=False o usa --enable-heap-analytics=False. Según la guía sin conexión del proyecto, solo se registran identificadores de elementos de la interfaz, no tus entradas ni documentos.
+- Sí. h2oGPT puede configurarse para usar únicamente backends de inferencia locales (llama.cpp, un modelo de Hugging Face ejecutado localmente, u Ollama) sin llamadas a proveedores de API externos, en línea con el objetivo de diseño original del proyecto, centrado en la privacidad. Desactiva además la
+- Desarrollo activo; v1.7.6 publicada el ${formatDisplayDate('2026-11-12', 'es')}
+- Nube gestionada, on-premise, nube propia o aislada
+- Si necesitas un producto con soporte y hoja de ruta, evalúa h2oGPTe directamente en [h2ogpte.genai.h2o.ai](https://h2ogpte.genai.h2o.ai) en vez de asumir que el repositorio open source h2oGPT recibirá la misma atención.
+- Open WebUI License (cláusula de marca)
+- Capa API para apps de IA privadas
+- H2O.ai lanzó h2oGPT y el framework de fine-tuning asociado H2O LLM Studio el 11 de mayo de 2023, presentando ambos como herramientas para organizaciones que querían controlar su propio LLM en lugar de enviar datos a una API de terceros. Sri Ambati dijo en el lanzamiento: "Every company needs its own
+- H2O.ai documentó el diseño y la evaluación del proyecto en un artículo académico, "h2oGPT: Democratizing Large Language Models" (arXiv:2306.08161). El repositorio creció hasta ${starsFor('es')('h2ogpt')} estrellas en GitHub y 1.300 forks antes de que H2O.ai lo archivara el 26 de febrero de 2026, mom
+- No. H2O.ai archivó el repositorio github.com/h2oai/h2ogpt (lo dejó en solo lectura) el 26 de febrero de 2026. El código sigue funcionando y puede bifurcarse bajo Apache 2.0, pero ya no recibe commits, parches ni gestión de issues oficiales. La última actualización del código del repositorio es del $
+- Sí, cuando se configura para usar solo backends de inferencia locales (llama.cpp, un modelo de Hugging Face ejecutado localmente, u Ollama) en lugar de APIs alojadas — este diseño centrado en lo offline fue el objetivo original del proyecto. La analítica de clics de la interfaz web viene activada po
+- ${starsFor('es')('h2ogpt')} estrellas y unos 1.300 forks en github.com/h2oai/h2ogpt. El repositorio está archivado desde el ${formatDisplayDate('2026-02-26', 'es')}; consulta allí la cifra actual.
+- ¿h2oGPT envía datos de uso?
+- Por defecto, la interfaz web usa Heap Analytics para registrar en qué elementos se hace clic; según el proyecto, no se incluyen entradas ni datos. Para desactivarlo, define H2OGPT_ENABLE_HEAP_ANALYTICS=False o usa --enable-heap-analytics=False.
+- https://docs.h2o.ai/enterprise-h2ogpte/changelog/v1.7
+- Registro de cambios de Enterprise h2oGPTe 1.7
+- Historial de versiones del producto comercial, incluida la v1.7.6.
+- https://h2o.ai/platform/enterprise-h2ogpte/
+- Página del producto Enterprise h2oGPTe
+- Opciones de despliegue: nube gestionada y nube híbrida autogestionada, también aislada.
+- https://github.com/h2oai/h2ogpt/blob/main/docs/README_offline.md
+- Guía del modo sin conexión de h2oGPT
+- Instalación sin conexión, consejos de firewall y cómo desactivar la analítica.
+- O h2oGPT ([github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)) é uma ferramenta gratuita sob licença Apache 2.0 para chat documental privado e auto-hospedado, com ${starsFor('pt')('h2ogpt')} estrelas no GitHub — mas a H2O.ai arquivou o repositório (tornou-o somente leitura) em 26 de fevereiro
+- Licença Apache 2.0; ${starsFor('pt')('h2ogpt')} estrelas no GitHub e cerca de 1.300 forks
+- RAG sobre documentos, imagens, áudio e vídeo; backends de inferência locais e hospedados, incluindo Ollama, vLLM, llama.cpp e Hugging Face TGI; modelos de visão e voz; uma API compatível com OpenAI
+- Última atualização de código: ${formatDisplayDate('2025-10-09', 'pt')}; última versão com tag: 0.2.1 (${formatDisplayDate('2024-06-04', 'pt')})
+- Licença Apache 2.0, ${starsFor('pt')('h2ogpt')} estrelas no GitHub e cerca de 1.300 forks
+- Backends de inferência locais e hospedados: Ollama, Hugging Face TGI, vLLM, llama.cpp/GGML, ExLLaMa, além de OpenAI, Azure OpenAI, Anthropic, Google, MistralAI e Groq para modelos via API
+- Não há atualização de código desde ${formatDisplayDate('2025-10-09', 'pt')}, e o repositório está arquivado desde ${formatDisplayDate('2026-02-26', 'pt')}: trate o h2oGPT como um projeto sem manutenção. Não planeje uma implantação em produção com base nele — avalie o h2oGPTe ou outra ferramenta mant
+- O h2oGPT é uma aplicação open source da H2O.ai para chat privado e perguntas-e-respostas documentais: você conecta a um LLM local ou via API, envia arquivos e faz perguntas baseadas nesse conteúdo em vez do conhecimento geral do modelo. O projeto está hospedado em github.com/h2oai/h2ogpt e alcançou 
+- Armazenamento vetorial: Chroma, Weaviate, ou um índice FAISS em memória, com chunking semântico (que exige GPU) e HYDE (Hypothetical Document Embeddings) para melhorar a qualidade da recuperação
+- Suporte multiusuário: autenticação nativa por usuário e senha mais Google OAuth, com preservação do estado de cada usuário na interface
+- O objetivo de design, segundo o próprio posicionamento da H2O.ai, era privacidade: um sistema de perguntas-e-respostas documentais e chat capaz de rodar 100% offline, sem que nenhum dado saia da sua infraestrutura — o oposto de enviar documentos sensíveis a uma API de terceiros. Uma configuração que
+- Voz: transcrição em streaming via Whisper, além de síntese de voz com Microsoft SpeechT5 (licença MIT, segundo o README) e um pacote TTS sob licença MPL2 com clonagem de voz
+- Busca, agentes e comparação: busca na web no chat e nas perguntas sobre documentos; agentes para busca, documentos, código Python e dados CSV; um modo "bake-off" que roda vários modelos lado a lado; uma interface de linha de comando; um modo de saída JSON; e o Open WebUI pode usar o h2oGPT como back
+- Prepare um ambiente com Python 3.10 e instale a partir de requirements.txt, ou use o Docker, que o README recomenda para ter todos os recursos. A imagem pronta gcr.io/vorvan/h2oai/h2ogpt-runtime:0.2.1 exige, para uso de GPU, drivers CUDA compatíveis com 12.1 ou superior.
+- Inicie a aplicação com o ponto de entrada generate.py do projeto, ou suba a stack do Docker Compose, e abra a interface web em http://localhost:7860.
+- Desative a análise da interface: defina a variável de ambiente H2OGPT_ENABLE_HEAP_ANALYTICS=False ou use --enable-heap-analytics=False. Segundo o guia offline do projeto, só são registrados IDs de elementos da interface, não suas entradas nem documentos.
+- Sim. O h2oGPT pode ser configurado para usar apenas backends de inferência locais (llama.cpp, um modelo Hugging Face executado localmente, ou Ollama), sem chamadas a provedores de API externos — alinhado ao objetivo original de design do projeto, focado em privacidade. Desative também a análise da i
+- Desenvolvimento ativo; v1.7.6 lançada em ${formatDisplayDate('2026-11-12', 'pt')}
+- Nuvem gerenciada, on-premises, nuvem própria ou isolada
+- Se você precisa de um produto com suporte e roteiro de evolução, avalie o h2oGPTe diretamente em [h2ogpte.genai.h2o.ai](https://h2ogpte.genai.h2o.ai), em vez de presumir que o repositório open source h2oGPT receberá a mesma atenção.
+- Open WebUI License (cláusula de marca)
+- Camada de API para apps privados de IA
+- A H2O.ai lançou o h2oGPT e o framework de fine-tuning associado, o H2O LLM Studio, em 11 de maio de 2023, posicionando ambos como ferramentas para organizações que queriam controlar seu próprio LLM em vez de enviar dados a uma API de terceiros. Sri Ambati disse no lançamento: "Every company needs it
+- A H2O.ai documentou o design e a avaliação do projeto em um artigo acadêmico, "h2oGPT: Democratizing Large Language Models" (arXiv:2306.08161). O repositório cresceu para ${starsFor('pt')('h2ogpt')} estrelas no GitHub e 1.300 forks antes de a H2O.ai arquivá-lo em 26 de fevereiro de 2026, momento em 
+- Não. A H2O.ai arquivou o repositório github.com/h2oai/h2ogpt (tornou-o somente leitura) em 26 de fevereiro de 2026. O código ainda funciona e pode ser bifurcado sob Apache 2.0, mas não recebe mais commits, correções ou triagem de issues oficiais. A última atualização de código do repositório é de ${
+- Sim, quando configurado para usar apenas backends de inferência locais (llama.cpp, um modelo Hugging Face executado localmente, ou Ollama) em vez de APIs hospedadas — esse design offline-first era o objetivo original do projeto. A análise de cliques da interface web vem ativada por padrão, portanto 
+- ${starsFor('pt')('h2ogpt')} estrelas e cerca de 1.300 forks em github.com/h2oai/h2ogpt. O repositório está arquivado desde ${formatDisplayDate('2026-02-26', 'pt')}; consulte o número atual diretamente lá.
+- O h2oGPT envia dados de uso?
+- Por padrão, a interface web usa o Heap Analytics para registrar quais elementos são clicados; segundo o projeto, entradas e dados não são incluídos. Para desativar, defina H2OGPT_ENABLE_HEAP_ANALYTICS=False ou use --enable-heap-analytics=False.
+- https://docs.h2o.ai/enterprise-h2ogpte/changelog/v1.7
+- Changelog do Enterprise h2oGPTe 1.7
+- Histórico de versões do produto comercial, incluindo a v1.7.6.
+- https://h2o.ai/platform/enterprise-h2ogpte/
+- Página do produto Enterprise h2oGPTe
+- Opções de implantação: nuvem gerenciada e nuvem híbrida operada por você, inclusive isolada.
+- https://github.com/h2oai/h2ogpt/blob/main/docs/README_offline.md
+- Guia do modo offline do h2oGPT
+- Instalação offline, dicas de firewall e como desativar a análise da interface.
+- h2oGPT（github.com/h2oai/h2ogpt）は、${starsFor('ja')('h2ogpt')}のGitHubスターを持つ、プライベートでセルフホスト可能なドキュメントチャット・RAG用の無料・Apache 2.0ライセンスのツールです。ただしH2O.aiは2026年2月26日にリポジトリをアーカイブ（読み取り専用化）したため、コミットやissue、プルリクエストはもう受け付けていません。本番利用向けにH2O.aiが積極的に開発を続ける後継製品はh2oGPTe（Enterprise h2oGPT）です。リポジトリの最後のコード更新は${formatDisplayDate
+- Apache 2.0ライセンス。${starsFor('ja')('h2ogpt')}のGitHubスターと1,300のフォーク
+- ドキュメント・画像・音声・動画に対するRAG。Ollama、vLLM、llama.cpp、Hugging Face TGIを含むローカルおよびホスト型の推論バックエンド。ビジョン・音声モデル。OpenAI互換API
+- 最後のコード更新：${formatDisplayDate('2025-10-09', 'ja')}。最後のタグ付きリリース：0.2.1（${formatDisplayDate('2024-06-04', 'ja')}）
+- Apache 2.0ライセンス、${starsFor('ja')('h2ogpt')}のGitHubスターと1,300のフォーク
+- ローカルおよびホスト型の推論バックエンド：Ollama、Hugging Face TGI、vLLM、llama.cpp/GGML、ExLLaMa、加えてAPIベースモデル向けのOpenAI、Azure OpenAI、Anthropic、Google、MistralAI、Groq
+- ${formatDisplayDate('2025-10-09', 'ja')}以降コードの更新がなく、リポジトリは${formatDisplayDate('2026-02-26', 'ja')}からアーカイブされています。h2oGPTは保守されていないものとして扱ってください。これを基盤に本番導入を計画せず、h2oGPTeや積極的に保守されている別のツールを検討し、利用前にコードと依存関係を確認してください。
+- h2oGPTは、プライベートなチャットとドキュメントの質問応答のための、H2O.ai製オープンソースアプリケーションです。ローカルまたはAPIベースのLLMを接続し、ファイルをアップロードすることで、モデルの一般的な学習知識ではなくそのコンテンツに基づいた回答が得られます。プロジェクトはgithub.com/h2oai/h2ogptでホストされており、H2O.aiがアーカイブする前に${starsFor('ja')('h2ogpt')}のGitHubスターに達していました。
+- ベクトルストア：Chroma、Weaviate、またはインメモリFAISSインデックス。検索品質を高めるセマンティックチャンキング（GPUが必要）とHYDE（Hypothetical Document Embeddings）を使用
+- マルチユーザー対応：ネイティブなユーザー名/パスワード認証とGoogle OAuth、UI上でのユーザーごとの状態保存
+- H2O.ai自身の説明によると、設計目標はプライバシーでした — データがインフラの外に一切出ず、100%オフラインで動作できるドキュメントQ&A・チャットシステムであり、機密文書をサードパーティAPIに送るのとは正反対の考え方です。知っておきたい設定が1つあります。プロジェクトのオフラインガイドによると、無効にしない限り、UIはクリックされた要素を分析サービスに送信します（セットアップ手順を参照）。
+- 音声：Whisperによるストリーミング音声認識、加えてMicrosoft SpeechT5（READMEによればMITライセンス）と、ボイスクローンに対応するMPL2ライセンスのTTSパッケージによる音声合成
+- 検索・エージェント・比較：チャットと文書Q&AでのWeb検索、検索・文書Q&A・Pythonコード・CSVデータ向けのエージェント、複数モデルを並べて実行するbake-offモード、コマンドライン版、JSON出力モード。Open WebUIのバックエンドとしてh2oGPTを使うこともできます
+- Python 3.10の環境を用意してrequirements.txtからインストールするか、READMEが全機能向けに推奨するDockerを使います。ビルド済みイメージgcr.io/vorvan/h2oai/h2ogpt-runtime:0.2.1をGPUで使うには、CUDA 12.1以上に対応したドライバが必要です。
+- プロジェクトのgenerate.pyエントリーポイントで起動するか、Docker Composeスタックを起動して、http://localhost:7860 のWebインターフェースを開きます。
+- UIの分析機能を無効にします。環境変数H2OGPT_ENABLE_HEAP_ANALYTICS=Falseを設定するか、--enable-heap-analytics=Falseを指定してください。プロジェクトのオフラインガイドによると、記録されるのはUI要素のIDのみで、入力内容や文書は含まれません。
+- はい。h2oGPTはローカル推論バックエンド（llama.cpp、ローカル実行のHugging Faceモデル、Ollama）のみを使用し、外部APIプロバイダーへの呼び出しを一切行わないよう設定できます — これはプロジェクト本来のプライバシー第一の設計目標に沿っています。あわせてUIの分析機能を無効にし（--enable-heap-analytics=False）、プロジェクトのオフラインガイドに従ってモデルを事前にダウンロードしてください。
+- 積極的に開発中。v1.7.6は${formatDisplayDate('2026-11-12', 'ja')}公開
+- マネージドクラウド、オンプレミス、自社クラウド、エアギャップ
+- サポート付きの製品とロードマップが必要な場合は、オープンソースのh2oGPTリポジトリが同じ注力を受けると想定せず、[h2ogpte.genai.h2o.ai](https://h2ogpte.genai.h2o.ai)で直接h2oGPTeを評価してください。
+- Open WebUI License（ブランド条項あり）
+- H2O.aiは2023年5月11日にh2oGPTと、それに付随するファインチューニングフレームワークH2O LLM Studioを発表し、両方をサードパーティAPIにデータを送る代わりに自社のLLMをコントロールしたい組織向けのツールと位置づけました。Sri Ambatiは発表時にこう述べています：「Every company needs its own GPT.」また、プロジェクトの理念についてもこう述べています：「Open source is about freedom, not just free. LLMs are far too important to be owned by a 
+- H2O.aiはプロジェクトの設計と評価を学術論文「h2oGPT: Democratizing Large Language Models」（arXiv:2306.08161）で文書化しました。リポジトリは${starsFor('ja')('h2ogpt')}のGitHubスターと1,300のフォークまで成長した後、H2O.aiは2026年2月26日にこれをアーカイブし、この時点で同社の開発努力は目に見える形でh2oGPTe（Enterprise h2oGPT）に移っていました。
+- いいえ。H2O.aiはgithub.com/h2oai/h2ogptリポジトリを2026年2月26日にアーカイブ（読み取り専用化）しました。コードは引き続き動作しApache 2.0のもとでフォーク可能ですが、公式のコミット、パッチ、issueのトリアージはもう受けていません。リポジトリの最後のコード更新は${formatDisplayDate('2025-10-09', 'ja')}です。
+- はい、ホスト型APIではなくローカル推論バックエンド（llama.cpp、ローカル実行のHugging Faceモデル、Ollama）のみを使うよう設定した場合です — このオフライン優先の設計はプロジェクト本来の目標でした。Webインターフェースのクリック分析は既定で有効なため、これも無効にしてください。
+- github.com/h2oai/h2ogptのスターは${starsFor('ja')('h2ogpt')}、フォークは約1,300です。リポジトリは${formatDisplayDate('2026-02-26', 'ja')}からアーカイブされています。最新の数字はリポジトリで確認してください。
+- 既定では、WebインターフェースはHeap Analyticsでクリックされた画面要素を記録します。プロジェクトによれば、入力内容やデータは含まれません。無効にするには、H2OGPT_ENABLE_HEAP_ANALYTICS=Falseを設定するか、--enable-heap-analytics=Falseを指定します。
+- https://docs.h2o.ai/enterprise-h2ogpte/changelog/v1.7
+- Enterprise h2oGPTe 1.7の変更履歴
+- https://h2o.ai/platform/enterprise-h2ogpte/
+- 導入形態：マネージドクラウドと自社運用のハイブリッドクラウド（エアギャップ対応）。
+- https://github.com/h2oai/h2ogpt/blob/main/docs/README_offline.md
+- オフライン構成、ファイアウォールの助言、UI分析の無効化方法。
+- h2oGPT（github.com/h2oai/h2ogpt）是一款免费、Apache 2.0许可的私有自托管文档聊天与RAG工具，拥有${starsFor('zh')('h2ogpt')}个GitHub星标——但H2O.ai已于2026年2月26日将该仓库归档（设为只读），因此它不再接收提交、issue或拉取请求。H2O.ai面向生产环境积极开发的继任产品是h2oGPTe（Enterprise h2oGPT）。该仓库最后一次代码更新是在${formatDisplayDate('2025-10-09', 'zh')}；最后一个带标签的版本0.2.1发布于${formatDisplayDate(
+- Apache 2.0许可证；现有${starsFor('zh')('h2ogpt')}个GitHub星标和约1,300个分叉
+- 支持对文档、图像、音频和视频进行RAG；本地与托管推理后端，包括Ollama、vLLM、llama.cpp和Hugging Face TGI；视觉与语音模型；兼容OpenAI的API
+- 最后一次代码更新：${formatDisplayDate('2025-10-09', 'zh')}；最后一个带标签的版本：0.2.1（${formatDisplayDate('2024-06-04', 'zh')}）
+- Apache 2.0许可证，现有${starsFor('zh')('h2ogpt')}个GitHub星标和约1,300个分叉
+- 本地与托管推理后端：Ollama、Hugging Face TGI、vLLM、llama.cpp/GGML、ExLLaMa，以及面向API模型的OpenAI、Azure OpenAI、Anthropic、Google、MistralAI和Groq
+- 自${formatDisplayDate('2025-10-09', 'zh')}以来没有任何代码更新，且仓库自${formatDisplayDate('2026-02-26', 'zh')}起已归档：请将h2oGPT视为无人维护的项目。不要以它为基础规划生产部署——请评估h2oGPTe或其他积极维护的工具，并在依赖它之前检查代码及其依赖项。
+- h2oGPT是H2O.ai推出的开源应用程序，用于私有聊天和文档问答：你将其连接到本地或基于API的LLM，上传文件，然后基于这些内容而非模型的通用训练知识提问。该项目托管在github.com/h2oai/h2ogpt，在H2O.ai将其归档前已积累${starsFor('zh')('h2ogpt')}个GitHub星标。
+- 向量存储：Chroma、Weaviate或内存中的FAISS索引，配合语义分块（需要GPU）和HYDE（假设文档嵌入）以提升检索质量
+- 多用户支持：原生用户名/密码认证加Google OAuth，并在界面中保存每个用户的状态
+- 按照H2O.ai自身的定位，其设计目标是隐私：一套能够100%离线运行、数据不离开你的基础设施的文档问答与聊天系统——与将敏感文档发送给第三方API正好相反。有一项设置值得注意：按照该项目的离线指南，除非你将其关闭，否则界面会把被点击的元素上报给分析服务（见部署步骤）。
+- 语音：通过Whisper实现流式语音转文字，并使用Microsoft SpeechT5（README称其采用MIT许可）以及支持声音克隆的MPL2许可TTS软件包进行文字转语音
+- 搜索、代理与对比：聊天和文档问答中的网页搜索；用于搜索、文档问答、Python代码和CSV数据的代理；可并排运行多个模型的bake-off模式；命令行界面；JSON输出模式；Open WebUI也可以把h2oGPT用作后端
+- 准备Python 3.10环境并通过requirements.txt安装，或使用Docker（README建议用它获得完整功能）。预构建镜像gcr.io/vorvan/h2oai/h2ogpt-runtime:0.2.1在使用GPU时要求驱动支持CUDA 12.1或更高版本。
+- 使用项目的generate.py入口点启动应用程序，或启动Docker Compose技术栈，然后在 http://localhost:7860 打开网页界面。
+- 关闭界面分析功能：设置环境变量H2OGPT_ENABLE_HEAP_ANALYTICS=False，或传入--enable-heap-analytics=False。该项目的离线指南称只记录界面元素ID，不记录你的输入或文档。
+- 可以。h2oGPT可以配置为仅使用本地推理后端（llama.cpp、本地运行的Hugging Face模型或Ollama），不调用任何外部API服务商——这符合该项目最初以隐私为先的设计目标。同时请关闭界面分析功能（--enable-heap-analytics=False），并按照项目的离线指南提前下载模型。
+- 积极开发中；v1.7.6于${formatDisplayDate('2026-11-12', 'zh')}发布
+- 如果你需要一款有支持、有路线图的产品，请直接在[h2ogpte.genai.h2o.ai](https://h2ogpte.genai.h2o.ai)评估h2oGPTe，而不是假设开源h2oGPT仓库会获得同等关注。
+- Open WebUI License（含品牌条款）
+- H2O.ai于2023年5月11日推出h2oGPT及配套的微调框架H2O LLM Studio，将两者定位为面向希望自行掌控LLM、而非将数据发送给第三方API的组织的工具。Sri Ambati在发布时表示："Every company needs its own GPT."他还这样描述项目背后的理念："Open source is about freedom, not just free. LLMs are far too important to be owned by a few large tech giants and nations."
+- H2O.ai在一篇学术论文《h2oGPT: Democratizing Large Language Models》（arXiv:2306.08161）中记录了该项目的设计与评估。该仓库增长至${starsFor('zh')('h2ogpt')}个GitHub星标和1,300个分叉后，H2O.ai于2026年2月26日将其归档，此时公司的开发投入已明显转向h2oGPTe（Enterprise h2oGPT）。
+- 不再维护。H2O.ai已于2026年2月26日将github.com/h2oai/h2ogpt仓库归档（设为只读）。代码仍可运行，并可在Apache 2.0下分叉，但不再收到官方提交、补丁或issue处理。该仓库最后一次代码更新是在${formatDisplayDate('2025-10-09', 'zh')}。
+- 可以，只需配置为仅使用本地推理后端（llama.cpp、本地运行的Hugging Face模型或Ollama）而非托管API——这种离线优先的设计正是该项目最初的目标。网页界面的点击分析默认开启，请一并关闭。
+- github.com/h2oai/h2ogpt有${starsFor('zh')('h2ogpt')}个星标，分叉约1,300个。该仓库自${formatDisplayDate('2026-02-26', 'zh')}起已归档，最新数字请直接在仓库中查看。
+- 默认情况下，网页界面通过Heap Analytics记录哪些界面元素被点击；项目方称不包含任何输入或数据。如需关闭，请设置H2OGPT_ENABLE_HEAP_ANALYTICS=False，或传入--enable-heap-analytics=False。
+- https://docs.h2o.ai/enterprise-h2ogpte/changelog/v1.7
+- Enterprise h2oGPTe 1.7更新日志
+- https://h2o.ai/platform/enterprise-h2ogpte/
+- 部署方式：托管云和自行运维的混合云（含物理隔离环境）。
+- https://github.com/h2oai/h2ogpt/blob/main/docs/README_offline.md
+- h2oGPT ([github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt)) أداة مجانية برخصة Apache 2.0 للدردشة الخاصة على المستندات ذاتية الاستضافة، ب${starsFor('ar')('h2ogpt')} نجمة على GitHub — لكن H2O.ai أرشفت المستودع (جعلته للقراءة فقط) في 26 فبراير 2026، فلم يعد يتلقى commits أو issues أو pull reque
+- رخصة Apache 2.0؛ ${starsFor('ar')('h2ogpt')} نجمة على GitHub و1,300 fork
+- RAG على المستندات والصور والصوت والفيديو؛ خلفيات استدلال (backend) محلية ومستضافة منها Ollama وvLLM وllama.cpp وHugging Face TGI؛ نماذج رؤية وصوت؛ واجهة برمجة تطبيقات متوافقة مع OpenAI
+- آخر تحديث للكود: 9 أكتوبر 2025؛ آخر إصدار موسوم: 0.2.1 (4 يونيو 2024)
+- رخصة Apache 2.0، و${starsFor('ar')('h2ogpt')} نجمة على GitHub و1,300 fork
+- خلفيات استدلال محلية ومستضافة: Ollama وHugging Face TGI وvLLM وllama.cpp/GGML وExLLaMa، بالإضافة إلى OpenAI وAzure OpenAI وAnthropic وGoogle وMistralAI وGroq للنماذج عبر واجهة برمجة التطبيقات
+- لا يوجد أي تحديث للكود منذ 9 أكتوبر 2025، والمستودع مؤرشف منذ 26 فبراير 2026: تعامل مع h2oGPT على أنه مشروع بلا صيانة. لا تخطط لنشر إنتاجي يعتمد عليه — قيّم h2oGPTe أو أداة أخرى تُصان بنشاط، وراجع الكود واعتماداته قبل الاعتماد عليه.
+- h2oGPT تطبيق مفتوح المصدر من H2O.ai للدردشة الخاصة والأسئلة والأجوبة على المستندات: تربطه بنموذج LLM محلي أو عبر واجهة برمجة تطبيقات، وترفع الملفات، وتطرح أسئلة مستندة إلى ذلك المحتوى بدلاً من المعرفة العامة التي تدرّب عليها النموذج. المشروع مستضاف على github.com/h2oai/h2ogpt وبلغ ${starsFor('ar')('
+- مخازن المتجهات: Chroma أو Weaviate أو فهرس FAISS في الذاكرة، مع تقطيع دلالي (semantic chunking، ويتطلب GPU) وHYDE (Hypothetical Document Embeddings) لتحسين جودة الاسترجاع
+- دعم متعدد المستخدمين: مصادقة أصلية باسم مستخدم وكلمة مرور بالإضافة إلى Google OAuth، مع حفظ حالة كل مستخدم في الواجهة
+- وفق توصيف H2O.ai نفسها، كان هدف التصميم هو الخصوصية: نظام أسئلة وأجوبة على المستندات ودردشة قادر على العمل 100% دون اتصال، دون أن تغادر أي بيانات بنيتك التحتية — عكس إرسال مستندات حساسة إلى واجهة برمجة تطبيقات تابعة لجهة خارجية. إعداد يجدر بك معرفته: وفق دليل العمل دون اتصال الخاص بالمشروع، ترسل الو
+- الصوت: تحويل الكلام إلى نص بالبث المباشر عبر Whisper، بالإضافة إلى تحويل النص إلى كلام باستخدام Microsoft SpeechT5 (برخصة MIT حسب README) وحزمة TTS برخصة MPL2 تدعم استنساخ الصوت
+- البحث والوكلاء والمقارنة: بحث على الويب في الدردشة وفي أسئلة المستندات؛ وكلاء للبحث والمستندات وكود Python وبيانات CSV؛ وضع bake-off يشغّل عدة نماذج جنبًا إلى جنب؛ واجهة سطر أوامر؛ وضع إخراج JSON؛ كما يمكن لـ Open WebUI استخدام h2oGPT خلفية له
+- جهّز بيئة Python 3.10 وثبّت من requirements.txt، أو استخدم Docker الذي يوصي به README للحصول على كامل الإمكانات. تتطلب الصورة الجاهزة gcr.io/vorvan/h2oai/h2ogpt-runtime:0.2.1 عند استخدام GPU تعريفات تدعم CUDA 12.1 أو أحدث.
+- شغّل التطبيق عبر نقطة الدخول generate.py الخاصة بالمشروع، أو ابدأ حزمة Docker Compose، ثم افتح الواجهة على http://localhost:7860.
+- أوقف تحليلات الواجهة: عيّن متغير البيئة H2OGPT_ENABLE_HEAP_ANALYTICS=False أو مرّر --enable-heap-analytics=False. يذكر دليل المشروع أنه تُسجَّل معرّفات عناصر الواجهة فقط، لا مدخلاتك ولا مستنداتك.
+- نعم. يمكن ضبط h2oGPT ليستخدم فقط خلفيات استدلال محلية (llama.cpp، أو نموذج Hugging Face يُشغَّل محليًا، أو Ollama) دون أي استدعاءات لمزوّدي واجهات برمجة تطبيقات خارجيين — وهو ما يتوافق مع هدف تصميم المشروع الأصلي القائم على الخصوصية. أوقف أيضًا تحليلات الواجهة (--enable-heap-analytics=False)، ونزّل 
+- يُطوَّر بنشاط؛ صدر v1.7.6 في 12 نوفمبر 2026
+- سحابة مُدارة، أو محلي، أو سحابتك، أو بيئة معزولة
+- إذا كنت بحاجة إلى منتج مدعوم وله خارطة طريق، قيّم h2oGPTe مباشرة على [h2ogpte.genai.h2o.ai](https://h2ogpte.genai.h2o.ai) بدلاً من افتراض أن مستودع h2oGPT مفتوح المصدر سيحظى بالاهتمام نفسه.
+- Open WebUI License (شرط العلامة)
+- واجهة برمجية + واجهة workbench
+- طبقة API لتطبيقات ذكاء اصطناعي خاصة
+- أطلقت H2O.ai h2oGPT وإطار الضبط الدقيق المصاحب H2O LLM Studio في 11 مايو 2023، وقدّمت كلاهما كأداتين للمؤسسات التي أرادت التحكم في نموذج LLM الخاص بها بدلاً من إرسال بياناتها إلى واجهة برمجة تطبيقات تابعة لجهة خارجية. قال Sri Ambati عند الإطلاق: "Every company needs its own GPT." كما وصف الفلسفة ورا
+- وثّقت H2O.ai تصميم المشروع وتقييمه في ورقة أكاديمية بعنوان "h2oGPT: Democratizing Large Language Models" (arXiv:2306.08161). نما المستودع إلى ${starsFor('ar')('h2ogpt')} نجمة على GitHub و1,300 fork قبل أن تؤرشفه H2O.ai في 26 فبراير 2026، وفي تلك اللحظة كان تركيز جهود تطوير الشركة قد انتقل بوضوح إلى 
+- لا. أرشفت H2O.ai مستودع github.com/h2oai/h2ogpt (جعلته للقراءة فقط) في 26 فبراير 2026. لا يزال الكود يعمل ويمكن عمل fork له بموجب Apache 2.0، لكنه لم يعد يتلقى commits أو تصحيحات أو فرز issues رسمية. آخر تحديث لكود المستودع كان في 9 أكتوبر 2025.
+- نعم، عند ضبطه لاستخدام خلفيات استدلال محلية فقط (llama.cpp، أو نموذج Hugging Face يُشغَّل محليًا، أو Ollama) بدلاً من واجهات برمجة تطبيقات مستضافة — وهذا التصميم القائم على العمل دون اتصال أولاً كان الهدف الأصلي للمشروع. تحليلات النقر في واجهة الويب مفعّلة افتراضيًا، لذا أوقفها أيضًا.
+- ${starsFor('ar')('h2ogpt')} نجمة ونحو 1,300 fork على github.com/h2oai/h2ogpt. المستودع مؤرشف منذ 26 فبراير 2026؛ تحقق من الرقم الحالي هناك مباشرة.
+- هل يرسل h2oGPT بيانات الاستخدام؟
+- افتراضيًا، تستخدم واجهة الويب Heap Analytics لتسجيل العناصر التي يتم النقر عليها؛ ويقول المشروع إن المدخلات والبيانات غير مشمولة. لإيقاف ذلك، عيّن H2OGPT_ENABLE_HEAP_ANALYTICS=False أو مرّر --enable-heap-analytics=False.
+- https://docs.h2o.ai/enterprise-h2ogpte/changelog/v1.7
+- سجل تغييرات Enterprise h2oGPTe 1.7
+- تاريخ إصدارات المنتج التجاري، ومنها v1.7.6.
+- https://h2o.ai/platform/enterprise-h2ogpte/
+- صفحة منتج Enterprise h2oGPTe
+- خيارات النشر: سحابة مُدارة وسحابة هجينة تديرها بنفسك، بما في ذلك البيئات المعزولة.
+- https://github.com/h2oai/h2ogpt/blob/main/docs/README_offline.md
+- دليل وضع عدم الاتصال في h2oGPT
+- الإعداد دون اتصال، ونصائح الجدار الناري، وكيفية إيقاف تحليلات الواجهة.
+- h2oGPT([github.com/h2oai/h2ogpt](https://github.com/h2oai/h2ogpt))는 ${starsFor('ko')('h2ogpt')}개의 GitHub 스타를 보유한, 비공개 자체 호스팅 문서 채팅 및 RAG를 위한 무료 Apache 2.0 라이선스 도구입니다 — 하지만 H2O.ai는 2026년 2월 26일 저장소를 아카이브(읽기 전용화)하여 더 이상 커밋, 이슈, 풀 리퀘스트를 받지 않습니다. 프로덕션 용도로 H2O.ai가 적극적으로 개발 중인 후속 제품은 h2oGPTe(Enterprise h2
+- Apache 2.0 라이선스, ${starsFor('ko')('h2ogpt')}개의 GitHub 스타와 1,300개의 포크
+- 문서·이미지·오디오·동영상에 대한 RAG; Ollama, vLLM, llama.cpp, Hugging Face TGI를 포함한 로컬 및 호스팅 추론 백엔드; 비전·음성 모델; OpenAI 호환 API
+- 마지막 코드 업데이트: ${formatDisplayDate('2025-10-09', 'ko')}; 마지막 태그 릴리스: 0.2.1(${formatDisplayDate('2024-06-04', 'ko')})
+- Apache 2.0 라이선스, ${starsFor('ko')('h2ogpt')}개의 GitHub 스타와 1,300개의 포크
+- 로컬 및 호스팅 추론 백엔드: Ollama, Hugging Face TGI, vLLM, llama.cpp/GGML, ExLLaMa, 그리고 API 기반 모델을 위한 OpenAI, Azure OpenAI, Anthropic, Google, MistralAI, Groq
+- ${formatDisplayDate('2025-10-09', 'ko')} 이후 코드 업데이트가 없으며 저장소는 ${formatDisplayDate('2026-02-26', 'ko')}부터 아카이브 상태입니다. h2oGPT는 유지 관리되지 않는 프로젝트로 간주하십시오. 이를 기반으로 프로덕션 배포를 계획하지 말고 h2oGPTe나 적극적으로 유지 관리되는 다른 도구를 검토하며, 의존하기 전에 코드와 의존성을 확인하십시오.
+- h2oGPT는 비공개 채팅과 문서 질의응답을 위한 H2O.ai의 오픈소스 애플리케이션입니다. 로컬 또는 API 기반 LLM에 연결하고 파일을 업로드하면, 모델의 일반적인 학습 지식이 아니라 해당 콘텐츠에 근거한 질문에 답할 수 있습니다. 프로젝트는 github.com/h2oai/h2ogpt에서 호스팅되며, H2O.ai가 아카이브하기 전 ${starsFor('ko')('h2ogpt')}개의 GitHub 스타를 기록했습니다.
+- 벡터 저장소: Chroma, Weaviate 또는 인메모리 FAISS 인덱스. 검색 품질을 높이는 시맨틱 청킹(GPU 필요)과 HYDE(Hypothetical Document Embeddings)를 사용합니다
+- 다중 사용자 지원: 자체 사용자명/비밀번호 인증과 Google OAuth, 그리고 UI의 사용자별 상태 저장
+- H2O.ai 자체 설명에 따르면 설계 목표는 프라이버시였습니다 — 어떤 데이터도 인프라 밖으로 나가지 않고 100% 오프라인으로 실행 가능한 문서 질의응답 및 채팅 시스템으로, 민감한 문서를 제3자 API로 보내는 것과 정반대입니다. 알아 둘 설정이 하나 있습니다. 프로젝트의 오프라인 가이드에 따르면, 끄지 않는 한 UI는 클릭한 요소를 분석 서비스로 전송합니다(설치 단계 참조).
+- 음성: Whisper 스트리밍 음성 인식과, Microsoft SpeechT5(README 기준 MIT 라이선스) 및 음성 복제를 지원하는 MPL2 라이선스 TTS 패키지를 통한 음성 합성
+- 검색·에이전트·비교: 채팅과 문서 Q&A의 웹 검색, 검색·문서 Q&A·Python 코드·CSV 데이터용 에이전트, 여러 모델을 나란히 실행하는 bake-off 모드, 명령줄 인터페이스, JSON 출력 모드. Open WebUI가 h2oGPT를 백엔드로 사용할 수도 있습니다
+- Python 3.10 환경을 만들고 requirements.txt로 설치하거나, README가 전체 기능을 위해 권장하는 Docker를 사용합니다. 사전 빌드 이미지 gcr.io/vorvan/h2oai/h2ogpt-runtime:0.2.1은 GPU 사용 시 CUDA 12.1 이상을 지원하는 드라이버가 필요합니다.
+- 프로젝트의 generate.py 진입점으로 애플리케이션을 실행하거나 Docker Compose 스택을 시작한 뒤 http://localhost:7860 에서 웹 인터페이스를 엽니다.
+- UI 분석 기능 끄기: 환경 변수 H2OGPT_ENABLE_HEAP_ANALYTICS=False를 설정하거나 --enable-heap-analytics=False를 전달합니다. 프로젝트의 오프라인 가이드에 따르면 UI 요소 ID만 기록되며 입력 내용이나 문서는 포함되지 않습니다.
+- 네. h2oGPT는 외부 API 제공업체 호출 없이 로컬 추론 백엔드(llama.cpp, 로컬에서 실행되는 Hugging Face 모델, 또는 Ollama)만 사용하도록 구성할 수 있습니다 — 이는 프로젝트 본래의 프라이버시 우선 설계 목표와 일치합니다. UI 분석 기능도 끄고(--enable-heap-analytics=False), 프로젝트의 오프라인 가이드에 따라 모델을 미리 내려받으십시오.
+- 적극 개발 중; v1.7.6은 ${formatDisplayDate('2026-11-12', 'ko')} 출시
+- 관리형 클라우드, 온프레미스, 자체 클라우드 또는 에어갭
+- 지원과 로드맵이 있는 제품이 필요하다면, 오픈소스 h2oGPT 저장소가 같은 수준의 관심을 받을 것이라 가정하지 말고 [h2ogpte.genai.h2o.ai](https://h2ogpte.genai.h2o.ai)에서 h2oGPTe를 직접 평가하세요.
+- Open WebUI License(브랜딩 조항)
+- H2O.ai는 2023년 5월 11일 h2oGPT와 이에 딸린 파인튜닝 프레임워크 H2O LLM Studio를 출시하며, 제3자 API로 데이터를 보내는 대신 자체 LLM을 통제하고 싶어하는 조직을 위한 도구로 두 제품을 자리매김했습니다. Sri Ambati는 출시 당시 이렇게 말했습니다: "Every company needs its own GPT." 그는 또한 프로젝트의 철학을 이렇게 설명했습니다: "Open source is about freedom, not just free. LLMs are far too important t
+- H2O.ai는 "h2oGPT: Democratizing Large Language Models"(arXiv:2306.08161)라는 학술 논문에서 프로젝트의 설계와 평가를 문서화했습니다. 저장소는 ${starsFor('ko')('h2ogpt')}개의 GitHub 스타와 1,300개의 포크로 성장한 뒤, H2O.ai가 2026년 2월 26일 이를 아카이브했으며, 이 시점에 회사의 개발 노력은 이미 h2oGPTe(Enterprise h2oGPT)로 눈에 띄게 이동한 상태였습니다.
+- 아닙니다. H2O.ai는 2026년 2월 26일 github.com/h2oai/h2ogpt 저장소를 아카이브(읽기 전용화)했습니다. 코드는 여전히 작동하고 Apache 2.0 하에서 포크할 수 있지만, 더 이상 공식 커밋, 패치, 이슈 검토를 받지 않습니다. 저장소의 마지막 코드 업데이트는 ${formatDisplayDate('2025-10-09', 'ko')}입니다.
+- 네, 호스팅 API 대신 로컬 추론 백엔드(llama.cpp, 로컬에서 실행되는 Hugging Face 모델, 또는 Ollama)만 사용하도록 구성한 경우입니다 — 이 오프라인 우선 설계는 프로젝트 본래의 목표였습니다. 웹 인터페이스의 클릭 분석은 기본적으로 켜져 있으므로 함께 끄십시오.
+- github.com/h2oai/h2ogpt의 스타는 ${starsFor('ko')('h2ogpt')}개, 포크는 약 1,300개입니다. 저장소는 ${formatDisplayDate('2026-02-26', 'ko')}부터 아카이브 상태이므로 최신 수치는 저장소에서 직접 확인하십시오.
+- 기본 설정에서는 웹 인터페이스가 Heap Analytics로 어떤 화면 요소가 클릭되었는지 기록합니다. 프로젝트에 따르면 입력 내용이나 데이터는 포함되지 않습니다. 끄려면 H2OGPT_ENABLE_HEAP_ANALYTICS=False를 설정하거나 --enable-heap-analytics=False를 전달하십시오.
+- https://docs.h2o.ai/enterprise-h2ogpte/changelog/v1.7
+- Enterprise h2oGPTe 1.7 변경 내역
+- v1.7.6을 포함한 상용 제품의 릴리스 이력.
+- https://h2o.ai/platform/enterprise-h2ogpte/
+- Enterprise h2oGPTe 제품 페이지
+- 배포 옵션: 관리형 클라우드와 직접 운영하는 하이브리드 클라우드(에어갭 포함).
+- https://github.com/h2oai/h2ogpt/blob/main/docs/README_offline.md
+- 오프라인 설치, 방화벽 안내, UI 분석 기능 끄는 방법.
