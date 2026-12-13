@@ -101,7 +101,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'How is CO-STAR different from SPECS?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'SPECS (Situation, Problem, Examples, Constraints, Style) is problem-solving oriented — it starts from a problem and works toward a solution. CO-STAR is communication-oriented — it starts from an audience and works toward the right message. Use SPECS for analytical and problem-solving tasks; use CO-STAR for content creation and communication tasks.',
+              'text': 'SPECS (Scope, Purpose, Examples, Constraints, Steps) is problem-solving oriented — it starts from a problem and works toward a solution. CO-STAR is communication-oriented — it starts from an audience and works toward the right message. Use SPECS for analytical and problem-solving tasks; use CO-STAR for content creation and communication tasks.',
             },
           },
           {
@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'What are the best alternatives to the CO-STAR framework?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Top alternatives include RTF (Role, Task, Format—simpler, 3 components), CRAFT (Context, Role, Action, Format, Target—task-focused), SPECS (Situation, Problem, Examples, Constraints, Style—problem-solving), and TRACE (Think, Reason, Analyze, Conclude, Explain—reasoning-oriented). Choose based on your task type and complexity needs.',
+              'text': 'Top alternatives include RTF (Role, Task, Format—simpler, 3 components), CRAFT (Context, Role, Action, Format, Target—task-focused), SPECS (Scope, Purpose, Examples, Constraints, Steps—problem-solving), and TRACE (Think, Reason, Analyze, Conclude, Explain—reasoning-oriented). Choose based on your task type and complexity needs.',
             },
           },
           {
@@ -297,7 +297,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Framework': 'CO-STAR', 'Components': '6 (Context, Objective, Style, Tone, Audience, Response)', 'Focus': 'Audience-centric communication', 'Best For': 'Documentation, explainers, customer content' },
             { 'Framework': 'CRAFT', 'Components': '5 (Context, Role, Action, Format, Target)', 'Focus': 'Role-defined task execution', 'Best For': 'Marketing, channel-specific content' },
-            { 'Framework': 'SPECS', 'Components': '5 (Situation, Problem, Examples, Constraints, Style)', 'Focus': 'Problem-solving with examples', 'Best For': 'Analytical tasks, troubleshooting' },
+            { 'Framework': 'SPECS', 'Components': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Focus': 'Problem-solving with examples', 'Best For': 'Analytical tasks, troubleshooting' },
             { 'Framework': 'APE', 'Components': '3 (Analyze, Plan, Execute)', 'Focus': 'Visible reasoning', 'Best For': 'Complex analysis, strategy, code review' },
             { 'Framework': 'RTF', 'Components': '3 (Role, Task, Format)', 'Focus': 'Minimal structure', 'Best For': 'Quick tasks, simple outputs' },
             { 'Framework': 'Single-Step', 'Components': '1 (one instruction)', 'Focus': 'Speed', 'Best For': 'Well-defined, simple tasks' },
@@ -321,12 +321,12 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'Who created the CO-STAR framework?', a: 'CO-STAR was popularized by Sheila Teo, a public officer at GovTech Singapore, who used it to win GovTech\'s internal prompt engineering competition. It has since spread widely as one of the most-cited structured prompting frameworks, independent of any specific AI vendor or product.' },
             { q: 'When should I use CO-STAR instead of a simpler prompt?', a: 'Use CO-STAR when multiple dimensions matter at once — when the output needs a specific structure AND tone AND must be calibrated for a particular audience. If you only need a factual answer or a simple format, a shorter prompt or single-step approach is sufficient. CO-STAR shines on documentation, customer-facing content, onboarding materials, and multi-stakeholder communications.' },
             { q: 'How is CO-STAR different from CRAFT?', a: 'Both are structured prompt frameworks but with different emphases. CO-STAR (Context, Objective, Style, Tone, Audience, Response) focuses on communication dimensions — who reads it, how it should feel. CRAFT (Context, Role, Action, Format, Target) focuses on task execution — what role the model plays and what action it takes. CO-STAR is better for audience-centric content; CRAFT is better for role-defined tasks.' },
-            { q: 'How is CO-STAR different from SPECS?', a: 'SPECS (Situation, Problem, Examples, Constraints, Style) is problem-solving oriented — it starts from a problem and works toward a solution. CO-STAR is communication-oriented — it starts from an audience and works toward the right message. Use SPECS for analytical and problem-solving tasks; use CO-STAR for content creation and communication tasks.' },
+            { q: 'How is CO-STAR different from SPECS?', a: 'SPECS (Scope, Purpose, Examples, Constraints, Steps) is problem-solving oriented — it starts from a problem and works toward a solution. CO-STAR is communication-oriented — it starts from an audience and works toward the right message. Use SPECS for analytical and problem-solving tasks; use CO-STAR for content creation and communication tasks.' },
             { q: 'Can I use CO-STAR with local models via Ollama?', a: 'Yes. CO-STAR is a prompt-level technique — it works with any model that follows instructions. Local models respond to the same six-component structure. Smaller models may handle fewer constraints simultaneously, so prioritize the most important 3-4 components if you\'re using a model under 7B parameters.' },
             { q: 'Do I need all six CO-STAR components in every prompt?', a: 'No. Context and Objective are essential. Style, Tone, Audience, and Response improve quality but can be omitted for simple tasks. Start with Context + Objective + Response as the minimum viable CO-STAR prompt, then add Style, Tone, and Audience when the output needs calibration.' },
             { q: 'Can I combine CO-STAR with Chain-of-Thought or APE?', a: 'Yes. CO-STAR defines WHAT the model should produce and HOW it should feel. Chain-of-Thought or APE define how the model should THINK. You can use CO-STAR for the brief and add "Think step by step before producing the final response" as an additional instruction. The frameworks are complementary, not competing.' },
             { q: 'How do you use the CO-STAR method to write a prompt?', a: 'Fill out each of the six CO-STAR fields: write the context, state your objective, specify the style (bullets, narrative, steps), choose the tone (formal, casual, technical), identify the audience, and define the response format. You can format them as labeled lines or structured text. Send all six components together as one prompt to the AI model.' },
-            { q: 'What are the best alternatives to the CO-STAR framework?', a: 'Top alternatives include RTF (Role, Task, Format—simpler, 3 components), CRAFT (Context, Role, Action, Format, Target—task-focused), SPECS (Situation, Problem, Examples, Constraints, Style—problem-solving), and TRACE (Think, Reason, Analyze, Conclude, Explain—reasoning-oriented). Choose based on your task type and complexity needs.' },
+            { q: 'What are the best alternatives to the CO-STAR framework?', a: 'Top alternatives include RTF (Role, Task, Format—simpler, 3 components), CRAFT (Context, Role, Action, Format, Target—task-focused), SPECS (Scope, Purpose, Examples, Constraints, Steps—problem-solving), and TRACE (Think, Reason, Analyze, Conclude, Explain—reasoning-oriented). Choose based on your task type and complexity needs.' },
             { q: 'How does CO-STAR compare to RISEN, CRAFT, and other prompt frameworks?', a: 'CO-STAR (6 components, audience-centric) is for communication-heavy tasks. CRAFT (5 components, role-focused) is for task execution. RISEN emphasizes role and goals. SPECS focuses on problem-solving with constraints. TRACE adds reasoning transparency. CO-STAR excels when audience, tone, and style matter equally; other frameworks shine for different task profiles.' },
           ],
         },
@@ -446,7 +446,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Wie unterscheidet sich CO-STAR von SPECS?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'SPECS (Situation, Problem, Examples, Constraints, Style) ist problemlösungsorientiert — es geht von einem Problem aus und arbeitet auf eine Lösung hin. CO-STAR ist kommunikationsorientiert — es geht von einer Zielgruppe aus und arbeitet auf die richtige Botschaft hin. Verwenden Sie SPECS für analytische und problemlösende Aufgaben; verwenden Sie CO-STAR für Content-Erstellung und Kommunikationsaufgaben.',
+              'text': 'SPECS (Scope, Purpose, Examples, Constraints, Steps) ist problemlösungsorientiert — es geht von einem Problem aus und arbeitet auf eine Lösung hin. CO-STAR ist kommunikationsorientiert — es geht von einer Zielgruppe aus und arbeitet auf die richtige Botschaft hin. Verwenden Sie SPECS für analytische und problemlösende Aufgaben; verwenden Sie CO-STAR für Content-Erstellung und Kommunikationsaufgaben.',
             },
           },
           {
@@ -719,7 +719,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Framework': 'CO-STAR', 'Komponenten': '6 (Context, Objective, Style, Tone, Audience, Response)', 'Fokus': 'Zielgruppenorientierte Kommunikation', 'Am besten für': 'Dokumentation, Erklärungen, Kundeninhalt' },
             { 'Framework': 'CRAFT', 'Komponenten': '5 (Context, Role, Action, Format, Target)', 'Fokus': 'Rollendefinierte Aufgabenausführung', 'Am besten für': 'Marketing, kanalspezifische Inhalte' },
-            { 'Framework': 'SPECS', 'Komponenten': '5 (Situation, Problem, Examples, Constraints, Style)', 'Fokus': 'Problemlösung mit Beispielen', 'Am besten für': 'Analytische Aufgaben, Fehlerbehebung' },
+            { 'Framework': 'SPECS', 'Komponenten': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Fokus': 'Problemlösung mit Beispielen', 'Am besten für': 'Analytische Aufgaben, Fehlerbehebung' },
             { 'Framework': 'APE', 'Komponenten': '3 (Analyze, Plan, Execute)', 'Fokus': 'Sichtbares Reasoning', 'Am besten für': 'Komplexe Analyse, Strategie, Code-Review' },
             { 'Framework': 'RTF', 'Komponenten': '3 (Role, Task, Format)', 'Fokus': 'Minimale Struktur', 'Am besten für': 'Schnelle Aufgaben, einfache Ausgaben' },
             { 'Framework': 'Single-Step', 'Komponenten': '1 (eine Anweisung)', 'Fokus': 'Geschwindigkeit', 'Am besten für': 'Wohldefinierte, einfache Aufgaben' },
@@ -755,7 +755,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Wie unterscheidet sich CO-STAR von SPECS?',
-              a: 'SPECS (Situation, Problem, Examples, Constraints, Style) ist problemlösungsorientiert — es geht von einem Problem aus und arbeitet auf eine Lösung hin. CO-STAR ist kommunikationsorientiert — es geht von einer Zielgruppe aus und arbeitet auf die richtige Botschaft hin. Verwenden Sie SPECS für analytische und problemlösende Aufgaben; verwenden Sie CO-STAR für Content-Erstellung und Kommunikationsaufgaben.'
+              a: 'SPECS (Scope, Purpose, Examples, Constraints, Steps) ist problemlösungsorientiert — es geht von einem Problem aus und arbeitet auf eine Lösung hin. CO-STAR ist kommunikationsorientiert — es geht von einer Zielgruppe aus und arbeitet auf die richtige Botschaft hin. Verwenden Sie SPECS für analytische und problemlösende Aufgaben; verwenden Sie CO-STAR für Content-Erstellung und Kommunikationsaufgaben.'
             },
             {
               q: 'Kann ich CO-STAR mit lokalen Modellen über Ollama verwenden?',
@@ -912,7 +912,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': '¿En qué se diferencia CO-STAR de SPECS?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'SPECS (Situación, Problema, Ejemplos, Restricciones, Estilo) está orientado a la resolución de problemas — comienza desde un problema y trabaja hacia una solución. CO-STAR está orientado a la comunicación — comienza desde una audiencia y trabaja hacia el mensaje correcto. Usa SPECS para tareas analíticas y de resolución de problemas; usa CO-STAR para creación de contenido y tareas de comunicación.',
+              'text': 'SPECS (Scope, Purpose, Examples, Constraints, Steps) está orientado a la resolución de problemas — comienza desde un problema y trabaja hacia una solución. CO-STAR está orientado a la comunicación — comienza desde una audiencia y trabaja hacia el mensaje correcto. Usa SPECS para tareas analíticas y de resolución de problemas; usa CO-STAR para creación de contenido y tareas de comunicación.',
             },
           },
           {
@@ -1040,7 +1040,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': '¿Cuáles son las mejores alternativas al framework CO-STAR?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Las principales alternativas incluyen RTF (Rol, Tarea, Formato — más simple, 3 componentes), CRAFT (Contexto, Rol, Acción, Formato, Objetivo — orientado a tareas), SPECS (Situación, Problema, Ejemplos, Restricciones, Estilo — resolución de problemas) y TRACE (Think, Reason, Analyze, Conclude, Explain— orientado al razonamiento). Elige según el tipo de tarea y las necesidades de complejidad.',
+              'text': 'Las principales alternativas incluyen RTF (Rol, Tarea, Formato — más simple, 3 componentes), CRAFT (Contexto, Rol, Acción, Formato, Objetivo — orientado a tareas), SPECS (Scope, Purpose, Examples, Constraints, Steps — resolución de problemas) y TRACE (Think, Reason, Analyze, Conclude, Explain— orientado al razonamiento). Elige según el tipo de tarea y las necesidades de complejidad.',
             },
           },
         ],
@@ -1188,7 +1188,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Framework': 'CO-STAR', 'Componentes': '6 (Contexto, Objetivo, Estilo, Tono, Audiencia, Respuesta)', 'Enfoque': 'Comunicación centrada en la audiencia', 'Mejor Para': 'Documentación, explicadores, contenido para clientes' },
             { 'Framework': 'CRAFT', 'Componentes': '5 (Contexto, Rol, Acción, Formato, Objetivo)', 'Enfoque': 'Ejecución de tareas definida por rol', 'Mejor Para': 'Marketing, contenido específico por canal' },
-            { 'Framework': 'SPECS', 'Componentes': '5 (Situación, Problema, Ejemplos, Restricciones, Estilo)', 'Enfoque': 'Resolución de problemas con ejemplos', 'Mejor Para': 'Tareas analíticas, resolución de problemas' },
+            { 'Framework': 'SPECS', 'Componentes': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Enfoque': 'Resolución de problemas con ejemplos', 'Mejor Para': 'Tareas analíticas, resolución de problemas' },
             { 'Framework': 'APE', 'Componentes': '3 (Analizar, Planificar, Ejecutar)', 'Enfoque': 'Razonamiento visible', 'Mejor Para': 'Análisis complejo, estrategia, revisión de código' },
             { 'Framework': 'RTF', 'Componentes': '3 (Rol, Tarea, Formato)', 'Enfoque': 'Estructura mínima', 'Mejor Para': 'Tareas rápidas, outputs simples' },
             { 'Framework': 'Single-Step', 'Componentes': '1 (una instrucción)', 'Enfoque': 'Velocidad', 'Mejor Para': 'Tareas simples y bien definidas' },
@@ -1226,7 +1226,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: '¿En qué se diferencia CO-STAR de SPECS?',
-              a: 'SPECS (Situación, Problema, Ejemplos, Restricciones, Estilo) está orientado a la resolución de problemas — comienza desde un problema y trabaja hacia una solución. CO-STAR está orientado a la comunicación — comienza desde una audiencia y trabaja hacia el mensaje correcto. Usa SPECS para tareas analíticas y de resolución de problemas; usa CO-STAR para creación de contenido y tareas de comunicación.'
+              a: 'SPECS (Scope, Purpose, Examples, Constraints, Steps) está orientado a la resolución de problemas — comienza desde un problema y trabaja hacia una solución. CO-STAR está orientado a la comunicación — comienza desde una audiencia y trabaja hacia el mensaje correcto. Usa SPECS para tareas analíticas y de resolución de problemas; usa CO-STAR para creación de contenido y tareas de comunicación.'
             },
             {
               q: '¿Puedo usar CO-STAR con modelos locales via Ollama?',
@@ -1293,7 +1293,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: '¿Funciona CO-STAR con modelos locales como Ollama?', a: 'Sí, absolutamente. CO-STAR es una técnica a nivel de prompt — funciona con cualquier modelo que siga instrucciones. Los modelos locales responden a la misma estructura de seis partes. Los modelos más pequeños pueden manejar menos restricciones simultáneamente, así que prioriza los 3-4 componentes más importantes con modelos bajo 7B parámetros.' },
             { q: '¿Qué significa CO-STAR en prompt engineering?', a: 'CO-STAR significa Contexto, Objetivo, Estilo, Tono, Audiencia y Respuesta. Estos seis componentes trabajan juntos para darle al modelo de IA un brief completo. El Contexto proporciona antecedentes, el Objetivo establece el objetivo, el Estilo define la estructura, el Tono establece la voz, la Audiencia aclara quién lo leerá y la Respuesta especifica el formato exacto necesario.' },
             { q: '¿Cómo se usa el método CO-STAR para escribir un prompt?', a: 'Completa cada uno de los seis campos CO-STAR: escribe el contexto, establece tu objetivo, especifica el estilo (puntos, narrativa, pasos), elige el tono (formal, casual, técnico), identifica la audiencia y define el formato de respuesta. Puedes formatearlos como líneas etiquetadas o texto estructurado. Envía los seis componentes juntos como un prompt al modelo de IA.' },
-            { q: '¿Cuáles son las mejores alternativas al framework CO-STAR?', a: 'Las principales alternativas incluyen RTF (Rol, Tarea, Formato — más simple, 3 componentes), CRAFT (Contexto, Rol, Acción, Formato, Objetivo — orientado a tareas), SPECS (Situación, Problema, Ejemplos, Restricciones, Estilo — resolución de problemas) y TRACE (Think, Reason, Analyze, Conclude, Explain— orientado al razonamiento). Elige según el tipo de tarea y las necesidades de complejidad.' },
+            { q: '¿Cuáles son las mejores alternativas al framework CO-STAR?', a: 'Las principales alternativas incluyen RTF (Rol, Tarea, Formato — más simple, 3 componentes), CRAFT (Contexto, Rol, Acción, Formato, Objetivo — orientado a tareas), SPECS (Scope, Purpose, Examples, Constraints, Steps — resolución de problemas) y TRACE (Think, Reason, Analyze, Conclude, Explain— orientado al razonamiento). Elige según el tipo de tarea y las necesidades de complejidad.' },
           ],
         },
       },
@@ -1509,7 +1509,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'ما أفضل بدائل إطار CO-STAR؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'تشمل البدائل الرئيسية: RTF (الدور، المهمة، التنسيق — أبسط، 3 مكوّنات)، وCRAFT (السياق، الدور، الإجراء، التنسيق، الهدف — موجّه للمهام)، وSPECS (الموقف، المشكلة، الأمثلة، القيود، الأسلوب — حل مشكلات)، وTRACE (Think, Reason, Analyze, Conclude, Explain— موجّه للتفكير). اختر بحسب نوع المهمة واحتياجات التعقيد.',
+              'text': 'تشمل البدائل الرئيسية: RTF (الدور، المهمة، التنسيق — أبسط، 3 مكوّنات)، وCRAFT (السياق، الدور، الإجراء، التنسيق، الهدف — موجّه للمهام)، وSPECS (Scope، Purpose، Examples، Constraints، Steps — حل مشكلات)، وTRACE (Think, Reason, Analyze, Conclude, Explain— موجّه للتفكير). اختر بحسب نوع المهمة واحتياجات التعقيد.',
             },
           },
           {
@@ -1662,7 +1662,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'الإطار': 'CO-STAR', 'المكوّنات': '6 (السياق، الهدف، الأسلوب، النبرة، الجمهور، الاستجابة)', 'التركيز': 'التواصل المرتكز على الجمهور', 'الأفضل لـ': 'التوثيق والشروح والمحتوى للعملاء' },
             { 'الإطار': 'CRAFT', 'المكوّنات': '5 (السياق، الدور، الإجراء، التنسيق، الهدف)', 'التركيز': 'تنفيذ المهام المحدد بالدور', 'الأفضل لـ': 'التسويق والمحتوى المحدد بالقناة' },
-            { 'الإطار': 'SPECS', 'المكوّنات': '5 (الموقف، المشكلة، الأمثلة، القيود، الأسلوب)', 'التركيز': 'حل المشكلات بأمثلة', 'الأفضل لـ': 'المهام التحليلية وحل المشكلات' },
+            { 'الإطار': 'SPECS', 'المكوّنات': '5 (Scope، Purpose، Examples، Constraints، Steps)', 'التركيز': 'حل المشكلات بأمثلة', 'الأفضل لـ': 'المهام التحليلية وحل المشكلات' },
             { 'الإطار': 'APE', 'المكوّنات': '3 (تحليل، تخطيط، تنفيذ)', 'التركيز': 'التفكير الظاهر', 'الأفضل لـ': 'التحليل المعقد والاستراتيجية ومراجعة الكود' },
             { 'الإطار': 'RTF', 'المكوّنات': '3 (الدور، المهمة، التنسيق)', 'التركيز': 'بنية بسيطة', 'الأفضل لـ': 'المهام السريعة والمخرجات البسيطة' },
             { 'الإطار': 'خطوة واحدة', 'المكوّنات': '1 (تعليمة واحدة)', 'التركيز': 'السرعة', 'الأفضل لـ': 'المهام البسيطة والمحددة جيدًا' },
@@ -1761,7 +1761,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'هل يعمل CO-STAR مع النماذج المحلية مثل Ollama؟', a: 'نعم، تمامًا. CO-STAR تقنية على مستوى الموجّه — تعمل مع أي نموذج يتبع التعليمات. تستجيب النماذج المحلية لنفس البنية المكوّنة من ست أجزاء. أعطِ الأولوية لأهم 3-4 مكوّنات مع النماذج الأقل من 7B معامل.' },
             { q: 'ما معنى CO-STAR في هندسة الموجّهات؟', a: 'CO-STAR اختصار للسياق والهدف والأسلوب والنبرة والجمهور والاستجابة. تعمل هذه المكوّنات الست معًا لمنح نموذج الذكاء الاصطناعي نبذة كاملة. يوفر السياق خلفية المعلومات، ويحدد الهدف الغرض، ويعرّف الأسلوب البنية، وتضبط النبرة الصوت، ويوضّح الجمهور من سيقرأ المحتوى، وتحدد الاستجابة التنسيق المطلوب بالضبط.' },
             { q: 'كيف أستخدم طريقة CO-STAR لكتابة موجّه؟', a: 'أكمل كل حقل من الحقول الست: اكتب السياق، وحدد هدفك، وعيّن الأسلوب (نقاط أو سرد أو خطوات)، واختر النبرة (رسمية أو غير رسمية أو تقنية)، وحدد الجمهور، وعرّف تنسيق الاستجابة. يمكنك تنسيقها كأسطر موسومة أو نص منظّم. أرسل المكوّنات الست معًا كموجّه واحد للنموذج.' },
-            { q: 'ما أفضل بدائل إطار CO-STAR؟', a: 'تشمل البدائل الرئيسية: RTF (الدور، المهمة، التنسيق — أبسط، 3 مكوّنات)، وCRAFT (السياق، الدور، الإجراء، التنسيق، الهدف — موجّه للمهام)، وSPECS (الموقف، المشكلة، الأمثلة، القيود، الأسلوب — حل مشكلات)، وTRACE (Think, Reason, Analyze, Conclude, Explain— موجّه للتفكير). اختر بحسب نوع المهمة واحتياجات التعقيد.' },
+            { q: 'ما أفضل بدائل إطار CO-STAR؟', a: 'تشمل البدائل الرئيسية: RTF (الدور، المهمة، التنسيق — أبسط، 3 مكوّنات)، وCRAFT (السياق، الدور، الإجراء، التنسيق، الهدف — موجّه للمهام)، وSPECS (Scope، Purpose، Examples، Constraints، Steps — حل مشكلات)، وTRACE (Think, Reason, Analyze, Conclude, Explain— موجّه للتفكير). اختر بحسب نوع المهمة واحتياجات التعقيد.' },
             { q: 'كيف يقارن CO-STAR بـRISEN وCRAFT وأطر أخرى؟', a: 'CO-STAR (6 مكوّنات، مرتكز على الجمهور) مناسب للمهام ذات المحتوى التواصلي العالي. CRAFT (5 مكوّنات، موجّه للدور) مناسب لتنفيذ المهام. RISEN يُركّز على الدور والأهداف. SPECS يركّز على حل المشكلات بقيود. TRACE يضيف الشفافية للتفكير. يتميز CO-STAR حين يهم الجمهور والنبرة والأسلوب بالتساوي.' },
           ],
         },
@@ -1850,7 +1850,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Em que o CO-STAR difere do SPECS?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'SPECS (Situação, Problema, Exemplos, Restrições, Estilo) está orientado à resolução de problemas — começa de um problema e trabalha em direção a uma solução. CO-STAR está orientado à comunicação — começa de uma audiência e trabalha em direção à mensagem correta.',
+              'text': 'SPECS (Scope, Purpose, Examples, Constraints, Steps) está orientado à resolução de problemas — começa de um problema e trabalha em direção a uma solução. CO-STAR está orientado à comunicação — começa de uma audiência e trabalha em direção à mensagem correta.',
             },
           },
           {
@@ -1978,7 +1978,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Quais são as melhores alternativas ao framework CO-STAR?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'As principais alternativas incluem RTF (Papel, Tarefa, Formato — mais simples, 3 componentes), CRAFT (Contexto, Papel, Ação, Formato, Objetivo — orientado a tarefas), SPECS (Situação, Problema, Exemplos, Restrições, Estilo — resolução de problemas) e TRACE (Think, Reason, Analyze, Conclude, Explain— orientado ao raciocínio).',
+              'text': 'As principais alternativas incluem RTF (Papel, Tarefa, Formato — mais simples, 3 componentes), CRAFT (Contexto, Papel, Ação, Formato, Objetivo — orientado a tarefas), SPECS (Scope, Purpose, Examples, Constraints, Steps — resolução de problemas) e TRACE (Think, Reason, Analyze, Conclude, Explain— orientado ao raciocínio).',
             },
           },
           {
@@ -2133,7 +2133,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Framework': 'CO-STAR', 'Componentes': '6 (Contexto, Objetivo, Estilo, Tom, Audiência, Resposta)', 'Foco': 'Comunicação centrada na audiência', 'Melhor Para': 'Documentação, explicadores, conteúdo para clientes' },
             { 'Framework': 'CRAFT', 'Componentes': '5 (Contexto, Papel, Ação, Formato, Objetivo)', 'Foco': 'Execução de tarefas definida por papel', 'Melhor Para': 'Marketing, conteúdo específico por canal' },
-            { 'Framework': 'SPECS', 'Componentes': '5 (Situação, Problema, Exemplos, Restrições, Estilo)', 'Foco': 'Resolução de problemas com exemplos', 'Melhor Para': 'Tarefas analíticas, resolução de problemas' },
+            { 'Framework': 'SPECS', 'Componentes': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Foco': 'Resolução de problemas com exemplos', 'Melhor Para': 'Tarefas analíticas, resolução de problemas' },
             { 'Framework': 'APE', 'Componentes': '3 (Analisar, Planejar, Executar)', 'Foco': 'Raciocínio visível', 'Melhor Para': 'Análise complexa, estratégia, revisão de código' },
             { 'Framework': 'RTF', 'Componentes': '3 (Papel, Tarefa, Formato)', 'Foco': 'Estrutura mínima', 'Melhor Para': 'Tarefas rápidas, saídas simples' },
             { 'Framework': 'Single-Step', 'Componentes': '1 (uma instrução)', 'Foco': 'Velocidade', 'Melhor Para': 'Tarefas simples e bem definidas' },
@@ -2171,7 +2171,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Em que o CO-STAR difere do SPECS?',
-              a: 'SPECS (Situação, Problema, Exemplos, Restrições, Estilo) está orientado à resolução de problemas — começa de um problema e trabalha em direção a uma solução. CO-STAR está orientado à comunicação — começa de uma audiência e trabalha em direção à mensagem correta.'
+              a: 'SPECS (Scope, Purpose, Examples, Constraints, Steps) está orientado à resolução de problemas — começa de um problema e trabalha em direção a uma solução. CO-STAR está orientado à comunicação — começa de uma audiência e trabalha em direção à mensagem correta.'
             },
             {
               q: 'Posso usar CO-STAR com modelos locais via Ollama?',
@@ -2238,7 +2238,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'O CO-STAR funciona com modelos locais como Ollama?', a: 'Sim, absolutamente. CO-STAR é uma técnica no nível do prompt — funciona com qualquer modelo que siga instruções.' },
             { q: 'O que significa CO-STAR em prompt engineering?', a: 'CO-STAR significa Contexto, Objetivo, Estilo, Tom, Audiência e Resposta. Esses seis componentes trabalham juntos para dar ao modelo de IA um briefing completo.' },
             { q: 'Como se usa o método CO-STAR para escrever um prompt?', a: 'Preencha cada um dos seis campos CO-STAR: escreva o contexto, estabeleça seu objetivo, especifique o estilo, escolha o tom, identifique a audiência e defina o formato de resposta. Envie os seis componentes juntos como um prompt ao modelo de IA.' },
-            { q: 'Quais são as melhores alternativas ao framework CO-STAR?', a: 'As principais alternativas incluem RTF (Papel, Tarefa, Formato — mais simples, 3 componentes), CRAFT (Contexto, Papel, Ação, Formato, Objetivo — orientado a tarefas), SPECS (Situação, Problema, Exemplos, Restrições, Estilo — resolução de problemas) e TRACE (Think, Reason, Analyze, Conclude, Explain— orientado ao raciocínio).' },
+            { q: 'Quais são as melhores alternativas ao framework CO-STAR?', a: 'As principais alternativas incluem RTF (Papel, Tarefa, Formato — mais simples, 3 componentes), CRAFT (Contexto, Papel, Ação, Formato, Objetivo — orientado a tarefas), SPECS (Scope, Purpose, Examples, Constraints, Steps — resolução de problemas) e TRACE (Think, Reason, Analyze, Conclude, Explain— orientado ao raciocínio).' },
             { q: 'Como o CO-STAR se compara ao RISEN, CRAFT e outros frameworks?', a: 'CO-STAR (6 componentes, centrado na audiência) é para tarefas com muita comunicação. CRAFT (5 componentes, orientado ao papel) é para a execução de tarefas. RISEN enfatiza o papel e os objetivos. SPECS foca na resolução de problemas com restrições. TRACE adiciona transparência ao raciocínio.' },
           ],
         },
@@ -2323,7 +2323,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'Comment CO-STAR diffère-t-il de SPECS ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'SPECS (Situation, Problem, Examples, Constraints, Style) est orienté résolution de problèmes — commence par un problème, aboutit à solution. CO-STAR est orienté communication — commence par audience, aboutit au bon message. Utilisez SPECS pour tâches analytiques; CO-STAR pour création de contenu et communication.',
+              'text': 'SPECS (Scope, Purpose, Examples, Constraints, Steps) est orienté résolution de problèmes — commence par un problème, aboutit à solution. CO-STAR est orienté communication — commence par audience, aboutit au bon message. Utilisez SPECS pour tâches analytiques; CO-STAR pour création de contenu et communication.',
             },
           },
           {
@@ -2604,7 +2604,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'Framework': 'CO-STAR', 'Composants': '6 (Context, Objective, Style, Tone, Audience, Response)', 'Orientation': 'Communication centrée audience', 'Meilleur pour': 'Documentation, explications, contenu client' },
             { 'Framework': 'CRAFT', 'Composants': '5 (Context, Role, Action, Format, Target)', 'Orientation': 'Exécution de tâche définie par rôle', 'Meilleur pour': 'Marketing, contenu spécifique à canal' },
-            { 'Framework': 'SPECS', 'Composants': '5 (Situation, Problem, Examples, Constraints, Style)', 'Orientation': 'Résolution de problème avec exemples', 'Meilleur pour': 'Tâches analytiques, dépannage' },
+            { 'Framework': 'SPECS', 'Composants': '5 (Scope, Purpose, Examples, Constraints, Steps)', 'Orientation': 'Résolution de problème avec exemples', 'Meilleur pour': 'Tâches analytiques, dépannage' },
             { 'Framework': 'APE', 'Composants': '3 (Analyze, Plan, Execute)', 'Orientation': 'Reasoning visible', 'Meilleur pour': 'Analyse complexe, stratégie, code review' },
             { 'Framework': 'RTF', 'Composants': '3 (Role, Task, Format)', 'Orientation': 'Structure minimale', 'Meilleur pour': 'Tâches rapides, sorties simples' },
             { 'Framework': 'Single-Step', 'Composants': '1 (une instruction)', 'Orientation': 'Vitesse', 'Meilleur pour': 'Tâches bien définies, simples' },
@@ -2640,7 +2640,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'Comment CO-STAR diffère-t-il de SPECS ?',
-              a: 'SPECS (Situation, Problem, Examples, Constraints, Style) est orienté résolution de problèmes — commence par un problème, aboutit à solution. CO-STAR est orienté communication — commence par audience, aboutit au bon message. Utilisez SPECS pour tâches analytiques; CO-STAR pour création de contenu et communication.'
+              a: 'SPECS (Scope, Purpose, Examples, Constraints, Steps) est orienté résolution de problèmes — commence par un problème, aboutit à solution. CO-STAR est orienté communication — commence par audience, aboutit au bon message. Utilisez SPECS pour tâches analytiques; CO-STAR pour création de contenu et communication.'
             },
             {
               q: 'Puis-je utiliser CO-STAR avec les modèles locaux via Ollama ?',
@@ -2797,7 +2797,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'CO-STARとSPECSの違いは何ですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'SPECS（Situation、Problem、Examples、Constraints、Style）は問題解決志向です。CO-STARはコミュニケーション志向です。分析的なタスクにはSPECSを、コンテンツ作成や通信にはCO-STARを使用してください。',
+              'text': 'SPECS（Scope、Purpose、Examples、Constraints、Steps）は問題解決志向です。CO-STARはコミュニケーション志向です。分析的なタスクにはSPECSを、コンテンツ作成や通信にはCO-STARを使用してください。',
             },
           },
           {
@@ -3071,7 +3071,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
           rows: [
             { 'フレームワーク': 'CO-STAR', 'コンポーネント': '6（Context、Objective、Style、Tone、Audience、Response）', '焦点': '対象者中心のコミュニケーション', '最適なタスク': 'ドキュメント、説明、顧客向けコンテンツ' },
             { 'フレームワーク': 'CRAFT', 'コンポーネント': '5（Context、Role、Action、Format、Target）', '焦点': '役割定義タスク実行', '最適なタスク': 'マーケティング、チャネル固有コンテンツ' },
-            { 'フレームワーク': 'SPECS', 'コンポーネント': '5（Situation、Problem、Examples、Constraints、Style）', '焦点': '事例を用いた問題解決', '最適なタスク': '分析タスク、トラブルシューティング' },
+            { 'フレームワーク': 'SPECS', 'コンポーネント': '5（Scope、Purpose、Examples、Constraints、Steps）', '焦点': '事例を用いた問題解決', '最適なタスク': '分析タスク、トラブルシューティング' },
             { 'フレームワーク': 'APE', 'コンポーネント': '3（Analyze、Plan、Execute）', '焦点': '可視化された推論', '最適なタスク': '複雑な分析、戦略、コードレビュー' },
             { 'フレームワーク': 'RTF', 'コンポーネント': '3（Role、Task、Format）', '焦点': '最小構造', '最適なタスク': 'クイックタスク、シンプルな出力' },
             { 'フレームワーク': 'Single-Step', 'コンポーネント': '1（1つの指示）', '焦点': 'スピード', '最適なタスク': 'よく定義されたシンプルなタスク' },
@@ -3107,7 +3107,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             },
             {
               q: 'CO-STARとSPECSの違いは何ですか？',
-              a: 'SPECS（Situation、Problem、Examples、Constraints、Style）は問題解決志向です。CO-STARはコミュニケーション志向です。分析的なタスクにはSPECSを、コンテンツ作成や通信にはCO-STARを使用してください。'
+              a: 'SPECS（Scope、Purpose、Examples、Constraints、Steps）は問題解決志向です。CO-STARはコミュニケーション志向です。分析的なタスクにはSPECSを、コンテンツ作成や通信にはCO-STARを使用してください。'
             },
             {
               q: 'OllamaなどのローカルモデルでCO-STARを使用できますか？',
@@ -3805,7 +3805,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             'name': 'CO-STAR 프레임워크의 최선의 대안은 무엇입니까?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '주요 대안으로는 RTF(역할, 작업, 형식), CRAFT(컨텍스트, 역할, 행동, 형식, 목표), SPECS(상황, 문제, 예시, 제약, 스타일), TRACE(Think, Reason, Analyze, Conclude, Explain) 등이 있습니다.',
+              'text': '주요 대안으로는 RTF(역할, 작업, 형식), CRAFT(컨텍스트, 역할, 행동, 형식, 목표), SPECS(Scope, Purpose, Examples, Constraints, Steps), TRACE(Think, Reason, Analyze, Conclude, Explain) 등이 있습니다.',
             },
           },
           {
@@ -3959,7 +3959,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         rows: [
           { '프레임워크': 'CO-STAR', '구성 요소': '6개 (컨텍스트, 목표, 스타일, 어조, 대상, 응답)', '초점': '대상 중심 커뮤니케이션', '최적 사용 사례': '문서화, 설명서, 고객 대상 콘텐츠' },
           { '프레임워크': 'CRAFT', '구성 요소': '5개 (컨텍스트, 역할, 행동, 형식, 목표)', '초점': '역할로 정의된 작업 실행', '최적 사용 사례': '마케팅, 채널별 콘텐츠' },
-          { '프레임워크': 'SPECS', '구성 요소': '5개 (상황, 문제, 예시, 제약, 스타일)', '초점': '예시를 통한 문제 해결', '최적 사용 사례': '분석 작업, 문제 해결' },
+          { '프레임워크': 'SPECS', '구성 요소': '5개 (Scope, Purpose, Examples, Constraints, Steps)', '초점': '예시를 통한 문제 해결', '최적 사용 사례': '분석 작업, 문제 해결' },
           { '프레임워크': 'APE', '구성 요소': '3개 (분석, 계획, 실행)', '초점': '가시적 추론', '최적 사용 사례': '복잡한 분석, 전략, 코드 리뷰' },
           { '프레임워크': 'RTF', '구성 요소': '3개 (역할, 작업, 형식)', '초점': '최소 구조', '최적 사용 사례': '빠른 작업, 단순 출력' },
           { '프레임워크': '단일 단계', '구성 요소': '1개 (하나의 지시)', '초점': '속도', '최적 사용 사례': '단순하고 잘 정의된 작업' },
@@ -4058,7 +4058,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
             { q: 'CO-STAR는 Ollama와 같은 로컬 모델에서 작동합니까?', a: '물론입니다. CO-STAR는 프롬프트 수준의 기법으로 지시를 따르는 모든 모델에서 작동합니다. 7B 파라미터 미만의 모델은 가장 중요한 3-4개의 구성 요소를 우선시하십시오.' },
             { q: '프롬프트 엔지니어링에서 CO-STAR의 의미는 무엇입니까?', a: 'CO-STAR는 컨텍스트, 목표, 스타일, 어조, 대상, 응답을 의미합니다. 이 6개의 구성 요소는 AI 모델에 완전한 브리프를 제공하여 정확하고 일관된 출력을 가능하게 합니다.' },
             { q: 'CO-STAR 방법을 사용하여 프롬프트를 작성하는 방법은 무엇입니까?', a: '6개의 CO-STAR 필드(컨텍스트, 목표, 스타일, 어조, 대상, 응답)를 각각 작성하여 하나의 프롬프트로 AI 모델에 보내십시오.' },
-            { q: 'CO-STAR 프레임워크의 최선의 대안은 무엇입니까?', a: '주요 대안으로는 RTF(역할, 작업, 형식), CRAFT(컨텍스트, 역할, 행동, 형식, 목표), SPECS(상황, 문제, 예시, 제약, 스타일), TRACE(Think, Reason, Analyze, Conclude, Explain) 등이 있습니다.' },
+            { q: 'CO-STAR 프레임워크의 최선의 대안은 무엇입니까?', a: '주요 대안으로는 RTF(역할, 작업, 형식), CRAFT(컨텍스트, 역할, 행동, 형식, 목표), SPECS(Scope, Purpose, Examples, Constraints, Steps), TRACE(Think, Reason, Analyze, Conclude, Explain) 등이 있습니다.' },
             { q: 'CO-STAR가 RISEN, CRAFT 및 다른 프레임워크와 어떻게 비교됩니까?', a: 'CO-STAR(6요소, 대상 중심)는 커뮤니케이션 작업에 적합합니다. CRAFT(5요소, 역할 지향)는 작업 실행에, RISEN은 역할과 목표에, SPECS는 문제 해결에 집중합니다.' },
           ],
       },

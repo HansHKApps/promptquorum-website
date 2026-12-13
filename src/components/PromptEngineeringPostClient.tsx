@@ -1033,11 +1033,12 @@ function SectionBlock({ section, colors, skinCls, id, lang, slug, isGlossary, te
       )}
 
       {/* TL;DR block */}
-      {section.isTldr && section.items && (
+      {section.isTldr && (section.items || section.content) && (
         <div className={skinCls.tldrBoxCompact}>
           <p className={skinCls.tldrLabel}>{(SECTION_HEADER_LABELS[lang] ?? SECTION_HEADER_LABELS["en"]!).keyTakeaways}</p>
           <ul className="space-y-2">
-            {section.items.map((item, i) => {
+            {/* Some summaries are written as `content` paragraphs instead of `items`. */}
+            {(section.items ?? ([] as string[]).concat(section.content ?? [])).map((item, i) => {
               const itemText = typeof item === 'string' ? item : (item.url ? `[${item.title}](${item.url})` : item.title);
               return (
                 <li key={i} className="flex gap-3 text-text-secondary text-sm">

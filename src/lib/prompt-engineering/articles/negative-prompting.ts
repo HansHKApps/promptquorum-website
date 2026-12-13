@@ -1185,14 +1185,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       isTldr: true,
       id: 'key-takeaways',
       title: 'Points clés',
-      content: [
-        'Le guidage négatif ajoute des règles explicites « ne pas faire » aux côtés d\'instructions positives — c\'est une couche de garde-fou, pas un remplacement de la guidance positive',
-        'Il couvre 4 dimensions : contenu (sujets à éviter), tonalité (mots/tons), structure (interdictions de format), et comportement (contraintes de raisonnement comme « jamais fabriquer »)',
-        'Utilisez un langage dur : « ne doit pas », « jamais », « ne pas » — les négatifs doux comme « évitez si possible » sont moins efficaces',
-        'La règle 3–5 : limitez-vous à 3–5 contraintes par invite — les négatifs lourds (7+) peuvent confondre les modèles et dégrader la qualité des résultats',
-        'Toujours associer avec une guidance positive — dites au modèle à la fois ce à éviter ET ce à faire à la place',
-        'Chaque défaillance IA est une future règle « ne pas faire » — traitez le guidage négatif comme mémoire institutionnelle de votre workflow de prompt',
-      ],
+      items: ["Un prompt négatif indique au modèle ce qu'il doit laisser de côté", "Dites d'abord ce que vous voulez, puis ajoutez quelques règles « ne pas » précises", "Les interfaces Stable Diffusion et Midjourney reçoivent les exclusions à part ; FLUX.2 non", "Si une règle est ignorée, reformulez-la comme le comportement attendu", "Testez chaque règle sur le modèle que vous utilisez réellement", "Les règles réduisent le risque, mais ne garantissent rien"],
     },
     whatIsNegativePrompting: {
       id: 'what-is-negative-prompting',
@@ -1501,14 +1494,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
       isTldr: true,
       id: 'key-takeaways',
       title: '重要ポイント',
-      content: [
-        'ネガティブプロンプティングは明示的な「してはいけないこと」ルールを正のガイダンスと組み合わせて追加します。これは保護柵レイヤーであり、正のガイダンスの代わりではありません',
-        '4つの次元をカバーします：コンテンツ（避けるべきトピック）、トーン（単語／トーン）、構造（フォーマット禁止）、振る舞い（「絶対に作らない」などの推論制約）',
-        'ハード言語を使用してください：「してはいけません」「絶対にしない」「してはいけない」は「できれば避けてください」より効果的です',
-        '3～5ルール：プロンプトあたり3～5個の制約に制限してください。ヘビーなネガティブ（7個以上）はモデルを混乱させ、結果の品質を低下させます',
-        'つねに正のガイダンスと組み合わせてください。モデルに避けることと代わりに何をするかの両方を伝えます',
-        'すべてのAI障害は将来の「してはいけないこと」ルールです。ネガティブプロンプティングをプロンプトワークフローの制度的記憶として扱ってください',
-      ],
+      items: ["ネガティブプロンプトは、出力に含めないものをモデルに伝えます", "まず望む内容を伝え、次に具体的な「しない」ルールを少数加えます", "Stable Diffusion系の画面とMidjourneyは除外指定を別に受け付けますが、FLUX.2は受け付けません", "ルールが無視される場合は、望む動作の形に書き換えます", "各ルールは、実際に使うモデルで試します", "ルールはリスクを減らしますが、何も保証しません"],
     },
     whatIsNegativePrompting: {
       id: 'what-is-negative-prompting',
