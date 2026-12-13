@@ -1,0 +1,921 @@
+
+## 2026-12-13 (vs origin/main)
+- RAG (Retrieval-Augmented Generation) applied to corporate documents: policies, contracts, internal wikis, research papers. A local setup keeps proprietary documents on-premises, has no per-query API fee and lets you keep your own audit logs.
+- **Corporate RAG connects an LLM to your company documents: the system retrieves the relevant passages and the model answers from them. Run locally, documents stay on your own servers, there is no per-query API fee, and you decide what gets logged.**
+- What Is the Difference Between an LLM and RAG?
+- How Do You Roll Out Corporate RAG?
+- Corporate RAG applies retrieval-augmented generation to internal documents -- policies, contracts, wikis, research papers -- and, when run locally, keeps that content on your own servers, with no per-query API fee and an audit log you control.
+- **Sizing example:** This guide plans for 10,000-100,000 documents and 100-500 users. These are planning assumptions, not benchmark results.
+- **Local advantage:** If embeddings, vector database and model all run on your servers, document text is not sent to an outside AI provider.
+- **Permissions first:** Filter retrieval by each user\'s access rights, so nobody gets answers from files they may not open.
+- What Is the Difference Between an LLM and RAG?
+- **The LLM is the model that writes the answer. RAG is the method that looks up your documents and hands the relevant passages to the model first.**
+- A question is turned into a search, the best passages are retrieved, and the model answers from the question plus those passages, ideally naming the source.
+- **Extract documents:** From file servers, SharePoint, Jira or Confluence, together with each file\'s access rights.
+- **Chunk:** Start with 500-1,000 token chunks and 10-20% overlap, within the embedding model\'s input limit, then test.
+- **Embed:** Convert chunks to vectors with a local model, such as bge-m3 (multilingual) or nomic-embed-text v1.5 (English).
+- **Refresh:** Re-index changed files on a schedule, delete removed files from the index and sync changed permissions.
+- - **LLM:** A current open-weight model, for example [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B), or [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) for about 16 GB of memory. PromptQuorum has not tested them in this setup.
+- - **Embeddings:** Local [bge-m3](https://huggingface.co/BAAI/bge-m3) or nomic-embed-text v1.5. A cloud embedding service receives your document text.
+- - **Vector DB:** Qdrant, Milvus or Weaviate; pgvector is an option if you already run PostgreSQL.
+- - **Access control:** LDAP/AD groups stored as metadata on each chunk and applied as a filter at query time.
+- **Chunking strategy:** Start by splitting at paragraphs and headings. Semantic chunking costs more, and a [2024 study](https://arxiv.org/abs/2410.13070) found no consistent gain.
+- **Retrieval parameters:** Start with k=5-10 (chunks retrieved). Too low can miss context, too high adds noise.
+- **Reranking:** A cross-encoder such as [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) re-orders retrieved chunks by relevance.
+- **Hybrid search:** Add keyword search (BM25) to vector search, so names, article numbers and exact terms are found.
+- **Log access so you can show who saw what:**
+- **Retention:** Set a log retention period that matches your legal duties. Logs contain personal data, so do not keep them longer than needed.
+- **Permission filter:** Filter before the model sees any text. A prompt instruction is not access control ([OWASP on vector stores](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- How Do You Roll Out Corporate RAG?
+- **Sort and clean the data:** Remove duplicates and old versions, and decide who may see which documents.
+- **Pilot with one department:** Collect real questions with known answers and measure retrieval against them.
+- **Choose how to build:** A ready-made app such as [Open WebUI](https://docs.openwebui.com/features/knowledge/) or [AnythingLLM](https://docs.anythingllm.com/introduction), or your own code with [LlamaIndex](https://docs.llamaindex.ai).
+- **Plan operation:** Budget hardware, power and staff time for re-indexing, permission changes and reviewing feedback.
+- **Not chunking sensibly.** Cutting text at a fixed length can split sentences. Split at paragraphs and headings first.
+- **Ignoring retrieval quality.** Test with real employees before wide rollout. If the right passage is not retrieved, the model cannot answer from it.
+- There is no fixed limit. It depends on hardware, vector database and document length. This guide plans for 10,000-100,000 documents. Measure retrieval time with your own document set.
+- For multilingual documents, bge-m3 (MIT license). For English, nomic-embed-text v1.5 or bge-base-en-v1.5; all-MiniLM-L6-v2 is smaller. OpenAI text-embedding-3-small is a cloud service, so your text is sent to OpenAI. After changing the model, re-index everything.
+- Yes, if access control is in place. With every component on your own servers, documents and questions are not sent to an outside AI provider. This alone does not make a system GDPR or HIPAA compliant: you still need permissions, logging, retention rules and a legal review.
+- Fixed-size chunking cuts text after a set number of tokens, for example 512, and may split sentences. Semantic chunking splits where the topic changes. It costs more compute and is not consistently better, so test both on your documents.
+- Metrics: retrieval@k (right document in the top k results), whether answers are supported by the retrieved text, response time against your own target, and user satisfaction. Test with domain experts, who know what a correct answer looks like.
+- Should we use RAG or fine-tuning for company knowledge?
+- Use RAG for facts that change, such as policies or contracts: you update the index, not the model, and can show the source. Fine-tuning changes how a model writes or behaves. The two can be combined.
+- Does RAG stop wrong answers?
+- No. RAG lowers the risk, but the model can still misread a passage, and outdated or poor source files lead to poor answers. Show sources with every answer and let staff check important ones.
+- Do we always need a new vector database?
+- No. If you already run PostgreSQL, the pgvector extension can store embeddings. Small collections can also use the store built into ready-made apps. A dedicated vector database helps as the collection and number of users grow.
+- [Vector Database Comparison](/local-llms/best-vector-database-2026) -- Where the embeddings are stored.
+- [Local LLM Setup for Teams](/local-llms/local-llm-setup-for-teams) -- Shared server for a team.
+- [LlamaIndex documentation](https://docs.llamaindex.ai)
+- [Qdrant documentation](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [BAAI/bge-m3 model card](https://huggingface.co/BAAI/bge-m3)
+- [nomic-embed-text-v1.5 model card](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG (Retrieval-Augmented Generation) aplicado a documentos corporativos: políticas, contratos, wikis internos, artículos de investigación. Una instalación local mantiene los documentos propietarios en la empresa, no tiene tarifa de API por consulta y permite conservar tus propios registros de audito
+- **El RAG corporativo conecta un LLM con los documentos de tu empresa: el sistema recupera los pasajes relevantes y el modelo responde a partir de ellos. En local, los documentos se quedan en tus servidores, no hay tarifa de API por consulta y tú decides qué se registra.**
+- ¿Qué diferencia hay entre un LLM y RAG?
+- ¿Cómo implantas el RAG corporativo?
+- El RAG corporativo aplica generación aumentada por recuperación a documentos internos -- políticas, contratos, wikis, artículos de investigación -- y, en local, mantiene ese contenido en tus propios servidores, sin tarifa de API por consulta y con un registro de auditoría que tú controlas.
+- **Ejemplo de tamaño:** Esta guía planifica 10.000-100.000 documentos y 100-500 usuarios. Son supuestos de planificación, no resultados de benchmarks.
+- **Ventaja local:** Si embeddings, base vectorial y modelo corren en tus servidores, el texto de los documentos no se envía a un proveedor externo de IA.
+- **Permisos primero:** Filtra la recuperación según los derechos de cada usuario, para que nadie reciba respuestas de archivos que no puede abrir.
+- ¿Qué diferencia hay entre un LLM y RAG?
+- **El LLM es el modelo que escribe la respuesta. El RAG es el método que primero consulta tus documentos y entrega al modelo los pasajes relevantes.**
+- La pregunta se convierte en una búsqueda, se recuperan los mejores pasajes y el modelo responde con la pregunta y esos pasajes, idealmente citando la fuente.
+- **Extrae los documentos:** De servidores de archivos, SharePoint, Jira o Confluence, junto con los permisos de cada archivo.
+- **Fragmenta:** Empieza con 500-1.000 tokens y 10-20% de solapamiento, dentro del límite de entrada del modelo de embedding, y luego prueba.
+- **Embebe:** Convierte los fragmentos en vectores con un modelo local, como bge-m3 (multilingüe) o nomic-embed-text v1.5 (inglés).
+- **Actualiza:** Reindexa los archivos modificados, borra del índice los eliminados y sincroniza los cambios de permisos.
+- - **LLM:** Un modelo actual de pesos abiertos, por ejemplo [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) o [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) para unos 16 GB de memoria. PromptQuorum no los ha probado en esta configuración.
+- - **Embeddings:** [bge-m3](https://huggingface.co/BAAI/bge-m3) (multilingüe) o nomic-embed-text v1.5 (inglés) en local. Un servicio en la nube recibe el texto de tus documentos.
+- - **Base vectorial:** Qdrant, Milvus o Weaviate; pgvector es una opción si ya usas PostgreSQL.
+- - **Control de acceso:** Grupos LDAP/AD guardados como metadatos en cada fragmento y aplicados como filtro en cada consulta.
+- **Estrategia de fragmentación:** Empieza dividiendo por párrafos y títulos. La fragmentación semántica cuesta más y un [estudio de 2024](https://arxiv.org/abs/2410.13070) no halló una ventaja constante.
+- **Parámetros de recuperación:** Empieza con k=5-10 (fragmentos recuperados). Muy pocos pueden dejar fuera contexto; demasiados añaden ruido.
+- **Reranking:** Un cross-encoder como [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) reordena los fragmentos por relevancia.
+- **Búsqueda híbrida:** Añade búsqueda por palabras clave (BM25) a la vectorial para encontrar nombres, números de artículo y términos exactos.
+- **Registra los accesos para poder demostrar quién vio qué:**
+- **Retención:** Fija un plazo de conservación de registros acorde con tus obligaciones legales. Contienen datos personales: no los guardes más de lo necesario.
+- **Filtro de permisos:** Filtra antes de que el modelo vea el texto. Una instrucción en el prompt no es control de acceso ([OWASP sobre bases vectoriales](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- ¿Cómo implantas el RAG corporativo?
+- **Ordena y limpia los datos:** Elimina duplicados y versiones antiguas y decide quién puede ver cada documento.
+- **Piloto en un departamento:** Reúne preguntas reales con respuesta conocida y mide la recuperación con ellas.
+- **Elige cómo construirlo:** Una aplicación como [Open WebUI](https://docs.openwebui.com/features/knowledge/) o [AnythingLLM](https://docs.anythingllm.com/introduction), o código propio con [LlamaIndex](https://docs.llamaindex.ai).
+- **Planifica la operación:** Presupuesta hardware, energía y horas de trabajo para reindexar, cambiar permisos y revisar comentarios.
+- **Fragmentar sin criterio.** Cortar a longitud fija puede partir frases. Divide primero por párrafos y títulos.
+- **Ignorar la calidad de recuperación.** Prueba con empleados reales antes del despliegue masivo. Si no se recupera el pasaje correcto, el modelo no puede responder a partir de él.
+- No hay un límite fijo. Depende del hardware, la base vectorial y la longitud de los documentos. Esta guía planifica 10.000-100.000 documentos. Mide el tiempo de recuperación con tu propio conjunto.
+- Para documentos multilingües o en español, bge-m3 (licencia MIT). Para inglés, nomic-embed-text v1.5 o bge-base-en-v1.5; all-MiniLM-L6-v2 es más pequeño. OpenAI text-embedding-3-small es un servicio en la nube: tu texto se envía a OpenAI. Si cambias de modelo, reindexa todo.
+- Sí, con control de acceso. Con todos los componentes en tus servidores, documentos y preguntas no se envían a un proveedor externo de IA. Eso por sí solo no hace que un sistema cumpla el RGPD o HIPAA: siguen haciendo falta permisos, registros, plazos de borrado y revisión legal.
+- La fragmentación de tamaño fijo corta tras un número de tokens, por ejemplo 512, y puede partir frases. La semántica divide donde cambia el tema. Cuesta más cómputo y no siempre es mejor: prueba ambas con tus documentos.
+- Métricas: retrieval@k (documento correcto en los top k), si la respuesta se apoya en el texto recuperado, tiempo de respuesta frente a tu propio objetivo y satisfacción de usuarios. Prueba con expertos del dominio.
+- ¿RAG o fine-tuning para el conocimiento de la empresa?
+- Usa RAG para datos que cambian, como políticas o contratos: actualizas el índice, no el modelo, y puedes mostrar la fuente. El fine-tuning cambia cómo escribe o se comporta un modelo. Se pueden combinar.
+- ¿El RAG evita las respuestas erróneas?
+- No. El RAG reduce el riesgo, pero el modelo puede leer mal un pasaje, y archivos antiguos o deficientes producen malas respuestas. Muestra las fuentes en cada respuesta y revisa las importantes.
+- ¿Hace falta siempre una base vectorial nueva?
+- No. Si ya usas PostgreSQL, la extensión pgvector puede guardar los embeddings. Las colecciones pequeñas caben en el almacén integrado de aplicaciones listas para usar. Una base vectorial dedicada ayuda cuando crecen los datos y los usuarios.
+- [Comparativa de bases vectoriales](/es/local-llms/best-vector-database-2026) -- Dónde se guardan los embeddings.
+- [LLMs locales para equipos](/es/local-llms/local-llm-setup-for-teams) -- Servidor compartido para un equipo.
+- [Documentación de LlamaIndex](https://docs.llamaindex.ai)
+- [Documentación de Qdrant](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [Ficha del modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)
+- [Ficha de nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG (التوليد المعزَّز بالاسترجاع) مطبَّق على مستندات الشركة: السياسات والعقود والويكي الداخلية وأوراق البحث. يُبقي الإعداد المحلي المستندات المملوكة داخل المنشأة، بلا رسوم API لكل استعلام، مع سجلات تدقيق تديرها بنفسك. وقد تجعل متطلبات توطين البيانات في دول الخليج التشغيل المحلي خياراً مناسباً.
+- **يربط RAG المؤسسي نموذج LLM بمستندات شركتك: يسترجع النظام المقاطع ذات الصلة ويجيب النموذج اعتماداً عليها. عند التشغيل محلياً تبقى المستندات على خوادمك، ولا توجد رسوم API لكل استعلام، وأنت تقرر ما يُسجَّل.**
+- يطبّق RAG المؤسسي التوليد المعزَّز بالاسترجاع على المستندات الداخلية -- السياسات والعقود والويكي وأوراق البحث -- ومع التشغيل المحلي يبقى هذا المحتوى على خوادمك، بلا رسوم API لكل استعلام، وبسجل تدقيق تتحكم فيه.
+- **مثال على الحجم:** يفترض هذا الدليل 10,000–100,000 مستند و100–500 مستخدم. هذه افتراضات للتخطيط وليست نتائج اختبارات.
+- **الميزة المحلية:** إذا عملت التضمينات وقاعدة المتجهات والنموذج على خوادمك، فلا يُرسل نص المستندات إلى مزود ذكاء اصطناعي خارجي.
+- **الأذونات أولاً:** رشّح الاسترجاع وفق صلاحيات كل مستخدم حتى لا يحصل أحد على إجابات من ملفات لا يحق له فتحها.
+- **LLM هو النموذج الذي يكتب الإجابة. أما RAG فهو الأسلوب الذي يبحث أولاً في مستنداتك ويسلّم النموذج المقاطع ذات الصلة.**
+- يتحول السؤال إلى بحث، وتُسترجع أفضل المقاطع، ثم يجيب النموذج من السؤال وتلك المقاطع، ويُستحسن ذكر المصدر.
+- **استخرج المستندات:** من خوادم الملفات أو SharePoint أو Jira أو Confluence، مع صلاحيات الوصول لكل ملف.
+- **جزّئ:** ابدأ بأجزاء من 500–1,000 رمز بتداخل 10–20% ضمن حد إدخال نموذج التضمين، ثم اختبر.
+- **ضمّن:** حوّل الأجزاء إلى متجهات بنموذج محلي مثل bge-m3 (متعدد اللغات ويدعم العربية) أو nomic-embed-text v1.5 (للإنجليزية).
+- **حدّث:** أعد فهرسة الملفات المعدّلة، واحذف المحذوفة من الفهرس، وزامن تغييرات الأذونات.
+- - **LLM:** نموذج حديث مفتوح الأوزان، مثل [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) أو [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) لنحو 16 GB من الذاكرة. لم تختبرها PromptQuorum ضمن هذا الإعداد.
+- - **التضمينات:** [bge-m3](https://huggingface.co/BAAI/bge-m3) (متعدد اللغات) أو nomic-embed-text v1.5 (للإنجليزية) محلياً. الخدمة السحابية تستقبل نص مستنداتك.
+- - **قاعدة المتجهات:** Qdrant أو Milvus أو Weaviate؛ ويمكن استخدام pgvector إن كنت تشغّل PostgreSQL.
+- - **التحكم بالوصول:** مجموعات LDAP/AD تُحفظ بيانات وصفية لكل جزء وتُطبَّق مرشحاً عند كل استعلام.
+- **استراتيجية التجزئة:** ابدأ بالتقسيم عند الفقرات والعناوين. التجزئة الدلالية أعلى تكلفة، ولم تجد [دراسة عام 2024](https://arxiv.org/abs/2410.13070) مكسباً ثابتاً لها.
+- **معاملات الاسترجاع:** ابدأ بـ k=5–10 (عدد الأجزاء المسترجعة). القليل قد يُسقط السياق والكثير يضيف ضوضاء.
+- **إعادة الترتيب:** يعيد cross-encoder مثل [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) ترتيب الأجزاء حسب الصلة.
+- **البحث الهجين:** أضف البحث بالكلمات المفتاحية (BM25) إلى البحث المتجهي للعثور على الأسماء وأرقام المواد والمصطلحات الدقيقة.
+- **سجّل الوصول لتتمكن من إثبات من اطّلع على ماذا:**
+- **الاحتفاظ:** حدّد مدة حفظ للسجلات تتوافق مع التزاماتك القانونية. تتضمن بيانات شخصية، فلا تحتفظ بها أكثر من اللازم.
+- **مرشح الأذونات:** رشّح قبل أن يرى النموذج أي نص. التعليمات في الموجّه ليست تحكماً بالوصول ([OWASP حول قواعد المتجهات](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- **رتّب البيانات ونظّفها:** احذف المكرر والنسخ القديمة وحدّد من يحق له رؤية كل مستند.
+- **تجربة في قسم واحد:** اجمع أسئلة حقيقية معروفة الإجابة وقِس الاسترجاع عليها.
+- **اختر طريقة البناء:** تطبيق جاهز مثل [Open WebUI](https://docs.openwebui.com/features/knowledge/) أو [AnythingLLM](https://docs.anythingllm.com/introduction)، أو شيفرتك الخاصة مع [LlamaIndex](https://docs.llamaindex.ai).
+- **خطّط للتشغيل:** خصّص عتاداً وكهرباء ووقت عمل لإعادة الفهرسة وتغيير الأذونات ومراجعة الملاحظات.
+- **تجزئة بلا منهج.** القص بطول ثابت قد يقطع الجمل. قسّم أولاً عند الفقرات والعناوين.
+- **تجاهل جودة الاسترجاع.** اختبر مع موظفين حقيقيين قبل النشر الواسع. إن لم يُسترجع المقطع الصحيح فلن يستطيع النموذج الإجابة منه.
+- لا يوجد حد ثابت، فالأمر يعتمد على العتاد وقاعدة المتجهات وطول المستندات. يفترض هذا الدليل 10,000–100,000 مستند. قِس زمن الاسترجاع على مستنداتك.
+- للمستندات العربية ومتعددة اللغات: bge-m3 (رخصة MIT). للإنجليزية: nomic-embed-text v1.5 أو bge-base-en-v1.5، وall-MiniLM-L6-v2 أصغر. OpenAI text-embedding-3-small خدمة سحابية، أي يُرسل نصك إلى OpenAI. بعد تغيير النموذج أعد فهرسة كل شيء.
+- نعم، مع وجود تحكم بالوصول. عندما تكون كل المكونات على خوادمك لا تُرسل المستندات والأسئلة إلى مزود خارجي. لكن هذا وحده لا يحقق الامتثال لنظام PDPL السعودي أو قانون حماية البيانات الإماراتي أو GDPR: تظل الأذونات والسجلات ومدد الحفظ والمراجعة القانونية ضرورية.
+- التجزئة ثابتة الحجم تقص بعد عدد محدد من الرموز، مثلاً 512، وقد تقطع الجمل. التجزئة الدلالية تقسم عند تغير الموضوع. تكلفتها الحسابية أعلى وليست أفضل دائماً، فاختبر الطريقتين على مستنداتك.
+- المقاييس: retrieval@k (المستند الصحيح ضمن أعلى k)، ومدى استناد الإجابة إلى النص المسترجع، وزمن الاستجابة مقارنة بهدفك، ورضا المستخدمين. اختبر مع خبراء المجال.
+- هل نستخدم RAG أم الضبط الدقيق لمعرفة الشركة؟
+- استخدم RAG للحقائق المتغيرة كالسياسات والعقود: تحدّث الفهرس لا النموذج، ويمكنك إظهار المصدر. الضبط الدقيق يغيّر أسلوب كتابة النموذج أو سلوكه. ويمكن الجمع بينهما.
+- هل يمنع RAG الإجابات الخاطئة؟
+- لا. يقلل RAG الخطر، لكن النموذج قد يسيء قراءة مقطع، والملفات القديمة أو الرديئة تعطي إجابات رديئة. أظهر المصادر مع كل إجابة ودع الموظفين يتحققون من المهم منها.
+- هل نحتاج دائماً إلى قاعدة متجهات جديدة؟
+- لا. إن كنت تشغّل PostgreSQL فيمكن لإضافة pgvector حفظ التضمينات. المجموعات الصغيرة يكفيها التخزين المدمج في التطبيقات الجاهزة. تفيد القاعدة المتخصصة مع نمو البيانات والمستخدمين.
+- [مقارنة قواعد المتجهات](/ar/local-llms/best-vector-database-2026) -- أين تُحفظ التضمينات.
+- [إعداد LLM محلي للفرق](/ar/local-llms/local-llm-setup-for-teams) -- خادم مشترك للفريق.
+- [وثائق LlamaIndex](https://docs.llamaindex.ai)
+- [وثائق Qdrant](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [بطاقة نموذج BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)
+- [بطاقة نموذج nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG (Retrieval-Augmented Generation) aplicado a documentos corporativos: políticas, contratos, wikis internos, artigos de pesquisa. Uma instalação local mantém os documentos proprietários na empresa, sem tarifa de API por consulta e com seus próprios registros de auditoria.
+- **O RAG corporativo conecta um LLM aos documentos da sua empresa: o sistema recupera os trechos relevantes e o modelo responde a partir deles. Rodando localmente, os documentos ficam nos seus servidores, não há tarifa de API por consulta e você decide o que é registrado.**
+- Qual é a diferença entre um LLM e RAG?
+- Como implantar o RAG corporativo?
+- O RAG corporativo aplica geração aumentada por recuperação a documentos internos -- políticas, contratos, wikis, artigos de pesquisa -- e, localmente, mantém esse conteúdo nos seus servidores, sem tarifa de API por consulta e com um registro de auditoria que você controla.
+- **Exemplo de porte:** Este guia planeja 10.000–100.000 documentos e 100–500 usuários. São premissas de planejamento, não resultados de benchmark.
+- **Vantagem local:** Se embeddings, banco vetorial e modelo rodam nos seus servidores, o texto dos documentos não é enviado a um provedor externo de IA.
+- **Permissões primeiro:** Filtre a recuperação pelos direitos de cada usuário, para que ninguém receba respostas de arquivos que não pode abrir.
+- Qual é a diferença entre um LLM e RAG?
+- **O LLM é o modelo que escreve a resposta. O RAG é o método que primeiro consulta seus documentos e entrega ao modelo os trechos relevantes.**
+- A pergunta vira uma busca, os melhores trechos são recuperados e o modelo responde com a pergunta e esses trechos, de preferência citando a fonte.
+- **Extraia os documentos:** De servidores de arquivos, SharePoint, Jira ou Confluence, junto com as permissões de cada arquivo.
+- **Fragmente:** Comece com 500–1.000 tokens e 10–20% de sobreposição, dentro do limite de entrada do modelo de embedding, e depois teste.
+- **Gere embeddings:** Converta os fragmentos em vetores com um modelo local, como bge-m3 (multilíngue) ou nomic-embed-text v1.5 (inglês).
+- **Atualize:** Reindexe arquivos alterados, apague do índice os removidos e sincronize as mudanças de permissão.
+- - **LLM:** Um modelo atual de pesos abertos, por exemplo [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) ou [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) para cerca de 16 GB de memória. A PromptQuorum não os testou nesta configuração.
+- - **Embeddings:** [bge-m3](https://huggingface.co/BAAI/bge-m3) (multilíngue) ou nomic-embed-text v1.5 (inglês) localmente. Um serviço em nuvem recebe o texto dos seus documentos.
+- - **Banco vetorial:** Qdrant, Milvus ou Weaviate; pgvector é uma opção se você já usa PostgreSQL.
+- - **Controle de acesso:** Grupos LDAP/AD gravados como metadados em cada fragmento e aplicados como filtro em cada consulta.
+- **Estratégia de fragmentação:** Comece dividindo por parágrafos e títulos. A fragmentação semântica custa mais e um [estudo de 2024](https://arxiv.org/abs/2410.13070) não achou ganho consistente.
+- **Parâmetros de recuperação:** Comece com k=5–10 (fragmentos recuperados). Poucos podem deixar contexto de fora; muitos trazem ruído.
+- **Reranking:** Um cross-encoder como o [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) reordena os fragmentos por relevância.
+- **Busca híbrida:** Some a busca por palavras-chave (BM25) à vetorial para achar nomes, números de artigo e termos exatos.
+- **Registre os acessos para mostrar quem viu o quê, também em vista da LGPD:**
+- **Retenção:** Defina um prazo de guarda dos registros compatível com suas obrigações legais. Eles contêm dados pessoais: não guarde além do necessário.
+- **LGPD/ANPD:** A LGPD exige registro das operações de tratamento de dados pessoais. O RAG local pode facilitar isso, mas os registros precisam ser configurados e mantidos.
+- **Filtro de permissões:** Filtre antes de o modelo ver o texto. Uma instrução no prompt não é controle de acesso ([OWASP sobre bancos vetoriais](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- Como implantar o RAG corporativo?
+- **Organize e limpe os dados:** Remova duplicatas e versões antigas e decida quem pode ver cada documento.
+- **Piloto em um departamento:** Reúna perguntas reais com respostas conhecidas e meça a recuperação.
+- **Escolha como construir:** Um app pronto como [Open WebUI](https://docs.openwebui.com/features/knowledge/) ou [AnythingLLM](https://docs.anythingllm.com/introduction), ou código próprio com [LlamaIndex](https://docs.llamaindex.ai).
+- **Planeje a operação:** Reserve hardware, energia e horas para reindexar, ajustar permissões e revisar o feedback.
+- **Fragmentar sem critério.** Cortar em tamanho fixo pode partir frases. Divida primeiro por parágrafos e títulos.
+- **Ignorar a qualidade de recuperação.** Teste com funcionários reais antes do deploy em massa. Se o trecho certo não for recuperado, o modelo não consegue responder a partir dele.
+- Não há limite fixo. Depende do hardware, do banco vetorial e do tamanho dos documentos. Este guia planeja 10.000–100.000 documentos. Meça o tempo de busca com o seu próprio acervo.
+- Para documentos multilíngues ou em português, bge-m3 (licença MIT). Para inglês, nomic-embed-text v1.5 ou bge-base-en-v1.5; all-MiniLM-L6-v2 é menor. OpenAI text-embedding-3-small é um serviço em nuvem: seu texto vai para a OpenAI. Ao trocar de modelo, reindexe tudo.
+- Sim, com controle de acesso. Com todos os componentes nos seus servidores, documentos e perguntas não vão para um provedor externo de IA. Isso sozinho não torna o sistema conforme à LGPD ou ao GDPR: continuam necessários permissões, registros, prazos de exclusão e revisão jurídica.
+- A fragmentação de tamanho fixo corta após um número de tokens, por exemplo 512, e pode partir frases. A semântica divide onde o assunto muda. Custa mais processamento e nem sempre é melhor: teste as duas nos seus documentos.
+- Métricas: retrieval@k (documento certo nos top k), resposta apoiada no texto recuperado, tempo de resposta frente à sua meta e satisfação dos usuários. Teste com especialistas do domínio.
+- RAG ou fine-tuning para o conhecimento da empresa?
+- Use RAG para fatos que mudam, como políticas ou contratos: você atualiza o índice, não o modelo, e pode mostrar a fonte. O fine-tuning muda como o modelo escreve ou se comporta. Dá para combinar.
+- O RAG acaba com respostas erradas?
+- Não. O RAG reduz o risco, mas o modelo pode ler mal um trecho, e arquivos antigos ou ruins geram respostas ruins. Mostre as fontes em cada resposta e confira as importantes.
+- É sempre preciso um banco vetorial novo?
+- Não. Se você já usa PostgreSQL, a extensão pgvector pode guardar os embeddings. Acervos pequenos cabem no armazenamento embutido de aplicativos prontos. Um banco dedicado ajuda quando dados e usuários crescem.
+- [Comparativo de bancos vetoriais](/pt/local-llms/best-vector-database-2026) -- Onde ficam os embeddings.
+- [LLMs locais para equipes](/pt/local-llms/local-llm-setup-for-teams) -- Servidor compartilhado para uma equipe.
+- [Documentação do LlamaIndex](https://docs.llamaindex.ai)
+- [Documentação do Qdrant](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [Ficha do modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)
+- [Ficha do nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG (Retrieval-Augmented Generation) auf Unternehmensdokumente angewendet: Richtlinien, Verträge, interne Wikis, Forschungsarbeiten. Ein lokaler Aufbau hält proprietäre Dokumente im eigenen Haus, verursacht keine API-Gebühren pro Abfrage und ermöglicht eigene Audit-Protokolle.
+- **Corporate RAG verbindet ein LLM mit Ihren Unternehmensdokumenten: Das System sucht die passenden Textstellen, und das Modell antwortet daraus. Bei lokalem Betrieb bleiben die Dokumente auf Ihren Servern, es fallen keine API-Gebühren pro Abfrage an, und Sie legen fest, was protokolliert wird.**
+- Was ist der Unterschied zwischen LLM und RAG?
+- Wie führen Sie Corporate RAG ein?
+- Corporate RAG wendet Retrieval-Augmented Generation auf interne Dokumente an -- Richtlinien, Verträge, Wikis, Forschungsarbeiten -- und hält diese Inhalte bei lokalem Betrieb auf den eigenen Servern, ohne API-Gebühren pro Abfrage und mit selbst kontrolliertem Audit-Protokoll.
+- **Corporate RAG = Unternehmens-Wissensdatenbank.** Sie nehmen die Unternehmensdokumente auf, und Mitarbeiter stellen Fragen dazu.
+- **Beispielgröße:** Dieser Leitfaden plant mit 10.000–100.000 Dokumenten und 100–500 Nutzern. Das sind Planungsannahmen, keine Benchmark-Ergebnisse.
+- **Lokaler Vorteil:** Laufen Embeddings, Vektordatenbank und Modell auf Ihren Servern, geht kein Dokumenttext an einen externen KI-Anbieter.
+- **Berechtigungen zuerst:** Filtern Sie das Retrieval nach den Zugriffsrechten jedes Nutzers, damit niemand Antworten aus gesperrten Dateien erhält.
+- Was ist der Unterschied zwischen LLM und RAG?
+- **Das LLM ist das Modell, das die Antwort schreibt. RAG ist das Verfahren, das zuerst in Ihren Dokumenten nachschlägt und dem Modell die passenden Stellen übergibt.**
+- Aus der Frage wird eine Suche, die besten Textstellen werden abgerufen, und das Modell antwortet aus Frage und Fundstellen, möglichst mit Quellenangabe.
+- **Dokumente extrahieren:** Aus Dateiservern, SharePoint, Jira oder Confluence, samt den Zugriffsrechten jeder Datei.
+- **Chunking:** Beginnen Sie mit 500–1.000 Token und 10–20 % Überlappung, innerhalb der Eingabegrenze des Embedding-Modells, und testen Sie dann.
+- **Einbetten:** Wandeln Sie Chunks mit einem lokalen Modell in Vektoren um, etwa bge-m3 (mehrsprachig) oder nomic-embed-text v1.5 (Englisch).
+- **Aktualisierung:** Geänderte Dateien planmäßig neu indexieren, gelöschte aus dem Index entfernen und Rechteänderungen übernehmen.
+- - **LLM:** Ein aktuelles Open-Weight-Modell, zum Beispiel [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) oder [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) für etwa 16 GB Speicher. PromptQuorum hat sie in diesem Aufbau nicht getestet.
+- - **Embeddings:** Lokal [bge-m3](https://huggingface.co/BAAI/bge-m3) (mehrsprachig, gut für deutsche Texte) oder nomic-embed-text v1.5 (Englisch). Ein Cloud-Dienst erhält Ihren Dokumenttext.
+- - **Vektor-DB:** Qdrant, Milvus oder Weaviate; pgvector ist eine Option, wenn Sie bereits PostgreSQL betreiben.
+- - **Zugriffskontrolle:** LDAP/AD-Gruppen als Metadaten an jedem Chunk, bei jeder Abfrage als Filter angewendet.
+- **Chunking-Strategie:** Teilen Sie zuerst an Absätzen und Überschriften. Semantisches Chunking kostet mehr und brachte in einer [Studie von 2024](https://arxiv.org/abs/2410.13070) keinen durchgängigen Vorteil.
+- **Retrieval-Parameter:** Beginnen Sie mit k=5–10 (abgerufene Chunks). Zu wenig kann Kontext fehlen lassen, zu viel bringt Rauschen.
+- **Reranking:** Ein Cross-Encoder wie [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) sortiert die gefundenen Chunks neu nach Relevanz.
+- **Hybride Suche:** Ergänzen Sie die Vektorsuche um Stichwortsuche (BM25), damit Namen, Paragrafennummern und exakte Begriffe gefunden werden.
+- **Protokollieren Sie Zugriffe, damit Sie zeigen können, wer was gesehen hat. Die DSGVO gilt, sobald die Dokumente personenbezogene Daten enthalten. Ein Auftragsverarbeitungsvertrag nach Art. 28 ist nötig, wenn ein externer Dienstleister diese Daten in Ihrem Auftrag verarbeitet.**
+- **Aufbewahrung:** Legen Sie eine Löschfrist für Protokolle fest, die zu Ihren rechtlichen Pflichten passt. Protokolle enthalten personenbezogene Daten und sollten nicht länger als nötig gespeichert werden.
+- **BSI IT-Grundschutz:** Passende Bausteine sind unter anderem ORP.4 (Identitäts- und Berechtigungsmanagement), CON.1 (Kryptokonzept) und OPS.1.1.5 (Protokollierung).
+- **Rechtefilter:** Filtern Sie, bevor das Modell Text sieht. Eine Anweisung im Prompt ist keine Zugriffskontrolle ([OWASP zu Vektorspeichern](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- Wie führen Sie Corporate RAG ein?
+- **Daten sichten und bereinigen:** Duplikate und alte Versionen entfernen und festlegen, wer welche Dokumente sehen darf.
+- **Pilot in einer Abteilung:** Echte Fragen mit bekannten Antworten sammeln und das Retrieval daran messen.
+- **Bauweise wählen:** Fertige App wie [Open WebUI](https://docs.openwebui.com/features/knowledge/) oder [AnythingLLM](https://docs.anythingllm.com/introduction), oder eigener Code mit [LlamaIndex](https://docs.llamaindex.ai).
+- **Betrieb planen:** Hardware, Strom und Arbeitszeit für Neuindexierung, Rechteänderungen und Auswertung von Rückmeldungen einplanen.
+- **Unbedachtes Chunking.** Feste Längen können Sätze zerschneiden. Teilen Sie zuerst an Absätzen und Überschriften.
+- **Retrieval-Qualität ignorieren.** Testen Sie mit echten Mitarbeitern vor breiter Ausrollung. Wird die richtige Textstelle nicht gefunden, kann das Modell nicht daraus antworten.
+- Es gibt keine feste Grenze. Sie hängt von Hardware, Vektordatenbank und Dokumentlänge ab. Dieser Leitfaden plant mit 10.000–100.000 Dokumenten. Messen Sie die Suchzeit mit Ihrem eigenen Bestand.
+- Für mehrsprachige und deutsche Dokumente bge-m3 (MIT-Lizenz). Für Englisch nomic-embed-text v1.5 oder bge-base-en-v1.5; all-MiniLM-L6-v2 ist kleiner. OpenAI text-embedding-3-small ist ein Cloud-Dienst, Ihr Text geht also an OpenAI. Nach einem Modellwechsel alles neu indexieren.
+- Ja, wenn eine Zugriffskontrolle besteht. Laufen alle Komponenten auf eigenen Servern, gehen Dokumente und Fragen an keinen externen KI-Anbieter. Das allein macht ein System nicht DSGVO- oder HIPAA-konform: Berechtigungen, Protokolle, Löschfristen und eine rechtliche Prüfung bleiben nötig.
+- Festes Chunking schneidet nach einer Tokenzahl, etwa 512, und kann Sätze trennen. Semantisches Chunking trennt beim Themenwechsel. Es kostet mehr Rechenzeit und ist nicht durchgängig besser, testen Sie also beides an Ihren Dokumenten.
+- Metriken: retrieval@k (richtiges Dokument in den Top-k), ob die Antwort durch die gefundenen Texte gedeckt ist, Antwortzeit gegen Ihr eigenes Ziel und Nutzerzufriedenheit. Testen Sie mit Fachleuten, die richtige Antworten erkennen.
+- Ja, sobald personenbezogene Daten verarbeitet werden, auch lokal. Relevant sind unter anderem eine Rechtsgrundlage, Art. 32 (Sicherheit der Verarbeitung), Art. 17 (Löschung) und je nach Risiko eine Datenschutz-Folgenabschätzung nach Art. 35. Art. 28 gilt, wenn ein externer Dienstleister in Ihrem Auf
+- Ja, das Verfahren lässt sich auch im Mittelstand einsetzen. Lokales RAG vermeidet API-Gebühren pro Abfrage, verlangt aber Hardware und Betreuung. Ob es sich rechnet und ob die Anforderungen erfüllt sind, hängt von Nutzerzahl, Datenmenge und Ihrem Betrieb ab. Ein Pilot in einer Abteilung zeigt den Be
+- RAG oder Fine-Tuning für Unternehmenswissen?
+- Nutzen Sie RAG für Fakten, die sich ändern, etwa Richtlinien oder Verträge: Sie aktualisieren den Index, nicht das Modell, und können die Quelle zeigen. Fine-Tuning ändert, wie ein Modell schreibt oder sich verhält. Beides lässt sich kombinieren.
+- Verhindert RAG falsche Antworten?
+- Nein. RAG senkt das Risiko, doch das Modell kann eine Textstelle falsch lesen, und veraltete oder schlechte Quelldateien führen zu schlechten Antworten. Zeigen Sie zu jeder Antwort die Quellen und lassen Sie Wichtiges prüfen.
+- Braucht man immer eine neue Vektordatenbank?
+- Nein. Wer bereits PostgreSQL betreibt, kann Embeddings mit der Erweiterung pgvector speichern. Kleine Bestände passen auch in den eingebauten Speicher fertiger Apps. Eine eigene Vektordatenbank hilft, wenn Bestand und Nutzerzahl wachsen.
+- [Vektordatenbanken im Vergleich](/de/local-llms/best-vector-database-2026) -- Wo die Embeddings liegen.
+- [Lokale LLMs für Teams einrichten](/de/local-llms/local-llm-setup-for-teams) -- Gemeinsamer Server für ein Team.
+- [LlamaIndex-Dokumentation](https://docs.llamaindex.ai)
+- [Qdrant-Dokumentation](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [BSI IT-Grundschutz-Kompendium](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/IT-Grundschutz-Kompendium/it-grundschutz-kompendium_node.html)
+- [Modellkarte BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)
+- [Modellkarte nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG (Retrieval-Augmented Generation) appliquée aux documents d\'entreprise : politiques, contrats, wikis internes, articles de recherche. Une installation locale garde les documents propriétaires sur site, sans frais d\'API par requête, avec vos propres journaux d\'audit.
+- **La RAG d\'entreprise relie un LLM à vos documents : le système retrouve les passages pertinents et le modèle répond à partir d\'eux. En local, les documents restent sur vos serveurs, il n\'y a pas de frais d\'API par requête et vous décidez de ce qui est journalisé.**
+- Quelle est la différence entre un LLM et la RAG ?
+- Comment déployer la RAG d\'entreprise ?
+- La RAG d\'entreprise applique la génération augmentée par récupération aux documents internes -- politiques, contrats, wikis, articles de recherche -- et, en local, garde ce contenu sur vos serveurs, sans frais d\'API par requête et avec un journal d\'audit que vous maîtrisez.
+- **Exemple de dimensionnement :** ce guide prévoit 10 000–100 000 documents et 100–500 utilisateurs. Ce sont des hypothèses, pas des résultats de benchmark.
+- **Avantage local :** si embeddings, base vectorielle et modèle tournent sur vos serveurs, le texte des documents n\'est pas envoyé à un fournisseur d\'IA externe.
+- **Les droits d\'abord :** filtrez la récupération selon les droits de chaque utilisateur, pour que personne ne reçoive de réponses tirées de fichiers interdits.
+- Quelle est la différence entre un LLM et la RAG ?
+- **Le LLM est le modèle qui rédige la réponse. La RAG est la méthode qui consulte d\'abord vos documents et transmet au modèle les passages pertinents.**
+- La question devient une recherche, les meilleurs passages sont récupérés, puis le modèle répond à partir de la question et de ces passages, idéalement en citant la source.
+- **Extraire les documents :** depuis serveurs de fichiers, SharePoint, Jira ou Confluence, avec les droits d\'accès de chaque fichier.
+- **Découper :** commencez par 500–1 000 tokens et 10–20 % de chevauchement, sous la limite d\'entrée du modèle d\'embedding, puis testez.
+- **Incorporer :** convertissez les chunks en vecteurs avec un modèle local, tel que bge-m3 (multilingue) ou nomic-embed-text v1.5 (anglais).
+- **Actualiser :** réindexez les fichiers modifiés, supprimez de l\'index les fichiers retirés et synchronisez les droits.
+- - **LLM :** un modèle récent à poids ouverts, par exemple [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) ou [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) pour environ 16 Go de mémoire. PromptQuorum ne les a pas testés dans cette configuration.
+- - **Embeddings :** [bge-m3](https://huggingface.co/BAAI/bge-m3) (multilingue) ou nomic-embed-text v1.5 (anglais) en local. Un service cloud reçoit le texte de vos documents.
+- - **Base vectorielle :** Qdrant, Milvus ou Weaviate ; pgvector convient si vous utilisez déjà PostgreSQL.
+- - **Contrôle d\'accès :** groupes LDAP/AD enregistrés en métadonnées sur chaque chunk et appliqués en filtre à chaque requête.
+- **Stratégie de découpage :** découpez d\'abord aux paragraphes et aux titres. Le découpage sémantique coûte plus et une [étude de 2024](https://arxiv.org/abs/2410.13070) n\'a pas trouvé de gain constant.
+- **Paramètres de récupération :** commencez avec k=5–10 (chunks récupérés). Trop peu peut omettre du contexte, trop ajoute du bruit.
+- **Reclassement :** un cross-encoder comme [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) reclasse les chunks par pertinence.
+- **Recherche hybride :** ajoutez une recherche par mots-clés (BM25) à la recherche vectorielle pour retrouver noms, numéros d\'article et termes exacts.
+- **Journalisez les accès pour pouvoir montrer qui a vu quoi. Pour des données personnelles ou des documents sensibles, la CNIL juge en général plus opportun et plus sûr un déploiement sur site ([questions-réponses de la CNIL](https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-s
+- **Rétention :** fixez une durée de conservation des journaux conforme à vos obligations. Ils contiennent des données personnelles : ne les gardez pas plus que nécessaire.
+- **Filtre des droits :** filtrez avant que le modèle voie le texte. Une consigne dans le prompt n\'est pas un contrôle d\'accès ([OWASP, bases vectorielles](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- Comment déployer la RAG d\'entreprise ?
+- **Trier et nettoyer les données :** supprimez doublons et anciennes versions et décidez qui peut voir quels documents.
+- **Pilote dans un service :** collectez de vraies questions avec réponses connues et mesurez la récupération.
+- **Choisir la construction :** une application comme [Open WebUI](https://docs.openwebui.com/features/knowledge/) ou [AnythingLLM](https://docs.anythingllm.com/introduction), ou votre code avec [LlamaIndex](https://docs.llamaindex.ai).
+- **Prévoir l\'exploitation :** budgétez matériel, électricité et temps pour la réindexation, les droits et l\'analyse des retours.
+- **Découpage sans méthode.** Une longueur fixe peut couper des phrases. Découpez d\'abord aux paragraphes et aux titres.
+- **Ignorer la qualité de récupération.** Testez avec de vrais employés avant un large déploiement. Si le bon passage n\'est pas retrouvé, le modèle ne peut pas répondre à partir de lui.
+- Il n\'y a pas de limite fixe. Cela dépend du matériel, de la base vectorielle et de la longueur des documents. Ce guide prévoit 10 000–100 000 documents. Mesurez le temps de recherche sur votre corpus.
+- Pour des documents multilingues ou français, bge-m3 (licence MIT). Pour l\'anglais, nomic-embed-text v1.5 ou bge-base-en-v1.5 ; all-MiniLM-L6-v2 est plus petit. OpenAI text-embedding-3-small est un service cloud : votre texte est envoyé à OpenAI. Après un changement de modèle, réindexez tout.
+- Oui, avec un contrôle d\'accès. Quand tous les composants sont sur vos serveurs, documents et questions ne sont pas envoyés à un fournisseur d\'IA externe. Cela ne suffit pas pour être conforme au RGPD ou à HIPAA : droits, journaux, durées de conservation et revue juridique restent nécessaires.
+- Le découpage à taille fixe coupe après un nombre de tokens, par exemple 512, et peut scinder des phrases. Le découpage sémantique coupe au changement de sujet. Il coûte plus de calcul et n\'est pas toujours meilleur : testez les deux sur vos documents.
+- Comment mesurer la qualité d\'une RAG ?
+- Métriques : retrieval@k (bon document dans les k premiers), réponse étayée par le texte récupéré, temps de réponse par rapport à votre objectif et satisfaction des utilisateurs. Testez avec des experts du domaine.
+- RAG ou fine-tuning pour les connaissances de l\'entreprise ?
+- Utilisez la RAG pour des faits qui changent, comme les politiques ou les contrats : vous mettez à jour l\'index, pas le modèle, et pouvez citer la source. Le fine-tuning modifie la façon dont un modèle écrit ou se comporte. Les deux se combinent.
+- La RAG empêche-t-elle les réponses fausses ?
+- Non. La RAG réduit le risque, mais le modèle peut mal lire un passage, et des fichiers anciens ou médiocres donnent de mauvaises réponses. Affichez les sources à chaque réponse et faites vérifier les plus importantes.
+- Faut-il toujours une nouvelle base vectorielle ?
+- Non. Si vous utilisez déjà PostgreSQL, l\'extension pgvector peut stocker les embeddings. De petits corpus tiennent aussi dans le stockage intégré d\'applications prêtes à l\'emploi. Une base dédiée aide quand les données et les utilisateurs augmentent.
+- [Comparatif des bases vectorielles](/fr/local-llms/best-vector-database-2026) -- Où sont stockés les embeddings.
+- [LLM locaux pour les équipes](/fr/local-llms/local-llm-setup-for-teams) -- Serveur partagé pour une équipe.
+- [Documentation LlamaIndex](https://docs.llamaindex.ai)
+- [Documentation Qdrant](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [CNIL : questions-réponses sur l\'IA générative](https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative)
+- [Fiche du modèle BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)
+- [Fiche nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG（検索拡張生成）を社内文書（規程、契約書、社内Wiki、研究論文）に適用します。ローカルLLMとRAGの構成なら、社内データをオンプレミスに保持でき、クエリごとのAPI料金がかからず、監査ログも自社で管理できます。
+- **企業RAGは、LLMを社内文書につなぐ仕組みです。システムが関連する箇所を検索し、LLMはその内容をもとに回答します。ローカルで運用すれば、文書は自社サーバーに残り、クエリごとのAPI料金はかからず、何をログに残すかも自社で決められます。**
+- 企業RAGは、規程、契約書、Wiki、研究論文などの社内文書に検索拡張生成を適用する仕組みです。ローカルで運用すれば内容は自社サーバーに残り、クエリごとのAPI料金はかからず、監査ログを自社で管理できます。
+- **規模の例：**このガイドは10,000～100,000ドキュメント、100～500ユーザーを想定します。ベンチマーク結果ではなく設計上の前提です。
+- **ローカルの利点：**Embedding、ベクトルDB、LLMがすべて自社サーバーで動けば、文書の本文は外部のAI事業者に送られません。
+- **権限が最優先：**利用者のアクセス権で検索結果を絞り込み、開けないファイルの内容が回答に出ないようにします。
+- **LLMは回答文を書くモデルです。RAGは先に社内文書を検索し、関連箇所をLLMに渡す方式です。**
+- 質問から検索を行い、適した箇所を取り出し、LLMが質問とその箇所をもとに回答します。出典を示すのが理想です。
+- **ドキュメント抽出：**ファイルサーバー、SharePoint、Jira、Confluenceから、各ファイルのアクセス権とともに取得。
+- **分割：**500～1,000トークン、重複10～20%から始め、Embeddingモデルの入力上限内に収めてテスト。
+- **Embedding：**bge-m3（多言語、日本語向き）やnomic-embed-text v1.5（英語）などのローカルモデルでベクトル化。
+- **更新：**変更ファイルを定期的に再インデックスし、削除ファイルは索引から除き、権限の変更も反映。
+- - **LLM：**最新のオープンウェイトモデル。例：[Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B)、約16GBメモリなら[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)。PromptQuorumはこの構成では未テストです。
+- - **Embedding：**ローカルの[bge-m3](https://huggingface.co/BAAI/bge-m3)（多言語）またはnomic-embed-text v1.5（英語）。クラウドサービスを使うと文書本文が送信されます。
+- - **ベクトルDB：**Qdrant、Milvus、Weaviate。PostgreSQLを運用中ならpgvectorも選択肢。
+- - **アクセス制御：**LDAP/ADのグループを各チャンクのメタデータに持たせ、検索時にフィルタ。
+- **分割戦略：**まず段落と見出しで分割します。セマンティック分割はコストが高く、[2024年の研究](https://arxiv.org/abs/2410.13070)では一貫した改善は見られませんでした。
+- **検索パラメータ：**k=5～10（取得チャンク数）から始めます。少なすぎると文脈が欠け、多すぎるとノイズが増えます。
+- **リランキング：**[bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3)などのクロスエンコーダで関連度順に並べ替えます。
+- **ハイブリッド検索：**ベクトル検索にキーワード検索（BM25）を加えると、固有名詞や条番号、正確な用語を拾えます。
+- **誰が何を見たかを示せるよう、アクセスを記録します。経済産業省と総務省の「[AI事業者ガイドライン](https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02ryutsu20_04000019.html)」（第1.2版、2026年3月）は法的拘束力のない指針です。個人データを扱う場合は個人情報保護法の確認も必要です。**
+- **保持：**法的義務に合わせてログの保存期間を定めます。ログには個人データが含まれるため、必要以上に長く残さないでください。
+- **権限フィルタ：**LLMが本文を見る前に絞り込みます。プロンプトでの指示はアクセス制御になりません（[OWASPの解説](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)）。
+- **データの整理：**重複や旧版を除き、誰がどの文書を閲覧できるかを決めます。
+- **一部署で試行：**正解のわかる実際の質問を集め、検索精度を測ります。
+- **構築方法の選択：**[Open WebUI](https://docs.openwebui.com/features/knowledge/)や[AnythingLLM](https://docs.anythingllm.com/introduction)などの完成アプリか、[LlamaIndex](https://docs.llamaindex.ai)を使った自社開発。
+- **運用の計画：**再インデックス、権限変更、フィードバック確認にかかる機器、電力、工数を見込みます。
+- **無計画な分割。**固定長で切ると文が途切れます。まず段落と見出しで分割しましょう。
+- **検索品質を軽視。**全社展開の前に実際の社員でテストします。正しい箇所が検索されなければ、LLMはそこから答えられません。
+- 固定の上限はありません。ハードウェア、ベクトルDB、文書の長さによります。このガイドは10,000～100,000ドキュメントを想定しています。自社の文書で検索時間を測ってください。
+- 日本語や多言語の文書にはbge-m3（MITライセンス）。英語ならnomic-embed-text v1.5やbge-base-en-v1.5、より小型ならall-MiniLM-L6-v2。OpenAI text-embedding-3-smallはクラウドサービスで、本文がOpenAIに送られます。モデルを変えたら全件を再インデックスします。
+- はい、アクセス制御があれば使えます。全コンポーネントが自社サーバー上なら、文書と質問は外部のAI事業者に送られません。ただしそれだけでGDPRやHIPAA、個人情報保護法に準拠するわけではなく、権限、ログ、保存期間、法務確認が必要です。
+- 固定サイズ分割は512トークンなどの長さで切るため、文が途切れることがあります。セマンティック分割は話題の変わり目で分けます。計算コストが高く、常に優れるわけではないので、自社文書で両方を試してください。
+- 指標：retrieval@k（上位k件に正しい文書があるか）、回答が検索した本文に基づくか、自社目標に対する応答時間、利用者の満足度。正しい回答を判断できる担当者とテストします。
+- 社内知識にはRAGとファインチューニングのどちらを使うべきですか？
+- 規程や契約のように変わる事実にはRAGが向いています。モデルではなく索引を更新し、出典も示せます。ファインチューニングは文体や振る舞いを変える手法です。組み合わせることもできます。
+- いいえ。リスクは下がりますが、LLMが箇所を読み違えることはあり、古い文書や質の低い文書は悪い回答につながります。毎回出典を示し、重要な回答は人が確認してください。
+- いいえ。PostgreSQLを使っていれば拡張機能pgvectorにEmbeddingを保存できます。小規模なら市販・オープンソースのアプリに内蔵された保存機能でも足ります。データと利用者が増えたら専用DBが役立ちます。
+- [ベクトルデータベース比較](/ja/local-llms/best-vector-database-2026) -- Embeddingの保存先。
+- [チーム向けローカルLLM構築](/ja/local-llms/local-llm-setup-for-teams) -- 共有サーバーの作り方。
+- [LlamaIndex ドキュメント](https://docs.llamaindex.ai)
+- [Qdrant ドキュメント](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [総務省：AI事業者ガイドライン](https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02ryutsu20_04000019.html)
+- [BAAI/bge-m3 モデルカード](https://huggingface.co/BAAI/bge-m3)
+- [nomic-embed-text-v1.5 モデルカード](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG（检索增强生成）应用于企业文档：政策、合同、内部Wiki、研究论文。本地部署可将专有文档保留在企业内部，没有按查询收取的API费用，并可自行保存审计日志。
+- **企业RAG把LLM连接到公司文档：系统检索相关段落，模型据此回答。本地部署时，文档保留在自己的服务器上，没有按查询收取的API费用，记录哪些日志由您决定。**
+- 企业RAG将检索增强生成应用于内部文档——政策、合同、Wiki、研究论文——本地部署时内容保留在自己的服务器上，没有按查询收取的API费用，审计日志由您掌控。
+- **规模示例：**本指南按10,000-100,000份文档、100-500名用户规划。这是设计假设，不是基准测试结果。
+- **本地优势：**如果嵌入、向量数据库和模型都运行在自己的服务器上，文档文本不会发送给外部AI服务商。
+- **权限优先：**按每位用户的访问权限过滤检索结果，避免任何人从无权打开的文件中得到回答。
+- **LLM是撰写回答的模型。RAG是先查阅您的文档、再把相关段落交给模型的方法。**
+- 问题被转成检索，取回最相关的段落，模型根据问题和这些段落作答，最好同时给出出处。
+- **提取文档：**从文件服务器、SharePoint、Jira或Confluence提取，并带上每个文件的访问权限。
+- **分块：**先用500-1,000个token、10-20%重叠，不超过嵌入模型的输入上限，再进行测试。
+- **嵌入：**用本地模型转换为向量，例如bge-m3（多语言，适合中文）或nomic-embed-text v1.5（英文）。
+- **刷新：**定期重新索引已修改文件，从索引中删除已移除文件，并同步权限变更。
+- - **LLM：**较新的开放权重模型，例如[Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B)，约16GB内存可用[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)。PromptQuorum尚未在此架构中测试。
+- - **嵌入：**本地[bge-m3](https://huggingface.co/BAAI/bge-m3)（多语言）或nomic-embed-text v1.5（英文）。云端嵌入服务会收到文档文本。
+- - **向量DB：**Qdrant、Milvus或Weaviate；已运行PostgreSQL时也可用pgvector。
+- - **访问控制：**将LDAP/AD组作为元数据写入每个块，查询时用作过滤条件。
+- **分块策略：**先按段落和标题切分。语义分块成本更高，[2024年的一项研究](https://arxiv.org/abs/2410.13070)未发现稳定的提升。
+- **检索参数：**从k=5-10（检索块数）开始。过少会缺上下文，过多会引入噪声。
+- **重排序：**用[bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3)等交叉编码器按相关性重新排序。
+- **混合检索：**在向量检索之外加入关键词检索（BM25），便于找到名称、条款编号和精确术语。
+- **记录访问情况，以便说明谁看过什么。处理个人信息或重要数据时，《个人信息保护法》和《数据安全法》（2021年）可能适用，向境外传输数据另有要求；本地运行本身并不代表合规。**
+- **保留：**按法律义务确定日志保存期限。日志含个人信息，不要超过必要时间保存。
+- **权限过滤：**在模型看到文本之前过滤。提示词里的指令不是访问控制（[OWASP关于向量库的说明](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)）。
+- **整理清洗数据：**去除重复和旧版本，确定谁可以查看哪些文档。
+- **先在一个部门试点：**收集有标准答案的真实问题，用来衡量检索效果。
+- **选择构建方式：**使用[Open WebUI](https://docs.openwebui.com/features/knowledge/)或[AnythingLLM](https://docs.anythingllm.com/introduction)等现成应用，或用[LlamaIndex](https://docs.llamaindex.ai)自行开发。
+- **规划运维：**为重新索引、权限变更和反馈处理预留硬件、电力和人力。
+- **随意分块。**按固定长度切分可能切断句子。应先按段落和标题切分。
+- **忽视检索质量。**大范围推广前请真实员工测试。如果没检索到正确段落，模型就无法据此回答。
+- 没有固定上限，取决于硬件、向量数据库和文档长度。本指南按10,000-100,000份文档规划。请用自己的文档集测量检索时间。
+- 中文或多语言文档用bge-m3（MIT许可）。英文可用nomic-embed-text v1.5或bge-base-en-v1.5，all-MiniLM-L6-v2更小。OpenAI text-embedding-3-small是云服务，文本会发送给OpenAI。更换模型后要全部重新索引。
+- 可以，前提是有访问控制。所有组件都在自己的服务器上时，文档和问题不会发给外部AI服务商。但这本身并不代表符合GDPR、HIPAA或《个人信息保护法》，仍需权限、日志、保存期限和法律审查。
+- 固定大小分块按设定的token数（如512）切分，可能切断句子。语义分块在话题变化处切分。它计算成本更高，也并非总是更好，请在自己的文档上对比测试。
+- 指标：retrieval@k（前k个结果中是否有正确文档）、回答是否有检索内容支撑、相对自定目标的响应时间、用户满意度。请与能判断正确答案的业务专家一起测试。
+- 政策、合同等会变化的事实适合用RAG：更新索引即可，无需改模型，还能给出出处。微调改变的是模型的写作方式或行为。两者可以结合。
+- 不会。RAG能降低风险，但模型仍可能读错段落，过时或质量差的文件也会带来差的回答。每次回答都应显示出处，重要内容由人核对。
+- 不一定。已经使用PostgreSQL时，可用pgvector扩展保存嵌入。小规模资料也可用现成应用内置的存储。数据和用户增多后，专用向量数据库更合适。
+- [向量数据库对比](/zh/local-llms/best-vector-database-2026) -- 嵌入存放在哪里。
+- [团队本地LLM部署](/zh/local-llms/local-llm-setup-for-teams) -- 团队共享服务器。
+- [LlamaIndex文档](https://docs.llamaindex.ai)
+- [Qdrant文档](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [BAAI/bge-m3模型卡](https://huggingface.co/BAAI/bge-m3)
+- [nomic-embed-text-v1.5模型卡](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG(검색 증강 생성)를 기업 문서(정책, 계약서, 내부 위키, 연구 논문)에 적용합니다. 로컬 구성은 독점 문서를 사내에 유지하고, 쿼리당 API 요금이 없으며, 감사 로그를 직접 관리할 수 있습니다.
+- **기업용 RAG는 LLM을 회사 문서에 연결합니다. 시스템이 관련 구절을 검색하고 모델은 이를 바탕으로 답변합니다. 로컬에서 운영하면 문서는 자체 서버에 남고, 쿼리당 API 요금이 없으며, 무엇을 기록할지 직접 정할 수 있습니다.**
+- 기업용 RAG는 정책, 계약서, 위키, 연구 논문 같은 내부 문서에 검색 증강 생성을 적용합니다. 로컬에서 운영하면 내용이 자체 서버에 남고, 쿼리당 API 요금이 없으며, 감사 로그를 직접 통제합니다.
+- **규모 예시:** 이 가이드는 문서 1만~10만 건, 사용자 100~500명을 가정합니다. 벤치마크 결과가 아니라 설계상의 전제입니다.
+- **로컬 환경의 장점:** 임베딩, 벡터 DB, 모델이 모두 자체 서버에서 실행되면 문서 본문이 외부 AI 업체로 전송되지 않습니다.
+- **권한이 우선입니다:** 사용자별 접근 권한으로 검색을 제한하여, 열 수 없는 파일의 내용이 답변에 나오지 않게 합니다.
+- **LLM은 답변을 작성하는 모델입니다. RAG는 먼저 문서를 찾아 관련 구절을 모델에 전달하는 방식입니다.**
+- 질문으로 검색을 하고 가장 알맞은 구절을 가져온 뒤, 모델이 질문과 그 구절로 답합니다. 출처를 함께 보여주는 것이 좋습니다.
+- **문서 추출:** 파일 서버, SharePoint, Jira, Confluence에서 파일별 접근 권한과 함께 가져옵니다.
+- **청킹:** 500~1,000 토큰, 중첩 10~20%로 시작하고 임베딩 모델의 입력 한도 안에서 테스트합니다.
+- **임베딩:** bge-m3(다국어, 한국어 가능)나 nomic-embed-text v1.5(영어) 같은 로컬 모델로 벡터화합니다.
+- **갱신:** 변경 파일은 다시 색인하고, 삭제 파일은 색인에서 지우며, 권한 변경을 동기화합니다.
+- - **LLM:** 최신 오픈 웨이트 모델, 예: [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B), 약 16GB 메모리라면 [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b). PromptQuorum은 이 구성에서 테스트하지 않았습니다.
+- - **임베딩:** 로컬 [bge-m3](https://huggingface.co/BAAI/bge-m3)(다국어) 또는 nomic-embed-text v1.5(영어). 클라우드 서비스를 쓰면 문서 본문이 전송됩니다.
+- - **벡터 DB:** Qdrant, Milvus, Weaviate. 이미 PostgreSQL을 운영한다면 pgvector도 선택지입니다.
+- - **접근 제어:** LDAP/AD 그룹을 각 청크의 메타데이터로 저장하고 검색 시 필터로 적용합니다.
+- **청킹 전략:** 먼저 문단과 제목 단위로 나눕니다. 의미 단위 청킹은 비용이 더 들며, [2024년 연구](https://arxiv.org/abs/2410.13070)에서는 일관된 향상이 확인되지 않았습니다.
+- **검색 파라미터:** k=5~10(검색 청크 수)에서 시작합니다. 너무 적으면 문맥이 빠지고 너무 많으면 노이즈가 늘어납니다.
+- **리랭킹:** [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) 같은 크로스 인코더로 관련도 순으로 다시 정렬합니다.
+- **하이브리드 검색:** 벡터 검색에 키워드 검색(BM25)을 더하면 이름, 조항 번호, 정확한 용어를 찾기 쉽습니다.
+- **누가 무엇을 열람했는지 보여줄 수 있도록 접근을 기록합니다. 개인정보가 포함되면 개인정보 보호법(PIPA)을 확인해야 합니다:**
+- **보존:** 법적 의무에 맞는 로그 보존 기간을 정합니다. 로그에는 개인정보가 있으므로 필요 이상 보관하지 마십시오.
+- **권한 필터:** 모델이 본문을 보기 전에 걸러야 합니다. 프롬프트 지시는 접근 제어가 아닙니다([OWASP 벡터 저장소 설명](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- **데이터 정리:** 중복과 이전 버전을 제거하고 누가 어떤 문서를 볼 수 있는지 정합니다.
+- **한 부서에서 시범 운영:** 정답을 아는 실제 질문을 모아 검색 성능을 측정합니다.
+- **구축 방식 선택:** [Open WebUI](https://docs.openwebui.com/features/knowledge/)나 [AnythingLLM](https://docs.anythingllm.com/introduction) 같은 완성형 앱, 또는 [LlamaIndex](https://docs.llamaindex.ai)를 이용한 자체 개발.
+- **운영 계획:** 재색인, 권한 변경, 피드백 검토에 필요한 장비, 전력, 인력을 잡습니다.
+- **무계획한 청킹.** 고정 길이로 자르면 문장이 끊길 수 있습니다. 먼저 문단과 제목 단위로 나누십시오.
+- **검색 품질 무시.** 전사 도입 전에 실제 직원과 테스트하십시오. 올바른 구절이 검색되지 않으면 모델은 그 내용으로 답할 수 없습니다.
+- 정해진 한도는 없습니다. 하드웨어, 벡터 데이터베이스, 문서 길이에 따라 달라집니다. 이 가이드는 1만~10만 건을 가정합니다. 자체 문서로 검색 시간을 측정하십시오.
+- 한국어 및 다국어 문서에는 bge-m3(MIT 라이선스)를 씁니다. 영어는 nomic-embed-text v1.5 또는 bge-base-en-v1.5, 더 작은 모델은 all-MiniLM-L6-v2입니다. OpenAI text-embedding-3-small은 클라우드 서비스라 본문이 OpenAI로 전송됩니다. 모델을 바꾸면 전체를 다시 색인하십시오.
+- 네, 접근 제어가 있으면 가능합니다. 모든 구성 요소가 자체 서버에 있으면 문서와 질문이 외부 AI 업체로 전송되지 않습니다. 그러나 이것만으로 PIPA, GDPR, HIPAA를 준수하게 되는 것은 아니며 권한, 로그, 보존 기간, 법률 검토가 필요합니다.
+- 고정 크기 청킹은 512 토큰처럼 정해진 길이에서 잘라 문장이 끊길 수 있습니다. 의미 단위 청킹은 주제가 바뀌는 곳에서 나눕니다. 계산 비용이 더 들고 항상 낫지는 않으므로 자체 문서로 둘 다 시험하십시오.
+- 지표: retrieval@k(상위 k개에 올바른 문서가 있는지), 답변이 검색된 본문에 근거하는지, 자체 목표 대비 응답 시간, 사용자 만족도. 정답을 판단할 수 있는 현업 전문가와 테스트하십시오.
+- 회사 지식에는 RAG와 파인튜닝 중 무엇을 써야 합니까?
+- 정책이나 계약처럼 바뀌는 사실에는 RAG가 적합합니다. 모델이 아니라 색인을 갱신하고 출처를 보여줄 수 있습니다. 파인튜닝은 모델의 글쓰기 방식이나 행동을 바꿉니다. 둘을 함께 쓸 수도 있습니다.
+- 아닙니다. 위험은 줄지만 모델이 구절을 잘못 읽을 수 있고, 오래되거나 품질이 낮은 파일은 나쁜 답변을 만듭니다. 답변마다 출처를 표시하고 중요한 내용은 사람이 확인하십시오.
+- 아닙니다. 이미 PostgreSQL을 쓴다면 pgvector 확장으로 임베딩을 저장할 수 있습니다. 작은 자료는 완성형 앱의 내장 저장소로도 충분합니다. 데이터와 사용자가 늘면 전용 DB가 유용합니다.
+- [벡터 데이터베이스 비교](/ko/local-llms/best-vector-database-2026) -- 임베딩을 저장하는 곳.
+- [팀을 위한 로컬 LLM 구축](/ko/local-llms/local-llm-setup-for-teams) -- 팀 공유 서버.
+- [LlamaIndex 문서](https://docs.llamaindex.ai)
+- [Qdrant 문서](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [BAAI/bge-m3 모델 카드](https://huggingface.co/BAAI/bge-m3)
+- [nomic-embed-text-v1.5 모델 카드](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+
+## 2026-12-13 (vs origin/main)
+- RAG (Retrieval-Augmented Generation) applied to corporate documents: policies, contracts, internal wikis, research papers. A local setup keeps proprietary documents on-premises, has no per-query API fee and lets you keep your own audit logs.
+- **Corporate RAG connects an LLM to your company documents: the system retrieves the relevant passages and the model answers from them. Run locally, documents stay on your own servers, there is no per-query API fee, and you decide what gets logged.**
+- What Is the Difference Between an LLM and RAG?
+- How Do You Roll Out Corporate RAG?
+- Corporate RAG applies retrieval-augmented generation to internal documents -- policies, contracts, wikis, research papers -- and, when run locally, keeps that content on your own servers, with no per-query API fee and an audit log you control.
+- **Sizing example:** This guide plans for 10,000-100,000 documents and 100-500 users. These are planning assumptions, not benchmark results.
+- **Local advantage:** If embeddings, vector database and model all run on your servers, document text is not sent to an outside AI provider.
+- **Permissions first:** Filter retrieval by each user\'s access rights, so nobody gets answers from files they may not open.
+- What Is the Difference Between an LLM and RAG?
+- **The LLM is the model that writes the answer. RAG is the method that looks up your documents and hands the relevant passages to the model first.**
+- A question is turned into a search, the best passages are retrieved, and the model answers from the question plus those passages, ideally naming the source.
+- **Extract documents:** From file servers, SharePoint, Jira or Confluence, together with each file\'s access rights.
+- **Chunk:** Start with 500-1,000 token chunks and 10-20% overlap, within the embedding model\'s input limit, then test.
+- **Embed:** Convert chunks to vectors with a local model, such as bge-m3 (multilingual) or nomic-embed-text v1.5 (English).
+- **Refresh:** Re-index changed files on a schedule, delete removed files from the index and sync changed permissions.
+- - **LLM:** A current open-weight model, for example [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B), or [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) for about 16 GB of memory. PromptQuorum has not tested them in this setup.
+- - **Embeddings:** Local [bge-m3](https://huggingface.co/BAAI/bge-m3) or nomic-embed-text v1.5. A cloud embedding service receives your document text.
+- - **Vector DB:** Qdrant, Milvus or Weaviate; pgvector is an option if you already run PostgreSQL.
+- - **Access control:** LDAP/AD groups stored as metadata on each chunk and applied as a filter at query time.
+- **Chunking strategy:** Start by splitting at paragraphs and headings. Semantic chunking costs more, and a [2024 study](https://arxiv.org/abs/2410.13070) found no consistent gain.
+- **Retrieval parameters:** Start with k=5-10 (chunks retrieved). Too low can miss context, too high adds noise.
+- **Reranking:** A cross-encoder such as [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) re-orders retrieved chunks by relevance.
+- **Hybrid search:** Add keyword search (BM25) to vector search, so names, article numbers and exact terms are found.
+- This section is general information, not legal advice. Check your obligations with your data protection officer or a lawyer.
+- **Log access so you can show who saw what:**
+- **Retention:** Set a log retention period that matches your legal duties. Logs contain personal data, so do not keep them longer than needed.
+- **Permission filter:** Filter before the model sees any text. A prompt instruction is not access control ([OWASP on vector stores](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- How Do You Roll Out Corporate RAG?
+- **Sort and clean the data:** Remove duplicates and old versions, and decide who may see which documents.
+- **Pilot with one department:** Collect real questions with known answers and measure retrieval against them.
+- **Choose how to build:** A ready-made app such as [Open WebUI](https://docs.openwebui.com/features/knowledge/) or [AnythingLLM](https://docs.anythingllm.com/introduction), or your own code with [LlamaIndex](https://docs.llamaindex.ai).
+- **Plan operation:** Budget hardware, power and staff time for re-indexing, permission changes and reviewing feedback.
+- **Not chunking sensibly.** Cutting text at a fixed length can split sentences. Split at paragraphs and headings first.
+- **Ignoring retrieval quality.** Test with real employees before wide rollout. If the right passage is not retrieved, the model cannot answer from it.
+- There is no fixed limit. It depends on hardware, vector database and document length. This guide plans for 10,000-100,000 documents. Measure retrieval time with your own document set.
+- For multilingual documents, bge-m3 (MIT license). For English, nomic-embed-text v1.5 or bge-base-en-v1.5; all-MiniLM-L6-v2 is smaller. OpenAI text-embedding-3-small is a cloud service, so your text is sent to OpenAI. After changing the model, re-index everything.
+- Yes, if access control is in place. With every component on your own servers, documents and questions are not sent to an outside AI provider. This alone does not make a system GDPR or HIPAA compliant: you still need permissions, logging, retention rules and a legal review.
+- Fixed-size chunking cuts text after a set number of tokens, for example 512, and may split sentences. Semantic chunking splits where the topic changes. It costs more compute and is not consistently better, so test both on your documents.
+- Metrics: retrieval@k (right document in the top k results), whether answers are supported by the retrieved text, response time against your own target, and user satisfaction. Test with domain experts, who know what a correct answer looks like.
+- Should we use RAG or fine-tuning for company knowledge?
+- Use RAG for facts that change, such as policies or contracts: you update the index, not the model, and can show the source. Fine-tuning changes how a model writes or behaves. The two can be combined.
+- Does RAG stop wrong answers?
+- No. RAG lowers the risk, but the model can still misread a passage, and outdated or poor source files lead to poor answers. Show sources with every answer and let staff check important ones.
+- Do we always need a new vector database?
+- No. If you already run PostgreSQL, the pgvector extension can store embeddings. Small collections can also use the store built into ready-made apps. A dedicated vector database helps as the collection and number of users grow.
+- [Vector Database Comparison](/local-llms/best-vector-database-2026) -- Where the embeddings are stored.
+- [Local LLM Setup for Teams](/local-llms/local-llm-setup-for-teams) -- Shared server for a team.
+- [LlamaIndex documentation](https://docs.llamaindex.ai)
+- [Qdrant documentation](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [BAAI/bge-m3 model card](https://huggingface.co/BAAI/bge-m3)
+- [nomic-embed-text-v1.5 model card](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG (Retrieval-Augmented Generation) aplicado a documentos corporativos: políticas, contratos, wikis internos, artículos de investigación. Una instalación local mantiene los documentos propietarios en la empresa, no tiene tarifa de API por consulta y permite conservar tus propios registros de audito
+- **El RAG corporativo conecta un LLM con los documentos de tu empresa: el sistema recupera los pasajes relevantes y el modelo responde a partir de ellos. En local, los documentos se quedan en tus servidores, no hay tarifa de API por consulta y tú decides qué se registra.**
+- ¿Qué diferencia hay entre un LLM y RAG?
+- ¿Cómo implantas el RAG corporativo?
+- El RAG corporativo aplica generación aumentada por recuperación a documentos internos -- políticas, contratos, wikis, artículos de investigación -- y, en local, mantiene ese contenido en tus propios servidores, sin tarifa de API por consulta y con un registro de auditoría que tú controlas.
+- **Ejemplo de tamaño:** Esta guía planifica 10.000-100.000 documentos y 100-500 usuarios. Son supuestos de planificación, no resultados de benchmarks.
+- **Ventaja local:** Si embeddings, base vectorial y modelo corren en tus servidores, el texto de los documentos no se envía a un proveedor externo de IA.
+- **Permisos primero:** Filtra la recuperación según los derechos de cada usuario, para que nadie reciba respuestas de archivos que no puede abrir.
+- ¿Qué diferencia hay entre un LLM y RAG?
+- **El LLM es el modelo que escribe la respuesta. El RAG es el método que primero consulta tus documentos y entrega al modelo los pasajes relevantes.**
+- La pregunta se convierte en una búsqueda, se recuperan los mejores pasajes y el modelo responde con la pregunta y esos pasajes, idealmente citando la fuente.
+- **Extrae los documentos:** De servidores de archivos, SharePoint, Jira o Confluence, junto con los permisos de cada archivo.
+- **Fragmenta:** Empieza con 500-1.000 tokens y 10-20% de solapamiento, dentro del límite de entrada del modelo de embedding, y luego prueba.
+- **Embebe:** Convierte los fragmentos en vectores con un modelo local, como bge-m3 (multilingüe) o nomic-embed-text v1.5 (inglés).
+- **Actualiza:** Reindexa los archivos modificados, borra del índice los eliminados y sincroniza los cambios de permisos.
+- - **LLM:** Un modelo actual de pesos abiertos, por ejemplo [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) o [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) para unos 16 GB de memoria. PromptQuorum no los ha probado en esta configuración.
+- - **Embeddings:** [bge-m3](https://huggingface.co/BAAI/bge-m3) (multilingüe) o nomic-embed-text v1.5 (inglés) en local. Un servicio en la nube recibe el texto de tus documentos.
+- - **Base vectorial:** Qdrant, Milvus o Weaviate; pgvector es una opción si ya usas PostgreSQL.
+- - **Control de acceso:** Grupos LDAP/AD guardados como metadatos en cada fragmento y aplicados como filtro en cada consulta.
+- **Estrategia de fragmentación:** Empieza dividiendo por párrafos y títulos. La fragmentación semántica cuesta más y un [estudio de 2024](https://arxiv.org/abs/2410.13070) no halló una ventaja constante.
+- **Parámetros de recuperación:** Empieza con k=5-10 (fragmentos recuperados). Muy pocos pueden dejar fuera contexto; demasiados añaden ruido.
+- **Reranking:** Un cross-encoder como [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) reordena los fragmentos por relevancia.
+- **Búsqueda híbrida:** Añade búsqueda por palabras clave (BM25) a la vectorial para encontrar nombres, números de artículo y términos exactos.
+- Esta sección es información general, no asesoramiento jurídico. Revisa tus obligaciones con tu delegado de protección de datos o un abogado.
+- **Registra los accesos para poder demostrar quién vio qué:**
+- **Retención:** Fija un plazo de conservación de registros acorde con tus obligaciones legales. Contienen datos personales: no los guardes más de lo necesario.
+- **Filtro de permisos:** Filtra antes de que el modelo vea el texto. Una instrucción en el prompt no es control de acceso ([OWASP sobre bases vectoriales](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- ¿Cómo implantas el RAG corporativo?
+- **Ordena y limpia los datos:** Elimina duplicados y versiones antiguas y decide quién puede ver cada documento.
+- **Piloto en un departamento:** Reúne preguntas reales con respuesta conocida y mide la recuperación con ellas.
+- **Elige cómo construirlo:** Una aplicación como [Open WebUI](https://docs.openwebui.com/features/knowledge/) o [AnythingLLM](https://docs.anythingllm.com/introduction), o código propio con [LlamaIndex](https://docs.llamaindex.ai).
+- **Planifica la operación:** Presupuesta hardware, energía y horas de trabajo para reindexar, cambiar permisos y revisar comentarios.
+- **Fragmentar sin criterio.** Cortar a longitud fija puede partir frases. Divide primero por párrafos y títulos.
+- **Ignorar la calidad de recuperación.** Prueba con empleados reales antes del despliegue masivo. Si no se recupera el pasaje correcto, el modelo no puede responder a partir de él.
+- No hay un límite fijo. Depende del hardware, la base vectorial y la longitud de los documentos. Esta guía planifica 10.000-100.000 documentos. Mide el tiempo de recuperación con tu propio conjunto.
+- Para documentos multilingües o en español, bge-m3 (licencia MIT). Para inglés, nomic-embed-text v1.5 o bge-base-en-v1.5; all-MiniLM-L6-v2 es más pequeño. OpenAI text-embedding-3-small es un servicio en la nube: tu texto se envía a OpenAI. Si cambias de modelo, reindexa todo.
+- Sí, con control de acceso. Con todos los componentes en tus servidores, documentos y preguntas no se envían a un proveedor externo de IA. Eso por sí solo no hace que un sistema cumpla el RGPD o HIPAA: siguen haciendo falta permisos, registros, plazos de borrado y revisión legal.
+- La fragmentación de tamaño fijo corta tras un número de tokens, por ejemplo 512, y puede partir frases. La semántica divide donde cambia el tema. Cuesta más cómputo y no siempre es mejor: prueba ambas con tus documentos.
+- Métricas: retrieval@k (documento correcto en los top k), si la respuesta se apoya en el texto recuperado, tiempo de respuesta frente a tu propio objetivo y satisfacción de usuarios. Prueba con expertos del dominio.
+- ¿RAG o fine-tuning para el conocimiento de la empresa?
+- Usa RAG para datos que cambian, como políticas o contratos: actualizas el índice, no el modelo, y puedes mostrar la fuente. El fine-tuning cambia cómo escribe o se comporta un modelo. Se pueden combinar.
+- ¿El RAG evita las respuestas erróneas?
+- No. El RAG reduce el riesgo, pero el modelo puede leer mal un pasaje, y archivos antiguos o deficientes producen malas respuestas. Muestra las fuentes en cada respuesta y revisa las importantes.
+- ¿Hace falta siempre una base vectorial nueva?
+- No. Si ya usas PostgreSQL, la extensión pgvector puede guardar los embeddings. Las colecciones pequeñas caben en el almacén integrado de aplicaciones listas para usar. Una base vectorial dedicada ayuda cuando crecen los datos y los usuarios.
+- [Comparativa de bases vectoriales](/es/local-llms/best-vector-database-2026) -- Dónde se guardan los embeddings.
+- [LLMs locales para equipos](/es/local-llms/local-llm-setup-for-teams) -- Servidor compartido para un equipo.
+- [Documentación de LlamaIndex](https://docs.llamaindex.ai)
+- [Documentación de Qdrant](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [Ficha del modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)
+- [Ficha de nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG (التوليد المعزَّز بالاسترجاع) مطبَّق على مستندات الشركة: السياسات والعقود والويكي الداخلية وأوراق البحث. يُبقي الإعداد المحلي المستندات المملوكة داخل المنشأة، بلا رسوم API لكل استعلام، مع سجلات تدقيق تديرها بنفسك. وقد تجعل متطلبات توطين البيانات في دول الخليج التشغيل المحلي خياراً مناسباً.
+- **يربط RAG المؤسسي نموذج LLM بمستندات شركتك: يسترجع النظام المقاطع ذات الصلة ويجيب النموذج اعتماداً عليها. عند التشغيل محلياً تبقى المستندات على خوادمك، ولا توجد رسوم API لكل استعلام، وأنت تقرر ما يُسجَّل.**
+- يطبّق RAG المؤسسي التوليد المعزَّز بالاسترجاع على المستندات الداخلية -- السياسات والعقود والويكي وأوراق البحث -- ومع التشغيل المحلي يبقى هذا المحتوى على خوادمك، بلا رسوم API لكل استعلام، وبسجل تدقيق تتحكم فيه.
+- **مثال على الحجم:** يفترض هذا الدليل 10,000–100,000 مستند و100–500 مستخدم. هذه افتراضات للتخطيط وليست نتائج اختبارات.
+- **الميزة المحلية:** إذا عملت التضمينات وقاعدة المتجهات والنموذج على خوادمك، فلا يُرسل نص المستندات إلى مزود ذكاء اصطناعي خارجي.
+- **الأذونات أولاً:** رشّح الاسترجاع وفق صلاحيات كل مستخدم حتى لا يحصل أحد على إجابات من ملفات لا يحق له فتحها.
+- **LLM هو النموذج الذي يكتب الإجابة. أما RAG فهو الأسلوب الذي يبحث أولاً في مستنداتك ويسلّم النموذج المقاطع ذات الصلة.**
+- يتحول السؤال إلى بحث، وتُسترجع أفضل المقاطع، ثم يجيب النموذج من السؤال وتلك المقاطع، ويُستحسن ذكر المصدر.
+- **استخرج المستندات:** من خوادم الملفات أو SharePoint أو Jira أو Confluence، مع صلاحيات الوصول لكل ملف.
+- **جزّئ:** ابدأ بأجزاء من 500–1,000 رمز بتداخل 10–20% ضمن حد إدخال نموذج التضمين، ثم اختبر.
+- **ضمّن:** حوّل الأجزاء إلى متجهات بنموذج محلي مثل bge-m3 (متعدد اللغات ويدعم العربية) أو nomic-embed-text v1.5 (للإنجليزية).
+- **حدّث:** أعد فهرسة الملفات المعدّلة، واحذف المحذوفة من الفهرس، وزامن تغييرات الأذونات.
+- - **LLM:** نموذج حديث مفتوح الأوزان، مثل [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) أو [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) لنحو 16 GB من الذاكرة. لم تختبرها PromptQuorum ضمن هذا الإعداد.
+- - **التضمينات:** [bge-m3](https://huggingface.co/BAAI/bge-m3) (متعدد اللغات) أو nomic-embed-text v1.5 (للإنجليزية) محلياً. الخدمة السحابية تستقبل نص مستنداتك.
+- - **قاعدة المتجهات:** Qdrant أو Milvus أو Weaviate؛ ويمكن استخدام pgvector إن كنت تشغّل PostgreSQL.
+- - **التحكم بالوصول:** مجموعات LDAP/AD تُحفظ بيانات وصفية لكل جزء وتُطبَّق مرشحاً عند كل استعلام.
+- **استراتيجية التجزئة:** ابدأ بالتقسيم عند الفقرات والعناوين. التجزئة الدلالية أعلى تكلفة، ولم تجد [دراسة عام 2024](https://arxiv.org/abs/2410.13070) مكسباً ثابتاً لها.
+- **معاملات الاسترجاع:** ابدأ بـ k=5–10 (عدد الأجزاء المسترجعة). القليل قد يُسقط السياق والكثير يضيف ضوضاء.
+- **إعادة الترتيب:** يعيد cross-encoder مثل [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) ترتيب الأجزاء حسب الصلة.
+- **البحث الهجين:** أضف البحث بالكلمات المفتاحية (BM25) إلى البحث المتجهي للعثور على الأسماء وأرقام المواد والمصطلحات الدقيقة.
+- هذا القسم معلومات عامة وليس استشارة قانونية. تحقق من التزاماتك مع مسؤول حماية البيانات أو محامٍ.
+- **سجّل الوصول لتتمكن من إثبات من اطّلع على ماذا:**
+- **الاحتفاظ:** حدّد مدة حفظ للسجلات تتوافق مع التزاماتك القانونية. تتضمن بيانات شخصية، فلا تحتفظ بها أكثر من اللازم.
+- **مرشح الأذونات:** رشّح قبل أن يرى النموذج أي نص. التعليمات في الموجّه ليست تحكماً بالوصول ([OWASP حول قواعد المتجهات](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- **رتّب البيانات ونظّفها:** احذف المكرر والنسخ القديمة وحدّد من يحق له رؤية كل مستند.
+- **تجربة في قسم واحد:** اجمع أسئلة حقيقية معروفة الإجابة وقِس الاسترجاع عليها.
+- **اختر طريقة البناء:** تطبيق جاهز مثل [Open WebUI](https://docs.openwebui.com/features/knowledge/) أو [AnythingLLM](https://docs.anythingllm.com/introduction)، أو شيفرتك الخاصة مع [LlamaIndex](https://docs.llamaindex.ai).
+- **خطّط للتشغيل:** خصّص عتاداً وكهرباء ووقت عمل لإعادة الفهرسة وتغيير الأذونات ومراجعة الملاحظات.
+- **تجزئة بلا منهج.** القص بطول ثابت قد يقطع الجمل. قسّم أولاً عند الفقرات والعناوين.
+- **تجاهل جودة الاسترجاع.** اختبر مع موظفين حقيقيين قبل النشر الواسع. إن لم يُسترجع المقطع الصحيح فلن يستطيع النموذج الإجابة منه.
+- لا يوجد حد ثابت، فالأمر يعتمد على العتاد وقاعدة المتجهات وطول المستندات. يفترض هذا الدليل 10,000–100,000 مستند. قِس زمن الاسترجاع على مستنداتك.
+- للمستندات العربية ومتعددة اللغات: bge-m3 (رخصة MIT). للإنجليزية: nomic-embed-text v1.5 أو bge-base-en-v1.5، وall-MiniLM-L6-v2 أصغر. OpenAI text-embedding-3-small خدمة سحابية، أي يُرسل نصك إلى OpenAI. بعد تغيير النموذج أعد فهرسة كل شيء.
+- نعم، مع وجود تحكم بالوصول. عندما تكون كل المكونات على خوادمك لا تُرسل المستندات والأسئلة إلى مزود خارجي. لكن هذا وحده لا يحقق الامتثال لنظام PDPL السعودي أو قانون حماية البيانات الإماراتي أو GDPR: تظل الأذونات والسجلات ومدد الحفظ والمراجعة القانونية ضرورية.
+- التجزئة ثابتة الحجم تقص بعد عدد محدد من الرموز، مثلاً 512، وقد تقطع الجمل. التجزئة الدلالية تقسم عند تغير الموضوع. تكلفتها الحسابية أعلى وليست أفضل دائماً، فاختبر الطريقتين على مستنداتك.
+- المقاييس: retrieval@k (المستند الصحيح ضمن أعلى k)، ومدى استناد الإجابة إلى النص المسترجع، وزمن الاستجابة مقارنة بهدفك، ورضا المستخدمين. اختبر مع خبراء المجال.
+- هل نستخدم RAG أم الضبط الدقيق لمعرفة الشركة؟
+- استخدم RAG للحقائق المتغيرة كالسياسات والعقود: تحدّث الفهرس لا النموذج، ويمكنك إظهار المصدر. الضبط الدقيق يغيّر أسلوب كتابة النموذج أو سلوكه. ويمكن الجمع بينهما.
+- هل يمنع RAG الإجابات الخاطئة؟
+- لا. يقلل RAG الخطر، لكن النموذج قد يسيء قراءة مقطع، والملفات القديمة أو الرديئة تعطي إجابات رديئة. أظهر المصادر مع كل إجابة ودع الموظفين يتحققون من المهم منها.
+- هل نحتاج دائماً إلى قاعدة متجهات جديدة؟
+- لا. إن كنت تشغّل PostgreSQL فيمكن لإضافة pgvector حفظ التضمينات. المجموعات الصغيرة يكفيها التخزين المدمج في التطبيقات الجاهزة. تفيد القاعدة المتخصصة مع نمو البيانات والمستخدمين.
+- [مقارنة قواعد المتجهات](/ar/local-llms/best-vector-database-2026) -- أين تُحفظ التضمينات.
+- [إعداد LLM محلي للفرق](/ar/local-llms/local-llm-setup-for-teams) -- خادم مشترك للفريق.
+- [وثائق LlamaIndex](https://docs.llamaindex.ai)
+- [وثائق Qdrant](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [بطاقة نموذج BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)
+- [بطاقة نموذج nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG (Retrieval-Augmented Generation) aplicado a documentos corporativos: políticas, contratos, wikis internos, artigos de pesquisa. Uma instalação local mantém os documentos proprietários na empresa, sem tarifa de API por consulta e com seus próprios registros de auditoria.
+- **O RAG corporativo conecta um LLM aos documentos da sua empresa: o sistema recupera os trechos relevantes e o modelo responde a partir deles. Rodando localmente, os documentos ficam nos seus servidores, não há tarifa de API por consulta e você decide o que é registrado.**
+- Qual é a diferença entre um LLM e RAG?
+- Como implantar o RAG corporativo?
+- O RAG corporativo aplica geração aumentada por recuperação a documentos internos -- políticas, contratos, wikis, artigos de pesquisa -- e, localmente, mantém esse conteúdo nos seus servidores, sem tarifa de API por consulta e com um registro de auditoria que você controla.
+- **Exemplo de porte:** Este guia planeja 10.000–100.000 documentos e 100–500 usuários. São premissas de planejamento, não resultados de benchmark.
+- **Vantagem local:** Se embeddings, banco vetorial e modelo rodam nos seus servidores, o texto dos documentos não é enviado a um provedor externo de IA.
+- **Permissões primeiro:** Filtre a recuperação pelos direitos de cada usuário, para que ninguém receba respostas de arquivos que não pode abrir.
+- Qual é a diferença entre um LLM e RAG?
+- **O LLM é o modelo que escreve a resposta. O RAG é o método que primeiro consulta seus documentos e entrega ao modelo os trechos relevantes.**
+- A pergunta vira uma busca, os melhores trechos são recuperados e o modelo responde com a pergunta e esses trechos, de preferência citando a fonte.
+- **Extraia os documentos:** De servidores de arquivos, SharePoint, Jira ou Confluence, junto com as permissões de cada arquivo.
+- **Fragmente:** Comece com 500–1.000 tokens e 10–20% de sobreposição, dentro do limite de entrada do modelo de embedding, e depois teste.
+- **Gere embeddings:** Converta os fragmentos em vetores com um modelo local, como bge-m3 (multilíngue) ou nomic-embed-text v1.5 (inglês).
+- **Atualize:** Reindexe arquivos alterados, apague do índice os removidos e sincronize as mudanças de permissão.
+- - **LLM:** Um modelo atual de pesos abertos, por exemplo [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) ou [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) para cerca de 16 GB de memória. A PromptQuorum não os testou nesta configuração.
+- - **Embeddings:** [bge-m3](https://huggingface.co/BAAI/bge-m3) (multilíngue) ou nomic-embed-text v1.5 (inglês) localmente. Um serviço em nuvem recebe o texto dos seus documentos.
+- - **Banco vetorial:** Qdrant, Milvus ou Weaviate; pgvector é uma opção se você já usa PostgreSQL.
+- - **Controle de acesso:** Grupos LDAP/AD gravados como metadados em cada fragmento e aplicados como filtro em cada consulta.
+- **Estratégia de fragmentação:** Comece dividindo por parágrafos e títulos. A fragmentação semântica custa mais e um [estudo de 2024](https://arxiv.org/abs/2410.13070) não achou ganho consistente.
+- **Parâmetros de recuperação:** Comece com k=5–10 (fragmentos recuperados). Poucos podem deixar contexto de fora; muitos trazem ruído.
+- **Reranking:** Um cross-encoder como o [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) reordena os fragmentos por relevância.
+- **Busca híbrida:** Some a busca por palavras-chave (BM25) à vetorial para achar nomes, números de artigo e termos exatos.
+- Esta seção é informação geral, não é aconselhamento jurídico. Confirme suas obrigações com o encarregado de dados ou um advogado.
+- **Registre os acessos para mostrar quem viu o quê, também em vista da LGPD:**
+- **Retenção:** Defina um prazo de guarda dos registros compatível com suas obrigações legais. Eles contêm dados pessoais: não guarde além do necessário.
+- **LGPD/ANPD:** A LGPD exige registro das operações de tratamento de dados pessoais. O RAG local pode facilitar isso, mas os registros precisam ser configurados e mantidos.
+- **Filtro de permissões:** Filtre antes de o modelo ver o texto. Uma instrução no prompt não é controle de acesso ([OWASP sobre bancos vetoriais](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- Como implantar o RAG corporativo?
+- **Organize e limpe os dados:** Remova duplicatas e versões antigas e decida quem pode ver cada documento.
+- **Piloto em um departamento:** Reúna perguntas reais com respostas conhecidas e meça a recuperação.
+- **Escolha como construir:** Um app pronto como [Open WebUI](https://docs.openwebui.com/features/knowledge/) ou [AnythingLLM](https://docs.anythingllm.com/introduction), ou código próprio com [LlamaIndex](https://docs.llamaindex.ai).
+- **Planeje a operação:** Reserve hardware, energia e horas para reindexar, ajustar permissões e revisar o feedback.
+- **Fragmentar sem critério.** Cortar em tamanho fixo pode partir frases. Divida primeiro por parágrafos e títulos.
+- **Ignorar a qualidade de recuperação.** Teste com funcionários reais antes do deploy em massa. Se o trecho certo não for recuperado, o modelo não consegue responder a partir dele.
+- Não há limite fixo. Depende do hardware, do banco vetorial e do tamanho dos documentos. Este guia planeja 10.000–100.000 documentos. Meça o tempo de busca com o seu próprio acervo.
+- Para documentos multilíngues ou em português, bge-m3 (licença MIT). Para inglês, nomic-embed-text v1.5 ou bge-base-en-v1.5; all-MiniLM-L6-v2 é menor. OpenAI text-embedding-3-small é um serviço em nuvem: seu texto vai para a OpenAI. Ao trocar de modelo, reindexe tudo.
+- Sim, com controle de acesso. Com todos os componentes nos seus servidores, documentos e perguntas não vão para um provedor externo de IA. Isso sozinho não torna o sistema conforme à LGPD ou ao GDPR: continuam necessários permissões, registros, prazos de exclusão e revisão jurídica.
+- A fragmentação de tamanho fixo corta após um número de tokens, por exemplo 512, e pode partir frases. A semântica divide onde o assunto muda. Custa mais processamento e nem sempre é melhor: teste as duas nos seus documentos.
+- Métricas: retrieval@k (documento certo nos top k), resposta apoiada no texto recuperado, tempo de resposta frente à sua meta e satisfação dos usuários. Teste com especialistas do domínio.
+- RAG ou fine-tuning para o conhecimento da empresa?
+- Use RAG para fatos que mudam, como políticas ou contratos: você atualiza o índice, não o modelo, e pode mostrar a fonte. O fine-tuning muda como o modelo escreve ou se comporta. Dá para combinar.
+- O RAG acaba com respostas erradas?
+- Não. O RAG reduz o risco, mas o modelo pode ler mal um trecho, e arquivos antigos ou ruins geram respostas ruins. Mostre as fontes em cada resposta e confira as importantes.
+- É sempre preciso um banco vetorial novo?
+- Não. Se você já usa PostgreSQL, a extensão pgvector pode guardar os embeddings. Acervos pequenos cabem no armazenamento embutido de aplicativos prontos. Um banco dedicado ajuda quando dados e usuários crescem.
+- [Comparativo de bancos vetoriais](/pt/local-llms/best-vector-database-2026) -- Onde ficam os embeddings.
+- [LLMs locais para equipes](/pt/local-llms/local-llm-setup-for-teams) -- Servidor compartilhado para uma equipe.
+- [Documentação do LlamaIndex](https://docs.llamaindex.ai)
+- [Documentação do Qdrant](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [Ficha do modelo BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)
+- [Ficha do nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG (Retrieval-Augmented Generation) auf Unternehmensdokumente angewendet: Richtlinien, Verträge, interne Wikis, Forschungsarbeiten. Ein lokaler Aufbau hält proprietäre Dokumente im eigenen Haus, verursacht keine API-Gebühren pro Abfrage und ermöglicht eigene Audit-Protokolle.
+- **Corporate RAG verbindet ein LLM mit Ihren Unternehmensdokumenten: Das System sucht die passenden Textstellen, und das Modell antwortet daraus. Bei lokalem Betrieb bleiben die Dokumente auf Ihren Servern, es fallen keine API-Gebühren pro Abfrage an, und Sie legen fest, was protokolliert wird.**
+- Was ist der Unterschied zwischen LLM und RAG?
+- Wie führen Sie Corporate RAG ein?
+- Corporate RAG wendet Retrieval-Augmented Generation auf interne Dokumente an -- Richtlinien, Verträge, Wikis, Forschungsarbeiten -- und hält diese Inhalte bei lokalem Betrieb auf den eigenen Servern, ohne API-Gebühren pro Abfrage und mit selbst kontrolliertem Audit-Protokoll.
+- **Corporate RAG = Unternehmens-Wissensdatenbank.** Sie nehmen die Unternehmensdokumente auf, und Mitarbeiter stellen Fragen dazu.
+- **Beispielgröße:** Dieser Leitfaden plant mit 10.000–100.000 Dokumenten und 100–500 Nutzern. Das sind Planungsannahmen, keine Benchmark-Ergebnisse.
+- **Lokaler Vorteil:** Laufen Embeddings, Vektordatenbank und Modell auf Ihren Servern, geht kein Dokumenttext an einen externen KI-Anbieter.
+- **Berechtigungen zuerst:** Filtern Sie das Retrieval nach den Zugriffsrechten jedes Nutzers, damit niemand Antworten aus gesperrten Dateien erhält.
+- Was ist der Unterschied zwischen LLM und RAG?
+- **Das LLM ist das Modell, das die Antwort schreibt. RAG ist das Verfahren, das zuerst in Ihren Dokumenten nachschlägt und dem Modell die passenden Stellen übergibt.**
+- Aus der Frage wird eine Suche, die besten Textstellen werden abgerufen, und das Modell antwortet aus Frage und Fundstellen, möglichst mit Quellenangabe.
+- **Dokumente extrahieren:** Aus Dateiservern, SharePoint, Jira oder Confluence, samt den Zugriffsrechten jeder Datei.
+- **Chunking:** Beginnen Sie mit 500–1.000 Token und 10–20 % Überlappung, innerhalb der Eingabegrenze des Embedding-Modells, und testen Sie dann.
+- **Einbetten:** Wandeln Sie Chunks mit einem lokalen Modell in Vektoren um, etwa bge-m3 (mehrsprachig) oder nomic-embed-text v1.5 (Englisch).
+- **Aktualisierung:** Geänderte Dateien planmäßig neu indexieren, gelöschte aus dem Index entfernen und Rechteänderungen übernehmen.
+- - **LLM:** Ein aktuelles Open-Weight-Modell, zum Beispiel [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) oder [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) für etwa 16 GB Speicher. PromptQuorum hat sie in diesem Aufbau nicht getestet.
+- - **Embeddings:** Lokal [bge-m3](https://huggingface.co/BAAI/bge-m3) (mehrsprachig, gut für deutsche Texte) oder nomic-embed-text v1.5 (Englisch). Ein Cloud-Dienst erhält Ihren Dokumenttext.
+- - **Vektor-DB:** Qdrant, Milvus oder Weaviate; pgvector ist eine Option, wenn Sie bereits PostgreSQL betreiben.
+- - **Zugriffskontrolle:** LDAP/AD-Gruppen als Metadaten an jedem Chunk, bei jeder Abfrage als Filter angewendet.
+- **Chunking-Strategie:** Teilen Sie zuerst an Absätzen und Überschriften. Semantisches Chunking kostet mehr und brachte in einer [Studie von 2024](https://arxiv.org/abs/2410.13070) keinen durchgängigen Vorteil.
+- **Retrieval-Parameter:** Beginnen Sie mit k=5–10 (abgerufene Chunks). Zu wenig kann Kontext fehlen lassen, zu viel bringt Rauschen.
+- **Reranking:** Ein Cross-Encoder wie [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) sortiert die gefundenen Chunks neu nach Relevanz.
+- **Hybride Suche:** Ergänzen Sie die Vektorsuche um Stichwortsuche (BM25), damit Namen, Paragrafennummern und exakte Begriffe gefunden werden.
+- Dieser Abschnitt ist eine allgemeine Information und keine Rechtsberatung. Klären Sie Ihre Pflichten mit Ihrem Datenschutzbeauftragten oder einem Anwalt.
+- **Protokollieren Sie Zugriffe, damit Sie zeigen können, wer was gesehen hat. Die DSGVO gilt, sobald die Dokumente personenbezogene Daten enthalten. Ein Auftragsverarbeitungsvertrag nach Art. 28 ist nötig, wenn ein externer Dienstleister diese Daten in Ihrem Auftrag verarbeitet.**
+- **Aufbewahrung:** Legen Sie eine Löschfrist für Protokolle fest, die zu Ihren rechtlichen Pflichten passt. Protokolle enthalten personenbezogene Daten und sollten nicht länger als nötig gespeichert werden.
+- **BSI IT-Grundschutz:** Passende Bausteine sind unter anderem ORP.4 (Identitäts- und Berechtigungsmanagement), CON.1 (Kryptokonzept) und OPS.1.1.5 (Protokollierung).
+- **Rechtefilter:** Filtern Sie, bevor das Modell Text sieht. Eine Anweisung im Prompt ist keine Zugriffskontrolle ([OWASP zu Vektorspeichern](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- Wie führen Sie Corporate RAG ein?
+- **Daten sichten und bereinigen:** Duplikate und alte Versionen entfernen und festlegen, wer welche Dokumente sehen darf.
+- **Pilot in einer Abteilung:** Echte Fragen mit bekannten Antworten sammeln und das Retrieval daran messen.
+- **Bauweise wählen:** Fertige App wie [Open WebUI](https://docs.openwebui.com/features/knowledge/) oder [AnythingLLM](https://docs.anythingllm.com/introduction), oder eigener Code mit [LlamaIndex](https://docs.llamaindex.ai).
+- **Betrieb planen:** Hardware, Strom und Arbeitszeit für Neuindexierung, Rechteänderungen und Auswertung von Rückmeldungen einplanen.
+- **Unbedachtes Chunking.** Feste Längen können Sätze zerschneiden. Teilen Sie zuerst an Absätzen und Überschriften.
+- **Retrieval-Qualität ignorieren.** Testen Sie mit echten Mitarbeitern vor breiter Ausrollung. Wird die richtige Textstelle nicht gefunden, kann das Modell nicht daraus antworten.
+- Es gibt keine feste Grenze. Sie hängt von Hardware, Vektordatenbank und Dokumentlänge ab. Dieser Leitfaden plant mit 10.000–100.000 Dokumenten. Messen Sie die Suchzeit mit Ihrem eigenen Bestand.
+- Für mehrsprachige und deutsche Dokumente bge-m3 (MIT-Lizenz). Für Englisch nomic-embed-text v1.5 oder bge-base-en-v1.5; all-MiniLM-L6-v2 ist kleiner. OpenAI text-embedding-3-small ist ein Cloud-Dienst, Ihr Text geht also an OpenAI. Nach einem Modellwechsel alles neu indexieren.
+- Ja, wenn eine Zugriffskontrolle besteht. Laufen alle Komponenten auf eigenen Servern, gehen Dokumente und Fragen an keinen externen KI-Anbieter. Das allein macht ein System nicht DSGVO- oder HIPAA-konform: Berechtigungen, Protokolle, Löschfristen und eine rechtliche Prüfung bleiben nötig.
+- Festes Chunking schneidet nach einer Tokenzahl, etwa 512, und kann Sätze trennen. Semantisches Chunking trennt beim Themenwechsel. Es kostet mehr Rechenzeit und ist nicht durchgängig besser, testen Sie also beides an Ihren Dokumenten.
+- Metriken: retrieval@k (richtiges Dokument in den Top-k), ob die Antwort durch die gefundenen Texte gedeckt ist, Antwortzeit gegen Ihr eigenes Ziel und Nutzerzufriedenheit. Testen Sie mit Fachleuten, die richtige Antworten erkennen.
+- Ja, sobald personenbezogene Daten verarbeitet werden, auch lokal. Relevant sind unter anderem eine Rechtsgrundlage, Art. 32 (Sicherheit der Verarbeitung), Art. 17 (Löschung) und je nach Risiko eine Datenschutz-Folgenabschätzung nach Art. 35. Art. 28 gilt, wenn ein externer Dienstleister in Ihrem Auf
+- Ja, das Verfahren lässt sich auch im Mittelstand einsetzen. Lokales RAG vermeidet API-Gebühren pro Abfrage, verlangt aber Hardware und Betreuung. Ob es sich rechnet und ob die Anforderungen erfüllt sind, hängt von Nutzerzahl, Datenmenge und Ihrem Betrieb ab. Ein Pilot in einer Abteilung zeigt den Be
+- RAG oder Fine-Tuning für Unternehmenswissen?
+- Nutzen Sie RAG für Fakten, die sich ändern, etwa Richtlinien oder Verträge: Sie aktualisieren den Index, nicht das Modell, und können die Quelle zeigen. Fine-Tuning ändert, wie ein Modell schreibt oder sich verhält. Beides lässt sich kombinieren.
+- Verhindert RAG falsche Antworten?
+- Nein. RAG senkt das Risiko, doch das Modell kann eine Textstelle falsch lesen, und veraltete oder schlechte Quelldateien führen zu schlechten Antworten. Zeigen Sie zu jeder Antwort die Quellen und lassen Sie Wichtiges prüfen.
+- Braucht man immer eine neue Vektordatenbank?
+- Nein. Wer bereits PostgreSQL betreibt, kann Embeddings mit der Erweiterung pgvector speichern. Kleine Bestände passen auch in den eingebauten Speicher fertiger Apps. Eine eigene Vektordatenbank hilft, wenn Bestand und Nutzerzahl wachsen.
+- [Vektordatenbanken im Vergleich](/de/local-llms/best-vector-database-2026) -- Wo die Embeddings liegen.
+- [Lokale LLMs für Teams einrichten](/de/local-llms/local-llm-setup-for-teams) -- Gemeinsamer Server für ein Team.
+- [LlamaIndex-Dokumentation](https://docs.llamaindex.ai)
+- [Qdrant-Dokumentation](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [BSI IT-Grundschutz-Kompendium](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/IT-Grundschutz-Kompendium/it-grundschutz-kompendium_node.html)
+- [Modellkarte BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)
+- [Modellkarte nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG (Retrieval-Augmented Generation) appliquée aux documents d\'entreprise : politiques, contrats, wikis internes, articles de recherche. Une installation locale garde les documents propriétaires sur site, sans frais d\'API par requête, avec vos propres journaux d\'audit.
+- **La RAG d\'entreprise relie un LLM à vos documents : le système retrouve les passages pertinents et le modèle répond à partir d\'eux. En local, les documents restent sur vos serveurs, il n\'y a pas de frais d\'API par requête et vous décidez de ce qui est journalisé.**
+- Quelle est la différence entre un LLM et la RAG ?
+- Comment déployer la RAG d\'entreprise ?
+- La RAG d\'entreprise applique la génération augmentée par récupération aux documents internes -- politiques, contrats, wikis, articles de recherche -- et, en local, garde ce contenu sur vos serveurs, sans frais d\'API par requête et avec un journal d\'audit que vous maîtrisez.
+- **Exemple de dimensionnement :** ce guide prévoit 10 000–100 000 documents et 100–500 utilisateurs. Ce sont des hypothèses, pas des résultats de benchmark.
+- **Avantage local :** si embeddings, base vectorielle et modèle tournent sur vos serveurs, le texte des documents n\'est pas envoyé à un fournisseur d\'IA externe.
+- **Les droits d\'abord :** filtrez la récupération selon les droits de chaque utilisateur, pour que personne ne reçoive de réponses tirées de fichiers interdits.
+- Quelle est la différence entre un LLM et la RAG ?
+- **Le LLM est le modèle qui rédige la réponse. La RAG est la méthode qui consulte d\'abord vos documents et transmet au modèle les passages pertinents.**
+- La question devient une recherche, les meilleurs passages sont récupérés, puis le modèle répond à partir de la question et de ces passages, idéalement en citant la source.
+- **Extraire les documents :** depuis serveurs de fichiers, SharePoint, Jira ou Confluence, avec les droits d\'accès de chaque fichier.
+- **Découper :** commencez par 500–1 000 tokens et 10–20 % de chevauchement, sous la limite d\'entrée du modèle d\'embedding, puis testez.
+- **Incorporer :** convertissez les chunks en vecteurs avec un modèle local, tel que bge-m3 (multilingue) ou nomic-embed-text v1.5 (anglais).
+- **Actualiser :** réindexez les fichiers modifiés, supprimez de l\'index les fichiers retirés et synchronisez les droits.
+- - **LLM :** un modèle récent à poids ouverts, par exemple [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B) ou [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b) pour environ 16 Go de mémoire. PromptQuorum ne les a pas testés dans cette configuration.
+- - **Embeddings :** [bge-m3](https://huggingface.co/BAAI/bge-m3) (multilingue) ou nomic-embed-text v1.5 (anglais) en local. Un service cloud reçoit le texte de vos documents.
+- - **Base vectorielle :** Qdrant, Milvus ou Weaviate ; pgvector convient si vous utilisez déjà PostgreSQL.
+- - **Contrôle d\'accès :** groupes LDAP/AD enregistrés en métadonnées sur chaque chunk et appliqués en filtre à chaque requête.
+- **Stratégie de découpage :** découpez d\'abord aux paragraphes et aux titres. Le découpage sémantique coûte plus et une [étude de 2024](https://arxiv.org/abs/2410.13070) n\'a pas trouvé de gain constant.
+- **Paramètres de récupération :** commencez avec k=5–10 (chunks récupérés). Trop peu peut omettre du contexte, trop ajoute du bruit.
+- **Reclassement :** un cross-encoder comme [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) reclasse les chunks par pertinence.
+- **Recherche hybride :** ajoutez une recherche par mots-clés (BM25) à la recherche vectorielle pour retrouver noms, numéros d\'article et termes exacts.
+- Cette section est une information générale et non un conseil juridique. Vérifiez vos obligations avec votre délégué à la protection des données ou un avocat.
+- **Journalisez les accès pour pouvoir montrer qui a vu quoi. Pour des données personnelles ou des documents sensibles, la CNIL juge en général plus opportun et plus sûr un déploiement sur site ([questions-réponses de la CNIL](https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-s
+- **Rétention :** fixez une durée de conservation des journaux conforme à vos obligations. Ils contiennent des données personnelles : ne les gardez pas plus que nécessaire.
+- **Filtre des droits :** filtrez avant que le modèle voie le texte. Une consigne dans le prompt n\'est pas un contrôle d\'accès ([OWASP, bases vectorielles](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- Comment déployer la RAG d\'entreprise ?
+- **Trier et nettoyer les données :** supprimez doublons et anciennes versions et décidez qui peut voir quels documents.
+- **Pilote dans un service :** collectez de vraies questions avec réponses connues et mesurez la récupération.
+- **Choisir la construction :** une application comme [Open WebUI](https://docs.openwebui.com/features/knowledge/) ou [AnythingLLM](https://docs.anythingllm.com/introduction), ou votre code avec [LlamaIndex](https://docs.llamaindex.ai).
+- **Prévoir l\'exploitation :** budgétez matériel, électricité et temps pour la réindexation, les droits et l\'analyse des retours.
+- **Découpage sans méthode.** Une longueur fixe peut couper des phrases. Découpez d\'abord aux paragraphes et aux titres.
+- **Ignorer la qualité de récupération.** Testez avec de vrais employés avant un large déploiement. Si le bon passage n\'est pas retrouvé, le modèle ne peut pas répondre à partir de lui.
+- Il n\'y a pas de limite fixe. Cela dépend du matériel, de la base vectorielle et de la longueur des documents. Ce guide prévoit 10 000–100 000 documents. Mesurez le temps de recherche sur votre corpus.
+- Pour des documents multilingues ou français, bge-m3 (licence MIT). Pour l\'anglais, nomic-embed-text v1.5 ou bge-base-en-v1.5 ; all-MiniLM-L6-v2 est plus petit. OpenAI text-embedding-3-small est un service cloud : votre texte est envoyé à OpenAI. Après un changement de modèle, réindexez tout.
+- Oui, avec un contrôle d\'accès. Quand tous les composants sont sur vos serveurs, documents et questions ne sont pas envoyés à un fournisseur d\'IA externe. Cela ne suffit pas pour être conforme au RGPD ou à HIPAA : droits, journaux, durées de conservation et revue juridique restent nécessaires.
+- Le découpage à taille fixe coupe après un nombre de tokens, par exemple 512, et peut scinder des phrases. Le découpage sémantique coupe au changement de sujet. Il coûte plus de calcul et n\'est pas toujours meilleur : testez les deux sur vos documents.
+- Comment mesurer la qualité d\'une RAG ?
+- Métriques : retrieval@k (bon document dans les k premiers), réponse étayée par le texte récupéré, temps de réponse par rapport à votre objectif et satisfaction des utilisateurs. Testez avec des experts du domaine.
+- RAG ou fine-tuning pour les connaissances de l\'entreprise ?
+- Utilisez la RAG pour des faits qui changent, comme les politiques ou les contrats : vous mettez à jour l\'index, pas le modèle, et pouvez citer la source. Le fine-tuning modifie la façon dont un modèle écrit ou se comporte. Les deux se combinent.
+- La RAG empêche-t-elle les réponses fausses ?
+- Non. La RAG réduit le risque, mais le modèle peut mal lire un passage, et des fichiers anciens ou médiocres donnent de mauvaises réponses. Affichez les sources à chaque réponse et faites vérifier les plus importantes.
+- Faut-il toujours une nouvelle base vectorielle ?
+- Non. Si vous utilisez déjà PostgreSQL, l\'extension pgvector peut stocker les embeddings. De petits corpus tiennent aussi dans le stockage intégré d\'applications prêtes à l\'emploi. Une base dédiée aide quand les données et les utilisateurs augmentent.
+- [Comparatif des bases vectorielles](/fr/local-llms/best-vector-database-2026) -- Où sont stockés les embeddings.
+- [LLM locaux pour les équipes](/fr/local-llms/local-llm-setup-for-teams) -- Serveur partagé pour une équipe.
+- [Documentation LlamaIndex](https://docs.llamaindex.ai)
+- [Documentation Qdrant](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [CNIL : questions-réponses sur l\'IA générative](https://cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative)
+- [Fiche du modèle BAAI/bge-m3](https://huggingface.co/BAAI/bge-m3)
+- [Fiche nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG（検索拡張生成）を社内文書（規程、契約書、社内Wiki、研究論文）に適用します。ローカルLLMとRAGの構成なら、社内データをオンプレミスに保持でき、クエリごとのAPI料金がかからず、監査ログも自社で管理できます。
+- **企業RAGは、LLMを社内文書につなぐ仕組みです。システムが関連する箇所を検索し、LLMはその内容をもとに回答します。ローカルで運用すれば、文書は自社サーバーに残り、クエリごとのAPI料金はかからず、何をログに残すかも自社で決められます。**
+- 企業RAGは、規程、契約書、Wiki、研究論文などの社内文書に検索拡張生成を適用する仕組みです。ローカルで運用すれば内容は自社サーバーに残り、クエリごとのAPI料金はかからず、監査ログを自社で管理できます。
+- **規模の例：**このガイドは10,000～100,000ドキュメント、100～500ユーザーを想定します。ベンチマーク結果ではなく設計上の前提です。
+- **ローカルの利点：**Embedding、ベクトルDB、LLMがすべて自社サーバーで動けば、文書の本文は外部のAI事業者に送られません。
+- **権限が最優先：**利用者のアクセス権で検索結果を絞り込み、開けないファイルの内容が回答に出ないようにします。
+- **LLMは回答文を書くモデルです。RAGは先に社内文書を検索し、関連箇所をLLMに渡す方式です。**
+- 質問から検索を行い、適した箇所を取り出し、LLMが質問とその箇所をもとに回答します。出典を示すのが理想です。
+- **ドキュメント抽出：**ファイルサーバー、SharePoint、Jira、Confluenceから、各ファイルのアクセス権とともに取得。
+- **分割：**500～1,000トークン、重複10～20%から始め、Embeddingモデルの入力上限内に収めてテスト。
+- **Embedding：**bge-m3（多言語、日本語向き）やnomic-embed-text v1.5（英語）などのローカルモデルでベクトル化。
+- **更新：**変更ファイルを定期的に再インデックスし、削除ファイルは索引から除き、権限の変更も反映。
+- - **LLM：**最新のオープンウェイトモデル。例：[Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B)、約16GBメモリなら[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)。PromptQuorumはこの構成では未テストです。
+- - **Embedding：**ローカルの[bge-m3](https://huggingface.co/BAAI/bge-m3)（多言語）またはnomic-embed-text v1.5（英語）。クラウドサービスを使うと文書本文が送信されます。
+- - **ベクトルDB：**Qdrant、Milvus、Weaviate。PostgreSQLを運用中ならpgvectorも選択肢。
+- - **アクセス制御：**LDAP/ADのグループを各チャンクのメタデータに持たせ、検索時にフィルタ。
+- **分割戦略：**まず段落と見出しで分割します。セマンティック分割はコストが高く、[2024年の研究](https://arxiv.org/abs/2410.13070)では一貫した改善は見られませんでした。
+- **検索パラメータ：**k=5～10（取得チャンク数）から始めます。少なすぎると文脈が欠け、多すぎるとノイズが増えます。
+- **リランキング：**[bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3)などのクロスエンコーダで関連度順に並べ替えます。
+- **ハイブリッド検索：**ベクトル検索にキーワード検索（BM25）を加えると、固有名詞や条番号、正確な用語を拾えます。
+- この節は一般的な情報であり、法的助言ではありません。自社の義務は個人情報保護の担当者や弁護士に確認してください。
+- **誰が何を見たかを示せるよう、アクセスを記録します。経済産業省と総務省の「[AI事業者ガイドライン](https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02ryutsu20_04000019.html)」（第1.2版、2026年3月）は法的拘束力のない指針です。個人データを扱う場合は個人情報保護法の確認も必要です。**
+- **保持：**法的義務に合わせてログの保存期間を定めます。ログには個人データが含まれるため、必要以上に長く残さないでください。
+- **権限フィルタ：**LLMが本文を見る前に絞り込みます。プロンプトでの指示はアクセス制御になりません（[OWASPの解説](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)）。
+- **データの整理：**重複や旧版を除き、誰がどの文書を閲覧できるかを決めます。
+- **一部署で試行：**正解のわかる実際の質問を集め、検索精度を測ります。
+- **構築方法の選択：**[Open WebUI](https://docs.openwebui.com/features/knowledge/)や[AnythingLLM](https://docs.anythingllm.com/introduction)などの完成アプリか、[LlamaIndex](https://docs.llamaindex.ai)を使った自社開発。
+- **運用の計画：**再インデックス、権限変更、フィードバック確認にかかる機器、電力、工数を見込みます。
+- **無計画な分割。**固定長で切ると文が途切れます。まず段落と見出しで分割しましょう。
+- **検索品質を軽視。**全社展開の前に実際の社員でテストします。正しい箇所が検索されなければ、LLMはそこから答えられません。
+- 固定の上限はありません。ハードウェア、ベクトルDB、文書の長さによります。このガイドは10,000～100,000ドキュメントを想定しています。自社の文書で検索時間を測ってください。
+- 日本語や多言語の文書にはbge-m3（MITライセンス）。英語ならnomic-embed-text v1.5やbge-base-en-v1.5、より小型ならall-MiniLM-L6-v2。OpenAI text-embedding-3-smallはクラウドサービスで、本文がOpenAIに送られます。モデルを変えたら全件を再インデックスします。
+- はい、アクセス制御があれば使えます。全コンポーネントが自社サーバー上なら、文書と質問は外部のAI事業者に送られません。ただしそれだけでGDPRやHIPAA、個人情報保護法に準拠するわけではなく、権限、ログ、保存期間、法務確認が必要です。
+- 固定サイズ分割は512トークンなどの長さで切るため、文が途切れることがあります。セマンティック分割は話題の変わり目で分けます。計算コストが高く、常に優れるわけではないので、自社文書で両方を試してください。
+- 指標：retrieval@k（上位k件に正しい文書があるか）、回答が検索した本文に基づくか、自社目標に対する応答時間、利用者の満足度。正しい回答を判断できる担当者とテストします。
+- 社内知識にはRAGとファインチューニングのどちらを使うべきですか？
+- 規程や契約のように変わる事実にはRAGが向いています。モデルではなく索引を更新し、出典も示せます。ファインチューニングは文体や振る舞いを変える手法です。組み合わせることもできます。
+- いいえ。リスクは下がりますが、LLMが箇所を読み違えることはあり、古い文書や質の低い文書は悪い回答につながります。毎回出典を示し、重要な回答は人が確認してください。
+- いいえ。PostgreSQLを使っていれば拡張機能pgvectorにEmbeddingを保存できます。小規模なら市販・オープンソースのアプリに内蔵された保存機能でも足ります。データと利用者が増えたら専用DBが役立ちます。
+- [ベクトルデータベース比較](/ja/local-llms/best-vector-database-2026) -- Embeddingの保存先。
+- [チーム向けローカルLLM構築](/ja/local-llms/local-llm-setup-for-teams) -- 共有サーバーの作り方。
+- [LlamaIndex ドキュメント](https://docs.llamaindex.ai)
+- [Qdrant ドキュメント](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [総務省：AI事業者ガイドライン](https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02ryutsu20_04000019.html)
+- [BAAI/bge-m3 モデルカード](https://huggingface.co/BAAI/bge-m3)
+- [nomic-embed-text-v1.5 モデルカード](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG（检索增强生成）应用于企业文档：政策、合同、内部Wiki、研究论文。本地部署可将专有文档保留在企业内部，没有按查询收取的API费用，并可自行保存审计日志。
+- **企业RAG把LLM连接到公司文档：系统检索相关段落，模型据此回答。本地部署时，文档保留在自己的服务器上，没有按查询收取的API费用，记录哪些日志由您决定。**
+- 企业RAG将检索增强生成应用于内部文档——政策、合同、Wiki、研究论文——本地部署时内容保留在自己的服务器上，没有按查询收取的API费用，审计日志由您掌控。
+- **规模示例：**本指南按10,000-100,000份文档、100-500名用户规划。这是设计假设，不是基准测试结果。
+- **本地优势：**如果嵌入、向量数据库和模型都运行在自己的服务器上，文档文本不会发送给外部AI服务商。
+- **权限优先：**按每位用户的访问权限过滤检索结果，避免任何人从无权打开的文件中得到回答。
+- **LLM是撰写回答的模型。RAG是先查阅您的文档、再把相关段落交给模型的方法。**
+- 问题被转成检索，取回最相关的段落，模型根据问题和这些段落作答，最好同时给出出处。
+- **提取文档：**从文件服务器、SharePoint、Jira或Confluence提取，并带上每个文件的访问权限。
+- **分块：**先用500-1,000个token、10-20%重叠，不超过嵌入模型的输入上限，再进行测试。
+- **嵌入：**用本地模型转换为向量，例如bge-m3（多语言，适合中文）或nomic-embed-text v1.5（英文）。
+- **刷新：**定期重新索引已修改文件，从索引中删除已移除文件，并同步权限变更。
+- - **LLM：**较新的开放权重模型，例如[Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B)，约16GB内存可用[gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b)。PromptQuorum尚未在此架构中测试。
+- - **嵌入：**本地[bge-m3](https://huggingface.co/BAAI/bge-m3)（多语言）或nomic-embed-text v1.5（英文）。云端嵌入服务会收到文档文本。
+- - **向量DB：**Qdrant、Milvus或Weaviate；已运行PostgreSQL时也可用pgvector。
+- - **访问控制：**将LDAP/AD组作为元数据写入每个块，查询时用作过滤条件。
+- **分块策略：**先按段落和标题切分。语义分块成本更高，[2024年的一项研究](https://arxiv.org/abs/2410.13070)未发现稳定的提升。
+- **检索参数：**从k=5-10（检索块数）开始。过少会缺上下文，过多会引入噪声。
+- **重排序：**用[bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3)等交叉编码器按相关性重新排序。
+- **混合检索：**在向量检索之外加入关键词检索（BM25），便于找到名称、条款编号和精确术语。
+- 本节为一般性信息，不构成法律意见。请与数据保护负责人或律师确认贵公司的义务。
+- **记录访问情况，以便说明谁看过什么。处理个人信息或重要数据时，《个人信息保护法》和《数据安全法》（2021年）可能适用，向境外传输数据另有要求；本地运行本身并不代表合规。**
+- **保留：**按法律义务确定日志保存期限。日志含个人信息，不要超过必要时间保存。
+- **权限过滤：**在模型看到文本之前过滤。提示词里的指令不是访问控制（[OWASP关于向量库的说明](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)）。
+- **整理清洗数据：**去除重复和旧版本，确定谁可以查看哪些文档。
+- **先在一个部门试点：**收集有标准答案的真实问题，用来衡量检索效果。
+- **选择构建方式：**使用[Open WebUI](https://docs.openwebui.com/features/knowledge/)或[AnythingLLM](https://docs.anythingllm.com/introduction)等现成应用，或用[LlamaIndex](https://docs.llamaindex.ai)自行开发。
+- **规划运维：**为重新索引、权限变更和反馈处理预留硬件、电力和人力。
+- **随意分块。**按固定长度切分可能切断句子。应先按段落和标题切分。
+- **忽视检索质量。**大范围推广前请真实员工测试。如果没检索到正确段落，模型就无法据此回答。
+- 没有固定上限，取决于硬件、向量数据库和文档长度。本指南按10,000-100,000份文档规划。请用自己的文档集测量检索时间。
+- 中文或多语言文档用bge-m3（MIT许可）。英文可用nomic-embed-text v1.5或bge-base-en-v1.5，all-MiniLM-L6-v2更小。OpenAI text-embedding-3-small是云服务，文本会发送给OpenAI。更换模型后要全部重新索引。
+- 可以，前提是有访问控制。所有组件都在自己的服务器上时，文档和问题不会发给外部AI服务商。但这本身并不代表符合GDPR、HIPAA或《个人信息保护法》，仍需权限、日志、保存期限和法律审查。
+- 固定大小分块按设定的token数（如512）切分，可能切断句子。语义分块在话题变化处切分。它计算成本更高，也并非总是更好，请在自己的文档上对比测试。
+- 指标：retrieval@k（前k个结果中是否有正确文档）、回答是否有检索内容支撑、相对自定目标的响应时间、用户满意度。请与能判断正确答案的业务专家一起测试。
+- 政策、合同等会变化的事实适合用RAG：更新索引即可，无需改模型，还能给出出处。微调改变的是模型的写作方式或行为。两者可以结合。
+- 不会。RAG能降低风险，但模型仍可能读错段落，过时或质量差的文件也会带来差的回答。每次回答都应显示出处，重要内容由人核对。
+- 不一定。已经使用PostgreSQL时，可用pgvector扩展保存嵌入。小规模资料也可用现成应用内置的存储。数据和用户增多后，专用向量数据库更合适。
+- [向量数据库对比](/zh/local-llms/best-vector-database-2026) -- 嵌入存放在哪里。
+- [团队本地LLM部署](/zh/local-llms/local-llm-setup-for-teams) -- 团队共享服务器。
+- [LlamaIndex文档](https://docs.llamaindex.ai)
+- [Qdrant文档](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [BAAI/bge-m3模型卡](https://huggingface.co/BAAI/bge-m3)
+- [nomic-embed-text-v1.5模型卡](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
+- RAG(검색 증강 생성)를 기업 문서(정책, 계약서, 내부 위키, 연구 논문)에 적용합니다. 로컬 구성은 독점 문서를 사내에 유지하고, 쿼리당 API 요금이 없으며, 감사 로그를 직접 관리할 수 있습니다.
+- **기업용 RAG는 LLM을 회사 문서에 연결합니다. 시스템이 관련 구절을 검색하고 모델은 이를 바탕으로 답변합니다. 로컬에서 운영하면 문서는 자체 서버에 남고, 쿼리당 API 요금이 없으며, 무엇을 기록할지 직접 정할 수 있습니다.**
+- 기업용 RAG는 정책, 계약서, 위키, 연구 논문 같은 내부 문서에 검색 증강 생성을 적용합니다. 로컬에서 운영하면 내용이 자체 서버에 남고, 쿼리당 API 요금이 없으며, 감사 로그를 직접 통제합니다.
+- **규모 예시:** 이 가이드는 문서 1만~10만 건, 사용자 100~500명을 가정합니다. 벤치마크 결과가 아니라 설계상의 전제입니다.
+- **로컬 환경의 장점:** 임베딩, 벡터 DB, 모델이 모두 자체 서버에서 실행되면 문서 본문이 외부 AI 업체로 전송되지 않습니다.
+- **권한이 우선입니다:** 사용자별 접근 권한으로 검색을 제한하여, 열 수 없는 파일의 내용이 답변에 나오지 않게 합니다.
+- **LLM은 답변을 작성하는 모델입니다. RAG는 먼저 문서를 찾아 관련 구절을 모델에 전달하는 방식입니다.**
+- 질문으로 검색을 하고 가장 알맞은 구절을 가져온 뒤, 모델이 질문과 그 구절로 답합니다. 출처를 함께 보여주는 것이 좋습니다.
+- **문서 추출:** 파일 서버, SharePoint, Jira, Confluence에서 파일별 접근 권한과 함께 가져옵니다.
+- **청킹:** 500~1,000 토큰, 중첩 10~20%로 시작하고 임베딩 모델의 입력 한도 안에서 테스트합니다.
+- **임베딩:** bge-m3(다국어, 한국어 가능)나 nomic-embed-text v1.5(영어) 같은 로컬 모델로 벡터화합니다.
+- **갱신:** 변경 파일은 다시 색인하고, 삭제 파일은 색인에서 지우며, 권한 변경을 동기화합니다.
+- - **LLM:** 최신 오픈 웨이트 모델, 예: [Qwen3.6-27B](https://huggingface.co/Qwen/Qwen3.6-27B), 약 16GB 메모리라면 [gpt-oss-20b](https://huggingface.co/openai/gpt-oss-20b). PromptQuorum은 이 구성에서 테스트하지 않았습니다.
+- - **임베딩:** 로컬 [bge-m3](https://huggingface.co/BAAI/bge-m3)(다국어) 또는 nomic-embed-text v1.5(영어). 클라우드 서비스를 쓰면 문서 본문이 전송됩니다.
+- - **벡터 DB:** Qdrant, Milvus, Weaviate. 이미 PostgreSQL을 운영한다면 pgvector도 선택지입니다.
+- - **접근 제어:** LDAP/AD 그룹을 각 청크의 메타데이터로 저장하고 검색 시 필터로 적용합니다.
+- **청킹 전략:** 먼저 문단과 제목 단위로 나눕니다. 의미 단위 청킹은 비용이 더 들며, [2024년 연구](https://arxiv.org/abs/2410.13070)에서는 일관된 향상이 확인되지 않았습니다.
+- **검색 파라미터:** k=5~10(검색 청크 수)에서 시작합니다. 너무 적으면 문맥이 빠지고 너무 많으면 노이즈가 늘어납니다.
+- **리랭킹:** [bge-reranker-v2-m3](https://huggingface.co/BAAI/bge-reranker-v2-m3) 같은 크로스 인코더로 관련도 순으로 다시 정렬합니다.
+- **하이브리드 검색:** 벡터 검색에 키워드 검색(BM25)을 더하면 이름, 조항 번호, 정확한 용어를 찾기 쉽습니다.
+- 이 절은 일반 정보이며 법률 자문이 아닙니다. 의무 사항은 개인정보 보호 책임자나 변호사와 확인하십시오.
+- **누가 무엇을 열람했는지 보여줄 수 있도록 접근을 기록합니다. 개인정보가 포함되면 개인정보 보호법(PIPA)을 확인해야 합니다:**
+- **보존:** 법적 의무에 맞는 로그 보존 기간을 정합니다. 로그에는 개인정보가 있으므로 필요 이상 보관하지 마십시오.
+- **권한 필터:** 모델이 본문을 보기 전에 걸러야 합니다. 프롬프트 지시는 접근 제어가 아닙니다([OWASP 벡터 저장소 설명](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)).
+- **데이터 정리:** 중복과 이전 버전을 제거하고 누가 어떤 문서를 볼 수 있는지 정합니다.
+- **한 부서에서 시범 운영:** 정답을 아는 실제 질문을 모아 검색 성능을 측정합니다.
+- **구축 방식 선택:** [Open WebUI](https://docs.openwebui.com/features/knowledge/)나 [AnythingLLM](https://docs.anythingllm.com/introduction) 같은 완성형 앱, 또는 [LlamaIndex](https://docs.llamaindex.ai)를 이용한 자체 개발.
+- **운영 계획:** 재색인, 권한 변경, 피드백 검토에 필요한 장비, 전력, 인력을 잡습니다.
+- **무계획한 청킹.** 고정 길이로 자르면 문장이 끊길 수 있습니다. 먼저 문단과 제목 단위로 나누십시오.
+- **검색 품질 무시.** 전사 도입 전에 실제 직원과 테스트하십시오. 올바른 구절이 검색되지 않으면 모델은 그 내용으로 답할 수 없습니다.
+- 정해진 한도는 없습니다. 하드웨어, 벡터 데이터베이스, 문서 길이에 따라 달라집니다. 이 가이드는 1만~10만 건을 가정합니다. 자체 문서로 검색 시간을 측정하십시오.
+- 한국어 및 다국어 문서에는 bge-m3(MIT 라이선스)를 씁니다. 영어는 nomic-embed-text v1.5 또는 bge-base-en-v1.5, 더 작은 모델은 all-MiniLM-L6-v2입니다. OpenAI text-embedding-3-small은 클라우드 서비스라 본문이 OpenAI로 전송됩니다. 모델을 바꾸면 전체를 다시 색인하십시오.
+- 네, 접근 제어가 있으면 가능합니다. 모든 구성 요소가 자체 서버에 있으면 문서와 질문이 외부 AI 업체로 전송되지 않습니다. 그러나 이것만으로 PIPA, GDPR, HIPAA를 준수하게 되는 것은 아니며 권한, 로그, 보존 기간, 법률 검토가 필요합니다.
+- 고정 크기 청킹은 512 토큰처럼 정해진 길이에서 잘라 문장이 끊길 수 있습니다. 의미 단위 청킹은 주제가 바뀌는 곳에서 나눕니다. 계산 비용이 더 들고 항상 낫지는 않으므로 자체 문서로 둘 다 시험하십시오.
+- 지표: retrieval@k(상위 k개에 올바른 문서가 있는지), 답변이 검색된 본문에 근거하는지, 자체 목표 대비 응답 시간, 사용자 만족도. 정답을 판단할 수 있는 현업 전문가와 테스트하십시오.
+- 회사 지식에는 RAG와 파인튜닝 중 무엇을 써야 합니까?
+- 정책이나 계약처럼 바뀌는 사실에는 RAG가 적합합니다. 모델이 아니라 색인을 갱신하고 출처를 보여줄 수 있습니다. 파인튜닝은 모델의 글쓰기 방식이나 행동을 바꿉니다. 둘을 함께 쓸 수도 있습니다.
+- 아닙니다. 위험은 줄지만 모델이 구절을 잘못 읽을 수 있고, 오래되거나 품질이 낮은 파일은 나쁜 답변을 만듭니다. 답변마다 출처를 표시하고 중요한 내용은 사람이 확인하십시오.
+- 아닙니다. 이미 PostgreSQL을 쓴다면 pgvector 확장으로 임베딩을 저장할 수 있습니다. 작은 자료는 완성형 앱의 내장 저장소로도 충분합니다. 데이터와 사용자가 늘면 전용 DB가 유용합니다.
+- [벡터 데이터베이스 비교](/ko/local-llms/best-vector-database-2026) -- 임베딩을 저장하는 곳.
+- [팀을 위한 로컬 LLM 구축](/ko/local-llms/local-llm-setup-for-teams) -- 팀 공유 서버.
+- [LlamaIndex 문서](https://docs.llamaindex.ai)
+- [Qdrant 문서](https://qdrant.tech/documentation/)
+- [Is Semantic Chunking Worth the Computational Cost?](https://arxiv.org/abs/2410.13070) -- arXiv
+- [OWASP LLM08: Vector and Embedding Weaknesses](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/)
+- [BAAI/bge-m3 모델 카드](https://huggingface.co/BAAI/bge-m3)
+- [nomic-embed-text-v1.5 모델 카드](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5)
