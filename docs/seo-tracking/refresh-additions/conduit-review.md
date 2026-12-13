@@ -1,0 +1,423 @@
+
+## 2026-12-13 (vs origin/main)
+- Conduit is an open-source iPhone and Android app that connects to a self-hosted Open WebUI server and, since version 4.0, also to OpenAI-compatible endpoints, Ollama, OpenRouter, LibreChat and Hermes agents. This review is based on the maker's [website](https://conduit.mobile), the [App Store](https
+- **Conduit is an open-source client for your own Open WebUI server, model endpoints or Hermes agent, on iPhone and Android (version 4.3.4, 8 December 2026) and, as Conduit Desktop, on macOS, Windows and Linux (0.2.3).** It is licensed GPL-3.0, free on Google Play and a paid download on the App Store,
+- Android: free on Google Play. iPhone and iPad: a paid App Store download, $3.99 in the US on 13 December 2026.
+- Conduit and Hermes Agent on Android and iPhone
+- Maintenance: app version 4.3.4 was released on 8 December 2026, desktop 0.2.3 on 9 December, and the last GitHub push was on 12 December 2026, so no stale-project warning applies.
+- Maker: an individual developer. The Google Play listing shows the name Tunap Paul and the country India; no company is named.
+- This review is based on the maker's website, the store listings, the privacy policy and the GitHub repository. PromptQuorum has not installed, run or benchmarked the app, so speed, voice quality and reliability are not assessed.
+- **Conduit is a store download for iPhone, iPad and Android; Android APKs and the desktop installers are attached to GitHub Releases.**
+- [Conduit on the App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), paid, $3.99 on the US storefront
+- [Conduit on Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), free
+- macOS, Windows, Linux installers on [GitHub Releases](https://github.com/cogwheel0/conduit/releases)
+- [GitHub](https://github.com/cogwheel0/conduit), GPL-3.0; [releases](https://github.com/cogwheel0/conduit/releases) carry Android APKs
+- App version reviewed: 4.3.4 (GitHub and Google Play, 8 December 2026); the App Store listed 4.3.2 (23 November 2026, 126.7 MB). The website states there is no subscription, premium tier or account with the developer; the iOS app is a one-time paid download. Prices vary by storefront.
+- Your Open WebUI (0.14.0), LibreChat 0.8.8+ (beta) or Hermes server, reachable from the phone
+- macOS 14+ on Apple silicon; Windows 10+ (x64); Linux x86_64 (.deb or .rpm)
+- **Away from home.** Optional built-in Tailscale (off by default), for reaching a server on your own tailnet.
+- **Notifications and accounts.** Optional end-to-end encrypted push for Open WebUI and Hermes, several accounts side by side, and on-device web search for direct models that have none.
+- Conduit and Hermes Agent on Android and iPhone
+- **Conduit connects to a Hermes Agent server that you host, on both Android and iPhone; the [setup guide](https://conduit.mobile/docs/hermes/) describes two modes.**
+- **Responses API.** Choose Hermes Agent, enter the server address with its port (the guide's example is `http://192.168.1.10:8642`) and paste the server's `API_SERVER_KEY`.
+- **Desktop Gateway.** Sign in as a Hermes user and pick a profile; give the gateway a fixed `HERMES_DASHBOARD_BASIC_AUTH_SECRET` value, because without one a restart ends the Conduit session.
+- **Push.** Notifications need the Conduit push plugin on the server and Hermes 0.21.2 or newer.
+- **Away from home.** Expect a confirmation prompt for unencrypted `http://` addresses beyond your local network; HTTPS or a VPN such as Tailscale avoids it.
+- **The privacy policy, effective 12 November 2026, says the app operates no backend that receives your content and includes no third-party analytics or advertising SDKs.** Messages, files, images and voice input go straight from the device to the server or provider you chose; credentials sit in the i
+- With on-device search enabled, a direct model's queries travel from your phone to public search engines, trying DuckDuckGo first unless you choose another.
+- **Price.** The App Store charges a one-time price while Google Play and GitHub offer the Android app free; in-app purchases were not checked.
+- **Desktop apps.** Version 0.2.3 is released; according to the project, its Windows setup file still lacks a code signature.
+- **Maker identity.** The Google Play listing gives a name and the country India; the privacy policy and website name no company or address.
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319)
+- Client for Hermes Agent, per its App Store listing
+- On 13 December 2026 the App Store showed $3.99 in the United States, £3.99 in the UK, 3,99 € in Germany, Spain and France, ¥600 in Japan, ₩6,600 in South Korea, R$ 24,90 in Brazil, SAR 17.99 in Saudi Arabia and AED 14.99 in the UAE; the app did not appear in the mainland China storefront. Google Pla
+- Is there a Mac or desktop version?
+- Yes. Conduit Desktop is on [GitHub Releases](https://github.com/cogwheel0/conduit/releases) for macOS 14 or later on Apple silicon (signed and notarized), Windows 10 or later on x64 (installer not code-signed yet) and Linux x86_64. Version 0.2.3 is dated 9 December 2026.
+- The README lists 14 locales, and the App Store lists the same number: English, German, Spanish, French, Italian, Japanese, Korean, Dutch, Russian, Simplified and Traditional Chinese, Czech, Slovak and Polish.
+- On Android, yes: Google Play lists it free and GitHub Releases attaches APKs, including a build without Google services. On iPhone and iPad it is a paid App Store download. The source code is GPL-3.0.
+- Is Conduit the same app as Hermes Conduit?
+- No. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) is a separate, free client for Hermes by Long Cheung Ho; its App Store listing names iPhone, iPad, Mac and Apple Watch. This review covers Conduit by cogwheel, listed as \"Conduit: Open WebUI & AI\".
+- Conduit or Hermex for a Hermes agent?
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) is a free, MIT-licensed client for Hermes Agent on iPhone and iPad. Conduit also covers Android and desktop and connects to Open WebUI, LibreChat and direct providers. PromptQuorum has not tested either app.
+- Conduit is an actively updated, open-source way to reach a self-hosted Open WebUI server, a Hermes agent or a direct model endpoint from a phone or desktop, with sign-in paths suited to reverse-proxy setups. Its performance is untested here and the maker is an individual. It suits people who already
+- [Conduit website](https://conduit.mobile): features, platforms, pricing statement and FAQ.
+- [Conduit on the App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287): price per storefront, version, size, languages and privacy label.
+- [Conduit on Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit): price, update date, download band and developer details.
+- [Conduit on GitHub](https://github.com/cogwheel0/conduit): README, licence file, releases and commits.
+- [Conduit privacy policy](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md): data flow, push relay and permissions, effective 12 November 2026.
+- [Conduit Hermes setup guide](https://conduit.mobile/docs/hermes/): connection modes and push requirements.
+- [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) and [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) App Store listings: platforms, price and developer.
+- Conduit ist eine Open-Source-App für iPhone und Android, die sich mit einem selbst gehosteten Open-WebUI-Server verbindet und seit Version 4.0 auch mit OpenAI-kompatiblen Endpunkten, Ollama, OpenRouter, LibreChat und Hermes-Agenten. Diese Rezension stützt sich auf die [Website](https://conduit.mobil
+- **Conduit ist ein Open-Source-Client für Ihren eigenen Open-WebUI-Server, Modell-Endpunkte oder Hermes-Agenten, auf iPhone und Android (Version 4.3.4, 8. Dezember 2026) sowie als Conduit Desktop auf macOS, Windows und Linux (0.2.3).** Die App steht unter der GPL-3.0, ist bei Google Play kostenlos un
+- Android: bei Google Play kostenlos. iPhone und iPad: kostenpflichtiger Download, 3,99 € im deutschen App Store (13. Dezember 2026).
+- Conduit mit Hermes Agent unter Android und iPhone
+- Pflege: App-Version 4.3.4 erschien am 8. Dezember 2026, Desktop 0.2.3 am 9. Dezember, der letzte GitHub-Push war am 12. Dezember 2026; ein Warnhinweis für veraltete Projekte entfällt daher.
+- Entwickler: eine Einzelperson. Der Google-Play-Eintrag nennt den Namen Tunap Paul und das Land Indien, aber kein Unternehmen.
+- Diese Rezension stützt sich auf die Website des Entwicklers, die Store-Einträge, die Datenschutzerklärung und das GitHub-Repository. PromptQuorum hat die App nicht installiert, ausgeführt oder gemessen; Geschwindigkeit, Sprachqualität und Zuverlässigkeit sind daher nicht bewertet.
+- **Conduit ist ein Store-Download für iPhone, iPad und Android; Android-APKs und die Desktop-Installer hängen an den GitHub-Releases.**
+- [Conduit im App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), kostenpflichtig, 3,99 € im deutschen App Store
+- [Conduit bei Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), kostenlos
+- Installer für macOS, Windows, Linux bei [GitHub Releases](https://github.com/cogwheel0/conduit/releases)
+- [GitHub](https://github.com/cogwheel0/conduit), GPL-3.0; die [Releases](https://github.com/cogwheel0/conduit/releases) enthalten Android-APKs
+- Geprüfte App-Version: 4.3.4 (GitHub und Google Play, 8. Dezember 2026); der App Store führte 4.3.2 (23. November 2026, 126,7 MB). Laut Website gibt es beim Entwickler weder Abo noch Premium-Stufe noch Konto; die iOS-App ist ein einmaliger Kauf. Preise unterscheiden sich je nach Store.
+- Eigenes Open WebUI (0.14.0), LibreChat ab 0.8.8 (Beta) oder Hermes-Server, vom Telefon erreichbar
+- macOS 14+ (Apple Silicon); Windows 10+ (x64); Linux x86_64 (.deb oder .rpm)
+- **Unterwegs.** Optional integriertes Tailscale (standardmäßig aus), um einen Server im eigenen Tailnet zu erreichen.
+- **Benachrichtigungen und Konten.** Optionale Ende-zu-Ende-verschlüsselte Push-Nachrichten für Open WebUI und Hermes, mehrere Konten nebeneinander und Websuche auf dem Gerät für direkte Modelle ohne eigene Suche.
+- Conduit mit Hermes Agent unter Android und iPhone
+- **Conduit verbindet sich unter Android und iPhone mit einem selbst gehosteten Hermes-Agent-Server; die [Anleitung](https://conduit.mobile/docs/hermes/) beschreibt zwei Modi.**
+- **Responses API.** Wählen Sie Hermes Agent, geben Sie die Serveradresse mit Port ein (Beispiel der Anleitung: `http://192.168.1.10:8642`) und fügen Sie den `API_SERVER_KEY` des Servers ein.
+- **Desktop Gateway.** Melden Sie sich als Hermes-Nutzer an und wählen Sie ein Profil; setzen Sie `HERMES_DASHBOARD_BASIC_AUTH_SECRET` auf dem Gateway, sonst meldet jeder Neustart Conduit ab.
+- **Push.** Benachrichtigungen brauchen das Conduit-Push-Plugin auf dem Server und Hermes 0.21.2 oder neuer.
+- **Unterwegs.** Vor unverschlüsseltem `http://` außerhalb des lokalen Netzes fragt die App nach; nutzen Sie HTTPS oder ein privates Netz wie Tailscale.
+- **Die Datenschutzerklärung, gültig ab 12. November 2026, sagt, dass die App kein Backend betreibt, das Ihre Inhalte erhält, und keine Analyse- oder Werbe-SDKs von Drittanbietern enthält.** Nachrichten, Dateien, Bilder und Spracheingaben gehen direkt vom Gerät an den gewählten Server oder Anbieter; Z
+- Wenn Sie die Websuche auf dem Gerät für ein direktes Modell einschalten, gehen die Suchanfragen vom Telefon an eine öffentliche Suchmaschine (standardmäßig zuerst DuckDuckGo).
+- **Preis.** Der App Store verlangt einen einmaligen Preis, während Google Play und GitHub die Android-App kostenlos anbieten; In-App-Käufe wurden nicht geprüft.
+- **Desktop-Apps.** Version 0.2.3 ist veröffentlicht; der Windows-Installer ist laut Projekt noch nicht code-signiert.
+- **Identität des Entwicklers.** Der Google-Play-Eintrag nennt einen Namen und das Land Indien; Datenschutzerklärung und Website nennen weder Unternehmen noch Adresse.
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319)
+- Client für Hermes Agent, laut App-Store-Eintrag
+- Am 13. Dezember 2026 zeigte der App Store 3,99 € in Deutschland, Spanien und Frankreich, 3,99 $ in den USA, 3,99 £ im Vereinigten Königreich, ¥600 in Japan, ₩6.600 in Südkorea, R$ 24,90 in Brasilien, 17,99 SAR in Saudi-Arabien und 14,99 AED in den VAE; im Store für Festlandchina war die App nicht au
+- Gibt es eine Mac- oder Desktop-Version?
+- Ja. Conduit Desktop liegt bei [GitHub Releases](https://github.com/cogwheel0/conduit/releases) für macOS 14 oder neuer auf Apple Silicon (signiert und notarisiert), Windows 10 oder neuer auf x64 (Installer noch nicht code-signiert) und Linux x86_64. Version 0.2.3 ist vom 9. Dezember 2026.
+- Die README nennt 14 Sprachvarianten, der App Store ebenso viele: Englisch, Deutsch, Spanisch, Französisch, Italienisch, Japanisch, Koreanisch, Niederländisch, Russisch, vereinfachtes und traditionelles Chinesisch, Tschechisch, Slowakisch und Polnisch.
+- Unter Android ja: Google Play führt die App kostenlos, und die GitHub-Releases enthalten APKs, darunter einen Build ohne Google-Dienste. Auf iPhone und iPad ist es ein kostenpflichtiger Download. Der Quellcode steht unter der GPL-3.0.
+- Ist Conduit dieselbe App wie Hermes Conduit?
+- Nein. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) ist ein eigener, kostenloser Hermes-Client von Long Cheung Ho; der App-Store-Eintrag nennt iPhone, iPad, Mac und Apple Watch. Diese Rezension behandelt Conduit von cogwheel, gelistet als „Conduit: Open WebUI & AI“.
+- Conduit oder Hermex für einen Hermes-Agenten?
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) ist ein kostenloser Client unter MIT-Lizenz für Hermes Agent auf iPhone und iPad. Conduit läuft zusätzlich unter Android und auf dem Desktop und verbindet auch Open WebUI, LibreChat und direkte Anbieter. PromptQuorum hat keine der beiden Ap
+- Conduit ist ein aktiv gepflegter Open-Source-Weg, von Telefon oder Desktop auf einen selbst gehosteten Open-WebUI-Server, einen Hermes-Agenten oder einen direkten Modell-Endpunkt zuzugreifen, mit Anmeldewegen für Reverse-Proxy-Setups. Die Leistung ist hier ungetestet, und dahinter steht eine Einzelp
+- [Conduit-Website](https://conduit.mobile): Funktionen, Plattformen, Preisangabe und FAQ.
+- [Conduit im App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287): Preise je Store, Version, Größe, Sprachen und Datenschutzlabel.
+- [Conduit bei Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit): Preis, Aktualisierungsdatum, Downloadklasse und Entwicklerangaben.
+- [Conduit auf GitHub](https://github.com/cogwheel0/conduit): README, Lizenzdatei, Releases und Commits.
+- [Datenschutzerklärung](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md): Datenfluss, Push-Relay und Berechtigungen, gültig ab 12. November 2026.
+- [Hermes-Anleitung von Conduit](https://conduit.mobile/docs/hermes/): Verbindungsmodi und Push-Voraussetzungen.
+- App-Store-Einträge zu [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) und [Hermex](https://apps.apple.com/us/app/hermex/id6767006319): Plattformen, Preis und Entwickler.
+- Conduit es una app de código abierto para iPhone y Android que se conecta a un servidor Open WebUI autoalojado y, desde la versión 4.0, también a endpoints compatibles con OpenAI, Ollama, OpenRouter, LibreChat y agentes Hermes. Esta reseña se basa en el [sitio web](https://conduit.mobile) del desarr
+- **Conduit es un cliente de código abierto para tu propio servidor Open WebUI, endpoints de modelos o agente Hermes, en iPhone y Android (versión 4.3.4, 8 de diciembre de 2026) y, como Conduit Desktop, en macOS, Windows y Linux (0.2.3).** Tiene licencia GPL-3.0, es gratis en Google Play y de pago en 
+- Android: gratis en Google Play. iPhone y iPad: descarga de pago, 3,99 € en la tienda de España (13 de diciembre de 2026).
+- Conduit y Hermes Agent en Android y iPhone
+- Mantenimiento: la versión 4.3.4 salió el 8 de diciembre de 2026, el escritorio 0.2.3 el 9 de diciembre y el último push en GitHub fue el 12 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.
+- Desarrollador: una persona a título individual. La ficha de Google Play muestra el nombre Tunap Paul y el país India; no nombra ninguna empresa.
+- Esta reseña se basa en el sitio del desarrollador, las fichas de las tiendas, la política de privacidad y el repositorio de GitHub. PromptQuorum no ha instalado, ejecutado ni medido la app, por lo que no se evalúan velocidad, calidad de voz ni fiabilidad.
+- **Conduit se descarga en las tiendas para iPhone, iPad y Android; los APK de Android y los instaladores de escritorio están en GitHub Releases.**
+- [Conduit en la App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), de pago, 3,99 € en España
+- [Conduit en Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), gratis
+- Instaladores para macOS, Windows y Linux en [GitHub Releases](https://github.com/cogwheel0/conduit/releases)
+- [GitHub](https://github.com/cogwheel0/conduit), GPL-3.0; las [releases](https://github.com/cogwheel0/conduit/releases) incluyen APK de Android
+- Versión de la app reseñada: 4.3.4 (GitHub y Google Play, 8 de diciembre de 2026); la App Store mostraba la 4.3.2 (23 de noviembre de 2026, 126.7 MB). El sitio indica que no hay suscripción, nivel premium ni cuenta con el desarrollador; en iOS se paga una sola vez. Los precios varían según la tienda.
+- Tu Open WebUI (0.14.0), LibreChat 0.8.8+ (beta) o servidor Hermes, accesible desde el móvil
+- macOS 14+ (Apple Silicon); Windows 10+ (x64); Linux x86_64 (.deb o .rpm)
+- **Fuera de casa.** Tailscale integrado opcional (desactivado por defecto) para llegar a un servidor de tu propia tailnet.
+- **Notificaciones y cuentas.** Push opcional cifrado de extremo a extremo para Open WebUI y Hermes, varias cuentas a la vez y búsqueda web desde el dispositivo para modelos directos sin búsqueda propia.
+- Conduit y Hermes Agent en Android y iPhone
+- **Conduit se conecta desde Android y iPhone a un servidor Hermes Agent que tú alojas; la [guía](https://conduit.mobile/docs/hermes/) describe dos modos.**
+- **Responses API.** Elige Hermes Agent, escribe la dirección del servidor con su puerto (el ejemplo de la guía es `http://192.168.1.10:8642`) y pega el `API_SERVER_KEY` del servidor.
+- **Desktop Gateway.** Inicia sesión como usuario de Hermes y elige un perfil; define `HERMES_DASHBOARD_BASIC_AUTH_SECRET` en el gateway o cada reinicio cerrará la sesión de Conduit.
+- **Push.** Las notificaciones requieren el plugin push de Conduit en el servidor y Hermes 0.21.2 o posterior.
+- **Fuera de casa.** La app avisa antes de enviar por `http://` sin cifrar fuera de tu red local; usa HTTPS o una red privada como Tailscale.
+- **La política de privacidad, en vigor desde el 12 de noviembre de 2026, dice que la app no opera ningún backend que reciba tu contenido y que no incluye SDK de analítica ni de publicidad de terceros.** Los mensajes, archivos, imágenes y entradas de voz van directamente del dispositivo al servidor o 
+- Si activas la búsqueda web desde el dispositivo en un modelo directo, las consultas salen de tu móvil hacia un buscador público (por defecto, primero DuckDuckGo).
+- **Precio.** La App Store cobra un pago único, mientras Google Play y GitHub ofrecen la app de Android gratis; no se han comprobado compras dentro de la app.
+- **Apps de escritorio.** La versión 0.2.3 está publicada; según el proyecto, el instalador de Windows aún no está firmado.
+- **Identidad del desarrollador.** La ficha de Google Play da un nombre y el país India; la política de privacidad y el sitio no nombran empresa ni dirección.
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319)
+- Cliente para Hermes Agent, según su ficha de App Store
+- El 13 de diciembre de 2026 la App Store mostraba 3,99 € en España, Alemania y Francia, 3,99 $ en Estados Unidos, 3,99 £ en el Reino Unido, ¥600 en Japón, ₩6,600 en Corea del Sur, R$ 24,90 en Brasil, 17,99 SAR en Arabia Saudí y 14,99 AED en los EAU; la app no aparecía en la tienda de China continenta
+- ¿Hay una versión para Mac o de escritorio?
+- Sí. Conduit Desktop está en [GitHub Releases](https://github.com/cogwheel0/conduit/releases) para macOS 14 o posterior en Apple Silicon (firmada y notarizada), Windows 10 o posterior en x64 (instalador aún sin firma) y Linux x86_64. La versión 0.2.3 es del 9 de diciembre de 2026.
+- El README enumera 14 configuraciones regionales, y la App Store el mismo número: inglés, alemán, español, francés, italiano, japonés, coreano, neerlandés, ruso, chino simplificado y tradicional, checo, eslovaco y polaco.
+- En Android, sí: Google Play la lista gratis y GitHub Releases adjunta APK, incluida una compilación sin servicios de Google. En iPhone y iPad es una descarga de pago. El código fuente es GPL-3.0.
+- ¿Conduit es la misma app que Hermes Conduit?
+- No. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) es un cliente de Hermes distinto y gratuito, de Long Cheung Ho; su ficha nombra iPhone, iPad, Mac y Apple Watch. Esta reseña trata de Conduit de cogwheel, listada como «Conduit: Open WebUI & AI».
+- ¿Conduit o Hermex para un agente Hermes?
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) es un cliente gratuito con licencia MIT para Hermes Agent en iPhone y iPad. Conduit además funciona en Android y escritorio y conecta con Open WebUI, LibreChat y proveedores directos. PromptQuorum no ha probado ninguna de las dos.
+- Conduit es una forma de código abierto y con actualizaciones activas de llegar desde el móvil o el escritorio a un servidor Open WebUI autoalojado, un agente Hermes o un endpoint de modelo directo, con vías de inicio de sesión para configuraciones con proxy inverso. Aquí no se ha probado su rendimie
+- [Sitio web de Conduit](https://conduit.mobile): funciones, plataformas, precio y preguntas frecuentes.
+- [Conduit en la App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287): precio por tienda, versión, tamaño, idiomas y etiqueta de privacidad.
+- [Conduit en Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit): precio, fecha de actualización, rango de descargas y datos del desarrollador.
+- [Conduit en GitHub](https://github.com/cogwheel0/conduit): README, licencia, releases y commits.
+- [Política de privacidad](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md): flujo de datos, relé push y permisos, en vigor desde el 12 de noviembre de 2026.
+- [Guía de Hermes de Conduit](https://conduit.mobile/docs/hermes/): modos de conexión y requisitos push.
+- Fichas de [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) y [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) en la App Store: plataformas, precio y desarrollador.
+- Conduit est une appli open source pour iPhone et Android qui se connecte à un serveur Open WebUI auto-hébergé et, depuis la version 4.0, aussi à des points d’accès compatibles OpenAI, Ollama, OpenRouter, LibreChat et des agents Hermes. Ce test s’appuie sur le [site web](https://conduit.mobile) du dé
+- **Conduit est un client open source pour votre propre serveur Open WebUI, vos points d’accès de modèles ou votre agent Hermes, sur iPhone et Android (version 4.3.4, 8 décembre 2026) et, sous le nom Conduit Desktop, sur macOS, Windows et Linux (0.2.3).** Sous licence GPL-3.0, l’appli est gratuite sur
+- Android : gratuit sur Google Play. iPhone et iPad : téléchargement payant, 3,99 € sur le store français (13 décembre 2026).
+- Conduit et Hermes Agent sur Android et iPhone
+- Maintenance : la version 4.3.4 est sortie le 8 décembre 2026, la version bureau 0.2.3 le 9 décembre et le dernier push GitHub date du 12 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique.
+- Éditeur : un développeur individuel. La fiche Google Play affiche le nom Tunap Paul et le pays Inde, sans nommer de société.
+- Ce test s’appuie sur le site du développeur, les fiches des stores, la politique de confidentialité et le dépôt GitHub. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli ; la vitesse, la qualité vocale et la fiabilité ne sont donc pas évaluées.
+- **Conduit se télécharge sur les stores pour iPhone, iPad et Android ; les APK Android et les installeurs bureau sont joints aux GitHub Releases.**
+- [Conduit sur l’App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), payant, 3,99 € en France
+- [Conduit sur Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), gratuit
+- Installeurs macOS, Windows, Linux sur [GitHub Releases](https://github.com/cogwheel0/conduit/releases)
+- [GitHub](https://github.com/cogwheel0/conduit), GPL-3.0 ; les [releases](https://github.com/cogwheel0/conduit/releases) contiennent les APK Android
+- Version de l’appli examinée : 4.3.4 (GitHub et Google Play, 8 décembre 2026) ; l’App Store affichait la 4.3.2 (23 novembre 2026, 126.7 MB). Le site indique qu’il n’y a ni abonnement, ni offre premium, ni compte chez le développeur ; sur iOS, l’achat est unique. Les prix varient selon le store.
+- Modèle local : iOS 26 avec Apple Intelligence ; Private Cloud Compute : iOS 27 avec l’autorisation d’Apple
+- Votre Open WebUI (0.14.0), LibreChat 0.8.8+ (bêta) ou serveur Hermes, joignable du téléphone
+- macOS 14+ (Apple Silicon) ; Windows 10+ (x64) ; Linux x86_64 (.deb ou .rpm)
+- **Hors de chez vous.** Tailscale intégré en option (désactivé par défaut) pour joindre un serveur de votre propre tailnet.
+- **Notifications et comptes.** Notifications push chiffrées de bout en bout en option pour Open WebUI et Hermes, plusieurs comptes côte à côte et recherche web depuis l’appareil pour les modèles directs qui n’en ont pas.
+- Conduit et Hermes Agent sur Android et iPhone
+- **Conduit se connecte depuis Android et iPhone à un serveur Hermes Agent que vous hébergez ; le [guide](https://conduit.mobile/docs/hermes/) décrit deux modes.**
+- **Responses API.** Choisissez Hermes Agent, saisissez l’adresse du serveur avec son port (exemple du guide : `http://192.168.1.10:8642`) et collez l’`API_SERVER_KEY` du serveur.
+- **Desktop Gateway.** Connectez-vous comme utilisateur Hermes et choisissez un profil ; définissez `HERMES_DASHBOARD_BASIC_AUTH_SECRET` sur la passerelle, sinon chaque redémarrage déconnecte Conduit.
+- **Push.** Les notifications exigent le plugin push de Conduit sur le serveur et Hermes 0.21.2 ou ultérieur.
+- **À distance.** L’appli demande confirmation avant tout envoi en `http://` non chiffré hors du réseau local ; utilisez HTTPS ou un réseau privé comme Tailscale.
+- **La politique de confidentialité, en vigueur depuis le 12 novembre 2026, indique que l’appli n’exploite aucun serveur recevant vos contenus et n’intègre aucun SDK d’analyse ou de publicité tiers.** Messages, fichiers, images et saisies vocales vont directement de l’appareil au serveur ou au fournis
+- Si vous activez la recherche web depuis l’appareil pour un modèle direct, les requêtes partent de votre téléphone vers un moteur de recherche public (DuckDuckGo en premier par défaut).
+- **Prix.** L’App Store demande un paiement unique, tandis que Google Play et GitHub proposent l’appli Android gratuitement ; les achats intégrés n’ont pas été vérifiés.
+- **Applis de bureau.** La version 0.2.3 est publiée ; selon le projet, l’installeur Windows n’est pas encore signé.
+- **Identité de l’auteur.** La fiche Google Play donne un nom et le pays Inde ; la politique de confidentialité et le site ne nomment ni société ni adresse.
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319)
+- Client pour Hermes Agent, selon sa fiche App Store
+- Le 13 décembre 2026, l’App Store affichait 3,99 € en France, en Allemagne et en Espagne, 3,99 $ aux États-Unis, 3,99 £ au Royaume-Uni, ¥600 au Japon, ₩6,600 en Corée du Sud, R$ 24,90 au Brésil, 17,99 SAR en Arabie saoudite et 14,99 AED aux Émirats ; l’appli n’apparaissait pas sur le store de Chine c
+- Existe-t-il une version Mac ou bureau ?
+- Oui. Conduit Desktop est disponible sur [GitHub Releases](https://github.com/cogwheel0/conduit/releases) pour macOS 14 ou ultérieur sur Apple Silicon (signée et notariée), Windows 10 ou ultérieur en x64 (installeur pas encore signé) et Linux x86_64. La version 0.2.3 date du 9 décembre 2026.
+- Le README liste 14 langues et variantes, l’App Store le même nombre : anglais, allemand, espagnol, français, italien, japonais, coréen, néerlandais, russe, chinois simplifié et traditionnel, tchèque, slovaque et polonais.
+- Sur Android, oui : Google Play le propose gratuitement et les GitHub Releases joignent des APK, dont une version sans services Google. Sur iPhone et iPad, c’est un téléchargement payant. Le code source est sous GPL-3.0.
+- Conduit et Hermes Conduit sont-ils la même appli ?
+- Non. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) est un client Hermes distinct et gratuit, de Long Cheung Ho ; sa fiche cite iPhone, iPad, Mac et Apple Watch. Ce test porte sur Conduit de cogwheel, listé sous « Conduit: Open WebUI & AI ».
+- Conduit ou Hermex pour un agent Hermes ?
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) est un client gratuit sous licence MIT pour Hermes Agent sur iPhone et iPad. Conduit couvre aussi Android et le bureau, et se connecte à Open WebUI, LibreChat et aux fournisseurs directs. PromptQuorum n’a testé aucune des deux applis.
+- Conduit est un moyen open source, mis à jour activement, d’atteindre depuis un téléphone ou un ordinateur un serveur Open WebUI auto-hébergé, un agent Hermes ou un point d’accès de modèle direct, avec des parcours de connexion adaptés aux proxys inverses. Ses performances n’ont pas été testées ici e
+- [Site de Conduit](https://conduit.mobile) : fonctions, plateformes, prix et FAQ.
+- [Conduit sur l’App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) : prix par store, version, taille, langues et étiquette de confidentialité.
+- [Conduit sur Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) : prix, date de mise à jour, tranche de téléchargements et éditeur.
+- [Conduit sur GitHub](https://github.com/cogwheel0/conduit) : README, licence, releases et commits.
+- [Politique de confidentialité](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md) : flux de données, relais push et autorisations, en vigueur depuis le 12 novembre 2026.
+- [Guide Hermes de Conduit](https://conduit.mobile/docs/hermes/) : modes de connexion et prérequis push.
+- Fiches App Store de [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) et [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) : plateformes, prix et éditeur.
+- Conduitは、セルフホストのOpen WebUIサーバーに接続し、バージョン4.0からはOpenAI互換エンドポイント、Ollama、OpenRouter、LibreChat、Hermesエージェントにも接続できる、iPhone・Android向けのオープンソースアプリです。このレビューは、開発者の[公式サイト](https://conduit.mobile)、[App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)と[Google Play](https://play.google.
+- **Conduitは、自分のOpen WebUIサーバー、モデルエンドポイント、Hermesエージェント向けのオープンソースクライアントで、iPhone・Android（バージョン4.3.4、2026年12月8日）に加え、Conduit DesktopとしてmacOS・Windows・Linux（0.2.3）でも使えます。**ライセンスはGPL-3.0で、Google Playでは無料、App Storeでは有料です（2026年12月13日時点の掲載は4.3.2）。開発者は、チャットを受け取る独自バックエンドはないと説明しています。PromptQuorumはアプリを検証していません。
+- AndroidはGoogle Playで無料、iPhone・iPadは有料ダウンロードで、日本のApp Storeでは¥600です（2026年12月13日時点）。
+- AndroidとiPhoneでのConduitとHermes Agent
+- メンテナンス：アプリ版4.3.4は2026年12月8日、デスクトップ版0.2.3は12月9日に公開され、GitHubの最終プッシュは2026年12月12日のため、更新停滞の警告は不要です。
+- 開発元：個人開発者です。Google Playの掲載には氏名Tunap Paulと国名インドが表示され、企業名はありません。
+- このレビューは、開発者の公式サイト、ストア掲載情報、プライバシーポリシー、GitHubリポジトリに基づきます。PromptQuorumはアプリをインストールも実行も計測もしていないため、速度、音声品質、信頼性は評価していません。
+- **ConduitはiPhone・iPad・Androidではストアから入手し、AndroidのAPKとデスクトップ版インストーラーはGitHub Releasesに添付されています。**
+- [App StoreのConduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)、有料、日本で¥600
+- [Google PlayのConduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)、無料
+- macOS・Windows・Linux版は[GitHub Releases](https://github.com/cogwheel0/conduit/releases)
+- [GitHub](https://github.com/cogwheel0/conduit)、GPL-3.0。[リリース](https://github.com/cogwheel0/conduit/releases)にAndroid APKあり
+- レビュー対象のアプリ版は4.3.4（GitHubとGoogle Play、2026年12月8日）で、App Storeの掲載は4.3.2（2026年11月23日、126.7 MB）です。公式サイトは、開発者側にサブスクリプション、プレミアム版、アカウントはないと述べています。iOS版は買い切りで、価格はストアにより異なります。
+- 自分のOpen WebUI（0.14.0に対応）、LibreChat 0.8.8以降（ベータ）、またはHermesサーバー。スマートフォンから到達できること
+- Apple SiliconのmacOS 14以降、Windows 10以降（x64）、Linux x86_64（.deb／.rpm）
+- **外出先から。** 内蔵Tailscale（任意、初期状態はオフ）で自分のtailnet上のサーバーに接続できます。
+- **通知とアカウント。** Open WebUIとHermes向けのエンドツーエンド暗号化プッシュ通知（任意）、複数アカウントの併用、検索機能のない直接接続モデル向けの端末内Web検索。
+- AndroidとiPhoneでのConduitとHermes Agent
+- **ConduitはAndroidとiPhoneから、自分で運用するHermes Agentサーバーに接続できます。[設定ガイド](https://conduit.mobile/docs/hermes/)には2つの方式があります。**
+- **Responses API。** Hermes Agentを選び、ポート付きのサーバーアドレス（ガイドの例は`http://192.168.1.10:8642`）を入力して、サーバーの`API_SERVER_KEY`を貼り付けます。
+- **Desktop Gateway。** Hermesユーザーとしてサインインしてプロファイルを選びます。ゲートウェイに`HERMES_DASHBOARD_BASIC_AUTH_SECRET`を設定しないと、再起動のたびにサインアウトされます。
+- **プッシュ通知。** サーバーにConduitのプッシュ用プラグインとHermes 0.21.2以降が必要です。
+- **外出先。** ローカルネットワーク外へ暗号化なしの`http://`で送る前に確認が出ます。HTTPSかTailscaleなどのプライベートネットワークを使ってください。
+- **2026年11月12日発効のプライバシーポリシーは、コンテンツを受け取るバックエンドを運用せず、第三者の分析・広告SDKも含まないと述べています。**メッセージ、ファイル、画像、音声入力は端末から選んだサーバーまたはプロバイダーへ直接送られ、認証情報はiOSのキーチェーンまたはAndroidのKeystoreに保存されます。既定では、サインイン中のダイレクトチャットは有効なOpen WebUIサーバーにも同期され、新しいダイレクトチャットは端末内だけに保つこともできます。
+- 直接接続モデルで端末内Web検索を有効にすると、検索語はスマートフォンから公開検索エンジン（初期設定ではまずDuckDuckGo）に送られます。
+- **価格。** App Storeは買い切りの有料で、Google PlayとGitHubのAndroid版は無料です。アプリ内課金は確認していません。
+- **デスクトップ版。** 0.2.3が公開されています。プロジェクトによると、Windows版インストーラーはまだコード署名されていません。
+- **開発者の身元。** Google Playの掲載は氏名と国名インドを示しますが、プライバシーポリシーと公式サイトには企業名も住所もありません。
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319)
+- App Storeの掲載によるとHermes Agent向けクライアント
+- 2026年12月13日時点のApp Storeでは、日本で¥600、米国で$3.99、英国で£3.99、ドイツ・スペイン・フランスで3,99 €、韓国で₩6,600、ブラジルでR$ 24,90、サウジアラビアで17.99 SAR、UAEで14.99 AEDでした。中国本土のストアには掲載がありませんでした。Google Playでは無料です。
+- あります。Conduit Desktopは[GitHub Releases](https://github.com/cogwheel0/conduit/releases)で配布され、Apple SiliconのmacOS 14以降（署名・公証済み）、x64のWindows 10以降（インストーラーは未署名）、Linux x86_64に対応します。0.2.3は2026年12月9日付です。
+- READMEは14ロケールを挙げ、App Storeの言語数も同じです：英語、ドイツ語、スペイン語、フランス語、イタリア語、日本語、韓国語、オランダ語、ロシア語、簡体字・繁体字中国語、チェコ語、スロバキア語、ポーランド語。
+- Androidでは無料です。Google Playで無料掲載され、GitHub ReleasesにはGoogleサービスを含まないビルドを含むAPKがあります。iPhoneとiPadでは有料ダウンロードです。ソースコードはGPL-3.0です。
+- ConduitとHermes Conduitは同じアプリですか。
+- いいえ。[Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764)はLong Cheung Ho氏による別の無料Hermesクライアントで、掲載情報はiPhone、iPad、Mac、Apple Watchを挙げています。本レビューはcogwheelのConduit（「Conduit: Open WebUI & AI」）が対象です。
+- HermesエージェントにはConduitとHermexのどちらですか。
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319)はiPhoneとiPad向けの無料・MITライセンスのHermes Agentクライアントです。ConduitはAndroidとデスクトップにも対応し、Open WebUI、LibreChat、直接プロバイダーにも接続します。PromptQuorumはどちらも検証していません。
+- Conduitは、スマートフォンやデスクトップからセルフホストのOpen WebUIサーバー、Hermesエージェント、直接のモデルエンドポイントに接続できる、積極的に更新されているオープンソースの手段で、リバースプロキシ構成向けのサインイン方式を備えています。性能はここでは未検証で、開発者は個人です。すでに自分のサーバーを運用している人に向いています。監査済みのプライバシー保証が必要な人は、ポリシーを証明ではなく申告として扱ってください。
+- [Conduit公式サイト](https://conduit.mobile)：機能、対応環境、価格の説明、FAQ。
+- [App StoreのConduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)：ストア別価格、バージョン、サイズ、言語、プライバシーラベル。
+- [Google PlayのConduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)：価格、更新日、ダウンロード帯、開発者情報。
+- [GitHubのConduit](https://github.com/cogwheel0/conduit)：README、ライセンス、リリース、コミット。
+- [プライバシーポリシー](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md)：データの流れ、プッシュ中継、権限（2026年11月12日発効）。
+- [ConduitのHermes設定ガイド](https://conduit.mobile/docs/hermes/)：接続方式とプッシュの要件。
+- [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764)と[Hermex](https://apps.apple.com/us/app/hermex/id6767006319)のApp Store掲載：対応環境、価格、開発者。
+- O Conduit é um app de código aberto para iPhone e Android que se conecta a um servidor Open WebUI hospedado por você e, desde a versão 4.0, também a endpoints compatíveis com OpenAI, Ollama, OpenRouter, LibreChat e agentes Hermes. Esta análise se baseia no [site](https://conduit.mobile) do desenvolv
+- **O Conduit é um cliente de código aberto para o seu próprio servidor Open WebUI, endpoints de modelos ou agente Hermes, no iPhone e Android (versão 4.3.4, 8 de dezembro de 2026) e, como Conduit Desktop, no macOS, Windows e Linux (0.2.3).** Tem licença GPL-3.0, é gratuito no Google Play e pago na Ap
+- Android: grátis no Google Play. iPhone e iPad: download pago, R$ 24,90 na App Store do Brasil (13 de dezembro de 2026).
+- Conduit e Hermes Agent no Android e iPhone
+- Manutenção: a versão 4.3.4 saiu em 8 de dezembro de 2026, o desktop 0.2.3 em 9 de dezembro e o último push no GitHub foi em 12 de dezembro de 2026, então nenhum aviso de projeto parado se aplica.
+- Desenvolvedor: uma pessoa física. A página do Google Play mostra o nome Tunap Paul e o país Índia; nenhuma empresa é citada.
+- Esta análise se baseia no site do desenvolvedor, nas páginas das lojas, na política de privacidade e no repositório do GitHub. A PromptQuorum não instalou, executou nem mediu o app; velocidade, qualidade de voz e confiabilidade não foram avaliadas.
+- **O Conduit é baixado nas lojas para iPhone, iPad e Android; os APKs do Android e os instaladores de desktop estão no GitHub Releases.**
+- [Conduit na App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), pago, R$ 24,90 no Brasil
+- [Conduit no Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), grátis
+- Instaladores para macOS, Windows e Linux no [GitHub Releases](https://github.com/cogwheel0/conduit/releases)
+- [GitHub](https://github.com/cogwheel0/conduit), GPL-3.0; as [releases](https://github.com/cogwheel0/conduit/releases) trazem APKs do Android
+- Versão do app analisada: 4.3.4 (GitHub e Google Play, 8 de dezembro de 2026); a App Store mostrava a 4.3.2 (23 de novembro de 2026, 126.7 MB). O site informa que não há assinatura, plano premium nem conta com o desenvolvedor; no iOS a compra é única. Os preços variam conforme a loja.
+- Seu Open WebUI (0.14.0), LibreChat 0.8.8+ (beta) ou servidor Hermes, acessível pelo celular
+- macOS 14+ (Apple Silicon); Windows 10+ (x64); Linux x86_64 (.deb ou .rpm)
+- **Fora de casa.** Tailscale embutido opcional (desativado por padrão) para alcançar um servidor na sua própria tailnet.
+- **Notificações e contas.** Push opcional com criptografia de ponta a ponta para Open WebUI e Hermes, várias contas lado a lado e busca na web pelo aparelho para modelos diretos sem busca própria.
+- Conduit e Hermes Agent no Android e iPhone
+- **O Conduit se conecta, no Android e no iPhone, a um servidor Hermes Agent hospedado por você; o [guia](https://conduit.mobile/docs/hermes/) descreve dois modos.**
+- **Responses API.** Escolha Hermes Agent, informe o endereço do servidor com a porta (o exemplo do guia é `http://192.168.1.10:8642`) e cole o `API_SERVER_KEY` do servidor.
+- **Desktop Gateway.** Entre como usuário do Hermes e escolha um perfil; defina `HERMES_DASHBOARD_BASIC_AUTH_SECRET` no gateway, senão cada reinício desconecta o Conduit.
+- **Push.** As notificações exigem o plugin de push do Conduit no servidor e o Hermes 0.21.2 ou superior.
+- **Fora de casa.** O app pede confirmação antes de enviar por `http://` sem criptografia fora da rede local; use HTTPS ou uma rede privada como o Tailscale.
+- **A política de privacidade, em vigor desde 12 de novembro de 2026, diz que o app não opera nenhum backend que receba seu conteúdo e não inclui SDKs de análise ou publicidade de terceiros.** Mensagens, arquivos, imagens e entradas de voz vão direto do aparelho para o servidor ou provedor escolhido; 
+- Se você ativar a busca na web pelo aparelho em um modelo direto, as consultas saem do celular para um buscador público (por padrão, primeiro o DuckDuckGo).
+- **Preço.** A App Store cobra um valor único, enquanto o Google Play e o GitHub oferecem o app Android grátis; compras dentro do app não foram verificadas.
+- **Apps de desktop.** A versão 0.2.3 está publicada; segundo o projeto, o instalador para Windows ainda não tem assinatura de código.
+- **Identidade do desenvolvedor.** A página do Google Play informa um nome e o país Índia; a política de privacidade e o site não citam empresa nem endereço.
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319)
+- Cliente para o Hermes Agent, segundo a página na App Store
+- Em 13 de dezembro de 2026, a App Store mostrava R$ 24,90 no Brasil, US$ 3,99 nos Estados Unidos, £3,99 no Reino Unido, 3,99 € na Alemanha, Espanha e França, ¥600 no Japão, ₩6,600 na Coreia do Sul, 17,99 SAR na Arábia Saudita e 14,99 AED nos Emirados; o app não aparecia na loja da China continental. 
+- Existe versão para Mac ou desktop?
+- Sim. O Conduit Desktop está no [GitHub Releases](https://github.com/cogwheel0/conduit/releases) para macOS 14 ou superior em Apple Silicon (assinado e notarizado), Windows 10 ou superior em x64 (instalador ainda sem assinatura) e Linux x86_64. A versão 0.2.3 é de 9 de dezembro de 2026.
+- O README lista 14 localidades, e a App Store o mesmo número: inglês, alemão, espanhol, francês, italiano, japonês, coreano, holandês, russo, chinês simplificado e tradicional, tcheco, eslovaco e polonês.
+- No Android, sim: o Google Play o lista como grátis e o GitHub Releases anexa APKs, incluindo uma versão sem serviços do Google. No iPhone e iPad é um download pago. O código-fonte é GPL-3.0.
+- Conduit é o mesmo app que Hermes Conduit?
+- Não. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) é um cliente Hermes separado e gratuito, de Long Cheung Ho; a página cita iPhone, iPad, Mac e Apple Watch. Esta análise trata do Conduit da cogwheel, listado como \"Conduit: Open WebUI & AI\".
+- Conduit ou Hermex para um agente Hermes?
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) é um cliente gratuito, com licença MIT, para o Hermes Agent no iPhone e iPad. O Conduit também roda no Android e no desktop e conecta a Open WebUI, LibreChat e provedores diretos. A PromptQuorum não testou nenhum dos dois.
+- O Conduit é uma forma de código aberto, com atualizações ativas, de chegar pelo celular ou desktop a um servidor Open WebUI hospedado por você, a um agente Hermes ou a um endpoint de modelo direto, com caminhos de login para proxy reverso. O desempenho não foi testado aqui e há uma pessoa física por
+- [Site do Conduit](https://conduit.mobile): recursos, plataformas, preço e perguntas frequentes.
+- [Conduit na App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287): preço por loja, versão, tamanho, idiomas e rótulo de privacidade.
+- [Conduit no Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit): preço, data de atualização, faixa de downloads e desenvolvedor.
+- [Conduit no GitHub](https://github.com/cogwheel0/conduit): README, licença, releases e commits.
+- [Política de privacidade](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md): fluxo de dados, relay de push e permissões, em vigor desde 12 de novembro de 2026.
+- [Guia Hermes do Conduit](https://conduit.mobile/docs/hermes/): modos de conexão e requisitos de push.
+- Páginas de [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) e [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) na App Store: plataformas, preço e desenvolvedor.
+- Conduit تطبيق مفتوح المصدر لـ iPhone وAndroid يتصل بخادم Open WebUI مستضاف ذاتيًا، ومنذ الإصدار 4.0 أيضًا بنقاط نهاية متوافقة مع OpenAI وبـ Ollama وOpenRouter وLibreChat ووكلاء Hermes. تستند هذه المراجعة إلى [موقع](https://conduit.mobile) المطوّر وصفحتي [App Store](https://apps.apple.com/us/app/cond
+- **Conduit عميل مفتوح المصدر لخادم Open WebUI الخاص بك أو لنقاط نهاية النماذج أو لوكيل Hermes، على iPhone وAndroid (الإصدار 4.3.4، 8 ديسمبر 2026)، وباسم Conduit Desktop على macOS وWindows وLinux (0.2.3).** يخضع لترخيص GPL-3.0، وهو مجاني على Google Play ومدفوع على App Store حيث كان الإصدار 4.3.2 معروض
+- Android: مجاني على Google Play. iPhone وiPad: تنزيل مدفوع، 3.99 دولارًا في المتجر الأمريكي و17.99 ريالًا سعوديًا في السعودية (13 ديسمبر 2026).
+- Conduit وHermes Agent على Android وiPhone
+- الصيانة: صدر الإصدار 4.3.4 في 8 ديسمبر 2026 وإصدار سطح المكتب 0.2.3 في 9 ديسمبر، وكان آخر دفع إلى GitHub في 12 ديسمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.
+- المطوّر: فرد. تعرض صفحة Google Play الاسم Tunap Paul والدولة الهند، دون ذكر شركة.
+- تستند هذه المراجعة إلى موقع المطوّر وصفحتي المتجرين وسياسة الخصوصية ومستودع GitHub. لم تثبّت PromptQuorum التطبيق ولم تشغّله ولم تقِسه، لذا لم تُقيَّم السرعة ولا جودة الصوت ولا الموثوقية.
+- **يُنزَّل Conduit من المتجرين على iPhone وiPad وAndroid؛ وتُرفق ملفات APK ومثبّتات سطح المكتب بإصدارات GitHub.**
+- [Conduit في App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)، مدفوع، 3.99 دولارًا في المتجر الأمريكي
+- [Conduit على Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)، مجاني
+- مثبّتات macOS وWindows وLinux في [GitHub Releases](https://github.com/cogwheel0/conduit/releases)
+- [GitHub](https://github.com/cogwheel0/conduit)، GPL-3.0؛ وتتضمن [الإصدارات](https://github.com/cogwheel0/conduit/releases) ملفات APK
+- إصدار التطبيق المراجَع: 4.3.4 (GitHub وGoogle Play، 8 ديسمبر 2026)، بينما عرض App Store الإصدار 4.3.2 (23 نوفمبر 2026، 126.7 MB). يذكر الموقع أنه لا اشتراك ولا فئة مميزة ولا حساب لدى المطوّر؛ ونسخة iOS تُشترى مرة واحدة. تختلف الأسعار حسب المتجر.
+- خادمك Open WebUI (0.14.0) أو LibreChat 0.8.8+ (تجريبي) أو Hermes، ويصل إليه الهاتف
+- macOS 14 أو أحدث (Apple Silicon)؛ Windows 10 أو أحدث (x64)؛ Linux x86_64
+- **خارج المنزل.** Tailscale مدمج اختياري (معطّل افتراضيًا) للوصول إلى خادم ضمن شبكتك الخاصة.
+- **الإشعارات والحسابات.** إشعارات دفع اختيارية مشفرة من طرف إلى طرف لـ Open WebUI وHermes، وعدة حسابات جنبًا إلى جنب، وبحث ويب من الجهاز للنماذج المباشرة التي لا تملكه.
+- Conduit وHermes Agent على Android وiPhone
+- **يتصل Conduit من Android وiPhone بخادم Hermes Agent تستضيفه بنفسك، ويصف [دليل الإعداد](https://conduit.mobile/docs/hermes/) وضعين.**
+- **Responses API.** اختر Hermes Agent وأدخل عنوان الخادم مع المنفذ (مثال الدليل `http://192.168.1.10:8642`) والصق مفتاح `API_SERVER_KEY` الخاص بالخادم.
+- **Desktop Gateway.** سجّل الدخول كمستخدم Hermes واختر ملفًا شخصيًا؛ واضبط `HERMES_DASHBOARD_BASIC_AUTH_SECRET` على البوابة وإلا سيُسجَّل خروج Conduit عند كل إعادة تشغيل.
+- **الإشعارات.** تتطلب إضافة Conduit للدفع على الخادم وHermes بالإصدار 0.21.2 أو أحدث.
+- **خارج المنزل.** يطلب التطبيق تأكيدًا قبل الإرسال عبر `http://` غير المشفر خارج شبكتك المحلية؛ استخدم HTTPS أو شبكة خاصة مثل Tailscale.
+- **تنص سياسة الخصوصية، السارية من 12 نوفمبر 2026، على أن التطبيق لا يشغّل خادمًا يستقبل محتواك ولا يتضمن حزم تحليلات أو إعلانات من أطراف ثالثة.** تنتقل الرسائل والملفات والصور والإدخال الصوتي مباشرة من الجهاز إلى الخادم أو المزوّد الذي اخترته؛ وتُحفظ بيانات الاعتماد في Keychain على iOS أو Keystore عل
+- إذا فعّلت بحث الويب من الجهاز لنموذج مباشر، تُرسل عبارات البحث من هاتفك إلى محرك بحث عام (DuckDuckGo أولًا افتراضيًا).
+- **السعر.** يطلب App Store ثمنًا لمرة واحدة، بينما يتوفر تطبيق Android مجانًا على Google Play وGitHub؛ ولم تُفحص المشتريات داخل التطبيق.
+- **تطبيقات سطح المكتب.** صدر الإصدار 0.2.3؛ ووفق المشروع، مثبّت Windows غير موقّع رقميًا بعد.
+- **هوية المطوّر.** تذكر صفحة Google Play اسمًا ودولة الهند؛ ولا تذكر سياسة الخصوصية ولا الموقع شركة أو عنوانًا.
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319)
+- عميل لـ Hermes Agent وفق صفحته في App Store
+- في 13 ديسمبر 2026 عرض App Store السعر 17.99 ريالًا في السعودية و14.99 درهمًا في الإمارات و3.99 دولارًا في الولايات المتحدة و3.99 جنيهًا إسترلينيًا في المملكة المتحدة و3,99 € في ألمانيا وإسبانيا وفرنسا و¥600 في اليابان و₩6,600 في كوريا الجنوبية وR$ 24,90 في البرازيل؛ ولم يظهر التطبيق في متجر البر الر
+- هل توجد نسخة لنظام Mac أو لسطح المكتب؟
+- نعم. يتوفر Conduit Desktop في [GitHub Releases](https://github.com/cogwheel0/conduit/releases) لنظام macOS 14 أو أحدث على Apple Silicon (موقّع وموثّق)، وWindows 10 أو أحدث على x64 (المثبّت غير موقّع بعد)، وLinux x86_64. تاريخ الإصدار 0.2.3 هو 9 ديسمبر 2026.
+- يذكر ملف README أربعة عشر خيارًا لغويًا، والعدد نفسه في App Store: الإنجليزية والألمانية والإسبانية والفرنسية والإيطالية واليابانية والكورية والهولندية والروسية والصينية المبسطة والتقليدية والتشيكية والسلوفاكية والبولندية.
+- على Android نعم: يعرضه Google Play مجانًا وتُرفق إصدارات GitHub ملفات APK، منها نسخة دون خدمات Google. على iPhone وiPad هو تنزيل مدفوع. الشيفرة المصدرية بترخيص GPL-3.0.
+- هل Conduit هو التطبيق نفسه Hermes Conduit؟
+- لا. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) عميل Hermes منفصل ومجاني من Long Cheung Ho، وتذكر صفحته iPhone وiPad وMac وApple Watch. تتناول هذه المراجعة Conduit من cogwheel المدرج باسم «Conduit: Open WebUI & AI».
+- Conduit أم Hermex لوكيل Hermes؟
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) عميل مجاني بترخيص MIT لـ Hermes Agent على iPhone وiPad. يغطي Conduit أيضًا Android وسطح المكتب ويتصل بـ Open WebUI وLibreChat والمزوّدين المباشرين. لم تختبر PromptQuorum أيًّا منهما.
+- Conduit وسيلة مفتوحة المصدر ومحدَّثة باستمرار للوصول من الهاتف أو سطح المكتب إلى خادم Open WebUI مستضاف ذاتيًا أو وكيل Hermes أو نقطة نهاية نموذج مباشرة، مع مسارات تسجيل دخول تناسب الوكيل العكسي. لم يُختبر أداؤه هنا، ومطوّره فرد. يناسب من يشغّلون خادمهم الخاص أصلًا؛ ومن يحتاج إلى ضمانات خصوصية مدقَّ
+- [موقع Conduit](https://conduit.mobile): الميزات والمنصات وبيان السعر والأسئلة الشائعة.
+- [Conduit في App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287): السعر حسب المتجر والإصدار والحجم واللغات وملصق الخصوصية.
+- [Conduit على Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit): السعر وتاريخ التحديث وفئة التنزيلات وبيانات المطوّر.
+- [Conduit على GitHub](https://github.com/cogwheel0/conduit): ملف README والترخيص والإصدارات والالتزامات.
+- [سياسة الخصوصية](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md): تدفق البيانات ومرحّل الإشعارات والأذونات، سارية من 12 نوفمبر 2026.
+- [دليل Hermes من Conduit](https://conduit.mobile/docs/hermes/): أوضاع الاتصال ومتطلبات الإشعارات.
+- صفحتا [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) و[Hermex](https://apps.apple.com/us/app/hermex/id6767006319) في App Store: المنصات والسعر والمطوّر.
+- Conduit 是一款面向 iPhone 和 Android 的开源应用，可连接自建的 Open WebUI 服务器，并且自 4.0 版起还能连接兼容 OpenAI 的接口、Ollama、OpenRouter、LibreChat 和 Hermes 智能体。本评测依据开发者的[官网](https://conduit.mobile)、[App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) 和 [Google Play](https://play.google.com/store/apps/d
+- **Conduit 是一款开源客户端，用于连接你自己的 Open WebUI 服务器、模型接口或 Hermes 智能体，支持 iPhone 和 Android（4.3.4 版，2026 年 12 月 8 日），并以 Conduit Desktop 支持 macOS、Windows 和 Linux（0.2.3）。**许可证为 GPL-3.0，在 Google Play 免费，在 App Store 收费（2026 年 12 月 13 日显示版本为 4.3.2）。开发者称没有自己的后端接收你的聊天内容；PromptQuorum 未测试该应用。
+- Android 版在 Google Play 免费；iPhone 和 iPad 版为付费下载，美国区 $3.99（2026 年 12 月 13 日）；中国大陆区商店未见上架。
+- 在 Android 和 iPhone 上用 Conduit 连接 Hermes Agent
+- 维护情况：应用 4.3.4 版于 2026 年 12 月 8 日发布，桌面版 0.2.3 于 12 月 9 日发布，GitHub 最近一次推送是 2026 年 12 月 12 日，因此无需显示项目停滞警告。
+- 开发者：个人开发者。Google Play 页面显示姓名 Tunap Paul 和国家印度，未列出公司。
+- 本评测依据开发者官网、商店页面、隐私政策和 GitHub 仓库。PromptQuorum 未安装、运行或测量该应用，因此不评价速度、语音质量和可靠性。
+- **Conduit 在 iPhone、iPad 和 Android 上从应用商店下载；Android APK 和桌面版安装包附在 GitHub Releases。**
+- [App Store 上的 Conduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)，付费，美国区 $3.99
+- [Google Play 上的 Conduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)，免费
+- macOS、Windows、Linux 安装包见 [GitHub Releases](https://github.com/cogwheel0/conduit/releases)
+- [GitHub](https://github.com/cogwheel0/conduit)，GPL-3.0；[发布页](https://github.com/cogwheel0/conduit/releases)附 Android APK
+- 评测的应用版本：4.3.4（GitHub 与 Google Play，2026 年 12 月 8 日）；App Store 显示 4.3.2（2026 年 11 月 23 日，126.7 MB）。官网称开发者方面没有订阅、高级版或账户；iOS 版为一次性购买。价格因商店而异。
+- 你自己的 Open WebUI（支持 0.14.0）、LibreChat 0.8.8 或更高（测试版）或 Hermes 服务器，且手机可访问
+- macOS 14 及以上（Apple Silicon）；Windows 10 及以上（x64）；Linux x86_64
+- **外出访问。** 可选内置 Tailscale（默认关闭），用于访问自己 tailnet 中的服务器。
+- **通知与账户。** Open WebUI 和 Hermes 的端到端加密推送（可选）、多账户并存，以及为没有搜索功能的直连模型提供设备端网页搜索。
+- 在 Android 和 iPhone 上用 Conduit 连接 Hermes Agent
+- **Conduit 可在 Android 和 iPhone 上连接你自建的 Hermes Agent 服务器；[设置指南](https://conduit.mobile/docs/hermes/)介绍了两种模式。**
+- **Responses API。** 选择 Hermes Agent，输入带端口的服务器地址（指南示例为 `http://192.168.1.10:8642`），粘贴服务器的 `API_SERVER_KEY`。
+- **Desktop Gateway。** 以 Hermes 用户登录并选择配置档；请在网关设置 `HERMES_DASHBOARD_BASIC_AUTH_SECRET`，否则每次重启都会让 Conduit 退出登录。
+- **推送。** 需要在服务器安装 Conduit 推送插件，并使用 Hermes 0.21.2 或更高版本。
+- **外出使用。** 在本地网络之外用未加密的 `http://` 发送前，应用会先询问；请使用 HTTPS 或 Tailscale 等私有网络。
+- **自 2026 年 11 月 12 日起生效的隐私政策称，应用不运营任何接收你内容的后端，也不含第三方分析或广告 SDK。**消息、文件、图片和语音输入从设备直接发往你选择的服务器或服务商；凭据保存在 iOS 钥匙串或 Android Keystore 中。默认情况下，登录后的直连聊天也会同步到当前的 Open WebUI 服务器，你也可以让新的直连聊天只保存在设备上。
+- 如果为直连模型开启设备端网页搜索，搜索词会从手机发送到公共搜索引擎（默认首先使用 DuckDuckGo）。
+- **价格。** App Store 一次性收费，而 Google Play 和 GitHub 提供免费的 Android 版；未核查应用内购买。
+- **桌面版。** 0.2.3 版已发布；项目方称 Windows 安装包尚未做代码签名。
+- **开发者身份。** Google Play 页面给出姓名和国家印度；隐私政策和官网未列出公司或地址。
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319)
+- 据其 App Store 页面，为 Hermes Agent 客户端
+- 2026 年 12 月 13 日，App Store 显示：美国 $3.99，英国 £3.99，德国、西班牙和法国 3,99 €，日本 ¥600，韩国 ₩6,600，巴西 R$ 24,90，沙特 17.99 SAR，阿联酋 14.99 AED；中国大陆区商店未见上架。Google Play 上为免费。
+- 有。Conduit Desktop 在 [GitHub Releases](https://github.com/cogwheel0/conduit/releases) 提供，支持 Apple Silicon 上的 macOS 14 及以上（已签名和公证）、x64 的 Windows 10 及以上（安装包尚未签名）以及 Linux x86_64。0.2.3 版日期为 2026 年 12 月 9 日。
+- README 列出 14 个语言区域，App Store 数量相同：英语、德语、西班牙语、法语、意大利语、日语、韩语、荷兰语、俄语、简体与繁体中文、捷克语、斯洛伐克语和波兰语。
+- 在 Android 上免费：Google Play 标为免费，GitHub Releases 附有 APK，其中包括不含 Google 服务的版本。在 iPhone 和 iPad 上为付费下载。源代码采用 GPL-3.0。
+- Conduit 和 Hermes Conduit 是同一个应用吗？
+- 不是。[Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) 是 Long Cheung Ho 开发的另一款免费 Hermes 客户端，商店页面列出 iPhone、iPad、Mac 和 Apple Watch。本评测针对 cogwheel 的 Conduit（商店名“Conduit: Open WebUI & AI”）。
+- 连接 Hermes 智能体选 Conduit 还是 Hermex？
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) 是面向 iPhone 和 iPad 的免费 MIT 许可 Hermes Agent 客户端。Conduit 还支持 Android 和桌面，并可连接 Open WebUI、LibreChat 和直连服务商。PromptQuorum 两者均未测试。
+- Conduit 是一种持续更新的开源方式，可从手机或电脑访问自建的 Open WebUI 服务器、Hermes 智能体或直连模型接口，登录方式适合反向代理环境。其性能在此未经测试，开发者为个人。它适合已经运行自有服务器的用户；需要经过审计的隐私保证的人，应把政策视为声明而非证明。
+- [Conduit 官网](https://conduit.mobile)：功能、平台、价格说明与常见问题。
+- [App Store 上的 Conduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)：各区价格、版本、大小、语言与隐私标签。
+- [Google Play 上的 Conduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)：价格、更新日期、下载量区间与开发者信息。
+- [GitHub 上的 Conduit](https://github.com/cogwheel0/conduit)：README、许可证、发布与提交。
+- [隐私政策](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md)：数据流向、推送中继与权限，2026 年 11 月 12 日生效。
+- [Conduit 的 Hermes 设置指南](https://conduit.mobile/docs/hermes/)：连接模式与推送要求。
+- [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) 与 [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) 的 App Store 页面：平台、价格与开发者。
+- Conduit은 직접 운영하는 Open WebUI 서버에 연결하고, 4.0 버전부터는 OpenAI 호환 엔드포인트, Ollama, OpenRouter, LibreChat, Hermes 에이전트에도 연결할 수 있는 iPhone·Android용 오픈소스 앱입니다. 이 리뷰는 개발자의 [웹사이트](https://conduit.mobile), [App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)와 [Google Play](https://play.g
+- **Conduit은 직접 운영하는 Open WebUI 서버, 모델 엔드포인트, Hermes 에이전트를 위한 오픈소스 클라이언트로, iPhone·Android(버전 4.3.4, 2026년 12월 8일)와 Conduit Desktop(macOS·Windows·Linux, 0.2.3)에서 사용할 수 있습니다.** 라이선스는 GPL-3.0이며 Google Play에서는 무료, App Store에서는 유료입니다(2026년 12월 13일 등록 버전 4.3.2). 개발자는 채팅을 받는 자체 백엔드가 없다고 설명합니다. PromptQuorum은 
+- Android는 Google Play에서 무료입니다. iPhone·iPad는 유료 다운로드로 한국 App Store에서 ₩6,600입니다(2026년 12월 13일).
+- Android와 iPhone에서 Conduit으로 Hermes Agent 연결
+- 유지보수: 앱 버전 4.3.4는 2026년 12월 8일, 데스크톱 0.2.3은 12월 9일에 출시되었고 마지막 GitHub 푸시는 2026년 12월 12일이므로 방치 프로젝트 경고는 해당되지 않습니다.
+- 개발자: 개인 개발자입니다. Google Play 등록 정보에는 이름 Tunap Paul과 국가 인도가 표시되며 회사명은 없습니다.
+- 이 리뷰는 개발자 웹사이트, 스토어 등록 정보, 개인정보 처리방침, GitHub 저장소를 근거로 합니다. PromptQuorum은 앱을 설치하거나 실행하거나 측정하지 않았으므로 속도, 음성 품질, 안정성은 평가하지 않습니다.
+- **Conduit은 iPhone·iPad·Android에서는 스토어에서 내려받으며, Android APK와 데스크톱 설치 파일은 GitHub Releases에 첨부되어 있습니다.**
+- [App Store의 Conduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), 유료, 한국 ₩6,600
+- [Google Play의 Conduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), 무료
+- macOS·Windows·Linux 설치 파일은 [GitHub Releases](https://github.com/cogwheel0/conduit/releases)
+- [GitHub](https://github.com/cogwheel0/conduit), GPL-3.0; [릴리스](https://github.com/cogwheel0/conduit/releases)에 Android APK 포함
+- 검토한 앱 버전은 4.3.4(GitHub·Google Play, 2026년 12월 8일)이며 App Store에는 4.3.2(2026년 11월 23일, 126.7 MB)가 등록되어 있었습니다. 웹사이트는 개발자 측 구독, 프리미엄 등급, 계정이 없다고 밝힙니다. iOS 버전은 일회성 구매이며 가격은 스토어마다 다릅니다.
+- 직접 운영하는 Open WebUI(0.14.0 지원), LibreChat 0.8.8 이상(베타) 또는 Hermes 서버, 휴대폰에서 접속 가능해야 함
+- macOS 14 이상(Apple Silicon); Windows 10 이상(x64); Linux x86_64(.deb 또는 .rpm)
+- **외부에서 접속.** 선택 사항인 내장 Tailscale(기본 꺼짐)로 본인 tailnet의 서버에 접속할 수 있습니다.
+- **알림과 계정.** Open WebUI와 Hermes용 종단 간 암호화 푸시(선택), 여러 계정 동시 사용, 검색 기능이 없는 직접 연결 모델을 위한 기기 내 웹 검색.
+- Android와 iPhone에서 Conduit으로 Hermes Agent 연결
+- **Conduit은 Android와 iPhone에서 직접 운영하는 Hermes Agent 서버에 연결합니다. [설정 가이드](https://conduit.mobile/docs/hermes/)는 두 가지 방식을 설명합니다.**
+- **Responses API.** Hermes Agent를 선택하고 포트를 포함한 서버 주소(가이드 예시 `http://192.168.1.10:8642`)를 입력한 뒤 서버의 `API_SERVER_KEY`를 붙여 넣습니다.
+- **Desktop Gateway.** Hermes 사용자로 로그인해 프로필을 고릅니다. 게이트웨이에 `HERMES_DASHBOARD_BASIC_AUTH_SECRET`을 설정하지 않으면 재시작할 때마다 Conduit에서 로그아웃됩니다.
+- **푸시.** 서버에 Conduit 푸시 플러그인과 Hermes 0.21.2 이상이 필요합니다.
+- **외부 접속.** 로컬 네트워크 밖으로 암호화되지 않은 `http://`로 보내기 전에 앱이 확인을 요청합니다. HTTPS나 Tailscale 같은 사설망을 사용하십시오.
+- **2026년 11월 12일부터 시행된 개인정보 처리방침은 앱이 콘텐츠를 받는 백엔드를 운영하지 않으며 제3자 분석·광고 SDK를 포함하지 않는다고 밝힙니다.** 메시지, 파일, 이미지, 음성 입력은 기기에서 선택한 서버나 제공업체로 직접 전송되고, 자격 증명은 iOS 키체인 또는 Android Keystore에 저장됩니다. 기본적으로 로그인한 상태의 직접 채팅은 활성 Open WebUI 서버에도 동기화되며, 새 직접 채팅은 기기에만 보관하도록 선택할 수 있습니다.
+- 직접 연결 모델에서 기기 내 웹 검색을 켜면 검색어가 휴대폰에서 공개 검색 엔진(기본값은 DuckDuckGo 우선)으로 전송됩니다.
+- **가격.** App Store는 일회성 유료이고 Google Play와 GitHub의 Android 버전은 무료입니다. 인앱 구매는 확인하지 않았습니다.
+- **데스크톱 앱.** 0.2.3 버전이 출시되었습니다. 프로젝트에 따르면 Windows 설치 파일은 아직 코드 서명이 없습니다.
+- **개발자 신원.** Google Play 등록 정보는 이름과 국가 인도를 표시하지만, 처리방침과 웹사이트에는 회사명이나 주소가 없습니다.
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319)
+- App Store 등록 정보상 Hermes Agent용 클라이언트
+- 2026년 12월 13일 App Store에는 한국 ₩6,600, 미국 $3.99, 영국 £3.99, 독일·스페인·프랑스 3,99 €, 일본 ¥600, 브라질 R$ 24,90, 사우디아라비아 17.99 SAR, 아랍에미리트 14.99 AED가 표시되었습니다. 중국 본토 스토어에는 앱이 없었습니다. Google Play에서는 무료입니다.
+- 있습니다. Conduit Desktop은 [GitHub Releases](https://github.com/cogwheel0/conduit/releases)에서 받을 수 있으며 Apple Silicon의 macOS 14 이상(서명·공증 완료), x64의 Windows 10 이상(설치 파일 미서명), Linux x86_64를 지원합니다. 0.2.3은 2026년 12월 9일 버전입니다.
+- README에는 14개 로캘이 있고 App Store의 언어 수도 같습니다: 영어, 독일어, 스페인어, 프랑스어, 이탈리아어, 일본어, 한국어, 네덜란드어, 러시아어, 중국어 간체·번체, 체코어, 슬로바키아어, 폴란드어.
+- Android에서는 무료입니다. Google Play에 무료로 등록되어 있고 GitHub Releases에는 Google 서비스가 없는 빌드를 포함한 APK가 첨부됩니다. iPhone과 iPad에서는 유료 다운로드입니다. 소스 코드는 GPL-3.0입니다.
+- Conduit과 Hermes Conduit은 같은 앱입니까?
+- 아닙니다. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764)은 Long Cheung Ho가 만든 별도의 무료 Hermes 클라이언트이며, 등록 정보에는 iPhone, iPad, Mac, Apple Watch가 나와 있습니다. 이 리뷰는 cogwheel의 Conduit(\"Conduit: Open WebUI & AI\")을 다룹니다.
+- Hermes 에이전트에는 Conduit과 Hermex 중 무엇입니까?
+- [Hermex](https://apps.apple.com/us/app/hermex/id6767006319)는 iPhone·iPad용 무료 MIT 라이선스 Hermes Agent 클라이언트입니다. Conduit은 Android와 데스크톱도 지원하며 Open WebUI, LibreChat, 직접 제공업체에도 연결합니다. PromptQuorum은 두 앱 모두 테스트하지 않았습니다.
+- Conduit은 휴대폰이나 데스크톱에서 직접 운영하는 Open WebUI 서버, Hermes 에이전트, 모델 엔드포인트에 접속할 수 있는, 활발히 업데이트되는 오픈소스 수단이며 리버스 프록시 환경에 맞는 로그인 경로를 갖추고 있습니다. 성능은 여기서 검증하지 않았고 개발자는 개인입니다. 이미 자체 서버를 운영하는 분께 맞으며, 감사를 거친 개인정보 보장이 필요한 분은 방침을 증명이 아닌 주장으로 받아들여야 합니다.
+- [Conduit 웹사이트](https://conduit.mobile): 기능, 플랫폼, 가격 설명, FAQ.
+- [App Store의 Conduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287): 스토어별 가격, 버전, 크기, 언어, 개인정보 라벨.
+- [Google Play의 Conduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit): 가격, 업데이트 날짜, 다운로드 구간, 개발자 정보.
+- [GitHub의 Conduit](https://github.com/cogwheel0/conduit): README, 라이선스, 릴리스, 커밋.
+- [개인정보 처리방침](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md): 데이터 흐름, 푸시 릴레이, 권한, 2026년 11월 12일 시행.
+- [Conduit의 Hermes 설정 가이드](https://conduit.mobile/docs/hermes/): 연결 방식과 푸시 요구 사항.
+- [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764)과 [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) App Store 등록 정보: 플랫폼, 가격, 개발자.

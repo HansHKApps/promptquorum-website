@@ -2,8 +2,8 @@
 // Slug: conduit-review
 // Companion to: reins-review, phantasm-review, enchanted-review
 // Sources: conduit.mobile, the App Store listing (id6749840287, iTunes lookup API incl. per-storefront prices), the Google Play listing
-// (app.cogwheel.conduit), the GitHub repo cogwheel0/conduit (README, GPL-3.0 LICENSE, releases, commits, PRIVACY_POLICY.md), all checked
-// 2026-11-17 — no hands-on testing. Storefront prices are per-storefront App Store prices, never converted.
+// (app.cogwheel.conduit), the GitHub repo cogwheel0/conduit (README, GPL-3.0 LICENSE, releases, commits, PRIVACY_POLICY.md), re-checked
+// 2026-12-13 — no hands-on testing. Storefront prices are per-storefront App Store prices, never converted.
 
 import type { Language } from '@/lib/blog/blogContent'
 import type { LLMArticle } from '@/lib/local-llms/types'
@@ -13,13 +13,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
-    "next_refresh_due": "2027-05-17",
+    "dateModified": "2026-12-13",
+    "next_refresh_due": "2027-06-13",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/conduit-review-hero-en.webp",
     "title": "Conduit Review: Mobile Client for Open WebUI and Your Own Models",
     "seoTitle": "Conduit Review: Open WebUI Client for iPhone and Android",
-    "intro": "Conduit is an open-source iPhone and Android app that connects to a self-hosted Open WebUI server and, since version 4.0, also to OpenAI-compatible endpoints, Ollama, OpenRouter, LibreChat and Hermes agents. This review is based on the maker's [website](https://conduit.mobile), the [App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) and [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) listings, the privacy policy and the [GitHub repository](https://github.com/cogwheel0/conduit), checked on 17 November 2026; PromptQuorum has not tested the app hands-on.",
+    "intro": "Conduit is an open-source iPhone and Android app that connects to a self-hosted Open WebUI server and, since version 4.0, also to OpenAI-compatible endpoints, Ollama, OpenRouter, LibreChat and Hermes agents. This review is based on the maker's [website](https://conduit.mobile), the [App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) and [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) listings, the privacy policy and the [GitHub repository](https://github.com/cogwheel0/conduit); PromptQuorum has not tested the app hands-on.",
     "metaDescription": "Conduit review: native iPhone and Android client for Open WebUI, OpenAI-compatible endpoints, Ollama and Hermes agents. GPL-3.0, paid on iOS. Untested.",
     "twitterDescription": "Conduit review: a Flutter client for self-hosted Open WebUI that also connects to Ollama, OpenRouter and Hermes. What the sources confirm and what they do not.",
     "audience": "iPhone and Android users who self-host Open WebUI or run their own model endpoints and want to know what Conduit does, what it costs and which claims remain unconfirmed.",
@@ -34,7 +34,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "open webui client iphone",
       "open webui android app",
       "self-hosted ai chat app",
-      "hermes agent mobile client"
+      "hermes agent mobile client",
+      "conduit hermes",
+      "conduit android",
+      "conduit hermes android"
     ],
     "current_models_mentioned": [
       "Apple Foundation Models"
@@ -43,7 +46,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Android phone"
     ],
-    "leadAnswerBlock": "**Conduit (version 4.3.1, released on 11 November 2026) is an open-source iPhone and Android client for Open WebUI that, since version 4.0, also talks directly to OpenAI-compatible endpoints, Ollama, OpenRouter and Hermes agents.** It is built with Flutter and licensed GPL-3.0. The developer says chats stay on the device and no backend of its own receives your content; every statement here comes from the maker's site, the store listings and the repository.",
+    "leadAnswerBlock": "**Conduit is an open-source client for your own Open WebUI server, model endpoints or Hermes agent, on iPhone and Android (version 4.3.4, 8 December 2026) and, as Conduit Desktop, on macOS, Windows and Linux (0.2.3).** It is licensed GPL-3.0, free on Google Play and a paid download on the App Store, where version 4.3.2 was listed on 13 December 2026. The developer says no backend of its own receives your chats; PromptQuorum has not tested the app.",
     "quickAnswerTop": {
       "en": {
         "question": "Does Conduit need an Open WebUI server?",
@@ -52,9 +55,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Per the README, the Open WebUI connection offers the full feature set, including folders, notes, channels and the workspace.",
           "Chats, notes and drafts are stored on the device, including offline, according to the maker.",
           "Voice input and a voice-call mode are listed in the features.",
-          "The iOS version costs money on the App Store; the Android version is listed without a price."
+          "Android: free on Google Play. iPhone and iPad: a paid App Store download, $3.99 in the US on 13 December 2026."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -81,6 +84,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Features Confirmed by the Sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Conduit and Hermes Agent on Android and iPhone",
+        "anchor": "hermes-agent"
       },
       {
         "label": "Data Flow and Privacy",
@@ -131,16 +138,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance: version 4.3.1 was released on 11 November 2026 and the GitHub repository was last pushed on 17 November 2026, so no stale-project warning applies.",
+          "Maintenance: app version 4.3.4 was released on 8 December 2026, desktop 0.2.3 on 9 December, and the last GitHub push was on 12 December 2026, so no stale-project warning applies.",
           "Backends: six connection types, from Open WebUI and direct provider endpoints to Hermes agents and Apple's on-device model.",
           "Licence: GPL-3.0 source code; the store builds are separate downloads.",
           "Voice: voice input and a voice-call mode are listed, but not tested here.",
-          "Maker: an individual developer, with no company or country named in the sources."
+          "Maker: an individual developer. The Google Play listing shows the name Tunap Paul and the country India; no company is named."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "This review is based on the maker's website, the store listings, the privacy policy and the GitHub repository, checked on 17 November 2026. PromptQuorum has not installed, run or benchmarked the app, so speed, voice quality and reliability are not assessed."
+            "text": "This review is based on the maker's website, the store listings, the privacy policy and the GitHub repository. PromptQuorum has not installed, run or benchmarked the app, so speed, voice quality and reliability are not assessed."
           }
         ]
       },
@@ -156,7 +163,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Get It",
         "content": [
-          "**Conduit is a store download for iPhone, iPad and Android, with the same builds also attached to GitHub Releases.**"
+          "**Conduit is a store download for iPhone, iPad and Android; Android APKs and the desktop installers are attached to GitHub Releases.**"
         ],
         "columns": [
           "Option",
@@ -165,11 +172,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "iPhone and iPad",
-            "How to get it": "[Conduit on the App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), paid download, $3.99 on the US storefront"
+            "How to get it": "[Conduit on the App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), paid, $3.99 on the US storefront"
           },
           {
             "Option": "Android",
-            "How to get it": "[Conduit on Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), listed with an Install button and no price"
+            "How to get it": "[Conduit on Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), free"
+          },
+          {
+            "Option": "Desktop",
+            "How to get it": "macOS, Windows, Linux installers on [GitHub Releases](https://github.com/cogwheel0/conduit/releases)"
           },
           {
             "Option": "Website",
@@ -181,10 +192,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Source code",
-            "How to get it": "[github.com/cogwheel0/conduit](https://github.com/cogwheel0/conduit), GPL-3.0; releases include APK and IPA files"
+            "How to get it": "[GitHub](https://github.com/cogwheel0/conduit), GPL-3.0; [releases](https://github.com/cogwheel0/conduit/releases) carry Android APKs"
           }
         ],
-        "note": "Version reviewed: 4.3.1, released on 11 November 2026 per the App Store and GitHub; the iOS app is 122.6 MB. The website says Conduit has no paid tiers, while the App Store charges for the download; the sources do not explain the difference. Prices vary by storefront."
+        "note": "App version reviewed: 4.3.4 (GitHub and Google Play, 8 December 2026); the App Store listed 4.3.2 (23 November 2026, 126.7 MB). The website states there is no subscription, premium tier or account with the developer; the iOS app is a one-time paid download. Prices vary by storefront."
       },
       "requirements": {
         "id": "requirements",
@@ -208,7 +219,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Server mode",
-            "What the sources say": "Your own Open WebUI (0.11 tracked), LibreChat 0.8.8 or newer (beta) or a Hermes server, reachable from the phone"
+            "What the sources say": "Your Open WebUI (0.14.0), LibreChat 0.8.8+ (beta) or Hermes server, reachable from the phone"
+          },
+          {
+            "Item": "Desktop app",
+            "What the sources say": "macOS 14+ on Apple silicon; Windows 10+ (x64); Linux x86_64 (.deb or .rpm)"
           },
           {
             "Item": "Account",
@@ -257,16 +272,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Chat.** Token streaming over WebSocket, file and image attachments, conversation search, temporary chats, and native rendering of code, math, Mermaid diagrams and citations.",
           "**Voice.** Voice input with on-device or server speech recognition, plus a full voice-call mode.",
           "**Self-hosting sign-in.** Password, LDAP, JWT, SSO and OAuth, custom headers, and reverse-proxy flows for oauth2-proxy, Authelia, Authentik, Pangolin and Cloudflare Tunnel.",
-          "**Phone integration.** Home-screen widgets on iOS and Android, a share sheet, iOS App Intents and Shortcuts, offline notes and optional push notifications."
+          "**Phone integration.** Home-screen widgets on iOS and Android, a share sheet, iOS App Intents and Shortcuts, offline notes and optional push notifications.",
+          "**Away from home.** Optional built-in Tailscale (off by default), for reaching a server on your own tailnet.",
+          "**Notifications and accounts.** Optional end-to-end encrypted push for Open WebUI and Hermes, several accounts side by side, and on-device web search for direct models that have none."
         ],
         "note": "Server-dependent features such as channels, notes, web search and image generation appear only when your deployment exposes them, per the README."
+      },
+      "hermes": {
+        "id": "hermes-agent",
+        "title": "Conduit and Hermes Agent on Android and iPhone",
+        "content": [
+          "**Conduit connects to a Hermes Agent server that you host, on both Android and iPhone; the [setup guide](https://conduit.mobile/docs/hermes/) describes two modes.**"
+        ],
+        "items": [
+          "**Responses API.** Choose Hermes Agent, enter the server address with its port (the guide's example is `http://192.168.1.10:8642`) and paste the server's `API_SERVER_KEY`.",
+          "**Desktop Gateway.** Sign in as a Hermes user and pick a profile; give the gateway a fixed `HERMES_DASHBOARD_BASIC_AUTH_SECRET` value, because without one a restart ends the Conduit session.",
+          "**Push.** Notifications need the Conduit push plugin on the server and Hermes 0.21.2 or newer.",
+          "**Away from home.** Expect a confirmation prompt for unencrypted `http://` addresses beyond your local network; HTTPS or a VPN such as Tailscale avoids it."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Data Flow and Privacy",
         "content": [
-          "**The privacy policy, effective 9 November 2026, says the app operates no backend that receives your content and includes no third-party analytics or advertising SDKs.** Messages, files, images and voice input go straight from the device to the server or provider you chose; credentials sit in the iOS Keychain or Android Keystore. By default a direct chat is also synced to your active Open WebUI server when you are signed in, and you can keep new direct chats on the device only.",
-          "One developer-operated service exists: an optional push-notification relay that, per the policy, only carries encrypted notifications it cannot read and keeps no database or access logs. The Google Play build includes Firebase Cloud Messaging for push only; a FOSS Android build contains no Google services. The App Store listing shows \"Data Not Collected\", which Apple notes is unverified."
+          "**The privacy policy, effective 12 November 2026, says the app operates no backend that receives your content and includes no third-party analytics or advertising SDKs.** Messages, files, images and voice input go straight from the device to the server or provider you chose; credentials sit in the iOS Keychain or Android Keystore. By default a direct chat is also synced to your active Open WebUI server when you are signed in, and you can keep new direct chats on the device only.",
+          "One developer-operated service exists: an optional push-notification relay that, per the policy, only carries encrypted notifications it cannot read and keeps no database or access logs. The Google Play build includes Firebase Cloud Messaging for push only; a FOSS Android build contains no Google services. The App Store listing shows \"Data Not Collected\", which Apple notes is unverified.",
+          "With on-device search enabled, a direct model's queries travel from your phone to public search engines, trying DuckDuckGo first unless you choose another."
         ],
         "callouts": [
           {
@@ -289,10 +320,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "What We Could Not Verify",
         "items": [
           "**Performance.** Streaming reliability, voice quality, battery use and behaviour behind a given reverse proxy are untested.",
-          "**Price.** The site says free with no paid tiers, but the App Store charges; what the purchase includes beyond store access is not stated.",
-          "**Mac app.** The README describes Conduit Desktop for Apple Silicon Macs, but none of the 100 most recent GitHub releases carried a desktop tag on 17 November 2026.",
+          "**Price.** The App Store charges a one-time price while Google Play and GitHub offer the Android app free; in-app purchases were not checked.",
+          "**Desktop apps.** Version 0.2.3 is released; according to the project, its Windows setup file still lacks a code signature.",
           "**Beta and new providers.** LibreChat support is labelled beta, and the Apple on-device and Private Cloud Compute options depend on iOS 26 and iOS 27.",
-          "**Maker identity.** The sources name an App Store seller and a GitHub account, but no company, address or country."
+          "**Maker identity.** The Google Play listing gives a name and the country India; the privacy policy and website name no company or address."
         ]
       },
       "vsAlternatives": {
@@ -306,6 +337,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Key difference"
         ],
         "rows": [
+          {
+            "App": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319)",
+            "Platforms": "iPhone, iPad",
+            "Price / license": "Free / MIT",
+            "Key difference": "Client for Hermes Agent, per its App Store listing"
+          },
           {
             "App": "Reins",
             "Platforms": "iPhone, iPad",
@@ -333,15 +370,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "What does Conduit cost on different storefronts?",
-            "a": "The App Store listing showed $3.99 in the United States, 3,99 € in Germany, Spain and France, ¥600 in Japan, ₩6,600 in South Korea and R$ 24,90 in Brazil on 17 November 2026. Google Play lists the app with an Install button and no price, and the GitHub releases attach APK and IPA files."
+            "a": "On 13 December 2026 the App Store showed $3.99 in the United States, £3.99 in the UK, 3,99 € in Germany, Spain and France, ¥600 in Japan, ₩6,600 in South Korea, R$ 24,90 in Brazil, SAR 17.99 in Saudi Arabia and AED 14.99 in the UAE; the app did not appear in the mainland China storefront. Google Play lists it free."
           },
           {
             "q": "Which models does Conduit run itself?",
             "a": "None of its own: models run on your server or provider. The exception is Apple's on-device model on eligible iOS 26 iPhones, which works offline with a 4K context window but has no image input or tool calling, per the README."
           },
           {
-            "q": "Is there a Mac version?",
-            "a": "The README describes Conduit Desktop for Apple Silicon Macs with macOS 14 or later, signed, notarized and updated through Sparkle. No desktop release was found on GitHub on 17 November 2026, so it is unconfirmed."
+            "q": "Is there a Mac or desktop version?",
+            "a": "Yes. Conduit Desktop is on [GitHub Releases](https://github.com/cogwheel0/conduit/releases) for macOS 14 or later on Apple silicon (signed and notarized), Windows 10 or later on x64 (installer not code-signed yet) and Linux x86_64. Version 0.2.3 is dated 9 December 2026."
           },
           {
             "q": "Do push notifications send my chats through the developer?",
@@ -349,24 +386,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Which interface languages does Conduit support?",
-            "a": "The README lists 14 locales: English, German, Spanish, French, Italian, Japanese, Korean, Dutch, Russian, Simplified and Traditional Chinese, Czech, Slovak and Polish. The App Store lists 12 languages."
+            "a": "The README lists 14 locales, and the App Store lists the same number: English, German, Spanish, French, Italian, Japanese, Korean, Dutch, Russian, Simplified and Traditional Chinese, Czech, Slovak and Polish."
+          },
+          {
+            "q": "Is Conduit free?",
+            "a": "On Android, yes: Google Play lists it free and GitHub Releases attaches APKs, including a build without Google services. On iPhone and iPad it is a paid App Store download. The source code is GPL-3.0."
+          },
+          {
+            "q": "Is Conduit the same app as Hermes Conduit?",
+            "a": "No. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) is a separate, free client for Hermes by Long Cheung Ho; its App Store listing names iPhone, iPad, Mac and Apple Watch. This review covers Conduit by cogwheel, listed as \"Conduit: Open WebUI & AI\"."
+          },
+          {
+            "q": "Conduit or Hermex for a Hermes agent?",
+            "a": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319) is a free, MIT-licensed client for Hermes Agent on iPhone and iPad. Conduit also covers Android and desktop and connects to Open WebUI, LibreChat and direct providers. PromptQuorum has not tested either app."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Conduit is an actively updated, open-source way to reach a self-hosted Open WebUI server, or a direct model endpoint, from an iPhone or Android phone, with sign-in paths that suit real reverse-proxy setups. Against that, the sources leave open how it performs, why the iOS version is paid while the site says free, whether the Mac app is released, and who the maker is. It suits people who already run their own server and can try the Android build or read the code first; anyone needing audited privacy claims should treat the policy as a declaration, not proof."
+        "content": "Conduit is an actively updated, open-source way to reach a self-hosted Open WebUI server, a Hermes agent or a direct model endpoint from a phone or desktop, with sign-in paths suited to reverse-proxy setups. Its performance is untested here and the maker is an individual. It suits people who already run their own server; anyone needing audited privacy claims should treat the policy as a declaration, not proof."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Conduit website](https://conduit.mobile) — features, platforms, pricing statement and store links, checked 17 November 2026.",
-          "[Conduit on the App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) — seller, price per storefront, version, size and privacy label, checked 17 November 2026.",
-          "[Conduit on Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) — install button, update date and download band, checked 17 November 2026.",
-          "[Conduit on GitHub](https://github.com/cogwheel0/conduit) — README, GPL-3.0 licence file, releases and commits, checked 17 November 2026.",
-          "[Conduit privacy policy](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md) — data flow, push relay and permissions, effective 9 November 2026."
+          "[Conduit website](https://conduit.mobile): features, platforms, pricing statement and FAQ.",
+          "[Conduit on the App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287): price per storefront, version, size, languages and privacy label.",
+          "[Conduit on Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit): price, update date, download band and developer details.",
+          "[Conduit on GitHub](https://github.com/cogwheel0/conduit): README, licence file, releases and commits.",
+          "[Conduit privacy policy](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md): data flow, push relay and permissions, effective 12 November 2026.",
+          "[Conduit Hermes setup guide](https://conduit.mobile/docs/hermes/): connection modes and push requirements.",
+          "[Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) and [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) App Store listings: platforms, price and developer."
         ]
       },
       "relatedReading": {
@@ -382,91 +433,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "[Local LLM Software Directory](/directory) — the full catalogue of local AI tools."
         ]
       }
-    },
-    "schema": {
-      "@context": "https://schema.org",
-      "@type": "TechArticle",
-      "headline": "Conduit Review: Mobile Client for Open WebUI and Your Own Models",
-      "description": "Conduit review: a native iPhone and Android client for Open WebUI, OpenAI-compatible endpoints, Ollama, OpenRouter and Hermes agents. Pricing, requirements, privacy and what the sources leave unconfirmed.",
-      "url": "https://www.promptquorum.com/power-local-llm/conduit-review",
-      "inLanguage": "en",
-      "datePublished": "2026-11-17",
-      "dateModified": "2026-11-17",
-      "author": {
-        "@type": "Person",
-        "name": "Hans Kuepper",
-        "sameAs": "https://www.linkedin.com/in/hanskuepper/"
-      },
-      "publisher": {
-        "@type": "Organization",
-        "name": "PromptQuorum",
-        "url": "https://www.promptquorum.com"
-      },
-      "educationalLevel": "Beginner",
-      "proficiencyLevel": "Beginner",
-      "audience": {
-        "@type": "Audience",
-        "audienceType": "iPhone and Android users evaluating a mobile client for Open WebUI and self-hosted models"
-      },
-      "about": [
-        {
-          "@type": "Thing",
-          "name": "Conduit"
-        },
-        {
-          "@type": "Thing",
-          "name": "Open WebUI"
-        },
-        {
-          "@type": "Thing",
-          "name": "Ollama"
-        },
-        {
-          "@type": "Thing",
-          "name": "Self-hosted AI"
-        }
-      ],
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.promptquorum.com/power-local-llm/conduit-review"
-      }
-    },
-    "breadcrumbSchema": {
-      "@context": "https://schema.org",
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.promptquorum.com"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Power Local LLM",
-          "item": "https://www.promptquorum.com/power-local-llm"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Conduit Review",
-          "item": "https://www.promptquorum.com/power-local-llm/conduit-review"
-        }
-      ]
     }
   },
   de: {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
-    "next_refresh_due": "2027-05-17",
+    "dateModified": "2026-12-13",
+    "next_refresh_due": "2027-06-13",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/conduit-review-hero-de.webp",
     "title": "Conduit-Rezension: Mobiler Client für Open WebUI und eigene Modelle",
     "seoTitle": "Conduit-Rezension: Open-WebUI-Client für Android & iPhone",
-    "intro": "Conduit ist eine Open-Source-App für iPhone und Android, die sich mit einem selbst gehosteten Open-WebUI-Server verbindet und seit Version 4.0 auch mit OpenAI-kompatiblen Endpunkten, Ollama, OpenRouter, LibreChat und Hermes-Agenten. Diese Rezension stützt sich auf die [Website](https://conduit.mobile) des Entwicklers, die Einträge im [App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) und bei [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), die Datenschutzerklärung und das [GitHub-Repository](https://github.com/cogwheel0/conduit), geprüft am 17. November 2026; PromptQuorum hat die App nicht praktisch getestet.",
+    "intro": "Conduit ist eine Open-Source-App für iPhone und Android, die sich mit einem selbst gehosteten Open-WebUI-Server verbindet und seit Version 4.0 auch mit OpenAI-kompatiblen Endpunkten, Ollama, OpenRouter, LibreChat und Hermes-Agenten. Diese Rezension stützt sich auf die [Website](https://conduit.mobile) des Entwicklers, die Einträge im [App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) und bei [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), die Datenschutzerklärung und das [GitHub-Repository](https://github.com/cogwheel0/conduit); PromptQuorum hat die App nicht praktisch getestet.",
     "metaDescription": "Conduit-Rezension: nativer iPhone-/Android-Client für Open WebUI, OpenAI-kompatible Endpunkte, Ollama, Hermes. GPL-3.0, iOS kostenpflichtig. Ungetestet.",
     "twitterDescription": "Conduit-Rezension: ein Flutter-Client für selbst gehostetes Open WebUI, der auch Ollama, OpenRouter und Hermes anbindet. Was die Quellen bestätigen und was nicht.",
     "audience": "iPhone- und Android-Nutzer, die Open WebUI selbst hosten oder eigene Modell-Endpunkte betreiben und wissen möchten, was Conduit leistet, was es kostet und welche Angaben unbestätigt bleiben.",
@@ -481,7 +460,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "open webui client iphone",
       "open webui android app",
       "selbst gehostete ki chat app",
-      "hermes agent mobiler client"
+      "hermes agent mobiler client",
+      "conduit hermes",
+      "conduit android",
+      "was ist conduit"
     ],
     "current_models_mentioned": [
       "Apple Foundation Models"
@@ -490,7 +472,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Android-Smartphone"
     ],
-    "leadAnswerBlock": "**Conduit (Version 4.3.1, veröffentlicht am 11. November 2026) ist ein Open-Source-Client für iPhone und Android, der Open WebUI anbindet und seit Version 4.0 auch direkt mit OpenAI-kompatiblen Endpunkten, Ollama, OpenRouter und Hermes-Agenten spricht.** Die App ist mit Flutter gebaut und steht unter der GPL-3.0. Laut Entwickler bleiben Chats auf dem Gerät, und kein eigenes Backend erhält Ihre Inhalte; jede Aussage hier stammt von der Website des Entwicklers, den Store-Einträgen und dem Repository.",
+    "leadAnswerBlock": "**Conduit ist ein Open-Source-Client für Ihren eigenen Open-WebUI-Server, Modell-Endpunkte oder Hermes-Agenten, auf iPhone und Android (Version 4.3.4, 8. Dezember 2026) sowie als Conduit Desktop auf macOS, Windows und Linux (0.2.3).** Die App steht unter der GPL-3.0, ist bei Google Play kostenlos und im App Store ein kostenpflichtiger Download, wo am 13. Dezember 2026 Version 4.3.2 gelistet war. Laut Entwickler erhält kein eigenes Backend Ihre Chats; PromptQuorum hat die App nicht getestet.",
     "quickAnswerTop": {
       "de": {
         "question": "Braucht Conduit einen Open-WebUI-Server?",
@@ -499,9 +481,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Laut README bietet die Open-WebUI-Verbindung den vollen Funktionsumfang, darunter Ordner, Notizen, Kanäle und den Arbeitsbereich.",
           "Chats, Notizen und Entwürfe liegen laut Entwickler auf dem Gerät, auch offline.",
           "Spracheingabe und ein Sprachanruf-Modus gehören zu den genannten Funktionen.",
-          "Die iOS-Version kostet im App Store Geld; die Android-Version wird ohne Preis gelistet."
+          "Android: bei Google Play kostenlos. iPhone und iPad: kostenpflichtiger Download, 3,99 € im deutschen App Store (13. Dezember 2026)."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -528,6 +510,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Von den Quellen bestätigte Funktionen",
         "anchor": "key-features"
+      },
+      {
+        "label": "Conduit mit Hermes Agent unter Android und iPhone",
+        "anchor": "hermes-agent"
       },
       {
         "label": "Datenfluss und Datenschutz",
@@ -578,16 +564,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Pflege: Version 4.3.1 erschien am 11. November 2026, das GitHub-Repository wurde zuletzt am 17. November 2026 aktualisiert; ein Warnhinweis für veraltete Projekte entfällt daher.",
+          "Pflege: App-Version 4.3.4 erschien am 8. Dezember 2026, Desktop 0.2.3 am 9. Dezember, der letzte GitHub-Push war am 12. Dezember 2026; ein Warnhinweis für veraltete Projekte entfällt daher.",
           "Backends: sechs Verbindungsarten, von Open WebUI und direkten Anbieter-Endpunkten bis zu Hermes-Agenten und Apples On-Device-Modell.",
           "Lizenz: Quellcode unter GPL-3.0; die Store-Versionen sind eigene Downloads.",
           "Sprache: Spracheingabe und ein Sprachanruf-Modus sind aufgeführt, hier aber nicht getestet.",
-          "Entwickler: eine Einzelperson; die Quellen nennen weder ein Unternehmen noch ein Land."
+          "Entwickler: eine Einzelperson. Der Google-Play-Eintrag nennt den Namen Tunap Paul und das Land Indien, aber kein Unternehmen."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Diese Rezension stützt sich auf die Website des Entwicklers, die Store-Einträge, die Datenschutzerklärung und das GitHub-Repository, geprüft am 17. November 2026. PromptQuorum hat die App nicht installiert, ausgeführt oder gemessen; Geschwindigkeit, Sprachqualität und Zuverlässigkeit sind daher nicht bewertet."
+            "text": "Diese Rezension stützt sich auf die Website des Entwicklers, die Store-Einträge, die Datenschutzerklärung und das GitHub-Repository. PromptQuorum hat die App nicht installiert, ausgeführt oder gemessen; Geschwindigkeit, Sprachqualität und Zuverlässigkeit sind daher nicht bewertet."
           }
         ]
       },
@@ -603,7 +589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Bezugsquelle",
         "content": [
-          "**Conduit ist ein Store-Download für iPhone, iPad und Android; dieselben Builds hängen auch an den GitHub-Releases.**"
+          "**Conduit ist ein Store-Download für iPhone, iPad und Android; Android-APKs und die Desktop-Installer hängen an den GitHub-Releases.**"
         ],
         "columns": [
           "Option",
@@ -612,11 +598,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "iPhone und iPad",
-            "Bezug": "[Conduit im App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), kostenpflichtiger Download, 3,99 € im deutschen App Store"
+            "Bezug": "[Conduit im App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), kostenpflichtig, 3,99 € im deutschen App Store"
           },
           {
             "Option": "Android",
-            "Bezug": "[Conduit bei Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), mit Installieren-Schaltfläche und ohne Preis gelistet"
+            "Bezug": "[Conduit bei Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), kostenlos"
+          },
+          {
+            "Option": "Desktop",
+            "Bezug": "Installer für macOS, Windows, Linux bei [GitHub Releases](https://github.com/cogwheel0/conduit/releases)"
           },
           {
             "Option": "Website",
@@ -628,10 +618,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Quellcode",
-            "Bezug": "[github.com/cogwheel0/conduit](https://github.com/cogwheel0/conduit), GPL-3.0; die Releases enthalten APK- und IPA-Dateien"
+            "Bezug": "[GitHub](https://github.com/cogwheel0/conduit), GPL-3.0; die [Releases](https://github.com/cogwheel0/conduit/releases) enthalten Android-APKs"
           }
         ],
-        "note": "Geprüfte Version: 4.3.1, laut App Store und GitHub am 11. November 2026 veröffentlicht; die iOS-App umfasst 122,6 MB. Die Website nennt keine bezahlten Stufen, der App Store verlangt dagegen Geld für den Download; die Quellen erklären den Unterschied nicht. Preise unterscheiden sich je nach Store."
+        "note": "Geprüfte App-Version: 4.3.4 (GitHub und Google Play, 8. Dezember 2026); der App Store führte 4.3.2 (23. November 2026, 126,7 MB). Laut Website gibt es beim Entwickler weder Abo noch Premium-Stufe noch Konto; die iOS-App ist ein einmaliger Kauf. Preise unterscheiden sich je nach Store."
       },
       "requirements": {
         "id": "requirements",
@@ -655,7 +645,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Punkt": "Server-Modus",
-            "Was die Quellen sagen": "Ihr eigenes Open WebUI (0.11 unterstützt), LibreChat ab 0.8.8 (Beta) oder ein Hermes-Server, vom Telefon erreichbar"
+            "Was die Quellen sagen": "Eigenes Open WebUI (0.14.0), LibreChat ab 0.8.8 (Beta) oder Hermes-Server, vom Telefon erreichbar"
+          },
+          {
+            "Punkt": "Desktop-App",
+            "Was die Quellen sagen": "macOS 14+ (Apple Silicon); Windows 10+ (x64); Linux x86_64 (.deb oder .rpm)"
           },
           {
             "Punkt": "Konto",
@@ -704,16 +698,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Chat.** Token-Streaming per WebSocket, Datei- und Bildanhänge, Konversationssuche, temporäre Chats und native Darstellung von Code, Formeln, Mermaid-Diagrammen und Quellenangaben.",
           "**Sprache.** Spracheingabe mit Spracherkennung auf dem Gerät oder auf dem Server sowie ein vollständiger Sprachanruf-Modus.",
           "**Anmeldung bei Self-Hosting.** Passwort, LDAP, JWT, SSO und OAuth, eigene Header sowie Reverse-Proxy-Abläufe für oauth2-proxy, Authelia, Authentik, Pangolin und Cloudflare Tunnel.",
-          "**Einbindung ins Telefon.** Widgets auf dem Startbildschirm unter iOS und Android, Teilen-Menü, iOS-App-Intents und Kurzbefehle, Offline-Notizen und optionale Push-Benachrichtigungen."
+          "**Einbindung ins Telefon.** Widgets auf dem Startbildschirm unter iOS und Android, Teilen-Menü, iOS-App-Intents und Kurzbefehle, Offline-Notizen und optionale Push-Benachrichtigungen.",
+          "**Unterwegs.** Optional integriertes Tailscale (standardmäßig aus), um einen Server im eigenen Tailnet zu erreichen.",
+          "**Benachrichtigungen und Konten.** Optionale Ende-zu-Ende-verschlüsselte Push-Nachrichten für Open WebUI und Hermes, mehrere Konten nebeneinander und Websuche auf dem Gerät für direkte Modelle ohne eigene Suche."
         ],
         "note": "Laut README erscheinen serverabhängige Funktionen wie Kanäle, Notizen, Websuche und Bilderzeugung nur, wenn Ihre Installation sie bereitstellt."
+      },
+      "hermes": {
+        "id": "hermes-agent",
+        "title": "Conduit mit Hermes Agent unter Android und iPhone",
+        "content": [
+          "**Conduit verbindet sich unter Android und iPhone mit einem selbst gehosteten Hermes-Agent-Server; die [Anleitung](https://conduit.mobile/docs/hermes/) beschreibt zwei Modi.**"
+        ],
+        "items": [
+          "**Responses API.** Wählen Sie Hermes Agent, geben Sie die Serveradresse mit Port ein (Beispiel der Anleitung: `http://192.168.1.10:8642`) und fügen Sie den `API_SERVER_KEY` des Servers ein.",
+          "**Desktop Gateway.** Melden Sie sich als Hermes-Nutzer an und wählen Sie ein Profil; setzen Sie `HERMES_DASHBOARD_BASIC_AUTH_SECRET` auf dem Gateway, sonst meldet jeder Neustart Conduit ab.",
+          "**Push.** Benachrichtigungen brauchen das Conduit-Push-Plugin auf dem Server und Hermes 0.21.2 oder neuer.",
+          "**Unterwegs.** Vor unverschlüsseltem `http://` außerhalb des lokalen Netzes fragt die App nach; nutzen Sie HTTPS oder ein privates Netz wie Tailscale."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Datenfluss und Datenschutz",
         "content": [
-          "**Die Datenschutzerklärung, gültig ab 9. November 2026, sagt, dass die App kein Backend betreibt, das Ihre Inhalte erhält, und keine Analyse- oder Werbe-SDKs von Drittanbietern enthält.** Nachrichten, Dateien, Bilder und Spracheingaben gehen direkt vom Gerät an den gewählten Server oder Anbieter; Zugangsdaten liegen in der iOS-Keychain oder im Android-Keystore. Standardmäßig wird ein Direkt-Chat bei Anmeldung auch mit Ihrem aktiven Open-WebUI-Server synchronisiert; neue Direkt-Chats lassen sich nur auf dem Gerät behalten.",
-          "Einen vom Entwickler betriebenen Dienst gibt es: ein optionales Push-Relay, das laut Erklärung nur verschlüsselte Benachrichtigungen weiterreicht, die es nicht lesen kann, und weder Datenbank noch Zugriffsprotokolle führt. Der Google-Play-Build enthält Firebase Cloud Messaging ausschließlich für Push; ein FOSS-Android-Build enthält keine Google-Dienste. Der App-Store-Eintrag zeigt „Daten werden nicht erhoben“, was laut Apple ungeprüft ist."
+          "**Die Datenschutzerklärung, gültig ab 12. November 2026, sagt, dass die App kein Backend betreibt, das Ihre Inhalte erhält, und keine Analyse- oder Werbe-SDKs von Drittanbietern enthält.** Nachrichten, Dateien, Bilder und Spracheingaben gehen direkt vom Gerät an den gewählten Server oder Anbieter; Zugangsdaten liegen in der iOS-Keychain oder im Android-Keystore. Standardmäßig wird ein Direkt-Chat bei Anmeldung auch mit Ihrem aktiven Open-WebUI-Server synchronisiert; neue Direkt-Chats lassen sich nur auf dem Gerät behalten.",
+          "Einen vom Entwickler betriebenen Dienst gibt es: ein optionales Push-Relay, das laut Erklärung nur verschlüsselte Benachrichtigungen weiterreicht, die es nicht lesen kann, und weder Datenbank noch Zugriffsprotokolle führt. Der Google-Play-Build enthält Firebase Cloud Messaging ausschließlich für Push; ein FOSS-Android-Build enthält keine Google-Dienste. Der App-Store-Eintrag zeigt „Daten werden nicht erhoben“, was laut Apple ungeprüft ist.",
+          "Wenn Sie die Websuche auf dem Gerät für ein direktes Modell einschalten, gehen die Suchanfragen vom Telefon an eine öffentliche Suchmaschine (standardmäßig zuerst DuckDuckGo)."
         ],
         "callouts": [
           {
@@ -736,10 +746,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Was wir nicht überprüfen konnten",
         "items": [
           "**Leistung.** Streaming-Zuverlässigkeit, Sprachqualität, Akkuverbrauch und das Verhalten hinter einem bestimmten Reverse-Proxy sind ungetestet.",
-          "**Preis.** Die Website nennt die App kostenlos ohne bezahlte Stufen, der App Store verlangt aber Geld; was der Kauf über den Store-Zugang hinaus umfasst, steht nicht da.",
-          "**Mac-App.** Die README beschreibt Conduit Desktop für Apple-Silicon-Macs, doch keines der 100 neuesten GitHub-Releases trug am 17. November 2026 ein Desktop-Tag.",
+          "**Preis.** Der App Store verlangt einen einmaligen Preis, während Google Play und GitHub die Android-App kostenlos anbieten; In-App-Käufe wurden nicht geprüft.",
+          "**Desktop-Apps.** Version 0.2.3 ist veröffentlicht; der Windows-Installer ist laut Projekt noch nicht code-signiert.",
           "**Beta und neue Anbieter.** Die LibreChat-Unterstützung ist als Beta gekennzeichnet, und die Optionen Apple On-Device und Private Cloud Compute hängen von iOS 26 und iOS 27 ab.",
-          "**Identität des Entwicklers.** Die Quellen nennen einen App-Store-Verkäufer und ein GitHub-Konto, aber kein Unternehmen, keine Adresse und kein Land."
+          "**Identität des Entwicklers.** Der Google-Play-Eintrag nennt einen Namen und das Land Indien; Datenschutzerklärung und Website nennen weder Unternehmen noch Adresse."
         ]
       },
       "vsAlternatives": {
@@ -753,6 +763,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Hauptunterschied"
         ],
         "rows": [
+          {
+            "App": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319)",
+            "Plattformen": "iPhone, iPad",
+            "Preis / Lizenz": "Kostenlos / MIT",
+            "Hauptunterschied": "Client für Hermes Agent, laut App-Store-Eintrag"
+          },
           {
             "App": "Reins",
             "Plattformen": "iPhone, iPad",
@@ -780,15 +796,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Was kostet Conduit in den verschiedenen Stores?",
-            "a": "Der App-Store-Eintrag zeigte am 17. November 2026 3,99 $ in den USA, 3,99 € in Deutschland, Spanien und Frankreich, ¥600 in Japan, ₩6.600 in Südkorea und R$ 24,90 in Brasilien. Google Play führt die App mit Installieren-Schaltfläche und ohne Preis, und die GitHub-Releases enthalten APK- und IPA-Dateien."
+            "a": "Am 13. Dezember 2026 zeigte der App Store 3,99 € in Deutschland, Spanien und Frankreich, 3,99 $ in den USA, 3,99 £ im Vereinigten Königreich, ¥600 in Japan, ₩6.600 in Südkorea, R$ 24,90 in Brasilien, 17,99 SAR in Saudi-Arabien und 14,99 AED in den VAE; im Store für Festlandchina war die App nicht aufgeführt. Google Play führt sie kostenlos."
           },
           {
             "q": "Welche Modelle führt Conduit selbst aus?",
             "a": "Keine eigenen: Modelle laufen auf Ihrem Server oder beim Anbieter. Die Ausnahme ist Apples On-Device-Modell auf geeigneten iPhones mit iOS 26, das laut README offline mit einem Kontext von 4K läuft, aber weder Bildeingabe noch Werkzeugaufrufe bietet."
           },
           {
-            "q": "Gibt es eine Mac-Version?",
-            "a": "Die README beschreibt Conduit Desktop für Apple-Silicon-Macs ab macOS 14, signiert, notarisiert und über Sparkle aktualisiert. Am 17. November 2026 war auf GitHub kein Desktop-Release zu finden, daher bleibt es unbestätigt."
+            "q": "Gibt es eine Mac- oder Desktop-Version?",
+            "a": "Ja. Conduit Desktop liegt bei [GitHub Releases](https://github.com/cogwheel0/conduit/releases) für macOS 14 oder neuer auf Apple Silicon (signiert und notarisiert), Windows 10 oder neuer auf x64 (Installer noch nicht code-signiert) und Linux x86_64. Version 0.2.3 ist vom 9. Dezember 2026."
           },
           {
             "q": "Leiten Push-Benachrichtigungen meine Chats über den Entwickler?",
@@ -796,24 +812,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Welche Oberflächensprachen unterstützt Conduit?",
-            "a": "Die README nennt 14 Sprachversionen: Englisch, Deutsch, Spanisch, Französisch, Italienisch, Japanisch, Koreanisch, Niederländisch, Russisch, vereinfachtes und traditionelles Chinesisch, Tschechisch, Slowakisch und Polnisch. Der App Store führt 12 Sprachen."
+            "a": "Die README nennt 14 Sprachvarianten, der App Store ebenso viele: Englisch, Deutsch, Spanisch, Französisch, Italienisch, Japanisch, Koreanisch, Niederländisch, Russisch, vereinfachtes und traditionelles Chinesisch, Tschechisch, Slowakisch und Polnisch."
+          },
+          {
+            "q": "Ist Conduit kostenlos?",
+            "a": "Unter Android ja: Google Play führt die App kostenlos, und die GitHub-Releases enthalten APKs, darunter einen Build ohne Google-Dienste. Auf iPhone und iPad ist es ein kostenpflichtiger Download. Der Quellcode steht unter der GPL-3.0."
+          },
+          {
+            "q": "Ist Conduit dieselbe App wie Hermes Conduit?",
+            "a": "Nein. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) ist ein eigener, kostenloser Hermes-Client von Long Cheung Ho; der App-Store-Eintrag nennt iPhone, iPad, Mac und Apple Watch. Diese Rezension behandelt Conduit von cogwheel, gelistet als „Conduit: Open WebUI & AI“."
+          },
+          {
+            "q": "Conduit oder Hermex für einen Hermes-Agenten?",
+            "a": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319) ist ein kostenloser Client unter MIT-Lizenz für Hermes Agent auf iPhone und iPad. Conduit läuft zusätzlich unter Android und auf dem Desktop und verbindet auch Open WebUI, LibreChat und direkte Anbieter. PromptQuorum hat keine der beiden Apps getestet."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Fazit",
-        "content": "Conduit ist ein aktiv gepflegter Open-Source-Weg, von iPhone oder Android-Telefon auf einen selbst gehosteten Open-WebUI-Server oder einen direkten Modell-Endpunkt zuzugreifen, mit Anmeldewegen, die zu realen Reverse-Proxy-Setups passen. Dagegen lassen die Quellen offen, wie gut die App arbeitet, warum die iOS-Version kostet, während die Website „kostenlos“ sagt, ob die Mac-App veröffentlicht ist und wer dahintersteht. Sie eignet sich für Leute, die schon einen eigenen Server betreiben und zuerst den Android-Build testen oder den Code lesen können; wer geprüfte Datenschutzangaben braucht, sollte die Erklärung als Aussage, nicht als Beleg verstehen."
+        "content": "Conduit ist ein aktiv gepflegter Open-Source-Weg, von Telefon oder Desktop auf einen selbst gehosteten Open-WebUI-Server, einen Hermes-Agenten oder einen direkten Modell-Endpunkt zuzugreifen, mit Anmeldewegen für Reverse-Proxy-Setups. Die Leistung ist hier ungetestet, und dahinter steht eine Einzelperson. Die App passt zu Leuten mit eigenem Server; wer geprüfte Datenschutzangaben braucht, sollte die Erklärung als Aussage, nicht als Beleg verstehen."
       },
       "sources": {
         "id": "sources",
         "title": "Quellen",
         "items": [
-          "[Conduit-Website](https://conduit.mobile) — Funktionen, Plattformen, Preisangabe und Store-Links, geprüft am 17. November 2026.",
-          "[Conduit im App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) — Verkäufer, Preis je Store, Version, Größe und Datenschutz-Label, geprüft am 17. November 2026.",
-          "[Conduit bei Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) — Installieren-Schaltfläche, Aktualisierungsdatum und Download-Bereich, geprüft am 17. November 2026.",
-          "[Conduit auf GitHub](https://github.com/cogwheel0/conduit) — README, GPL-3.0-Lizenzdatei, Releases und Commits, geprüft am 17. November 2026.",
-          "[Conduit-Datenschutzerklärung](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md) — Datenfluss, Push-Relay und Berechtigungen, gültig ab 9. November 2026."
+          "[Conduit-Website](https://conduit.mobile): Funktionen, Plattformen, Preisangabe und FAQ.",
+          "[Conduit im App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287): Preise je Store, Version, Größe, Sprachen und Datenschutzlabel.",
+          "[Conduit bei Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit): Preis, Aktualisierungsdatum, Downloadklasse und Entwicklerangaben.",
+          "[Conduit auf GitHub](https://github.com/cogwheel0/conduit): README, Lizenzdatei, Releases und Commits.",
+          "[Datenschutzerklärung](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md): Datenfluss, Push-Relay und Berechtigungen, gültig ab 12. November 2026.",
+          "[Hermes-Anleitung von Conduit](https://conduit.mobile/docs/hermes/): Verbindungsmodi und Push-Voraussetzungen.",
+          "App-Store-Einträge zu [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) und [Hermex](https://apps.apple.com/us/app/hermex/id6767006319): Plattformen, Preis und Entwickler."
         ]
       },
       "relatedReading": {
@@ -835,13 +865,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
-    "next_refresh_due": "2027-05-17",
+    "dateModified": "2026-12-13",
+    "next_refresh_due": "2027-06-13",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/conduit-review-hero-es.webp",
     "title": "Reseña de Conduit: cliente móvil para Open WebUI y tus propios modelos",
     "seoTitle": "Reseña de Conduit: Open WebUI en iPhone y Android",
-    "intro": "Conduit es una app de código abierto para iPhone y Android que se conecta a un servidor Open WebUI autoalojado y, desde la versión 4.0, también a endpoints compatibles con OpenAI, Ollama, OpenRouter, LibreChat y agentes Hermes. Esta reseña se basa en el [sitio web](https://conduit.mobile) del desarrollador, las fichas de la [App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) y de [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), la política de privacidad y el [repositorio de GitHub](https://github.com/cogwheel0/conduit), consultados el 17 de noviembre de 2026; PromptQuorum no ha probado la app en la práctica.",
+    "intro": "Conduit es una app de código abierto para iPhone y Android que se conecta a un servidor Open WebUI autoalojado y, desde la versión 4.0, también a endpoints compatibles con OpenAI, Ollama, OpenRouter, LibreChat y agentes Hermes. Esta reseña se basa en el [sitio web](https://conduit.mobile) del desarrollador, las fichas de la [App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) y de [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), la política de privacidad y el [repositorio de GitHub](https://github.com/cogwheel0/conduit); PromptQuorum no ha probado la app en la práctica.",
     "metaDescription": "Reseña de Conduit: cliente de iPhone y Android para Open WebUI, endpoints compatibles con OpenAI, Ollama y Hermes. GPL-3.0, de pago en iOS. Sin probar.",
     "twitterDescription": "Reseña de Conduit: un cliente Flutter para Open WebUI autoalojado que también conecta con Ollama, OpenRouter y Hermes. Qué confirman las fuentes y qué no.",
     "audience": "Usuarios de iPhone y Android que alojan Open WebUI por su cuenta o usan sus propios endpoints de modelos y quieren saber qué hace Conduit, cuánto cuesta y qué afirmaciones siguen sin confirmar.",
@@ -856,7 +886,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "cliente open webui iphone",
       "open webui android app",
       "app de chat ia autoalojada",
-      "cliente móvil hermes agent"
+      "cliente móvil hermes agent",
+      "conduit hermes",
+      "conduit android",
+      "open webui android"
     ],
     "current_models_mentioned": [
       "Apple Foundation Models"
@@ -865,7 +898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "teléfono Android"
     ],
-    "leadAnswerBlock": "**Conduit (versión 4.3.1, publicada el 11 de noviembre de 2026) es un cliente de código abierto para iPhone y Android que se conecta a Open WebUI y, desde la versión 4.0, también habla directamente con endpoints compatibles con OpenAI, Ollama, OpenRouter y agentes Hermes.** Está hecha con Flutter y tiene licencia GPL-3.0. El desarrollador dice que los chats se quedan en el dispositivo y que ningún backend propio recibe tu contenido; todo lo que se afirma aquí procede del sitio del desarrollador, las fichas de las tiendas y el repositorio.",
+    "leadAnswerBlock": "**Conduit es un cliente de código abierto para tu propio servidor Open WebUI, endpoints de modelos o agente Hermes, en iPhone y Android (versión 4.3.4, 8 de diciembre de 2026) y, como Conduit Desktop, en macOS, Windows y Linux (0.2.3).** Tiene licencia GPL-3.0, es gratis en Google Play y de pago en la App Store, donde el 13 de diciembre de 2026 figuraba la versión 4.3.2. El desarrollador dice que ningún backend propio recibe tus chats; PromptQuorum no ha probado la app.",
     "quickAnswerTop": {
       "es": {
         "question": "¿Conduit necesita un servidor Open WebUI?",
@@ -874,9 +907,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Según el README, la conexión con Open WebUI ofrece el conjunto completo de funciones, con carpetas, notas, canales y el espacio de trabajo.",
           "Según el desarrollador, los chats, las notas y los borradores se guardan en el dispositivo, también sin conexión.",
           "La entrada de voz y un modo de llamada de voz figuran entre las funciones.",
-          "La versión de iOS es de pago en la App Store; la de Android aparece sin precio."
+          "Android: gratis en Google Play. iPhone y iPad: descarga de pago, 3,99 € en la tienda de España (13 de diciembre de 2026)."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -903,6 +936,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Funciones confirmadas por las fuentes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Conduit y Hermes Agent en Android y iPhone",
+        "anchor": "hermes-agent"
       },
       {
         "label": "Flujo de datos y privacidad",
@@ -953,16 +990,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Mantenimiento: la versión 4.3.1 salió el 11 de noviembre de 2026 y el repositorio de GitHub recibió su último push el 17 de noviembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.",
+          "Mantenimiento: la versión 4.3.4 salió el 8 de diciembre de 2026, el escritorio 0.2.3 el 9 de diciembre y el último push en GitHub fue el 12 de diciembre de 2026, así que no se aplica ninguna advertencia de proyecto abandonado.",
           "Backends: seis tipos de conexión, desde Open WebUI y endpoints directos de proveedores hasta agentes Hermes y el modelo en el dispositivo de Apple.",
           "Licencia: código fuente bajo GPL-3.0; las versiones de las tiendas son descargas aparte.",
           "Voz: figuran la entrada de voz y un modo de llamada de voz, pero aquí no se han probado.",
-          "Desarrollador: una persona a título individual; las fuentes no nombran ninguna empresa ni país."
+          "Desarrollador: una persona a título individual. La ficha de Google Play muestra el nombre Tunap Paul y el país India; no nombra ninguna empresa."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Esta reseña se basa en el sitio web del desarrollador, las fichas de las tiendas, la política de privacidad y el repositorio de GitHub, consultados el 17 de noviembre de 2026. PromptQuorum no ha instalado, ejecutado ni medido la app, así que no se evalúan la velocidad, la calidad de la voz ni la fiabilidad."
+            "text": "Esta reseña se basa en el sitio del desarrollador, las fichas de las tiendas, la política de privacidad y el repositorio de GitHub. PromptQuorum no ha instalado, ejecutado ni medido la app, por lo que no se evalúan velocidad, calidad de voz ni fiabilidad."
           }
         ]
       },
@@ -978,7 +1015,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Cómo conseguirla",
         "content": [
-          "**Conduit es una descarga de tienda para iPhone, iPad y Android, y las mismas compilaciones también están adjuntas a las versiones de GitHub.**"
+          "**Conduit se descarga en las tiendas para iPhone, iPad y Android; los APK de Android y los instaladores de escritorio están en GitHub Releases.**"
         ],
         "columns": [
           "Opción",
@@ -987,11 +1024,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Opción": "iPhone y iPad",
-            "Cómo conseguirla": "[Conduit en la App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), descarga de pago, 3,99 € en la tienda de España"
+            "Cómo conseguirla": "[Conduit en la App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), de pago, 3,99 € en España"
           },
           {
             "Opción": "Android",
-            "Cómo conseguirla": "[Conduit en Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), listada con botón Instalar y sin precio"
+            "Cómo conseguirla": "[Conduit en Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), gratis"
+          },
+          {
+            "Opción": "Escritorio",
+            "Cómo conseguirla": "Instaladores para macOS, Windows y Linux en [GitHub Releases](https://github.com/cogwheel0/conduit/releases)"
           },
           {
             "Opción": "Sitio web",
@@ -1003,10 +1044,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opción": "Código fuente",
-            "Cómo conseguirla": "[github.com/cogwheel0/conduit](https://github.com/cogwheel0/conduit), GPL-3.0; las versiones incluyen archivos APK e IPA"
+            "Cómo conseguirla": "[GitHub](https://github.com/cogwheel0/conduit), GPL-3.0; las [releases](https://github.com/cogwheel0/conduit/releases) incluyen APK de Android"
           }
         ],
-        "note": "Versión revisada: 4.3.1, publicada el 11 de noviembre de 2026 según la App Store y GitHub; la app de iOS pesa 122.6 MB. El sitio web dice que Conduit no tiene niveles de pago, mientras que la App Store cobra por la descarga; las fuentes no explican la diferencia. Los precios varían según la tienda."
+        "note": "Versión de la app reseñada: 4.3.4 (GitHub y Google Play, 8 de diciembre de 2026); la App Store mostraba la 4.3.2 (23 de noviembre de 2026, 126.7 MB). El sitio indica que no hay suscripción, nivel premium ni cuenta con el desarrollador; en iOS se paga una sola vez. Los precios varían según la tienda."
       },
       "requirements": {
         "id": "requirements",
@@ -1030,7 +1071,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Elemento": "Modo servidor",
-            "Qué dicen las fuentes": "Tu propio Open WebUI (0.11 admitido), LibreChat 0.8.8 o posterior (beta) o un servidor Hermes, accesible desde el móvil"
+            "Qué dicen las fuentes": "Tu Open WebUI (0.14.0), LibreChat 0.8.8+ (beta) o servidor Hermes, accesible desde el móvil"
+          },
+          {
+            "Elemento": "App de escritorio",
+            "Qué dicen las fuentes": "macOS 14+ (Apple Silicon); Windows 10+ (x64); Linux x86_64 (.deb o .rpm)"
           },
           {
             "Elemento": "Cuenta",
@@ -1079,16 +1124,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Chat.** Streaming de tokens por WebSocket, archivos e imágenes adjuntos, búsqueda en conversaciones, chats temporales y representación nativa de código, matemáticas, diagramas Mermaid y citas.",
           "**Voz.** Entrada de voz con reconocimiento en el dispositivo o en el servidor, además de un modo completo de llamada de voz.",
           "**Inicio de sesión en autoalojado.** Contraseña, LDAP, JWT, SSO y OAuth, cabeceras personalizadas y flujos de proxy inverso para oauth2-proxy, Authelia, Authentik, Pangolin y Cloudflare Tunnel.",
-          "**Integración con el teléfono.** Widgets en la pantalla de inicio de iOS y Android, menú de compartir, App Intents y Atajos de iOS, notas sin conexión y notificaciones push opcionales."
+          "**Integración con el teléfono.** Widgets en la pantalla de inicio de iOS y Android, menú de compartir, App Intents y Atajos de iOS, notas sin conexión y notificaciones push opcionales.",
+          "**Fuera de casa.** Tailscale integrado opcional (desactivado por defecto) para llegar a un servidor de tu propia tailnet.",
+          "**Notificaciones y cuentas.** Push opcional cifrado de extremo a extremo para Open WebUI y Hermes, varias cuentas a la vez y búsqueda web desde el dispositivo para modelos directos sin búsqueda propia."
         ],
         "note": "Según el README, las funciones que dependen del servidor, como canales, notas, búsqueda web y generación de imágenes, solo aparecen si tu despliegue las ofrece."
+      },
+      "hermes": {
+        "id": "hermes-agent",
+        "title": "Conduit y Hermes Agent en Android y iPhone",
+        "content": [
+          "**Conduit se conecta desde Android y iPhone a un servidor Hermes Agent que tú alojas; la [guía](https://conduit.mobile/docs/hermes/) describe dos modos.**"
+        ],
+        "items": [
+          "**Responses API.** Elige Hermes Agent, escribe la dirección del servidor con su puerto (el ejemplo de la guía es `http://192.168.1.10:8642`) y pega el `API_SERVER_KEY` del servidor.",
+          "**Desktop Gateway.** Inicia sesión como usuario de Hermes y elige un perfil; define `HERMES_DASHBOARD_BASIC_AUTH_SECRET` en el gateway o cada reinicio cerrará la sesión de Conduit.",
+          "**Push.** Las notificaciones requieren el plugin push de Conduit en el servidor y Hermes 0.21.2 o posterior.",
+          "**Fuera de casa.** La app avisa antes de enviar por `http://` sin cifrar fuera de tu red local; usa HTTPS o una red privada como Tailscale."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Flujo de datos y privacidad",
         "content": [
-          "**La política de privacidad, vigente desde el 9 de noviembre de 2026, dice que la app no opera ningún backend que reciba tu contenido y que no incluye SDK de analítica ni de publicidad de terceros.** Los mensajes, archivos, imágenes y entradas de voz van directamente del dispositivo al servidor o proveedor que elijas; las credenciales se guardan en el llavero de iOS o en el Keystore de Android. De forma predeterminada, un chat directo también se sincroniza con tu servidor Open WebUI activo cuando has iniciado sesión, y puedes dejar los chats directos nuevos solo en el dispositivo.",
-          "Existe un servicio operado por el desarrollador: un relé opcional de notificaciones push que, según la política, solo transporta notificaciones cifradas que no puede leer y no conserva base de datos ni registros de acceso. La compilación de Google Play incluye Firebase Cloud Messaging solo para push; una compilación FOSS de Android no contiene servicios de Google. La ficha de la App Store muestra «Datos no recopilados», algo que Apple indica que no ha verificado."
+          "**La política de privacidad, en vigor desde el 12 de noviembre de 2026, dice que la app no opera ningún backend que reciba tu contenido y que no incluye SDK de analítica ni de publicidad de terceros.** Los mensajes, archivos, imágenes y entradas de voz van directamente del dispositivo al servidor o proveedor que elijas; las credenciales se guardan en el llavero de iOS o en el Keystore de Android. De forma predeterminada, un chat directo también se sincroniza con tu servidor Open WebUI activo cuando has iniciado sesión, y puedes dejar los chats directos nuevos solo en el dispositivo.",
+          "Existe un servicio operado por el desarrollador: un relé opcional de notificaciones push que, según la política, solo transporta notificaciones cifradas que no puede leer y no conserva base de datos ni registros de acceso. La compilación de Google Play incluye Firebase Cloud Messaging solo para push; una compilación FOSS de Android no contiene servicios de Google. La ficha de la App Store muestra «Datos no recopilados», algo que Apple indica que no ha verificado.",
+          "Si activas la búsqueda web desde el dispositivo en un modelo directo, las consultas salen de tu móvil hacia un buscador público (por defecto, primero DuckDuckGo)."
         ],
         "callouts": [
           {
@@ -1111,10 +1172,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Lo que no pudimos verificar",
         "items": [
           "**Rendimiento.** No se han probado la fiabilidad del streaming, la calidad de la voz, el consumo de batería ni el comportamiento tras un proxy inverso concreto.",
-          "**Precio.** El sitio dice que es gratis y sin niveles de pago, pero la App Store cobra; no se indica qué incluye la compra más allá del acceso a la tienda.",
-          "**App para Mac.** El README describe Conduit Desktop para Mac con Apple Silicon, pero ninguna de las 100 versiones más recientes de GitHub llevaba una etiqueta de escritorio el 17 de noviembre de 2026.",
+          "**Precio.** La App Store cobra un pago único, mientras Google Play y GitHub ofrecen la app de Android gratis; no se han comprobado compras dentro de la app.",
+          "**Apps de escritorio.** La versión 0.2.3 está publicada; según el proyecto, el instalador de Windows aún no está firmado.",
           "**Beta y proveedores nuevos.** La compatibilidad con LibreChat figura como beta, y las opciones de Apple en el dispositivo y Private Cloud Compute dependen de iOS 26 e iOS 27.",
-          "**Identidad del desarrollador.** Las fuentes nombran a un vendedor de la App Store y una cuenta de GitHub, pero ninguna empresa, dirección ni país."
+          "**Identidad del desarrollador.** La ficha de Google Play da un nombre y el país India; la política de privacidad y el sitio no nombran empresa ni dirección."
         ]
       },
       "vsAlternatives": {
@@ -1128,6 +1189,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Diferencia clave"
         ],
         "rows": [
+          {
+            "App": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319)",
+            "Plataformas": "iPhone, iPad",
+            "Precio / licencia": "Gratis / MIT",
+            "Diferencia clave": "Cliente para Hermes Agent, según su ficha de App Store"
+          },
           {
             "App": "Reins",
             "Plataformas": "iPhone, iPad",
@@ -1155,15 +1222,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "¿Cuánto cuesta Conduit en distintas tiendas?",
-            "a": "La ficha de la App Store mostraba el 17 de noviembre de 2026 3,99 $ en Estados Unidos, 3,99 € en Alemania, España y Francia, ¥600 en Japón, ₩6,600 en Corea del Sur y R$ 24,90 en Brasil. Google Play lista la app con botón Instalar y sin precio, y las versiones de GitHub adjuntan archivos APK e IPA."
+            "a": "El 13 de diciembre de 2026 la App Store mostraba 3,99 € en España, Alemania y Francia, 3,99 $ en Estados Unidos, 3,99 £ en el Reino Unido, ¥600 en Japón, ₩6,600 en Corea del Sur, R$ 24,90 en Brasil, 17,99 SAR en Arabia Saudí y 14,99 AED en los EAU; la app no aparecía en la tienda de China continental. En Google Play es gratis."
           },
           {
             "q": "¿Qué modelos ejecuta Conduit por sí misma?",
             "a": "Ninguno propio: los modelos se ejecutan en tu servidor o proveedor. La excepción es el modelo en el dispositivo de Apple en iPhone compatibles con iOS 26, que funciona sin conexión con una ventana de contexto de 4K, pero sin entrada de imágenes ni llamadas a herramientas, según el README."
           },
           {
-            "q": "¿Hay una versión para Mac?",
-            "a": "El README describe Conduit Desktop para Mac con Apple Silicon y macOS 14 o posterior, firmada, notarizada y actualizada con Sparkle. El 17 de noviembre de 2026 no se encontró ninguna versión de escritorio en GitHub, así que no está confirmada."
+            "q": "¿Hay una versión para Mac o de escritorio?",
+            "a": "Sí. Conduit Desktop está en [GitHub Releases](https://github.com/cogwheel0/conduit/releases) para macOS 14 o posterior en Apple Silicon (firmada y notarizada), Windows 10 o posterior en x64 (instalador aún sin firma) y Linux x86_64. La versión 0.2.3 es del 9 de diciembre de 2026."
           },
           {
             "q": "¿Las notificaciones push envían mis chats a través del desarrollador?",
@@ -1171,24 +1238,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "¿Qué idiomas de interfaz admite Conduit?",
-            "a": "El README lista 14 idiomas: inglés, alemán, español, francés, italiano, japonés, coreano, neerlandés, ruso, chino simplificado y tradicional, checo, eslovaco y polaco. La App Store lista 12 idiomas."
+            "a": "El README enumera 14 configuraciones regionales, y la App Store el mismo número: inglés, alemán, español, francés, italiano, japonés, coreano, neerlandés, ruso, chino simplificado y tradicional, checo, eslovaco y polaco."
+          },
+          {
+            "q": "¿Conduit es gratis?",
+            "a": "En Android, sí: Google Play la lista gratis y GitHub Releases adjunta APK, incluida una compilación sin servicios de Google. En iPhone y iPad es una descarga de pago. El código fuente es GPL-3.0."
+          },
+          {
+            "q": "¿Conduit es la misma app que Hermes Conduit?",
+            "a": "No. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) es un cliente de Hermes distinto y gratuito, de Long Cheung Ho; su ficha nombra iPhone, iPad, Mac y Apple Watch. Esta reseña trata de Conduit de cogwheel, listada como «Conduit: Open WebUI & AI»."
+          },
+          {
+            "q": "¿Conduit o Hermex para un agente Hermes?",
+            "a": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319) es un cliente gratuito con licencia MIT para Hermes Agent en iPhone y iPad. Conduit además funciona en Android y escritorio y conecta con Open WebUI, LibreChat y proveedores directos. PromptQuorum no ha probado ninguna de las dos."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Veredicto",
-        "content": "Conduit es una forma de código abierto y con actualizaciones activas de llegar desde un iPhone o un móvil Android a un servidor Open WebUI autoalojado, o a un endpoint de modelo directo, con vías de inicio de sesión pensadas para configuraciones reales con proxy inverso. En contra, las fuentes dejan abierto cómo rinde, por qué la versión de iOS es de pago cuando el sitio dice que es gratis, si la app para Mac está publicada y quién está detrás. Encaja con quienes ya ejecutan su propio servidor y pueden probar primero la compilación de Android o leer el código; quien necesite afirmaciones de privacidad auditadas debe tomar la política como una declaración, no como una prueba."
+        "content": "Conduit es una forma de código abierto y con actualizaciones activas de llegar desde el móvil o el escritorio a un servidor Open WebUI autoalojado, un agente Hermes o un endpoint de modelo directo, con vías de inicio de sesión para configuraciones con proxy inverso. Aquí no se ha probado su rendimiento y detrás hay una sola persona. Encaja con quienes ya tienen su propio servidor; quien necesite garantías de privacidad auditadas debe tomar la política como una declaración, no como una prueba."
       },
       "sources": {
         "id": "sources",
         "title": "Fuentes",
         "items": [
-          "[Sitio web de Conduit](https://conduit.mobile) — funciones, plataformas, declaración de precio y enlaces a las tiendas, consultado el 17 de noviembre de 2026.",
-          "[Conduit en la App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) — vendedor, precio por tienda, versión, tamaño y etiqueta de privacidad, consultado el 17 de noviembre de 2026.",
-          "[Conduit en Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) — botón de instalación, fecha de actualización y rango de descargas, consultado el 17 de noviembre de 2026.",
-          "[Conduit en GitHub](https://github.com/cogwheel0/conduit) — README, archivo de licencia GPL-3.0, versiones y commits, consultado el 17 de noviembre de 2026.",
-          "[Política de privacidad de Conduit](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md) — flujo de datos, relé push y permisos, vigente desde el 9 de noviembre de 2026."
+          "[Sitio web de Conduit](https://conduit.mobile): funciones, plataformas, precio y preguntas frecuentes.",
+          "[Conduit en la App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287): precio por tienda, versión, tamaño, idiomas y etiqueta de privacidad.",
+          "[Conduit en Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit): precio, fecha de actualización, rango de descargas y datos del desarrollador.",
+          "[Conduit en GitHub](https://github.com/cogwheel0/conduit): README, licencia, releases y commits.",
+          "[Política de privacidad](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md): flujo de datos, relé push y permisos, en vigor desde el 12 de noviembre de 2026.",
+          "[Guía de Hermes de Conduit](https://conduit.mobile/docs/hermes/): modos de conexión y requisitos push.",
+          "Fichas de [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) y [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) en la App Store: plataformas, precio y desarrollador."
         ]
       },
       "relatedReading": {
@@ -1210,13 +1291,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
-    "next_refresh_due": "2027-05-17",
+    "dateModified": "2026-12-13",
+    "next_refresh_due": "2027-06-13",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/conduit-review-hero-fr.webp",
     "title": "Test de Conduit : client mobile pour Open WebUI et vos propres modèles",
     "seoTitle": "Test de Conduit : client Open WebUI pour iPhone et Android",
-    "intro": "Conduit est une appli open source pour iPhone et Android qui se connecte à un serveur Open WebUI auto-hébergé et, depuis la version 4.0, aussi à des points d’accès compatibles OpenAI, Ollama, OpenRouter, LibreChat et des agents Hermes. Ce test s’appuie sur le [site web](https://conduit.mobile) du développeur, les fiches de l’[App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) et de [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), la politique de confidentialité et le [dépôt GitHub](https://github.com/cogwheel0/conduit), consultés le 17 novembre 2026 ; PromptQuorum n’a pas testé l’appli en pratique.",
+    "intro": "Conduit est une appli open source pour iPhone et Android qui se connecte à un serveur Open WebUI auto-hébergé et, depuis la version 4.0, aussi à des points d’accès compatibles OpenAI, Ollama, OpenRouter, LibreChat et des agents Hermes. Ce test s’appuie sur le [site web](https://conduit.mobile) du développeur, les fiches de l’[App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) et de [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), la politique de confidentialité et le [dépôt GitHub](https://github.com/cogwheel0/conduit) ; PromptQuorum n’a pas testé l’appli en pratique.",
     "metaDescription": "Test de Conduit : client natif iPhone et Android pour Open WebUI, points d’accès compatibles OpenAI, Ollama et Hermes. GPL-3.0, payant sur iOS.",
     "twitterDescription": "Test de Conduit : un client Flutter pour Open WebUI auto-hébergé qui se connecte aussi à Ollama, OpenRouter et Hermes. Ce que confirment les sources et ce qu’elles ne confirment pas.",
     "audience": "Utilisateurs d’iPhone et d’Android qui auto-hébergent Open WebUI ou exploitent leurs propres points d’accès de modèles et veulent savoir ce que fait Conduit, ce qu’il coûte et quelles affirmations restent non confirmées.",
@@ -1231,7 +1312,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "client open webui iphone",
       "open webui android appli",
       "appli chat ia auto-hébergée",
-      "client mobile hermes agent"
+      "client mobile hermes agent",
+      "conduit llm",
+      "open webui android",
+      "conduit hermes android"
     ],
     "current_models_mentioned": [
       "Apple Foundation Models"
@@ -1240,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "smartphone Android"
     ],
-    "leadAnswerBlock": "**Conduit (version 4.3.1, publiée le 11 novembre 2026) est un client open source pour iPhone et Android qui se connecte à Open WebUI et, depuis la version 4.0, dialogue aussi directement avec des points d’accès compatibles OpenAI, Ollama, OpenRouter et des agents Hermes.** Elle est développée avec Flutter et sous licence GPL-3.0. Le développeur affirme que les conversations restent sur l’appareil et qu’aucun serveur à lui ne reçoit vos contenus ; chaque affirmation ici provient du site du développeur, des fiches des stores et du dépôt.",
+    "leadAnswerBlock": "**Conduit est un client open source pour votre propre serveur Open WebUI, vos points d’accès de modèles ou votre agent Hermes, sur iPhone et Android (version 4.3.4, 8 décembre 2026) et, sous le nom Conduit Desktop, sur macOS, Windows et Linux (0.2.3).** Sous licence GPL-3.0, l’appli est gratuite sur Google Play et payante sur l’App Store, où la version 4.3.2 était affichée le 13 décembre 2026. Le développeur affirme qu’aucun serveur à lui ne reçoit vos conversations ; PromptQuorum n’a pas testé l’appli.",
     "quickAnswerTop": {
       "fr": {
         "question": "Conduit a-t-il besoin d’un serveur Open WebUI ?",
@@ -1249,9 +1333,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Selon le README, la connexion à Open WebUI offre l’ensemble des fonctions, avec dossiers, notes, canaux et espace de travail.",
           "Selon le développeur, les conversations, notes et brouillons sont stockés sur l’appareil, y compris hors ligne.",
           "La saisie vocale et un mode appel vocal figurent parmi les fonctions.",
-          "La version iOS est payante sur l’App Store ; la version Android est listée sans prix."
+          "Android : gratuit sur Google Play. iPhone et iPad : téléchargement payant, 3,99 € sur le store français (13 décembre 2026)."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1278,6 +1362,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Fonctions confirmées par les sources",
         "anchor": "key-features"
+      },
+      {
+        "label": "Conduit et Hermes Agent sur Android et iPhone",
+        "anchor": "hermes-agent"
       },
       {
         "label": "Flux de données et confidentialité",
@@ -1328,16 +1416,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Maintenance : la version 4.3.1 est sortie le 11 novembre 2026 et le dépôt GitHub a reçu son dernier push le 17 novembre 2026 ; aucun avertissement de projet abandonné ne s’applique.",
+          "Maintenance : la version 4.3.4 est sortie le 8 décembre 2026, la version bureau 0.2.3 le 9 décembre et le dernier push GitHub date du 12 décembre 2026 ; aucun avertissement de projet abandonné ne s’applique.",
           "Serveurs : six types de connexion, d’Open WebUI et des points d’accès directs de fournisseurs aux agents Hermes et au modèle sur l’appareil d’Apple.",
           "Licence : code source sous GPL-3.0 ; les versions des stores sont des téléchargements distincts.",
           "Voix : la saisie vocale et un mode appel vocal sont annoncés, mais non testés ici.",
-          "Éditeur : un développeur individuel ; les sources ne nomment ni société ni pays."
+          "Éditeur : un développeur individuel. La fiche Google Play affiche le nom Tunap Paul et le pays Inde, sans nommer de société."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Ce test s’appuie sur le site web du développeur, les fiches des stores, la politique de confidentialité et le dépôt GitHub, consultés le 17 novembre 2026. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli ; la vitesse, la qualité de la voix et la fiabilité ne sont donc pas évaluées."
+            "text": "Ce test s’appuie sur le site du développeur, les fiches des stores, la politique de confidentialité et le dépôt GitHub. PromptQuorum n’a ni installé, ni exécuté, ni mesuré l’appli ; la vitesse, la qualité vocale et la fiabilité ne sont donc pas évaluées."
           }
         ]
       },
@@ -1353,7 +1441,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Où l’obtenir",
         "content": [
-          "**Conduit est un téléchargement de store pour iPhone, iPad et Android, et les mêmes versions sont aussi jointes aux publications GitHub.**"
+          "**Conduit se télécharge sur les stores pour iPhone, iPad et Android ; les APK Android et les installeurs bureau sont joints aux GitHub Releases.**"
         ],
         "columns": [
           "Option",
@@ -1362,11 +1450,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Option": "iPhone et iPad",
-            "Comment l’obtenir": "[Conduit sur l’App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), téléchargement payant, 3,99 € sur le store français"
+            "Comment l’obtenir": "[Conduit sur l’App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), payant, 3,99 € en France"
           },
           {
             "Option": "Android",
-            "Comment l’obtenir": "[Conduit sur Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), listée avec un bouton Installer et sans prix"
+            "Comment l’obtenir": "[Conduit sur Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), gratuit"
+          },
+          {
+            "Option": "Bureau",
+            "Comment l’obtenir": "Installeurs macOS, Windows, Linux sur [GitHub Releases](https://github.com/cogwheel0/conduit/releases)"
           },
           {
             "Option": "Site web",
@@ -1378,10 +1470,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Option": "Code source",
-            "Comment l’obtenir": "[github.com/cogwheel0/conduit](https://github.com/cogwheel0/conduit), GPL-3.0 ; les publications incluent des fichiers APK et IPA"
+            "Comment l’obtenir": "[GitHub](https://github.com/cogwheel0/conduit), GPL-3.0 ; les [releases](https://github.com/cogwheel0/conduit/releases) contiennent les APK Android"
           }
         ],
-        "note": "Version testée : 4.3.1, publiée le 11 novembre 2026 selon l’App Store et GitHub ; l’appli iOS pèse 122.6 Mo. Le site indique que Conduit n’a pas d’offre payante, alors que l’App Store fait payer le téléchargement ; les sources n’expliquent pas l’écart. Les prix varient selon le store."
+        "note": "Version de l’appli examinée : 4.3.4 (GitHub et Google Play, 8 décembre 2026) ; l’App Store affichait la 4.3.2 (23 novembre 2026, 126.7 MB). Le site indique qu’il n’y a ni abonnement, ni offre premium, ni compte chez le développeur ; sur iOS, l’achat est unique. Les prix varient selon le store."
       },
       "requirements": {
         "id": "requirements",
@@ -1401,11 +1493,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Élément": "Modèles d’Apple",
-            "Ce que disent les sources": "Modèle sur l’appareil : iOS 26 avec Apple Intelligence ; Private Cloud Compute : iOS 27 avec l’autorisation d’Apple"
+            "Ce que disent les sources": "Modèle local : iOS 26 avec Apple Intelligence ; Private Cloud Compute : iOS 27 avec l’autorisation d’Apple"
           },
           {
             "Élément": "Mode serveur",
-            "Ce que disent les sources": "Votre propre Open WebUI (0.11 suivi), LibreChat 0.8.8 ou ultérieur (bêta) ou un serveur Hermes, joignable depuis le téléphone"
+            "Ce que disent les sources": "Votre Open WebUI (0.14.0), LibreChat 0.8.8+ (bêta) ou serveur Hermes, joignable du téléphone"
+          },
+          {
+            "Élément": "Appli de bureau",
+            "Ce que disent les sources": "macOS 14+ (Apple Silicon) ; Windows 10+ (x64) ; Linux x86_64 (.deb ou .rpm)"
           },
           {
             "Élément": "Compte",
@@ -1454,16 +1550,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Chat.** Streaming de tokens par WebSocket, pièces jointes fichiers et images, recherche dans les conversations, conversations temporaires et rendu natif du code, des formules, des diagrammes Mermaid et des citations.",
           "**Voix.** Saisie vocale avec reconnaissance sur l’appareil ou sur le serveur, plus un mode appel vocal complet.",
           "**Connexion en auto-hébergement.** Mot de passe, LDAP, JWT, SSO et OAuth, en-têtes personnalisés et parcours de proxy inverse pour oauth2-proxy, Authelia, Authentik, Pangolin et Cloudflare Tunnel.",
-          "**Intégration au téléphone.** Widgets sur l’écran d’accueil d’iOS et d’Android, feuille de partage, App Intents et Raccourcis iOS, notes hors ligne et notifications push facultatives."
+          "**Intégration au téléphone.** Widgets sur l’écran d’accueil d’iOS et d’Android, feuille de partage, App Intents et Raccourcis iOS, notes hors ligne et notifications push facultatives.",
+          "**Hors de chez vous.** Tailscale intégré en option (désactivé par défaut) pour joindre un serveur de votre propre tailnet.",
+          "**Notifications et comptes.** Notifications push chiffrées de bout en bout en option pour Open WebUI et Hermes, plusieurs comptes côte à côte et recherche web depuis l’appareil pour les modèles directs qui n’en ont pas."
         ],
         "note": "Selon le README, les fonctions qui dépendent du serveur, comme les canaux, les notes, la recherche web et la génération d’images, n’apparaissent que si votre déploiement les expose."
+      },
+      "hermes": {
+        "id": "hermes-agent",
+        "title": "Conduit et Hermes Agent sur Android et iPhone",
+        "content": [
+          "**Conduit se connecte depuis Android et iPhone à un serveur Hermes Agent que vous hébergez ; le [guide](https://conduit.mobile/docs/hermes/) décrit deux modes.**"
+        ],
+        "items": [
+          "**Responses API.** Choisissez Hermes Agent, saisissez l’adresse du serveur avec son port (exemple du guide : `http://192.168.1.10:8642`) et collez l’`API_SERVER_KEY` du serveur.",
+          "**Desktop Gateway.** Connectez-vous comme utilisateur Hermes et choisissez un profil ; définissez `HERMES_DASHBOARD_BASIC_AUTH_SECRET` sur la passerelle, sinon chaque redémarrage déconnecte Conduit.",
+          "**Push.** Les notifications exigent le plugin push de Conduit sur le serveur et Hermes 0.21.2 ou ultérieur.",
+          "**À distance.** L’appli demande confirmation avant tout envoi en `http://` non chiffré hors du réseau local ; utilisez HTTPS ou un réseau privé comme Tailscale."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Flux de données et confidentialité",
         "content": [
-          "**La politique de confidentialité, en vigueur depuis le 9 novembre 2026, indique que l’appli n’exploite aucun serveur qui reçoit vos contenus et ne contient aucun SDK d’analyse ou de publicité tiers.** Messages, fichiers, images et saisies vocales vont directement de l’appareil au serveur ou au fournisseur choisi ; les identifiants sont conservés dans le Trousseau iOS ou le Keystore Android. Par défaut, une conversation directe est aussi synchronisée avec votre serveur Open WebUI actif lorsque vous êtes connecté, et vous pouvez garder les nouvelles conversations directes uniquement sur l’appareil.",
-          "Un service exploité par le développeur existe : un relais facultatif de notifications push qui, selon la politique, ne transporte que des notifications chiffrées qu’il ne peut pas lire et ne tient ni base de données ni journaux d’accès. La version Google Play inclut Firebase Cloud Messaging uniquement pour le push ; une version Android FOSS ne contient aucun service Google. La fiche de l’App Store affiche « Données non collectées », ce qu’Apple indique ne pas avoir vérifié."
+          "**La politique de confidentialité, en vigueur depuis le 12 novembre 2026, indique que l’appli n’exploite aucun serveur recevant vos contenus et n’intègre aucun SDK d’analyse ou de publicité tiers.** Messages, fichiers, images et saisies vocales vont directement de l’appareil au serveur ou au fournisseur choisi ; les identifiants sont conservés dans le Trousseau iOS ou le Keystore Android. Par défaut, une conversation directe est aussi synchronisée avec votre serveur Open WebUI actif lorsque vous êtes connecté, et vous pouvez garder les nouvelles conversations directes uniquement sur l’appareil.",
+          "Un service exploité par le développeur existe : un relais facultatif de notifications push qui, selon la politique, ne transporte que des notifications chiffrées qu’il ne peut pas lire et ne tient ni base de données ni journaux d’accès. La version Google Play inclut Firebase Cloud Messaging uniquement pour le push ; une version Android FOSS ne contient aucun service Google. La fiche de l’App Store affiche « Données non collectées », ce qu’Apple indique ne pas avoir vérifié.",
+          "Si vous activez la recherche web depuis l’appareil pour un modèle direct, les requêtes partent de votre téléphone vers un moteur de recherche public (DuckDuckGo en premier par défaut)."
         ],
         "callouts": [
           {
@@ -1486,10 +1598,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "Ce que nous n’avons pas pu vérifier",
         "items": [
           "**Performances.** La fiabilité du streaming, la qualité de la voix, la consommation de batterie et le comportement derrière un proxy inverse donné n’ont pas été testés.",
-          "**Prix.** Le site dit gratuit et sans offre payante, mais l’App Store fait payer ; ce que l’achat inclut au-delà de l’accès au store n’est pas indiqué.",
-          "**Appli Mac.** Le README décrit Conduit Desktop pour les Mac Apple Silicon, mais aucune des 100 publications GitHub les plus récentes ne portait de balise desktop le 17 novembre 2026.",
+          "**Prix.** L’App Store demande un paiement unique, tandis que Google Play et GitHub proposent l’appli Android gratuitement ; les achats intégrés n’ont pas été vérifiés.",
+          "**Applis de bureau.** La version 0.2.3 est publiée ; selon le projet, l’installeur Windows n’est pas encore signé.",
           "**Bêta et nouveaux fournisseurs.** Le support de LibreChat est qualifié de bêta, et les options Apple sur l’appareil et Private Cloud Compute dépendent d’iOS 26 et d’iOS 27.",
-          "**Identité du développeur.** Les sources nomment un vendeur de l’App Store et un compte GitHub, mais ni société, ni adresse, ni pays."
+          "**Identité de l’auteur.** La fiche Google Play donne un nom et le pays Inde ; la politique de confidentialité et le site ne nomment ni société ni adresse."
         ]
       },
       "vsAlternatives": {
@@ -1503,6 +1615,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Différence clé"
         ],
         "rows": [
+          {
+            "Appli": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319)",
+            "Plateformes": "iPhone, iPad",
+            "Prix / licence": "Gratuit / MIT",
+            "Différence clé": "Client pour Hermes Agent, selon sa fiche App Store"
+          },
           {
             "Appli": "Reins",
             "Plateformes": "iPhone, iPad",
@@ -1530,15 +1648,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Combien coûte Conduit selon les stores ?",
-            "a": "La fiche de l’App Store affichait le 17 novembre 2026 3,99 $ aux États-Unis, 3,99 € en Allemagne, en Espagne et en France, ¥600 au Japon, ₩6,600 en Corée du Sud et R$ 24,90 au Brésil. Google Play liste l’appli avec un bouton Installer et sans prix, et les publications GitHub joignent des fichiers APK et IPA."
+            "a": "Le 13 décembre 2026, l’App Store affichait 3,99 € en France, en Allemagne et en Espagne, 3,99 $ aux États-Unis, 3,99 £ au Royaume-Uni, ¥600 au Japon, ₩6,600 en Corée du Sud, R$ 24,90 au Brésil, 17,99 SAR en Arabie saoudite et 14,99 AED aux Émirats ; l’appli n’apparaissait pas sur le store de Chine continentale. Google Play la propose gratuitement."
           },
           {
             "q": "Quels modèles Conduit exécute-t-il lui-même ?",
             "a": "Aucun en propre : les modèles tournent sur votre serveur ou chez le fournisseur. L’exception est le modèle sur l’appareil d’Apple sur les iPhone compatibles sous iOS 26, qui fonctionne hors ligne avec une fenêtre de contexte de 4K mais sans entrée d’images ni appels d’outils, selon le README."
           },
           {
-            "q": "Existe-t-il une version Mac ?",
-            "a": "Le README décrit Conduit Desktop pour les Mac Apple Silicon sous macOS 14 ou ultérieur, signée, notarisée et mise à jour via Sparkle. Aucune publication desktop n’a été trouvée sur GitHub le 17 novembre 2026 ; elle n’est donc pas confirmée."
+            "q": "Existe-t-il une version Mac ou bureau ?",
+            "a": "Oui. Conduit Desktop est disponible sur [GitHub Releases](https://github.com/cogwheel0/conduit/releases) pour macOS 14 ou ultérieur sur Apple Silicon (signée et notariée), Windows 10 ou ultérieur en x64 (installeur pas encore signé) et Linux x86_64. La version 0.2.3 date du 9 décembre 2026."
           },
           {
             "q": "Les notifications push font-elles transiter mes conversations par le développeur ?",
@@ -1546,24 +1664,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quelles langues d’interface Conduit prend-il en charge ?",
-            "a": "Le README liste 14 langues : anglais, allemand, espagnol, français, italien, japonais, coréen, néerlandais, russe, chinois simplifié et traditionnel, tchèque, slovaque et polonais. L’App Store en liste 12."
+            "a": "Le README liste 14 langues et variantes, l’App Store le même nombre : anglais, allemand, espagnol, français, italien, japonais, coréen, néerlandais, russe, chinois simplifié et traditionnel, tchèque, slovaque et polonais."
+          },
+          {
+            "q": "Conduit est-il gratuit ?",
+            "a": "Sur Android, oui : Google Play le propose gratuitement et les GitHub Releases joignent des APK, dont une version sans services Google. Sur iPhone et iPad, c’est un téléchargement payant. Le code source est sous GPL-3.0."
+          },
+          {
+            "q": "Conduit et Hermes Conduit sont-ils la même appli ?",
+            "a": "Non. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) est un client Hermes distinct et gratuit, de Long Cheung Ho ; sa fiche cite iPhone, iPad, Mac et Apple Watch. Ce test porte sur Conduit de cogwheel, listé sous « Conduit: Open WebUI & AI »."
+          },
+          {
+            "q": "Conduit ou Hermex pour un agent Hermes ?",
+            "a": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319) est un client gratuit sous licence MIT pour Hermes Agent sur iPhone et iPad. Conduit couvre aussi Android et le bureau, et se connecte à Open WebUI, LibreChat et aux fournisseurs directs. PromptQuorum n’a testé aucune des deux applis."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Verdict",
-        "content": "Conduit est un moyen open source, mis à jour activement, d’atteindre depuis un iPhone ou un téléphone Android un serveur Open WebUI auto-hébergé ou un point d’accès de modèle direct, avec des parcours de connexion adaptés aux configurations réelles derrière proxy inverse. En revanche, les sources laissent ouvert son niveau de performance, la raison pour laquelle la version iOS est payante alors que le site dit gratuit, la publication ou non de l’appli Mac et l’identité de son auteur. Elle convient à ceux qui exploitent déjà leur propre serveur et peuvent d’abord essayer la version Android ou lire le code ; qui exige des garanties de confidentialité auditées doit considérer la politique comme une déclaration, non comme une preuve."
+        "content": "Conduit est un moyen open source, mis à jour activement, d’atteindre depuis un téléphone ou un ordinateur un serveur Open WebUI auto-hébergé, un agent Hermes ou un point d’accès de modèle direct, avec des parcours de connexion adaptés aux proxys inverses. Ses performances n’ont pas été testées ici et il est publié par un particulier. Il convient à ceux qui exploitent déjà leur serveur ; qui exige des garanties de confidentialité auditées doit considérer la politique comme une déclaration, non comme une preuve."
       },
       "sources": {
         "id": "sources",
         "title": "Sources",
         "items": [
-          "[Site web de Conduit](https://conduit.mobile) — fonctions, plateformes, mention du prix et liens des stores, consulté le 17 novembre 2026.",
-          "[Conduit sur l’App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) — vendeur, prix par store, version, taille et étiquette de confidentialité, consulté le 17 novembre 2026.",
-          "[Conduit sur Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) — bouton d’installation, date de mise à jour et tranche de téléchargements, consulté le 17 novembre 2026.",
-          "[Conduit sur GitHub](https://github.com/cogwheel0/conduit) — README, fichier de licence GPL-3.0, publications et commits, consulté le 17 novembre 2026.",
-          "[Politique de confidentialité de Conduit](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md) — flux de données, relais push et autorisations, en vigueur depuis le 9 novembre 2026."
+          "[Site de Conduit](https://conduit.mobile) : fonctions, plateformes, prix et FAQ.",
+          "[Conduit sur l’App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) : prix par store, version, taille, langues et étiquette de confidentialité.",
+          "[Conduit sur Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) : prix, date de mise à jour, tranche de téléchargements et éditeur.",
+          "[Conduit sur GitHub](https://github.com/cogwheel0/conduit) : README, licence, releases et commits.",
+          "[Politique de confidentialité](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md) : flux de données, relais push et autorisations, en vigueur depuis le 12 novembre 2026.",
+          "[Guide Hermes de Conduit](https://conduit.mobile/docs/hermes/) : modes de connexion et prérequis push.",
+          "Fiches App Store de [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) et [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) : plateformes, prix et éditeur."
         ]
       },
       "relatedReading": {
@@ -1585,13 +1717,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
-    "next_refresh_due": "2027-05-17",
+    "dateModified": "2026-12-13",
+    "next_refresh_due": "2027-06-13",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/conduit-review-hero-ja.webp",
     "title": "Conduitレビュー：Open WebUIと自前モデル向けのモバイルクライアント",
     "seoTitle": "Conduitレビュー：Open WebUI対応のスマホアプリ",
-    "intro": "Conduitは、セルフホストのOpen WebUIサーバーに接続し、バージョン4.0からはOpenAI互換エンドポイント、Ollama、OpenRouter、LibreChat、Hermesエージェントにも接続できる、iPhone・Android向けのオープンソースアプリです。このレビューは、開発者の[公式サイト](https://conduit.mobile)、[App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)と[Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)の掲載情報、プライバシーポリシー、[GitHubリポジトリ](https://github.com/cogwheel0/conduit)に基づき、2026年11月17日に確認しました。PromptQuorumはアプリを実機で検証していません。",
+    "intro": "Conduitは、セルフホストのOpen WebUIサーバーに接続し、バージョン4.0からはOpenAI互換エンドポイント、Ollama、OpenRouter、LibreChat、Hermesエージェントにも接続できる、iPhone・Android向けのオープンソースアプリです。このレビューは、開発者の[公式サイト](https://conduit.mobile)、[App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)と[Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)の掲載情報、プライバシーポリシー、[GitHubリポジトリ](https://github.com/cogwheel0/conduit)に基づきます。PromptQuorumはアプリを実機で検証していません。",
     "metaDescription": "Conduitのレビュー。Open WebUI、OpenAI互換エンドポイント、Ollama、Hermesに接続するiPhone・Android向けネイティブクライアント。GPL-3.0でiOSは有料。未検証。",
     "twitterDescription": "Conduitのレビュー。セルフホストのOpen WebUI向けFlutterクライアントで、Ollama、OpenRouter、Hermesにも接続。情報源が確認できる点とできない点。",
     "audience": "Open WebUIをセルフホストしている、または自前のモデルエンドポイントを運用していて、Conduitでできること、費用、未確認の点を知りたいiPhone・Androidユーザー。",
@@ -1606,7 +1738,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "open webui iphone クライアント",
       "open webui android アプリ",
       "セルフホスト ai チャットアプリ",
-      "hermes agent モバイルクライアント"
+      "hermes agent モバイルクライアント",
+      "conduit hermes",
+      "conduit openwebui",
+      "hermes conduit"
     ],
     "current_models_mentioned": [
       "Apple Foundation Models"
@@ -1615,7 +1750,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Androidスマートフォン"
     ],
-    "leadAnswerBlock": "**Conduit（バージョン4.3.1、2026年11月11日公開）は、Open WebUIに接続し、バージョン4.0からはOpenAI互換エンドポイント、Ollama、OpenRouter、Hermesエージェントとも直接やり取りできる、iPhone・Android向けのオープンソースクライアントです。**Flutter製で、ライセンスはGPL-3.0です。開発者はチャットが端末内に残り、コンテンツを受け取る独自バックエンドはないと説明しています。ここでの記述はすべて、開発者の公式サイト、ストアの掲載情報、リポジトリに基づきます。",
+    "leadAnswerBlock": "**Conduitは、自分のOpen WebUIサーバー、モデルエンドポイント、Hermesエージェント向けのオープンソースクライアントで、iPhone・Android（バージョン4.3.4、2026年12月8日）に加え、Conduit DesktopとしてmacOS・Windows・Linux（0.2.3）でも使えます。**ライセンスはGPL-3.0で、Google Playでは無料、App Storeでは有料です（2026年12月13日時点の掲載は4.3.2）。開発者は、チャットを受け取る独自バックエンドはないと説明しています。PromptQuorumはアプリを検証していません。",
     "quickAnswerTop": {
       "ja": {
         "question": "ConduitにはOpen WebUIサーバーが必要ですか。",
@@ -1624,9 +1759,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "READMEによれば、Open WebUI接続ではフォルダー、ノート、チャンネル、ワークスペースを含む全機能が使えます。",
           "開発者によれば、チャット、ノート、下書きはオフラインでも端末内に保存されます。",
           "音声入力と音声通話モードが機能として挙げられています。",
-          "iOS版はApp Storeで有料で、Android版は価格なしで掲載されています。"
+          "AndroidはGoogle Playで無料、iPhone・iPadは有料ダウンロードで、日本のApp Storeでは¥600です（2026年12月13日時点）。"
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -1653,6 +1788,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "情報源で確認できた機能",
         "anchor": "key-features"
+      },
+      {
+        "label": "AndroidとiPhoneでのConduitとHermes Agent",
+        "anchor": "hermes-agent"
       },
       {
         "label": "データの流れとプライバシー",
@@ -1703,16 +1842,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "メンテナンス：バージョン4.3.1は2026年11月11日に公開され、GitHubリポジトリの最終プッシュは2026年11月17日のため、更新停滞の警告は不要です。",
+          "メンテナンス：アプリ版4.3.4は2026年12月8日、デスクトップ版0.2.3は12月9日に公開され、GitHubの最終プッシュは2026年12月12日のため、更新停滞の警告は不要です。",
           "接続先：Open WebUIや直接のプロバイダーエンドポイントから、HermesエージェントやAppleのオンデバイスモデルまで、6種類です。",
           "ライセンス：ソースコードはGPL-3.0で、ストア版は別のダウンロードです。",
           "音声：音声入力と音声通話モードが挙げられていますが、ここでは検証していません。",
-          "開発元：個人開発者で、情報源には企業名も国も記載されていません。"
+          "開発元：個人開発者です。Google Playの掲載には氏名Tunap Paulと国名インドが表示され、企業名はありません。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "このレビューは、2026年11月17日に確認した開発者の公式サイト、ストアの掲載情報、プライバシーポリシー、GitHubリポジトリに基づきます。PromptQuorumはアプリをインストール・実行・計測していないため、速度、音声品質、信頼性は評価していません。"
+            "text": "このレビューは、開発者の公式サイト、ストア掲載情報、プライバシーポリシー、GitHubリポジトリに基づきます。PromptQuorumはアプリをインストールも実行も計測もしていないため、速度、音声品質、信頼性は評価していません。"
           }
         ]
       },
@@ -1728,7 +1867,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "入手方法",
         "content": [
-          "**ConduitはiPhone、iPad、Android向けにストアで配布されており、同じビルドがGitHubのリリースにも添付されています。**"
+          "**ConduitはiPhone・iPad・Androidではストアから入手し、AndroidのAPKとデスクトップ版インストーラーはGitHub Releasesに添付されています。**"
         ],
         "columns": [
           "項目",
@@ -1737,11 +1876,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "項目": "iPhone・iPad",
-            "入手方法": "[App StoreのConduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)、有料ダウンロード、日本のApp Storeで¥600"
+            "入手方法": "[App StoreのConduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)、有料、日本で¥600"
           },
           {
             "項目": "Android",
-            "入手方法": "[Google PlayのConduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)、インストールボタンがあり価格表示なし"
+            "入手方法": "[Google PlayのConduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)、無料"
+          },
+          {
+            "項目": "デスクトップ",
+            "入手方法": "macOS・Windows・Linux版は[GitHub Releases](https://github.com/cogwheel0/conduit/releases)"
           },
           {
             "項目": "公式サイト",
@@ -1753,10 +1896,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "ソースコード",
-            "入手方法": "[github.com/cogwheel0/conduit](https://github.com/cogwheel0/conduit)、GPL-3.0。リリースにはAPKとIPAのファイルを含む"
+            "入手方法": "[GitHub](https://github.com/cogwheel0/conduit)、GPL-3.0。[リリース](https://github.com/cogwheel0/conduit/releases)にAndroid APKあり"
           }
         ],
-        "note": "レビュー対象のバージョンは4.3.1で、App StoreとGitHubによれば2026年11月11日に公開されました。iOSアプリのサイズは122.6 MBです。公式サイトは有料プランがないと述べていますが、App Storeではダウンロードが有料で、この違いは情報源では説明されていません。価格はストアによって異なります。"
+        "note": "レビュー対象のアプリ版は4.3.4（GitHubとGoogle Play、2026年12月8日）で、App Storeの掲載は4.3.2（2026年11月23日、126.7 MB）です。公式サイトは、開発者側にサブスクリプション、プレミアム版、アカウントはないと述べています。iOS版は買い切りで、価格はストアにより異なります。"
       },
       "requirements": {
         "id": "requirements",
@@ -1780,7 +1923,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "項目": "サーバーモード",
-            "情報源の記載": "自分のOpen WebUI（0.11に追従）、LibreChat 0.8.8以降（ベータ）、またはHermesサーバー。スマートフォンから到達できること"
+            "情報源の記載": "自分のOpen WebUI（0.14.0に対応）、LibreChat 0.8.8以降（ベータ）、またはHermesサーバー。スマートフォンから到達できること"
+          },
+          {
+            "項目": "デスクトップ版",
+            "情報源の記載": "Apple SiliconのmacOS 14以降、Windows 10以降（x64）、Linux x86_64（.deb／.rpm）"
           },
           {
             "項目": "アカウント",
@@ -1829,16 +1976,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**チャット。**WebSocketによるトークンのストリーミング、ファイルと画像の添付、会話の検索、一時チャット、コード、数式、Mermaid図、引用のネイティブ表示。",
           "**音声。**端末上またはサーバーの音声認識による音声入力と、フル機能の音声通話モード。",
           "**セルフホスト環境のサインイン。**パスワード、LDAP、JWT、SSO、OAuth、カスタムヘッダー、oauth2-proxy、Authelia、Authentik、Pangolin、Cloudflare Tunnel向けのリバースプロキシ対応フロー。",
-          "**スマートフォンとの連携。**iOSとAndroidのホーム画面ウィジェット、共有シート、iOSのApp IntentsとショートカットApp、オフラインのノート、任意のプッシュ通知。"
+          "**スマートフォンとの連携。**iOSとAndroidのホーム画面ウィジェット、共有シート、iOSのApp IntentsとショートカットApp、オフラインのノート、任意のプッシュ通知。",
+          "**外出先から。** 内蔵Tailscale（任意、初期状態はオフ）で自分のtailnet上のサーバーに接続できます。",
+          "**通知とアカウント。** Open WebUIとHermes向けのエンドツーエンド暗号化プッシュ通知（任意）、複数アカウントの併用、検索機能のない直接接続モデル向けの端末内Web検索。"
         ],
         "note": "READMEによれば、チャンネル、ノート、Web検索、画像生成などサーバー依存の機能は、環境が提供している場合にのみ表示されます。"
+      },
+      "hermes": {
+        "id": "hermes-agent",
+        "title": "AndroidとiPhoneでのConduitとHermes Agent",
+        "content": [
+          "**ConduitはAndroidとiPhoneから、自分で運用するHermes Agentサーバーに接続できます。[設定ガイド](https://conduit.mobile/docs/hermes/)には2つの方式があります。**"
+        ],
+        "items": [
+          "**Responses API。** Hermes Agentを選び、ポート付きのサーバーアドレス（ガイドの例は`http://192.168.1.10:8642`）を入力して、サーバーの`API_SERVER_KEY`を貼り付けます。",
+          "**Desktop Gateway。** Hermesユーザーとしてサインインしてプロファイルを選びます。ゲートウェイに`HERMES_DASHBOARD_BASIC_AUTH_SECRET`を設定しないと、再起動のたびにサインアウトされます。",
+          "**プッシュ通知。** サーバーにConduitのプッシュ用プラグインとHermes 0.21.2以降が必要です。",
+          "**外出先。** ローカルネットワーク外へ暗号化なしの`http://`で送る前に確認が出ます。HTTPSかTailscaleなどのプライベートネットワークを使ってください。"
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "データの流れとプライバシー",
         "content": [
-          "**2026年11月9日施行のプライバシーポリシーは、アプリがコンテンツを受け取るバックエンドを運用せず、第三者の分析・広告SDKも含まないと述べています。**メッセージ、ファイル、画像、音声入力は端末から選んだサーバーまたはプロバイダーへ直接送られ、認証情報はiOSのキーチェーンまたはAndroidのKeystoreに保存されます。既定では、サインイン中のダイレクトチャットは有効なOpen WebUIサーバーにも同期され、新しいダイレクトチャットは端末内だけに保つこともできます。",
-          "開発者が運用するサービスが1つあります。任意のプッシュ通知リレーで、ポリシーによれば読み取れない暗号化済み通知だけを中継し、データベースもアクセスログも持ちません。Google Play版はプッシュ専用にFirebase Cloud Messagingを含み、FOSS版AndroidビルドにはGoogleのサービスが含まれません。App Storeの掲載には「データ収集なし」と表示されていますが、Appleはこれが未検証だと注記しています。"
+          "**2026年11月12日発効のプライバシーポリシーは、コンテンツを受け取るバックエンドを運用せず、第三者の分析・広告SDKも含まないと述べています。**メッセージ、ファイル、画像、音声入力は端末から選んだサーバーまたはプロバイダーへ直接送られ、認証情報はiOSのキーチェーンまたはAndroidのKeystoreに保存されます。既定では、サインイン中のダイレクトチャットは有効なOpen WebUIサーバーにも同期され、新しいダイレクトチャットは端末内だけに保つこともできます。",
+          "開発者が運用するサービスが1つあります。任意のプッシュ通知リレーで、ポリシーによれば読み取れない暗号化済み通知だけを中継し、データベースもアクセスログも持ちません。Google Play版はプッシュ専用にFirebase Cloud Messagingを含み、FOSS版AndroidビルドにはGoogleのサービスが含まれません。App Storeの掲載には「データ収集なし」と表示されていますが、Appleはこれが未検証だと注記しています。",
+          "直接接続モデルで端末内Web検索を有効にすると、検索語はスマートフォンから公開検索エンジン（初期設定ではまずDuckDuckGo）に送られます。"
         ],
         "callouts": [
           {
@@ -1861,10 +2024,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "確認できなかった点",
         "items": [
           "**性能。**ストリーミングの安定性、音声品質、バッテリー消費、特定のリバースプロキシ配下での動作は未検証です。",
-          "**価格。**公式サイトは無料で有料プランなしとしていますが、App Storeは有料です。購入にストアへのアクセス以外の内容が含まれるかは記載がありません。",
-          "**Mac版。**READMEはApple Silicon向けのConduit Desktopを説明していますが、2026年11月17日時点でGitHubの最新100件のリリースにデスクトップ用タグはありませんでした。",
+          "**価格。** App Storeは買い切りの有料で、Google PlayとGitHubのAndroid版は無料です。アプリ内課金は確認していません。",
+          "**デスクトップ版。** 0.2.3が公開されています。プロジェクトによると、Windows版インストーラーはまだコード署名されていません。",
           "**ベータと新しい接続先。**LibreChat対応はベータと表示され、AppleのオンデバイスモデルとPrivate Cloud Computeはそれぞれ iOS 26 と iOS 27 に依存します。",
-          "**開発者の身元。**情報源にはApp Storeの販売元とGitHubアカウントはありますが、企業名、住所、国は記載されていません。"
+          "**開発者の身元。** Google Playの掲載は氏名と国名インドを示しますが、プライバシーポリシーと公式サイトには企業名も住所もありません。"
         ]
       },
       "vsAlternatives": {
@@ -1878,6 +2041,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "主な違い"
         ],
         "rows": [
+          {
+            "アプリ": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319)",
+            "対応環境": "iPhone・iPad",
+            "価格／ライセンス": "無料／MIT",
+            "主な違い": "App Storeの掲載によるとHermes Agent向けクライアント"
+          },
           {
             "アプリ": "Reins",
             "対応環境": "iPhone・iPad",
@@ -1905,15 +2074,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "ストアごとにConduitの価格はいくらですか。",
-            "a": "2026年11月17日のApp Storeの掲載では、米国で$3.99、ドイツ・スペイン・フランスで3,99 €、日本で¥600、韓国で₩6,600、ブラジルでR$ 24,90でした。Google Playではインストールボタンがあり価格表示はなく、GitHubのリリースにはAPKとIPAのファイルが添付されています。"
+            "a": "2026年12月13日時点のApp Storeでは、日本で¥600、米国で$3.99、英国で£3.99、ドイツ・スペイン・フランスで3,99 €、韓国で₩6,600、ブラジルでR$ 24,90、サウジアラビアで17.99 SAR、UAEで14.99 AEDでした。中国本土のストアには掲載がありませんでした。Google Playでは無料です。"
           },
           {
             "q": "Conduit自体はどのモデルを実行しますか。",
             "a": "独自のモデルはなく、モデルは自分のサーバーやプロバイダー上で動作します。例外はiOS 26対応のiPhoneでのAppleのオンデバイスモデルで、READMEによればオフラインで動き、コンテキストは4Kですが、画像入力とツール呼び出しには対応しません。"
           },
           {
-            "q": "Mac版はありますか。",
-            "a": "READMEは、macOS 14以降のApple Silicon Mac向けConduit Desktopを、署名・公証済みでSparkleで更新されると説明しています。2026年11月17日時点でGitHubにデスクトップ版のリリースは見つからず、未確認です。"
+            "q": "Mac版やデスクトップ版はありますか。",
+            "a": "あります。Conduit Desktopは[GitHub Releases](https://github.com/cogwheel0/conduit/releases)で配布され、Apple SiliconのmacOS 14以降（署名・公証済み）、x64のWindows 10以降（インストーラーは未署名）、Linux x86_64に対応します。0.2.3は2026年12月9日付です。"
           },
           {
             "q": "プッシュ通知で自分のチャットが開発者を経由しますか。",
@@ -1921,24 +2090,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Conduitはどの表示言語に対応していますか。",
-            "a": "READMEは14のロケール（英語、ドイツ語、スペイン語、フランス語、イタリア語、日本語、韓国語、オランダ語、ロシア語、簡体字・繁体字中国語、チェコ語、スロバキア語、ポーランド語）を挙げています。App Storeでは12言語です。"
+            "a": "READMEは14ロケールを挙げ、App Storeの言語数も同じです：英語、ドイツ語、スペイン語、フランス語、イタリア語、日本語、韓国語、オランダ語、ロシア語、簡体字・繁体字中国語、チェコ語、スロバキア語、ポーランド語。"
+          },
+          {
+            "q": "Conduitは無料ですか。",
+            "a": "Androidでは無料です。Google Playで無料掲載され、GitHub ReleasesにはGoogleサービスを含まないビルドを含むAPKがあります。iPhoneとiPadでは有料ダウンロードです。ソースコードはGPL-3.0です。"
+          },
+          {
+            "q": "ConduitとHermes Conduitは同じアプリですか。",
+            "a": "いいえ。[Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764)はLong Cheung Ho氏による別の無料Hermesクライアントで、掲載情報はiPhone、iPad、Mac、Apple Watchを挙げています。本レビューはcogwheelのConduit（「Conduit: Open WebUI & AI」）が対象です。"
+          },
+          {
+            "q": "HermesエージェントにはConduitとHermexのどちらですか。",
+            "a": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319)はiPhoneとiPad向けの無料・MITライセンスのHermes Agentクライアントです。ConduitはAndroidとデスクトップにも対応し、Open WebUI、LibreChat、直接プロバイダーにも接続します。PromptQuorumはどちらも検証していません。"
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "総評",
-        "content": "Conduitは、iPhoneやAndroidからセルフホストのOpen WebUIサーバーや直接のモデルエンドポイントに接続できる、積極的に更新されているオープンソースの手段で、実際のリバースプロキシ構成に合うサインイン方式を備えています。一方で、性能、サイトが無料と述べるのにiOS版が有料な理由、Mac版が公開されているか、開発者が誰かは、情報源では確認できません。すでに自分のサーバーを運用していて、先にAndroid版を試すかコードを読める人に向いています。監査済みのプライバシー保証が必要な人は、ポリシーを証明ではなく申告として扱ってください。"
+        "content": "Conduitは、スマートフォンやデスクトップからセルフホストのOpen WebUIサーバー、Hermesエージェント、直接のモデルエンドポイントに接続できる、積極的に更新されているオープンソースの手段で、リバースプロキシ構成向けのサインイン方式を備えています。性能はここでは未検証で、開発者は個人です。すでに自分のサーバーを運用している人に向いています。監査済みのプライバシー保証が必要な人は、ポリシーを証明ではなく申告として扱ってください。"
       },
       "sources": {
         "id": "sources",
         "title": "情報源",
         "items": [
-          "[Conduit公式サイト](https://conduit.mobile) — 機能、対応プラットフォーム、価格の記述、ストアへのリンク。2026年11月17日確認。",
-          "[App StoreのConduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) — 販売元、ストア別価格、バージョン、サイズ、プライバシー表示。2026年11月17日確認。",
-          "[Google PlayのConduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) — インストールボタン、更新日、ダウンロード数の区分。2026年11月17日確認。",
-          "[GitHubのConduit](https://github.com/cogwheel0/conduit) — README、GPL-3.0のライセンスファイル、リリース、コミット。2026年11月17日確認。",
-          "[Conduitのプライバシーポリシー](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md) — データの流れ、プッシュリレー、権限。2026年11月9日施行。"
+          "[Conduit公式サイト](https://conduit.mobile)：機能、対応環境、価格の説明、FAQ。",
+          "[App StoreのConduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)：ストア別価格、バージョン、サイズ、言語、プライバシーラベル。",
+          "[Google PlayのConduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)：価格、更新日、ダウンロード帯、開発者情報。",
+          "[GitHubのConduit](https://github.com/cogwheel0/conduit)：README、ライセンス、リリース、コミット。",
+          "[プライバシーポリシー](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md)：データの流れ、プッシュ中継、権限（2026年11月12日発効）。",
+          "[ConduitのHermes設定ガイド](https://conduit.mobile/docs/hermes/)：接続方式とプッシュの要件。",
+          "[Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764)と[Hermex](https://apps.apple.com/us/app/hermex/id6767006319)のApp Store掲載：対応環境、価格、開発者。"
         ]
       },
       "relatedReading": {
@@ -1960,13 +2143,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
-    "next_refresh_due": "2027-05-17",
+    "dateModified": "2026-12-13",
+    "next_refresh_due": "2027-06-13",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/conduit-review-hero-pt.webp",
     "title": "Análise do Conduit: cliente móvel para Open WebUI e seus próprios modelos",
     "seoTitle": "Análise do Conduit: Open WebUI no iPhone e Android",
-    "intro": "O Conduit é um app de código aberto para iPhone e Android que se conecta a um servidor Open WebUI hospedado por você e, desde a versão 4.0, também a endpoints compatíveis com OpenAI, Ollama, OpenRouter, LibreChat e agentes Hermes. Esta análise se baseia no [site](https://conduit.mobile) do desenvolvedor, nas páginas da [App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) e do [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), na política de privacidade e no [repositório do GitHub](https://github.com/cogwheel0/conduit), consultados em 17 de novembro de 2026; a PromptQuorum não testou o app na prática.",
+    "intro": "O Conduit é um app de código aberto para iPhone e Android que se conecta a um servidor Open WebUI hospedado por você e, desde a versão 4.0, também a endpoints compatíveis com OpenAI, Ollama, OpenRouter, LibreChat e agentes Hermes. Esta análise se baseia no [site](https://conduit.mobile) do desenvolvedor, nas páginas da [App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) e do [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), na política de privacidade e no [repositório do GitHub](https://github.com/cogwheel0/conduit); a PromptQuorum não testou o app na prática.",
     "metaDescription": "Análise do Conduit: cliente para iPhone e Android do Open WebUI, endpoints compatíveis com OpenAI, Ollama e Hermes. GPL-3.0, pago no iOS. Não testado.",
     "twitterDescription": "Análise do Conduit: um cliente Flutter para Open WebUI hospedado por você que também conecta a Ollama, OpenRouter e Hermes. O que as fontes confirmam e o que não confirmam.",
     "audience": "Usuários de iPhone e Android que hospedam o Open WebUI por conta própria ou mantêm seus próprios endpoints de modelos e querem saber o que o Conduit faz, quanto custa e quais afirmações seguem sem confirmação.",
@@ -1981,7 +2164,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "cliente open webui iphone",
       "open webui android app",
       "app de chat com ia auto-hospedado",
-      "cliente móvel hermes agent"
+      "cliente móvel hermes agent",
+      "conduit hermes",
+      "conduit open webui",
+      "open webui android"
     ],
     "current_models_mentioned": [
       "Apple Foundation Models"
@@ -1990,7 +2176,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "celular Android"
     ],
-    "leadAnswerBlock": "**O Conduit (versão 4.3.1, lançada em 11 de novembro de 2026) é um cliente de código aberto para iPhone e Android que se conecta ao Open WebUI e, desde a versão 4.0, também fala diretamente com endpoints compatíveis com OpenAI, Ollama, OpenRouter e agentes Hermes.** Ele é feito com Flutter e licenciado sob a GPL-3.0. O desenvolvedor diz que os chats ficam no aparelho e que nenhum backend próprio recebe o seu conteúdo; tudo o que se afirma aqui vem do site do desenvolvedor, das páginas das lojas e do repositório.",
+    "leadAnswerBlock": "**O Conduit é um cliente de código aberto para o seu próprio servidor Open WebUI, endpoints de modelos ou agente Hermes, no iPhone e Android (versão 4.3.4, 8 de dezembro de 2026) e, como Conduit Desktop, no macOS, Windows e Linux (0.2.3).** Tem licença GPL-3.0, é gratuito no Google Play e pago na App Store, onde a versão 4.3.2 aparecia em 13 de dezembro de 2026. O desenvolvedor diz que nenhum backend próprio recebe seus chats; a PromptQuorum não testou o app.",
     "quickAnswerTop": {
       "pt": {
         "question": "O Conduit precisa de um servidor Open WebUI?",
@@ -1999,9 +2185,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Segundo o README, a conexão com o Open WebUI oferece o conjunto completo de recursos, com pastas, notas, canais e a área de trabalho.",
           "Segundo o desenvolvedor, chats, notas e rascunhos ficam armazenados no aparelho, inclusive offline.",
           "A entrada por voz e um modo de chamada de voz constam entre os recursos.",
-          "A versão para iOS é paga na App Store; a versão para Android aparece sem preço."
+          "Android: grátis no Google Play. iPhone e iPad: download pago, R$ 24,90 na App Store do Brasil (13 de dezembro de 2026)."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2028,6 +2214,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "Recursos confirmados pelas fontes",
         "anchor": "key-features"
+      },
+      {
+        "label": "Conduit e Hermes Agent no Android e iPhone",
+        "anchor": "hermes-agent"
       },
       {
         "label": "Fluxo de dados e privacidade",
@@ -2078,16 +2268,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "Manutenção: a versão 4.3.1 foi lançada em 11 de novembro de 2026 e o repositório do GitHub recebeu o último push em 17 de novembro de 2026, então nenhum aviso de projeto parado se aplica.",
+          "Manutenção: a versão 4.3.4 saiu em 8 de dezembro de 2026, o desktop 0.2.3 em 9 de dezembro e o último push no GitHub foi em 12 de dezembro de 2026, então nenhum aviso de projeto parado se aplica.",
           "Backends: seis tipos de conexão, do Open WebUI e de endpoints diretos de provedores a agentes Hermes e ao modelo no aparelho da Apple.",
           "Licença: código-fonte sob GPL-3.0; as versões das lojas são downloads separados.",
           "Voz: entrada por voz e um modo de chamada de voz constam na lista, mas não foram testados aqui.",
-          "Desenvolvedor: uma pessoa física; as fontes não citam empresa nem país."
+          "Desenvolvedor: uma pessoa física. A página do Google Play mostra o nome Tunap Paul e o país Índia; nenhuma empresa é citada."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "Esta análise se baseia no site do desenvolvedor, nas páginas das lojas, na política de privacidade e no repositório do GitHub, consultados em 17 de novembro de 2026. A PromptQuorum não instalou, executou nem mediu o app, então velocidade, qualidade da voz e confiabilidade não foram avaliadas."
+            "text": "Esta análise se baseia no site do desenvolvedor, nas páginas das lojas, na política de privacidade e no repositório do GitHub. A PromptQuorum não instalou, executou nem mediu o app; velocidade, qualidade de voz e confiabilidade não foram avaliadas."
           }
         ]
       },
@@ -2103,7 +2293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "Onde obter",
         "content": [
-          "**O Conduit é um download de loja para iPhone, iPad e Android, e as mesmas compilações também estão anexadas às versões do GitHub.**"
+          "**O Conduit é baixado nas lojas para iPhone, iPad e Android; os APKs do Android e os instaladores de desktop estão no GitHub Releases.**"
         ],
         "columns": [
           "Opção",
@@ -2112,11 +2302,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "Opção": "iPhone e iPad",
-            "Como obter": "[Conduit na App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), download pago, R$ 24,90 na loja do Brasil"
+            "Como obter": "[Conduit na App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), pago, R$ 24,90 no Brasil"
           },
           {
             "Opção": "Android",
-            "Como obter": "[Conduit no Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), listado com botão Instalar e sem preço"
+            "Como obter": "[Conduit no Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), grátis"
+          },
+          {
+            "Opção": "Desktop",
+            "Como obter": "Instaladores para macOS, Windows e Linux no [GitHub Releases](https://github.com/cogwheel0/conduit/releases)"
           },
           {
             "Opção": "Site",
@@ -2128,10 +2322,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Opção": "Código-fonte",
-            "Como obter": "[github.com/cogwheel0/conduit](https://github.com/cogwheel0/conduit), GPL-3.0; as versões incluem arquivos APK e IPA"
+            "Como obter": "[GitHub](https://github.com/cogwheel0/conduit), GPL-3.0; as [releases](https://github.com/cogwheel0/conduit/releases) trazem APKs do Android"
           }
         ],
-        "note": "Versão analisada: 4.3.1, lançada em 11 de novembro de 2026 segundo a App Store e o GitHub; o app para iOS tem 122.6 MB. O site diz que o Conduit não tem planos pagos, enquanto a App Store cobra pelo download; as fontes não explicam a diferença. Os preços variam conforme a loja."
+        "note": "Versão do app analisada: 4.3.4 (GitHub e Google Play, 8 de dezembro de 2026); a App Store mostrava a 4.3.2 (23 de novembro de 2026, 126.7 MB). O site informa que não há assinatura, plano premium nem conta com o desenvolvedor; no iOS a compra é única. Os preços variam conforme a loja."
       },
       "requirements": {
         "id": "requirements",
@@ -2155,7 +2349,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "Item": "Modo servidor",
-            "O que as fontes dizem": "Seu próprio Open WebUI (0.11 acompanhado), LibreChat 0.8.8 ou superior (beta) ou um servidor Hermes, acessível pelo celular"
+            "O que as fontes dizem": "Seu Open WebUI (0.14.0), LibreChat 0.8.8+ (beta) ou servidor Hermes, acessível pelo celular"
+          },
+          {
+            "Item": "App de desktop",
+            "O que as fontes dizem": "macOS 14+ (Apple Silicon); Windows 10+ (x64); Linux x86_64 (.deb ou .rpm)"
           },
           {
             "Item": "Conta",
@@ -2204,16 +2402,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Chat.** Streaming de tokens por WebSocket, anexos de arquivos e imagens, busca em conversas, chats temporários e renderização nativa de código, matemática, diagramas Mermaid e citações.",
           "**Voz.** Entrada por voz com reconhecimento no aparelho ou no servidor, além de um modo completo de chamada de voz.",
           "**Login em ambientes próprios.** Senha, LDAP, JWT, SSO e OAuth, cabeçalhos personalizados e fluxos de proxy reverso para oauth2-proxy, Authelia, Authentik, Pangolin e Cloudflare Tunnel.",
-          "**Integração com o celular.** Widgets na tela inicial do iOS e do Android, menu de compartilhamento, App Intents e Atalhos do iOS, notas offline e notificações push opcionais."
+          "**Integração com o celular.** Widgets na tela inicial do iOS e do Android, menu de compartilhamento, App Intents e Atalhos do iOS, notas offline e notificações push opcionais.",
+          "**Fora de casa.** Tailscale embutido opcional (desativado por padrão) para alcançar um servidor na sua própria tailnet.",
+          "**Notificações e contas.** Push opcional com criptografia de ponta a ponta para Open WebUI e Hermes, várias contas lado a lado e busca na web pelo aparelho para modelos diretos sem busca própria."
         ],
         "note": "Segundo o README, recursos que dependem do servidor, como canais, notas, busca na web e geração de imagens, só aparecem quando a sua instalação os oferece."
+      },
+      "hermes": {
+        "id": "hermes-agent",
+        "title": "Conduit e Hermes Agent no Android e iPhone",
+        "content": [
+          "**O Conduit se conecta, no Android e no iPhone, a um servidor Hermes Agent hospedado por você; o [guia](https://conduit.mobile/docs/hermes/) descreve dois modos.**"
+        ],
+        "items": [
+          "**Responses API.** Escolha Hermes Agent, informe o endereço do servidor com a porta (o exemplo do guia é `http://192.168.1.10:8642`) e cole o `API_SERVER_KEY` do servidor.",
+          "**Desktop Gateway.** Entre como usuário do Hermes e escolha um perfil; defina `HERMES_DASHBOARD_BASIC_AUTH_SECRET` no gateway, senão cada reinício desconecta o Conduit.",
+          "**Push.** As notificações exigem o plugin de push do Conduit no servidor e o Hermes 0.21.2 ou superior.",
+          "**Fora de casa.** O app pede confirmação antes de enviar por `http://` sem criptografia fora da rede local; use HTTPS ou uma rede privada como o Tailscale."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "Fluxo de dados e privacidade",
         "content": [
-          "**A política de privacidade, em vigor desde 9 de novembro de 2026, diz que o app não opera nenhum backend que receba o seu conteúdo e não inclui SDKs de análise ou publicidade de terceiros.** Mensagens, arquivos, imagens e entradas de voz vão direto do aparelho para o servidor ou provedor escolhido; as credenciais ficam no Keychain do iOS ou no Keystore do Android. Por padrão, um chat direto também é sincronizado com o seu servidor Open WebUI ativo quando você está conectado, e você pode manter os novos chats diretos apenas no aparelho.",
-          "Existe um serviço operado pelo desenvolvedor: um relé opcional de notificações push que, segundo a política, só transporta notificações criptografadas que não consegue ler e não mantém banco de dados nem registros de acesso. A versão do Google Play inclui o Firebase Cloud Messaging apenas para push; uma compilação FOSS do Android não contém serviços do Google. A página da App Store mostra “Dados não coletados”, algo que a Apple informa não ter verificado."
+          "**A política de privacidade, em vigor desde 12 de novembro de 2026, diz que o app não opera nenhum backend que receba seu conteúdo e não inclui SDKs de análise ou publicidade de terceiros.** Mensagens, arquivos, imagens e entradas de voz vão direto do aparelho para o servidor ou provedor escolhido; as credenciais ficam no Keychain do iOS ou no Keystore do Android. Por padrão, um chat direto também é sincronizado com o seu servidor Open WebUI ativo quando você está conectado, e você pode manter os novos chats diretos apenas no aparelho.",
+          "Existe um serviço operado pelo desenvolvedor: um relé opcional de notificações push que, segundo a política, só transporta notificações criptografadas que não consegue ler e não mantém banco de dados nem registros de acesso. A versão do Google Play inclui o Firebase Cloud Messaging apenas para push; uma compilação FOSS do Android não contém serviços do Google. A página da App Store mostra “Dados não coletados”, algo que a Apple informa não ter verificado.",
+          "Se você ativar a busca na web pelo aparelho em um modelo direto, as consultas saem do celular para um buscador público (por padrão, primeiro o DuckDuckGo)."
         ],
         "callouts": [
           {
@@ -2236,10 +2450,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "O que não conseguimos verificar",
         "items": [
           "**Desempenho.** Não foram testados a confiabilidade do streaming, a qualidade da voz, o consumo de bateria nem o comportamento atrás de um proxy reverso específico.",
-          "**Preço.** O site diz que é grátis e sem planos pagos, mas a App Store cobra; o que a compra inclui além do acesso à loja não é informado.",
-          "**App para Mac.** O README descreve o Conduit Desktop para Macs com Apple Silicon, mas nenhuma das 100 versões mais recentes do GitHub trazia uma tag de desktop em 17 de novembro de 2026.",
+          "**Preço.** A App Store cobra um valor único, enquanto o Google Play e o GitHub oferecem o app Android grátis; compras dentro do app não foram verificadas.",
+          "**Apps de desktop.** A versão 0.2.3 está publicada; segundo o projeto, o instalador para Windows ainda não tem assinatura de código.",
           "**Beta e novos provedores.** O suporte ao LibreChat é marcado como beta, e as opções da Apple no aparelho e Private Cloud Compute dependem do iOS 26 e do iOS 27.",
-          "**Identidade do desenvolvedor.** As fontes citam um vendedor da App Store e uma conta do GitHub, mas nenhuma empresa, endereço ou país."
+          "**Identidade do desenvolvedor.** A página do Google Play informa um nome e o país Índia; a política de privacidade e o site não citam empresa nem endereço."
         ]
       },
       "vsAlternatives": {
@@ -2253,6 +2467,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Diferença principal"
         ],
         "rows": [
+          {
+            "App": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319)",
+            "Plataformas": "iPhone, iPad",
+            "Preço / licença": "Grátis / MIT",
+            "Diferença principal": "Cliente para o Hermes Agent, segundo a página na App Store"
+          },
           {
             "App": "Reins",
             "Plataformas": "iPhone, iPad",
@@ -2280,15 +2500,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Quanto o Conduit custa em diferentes lojas?",
-            "a": "A página da App Store mostrava em 17 de novembro de 2026 US$ 3,99 nos Estados Unidos, 3,99 € na Alemanha, na Espanha e na França, ¥600 no Japão, ₩6,600 na Coreia do Sul e R$ 24,90 no Brasil. O Google Play lista o app com botão Instalar e sem preço, e as versões do GitHub anexam arquivos APK e IPA."
+            "a": "Em 13 de dezembro de 2026, a App Store mostrava R$ 24,90 no Brasil, US$ 3,99 nos Estados Unidos, £3,99 no Reino Unido, 3,99 € na Alemanha, Espanha e França, ¥600 no Japão, ₩6,600 na Coreia do Sul, 17,99 SAR na Arábia Saudita e 14,99 AED nos Emirados; o app não aparecia na loja da China continental. No Google Play é grátis."
           },
           {
             "q": "Quais modelos o Conduit executa por conta própria?",
             "a": "Nenhum próprio: os modelos rodam no seu servidor ou provedor. A exceção é o modelo no aparelho da Apple em iPhones compatíveis com iOS 26, que funciona offline com janela de contexto de 4K, mas sem entrada de imagens nem chamadas de ferramentas, segundo o README."
           },
           {
-            "q": "Existe versão para Mac?",
-            "a": "O README descreve o Conduit Desktop para Macs com Apple Silicon e macOS 14 ou superior, assinado, notarizado e atualizado via Sparkle. Nenhuma versão de desktop foi encontrada no GitHub em 17 de novembro de 2026, então ela não está confirmada."
+            "q": "Existe versão para Mac ou desktop?",
+            "a": "Sim. O Conduit Desktop está no [GitHub Releases](https://github.com/cogwheel0/conduit/releases) para macOS 14 ou superior em Apple Silicon (assinado e notarizado), Windows 10 ou superior em x64 (instalador ainda sem assinatura) e Linux x86_64. A versão 0.2.3 é de 9 de dezembro de 2026."
           },
           {
             "q": "As notificações push enviam meus chats pelo desenvolvedor?",
@@ -2296,24 +2516,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Quais idiomas de interface o Conduit oferece?",
-            "a": "O README lista 14 idiomas: inglês, alemão, espanhol, francês, italiano, japonês, coreano, holandês, russo, chinês simplificado e tradicional, tcheco, eslovaco e polonês. A App Store lista 12 idiomas."
+            "a": "O README lista 14 localidades, e a App Store o mesmo número: inglês, alemão, espanhol, francês, italiano, japonês, coreano, holandês, russo, chinês simplificado e tradicional, tcheco, eslovaco e polonês."
+          },
+          {
+            "q": "O Conduit é gratuito?",
+            "a": "No Android, sim: o Google Play o lista como grátis e o GitHub Releases anexa APKs, incluindo uma versão sem serviços do Google. No iPhone e iPad é um download pago. O código-fonte é GPL-3.0."
+          },
+          {
+            "q": "Conduit é o mesmo app que Hermes Conduit?",
+            "a": "Não. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) é um cliente Hermes separado e gratuito, de Long Cheung Ho; a página cita iPhone, iPad, Mac e Apple Watch. Esta análise trata do Conduit da cogwheel, listado como \"Conduit: Open WebUI & AI\"."
+          },
+          {
+            "q": "Conduit ou Hermex para um agente Hermes?",
+            "a": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319) é um cliente gratuito, com licença MIT, para o Hermes Agent no iPhone e iPad. O Conduit também roda no Android e no desktop e conecta a Open WebUI, LibreChat e provedores diretos. A PromptQuorum não testou nenhum dos dois."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "Veredito",
-        "content": "O Conduit é uma forma de código aberto, com atualizações ativas, de chegar de um iPhone ou celular Android a um servidor Open WebUI hospedado por você, ou a um endpoint de modelo direto, com caminhos de login pensados para configurações reais com proxy reverso. Em contrapartida, as fontes deixam em aberto como ele se comporta, por que a versão para iOS é paga enquanto o site diz que é grátis, se o app para Mac foi lançado e quem está por trás dele. Serve a quem já mantém o próprio servidor e pode testar primeiro a versão para Android ou ler o código; quem precisa de garantias de privacidade auditadas deve tratar a política como declaração, não como prova."
+        "content": "O Conduit é uma forma de código aberto, com atualizações ativas, de chegar pelo celular ou desktop a um servidor Open WebUI hospedado por você, a um agente Hermes ou a um endpoint de modelo direto, com caminhos de login para proxy reverso. O desempenho não foi testado aqui e há uma pessoa física por trás. Serve a quem já mantém o próprio servidor; quem precisa de garantias de privacidade auditadas deve tratar a política como declaração, não como prova."
       },
       "sources": {
         "id": "sources",
         "title": "Fontes",
         "items": [
-          "[Site do Conduit](https://conduit.mobile) — recursos, plataformas, declaração de preço e links das lojas, consultado em 17 de novembro de 2026.",
-          "[Conduit na App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) — vendedor, preço por loja, versão, tamanho e rótulo de privacidade, consultado em 17 de novembro de 2026.",
-          "[Conduit no Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) — botão de instalação, data de atualização e faixa de downloads, consultado em 17 de novembro de 2026.",
-          "[Conduit no GitHub](https://github.com/cogwheel0/conduit) — README, arquivo de licença GPL-3.0, versões e commits, consultado em 17 de novembro de 2026.",
-          "[Política de privacidade do Conduit](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md) — fluxo de dados, relé push e permissões, em vigor desde 9 de novembro de 2026."
+          "[Site do Conduit](https://conduit.mobile): recursos, plataformas, preço e perguntas frequentes.",
+          "[Conduit na App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287): preço por loja, versão, tamanho, idiomas e rótulo de privacidade.",
+          "[Conduit no Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit): preço, data de atualização, faixa de downloads e desenvolvedor.",
+          "[Conduit no GitHub](https://github.com/cogwheel0/conduit): README, licença, releases e commits.",
+          "[Política de privacidade](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md): fluxo de dados, relay de push e permissões, em vigor desde 12 de novembro de 2026.",
+          "[Guia Hermes do Conduit](https://conduit.mobile/docs/hermes/): modos de conexão e requisitos de push.",
+          "Páginas de [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) e [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) na App Store: plataformas, preço e desenvolvedor."
         ]
       },
       "relatedReading": {
@@ -2335,13 +2569,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
-    "next_refresh_due": "2027-05-17",
+    "dateModified": "2026-12-13",
+    "next_refresh_due": "2027-06-13",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/conduit-review-hero-ar.webp",
     "title": "مراجعة Conduit: عميل جوال لـ Open WebUI ونماذجك الخاصة",
     "seoTitle": "مراجعة Conduit: عميل Open WebUI لـ iPhone وAndroid",
-    "intro": "Conduit تطبيق مفتوح المصدر لـ iPhone وAndroid يتصل بخادم Open WebUI مستضاف ذاتيًا، ومنذ الإصدار 4.0 أيضًا بنقاط نهاية متوافقة مع OpenAI وبـ Ollama وOpenRouter وLibreChat ووكلاء Hermes. تستند هذه المراجعة إلى [موقع](https://conduit.mobile) المطوّر وصفحتي [App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) و[Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) وسياسة الخصوصية و[مستودع GitHub](https://github.com/cogwheel0/conduit)، وقد جرى الاطلاع عليها في 17 نوفمبر 2026؛ ولم تجرّب PromptQuorum التطبيق عمليًا.",
+    "intro": "Conduit تطبيق مفتوح المصدر لـ iPhone وAndroid يتصل بخادم Open WebUI مستضاف ذاتيًا، ومنذ الإصدار 4.0 أيضًا بنقاط نهاية متوافقة مع OpenAI وبـ Ollama وOpenRouter وLibreChat ووكلاء Hermes. تستند هذه المراجعة إلى [موقع](https://conduit.mobile) المطوّر وصفحتي [App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) و[Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) وسياسة الخصوصية و[مستودع GitHub](https://github.com/cogwheel0/conduit)؛ ولم تجرّب PromptQuorum التطبيق عمليًا.",
     "metaDescription": "مراجعة Conduit: عميل أصلي لـ iPhone وAndroid يتصل بـ Open WebUI ونقاط نهاية متوافقة مع OpenAI وOllama ووكلاء Hermes. GPL-3.0، iOS مدفوع. لم يُجرَّب.",
     "twitterDescription": "مراجعة Conduit: عميل Flutter لـ Open WebUI المستضاف ذاتيًا يتصل أيضًا بـ Ollama وOpenRouter وHermes. ما تؤكده المصادر وما لا تؤكده.",
     "audience": "مستخدمو iPhone وAndroid الذين يستضيفون Open WebUI بأنفسهم أو يشغّلون نقاط نهاية نماذج خاصة بهم ويريدون معرفة ما يفعله Conduit وتكلفته والادعاءات التي بقيت دون تأكيد.",
@@ -2356,7 +2590,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "عميل open webui على iphone",
       "تطبيق open webui لأندرويد",
       "تطبيق دردشة ذكاء اصطناعي مستضاف ذاتيًا",
-      "عميل جوال hermes agent"
+      "عميل جوال hermes agent",
+      "conduit open webui",
+      "ما هو برنامج conduit",
+      "conduit hermes"
     ],
     "current_models_mentioned": [
       "Apple Foundation Models"
@@ -2365,7 +2602,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "هاتف Android"
     ],
-    "leadAnswerBlock": "**Conduit (الإصدار 4.3.1، صدر في 11 نوفمبر 2026) عميل مفتوح المصدر لـ iPhone وAndroid يتصل بـ Open WebUI، ومنذ الإصدار 4.0 يتحدث أيضًا مباشرة مع نقاط نهاية متوافقة مع OpenAI ومع Ollama وOpenRouter ووكلاء Hermes.** بُني باستخدام Flutter ويخضع لترخيص GPL-3.0. يقول المطوّر إن المحادثات تبقى على الجهاز وإنه لا يوجد خادم خاص به يستقبل محتواك؛ وكل ما يرد هنا مصدره موقع المطوّر وصفحتا المتجرين والمستودع.",
+    "leadAnswerBlock": "**Conduit عميل مفتوح المصدر لخادم Open WebUI الخاص بك أو لنقاط نهاية النماذج أو لوكيل Hermes، على iPhone وAndroid (الإصدار 4.3.4، 8 ديسمبر 2026)، وباسم Conduit Desktop على macOS وWindows وLinux (0.2.3).** يخضع لترخيص GPL-3.0، وهو مجاني على Google Play ومدفوع على App Store حيث كان الإصدار 4.3.2 معروضًا في 13 ديسمبر 2026. يقول المطوّر إنه لا يوجد خادم خاص به يستقبل محادثاتك؛ ولم تختبر PromptQuorum التطبيق.",
     "quickAnswerTop": {
       "ar": {
         "question": "هل يحتاج Conduit إلى خادم Open WebUI؟",
@@ -2374,9 +2611,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "بحسب README، يوفّر الاتصال بـ Open WebUI مجموعة الميزات الكاملة، ومنها المجلدات والملاحظات والقنوات ومساحة العمل.",
           "بحسب المطوّر، تُخزَّن المحادثات والملاحظات والمسودات على الجهاز، حتى دون اتصال.",
           "يرد الإدخال الصوتي ووضع المكالمة الصوتية ضمن الميزات.",
-          "نسخة iOS مدفوعة في App Store، أما نسخة Android فمُدرجة دون سعر."
+          "Android: مجاني على Google Play. iPhone وiPad: تنزيل مدفوع، 3.99 دولارًا في المتجر الأمريكي و17.99 ريالًا سعوديًا في السعودية (13 ديسمبر 2026)."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2403,6 +2640,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "الميزات التي أكدتها المصادر",
         "anchor": "key-features"
+      },
+      {
+        "label": "Conduit وHermes Agent على Android وiPhone",
+        "anchor": "hermes-agent"
       },
       {
         "label": "تدفق البيانات والخصوصية",
@@ -2453,16 +2694,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "الصيانة: صدر الإصدار 4.3.1 في 11 نوفمبر 2026 ودُفع آخر تحديث إلى مستودع GitHub في 17 نوفمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.",
+          "الصيانة: صدر الإصدار 4.3.4 في 8 ديسمبر 2026 وإصدار سطح المكتب 0.2.3 في 9 ديسمبر، وكان آخر دفع إلى GitHub في 12 ديسمبر 2026، لذا لا ينطبق تحذير المشروع المتوقف.",
           "الخوادم: ستة أنواع اتصال، من Open WebUI ونقاط نهاية المزوّدين المباشرة إلى وكلاء Hermes ونموذج Apple على الجهاز.",
           "الترخيص: الشيفرة المصدرية بترخيص GPL-3.0؛ ونسخ المتجرين تنزيلات منفصلة.",
           "الصوت: يرد الإدخال الصوتي ووضع المكالمة الصوتية، لكن لم نختبرهما هنا.",
-          "المطوّر: فرد، ولا تذكر المصادر شركة ولا دولة."
+          "المطوّر: فرد. تعرض صفحة Google Play الاسم Tunap Paul والدولة الهند، دون ذكر شركة."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "تستند هذه المراجعة إلى موقع المطوّر وصفحتي المتجرين وسياسة الخصوصية ومستودع GitHub، وقد جرى الاطلاع عليها في 17 نوفمبر 2026. لم تثبّت PromptQuorum التطبيق ولم تشغّله ولم تقِس أداءه، لذلك لا تُقيَّم السرعة ولا جودة الصوت ولا الموثوقية."
+            "text": "تستند هذه المراجعة إلى موقع المطوّر وصفحتي المتجرين وسياسة الخصوصية ومستودع GitHub. لم تثبّت PromptQuorum التطبيق ولم تشغّله ولم تقِسه، لذا لم تُقيَّم السرعة ولا جودة الصوت ولا الموثوقية."
           }
         ]
       },
@@ -2478,7 +2719,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "كيف تحصل عليه",
         "content": [
-          "**Conduit تنزيل من المتجر لأجهزة iPhone وiPad وAndroid، وترد النسخ نفسها أيضًا ضمن إصدارات GitHub.**"
+          "**يُنزَّل Conduit من المتجرين على iPhone وiPad وAndroid؛ وتُرفق ملفات APK ومثبّتات سطح المكتب بإصدارات GitHub.**"
         ],
         "columns": [
           "الخيار",
@@ -2487,11 +2728,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "الخيار": "iPhone وiPad",
-            "مصدر الحصول عليه": "[Conduit في App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)، تنزيل مدفوع، 3.99 دولارًا في المتجر الأمريكي"
+            "مصدر الحصول عليه": "[Conduit في App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)، مدفوع، 3.99 دولارًا في المتجر الأمريكي"
           },
           {
             "الخيار": "Android",
-            "مصدر الحصول عليه": "[Conduit في Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)، مُدرج بزر تثبيت ودون سعر"
+            "مصدر الحصول عليه": "[Conduit على Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)، مجاني"
+          },
+          {
+            "الخيار": "سطح المكتب",
+            "مصدر الحصول عليه": "مثبّتات macOS وWindows وLinux في [GitHub Releases](https://github.com/cogwheel0/conduit/releases)"
           },
           {
             "الخيار": "الموقع",
@@ -2503,10 +2748,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "الخيار": "الشيفرة المصدرية",
-            "مصدر الحصول عليه": "[github.com/cogwheel0/conduit](https://github.com/cogwheel0/conduit)، GPL-3.0؛ وتتضمن الإصدارات ملفات APK وIPA"
+            "مصدر الحصول عليه": "[GitHub](https://github.com/cogwheel0/conduit)، GPL-3.0؛ وتتضمن [الإصدارات](https://github.com/cogwheel0/conduit/releases) ملفات APK"
           }
         ],
-        "note": "الإصدار الذي رُوجع: 4.3.1، صدر في 11 نوفمبر 2026 بحسب App Store وGitHub؛ وحجم تطبيق iOS هو 122.6 MB. يقول الموقع إن Conduit بلا فئات مدفوعة، بينما يفرض App Store ثمنًا على التنزيل؛ ولا تشرح المصادر هذا الفرق. تختلف الأسعار باختلاف المتجر."
+        "note": "إصدار التطبيق المراجَع: 4.3.4 (GitHub وGoogle Play، 8 ديسمبر 2026)، بينما عرض App Store الإصدار 4.3.2 (23 نوفمبر 2026، 126.7 MB). يذكر الموقع أنه لا اشتراك ولا فئة مميزة ولا حساب لدى المطوّر؛ ونسخة iOS تُشترى مرة واحدة. تختلف الأسعار حسب المتجر."
       },
       "requirements": {
         "id": "requirements",
@@ -2530,7 +2775,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "البند": "وضع الخادم",
-            "ما تقوله المصادر": "خادم Open WebUI الخاص بك (يتابع الإصدار 0.11) أو LibreChat بالإصدار 0.8.8 أو أحدث (تجريبي) أو خادم Hermes، ويمكن الوصول إليه من الهاتف"
+            "ما تقوله المصادر": "خادمك Open WebUI (0.14.0) أو LibreChat 0.8.8+ (تجريبي) أو Hermes، ويصل إليه الهاتف"
+          },
+          {
+            "البند": "تطبيق سطح المكتب",
+            "ما تقوله المصادر": "macOS 14 أو أحدث (Apple Silicon)؛ Windows 10 أو أحدث (x64)؛ Linux x86_64"
           },
           {
             "البند": "الحساب",
@@ -2579,16 +2828,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**الدردشة.** بث الرموز عبر WebSocket، ومرفقات الملفات والصور، والبحث في المحادثات، والمحادثات المؤقتة، وعرض أصلي للشيفرة والرياضيات ومخططات Mermaid والاستشهادات.",
           "**الصوت.** إدخال صوتي مع تعرّف على الكلام على الجهاز أو على الخادم، إضافة إلى وضع مكالمة صوتية كامل.",
           "**تسجيل الدخول في البيئات المستضافة ذاتيًا.** كلمة المرور وLDAP وJWT وSSO وOAuth وترويسات مخصصة ومسارات وكيل عكسي لـ oauth2-proxy وAuthelia وAuthentik وPangolin وCloudflare Tunnel.",
-          "**التكامل مع الهاتف.** أدوات على الشاشة الرئيسية في iOS وAndroid، وقائمة المشاركة، وApp Intents والاختصارات في iOS، وملاحظات دون اتصال، وإشعارات دفع اختيارية."
+          "**التكامل مع الهاتف.** أدوات على الشاشة الرئيسية في iOS وAndroid، وقائمة المشاركة، وApp Intents والاختصارات في iOS، وملاحظات دون اتصال، وإشعارات دفع اختيارية.",
+          "**خارج المنزل.** Tailscale مدمج اختياري (معطّل افتراضيًا) للوصول إلى خادم ضمن شبكتك الخاصة.",
+          "**الإشعارات والحسابات.** إشعارات دفع اختيارية مشفرة من طرف إلى طرف لـ Open WebUI وHermes، وعدة حسابات جنبًا إلى جنب، وبحث ويب من الجهاز للنماذج المباشرة التي لا تملكه."
         ],
         "note": "بحسب README، لا تظهر الميزات المعتمدة على الخادم، مثل القنوات والملاحظات والبحث على الويب وتوليد الصور، إلا إذا وفّرتها بيئتك."
+      },
+      "hermes": {
+        "id": "hermes-agent",
+        "title": "Conduit وHermes Agent على Android وiPhone",
+        "content": [
+          "**يتصل Conduit من Android وiPhone بخادم Hermes Agent تستضيفه بنفسك، ويصف [دليل الإعداد](https://conduit.mobile/docs/hermes/) وضعين.**"
+        ],
+        "items": [
+          "**Responses API.** اختر Hermes Agent وأدخل عنوان الخادم مع المنفذ (مثال الدليل `http://192.168.1.10:8642`) والصق مفتاح `API_SERVER_KEY` الخاص بالخادم.",
+          "**Desktop Gateway.** سجّل الدخول كمستخدم Hermes واختر ملفًا شخصيًا؛ واضبط `HERMES_DASHBOARD_BASIC_AUTH_SECRET` على البوابة وإلا سيُسجَّل خروج Conduit عند كل إعادة تشغيل.",
+          "**الإشعارات.** تتطلب إضافة Conduit للدفع على الخادم وHermes بالإصدار 0.21.2 أو أحدث.",
+          "**خارج المنزل.** يطلب التطبيق تأكيدًا قبل الإرسال عبر `http://` غير المشفر خارج شبكتك المحلية؛ استخدم HTTPS أو شبكة خاصة مثل Tailscale."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "تدفق البيانات والخصوصية",
         "content": [
-          "**تقول سياسة الخصوصية، السارية منذ 9 نوفمبر 2026، إن التطبيق لا يشغّل أي خادم يستقبل محتواك ولا يتضمن حزم SDK للتحليلات أو الإعلانات من جهات خارجية.** تنتقل الرسائل والملفات والصور والإدخال الصوتي مباشرة من الجهاز إلى الخادم أو المزوّد الذي اخترته؛ وتُحفظ بيانات الاعتماد في Keychain على iOS أو Keystore على Android. افتراضيًا تُزامَن المحادثة المباشرة أيضًا مع خادم Open WebUI النشط حين تكون مسجّلًا للدخول، ويمكنك إبقاء المحادثات المباشرة الجديدة على الجهاز فقط.",
-          "توجد خدمة واحدة يشغّلها المطوّر: مرحّل إشعارات دفع اختياري ينقل، بحسب السياسة، إشعارات مشفّرة فقط لا يستطيع قراءتها ولا يحتفظ بقاعدة بيانات ولا بسجلات وصول. تتضمن نسخة Google Play خدمة Firebase Cloud Messaging للإشعارات فقط؛ أما بناء Android الحر (FOSS) فلا يحتوي على خدمات Google. تعرض صفحة App Store عبارة «لا تُجمع البيانات»، وتذكر Apple أنها لم تتحقق منها."
+          "**تنص سياسة الخصوصية، السارية من 12 نوفمبر 2026، على أن التطبيق لا يشغّل خادمًا يستقبل محتواك ولا يتضمن حزم تحليلات أو إعلانات من أطراف ثالثة.** تنتقل الرسائل والملفات والصور والإدخال الصوتي مباشرة من الجهاز إلى الخادم أو المزوّد الذي اخترته؛ وتُحفظ بيانات الاعتماد في Keychain على iOS أو Keystore على Android. افتراضيًا تُزامَن المحادثة المباشرة أيضًا مع خادم Open WebUI النشط حين تكون مسجّلًا للدخول، ويمكنك إبقاء المحادثات المباشرة الجديدة على الجهاز فقط.",
+          "توجد خدمة واحدة يشغّلها المطوّر: مرحّل إشعارات دفع اختياري ينقل، بحسب السياسة، إشعارات مشفّرة فقط لا يستطيع قراءتها ولا يحتفظ بقاعدة بيانات ولا بسجلات وصول. تتضمن نسخة Google Play خدمة Firebase Cloud Messaging للإشعارات فقط؛ أما بناء Android الحر (FOSS) فلا يحتوي على خدمات Google. تعرض صفحة App Store عبارة «لا تُجمع البيانات»، وتذكر Apple أنها لم تتحقق منها.",
+          "إذا فعّلت بحث الويب من الجهاز لنموذج مباشر، تُرسل عبارات البحث من هاتفك إلى محرك بحث عام (DuckDuckGo أولًا افتراضيًا)."
         ],
         "callouts": [
           {
@@ -2611,10 +2876,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "ما لم نتمكن من التحقق منه",
         "items": [
           "**الأداء.** لم تُختبر موثوقية البث ولا جودة الصوت ولا استهلاك البطارية ولا السلوك خلف وكيل عكسي معيّن.",
-          "**السعر.** يقول الموقع إنه مجاني بلا فئات مدفوعة، لكن App Store يفرض ثمنًا؛ ولا يُذكر ما يشمله الشراء غير الوصول عبر المتجر.",
-          "**تطبيق Mac.** يصف README تطبيق Conduit Desktop لأجهزة Mac بمعالج Apple Silicon، لكن لم يحمل أي من أحدث 100 إصدار على GitHub وسم سطح المكتب في 17 نوفمبر 2026.",
+          "**السعر.** يطلب App Store ثمنًا لمرة واحدة، بينما يتوفر تطبيق Android مجانًا على Google Play وGitHub؛ ولم تُفحص المشتريات داخل التطبيق.",
+          "**تطبيقات سطح المكتب.** صدر الإصدار 0.2.3؛ ووفق المشروع، مثبّت Windows غير موقّع رقميًا بعد.",
           "**النسخة التجريبية والمزوّدون الجدد.** دعم LibreChat موسوم بأنه تجريبي، وخيارا Apple على الجهاز وPrivate Cloud Compute يعتمدان على iOS 26 وiOS 27.",
-          "**هوية المطوّر.** تذكر المصادر بائعًا في App Store وحسابًا على GitHub، لكن لا شركة ولا عنوانًا ولا دولة."
+          "**هوية المطوّر.** تذكر صفحة Google Play اسمًا ودولة الهند؛ ولا تذكر سياسة الخصوصية ولا الموقع شركة أو عنوانًا."
         ]
       },
       "vsAlternatives": {
@@ -2628,6 +2893,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "الفرق الرئيسي"
         ],
         "rows": [
+          {
+            "التطبيق": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319)",
+            "المنصات": "iPhone وiPad",
+            "السعر / الترخيص": "مجاني / MIT",
+            "الفرق الرئيسي": "عميل لـ Hermes Agent وفق صفحته في App Store"
+          },
           {
             "التطبيق": "Reins",
             "المنصات": "iPhone، iPad",
@@ -2655,15 +2926,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "كم يكلّف Conduit في المتاجر المختلفة؟",
-            "a": "عرضت صفحة App Store في 17 نوفمبر 2026 السعر 3.99 دولارًا في الولايات المتحدة، و3,99 € في ألمانيا وإسبانيا وفرنسا، و¥600 في اليابان، و₩6,600 في كوريا الجنوبية، وR$ 24,90 في البرازيل. يُدرج Google Play التطبيق بزر تثبيت ودون سعر، وتتضمن إصدارات GitHub ملفات APK وIPA."
+            "a": "في 13 ديسمبر 2026 عرض App Store السعر 17.99 ريالًا في السعودية و14.99 درهمًا في الإمارات و3.99 دولارًا في الولايات المتحدة و3.99 جنيهًا إسترلينيًا في المملكة المتحدة و3,99 € في ألمانيا وإسبانيا وفرنسا و¥600 في اليابان و₩6,600 في كوريا الجنوبية وR$ 24,90 في البرازيل؛ ولم يظهر التطبيق في متجر البر الرئيسي للصين. وهو مجاني على Google Play."
           },
           {
             "q": "ما النماذج التي يشغّلها Conduit بنفسه؟",
             "a": "لا شيء خاص به: تعمل النماذج على خادمك أو لدى المزوّد. والاستثناء هو نموذج Apple على الجهاز في أجهزة iPhone المؤهلة مع iOS 26، وهو يعمل دون اتصال بنافذة سياق 4K، لكن دون إدخال صور أو استدعاء أدوات، بحسب README."
           },
           {
-            "q": "هل توجد نسخة لنظام Mac؟",
-            "a": "يصف README تطبيق Conduit Desktop لأجهزة Mac بمعالج Apple Silicon وmacOS 14 أو أحدث، موقّعًا وموثّقًا ويتحدّث عبر Sparkle. لم يُعثر على إصدار لسطح المكتب في GitHub بتاريخ 17 نوفمبر 2026، لذا يبقى غير مؤكد."
+            "q": "هل توجد نسخة لنظام Mac أو لسطح المكتب؟",
+            "a": "نعم. يتوفر Conduit Desktop في [GitHub Releases](https://github.com/cogwheel0/conduit/releases) لنظام macOS 14 أو أحدث على Apple Silicon (موقّع وموثّق)، وWindows 10 أو أحدث على x64 (المثبّت غير موقّع بعد)، وLinux x86_64. تاريخ الإصدار 0.2.3 هو 9 ديسمبر 2026."
           },
           {
             "q": "هل تمرّ محادثاتي عبر المطوّر عند تفعيل إشعارات الدفع؟",
@@ -2671,24 +2942,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "ما لغات الواجهة التي يدعمها Conduit؟",
-            "a": "يذكر README أربع عشرة لغة: الإنجليزية والألمانية والإسبانية والفرنسية والإيطالية واليابانية والكورية والهولندية والروسية والصينية المبسطة والتقليدية والتشيكية والسلوفاكية والبولندية. ويذكر App Store اثنتي عشرة لغة."
+            "a": "يذكر ملف README أربعة عشر خيارًا لغويًا، والعدد نفسه في App Store: الإنجليزية والألمانية والإسبانية والفرنسية والإيطالية واليابانية والكورية والهولندية والروسية والصينية المبسطة والتقليدية والتشيكية والسلوفاكية والبولندية."
+          },
+          {
+            "q": "هل Conduit مجاني؟",
+            "a": "على Android نعم: يعرضه Google Play مجانًا وتُرفق إصدارات GitHub ملفات APK، منها نسخة دون خدمات Google. على iPhone وiPad هو تنزيل مدفوع. الشيفرة المصدرية بترخيص GPL-3.0."
+          },
+          {
+            "q": "هل Conduit هو التطبيق نفسه Hermes Conduit؟",
+            "a": "لا. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) عميل Hermes منفصل ومجاني من Long Cheung Ho، وتذكر صفحته iPhone وiPad وMac وApple Watch. تتناول هذه المراجعة Conduit من cogwheel المدرج باسم «Conduit: Open WebUI & AI»."
+          },
+          {
+            "q": "Conduit أم Hermex لوكيل Hermes؟",
+            "a": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319) عميل مجاني بترخيص MIT لـ Hermes Agent على iPhone وiPad. يغطي Conduit أيضًا Android وسطح المكتب ويتصل بـ Open WebUI وLibreChat والمزوّدين المباشرين. لم تختبر PromptQuorum أيًّا منهما."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "الخلاصة",
-        "content": "Conduit وسيلة مفتوحة المصدر ومحدَّثة باستمرار للوصول من iPhone أو هاتف Android إلى خادم Open WebUI مستضاف ذاتيًا أو إلى نقطة نهاية نموذج مباشرة، مع مسارات تسجيل دخول تناسب إعدادات الوكيل العكسي الواقعية. في المقابل، تترك المصادر مفتوحًا مستوى أدائه، ولماذا نسخة iOS مدفوعة بينما يقول الموقع إنه مجاني، وهل صدر تطبيق Mac، ومن يقف خلفه. يناسب من يشغّلون خادمهم الخاص أصلًا ويمكنهم تجربة نسخة Android أولًا أو قراءة الشيفرة؛ ومن يحتاج إلى ضمانات خصوصية مدقَّقة فعليه اعتبار السياسة تصريحًا لا دليلًا."
+        "content": "Conduit وسيلة مفتوحة المصدر ومحدَّثة باستمرار للوصول من الهاتف أو سطح المكتب إلى خادم Open WebUI مستضاف ذاتيًا أو وكيل Hermes أو نقطة نهاية نموذج مباشرة، مع مسارات تسجيل دخول تناسب الوكيل العكسي. لم يُختبر أداؤه هنا، ومطوّره فرد. يناسب من يشغّلون خادمهم الخاص أصلًا؛ ومن يحتاج إلى ضمانات خصوصية مدقَّقة فعليه اعتبار السياسة تصريحًا لا دليلًا."
       },
       "sources": {
         "id": "sources",
         "title": "المصادر",
         "items": [
-          "[موقع Conduit](https://conduit.mobile) — الميزات والمنصات وبيان السعر وروابط المتجرين، جرى الاطلاع عليه في 17 نوفمبر 2026.",
-          "[Conduit في App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) — البائع والسعر لكل متجر والإصدار والحجم وملصق الخصوصية، جرى الاطلاع عليه في 17 نوفمبر 2026.",
-          "[Conduit في Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) — زر التثبيت وتاريخ التحديث وفئة التنزيلات، جرى الاطلاع عليه في 17 نوفمبر 2026.",
-          "[Conduit على GitHub](https://github.com/cogwheel0/conduit) — README وملف ترخيص GPL-3.0 والإصدارات والالتزامات، جرى الاطلاع عليه في 17 نوفمبر 2026.",
-          "[سياسة خصوصية Conduit](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md) — تدفق البيانات ومرحّل الإشعارات والأذونات، سارية منذ 9 نوفمبر 2026."
+          "[موقع Conduit](https://conduit.mobile): الميزات والمنصات وبيان السعر والأسئلة الشائعة.",
+          "[Conduit في App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287): السعر حسب المتجر والإصدار والحجم واللغات وملصق الخصوصية.",
+          "[Conduit على Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit): السعر وتاريخ التحديث وفئة التنزيلات وبيانات المطوّر.",
+          "[Conduit على GitHub](https://github.com/cogwheel0/conduit): ملف README والترخيص والإصدارات والالتزامات.",
+          "[سياسة الخصوصية](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md): تدفق البيانات ومرحّل الإشعارات والأذونات، سارية من 12 نوفمبر 2026.",
+          "[دليل Hermes من Conduit](https://conduit.mobile/docs/hermes/): أوضاع الاتصال ومتطلبات الإشعارات.",
+          "صفحتا [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) و[Hermex](https://apps.apple.com/us/app/hermex/id6767006319) في App Store: المنصات والسعر والمطوّر."
         ]
       },
       "relatedReading": {
@@ -2710,13 +2995,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
-    "next_refresh_due": "2027-05-17",
+    "dateModified": "2026-12-13",
+    "next_refresh_due": "2027-06-13",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/conduit-review-hero-zh.webp",
     "title": "Conduit 评测：面向 Open WebUI 和自有模型的手机客户端",
     "seoTitle": "Conduit 评测：Open WebUI 手机客户端应用",
-    "intro": "Conduit 是一款面向 iPhone 和 Android 的开源应用，可连接自建的 Open WebUI 服务器，并且自 4.0 版起还能连接兼容 OpenAI 的接口、Ollama、OpenRouter、LibreChat 和 Hermes 智能体。本评测依据开发者的[官网](https://conduit.mobile)、[App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) 和 [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) 商店页面、隐私政策以及 [GitHub 仓库](https://github.com/cogwheel0/conduit)，核对于 2026 年 11 月 17 日；PromptQuorum 未对该应用做实际测试。",
+    "intro": "Conduit 是一款面向 iPhone 和 Android 的开源应用，可连接自建的 Open WebUI 服务器，并且自 4.0 版起还能连接兼容 OpenAI 的接口、Ollama、OpenRouter、LibreChat 和 Hermes 智能体。本评测依据开发者的[官网](https://conduit.mobile)、[App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) 和 [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) 商店页面、隐私政策以及 [GitHub 仓库](https://github.com/cogwheel0/conduit)；PromptQuorum 未对该应用做实际测试。",
     "metaDescription": "Conduit 评测：面向 iPhone 和 Android 的原生客户端，可连接 Open WebUI、兼容 OpenAI 的接口、Ollama 和 Hermes。GPL-3.0，iOS 版付费。未实测。",
     "twitterDescription": "Conduit 评测：自建 Open WebUI 的 Flutter 客户端，也可连接 Ollama、OpenRouter 和 Hermes。资料能证实什么，不能证实什么。",
     "audience": "自建 Open WebUI 或运行自有模型接口的 iPhone 和 Android 用户，想了解 Conduit 能做什么、价格如何，以及哪些说法仍未证实。",
@@ -2731,7 +3016,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "open webui iphone 客户端",
       "open webui android 应用",
       "自建 ai 聊天应用",
-      "hermes agent 手机客户端"
+      "hermes agent 手机客户端",
+      "conduit hermes",
+      "conduit是什么",
+      "conduit open webui"
     ],
     "current_models_mentioned": [
       "Apple Foundation Models"
@@ -2740,7 +3028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Android 手机"
     ],
-    "leadAnswerBlock": "**Conduit（4.3.1 版，2026 年 11 月 11 日发布）是一款面向 iPhone 和 Android 的开源客户端，可连接 Open WebUI，并且自 4.0 版起也能直接对接兼容 OpenAI 的接口、Ollama、OpenRouter 和 Hermes 智能体。**它使用 Flutter 开发，许可证为 GPL-3.0。开发者称聊天内容保存在设备上，没有自己的后端接收你的内容；此处所有说法均来自开发者官网、商店页面和代码仓库。",
+    "leadAnswerBlock": "**Conduit 是一款开源客户端，用于连接你自己的 Open WebUI 服务器、模型接口或 Hermes 智能体，支持 iPhone 和 Android（4.3.4 版，2026 年 12 月 8 日），并以 Conduit Desktop 支持 macOS、Windows 和 Linux（0.2.3）。**许可证为 GPL-3.0，在 Google Play 免费，在 App Store 收费（2026 年 12 月 13 日显示版本为 4.3.2）。开发者称没有自己的后端接收你的聊天内容；PromptQuorum 未测试该应用。",
     "quickAnswerTop": {
       "zh": {
         "question": "Conduit 需要 Open WebUI 服务器吗？",
@@ -2749,9 +3037,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "据 README，连接 Open WebUI 时可使用全部功能，包括文件夹、笔记、频道和工作区。",
           "据开发者称，聊天、笔记和草稿保存在设备上，离线时也可使用。",
           "功能列表中包含语音输入和语音通话模式。",
-          "iOS 版在 App Store 中为付费下载；Android 版标注为无价格。"
+          "Android 版在 Google Play 免费；iPhone 和 iPad 版为付费下载，美国区 $3.99（2026 年 12 月 13 日）；中国大陆区商店未见上架。"
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -2778,6 +3066,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "资料证实的功能",
         "anchor": "key-features"
+      },
+      {
+        "label": "在 Android 和 iPhone 上用 Conduit 连接 Hermes Agent",
+        "anchor": "hermes-agent"
       },
       {
         "label": "数据流向与隐私",
@@ -2828,16 +3120,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "维护情况：4.3.1 版于 2026 年 11 月 11 日发布，GitHub 仓库最近一次推送是 2026 年 11 月 17 日，因此无需显示项目停滞警告。",
+          "维护情况：应用 4.3.4 版于 2026 年 12 月 8 日发布，桌面版 0.2.3 于 12 月 9 日发布，GitHub 最近一次推送是 2026 年 12 月 12 日，因此无需显示项目停滞警告。",
           "后端：共六种连接方式，从 Open WebUI 和直连服务商接口，到 Hermes 智能体和 Apple 设备端模型。",
           "许可证：源代码为 GPL-3.0；商店版本是另行提供的下载。",
           "语音：功能列表包含语音输入和语音通话模式，但此处未经测试。",
-          "开发者：个人开发者，资料中没有提及公司或国家。"
+          "开发者：个人开发者。Google Play 页面显示姓名 Tunap Paul 和国家印度，未列出公司。"
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "本评测依据开发者官网、商店页面、隐私政策和 GitHub 仓库，核对于 2026 年 11 月 17 日。PromptQuorum 未安装、运行或测试该应用，因此不评估速度、语音质量和稳定性。"
+            "text": "本评测依据开发者官网、商店页面、隐私政策和 GitHub 仓库。PromptQuorum 未安装、运行或测量该应用，因此不评价速度、语音质量和可靠性。"
           }
         ]
       },
@@ -2853,7 +3145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "获取方式",
         "content": [
-          "**Conduit 通过商店下载，支持 iPhone、iPad 和 Android，同样的构建也附在 GitHub 发布页上。**"
+          "**Conduit 在 iPhone、iPad 和 Android 上从应用商店下载；Android APK 和桌面版安装包附在 GitHub Releases。**"
         ],
         "columns": [
           "选项",
@@ -2862,11 +3154,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "选项": "iPhone 和 iPad",
-            "获取方式": "[App Store 上的 Conduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)，付费下载，美国区 $3.99"
+            "获取方式": "[App Store 上的 Conduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)，付费，美国区 $3.99"
           },
           {
             "选项": "Android",
-            "获取方式": "[Google Play 上的 Conduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)，显示安装按钮，无价格"
+            "获取方式": "[Google Play 上的 Conduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)，免费"
+          },
+          {
+            "选项": "桌面版",
+            "获取方式": "macOS、Windows、Linux 安装包见 [GitHub Releases](https://github.com/cogwheel0/conduit/releases)"
           },
           {
             "选项": "官网",
@@ -2878,10 +3174,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "选项": "源代码",
-            "获取方式": "[github.com/cogwheel0/conduit](https://github.com/cogwheel0/conduit)，GPL-3.0；发布页包含 APK 和 IPA 文件"
+            "获取方式": "[GitHub](https://github.com/cogwheel0/conduit)，GPL-3.0；[发布页](https://github.com/cogwheel0/conduit/releases)附 Android APK"
           }
         ],
-        "note": "评测版本：4.3.1，据 App Store 和 GitHub 于 2026 年 11 月 11 日发布；iOS 应用大小为 122.6 MB。官网称 Conduit 没有付费档，而 App Store 下载要收费；资料没有解释这一差异。价格因商店而异。"
+        "note": "评测的应用版本：4.3.4（GitHub 与 Google Play，2026 年 12 月 8 日）；App Store 显示 4.3.2（2026 年 11 月 23 日，126.7 MB）。官网称开发者方面没有订阅、高级版或账户；iOS 版为一次性购买。价格因商店而异。"
       },
       "requirements": {
         "id": "requirements",
@@ -2905,7 +3201,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "项目": "服务器模式",
-            "资料中的说法": "你自己的 Open WebUI（跟进 0.11）、LibreChat 0.8.8 或更高（测试版）或 Hermes 服务器，且手机可访问"
+            "资料中的说法": "你自己的 Open WebUI（支持 0.14.0）、LibreChat 0.8.8 或更高（测试版）或 Hermes 服务器，且手机可访问"
+          },
+          {
+            "项目": "桌面版",
+            "资料中的说法": "macOS 14 及以上（Apple Silicon）；Windows 10 及以上（x64）；Linux x86_64"
           },
           {
             "项目": "账户",
@@ -2954,16 +3254,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**聊天。**通过 WebSocket 流式输出 token，支持文件和图片附件、对话搜索、临时聊天，并原生渲染代码、数学公式、Mermaid 图表和引用。",
           "**语音。**语音输入，可用设备端或服务器端语音识别，另有完整的语音通话模式。",
           "**自建环境登录。**密码、LDAP、JWT、SSO 和 OAuth、自定义请求头，以及适配 oauth2-proxy、Authelia、Authentik、Pangolin 和 Cloudflare Tunnel 的反向代理流程。",
-          "**手机集成。**iOS 和 Android 主屏幕小组件、分享菜单、iOS App Intents 和快捷指令、离线笔记以及可选的推送通知。"
+          "**手机集成。**iOS 和 Android 主屏幕小组件、分享菜单、iOS App Intents 和快捷指令、离线笔记以及可选的推送通知。",
+          "**外出访问。** 可选内置 Tailscale（默认关闭），用于访问自己 tailnet 中的服务器。",
+          "**通知与账户。** Open WebUI 和 Hermes 的端到端加密推送（可选）、多账户并存，以及为没有搜索功能的直连模型提供设备端网页搜索。"
         ],
         "note": "据 README，频道、笔记、网页搜索和图像生成等依赖服务器的功能，仅在你的部署提供时才会显示。"
+      },
+      "hermes": {
+        "id": "hermes-agent",
+        "title": "在 Android 和 iPhone 上用 Conduit 连接 Hermes Agent",
+        "content": [
+          "**Conduit 可在 Android 和 iPhone 上连接你自建的 Hermes Agent 服务器；[设置指南](https://conduit.mobile/docs/hermes/)介绍了两种模式。**"
+        ],
+        "items": [
+          "**Responses API。** 选择 Hermes Agent，输入带端口的服务器地址（指南示例为 `http://192.168.1.10:8642`），粘贴服务器的 `API_SERVER_KEY`。",
+          "**Desktop Gateway。** 以 Hermes 用户登录并选择配置档；请在网关设置 `HERMES_DASHBOARD_BASIC_AUTH_SECRET`，否则每次重启都会让 Conduit 退出登录。",
+          "**推送。** 需要在服务器安装 Conduit 推送插件，并使用 Hermes 0.21.2 或更高版本。",
+          "**外出使用。** 在本地网络之外用未加密的 `http://` 发送前，应用会先询问；请使用 HTTPS 或 Tailscale 等私有网络。"
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "数据流向与隐私",
         "content": [
-          "**隐私政策自 2026 年 11 月 9 日起生效，称应用不运营接收你内容的后端，也不含第三方分析或广告 SDK。**消息、文件、图片和语音输入从设备直接发往你选择的服务器或服务商；凭据保存在 iOS 钥匙串或 Android Keystore 中。默认情况下，登录后的直连聊天也会同步到当前的 Open WebUI 服务器，你也可以让新的直连聊天只保存在设备上。",
-          "存在一项由开发者运营的服务：可选的推送通知中继，据政策所述，它只转发自己无法读取的加密通知，不保留数据库或访问日志。Google Play 版本包含仅用于推送的 Firebase Cloud Messaging；FOSS 版 Android 构建不含 Google 服务。App Store 页面显示“未收集数据”，Apple 注明该信息未经验证。"
+          "**自 2026 年 11 月 12 日起生效的隐私政策称，应用不运营任何接收你内容的后端，也不含第三方分析或广告 SDK。**消息、文件、图片和语音输入从设备直接发往你选择的服务器或服务商；凭据保存在 iOS 钥匙串或 Android Keystore 中。默认情况下，登录后的直连聊天也会同步到当前的 Open WebUI 服务器，你也可以让新的直连聊天只保存在设备上。",
+          "存在一项由开发者运营的服务：可选的推送通知中继，据政策所述，它只转发自己无法读取的加密通知，不保留数据库或访问日志。Google Play 版本包含仅用于推送的 Firebase Cloud Messaging；FOSS 版 Android 构建不含 Google 服务。App Store 页面显示“未收集数据”，Apple 注明该信息未经验证。",
+          "如果为直连模型开启设备端网页搜索，搜索词会从手机发送到公共搜索引擎（默认首先使用 DuckDuckGo）。"
         ],
         "callouts": [
           {
@@ -2986,10 +3302,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "我们无法核实的内容",
         "items": [
           "**性能。**流式输出的稳定性、语音质量、耗电情况以及在特定反向代理后的表现均未测试。",
-          "**价格。**官网称免费且无付费档，但 App Store 收费；购买除获取商店下载外还包含什么，资料没有说明。",
-          "**Mac 应用。**README 介绍了面向 Apple Silicon Mac 的 Conduit Desktop，但截至 2026 年 11 月 17 日，GitHub 最近 100 个发布中没有一个带桌面版标签。",
+          "**价格。** App Store 一次性收费，而 Google Play 和 GitHub 提供免费的 Android 版；未核查应用内购买。",
+          "**桌面版。** 0.2.3 版已发布；项目方称 Windows 安装包尚未做代码签名。",
           "**测试版与新服务商。**LibreChat 支持标注为测试版，Apple 设备端模型和 Private Cloud Compute 分别依赖 iOS 26 和 iOS 27。",
-          "**开发者身份。**资料给出了 App Store 卖家和 GitHub 账号，但没有公司、地址或国家。"
+          "**开发者身份。** Google Play 页面给出姓名和国家印度；隐私政策和官网未列出公司或地址。"
         ]
       },
       "vsAlternatives": {
@@ -3003,6 +3319,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "主要区别"
         ],
         "rows": [
+          {
+            "应用": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319)",
+            "平台": "iPhone、iPad",
+            "价格 / 许可": "免费 / MIT",
+            "主要区别": "据其 App Store 页面，为 Hermes Agent 客户端"
+          },
           {
             "应用": "Reins",
             "平台": "iPhone、iPad",
@@ -3030,15 +3352,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "Conduit 在不同商店的价格是多少？",
-            "a": "2026 年 11 月 17 日，App Store 页面显示：美国 $3.99，德国、西班牙和法国 3,99 €，日本 ¥600，韩国 ₩6,600，巴西 R$ 24,90。Google Play 显示安装按钮、无价格，GitHub 发布页附有 APK 和 IPA 文件。"
+            "a": "2026 年 12 月 13 日，App Store 显示：美国 $3.99，英国 £3.99，德国、西班牙和法国 3,99 €，日本 ¥600，韩国 ₩6,600，巴西 R$ 24,90，沙特 17.99 SAR，阿联酋 14.99 AED；中国大陆区商店未见上架。Google Play 上为免费。"
           },
           {
             "q": "Conduit 自己运行哪些模型？",
             "a": "没有自带模型：模型运行在你的服务器或服务商上。例外是支持 iOS 26 的 iPhone 上的 Apple 设备端模型，据 README，它可离线运行、上下文为 4K，但不支持图像输入和工具调用。"
           },
           {
-            "q": "有 Mac 版本吗？",
-            "a": "README 介绍了面向 macOS 14 或更高版本 Apple Silicon Mac 的 Conduit Desktop，已签名、公证并通过 Sparkle 更新。2026 年 11 月 17 日在 GitHub 上未找到桌面版发布，因此尚未证实。"
+            "q": "有 Mac 版或桌面版吗？",
+            "a": "有。Conduit Desktop 在 [GitHub Releases](https://github.com/cogwheel0/conduit/releases) 提供，支持 Apple Silicon 上的 macOS 14 及以上（已签名和公证）、x64 的 Windows 10 及以上（安装包尚未签名）以及 Linux x86_64。0.2.3 版日期为 2026 年 12 月 9 日。"
           },
           {
             "q": "推送通知会让我的聊天经过开发者吗？",
@@ -3046,24 +3368,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Conduit 支持哪些界面语言？",
-            "a": "README 列出 14 种语言版本：英语、德语、西班牙语、法语、意大利语、日语、韩语、荷兰语、俄语、简体和繁体中文、捷克语、斯洛伐克语和波兰语。App Store 列出 12 种语言。"
+            "a": "README 列出 14 个语言区域，App Store 数量相同：英语、德语、西班牙语、法语、意大利语、日语、韩语、荷兰语、俄语、简体与繁体中文、捷克语、斯洛伐克语和波兰语。"
+          },
+          {
+            "q": "Conduit 免费吗？",
+            "a": "在 Android 上免费：Google Play 标为免费，GitHub Releases 附有 APK，其中包括不含 Google 服务的版本。在 iPhone 和 iPad 上为付费下载。源代码采用 GPL-3.0。"
+          },
+          {
+            "q": "Conduit 和 Hermes Conduit 是同一个应用吗？",
+            "a": "不是。[Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) 是 Long Cheung Ho 开发的另一款免费 Hermes 客户端，商店页面列出 iPhone、iPad、Mac 和 Apple Watch。本评测针对 cogwheel 的 Conduit（商店名“Conduit: Open WebUI & AI”）。"
+          },
+          {
+            "q": "连接 Hermes 智能体选 Conduit 还是 Hermex？",
+            "a": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319) 是面向 iPhone 和 iPad 的免费 MIT 许可 Hermes Agent 客户端。Conduit 还支持 Android 和桌面，并可连接 Open WebUI、LibreChat 和直连服务商。PromptQuorum 两者均未测试。"
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "结论",
-        "content": "Conduit 是一种持续更新的开源方式，可让你在 iPhone 或 Android 手机上访问自建的 Open WebUI 服务器或直连模型接口，其登录方式适合真实的反向代理环境。另一方面，资料没有说明它的实际表现、网站称免费而 iOS 版却收费的原因、Mac 应用是否已发布，以及开发者是谁。它适合已经运行自有服务器、并愿意先试用 Android 版或阅读代码的用户；需要经过审计的隐私保证的人，应把政策视为声明而非证明。"
+        "content": "Conduit 是一种持续更新的开源方式，可从手机或电脑访问自建的 Open WebUI 服务器、Hermes 智能体或直连模型接口，登录方式适合反向代理环境。其性能在此未经测试，开发者为个人。它适合已经运行自有服务器的用户；需要经过审计的隐私保证的人，应把政策视为声明而非证明。"
       },
       "sources": {
         "id": "sources",
         "title": "资料来源",
         "items": [
-          "[Conduit 官网](https://conduit.mobile) — 功能、平台、价格说明和商店链接，核对于 2026 年 11 月 17 日。",
-          "[App Store 上的 Conduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) — 卖家、各商店价格、版本、大小和隐私标签，核对于 2026 年 11 月 17 日。",
-          "[Google Play 上的 Conduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) — 安装按钮、更新日期和下载量区间，核对于 2026 年 11 月 17 日。",
-          "[GitHub 上的 Conduit](https://github.com/cogwheel0/conduit) — README、GPL-3.0 许可证文件、发布和提交记录，核对于 2026 年 11 月 17 日。",
-          "[Conduit 隐私政策](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md) — 数据流向、推送中继和权限，自 2026 年 11 月 9 日起生效。"
+          "[Conduit 官网](https://conduit.mobile)：功能、平台、价格说明与常见问题。",
+          "[App Store 上的 Conduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)：各区价格、版本、大小、语言与隐私标签。",
+          "[Google Play 上的 Conduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit)：价格、更新日期、下载量区间与开发者信息。",
+          "[GitHub 上的 Conduit](https://github.com/cogwheel0/conduit)：README、许可证、发布与提交。",
+          "[隐私政策](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md)：数据流向、推送中继与权限，2026 年 11 月 12 日生效。",
+          "[Conduit 的 Hermes 设置指南](https://conduit.mobile/docs/hermes/)：连接模式与推送要求。",
+          "[Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764) 与 [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) 的 App Store 页面：平台、价格与开发者。"
         ]
       },
       "relatedReading": {
@@ -3085,13 +3421,13 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     "designSkin": "hub",
     "freshness_tier": "semi_annual",
     "publishDate": "2026-11-17",
-    "dateModified": "2026-11-17",
-    "next_refresh_due": "2027-05-17",
+    "dateModified": "2026-12-13",
+    "next_refresh_due": "2027-06-13",
     "theme": "Mobile & Edge LLMs",
     "heroImage": "/images/conduit-review-hero-ko.webp",
     "title": "Conduit 리뷰: Open WebUI와 자체 모델용 모바일 클라이언트",
     "seoTitle": "Conduit 리뷰: Open WebUI용 모바일 클라이언트",
-    "intro": "Conduit은 직접 운영하는 Open WebUI 서버에 연결하고, 4.0 버전부터는 OpenAI 호환 엔드포인트, Ollama, OpenRouter, LibreChat, Hermes 에이전트에도 연결할 수 있는 iPhone·Android용 오픈소스 앱입니다. 이 리뷰는 개발자의 [웹사이트](https://conduit.mobile), [App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)와 [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) 등록 정보, 개인정보 처리방침, [GitHub 저장소](https://github.com/cogwheel0/conduit)를 근거로 2026년 11월 17일에 확인했으며, PromptQuorum은 앱을 직접 테스트하지 않았습니다.",
+    "intro": "Conduit은 직접 운영하는 Open WebUI 서버에 연결하고, 4.0 버전부터는 OpenAI 호환 엔드포인트, Ollama, OpenRouter, LibreChat, Hermes 에이전트에도 연결할 수 있는 iPhone·Android용 오픈소스 앱입니다. 이 리뷰는 개발자의 [웹사이트](https://conduit.mobile), [App Store](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287)와 [Google Play](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) 등록 정보, 개인정보 처리방침, [GitHub 저장소](https://github.com/cogwheel0/conduit)를 근거로 하며, PromptQuorum은 앱을 직접 테스트하지 않았습니다.",
     "metaDescription": "Conduit 리뷰: Open WebUI, OpenAI 호환 엔드포인트, Ollama, Hermes에 연결하는 iPhone·Android 클라이언트. GPL-3.0, iOS는 유료. 미검증.",
     "twitterDescription": "Conduit 리뷰: 직접 운영하는 Open WebUI용 Flutter 클라이언트로 Ollama, OpenRouter, Hermes에도 연결합니다. 출처가 확인한 내용과 확인하지 못한 내용.",
     "audience": "Open WebUI를 직접 운영하거나 자체 모델 엔드포인트를 쓰면서 Conduit이 무엇을 하는지, 비용은 얼마인지, 어떤 내용이 확인되지 않았는지 알고 싶은 iPhone·Android 사용자.",
@@ -3106,7 +3442,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "open webui iphone 클라이언트",
       "open webui android 앱",
       "자체 호스팅 ai 채팅 앱",
-      "hermes agent 모바일 클라이언트"
+      "hermes agent 모바일 클라이언트",
+      "hermes conduit",
+      "conduit desktop",
+      "conduit github"
     ],
     "current_models_mentioned": [
       "Apple Foundation Models"
@@ -3115,7 +3454,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       "iPhone",
       "Android 스마트폰"
     ],
-    "leadAnswerBlock": "**Conduit(버전 4.3.1, 2026년 11월 11일 출시)은 Open WebUI에 연결하고, 4.0 버전부터는 OpenAI 호환 엔드포인트, Ollama, OpenRouter, Hermes 에이전트와도 직접 통신하는 iPhone·Android용 오픈소스 클라이언트입니다.** Flutter로 만들어졌고 라이선스는 GPL-3.0입니다. 개발자는 채팅이 기기에 남고 콘텐츠를 받는 자체 백엔드가 없다고 설명하며, 여기의 모든 내용은 개발자 웹사이트, 스토어 등록 정보, 저장소에서 가져왔습니다.",
+    "leadAnswerBlock": "**Conduit은 직접 운영하는 Open WebUI 서버, 모델 엔드포인트, Hermes 에이전트를 위한 오픈소스 클라이언트로, iPhone·Android(버전 4.3.4, 2026년 12월 8일)와 Conduit Desktop(macOS·Windows·Linux, 0.2.3)에서 사용할 수 있습니다.** 라이선스는 GPL-3.0이며 Google Play에서는 무료, App Store에서는 유료입니다(2026년 12월 13일 등록 버전 4.3.2). 개발자는 채팅을 받는 자체 백엔드가 없다고 설명합니다. PromptQuorum은 앱을 테스트하지 않았습니다.",
     "quickAnswerTop": {
       "ko": {
         "question": "Conduit에는 Open WebUI 서버가 필요합니까?",
@@ -3124,9 +3463,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "README에 따르면 Open WebUI 연결에서는 폴더, 노트, 채널, 워크스페이스를 포함한 전체 기능을 쓸 수 있습니다.",
           "개발자에 따르면 채팅, 노트, 임시 저장본은 오프라인에서도 기기에 저장됩니다.",
           "음성 입력과 음성 통화 모드가 기능으로 나열되어 있습니다.",
-          "iOS 버전은 App Store에서 유료이고 Android 버전은 가격 없이 등록되어 있습니다."
+          "Android는 Google Play에서 무료입니다. iPhone·iPad는 유료 다운로드로 한국 App Store에서 ₩6,600입니다(2026년 12월 13일)."
         ],
-        "updatedDate": "2026-11"
+        "updatedDate": "2026-12"
       }
     },
     "toc": [
@@ -3153,6 +3492,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       {
         "label": "출처가 확인한 기능",
         "anchor": "key-features"
+      },
+      {
+        "label": "Android와 iPhone에서 Conduit으로 Hermes Agent 연결",
+        "anchor": "hermes-agent"
       },
       {
         "label": "데이터 흐름과 개인정보",
@@ -3203,16 +3546,16 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           }
         ],
         "items": [
-          "유지보수: 버전 4.3.1은 2026년 11월 11일에 출시되었고 GitHub 저장소의 마지막 푸시는 2026년 11월 17일이므로 방치 프로젝트 경고는 해당되지 않습니다.",
+          "유지보수: 앱 버전 4.3.4는 2026년 12월 8일, 데스크톱 0.2.3은 12월 9일에 출시되었고 마지막 GitHub 푸시는 2026년 12월 12일이므로 방치 프로젝트 경고는 해당되지 않습니다.",
           "백엔드: Open WebUI와 제공업체 직접 엔드포인트부터 Hermes 에이전트와 Apple 기기 내 모델까지 6가지 연결 방식입니다.",
           "라이선스: 소스 코드는 GPL-3.0이며 스토어 빌드는 별도 다운로드입니다.",
           "음성: 음성 입력과 음성 통화 모드가 나열되어 있으나 여기서는 테스트하지 않았습니다.",
-          "개발자: 개인 개발자이며 출처에는 회사나 국가가 나와 있지 않습니다."
+          "개발자: 개인 개발자입니다. Google Play 등록 정보에는 이름 Tunap Paul과 국가 인도가 표시되며 회사명은 없습니다."
         ],
         "callouts": [
           {
             "type": "note",
-            "text": "이 리뷰는 2026년 11월 17일에 확인한 개발자 웹사이트, 스토어 등록 정보, 개인정보 처리방침, GitHub 저장소를 근거로 합니다. PromptQuorum은 앱을 설치, 실행, 측정하지 않았으므로 속도, 음성 품질, 안정성은 평가하지 않았습니다."
+            "text": "이 리뷰는 개발자 웹사이트, 스토어 등록 정보, 개인정보 처리방침, GitHub 저장소를 근거로 합니다. PromptQuorum은 앱을 설치하거나 실행하거나 측정하지 않았으므로 속도, 음성 품질, 안정성은 평가하지 않습니다."
           }
         ]
       },
@@ -3228,7 +3571,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "id": "get-it",
         "title": "설치 방법",
         "content": [
-          "**Conduit은 iPhone, iPad, Android용 스토어 다운로드이며, 같은 빌드가 GitHub 릴리스에도 첨부되어 있습니다.**"
+          "**Conduit은 iPhone·iPad·Android에서는 스토어에서 내려받으며, Android APK와 데스크톱 설치 파일은 GitHub Releases에 첨부되어 있습니다.**"
         ],
         "columns": [
           "옵션",
@@ -3237,11 +3580,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "rows": [
           {
             "옵션": "iPhone·iPad",
-            "입수 방법": "[App Store의 Conduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), 유료 다운로드, 한국 App Store에서 ₩6,600"
+            "입수 방법": "[App Store의 Conduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287), 유료, 한국 ₩6,600"
           },
           {
             "옵션": "Android",
-            "입수 방법": "[Google Play의 Conduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), 설치 버튼이 있고 가격 표시 없음"
+            "입수 방법": "[Google Play의 Conduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit), 무료"
+          },
+          {
+            "옵션": "데스크톱",
+            "입수 방법": "macOS·Windows·Linux 설치 파일은 [GitHub Releases](https://github.com/cogwheel0/conduit/releases)"
           },
           {
             "옵션": "웹사이트",
@@ -3253,10 +3600,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "옵션": "소스 코드",
-            "입수 방법": "[github.com/cogwheel0/conduit](https://github.com/cogwheel0/conduit), GPL-3.0, 릴리스에 APK와 IPA 파일 포함"
+            "입수 방법": "[GitHub](https://github.com/cogwheel0/conduit), GPL-3.0; [릴리스](https://github.com/cogwheel0/conduit/releases)에 Android APK 포함"
           }
         ],
-        "note": "검토한 버전은 4.3.1이며 App Store와 GitHub에 따르면 2026년 11월 11일에 출시되었습니다. iOS 앱 크기는 122.6 MB입니다. 웹사이트는 유료 요금제가 없다고 하지만 App Store는 다운로드에 요금을 받으며, 출처는 이 차이를 설명하지 않습니다. 가격은 스토어마다 다릅니다."
+        "note": "검토한 앱 버전은 4.3.4(GitHub·Google Play, 2026년 12월 8일)이며 App Store에는 4.3.2(2026년 11월 23일, 126.7 MB)가 등록되어 있었습니다. 웹사이트는 개발자 측 구독, 프리미엄 등급, 계정이 없다고 밝힙니다. iOS 버전은 일회성 구매이며 가격은 스토어마다 다릅니다."
       },
       "requirements": {
         "id": "requirements",
@@ -3280,7 +3627,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "항목": "서버 모드",
-            "출처의 기재 내용": "직접 운영하는 Open WebUI(0.11 추적), LibreChat 0.8.8 이상(베타) 또는 Hermes 서버, 휴대폰에서 접속 가능해야 함"
+            "출처의 기재 내용": "직접 운영하는 Open WebUI(0.14.0 지원), LibreChat 0.8.8 이상(베타) 또는 Hermes 서버, 휴대폰에서 접속 가능해야 함"
+          },
+          {
+            "항목": "데스크톱 앱",
+            "출처의 기재 내용": "macOS 14 이상(Apple Silicon); Windows 10 이상(x64); Linux x86_64(.deb 또는 .rpm)"
           },
           {
             "항목": "계정",
@@ -3329,16 +3680,32 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**채팅.** WebSocket 기반 토큰 스트리밍, 파일과 이미지 첨부, 대화 검색, 임시 채팅, 코드, 수식, Mermaid 다이어그램, 인용의 네이티브 렌더링.",
           "**음성.** 기기 내 또는 서버 음성 인식을 쓰는 음성 입력과 전체 기능의 음성 통화 모드.",
           "**자체 호스팅 환경 로그인.** 비밀번호, LDAP, JWT, SSO와 OAuth, 사용자 지정 헤더, oauth2-proxy, Authelia, Authentik, Pangolin, Cloudflare Tunnel용 리버스 프록시 흐름.",
-          "**휴대폰 연동.** iOS와 Android 홈 화면 위젯, 공유 시트, iOS App Intents와 단축어, 오프라인 노트, 선택형 푸시 알림."
+          "**휴대폰 연동.** iOS와 Android 홈 화면 위젯, 공유 시트, iOS App Intents와 단축어, 오프라인 노트, 선택형 푸시 알림.",
+          "**외부에서 접속.** 선택 사항인 내장 Tailscale(기본 꺼짐)로 본인 tailnet의 서버에 접속할 수 있습니다.",
+          "**알림과 계정.** Open WebUI와 Hermes용 종단 간 암호화 푸시(선택), 여러 계정 동시 사용, 검색 기능이 없는 직접 연결 모델을 위한 기기 내 웹 검색."
         ],
         "note": "README에 따르면 채널, 노트, 웹 검색, 이미지 생성처럼 서버에 의존하는 기능은 사용 중인 환경이 제공할 때만 표시됩니다."
+      },
+      "hermes": {
+        "id": "hermes-agent",
+        "title": "Android와 iPhone에서 Conduit으로 Hermes Agent 연결",
+        "content": [
+          "**Conduit은 Android와 iPhone에서 직접 운영하는 Hermes Agent 서버에 연결합니다. [설정 가이드](https://conduit.mobile/docs/hermes/)는 두 가지 방식을 설명합니다.**"
+        ],
+        "items": [
+          "**Responses API.** Hermes Agent를 선택하고 포트를 포함한 서버 주소(가이드 예시 `http://192.168.1.10:8642`)를 입력한 뒤 서버의 `API_SERVER_KEY`를 붙여 넣습니다.",
+          "**Desktop Gateway.** Hermes 사용자로 로그인해 프로필을 고릅니다. 게이트웨이에 `HERMES_DASHBOARD_BASIC_AUTH_SECRET`을 설정하지 않으면 재시작할 때마다 Conduit에서 로그아웃됩니다.",
+          "**푸시.** 서버에 Conduit 푸시 플러그인과 Hermes 0.21.2 이상이 필요합니다.",
+          "**외부 접속.** 로컬 네트워크 밖으로 암호화되지 않은 `http://`로 보내기 전에 앱이 확인을 요청합니다. HTTPS나 Tailscale 같은 사설망을 사용하십시오."
+        ]
       },
       "privacy": {
         "id": "privacy",
         "title": "데이터 흐름과 개인정보",
         "content": [
-          "**2026년 11월 9일부터 시행되는 개인정보 처리방침은 앱이 콘텐츠를 받는 백엔드를 운영하지 않으며 서드파티 분석·광고 SDK도 포함하지 않는다고 밝힙니다.** 메시지, 파일, 이미지, 음성 입력은 기기에서 선택한 서버나 제공업체로 직접 전송되고, 자격 증명은 iOS 키체인 또는 Android Keystore에 저장됩니다. 기본적으로 로그인한 상태의 직접 채팅은 활성 Open WebUI 서버에도 동기화되며, 새 직접 채팅은 기기에만 보관하도록 선택할 수 있습니다.",
-          "개발자가 운영하는 서비스가 하나 있습니다. 선택형 푸시 알림 릴레이로, 방침에 따르면 읽을 수 없는 암호화된 알림만 전달하며 데이터베이스나 접속 로그를 두지 않습니다. Google Play 빌드에는 푸시 전용 Firebase Cloud Messaging이 포함되고, FOSS Android 빌드에는 Google 서비스가 없습니다. App Store 등록 정보에는 “데이터 수집 안 함”이 표시되며, Apple은 이를 검증하지 않았다고 명시합니다."
+          "**2026년 11월 12일부터 시행된 개인정보 처리방침은 앱이 콘텐츠를 받는 백엔드를 운영하지 않으며 제3자 분석·광고 SDK를 포함하지 않는다고 밝힙니다.** 메시지, 파일, 이미지, 음성 입력은 기기에서 선택한 서버나 제공업체로 직접 전송되고, 자격 증명은 iOS 키체인 또는 Android Keystore에 저장됩니다. 기본적으로 로그인한 상태의 직접 채팅은 활성 Open WebUI 서버에도 동기화되며, 새 직접 채팅은 기기에만 보관하도록 선택할 수 있습니다.",
+          "개발자가 운영하는 서비스가 하나 있습니다. 선택형 푸시 알림 릴레이로, 방침에 따르면 읽을 수 없는 암호화된 알림만 전달하며 데이터베이스나 접속 로그를 두지 않습니다. Google Play 빌드에는 푸시 전용 Firebase Cloud Messaging이 포함되고, FOSS Android 빌드에는 Google 서비스가 없습니다. App Store 등록 정보에는 “데이터 수집 안 함”이 표시되며, Apple은 이를 검증하지 않았다고 명시합니다.",
+          "직접 연결 모델에서 기기 내 웹 검색을 켜면 검색어가 휴대폰에서 공개 검색 엔진(기본값은 DuckDuckGo 우선)으로 전송됩니다."
         ],
         "callouts": [
           {
@@ -3361,10 +3728,10 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "title": "확인하지 못한 내용",
         "items": [
           "**성능.** 스트리밍 안정성, 음성 품질, 배터리 소모, 특정 리버스 프록시 뒤에서의 동작은 테스트하지 않았습니다.",
-          "**가격.** 웹사이트는 무료이며 유료 요금제가 없다고 하지만 App Store는 요금을 받으며, 구매에 스토어 접근 외에 무엇이 포함되는지는 기재되어 있지 않습니다.",
-          "**Mac 앱.** README는 Apple Silicon Mac용 Conduit Desktop을 설명하지만, 2026년 11월 17일 기준 GitHub 최신 릴리스 100개 중 데스크톱 태그가 붙은 것은 없었습니다.",
+          "**가격.** App Store는 일회성 유료이고 Google Play와 GitHub의 Android 버전은 무료입니다. 인앱 구매는 확인하지 않았습니다.",
+          "**데스크톱 앱.** 0.2.3 버전이 출시되었습니다. 프로젝트에 따르면 Windows 설치 파일은 아직 코드 서명이 없습니다.",
           "**베타와 새 제공업체.** LibreChat 지원은 베타로 표시되며, Apple 기기 내 모델과 Private Cloud Compute는 각각 iOS 26과 iOS 27에 의존합니다.",
-          "**개발자 신원.** 출처에는 App Store 판매자와 GitHub 계정이 나와 있지만 회사, 주소, 국가는 없습니다."
+          "**개발자 신원.** Google Play 등록 정보는 이름과 국가 인도를 표시하지만, 처리방침과 웹사이트에는 회사명이나 주소가 없습니다."
         ]
       },
       "vsAlternatives": {
@@ -3378,6 +3745,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "핵심 차이"
         ],
         "rows": [
+          {
+            "앱": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319)",
+            "플랫폼": "iPhone·iPad",
+            "가격 / 라이선스": "무료 / MIT",
+            "핵심 차이": "App Store 등록 정보상 Hermes Agent용 클라이언트"
+          },
           {
             "앱": "Reins",
             "플랫폼": "iPhone, iPad",
@@ -3405,15 +3778,15 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         "faqs": [
           {
             "q": "스토어별 Conduit 가격은 얼마입니까?",
-            "a": "2026년 11월 17일 App Store 등록 정보에는 미국 $3.99, 독일·스페인·프랑스 3,99 €, 일본 ¥600, 한국 ₩6,600, 브라질 R$ 24,90이 표시되었습니다. Google Play에는 설치 버튼이 있고 가격 표시는 없으며, GitHub 릴리스에는 APK와 IPA 파일이 첨부되어 있습니다."
+            "a": "2026년 12월 13일 App Store에는 한국 ₩6,600, 미국 $3.99, 영국 £3.99, 독일·스페인·프랑스 3,99 €, 일본 ¥600, 브라질 R$ 24,90, 사우디아라비아 17.99 SAR, 아랍에미리트 14.99 AED가 표시되었습니다. 중국 본토 스토어에는 앱이 없었습니다. Google Play에서는 무료입니다."
           },
           {
             "q": "Conduit은 스스로 어떤 모델을 실행합니까?",
             "a": "자체 모델은 없으며 모델은 사용자의 서버나 제공업체에서 실행됩니다. 예외는 iOS 26을 지원하는 iPhone의 Apple 기기 내 모델로, README에 따르면 오프라인으로 4K 컨텍스트에서 동작하지만 이미지 입력과 도구 호출은 지원하지 않습니다."
           },
           {
-            "q": "Mac 버전이 있습니까?",
-            "a": "README는 macOS 14 이상 Apple Silicon Mac용 Conduit Desktop을 서명·공증되어 Sparkle로 업데이트된다고 설명합니다. 2026년 11월 17일에 GitHub에서 데스크톱 릴리스를 찾지 못했으므로 확인되지 않았습니다."
+            "q": "Mac이나 데스크톱 버전이 있습니까?",
+            "a": "있습니다. Conduit Desktop은 [GitHub Releases](https://github.com/cogwheel0/conduit/releases)에서 받을 수 있으며 Apple Silicon의 macOS 14 이상(서명·공증 완료), x64의 Windows 10 이상(설치 파일 미서명), Linux x86_64를 지원합니다. 0.2.3은 2026년 12월 9일 버전입니다."
           },
           {
             "q": "푸시 알림을 쓰면 내 채팅이 개발자를 거칩니까?",
@@ -3421,24 +3794,38 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             "q": "Conduit은 어떤 인터페이스 언어를 지원합니까?",
-            "a": "README는 14개 로케일을 나열합니다. 영어, 독일어, 스페인어, 프랑스어, 이탈리아어, 일본어, 한국어, 네덜란드어, 러시아어, 중국어 간체와 번체, 체코어, 슬로바키아어, 폴란드어입니다. App Store에는 12개 언어가 나열됩니다."
+            "a": "README에는 14개 로캘이 있고 App Store의 언어 수도 같습니다: 영어, 독일어, 스페인어, 프랑스어, 이탈리아어, 일본어, 한국어, 네덜란드어, 러시아어, 중국어 간체·번체, 체코어, 슬로바키아어, 폴란드어."
+          },
+          {
+            "q": "Conduit은 무료입니까?",
+            "a": "Android에서는 무료입니다. Google Play에 무료로 등록되어 있고 GitHub Releases에는 Google 서비스가 없는 빌드를 포함한 APK가 첨부됩니다. iPhone과 iPad에서는 유료 다운로드입니다. 소스 코드는 GPL-3.0입니다."
+          },
+          {
+            "q": "Conduit과 Hermes Conduit은 같은 앱입니까?",
+            "a": "아닙니다. [Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764)은 Long Cheung Ho가 만든 별도의 무료 Hermes 클라이언트이며, 등록 정보에는 iPhone, iPad, Mac, Apple Watch가 나와 있습니다. 이 리뷰는 cogwheel의 Conduit(\"Conduit: Open WebUI & AI\")을 다룹니다."
+          },
+          {
+            "q": "Hermes 에이전트에는 Conduit과 Hermex 중 무엇입니까?",
+            "a": "[Hermex](https://apps.apple.com/us/app/hermex/id6767006319)는 iPhone·iPad용 무료 MIT 라이선스 Hermes Agent 클라이언트입니다. Conduit은 Android와 데스크톱도 지원하며 Open WebUI, LibreChat, 직접 제공업체에도 연결합니다. PromptQuorum은 두 앱 모두 테스트하지 않았습니다."
           }
         ]
       },
       "verdict": {
         "id": "verdict",
         "title": "총평",
-        "content": "Conduit은 iPhone이나 Android 휴대폰에서 직접 운영하는 Open WebUI 서버 또는 모델 엔드포인트에 접속할 수 있는, 활발히 업데이트되는 오픈소스 수단이며, 실제 리버스 프록시 환경에 맞는 로그인 경로를 갖추고 있습니다. 반면 출처는 성능이 어떤지, 웹사이트는 무료라는데 iOS 버전은 왜 유료인지, Mac 앱이 출시되었는지, 개발자가 누구인지를 열어 두고 있습니다. 이미 자체 서버를 운영하며 Android 빌드를 먼저 써 보거나 코드를 읽어 볼 수 있는 분께 맞고, 감사를 거친 개인정보 보장이 필요한 분은 방침을 증명이 아닌 주장으로 받아들여야 합니다."
+        "content": "Conduit은 휴대폰이나 데스크톱에서 직접 운영하는 Open WebUI 서버, Hermes 에이전트, 모델 엔드포인트에 접속할 수 있는, 활발히 업데이트되는 오픈소스 수단이며 리버스 프록시 환경에 맞는 로그인 경로를 갖추고 있습니다. 성능은 여기서 검증하지 않았고 개발자는 개인입니다. 이미 자체 서버를 운영하는 분께 맞으며, 감사를 거친 개인정보 보장이 필요한 분은 방침을 증명이 아닌 주장으로 받아들여야 합니다."
       },
       "sources": {
         "id": "sources",
         "title": "출처",
         "items": [
-          "[Conduit 웹사이트](https://conduit.mobile) — 기능, 플랫폼, 가격 설명, 스토어 링크. 2026년 11월 17일 확인.",
-          "[App Store의 Conduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287) — 판매자, 스토어별 가격, 버전, 크기, 개인정보 라벨. 2026년 11월 17일 확인.",
-          "[Google Play의 Conduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit) — 설치 버튼, 업데이트 날짜, 다운로드 구간. 2026년 11월 17일 확인.",
-          "[GitHub의 Conduit](https://github.com/cogwheel0/conduit) — README, GPL-3.0 라이선스 파일, 릴리스, 커밋. 2026년 11월 17일 확인.",
-          "[Conduit 개인정보 처리방침](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md) — 데이터 흐름, 푸시 릴레이, 권한. 2026년 11월 9일부터 시행."
+          "[Conduit 웹사이트](https://conduit.mobile): 기능, 플랫폼, 가격 설명, FAQ.",
+          "[App Store의 Conduit](https://apps.apple.com/us/app/conduit-open-webui-client/id6749840287): 스토어별 가격, 버전, 크기, 언어, 개인정보 라벨.",
+          "[Google Play의 Conduit](https://play.google.com/store/apps/details?id=app.cogwheel.conduit): 가격, 업데이트 날짜, 다운로드 구간, 개발자 정보.",
+          "[GitHub의 Conduit](https://github.com/cogwheel0/conduit): README, 라이선스, 릴리스, 커밋.",
+          "[개인정보 처리방침](https://github.com/cogwheel0/conduit/blob/main/PRIVACY_POLICY.md): 데이터 흐름, 푸시 릴레이, 권한, 2026년 11월 12일 시행.",
+          "[Conduit의 Hermes 설정 가이드](https://conduit.mobile/docs/hermes/): 연결 방식과 푸시 요구 사항.",
+          "[Hermes Conduit](https://apps.apple.com/us/app/hermes-conduit/id6790977764)과 [Hermex](https://apps.apple.com/us/app/hermex/id6767006319) App Store 등록 정보: 플랫폼, 가격, 개발자."
         ]
       },
       "relatedReading": {
