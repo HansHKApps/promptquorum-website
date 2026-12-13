@@ -24,7 +24,7 @@
 <text x="518.0" y="142.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">CUDA、ROCm、Intel XPU</text>
 <text x="518.0" y="157.5" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">、CPU。MacはvLLM-Metal</text>
 <rect x="638" y="125" width="222" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>
-<text x="749.0" y="150.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle">CUDA、ROCm、Vulkan、CPU、macOS</text>
+<text x="749.0" y="150.0" class="t" font-size="12" font-weight="400" fill="#1C1B1F" text-anchor="middle" textLength="195" lengthAdjust="spacingAndGlyphs">CUDA、ROCm、Vulkan、CPU、macOS</text>
 <rect x="20" y="167" width="140" height="42" fill="#F7F2FA" stroke="#E8DEF8" stroke-width="0.5"/>
 <text x="90.0" y="192.0" class="t" font-size="13" font-weight="600" fill="#1C1B1F" text-anchor="middle">CPUのみ</text>
 <rect x="160" y="167" width="238" height="42" fill="#FFFFFF" stroke="#E8DEF8" stroke-width="0.5"/>

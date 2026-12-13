@@ -19,7 +19,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       heroImage: '/images/text-generation-webui-vs-vllm-vs-llamacpp-overview-hero-en.webp',
       seoTitle: 'Text-Generation-WebUI vs vLLM vs llama.cpp',
       intro: 'Text-Generation-WebUI (now TextGen), vLLM and llama.cpp all run LLMs on your own hardware, but for different jobs. llama.cpp is a lean C/C++ engine with its own server and browser chat, and Ollama builds on it. vLLM is a serving engine for many simultaneous requests. TextGen is an app with a web interface for trying models and training LoRA adapters.',
-      metaDescription: 'vLLM dominates production (highest throughput). llama.cpp powers Ollama. Text-Generation-WebUI best for research and LoRA fine-tuning. 2026 comparison.',
+      metaDescription: 'llama.cpp for one user, vLLM for many simultaneous requests, Text-Generation-WebUI for experiments and LoRA training. 2026 engine comparison.',
       publishDate: '2026-04-04',
       leadAnswerBlock: '**Choose llama.cpp for one user on a laptop, Mac or CPU, vLLM for an API that serves many users at once, and Text-Generation-WebUI (TextGen) to experiment with models and train LoRA adapters. llama.cpp has its own web UI; vLLM has none, so you connect one such as Open WebUI.**',
       audience: 'Engineers deploying local LLMs in production or enterprise environments',
@@ -110,7 +110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         },
         vllm: {
           id: 'understanding-vllm',
-          title: 'Understanding vLLM: The Production Standard',
+          title: 'Understanding vLLM: The Serving Engine',
           content: [
             '**vLLM is a Python engine and API server for high-throughput inference.** It is Apache 2.0 licensed; version 0.35.0 was released on December 8, 2026.',
             '**Why teams use vLLM for serving:**',
@@ -326,7 +326,7 @@ schema: {
       heroImage: '/images/text-generation-webui-vs-vllm-vs-llamacpp-overview-hero-es.webp',
       seoTitle: 'Text-Generation-WebUI vs vLLM vs llama.cpp',
       intro: 'Text-Generation-WebUI (ahora TextGen), vLLM y llama.cpp ejecutan LLM en tu propio hardware, pero para trabajos distintos. llama.cpp es un motor ligero en C/C++ con servidor propio y chat en el navegador, y Ollama se basa en él. vLLM es un motor de servicio para muchas peticiones simultáneas. TextGen es una aplicación con interfaz web para probar modelos y entrenar adaptadores LoRA.',
-      metaDescription: 'vLLM domina la producción (mayor rendimiento), llama.cpp impulsa Ollama (el más ligero) y Text-Generation-WebUI es ideal para investigación y LoRA. 2026.',
+      metaDescription: 'llama.cpp para un usuario, vLLM para muchas solicitudes simultáneas y Text-Generation-WebUI para experimentos y LoRA. Comparación de motores 2026.',
       publishDate: '2026-04-04',
       leadAnswerBlock: '**Elige llama.cpp para un usuario en portátil, Mac o CPU, vLLM para una API con muchos usuarios a la vez y Text-Generation-WebUI (TextGen) para experimentar y entrenar LoRA. llama.cpp trae su propia interfaz web; vLLM no, así que conectas una como Open WebUI.**',
       audience: 'Ingenieros que despliegan LLMs locales en entornos de producción o empresariales',
@@ -416,7 +416,7 @@ schema: {
         },
         vllm: {
           id: 'understanding-vllm',
-          title: 'Entendiendo vLLM: El estándar de producción',
+          title: 'Entendiendo vLLM: el motor de servicio',
           content: [
             '**vLLM es un motor en Python con servidor de API para alto rendimiento.** Licencia Apache 2.0; la versión 0.35.0 salió el 8 de diciembre de 2026.',
             '**Por qué los equipos lo usan para servir modelos:**',
@@ -632,7 +632,7 @@ schema: {
       heroImage: '/images/text-generation-webui-vs-vllm-vs-llamacpp-overview-hero-ar.webp',
       seoTitle: '⁨Text-Generation-WebUI⁩ مقابل ⁨vLLM⁩ و⁨llama.cpp 2026⁩',
       intro: 'تُشغّل Text-Generation-WebUI (المعروف الآن باسم TextGen) وvLLM وllama.cpp نماذج LLM على عتادك الخاص، لكن لمهام مختلفة. llama.cpp محرك خفيف بلغة C/C++ مع خادم خاص ومحادثة في المتصفح، ويعتمد عليه Ollama. أما vLLM فمحرك تقديم لعدد كبير من الطلبات المتزامنة. وTextGen تطبيق بواجهة ويب لتجربة النماذج وتدريب محوّلات LoRA.',
-      metaDescription: '⁨vLLM⁩ يُنتج ⁨300⁩+ رمز/ثانية في الإنتاج؛ ⁨llama.cpp⁩ يشغّل ⁨Ollama⁩ (الأخف)؛ ⁨Text-Generation-WebUI⁩ الأمثل للبحث و⁨LoRA⁩. مقارنة محركات الاستدلال ⁨2026⁩.',
+      metaDescription: '⁨llama.cpp⁩ لمستخدم واحد، و⁨vLLM⁩ لطلبات متزامنة كثيرة، و⁨Text-Generation-WebUI⁩ للتجارب وتدريب ⁨LoRA⁩. مقارنة محركات الاستدلال ⁨2026⁩.',
       publishDate: '2026-04-04',
       leadAnswerBlock: '**اختر llama.cpp لمستخدم واحد على حاسوب محمول أو Mac أو CPU، وvLLM لواجهة API تخدم مستخدمين كثيرين في آن واحد، وText-Generation-WebUI (TextGen) للتجارب وتدريب LoRA. يملك llama.cpp واجهة ويب خاصة به، أما vLLM فلا، لذا تربطه بواجهة مثل Open WebUI.**',
       audience: 'المهندسون الذين ينشرون نماذج LLM المحلية في بيئات الإنتاج أو المؤسسات',
@@ -722,7 +722,7 @@ schema: {
         },
         vllm: {
           id: 'understanding-vllm',
-          title: 'فهم vLLM: معيار الإنتاج',
+          title: 'فهم vLLM: محرك التقديم',
           content: [
             '**vLLM محرك Python مع خادم API لإنتاجية عالية.** ترخيصه Apache 2.0، وصدر الإصدار 0.35.0 في 8 ديسمبر 2026.',
             '**لماذا تستخدمه الفرق لتقديم النماذج:**',
@@ -940,7 +940,7 @@ schema: {
       heroImage: '/images/text-generation-webui-vs-vllm-vs-llamacpp-overview-hero-pt.webp',
       seoTitle: 'Text-Generation-WebUI vs vLLM vs llama.cpp',
       intro: 'Text-Generation-WebUI (agora TextGen), vLLM e llama.cpp executam LLMs no seu próprio hardware, mas para tarefas diferentes. O llama.cpp é um motor enxuto em C/C++ com servidor próprio e chat no navegador, e o Ollama se baseia nele. O vLLM é um motor de serving para muitas requisições simultâneas. O TextGen é um aplicativo com interface web para testar modelos e treinar adaptadores LoRA.',
-      metaDescription: 'vLLM domina produção (maior rendimento), llama.cpp alimenta Ollama (mais leve) e Text-Generation-WebUI é ideal para pesquisa e LoRA. 2026.',
+      metaDescription: 'llama.cpp para um usuário, vLLM para muitas requisições simultâneas e Text-Generation-WebUI para experimentos e LoRA. Comparativo de motores 2026.',
       publishDate: '2026-04-04',
       dateModified: '2026-12-13',
       leadAnswerBlock: '**Escolha o llama.cpp para um usuário em notebook, Mac ou CPU, o vLLM para uma API com muitos usuários ao mesmo tempo e o Text-Generation-WebUI (TextGen) para experimentar e treinar LoRA. O llama.cpp tem interface web própria; o vLLM não tem, então você conecta uma, como o Open WebUI.**',
@@ -1030,7 +1030,7 @@ schema: {
         },
         vllm: {
           id: 'understanding-vllm',
-          title: 'Entendendo o vLLM: o padrão de produção',
+          title: 'Entendendo o vLLM: o motor de serving',
           content: [
             '**O vLLM é um motor em Python com servidor de API para alta vazão.** Licença Apache 2.0; a versão 0.35.0 saiu em 8 de dezembro de 2026.',
             '**Por que equipes o usam para servir modelos:**',
@@ -1217,7 +1217,7 @@ schema: {
       heroImage: '/images/text-generation-webui-vs-vllm-vs-llamacpp-overview-hero-de.webp',
       seoTitle: 'Text Generation WebUI vs. vLLM vs. llama.cpp 2026',
       intro: 'Text-Generation-WebUI (jetzt TextGen), vLLM und llama.cpp führen LLMs auf eigener Hardware aus, aber für unterschiedliche Aufgaben. llama.cpp ist eine schlanke C/C++-Engine mit eigenem Server und Chat im Browser, und Ollama baut darauf auf. vLLM ist eine Serving-Engine für viele gleichzeitige Anfragen. TextGen ist eine Anwendung mit Weboberfläche, um Modelle auszuprobieren und LoRA-Adapter zu trainieren.',
-      metaDescription: 'vLLM dominiert Production (höchster Durchsatz). llama.cpp treibt Ollama an. Text-Generation-WebUI für Forschung und LoRA. Inference-Engine-Vergleich 2026.',
+      metaDescription: 'llama.cpp für einen Nutzer, vLLM für viele gleichzeitige Anfragen, Text-Generation-WebUI für Experimente und LoRA. Inference-Engine-Vergleich 2026.',
       publishDate: '2026-04-04',
       leadAnswerBlock: '**Wählen Sie llama.cpp für einen Nutzer auf Laptop, Mac oder CPU, vLLM für eine API mit vielen gleichzeitigen Nutzern und Text-Generation-WebUI (TextGen) zum Experimentieren und für LoRA-Training. llama.cpp bringt eine eigene Weboberfläche mit; vLLM hat keine, dafür verbinden Sie zum Beispiel Open WebUI.**',
       dateModified: '2026-12-13',
@@ -1231,7 +1231,7 @@ schema: {
         { label: 'Was ist eine Inference-Engine?', anchor: '#what-is-inference-engine' },
         { label: 'Feature-Vergleich Tabelle', anchor: '#feature-comparison' },
         { label: 'llama.cpp verstehen: Die Grundlage', anchor: '#understanding-llama-cpp' },
-        { label: 'vLLM verstehen: Der Production-Standard', anchor: '#understanding-vllm' },
+        { label: 'vLLM verstehen: Die Serving-Engine', anchor: '#understanding-vllm' },
         { label: 'Text-Generation-WebUI verstehen: Das Forschungs-Tool', anchor: '#understanding-text-generation-webui' },
         { label: 'Performance: Tokens pro Sekunde', anchor: '#performance-tokens-per-second' },
         { label: 'Production-Deployments', anchor: '#production-deployments' },
@@ -1307,7 +1307,7 @@ schema: {
       },
       vllm: {
         id: 'understanding-vllm',
-        title: 'vLLM verstehen: Der Production-Standard',
+        title: 'vLLM verstehen: Die Serving-Engine',
         content: [
             '**vLLM ist eine Python-Engine mit API-Server für hohen Durchsatz.** Sie steht unter Apache 2.0; Version 0.35.0 erschien am 8. Dezember 2026.',
             '**Warum Teams vLLM zum Bereitstellen nutzen:**',
@@ -1492,7 +1492,7 @@ schema: {
       heroImage: '/images/text-generation-webui-vs-vllm-vs-llamacpp-overview-hero-fr.webp',
       seoTitle: 'Text-Generation-WebUI vs vLLM vs llama.cpp',
       intro: 'Text-Generation-WebUI (désormais TextGen), vLLM et llama.cpp exécutent des LLM sur votre propre matériel, pour des usages différents. llama.cpp est un moteur C/C++ léger avec son serveur et son chat dans le navigateur, et Ollama s’appuie dessus. vLLM est un moteur de service pour de nombreuses requêtes simultanées. TextGen est une application avec interface web pour essayer des modèles et entraîner des adaptateurs LoRA.',
-      metaDescription: 'vLLM domine la production (débit maximal). llama.cpp alimente Ollama (le plus léger). Text-Generation-WebUI meilleur pour la recherche. Comparaison 2026 des moteurs d\'inférence.',
+      metaDescription: 'llama.cpp pour un utilisateur, vLLM pour de nombreuses requêtes simultanées, Text-Generation-WebUI pour les essais et LoRA. Comparatif 2026.',
       publishDate: '2026-04-04',
       leadAnswerBlock: '**Choisissez llama.cpp pour un seul utilisateur sur portable, Mac ou CPU, vLLM pour une API servant de nombreux utilisateurs, et Text-Generation-WebUI (TextGen) pour expérimenter et entraîner des LoRA. llama.cpp a sa propre interface web ; vLLM n’en a pas, vous en connectez une comme Open WebUI.**',
       dateModified: '2026-12-13',
@@ -1582,7 +1582,7 @@ schema: {
         },
         vllm: {
           id: 'understanding-vllm',
-          title: 'Comprendre vLLM : Le standard de production',
+          title: 'Comprendre vLLM : le moteur de service',
           content: [
             '**vLLM est un moteur Python avec serveur d’API pour un débit élevé.** Licence Apache 2.0 ; la version 0.35.0 est sortie le 8 décembre 2026.',
             '**Pourquoi les équipes l’utilisent pour servir des modèles :**',
@@ -1797,7 +1797,7 @@ schema: {
       heroImage: '/images/text-generation-webui-vs-vllm-vs-llamacpp-overview-hero-ja.webp',
       seoTitle: 'Text-Generation-WebUI vs vLLM vs llama.cpp',
       intro: 'Text-Generation-WebUI（現在の名称はTextGen）、vLLM、llama.cppはいずれも自分のハードウェアでLLMを動かしますが、用途が異なります。llama.cppは独自のサーバーとブラウザチャットを備えた軽量なC/C++エンジンで、Ollamaはこれを基盤にしています。vLLMは多数の同時リクエストをさばく配信エンジンです。TextGenはモデルの試用とLoRAアダプターの学習ができるWeb UI付きアプリです。',
-      metaDescription: 'vLLM が本番環境を主導（最高スループット）。llama.cpp が Ollama を駆動（最軽量）。Text-Generation-WebUI は研究に最適。2026年推論エンジン比較。',
+      metaDescription: 'llama.cpp は1人の利用、vLLM は多数の同時リクエスト、Text-Generation-WebUI は実験と LoRA 学習向け。2026年の推論エンジン比較。',
       publishDate: '2026-04-04',
       leadAnswerBlock: '**ノートPC、Mac、CPUで一人で使うならllama.cpp、多数のユーザーに同時にAPIを提供するならvLLM、実験やLoRA学習にはText-Generation-WebUI（TextGen）が向いています。llama.cppには独自のWeb UIがありますが、vLLMにはないため、Open WebUIなどを接続します。**',
       dateModified: '2026-12-13',
@@ -1887,7 +1887,7 @@ schema: {
         },
         vllm: {
           id: 'understanding-vllm',
-          title: 'vLLM を理解する：本番環境標準',
+          title: 'vLLM を理解する：配信エンジン',
           content: [
             '**vLLMは高スループットを目指すPython製のエンジン兼APIサーバーです。** Apache 2.0ライセンスで、バージョン0.35.0は2026年12月8日に公開されました。',
             '**配信にvLLMが使われる理由：**',
@@ -2102,7 +2102,7 @@ schema: {
       heroImage: '/images/text-generation-webui-vs-vllm-vs-llamacpp-overview-hero-zh.webp',
       seoTitle: 'Text-Generation-WebUI vs vLLM vs llama.cpp',
       intro: 'Text-Generation-WebUI（现名TextGen）、vLLM和llama.cpp都能在您自己的硬件上运行LLM，但用途不同。llama.cpp是轻量的C/C++引擎，自带服务器和浏览器聊天界面，Ollama以它为基础。vLLM是面向大量并发请求的推理服务引擎。TextGen是带Web界面的应用，可试用模型并训练LoRA适配器。',
-      metaDescription: 'vLLM 主导生产环境（最高吞吐量）。llama.cpp 驱动 Ollama（最轻量）。Text-Generation-WebUI 最适合研究。2026年推理引擎对比。',
+      metaDescription: 'llama.cpp 适合单人使用，vLLM 适合大量并发请求，Text-Generation-WebUI 适合实验和 LoRA 训练。2026年推理引擎对比。',
       publishDate: '2026-04-04',
       leadAnswerBlock: '**在笔记本、Mac或CPU上单人使用选llama.cpp，为大量并发用户提供API选vLLM，做实验和训练LoRA选Text-Generation-WebUI（TextGen）。llama.cpp自带Web界面；vLLM没有，需要连接Open WebUI之类的前端。**',
       dateModified: '2026-12-13',
@@ -2192,7 +2192,7 @@ schema: {
         },
         vllm: {
           id: 'understanding-vllm',
-          title: '了解 vLLM：生产标准',
+          title: '了解 vLLM：推理服务引擎',
           content: [
             '**vLLM是面向高吞吐量的Python引擎和API服务器。** 采用Apache 2.0许可证，0.35.0版于2026年12月8日发布。',
             '**团队用它提供模型服务的原因：**',
@@ -2408,7 +2408,7 @@ schema: {
     heroImage: '/images/text-generation-webui-vs-vllm-vs-llamacpp-overview-hero-ko.webp',
       seoTitle: 'Text-Generation-WebUI vs vLLM vs llama.cpp 비교 2026',
       intro: 'Text-Generation-WebUI(현재 이름 TextGen), vLLM, llama.cpp는 모두 자체 하드웨어에서 LLM을 실행하지만 용도가 다릅니다. llama.cpp는 자체 서버와 브라우저 채팅을 갖춘 가벼운 C/C++ 엔진이며 Ollama의 기반입니다. vLLM은 다수의 동시 요청을 처리하는 서빙 엔진입니다. TextGen은 모델을 시험하고 LoRA 어댑터를 학습할 수 있는 웹 UI 앱입니다.',
-      metaDescription: 'vLLM은 프로덕션에 최적(최고 처리량). llama.cpp는 Ollama의 기반. Text-Generation-WebUI는 연구 및 LoRA 파인튜닝에 최적. 2026년 비교.',
+      metaDescription: 'llama.cpp는 단일 사용자, vLLM은 다수의 동시 요청, Text-Generation-WebUI는 실험과 LoRA 학습용입니다. 2026년 추론 엔진 비교.',
       publishDate: '2026-04-04',
       leadAnswerBlock: '**노트북, Mac, CPU에서 혼자 사용한다면 llama.cpp, 많은 사용자에게 동시에 API를 제공한다면 vLLM, 실험과 LoRA 학습에는 Text-Generation-WebUI(TextGen)를 선택하십시오. llama.cpp에는 자체 웹 UI가 있지만 vLLM에는 없으므로 Open WebUI 등을 연결합니다.**',
       audience: '프로덕션 또는 기업 환경에서 로컬 LLM을 배포하는 엔지니어',
@@ -2498,7 +2498,7 @@ schema: {
         },
         vllm: {
           id: 'understanding-vllm',
-          title: 'vLLM 이해하기: 프로덕션 표준',
+          title: 'vLLM 이해하기: 서빙 엔진',
           content: [
             '**vLLM은 높은 처리량을 위한 Python 엔진 겸 API 서버입니다.** Apache 2.0 라이선스이며 0.35.0 버전은 2026년 12월 8일에 출시되었습니다.',
             '**모델 서빙에 vLLM을 쓰는 이유:**',

@@ -1,0 +1,1065 @@
+
+## 2026-12-13 (vs origin/main)
+- Text-Generation-WebUI (now TextGen), vLLM and llama.cpp all run LLMs on your own hardware, but for different jobs. llama.cpp is a lean C/C++ engine with its own server and browser chat, and Ollama builds on it. vLLM is a serving engine for many simultaneous requests. TextGen is an app with a web int
+- **Choose llama.cpp for one user on a laptop, Mac or CPU, vLLM for an API that serves many users at once, and Text-Generation-WebUI (TextGen) to experiment with models and train LoRA adapters. llama.cpp has its own web UI; vLLM has none, so you connect one such as Open WebUI.**
+- The slide deck below covers: a feature comparison of llama.cpp, vLLM and Text-Generation-WebUI, published throughput results, a decision guide for single-user and multi-user setups, LoRA training and data-protection notes. Download the PDF as an inference engine reference card.
+- llama.cpp is the portable engine for one user on modest hardware, vLLM is built for many simultaneous requests, and Text-Generation-WebUI (TextGen) is an app for experiments and LoRA training -- pick by how many people you serve and what hardware you have.
+- All three run AI models on your own computer or server. llama.cpp is the small engine that Ollama builds on, and it also opens a chat page in your browser. vLLM is what you set up when many people or programs send requests at the same time. TextGen is the workbench with menus for trying settings and
+- An inference engine loads a model file and generates tokens. The chat interface or API sits on top of it.
+- **llama.cpp** = C/C++ engine for CPU, Apple Silicon and many GPUs, with a built-in server and web chat. Best for: one user.
+- **vLLM** = Python serving engine with continuous batching and PagedAttention. Best for: APIs with many simultaneous requests.
+- **Text-Generation-WebUI (TextGen)** = app with web UI, several backends and LoRA training. Best for: experiments.
+- PromptQuorum has not benchmarked the three engines. The speed figures on this page come from a test published by Red Hat.
+- Text-Generation-WebUI (TextGen): no repository update since August 17, 2026 (latest release v4.9, May 20, 2026). It may be unmaintained, so check the project before relying on it.
+- llama.cpp ships a command-line tool and a server with a web chat. vLLM is an engine and API server without a chat page. TextGen is an app with a web interface that can use llama.cpp and other backends.
+- CPU, CUDA, Metal, Vulkan, ROCm, SYCL
+- CUDA, ROCm, Intel XPU, CPU; Mac via vLLM-Metal
+- CUDA, ROCm, Vulkan, CPU, macOS
+- Supported, built mainly for accelerators
+- Continuous batching, parallel slots
+- Continuous batching + PagedAttention
+- Loads and trains adapters
+- safetensors, AWQ, GPTQ; GGUF via plugin
+- pip install; GPU setup needed
+- Portable download or full install
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- [Text-Gen-WebUI](https://github.com/oobabooga/textgen)
+- Feature comparison: llama.cpp (C/C++ engine with built-in web UI, GGUF) vs vLLM (Python serving engine, safetensors, many simultaneous requests) vs Text-Generation-WebUI (web app, several backends, LoRA training).
+- **llama.cpp is a C/C++ engine that runs LLMs on CPUs and on a wide range of GPUs.** It is MIT licensed, and version 1.1.1 was released on December 4, 2026.
+- **What you get with llama.cpp:**
+- - **Built-in web UI**: `llama-server -m model.gguf` (or `llama serve`) starts the server and a browser chat. `--no-ui` turns the chat off.
+- - **APIs**: OpenAI-compatible and Anthropic-compatible endpoints, so existing clients can point at your machine.
+- - **GGUF models**: quantized model files; a 70B model at 4-bit is roughly 40 GB.
+- - **Many backends**: CPU, NVIDIA CUDA, Apple Metal, Vulkan, AMD ROCm and Intel SYCL.
+- - **Server features**: continuous batching, parallel slots, LoRA adapters and switching between several models.
+- Ollama builds on llama.cpp (on Apple Silicon it also has an MLX engine). You do not need Ollama to use llama.cpp: ready-made binaries and installers are available from the project.
+- **vLLM is a Python engine and API server for high-throughput inference.** It is Apache 2.0 licensed; version 0.35.0 was released on December 8, 2026.
+- **Why teams use vLLM for serving:**
+- - **PagedAttention**: manages the KV cache in blocks. The vLLM paper reports 2-4x higher throughput than earlier serving systems at similar latency.
+- - **Continuous batching**: new requests join the running batch instead of waiting in line.
+- - **Multi-GPU**: tensor parallelism splits a large model across several GPUs.
+- - **Hugging Face models**: loads safetensors checkpoints, plus AWQ, GPTQ and other quantized formats. GGUF needs a separate, experimental plugin.
+- vLLM runs on NVIDIA, AMD ROCm, Intel XPU and CPU. On Apple Silicon the vLLM-Metal plugin (macOS 15 or later) runs it on the Mac GPU. SGLang is another serving engine for the same job, and Hugging Face Text Generation Inference (TGI) is in maintenance mode and archived.
+- **Text-Generation-WebUI (also called oobabooga, renamed TextGen) is an app with a web interface for running and testing local models.** It is AGPL-3.0 licensed.
+- **Naming note:** the repository moved to `github.com/oobabooga/textgen`; the old address redirects.
+- **Maintenance status:** the latest release is v4.9 (May 20, 2026) and the last repository update was August 17, 2026.
+- - **Portable builds** for Linux, Windows and macOS: download, unzip and start. These run GGUF models.
+- - **Backends**: llama.cpp, ik_llama.cpp, Transformers, ExLlamaV3 and TensorRT-LLM (some need the full installation).
+- - **LoRA training** in the interface (full installation).
+- - **APIs**: OpenAI-compatible and Anthropic-compatible endpoints, tool calling and MCP servers.
+- - **Extensions**: add-ons such as text-to-speech and voice input.
+- TextGen is aimed at single users and experiments rather than large multi-user serving.
+- **vLLM and llama.cpp generate text at a similar rate for a single request; with many simultaneous requests vLLM pulls far ahead.** These results come from a Red Hat test published in 2025 (Llama 3.1 8B at 16-bit, one NVIDIA H200, 1 to 64 users). PromptQuorum has not reproduced it, and TextGen was no
+- 64 users: output tokens/sec
+- Wait for first token under load
+- Rises sharply as requests queue
+- Gap between tokens at high load
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- Red Hat test on one NVIDIA H200: similar speed for one user; at 64 users vLLM produced over 44 times the output tokens per second of llama.cpp. llama.cpp kept a lower gap between tokens at high load.
+- **For an API that many people or programs use at the same time, start with vLLM** (SGLang is the main alternative). For one user or a few, llama.cpp is simpler and uses less.
+- Match the engine to your constraint:
+- - **Many simultaneous requests on a data center or workstation GPU**: vLLM.
+- - **CPU only, small GPU or a single-user Mac**: llama.cpp, directly or through Ollama.
+- - **Several people sharing a Mac**: compare llama.cpp with vLLM-Metal on your own model.
+- - **Trying different formats and backends**: TextGen. vLLM expects Hugging Face checkpoints.
+- **llama.cpp (directly or via Ollama):** one user, CPU, Apple Silicon or a small GPU, and a chat page without extra software.
+- **vLLM:** an API with many simultaneous requests on a supported accelerator.
+- **Text-Generation-WebUI (TextGen):** training LoRA adapters, comparing backends or changing advanced sampling settings.
+- Decision guide: llama.cpp for one user on CPU, Mac or small GPU; vLLM for APIs with many simultaneous requests; Text-Generation-WebUI for LoRA training and experiments.
+- inference-engine-choice-by-region
+- **All three engines can run entirely on your own hardware. That helps with data protection, but it does not make a deployment compliant by itself. This is general information, not legal advice.**
+- **EU / GDPR:** prompts processed on your own servers are not sent to a cloud model provider. You still need a legal basis, access controls and deletion rules. vLLM and llama-server (with `--metrics`) expose Prometheus metrics; these are operating figures, not an audit log. Example: `vllm serve mistr
+- **Japan:** METI and MIC publish AI Guidelines for Business, which are voluntary guidance. Keeping a record of model, engine version and hardware makes internal reviews easier. Example: `vllm serve Qwen/Qwen3-8B`
+- **China:** the Data Security Law (数据安全法) sets duties by data category. Whether data must stay on-premises depends on your sector and data classification, so check with counsel.
+- **Treating Ollama and llama.cpp as rivals.** Ollama builds on llama.cpp. The real choice is between a single-user tool and a serving engine such as vLLM.
+- **Installing Open WebUI only to get a chat page for llama.cpp.** llama-server already has one. Add Open WebUI when you need accounts, shared knowledge bases or several providers.
+- **Using vLLM for a single user on a small GPU.** Its strength is batching many requests; with one request you gain little and vLLM needs more setup.
+- **Comparing engines with different quantization.** A 4-bit GGUF in llama.cpp against a 16-bit model in vLLM measures the format as much as the engine.
+- **Using the TextGen portable build and expecting training.** LoRA training, ExLlamaV3 and Transformers need the full installation.
+- You can keep the same model, but often not the same file. llama.cpp uses GGUF. vLLM mainly loads Hugging Face safetensors; its GGUF support is a separate experimental plugin. TextGen reads GGUF, and safetensors with the full installation.
+- For one user, llama.cpp (directly or via Ollama) is the straightforward choice and uses Apple Metal. vLLM can also use the Mac GPU through the vLLM-Metal plugin on macOS 15 or later, which suits serving several requests. TextGen has macOS builds.
+- No. Ollama builds on llama.cpp. vLLM is a separate open-source project that started at UC Berkeley and is aimed at serving many requests.
+- Can I use vLLM without a GPU?
+- Yes, vLLM has CPU builds, but it is designed mainly for accelerators. For a CPU-only machine, llama.cpp is usually the more practical choice.
+- It is built for single users and experiments, and its repository has had no update since August 17, 2026. For a shared production API, use a serving engine such as vLLM or SGLang.
+- It is vLLM\'s way of storing the KV cache in small blocks, similar to virtual memory paging. The paper found that earlier systems used only about 20% to 38% of reserved KV memory for real tokens, while vLLM wasted under 4%, so more requests fit on one GPU.
+- llama.cpp, directly or through Ollama. A 7B or 8B model at Q4_K_M takes about 4 to 5 GB, which leaves room for the system. vLLM is not the usual choice on such a machine.
+- Yes, if memory is sufficient. Use different ports (vLLM default 8000, Ollama default 11434). Each engine loads its own copy of a model, so two loaded models need memory for both.
+- Does llama.cpp have a web UI?
+- Yes. llama-server includes a browser chat that is on by default. Start it with `llama-server -m model.gguf` and open the address shown in the terminal; `--no-ui` turns it off.
+- Which web UI can I use with vLLM?
+- vLLM has no chat page of its own. Open WebUI is a common choice: add `http://localhost:8000/v1` as an OpenAI-compatible connection.
+- How does Hugging Face TGI compare to vLLM and llama.cpp?
+- Text Generation Inference (TGI) is a Python and Rust serving stack. Hugging Face put it into maintenance mode, the repository is archived, and the project itself recommends vLLM, SGLang or local engines such as llama.cpp for new setups.
+- Gerganov, G. (2024). **"llama.cpp GitHub."** [https://github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- C++ inference engine source code and quantization documentation.
+- oobabooga. (2024). **"Text-Generation-WebUI GitHub."** [https://github.com/oobabooga/textgen](https://github.com/oobabooga/textgen) -- Source code and installation guide for Text-Generation-WebUI.
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- llama-server documentation: web UI, API and LoRA options.
+- [Red Hat Developer](https://developers.redhat.com/articles/2025/09/30/vllm-or-llamacpp-choosing-right-llm-inference-engine-your-use-case) -- Red Hat (2025): llama.cpp and vLLM load test on one NVIDIA H200.
+- [vLLM-Metal](https://github.com/vllm-project/vllm-metal) -- vLLM-Metal: vLLM on Apple Silicon.
+- [vLLM GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf/) -- vLLM documentation: GGUF support (experimental plugin).
+- [Text Generation Inference](https://github.com/huggingface/text-generation-inference) -- Text Generation Inference: maintenance notice and archived repository.
+- [TextGen releases](https://github.com/oobabooga/textgen/releases) -- TextGen releases.
+- llama.cpp for one user, vLLM for many simultaneous requests, Text-Generation-WebUI for experiments and LoRA training.
+- C/C++ engine with server and built-in web UI. CPU and many GPU backends. GGUF format. Ollama builds on it. For single users.
+- Python serving engine with continuous batching and PagedAttention. CUDA, ROCm, Intel, CPU, Mac via plugin. For APIs with many users.
+- App with web UI and several backends. GGUF, safetensors, EXL3. LoRA training. For experiments; no update since August 17, 2026.
+- You can keep the same model, but often not the same file. llama.cpp uses GGUF. vLLM mainly loads Hugging Face safetensors; its GGUF support is a separate experimental plugin. TextGen reads GGUF, and safetensors with the full installation.
+- For one user, llama.cpp (directly or via Ollama) is the straightforward choice and uses Apple Metal. vLLM can also use the Mac GPU through the vLLM-Metal plugin on macOS 15 or later, which suits serving several requests. TextGen has macOS builds.
+- No. Ollama builds on llama.cpp. vLLM is a separate open-source project that started at UC Berkeley and is aimed at serving many requests.
+- Can I use vLLM without a GPU?
+- Yes, vLLM has CPU builds, but it is designed mainly for accelerators. For a CPU-only machine, llama.cpp is usually the more practical choice.
+- It is built for single users and experiments, and its repository has had no update since August 17, 2026. For a shared production API, use a serving engine such as vLLM or SGLang.
+- It is vLLM\'s way of storing the KV cache in small blocks, similar to virtual memory paging. The paper found that earlier systems used only about 20% to 38% of reserved KV memory for real tokens, while vLLM wasted under 4%, so more requests fit on one GPU.
+- llama.cpp, directly or through Ollama. A 7B or 8B model at Q4_K_M takes about 4 to 5 GB, which leaves room for the system. vLLM is not the usual choice on such a machine.
+- Yes, if memory is sufficient. Use different ports (vLLM default 8000, Ollama default 11434). Each engine loads its own copy of a model, so two loaded models need memory for both.
+- Does llama.cpp have a web UI?
+- Yes. llama-server includes a browser chat that is on by default. Start it with `llama-server -m model.gguf` and open the address shown in the terminal; `--no-ui` turns it off.
+- Which web UI can I use with vLLM?
+- vLLM has no chat page of its own. Open WebUI is a common choice: add `http://localhost:8000/v1` as an OpenAI-compatible connection.
+- How does Hugging Face TGI compare to vLLM and llama.cpp?
+- Text Generation Inference (TGI) is a Python and Rust serving stack. Hugging Face put it into maintenance mode, the repository is archived, and the project itself recommends vLLM, SGLang or local engines such as llama.cpp for new setups.
+- Text-Generation-WebUI (ahora TextGen), vLLM y llama.cpp ejecutan LLM en tu propio hardware, pero para trabajos distintos. llama.cpp es un motor ligero en C/C++ con servidor propio y chat en el navegador, y Ollama se basa en él. vLLM es un motor de servicio para muchas peticiones simultáneas. TextGen
+- **Elige llama.cpp para un usuario en portátil, Mac o CPU, vLLM para una API con muchos usuarios a la vez y Text-Generation-WebUI (TextGen) para experimentar y entrenar LoRA. llama.cpp trae su propia interfaz web; vLLM no, así que conectas una como Open WebUI.**
+- La presentación a continuación cubre: comparación de funciones de llama.cpp, vLLM y Text-Generation-WebUI, resultados de rendimiento publicados, guía para uno o varios usuarios, entrenamiento LoRA y protección de datos. Descarga el PDF como tarjeta de referencia.
+- llama.cpp es el motor portátil para un usuario en hardware modesto, vLLM está hecho para muchas peticiones simultáneas y Text-Generation-WebUI (TextGen) sirve para experimentar y entrenar LoRA -- elige según cuántas personas atiendes y tu hardware.
+- Los tres ejecutan modelos de IA en tu ordenador o servidor. llama.cpp es el pequeño motor en el que se basa Ollama y además abre una página de chat en el navegador. vLLM se monta cuando muchas personas o programas envían peticiones a la vez. TextGen es el banco de trabajo con menús para probar ajust
+- Un motor de inferencia carga un archivo de modelo y genera tokens. La interfaz de chat o la API van por encima.
+- **llama.cpp** = motor C/C++ para CPU, Apple Silicon y muchas GPU, con servidor y chat web. Ideal para: un usuario.
+- **vLLM** = motor de servicio en Python con batching continuo y PagedAttention. Ideal para: API con muchas peticiones.
+- **Text-Generation-WebUI (TextGen)** = aplicación con interfaz web, varios backends y entrenamiento LoRA. Ideal para: experimentos.
+- PromptQuorum no ha medido estos tres motores. Las cifras de velocidad proceden de una prueba publicada por Red Hat.
+- Text-Generation-WebUI (TextGen): sin actualizaciones del repositorio desde el 17 de agosto de 2026 (última versión v4.9, del 20 de mayo de 2026). Puede que ya no tenga mantenimiento; revisa el proyecto antes de depender de él.
+- llama.cpp incluye una herramienta de línea de comandos y un servidor con chat web. vLLM es motor y servidor de API sin página de chat. TextGen es una aplicación web que puede usar llama.cpp y otros backends.
+- Motor y servidor en C/C++
+- Motor de servicio en Python
+- Aplicación con interfaz web
+- CPU, CUDA, Metal, Vulkan, ROCm, SYCL
+- CUDA, ROCm, Intel XPU, CPU; Mac con vLLM-Metal
+- CUDA, ROCm, Vulkan, CPU, macOS
+- Compatible, pensado para aceleradores
+- Batching continuo, slots paralelos
+- Batching continuo + PagedAttention
+- safetensors, AWQ, GPTQ; GGUF con plugin
+- pip install; requiere configurar GPU
+- Versión portátil o instalación completa
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- [Text-Gen-WebUI](https://github.com/oobabooga/textgen)
+- Comparación: llama.cpp (motor C/C++ con interfaz web, GGUF), vLLM (motor de servicio en Python, safetensors, peticiones simultáneas) y Text-Generation-WebUI (aplicación web, varios backends, LoRA).
+- **llama.cpp es un motor en C/C++ que ejecuta LLM en CPU y en muchas GPU.** Licencia MIT; la versión 1.1.1 salió el 4 de diciembre de 2026.
+- **Qué ofrece llama.cpp:**
+- - **Interfaz web integrada**: `llama-server -m model.gguf` (o `llama serve`) arranca el servidor y un chat en el navegador. `--no-ui` lo desactiva.
+- - **API**: endpoints compatibles con OpenAI y Anthropic para tus clientes actuales.
+- - **Modelos GGUF**: archivos cuantizados; un modelo 70B en 4 bits ocupa unos 40 GB.
+- - **Muchos backends**: CPU, NVIDIA CUDA, Apple Metal, Vulkan, AMD ROCm e Intel SYCL.
+- - **Funciones de servidor**: batching continuo, slots paralelos, adaptadores LoRA y varios modelos.
+- Ollama se basa en llama.cpp (en Apple Silicon tiene además un motor MLX). No necesitas Ollama: el proyecto ofrece binarios e instaladores.
+- **vLLM es un motor en Python con servidor de API para alto rendimiento.** Licencia Apache 2.0; la versión 0.35.0 salió el 8 de diciembre de 2026.
+- **Por qué los equipos lo usan para servir modelos:**
+- - **PagedAttention**: gestiona la caché KV en bloques. El artículo de vLLM indica de 2 a 4 veces más rendimiento que sistemas anteriores con latencia similar.
+- - **Batching continuo**: las peticiones nuevas entran en el lote en curso.
+- - **Multi-GPU**: el paralelismo tensorial reparte un modelo grande entre varias GPU.
+- - **Modelos de Hugging Face**: checkpoints safetensors, además de AWQ, GPTQ y otros. GGUF requiere un plugin aparte y experimental.
+- vLLM funciona en NVIDIA, AMD ROCm, Intel XPU y CPU. En Apple Silicon, el plugin vLLM-Metal (macOS 15 o posterior) usa la GPU del Mac. SGLang es otro motor de servicio; Hugging Face Text Generation Inference (TGI) está en mantenimiento y archivado.
+- **Text-Generation-WebUI (también oobabooga, renombrado TextGen) es una aplicación con interfaz web para ejecutar y probar modelos locales.** Licencia AGPL-3.0.
+- **Nombre:** el repositorio está ahora en `github.com/oobabooga/textgen`; la dirección antigua redirige.
+- **Estado de mantenimiento:** última versión v4.9 (20 de mayo de 2026), última actualización del repositorio el 17 de agosto de 2026.
+- - **Versiones portátiles** para Linux, Windows y macOS: descargar, descomprimir y arrancar. Ejecutan modelos GGUF.
+- - **Backends**: llama.cpp, ik_llama.cpp, Transformers, ExLlamaV3 y TensorRT-LLM (algunos con la instalación completa).
+- - **Entrenamiento LoRA** en la interfaz (instalación completa).
+- - **API** compatibles con OpenAI y Anthropic, llamada de herramientas y servidores MCP.
+- - **Extensiones**: voz a texto, texto a voz y más.
+- TextGen está pensado para un usuario y para experimentar, no para servir a gran escala.
+- **Con una sola petición, vLLM y llama.cpp generan a un ritmo parecido; con muchas, vLLM se adelanta con claridad.** Fuente: una prueba de Red Hat publicada en 2025 (Llama 3.1 8B en 16 bits, una NVIDIA H200, de 1 a 64 usuarios). PromptQuorum no la ha reproducido y TextGen no se probó.
+- 64 usuarios: tokens de salida/s
+- Más de 44 veces llama.cpp
+- 64 usuarios: peticiones/s
+- Más de 35 veces llama.cpp
+- Espera del primer token con carga
+- Se mantiene baja hasta 64
+- Intervalo entre tokens con carga alta
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- Prueba de Red Hat en una NVIDIA H200: velocidad parecida con un usuario; con 64, vLLM produjo más de 44 veces más tokens de salida por segundo. llama.cpp mantuvo intervalos entre tokens menores.
+- **Para una API que usan muchas personas o programas a la vez, empieza con vLLM** (SGLang es la alternativa principal). Para uno o pocos usuarios, llama.cpp es más sencillo.
+- Elige según tu limitación:
+- - **Muchas peticiones en una GPU de servidor o estación de trabajo**: vLLM.
+- - **Solo CPU, GPU pequeña o un Mac personal**: llama.cpp, directo o con Ollama.
+- - **Varias personas en un Mac**: compara llama.cpp y vLLM-Metal con tu modelo.
+- - **Probar formatos y backends**: TextGen. vLLM espera checkpoints de Hugging Face.
+- **llama.cpp (directo o con Ollama):** un usuario, CPU, Apple Silicon o GPU pequeña, chat sin software extra.
+- **vLLM:** una API con muchas peticiones simultáneas en un acelerador compatible.
+- **Text-Generation-WebUI (TextGen):** entrenar LoRA, comparar backends o cambiar el muestreo avanzado.
+- Guía de decisión: llama.cpp para un usuario en CPU, Mac o GPU pequeña; vLLM para API con muchas peticiones; Text-Generation-WebUI para LoRA y experimentos.
+- **Los tres motores pueden funcionar por completo en tu hardware. Eso ayuda a proteger los datos, pero no hace que un despliegue cumpla la normativa por sí solo. Es información general, no asesoramiento legal.**
+- **UE / RGPD:** los prompts procesados en tus servidores no se envían a un proveedor de modelos en la nube. Siguen haciendo falta base jurídica, control de acceso y reglas de borrado. vLLM y llama-server (con `--metrics`) exponen métricas Prometheus, que no son un registro de auditoría. Ejemplo: `vll
+- **Japón:** METI y MIC publican las AI Guidelines for Business, una guía voluntaria. Anotar modelo, versión del motor y hardware facilita las revisiones internas. Ejemplo: `vllm serve Qwen/Qwen3-8B`
+- **China:** la Ley de Seguridad de Datos (数据安全法) fija obligaciones según la categoría de datos. Que deban quedarse en tus instalaciones depende del sector y la clasificación: consulta a un abogado.
+- **Ver a Ollama y llama.cpp como rivales.** Ollama se basa en llama.cpp. La elección real es entre herramienta personal y motor de servicio como vLLM.
+- **Instalar Open WebUI solo para tener chat con llama.cpp.** llama-server ya lo tiene. Open WebUI compensa para cuentas, bases de conocimiento compartidas o varios proveedores.
+- **Usar vLLM para un solo usuario en una GPU pequeña.** Su fuerza es el batching; con una petición se gana poco y cuesta más montarlo.
+- **Comparar motores con distinta cuantización.** Un GGUF de 4 bits frente a un modelo de 16 bits mide tanto el formato como el motor.
+- **Esperar entrenamiento en la versión portátil de TextGen.** LoRA, ExLlamaV3 y Transformers requieren la instalación completa.
+- ¿Puedo cambiar de motor sin cambiar de modelo?
+- El modelo sí, pero a menudo no el archivo. llama.cpp usa GGUF. vLLM carga sobre todo safetensors de Hugging Face; su soporte GGUF es un plugin experimental. TextGen lee GGUF y, con la instalación completa, safetensors.
+- Para un usuario, llama.cpp (directo o con Ollama) es lo más sencillo y usa Apple Metal. vLLM también puede usar la GPU con vLLM-Metal (macOS 15 o posterior), útil para varias peticiones. TextGen tiene versiones para macOS.
+- No. Ollama se basa en llama.cpp. vLLM es un proyecto de código abierto independiente, iniciado en UC Berkeley, para servir muchas peticiones.
+- Sí, hay versiones para CPU, pero vLLM está pensado sobre todo para aceleradores. En un equipo sin GPU, llama.cpp suele ser más práctico.
+- ¿Text-Generation-WebUI sirve para producción?
+- Está pensado para un usuario y experimentos, y su repositorio no se actualiza desde el 17 de agosto de 2026. Para una API compartida, usa un motor de servicio como vLLM o SGLang.
+- Es la forma en que vLLM guarda la caché KV en bloques pequeños, como la paginación de memoria. Según el artículo, sistemas anteriores usaban solo entre un 20% y un 38% de la memoria KV reservada; vLLM desperdiciaba menos del 4%, así que caben más peticiones.
+- ¿Qué motor uso si solo tengo 8 GB de RAM?
+- llama.cpp, directo o con Ollama. Un modelo 7B u 8B en Q4_K_M ocupa unos 4 a 5 GB y deja sitio al sistema. vLLM no es la opción habitual en ese equipo.
+- ¿Puedo ejecutar vLLM y Ollama en el mismo equipo?
+- Sí, si hay memoria. Usa puertos distintos (vLLM 8000 y Ollama 11434 por defecto). Cada motor carga su propia copia del modelo.
+- ¿llama.cpp tiene interfaz web?
+- Sí. llama-server incluye un chat en el navegador activado por defecto. Ejecuta `llama-server -m model.gguf` y abre la dirección que muestra la terminal; `--no-ui` lo desactiva.
+- ¿Qué interfaz web puedo usar con vLLM?
+- vLLM no tiene página de chat propia. Open WebUI es una opción habitual: añade `http://localhost:8000/v1` como conexión compatible con OpenAI.
+- ¿Cómo se compara Hugging Face TGI con vLLM y llama.cpp?
+- Text Generation Inference (TGI) es una pila de servicio en Python y Rust. Hugging Face la puso en mantenimiento, el repositorio está archivado y el propio proyecto recomienda vLLM, SGLang o motores locales como llama.cpp.
+- Gerganov, G. (2024). **"llama.cpp GitHub."** [https://github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- Código fuente del motor de inferencia en C++ y documentación de cuantización.
+- oobabooga. (2024). **"Text-Generation-WebUI GitHub."** [https://github.com/oobabooga/textgen](https://github.com/oobabooga/textgen) -- Código fuente y guía de instalación para Text-Generation-WebUI.
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- Documentación de llama-server: interfaz web, API y opciones LoRA.
+- [Red Hat Developer](https://developers.redhat.com/articles/2025/09/30/vllm-or-llamacpp-choosing-right-llm-inference-engine-your-use-case) -- Red Hat (2025): prueba de carga de llama.cpp y vLLM en una NVIDIA H200.
+- [vLLM-Metal](https://github.com/vllm-project/vllm-metal) -- vLLM-Metal: vLLM en Apple Silicon.
+- [vLLM GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf/) -- Documentación de vLLM: soporte GGUF (plugin experimental).
+- [Text Generation Inference](https://github.com/huggingface/text-generation-inference) -- Text Generation Inference: aviso de mantenimiento y repositorio archivado.
+- [TextGen releases](https://github.com/oobabooga/textgen/releases) -- Versiones de TextGen.
+- llama.cpp para un usuario, vLLM para muchas peticiones, Text-Generation-WebUI para experimentos y LoRA.
+- Motor C/C++ con servidor e interfaz web. CPU y muchas GPU. Formato GGUF. Ollama se basa en él. Para un usuario.
+- Motor de servicio en Python con batching continuo y PagedAttention. CUDA, ROCm, Intel, CPU, Mac con plugin. Para API.
+- Aplicación web con varios backends. GGUF, safetensors, EXL3. LoRA. Para experimentos; sin actualizaciones desde el 17 de agosto de 2026.
+- ¿Puedo cambiar de motor sin cambiar de modelo?
+- El modelo sí, pero a menudo no el archivo. llama.cpp usa GGUF. vLLM carga sobre todo safetensors de Hugging Face; su soporte GGUF es un plugin experimental. TextGen lee GGUF y, con la instalación completa, safetensors.
+- Para un usuario, llama.cpp (directo o con Ollama) es lo más sencillo y usa Apple Metal. vLLM también puede usar la GPU con vLLM-Metal (macOS 15 o posterior), útil para varias peticiones. TextGen tiene versiones para macOS.
+- No. Ollama se basa en llama.cpp. vLLM es un proyecto de código abierto independiente, iniciado en UC Berkeley, para servir muchas peticiones.
+- Sí, hay versiones para CPU, pero vLLM está pensado sobre todo para aceleradores. En un equipo sin GPU, llama.cpp suele ser más práctico.
+- ¿Text-Generation-WebUI sirve para producción?
+- Está pensado para un usuario y experimentos, y su repositorio no se actualiza desde el 17 de agosto de 2026. Para una API compartida, usa un motor de servicio como vLLM o SGLang.
+- Es la forma en que vLLM guarda la caché KV en bloques pequeños, como la paginación de memoria. Según el artículo, sistemas anteriores usaban solo entre un 20% y un 38% de la memoria KV reservada; vLLM desperdiciaba menos del 4%, así que caben más peticiones.
+- ¿Qué motor uso si solo tengo 8 GB de RAM?
+- llama.cpp, directo o con Ollama. Un modelo 7B u 8B en Q4_K_M ocupa unos 4 a 5 GB y deja sitio al sistema. vLLM no es la opción habitual en ese equipo.
+- ¿Puedo ejecutar vLLM y Ollama en el mismo equipo?
+- Sí, si hay memoria. Usa puertos distintos (vLLM 8000 y Ollama 11434 por defecto). Cada motor carga su propia copia del modelo.
+- ¿llama.cpp tiene interfaz web?
+- Sí. llama-server incluye un chat en el navegador activado por defecto. Ejecuta `llama-server -m model.gguf` y abre la dirección que muestra la terminal; `--no-ui` lo desactiva.
+- ¿Qué interfaz web puedo usar con vLLM?
+- vLLM no tiene página de chat propia. Open WebUI es una opción habitual: añade `http://localhost:8000/v1` como conexión compatible con OpenAI.
+- ¿Cómo se compara Hugging Face TGI con vLLM y llama.cpp?
+- Text Generation Inference (TGI) es una pila de servicio en Python y Rust. Hugging Face la puso en mantenimiento, el repositorio está archivado y el propio proyecto recomienda vLLM, SGLang o motores locales como llama.cpp.
+- تُشغّل Text-Generation-WebUI (المعروف الآن باسم TextGen) وvLLM وllama.cpp نماذج LLM على عتادك الخاص، لكن لمهام مختلفة. llama.cpp محرك خفيف بلغة C/C++ مع خادم خاص ومحادثة في المتصفح، ويعتمد عليه Ollama. أما vLLM فمحرك تقديم لعدد كبير من الطلبات المتزامنة. وTextGen تطبيق بواجهة ويب لتجربة النماذج وتدر
+- **اختر llama.cpp لمستخدم واحد على حاسوب محمول أو Mac أو CPU، وvLLM لواجهة API تخدم مستخدمين كثيرين في آن واحد، وText-Generation-WebUI (TextGen) للتجارب وتدريب LoRA. يملك llama.cpp واجهة ويب خاصة به، أما vLLM فلا، لذا تربطه بواجهة مثل Open WebUI.**
+- يغطي العرض أدناه: مقارنة ميزات llama.cpp وvLLM وText-Generation-WebUI، ونتائج إنتاجية منشورة، ودليل اختيار لمستخدم واحد أو عدة مستخدمين، وتدريب LoRA، وملاحظات حماية البيانات. نزّل ملف PDF كبطاقة مرجعية.
+- llama.cpp هو المحرك المحمول لمستخدم واحد على عتاد متواضع، وvLLM مصمم للطلبات المتزامنة الكثيرة، وText-Generation-WebUI (TextGen) تطبيق للتجارب وتدريب LoRA -- فاختر بحسب عدد المستخدمين وعتادك.
+- الثلاثة تشغّل نماذج الذكاء الاصطناعي على حاسوبك أو خادمك. llama.cpp هو المحرك الصغير الذي يعتمد عليه Ollama، ويفتح أيضًا صفحة محادثة في المتصفح. وتُعِدّ vLLM عندما يرسل كثير من الأشخاص أو البرامج طلبات في الوقت نفسه. أما TextGen فطاولة عمل بقوائم لتجربة الإعدادات.
+- محرك الاستدلال يحمّل ملف النموذج ويولّد الرموز (tokens)، وتقع واجهة المحادثة أو API فوقه.
+- **llama.cpp** = محرك C/C++ لـ CPU وApple Silicon وكثير من وحدات GPU، مع خادم ومحادثة ويب مدمجين. يناسب: مستخدمًا واحدًا.
+- **vLLM** = محرك تقديم بلغة Python مع continuous batching وPagedAttention. يناسب: واجهات API ذات الطلبات المتزامنة.
+- **Text-Generation-WebUI (TextGen)** = تطبيق بواجهة ويب وعدة محركات خلفية وتدريب LoRA. يناسب: التجارب.
+- لم تقِس PromptQuorum هذه المحركات الثلاثة؛ أرقام السرعة هنا من اختبار نشرته Red Hat.
+- Text-Generation-WebUI (TextGen): لا يوجد أي تحديث للمستودع منذ 17 أغسطس 2026 (آخر إصدار v4.9 بتاريخ 20 مايو 2026). قد لا يكون المشروع قيد الصيانة، فتحقق منه قبل الاعتماد عليه.
+- يوفر llama.cpp أداة سطر أوامر وخادمًا بمحادثة ويب. أما vLLM فمحرك وخادم API دون صفحة محادثة. وTextGen تطبيق بواجهة ويب يمكنه استخدام llama.cpp ومحركات أخرى.
+- CPU, CUDA, Metal, Vulkan, ROCm, SYCL
+- CUDA, ROCm, Intel XPU, CPU؛ وMac عبر vLLM-Metal
+- CUDA, ROCm, Vulkan, CPU, macOS
+- مدعوم، لكنه مصمم للمسرّعات
+- Continuous batching وخانات متوازية
+- Continuous batching + PagedAttention
+- safetensors, AWQ, GPTQ؛ وGGUF عبر إضافة
+- نسخة محمولة أو تثبيت كامل
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- [Text-Gen-WebUI](https://github.com/oobabooga/textgen)
+- /images/inference-engine-feature-comparison-ar.svg
+- مقارنة الميزات: llama.cpp (محرك C/C++ بواجهة ويب، GGUF) وvLLM (محرك تقديم Python، safetensors، طلبات متزامنة) وText-Generation-WebUI (تطبيق ويب، عدة محركات، LoRA).
+- **llama.cpp محرك بلغة C/C++ يشغّل نماذج LLM على CPU وعلى كثير من وحدات GPU.** ترخيصه MIT، وصدر الإصدار 1.1.1 في 4 ديسمبر 2026.
+- - **واجهة ويب مدمجة**: الأمر `llama-server -m model.gguf` (أو `llama serve`) يشغّل الخادم ومحادثة في المتصفح، و`--no-ui` يعطّلها.
+- - **واجهات API**: نقاط متوافقة مع OpenAI وAnthropic لعملائك الحاليين.
+- - **نماذج GGUF**: ملفات مكمّاة؛ نموذج 70B بأربعة بت يبلغ نحو 40 GB.
+- - **محركات خلفية كثيرة**: CPU وNVIDIA CUDA وApple Metal وVulkan وAMD ROCm وIntel SYCL.
+- - **ميزات الخادم**: continuous batching وخانات متوازية ومحوّلات LoRA وعدة نماذج.
+- يعتمد Ollama على llama.cpp (ولديه أيضًا محرك MLX على Apple Silicon). لا تحتاج إلى Ollama، فالمشروع يوفر ملفات تنفيذية ومثبّتات.
+- **vLLM محرك Python مع خادم API لإنتاجية عالية.** ترخيصه Apache 2.0، وصدر الإصدار 0.35.0 في 8 ديسمبر 2026.
+- **لماذا تستخدمه الفرق لتقديم النماذج:**
+- - **PagedAttention**: يدير ذاكرة KV على شكل كتل. تذكر ورقة vLLM إنتاجية أعلى بمقدار 2 إلى 4 مرات من أنظمة سابقة بزمن استجابة مشابه.
+- - **Continuous batching**: تنضم الطلبات الجديدة إلى الدفعة الجارية.
+- - **عدة وحدات GPU**: التوازي الموتّري يوزّع النموذج الكبير عليها.
+- - **نماذج Hugging Face**: ملفات safetensors إضافة إلى AWQ وGPTQ وغيرها؛ أما GGUF فيتطلب إضافة منفصلة وتجريبية.
+- يعمل vLLM على NVIDIA وAMD ROCm وIntel XPU وCPU. وعلى Apple Silicon تتيح إضافة vLLM-Metal (macOS 15 أو أحدث) استخدام GPU الجهاز. SGLang محرك تقديم آخر، وHugging Face Text Generation Inference (TGI) في وضع الصيانة ومؤرشف.
+- **Text-Generation-WebUI (ويُعرف بـ oobabooga، وأعيدت تسميته إلى TextGen) تطبيق بواجهة ويب لتشغيل النماذج المحلية واختبارها.** ترخيصه AGPL-3.0.
+- **ملاحظة حول الاسم:** المستودع الآن في `github.com/oobabooga/textgen`، والعنوان القديم يعيد التوجيه.
+- **حالة الصيانة:** آخر إصدار v4.9 (20 مايو 2026)، وآخر تحديث للمستودع في 17 أغسطس 2026.
+- - **نسخ محمولة** لأنظمة Linux وWindows وmacOS: نزّل وفك الضغط وشغّل، وهي تشغّل نماذج GGUF.
+- - **محركات خلفية**: llama.cpp وik_llama.cpp وTransformers وExLlamaV3 وTensorRT-LLM (بعضها بالتثبيت الكامل).
+- - **تدريب LoRA** من الواجهة (التثبيت الكامل).
+- - **واجهات API** متوافقة مع OpenAI وAnthropic، واستدعاء الأدوات وخوادم MCP.
+- - **إضافات**: مثل تحويل النص إلى كلام والإدخال الصوتي.
+- يستهدف TextGen المستخدم الواحد والتجارب، لا التقديم واسع النطاق.
+- **في طلب واحد يولّد vLLM وllama.cpp النص بمعدل متقارب، ومع الطلبات الكثيرة المتزامنة يتقدم vLLM كثيرًا.** المصدر اختبار نشرته Red Hat عام 2025 (Llama 3.1 8B بدقة 16 بت، وحدة NVIDIA H200 واحدة، من 1 إلى 64 مستخدمًا). لم تُعِد PromptQuorum الاختبار، ولم يشمل TextGen.
+- 64 مستخدمًا: رموز الإخراج/ثانية
+- 64 مستخدمًا: الطلبات/ثانية
+- يرتفع كثيرًا بسبب الطابور
+- الفاصل بين الرموز مع حمل عالٍ
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- /images/inference-engine-performance-benchmarks-ar.svg
+- اختبار Red Hat على NVIDIA H200: سرعة متقاربة لمستخدم واحد؛ وعند 64 مستخدمًا أنتج vLLM أكثر من 44 ضعف رموز الإخراج في الثانية. وحافظ llama.cpp على فاصل أقل بين الرموز.
+- **لواجهة API يستخدمها كثيرون في الوقت نفسه ابدأ بـ vLLM** (وSGLang هو البديل الرئيسي). ولمستخدم واحد أو قلة يكون llama.cpp أبسط.
+- - **طلبات متزامنة كثيرة على GPU خادم أو محطة عمل**: vLLM.
+- - **CPU فقط أو GPU صغيرة أو Mac لشخص واحد**: llama.cpp مباشرة أو عبر Ollama.
+- - **عدة أشخاص على Mac**: قارن llama.cpp وvLLM-Metal على نموذجك.
+- - **تجربة صيغ ومحركات مختلفة**: TextGen. أما vLLM فيتوقع نماذج Hugging Face.
+- **llama.cpp (مباشرة أو عبر Ollama):** مستخدم واحد، CPU أو Apple Silicon أو GPU صغيرة، ومحادثة دون برامج إضافية.
+- **vLLM:** واجهة API بطلبات متزامنة كثيرة على مسرّع مدعوم.
+- **Text-Generation-WebUI (TextGen):** تدريب LoRA أو مقارنة المحركات أو ضبط إعدادات التوليد المتقدمة.
+- /images/inference-engine-when-to-use-ar.svg
+- دليل الاختيار: llama.cpp لمستخدم واحد على CPU أو Mac أو GPU صغيرة؛ vLLM للطلبات المتزامنة؛ Text-Generation-WebUI لتدريب LoRA والتجارب.
+- **يمكن تشغيل المحركات الثلاثة كليًا على عتادك. يساعد ذلك في حماية البيانات، لكنه لا يجعل النشر متوافقًا مع الأنظمة بحد ذاته. هذه معلومات عامة وليست استشارة قانونية.**
+- **دول الخليج والاتحاد الأوروبي (PDPL / GDPR):** الأوامر المعالجة على خوادمك لا تُرسل إلى مزود نماذج سحابي، وتبقى الحاجة إلى أساس قانوني وضوابط وصول وقواعد حذف. يعرض vLLM وllama-server (مع `--metrics`) مقاييس Prometheus، وهي ليست سجل تدقيق. مثال: `vllm serve mistralai/Mistral-7B-Instruct-v0.3`
+- **اليابان:** تنشر METI وMIC إرشادات AI Guidelines for Business وهي طوعية. تدوين النموذج وإصدار المحرك والعتاد يسهّل المراجعات الداخلية. مثال: `vllm serve Qwen/Qwen3-8B`
+- **الصين:** يحدد قانون أمن البيانات (数据安全法) التزامات بحسب فئة البيانات. ويتوقف وجوب إبقائها محليًا على القطاع والتصنيف، فاستشر مختصًا قانونيًا.
+- **اعتبار Ollama وllama.cpp متنافسين.** يعتمد Ollama على llama.cpp؛ الاختيار الحقيقي بين أداة لمستخدم واحد ومحرك تقديم مثل vLLM.
+- **تثبيت Open WebUI فقط للحصول على محادثة مع llama.cpp.** لدى llama-server واحدة. يفيد Open WebUI للحسابات وقواعد المعرفة المشتركة أو عدة مزودين.
+- **استخدام vLLM لمستخدم واحد على GPU صغيرة.** قوته في تجميع الطلبات، ومع طلب واحد تكسب قليلًا وتتعب أكثر في الإعداد.
+- **مقارنة المحركات بتكميم مختلف.** مقارنة GGUF بأربعة بت بنموذج 16 بت تقيس الصيغة بقدر المحرك.
+- **توقع التدريب من نسخة TextGen المحمولة.** تتطلب LoRA وExLlamaV3 وTransformers التثبيت الكامل.
+- هل يمكنني تبديل المحرك دون تغيير النموذج؟
+- النموذج نعم، أما الملف فغالبًا لا. يستخدم llama.cpp صيغة GGUF، ويحمّل vLLM أساسًا ملفات safetensors من Hugging Face، ودعمه لـ GGUF إضافة تجريبية. يقرأ TextGen صيغة GGUF، وsafetensors بالتثبيت الكامل.
+- ما المحرك المناسب لأجهزة Mac؟
+- لمستخدم واحد يكون llama.cpp (مباشرة أو عبر Ollama) الأبسط ويستخدم Apple Metal. ويمكن لـ vLLM استخدام GPU عبر vLLM-Metal (macOS 15 أو أحدث) عند تعدد الطلبات. ولدى TextGen نسخ لنظام macOS.
+- لا. يعتمد Ollama على llama.cpp. أما vLLM فمشروع مفتوح المصدر مستقل بدأ في UC Berkeley لخدمة طلبات كثيرة.
+- نعم، توجد نسخ لـ CPU، لكنه مصمم أساسًا للمسرّعات. على جهاز بلا GPU يكون llama.cpp غالبًا أكثر عملية.
+- هل يصلح Text-Generation-WebUI للإنتاج؟
+- هو مصمم للمستخدم الواحد والتجارب، ولم يُحدَّث مستودعه منذ 17 أغسطس 2026. لواجهة API مشتركة استخدم محرك تقديم مثل vLLM أو SGLang.
+- هو طريقة vLLM في تخزين ذاكرة KV على كتل صغيرة كترقيم الصفحات في الذاكرة. تذكر الورقة أن الأنظمة السابقة استخدمت نحو 20% إلى 38% فقط من ذاكرة KV المحجوزة، بينما أهدر vLLM أقل من 4%، فتتسع طلبات أكثر.
+- أي محرك أستخدم مع 8 GB من RAM فقط؟
+- llama.cpp مباشرة أو عبر Ollama. يشغل نموذج 7B أو 8B بصيغة Q4_K_M نحو 4 إلى 5 GB ويترك مجالًا للنظام. وvLLM ليس الخيار المعتاد هنا.
+- هل يمكن تشغيل vLLM وOllama على الجهاز نفسه؟
+- نعم إذا كفت الذاكرة. استخدم منافذ مختلفة (vLLM على 8000 وOllama على 11434 افتراضيًا). ويحمّل كل محرك نسخته من النموذج.
+- هل يملك llama.cpp واجهة ويب؟
+- نعم. يتضمن llama-server محادثة في المتصفح مفعّلة افتراضيًا. شغّل `llama-server -m model.gguf` وافتح العنوان الظاهر في الطرفية، و`--no-ui` يعطّلها.
+- أي واجهة ويب أستخدم مع vLLM؟
+- لا يملك vLLM صفحة محادثة خاصة. Open WebUI خيار شائع: أضف `http://localhost:8000/v1` كاتصال متوافق مع OpenAI.
+- كيف يقارن Hugging Face TGI بـ vLLM وllama.cpp؟
+- Text Generation Inference (TGI) مكدس تقديم بلغتي Python وRust. وضعته Hugging Face في وضع الصيانة وأُرشف مستودعه، ويوصي المشروع نفسه بـ vLLM أو SGLang أو محركات محلية مثل llama.cpp.
+- Gerganov, G. (2024). **"llama.cpp GitHub."** [https://github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- الشيفرة المصدرية لمحرك الاستدلال بلغة C++ وتوثيق التكميم.
+- oobabooga. (2024). **"Text-Generation-WebUI GitHub."** [https://github.com/oobabooga/textgen](https://github.com/oobabooga/textgen) -- الشيفرة المصدرية ودليل التثبيت لـ Text-Generation-WebUI.
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- توثيق llama-server: واجهة الويب وAPI وخيارات LoRA.
+- [Red Hat Developer](https://developers.redhat.com/articles/2025/09/30/vllm-or-llamacpp-choosing-right-llm-inference-engine-your-use-case) -- Red Hat (2025): اختبار حمل لـ llama.cpp وvLLM على NVIDIA H200.
+- [vLLM-Metal](https://github.com/vllm-project/vllm-metal) -- vLLM-Metal: تشغيل vLLM على Apple Silicon.
+- [vLLM GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf/) -- توثيق vLLM: دعم GGUF (إضافة تجريبية).
+- [Text Generation Inference](https://github.com/huggingface/text-generation-inference) -- Text Generation Inference: إشعار الصيانة والمستودع المؤرشف.
+- [TextGen releases](https://github.com/oobabooga/textgen/releases) -- إصدارات TextGen.
+- llama.cpp لمستخدم واحد، وvLLM للطلبات المتزامنة، وText-Generation-WebUI للتجارب وتدريب LoRA.
+- محرك C/C++ مع خادم وواجهة ويب. CPU وكثير من وحدات GPU. صيغة GGUF. يعتمد عليه Ollama. لمستخدم واحد.
+- محرك تقديم Python مع continuous batching وPagedAttention. CUDA وROCm وIntel وCPU وMac عبر إضافة. لواجهات API.
+- تطبيق ويب بعدة محركات. GGUF وsafetensors وEXL3 وتدريب LoRA. للتجارب؛ بلا تحديث منذ 17 أغسطس 2026.
+- هل يمكنني تبديل المحرك دون تغيير النموذج؟
+- النموذج نعم، أما الملف فغالبًا لا. يستخدم llama.cpp صيغة GGUF، ويحمّل vLLM أساسًا ملفات safetensors من Hugging Face، ودعمه لـ GGUF إضافة تجريبية. يقرأ TextGen صيغة GGUF، وsafetensors بالتثبيت الكامل.
+- ما المحرك المناسب لأجهزة Mac؟
+- لمستخدم واحد يكون llama.cpp (مباشرة أو عبر Ollama) الأبسط ويستخدم Apple Metal. ويمكن لـ vLLM استخدام GPU عبر vLLM-Metal (macOS 15 أو أحدث) عند تعدد الطلبات. ولدى TextGen نسخ لنظام macOS.
+- لا. يعتمد Ollama على llama.cpp. أما vLLM فمشروع مفتوح المصدر مستقل بدأ في UC Berkeley لخدمة طلبات كثيرة.
+- نعم، توجد نسخ لـ CPU، لكنه مصمم أساسًا للمسرّعات. على جهاز بلا GPU يكون llama.cpp غالبًا أكثر عملية.
+- هل يصلح Text-Generation-WebUI للإنتاج؟
+- هو مصمم للمستخدم الواحد والتجارب، ولم يُحدَّث مستودعه منذ 17 أغسطس 2026. لواجهة API مشتركة استخدم محرك تقديم مثل vLLM أو SGLang.
+- هو طريقة vLLM في تخزين ذاكرة KV على كتل صغيرة كترقيم الصفحات في الذاكرة. تذكر الورقة أن الأنظمة السابقة استخدمت نحو 20% إلى 38% فقط من ذاكرة KV المحجوزة، بينما أهدر vLLM أقل من 4%، فتتسع طلبات أكثر.
+- أي محرك أستخدم مع 8 GB من RAM فقط؟
+- llama.cpp مباشرة أو عبر Ollama. يشغل نموذج 7B أو 8B بصيغة Q4_K_M نحو 4 إلى 5 GB ويترك مجالًا للنظام. وvLLM ليس الخيار المعتاد هنا.
+- هل يمكن تشغيل vLLM وOllama على الجهاز نفسه؟
+- نعم إذا كفت الذاكرة. استخدم منافذ مختلفة (vLLM على 8000 وOllama على 11434 افتراضيًا). ويحمّل كل محرك نسخته من النموذج.
+- هل يملك llama.cpp واجهة ويب؟
+- نعم. يتضمن llama-server محادثة في المتصفح مفعّلة افتراضيًا. شغّل `llama-server -m model.gguf` وافتح العنوان الظاهر في الطرفية، و`--no-ui` يعطّلها.
+- أي واجهة ويب أستخدم مع vLLM؟
+- لا يملك vLLM صفحة محادثة خاصة. Open WebUI خيار شائع: أضف `http://localhost:8000/v1` كاتصال متوافق مع OpenAI.
+- كيف يقارن Hugging Face TGI بـ vLLM وllama.cpp؟
+- Text Generation Inference (TGI) مكدس تقديم بلغتي Python وRust. وضعته Hugging Face في وضع الصيانة وأُرشف مستودعه، ويوصي المشروع نفسه بـ vLLM أو SGLang أو محركات محلية مثل llama.cpp.
+- Text-Generation-WebUI (agora TextGen), vLLM e llama.cpp executam LLMs no seu próprio hardware, mas para tarefas diferentes. O llama.cpp é um motor enxuto em C/C++ com servidor próprio e chat no navegador, e o Ollama se baseia nele. O vLLM é um motor de serving para muitas requisições simultâneas. O 
+- **Escolha o llama.cpp para um usuário em notebook, Mac ou CPU, o vLLM para uma API com muitos usuários ao mesmo tempo e o Text-Generation-WebUI (TextGen) para experimentar e treinar LoRA. O llama.cpp tem interface web própria; o vLLM não tem, então você conecta uma, como o Open WebUI.**
+- A apresentação abaixo aborda: comparação de recursos de llama.cpp, vLLM e Text-Generation-WebUI, resultados de vazão publicados, guia para um ou vários usuários, treino de LoRA e proteção de dados. Baixe o PDF como cartão de referência.
+- Escolha do motor por região
+- #inference-engine-choice-by-region
+- O llama.cpp é o motor portátil para um usuário em hardware modesto, o vLLM é feito para muitas requisições simultâneas e o Text-Generation-WebUI (TextGen) serve para experimentos e treino de LoRA -- escolha pelo número de usuários e pelo hardware.
+- Os três executam modelos de IA no seu computador ou servidor. O llama.cpp é o pequeno motor em que o Ollama se baseia e também abre uma página de chat no navegador. O vLLM é configurado quando muitas pessoas ou programas enviam requisições ao mesmo tempo. O TextGen é a bancada com menus para testar 
+- Um motor de inferência carrega um arquivo de modelo e gera tokens. A interface de chat ou a API ficam por cima.
+- **llama.cpp** = motor C/C++ para CPU, Apple Silicon e muitas GPUs, com servidor e chat web. Ideal para: um usuário.
+- **vLLM** = motor de serving em Python com batching contínuo e PagedAttention. Ideal para: APIs com muitas requisições.
+- **Text-Generation-WebUI (TextGen)** = aplicativo com interface web, vários backends e treino de LoRA. Ideal para: experimentos.
+- A PromptQuorum não mediu esses três motores. Os números de velocidade vêm de um teste publicado pela Red Hat.
+- Text-Generation-WebUI (TextGen): sem atualização no repositório desde 17 de agosto de 2026 (última versão v4.9, de 20 de maio de 2026). O projeto pode não estar mais sendo mantido; verifique antes de depender dele.
+- O llama.cpp traz uma ferramenta de linha de comando e um servidor com chat web. O vLLM é motor e servidor de API sem página de chat. O TextGen é um aplicativo web que pode usar o llama.cpp e outros backends.
+- Motor e servidor em C/C++
+- Motor de serving em Python
+- Aplicativo com interface web
+- CPU, CUDA, Metal, Vulkan, ROCm, SYCL
+- CUDA, ROCm, Intel XPU, CPU; Mac via vLLM-Metal
+- CUDA, ROCm, Vulkan, CPU, macOS
+- Suportado, pensado para aceleradores
+- Muitos usuários ao mesmo tempo
+- Batching contínuo, slots paralelos
+- Batching contínuo + PagedAttention
+- Não (conectar Open WebUI)
+- safetensors, AWQ, GPTQ; GGUF via plugin
+- pip install; exige configurar GPU
+- Versão portátil ou instalação completa
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- [Text-Gen-WebUI](https://github.com/oobabooga/textgen)
+- /images/inference-engine-feature-comparison-pt.svg
+- Comparação: llama.cpp (motor C/C++ com interface web, GGUF), vLLM (motor de serving em Python, safetensors, requisições simultâneas) e Text-Generation-WebUI (app web, vários backends, LoRA).
+- **O llama.cpp é um motor em C/C++ que executa LLMs em CPU e em muitas GPUs.** Licença MIT; a versão 1.1.1 saiu em 4 de dezembro de 2026.
+- **O que o llama.cpp oferece:**
+- - **Interface web embutida**: `llama-server -m model.gguf` (ou `llama serve`) inicia o servidor e um chat no navegador. `--no-ui` desativa o chat.
+- - **APIs**: endpoints compatíveis com OpenAI e Anthropic para os clientes que você já usa.
+- - **Modelos GGUF**: arquivos quantizados; um modelo 70B em 4 bits ocupa cerca de 40 GB.
+- - **Muitos backends**: CPU, NVIDIA CUDA, Apple Metal, Vulkan, AMD ROCm e Intel SYCL.
+- - **Recursos de servidor**: batching contínuo, slots paralelos, adaptadores LoRA e vários modelos.
+- O Ollama se baseia no llama.cpp (no Apple Silicon há também um motor MLX). Você não precisa do Ollama: o projeto oferece binários e instaladores.
+- **O vLLM é um motor em Python com servidor de API para alta vazão.** Licença Apache 2.0; a versão 0.35.0 saiu em 8 de dezembro de 2026.
+- **Por que equipes o usam para servir modelos:**
+- - **PagedAttention**: gerencia o cache KV em blocos. O artigo do vLLM relata de 2 a 4 vezes mais vazão que sistemas anteriores, com latência parecida.
+- - **Batching contínuo**: novas requisições entram no lote em execução.
+- - **Multi-GPU**: o paralelismo de tensores divide um modelo grande entre várias GPUs.
+- - **Modelos do Hugging Face**: checkpoints safetensors, além de AWQ, GPTQ e outros. GGUF exige um plugin separado e experimental.
+- O vLLM roda em NVIDIA, AMD ROCm, Intel XPU e CPU. No Apple Silicon, o plugin vLLM-Metal (macOS 15 ou mais recente) usa a GPU do Mac. O SGLang é outro motor de serving; o Hugging Face Text Generation Inference (TGI) está em manutenção e arquivado.
+- **O Text-Generation-WebUI (também oobabooga, renomeado TextGen) é um aplicativo com interface web para executar e testar modelos locais.** Licença AGPL-3.0.
+- **Nome:** o repositório agora fica em `github.com/oobabooga/textgen`; o endereço antigo redireciona.
+- **Situação de manutenção:** última versão v4.9 (20 de maio de 2026), última atualização do repositório em 17 de agosto de 2026.
+- **O que o TextGen oferece:**
+- - **Versões portáteis** para Linux, Windows e macOS: baixar, descompactar e iniciar. Executam modelos GGUF.
+- - **Backends**: llama.cpp, ik_llama.cpp, Transformers, ExLlamaV3 e TensorRT-LLM (alguns só na instalação completa).
+- - **Treino de LoRA** na interface (instalação completa).
+- - **APIs** compatíveis com OpenAI e Anthropic, chamada de ferramentas e servidores MCP.
+- - **Extensões**: texto para voz, entrada por voz e outras.
+- O TextGen é voltado a um usuário e a experimentos, não a serving em grande escala.
+- **Com uma única requisição, vLLM e llama.cpp geram em ritmo parecido; com muitas, o vLLM abre grande vantagem.** Fonte: um teste da Red Hat publicado em 2025 (Llama 3.1 8B em 16 bits, uma NVIDIA H200, de 1 a 64 usuários). A PromptQuorum não o reproduziu, e o TextGen não foi testado.
+- 64 usuários: tokens de saída/s
+- Mais de 44 vezes o llama.cpp
+- 64 usuários: requisições/s
+- Mais de 35 vezes o llama.cpp
+- Espera pelo primeiro token sob carga
+- Intervalo entre tokens em carga alta
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- /images/inference-engine-performance-benchmarks-pt.svg
+- Teste da Red Hat em uma NVIDIA H200: velocidade parecida com um usuário; com 64, o vLLM gerou mais de 44 vezes mais tokens de saída por segundo. O llama.cpp manteve intervalos menores entre tokens.
+- **Para uma API usada por muitas pessoas ou programas ao mesmo tempo, comece com o vLLM** (o SGLang é a principal alternativa). Para um ou poucos usuários, o llama.cpp é mais simples.
+- Escolha pela sua limitação:
+- - **Muitas requisições em GPU de servidor ou workstation**: vLLM.
+- - **Só CPU, GPU pequena ou um Mac pessoal**: llama.cpp, direto ou via Ollama.
+- - **Várias pessoas em um Mac**: compare llama.cpp e vLLM-Metal com o seu modelo.
+- - **Testar formatos e backends**: TextGen. O vLLM espera checkpoints do Hugging Face.
+- **llama.cpp (direto ou via Ollama):** um usuário, CPU, Apple Silicon ou GPU pequena, chat sem software extra.
+- **vLLM:** uma API com muitas requisições simultâneas em um acelerador compatível.
+- **Text-Generation-WebUI (TextGen):** treinar LoRA, comparar backends ou mudar a amostragem avançada.
+- /images/inference-engine-when-to-use-pt.svg
+- Guia de decisão: llama.cpp para um usuário em CPU, Mac ou GPU pequena; vLLM para APIs com muitas requisições; Text-Generation-WebUI para LoRA e experimentos.
+- inference-engine-choice-by-region
+- Escolha do motor por região
+- **Os três motores podem rodar inteiramente no seu hardware. Isso ajuda na proteção de dados, mas não torna uma implantação conforme por si só. Informação geral, não aconselhamento jurídico.**
+- **Brasil / LGPD e UE / GDPR:** prompts processados nos seus servidores não são enviados a um provedor de modelo na nuvem. Base legal, controle de acesso e regras de exclusão continuam necessários. vLLM e llama-server (com `--metrics`) expõem métricas Prometheus, que não são um log de auditoria. Exem
+- **Japão:** METI e MIC publicam as AI Guidelines for Business, uma orientação voluntária. Registrar modelo, versão do motor e hardware facilita revisões internas. Exemplo: `vllm serve Qwen/Qwen3-8B`
+- **China:** a Lei de Segurança de Dados (数据安全法) define obrigações por categoria de dados. A necessidade de manter dados no local depende do setor e da classificação: consulte um advogado.
+- **Tratar Ollama e llama.cpp como rivais.** O Ollama se baseia no llama.cpp. A escolha real é entre ferramenta pessoal e motor de serving como o vLLM.
+- **Instalar o Open WebUI só para ter chat com o llama.cpp.** O llama-server já tem um. O Open WebUI compensa para contas, bases de conhecimento compartilhadas ou vários provedores.
+- **Usar vLLM para um único usuário em GPU pequena.** A força dele é o batching; com uma requisição o ganho é pequeno e a configuração pesa mais.
+- **Comparar motores com quantizações diferentes.** Um GGUF de 4 bits contra um modelo de 16 bits mede tanto o formato quanto o motor.
+- **Esperar treino na versão portátil do TextGen.** LoRA, ExLlamaV3 e Transformers exigem a instalação completa.
+- Posso trocar de motor sem trocar de modelo?
+- O modelo sim, mas muitas vezes não o arquivo. O llama.cpp usa GGUF. O vLLM carrega principalmente safetensors do Hugging Face; o suporte a GGUF é um plugin experimental. O TextGen lê GGUF e, na instalação completa, safetensors.
+- Qual motor é melhor para Mac?
+- Para um usuário, o llama.cpp (direto ou via Ollama) é o caminho simples e usa Apple Metal. O vLLM também pode usar a GPU com o vLLM-Metal (macOS 15 ou mais recente), útil para várias requisições. O TextGen tem versões para macOS.
+- O vLLM faz parte do Ollama?
+- Não. O Ollama se baseia no llama.cpp. O vLLM é um projeto open source separado, iniciado na UC Berkeley, para servir muitas requisições.
+- Posso usar o vLLM sem GPU?
+- Sim, há versões para CPU, mas o vLLM é pensado principalmente para aceleradores. Em uma máquina sem GPU, o llama.cpp costuma ser mais prático.
+- O Text-Generation-WebUI serve para produção?
+- Ele é voltado a um usuário e a experimentos, e o repositório não é atualizado desde 17 de agosto de 2026. Para uma API compartilhada, use um motor de serving como vLLM ou SGLang.
+- O que é Paged Attention e por que importa?
+- É como o vLLM guarda o cache KV em blocos pequenos, como a paginação de memória. Segundo o artigo, sistemas anteriores usavam só cerca de 20% a 38% da memória KV reservada; o vLLM desperdiçava menos de 4%, então cabem mais requisições.
+- Qual motor usar com apenas 8 GB de RAM?
+- llama.cpp, direto ou via Ollama. Um modelo 7B ou 8B em Q4_K_M ocupa cerca de 4 a 5 GB e deixa espaço para o sistema. O vLLM não é a escolha usual nesse caso.
+- Posso rodar vLLM e Ollama na mesma máquina?
+- Sim, se houver memória. Use portas diferentes (vLLM 8000 e Ollama 11434 por padrão). Cada motor carrega sua própria cópia do modelo.
+- O llama.cpp tem interface web?
+- Sim. O llama-server inclui um chat no navegador ativado por padrão. Rode `llama-server -m model.gguf` e abra o endereço mostrado no terminal; `--no-ui` desativa.
+- Qual interface web usar com o vLLM?
+- O vLLM não tem página de chat própria. O Open WebUI é uma escolha comum: adicione `http://localhost:8000/v1` como conexão compatível com OpenAI.
+- Como o Hugging Face TGI se compara a vLLM e llama.cpp?
+- O Text Generation Inference (TGI) é uma pilha de serving em Python e Rust. O Hugging Face o colocou em manutenção, o repositório está arquivado e o próprio projeto recomenda vLLM, SGLang ou motores locais como o llama.cpp.
+- [Como instalar o Ollama](/pt/local-llms/how-to-install-ollama) -- Configure o wrapper de llama.cpp.
+- [Ollama vs LM Studio](/pt/local-llms/ollama-vs-lm-studio) -- Compare as duas interfaces.
+- [API local compatível com OpenAI](/pt/local-llms/local-llm-openai-compatible-api) -- vLLM e Ollama oferecem essa API.
+- [LLMs locais no VS Code e Cursor](/pt/local-llms/local-llms-with-vscode-cursor) -- Conecte o motor ao editor.
+- [Melhores frontends para LLMs locais](/pt/local-llms/best-local-llm-frontends) -- Interfaces sobre os motores.
+- [Xinference: Llama, Qwen e ChatGLM localmente](/pt/local-llms/xinference-llama-qwen-chatglm-mistral) -- Implante modelos abertos.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp) -- Código-fonte e documentação do llama.cpp.
+- [vLLM](https://github.com/vllm-project/vllm) -- Código-fonte e documentação do vLLM.
+- [PagedAttention](https://arxiv.org/abs/2309.06180) -- Artigo de Kwon et al. (2023) sobre o gerenciamento de memória do vLLM.
+- [TextGen](https://github.com/oobabooga/textgen) -- Código-fonte e instalação do Text-Generation-WebUI.
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- Documentação do llama-server: interface web, API e opções de LoRA.
+- [Red Hat Developer](https://developers.redhat.com/articles/2025/09/30/vllm-or-llamacpp-choosing-right-llm-inference-engine-your-use-case) -- Red Hat (2025): teste de carga de llama.cpp e vLLM em uma NVIDIA H200.
+- [vLLM-Metal](https://github.com/vllm-project/vllm-metal) -- vLLM-Metal: vLLM no Apple Silicon.
+- [vLLM GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf/) -- Documentação do vLLM: suporte a GGUF (plugin experimental).
+- [Text Generation Inference](https://github.com/huggingface/text-generation-inference) -- Text Generation Inference: aviso de manutenção e repositório arquivado.
+- [TextGen releases](https://github.com/oobabooga/textgen/releases) -- Versões do TextGen.
+- llama.cpp para um usuário, vLLM para muitas requisições, Text-Generation-WebUI para experimentos e LoRA.
+- Motor C/C++ com servidor e interface web. CPU e muitas GPUs. Formato GGUF. O Ollama se baseia nele. Para um usuário.
+- Motor de serving em Python com batching contínuo e PagedAttention. CUDA, ROCm, Intel, CPU, Mac via plugin. Para APIs.
+- App web com vários backends. GGUF, safetensors, EXL3. LoRA. Para experimentos; sem atualização desde 17 de agosto de 2026.
+- Text-Generation-WebUI (jetzt TextGen), vLLM und llama.cpp führen LLMs auf eigener Hardware aus, aber für unterschiedliche Aufgaben. llama.cpp ist eine schlanke C/C++-Engine mit eigenem Server und Chat im Browser, und Ollama baut darauf auf. vLLM ist eine Serving-Engine für viele gleichzeitige Anfrag
+- **Wählen Sie llama.cpp für einen Nutzer auf Laptop, Mac oder CPU, vLLM für eine API mit vielen gleichzeitigen Nutzern und Text-Generation-WebUI (TextGen) zum Experimentieren und für LoRA-Training. llama.cpp bringt eine eigene Weboberfläche mit; vLLM hat keine, dafür verbinden Sie zum Beispiel Open W
+- Das Slide-Deck unten behandelt: den Funktionsvergleich von llama.cpp, vLLM und Text-Generation-WebUI, veröffentlichte Durchsatzwerte, eine Entscheidungshilfe für Einzel- und Mehrnutzerbetrieb, LoRA-Training und Datenschutzhinweise. PDF als Referenzkarte herunterladen.
+- llama.cpp ist die portable Engine für einen Nutzer auf einfacher Hardware, vLLM ist für viele gleichzeitige Anfragen gebaut, und Text-Generation-WebUI (TextGen) ist eine Anwendung für Experimente und LoRA-Training -- entscheidend sind Nutzerzahl und Hardware.
+- Alle drei führen KI-Modelle auf Ihrem eigenen Rechner oder Server aus. llama.cpp ist die kleine Engine, auf der Ollama aufbaut, und öffnet auch eine Chatseite im Browser. vLLM richten Sie ein, wenn viele Menschen oder Programme gleichzeitig Anfragen senden. TextGen ist die Werkbank mit Menüs, um Ein
+- Eine Inference-Engine lädt eine Modelldatei und erzeugt Tokens. Chatoberfläche oder API liegen darüber.
+- **llama.cpp** = C/C++-Engine für CPU, Apple Silicon und viele GPUs, mit eingebautem Server und Web-Chat. Geeignet für: einen Nutzer.
+- **vLLM** = Python-Serving-Engine mit Continuous Batching und PagedAttention. Geeignet für: APIs mit vielen gleichzeitigen Anfragen.
+- **Text-Generation-WebUI (TextGen)** = Anwendung mit Weboberfläche, mehreren Backends und LoRA-Training. Geeignet für: Experimente.
+- PromptQuorum hat die drei Engines nicht selbst gemessen. Die Geschwindigkeitswerte auf dieser Seite stammen aus einem Test von Red Hat.
+- Text-Generation-WebUI (TextGen): seit dem 17. August 2026 kein Update im Repository (letztes Release v4.9 vom 20. Mai 2026). Das Projekt wird möglicherweise nicht mehr gepflegt; prüfen Sie es, bevor Sie sich darauf verlassen.
+- llama.cpp liefert ein Kommandozeilenwerkzeug und einen Server mit Web-Chat. vLLM ist Engine und API-Server ohne Chatseite. TextGen ist eine Anwendung mit Weboberfläche, die llama.cpp und andere Backends nutzen kann.
+- CPU, CUDA, Metal, Vulkan, ROCm, SYCL
+- CUDA, ROCm, Intel XPU, CPU; Mac via vLLM-Metal
+- CUDA, ROCm, Vulkan, CPU, macOS
+- Unterstützt, vor allem für Beschleuniger gebaut
+- Viele Nutzer gleichzeitig
+- Continuous Batching, parallele Slots
+- Continuous Batching + PagedAttention
+- Nein (Open WebUI verbinden)
+- Lädt und trainiert Adapter
+- safetensors, AWQ, GPTQ; GGUF per Plugin
+- Binärdatei oder Installer
+- pip install; GPU-Setup nötig
+- Portable Download oder Vollinstallation
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- [Text-Gen-WebUI](https://github.com/oobabooga/textgen)
+- Funktionsvergleich: llama.cpp (C/C++-Engine mit eingebauter Web-UI, GGUF), vLLM (Python-Serving-Engine, safetensors, viele gleichzeitige Anfragen) und Text-Generation-WebUI (Web-App, mehrere Backends, LoRA-Training).
+- **llama.cpp ist eine C/C++-Engine, die LLMs auf CPUs und vielen GPUs ausführt.** Sie steht unter MIT-Lizenz; Version 1.1.1 erschien am 4. Dezember 2026.
+- **Das bietet llama.cpp:**
+- - **Eingebaute Web-UI**: `llama-server -m model.gguf` (oder `llama serve`) startet Server und Browser-Chat. `--no-ui` schaltet den Chat ab.
+- - **APIs**: OpenAI- und Anthropic-kompatible Endpunkte, sodass vorhandene Clients auf Ihren Rechner zeigen können.
+- - **GGUF-Modelle**: quantisierte Modelldateien; ein 70B-Modell mit 4 Bit hat ungefähr 40 GB.
+- - **Viele Backends**: CPU, NVIDIA CUDA, Apple Metal, Vulkan, AMD ROCm und Intel SYCL.
+- - **Serverfunktionen**: Continuous Batching, parallele Slots, LoRA-Adapter und Wechsel zwischen mehreren Modellen.
+- Ollama baut auf llama.cpp auf (auf Apple Silicon gibt es zusätzlich eine MLX-Engine). Für llama.cpp brauchen Sie Ollama nicht: Das Projekt bietet fertige Binärdateien und Installer an.
+- **vLLM ist eine Python-Engine mit API-Server für hohen Durchsatz.** Sie steht unter Apache 2.0; Version 0.35.0 erschien am 8. Dezember 2026.
+- **Warum Teams vLLM zum Bereitstellen nutzen:**
+- - **PagedAttention**: verwaltet den KV-Cache in Blöcken. Das vLLM-Paper berichtet über 2- bis 4-fach höheren Durchsatz als frühere Serving-Systeme bei ähnlicher Latenz.
+- - **Continuous Batching**: neue Anfragen kommen in den laufenden Batch, statt zu warten.
+- - **Multi-GPU**: Tensor-Parallelismus verteilt ein großes Modell auf mehrere GPUs.
+- - **Hugging-Face-Modelle**: lädt safetensors-Checkpoints sowie AWQ, GPTQ und andere Quantisierungen. GGUF erfordert ein separates, experimentelles Plugin.
+- vLLM läuft auf NVIDIA, AMD ROCm, Intel XPU und CPU. Auf Apple Silicon bringt das Plugin vLLM-Metal (ab macOS 15) die Engine auf die Mac-GPU. SGLang ist eine weitere Serving-Engine für dieselbe Aufgabe; Hugging Face Text Generation Inference (TGI) ist im Wartungsmodus und archiviert.
+- **Text-Generation-WebUI (auch oobabooga, umbenannt in TextGen) ist eine Anwendung mit Weboberfläche zum Ausführen und Testen lokaler Modelle.** Lizenz: AGPL-3.0.
+- **Hinweis zum Namen:** Das Repository liegt jetzt unter `github.com/oobabooga/textgen`; die alte Adresse leitet weiter.
+- **Pflegestand:** Letztes Release ist v4.9 (20. Mai 2026), letztes Update im Repository am 17. August 2026.
+- - **Portable Builds** für Linux, Windows und macOS: herunterladen, entpacken, starten. Sie führen GGUF-Modelle aus.
+- - **Backends**: llama.cpp, ik_llama.cpp, Transformers, ExLlamaV3 und TensorRT-LLM (teils nur mit Vollinstallation).
+- - **LoRA-Training** in der Oberfläche (Vollinstallation).
+- - **APIs**: OpenAI- und Anthropic-kompatible Endpunkte, Tool-Calling und MCP-Server.
+- - **Erweiterungen**: Zusätze wie Sprachausgabe und Spracheingabe.
+- TextGen richtet sich an Einzelnutzer und Experimente, nicht an großes Mehrnutzer-Serving.
+- **Bei einer einzelnen Anfrage erzeugen vLLM und llama.cpp ähnlich schnell Text; bei vielen gleichzeitigen Anfragen liegt vLLM weit vorn.** Die Werte stammen aus einem 2025 veröffentlichten Test von Red Hat (Llama 3.1 8B mit 16 Bit, eine NVIDIA H200, 1 bis 64 Nutzer). PromptQuorum hat ihn nicht nachg
+- 64 Nutzer: Ausgabe-Tokens/Sek.
+- Über das 44-Fache von llama.cpp
+- Über das 35-Fache von llama.cpp
+- Zeit bis zum ersten Token unter Last
+- Steigt stark, Anfragen warten
+- Bleibt bis 64 Nutzer niedrig
+- Abstand zwischen Tokens bei hoher Last
+- Niedriger und gleichmäßiger
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- Test von Red Hat auf einer NVIDIA H200: ähnliches Tempo bei einem Nutzer; bei 64 Nutzern erzeugte vLLM über das 44-Fache der Ausgabe-Tokens pro Sekunde. llama.cpp hielt bei hoher Last kürzere Abstände zwischen Tokens.
+- **Für eine API, die viele Menschen oder Programme gleichzeitig nutzen, beginnen Sie mit vLLM** (SGLang ist die wichtigste Alternative). Für einen oder wenige Nutzer ist llama.cpp einfacher und genügsamer.
+- Wählen Sie nach Ihrer Einschränkung:
+- - **Viele gleichzeitige Anfragen auf Rechenzentrums- oder Workstation-GPU**: vLLM.
+- - **Nur CPU, kleine GPU oder ein Mac für eine Person**: llama.cpp, direkt oder über Ollama.
+- - **Mehrere Personen an einem Mac**: llama.cpp und vLLM-Metal mit Ihrem Modell vergleichen.
+- - **Verschiedene Formate und Backends ausprobieren**: TextGen. vLLM erwartet Hugging-Face-Checkpoints.
+- **llama.cpp (direkt oder über Ollama):** ein Nutzer, CPU, Apple Silicon oder kleine GPU, Chatseite ohne Zusatzsoftware.
+- **vLLM:** API mit vielen gleichzeitigen Anfragen auf einem unterstützten Beschleuniger.
+- **Text-Generation-WebUI (TextGen):** LoRA-Adapter trainieren, Backends vergleichen oder erweiterte Sampling-Einstellungen ändern.
+- Entscheidungshilfe: llama.cpp für einen Nutzer auf CPU, Mac oder kleiner GPU; vLLM für APIs mit vielen gleichzeitigen Anfragen; Text-Generation-WebUI für LoRA-Training und Experimente.
+- **Alle drei Engines können vollständig auf eigener Hardware laufen. Das hilft beim Datenschutz, macht einen Einsatz aber nicht von selbst rechtskonform. Dies sind allgemeine Informationen, keine Rechtsberatung.**
+- **EU / DSGVO:** Prompts auf eigenen Servern werden nicht an einen Cloud-Modellanbieter gesendet. Rechtsgrundlage, Zugriffskontrolle und Löschregeln brauchen Sie weiterhin. vLLM und llama-server (mit `--metrics`) liefern Prometheus-Metriken; das sind Betriebswerte, kein Audit-Protokoll. Beispiel: `vl
+- **Japan:** METI und MIC veröffentlichen die AI Guidelines for Business als freiwillige Leitlinie. Modell, Engine-Version und Hardware zu dokumentieren erleichtert interne Prüfungen. Beispiel: `vllm serve Qwen/Qwen3-8B`
+- **China:** Das Datensicherheitsgesetz (数据安全法) regelt Pflichten nach Datenkategorie. Ob Daten im eigenen Haus bleiben müssen, hängt von Branche und Einstufung ab; klären Sie das rechtlich.
+- **Ollama und llama.cpp als Konkurrenten sehen.** Ollama baut auf llama.cpp auf. Die eigentliche Wahl liegt zwischen Einzelnutzer-Werkzeug und Serving-Engine wie vLLM.
+- **Open WebUI nur installieren, um eine Chatseite für llama.cpp zu haben.** llama-server hat bereits eine. Open WebUI lohnt bei Konten, gemeinsamen Wissensdatenbanken oder mehreren Anbietern.
+- **vLLM für einen Nutzer auf kleiner GPU einsetzen.** Seine Stärke ist das Bündeln vieler Anfragen; bei einer Anfrage gewinnen Sie wenig und haben mehr Aufwand.
+- **Engines mit unterschiedlicher Quantisierung vergleichen.** 4-Bit-GGUF in llama.cpp gegen 16-Bit-Modell in vLLM misst das Format ebenso wie die Engine.
+- **Vom portablen TextGen-Build Training erwarten.** LoRA-Training, ExLlamaV3 und Transformers brauchen die Vollinstallation.
+- Kann ich die Inference-Engine wechseln, ohne mein Modell zu ändern?
+- Das Modell können Sie behalten, die Datei oft nicht. llama.cpp nutzt GGUF. vLLM lädt vor allem Hugging-Face-safetensors; GGUF gibt es nur über ein experimentelles Plugin. TextGen liest GGUF und mit Vollinstallation auch safetensors.
+- Welche Engine eignet sich für den Mac?
+- Für einen Nutzer ist llama.cpp (direkt oder über Ollama) der einfache Weg und nutzt Apple Metal. vLLM kann über das Plugin vLLM-Metal ab macOS 15 ebenfalls die Mac-GPU nutzen, sinnvoll bei mehreren Anfragen. TextGen bietet macOS-Builds.
+- Nein. Ollama baut auf llama.cpp auf. vLLM ist ein eigenes Open-Source-Projekt, das an der UC Berkeley begann und viele Anfragen bedienen soll.
+- Ja, es gibt CPU-Builds, vLLM ist aber vor allem für Beschleuniger gebaut. Auf einem reinen CPU-Rechner ist llama.cpp meist praktischer.
+- Skaliert Text-Generation-WebUI für den Produktivbetrieb?
+- Es ist für Einzelnutzer und Experimente gebaut, und das Repository hat seit dem 17. August 2026 kein Update erhalten. Für eine gemeinsame Produktiv-API nehmen Sie eine Serving-Engine wie vLLM oder SGLang.
+- Was ist Paged Attention und warum ist das wichtig?
+- So speichert vLLM den KV-Cache in kleinen Blöcken, ähnlich dem Paging im virtuellen Speicher. Laut Paper nutzten frühere Systeme nur etwa 20 % bis 38 % des reservierten KV-Speichers für echte Tokens, vLLM verschwendete unter 4 %. So passen mehr Anfragen auf eine GPU.
+- Welche Engine nehme ich bei nur 8 GB RAM?
+- llama.cpp, direkt oder über Ollama. Ein 7B- oder 8B-Modell mit Q4_K_M belegt etwa 4 bis 5 GB, sodass Platz für das System bleibt. vLLM ist auf so einem Rechner nicht die übliche Wahl.
+- Kann ich vLLM und Ollama auf demselben Rechner betreiben?
+- Ja, wenn der Speicher reicht. Nutzen Sie verschiedene Ports (vLLM Standard 8000, Ollama Standard 11434). Jede Engine lädt ihre eigene Modellkopie, zwei geladene Modelle brauchen also Speicher für beide.
+- Hat llama.cpp eine Web-UI?
+- Ja. llama-server enthält einen Browser-Chat, der standardmäßig aktiv ist. Starten Sie `llama-server -m model.gguf` und öffnen Sie die im Terminal angezeigte Adresse; `--no-ui` schaltet ihn ab.
+- Welche Web-UI kann ich mit vLLM nutzen?
+- vLLM hat keine eigene Chatseite. Häufig wird Open WebUI genutzt: Fügen Sie `http://localhost:8000/v1` als OpenAI-kompatible Verbindung hinzu.
+- Wie verhält sich Hugging Face TGI zu vLLM und llama.cpp?
+- Text Generation Inference (TGI) ist ein Serving-Stack in Python und Rust. Hugging Face hat ihn in den Wartungsmodus versetzt, das Repository ist archiviert, und das Projekt selbst empfiehlt für neue Setups vLLM, SGLang oder lokale Engines wie llama.cpp.
+- Muss ich bei vLLM oder llama.cpp die DSGVO beachten?
+- Ja, sobald personenbezogene Daten verarbeitet werden. Selbst gehostete Inferenz schickt Prompts nicht an einen Modellanbieter, ersetzt aber weder Rechtsgrundlage noch Zugriffskontrolle und Löschkonzept. Ein Vertrag nach Art. 28 ist nötig, wenn ein Dienstleister die Daten in Ihrem Auftrag verarbeitet
+- Sind vLLM und llama.cpp für den Mittelstand geeignet?
+- Ja, je nach Last. llama.cpp (auch über Ollama) passt zu einzelnen Arbeitsplätzen und kleinen Gruppen. vLLM passt, wenn viele Mitarbeitende oder Anwendungen gleichzeitig anfragen. Testen Sie mit Ihrem Modell und Ihrer Hardware, bevor Sie sich festlegen.
+- Gerganov, G. (2024). "llama.cpp GitHub." [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- C++-Inference-Engine-Quellcode und Quantisierungs-Dokumentation.
+- oobabooga. (2024). "Text-Generation-WebUI GitHub." [github.com/oobabooga/textgen](https://github.com/oobabooga/textgen) -- Quellcode und Installationsanleitung für Text-Generation-WebUI.
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- Dokumentation zu llama-server: Web-UI, API und LoRA-Optionen.
+- [Red Hat Developer](https://developers.redhat.com/articles/2025/09/30/vllm-or-llamacpp-choosing-right-llm-inference-engine-your-use-case) -- Red Hat (2025): Lasttest von llama.cpp und vLLM auf einer NVIDIA H200.
+- [vLLM-Metal](https://github.com/vllm-project/vllm-metal) -- vLLM-Metal: vLLM auf Apple Silicon.
+- [vLLM GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf/) -- vLLM-Dokumentation: GGUF-Unterstützung (experimentelles Plugin).
+- [Text Generation Inference](https://github.com/huggingface/text-generation-inference) -- Text Generation Inference: Wartungshinweis und archiviertes Repository.
+- [TextGen releases](https://github.com/oobabooga/textgen/releases) -- TextGen-Releases.
+- llama.cpp für einen Nutzer, vLLM für viele gleichzeitige Anfragen, Text-Generation-WebUI für Experimente und LoRA-Training.
+- C/C++-Engine mit Server und eingebauter Web-UI. CPU und viele GPU-Backends. GGUF-Format. Ollama baut darauf auf. Für Einzelnutzer.
+- Python-Serving-Engine mit Continuous Batching und PagedAttention. CUDA, ROCm, Intel, CPU, Mac per Plugin. Für APIs mit vielen Nutzern.
+- App mit Web-UI und mehreren Backends. GGUF, safetensors, EXL3. LoRA-Training. Für Experimente; seit 17. August 2026 ohne Update.
+- Text-Generation-WebUI (désormais TextGen), vLLM et llama.cpp exécutent des LLM sur votre propre matériel, pour des usages différents. llama.cpp est un moteur C/C++ léger avec son serveur et son chat dans le navigateur, et Ollama s’appuie dessus. vLLM est un moteur de service pour de nombreuses requê
+- **Choisissez llama.cpp pour un seul utilisateur sur portable, Mac ou CPU, vLLM pour une API servant de nombreux utilisateurs, et Text-Generation-WebUI (TextGen) pour expérimenter et entraîner des LoRA. llama.cpp a sa propre interface web ; vLLM n’en a pas, vous en connectez une comme Open WebUI.**
+- Le diaporama ci-dessous couvre : la comparaison de llama.cpp, vLLM et Text-Generation-WebUI, des résultats de débit publiés, un guide de choix mono ou multi-utilisateur, l’entraînement LoRA et la protection des données. Téléchargez le PDF comme fiche de référence.
+- Les trois exécutent des modèles d’IA sur votre ordinateur ou votre serveur. llama.cpp est le petit moteur sur lequel Ollama s’appuie, et il ouvre aussi une page de chat dans le navigateur. vLLM se met en place quand beaucoup de personnes ou de programmes envoient des requêtes en même temps. TextGen 
+- Un moteur d’inférence charge un fichier de modèle et génère des tokens. L’interface de chat ou l’API se place au-dessus.
+- **llama.cpp** = moteur C/C++ pour CPU, Apple Silicon et de nombreux GPU, avec serveur et chat web intégrés. Pour : un utilisateur.
+- **vLLM** = moteur de service Python avec batching continu et PagedAttention. Pour : des API à requêtes simultanées.
+- **Text-Generation-WebUI (TextGen)** = application avec interface web, plusieurs backends et entraînement LoRA. Pour : les essais.
+- PromptQuorum n’a pas mesuré ces trois moteurs. Les chiffres de vitesse viennent d’un test publié par Red Hat.
+- Text-Generation-WebUI (TextGen) : aucune mise à jour du dépôt depuis le 17 août 2026 (dernière version v4.9 du 20 mai 2026). Le projet n’est peut-être plus maintenu ; vérifiez-le avant de vous y fier.
+- llama.cpp fournit un outil en ligne de commande et un serveur avec chat web. vLLM est un moteur et un serveur d’API sans page de chat. TextGen est une application web qui peut utiliser llama.cpp et d’autres backends.
+- Application avec interface web
+- CPU, CUDA, Metal, Vulkan, ROCm, SYCL
+- CUDA, ROCm, Intel XPU, CPU ; Mac via vLLM-Metal
+- CUDA, ROCm, Vulkan, CPU, macOS
+- Pris en charge, pensé pour les accélérateurs
+- Batching continu, slots parallèles
+- Batching continu + PagedAttention
+- Non (connecter Open WebUI)
+- safetensors, AWQ, GPTQ ; GGUF via plugin
+- pip install ; configuration GPU
+- Version portable ou installation complète
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- [Text-Gen-WebUI](https://github.com/oobabooga/textgen)
+- Comparaison : llama.cpp (moteur C/C++ avec interface web, GGUF), vLLM (moteur de service Python, safetensors, requêtes simultanées) et Text-Generation-WebUI (application web, plusieurs backends, LoRA).
+- **llama.cpp est un moteur C/C++ qui exécute des LLM sur CPU et sur de nombreux GPU.** Licence MIT ; la version 1.1.1 est sortie le 4 décembre 2026.
+- **Ce que fournit llama.cpp :**
+- - **Interface web intégrée** : `llama-server -m model.gguf` (ou `llama serve`) lance le serveur et un chat dans le navigateur. `--no-ui` le désactive.
+- - **API** : points d’accès compatibles OpenAI et Anthropic pour vos clients existants.
+- - **Modèles GGUF** : fichiers quantifiés ; un modèle 70B en 4 bits pèse environ 40 GB.
+- - **Nombreux backends** : CPU, NVIDIA CUDA, Apple Metal, Vulkan, AMD ROCm et Intel SYCL.
+- - **Fonctions serveur** : batching continu, slots parallèles, adaptateurs LoRA et plusieurs modèles.
+- Ollama s’appuie sur llama.cpp (avec aussi un moteur MLX sur Apple Silicon). Ollama n’est pas nécessaire : le projet propose des binaires et des installateurs.
+- **vLLM est un moteur Python avec serveur d’API pour un débit élevé.** Licence Apache 2.0 ; la version 0.35.0 est sortie le 8 décembre 2026.
+- **Pourquoi les équipes l’utilisent pour servir des modèles :**
+- - **PagedAttention** : gère le cache KV par blocs. L’article de vLLM rapporte un débit 2 à 4 fois supérieur à des systèmes antérieurs, à latence comparable.
+- - **Batching continu** : les nouvelles requêtes rejoignent le lot en cours.
+- - **Multi-GPU** : le parallélisme tensoriel répartit un grand modèle sur plusieurs GPU.
+- - **Modèles Hugging Face** : checkpoints safetensors, plus AWQ, GPTQ et autres. GGUF demande un plugin séparé et expérimental.
+- vLLM fonctionne sur NVIDIA, AMD ROCm, Intel XPU et CPU. Sur Apple Silicon, le plugin vLLM-Metal (macOS 15 ou plus) utilise le GPU du Mac. SGLang est un autre moteur de service ; Hugging Face Text Generation Inference (TGI) est en maintenance et archivé.
+- **Text-Generation-WebUI (alias oobabooga, renommé TextGen) est une application à interface web pour exécuter et tester des modèles locaux.** Licence AGPL-3.0.
+- **Nom :** le dépôt est désormais à `github.com/oobabooga/textgen` ; l’ancienne adresse redirige.
+- **État de maintenance :** dernière version v4.9 (20 mai 2026), dernière mise à jour du dépôt le 17 août 2026.
+- **Ce que propose TextGen :**
+- - **Versions portables** pour Linux, Windows et macOS : télécharger, décompresser, lancer. Elles exécutent les modèles GGUF.
+- - **Backends** : llama.cpp, ik_llama.cpp, Transformers, ExLlamaV3 et TensorRT-LLM (certains avec l’installation complète).
+- - **Entraînement LoRA** dans l’interface (installation complète).
+- - **API** compatibles OpenAI et Anthropic, appel d’outils et serveurs MCP.
+- - **Extensions** : synthèse vocale, saisie vocale, etc.
+- TextGen vise l’usage individuel et les essais, pas le service à grande échelle.
+- **Pour une seule requête, vLLM et llama.cpp génèrent à un rythme comparable ; avec de nombreuses requêtes, vLLM prend une large avance.** Source : un test Red Hat publié en 2025 (Llama 3.1 8B en 16 bits, une NVIDIA H200, 1 à 64 utilisateurs). PromptQuorum ne l’a pas reproduit et TextGen n’y figurait
+- Débit de tokens comparable
+- Débit de tokens comparable
+- 64 utilisateurs : tokens/s en sortie
+- Plus de 44 fois llama.cpp
+- 64 utilisateurs : requêtes/s
+- Plus de 35 fois llama.cpp
+- Attente du premier token en charge
+- Monte fortement (file d’attente)
+- Écart entre tokens à forte charge
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- Test Red Hat sur une NVIDIA H200 : vitesse comparable pour un utilisateur ; à 64 utilisateurs, vLLM a produit plus de 44 fois plus de tokens par seconde. llama.cpp gardait un écart entre tokens plus faible.
+- **Pour une API utilisée par beaucoup de personnes ou de programmes en même temps, commencez par vLLM** (SGLang est la principale alternative). Pour un ou quelques utilisateurs, llama.cpp est plus simple.
+- Choisissez selon votre contrainte :
+- - **Nombreuses requêtes sur GPU de serveur ou de station** : vLLM.
+- - **CPU seul, petit GPU ou Mac individuel** : llama.cpp, direct ou via Ollama.
+- - **Plusieurs personnes sur un Mac** : comparez llama.cpp et vLLM-Metal avec votre modèle.
+- - **Essayer des formats et backends** : TextGen. vLLM attend des checkpoints Hugging Face.
+- **llama.cpp (direct ou via Ollama) :** un utilisateur, CPU, Apple Silicon ou petit GPU, chat sans logiciel en plus.
+- **vLLM :** une API à nombreuses requêtes simultanées sur un accélérateur pris en charge.
+- **Text-Generation-WebUI (TextGen) :** entraîner des LoRA, comparer des backends, régler l’échantillonnage.
+- /images/inference-engine-when-to-use-fr.svg
+- Guide de choix : llama.cpp pour un utilisateur sur CPU, Mac ou petit GPU ; vLLM pour les API à requêtes simultanées ; Text-Generation-WebUI pour LoRA et essais.
+- **Les trois moteurs peuvent fonctionner entièrement sur votre matériel. Cela aide à protéger les données, sans rendre à lui seul un déploiement conforme. Information générale, pas un conseil juridique.**
+- **UE / RGPD :** les prompts traités sur vos serveurs ne sont pas envoyés à un fournisseur de modèle cloud. Base légale, contrôle d’accès et règles d’effacement restent nécessaires. vLLM et llama-server (avec `--metrics`) exposent des métriques Prometheus, qui ne sont pas un journal d’audit. Exemple 
+- **Japon :** METI et MIC publient les AI Guidelines for Business, des orientations volontaires. Noter modèle, version du moteur et matériel facilite les revues internes. Exemple : `vllm serve Qwen/Qwen3-8B`
+- **Chine :** la loi sur la sécurité des données (数据安全法) fixe des obligations par catégorie de données. L’obligation de rester sur site dépend du secteur et du classement : consultez un juriste.
+- **Opposer Ollama et llama.cpp.** Ollama s’appuie sur llama.cpp. Le vrai choix est entre outil individuel et moteur de service comme vLLM.
+- **Installer Open WebUI seulement pour avoir un chat avec llama.cpp.** llama-server en a un. Open WebUI sert pour les comptes, bases de connaissances partagées ou plusieurs fournisseurs.
+- **Utiliser vLLM pour un seul utilisateur sur petit GPU.** Sa force est le batching ; avec une requête, le gain est faible et la mise en place plus lourde.
+- **Comparer des moteurs avec des quantifications différentes.** Un GGUF 4 bits contre un modèle 16 bits mesure autant le format que le moteur.
+- **Attendre l’entraînement de la version portable de TextGen.** LoRA, ExLlamaV3 et Transformers exigent l’installation complète.
+- Puis-je changer de moteur sans changer de modèle ?
+- Le modèle oui, souvent pas le fichier. llama.cpp utilise GGUF. vLLM charge surtout des safetensors Hugging Face ; son support GGUF est un plugin expérimental. TextGen lit GGUF, et safetensors avec l’installation complète.
+- Quel moteur pour un Mac ?
+- Pour un utilisateur, llama.cpp (direct ou via Ollama) est le plus simple et utilise Apple Metal. vLLM peut aussi utiliser le GPU via vLLM-Metal (macOS 15 ou plus), utile pour plusieurs requêtes. TextGen propose des versions macOS.
+- Non. Ollama s’appuie sur llama.cpp. vLLM est un projet open source distinct, né à l’UC Berkeley, destiné à servir de nombreuses requêtes.
+- Oui, des versions CPU existent, mais vLLM est surtout conçu pour les accélérateurs. Sur une machine sans GPU, llama.cpp est généralement plus pratique.
+- Text-Generation-WebUI convient-il à la production ?
+- Il vise l’usage individuel et les essais, et son dépôt n’a pas été mis à jour depuis le 17 août 2026. Pour une API partagée, prenez un moteur de service comme vLLM ou SGLang.
+- Qu’est-ce que Paged Attention et pourquoi est-ce important ?
+- vLLM stocke le cache KV en petits blocs, comme la pagination mémoire. Selon l’article, les systèmes antérieurs n’utilisaient qu’environ 20 % à 38 % de la mémoire KV réservée, vLLM en gaspillait moins de 4 %. Plus de requêtes tiennent sur un GPU.
+- Quel moteur avec seulement 8 GB de RAM ?
+- llama.cpp, direct ou via Ollama. Un modèle 7B ou 8B en Q4_K_M prend environ 4 à 5 GB et laisse de la place au système. vLLM n’est pas le choix habituel ici.
+- Puis-je faire tourner vLLM et Ollama sur la même machine ?
+- Oui si la mémoire suffit. Utilisez des ports différents (vLLM 8000, Ollama 11434 par défaut). Chaque moteur charge sa propre copie du modèle.
+- llama.cpp a-t-il une interface web ?
+- Oui. llama-server inclut un chat navigateur activé par défaut. Lancez `llama-server -m model.gguf` et ouvrez l’adresse affichée ; `--no-ui` le désactive.
+- Quelle interface web utiliser avec vLLM ?
+- vLLM n’a pas de page de chat. Open WebUI est un choix courant : ajoutez `http://localhost:8000/v1` comme connexion compatible OpenAI.
+- Comment Hugging Face TGI se compare-t-il à vLLM et llama.cpp ?
+- Text Generation Inference (TGI) est une pile de service en Python et Rust. Hugging Face l’a placé en maintenance, le dépôt est archivé et le projet recommande vLLM, SGLang ou des moteurs locaux comme llama.cpp.
+- Gerganov, G. (2024). "llama.cpp GitHub." [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- Code source du moteur d\'inférence C++ et documentation de quantification.
+- oobabooga. (2024). "Text-Generation-WebUI GitHub." [github.com/oobabooga/textgen](https://github.com/oobabooga/textgen) -- Code source et guide d\'installation pour Text-Generation-WebUI.
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- Documentation llama-server : interface web, API et options LoRA.
+- [Red Hat Developer](https://developers.redhat.com/articles/2025/09/30/vllm-or-llamacpp-choosing-right-llm-inference-engine-your-use-case) -- Red Hat (2025) : test de charge llama.cpp et vLLM sur une NVIDIA H200.
+- [vLLM-Metal](https://github.com/vllm-project/vllm-metal) -- vLLM-Metal : vLLM sur Apple Silicon.
+- [vLLM GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf/) -- Documentation vLLM : support GGUF (plugin expérimental).
+- [Text Generation Inference](https://github.com/huggingface/text-generation-inference) -- Text Generation Inference : avis de maintenance, dépôt archivé.
+- [TextGen releases](https://github.com/oobabooga/textgen/releases) -- Versions de TextGen.
+- llama.cpp pour un utilisateur, vLLM pour des requêtes simultanées, Text-Generation-WebUI pour les essais et LoRA.
+- Moteur C/C++ avec serveur et interface web. CPU et nombreux GPU. Format GGUF. Ollama s’appuie dessus. Usage individuel.
+- Moteur de service Python, batching continu et PagedAttention. CUDA, ROCm, Intel, CPU, Mac via plugin. Pour des API.
+- Application web à plusieurs backends. GGUF, safetensors, EXL3. LoRA. Pour les essais ; sans mise à jour depuis le 17 août 2026.
+- Puis-je changer de moteur sans changer de modèle ?
+- Le modèle oui, souvent pas le fichier. llama.cpp utilise GGUF. vLLM charge surtout des safetensors Hugging Face ; son support GGUF est un plugin expérimental. TextGen lit GGUF, et safetensors avec l’installation complète.
+- Quel moteur pour un Mac ?
+- Pour un utilisateur, llama.cpp (direct ou via Ollama) est le plus simple et utilise Apple Metal. vLLM peut aussi utiliser le GPU via vLLM-Metal (macOS 15 ou plus), utile pour plusieurs requêtes. TextGen propose des versions macOS.
+- Non. Ollama s’appuie sur llama.cpp. vLLM est un projet open source distinct, né à l’UC Berkeley, destiné à servir de nombreuses requêtes.
+- Oui, des versions CPU existent, mais vLLM est surtout conçu pour les accélérateurs. Sur une machine sans GPU, llama.cpp est généralement plus pratique.
+- Text-Generation-WebUI convient-il à la production ?
+- Il vise l’usage individuel et les essais, et son dépôt n’a pas été mis à jour depuis le 17 août 2026. Pour une API partagée, prenez un moteur de service comme vLLM ou SGLang.
+- Qu’est-ce que Paged Attention et pourquoi est-ce important ?
+- vLLM stocke le cache KV en petits blocs, comme la pagination mémoire. Selon l’article, les systèmes antérieurs n’utilisaient qu’environ 20 % à 38 % de la mémoire KV réservée, vLLM en gaspillait moins de 4 %. Plus de requêtes tiennent sur un GPU.
+- Quel moteur avec seulement 8 GB de RAM ?
+- llama.cpp, direct ou via Ollama. Un modèle 7B ou 8B en Q4_K_M prend environ 4 à 5 GB et laisse de la place au système. vLLM n’est pas le choix habituel ici.
+- Puis-je faire tourner vLLM et Ollama sur la même machine ?
+- Oui si la mémoire suffit. Utilisez des ports différents (vLLM 8000, Ollama 11434 par défaut). Chaque moteur charge sa propre copie du modèle.
+- llama.cpp a-t-il une interface web ?
+- Oui. llama-server inclut un chat navigateur activé par défaut. Lancez `llama-server -m model.gguf` et ouvrez l’adresse affichée ; `--no-ui` le désactive.
+- Quelle interface web utiliser avec vLLM ?
+- vLLM n’a pas de page de chat. Open WebUI est un choix courant : ajoutez `http://localhost:8000/v1` comme connexion compatible OpenAI.
+- Comment Hugging Face TGI se compare-t-il à vLLM et llama.cpp ?
+- Text Generation Inference (TGI) est une pile de service en Python et Rust. Hugging Face l’a placé en maintenance, le dépôt est archivé et le projet recommande vLLM, SGLang ou des moteurs locaux comme llama.cpp.
+- Text-Generation-WebUI（現在の名称はTextGen）、vLLM、llama.cppはいずれも自分のハードウェアでLLMを動かしますが、用途が異なります。llama.cppは独自のサーバーとブラウザチャットを備えた軽量なC/C++エンジンで、Ollamaはこれを基盤にしています。vLLMは多数の同時リクエストをさばく配信エンジンです。TextGenはモデルの試用とLoRAアダプターの学習ができるWeb UI付きアプリです。
+- **ノートPC、Mac、CPUで一人で使うならllama.cpp、多数のユーザーに同時にAPIを提供するならvLLM、実験やLoRA学習にはText-Generation-WebUI（TextGen）が向いています。llama.cppには独自のWeb UIがありますが、vLLMにはないため、Open WebUIなどを接続します。**
+- 以下のスライドは、llama.cpp、vLLM、Text-Generation-WebUIの機能比較、公開されたスループット結果、一人・多人数向けの選び方、LoRA学習、データ保護の注意点を扱います。PDFは参照カードとしてダウンロードできます。
+- llama.cppは控えめなハードウェアで一人が使う携帯性の高いエンジン、vLLMは多数の同時リクエスト向け、Text-Generation-WebUI（TextGen）は実験とLoRA学習向けのアプリです。利用人数とハードウェアで選びます。
+- 3つとも、自分のパソコンやサーバーでAIモデルを動かします。llama.cppはOllamaの土台になっている小さなエンジンで、ブラウザのチャット画面も開けます。vLLMは、多くの人やプログラムが同時にリクエストを送る場合に使います。TextGenは、設定を試すためのメニューがそろった作業台です。
+- 推論エンジンはモデルファイルを読み込み、トークンを生成します。チャット画面やAPIはその上に載ります。
+- **llama.cpp**：CPU、Apple Silicon、多くのGPUに対応するC/C++エンジン。サーバーとWebチャットを内蔵。一人で使う場合向け。
+- **vLLM**：continuous batchingとPagedAttentionを備えたPython製の配信エンジン。同時リクエストの多いAPI向け。
+- **Text-Generation-WebUI（TextGen）**：Web UI、複数のバックエンド、LoRA学習を備えたアプリ。実験向け。
+- PromptQuorumはこの3つを自ら計測していません。速度の数値はRed Hatが公開したテストによるものです。
+- Text-Generation-WebUI（TextGen）：2026年8月17日以降、リポジトリの更新がありません（最新リリースは2026年5月20日のv4.9）。メンテナンスされていない可能性があるため、利用前にプロジェクトの状況を確認してください。
+- llama.cppにはコマンドラインツールと、Webチャット付きのサーバーがあります。vLLMはチャット画面を持たないエンジン兼APIサーバーです。TextGenはllama.cppなどのバックエンドを使えるWeb UIアプリです。
+- CPU、CUDA、Metal、Vulkan、ROCm、SYCL
+- CUDA、ROCm、Intel XPU、CPU。MacはvLLM-Metal
+- CUDA、ROCm、Vulkan、CPU、macOS
+- continuous batching、並列スロット
+- continuous batching + PagedAttention
+- safetensors、AWQ、GPTQ。GGUFはプラグイン
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- [Text-Gen-WebUI](https://github.com/oobabooga/textgen)
+- /images/inference-engine-feature-comparison-ja.svg
+- 機能比較：llama.cpp（Web UI内蔵のC/C++エンジン、GGUF）、vLLM（Python製配信エンジン、safetensors、同時リクエスト）、Text-Generation-WebUI（Webアプリ、複数バックエンド、LoRA学習）。
+- **llama.cppは、CPUや多くのGPUでLLMを動かすC/C++エンジンです。** MITライセンスで、バージョン1.1.1は2026年12月4日に公開されました。
+- - **内蔵Web UI**：`llama-server -m model.gguf`（または `llama serve`）でサーバーとブラウザチャットが起動します。`--no-ui` で無効にできます。
+- - **API**：OpenAI互換とAnthropic互換のエンドポイントがあり、既存のクライアントを接続できます。
+- - **GGUFモデル**：量子化されたモデルファイル。70Bモデルの4ビット版は約40 GBです。
+- - **多くのバックエンド**：CPU、NVIDIA CUDA、Apple Metal、Vulkan、AMD ROCm、Intel SYCL。
+- - **サーバー機能**：continuous batching、並列スロット、LoRAアダプター、複数モデルの切り替え。
+- Ollamaはllama.cppを基盤にしています（Apple SiliconではMLXエンジンもあります）。llama.cppの利用にOllamaは不要で、公式のバイナリやインストーラーがあります。
+- **vLLMは高スループットを目指すPython製のエンジン兼APIサーバーです。** Apache 2.0ライセンスで、バージョン0.35.0は2026年12月8日に公開されました。
+- - **PagedAttention**：KVキャッシュをブロック単位で管理します。vLLMの論文では、同程度のレイテンシで従来の配信システムより2〜4倍のスループットが報告されています。
+- - **continuous batching**：新しいリクエストが実行中のバッチに加わります。
+- - **マルチGPU**：テンソル並列で大きなモデルを複数のGPUに分割します。
+- - **Hugging Faceモデル**：safetensorsのほかAWQ、GPTQなどに対応します。GGUFは別の実験的プラグインが必要です。
+- vLLMはNVIDIA、AMD ROCm、Intel XPU、CPUで動作します。Apple SiliconではvLLM-Metalプラグイン（macOS 15以降）でMacのGPUを使えます。SGLangも同じ用途の配信エンジンです。Hugging FaceのText Generation Inference（TGI）はメンテナンスモードで、アーカイブされています。
+- **Text-Generation-WebUI（oobaboogaとも呼ばれ、TextGenに改称）は、ローカルモデルを実行・テストするWeb UIアプリです。** ライセンスはAGPL-3.0です。
+- **名称について：** リポジトリは `github.com/oobabooga/textgen` に移り、旧アドレスは転送されます。
+- **メンテナンス状況：** 最新リリースはv4.9（2026年5月20日）、リポジトリの最終更新は2026年8月17日です。
+- - **ポータブル版**（Linux、Windows、macOS）：ダウンロードして展開し、起動するだけです。GGUFモデルを実行します。
+- - **バックエンド**：llama.cpp、ik_llama.cpp、Transformers、ExLlamaV3、TensorRT-LLM（一部は完全インストールが必要）。
+- - **LoRA学習**：画面上で実行できます（完全インストール）。
+- - **API**：OpenAI互換とAnthropic互換、ツール呼び出し、MCPサーバーに対応。
+- TextGenは個人利用と実験向けで、大規模な多人数向け配信を目的としたものではありません。
+- **リクエストが1件ならvLLMとllama.cppの生成速度は同程度で、同時リクエストが多いとvLLMが大きく上回ります。** 出典はRed Hatが2025年に公開したテストです（16ビットのLlama 3.1 8B、NVIDIA H200 1基、1〜64ユーザー）。PromptQuorumは再現しておらず、TextGenは対象外です。
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- /images/inference-engine-performance-benchmarks-ja.svg
+- Red HatのNVIDIA H200でのテスト：1ユーザーでは同程度、64ユーザーではvLLMの出力トークン/秒がllama.cppの44倍超。高負荷時のトークン間隔はllama.cppが短めでした。
+- **多くの人やプログラムが同時に使うAPIなら、まずvLLMを検討します**（主な代替はSGLang）。一人または少人数ならllama.cppのほうが簡単です。
+- - **サーバーやワークステーションのGPUで同時リクエストが多い**：vLLM。
+- - **CPUのみ、小さいGPU、一人で使うMac**：llama.cpp（直接またはOllama経由）。
+- - **1台のMacを複数人で使う**：自分のモデルでllama.cppとvLLM-Metalを比較します。
+- - **形式やバックエンドを試す**：TextGen。vLLMはHugging Face形式を前提とします。
+- **llama.cpp（直接またはOllama経由）：** 一人利用、CPU・Apple Silicon・小さいGPU、追加ソフトなしのチャット。
+- **vLLM：** 対応アクセラレータで、同時リクエストの多いAPI。
+- **Text-Generation-WebUI（TextGen）：** LoRA学習、バックエンド比較、詳細な生成設定の調整。
+- /images/inference-engine-when-to-use-ja.svg
+- 選び方：CPU・Mac・小型GPUで一人ならllama.cpp、同時リクエストの多いAPIはvLLM、LoRA学習と実験はText-Generation-WebUI。
+- **3つのエンジンはいずれも自社ハードウェアだけで動作できます。データ保護に役立ちますが、それだけで法令順守になるわけではありません。一般的な情報であり、法的助言ではありません。**
+- **日本：** 経済産業省と総務省は「AI事業者ガイドライン」を公開しています。これは任意の指針です。モデル、エンジンのバージョン、ハードウェアを記録すると社内確認が楽になります。例：`vllm serve Qwen/Qwen3-8B`
+- **EU / GDPR：** 自社サーバーで処理するプロンプトはクラウドのモデル事業者に送られませんが、法的根拠、アクセス制御、削除ルールは引き続き必要です。vLLMとllama-server（`--metrics`指定時）のPrometheusメトリクスは運用指標で、監査ログではありません。例：`vllm serve mistralai/Mistral-7B-Instruct-v0.3`
+- **中国：** データ安全法（数据安全法）はデータの区分ごとに義務を定めています。社内に保管する必要があるかは業種と区分によるため、専門家に確認してください。
+- **Ollamaとllama.cppを競合と考える。** Ollamaはllama.cppを基盤にしています。実際の選択は、個人向けツールかvLLMのような配信エンジンかです。
+- **llama.cppでチャットするためだけにOpen WebUIを入れる。** llama-serverに画面があります。アカウント、共有ナレッジ、複数プロバイダーが必要なときに追加します。
+- **小さいGPUで一人のためにvLLMを使う。** 強みは多数のリクエストのバッチ処理で、1件では効果が小さく設定の手間が増えます。
+- **量子化が違う状態でエンジンを比較する。** 4ビットGGUFと16ビットモデルの比較は、エンジンだけでなく形式も測っています。
+- **TextGenのポータブル版で学習しようとする。** LoRA学習、ExLlamaV3、Transformersには完全インストールが必要です。
+- モデルを変えずに推論エンジンを切り替えられますか？
+- モデルは同じでも、ファイルは違うことが多いです。llama.cppはGGUF、vLLMは主にHugging Faceのsafetensorsを読み込み、GGUF対応は実験的なプラグインです。TextGenはGGUF、完全インストールならsafetensorsも読めます。
+- 一人で使うなら、Apple Metalを使うllama.cpp（直接またはOllama経由）が簡単です。vLLMもvLLM-Metal（macOS 15以降）でGPUを使え、複数リクエストに向きます。TextGenにはmacOS版があります。
+- いいえ。Ollamaはllama.cppを基盤にしています。vLLMはUCバークレーで始まった別のオープンソースプロジェクトで、多数のリクエストの配信が目的です。
+- CPU版はありますが、vLLMは主にアクセラレータ向けです。GPUのないマシンではllama.cppのほうが実用的なことが多いです。
+- Text-Generation-WebUIは本番運用に使えますか？
+- 個人利用と実験向けで、リポジトリは2026年8月17日以降更新されていません。共有APIにはvLLMやSGLangなどの配信エンジンを使ってください。
+- Paged Attentionとは何で、なぜ重要ですか？
+- vLLMがKVキャッシュを小さなブロックで持つ仕組みで、仮想メモリのページングに似ています。論文では、従来方式は確保したKVメモリの約20〜38%しか実トークンに使えず、vLLMの無駄は4%未満でした。1基のGPUでより多くのリクエストを扱えます。
+- llama.cpp（直接またはOllama経由）です。7Bや8BのQ4_K_Mモデルは約4〜5 GBで、OS用の余裕が残ります。この環境ではvLLMは一般的な選択ではありません。
+- vLLMとOllamaを同じマシンで動かせますか？
+- メモリが足りれば可能です。ポートを分けてください（既定はvLLMが8000、Ollamaが11434）。それぞれがモデルのコピーを読み込みます。
+- あります。llama-serverには既定で有効なブラウザチャットがあります。`llama-server -m model.gguf` を実行し、表示されたアドレスを開きます。`--no-ui` で無効にできます。
+- vLLMには独自のチャット画面がありません。Open WebUIがよく使われ、`http://localhost:8000/v1` をOpenAI互換の接続先に追加します。
+- Hugging FaceのTGIはvLLMやllama.cppと比べてどうですか？
+- Text Generation Inference（TGI）はPythonとRustの配信スタックです。Hugging Faceはメンテナンスモードに移し、リポジトリはアーカイブ済みで、プロジェクト自身が新規にはvLLM、SGLang、llama.cppなどを推奨しています。
+- Gerganov, G. (2024). "llama.cpp GitHub." [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- C++ 推論エンジンソースコードと量子化ドキュメント。
+- oobabooga. (2024). "Text-Generation-WebUI GitHub." [github.com/oobabooga/textgen](https://github.com/oobabooga/textgen) -- ソースコードと Text-Generation-WebUI インストールガイド。
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- llama-serverのドキュメント：Web UI、API、LoRAオプション。
+- [Red Hat Developer](https://developers.redhat.com/articles/2025/09/30/vllm-or-llamacpp-choosing-right-llm-inference-engine-your-use-case) -- Red Hat（2025年）：NVIDIA H200でのllama.cppとvLLMの負荷テスト。
+- [vLLM-Metal](https://github.com/vllm-project/vllm-metal) -- vLLM-Metal：Apple SiliconでのvLLM。
+- [vLLM GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf/) -- vLLMドキュメント：GGUF対応（実験的プラグイン）。
+- [Text Generation Inference](https://github.com/huggingface/text-generation-inference) -- Text Generation Inference：メンテナンス告知とアーカイブ。
+- [TextGen releases](https://github.com/oobabooga/textgen/releases) -- TextGenのリリース一覧。
+- 一人で使うならllama.cpp、同時リクエストにはvLLM、実験とLoRA学習にはText-Generation-WebUI。
+- サーバーとWeb UIを内蔵するC/C++エンジン。CPUと多くのGPUに対応。GGUF形式。Ollamaの基盤。個人利用向け。
+- continuous batchingとPagedAttentionを備えるPython製配信エンジン。CUDA、ROCm、Intel、CPU、Macはプラグイン。API向け。
+- 複数バックエンドのWebアプリ。GGUF、safetensors、EXL3、LoRA学習。実験向け。2026年8月17日以降更新なし。
+- モデルを変えずに推論エンジンを切り替えられますか？
+- モデルは同じでも、ファイルは違うことが多いです。llama.cppはGGUF、vLLMは主にHugging Faceのsafetensorsを読み込み、GGUF対応は実験的なプラグインです。TextGenはGGUF、完全インストールならsafetensorsも読めます。
+- 一人で使うなら、Apple Metalを使うllama.cpp（直接またはOllama経由）が簡単です。vLLMもvLLM-Metal（macOS 15以降）でGPUを使え、複数リクエストに向きます。TextGenにはmacOS版があります。
+- いいえ。Ollamaはllama.cppを基盤にしています。vLLMはUCバークレーで始まった別のオープンソースプロジェクトで、多数のリクエストの配信が目的です。
+- CPU版はありますが、vLLMは主にアクセラレータ向けです。GPUのないマシンではllama.cppのほうが実用的なことが多いです。
+- Text-Generation-WebUIは本番運用に使えますか？
+- 個人利用と実験向けで、リポジトリは2026年8月17日以降更新されていません。共有APIにはvLLMやSGLangなどの配信エンジンを使ってください。
+- Paged Attentionとは何で、なぜ重要ですか？
+- vLLMがKVキャッシュを小さなブロックで持つ仕組みで、仮想メモリのページングに似ています。論文では、従来方式は確保したKVメモリの約20〜38%しか実トークンに使えず、vLLMの無駄は4%未満でした。1基のGPUでより多くのリクエストを扱えます。
+- llama.cpp（直接またはOllama経由）です。7Bや8BのQ4_K_Mモデルは約4〜5 GBで、OS用の余裕が残ります。この環境ではvLLMは一般的な選択ではありません。
+- vLLMとOllamaを同じマシンで動かせますか？
+- メモリが足りれば可能です。ポートを分けてください（既定はvLLMが8000、Ollamaが11434）。それぞれがモデルのコピーを読み込みます。
+- あります。llama-serverには既定で有効なブラウザチャットがあります。`llama-server -m model.gguf` を実行し、表示されたアドレスを開きます。`--no-ui` で無効にできます。
+- vLLMには独自のチャット画面がありません。Open WebUIがよく使われ、`http://localhost:8000/v1` をOpenAI互換の接続先に追加します。
+- Hugging FaceのTGIはvLLMやllama.cppと比べてどうですか？
+- Text Generation Inference（TGI）はPythonとRustの配信スタックです。Hugging Faceはメンテナンスモードに移し、リポジトリはアーカイブ済みで、プロジェクト自身が新規にはvLLM、SGLang、llama.cppなどを推奨しています。
+- Text-Generation-WebUI（现名TextGen）、vLLM和llama.cpp都能在您自己的硬件上运行LLM，但用途不同。llama.cpp是轻量的C/C++引擎，自带服务器和浏览器聊天界面，Ollama以它为基础。vLLM是面向大量并发请求的推理服务引擎。TextGen是带Web界面的应用，可试用模型并训练LoRA适配器。
+- **在笔记本、Mac或CPU上单人使用选llama.cpp，为大量并发用户提供API选vLLM，做实验和训练LoRA选Text-Generation-WebUI（TextGen）。llama.cpp自带Web界面；vLLM没有，需要连接Open WebUI之类的前端。**
+- 下方幻灯片涵盖：llama.cpp、vLLM和Text-Generation-WebUI的功能对比、公开的吞吐量结果、单人与多人场景的选择指南、LoRA训练以及数据保护提示。可下载PDF作为参考卡。
+- llama.cpp是适合单人、普通硬件的便携引擎，vLLM为大量并发请求而设计，Text-Generation-WebUI（TextGen）是用于实验和LoRA训练的应用。请按使用人数和硬件来选。
+- 三者都在您自己的电脑或服务器上运行AI模型。llama.cpp是Ollama所依赖的小型引擎，还能在浏览器中打开聊天页面。当许多人或程序同时发送请求时，就部署vLLM。TextGen则是带菜单的工作台，便于尝试各种设置。
+- 推理引擎加载模型文件并生成token，聊天界面或API位于其上层。
+- **llama.cpp**：支持CPU、Apple Silicon和多种GPU的C/C++引擎，内置服务器和网页聊天。适合：单人使用。
+- **vLLM**：Python推理服务引擎，支持连续批处理和PagedAttention。适合：并发请求多的API。
+- **Text-Generation-WebUI（TextGen）**：带Web界面、多种后端和LoRA训练的应用。适合：实验。
+- PromptQuorum未对这三个引擎做过实测。本页的速度数据来自Red Hat公开的测试。
+- Text-Generation-WebUI（TextGen）：自2026年8月17日起代码仓库没有更新（最新版本为2026年5月20日的v4.9）。该项目可能已无人维护，依赖前请先确认。
+- llama.cpp提供命令行工具和带网页聊天的服务器。vLLM是不带聊天页面的引擎兼API服务器。TextGen是带Web界面的应用，可使用llama.cpp等后端。
+- CPU、CUDA、Metal、Vulkan、ROCm、SYCL
+- CUDA、ROCm、Intel XPU、CPU；Mac用vLLM-Metal
+- CUDA、ROCm、Vulkan、CPU、macOS
+- safetensors、AWQ、GPTQ；GGUF需插件
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- [Text-Gen-WebUI](https://github.com/oobabooga/textgen)
+- /images/inference-engine-feature-comparison-zh.svg
+- 功能对比：llama.cpp（内置Web界面的C/C++引擎，GGUF）、vLLM（Python推理服务引擎，safetensors，并发请求）、Text-Generation-WebUI（Web应用，多后端，LoRA训练）。
+- **llama.cpp是在CPU和多种GPU上运行LLM的C/C++引擎。** 采用MIT许可证，1.1.1版于2026年12月4日发布。
+- - **内置Web界面**：`llama-server -m model.gguf`（或 `llama serve`）启动服务器和浏览器聊天；`--no-ui` 可关闭。
+- - **API**：兼容OpenAI和Anthropic的端点，现有客户端可直接接入。
+- - **GGUF模型**：量化模型文件；70B模型的4位版本约40 GB。
+- - **多种后端**：CPU、NVIDIA CUDA、Apple Metal、Vulkan、AMD ROCm和Intel SYCL。
+- - **服务器功能**：连续批处理、并行槽位、LoRA适配器和多模型切换。
+- Ollama以llama.cpp为基础（在Apple Silicon上还有MLX引擎）。使用llama.cpp并不需要Ollama，项目本身提供二进制文件和安装器。
+- **vLLM是面向高吞吐量的Python引擎和API服务器。** 采用Apache 2.0许可证，0.35.0版于2026年12月8日发布。
+- - **PagedAttention**：按块管理KV缓存。vLLM论文称，在相近延迟下吞吐量是此前服务系统的2到4倍。
+- - **连续批处理**：新请求直接加入正在运行的批次。
+- - **多GPU**：张量并行把大模型分配到多张GPU上。
+- - **Hugging Face模型**：支持safetensors以及AWQ、GPTQ等格式；GGUF需要单独的实验性插件。
+- vLLM可运行在NVIDIA、AMD ROCm、Intel XPU和CPU上。在Apple Silicon上，vLLM-Metal插件（macOS 15及以上）使用Mac的GPU。SGLang是另一款推理服务引擎；Hugging Face的Text Generation Inference（TGI）已进入维护模式并归档。
+- **Text-Generation-WebUI（又称oobabooga，现改名TextGen）是带Web界面的本地模型运行和测试应用。** 许可证为AGPL-3.0。
+- **名称说明：** 代码仓库现位于 `github.com/oobabooga/textgen`，旧地址会跳转。
+- **维护状态：** 最新版本v4.9（2026年5月20日），仓库最后更新于2026年8月17日。
+- - **便携版**（Linux、Windows、macOS）：下载、解压即可启动，用于运行GGUF模型。
+- - **后端**：llama.cpp、ik_llama.cpp、Transformers、ExLlamaV3和TensorRT-LLM（部分需完整安装）。
+- - **LoRA训练**：在界面中完成（需完整安装）。
+- - **API**：兼容OpenAI和Anthropic，支持工具调用和MCP服务器。
+- TextGen面向单人使用和实验，并非为大规模多人服务设计。
+- **单个请求时，vLLM和llama.cpp的生成速度相近；并发请求多时，vLLM大幅领先。** 数据来自Red Hat于2025年公开的测试（16位Llama 3.1 8B、单张NVIDIA H200、1到64名用户）。PromptQuorum未复现该测试，TextGen未被测试。
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- /images/inference-engine-performance-benchmarks-zh.svg
+- Red Hat在单张NVIDIA H200上的测试：单用户速度相近；64名用户时vLLM每秒输出token超过llama.cpp的44倍。高负载下llama.cpp的token间隔更短。
+- **如果API要同时服务很多人或程序，先考虑vLLM**（主要替代品是SGLang）。单人或少数人使用时，llama.cpp更简单。
+- - **服务器或工作站GPU上的大量并发请求**：vLLM。
+- - **仅CPU、小显存GPU或个人Mac**：llama.cpp，直接使用或通过Ollama。
+- - **多人共用一台Mac**：用您的模型对比llama.cpp和vLLM-Metal。
+- - **尝试不同格式和后端**：TextGen。vLLM以Hugging Face模型为主。
+- **llama.cpp（直接或通过Ollama）：** 单人使用，CPU、Apple Silicon或小显存GPU，无需额外软件即可聊天。
+- **vLLM：** 在受支持的加速卡上提供并发请求多的API。
+- **Text-Generation-WebUI（TextGen）：** 训练LoRA、比较后端或调整高级采样设置。
+- /images/inference-engine-when-to-use-zh.svg
+- 选择指南：单人使用CPU、Mac或小显存GPU选llama.cpp；并发请求多的API选vLLM；LoRA训练和实验选Text-Generation-WebUI。
+- **三款引擎都可以完全在自有硬件上运行。这有助于数据保护，但并不会自动使部署合规。以下为一般信息，不构成法律意见。**
+- **中国：** 《数据安全法》按数据分类分级规定义务。数据是否必须留在本地，取决于行业和数据类别，请咨询法律顾问。示例：`vllm serve Qwen/Qwen3-8B`
+- **欧盟 / GDPR：** 在自有服务器上处理的提示词不会发送给云端模型服务商，但仍需合法依据、访问控制和删除规则。vLLM和llama-server（加 `--metrics`）提供的Prometheus指标是运行指标，不是审计日志。示例：`vllm serve mistralai/Mistral-7B-Instruct-v0.3`
+- **日本：** 经济产业省和总务省发布的《AI事业者指南》属于自愿性指引。记录模型、引擎版本和硬件便于内部审查。
+- **把Ollama和llama.cpp当作竞争对手。** Ollama以llama.cpp为基础。真正的选择是个人工具还是vLLM这类服务引擎。
+- **仅为给llama.cpp加聊天页面而安装Open WebUI。** llama-server本身就有。需要账户、共享知识库或多个服务商时再加。
+- **在小显存GPU上为单人使用vLLM。** 它的优势在于批处理大量请求；只有一个请求时收益很小，部署却更麻烦。
+- **用不同量化方式比较引擎。** 用4位GGUF对比16位模型，测的既是引擎也是格式。
+- **指望TextGen便携版能训练。** LoRA训练、ExLlamaV3和Transformers需要完整安装。
+- 模型可以不换，但文件常常要换。llama.cpp使用GGUF；vLLM主要加载Hugging Face的safetensors，GGUF支持是实验性插件；TextGen读取GGUF，完整安装后也支持safetensors。
+- 单人使用时，llama.cpp（直接或通过Ollama）最省事，并使用Apple Metal。vLLM也可通过vLLM-Metal（macOS 15及以上）使用GPU，适合多个请求。TextGen提供macOS版本。
+- 不是。Ollama以llama.cpp为基础。vLLM是起源于加州大学伯克利分校的独立开源项目，用于服务大量请求。
+- 可以，有CPU版本，但vLLM主要面向加速卡。在没有GPU的机器上，llama.cpp通常更实用。
+- Text-Generation-WebUI能用于生产环境吗？
+- 它面向单人使用和实验，且仓库自2026年8月17日起没有更新。共享API请使用vLLM或SGLang等服务引擎。
+- 什么是Paged Attention，为什么重要？
+- 这是vLLM把KV缓存分成小块存放的方式，类似虚拟内存分页。论文指出，以往系统只有约20%到38%的预留KV内存用于实际token，而vLLM的浪费低于4%，因此一张GPU能容纳更多请求。
+- llama.cpp，直接使用或通过Ollama。Q4_K_M的7B或8B模型约占4到5 GB，还给系统留有空间。这种机器上一般不选vLLM。
+- 内存足够就可以。使用不同端口（vLLM默认8000，Ollama默认11434）。两者各自加载一份模型。
+- 有。llama-server内置默认开启的浏览器聊天。运行 `llama-server -m model.gguf`，打开终端显示的地址即可；`--no-ui` 可关闭。
+- vLLM没有自带聊天页面。常用Open WebUI：把 `http://localhost:8000/v1` 添加为兼容OpenAI的连接。
+- Hugging Face TGI与vLLM、llama.cpp相比如何？
+- Text Generation Inference（TGI）是基于Python和Rust的服务框架。Hugging Face已将其转入维护模式，仓库已归档，项目本身建议新部署使用vLLM、SGLang或llama.cpp等本地引擎。
+- Gerganov, G. (2024). "llama.cpp GitHub." [github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- C++ 推理引擎源代码和量化文档。
+- oobabooga. (2024). "Text-Generation-WebUI GitHub." [github.com/oobabooga/textgen](https://github.com/oobabooga/textgen) -- Text-Generation-WebUI 源代码和安装指南。
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- llama-server文档：Web界面、API和LoRA选项。
+- [Red Hat Developer](https://developers.redhat.com/articles/2025/09/30/vllm-or-llamacpp-choosing-right-llm-inference-engine-your-use-case) -- Red Hat（2025）：在NVIDIA H200上对llama.cpp和vLLM的负载测试。
+- [vLLM-Metal](https://github.com/vllm-project/vllm-metal) -- vLLM-Metal：在Apple Silicon上运行vLLM。
+- [vLLM GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf/) -- vLLM文档：GGUF支持（实验性插件）。
+- [Text Generation Inference](https://github.com/huggingface/text-generation-inference) -- Text Generation Inference：维护公告与归档仓库。
+- [TextGen releases](https://github.com/oobabooga/textgen/releases) -- TextGen版本发布页。
+- 单人使用选llama.cpp，并发请求多选vLLM，实验和LoRA训练选Text-Generation-WebUI。
+- 带服务器和内置Web界面的C/C++引擎。支持CPU和多种GPU。GGUF格式。Ollama以它为基础。适合单人。
+- 支持连续批处理和PagedAttention的Python服务引擎。CUDA、ROCm、Intel、CPU，Mac用插件。适合API。
+- 多后端Web应用。GGUF、safetensors、EXL3，支持LoRA训练。适合实验；2026年8月17日后无更新。
+- 模型可以不换，但文件常常要换。llama.cpp使用GGUF；vLLM主要加载Hugging Face的safetensors，GGUF支持是实验性插件；TextGen读取GGUF，完整安装后也支持safetensors。
+- 单人使用时，llama.cpp（直接或通过Ollama）最省事，并使用Apple Metal。vLLM也可通过vLLM-Metal（macOS 15及以上）使用GPU，适合多个请求。TextGen提供macOS版本。
+- 不是。Ollama以llama.cpp为基础。vLLM是起源于加州大学伯克利分校的独立开源项目，用于服务大量请求。
+- 可以，有CPU版本，但vLLM主要面向加速卡。在没有GPU的机器上，llama.cpp通常更实用。
+- Text-Generation-WebUI能用于生产环境吗？
+- 它面向单人使用和实验，且仓库自2026年8月17日起没有更新。共享API请使用vLLM或SGLang等服务引擎。
+- 什么是Paged Attention，为什么重要？
+- 这是vLLM把KV缓存分成小块存放的方式，类似虚拟内存分页。论文指出，以往系统只有约20%到38%的预留KV内存用于实际token，而vLLM的浪费低于4%，因此一张GPU能容纳更多请求。
+- llama.cpp，直接使用或通过Ollama。Q4_K_M的7B或8B模型约占4到5 GB，还给系统留有空间。这种机器上一般不选vLLM。
+- 内存足够就可以。使用不同端口（vLLM默认8000，Ollama默认11434）。两者各自加载一份模型。
+- 有。llama-server内置默认开启的浏览器聊天。运行 `llama-server -m model.gguf`，打开终端显示的地址即可；`--no-ui` 可关闭。
+- vLLM没有自带聊天页面。常用Open WebUI：把 `http://localhost:8000/v1` 添加为兼容OpenAI的连接。
+- Hugging Face TGI与vLLM、llama.cpp相比如何？
+- Text Generation Inference（TGI）是基于Python和Rust的服务框架。Hugging Face已将其转入维护模式，仓库已归档，项目本身建议新部署使用vLLM、SGLang或llama.cpp等本地引擎。
+- Text-Generation-WebUI(현재 이름 TextGen), vLLM, llama.cpp는 모두 자체 하드웨어에서 LLM을 실행하지만 용도가 다릅니다. llama.cpp는 자체 서버와 브라우저 채팅을 갖춘 가벼운 C/C++ 엔진이며 Ollama의 기반입니다. vLLM은 다수의 동시 요청을 처리하는 서빙 엔진입니다. TextGen은 모델을 시험하고 LoRA 어댑터를 학습할 수 있는 웹 UI 앱입니다.
+- **노트북, Mac, CPU에서 혼자 사용한다면 llama.cpp, 많은 사용자에게 동시에 API를 제공한다면 vLLM, 실험과 LoRA 학습에는 Text-Generation-WebUI(TextGen)를 선택하십시오. llama.cpp에는 자체 웹 UI가 있지만 vLLM에는 없으므로 Open WebUI 등을 연결합니다.**
+- 아래 슬라이드 덱은 llama.cpp, vLLM, Text-Generation-WebUI의 기능 비교, 공개된 처리량 결과, 1인·다중 사용자 선택 가이드, LoRA 학습, 데이터 보호 참고 사항을 다룹니다. PDF를 참조 카드로 내려받으십시오.
+- llama.cpp는 보통 사양에서 한 사람이 쓰는 휴대성 높은 엔진이고, vLLM은 다수의 동시 요청용이며, Text-Generation-WebUI(TextGen)는 실험과 LoRA 학습용 앱입니다. 사용 인원과 하드웨어에 따라 선택합니다.
+- 세 가지 모두 자신의 컴퓨터나 서버에서 AI 모델을 실행합니다. llama.cpp는 Ollama의 토대가 되는 작은 엔진이며 브라우저 채팅 화면도 열어 줍니다. vLLM은 많은 사람이나 프로그램이 동시에 요청할 때 구축합니다. TextGen은 설정을 시험할 수 있는 메뉴를 갖춘 작업대입니다.
+- 추론 엔진은 모델 파일을 불러와 토큰을 생성합니다. 채팅 화면이나 API는 그 위에 놓입니다.
+- **llama.cpp**: CPU, Apple Silicon, 다양한 GPU를 지원하는 C/C++ 엔진으로 서버와 웹 채팅을 내장합니다. 1인 사용에 적합합니다.
+- **vLLM**: continuous batching과 PagedAttention을 갖춘 Python 서빙 엔진입니다. 동시 요청이 많은 API에 적합합니다.
+- **Text-Generation-WebUI(TextGen)**: 웹 UI, 여러 백엔드, LoRA 학습을 갖춘 앱입니다. 실험에 적합합니다.
+- PromptQuorum은 세 엔진을 직접 측정하지 않았습니다. 속도 수치는 Red Hat이 공개한 테스트에서 가져왔습니다.
+- Text-Generation-WebUI(TextGen): 2026년 8월 17일 이후 저장소 업데이트가 없습니다(최신 릴리스는 2026년 5월 20일의 v4.9). 유지보수가 중단되었을 수 있으므로 의존하기 전에 프로젝트를 확인하십시오.
+- llama.cpp는 명령줄 도구와 웹 채팅이 포함된 서버를 제공합니다. vLLM은 채팅 화면이 없는 엔진 겸 API 서버입니다. TextGen은 llama.cpp 등 여러 백엔드를 쓸 수 있는 웹 UI 앱입니다.
+- CPU, CUDA, Metal, Vulkan, ROCm, SYCL
+- CUDA, ROCm, Intel XPU, CPU; Mac은 vLLM-Metal
+- CUDA, ROCm, Vulkan, CPU, macOS
+- continuous batching, 병렬 슬롯
+- continuous batching + PagedAttention
+- safetensors, AWQ, GPTQ; GGUF는 플러그인
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- [Text-Gen-WebUI](https://github.com/oobabooga/textgen)
+- /images/inference-engine-feature-comparison-ko.svg
+- 기능 비교: llama.cpp(웹 UI 내장 C/C++ 엔진, GGUF), vLLM(Python 서빙 엔진, safetensors, 동시 요청), Text-Generation-WebUI(웹 앱, 여러 백엔드, LoRA 학습).
+- **llama.cpp는 CPU와 다양한 GPU에서 LLM을 실행하는 C/C++ 엔진입니다.** MIT 라이선스이며 1.1.1 버전은 2026년 12월 4일에 출시되었습니다.
+- - **내장 웹 UI**: `llama-server -m model.gguf`(또는 `llama serve`)로 서버와 브라우저 채팅이 시작됩니다. `--no-ui`로 끌 수 있습니다.
+- - **API**: OpenAI 및 Anthropic 호환 엔드포인트를 제공하여 기존 클라이언트를 연결할 수 있습니다.
+- - **GGUF 모델**: 양자화 모델 파일이며, 70B 모델의 4비트 버전은 약 40 GB입니다.
+- - **다양한 백엔드**: CPU, NVIDIA CUDA, Apple Metal, Vulkan, AMD ROCm, Intel SYCL.
+- - **서버 기능**: continuous batching, 병렬 슬롯, LoRA 어댑터, 여러 모델 전환.
+- Ollama는 llama.cpp를 기반으로 합니다(Apple Silicon에는 MLX 엔진도 있습니다). llama.cpp를 쓰는 데 Ollama는 필요하지 않으며, 프로젝트에서 바이너리와 설치 프로그램을 제공합니다.
+- **vLLM은 높은 처리량을 위한 Python 엔진 겸 API 서버입니다.** Apache 2.0 라이선스이며 0.35.0 버전은 2026년 12월 8일에 출시되었습니다.
+- - **PagedAttention**: KV 캐시를 블록 단위로 관리합니다. vLLM 논문은 비슷한 지연 시간에서 이전 서빙 시스템보다 2~4배 높은 처리량을 보고합니다.
+- - **continuous batching**: 새 요청이 실행 중인 배치에 합류합니다.
+- - **멀티 GPU**: 텐서 병렬화로 큰 모델을 여러 GPU에 나눕니다.
+- - **Hugging Face 모델**: safetensors와 AWQ, GPTQ 등을 지원합니다. GGUF는 별도의 실험적 플러그인이 필요합니다.
+- vLLM은 NVIDIA, AMD ROCm, Intel XPU, CPU에서 동작합니다. Apple Silicon에서는 vLLM-Metal 플러그인(macOS 15 이상)으로 Mac GPU를 사용합니다. SGLang도 같은 용도의 서빙 엔진이며, Hugging Face Text Generation Inference(TGI)는 유지보수 모드를 거쳐 아카이브되었습니다.
+- **Text-Generation-WebUI(oobabooga라고도 하며 TextGen으로 개명)는 로컬 모델을 실행하고 시험하는 웹 UI 앱입니다.** 라이선스는 AGPL-3.0입니다.
+- **이름 안내:** 저장소는 `github.com/oobabooga/textgen`으로 이동했으며 이전 주소는 자동으로 연결됩니다.
+- **유지보수 상태:** 최신 릴리스는 v4.9(2026년 5월 20일)이며, 저장소 마지막 업데이트는 2026년 8월 17일입니다.
+- - **포터블 버전**(Linux, Windows, macOS): 내려받아 압축을 풀고 실행하면 됩니다. GGUF 모델을 실행합니다.
+- - **백엔드**: llama.cpp, ik_llama.cpp, Transformers, ExLlamaV3, TensorRT-LLM(일부는 전체 설치 필요).
+- - **LoRA 학습**: 화면에서 진행합니다(전체 설치).
+- - **API**: OpenAI 및 Anthropic 호환, 도구 호출, MCP 서버를 지원합니다.
+- - **확장 기능**: 음성 합성, 음성 입력 등.
+- TextGen은 1인 사용과 실험을 위한 것이며 대규모 다중 사용자 서빙용이 아닙니다.
+- **요청이 하나일 때 vLLM과 llama.cpp의 생성 속도는 비슷하지만, 동시 요청이 많으면 vLLM이 크게 앞섭니다.** 출처는 Red Hat이 2025년에 공개한 테스트입니다(16비트 Llama 3.1 8B, NVIDIA H200 1개, 사용자 1~64명). PromptQuorum은 이를 재현하지 않았고 TextGen은 테스트 대상이 아니었습니다.
+- [llama.cpp](https://github.com/ggml-org/llama.cpp)
+- /images/inference-engine-performance-benchmarks-ko.svg
+- Red Hat의 NVIDIA H200 테스트: 1명일 때 속도는 비슷하며, 64명일 때 vLLM의 초당 출력 토큰은 llama.cpp의 44배 이상이었습니다. 고부하 시 토큰 간격은 llama.cpp가 더 짧았습니다.
+- **많은 사람이나 프로그램이 동시에 쓰는 API라면 vLLM부터 검토하십시오**(주요 대안은 SGLang). 한 명 또는 소수라면 llama.cpp가 더 간단합니다.
+- - **서버·워크스테이션 GPU의 다수 동시 요청**: vLLM.
+- - **CPU 전용, 작은 GPU, 개인용 Mac**: llama.cpp(직접 또는 Ollama).
+- - **Mac 한 대를 여러 명이 사용**: 사용할 모델로 llama.cpp와 vLLM-Metal을 비교합니다.
+- - **여러 형식과 백엔드 시험**: TextGen. vLLM은 Hugging Face 모델을 전제로 합니다.
+- **llama.cpp(직접 또는 Ollama):** 1인 사용, CPU·Apple Silicon·작은 GPU, 추가 소프트웨어 없는 채팅.
+- **vLLM:** 지원되는 가속기에서 동시 요청이 많은 API.
+- **Text-Generation-WebUI(TextGen):** LoRA 학습, 백엔드 비교, 고급 샘플링 설정.
+- /images/inference-engine-when-to-use-ko.svg
+- 선택 가이드: CPU·Mac·작은 GPU의 1인 사용은 llama.cpp, 동시 요청이 많은 API는 vLLM, LoRA 학습과 실험은 Text-Generation-WebUI.
+- **세 엔진 모두 자체 하드웨어에서만 실행할 수 있습니다. 데이터 보호에 도움이 되지만 그것만으로 법규를 준수하게 되는 것은 아닙니다. 일반 정보이며 법률 자문이 아닙니다.**
+- **한국 / 개인정보 보호법(PIPA):** 자체 서버에서 처리하는 프롬프트는 클라우드 모델 사업자에게 전송되지 않지만, 처리 근거, 접근 통제, 파기 규칙은 여전히 필요합니다. vLLM과 llama-server(`--metrics`)의 Prometheus 지표는 운영 지표이며 감사 로그가 아닙니다. 예: `vllm serve Qwen/Qwen3-8B`
+- **EU / GDPR:** 동일하게 법적 근거와 삭제 절차가 필요합니다. 예: `vllm serve mistralai/Mistral-7B-Instruct-v0.3`
+- **중국:** 데이터 안전법(数据安全法)은 데이터 분류에 따라 의무를 정합니다. 데이터를 사내에 두어야 하는지는 업종과 분류에 따라 다르므로 법률 전문가에게 확인하십시오.
+- **Ollama와 llama.cpp를 경쟁 제품으로 보는 것.** Ollama는 llama.cpp를 기반으로 합니다. 실제 선택은 개인용 도구와 vLLM 같은 서빙 엔진 사이에 있습니다.
+- **llama.cpp 채팅 화면만을 위해 Open WebUI를 설치하는 것.** llama-server에 이미 있습니다. 계정, 공유 지식 베이스, 여러 제공자가 필요할 때 추가하십시오.
+- **작은 GPU에서 한 사람을 위해 vLLM을 쓰는 것.** 강점은 다수 요청의 배치 처리이며, 요청이 하나면 이득은 작고 설정 부담은 큽니다.
+- **서로 다른 양자화로 엔진을 비교하는 것.** 4비트 GGUF와 16비트 모델을 비교하면 엔진뿐 아니라 형식도 측정하게 됩니다.
+- **TextGen 포터블 버전에서 학습을 기대하는 것.** LoRA 학습, ExLlamaV3, Transformers는 전체 설치가 필요합니다.
+- 모델을 바꾸지 않고 추론 엔진을 바꿀 수 있습니까?
+- 모델은 같아도 파일은 다른 경우가 많습니다. llama.cpp는 GGUF를 사용하고, vLLM은 주로 Hugging Face safetensors를 불러오며 GGUF 지원은 실험적 플러그인입니다. TextGen은 GGUF를, 전체 설치 시 safetensors도 읽습니다.
+- 1인 사용이라면 Apple Metal을 쓰는 llama.cpp(직접 또는 Ollama)가 간단합니다. vLLM도 vLLM-Metal(macOS 15 이상)로 GPU를 사용할 수 있어 여러 요청에 적합합니다. TextGen은 macOS 버전이 있습니다.
+- 아닙니다. Ollama는 llama.cpp를 기반으로 합니다. vLLM은 UC 버클리에서 시작한 별도의 오픈소스 프로젝트로, 다수 요청 서빙이 목적입니다.
+- CPU 빌드는 있지만 vLLM은 주로 가속기용입니다. GPU가 없는 컴퓨터에서는 대개 llama.cpp가 더 실용적입니다.
+- Text-Generation-WebUI는 프로덕션에 쓸 수 있습니까?
+- 1인 사용과 실험용이며 저장소는 2026년 8월 17일 이후 업데이트가 없습니다. 공유 API에는 vLLM이나 SGLang 같은 서빙 엔진을 사용하십시오.
+- Paged Attention은 무엇이며 왜 중요합니까?
+- vLLM이 KV 캐시를 가상 메모리 페이징처럼 작은 블록으로 저장하는 방식입니다. 논문에 따르면 이전 시스템은 확보한 KV 메모리의 약 20~38%만 실제 토큰에 사용했고, vLLM의 낭비는 4% 미만이었습니다. 그래서 GPU 하나에 더 많은 요청이 들어갑니다.
+- RAM이 8GB뿐이면 어떤 엔진을 써야 합니까?
+- llama.cpp(직접 또는 Ollama)입니다. Q4_K_M의 7B 또는 8B 모델은 약 4~5 GB를 차지해 시스템 여유가 남습니다. 이런 컴퓨터에서 vLLM은 일반적인 선택이 아닙니다.
+- vLLM과 Ollama를 같은 컴퓨터에서 실행할 수 있습니까?
+- 메모리가 충분하면 가능합니다. 포트를 다르게 쓰십시오(기본값 vLLM 8000, Ollama 11434). 각 엔진은 모델 사본을 따로 불러옵니다.
+- 있습니다. llama-server에는 기본으로 켜진 브라우저 채팅이 있습니다. `llama-server -m model.gguf`를 실행하고 터미널에 표시된 주소를 여십시오. `--no-ui`로 끌 수 있습니다.
+- vLLM에는 어떤 웹 UI를 쓸 수 있습니까?
+- vLLM에는 자체 채팅 화면이 없습니다. Open WebUI가 흔히 쓰이며 `http://localhost:8000/v1`을 OpenAI 호환 연결로 추가합니다.
+- Hugging Face TGI는 vLLM, llama.cpp와 어떻게 다릅니까?
+- Text Generation Inference(TGI)는 Python과 Rust 기반 서빙 스택입니다. Hugging Face가 유지보수 모드로 전환했고 저장소는 아카이브되었으며, 프로젝트 자체가 새 구축에는 vLLM, SGLang 또는 llama.cpp 같은 로컬 엔진을 권장합니다.
+- Gerganov, G. (2024). **"llama.cpp GitHub."** [https://github.com/ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) -- C++ 추론 엔진 소스 코드 및 양자화 문서.
+- oobabooga. (2024). **"Text-Generation-WebUI GitHub."** [https://github.com/oobabooga/textgen](https://github.com/oobabooga/textgen) -- Text-Generation-WebUI 소스 코드 및 설치 가이드.
+- [llama.cpp server README](https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md) -- llama-server 문서: 웹 UI, API, LoRA 옵션.
+- [Red Hat Developer](https://developers.redhat.com/articles/2025/09/30/vllm-or-llamacpp-choosing-right-llm-inference-engine-your-use-case) -- Red Hat(2025): NVIDIA H200에서의 llama.cpp와 vLLM 부하 테스트.
+- [vLLM-Metal](https://github.com/vllm-project/vllm-metal) -- vLLM-Metal: Apple Silicon에서의 vLLM.
+- [vLLM GGUF](https://docs.vllm.ai/en/latest/features/quantization/gguf/) -- vLLM 문서: GGUF 지원(실험적 플러그인).
+- [Text Generation Inference](https://github.com/huggingface/text-generation-inference) -- Text Generation Inference: 유지보수 공지 및 아카이브 저장소.
+- [TextGen releases](https://github.com/oobabooga/textgen/releases) -- TextGen 릴리스.
+- 서버와 내장 웹 UI를 갖춘 C/C++ 엔진. CPU와 다양한 GPU 지원. GGUF 형식. Ollama의 기반. 1인 사용에 적합.
+- continuous batching과 PagedAttention을 갖춘 Python 서빙 엔진. CUDA, ROCm, Intel, CPU, Mac은 플러그인. API용.
+- 여러 백엔드의 웹 앱. GGUF, safetensors, EXL3, LoRA 학습. 실험용. 2026년 8월 17일 이후 업데이트 없음.
