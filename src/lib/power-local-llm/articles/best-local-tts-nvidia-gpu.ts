@@ -11,7 +11,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   en: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -44,12 +44,12 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['XTTS v2', 'Chatterbox', 'Bark', 'Kokoro'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CUDA', 'CPU'],
     leadAnswerBlock:
-      '**If you have an NVIDIA GPU, XTTS v2 is the best local TTS engine for voice cloning, Chatterbox is the best for real-time conversational cloning, and Bark is the best for expressive non-speech audio — Kokoro remains the right pick if your needs are simple, since it barely needs the GPU at all.** All three GPU-oriented engines (XTTS v2, Chatterbox, Bark) run on CPU too, but noticeably slower; CUDA acceleration is what makes them practical for real-time or batch use. Which one to install depends on whether you need voice cloning, how much VRAM you have to spare, and whether the license fits a commercial project.',
+      '**If you have an NVIDIA GPU, XTTS v2 is the best local TTS engine for voice cloning, Chatterbox is the best for real-time conversational cloning, and Bark is the best for expressive non-speech audio — Kokoro remains the right pick if your needs are simple, since it barely needs the GPU at all.** All three GPU-oriented engines (XTTS v2, Chatterbox, Bark) run on CPU too, but noticeably slower; CUDA acceleration is what makes them practical for real-time or batch use. Which one to install depends on whether you need voice cloning, how much VRAM you have to spare, and whether the license fits a commercial project. Note: Resemble AI retired Chatterbox in August 2026; its README says it is no longer maintained, with no support or updates.',
     quickAnswerTop: {
       en: {
         question: 'Which local TTS engine should I run on an NVIDIA GPU?',
         answer:
-          'Run XTTS v2 if you want the best-quality voice cloning from a short reference clip and your use case is personal, research, or prototyping — it needs 4-6 GB of VRAM for real-time inference and its license, the Coqui Public Model License (CPML), is non-commercial. Run Chatterbox if you want real-time conversational voice cloning under a fully permissive MIT license, including for commercial products — it is a small model (roughly 0.5 billion parameters on its Llama-derived backbone) and CUDA is what gets it to real-time speed. Run Bark if you want expressive, non-speech-aware audio — laughter, sighs, simple music — and can accept 4-8+ GB of VRAM and its uncertain maintenance status. Run Kokoro, an 82-million-parameter, Apache-2.0-licensed model, if your needs are simple narration or read-aloud text with no cloning required — it runs fine on CPU and only uses about 1-2 GB of VRAM when you do put it on a GPU, so owning a GPU does not obligate you to use the heaviest option.',
+          'Run XTTS v2 if you want the best-quality voice cloning from a short reference clip and your use case is personal, research, or prototyping — it needs 4-6 GB of VRAM for real-time inference and its license, the Coqui Public Model License (CPML), is non-commercial. Run Chatterbox if you want real-time conversational voice cloning under a fully permissive MIT license, including for commercial products — it is a small model (roughly 0.5 billion parameters on its Llama-derived backbone) and CUDA is what gets it to real-time speed. Run Bark if you want expressive, non-speech-aware audio — laughter, sighs, simple music — and can accept 4-8+ GB of VRAM and its uncertain maintenance status. Run Kokoro, an 82-million-parameter, Apache-2.0-licensed model, if your needs are simple narration or read-aloud text with no cloning required — it runs fine on CPU and only uses about 1-2 GB of VRAM when you do put it on a GPU, so owning a GPU does not obligate you to use the heaviest option. Note: Resemble AI retired Chatterbox in August 2026; its README says it is no longer maintained, with no support or updates.',
         bullets: [
           'XTTS v2: best voice-cloning quality, 4-6 GB VRAM recommended, CPML license (non-commercial).',
           'Chatterbox: real-time conversational cloning, ~0.5B-parameter Llama-derived backbone, MIT license (commercial-use eligible).',
@@ -144,7 +144,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Chatterbox, released by Resemble AI on [GitHub](https://github.com/resemble-ai/chatterbox), is the best pick for GPU owners who want real-time conversational voice cloning under a fully permissive, commercial-friendly license.** It is licensed under the **MIT License**, which — unlike XTTS v2\'s non-commercial CPML — permits commercial use without a separate agreement.',
           'Chatterbox ships in multiple sizes: a Nano variant (110 million parameters) that Resemble AI\'s own documentation says runs faster than real time on 8 CPU cores, a Turbo variant (350 million parameters) built for low latency, and a Multilingual variant (roughly 500 million parameters, on a backbone that credits Llama 3 in its architecture) supporting 20+ languages. Zero-shot voice cloning works from a reference audio clip — Resemble AI\'s own example uses a 10-second clip, though the README does not state an official minimum duration the way XTTS v2\'s does.',
-          'Chatterbox kept moving through 2026: the Multilingual variant now defaults to a newer v3 architecture (selectable via the `t3_model="v3"` parameter, with the original kept available as `t3_model="v2"`), and Resemble AI added a Flash variant built on a diffusion-LLM architecture specifically for high-throughput, at-scale deployments, alongside the existing Nano and Turbo sizes.',
+          'Chatterbox is retired: Resemble AI\'s README says that, as of August 2026, it is no longer maintained, with no support or updates. Its final releases before that: the Multilingual variant defaults to a v3 architecture (selectable via the `t3_model="v3"` parameter, with the original kept available as `t3_model="v2"`), and Resemble AI added a Flash variant built on a diffusion-LLM architecture specifically for high-throughput, at-scale deployments, alongside the existing Nano and Turbo sizes.',
           'Resemble AI\'s public README still does not publish a single unified VRAM figure, so treat any specific GB number you see elsewhere as unverified until you test it on your own card. What is documented, from NVIDIA\'s own NVIGI packaging of the Chatterbox models: roughly 2.3 GB for Turbo running TTS-only, roughly 3.5 GB for Multilingual running TTS-only, and 8.5 GB or more for a full pipeline that adds speech recognition and text generation around the TTS step. Those are NVIDIA\'s packaging numbers, not Resemble AI\'s own published figures, but they are the most concrete VRAM data available for Chatterbox today. CUDA and Apple Silicon (MPS) are both supported.',
         ],
         items: [
@@ -152,7 +152,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Avoid Chatterbox if: you need a documented, guaranteed minimum VRAM figure directly from Resemble AI before buying hardware — the company still has not published a unified one.',
           '**VRAM:** not officially unified by Resemble AI; NVIDIA\'s own packaging lists ~2.3 GB (Turbo, TTS-only), ~3.5 GB (Multilingual, TTS-only), and ~8.5 GB+ for a full ASR+TTS pipeline.',
           '**Best for:** commercial products needing zero-shot conversational voice cloning under a permissive license.',
-          'Chatterbox Multilingual now defaults to a v3 architecture, and a newer Flash variant (diffusion-LLM architecture) targets high-throughput, at-scale deployments — both sit alongside the original Nano and Turbo sizes.',
+          'Chatterbox Multilingual now defaults to a v3 architecture, and a newer Flash variant (diffusion-LLM architecture) targets high-throughput, at-scale deployments — both sit alongside the original Nano and Turbo sizes. Note: Resemble AI retired Chatterbox in August 2026; its README says it is no longer maintained, with no support or updates.',
           'Every Chatterbox output carries Resemble AI\'s own Perth watermarking, described in its documentation as an imperceptible neural watermark that survives MP3 compression — a built-in provenance signal, not a substitute for consent (see the Voice Cloning and Consent section below).',
         ],
       },
@@ -293,7 +293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Can I use Chatterbox commercially?',
-            a: 'Yes. Chatterbox, released by Resemble AI, is licensed under the MIT License, which permits commercial use without a separate agreement — unlike XTTS v2\'s non-commercial CPML license. The Multilingual variant now defaults to a newer v3 architecture, and a Flash variant targets high-throughput deployments; neither change affects the MIT license.',
+            a: 'Yes. Chatterbox, released by Resemble AI, is licensed under the MIT License, which permits commercial use without a separate agreement — unlike XTTS v2\'s non-commercial CPML license. The Multilingual variant now defaults to a newer v3 architecture, and a Flash variant targets high-throughput deployments; neither change affects the MIT license. Note: Resemble AI retired Chatterbox in August 2026; its README says it is no longer maintained, with no support or updates.',
           },
           {
             q: 'What is the best GPU for TTS?',
@@ -329,7 +329,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'For readers who already have an NVIDIA GPU and want to use it for text-to-speech, the choice comes down to what the audio needs to do. XTTS v2 is the pick for the highest achievable voice-cloning quality in a non-commercial or research context, given its non-commercial CPML license — kept installable today by the community-maintained [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS) fork, even though the license itself hasn\'t changed. Chatterbox is the pick when the same cloning capability needs to ship in a commercial product, thanks to its MIT license and real-time-oriented smaller model sizes; it kept moving through 2026 with a v3 Multilingual architecture and a new Flash variant for high-throughput deployments, but that evolution doesn\'t change the licensing calculus here. Bark is the pick specifically when the project needs expressive, non-speech audio — laughter, sighs, simple music — and can spend 8-12 GB of VRAM to get it, with the caveat that its maintenance status is uncertain. Kokoro remains the right choice whenever cloning is not the requirement: it runs comfortably on CPU alone, so reserving GPU VRAM for it is rarely worth doing. Newer entrants Fish Speech and F5-TTS are worth tracking but currently ship under non-commercial licenses (CC-BY-NC-SA-4.0 and CC-BY-NC respectively), so they don\'t change the recommendation for a commercial product. If unsure, start with Kokoro for simple narration and move up to XTTS v2 or Chatterbox only once a real cloning requirement appears — that keeps your GPU\'s VRAM available for whatever else you are running alongside it, including a local LLM. For the licensing details behind every engine mentioned here, see PromptQuorum\'s [local TTS and voice-cloning licensing guide](/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts).',
+          'For readers who already have an NVIDIA GPU and want to use it for text-to-speech, the choice comes down to what the audio needs to do. XTTS v2 is the pick for the highest achievable voice-cloning quality in a non-commercial or research context, given its non-commercial CPML license — kept installable today by the community-maintained [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS) fork, even though the license itself hasn\'t changed. Chatterbox is the pick when the same cloning capability needs to ship in a commercial product, thanks to its MIT license and real-time-oriented smaller model sizes; Resemble AI retired it in August 2026, so it gets no further updates or support; the MIT license itself is unchanged. Bark is the pick specifically when the project needs expressive, non-speech audio — laughter, sighs, simple music — and can spend 8-12 GB of VRAM to get it, with the caveat that its maintenance status is uncertain. Kokoro remains the right choice whenever cloning is not the requirement: it runs comfortably on CPU alone, so reserving GPU VRAM for it is rarely worth doing. Newer entrants Fish Speech and F5-TTS are worth tracking but currently ship under non-commercial licenses (CC-BY-NC-SA-4.0 and CC-BY-NC respectively), so they don\'t change the recommendation for a commercial product. If unsure, start with Kokoro for simple narration and move up to XTTS v2 or Chatterbox only once a real cloning requirement appears — that keeps your GPU\'s VRAM available for whatever else you are running alongside it, including a local LLM. For the licensing details behind every engine mentioned here, see PromptQuorum\'s [local TTS and voice-cloning licensing guide](/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts).',
       },
       sources: {
         id: 'sources',
@@ -369,7 +369,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/best-local-tts-nvidia-gpu',
       inLanguage: 'en',
       datePublished: '2026-09-11',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -398,7 +398,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   de: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -429,11 +429,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['XTTS v2', 'Chatterbox', 'Bark', 'Kokoro'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CUDA', 'CPU'],
     leadAnswerBlock:
-      '**Wenn Sie eine NVIDIA-GPU besitzen, ist XTTS v2 die beste lokale TTS-Engine für Voice-Cloning, Chatterbox die beste für Echtzeit-Konversations-Cloning, und Bark die beste für ausdrucksstarkes, nicht-sprachliches Audio — Kokoro bleibt die richtige Wahl, wenn Ihre Anforderungen einfach sind, denn es benötigt kaum eine GPU.** Alle drei GPU-orientierten Engines (XTTS v2, Chatterbox, Bark) laufen auch auf der CPU, aber merklich langsamer; erst CUDA-Beschleunigung macht sie für Echtzeit- oder Batch-Nutzung praktikabel. Welche Sie installieren sollten, hängt davon ab, ob Sie Voice-Cloning benötigen, wie viel VRAM Sie übrig haben und ob die Lizenz zu einem kommerziellen Projekt passt.',
+      '**Wenn Sie eine NVIDIA-GPU besitzen, ist XTTS v2 die beste lokale TTS-Engine für Voice-Cloning, Chatterbox die beste für Echtzeit-Konversations-Cloning, und Bark die beste für ausdrucksstarkes, nicht-sprachliches Audio — Kokoro bleibt die richtige Wahl, wenn Ihre Anforderungen einfach sind, denn es benötigt kaum eine GPU.** Alle drei GPU-orientierten Engines (XTTS v2, Chatterbox, Bark) laufen auch auf der CPU, aber merklich langsamer; erst CUDA-Beschleunigung macht sie für Echtzeit- oder Batch-Nutzung praktikabel. Welche Sie installieren sollten, hängt davon ab, ob Sie Voice-Cloning benötigen, wie viel VRAM Sie übrig haben und ob die Lizenz zu einem kommerziellen Projekt passt. Hinweis: Resemble AI hat Chatterbox im August 2026 eingestellt; laut README wird es nicht mehr gepflegt, ohne Support oder Updates.',
     quickAnswerTop: {
       question: 'Welche lokale TTS-Engine sollte ich auf einer NVIDIA-GPU betreiben?',
       answer:
-        'Nutzen Sie XTTS v2, wenn Sie das qualitativ beste Voice-Cloning aus einem kurzen Referenzclip wollen und Ihr Anwendungsfall privat, wissenschaftlich oder ein Prototyp ist — es benötigt 4-6 GB VRAM für Echtzeit-Inferenz, und seine Lizenz, die Coqui Public Model License (CPML), ist nicht-kommerziell. Nutzen Sie Chatterbox, wenn Sie Echtzeit-Konversations-Voice-Cloning unter einer vollständig freizügigen MIT-Lizenz wollen, auch für kommerzielle Produkte — es ist ein kleines Modell (rund 0,5 Milliarden Parameter auf seinem von Llama abgeleiteten Backbone), und CUDA bringt es auf Echtzeitgeschwindigkeit. Nutzen Sie Bark, wenn Sie ausdrucksstarkes, nicht-sprachbezogenes Audio wollen — Lachen, Seufzer, einfache Musik — und 4-8+ GB VRAM sowie den ungewissen Wartungsstatus akzeptieren können. Nutzen Sie Kokoro, ein 82-Millionen-Parameter-Modell unter Apache-2.0-Lizenz, wenn Ihre Anforderungen einfache Vertonung oder Vorlesetext ohne Cloning sind — es läuft problemlos auf der CPU und benötigt nur rund 1-2 GB VRAM, wenn Sie es doch auf einer GPU betreiben, sodass der Besitz einer GPU Sie nicht zur schwersten Option verpflichtet.',
+        'Nutzen Sie XTTS v2, wenn Sie das qualitativ beste Voice-Cloning aus einem kurzen Referenzclip wollen und Ihr Anwendungsfall privat, wissenschaftlich oder ein Prototyp ist — es benötigt 4-6 GB VRAM für Echtzeit-Inferenz, und seine Lizenz, die Coqui Public Model License (CPML), ist nicht-kommerziell. Nutzen Sie Chatterbox, wenn Sie Echtzeit-Konversations-Voice-Cloning unter einer vollständig freizügigen MIT-Lizenz wollen, auch für kommerzielle Produkte — es ist ein kleines Modell (rund 0,5 Milliarden Parameter auf seinem von Llama abgeleiteten Backbone), und CUDA bringt es auf Echtzeitgeschwindigkeit. Nutzen Sie Bark, wenn Sie ausdrucksstarkes, nicht-sprachbezogenes Audio wollen — Lachen, Seufzer, einfache Musik — und 4-8+ GB VRAM sowie den ungewissen Wartungsstatus akzeptieren können. Nutzen Sie Kokoro, ein 82-Millionen-Parameter-Modell unter Apache-2.0-Lizenz, wenn Ihre Anforderungen einfache Vertonung oder Vorlesetext ohne Cloning sind — es läuft problemlos auf der CPU und benötigt nur rund 1-2 GB VRAM, wenn Sie es doch auf einer GPU betreiben, sodass der Besitz einer GPU Sie nicht zur schwersten Option verpflichtet. Hinweis: Resemble AI hat Chatterbox im August 2026 eingestellt; laut README wird es nicht mehr gepflegt, ohne Support oder Updates.',
       bullets: [
         'XTTS v2: beste Voice-Cloning-Qualität, 4-6 GB VRAM empfohlen, CPML-Lizenz (nicht-kommerziell).',
         'Chatterbox: Echtzeit-Konversations-Cloning, ~0,5B-Parameter Llama-abgeleitetes Backbone, MIT-Lizenz (kommerzielle Nutzung möglich).',
@@ -527,7 +527,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Chatterbox, veröffentlicht von Resemble AI auf [GitHub](https://github.com/resemble-ai/chatterbox), ist die beste Wahl für GPU-Besitzer, die Echtzeit-Konversations-Voice-Cloning unter einer vollständig freizügigen, kommerzialisierbaren Lizenz wollen.** Es steht unter der **MIT-Lizenz**, die — anders als XTTS v2s nicht-kommerzielle CPML — kommerzielle Nutzung ohne separate Vereinbarung erlaubt.',
           'Chatterbox erscheint in mehreren Größen: eine Nano-Variante (110 Millionen Parameter), die laut Resemble AIs eigener Dokumentation auf 8 CPU-Kernen schneller als Echtzeit läuft, eine Turbo-Variante (350 Millionen Parameter) für niedrige Latenz, und eine mehrsprachige Variante (rund 500 Millionen Parameter, auf einem Backbone, das Llama 3 in seiner Architektur nennt), die über 20 Sprachen unterstützt. Zero-Shot-Voice-Cloning funktioniert aus einem Referenzaudioclip — Resemble AIs eigenes Beispiel nutzt einen 10-Sekunden-Clip, wobei das README keine offizielle Mindestdauer wie bei XTTS v2 angibt.',
-          'Chatterbox entwickelte sich 2026 weiter: Die Multilingual-Variante nutzt inzwischen standardmäßig eine neuere v3-Architektur (wählbar über den Parameter `t3_model="v3"`, die ursprüngliche Version bleibt als `t3_model="v2"` verfügbar), und Resemble AI ergänzte eine Flash-Variante auf Basis einer Diffusion-LLM-Architektur speziell für Deployments mit hohem Durchsatz, neben den bestehenden Nano- und Turbo-Größen.',
+          'Chatterbox ist eingestellt: Laut README von Resemble AI wird es seit August 2026 nicht mehr gepflegt, ohne Support oder Updates. Zum letzten Stand davor gehört: Die Multilingual-Variante nutzt standardmäßig eine v3-Architektur (wählbar über den Parameter `t3_model="v3"`, die ursprüngliche Version bleibt als `t3_model="v2"` verfügbar), und Resemble AI ergänzte eine Flash-Variante auf Basis einer Diffusion-LLM-Architektur speziell für Deployments mit hohem Durchsatz, neben den bestehenden Nano- und Turbo-Größen.',
           'Resemble AIs öffentliches README veröffentlicht weiterhin keinen einheitlichen VRAM-Wert — behandeln Sie jede spezifische GB-Zahl, die Sie anderswo sehen, als unbestätigt, bis Sie sie auf Ihrer eigenen Karte testen. Dokumentiert ist, aus NVIDIAs eigener NVIGI-Verpackung der Chatterbox-Modelle: rund 2,3 GB für Turbo nur für TTS, rund 3,5 GB für Multilingual nur für TTS, und 8,5 GB oder mehr für eine vollständige Pipeline, die Spracherkennung und Texterzeugung um den TTS-Schritt ergänzt. Das sind NVIDIAs Verpackungswerte, nicht Resemble AIs eigene veröffentlichte Zahlen, aber derzeit die konkretesten verfügbaren VRAM-Daten für Chatterbox. Sowohl CUDA als auch Apple Silicon (MPS) werden unterstützt.',
         ],
         items: [
@@ -535,7 +535,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Vermeiden Sie Chatterbox, wenn: Sie vor dem Hardwarekauf eine dokumentierte, garantierte VRAM-Mindestangabe direkt von Resemble AI benötigen — das Unternehmen hat weiterhin keine einheitliche veröffentlicht.',
           '**VRAM:** nicht einheitlich von Resemble AI veröffentlicht; NVIDIAs eigene Verpackung nennt ~2,3 GB (Turbo, nur TTS), ~3,5 GB (Multilingual, nur TTS) und ~8,5+ GB für eine vollständige ASR+TTS-Pipeline.',
           '**Am besten für:** kommerzielle Produkte, die Zero-Shot-Konversations-Voice-Cloning unter einer freizügigen Lizenz benötigen.',
-          'Chatterbox Multilingual nutzt inzwischen standardmäßig eine v3-Architektur, und eine neuere Flash-Variante (Diffusion-LLM-Architektur) zielt auf Deployments mit hohem Durchsatz — beide ergänzen die ursprünglichen Nano- und Turbo-Größen.',
+          'Chatterbox Multilingual nutzt inzwischen standardmäßig eine v3-Architektur, und eine neuere Flash-Variante (Diffusion-LLM-Architektur) zielt auf Deployments mit hohem Durchsatz — beide ergänzen die ursprünglichen Nano- und Turbo-Größen. Hinweis: Resemble AI hat Chatterbox im August 2026 eingestellt; laut README wird es nicht mehr gepflegt, ohne Support oder Updates.',
           'Jede Chatterbox-Ausgabe trägt Resemble AIs eigenes Perth-Wasserzeichen, laut Dokumentation ein nicht wahrnehmbares neuronales Wasserzeichen, das MP3-Kompression übersteht — ein eingebautes Herkunftssignal, kein Ersatz für Einwilligung (siehe Abschnitt Voice-Cloning und Einwilligung unten).',
         ],
       },
@@ -676,7 +676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Darf ich Chatterbox kommerziell nutzen?',
-            a: 'Ja. Chatterbox, veröffentlicht von Resemble AI, steht unter der MIT-Lizenz, die kommerzielle Nutzung ohne separate Vereinbarung erlaubt — anders als XTTS v2s nicht-kommerzielle CPML-Lizenz. Die Multilingual-Variante nutzt inzwischen standardmäßig eine neuere v3-Architektur, und eine Flash-Variante zielt auf Deployments mit hohem Durchsatz; keine dieser Änderungen betrifft die MIT-Lizenz.',
+            a: 'Ja. Chatterbox, veröffentlicht von Resemble AI, steht unter der MIT-Lizenz, die kommerzielle Nutzung ohne separate Vereinbarung erlaubt — anders als XTTS v2s nicht-kommerzielle CPML-Lizenz. Die Multilingual-Variante nutzt inzwischen standardmäßig eine neuere v3-Architektur, und eine Flash-Variante zielt auf Deployments mit hohem Durchsatz; keine dieser Änderungen betrifft die MIT-Lizenz. Hinweis: Resemble AI hat Chatterbox im August 2026 eingestellt; laut README wird es nicht mehr gepflegt, ohne Support oder Updates.',
           },
           {
             q: 'Was ist die beste GPU für TTS?',
@@ -712,7 +712,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Fazit',
         content:
-          'Für Leser, die bereits eine NVIDIA-GPU besitzen und sie für Text-zu-Sprache nutzen möchten, hängt die Wahl davon ab, was das Audio leisten muss. XTTS v2 ist die Wahl für die höchste erreichbare Voice-Cloning-Qualität in einem nicht-kommerziellen oder Forschungskontext, aufgrund seiner nicht-kommerziellen CPML-Lizenz — heute installierbar gehalten durch den community-betreuten [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS)-Fork, auch wenn sich die Lizenz selbst nicht geändert hat. Chatterbox ist die Wahl, wenn dieselbe Cloning-Fähigkeit in einem kommerziellen Produkt eingesetzt werden muss, dank seiner MIT-Lizenz und der auf Echtzeit ausgelegten kleineren Modellgrößen; es entwickelte sich 2026 mit einer v3-Multilingual-Architektur und einer neuen Flash-Variante für Deployments mit hohem Durchsatz weiter, was an der Lizenzlage hier jedoch nichts ändert. Bark ist speziell die Wahl, wenn das Projekt ausdrucksstarkes, nicht-sprachliches Audio benötigt — Lachen, Seufzer, einfache Musik — und dafür 8-12 GB VRAM investieren kann, mit dem Vorbehalt, dass sein Wartungsstatus ungewiss ist. Kokoro bleibt die richtige Wahl, wann immer Cloning nicht die Anforderung ist: Es läuft problemlos allein auf der CPU, sodass das Reservieren von GPU-VRAM dafür selten lohnt. Die neueren Einsteiger Fish Speech und F5-TTS sind einen Blick wert, stehen aber derzeit unter nicht-kommerziellen Lizenzen (CC-BY-NC-SA-4.0 bzw. CC-BY-NC), sodass sie die Empfehlung für ein kommerzielles Produkt nicht ändern. Im Zweifel starten Sie mit Kokoro für einfache Vertonung und steigen erst auf XTTS v2 oder Chatterbox um, sobald eine echte Cloning-Anforderung entsteht — so bleibt der VRAM Ihrer GPU für alles andere verfügbar, was Sie parallel betreiben, einschließlich eines lokalen LLM. Die Lizenzdetails zu jeder hier genannten Engine finden Sie in PromptQuorums [Leitfaden zu lokalen TTS- und Voice-Cloning-Lizenzen](/de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts).',
+          'Für Leser, die bereits eine NVIDIA-GPU besitzen und sie für Text-zu-Sprache nutzen möchten, hängt die Wahl davon ab, was das Audio leisten muss. XTTS v2 ist die Wahl für die höchste erreichbare Voice-Cloning-Qualität in einem nicht-kommerziellen oder Forschungskontext, aufgrund seiner nicht-kommerziellen CPML-Lizenz — heute installierbar gehalten durch den community-betreuten [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS)-Fork, auch wenn sich die Lizenz selbst nicht geändert hat. Chatterbox ist die Wahl, wenn dieselbe Cloning-Fähigkeit in einem kommerziellen Produkt eingesetzt werden muss, dank seiner MIT-Lizenz und der auf Echtzeit ausgelegten kleineren Modellgrößen; Resemble AI hat es im August 2026 eingestellt, es gibt also keine Updates und keinen Support mehr; die MIT-Lizenz selbst bleibt unverändert. Bark ist speziell die Wahl, wenn das Projekt ausdrucksstarkes, nicht-sprachliches Audio benötigt — Lachen, Seufzer, einfache Musik — und dafür 8-12 GB VRAM investieren kann, mit dem Vorbehalt, dass sein Wartungsstatus ungewiss ist. Kokoro bleibt die richtige Wahl, wann immer Cloning nicht die Anforderung ist: Es läuft problemlos allein auf der CPU, sodass das Reservieren von GPU-VRAM dafür selten lohnt. Die neueren Einsteiger Fish Speech und F5-TTS sind einen Blick wert, stehen aber derzeit unter nicht-kommerziellen Lizenzen (CC-BY-NC-SA-4.0 bzw. CC-BY-NC), sodass sie die Empfehlung für ein kommerzielles Produkt nicht ändern. Im Zweifel starten Sie mit Kokoro für einfache Vertonung und steigen erst auf XTTS v2 oder Chatterbox um, sobald eine echte Cloning-Anforderung entsteht — so bleibt der VRAM Ihrer GPU für alles andere verfügbar, was Sie parallel betreiben, einschließlich eines lokalen LLM. Die Lizenzdetails zu jeder hier genannten Engine finden Sie in PromptQuorums [Leitfaden zu lokalen TTS- und Voice-Cloning-Lizenzen](/de/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts).',
       },
       sources: {
         id: 'sources',
@@ -752,7 +752,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/best-local-tts-nvidia-gpu',
       inLanguage: 'de',
       datePublished: '2026-09-11',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -781,7 +781,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   fr: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -812,11 +812,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['XTTS v2', 'Chatterbox', 'Bark', 'Kokoro'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CUDA', 'CPU'],
     leadAnswerBlock:
-      '**Si vous avez un GPU NVIDIA, XTTS v2 est le meilleur moteur TTS local pour le clonage vocal, Chatterbox le meilleur pour le clonage conversationnel en temps réel, et Bark le meilleur pour l\'audio expressif non vocal — Kokoro reste le bon choix si vos besoins sont simples, car il n\'a presque pas besoin du GPU.** Les trois moteurs orientés GPU (XTTS v2, Chatterbox, Bark) fonctionnent aussi sur CPU, mais nettement plus lentement ; c\'est l\'accélération CUDA qui les rend praticables en temps réel ou en traitement par lots. Le choix dépend de votre besoin de clonage vocal, du VRAM disponible et de la compatibilité de la licence avec un projet commercial.',
+      '**Si vous avez un GPU NVIDIA, XTTS v2 est le meilleur moteur TTS local pour le clonage vocal, Chatterbox le meilleur pour le clonage conversationnel en temps réel, et Bark le meilleur pour l\'audio expressif non vocal — Kokoro reste le bon choix si vos besoins sont simples, car il n\'a presque pas besoin du GPU.** Les trois moteurs orientés GPU (XTTS v2, Chatterbox, Bark) fonctionnent aussi sur CPU, mais nettement plus lentement ; c\'est l\'accélération CUDA qui les rend praticables en temps réel ou en traitement par lots. Le choix dépend de votre besoin de clonage vocal, du VRAM disponible et de la compatibilité de la licence avec un projet commercial. À noter : Resemble AI a retiré Chatterbox en août 2026 ; selon son README, il n\'est plus maintenu, sans support ni mises à jour.',
     quickAnswerTop: {
       question: 'Quel moteur TTS local utiliser sur un GPU NVIDIA ?',
       answer:
-        'Utilisez XTTS v2 si vous voulez le clonage vocal de meilleure qualité à partir d\'un court extrait de référence, pour un usage personnel, de recherche ou de prototypage — il nécessite 4-6 Go de VRAM pour une inférence en temps réel, et sa licence, la Coqui Public Model License (CPML), est non commerciale. Utilisez Chatterbox pour du clonage vocal conversationnel en temps réel sous licence MIT entièrement permissive, y compris pour des produits commerciaux — c\'est un petit modèle (environ 0,5 milliard de paramètres sur son architecture dérivée de Llama), et c\'est CUDA qui le porte à une vitesse temps réel. Utilisez Bark si vous voulez de l\'audio expressif, non vocal — rires, soupirs, musique simple — et pouvez accepter 4-8 Go et plus de VRAM ainsi que son statut de maintenance incertain. Utilisez Kokoro, un modèle de 82 millions de paramètres sous licence Apache 2.0, pour de la narration simple ou de la lecture de texte sans clonage requis — il fonctionne bien sur CPU et n\'utilise qu\'environ 1-2 Go de VRAM si vous le faites tourner sur GPU, donc posséder un GPU ne vous oblige pas à choisir l\'option la plus lourde.',
+        'Utilisez XTTS v2 si vous voulez le clonage vocal de meilleure qualité à partir d\'un court extrait de référence, pour un usage personnel, de recherche ou de prototypage — il nécessite 4-6 Go de VRAM pour une inférence en temps réel, et sa licence, la Coqui Public Model License (CPML), est non commerciale. Utilisez Chatterbox pour du clonage vocal conversationnel en temps réel sous licence MIT entièrement permissive, y compris pour des produits commerciaux — c\'est un petit modèle (environ 0,5 milliard de paramètres sur son architecture dérivée de Llama), et c\'est CUDA qui le porte à une vitesse temps réel. Utilisez Bark si vous voulez de l\'audio expressif, non vocal — rires, soupirs, musique simple — et pouvez accepter 4-8 Go et plus de VRAM ainsi que son statut de maintenance incertain. Utilisez Kokoro, un modèle de 82 millions de paramètres sous licence Apache 2.0, pour de la narration simple ou de la lecture de texte sans clonage requis — il fonctionne bien sur CPU et n\'utilise qu\'environ 1-2 Go de VRAM si vous le faites tourner sur GPU, donc posséder un GPU ne vous oblige pas à choisir l\'option la plus lourde. À noter : Resemble AI a retiré Chatterbox en août 2026 ; selon son README, il n\'est plus maintenu, sans support ni mises à jour.',
       bullets: [
         'XTTS v2 : meilleure qualité de clonage vocal, 4-6 Go de VRAM recommandés, licence CPML (non commerciale).',
         'Chatterbox : clonage conversationnel en temps réel, architecture dérivée de Llama ~0,5 Md de paramètres, licence MIT (usage commercial possible).',
@@ -910,7 +910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Chatterbox, publié par Resemble AI sur [GitHub](https://github.com/resemble-ai/chatterbox), est le meilleur choix pour les possesseurs de GPU voulant du clonage vocal conversationnel en temps réel sous une licence entièrement permissive et compatible commercial.** Il est sous **licence MIT**, qui — contrairement à la CPML non commerciale de XTTS v2 — autorise l\'usage commercial sans accord séparé.',
           'Chatterbox est disponible en plusieurs tailles : une variante Nano (110 millions de paramètres) que la documentation de Resemble AI décrit comme plus rapide que le temps réel sur 8 cœurs CPU, une variante Turbo (350 millions de paramètres) conçue pour la faible latence, et une variante multilingue (environ 500 millions de paramètres, sur une architecture qui crédite Llama 3) prenant en charge plus de 20 langues. Le clonage vocal zero-shot fonctionne à partir d\'un extrait audio de référence — l\'exemple officiel de Resemble AI utilise un clip de 10 secondes, bien que le README n\'indique pas de durée minimale officielle comme celui de XTTS v2.',
-          'Chatterbox a continué d\'évoluer en 2026 : la variante Multilingual utilise désormais par défaut une architecture v3 plus récente (sélectionnable via le paramètre `t3_model="v3"`, l\'original restant disponible en `t3_model="v2"`), et Resemble AI a ajouté une variante Flash sur une architecture diffusion-LLM, pensée spécifiquement pour des déploiements à très fort débit, aux côtés des tailles Nano et Turbo existantes.',
+          'Chatterbox est retiré : selon le README de Resemble AI, il n\'est plus maintenu depuis août 2026, sans support ni mises à jour. Dernier état avant cela : la variante Multilingual utilise par défaut une architecture v3 (sélectionnable via le paramètre `t3_model="v3"`, l\'original restant disponible en `t3_model="v2"`), et Resemble AI a ajouté une variante Flash sur une architecture diffusion-LLM, pensée spécifiquement pour des déploiements à très fort débit, aux côtés des tailles Nano et Turbo existantes.',
           'Le README public de Resemble AI ne publie toujours pas de chiffre VRAM unique — traitez tout chiffre en Go précis vu ailleurs comme non vérifié tant que vous ne l\'avez pas testé sur votre propre carte. Ce qui est documenté, via le conditionnement NVIGI propre à NVIDIA des modèles Chatterbox : environ 2,3 Go pour Turbo en TTS seul, environ 3,5 Go pour Multilingual en TTS seul, et 8,5 Go ou plus pour un pipeline complet ajoutant reconnaissance vocale et génération de texte autour de l\'étape TTS. Ce sont les chiffres de conditionnement de NVIDIA, pas ceux publiés par Resemble AI elle-même, mais ils restent les données VRAM les plus concrètes disponibles pour Chatterbox aujourd\'hui. CUDA et Apple Silicon (MPS) sont tous deux pris en charge.',
         ],
         items: [
@@ -918,7 +918,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Évitez Chatterbox si : vous avez besoin d\'un chiffre VRAM minimum documenté et garanti directement par Resemble AI avant d\'acheter du matériel — l\'entreprise n\'en a toujours pas publié de chiffre unique.',
           '**VRAM :** non unifié par Resemble AI ; le conditionnement propre à NVIDIA indique ~2,3 Go (Turbo, TTS seul), ~3,5 Go (Multilingual, TTS seul) et ~8,5 Go et plus pour un pipeline ASR+TTS complet.',
           '**Idéal pour :** produits commerciaux nécessitant un clonage vocal conversationnel zero-shot sous licence permissive.',
-          'Chatterbox Multilingual utilise désormais par défaut une architecture v3, et une nouvelle variante Flash (architecture diffusion-LLM) cible les déploiements à fort débit — les deux s\'ajoutent aux tailles Nano et Turbo d\'origine.',
+          'Chatterbox Multilingual utilise désormais par défaut une architecture v3, et une nouvelle variante Flash (architecture diffusion-LLM) cible les déploiements à fort débit — les deux s\'ajoutent aux tailles Nano et Turbo d\'origine. À noter : Resemble AI a retiré Chatterbox en août 2026 ; selon son README, il n\'est plus maintenu, sans support ni mises à jour.',
           'Chaque sortie Chatterbox porte le filigrane Perth propre à Resemble AI, décrit dans sa documentation comme un filigrane neuronal imperceptible qui survit à la compression MP3 — un signal de provenance intégré, pas un substitut au consentement (voir la section Clonage vocal et consentement ci-dessous).',
         ],
       },
@@ -1059,7 +1059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Puis-je utiliser Chatterbox commercialement ?',
-            a: 'Oui. Chatterbox, publié par Resemble AI, est sous licence MIT, qui autorise l\'usage commercial sans accord séparé — contrairement à la licence CPML non commerciale de XTTS v2. La variante Multilingual utilise désormais par défaut une architecture v3 plus récente, et une variante Flash cible les déploiements à fort débit ; aucun de ces changements n\'affecte la licence MIT.',
+            a: 'Oui. Chatterbox, publié par Resemble AI, est sous licence MIT, qui autorise l\'usage commercial sans accord séparé — contrairement à la licence CPML non commerciale de XTTS v2. La variante Multilingual utilise désormais par défaut une architecture v3 plus récente, et une variante Flash cible les déploiements à fort débit ; aucun de ces changements n\'affecte la licence MIT. À noter : Resemble AI a retiré Chatterbox en août 2026 ; selon son README, il n\'est plus maintenu, sans support ni mises à jour.',
           },
           {
             q: 'Quel est le meilleur GPU pour le TTS ?',
@@ -1095,7 +1095,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Verdict',
         content:
-          'Pour les lecteurs possédant déjà un GPU NVIDIA et voulant l\'exploiter pour la synthèse vocale, le choix dépend de ce que l\'audio doit accomplir. XTTS v2 est le choix pour la meilleure qualité de clonage vocal atteignable dans un contexte non commercial ou de recherche, du fait de sa licence CPML non commerciale — maintenu installable aujourd\'hui grâce au fork communautaire [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS), même si la licence elle-même n\'a pas changé. Chatterbox est le choix quand cette même capacité de clonage doit être livrée dans un produit commercial, grâce à sa licence MIT et ses modèles plus petits conçus pour le temps réel ; il a continué d\'évoluer en 2026 avec une architecture v3 pour Multilingual et une nouvelle variante Flash pour les déploiements à fort débit, sans que cela change le calcul de licence ici. Bark est le choix spécifiquement quand le projet a besoin d\'audio expressif non vocal — rires, soupirs, musique simple — et peut consacrer 8-12 Go de VRAM pour l\'obtenir, avec la réserve que son statut de maintenance est incertain. Kokoro reste le bon choix dès lors que le clonage n\'est pas requis : il tourne confortablement sur CPU seul, donc réserver du VRAM GPU pour lui vaut rarement la peine. Les nouveaux arrivants Fish Speech et F5-TTS sont à surveiller mais restent sous licence non commerciale (CC-BY-NC-SA-4.0 et CC-BY-NC respectivement), donc ils ne changent pas la recommandation pour un produit commercial. En cas de doute, commencez avec Kokoro pour de la narration simple et ne passez à XTTS v2 ou Chatterbox qu\'une fois un véritable besoin de clonage identifié — cela garde le VRAM de votre GPU disponible pour tout ce que vous faites tourner à côté, y compris un LLM local. Pour les détails de licence de chaque moteur mentionné ici, voir le [guide des licences TTS et clonage vocal locaux](/fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) de PromptQuorum.',
+          'Pour les lecteurs possédant déjà un GPU NVIDIA et voulant l\'exploiter pour la synthèse vocale, le choix dépend de ce que l\'audio doit accomplir. XTTS v2 est le choix pour la meilleure qualité de clonage vocal atteignable dans un contexte non commercial ou de recherche, du fait de sa licence CPML non commerciale — maintenu installable aujourd\'hui grâce au fork communautaire [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS), même si la licence elle-même n\'a pas changé. Chatterbox est le choix quand cette même capacité de clonage doit être livrée dans un produit commercial, grâce à sa licence MIT et ses modèles plus petits conçus pour le temps réel ; Resemble AI l\'a retiré en août 2026, il ne recevra donc plus de mises à jour ni de support ; la licence MIT reste inchangée. Bark est le choix spécifiquement quand le projet a besoin d\'audio expressif non vocal — rires, soupirs, musique simple — et peut consacrer 8-12 Go de VRAM pour l\'obtenir, avec la réserve que son statut de maintenance est incertain. Kokoro reste le bon choix dès lors que le clonage n\'est pas requis : il tourne confortablement sur CPU seul, donc réserver du VRAM GPU pour lui vaut rarement la peine. Les nouveaux arrivants Fish Speech et F5-TTS sont à surveiller mais restent sous licence non commerciale (CC-BY-NC-SA-4.0 et CC-BY-NC respectivement), donc ils ne changent pas la recommandation pour un produit commercial. En cas de doute, commencez avec Kokoro pour de la narration simple et ne passez à XTTS v2 ou Chatterbox qu\'une fois un véritable besoin de clonage identifié — cela garde le VRAM de votre GPU disponible pour tout ce que vous faites tourner à côté, y compris un LLM local. Pour les détails de licence de chaque moteur mentionné ici, voir le [guide des licences TTS et clonage vocal locaux](/fr/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) de PromptQuorum.',
       },
       sources: {
         id: 'sources',
@@ -1135,7 +1135,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/best-local-tts-nvidia-gpu',
       inLanguage: 'fr',
       datePublished: '2026-09-11',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1164,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   es: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -1195,11 +1195,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['XTTS v2', 'Chatterbox', 'Bark', 'Kokoro'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CUDA', 'CPU'],
     leadAnswerBlock:
-      '**Si tienes una GPU NVIDIA, XTTS v2 es el mejor motor TTS local para clonación de voz, Chatterbox el mejor para clonación conversacional en tiempo real, y Bark el mejor para audio expresivo no verbal — Kokoro sigue siendo la opción correcta si tus necesidades son simples, ya que apenas necesita la GPU.** Los tres motores orientados a GPU (XTTS v2, Chatterbox, Bark) también funcionan en CPU, pero notablemente más lento; la aceleración CUDA es lo que los hace prácticos para uso en tiempo real o por lotes. Cuál instalar depende de si necesitas clonación de voz, cuánta VRAM tienes disponible y si la licencia encaja con un proyecto comercial.',
+      '**Si tienes una GPU NVIDIA, XTTS v2 es el mejor motor TTS local para clonación de voz, Chatterbox el mejor para clonación conversacional en tiempo real, y Bark el mejor para audio expresivo no verbal — Kokoro sigue siendo la opción correcta si tus necesidades son simples, ya que apenas necesita la GPU.** Los tres motores orientados a GPU (XTTS v2, Chatterbox, Bark) también funcionan en CPU, pero notablemente más lento; la aceleración CUDA es lo que los hace prácticos para uso en tiempo real o por lotes. Cuál instalar depende de si necesitas clonación de voz, cuánta VRAM tienes disponible y si la licencia encaja con un proyecto comercial. Nota: Resemble AI retiró Chatterbox en agosto de 2026; según su README ya no se mantiene, sin soporte ni actualizaciones.',
     quickAnswerTop: {
       question: '¿Qué motor TTS local debería usar en una GPU NVIDIA?',
       answer:
-        'Usa XTTS v2 si quieres la clonación de voz de mejor calidad a partir de un clip de referencia corto y tu caso de uso es personal, de investigación o de prototipado — necesita 4-6 GB de VRAM para inferencia en tiempo real, y su licencia, la Coqui Public Model License (CPML), es no comercial. Usa Chatterbox si quieres clonación de voz conversacional en tiempo real bajo una licencia MIT totalmente permisiva, incluso para productos comerciales — es un modelo pequeño (unos 0,5 mil millones de parámetros sobre su arquitectura derivada de Llama), y CUDA es lo que lo lleva a velocidad de tiempo real. Usa Bark si quieres audio expresivo, no vocal — risas, suspiros, música simple — y puedes asumir entre 4 y más de 8 GB de VRAM y su estado de mantenimiento incierto. Usa Kokoro, un modelo de 82 millones de parámetros con licencia Apache 2.0, si tus necesidades son narración simple o lectura de texto sin clonación — funciona bien en CPU y solo usa entre 1 y 2 GB de VRAM si lo ejecutas en una GPU, por lo que tener una GPU no te obliga a usar la opción más pesada.',
+        'Usa XTTS v2 si quieres la clonación de voz de mejor calidad a partir de un clip de referencia corto y tu caso de uso es personal, de investigación o de prototipado — necesita 4-6 GB de VRAM para inferencia en tiempo real, y su licencia, la Coqui Public Model License (CPML), es no comercial. Usa Chatterbox si quieres clonación de voz conversacional en tiempo real bajo una licencia MIT totalmente permisiva, incluso para productos comerciales — es un modelo pequeño (unos 0,5 mil millones de parámetros sobre su arquitectura derivada de Llama), y CUDA es lo que lo lleva a velocidad de tiempo real. Usa Bark si quieres audio expresivo, no vocal — risas, suspiros, música simple — y puedes asumir entre 4 y más de 8 GB de VRAM y su estado de mantenimiento incierto. Usa Kokoro, un modelo de 82 millones de parámetros con licencia Apache 2.0, si tus necesidades son narración simple o lectura de texto sin clonación — funciona bien en CPU y solo usa entre 1 y 2 GB de VRAM si lo ejecutas en una GPU, por lo que tener una GPU no te obliga a usar la opción más pesada. Nota: Resemble AI retiró Chatterbox en agosto de 2026; según su README ya no se mantiene, sin soporte ni actualizaciones.',
       bullets: [
         'XTTS v2: mejor calidad de clonación de voz, 4-6 GB de VRAM recomendados, licencia CPML (no comercial).',
         'Chatterbox: clonación conversacional en tiempo real, arquitectura derivada de Llama de ~0,5B de parámetros, licencia MIT (uso comercial permitido).',
@@ -1293,7 +1293,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Chatterbox, publicado por Resemble AI en [GitHub](https://github.com/resemble-ai/chatterbox), es la mejor opción para propietarios de GPU que quieren clonación de voz conversacional en tiempo real bajo una licencia totalmente permisiva y apta para uso comercial.** Está bajo la **licencia MIT**, que — a diferencia de la CPML no comercial de XTTS v2 — permite el uso comercial sin un acuerdo aparte.',
           'Chatterbox viene en varios tamaños: una variante Nano (110 millones de parámetros) que la propia documentación de Resemble AI describe como más rápida que tiempo real en 8 núcleos de CPU, una variante Turbo (350 millones de parámetros) diseñada para baja latencia, y una variante multilingüe (unos 500 millones de parámetros, sobre una arquitectura que atribuye a Llama 3) que admite más de 20 idiomas. La clonación de voz zero-shot funciona a partir de un clip de audio de referencia — el ejemplo oficial de Resemble AI usa un clip de 10 segundos, aunque el README no indica una duración mínima oficial como sí hace el de XTTS v2.',
-          'Chatterbox siguió evolucionando durante 2026: la variante Multilingual ahora usa por defecto una arquitectura v3 más reciente (seleccionable mediante el parámetro `t3_model="v3"`, con la original aún disponible como `t3_model="v2"`), y Resemble AI añadió una variante Flash basada en una arquitectura de difusión-LLM, pensada específicamente para despliegues de alto rendimiento, junto a los tamaños Nano y Turbo existentes.',
+          'Chatterbox está retirado: según el README de Resemble AI, desde agosto de 2026 ya no se mantiene, sin soporte ni actualizaciones. Último estado previo: la variante Multilingual usa por defecto una arquitectura v3 (seleccionable mediante el parámetro `t3_model="v3"`, con la original aún disponible como `t3_model="v2"`), y Resemble AI añadió una variante Flash basada en una arquitectura de difusión-LLM, pensada específicamente para despliegues de alto rendimiento, junto a los tamaños Nano y Turbo existentes.',
           'El README público de Resemble AI sigue sin publicar una cifra única de VRAM, así que trata cualquier número específico en GB que veas en otro lugar como no verificado hasta que lo pruebes en tu propia tarjeta. Lo documentado, a partir del empaquetado NVIGI propio de NVIDIA de los modelos Chatterbox: unos 2,3 GB para Turbo solo en TTS, unos 3,5 GB para Multilingual solo en TTS, y 8,5 GB o más para una canalización completa que añade reconocimiento de voz y generación de texto alrededor del paso de TTS. Son las cifras de empaquetado de NVIDIA, no las propias de Resemble AI, pero son los datos de VRAM más concretos disponibles para Chatterbox hoy. Se admiten tanto CUDA como Apple Silicon (MPS).',
         ],
         items: [
@@ -1301,7 +1301,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Evita Chatterbox si: necesitas una cifra de VRAM mínima documentada y garantizada directamente por Resemble AI antes de comprar hardware — la empresa sigue sin publicar una cifra única.',
           '**VRAM:** no unificada por Resemble AI; el empaquetado propio de NVIDIA indica ~2,3 GB (Turbo, solo TTS), ~3,5 GB (Multilingual, solo TTS) y ~8,5+ GB para una canalización ASR+TTS completa.',
           '**Ideal para:** productos comerciales que necesiten clonación de voz conversacional zero-shot bajo una licencia permisiva.',
-          'Chatterbox Multilingual ahora usa por defecto una arquitectura v3, y una nueva variante Flash (arquitectura de difusión-LLM) apunta a despliegues de alto rendimiento — ambas se suman a los tamaños Nano y Turbo originales.',
+          'Chatterbox Multilingual ahora usa por defecto una arquitectura v3, y una nueva variante Flash (arquitectura de difusión-LLM) apunta a despliegues de alto rendimiento — ambas se suman a los tamaños Nano y Turbo originales. Nota: Resemble AI retiró Chatterbox en agosto de 2026; según su README ya no se mantiene, sin soporte ni actualizaciones.',
           'Cada salida de Chatterbox lleva la marca de agua Perth propia de Resemble AI, descrita en su documentación como una marca de agua neuronal imperceptible que sobrevive a la compresión MP3 — una señal de procedencia integrada, no un sustituto del consentimiento (ver la sección Clonación de voz y consentimiento más abajo).',
         ],
       },
@@ -1442,7 +1442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '¿Puedo usar Chatterbox comercialmente?',
-            a: 'Sí. Chatterbox, publicado por Resemble AI, tiene licencia MIT, que permite uso comercial sin un acuerdo aparte — a diferencia de la licencia CPML no comercial de XTTS v2. La variante Multilingual ahora usa por defecto una arquitectura v3 más reciente, y una variante Flash apunta a despliegues de alto rendimiento; ninguno de estos cambios afecta a la licencia MIT.',
+            a: 'Sí. Chatterbox, publicado por Resemble AI, tiene licencia MIT, que permite uso comercial sin un acuerdo aparte — a diferencia de la licencia CPML no comercial de XTTS v2. La variante Multilingual ahora usa por defecto una arquitectura v3 más reciente, y una variante Flash apunta a despliegues de alto rendimiento; ninguno de estos cambios afecta a la licencia MIT. Nota: Resemble AI retiró Chatterbox en agosto de 2026; según su README ya no se mantiene, sin soporte ni actualizaciones.',
           },
           {
             q: '¿Cuál es la mejor GPU para TTS?',
@@ -1478,7 +1478,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredicto',
         content:
-          'Para lectores que ya tienen una GPU NVIDIA y quieren usarla para texto a voz, la elección depende de lo que el audio necesite hacer. XTTS v2 es la opción para la mayor calidad de clonación de voz alcanzable en un contexto no comercial o de investigación, dada su licencia CPML no comercial — mantenida instalable hoy gracias a la bifurcación comunitaria [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS), aunque la licencia en sí no haya cambiado. Chatterbox es la opción cuando esa misma capacidad de clonación necesita llevarse a un producto comercial, gracias a su licencia MIT y sus tamaños de modelo más pequeños orientados al tiempo real; siguió evolucionando en 2026 con una arquitectura v3 para Multilingual y una nueva variante Flash para despliegues de alto rendimiento, sin que eso cambie el panorama de licencias aquí. Bark es la opción específicamente cuando el proyecto necesita audio expresivo no vocal — risas, suspiros, música simple — y puede permitirse gastar 8-12 GB de VRAM para conseguirlo, con la salvedad de que su estado de mantenimiento es incierto. Kokoro sigue siendo la opción correcta siempre que la clonación no sea el requisito: funciona cómodamente solo con CPU, así que reservar VRAM de GPU para él rara vez merece la pena. Los recién llegados Fish Speech y F5-TTS merecen seguimiento, pero siguen con licencia no comercial (CC-BY-NC-SA-4.0 y CC-BY-NC respectivamente), así que no cambian la recomendación para un producto comercial. Si tienes dudas, empieza con Kokoro para narración simple y sube a XTTS v2 o Chatterbox solo cuando aparezca un requisito real de clonación — eso mantiene la VRAM de tu GPU disponible para lo que sea que ejecutes junto a ello, incluido un LLM local. Para los detalles de licencia de cada motor mencionado aquí, consulta la [guía de licencias de TTS y clonación de voz locales](/es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) de PromptQuorum.',
+          'Para lectores que ya tienen una GPU NVIDIA y quieren usarla para texto a voz, la elección depende de lo que el audio necesite hacer. XTTS v2 es la opción para la mayor calidad de clonación de voz alcanzable en un contexto no comercial o de investigación, dada su licencia CPML no comercial — mantenida instalable hoy gracias a la bifurcación comunitaria [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS), aunque la licencia en sí no haya cambiado. Chatterbox es la opción cuando esa misma capacidad de clonación necesita llevarse a un producto comercial, gracias a su licencia MIT y sus tamaños de modelo más pequeños orientados al tiempo real; Resemble AI lo retiró en agosto de 2026, así que no recibirá más actualizaciones ni soporte; la licencia MIT no cambia. Bark es la opción específicamente cuando el proyecto necesita audio expresivo no vocal — risas, suspiros, música simple — y puede permitirse gastar 8-12 GB de VRAM para conseguirlo, con la salvedad de que su estado de mantenimiento es incierto. Kokoro sigue siendo la opción correcta siempre que la clonación no sea el requisito: funciona cómodamente solo con CPU, así que reservar VRAM de GPU para él rara vez merece la pena. Los recién llegados Fish Speech y F5-TTS merecen seguimiento, pero siguen con licencia no comercial (CC-BY-NC-SA-4.0 y CC-BY-NC respectivamente), así que no cambian la recomendación para un producto comercial. Si tienes dudas, empieza con Kokoro para narración simple y sube a XTTS v2 o Chatterbox solo cuando aparezca un requisito real de clonación — eso mantiene la VRAM de tu GPU disponible para lo que sea que ejecutes junto a ello, incluido un LLM local. Para los detalles de licencia de cada motor mencionado aquí, consulta la [guía de licencias de TTS y clonación de voz locales](/es/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) de PromptQuorum.',
       },
       sources: {
         id: 'sources',
@@ -1518,7 +1518,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/best-local-tts-nvidia-gpu',
       inLanguage: 'es',
       datePublished: '2026-09-11',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1547,7 +1547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ja: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -1578,11 +1578,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['XTTS v2', 'Chatterbox', 'Bark', 'Kokoro'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CUDA', 'CPU'],
     leadAnswerBlock:
-      '**NVIDIA GPUを持っているなら、ボイスクローニングにはXTTS v2、リアルタイムの会話型クローニングにはChatterbox、非音声の表現力豊かな音声にはBarkが最良のローカルTTSエンジンです。ニーズがシンプルであれば、GPUをほとんど必要としないKokoroが引き続き正しい選択肢です。** GPU志向の3モデル(XTTS v2、Chatterbox、Bark)はいずれもCPUで動作しますが、明らかに遅くなります。CUDAアクセラレーションがあって初めて、リアルタイムやバッチ処理での実用性が生まれます。どれをインストールすべきかは、ボイスクローニングが必要かどうか、使えるVRAMの余裕、そして商用プロジェクトにライセンスが合致するかによって決まります。',
+      '**NVIDIA GPUを持っているなら、ボイスクローニングにはXTTS v2、リアルタイムの会話型クローニングにはChatterbox、非音声の表現力豊かな音声にはBarkが最良のローカルTTSエンジンです。ニーズがシンプルであれば、GPUをほとんど必要としないKokoroが引き続き正しい選択肢です。** GPU志向の3モデル(XTTS v2、Chatterbox、Bark)はいずれもCPUで動作しますが、明らかに遅くなります。CUDAアクセラレーションがあって初めて、リアルタイムやバッチ処理での実用性が生まれます。どれをインストールすべきかは、ボイスクローニングが必要かどうか、使えるVRAMの余裕、そして商用プロジェクトにライセンスが合致するかによって決まります。注意：Resemble AIは2026年8月にChatterboxの提供を終了しました。READMEによると保守は終了しており、サポートや更新はありません。',
     quickAnswerTop: {
       question: 'NVIDIA GPU上でどのローカルTTSエンジンを使うべきか?',
       answer:
-        '短い参照クリップから最高品質のボイスクローニングを求め、用途が個人利用・研究・プロトタイピングであればXTTS v2を使いましょう。リアルタイム推論には4-6GBのVRAMが必要で、そのライセンスであるCoqui Public Model License(CPML)は非商用です。商用製品を含めてリアルタイムの会話型ボイスクローニングを完全に自由なMITライセンスで使いたいならChatterboxを使いましょう。小型モデル(Llama派生のバックボーンで約5億パラメータ)で、CUDAによってリアルタイム速度が実現します。非音声で表現力豊かな音声(笑い声、ため息、シンプルな音楽)が欲しく、4-8GB以上のVRAMと不確かなメンテナンス状況を許容できるならBarkを使いましょう。クローニングを必要としないシンプルなナレーションや読み上げテキストが用途なら、Apache 2.0ライセンスの8200万パラメータモデルKokoroを使いましょう。CPUで問題なく動作し、GPUで実行する場合でもVRAMは約1-2GBしか使わないため、GPUを持っているからといって最も重い選択肢を使う義務はありません。',
+        '短い参照クリップから最高品質のボイスクローニングを求め、用途が個人利用・研究・プロトタイピングであればXTTS v2を使いましょう。リアルタイム推論には4-6GBのVRAMが必要で、そのライセンスであるCoqui Public Model License(CPML)は非商用です。商用製品を含めてリアルタイムの会話型ボイスクローニングを完全に自由なMITライセンスで使いたいならChatterboxを使いましょう。小型モデル(Llama派生のバックボーンで約5億パラメータ)で、CUDAによってリアルタイム速度が実現します。非音声で表現力豊かな音声(笑い声、ため息、シンプルな音楽)が欲しく、4-8GB以上のVRAMと不確かなメンテナンス状況を許容できるならBarkを使いましょう。クローニングを必要としないシンプルなナレーションや読み上げテキストが用途なら、Apache 2.0ライセンスの8200万パラメータモデルKokoroを使いましょう。CPUで問題なく動作し、GPUで実行する場合でもVRAMは約1-2GBしか使わないため、GPUを持っているからといって最も重い選択肢を使う義務はありません。注意：Resemble AIは2026年8月にChatterboxの提供を終了しました。READMEによると保守は終了しており、サポートや更新はありません。',
       bullets: [
         'XTTS v2: 最高のボイスクローニング品質、4-6GBのVRAMを推奨、CPMLライセンス(非商用)。',
         'Chatterbox: リアルタイムの会話型クローニング、Llama派生バックボーンで約5億パラメータ、MITライセンス(商用利用可)。',
@@ -1676,7 +1676,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Resemble AIが[GitHub](https://github.com/resemble-ai/chatterbox)で公開したChatterboxは、完全に自由で商用利用可能なライセンスのもとでリアルタイムの会話型ボイスクローニングを求めるGPU所有者にとって最良の選択肢である。** **MITライセンス**のもとにあり、XTTS v2の非商用CPMLとは異なり、別途の契約なしで商用利用が可能である。',
           'Chatterboxは複数のサイズで提供されている。Resemble AI自身のドキュメントによれば8コアのCPUでリアルタイムより高速に動作するNanoバリアント(1億1000万パラメータ)、低遅延向けのTurboバリアント(3億5000万パラメータ)、そしてアーキテクチャにLlama 3を由来として挙げるバックボーンを持ち20以上の言語をサポートするMultilingualバリアント(約5億パラメータ)がある。ゼロショットのボイスクローニングは参照オーディオクリップから機能する — Resemble AI自身の例では10秒のクリップを使用しているが、READMEにはXTTS v2のような公式な最小時間の記載はない。',
-          'Chatterboxは2026年を通じて進化を続けた。Multilingualバリアントは現在、新しいv3アーキテクチャをデフォルトで使用し(`t3_model="v3"`パラメータで選択可能、元のアーキテクチャは`t3_model="v2"`として引き続き利用可能)、Resemble AIは既存のNanoとTurboのサイズに加え、diffusion-LLMアーキテクチャをベースに高スループットの大規模展開向けに設計されたFlashバリアントを追加した。',
+          'Chatterboxは提供終了です。Resemble AIのREADMEによると、2026年8月以降は保守されておらず、サポートや更新はありません。終了前の最終状態では、Multilingualバリアントはv3アーキテクチャがデフォルトで(`t3_model="v3"`パラメータで選択可能、元のアーキテクチャは`t3_model="v2"`として引き続き利用可能)、Resemble AIは既存のNanoとTurboのサイズに加え、diffusion-LLMアーキテクチャをベースに高スループットの大規模展開向けに設計されたFlashバリアントを追加した。',
           'Resemble AIの公開READMEには依然として統一されたVRAM値が記載されていないため、他の場所で見かける具体的なGB数値は、自分のカードでテストするまでは未確認のものとして扱うこと。文書化されているのは、NVIDIA独自のChatterboxモデルのNVIGIパッケージングによる値である。TTS単体でのTurboは約2.3GB、TTS単体でのMultilingualは約3.5GB、音声認識とテキスト生成をTTSステップの前後に追加したフルパイプラインでは8.5GB以上となる。これらはResemble AI自身の公開数値ではなくNVIDIAのパッケージング数値だが、現時点でChatterboxについて入手できる最も具体的なVRAMデータである。CUDAとApple Silicon(MPS)の両方がサポートされている。',
         ],
         items: [
@@ -1684,7 +1684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Chatterboxを避けるべき場合: ハードウェアを購入する前に、Resemble AI自身が文書化し保証した最小VRAM値が必要な場合 — 同社は依然として統一された数値を公開していない。',
           '**VRAM:** Resemble AIによる統一値は未公開。NVIDIA独自のパッケージングでは約2.3GB(Turbo、TTS単体)、約3.5GB(Multilingual、TTS単体)、フルのASR+TTSパイプラインで約8.5GB以上とされている。',
           '**最適な用途:** 自由なライセンスのもとでゼロショットの会話型ボイスクローニングを必要とする商用製品。',
-          'Chatterbox Multilingualは現在v3アーキテクチャをデフォルトで使用し、新しいFlashバリアント(diffusion-LLMアーキテクチャ)は高スループットの大規模展開を対象としている — どちらも元のNanoとTurboのサイズに加わる形である。',
+          'Chatterbox Multilingualは現在v3アーキテクチャをデフォルトで使用し、新しいFlashバリアント(diffusion-LLMアーキテクチャ)は高スループットの大規模展開を対象としている — どちらも元のNanoとTurboのサイズに加わる形である。注意：Resemble AIは2026年8月にChatterboxの提供を終了しました。READMEによると保守は終了しており、サポートや更新はありません。',
           'Chatterboxの出力にはすべてResemble AI独自のPerth電子透かしが付与されており、ドキュメントではMP3圧縮を経ても残る知覚不能なニューラル透かしと説明されている — これは組み込みの出所シグナルであり、同意の代替物ではない(下記のボイスクローニングと同意のセクションを参照)。',
         ],
       },
@@ -1825,7 +1825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Chatterboxを商用利用できるか?',
-            a: 'はい。Resemble AIがリリースしたChatterboxはMITライセンスのもとにあり、別途の契約なしで商用利用が可能である — XTTS v2の非商用CPMLライセンスとは異なる。Multilingualバリアントは現在v3アーキテクチャをデフォルトで使用し、Flashバリアントは高スループットの展開を対象としているが、いずれもMITライセンスには影響しない。',
+            a: 'はい。Resemble AIがリリースしたChatterboxはMITライセンスのもとにあり、別途の契約なしで商用利用が可能である — XTTS v2の非商用CPMLライセンスとは異なる。Multilingualバリアントは現在v3アーキテクチャをデフォルトで使用し、Flashバリアントは高スループットの展開を対象としているが、いずれもMITライセンスには影響しない。注意：Resemble AIは2026年8月にChatterboxの提供を終了しました。READMEによると保守は終了しており、サポートや更新はありません。',
           },
           {
             q: 'TTSに最適なGPUは何か?',
@@ -1861,7 +1861,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '結論',
         content:
-          'すでにNVIDIA GPUを持っていて、それをテキスト読み上げに活用したい読者にとって、選択はその音声に何をさせたいかによって決まる。非商用のCPMLライセンスを踏まえると、非商用または研究用途で達成可能な最高のボイスクローニング品質を求めるならXTTS v2が選択肢となる — ライセンス自体は変わっていないものの、コミュニティ維持の[idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS)フォークによって今日もインストール可能な状態が保たれている。同じクローニング能力を商用製品として出荷する必要がある場合は、MITライセンスとリアルタイム志向の小型モデルサイズを備えたChatterboxが選択肢となる。2026年にはMultilingual向けのv3アーキテクチャと、高スループット展開向けの新しいFlashバリアントで進化を続けたが、ここでのライセンスの考え方は変わらない。プロジェクトが表現力豊かな非音声オーディオ — 笑い声、ため息、シンプルな音楽 — を必要とし、それを得るために8-12GBのVRAMを費やせる場合は、メンテナンス状況が不確かである点に留意しつつBarkが選択肢となる。クローニングが要件でない限り、Kokoroは引き続き正しい選択肢である。CPUのみで問題なく動作するため、そのためにGPUのVRAMを確保する価値はほとんどない。新しい選択肢であるFish SpeechとF5-TTSは注目に値するが、現時点では非商用ライセンス(それぞれCC-BY-NC-SA-4.0とCC-BY-NC)のもとにあるため、商用製品向けの推奨は変わらない。迷ったら、単純なナレーションにはKokoroから始め、本当にクローニングの要件が出てきた段階で初めてXTTS v2やChatterboxに移行する — そうすることで、ローカルLLMを含め、並行して動かす他の処理のためにGPUのVRAMを確保しておける。ここで挙げた各エンジンのライセンスの詳細については、PromptQuorumの[ローカルTTSおよびボイスクローニングのライセンスガイド](/ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts)を参照。',
+          'すでにNVIDIA GPUを持っていて、それをテキスト読み上げに活用したい読者にとって、選択はその音声に何をさせたいかによって決まる。非商用のCPMLライセンスを踏まえると、非商用または研究用途で達成可能な最高のボイスクローニング品質を求めるならXTTS v2が選択肢となる — ライセンス自体は変わっていないものの、コミュニティ維持の[idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS)フォークによって今日もインストール可能な状態が保たれている。同じクローニング能力を商用製品として出荷する必要がある場合は、MITライセンスとリアルタイム志向の小型モデルサイズを備えたChatterboxが選択肢となる。ただしResemble AIは2026年8月に提供を終了しており、今後の更新やサポートはない。MITライセンス自体は変わらない。プロジェクトが表現力豊かな非音声オーディオ — 笑い声、ため息、シンプルな音楽 — を必要とし、それを得るために8-12GBのVRAMを費やせる場合は、メンテナンス状況が不確かである点に留意しつつBarkが選択肢となる。クローニングが要件でない限り、Kokoroは引き続き正しい選択肢である。CPUのみで問題なく動作するため、そのためにGPUのVRAMを確保する価値はほとんどない。新しい選択肢であるFish SpeechとF5-TTSは注目に値するが、現時点では非商用ライセンス(それぞれCC-BY-NC-SA-4.0とCC-BY-NC)のもとにあるため、商用製品向けの推奨は変わらない。迷ったら、単純なナレーションにはKokoroから始め、本当にクローニングの要件が出てきた段階で初めてXTTS v2やChatterboxに移行する — そうすることで、ローカルLLMを含め、並行して動かす他の処理のためにGPUのVRAMを確保しておける。ここで挙げた各エンジンのライセンスの詳細については、PromptQuorumの[ローカルTTSおよびボイスクローニングのライセンスガイド](/ja/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts)を参照。',
       },
       sources: {
         id: 'sources',
@@ -1901,7 +1901,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/best-local-tts-nvidia-gpu',
       inLanguage: 'ja',
       datePublished: '2026-09-11',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -1930,7 +1930,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   zh: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -1961,11 +1961,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['XTTS v2', 'Chatterbox', 'Bark', 'Kokoro'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CUDA', 'CPU'],
     leadAnswerBlock:
-      '**如果你有 NVIDIA GPU,声音克隆首选 XTTS v2,实时对话式克隆首选 Chatterbox,非语音表现力音频首选 Bark——如果需求简单,Kokoro 仍是正确选择,因为它几乎不需要 GPU。** 三款面向 GPU 的引擎(XTTS v2、Chatterbox、Bark)也能在 CPU 上运行,但速度明显更慢;正是 CUDA 加速让它们在实时或批量场景下变得实用。安装哪一款取决于你是否需要声音克隆、有多少 VRAM 可用,以及许可证是否适合商业项目。',
+      '**如果你有 NVIDIA GPU,声音克隆首选 XTTS v2,实时对话式克隆首选 Chatterbox,非语音表现力音频首选 Bark——如果需求简单,Kokoro 仍是正确选择,因为它几乎不需要 GPU。** 三款面向 GPU 的引擎(XTTS v2、Chatterbox、Bark)也能在 CPU 上运行,但速度明显更慢;正是 CUDA 加速让它们在实时或批量场景下变得实用。安装哪一款取决于你是否需要声音克隆、有多少 VRAM 可用,以及许可证是否适合商业项目。注意：Resemble AI 已于 2026 年 8 月停止 Chatterbox 项目；其 README 称该项目不再维护，不提供支持或更新。',
     quickAnswerTop: {
       question: '在 NVIDIA GPU 上应该运行哪款本地 TTS 引擎?',
       answer:
-        '如果你想要从短参考片段获得质量最高的声音克隆,且用途是个人、研究或原型开发,请运行 XTTS v2——实时推理需要 4-6 GB VRAM,其许可证 Coqui Public Model License(CPML)为非商业许可。如果你想要在完全宽松的 MIT 许可证下实现实时对话式声音克隆,包括用于商业产品,请运行 Chatterbox——这是一个小模型(在其源自 Llama 的骨干网络上约有 5 亿参数),CUDA 使其达到实时速度。如果你想要富有表现力的非语音音频——笑声、叹息、简单音乐——并能接受 4-8+ GB VRAM 及其不确定的维护状态,请运行 Bark。如果你的需求是简单的旁白或朗读文本,不需要克隆,请运行 Kokoro,这是一个采用 Apache 2.0 许可证、8200 万参数的模型——它在 CPU 上运行良好,即使放到 GPU 上也只占用约 1-2 GB VRAM,因此拥有 GPU 并不意味着必须使用最重的选项。',
+        '如果你想要从短参考片段获得质量最高的声音克隆,且用途是个人、研究或原型开发,请运行 XTTS v2——实时推理需要 4-6 GB VRAM,其许可证 Coqui Public Model License(CPML)为非商业许可。如果你想要在完全宽松的 MIT 许可证下实现实时对话式声音克隆,包括用于商业产品,请运行 Chatterbox——这是一个小模型(在其源自 Llama 的骨干网络上约有 5 亿参数),CUDA 使其达到实时速度。如果你想要富有表现力的非语音音频——笑声、叹息、简单音乐——并能接受 4-8+ GB VRAM 及其不确定的维护状态,请运行 Bark。如果你的需求是简单的旁白或朗读文本,不需要克隆,请运行 Kokoro,这是一个采用 Apache 2.0 许可证、8200 万参数的模型——它在 CPU 上运行良好,即使放到 GPU 上也只占用约 1-2 GB VRAM,因此拥有 GPU 并不意味着必须使用最重的选项。注意：Resemble AI 已于 2026 年 8 月停止 Chatterbox 项目；其 README 称该项目不再维护，不提供支持或更新。',
       bullets: [
         'XTTS v2:最佳声音克隆质量,建议 4-6 GB VRAM,CPML 许可证(非商业)。',
         'Chatterbox:实时对话式克隆,基于 Llama 的骨干网络约 5 亿参数,MIT 许可证(可用于商业)。',
@@ -2059,7 +2059,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Chatterbox 由 Resemble AI 发布于 [GitHub](https://github.com/resemble-ai/chatterbox),是希望在完全宽松、可商用的许可证下实现实时对话式声音克隆的 GPU 用户的最佳选择。** 它采用 **MIT 许可证**,与 XTTS v2 的非商业 CPML 不同,无需单独协议即可商用。',
           'Chatterbox 提供多种规格:Nano 变体(1.1 亿参数),Resemble AI 自己的文档称其在 8 核 CPU 上运行速度快于实时;为低延迟设计的 Turbo 变体(3.5 亿参数);以及支持 20 多种语言的多语言变体(约 5 亿参数,其骨干网络在架构中提及借鉴了 Llama 3)。零样本声音克隆通过参考音频片段实现——Resemble AI 自己的示例使用了一个 10 秒的片段,但 README 并未像 XTTS v2 那样给出官方最短时长。',
-          'Chatterbox 在 2026 年持续演进:多语言变体现在默认使用更新的 v3 架构(可通过 `t3_model="v3"` 参数选择,原版架构仍可通过 `t3_model="v2"` 使用),Resemble AI 还新增了基于 diffusion-LLM 架构、专为高吞吐量大规模部署设计的 Flash 变体,与现有的 Nano 和 Turbo 规格并存。',
+          'Chatterbox 已停止维护：Resemble AI 的 README 称，自 2026 年 8 月起该项目不再维护，不提供支持或更新。停止前的最后状态：多语言变体默认使用 v3 架构(可通过 `t3_model="v3"` 参数选择,原版架构仍可通过 `t3_model="v2"` 使用),Resemble AI 还新增了基于 diffusion-LLM 架构、专为高吞吐量大规模部署设计的 Flash 变体,与现有的 Nano 和 Turbo 规格并存。',
           'Resemble AI 的公开 README 仍未公布统一的 VRAM 数值,因此你在其他地方看到的任何具体 GB 数字,在你自己用显卡实测之前都应视为未经证实。已有文档记录的是来自 NVIDIA 自家 Chatterbox 模型 NVIGI 封装的数据:仅运行 TTS 的 Turbo 约需 2.3 GB,仅运行 TTS 的多语言变体约需 3.5 GB,而在 TTS 步骤前后加上语音识别和文本生成的完整流水线则需要 8.5 GB 以上。这些是 NVIDIA 自己打包测出的数值,而非 Resemble AI 自己公布的数字,但它们是目前能找到的关于 Chatterbox 最具体的 VRAM 数据。CUDA 和 Apple Silicon(MPS)均受支持。',
         ],
         items: [
@@ -2067,7 +2067,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '不适合使用 Chatterbox 的情况:你在购买硬件前需要 Resemble AI 自己提供的、有据可查且有保证的最低 VRAM 数值——该公司仍未公布统一的数字。',
           '**VRAM:** Resemble AI 未给出统一数值;NVIDIA 自家封装数据显示约 2.3 GB(Turbo,仅 TTS)、约 3.5 GB(多语言,仅 TTS),完整 ASR+TTS 流水线约 8.5 GB 以上。',
           '**最适合:** 需要在宽松许可证下实现零样本对话式声音克隆的商业产品。',
-          'Chatterbox 多语言变体现在默认使用 v3 架构,新的 Flash 变体(diffusion-LLM 架构)则面向高吞吐量大规模部署——两者都是在原有 Nano 和 Turbo 规格基础上新增的。',
+          'Chatterbox 多语言变体现在默认使用 v3 架构,新的 Flash 变体(diffusion-LLM 架构)则面向高吞吐量大规模部署——两者都是在原有 Nano 和 Turbo 规格基础上新增的。注意：Resemble AI 已于 2026 年 8 月停止 Chatterbox 项目；其 README 称该项目不再维护，不提供支持或更新。',
           '每个 Chatterbox 输出都带有 Resemble AI 自有的 Perth 水印,其文档将其描述为一种经过 MP3 压缩后依然存在的、不可感知的神经网络水印——这是一种内置的溯源信号,而非同意的替代品(见下文声音克隆与同意部分)。',
         ],
       },
@@ -2208,7 +2208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: '我可以将 Chatterbox 用于商业用途吗?',
-            a: '可以。Resemble AI 发布的 Chatterbox 采用 MIT 许可证,无需单独协议即可商用——这与 XTTS v2 的非商业 CPML 许可证不同。多语言变体现在默认使用更新的 v3 架构,Flash 变体则面向高吞吐量部署,这些变化都不影响 MIT 许可证。',
+            a: '可以。Resemble AI 发布的 Chatterbox 采用 MIT 许可证,无需单独协议即可商用——这与 XTTS v2 的非商业 CPML 许可证不同。多语言变体现在默认使用更新的 v3 架构,Flash 变体则面向高吞吐量部署,这些变化都不影响 MIT 许可证。注意：Resemble AI 已于 2026 年 8 月停止 Chatterbox 项目；其 README 称该项目不再维护，不提供支持或更新。',
           },
           {
             q: 'TTS 最佳 GPU 是什么?',
@@ -2244,7 +2244,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '结论',
         content:
-          '对于已经拥有 NVIDIA GPU、想将其用于文本转语音的读者来说,选择取决于音频需要实现什么效果。鉴于其非商业 CPML 许可证,在非商业或研究场景下追求可达到的最高声音克隆质量,XTTS v2 是首选——如今依靠社区维护的 [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS) 分支保持可安装状态,尽管许可证本身没有改变。当同样的克隆能力需要投入商业产品时,凭借 MIT 许可证及面向实时场景的较小模型规格,Chatterbox 是首选;2026 年它继续演进,多语言变体用上了 v3 架构,并新增了面向高吞吐量部署的 Flash 变体,但这并未改变这里的许可证考量。当项目特别需要富有表现力的非语音音频——笑声、叹息、简单音乐——并能为此花费 8-12 GB VRAM 时,Bark 是首选,但需注意其维护状态不确定。只要克隆不是硬性需求,Kokoro 始终是正确选择:它单靠 CPU 就能运行良好,因此为它预留 GPU 显存很少值得。较新的 Fish Speech 和 F5-TTS 值得关注,但目前仍采用非商业许可证(分别为 CC-BY-NC-SA-4.0 和 CC-BY-NC),因此不会改变针对商业产品的推荐。如果拿不准,可以从 Kokoro 用于简单旁白开始,只有在出现真正的克隆需求时才升级到 XTTS v2 或 Chatterbox——这样能让你 GPU 的显存留给同时运行的其他任务,包括本地 LLM。关于本文提到的每款引擎的许可证详情,参见 PromptQuorum 的[本地 TTS 与声音克隆许可证指南](/zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts)。',
+          '对于已经拥有 NVIDIA GPU、想将其用于文本转语音的读者来说,选择取决于音频需要实现什么效果。鉴于其非商业 CPML 许可证,在非商业或研究场景下追求可达到的最高声音克隆质量,XTTS v2 是首选——如今依靠社区维护的 [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS) 分支保持可安装状态,尽管许可证本身没有改变。当同样的克隆能力需要投入商业产品时,凭借 MIT 许可证及面向实时场景的较小模型规格,Chatterbox 是首选;但 Resemble AI 已于 2026 年 8 月停止该项目，不再提供更新或支持；MIT 许可证本身不变。当项目特别需要富有表现力的非语音音频——笑声、叹息、简单音乐——并能为此花费 8-12 GB VRAM 时,Bark 是首选,但需注意其维护状态不确定。只要克隆不是硬性需求,Kokoro 始终是正确选择:它单靠 CPU 就能运行良好,因此为它预留 GPU 显存很少值得。较新的 Fish Speech 和 F5-TTS 值得关注,但目前仍采用非商业许可证(分别为 CC-BY-NC-SA-4.0 和 CC-BY-NC),因此不会改变针对商业产品的推荐。如果拿不准,可以从 Kokoro 用于简单旁白开始,只有在出现真正的克隆需求时才升级到 XTTS v2 或 Chatterbox——这样能让你 GPU 的显存留给同时运行的其他任务,包括本地 LLM。关于本文提到的每款引擎的许可证详情,参见 PromptQuorum 的[本地 TTS 与声音克隆许可证指南](/zh/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts)。',
       },
       sources: {
         id: 'sources',
@@ -2284,7 +2284,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/best-local-tts-nvidia-gpu',
       inLanguage: 'zh',
       datePublished: '2026-09-11',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2313,7 +2313,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   pt: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -2344,11 +2344,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['XTTS v2', 'Chatterbox', 'Bark', 'Kokoro'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CUDA', 'CPU'],
     leadAnswerBlock:
-      '**Se você tem uma GPU NVIDIA, o XTTS v2 é o melhor motor de TTS local para clonagem de voz, o Chatterbox é o melhor para clonagem conversacional em tempo real, e o Bark é o melhor para áudio expressivo não vocal — o Kokoro continua sendo a escolha certa se suas necessidades forem simples, já que ele quase não precisa da GPU.** Os três motores voltados para GPU (XTTS v2, Chatterbox, Bark) também rodam em CPU, mas de forma perceptivelmente mais lenta; a aceleração CUDA é o que os torna práticos para uso em tempo real ou em lote. Qual instalar depende de você precisar de clonagem de voz, de quanta VRAM sobra e de a licença ser adequada a um projeto comercial.',
+      '**Se você tem uma GPU NVIDIA, o XTTS v2 é o melhor motor de TTS local para clonagem de voz, o Chatterbox é o melhor para clonagem conversacional em tempo real, e o Bark é o melhor para áudio expressivo não vocal — o Kokoro continua sendo a escolha certa se suas necessidades forem simples, já que ele quase não precisa da GPU.** Os três motores voltados para GPU (XTTS v2, Chatterbox, Bark) também rodam em CPU, mas de forma perceptivelmente mais lenta; a aceleração CUDA é o que os torna práticos para uso em tempo real ou em lote. Qual instalar depende de você precisar de clonagem de voz, de quanta VRAM sobra e de a licença ser adequada a um projeto comercial. Nota: a Resemble AI descontinuou o Chatterbox em agosto de 2026; segundo o README, ele não é mais mantido, sem suporte nem atualizações.',
     quickAnswerTop: {
       question: 'Qual motor de TTS local devo usar em uma GPU NVIDIA?',
       answer:
-        'Use o XTTS v2 se quiser a clonagem de voz de melhor qualidade a partir de um clipe de referência curto e seu caso de uso for pessoal, de pesquisa ou de prototipagem — ele precisa de 4-6 GB de VRAM para inferência em tempo real, e sua licença, a Coqui Public Model License (CPML), é não comercial. Use o Chatterbox se quiser clonagem de voz conversacional em tempo real sob uma licença MIT totalmente permissiva, inclusive para produtos comerciais — é um modelo pequeno (cerca de 0,5 bilhão de parâmetros em sua arquitetura derivada do Llama), e a CUDA é o que o leva à velocidade de tempo real. Use o Bark se quiser áudio expressivo e não vocal — risadas, suspiros, música simples — e puder aceitar 4-8 GB ou mais de VRAM e seu status de manutenção incerto. Use o Kokoro, um modelo de 82 milhões de parâmetros sob licença Apache 2.0, se suas necessidades forem narração simples ou leitura de texto em voz alta sem clonagem — ele roda bem em CPU e usa apenas cerca de 1-2 GB de VRAM se você o colocar em uma GPU, então ter uma GPU não obriga você a usar a opção mais pesada.',
+        'Use o XTTS v2 se quiser a clonagem de voz de melhor qualidade a partir de um clipe de referência curto e seu caso de uso for pessoal, de pesquisa ou de prototipagem — ele precisa de 4-6 GB de VRAM para inferência em tempo real, e sua licença, a Coqui Public Model License (CPML), é não comercial. Use o Chatterbox se quiser clonagem de voz conversacional em tempo real sob uma licença MIT totalmente permissiva, inclusive para produtos comerciais — é um modelo pequeno (cerca de 0,5 bilhão de parâmetros em sua arquitetura derivada do Llama), e a CUDA é o que o leva à velocidade de tempo real. Use o Bark se quiser áudio expressivo e não vocal — risadas, suspiros, música simples — e puder aceitar 4-8 GB ou mais de VRAM e seu status de manutenção incerto. Use o Kokoro, um modelo de 82 milhões de parâmetros sob licença Apache 2.0, se suas necessidades forem narração simples ou leitura de texto em voz alta sem clonagem — ele roda bem em CPU e usa apenas cerca de 1-2 GB de VRAM se você o colocar em uma GPU, então ter uma GPU não obriga você a usar a opção mais pesada. Nota: a Resemble AI descontinuou o Chatterbox em agosto de 2026; segundo o README, ele não é mais mantido, sem suporte nem atualizações.',
       bullets: [
         'XTTS v2: melhor qualidade de clonagem de voz, 4-6 GB de VRAM recomendados, licença CPML (não comercial).',
         'Chatterbox: clonagem conversacional em tempo real, arquitetura derivada do Llama com ~0,5B de parâmetros, licença MIT (uso comercial permitido).',
@@ -2442,7 +2442,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**O Chatterbox, lançado pela Resemble AI no [GitHub](https://github.com/resemble-ai/chatterbox), é a melhor escolha para quem tem GPU e quer clonagem de voz conversacional em tempo real sob uma licença totalmente permissiva e apta para uso comercial.** Ele está sob a **licença MIT**, que — diferentemente da CPML não comercial do XTTS v2 — permite uso comercial sem um acordo separado.',
           'O Chatterbox vem em vários tamanhos: uma variante Nano (110 milhões de parâmetros) que a própria documentação da Resemble AI descreve como mais rápida que tempo real em 8 núcleos de CPU, uma variante Turbo (350 milhões de parâmetros) construída para baixa latência, e uma variante multilíngue (cerca de 500 milhões de parâmetros, sobre uma arquitetura que credita o Llama 3) com suporte a mais de 20 idiomas. A clonagem de voz zero-shot funciona a partir de um clipe de áudio de referência — o exemplo oficial da Resemble AI usa um clipe de 10 segundos, embora o README não informe uma duração mínima oficial como o do XTTS v2.',
-          'O Chatterbox continuou evoluindo em 2026: a variante Multilingual agora usa por padrão uma arquitetura v3 mais recente (selecionável via o parâmetro `t3_model="v3"`, com a versão original ainda disponível como `t3_model="v2"`), e a Resemble AI adicionou uma variante Flash baseada em uma arquitetura diffusion-LLM, pensada especificamente para implantações de alto throughput, ao lado dos tamanhos Nano e Turbo já existentes.',
+          'O Chatterbox foi descontinuado: segundo o README da Resemble AI, desde agosto de 2026 ele não é mais mantido, sem suporte nem atualizações. Último estado antes disso: a variante Multilingual usa por padrão uma arquitetura v3 (selecionável via o parâmetro `t3_model="v3"`, com a versão original ainda disponível como `t3_model="v2"`), e a Resemble AI adicionou uma variante Flash baseada em uma arquitetura diffusion-LLM, pensada especificamente para implantações de alto throughput, ao lado dos tamanhos Nano e Turbo já existentes.',
           'O README público da Resemble AI ainda não publica um valor unificado de VRAM, então trate qualquer número específico em GB que você veja em outro lugar como não verificado até testá-lo na sua própria placa. O que está documentado, a partir do empacotamento NVIGI da própria NVIDIA para os modelos Chatterbox: cerca de 2,3 GB para o Turbo só com TTS, cerca de 3,5 GB para o Multilingual só com TTS, e 8,5 GB ou mais para um pipeline completo que adiciona reconhecimento de fala e geração de texto em torno da etapa de TTS. Esses são números de empacotamento da NVIDIA, não valores publicados pela própria Resemble AI, mas são os dados de VRAM mais concretos disponíveis para o Chatterbox atualmente. Tanto CUDA quanto Apple Silicon (MPS) são compatíveis.',
         ],
         items: [
@@ -2450,7 +2450,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Evite o Chatterbox se: você precisar de um valor mínimo de VRAM documentado e garantido diretamente pela Resemble AI antes de comprar hardware — a empresa ainda não publicou um número unificado.',
           '**VRAM:** não unificado pela Resemble AI; o empacotamento próprio da NVIDIA indica ~2,3 GB (Turbo, só TTS), ~3,5 GB (Multilingual, só TTS) e ~8,5 GB ou mais para um pipeline completo de ASR+TTS.',
           '**Ideal para:** produtos comerciais que precisam de clonagem de voz conversacional zero-shot sob uma licença permissiva.',
-          'O Chatterbox Multilingual agora usa por padrão uma arquitetura v3, e uma nova variante Flash (arquitetura diffusion-LLM) tem como alvo implantações de alto throughput — ambas se somam aos tamanhos Nano e Turbo originais.',
+          'O Chatterbox Multilingual agora usa por padrão uma arquitetura v3, e uma nova variante Flash (arquitetura diffusion-LLM) tem como alvo implantações de alto throughput — ambas se somam aos tamanhos Nano e Turbo originais. Nota: a Resemble AI descontinuou o Chatterbox em agosto de 2026; segundo o README, ele não é mais mantido, sem suporte nem atualizações.',
           'Toda saída do Chatterbox carrega a marca d\'água Perth própria da Resemble AI, descrita em sua documentação como uma marca d\'água neural imperceptível que sobrevive à compressão MP3 — um sinal de proveniência embutido, não um substituto para o consentimento (veja a seção Clonagem de voz e consentimento abaixo).',
         ],
       },
@@ -2591,7 +2591,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Posso usar o Chatterbox comercialmente?',
-            a: 'Sim. O Chatterbox, lançado pela Resemble AI, está sob licença MIT, que permite uso comercial sem um acordo separado — diferentemente da licença CPML não comercial do XTTS v2. A variante Multilingual agora usa por padrão uma arquitetura v3 mais recente, e uma variante Flash tem como alvo implantações de alto throughput; nenhuma dessas mudanças afeta a licença MIT.',
+            a: 'Sim. O Chatterbox, lançado pela Resemble AI, está sob licença MIT, que permite uso comercial sem um acordo separado — diferentemente da licença CPML não comercial do XTTS v2. A variante Multilingual agora usa por padrão uma arquitetura v3 mais recente, e uma variante Flash tem como alvo implantações de alto throughput; nenhuma dessas mudanças afeta a licença MIT. Nota: a Resemble AI descontinuou o Chatterbox em agosto de 2026; segundo o README, ele não é mais mantido, sem suporte nem atualizações.',
           },
           {
             q: 'Qual é a melhor GPU para TTS?',
@@ -2627,7 +2627,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'Veredito',
         content:
-          'Para leitores que já têm uma GPU NVIDIA e querem usá-la para conversão de texto em fala, a escolha depende do que o áudio precisa fazer. O XTTS v2 é a escolha para a mais alta qualidade de clonagem de voz alcançável em um contexto não comercial ou de pesquisa, dada sua licença CPML não comercial — mantido instalável hoje graças ao fork comunitário [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS), mesmo que a licença em si não tenha mudado. O Chatterbox é a escolha quando essa mesma capacidade de clonagem precisa ser entregue em um produto comercial, graças à sua licença MIT e aos tamanhos de modelo menores voltados para tempo real; ele continuou evoluindo em 2026 com uma arquitetura v3 para o Multilingual e uma nova variante Flash para implantações de alto throughput, sem que isso mude o panorama de licenças aqui. O Bark é a escolha especificamente quando o projeto precisa de áudio expressivo não vocal — risadas, suspiros, música simples — e pode gastar 8-12 GB de VRAM para consegui-lo, com a ressalva de que seu status de manutenção é incerto. O Kokoro continua sendo a escolha certa sempre que a clonagem não for o requisito: ele roda confortavelmente só com CPU, então reservar VRAM de GPU para ele raramente vale a pena. Os novos nomes Fish Speech e F5-TTS merecem atenção, mas seguem com licença não comercial (CC-BY-NC-SA-4.0 e CC-BY-NC, respectivamente), então não mudam a recomendação para um produto comercial. Na dúvida, comece com o Kokoro para narração simples e migre para o XTTS v2 ou o Chatterbox só quando surgir um requisito real de clonagem — isso mantém a VRAM da sua GPU disponível para o que mais você estiver rodando junto, inclusive um LLM local. Para os detalhes de licença de cada motor mencionado aqui, veja o [guia de licenças de TTS e clonagem de voz locais](/pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) da PromptQuorum.',
+          'Para leitores que já têm uma GPU NVIDIA e querem usá-la para conversão de texto em fala, a escolha depende do que o áudio precisa fazer. O XTTS v2 é a escolha para a mais alta qualidade de clonagem de voz alcançável em um contexto não comercial ou de pesquisa, dada sua licença CPML não comercial — mantido instalável hoje graças ao fork comunitário [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS), mesmo que a licença em si não tenha mudado. O Chatterbox é a escolha quando essa mesma capacidade de clonagem precisa ser entregue em um produto comercial, graças à sua licença MIT e aos tamanhos de modelo menores voltados para tempo real; a Resemble AI o descontinuou em agosto de 2026, então não haverá mais atualizações nem suporte; a licença MIT continua a mesma. O Bark é a escolha especificamente quando o projeto precisa de áudio expressivo não vocal — risadas, suspiros, música simples — e pode gastar 8-12 GB de VRAM para consegui-lo, com a ressalva de que seu status de manutenção é incerto. O Kokoro continua sendo a escolha certa sempre que a clonagem não for o requisito: ele roda confortavelmente só com CPU, então reservar VRAM de GPU para ele raramente vale a pena. Os novos nomes Fish Speech e F5-TTS merecem atenção, mas seguem com licença não comercial (CC-BY-NC-SA-4.0 e CC-BY-NC, respectivamente), então não mudam a recomendação para um produto comercial. Na dúvida, comece com o Kokoro para narração simples e migre para o XTTS v2 ou o Chatterbox só quando surgir um requisito real de clonagem — isso mantém a VRAM da sua GPU disponível para o que mais você estiver rodando junto, inclusive um LLM local. Para os detalhes de licença de cada motor mencionado aqui, veja o [guia de licenças de TTS e clonagem de voz locais](/pt/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) da PromptQuorum.',
       },
       sources: {
         id: 'sources',
@@ -2667,7 +2667,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/best-local-tts-nvidia-gpu',
       inLanguage: 'pt-BR',
       datePublished: '2026-09-11',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -2696,7 +2696,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ar: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -2727,11 +2727,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['XTTS v2', 'Chatterbox', 'Bark', 'Kokoro'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CUDA', 'CPU'],
     leadAnswerBlock:
-      '**إذا كنت تملك GPU من NVIDIA، فإن XTTS v2 هو أفضل محرك TTS محلي لاستنساخ الصوت، وChatterbox هو الأفضل للاستنساخ الحواري الفوري، وBark هو الأفضل للصوت التعبيري غير الكلامي — بينما يبقى Kokoro الخيار الصحيح إذا كانت احتياجاتك بسيطة، لأنه لا يحتاج تقريبًا إلى GPU.** جميع المحركات الثلاثة الموجهة نحو GPU (XTTS v2 وChatterbox وBark) تعمل أيضًا على CPU، ولكن بشكل أبطأ بشكل ملحوظ؛ تسريع CUDA هو ما يجعلها عملية للاستخدام الفوري أو الدُفعي. يعتمد اختيار المحرك على ما إذا كنت بحاجة إلى استنساخ الصوت، وكمية VRAM المتاحة لديك، وما إذا كان الترخيص يناسب مشروعًا تجاريًا.',
+      '**إذا كنت تملك GPU من NVIDIA، فإن XTTS v2 هو أفضل محرك TTS محلي لاستنساخ الصوت، وChatterbox هو الأفضل للاستنساخ الحواري الفوري، وBark هو الأفضل للصوت التعبيري غير الكلامي — بينما يبقى Kokoro الخيار الصحيح إذا كانت احتياجاتك بسيطة، لأنه لا يحتاج تقريبًا إلى GPU.** جميع المحركات الثلاثة الموجهة نحو GPU (XTTS v2 وChatterbox وBark) تعمل أيضًا على CPU، ولكن بشكل أبطأ بشكل ملحوظ؛ تسريع CUDA هو ما يجعلها عملية للاستخدام الفوري أو الدُفعي. يعتمد اختيار المحرك على ما إذا كنت بحاجة إلى استنساخ الصوت، وكمية VRAM المتاحة لديك، وما إذا كان الترخيص يناسب مشروعًا تجاريًا. ملاحظة: أنهت Resemble AI مشروع Chatterbox في أغسطس 2026؛ ويفيد ملف README بأنه لم يعد يُصان، دون دعم أو تحديثات.',
     quickAnswerTop: {
       question: 'ما محرك TTS المحلي الذي ينبغي تشغيله على GPU من NVIDIA؟',
       answer:
-        'شغّل XTTS v2 إذا كنت تريد استنساخ الصوت الأعلى جودة من مقطع مرجعي قصير وكانت حالة استخدامك شخصية أو بحثية أو نموذجًا أوليًا — فهو يحتاج إلى 4-6 جيجابايت من VRAM للاستدلال الفوري، وترخيصه، وهو Coqui Public Model License (CPML)، غير تجاري. شغّل Chatterbox إذا كنت تريد استنساخ صوت حواري فوري بموجب ترخيص MIT متساهل تمامًا، بما في ذلك للمنتجات التجارية — فهو نموذج صغير (حوالي 0.5 مليار معامل على بنيته المشتقة من Llama)، وCUDA هو ما يصل به إلى سرعة الوقت الفعلي. شغّل Bark إذا كنت تريد صوتًا تعبيريًا غير كلامي — ضحك، تنهدات، موسيقى بسيطة — ويمكنك تحمّل 4-8 جيجابايت أو أكثر من VRAM وحالة صيانته غير المؤكدة. شغّل Kokoro، وهو نموذج بـ82 مليون معامل مرخّص بموجب Apache 2.0، إذا كانت احتياجاتك سردًا بسيطًا أو قراءة نص بصوت عالٍ دون الحاجة إلى استنساخ — فهو يعمل جيدًا على CPU ولا يستخدم سوى حوالي 1-2 جيجابايت من VRAM إذا شغّلته على GPU، لذا فإن امتلاك GPU لا يلزمك باستخدام الخيار الأثقل.',
+        'شغّل XTTS v2 إذا كنت تريد استنساخ الصوت الأعلى جودة من مقطع مرجعي قصير وكانت حالة استخدامك شخصية أو بحثية أو نموذجًا أوليًا — فهو يحتاج إلى 4-6 جيجابايت من VRAM للاستدلال الفوري، وترخيصه، وهو Coqui Public Model License (CPML)، غير تجاري. شغّل Chatterbox إذا كنت تريد استنساخ صوت حواري فوري بموجب ترخيص MIT متساهل تمامًا، بما في ذلك للمنتجات التجارية — فهو نموذج صغير (حوالي 0.5 مليار معامل على بنيته المشتقة من Llama)، وCUDA هو ما يصل به إلى سرعة الوقت الفعلي. شغّل Bark إذا كنت تريد صوتًا تعبيريًا غير كلامي — ضحك، تنهدات، موسيقى بسيطة — ويمكنك تحمّل 4-8 جيجابايت أو أكثر من VRAM وحالة صيانته غير المؤكدة. شغّل Kokoro، وهو نموذج بـ82 مليون معامل مرخّص بموجب Apache 2.0، إذا كانت احتياجاتك سردًا بسيطًا أو قراءة نص بصوت عالٍ دون الحاجة إلى استنساخ — فهو يعمل جيدًا على CPU ولا يستخدم سوى حوالي 1-2 جيجابايت من VRAM إذا شغّلته على GPU، لذا فإن امتلاك GPU لا يلزمك باستخدام الخيار الأثقل. ملاحظة: أنهت Resemble AI مشروع Chatterbox في أغسطس 2026؛ ويفيد ملف README بأنه لم يعد يُصان، دون دعم أو تحديثات.',
       bullets: [
         'XTTS v2: أفضل جودة لاستنساخ الصوت، يُنصح بـ4-6 جيجابايت VRAM، ترخيص CPML (غير تجاري).',
         'Chatterbox: استنساخ حواري فوري، بنية مشتقة من Llama بحوالي 0.5 مليار معامل، ترخيص MIT (الاستخدام التجاري مسموح).',
@@ -2825,7 +2825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Chatterbox، الذي أصدرته Resemble AI على [GitHub](https://github.com/resemble-ai/chatterbox)، هو الخيار الأفضل لمالكي GPU الذين يريدون استنساخ صوت حواري فوري بموجب ترخيص متساهل تمامًا ومناسب تجاريًا.** إنه مرخّص بموجب **ترخيص MIT**، الذي — على عكس CPML غير التجاري الخاص بـXTTS v2 — يسمح بالاستخدام التجاري دون اتفاقية منفصلة.',
           'يأتي Chatterbox بعدة أحجام: نسخة Nano (110 مليون معامل) تصفها وثائق Resemble AI نفسها بأنها تعمل بسرعة أعلى من الوقت الفعلي على 8 أنوية CPU، ونسخة Turbo (350 مليون معامل) مصممة لزمن استجابة منخفض، ونسخة متعددة اللغات (حوالي 500 مليون معامل، على بنية تنسب في تصميمها إلى Llama 3) تدعم أكثر من 20 لغة. يعمل استنساخ الصوت بدون أمثلة مسبقة (zero-shot) انطلاقًا من مقطع صوتي مرجعي — يستخدم المثال الرسمي لـResemble AI مقطعًا مدته 10 ثوانٍ، رغم أن ملف README لا يذكر مدة دنيا رسمية كما يفعل ملف XTTS v2.',
-          'استمر Chatterbox في التطور خلال عام 2026: تستخدم نسخة Multilingual الآن بنية v3 أحدث افتراضيًا (يمكن اختيارها عبر المعامل `t3_model="v3"`، مع بقاء البنية الأصلية متاحة عبر `t3_model="v2"`)، وأضافت Resemble AI نسخة Flash مبنية على بنية diffusion-LLM، مصممة خصيصًا لعمليات النشر عالية الإنتاجية، إلى جانب أحجام Nano وTurbo الحالية.',
+          'أُنهي مشروع Chatterbox: يفيد ملف README الخاص بـResemble AI بأنه لم يعد يُصان منذ أغسطس 2026، دون دعم أو تحديثات. آخر حالة قبل ذلك: تستخدم نسخة Multilingual افتراضيًا بنية v3 (يمكن اختيارها عبر المعامل `t3_model="v3"`، مع بقاء البنية الأصلية متاحة عبر `t3_model="v2"`)، وأضافت Resemble AI نسخة Flash مبنية على بنية diffusion-LLM، مصممة خصيصًا لعمليات النشر عالية الإنتاجية، إلى جانب أحجام Nano وTurbo الحالية.',
           'لا يزال ملف README العام لـResemble AI لا ينشر رقمًا موحّدًا لـVRAM، لذا تعامل مع أي رقم محدد بالجيجابايت تراه في مكان آخر على أنه غير مؤكد حتى تختبره على بطاقتك الخاصة. ما هو موثّق، من خلال تغليف NVIGI الخاص بـNVIDIA لنماذج Chatterbox: حوالي 2.3 جيجابايت لنسخة Turbo عند تشغيل TTS فقط، وحوالي 3.5 جيجابايت لنسخة Multilingual عند تشغيل TTS فقط، و8.5 جيجابايت أو أكثر لخط أنابيب كامل يضيف التعرف على الكلام وتوليد النص حول خطوة TTS. هذه أرقام تغليف من NVIDIA، وليست أرقامًا نشرتها Resemble AI نفسها، لكنها أكثر بيانات VRAM تحديدًا متاحة لـChatterbox حاليًا. يدعم كلا من CUDA وApple Silicon (MPS).',
         ],
         items: [
@@ -2833,7 +2833,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'تجنّب Chatterbox إذا: كنت بحاجة إلى رقم أدنى موثّق ومضمون لـVRAM من Resemble AI نفسها قبل شراء الأجهزة — لم تنشر الشركة رقمًا موحّدًا بعد.',
           '**VRAM:** لا رقم موحّد من Resemble AI؛ يشير تغليف NVIDIA الخاص إلى حوالي 2.3 جيجابايت (Turbo، TTS فقط)، وحوالي 3.5 جيجابايت (Multilingual، TTS فقط)، وحوالي 8.5 جيجابايت أو أكثر لخط أنابيب كامل من ASR+TTS.',
           '**الأنسب لـ:** المنتجات التجارية التي تحتاج إلى استنساخ صوت حواري بدون أمثلة مسبقة بموجب ترخيص متساهل.',
-          'تستخدم نسخة Chatterbox Multilingual الآن بنية v3 افتراضيًا، وتستهدف نسخة Flash الجديدة (بنية diffusion-LLM) عمليات النشر عالية الإنتاجية — كلاهما يُضاف إلى أحجام Nano وTurbo الأصلية.',
+          'تستخدم نسخة Chatterbox Multilingual الآن بنية v3 افتراضيًا، وتستهدف نسخة Flash الجديدة (بنية diffusion-LLM) عمليات النشر عالية الإنتاجية — كلاهما يُضاف إلى أحجام Nano وTurbo الأصلية. ملاحظة: أنهت Resemble AI مشروع Chatterbox في أغسطس 2026؛ ويفيد ملف README بأنه لم يعد يُصان، دون دعم أو تحديثات.',
           'يحمل كل ناتج من Chatterbox علامة مائية خاصة بـResemble AI تُدعى Perth، وتصفها وثائقه بأنها علامة مائية عصبية غير مُدركة تبقى بعد ضغط MP3 — وهي إشارة أصل مدمجة، وليست بديلًا عن الموافقة (راجع قسم استنساخ الصوت والموافقة أدناه).',
         ],
       },
@@ -2974,7 +2974,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'هل يمكنني استخدام Chatterbox تجاريًا؟',
-            a: 'نعم. Chatterbox، الذي أصدرته Resemble AI، مرخّص بموجب MIT، الذي يسمح بالاستخدام التجاري دون اتفاقية منفصلة — على عكس ترخيص CPML غير التجاري الخاص بـXTTS v2. تستخدم نسخة Multilingual الآن بنية v3 أحدث افتراضيًا، وتستهدف نسخة Flash عمليات النشر عالية الإنتاجية؛ ولا يؤثر أي من هذين التغييرين على ترخيص MIT.',
+            a: 'نعم. Chatterbox، الذي أصدرته Resemble AI، مرخّص بموجب MIT، الذي يسمح بالاستخدام التجاري دون اتفاقية منفصلة — على عكس ترخيص CPML غير التجاري الخاص بـXTTS v2. تستخدم نسخة Multilingual الآن بنية v3 أحدث افتراضيًا، وتستهدف نسخة Flash عمليات النشر عالية الإنتاجية؛ ولا يؤثر أي من هذين التغييرين على ترخيص MIT. ملاحظة: أنهت Resemble AI مشروع Chatterbox في أغسطس 2026؛ ويفيد ملف README بأنه لم يعد يُصان، دون دعم أو تحديثات.',
           },
           {
             q: 'ما أفضل GPU لـ TTS؟',
@@ -3010,7 +3010,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: 'الحكم النهائي',
         content:
-          'بالنسبة للقراء الذين يمتلكون بالفعل GPU من NVIDIA ويريدون استخدامها لتحويل النص إلى كلام، يعتمد الاختيار على ما يحتاجه الصوت. XTTS v2 هو الخيار لأعلى جودة استنساخ صوت يمكن تحقيقها في سياق غير تجاري أو بحثي، نظرًا لترخيصه CPML غير التجاري — ويبقى قابلًا للتثبيت اليوم بفضل الفرع المجتمعي [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS)، حتى مع بقاء الترخيص نفسه دون تغيير. Chatterbox هو الخيار عندما يجب أن تُشحن قدرة الاستنساخ نفسها في منتج تجاري، بفضل ترخيصه MIT وأحجام نماذجه الأصغر الموجهة نحو الوقت الفعلي؛ واستمر في التطور خلال عام 2026 ببنية v3 لنسخة Multilingual ونسخة Flash جديدة لعمليات النشر عالية الإنتاجية، دون أن يغيّر ذلك موازين الترخيص هنا. Bark هو الخيار تحديدًا عندما يحتاج المشروع إلى صوت تعبيري غير كلامي — ضحك، تنهدات، موسيقى بسيطة — ويمكنه إنفاق 8-12 جيجابايت من VRAM للحصول عليه، مع التحفظ بأن حالة صيانته غير مؤكدة. يبقى Kokoro الخيار الصحيح كلما لم يكن الاستنساخ مطلوبًا: فهو يعمل بارتياح على CPU وحدها، لذا نادرًا ما يستحق تخصيص VRAM من GPU له. يستحق الإضافتان الجديدتان Fish Speech وF5-TTS المتابعة، لكنهما لا تزالان بترخيص غير تجاري (CC-BY-NC-SA-4.0 وCC-BY-NC على الترتيب)، لذا لا تغيّران التوصية بالنسبة لمنتج تجاري. إذا لم تكن متأكدًا، ابدأ بـKokoro للسرد البسيط وانتقل إلى XTTS v2 أو Chatterbox فقط عندما تظهر حاجة استنساخ حقيقية — وهذا يبقي VRAM الخاصة بـGPU لديك متاحة لكل ما تشغّله بجانبها، بما في ذلك نموذج لغوي كبير محلي. للاطلاع على تفاصيل الترخيص لكل محرك مذكور هنا، راجع [دليل تراخيص TTS واستنساخ الصوت المحلية](/ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) من PromptQuorum.',
+          'بالنسبة للقراء الذين يمتلكون بالفعل GPU من NVIDIA ويريدون استخدامها لتحويل النص إلى كلام، يعتمد الاختيار على ما يحتاجه الصوت. XTTS v2 هو الخيار لأعلى جودة استنساخ صوت يمكن تحقيقها في سياق غير تجاري أو بحثي، نظرًا لترخيصه CPML غير التجاري — ويبقى قابلًا للتثبيت اليوم بفضل الفرع المجتمعي [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS)، حتى مع بقاء الترخيص نفسه دون تغيير. Chatterbox هو الخيار عندما يجب أن تُشحن قدرة الاستنساخ نفسها في منتج تجاري، بفضل ترخيصه MIT وأحجام نماذجه الأصغر الموجهة نحو الوقت الفعلي؛ لكن Resemble AI أنهت المشروع في أغسطس 2026، فلا تحديثات ولا دعم بعد الآن؛ أما ترخيص MIT فلم يتغير. Bark هو الخيار تحديدًا عندما يحتاج المشروع إلى صوت تعبيري غير كلامي — ضحك، تنهدات، موسيقى بسيطة — ويمكنه إنفاق 8-12 جيجابايت من VRAM للحصول عليه، مع التحفظ بأن حالة صيانته غير مؤكدة. يبقى Kokoro الخيار الصحيح كلما لم يكن الاستنساخ مطلوبًا: فهو يعمل بارتياح على CPU وحدها، لذا نادرًا ما يستحق تخصيص VRAM من GPU له. يستحق الإضافتان الجديدتان Fish Speech وF5-TTS المتابعة، لكنهما لا تزالان بترخيص غير تجاري (CC-BY-NC-SA-4.0 وCC-BY-NC على الترتيب)، لذا لا تغيّران التوصية بالنسبة لمنتج تجاري. إذا لم تكن متأكدًا، ابدأ بـKokoro للسرد البسيط وانتقل إلى XTTS v2 أو Chatterbox فقط عندما تظهر حاجة استنساخ حقيقية — وهذا يبقي VRAM الخاصة بـGPU لديك متاحة لكل ما تشغّله بجانبها، بما في ذلك نموذج لغوي كبير محلي. للاطلاع على تفاصيل الترخيص لكل محرك مذكور هنا، راجع [دليل تراخيص TTS واستنساخ الصوت المحلية](/ar/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts) من PromptQuorum.',
       },
       sources: {
         id: 'sources',
@@ -3050,7 +3050,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/best-local-tts-nvidia-gpu',
       inLanguage: 'ar',
       datePublished: '2026-09-11',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',
@@ -3079,7 +3079,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
   ko: {
     freshness_tier: 'semi_annual',
     publishDate: '2026-09-11',
-    dateModified: '2026-11-19',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-05-19',
     designSkin: 'hub',
     theme: 'Voice, Speech & Multimodal',
@@ -3110,11 +3110,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     current_models_mentioned: ['XTTS v2', 'Chatterbox', 'Bark', 'Kokoro'],
     current_hardware_mentioned: ['NVIDIA GPU', 'CUDA', 'CPU'],
     leadAnswerBlock:
-      '**NVIDIA GPU가 있다면, 음성 클로닝에는 XTTS v2가, 실시간 대화형 클로닝에는 Chatterbox가, 비언어적 표현력 오디오에는 Bark가 최고의 로컬 TTS 엔진입니다. 요구 사항이 단순하다면 GPU를 거의 필요로 하지 않는 Kokoro가 여전히 올바른 선택입니다.** GPU 지향 세 엔진(XTTS v2, Chatterbox, Bark)은 모두 CPU에서도 실행되지만 눈에 띄게 느려집니다. CUDA 가속이 있어야 실시간이나 배치 처리에서 실용적으로 사용할 수 있습니다. 어떤 것을 설치할지는 음성 클로닝이 필요한지, VRAM 여유가 얼마나 되는지, 라이선스가 상업 프로젝트에 맞는지에 따라 달라집니다.',
+      '**NVIDIA GPU가 있다면, 음성 클로닝에는 XTTS v2가, 실시간 대화형 클로닝에는 Chatterbox가, 비언어적 표현력 오디오에는 Bark가 최고의 로컬 TTS 엔진입니다. 요구 사항이 단순하다면 GPU를 거의 필요로 하지 않는 Kokoro가 여전히 올바른 선택입니다.** GPU 지향 세 엔진(XTTS v2, Chatterbox, Bark)은 모두 CPU에서도 실행되지만 눈에 띄게 느려집니다. CUDA 가속이 있어야 실시간이나 배치 처리에서 실용적으로 사용할 수 있습니다. 어떤 것을 설치할지는 음성 클로닝이 필요한지, VRAM 여유가 얼마나 되는지, 라이선스가 상업 프로젝트에 맞는지에 따라 달라집니다. 참고: Resemble AI는 2026년 8월 Chatterbox를 종료했습니다. README에 따르면 더 이상 유지보수되지 않으며 지원이나 업데이트가 없습니다.',
     quickAnswerTop: {
       question: 'NVIDIA GPU에서 어떤 로컬 TTS 엔진을 실행해야 하나요?',
       answer:
-        '짧은 참조 클립으로부터 최고 품질의 음성 클로닝을 원하고 용도가 개인용, 연구용, 프로토타이핑이라면 XTTS v2를 실행하세요. 실시간 추론에는 4-6GB의 VRAM이 필요하며, 라이선스인 Coqui Public Model License(CPML)는 비상업용입니다. 상업 제품을 포함해 완전히 자유로운 MIT 라이선스로 실시간 대화형 음성 클로닝을 원한다면 Chatterbox를 실행하세요. Llama에서 파생된 백본 기준 약 5억 개 파라미터를 가진 소형 모델이며, CUDA가 실시간 속도를 가능하게 합니다. 비언어적이고 표현력 있는 오디오—웃음, 한숨, 간단한 음악—를 원하고 4-8GB 이상의 VRAM과 불확실한 유지 관리 상태를 감수할 수 있다면 Bark를 실행하세요. 클로닝이 필요 없는 단순한 내레이션이나 텍스트 읽기가 용도라면 Apache 2.0 라이선스의 8200만 파라미터 모델인 Kokoro를 실행하세요. CPU에서도 문제없이 실행되며 GPU에서 실행하더라도 VRAM을 약 1-2GB만 사용하므로, GPU를 보유하고 있다고 해서 가장 무거운 옵션을 써야 하는 것은 아닙니다.',
+        '짧은 참조 클립으로부터 최고 품질의 음성 클로닝을 원하고 용도가 개인용, 연구용, 프로토타이핑이라면 XTTS v2를 실행하세요. 실시간 추론에는 4-6GB의 VRAM이 필요하며, 라이선스인 Coqui Public Model License(CPML)는 비상업용입니다. 상업 제품을 포함해 완전히 자유로운 MIT 라이선스로 실시간 대화형 음성 클로닝을 원한다면 Chatterbox를 실행하세요. Llama에서 파생된 백본 기준 약 5억 개 파라미터를 가진 소형 모델이며, CUDA가 실시간 속도를 가능하게 합니다. 비언어적이고 표현력 있는 오디오—웃음, 한숨, 간단한 음악—를 원하고 4-8GB 이상의 VRAM과 불확실한 유지 관리 상태를 감수할 수 있다면 Bark를 실행하세요. 클로닝이 필요 없는 단순한 내레이션이나 텍스트 읽기가 용도라면 Apache 2.0 라이선스의 8200만 파라미터 모델인 Kokoro를 실행하세요. CPU에서도 문제없이 실행되며 GPU에서 실행하더라도 VRAM을 약 1-2GB만 사용하므로, GPU를 보유하고 있다고 해서 가장 무거운 옵션을 써야 하는 것은 아닙니다. 참고: Resemble AI는 2026년 8월 Chatterbox를 종료했습니다. README에 따르면 더 이상 유지보수되지 않으며 지원이나 업데이트가 없습니다.',
       bullets: [
         'XTTS v2: 최고의 음성 클로닝 품질, 4-6GB VRAM 권장, CPML 라이선스(비상업용).',
         'Chatterbox: 실시간 대화형 클로닝, Llama 파생 백본 기준 약 0.5B 파라미터, MIT 라이선스(상업적 사용 가능).',
@@ -3208,7 +3208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content: [
           '**Resemble AI가 [GitHub](https://github.com/resemble-ai/chatterbox)에 공개한 Chatterbox는, 완전히 자유롭고 상업적으로 사용 가능한 라이선스 아래 실시간 대화형 음성 클로닝을 원하는 GPU 보유자에게 최고의 선택지입니다.** **MIT 라이선스**를 따르며, XTTS v2의 비상업용 CPML과 달리 별도 계약 없이 상업적 사용이 가능합니다.',
           'Chatterbox는 여러 크기로 제공됩니다. Resemble AI 자체 문서에 따르면 8코어 CPU에서 실시간보다 빠르게 실행되는 Nano 변형(1억 1000만 파라미터), 낮은 지연 시간을 위해 만들어진 Turbo 변형(3억 5000만 파라미터), 그리고 아키텍처상 Llama 3를 근간으로 언급하는 백본을 가지고 20개 이상의 언어를 지원하는 다국어 변형(약 5억 파라미터)이 있습니다. 제로샷 음성 클로닝은 참조 오디오 클립을 통해 작동합니다 — Resemble AI 자체 예시는 10초 클립을 사용하지만, README에는 XTTS v2처럼 공식 최소 길이가 명시되어 있지 않습니다.',
-          'Chatterbox는 2026년 내내 계속 발전했습니다. 다국어 변형은 이제 기본적으로 더 새로운 v3 아키텍처를 사용하며(`t3_model="v3"` 매개변수로 선택 가능, 원래 아키텍처는 `t3_model="v2"`로 여전히 사용 가능), Resemble AI는 기존 Nano 및 Turbo 크기와 함께 고처리량 대규모 배포를 위해 설계된 diffusion-LLM 아키텍처 기반의 Flash 변형을 추가했습니다.',
+          'Chatterbox는 종료되었습니다. Resemble AI의 README에 따르면 2026년 8월부터 유지보수되지 않으며 지원이나 업데이트가 없습니다. 종료 전 마지막 상태: 다국어 변형은 기본적으로 v3 아키텍처를 사용하며(`t3_model="v3"` 매개변수로 선택 가능, 원래 아키텍처는 `t3_model="v2"`로 여전히 사용 가능), Resemble AI는 기존 Nano 및 Turbo 크기와 함께 고처리량 대규모 배포를 위해 설계된 diffusion-LLM 아키텍처 기반의 Flash 변형을 추가했습니다.',
           'Resemble AI의 공개 README에는 여전히 통합된 VRAM 수치가 게시되어 있지 않으므로, 다른 곳에서 본 구체적인 GB 수치는 자신의 카드에서 직접 테스트하기 전까지는 미확인 정보로 취급하세요. 문서화된 내용은 NVIDIA 자체의 Chatterbox 모델 NVIGI 패키징을 통해 확인할 수 있습니다. TTS만 실행하는 Turbo는 약 2.3GB, TTS만 실행하는 다국어 변형은 약 3.5GB, TTS 단계 앞뒤로 음성 인식과 텍스트 생성을 추가한 전체 파이프라인은 8.5GB 이상입니다. 이는 Resemble AI 자체가 발표한 수치가 아니라 NVIDIA의 패키징 수치이지만, 현재 Chatterbox에 대해 구할 수 있는 가장 구체적인 VRAM 데이터입니다. CUDA와 Apple Silicon(MPS)을 모두 지원합니다.',
         ],
         items: [
@@ -3216,7 +3216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Chatterbox를 피해야 하는 경우: 하드웨어를 구매하기 전에 Resemble AI가 직접 문서화하고 보장한 최소 VRAM 수치가 필요한 경우 — 해당 회사는 여전히 통합된 수치를 공개하지 않았습니다.',
           '**VRAM:** Resemble AI가 통합된 수치를 제공하지 않음; NVIDIA 자체 패키징에 따르면 Turbo(TTS만) 약 2.3GB, 다국어(TTS만) 약 3.5GB, 전체 ASR+TTS 파이프라인 약 8.5GB 이상.',
           '**최적의 용도:** 자유로운 라이선스 아래 제로샷 대화형 음성 클로닝이 필요한 상업용 제품.',
-          'Chatterbox 다국어 변형은 이제 기본적으로 v3 아키텍처를 사용하며, 새로운 Flash 변형(diffusion-LLM 아키텍처)은 고처리량 대규모 배포를 목표로 합니다 — 둘 다 기존 Nano 및 Turbo 크기에 추가된 것입니다.',
+          'Chatterbox 다국어 변형은 이제 기본적으로 v3 아키텍처를 사용하며, 새로운 Flash 변형(diffusion-LLM 아키텍처)은 고처리량 대규모 배포를 목표로 합니다 — 둘 다 기존 Nano 및 Turbo 크기에 추가된 것입니다. 참고: Resemble AI는 2026년 8월 Chatterbox를 종료했습니다. README에 따르면 더 이상 유지보수되지 않으며 지원이나 업데이트가 없습니다.',
           '모든 Chatterbox 출력에는 Resemble AI 고유의 Perth 워터마크가 포함되며, 문서에서는 MP3 압축을 거쳐도 남아 있는 인지 불가능한 신경망 워터마크로 설명합니다 — 이는 내장된 출처 신호일 뿐, 동의를 대체하지는 않습니다(아래 음성 클로닝과 동의 섹션 참조).',
         ],
       },
@@ -3357,7 +3357,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             q: 'Chatterbox를 상업적으로 사용할 수 있나요?',
-            a: '네. Resemble AI가 공개한 Chatterbox는 MIT 라이선스를 따르며, 별도 계약 없이 상업적 사용이 가능합니다 — XTTS v2의 비상업용 CPML 라이선스와는 다릅니다. 다국어 변형은 이제 기본적으로 더 새로운 v3 아키텍처를 사용하며, Flash 변형은 고처리량 배포를 목표로 하지만, 두 변화 모두 MIT 라이선스에는 영향을 주지 않습니다.',
+            a: '네. Resemble AI가 공개한 Chatterbox는 MIT 라이선스를 따르며, 별도 계약 없이 상업적 사용이 가능합니다 — XTTS v2의 비상업용 CPML 라이선스와는 다릅니다. 다국어 변형은 이제 기본적으로 더 새로운 v3 아키텍처를 사용하며, Flash 변형은 고처리량 배포를 목표로 하지만, 두 변화 모두 MIT 라이선스에는 영향을 주지 않습니다. 참고: Resemble AI는 2026년 8월 Chatterbox를 종료했습니다. README에 따르면 더 이상 유지보수되지 않으며 지원이나 업데이트가 없습니다.',
           },
           {
             q: 'TTS에 가장 좋은 GPU는 무엇인가요?',
@@ -3393,7 +3393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'verdict',
         title: '결론',
         content:
-          '이미 NVIDIA GPU를 보유하고 있으며 이를 텍스트 음성 변환에 활용하고자 하는 독자에게는, 오디오가 무엇을 해야 하는지에 따라 선택이 달라집니다. 비상업용 CPML 라이선스를 고려할 때, 비상업적 또는 연구 목적에서 달성 가능한 최고의 음성 클로닝 품질을 원한다면 XTTS v2가 선택지입니다 — 라이선스 자체는 바뀌지 않았지만, 커뮤니티가 유지 관리하는 [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS) 포크 덕분에 오늘날에도 설치 가능한 상태로 남아 있습니다. 동일한 클로닝 기능을 상업 제품에 탑재해야 한다면, MIT 라이선스와 실시간 지향의 더 작은 모델 크기 덕분에 Chatterbox가 선택지입니다. 2026년에는 다국어용 v3 아키텍처와 고처리량 배포를 위한 새로운 Flash 변형으로 계속 발전했지만, 이것이 여기서의 라이선스 판단을 바꾸지는 않습니다. 프로젝트에 비언어적 표현력 오디오—웃음, 한숨, 간단한 음악—가 필요하고 이를 위해 8-12GB의 VRAM을 투입할 수 있다면, 유지 관리 상태가 불확실하다는 점을 유의한 채로 Bark가 선택지입니다. 클로닝이 요구 사항이 아닌 한 Kokoro는 여전히 올바른 선택입니다. CPU만으로도 여유롭게 실행되므로 이를 위해 GPU VRAM을 확보해 둘 가치는 거의 없습니다. 새로운 선택지인 Fish Speech와 F5-TTS는 주목할 만하지만 여전히 비상업용 라이선스(각각 CC-BY-NC-SA-4.0과 CC-BY-NC)를 따르므로 상업용 제품에 대한 추천을 바꾸지는 않습니다. 확신이 서지 않는다면 단순 내레이션에는 Kokoro로 시작하고, 실제로 클로닝 요구 사항이 생겼을 때에만 XTTS v2나 Chatterbox로 넘어가세요 — 그렇게 하면 로컬 LLM을 포함해 함께 실행하는 다른 작업을 위해 GPU의 VRAM을 계속 확보해 둘 수 있습니다. 여기서 언급한 각 엔진의 라이선스 상세 내용은 PromptQuorum의 [로컬 TTS 및 음성 클로닝 라이선스 가이드](/ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts)를 참고하세요.',
+          '이미 NVIDIA GPU를 보유하고 있으며 이를 텍스트 음성 변환에 활용하고자 하는 독자에게는, 오디오가 무엇을 해야 하는지에 따라 선택이 달라집니다. 비상업용 CPML 라이선스를 고려할 때, 비상업적 또는 연구 목적에서 달성 가능한 최고의 음성 클로닝 품질을 원한다면 XTTS v2가 선택지입니다 — 라이선스 자체는 바뀌지 않았지만, 커뮤니티가 유지 관리하는 [idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS) 포크 덕분에 오늘날에도 설치 가능한 상태로 남아 있습니다. 동일한 클로닝 기능을 상업 제품에 탑재해야 한다면, MIT 라이선스와 실시간 지향의 더 작은 모델 크기 덕분에 Chatterbox가 선택지입니다. 다만 Resemble AI가 2026년 8월에 종료했으므로 더 이상 업데이트나 지원이 없습니다. MIT 라이선스 자체는 그대로입니다. 프로젝트에 비언어적 표현력 오디오—웃음, 한숨, 간단한 음악—가 필요하고 이를 위해 8-12GB의 VRAM을 투입할 수 있다면, 유지 관리 상태가 불확실하다는 점을 유의한 채로 Bark가 선택지입니다. 클로닝이 요구 사항이 아닌 한 Kokoro는 여전히 올바른 선택입니다. CPU만으로도 여유롭게 실행되므로 이를 위해 GPU VRAM을 확보해 둘 가치는 거의 없습니다. 새로운 선택지인 Fish Speech와 F5-TTS는 주목할 만하지만 여전히 비상업용 라이선스(각각 CC-BY-NC-SA-4.0과 CC-BY-NC)를 따르므로 상업용 제품에 대한 추천을 바꾸지는 않습니다. 확신이 서지 않는다면 단순 내레이션에는 Kokoro로 시작하고, 실제로 클로닝 요구 사항이 생겼을 때에만 XTTS v2나 Chatterbox로 넘어가세요 — 그렇게 하면 로컬 LLM을 포함해 함께 실행하는 다른 작업을 위해 GPU의 VRAM을 계속 확보해 둘 수 있습니다. 여기서 언급한 각 엔진의 라이선스 상세 내용은 PromptQuorum의 [로컬 TTS 및 음성 클로닝 라이선스 가이드](/ko/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts)를 참고하세요.',
       },
       sources: {
         id: 'sources',
@@ -3433,7 +3433,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/best-local-tts-nvidia-gpu',
       inLanguage: 'ko',
       datePublished: '2026-09-11',
-      dateModified: '2026-11-19',
+      dateModified: '2026-12-13',
       author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       educationalLevel: 'Intermediate',

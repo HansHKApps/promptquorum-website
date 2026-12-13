@@ -12,7 +12,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-en.webp',
@@ -226,7 +226,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Every item below comes from the website, the documentation or the README; none has been independently tested.**',
         ],
         items: [
-          '**Voice cloning and presets.** Zero-shot cloning from a short reference sample, plus preset voices through Kokoro and Qwen CustomVoice; the README counts eight engines and 23 languages, with the broadest coverage in Chatterbox Multilingual.',
+          '**Voice cloning and presets.** Zero-shot cloning from a short reference sample, plus preset voices through Kokoro and Qwen CustomVoice; the README counts eight engines and 23 languages, with the broadest coverage in Chatterbox Multilingual. Note: Resemble AI retired Chatterbox in August 2026; its README says it is no longer maintained, with no support or updates.',
           '**Expressive speech and effects.** Chatterbox Turbo reads tags such as [laugh] and [sigh], and eight post-processing effects from Spotify\'s pedalboard library can be applied after generation.',
           '**Long text and stories.** Long scripts are split at sentence boundaries and crossfaded, up to 50,000 characters, and a multi-track timeline arranges several voices into a story.',
           '**Dictation and captures.** A global hotkey transcribes with Whisper, or Whisper Turbo, and pastes into the focused field on macOS; every recording is kept in a Captures tab with its transcript.',
@@ -322,7 +322,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Which engine should I start with?',
-            a: 'The README describes Kokoro as a tiny 82-million-parameter model with 50 preset voices and fast CPU use, and Chatterbox Multilingual as the broadest for languages, so a CPU-only machine is the case for Kokoro. We did not compare output quality.',
+            a: 'The README describes Kokoro as a tiny 82-million-parameter model with 50 preset voices and fast CPU use, and Chatterbox Multilingual as the broadest for languages, so a CPU-only machine is the case for Kokoro. We did not compare output quality. Note: Resemble AI retired Chatterbox in August 2026; its README says it is no longer maintained, with no support or updates.',
           },
           {
             q: 'Can an AI agent really talk through it?',
@@ -382,7 +382,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       url: 'https://www.promptquorum.com/power-local-llm/voicebox-review',
       inLanguage: 'en',
       datePublished: '2026-10-26',
-      dateModified: '2026-12-11',
+      dateModified: '2026-12-13',
       author: {
         '@type': 'Person',
         name: 'Hans Kuepper',
@@ -451,7 +451,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-de.webp',
@@ -663,7 +663,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Alle folgenden Punkte stammen aus der Website, der Dokumentation oder der README; keiner wurde unabhängig getestet.**',
         ],
         items: [
-          '**Stimmklonen und Voreinstellungen.** Zero-Shot-Klonen aus einer kurzen Referenzprobe sowie voreingestellte Stimmen über Kokoro und Qwen CustomVoice; die README zählt acht Engines und 23 Sprachen, mit der breitesten Abdeckung in Chatterbox Multilingual.',
+          '**Stimmklonen und Voreinstellungen.** Zero-Shot-Klonen aus einer kurzen Referenzprobe sowie voreingestellte Stimmen über Kokoro und Qwen CustomVoice; die README zählt acht Engines und 23 Sprachen, mit der breitesten Abdeckung in Chatterbox Multilingual. Hinweis: Resemble AI hat Chatterbox im August 2026 eingestellt; laut README wird es nicht mehr gepflegt, ohne Support oder Updates.',
           '**Ausdrucksstarke Sprache und Effekte.** Chatterbox Turbo liest Tags wie [laugh] und [sigh], und acht Nachbearbeitungseffekte aus der pedalboard-Bibliothek von Spotify lassen sich nach der Generierung anwenden.',
           '**Lange Texte und Stories.** Lange Skripte werden an Satzgrenzen geteilt und übergeblendet, bis zu 50.000 Zeichen, und eine Mehrspur-Zeitleiste ordnet mehrere Stimmen zu einer Story an.',
           '**Diktat und Aufnahmen.** Ein globales Tastenkürzel transkribiert mit Whisper oder Whisper Turbo und fügt unter macOS in das aktive Feld ein; jede Aufnahme bleibt mit ihrem Transkript in einem Tab „Captures“ erhalten.',
@@ -759,7 +759,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Mit welcher Engine sollte ich beginnen?',
-            a: 'Die README beschreibt Kokoro als winziges Modell mit 82 Millionen Parametern, 50 voreingestellten Stimmen und schneller CPU-Nutzung und Chatterbox Multilingual als das sprachlich breiteste; ein Rechner nur mit CPU ist also der Fall für Kokoro. Wir haben die Ausgabequalität nicht verglichen.',
+            a: 'Die README beschreibt Kokoro als winziges Modell mit 82 Millionen Parametern, 50 voreingestellten Stimmen und schneller CPU-Nutzung und Chatterbox Multilingual als das sprachlich breiteste; ein Rechner nur mit CPU ist also der Fall für Kokoro. Wir haben die Ausgabequalität nicht verglichen. Hinweis: Resemble AI hat Chatterbox im August 2026 eingestellt; laut README wird es nicht mehr gepflegt, ohne Support oder Updates.',
           },
           {
             q: 'Kann ein KI-Agent wirklich darüber sprechen?',
@@ -816,7 +816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-es.webp',
@@ -1028,7 +1028,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Todo lo que sigue procede del sitio web, la documentación o el README; nada se ha probado de forma independiente.**',
         ],
         items: [
-          '**Clonación de voz y voces predefinidas.** Clonación zero-shot a partir de una breve muestra de referencia, además de voces predefinidas con Kokoro y Qwen CustomVoice; el README cuenta ocho motores y 23 idiomas, con la cobertura más amplia en Chatterbox Multilingual.',
+          '**Clonación de voz y voces predefinidas.** Clonación zero-shot a partir de una breve muestra de referencia, además de voces predefinidas con Kokoro y Qwen CustomVoice; el README cuenta ocho motores y 23 idiomas, con la cobertura más amplia en Chatterbox Multilingual. Nota: Resemble AI retiró Chatterbox en agosto de 2026; según su README ya no se mantiene, sin soporte ni actualizaciones.',
           '**Voz expresiva y efectos.** Chatterbox Turbo lee etiquetas como [laugh] y [sigh], y después de la generación se pueden aplicar ocho efectos de posprocesado de la biblioteca pedalboard de Spotify.',
           '**Textos largos e historias.** Los guiones largos se dividen en los límites de las frases y se enlazan con fundidos cruzados, hasta 50 000 caracteres, y una línea de tiempo multipista organiza varias voces en una historia.',
           '**Dictado y capturas.** Un atajo global transcribe con Whisper, o con Whisper Turbo, y pega en el campo con el foco en macOS; cada grabación se conserva en una pestaña Captures con su transcripción.',
@@ -1124,7 +1124,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '¿Con qué motor debería empezar?',
-            a: 'El README describe Kokoro como un modelo diminuto de 82 millones de parámetros con 50 voces predefinidas y uso rápido en CPU, y Chatterbox Multilingual como el más amplio en idiomas, así que un equipo solo con CPU es el caso de Kokoro. No comparamos la calidad de la salida.',
+            a: 'El README describe Kokoro como un modelo diminuto de 82 millones de parámetros con 50 voces predefinidas y uso rápido en CPU, y Chatterbox Multilingual como el más amplio en idiomas, así que un equipo solo con CPU es el caso de Kokoro. No comparamos la calidad de la salida. Nota: Resemble AI retiró Chatterbox en agosto de 2026; según su README ya no se mantiene, sin soporte ni actualizaciones.',
           },
           {
             q: '¿Un agente de IA puede hablar de verdad a través de Voicebox?',
@@ -1181,7 +1181,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-fr.webp',
@@ -1393,7 +1393,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Tout ce qui suit provient du site web, de la documentation ou du README ; rien n’a été testé de façon indépendante.**',
         ],
         items: [
-          '**Clonage de voix et voix prédéfinies.** Clonage « zero-shot » à partir d’un court échantillon de référence, plus des voix prédéfinies via Kokoro et Qwen CustomVoice ; le README compte huit moteurs et 23 langues, la couverture la plus large revenant à Chatterbox Multilingual.',
+          '**Clonage de voix et voix prédéfinies.** Clonage « zero-shot » à partir d’un court échantillon de référence, plus des voix prédéfinies via Kokoro et Qwen CustomVoice ; le README compte huit moteurs et 23 langues, la couverture la plus large revenant à Chatterbox Multilingual. À noter : Resemble AI a retiré Chatterbox en août 2026 ; selon son README, il n\'est plus maintenu, sans support ni mises à jour.',
           '**Parole expressive et effets.** Chatterbox Turbo lit des balises comme [laugh] et [sigh], et huit effets de post-traitement de la bibliothèque pedalboard de Spotify peuvent être appliqués après la génération.',
           '**Longs textes et histoires.** Les longs scripts sont découpés aux limites des phrases puis enchaînés en fondu, jusqu’à 50 000 caractères, et une chronologie multipiste organise plusieurs voix en une histoire.',
           '**Dictée et captures.** Un raccourci global transcrit avec Whisper, ou Whisper Turbo, et colle dans le champ actif sous macOS ; chaque enregistrement est conservé dans un onglet Captures avec sa transcription.',
@@ -1489,7 +1489,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Par quel moteur commencer ?',
-            a: 'Le README décrit Kokoro comme un minuscule modèle de 82 millions de paramètres avec 50 voix prédéfinies et un usage rapide sur CPU, et Chatterbox Multilingual comme le plus étendu pour les langues ; une machine sans GPU relève donc de Kokoro. Nous n’avons pas comparé la qualité des sorties.',
+            a: 'Le README décrit Kokoro comme un minuscule modèle de 82 millions de paramètres avec 50 voix prédéfinies et un usage rapide sur CPU, et Chatterbox Multilingual comme le plus étendu pour les langues ; une machine sans GPU relève donc de Kokoro. Nous n’avons pas comparé la qualité des sorties. À noter : Resemble AI a retiré Chatterbox en août 2026 ; selon son README, il n\'est plus maintenu, sans support ni mises à jour.',
           },
           {
             q: 'Un agent IA peut-il vraiment parler avec Voicebox ?',
@@ -1546,7 +1546,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-ja.webp',
@@ -1758,7 +1758,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**以下はすべて公式サイト、ドキュメント、READMEに基づく内容で、独自に検証したものはありません。**',
         ],
         items: [
-          '**音声クローンとプリセット。** 短い参照サンプルからのゼロショットのクローン作成に加え、KokoroとQwen CustomVoiceによるプリセットの声があります。READMEは8つのエンジンと23言語を挙げ、対応範囲が最も広いのはChatterbox Multilingualです。',
+          '**音声クローンとプリセット。** 短い参照サンプルからのゼロショットのクローン作成に加え、KokoroとQwen CustomVoiceによるプリセットの声があります。READMEは8つのエンジンと23言語を挙げ、対応範囲が最も広いのはChatterbox Multilingualです。注意：Resemble AIは2026年8月にChatterboxの提供を終了しました。READMEによると保守は終了しており、サポートや更新はありません。',
           '**表現力のある音声とエフェクト。** Chatterbox Turboは[laugh]や[sigh]などのタグを読み取り、生成後にSpotifyのpedalboardライブラリによる8種類の後処理エフェクトを適用できます。',
           '**長文とストーリー。** 長い原稿は文の区切りで分割してクロスフェードでつなぎ、最大50,000文字まで扱えます。マルチトラックのタイムラインで、複数の声をストーリーにまとめられます。',
           '**音声入力とキャプチャ。** グローバルショートカットでWhisperまたはWhisper Turboにより文字起こしし、macOSではフォーカス中の入力欄に貼り付けます。すべての録音は、文字起こしとともにCapturesタブに保存されます。',
@@ -1854,7 +1854,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '最初に使うエンジンはどれがよいですか。',
-            a: 'READMEは、Kokoroを8200万パラメータの小型モデルで、50種類のプリセットの声があり、CPUでも高速に動くと説明し、Chatterbox Multilingualを言語の対応範囲が最も広いと説明しています。そのため、CPUだけのマシンならKokoroが候補になります。出力品質は比較していません。',
+            a: 'READMEは、Kokoroを8200万パラメータの小型モデルで、50種類のプリセットの声があり、CPUでも高速に動くと説明し、Chatterbox Multilingualを言語の対応範囲が最も広いと説明しています。そのため、CPUだけのマシンならKokoroが候補になります。出力品質は比較していません。注意：Resemble AIは2026年8月にChatterboxの提供を終了しました。READMEによると保守は終了しており、サポートや更新はありません。',
           },
           {
             q: 'AIエージェントは本当にこれで話せますか。',
@@ -1911,7 +1911,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-pt.webp',
@@ -2123,7 +2123,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**Tudo o que segue vem do site, da documentação ou do README; nada foi testado de forma independente.**',
         ],
         items: [
-          '**Clonagem de voz e vozes predefinidas.** Clonagem zero-shot a partir de uma amostra de referência curta, além de vozes predefinidas pelo Kokoro e pelo Qwen CustomVoice; o README conta oito motores e 23 idiomas, com a cobertura mais ampla no Chatterbox Multilingual.',
+          '**Clonagem de voz e vozes predefinidas.** Clonagem zero-shot a partir de uma amostra de referência curta, além de vozes predefinidas pelo Kokoro e pelo Qwen CustomVoice; o README conta oito motores e 23 idiomas, com a cobertura mais ampla no Chatterbox Multilingual. Nota: a Resemble AI descontinuou o Chatterbox em agosto de 2026; segundo o README, ele não é mais mantido, sem suporte nem atualizações.',
           '**Fala expressiva e efeitos.** O Chatterbox Turbo lê marcas como [laugh] e [sigh], e oito efeitos de pós-processamento da biblioteca pedalboard, do Spotify, podem ser aplicados depois da geração.',
           '**Textos longos e histórias.** Roteiros longos são divididos nos limites das frases e unidos com transição suave, até 50.000 caracteres, e uma linha do tempo com várias faixas organiza várias vozes em uma história.',
           '**Ditado e capturas.** Um atalho global transcreve com o Whisper, ou o Whisper Turbo, e cola no campo em foco no macOS; cada gravação fica guardada em uma aba Captures com a sua transcrição.',
@@ -2219,7 +2219,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'Com qual motor devo começar?',
-            a: 'O README descreve o Kokoro como um modelo minúsculo de 82 milhões de parâmetros, com 50 vozes predefinidas e uso rápido na CPU, e o Chatterbox Multilingual como o de maior cobertura de idiomas; portanto, uma máquina só com CPU é o caso do Kokoro. Não comparamos a qualidade da saída.',
+            a: 'O README descreve o Kokoro como um modelo minúsculo de 82 milhões de parâmetros, com 50 vozes predefinidas e uso rápido na CPU, e o Chatterbox Multilingual como o de maior cobertura de idiomas; portanto, uma máquina só com CPU é o caso do Kokoro. Não comparamos a qualidade da saída. Nota: a Resemble AI descontinuou o Chatterbox em agosto de 2026; segundo o README, ele não é mais mantido, sem suporte nem atualizações.',
           },
           {
             q: 'Um agente de IA consegue mesmo falar por ele?',
@@ -2276,7 +2276,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-ar.webp',
@@ -2488,7 +2488,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**كل ما يلي مأخوذ من الموقع أو التوثيق أو ملف README؛ ولم يُختبر شيء منه بشكل مستقل.**',
         ],
         items: [
-          '**استنساخ الصوت والأصوات الجاهزة.** استنساخ بلا أمثلة مسبقة (zero-shot) من عيّنة مرجعية قصيرة، إضافة إلى أصوات جاهزة عبر Kokoro وQwen CustomVoice؛ ويعد README ثمانية محركات و23 لغة، وأوسع تغطية في Chatterbox Multilingual.',
+          '**استنساخ الصوت والأصوات الجاهزة.** استنساخ بلا أمثلة مسبقة (zero-shot) من عيّنة مرجعية قصيرة، إضافة إلى أصوات جاهزة عبر Kokoro وQwen CustomVoice؛ ويعد README ثمانية محركات و23 لغة، وأوسع تغطية في Chatterbox Multilingual. ملاحظة: أنهت Resemble AI مشروع Chatterbox في أغسطس 2026؛ ويفيد ملف README بأنه لم يعد يُصان، دون دعم أو تحديثات.',
           '**كلام معبّر ومؤثرات.** يقرأ Chatterbox Turbo وسومًا مثل [laugh] و[sigh]، ويمكن تطبيق ثمانية مؤثرات معالجة لاحقة من مكتبة pedalboard التابعة لـ Spotify بعد التوليد.',
           '**النصوص الطويلة والقصص.** تُقسَّم النصوص الطويلة عند حدود الجمل وتُدمج بتلاشٍ متداخل حتى 50,000 حرف، ويرتب خط زمني متعدد المسارات عدة أصوات في قصة.',
           '**الإملاء والتسجيلات.** اختصار عام ينسخ بواسطة Whisper أو Whisper Turbo ويلصق في الحقل النشط على macOS؛ ويُحتفظ بكل تسجيل في تبويب Captures مع نصه المنسوخ.',
@@ -2584,7 +2584,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: 'بأي محرك أبدأ؟',
-            a: 'يصف README نموذج Kokoro بأنه نموذج صغير من 82 مليون معامل بـ 50 صوتًا جاهزًا واستخدام سريع على المعالج، ويصف Chatterbox Multilingual بأنه الأوسع لغةً، لذا فحالة الحاسوب الذي يعتمد على المعالج فقط هي حالة Kokoro. ولم نقارن جودة المخرجات.',
+            a: 'يصف README نموذج Kokoro بأنه نموذج صغير من 82 مليون معامل بـ 50 صوتًا جاهزًا واستخدام سريع على المعالج، ويصف Chatterbox Multilingual بأنه الأوسع لغةً، لذا فحالة الحاسوب الذي يعتمد على المعالج فقط هي حالة Kokoro. ولم نقارن جودة المخرجات. ملاحظة: أنهت Resemble AI مشروع Chatterbox في أغسطس 2026؛ ويفيد ملف README بأنه لم يعد يُصان، دون دعم أو تحديثات.',
           },
           {
             q: 'هل يستطيع وكيل ذكاء اصطناعي التحدث حقًا من خلاله؟',
@@ -2641,7 +2641,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-zh.webp',
@@ -2853,7 +2853,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**以下内容均来自官网、文档或 README，均未经独立测试。**',
         ],
         items: [
-          '**声音克隆与预设。** 用一小段参考音频进行零样本克隆，另可通过 Kokoro 和 Qwen CustomVoice 使用预设声音；README 列出八个引擎和 23 种语言，其中 Chatterbox Multilingual 的语言覆盖最广。',
+          '**声音克隆与预设。** 用一小段参考音频进行零样本克隆，另可通过 Kokoro 和 Qwen CustomVoice 使用预设声音；README 列出八个引擎和 23 种语言，其中 Chatterbox Multilingual 的语言覆盖最广。注意：Resemble AI 已于 2026 年 8 月停止 Chatterbox 项目；其 README 称该项目不再维护，不提供支持或更新。',
           '**富有表现力的语音与效果。** Chatterbox Turbo 能读懂 [laugh]、[sigh] 等标签，生成后还可套用 Spotify pedalboard 库的八种后期处理效果。',
           '**长文本与故事。** 长脚本按句子边界切分并交叉淡入淡出，最多 50,000 个字符，多轨时间线可把多个声音编排成一个故事。',
           '**听写与录音记录。** 全局快捷键用 Whisper 或 Whisper Turbo 转写，并在 macOS 上粘贴到当前输入框；每条录音及其转写文本都保存在“Captures”标签页中。',
@@ -2949,7 +2949,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '我应该先用哪个引擎？',
-            a: 'README 将 Kokoro 描述为只有 8200 万参数的小模型，带 50 种预设声音，CPU 运行很快；将 Chatterbox Multilingual 描述为语言覆盖最广的引擎，因此只有 CPU 的机器适合选 Kokoro。我们没有比较输出质量。',
+            a: 'README 将 Kokoro 描述为只有 8200 万参数的小模型，带 50 种预设声音，CPU 运行很快；将 Chatterbox Multilingual 描述为语言覆盖最广的引擎，因此只有 CPU 的机器适合选 Kokoro。我们没有比较输出质量。注意：Resemble AI 已于 2026 年 8 月停止 Chatterbox 项目；其 README 称该项目不再维护，不提供支持或更新。',
           },
           {
             q: 'AI 代理真的能通过它说话吗？',
@@ -3006,7 +3006,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     designSkin: 'hub',
     freshness_tier: 'semi_annual',
     publishDate: '2026-10-26',
-    dateModified: '2026-12-11',
+    dateModified: '2026-12-13',
     next_refresh_due: '2027-04-26',
     theme: 'Voice, Speech & Multimodal',
     heroImage: '/images/voicebox-review-hero-ko.webp',
@@ -3218,7 +3218,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**아래 항목은 모두 웹사이트, 문서 또는 README에서 가져왔으며, 어느 것도 독자적으로 테스트하지 않았습니다.**',
         ],
         items: [
-          '**음성 복제와 프리셋.** 짧은 참조 샘플로 하는 제로샷 복제와 함께 Kokoro 및 Qwen CustomVoice의 프리셋 음성이 있으며, README는 엔진 8개와 언어 23개를 꼽고 Chatterbox Multilingual이 가장 폭넓게 지원한다고 밝힙니다.',
+          '**음성 복제와 프리셋.** 짧은 참조 샘플로 하는 제로샷 복제와 함께 Kokoro 및 Qwen CustomVoice의 프리셋 음성이 있으며, README는 엔진 8개와 언어 23개를 꼽고 Chatterbox Multilingual이 가장 폭넓게 지원한다고 밝힙니다. 참고: Resemble AI는 2026년 8월 Chatterbox를 종료했습니다. README에 따르면 더 이상 유지보수되지 않으며 지원이나 업데이트가 없습니다.',
           '**표현력 있는 음성과 효과.** Chatterbox Turbo는 [laugh], [sigh] 같은 태그를 읽고, Spotify의 pedalboard 라이브러리가 제공하는 후처리 효과 8가지를 생성 뒤에 적용할 수 있습니다.',
           '**긴 텍스트와 스토리.** 긴 스크립트는 문장 경계에서 나뉘어 크로스페이드로 이어지며 최대 50,000자까지 가능하고, 멀티트랙 타임라인에서 여러 음성을 하나의 스토리로 배치합니다.',
           '**받아쓰기와 캡처.** 전역 단축키가 Whisper 또는 Whisper Turbo로 받아쓰고 macOS에서는 포커스가 있는 입력란에 붙여 넣으며, 모든 녹음은 받아쓴 텍스트와 함께 Captures 탭에 보관됩니다.',
@@ -3314,7 +3314,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         faqs: [
           {
             q: '어떤 엔진으로 시작해야 합니까?',
-            a: 'README는 Kokoro를 프리셋 음성 50개를 갖추고 CPU에서 빠르게 동작하는 8,200만 파라미터의 작은 모델로, Chatterbox Multilingual을 언어 지원이 가장 넓은 모델로 설명하므로, CPU만 있는 컴퓨터라면 Kokoro가 해당합니다. 출력 품질은 비교하지 않았습니다.',
+            a: 'README는 Kokoro를 프리셋 음성 50개를 갖추고 CPU에서 빠르게 동작하는 8,200만 파라미터의 작은 모델로, Chatterbox Multilingual을 언어 지원이 가장 넓은 모델로 설명하므로, CPU만 있는 컴퓨터라면 Kokoro가 해당합니다. 출력 품질은 비교하지 않았습니다. 참고: Resemble AI는 2026년 8월 Chatterbox를 종료했습니다. README에 따르면 더 이상 유지보수되지 않으며 지원이나 업데이트가 없습니다.',
           },
           {
             q: 'AI 에이전트가 정말 이 앱으로 말할 수 있습니까?',
