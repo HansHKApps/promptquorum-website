@@ -17,7 +17,7 @@ export const app: ToolRecord = {
   license: 'MPL 2.0',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: true }, // github.com/idiap/coqui-ai-TTS: PyTorch backend selectable as CPU/CUDA/ROCm and the code falls back to CPU when no CUDA device is available; no fixed minimum RAM/VRAM is published, verified 2026-09-13
-  stars: 2300,
+  stars: 2363,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['audio'],
@@ -34,10 +34,10 @@ export const app: ToolRecord = {
     ko: '여러 모델 아키텍처를 갖춘 오픈소스 음성 합성',
   },
   reviewSlug: 'coqui-tts-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  pqReview: { date: '2026-09-20', version: 'v0.27.5', versionSourceUrl: 'https://github.com/idiap/coqui-ai-TTS/releases/tag/v0.27.5' },
+  pqReview: { date: '2026-12-13', version: 'v0.28.0', versionSourceUrl: 'https://github.com/idiap/coqui-ai-TTS/releases/tag/v0.28.0' },
   // Comparison attributes: each value verified against the project's official README/site on 2026-09-20; a missing key = not stated there, never false.
   compare: { voiceCloning: true, streaming: true, apiServer: true },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-10-15', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-12-10', // GitHub API (latest release or push, whichever is newer), read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/idiap/coqui-ai-TTS',
 }
