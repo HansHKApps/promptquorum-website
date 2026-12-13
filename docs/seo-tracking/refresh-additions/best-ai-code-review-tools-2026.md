@@ -1,0 +1,3070 @@
+
+## 2026-12-13 (vs origin/main)
+- CodeRabbit from $1 a review, Greptile $1 a credit with 50 free a month, Qodo $30 for 2,000 credits. Git platforms, self-hosting and real pricing.
+- **CodeRabbit is our pick for most teams: it connects to GitHub, GitLab, Bitbucket and Azure DevOps, new customers pay per review from $1, and public repositories are reviewed free. Greptile is the pick when cross-file breakage keeps slipping through — it reviews each pull request with context from t
+- **Pick CodeRabbit for platform breadth, Greptile for whole-repository context, Qodo for regulated or air-gapped deployment.** All three post automated review comments on pull requests, and all three now bill new self-serve customers by usage rather than by seat. The decision turns on which Git platf
+- **Best overall:** CodeRabbit — from $1 per review, includes Azure DevOps, free on public repos
+- **Best cross-file context:** Greptile — whole-repo context, $1 per credit, 50 free credits a month
+- **Best for enterprise:** Qodo — on-prem/air-gapped, BYOK and Gerrit on Enterprise; Pro Team $30/mo
+- **Cheapest way to start:** Greptile\'s free tier, or CodeRabbit on a public repository
+- Greptile vs CodeRabbit: Head to Head
+- **CodeRabbit** — new customers pay per review: Essentials $1 per review (up to 25 files), Advanced $3 (up to 50 files). Free reviews on public repositories and a 14-day Advanced trial without a card. Existing seat subscriptions keep their prices.
+- **Greptile** — free Starter tier with 50 credits a month for one developer; Pro is $1 per credit with no seat fees. A Base review costs 1 credit, Plus 3, Apex 10, and a TREX test run adds 3.
+- **Qodo** — Pro Team is $30 a month for 2,000 credits ($0.015 each), roughly 19 reviews, with no user or repository limit; 14-day trial without a card. On-prem and BYOK need Enterprise.
+- Only **CodeRabbit** has a public affiliate programme that we could verify — $30 per lead through Dub. Greptile\'s "Partners" page lists technology integrations, and we found no public Qodo affiliate programme.
+- **Open-source and startup offers:** Greptile is free for qualified non-commercial open-source projects and offers eligible early-stage startups 500 credits monthly, free for half a year; Qodo covers public GitHub projects with 200+ stars; CodeRabbit is free on public repos.
+- **Cost is now about usage, not seats:** budget by the number of reviews, re-reviews and the review depth you choose.
+- **Some repos live on Azure DevOps** → CodeRabbit or Qodo. Greptile does not list Azure DevOps among its code providers.
+- **Your escaped bugs are cross-file breakage** → Greptile. It reviews with context from the whole codebase, so it can flag a change that breaks a function several files away.
+- **Security review will not clear a SaaS vendor** → Qodo Enterprise (on-prem or air-gapped, your own LLM keys, Gerrit support), or the Enterprise self-hosting options of Greptile and CodeRabbit.
+- **You want to try before paying anything** → Greptile\'s 50 free credits a month, or CodeRabbit on a public repository.
+- **Your review volume is small or uneven** → all three can be paid by usage; compare the price per review at your pull request size.
+- From $1 per review; free on public repos
+- Free 50 credits/mo; Pro $1/credit
+- Pro Team $30/mo for 2,000 credits
+- **No single tool wins every column: CodeRabbit takes platform breadth with Azure DevOps, Greptile takes whole-repo context, Qodo takes deployment flexibility.** Prices were verified against each vendor\'s own pricing page on 13 December 2026.
+- Platform breadth incl. Azure DevOps
+- Enterprise on-prem and BYOK
+- $1 per review (Essentials)
+- Free 50 credits/mo; Pro $1/credit
+- Public repos; Free plan; 14-day trial
+- Starter tier, 1 developer
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Linked repositories (5-20 per review)
+- Cross-repo, multi-agent PR review
+- Enterprise (incl. air-gapped)
+- Enterprise: single-tenant, on-prem, BYOK
+- All three meter by usage for new self-serve customers, so a team where everyone merges daily pays more than one where only a few engineers do. Count your merged pull requests and re-reviews for a month before committing.
+- Greptile vs CodeRabbit: Head to Head
+- **The base list price is the same — $1 for one standard review — so the choice is about context, platforms and how much review noise your team accepts.** Greptile\'s own comparison reports that it caught 41 of 50 real bugs (82%) and CodeRabbit 22 (44%). The same page quotes Martian\'s Code Review Be
+- Advanced $3 (up to 50 files)
+- Plus 3 or Apex 10 credits
+- 50 credits/mo, 1 developer
+- Pilot both on the same pull requests: include one with a known cross-file bug and one clean change, and count useful comments, missed bugs and cost.
+- **CodeRabbit is the default recommendation because it covers the four major Git hosts, including Azure DevOps, and its per-review price is easy to read.** If any of your repositories live on Azure DevOps, this is usually the first one to try.
+- From $1 per review, four Git platforms, free on public repos
+- CodeRabbit moved new customers to usage-based pricing: one Carrot equals $1, an Essentials review costs 1 Carrot per 25 files, and an Advanced review costs 3 Carrots per 50 files and adds pull request security review. Enterprise is custom. A re-review after a new commit is billed again, and IDE and 
+- GitHub, GitLab, Bitbucket and Azure DevOps, including self-managed editions
+- Free reviews on public repositories and a 14-day trial without a card
+- No per-seat fee and no rate limits on paid per-review usage
+- CLI and IDE reviews alongside the pull request bot
+- Re-reviews and large pull requests use additional Carrots
+- Security review needs the $3 Advanced tier
+- Self-hosting is limited to Enterprise customers with 500 or more seats
+- From $1 per review; free on public repos
+- Use CodeRabbit if you need one tool across GitHub, GitLab, Bitbucket and Azure DevOps. Watch the re-review count if your team pushes many small commits to open pull requests.
+- **Greptile reviews each pull request with context from your entire repository rather than the diff alone, which is what lets it catch a change that breaks a function several files away.**
+- Whole-repo context, 50 free credits a month, $1 per credit
+- Greptile\'s selling point is codebase context: it looks at how the changed code is used elsewhere before commenting. The free Starter tier gives one developer 50 credits a month with unlimited repositories. Pro has no seat fees — credits cost $1, are prepaid and shared across the organisation. A Bas
+- Whole-repository context on every review tier
+- Free tier with 50 credits a month and unlimited repositories
+- GitHub, GitLab, Bitbucket and Cursor Origin on cloud plans; self-hosting on Enterprise
+- No Azure DevOps support listed
+- Self-managed Git servers require Enterprise
+- Plus, Apex and TREX use credits much faster than Base
+- Free 50 credits/mo; Pro $1/credit
+- Use Greptile if your codebase has deep cross-module dependencies and diff-only review keeps missing breakage. Choose another tool if your repositories live on Azure DevOps.
+- **Qodo is the one to shortlist when the blocker is procurement rather than product.** Its Enterprise plan offers single-tenant, on-premises or air-gapped deployment, bring-your-own-LLM-key and Gerrit support.
+- On-prem or single-tenant on Enterprise; Pro Team $30/month
+- Qodo (formerly CodiumAI) sells Pro Team at $30 a month for 2,000 credits at $0.015 each, which it puts at about 19 reviews, or roughly $1.55 per review on average. There is no per-seat fee and no user or repository limit; overage is billed at the same rate up to a cap you set, and unused credits exp
+- Single-tenant, on-premises or air-gapped deployment with your own LLM keys (Enterprise)
+- GitHub, GitLab, Bitbucket, Azure DevOps and Gerrit
+- Unlimited users and repositories on Pro Team
+- Overage runs at the same per-credit rate, with a spending cap
+- Unused credits expire at the end of each month
+- On-prem, BYOK and Gerrit are not part of the $30 plan
+- Pro Team $30/mo for 2,000 credits
+- Use Qodo if compliance or data residency is the deciding constraint. Book the Enterprise demo if on-prem is the actual requirement — the $30 plan does not include it.
+- **All three now charge new self-serve customers by usage, so the number of reviews decides your bill more than the number of engineers.** The table prices one scenario: six engineers who merge regularly, about 120 reviews a month, each within 25 files and with no re-reviews.
+- Prepaid credits, no seats
+- About $186 (at $1.55 average)
+- Depth set by Auto or per repo
+- 50 credits/mo, 1 developer
+- Count merged pull requests and follow-up commits for one month first. Re-reviews are billed again, so a team that pushes many fixes per pull request can spend well above its pull request count.
+- Existing CodeRabbit seat customers keep their price (six Essentials seats billed annually are $144 a month). Greptile TREX runs add 3 credits each on top of these figures.
+- **CodeRabbit and Qodo cover GitHub, GitLab, Bitbucket and Azure DevOps; Greptile covers GitHub, GitLab, Bitbucket and Cursor Origin but lists no Azure DevOps.** Self-managed servers change the picture again.
+- **CodeRabbit** — GitHub and GitHub Enterprise Server, GitLab (cloud and self-managed), Bitbucket Cloud and Data Center, Azure DevOps; plus CLI and IDE reviews.
+- **Greptile** — GitHub.com, GitLab.com, Bitbucket Cloud and Cursor Origin (beta) on cloud plans; GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea and Perforce need Enterprise.
+- **Qodo** — GitHub, GitLab, Bitbucket, Azure DevOps and Gerrit; its deployment table shows no on-prem option for Bitbucket Cloud or Azure DevOps Cloud.
+- **Gerrit specifically** — of these three, we found it listed only by Qodo, as an Enterprise feature.
+- Check the exact edition you run (cloud or self-managed) on the vendor\'s docs before a pilot.
+- **Solo developer** → Greptile\'s free tier, 50 credits a month, or CodeRabbit free on a public repository.
+- **Small startup, cost-sensitive** → Greptile with its early-stage startup credits if you qualify, or CodeRabbit Essentials if you want Azure DevOps or platform breadth.
+- **Mid-size team across GitHub and GitLab** → CodeRabbit or Greptile; compare both on the same pull requests.
+- **Team with deep cross-module dependencies** → Greptile. Whole-repo context is built for the integration bugs that diff-only review keeps missing.
+- Source code containing personal data, credentials or customer identifiers falls under GDPR like any other processing, and a SaaS review bot that sends diffs to a US-hosted model is a cross-border transfer under Articles 44–49 unless the vendor\'s terms and infrastructure say otherwise. You need a da
+- Use an on-premises or single-tenant deployment in any market where you must be able to state where your source code went and which model processed it. A shared SaaS reviewer is fine where no such restriction applies. This is general information, not legal advice; check your own case with a data-prot
+- Budgeting per seat when billing is per review
+- New CodeRabbit, Greptile and Qodo self-serve plans meter usage. Count merged pull requests, follow-up commits and pull request size before you estimate a monthly bill.
+- Choosing the deepest review tier for every pull request
+- A Greptile Apex review costs 10 credits against 1 for Base, and CodeRabbit Advanced costs three times Essentials per review. Reserve the deep tier for production branches and large changes.
+- Teams on Azure DevOps sometimes start a Greptile trial assuming parity with CodeRabbit and Qodo. Confirm support for your edition in the vendor\'s own docs first.
+- CodeRabbit\'s "2M+ repositories" and "75M+ bugs detected" on its affiliate programme page, and Greptile\'s own benchmark, are vendor figures. Run a two-to-four week pilot measuring your own escaped-bug rate.
+- It is a service that connects to your Git platform and automatically comments on pull requests, flagging bugs, security issues and style violations before a human reviewer looks at the diff. It runs as a Git app or a CI step and posts inline comments plus a summary.
+- CodeRabbit is the better fit if you need Azure DevOps or want free reviews on public repositories. Greptile is the better fit if your escaped bugs come from cross-file breakage, because it reviews with context from the whole repository. Neither is universally better; test both on your own pull reque
+- It depends on review volume. CodeRabbit charges new customers $1 per Essentials review and $3 per Advanced review. Greptile Pro is $1 per credit, with 1 to 10 credits per review. Qodo Pro Team is $30 a month for 2,000 credits, about 19 reviews, with overage at $0.015 per credit. Existing CodeRabbit 
+- Yes. Greptile has a free Starter tier with 50 credits a month for one developer. CodeRabbit reviews public repositories for free, has a rate-limited Free plan with pull request summaries for private repositories, and a 14-day Advanced trial. Qodo has no permanent free plan but offers a 14-day trial 
+- All three only on Enterprise. Qodo offers single-tenant, on-premises and air-gapped deployment with your own LLM keys. Greptile documents self-hosted and air-gapped deployment with custom LLM providers. CodeRabbit\'s self-hosted option is for Enterprise customers with 500 or more seats.
+- CodeRabbit does, through Dub, paying $30 per lead. Greptile\'s "Partners" page lists technology integrations, and we found no public Qodo affiliate programme. PromptQuorum is not enrolled in any of them; the links on this page earn nothing.
+- Can I use Greptile Security Review without its code reviewer?
+- Greptile\'s setup documentation says you do not need to turn on Code Review to enable Security Review on GitHub repositories, but your organisation needs access to Security Review. The pricing page lists security and compliance reviews under Enterprise and shows no separate price, so confirm access 
+- Does Greptile TREX replace a CI pipeline?
+- No, plan to keep your CI. TREX works out which user flows a pull request affects, starts your app in a sandbox, uses it like a user and posts results with a video. It needs an environment per repository and costs 3 credits per run on top of the review.
+- Which tool is better at catching bugs across several files?
+- Greptile is built around whole-repository context, and its own benchmark of 50 bug-fix pull requests reports 41 caught against 22 for CodeRabbit. That is a vendor-run test, CodeRabbit has since announced a new review engine, and PromptQuorum has not tested either tool. Run both on a few pull request
+- **Use CodeRabbit if** you want broad Git platform coverage including Azure DevOps — next step: start the 14-day trial, or point it at a public repository.
+- **Use Qodo if** you need on-premises or single-tenant deployment with your own LLM key — next step: book the Enterprise demo rather than starting on Pro Team, since on-prem is not part of the $30 plan.
+- Product links on this page go to each vendor\'s own site. CodeRabbit runs an affiliate programme, but PromptQuorum is not enrolled in it and earns nothing from these links.
+- Per-review prices, file allowances, legacy seat prices and the 14-day trial.
+- https://docs.coderabbit.ai/management/plans
+- CodeRabbit plans documentation
+- Free plan, open-source limits and how paying per review works.
+- Free Starter tier, credit price, discounts and Enterprise features.
+- https://www.greptile.com/docs/account/billing-seats
+- Greptile billing documentation
+- Credits per review tier and per TREX run.
+- https://www.greptile.com/docs/integrations/code-providers
+- Which Git hosts are available on which plan.
+- https://www.greptile.com/docs/security-review/setup
+- Greptile Security Review setup
+- Security Review can be enabled without Code Review.
+- https://www.greptile.com/docs/trex/overview
+- Greptile TREX documentation
+- How the end-to-end testing agent works and what it costs.
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (Greptile)
+- Vendor comparison with the benchmark figures quoted above.
+- Pro Team price, credits, trial and Enterprise features.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- Deployment options by Git provider.
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- Qodo IDE plugin retirement
+- Notice that the IDE plugin was retired and what replaces it.
+- Confirms the $30-per-lead payout.
+- Confirms it is a technology-integration page, not an affiliate scheme.
+- Comparison of CodeRabbit, Greptile and Qodo as AI code review bots: usage-based pricing, Git platform support, context depth, self-hosting and affiliate programmes.
+- It is a service that connects to your Git platform and automatically comments on pull requests, flagging bugs, security issues and style violations before a human reviewer looks at the diff. It runs as a Git app or a CI step and posts inline comments plus a summary.
+- CodeRabbit is the better fit if you need Azure DevOps or want free reviews on public repositories. Greptile is the better fit if your escaped bugs come from cross-file breakage, because it reviews with context from the whole repository. Neither is universally better; test both on your own pull reque
+- It depends on review volume. CodeRabbit charges new customers $1 per Essentials review and $3 per Advanced review. Greptile Pro is $1 per credit, with 1 to 10 credits per review. Qodo Pro Team is $30 a month for 2,000 credits, about 19 reviews, with overage at $0.015 per credit. Existing CodeRabbit 
+- Yes. Greptile has a free Starter tier with 50 credits a month for one developer. CodeRabbit reviews public repositories for free, has a rate-limited Free plan with pull request summaries for private repositories, and a 14-day Advanced trial. Qodo has no permanent free plan but offers a 14-day trial 
+- All three only on Enterprise. Qodo offers single-tenant, on-premises and air-gapped deployment with your own LLM keys. Greptile documents self-hosted and air-gapped deployment with custom LLM providers. CodeRabbit\'s self-hosted option is for Enterprise customers with 500 or more seats.
+- CodeRabbit does, through Dub, paying $30 per lead. Greptile\'s "Partners" page lists technology integrations, and we found no public Qodo affiliate programme. PromptQuorum is not enrolled in any of them; the links on this page earn nothing.
+- Can I use Greptile Security Review without its code reviewer?
+- Greptile\'s setup documentation says you do not need to turn on Code Review to enable Security Review on GitHub repositories, but your organisation needs access to Security Review. The pricing page lists security and compliance reviews under Enterprise and shows no separate price, so confirm access 
+- Does Greptile TREX replace a CI pipeline?
+- No, plan to keep your CI. TREX works out which user flows a pull request affects, starts your app in a sandbox, uses it like a user and posts results with a video. It needs an environment per repository and costs 3 credits per run on top of the review.
+- Which tool is better at catching bugs across several files?
+- Greptile is built around whole-repository context, and its own benchmark of 50 bug-fix pull requests reports 41 caught against 22 for CodeRabbit. That is a vendor-run test, CodeRabbit has since announced a new review engine, and PromptQuorum has not tested either tool. Run both on a few pull request
+- Best AI Code Review Tools 2026
+- Best overall — from $1 per review, four Git platforms, free on public repositories
+- Best cross-file context — whole-repo context, 50 free credits a month, $1 per credit
+- Best for enterprise — on-premises or single-tenant with BYOK; Pro Team $30/month
+- CodeRabbit ab 1 $ je Review, Greptile 1 $ je Credit mit 50 gratis pro Monat, Qodo 30 $ für 2.000 Credits. Git-Plattformen, Self-Hosting und Preise.
+- ki generierter code review
+- **CodeRabbit ist unsere Empfehlung für die meisten Teams: Es verbindet sich mit GitHub, GitLab, Bitbucket und Azure DevOps, Neukunden zahlen pro Review ab 1 $, und öffentliche Repositories werden kostenlos geprüft. Greptile ist die Wahl, wenn dateiübergreifende Fehler durchrutschen — es bewertet jed
+- **Wählen Sie CodeRabbit für Plattformbreite, Greptile für Kontext über das ganze Repository, Qodo für regulierte oder abgeschottete Umgebungen.** Alle drei kommentieren Pull Requests automatisch, auch solche mit KI-generiertem Code, und alle drei rechnen mit neuen Self-Service-Kunden nach Nutzung st
+- **Gesamtsieger:** CodeRabbit — ab 1 $ je Review, auch Azure DevOps, gratis für öffentliche Repos
+- **Bester Kontext:** Greptile — ganzes Repository, 1 $ je Credit, 50 Gratis-Credits im Monat
+- **Für Unternehmen:** Qodo — On-Prem/Air-Gap, BYOK, Gerrit (Enterprise); Pro Team 30 $/Monat
+- **Günstigster Einstieg:** Greptiles Gratisstufe oder CodeRabbit auf einem öffentlichen Repository
+- **Alle drei überspringen**, wenn Ihr Team weniger als 5 PRs pro Woche mergt
+- Greptile vs. CodeRabbit im Direktvergleich
+- **CodeRabbit** — Neukunden zahlen pro Review: Essentials 1 $ (bis 25 Dateien), Advanced 3 $ (bis 50 Dateien). Kostenlose Reviews für öffentliche Repositories, 14 Tage Advanced-Test ohne Karte. Bestehende Sitzplatz-Abos behalten ihre Preise.
+- **Greptile** — kostenlose Starter-Stufe mit 50 Credits pro Monat für einen Entwickler; Pro kostet 1 $ je Credit ohne Platzgebühr. Je Review fallen in der Stufe Base 1 Credit an, in Plus 3 und in Apex 10; ein TREX-Testlauf kostet 3 extra.
+- **Qodo** — Pro Team für 30 $ im Monat mit 2.000 Credits (je 0,015 $), rund 19 Reviews, ohne Nutzer- oder Repo-Grenze; 14 Tage Test ohne Karte. On-Prem und BYOK nur in Enterprise.
+- Nur **CodeRabbit** hat ein öffentliches Partnerprogramm, das wir prüfen konnten — 30 $ je Lead über Dub. Greptiles „Partners"-Seite listet technische Integrationen, ein öffentliches Qodo-Partnerprogramm haben wir nicht gefunden.
+- **Angebote für Open Source und Start-ups:** Greptile ist für qualifizierte nicht-kommerzielle OSS-Projekte gratis und gibt berechtigten jungen Start-ups 6 Monate lang 500 Credits pro Monat; Qodo unterstützt öffentliche GitHub-Projekte ab 200 Sternen; CodeRabbit ist auf öffentlichen Repos gratis.
+- **Die Kosten hängen jetzt an der Nutzung, nicht an Plätzen:** Planen Sie nach Zahl der Reviews, Folge-Reviews und gewählter Prüftiefe.
+- **Alle drei liefern brauchbare Kommentare; den Ausschlag geben Git-Plattform, Fehlerprofil und Sicherheitsprüfung.** Gehen Sie die Liste durch und bleiben Sie beim ersten passenden Punkt.
+- **Ein Teil der Repos liegt auf Azure DevOps** → CodeRabbit oder Qodo. Greptile führt Azure DevOps nicht unter seinen Code-Anbietern.
+- **Ihre Fehler entstehen dateiübergreifend** → Greptile. Es prüft mit dem Kontext der gesamten Codebasis und kann so eine Änderung melden, die eine Funktion mehrere Dateien weiter bricht.
+- **Die Sicherheitsprüfung lehnt SaaS ab** → Qodo Enterprise (On-Prem oder Air-Gap, eigene LLM-Schlüssel, Gerrit) oder die Enterprise-Selbsthosting-Optionen von Greptile und CodeRabbit.
+- **Sie wollen erst testen** → Greptiles 50 Gratis-Credits pro Monat oder CodeRabbit auf einem öffentlichen Repository.
+- **Ihr Review-Aufkommen ist klein oder schwankend** → alle drei lassen sich nach Nutzung bezahlen; vergleichen Sie den Preis je Review bei Ihrer PR-Größe.
+- Ab 1 $ je Review; öffentliche Repos gratis
+- 50 Credits/Monat gratis; Pro 1 $/Credit
+- Pro Team 30 $/Monat für 2.000 Credits
+- **Kein Tool gewinnt jede Spalte: CodeRabbit punktet mit Plattformbreite samt Azure DevOps, Greptile mit Repo-Kontext, Qodo mit flexiblem Betrieb.** Die Preise wurden am 13. Dezember 2026 auf den Preisseiten der Anbieter geprüft.
+- Breite Plattformen inkl. Azure DevOps
+- Enterprise On-Prem und BYOK
+- 1 $ je Review (Essentials)
+- 50 Credits gratis; Pro 1 $/Credit
+- 30 $/Monat für 2.000 Credits
+- Öffentliche Repos; Free-Plan; 14 Tage Test
+- Starter-Stufe, 1 Entwickler
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Verknüpfte Repos (5-20 je Review)
+- Kontext der ganzen Codebasis
+- Repoübergreifende Multi-Agenten-Review
+- Enterprise, ab 500 Plätzen
+- Enterprise (auch Air-Gap)
+- Enterprise: Single-Tenant, On-Prem, BYOK
+- Alle drei rechnen mit neuen Self-Service-Kunden nach Nutzung ab. Ein Team, in dem alle täglich mergen, zahlt mehr als eines mit wenigen aktiven Entwicklern. Zählen Sie vorab einen Monat lang gemergte PRs und Folge-Reviews.
+- Greptile vs. CodeRabbit im Direktvergleich
+- **Der Listenpreis für ein einfaches Review ist gleich — 1 $ —, also entscheiden Kontext, Plattformen und wie viel Kommentarrauschen Ihr Team verträgt.** Greptiles eigener Vergleich meldet 41 von 50 echten Fehlern (82 %) für Greptile und 22 (44 %) für CodeRabbit. Dieselbe Seite zitiert Martians Code 
+- Advanced 3 $ (bis 50 Dateien)
+- Plus 3 oder Apex 10 Credits
+- Öffentliche Repos; Free-Plan
+- 50 Credits/Monat, 1 Entwickler
+- Enterprise, ab 500 Plätzen
+- Testen Sie beide an denselben PRs: einen mit bekanntem dateiübergreifendem Fehler, einen sauberen. Zählen Sie nützliche Kommentare, verpasste Fehler und Kosten.
+- **CodeRabbit ist die Standardempfehlung, weil es die vier großen Git-Hosts inklusive Azure DevOps abdeckt und der Preis je Review leicht zu überblicken ist.** Liegen Repositories auf Azure DevOps, ist es meist der erste Kandidat.
+- CodeRabbit — Gesamtsieger
+- Ab 1 $ je Review, vier Git-Plattformen, öffentliche Repos gratis
+- CodeRabbit hat Neukunden auf nutzungsbasierte Preise umgestellt: Ein Carrot entspricht 1 $, ein Essentials-Review kostet 1 Carrot je 25 Dateien, ein Advanced-Review 3 Carrots je 50 Dateien und enthält die Sicherheitsprüfung des Pull Requests. Enterprise ist individuell. Ein Folge-Review nach einem n
+- GitHub, GitLab, Bitbucket und Azure DevOps, auch selbst verwaltete Editionen
+- Kostenlose Reviews für öffentliche Repos und 14 Tage Test ohne Karte
+- Keine Platzgebühr und keine Ratenlimits bei bezahlten Reviews
+- CLI- und IDE-Reviews zusätzlich zum PR-Bot
+- Folge-Reviews und große PRs verbrauchen zusätzliche Carrots
+- Sicherheitsprüfung erst in der Advanced-Stufe für 3 $
+- Selbsthosting nur für Enterprise-Kunden ab 500 Plätzen
+- Ab 1 $ je Review; öffentliche Repos gratis
+- Nutzen Sie CodeRabbit, wenn ein Tool GitHub, GitLab, Bitbucket und Azure DevOps abdecken soll. Achten Sie auf die Zahl der Folge-Reviews, wenn Ihr Team viele kleine Commits auf offene PRs schiebt.
+- **Greptile prüft jeden Pull Request mit dem Kontext des gesamten Repositorys statt nur anhand des Diffs — so findet es Änderungen, die eine Funktion mehrere Dateien weiter brechen.**
+- Repo-Kontext, 50 Gratis-Credits pro Monat, 1 $ je Credit
+- Greptiles Kern ist der Codebasis-Kontext: Es schaut, wie geänderter Code anderswo verwendet wird, bevor es kommentiert. Die kostenlose Starter-Stufe bietet einem Entwickler 50 Credits pro Monat und unbegrenzt viele Repositories. Pro hat keine Platzgebühren — Credits kosten 1 $, werden vorausbezahlt 
+- Kontext des ganzen Repositorys in jeder Prüfstufe
+- Gratisstufe mit 50 Credits pro Monat und unbegrenzten Repos
+- Keine Platzgebühren in Pro
+- GitHub, GitLab, Bitbucket und Cursor Origin in Cloud-Tarifen; Selbsthosting in Enterprise
+- Azure DevOps wird nicht aufgeführt
+- Selbst verwaltete Git-Server nur mit Enterprise
+- Plus, Apex und TREX verbrauchen Credits deutlich schneller als Base
+- 50 Credits/Monat gratis; Pro 1 $/Credit
+- Nutzen Sie Greptile bei tiefen modulübergreifenden Abhängigkeiten. Liegen Ihre Repositories auf Azure DevOps, wählen Sie ein anderes Tool.
+- **Qodo gehört auf die Shortlist, wenn die Beschaffung das Hindernis ist und nicht das Produkt.** Der Enterprise-Tarif bietet Single-Tenant-, On-Premises- oder Air-Gap-Betrieb, eigene LLM-Schlüssel und Gerrit-Unterstützung.
+- Qodo — für regulierte und abgeschottete Teams
+- On-Prem oder Single-Tenant in Enterprise; Pro Team 30 $/Monat
+- Qodo (früher CodiumAI) verkauft Pro Team für 30 $ im Monat mit 2.000 Credits zu je 0,015 $, laut Anbieter etwa 19 Reviews oder im Schnitt rund 1,55 $ je Review. Es gibt keine Platzgebühr und keine Nutzer- oder Repo-Grenze; Mehrverbrauch wird zum selben Satz bis zu einem selbst gesetzten Limit berech
+- Single-Tenant, On-Premises oder Air-Gap mit eigenen LLM-Schlüsseln (Enterprise)
+- GitHub, GitLab, Bitbucket, Azure DevOps und Gerrit
+- Unbegrenzt viele Nutzer und Repos in Pro Team
+- Mehrverbrauch zum selben Satz, mit Ausgabenlimit
+- Keine dauerhafte Gratisstufe
+- Ungenutzte Credits verfallen am Monatsende
+- On-Prem, BYOK und Gerrit nicht im 30-$-Tarif
+- Pro Team 30 $/Monat für 2.000 Credits
+- Nutzen Sie Qodo, wenn Compliance oder Datenresidenz entscheidet. Ist On-Prem die eigentliche Anforderung, buchen Sie die Enterprise-Demo — der 30-$-Tarif enthält das nicht.
+- **Alle drei rechnen mit neuen Self-Service-Kunden nach Nutzung ab — die Zahl der Reviews bestimmt die Rechnung stärker als die Teamgröße.** Die Tabelle rechnet ein Szenario: sechs regelmäßig mergende Entwickler, etwa 120 Reviews im Monat, je höchstens 25 Dateien, ohne Folge-Reviews.
+- Prepaid-Credits, keine Plätze
+- Rund 186 $ (bei 1,55 $ Schnitt)
+- Tiefe per Auto oder je Repo
+- Mehrverbrauch 0,015 $/Credit
+- 50 Credits/Monat, 1 Entwickler
+- Zählen Sie zuerst einen Monat lang gemergte PRs und nachgeschobene Commits. Folge-Reviews kosten erneut, sodass ein Team mit vielen Korrekturen je PR deutlich mehr ausgibt, als die PR-Zahl vermuten lässt.
+- Bestehende CodeRabbit-Platzkunden behalten ihren Preis (sechs Essentials-Plätze bei Jahreszahlung: 144 $ im Monat). Greptiles TREX-Läufe kommen mit je 3 Credits hinzu.
+- **CodeRabbit und Qodo decken GitHub, GitLab, Bitbucket und Azure DevOps ab; Greptile GitHub, GitLab, Bitbucket und Cursor Origin, führt aber Azure DevOps nicht auf.** Selbst verwaltete Server ändern das Bild erneut.
+- **CodeRabbit** — GitHub und GitHub Enterprise Server, GitLab (Cloud und selbst verwaltet), Bitbucket Cloud und Data Center, Azure DevOps; dazu CLI- und IDE-Reviews.
+- **Greptile** — GitHub.com, GitLab.com, Bitbucket Cloud und Cursor Origin (Beta) in Cloud-Tarifen; GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea und Perforce nur mit Enterprise.
+- **Qodo** — GitHub, GitLab, Bitbucket, Azure DevOps und Gerrit; laut Betriebsmodell-Tabelle gibt es für Bitbucket Cloud und Azure DevOps Cloud kein On-Prem.
+- **Gerrit** — von diesen drei Anbietern haben wir es nur bei Qodo gefunden, als Enterprise-Funktion.
+- Prüfen Sie vor einem Pilotprojekt in der Anbieterdokumentation genau Ihre Edition (Cloud oder selbst verwaltet).
+- **Solo-Entwickler** → Greptiles Gratisstufe mit 50 Credits pro Monat oder CodeRabbit gratis auf einem öffentlichen Repository.
+- **Kleines, kostensensibles Start-up** → Greptile mit Start-up-Credits, falls berechtigt, oder CodeRabbit Essentials bei Bedarf an Azure DevOps und Plattformbreite.
+- **Mittelgroßes Team auf GitHub und GitLab** → CodeRabbit oder Greptile; vergleichen Sie beide an denselben PRs.
+- **Unternehmen mit Anforderungen an die Datenresidenz** → Qodo Enterprise, Single-Tenant oder On-Prem mit BYOK. Siehe auch [Enterprise-Compliance für lokale LLMs](/de/local-llms/enterprise-compliance-local-llms).
+- **Team mit tiefen modulübergreifenden Abhängigkeiten** → Greptile. Der Repo-Kontext ist genau für Integrationsfehler gedacht, die reine Diff-Prüfung übersieht.
+- Quellcode, der personenbezogene Daten, Zugangsdaten oder Kundenkennungen enthält, fällt wie jede andere Verarbeitung unter die DSGVO, und ein SaaS-Review-Bot, der Diffs an ein in den USA gehostetes Modell sendet, ist eine Drittlandübermittlung nach Art. 44–49, sofern die Bedingungen und die Infrastr
+- Setzen Sie in jedem Markt, in dem Sie belegen müssen, wohin Ihr Quellcode ging und welches Modell ihn verarbeitet hat, auf On-Premises- oder Single-Tenant-Betrieb. Ein geteilter SaaS-Reviewer genügt dort, wo keine solche Beschränkung gilt. Dies sind allgemeine Informationen, keine Rechtsberatung; kl
+- Pro Platz kalkulieren, obwohl pro Review abgerechnet wird
+- Neue Self-Service-Tarife von CodeRabbit, Greptile und Qodo messen die Nutzung. Zählen Sie gemergte PRs, Folge-Commits und PR-Größe, bevor Sie die Monatskosten schätzen.
+- Für jeden PR die tiefste Prüfstufe wählen
+- Ein Apex-Review von Greptile kostet 10 Credits gegenüber 1 bei Base, CodeRabbit Advanced je Review das Dreifache von Essentials. Reservieren Sie die tiefe Stufe für Produktionsbranches und große Änderungen.
+- Die Git-Plattform vor dem Test nicht prüfen
+- Teams auf Azure DevOps starten manchmal einen Greptile-Test in der Annahme, er leiste dasselbe wie CodeRabbit und Qodo. Prüfen Sie zuerst Ihre Edition in der Anbieterdokumentation.
+- Fehlerfunde der Anbieter als geprüft ansehen
+- CodeRabbits „2M+ repositories" und „75M+ bugs detected" auf der Partnerprogramm-Seite sowie Greptiles eigener Benchmark sind Anbieterzahlen. Messen Sie in einem zwei- bis vierwöchigen Pilot Ihre eigene Quote entkommener Fehler.
+- Ein Dienst, der sich mit Ihrer Git-Plattform verbindet und Pull Requests automatisch kommentiert: Er markiert Fehler, Sicherheitsprobleme und Stilverstöße, bevor ein Mensch den Diff ansieht. Er läuft als Git-App oder CI-Schritt und liefert Zeilenkommentare samt Zusammenfassung.
+- CodeRabbit passt besser, wenn Sie Azure DevOps brauchen oder öffentliche Repos gratis prüfen wollen. Greptile passt besser, wenn Fehler dateiübergreifend entstehen, weil es mit dem Kontext des ganzen Repositorys prüft. Keines ist grundsätzlich besser; testen Sie beide an eigenen PRs.
+- Was kostet ein KI-Code-Review-Bot im Monat?
+- Das hängt vom Review-Aufkommen ab. CodeRabbit berechnet Neukunden 1 $ je Essentials- und 3 $ je Advanced-Review. Greptile Pro kostet 1 $ je Credit bei 1 bis 10 Credits je Review. Qodo Pro Team kostet 30 $ im Monat für 2.000 Credits, rund 19 Reviews, Mehrverbrauch 0,015 $ je Credit. Bestehende CodeRa
+- Gibt es kostenlose Stufen?
+- Ja. Greptile hat eine Starter-Stufe mit 50 Credits pro Monat für einen Entwickler. CodeRabbit prüft öffentliche Repos kostenlos, bietet für private Repos einen mengenbegrenzten Free-Plan mit PR-Zusammenfassungen und 14 Tage Advanced-Test. Qodo hat keine dauerhafte Gratisstufe, aber 14 Tage Test und 
+- Welches Tool läuft on-premises?
+- Alle drei nur im Enterprise-Tarif. Qodo bietet Single-Tenant, On-Premises und Air-Gap mit eigenen LLM-Schlüsseln. Greptile dokumentiert selbst gehosteten und abgeschotteten Betrieb mit eigenen LLM-Anbietern. CodeRabbits Selbsthosting richtet sich an Enterprise-Kunden ab 500 Plätzen.
+- Keiner der drei Anbieter veröffentlicht eine unabhängig geprüfte False-Positive-Rate. Jede konkrete Prozentangabe in einer Drittquelle sollte als unbestätigt gelten, solange der Anbieter seine Testmethodik nicht offenlegt. Führen Sie stattdessen ein eigenes Pilotprojekt an Ihrer Codebasis durch — da
+- CodeRabbit ja, über Dub, mit 30 $ je Lead. Greptiles „Partners"-Seite listet technische Integrationen, und ein öffentliches Qodo-Partnerprogramm haben wir nicht gefunden. PromptQuorum nimmt an keinem teil; die Links auf dieser Seite bringen nichts ein.
+- Kann ich Greptile Security Review ohne den Code-Reviewer nutzen?
+- Laut Greptiles Einrichtungsdokumentation muss Code Review nicht aktiviert sein, um Security Review für GitHub-Repositories einzuschalten; Ihre Organisation braucht aber Zugriff darauf. Die Preisseite führt Sicherheits- und Compliance-Reviews unter Enterprise ohne eigenen Preis — klären Sie Zugang un
+- Ersetzt Greptile TREX eine CI-Pipeline?
+- Nein, behalten Sie Ihre CI. TREX ermittelt, welche Nutzerabläufe ein PR betrifft, startet Ihre App in einer Sandbox, bedient sie wie ein Nutzer und postet Ergebnisse mit Video. Es braucht je Repository eine Umgebung und kostet 3 Credits je Lauf zusätzlich zum Review.
+- Welches Tool findet dateiübergreifende Fehler besser?
+- Greptile ist auf den Kontext des ganzen Repositorys ausgelegt und meldet in seinem eigenen Benchmark mit 50 Bugfix-PRs 41 gefundene Fehler gegenüber 22 bei CodeRabbit. Das ist ein Test des Anbieters, CodeRabbit hat seitdem eine neue Review-Engine angekündigt, und PromptQuorum hat keines der Tools ge
+- Ja, sobald Ihr Quellcode personenbezogene Daten enthält — und das ist häufiger der Fall als gedacht: Testfixtures mit echten Kundendaten, Kommentare mit Namen, Zugangsdaten in der Historie. Sie benötigen mit dem Anbieter einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO, und wenn Diffs an ein Mo
+- **CodeRabbit, wenn** Sie breite Git-Unterstützung inklusive Azure DevOps wollen — nächster Schritt: 14-Tage-Test starten oder auf ein öffentliches Repository richten.
+- **Greptile, wenn** tiefe dateiübergreifende Abhängigkeiten bestehen und reine Diff-Prüfung Fehler übersieht — nächster Schritt: mit den 50 Gratis-Credits prüfen, ob es etwas findet, das Ihnen entging.
+- **Qodo, wenn** Sie On-Premises oder Single-Tenant mit eigenem LLM-Schlüssel brauchen — nächster Schritt: Enterprise-Demo statt Pro Team, denn On-Prem gehört nicht zum 30-$-Tarif.
+- **Keines der drei, wenn** Sie weniger als fünf PRs pro Woche mergen — wieder prüfen, sobald die Durchlaufzeit zum Engpass wird.
+- Produktlinks führen auf die Seiten der Anbieter. CodeRabbit betreibt ein Partnerprogramm, PromptQuorum nimmt nicht teil und verdient an diesen Links nichts.
+- Preise je Review, Dateigrenzen, alte Platzpreise und 14-Tage-Test.
+- https://docs.coderabbit.ai/management/plans
+- CodeRabbit-Dokumentation zu Tarifen
+- Free-Plan, Open-Source-Grenzen und Abrechnung pro Review.
+- Starter-Stufe, Credit-Preis, Rabatte und Enterprise-Funktionen.
+- https://www.greptile.com/docs/account/billing-seats
+- Greptile-Dokumentation zur Abrechnung
+- Credits je Prüfstufe und TREX-Lauf.
+- https://www.greptile.com/docs/integrations/code-providers
+- Welche Git-Hosts in welchem Tarif verfügbar sind.
+- https://www.greptile.com/docs/security-review/setup
+- Greptile Security Review einrichten
+- Security Review geht auch ohne Code Review.
+- https://www.greptile.com/docs/trex/overview
+- Greptile-Dokumentation zu TREX
+- Funktionsweise und Kosten des Test-Agenten.
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (Greptile)
+- Anbietervergleich mit den genannten Benchmarkzahlen.
+- Pro-Team-Preis, Credits, Test und Enterprise-Funktionen.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- Betriebsoptionen je Git-Anbieter.
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- Einstellung des Qodo-IDE-Plugins
+- Hinweis zur Einstellung und zum Ersatz.
+- Bestätigt: technische Integrationen, kein Affiliate-Programm.
+- Vergleich von CodeRabbit, Greptile und Qodo als KI-Code-Review-Bots: nutzungsbasierte Preise, Git-Plattformen, Kontexttiefe, Selbstbetrieb und Partnerprogramme.
+- Ein Dienst, der sich mit Ihrer Git-Plattform verbindet und Pull Requests automatisch kommentiert: Er markiert Fehler, Sicherheitsprobleme und Stilverstöße, bevor ein Mensch den Diff ansieht. Er läuft als Git-App oder CI-Schritt und liefert Zeilenkommentare samt Zusammenfassung.
+- CodeRabbit passt besser, wenn Sie Azure DevOps brauchen oder öffentliche Repos gratis prüfen wollen. Greptile passt besser, wenn Fehler dateiübergreifend entstehen, weil es mit dem Kontext des ganzen Repositorys prüft. Keines ist grundsätzlich besser; testen Sie beide an eigenen PRs.
+- Was kostet ein KI-Code-Review-Bot im Monat?
+- Das hängt vom Review-Aufkommen ab. CodeRabbit berechnet Neukunden 1 $ je Essentials- und 3 $ je Advanced-Review. Greptile Pro kostet 1 $ je Credit bei 1 bis 10 Credits je Review. Qodo Pro Team kostet 30 $ im Monat für 2.000 Credits, rund 19 Reviews, Mehrverbrauch 0,015 $ je Credit. Bestehende CodeRa
+- Gibt es kostenlose Stufen?
+- Ja. Greptile hat eine Starter-Stufe mit 50 Credits pro Monat für einen Entwickler. CodeRabbit prüft öffentliche Repos kostenlos, bietet für private Repos einen mengenbegrenzten Free-Plan mit PR-Zusammenfassungen und 14 Tage Advanced-Test. Qodo hat keine dauerhafte Gratisstufe, aber 14 Tage Test und 
+- Welches Tool läuft on-premises?
+- Alle drei nur im Enterprise-Tarif. Qodo bietet Single-Tenant, On-Premises und Air-Gap mit eigenen LLM-Schlüsseln. Greptile dokumentiert selbst gehosteten und abgeschotteten Betrieb mit eigenen LLM-Anbietern. CodeRabbits Selbsthosting richtet sich an Enterprise-Kunden ab 500 Plätzen.
+- Keiner der drei Anbieter veröffentlicht eine unabhängig geprüfte False-Positive-Rate. Jede konkrete Prozentangabe in einer Drittquelle sollte als unbestätigt gelten, solange der Anbieter seine Testmethodik nicht offenlegt. Führen Sie stattdessen ein eigenes Pilotprojekt an Ihrer Codebasis durch — da
+- CodeRabbit ja, über Dub, mit 30 $ je Lead. Greptiles „Partners"-Seite listet technische Integrationen, und ein öffentliches Qodo-Partnerprogramm haben wir nicht gefunden. PromptQuorum nimmt an keinem teil; die Links auf dieser Seite bringen nichts ein.
+- Kann ich Greptile Security Review ohne den Code-Reviewer nutzen?
+- Laut Greptiles Einrichtungsdokumentation muss Code Review nicht aktiviert sein, um Security Review für GitHub-Repositories einzuschalten; Ihre Organisation braucht aber Zugriff darauf. Die Preisseite führt Sicherheits- und Compliance-Reviews unter Enterprise ohne eigenen Preis — klären Sie Zugang un
+- Ersetzt Greptile TREX eine CI-Pipeline?
+- Nein, behalten Sie Ihre CI. TREX ermittelt, welche Nutzerabläufe ein PR betrifft, startet Ihre App in einer Sandbox, bedient sie wie ein Nutzer und postet Ergebnisse mit Video. Es braucht je Repository eine Umgebung und kostet 3 Credits je Lauf zusätzlich zum Review.
+- Welches Tool findet dateiübergreifende Fehler besser?
+- Greptile ist auf den Kontext des ganzen Repositorys ausgelegt und meldet in seinem eigenen Benchmark mit 50 Bugfix-PRs 41 gefundene Fehler gegenüber 22 bei CodeRabbit. Das ist ein Test des Anbieters, CodeRabbit hat seitdem eine neue Review-Engine angekündigt, und PromptQuorum hat keines der Tools ge
+- Ja, sobald Ihr Quellcode personenbezogene Daten enthält — und das ist häufiger der Fall als gedacht: Testfixtures mit echten Kundendaten, Kommentare mit Namen, Zugangsdaten in der Historie. Sie benötigen mit dem Anbieter einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO, und wenn Diffs an ein Mo
+- Die besten KI-Code-Review-Tools 2026
+- Gesamtsieger — ab 1 $ je Review, vier Git-Plattformen, öffentliche Repos gratis
+- Bester dateiübergreifender Kontext — 50 Gratis-Credits pro Monat, 1 $ je Credit
+- Für Unternehmen — On-Premises oder Single-Tenant mit BYOK; Pro Team 30 $/Monat
+- CodeRabbit desde 1 $ por revisión, Greptile 1 $ por crédito con 50 gratis al mes, Qodo 30 $ por 2.000 créditos. Plataformas Git, autoalojado y precios.
+- revisión de código automatizada
+- **CodeRabbit es nuestra elección para la mayoría de equipos: se conecta con GitHub, GitLab, Bitbucket y Azure DevOps, los clientes nuevos pagan por revisión desde 1 $ y los repositorios públicos se revisan gratis. Greptile es la opción cuando se escapan errores entre archivos: revisa cada pull reque
+- **Elige CodeRabbit por amplitud de plataformas, Greptile por contexto de todo el repositorio y Qodo para entornos regulados o aislados.** Las tres automatizan la revisión de código en los pull requests y las tres cobran a los nuevos clientes de autoservicio por uso, no por puesto. Deciden tu platafo
+- **Mejor en general:** CodeRabbit — desde 1 $ por revisión, incluye Azure DevOps, gratis en repos públicos
+- **Mejor contexto:** Greptile — todo el repositorio, 1 $ por crédito, 50 créditos gratis al mes
+- **Para empresas:** Qodo — on-prem o aislado, BYOK y Gerrit (Enterprise); Pro Team 30 $/mes
+- **Forma más barata de empezar:** el plan gratuito de Greptile o CodeRabbit en un repo público
+- **Ninguna de las tres** si tu equipo fusiona menos de 5 PR por semana
+- Greptile vs CodeRabbit: cara a cara
+- **CodeRabbit** — los clientes nuevos pagan por revisión: Essentials 1 $ (hasta 25 archivos), Advanced 3 $ (hasta 50). Revisiones gratis en repos públicos y 14 días de prueba de Advanced sin tarjeta. Las suscripciones por puesto existentes mantienen su precio.
+- **Greptile** — plan Starter gratuito con 50 créditos al mes para un desarrollador; Pro cuesta 1 $ por crédito sin cuota por puesto. Revisión Base 1 crédito, Plus 3, Apex 10 y cada ejecución TREX 3 más.
+- **Qodo** — Pro Team 30 $ al mes por 2.000 créditos (0,015 $ cada uno), unas 19 revisiones, sin límite de usuarios ni repos; prueba de 14 días sin tarjeta. On-prem y BYOK solo en Enterprise.
+- Solo **CodeRabbit** tiene un programa de afiliados público que pudimos comprobar: 30 $ por lead a través de Dub. La página "Partners" de Greptile lista integraciones técnicas y no encontramos programa de afiliados público de Qodo.
+- **Open source y startups:** Greptile es gratis para proyectos open source no comerciales que cumplan requisitos y da 500 créditos al mes durante 6 meses a startups tempranas elegibles; Qodo cubre proyectos públicos de GitHub con más de 200 estrellas; CodeRabbit es gratis en repos públicos.
+- **El coste depende ya del uso, no de los puestos:** calcula por número de revisiones, re-revisiones y profundidad elegida.
+- Ninguna de las tres publica una tasa de falsos positivos auditada de forma independiente. Trata cualquier porcentaje que veas en otro sitio como no verificado.
+- **Las tres dejan comentarios útiles; el desempate está en tu plataforma Git, tu tipo de errores y tu revisión de seguridad.** Recorre la lista y párate en la primera línea que te describa.
+- **Tienes repos en Azure DevOps** → CodeRabbit o Qodo. Greptile no incluye Azure DevOps entre sus proveedores de código.
+- **Tus errores rompen cosas entre archivos** → Greptile. Revisa con el contexto de todo el código y puede señalar un cambio que rompe una función varios archivos más allá.
+- **Seguridad no acepta un SaaS** → Qodo Enterprise (on-prem o aislado, claves de LLM propias, Gerrit) o el autoalojamiento Enterprise de Greptile y CodeRabbit.
+- **Quieres probar sin pagar** → 50 créditos gratis al mes de Greptile o CodeRabbit en un repositorio público.
+- **Tu volumen es pequeño o irregular** → las tres se pueden pagar por uso; compara el precio por revisión con el tamaño de tus PR.
+- Desde 1 $ por revisión; repos públicos gratis
+- CodeRabbit — prueba gratis
+- 50 créditos/mes gratis; Pro 1 $/crédito
+- Pro Team 30 $/mes por 2.000 créditos
+- **Ninguna gana en todo: CodeRabbit destaca por amplitud con Azure DevOps, Greptile por contexto del repositorio y Qodo por opciones de despliegue.** Fecha de los precios de las páginas oficiales: 13/12/2026.
+- Muchas plataformas, incl. Azure DevOps
+- Contexto entre archivos y todo el repo
+- On-prem empresarial y BYOK
+- 1 $ por revisión (Essentials)
+- 50 créditos gratis; Pro 1 $/crédito
+- 30 $/mes por 2.000 créditos
+- Repos públicos; plan Free; prueba 14 días
+- Plan Starter, 1 desarrollador
+- Prueba 14 días sin tarjeta; programa OSS
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Repos enlazados (5-20 por revisión)
+- Contexto de todo el código
+- Revisión multiagente entre repos
+- Enterprise (incl. aislado)
+- Enterprise: single-tenant, on-prem, BYOK
+- No (Partners = integraciones)
+- Las tres cobran por uso a los nuevos clientes de autoservicio: un equipo donde todos fusionan a diario paga más que otro donde lo hacen pocos. Cuenta un mes de PR y re-revisiones antes de decidir.
+- Greptile vs CodeRabbit: cara a cara
+- **El precio de lista de una revisión básica es el mismo, 1 $, así que deciden el contexto, las plataformas y cuánto ruido de comentarios tolera tu equipo.** La comparativa de Greptile declara 41 de 50 errores reales detectados (82 %) frente a 22 (44 %) de CodeRabbit. La misma página cita Code Review
+- Plus 3 o Apex 10 créditos
+- Repos públicos; plan Free
+- 50 créditos/mes, 1 desarrollador
+- TREX (3 créditos por ejecución)
+- Prueba ambas con los mismos PR: uno con un error conocido entre archivos y otro limpio. Cuenta comentarios útiles, errores no detectados y coste.
+- **CodeRabbit es la recomendación por defecto porque cubre los cuatro grandes hosts Git, Azure DevOps incluido, y su precio por revisión es fácil de entender.** Si tienes repos en Azure DevOps, suele ser la primera a probar.
+- Desde 1 $ por revisión, cuatro plataformas Git, repos públicos gratis
+- CodeRabbit ha pasado a los clientes nuevos a precios por uso: un Carrot equivale a 1 $, una revisión Essentials cuesta 1 Carrot por cada 25 archivos y una Advanced 3 Carrots por cada 50, con revisión de seguridad del pull request. Enterprise es a medida. Una re-revisión tras un commit nuevo se cobra
+- GitHub, GitLab, Bitbucket y Azure DevOps, incluidas ediciones autogestionadas
+- Revisiones gratis en repos públicos y prueba de 14 días sin tarjeta
+- Sin cuota por puesto ni límites de frecuencia al pagar por revisión
+- Revisiones en CLI e IDE además del bot de PR
+- Las re-revisiones y los PR grandes gastan Carrots adicionales
+- La revisión de seguridad exige Advanced (3 $)
+- El autoalojamiento se limita a clientes Enterprise con 500 puestos o más
+- Desde 1 $ por revisión; repos públicos gratis
+- CodeRabbit — prueba gratis
+- Usa CodeRabbit si necesitas una sola herramienta para GitHub, GitLab, Bitbucket y Azure DevOps. Vigila las re-revisiones si tu equipo sube muchos commits pequeños a PR abiertos.
+- **Greptile revisa cada pull request con el contexto de todo el repositorio, no solo el diff, y así detecta un cambio que rompe una función varios archivos más allá.**
+- Contexto de todo el repo, 50 créditos gratis al mes, 1 $ por crédito
+- El punto fuerte de Greptile es el contexto del código: mira cómo se usa lo modificado antes de comentar. El plan Starter gratuito da a un desarrollador 50 créditos al mes con repositorios ilimitados. Pro no tiene cuotas por puesto: los créditos cuestan 1 $, se prepagan y se comparten en la organizac
+- Contexto de todo el repositorio en todos los niveles
+- Plan gratuito con 50 créditos al mes y repos ilimitados
+- Sin cuotas por puesto en Pro
+- GitHub, GitLab, Bitbucket y Cursor Origin en la nube; autoalojado en Enterprise
+- Los servidores Git autogestionados exigen Enterprise
+- Plus, Apex y TREX consumen créditos mucho más rápido que Base
+- 50 créditos/mes gratis; Pro 1 $/crédito
+- Usa Greptile si tu código tiene muchas dependencias entre módulos. Si tus repos están en Azure DevOps, elige otra herramienta.
+- **Qodo es la que hay que considerar cuando el freno es compras y no el producto.** Su plan Enterprise ofrece despliegue single-tenant, on-premise o aislado, claves de LLM propias y compatibilidad con Gerrit.
+- On-prem o single-tenant en Enterprise; Pro Team 30 $/mes
+- Qodo (antes CodiumAI) vende Pro Team a 30 $ al mes por 2.000 créditos a 0,015 $ cada uno, que estima en unas 19 revisiones, o unos 1,55 $ de media por revisión. No hay cuota por puesto ni límite de usuarios o repos; el exceso se cobra a la misma tarifa hasta un tope que fijas y los créditos no usado
+- Single-tenant, on-premise o aislado con claves propias (Enterprise)
+- GitHub, GitLab, Bitbucket, Azure DevOps y Gerrit
+- Usuarios y repos ilimitados en Pro Team
+- El exceso se cobra a la misma tarifa, con tope de gasto
+- Sin plan gratuito permanente
+- Los créditos no usados caducan a fin de mes
+- On-prem, BYOK y Gerrit no entran en el plan de 30 $
+- Pro Team 30 $/mes por 2.000 créditos
+- Usa Qodo si decide el cumplimiento o la residencia de datos. Si el requisito es on-prem, pide la demo Enterprise: el plan de 30 $ no lo incluye.
+- **Las tres cobran por uso a los clientes nuevos, así que el número de revisiones pesa más que el tamaño del equipo.** La tabla calcula un caso: seis ingenieros que fusionan con regularidad, unas 120 revisiones al mes, de hasta 25 archivos y sin re-revisiones.
+- Créditos prepago, sin puestos
+- Paquete mensual de créditos
+- Unos 186 $ (media de 1,55 $)
+- Profundidad por Auto o por repo
+- 50 créditos/mes, 1 desarrollador
+- Cuenta durante un mes los PR fusionados y los commits posteriores. Las re-revisiones se cobran de nuevo y un equipo que corrige mucho cada PR puede gastar bastante más de lo previsto.
+- Los clientes actuales de CodeRabbit por puesto mantienen su precio (seis puestos Essentials con pago anual: 144 $ al mes). Cada ejecución TREX de Greptile suma 3 créditos.
+- **CodeRabbit y Qodo cubren GitHub, GitLab, Bitbucket y Azure DevOps; Greptile cubre GitHub, GitLab, Bitbucket y Cursor Origin, pero no figura Azure DevOps.** Los servidores autogestionados cambian el panorama.
+- **CodeRabbit** — GitHub y GitHub Enterprise Server, GitLab (nube y autogestionado), Bitbucket Cloud y Data Center, Azure DevOps; además revisiones en CLI e IDE.
+- **Greptile** — GitHub.com, GitLab.com, Bitbucket Cloud y Cursor Origin (beta) en la nube; GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea y Perforce requieren Enterprise.
+- **Qodo** — GitHub, GitLab, Bitbucket, Azure DevOps y Gerrit; su tabla de despliegue no ofrece on-prem para Bitbucket Cloud ni Azure DevOps Cloud.
+- **Gerrit** — de estas tres solo lo encontramos en Qodo, como función Enterprise.
+- Comprueba tu edición exacta (nube o autogestionada) en la documentación antes de un piloto.
+- **Desarrollador en solitario** → plan gratuito de Greptile, 50 créditos al mes, o CodeRabbit gratis en un repo público.
+- **Startup pequeña con presupuesto ajustado** → Greptile con sus créditos para startups si cumples, o CodeRabbit Essentials si necesitas Azure DevOps.
+- **Equipo mediano en GitHub y GitLab** → CodeRabbit o Greptile; compara ambos con los mismos PR.
+- **Empresa con requisitos de residencia de datos** → Qodo Enterprise, single-tenant u on-prem con BYOK. Consulta también [cumplimiento empresarial con LLM locales](/es/local-llms/enterprise-compliance-local-llms).
+- **Equipo con dependencias profundas entre módulos** → Greptile. El contexto del repositorio está pensado para los errores de integración que la revisión por diff no ve.
+- El código fuente que contiene datos personales, credenciales o identificadores de clientes queda bajo el RGPD como cualquier otro tratamiento, y un bot SaaS que envía diffs a un modelo alojado en EE. UU. constituye una transferencia internacional según los artículos 44 a 49, salvo que las condicione
+- Usa un despliegue on-premise o single-tenant en cualquier mercado donde tengas que poder declarar adónde fue tu código fuente y qué modelo lo procesó. Un revisor SaaS compartido vale donde no se aplique esa restricción. Esto es información general, no asesoramiento legal; consulta tu caso con un esp
+- Presupuestar por puesto cuando se cobra por revisión
+- Los planes de autoservicio nuevos de CodeRabbit, Greptile y Qodo miden el uso. Cuenta PR fusionados, commits posteriores y tamaño antes de estimar la factura.
+- Usar el nivel más profundo en todos los PR
+- Una revisión Apex de Greptile cuesta 10 créditos frente a 1 de Base, y CodeRabbit Advanced el triple que Essentials. Reserva el nivel profundo para producción y cambios grandes.
+- No comprobar la plataforma Git antes de la prueba
+- Equipos en Azure DevOps a veces inician una prueba de Greptile suponiendo paridad con CodeRabbit y Qodo. Verifica tu edición en la documentación del proveedor.
+- Tratar las cifras de detección como auditadas
+- Los "2M+ repositories" y "75M+ bugs detected" de CodeRabbit en su página de afiliados y el benchmark propio de Greptile son cifras de proveedor. Haz un piloto de dos a cuatro semanas y mide tus errores escapados.
+- Es un servicio que se conecta a tu plataforma Git y comenta automáticamente los pull requests, señalando errores, problemas de seguridad y de estilo antes de que una persona mire el diff. Funciona como app de Git o paso de CI y publica comentarios en línea y un resumen.
+- ¿CodeRabbit es mejor que Greptile?
+- CodeRabbit encaja mejor si necesitas Azure DevOps o revisiones gratis en repos públicos. Greptile encaja mejor si tus errores aparecen entre archivos, porque revisa con el contexto de todo el repositorio. Ninguna es mejor siempre; prueba ambas con tus PR.
+- Depende del volumen. CodeRabbit cobra a clientes nuevos 1 $ por revisión Essentials y 3 $ por Advanced. Greptile Pro cuesta 1 $ por crédito, de 1 a 10 créditos por revisión. Qodo Pro Team cuesta 30 $ al mes por 2.000 créditos, unas 19 revisiones, con exceso a 0,015 $. Las suscripciones por puesto de
+- Sí. Greptile tiene un plan Starter con 50 créditos al mes para un desarrollador. CodeRabbit revisa gratis los repos públicos, ofrece un plan Free limitado con resúmenes de PR para privados y 14 días de Advanced. Qodo no tiene plan gratuito permanente, pero sí prueba de 14 días y un programa para pro
+- ¿Cuál se puede ejecutar on-premise?
+- Las tres solo en Enterprise. Qodo ofrece single-tenant, on-premise y entornos aislados con claves de LLM propias. Greptile documenta autoalojamiento, incluso aislado, con proveedores de LLM propios. El autoalojamiento de CodeRabbit es para clientes Enterprise con 500 puestos o más.
+- Ninguna de las tres publica una tasa de falsos positivos auditada de forma independiente. Cualquier porcentaje concreto que encuentres en una reseña de terceros debe considerarse no verificado mientras el proveedor no revele su metodología de prueba. Haz tu propia prueba piloto sobre tu propia base 
+- CodeRabbit sí, a través de Dub, con 30 $ por lead. La página "Partners" de Greptile lista integraciones técnicas y no encontramos programa público de Qodo. PromptQuorum no participa en ninguno; los enlaces de esta página no generan ingresos.
+- ¿Se puede usar Greptile Security Review sin su revisor de código?
+- Según la documentación de configuración de Greptile, no hace falta activar Code Review para activar Security Review en repositorios de GitHub, aunque la organización necesita acceso. La página de precios sitúa las revisiones de seguridad y cumplimiento en Enterprise sin precio aparte; confírmalo con
+- ¿Sustituye Greptile TREX a una pipeline de CI?
+- No, conserva tu CI. TREX averigua qué flujos de usuario afecta un PR, arranca tu app en un sandbox, la usa como un usuario y publica resultados con vídeo. Necesita un entorno por repositorio y cuesta 3 créditos por ejecución además de la revisión.
+- ¿Cuál detecta mejor errores entre varios archivos?
+- Greptile se basa en el contexto de todo el repositorio y en su propio benchmark de 50 PR con correcciones declara 41 errores detectados frente a 22 de CodeRabbit. Es una prueba del proveedor, CodeRabbit ha anunciado desde entonces un nuevo motor y PromptQuorum no ha probado ninguna. Pasa ambas por P
+- **Usa CodeRabbit si** quieres amplia cobertura de plataformas Git, incluido Azure DevOps. Siguiente paso: la prueba de 14 días o un repositorio público.
+- **Usa Greptile si** tu código tiene dependencias profundas entre archivos. Siguiente paso: los 50 créditos gratis para ver si detecta algo que se te escapó.
+- **Usa Qodo si** necesitas on-premise o single-tenant con clave de LLM propia. Siguiente paso: la demo Enterprise, porque on-prem no está en el plan de 30 $.
+- **Ninguna si** fusionas menos de cinco PR por semana. Vuelve a valorarlo cuando el cuello de botella sea el tiempo de revisión.
+- Los enlaces de producto van a las webs de cada proveedor. CodeRabbit tiene un programa de afiliados, pero PromptQuorum no participa y no gana nada con ellos.
+- Precio por revisión, límites de archivos, precios antiguos por puesto y prueba.
+- https://docs.coderabbit.ai/management/plans
+- Documentación de planes de CodeRabbit
+- Plan Free, límites open source y pago por revisión.
+- Plan Starter, precio del crédito, descuentos y Enterprise.
+- https://www.greptile.com/docs/account/billing-seats
+- Créditos por nivel de revisión y por TREX.
+- https://www.greptile.com/docs/integrations/code-providers
+- Proveedores de código de Greptile
+- Qué hosts Git hay en cada plan.
+- https://www.greptile.com/docs/security-review/setup
+- Activar Greptile Security Review
+- Se puede activar sin Code Review.
+- https://www.greptile.com/docs/trex/overview
+- Cómo funciona el agente de pruebas y cuánto cuesta.
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (Greptile)
+- Comparativa del proveedor con las cifras citadas.
+- Precio de Pro Team, créditos, prueba y Enterprise.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- Modelos de despliegue de Qodo
+- Opciones por proveedor Git.
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- Retirada del plugin de IDE de Qodo
+- Aviso de retirada y sustituto.
+- Programa de afiliados de CodeRabbit (Dub)
+- Confirma los 30 $ por lead.
+- Confirma que son integraciones, no afiliados.
+- Comparativa de CodeRabbit, Greptile y Qodo como bots de revisión de código con IA: precios por uso, plataformas Git, contexto, autoalojamiento y programas de afiliados.
+- Es un servicio que se conecta a tu plataforma Git y comenta automáticamente los pull requests, señalando errores, problemas de seguridad y de estilo antes de que una persona mire el diff. Funciona como app de Git o paso de CI y publica comentarios en línea y un resumen.
+- ¿CodeRabbit es mejor que Greptile?
+- CodeRabbit encaja mejor si necesitas Azure DevOps o revisiones gratis en repos públicos. Greptile encaja mejor si tus errores aparecen entre archivos, porque revisa con el contexto de todo el repositorio. Ninguna es mejor siempre; prueba ambas con tus PR.
+- Depende del volumen. CodeRabbit cobra a clientes nuevos 1 $ por revisión Essentials y 3 $ por Advanced. Greptile Pro cuesta 1 $ por crédito, de 1 a 10 créditos por revisión. Qodo Pro Team cuesta 30 $ al mes por 2.000 créditos, unas 19 revisiones, con exceso a 0,015 $. Las suscripciones por puesto de
+- Sí. Greptile tiene un plan Starter con 50 créditos al mes para un desarrollador. CodeRabbit revisa gratis los repos públicos, ofrece un plan Free limitado con resúmenes de PR para privados y 14 días de Advanced. Qodo no tiene plan gratuito permanente, pero sí prueba de 14 días y un programa para pro
+- ¿Cuál se puede ejecutar on-premise?
+- Las tres solo en Enterprise. Qodo ofrece single-tenant, on-premise y entornos aislados con claves de LLM propias. Greptile documenta autoalojamiento, incluso aislado, con proveedores de LLM propios. El autoalojamiento de CodeRabbit es para clientes Enterprise con 500 puestos o más.
+- Ninguna de las tres publica una tasa de falsos positivos auditada de forma independiente. Cualquier porcentaje concreto que encuentres en una reseña de terceros debe considerarse no verificado mientras el proveedor no revele su metodología de prueba. Haz tu propia prueba piloto sobre tu propia base 
+- CodeRabbit sí, a través de Dub, con 30 $ por lead. La página "Partners" de Greptile lista integraciones técnicas y no encontramos programa público de Qodo. PromptQuorum no participa en ninguno; los enlaces de esta página no generan ingresos.
+- ¿Se puede usar Greptile Security Review sin su revisor de código?
+- Según la documentación de configuración de Greptile, no hace falta activar Code Review para activar Security Review en repositorios de GitHub, aunque la organización necesita acceso. La página de precios sitúa las revisiones de seguridad y cumplimiento en Enterprise sin precio aparte; confírmalo con
+- ¿Sustituye Greptile TREX a una pipeline de CI?
+- No, conserva tu CI. TREX averigua qué flujos de usuario afecta un PR, arranca tu app en un sandbox, la usa como un usuario y publica resultados con vídeo. Necesita un entorno por repositorio y cuesta 3 créditos por ejecución además de la revisión.
+- ¿Cuál detecta mejor errores entre varios archivos?
+- Greptile se basa en el contexto de todo el repositorio y en su propio benchmark de 50 PR con correcciones declara 41 errores detectados frente a 22 de CodeRabbit. Es una prueba del proveedor, CodeRabbit ha anunciado desde entonces un nuevo motor y PromptQuorum no ha probado ninguna. Pasa ambas por P
+- Mejores herramientas de revisión de código con IA 2026
+- Mejor en general — desde 1 $ por revisión, cuatro plataformas Git, repos públicos gratis
+- Mejor contexto entre archivos — 50 créditos gratis al mes, 1 $ por crédito
+- Mejor para empresas — on-premise o single-tenant con BYOK; Pro Team 30 $/mes
+- CodeRabbit dès 1 $ par revue, Greptile 1 $ le crédit dont 50 gratuits par mois, Qodo 30 $ pour 2 000 crédits. Plateformes Git, auto-hébergement, prix.
+- Équipes d\'ingénierie automatisant la revue de pull requests
+- **CodeRabbit est notre choix pour la plupart des équipes : il se connecte à GitHub, GitLab, Bitbucket et Azure DevOps, les nouveaux clients paient à la revue dès 1 $ et les dépôts publics sont relus gratuitement. Greptile s’impose quand des erreurs entre fichiers passent au travers : chaque pull req
+- **Prenez CodeRabbit pour la couverture des plateformes, Greptile pour le contexte du dépôt entier, Qodo pour les environnements réglementés ou isolés.** Les trois commentent automatiquement les pull requests et facturent désormais les nouveaux clients en libre-service à l’usage plutôt qu’au poste. C
+- **Meilleur au global :** CodeRabbit — dès 1 $ la revue, Azure DevOps inclus, gratuit sur les dépôts publics
+- **Meilleur contexte :** Greptile — dépôt entier, 1 $ le crédit, 50 crédits gratuits par mois
+- **Pour l’entreprise :** Qodo — on-prem ou isolé, BYOK et Gerrit (Enterprise) ; Pro Team 30 $/mois
+- **Démarrage le moins cher :** l’offre gratuite de Greptile ou CodeRabbit sur un dépôt public
+- **Aucun des trois** si votre équipe fusionne moins de 5 PR par semaine
+- Greptile vs CodeRabbit : le face-à-face
+- Greptile : le choix du dépôt entier
+- Combien coûte réellement chaque outil ?
+- Contexte régional : UE, Japon, Chine
+- **CodeRabbit** — les nouveaux clients paient à la revue : Essentials 1 $ (jusqu’à 25 fichiers), Advanced 3 $ (jusqu’à 50). Revues gratuites sur les dépôts publics et essai Advanced de 14 jours sans carte. Les abonnements au poste existants gardent leur prix.
+- **Greptile** — offre Starter gratuite avec 50 crédits par mois pour un développeur ; Pro à 1 $ le crédit sans frais par poste. Revue Base 1 crédit, Plus 3, Apex 10, et 3 de plus par exécution TREX.
+- **Qodo** — Pro Team à 30 $ par mois pour 2 000 crédits (0,015 $ l’unité), environ 19 revues, sans limite d’utilisateurs ni de dépôts ; essai de 14 jours sans carte. On-prem et BYOK réservés à Enterprise.
+- Seul **CodeRabbit** propose un programme d’affiliation public que nous avons pu vérifier : 30 $ par lead via Dub. La page « Partners » de Greptile liste des intégrations techniques et nous n’avons pas trouvé de programme d’affiliation public chez Qodo.
+- **Open source et start-up :** Greptile est gratuit pour les projets open source non commerciaux éligibles et offre 500 crédits par mois pendant 6 mois aux jeunes start-up éligibles ; Qodo couvre les projets GitHub publics d’au moins 200 étoiles ; CodeRabbit est gratuit sur les dépôts publics.
+- **Le coût dépend désormais de l’usage, pas des postes :** raisonnez en nombre de revues, de relectures et en niveau de profondeur.
+- Aucun des trois ne publie de taux de faux positifs audité de manière indépendante. Considérez tout pourcentage vu ailleurs comme non vérifié.
+- **Les trois publient des commentaires utiles ; la différence tient à votre plateforme Git, à vos types d’erreurs et à votre revue de sécurité.** Parcourez la liste et arrêtez-vous à la première ligne qui vous correspond.
+- **Certains dépôts sont sur Azure DevOps** → CodeRabbit ou Qodo. Greptile ne cite pas Azure DevOps parmi ses fournisseurs de code.
+- **Vos erreurs cassent des choses entre fichiers** → Greptile. Il relit avec le contexte de tout le code et peut signaler une modification qui casse une fonction plusieurs fichiers plus loin.
+- **La sécurité refuse un SaaS** → Qodo Enterprise (on-prem ou isolé, clés LLM propres, Gerrit) ou l’auto-hébergement Enterprise de Greptile et CodeRabbit.
+- **Vous voulez essayer sans payer** → les 50 crédits gratuits mensuels de Greptile ou CodeRabbit sur un dépôt public.
+- **Votre volume est faible ou irrégulier** → les trois se paient à l’usage ; comparez le prix par revue selon la taille de vos PR.
+- Dès 1 $ la revue ; dépôts publics gratuits
+- CodeRabbit — essai gratuit
+- 50 crédits/mois gratuits ; Pro 1 $/crédit
+- Greptile — démarrer gratuitement
+- Pro Team 30 $/mois pour 2 000 crédits
+- **Un bot de revue de code IA se connecte à votre hébergeur Git et commente automatiquement les pull requests, signalant bugs, problèmes de sécurité et manquements de style avant qu\'un humain n\'ouvre le diff.** Il fonctionne comme application GitHub/GitLab/Bitbucket ou comme étape de CI, et publie 
+- Un bot de revue de code IA est un service qui se connecte à votre plateforme Git et publie automatiquement des commentaires de revue sur chaque pull request, signalant bugs, problèmes de sécurité et manquements de style avant qu\'un humain ne regarde le changement.
+- C\'est un relecteur qui ne dort jamais et ne se lasse jamais. Il ne remplacera pas le jugement de votre ingénieur senior, mais il attrape d\'abord les problèmes mécaniques : la revue humaine démarre donc sur un diff plus propre.
+- Utilisez un bot de revue si votre équipe écrit déjà du code avec un assistant et veut automatiser aussi l\'étape de relecture. Les catégories ne se concurrencent pas : l\'une écrit, l\'autre relit.
+- **Aucun outil ne gagne partout : CodeRabbit pour la couverture avec Azure DevOps, Greptile pour le contexte du dépôt, Qodo pour les options de déploiement.** Les prix ont été vérifiés sur les pages officielles le 13 décembre 2026.
+- Plateformes larges, dont Azure DevOps
+- Contexte entre fichiers et dépôt entier
+- On-prem entreprise et BYOK
+- 1 $ la revue (Essentials)
+- 50 crédits gratuits ; Pro 1 $/crédit
+- 30 $/mois pour 2 000 crédits
+- Dépôts publics ; offre Free ; essai 14 jours
+- Offre Starter, 1 développeur
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Dépôts liés (5 à 20 par revue)
+- Revue multi-agents entre dépôts
+- Enterprise, 500 postes et plus
+- Enterprise : single-tenant, on-prem, BYOK
+- Non (Partners = intégrations)
+- Les trois facturent à l’usage les nouveaux clients en libre-service : une équipe où tout le monde fusionne chaque jour paie plus qu’une équipe à quelques contributeurs. Comptez un mois de PR et de relectures avant de vous engager.
+- Greptile vs CodeRabbit : le face-à-face
+- **Le prix catalogue d’une revue simple est le même, 1 $ : le choix se joue sur le contexte, les plateformes et le bruit que votre équipe tolère.** Le comparatif de Greptile annonce 41 bugs réels détectés sur 50 (82 %) contre 22 (44 %) pour CodeRabbit. La même page cite le Code Review Bench de Martia
+- 1 $ (jusqu’à 25 fichiers)
+- Advanced 3 $ (jusqu’à 50)
+- Plus 3 ou Apex 10 crédits
+- Dépôts publics ; offre Free
+- 50 crédits/mois, 1 développeur
+- Enterprise, 500 postes et plus
+- TREX (3 crédits par exécution)
+- Testez les deux sur les mêmes PR : une avec un bug inter-fichiers connu, une propre. Comptez commentaires utiles, bugs manqués et coût.
+- **CodeRabbit est la recommandation par défaut car il couvre les quatre grands hébergeurs Git, Azure DevOps compris, avec un prix à la revue facile à lire.** Si des dépôts sont sur Azure DevOps, c’est généralement le premier à tester.
+- CodeRabbit — Meilleur au global
+- Dès 1 $ la revue, quatre plateformes Git, dépôts publics gratuits
+- CodeRabbit a fait passer les nouveaux clients à la tarification à l’usage : un Carrot vaut 1 $, une revue Essentials coûte 1 Carrot par tranche de 25 fichiers et une revue Advanced 3 Carrots par tranche de 50, avec revue de sécurité de la pull request. Enterprise est sur devis. Une relecture après u
+- GitHub, GitLab, Bitbucket et Azure DevOps, éditions autogérées comprises
+- Revues gratuites sur les dépôts publics et essai de 14 jours sans carte
+- Pas de frais par poste ni de limites de débit à la revue payante
+- Revues en CLI et dans l’IDE en plus du bot de PR
+- Relectures et grosses PR consomment des Carrots supplémentaires
+- La revue de sécurité exige Advanced (3 $)
+- Auto-hébergement réservé aux clients Enterprise de 500 postes ou plus
+- Dès 1 $ la revue ; dépôts publics gratuits
+- CodeRabbit — essai gratuit
+- Choisissez CodeRabbit si un seul outil doit couvrir GitHub, GitLab, Bitbucket et Azure DevOps. Surveillez les relectures si votre équipe pousse beaucoup de petits commits sur des PR ouvertes.
+- Greptile : le choix du dépôt entier
+- **Greptile relit chaque pull request avec le contexte de tout le dépôt, et pas seulement le diff : il peut ainsi repérer une modification qui casse une fonction plusieurs fichiers plus loin.**
+- Greptile — Meilleur contexte entre fichiers
+- Contexte du dépôt entier, 50 crédits gratuits, 1 $ le crédit
+- L’atout de Greptile est le contexte du code : il regarde comment le code modifié est utilisé ailleurs avant de commenter. L’offre Starter gratuite donne à un développeur 50 crédits par mois avec des dépôts illimités. Pro n’a pas de frais par poste : le crédit coûte 1 $, prépayé et partagé dans l’org
+- Contexte du dépôt entier à tous les niveaux
+- Offre gratuite de 50 crédits par mois, dépôts illimités
+- Pas de frais par poste en Pro
+- GitHub, GitLab, Bitbucket et Cursor Origin en cloud ; auto-hébergement en Enterprise
+- Azure DevOps n’est pas cité
+- Les serveurs Git autogérés exigent Enterprise
+- Plus, Apex et TREX consomment bien plus vite que Base
+- 50 crédits/mois gratuits ; Pro 1 $/crédit
+- Greptile — démarrer gratuitement
+- Choisissez Greptile si votre code a des dépendances profondes entre modules. Si vos dépôts sont sur Azure DevOps, prenez un autre outil.
+- **Qodo est à retenir quand le blocage vient des achats et non du produit.** Son offre Enterprise propose le déploiement single-tenant, on-premise ou isolé, vos propres clés LLM et Gerrit.
+- Qodo — Pour les équipes réglementées ou isolées
+- On-prem ou single-tenant en Enterprise ; Pro Team 30 $/mois
+- Qodo (ex-CodiumAI) vend Pro Team à 30 $ par mois pour 2 000 crédits à 0,015 $, soit environ 19 revues selon lui, ou près de 1,55 $ par revue en moyenne. Pas de frais par poste ni de limite d’utilisateurs ou de dépôts ; le dépassement est facturé au même tarif jusqu’à un plafond que vous fixez, et le
+- Single-tenant, on-premise ou isolé avec vos clés LLM (Enterprise)
+- GitHub, GitLab, Bitbucket, Azure DevOps et Gerrit
+- Utilisateurs et dépôts illimités en Pro Team
+- Dépassement au même tarif, avec plafond de dépenses
+- Pas d’offre gratuite permanente
+- Les crédits non utilisés expirent en fin de mois
+- On-prem, BYOK et Gerrit ne font pas partie de l’offre à 30 $
+- Pro Team 30 $/mois pour 2 000 crédits
+- Choisissez Qodo si la conformité ou la résidence des données est décisive. Si l’on-prem est le vrai besoin, demandez la démo Enterprise : l’offre à 30 $ ne l’inclut pas.
+- Combien coûte réellement chaque outil ?
+- **Les trois facturent à l’usage les nouveaux clients : le nombre de revues pèse davantage que la taille de l’équipe.** Le tableau chiffre un cas : six ingénieurs qui fusionnent régulièrement, environ 120 revues par mois, de 25 fichiers au plus, sans relecture.
+- Crédits prépayés, sans postes
+- Forfait mensuel de crédits
+- Environ 186 $ (moyenne 1,55 $)
+- Profondeur via Auto ou par dépôt
+- Dépassement à 0,015 $/crédit
+- 50 crédits/mois, 1 développeur
+- Comptez pendant un mois les PR fusionnées et les commits ajoutés. Les relectures sont refacturées : une équipe qui corrige beaucoup chaque PR peut dépenser nettement plus que prévu.
+- Les clients CodeRabbit au poste gardent leur prix (six postes Essentials en annuel : 144 $ par mois). Chaque exécution TREX de Greptile ajoute 3 crédits.
+- **CodeRabbit et Qodo couvrent GitHub, GitLab, Bitbucket et Azure DevOps ; Greptile couvre GitHub, GitLab, Bitbucket et Cursor Origin mais ne cite pas Azure DevOps.** Les serveurs autogérés changent encore la donne.
+- **CodeRabbit** — GitHub et GitHub Enterprise Server, GitLab (cloud et autogéré), Bitbucket Cloud et Data Center, Azure DevOps ; plus les revues en CLI et dans l’IDE.
+- **Greptile** — GitHub.com, GitLab.com, Bitbucket Cloud et Cursor Origin (bêta) en cloud ; GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea et Perforce en Enterprise.
+- **Qodo** — GitHub, GitLab, Bitbucket, Azure DevOps et Gerrit ; son tableau de déploiement ne propose pas d’on-prem pour Bitbucket Cloud ni Azure DevOps Cloud.
+- **Gerrit** — parmi ces trois, nous ne l’avons trouvé que chez Qodo, en fonction Enterprise.
+- Vérifiez votre édition exacte (cloud ou autogérée) dans la documentation avant un pilote.
+- **La taille de l\'équipe, le mélange de plateformes et les contraintes d\'achat tranchent davantage que les listes de fonctionnalités.** Cinq profils couvrent la plupart des lecteurs.
+- **Développeur seul** → l’offre gratuite de Greptile, 50 crédits par mois, ou CodeRabbit gratuit sur un dépôt public.
+- **Petite start-up au budget serré** → Greptile avec ses crédits start-up si vous êtes éligible, ou CodeRabbit Essentials si vous avez besoin d’Azure DevOps.
+- **Équipe moyenne sur GitHub et GitLab** → CodeRabbit ou Greptile ; comparez-les sur les mêmes PR.
+- **Entreprise avec exigences de résidence des données** → Qodo Enterprise, single-tenant ou on-prem avec BYOK. Voir aussi la [conformité en entreprise avec les LLM locaux](/fr/local-llms/enterprise-compliance-local-llms).
+- **Équipe aux dépendances profondes entre modules** → Greptile. Le contexte du dépôt vise les erreurs d’intégration que la revue du seul diff ne voit pas.
+- Un bot de revue lit votre code source. Cela fait du choix du fournisseur une question de gouvernance des données sur trois marchés majeurs, et pas seulement un comparatif de fonctionnalités.
+- Un code source contenant des données personnelles, des identifiants ou des références clients relève du RGPD comme tout autre traitement, et un bot SaaS qui envoie des diffs vers un modèle hébergé aux Etats-Unis constitue un transfert hors UE au sens des articles 44 à 49, sauf mention contraire dans
+- Le programme de gouvernance de l\'IA du METI pousse les entreprises japonaises vers des chemins de données auditables et, pour les travaux régulés, vers l\'inférence on-premise. Pour la revue de code, cela se traduit par une préférence pour un déploiement auto-hébergé ou single-tenant plutôt qu\'un 
+- Sous la loi sur la sécurité des données (数据安全法) et les règles de la CAC sur les transferts transfrontaliers, le problème de conformité consiste à envoyer du code source propriétaire à un fournisseur de modèles étranger, et non le bot de revue lui-même. Les déploiements servant des équipes en Chine c
+- Utilisez un déploiement on-premise ou single-tenant sur tout marché où vous devez pouvoir déclarer où est parti votre code source et quel modèle l\'a traité. Un relecteur SaaS mutualisé convient là où aucune restriction de ce type ne s\'applique. Il s’agit d’informations générales et non d’un consei
+- Budgéter au poste alors que la facture est à la revue
+- Les nouvelles offres en libre-service de CodeRabbit, Greptile et Qodo mesurent l’usage. Comptez PR fusionnées, commits ajoutés et taille avant d’estimer la facture.
+- Choisir le niveau le plus poussé pour toutes les PR
+- Une revue Apex de Greptile coûte 10 crédits contre 1 en Base, et CodeRabbit Advanced le triple d’Essentials. Réservez le niveau poussé à la production et aux grosses modifications.
+- Ne pas vérifier la plateforme Git avant l’essai
+- Des équipes sur Azure DevOps lancent parfois un essai Greptile en supposant une parité avec CodeRabbit et Qodo. Vérifiez votre édition dans la documentation de l’éditeur.
+- Prendre les chiffres de détection pour des données auditées
+- Les « 2M+ repositories » et « 75M+ bugs detected » de la page d’affiliation de CodeRabbit et le benchmark maison de Greptile sont des chiffres d’éditeurs. Menez un pilote de deux à quatre semaines et mesurez vos bugs échappés.
+- La page Partners de Greptile liste des entreprises dont il intègre les API, pas un dispositif de parrainage. Cherchez une commission explicite par parrainage : un mur de logos n\'est pas un programme d\'affiliation.
+- **Si votre équipe fusionne moins de cinq pull requests par semaine et que le délai de revue est déjà de l\'ordre de la journée, un bot de revue payant ajoute du coût et du bruit de commentaires avant d\'apporter assez de signal pour justifier le tri.** La valeur de la revue automatisée croît avec le
+- Un déclencheur utile : adoptez un bot de revue la première fois qu\'un bug atteint la production alors qu\'un contrôle mécanique l\'aurait attrape. C\'est une preuve, là où « nos concurrents en utilisent un » n\'en est pas une.
+- C’est un service qui se connecte à votre plateforme Git et commente automatiquement les pull requests, en signalant bugs, problèmes de sécurité et écarts de style avant la relecture humaine. Il fonctionne comme application Git ou étape de CI et publie des commentaires en ligne avec un résumé.
+- CodeRabbit convient mieux si vous avez besoin d’Azure DevOps ou de revues gratuites sur des dépôts publics. Greptile convient mieux si vos bugs apparaissent entre fichiers, car il relit avec le contexte du dépôt entier. Aucun n’est meilleur partout ; testez les deux sur vos PR.
+- Combien coûte un bot de revue de code IA par mois ?
+- Cela dépend du volume. CodeRabbit facture aux nouveaux clients 1 $ la revue Essentials et 3 $ la revue Advanced. Greptile Pro coûte 1 $ le crédit, de 1 à 10 crédits par revue. Qodo Pro Team coûte 30 $ par mois pour 2 000 crédits, environ 19 revues, avec dépassement à 0,015 $. Les abonnements au post
+- Existe-t-il des offres gratuites ?
+- Oui. Greptile a une offre Starter de 50 crédits par mois pour un développeur. CodeRabbit relit gratuitement les dépôts publics, propose une offre Free plafonnée avec résumés de PR pour les dépôts privés et un essai Advanced de 14 jours. Qodo n’a pas d’offre gratuite permanente, mais un essai de 14 j
+- Lequel peut fonctionner on-premise ?
+- Les trois uniquement en Enterprise. Qodo propose single-tenant, on-premise et environnement isolé avec vos clés LLM. Greptile documente l’auto-hébergement, y compris isolé, avec vos fournisseurs LLM. L’auto-hébergement de CodeRabbit vise les clients Enterprise de 500 postes ou plus.
+- Qodo est-il la même société que CodiumAI ?
+- Oui. Qodo est le changement de nom de CodiumAI ; les produits et intégrations existants ont ete conservés sous le nouveau nom.
+- Aucun des trois ne publie de taux de faux positifs audité indépendamment. Tout pourcentage précis trouvé dans une analyse tierce doit être considéré comme non vérifié tant que l\'éditeur n\'a pas publié sa méthodologie de test. Menez plutôt votre propre pilote sur votre propre base de code : c\'est 
+- CodeRabbit oui, via Dub, à 30 $ par lead. La page « Partners » de Greptile liste des intégrations techniques et nous n’avons pas trouvé de programme public chez Qodo. PromptQuorum ne participe à aucun ; les liens de cette page ne rapportent rien.
+- Peut-on utiliser Greptile Security Review sans le relecteur de code ?
+- La documentation de configuration de Greptile indique qu’il n’est pas nécessaire d’activer Code Review pour activer Security Review sur des dépôts GitHub, mais l’organisation doit y avoir accès. La page tarifaire place les revues de sécurité et de conformité en Enterprise sans prix séparé : confirme
+- Greptile TREX remplace-t-il une pipeline CI ?
+- Non, gardez votre CI. TREX détermine les parcours utilisateur touchés par une PR, lance votre application dans un bac à sable, l’utilise comme un utilisateur et publie les résultats en vidéo. Il faut un environnement par dépôt, pour 3 crédits par exécution en plus de la revue.
+- Lequel détecte mieux les bugs sur plusieurs fichiers ?
+- Greptile est bâti sur le contexte du dépôt entier et son propre benchmark de 50 PR correctives annonce 41 bugs détectés contre 22 pour CodeRabbit. C’est un test de l’éditeur, CodeRabbit a depuis annoncé un nouveau moteur et PromptQuorum n’a testé aucun des deux. Essayez-les sur des PR aux bugs connu
+- **Prenez CodeRabbit si** vous voulez une large couverture Git, Azure DevOps compris. Étape suivante : l’essai de 14 jours ou un dépôt public.
+- **Prenez Greptile si** votre code a des dépendances profondes entre fichiers. Étape suivante : les 50 crédits gratuits pour voir s’il repère ce qui vous a échappé.
+- **Prenez Qodo si** vous avez besoin d’on-premise ou de single-tenant avec votre clé LLM. Étape suivante : la démo Enterprise, l’on-prem n’étant pas dans l’offre à 30 $.
+- **Aucun des trois si** vous fusionnez moins de cinq PR par semaine. Réévaluez quand le délai de revue devient le goulot.
+- Les liens produits mènent aux sites des éditeurs. CodeRabbit a un programme d’affiliation, mais PromptQuorum n’y participe pas et ne gagne rien avec ces liens.
+- Prix à la revue, limites de fichiers, anciens prix au poste et essai.
+- https://docs.coderabbit.ai/management/plans
+- Documentation des offres CodeRabbit
+- Offre Free, limites open source et paiement à la revue.
+- Offre Starter, prix du crédit, remises et Enterprise.
+- https://www.greptile.com/docs/account/billing-seats
+- Crédits par niveau de revue et par TREX.
+- https://www.greptile.com/docs/integrations/code-providers
+- Fournisseurs de code Greptile
+- Hébergeurs Git disponibles selon l’offre.
+- https://www.greptile.com/docs/security-review/setup
+- Activer Greptile Security Review
+- Activable sans Code Review.
+- https://www.greptile.com/docs/trex/overview
+- Fonctionnement et coût de l’agent de test.
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (Greptile)
+- Comparatif de l’éditeur avec les chiffres cités.
+- Prix Pro Team, crédits, essai et Enterprise.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- Modèles de déploiement Qodo
+- Options selon le fournisseur Git.
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- Retrait du plugin IDE de Qodo
+- Avis de retrait et remplacement.
+- Programme d’affiliation CodeRabbit (Dub)
+- Confirme les 30 $ par lead.
+- Confirme qu’il s’agit d’intégrations, pas d’affiliation.
+- [Meilleurs LLM locaux pour la revue de code](/fr/local-llms/best-local-llms-code-review) — relire avec un modèle local plutôt qu\'un bot SaaS
+- [La pile de développement pour LLM locaux](/fr/local-llms/local-llm-developer-stack) — où la revue s\'insère dans la chaine d\'outils
+- [Les LLM locaux dans les flux de développement](/fr/local-llms/local-llms-for-coding-workflows) — schémas de bout en bout pour les équipes
+- [Conformité en entreprise avec les LLM locaux](/fr/local-llms/enterprise-compliance-local-llms) — le contexte achats derriere la question on-premise
+- Comparatif de CodeRabbit, Greptile et Qodo comme bots de revue de code IA : tarifs à l’usage, plateformes Git, contexte, auto-hébergement et programmes d’affiliation.
+- C’est un service qui se connecte à votre plateforme Git et commente automatiquement les pull requests, en signalant bugs, problèmes de sécurité et écarts de style avant la relecture humaine. Il fonctionne comme application Git ou étape de CI et publie des commentaires en ligne avec un résumé.
+- CodeRabbit convient mieux si vous avez besoin d’Azure DevOps ou de revues gratuites sur des dépôts publics. Greptile convient mieux si vos bugs apparaissent entre fichiers, car il relit avec le contexte du dépôt entier. Aucun n’est meilleur partout ; testez les deux sur vos PR.
+- Combien coûte un bot de revue de code IA par mois ?
+- Cela dépend du volume. CodeRabbit facture aux nouveaux clients 1 $ la revue Essentials et 3 $ la revue Advanced. Greptile Pro coûte 1 $ le crédit, de 1 à 10 crédits par revue. Qodo Pro Team coûte 30 $ par mois pour 2 000 crédits, environ 19 revues, avec dépassement à 0,015 $. Les abonnements au post
+- Existe-t-il des offres gratuites ?
+- Oui. Greptile a une offre Starter de 50 crédits par mois pour un développeur. CodeRabbit relit gratuitement les dépôts publics, propose une offre Free plafonnée avec résumés de PR pour les dépôts privés et un essai Advanced de 14 jours. Qodo n’a pas d’offre gratuite permanente, mais un essai de 14 j
+- Lequel peut fonctionner on-premise ?
+- Les trois uniquement en Enterprise. Qodo propose single-tenant, on-premise et environnement isolé avec vos clés LLM. Greptile documente l’auto-hébergement, y compris isolé, avec vos fournisseurs LLM. L’auto-hébergement de CodeRabbit vise les clients Enterprise de 500 postes ou plus.
+- Qodo est-il la même société que CodiumAI ?
+- Oui. Qodo est le changement de nom de CodiumAI ; les produits et intégrations existants ont ete conservés sous le nouveau nom.
+- Aucun des trois ne publie de taux de faux positifs audité indépendamment. Tout pourcentage précis trouvé dans une analyse tierce doit être considéré comme non vérifié tant que l\'éditeur n\'a pas publié sa méthodologie de test. Menez plutôt votre propre pilote sur votre propre base de code : c\'est 
+- CodeRabbit oui, via Dub, à 30 $ par lead. La page « Partners » de Greptile liste des intégrations techniques et nous n’avons pas trouvé de programme public chez Qodo. PromptQuorum ne participe à aucun ; les liens de cette page ne rapportent rien.
+- Peut-on utiliser Greptile Security Review sans le relecteur de code ?
+- La documentation de configuration de Greptile indique qu’il n’est pas nécessaire d’activer Code Review pour activer Security Review sur des dépôts GitHub, mais l’organisation doit y avoir accès. La page tarifaire place les revues de sécurité et de conformité en Enterprise sans prix séparé : confirme
+- Greptile TREX remplace-t-il une pipeline CI ?
+- Non, gardez votre CI. TREX détermine les parcours utilisateur touchés par une PR, lance votre application dans un bac à sable, l’utilise comme un utilisateur et publie les résultats en vidéo. Il faut un environnement par dépôt, pour 3 crédits par exécution en plus de la revue.
+- Lequel détecte mieux les bugs sur plusieurs fichiers ?
+- Greptile est bâti sur le contexte du dépôt entier et son propre benchmark de 50 PR correctives annonce 41 bugs détectés contre 22 pour CodeRabbit. C’est un test de l’éditeur, CodeRabbit a depuis annoncé un nouveau moteur et PromptQuorum n’a testé aucun des deux. Essayez-les sur des PR aux bugs connu
+- Meilleurs outils de revue de code IA 2026
+- Meilleur au global — dès 1 $ la revue, quatre plateformes Git, dépôts publics gratuits
+- Meilleur contexte entre fichiers — 50 crédits gratuits par mois, 1 $ le crédit
+- Meilleur pour l’entreprise — on-premise ou single-tenant avec BYOK ; Pro Team 30 $/mois
+- CodeRabbit vs Greptile vs Qodo: melhor revisão de código com IA 2026
+- Melhor ferramenta de revisão de código com IA 2026
+- CodeRabbit a partir de US$ 1 por revisão, Greptile US$ 1 o crédito com 50 grátis por mês, Qodo US$ 30 por 2.000 créditos. Plataformas Git e preços.
+- Times de engenharia que automatizam revisão de pull requests
+- ferramenta de revisão de código com IA
+- ferramenta revisão de código IA 2026
+- bot de revisão de pull request
+- melhores bots de revisão de código IA 2026
+- **O CodeRabbit é nossa escolha para a maioria dos times: conecta-se ao GitHub, GitLab, Bitbucket e Azure DevOps, novos clientes pagam por revisão a partir de US$ 1 e repositórios públicos são revisados de graça. O Greptile é a escolha quando erros entre arquivos continuam passando: cada pull request
+- Qual ferramenta de revisão de código com IA e a melhor em 2026: CodeRabbit, Greptile ou Qodo?
+- **Escolha o CodeRabbit pela variedade de plataformas, o Greptile pelo contexto do repositório inteiro e o Qodo para ambientes regulados ou isolados.** Os três comentam automaticamente os pull requests e cobram novos clientes self-service por uso, não por assento. Decidem sua plataforma Git, o tipo d
+- **Melhor no geral:** CodeRabbit — a partir de US$ 1 por revisão, inclui Azure DevOps, grátis em repos públicos
+- **Melhor contexto:** Greptile — repositório inteiro, US$ 1 por crédito, 50 créditos grátis por mês
+- **Para empresas:** Qodo — on-prem ou isolado, BYOK e Gerrit (Enterprise); Pro Team US$ 30/mês
+- **Forma mais barata de começar:** o plano grátis do Greptile ou o CodeRabbit em repo público
+- **Nenhum dos três** se o time mescla menos de 5 PRs por semana
+- O que é um bot de revisão de código com IA?
+- Greptile vs CodeRabbit: frente a frente
+- Greptile: a escolha de repositório inteiro
+- Quais plataformas Git são suportadas?
+- Contexto regional: UE, Japão, China
+- **CodeRabbit** — novos clientes pagam por revisão: Essentials US$ 1 (até 25 arquivos), Advanced US$ 3 (até 50). Revisões grátis em repositórios públicos e teste Advanced de 14 dias sem cartão. Assinaturas por assento existentes mantêm o preço.
+- **Greptile** — plano Starter grátis com 50 créditos por mês para um desenvolvedor; Pro a US$ 1 por crédito sem taxa por assento. Revisão Base 1 crédito, Plus 3, Apex 10, e cada execução TREX mais 3.
+- **Qodo** — Pro Team por US$ 30 ao mês com 2.000 créditos (US$ 0,015 cada), cerca de 19 revisões, sem limite de usuários ou repos; teste de 14 dias sem cartão. On-prem e BYOK só no Enterprise.
+- Só o **CodeRabbit** tem um programa de afiliados público que conseguimos verificar: US$ 30 por lead via Dub. A página "Partners" do Greptile lista integrações técnicas, e não encontramos programa de afiliados público do Qodo.
+- **Open source e startups:** o Greptile é grátis para projetos open source não comerciais qualificados e dá 500 créditos por mês durante 6 meses a startups iniciais elegíveis; o Qodo cobre projetos públicos do GitHub com 200+ estrelas; o CodeRabbit é grátis em repos públicos.
+- **O custo agora depende do uso, não de assentos:** calcule pelo número de revisões, re-revisões e profundidade escolhida.
+- Nenhum dos três publica uma taxa de falsos positivos auditada de forma independente. Trate qualquer percentual visto em outro lugar como não verificado.
+- **Os três publicam comentários úteis; o desempate é sua plataforma Git, seu tipo de erro e sua revisão de segurança.** Percorra a lista e pare na primeira linha que descreve você.
+- **Parte dos repos está no Azure DevOps** → CodeRabbit ou Qodo. O Greptile não lista o Azure DevOps entre os provedores de código.
+- **Seus erros quebram algo entre arquivos** → Greptile. Revisa com o contexto de todo o código e pode sinalizar uma mudança que quebra uma função vários arquivos adiante.
+- **A segurança não aprova SaaS** → Qodo Enterprise (on-prem ou isolado, chaves de LLM próprias, Gerrit) ou a auto-hospedagem Enterprise do Greptile e do CodeRabbit.
+- **Quer testar antes de pagar** → os 50 créditos grátis mensais do Greptile ou o CodeRabbit em repositório público.
+- **Seu volume é baixo ou irregular** → os três podem ser pagos por uso; compare o preço por revisão no tamanho dos seus PRs.
+- A partir de US$ 1 por revisão; repos públicos grátis
+- CodeRabbit — teste grátis
+- 50 créditos/mês grátis; Pro US$ 1/crédito
+- Greptile — comece grátis (50 créditos)
+- Pro Team US$ 30/mês por 2.000 créditos
+- O que é um bot de revisão de código com IA?
+- **Um bot de revisão de código com IA se conecta ao seu host Git e comenta pull requests automaticamente, sinalizando bugs, problemas de segurança e desvios de estilo antes que um humano abra o diff.** Ele roda como app do GitHub/GitLab/Bitbucket ou como etapa de CI, e publica comentários em linha, u
+- Um bot de revisão de código com IA é um serviço que se conecta à sua plataforma Git e publica comentários de revisão automaticamente em cada pull request, sinalizando bugs, problemas de segurança e desvios de estilo antes de um humano olhar a mudança.
+- É um revisor que nunca dorme e nunca cansa. Ele não substitui o julgamento do seu engenheiro senior, mas pega os problemas mecânicos primeiro, para que a revisão humana comece com um diff mais limpo.
+- Use um bot de revisão se seu time já escreve código com um assistente e quer automatizar também a etapa de leitura. As categorias não competem: uma escreve, a outra lê.
+- **Nenhum vence em tudo: o CodeRabbit pela variedade com Azure DevOps, o Greptile pelo contexto do repositório, o Qodo pelas opções de implantação.** Data dos preços das páginas oficiais: 13/12/2026.
+- Muitas plataformas, incl. Azure DevOps
+- Contexto entre arquivos e repo inteiro
+- On-prem corporativo e BYOK
+- US$ 1 por revisão (Essentials)
+- 50 créditos grátis; Pro US$ 1/crédito
+- US$ 30/mês por 2.000 créditos
+- Repos públicos; plano Free; teste 14 dias
+- Plano Starter, 1 desenvolvedor
+- Teste 14 dias sem cartão; programa OSS
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Repos vinculados (5-20 por revisão)
+- Contexto de todo o código
+- Revisão multiagente entre repos
+- Enterprise, 500+ assentos
+- Enterprise (incl. isolado)
+- Enterprise: single-tenant, on-prem, BYOK
+- Sim — Dub, US$ 30 por lead
+- Não (Partners = integrações)
+- Os três cobram novos clientes self-service por uso: um time em que todos mesclam diariamente paga mais que um com poucos contribuidores. Conte um mês de PRs e re-revisões antes de decidir.
+- Greptile vs CodeRabbit: frente a frente
+- **O preço de tabela de uma revisão básica é o mesmo, US$ 1: decidem o contexto, as plataformas e quanto ruído de comentários o time aceita.** O comparativo do Greptile relata 41 de 50 erros reais detectados (82%) contra 22 (44%) do CodeRabbit. A mesma página cita o Code Review Bench da Martian: prec
+- Plus 3 ou Apex 10 créditos
+- Repos públicos; plano Free
+- Enterprise, 500+ assentos
+- TREX (3 créditos por execução)
+- Teste os dois nos mesmos PRs: um com erro conhecido entre arquivos e um limpo. Conte comentários úteis, erros não detectados e custo.
+- **O CodeRabbit é a recomendação padrão porque cobre os quatro grandes hosts Git, incluindo Azure DevOps, com preço por revisão fácil de entender.** Se há repos no Azure DevOps, costuma ser o primeiro a testar.
+- CodeRabbit — Melhor no geral
+- A partir de US$ 1 por revisão, quatro plataformas Git, repos públicos grátis
+- O CodeRabbit passou os novos clientes para preço por uso: um Carrot vale US$ 1, uma revisão Essentials custa 1 Carrot a cada 25 arquivos e uma Advanced 3 Carrots a cada 50, com revisão de segurança do pull request. Enterprise é sob consulta. Uma re-revisão após novo commit é cobrada de novo, e revis
+- GitHub, GitLab, Bitbucket e Azure DevOps, incluindo edições autogerenciadas
+- Revisões grátis em repos públicos e teste de 14 dias sem cartão
+- Sem taxa por assento e sem limite de taxa nas revisões pagas
+- Revisões em CLI e IDE além do bot de PR
+- Re-revisões e PRs grandes consomem Carrots extras
+- A revisão de segurança exige o Advanced (US$ 3)
+- Auto-hospedagem só para clientes Enterprise com 500 assentos ou mais
+- A partir de US$ 1 por revisão; repos públicos grátis
+- CodeRabbit — teste grátis
+- Use o CodeRabbit se precisa de uma só ferramenta para GitHub, GitLab, Bitbucket e Azure DevOps. Acompanhe as re-revisões se o time envia muitos commits pequenos a PRs abertos.
+- Greptile: a escolha de repositório inteiro
+- **O Greptile revisa cada pull request com o contexto do repositório inteiro, não só o diff, e assim detecta uma mudança que quebra uma função vários arquivos adiante.**
+- Contexto do repositório inteiro, 50 créditos grátis, US$ 1 o crédito
+- O ponto forte do Greptile é o contexto do código: ele observa como o trecho alterado é usado em outros lugares antes de comentar. O plano Starter grátis dá a um desenvolvedor 50 créditos por mês com repositórios ilimitados. O Pro não tem taxa por assento: o crédito custa US$ 1, é pré-pago e comparti
+- Contexto do repositório inteiro em todos os níveis
+- Plano grátis com 50 créditos por mês e repos ilimitados
+- Sem taxa por assento no Pro
+- GitHub, GitLab, Bitbucket e Cursor Origin na nuvem; auto-hospedagem no Enterprise
+- Azure DevOps não é listado
+- Servidores Git autogerenciados exigem Enterprise
+- Plus, Apex e TREX consomem créditos bem mais rápido que Base
+- 50 créditos/mês grátis; Pro US$ 1/crédito
+- Greptile — comece grátis (50 créditos)
+- Use o Greptile se o código tem dependências profundas entre módulos. Se os repos estão no Azure DevOps, escolha outra ferramenta.
+- **O Qodo é o que se deve considerar quando o obstáculo é a área de compras, não o produto.** O plano Enterprise oferece implantação single-tenant, on-premise ou isolada, chaves de LLM próprias e Gerrit.
+- On-prem ou single-tenant no Enterprise; Pro Team US$ 30/mês
+- O Qodo (antes CodiumAI) vende o Pro Team por US$ 30 ao mês com 2.000 créditos a US$ 0,015 cada, que estima em cerca de 19 revisões, ou uns US$ 1,55 por revisão em média. Não há taxa por assento nem limite de usuários ou repos; o excedente é cobrado à mesma tarifa até um teto que você define, e crédi
+- Single-tenant, on-premise ou isolado com chaves próprias (Enterprise)
+- GitHub, GitLab, Bitbucket, Azure DevOps e Gerrit
+- Usuários e repos ilimitados no Pro Team
+- Excedente à mesma tarifa, com teto de gastos
+- Sem plano grátis permanente
+- Créditos não usados expiram no fim do mês
+- On-prem, BYOK e Gerrit não entram no plano de US$ 30
+- Pro Team US$ 30/mês por 2.000 créditos
+- Use o Qodo se conformidade ou residência de dados decidem. Se o requisito é on-prem, agende a demo Enterprise: o plano de US$ 30 não inclui isso.
+- **Os três cobram novos clientes por uso, então o número de revisões pesa mais que o tamanho do time.** A tabela calcula um cenário: seis engenheiros que mesclam com regularidade, cerca de 120 revisões por mês, de até 25 arquivos e sem re-revisões.
+- Créditos pré-pagos, sem assentos
+- Pacote mensal de créditos
+- Cerca de US$ 186 (média de US$ 1,55)
+- Profundidade via Auto ou por repo
+- Excedente a US$ 0,015/crédito
+- Conte por um mês os PRs mesclados e os commits posteriores. Re-revisões são cobradas de novo, e um time que corrige muito cada PR pode gastar bem acima do previsto.
+- Clientes atuais do CodeRabbit por assento mantêm o preço (seis assentos Essentials no anual: US$ 144 por mês). Cada execução TREX do Greptile soma 3 créditos.
+- Quais plataformas Git são suportadas?
+- **CodeRabbit e Qodo cobrem GitHub, GitLab, Bitbucket e Azure DevOps; o Greptile cobre GitHub, GitLab, Bitbucket e Cursor Origin, mas não lista o Azure DevOps.** Servidores autogerenciados mudam o quadro.
+- **CodeRabbit** — GitHub e GitHub Enterprise Server, GitLab (nuvem e autogerenciado), Bitbucket Cloud e Data Center, Azure DevOps; além de revisões em CLI e IDE.
+- **Greptile** — GitHub.com, GitLab.com, Bitbucket Cloud e Cursor Origin (beta) na nuvem; GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea e Perforce exigem Enterprise.
+- **Qodo** — GitHub, GitLab, Bitbucket, Azure DevOps e Gerrit; a tabela de implantação não mostra on-prem para Bitbucket Cloud nem Azure DevOps Cloud.
+- **Gerrit** — entre os três, só o encontramos no Qodo, como recurso Enterprise.
+- Confira sua edição exata (nuvem ou autogerenciada) na documentação antes de um piloto.
+- **Tamanho do time, mistura de plataformas e restrições de compras decidem mais do que listas de recursos.** Cinco perfis cobrem a maioria dos leitores.
+- **Desenvolvedor solo** → o plano grátis do Greptile, 50 créditos por mês, ou o CodeRabbit grátis em repo público.
+- **Startup pequena com orçamento apertado** → Greptile com os créditos para startups se for elegível, ou CodeRabbit Essentials se precisar de Azure DevOps.
+- **Time médio em GitHub e GitLab** → CodeRabbit ou Greptile; compare os dois nos mesmos PRs.
+- **Empresa com exigência de residência de dados** → Qodo Enterprise, single-tenant ou on-prem com BYOK. Veja também [conformidade corporativa com LLMs locais](/pt/local-llms/enterprise-compliance-local-llms).
+- **Time com dependências profundas entre módulos** → Greptile. O contexto do repositório foi feito para erros de integração que a revisão por diff não vê.
+- Revisão de código com IA na UE, no Japão e na China
+- Um bot de revisão le seu código-fonte. Isso torna a escolha do fornecedor uma questão de governança de dados em três mercados importantes, e não apenas uma comparação de recursos.
+- Codigo-fonte que contém dados pessoais, credenciais ou referências a clientes recai sob o GDPR como qualquer outro tratamento, e um bot SaaS que envia diffs para um modelo hospedado nos EUA constitui transferência para fora da UE nos termos dos artigos 44 a 49, salvo indicação em contrário nos termo
+- O programa de governança de IA do METI empurra empresas japonesas para caminhos de dados auditáveis e, em trabalho regulado, para inferência on-premise. Para revisão de código, isso se traduz em preferir implantação auto-hospedada ou single-tenant a um revisor SaaS compartilhado, e em manter um regi
+- Sob a Lei de Segurança de Dados (数据安全法) e as regras da CAC para transferências transfronteiriças, o problema de conformidade é enviar código-fonte proprietário a um fornecedor de modelos estrangeiro, não o bot de revisão em si. Implantações que atendem times na China continental normalmente exigem q
+- Use implantação on-premise ou single-tenant em qualquer mercado onde você precise declarar para onde seu código-fonte foi e qual modelo o processou. Um revisor SaaS compartilhado serve onde nenhuma restrição dessas se aplica. Estas são informações gerais, não aconselhamento jurídico; avalie o seu ca
+- Erros comuns ao escolher um bot de revisão
+- Orçar por assento quando a cobrança é por revisão
+- Os novos planos self-service do CodeRabbit, Greptile e Qodo medem o uso. Conte PRs mesclados, commits posteriores e tamanho antes de estimar a fatura.
+- Usar o nível mais profundo em todo PR
+- Uma revisão Apex do Greptile custa 10 créditos contra 1 da Base, e o CodeRabbit Advanced o triplo do Essentials. Guarde o nível profundo para produção e mudanças grandes.
+- Não checar a plataforma Git antes do teste
+- Times no Azure DevOps às vezes começam um teste do Greptile supondo paridade com CodeRabbit e Qodo. Confirme sua edição na documentação do fornecedor.
+- Tratar números de detecção como auditados
+- Os "2M+ repositories" e "75M+ bugs detected" da página de afiliados do CodeRabbit e o benchmark próprio do Greptile são números de fornecedor. Faça um piloto de duas a quatro semanas e meça seus erros escapados.
+- Confundir uma página de parceiros técnicos com programa de afiliados
+- A página Partners do Greptile lista empresas cujas APIs ele integra, não um esquema de indicação. Procure comissão explicita por indicação: um mural de logos não é um programa de afiliados.
+- **Se seu time mescla menos de cinco pull requests por semana e o tempo de revisão já e de menos de um dia, um bot de revisão pago adiciona custo e ruido de comentários antes de gerar sinal suficiente para justificar a triagem.** O valor da revisão automatizada cresce com o volume; abaixo de certa va
+- Um gatilho útil: adote um bot de revisão na primeira vez que um bug chegar a produção e uma verificação mecânica o teria pego. Isso é evidência; "nossos concorrentes usam um" não é.
+- O que é um bot de revisão de código com IA?
+- É um serviço que se conecta à sua plataforma Git e comenta automaticamente os pull requests, apontando erros, falhas de segurança e desvios de estilo antes de um humano ver o diff. Funciona como app Git ou etapa de CI e publica comentários em linha e um resumo.
+- O CodeRabbit é melhor que o Greptile?
+- O CodeRabbit se encaixa melhor se você precisa de Azure DevOps ou quer revisões grátis em repos públicos. O Greptile se encaixa melhor se os erros surgem entre arquivos, pois revisa com o contexto do repositório inteiro. Nenhum é melhor sempre; teste os dois nos seus PRs.
+- Quanto custa por mês um bot de revisão de código com IA?
+- Depende do volume. O CodeRabbit cobra de novos clientes US$ 1 por revisão Essentials e US$ 3 por Advanced. O Greptile Pro custa US$ 1 por crédito, de 1 a 10 créditos por revisão. O Qodo Pro Team custa US$ 30 ao mês por 2.000 créditos, cerca de 19 revisões, com excedente a US$ 0,015. Assinaturas Code
+- Algum tem plano gratuito?
+- Sim. O Greptile tem um plano Starter com 50 créditos por mês para um desenvolvedor. O CodeRabbit revisa repos públicos de graça, oferece um plano Free limitado com resumos de PR para privados e teste Advanced de 14 dias. O Qodo não tem plano grátis permanente, mas tem teste de 14 dias e um programa 
+- Qual pode rodar on-premise?
+- Os três só no Enterprise. O Qodo oferece single-tenant, on-premise e ambiente isolado com chaves de LLM próprias. O Greptile documenta auto-hospedagem, inclusive isolada, com provedores de LLM próprios. A auto-hospedagem do CodeRabbit é para clientes Enterprise com 500 assentos ou mais.
+- Sim. Qodo é a renomeação da CodiumAI; produtos e integrações existentes foram mantidos sob o novo nome.
+- Nenhum dos três publica taxa de falsos positivos auditada de forma independente. Qualquer percentual preciso encontrado em análises de terceiros deve ser tratado como não verificado até o fornecedor publicar sua metodologia de teste. Rode seu próprio piloto na sua própria base de código: é o único n
+- O CodeRabbit sim, via Dub, com US$ 30 por lead. A página "Partners" do Greptile lista integrações técnicas e não encontramos programa público do Qodo. O PromptQuorum não participa de nenhum; os links desta página não geram receita.
+- Posso usar o Greptile Security Review sem o revisor de código?
+- A documentação de configuração do Greptile diz que não é preciso ativar o Code Review para ativar o Security Review em repositórios do GitHub, mas a organização precisa ter acesso. A página de preços lista revisões de segurança e conformidade no Enterprise sem preço separado; confirme com o Greptile
+- O Greptile TREX substitui uma pipeline de CI?
+- Não, mantenha sua CI. O TREX identifica quais fluxos de usuário um PR afeta, inicia seu app em um sandbox, usa como um usuário e publica resultados com vídeo. Precisa de um ambiente por repositório e custa 3 créditos por execução além da revisão.
+- Qual detecta melhor erros em vários arquivos?
+- O Greptile é baseado no contexto do repositório inteiro e, no próprio benchmark com 50 PRs de correção, relata 41 erros detectados contra 22 do CodeRabbit. É um teste do fornecedor, o CodeRabbit anunciou desde então um novo mecanismo e o PromptQuorum não testou nenhum dos dois. Rode ambos em PRs com
+- **Use o CodeRabbit se** quer ampla cobertura de plataformas Git, incluindo Azure DevOps. Próximo passo: o teste de 14 dias ou um repo público.
+- **Use o Greptile se** o código tem dependências profundas entre arquivos. Próximo passo: os 50 créditos grátis para ver se ele acha algo que escapou.
+- **Use o Qodo se** precisa de on-premise ou single-tenant com chave própria de LLM. Próximo passo: a demo Enterprise, pois on-prem não está no plano de US$ 30.
+- **Nenhum dos três se** você mescla menos de cinco PRs por semana. Reavalie quando o tempo de revisão virar o gargalo.
+- Os links de produto levam aos sites dos fornecedores. O CodeRabbit tem um programa de afiliados, mas o PromptQuorum não participa e não ganha nada com eles.
+- Preço por revisão, limites de arquivos, preços antigos por assento e teste.
+- https://docs.coderabbit.ai/management/plans
+- Documentação de planos do CodeRabbit
+- Plano Free, limites open source e pagamento por revisão.
+- Plano Starter, preço do crédito, descontos e Enterprise.
+- https://www.greptile.com/docs/account/billing-seats
+- Créditos por nível de revisão e por TREX.
+- https://www.greptile.com/docs/integrations/code-providers
+- Provedores de código do Greptile
+- Quais hosts Git há em cada plano.
+- https://www.greptile.com/docs/security-review/setup
+- Ativar o Greptile Security Review
+- Pode ser ativado sem Code Review.
+- https://www.greptile.com/docs/trex/overview
+- Como funciona o agente de testes e quanto custa.
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (Greptile)
+- Comparativo do fornecedor com os números citados.
+- Preço do Pro Team, créditos, teste e Enterprise.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- Modelos de implantação do Qodo
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- Fim do plugin de IDE do Qodo
+- Aviso de descontinuação e substituto.
+- Programa de afiliados do CodeRabbit (Dub)
+- Confirma US$ 30 por lead.
+- Página Partners do Greptile
+- Confirma que são integrações, não afiliados.
+- [Melhores LLMs locais para revisão de código](/pt/local-llms/best-local-llms-code-review) — revisar com modelo local em vez de bot SaaS
+- [Melhor assistente de código com IA usando LLM local](/pt/local-llms/best-ai-coding-assistant-local-llm) — as ferramentas que escrevem o diff que o bot lê
+- [A stack de desenvolvimento para LLMs locais](/pt/local-llms/local-llm-developer-stack) — onde a revisão entra na cadeia de ferramentas
+- [LLMs locais em fluxos de desenvolvimento](/pt/local-llms/local-llms-for-coding-workflows) — padrões ponta a ponta para times
+- [Conformidade corporativa com LLMs locais](/pt/local-llms/enterprise-compliance-local-llms) — o contexto de compras por tras da questão on-premise
+- CodeRabbit vs Greptile vs Qodo: melhor revisão de código com IA 2026
+- Comparativo de CodeRabbit, Greptile e Qodo como bots de revisão de código com IA: preços por uso, plataformas Git, contexto, auto-hospedagem e programas de afiliados.
+- O que é um bot de revisão de código com IA?
+- É um serviço que se conecta à sua plataforma Git e comenta automaticamente os pull requests, apontando erros, falhas de segurança e desvios de estilo antes de um humano ver o diff. Funciona como app Git ou etapa de CI e publica comentários em linha e um resumo.
+- O CodeRabbit é melhor que o Greptile?
+- O CodeRabbit se encaixa melhor se você precisa de Azure DevOps ou quer revisões grátis em repos públicos. O Greptile se encaixa melhor se os erros surgem entre arquivos, pois revisa com o contexto do repositório inteiro. Nenhum é melhor sempre; teste os dois nos seus PRs.
+- Quanto custa por mês um bot de revisão de código com IA?
+- Depende do volume. O CodeRabbit cobra de novos clientes US$ 1 por revisão Essentials e US$ 3 por Advanced. O Greptile Pro custa US$ 1 por crédito, de 1 a 10 créditos por revisão. O Qodo Pro Team custa US$ 30 ao mês por 2.000 créditos, cerca de 19 revisões, com excedente a US$ 0,015. Assinaturas Code
+- Algum tem plano gratuito?
+- Sim. O Greptile tem um plano Starter com 50 créditos por mês para um desenvolvedor. O CodeRabbit revisa repos públicos de graça, oferece um plano Free limitado com resumos de PR para privados e teste Advanced de 14 dias. O Qodo não tem plano grátis permanente, mas tem teste de 14 dias e um programa 
+- Qual pode rodar on-premise?
+- Os três só no Enterprise. O Qodo oferece single-tenant, on-premise e ambiente isolado com chaves de LLM próprias. O Greptile documenta auto-hospedagem, inclusive isolada, com provedores de LLM próprios. A auto-hospedagem do CodeRabbit é para clientes Enterprise com 500 assentos ou mais.
+- Sim. Qodo é a renomeação da CodiumAI; produtos e integrações existentes foram mantidos sob o novo nome.
+- Nenhum dos três publica taxa de falsos positivos auditada de forma independente. Qualquer percentual preciso encontrado em análises de terceiros deve ser tratado como não verificado até o fornecedor publicar sua metodologia de teste. Rode seu próprio piloto na sua própria base de código: é o único n
+- O CodeRabbit sim, via Dub, com US$ 30 por lead. A página "Partners" do Greptile lista integrações técnicas e não encontramos programa público do Qodo. O PromptQuorum não participa de nenhum; os links desta página não geram receita.
+- Posso usar o Greptile Security Review sem o revisor de código?
+- A documentação de configuração do Greptile diz que não é preciso ativar o Code Review para ativar o Security Review em repositórios do GitHub, mas a organização precisa ter acesso. A página de preços lista revisões de segurança e conformidade no Enterprise sem preço separado; confirme com o Greptile
+- O Greptile TREX substitui uma pipeline de CI?
+- Não, mantenha sua CI. O TREX identifica quais fluxos de usuário um PR afeta, inicia seu app em um sandbox, usa como um usuário e publica resultados com vídeo. Precisa de um ambiente por repositório e custa 3 créditos por execução além da revisão.
+- Qual detecta melhor erros em vários arquivos?
+- O Greptile é baseado no contexto do repositório inteiro e, no próprio benchmark com 50 PRs de correção, relata 41 erros detectados contra 22 do CodeRabbit. É um teste do fornecedor, o CodeRabbit anunciou desde então um novo mecanismo e o PromptQuorum não testou nenhum dos dois. Rode ambos em PRs com
+- Melhores ferramentas de revisão de código com IA 2026
+- Melhor no geral — a partir de US$ 1 por revisão, quatro plataformas Git, repos públicos grátis
+- Melhor contexto entre arquivos — 50 créditos grátis por mês, US$ 1 o crédito
+- Melhor para empresas — on-premise ou single-tenant com BYOK; Pro Team US$ 30/mês
+- CodeRabbitは1レビュー1ドルから、Greptileは1クレジット1ドルで月50無料、Qodoは2,000クレジット30ドル。対応Git基盤、自社運用、料金を比較。
+- **多くのチームにはCodeRabbitをおすすめします。GitHub、GitLab、Bitbucket、Azure DevOpsに接続でき、新規顧客はレビューごとに1ドルから支払い、公開リポジトリは無料でレビューされます。ファイルをまたぐ不具合がすり抜けるならGreptileです。リポジトリ全体の文脈で各プルリクエストをレビューし、1クレジット1ドル、開発者1人には月50クレジットが無料です。企業向けはQodoで、Enterpriseプランではシングルテナント、オンプレミス、隔離環境での導入、自社LLMキー、Gerritに対応します。**
+- **対応基盤の広さならCodeRabbit、リポジトリ全体の文脈ならGreptile、規制環境や隔離環境ならQodoです。** 3つともプルリクエストに自動コメントし、新規のセルフサービス顧客への課金は席数ではなく利用量です。決め手はGit基盤、見逃している不具合の種類、セキュリティ審査がSaaSを認めるかです。
+- **総合:** CodeRabbit — 1レビュー1ドルから、Azure DevOps対応、公開リポジトリ無料
+- **文脈の深さ:** Greptile — リポジトリ全体、1クレジット1ドル、月50クレジット無料
+- **企業向け:** Qodo — オンプレ・隔離環境、BYOK、Gerrit（Enterprise）。Pro Teamは月30ドル
+- **最も安く始める:** Greptileの無料枠、または公開リポジトリでのCodeRabbit
+- **CodeRabbit** — 新規顧客はレビュー課金：Essentialsは1ドル（25ファイルまで）、Advancedは3ドル（50ファイルまで）。公開リポジトリは無料、Advancedはカード不要の14日試用。既存の席課金契約は価格そのままです。
+- **Greptile** — 無料Starterは開発者1人に月50クレジット。Proは1クレジット1ドルで席料なし。Baseレビュー1、Plus 3、Apex 10クレジット、TREX実行はさらに3です。
+- **Qodo** — Pro Teamは月30ドルで2,000クレジット（1件0.015ドル）、約19レビュー分で利用者・リポジトリ数は無制限。カード不要の14日試用。オンプレとBYOKはEnterpriseのみ。
+- 確認できた公開アフィリエイト制度があるのは**CodeRabbit**のみで、Dub経由で1リード30ドルです。Greptileの「Partners」ページは技術連携の一覧で、Qodoの公開アフィリエイト制度は見つかりませんでした。
+- **OSS・スタートアップ向け:** Greptileは条件を満たす非商用OSSに無料、対象の初期スタートアップには6か月間月500クレジットを付与。Qodoはスター200以上の公開GitHubプロジェクト向け、CodeRabbitは公開リポジトリが無料です。
+- **費用は席数ではなく利用量で決まります:** レビュー数、再レビュー、選ぶ深さで見積もってください。
+- 3社とも第三者監査済みの誤検知率は公開していません。他所の具体的な割合は未検証として扱ってください。
+- **3つとも有用なコメントを返します。決め手はGit基盤、不具合の傾向、セキュリティ審査です。** 上から順に読み、当てはまる行で止めてください。
+- **一部のリポジトリがAzure DevOpsにある** → CodeRabbitかQodo。GreptileはAzure DevOpsを対応コードホストに挙げていません。
+- **ファイルをまたぐ不具合が多い** → Greptile。コード全体の文脈でレビューし、数ファイル先の関数を壊す変更を指摘できます。
+- **SaaSがセキュリティ審査を通らない** → Qodo Enterprise（オンプレ・隔離、自社LLMキー、Gerrit）、またはGreptileやCodeRabbitのEnterprise自社運用。
+- **支払う前に試したい** → Greptileの月50無料クレジット、または公開リポジトリのCodeRabbit。
+- **レビュー量が少ない・ばらつく** → 3つとも従量で支払えます。PRの規模で1件あたりの価格を比較してください。
+- Greptile — 無料で開始（50クレジット）
+- Pro Teamは月30ドルで2,000クレジット
+- **全項目で勝つ製品はありません。対応基盤はAzure DevOpsを含むCodeRabbit、文脈はGreptile、導入形態はQodoです。** 料金は各社の公式料金ページで2026年12月13日に確認しました。
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- 3社とも新規セルフサービス顧客は従量課金です。全員が毎日マージするチームは、一部の人だけがマージするチームより高くなります。契約前に1か月分のPRと再レビューを数えてください。
+- **基本レビュー1件の定価はどちらも1ドルなので、決め手は文脈、対応基盤、コメントの多さをどこまで許容できるかです。** Greptile自身の比較では、実際の不具合50件のうちGreptileが41件（82%）、CodeRabbitが22件（44%）を検出したとしています。同ページはMartianのCode Review Benchも引用し、適合率は84.3%対66.8%、再現率は53.0%対55.8%です。\n\nいずれもベンダーが公開した数値です。50件の試験はGreptile独自のもので、順位はエンジン更新のたびに変わります。CodeRabbitは新エンジンがファイル横断の不具合を旧版
+- 同じPRで両方試してください。横断する既知の不具合があるPRと問題のないPRを用意し、有用なコメント、見逃し、費用を数えます。
+- **Azure DevOpsを含む主要4つのGitホストに対応し、レビュー単価が分かりやすいため、標準のおすすめはCodeRabbitです。** Azure DevOpsにリポジトリがあるなら最初の候補です。
+- 1レビュー1ドルから、4つのGit基盤、公開リポジトリ無料
+- CodeRabbitは新規顧客を従量課金に移行しました。1 Carrotは1ドルで、Essentialsレビューは25ファイルごとに1 Carrot、Advancedは50ファイルごとに3 CarrotsでPRのセキュリティレビューも含みます。Enterpriseは個別見積もりです。新しいコミット後の再レビューは再度課金され、IDE・CLIレビューも同じ価格です。既存の席契約は価格そのまま（Essentialsは年払いで開発者あたり月24ドル、月払い30ドル）。公開リポジトリは制限付きで無料、Advancedはカード不要で14日試せます。
+- GitHub、GitLab、Bitbucket、Azure DevOps（自社管理版含む）
+- セキュリティレビューは3ドルのAdvancedが必要
+- 自社運用は500席以上のEnterprise顧客のみ
+- GitHub、GitLab、Bitbucket、Azure DevOpsを1つで扱いたい場合に向きます。小さなコミットを何度も積むチームは再レビュー回数に注意してください。
+- **Greptileは差分だけでなくリポジトリ全体の文脈で各プルリクエストをレビューするため、数ファイル先の関数を壊す変更を見つけられます。**
+- リポジトリ全体の文脈、月50クレジット無料、1クレジット1ドル
+- Greptileの強みはコードベースの文脈で、変更箇所がほかでどう使われているかを確認してからコメントします。無料Starterは開発者1人に月50クレジット、リポジトリ数は無制限です。Proは席料がなく、1ドルのクレジットを前払いして組織で共有します。Baseは1、Plusは3、Apexは10クレジットで、AutoがPRごとに選びます。サンドボックスでアプリを起動し影響する操作を試すTREXは3クレジット追加です。無料プランにCLIレビューはありません。
+- クラウドでGitHub、GitLab、Bitbucket、Cursor Origin。自社運用はEnterprise
+- 自社管理のGitサーバーはEnterpriseが必要
+- Plus、Apex、TREXはBaseより消費がかなり速い
+- Greptile — 無料で開始（50クレジット）
+- モジュール間の依存が深いコードに向きます。Azure DevOpsのリポジトリなら別の製品を選んでください。
+- **製品ではなく調達が障壁ならQodoです。** Enterpriseプランはシングルテナント、オンプレミス、隔離環境での導入、自社LLMキー、Gerritに対応します。
+- オンプレ・専有はEnterprise、Pro Teamは月30ドル
+- Qodo（旧CodiumAI）のPro Teamは月30ドルで2,000クレジット（1件0.015ドル）、同社の目安で約19レビュー、平均で1件約1.55ドルです。席料や利用者・リポジトリ数の上限はなく、超過分は設定した上限まで同じ単価で課金され、未使用分は毎月失効します。試用はカード不要の14日間で、恒久的な無料プランはありません。専有・オンプレ導入、自社LLMキー、GerritはEnterpriseが必要です。QodoのIDEプラグインは廃止され、ローカルレビューはAgentic Toolboxで行います。
+- 自社LLMキーでの専有、オンプレ、隔離導入（Enterprise）
+- オンプレ、BYOK、Gerritは30ドルのプランに含まれない
+- Pro Teamは月30ドルで2,000クレジット
+- コンプライアンスやデータの所在が決め手ならQodoです。オンプレが必須ならEnterpriseのデモを申し込んでください。30ドルのプランには含まれません。
+- 各ツールの実際の費用は？Greptileの料金も比較
+- **3社とも新規顧客は従量課金なので、人数よりレビュー件数で請求が決まります。** 表は、定期的にマージする6人で月約120レビュー、各25ファイル以内、再レビューなしの例です。
+- まず1か月分のマージPRと追加コミットを数えてください。再レビューは再課金されるため、PRごとに修正が多いチームは想定を大きく超えることがあります。
+- CodeRabbitの既存の席課金顧客は価格そのままです（Essentials 6席の年払いで月144ドル）。GreptileのTREX実行は1件3クレジット追加です。
+- **CodeRabbitとQodoはGitHub、GitLab、Bitbucket、Azure DevOpsに対応。GreptileはGitHub、GitLab、Bitbucket、Cursor Originに対応しますが、Azure DevOpsの記載がありません。** 自社管理サーバーでは状況がさらに変わります。
+- **CodeRabbit** — GitHubとGitHub Enterprise Server、GitLab（クラウド・自社管理）、Bitbucket CloudとData Center、Azure DevOps。CLIとIDEのレビューも可能。
+- **Greptile** — クラウドプランはGitHub.com、GitLab.com、Bitbucket Cloud、Cursor Origin（ベータ）。GitHub Enterprise Server、GitLab Self-Managed、Bitbucket Data Center、Gitea、PerforceはEnterprise。
+- **Qodo** — GitHub、GitLab、Bitbucket、Azure DevOps、Gerrit。導入形態の表ではBitbucket CloudとAzure DevOps Cloudにオンプレはありません。
+- **Gerrit** — この3社ではQodoのEnterprise機能としてのみ確認できました。
+- 試験導入の前に、使っている版（クラウドか自社管理か）を公式文書で確認してください。
+- **個人開発者** → Greptileの月50クレジット無料枠、または公開リポジトリでのCodeRabbit無料利用。
+- **費用を抑えたい小規模スタートアップ** → 対象ならGreptileのスタートアップ向けクレジット、Azure DevOpsが必要ならCodeRabbit Essentials。
+- **GitHubとGitLabを併用する中規模チーム** → CodeRabbitかGreptile。同じPRで比較してください。
+- **データ所在の要件がある企業** → Qodo Enterprise（専有かオンプレ、BYOK）。[ローカルLLMの企業コンプライアンス](/ja/local-llms/enterprise-compliance-local-llms)も参照。
+- **モジュール間の依存が深いチーム** → Greptile。差分レビューが見逃す結合の不具合に向いた文脈理解です。
+- 個人データ、認証情報、顧客への言及を含むソースコードは他の処理と同様にGDPRの対象であり、差分を米国ホストのモデルへ送るSaaSボットは、ベンダーの契約条件とインフラに別段の定めがない限り、第44条から第49条にいうEU域外移転にあたります。選定したベンダーとは第28条に基づく処理者契約が必要で、CNILはコードが実際にどこへ行くのかを示せることを求めています。機微な業務データにはローカルAIをという同機関の推奨も同じ方向を指しています。自社鍵を使うQodo Enterpriseのような自社運用やオンプレミスのレビュー環境なら、接続するモデルも同じ境界内で動かす場合に、コードとモデル呼び出し
+- ソースコードがどこへ行き、どのモデルが処理したかを申告できる必要がある市場では、オンプレミスまたはシングルテナント導入を使ってください。そうした制約がない場所では共有型SaaSレビューアーで問題ありません。これは一般的な情報であり、法的助言ではありません。個別の事情は専門家に確認してください。
+- CodeRabbit、Greptile、Qodoの新しいセルフサービスプランは利用量で課金します。月額を見積もる前にマージPR数、追加コミット、規模を数えてください。
+- GreptileのApexは10クレジット（Baseは1）、CodeRabbit AdvancedはEssentialsの3倍です。深い段階は本番ブランチと大きな変更に限りましょう。
+- Azure DevOpsのチームが、CodeRabbitやQodoと同等と考えてGreptileの試用を始めることがあります。公式文書で版を確認してください。
+- CodeRabbitのアフィリエイトページの「2M+ repositories」「75M+ bugs detected」やGreptile自身のベンチマークはベンダー発表です。2～4週間の試験で自社の見逃し率を測ってください。
+- Git基盤に接続し、プルリクエストに自動でコメントするサービスです。人が差分を見る前に、バグ、セキュリティ問題、スタイル違反を指摘します。GitアプリやCIの一工程として動き、行コメントと要約を投稿します。
+- Azure DevOpsが必要、または公開リポジトリを無料でレビューしたいならCodeRabbitが向きます。ファイルをまたぐ不具合が多いなら、リポジトリ全体の文脈でレビューするGreptileが向きます。常にどちらかが上ではないので、自社のPRで両方試してください。
+- 件数次第です。CodeRabbitは新規顧客にEssentialsレビュー1ドル、Advanced 3ドルを課金します。Greptile Proは1クレジット1ドルで1レビュー1～10クレジット。Qodo Pro Teamは月30ドルで2,000クレジット（約19レビュー）、超過は0.015ドルです。既存のCodeRabbit席契約は価格そのままです。
+- あります。Greptileは開発者1人向けに月50クレジットのStarterがあります。CodeRabbitは公開リポジトリが無料で、非公開向けにはPR要約の制限付きFreeプランとAdvancedの14日試用があります。Qodoに恒久無料プランはありませんが、14日試用とスター200以上の公開GitHubプロジェクト向け制度があります。
+- 3つともEnterpriseのみです。Qodoは自社LLMキーでの専有、オンプレ、隔離環境を提供します。Greptileは独自LLM提供元を使う自社運用（隔離環境含む）を文書化しています。CodeRabbitの自社運用は500席以上のEnterprise顧客向けです。
+- 3製品とも独立監査を受けた誤検知率を公表していません。第三者の分析で見かける具体的な数値は、ベンダーが試験方法を公開するまで未検証として扱ってください。代わりに自社のコードベースで自らパイロットを行ってください。自分たちの状況を表す数値はそれだけです。
+- CodeRabbitはDub経由で1リード30ドルです。Greptileの「Partners」ページは技術連携の一覧で、Qodoの公開制度は見つかりませんでした。PromptQuorumはどれにも参加しておらず、このページのリンクから収益はありません。
+- コードレビューなしでGreptile Security Reviewを使えますか？
+- Greptileの設定文書では、GitHubリポジトリでSecurity Reviewを有効にするのにCode Reviewを有効にする必要はないとされていますが、組織に利用権限が必要です。料金ページではセキュリティ・コンプライアンスレビューがEnterprise欄にあり個別価格の表示はないため、Greptileに確認してください。
+- Greptile TREXはCIの代わりになりますか？
+- いいえ、CIは残してください。TREXはPRが影響する利用者の操作を特定し、サンドボックスでアプリを起動して利用者のように操作し、動画付きで結果を投稿します。リポジトリごとに環境が必要で、レビューに加え1回3クレジットです。
+- Greptileはリポジトリ全体の文脈を軸にし、自社の50件の修正PRベンチマークで検出41件、CodeRabbitは22件と発表しています。ベンダー実施の試験で、CodeRabbitはその後新しいレビューエンジンを発表しており、PromptQuorumはどちらも試していません。原因が分かっているPRで両方を試してください。
+- **CodeRabbitを選ぶのは** Azure DevOpsを含む幅広いGit対応がほしい場合。次の一歩は14日試用か公開リポジトリです。
+- **Greptileを選ぶのは** ファイル横断の依存が深い場合。次の一歩は無料50クレジットで見逃しを拾えるか確認することです。
+- **Qodoを選ぶのは** 自社LLMキーのオンプレや専有導入が必要な場合。次の一歩はEnterpriseデモです。オンプレは30ドルのプランに含まれません。
+- **どれも不要なのは** 週5PR未満の場合。レビュー待ち時間がボトルネックになったら再検討してください。
+- 製品リンクは各社の公式サイトに向いています。CodeRabbitにはアフィリエイト制度がありますが、PromptQuorumは参加しておらず収益はありません。
+- レビュー単価、ファイル上限、旧席料金、14日試用。
+- https://docs.coderabbit.ai/management/plans
+- Freeプラン、OSS上限、レビュー課金の仕組み。
+- Starter、クレジット価格、割引、Enterprise。
+- https://www.greptile.com/docs/account/billing-seats
+- https://www.greptile.com/docs/integrations/code-providers
+- https://www.greptile.com/docs/security-review/setup
+- Greptile Security Reviewの設定
+- https://www.greptile.com/docs/trex/overview
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit（Greptile）
+- Pro Teamの価格、クレジット、試用、Enterprise。
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- AIコードレビューボットのCodeRabbit、Greptile、Qodoを比較。従量課金の料金、対応Gitプラットフォーム、文脈の深さ、自社運用、アフィリエイト制度。
+- Git基盤に接続し、プルリクエストに自動でコメントするサービスです。人が差分を見る前に、バグ、セキュリティ問題、スタイル違反を指摘します。GitアプリやCIの一工程として動き、行コメントと要約を投稿します。
+- Azure DevOpsが必要、または公開リポジトリを無料でレビューしたいならCodeRabbitが向きます。ファイルをまたぐ不具合が多いなら、リポジトリ全体の文脈でレビューするGreptileが向きます。常にどちらかが上ではないので、自社のPRで両方試してください。
+- 件数次第です。CodeRabbitは新規顧客にEssentialsレビュー1ドル、Advanced 3ドルを課金します。Greptile Proは1クレジット1ドルで1レビュー1～10クレジット。Qodo Pro Teamは月30ドルで2,000クレジット（約19レビュー）、超過は0.015ドルです。既存のCodeRabbit席契約は価格そのままです。
+- あります。Greptileは開発者1人向けに月50クレジットのStarterがあります。CodeRabbitは公開リポジトリが無料で、非公開向けにはPR要約の制限付きFreeプランとAdvancedの14日試用があります。Qodoに恒久無料プランはありませんが、14日試用とスター200以上の公開GitHubプロジェクト向け制度があります。
+- 3つともEnterpriseのみです。Qodoは自社LLMキーでの専有、オンプレ、隔離環境を提供します。Greptileは独自LLM提供元を使う自社運用（隔離環境含む）を文書化しています。CodeRabbitの自社運用は500席以上のEnterprise顧客向けです。
+- 3製品とも独立監査を受けた誤検知率を公表していません。第三者の分析で見かける具体的な数値は、ベンダーが試験方法を公開するまで未検証として扱ってください。代わりに自社のコードベースで自らパイロットを行ってください。自分たちの状況を表す数値はそれだけです。
+- CodeRabbitはDub経由で1リード30ドルです。Greptileの「Partners」ページは技術連携の一覧で、Qodoの公開制度は見つかりませんでした。PromptQuorumはどれにも参加しておらず、このページのリンクから収益はありません。
+- コードレビューなしでGreptile Security Reviewを使えますか？
+- Greptileの設定文書では、GitHubリポジトリでSecurity Reviewを有効にするのにCode Reviewを有効にする必要はないとされていますが、組織に利用権限が必要です。料金ページではセキュリティ・コンプライアンスレビューがEnterprise欄にあり個別価格の表示はないため、Greptileに確認してください。
+- Greptile TREXはCIの代わりになりますか？
+- いいえ、CIは残してください。TREXはPRが影響する利用者の操作を特定し、サンドボックスでアプリを起動して利用者のように操作し、動画付きで結果を投稿します。リポジトリごとに環境が必要で、レビューに加え1回3クレジットです。
+- Greptileはリポジトリ全体の文脈を軸にし、自社の50件の修正PRベンチマークで検出41件、CodeRabbitは22件と発表しています。ベンダー実施の試験で、CodeRabbitはその後新しいレビューエンジンを発表しており、PromptQuorumはどちらも試していません。原因が分かっているPRで両方を試してください。
+- 総合 — 1レビュー1ドルから、4つのGit基盤、公開リポジトリ無料
+- ファイル横断の文脈 — 月50クレジット無料、1クレジット1ドル
+- 企業向け — BYOKのオンプレ・専有、Pro Teamは月30ドル
+- CodeRabbit 每次审查 1 美元起，Greptile 每个额度 1 美元、每月赠 50 个，Qodo 30 美元含 2,000 额度。对比 Git 平台、自托管与价格。
+- **对大多数团队，我们推荐 CodeRabbit：支持 GitHub、GitLab、Bitbucket 和 Azure DevOps，新客户按次付费、每次审查 1 美元起，公开仓库免费审查。如果跨文件的缺陷总是漏网，选 Greptile：结合整个仓库的上下文审查每个拉取请求，每个额度 1 美元，单个开发者每月有 50 个免费额度。企业选 Qodo：Enterprise 套餐支持单租户、本地或隔离部署、自带 LLM 密钥以及 Gerrit。**
+- **要平台覆盖广选 CodeRabbit，要全仓库上下文选 Greptile，受监管或隔离环境选 Qodo。** 三者都会自动评论拉取请求，对新的自助客户都按用量而非席位计费。关键在于你的 Git 平台、漏掉的缺陷类型，以及安全审查是否接受 SaaS 供应商。
+- **综合首选：** CodeRabbit — 每次审查 1 美元起，支持 Azure DevOps，公开仓库免费
+- **上下文最佳：** Greptile — 全仓库上下文，1 额度 1 美元，每月 50 个免费额度
+- **企业首选：** Qodo — 本地或隔离部署、BYOK、Gerrit（Enterprise）；Pro Team 每月 30 美元
+- **最省钱的起步：** Greptile 免费层，或在公开仓库上用 CodeRabbit
+- **每周少于 5 个 PR 的团队** 三个都不必用
+- Greptile 与 CodeRabbit 正面对比
+- **CodeRabbit** — 新客户按次付费：Essentials 每次 1 美元（最多 25 个文件），Advanced 3 美元（最多 50 个）。公开仓库免费，Advanced 可免卡试用 14 天。现有席位订阅价格不变。
+- **Greptile** — 免费 Starter 层为单个开发者每月 50 个额度；Pro 每额度 1 美元，无席位费。Base 审查 1 个额度，Plus 3 个，Apex 10 个，TREX 运行另加 3 个。
+- **Qodo** — Pro Team 每月 30 美元含 2,000 额度（每个 0.015 美元），约 19 次审查，不限用户和仓库；免卡试用 14 天。本地部署与 BYOK 仅限 Enterprise。
+- 我们能核实的公开联盟计划只有 **CodeRabbit**：经 Dub，每条线索 30 美元。Greptile 的 "Partners" 页面是技术集成清单，未找到 Qodo 的公开联盟计划。
+- **开源与初创优惠：** Greptile 对符合条件的非商业开源项目免费，并给合格的早期初创公司连续 6 个月每月 500 额度；Qodo 支持 200 星以上的公开 GitHub 项目；CodeRabbit 在公开仓库上免费。
+- **成本现在取决于用量而非席位：** 按审查次数、复审次数和所选深度做预算。
+- 三家都没有公布经独立审计的误报率。其他地方看到的具体百分比应视为未经核实。
+- **三者都能给出有用的评论，决定因素是 Git 平台、缺陷类型和安全审查。** 按顺序往下看，停在第一条符合你情况的。
+- **部分仓库在 Azure DevOps** → CodeRabbit 或 Qodo。Greptile 的代码平台列表中没有 Azure DevOps。
+- **漏掉的缺陷是跨文件破坏** → Greptile。它结合整个代码库审查，能指出破坏了几个文件之外函数的改动。
+- **安全审查不接受 SaaS** → Qodo Enterprise（本地或隔离部署、自带 LLM 密钥、Gerrit），或 Greptile、CodeRabbit 的 Enterprise 自托管。
+- **想先免费试用** → Greptile 每月 50 个免费额度，或在公开仓库上用 CodeRabbit。
+- **审查量少或不均匀** → 三者都可按用量付费；按你的 PR 规模比较单次价格。
+- Pro Team 每月 30 美元含 2,000 额度
+- **没有哪款样样占优：CodeRabbit 胜在平台覆盖（含 Azure DevOps），Greptile 胜在仓库上下文，Qodo 胜在部署方式。** 价格已于 2026 年 12 月 13 日在各家官方价格页核实。
+- GitHub、GitLab、Bitbucket、Azure DevOps
+- GitHub、GitLab、Bitbucket、Cursor Origin
+- 三家对新的自助客户都按用量计费：人人每天合并的团队比只有少数人合并的团队花得多。签约前先统计一个月的 PR 和复审次数。
+- Greptile 与 CodeRabbit 正面对比
+- **基础审查的标价相同，都是 1 美元，因此取决于上下文、平台以及团队能容忍多少评论噪音。** Greptile 自家的对比称，在 50 个真实缺陷中 Greptile 检出 41 个（82%），CodeRabbit 检出 22 个（44%）。同一页面还引用了 Martian 的 Code Review Bench：精确率 84.3% 对 66.8%，召回率 53.0% 对 55.8%。\n\n这些都是厂商发布的数字：50 个 PR 的测试由 Greptile 自行完成，排名也会随引擎更新而变化。CodeRabbit 称其新审查引擎比上一版多发现 70% 的跨文件缺陷。PromptQuorum
+- 用相同的 PR 试两款：一个含已知跨文件缺陷，一个干净。统计有用评论、漏检缺陷和费用。
+- **CodeRabbit 覆盖含 Azure DevOps 在内的四大 Git 平台，按次价格也容易算，因此是默认推荐。** 仓库在 Azure DevOps 上的，通常先试它。
+- 每次审查 1 美元起，四大 Git 平台，公开仓库免费
+- CodeRabbit 已让新客户转为按用量计费：1 个 Carrot 等于 1 美元，Essentials 审查每 25 个文件收 1 个 Carrot，Advanced 每 50 个文件收 3 个并包含 PR 安全审查，Enterprise 另议。新提交后的复审会再次计费，IDE 与 CLI 审查价格相同。现有席位订阅价格不变（Essentials 按年付每开发者每月 24 美元，按月 30 美元）。公开仓库可免费审查（有限额），Advanced 可免卡试用 14 天。
+- 支持 GitHub、GitLab、Bitbucket、Azure DevOps，含自管版本
+- 自托管仅限 500 席以上的 Enterprise 客户
+- 需要一个工具覆盖 GitHub、GitLab、Bitbucket 和 Azure DevOps 时选它。团队常在打开的 PR 上推小提交的，要留意复审次数。
+- **Greptile 结合整个仓库的上下文审查每个拉取请求，而不只看差异，因此能发现破坏几个文件之外函数的改动。**
+- 全仓库上下文，每月 50 个免费额度，1 美元一个
+- Greptile 的卖点是代码库上下文：评论前先看改动代码在别处如何被使用。免费 Starter 层给单个开发者每月 50 个额度、仓库数不限。Pro 无席位费，额度每个 1 美元，预付并由组织共享。Base 审查 1 个额度，Plus 3 个，Apex 10 个，Auto 按 PR 自动选档。TREX 在沙箱中运行你的应用并测试受影响的流程，另加 3 个额度。免费套餐不含 CLI 审查。
+- 云套餐支持 GitHub、GitLab、Bitbucket、Cursor Origin；Enterprise 可自托管
+- Plus、Apex、TREX 比 Base 消耗快得多
+- 代码库模块间依赖深时选它。仓库在 Azure DevOps 上请选别的工具。
+- **当障碍在采购而不在产品时，应考虑 Qodo。** Enterprise 套餐提供单租户、本地或隔离部署、自带 LLM 密钥和 Gerrit 支持。
+- Enterprise 支持本地或单租户；Pro Team 每月 30 美元
+- Qodo（原 CodiumAI）的 Pro Team 每月 30 美元含 2,000 额度（每个 0.015 美元），官方估计约 19 次审查，平均每次约 1.55 美元。无席位费、不限用户和仓库；超额按同一单价收费，可设置上限，未用额度每月清零。试用 14 天、无需信用卡，没有永久免费套餐。单租户或本地部署、自带密钥和 Gerrit 需要 Enterprise。Qodo 的 IDE 插件已停用，本地审查改用 Agentic Toolbox。
+- 自带 LLM 密钥的单租户、本地或隔离部署（Enterprise）
+- 支持 GitHub、GitLab、Bitbucket、Azure DevOps 和 Gerrit
+- 本地部署、BYOK、Gerrit 不在 30 美元套餐内
+- Pro Team 每月 30 美元含 2,000 额度
+- 合规或数据驻留是决定因素时选 Qodo。如果必须本地部署，请预约 Enterprise 演示，30 美元套餐不包含。
+- **三家对新客户都按用量计费，账单更取决于审查次数而非团队人数。** 下表按一个场景计算：6 名经常合并的工程师，每月约 120 次审查，每次不超过 25 个文件且无复审。
+- 先统计一个月合并的 PR 和后续提交。复审会再次收费，每个 PR 多次修改的团队花费可能远超预期。
+- CodeRabbit 现有席位客户价格不变（6 个 Essentials 席位按年付为每月 144 美元）。Greptile 的 TREX 每次另加 3 个额度。
+- **CodeRabbit 与 Qodo 支持 GitHub、GitLab、Bitbucket 和 Azure DevOps；Greptile 支持 GitHub、GitLab、Bitbucket 和 Cursor Origin，但未列出 Azure DevOps。** 自管服务器情况又有不同。
+- **CodeRabbit** — GitHub 与 GitHub Enterprise Server、GitLab（云端与自管）、Bitbucket Cloud 与 Data Center、Azure DevOps；另有 CLI 和 IDE 审查。
+- **Greptile** — 云套餐支持 GitHub.com、GitLab.com、Bitbucket Cloud、Cursor Origin（测试版）；GitHub Enterprise Server、GitLab Self-Managed、Bitbucket Data Center、Gitea 与 Perforce 需 Enterprise。
+- **Qodo** — GitHub、GitLab、Bitbucket、Azure DevOps 和 Gerrit；其部署表显示 Bitbucket Cloud 与 Azure DevOps Cloud 没有本地部署。
+- **Gerrit** — 三家中我们只在 Qodo 找到，属于 Enterprise 功能。
+- 试点前请在官方文档核对你使用的版本（云端或自管）。
+- **独立开发者** → Greptile 每月 50 额度的免费层，或在公开仓库上免费用 CodeRabbit。
+- **预算有限的小型初创** → 符合条件时用 Greptile 的初创额度；需要 Azure DevOps 时用 CodeRabbit Essentials。
+- **同时用 GitHub 和 GitLab 的中型团队** → CodeRabbit 或 Greptile，在相同的 PR 上对比。
+- **有数据驻留要求的企业** → Qodo Enterprise，单租户或本地部署加 BYOK。另见[本地 LLM 企业合规](/zh/local-llms/enterprise-compliance-local-llms)。
+- **模块依赖很深的团队** → Greptile。全仓库上下文专门针对只看差异会漏掉的集成缺陷。
+- 包含个人数据、凭据或客户信息的源代码与其他处理活动一样受 GDPR 约束，而把差异发送到美国托管模型的 SaaS 机器人，除非供应商条款与基础设施另有说明，否则构成第 44 至 49 条意义上的欧盟境外传输。你需要与所选供应商签订第 28 条下的处理者协议，法国数据保护机构 CNIL 期望你能说明代码实际去了哪里；其关于敏感业务数据宜用本地 AI 的建议也指向同一方向。使用自有密钥的 Qodo Enterprise 等自托管或本地部署方案，只要所接模型也部署在同一边界内，就可以让代码和模型调用不出该边界。
+- 在任何你必须说明源代码去向以及由哪个模型处理的市场，都应采用本地或单租户部署。在不存在此类限制的地方，共享式 SaaS 审查者完全够用。以上为一般信息，不构成法律建议；请就具体情况咨询数据保护专业人士。
+- CodeRabbit、Greptile、Qodo 的新自助套餐按用量计费。估算月费前先统计合并 PR、后续提交和 PR 规模。
+- Greptile Apex 审查 10 个额度，Base 只要 1 个；CodeRabbit Advanced 是 Essentials 的三倍。把深度档留给生产分支和大改动。
+- 用 Azure DevOps 的团队有时以为 Greptile 与 CodeRabbit、Qodo 能力一致就开始试用。请先在官方文档核对版本。
+- CodeRabbit 联盟页面上的 "2M+ repositories"、"75M+ bugs detected" 以及 Greptile 自家基准都是厂商数据。做两到四周试点，测量自己的漏检率。
+- 它是连接到 Git 平台、自动评论拉取请求的服务，在人工查看差异前指出缺陷、安全问题和风格违规。它以 Git 应用或 CI 步骤运行，发布行内评论和摘要。
+- CodeRabbit 比 Greptile 好吗？
+- 需要 Azure DevOps 或想免费审查公开仓库时，CodeRabbit 更合适。缺陷来自跨文件破坏时，Greptile 更合适，因为它结合整个仓库审查。没有绝对更好的，请用自己的 PR 两个都试。
+- 取决于审查量。CodeRabbit 对新客户每次 Essentials 审查收 1 美元、Advanced 3 美元。Greptile Pro 每额度 1 美元，每次审查 1 到 10 个额度。Qodo Pro Team 每月 30 美元含 2,000 额度，约 19 次审查，超额每额度 0.015 美元。CodeRabbit 现有席位订阅价格不变。
+- 有。Greptile 有 Starter 层，单个开发者每月 50 个额度。CodeRabbit 免费审查公开仓库，为私有仓库提供有限额、含 PR 摘要的 Free 套餐以及 14 天 Advanced 试用。Qodo 没有永久免费套餐，但有 14 天试用和面向 200 星以上公开 GitHub 项目的计划。
+- 三者都只在 Enterprise 提供。Qodo 支持单租户、本地和隔离部署并可自带 LLM 密钥。Greptile 文档介绍了可用自定义 LLM 提供商的自托管（含隔离环境）。CodeRabbit 的自托管面向 500 席以上的 Enterprise 客户。
+- 三者均未公布经独立审计的误报率。在第三方分析中看到的任何精确百分比，在厂商公布测试方法之前都应视为未经核实。更好的做法是在你自己的代码库上做试点：那是唯一能描述你自身情况的数字。
+- CodeRabbit 有，经 Dub，每条线索 30 美元。Greptile 的 "Partners" 页面是技术集成清单，未找到 Qodo 的公开计划。PromptQuorum 未参与任何一个，本页链接不带来收入。
+- 不用代码审查，能单独使用 Greptile Security Review 吗？
+- Greptile 的设置文档称，为 GitHub 仓库开启 Security Review 无需开启 Code Review，但组织需要拥有访问权限。价格页把安全与合规审查列在 Enterprise 下且未单独标价，请向 Greptile 确认权限和费用。
+- Greptile TREX 能取代 CI 流水线吗？
+- 不能，请保留 CI。TREX 找出 PR 影响的用户流程，在沙箱中启动应用，像用户一样操作，并附视频发布结果。每个仓库需要配置环境，每次运行在审查费用外另收 3 个额度。
+- Greptile 以全仓库上下文为核心，其自家 50 个修复 PR 的基准称检出 41 个，CodeRabbit 为 22 个。这是厂商自测，CodeRabbit 之后发布了新的审查引擎，PromptQuorum 两者都未测试。请用已知缺陷的 PR 各跑一遍。
+- **选 CodeRabbit：** 需要包含 Azure DevOps 的广泛 Git 支持。下一步：开始 14 天试用，或接入一个公开仓库。
+- **选 Greptile：** 代码有深层跨文件依赖。下一步：用 50 个免费额度看它能否发现你漏掉的问题。
+- **选 Qodo：** 需要自带密钥的本地或单租户部署。下一步：预约 Enterprise 演示，30 美元套餐不含本地部署。
+- **三个都不用：** 每周少于 5 个 PR。等审查周期成为瓶颈时再评估。
+- 产品链接指向各厂商官网。CodeRabbit 有联盟计划，但 PromptQuorum 未参与，这些链接不带来任何收入。
+- https://docs.coderabbit.ai/management/plans
+- Starter 层、额度价格、折扣与 Enterprise 功能。
+- https://www.greptile.com/docs/account/billing-seats
+- https://www.greptile.com/docs/integrations/code-providers
+- https://www.greptile.com/docs/security-review/setup
+- 开启 Greptile Security Review
+- https://www.greptile.com/docs/trex/overview
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit（Greptile）
+- Pro Team 价格、额度、试用与 Enterprise。
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- 对比 AI 代码审查机器人 CodeRabbit、Greptile 与 Qodo：按用量计费、Git 平台支持、上下文深度、自托管与联盟计划。
+- 它是连接到 Git 平台、自动评论拉取请求的服务，在人工查看差异前指出缺陷、安全问题和风格违规。它以 Git 应用或 CI 步骤运行，发布行内评论和摘要。
+- CodeRabbit 比 Greptile 好吗？
+- 需要 Azure DevOps 或想免费审查公开仓库时，CodeRabbit 更合适。缺陷来自跨文件破坏时，Greptile 更合适，因为它结合整个仓库审查。没有绝对更好的，请用自己的 PR 两个都试。
+- 取决于审查量。CodeRabbit 对新客户每次 Essentials 审查收 1 美元、Advanced 3 美元。Greptile Pro 每额度 1 美元，每次审查 1 到 10 个额度。Qodo Pro Team 每月 30 美元含 2,000 额度，约 19 次审查，超额每额度 0.015 美元。CodeRabbit 现有席位订阅价格不变。
+- 有。Greptile 有 Starter 层，单个开发者每月 50 个额度。CodeRabbit 免费审查公开仓库，为私有仓库提供有限额、含 PR 摘要的 Free 套餐以及 14 天 Advanced 试用。Qodo 没有永久免费套餐，但有 14 天试用和面向 200 星以上公开 GitHub 项目的计划。
+- 三者都只在 Enterprise 提供。Qodo 支持单租户、本地和隔离部署并可自带 LLM 密钥。Greptile 文档介绍了可用自定义 LLM 提供商的自托管（含隔离环境）。CodeRabbit 的自托管面向 500 席以上的 Enterprise 客户。
+- 三者均未公布经独立审计的误报率。在第三方分析中看到的任何精确百分比，在厂商公布测试方法之前都应视为未经核实。更好的做法是在你自己的代码库上做试点：那是唯一能描述你自身情况的数字。
+- CodeRabbit 有，经 Dub，每条线索 30 美元。Greptile 的 "Partners" 页面是技术集成清单，未找到 Qodo 的公开计划。PromptQuorum 未参与任何一个，本页链接不带来收入。
+- 不用代码审查，能单独使用 Greptile Security Review 吗？
+- Greptile 的设置文档称，为 GitHub 仓库开启 Security Review 无需开启 Code Review，但组织需要拥有访问权限。价格页把安全与合规审查列在 Enterprise 下且未单独标价，请向 Greptile 确认权限和费用。
+- Greptile TREX 能取代 CI 流水线吗？
+- 不能，请保留 CI。TREX 找出 PR 影响的用户流程，在沙箱中启动应用，像用户一样操作，并附视频发布结果。每个仓库需要配置环境，每次运行在审查费用外另收 3 个额度。
+- Greptile 以全仓库上下文为核心，其自家 50 个修复 PR 的基准称检出 41 个，CodeRabbit 为 22 个。这是厂商自测，CodeRabbit 之后发布了新的审查引擎，PromptQuorum 两者都未测试。请用已知缺陷的 PR 各跑一遍。
+- 综合首选 — 每次审查 1 美元起，四大 Git 平台，公开仓库免费
+- 跨文件上下文最佳 — 每月 50 免费额度，每额度 1 美元
+- 企业首选 — 带 BYOK 的本地或单租户部署；Pro Team 每月 30 美元
+- CodeRabbit من دولار للمراجعة، وGreptile دولار للرصيد مع 50 مجانًا شهريًا، وQodo بـ30 دولارًا لـ2,000 رصيد. منصات Git والاستضافة والأسعار.
+- **نرشّح CodeRabbit لمعظم الفرق: يتصل بـGitHub وGitLab وBitbucket وAzure DevOps، ويدفع العملاء الجدد لكل مراجعة ابتداءً من دولار واحد، وتُراجَع المستودعات العامة مجانًا. وإذا كانت الأخطاء العابرة للملفات تفلت، فالخيار Greptile: يراجع كل طلب سحب بسياق المستودع كله، بدولار للرصيد مع 50 رصيدًا مجانيًا ش
+- **اختر CodeRabbit لتغطية المنصات، وGreptile لسياق المستودع كله، وQodo للبيئات المنظَّمة أو المعزولة.** الثلاثة يعلّقون آليًا على طلبات السحب ويحاسبون عملاء الخدمة الذاتية الجدد حسب الاستخدام لا حسب المقعد. الفيصل هو منصة Git ونوع الأخطاء التي تفلت وقبول مراجعة الأمان لمورّد SaaS.
+- **الأفضل عمومًا:** CodeRabbit — من دولار للمراجعة، يشمل Azure DevOps، مجاني للمستودعات العامة
+- **أفضل سياق:** Greptile — المستودع كله، دولار للرصيد، 50 رصيدًا مجانيًا شهريًا
+- **للمؤسسات:** Qodo — محلي أو معزول وBYOK وGerrit (Enterprise)؛ وPro Team بـ30 دولارًا شهريًا
+- **أرخص بداية:** خطة Greptile المجانية أو CodeRabbit على مستودع عام
+- **لا حاجة لأي منها** إذا دمج فريقك أقل من 5 طلبات سحب أسبوعيًا
+- Greptile مقابل CodeRabbit: مواجهة مباشرة
+- **CodeRabbit** — العملاء الجدد يدفعون لكل مراجعة: Essentials بدولار (حتى 25 ملفًا) وAdvanced بـ3 دولارات (حتى 50). مراجعات مجانية للمستودعات العامة وتجربة Advanced 14 يومًا دون بطاقة. اشتراكات المقاعد الحالية تحتفظ بأسعارها.
+- **Greptile** — خطة Starter مجانية بـ50 رصيدًا شهريًا لمطوّر واحد؛ وPro بدولار للرصيد دون رسوم مقاعد. مراجعة Base برصيد، وPlus بـ3، وApex بـ10، وكل تشغيل TREX يضيف 3.
+- **Qodo** — Pro Team بـ30 دولارًا شهريًا لـ2,000 رصيد (0.015 دولار للرصيد)، نحو 19 مراجعة، دون حد للمستخدمين أو المستودعات؛ تجربة 14 يومًا دون بطاقة. المحلي وBYOK في Enterprise فقط.
+- برنامج الإحالة العام الوحيد الذي تحققنا منه هو لدى **CodeRabbit**: 30 دولارًا لكل عميل محتمل عبر Dub. صفحة "Partners" لدى Greptile قائمة تكاملات تقنية، ولم نجد برنامج إحالة عامًا لدى Qodo.
+- **عروض المصادر المفتوحة والشركات الناشئة:** Greptile مجاني للمشاريع المفتوحة غير التجارية المؤهلة ويمنح الشركات الناشئة المؤهلة 500 رصيد شهريًا لمدة 6 أشهر؛ وQodo يدعم مشاريع GitHub العامة بأكثر من 200 نجمة؛ وCodeRabbit مجاني للمستودعات العامة.
+- **التكلفة الآن رهن الاستخدام لا المقاعد:** قدّر الميزانية بعدد المراجعات وإعادة المراجعة والعمق المختار.
+- لا ينشر أي من الثلاثة معدل إنذارات كاذبة مدققًا بشكل مستقل. عامل أي نسبة محددة في مكان آخر على أنها غير موثّقة.
+- **الثلاثة ينشرون تعليقات مفيدة؛ والفيصل هو منصة Git ونوع أخطائك ومراجعة الأمان.** اقرأ القائمة وتوقف عند أول سطر يصفك.
+- **بعض المستودعات على Azure DevOps** ← CodeRabbit أو Qodo. لا يذكر Greptile منصة Azure DevOps ضمن مزودي الكود.
+- **أخطاؤك الفالتة تكسر أشياء بين الملفات** ← Greptile. يراجع بسياق قاعدة الكود كلها ويمكنه التنبيه إلى تغيير يكسر دالة على بعد عدة ملفات.
+- **مراجعة الأمان ترفض SaaS** ← Qodo Enterprise (محلي أو معزول ومفاتيح LLM خاصة وGerrit) أو الاستضافة الذاتية لدى Greptile وCodeRabbit في Enterprise.
+- **تريد التجربة قبل الدفع** ← 50 رصيدًا مجانيًا شهريًا من Greptile أو CodeRabbit على مستودع عام.
+- **حجم المراجعات قليل أو متفاوت** ← الثلاثة يمكن الدفع لها حسب الاستخدام؛ قارن سعر المراجعة حسب حجم طلبات السحب لديك.
+- من دولار للمراجعة؛ مجاني للمستودعات العامة
+- CodeRabbit — تجربة مجانية
+- 50 رصيدًا مجانيًا شهريًا؛ Pro بدولار للرصيد
+- Pro Team بـ30 دولارًا شهريًا لـ2,000 رصيد
+- **لا تتفوق أداة في كل شيء: CodeRabbit في تغطية المنصات مع Azure DevOps، وGreptile في سياق المستودع، وQodo في خيارات النشر.** تم التحقق من الأسعار في صفحات التسعير الرسمية في 13 ديسمبر 2026.
+- منصات واسعة تشمل Azure DevOps
+- سياق الملفات المتعددة والمستودع كله
+- النشر المحلي للمؤسسات وBYOK
+- دولار للمراجعة (Essentials)
+- 50 رصيدًا مجانًا؛ Pro بدولار للرصيد
+- 30 دولارًا شهريًا لـ2,000 رصيد
+- مستودعات عامة؛ خطة Free؛ تجربة 14 يومًا
+- تجربة 14 يومًا دون بطاقة؛ برنامج OSS
+- GitHub وGitLab وBitbucket وAzure DevOps
+- GitHub وGitLab وBitbucket وCursor Origin
+- مستودعات مرتبطة (5-20 لكل مراجعة)
+- مراجعة متعددة الوكلاء عبر المستودعات
+- Enterprise، 500 مقعد فأكثر
+- Enterprise (تشمل المعزولة)
+- Enterprise: مستأجر واحد أو محلي وBYOK
+- نعم — Dub، 30 دولارًا للعميل المحتمل
+- الثلاثة يحاسبون عملاء الخدمة الذاتية الجدد حسب الاستخدام: الفريق الذي يدمج الجميع فيه يوميًا يدفع أكثر. احصِ طلبات السحب وإعادة المراجعة لشهر قبل الالتزام.
+- Greptile مقابل CodeRabbit: مواجهة مباشرة
+- **السعر المعلن للمراجعة الأساسية واحد، دولار، فيبقى الفيصل في السياق والمنصات ومقدار ضجيج التعليقات الذي يحتمله فريقك.** تقول مقارنة Greptile نفسها إنه اكتشف 41 من 50 خطأً حقيقيًا (82%) مقابل 22 (44%) لـCodeRabbit. وتستشهد الصفحة نفسها بمعيار Code Review Bench من Martian: الدقة 84.3% مقابل 66.8%، وا
+- Advanced بـ3 دولارات (حتى 50)
+- Plus بـ3 أو Apex بـ10 أرصدة
+- Enterprise، 500 مقعد فأكثر
+- جرّب الأداتين على طلبات السحب نفسها: واحد به خطأ معروف عابر للملفات وآخر نظيف. احسب التعليقات المفيدة والأخطاء الفائتة والتكلفة.
+- **CodeRabbit هو التوصية الافتراضية لأنه يغطي منصات Git الأربع الكبرى ومنها Azure DevOps، وسعر المراجعة سهل الفهم.** إذا كانت لديك مستودعات على Azure DevOps فهو عادةً أول ما يُجرَّب.
+- CodeRabbit — الأفضل عمومًا
+- من دولار للمراجعة، أربع منصات Git، مجاني للمستودعات العامة
+- نقل CodeRabbit العملاء الجدد إلى التسعير حسب الاستخدام: وحدة Carrot تساوي دولارًا، ومراجعة Essentials تكلّف Carrot لكل 25 ملفًا، ومراجعة Advanced تكلّف 3 لكل 50 ملفًا وتشمل مراجعة أمان طلب السحب. أما Enterprise فبسعر خاص. إعادة المراجعة بعد التزام جديد تُحتسب مجددًا، ومراجعات IDE وCLI بالسعر نفسه. ا
+- GitHub وGitLab وBitbucket وAzure DevOps، بما فيها النسخ المدارة ذاتيًا
+- مراجعات مجانية للمستودعات العامة وتجربة 14 يومًا دون بطاقة
+- لا رسوم مقاعد ولا حدود معدل عند الدفع لكل مراجعة
+- مراجعات CLI وIDE إلى جانب بوت طلبات السحب
+- إعادة المراجعة وطلبات السحب الكبيرة تستهلك وحدات إضافية
+- مراجعة الأمان تتطلب Advanced بـ3 دولارات
+- الاستضافة الذاتية لعملاء Enterprise بـ500 مقعد فأكثر فقط
+- من دولار للمراجعة؛ مجاني للمستودعات العامة
+- CodeRabbit — تجربة مجانية
+- استخدم CodeRabbit إذا أردت أداة واحدة لـGitHub وGitLab وBitbucket وAzure DevOps. راقب عدد إعادة المراجعة إذا كان فريقك يدفع التزامات صغيرة كثيرة إلى طلبات مفتوحة.
+- **يراجع Greptile كل طلب سحب بسياق المستودع كله لا الفرق وحده، فيكتشف تغييرًا يكسر دالة على بعد عدة ملفات.**
+- Greptile — أفضل سياق عبر الملفات
+- سياق المستودع كله، 50 رصيدًا مجانيًا شهريًا، دولار للرصيد
+- ميزة Greptile هي سياق قاعدة الكود: يتحقق من استخدام الكود المعدَّل في أماكن أخرى قبل التعليق. خطة Starter المجانية تمنح مطوّرًا واحدًا 50 رصيدًا شهريًا ومستودعات غير محدودة. وPro دون رسوم مقاعد: الرصيد بدولار، مدفوع مسبقًا ومشترك بين المؤسسة. مراجعة Base برصيد وPlus بـ3 وApex بـ10، ويختار Auto المست
+- سياق المستودع كله في كل مستويات المراجعة
+- خطة مجانية بـ50 رصيدًا شهريًا ومستودعات غير محدودة
+- GitHub وGitLab وBitbucket وCursor Origin سحابيًا؛ والاستضافة الذاتية في Enterprise
+- خوادم Git المدارة ذاتيًا تتطلب Enterprise
+- مستويات Plus وApex وTREX تستهلك الأرصدة أسرع بكثير من Base
+- 50 رصيدًا مجانيًا شهريًا؛ Pro بدولار للرصيد
+- استخدم Greptile إذا كانت في الكود تبعيات عميقة بين الوحدات. وإذا كانت مستودعاتك على Azure DevOps فاختر أداة أخرى.
+- **رشّح Qodo عندما يكون العائق إجراءات الشراء لا المنتج.** خطة Enterprise تقدّم نشرًا بمستأجر واحد أو محليًا أو معزولًا ومفاتيح LLM خاصة ودعم Gerrit.
+- Qodo — الأفضل للفرق المنظَّمة والمعزولة
+- محلي أو مستأجر واحد في Enterprise؛ Pro Team بـ30 دولارًا شهريًا
+- يبيع Qodo (سابقًا CodiumAI) خطة Pro Team بـ30 دولارًا شهريًا لـ2,000 رصيد بسعر 0.015 دولار، ويقدّرها بنحو 19 مراجعة، أي نحو 1.55 دولار للمراجعة في المتوسط. لا رسوم مقاعد ولا حد للمستخدمين أو المستودعات؛ والتجاوز بالسعر نفسه حتى سقف تحدده، والأرصدة غير المستخدمة تنتهي كل شهر. التجربة 14 يومًا دون بطا
+- مستأجر واحد أو محلي أو معزول بمفاتيح LLM خاصة (Enterprise)
+- مستخدمون ومستودعات بلا حدود في Pro Team
+- التجاوز بالسعر نفسه مع سقف للإنفاق
+- الأرصدة غير المستخدمة تنتهي آخر الشهر
+- المحلي وBYOK وGerrit خارج خطة 30 دولارًا
+- Pro Team بـ30 دولارًا شهريًا لـ2,000 رصيد
+- استخدم Qodo إذا كان الامتثال أو إقامة البيانات هو الفيصل. وإذا كان النشر المحلي شرطًا فاحجز عرض Enterprise لأن خطة 30 دولارًا لا تشمله.
+- **الثلاثة يحاسبون العملاء الجدد حسب الاستخدام، فعدد المراجعات يحدد الفاتورة أكثر من حجم الفريق.** يحسب الجدول حالة: ستة مهندسين يدمجون بانتظام، نحو 120 مراجعة شهريًا بحد 25 ملفًا ودون إعادة مراجعة.
+- نحو 186 دولارًا (بمتوسط 1.55)
+- العمق عبر Auto أو لكل مستودع
+- التجاوز 0.015 دولار للرصيد
+- احصِ طلبات السحب المدمجة والالتزامات اللاحقة لشهر أولًا. إعادة المراجعة تُحتسب مجددًا، فقد ينفق الفريق كثير التعديل أكثر من المتوقع بكثير.
+- عملاء مقاعد CodeRabbit الحاليون يحتفظون بأسعارهم (ستة مقاعد Essentials سنويًا: 144 دولارًا شهريًا). ويضيف كل تشغيل TREX من Greptile 3 أرصدة.
+- **يغطي CodeRabbit وQodo منصات GitHub وGitLab وBitbucket وAzure DevOps؛ ويغطي Greptile منصات GitHub وGitLab وBitbucket وCursor Origin دون ذكر Azure DevOps.** وتتغير الصورة مع الخوادم المدارة ذاتيًا.
+- **CodeRabbit** — GitHub وGitHub Enterprise Server وGitLab (سحابي ومدار ذاتيًا) وBitbucket Cloud وData Center وAzure DevOps؛ مع مراجعات CLI وIDE.
+- **Greptile** — GitHub.com وGitLab.com وBitbucket Cloud وCursor Origin (تجريبي) سحابيًا؛ أما GitHub Enterprise Server وGitLab Self-Managed وBitbucket Data Center وGitea وPerforce فتتطلب Enterprise.
+- **Qodo** — GitHub وGitLab وBitbucket وAzure DevOps وGerrit؛ ولا يُظهر جدول النشر خيارًا محليًا لـBitbucket Cloud أو Azure DevOps Cloud.
+- **Gerrit** — من بين الثلاثة وجدناه لدى Qodo فقط، كميزة Enterprise.
+- تحقق من نسختك (سحابية أو مدارة ذاتيًا) في الوثائق الرسمية قبل أي تجربة.
+- **مطوّر منفرد** ← خطة Greptile المجانية بـ50 رصيدًا شهريًا، أو CodeRabbit مجانًا على مستودع عام.
+- **شركة ناشئة صغيرة بميزانية محدودة** ← Greptile برصيد الشركات الناشئة إن تأهلت، أو CodeRabbit Essentials إن احتجت Azure DevOps.
+- **فريق متوسط على GitHub وGitLab** ← CodeRabbit أو Greptile؛ قارنهما على طلبات السحب نفسها.
+- **مؤسسة بمتطلبات إقامة البيانات** ← Qodo Enterprise بمستأجر واحد أو محليًا مع BYOK. راجع أيضًا [امتثال المؤسسات مع نماذج LLM المحلية](/ar/local-llms/enterprise-compliance-local-llms).
+- **فريق بتبعيات عميقة بين الوحدات** ← Greptile. سياق المستودع مصمم لأخطاء التكامل التي تفوت مراجعة الفرق وحده.
+- الشفرة المصدرية التي تتضمن بيانات شخصية أو بيانات اعتماد أو إشارات إلى عملاء تخضع للائحة العامة لحماية البيانات شأنها شأن أي معالجة أخرى، والروبوت السحابي الذي يرسل الفروق إلى نموذج مستضاف في الولايات المتحدة يشكّل نقلًا خارج الاتحاد بمفهوم المواد من 44 إلى 49، ما لم تنص شروط المورّد وبنيته التحتية 
+- استخدم نشرًا محليًا أو أحادي المستأجر في أي سوق تحتاج فيه إلى إثبات أين ذهبت شفرتك المصدرية وأي نموذج عالجها. أما المراجع السحابي المشترك فيفي بالغرض حيث لا تنطبق قيود كهذه. هذه معلومات عامة وليست استشارة قانونية؛ راجع حالتك مع مختص في حماية البيانات.
+- وضع الميزانية حسب المقعد والدفع حسب المراجعة
+- خطط الخدمة الذاتية الجديدة لدى CodeRabbit وGreptile وQodo تقيس الاستخدام. احصِ طلبات السحب المدمجة والالتزامات اللاحقة والحجم قبل تقدير الفاتورة.
+- اختيار أعمق مستوى لكل طلب سحب
+- مراجعة Apex لدى Greptile بـ10 أرصدة مقابل رصيد لـBase، وCodeRabbit Advanced بثلاثة أضعاف Essentials. اترك العمق لفروع الإنتاج والتغييرات الكبيرة.
+- إهمال التحقق من منصة Git قبل التجربة
+- تبدأ فرق Azure DevOps أحيانًا تجربة Greptile بافتراض التكافؤ مع CodeRabbit وQodo. تحقق من نسختك في وثائق المورّد أولًا.
+- اعتبار أرقام الاكتشاف مدققة
+- عبارتا "2M+ repositories" و"75M+ bugs detected" في صفحة الإحالة لدى CodeRabbit ومعيار Greptile الخاص أرقام مورّدين. أجرِ تجربة من أسبوعين إلى أربعة وقِس أخطاءك الفالتة.
+- ما هو بوت مراجعة الكود بالذكاء الاصطناعي؟
+- خدمة تتصل بمنصة Git وتعلّق آليًا على طلبات السحب، فتشير إلى الأخطاء ومشاكل الأمان ومخالفات الأسلوب قبل أن ينظر إنسان إلى الفرق. تعمل كتطبيق Git أو خطوة CI وتنشر تعليقات سطرية وملخصًا.
+- CodeRabbit أنسب إن احتجت Azure DevOps أو مراجعة مجانية للمستودعات العامة. وGreptile أنسب إن كانت أخطاؤك تظهر بين الملفات لأنه يراجع بسياق المستودع كله. لا أفضلية مطلقة؛ جرّبهما على طلباتك.
+- كم يكلف بوت مراجعة الكود شهريًا؟
+- يعتمد على الحجم. يحاسب CodeRabbit العملاء الجدد بدولار لمراجعة Essentials و3 لمراجعة Advanced. وGreptile Pro بدولار للرصيد و1 إلى 10 أرصدة للمراجعة. وQodo Pro Team بـ30 دولارًا شهريًا لـ2,000 رصيد، نحو 19 مراجعة، والتجاوز 0.015 دولار. اشتراكات مقاعد CodeRabbit الحالية تحتفظ بأسعارها.
+- نعم. لدى Greptile خطة Starter بـ50 رصيدًا شهريًا لمطوّر واحد. ويراجع CodeRabbit المستودعات العامة مجانًا، وله خطة Free محدودة بملخصات طلبات السحب للمستودعات الخاصة وتجربة Advanced 14 يومًا. ولا خطة دائمة مجانية لدى Qodo، لكن له تجربة 14 يومًا وبرنامج لمشاريع GitHub العامة بأكثر من 200 نجمة.
+- أيها يعمل محليًا داخل المؤسسة؟
+- الثلاثة في Enterprise فقط. يقدم Qodo مستأجرًا واحدًا ونشرًا محليًا ومعزولًا بمفاتيح LLM خاصة. ويوثّق Greptile استضافة ذاتية، ومنها المعزولة، بمزودي LLM من اختيارك. والاستضافة الذاتية لدى CodeRabbit لعملاء Enterprise بـ500 مقعد فأكثر.
+- لا تنشر أي من الأدوات الثلاث معدل إيجابيات كاذبة خضع لتدقيق مستقل. وأي نسبة دقيقة تجدها في تحليل طرف ثالث ينبغي التعامل معها على أنها غير موثقة إلى أن ينشر المورّد منهجية اختباره. والأجدى تشغيل تجربتك الخاصة على قاعدة الكود لديك: فهذا هو الرقم الوحيد الذي يصف حالتك.
+- هل لدى أي منها برنامج إحالة؟
+- لدى CodeRabbit برنامج عبر Dub بـ30 دولارًا للعميل المحتمل. صفحة "Partners" لدى Greptile قائمة تكاملات تقنية، ولم نجد برنامجًا عامًا لدى Qodo. PromptQuorum غير مشترك في أي منها، وروابط هذه الصفحة لا تدرّ دخلًا.
+- هل يمكن استخدام Greptile Security Review دون مراجع الكود؟
+- تذكر وثائق إعداد Greptile أنه لا يلزم تفعيل Code Review لتفعيل Security Review على مستودعات GitHub، لكن المؤسسة تحتاج إلى صلاحية الوصول. وتضع صفحة التسعير مراجعات الأمان والامتثال ضمن Enterprise دون سعر منفصل، فتأكد من Greptile.
+- هل يغني Greptile TREX عن خط CI؟
+- لا، أبقِ على CI. يحدد TREX مسارات المستخدم التي يمسها طلب السحب، ويشغّل تطبيقك في بيئة معزولة ويستخدمه كمستخدم وينشر النتائج مع فيديو. يحتاج بيئة لكل مستودع ويكلف 3 أرصدة لكل تشغيل إضافة إلى المراجعة.
+- أيهما أفضل في اكتشاف الأخطاء عبر عدة ملفات؟
+- يقوم Greptile على سياق المستودع كله، ويذكر معياره الخاص على 50 طلب سحب لإصلاح أخطاء أنه اكتشف 41 مقابل 22 لـCodeRabbit. إنه اختبار يجريه المورّد، وقد أعلن CodeRabbit منذ ذلك محرك مراجعة جديدًا، ولم يختبر PromptQuorum أيًا منهما. جرّبهما على طلبات سحب بأخطاء معروفة.
+- **استخدم CodeRabbit إذا** أردت تغطية واسعة لمنصات Git تشمل Azure DevOps. الخطوة التالية: تجربة 14 يومًا أو مستودع عام.
+- **استخدم Greptile إذا** كانت في الكود تبعيات عميقة بين الملفات. الخطوة التالية: الأرصدة المجانية الخمسون لترى هل يلتقط ما فاتك.
+- **استخدم Qodo إذا** احتجت نشرًا محليًا أو بمستأجر واحد بمفتاحك. الخطوة التالية: عرض Enterprise، فالمحلي ليس ضمن خطة 30 دولارًا.
+- **لا حاجة لأي منها إذا** دمجت أقل من خمسة طلبات سحب أسبوعيًا. أعد النظر حين يصبح زمن المراجعة هو العائق.
+- روابط المنتجات تقود إلى مواقع المورّدين. لدى CodeRabbit برنامج إحالة، لكن PromptQuorum غير مشترك فيه ولا يكسب شيئًا من هذه الروابط.
+- سعر المراجعة وحدود الملفات وأسعار المقاعد القديمة والتجربة.
+- https://docs.coderabbit.ai/management/plans
+- خطة Free وحدود المصادر المفتوحة والدفع لكل مراجعة.
+- خطة Starter وسعر الرصيد والخصومات ومزايا Enterprise.
+- https://www.greptile.com/docs/account/billing-seats
+- أرصدة كل مستوى مراجعة وTREX.
+- https://www.greptile.com/docs/integrations/code-providers
+- منصات Git المتاحة في كل خطة.
+- https://www.greptile.com/docs/security-review/setup
+- تفعيل Greptile Security Review
+- يمكن تفعيلها دون Code Review.
+- https://www.greptile.com/docs/trex/overview
+- طريقة عمل وكيل الاختبار وتكلفته.
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (من Greptile)
+- مقارنة المورّد بالأرقام المذكورة.
+- سعر Pro Team والأرصدة والتجربة وEnterprise.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- خيارات النشر حسب مزود Git.
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- إيقاف إضافة Qodo لبيئات التطوير
+- برنامج إحالة CodeRabbit (عبر Dub)
+- يؤكد 30 دولارًا للعميل المحتمل.
+- تؤكد أنها تكاملات لا برنامج إحالة.
+- مقارنة CodeRabbit وGreptile وQodo كأدوات مراجعة كود بالذكاء الاصطناعي: التسعير حسب الاستخدام ومنصات Git وعمق السياق والاستضافة الذاتية وبرامج الإحالة.
+- ما هو بوت مراجعة الكود بالذكاء الاصطناعي؟
+- خدمة تتصل بمنصة Git وتعلّق آليًا على طلبات السحب، فتشير إلى الأخطاء ومشاكل الأمان ومخالفات الأسلوب قبل أن ينظر إنسان إلى الفرق. تعمل كتطبيق Git أو خطوة CI وتنشر تعليقات سطرية وملخصًا.
+- CodeRabbit أنسب إن احتجت Azure DevOps أو مراجعة مجانية للمستودعات العامة. وGreptile أنسب إن كانت أخطاؤك تظهر بين الملفات لأنه يراجع بسياق المستودع كله. لا أفضلية مطلقة؛ جرّبهما على طلباتك.
+- كم يكلف بوت مراجعة الكود شهريًا؟
+- يعتمد على الحجم. يحاسب CodeRabbit العملاء الجدد بدولار لمراجعة Essentials و3 لمراجعة Advanced. وGreptile Pro بدولار للرصيد و1 إلى 10 أرصدة للمراجعة. وQodo Pro Team بـ30 دولارًا شهريًا لـ2,000 رصيد، نحو 19 مراجعة، والتجاوز 0.015 دولار. اشتراكات مقاعد CodeRabbit الحالية تحتفظ بأسعارها.
+- نعم. لدى Greptile خطة Starter بـ50 رصيدًا شهريًا لمطوّر واحد. ويراجع CodeRabbit المستودعات العامة مجانًا، وله خطة Free محدودة بملخصات طلبات السحب للمستودعات الخاصة وتجربة Advanced 14 يومًا. ولا خطة دائمة مجانية لدى Qodo، لكن له تجربة 14 يومًا وبرنامج لمشاريع GitHub العامة بأكثر من 200 نجمة.
+- أيها يعمل محليًا داخل المؤسسة؟
+- الثلاثة في Enterprise فقط. يقدم Qodo مستأجرًا واحدًا ونشرًا محليًا ومعزولًا بمفاتيح LLM خاصة. ويوثّق Greptile استضافة ذاتية، ومنها المعزولة، بمزودي LLM من اختيارك. والاستضافة الذاتية لدى CodeRabbit لعملاء Enterprise بـ500 مقعد فأكثر.
+- لا تنشر أي من الأدوات الثلاث معدل إيجابيات كاذبة خضع لتدقيق مستقل. وأي نسبة دقيقة تجدها في تحليل طرف ثالث ينبغي التعامل معها على أنها غير موثقة إلى أن ينشر المورّد منهجية اختباره. والأجدى تشغيل تجربتك الخاصة على قاعدة الكود لديك: فهذا هو الرقم الوحيد الذي يصف حالتك.
+- هل لدى أي منها برنامج إحالة؟
+- لدى CodeRabbit برنامج عبر Dub بـ30 دولارًا للعميل المحتمل. صفحة "Partners" لدى Greptile قائمة تكاملات تقنية، ولم نجد برنامجًا عامًا لدى Qodo. PromptQuorum غير مشترك في أي منها، وروابط هذه الصفحة لا تدرّ دخلًا.
+- هل يمكن استخدام Greptile Security Review دون مراجع الكود؟
+- تذكر وثائق إعداد Greptile أنه لا يلزم تفعيل Code Review لتفعيل Security Review على مستودعات GitHub، لكن المؤسسة تحتاج إلى صلاحية الوصول. وتضع صفحة التسعير مراجعات الأمان والامتثال ضمن Enterprise دون سعر منفصل، فتأكد من Greptile.
+- هل يغني Greptile TREX عن خط CI؟
+- لا، أبقِ على CI. يحدد TREX مسارات المستخدم التي يمسها طلب السحب، ويشغّل تطبيقك في بيئة معزولة ويستخدمه كمستخدم وينشر النتائج مع فيديو. يحتاج بيئة لكل مستودع ويكلف 3 أرصدة لكل تشغيل إضافة إلى المراجعة.
+- أيهما أفضل في اكتشاف الأخطاء عبر عدة ملفات؟
+- يقوم Greptile على سياق المستودع كله، ويذكر معياره الخاص على 50 طلب سحب لإصلاح أخطاء أنه اكتشف 41 مقابل 22 لـCodeRabbit. إنه اختبار يجريه المورّد، وقد أعلن CodeRabbit منذ ذلك محرك مراجعة جديدًا، ولم يختبر PromptQuorum أيًا منهما. جرّبهما على طلبات سحب بأخطاء معروفة.
+- أفضل أدوات مراجعة الكود بالذكاء الاصطناعي 2026
+- الأفضل عمومًا — من دولار للمراجعة، أربع منصات Git، مجاني للمستودعات العامة
+- أفضل سياق عبر الملفات — 50 رصيدًا مجانيًا شهريًا، دولار للرصيد
+- الأفضل للمؤسسات — محلي أو مستأجر واحد مع BYOK؛ Pro Team بـ30 دولارًا شهريًا
+- CodeRabbit은 리뷰당 1달러부터, Greptile은 크레딧당 1달러에 월 50개 무료, Qodo는 2,000크레딧 30달러입니다. Git 플랫폼과 가격 비교.
+- **대부분의 팀에는 CodeRabbit을 추천합니다. GitHub, GitLab, Bitbucket, Azure DevOps에 연결되고, 신규 고객은 리뷰당 1달러부터 지불하며 공개 저장소는 무료로 리뷰됩니다. 파일 간 오류가 계속 빠져나간다면 Greptile입니다. 저장소 전체 컨텍스트로 각 풀 리퀘스트를 리뷰하며 크레딧당 1달러, 개발자 1명에게 월 50크레딧을 무료로 제공합니다. 기업용은 Qodo로, Enterprise 플랜에서 싱글 테넌트·온프레미스·격리 배포, 자체 LLM 키, Gerrit을 지원합니다.**
+- **플랫폼 범위는 CodeRabbit, 저장소 전체 컨텍스트는 Greptile, 규제·격리 환경은 Qodo를 선택하십시오.** 세 도구 모두 풀 리퀘스트에 자동 댓글을 달고, 신규 셀프서비스 고객에게 좌석이 아닌 사용량으로 과금합니다. Git 플랫폼, 놓치는 오류 유형, 보안 심사의 SaaS 허용 여부가 결정 요소입니다.
+- **종합 1순위:** CodeRabbit — 리뷰당 1달러부터, Azure DevOps 지원, 공개 저장소 무료
+- **컨텍스트 최고:** Greptile — 저장소 전체, 크레딧당 1달러, 월 50크레딧 무료
+- **기업용:** Qodo — 온프레미스·격리 배포, BYOK, Gerrit(Enterprise); Pro Team 월 30달러
+- **가장 저렴한 시작:** Greptile 무료 등급 또는 공개 저장소의 CodeRabbit
+- **주당 PR 5개 미만** 팀은 세 도구 모두 불필요
+- Greptile과 CodeRabbit 직접 비교
+- **CodeRabbit** — 신규 고객은 리뷰당 과금: Essentials 1달러(파일 25개까지), Advanced 3달러(50개까지). 공개 저장소는 무료, Advanced는 카드 없이 14일 체험. 기존 좌석 구독 가격은 유지됩니다.
+- **Greptile** — 무료 Starter는 개발자 1명에게 월 50크레딧; Pro는 좌석 요금 없이 크레딧당 1달러. Base 리뷰 1, Plus 3, Apex 10크레딧, TREX 실행은 3 추가.
+- **Qodo** — Pro Team 월 30달러에 2,000크레딧(개당 0.015달러), 약 19회 리뷰, 사용자·저장소 무제한; 카드 없이 14일 체험. 온프레미스와 BYOK는 Enterprise 전용.
+- 확인 가능한 공개 제휴 프로그램은 **CodeRabbit**뿐이며 Dub을 통해 리드당 30달러입니다. Greptile의 "Partners" 페이지는 기술 연동 목록이고, Qodo의 공개 제휴 프로그램은 찾지 못했습니다.
+- **오픈소스·스타트업 혜택:** Greptile은 자격을 갖춘 비상업 오픈소스에 무료이며 대상 초기 스타트업에 6개월간 월 500크레딧을 제공합니다. Qodo는 별 200개 이상의 공개 GitHub 프로젝트를, CodeRabbit은 공개 저장소를 무료로 지원합니다.
+- **비용은 좌석이 아니라 사용량으로 결정됩니다:** 리뷰 수, 재리뷰, 선택한 깊이로 예산을 세우십시오.
+- 세 곳 모두 독립 감사를 받은 오탐률을 공개하지 않습니다. 다른 곳의 구체적 수치는 미검증으로 보십시오.
+- **세 도구 모두 유용한 댓글을 답니다. 결정은 Git 플랫폼, 오류 유형, 보안 심사에 달려 있습니다.** 위에서부터 읽고 처음 해당하는 줄에서 멈추십시오.
+- **일부 저장소가 Azure DevOps에 있음** → CodeRabbit 또는 Qodo. Greptile은 코드 제공자 목록에 Azure DevOps가 없습니다.
+- **놓치는 오류가 파일 간 파손** → Greptile. 전체 코드 컨텍스트로 리뷰해 몇 파일 떨어진 함수를 깨는 변경을 지적할 수 있습니다.
+- **보안 심사가 SaaS를 거부** → Qodo Enterprise(온프레미스·격리, 자체 LLM 키, Gerrit) 또는 Greptile·CodeRabbit의 Enterprise 자체 호스팅.
+- **결제 전에 시험** → Greptile 월 50무료 크레딧 또는 공개 저장소의 CodeRabbit.
+- **리뷰량이 적거나 들쭉날쭉** → 세 도구 모두 사용량 결제가 가능합니다. PR 크기 기준 리뷰당 가격을 비교하십시오.
+- Pro Team 월 30달러, 2,000크레딧
+- **모든 항목에서 이기는 도구는 없습니다. 플랫폼 범위(Azure DevOps 포함)는 CodeRabbit, 저장소 컨텍스트는 Greptile, 배포 방식은 Qodo가 강합니다.** 가격은 2026년 12월 13일 각 공식 가격 페이지에서 확인했습니다.
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Enterprise: 싱글 테넌트, 온프레미스, BYOK
+- 세 곳 모두 신규 셀프서비스 고객에게 사용량으로 과금합니다. 모두가 매일 머지하는 팀은 일부만 머지하는 팀보다 더 냅니다. 계약 전 한 달 치 PR과 재리뷰를 세어 보십시오.
+- Greptile과 CodeRabbit 직접 비교
+- **기본 리뷰 1회의 정가는 둘 다 1달러이므로 컨텍스트, 플랫폼, 댓글 소음 허용 범위가 결정 요소입니다.** Greptile 자체 비교는 실제 버그 50건 중 Greptile이 41건(82%), CodeRabbit이 22건(44%)을 찾았다고 합니다. 같은 페이지가 인용한 Martian의 Code Review Bench는 정밀도 84.3% 대 66.8%, 재현율 53.0% 대 55.8%입니다.\n\n모두 벤더가 공개한 수치입니다. PR 50건 시험은 Greptile 자체 시험이며 순위는 엔진이 바뀔 때마다 달라집니다. CodeR
+- 같은 PR로 둘 다 시험하십시오. 알려진 파일 간 버그 PR 하나와 깨끗한 PR 하나에서 유용한 댓글, 놓친 버그, 비용을 세십시오.
+- **CodeRabbit은 Azure DevOps를 포함한 4대 Git 호스트를 지원하고 리뷰당 가격이 이해하기 쉬워 기본 추천입니다.** Azure DevOps에 저장소가 있다면 보통 가장 먼저 시험합니다.
+- 리뷰당 1달러부터, 4개 Git 플랫폼, 공개 저장소 무료
+- CodeRabbit은 신규 고객을 사용량 기반 요금으로 전환했습니다. 1 Carrot은 1달러이며 Essentials 리뷰는 파일 25개당 1 Carrot, Advanced 리뷰는 50개당 3 Carrot이고 PR 보안 리뷰를 포함합니다. Enterprise는 별도 견적입니다. 새 커밋 후 재리뷰는 다시 과금되며 IDE·CLI 리뷰도 같은 가격입니다. 기존 좌석 구독은 가격이 유지됩니다(Essentials 연간 결제 시 개발자당 월 24달러, 월간 30달러). 공개 저장소는 제한 내 무료이며 Advanced는 카드 없이 14일 체험
+- GitHub, GitLab, Bitbucket, Azure DevOps(자체 관리 버전 포함)
+- 공개 저장소 무료 리뷰, 카드 없는 14일 체험
+- 유료 리뷰 과금에는 좌석 요금·속도 제한 없음
+- 재리뷰와 대형 PR은 Carrot이 추가 소모
+- 자체 호스팅은 500석 이상 Enterprise 고객만
+- GitHub, GitLab, Bitbucket, Azure DevOps를 하나로 처리하려면 CodeRabbit을 쓰십시오. 열린 PR에 작은 커밋을 자주 올리는 팀은 재리뷰 횟수를 살피십시오.
+- **Greptile은 diff만이 아니라 저장소 전체 컨텍스트로 각 풀 리퀘스트를 리뷰해, 몇 파일 떨어진 함수를 깨는 변경을 찾아냅니다.**
+- 저장소 전체 컨텍스트, 월 50크레딧 무료, 크레딧당 1달러
+- Greptile의 강점은 코드베이스 컨텍스트로, 변경 코드가 다른 곳에서 어떻게 쓰이는지 확인한 뒤 댓글을 답니다. 무료 Starter는 개발자 1명에게 월 50크레딧과 무제한 저장소를 제공합니다. Pro는 좌석 요금이 없고 크레딧(1달러)을 선불로 조직이 공유합니다. Base는 1, Plus는 3, Apex는 10크레딧이며 Auto가 PR별로 선택합니다. 샌드박스에서 앱을 실행해 영향받는 흐름을 시험하는 TREX는 3크레딧이 추가됩니다. 무료 플랜에는 CLI 리뷰가 없습니다.
+- 클라우드에서 GitHub, GitLab, Bitbucket, Cursor Origin; 자체 호스팅은 Enterprise
+- 자체 관리 Git 서버는 Enterprise 필요
+- Plus, Apex, TREX는 Base보다 크레딧 소모가 훨씬 빠름
+- 모듈 간 의존이 깊은 코드라면 Greptile을 쓰십시오. 저장소가 Azure DevOps에 있다면 다른 도구를 고르십시오.
+- **제품이 아니라 구매 절차가 걸림돌이라면 Qodo를 후보에 올리십시오.** Enterprise 플랜은 싱글 테넌트, 온프레미스, 격리 배포, 자체 LLM 키, Gerrit을 지원합니다.
+- Enterprise에서 온프레미스·싱글 테넌트; Pro Team 월 30달러
+- Qodo(이전 CodiumAI)의 Pro Team은 월 30달러에 2,000크레딧(개당 0.015달러)이며 자체 추산 약 19회 리뷰, 리뷰당 평균 약 1.55달러입니다. 좌석 요금과 사용자·저장소 제한이 없고, 초과분은 설정한 한도까지 같은 단가로 과금되며 미사용 크레딧은 매월 소멸합니다. 카드 없는 14일 체험이 있고 영구 무료 플랜은 없습니다. 싱글 테넌트·온프레미스, 자체 키, Gerrit은 Enterprise가 필요합니다. Qodo IDE 플러그인은 종료되었고 로컬 리뷰는 Agentic Toolbox를 사용합니다.
+- 자체 LLM 키로 싱글 테넌트·온프레미스·격리 배포(Enterprise)
+- 온프레미스, BYOK, Gerrit은 30달러 플랜에 미포함
+- Pro Team 월 30달러, 2,000크레딧
+- 규정 준수나 데이터 상주가 결정 요소라면 Qodo를 쓰십시오. 온프레미스가 필수라면 Enterprise 데모를 신청하십시오. 30달러 플랜에는 없습니다.
+- 실제 비용은 얼마입니까? CodeRabbit(코드래빗) 가격 비교
+- **세 곳 모두 신규 고객에게 사용량으로 과금하므로 인원보다 리뷰 수가 청구액을 좌우합니다.** 표는 정기적으로 머지하는 엔지니어 6명, 월 약 120회 리뷰(파일 25개 이내, 재리뷰 없음) 사례입니다.
+- 먼저 한 달간의 머지 PR과 후속 커밋을 세십시오. 재리뷰는 다시 과금되어 PR마다 수정이 많은 팀은 예상을 크게 넘을 수 있습니다.
+- 기존 CodeRabbit 좌석 고객은 가격이 유지됩니다(Essentials 6석 연간 결제 시 월 144달러). Greptile TREX 실행은 1회 3크레딧이 추가됩니다.
+- **CodeRabbit과 Qodo는 GitHub, GitLab, Bitbucket, Azure DevOps를 지원합니다. Greptile은 GitHub, GitLab, Bitbucket, Cursor Origin을 지원하지만 Azure DevOps는 없습니다.** 자체 관리 서버에서는 또 달라집니다.
+- **CodeRabbit** — GitHub·GitHub Enterprise Server, GitLab(클라우드·자체 관리), Bitbucket Cloud·Data Center, Azure DevOps; CLI·IDE 리뷰도 지원.
+- **Greptile** — 클라우드 플랜은 GitHub.com, GitLab.com, Bitbucket Cloud, Cursor Origin(베타); GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea, Perforce는 Enterprise.
+- **Qodo** — GitHub, GitLab, Bitbucket, Azure DevOps, Gerrit; 배포 표에 따르면 Bitbucket Cloud와 Azure DevOps Cloud는 온프레미스가 없습니다.
+- **Gerrit** — 세 곳 중 Qodo에서만 Enterprise 기능으로 확인했습니다.
+- 파일럿 전에 사용하는 버전(클라우드·자체 관리)을 공식 문서에서 확인하십시오.
+- **1인 개발자** → Greptile 월 50크레딧 무료 등급 또는 공개 저장소의 CodeRabbit 무료 이용.
+- **비용에 민감한 소규모 스타트업** → 자격이 되면 Greptile 스타트업 크레딧, Azure DevOps가 필요하면 CodeRabbit Essentials.
+- **GitHub·GitLab을 함께 쓰는 중간 규모 팀** → CodeRabbit 또는 Greptile; 같은 PR로 비교하십시오.
+- **데이터 상주 요건이 있는 기업** → Qodo Enterprise, 싱글 테넌트 또는 BYOK 온프레미스. [로컬 LLM 기업 규정 준수](/ko/local-llms/enterprise-compliance-local-llms)도 참고하십시오.
+- **모듈 간 의존이 깊은 팀** → Greptile. diff 전용 리뷰가 놓치는 통합 오류에 맞춘 컨텍스트입니다.
+- 개인정보, 자격 증명, 고객 관련 내용을 담은 소스 코드는 다른 처리와 마찬가지로 GDPR의 적용을 받으며, diff를 미국에 호스팅된 모델로 보내는 SaaS 봇은 벤더의 약관과 인프라에 별도 명시가 없는 한 제44조부터 제49조가 말하는 역외 이전에 해당합니다. 선택한 벤더와 제28조에 따른 처리자 계약이 필요하고, 프랑스 데이터보호 기관 CNIL은 코드가 실제로 어디로 가는지 설명할 수 있기를 기대합니다. 민감한 업무 데이터에는 로컬 AI를 권하는 이 기관의 권고도 같은 방향을 가리킵니다. 자체 키를 쓰는 Qodo Enterpr
+- 소스 코드가 어디로 갔고 어떤 모델이 처리했는지 밝혀야 하는 시장이라면 온프레미스 또는 싱글 테넌트 배포를 쓰세요. 그런 제약이 없는 곳에서는 공유형 SaaS 리뷰어로 충분합니다. 이는 일반 정보이며 법률 자문이 아닙니다. 개별 상황은 개인정보 보호 전문가에게 확인하십시오.
+- CodeRabbit, Greptile, Qodo의 신규 셀프서비스 플랜은 사용량을 과금합니다. 월 비용 추정 전에 머지 PR, 후속 커밋, PR 크기를 세십시오.
+- Greptile Apex는 10크레딧(Base는 1), CodeRabbit Advanced는 Essentials의 3배입니다. 심층 등급은 운영 브랜치와 큰 변경에만 쓰십시오.
+- Azure DevOps 팀이 CodeRabbit·Qodo와 동일하다고 가정하고 Greptile 체험을 시작하기도 합니다. 공식 문서에서 버전을 확인하십시오.
+- CodeRabbit 제휴 페이지의 "2M+ repositories", "75M+ bugs detected"와 Greptile 자체 벤치마크는 벤더 수치입니다. 2~4주 파일럿으로 자사 누락률을 측정하십시오.
+- Git 플랫폼에 연결해 풀 리퀘스트에 자동으로 댓글을 다는 서비스입니다. 사람이 diff를 보기 전에 버그, 보안 문제, 스타일 위반을 표시합니다. Git 앱이나 CI 단계로 실행되며 인라인 댓글과 요약을 게시합니다.
+- CodeRabbit이 Greptile보다 낫습니까?
+- Azure DevOps가 필요하거나 공개 저장소를 무료로 리뷰하려면 CodeRabbit이 맞습니다. 파일 간 파손이 문제라면 저장소 전체 컨텍스트로 리뷰하는 Greptile이 맞습니다. 항상 우월한 쪽은 없으니 자체 PR로 둘 다 시험하십시오.
+- 리뷰량에 따라 다릅니다. CodeRabbit은 신규 고객에게 Essentials 리뷰 1달러, Advanced 3달러를 과금합니다. Greptile Pro는 크레딧당 1달러, 리뷰당 1~10크레딧입니다. Qodo Pro Team은 월 30달러에 2,000크레딧(약 19회), 초과는 0.015달러입니다. 기존 CodeRabbit 좌석 구독 가격은 유지됩니다.
+- CodeRabbit 무료 플랜 등 무료 옵션이 있습니까?
+- 있습니다. Greptile은 개발자 1명에게 월 50크레딧의 Starter를 제공합니다. CodeRabbit은 공개 저장소를 무료로 리뷰하고, 비공개용으로 PR 요약이 있는 제한된 Free 플랜과 14일 Advanced 체험을 제공합니다. Qodo는 영구 무료 플랜이 없지만 14일 체험과 별 200개 이상 공개 GitHub 프로젝트 프로그램이 있습니다.
+- 온프레미스로 실행할 수 있는 것은 무엇입니까?
+- 세 곳 모두 Enterprise에서만 가능합니다. Qodo는 자체 LLM 키로 싱글 테넌트, 온프레미스, 격리 환경을 제공합니다. Greptile은 자체 LLM 제공자를 쓰는 자체 호스팅(격리 환경 포함)을 문서화합니다. CodeRabbit 자체 호스팅은 500석 이상 Enterprise 고객용입니다.
+- 세 제품 모두 독립 감사를 거친 오탐률을 공개하지 않습니다. 제3자 분석에서 본 구체적인 수치는 벤더가 시험 방법론을 공개하기 전까지 검증되지 않은 것으로 취급해야 합니다. 그보다 자신의 코드베이스에서 직접 파일럿을 돌리세요. 여러분의 상황을 설명하는 숫자는 그것뿐입니다.
+- CodeRabbit은 Dub을 통해 리드당 30달러입니다. Greptile의 "Partners" 페이지는 기술 연동 목록이고 Qodo의 공개 프로그램은 찾지 못했습니다. PromptQuorum은 어느 곳에도 참여하지 않으며 이 페이지의 링크로 수익이 없습니다.
+- 코드 리뷰 없이 Greptile Security Review만 쓸 수 있습니까?
+- Greptile 설정 문서에 따르면 GitHub 저장소에서 Security Review를 켜는 데 Code Review를 켤 필요는 없지만 조직에 접근 권한이 있어야 합니다. 가격 페이지는 보안·규정 준수 리뷰를 Enterprise에 두고 별도 가격을 표시하지 않으므로 Greptile에 확인하십시오.
+- Greptile TREX가 CI 파이프라인을 대체합니까?
+- 아닙니다. CI는 유지하십시오. TREX는 PR이 영향을 주는 사용자 흐름을 파악해 샌드박스에서 앱을 실행하고 사용자처럼 조작한 뒤 영상과 함께 결과를 게시합니다. 저장소별 환경이 필요하며 리뷰 외에 실행당 3크레딧입니다.
+- 여러 파일에 걸친 버그는 어느 쪽이 더 잘 잡습니까?
+- Greptile은 저장소 전체 컨텍스트를 중심으로 하며, 자체 버그 수정 PR 50건 벤치마크에서 41건 검출, CodeRabbit은 22건이라고 발표했습니다. 벤더가 수행한 시험이고 CodeRabbit은 이후 새 리뷰 엔진을 발표했으며 PromptQuorum은 둘 다 테스트하지 않았습니다. 원인을 아는 PR로 둘 다 시험하십시오.
+- **CodeRabbit을 선택:** Azure DevOps를 포함한 폭넓은 Git 지원이 필요할 때. 다음 단계는 14일 체험이나 공개 저장소 연결입니다.
+- **Greptile을 선택:** 파일 간 의존이 깊을 때. 다음 단계는 무료 50크레딧으로 놓친 문제를 찾는지 확인하는 것입니다.
+- **Qodo를 선택:** 자체 LLM 키의 온프레미스·싱글 테넌트가 필요할 때. 다음 단계는 Enterprise 데모입니다. 온프레미스는 30달러 플랜에 없습니다.
+- **셋 다 불필요:** 주당 PR 5개 미만일 때. 리뷰 대기 시간이 병목이 되면 다시 검토하십시오.
+- 제품 링크는 각 벤더 사이트로 연결됩니다. CodeRabbit은 제휴 프로그램을 운영하지만 PromptQuorum은 참여하지 않아 이 링크로 수익이 없습니다.
+- 리뷰당 가격, 파일 한도, 기존 좌석 가격, 14일 체험.
+- https://docs.coderabbit.ai/management/plans
+- Free 플랜, 오픈소스 한도, 리뷰당 과금 방식.
+- Starter 등급, 크레딧 가격, 할인, Enterprise 기능.
+- https://www.greptile.com/docs/account/billing-seats
+- https://www.greptile.com/docs/integrations/code-providers
+- https://www.greptile.com/docs/security-review/setup
+- Greptile Security Review 설정
+- https://www.greptile.com/docs/trex/overview
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (Greptile)
+- Pro Team 가격, 크레딧, 체험, Enterprise.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- AI 코드 리뷰 봇 CodeRabbit, Greptile, Qodo 비교: 사용량 기반 가격, Git 플랫폼 지원, 컨텍스트 깊이, 자체 호스팅, 제휴 프로그램.
+- Git 플랫폼에 연결해 풀 리퀘스트에 자동으로 댓글을 다는 서비스입니다. 사람이 diff를 보기 전에 버그, 보안 문제, 스타일 위반을 표시합니다. Git 앱이나 CI 단계로 실행되며 인라인 댓글과 요약을 게시합니다.
+- CodeRabbit이 Greptile보다 낫습니까?
+- Azure DevOps가 필요하거나 공개 저장소를 무료로 리뷰하려면 CodeRabbit이 맞습니다. 파일 간 파손이 문제라면 저장소 전체 컨텍스트로 리뷰하는 Greptile이 맞습니다. 항상 우월한 쪽은 없으니 자체 PR로 둘 다 시험하십시오.
+- 리뷰량에 따라 다릅니다. CodeRabbit은 신규 고객에게 Essentials 리뷰 1달러, Advanced 3달러를 과금합니다. Greptile Pro는 크레딧당 1달러, 리뷰당 1~10크레딧입니다. Qodo Pro Team은 월 30달러에 2,000크레딧(약 19회), 초과는 0.015달러입니다. 기존 CodeRabbit 좌석 구독 가격은 유지됩니다.
+- CodeRabbit 무료 플랜 등 무료 옵션이 있습니까?
+- 있습니다. Greptile은 개발자 1명에게 월 50크레딧의 Starter를 제공합니다. CodeRabbit은 공개 저장소를 무료로 리뷰하고, 비공개용으로 PR 요약이 있는 제한된 Free 플랜과 14일 Advanced 체험을 제공합니다. Qodo는 영구 무료 플랜이 없지만 14일 체험과 별 200개 이상 공개 GitHub 프로젝트 프로그램이 있습니다.
+- 온프레미스로 실행할 수 있는 것은 무엇입니까?
+- 세 곳 모두 Enterprise에서만 가능합니다. Qodo는 자체 LLM 키로 싱글 테넌트, 온프레미스, 격리 환경을 제공합니다. Greptile은 자체 LLM 제공자를 쓰는 자체 호스팅(격리 환경 포함)을 문서화합니다. CodeRabbit 자체 호스팅은 500석 이상 Enterprise 고객용입니다.
+- 세 제품 모두 독립 감사를 거친 오탐률을 공개하지 않습니다. 제3자 분석에서 본 구체적인 수치는 벤더가 시험 방법론을 공개하기 전까지 검증되지 않은 것으로 취급해야 합니다. 그보다 자신의 코드베이스에서 직접 파일럿을 돌리세요. 여러분의 상황을 설명하는 숫자는 그것뿐입니다.
+- CodeRabbit은 Dub을 통해 리드당 30달러입니다. Greptile의 "Partners" 페이지는 기술 연동 목록이고 Qodo의 공개 프로그램은 찾지 못했습니다. PromptQuorum은 어느 곳에도 참여하지 않으며 이 페이지의 링크로 수익이 없습니다.
+- 코드 리뷰 없이 Greptile Security Review만 쓸 수 있습니까?
+- Greptile 설정 문서에 따르면 GitHub 저장소에서 Security Review를 켜는 데 Code Review를 켤 필요는 없지만 조직에 접근 권한이 있어야 합니다. 가격 페이지는 보안·규정 준수 리뷰를 Enterprise에 두고 별도 가격을 표시하지 않으므로 Greptile에 확인하십시오.
+- Greptile TREX가 CI 파이프라인을 대체합니까?
+- 아닙니다. CI는 유지하십시오. TREX는 PR이 영향을 주는 사용자 흐름을 파악해 샌드박스에서 앱을 실행하고 사용자처럼 조작한 뒤 영상과 함께 결과를 게시합니다. 저장소별 환경이 필요하며 리뷰 외에 실행당 3크레딧입니다.
+- 여러 파일에 걸친 버그는 어느 쪽이 더 잘 잡습니까?
+- Greptile은 저장소 전체 컨텍스트를 중심으로 하며, 자체 버그 수정 PR 50건 벤치마크에서 41건 검출, CodeRabbit은 22건이라고 발표했습니다. 벤더가 수행한 시험이고 CodeRabbit은 이후 새 리뷰 엔진을 발표했으며 PromptQuorum은 둘 다 테스트하지 않았습니다. 원인을 아는 PR로 둘 다 시험하십시오.
+- 종합 1순위 — 리뷰당 1달러부터, 4개 Git 플랫폼, 공개 저장소 무료
+- 파일 간 컨텍스트 최고 — 월 50크레딧 무료, 크레딧당 1달러
+- 기업용 — BYOK 온프레미스·싱글 테넌트; Pro Team 월 30달러
+
+## 2026-12-13 (vs origin/main)
+- CodeRabbit from $1 a review, Greptile $1 a credit with 50 free a month, Qodo $30 for 2,000 credits. Git platforms, self-hosting and real pricing.
+- **CodeRabbit is our pick for most teams: it connects to GitHub, GitLab, Bitbucket and Azure DevOps, new customers pay per review from $1, and public repositories are reviewed free. Greptile is the pick when cross-file breakage keeps slipping through — it reviews each pull request with context from t
+- **Pick CodeRabbit for platform breadth, Greptile for whole-repository context, Qodo for regulated or air-gapped deployment.** All three post automated review comments on pull requests, and all three now bill new self-serve customers by usage rather than by seat. The decision turns on which Git platf
+- **Best overall:** CodeRabbit — from $1 per review, includes Azure DevOps, free on public repos
+- **Best cross-file context:** Greptile — whole-repo context, $1 per credit, 50 free credits a month
+- **Best for enterprise:** Qodo — on-prem/air-gapped, BYOK and Gerrit on Enterprise; Pro Team $30/mo
+- **Cheapest way to start:** Greptile\'s free tier, or CodeRabbit on a public repository
+- Greptile vs CodeRabbit: Head to Head
+- **CodeRabbit** — new customers pay per review: Essentials $1 per review (up to 25 files), Advanced $3 (up to 50 files). Free reviews on public repositories and a 14-day Advanced trial without a card. Existing seat subscriptions keep their prices.
+- **Greptile** — free Starter tier with 50 credits a month for one developer; Pro is $1 per credit with no seat fees. A Base review costs 1 credit, Plus 3, Apex 10, and a TREX test run adds 3.
+- **Qodo** — Pro Team is $30 a month for 2,000 credits ($0.015 each), roughly 19 reviews, with no user or repository limit; 14-day trial without a card. On-prem and BYOK need Enterprise.
+- Only **CodeRabbit** has a public affiliate programme that we could verify — $30 per lead through Dub. Greptile\'s "Partners" page lists technology integrations, and we found no public Qodo affiliate programme.
+- **Open-source and startup offers:** Greptile is free for qualified non-commercial open-source projects and offers eligible early-stage startups 500 credits monthly, free for half a year; Qodo covers public GitHub projects with 200+ stars; CodeRabbit is free on public repos.
+- **Cost is now about usage, not seats:** budget by the number of reviews, re-reviews and the review depth you choose.
+- **Some repos live on Azure DevOps** → CodeRabbit or Qodo. Greptile does not list Azure DevOps among its code providers.
+- **Your escaped bugs are cross-file breakage** → Greptile. It reviews with context from the whole codebase, so it can flag a change that breaks a function several files away.
+- **Security review will not clear a SaaS vendor** → Qodo Enterprise (on-prem or air-gapped, your own LLM keys, Gerrit support), or the Enterprise self-hosting options of Greptile and CodeRabbit.
+- **You want to try before paying anything** → Greptile\'s 50 free credits a month, or CodeRabbit on a public repository.
+- **Your review volume is small or uneven** → all three can be paid by usage; compare the price per review at your pull request size.
+- From $1 per review; free on public repos
+- Free 50 credits/mo; Pro $1/credit
+- Pro Team $30/mo for 2,000 credits
+- **No single tool wins every column: CodeRabbit takes platform breadth with Azure DevOps, Greptile takes whole-repo context, Qodo takes deployment flexibility.** Prices were verified against each vendor\'s own pricing page on 13 December 2026.
+- Platform breadth incl. Azure DevOps
+- Enterprise on-prem and BYOK
+- $1 per review (Essentials)
+- Free 50 credits/mo; Pro $1/credit
+- Public repos; Free plan; 14-day trial
+- Starter tier, 1 developer
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Linked repositories (5-20 per review)
+- Cross-repo, multi-agent PR review
+- Enterprise (incl. air-gapped)
+- Enterprise: single-tenant, on-prem, BYOK
+- All three meter by usage for new self-serve customers, so a team where everyone merges daily pays more than one where only a few engineers do. Count your merged pull requests and re-reviews for a month before committing.
+- Greptile vs CodeRabbit: Head to Head
+- **The base list price is the same — $1 for one standard review — so the choice is about context, platforms and how much review noise your team accepts.** Greptile\'s own comparison reports that it caught 41 of 50 real bugs (82%) and CodeRabbit 22 (44%). The same page quotes Martian\'s Code Review Be
+- Advanced $3 (up to 50 files)
+- Plus 3 or Apex 10 credits
+- 50 credits/mo, 1 developer
+- Pilot both on the same pull requests: include one with a known cross-file bug and one clean change, and count useful comments, missed bugs and cost.
+- **CodeRabbit is the default recommendation because it covers the four major Git hosts, including Azure DevOps, and its per-review price is easy to read.** If any of your repositories live on Azure DevOps, this is usually the first one to try.
+- From $1 per review, four Git platforms, free on public repos
+- CodeRabbit moved new customers to usage-based pricing: one Carrot equals $1, an Essentials review costs 1 Carrot per 25 files, and an Advanced review costs 3 Carrots per 50 files and adds pull request security review. Enterprise is custom. A re-review after a new commit is billed again, and IDE and 
+- GitHub, GitLab, Bitbucket and Azure DevOps, including self-managed editions
+- Free reviews on public repositories and a 14-day trial without a card
+- No per-seat fee and no rate limits on paid per-review usage
+- CLI and IDE reviews alongside the pull request bot
+- Re-reviews and large pull requests use additional Carrots
+- Security review needs the $3 Advanced tier
+- Self-hosting is limited to Enterprise customers with 500 or more seats
+- From $1 per review; free on public repos
+- Use CodeRabbit if you need one tool across GitHub, GitLab, Bitbucket and Azure DevOps. Watch the re-review count if your team pushes many small commits to open pull requests.
+- **Greptile reviews each pull request with context from your entire repository rather than the diff alone, which is what lets it catch a change that breaks a function several files away.**
+- Whole-repo context, 50 free credits a month, $1 per credit
+- Greptile\'s selling point is codebase context: it looks at how the changed code is used elsewhere before commenting. The free Starter tier gives one developer 50 credits a month with unlimited repositories. Pro has no seat fees — credits cost $1, are prepaid and shared across the organisation. A Bas
+- Whole-repository context on every review tier
+- Free tier with 50 credits a month and unlimited repositories
+- GitHub, GitLab, Bitbucket and Cursor Origin on cloud plans; self-hosting on Enterprise
+- No Azure DevOps support listed
+- Self-managed Git servers require Enterprise
+- Plus, Apex and TREX use credits much faster than Base
+- Free 50 credits/mo; Pro $1/credit
+- Use Greptile if your codebase has deep cross-module dependencies and diff-only review keeps missing breakage. Choose another tool if your repositories live on Azure DevOps.
+- **Qodo is the one to shortlist when the blocker is procurement rather than product.** Its Enterprise plan offers single-tenant, on-premises or air-gapped deployment, bring-your-own-LLM-key and Gerrit support.
+- On-prem or single-tenant on Enterprise; Pro Team $30/month
+- Qodo (formerly CodiumAI) sells Pro Team at $30 a month for 2,000 credits at $0.015 each, which it puts at about 19 reviews, or roughly $1.55 per review on average. There is no per-seat fee and no user or repository limit; overage is billed at the same rate up to a cap you set, and unused credits exp
+- Single-tenant, on-premises or air-gapped deployment with your own LLM keys (Enterprise)
+- GitHub, GitLab, Bitbucket, Azure DevOps and Gerrit
+- Unlimited users and repositories on Pro Team
+- Overage runs at the same per-credit rate, with a spending cap
+- Unused credits expire at the end of each month
+- On-prem, BYOK and Gerrit are not part of the $30 plan
+- Pro Team $30/mo for 2,000 credits
+- Use Qodo if compliance or data residency is the deciding constraint. Book the Enterprise demo if on-prem is the actual requirement — the $30 plan does not include it.
+- **All three now charge new self-serve customers by usage, so the number of reviews decides your bill more than the number of engineers.** The table prices one scenario: six engineers who merge regularly, about 120 reviews a month, each within 25 files and with no re-reviews.
+- Prepaid credits, no seats
+- About $186 (at $1.55 average)
+- Depth set by Auto or per repo
+- 50 credits/mo, 1 developer
+- Count merged pull requests and follow-up commits for one month first. Re-reviews are billed again, so a team that pushes many fixes per pull request can spend well above its pull request count.
+- Existing CodeRabbit seat customers keep their price (six Essentials seats billed annually are $144 a month). Greptile TREX runs add 3 credits each on top of these figures.
+- **CodeRabbit and Qodo cover GitHub, GitLab, Bitbucket and Azure DevOps; Greptile covers GitHub, GitLab, Bitbucket and Cursor Origin but lists no Azure DevOps.** Self-managed servers change the picture again.
+- **CodeRabbit** — GitHub and GitHub Enterprise Server, GitLab (cloud and self-managed), Bitbucket Cloud and Data Center, Azure DevOps; plus CLI and IDE reviews.
+- **Greptile** — GitHub.com, GitLab.com, Bitbucket Cloud and Cursor Origin (beta) on cloud plans; GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea and Perforce need Enterprise.
+- **Qodo** — GitHub, GitLab, Bitbucket, Azure DevOps and Gerrit; its deployment table shows no on-prem option for Bitbucket Cloud or Azure DevOps Cloud.
+- **Gerrit specifically** — of these three, we found it listed only by Qodo, as an Enterprise feature.
+- Check the exact edition you run (cloud or self-managed) on the vendor\'s docs before a pilot.
+- **Solo developer** → Greptile\'s free tier, 50 credits a month, or CodeRabbit free on a public repository.
+- **Small startup, cost-sensitive** → Greptile with its early-stage startup credits if you qualify, or CodeRabbit Essentials if you want Azure DevOps or platform breadth.
+- **Mid-size team across GitHub and GitLab** → CodeRabbit or Greptile; compare both on the same pull requests.
+- **Team with deep cross-module dependencies** → Greptile. Whole-repo context is built for the integration bugs that diff-only review keeps missing.
+- Source code containing personal data, credentials or customer identifiers falls under GDPR like any other processing, and a SaaS review bot that sends diffs to a US-hosted model is a cross-border transfer under Articles 44–49 unless the vendor\'s terms and infrastructure say otherwise. You need a da
+- Use an on-premises or single-tenant deployment in any market where you must be able to state where your source code went and which model processed it. A shared SaaS reviewer is fine where no such restriction applies. This is general information, not legal advice; check your own case with a data-prot
+- Budgeting per seat when billing is per review
+- New CodeRabbit, Greptile and Qodo self-serve plans meter usage. Count merged pull requests, follow-up commits and pull request size before you estimate a monthly bill.
+- Choosing the deepest review tier for every pull request
+- A Greptile Apex review costs 10 credits against 1 for Base, and CodeRabbit Advanced costs three times Essentials per review. Reserve the deep tier for production branches and large changes.
+- Teams on Azure DevOps sometimes start a Greptile trial assuming parity with CodeRabbit and Qodo. Confirm support for your edition in the vendor\'s own docs first.
+- CodeRabbit\'s "2M+ repositories" and "75M+ bugs detected" on its affiliate programme page, and Greptile\'s own benchmark, are vendor figures. Run a two-to-four week pilot measuring your own escaped-bug rate.
+- It is a service that connects to your Git platform and automatically comments on pull requests, flagging bugs, security issues and style violations before a human reviewer looks at the diff. It runs as a Git app or a CI step and posts inline comments plus a summary.
+- CodeRabbit is the better fit if you need Azure DevOps or want free reviews on public repositories. Greptile is the better fit if your escaped bugs come from cross-file breakage, because it reviews with context from the whole repository. Neither is universally better; test both on your own pull reque
+- It depends on review volume. CodeRabbit charges new customers $1 per Essentials review and $3 per Advanced review. Greptile Pro is $1 per credit, with 1 to 10 credits per review. Qodo Pro Team is $30 a month for 2,000 credits, about 19 reviews, with overage at $0.015 per credit. Existing CodeRabbit 
+- Yes. Greptile has a free Starter tier with 50 credits a month for one developer. CodeRabbit reviews public repositories for free, has a rate-limited Free plan with pull request summaries for private repositories, and a 14-day Advanced trial. Qodo has no permanent free plan but offers a 14-day trial 
+- All three only on Enterprise. Qodo offers single-tenant, on-premises and air-gapped deployment with your own LLM keys. Greptile documents self-hosted and air-gapped deployment with custom LLM providers. CodeRabbit\'s self-hosted option is for Enterprise customers with 500 or more seats.
+- CodeRabbit does, through Dub, paying $30 per lead. Greptile\'s "Partners" page lists technology integrations, and we found no public Qodo affiliate programme. PromptQuorum is not enrolled in any of them; the links on this page earn nothing.
+- Can I use Greptile Security Review without its code reviewer?
+- Greptile\'s setup documentation says you do not need to turn on Code Review to enable Security Review on GitHub repositories, but your organisation needs access to Security Review. The pricing page lists security and compliance reviews under Enterprise and shows no separate price, so confirm access 
+- Does Greptile TREX replace a CI pipeline?
+- No, plan to keep your CI. TREX works out which user flows a pull request affects, starts your app in a sandbox, uses it like a user and posts results with a video. It needs an environment per repository and costs 3 credits per run on top of the review.
+- Which tool is better at catching bugs across several files?
+- Greptile is built around whole-repository context, and its own benchmark of 50 bug-fix pull requests reports 41 caught against 22 for CodeRabbit. That is a vendor-run test, CodeRabbit has since announced a new review engine, and PromptQuorum has not tested either tool. Run both on a few pull request
+- **Use CodeRabbit if** you want broad Git platform coverage including Azure DevOps — next step: start the 14-day trial, or point it at a public repository.
+- **Use Qodo if** you need on-premises or single-tenant deployment with your own LLM key — next step: book the Enterprise demo rather than starting on Pro Team, since on-prem is not part of the $30 plan.
+- Product links on this page go to each vendor\'s own site. CodeRabbit runs an affiliate programme, but PromptQuorum is not enrolled in it and earns nothing from these links.
+- Per-review prices, file allowances, legacy seat prices and the 14-day trial.
+- https://docs.coderabbit.ai/management/plans
+- CodeRabbit plans documentation
+- Free plan, open-source limits and how paying per review works.
+- Free Starter tier, credit price, discounts and Enterprise features.
+- https://www.greptile.com/docs/account/billing-seats
+- Greptile billing documentation
+- Credits per review tier and per TREX run.
+- https://www.greptile.com/docs/integrations/code-providers
+- Which Git hosts are available on which plan.
+- https://www.greptile.com/docs/security-review/setup
+- Greptile Security Review setup
+- Security Review can be enabled without Code Review.
+- https://www.greptile.com/docs/trex/overview
+- Greptile TREX documentation
+- How the end-to-end testing agent works and what it costs.
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (Greptile)
+- Vendor comparison with the benchmark figures quoted above.
+- Pro Team price, credits, trial and Enterprise features.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- Deployment options by Git provider.
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- Qodo IDE plugin retirement
+- Notice that the IDE plugin was retired and what replaces it.
+- Confirms the $30-per-lead payout.
+- Confirms it is a technology-integration page, not an affiliate scheme.
+- Comparison of CodeRabbit, Greptile and Qodo as AI code review bots: usage-based pricing, Git platform support, context depth, self-hosting and affiliate programmes.
+- It is a service that connects to your Git platform and automatically comments on pull requests, flagging bugs, security issues and style violations before a human reviewer looks at the diff. It runs as a Git app or a CI step and posts inline comments plus a summary.
+- CodeRabbit is the better fit if you need Azure DevOps or want free reviews on public repositories. Greptile is the better fit if your escaped bugs come from cross-file breakage, because it reviews with context from the whole repository. Neither is universally better; test both on your own pull reque
+- It depends on review volume. CodeRabbit charges new customers $1 per Essentials review and $3 per Advanced review. Greptile Pro is $1 per credit, with 1 to 10 credits per review. Qodo Pro Team is $30 a month for 2,000 credits, about 19 reviews, with overage at $0.015 per credit. Existing CodeRabbit 
+- Yes. Greptile has a free Starter tier with 50 credits a month for one developer. CodeRabbit reviews public repositories for free, has a rate-limited Free plan with pull request summaries for private repositories, and a 14-day Advanced trial. Qodo has no permanent free plan but offers a 14-day trial 
+- All three only on Enterprise. Qodo offers single-tenant, on-premises and air-gapped deployment with your own LLM keys. Greptile documents self-hosted and air-gapped deployment with custom LLM providers. CodeRabbit\'s self-hosted option is for Enterprise customers with 500 or more seats.
+- CodeRabbit does, through Dub, paying $30 per lead. Greptile\'s "Partners" page lists technology integrations, and we found no public Qodo affiliate programme. PromptQuorum is not enrolled in any of them; the links on this page earn nothing.
+- Can I use Greptile Security Review without its code reviewer?
+- Greptile\'s setup documentation says you do not need to turn on Code Review to enable Security Review on GitHub repositories, but your organisation needs access to Security Review. The pricing page lists security and compliance reviews under Enterprise and shows no separate price, so confirm access 
+- Does Greptile TREX replace a CI pipeline?
+- No, plan to keep your CI. TREX works out which user flows a pull request affects, starts your app in a sandbox, uses it like a user and posts results with a video. It needs an environment per repository and costs 3 credits per run on top of the review.
+- Which tool is better at catching bugs across several files?
+- Greptile is built around whole-repository context, and its own benchmark of 50 bug-fix pull requests reports 41 caught against 22 for CodeRabbit. That is a vendor-run test, CodeRabbit has since announced a new review engine, and PromptQuorum has not tested either tool. Run both on a few pull request
+- Best AI Code Review Tools 2026
+- Best overall — from $1 per review, four Git platforms, free on public repositories
+- Best cross-file context — whole-repo context, 50 free credits a month, $1 per credit
+- Best for enterprise — on-premises or single-tenant with BYOK; Pro Team $30/month
+- CodeRabbit ab 1 $ je Review, Greptile 1 $ je Credit mit 50 gratis pro Monat, Qodo 30 $ für 2.000 Credits. Git-Plattformen, Self-Hosting und Preise.
+- ki generierter code review
+- **CodeRabbit ist unsere Empfehlung für die meisten Teams: Es verbindet sich mit GitHub, GitLab, Bitbucket und Azure DevOps, Neukunden zahlen pro Review ab 1 $, und öffentliche Repositories werden kostenlos geprüft. Greptile ist die Wahl, wenn dateiübergreifende Fehler durchrutschen — es bewertet jed
+- **Wählen Sie CodeRabbit für Plattformbreite, Greptile für Kontext über das ganze Repository, Qodo für regulierte oder abgeschottete Umgebungen.** Alle drei kommentieren Pull Requests automatisch, auch solche mit KI-generiertem Code, und alle drei rechnen mit neuen Self-Service-Kunden nach Nutzung st
+- **Gesamtsieger:** CodeRabbit — ab 1 $ je Review, auch Azure DevOps, gratis für öffentliche Repos
+- **Bester Kontext:** Greptile — ganzes Repository, 1 $ je Credit, 50 Gratis-Credits im Monat
+- **Für Unternehmen:** Qodo — On-Prem/Air-Gap, BYOK, Gerrit (Enterprise); Pro Team 30 $/Monat
+- **Günstigster Einstieg:** Greptiles Gratisstufe oder CodeRabbit auf einem öffentlichen Repository
+- **Alle drei überspringen**, wenn Ihr Team weniger als 5 PRs pro Woche mergt
+- Greptile vs. CodeRabbit im Direktvergleich
+- **CodeRabbit** — Neukunden zahlen pro Review: Essentials 1 $ (bis 25 Dateien), Advanced 3 $ (bis 50 Dateien). Kostenlose Reviews für öffentliche Repositories, 14 Tage Advanced-Test ohne Karte. Bestehende Sitzplatz-Abos behalten ihre Preise.
+- **Greptile** — kostenlose Starter-Stufe mit 50 Credits pro Monat für einen Entwickler; Pro kostet 1 $ je Credit ohne Platzgebühr. Je Review fallen in der Stufe Base 1 Credit an, in Plus 3 und in Apex 10; ein TREX-Testlauf kostet 3 extra.
+- **Qodo** — Pro Team für 30 $ im Monat mit 2.000 Credits (je 0,015 $), rund 19 Reviews, ohne Nutzer- oder Repo-Grenze; 14 Tage Test ohne Karte. On-Prem und BYOK nur in Enterprise.
+- Nur **CodeRabbit** hat ein öffentliches Partnerprogramm, das wir prüfen konnten — 30 $ je Lead über Dub. Greptiles „Partners"-Seite listet technische Integrationen, ein öffentliches Qodo-Partnerprogramm haben wir nicht gefunden.
+- **Angebote für Open Source und Start-ups:** Greptile ist für qualifizierte nicht-kommerzielle OSS-Projekte gratis und gibt berechtigten jungen Start-ups 6 Monate lang 500 Credits pro Monat; Qodo unterstützt öffentliche GitHub-Projekte ab 200 Sternen; CodeRabbit ist auf öffentlichen Repos gratis.
+- **Die Kosten hängen jetzt an der Nutzung, nicht an Plätzen:** Planen Sie nach Zahl der Reviews, Folge-Reviews und gewählter Prüftiefe.
+- **Alle drei liefern brauchbare Kommentare; den Ausschlag geben Git-Plattform, Fehlerprofil und Sicherheitsprüfung.** Gehen Sie die Liste durch und bleiben Sie beim ersten passenden Punkt.
+- **Ein Teil der Repos liegt auf Azure DevOps** → CodeRabbit oder Qodo. Greptile führt Azure DevOps nicht unter seinen Code-Anbietern.
+- **Ihre Fehler entstehen dateiübergreifend** → Greptile. Es prüft mit dem Kontext der gesamten Codebasis und kann so eine Änderung melden, die eine Funktion mehrere Dateien weiter bricht.
+- **Die Sicherheitsprüfung lehnt SaaS ab** → Qodo Enterprise (On-Prem oder Air-Gap, eigene LLM-Schlüssel, Gerrit) oder die Enterprise-Selbsthosting-Optionen von Greptile und CodeRabbit.
+- **Sie wollen erst testen** → Greptiles 50 Gratis-Credits pro Monat oder CodeRabbit auf einem öffentlichen Repository.
+- **Ihr Review-Aufkommen ist klein oder schwankend** → alle drei lassen sich nach Nutzung bezahlen; vergleichen Sie den Preis je Review bei Ihrer PR-Größe.
+- Ab 1 $ je Review; öffentliche Repos gratis
+- 50 Credits/Monat gratis; Pro 1 $/Credit
+- Pro Team 30 $/Monat für 2.000 Credits
+- **Kein Tool gewinnt jede Spalte: CodeRabbit punktet mit Plattformbreite samt Azure DevOps, Greptile mit Repo-Kontext, Qodo mit flexiblem Betrieb.** Die Preise wurden am 13. Dezember 2026 auf den Preisseiten der Anbieter geprüft.
+- Breite Plattformen inkl. Azure DevOps
+- Enterprise On-Prem und BYOK
+- 1 $ je Review (Essentials)
+- 50 Credits gratis; Pro 1 $/Credit
+- 30 $/Monat für 2.000 Credits
+- Öffentliche Repos; Free-Plan; 14 Tage Test
+- Starter-Stufe, 1 Entwickler
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Verknüpfte Repos (5-20 je Review)
+- Kontext der ganzen Codebasis
+- Repoübergreifende Multi-Agenten-Review
+- Enterprise, ab 500 Plätzen
+- Enterprise (auch Air-Gap)
+- Enterprise: Single-Tenant, On-Prem, BYOK
+- Alle drei rechnen mit neuen Self-Service-Kunden nach Nutzung ab. Ein Team, in dem alle täglich mergen, zahlt mehr als eines mit wenigen aktiven Entwicklern. Zählen Sie vorab einen Monat lang gemergte PRs und Folge-Reviews.
+- Greptile vs. CodeRabbit im Direktvergleich
+- **Der Listenpreis für ein einfaches Review ist gleich — 1 $ —, also entscheiden Kontext, Plattformen und wie viel Kommentarrauschen Ihr Team verträgt.** Greptiles eigener Vergleich meldet 41 von 50 echten Fehlern (82 %) für Greptile und 22 (44 %) für CodeRabbit. Dieselbe Seite zitiert Martians Code 
+- Advanced 3 $ (bis 50 Dateien)
+- Plus 3 oder Apex 10 Credits
+- Öffentliche Repos; Free-Plan
+- 50 Credits/Monat, 1 Entwickler
+- Enterprise, ab 500 Plätzen
+- Testen Sie beide an denselben PRs: einen mit bekanntem dateiübergreifendem Fehler, einen sauberen. Zählen Sie nützliche Kommentare, verpasste Fehler und Kosten.
+- **CodeRabbit ist die Standardempfehlung, weil es die vier großen Git-Hosts inklusive Azure DevOps abdeckt und der Preis je Review leicht zu überblicken ist.** Liegen Repositories auf Azure DevOps, ist es meist der erste Kandidat.
+- CodeRabbit — Gesamtsieger
+- Ab 1 $ je Review, vier Git-Plattformen, öffentliche Repos gratis
+- CodeRabbit hat Neukunden auf nutzungsbasierte Preise umgestellt: Ein Carrot entspricht 1 $, ein Essentials-Review kostet 1 Carrot je 25 Dateien, ein Advanced-Review 3 Carrots je 50 Dateien und enthält die Sicherheitsprüfung des Pull Requests. Enterprise ist individuell. Ein Folge-Review nach einem n
+- GitHub, GitLab, Bitbucket und Azure DevOps, auch selbst verwaltete Editionen
+- Kostenlose Reviews für öffentliche Repos und 14 Tage Test ohne Karte
+- Keine Platzgebühr und keine Ratenlimits bei bezahlten Reviews
+- CLI- und IDE-Reviews zusätzlich zum PR-Bot
+- Folge-Reviews und große PRs verbrauchen zusätzliche Carrots
+- Sicherheitsprüfung erst in der Advanced-Stufe für 3 $
+- Selbsthosting nur für Enterprise-Kunden ab 500 Plätzen
+- Ab 1 $ je Review; öffentliche Repos gratis
+- Nutzen Sie CodeRabbit, wenn ein Tool GitHub, GitLab, Bitbucket und Azure DevOps abdecken soll. Achten Sie auf die Zahl der Folge-Reviews, wenn Ihr Team viele kleine Commits auf offene PRs schiebt.
+- **Greptile prüft jeden Pull Request mit dem Kontext des gesamten Repositorys statt nur anhand des Diffs — so findet es Änderungen, die eine Funktion mehrere Dateien weiter brechen.**
+- Repo-Kontext, 50 Gratis-Credits pro Monat, 1 $ je Credit
+- Greptiles Kern ist der Codebasis-Kontext: Es schaut, wie geänderter Code anderswo verwendet wird, bevor es kommentiert. Die kostenlose Starter-Stufe bietet einem Entwickler 50 Credits pro Monat und unbegrenzt viele Repositories. Pro hat keine Platzgebühren — Credits kosten 1 $, werden vorausbezahlt 
+- Kontext des ganzen Repositorys in jeder Prüfstufe
+- Gratisstufe mit 50 Credits pro Monat und unbegrenzten Repos
+- Keine Platzgebühren in Pro
+- GitHub, GitLab, Bitbucket und Cursor Origin in Cloud-Tarifen; Selbsthosting in Enterprise
+- Azure DevOps wird nicht aufgeführt
+- Selbst verwaltete Git-Server nur mit Enterprise
+- Plus, Apex und TREX verbrauchen Credits deutlich schneller als Base
+- 50 Credits/Monat gratis; Pro 1 $/Credit
+- Nutzen Sie Greptile bei tiefen modulübergreifenden Abhängigkeiten. Liegen Ihre Repositories auf Azure DevOps, wählen Sie ein anderes Tool.
+- **Qodo gehört auf die Shortlist, wenn die Beschaffung das Hindernis ist und nicht das Produkt.** Der Enterprise-Tarif bietet Single-Tenant-, On-Premises- oder Air-Gap-Betrieb, eigene LLM-Schlüssel und Gerrit-Unterstützung.
+- Qodo — für regulierte und abgeschottete Teams
+- On-Prem oder Single-Tenant in Enterprise; Pro Team 30 $/Monat
+- Qodo (früher CodiumAI) verkauft Pro Team für 30 $ im Monat mit 2.000 Credits zu je 0,015 $, laut Anbieter etwa 19 Reviews oder im Schnitt rund 1,55 $ je Review. Es gibt keine Platzgebühr und keine Nutzer- oder Repo-Grenze; Mehrverbrauch wird zum selben Satz bis zu einem selbst gesetzten Limit berech
+- Single-Tenant, On-Premises oder Air-Gap mit eigenen LLM-Schlüsseln (Enterprise)
+- GitHub, GitLab, Bitbucket, Azure DevOps und Gerrit
+- Unbegrenzt viele Nutzer und Repos in Pro Team
+- Mehrverbrauch zum selben Satz, mit Ausgabenlimit
+- Keine dauerhafte Gratisstufe
+- Ungenutzte Credits verfallen am Monatsende
+- On-Prem, BYOK und Gerrit nicht im 30-$-Tarif
+- Pro Team 30 $/Monat für 2.000 Credits
+- Nutzen Sie Qodo, wenn Compliance oder Datenresidenz entscheidet. Ist On-Prem die eigentliche Anforderung, buchen Sie die Enterprise-Demo — der 30-$-Tarif enthält das nicht.
+- **Alle drei rechnen mit neuen Self-Service-Kunden nach Nutzung ab — die Zahl der Reviews bestimmt die Rechnung stärker als die Teamgröße.** Die Tabelle rechnet ein Szenario: sechs regelmäßig mergende Entwickler, etwa 120 Reviews im Monat, je höchstens 25 Dateien, ohne Folge-Reviews.
+- Prepaid-Credits, keine Plätze
+- Rund 186 $ (bei 1,55 $ Schnitt)
+- Tiefe per Auto oder je Repo
+- Mehrverbrauch 0,015 $/Credit
+- 50 Credits/Monat, 1 Entwickler
+- Zählen Sie zuerst einen Monat lang gemergte PRs und nachgeschobene Commits. Folge-Reviews kosten erneut, sodass ein Team mit vielen Korrekturen je PR deutlich mehr ausgibt, als die PR-Zahl vermuten lässt.
+- Bestehende CodeRabbit-Platzkunden behalten ihren Preis (sechs Essentials-Plätze bei Jahreszahlung: 144 $ im Monat). Greptiles TREX-Läufe kommen mit je 3 Credits hinzu.
+- **CodeRabbit und Qodo decken GitHub, GitLab, Bitbucket und Azure DevOps ab; Greptile GitHub, GitLab, Bitbucket und Cursor Origin, führt aber Azure DevOps nicht auf.** Selbst verwaltete Server ändern das Bild erneut.
+- **CodeRabbit** — GitHub und GitHub Enterprise Server, GitLab (Cloud und selbst verwaltet), Bitbucket Cloud und Data Center, Azure DevOps; dazu CLI- und IDE-Reviews.
+- **Greptile** — GitHub.com, GitLab.com, Bitbucket Cloud und Cursor Origin (Beta) in Cloud-Tarifen; GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea und Perforce nur mit Enterprise.
+- **Qodo** — GitHub, GitLab, Bitbucket, Azure DevOps und Gerrit; laut Betriebsmodell-Tabelle gibt es für Bitbucket Cloud und Azure DevOps Cloud kein On-Prem.
+- **Gerrit** — von diesen drei Anbietern haben wir es nur bei Qodo gefunden, als Enterprise-Funktion.
+- Prüfen Sie vor einem Pilotprojekt in der Anbieterdokumentation genau Ihre Edition (Cloud oder selbst verwaltet).
+- **Solo-Entwickler** → Greptiles Gratisstufe mit 50 Credits pro Monat oder CodeRabbit gratis auf einem öffentlichen Repository.
+- **Kleines, kostensensibles Start-up** → Greptile mit Start-up-Credits, falls berechtigt, oder CodeRabbit Essentials bei Bedarf an Azure DevOps und Plattformbreite.
+- **Mittelgroßes Team auf GitHub und GitLab** → CodeRabbit oder Greptile; vergleichen Sie beide an denselben PRs.
+- **Unternehmen mit Anforderungen an die Datenresidenz** → Qodo Enterprise, Single-Tenant oder On-Prem mit BYOK. Siehe auch [Enterprise-Compliance für lokale LLMs](/de/local-llms/enterprise-compliance-local-llms).
+- **Team mit tiefen modulübergreifenden Abhängigkeiten** → Greptile. Der Repo-Kontext ist genau für Integrationsfehler gedacht, die reine Diff-Prüfung übersieht.
+- Quellcode, der personenbezogene Daten, Zugangsdaten oder Kundenkennungen enthält, fällt wie jede andere Verarbeitung unter die DSGVO, und ein SaaS-Review-Bot, der Diffs an ein in den USA gehostetes Modell sendet, ist eine Drittlandübermittlung nach Art. 44–49, sofern die Bedingungen und die Infrastr
+- Setzen Sie in jedem Markt, in dem Sie belegen müssen, wohin Ihr Quellcode ging und welches Modell ihn verarbeitet hat, auf On-Premises- oder Single-Tenant-Betrieb. Ein geteilter SaaS-Reviewer genügt dort, wo keine solche Beschränkung gilt. Dies sind allgemeine Informationen, keine Rechtsberatung; kl
+- Pro Platz kalkulieren, obwohl pro Review abgerechnet wird
+- Neue Self-Service-Tarife von CodeRabbit, Greptile und Qodo messen die Nutzung. Zählen Sie gemergte PRs, Folge-Commits und PR-Größe, bevor Sie die Monatskosten schätzen.
+- Für jeden PR die tiefste Prüfstufe wählen
+- Ein Apex-Review von Greptile kostet 10 Credits gegenüber 1 bei Base, CodeRabbit Advanced je Review das Dreifache von Essentials. Reservieren Sie die tiefe Stufe für Produktionsbranches und große Änderungen.
+- Die Git-Plattform vor dem Test nicht prüfen
+- Teams auf Azure DevOps starten manchmal einen Greptile-Test in der Annahme, er leiste dasselbe wie CodeRabbit und Qodo. Prüfen Sie zuerst Ihre Edition in der Anbieterdokumentation.
+- Fehlerfunde der Anbieter als geprüft ansehen
+- CodeRabbits „2M+ repositories" und „75M+ bugs detected" auf der Partnerprogramm-Seite sowie Greptiles eigener Benchmark sind Anbieterzahlen. Messen Sie in einem zwei- bis vierwöchigen Pilot Ihre eigene Quote entkommener Fehler.
+- Ein Dienst, der sich mit Ihrer Git-Plattform verbindet und Pull Requests automatisch kommentiert: Er markiert Fehler, Sicherheitsprobleme und Stilverstöße, bevor ein Mensch den Diff ansieht. Er läuft als Git-App oder CI-Schritt und liefert Zeilenkommentare samt Zusammenfassung.
+- CodeRabbit passt besser, wenn Sie Azure DevOps brauchen oder öffentliche Repos gratis prüfen wollen. Greptile passt besser, wenn Fehler dateiübergreifend entstehen, weil es mit dem Kontext des ganzen Repositorys prüft. Keines ist grundsätzlich besser; testen Sie beide an eigenen PRs.
+- Was kostet ein KI-Code-Review-Bot im Monat?
+- Das hängt vom Review-Aufkommen ab. CodeRabbit berechnet Neukunden 1 $ je Essentials- und 3 $ je Advanced-Review. Greptile Pro kostet 1 $ je Credit bei 1 bis 10 Credits je Review. Qodo Pro Team kostet 30 $ im Monat für 2.000 Credits, rund 19 Reviews, Mehrverbrauch 0,015 $ je Credit. Bestehende CodeRa
+- Gibt es kostenlose Stufen?
+- Ja. Greptile hat eine Starter-Stufe mit 50 Credits pro Monat für einen Entwickler. CodeRabbit prüft öffentliche Repos kostenlos, bietet für private Repos einen mengenbegrenzten Free-Plan mit PR-Zusammenfassungen und 14 Tage Advanced-Test. Qodo hat keine dauerhafte Gratisstufe, aber 14 Tage Test und 
+- Welches Tool läuft on-premises?
+- Alle drei nur im Enterprise-Tarif. Qodo bietet Single-Tenant, On-Premises und Air-Gap mit eigenen LLM-Schlüsseln. Greptile dokumentiert selbst gehosteten und abgeschotteten Betrieb mit eigenen LLM-Anbietern. CodeRabbits Selbsthosting richtet sich an Enterprise-Kunden ab 500 Plätzen.
+- Keiner der drei Anbieter veröffentlicht eine unabhängig geprüfte False-Positive-Rate. Jede konkrete Prozentangabe in einer Drittquelle sollte als unbestätigt gelten, solange der Anbieter seine Testmethodik nicht offenlegt. Führen Sie stattdessen ein eigenes Pilotprojekt an Ihrer Codebasis durch — da
+- CodeRabbit ja, über Dub, mit 30 $ je Lead. Greptiles „Partners"-Seite listet technische Integrationen, und ein öffentliches Qodo-Partnerprogramm haben wir nicht gefunden. PromptQuorum nimmt an keinem teil; die Links auf dieser Seite bringen nichts ein.
+- Kann ich Greptile Security Review ohne den Code-Reviewer nutzen?
+- Laut Greptiles Einrichtungsdokumentation muss Code Review nicht aktiviert sein, um Security Review für GitHub-Repositories einzuschalten; Ihre Organisation braucht aber Zugriff darauf. Die Preisseite führt Sicherheits- und Compliance-Reviews unter Enterprise ohne eigenen Preis — klären Sie Zugang un
+- Ersetzt Greptile TREX eine CI-Pipeline?
+- Nein, behalten Sie Ihre CI. TREX ermittelt, welche Nutzerabläufe ein PR betrifft, startet Ihre App in einer Sandbox, bedient sie wie ein Nutzer und postet Ergebnisse mit Video. Es braucht je Repository eine Umgebung und kostet 3 Credits je Lauf zusätzlich zum Review.
+- Welches Tool findet dateiübergreifende Fehler besser?
+- Greptile ist auf den Kontext des ganzen Repositorys ausgelegt und meldet in seinem eigenen Benchmark mit 50 Bugfix-PRs 41 gefundene Fehler gegenüber 22 bei CodeRabbit. Das ist ein Test des Anbieters, CodeRabbit hat seitdem eine neue Review-Engine angekündigt, und PromptQuorum hat keines der Tools ge
+- Ja, sobald Ihr Quellcode personenbezogene Daten enthält — und das ist häufiger der Fall als gedacht: Testfixtures mit echten Kundendaten, Kommentare mit Namen, Zugangsdaten in der Historie. Sie benötigen mit dem Anbieter einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO, und wenn Diffs an ein Mo
+- **CodeRabbit, wenn** Sie breite Git-Unterstützung inklusive Azure DevOps wollen — nächster Schritt: 14-Tage-Test starten oder auf ein öffentliches Repository richten.
+- **Greptile, wenn** tiefe dateiübergreifende Abhängigkeiten bestehen und reine Diff-Prüfung Fehler übersieht — nächster Schritt: mit den 50 Gratis-Credits prüfen, ob es etwas findet, das Ihnen entging.
+- **Qodo, wenn** Sie On-Premises oder Single-Tenant mit eigenem LLM-Schlüssel brauchen — nächster Schritt: Enterprise-Demo statt Pro Team, denn On-Prem gehört nicht zum 30-$-Tarif.
+- **Keines der drei, wenn** Sie weniger als fünf PRs pro Woche mergen — wieder prüfen, sobald die Durchlaufzeit zum Engpass wird.
+- Produktlinks führen auf die Seiten der Anbieter. CodeRabbit betreibt ein Partnerprogramm, PromptQuorum nimmt nicht teil und verdient an diesen Links nichts.
+- Preise je Review, Dateigrenzen, alte Platzpreise und 14-Tage-Test.
+- https://docs.coderabbit.ai/management/plans
+- CodeRabbit-Dokumentation zu Tarifen
+- Free-Plan, Open-Source-Grenzen und Abrechnung pro Review.
+- Starter-Stufe, Credit-Preis, Rabatte und Enterprise-Funktionen.
+- https://www.greptile.com/docs/account/billing-seats
+- Greptile-Dokumentation zur Abrechnung
+- Credits je Prüfstufe und TREX-Lauf.
+- https://www.greptile.com/docs/integrations/code-providers
+- Welche Git-Hosts in welchem Tarif verfügbar sind.
+- https://www.greptile.com/docs/security-review/setup
+- Greptile Security Review einrichten
+- Security Review geht auch ohne Code Review.
+- https://www.greptile.com/docs/trex/overview
+- Greptile-Dokumentation zu TREX
+- Funktionsweise und Kosten des Test-Agenten.
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (Greptile)
+- Anbietervergleich mit den genannten Benchmarkzahlen.
+- Pro-Team-Preis, Credits, Test und Enterprise-Funktionen.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- Betriebsoptionen je Git-Anbieter.
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- Einstellung des Qodo-IDE-Plugins
+- Hinweis zur Einstellung und zum Ersatz.
+- Bestätigt: technische Integrationen, kein Affiliate-Programm.
+- Vergleich von CodeRabbit, Greptile und Qodo als KI-Code-Review-Bots: nutzungsbasierte Preise, Git-Plattformen, Kontexttiefe, Selbstbetrieb und Partnerprogramme.
+- Ein Dienst, der sich mit Ihrer Git-Plattform verbindet und Pull Requests automatisch kommentiert: Er markiert Fehler, Sicherheitsprobleme und Stilverstöße, bevor ein Mensch den Diff ansieht. Er läuft als Git-App oder CI-Schritt und liefert Zeilenkommentare samt Zusammenfassung.
+- CodeRabbit passt besser, wenn Sie Azure DevOps brauchen oder öffentliche Repos gratis prüfen wollen. Greptile passt besser, wenn Fehler dateiübergreifend entstehen, weil es mit dem Kontext des ganzen Repositorys prüft. Keines ist grundsätzlich besser; testen Sie beide an eigenen PRs.
+- Was kostet ein KI-Code-Review-Bot im Monat?
+- Das hängt vom Review-Aufkommen ab. CodeRabbit berechnet Neukunden 1 $ je Essentials- und 3 $ je Advanced-Review. Greptile Pro kostet 1 $ je Credit bei 1 bis 10 Credits je Review. Qodo Pro Team kostet 30 $ im Monat für 2.000 Credits, rund 19 Reviews, Mehrverbrauch 0,015 $ je Credit. Bestehende CodeRa
+- Gibt es kostenlose Stufen?
+- Ja. Greptile hat eine Starter-Stufe mit 50 Credits pro Monat für einen Entwickler. CodeRabbit prüft öffentliche Repos kostenlos, bietet für private Repos einen mengenbegrenzten Free-Plan mit PR-Zusammenfassungen und 14 Tage Advanced-Test. Qodo hat keine dauerhafte Gratisstufe, aber 14 Tage Test und 
+- Welches Tool läuft on-premises?
+- Alle drei nur im Enterprise-Tarif. Qodo bietet Single-Tenant, On-Premises und Air-Gap mit eigenen LLM-Schlüsseln. Greptile dokumentiert selbst gehosteten und abgeschotteten Betrieb mit eigenen LLM-Anbietern. CodeRabbits Selbsthosting richtet sich an Enterprise-Kunden ab 500 Plätzen.
+- Keiner der drei Anbieter veröffentlicht eine unabhängig geprüfte False-Positive-Rate. Jede konkrete Prozentangabe in einer Drittquelle sollte als unbestätigt gelten, solange der Anbieter seine Testmethodik nicht offenlegt. Führen Sie stattdessen ein eigenes Pilotprojekt an Ihrer Codebasis durch — da
+- CodeRabbit ja, über Dub, mit 30 $ je Lead. Greptiles „Partners"-Seite listet technische Integrationen, und ein öffentliches Qodo-Partnerprogramm haben wir nicht gefunden. PromptQuorum nimmt an keinem teil; die Links auf dieser Seite bringen nichts ein.
+- Kann ich Greptile Security Review ohne den Code-Reviewer nutzen?
+- Laut Greptiles Einrichtungsdokumentation muss Code Review nicht aktiviert sein, um Security Review für GitHub-Repositories einzuschalten; Ihre Organisation braucht aber Zugriff darauf. Die Preisseite führt Sicherheits- und Compliance-Reviews unter Enterprise ohne eigenen Preis — klären Sie Zugang un
+- Ersetzt Greptile TREX eine CI-Pipeline?
+- Nein, behalten Sie Ihre CI. TREX ermittelt, welche Nutzerabläufe ein PR betrifft, startet Ihre App in einer Sandbox, bedient sie wie ein Nutzer und postet Ergebnisse mit Video. Es braucht je Repository eine Umgebung und kostet 3 Credits je Lauf zusätzlich zum Review.
+- Welches Tool findet dateiübergreifende Fehler besser?
+- Greptile ist auf den Kontext des ganzen Repositorys ausgelegt und meldet in seinem eigenen Benchmark mit 50 Bugfix-PRs 41 gefundene Fehler gegenüber 22 bei CodeRabbit. Das ist ein Test des Anbieters, CodeRabbit hat seitdem eine neue Review-Engine angekündigt, und PromptQuorum hat keines der Tools ge
+- Ja, sobald Ihr Quellcode personenbezogene Daten enthält — und das ist häufiger der Fall als gedacht: Testfixtures mit echten Kundendaten, Kommentare mit Namen, Zugangsdaten in der Historie. Sie benötigen mit dem Anbieter einen Auftragsverarbeitungsvertrag nach Art. 28 DSGVO, und wenn Diffs an ein Mo
+- Die besten KI-Code-Review-Tools 2026
+- Gesamtsieger — ab 1 $ je Review, vier Git-Plattformen, öffentliche Repos gratis
+- Bester dateiübergreifender Kontext — 50 Gratis-Credits pro Monat, 1 $ je Credit
+- Für Unternehmen — On-Premises oder Single-Tenant mit BYOK; Pro Team 30 $/Monat
+- CodeRabbit desde 1 $ por revisión, Greptile 1 $ por crédito con 50 gratis al mes, Qodo 30 $ por 2.000 créditos. Plataformas Git, autoalojado y precios.
+- revisión de código automatizada
+- **CodeRabbit es nuestra elección para la mayoría de equipos: se conecta con GitHub, GitLab, Bitbucket y Azure DevOps, los clientes nuevos pagan por revisión desde 1 $ y los repositorios públicos se revisan gratis. Greptile es la opción cuando se escapan errores entre archivos: revisa cada pull reque
+- **Elige CodeRabbit por amplitud de plataformas, Greptile por contexto de todo el repositorio y Qodo para entornos regulados o aislados.** Las tres automatizan la revisión de código en los pull requests y las tres cobran a los nuevos clientes de autoservicio por uso, no por puesto. Deciden tu platafo
+- **Mejor en general:** CodeRabbit — desde 1 $ por revisión, incluye Azure DevOps, gratis en repos públicos
+- **Mejor contexto:** Greptile — todo el repositorio, 1 $ por crédito, 50 créditos gratis al mes
+- **Para empresas:** Qodo — on-prem o aislado, BYOK y Gerrit (Enterprise); Pro Team 30 $/mes
+- **Forma más barata de empezar:** el plan gratuito de Greptile o CodeRabbit en un repo público
+- **Ninguna de las tres** si tu equipo fusiona menos de 5 PR por semana
+- Greptile vs CodeRabbit: cara a cara
+- **CodeRabbit** — los clientes nuevos pagan por revisión: Essentials 1 $ (hasta 25 archivos), Advanced 3 $ (hasta 50). Revisiones gratis en repos públicos y 14 días de prueba de Advanced sin tarjeta. Las suscripciones por puesto existentes mantienen su precio.
+- **Greptile** — plan Starter gratuito con 50 créditos al mes para un desarrollador; Pro cuesta 1 $ por crédito sin cuota por puesto. Revisión Base 1 crédito, Plus 3, Apex 10 y cada ejecución TREX 3 más.
+- **Qodo** — Pro Team 30 $ al mes por 2.000 créditos (0,015 $ cada uno), unas 19 revisiones, sin límite de usuarios ni repos; prueba de 14 días sin tarjeta. On-prem y BYOK solo en Enterprise.
+- Solo **CodeRabbit** tiene un programa de afiliados público que pudimos comprobar: 30 $ por lead a través de Dub. La página "Partners" de Greptile lista integraciones técnicas y no encontramos programa de afiliados público de Qodo.
+- **Open source y startups:** Greptile es gratis para proyectos open source no comerciales que cumplan requisitos y da 500 créditos al mes durante 6 meses a startups tempranas elegibles; Qodo cubre proyectos públicos de GitHub con más de 200 estrellas; CodeRabbit es gratis en repos públicos.
+- **El coste depende ya del uso, no de los puestos:** calcula por número de revisiones, re-revisiones y profundidad elegida.
+- Ninguna de las tres publica una tasa de falsos positivos auditada de forma independiente. Trata cualquier porcentaje que veas en otro sitio como no verificado.
+- **Las tres dejan comentarios útiles; el desempate está en tu plataforma Git, tu tipo de errores y tu revisión de seguridad.** Recorre la lista y párate en la primera línea que te describa.
+- **Tienes repos en Azure DevOps** → CodeRabbit o Qodo. Greptile no incluye Azure DevOps entre sus proveedores de código.
+- **Tus errores rompen cosas entre archivos** → Greptile. Revisa con el contexto de todo el código y puede señalar un cambio que rompe una función varios archivos más allá.
+- **Seguridad no acepta un SaaS** → Qodo Enterprise (on-prem o aislado, claves de LLM propias, Gerrit) o el autoalojamiento Enterprise de Greptile y CodeRabbit.
+- **Quieres probar sin pagar** → 50 créditos gratis al mes de Greptile o CodeRabbit en un repositorio público.
+- **Tu volumen es pequeño o irregular** → las tres se pueden pagar por uso; compara el precio por revisión con el tamaño de tus PR.
+- Desde 1 $ por revisión; repos públicos gratis
+- CodeRabbit — prueba gratis
+- 50 créditos/mes gratis; Pro 1 $/crédito
+- Pro Team 30 $/mes por 2.000 créditos
+- **Ninguna gana en todo: CodeRabbit destaca por amplitud con Azure DevOps, Greptile por contexto del repositorio y Qodo por opciones de despliegue.** Fecha de los precios de las páginas oficiales: 13/12/2026.
+- Muchas plataformas, incl. Azure DevOps
+- Contexto entre archivos y todo el repo
+- On-prem empresarial y BYOK
+- 1 $ por revisión (Essentials)
+- 50 créditos gratis; Pro 1 $/crédito
+- 30 $/mes por 2.000 créditos
+- Repos públicos; plan Free; prueba 14 días
+- Plan Starter, 1 desarrollador
+- Prueba 14 días sin tarjeta; programa OSS
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Repos enlazados (5-20 por revisión)
+- Contexto de todo el código
+- Revisión multiagente entre repos
+- Enterprise (incl. aislado)
+- Enterprise: single-tenant, on-prem, BYOK
+- No (Partners = integraciones)
+- Las tres cobran por uso a los nuevos clientes de autoservicio: un equipo donde todos fusionan a diario paga más que otro donde lo hacen pocos. Cuenta un mes de PR y re-revisiones antes de decidir.
+- Greptile vs CodeRabbit: cara a cara
+- **El precio de lista de una revisión básica es el mismo, 1 $, así que deciden el contexto, las plataformas y cuánto ruido de comentarios tolera tu equipo.** La comparativa de Greptile declara 41 de 50 errores reales detectados (82 %) frente a 22 (44 %) de CodeRabbit. La misma página cita Code Review
+- Plus 3 o Apex 10 créditos
+- Repos públicos; plan Free
+- 50 créditos/mes, 1 desarrollador
+- TREX (3 créditos por ejecución)
+- Prueba ambas con los mismos PR: uno con un error conocido entre archivos y otro limpio. Cuenta comentarios útiles, errores no detectados y coste.
+- **CodeRabbit es la recomendación por defecto porque cubre los cuatro grandes hosts Git, Azure DevOps incluido, y su precio por revisión es fácil de entender.** Si tienes repos en Azure DevOps, suele ser la primera a probar.
+- Desde 1 $ por revisión, cuatro plataformas Git, repos públicos gratis
+- CodeRabbit ha pasado a los clientes nuevos a precios por uso: un Carrot equivale a 1 $, una revisión Essentials cuesta 1 Carrot por cada 25 archivos y una Advanced 3 Carrots por cada 50, con revisión de seguridad del pull request. Enterprise es a medida. Una re-revisión tras un commit nuevo se cobra
+- GitHub, GitLab, Bitbucket y Azure DevOps, incluidas ediciones autogestionadas
+- Revisiones gratis en repos públicos y prueba de 14 días sin tarjeta
+- Sin cuota por puesto ni límites de frecuencia al pagar por revisión
+- Revisiones en CLI e IDE además del bot de PR
+- Las re-revisiones y los PR grandes gastan Carrots adicionales
+- La revisión de seguridad exige Advanced (3 $)
+- El autoalojamiento se limita a clientes Enterprise con 500 puestos o más
+- Desde 1 $ por revisión; repos públicos gratis
+- CodeRabbit — prueba gratis
+- Usa CodeRabbit si necesitas una sola herramienta para GitHub, GitLab, Bitbucket y Azure DevOps. Vigila las re-revisiones si tu equipo sube muchos commits pequeños a PR abiertos.
+- **Greptile revisa cada pull request con el contexto de todo el repositorio, no solo el diff, y así detecta un cambio que rompe una función varios archivos más allá.**
+- Contexto de todo el repo, 50 créditos gratis al mes, 1 $ por crédito
+- El punto fuerte de Greptile es el contexto del código: mira cómo se usa lo modificado antes de comentar. El plan Starter gratuito da a un desarrollador 50 créditos al mes con repositorios ilimitados. Pro no tiene cuotas por puesto: los créditos cuestan 1 $, se prepagan y se comparten en la organizac
+- Contexto de todo el repositorio en todos los niveles
+- Plan gratuito con 50 créditos al mes y repos ilimitados
+- Sin cuotas por puesto en Pro
+- GitHub, GitLab, Bitbucket y Cursor Origin en la nube; autoalojado en Enterprise
+- Los servidores Git autogestionados exigen Enterprise
+- Plus, Apex y TREX consumen créditos mucho más rápido que Base
+- 50 créditos/mes gratis; Pro 1 $/crédito
+- Usa Greptile si tu código tiene muchas dependencias entre módulos. Si tus repos están en Azure DevOps, elige otra herramienta.
+- **Qodo es la que hay que considerar cuando el freno es compras y no el producto.** Su plan Enterprise ofrece despliegue single-tenant, on-premise o aislado, claves de LLM propias y compatibilidad con Gerrit.
+- On-prem o single-tenant en Enterprise; Pro Team 30 $/mes
+- Qodo (antes CodiumAI) vende Pro Team a 30 $ al mes por 2.000 créditos a 0,015 $ cada uno, que estima en unas 19 revisiones, o unos 1,55 $ de media por revisión. No hay cuota por puesto ni límite de usuarios o repos; el exceso se cobra a la misma tarifa hasta un tope que fijas y los créditos no usado
+- Single-tenant, on-premise o aislado con claves propias (Enterprise)
+- GitHub, GitLab, Bitbucket, Azure DevOps y Gerrit
+- Usuarios y repos ilimitados en Pro Team
+- El exceso se cobra a la misma tarifa, con tope de gasto
+- Sin plan gratuito permanente
+- Los créditos no usados caducan a fin de mes
+- On-prem, BYOK y Gerrit no entran en el plan de 30 $
+- Pro Team 30 $/mes por 2.000 créditos
+- Usa Qodo si decide el cumplimiento o la residencia de datos. Si el requisito es on-prem, pide la demo Enterprise: el plan de 30 $ no lo incluye.
+- **Las tres cobran por uso a los clientes nuevos, así que el número de revisiones pesa más que el tamaño del equipo.** La tabla calcula un caso: seis ingenieros que fusionan con regularidad, unas 120 revisiones al mes, de hasta 25 archivos y sin re-revisiones.
+- Créditos prepago, sin puestos
+- Paquete mensual de créditos
+- Unos 186 $ (media de 1,55 $)
+- Profundidad por Auto o por repo
+- 50 créditos/mes, 1 desarrollador
+- Cuenta durante un mes los PR fusionados y los commits posteriores. Las re-revisiones se cobran de nuevo y un equipo que corrige mucho cada PR puede gastar bastante más de lo previsto.
+- Los clientes actuales de CodeRabbit por puesto mantienen su precio (seis puestos Essentials con pago anual: 144 $ al mes). Cada ejecución TREX de Greptile suma 3 créditos.
+- **CodeRabbit y Qodo cubren GitHub, GitLab, Bitbucket y Azure DevOps; Greptile cubre GitHub, GitLab, Bitbucket y Cursor Origin, pero no figura Azure DevOps.** Los servidores autogestionados cambian el panorama.
+- **CodeRabbit** — GitHub y GitHub Enterprise Server, GitLab (nube y autogestionado), Bitbucket Cloud y Data Center, Azure DevOps; además revisiones en CLI e IDE.
+- **Greptile** — GitHub.com, GitLab.com, Bitbucket Cloud y Cursor Origin (beta) en la nube; GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea y Perforce requieren Enterprise.
+- **Qodo** — GitHub, GitLab, Bitbucket, Azure DevOps y Gerrit; su tabla de despliegue no ofrece on-prem para Bitbucket Cloud ni Azure DevOps Cloud.
+- **Gerrit** — de estas tres solo lo encontramos en Qodo, como función Enterprise.
+- Comprueba tu edición exacta (nube o autogestionada) en la documentación antes de un piloto.
+- **Desarrollador en solitario** → plan gratuito de Greptile, 50 créditos al mes, o CodeRabbit gratis en un repo público.
+- **Startup pequeña con presupuesto ajustado** → Greptile con sus créditos para startups si cumples, o CodeRabbit Essentials si necesitas Azure DevOps.
+- **Equipo mediano en GitHub y GitLab** → CodeRabbit o Greptile; compara ambos con los mismos PR.
+- **Empresa con requisitos de residencia de datos** → Qodo Enterprise, single-tenant u on-prem con BYOK. Consulta también [cumplimiento empresarial con LLM locales](/es/local-llms/enterprise-compliance-local-llms).
+- **Equipo con dependencias profundas entre módulos** → Greptile. El contexto del repositorio está pensado para los errores de integración que la revisión por diff no ve.
+- El código fuente que contiene datos personales, credenciales o identificadores de clientes queda bajo el RGPD como cualquier otro tratamiento, y un bot SaaS que envía diffs a un modelo alojado en EE. UU. constituye una transferencia internacional según los artículos 44 a 49, salvo que las condicione
+- Usa un despliegue on-premise o single-tenant en cualquier mercado donde tengas que poder declarar adónde fue tu código fuente y qué modelo lo procesó. Un revisor SaaS compartido vale donde no se aplique esa restricción. Esto es información general, no asesoramiento legal; consulta tu caso con un esp
+- Presupuestar por puesto cuando se cobra por revisión
+- Los planes de autoservicio nuevos de CodeRabbit, Greptile y Qodo miden el uso. Cuenta PR fusionados, commits posteriores y tamaño antes de estimar la factura.
+- Usar el nivel más profundo en todos los PR
+- Una revisión Apex de Greptile cuesta 10 créditos frente a 1 de Base, y CodeRabbit Advanced el triple que Essentials. Reserva el nivel profundo para producción y cambios grandes.
+- No comprobar la plataforma Git antes de la prueba
+- Equipos en Azure DevOps a veces inician una prueba de Greptile suponiendo paridad con CodeRabbit y Qodo. Verifica tu edición en la documentación del proveedor.
+- Tratar las cifras de detección como auditadas
+- Los "2M+ repositories" y "75M+ bugs detected" de CodeRabbit en su página de afiliados y el benchmark propio de Greptile son cifras de proveedor. Haz un piloto de dos a cuatro semanas y mide tus errores escapados.
+- Es un servicio que se conecta a tu plataforma Git y comenta automáticamente los pull requests, señalando errores, problemas de seguridad y de estilo antes de que una persona mire el diff. Funciona como app de Git o paso de CI y publica comentarios en línea y un resumen.
+- ¿CodeRabbit es mejor que Greptile?
+- CodeRabbit encaja mejor si necesitas Azure DevOps o revisiones gratis en repos públicos. Greptile encaja mejor si tus errores aparecen entre archivos, porque revisa con el contexto de todo el repositorio. Ninguna es mejor siempre; prueba ambas con tus PR.
+- Depende del volumen. CodeRabbit cobra a clientes nuevos 1 $ por revisión Essentials y 3 $ por Advanced. Greptile Pro cuesta 1 $ por crédito, de 1 a 10 créditos por revisión. Qodo Pro Team cuesta 30 $ al mes por 2.000 créditos, unas 19 revisiones, con exceso a 0,015 $. Las suscripciones por puesto de
+- Sí. Greptile tiene un plan Starter con 50 créditos al mes para un desarrollador. CodeRabbit revisa gratis los repos públicos, ofrece un plan Free limitado con resúmenes de PR para privados y 14 días de Advanced. Qodo no tiene plan gratuito permanente, pero sí prueba de 14 días y un programa para pro
+- ¿Cuál se puede ejecutar on-premise?
+- Las tres solo en Enterprise. Qodo ofrece single-tenant, on-premise y entornos aislados con claves de LLM propias. Greptile documenta autoalojamiento, incluso aislado, con proveedores de LLM propios. El autoalojamiento de CodeRabbit es para clientes Enterprise con 500 puestos o más.
+- Ninguna de las tres publica una tasa de falsos positivos auditada de forma independiente. Cualquier porcentaje concreto que encuentres en una reseña de terceros debe considerarse no verificado mientras el proveedor no revele su metodología de prueba. Haz tu propia prueba piloto sobre tu propia base 
+- CodeRabbit sí, a través de Dub, con 30 $ por lead. La página "Partners" de Greptile lista integraciones técnicas y no encontramos programa público de Qodo. PromptQuorum no participa en ninguno; los enlaces de esta página no generan ingresos.
+- ¿Se puede usar Greptile Security Review sin su revisor de código?
+- Según la documentación de configuración de Greptile, no hace falta activar Code Review para activar Security Review en repositorios de GitHub, aunque la organización necesita acceso. La página de precios sitúa las revisiones de seguridad y cumplimiento en Enterprise sin precio aparte; confírmalo con
+- ¿Sustituye Greptile TREX a una pipeline de CI?
+- No, conserva tu CI. TREX averigua qué flujos de usuario afecta un PR, arranca tu app en un sandbox, la usa como un usuario y publica resultados con vídeo. Necesita un entorno por repositorio y cuesta 3 créditos por ejecución además de la revisión.
+- ¿Cuál detecta mejor errores entre varios archivos?
+- Greptile se basa en el contexto de todo el repositorio y en su propio benchmark de 50 PR con correcciones declara 41 errores detectados frente a 22 de CodeRabbit. Es una prueba del proveedor, CodeRabbit ha anunciado desde entonces un nuevo motor y PromptQuorum no ha probado ninguna. Pasa ambas por P
+- **Usa CodeRabbit si** quieres amplia cobertura de plataformas Git, incluido Azure DevOps. Siguiente paso: la prueba de 14 días o un repositorio público.
+- **Usa Greptile si** tu código tiene dependencias profundas entre archivos. Siguiente paso: los 50 créditos gratis para ver si detecta algo que se te escapó.
+- **Usa Qodo si** necesitas on-premise o single-tenant con clave de LLM propia. Siguiente paso: la demo Enterprise, porque on-prem no está en el plan de 30 $.
+- **Ninguna si** fusionas menos de cinco PR por semana. Vuelve a valorarlo cuando el cuello de botella sea el tiempo de revisión.
+- Los enlaces de producto van a las webs de cada proveedor. CodeRabbit tiene un programa de afiliados, pero PromptQuorum no participa y no gana nada con ellos.
+- Precio por revisión, límites de archivos, precios antiguos por puesto y prueba.
+- https://docs.coderabbit.ai/management/plans
+- Documentación de planes de CodeRabbit
+- Plan Free, límites open source y pago por revisión.
+- Plan Starter, precio del crédito, descuentos y Enterprise.
+- https://www.greptile.com/docs/account/billing-seats
+- Créditos por nivel de revisión y por TREX.
+- https://www.greptile.com/docs/integrations/code-providers
+- Proveedores de código de Greptile
+- Qué hosts Git hay en cada plan.
+- https://www.greptile.com/docs/security-review/setup
+- Activar Greptile Security Review
+- Se puede activar sin Code Review.
+- https://www.greptile.com/docs/trex/overview
+- Cómo funciona el agente de pruebas y cuánto cuesta.
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (Greptile)
+- Comparativa del proveedor con las cifras citadas.
+- Precio de Pro Team, créditos, prueba y Enterprise.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- Modelos de despliegue de Qodo
+- Opciones por proveedor Git.
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- Retirada del plugin de IDE de Qodo
+- Aviso de retirada y sustituto.
+- Programa de afiliados de CodeRabbit (Dub)
+- Confirma los 30 $ por lead.
+- Confirma que son integraciones, no afiliados.
+- Comparativa de CodeRabbit, Greptile y Qodo como bots de revisión de código con IA: precios por uso, plataformas Git, contexto, autoalojamiento y programas de afiliados.
+- Es un servicio que se conecta a tu plataforma Git y comenta automáticamente los pull requests, señalando errores, problemas de seguridad y de estilo antes de que una persona mire el diff. Funciona como app de Git o paso de CI y publica comentarios en línea y un resumen.
+- ¿CodeRabbit es mejor que Greptile?
+- CodeRabbit encaja mejor si necesitas Azure DevOps o revisiones gratis en repos públicos. Greptile encaja mejor si tus errores aparecen entre archivos, porque revisa con el contexto de todo el repositorio. Ninguna es mejor siempre; prueba ambas con tus PR.
+- Depende del volumen. CodeRabbit cobra a clientes nuevos 1 $ por revisión Essentials y 3 $ por Advanced. Greptile Pro cuesta 1 $ por crédito, de 1 a 10 créditos por revisión. Qodo Pro Team cuesta 30 $ al mes por 2.000 créditos, unas 19 revisiones, con exceso a 0,015 $. Las suscripciones por puesto de
+- Sí. Greptile tiene un plan Starter con 50 créditos al mes para un desarrollador. CodeRabbit revisa gratis los repos públicos, ofrece un plan Free limitado con resúmenes de PR para privados y 14 días de Advanced. Qodo no tiene plan gratuito permanente, pero sí prueba de 14 días y un programa para pro
+- ¿Cuál se puede ejecutar on-premise?
+- Las tres solo en Enterprise. Qodo ofrece single-tenant, on-premise y entornos aislados con claves de LLM propias. Greptile documenta autoalojamiento, incluso aislado, con proveedores de LLM propios. El autoalojamiento de CodeRabbit es para clientes Enterprise con 500 puestos o más.
+- Ninguna de las tres publica una tasa de falsos positivos auditada de forma independiente. Cualquier porcentaje concreto que encuentres en una reseña de terceros debe considerarse no verificado mientras el proveedor no revele su metodología de prueba. Haz tu propia prueba piloto sobre tu propia base 
+- CodeRabbit sí, a través de Dub, con 30 $ por lead. La página "Partners" de Greptile lista integraciones técnicas y no encontramos programa público de Qodo. PromptQuorum no participa en ninguno; los enlaces de esta página no generan ingresos.
+- ¿Se puede usar Greptile Security Review sin su revisor de código?
+- Según la documentación de configuración de Greptile, no hace falta activar Code Review para activar Security Review en repositorios de GitHub, aunque la organización necesita acceso. La página de precios sitúa las revisiones de seguridad y cumplimiento en Enterprise sin precio aparte; confírmalo con
+- ¿Sustituye Greptile TREX a una pipeline de CI?
+- No, conserva tu CI. TREX averigua qué flujos de usuario afecta un PR, arranca tu app en un sandbox, la usa como un usuario y publica resultados con vídeo. Necesita un entorno por repositorio y cuesta 3 créditos por ejecución además de la revisión.
+- ¿Cuál detecta mejor errores entre varios archivos?
+- Greptile se basa en el contexto de todo el repositorio y en su propio benchmark de 50 PR con correcciones declara 41 errores detectados frente a 22 de CodeRabbit. Es una prueba del proveedor, CodeRabbit ha anunciado desde entonces un nuevo motor y PromptQuorum no ha probado ninguna. Pasa ambas por P
+- Mejores herramientas de revisión de código con IA 2026
+- Mejor en general — desde 1 $ por revisión, cuatro plataformas Git, repos públicos gratis
+- Mejor contexto entre archivos — 50 créditos gratis al mes, 1 $ por crédito
+- Mejor para empresas — on-premise o single-tenant con BYOK; Pro Team 30 $/mes
+- CodeRabbit dès 1 $ par revue, Greptile 1 $ le crédit dont 50 gratuits par mois, Qodo 30 $ pour 2 000 crédits. Plateformes Git, auto-hébergement, prix.
+- Équipes d\'ingénierie automatisant la revue de pull requests
+- **CodeRabbit est notre choix pour la plupart des équipes : il se connecte à GitHub, GitLab, Bitbucket et Azure DevOps, les nouveaux clients paient à la revue dès 1 $ et les dépôts publics sont relus gratuitement. Greptile s’impose quand des erreurs entre fichiers passent au travers : chaque pull req
+- **Prenez CodeRabbit pour la couverture des plateformes, Greptile pour le contexte du dépôt entier, Qodo pour les environnements réglementés ou isolés.** Les trois commentent automatiquement les pull requests et facturent désormais les nouveaux clients en libre-service à l’usage plutôt qu’au poste. C
+- **Meilleur au global :** CodeRabbit — dès 1 $ la revue, Azure DevOps inclus, gratuit sur les dépôts publics
+- **Meilleur contexte :** Greptile — dépôt entier, 1 $ le crédit, 50 crédits gratuits par mois
+- **Pour l’entreprise :** Qodo — on-prem ou isolé, BYOK et Gerrit (Enterprise) ; Pro Team 30 $/mois
+- **Démarrage le moins cher :** l’offre gratuite de Greptile ou CodeRabbit sur un dépôt public
+- **Aucun des trois** si votre équipe fusionne moins de 5 PR par semaine
+- Greptile vs CodeRabbit : le face-à-face
+- Greptile : le choix du dépôt entier
+- Combien coûte réellement chaque outil ?
+- Contexte régional : UE, Japon, Chine
+- **CodeRabbit** — les nouveaux clients paient à la revue : Essentials 1 $ (jusqu’à 25 fichiers), Advanced 3 $ (jusqu’à 50). Revues gratuites sur les dépôts publics et essai Advanced de 14 jours sans carte. Les abonnements au poste existants gardent leur prix.
+- **Greptile** — offre Starter gratuite avec 50 crédits par mois pour un développeur ; Pro à 1 $ le crédit sans frais par poste. Revue Base 1 crédit, Plus 3, Apex 10, et 3 de plus par exécution TREX.
+- **Qodo** — Pro Team à 30 $ par mois pour 2 000 crédits (0,015 $ l’unité), environ 19 revues, sans limite d’utilisateurs ni de dépôts ; essai de 14 jours sans carte. On-prem et BYOK réservés à Enterprise.
+- Seul **CodeRabbit** propose un programme d’affiliation public que nous avons pu vérifier : 30 $ par lead via Dub. La page « Partners » de Greptile liste des intégrations techniques et nous n’avons pas trouvé de programme d’affiliation public chez Qodo.
+- **Open source et start-up :** Greptile est gratuit pour les projets open source non commerciaux éligibles et offre 500 crédits par mois pendant 6 mois aux jeunes start-up éligibles ; Qodo couvre les projets GitHub publics d’au moins 200 étoiles ; CodeRabbit est gratuit sur les dépôts publics.
+- **Le coût dépend désormais de l’usage, pas des postes :** raisonnez en nombre de revues, de relectures et en niveau de profondeur.
+- Aucun des trois ne publie de taux de faux positifs audité de manière indépendante. Considérez tout pourcentage vu ailleurs comme non vérifié.
+- **Les trois publient des commentaires utiles ; la différence tient à votre plateforme Git, à vos types d’erreurs et à votre revue de sécurité.** Parcourez la liste et arrêtez-vous à la première ligne qui vous correspond.
+- **Certains dépôts sont sur Azure DevOps** → CodeRabbit ou Qodo. Greptile ne cite pas Azure DevOps parmi ses fournisseurs de code.
+- **Vos erreurs cassent des choses entre fichiers** → Greptile. Il relit avec le contexte de tout le code et peut signaler une modification qui casse une fonction plusieurs fichiers plus loin.
+- **La sécurité refuse un SaaS** → Qodo Enterprise (on-prem ou isolé, clés LLM propres, Gerrit) ou l’auto-hébergement Enterprise de Greptile et CodeRabbit.
+- **Vous voulez essayer sans payer** → les 50 crédits gratuits mensuels de Greptile ou CodeRabbit sur un dépôt public.
+- **Votre volume est faible ou irrégulier** → les trois se paient à l’usage ; comparez le prix par revue selon la taille de vos PR.
+- Dès 1 $ la revue ; dépôts publics gratuits
+- CodeRabbit — essai gratuit
+- 50 crédits/mois gratuits ; Pro 1 $/crédit
+- Greptile — démarrer gratuitement
+- Pro Team 30 $/mois pour 2 000 crédits
+- **Un bot de revue de code IA se connecte à votre hébergeur Git et commente automatiquement les pull requests, signalant bugs, problèmes de sécurité et manquements de style avant qu\'un humain n\'ouvre le diff.** Il fonctionne comme application GitHub/GitLab/Bitbucket ou comme étape de CI, et publie 
+- Un bot de revue de code IA est un service qui se connecte à votre plateforme Git et publie automatiquement des commentaires de revue sur chaque pull request, signalant bugs, problèmes de sécurité et manquements de style avant qu\'un humain ne regarde le changement.
+- C\'est un relecteur qui ne dort jamais et ne se lasse jamais. Il ne remplacera pas le jugement de votre ingénieur senior, mais il attrape d\'abord les problèmes mécaniques : la revue humaine démarre donc sur un diff plus propre.
+- Utilisez un bot de revue si votre équipe écrit déjà du code avec un assistant et veut automatiser aussi l\'étape de relecture. Les catégories ne se concurrencent pas : l\'une écrit, l\'autre relit.
+- **Aucun outil ne gagne partout : CodeRabbit pour la couverture avec Azure DevOps, Greptile pour le contexte du dépôt, Qodo pour les options de déploiement.** Les prix ont été vérifiés sur les pages officielles le 13 décembre 2026.
+- Plateformes larges, dont Azure DevOps
+- Contexte entre fichiers et dépôt entier
+- On-prem entreprise et BYOK
+- 1 $ la revue (Essentials)
+- 50 crédits gratuits ; Pro 1 $/crédit
+- 30 $/mois pour 2 000 crédits
+- Dépôts publics ; offre Free ; essai 14 jours
+- Offre Starter, 1 développeur
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Dépôts liés (5 à 20 par revue)
+- Revue multi-agents entre dépôts
+- Enterprise, 500 postes et plus
+- Enterprise : single-tenant, on-prem, BYOK
+- Non (Partners = intégrations)
+- Les trois facturent à l’usage les nouveaux clients en libre-service : une équipe où tout le monde fusionne chaque jour paie plus qu’une équipe à quelques contributeurs. Comptez un mois de PR et de relectures avant de vous engager.
+- Greptile vs CodeRabbit : le face-à-face
+- **Le prix catalogue d’une revue simple est le même, 1 $ : le choix se joue sur le contexte, les plateformes et le bruit que votre équipe tolère.** Le comparatif de Greptile annonce 41 bugs réels détectés sur 50 (82 %) contre 22 (44 %) pour CodeRabbit. La même page cite le Code Review Bench de Martia
+- 1 $ (jusqu’à 25 fichiers)
+- Advanced 3 $ (jusqu’à 50)
+- Plus 3 ou Apex 10 crédits
+- Dépôts publics ; offre Free
+- 50 crédits/mois, 1 développeur
+- Enterprise, 500 postes et plus
+- TREX (3 crédits par exécution)
+- Testez les deux sur les mêmes PR : une avec un bug inter-fichiers connu, une propre. Comptez commentaires utiles, bugs manqués et coût.
+- **CodeRabbit est la recommandation par défaut car il couvre les quatre grands hébergeurs Git, Azure DevOps compris, avec un prix à la revue facile à lire.** Si des dépôts sont sur Azure DevOps, c’est généralement le premier à tester.
+- CodeRabbit — Meilleur au global
+- Dès 1 $ la revue, quatre plateformes Git, dépôts publics gratuits
+- CodeRabbit a fait passer les nouveaux clients à la tarification à l’usage : un Carrot vaut 1 $, une revue Essentials coûte 1 Carrot par tranche de 25 fichiers et une revue Advanced 3 Carrots par tranche de 50, avec revue de sécurité de la pull request. Enterprise est sur devis. Une relecture après u
+- GitHub, GitLab, Bitbucket et Azure DevOps, éditions autogérées comprises
+- Revues gratuites sur les dépôts publics et essai de 14 jours sans carte
+- Pas de frais par poste ni de limites de débit à la revue payante
+- Revues en CLI et dans l’IDE en plus du bot de PR
+- Relectures et grosses PR consomment des Carrots supplémentaires
+- La revue de sécurité exige Advanced (3 $)
+- Auto-hébergement réservé aux clients Enterprise de 500 postes ou plus
+- Dès 1 $ la revue ; dépôts publics gratuits
+- CodeRabbit — essai gratuit
+- Choisissez CodeRabbit si un seul outil doit couvrir GitHub, GitLab, Bitbucket et Azure DevOps. Surveillez les relectures si votre équipe pousse beaucoup de petits commits sur des PR ouvertes.
+- Greptile : le choix du dépôt entier
+- **Greptile relit chaque pull request avec le contexte de tout le dépôt, et pas seulement le diff : il peut ainsi repérer une modification qui casse une fonction plusieurs fichiers plus loin.**
+- Greptile — Meilleur contexte entre fichiers
+- Contexte du dépôt entier, 50 crédits gratuits, 1 $ le crédit
+- L’atout de Greptile est le contexte du code : il regarde comment le code modifié est utilisé ailleurs avant de commenter. L’offre Starter gratuite donne à un développeur 50 crédits par mois avec des dépôts illimités. Pro n’a pas de frais par poste : le crédit coûte 1 $, prépayé et partagé dans l’org
+- Contexte du dépôt entier à tous les niveaux
+- Offre gratuite de 50 crédits par mois, dépôts illimités
+- Pas de frais par poste en Pro
+- GitHub, GitLab, Bitbucket et Cursor Origin en cloud ; auto-hébergement en Enterprise
+- Azure DevOps n’est pas cité
+- Les serveurs Git autogérés exigent Enterprise
+- Plus, Apex et TREX consomment bien plus vite que Base
+- 50 crédits/mois gratuits ; Pro 1 $/crédit
+- Greptile — démarrer gratuitement
+- Choisissez Greptile si votre code a des dépendances profondes entre modules. Si vos dépôts sont sur Azure DevOps, prenez un autre outil.
+- **Qodo est à retenir quand le blocage vient des achats et non du produit.** Son offre Enterprise propose le déploiement single-tenant, on-premise ou isolé, vos propres clés LLM et Gerrit.
+- Qodo — Pour les équipes réglementées ou isolées
+- On-prem ou single-tenant en Enterprise ; Pro Team 30 $/mois
+- Qodo (ex-CodiumAI) vend Pro Team à 30 $ par mois pour 2 000 crédits à 0,015 $, soit environ 19 revues selon lui, ou près de 1,55 $ par revue en moyenne. Pas de frais par poste ni de limite d’utilisateurs ou de dépôts ; le dépassement est facturé au même tarif jusqu’à un plafond que vous fixez, et le
+- Single-tenant, on-premise ou isolé avec vos clés LLM (Enterprise)
+- GitHub, GitLab, Bitbucket, Azure DevOps et Gerrit
+- Utilisateurs et dépôts illimités en Pro Team
+- Dépassement au même tarif, avec plafond de dépenses
+- Pas d’offre gratuite permanente
+- Les crédits non utilisés expirent en fin de mois
+- On-prem, BYOK et Gerrit ne font pas partie de l’offre à 30 $
+- Pro Team 30 $/mois pour 2 000 crédits
+- Choisissez Qodo si la conformité ou la résidence des données est décisive. Si l’on-prem est le vrai besoin, demandez la démo Enterprise : l’offre à 30 $ ne l’inclut pas.
+- Combien coûte réellement chaque outil ?
+- **Les trois facturent à l’usage les nouveaux clients : le nombre de revues pèse davantage que la taille de l’équipe.** Le tableau chiffre un cas : six ingénieurs qui fusionnent régulièrement, environ 120 revues par mois, de 25 fichiers au plus, sans relecture.
+- Crédits prépayés, sans postes
+- Forfait mensuel de crédits
+- Environ 186 $ (moyenne 1,55 $)
+- Profondeur via Auto ou par dépôt
+- Dépassement à 0,015 $/crédit
+- 50 crédits/mois, 1 développeur
+- Comptez pendant un mois les PR fusionnées et les commits ajoutés. Les relectures sont refacturées : une équipe qui corrige beaucoup chaque PR peut dépenser nettement plus que prévu.
+- Les clients CodeRabbit au poste gardent leur prix (six postes Essentials en annuel : 144 $ par mois). Chaque exécution TREX de Greptile ajoute 3 crédits.
+- **CodeRabbit et Qodo couvrent GitHub, GitLab, Bitbucket et Azure DevOps ; Greptile couvre GitHub, GitLab, Bitbucket et Cursor Origin mais ne cite pas Azure DevOps.** Les serveurs autogérés changent encore la donne.
+- **CodeRabbit** — GitHub et GitHub Enterprise Server, GitLab (cloud et autogéré), Bitbucket Cloud et Data Center, Azure DevOps ; plus les revues en CLI et dans l’IDE.
+- **Greptile** — GitHub.com, GitLab.com, Bitbucket Cloud et Cursor Origin (bêta) en cloud ; GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea et Perforce en Enterprise.
+- **Qodo** — GitHub, GitLab, Bitbucket, Azure DevOps et Gerrit ; son tableau de déploiement ne propose pas d’on-prem pour Bitbucket Cloud ni Azure DevOps Cloud.
+- **Gerrit** — parmi ces trois, nous ne l’avons trouvé que chez Qodo, en fonction Enterprise.
+- Vérifiez votre édition exacte (cloud ou autogérée) dans la documentation avant un pilote.
+- **La taille de l\'équipe, le mélange de plateformes et les contraintes d\'achat tranchent davantage que les listes de fonctionnalités.** Cinq profils couvrent la plupart des lecteurs.
+- **Développeur seul** → l’offre gratuite de Greptile, 50 crédits par mois, ou CodeRabbit gratuit sur un dépôt public.
+- **Petite start-up au budget serré** → Greptile avec ses crédits start-up si vous êtes éligible, ou CodeRabbit Essentials si vous avez besoin d’Azure DevOps.
+- **Équipe moyenne sur GitHub et GitLab** → CodeRabbit ou Greptile ; comparez-les sur les mêmes PR.
+- **Entreprise avec exigences de résidence des données** → Qodo Enterprise, single-tenant ou on-prem avec BYOK. Voir aussi la [conformité en entreprise avec les LLM locaux](/fr/local-llms/enterprise-compliance-local-llms).
+- **Équipe aux dépendances profondes entre modules** → Greptile. Le contexte du dépôt vise les erreurs d’intégration que la revue du seul diff ne voit pas.
+- Un bot de revue lit votre code source. Cela fait du choix du fournisseur une question de gouvernance des données sur trois marchés majeurs, et pas seulement un comparatif de fonctionnalités.
+- Un code source contenant des données personnelles, des identifiants ou des références clients relève du RGPD comme tout autre traitement, et un bot SaaS qui envoie des diffs vers un modèle hébergé aux Etats-Unis constitue un transfert hors UE au sens des articles 44 à 49, sauf mention contraire dans
+- Le programme de gouvernance de l\'IA du METI pousse les entreprises japonaises vers des chemins de données auditables et, pour les travaux régulés, vers l\'inférence on-premise. Pour la revue de code, cela se traduit par une préférence pour un déploiement auto-hébergé ou single-tenant plutôt qu\'un 
+- Sous la loi sur la sécurité des données (数据安全法) et les règles de la CAC sur les transferts transfrontaliers, le problème de conformité consiste à envoyer du code source propriétaire à un fournisseur de modèles étranger, et non le bot de revue lui-même. Les déploiements servant des équipes en Chine c
+- Utilisez un déploiement on-premise ou single-tenant sur tout marché où vous devez pouvoir déclarer où est parti votre code source et quel modèle l\'a traité. Un relecteur SaaS mutualisé convient là où aucune restriction de ce type ne s\'applique. Il s’agit d’informations générales et non d’un consei
+- Budgéter au poste alors que la facture est à la revue
+- Les nouvelles offres en libre-service de CodeRabbit, Greptile et Qodo mesurent l’usage. Comptez PR fusionnées, commits ajoutés et taille avant d’estimer la facture.
+- Choisir le niveau le plus poussé pour toutes les PR
+- Une revue Apex de Greptile coûte 10 crédits contre 1 en Base, et CodeRabbit Advanced le triple d’Essentials. Réservez le niveau poussé à la production et aux grosses modifications.
+- Ne pas vérifier la plateforme Git avant l’essai
+- Des équipes sur Azure DevOps lancent parfois un essai Greptile en supposant une parité avec CodeRabbit et Qodo. Vérifiez votre édition dans la documentation de l’éditeur.
+- Prendre les chiffres de détection pour des données auditées
+- Les « 2M+ repositories » et « 75M+ bugs detected » de la page d’affiliation de CodeRabbit et le benchmark maison de Greptile sont des chiffres d’éditeurs. Menez un pilote de deux à quatre semaines et mesurez vos bugs échappés.
+- La page Partners de Greptile liste des entreprises dont il intègre les API, pas un dispositif de parrainage. Cherchez une commission explicite par parrainage : un mur de logos n\'est pas un programme d\'affiliation.
+- **Si votre équipe fusionne moins de cinq pull requests par semaine et que le délai de revue est déjà de l\'ordre de la journée, un bot de revue payant ajoute du coût et du bruit de commentaires avant d\'apporter assez de signal pour justifier le tri.** La valeur de la revue automatisée croît avec le
+- Un déclencheur utile : adoptez un bot de revue la première fois qu\'un bug atteint la production alors qu\'un contrôle mécanique l\'aurait attrape. C\'est une preuve, là où « nos concurrents en utilisent un » n\'en est pas une.
+- C’est un service qui se connecte à votre plateforme Git et commente automatiquement les pull requests, en signalant bugs, problèmes de sécurité et écarts de style avant la relecture humaine. Il fonctionne comme application Git ou étape de CI et publie des commentaires en ligne avec un résumé.
+- CodeRabbit convient mieux si vous avez besoin d’Azure DevOps ou de revues gratuites sur des dépôts publics. Greptile convient mieux si vos bugs apparaissent entre fichiers, car il relit avec le contexte du dépôt entier. Aucun n’est meilleur partout ; testez les deux sur vos PR.
+- Combien coûte un bot de revue de code IA par mois ?
+- Cela dépend du volume. CodeRabbit facture aux nouveaux clients 1 $ la revue Essentials et 3 $ la revue Advanced. Greptile Pro coûte 1 $ le crédit, de 1 à 10 crédits par revue. Qodo Pro Team coûte 30 $ par mois pour 2 000 crédits, environ 19 revues, avec dépassement à 0,015 $. Les abonnements au post
+- Existe-t-il des offres gratuites ?
+- Oui. Greptile a une offre Starter de 50 crédits par mois pour un développeur. CodeRabbit relit gratuitement les dépôts publics, propose une offre Free plafonnée avec résumés de PR pour les dépôts privés et un essai Advanced de 14 jours. Qodo n’a pas d’offre gratuite permanente, mais un essai de 14 j
+- Lequel peut fonctionner on-premise ?
+- Les trois uniquement en Enterprise. Qodo propose single-tenant, on-premise et environnement isolé avec vos clés LLM. Greptile documente l’auto-hébergement, y compris isolé, avec vos fournisseurs LLM. L’auto-hébergement de CodeRabbit vise les clients Enterprise de 500 postes ou plus.
+- Qodo est-il la même société que CodiumAI ?
+- Oui. Qodo est le changement de nom de CodiumAI ; les produits et intégrations existants ont ete conservés sous le nouveau nom.
+- Aucun des trois ne publie de taux de faux positifs audité indépendamment. Tout pourcentage précis trouvé dans une analyse tierce doit être considéré comme non vérifié tant que l\'éditeur n\'a pas publié sa méthodologie de test. Menez plutôt votre propre pilote sur votre propre base de code : c\'est 
+- CodeRabbit oui, via Dub, à 30 $ par lead. La page « Partners » de Greptile liste des intégrations techniques et nous n’avons pas trouvé de programme public chez Qodo. PromptQuorum ne participe à aucun ; les liens de cette page ne rapportent rien.
+- Peut-on utiliser Greptile Security Review sans le relecteur de code ?
+- La documentation de configuration de Greptile indique qu’il n’est pas nécessaire d’activer Code Review pour activer Security Review sur des dépôts GitHub, mais l’organisation doit y avoir accès. La page tarifaire place les revues de sécurité et de conformité en Enterprise sans prix séparé : confirme
+- Greptile TREX remplace-t-il une pipeline CI ?
+- Non, gardez votre CI. TREX détermine les parcours utilisateur touchés par une PR, lance votre application dans un bac à sable, l’utilise comme un utilisateur et publie les résultats en vidéo. Il faut un environnement par dépôt, pour 3 crédits par exécution en plus de la revue.
+- Lequel détecte mieux les bugs sur plusieurs fichiers ?
+- Greptile est bâti sur le contexte du dépôt entier et son propre benchmark de 50 PR correctives annonce 41 bugs détectés contre 22 pour CodeRabbit. C’est un test de l’éditeur, CodeRabbit a depuis annoncé un nouveau moteur et PromptQuorum n’a testé aucun des deux. Essayez-les sur des PR aux bugs connu
+- **Prenez CodeRabbit si** vous voulez une large couverture Git, Azure DevOps compris. Étape suivante : l’essai de 14 jours ou un dépôt public.
+- **Prenez Greptile si** votre code a des dépendances profondes entre fichiers. Étape suivante : les 50 crédits gratuits pour voir s’il repère ce qui vous a échappé.
+- **Prenez Qodo si** vous avez besoin d’on-premise ou de single-tenant avec votre clé LLM. Étape suivante : la démo Enterprise, l’on-prem n’étant pas dans l’offre à 30 $.
+- **Aucun des trois si** vous fusionnez moins de cinq PR par semaine. Réévaluez quand le délai de revue devient le goulot.
+- Les liens produits mènent aux sites des éditeurs. CodeRabbit a un programme d’affiliation, mais PromptQuorum n’y participe pas et ne gagne rien avec ces liens.
+- Prix à la revue, limites de fichiers, anciens prix au poste et essai.
+- https://docs.coderabbit.ai/management/plans
+- Documentation des offres CodeRabbit
+- Offre Free, limites open source et paiement à la revue.
+- Offre Starter, prix du crédit, remises et Enterprise.
+- https://www.greptile.com/docs/account/billing-seats
+- Crédits par niveau de revue et par TREX.
+- https://www.greptile.com/docs/integrations/code-providers
+- Fournisseurs de code Greptile
+- Hébergeurs Git disponibles selon l’offre.
+- https://www.greptile.com/docs/security-review/setup
+- Activer Greptile Security Review
+- Activable sans Code Review.
+- https://www.greptile.com/docs/trex/overview
+- Fonctionnement et coût de l’agent de test.
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (Greptile)
+- Comparatif de l’éditeur avec les chiffres cités.
+- Prix Pro Team, crédits, essai et Enterprise.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- Modèles de déploiement Qodo
+- Options selon le fournisseur Git.
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- Retrait du plugin IDE de Qodo
+- Avis de retrait et remplacement.
+- Programme d’affiliation CodeRabbit (Dub)
+- Confirme les 30 $ par lead.
+- Confirme qu’il s’agit d’intégrations, pas d’affiliation.
+- [Meilleurs LLM locaux pour la revue de code](/fr/local-llms/best-local-llms-code-review) — relire avec un modèle local plutôt qu\'un bot SaaS
+- [La pile de développement pour LLM locaux](/fr/local-llms/local-llm-developer-stack) — où la revue s\'insère dans la chaine d\'outils
+- [Les LLM locaux dans les flux de développement](/fr/local-llms/local-llms-for-coding-workflows) — schémas de bout en bout pour les équipes
+- [Conformité en entreprise avec les LLM locaux](/fr/local-llms/enterprise-compliance-local-llms) — le contexte achats derriere la question on-premise
+- Comparatif de CodeRabbit, Greptile et Qodo comme bots de revue de code IA : tarifs à l’usage, plateformes Git, contexte, auto-hébergement et programmes d’affiliation.
+- C’est un service qui se connecte à votre plateforme Git et commente automatiquement les pull requests, en signalant bugs, problèmes de sécurité et écarts de style avant la relecture humaine. Il fonctionne comme application Git ou étape de CI et publie des commentaires en ligne avec un résumé.
+- CodeRabbit convient mieux si vous avez besoin d’Azure DevOps ou de revues gratuites sur des dépôts publics. Greptile convient mieux si vos bugs apparaissent entre fichiers, car il relit avec le contexte du dépôt entier. Aucun n’est meilleur partout ; testez les deux sur vos PR.
+- Combien coûte un bot de revue de code IA par mois ?
+- Cela dépend du volume. CodeRabbit facture aux nouveaux clients 1 $ la revue Essentials et 3 $ la revue Advanced. Greptile Pro coûte 1 $ le crédit, de 1 à 10 crédits par revue. Qodo Pro Team coûte 30 $ par mois pour 2 000 crédits, environ 19 revues, avec dépassement à 0,015 $. Les abonnements au post
+- Existe-t-il des offres gratuites ?
+- Oui. Greptile a une offre Starter de 50 crédits par mois pour un développeur. CodeRabbit relit gratuitement les dépôts publics, propose une offre Free plafonnée avec résumés de PR pour les dépôts privés et un essai Advanced de 14 jours. Qodo n’a pas d’offre gratuite permanente, mais un essai de 14 j
+- Lequel peut fonctionner on-premise ?
+- Les trois uniquement en Enterprise. Qodo propose single-tenant, on-premise et environnement isolé avec vos clés LLM. Greptile documente l’auto-hébergement, y compris isolé, avec vos fournisseurs LLM. L’auto-hébergement de CodeRabbit vise les clients Enterprise de 500 postes ou plus.
+- Qodo est-il la même société que CodiumAI ?
+- Oui. Qodo est le changement de nom de CodiumAI ; les produits et intégrations existants ont ete conservés sous le nouveau nom.
+- Aucun des trois ne publie de taux de faux positifs audité indépendamment. Tout pourcentage précis trouvé dans une analyse tierce doit être considéré comme non vérifié tant que l\'éditeur n\'a pas publié sa méthodologie de test. Menez plutôt votre propre pilote sur votre propre base de code : c\'est 
+- CodeRabbit oui, via Dub, à 30 $ par lead. La page « Partners » de Greptile liste des intégrations techniques et nous n’avons pas trouvé de programme public chez Qodo. PromptQuorum ne participe à aucun ; les liens de cette page ne rapportent rien.
+- Peut-on utiliser Greptile Security Review sans le relecteur de code ?
+- La documentation de configuration de Greptile indique qu’il n’est pas nécessaire d’activer Code Review pour activer Security Review sur des dépôts GitHub, mais l’organisation doit y avoir accès. La page tarifaire place les revues de sécurité et de conformité en Enterprise sans prix séparé : confirme
+- Greptile TREX remplace-t-il une pipeline CI ?
+- Non, gardez votre CI. TREX détermine les parcours utilisateur touchés par une PR, lance votre application dans un bac à sable, l’utilise comme un utilisateur et publie les résultats en vidéo. Il faut un environnement par dépôt, pour 3 crédits par exécution en plus de la revue.
+- Lequel détecte mieux les bugs sur plusieurs fichiers ?
+- Greptile est bâti sur le contexte du dépôt entier et son propre benchmark de 50 PR correctives annonce 41 bugs détectés contre 22 pour CodeRabbit. C’est un test de l’éditeur, CodeRabbit a depuis annoncé un nouveau moteur et PromptQuorum n’a testé aucun des deux. Essayez-les sur des PR aux bugs connu
+- Meilleurs outils de revue de code IA 2026
+- Meilleur au global — dès 1 $ la revue, quatre plateformes Git, dépôts publics gratuits
+- Meilleur contexte entre fichiers — 50 crédits gratuits par mois, 1 $ le crédit
+- Meilleur pour l’entreprise — on-premise ou single-tenant avec BYOK ; Pro Team 30 $/mois
+- CodeRabbit vs Greptile vs Qodo: melhor revisão de código com IA 2026
+- Melhor ferramenta de revisão de código com IA 2026
+- CodeRabbit a partir de US$ 1 por revisão, Greptile US$ 1 o crédito com 50 grátis por mês, Qodo US$ 30 por 2.000 créditos. Plataformas Git e preços.
+- Times de engenharia que automatizam revisão de pull requests
+- ferramenta de revisão de código com IA
+- ferramenta revisão de código IA 2026
+- bot de revisão de pull request
+- melhores bots de revisão de código IA 2026
+- **O CodeRabbit é nossa escolha para a maioria dos times: conecta-se ao GitHub, GitLab, Bitbucket e Azure DevOps, novos clientes pagam por revisão a partir de US$ 1 e repositórios públicos são revisados de graça. O Greptile é a escolha quando erros entre arquivos continuam passando: cada pull request
+- Qual ferramenta de revisão de código com IA e a melhor em 2026: CodeRabbit, Greptile ou Qodo?
+- **Escolha o CodeRabbit pela variedade de plataformas, o Greptile pelo contexto do repositório inteiro e o Qodo para ambientes regulados ou isolados.** Os três comentam automaticamente os pull requests e cobram novos clientes self-service por uso, não por assento. Decidem sua plataforma Git, o tipo d
+- **Melhor no geral:** CodeRabbit — a partir de US$ 1 por revisão, inclui Azure DevOps, grátis em repos públicos
+- **Melhor contexto:** Greptile — repositório inteiro, US$ 1 por crédito, 50 créditos grátis por mês
+- **Para empresas:** Qodo — on-prem ou isolado, BYOK e Gerrit (Enterprise); Pro Team US$ 30/mês
+- **Forma mais barata de começar:** o plano grátis do Greptile ou o CodeRabbit em repo público
+- **Nenhum dos três** se o time mescla menos de 5 PRs por semana
+- O que é um bot de revisão de código com IA?
+- Greptile vs CodeRabbit: frente a frente
+- Greptile: a escolha de repositório inteiro
+- Quais plataformas Git são suportadas?
+- Contexto regional: UE, Japão, China
+- **CodeRabbit** — novos clientes pagam por revisão: Essentials US$ 1 (até 25 arquivos), Advanced US$ 3 (até 50). Revisões grátis em repositórios públicos e teste Advanced de 14 dias sem cartão. Assinaturas por assento existentes mantêm o preço.
+- **Greptile** — plano Starter grátis com 50 créditos por mês para um desenvolvedor; Pro a US$ 1 por crédito sem taxa por assento. Revisão Base 1 crédito, Plus 3, Apex 10, e cada execução TREX mais 3.
+- **Qodo** — Pro Team por US$ 30 ao mês com 2.000 créditos (US$ 0,015 cada), cerca de 19 revisões, sem limite de usuários ou repos; teste de 14 dias sem cartão. On-prem e BYOK só no Enterprise.
+- Só o **CodeRabbit** tem um programa de afiliados público que conseguimos verificar: US$ 30 por lead via Dub. A página "Partners" do Greptile lista integrações técnicas, e não encontramos programa de afiliados público do Qodo.
+- **Open source e startups:** o Greptile é grátis para projetos open source não comerciais qualificados e dá 500 créditos por mês durante 6 meses a startups iniciais elegíveis; o Qodo cobre projetos públicos do GitHub com 200+ estrelas; o CodeRabbit é grátis em repos públicos.
+- **O custo agora depende do uso, não de assentos:** calcule pelo número de revisões, re-revisões e profundidade escolhida.
+- Nenhum dos três publica uma taxa de falsos positivos auditada de forma independente. Trate qualquer percentual visto em outro lugar como não verificado.
+- **Os três publicam comentários úteis; o desempate é sua plataforma Git, seu tipo de erro e sua revisão de segurança.** Percorra a lista e pare na primeira linha que descreve você.
+- **Parte dos repos está no Azure DevOps** → CodeRabbit ou Qodo. O Greptile não lista o Azure DevOps entre os provedores de código.
+- **Seus erros quebram algo entre arquivos** → Greptile. Revisa com o contexto de todo o código e pode sinalizar uma mudança que quebra uma função vários arquivos adiante.
+- **A segurança não aprova SaaS** → Qodo Enterprise (on-prem ou isolado, chaves de LLM próprias, Gerrit) ou a auto-hospedagem Enterprise do Greptile e do CodeRabbit.
+- **Quer testar antes de pagar** → os 50 créditos grátis mensais do Greptile ou o CodeRabbit em repositório público.
+- **Seu volume é baixo ou irregular** → os três podem ser pagos por uso; compare o preço por revisão no tamanho dos seus PRs.
+- A partir de US$ 1 por revisão; repos públicos grátis
+- CodeRabbit — teste grátis
+- 50 créditos/mês grátis; Pro US$ 1/crédito
+- Greptile — comece grátis (50 créditos)
+- Pro Team US$ 30/mês por 2.000 créditos
+- O que é um bot de revisão de código com IA?
+- **Um bot de revisão de código com IA se conecta ao seu host Git e comenta pull requests automaticamente, sinalizando bugs, problemas de segurança e desvios de estilo antes que um humano abra o diff.** Ele roda como app do GitHub/GitLab/Bitbucket ou como etapa de CI, e publica comentários em linha, u
+- Um bot de revisão de código com IA é um serviço que se conecta à sua plataforma Git e publica comentários de revisão automaticamente em cada pull request, sinalizando bugs, problemas de segurança e desvios de estilo antes de um humano olhar a mudança.
+- É um revisor que nunca dorme e nunca cansa. Ele não substitui o julgamento do seu engenheiro senior, mas pega os problemas mecânicos primeiro, para que a revisão humana comece com um diff mais limpo.
+- Use um bot de revisão se seu time já escreve código com um assistente e quer automatizar também a etapa de leitura. As categorias não competem: uma escreve, a outra lê.
+- **Nenhum vence em tudo: o CodeRabbit pela variedade com Azure DevOps, o Greptile pelo contexto do repositório, o Qodo pelas opções de implantação.** Data dos preços das páginas oficiais: 13/12/2026.
+- Muitas plataformas, incl. Azure DevOps
+- Contexto entre arquivos e repo inteiro
+- On-prem corporativo e BYOK
+- US$ 1 por revisão (Essentials)
+- 50 créditos grátis; Pro US$ 1/crédito
+- US$ 30/mês por 2.000 créditos
+- Repos públicos; plano Free; teste 14 dias
+- Plano Starter, 1 desenvolvedor
+- Teste 14 dias sem cartão; programa OSS
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Repos vinculados (5-20 por revisão)
+- Contexto de todo o código
+- Revisão multiagente entre repos
+- Enterprise, 500+ assentos
+- Enterprise (incl. isolado)
+- Enterprise: single-tenant, on-prem, BYOK
+- Sim — Dub, US$ 30 por lead
+- Não (Partners = integrações)
+- Os três cobram novos clientes self-service por uso: um time em que todos mesclam diariamente paga mais que um com poucos contribuidores. Conte um mês de PRs e re-revisões antes de decidir.
+- Greptile vs CodeRabbit: frente a frente
+- **O preço de tabela de uma revisão básica é o mesmo, US$ 1: decidem o contexto, as plataformas e quanto ruído de comentários o time aceita.** O comparativo do Greptile relata 41 de 50 erros reais detectados (82%) contra 22 (44%) do CodeRabbit. A mesma página cita o Code Review Bench da Martian: prec
+- Plus 3 ou Apex 10 créditos
+- Repos públicos; plano Free
+- Enterprise, 500+ assentos
+- TREX (3 créditos por execução)
+- Teste os dois nos mesmos PRs: um com erro conhecido entre arquivos e um limpo. Conte comentários úteis, erros não detectados e custo.
+- **O CodeRabbit é a recomendação padrão porque cobre os quatro grandes hosts Git, incluindo Azure DevOps, com preço por revisão fácil de entender.** Se há repos no Azure DevOps, costuma ser o primeiro a testar.
+- CodeRabbit — Melhor no geral
+- A partir de US$ 1 por revisão, quatro plataformas Git, repos públicos grátis
+- O CodeRabbit passou os novos clientes para preço por uso: um Carrot vale US$ 1, uma revisão Essentials custa 1 Carrot a cada 25 arquivos e uma Advanced 3 Carrots a cada 50, com revisão de segurança do pull request. Enterprise é sob consulta. Uma re-revisão após novo commit é cobrada de novo, e revis
+- GitHub, GitLab, Bitbucket e Azure DevOps, incluindo edições autogerenciadas
+- Revisões grátis em repos públicos e teste de 14 dias sem cartão
+- Sem taxa por assento e sem limite de taxa nas revisões pagas
+- Revisões em CLI e IDE além do bot de PR
+- Re-revisões e PRs grandes consomem Carrots extras
+- A revisão de segurança exige o Advanced (US$ 3)
+- Auto-hospedagem só para clientes Enterprise com 500 assentos ou mais
+- A partir de US$ 1 por revisão; repos públicos grátis
+- CodeRabbit — teste grátis
+- Use o CodeRabbit se precisa de uma só ferramenta para GitHub, GitLab, Bitbucket e Azure DevOps. Acompanhe as re-revisões se o time envia muitos commits pequenos a PRs abertos.
+- Greptile: a escolha de repositório inteiro
+- **O Greptile revisa cada pull request com o contexto do repositório inteiro, não só o diff, e assim detecta uma mudança que quebra uma função vários arquivos adiante.**
+- Contexto do repositório inteiro, 50 créditos grátis, US$ 1 o crédito
+- O ponto forte do Greptile é o contexto do código: ele observa como o trecho alterado é usado em outros lugares antes de comentar. O plano Starter grátis dá a um desenvolvedor 50 créditos por mês com repositórios ilimitados. O Pro não tem taxa por assento: o crédito custa US$ 1, é pré-pago e comparti
+- Contexto do repositório inteiro em todos os níveis
+- Plano grátis com 50 créditos por mês e repos ilimitados
+- Sem taxa por assento no Pro
+- GitHub, GitLab, Bitbucket e Cursor Origin na nuvem; auto-hospedagem no Enterprise
+- Azure DevOps não é listado
+- Servidores Git autogerenciados exigem Enterprise
+- Plus, Apex e TREX consomem créditos bem mais rápido que Base
+- 50 créditos/mês grátis; Pro US$ 1/crédito
+- Greptile — comece grátis (50 créditos)
+- Use o Greptile se o código tem dependências profundas entre módulos. Se os repos estão no Azure DevOps, escolha outra ferramenta.
+- **O Qodo é o que se deve considerar quando o obstáculo é a área de compras, não o produto.** O plano Enterprise oferece implantação single-tenant, on-premise ou isolada, chaves de LLM próprias e Gerrit.
+- On-prem ou single-tenant no Enterprise; Pro Team US$ 30/mês
+- O Qodo (antes CodiumAI) vende o Pro Team por US$ 30 ao mês com 2.000 créditos a US$ 0,015 cada, que estima em cerca de 19 revisões, ou uns US$ 1,55 por revisão em média. Não há taxa por assento nem limite de usuários ou repos; o excedente é cobrado à mesma tarifa até um teto que você define, e crédi
+- Single-tenant, on-premise ou isolado com chaves próprias (Enterprise)
+- GitHub, GitLab, Bitbucket, Azure DevOps e Gerrit
+- Usuários e repos ilimitados no Pro Team
+- Excedente à mesma tarifa, com teto de gastos
+- Sem plano grátis permanente
+- Créditos não usados expiram no fim do mês
+- On-prem, BYOK e Gerrit não entram no plano de US$ 30
+- Pro Team US$ 30/mês por 2.000 créditos
+- Use o Qodo se conformidade ou residência de dados decidem. Se o requisito é on-prem, agende a demo Enterprise: o plano de US$ 30 não inclui isso.
+- **Os três cobram novos clientes por uso, então o número de revisões pesa mais que o tamanho do time.** A tabela calcula um cenário: seis engenheiros que mesclam com regularidade, cerca de 120 revisões por mês, de até 25 arquivos e sem re-revisões.
+- Créditos pré-pagos, sem assentos
+- Pacote mensal de créditos
+- Cerca de US$ 186 (média de US$ 1,55)
+- Profundidade via Auto ou por repo
+- Excedente a US$ 0,015/crédito
+- Conte por um mês os PRs mesclados e os commits posteriores. Re-revisões são cobradas de novo, e um time que corrige muito cada PR pode gastar bem acima do previsto.
+- Clientes atuais do CodeRabbit por assento mantêm o preço (seis assentos Essentials no anual: US$ 144 por mês). Cada execução TREX do Greptile soma 3 créditos.
+- Quais plataformas Git são suportadas?
+- **CodeRabbit e Qodo cobrem GitHub, GitLab, Bitbucket e Azure DevOps; o Greptile cobre GitHub, GitLab, Bitbucket e Cursor Origin, mas não lista o Azure DevOps.** Servidores autogerenciados mudam o quadro.
+- **CodeRabbit** — GitHub e GitHub Enterprise Server, GitLab (nuvem e autogerenciado), Bitbucket Cloud e Data Center, Azure DevOps; além de revisões em CLI e IDE.
+- **Greptile** — GitHub.com, GitLab.com, Bitbucket Cloud e Cursor Origin (beta) na nuvem; GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea e Perforce exigem Enterprise.
+- **Qodo** — GitHub, GitLab, Bitbucket, Azure DevOps e Gerrit; a tabela de implantação não mostra on-prem para Bitbucket Cloud nem Azure DevOps Cloud.
+- **Gerrit** — entre os três, só o encontramos no Qodo, como recurso Enterprise.
+- Confira sua edição exata (nuvem ou autogerenciada) na documentação antes de um piloto.
+- **Tamanho do time, mistura de plataformas e restrições de compras decidem mais do que listas de recursos.** Cinco perfis cobrem a maioria dos leitores.
+- **Desenvolvedor solo** → o plano grátis do Greptile, 50 créditos por mês, ou o CodeRabbit grátis em repo público.
+- **Startup pequena com orçamento apertado** → Greptile com os créditos para startups se for elegível, ou CodeRabbit Essentials se precisar de Azure DevOps.
+- **Time médio em GitHub e GitLab** → CodeRabbit ou Greptile; compare os dois nos mesmos PRs.
+- **Empresa com exigência de residência de dados** → Qodo Enterprise, single-tenant ou on-prem com BYOK. Veja também [conformidade corporativa com LLMs locais](/pt/local-llms/enterprise-compliance-local-llms).
+- **Time com dependências profundas entre módulos** → Greptile. O contexto do repositório foi feito para erros de integração que a revisão por diff não vê.
+- Revisão de código com IA na UE, no Japão e na China
+- Um bot de revisão le seu código-fonte. Isso torna a escolha do fornecedor uma questão de governança de dados em três mercados importantes, e não apenas uma comparação de recursos.
+- Codigo-fonte que contém dados pessoais, credenciais ou referências a clientes recai sob o GDPR como qualquer outro tratamento, e um bot SaaS que envia diffs para um modelo hospedado nos EUA constitui transferência para fora da UE nos termos dos artigos 44 a 49, salvo indicação em contrário nos termo
+- O programa de governança de IA do METI empurra empresas japonesas para caminhos de dados auditáveis e, em trabalho regulado, para inferência on-premise. Para revisão de código, isso se traduz em preferir implantação auto-hospedada ou single-tenant a um revisor SaaS compartilhado, e em manter um regi
+- Sob a Lei de Segurança de Dados (数据安全法) e as regras da CAC para transferências transfronteiriças, o problema de conformidade é enviar código-fonte proprietário a um fornecedor de modelos estrangeiro, não o bot de revisão em si. Implantações que atendem times na China continental normalmente exigem q
+- Use implantação on-premise ou single-tenant em qualquer mercado onde você precise declarar para onde seu código-fonte foi e qual modelo o processou. Um revisor SaaS compartilhado serve onde nenhuma restrição dessas se aplica. Estas são informações gerais, não aconselhamento jurídico; avalie o seu ca
+- Erros comuns ao escolher um bot de revisão
+- Orçar por assento quando a cobrança é por revisão
+- Os novos planos self-service do CodeRabbit, Greptile e Qodo medem o uso. Conte PRs mesclados, commits posteriores e tamanho antes de estimar a fatura.
+- Usar o nível mais profundo em todo PR
+- Uma revisão Apex do Greptile custa 10 créditos contra 1 da Base, e o CodeRabbit Advanced o triplo do Essentials. Guarde o nível profundo para produção e mudanças grandes.
+- Não checar a plataforma Git antes do teste
+- Times no Azure DevOps às vezes começam um teste do Greptile supondo paridade com CodeRabbit e Qodo. Confirme sua edição na documentação do fornecedor.
+- Tratar números de detecção como auditados
+- Os "2M+ repositories" e "75M+ bugs detected" da página de afiliados do CodeRabbit e o benchmark próprio do Greptile são números de fornecedor. Faça um piloto de duas a quatro semanas e meça seus erros escapados.
+- Confundir uma página de parceiros técnicos com programa de afiliados
+- A página Partners do Greptile lista empresas cujas APIs ele integra, não um esquema de indicação. Procure comissão explicita por indicação: um mural de logos não é um programa de afiliados.
+- **Se seu time mescla menos de cinco pull requests por semana e o tempo de revisão já e de menos de um dia, um bot de revisão pago adiciona custo e ruido de comentários antes de gerar sinal suficiente para justificar a triagem.** O valor da revisão automatizada cresce com o volume; abaixo de certa va
+- Um gatilho útil: adote um bot de revisão na primeira vez que um bug chegar a produção e uma verificação mecânica o teria pego. Isso é evidência; "nossos concorrentes usam um" não é.
+- O que é um bot de revisão de código com IA?
+- É um serviço que se conecta à sua plataforma Git e comenta automaticamente os pull requests, apontando erros, falhas de segurança e desvios de estilo antes de um humano ver o diff. Funciona como app Git ou etapa de CI e publica comentários em linha e um resumo.
+- O CodeRabbit é melhor que o Greptile?
+- O CodeRabbit se encaixa melhor se você precisa de Azure DevOps ou quer revisões grátis em repos públicos. O Greptile se encaixa melhor se os erros surgem entre arquivos, pois revisa com o contexto do repositório inteiro. Nenhum é melhor sempre; teste os dois nos seus PRs.
+- Quanto custa por mês um bot de revisão de código com IA?
+- Depende do volume. O CodeRabbit cobra de novos clientes US$ 1 por revisão Essentials e US$ 3 por Advanced. O Greptile Pro custa US$ 1 por crédito, de 1 a 10 créditos por revisão. O Qodo Pro Team custa US$ 30 ao mês por 2.000 créditos, cerca de 19 revisões, com excedente a US$ 0,015. Assinaturas Code
+- Algum tem plano gratuito?
+- Sim. O Greptile tem um plano Starter com 50 créditos por mês para um desenvolvedor. O CodeRabbit revisa repos públicos de graça, oferece um plano Free limitado com resumos de PR para privados e teste Advanced de 14 dias. O Qodo não tem plano grátis permanente, mas tem teste de 14 dias e um programa 
+- Qual pode rodar on-premise?
+- Os três só no Enterprise. O Qodo oferece single-tenant, on-premise e ambiente isolado com chaves de LLM próprias. O Greptile documenta auto-hospedagem, inclusive isolada, com provedores de LLM próprios. A auto-hospedagem do CodeRabbit é para clientes Enterprise com 500 assentos ou mais.
+- Sim. Qodo é a renomeação da CodiumAI; produtos e integrações existentes foram mantidos sob o novo nome.
+- Nenhum dos três publica taxa de falsos positivos auditada de forma independente. Qualquer percentual preciso encontrado em análises de terceiros deve ser tratado como não verificado até o fornecedor publicar sua metodologia de teste. Rode seu próprio piloto na sua própria base de código: é o único n
+- O CodeRabbit sim, via Dub, com US$ 30 por lead. A página "Partners" do Greptile lista integrações técnicas e não encontramos programa público do Qodo. O PromptQuorum não participa de nenhum; os links desta página não geram receita.
+- Posso usar o Greptile Security Review sem o revisor de código?
+- A documentação de configuração do Greptile diz que não é preciso ativar o Code Review para ativar o Security Review em repositórios do GitHub, mas a organização precisa ter acesso. A página de preços lista revisões de segurança e conformidade no Enterprise sem preço separado; confirme com o Greptile
+- O Greptile TREX substitui uma pipeline de CI?
+- Não, mantenha sua CI. O TREX identifica quais fluxos de usuário um PR afeta, inicia seu app em um sandbox, usa como um usuário e publica resultados com vídeo. Precisa de um ambiente por repositório e custa 3 créditos por execução além da revisão.
+- Qual detecta melhor erros em vários arquivos?
+- O Greptile é baseado no contexto do repositório inteiro e, no próprio benchmark com 50 PRs de correção, relata 41 erros detectados contra 22 do CodeRabbit. É um teste do fornecedor, o CodeRabbit anunciou desde então um novo mecanismo e o PromptQuorum não testou nenhum dos dois. Rode ambos em PRs com
+- **Use o CodeRabbit se** quer ampla cobertura de plataformas Git, incluindo Azure DevOps. Próximo passo: o teste de 14 dias ou um repo público.
+- **Use o Greptile se** o código tem dependências profundas entre arquivos. Próximo passo: os 50 créditos grátis para ver se ele acha algo que escapou.
+- **Use o Qodo se** precisa de on-premise ou single-tenant com chave própria de LLM. Próximo passo: a demo Enterprise, pois on-prem não está no plano de US$ 30.
+- **Nenhum dos três se** você mescla menos de cinco PRs por semana. Reavalie quando o tempo de revisão virar o gargalo.
+- Os links de produto levam aos sites dos fornecedores. O CodeRabbit tem um programa de afiliados, mas o PromptQuorum não participa e não ganha nada com eles.
+- Preço por revisão, limites de arquivos, preços antigos por assento e teste.
+- https://docs.coderabbit.ai/management/plans
+- Documentação de planos do CodeRabbit
+- Plano Free, limites open source e pagamento por revisão.
+- Plano Starter, preço do crédito, descontos e Enterprise.
+- https://www.greptile.com/docs/account/billing-seats
+- Créditos por nível de revisão e por TREX.
+- https://www.greptile.com/docs/integrations/code-providers
+- Provedores de código do Greptile
+- Quais hosts Git há em cada plano.
+- https://www.greptile.com/docs/security-review/setup
+- Ativar o Greptile Security Review
+- Pode ser ativado sem Code Review.
+- https://www.greptile.com/docs/trex/overview
+- Como funciona o agente de testes e quanto custa.
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (Greptile)
+- Comparativo do fornecedor com os números citados.
+- Preço do Pro Team, créditos, teste e Enterprise.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- Modelos de implantação do Qodo
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- Fim do plugin de IDE do Qodo
+- Aviso de descontinuação e substituto.
+- Programa de afiliados do CodeRabbit (Dub)
+- Confirma US$ 30 por lead.
+- Página Partners do Greptile
+- Confirma que são integrações, não afiliados.
+- [Melhores LLMs locais para revisão de código](/pt/local-llms/best-local-llms-code-review) — revisar com modelo local em vez de bot SaaS
+- [Melhor assistente de código com IA usando LLM local](/pt/local-llms/best-ai-coding-assistant-local-llm) — as ferramentas que escrevem o diff que o bot lê
+- [A stack de desenvolvimento para LLMs locais](/pt/local-llms/local-llm-developer-stack) — onde a revisão entra na cadeia de ferramentas
+- [LLMs locais em fluxos de desenvolvimento](/pt/local-llms/local-llms-for-coding-workflows) — padrões ponta a ponta para times
+- [Conformidade corporativa com LLMs locais](/pt/local-llms/enterprise-compliance-local-llms) — o contexto de compras por tras da questão on-premise
+- CodeRabbit vs Greptile vs Qodo: melhor revisão de código com IA 2026
+- Comparativo de CodeRabbit, Greptile e Qodo como bots de revisão de código com IA: preços por uso, plataformas Git, contexto, auto-hospedagem e programas de afiliados.
+- O que é um bot de revisão de código com IA?
+- É um serviço que se conecta à sua plataforma Git e comenta automaticamente os pull requests, apontando erros, falhas de segurança e desvios de estilo antes de um humano ver o diff. Funciona como app Git ou etapa de CI e publica comentários em linha e um resumo.
+- O CodeRabbit é melhor que o Greptile?
+- O CodeRabbit se encaixa melhor se você precisa de Azure DevOps ou quer revisões grátis em repos públicos. O Greptile se encaixa melhor se os erros surgem entre arquivos, pois revisa com o contexto do repositório inteiro. Nenhum é melhor sempre; teste os dois nos seus PRs.
+- Quanto custa por mês um bot de revisão de código com IA?
+- Depende do volume. O CodeRabbit cobra de novos clientes US$ 1 por revisão Essentials e US$ 3 por Advanced. O Greptile Pro custa US$ 1 por crédito, de 1 a 10 créditos por revisão. O Qodo Pro Team custa US$ 30 ao mês por 2.000 créditos, cerca de 19 revisões, com excedente a US$ 0,015. Assinaturas Code
+- Algum tem plano gratuito?
+- Sim. O Greptile tem um plano Starter com 50 créditos por mês para um desenvolvedor. O CodeRabbit revisa repos públicos de graça, oferece um plano Free limitado com resumos de PR para privados e teste Advanced de 14 dias. O Qodo não tem plano grátis permanente, mas tem teste de 14 dias e um programa 
+- Qual pode rodar on-premise?
+- Os três só no Enterprise. O Qodo oferece single-tenant, on-premise e ambiente isolado com chaves de LLM próprias. O Greptile documenta auto-hospedagem, inclusive isolada, com provedores de LLM próprios. A auto-hospedagem do CodeRabbit é para clientes Enterprise com 500 assentos ou mais.
+- Sim. Qodo é a renomeação da CodiumAI; produtos e integrações existentes foram mantidos sob o novo nome.
+- Nenhum dos três publica taxa de falsos positivos auditada de forma independente. Qualquer percentual preciso encontrado em análises de terceiros deve ser tratado como não verificado até o fornecedor publicar sua metodologia de teste. Rode seu próprio piloto na sua própria base de código: é o único n
+- O CodeRabbit sim, via Dub, com US$ 30 por lead. A página "Partners" do Greptile lista integrações técnicas e não encontramos programa público do Qodo. O PromptQuorum não participa de nenhum; os links desta página não geram receita.
+- Posso usar o Greptile Security Review sem o revisor de código?
+- A documentação de configuração do Greptile diz que não é preciso ativar o Code Review para ativar o Security Review em repositórios do GitHub, mas a organização precisa ter acesso. A página de preços lista revisões de segurança e conformidade no Enterprise sem preço separado; confirme com o Greptile
+- O Greptile TREX substitui uma pipeline de CI?
+- Não, mantenha sua CI. O TREX identifica quais fluxos de usuário um PR afeta, inicia seu app em um sandbox, usa como um usuário e publica resultados com vídeo. Precisa de um ambiente por repositório e custa 3 créditos por execução além da revisão.
+- Qual detecta melhor erros em vários arquivos?
+- O Greptile é baseado no contexto do repositório inteiro e, no próprio benchmark com 50 PRs de correção, relata 41 erros detectados contra 22 do CodeRabbit. É um teste do fornecedor, o CodeRabbit anunciou desde então um novo mecanismo e o PromptQuorum não testou nenhum dos dois. Rode ambos em PRs com
+- Melhores ferramentas de revisão de código com IA 2026
+- Melhor no geral — a partir de US$ 1 por revisão, quatro plataformas Git, repos públicos grátis
+- Melhor contexto entre arquivos — 50 créditos grátis por mês, US$ 1 o crédito
+- Melhor para empresas — on-premise ou single-tenant com BYOK; Pro Team US$ 30/mês
+- CodeRabbitは1レビュー1ドルから、Greptileは1クレジット1ドルで月50無料、Qodoは2,000クレジット30ドル。対応Git基盤、自社運用、料金を比較。
+- **多くのチームにはCodeRabbitをおすすめします。GitHub、GitLab、Bitbucket、Azure DevOpsに接続でき、新規顧客はレビューごとに1ドルから支払い、公開リポジトリは無料でレビューされます。ファイルをまたぐ不具合がすり抜けるならGreptileです。リポジトリ全体の文脈で各プルリクエストをレビューし、1クレジット1ドル、開発者1人には月50クレジットが無料です。企業向けはQodoで、Enterpriseプランではシングルテナント、オンプレミス、隔離環境での導入、自社LLMキー、Gerritに対応します。**
+- **対応基盤の広さならCodeRabbit、リポジトリ全体の文脈ならGreptile、規制環境や隔離環境ならQodoです。** 3つともプルリクエストに自動コメントし、新規のセルフサービス顧客への課金は席数ではなく利用量です。決め手はGit基盤、見逃している不具合の種類、セキュリティ審査がSaaSを認めるかです。
+- **総合:** CodeRabbit — 1レビュー1ドルから、Azure DevOps対応、公開リポジトリ無料
+- **文脈の深さ:** Greptile — リポジトリ全体、1クレジット1ドル、月50クレジット無料
+- **企業向け:** Qodo — オンプレ・隔離環境、BYOK、Gerrit（Enterprise）。Pro Teamは月30ドル
+- **最も安く始める:** Greptileの無料枠、または公開リポジトリでのCodeRabbit
+- **CodeRabbit** — 新規顧客はレビュー課金：Essentialsは1ドル（25ファイルまで）、Advancedは3ドル（50ファイルまで）。公開リポジトリは無料、Advancedはカード不要の14日試用。既存の席課金契約は価格そのままです。
+- **Greptile** — 無料Starterは開発者1人に月50クレジット。Proは1クレジット1ドルで席料なし。Baseレビュー1、Plus 3、Apex 10クレジット、TREX実行はさらに3です。
+- **Qodo** — Pro Teamは月30ドルで2,000クレジット（1件0.015ドル）、約19レビュー分で利用者・リポジトリ数は無制限。カード不要の14日試用。オンプレとBYOKはEnterpriseのみ。
+- 確認できた公開アフィリエイト制度があるのは**CodeRabbit**のみで、Dub経由で1リード30ドルです。Greptileの「Partners」ページは技術連携の一覧で、Qodoの公開アフィリエイト制度は見つかりませんでした。
+- **OSS・スタートアップ向け:** Greptileは条件を満たす非商用OSSに無料、対象の初期スタートアップには6か月間月500クレジットを付与。Qodoはスター200以上の公開GitHubプロジェクト向け、CodeRabbitは公開リポジトリが無料です。
+- **費用は席数ではなく利用量で決まります:** レビュー数、再レビュー、選ぶ深さで見積もってください。
+- 3社とも第三者監査済みの誤検知率は公開していません。他所の具体的な割合は未検証として扱ってください。
+- **3つとも有用なコメントを返します。決め手はGit基盤、不具合の傾向、セキュリティ審査です。** 上から順に読み、当てはまる行で止めてください。
+- **一部のリポジトリがAzure DevOpsにある** → CodeRabbitかQodo。GreptileはAzure DevOpsを対応コードホストに挙げていません。
+- **ファイルをまたぐ不具合が多い** → Greptile。コード全体の文脈でレビューし、数ファイル先の関数を壊す変更を指摘できます。
+- **SaaSがセキュリティ審査を通らない** → Qodo Enterprise（オンプレ・隔離、自社LLMキー、Gerrit）、またはGreptileやCodeRabbitのEnterprise自社運用。
+- **支払う前に試したい** → Greptileの月50無料クレジット、または公開リポジトリのCodeRabbit。
+- **レビュー量が少ない・ばらつく** → 3つとも従量で支払えます。PRの規模で1件あたりの価格を比較してください。
+- Greptile — 無料で開始（50クレジット）
+- Pro Teamは月30ドルで2,000クレジット
+- **全項目で勝つ製品はありません。対応基盤はAzure DevOpsを含むCodeRabbit、文脈はGreptile、導入形態はQodoです。** 料金は各社の公式料金ページで2026年12月13日に確認しました。
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- 3社とも新規セルフサービス顧客は従量課金です。全員が毎日マージするチームは、一部の人だけがマージするチームより高くなります。契約前に1か月分のPRと再レビューを数えてください。
+- **基本レビュー1件の定価はどちらも1ドルなので、決め手は文脈、対応基盤、コメントの多さをどこまで許容できるかです。** Greptile自身の比較では、実際の不具合50件のうちGreptileが41件（82%）、CodeRabbitが22件（44%）を検出したとしています。同ページはMartianのCode Review Benchも引用し、適合率は84.3%対66.8%、再現率は53.0%対55.8%です。\n\nいずれもベンダーが公開した数値です。50件の試験はGreptile独自のもので、順位はエンジン更新のたびに変わります。CodeRabbitは新エンジンがファイル横断の不具合を旧版
+- 同じPRで両方試してください。横断する既知の不具合があるPRと問題のないPRを用意し、有用なコメント、見逃し、費用を数えます。
+- **Azure DevOpsを含む主要4つのGitホストに対応し、レビュー単価が分かりやすいため、標準のおすすめはCodeRabbitです。** Azure DevOpsにリポジトリがあるなら最初の候補です。
+- 1レビュー1ドルから、4つのGit基盤、公開リポジトリ無料
+- CodeRabbitは新規顧客を従量課金に移行しました。1 Carrotは1ドルで、Essentialsレビューは25ファイルごとに1 Carrot、Advancedは50ファイルごとに3 CarrotsでPRのセキュリティレビューも含みます。Enterpriseは個別見積もりです。新しいコミット後の再レビューは再度課金され、IDE・CLIレビューも同じ価格です。既存の席契約は価格そのまま（Essentialsは年払いで開発者あたり月24ドル、月払い30ドル）。公開リポジトリは制限付きで無料、Advancedはカード不要で14日試せます。
+- GitHub、GitLab、Bitbucket、Azure DevOps（自社管理版含む）
+- セキュリティレビューは3ドルのAdvancedが必要
+- 自社運用は500席以上のEnterprise顧客のみ
+- GitHub、GitLab、Bitbucket、Azure DevOpsを1つで扱いたい場合に向きます。小さなコミットを何度も積むチームは再レビュー回数に注意してください。
+- **Greptileは差分だけでなくリポジトリ全体の文脈で各プルリクエストをレビューするため、数ファイル先の関数を壊す変更を見つけられます。**
+- リポジトリ全体の文脈、月50クレジット無料、1クレジット1ドル
+- Greptileの強みはコードベースの文脈で、変更箇所がほかでどう使われているかを確認してからコメントします。無料Starterは開発者1人に月50クレジット、リポジトリ数は無制限です。Proは席料がなく、1ドルのクレジットを前払いして組織で共有します。Baseは1、Plusは3、Apexは10クレジットで、AutoがPRごとに選びます。サンドボックスでアプリを起動し影響する操作を試すTREXは3クレジット追加です。無料プランにCLIレビューはありません。
+- クラウドでGitHub、GitLab、Bitbucket、Cursor Origin。自社運用はEnterprise
+- 自社管理のGitサーバーはEnterpriseが必要
+- Plus、Apex、TREXはBaseより消費がかなり速い
+- Greptile — 無料で開始（50クレジット）
+- モジュール間の依存が深いコードに向きます。Azure DevOpsのリポジトリなら別の製品を選んでください。
+- **製品ではなく調達が障壁ならQodoです。** Enterpriseプランはシングルテナント、オンプレミス、隔離環境での導入、自社LLMキー、Gerritに対応します。
+- オンプレ・専有はEnterprise、Pro Teamは月30ドル
+- Qodo（旧CodiumAI）のPro Teamは月30ドルで2,000クレジット（1件0.015ドル）、同社の目安で約19レビュー、平均で1件約1.55ドルです。席料や利用者・リポジトリ数の上限はなく、超過分は設定した上限まで同じ単価で課金され、未使用分は毎月失効します。試用はカード不要の14日間で、恒久的な無料プランはありません。専有・オンプレ導入、自社LLMキー、GerritはEnterpriseが必要です。QodoのIDEプラグインは廃止され、ローカルレビューはAgentic Toolboxで行います。
+- 自社LLMキーでの専有、オンプレ、隔離導入（Enterprise）
+- オンプレ、BYOK、Gerritは30ドルのプランに含まれない
+- Pro Teamは月30ドルで2,000クレジット
+- コンプライアンスやデータの所在が決め手ならQodoです。オンプレが必須ならEnterpriseのデモを申し込んでください。30ドルのプランには含まれません。
+- 各ツールの実際の費用は？Greptileの料金も比較
+- **3社とも新規顧客は従量課金なので、人数よりレビュー件数で請求が決まります。** 表は、定期的にマージする6人で月約120レビュー、各25ファイル以内、再レビューなしの例です。
+- まず1か月分のマージPRと追加コミットを数えてください。再レビューは再課金されるため、PRごとに修正が多いチームは想定を大きく超えることがあります。
+- CodeRabbitの既存の席課金顧客は価格そのままです（Essentials 6席の年払いで月144ドル）。GreptileのTREX実行は1件3クレジット追加です。
+- **CodeRabbitとQodoはGitHub、GitLab、Bitbucket、Azure DevOpsに対応。GreptileはGitHub、GitLab、Bitbucket、Cursor Originに対応しますが、Azure DevOpsの記載がありません。** 自社管理サーバーでは状況がさらに変わります。
+- **CodeRabbit** — GitHubとGitHub Enterprise Server、GitLab（クラウド・自社管理）、Bitbucket CloudとData Center、Azure DevOps。CLIとIDEのレビューも可能。
+- **Greptile** — クラウドプランはGitHub.com、GitLab.com、Bitbucket Cloud、Cursor Origin（ベータ）。GitHub Enterprise Server、GitLab Self-Managed、Bitbucket Data Center、Gitea、PerforceはEnterprise。
+- **Qodo** — GitHub、GitLab、Bitbucket、Azure DevOps、Gerrit。導入形態の表ではBitbucket CloudとAzure DevOps Cloudにオンプレはありません。
+- **Gerrit** — この3社ではQodoのEnterprise機能としてのみ確認できました。
+- 試験導入の前に、使っている版（クラウドか自社管理か）を公式文書で確認してください。
+- **個人開発者** → Greptileの月50クレジット無料枠、または公開リポジトリでのCodeRabbit無料利用。
+- **費用を抑えたい小規模スタートアップ** → 対象ならGreptileのスタートアップ向けクレジット、Azure DevOpsが必要ならCodeRabbit Essentials。
+- **GitHubとGitLabを併用する中規模チーム** → CodeRabbitかGreptile。同じPRで比較してください。
+- **データ所在の要件がある企業** → Qodo Enterprise（専有かオンプレ、BYOK）。[ローカルLLMの企業コンプライアンス](/ja/local-llms/enterprise-compliance-local-llms)も参照。
+- **モジュール間の依存が深いチーム** → Greptile。差分レビューが見逃す結合の不具合に向いた文脈理解です。
+- 個人データ、認証情報、顧客への言及を含むソースコードは他の処理と同様にGDPRの対象であり、差分を米国ホストのモデルへ送るSaaSボットは、ベンダーの契約条件とインフラに別段の定めがない限り、第44条から第49条にいうEU域外移転にあたります。選定したベンダーとは第28条に基づく処理者契約が必要で、CNILはコードが実際にどこへ行くのかを示せることを求めています。機微な業務データにはローカルAIをという同機関の推奨も同じ方向を指しています。自社鍵を使うQodo Enterpriseのような自社運用やオンプレミスのレビュー環境なら、接続するモデルも同じ境界内で動かす場合に、コードとモデル呼び出し
+- ソースコードがどこへ行き、どのモデルが処理したかを申告できる必要がある市場では、オンプレミスまたはシングルテナント導入を使ってください。そうした制約がない場所では共有型SaaSレビューアーで問題ありません。これは一般的な情報であり、法的助言ではありません。個別の事情は専門家に確認してください。
+- CodeRabbit、Greptile、Qodoの新しいセルフサービスプランは利用量で課金します。月額を見積もる前にマージPR数、追加コミット、規模を数えてください。
+- GreptileのApexは10クレジット（Baseは1）、CodeRabbit AdvancedはEssentialsの3倍です。深い段階は本番ブランチと大きな変更に限りましょう。
+- Azure DevOpsのチームが、CodeRabbitやQodoと同等と考えてGreptileの試用を始めることがあります。公式文書で版を確認してください。
+- CodeRabbitのアフィリエイトページの「2M+ repositories」「75M+ bugs detected」やGreptile自身のベンチマークはベンダー発表です。2～4週間の試験で自社の見逃し率を測ってください。
+- Git基盤に接続し、プルリクエストに自動でコメントするサービスです。人が差分を見る前に、バグ、セキュリティ問題、スタイル違反を指摘します。GitアプリやCIの一工程として動き、行コメントと要約を投稿します。
+- Azure DevOpsが必要、または公開リポジトリを無料でレビューしたいならCodeRabbitが向きます。ファイルをまたぐ不具合が多いなら、リポジトリ全体の文脈でレビューするGreptileが向きます。常にどちらかが上ではないので、自社のPRで両方試してください。
+- 件数次第です。CodeRabbitは新規顧客にEssentialsレビュー1ドル、Advanced 3ドルを課金します。Greptile Proは1クレジット1ドルで1レビュー1～10クレジット。Qodo Pro Teamは月30ドルで2,000クレジット（約19レビュー）、超過は0.015ドルです。既存のCodeRabbit席契約は価格そのままです。
+- あります。Greptileは開発者1人向けに月50クレジットのStarterがあります。CodeRabbitは公開リポジトリが無料で、非公開向けにはPR要約の制限付きFreeプランとAdvancedの14日試用があります。Qodoに恒久無料プランはありませんが、14日試用とスター200以上の公開GitHubプロジェクト向け制度があります。
+- 3つともEnterpriseのみです。Qodoは自社LLMキーでの専有、オンプレ、隔離環境を提供します。Greptileは独自LLM提供元を使う自社運用（隔離環境含む）を文書化しています。CodeRabbitの自社運用は500席以上のEnterprise顧客向けです。
+- 3製品とも独立監査を受けた誤検知率を公表していません。第三者の分析で見かける具体的な数値は、ベンダーが試験方法を公開するまで未検証として扱ってください。代わりに自社のコードベースで自らパイロットを行ってください。自分たちの状況を表す数値はそれだけです。
+- CodeRabbitはDub経由で1リード30ドルです。Greptileの「Partners」ページは技術連携の一覧で、Qodoの公開制度は見つかりませんでした。PromptQuorumはどれにも参加しておらず、このページのリンクから収益はありません。
+- コードレビューなしでGreptile Security Reviewを使えますか？
+- Greptileの設定文書では、GitHubリポジトリでSecurity Reviewを有効にするのにCode Reviewを有効にする必要はないとされていますが、組織に利用権限が必要です。料金ページではセキュリティ・コンプライアンスレビューがEnterprise欄にあり個別価格の表示はないため、Greptileに確認してください。
+- Greptile TREXはCIの代わりになりますか？
+- いいえ、CIは残してください。TREXはPRが影響する利用者の操作を特定し、サンドボックスでアプリを起動して利用者のように操作し、動画付きで結果を投稿します。リポジトリごとに環境が必要で、レビューに加え1回3クレジットです。
+- Greptileはリポジトリ全体の文脈を軸にし、自社の50件の修正PRベンチマークで検出41件、CodeRabbitは22件と発表しています。ベンダー実施の試験で、CodeRabbitはその後新しいレビューエンジンを発表しており、PromptQuorumはどちらも試していません。原因が分かっているPRで両方を試してください。
+- **CodeRabbitを選ぶのは** Azure DevOpsを含む幅広いGit対応がほしい場合。次の一歩は14日試用か公開リポジトリです。
+- **Greptileを選ぶのは** ファイル横断の依存が深い場合。次の一歩は無料50クレジットで見逃しを拾えるか確認することです。
+- **Qodoを選ぶのは** 自社LLMキーのオンプレや専有導入が必要な場合。次の一歩はEnterpriseデモです。オンプレは30ドルのプランに含まれません。
+- **どれも不要なのは** 週5PR未満の場合。レビュー待ち時間がボトルネックになったら再検討してください。
+- 製品リンクは各社の公式サイトに向いています。CodeRabbitにはアフィリエイト制度がありますが、PromptQuorumは参加しておらず収益はありません。
+- レビュー単価、ファイル上限、旧席料金、14日試用。
+- https://docs.coderabbit.ai/management/plans
+- Freeプラン、OSS上限、レビュー課金の仕組み。
+- Starter、クレジット価格、割引、Enterprise。
+- https://www.greptile.com/docs/account/billing-seats
+- https://www.greptile.com/docs/integrations/code-providers
+- https://www.greptile.com/docs/security-review/setup
+- Greptile Security Reviewの設定
+- https://www.greptile.com/docs/trex/overview
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit（Greptile）
+- Pro Teamの価格、クレジット、試用、Enterprise。
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- AIコードレビューボットのCodeRabbit、Greptile、Qodoを比較。従量課金の料金、対応Gitプラットフォーム、文脈の深さ、自社運用、アフィリエイト制度。
+- Git基盤に接続し、プルリクエストに自動でコメントするサービスです。人が差分を見る前に、バグ、セキュリティ問題、スタイル違反を指摘します。GitアプリやCIの一工程として動き、行コメントと要約を投稿します。
+- Azure DevOpsが必要、または公開リポジトリを無料でレビューしたいならCodeRabbitが向きます。ファイルをまたぐ不具合が多いなら、リポジトリ全体の文脈でレビューするGreptileが向きます。常にどちらかが上ではないので、自社のPRで両方試してください。
+- 件数次第です。CodeRabbitは新規顧客にEssentialsレビュー1ドル、Advanced 3ドルを課金します。Greptile Proは1クレジット1ドルで1レビュー1～10クレジット。Qodo Pro Teamは月30ドルで2,000クレジット（約19レビュー）、超過は0.015ドルです。既存のCodeRabbit席契約は価格そのままです。
+- あります。Greptileは開発者1人向けに月50クレジットのStarterがあります。CodeRabbitは公開リポジトリが無料で、非公開向けにはPR要約の制限付きFreeプランとAdvancedの14日試用があります。Qodoに恒久無料プランはありませんが、14日試用とスター200以上の公開GitHubプロジェクト向け制度があります。
+- 3つともEnterpriseのみです。Qodoは自社LLMキーでの専有、オンプレ、隔離環境を提供します。Greptileは独自LLM提供元を使う自社運用（隔離環境含む）を文書化しています。CodeRabbitの自社運用は500席以上のEnterprise顧客向けです。
+- 3製品とも独立監査を受けた誤検知率を公表していません。第三者の分析で見かける具体的な数値は、ベンダーが試験方法を公開するまで未検証として扱ってください。代わりに自社のコードベースで自らパイロットを行ってください。自分たちの状況を表す数値はそれだけです。
+- CodeRabbitはDub経由で1リード30ドルです。Greptileの「Partners」ページは技術連携の一覧で、Qodoの公開制度は見つかりませんでした。PromptQuorumはどれにも参加しておらず、このページのリンクから収益はありません。
+- コードレビューなしでGreptile Security Reviewを使えますか？
+- Greptileの設定文書では、GitHubリポジトリでSecurity Reviewを有効にするのにCode Reviewを有効にする必要はないとされていますが、組織に利用権限が必要です。料金ページではセキュリティ・コンプライアンスレビューがEnterprise欄にあり個別価格の表示はないため、Greptileに確認してください。
+- Greptile TREXはCIの代わりになりますか？
+- いいえ、CIは残してください。TREXはPRが影響する利用者の操作を特定し、サンドボックスでアプリを起動して利用者のように操作し、動画付きで結果を投稿します。リポジトリごとに環境が必要で、レビューに加え1回3クレジットです。
+- Greptileはリポジトリ全体の文脈を軸にし、自社の50件の修正PRベンチマークで検出41件、CodeRabbitは22件と発表しています。ベンダー実施の試験で、CodeRabbitはその後新しいレビューエンジンを発表しており、PromptQuorumはどちらも試していません。原因が分かっているPRで両方を試してください。
+- 総合 — 1レビュー1ドルから、4つのGit基盤、公開リポジトリ無料
+- ファイル横断の文脈 — 月50クレジット無料、1クレジット1ドル
+- 企業向け — BYOKのオンプレ・専有、Pro Teamは月30ドル
+- CodeRabbit 每次审查 1 美元起，Greptile 每个额度 1 美元、每月赠 50 个，Qodo 30 美元含 2,000 额度。对比 Git 平台、自托管与价格。
+- **对大多数团队，我们推荐 CodeRabbit：支持 GitHub、GitLab、Bitbucket 和 Azure DevOps，新客户按次付费、每次审查 1 美元起，公开仓库免费审查。如果跨文件的缺陷总是漏网，选 Greptile：结合整个仓库的上下文审查每个拉取请求，每个额度 1 美元，单个开发者每月有 50 个免费额度。企业选 Qodo：Enterprise 套餐支持单租户、本地或隔离部署、自带 LLM 密钥以及 Gerrit。**
+- **要平台覆盖广选 CodeRabbit，要全仓库上下文选 Greptile，受监管或隔离环境选 Qodo。** 三者都会自动评论拉取请求，对新的自助客户都按用量而非席位计费。关键在于你的 Git 平台、漏掉的缺陷类型，以及安全审查是否接受 SaaS 供应商。
+- **综合首选：** CodeRabbit — 每次审查 1 美元起，支持 Azure DevOps，公开仓库免费
+- **上下文最佳：** Greptile — 全仓库上下文，1 额度 1 美元，每月 50 个免费额度
+- **企业首选：** Qodo — 本地或隔离部署、BYOK、Gerrit（Enterprise）；Pro Team 每月 30 美元
+- **最省钱的起步：** Greptile 免费层，或在公开仓库上用 CodeRabbit
+- **每周少于 5 个 PR 的团队** 三个都不必用
+- Greptile 与 CodeRabbit 正面对比
+- **CodeRabbit** — 新客户按次付费：Essentials 每次 1 美元（最多 25 个文件），Advanced 3 美元（最多 50 个）。公开仓库免费，Advanced 可免卡试用 14 天。现有席位订阅价格不变。
+- **Greptile** — 免费 Starter 层为单个开发者每月 50 个额度；Pro 每额度 1 美元，无席位费。Base 审查 1 个额度，Plus 3 个，Apex 10 个，TREX 运行另加 3 个。
+- **Qodo** — Pro Team 每月 30 美元含 2,000 额度（每个 0.015 美元），约 19 次审查，不限用户和仓库；免卡试用 14 天。本地部署与 BYOK 仅限 Enterprise。
+- 我们能核实的公开联盟计划只有 **CodeRabbit**：经 Dub，每条线索 30 美元。Greptile 的 "Partners" 页面是技术集成清单，未找到 Qodo 的公开联盟计划。
+- **开源与初创优惠：** Greptile 对符合条件的非商业开源项目免费，并给合格的早期初创公司连续 6 个月每月 500 额度；Qodo 支持 200 星以上的公开 GitHub 项目；CodeRabbit 在公开仓库上免费。
+- **成本现在取决于用量而非席位：** 按审查次数、复审次数和所选深度做预算。
+- 三家都没有公布经独立审计的误报率。其他地方看到的具体百分比应视为未经核实。
+- **三者都能给出有用的评论，决定因素是 Git 平台、缺陷类型和安全审查。** 按顺序往下看，停在第一条符合你情况的。
+- **部分仓库在 Azure DevOps** → CodeRabbit 或 Qodo。Greptile 的代码平台列表中没有 Azure DevOps。
+- **漏掉的缺陷是跨文件破坏** → Greptile。它结合整个代码库审查，能指出破坏了几个文件之外函数的改动。
+- **安全审查不接受 SaaS** → Qodo Enterprise（本地或隔离部署、自带 LLM 密钥、Gerrit），或 Greptile、CodeRabbit 的 Enterprise 自托管。
+- **想先免费试用** → Greptile 每月 50 个免费额度，或在公开仓库上用 CodeRabbit。
+- **审查量少或不均匀** → 三者都可按用量付费；按你的 PR 规模比较单次价格。
+- Pro Team 每月 30 美元含 2,000 额度
+- **没有哪款样样占优：CodeRabbit 胜在平台覆盖（含 Azure DevOps），Greptile 胜在仓库上下文，Qodo 胜在部署方式。** 价格已于 2026 年 12 月 13 日在各家官方价格页核实。
+- GitHub、GitLab、Bitbucket、Azure DevOps
+- GitHub、GitLab、Bitbucket、Cursor Origin
+- 三家对新的自助客户都按用量计费：人人每天合并的团队比只有少数人合并的团队花得多。签约前先统计一个月的 PR 和复审次数。
+- Greptile 与 CodeRabbit 正面对比
+- **基础审查的标价相同，都是 1 美元，因此取决于上下文、平台以及团队能容忍多少评论噪音。** Greptile 自家的对比称，在 50 个真实缺陷中 Greptile 检出 41 个（82%），CodeRabbit 检出 22 个（44%）。同一页面还引用了 Martian 的 Code Review Bench：精确率 84.3% 对 66.8%，召回率 53.0% 对 55.8%。\n\n这些都是厂商发布的数字：50 个 PR 的测试由 Greptile 自行完成，排名也会随引擎更新而变化。CodeRabbit 称其新审查引擎比上一版多发现 70% 的跨文件缺陷。PromptQuorum
+- 用相同的 PR 试两款：一个含已知跨文件缺陷，一个干净。统计有用评论、漏检缺陷和费用。
+- **CodeRabbit 覆盖含 Azure DevOps 在内的四大 Git 平台，按次价格也容易算，因此是默认推荐。** 仓库在 Azure DevOps 上的，通常先试它。
+- 每次审查 1 美元起，四大 Git 平台，公开仓库免费
+- CodeRabbit 已让新客户转为按用量计费：1 个 Carrot 等于 1 美元，Essentials 审查每 25 个文件收 1 个 Carrot，Advanced 每 50 个文件收 3 个并包含 PR 安全审查，Enterprise 另议。新提交后的复审会再次计费，IDE 与 CLI 审查价格相同。现有席位订阅价格不变（Essentials 按年付每开发者每月 24 美元，按月 30 美元）。公开仓库可免费审查（有限额），Advanced 可免卡试用 14 天。
+- 支持 GitHub、GitLab、Bitbucket、Azure DevOps，含自管版本
+- 自托管仅限 500 席以上的 Enterprise 客户
+- 需要一个工具覆盖 GitHub、GitLab、Bitbucket 和 Azure DevOps 时选它。团队常在打开的 PR 上推小提交的，要留意复审次数。
+- **Greptile 结合整个仓库的上下文审查每个拉取请求，而不只看差异，因此能发现破坏几个文件之外函数的改动。**
+- 全仓库上下文，每月 50 个免费额度，1 美元一个
+- Greptile 的卖点是代码库上下文：评论前先看改动代码在别处如何被使用。免费 Starter 层给单个开发者每月 50 个额度、仓库数不限。Pro 无席位费，额度每个 1 美元，预付并由组织共享。Base 审查 1 个额度，Plus 3 个，Apex 10 个，Auto 按 PR 自动选档。TREX 在沙箱中运行你的应用并测试受影响的流程，另加 3 个额度。免费套餐不含 CLI 审查。
+- 云套餐支持 GitHub、GitLab、Bitbucket、Cursor Origin；Enterprise 可自托管
+- Plus、Apex、TREX 比 Base 消耗快得多
+- 代码库模块间依赖深时选它。仓库在 Azure DevOps 上请选别的工具。
+- **当障碍在采购而不在产品时，应考虑 Qodo。** Enterprise 套餐提供单租户、本地或隔离部署、自带 LLM 密钥和 Gerrit 支持。
+- Enterprise 支持本地或单租户；Pro Team 每月 30 美元
+- Qodo（原 CodiumAI）的 Pro Team 每月 30 美元含 2,000 额度（每个 0.015 美元），官方估计约 19 次审查，平均每次约 1.55 美元。无席位费、不限用户和仓库；超额按同一单价收费，可设置上限，未用额度每月清零。试用 14 天、无需信用卡，没有永久免费套餐。单租户或本地部署、自带密钥和 Gerrit 需要 Enterprise。Qodo 的 IDE 插件已停用，本地审查改用 Agentic Toolbox。
+- 自带 LLM 密钥的单租户、本地或隔离部署（Enterprise）
+- 支持 GitHub、GitLab、Bitbucket、Azure DevOps 和 Gerrit
+- 本地部署、BYOK、Gerrit 不在 30 美元套餐内
+- Pro Team 每月 30 美元含 2,000 额度
+- 合规或数据驻留是决定因素时选 Qodo。如果必须本地部署，请预约 Enterprise 演示，30 美元套餐不包含。
+- **三家对新客户都按用量计费，账单更取决于审查次数而非团队人数。** 下表按一个场景计算：6 名经常合并的工程师，每月约 120 次审查，每次不超过 25 个文件且无复审。
+- 先统计一个月合并的 PR 和后续提交。复审会再次收费，每个 PR 多次修改的团队花费可能远超预期。
+- CodeRabbit 现有席位客户价格不变（6 个 Essentials 席位按年付为每月 144 美元）。Greptile 的 TREX 每次另加 3 个额度。
+- **CodeRabbit 与 Qodo 支持 GitHub、GitLab、Bitbucket 和 Azure DevOps；Greptile 支持 GitHub、GitLab、Bitbucket 和 Cursor Origin，但未列出 Azure DevOps。** 自管服务器情况又有不同。
+- **CodeRabbit** — GitHub 与 GitHub Enterprise Server、GitLab（云端与自管）、Bitbucket Cloud 与 Data Center、Azure DevOps；另有 CLI 和 IDE 审查。
+- **Greptile** — 云套餐支持 GitHub.com、GitLab.com、Bitbucket Cloud、Cursor Origin（测试版）；GitHub Enterprise Server、GitLab Self-Managed、Bitbucket Data Center、Gitea 与 Perforce 需 Enterprise。
+- **Qodo** — GitHub、GitLab、Bitbucket、Azure DevOps 和 Gerrit；其部署表显示 Bitbucket Cloud 与 Azure DevOps Cloud 没有本地部署。
+- **Gerrit** — 三家中我们只在 Qodo 找到，属于 Enterprise 功能。
+- 试点前请在官方文档核对你使用的版本（云端或自管）。
+- **独立开发者** → Greptile 每月 50 额度的免费层，或在公开仓库上免费用 CodeRabbit。
+- **预算有限的小型初创** → 符合条件时用 Greptile 的初创额度；需要 Azure DevOps 时用 CodeRabbit Essentials。
+- **同时用 GitHub 和 GitLab 的中型团队** → CodeRabbit 或 Greptile，在相同的 PR 上对比。
+- **有数据驻留要求的企业** → Qodo Enterprise，单租户或本地部署加 BYOK。另见[本地 LLM 企业合规](/zh/local-llms/enterprise-compliance-local-llms)。
+- **模块依赖很深的团队** → Greptile。全仓库上下文专门针对只看差异会漏掉的集成缺陷。
+- 包含个人数据、凭据或客户信息的源代码与其他处理活动一样受 GDPR 约束，而把差异发送到美国托管模型的 SaaS 机器人，除非供应商条款与基础设施另有说明，否则构成第 44 至 49 条意义上的欧盟境外传输。你需要与所选供应商签订第 28 条下的处理者协议，法国数据保护机构 CNIL 期望你能说明代码实际去了哪里；其关于敏感业务数据宜用本地 AI 的建议也指向同一方向。使用自有密钥的 Qodo Enterprise 等自托管或本地部署方案，只要所接模型也部署在同一边界内，就可以让代码和模型调用不出该边界。
+- 在任何你必须说明源代码去向以及由哪个模型处理的市场，都应采用本地或单租户部署。在不存在此类限制的地方，共享式 SaaS 审查者完全够用。以上为一般信息，不构成法律建议；请就具体情况咨询数据保护专业人士。
+- CodeRabbit、Greptile、Qodo 的新自助套餐按用量计费。估算月费前先统计合并 PR、后续提交和 PR 规模。
+- Greptile Apex 审查 10 个额度，Base 只要 1 个；CodeRabbit Advanced 是 Essentials 的三倍。把深度档留给生产分支和大改动。
+- 用 Azure DevOps 的团队有时以为 Greptile 与 CodeRabbit、Qodo 能力一致就开始试用。请先在官方文档核对版本。
+- CodeRabbit 联盟页面上的 "2M+ repositories"、"75M+ bugs detected" 以及 Greptile 自家基准都是厂商数据。做两到四周试点，测量自己的漏检率。
+- 它是连接到 Git 平台、自动评论拉取请求的服务，在人工查看差异前指出缺陷、安全问题和风格违规。它以 Git 应用或 CI 步骤运行，发布行内评论和摘要。
+- CodeRabbit 比 Greptile 好吗？
+- 需要 Azure DevOps 或想免费审查公开仓库时，CodeRabbit 更合适。缺陷来自跨文件破坏时，Greptile 更合适，因为它结合整个仓库审查。没有绝对更好的，请用自己的 PR 两个都试。
+- 取决于审查量。CodeRabbit 对新客户每次 Essentials 审查收 1 美元、Advanced 3 美元。Greptile Pro 每额度 1 美元，每次审查 1 到 10 个额度。Qodo Pro Team 每月 30 美元含 2,000 额度，约 19 次审查，超额每额度 0.015 美元。CodeRabbit 现有席位订阅价格不变。
+- 有。Greptile 有 Starter 层，单个开发者每月 50 个额度。CodeRabbit 免费审查公开仓库，为私有仓库提供有限额、含 PR 摘要的 Free 套餐以及 14 天 Advanced 试用。Qodo 没有永久免费套餐，但有 14 天试用和面向 200 星以上公开 GitHub 项目的计划。
+- 三者都只在 Enterprise 提供。Qodo 支持单租户、本地和隔离部署并可自带 LLM 密钥。Greptile 文档介绍了可用自定义 LLM 提供商的自托管（含隔离环境）。CodeRabbit 的自托管面向 500 席以上的 Enterprise 客户。
+- 三者均未公布经独立审计的误报率。在第三方分析中看到的任何精确百分比，在厂商公布测试方法之前都应视为未经核实。更好的做法是在你自己的代码库上做试点：那是唯一能描述你自身情况的数字。
+- CodeRabbit 有，经 Dub，每条线索 30 美元。Greptile 的 "Partners" 页面是技术集成清单，未找到 Qodo 的公开计划。PromptQuorum 未参与任何一个，本页链接不带来收入。
+- 不用代码审查，能单独使用 Greptile Security Review 吗？
+- Greptile 的设置文档称，为 GitHub 仓库开启 Security Review 无需开启 Code Review，但组织需要拥有访问权限。价格页把安全与合规审查列在 Enterprise 下且未单独标价，请向 Greptile 确认权限和费用。
+- Greptile TREX 能取代 CI 流水线吗？
+- 不能，请保留 CI。TREX 找出 PR 影响的用户流程，在沙箱中启动应用，像用户一样操作，并附视频发布结果。每个仓库需要配置环境，每次运行在审查费用外另收 3 个额度。
+- Greptile 以全仓库上下文为核心，其自家 50 个修复 PR 的基准称检出 41 个，CodeRabbit 为 22 个。这是厂商自测，CodeRabbit 之后发布了新的审查引擎，PromptQuorum 两者都未测试。请用已知缺陷的 PR 各跑一遍。
+- **选 CodeRabbit：** 需要包含 Azure DevOps 的广泛 Git 支持。下一步：开始 14 天试用，或接入一个公开仓库。
+- **选 Greptile：** 代码有深层跨文件依赖。下一步：用 50 个免费额度看它能否发现你漏掉的问题。
+- **选 Qodo：** 需要自带密钥的本地或单租户部署。下一步：预约 Enterprise 演示，30 美元套餐不含本地部署。
+- **三个都不用：** 每周少于 5 个 PR。等审查周期成为瓶颈时再评估。
+- 产品链接指向各厂商官网。CodeRabbit 有联盟计划，但 PromptQuorum 未参与，这些链接不带来任何收入。
+- https://docs.coderabbit.ai/management/plans
+- Starter 层、额度价格、折扣与 Enterprise 功能。
+- https://www.greptile.com/docs/account/billing-seats
+- https://www.greptile.com/docs/integrations/code-providers
+- https://www.greptile.com/docs/security-review/setup
+- 开启 Greptile Security Review
+- https://www.greptile.com/docs/trex/overview
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit（Greptile）
+- Pro Team 价格、额度、试用与 Enterprise。
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- 对比 AI 代码审查机器人 CodeRabbit、Greptile 与 Qodo：按用量计费、Git 平台支持、上下文深度、自托管与联盟计划。
+- 它是连接到 Git 平台、自动评论拉取请求的服务，在人工查看差异前指出缺陷、安全问题和风格违规。它以 Git 应用或 CI 步骤运行，发布行内评论和摘要。
+- CodeRabbit 比 Greptile 好吗？
+- 需要 Azure DevOps 或想免费审查公开仓库时，CodeRabbit 更合适。缺陷来自跨文件破坏时，Greptile 更合适，因为它结合整个仓库审查。没有绝对更好的，请用自己的 PR 两个都试。
+- 取决于审查量。CodeRabbit 对新客户每次 Essentials 审查收 1 美元、Advanced 3 美元。Greptile Pro 每额度 1 美元，每次审查 1 到 10 个额度。Qodo Pro Team 每月 30 美元含 2,000 额度，约 19 次审查，超额每额度 0.015 美元。CodeRabbit 现有席位订阅价格不变。
+- 有。Greptile 有 Starter 层，单个开发者每月 50 个额度。CodeRabbit 免费审查公开仓库，为私有仓库提供有限额、含 PR 摘要的 Free 套餐以及 14 天 Advanced 试用。Qodo 没有永久免费套餐，但有 14 天试用和面向 200 星以上公开 GitHub 项目的计划。
+- 三者都只在 Enterprise 提供。Qodo 支持单租户、本地和隔离部署并可自带 LLM 密钥。Greptile 文档介绍了可用自定义 LLM 提供商的自托管（含隔离环境）。CodeRabbit 的自托管面向 500 席以上的 Enterprise 客户。
+- 三者均未公布经独立审计的误报率。在第三方分析中看到的任何精确百分比，在厂商公布测试方法之前都应视为未经核实。更好的做法是在你自己的代码库上做试点：那是唯一能描述你自身情况的数字。
+- CodeRabbit 有，经 Dub，每条线索 30 美元。Greptile 的 "Partners" 页面是技术集成清单，未找到 Qodo 的公开计划。PromptQuorum 未参与任何一个，本页链接不带来收入。
+- 不用代码审查，能单独使用 Greptile Security Review 吗？
+- Greptile 的设置文档称，为 GitHub 仓库开启 Security Review 无需开启 Code Review，但组织需要拥有访问权限。价格页把安全与合规审查列在 Enterprise 下且未单独标价，请向 Greptile 确认权限和费用。
+- Greptile TREX 能取代 CI 流水线吗？
+- 不能，请保留 CI。TREX 找出 PR 影响的用户流程，在沙箱中启动应用，像用户一样操作，并附视频发布结果。每个仓库需要配置环境，每次运行在审查费用外另收 3 个额度。
+- Greptile 以全仓库上下文为核心，其自家 50 个修复 PR 的基准称检出 41 个，CodeRabbit 为 22 个。这是厂商自测，CodeRabbit 之后发布了新的审查引擎，PromptQuorum 两者都未测试。请用已知缺陷的 PR 各跑一遍。
+- 综合首选 — 每次审查 1 美元起，四大 Git 平台，公开仓库免费
+- 跨文件上下文最佳 — 每月 50 免费额度，每额度 1 美元
+- 企业首选 — 带 BYOK 的本地或单租户部署；Pro Team 每月 30 美元
+- CodeRabbit من دولار للمراجعة، وGreptile دولار للرصيد مع 50 مجانًا شهريًا، وQodo بـ30 دولارًا لـ2,000 رصيد. منصات Git والاستضافة والأسعار.
+- **نرشّح CodeRabbit لمعظم الفرق: يتصل بـGitHub وGitLab وBitbucket وAzure DevOps، ويدفع العملاء الجدد لكل مراجعة ابتداءً من دولار واحد، وتُراجَع المستودعات العامة مجانًا. وإذا كانت الأخطاء العابرة للملفات تفلت، فالخيار Greptile: يراجع كل طلب سحب بسياق المستودع كله، بدولار للرصيد مع 50 رصيدًا مجانيًا ش
+- **اختر CodeRabbit لتغطية المنصات، وGreptile لسياق المستودع كله، وQodo للبيئات المنظَّمة أو المعزولة.** الثلاثة يعلّقون آليًا على طلبات السحب ويحاسبون عملاء الخدمة الذاتية الجدد حسب الاستخدام لا حسب المقعد. الفيصل هو منصة Git ونوع الأخطاء التي تفلت وقبول مراجعة الأمان لمورّد SaaS.
+- **الأفضل عمومًا:** CodeRabbit — من دولار للمراجعة، يشمل Azure DevOps، مجاني للمستودعات العامة
+- **أفضل سياق:** Greptile — المستودع كله، دولار للرصيد، 50 رصيدًا مجانيًا شهريًا
+- **للمؤسسات:** Qodo — محلي أو معزول وBYOK وGerrit (Enterprise)؛ وPro Team بـ30 دولارًا شهريًا
+- **أرخص بداية:** خطة Greptile المجانية أو CodeRabbit على مستودع عام
+- **لا حاجة لأي منها** إذا دمج فريقك أقل من 5 طلبات سحب أسبوعيًا
+- Greptile مقابل CodeRabbit: مواجهة مباشرة
+- **CodeRabbit** — العملاء الجدد يدفعون لكل مراجعة: Essentials بدولار (حتى 25 ملفًا) وAdvanced بـ3 دولارات (حتى 50). مراجعات مجانية للمستودعات العامة وتجربة Advanced 14 يومًا دون بطاقة. اشتراكات المقاعد الحالية تحتفظ بأسعارها.
+- **Greptile** — خطة Starter مجانية بـ50 رصيدًا شهريًا لمطوّر واحد؛ وPro بدولار للرصيد دون رسوم مقاعد. مراجعة Base برصيد، وPlus بـ3، وApex بـ10، وكل تشغيل TREX يضيف 3.
+- **Qodo** — Pro Team بـ30 دولارًا شهريًا لـ2,000 رصيد (0.015 دولار للرصيد)، نحو 19 مراجعة، دون حد للمستخدمين أو المستودعات؛ تجربة 14 يومًا دون بطاقة. المحلي وBYOK في Enterprise فقط.
+- برنامج الإحالة العام الوحيد الذي تحققنا منه هو لدى **CodeRabbit**: 30 دولارًا لكل عميل محتمل عبر Dub. صفحة "Partners" لدى Greptile قائمة تكاملات تقنية، ولم نجد برنامج إحالة عامًا لدى Qodo.
+- **عروض المصادر المفتوحة والشركات الناشئة:** Greptile مجاني للمشاريع المفتوحة غير التجارية المؤهلة ويمنح الشركات الناشئة المؤهلة 500 رصيد شهريًا لمدة 6 أشهر؛ وQodo يدعم مشاريع GitHub العامة بأكثر من 200 نجمة؛ وCodeRabbit مجاني للمستودعات العامة.
+- **التكلفة الآن رهن الاستخدام لا المقاعد:** قدّر الميزانية بعدد المراجعات وإعادة المراجعة والعمق المختار.
+- لا ينشر أي من الثلاثة معدل إنذارات كاذبة مدققًا بشكل مستقل. عامل أي نسبة محددة في مكان آخر على أنها غير موثّقة.
+- **الثلاثة ينشرون تعليقات مفيدة؛ والفيصل هو منصة Git ونوع أخطائك ومراجعة الأمان.** اقرأ القائمة وتوقف عند أول سطر يصفك.
+- **بعض المستودعات على Azure DevOps** ← CodeRabbit أو Qodo. لا يذكر Greptile منصة Azure DevOps ضمن مزودي الكود.
+- **أخطاؤك الفالتة تكسر أشياء بين الملفات** ← Greptile. يراجع بسياق قاعدة الكود كلها ويمكنه التنبيه إلى تغيير يكسر دالة على بعد عدة ملفات.
+- **مراجعة الأمان ترفض SaaS** ← Qodo Enterprise (محلي أو معزول ومفاتيح LLM خاصة وGerrit) أو الاستضافة الذاتية لدى Greptile وCodeRabbit في Enterprise.
+- **تريد التجربة قبل الدفع** ← 50 رصيدًا مجانيًا شهريًا من Greptile أو CodeRabbit على مستودع عام.
+- **حجم المراجعات قليل أو متفاوت** ← الثلاثة يمكن الدفع لها حسب الاستخدام؛ قارن سعر المراجعة حسب حجم طلبات السحب لديك.
+- من دولار للمراجعة؛ مجاني للمستودعات العامة
+- CodeRabbit — تجربة مجانية
+- 50 رصيدًا مجانيًا شهريًا؛ Pro بدولار للرصيد
+- Pro Team بـ30 دولارًا شهريًا لـ2,000 رصيد
+- **لا تتفوق أداة في كل شيء: CodeRabbit في تغطية المنصات مع Azure DevOps، وGreptile في سياق المستودع، وQodo في خيارات النشر.** تم التحقق من الأسعار في صفحات التسعير الرسمية في 13 ديسمبر 2026.
+- منصات واسعة تشمل Azure DevOps
+- سياق الملفات المتعددة والمستودع كله
+- النشر المحلي للمؤسسات وBYOK
+- دولار للمراجعة (Essentials)
+- 50 رصيدًا مجانًا؛ Pro بدولار للرصيد
+- 30 دولارًا شهريًا لـ2,000 رصيد
+- مستودعات عامة؛ خطة Free؛ تجربة 14 يومًا
+- تجربة 14 يومًا دون بطاقة؛ برنامج OSS
+- GitHub وGitLab وBitbucket وAzure DevOps
+- GitHub وGitLab وBitbucket وCursor Origin
+- مستودعات مرتبطة (5-20 لكل مراجعة)
+- مراجعة متعددة الوكلاء عبر المستودعات
+- Enterprise، 500 مقعد فأكثر
+- Enterprise (تشمل المعزولة)
+- Enterprise: مستأجر واحد أو محلي وBYOK
+- نعم — Dub، 30 دولارًا للعميل المحتمل
+- الثلاثة يحاسبون عملاء الخدمة الذاتية الجدد حسب الاستخدام: الفريق الذي يدمج الجميع فيه يوميًا يدفع أكثر. احصِ طلبات السحب وإعادة المراجعة لشهر قبل الالتزام.
+- Greptile مقابل CodeRabbit: مواجهة مباشرة
+- **السعر المعلن للمراجعة الأساسية واحد، دولار، فيبقى الفيصل في السياق والمنصات ومقدار ضجيج التعليقات الذي يحتمله فريقك.** تقول مقارنة Greptile نفسها إنه اكتشف 41 من 50 خطأً حقيقيًا (82%) مقابل 22 (44%) لـCodeRabbit. وتستشهد الصفحة نفسها بمعيار Code Review Bench من Martian: الدقة 84.3% مقابل 66.8%، وا
+- Advanced بـ3 دولارات (حتى 50)
+- Plus بـ3 أو Apex بـ10 أرصدة
+- Enterprise، 500 مقعد فأكثر
+- جرّب الأداتين على طلبات السحب نفسها: واحد به خطأ معروف عابر للملفات وآخر نظيف. احسب التعليقات المفيدة والأخطاء الفائتة والتكلفة.
+- **CodeRabbit هو التوصية الافتراضية لأنه يغطي منصات Git الأربع الكبرى ومنها Azure DevOps، وسعر المراجعة سهل الفهم.** إذا كانت لديك مستودعات على Azure DevOps فهو عادةً أول ما يُجرَّب.
+- CodeRabbit — الأفضل عمومًا
+- من دولار للمراجعة، أربع منصات Git، مجاني للمستودعات العامة
+- نقل CodeRabbit العملاء الجدد إلى التسعير حسب الاستخدام: وحدة Carrot تساوي دولارًا، ومراجعة Essentials تكلّف Carrot لكل 25 ملفًا، ومراجعة Advanced تكلّف 3 لكل 50 ملفًا وتشمل مراجعة أمان طلب السحب. أما Enterprise فبسعر خاص. إعادة المراجعة بعد التزام جديد تُحتسب مجددًا، ومراجعات IDE وCLI بالسعر نفسه. ا
+- GitHub وGitLab وBitbucket وAzure DevOps، بما فيها النسخ المدارة ذاتيًا
+- مراجعات مجانية للمستودعات العامة وتجربة 14 يومًا دون بطاقة
+- لا رسوم مقاعد ولا حدود معدل عند الدفع لكل مراجعة
+- مراجعات CLI وIDE إلى جانب بوت طلبات السحب
+- إعادة المراجعة وطلبات السحب الكبيرة تستهلك وحدات إضافية
+- مراجعة الأمان تتطلب Advanced بـ3 دولارات
+- الاستضافة الذاتية لعملاء Enterprise بـ500 مقعد فأكثر فقط
+- من دولار للمراجعة؛ مجاني للمستودعات العامة
+- CodeRabbit — تجربة مجانية
+- استخدم CodeRabbit إذا أردت أداة واحدة لـGitHub وGitLab وBitbucket وAzure DevOps. راقب عدد إعادة المراجعة إذا كان فريقك يدفع التزامات صغيرة كثيرة إلى طلبات مفتوحة.
+- **يراجع Greptile كل طلب سحب بسياق المستودع كله لا الفرق وحده، فيكتشف تغييرًا يكسر دالة على بعد عدة ملفات.**
+- Greptile — أفضل سياق عبر الملفات
+- سياق المستودع كله، 50 رصيدًا مجانيًا شهريًا، دولار للرصيد
+- ميزة Greptile هي سياق قاعدة الكود: يتحقق من استخدام الكود المعدَّل في أماكن أخرى قبل التعليق. خطة Starter المجانية تمنح مطوّرًا واحدًا 50 رصيدًا شهريًا ومستودعات غير محدودة. وPro دون رسوم مقاعد: الرصيد بدولار، مدفوع مسبقًا ومشترك بين المؤسسة. مراجعة Base برصيد وPlus بـ3 وApex بـ10، ويختار Auto المست
+- سياق المستودع كله في كل مستويات المراجعة
+- خطة مجانية بـ50 رصيدًا شهريًا ومستودعات غير محدودة
+- GitHub وGitLab وBitbucket وCursor Origin سحابيًا؛ والاستضافة الذاتية في Enterprise
+- خوادم Git المدارة ذاتيًا تتطلب Enterprise
+- مستويات Plus وApex وTREX تستهلك الأرصدة أسرع بكثير من Base
+- 50 رصيدًا مجانيًا شهريًا؛ Pro بدولار للرصيد
+- استخدم Greptile إذا كانت في الكود تبعيات عميقة بين الوحدات. وإذا كانت مستودعاتك على Azure DevOps فاختر أداة أخرى.
+- **رشّح Qodo عندما يكون العائق إجراءات الشراء لا المنتج.** خطة Enterprise تقدّم نشرًا بمستأجر واحد أو محليًا أو معزولًا ومفاتيح LLM خاصة ودعم Gerrit.
+- Qodo — الأفضل للفرق المنظَّمة والمعزولة
+- محلي أو مستأجر واحد في Enterprise؛ Pro Team بـ30 دولارًا شهريًا
+- يبيع Qodo (سابقًا CodiumAI) خطة Pro Team بـ30 دولارًا شهريًا لـ2,000 رصيد بسعر 0.015 دولار، ويقدّرها بنحو 19 مراجعة، أي نحو 1.55 دولار للمراجعة في المتوسط. لا رسوم مقاعد ولا حد للمستخدمين أو المستودعات؛ والتجاوز بالسعر نفسه حتى سقف تحدده، والأرصدة غير المستخدمة تنتهي كل شهر. التجربة 14 يومًا دون بطا
+- مستأجر واحد أو محلي أو معزول بمفاتيح LLM خاصة (Enterprise)
+- مستخدمون ومستودعات بلا حدود في Pro Team
+- التجاوز بالسعر نفسه مع سقف للإنفاق
+- الأرصدة غير المستخدمة تنتهي آخر الشهر
+- المحلي وBYOK وGerrit خارج خطة 30 دولارًا
+- Pro Team بـ30 دولارًا شهريًا لـ2,000 رصيد
+- استخدم Qodo إذا كان الامتثال أو إقامة البيانات هو الفيصل. وإذا كان النشر المحلي شرطًا فاحجز عرض Enterprise لأن خطة 30 دولارًا لا تشمله.
+- **الثلاثة يحاسبون العملاء الجدد حسب الاستخدام، فعدد المراجعات يحدد الفاتورة أكثر من حجم الفريق.** يحسب الجدول حالة: ستة مهندسين يدمجون بانتظام، نحو 120 مراجعة شهريًا بحد 25 ملفًا ودون إعادة مراجعة.
+- نحو 186 دولارًا (بمتوسط 1.55)
+- العمق عبر Auto أو لكل مستودع
+- التجاوز 0.015 دولار للرصيد
+- احصِ طلبات السحب المدمجة والالتزامات اللاحقة لشهر أولًا. إعادة المراجعة تُحتسب مجددًا، فقد ينفق الفريق كثير التعديل أكثر من المتوقع بكثير.
+- عملاء مقاعد CodeRabbit الحاليون يحتفظون بأسعارهم (ستة مقاعد Essentials سنويًا: 144 دولارًا شهريًا). ويضيف كل تشغيل TREX من Greptile 3 أرصدة.
+- **يغطي CodeRabbit وQodo منصات GitHub وGitLab وBitbucket وAzure DevOps؛ ويغطي Greptile منصات GitHub وGitLab وBitbucket وCursor Origin دون ذكر Azure DevOps.** وتتغير الصورة مع الخوادم المدارة ذاتيًا.
+- **CodeRabbit** — GitHub وGitHub Enterprise Server وGitLab (سحابي ومدار ذاتيًا) وBitbucket Cloud وData Center وAzure DevOps؛ مع مراجعات CLI وIDE.
+- **Greptile** — GitHub.com وGitLab.com وBitbucket Cloud وCursor Origin (تجريبي) سحابيًا؛ أما GitHub Enterprise Server وGitLab Self-Managed وBitbucket Data Center وGitea وPerforce فتتطلب Enterprise.
+- **Qodo** — GitHub وGitLab وBitbucket وAzure DevOps وGerrit؛ ولا يُظهر جدول النشر خيارًا محليًا لـBitbucket Cloud أو Azure DevOps Cloud.
+- **Gerrit** — من بين الثلاثة وجدناه لدى Qodo فقط، كميزة Enterprise.
+- تحقق من نسختك (سحابية أو مدارة ذاتيًا) في الوثائق الرسمية قبل أي تجربة.
+- **مطوّر منفرد** ← خطة Greptile المجانية بـ50 رصيدًا شهريًا، أو CodeRabbit مجانًا على مستودع عام.
+- **شركة ناشئة صغيرة بميزانية محدودة** ← Greptile برصيد الشركات الناشئة إن تأهلت، أو CodeRabbit Essentials إن احتجت Azure DevOps.
+- **فريق متوسط على GitHub وGitLab** ← CodeRabbit أو Greptile؛ قارنهما على طلبات السحب نفسها.
+- **مؤسسة بمتطلبات إقامة البيانات** ← Qodo Enterprise بمستأجر واحد أو محليًا مع BYOK. راجع أيضًا [امتثال المؤسسات مع نماذج LLM المحلية](/ar/local-llms/enterprise-compliance-local-llms).
+- **فريق بتبعيات عميقة بين الوحدات** ← Greptile. سياق المستودع مصمم لأخطاء التكامل التي تفوت مراجعة الفرق وحده.
+- الشفرة المصدرية التي تتضمن بيانات شخصية أو بيانات اعتماد أو إشارات إلى عملاء تخضع للائحة العامة لحماية البيانات شأنها شأن أي معالجة أخرى، والروبوت السحابي الذي يرسل الفروق إلى نموذج مستضاف في الولايات المتحدة يشكّل نقلًا خارج الاتحاد بمفهوم المواد من 44 إلى 49، ما لم تنص شروط المورّد وبنيته التحتية 
+- استخدم نشرًا محليًا أو أحادي المستأجر في أي سوق تحتاج فيه إلى إثبات أين ذهبت شفرتك المصدرية وأي نموذج عالجها. أما المراجع السحابي المشترك فيفي بالغرض حيث لا تنطبق قيود كهذه. هذه معلومات عامة وليست استشارة قانونية؛ راجع حالتك مع مختص في حماية البيانات.
+- وضع الميزانية حسب المقعد والدفع حسب المراجعة
+- خطط الخدمة الذاتية الجديدة لدى CodeRabbit وGreptile وQodo تقيس الاستخدام. احصِ طلبات السحب المدمجة والالتزامات اللاحقة والحجم قبل تقدير الفاتورة.
+- اختيار أعمق مستوى لكل طلب سحب
+- مراجعة Apex لدى Greptile بـ10 أرصدة مقابل رصيد لـBase، وCodeRabbit Advanced بثلاثة أضعاف Essentials. اترك العمق لفروع الإنتاج والتغييرات الكبيرة.
+- إهمال التحقق من منصة Git قبل التجربة
+- تبدأ فرق Azure DevOps أحيانًا تجربة Greptile بافتراض التكافؤ مع CodeRabbit وQodo. تحقق من نسختك في وثائق المورّد أولًا.
+- اعتبار أرقام الاكتشاف مدققة
+- عبارتا "2M+ repositories" و"75M+ bugs detected" في صفحة الإحالة لدى CodeRabbit ومعيار Greptile الخاص أرقام مورّدين. أجرِ تجربة من أسبوعين إلى أربعة وقِس أخطاءك الفالتة.
+- ما هو بوت مراجعة الكود بالذكاء الاصطناعي؟
+- خدمة تتصل بمنصة Git وتعلّق آليًا على طلبات السحب، فتشير إلى الأخطاء ومشاكل الأمان ومخالفات الأسلوب قبل أن ينظر إنسان إلى الفرق. تعمل كتطبيق Git أو خطوة CI وتنشر تعليقات سطرية وملخصًا.
+- CodeRabbit أنسب إن احتجت Azure DevOps أو مراجعة مجانية للمستودعات العامة. وGreptile أنسب إن كانت أخطاؤك تظهر بين الملفات لأنه يراجع بسياق المستودع كله. لا أفضلية مطلقة؛ جرّبهما على طلباتك.
+- كم يكلف بوت مراجعة الكود شهريًا؟
+- يعتمد على الحجم. يحاسب CodeRabbit العملاء الجدد بدولار لمراجعة Essentials و3 لمراجعة Advanced. وGreptile Pro بدولار للرصيد و1 إلى 10 أرصدة للمراجعة. وQodo Pro Team بـ30 دولارًا شهريًا لـ2,000 رصيد، نحو 19 مراجعة، والتجاوز 0.015 دولار. اشتراكات مقاعد CodeRabbit الحالية تحتفظ بأسعارها.
+- نعم. لدى Greptile خطة Starter بـ50 رصيدًا شهريًا لمطوّر واحد. ويراجع CodeRabbit المستودعات العامة مجانًا، وله خطة Free محدودة بملخصات طلبات السحب للمستودعات الخاصة وتجربة Advanced 14 يومًا. ولا خطة دائمة مجانية لدى Qodo، لكن له تجربة 14 يومًا وبرنامج لمشاريع GitHub العامة بأكثر من 200 نجمة.
+- أيها يعمل محليًا داخل المؤسسة؟
+- الثلاثة في Enterprise فقط. يقدم Qodo مستأجرًا واحدًا ونشرًا محليًا ومعزولًا بمفاتيح LLM خاصة. ويوثّق Greptile استضافة ذاتية، ومنها المعزولة، بمزودي LLM من اختيارك. والاستضافة الذاتية لدى CodeRabbit لعملاء Enterprise بـ500 مقعد فأكثر.
+- لا تنشر أي من الأدوات الثلاث معدل إيجابيات كاذبة خضع لتدقيق مستقل. وأي نسبة دقيقة تجدها في تحليل طرف ثالث ينبغي التعامل معها على أنها غير موثقة إلى أن ينشر المورّد منهجية اختباره. والأجدى تشغيل تجربتك الخاصة على قاعدة الكود لديك: فهذا هو الرقم الوحيد الذي يصف حالتك.
+- هل لدى أي منها برنامج إحالة؟
+- لدى CodeRabbit برنامج عبر Dub بـ30 دولارًا للعميل المحتمل. صفحة "Partners" لدى Greptile قائمة تكاملات تقنية، ولم نجد برنامجًا عامًا لدى Qodo. PromptQuorum غير مشترك في أي منها، وروابط هذه الصفحة لا تدرّ دخلًا.
+- هل يمكن استخدام Greptile Security Review دون مراجع الكود؟
+- تذكر وثائق إعداد Greptile أنه لا يلزم تفعيل Code Review لتفعيل Security Review على مستودعات GitHub، لكن المؤسسة تحتاج إلى صلاحية الوصول. وتضع صفحة التسعير مراجعات الأمان والامتثال ضمن Enterprise دون سعر منفصل، فتأكد من Greptile.
+- هل يغني Greptile TREX عن خط CI؟
+- لا، أبقِ على CI. يحدد TREX مسارات المستخدم التي يمسها طلب السحب، ويشغّل تطبيقك في بيئة معزولة ويستخدمه كمستخدم وينشر النتائج مع فيديو. يحتاج بيئة لكل مستودع ويكلف 3 أرصدة لكل تشغيل إضافة إلى المراجعة.
+- أيهما أفضل في اكتشاف الأخطاء عبر عدة ملفات؟
+- يقوم Greptile على سياق المستودع كله، ويذكر معياره الخاص على 50 طلب سحب لإصلاح أخطاء أنه اكتشف 41 مقابل 22 لـCodeRabbit. إنه اختبار يجريه المورّد، وقد أعلن CodeRabbit منذ ذلك محرك مراجعة جديدًا، ولم يختبر PromptQuorum أيًا منهما. جرّبهما على طلبات سحب بأخطاء معروفة.
+- **استخدم CodeRabbit إذا** أردت تغطية واسعة لمنصات Git تشمل Azure DevOps. الخطوة التالية: تجربة 14 يومًا أو مستودع عام.
+- **استخدم Greptile إذا** كانت في الكود تبعيات عميقة بين الملفات. الخطوة التالية: الأرصدة المجانية الخمسون لترى هل يلتقط ما فاتك.
+- **استخدم Qodo إذا** احتجت نشرًا محليًا أو بمستأجر واحد بمفتاحك. الخطوة التالية: عرض Enterprise، فالمحلي ليس ضمن خطة 30 دولارًا.
+- **لا حاجة لأي منها إذا** دمجت أقل من خمسة طلبات سحب أسبوعيًا. أعد النظر حين يصبح زمن المراجعة هو العائق.
+- روابط المنتجات تقود إلى مواقع المورّدين. لدى CodeRabbit برنامج إحالة، لكن PromptQuorum غير مشترك فيه ولا يكسب شيئًا من هذه الروابط.
+- سعر المراجعة وحدود الملفات وأسعار المقاعد القديمة والتجربة.
+- https://docs.coderabbit.ai/management/plans
+- خطة Free وحدود المصادر المفتوحة والدفع لكل مراجعة.
+- خطة Starter وسعر الرصيد والخصومات ومزايا Enterprise.
+- https://www.greptile.com/docs/account/billing-seats
+- أرصدة كل مستوى مراجعة وTREX.
+- https://www.greptile.com/docs/integrations/code-providers
+- منصات Git المتاحة في كل خطة.
+- https://www.greptile.com/docs/security-review/setup
+- تفعيل Greptile Security Review
+- يمكن تفعيلها دون Code Review.
+- https://www.greptile.com/docs/trex/overview
+- طريقة عمل وكيل الاختبار وتكلفته.
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (من Greptile)
+- مقارنة المورّد بالأرقام المذكورة.
+- سعر Pro Team والأرصدة والتجربة وEnterprise.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- خيارات النشر حسب مزود Git.
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- إيقاف إضافة Qodo لبيئات التطوير
+- برنامج إحالة CodeRabbit (عبر Dub)
+- يؤكد 30 دولارًا للعميل المحتمل.
+- تؤكد أنها تكاملات لا برنامج إحالة.
+- مقارنة CodeRabbit وGreptile وQodo كأدوات مراجعة كود بالذكاء الاصطناعي: التسعير حسب الاستخدام ومنصات Git وعمق السياق والاستضافة الذاتية وبرامج الإحالة.
+- ما هو بوت مراجعة الكود بالذكاء الاصطناعي؟
+- خدمة تتصل بمنصة Git وتعلّق آليًا على طلبات السحب، فتشير إلى الأخطاء ومشاكل الأمان ومخالفات الأسلوب قبل أن ينظر إنسان إلى الفرق. تعمل كتطبيق Git أو خطوة CI وتنشر تعليقات سطرية وملخصًا.
+- CodeRabbit أنسب إن احتجت Azure DevOps أو مراجعة مجانية للمستودعات العامة. وGreptile أنسب إن كانت أخطاؤك تظهر بين الملفات لأنه يراجع بسياق المستودع كله. لا أفضلية مطلقة؛ جرّبهما على طلباتك.
+- كم يكلف بوت مراجعة الكود شهريًا؟
+- يعتمد على الحجم. يحاسب CodeRabbit العملاء الجدد بدولار لمراجعة Essentials و3 لمراجعة Advanced. وGreptile Pro بدولار للرصيد و1 إلى 10 أرصدة للمراجعة. وQodo Pro Team بـ30 دولارًا شهريًا لـ2,000 رصيد، نحو 19 مراجعة، والتجاوز 0.015 دولار. اشتراكات مقاعد CodeRabbit الحالية تحتفظ بأسعارها.
+- نعم. لدى Greptile خطة Starter بـ50 رصيدًا شهريًا لمطوّر واحد. ويراجع CodeRabbit المستودعات العامة مجانًا، وله خطة Free محدودة بملخصات طلبات السحب للمستودعات الخاصة وتجربة Advanced 14 يومًا. ولا خطة دائمة مجانية لدى Qodo، لكن له تجربة 14 يومًا وبرنامج لمشاريع GitHub العامة بأكثر من 200 نجمة.
+- أيها يعمل محليًا داخل المؤسسة؟
+- الثلاثة في Enterprise فقط. يقدم Qodo مستأجرًا واحدًا ونشرًا محليًا ومعزولًا بمفاتيح LLM خاصة. ويوثّق Greptile استضافة ذاتية، ومنها المعزولة، بمزودي LLM من اختيارك. والاستضافة الذاتية لدى CodeRabbit لعملاء Enterprise بـ500 مقعد فأكثر.
+- لا تنشر أي من الأدوات الثلاث معدل إيجابيات كاذبة خضع لتدقيق مستقل. وأي نسبة دقيقة تجدها في تحليل طرف ثالث ينبغي التعامل معها على أنها غير موثقة إلى أن ينشر المورّد منهجية اختباره. والأجدى تشغيل تجربتك الخاصة على قاعدة الكود لديك: فهذا هو الرقم الوحيد الذي يصف حالتك.
+- هل لدى أي منها برنامج إحالة؟
+- لدى CodeRabbit برنامج عبر Dub بـ30 دولارًا للعميل المحتمل. صفحة "Partners" لدى Greptile قائمة تكاملات تقنية، ولم نجد برنامجًا عامًا لدى Qodo. PromptQuorum غير مشترك في أي منها، وروابط هذه الصفحة لا تدرّ دخلًا.
+- هل يمكن استخدام Greptile Security Review دون مراجع الكود؟
+- تذكر وثائق إعداد Greptile أنه لا يلزم تفعيل Code Review لتفعيل Security Review على مستودعات GitHub، لكن المؤسسة تحتاج إلى صلاحية الوصول. وتضع صفحة التسعير مراجعات الأمان والامتثال ضمن Enterprise دون سعر منفصل، فتأكد من Greptile.
+- هل يغني Greptile TREX عن خط CI؟
+- لا، أبقِ على CI. يحدد TREX مسارات المستخدم التي يمسها طلب السحب، ويشغّل تطبيقك في بيئة معزولة ويستخدمه كمستخدم وينشر النتائج مع فيديو. يحتاج بيئة لكل مستودع ويكلف 3 أرصدة لكل تشغيل إضافة إلى المراجعة.
+- أيهما أفضل في اكتشاف الأخطاء عبر عدة ملفات؟
+- يقوم Greptile على سياق المستودع كله، ويذكر معياره الخاص على 50 طلب سحب لإصلاح أخطاء أنه اكتشف 41 مقابل 22 لـCodeRabbit. إنه اختبار يجريه المورّد، وقد أعلن CodeRabbit منذ ذلك محرك مراجعة جديدًا، ولم يختبر PromptQuorum أيًا منهما. جرّبهما على طلبات سحب بأخطاء معروفة.
+- أفضل أدوات مراجعة الكود بالذكاء الاصطناعي 2026
+- الأفضل عمومًا — من دولار للمراجعة، أربع منصات Git، مجاني للمستودعات العامة
+- أفضل سياق عبر الملفات — 50 رصيدًا مجانيًا شهريًا، دولار للرصيد
+- الأفضل للمؤسسات — محلي أو مستأجر واحد مع BYOK؛ Pro Team بـ30 دولارًا شهريًا
+- CodeRabbit은 리뷰당 1달러부터, Greptile은 크레딧당 1달러에 월 50개 무료, Qodo는 2,000크레딧 30달러입니다. Git 플랫폼과 가격 비교.
+- **대부분의 팀에는 CodeRabbit을 추천합니다. GitHub, GitLab, Bitbucket, Azure DevOps에 연결되고, 신규 고객은 리뷰당 1달러부터 지불하며 공개 저장소는 무료로 리뷰됩니다. 파일 간 오류가 계속 빠져나간다면 Greptile입니다. 저장소 전체 컨텍스트로 각 풀 리퀘스트를 리뷰하며 크레딧당 1달러, 개발자 1명에게 월 50크레딧을 무료로 제공합니다. 기업용은 Qodo로, Enterprise 플랜에서 싱글 테넌트·온프레미스·격리 배포, 자체 LLM 키, Gerrit을 지원합니다.**
+- **플랫폼 범위는 CodeRabbit, 저장소 전체 컨텍스트는 Greptile, 규제·격리 환경은 Qodo를 선택하십시오.** 세 도구 모두 풀 리퀘스트에 자동 댓글을 달고, 신규 셀프서비스 고객에게 좌석이 아닌 사용량으로 과금합니다. Git 플랫폼, 놓치는 오류 유형, 보안 심사의 SaaS 허용 여부가 결정 요소입니다.
+- **종합 1순위:** CodeRabbit — 리뷰당 1달러부터, Azure DevOps 지원, 공개 저장소 무료
+- **컨텍스트 최고:** Greptile — 저장소 전체, 크레딧당 1달러, 월 50크레딧 무료
+- **기업용:** Qodo — 온프레미스·격리 배포, BYOK, Gerrit(Enterprise); Pro Team 월 30달러
+- **가장 저렴한 시작:** Greptile 무료 등급 또는 공개 저장소의 CodeRabbit
+- **주당 PR 5개 미만** 팀은 세 도구 모두 불필요
+- Greptile과 CodeRabbit 직접 비교
+- **CodeRabbit** — 신규 고객은 리뷰당 과금: Essentials 1달러(파일 25개까지), Advanced 3달러(50개까지). 공개 저장소는 무료, Advanced는 카드 없이 14일 체험. 기존 좌석 구독 가격은 유지됩니다.
+- **Greptile** — 무료 Starter는 개발자 1명에게 월 50크레딧; Pro는 좌석 요금 없이 크레딧당 1달러. Base 리뷰 1, Plus 3, Apex 10크레딧, TREX 실행은 3 추가.
+- **Qodo** — Pro Team 월 30달러에 2,000크레딧(개당 0.015달러), 약 19회 리뷰, 사용자·저장소 무제한; 카드 없이 14일 체험. 온프레미스와 BYOK는 Enterprise 전용.
+- 확인 가능한 공개 제휴 프로그램은 **CodeRabbit**뿐이며 Dub을 통해 리드당 30달러입니다. Greptile의 "Partners" 페이지는 기술 연동 목록이고, Qodo의 공개 제휴 프로그램은 찾지 못했습니다.
+- **오픈소스·스타트업 혜택:** Greptile은 자격을 갖춘 비상업 오픈소스에 무료이며 대상 초기 스타트업에 6개월간 월 500크레딧을 제공합니다. Qodo는 별 200개 이상의 공개 GitHub 프로젝트를, CodeRabbit은 공개 저장소를 무료로 지원합니다.
+- **비용은 좌석이 아니라 사용량으로 결정됩니다:** 리뷰 수, 재리뷰, 선택한 깊이로 예산을 세우십시오.
+- 세 곳 모두 독립 감사를 받은 오탐률을 공개하지 않습니다. 다른 곳의 구체적 수치는 미검증으로 보십시오.
+- **세 도구 모두 유용한 댓글을 답니다. 결정은 Git 플랫폼, 오류 유형, 보안 심사에 달려 있습니다.** 위에서부터 읽고 처음 해당하는 줄에서 멈추십시오.
+- **일부 저장소가 Azure DevOps에 있음** → CodeRabbit 또는 Qodo. Greptile은 코드 제공자 목록에 Azure DevOps가 없습니다.
+- **놓치는 오류가 파일 간 파손** → Greptile. 전체 코드 컨텍스트로 리뷰해 몇 파일 떨어진 함수를 깨는 변경을 지적할 수 있습니다.
+- **보안 심사가 SaaS를 거부** → Qodo Enterprise(온프레미스·격리, 자체 LLM 키, Gerrit) 또는 Greptile·CodeRabbit의 Enterprise 자체 호스팅.
+- **결제 전에 시험** → Greptile 월 50무료 크레딧 또는 공개 저장소의 CodeRabbit.
+- **리뷰량이 적거나 들쭉날쭉** → 세 도구 모두 사용량 결제가 가능합니다. PR 크기 기준 리뷰당 가격을 비교하십시오.
+- Pro Team 월 30달러, 2,000크레딧
+- **모든 항목에서 이기는 도구는 없습니다. 플랫폼 범위(Azure DevOps 포함)는 CodeRabbit, 저장소 컨텍스트는 Greptile, 배포 방식은 Qodo가 강합니다.** 가격은 2026년 12월 13일 각 공식 가격 페이지에서 확인했습니다.
+- GitHub, GitLab, Bitbucket, Azure DevOps
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Enterprise: 싱글 테넌트, 온프레미스, BYOK
+- 세 곳 모두 신규 셀프서비스 고객에게 사용량으로 과금합니다. 모두가 매일 머지하는 팀은 일부만 머지하는 팀보다 더 냅니다. 계약 전 한 달 치 PR과 재리뷰를 세어 보십시오.
+- Greptile과 CodeRabbit 직접 비교
+- **기본 리뷰 1회의 정가는 둘 다 1달러이므로 컨텍스트, 플랫폼, 댓글 소음 허용 범위가 결정 요소입니다.** Greptile 자체 비교는 실제 버그 50건 중 Greptile이 41건(82%), CodeRabbit이 22건(44%)을 찾았다고 합니다. 같은 페이지가 인용한 Martian의 Code Review Bench는 정밀도 84.3% 대 66.8%, 재현율 53.0% 대 55.8%입니다.\n\n모두 벤더가 공개한 수치입니다. PR 50건 시험은 Greptile 자체 시험이며 순위는 엔진이 바뀔 때마다 달라집니다. CodeR
+- 같은 PR로 둘 다 시험하십시오. 알려진 파일 간 버그 PR 하나와 깨끗한 PR 하나에서 유용한 댓글, 놓친 버그, 비용을 세십시오.
+- **CodeRabbit은 Azure DevOps를 포함한 4대 Git 호스트를 지원하고 리뷰당 가격이 이해하기 쉬워 기본 추천입니다.** Azure DevOps에 저장소가 있다면 보통 가장 먼저 시험합니다.
+- 리뷰당 1달러부터, 4개 Git 플랫폼, 공개 저장소 무료
+- CodeRabbit은 신규 고객을 사용량 기반 요금으로 전환했습니다. 1 Carrot은 1달러이며 Essentials 리뷰는 파일 25개당 1 Carrot, Advanced 리뷰는 50개당 3 Carrot이고 PR 보안 리뷰를 포함합니다. Enterprise는 별도 견적입니다. 새 커밋 후 재리뷰는 다시 과금되며 IDE·CLI 리뷰도 같은 가격입니다. 기존 좌석 구독은 가격이 유지됩니다(Essentials 연간 결제 시 개발자당 월 24달러, 월간 30달러). 공개 저장소는 제한 내 무료이며 Advanced는 카드 없이 14일 체험
+- GitHub, GitLab, Bitbucket, Azure DevOps(자체 관리 버전 포함)
+- 공개 저장소 무료 리뷰, 카드 없는 14일 체험
+- 유료 리뷰 과금에는 좌석 요금·속도 제한 없음
+- 재리뷰와 대형 PR은 Carrot이 추가 소모
+- 자체 호스팅은 500석 이상 Enterprise 고객만
+- GitHub, GitLab, Bitbucket, Azure DevOps를 하나로 처리하려면 CodeRabbit을 쓰십시오. 열린 PR에 작은 커밋을 자주 올리는 팀은 재리뷰 횟수를 살피십시오.
+- **Greptile은 diff만이 아니라 저장소 전체 컨텍스트로 각 풀 리퀘스트를 리뷰해, 몇 파일 떨어진 함수를 깨는 변경을 찾아냅니다.**
+- 저장소 전체 컨텍스트, 월 50크레딧 무료, 크레딧당 1달러
+- Greptile의 강점은 코드베이스 컨텍스트로, 변경 코드가 다른 곳에서 어떻게 쓰이는지 확인한 뒤 댓글을 답니다. 무료 Starter는 개발자 1명에게 월 50크레딧과 무제한 저장소를 제공합니다. Pro는 좌석 요금이 없고 크레딧(1달러)을 선불로 조직이 공유합니다. Base는 1, Plus는 3, Apex는 10크레딧이며 Auto가 PR별로 선택합니다. 샌드박스에서 앱을 실행해 영향받는 흐름을 시험하는 TREX는 3크레딧이 추가됩니다. 무료 플랜에는 CLI 리뷰가 없습니다.
+- 클라우드에서 GitHub, GitLab, Bitbucket, Cursor Origin; 자체 호스팅은 Enterprise
+- 자체 관리 Git 서버는 Enterprise 필요
+- Plus, Apex, TREX는 Base보다 크레딧 소모가 훨씬 빠름
+- 모듈 간 의존이 깊은 코드라면 Greptile을 쓰십시오. 저장소가 Azure DevOps에 있다면 다른 도구를 고르십시오.
+- **제품이 아니라 구매 절차가 걸림돌이라면 Qodo를 후보에 올리십시오.** Enterprise 플랜은 싱글 테넌트, 온프레미스, 격리 배포, 자체 LLM 키, Gerrit을 지원합니다.
+- Enterprise에서 온프레미스·싱글 테넌트; Pro Team 월 30달러
+- Qodo(이전 CodiumAI)의 Pro Team은 월 30달러에 2,000크레딧(개당 0.015달러)이며 자체 추산 약 19회 리뷰, 리뷰당 평균 약 1.55달러입니다. 좌석 요금과 사용자·저장소 제한이 없고, 초과분은 설정한 한도까지 같은 단가로 과금되며 미사용 크레딧은 매월 소멸합니다. 카드 없는 14일 체험이 있고 영구 무료 플랜은 없습니다. 싱글 테넌트·온프레미스, 자체 키, Gerrit은 Enterprise가 필요합니다. Qodo IDE 플러그인은 종료되었고 로컬 리뷰는 Agentic Toolbox를 사용합니다.
+- 자체 LLM 키로 싱글 테넌트·온프레미스·격리 배포(Enterprise)
+- 온프레미스, BYOK, Gerrit은 30달러 플랜에 미포함
+- Pro Team 월 30달러, 2,000크레딧
+- 규정 준수나 데이터 상주가 결정 요소라면 Qodo를 쓰십시오. 온프레미스가 필수라면 Enterprise 데모를 신청하십시오. 30달러 플랜에는 없습니다.
+- 실제 비용은 얼마입니까? CodeRabbit(코드래빗) 가격 비교
+- **세 곳 모두 신규 고객에게 사용량으로 과금하므로 인원보다 리뷰 수가 청구액을 좌우합니다.** 표는 정기적으로 머지하는 엔지니어 6명, 월 약 120회 리뷰(파일 25개 이내, 재리뷰 없음) 사례입니다.
+- 먼저 한 달간의 머지 PR과 후속 커밋을 세십시오. 재리뷰는 다시 과금되어 PR마다 수정이 많은 팀은 예상을 크게 넘을 수 있습니다.
+- 기존 CodeRabbit 좌석 고객은 가격이 유지됩니다(Essentials 6석 연간 결제 시 월 144달러). Greptile TREX 실행은 1회 3크레딧이 추가됩니다.
+- **CodeRabbit과 Qodo는 GitHub, GitLab, Bitbucket, Azure DevOps를 지원합니다. Greptile은 GitHub, GitLab, Bitbucket, Cursor Origin을 지원하지만 Azure DevOps는 없습니다.** 자체 관리 서버에서는 또 달라집니다.
+- **CodeRabbit** — GitHub·GitHub Enterprise Server, GitLab(클라우드·자체 관리), Bitbucket Cloud·Data Center, Azure DevOps; CLI·IDE 리뷰도 지원.
+- **Greptile** — 클라우드 플랜은 GitHub.com, GitLab.com, Bitbucket Cloud, Cursor Origin(베타); GitHub Enterprise Server, GitLab Self-Managed, Bitbucket Data Center, Gitea, Perforce는 Enterprise.
+- **Qodo** — GitHub, GitLab, Bitbucket, Azure DevOps, Gerrit; 배포 표에 따르면 Bitbucket Cloud와 Azure DevOps Cloud는 온프레미스가 없습니다.
+- **Gerrit** — 세 곳 중 Qodo에서만 Enterprise 기능으로 확인했습니다.
+- 파일럿 전에 사용하는 버전(클라우드·자체 관리)을 공식 문서에서 확인하십시오.
+- **1인 개발자** → Greptile 월 50크레딧 무료 등급 또는 공개 저장소의 CodeRabbit 무료 이용.
+- **비용에 민감한 소규모 스타트업** → 자격이 되면 Greptile 스타트업 크레딧, Azure DevOps가 필요하면 CodeRabbit Essentials.
+- **GitHub·GitLab을 함께 쓰는 중간 규모 팀** → CodeRabbit 또는 Greptile; 같은 PR로 비교하십시오.
+- **데이터 상주 요건이 있는 기업** → Qodo Enterprise, 싱글 테넌트 또는 BYOK 온프레미스. [로컬 LLM 기업 규정 준수](/ko/local-llms/enterprise-compliance-local-llms)도 참고하십시오.
+- **모듈 간 의존이 깊은 팀** → Greptile. diff 전용 리뷰가 놓치는 통합 오류에 맞춘 컨텍스트입니다.
+- 개인정보, 자격 증명, 고객 관련 내용을 담은 소스 코드는 다른 처리와 마찬가지로 GDPR의 적용을 받으며, diff를 미국에 호스팅된 모델로 보내는 SaaS 봇은 벤더의 약관과 인프라에 별도 명시가 없는 한 제44조부터 제49조가 말하는 역외 이전에 해당합니다. 선택한 벤더와 제28조에 따른 처리자 계약이 필요하고, 프랑스 데이터보호 기관 CNIL은 코드가 실제로 어디로 가는지 설명할 수 있기를 기대합니다. 민감한 업무 데이터에는 로컬 AI를 권하는 이 기관의 권고도 같은 방향을 가리킵니다. 자체 키를 쓰는 Qodo Enterpr
+- 소스 코드가 어디로 갔고 어떤 모델이 처리했는지 밝혀야 하는 시장이라면 온프레미스 또는 싱글 테넌트 배포를 쓰세요. 그런 제약이 없는 곳에서는 공유형 SaaS 리뷰어로 충분합니다. 이는 일반 정보이며 법률 자문이 아닙니다. 개별 상황은 개인정보 보호 전문가에게 확인하십시오.
+- CodeRabbit, Greptile, Qodo의 신규 셀프서비스 플랜은 사용량을 과금합니다. 월 비용 추정 전에 머지 PR, 후속 커밋, PR 크기를 세십시오.
+- Greptile Apex는 10크레딧(Base는 1), CodeRabbit Advanced는 Essentials의 3배입니다. 심층 등급은 운영 브랜치와 큰 변경에만 쓰십시오.
+- Azure DevOps 팀이 CodeRabbit·Qodo와 동일하다고 가정하고 Greptile 체험을 시작하기도 합니다. 공식 문서에서 버전을 확인하십시오.
+- CodeRabbit 제휴 페이지의 "2M+ repositories", "75M+ bugs detected"와 Greptile 자체 벤치마크는 벤더 수치입니다. 2~4주 파일럿으로 자사 누락률을 측정하십시오.
+- Git 플랫폼에 연결해 풀 리퀘스트에 자동으로 댓글을 다는 서비스입니다. 사람이 diff를 보기 전에 버그, 보안 문제, 스타일 위반을 표시합니다. Git 앱이나 CI 단계로 실행되며 인라인 댓글과 요약을 게시합니다.
+- CodeRabbit이 Greptile보다 낫습니까?
+- Azure DevOps가 필요하거나 공개 저장소를 무료로 리뷰하려면 CodeRabbit이 맞습니다. 파일 간 파손이 문제라면 저장소 전체 컨텍스트로 리뷰하는 Greptile이 맞습니다. 항상 우월한 쪽은 없으니 자체 PR로 둘 다 시험하십시오.
+- 리뷰량에 따라 다릅니다. CodeRabbit은 신규 고객에게 Essentials 리뷰 1달러, Advanced 3달러를 과금합니다. Greptile Pro는 크레딧당 1달러, 리뷰당 1~10크레딧입니다. Qodo Pro Team은 월 30달러에 2,000크레딧(약 19회), 초과는 0.015달러입니다. 기존 CodeRabbit 좌석 구독 가격은 유지됩니다.
+- CodeRabbit 무료 플랜 등 무료 옵션이 있습니까?
+- 있습니다. Greptile은 개발자 1명에게 월 50크레딧의 Starter를 제공합니다. CodeRabbit은 공개 저장소를 무료로 리뷰하고, 비공개용으로 PR 요약이 있는 제한된 Free 플랜과 14일 Advanced 체험을 제공합니다. Qodo는 영구 무료 플랜이 없지만 14일 체험과 별 200개 이상 공개 GitHub 프로젝트 프로그램이 있습니다.
+- 온프레미스로 실행할 수 있는 것은 무엇입니까?
+- 세 곳 모두 Enterprise에서만 가능합니다. Qodo는 자체 LLM 키로 싱글 테넌트, 온프레미스, 격리 환경을 제공합니다. Greptile은 자체 LLM 제공자를 쓰는 자체 호스팅(격리 환경 포함)을 문서화합니다. CodeRabbit 자체 호스팅은 500석 이상 Enterprise 고객용입니다.
+- 세 제품 모두 독립 감사를 거친 오탐률을 공개하지 않습니다. 제3자 분석에서 본 구체적인 수치는 벤더가 시험 방법론을 공개하기 전까지 검증되지 않은 것으로 취급해야 합니다. 그보다 자신의 코드베이스에서 직접 파일럿을 돌리세요. 여러분의 상황을 설명하는 숫자는 그것뿐입니다.
+- CodeRabbit은 Dub을 통해 리드당 30달러입니다. Greptile의 "Partners" 페이지는 기술 연동 목록이고 Qodo의 공개 프로그램은 찾지 못했습니다. PromptQuorum은 어느 곳에도 참여하지 않으며 이 페이지의 링크로 수익이 없습니다.
+- 코드 리뷰 없이 Greptile Security Review만 쓸 수 있습니까?
+- Greptile 설정 문서에 따르면 GitHub 저장소에서 Security Review를 켜는 데 Code Review를 켤 필요는 없지만 조직에 접근 권한이 있어야 합니다. 가격 페이지는 보안·규정 준수 리뷰를 Enterprise에 두고 별도 가격을 표시하지 않으므로 Greptile에 확인하십시오.
+- Greptile TREX가 CI 파이프라인을 대체합니까?
+- 아닙니다. CI는 유지하십시오. TREX는 PR이 영향을 주는 사용자 흐름을 파악해 샌드박스에서 앱을 실행하고 사용자처럼 조작한 뒤 영상과 함께 결과를 게시합니다. 저장소별 환경이 필요하며 리뷰 외에 실행당 3크레딧입니다.
+- 여러 파일에 걸친 버그는 어느 쪽이 더 잘 잡습니까?
+- Greptile은 저장소 전체 컨텍스트를 중심으로 하며, 자체 버그 수정 PR 50건 벤치마크에서 41건 검출, CodeRabbit은 22건이라고 발표했습니다. 벤더가 수행한 시험이고 CodeRabbit은 이후 새 리뷰 엔진을 발표했으며 PromptQuorum은 둘 다 테스트하지 않았습니다. 원인을 아는 PR로 둘 다 시험하십시오.
+- **CodeRabbit을 선택:** Azure DevOps를 포함한 폭넓은 Git 지원이 필요할 때. 다음 단계는 14일 체험이나 공개 저장소 연결입니다.
+- **Greptile을 선택:** 파일 간 의존이 깊을 때. 다음 단계는 무료 50크레딧으로 놓친 문제를 찾는지 확인하는 것입니다.
+- **Qodo를 선택:** 자체 LLM 키의 온프레미스·싱글 테넌트가 필요할 때. 다음 단계는 Enterprise 데모입니다. 온프레미스는 30달러 플랜에 없습니다.
+- **셋 다 불필요:** 주당 PR 5개 미만일 때. 리뷰 대기 시간이 병목이 되면 다시 검토하십시오.
+- 제품 링크는 각 벤더 사이트로 연결됩니다. CodeRabbit은 제휴 프로그램을 운영하지만 PromptQuorum은 참여하지 않아 이 링크로 수익이 없습니다.
+- 리뷰당 가격, 파일 한도, 기존 좌석 가격, 14일 체험.
+- https://docs.coderabbit.ai/management/plans
+- Free 플랜, 오픈소스 한도, 리뷰당 과금 방식.
+- Starter 등급, 크레딧 가격, 할인, Enterprise 기능.
+- https://www.greptile.com/docs/account/billing-seats
+- https://www.greptile.com/docs/integrations/code-providers
+- https://www.greptile.com/docs/security-review/setup
+- Greptile Security Review 설정
+- https://www.greptile.com/docs/trex/overview
+- https://www.greptile.com/greptile-vs-coderabbit
+- Greptile vs CodeRabbit (Greptile)
+- Pro Team 가격, 크레딧, 체험, Enterprise.
+- https://docs.qodo.ai/install-qodo/deployment-model-support
+- https://docs.qodo.ai/qodo-ide-plugin-deprecation
+- AI 코드 리뷰 봇 CodeRabbit, Greptile, Qodo 비교: 사용량 기반 가격, Git 플랫폼 지원, 컨텍스트 깊이, 자체 호스팅, 제휴 프로그램.
+- Git 플랫폼에 연결해 풀 리퀘스트에 자동으로 댓글을 다는 서비스입니다. 사람이 diff를 보기 전에 버그, 보안 문제, 스타일 위반을 표시합니다. Git 앱이나 CI 단계로 실행되며 인라인 댓글과 요약을 게시합니다.
+- CodeRabbit이 Greptile보다 낫습니까?
+- Azure DevOps가 필요하거나 공개 저장소를 무료로 리뷰하려면 CodeRabbit이 맞습니다. 파일 간 파손이 문제라면 저장소 전체 컨텍스트로 리뷰하는 Greptile이 맞습니다. 항상 우월한 쪽은 없으니 자체 PR로 둘 다 시험하십시오.
+- 리뷰량에 따라 다릅니다. CodeRabbit은 신규 고객에게 Essentials 리뷰 1달러, Advanced 3달러를 과금합니다. Greptile Pro는 크레딧당 1달러, 리뷰당 1~10크레딧입니다. Qodo Pro Team은 월 30달러에 2,000크레딧(약 19회), 초과는 0.015달러입니다. 기존 CodeRabbit 좌석 구독 가격은 유지됩니다.
+- CodeRabbit 무료 플랜 등 무료 옵션이 있습니까?
+- 있습니다. Greptile은 개발자 1명에게 월 50크레딧의 Starter를 제공합니다. CodeRabbit은 공개 저장소를 무료로 리뷰하고, 비공개용으로 PR 요약이 있는 제한된 Free 플랜과 14일 Advanced 체험을 제공합니다. Qodo는 영구 무료 플랜이 없지만 14일 체험과 별 200개 이상 공개 GitHub 프로젝트 프로그램이 있습니다.
+- 온프레미스로 실행할 수 있는 것은 무엇입니까?
+- 세 곳 모두 Enterprise에서만 가능합니다. Qodo는 자체 LLM 키로 싱글 테넌트, 온프레미스, 격리 환경을 제공합니다. Greptile은 자체 LLM 제공자를 쓰는 자체 호스팅(격리 환경 포함)을 문서화합니다. CodeRabbit 자체 호스팅은 500석 이상 Enterprise 고객용입니다.
+- 세 제품 모두 독립 감사를 거친 오탐률을 공개하지 않습니다. 제3자 분석에서 본 구체적인 수치는 벤더가 시험 방법론을 공개하기 전까지 검증되지 않은 것으로 취급해야 합니다. 그보다 자신의 코드베이스에서 직접 파일럿을 돌리세요. 여러분의 상황을 설명하는 숫자는 그것뿐입니다.
+- CodeRabbit은 Dub을 통해 리드당 30달러입니다. Greptile의 "Partners" 페이지는 기술 연동 목록이고 Qodo의 공개 프로그램은 찾지 못했습니다. PromptQuorum은 어느 곳에도 참여하지 않으며 이 페이지의 링크로 수익이 없습니다.
+- 코드 리뷰 없이 Greptile Security Review만 쓸 수 있습니까?
+- Greptile 설정 문서에 따르면 GitHub 저장소에서 Security Review를 켜는 데 Code Review를 켤 필요는 없지만 조직에 접근 권한이 있어야 합니다. 가격 페이지는 보안·규정 준수 리뷰를 Enterprise에 두고 별도 가격을 표시하지 않으므로 Greptile에 확인하십시오.
+- Greptile TREX가 CI 파이프라인을 대체합니까?
+- 아닙니다. CI는 유지하십시오. TREX는 PR이 영향을 주는 사용자 흐름을 파악해 샌드박스에서 앱을 실행하고 사용자처럼 조작한 뒤 영상과 함께 결과를 게시합니다. 저장소별 환경이 필요하며 리뷰 외에 실행당 3크레딧입니다.
+- 여러 파일에 걸친 버그는 어느 쪽이 더 잘 잡습니까?
+- Greptile은 저장소 전체 컨텍스트를 중심으로 하며, 자체 버그 수정 PR 50건 벤치마크에서 41건 검출, CodeRabbit은 22건이라고 발표했습니다. 벤더가 수행한 시험이고 CodeRabbit은 이후 새 리뷰 엔진을 발표했으며 PromptQuorum은 둘 다 테스트하지 않았습니다. 원인을 아는 PR로 둘 다 시험하십시오.
+- 종합 1순위 — 리뷰당 1달러부터, 4개 Git 플랫폼, 공개 저장소 무료
+- 파일 간 컨텍스트 최고 — 월 50크레딧 무료, 크레딧당 1달러
+- 기업용 — BYOK 온프레미스·싱글 테넌트; Pro Team 월 30달러
