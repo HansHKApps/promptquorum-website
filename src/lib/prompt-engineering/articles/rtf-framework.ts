@@ -928,7 +928,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         example3: {
           title: 'Beispiel 3: Kunden-E-Mail-Entwurf',
           content: [
-            '**Role:** Sie sind ein Customer Success Manager, der einen professionellen, empathischen Antwort-Entwurf auf eine Kundenbeschwerode schreibt.',
+            '**Role:** Sie sind ein Customer Success Manager, der einen professionellen, empathischen Antwort-Entwurf auf eine Kundenbeschwerde schreibt.',
             '**Task:** Adressieren Sie das Anliegen, entschuldigen Sie sich, wo angebracht, erklären Sie die Lösung und stellen Sie das Vertrauen wieder her.',
             '**Format:** E-Mail-Format (Gruß, 2–3 Absätze, Schluss), professioneller Ton, 150–250 Wörter.',
           ],
