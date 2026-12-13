@@ -1,0 +1,1723 @@
+
+## 2026-12-13 (vs origin/main)
+- Noema, listed on the App Store as "Noema: Local AI & Offline LLM" (developer: [NoemaAI LLC](https://noemaai.com/ownership), founded by Armin Stamate), is a free app for iPhone, iPad, Mac (Apple Silicon), and Apple Vision Pro that runs open-source language models on-device. It is free to download fro
+- ), with no subscription and no in-app purchases. The current version is 4.4, the app\'s latest update on November 16, 2026. The US App Store shows 4.4 out of 5 from 49 ratings. What sets Noema apart from many single-format mobile local AI apps is that it loads GGUF, MLX, ExecuTorch, and Core ML mode
+- **Noema is a free iOS, iPadOS, macOS, and visionOS app from [NoemaAI LLC](https://noemaai.com/ownership) that runs open-source language models on-device in five ways: GGUF, MLX, ExecuTorch, Core ML, and Apple\'s own Foundation Models.** It costs nothing on the [Apple App Store](
+- ), with no subscription or in-app purchases, and adds on-device document chat for PDFs and EPUBs. The US App Store shows 4.4 out of 5 from 49 ratings, a small sample that should not be read as equivalent to an app with thousands of reviews. Readers who want a longer public history should also compar
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Web Search, Mac Projects, and Sync
+- Noema is a free iPhone, iPad, Mac, and Vision Pro app by NoemaAI LLC that runs local AI models in five formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs.
+- Developer: [NoemaAI LLC](https://noemaai.com/ownership), founded by Armin Stamate ([press page](https://noemaai.com/press)).
+- Rating: 4.4 out of 5 from 49 ratings on the US App Store, still a small sample.
+- Version 4.4, released November 16, 2026 (the app\'s latest update). Releases are frequent, so check the App Store for the current version.
+- It is built by [NoemaAI LLC](https://noemaai.com/ownership), founded by Armin Stamate ([press page](https://noemaai.com/press)), which owns and operates both the app and the [noemaai.com](
+- ) site, per the site\'s own ownership page. The app is listed on the App Store under App Store ID 6751169935. This review checks the developer\'s claims (local chat without the cloud, no account for personal use, no data collection) against the App Store privacy label and the developer\'s privacy po
+- The app updates often. Releases 4.0 to 4.4 shipped between September 21 and November 16, 2026, and the 4.4 notes list resumable multi-part downloads, an "Update All" option for models, LFM 3 on MLX, and crash fixes. That points to active maintenance.
+- Apple\'s built-in on-device language model, available to apps from iOS 26 on Apple Intelligence devices.
+- **Noema imports PDFs and EPUBs, including textbooks, and indexes their passages on-device so a loaded model can answer questions about that specific document.** The developer says answers come with the source passages. This is retrieval-augmented generation (RAG) running on the device instead of aga
+- Beyond question answering, the app can generate summaries, notes, and flashcards from your material, and the developer also lists Markdown, text, and recordings as inputs. Vision-capable models handle images.
+- Web Search, Mac Projects, and Sync
+- **Noema now does more than local chat.** According to the developer, these features are part of current releases; PromptQuorum has not tested them.
+- **Web search and Deep Research.** Noema Search returns answers with sources you can check. Search queries leave your device and are passed to search engines.
+- **Projects and Agent on Mac.** Keep a folder, instructions, and sources in one project; the agent proposes file edits and commands that you approve.
+- **Constellation.** Chats and projects sync through your private iCloud, and iPhone, iPad, or Vision Pro can use models on your awake Mac.
+- **Mac Direct edition.** A signed and notarized download from [NoemaAI](https://noemaai.com/mac) that adds terminal commands, Git review, and local MCP servers. It was at version 4.3 when the App Store app was at 4.4.
+- **Own models.** NoemaAI publishes its Noema 1.5 4B and 2B models as open weights (post-trained from Qwen3.5); the developer says open weights are not the same as open source.
+- **Teams.** NoemaAI also describes Noema Teams for organizations; the site shows no price.
+- Requires iOS or iPadOS 18 or later; the developer lists A12 Bionic as the oldest supported chip.
+- Apple Silicon Mac (M1 or later) with macOS 26 or later.
+- Listed on the App Store; requires visionOS 26 or later.
+- App size is about 489 MB on the App Store, with the interface available in English plus ten additional languages (Arabic, French, German, Hindi, Japanese, Korean, Romanian, Simplified Chinese, Spanish, Turkish). The App Store lists a 13+ age rating.
+- The developer\'s site describes an "Off-grid Mode" that blocks external HTTP and HTTPS traffic made through Noema, and says local chat needs no cloud connection. Network features are optional. The privacy policy, last updated November 2, 2026, says Noema asks permission before it first sends your co
+- **Off-grid Mode.** The developer describes a mode that blocks external HTTP and HTTPS traffic made through Noema, for readers who want to stay offline.
+- **Local API and Constellation.** The developer describes a Local API for connecting other apps to models running in Noema on a Mac, and Constellation for using your Mac\'s models from iPhone, iPad, or Vision Pro. PromptQuorum has not audited either feature.
+- A free app from a young company has a shorter track record than a paid app from a longer-established team.
+- More formats can mean more edge cases; recent release notes list fixes for crashes, downloads, and model handling.
+- That average rests on 49 US App Store ratings, a small sample that is not equivalent to a large, established rating base.
+- Paid, closed-source, curated library; on the App Store since June 2023
+- iPhone, iPad, and Android
+- iPhone/iPad/Mac (iOS 27 or later)
+- Free local use; Pro $9.99/month
+- Downloadable open models; cloud models with Pro
+- Voice chat and document chat; optional paid cloud access
+- Private LLM price: Apple App Store, December 13, 2026. Enclave Pro price: enclaveai.app (USD). Features of third-party apps change often.
+- **Early adopters comfortable with a young rating history.** Readers who accept that the 4.4-star average rests on 49 ratings and who value a frequently updated app over one with a longer public track record.
+- **Android, Windows, or Linux users.** Noema has no official app on any of these platforms. Choose [PocketPal AI](/power-local-llm/pocketpal-ai-review) (iPhone, iPad, and Android) or another cross-platform option instead.
+- **Readers who want a long rating history before trusting an app.** With 49 US App Store ratings, readers who prioritize social proof should also weigh [Private LLM](/power-local-llm/private-llm-review), on the App Store since June 2023.
+- **Readers who require a fully open-source app.** NoemaAI publishes a limited community source edition under Apache 2.0, not the full source of the App Store app. [PocketPal AI](/power-local-llm/pocketpal-ai-review) is MIT-licensed.
+- ), with no subscription and no in-app purchases listed (as listed on December 13, 2026). The developer\'s download page also offers the Mac Direct edition without stating a price. Confirm the current price before downloading.
+- Noema is developed by NoemaAI LLC, founded by its CEO Armin Stamate, per the company\'s [press page](https://noemaai.com/press). The same company owns the app and website, per its [ownership page](https://noemaai.com/ownership).
+- How reliable is Noema\'s 4.4-star rating?
+- The 4.4-out-of-5 average on the US App Store rests on 49 ratings, a small sample compared with apps that have thousands of reviews. Treat it as an early positive signal and check the current count on the App Store.
+- Noema is free, loads five model types, and includes on-device document chat, with 49 US App Store ratings. [Private LLM](/power-local-llm/private-llm-review) is a $4.99 one-time purchase with a curated 140+ model library and has been on the App Store since June 2023. Choose Noema for format flexibil
+- Only in part. NoemaAI publishes a community source edition of the Apple client on [GitHub](https://github.com/noemaai-labs/noema) under Apache 2.0, and says it is deliberately limited: it is not the full App Store source code.
+- What do I need to run Noema?
+- An iPhone or iPad with iOS or iPadOS 18 or later and at least an A12 Bionic chip, an Apple Silicon Mac with macOS 26 or later, or Apple Vision Pro with visionOS 26 or later. You also need free storage for the models you download.
+- Does Noema send my chats to a cloud service?
+- Local models run on your device. Content reaches a third-party AI service only if you connect one, and the privacy policy says Noema asks permission first. Web search sends search queries to search engines.
+- Noema stands out for one verifiable reason: it loads GGUF, MLX, ExecuTorch, and Core ML models and also uses Apple\'s Foundation Models, where many competing apps commit to one format. It pairs that with on-device document chat for PDFs and EPUBs, free with no subscription, and recent releases add w
+- [NoemaAI press page](https://noemaai.com/press) — company and founder.
+- [Noema changelog](https://noemaai.com/changelog) — release dates and version notes.
+- [Noema privacy policy](https://noemaai.com/privacy) — optional network features and permissions.
+- [Noema for Mac](https://noemaai.com/mac) and [installation requirements](https://noemaai.com/docs/installation) — Direct edition and system requirements.
+- [Noema community source on GitHub](https://github.com/noemaai-labs/noema) — license and scope.
+- [Private LLM on the App Store](https://apps.apple.com/us/app/private-llm-local-ai-chat/id6448106860) and [Enclave AI pricing](https://enclaveai.app/pricing) — comparison prices.
+- Noema, im App Store als "Noema: Local AI & Offline LLM" gelistet (Entwickler: [NoemaAI LLC](https://noemaai.com/ownership), gegründet von Armin Stamate), ist eine kostenlose App für iPhone, iPad, Mac (Apple Silicon) und Apple Vision Pro, die Open-Source-Sprachmodelle auf dem Gerät ausführt. Sie ist 
+- ) erhältlich, ohne Abonnement und ohne In-App-Käufe. Die aktuelle Version ist 4.4, das letzte Update der App vom 16. November 2026. Der US-App-Store zeigt 4,4 von 5 Sternen aus 49 Bewertungen. Anders als viele lokale KI-Apps mit nur einem Format lädt Noema GGUF-, MLX-, ExecuTorch- und Core-ML-Modell
+- **Noema ist eine kostenlose iOS-, iPadOS-, macOS- und visionOS-App von [NoemaAI LLC](https://noemaai.com/ownership), die Open-Source-Sprachmodelle auf dem Gerät auf fünf Arten ausführt: GGUF, MLX, ExecuTorch, Core ML und Apples eigene Foundation Models.** Sie kostet nichts im [Apple App Store](
+- ), ohne Abonnement oder In-App-Käufe, und bietet Dokument-Chat auf dem Gerät für PDFs und EPUBs. Der US-App-Store zeigt 4,4 von 5 aus 49 Bewertungen, eine kleine Stichprobe, die nicht mit Tausenden Bewertungen gleichzusetzen ist. Wer eine längere öffentliche Historie wünscht, sollte auch [Private LL
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Websuche, Mac-Projekte und Sync
+- Noema ist eine kostenlose iPhone-, iPad-, Mac- und Vision-Pro-App der NoemaAI LLC, die lokale KI-Modelle in fünf Formaten ausführt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet.
+- Entwickler: [NoemaAI LLC](https://noemaai.com/ownership), gegründet von Armin Stamate ([Presseseite](https://noemaai.com/press)).
+- Bewertung: 4,4 von 5 aus 49 Bewertungen im US-App-Store, weiterhin eine kleine Stichprobe.
+- Version 4.4 vom 16. November 2026 (das letzte Update der App). Neue Versionen erscheinen häufig, prüfen Sie den aktuellen Stand im App Store.
+- Entwickelt wird sie von [NoemaAI LLC](https://noemaai.com/ownership), gegründet von Armin Stamate ([Presseseite](https://noemaai.com/press)); das Unternehmen besitzt und betreibt die App und die Website [noemaai.com](
+- ) laut der Ownership-Seite besitzt und betreibt. Die App ist im App Store unter der ID 6751169935 gelistet. Diese Rezension prüft die Angaben des Entwicklers (lokaler Chat ohne Cloud, kein Konto für die private Nutzung, keine Datensammlung) anhand des App-Store-Datenschutzlabels und der Datenschutze
+- Die App wird häufig aktualisiert. Die Versionen 4.0 bis 4.4 erschienen zwischen dem 21. September und dem 16. November 2026; die Hinweise zu 4.4 nennen fortsetzbare Downloads in Teilen, "Update All" für Modelle, LFM 3 auf MLX und Absturzkorrekturen. Das spricht für aktive Pflege.
+- Apples integriertes On-Device-Sprachmodell, für Apps ab iOS 26 auf Geräten mit Apple Intelligence verfügbar.
+- **Noema importiert PDFs und EPUBs, auch Lehrbücher, und indexiert ihre Textstellen auf dem Gerät, sodass ein geladenes Modell Fragen zu genau diesem Dokument beantworten kann.** Laut Entwickler werden die Quellstellen mit angezeigt. Das ist Retrieval-Augmented Generation (RAG) auf dem Gerät statt ge
+- Außerdem erstellt die App Zusammenfassungen, Notizen und Karteikarten aus Ihrem Material; der Entwickler nennt auch Markdown, Text und Aufnahmen als Eingaben. Vision-fähige Modelle verarbeiten Bilder.
+- Websuche, Mac-Projekte und Synchronisierung
+- **Noema kann inzwischen mehr als lokalen Chat.** Laut Entwickler gehören diese Funktionen zu den aktuellen Versionen; PromptQuorum hat sie nicht getestet.
+- **Websuche und Deep Research.** Noema Search liefert Antworten mit prüfbaren Quellen. Suchanfragen verlassen Ihr Gerät und gehen an Suchmaschinen.
+- **Projekte und Agent auf dem Mac.** Ordner, Anweisungen und Quellen liegen in einem Projekt; der Agent schlägt Dateiänderungen und Befehle vor, die Sie freigeben.
+- **Constellation.** Chats und Projekte werden über Ihre private iCloud synchronisiert, und iPhone, iPad oder Vision Pro können Modelle Ihres eingeschalteten Mac nutzen.
+- **Mac-Direct-Edition.** Ein signierter, notarisierter Download von [NoemaAI](https://noemaai.com/mac) mit Terminalbefehlen, Git-Review und lokalen MCP-Servern. Er stand bei Version 4.3, als die App-Store-Version 4.4 war.
+- **Eigene Modelle.** NoemaAI veröffentlicht Noema 1.5 4B und 2B als Open Weights (auf Qwen3.5 nachtrainiert); laut Entwickler ist das nicht dasselbe wie Open Source.
+- **Teams.** NoemaAI beschreibt außerdem Noema Teams für Organisationen; ein Preis steht nicht auf der Website.
+- Erfordert iOS oder iPadOS 18 oder neuer; ältester unterstützter Chip laut Entwickler: A12 Bionic.
+- Mac mit Apple Silicon (M1 oder neuer) und macOS 26 oder neuer.
+- Im App Store gelistet; erfordert visionOS 26 oder neuer.
+- Die App ist laut App Store etwa 489 MB groß; die Oberfläche gibt es in Englisch plus zehn weiteren Sprachen (Arabisch, Französisch, Deutsch, Hindi, Japanisch, Koreanisch, Rumänisch, vereinfachtes Chinesisch, Spanisch, Türkisch). Der App Store weist eine Altersfreigabe ab 13 Jahren aus.
+- Die Website des Entwicklers beschreibt einen "Off-grid-Modus", der externen HTTP- und HTTPS-Verkehr über Noema blockiert, und gibt an, dass lokaler Chat keine Cloud braucht. Netzwerkfunktionen sind optional. Laut Datenschutzerklärung (zuletzt geändert am 2. November 2026) fragt Noema um Erlaubnis, b
+- **Off-grid-Modus.** Laut Entwickler blockiert er externen HTTP- und HTTPS-Verkehr über Noema, für alle, die offline bleiben wollen.
+- **Lokale API und Constellation.** Der Entwickler beschreibt eine lokale API, über die andere Apps Modelle in Noema auf dem Mac nutzen, und Constellation, um Mac-Modelle von iPhone, iPad oder Vision Pro aus zu verwenden. PromptQuorum hat beides nicht geprüft.
+- Eine kostenlose App eines jungen Unternehmens hat eine kürzere Erfolgsbilanz als eine Bezahl-App eines länger etablierten Teams.
+- Mehr Formate können mehr Randfälle bedeuten; neuere Release Notes nennen Korrekturen bei Abstürzen, Downloads und Modellen.
+- Der Schnitt beruht auf 49 Bewertungen im US-App-Store, eine kleine Stichprobe ohne breite, etablierte Bewertungsbasis.
+- Kostenpflichtig, closed-source, kuratierte Bibliothek; seit Juni 2023 im App Store
+- iPhone/iPad/Mac (ab iOS 27)
+- Lokal kostenlos; Pro 9,99 $/Monat
+- Offene Modelle zum Download; Cloud-Modelle mit Pro
+- Sprach- und Dokument-Chat; optionaler kostenpflichtiger Cloud-Zugang
+- Preis von Private LLM: Apple App Store Deutschland, 13. Dezember 2026. Enclave Pro: US-Preis laut enclaveai.app. Funktionen von Drittanbieter-Apps ändern sich häufig.
+- **Early Adopter, die mit einer jungen Bewertungshistorie leben können.** Wer akzeptiert, dass der 4,4-Sterne-Schnitt auf 49 Bewertungen beruht, und eine häufig aktualisierte App einer länger bekannten vorzieht.
+- **Android-, Windows- oder Linux-Nutzer.** Noema hat für diese Plattformen keine offizielle App. Wählen Sie [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) (iPhone, iPad und Android) oder eine andere plattformübergreifende Option.
+- **Leser, die vor dem Vertrauen eine lange Bewertungshistorie wollen.** Bei 49 Bewertungen im US-App-Store lohnt der Blick auf [Private LLM](/de/power-local-llm/private-llm-review), seit Juni 2023 im App Store.
+- **Leser, die eine vollständig quelloffene App verlangen.** NoemaAI veröffentlicht nur eine begrenzte Community-Quellcodeausgabe unter Apache 2.0, nicht den vollständigen Code der App-Store-App. [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) steht unter MIT-Lizenz.
+- ), ohne Abonnement und ohne gelistete In-App-Käufe (Stand des Eintrags: 13. Dezember 2026). Die Download-Seite des Entwicklers bietet zudem die Mac-Direct-Edition ohne Preisangabe an. Prüfen Sie den aktuellen Preis vor dem Herunterladen.
+- Noema wird von der NoemaAI LLC entwickelt, die laut [Presseseite](https://noemaai.com/press) von CEO Armin Stamate gegründet wurde. Laut [Ownership-Seite](https://noemaai.com/ownership) gehören ihr App und Website.
+- Wie verlässlich ist Noemas 4,4-Sterne-Bewertung?
+- Der Schnitt von 4,4 von 5 im US-App-Store beruht auf 49 Bewertungen, eine kleine Stichprobe im Vergleich zu Apps mit Tausenden Bewertungen. Werten Sie ihn als frühes positives Signal und prüfen Sie die aktuelle Anzahl im App Store.
+- Noema ist kostenlos, lädt fünf Modelltypen und bietet Dokument-Chat auf dem Gerät, bei 49 Bewertungen im US-App-Store. [Private LLM](/de/power-local-llm/private-llm-review) kostet 5,99 € als Einmalkauf, hat eine kuratierte Bibliothek mit 140+ Modellen und ist seit Juni 2023 im App Store. Wählen Sie 
+- Nur teilweise. NoemaAI veröffentlicht eine Community-Quellcodeausgabe des Apple-Clients auf [GitHub](https://github.com/noemaai-labs/noema) unter Apache 2.0 und bezeichnet sie als bewusst begrenzt: Sie ist nicht der vollständige Code der App-Store-App.
+- Was brauche ich, um Noema zu nutzen?
+- Ein iPhone oder iPad mit iOS bzw. iPadOS 18 oder neuer und mindestens A12 Bionic, einen Mac mit Apple Silicon und macOS 26 oder neuer oder eine Apple Vision Pro mit visionOS 26 oder neuer. Außerdem freien Speicher für die Modelle.
+- Sendet Noema meine Chats an einen Cloud-Dienst?
+- Lokale Modelle laufen auf Ihrem Gerät. Inhalte erreichen einen KI-Dienst eines Dritten nur, wenn Sie einen verbinden, und laut Datenschutzerklärung fragt Noema vorher um Erlaubnis. Die Websuche sendet Suchanfragen an Suchmaschinen.
+- Noema sticht aus einem überprüfbaren Grund hervor: Die App lädt GGUF-, MLX-, ExecuTorch- und Core-ML-Modelle und nutzt zusätzlich Apples Foundation Models, während viele Konkurrenten auf ein Format setzen. Dazu kommt Dokument-Chat auf dem Gerät für PDFs und EPUBs, kostenlos ohne Abonnement, und neue
+- [NoemaAI-Presseseite](https://noemaai.com/press) — Unternehmen und Gründer.
+- [Noema-Changelog](https://noemaai.com/changelog) — Veröffentlichungsdaten und Versionshinweise.
+- [Noema-Datenschutzerklärung](https://noemaai.com/privacy) — optionale Netzwerkfunktionen und Berechtigungen.
+- [Noema für Mac](https://noemaai.com/mac) und [Systemanforderungen](https://noemaai.com/docs/installation) — Direct-Edition und Voraussetzungen.
+- [Noema-Community-Quellcode auf GitHub](https://github.com/noemaai-labs/noema) — Lizenz und Umfang.
+- [Private LLM im App Store](https://apps.apple.com/de/app/private-llm-local-ai-chat/id6448106860) und [Preise von Enclave AI](https://enclaveai.app/pricing) — Vergleichspreise.
+- Noema, référencée sur l\'App Store sous le nom "Noema: Local AI & Offline LLM" (développeur : [NoemaAI LLC](https://noemaai.com/ownership), fondée par Armin Stamate), est une application gratuite pour iPhone, iPad, Mac (Apple Silicon) et Apple Vision Pro qui exécute des modèles de langage open sourc
+- ), sans abonnement ni achat intégré. La version actuelle est la 4.4, dernière mise à jour de l\'application le 16 novembre 2026. L\'App Store américain affiche 4,4 sur 5 pour 49 avis. Contrairement à de nombreuses applications d\'IA locale à format unique, Noema charge des modèles GGUF, MLX, ExecuTo
+- **Noema est une application gratuite iOS, iPadOS, macOS et visionOS de [NoemaAI LLC](https://noemaai.com/ownership), qui exécute des modèles open source sur l\'appareil de cinq façons : GGUF, MLX, ExecuTorch, Core ML et les Foundation Models d\'Apple.** Elle est gratuite sur l\'[App Store](
+- ), sans abonnement ni achat intégré, avec un chat de documents PDF et EPUB sur l\'appareil. L\'App Store américain affiche 4,4 sur 5 pour 49 avis, un échantillon restreint. Pour un historique public plus long, comparez aussi [Private LLM](/fr/power-local-llm/private-llm-review) ou [Enclave AI](/fr/p
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Recherche web, projets Mac et sync
+- Noema est une application gratuite pour iPhone, iPad, Mac et Vision Pro de NoemaAI LLC, qui exécute des modèles d\'IA locaux dans cinq formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil.
+- Développeur : [NoemaAI LLC](https://noemaai.com/ownership), fondée par Armin Stamate ([page presse](https://noemaai.com/press)).
+- Note : 4,4 sur 5 pour 49 avis sur l\'App Store américain, un échantillon encore restreint.
+- Version 4.4 du 16 novembre 2026 (dernière mise à jour de l\'application). Les versions se succèdent vite, vérifiez la version actuelle sur l\'App Store.
+- Elle est développée par [NoemaAI LLC](https://noemaai.com/ownership), fondée par Armin Stamate ([page presse](https://noemaai.com/press)), qui possède et exploite l\'application et le site [noemaai.com](
+- ), selon la page de propriété du site. L\'application porte l\'identifiant App Store 6751169935. Cet avis confronte les affirmations du développeur (chat local sans cloud, pas de compte pour un usage personnel, aucune collecte de données) à l\'étiquette de confidentialité de l\'App Store et à la pol
+- L\'application est souvent mise à jour. Les versions 4.0 à 4.4 sont sorties entre le 21 septembre et le 16 novembre 2026 ; les notes de la 4.4 citent les téléchargements reprenables en plusieurs parties, "Update All" pour les modèles, LFM 3 sur MLX et des correctifs de plantages. Cela indique une ma
+- Le modèle de langage intégré d\'Apple, accessible aux applications dès iOS 26 sur les appareils Apple Intelligence.
+- **Noema importe des PDF et EPUB, y compris des manuels, et indexe leurs passages sur l\'appareil pour qu\'un modèle chargé réponde à des questions sur ce document.** Selon le développeur, les réponses affichent les passages sources. C\'est une génération augmentée par recherche (RAG) exécutée sur l\
+- L\'application crée aussi des résumés, notes et fiches à partir de vos documents ; le développeur cite également Markdown, texte et enregistrements. Les modèles vision traitent les images.
+- Recherche web, projets sur Mac et synchronisation
+- **Noema ne se limite plus au chat local.** Selon le développeur, ces fonctions font partie des versions actuelles ; PromptQuorum ne les a pas testées.
+- **Recherche web et Deep Research.** Noema Search répond avec des sources vérifiables. Les requêtes quittent votre appareil et sont transmises à des moteurs de recherche.
+- **Projets et agent sur Mac.** Dossier, consignes et sources réunis dans un projet ; l\'agent propose des modifications et des commandes que vous approuvez.
+- **Constellation.** Chats et projets se synchronisent via votre iCloud privé, et iPhone, iPad ou Vision Pro peuvent utiliser les modèles de votre Mac allumé.
+- **Édition Direct pour Mac.** Téléchargement signé et notarisé chez [NoemaAI](https://noemaai.com/mac), avec commandes terminal, revue Git et serveurs MCP locaux. Elle était en 4.3 quand la version App Store était en 4.4.
+- **Modèles maison.** NoemaAI publie Noema 1.5 4B et 2B en open weights (post-entraînés sur Qwen3.5) ; le développeur précise que ce n\'est pas de l\'open source.
+- **Teams.** NoemaAI décrit aussi Noema Teams pour les organisations ; le site n\'affiche pas de prix.
+- Nécessite iOS ou iPadOS 18 ou plus ; puce la plus ancienne prise en charge selon le développeur : A12 Bionic.
+- Mac Apple Silicon (M1 ou plus) avec macOS 26 ou version ultérieure.
+- Référencé sur l\'App Store ; nécessite visionOS 26 ou plus.
+- L\'application pèse environ 489 Mo sur l\'App Store ; l\'interface est disponible en anglais et dans dix autres langues (arabe, français, allemand, hindi, japonais, coréen, roumain, chinois simplifié, espagnol, turc). L\'App Store indique une classification 13+.
+- Le site du développeur décrit un « Off-grid Mode » qui bloque le trafic HTTP et HTTPS externe passant par Noema et indique que le chat local n\'a pas besoin du cloud. Les fonctions réseau sont facultatives. La politique de confidentialité (mise à jour le 2 novembre 2026) précise que Noema demande l\
+- **Off-grid Mode.** Selon le développeur, il bloque le trafic HTTP et HTTPS externe passant par Noema, pour rester hors ligne.
+- **API locale et Constellation.** Le développeur décrit une API locale permettant à d\'autres applications d\'utiliser les modèles de Noema sur Mac, et Constellation pour employer les modèles du Mac depuis iPhone, iPad ou Vision Pro. PromptQuorum n\'a audité aucune des deux.
+- Une application gratuite d\'une jeune entreprise a un historique plus court qu\'une application payante d\'une équipe plus établie.
+- Plus de formats peut signifier plus de cas limites ; les notes récentes citent des correctifs de plantages, téléchargements et modèles.
+- Cette moyenne repose sur 49 avis de l\'App Store américain, un échantillon restreint.
+- Payante, code fermé, bibliothèque organisée ; sur l\'App Store depuis juin 2023
+- iPhone/iPad/Mac (iOS 27 ou plus)
+- Usage local gratuit ; Pro 9,99 $/mois
+- Modèles ouverts à télécharger ; modèles cloud avec Pro
+- Chat vocal et de documents ; accès cloud payant facultatif
+- Prix de Private LLM : App Store français, 13 décembre 2026. Enclave Pro : prix en dollars selon enclaveai.app. Les fonctions des applications tierces changent souvent.
+- **Les adeptes précoces qui acceptent un historique d\'avis récent.** Ceux qui admettent que la moyenne de 4,4 repose sur 49 avis et préfèrent une application souvent mise à jour à une plus ancienne.
+- **Utilisateurs d\'Android, Windows ou Linux.** Noema n\'a pas d\'application officielle sur ces plateformes. Choisissez [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) (iPhone, iPad et Android) ou une autre option multiplateforme.
+- **Lecteurs voulant un long historique d\'avis.** Avec 49 avis sur l\'App Store américain, regardez aussi [Private LLM](/fr/power-local-llm/private-llm-review), présente sur l\'App Store depuis juin 2023.
+- **Lecteurs exigeant une application entièrement open source.** NoemaAI publie une édition communautaire limitée sous Apache 2.0, pas le code complet de l\'application de l\'App Store. [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) est sous licence MIT.
+- ), sans abonnement ni achat intégré répertorié (fiche au 13 décembre 2026). La page de téléchargement du développeur propose aussi l\'édition Direct pour Mac sans indiquer de prix. Vérifiez le prix actuel avant de télécharger.
+- Noema est développée par NoemaAI LLC, fondée par son PDG Armin Stamate selon la [page presse](https://noemaai.com/press). L\'entreprise possède l\'application et le site, selon sa [page de propriété](https://noemaai.com/ownership).
+- Quelle est la fiabilité de la note de 4,4 étoiles de Noema ?
+- La moyenne de 4,4 sur 5 sur l\'App Store américain repose sur 49 avis, un échantillon restreint face aux applications en comptant des milliers. Voyez-y un signal positif précoce et vérifiez le nombre actuel sur l\'App Store.
+- Noema est gratuite, charge cinq types de modèles et propose un chat de documents sur l\'appareil, avec 49 avis sur l\'App Store américain. [Private LLM](/fr/power-local-llm/private-llm-review) coûte 5,99 € à l\'achat unique, propose plus de 140 modèles sélectionnés et est sur l\'App Store depuis jui
+- Noema est-elle open source ?
+- En partie seulement. NoemaAI publie une édition communautaire du client Apple sur [GitHub](https://github.com/noemaai-labs/noema) sous Apache 2.0 et la dit volontairement limitée : ce n\'est pas le code complet de l\'application de l\'App Store.
+- De quoi ai-je besoin pour utiliser Noema ?
+- Un iPhone ou iPad sous iOS ou iPadOS 18 ou plus avec au moins une puce A12 Bionic, un Mac Apple Silicon sous macOS 26 ou plus, ou un Apple Vision Pro sous visionOS 26 ou plus. Prévoyez aussi de l\'espace libre pour les modèles.
+- Noema envoie-t-elle mes chats vers un service cloud ?
+- Les modèles locaux tournent sur votre appareil. Vos contenus n\'atteignent un service d\'IA tiers que si vous en connectez un, et la politique de confidentialité indique que Noema demande d\'abord l\'autorisation. La recherche web envoie des requêtes à des moteurs de recherche.
+- Noema se distingue pour une raison vérifiable : elle charge des modèles GGUF, MLX, ExecuTorch et Core ML et utilise aussi les Foundation Models d\'Apple, là où beaucoup de concurrents se limitent à un format. Elle y ajoute le chat de documents PDF et EPUB sur l\'appareil, gratuitement et sans abonne
+- [Page presse de NoemaAI](https://noemaai.com/press) — entreprise et fondateur.
+- [Journal des versions de Noema](https://noemaai.com/changelog) — dates et notes de version.
+- [Politique de confidentialité de Noema](https://noemaai.com/privacy) — fonctions réseau facultatives et autorisations.
+- [Noema pour Mac](https://noemaai.com/mac) et [configuration requise](https://noemaai.com/docs/installation) — édition Direct et prérequis.
+- [Code communautaire de Noema sur GitHub](https://github.com/noemaai-labs/noema) — licence et périmètre.
+- [Private LLM sur l\'App Store](https://apps.apple.com/fr/app/private-llm-local-ai-chat/id6448106860) et [tarifs d\'Enclave AI](https://enclaveai.app/pricing) — prix comparés.
+- Noema, listada en la App Store como "Noema: Local AI & Offline LLM" (desarrollador: [NoemaAI LLC](https://noemaai.com/ownership), fundada por Armin Stamate), es una app gratuita para iPhone, iPad, Mac (Apple Silicon) y Apple Vision Pro que ejecuta modelos de lenguaje de código abierto en el disposit
+- ), sin suscripción ni compras dentro de la app. La versión actual es la 4.4, la última actualización de la app, del 16 de noviembre de 2026. La App Store de EE. UU. muestra 4.4 de 5 con 49 valoraciones. A diferencia de muchas apps de IA local con un solo formato, Noema carga modelos GGUF, MLX, Execu
+- **Noema es una app gratuita para iOS, iPadOS, macOS y visionOS de [NoemaAI LLC](https://noemaai.com/ownership) que ejecuta modelos abiertos en el dispositivo de cinco formas: GGUF, MLX, ExecuTorch, Core ML y los Foundation Models de Apple.** Es gratis en la [App Store](
+- ), sin suscripción ni compras, con chat de documentos PDF y EPUB en el dispositivo. La App Store de EE. UU. muestra 4.4 de 5 con 49 valoraciones, una muestra pequeña. Para un historial público más largo, compárala con [Private LLM](/es/power-local-llm/private-llm-review) o [Enclave AI](/es/power-loc
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Búsqueda web, proyectos en Mac y sync
+- Noema es una app gratuita para iPhone, iPad, Mac y Vision Pro de NoemaAI LLC que ejecuta modelos de IA local en cinco formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo.
+- Desarrollador: [NoemaAI LLC](https://noemaai.com/ownership), fundada por Armin Stamate ([página de prensa](https://noemaai.com/press)).
+- Calificación: 4.4 de 5 con 49 valoraciones en la App Store de EE. UU., todavía una muestra pequeña.
+- Versión 4.4, del 16 de noviembre de 2026 (la última actualización de la app). Hay versiones frecuentes, así que comprueba la actual en la App Store.
+- La desarrolla [NoemaAI LLC](https://noemaai.com/ownership), fundada por Armin Stamate ([página de prensa](https://noemaai.com/press)), propietaria y operadora de la app y del sitio [noemaai.com](
+- ), según la página de titularidad del sitio. La app tiene el ID 6751169935 en la App Store. Esta reseña contrasta las afirmaciones del desarrollador (chat local sin nube, sin cuenta para uso personal, sin recogida de datos) con la etiqueta de privacidad de la App Store y la política de privacidad.
+- La app se actualiza a menudo. Las versiones 4.0 a 4.4 salieron entre el 21 de septiembre y el 16 de noviembre de 2026; las notas de la 4.4 citan descargas por partes reanudables, "Update All" para modelos, LFM 3 en MLX y correcciones de cierres. Indica un mantenimiento activo.
+- El modelo de lenguaje integrado de Apple, disponible para apps desde iOS 26 en dispositivos con Apple Intelligence.
+- **Noema importa PDF y EPUB, incluidos libros de texto, e indexa sus pasajes en el dispositivo para que un modelo cargado responda sobre ese documento.** Según el desarrollador, las respuestas muestran los pasajes de origen. Es generación aumentada por recuperación (RAG) en el dispositivo, sin base d
+- Además, crea resúmenes, notas y tarjetas a partir de tu material; el desarrollador menciona también Markdown, texto y grabaciones. Los modelos con visión procesan imágenes.
+- Búsqueda web, proyectos en Mac y sincronización
+- **Noema ya hace más que chat local.** Según el desarrollador, estas funciones forman parte de las versiones actuales; PromptQuorum no las ha probado.
+- **Búsqueda web y Deep Research.** Noema Search responde con fuentes comprobables. Las consultas salen de tu dispositivo y se envían a buscadores.
+- **Proyectos y agente en Mac.** Carpeta, instrucciones y fuentes en un proyecto; el agente propone cambios y comandos que tú apruebas.
+- **Constellation.** Chats y proyectos se sincronizan por tu iCloud privado, y iPhone, iPad o Vision Pro pueden usar los modelos de tu Mac encendido.
+- **Edición Direct para Mac.** Descarga firmada y notarizada de [NoemaAI](https://noemaai.com/mac) con comandos de terminal, revisión Git y servidores MCP locales. Iba en la 4.3 cuando la versión de la App Store era la 4.4.
+- **Modelos propios.** NoemaAI publica Noema 1.5 4B y 2B con pesos abiertos (entrenados sobre Qwen3.5); el desarrollador aclara que no es lo mismo que código abierto.
+- **Teams.** NoemaAI describe también Noema Teams para organizaciones; el sitio no muestra precio.
+- Requiere iOS o iPadOS 18 o posterior; el chip más antiguo admitido según el desarrollador es el A12 Bionic.
+- Mac con Apple Silicon (M1 o posterior) y macOS 26 o posterior.
+- Figura en la App Store; requiere visionOS 26 o posterior.
+- La app ocupa unos 489 MB en la App Store; la interfaz está en inglés y diez idiomas más (árabe, francés, alemán, hindi, japonés, coreano, rumano, chino simplificado, español, turco). La App Store indica clasificación 13+.
+- El sitio del desarrollador describe un "Off-grid Mode" que bloquea el tráfico HTTP y HTTPS externo a través de Noema y afirma que el chat local no necesita la nube. Las funciones de red son opcionales. La política de privacidad (actualizada el 2 de noviembre de 2026) indica que Noema pide permiso an
+- **Off-grid Mode.** Según el desarrollador, bloquea el tráfico HTTP y HTTPS externo a través de Noema, para quien quiera estar sin conexión.
+- **API local y Constellation.** El desarrollador describe una API local para que otras apps usen los modelos de Noema en Mac, y Constellation para usar los modelos del Mac desde iPhone, iPad o Vision Pro. PromptQuorum no ha auditado ninguna.
+- Una app gratuita de una empresa joven tiene un historial más corto que una app de pago de un equipo más consolidado.
+- Más formatos pueden implicar más casos límite; las notas recientes citan correcciones de cierres, descargas y modelos.
+- Ese promedio se basa en 49 valoraciones de la App Store de EE. UU., una muestra pequeña.
+- De pago, código cerrado, biblioteca seleccionada; en la App Store desde junio de 2023
+- iPhone/iPad/Mac (iOS 27 o posterior)
+- Uso local gratis; Pro 9,99 $/mes
+- Modelos abiertos descargables; modelos en la nube con Pro
+- Chat de voz y de documentos; acceso a la nube de pago opcional
+- Precio de Private LLM: App Store de España, 13 de diciembre de 2026. Enclave Pro: precio en dólares según enclaveai.app. Las funciones de apps de terceros cambian a menudo.
+- **Usuarios pioneros que aceptan un historial de valoraciones joven.** Quienes aceptan que el promedio de 4.4 se base en 49 valoraciones y prefieren una app actualizada a menudo frente a una más veterana.
+- **Usuarios de Android, Windows o Linux.** Noema no tiene app oficial en esas plataformas. Elige [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) (iPhone, iPad y Android) u otra opción multiplataforma.
+- **Quienes quieren un largo historial de valoraciones.** Con 49 valoraciones en la App Store de EE. UU., conviene mirar también [Private LLM](/es/power-local-llm/private-llm-review), en la App Store desde junio de 2023.
+- **Quienes exigen una app totalmente de código abierto.** NoemaAI publica una edición comunitaria limitada bajo Apache 2.0, no el código completo de la app de la App Store. [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) tiene licencia MIT.
+- Noema es [gratis en la App Store de Apple](
+- ), sin suscripción ni compras dentro de la app listadas (ficha a 13 de diciembre de 2026). La página de descargas del desarrollador ofrece además la edición Direct para Mac sin indicar precio. Confirma el precio actual antes de descargar.
+- Noema la desarrolla NoemaAI LLC, fundada por su CEO Armin Stamate según la [página de prensa](https://noemaai.com/press). La empresa es dueña de la app y del sitio, según su [página de titularidad](https://noemaai.com/ownership).
+- ¿Qué tan confiable es la calificación de 4.4 estrellas de Noema?
+- El promedio de 4.4 sobre 5 en la App Store de EE. UU. se basa en 49 valoraciones, una muestra pequeña frente a apps con miles. Tómalo como una señal positiva temprana y revisa la cifra actual en la App Store.
+- Noema es gratis, carga cinco tipos de modelos y ofrece chat de documentos en el dispositivo, con 49 valoraciones en la App Store de EE. UU. [Private LLM](/es/power-local-llm/private-llm-review) cuesta 5,99 € en pago único, tiene más de 140 modelos seleccionados y está en la App Store desde junio de 
+- ¿Es Noema de código abierto?
+- Solo en parte. NoemaAI publica una edición comunitaria del cliente Apple en [GitHub](https://github.com/noemaai-labs/noema) bajo Apache 2.0 y la describe como deliberadamente limitada: no es el código completo de la app de la App Store.
+- ¿Qué necesito para usar Noema?
+- Un iPhone o iPad con iOS o iPadOS 18 o posterior y al menos un chip A12 Bionic, un Mac con Apple Silicon y macOS 26 o posterior, o un Apple Vision Pro con visionOS 26 o posterior. También espacio libre para los modelos.
+- ¿Noema envía mis chats a un servicio en la nube?
+- Los modelos locales se ejecutan en tu dispositivo. Tu contenido solo llega a un servicio de IA de terceros si conectas uno, y la política de privacidad indica que Noema pide permiso antes. La búsqueda web envía consultas a buscadores.
+- Noema destaca por una razón verificable: carga modelos GGUF, MLX, ExecuTorch y Core ML y además usa los Foundation Models de Apple, mientras muchas rivales se quedan en un formato. Suma chat de documentos PDF y EPUB en el dispositivo, gratis y sin suscripción, y las versiones recientes añaden búsque
+- [Página de prensa de NoemaAI](https://noemaai.com/press) — empresa y fundador.
+- [Historial de cambios de Noema](https://noemaai.com/changelog) — fechas y notas de versión.
+- [Política de privacidad de Noema](https://noemaai.com/privacy) — funciones de red opcionales y permisos.
+- [Noema para Mac](https://noemaai.com/mac) y [requisitos de instalación](https://noemaai.com/docs/installation) — edición Direct y requisitos.
+- [Código comunitario de Noema en GitHub](https://github.com/noemaai-labs/noema) — licencia y alcance.
+- [Private LLM en la App Store](https://apps.apple.com/es/app/private-llm-local-ai-chat/id6448106860) y [precios de Enclave AI](https://enclaveai.app/pricing) — precios comparados.
+- O Noema, listado na App Store como "Noema: Local AI & Offline LLM" (desenvolvedor: [NoemaAI LLC](https://noemaai.com/ownership), fundada por Armin Stamate), é um aplicativo gratuito para iPhone, iPad, Mac (Apple Silicon) e Apple Vision Pro que roda modelos de linguagem de código aberto no dispositiv
+- ), sem assinatura e sem compras no aplicativo. A versão atual é a 4.4, a última atualização do app, de 16 de novembro de 2026. A App Store dos EUA mostra 4,4 de 5 com 49 avaliações. Diferente de muitos apps de IA local com um único formato, o Noema carrega modelos GGUF, MLX, ExecuTorch e Core ML e t
+- **Noema é um app gratuito para iOS, iPadOS, macOS e visionOS da [NoemaAI LLC](https://noemaai.com/ownership) que roda modelos abertos no dispositivo de cinco formas: GGUF, MLX, ExecuTorch, Core ML e os Foundation Models da Apple.** Ele é gratuito na [App Store](
+- ), sem assinatura nem compras, com chat de documentos PDF e EPUB no dispositivo. A App Store dos EUA mostra 4,4 de 5 com 49 avaliações, uma amostra pequena. Para um histórico público mais longo, compare com o [Private LLM](/pt/power-local-llm/private-llm-review) ou o [Enclave AI](/pt/power-local-llm
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Busca na web, projetos no Mac e sync
+- O Noema é um app gratuito para iPhone, iPad, Mac e Vision Pro da NoemaAI LLC que roda modelos de IA local em cinco formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo.
+- Desenvolvedor: [NoemaAI LLC](https://noemaai.com/ownership), fundada por Armin Stamate ([página de imprensa](https://noemaai.com/press)).
+- Avaliação: 4,4 de 5 com 49 avaliações na App Store dos EUA, ainda uma amostra pequena.
+- Versão 4.4, de 16 de novembro de 2026 (a última atualização do app). Há versões frequentes, então confira a atual na App Store.
+- Ele é desenvolvido pela [NoemaAI LLC](https://noemaai.com/ownership), fundada por Armin Stamate ([página de imprensa](https://noemaai.com/press)), que detém e opera o app e o site [noemaai.com](
+- ), segundo a página de titularidade do site. O app tem o ID 6751169935 na App Store. Esta análise confronta as declarações do desenvolvedor (chat local sem nuvem, sem conta para uso pessoal, sem coleta de dados) com o rótulo de privacidade da App Store e a política de privacidade.
+- O app é atualizado com frequência. As versões 4.0 a 4.4 saíram entre 21 de setembro e 16 de novembro de 2026; as notas da 4.4 citam downloads em partes retomáveis, "Update All" para modelos, LFM 3 no MLX e correções de travamentos. Isso indica manutenção ativa.
+- O modelo de linguagem integrado da Apple, disponível para apps a partir do iOS 26 em aparelhos com Apple Intelligence.
+- **O Noema importa PDFs e EPUBs, inclusive livros didáticos, e indexa os trechos no dispositivo para que um modelo carregado responda sobre esse documento.** Segundo o desenvolvedor, as respostas mostram os trechos de origem. É geração aumentada por recuperação (RAG) no dispositivo, sem banco vetoria
+- Ele também cria resumos, anotações e flashcards a partir do seu material; o desenvolvedor cita ainda Markdown, texto e gravações. Modelos com visão processam imagens.
+- Busca na web, projetos no Mac e sincronização
+- **O Noema já faz mais do que chat local.** Segundo o desenvolvedor, estes recursos fazem parte das versões atuais; a PromptQuorum não os testou.
+- **Busca na web e Deep Research.** O Noema Search responde com fontes verificáveis. As consultas saem do seu dispositivo e vão para buscadores.
+- **Projetos e agente no Mac.** Pasta, instruções e fontes em um projeto; o agente propõe edições e comandos que você aprova.
+- **Constellation.** Chats e projetos sincronizam pelo seu iCloud privado, e iPhone, iPad ou Vision Pro podem usar os modelos do seu Mac ligado.
+- **Edição Direct para Mac.** Download assinado e notarizado da [NoemaAI](https://noemaai.com/mac) com comandos de terminal, revisão Git e servidores MCP locais. Estava na 4.3 quando a versão da App Store era 4.4.
+- **Modelos próprios.** A NoemaAI publica o Noema 1.5 4B e 2B com pesos abertos (pós-treinados a partir do Qwen3.5); o desenvolvedor diz que isso não é código aberto.
+- **Teams.** A NoemaAI também descreve o Noema Teams para organizações; o site não mostra preço.
+- Exige iOS ou iPadOS 18 ou posterior; o chip mais antigo suportado, segundo o desenvolvedor, é o A12 Bionic.
+- Mac com Apple Silicon (M1 ou posterior) e macOS 26 ou posterior.
+- Listado na App Store; exige visionOS 26 ou posterior.
+- O app tem cerca de 489 MB na App Store; a interface está em inglês e mais dez idiomas (árabe, francês, alemão, híndi, japonês, coreano, romeno, chinês simplificado, espanhol, turco). A App Store indica classificação 13+.
+- O site do desenvolvedor descreve um "Off-grid Mode" que bloqueia o tráfego HTTP e HTTPS externo feito pelo Noema e afirma que o chat local não precisa de nuvem. Os recursos de rede são opcionais. A política de privacidade (atualizada em 2 de novembro de 2026) diz que o Noema pede permissão antes de 
+- **Off-grid Mode.** Segundo o desenvolvedor, bloqueia o tráfego HTTP e HTTPS externo feito pelo Noema, para quem quer ficar offline.
+- **API local e Constellation.** O desenvolvedor descreve uma API local para outros apps usarem os modelos do Noema no Mac, e o Constellation para usar os modelos do Mac no iPhone, iPad ou Vision Pro. A PromptQuorum não auditou nenhum dos dois.
+- Um app gratuito de uma empresa jovem tem histórico mais curto que um app pago de uma equipe mais consolidada.
+- Mais formatos podem significar mais casos extremos; notas recentes citam correções de travamentos, downloads e modelos.
+- Essa média se baseia em 49 avaliações da App Store dos EUA, uma amostra pequena.
+- Pago, código fechado, biblioteca selecionada; na App Store desde junho de 2023
+- iPhone/iPad/Mac (iOS 27 ou posterior)
+- Uso local grátis; Pro US$ 9,99/mês
+- Modelos abertos para baixar; modelos na nuvem com Pro
+- Chat por voz e de documentos; acesso pago à nuvem opcional
+- Preço do Private LLM: App Store do Brasil, 13 de dezembro de 2026. Enclave Pro: preço em dólares segundo enclaveai.app. Recursos de apps de terceiros mudam com frequência.
+- **Pioneiros que aceitam um histórico de avaliações recente.** Quem aceita que a média de 4,4 se baseie em 49 avaliações e prefere um app atualizado com frequência a um mais antigo.
+- **Usuários de Android, Windows ou Linux.** O Noema não tem app oficial nessas plataformas. Escolha o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) (iPhone, iPad e Android) ou outra opção multiplataforma.
+- **Quem quer um longo histórico de avaliações.** Com 49 avaliações na App Store dos EUA, vale olhar também o [Private LLM](/pt/power-local-llm/private-llm-review), na App Store desde junho de 2023.
+- **Quem exige um app totalmente de código aberto.** A NoemaAI publica uma edição comunitária limitada sob Apache 2.0, não o código completo do app da App Store. O [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) usa licença MIT.
+- ), sem assinatura e sem compras no aplicativo listadas (ficha em 13 de dezembro de 2026). A página de download do desenvolvedor também oferece a edição Direct para Mac sem informar preço. Confirme o preço atual antes de baixar.
+- O Noema é desenvolvido pela NoemaAI LLC, fundada por seu CEO Armin Stamate segundo a [página de imprensa](https://noemaai.com/press). A empresa é dona do app e do site, segundo sua [página de titularidade](https://noemaai.com/ownership).
+- Quão confiável é a avaliação de 4,4 estrelas do Noema?
+- A média de 4,4 de 5 na App Store dos EUA se baseia em 49 avaliações, uma amostra pequena diante de apps com milhares. Trate como um sinal positivo inicial e confira o número atual na App Store.
+- O Noema é gratuito, carrega cinco tipos de modelos e tem chat de documentos no dispositivo, com 49 avaliações na App Store dos EUA. O [Private LLM](/pt/power-local-llm/private-llm-review) custa R$ 29,90 em compra única, tem mais de 140 modelos selecionados e está na App Store desde junho de 2023. Es
+- O Noema é de código aberto?
+- Só em parte. A NoemaAI publica uma edição comunitária do cliente Apple no [GitHub](https://github.com/noemaai-labs/noema) sob Apache 2.0 e a descreve como propositalmente limitada: não é o código completo do app da App Store.
+- Do que preciso para usar o Noema?
+- Um iPhone ou iPad com iOS ou iPadOS 18 ou posterior e pelo menos um chip A12 Bionic, um Mac com Apple Silicon e macOS 26 ou posterior, ou um Apple Vision Pro com visionOS 26 ou posterior. Também espaço livre para os modelos.
+- O Noema envia meus chats para um serviço na nuvem?
+- Os modelos locais rodam no seu dispositivo. Seu conteúdo só chega a um serviço de IA de terceiros se você conectar um, e a política de privacidade diz que o Noema pede permissão antes. A busca na web envia consultas a buscadores.
+- O Noema se destaca por um motivo verificável: carrega modelos GGUF, MLX, ExecuTorch e Core ML e ainda usa os Foundation Models da Apple, enquanto muitos concorrentes ficam em um formato. Ele soma chat de documentos PDF e EPUB no dispositivo, de graça e sem assinatura, e versões recentes trazem busca
+- [Página de imprensa da NoemaAI](https://noemaai.com/press) — empresa e fundador.
+- [Changelog do Noema](https://noemaai.com/changelog) — datas e notas de versão.
+- [Política de privacidade do Noema](https://noemaai.com/privacy) — recursos de rede opcionais e permissões.
+- [Noema para Mac](https://noemaai.com/mac) e [requisitos de instalação](https://noemaai.com/docs/installation) — edição Direct e requisitos.
+- [Código comunitário do Noema no GitHub](https://github.com/noemaai-labs/noema) — licença e escopo.
+- [Private LLM na App Store](https://apps.apple.com/br/app/private-llm-local-ai-chat/id6448106860) e [preços do Enclave AI](https://enclaveai.app/pricing) — preços comparados.
+- NoemaはApp Storeで「Noema: Local AI & Offline LLM」として掲載されているアプリです(開発元: [NoemaAI LLC](https://noemaai.com/ownership)、創業者はArmin Stamate氏)。iPhone、iPad、Mac(Apple Silicon)、Apple Vision Pro向けの無料アプリで、オープンソースの言語モデルを端末上で実行します。[Apple App Store](
+- )から無料でダウンロードでき、サブスクリプションもアプリ内課金もありません。最新版は4.4で、アプリの最終更新は2026年11月16日です。米国のApp Storeでは49件の評価で5点中4.4です。1形式だけに対応する多くのローカルAIアプリと違い、NoemaはGGUF、MLX、ExecuTorch、Core MLのモデルを読み込み、AppleのFoundation Modelsも利用します。PDFやEPUBを読み込んで端末上の索引に質問する文書チャットにも対応します。最近の版では出典付きのWeb検索、Macでのプロジェクト作業、Apple端末間の同期が追加されました。
+- **Noemaは[NoemaAI LLC](https://noemaai.com/ownership)の無料iOS・iPadOS・macOS・visionOSアプリで、GGUF、MLX、ExecuTorch、Core ML、Apple独自のFoundation Modelsという5つの方法でモデルを端末上で実行します。**[Apple App Store](
+- )で無料、サブスクリプションもアプリ内課金もなく、PDFとEPUBの文書チャットも端末上で使えます。米国のApp Storeでは49件の評価で5点中4.4で、サンプルは小さめです。より長い公開実績を重視するなら[Private LLM](/ja/power-local-llm/private-llm-review)や[Enclave AI](/ja/power-local-llm/enclave-ai-review)も比較してください。
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- NoemaはNoemaAI LLCのiPhone、iPad、Mac、Vision Pro向け無料アプリで、5つの形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)でローカルAIモデルを実行し、PDFとEPUBの端末上文書チャットも備えます。
+- 開発元: [NoemaAI LLC](https://noemaai.com/ownership)。創業者はArmin Stamate氏です([プレスページ](https://noemaai.com/press))。
+- 評価: 米国のApp Storeで49件の評価、5点中4.4。まだ小さなサンプルです。
+- バージョン4.4、2026年11月16日公開(アプリの最終更新)。更新が頻繁なため、現行版はApp Storeで確認してください。
+- 開発元はArmin Stamate氏が創業した[NoemaAI LLC](https://noemaai.com/ownership)([プレスページ](https://noemaai.com/press))で、アプリと[noemaai.com](
+- )サイトを所有・運営しています(サイトの所有者ページによる)。App Store IDは6751169935です。本レビューは開発者の説明(クラウドなしのローカルチャット、個人利用はアカウント不要、データ収集なし)を、App Storeのプライバシーラベルとプライバシーポリシーに照らして確認しています。
+- 更新は頻繁です。4.0から4.4までは2026年9月21日から11月16日の間に公開され、4.4のリリースノートには分割ダウンロードの再開、モデルの「Update All」、MLXでのLFM 3、クラッシュ修正が挙げられています。活発に保守されている様子がうかがえます。
+- Appleの端末内蔵言語モデル。Apple Intelligence対応端末のiOS 26以降でアプリから利用できます。
+- **NoemaはPDFやEPUB(教科書を含む)を読み込み、本文を端末上で索引化して、その文書についてモデルが回答できるようにします。**開発者によると、回答には出典の該当箇所が表示されます。クラウドのベクトルDBを使わず端末上で行うRAGです。
+- 資料から要約、ノート、フラッシュカードも作成できます。開発者はMarkdown、テキスト、録音も入力形式に挙げています。画像はビジョン対応モデルが扱います。
+- **Noemaはローカルチャット以外の機能も増えています。**開発者によると現行版の機能です。PromptQuorumはテストしていません。
+- **Web検索とDeep Research。**Noema Searchは確認できる出典付きで回答します。検索語は端末の外へ送られ、検索エンジンに渡されます。
+- **MacのプロジェクトとAgent。**フォルダ、指示、資料を1つのプロジェクトにまとめ、Agentが提案する編集やコマンドをユーザーが承認します。
+- **Constellation。**チャットとプロジェクトは自分のiCloudで同期し、iPhone、iPad、Vision Proから起動中のMacのモデルを使えます。
+- **Mac用Direct版。**[NoemaAI](https://noemaai.com/mac)から配布される署名・公証済みの版で、ターミナル実行、Gitレビュー、ローカルMCPサーバーに対応します。App Store版が4.4の時点で4.3でした。
+- **独自モデル。**NoemaAIはNoema 1.5 4Bと2B(Qwen3.5ベース)をオープンウェイトで公開しています。開発者は、オープンウェイトはオープンソースとは異なるとしています。
+- **Teams。**組織向けのNoema Teamsも案内されていますが、サイトに価格はありません。
+- iOSまたはiPadOS 18以降が必要。開発者によると対応する最も古いチップはA12 Bionicです。
+- Apple Silicon Mac(M1以降)とmacOS 26以降。
+- App Storeに掲載。visionOS 26以降が必要。
+- アプリのサイズはApp Storeで約489 MBです。表示言語は英語と他の10言語(アラビア語、フランス語、ドイツ語、ヒンディー語、日本語、韓国語、ルーマニア語、簡体字中国語、スペイン語、トルコ語)。App Storeの年齢区分は13+です。
+- 開発者のサイトは、Noema経由の外部HTTP/HTTPS通信を遮断する「Off-grid Mode」を説明し、ローカルチャットにクラウドは不要としています。ネットワーク機能は任意です。プライバシーポリシー(2026年11月2日更新)によると、第三者のAIサービス、Web検索、遠隔の文字起こしサーバーへ内容を初めて送る前に、Noemaは許可を求めます。
+- **Off-grid Mode。**開発者によると、Noema経由の外部HTTP/HTTPS通信を遮断します。オフラインで使いたい人向けです。
+- **ローカルAPIとConstellation。**開発者は、Mac上のNoemaのモデルを他のアプリから使うローカルAPIと、iPhone、iPad、Vision ProからMacのモデルを使うConstellationを説明しています。PromptQuorumはどちらも監査していません。
+- 若い会社の無料アプリは、定着したチームの有料アプリより実績が短くなります。
+- 形式が多いほど例外的な不具合も増え得ます。最近のリリースノートにはクラッシュ、ダウンロード、モデル関連の修正があります。
+- 平均は米国App Storeの49件の評価に基づく小さなサンプルです。
+- 有料・非公開ソースの厳選ライブラリ。2023年6月からApp Storeで公開
+- iPhone/iPad/Mac(iOS 27以降)
+- ダウンロード式のオープンモデル。Proでクラウドモデル
+- 音声チャットと文書チャット。任意の有料クラウド利用
+- Private LLMの価格は日本のApple App Store(2026年12月13日)。Enclave Proはenclaveai.appの米ドル価格。他社アプリの機能は頻繁に変わります。
+- **評価履歴の浅さを許容できる早期利用者。**4.4の平均が49件の評価に基づくことを理解したうえで、実績の長さより頻繁な更新を重視する人。
+- **Android、Windows、Linuxの利用者。**Noemaはこれらに公式アプリがありません。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)(iPhone、iPad、Android)などを選んでください。
+- **長い評価実績を重視する人。**米国App Storeの評価は49件です。2023年6月から公開されている[Private LLM](/ja/power-local-llm/private-llm-review)も検討してください。
+- **完全なオープンソースを求める人。**NoemaAIが公開するのはApache 2.0の限定的なコミュニティ版ソースで、App Store版の全コードではありません。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)はMITライセンスです。
+- )です。サブスクリプションもアプリ内課金も掲載されていません(2026年12月13日時点の掲載内容)。開発者のダウンロードページではMac用Direct版も価格表示なしで提供されています。ダウンロード前に最新の価格を確認してください。
+- Noemaを開発するのはNoemaAI LLCで、[プレスページ](https://noemaai.com/press)によるとCEOのArmin Stamate氏が創業しました。アプリとサイトは同社が所有しています([所有者ページ](https://noemaai.com/ownership))。
+- Noemaの4.4の評価はどの程度信頼できますか?
+- 米国App Storeの5点中4.4は49件の評価に基づくもので、数千件あるアプリと比べると小さなサンプルです。初期の好材料と捉え、現在の件数をApp Storeで確認してください。
+- Noemaは無料で5種類のモデルに対応し、端末上の文書チャットを備え、米国App Storeの評価は49件です。[Private LLM](/ja/power-local-llm/private-llm-review)は¥800の買い切りで140以上の厳選モデルを持ち、2023年6月からApp Storeで公開されています。無料で形式の柔軟性を求めるならNoema、より定着した厳選型を求めるならPrivate LLMです。
+- 一部のみです。NoemaAIはAppleクライアントのコミュニティ版ソースを[GitHub](https://github.com/noemaai-labs/noema)でApache 2.0として公開していますが、意図的に限定した内容で、App Store版の全コードではないと説明しています。
+- iOS/iPadOS 18以降でA12 Bionic以上のiPhoneかiPad、macOS 26以降のApple Silicon Mac、またはvisionOS 26以降のApple Vision Proです。モデル用の空き容量も必要です。
+- ローカルモデルは端末上で動きます。第三者のAIサービスに内容が届くのは自分で接続した場合だけで、プライバシーポリシーによると事前に許可を求めます。Web検索では検索語が検索エンジンに送られます。
+- Noemaの確認できる特長は、GGUF、MLX、ExecuTorch、Core MLのモデルを読み込み、AppleのFoundation Modelsも使える点です。多くの競合は1形式に絞っています。端末上のPDF・EPUB文書チャットも無料でサブスクリプションなしに使え、最近の版ではWeb検索、Macのプロジェクト機能、同期が加わりました。注意点は評価件数の少なさです。米国の49件で4.4は好調な初期シグナルですが、[Private LLM](/ja/power-local-llm/private-llm-review)のような定着したアプリの実績とは異なります。無料で形式の柔軟性と文書チャ
+- [NoemaAIのプレスページ](https://noemaai.com/press) — 会社と創業者。
+- [Noemaの更新履歴](https://noemaai.com/changelog) — 公開日とリリースノート。
+- [Noemaのプライバシーポリシー](https://noemaai.com/privacy) — 任意のネットワーク機能と許可。
+- [Noema for Mac](https://noemaai.com/mac)と[インストール要件](https://noemaai.com/docs/installation) — Direct版とシステム要件。
+- [GitHubのNoemaコミュニティ版ソース](https://github.com/noemaai-labs/noema) — ライセンスと範囲。
+- [App StoreのPrivate LLM](https://apps.apple.com/jp/app/private-llm-local-ai-chat/id6448106860)と[Enclave AIの料金](https://enclaveai.app/pricing) — 比較価格。
+- Noema 在 App Store 上的名称是 "Noema: Local AI & Offline LLM"(开发者:[NoemaAI LLC](https://noemaai.com/ownership),创始人为 Armin Stamate),是一款面向 iPhone、iPad、Mac(Apple Silicon)和 Apple Vision Pro 的免费应用,可在设备端运行开源语言模型。可在 [Apple App Store](
+- ) 免费下载,无订阅,无应用内购买。当前版本为 4.4,应用最近一次更新是 2026 年 11 月 16 日。美国区 App Store 显示 49 条评价,评分 4.4(满分 5)。与许多只支持单一格式的本地 AI 应用不同,Noema 可加载 GGUF、MLX、ExecuTorch 和 Core ML 模型,并可使用 Apple 的 Foundation Models。它还支持文档聊天:导入 PDF 和 EPUB,针对设备端索引的段落提问。近期版本加入了带来源的网页搜索、Mac 项目功能和 Apple 设备间同步。
+- **Noema 是 [NoemaAI LLC](https://noemaai.com/ownership) 推出的免费 iOS、iPadOS、macOS 和 visionOS 应用,以五种方式在设备端运行开源模型:GGUF、MLX、ExecuTorch、Core ML 以及 Apple 自家的 Foundation Models。**它在 [Apple App Store](
+- ) 上免费,无订阅和应用内购买,并支持 PDF 和 EPUB 的设备端文档聊天。美国区 App Store 显示 49 条评价、4.4 分,样本较小。看重更长公开记录的读者,也可以比较 [Private LLM](/zh/power-local-llm/private-llm-review) 或 [Enclave AI](/zh/power-local-llm/enclave-ai-review)。
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Noema 是 NoemaAI LLC 推出的免费 iPhone、iPad、Mac 和 Vision Pro 应用,以五种格式(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)运行本地 AI 模型,并支持 PDF 和 EPUB 的设备端文档聊天。
+- 开发者:[NoemaAI LLC](https://noemaai.com/ownership),由 Armin Stamate 创立([媒体资料页](https://noemaai.com/press))。
+- 评分:美国区 App Store 49 条评价,4.4 分(满分 5),样本仍然较小。
+- 版本 4.4,发布于 2026 年 11 月 16 日(应用最近一次更新)。更新频繁,请在 App Store 查看当前版本。
+- 应用由 Armin Stamate 创立的 [NoemaAI LLC](https://noemaai.com/ownership) 开发([媒体资料页](https://noemaai.com/press)),该公司拥有并运营应用和 [noemaai.com](
+- ) 网站由其拥有和运营(见网站的所有权页面)。应用的 App Store ID 为 6751169935。本评测将开发者的说法(本地聊天无需云端、个人使用无需账户、不收集数据)与 App Store 隐私标签和隐私政策进行对照。
+- 应用更新频繁。4.0 至 4.4 版本发布于 2026 年 9 月 21 日至 11 月 16 日之间;4.4 的更新说明列出分段下载可续传、模型"Update All"、MLX 上的 LFM 3 和崩溃修复。这说明应用在持续维护。
+- Apple 内置的设备端语言模型,在支持 Apple Intelligence 的设备上自 iOS 26 起供应用调用。
+- **Noema 可导入 PDF 和 EPUB(包括教科书),在设备端为段落建立索引,让已加载的模型回答与该文档有关的问题。**开发者称回答会附带来源段落。这是在设备上运行的检索增强生成(RAG),不依赖云端向量数据库。
+- 应用还能根据你的资料生成摘要、笔记和抽认卡;开发者还列出 Markdown、文本和录音作为输入。视觉模型可处理图片。
+- **Noema 如今不只是本地聊天。**开发者称以下功能属于当前版本;PromptQuorum 未做测试。
+- **网页搜索与 Deep Research。**Noema Search 给出可核查来源的回答。搜索词会离开你的设备并交给搜索引擎。
+- **Mac 上的项目与 Agent。**文件夹、指令和资料集中在一个项目中;Agent 提出的修改和命令由你批准。
+- **Constellation。**聊天和项目通过你的私人 iCloud 同步,iPhone、iPad 或 Vision Pro 可使用处于唤醒状态的 Mac 上的模型。
+- **Mac Direct 版。**从 [NoemaAI](https://noemaai.com/mac) 下载的签名并公证版本,增加终端命令、Git 审查和本地 MCP 服务器。App Store 版为 4.4 时它为 4.3。
+- **自研模型。**NoemaAI 以开放权重发布 Noema 1.5 4B 和 2B(基于 Qwen3.5 后训练);开发者说明开放权重不等于开源。
+- **Teams。**NoemaAI 还介绍了面向组织的 Noema Teams;网站未标价。
+- 需要 iOS 或 iPadOS 18 及以上;开发者称最早支持的芯片为 A12 Bionic。
+- 搭载 Apple Silicon(M1 及以上)、运行 macOS 26 及以上的 Mac。
+- App Store 已列出;需要 visionOS 26 及以上。
+- 应用在 App Store 上约 489 MB,界面支持英语及另外十种语言(阿拉伯语、法语、德语、印地语、日语、韩语、罗马尼亚语、简体中文、西班牙语、土耳其语)。App Store 年龄分级为 13+。
+- 开发者网站介绍了阻止经由 Noema 的外部 HTTP/HTTPS 流量的"Off-grid Mode",并称本地聊天无需云端。联网功能均为可选。隐私政策(2026 年 11 月 2 日更新)称,首次把你的内容发送给第三方 AI 服务、网页搜索或远程转写服务器之前,Noema 会请求许可。
+- **Off-grid Mode。**开发者称它会阻止经由 Noema 的外部 HTTP/HTTPS 流量,适合想保持离线的用户。
+- **本地 API 和 Constellation。**开发者介绍了让其他应用调用 Mac 上 Noema 模型的本地 API,以及从 iPhone、iPad 或 Vision Pro 使用 Mac 模型的 Constellation。PromptQuorum 未对二者做过审计。
+- 年轻公司的免费应用,记录比成熟团队的付费应用更短。
+- 格式越多,边缘问题可能越多;近期更新说明列出了崩溃、下载和模型方面的修复。
+- 该均分基于美国区 App Store 的 49 条评价,样本较小。
+- 付费闭源,精选模型库;自 2023 年 6 月起在 App Store 上架
+- iPhone/iPad/Mac(iOS 27 及以上)
+- Private LLM 价格:Apple App Store(美国区),2026 年 12 月 13 日。Enclave Pro 价格见 enclaveai.app(美元)。第三方应用功能经常变化。
+- **能接受评价历史较短的早期用户。**理解 4.4 分基于 49 条评价,并且更看重频繁更新而非长期记录的读者。
+- **Android、Windows 或 Linux 用户。**Noema 在这些平台没有官方应用。可选择 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)(支持 iPhone、iPad 和 Android)或其他跨平台方案。
+- **看重长期评价记录的读者。**美国区 App Store 仅 49 条评价,也可考虑自 2023 年 6 月起上架的 [Private LLM](/zh/power-local-llm/private-llm-review)。
+- **要求完全开源的读者。**NoemaAI 仅以 Apache 2.0 发布了范围有限的社区版源码,并非 App Store 应用的完整代码。[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 采用 MIT 许可。
+- Noema [在 Apple App Store 免费提供](
+- ),未列出订阅或应用内购买(以 2026 年 12 月 13 日的商店页面为准)。开发者下载页还提供 Mac Direct 版,未标注价格。下载前请确认当前价格。
+- Noema 由 NoemaAI LLC 开发;据其[媒体资料页](https://noemaai.com/press),公司由首席执行官 Armin Stamate 创立。据[所有权页面](https://noemaai.com/ownership),应用和网站归该公司所有。
+- 美国区 App Store 的 4.4 分基于 49 条评价,与拥有数千条评价的应用相比样本很小。可视为早期的积极信号,请在 App Store 查看当前数量。
+- Noema 免费,支持五类模型并提供设备端文档聊天,美国区 App Store 有 49 条评价。[Private LLM](/zh/power-local-llm/private-llm-review) 为 $4.99 一次性购买,精选 140 多个模型,自 2023 年 6 月起上架。想免费获得多格式灵活性选 Noema;想要更成熟的精选应用选 Private LLM。
+- 仅部分开源。NoemaAI 在 [GitHub](https://github.com/noemaai-labs/noema) 以 Apache 2.0 发布 Apple 客户端的社区版源码,并说明其范围是刻意限定的,并非 App Store 应用的完整代码。
+- 运行 iOS/iPadOS 18 及以上且至少为 A12 Bionic 的 iPhone 或 iPad、运行 macOS 26 及以上的 Apple Silicon Mac,或运行 visionOS 26 及以上的 Apple Vision Pro,并需要存放模型的空闲空间。
+- 本地模型在设备上运行。只有你自己连接第三方 AI 服务时内容才会到达它,隐私政策称 Noema 会事先请求许可。网页搜索会把搜索词发送给搜索引擎。
+- Noema 的可核实优势在于:可加载 GGUF、MLX、ExecuTorch 和 Core ML 模型,还能使用 Apple 的 Foundation Models,而许多竞品只支持一种格式。它还免费提供 PDF 和 EPUB 的设备端文档聊天,无需订阅;近期版本加入了网页搜索、Mac 项目功能和同步。需要注意评价基数小:美国区 49 条评价的 4.4 分是积极的早期信号,但不同于 [Private LLM](/zh/power-local-llm/private-llm-review) 这类成熟应用的记录。想免费获得多格式灵活性和文档聊天可以一试;更看重历史记录则先试 Private LLM
+- [NoemaAI 媒体资料页](https://noemaai.com/press) — 公司与创始人。
+- [Noema 更新日志](https://noemaai.com/changelog) — 发布日期和版本说明。
+- [Noema 隐私政策](https://noemaai.com/privacy) — 可选联网功能和授权。
+- [Noema for Mac](https://noemaai.com/mac) 和[安装要求](https://noemaai.com/docs/installation) — Direct 版与系统要求。
+- [GitHub 上的 Noema 社区版源码](https://github.com/noemaai-labs/noema) — 许可和范围。
+- [App Store 上的 Private LLM](https://apps.apple.com/us/app/private-llm-local-ai-chat/id6448106860) 和 [Enclave AI 价格](https://enclaveai.app/pricing) — 比较价格。
+- Noema، المُدرج في متجر التطبيقات باسم "Noema: Local AI & Offline LLM" (المطوّر: [NoemaAI LLC](https://noemaai.com/ownership)، ومؤسسها Armin Stamate)، تطبيق مجاني لأجهزة iPhone وiPad وMac (Apple Silicon) وApple Vision Pro يشغّل نماذج لغوية مفتوحة المصدر على الجهاز. يمكن تنزيله مجانًا من [متجر تطبيقات
+- )، دون اشتراك أو مشتريات داخل التطبيق. الإصدار الحالي هو 4.4، وآخر تحديث للتطبيق في 16 نوفمبر 2026. يعرض المتجر الأمريكي تقييم 4.4 من 5 من 49 تقييمًا. وبخلاف كثير من تطبيقات الذكاء الاصطناعي المحلي ذات الصيغة الواحدة، يحمّل Noema نماذج GGUF وMLX وExecuTorch وCore ML ويستخدم أيضًا نماذج Apple Foundat
+- **Noema تطبيق مجاني لأنظمة iOS وiPadOS وmacOS وvisionOS من [NoemaAI LLC](https://noemaai.com/ownership) يشغّل النماذج المفتوحة على الجهاز بخمس طرق: GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation.** وهو مجاني على [متجر التطبيقات](
+- )، دون اشتراك أو مشتريات، مع محادثة ملفات PDF وEPUB على الجهاز. يعرض المتجر الأمريكي 4.4 من 5 من 49 تقييمًا، وهي عينة صغيرة. ولمن يريد تاريخًا عامًا أطول، قارنه بـ [Private LLM](/ar/power-local-llm/private-llm-review) أو [Enclave AI](/ar/power-local-llm/enclave-ai-review).
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- البحث في الويب ومشاريع Mac والمزامنة
+- Noema تطبيق مجاني لـ iPhone وiPad وMac وVision Pro من NoemaAI LLC يشغّل نماذج ذكاء اصطناعي محلية بخمس صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز.
+- المطوّر: [NoemaAI LLC](https://noemaai.com/ownership)، ومؤسسها Armin Stamate ([صفحة الصحافة](https://noemaai.com/press)).
+- التقييم: 4.4 من 5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة لا تزال صغيرة.
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026 (آخر تحديث للتطبيق). الإصدارات متكررة، فتحقق من الإصدار الحالي في متجر التطبيقات.
+- تطوّره [NoemaAI LLC](https://noemaai.com/ownership) التي أسسها Armin Stamate ([صفحة الصحافة](https://noemaai.com/press))، وهي تملك وتشغّل التطبيق وموقع [noemaai.com](
+- ) وفقًا لصفحة الملكية في الموقع. معرّف التطبيق في المتجر 6751169935. تقارن هذه المراجعة ادعاءات المطوّر (محادثة محلية دون سحابة، لا حساب للاستخدام الشخصي، لا جمع بيانات) بملصق الخصوصية في المتجر وبسياسة الخصوصية.
+- يُحدَّث التطبيق كثيرًا. صدرت الإصدارات من 4.0 إلى 4.4 بين 21 سبتمبر و16 نوفمبر 2026، وتذكر ملاحظات 4.4 تنزيلات مجزأة قابلة للاستئناف، و"Update All" للنماذج، وLFM 3 على MLX، وإصلاح أعطال. وهذا يشير إلى صيانة نشطة.
+- نموذج Apple اللغوي المدمج على الجهاز، متاح للتطبيقات ابتداءً من iOS 26 على أجهزة Apple Intelligence.
+- **يستورد Noema ملفات PDF وEPUB، بما فيها الكتب الدراسية، ويفهرس فقراتها على الجهاز ليجيب النموذج المحمّل عن أسئلة حول ذلك المستند.** يقول المطوّر إن الإجابات تعرض الفقرات المصدرية. إنه توليد معزز بالاسترجاع (RAG) على الجهاز دون قاعدة بيانات متجهات سحابية.
+- ينشئ التطبيق أيضًا ملخصات وملاحظات وبطاقات مراجعة من موادك، ويذكر المطوّر كذلك Markdown والنصوص والتسجيلات. وتعالج نماذج الرؤية الصور.
+- البحث في الويب ومشاريع Mac والمزامنة
+- **أصبح Noema يقدم أكثر من المحادثة المحلية.** بحسب المطوّر هذه ميزات الإصدارات الحالية؛ ولم تختبرها PromptQuorum.
+- **البحث في الويب وDeep Research.** يقدم Noema Search إجابات بمصادر يمكن التحقق منها. تغادر استعلامات البحث جهازك وتُمرَّر إلى محركات البحث.
+- **المشاريع والوكيل على Mac.** مجلد وتعليمات ومصادر في مشروع واحد؛ يقترح الوكيل تعديلات وأوامر توافق عليها أنت.
+- **Constellation.** تتزامن المحادثات والمشاريع عبر iCloud الخاص بك، ويمكن لـ iPhone أو iPad أو Vision Pro استخدام نماذج جهاز Mac المستيقظ.
+- **نسخة Direct لـ Mac.** تنزيل موقّع وموثّق من [NoemaAI](https://noemaai.com/mac) يضيف أوامر الطرفية ومراجعة Git وخوادم MCP المحلية. كانت بالإصدار 4.3 حين كانت نسخة المتجر 4.4.
+- **نماذج خاصة.** تنشر NoemaAI نموذجي Noema 1.5 4B و2B بأوزان مفتوحة (مدرّبين لاحقًا على Qwen3.5)؛ ويقول المطوّر إن الأوزان المفتوحة ليست مصدرًا مفتوحًا.
+- **Teams.** تعرض NoemaAI أيضًا Noema Teams للمؤسسات؛ ولا يذكر الموقع سعرًا.
+- يتطلب iOS أو iPadOS 18 أو أحدث؛ وأقدم شريحة مدعومة بحسب المطوّر هي A12 Bionic.
+- جهاز Mac بمعالج Apple Silicon (M1 أو أحدث) ونظام macOS 26 أو أحدث.
+- مُدرج في المتجر؛ يتطلب visionOS 26 أو أحدث.
+- حجم التطبيق نحو 489 MB في المتجر، وواجهته بالإنجليزية وعشر لغات أخرى (العربية والفرنسية والألمانية والهندية واليابانية والكورية والرومانية والصينية المبسطة والإسبانية والتركية). وتصنيفه العمري 13+.
+- يصف موقع المطوّر وضع "Off-grid Mode" الذي يحجب حركة HTTP وHTTPS الخارجية عبر Noema، ويقول إن المحادثة المحلية لا تحتاج إلى السحابة. ميزات الشبكة اختيارية. وتنص سياسة الخصوصية (المحدّثة في 2 نوفمبر 2026) على أن Noema يطلب الإذن قبل إرسال محتواك لأول مرة إلى خدمة ذكاء اصطناعي تابعة لطرف ثالث أو بحث وي
+- **Off-grid Mode.** بحسب المطوّر، يحجب حركة HTTP وHTTPS الخارجية عبر Noema لمن يريد البقاء دون اتصال.
+- **واجهة محلية وConstellation.** يصف المطوّر واجهة برمجية محلية تتيح لتطبيقات أخرى استخدام نماذج Noema على Mac، وConstellation لاستخدام نماذج Mac من iPhone أو iPad أو Vision Pro. لم تدقق PromptQuorum أيًّا منهما.
+- التطبيق المجاني من شركة حديثة سجله أقصر من تطبيق مدفوع من فريق أكثر رسوخًا.
+- تعدد الصيغ قد يعني حالات استثنائية أكثر؛ تذكر ملاحظات الإصدارات الأخيرة إصلاحات للأعطال والتنزيلات والنماذج.
+- يستند المتوسط إلى 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- مدفوع ومغلق المصدر بمكتبة منتقاة؛ على المتجر منذ يونيو 2023
+- iPhone/iPad/Mac (iOS 27 أو أحدث)
+- الاستخدام المحلي مجاني؛ Pro بسعر $9.99 شهريًا
+- نماذج مفتوحة للتنزيل؛ نماذج سحابية مع Pro
+- محادثة صوتية ومحادثة مستندات؛ وصول سحابي مدفوع اختياري
+- سعر Private LLM: متجر Apple الأمريكي، 13 ديسمبر 2026. سعر Enclave Pro بالدولار من enclaveai.app. تتغير ميزات تطبيقات الجهات الخارجية كثيرًا.
+- **المبكرون الذين يقبلون تاريخ تقييمات حديثًا.** من يدرك أن متوسط 4.4 يستند إلى 49 تقييمًا ويفضّل تطبيقًا يُحدَّث كثيرًا على تطبيق أقدم.
+- **مستخدمو Android أو Windows أو Linux.** لا يوجد تطبيق رسمي لـ Noema على هذه المنصات. اختر [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) (iPhone وiPad وAndroid) أو خيارًا آخر متعدد المنصات.
+- **من يريد تاريخ تقييمات طويلًا.** مع 49 تقييمًا على المتجر الأمريكي، انظر أيضًا إلى [Private LLM](/ar/power-local-llm/private-llm-review) المتاح على المتجر منذ يونيو 2023.
+- **من يشترط تطبيقًا مفتوح المصدر بالكامل.** تنشر NoemaAI نسخة مجتمعية محدودة من المصدر بترخيص Apache 2.0، وليس كامل شفرة تطبيق المتجر. أما [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) فبترخيص MIT.
+- )، دون اشتراك أو مشتريات داخل التطبيق مذكورة (بحسب صفحة المتجر في 13 ديسمبر 2026). وتتيح صفحة التنزيل لدى المطوّر أيضًا نسخة Direct لـ Mac دون ذكر سعر. تأكد من السعر الحالي قبل التنزيل.
+- تطوّر Noema شركة NoemaAI LLC التي أسسها رئيسها التنفيذي Armin Stamate بحسب [صفحة الصحافة](https://noemaai.com/press)، وهي تملك التطبيق والموقع بحسب [صفحة الملكية](https://noemaai.com/ownership).
+- ما مدى موثوقية تقييم Noema البالغ 4.4 نجوم؟
+- يستند متوسط 4.4 من 5 على المتجر الأمريكي إلى 49 تقييمًا، وهي عينة صغيرة مقارنة بتطبيقات لديها آلاف التقييمات. اعتبره إشارة إيجابية مبكرة وتحقق من العدد الحالي في المتجر.
+- Noema مجاني، ويحمّل خمسة أنواع من النماذج ويوفر محادثة المستندات على الجهاز، وله 49 تقييمًا على المتجر الأمريكي. أما [Private LLM](/ar/power-local-llm/private-llm-review) فثمنه $4.99 لمرة واحدة، ويضم أكثر من 140 نموذجًا منتقى، ومتاح على المتجر منذ يونيو 2023. اختر Noema لمرونة الصيغ دون تكلفة، وPriv
+- جزئيًا فقط. تنشر NoemaAI نسخة مجتمعية من مصدر عميل Apple على [GitHub](https://github.com/noemaai-labs/noema) بترخيص Apache 2.0، وتقول إنها محدودة عمدًا وليست كامل شفرة تطبيق المتجر.
+- ما الذي أحتاجه لتشغيل Noema؟
+- هاتف iPhone أو جهاز iPad بنظام iOS أو iPadOS 18 أو أحدث وشريحة A12 Bionic على الأقل، أو Mac بمعالج Apple Silicon ونظام macOS 26 أو أحدث، أو Apple Vision Pro بنظام visionOS 26 أو أحدث، مع مساحة خالية للنماذج.
+- هل يرسل Noema محادثاتي إلى خدمة سحابية؟
+- تعمل النماذج المحلية على جهازك. ولا يصل محتواك إلى خدمة ذكاء اصطناعي تابعة لطرف ثالث إلا إذا ربطتها أنت، وتنص سياسة الخصوصية على طلب الإذن أولًا. أما البحث في الويب فيرسل استعلامات إلى محركات البحث.
+- يتميز Noema بسبب يمكن التحقق منه: يحمّل نماذج GGUF وMLX وExecuTorch وCore ML ويستخدم أيضًا نماذج Apple Foundation، بينما يكتفي كثير من المنافسين بصيغة واحدة. ويضيف محادثة ملفات PDF وEPUB على الجهاز مجانًا ودون اشتراك، وتضيف الإصدارات الأخيرة البحث في الويب ومشاريع Mac والمزامنة. التحفظ هو قلة التقيي
+- [صفحة الصحافة لـ NoemaAI](https://noemaai.com/press) — الشركة والمؤسس.
+- [سجل تغييرات Noema](https://noemaai.com/changelog) — تواريخ الإصدارات وملاحظاتها.
+- [سياسة خصوصية Noema](https://noemaai.com/privacy) — ميزات الشبكة الاختيارية والأذونات.
+- [Noema لـ Mac](https://noemaai.com/mac) و[متطلبات التثبيت](https://noemaai.com/docs/installation) — نسخة Direct ومتطلبات النظام.
+- [المصدر المجتمعي لـ Noema على GitHub](https://github.com/noemaai-labs/noema) — الترخيص والنطاق.
+- [Private LLM على متجر التطبيقات](https://apps.apple.com/us/app/private-llm-local-ai-chat/id6448106860) و[أسعار Enclave AI](https://enclaveai.app/pricing) — أسعار المقارنة.
+- Noema는 App Store에 "Noema: Local AI & Offline LLM"으로 등록된 앱입니다(개발사: [NoemaAI LLC](https://noemaai.com/ownership), 창업자 Armin Stamate). iPhone, iPad, Mac(Apple Silicon), Apple Vision Pro용 무료 앱으로, 오픈소스 언어 모델을 기기에서 실행합니다. [Apple App Store](
+- )에서 무료로 내려받을 수 있으며 구독과 인앱 구매가 없습니다. 현재 버전은 4.4이며, 앱의 마지막 업데이트는 2026년 11월 16일입니다. 미국 App Store에는 평가 49개, 5점 만점에 4.4점으로 표시됩니다. 한 가지 형식만 지원하는 많은 로컬 AI 앱과 달리 Noema는 GGUF, MLX, ExecuTorch, Core ML 모델을 불러오고 Apple Foundation Models도 사용합니다. PDF와 EPUB를 가져와 기기에서 색인한 문단에 질문하는 문서 채팅도 지원합니다. 최근 버전에는 출처가 있는 웹 검색,
+- **Noema는 [NoemaAI LLC](https://noemaai.com/ownership)의 무료 iOS, iPadOS, macOS, visionOS 앱으로, GGUF, MLX, ExecuTorch, Core ML, Apple 자체 Foundation Models의 다섯 가지 방식으로 모델을 기기에서 실행합니다.** [Apple App Store](
+- )에서 무료이고 구독이나 인앱 구매가 없으며, PDF와 EPUB 문서 채팅도 기기에서 가능합니다. 미국 App Store에는 평가 49개, 4.4점으로 표본이 작습니다. 더 긴 공개 이력을 원하면 [Private LLM](/ko/power-local-llm/private-llm-review)이나 [Enclave AI](/ko/power-local-llm/enclave-ai-review)도 비교해 보십시오.
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Noema는 NoemaAI LLC의 무료 iPhone, iPad, Mac, Vision Pro 앱으로, 다섯 가지 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 로컬 AI 모델을 실행하고 PDF와 EPUB의 기기 내 문서 채팅을 지원합니다.
+- 개발사: [NoemaAI LLC](https://noemaai.com/ownership), 창업자는 Armin Stamate입니다([보도 자료 페이지](https://noemaai.com/press)).
+- 평점: 미국 App Store 평가 49개, 5점 만점에 4.4점으로 여전히 작은 표본입니다.
+- 버전 4.4, 2026년 11월 16일 출시(앱의 마지막 업데이트). 업데이트가 잦으므로 현재 버전은 App Store에서 확인하십시오.
+- Armin Stamate가 창업한 [NoemaAI LLC](https://noemaai.com/ownership)가 개발하며([보도 자료 페이지](https://noemaai.com/press)), 앱과 [noemaai.com](
+- ) 사이트를 소유·운영합니다(사이트의 소유권 페이지 기준). App Store ID는 6751169935입니다. 이 리뷰는 개발자의 설명(클라우드 없는 로컬 채팅, 개인 사용 시 계정 불필요, 데이터 미수집)을 App Store 개인정보 라벨 및 개인정보처리방침과 대조합니다.
+- 업데이트가 잦습니다. 4.0부터 4.4까지는 2026년 9월 21일에서 11월 16일 사이에 출시되었고, 4.4 릴리스 노트에는 이어받기 가능한 분할 다운로드, 모델 "Update All", MLX의 LFM 3, 충돌 수정이 포함됩니다. 활발한 유지 관리를 보여 줍니다.
+- Apple의 기기 내장 언어 모델로, Apple Intelligence 지원 기기의 iOS 26부터 앱에서 사용할 수 있습니다.
+- **Noema는 교과서를 포함한 PDF와 EPUB를 가져와 문단을 기기에서 색인하고, 불러온 모델이 해당 문서에 대한 질문에 답하도록 합니다.** 개발자에 따르면 답변에 출처 문단이 표시됩니다. 클라우드 벡터 데이터베이스 없이 기기에서 수행하는 RAG입니다.
+- 자료에서 요약, 노트, 플래시카드도 만들며, 개발자는 Markdown, 텍스트, 녹음 파일도 입력으로 안내합니다. 이미지는 비전 모델이 처리합니다.
+- **Noema는 이제 로컬 채팅 이상의 기능을 제공합니다.** 개발자에 따르면 현재 버전의 기능이며, PromptQuorum은 테스트하지 않았습니다.
+- **웹 검색과 Deep Research.** Noema Search는 확인 가능한 출처와 함께 답합니다. 검색어는 기기를 벗어나 검색 엔진에 전달됩니다.
+- **Mac의 프로젝트와 Agent.** 폴더, 지침, 자료를 한 프로젝트에 모으고, Agent가 제안한 수정과 명령은 사용자가 승인합니다.
+- **Constellation.** 채팅과 프로젝트가 개인 iCloud로 동기화되며, iPhone, iPad, Vision Pro에서 켜져 있는 Mac의 모델을 쓸 수 있습니다.
+- **Mac Direct 버전.** [NoemaAI](https://noemaai.com/mac)에서 받는 서명·공증된 버전으로 터미널 명령, Git 검토, 로컬 MCP 서버를 지원합니다. App Store 버전이 4.4일 때 4.3이었습니다.
+- **자체 모델.** NoemaAI는 Noema 1.5 4B와 2B(Qwen3.5 기반 후속 학습)를 오픈 웨이트로 공개하며, 오픈 웨이트는 오픈소스와 다르다고 밝힙니다.
+- **Teams.** 조직용 Noema Teams도 안내하지만 사이트에 가격은 없습니다.
+- iOS 또는 iPadOS 18 이상이 필요하며, 개발자 기준 지원되는 가장 오래된 칩은 A12 Bionic입니다.
+- Apple Silicon Mac(M1 이상)과 macOS 26 이상.
+- App Store에 등록되어 있으며 visionOS 26 이상이 필요합니다.
+- App Store 기준 앱 크기는 약 489 MB이며, 인터페이스는 영어와 10개 언어(아랍어, 프랑스어, 독일어, 힌디어, 일본어, 한국어, 루마니아어, 중국어 간체, 스페인어, 터키어)를 지원합니다. 연령 등급은 13+입니다.
+- 개발자 사이트는 Noema를 통한 외부 HTTP/HTTPS 트래픽을 차단하는 "Off-grid Mode"를 설명하며 로컬 채팅에는 클라우드가 필요 없다고 밝힙니다. 네트워크 기능은 선택 사항입니다. 개인정보처리방침(2026년 11월 2일 갱신)에 따르면 콘텐츠를 제3자 AI 서비스, 웹 검색, 원격 전사 서버에 처음 보내기 전에 Noema가 허락을 구합니다.
+- **Off-grid Mode.** 개발자에 따르면 Noema를 통한 외부 HTTP/HTTPS 트래픽을 차단하며, 오프라인을 원하는 사용자를 위한 기능입니다.
+- **로컬 API와 Constellation.** 개발자는 Mac의 Noema 모델을 다른 앱에서 쓰는 로컬 API와, iPhone, iPad, Vision Pro에서 Mac 모델을 쓰는 Constellation을 설명합니다. PromptQuorum은 둘 다 감사하지 않았습니다.
+- 신생 회사의 무료 앱은 자리 잡은 팀의 유료 앱보다 이력이 짧습니다.
+- 형식이 많을수록 예외 상황이 늘 수 있으며, 최근 릴리스 노트에는 충돌, 다운로드, 모델 관련 수정이 있습니다.
+- 평균은 미국 App Store 평가 49개에 근거한 작은 표본입니다.
+- 유료 비공개 소스, 선별된 라이브러리; 2023년 6월부터 App Store 제공
+- iPhone/iPad/Mac(iOS 27 이상)
+- 음성 채팅과 문서 채팅; 선택적 유료 클라우드
+- Private LLM 가격: 한국 Apple App Store, 2026년 12월 13일. Enclave Pro는 enclaveai.app의 미국 달러 가격. 타사 앱 기능은 자주 바뀝니다.
+- **짧은 평가 이력을 감수할 수 있는 얼리 어답터.** 4.4점이 평가 49개에 근거함을 알고, 긴 이력보다 잦은 업데이트를 중시하는 분.
+- **Android, Windows, Linux 사용자.** Noema는 이 플랫폼용 공식 앱이 없습니다. [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)(iPhone, iPad, Android)나 다른 크로스 플랫폼 앱을 선택하십시오.
+- **긴 평가 이력을 원하는 분.** 미국 App Store 평가가 49개이므로, 2023년 6월부터 제공된 [Private LLM](/ko/power-local-llm/private-llm-review)도 검토하십시오.
+- **완전한 오픈소스 앱을 원하는 분.** NoemaAI는 Apache 2.0의 제한된 커뮤니티 소스만 공개하며 App Store 앱의 전체 코드는 아닙니다. [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 MIT 라이선스입니다.
+- )이며, 구독이나 인앱 구매가 등록되어 있지 않습니다(2026년 12월 13일 스토어 기준). 개발자의 다운로드 페이지에서는 가격 표기 없이 Mac Direct 버전도 제공합니다. 내려받기 전에 현재 가격을 확인하십시오.
+- Noema는 NoemaAI LLC가 개발하며, [보도 자료 페이지](https://noemaai.com/press)에 따르면 CEO Armin Stamate가 창업했습니다. [소유권 페이지](https://noemaai.com/ownership) 기준으로 앱과 웹사이트는 이 회사 소유입니다.
+- Noema의 4.4점 평가는 얼마나 신뢰할 수 있습니까?
+- 미국 App Store의 4.4점은 평가 49개에 근거하며, 수천 개의 평가를 가진 앱에 비해 작은 표본입니다. 초기의 긍정적 신호로 보고 현재 개수를 App Store에서 확인하십시오.
+- Noema는 무료이며 다섯 유형의 모델과 기기 내 문서 채팅을 지원하고, 미국 App Store 평가는 49개입니다. [Private LLM](/ko/power-local-llm/private-llm-review)은 ₩7,700 일회성 구매로 140개 이상의 선별 모델을 제공하며 2023년 6월부터 App Store에 있습니다. 비용 없이 형식 유연성을 원하면 Noema, 더 자리 잡은 선별형 앱을 원하면 Private LLM을 선택하십시오.
+- 일부만 그렇습니다. NoemaAI는 Apple 클라이언트의 커뮤니티 소스를 [GitHub](https://github.com/noemaai-labs/noema)에 Apache 2.0으로 공개하며, 의도적으로 제한된 범위이고 App Store 앱의 전체 코드가 아니라고 설명합니다.
+- iOS/iPadOS 18 이상이고 A12 Bionic 이상인 iPhone이나 iPad, macOS 26 이상의 Apple Silicon Mac, 또는 visionOS 26 이상의 Apple Vision Pro가 필요합니다. 모델을 저장할 여유 공간도 필요합니다.
+- 로컬 모델은 기기에서 실행됩니다. 콘텐츠는 사용자가 제3자 AI 서비스를 연결한 경우에만 전달되며, 개인정보처리방침에 따르면 먼저 허락을 구합니다. 웹 검색은 검색어를 검색 엔진에 보냅니다.
+- Noema의 검증 가능한 강점은 GGUF, MLX, ExecuTorch, Core ML 모델을 불러오고 Apple Foundation Models까지 사용한다는 점입니다. 많은 경쟁 앱은 한 가지 형식에 머뭅니다. PDF와 EPUB 문서 채팅도 구독 없이 무료로 기기에서 쓸 수 있고, 최근 버전에는 웹 검색, Mac 프로젝트, 동기화가 추가되었습니다. 주의할 점은 적은 평가 수입니다. 미국 평가 49개의 4.4점은 긍정적인 초기 신호이지만 [Private LLM](/ko/power-local-llm/private-llm-review
+- [NoemaAI 보도 자료 페이지](https://noemaai.com/press) — 회사와 창업자.
+- [Noema 변경 기록](https://noemaai.com/changelog) — 출시일과 릴리스 노트.
+- [Noema 개인정보처리방침](https://noemaai.com/privacy) — 선택적 네트워크 기능과 권한.
+- [Noema for Mac](https://noemaai.com/mac) 및 [설치 요구 사항](https://noemaai.com/docs/installation) — Direct 버전과 시스템 요구 사항.
+- [GitHub의 Noema 커뮤니티 소스](https://github.com/noemaai-labs/noema) — 라이선스와 범위.
+- [App Store의 Private LLM](https://apps.apple.com/kr/app/private-llm-local-ai-chat/id6448106860) 및 [Enclave AI 가격](https://enclaveai.app/pricing) — 비교 가격.
+
+## 2026-12-13 (vs origin/main)
+- Noema, listed on the App Store as "Noema: Local AI & Offline LLM" (developer: [NoemaAI LLC](https://noemaai.com/ownership), founded by Armin Stamate), is a free app for iPhone, iPad, Mac (Apple Silicon), and Apple Vision Pro that runs open-source language models on-device. It is free to download fro
+- ), with no subscription and no in-app purchases. The current version is 4.4, the app\'s latest update on November 16, 2026. The US App Store shows 4.4 out of 5 from 49 ratings. What sets Noema apart from many single-format mobile local AI apps is that it loads GGUF, MLX, ExecuTorch, and Core ML mode
+- **Noema is a free iOS, iPadOS, macOS, and visionOS app from [NoemaAI LLC](https://noemaai.com/ownership) that runs open-source language models on-device in five ways: GGUF, MLX, ExecuTorch, Core ML, and Apple\'s own Foundation Models.** It costs nothing on the [Apple App Store](
+- ), with no subscription or in-app purchases, and adds on-device document chat for PDFs and EPUBs. The US App Store shows 4.4 out of 5 from 49 ratings, a small sample that should not be read as equivalent to an app with thousands of reviews. Readers who want a longer public history should also compar
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Web Search, Mac Projects, and Sync
+- Noema is a free iPhone, iPad, Mac, and Vision Pro app by NoemaAI LLC that runs local AI models in five formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs.
+- Developer: [NoemaAI LLC](https://noemaai.com/ownership), founded by Armin Stamate ([press page](https://noemaai.com/press)).
+- Rating: 4.4 out of 5 from 49 ratings on the US App Store, still a small sample.
+- Version 4.4, released November 16, 2026 (the app\'s latest update). Releases are frequent, so check the App Store for the current version.
+- It is built by [NoemaAI LLC](https://noemaai.com/ownership), founded by Armin Stamate ([press page](https://noemaai.com/press)), which owns and operates both the app and the [noemaai.com](
+- ) site, per the site\'s own ownership page. The app is listed on the App Store under App Store ID 6751169935. This review checks the developer\'s claims (local chat without the cloud, no account for personal use, no data collection) against the App Store privacy label and the developer\'s privacy po
+- The app updates often. Releases 4.0 to 4.4 shipped between September 21 and November 16, 2026, and the 4.4 notes list resumable multi-part downloads, an "Update All" option for models, LFM 3 on MLX, and crash fixes. That points to active maintenance.
+- Apple\'s built-in on-device language model, available to apps from iOS 26 on Apple Intelligence devices.
+- **Noema imports PDFs and EPUBs, including textbooks, and indexes their passages on-device so a loaded model can answer questions about that specific document.** The developer says answers come with the source passages. This is retrieval-augmented generation (RAG) running on the device instead of aga
+- Beyond question answering, the app can generate summaries, notes, and flashcards from your material, and the developer also lists Markdown, text, and recordings as inputs. Vision-capable models handle images.
+- Web Search, Mac Projects, and Sync
+- **Noema now does more than local chat.** According to the developer, these features are part of current releases; PromptQuorum has not tested them.
+- **Web search and Deep Research.** Noema Search returns answers with sources you can check. Search queries leave your device and are passed to search engines.
+- **Projects and Agent on Mac.** Keep a folder, instructions, and sources in one project; the agent proposes file edits and commands that you approve.
+- **Constellation.** Chats and projects sync through your private iCloud, and iPhone, iPad, or Vision Pro can use models on your awake Mac.
+- **Mac Direct edition.** A signed and notarized download from [NoemaAI](https://noemaai.com/mac) that adds terminal commands, Git review, and local MCP servers. It was at version 4.3 when the App Store app was at 4.4.
+- **Own models.** NoemaAI publishes its Noema 1.5 4B and 2B models as open weights (post-trained from Qwen3.5); the developer says open weights are not the same as open source.
+- **Teams.** NoemaAI also describes Noema Teams for organizations; the site shows no price.
+- Requires iOS or iPadOS 18 or later; the developer lists A12 Bionic as the oldest supported chip.
+- Apple Silicon Mac (M1 or later) with macOS 26 or later.
+- Listed on the App Store; requires visionOS 26 or later.
+- App size is about 489 MB on the App Store, and it offers 11 interface languages: English, German, French, Spanish, Japanese, Korean, Simplified Chinese, Arabic, Hindi, Romanian, and Turkish. The App Store lists a 13+ age rating.
+- The developer\'s site describes an "Off-grid Mode" that blocks external HTTP and HTTPS traffic made through Noema, and says local chat needs no cloud connection. Network features are optional. The privacy policy, last updated November 2, 2026, says Noema asks permission before it first sends your co
+- **Off-grid Mode.** The developer describes a mode that blocks external HTTP and HTTPS traffic made through Noema, for readers who want to stay offline.
+- **Local API and Constellation.** The developer describes a Local API for connecting other apps to models running in Noema on a Mac, and Constellation for using your Mac\'s models from iPhone, iPad, or Vision Pro. PromptQuorum has not audited either feature.
+- A free app from a young company has a shorter track record than a paid app from a longer-established team.
+- More formats can mean more edge cases; recent release notes list fixes for crashes, downloads, and model handling.
+- Ask questions, summarize, or build flashcards; with a local model the document stays on your device.
+- That average rests on 49 US App Store ratings, a small sample that is not equivalent to a large, established rating base.
+- Paid, closed-source, curated library; on the App Store since June 2023
+- iPhone, iPad, and Android
+- Free and open-source; GGUF only, no document chat listed
+- iPhone/iPad/Mac (iOS 27 or later)
+- Free local use; Pro $9.99/month
+- Downloadable open models; cloud models with Pro
+- Voice chat and document chat; optional paid cloud access
+- Private LLM price: Apple App Store, December 13, 2026. Enclave Pro price: enclaveai.app (USD). Features of third-party apps change often.
+- **Early adopters comfortable with a young rating history.** Readers who accept that the 4.4-star average rests on 49 ratings and who value a frequently updated app over one with a longer public track record.
+- **Android, Windows, or Linux users.** Noema has no official app on any of these platforms. Choose [PocketPal AI](/power-local-llm/pocketpal-ai-review) (iPhone, iPad, and Android) or another cross-platform option instead.
+- **Readers who want a long rating history before trusting an app.** With 49 US App Store ratings, readers who prioritize social proof should also weigh [Private LLM](/power-local-llm/private-llm-review), on the App Store since June 2023.
+- **Readers who require a fully open-source app.** NoemaAI publishes a limited community source edition under Apache 2.0, not the full source of the App Store app. [PocketPal AI](/power-local-llm/pocketpal-ai-review) is MIT-licensed.
+- ), with no subscription and no in-app purchases listed (as listed on December 13, 2026). The developer\'s download page also offers the Mac Direct edition without stating a price. Confirm the current price before downloading.
+- Noema is developed by NoemaAI LLC, founded by its CEO Armin Stamate, per the company\'s [press page](https://noemaai.com/press). The same company owns the app and website, per its [ownership page](https://noemaai.com/ownership).
+- How reliable is Noema\'s 4.4-star rating?
+- The 4.4-out-of-5 average on the US App Store rests on 49 ratings, a small sample compared with apps that have thousands of reviews. Treat it as an early positive signal and check the current count on the App Store.
+- Noema is free, loads five model types, and includes on-device document chat, with 49 US App Store ratings. [Private LLM](/power-local-llm/private-llm-review) costs $4.99 once, ships a curated library of 140+ models and has been on the App Store since June 2023. Choose Noema for format flexibility at
+- Only in part. NoemaAI publishes a community source edition of the Apple client on [GitHub](https://github.com/noemaai-labs/noema) under Apache 2.0, and says it is deliberately limited: it is not the full App Store source code.
+- What do I need to run Noema?
+- An iPhone or iPad with iOS or iPadOS 18 or later and at least an A12 Bionic chip, an Apple Silicon Mac with macOS 26 or later, or Apple Vision Pro with visionOS 26 or later. You also need free storage for the models you download.
+- Does Noema send my chats to a cloud service?
+- Local models run on your device. Content reaches a third-party AI service only if you connect one, and the privacy policy says Noema asks permission first. Web search sends search queries to search engines.
+- Noema stands out for one verifiable reason: it loads GGUF, MLX, ExecuTorch, and Core ML models and also uses Apple\'s Foundation Models, where many competing apps commit to one format. It pairs that with on-device document chat for PDFs and EPUBs, free with no subscription, and recent releases add w
+- [NoemaAI press page](https://noemaai.com/press) — company and founder.
+- [Noema changelog](https://noemaai.com/changelog) — release dates and version notes.
+- [Noema privacy policy](https://noemaai.com/privacy) — optional network features and permissions.
+- [Noema for Mac](https://noemaai.com/mac) and [installation requirements](https://noemaai.com/docs/installation) — Direct edition and system requirements.
+- [Noema community source on GitHub](https://github.com/noemaai-labs/noema) — license and scope.
+- [Private LLM on the App Store](https://apps.apple.com/us/app/private-llm-local-ai-chat/id6448106860) and [Enclave AI pricing](https://enclaveai.app/pricing) — comparison prices.
+- Noema, im App Store als "Noema: Local AI & Offline LLM" gelistet (Entwickler: [NoemaAI LLC](https://noemaai.com/ownership), gegründet von Armin Stamate), ist eine kostenlose App für iPhone, iPad, Mac (Apple Silicon) und Apple Vision Pro, die Open-Source-Sprachmodelle auf dem Gerät ausführt. Sie ist 
+- ) erhältlich, ohne Abonnement und ohne In-App-Käufe. Die aktuelle Version ist 4.4, das letzte Update der App vom 16. November 2026. Der US-App-Store zeigt 4,4 von 5 Sternen aus 49 Bewertungen. Anders als viele lokale KI-Apps mit nur einem Format lädt Noema GGUF-, MLX-, ExecuTorch- und Core-ML-Modell
+- **Noema ist eine kostenlose iOS-, iPadOS-, macOS- und visionOS-App von [NoemaAI LLC](https://noemaai.com/ownership), die Open-Source-Sprachmodelle auf dem Gerät auf fünf Arten ausführt: GGUF, MLX, ExecuTorch, Core ML und Apples eigene Foundation Models.** Sie kostet nichts im [Apple App Store](
+- ), ohne Abonnement oder In-App-Käufe, und bietet Dokument-Chat auf dem Gerät für PDFs und EPUBs. Der US-App-Store zeigt 4,4 von 5 aus 49 Bewertungen, eine kleine Stichprobe, die nicht mit Tausenden Bewertungen gleichzusetzen ist. Wer eine längere öffentliche Historie wünscht, sollte auch [Private LL
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Websuche, Mac-Projekte und Sync
+- Noema ist eine kostenlose iPhone-, iPad-, Mac- und Vision-Pro-App der NoemaAI LLC, die lokale KI-Modelle in fünf Formaten ausführt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet.
+- Entwickler: [NoemaAI LLC](https://noemaai.com/ownership), gegründet von Armin Stamate ([Presseseite](https://noemaai.com/press)).
+- Bewertung: 4,4 von 5 aus 49 Bewertungen im US-App-Store, weiterhin eine kleine Stichprobe.
+- Version 4.4 vom 16. November 2026 (das letzte Update der App). Neue Versionen erscheinen häufig, prüfen Sie den aktuellen Stand im App Store.
+- Entwickelt wird sie von [NoemaAI LLC](https://noemaai.com/ownership), gegründet von Armin Stamate ([Presseseite](https://noemaai.com/press)); das Unternehmen besitzt und betreibt die App und die Website [noemaai.com](
+- ), so die Ownership-Seite der Website. Die App ist im App Store unter der ID 6751169935 gelistet. Diese Rezension prüft die Angaben des Entwicklers (lokaler Chat ohne Cloud, kein Konto für die private Nutzung, keine Datensammlung) anhand des App-Store-Datenschutzlabels und der Datenschutzerklärung.
+- Die App wird häufig aktualisiert. Die Versionen 4.0 bis 4.4 erschienen zwischen dem 21. September und dem 16. November 2026; die Hinweise zu 4.4 nennen fortsetzbare Downloads in Teilen, "Update All" für Modelle, LFM 3 auf MLX und Absturzkorrekturen. Das spricht für aktive Pflege.
+- Apples integriertes On-Device-Sprachmodell, für Apps ab iOS 26 auf Geräten mit Apple Intelligence verfügbar.
+- **Noema importiert PDFs und EPUBs, auch Lehrbücher, und indexiert ihre Textstellen auf dem Gerät, sodass ein geladenes Modell Fragen zu genau diesem Dokument beantworten kann.** Laut Entwickler werden die Quellstellen mit angezeigt. Das ist Retrieval-Augmented Generation (RAG) auf dem Gerät statt ge
+- Außerdem erstellt die App Zusammenfassungen, Notizen und Karteikarten aus Ihrem Material; der Entwickler nennt auch Markdown, Text und Aufnahmen als Eingaben. Vision-fähige Modelle verarbeiten Bilder.
+- Websuche, Mac-Projekte und Synchronisierung
+- **Noema kann inzwischen mehr als lokalen Chat.** Laut Entwickler gehören diese Funktionen zu den aktuellen Versionen; PromptQuorum hat sie nicht getestet.
+- **Websuche und Deep Research.** Noema Search liefert Antworten mit prüfbaren Quellen. Suchanfragen verlassen Ihr Gerät und gehen an Suchmaschinen.
+- **Projekte und Agent auf dem Mac.** Ordner, Anweisungen und Quellen liegen in einem Projekt; der Agent schlägt Dateiänderungen und Befehle vor, die Sie freigeben.
+- **Constellation.** Chats und Projekte werden über Ihre private iCloud synchronisiert, und iPhone, iPad oder Vision Pro können Modelle Ihres eingeschalteten Mac nutzen.
+- **Mac-Direct-Edition.** Ein signierter, notarisierter Download von [NoemaAI](https://noemaai.com/mac) mit Terminalbefehlen, Git-Review und lokalen MCP-Servern. Er stand bei Version 4.3, als die App-Store-Version 4.4 war.
+- **Eigene Modelle.** NoemaAI veröffentlicht Noema 1.5 4B und 2B als Open Weights (auf Qwen3.5 nachtrainiert); laut Entwickler ist das nicht dasselbe wie Open Source.
+- **Teams.** NoemaAI beschreibt außerdem Noema Teams für Organisationen; ein Preis steht nicht auf der Website.
+- Erfordert iOS oder iPadOS 18 oder neuer; ältester unterstützter Chip laut Entwickler: A12 Bionic.
+- Mac mit Apple Silicon (M1 oder neuer) und macOS 26 oder neuer.
+- Im App Store gelistet; erfordert visionOS 26 oder neuer.
+- Die App ist laut App Store etwa 489 MB groß; die Oberfläche gibt es in Englisch plus zehn weiteren Sprachen (Arabisch, Französisch, Deutsch, Hindi, Japanisch, Koreanisch, Rumänisch, vereinfachtes Chinesisch, Spanisch, Türkisch). Der App Store weist eine Altersfreigabe ab 13 Jahren aus.
+- Die Website des Entwicklers beschreibt einen "Off-grid-Modus", der externen HTTP- und HTTPS-Verkehr über Noema blockiert, und gibt an, dass lokaler Chat keine Cloud braucht. Netzwerkfunktionen sind optional. Laut Datenschutzerklärung (zuletzt geändert am 2. November 2026) fragt Noema um Erlaubnis, b
+- **Off-grid-Modus.** Laut Entwickler blockiert er externen HTTP- und HTTPS-Verkehr über Noema, für alle, die offline bleiben wollen.
+- **Lokale API und Constellation.** Der Entwickler beschreibt eine lokale API, über die andere Apps Modelle in Noema auf dem Mac nutzen, und Constellation, um Mac-Modelle von iPhone, iPad oder Vision Pro aus zu verwenden. PromptQuorum hat beides nicht geprüft.
+- Eine kostenlose App eines jungen Unternehmens hat eine kürzere Erfolgsbilanz als eine Bezahl-App eines länger etablierten Teams.
+- Mehr Formate können mehr Randfälle bedeuten; neuere Release Notes nennen Korrekturen bei Abstürzen, Downloads und Modellen.
+- Fragen, Zusammenfassungen, Karteikarten; mit lokalem Modell bleibt das Dokument auf Ihrem Gerät.
+- Der Schnitt beruht auf 49 Bewertungen im US-App-Store, eine kleine Stichprobe ohne breite, etablierte Bewertungsbasis.
+- Kostenpflichtig, closed-source, kuratierte Bibliothek; seit Juni 2023 im App Store
+- Kostenlos und Open Source; nur GGUF, kein Dokument-Chat aufgeführt
+- iPhone/iPad/Mac (ab iOS 27)
+- Lokal kostenlos; Pro 9,99 $/Monat
+- Offene Modelle zum Download; Cloud-Modelle mit Pro
+- Sprach- und Dokument-Chat; optionaler kostenpflichtiger Cloud-Zugang
+- Preis von Private LLM: Apple App Store Deutschland, 13. Dezember 2026. Enclave Pro: US-Preis laut enclaveai.app. Funktionen von Drittanbieter-Apps ändern sich häufig.
+- **Early Adopter, die mit einer jungen Bewertungshistorie leben können.** Wer akzeptiert, dass der 4,4-Sterne-Schnitt auf 49 Bewertungen beruht, und eine häufig aktualisierte App einer länger bekannten vorzieht.
+- **Android-, Windows- oder Linux-Nutzer.** Noema hat für diese Plattformen keine offizielle App. Wählen Sie [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) (iPhone, iPad und Android) oder eine andere plattformübergreifende Option.
+- **Leser, die vor dem Vertrauen eine lange Bewertungshistorie wollen.** Bei 49 Bewertungen im US-App-Store lohnt der Blick auf [Private LLM](/de/power-local-llm/private-llm-review), seit Juni 2023 im App Store.
+- **Leser, die eine vollständig quelloffene App verlangen.** NoemaAI veröffentlicht nur eine begrenzte Community-Quellcodeausgabe unter Apache 2.0, nicht den vollständigen Code der App-Store-App. [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) steht unter MIT-Lizenz.
+- ), ohne Abonnement und ohne gelistete In-App-Käufe (Stand des Eintrags: 13. Dezember 2026). Die Download-Seite des Entwicklers bietet zudem die Mac-Direct-Edition ohne Preisangabe an. Prüfen Sie den aktuellen Preis vor dem Herunterladen.
+- Noema wird von der NoemaAI LLC entwickelt, die laut [Presseseite](https://noemaai.com/press) von CEO Armin Stamate gegründet wurde. Laut [Ownership-Seite](https://noemaai.com/ownership) gehören ihr App und Website.
+- Wie verlässlich ist Noemas 4,4-Sterne-Bewertung?
+- Der Schnitt von 4,4 von 5 im US-App-Store beruht auf 49 Bewertungen, eine kleine Stichprobe im Vergleich zu Apps mit Tausenden Bewertungen. Werten Sie ihn als frühes positives Signal und prüfen Sie die aktuelle Anzahl im App Store.
+- Noema ist kostenlos, lädt fünf Modelltypen und bietet Dokument-Chat auf dem Gerät, bei 49 Bewertungen im US-App-Store. [Private LLM](/de/power-local-llm/private-llm-review) kostet 5,99 € als Einmalkauf, hat eine kuratierte Bibliothek mit 140+ Modellen und ist seit Juni 2023 im App Store. Wählen Sie 
+- Nur teilweise. NoemaAI veröffentlicht eine Community-Quellcodeausgabe des Apple-Clients auf [GitHub](https://github.com/noemaai-labs/noema) unter Apache 2.0 und bezeichnet sie als bewusst begrenzt: Sie ist nicht der vollständige Code der App-Store-App.
+- Was brauche ich, um Noema zu nutzen?
+- Ein iPhone oder iPad mit iOS bzw. iPadOS 18 oder neuer und mindestens A12 Bionic, einen Mac mit Apple Silicon und macOS 26 oder neuer oder eine Apple Vision Pro mit visionOS 26 oder neuer. Außerdem freien Speicher für die Modelle.
+- Sendet Noema meine Chats an einen Cloud-Dienst?
+- Lokale Modelle laufen auf Ihrem Gerät. Inhalte erreichen einen KI-Dienst eines Dritten nur, wenn Sie einen verbinden, und laut Datenschutzerklärung fragt Noema vorher um Erlaubnis. Die Websuche sendet Suchanfragen an Suchmaschinen.
+- Noema sticht aus einem überprüfbaren Grund hervor: Die App lädt GGUF-, MLX-, ExecuTorch- und Core-ML-Modelle und nutzt zusätzlich Apples Foundation Models, während viele Konkurrenten auf ein Format setzen. Dazu kommt Dokument-Chat auf dem Gerät für PDFs und EPUBs, kostenlos ohne Abonnement, und neue
+- [NoemaAI-Presseseite](https://noemaai.com/press) — Unternehmen und Gründer.
+- [Noema-Changelog](https://noemaai.com/changelog) — Veröffentlichungsdaten und Versionshinweise.
+- [Noema-Datenschutzerklärung](https://noemaai.com/privacy) — optionale Netzwerkfunktionen und Berechtigungen.
+- [Noema für Mac](https://noemaai.com/mac) und [Systemanforderungen](https://noemaai.com/docs/installation) — Direct-Edition und Voraussetzungen.
+- [Noema-Community-Quellcode auf GitHub](https://github.com/noemaai-labs/noema) — Lizenz und Umfang.
+- [Private LLM im App Store](https://apps.apple.com/de/app/private-llm-local-ai-chat/id6448106860) und [Preise von Enclave AI](https://enclaveai.app/pricing) — Vergleichspreise.
+- Noema, référencée sur l\'App Store sous le nom "Noema: Local AI & Offline LLM" (développeur : [NoemaAI LLC](https://noemaai.com/ownership), fondée par Armin Stamate), est une application gratuite pour iPhone, iPad, Mac (Apple Silicon) et Apple Vision Pro qui exécute des modèles de langage open sourc
+- ), sans abonnement ni achat intégré. La version actuelle est la 4.4, dernière mise à jour de l\'application le 16 novembre 2026. L\'App Store américain affiche 4,4 sur 5 pour 49 avis. Contrairement à de nombreuses applications d\'IA locale à format unique, Noema charge des modèles GGUF, MLX, ExecuTo
+- **Noema est une application gratuite iOS, iPadOS, macOS et visionOS de [NoemaAI LLC](https://noemaai.com/ownership), qui exécute des modèles open source sur l\'appareil de cinq façons : GGUF, MLX, ExecuTorch, Core ML et les Foundation Models d\'Apple.** Elle est gratuite sur l\'[App Store](
+- ), sans abonnement ni achat intégré, avec un chat de documents PDF et EPUB sur l\'appareil. L\'App Store américain affiche 4,4 sur 5 pour 49 avis, un échantillon restreint. Pour un historique public plus long, comparez aussi [Private LLM](/fr/power-local-llm/private-llm-review) ou [Enclave AI](/fr/p
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Recherche web, projets Mac et sync
+- Noema est une application gratuite pour iPhone, iPad, Mac et Vision Pro de NoemaAI LLC, qui exécute des modèles d\'IA locaux dans cinq formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil.
+- Développeur : [NoemaAI LLC](https://noemaai.com/ownership), fondée par Armin Stamate ([page presse](https://noemaai.com/press)).
+- Note : 4,4 sur 5 pour 49 avis sur l\'App Store américain, un échantillon encore restreint.
+- Version 4.4 du 16 novembre 2026 (dernière mise à jour de l\'application). Les versions se succèdent vite, vérifiez la version actuelle sur l\'App Store.
+- Elle est développée par [NoemaAI LLC](https://noemaai.com/ownership), fondée par Armin Stamate ([page presse](https://noemaai.com/press)), qui possède et exploite l\'application et le site [noemaai.com](
+- ), selon la page de propriété du site. L\'application porte l\'identifiant App Store 6751169935. Cet avis confronte les affirmations du développeur (chat local sans cloud, pas de compte pour un usage personnel, aucune collecte de données) à l\'étiquette de confidentialité de l\'App Store et à la pol
+- L\'application est souvent mise à jour. Les versions 4.0 à 4.4 sont sorties entre le 21 septembre et le 16 novembre 2026 ; les notes de la 4.4 citent les téléchargements reprenables en plusieurs parties, "Update All" pour les modèles, LFM 3 sur MLX et des correctifs de plantages. Cela indique une ma
+- Le modèle de langage intégré d\'Apple, accessible aux applications dès iOS 26 sur les appareils Apple Intelligence.
+- **Noema importe des PDF et EPUB, y compris des manuels, et indexe leurs passages sur l\'appareil pour qu\'un modèle chargé réponde à des questions sur ce document.** Selon le développeur, les réponses affichent les passages sources. C\'est une génération augmentée par recherche (RAG) exécutée sur l\
+- L\'application crée aussi des résumés, notes et fiches à partir de vos documents ; le développeur cite également Markdown, texte et enregistrements. Les modèles vision traitent les images.
+- Recherche web, projets sur Mac et synchronisation
+- **Noema ne se limite plus au chat local.** Selon le développeur, ces fonctions font partie des versions actuelles ; PromptQuorum ne les a pas testées.
+- **Recherche web et Deep Research.** Noema Search répond avec des sources vérifiables. Les requêtes quittent votre appareil et sont transmises à des moteurs de recherche.
+- **Projets et agent sur Mac.** Dossier, consignes et sources réunis dans un projet ; l\'agent propose des modifications et des commandes que vous approuvez.
+- **Constellation.** Chats et projets se synchronisent via votre iCloud privé, et iPhone, iPad ou Vision Pro peuvent utiliser les modèles de votre Mac allumé.
+- **Édition Direct pour Mac.** Téléchargement signé et notarisé chez [NoemaAI](https://noemaai.com/mac), avec commandes terminal, revue Git et serveurs MCP locaux. Elle était en 4.3 quand la version App Store était en 4.4.
+- **Modèles maison.** NoemaAI publie Noema 1.5 4B et 2B en open weights (post-entraînés sur Qwen3.5) ; le développeur précise que ce n\'est pas de l\'open source.
+- **Teams.** NoemaAI décrit aussi Noema Teams pour les organisations ; le site n\'affiche pas de prix.
+- Nécessite iOS ou iPadOS 18 ou plus ; puce la plus ancienne prise en charge selon le développeur : A12 Bionic.
+- Mac Apple Silicon (M1 ou plus) avec macOS 26 ou version ultérieure.
+- Référencé sur l\'App Store ; nécessite visionOS 26 ou plus.
+- L\'application pèse environ 489 Mo sur l\'App Store ; l\'interface est disponible en anglais et dans dix autres langues (arabe, français, allemand, hindi, japonais, coréen, roumain, chinois simplifié, espagnol, turc). L\'App Store indique une classification 13+.
+- Le site du développeur décrit un « Off-grid Mode » qui bloque le trafic HTTP et HTTPS externe passant par Noema et indique que le chat local n\'a pas besoin du cloud. Les fonctions réseau sont facultatives. La politique de confidentialité (mise à jour le 2 novembre 2026) précise que Noema demande l\
+- **Off-grid Mode.** Selon le développeur, il bloque le trafic HTTP et HTTPS externe passant par Noema, pour rester hors ligne.
+- **API locale et Constellation.** Le développeur décrit une API locale permettant à d\'autres applications d\'utiliser les modèles de Noema sur Mac, et Constellation pour employer les modèles du Mac depuis iPhone, iPad ou Vision Pro. PromptQuorum n\'a audité aucune des deux.
+- Une application gratuite d\'une jeune entreprise a un historique plus court qu\'une application payante d\'une équipe plus établie.
+- Plus de formats peut signifier plus de cas limites ; les notes récentes citent des correctifs de plantages, téléchargements et modèles.
+- Questions, résumés, fiches ; avec un modèle local, le document reste sur votre appareil.
+- Cette moyenne repose sur 49 avis de l\'App Store américain, un échantillon restreint.
+- Payante, code fermé, bibliothèque organisée ; sur l\'App Store depuis juin 2023
+- Gratuite et open source ; GGUF uniquement, pas de chat de documents mentionné
+- iPhone/iPad/Mac (iOS 27 ou plus)
+- Usage local gratuit ; Pro 9,99 $/mois
+- Modèles ouverts à télécharger ; modèles cloud avec Pro
+- Chat vocal et de documents ; accès cloud payant facultatif
+- Prix de Private LLM : App Store français, 13 décembre 2026. Enclave Pro : prix en dollars selon enclaveai.app. Les fonctions des applications tierces changent souvent.
+- **Les adeptes précoces qui acceptent un historique d\'avis récent.** Ceux qui admettent que la moyenne de 4,4 repose sur 49 avis et préfèrent une application souvent mise à jour à une plus ancienne.
+- **Utilisateurs d\'Android, Windows ou Linux.** Noema n\'a pas d\'application officielle sur ces plateformes. Choisissez [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) (iPhone, iPad et Android) ou une autre option multiplateforme.
+- **Lecteurs voulant un long historique d\'avis.** Avec 49 avis sur l\'App Store américain, regardez aussi [Private LLM](/fr/power-local-llm/private-llm-review), présente sur l\'App Store depuis juin 2023.
+- **Lecteurs exigeant une application entièrement open source.** NoemaAI publie une édition communautaire limitée sous Apache 2.0, pas le code complet de l\'application de l\'App Store. [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) est sous licence MIT.
+- ), sans abonnement ni achat intégré répertorié (fiche au 13 décembre 2026). La page de téléchargement du développeur propose aussi l\'édition Direct pour Mac sans indiquer de prix. Vérifiez le prix actuel avant de télécharger.
+- Noema est développée par NoemaAI LLC, fondée par son PDG Armin Stamate selon la [page presse](https://noemaai.com/press). L\'entreprise possède l\'application et le site, selon sa [page de propriété](https://noemaai.com/ownership).
+- Quelle est la fiabilité de la note de 4,4 étoiles de Noema ?
+- La moyenne de 4,4 sur 5 sur l\'App Store américain repose sur 49 avis, un échantillon restreint face aux applications en comptant des milliers. Voyez-y un signal positif précoce et vérifiez le nombre actuel sur l\'App Store.
+- Noema est gratuite, charge cinq types de modèles et propose un chat de documents sur l\'appareil, avec 49 avis sur l\'App Store américain. [Private LLM](/fr/power-local-llm/private-llm-review) coûte 5,99 € à l\'achat unique, propose plus de 140 modèles sélectionnés et est sur l\'App Store depuis jui
+- Noema est-elle open source ?
+- En partie seulement. NoemaAI publie une édition communautaire du client Apple sur [GitHub](https://github.com/noemaai-labs/noema) sous Apache 2.0 et la dit volontairement limitée : ce n\'est pas le code complet de l\'application de l\'App Store.
+- De quoi ai-je besoin pour utiliser Noema ?
+- Un iPhone ou iPad sous iOS ou iPadOS 18 ou plus avec au moins une puce A12 Bionic, un Mac Apple Silicon sous macOS 26 ou plus, ou un Apple Vision Pro sous visionOS 26 ou plus. Prévoyez aussi de l\'espace libre pour les modèles.
+- Noema envoie-t-elle mes chats vers un service cloud ?
+- Les modèles locaux tournent sur votre appareil. Vos contenus n\'atteignent un service d\'IA tiers que si vous en connectez un, et la politique de confidentialité indique que Noema demande d\'abord l\'autorisation. La recherche web envoie des requêtes à des moteurs de recherche.
+- Noema se distingue pour une raison vérifiable : elle charge des modèles GGUF, MLX, ExecuTorch et Core ML et utilise aussi les Foundation Models d\'Apple, là où beaucoup de concurrents se limitent à un format. Elle y ajoute le chat de documents PDF et EPUB sur l\'appareil, gratuitement et sans abonne
+- [Page presse de NoemaAI](https://noemaai.com/press) — entreprise et fondateur.
+- [Journal des versions de Noema](https://noemaai.com/changelog) — dates et notes de version.
+- [Politique de confidentialité de Noema](https://noemaai.com/privacy) — fonctions réseau facultatives et autorisations.
+- [Noema pour Mac](https://noemaai.com/mac) et [configuration requise](https://noemaai.com/docs/installation) — édition Direct et prérequis.
+- [Code communautaire de Noema sur GitHub](https://github.com/noemaai-labs/noema) — licence et périmètre.
+- [Private LLM sur l\'App Store](https://apps.apple.com/fr/app/private-llm-local-ai-chat/id6448106860) et [tarifs d\'Enclave AI](https://enclaveai.app/pricing) — prix comparés.
+- Noema, listada en la App Store como "Noema: Local AI & Offline LLM" (desarrollador: [NoemaAI LLC](https://noemaai.com/ownership), fundada por Armin Stamate), es una app gratuita para iPhone, iPad, Mac (Apple Silicon) y Apple Vision Pro que ejecuta modelos de lenguaje de código abierto en el disposit
+- ), sin suscripción ni compras dentro de la app. La versión actual es la 4.4, la última actualización de la app, del 16 de noviembre de 2026. La App Store de EE. UU. muestra 4.4 de 5 con 49 valoraciones. A diferencia de muchas apps de IA local con un solo formato, Noema carga modelos GGUF, MLX, Execu
+- **Noema es una app gratuita para iOS, iPadOS, macOS y visionOS de [NoemaAI LLC](https://noemaai.com/ownership) que ejecuta modelos abiertos en el dispositivo de cinco formas: GGUF, MLX, ExecuTorch, Core ML y los Foundation Models de Apple.** Es gratis en la [App Store](
+- ), sin suscripción ni compras, con chat de documentos PDF y EPUB en el dispositivo. La App Store de EE. UU. muestra 4.4 de 5 con 49 valoraciones, una muestra pequeña. Para un historial público más largo, compárala con [Private LLM](/es/power-local-llm/private-llm-review) o [Enclave AI](/es/power-loc
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Búsqueda web, proyectos en Mac y sync
+- Noema es una app gratuita para iPhone, iPad, Mac y Vision Pro de NoemaAI LLC que ejecuta modelos de IA local en cinco formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo.
+- Desarrollador: [NoemaAI LLC](https://noemaai.com/ownership), fundada por Armin Stamate ([página de prensa](https://noemaai.com/press)).
+- Calificación: 4.4 de 5 con 49 valoraciones en la App Store de EE. UU., todavía una muestra pequeña.
+- Versión 4.4, del 16 de noviembre de 2026 (la última actualización de la app). Hay versiones frecuentes, así que comprueba la actual en la App Store.
+- La desarrolla [NoemaAI LLC](https://noemaai.com/ownership), fundada por Armin Stamate ([página de prensa](https://noemaai.com/press)), propietaria y operadora de la app y del sitio [noemaai.com](
+- ), según la página de titularidad del sitio. La app tiene el ID 6751169935 en la App Store. Esta reseña contrasta las afirmaciones del desarrollador (chat local sin nube, sin cuenta para uso personal, sin recogida de datos) con la etiqueta de privacidad de la App Store y la política de privacidad.
+- La app se actualiza a menudo. Las versiones 4.0 a 4.4 salieron entre el 21 de septiembre y el 16 de noviembre de 2026; las notas de la 4.4 citan descargas por partes reanudables, "Update All" para modelos, LFM 3 en MLX y correcciones de cierres. Indica un mantenimiento activo.
+- El modelo de lenguaje integrado de Apple, disponible para apps desde iOS 26 en dispositivos con Apple Intelligence.
+- **Noema importa PDF y EPUB, incluidos libros de texto, e indexa sus pasajes en el dispositivo para que un modelo cargado responda sobre ese documento.** Según el desarrollador, las respuestas muestran los pasajes de origen. Es generación aumentada por recuperación (RAG) en el dispositivo, sin base d
+- Además, crea resúmenes, notas y tarjetas a partir de tu material; el desarrollador menciona también Markdown, texto y grabaciones. Los modelos con visión procesan imágenes.
+- Búsqueda web, proyectos en Mac y sincronización
+- **Noema ya hace más que chat local.** Según el desarrollador, estas funciones forman parte de las versiones actuales; PromptQuorum no las ha probado.
+- **Búsqueda web y Deep Research.** Noema Search responde con fuentes comprobables. Las consultas salen de tu dispositivo y se envían a buscadores.
+- **Proyectos y agente en Mac.** Carpeta, instrucciones y fuentes en un proyecto; el agente propone cambios y comandos que tú apruebas.
+- **Constellation.** Chats y proyectos se sincronizan por tu iCloud privado, y iPhone, iPad o Vision Pro pueden usar los modelos de tu Mac encendido.
+- **Edición Direct para Mac.** Descarga firmada y notarizada de [NoemaAI](https://noemaai.com/mac) con comandos de terminal, revisión Git y servidores MCP locales. Iba en la 4.3 cuando la versión de la App Store era la 4.4.
+- **Modelos propios.** NoemaAI publica Noema 1.5 4B y 2B con pesos abiertos (entrenados sobre Qwen3.5); el desarrollador aclara que no es lo mismo que código abierto.
+- **Teams.** NoemaAI describe también Noema Teams para organizaciones; el sitio no muestra precio.
+- Requiere iOS o iPadOS 18 o posterior; el chip más antiguo admitido según el desarrollador es el A12 Bionic.
+- Mac con Apple Silicon (M1 o posterior) y macOS 26 o posterior.
+- Figura en la App Store; requiere visionOS 26 o posterior.
+- La app ocupa unos 489 MB en la App Store; la interfaz está en inglés y diez idiomas más (árabe, francés, alemán, hindi, japonés, coreano, rumano, chino simplificado, español, turco). La App Store indica clasificación 13+.
+- El sitio del desarrollador describe un "Off-grid Mode" que bloquea el tráfico HTTP y HTTPS externo a través de Noema y afirma que el chat local no necesita la nube. Las funciones de red son opcionales. La política de privacidad (actualizada el 2 de noviembre de 2026) indica que Noema pide permiso an
+- **Off-grid Mode.** Según el desarrollador, bloquea el tráfico HTTP y HTTPS externo a través de Noema, para quien quiera estar sin conexión.
+- **API local y Constellation.** El desarrollador describe una API local para que otras apps usen los modelos de Noema en Mac, y Constellation para usar los modelos del Mac desde iPhone, iPad o Vision Pro. PromptQuorum no ha auditado ninguna.
+- Una app gratuita de una empresa joven tiene un historial más corto que una app de pago de un equipo más consolidado.
+- Más formatos pueden implicar más casos límite; las notas recientes citan correcciones de cierres, descargas y modelos.
+- Preguntas, resúmenes y tarjetas; con un modelo local, el documento queda en tu dispositivo.
+- Ese promedio se basa en 49 valoraciones de la App Store de EE. UU., una muestra pequeña.
+- De pago, código cerrado, biblioteca seleccionada; en la App Store desde junio de 2023
+- Gratis y de código abierto; solo GGUF, sin chat de documentos anunciado
+- iPhone/iPad/Mac (iOS 27 o posterior)
+- Uso local gratis; Pro 9,99 $/mes
+- Modelos abiertos descargables; modelos en la nube con Pro
+- Chat de voz y de documentos; acceso a la nube de pago opcional
+- Precio de Private LLM: App Store de España, 13 de diciembre de 2026. Enclave Pro: precio en dólares según enclaveai.app. Las funciones de apps de terceros cambian a menudo.
+- **Usuarios pioneros que aceptan un historial de valoraciones joven.** Quienes aceptan que el promedio de 4.4 se base en 49 valoraciones y prefieren una app actualizada a menudo frente a una más veterana.
+- **Usuarios de Android, Windows o Linux.** Noema no tiene app oficial en esas plataformas. Elige [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) (iPhone, iPad y Android) u otra opción multiplataforma.
+- **Quienes quieren un largo historial de valoraciones.** Con 49 valoraciones en la App Store de EE. UU., conviene mirar también [Private LLM](/es/power-local-llm/private-llm-review), en la App Store desde junio de 2023.
+- **Quienes exigen una app totalmente de código abierto.** NoemaAI publica una edición comunitaria limitada bajo Apache 2.0, no el código completo de la app de la App Store. [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) tiene licencia MIT.
+- Noema es [gratis en la App Store de Apple](
+- ), sin suscripción ni compras dentro de la app listadas (ficha a 13 de diciembre de 2026). La página de descargas del desarrollador ofrece además la edición Direct para Mac sin indicar precio. Confirma el precio actual antes de descargar.
+- Noema la desarrolla NoemaAI LLC, fundada por su CEO Armin Stamate según la [página de prensa](https://noemaai.com/press). La empresa es dueña de la app y del sitio, según su [página de titularidad](https://noemaai.com/ownership).
+- ¿Qué tan confiable es la calificación de 4.4 estrellas de Noema?
+- El promedio de 4.4 sobre 5 en la App Store de EE. UU. se basa en 49 valoraciones, una muestra pequeña frente a apps con miles. Tómalo como una señal positiva temprana y revisa la cifra actual en la App Store.
+- Noema es gratis, carga cinco tipos de modelos y ofrece chat de documentos en el dispositivo, con 49 valoraciones en la App Store de EE. UU. [Private LLM](/es/power-local-llm/private-llm-review) cuesta 5,99 € en pago único, tiene más de 140 modelos seleccionados y está en la App Store desde junio de 
+- ¿Es Noema de código abierto?
+- Solo en parte. NoemaAI publica una edición comunitaria del cliente Apple en [GitHub](https://github.com/noemaai-labs/noema) bajo Apache 2.0 y la describe como deliberadamente limitada: no es el código completo de la app de la App Store.
+- ¿Qué necesito para usar Noema?
+- Un iPhone o iPad con iOS o iPadOS 18 o posterior y al menos un chip A12 Bionic, un Mac con Apple Silicon y macOS 26 o posterior, o un Apple Vision Pro con visionOS 26 o posterior. También espacio libre para los modelos.
+- ¿Noema envía mis chats a un servicio en la nube?
+- Los modelos locales se ejecutan en tu dispositivo. Tu contenido solo llega a un servicio de IA de terceros si conectas uno, y la política de privacidad indica que Noema pide permiso antes. La búsqueda web envía consultas a buscadores.
+- Noema destaca por una razón verificable: carga modelos GGUF, MLX, ExecuTorch y Core ML y además usa los Foundation Models de Apple, mientras muchas rivales se quedan en un formato. Suma chat de documentos PDF y EPUB en el dispositivo, gratis y sin suscripción, y las versiones recientes añaden búsque
+- [Página de prensa de NoemaAI](https://noemaai.com/press) — empresa y fundador.
+- [Historial de cambios de Noema](https://noemaai.com/changelog) — fechas y notas de versión.
+- [Política de privacidad de Noema](https://noemaai.com/privacy) — funciones de red opcionales y permisos.
+- [Noema para Mac](https://noemaai.com/mac) y [requisitos de instalación](https://noemaai.com/docs/installation) — edición Direct y requisitos.
+- [Código comunitario de Noema en GitHub](https://github.com/noemaai-labs/noema) — licencia y alcance.
+- [Private LLM en la App Store](https://apps.apple.com/es/app/private-llm-local-ai-chat/id6448106860) y [precios de Enclave AI](https://enclaveai.app/pricing) — precios comparados.
+- O Noema, listado na App Store como "Noema: Local AI & Offline LLM" (desenvolvedor: [NoemaAI LLC](https://noemaai.com/ownership), fundada por Armin Stamate), é um aplicativo gratuito para iPhone, iPad, Mac (Apple Silicon) e Apple Vision Pro que roda modelos de linguagem de código aberto no dispositiv
+- ), sem assinatura e sem compras no aplicativo. A versão atual é a 4.4, a última atualização do app, de 16 de novembro de 2026. A App Store dos EUA mostra 4,4 de 5 com 49 avaliações. Diferente de muitos apps de IA local com um único formato, o Noema carrega modelos GGUF, MLX, ExecuTorch e Core ML e t
+- **Noema é um app gratuito para iOS, iPadOS, macOS e visionOS da [NoemaAI LLC](https://noemaai.com/ownership) que roda modelos abertos no dispositivo de cinco formas: GGUF, MLX, ExecuTorch, Core ML e os Foundation Models da Apple.** Ele é gratuito na [App Store](
+- ), sem assinatura nem compras, com chat de documentos PDF e EPUB no dispositivo. A App Store dos EUA mostra 4,4 de 5 com 49 avaliações, uma amostra pequena. Para um histórico público mais longo, compare com o [Private LLM](/pt/power-local-llm/private-llm-review) ou o [Enclave AI](/pt/power-local-llm
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Busca na web, projetos no Mac e sync
+- O Noema é um app gratuito para iPhone, iPad, Mac e Vision Pro da NoemaAI LLC que roda modelos de IA local em cinco formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo.
+- Desenvolvedor: [NoemaAI LLC](https://noemaai.com/ownership), fundada por Armin Stamate ([página de imprensa](https://noemaai.com/press)).
+- Avaliação: 4,4 de 5 com 49 avaliações na App Store dos EUA, ainda uma amostra pequena.
+- Versão 4.4, de 16 de novembro de 2026 (a última atualização do app). Há versões frequentes, então confira a atual na App Store.
+- Ele é desenvolvido pela [NoemaAI LLC](https://noemaai.com/ownership), fundada por Armin Stamate ([página de imprensa](https://noemaai.com/press)), que detém e opera o app e o site [noemaai.com](
+- ), segundo a página de titularidade do site. O app tem o ID 6751169935 na App Store. Esta análise confronta as declarações do desenvolvedor (chat local sem nuvem, sem conta para uso pessoal, sem coleta de dados) com o rótulo de privacidade da App Store e a política de privacidade.
+- O app é atualizado com frequência. As versões 4.0 a 4.4 saíram entre 21 de setembro e 16 de novembro de 2026; as notas da 4.4 citam downloads em partes retomáveis, "Update All" para modelos, LFM 3 no MLX e correções de travamentos. Isso indica manutenção ativa.
+- O modelo de linguagem integrado da Apple, disponível para apps a partir do iOS 26 em aparelhos com Apple Intelligence.
+- **O Noema importa PDFs e EPUBs, inclusive livros didáticos, e indexa os trechos no dispositivo para que um modelo carregado responda sobre esse documento.** Segundo o desenvolvedor, as respostas mostram os trechos de origem. É geração aumentada por recuperação (RAG) no dispositivo, sem banco vetoria
+- Ele também cria resumos, anotações e flashcards a partir do seu material; o desenvolvedor cita ainda Markdown, texto e gravações. Modelos com visão processam imagens.
+- Busca na web, projetos no Mac e sincronização
+- **O Noema já faz mais do que chat local.** Segundo o desenvolvedor, estes recursos fazem parte das versões atuais; a PromptQuorum não os testou.
+- **Busca na web e Deep Research.** O Noema Search responde com fontes verificáveis. As consultas saem do seu dispositivo e vão para buscadores.
+- **Projetos e agente no Mac.** Pasta, instruções e fontes em um projeto; o agente propõe edições e comandos que você aprova.
+- **Constellation.** Chats e projetos sincronizam pelo seu iCloud privado, e iPhone, iPad ou Vision Pro podem usar os modelos do seu Mac ligado.
+- **Edição Direct para Mac.** Download assinado e notarizado da [NoemaAI](https://noemaai.com/mac) com comandos de terminal, revisão Git e servidores MCP locais. Estava na 4.3 quando a versão da App Store era 4.4.
+- **Modelos próprios.** A NoemaAI publica o Noema 1.5 4B e 2B com pesos abertos (pós-treinados a partir do Qwen3.5); o desenvolvedor diz que isso não é código aberto.
+- **Teams.** A NoemaAI também descreve o Noema Teams para organizações; o site não mostra preço.
+- Exige iOS ou iPadOS 18 ou posterior; o chip mais antigo suportado, segundo o desenvolvedor, é o A12 Bionic.
+- Mac com Apple Silicon (M1 ou posterior) e macOS 26 ou posterior.
+- Listado na App Store; exige visionOS 26 ou posterior.
+- O app tem cerca de 489 MB na App Store; a interface está em inglês e mais dez idiomas (árabe, francês, alemão, híndi, japonês, coreano, romeno, chinês simplificado, espanhol, turco). A App Store indica classificação 13+.
+- O site do desenvolvedor descreve um "Off-grid Mode" que bloqueia o tráfego HTTP e HTTPS externo feito pelo Noema e afirma que o chat local não precisa de nuvem. Os recursos de rede são opcionais. A política de privacidade (atualizada em 2 de novembro de 2026) diz que o Noema pede permissão antes de 
+- **Off-grid Mode.** Segundo o desenvolvedor, bloqueia o tráfego HTTP e HTTPS externo feito pelo Noema, para quem quer ficar offline.
+- **API local e Constellation.** O desenvolvedor descreve uma API local para outros apps usarem os modelos do Noema no Mac, e o Constellation para usar os modelos do Mac no iPhone, iPad ou Vision Pro. A PromptQuorum não auditou nenhum dos dois.
+- Um app gratuito de uma empresa jovem tem histórico mais curto que um app pago de uma equipe mais consolidada.
+- Mais formatos podem significar mais casos extremos; notas recentes citam correções de travamentos, downloads e modelos.
+- Perguntas, resumos e flashcards; com um modelo local, o documento fica no seu dispositivo.
+- Essa média se baseia em 49 avaliações da App Store dos EUA, uma amostra pequena.
+- Pago, código fechado, biblioteca selecionada; na App Store desde junho de 2023
+- Grátis e de código aberto; só GGUF, sem chat de documentos anunciado
+- iPhone/iPad/Mac (iOS 27 ou posterior)
+- Uso local grátis; Pro US$ 9,99/mês
+- Modelos abertos para baixar; modelos na nuvem com Pro
+- Chat por voz e de documentos; acesso pago à nuvem opcional
+- Preço do Private LLM: App Store do Brasil, 13 de dezembro de 2026. Enclave Pro: preço em dólares segundo enclaveai.app. Recursos de apps de terceiros mudam com frequência.
+- **Pioneiros que aceitam um histórico de avaliações recente.** Quem aceita que a média de 4,4 se baseie em 49 avaliações e prefere um app atualizado com frequência a um mais antigo.
+- **Usuários de Android, Windows ou Linux.** O Noema não tem app oficial nessas plataformas. Escolha o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) (iPhone, iPad e Android) ou outra opção multiplataforma.
+- **Quem quer um longo histórico de avaliações.** Com 49 avaliações na App Store dos EUA, vale olhar também o [Private LLM](/pt/power-local-llm/private-llm-review), na App Store desde junho de 2023.
+- **Quem exige um app totalmente de código aberto.** A NoemaAI publica uma edição comunitária limitada sob Apache 2.0, não o código completo do app da App Store. O [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) usa licença MIT.
+- ), sem assinatura e sem compras no aplicativo listadas (ficha em 13 de dezembro de 2026). A página de download do desenvolvedor também oferece a edição Direct para Mac sem informar preço. Confirme o preço atual antes de baixar.
+- O Noema é desenvolvido pela NoemaAI LLC, fundada por seu CEO Armin Stamate segundo a [página de imprensa](https://noemaai.com/press). A empresa é dona do app e do site, segundo sua [página de titularidade](https://noemaai.com/ownership).
+- Quão confiável é a avaliação de 4,4 estrelas do Noema?
+- A média de 4,4 de 5 na App Store dos EUA se baseia em 49 avaliações, uma amostra pequena diante de apps com milhares. Trate como um sinal positivo inicial e confira o número atual na App Store.
+- O Noema é gratuito, carrega cinco tipos de modelos e tem chat de documentos no dispositivo, com 49 avaliações na App Store dos EUA. O [Private LLM](/pt/power-local-llm/private-llm-review) custa R$ 29,90 em compra única, tem mais de 140 modelos selecionados e está na App Store desde junho de 2023. Es
+- O Noema é de código aberto?
+- Só em parte. A NoemaAI publica uma edição comunitária do cliente Apple no [GitHub](https://github.com/noemaai-labs/noema) sob Apache 2.0 e a descreve como propositalmente limitada: não é o código completo do app da App Store.
+- Do que preciso para usar o Noema?
+- Um iPhone ou iPad com iOS ou iPadOS 18 ou posterior e pelo menos um chip A12 Bionic, um Mac com Apple Silicon e macOS 26 ou posterior, ou um Apple Vision Pro com visionOS 26 ou posterior. Também espaço livre para os modelos.
+- O Noema envia meus chats para um serviço na nuvem?
+- Os modelos locais rodam no seu dispositivo. Seu conteúdo só chega a um serviço de IA de terceiros se você conectar um, e a política de privacidade diz que o Noema pede permissão antes. A busca na web envia consultas a buscadores.
+- O Noema se destaca por um motivo verificável: carrega modelos GGUF, MLX, ExecuTorch e Core ML e ainda usa os Foundation Models da Apple, enquanto muitos concorrentes ficam em um formato. Ele soma chat de documentos PDF e EPUB no dispositivo, de graça e sem assinatura, e versões recentes trazem busca
+- [Página de imprensa da NoemaAI](https://noemaai.com/press) — empresa e fundador.
+- [Changelog do Noema](https://noemaai.com/changelog) — datas e notas de versão.
+- [Política de privacidade do Noema](https://noemaai.com/privacy) — recursos de rede opcionais e permissões.
+- [Noema para Mac](https://noemaai.com/mac) e [requisitos de instalação](https://noemaai.com/docs/installation) — edição Direct e requisitos.
+- [Código comunitário do Noema no GitHub](https://github.com/noemaai-labs/noema) — licença e escopo.
+- [Private LLM na App Store](https://apps.apple.com/br/app/private-llm-local-ai-chat/id6448106860) e [preços do Enclave AI](https://enclaveai.app/pricing) — preços comparados.
+- NoemaはApp Storeで「Noema: Local AI & Offline LLM」として掲載されているアプリです(開発元: [NoemaAI LLC](https://noemaai.com/ownership)、創業者はArmin Stamate氏)。iPhone、iPad、Mac(Apple Silicon)、Apple Vision Pro向けの無料アプリで、オープンソースの言語モデルを端末上で実行します。[Apple App Store](
+- )から無料でダウンロードでき、サブスクリプションもアプリ内課金もありません。最新版は4.4で、アプリの最終更新は2026年11月16日です。米国のApp Storeでは49件の評価で5点中4.4です。1形式だけに対応する多くのローカルAIアプリと違い、NoemaはGGUF、MLX、ExecuTorch、Core MLのモデルを読み込み、AppleのFoundation Modelsも利用します。PDFやEPUBを読み込んで端末上の索引に質問する文書チャットにも対応します。最近の版では出典付きのWeb検索、Macでのプロジェクト作業、Apple端末間の同期が追加されました。
+- **Noemaは[NoemaAI LLC](https://noemaai.com/ownership)の無料iOS・iPadOS・macOS・visionOSアプリで、GGUF、MLX、ExecuTorch、Core ML、Apple独自のFoundation Modelsという5つの方法でモデルを端末上で実行します。**[Apple App Store](
+- )で無料、サブスクリプションもアプリ内課金もなく、PDFとEPUBの文書チャットも端末上で使えます。米国のApp Storeでは49件の評価で5点中4.4で、サンプルは小さめです。より長い公開実績を重視するなら[Private LLM](/ja/power-local-llm/private-llm-review)や[Enclave AI](/ja/power-local-llm/enclave-ai-review)も比較してください。
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- NoemaはNoemaAI LLCのiPhone、iPad、Mac、Vision Pro向け無料アプリで、5つの形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)でローカルAIモデルを実行し、PDFとEPUBの端末上文書チャットも備えます。
+- 開発元: [NoemaAI LLC](https://noemaai.com/ownership)。創業者はArmin Stamate氏です([プレスページ](https://noemaai.com/press))。
+- 評価: 米国のApp Storeで49件の評価、5点中4.4。まだ小さなサンプルです。
+- バージョン4.4、2026年11月16日公開(アプリの最終更新)。更新が頻繁なため、現行版はApp Storeで確認してください。
+- 開発元はArmin Stamate氏が創業した[NoemaAI LLC](https://noemaai.com/ownership)([プレスページ](https://noemaai.com/press))で、アプリと[noemaai.com](
+- )サイトを所有・運営しています(サイトの所有者ページによる)。App Store IDは6751169935です。本レビューは開発者の説明(クラウドなしのローカルチャット、個人利用はアカウント不要、データ収集なし)を、App Storeのプライバシーラベルとプライバシーポリシーに照らして確認しています。
+- 更新は頻繁です。4.0から4.4までは2026年9月21日から11月16日の間に公開され、4.4のリリースノートには分割ダウンロードの再開、モデルの「Update All」、MLXでのLFM 3、クラッシュ修正が挙げられています。活発に保守されている様子がうかがえます。
+- Appleの端末内蔵言語モデル。Apple Intelligence対応端末のiOS 26以降でアプリから利用できます。
+- **NoemaはPDFやEPUB(教科書を含む)を読み込み、本文を端末上で索引化して、その文書についてモデルが回答できるようにします。**開発者によると、回答には出典の該当箇所が表示されます。クラウドのベクトルDBを使わず端末上で行うRAGです。
+- 資料から要約、ノート、フラッシュカードも作成できます。開発者はMarkdown、テキスト、録音も入力形式に挙げています。画像はビジョン対応モデルが扱います。
+- **Noemaはローカルチャット以外の機能も増えています。**開発者によると現行版の機能です。PromptQuorumはテストしていません。
+- **Web検索とDeep Research。**Noema Searchは確認できる出典付きで回答します。検索語は端末の外へ送られ、検索エンジンに渡されます。
+- **MacのプロジェクトとAgent。**フォルダ、指示、資料を1つのプロジェクトにまとめ、Agentが提案する編集やコマンドをユーザーが承認します。
+- **Constellation。**チャットとプロジェクトは自分のiCloudで同期し、iPhone、iPad、Vision Proから起動中のMacのモデルを使えます。
+- **Mac用Direct版。**[NoemaAI](https://noemaai.com/mac)から配布される署名・公証済みの版で、ターミナル実行、Gitレビュー、ローカルMCPサーバーに対応します。App Store版が4.4の時点で4.3でした。
+- **独自モデル。**NoemaAIはNoema 1.5 4Bと2B(Qwen3.5ベース)をオープンウェイトで公開しています。開発者は、オープンウェイトはオープンソースとは異なるとしています。
+- **Teams。**組織向けのNoema Teamsも案内されていますが、サイトに価格はありません。
+- iOSまたはiPadOS 18以降が必要。開発者によると対応する最も古いチップはA12 Bionicです。
+- Apple Silicon Mac(M1以降)とmacOS 26以降。
+- App Storeに掲載。visionOS 26以降が必要。
+- アプリのサイズはApp Storeで約489 MBです。表示言語は英語と他の10言語(アラビア語、フランス語、ドイツ語、ヒンディー語、日本語、韓国語、ルーマニア語、簡体字中国語、スペイン語、トルコ語)。App Storeの年齢区分は13+です。
+- 開発者のサイトは、Noema経由の外部HTTP/HTTPS通信を遮断する「Off-grid Mode」を説明し、ローカルチャットにクラウドは不要としています。ネットワーク機能は任意です。プライバシーポリシー(2026年11月2日更新)によると、第三者のAIサービス、Web検索、遠隔の文字起こしサーバーへ内容を初めて送る前に、Noemaは許可を求めます。
+- **Off-grid Mode。**開発者によると、Noema経由の外部HTTP/HTTPS通信を遮断します。オフラインで使いたい人向けです。
+- **ローカルAPIとConstellation。**開発者は、Mac上のNoemaのモデルを他のアプリから使うローカルAPIと、iPhone、iPad、Vision ProからMacのモデルを使うConstellationを説明しています。PromptQuorumはどちらも監査していません。
+- 若い会社の無料アプリは、定着したチームの有料アプリより実績が短くなります。
+- 形式が多いほど例外的な不具合も増え得ます。最近のリリースノートにはクラッシュ、ダウンロード、モデル関連の修正があります。
+- 質問、要約、カード作成が可能。ローカルモデルなら文書は端末内にとどまります。
+- 平均は米国App Storeの49件の評価に基づく小さなサンプルです。
+- 有料・非公開ソースの厳選ライブラリ。2023年6月からApp Storeで公開
+- 無料のオープンソース。GGUFのみで、文書チャットの記載はありません
+- iPhone/iPad/Mac(iOS 27以降)
+- ダウンロード式のオープンモデル。Proでクラウドモデル
+- 音声チャットと文書チャット。任意の有料クラウド利用
+- Private LLMの価格は日本のApple App Store(2026年12月13日)。Enclave Proはenclaveai.appの米ドル価格。他社アプリの機能は頻繁に変わります。
+- **評価履歴の浅さを許容できる早期利用者。**4.4の平均が49件の評価に基づくことを理解したうえで、実績の長さより頻繁な更新を重視する人。
+- **Android、Windows、Linuxの利用者。**Noemaはこれらに公式アプリがありません。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)(iPhone、iPad、Android)などを選んでください。
+- **長い評価実績を重視する人。**米国App Storeの評価は49件です。2023年6月から公開されている[Private LLM](/ja/power-local-llm/private-llm-review)も検討してください。
+- **完全なオープンソースを求める人。**NoemaAIが公開するのはApache 2.0の限定的なコミュニティ版ソースで、App Store版の全コードではありません。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)はMITライセンスです。
+- )です。サブスクリプションもアプリ内課金も掲載されていません(2026年12月13日時点の掲載内容)。開発者のダウンロードページではMac用Direct版も価格表示なしで提供されています。ダウンロード前に最新の価格を確認してください。
+- Noemaを開発するのはNoemaAI LLCで、[プレスページ](https://noemaai.com/press)によるとCEOのArmin Stamate氏が創業しました。アプリとサイトは同社が所有しています([所有者ページ](https://noemaai.com/ownership))。
+- Noemaの4.4の評価はどの程度信頼できますか?
+- 米国App Storeの5点中4.4は49件の評価に基づくもので、数千件あるアプリと比べると小さなサンプルです。初期の好材料と捉え、現在の件数をApp Storeで確認してください。
+- Noemaは無料で5種類のモデルに対応し、端末上の文書チャットを備え、米国App Storeの評価は49件です。[Private LLM](/ja/power-local-llm/private-llm-review)は¥800の買い切りで140以上の厳選モデルを持ち、2023年6月からApp Storeで公開されています。無料で形式の柔軟性を求めるならNoema、より定着した厳選型を求めるならPrivate LLMです。
+- 一部のみです。NoemaAIはAppleクライアントのコミュニティ版ソースを[GitHub](https://github.com/noemaai-labs/noema)でApache 2.0として公開していますが、意図的に限定した内容で、App Store版の全コードではないと説明しています。
+- iOS/iPadOS 18以降でA12 Bionic以上のiPhoneかiPad、macOS 26以降のApple Silicon Mac、またはvisionOS 26以降のApple Vision Proです。モデル用の空き容量も必要です。
+- ローカルモデルは端末上で動きます。第三者のAIサービスに内容が届くのは自分で接続した場合だけで、プライバシーポリシーによると事前に許可を求めます。Web検索では検索語が検索エンジンに送られます。
+- Noemaの確認できる特長は、GGUF、MLX、ExecuTorch、Core MLのモデルを読み込み、AppleのFoundation Modelsも使える点です。多くの競合は1形式に絞っています。端末上のPDF・EPUB文書チャットも無料でサブスクリプションなしに使え、最近の版ではWeb検索、Macのプロジェクト機能、同期が加わりました。注意点は評価件数の少なさです。米国の49件で4.4は好調な初期シグナルですが、[Private LLM](/ja/power-local-llm/private-llm-review)のような定着したアプリの実績とは異なります。無料で形式の柔軟性と文書チャ
+- [NoemaAIのプレスページ](https://noemaai.com/press) — 会社と創業者。
+- [Noemaの更新履歴](https://noemaai.com/changelog) — 公開日とリリースノート。
+- [Noemaのプライバシーポリシー](https://noemaai.com/privacy) — 任意のネットワーク機能と許可。
+- [Noema for Mac](https://noemaai.com/mac)と[インストール要件](https://noemaai.com/docs/installation) — Direct版とシステム要件。
+- [GitHubのNoemaコミュニティ版ソース](https://github.com/noemaai-labs/noema) — ライセンスと範囲。
+- [App StoreのPrivate LLM](https://apps.apple.com/jp/app/private-llm-local-ai-chat/id6448106860)と[Enclave AIの料金](https://enclaveai.app/pricing) — 比較価格。
+- Noema 在 App Store 上的名称是 "Noema: Local AI & Offline LLM"(开发者:[NoemaAI LLC](https://noemaai.com/ownership),创始人为 Armin Stamate),是一款面向 iPhone、iPad、Mac(Apple Silicon)和 Apple Vision Pro 的免费应用,可在设备端运行开源语言模型。可在 [Apple App Store](
+- ) 免费下载,无订阅,无应用内购买。当前版本为 4.4,应用最近一次更新是 2026 年 11 月 16 日。美国区 App Store 显示 49 条评价,评分 4.4(满分 5)。与许多只支持单一格式的本地 AI 应用不同,Noema 可加载 GGUF、MLX、ExecuTorch 和 Core ML 模型,并可使用 Apple 的 Foundation Models。它还支持文档聊天:导入 PDF 和 EPUB,针对设备端索引的段落提问。近期版本加入了带来源的网页搜索、Mac 项目功能和 Apple 设备间同步。
+- **Noema 是 [NoemaAI LLC](https://noemaai.com/ownership) 推出的免费 iOS、iPadOS、macOS 和 visionOS 应用,以五种方式在设备端运行开源模型:GGUF、MLX、ExecuTorch、Core ML 以及 Apple 自家的 Foundation Models。**它在 [Apple App Store](
+- ) 上免费,无订阅和应用内购买,并支持 PDF 和 EPUB 的设备端文档聊天。美国区 App Store 显示 49 条评价、4.4 分,样本较小。看重更长公开记录的读者,也可以比较 [Private LLM](/zh/power-local-llm/private-llm-review) 或 [Enclave AI](/zh/power-local-llm/enclave-ai-review)。
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Noema 是 NoemaAI LLC 推出的免费 iPhone、iPad、Mac 和 Vision Pro 应用,以五种格式(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)运行本地 AI 模型,并支持 PDF 和 EPUB 的设备端文档聊天。
+- 开发者:[NoemaAI LLC](https://noemaai.com/ownership),由 Armin Stamate 创立([媒体资料页](https://noemaai.com/press))。
+- 评分:美国区 App Store 49 条评价,4.4 分(满分 5),样本仍然较小。
+- 版本 4.4,发布于 2026 年 11 月 16 日(应用最近一次更新)。更新频繁,请在 App Store 查看当前版本。
+- 应用由 Armin Stamate 创立的 [NoemaAI LLC](https://noemaai.com/ownership) 开发([媒体资料页](https://noemaai.com/press)),该公司拥有并运营应用和 [noemaai.com](
+- ) 网站(见网站的所有权页面)。应用的 App Store ID 为 6751169935。本评测将开发者的说法(本地聊天无需云端、个人使用无需账户、不收集数据)与 App Store 隐私标签和隐私政策进行对照。
+- 应用更新频繁。4.0 至 4.4 版本发布于 2026 年 9 月 21 日至 11 月 16 日之间;4.4 的更新说明列出分段下载可续传、模型"Update All"、MLX 上的 LFM 3 和崩溃修复。这说明应用在持续维护。
+- Apple 内置的设备端语言模型,在支持 Apple Intelligence 的设备上自 iOS 26 起供应用调用。
+- **Noema 可导入 PDF 和 EPUB(包括教科书),在设备端为段落建立索引,让已加载的模型回答与该文档有关的问题。**开发者称回答会附带来源段落。这是在设备上运行的检索增强生成(RAG),不依赖云端向量数据库。
+- 应用还能根据你的资料生成摘要、笔记和抽认卡;开发者还列出 Markdown、文本和录音作为输入。视觉模型可处理图片。
+- **Noema 如今不只是本地聊天。**开发者称以下功能属于当前版本;PromptQuorum 未做测试。
+- **网页搜索与 Deep Research。**Noema Search 给出可核查来源的回答。搜索词会离开你的设备并交给搜索引擎。
+- **Mac 上的项目与 Agent。**文件夹、指令和资料集中在一个项目中;Agent 提出的修改和命令由你批准。
+- **Constellation。**聊天和项目通过你的私人 iCloud 同步,iPhone、iPad 或 Vision Pro 可使用处于唤醒状态的 Mac 上的模型。
+- **Mac Direct 版。**从 [NoemaAI](https://noemaai.com/mac) 下载的签名并公证版本,增加终端命令、Git 审查和本地 MCP 服务器。App Store 版为 4.4 时它为 4.3。
+- **自研模型。**NoemaAI 以开放权重发布 Noema 1.5 4B 和 2B(基于 Qwen3.5 后训练);开发者说明开放权重不等于开源。
+- **Teams。**NoemaAI 还介绍了面向组织的 Noema Teams;网站未标价。
+- 需要 iOS 或 iPadOS 18 及以上;开发者称最早支持的芯片为 A12 Bionic。
+- 搭载 Apple Silicon(M1 及以上)、运行 macOS 26 及以上的 Mac。
+- App Store 已列出;需要 visionOS 26 及以上。
+- 应用在 App Store 上约 489 MB,界面支持英语及另外十种语言(阿拉伯语、法语、德语、印地语、日语、韩语、罗马尼亚语、简体中文、西班牙语、土耳其语)。App Store 年龄分级为 13+。
+- 开发者网站介绍了阻止经由 Noema 的外部 HTTP/HTTPS 流量的"Off-grid Mode",并称本地聊天无需云端。联网功能均为可选。隐私政策(2026 年 11 月 2 日更新)称,首次把你的内容发送给第三方 AI 服务、网页搜索或远程转写服务器之前,Noema 会请求许可。
+- **Off-grid Mode。**开发者称它会阻止经由 Noema 的外部 HTTP/HTTPS 流量,适合想保持离线的用户。
+- **本地 API 和 Constellation。**开发者介绍了让其他应用调用 Mac 上 Noema 模型的本地 API,以及从 iPhone、iPad 或 Vision Pro 使用 Mac 模型的 Constellation。PromptQuorum 未对二者做过审计。
+- 年轻公司的免费应用,记录比成熟团队的付费应用更短。
+- 格式越多,边缘问题可能越多;近期更新说明列出了崩溃、下载和模型方面的修复。
+- 可提问、摘要、制作抽认卡;使用本地模型时,文档保留在设备上。
+- 该均分基于美国区 App Store 的 49 条评价,样本较小。
+- 付费闭源,精选模型库;自 2023 年 6 月起在 App Store 上架
+- iPhone/iPad/Mac(iOS 27 及以上)
+- Private LLM 价格:Apple App Store(美国区),2026 年 12 月 13 日。Enclave Pro 价格见 enclaveai.app(美元)。第三方应用功能经常变化。
+- **能接受评价历史较短的早期用户。**理解 4.4 分基于 49 条评价,并且更看重频繁更新而非长期记录的读者。
+- **Android、Windows 或 Linux 用户。**Noema 在这些平台没有官方应用。可选择 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)(支持 iPhone、iPad 和 Android)或其他跨平台方案。
+- **看重长期评价记录的读者。**美国区 App Store 仅 49 条评价,也可考虑自 2023 年 6 月起上架的 [Private LLM](/zh/power-local-llm/private-llm-review)。
+- **要求完全开源的读者。**NoemaAI 仅以 Apache 2.0 发布了范围有限的社区版源码,并非 App Store 应用的完整代码。[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 采用 MIT 许可。
+- Noema [在 Apple App Store 免费提供](
+- ),未列出订阅或应用内购买(以 2026 年 12 月 13 日的商店页面为准)。开发者下载页还提供 Mac Direct 版,未标注价格。下载前请确认当前价格。
+- Noema 由 NoemaAI LLC 开发;据其[媒体资料页](https://noemaai.com/press),公司由首席执行官 Armin Stamate 创立。据[所有权页面](https://noemaai.com/ownership),应用和网站归该公司所有。
+- 美国区 App Store 的 4.4 分基于 49 条评价,与拥有数千条评价的应用相比样本很小。可视为早期的积极信号,请在 App Store 查看当前数量。
+- Noema 免费,支持五类模型并提供设备端文档聊天,美国区 App Store 有 49 条评价。[Private LLM](/zh/power-local-llm/private-llm-review) 为 $4.99 一次性购买,精选 140 多个模型,自 2023 年 6 月起上架。想免费获得多格式灵活性选 Noema;想要更成熟的精选应用选 Private LLM。
+- 仅部分开源。NoemaAI 在 [GitHub](https://github.com/noemaai-labs/noema) 以 Apache 2.0 发布 Apple 客户端的社区版源码,并说明其范围是刻意限定的,并非 App Store 应用的完整代码。
+- 运行 iOS/iPadOS 18 及以上且至少为 A12 Bionic 的 iPhone 或 iPad、运行 macOS 26 及以上的 Apple Silicon Mac,或运行 visionOS 26 及以上的 Apple Vision Pro,并需要存放模型的空闲空间。
+- 本地模型在设备上运行。只有你自己连接第三方 AI 服务时内容才会到达它,隐私政策称 Noema 会事先请求许可。网页搜索会把搜索词发送给搜索引擎。
+- Noema 的可核实优势在于:可加载 GGUF、MLX、ExecuTorch 和 Core ML 模型,还能使用 Apple 的 Foundation Models,而许多竞品只支持一种格式。它还免费提供 PDF 和 EPUB 的设备端文档聊天,无需订阅;近期版本加入了网页搜索、Mac 项目功能和同步。需要注意评价基数小:美国区 49 条评价的 4.4 分是积极的早期信号,但不同于 [Private LLM](/zh/power-local-llm/private-llm-review) 这类成熟应用的记录。想免费获得多格式灵活性和文档聊天可以一试;更看重历史记录则先试 Private LLM
+- [NoemaAI 媒体资料页](https://noemaai.com/press) — 公司与创始人。
+- [Noema 更新日志](https://noemaai.com/changelog) — 发布日期和版本说明。
+- [Noema 隐私政策](https://noemaai.com/privacy) — 可选联网功能和授权。
+- [Noema for Mac](https://noemaai.com/mac) 和[安装要求](https://noemaai.com/docs/installation) — Direct 版与系统要求。
+- [GitHub 上的 Noema 社区版源码](https://github.com/noemaai-labs/noema) — 许可和范围。
+- [App Store 上的 Private LLM](https://apps.apple.com/us/app/private-llm-local-ai-chat/id6448106860) 和 [Enclave AI 价格](https://enclaveai.app/pricing) — 比较价格。
+- Noema، المُدرج في متجر التطبيقات باسم "Noema: Local AI & Offline LLM" (المطوّر: [NoemaAI LLC](https://noemaai.com/ownership)، ومؤسسها Armin Stamate)، تطبيق مجاني لأجهزة iPhone وiPad وMac (Apple Silicon) وApple Vision Pro يشغّل نماذج لغوية مفتوحة المصدر على الجهاز. يمكن تنزيله مجانًا من [متجر تطبيقات
+- )، دون اشتراك أو مشتريات داخل التطبيق. الإصدار الحالي هو 4.4، وآخر تحديث للتطبيق في 16 نوفمبر 2026. يعرض المتجر الأمريكي تقييم 4.4 من 5 من 49 تقييمًا. وبخلاف كثير من تطبيقات الذكاء الاصطناعي المحلي ذات الصيغة الواحدة، يحمّل Noema نماذج GGUF وMLX وExecuTorch وCore ML ويستخدم أيضًا نماذج Apple Foundat
+- **Noema تطبيق مجاني لأنظمة iOS وiPadOS وmacOS وvisionOS من [NoemaAI LLC](https://noemaai.com/ownership) يشغّل النماذج المفتوحة على الجهاز بخمس طرق: GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation.** وهو مجاني على [متجر التطبيقات](
+- )، دون اشتراك أو مشتريات، مع محادثة ملفات PDF وEPUB على الجهاز. يعرض المتجر الأمريكي 4.4 من 5 من 49 تقييمًا، وهي عينة صغيرة. ولمن يريد تاريخًا عامًا أطول، قارنه بـ [Private LLM](/ar/power-local-llm/private-llm-review) أو [Enclave AI](/ar/power-local-llm/enclave-ai-review).
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- البحث في الويب ومشاريع Mac والمزامنة
+- Noema تطبيق مجاني لـ iPhone وiPad وMac وVision Pro من NoemaAI LLC يشغّل نماذج ذكاء اصطناعي محلية بخمس صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز.
+- المطوّر: [NoemaAI LLC](https://noemaai.com/ownership)، ومؤسسها Armin Stamate ([صفحة الصحافة](https://noemaai.com/press)).
+- التقييم: 4.4 من 5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة لا تزال صغيرة.
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026 (آخر تحديث للتطبيق). الإصدارات متكررة، فتحقق من الإصدار الحالي في متجر التطبيقات.
+- تطوّره [NoemaAI LLC](https://noemaai.com/ownership) التي أسسها Armin Stamate ([صفحة الصحافة](https://noemaai.com/press))، وهي تملك وتشغّل التطبيق وموقع [noemaai.com](
+- ) وفقًا لصفحة الملكية في الموقع. معرّف التطبيق في المتجر 6751169935. تقارن هذه المراجعة ادعاءات المطوّر (محادثة محلية دون سحابة، لا حساب للاستخدام الشخصي، لا جمع بيانات) بملصق الخصوصية في المتجر وبسياسة الخصوصية.
+- يُحدَّث التطبيق كثيرًا. صدرت الإصدارات من 4.0 إلى 4.4 بين 21 سبتمبر و16 نوفمبر 2026، وتذكر ملاحظات 4.4 تنزيلات مجزأة قابلة للاستئناف، و"Update All" للنماذج، وLFM 3 على MLX، وإصلاح أعطال. وهذا يشير إلى صيانة نشطة.
+- نموذج Apple اللغوي المدمج على الجهاز، متاح للتطبيقات ابتداءً من iOS 26 على أجهزة Apple Intelligence.
+- **يستورد Noema ملفات PDF وEPUB، بما فيها الكتب الدراسية، ويفهرس فقراتها على الجهاز ليجيب النموذج المحمّل عن أسئلة حول ذلك المستند.** يقول المطوّر إن الإجابات تعرض الفقرات المصدرية. إنه توليد معزز بالاسترجاع (RAG) على الجهاز دون قاعدة بيانات متجهات سحابية.
+- ينشئ التطبيق أيضًا ملخصات وملاحظات وبطاقات مراجعة من موادك، ويذكر المطوّر كذلك Markdown والنصوص والتسجيلات. وتعالج نماذج الرؤية الصور.
+- البحث في الويب ومشاريع Mac والمزامنة
+- **أصبح Noema يقدم أكثر من المحادثة المحلية.** بحسب المطوّر هذه ميزات الإصدارات الحالية؛ ولم تختبرها PromptQuorum.
+- **البحث في الويب وDeep Research.** يقدم Noema Search إجابات بمصادر يمكن التحقق منها. تغادر استعلامات البحث جهازك وتُمرَّر إلى محركات البحث.
+- **المشاريع والوكيل على Mac.** مجلد وتعليمات ومصادر في مشروع واحد؛ يقترح الوكيل تعديلات وأوامر توافق عليها أنت.
+- **Constellation.** تتزامن المحادثات والمشاريع عبر iCloud الخاص بك، ويمكن لـ iPhone أو iPad أو Vision Pro استخدام نماذج جهاز Mac المستيقظ.
+- **نسخة Direct لـ Mac.** تنزيل موقّع وموثّق من [NoemaAI](https://noemaai.com/mac) يضيف أوامر الطرفية ومراجعة Git وخوادم MCP المحلية. كانت بالإصدار 4.3 حين كانت نسخة المتجر 4.4.
+- **نماذج خاصة.** تنشر NoemaAI نموذجي Noema 1.5 4B و2B بأوزان مفتوحة (مدرّبين لاحقًا على Qwen3.5)؛ ويقول المطوّر إن الأوزان المفتوحة ليست مصدرًا مفتوحًا.
+- **Teams.** تعرض NoemaAI أيضًا Noema Teams للمؤسسات؛ ولا يذكر الموقع سعرًا.
+- يتطلب iOS أو iPadOS 18 أو أحدث؛ وأقدم شريحة مدعومة بحسب المطوّر هي A12 Bionic.
+- جهاز Mac بمعالج Apple Silicon (M1 أو أحدث) ونظام macOS 26 أو أحدث.
+- مُدرج في المتجر؛ يتطلب visionOS 26 أو أحدث.
+- حجم التطبيق نحو 489 MB في المتجر، وواجهته بالإنجليزية وعشر لغات أخرى (العربية والفرنسية والألمانية والهندية واليابانية والكورية والرومانية والصينية المبسطة والإسبانية والتركية). وتصنيفه العمري 13+.
+- يصف موقع المطوّر وضع "Off-grid Mode" الذي يحجب حركة HTTP وHTTPS الخارجية عبر Noema، ويقول إن المحادثة المحلية لا تحتاج إلى السحابة. ميزات الشبكة اختيارية. وتنص سياسة الخصوصية (المحدّثة في 2 نوفمبر 2026) على أن Noema يطلب الإذن قبل إرسال محتواك لأول مرة إلى خدمة ذكاء اصطناعي تابعة لطرف ثالث أو بحث وي
+- **Off-grid Mode.** بحسب المطوّر، يحجب حركة HTTP وHTTPS الخارجية عبر Noema لمن يريد البقاء دون اتصال.
+- **واجهة محلية وConstellation.** يصف المطوّر واجهة برمجية محلية تتيح لتطبيقات أخرى استخدام نماذج Noema على Mac، وConstellation لاستخدام نماذج Mac من iPhone أو iPad أو Vision Pro. لم تدقق PromptQuorum أيًّا منهما.
+- التطبيق المجاني من شركة حديثة سجله أقصر من تطبيق مدفوع من فريق أكثر رسوخًا.
+- تعدد الصيغ قد يعني حالات استثنائية أكثر؛ تذكر ملاحظات الإصدارات الأخيرة إصلاحات للأعطال والتنزيلات والنماذج.
+- أسئلة وملخصات وبطاقات؛ ومع نموذج محلي يبقى المستند على جهازك.
+- يستند المتوسط إلى 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- مدفوع ومغلق المصدر بمكتبة منتقاة؛ على المتجر منذ يونيو 2023
+- مجاني ومفتوح المصدر؛ GGUF فقط، ولا تُذكر محادثة المستندات
+- iPhone/iPad/Mac (iOS 27 أو أحدث)
+- الاستخدام المحلي مجاني؛ Pro بسعر $9.99 شهريًا
+- نماذج مفتوحة للتنزيل؛ نماذج سحابية مع Pro
+- محادثة صوتية ومحادثة مستندات؛ وصول سحابي مدفوع اختياري
+- سعر Private LLM: متجر Apple الأمريكي، 13 ديسمبر 2026. سعر Enclave Pro بالدولار من enclaveai.app. تتغير ميزات تطبيقات الجهات الخارجية كثيرًا.
+- **المبكرون الذين يقبلون تاريخ تقييمات حديثًا.** من يدرك أن متوسط 4.4 يستند إلى 49 تقييمًا ويفضّل تطبيقًا يُحدَّث كثيرًا على تطبيق أقدم.
+- **مستخدمو Android أو Windows أو Linux.** لا يوجد تطبيق رسمي لـ Noema على هذه المنصات. اختر [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) (iPhone وiPad وAndroid) أو خيارًا آخر متعدد المنصات.
+- **من يريد تاريخ تقييمات طويلًا.** مع 49 تقييمًا على المتجر الأمريكي، انظر أيضًا إلى [Private LLM](/ar/power-local-llm/private-llm-review) المتاح على المتجر منذ يونيو 2023.
+- **من يشترط تطبيقًا مفتوح المصدر بالكامل.** تنشر NoemaAI نسخة مجتمعية محدودة من المصدر بترخيص Apache 2.0، وليس كامل شفرة تطبيق المتجر. أما [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) فبترخيص MIT.
+- )، دون اشتراك أو مشتريات داخل التطبيق مذكورة (بحسب صفحة المتجر في 13 ديسمبر 2026). وتتيح صفحة التنزيل لدى المطوّر أيضًا نسخة Direct لـ Mac دون ذكر سعر. تأكد من السعر الحالي قبل التنزيل.
+- تطوّر Noema شركة NoemaAI LLC التي أسسها رئيسها التنفيذي Armin Stamate بحسب [صفحة الصحافة](https://noemaai.com/press)، وهي تملك التطبيق والموقع بحسب [صفحة الملكية](https://noemaai.com/ownership).
+- ما مدى موثوقية تقييم Noema البالغ 4.4 نجوم؟
+- يستند متوسط 4.4 من 5 على المتجر الأمريكي إلى 49 تقييمًا، وهي عينة صغيرة مقارنة بتطبيقات لديها آلاف التقييمات. اعتبره إشارة إيجابية مبكرة وتحقق من العدد الحالي في المتجر.
+- Noema مجاني، ويحمّل خمسة أنواع من النماذج ويوفر محادثة المستندات على الجهاز، وله 49 تقييمًا على المتجر الأمريكي. أما [Private LLM](/ar/power-local-llm/private-llm-review) فثمنه $4.99 لمرة واحدة، ويضم أكثر من 140 نموذجًا منتقى، ومتاح على المتجر منذ يونيو 2023. اختر Noema لمرونة الصيغ دون تكلفة، وPriv
+- جزئيًا فقط. تنشر NoemaAI نسخة مجتمعية من مصدر عميل Apple على [GitHub](https://github.com/noemaai-labs/noema) بترخيص Apache 2.0، وتقول إنها محدودة عمدًا وليست كامل شفرة تطبيق المتجر.
+- ما الذي أحتاجه لتشغيل Noema؟
+- هاتف iPhone أو جهاز iPad بنظام iOS أو iPadOS 18 أو أحدث وشريحة A12 Bionic على الأقل، أو Mac بمعالج Apple Silicon ونظام macOS 26 أو أحدث، أو Apple Vision Pro بنظام visionOS 26 أو أحدث، مع مساحة خالية للنماذج.
+- هل يرسل Noema محادثاتي إلى خدمة سحابية؟
+- تعمل النماذج المحلية على جهازك. ولا يصل محتواك إلى خدمة ذكاء اصطناعي تابعة لطرف ثالث إلا إذا ربطتها أنت، وتنص سياسة الخصوصية على طلب الإذن أولًا. أما البحث في الويب فيرسل استعلامات إلى محركات البحث.
+- يتميز Noema بسبب يمكن التحقق منه: يحمّل نماذج GGUF وMLX وExecuTorch وCore ML ويستخدم أيضًا نماذج Apple Foundation، بينما يكتفي كثير من المنافسين بصيغة واحدة. ويضيف محادثة ملفات PDF وEPUB على الجهاز مجانًا ودون اشتراك، وتضيف الإصدارات الأخيرة البحث في الويب ومشاريع Mac والمزامنة. التحفظ هو قلة التقيي
+- [صفحة الصحافة لـ NoemaAI](https://noemaai.com/press) — الشركة والمؤسس.
+- [سجل تغييرات Noema](https://noemaai.com/changelog) — تواريخ الإصدارات وملاحظاتها.
+- [سياسة خصوصية Noema](https://noemaai.com/privacy) — ميزات الشبكة الاختيارية والأذونات.
+- [Noema لـ Mac](https://noemaai.com/mac) و[متطلبات التثبيت](https://noemaai.com/docs/installation) — نسخة Direct ومتطلبات النظام.
+- [المصدر المجتمعي لـ Noema على GitHub](https://github.com/noemaai-labs/noema) — الترخيص والنطاق.
+- [Private LLM على متجر التطبيقات](https://apps.apple.com/us/app/private-llm-local-ai-chat/id6448106860) و[أسعار Enclave AI](https://enclaveai.app/pricing) — أسعار المقارنة.
+- Noema는 App Store에 "Noema: Local AI & Offline LLM"으로 등록된 앱입니다(개발사: [NoemaAI LLC](https://noemaai.com/ownership), 창업자 Armin Stamate). iPhone, iPad, Mac(Apple Silicon), Apple Vision Pro용 무료 앱으로, 오픈소스 언어 모델을 기기에서 실행합니다. [Apple App Store](
+- )에서 무료로 내려받을 수 있으며 구독과 인앱 구매가 없습니다. 현재 버전은 4.4이며, 앱의 마지막 업데이트는 2026년 11월 16일입니다. 미국 App Store에는 평가 49개, 5점 만점에 4.4점으로 표시됩니다. 한 가지 형식만 지원하는 많은 로컬 AI 앱과 달리 Noema는 GGUF, MLX, ExecuTorch, Core ML 모델을 불러오고 Apple Foundation Models도 사용합니다. PDF와 EPUB를 가져와 기기에서 색인한 문단에 질문하는 문서 채팅도 지원합니다. 최근 버전에는 출처가 있는 웹 검색,
+- **Noema는 [NoemaAI LLC](https://noemaai.com/ownership)의 무료 iOS, iPadOS, macOS, visionOS 앱으로, GGUF, MLX, ExecuTorch, Core ML, Apple 자체 Foundation Models의 다섯 가지 방식으로 모델을 기기에서 실행합니다.** [Apple App Store](
+- )에서 무료이고 구독이나 인앱 구매가 없으며, PDF와 EPUB 문서 채팅도 기기에서 가능합니다. 미국 App Store에는 평가 49개, 4.4점으로 표본이 작습니다. 더 긴 공개 이력을 원하면 [Private LLM](/ko/power-local-llm/private-llm-review)이나 [Enclave AI](/ko/power-local-llm/enclave-ai-review)도 비교해 보십시오.
+- Yes, if you want a free, actively maintained app that loads models in multiple formats (GGUF, MLX, ExecuTorch, Core ML, and Apple Foundation Models) and adds on-device document chat for PDFs and EPUBs. Its 4.4-star rating rests on 49 US App Store ratings, so treat it as an early signal; apps like Pr
+- iPhone and iPad (iOS/iPadOS 18 or later), Apple Silicon Mac (macOS 26 or later), and Apple Vision Pro (visionOS 26 or later).
+- Version 4.4, released November 16, 2026; check the App Store for the current version.
+- 4.4/5 from 49 ratings on the US App Store, a small sample.
+- Ja, wenn Sie eine kostenlose, aktiv gepflegte App wollen, die Modelle in mehreren Formaten lädt (GGUF, MLX, ExecuTorch, Core ML und Apple Foundation Models) und Dokument-Chat auf dem Gerät für PDFs und EPUBs bietet. Die 4,4 Sterne beruhen auf 49 Bewertungen im US-App-Store, also ein frühes Signal; A
+- iPhone und iPad (ab iOS/iPadOS 18), Mac mit Apple Silicon (ab macOS 26) und Apple Vision Pro (ab visionOS 26).
+- Version 4.4 vom 16. November 2026; aktuelle Version im App Store prüfen.
+- 4,4/5 aus 49 Bewertungen im US-App-Store, eine kleine Stichprobe.
+- Oui, si vous voulez une application gratuite et activement maintenue qui charge des modèles dans plusieurs formats (GGUF, MLX, ExecuTorch, Core ML et Apple Foundation Models) avec chat de documents PDF et EPUB sur l\'appareil. La note de 4,4 repose sur 49 avis de l\'App Store américain : un signal p
+- iPhone et iPad (iOS/iPadOS 18 ou plus), Mac Apple Silicon (macOS 26 ou plus) et Apple Vision Pro (visionOS 26 ou plus).
+- Version 4.4 du 16 novembre 2026 ; vérifiez la version actuelle sur l\'App Store.
+- 4,4/5 pour 49 avis sur l\'App Store américain, un échantillon restreint.
+- Sí, si buscas una app gratuita y mantenida activamente que carga modelos en varios formatos (GGUF, MLX, ExecuTorch, Core ML y Apple Foundation Models) con chat de documentos PDF y EPUB en el dispositivo. La nota de 4.4 se basa en 49 valoraciones de la App Store de EE. UU., una señal temprana; Privat
+- iPhone y iPad (iOS/iPadOS 18 o posterior), Mac con Apple Silicon (macOS 26 o posterior) y Apple Vision Pro (visionOS 26 o posterior).
+- Versión 4.4, del 16 de noviembre de 2026; comprueba la versión actual en la App Store.
+- 4.4/5 con 49 valoraciones en la App Store de EE. UU., una muestra pequeña.
+- Sim, se você quer um app gratuito e mantido ativamente que carrega modelos em vários formatos (GGUF, MLX, ExecuTorch, Core ML e Apple Foundation Models) com chat de documentos PDF e EPUB no dispositivo. A nota 4,4 se baseia em 49 avaliações da App Store dos EUA, um sinal inicial; Private LLM e Encla
+- iPhone e iPad (iOS/iPadOS 18 ou posterior), Mac com Apple Silicon (macOS 26 ou posterior) e Apple Vision Pro (visionOS 26 ou posterior).
+- Versão 4.4, de 16 de novembro de 2026; confira a versão atual na App Store.
+- 4,4/5 com 49 avaliações na App Store dos EUA, uma amostra pequena.
+- 複数の形式(GGUF、MLX、ExecuTorch、Core ML、Apple Foundation Models)を読み込めて、端末上でPDFやEPUBの文書チャットができる、無料で活発に保守されるアプリを探すならおすすめです。4.4の評価は米国App Storeの49件に基づく初期のシグナルで、Private LLMやEnclave AIのほうが公開実績は長いです。
+- iPhoneとiPad(iOS/iPadOS 18以降)、Apple Silicon Mac(macOS 26以降)、Apple Vision Pro(visionOS 26以降)。
+- バージョン4.4、2026年11月16日公開。現行版はApp Storeで確認してください。
+- 米国App Storeで49件、5点中4.4。小さなサンプルです。
+- 如果你想要一款免费、持续维护、可加载多种格式模型(GGUF、MLX、ExecuTorch、Core ML 和 Apple Foundation Models)并支持 PDF、EPUB 设备端文档聊天的应用,答案是肯定的。4.4 分来自美国区 App Store 的 49 条评价,属早期信号;Private LLM 和 Enclave AI 的公开历史更长。
+- iPhone 和 iPad(iOS/iPadOS 18 及以上)、Apple Silicon Mac(macOS 26 及以上)和 Apple Vision Pro(visionOS 26 及以上)。
+- 版本 4.4,发布于 2026 年 11 月 16 日;请在 App Store 查看当前版本。
+- 美国区 App Store 49 条评价,4.4/5,样本较小。
+- نعم، إذا أردت تطبيقًا مجانيًا تتم صيانته بنشاط يحمّل النماذج بعدة صيغ (GGUF وMLX وExecuTorch وCore ML ونماذج Apple Foundation) مع محادثة ملفات PDF وEPUB على الجهاز. يستند تقييم 4.4 إلى 49 تقييمًا على المتجر الأمريكي فهو إشارة مبكرة؛ ولـ Private LLM وEnclave AI تاريخ عام أطول.
+- iPhone وiPad (iOS/iPadOS 18 أو أحدث)، وMac بمعالج Apple Silicon (macOS 26 أو أحدث)، وApple Vision Pro (visionOS 26 أو أحدث).
+- الإصدار 4.4 بتاريخ 16 نوفمبر 2026؛ تحقق من الإصدار الحالي في المتجر.
+- 4.4/5 من 49 تقييمًا على المتجر الأمريكي، وهي عينة صغيرة.
+- 여러 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 모델을 불러오고 PDF와 EPUB 문서 채팅을 기기에서 지원하는, 활발히 관리되는 무료 앱을 원한다면 그렇습니다. 4.4점은 미국 App Store 평가 49개에 근거한 초기 신호이며, Private LLM과 Enclave AI는 공개 이력이 더 깁니다.
+- iPhone과 iPad(iOS/iPadOS 18 이상), Apple Silicon Mac(macOS 26 이상), Apple Vision Pro(visionOS 26 이상).
+- 버전 4.4, 2026년 11월 16일 출시. 현재 버전은 App Store에서 확인하십시오.
+- 미국 App Store 평가 49개, 4.4/5점. 작은 표본입니다.
+- Noema는 NoemaAI LLC의 무료 iPhone, iPad, Mac, Vision Pro 앱으로, 다섯 가지 형식(GGUF, MLX, ExecuTorch, Core ML, Apple Foundation Models)의 로컬 AI 모델을 실행하고 PDF와 EPUB의 기기 내 문서 채팅을 지원합니다.
+- 개발사: [NoemaAI LLC](https://noemaai.com/ownership), 창업자는 Armin Stamate입니다([보도 자료 페이지](https://noemaai.com/press)).
+- 평점: 미국 App Store 평가 49개, 5점 만점에 4.4점으로 여전히 작은 표본입니다.
+- 버전 4.4, 2026년 11월 16일 출시(앱의 마지막 업데이트). 업데이트가 잦으므로 현재 버전은 App Store에서 확인하십시오.
+- Armin Stamate가 창업한 [NoemaAI LLC](https://noemaai.com/ownership)가 개발하며([보도 자료 페이지](https://noemaai.com/press)), 앱과 [noemaai.com](
+- ) 사이트를 소유·운영합니다(사이트의 소유권 페이지 기준). App Store ID는 6751169935입니다. 이 리뷰는 개발자의 설명(클라우드 없는 로컬 채팅, 개인 사용 시 계정 불필요, 데이터 미수집)을 App Store 개인정보 라벨 및 개인정보처리방침과 대조합니다.
+- 업데이트가 잦습니다. 4.0부터 4.4까지는 2026년 9월 21일에서 11월 16일 사이에 출시되었고, 4.4 릴리스 노트에는 이어받기 가능한 분할 다운로드, 모델 "Update All", MLX의 LFM 3, 충돌 수정이 포함됩니다. 활발한 유지 관리를 보여 줍니다.
+- Apple의 기기 내장 언어 모델로, Apple Intelligence 지원 기기의 iOS 26부터 앱에서 사용할 수 있습니다.
+- **Noema는 교과서를 포함한 PDF와 EPUB를 가져와 문단을 기기에서 색인하고, 불러온 모델이 해당 문서에 대한 질문에 답하도록 합니다.** 개발자에 따르면 답변에 출처 문단이 표시됩니다. 클라우드 벡터 데이터베이스 없이 기기에서 수행하는 RAG입니다.
+- 자료에서 요약, 노트, 플래시카드도 만들며, 개발자는 Markdown, 텍스트, 녹음 파일도 입력으로 안내합니다. 이미지는 비전 모델이 처리합니다.
+- **Noema는 이제 로컬 채팅 이상의 기능을 제공합니다.** 개발자에 따르면 현재 버전의 기능이며, PromptQuorum은 테스트하지 않았습니다.
+- **웹 검색과 Deep Research.** Noema Search는 확인 가능한 출처와 함께 답합니다. 검색어는 기기를 벗어나 검색 엔진에 전달됩니다.
+- **Mac의 프로젝트와 Agent.** 폴더, 지침, 자료를 한 프로젝트에 모으고, Agent가 제안한 수정과 명령은 사용자가 승인합니다.
+- **Constellation.** 채팅과 프로젝트가 개인 iCloud로 동기화되며, iPhone, iPad, Vision Pro에서 켜져 있는 Mac의 모델을 쓸 수 있습니다.
+- **Mac Direct 버전.** [NoemaAI](https://noemaai.com/mac)에서 받는 서명·공증된 버전으로 터미널 명령, Git 검토, 로컬 MCP 서버를 지원합니다. App Store 버전이 4.4일 때 4.3이었습니다.
+- **자체 모델.** NoemaAI는 Noema 1.5 4B와 2B(Qwen3.5 기반 후속 학습)를 오픈 웨이트로 공개하며, 오픈 웨이트는 오픈소스와 다르다고 밝힙니다.
+- **Teams.** 조직용 Noema Teams도 안내하지만 사이트에 가격은 없습니다.
+- iOS 또는 iPadOS 18 이상이 필요하며, 개발자 기준 지원되는 가장 오래된 칩은 A12 Bionic입니다.
+- Apple Silicon Mac(M1 이상)과 macOS 26 이상.
+- App Store에 등록되어 있으며 visionOS 26 이상이 필요합니다.
+- App Store 기준 앱 크기는 약 489 MB이며, 인터페이스는 영어와 10개 언어(아랍어, 프랑스어, 독일어, 힌디어, 일본어, 한국어, 루마니아어, 중국어 간체, 스페인어, 터키어)를 지원합니다. 연령 등급은 13+입니다.
+- 개발자 사이트는 Noema를 통한 외부 HTTP/HTTPS 트래픽을 차단하는 "Off-grid Mode"를 설명하며 로컬 채팅에는 클라우드가 필요 없다고 밝힙니다. 네트워크 기능은 선택 사항입니다. 개인정보처리방침(2026년 11월 2일 갱신)에 따르면 콘텐츠를 제3자 AI 서비스, 웹 검색, 원격 전사 서버에 처음 보내기 전에 Noema가 허락을 구합니다.
+- **Off-grid Mode.** 개발자에 따르면 Noema를 통한 외부 HTTP/HTTPS 트래픽을 차단하며, 오프라인을 원하는 사용자를 위한 기능입니다.
+- **로컬 API와 Constellation.** 개발자는 Mac의 Noema 모델을 다른 앱에서 쓰는 로컬 API와, iPhone, iPad, Vision Pro에서 Mac 모델을 쓰는 Constellation을 설명합니다. PromptQuorum은 둘 다 감사하지 않았습니다.
+- 신생 회사의 무료 앱은 자리 잡은 팀의 유료 앱보다 이력이 짧습니다.
+- 형식이 많을수록 예외 상황이 늘 수 있으며, 최근 릴리스 노트에는 충돌, 다운로드, 모델 관련 수정이 있습니다.
+- 질문, 요약, 플래시카드 생성; 로컬 모델이면 문서는 기기에 남습니다.
+- 평균은 미국 App Store 평가 49개에 근거한 작은 표본입니다.
+- 유료 비공개 소스, 선별된 라이브러리; 2023년 6월부터 App Store 제공
+- 무료 오픈소스; GGUF 전용, 문서 채팅 안내 없음
+- iPhone/iPad/Mac(iOS 27 이상)
+- 음성 채팅과 문서 채팅; 선택적 유료 클라우드
+- Private LLM 가격: 한국 Apple App Store, 2026년 12월 13일. Enclave Pro는 enclaveai.app의 미국 달러 가격. 타사 앱 기능은 자주 바뀝니다.
+- **짧은 평가 이력을 감수할 수 있는 얼리 어답터.** 4.4점이 평가 49개에 근거함을 알고, 긴 이력보다 잦은 업데이트를 중시하는 분.
+- **Android, Windows, Linux 사용자.** Noema는 이 플랫폼용 공식 앱이 없습니다. [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)(iPhone, iPad, Android)나 다른 크로스 플랫폼 앱을 선택하십시오.
+- **긴 평가 이력을 원하는 분.** 미국 App Store 평가가 49개이므로, 2023년 6월부터 제공된 [Private LLM](/ko/power-local-llm/private-llm-review)도 검토하십시오.
+- **완전한 오픈소스 앱을 원하는 분.** NoemaAI는 Apache 2.0의 제한된 커뮤니티 소스만 공개하며 App Store 앱의 전체 코드는 아닙니다. [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)는 MIT 라이선스입니다.
+- )이며, 구독이나 인앱 구매가 등록되어 있지 않습니다(2026년 12월 13일 스토어 기준). 개발자의 다운로드 페이지에서는 가격 표기 없이 Mac Direct 버전도 제공합니다. 내려받기 전에 현재 가격을 확인하십시오.
+- Noema는 NoemaAI LLC가 개발하며, [보도 자료 페이지](https://noemaai.com/press)에 따르면 CEO Armin Stamate가 창업했습니다. [소유권 페이지](https://noemaai.com/ownership) 기준으로 앱과 웹사이트는 이 회사 소유입니다.
+- Noema의 4.4점 평가는 얼마나 신뢰할 수 있습니까?
+- 미국 App Store의 4.4점은 평가 49개에 근거하며, 수천 개의 평가를 가진 앱에 비해 작은 표본입니다. 초기의 긍정적 신호로 보고 현재 개수를 App Store에서 확인하십시오.
+- Noema는 무료이며 다섯 유형의 모델과 기기 내 문서 채팅을 지원하고, 미국 App Store 평가는 49개입니다. [Private LLM](/ko/power-local-llm/private-llm-review)은 ₩7,700 일회성 구매로 140개 이상의 선별 모델을 제공하며 2023년 6월부터 App Store에 있습니다. 비용 없이 형식 유연성을 원하면 Noema, 더 자리 잡은 선별형 앱을 원하면 Private LLM을 선택하십시오.
+- 일부만 그렇습니다. NoemaAI는 Apple 클라이언트의 커뮤니티 소스를 [GitHub](https://github.com/noemaai-labs/noema)에 Apache 2.0으로 공개하며, 의도적으로 제한된 범위이고 App Store 앱의 전체 코드가 아니라고 설명합니다.
+- iOS/iPadOS 18 이상이고 A12 Bionic 이상인 iPhone이나 iPad, macOS 26 이상의 Apple Silicon Mac, 또는 visionOS 26 이상의 Apple Vision Pro가 필요합니다. 모델을 저장할 여유 공간도 필요합니다.
+- 로컬 모델은 기기에서 실행됩니다. 콘텐츠는 사용자가 제3자 AI 서비스를 연결한 경우에만 전달되며, 개인정보처리방침에 따르면 먼저 허락을 구합니다. 웹 검색은 검색어를 검색 엔진에 보냅니다.
+- Noema의 검증 가능한 강점은 GGUF, MLX, ExecuTorch, Core ML 모델을 불러오고 Apple Foundation Models까지 사용한다는 점입니다. 많은 경쟁 앱은 한 가지 형식에 머뭅니다. PDF와 EPUB 문서 채팅도 구독 없이 무료로 기기에서 쓸 수 있고, 최근 버전에는 웹 검색, Mac 프로젝트, 동기화가 추가되었습니다. 주의할 점은 적은 평가 수입니다. 미국 평가 49개의 4.4점은 긍정적인 초기 신호이지만 [Private LLM](/ko/power-local-llm/private-llm-review
+- [NoemaAI 보도 자료 페이지](https://noemaai.com/press) — 회사와 창업자.
+- [Noema 변경 기록](https://noemaai.com/changelog) — 출시일과 릴리스 노트.
+- [Noema 개인정보처리방침](https://noemaai.com/privacy) — 선택적 네트워크 기능과 권한.
+- [Noema for Mac](https://noemaai.com/mac) 및 [설치 요구 사항](https://noemaai.com/docs/installation) — Direct 버전과 시스템 요구 사항.
+- [GitHub의 Noema 커뮤니티 소스](https://github.com/noemaai-labs/noema) — 라이선스와 범위.
+- [App Store의 Private LLM](https://apps.apple.com/kr/app/private-llm-local-ai-chat/id6448106860) 및 [Enclave AI 가격](https://enclaveai.app/pricing) — 비교 가격.
