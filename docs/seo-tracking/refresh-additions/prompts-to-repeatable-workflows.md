@@ -1,0 +1,340 @@
+
+## 2026-12-13 (vs origin/main)
+- 4 production workflow templates: document processing (n8n + GPT), research (LangChain), code review (GitHub Actions + Claude), triage (Make + model APIs).
+- Make is $0 for 1,000 credits/month; Core is $11/month billed annually for 10,000 credits; self-hosted n8n stays free
+- A hybrid is common: automate the structured steps and keep human review for edge cases
+- Parameterize and Version Prompt Templates
+- A workflow is a prompt with a trigger, output routing, and error handling — not just a prompt run automatically. Automate when frequency exceeds 5 runs per week, inputs are structured, and output always routes to the same next step. Four production templates cover common use cases: document processi
+- State management is how output from one step is passed to the next without losing context. Define a JSON output schema at each step boundary. Store intermediate results in a variable store (n8n workflow data, a LangGraph checkpoint, or a database field). Never pass raw unstructured model output as t
+- Passing raw unstructured model output between steps is a common cause of silent workflow failures. Always define a JSON schema at every step boundary and validate before routing.
+- Parameterize and Version Prompt Templates
+- **Parameterize a prompt by replacing everything that changes between runs with a named variable, and version the template separately from the workflow that calls it.** The workflow then passes in values, and you can change the wording without rebuilding the automation.
+- Example template: "Extract the parties, dates and amounts from this {{document_type}}. Return JSON that matches {{output_schema}}. Document: {{document_text}}". One template can serve invoices, contracts and purchase orders, because only the variable values change. Syntax differs by tool: Langfuse u
+- Keep one copy of each template in a registry or a Git repository instead of pasting it into each workflow. Store the model name and settings with the version, move a label such as "production" to release or roll back, and re-run your test examples before you move it. For shared instructions, such as
+- **Four templates cover common production use cases: document processing, research pipeline, code review, and customer triage.** Each template defines the trigger, the prompt chain, the output routing, and the recommended tools.
+- Document Processing — trigger: new PDF upload → extract key data (dates, parties, amounts) → classify document type → route to assigned reviewer queue. Tools: n8n for orchestration + GPT-6.3 Astra for extraction and classification. Output: structured JSON record written to a shared database.
+- Customer Triage — trigger: new support ticket received → classify severity (P1/P2/P3) → route to the correct queue → generate a draft first-response. Tools: Make for orchestration + the model providers\' APIs (GPT-6.3 Astra for classification, Claude Sonnet 5.5 for draft generation). Output: ticket 
+- Make (formerly Integromat) is a visual, no-code workflow builder. The Free plan covers 1,000 credits/month with two active scenarios and a 15-minute minimum run interval. Core is $11/month billed annually for 10,000 credits, and Pro is $20; monthly billing costs more. With your own AI provider conne
+- n8n is source-available and free to self-host under its fair-code Sustainable Use License; managed n8n Cloud starts at €20/month (billed annually) for 2,500 workflow executions. It supports code nodes for custom logic alongside visual flow building. Best for: engineering teams that want control over
+- Start with Make or n8n for orchestration. Before you wire a step in, compare model outputs for that prompt, for example in PromptQuorum, then call the chosen model from the workflow.
+- A third category is hybrid: automate the structured steps (data extraction, classification, routing) and keep the judgment step manual (final approval, escalation decision). People then review the edge cases.
+- Design workflows with a fallback route to a second model or provider, and test that model on the same examples first.
+- 4 production templates: document processing (n8n + GPT-6.3 Astra), research (LangChain + Perplexity), code review (GitHub Actions + Claude Sonnet 5.5), customer triage (Make + model APIs)
+- A hybrid is common: automate the structured steps and keep human review for edge cases
+- n8n suits self-hosted, source-available workflows (free to self-host under its Sustainable Use License; n8n Cloud from €20/month billed annually). Make (formerly Integromat) suits visual, no-code workflows: a free plan with 1,000 credits/month, and Core from $11/month billed annually for 10,000 cred
+- Use Make (formerly Integromat) for teams that need a visual no-code interface with 1,000+ app integrations — best for business automation without coding. Use n8n for teams that want no-code with self-hosted control and source access — more control over where data is processed, and more flexibility. 
+- How do I parameterize and version prompt templates across workflows?
+- Replace every changing value with a named variable, such as {{document_type}}, and keep one copy of the template in a prompt registry or Git. Give each change a new version, keep model settings with it, and have workflows fetch the version labeled for production. To roll back, point the label to the
+- How do I turn a prompt I repeat every week into an automation?
+- Save the prompt as a template with variables, test it on real examples, and define the output format. Then choose the trigger (a schedule or an event such as a new file), call the model through your automation tool, validate the output, and send failures to a person for review.
+- https://docs.langchain.com
+- Langfuse: Prompt management at scale
+- https://langfuse.com/resources/engineering/prompt-management-at-scale
+- AWS Generative AI Lens: Implement prompt template management
+- https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html
+- https://help.make.com/credits
+- https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+- https://docs.langchain.com/oss/python/langgraph/persistence
+- Anthropic: Building effective agents
+- https://www.anthropic.com/engineering/building-effective-agents
+- https://developers.openai.com/api/docs/models
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- https://ai.google.dev/gemini-api/docs/models
+- 4 Produktions-Workflow-Vorlagen: Dokumentenverarbeitung (n8n + GPT), Recherche (LangChain), Code-Review (GitHub Actions + Claude), Triage (Make + Modell-APIs).
+- Make: 0 $ für 1.000 Credits/Monat, Core 11 $/Monat (jährlich abgerechnet) für 10.000 Credits; selbst gehostetes n8n bleibt kostenlos
+- Verbreitet ist die Hybridlösung: strukturierte Schritte automatisieren, Randfälle von Menschen prüfen lassen
+- Prompt-Vorlagen parametrisieren und versionieren
+- Ein Workflow ist ein Prompt mit einem Auslöser, Output-Routing und Fehlerbehandlung — nicht nur ein automatisch ausgeführter Prompt. Automatisieren Sie bei mehr als 5 Ausführungen pro Woche mit strukturierten Eingaben. Vier Produktionsvorlagen decken verbreitete Anwendungsfälle ab.
+- Das Weitergeben von rohen, unstrukturierten Modellausgaben zwischen Schritten ist eine häufige Ursache für stille Workflow-Fehler. Definieren Sie immer ein JSON-Schema an jeder Schrittgrenze.
+- Prompt-Vorlagen parametrisieren und versionieren
+- **Parametrisieren Sie einen Prompt, indem Sie alles, was sich zwischen Ausführungen ändert, durch benannte Variablen ersetzen, und versionieren Sie die Vorlage getrennt vom Workflow, der sie aufruft.** Der Workflow übergibt dann die Werte, und Sie können die Formulierung ändern, ohne die Automatisie
+- Beispielvorlage: „Extrahiere Parteien, Daten und Beträge aus diesem Dokument vom Typ {{document_type}}. Gib JSON nach {{output_schema}} zurück. Dokument: {{document_text}}". Eine Vorlage kann Rechnungen, Verträge und Bestellungen abdecken, weil sich nur die Werte ändern. Die Syntax hängt vom Tool ab
+- Halten Sie jede Vorlage nur einmal in einer Registry oder einem Git-Repository, statt sie in jeden Workflow zu kopieren. Speichern Sie Modellname und Einstellungen mit der Version, verschieben Sie ein Label wie „production", um zu veröffentlichen oder zurückzurollen, und lassen Sie vorher Ihre Testb
+- **Vier Vorlagen decken verbreitete Anwendungsfälle in der Produktion ab: Dokumentenverarbeitung, Recherche-Pipeline, Code-Review und Kundentriage.**
+- Dokumentenverarbeitung — Auslöser: neues PDF hochgeladen → Kerndaten extrahieren (Daten, Parteien, Beträge) → Dokumenttyp klassifizieren → an Reviewer-Warteschlange weiterleiten. Tools: n8n + GPT-6.3 Astra. Ausgabe: strukturierter JSON-Datensatz in einer gemeinsamen Datenbank.
+- Kundentriage — Auslöser: neues Support-Ticket eingegangen → Schweregrad klassifizieren (P1/P2/P3) → an richtigen Kanal weiterleiten → Erstentwurf einer Antwort generieren. Tools: Make zur Orchestrierung + APIs der Modellanbieter (GPT-6.3 Astra zur Klassifizierung, Claude Sonnet 5.5 für den Entwurf).
+- Make (früher Integromat) ist ein visueller No-Code-Workflow-Builder. Der Free-Tarif umfasst 1.000 Credits/Monat mit zwei aktiven Szenarien und mindestens 15 Minuten Abstand zwischen Ausführungen. Core kostet bei jährlicher Abrechnung 11 $/Monat für 10.000 Credits, Pro 20 $; monatliche Abrechnung ist
+- PromptQuorum ist kein Workflow-Orchestrator. Nutzen Sie es beim Entwerfen und Testen eines Prompts: Senden Sie den Prompt parallel an mehrere Modelle, vergleichen Sie die Antworten und binden Sie das gewählte Modell dann in Make, n8n oder eigenen Code ein.
+- Beginnen Sie mit Make oder n8n für die Orchestrierung. Vergleichen Sie vor dem Einbau eines Schritts die Modellausgaben für diesen Prompt, zum Beispiel in PromptQuorum, und rufen Sie dann das gewählte Modell aus dem Workflow auf.
+- Eine dritte Kategorie ist hybrid: Die strukturierten Schritte (Datenextraktion, Klassifizierung, Weiterleitung) automatisieren und den Beurteilungsschritt (endgültige Genehmigung, Eskalationsentscheidung) manuell behalten. Randfälle prüfen dann Menschen.
+- Planen Sie eine Fallback-Route zu einem zweiten Modell oder Anbieter ein und testen Sie dieses Modell vorher mit denselben Beispielen.
+- 4 Produktionsvorlagen: Dokumentenverarbeitung (n8n + GPT-6.3 Astra), Recherche (LangChain + Perplexity), Code-Review (GitHub Actions + Claude Sonnet 5.5), Kundentriage (Make + Modell-APIs)
+- Verbreitet ist die Hybridlösung: strukturierte Schritte automatisieren, Randfälle von Menschen prüfen lassen
+- n8n eignet sich für selbst gehostete Workflows mit einsehbarem Quellcode (Self-Hosting kostenlos unter der Sustainable Use License; n8n Cloud ab 20 €/Monat bei jährlicher Abrechnung). Make (früher Integromat) eignet sich für visuelle No-Code-Workflows: Free-Tarif mit 1.000 Credits/Monat, Core ab 11 
+- Wie parametrisiere und versioniere ich Prompt-Vorlagen über mehrere Workflows?
+- Ersetzen Sie jeden veränderlichen Wert durch eine benannte Variable wie {{document_type}} und halten Sie die Vorlage nur einmal in einer Prompt-Registry oder in Git. Jede Änderung bekommt eine neue Version samt Modelleinstellungen, und die Workflows laden die Version mit dem Produktions-Label. Zum Z
+- Wie mache ich aus einem wöchentlich wiederholten Prompt eine Automatisierung?
+- Speichern Sie den Prompt als Vorlage mit Variablen, testen Sie ihn mit echten Beispielen und legen Sie das Ausgabeformat fest. Wählen Sie dann den Auslöser (Zeitplan oder Ereignis wie eine neue Datei), rufen Sie das Modell über Ihr Automatisierungstool auf, prüfen Sie die Ausgabe und leiten Sie Fehl
+- https://docs.langchain.com
+- Langfuse: Prompt management at scale
+- https://langfuse.com/resources/engineering/prompt-management-at-scale
+- AWS Generative AI Lens: Implement prompt template management
+- https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html
+- https://help.make.com/credits
+- https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+- https://docs.langchain.com/oss/python/langgraph/persistence
+- Anthropic: Building effective agents
+- https://www.anthropic.com/engineering/building-effective-agents
+- https://developers.openai.com/api/docs/models
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- https://ai.google.dev/gemini-api/docs/models
+- 4 plantillas de flujos de trabajo de producción: procesamiento de documentos (n8n + GPT), investigación (LangChain), revisión de código (GitHub Actions + Claude), triage (Make + APIs de modelos).
+- Make cuesta $0 por 1.000 créditos/mes; Core, $11/mes con facturación anual por 10.000 créditos; n8n autoalojado sigue siendo gratuito
+- Es habitual un híbrido: automatiza los pasos estructurados y deja la revisión humana para los casos límite
+- Parametrizar y versionar plantillas de prompts
+- Un flujo de trabajo es un prompt con un activador, enrutamiento de salida y manejo de errores — no solo un prompt ejecutado automáticamente. Automatiza cuando la frecuencia supera 5 ejecuciones por semana con entradas estructuradas. Cuatro plantillas de producción cubren casos de uso habituales.
+- Pasar la salida del modelo sin estructura entre pasos es una causa habitual de fallos silenciosos en flujos de trabajo. Siempre define un esquema JSON en cada límite de paso y valida antes de enrutar.
+- Parametrizar y versionar plantillas de prompts
+- **Para parametrizar un prompt, sustituye todo lo que cambia entre ejecuciones por variables con nombre, y versiona la plantilla por separado del flujo que la usa.** Así el flujo solo pasa valores y puedes cambiar la redacción sin rehacer la automatización.
+- Plantilla de ejemplo: «Extrae las partes, fechas e importes de este documento de tipo {{document_type}}. Devuelve un JSON que cumpla {{output_schema}}. Documento: {{document_text}}». Una sola plantilla sirve para facturas, contratos y pedidos porque solo cambian los valores. La sintaxis depende de l
+- Guarda una única copia de cada plantilla en un registro o repositorio Git en lugar de pegarla en cada flujo. Guarda con la versión el nombre del modelo y sus ajustes, mueve una etiqueta como «production» para publicar o revertir y vuelve a ejecutar tus ejemplos de prueba antes de moverla. Las instru
+- **Cuatro plantillas cubren casos de uso habituales en producción: procesamiento de documentos, pipeline de investigación, revisión de código y triage de clientes.**
+- Procesamiento de documentos — activador: nuevo PDF cargado → extraer datos clave (fechas, partes, importes) → clasificar tipo de documento → enrutar a la cola del revisor asignado. Herramientas: n8n para orquestación + GPT-6.3 Astra para extracción y clasificación. Salida: registro JSON estructurado
+- Triage de clientes — activador: nuevo ticket de soporte recibido → clasificar severidad (P1/P2/P3) → enrutar a la cola correcta → generar un borrador de primera respuesta. Herramientas: Make para orquestación + las API de los proveedores de modelos (GPT-6.3 Astra para clasificar, Claude Sonnet 5.5 p
+- Make (anteriormente Integromat) es un constructor visual de flujos de trabajo sin código. El plan Free incluye 1.000 créditos/mes con dos escenarios activos y un intervalo mínimo de 15 minutos entre ejecuciones. Core cuesta $11/mes con facturación anual por 10.000 créditos y Pro $20; la facturación 
+- PromptQuorum no es un orquestador de flujos de trabajo. Úsalo mientras diseñas y pruebas un prompt: envíalo en paralelo a varios modelos, compara las respuestas y después conecta el modelo elegido en Make, n8n o tu propio código.
+- Empieza con Make o n8n para la orquestación. Antes de conectar un paso, compara las salidas de los modelos para ese prompt, por ejemplo en PromptQuorum, y luego llama desde el flujo al modelo elegido.
+- Una tercera categoría es híbrida: automatiza los pasos estructurados (extracción de datos, clasificación, enrutamiento) y mantén el paso de juicio manual (aprobación final, decisión de escalación). Las personas revisan después los casos límite.
+- Diseña una ruta de respaldo hacia un segundo modelo o proveedor y prueba antes ese modelo con los mismos ejemplos.
+- 4 plantillas de producción: procesamiento de documentos (n8n + GPT-6.3 Astra), investigación (LangChain + Perplexity), revisión de código (GitHub Actions + Claude Sonnet 5.5), triage de clientes (Make + APIs de modelos)
+- Es habitual un híbrido: automatiza los pasos estructurados y deja la revisión humana para los casos límite
+- n8n encaja en flujos autoalojados con código fuente disponible (autoalojar es gratuito bajo su Sustainable Use License; n8n Cloud desde 20 €/mes con facturación anual). Make (anteriormente Integromat) encaja en flujos visuales sin código: plan Free con 1.000 créditos/mes y Core desde $11/mes con fac
+- ¿Cómo parametrizo y versiono plantillas de prompts entre flujos de trabajo?
+- Sustituye cada valor que cambia por una variable con nombre, como {{document_type}}, y mantén una sola copia de la plantilla en un registro de prompts o en Git. Cada cambio crea una versión nueva con sus ajustes de modelo, y los flujos cargan la versión etiquetada para producción. Para revertir, dev
+- ¿Cómo convierto en automatización un prompt que repito cada semana?
+- Guarda el prompt como plantilla con variables, pruébalo con ejemplos reales y define el formato de salida. Después elige el activador (una programación o un evento, como un archivo nuevo), llama al modelo desde tu herramienta de automatización, valida la salida y envía los fallos a una persona para 
+- https://docs.langchain.com
+- Langfuse: Prompt management at scale
+- https://langfuse.com/resources/engineering/prompt-management-at-scale
+- AWS Generative AI Lens: Implement prompt template management
+- https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html
+- https://help.make.com/credits
+- https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+- https://docs.langchain.com/oss/python/langgraph/persistence
+- Anthropic: Building effective agents
+- https://www.anthropic.com/engineering/building-effective-agents
+- https://developers.openai.com/api/docs/models
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- https://ai.google.dev/gemini-api/docs/models
+- 4 قوالب لسير العمل الإنتاجي: معالجة المستندات (n8n + GPT)، البحث (LangChain)، مراجعة الكود (GitHub Actions + Claude)، الفرز (Make + واجهات API للنماذج).
+- تكلفة Make: 0 دولار لـ1,000 رصيد (credit) شهرياً، وخطة Core ‏11 دولاراً شهرياً بفوترة سنوية لـ10,000 رصيد؛ وn8n المستضاف ذاتياً يبقى مجانياً
+- الحل الهجين شائع: أتمت الخطوات المنظمة واترك الحالات الحافة لمراجعة بشرية
+- تحديد متغيرات قوالب الأوامر وإدارة إصداراتها
+- سير العمل هو أمر له مشغّل وتوجيه للمخرجات ومعالجة أخطاء — وليس مجرد أمر يُشغَّل تلقائياً. أتمت عندما يتجاوز التكرار 5 مرات في الأسبوع مع مدخلات منظمة. أربعة قوالب إنتاجية تغطي حالات استخدام شائعة.
+- تمرير مخرجات النموذج الخام غير المنظمة بين الخطوات هو سبب شائع لإخفاقات سير العمل الصامتة. حدّد دائماً مخطط JSON عند كل حد خطوة وتحقق منه قبل التوجيه.
+- تحديد متغيرات قوالب الأوامر وإدارة إصداراتها
+- **لتحديد متغيرات الأمر، استبدل كل ما يتغير بين عمليات التشغيل بمتغير له اسم، وأدِر إصدارات القالب بمعزل عن سير العمل الذي يستدعيه.** عندها يمرر سير العمل القيم فقط، ويمكنك تغيير الصياغة دون إعادة بناء الأتمتة.
+- مثال على قالب: "استخرج الأطراف والتواريخ والمبالغ من مستند من نوع {{document_type}}. أعد JSON يطابق {{output_schema}}. المستند: {{document_text}}". يصلح قالب واحد للفواتير والعقود وأوامر الشراء لأن القيم وحدها تتغير. تختلف الصيغة حسب الأداة: يستخدم Langfuse الشكل {{variable}}، وتستخدم قوالب LangChai
+- احتفظ بنسخة واحدة من كل قالب في سجل أوامر أو مستودع Git بدل لصقه في كل سير عمل. احفظ اسم النموذج وإعداداته مع الإصدار، وانقل وسماً مثل "production" للنشر أو للتراجع، وأعد تشغيل أمثلة الاختبار قبل نقله. أما التعليمات المشتركة مثل النبرة وقواعد المخرجات فضعها في مقطع قابل لإعادة الاستخدام تشير إليه عد
+- **أربعة قوالب تغطي حالات استخدام إنتاجية شائعة: معالجة المستندات وخط أنابيب البحث ومراجعة الكود وفرز العملاء.**
+- معالجة المستندات — المشغّل: ملف PDF جديد مرفوع ← استخراج البيانات الرئيسية (التواريخ، الأطراف، المبالغ) ← تصنيف نوع المستند ← التوجيه إلى قائمة انتظار المراجع. الأدوات: n8n + GPT-6.3 Astra. المخرجات: سجل JSON منظم مكتوب في قاعدة بيانات مشتركة.
+- فرز العملاء — المشغّل: تذكرة دعم جديدة مستلمة ← تصنيف الخطورة (P1/P2/P3) ← التوجيه إلى القائمة الصحيحة ← إنشاء مسودة الرد الأول. الأدوات: Make للتنسيق + واجهات API لمزوّدي النماذج (GPT-6.3 Astra للتصنيف وClaude Sonnet 5.5 لكتابة المسودة). المخرجات: تذكرة مُحدَّثة بتسمية الخطورة ومسودة الرد.
+- Make (سابقاً Integromat) منشئ سير عمل مرئي بدون كود. تتضمن الخطة المجانية 1,000 رصيد شهرياً مع سيناريوهين نشطين وفاصل لا يقل عن 15 دقيقة بين عمليات التشغيل. تبلغ خطة Core ‏11 دولاراً شهرياً عند الفوترة السنوية مقابل 10,000 رصيد، وخطة Pro ‏20 دولاراً، والفوترة الشهرية أعلى. عند ربط حسابك لدى مزوّد ال
+- يضيف PromptQuorum ليس أداة لتنسيق سير العمل. استخدمه أثناء تصميم الأمر واختباره: أرسل الأمر إلى عدة نماذج بالتوازي وقارن الإجابات، ثم اربط النموذج الذي اخترته في Make أو n8n أو في الكود الخاص بك.
+- ابدأ بـMake أو n8n للتنسيق. قبل ربط أي خطوة، قارن مخرجات النماذج لهذا الأمر، مثلاً في PromptQuorum، ثم استدعِ النموذج المختار من سير العمل.
+- الفئة الثالثة هي الهجين: أتمت الخطوات المنظمة (استخراج البيانات والتصنيف والتوجيه) وأبقِ خطوة الحكم يدوية (الموافقة النهائية وقرارات التصعيد). ثم يراجع البشر الحالات الحافة.
+- صمّم مساراً احتياطياً إلى نموذج أو مزوّد ثانٍ، واختبر ذلك النموذج أولاً على الأمثلة نفسها.
+- 4 قوالب إنتاجية: معالجة المستندات (n8n + GPT-6.3 Astra)، البحث (LangChain + Perplexity)، مراجعة الكود (GitHub Actions + Claude Sonnet 5.5)، فرز العملاء (Make + واجهات API للنماذج)
+- الحل الهجين شائع: أتمت الخطوات المنظمة واترك الحالات الحافة لمراجعة بشرية
+- يناسب n8n سير العمل المستضاف ذاتياً مع إتاحة الكود المصدري (الاستضافة الذاتية مجانية بموجب رخصة Sustainable Use، وتبدأ n8n Cloud من 20 يورو شهرياً بفوترة سنوية). ويناسب Make (سابقاً Integromat) سير العمل المرئي بدون كود: خطة مجانية بـ1,000 رصيد شهرياً، وخطة Core من 11 دولاراً شهرياً بفوترة سنوية مقا
+- كيف أحدد متغيرات قوالب الأوامر وأدير إصداراتها عبر عدة مسارات عمل؟
+- استبدل كل قيمة متغيرة بمتغير له اسم مثل {{document_type}}، واحتفظ بنسخة واحدة من القالب في سجل أوامر أو في Git. امنح كل تغيير إصداراً جديداً مع إعدادات النموذج، واجعل مسارات العمل تحمّل الإصدار الموسوم للإنتاج. وللتراجع أعد الوسم إلى الإصدار السابق.
+- كيف أحوّل أمراً أكرره كل أسبوع إلى أتمتة؟
+- احفظ الأمر قالباً بمتغيرات واختبره على أمثلة حقيقية وحدد صيغة المخرجات. ثم اختر المشغّل (جدول زمني أو حدث مثل ملف جديد)، واستدعِ النموذج من أداة الأتمتة، وتحقق من المخرجات، وأرسل حالات الإخفاق إلى شخص لمراجعتها.
+- https://docs.langchain.com
+- Langfuse: Prompt management at scale
+- https://langfuse.com/resources/engineering/prompt-management-at-scale
+- AWS Generative AI Lens: Implement prompt template management
+- https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html
+- https://help.make.com/credits
+- https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+- https://docs.langchain.com/oss/python/langgraph/persistence
+- Anthropic: Building effective agents
+- https://www.anthropic.com/engineering/building-effective-agents
+- https://developers.openai.com/api/docs/models
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- https://ai.google.dev/gemini-api/docs/models
+- 4 modelos de fluxos de trabalho em produção: processamento de documentos (n8n + GPT), pesquisa (LangChain), revisão de código (GitHub Actions + Claude), triagem (Make + APIs de modelos).
+- Make custa $0 por 1.000 créditos/mês; o Core, $11/mês na cobrança anual para 10.000 créditos (em USD); n8n auto-hospedado continua gratuito
+- O híbrido é comum: automatize as etapas estruturadas e mantenha revisão humana nos casos limite
+- Parametrizar e versionar modelos de prompt
+- Um fluxo de trabalho é um prompt com um acionador, roteamento de saída e tratamento de erros — não apenas um prompt executado automaticamente. Automatize quando a frequência ultrapassar 5 execuções por semana com entradas estruturadas. Quatro modelos de produção cobrem casos de uso comuns.
+- Passar saída do modelo sem estrutura entre etapas é uma causa frequente de falhas silenciosas em fluxos de trabalho. Sempre defina um schema JSON em cada limite de etapa e valide antes de rotear.
+- Parametrizar e versionar modelos de prompt
+- **Para parametrizar um prompt, troque tudo o que muda entre execuções por variáveis nomeadas e versione o modelo separadamente do fluxo que o chama.** O fluxo passa apenas os valores, e você pode mudar o texto sem reconstruir a automação.
+- Modelo de exemplo: "Extraia partes, datas e valores deste documento do tipo {{document_type}}. Retorne um JSON compatível com {{output_schema}}. Documento: {{document_text}}". Um único modelo atende notas fiscais, contratos e pedidos de compra, porque só os valores mudam. A sintaxe depende da ferram
+- Mantenha uma única cópia de cada modelo em um registro de prompts ou repositório Git, em vez de colá-lo em cada fluxo. Guarde com a versão o nome do modelo de IA e as configurações, mova um rótulo como "production" para publicar ou reverter e rode seus exemplos de teste antes de movê-lo. Instruções 
+- **Quatro modelos cobrem casos de uso comuns em produção: processamento de documentos, pipeline de pesquisa, revisão de código e triagem de clientes.**
+- Processamento de documentos — acionador: novo PDF carregado → extrair dados principais (datas, partes, valores) → classificar tipo de documento → rotear para a fila do revisor designado. Ferramentas: n8n para orquestração + GPT-6.3 Astra para extração e classificação. Saída: registro JSON estruturad
+- Triagem de clientes — acionador: novo ticket de suporte recebido → classificar severidade (P1/P2/P3) → rotear para a fila correta → gerar um rascunho de primeira resposta. Ferramentas: Make para orquestração + as APIs dos provedores de modelos (GPT-6.3 Astra para classificação, Claude Sonnet 5.5 par
+- Make (anteriormente Integromat) é um construtor visual de fluxos de trabalho sem código. O plano Free inclui 1.000 créditos/mês com dois cenários ativos e intervalo mínimo de 15 minutos entre execuções. O Core custa $11/mês na cobrança anual para 10.000 créditos e o Pro, $20; a cobrança mensal sai m
+- O PromptQuorum não é um orquestrador de fluxos de trabalho. Use-o enquanto projeta e testa um prompt: envie o prompt em paralelo a vários modelos, compare as respostas e depois conecte o modelo escolhido ao Make, ao n8n ou ao seu próprio código.
+- Comece com Make ou n8n para a orquestração. Antes de conectar uma etapa, compare as saídas dos modelos para esse prompt, por exemplo no PromptQuorum, e depois chame o modelo escolhido a partir do fluxo.
+- Uma terceira categoria é híbrida: automatize as etapas estruturadas (extração de dados, classificação, roteamento) e mantenha a etapa de julgamento manual (aprovação final, decisão de escalonamento). Depois, pessoas revisam os casos limite.
+- Crie uma rota de fallback para um segundo modelo ou provedor e teste esse modelo antes com os mesmos exemplos.
+- 4 modelos de produção: processamento de documentos (n8n + GPT-6.3 Astra), pesquisa (LangChain + Perplexity), revisão de código (GitHub Actions + Claude Sonnet 5.5), triagem de clientes (Make + APIs de modelos)
+- O híbrido é comum: automatize as etapas estruturadas e mantenha revisão humana nos casos limite
+- O n8n atende fluxos auto-hospedados com código-fonte disponível (auto-hospedar é gratuito sob a Sustainable Use License; o n8n Cloud começa em 20 €/mês na cobrança anual). A Make (anteriormente Integromat) atende fluxos visuais sem código: plano Free com 1.000 créditos/mês e Core a partir de $11/mês
+- Como parametrizar e versionar modelos de prompt entre fluxos de trabalho?
+- Troque cada valor variável por uma variável nomeada, como {{document_type}}, e mantenha uma única cópia do modelo em um registro de prompts ou no Git. Cada alteração gera uma nova versão com as configurações do modelo de IA, e os fluxos carregam a versão rotulada para produção. Para reverter, volte 
+- Como transformar em automação um prompt que repito toda semana?
+- Salve o prompt como modelo com variáveis, teste com exemplos reais e defina o formato de saída. Depois escolha o acionador (um agendamento ou um evento, como um arquivo novo), chame o modelo de IA pela sua ferramenta de automação, valide a saída e envie as falhas para revisão humana.
+- https://docs.langchain.com
+- Langfuse: Prompt management at scale
+- https://langfuse.com/resources/engineering/prompt-management-at-scale
+- AWS Generative AI Lens: Implement prompt template management
+- https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html
+- https://help.make.com/credits
+- https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+- https://docs.langchain.com/oss/python/langgraph/persistence
+- Anthropic: Building effective agents
+- https://www.anthropic.com/engineering/building-effective-agents
+- https://developers.openai.com/api/docs/models
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- https://ai.google.dev/gemini-api/docs/models
+- 4 modèles de workflows de production : traitement de documents (n8n + GPT), recherche (LangChain), revue de code (GitHub Actions + Claude), triage (Make + API des modèles).
+- Make : 0 $ pour 1 000 crédits/mois, Core 11 $/mois en facturation annuelle pour 10 000 crédits ; n8n auto-hébergé reste gratuit
+- L\'hybride est courant : automatisez les étapes structurées et gardez une revue humaine pour les cas limites
+- Paramétrer et versionner les modèles de prompt
+- Un workflow est un prompt avec un déclencheur, un routage de sortie et une gestion des erreurs — pas seulement un prompt exécuté automatiquement. Automatisez quand la fréquence dépasse 5 exécutions par semaine avec des entrées structurées. Quatre modèles de production couvrent des cas d\'usage coura
+- Transmettre des sorties de modèle brutes non structurées entre les étapes est une cause fréquente d\'échecs silencieux de workflow. Définissez toujours un schéma JSON à chaque frontière d\'étape.
+- Paramétrer et versionner les modèles de prompt
+- **Pour paramétrer un prompt, remplacez tout ce qui change d\'une exécution à l\'autre par des variables nommées, et versionnez le modèle séparément du workflow qui l\'appelle.** Le workflow ne transmet que les valeurs, et vous pouvez modifier la formulation sans reconstruire l\'automatisation.
+- Modèle d\'exemple : « Extrais les parties, dates et montants de ce document de type {{document_type}}. Renvoie un JSON conforme à {{output_schema}}. Document : {{document_text}} ». Un seul modèle couvre factures, contrats et bons de commande, car seules les valeurs changent. La syntaxe dépend de l\'
+- Conservez une seule copie de chaque modèle dans un registre de prompts ou un dépôt Git au lieu de la coller dans chaque workflow. Enregistrez avec la version le nom du modèle d\'IA et ses réglages, déplacez une étiquette comme « production » pour publier ou revenir en arrière, et relancez vos exempl
+- **Quatre modèles couvrent des cas d\'usage courants : traitement de documents, pipeline de recherche, revue de code et triage client.**
+- Traitement de documents — déclencheur : nouveau PDF téléchargé → extraire les données clés → classifier le type de document → acheminer vers la file de révision. Outils : n8n + GPT-6.3 Astra. Sortie : enregistrement JSON structuré écrit dans une base de données partagée.
+- Triage client — déclencheur : nouveau ticket de support reçu → classifier la sévérité (P1/P2/P3) → acheminer vers la bonne file → générer un brouillon de première réponse. Outils : Make pour l\'orchestration + les API des fournisseurs de modèles (GPT-6.3 Astra pour la classification, Claude Sonnet 5
+- Make (anciennement Integromat) est un générateur de workflows visuel sans code. Le plan Free comprend 1 000 crédits/mois avec deux scénarios actifs et un intervalle minimal de 15 minutes entre les exécutions. Core coûte 11 $/mois en facturation annuelle pour 10 000 crédits et Pro 20 $ ; la facturati
+- PromptQuorum n\'est pas un orchestrateur de workflows. Utilisez-le pendant la conception et le test d\'un prompt : envoyez-le en parallèle à plusieurs modèles, comparez les réponses, puis branchez le modèle retenu dans Make, n8n ou votre propre code.
+- Commencez avec Make ou n8n pour l\'orchestration. Avant de brancher une étape, comparez les sorties des modèles pour ce prompt, par exemple dans PromptQuorum, puis appelez le modèle retenu depuis le workflow.
+- Une troisième catégorie est hybride : automatiser les étapes structurées et garder l\'étape de jugement manuelle. Des personnes vérifient ensuite les cas limites.
+- Prévoyez une route de secours vers un second modèle ou fournisseur et testez d\'abord ce modèle sur les mêmes exemples.
+- 4 modèles de production : traitement de documents (n8n + GPT-6.3 Astra), recherche (LangChain + Perplexity), revue de code (GitHub Actions + Claude Sonnet 5.5), triage client (Make + API des modèles)
+- L\'hybride est courant : automatisez les étapes structurées et gardez une revue humaine pour les cas limites
+- n8n convient aux workflows auto-hébergés avec code source disponible (auto-hébergement gratuit sous sa Sustainable Use License ; n8n Cloud à partir de 20 €/mois en facturation annuelle). Make (anciennement Integromat) convient aux workflows visuels sans code : plan Free avec 1 000 crédits/mois, puis
+- Comment paramétrer et versionner des modèles de prompt entre plusieurs workflows ?
+- Remplacez chaque valeur changeante par une variable nommée, comme {{document_type}}, et gardez une seule copie du modèle dans un registre de prompts ou dans Git. Chaque modification crée une version avec ses réglages, et les workflows chargent la version étiquetée pour la production. Pour revenir en
+- Comment automatiser un prompt que je répète chaque semaine ?
+- Enregistrez le prompt comme modèle avec des variables, testez-le sur des exemples réels et fixez le format de sortie. Choisissez ensuite le déclencheur (une planification ou un événement, comme un nouveau fichier), appelez le modèle depuis votre outil d\'automatisation, validez la sortie et envoyez 
+- https://docs.langchain.com
+- Langfuse: Prompt management at scale
+- https://langfuse.com/resources/engineering/prompt-management-at-scale
+- AWS Generative AI Lens: Implement prompt template management
+- https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html
+- https://help.make.com/credits
+- https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+- https://docs.langchain.com/oss/python/langgraph/persistence
+- Anthropic: Building effective agents
+- https://www.anthropic.com/engineering/building-effective-agents
+- https://developers.openai.com/api/docs/models
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- https://ai.google.dev/gemini-api/docs/models
+- 4つの本番ワークフローテンプレート：文書処理（n8n + GPT）、リサーチ（LangChain）、コードレビュー（GitHub Actions + Claude）、トリアージ（Make + モデルAPI）。
+- Makeは月1,000クレジットまで0ドル、Coreは年払いで月11ドル（10,000クレジット）；セルフホストのn8nは無料
+- よくあるのはハイブリッド構成：構造化ステップを自動化し、例外は人がレビューする
+- ワークフローはトリガー、出力ルーティング、エラー処理を持つプロンプトです——単に自動実行されるプロンプトではありません。週5回以上の頻度で構造化された入力がある場合に自動化します。4つの本番テンプレートがよくあるユースケースをカバーします。
+- ステップ間で生の非構造化モデル出力を渡すことが、ワークフローのサイレント失敗のよくある原因です。すべてのステップ境界でJSONスキーマを定義し、ルーティング前に検証してください。
+- **実行のたびに変わる部分を名前付き変数に置き換えてプロンプトを変数化し、テンプレートは呼び出すワークフローとは別にバージョン管理します。** ワークフローは値を渡すだけになり、自動化を作り直さずに文面を変更できます。
+- テンプレート例：「この{{document_type}}から当事者、日付、金額を抽出してください。{{output_schema}}に沿ったJSONを返してください。文書：{{document_text}}」。変わるのは値だけなので、請求書、契約書、発注書を1つのテンプレートで扱えます。記法はツールによって異なり、Langfuseは{{variable}}、LangChainのプロンプトテンプレートは既定で{variable}を使い、n8nは独自の{{ }}式で項目を埋めます。
+- テンプレートは各ワークフローに貼り付けず、プロンプトレジストリかGitリポジトリに1つだけ置きます。モデル名と設定はバージョンと一緒に保存し、「production」などのラベルを移して公開やロールバックを行います。移す前にテスト例を再実行してください。口調や出力ルールなどの共通指示は、複数のテンプレートから参照する再利用ブロックにまとめます。
+- **4つのテンプレートが本番でよくあるユースケースをカバーします：文書処理、リサーチパイプライン、コードレビュー、顧客トリアージ。**
+- 文書処理 — トリガー：新しいPDFアップロード → 主要データを抽出（日付、当事者、金額）→ 文書タイプを分類 → レビュアーキューにルーティング。ツール：n8n + GPT-6.3 Astra。出力：共有データベースに書き込まれた構造化JSONレコード。
+- 顧客トリアージ — トリガー：新しいサポートチケット受信 → 重大度を分類（P1/P2/P3）→ 適切なキューにルーティング → 最初の応答の下書きを生成。ツール：オーケストレーションにMake + モデル提供元のAPI（分類にGPT-6.3 Astra、下書き生成にClaude Sonnet 5.5）。出力：重大度ラベルと応答下書きで更新されたチケット。
+- Make（旧Integromat）はビジュアルなノーコードのワークフロービルダーです。Freeプランは月1,000クレジット、有効なシナリオは2つ、実行間隔は最短15分です。Coreは年払いで月11ドル（10,000クレジット）、Proは月20ドルで、月払いはこれより高くなります。自分のAIプロバイダー接続を使う場合、AIモジュールは1オペレーションあたり1クレジットを消費し、トークン料金はプロバイダーが請求します。MakeのAI Providerではクレジットがトークン使用量にも左右されます。非技術チーム、CRMやメールの連携に向いています。n8nはソースコードが公開されており、fair-c
+- PromptQuorumはワークフローのオーケストレーターではありません。プロンプトの設計とテストの段階で使います。複数のモデルに並列で送信して回答を比較し、選んだモデルをMake、n8n、または自作コードに組み込みます。
+- オーケストレーションはMakeかn8nから始めます。ステップを組み込む前に、そのプロンプトのモデル出力を（たとえばPromptQuorumで）比較し、選んだモデルをワークフローから呼び出してください。
+- 3つ目のカテゴリはハイブリッドです：構造化されたステップ（データ抽出、分類、ルーティング）を自動化し、判断ステップ（最終承認、エスカレーション決定）は手動に保ちます。例外的なケースは人が確認します。
+- 第2のモデルや提供元へのフォールバック経路を設計し、そのモデルを事前に同じ例でテストする。
+- 4つの本番テンプレート：文書処理（n8n + GPT-6.3 Astra）、リサーチ（LangChain + Perplexity）、コードレビュー（GitHub Actions + Claude Sonnet 5.5）、顧客トリアージ（Make + モデルAPI）
+- よくあるのはハイブリッド構成：構造化ステップを自動化し、例外は人がレビューする
+- n8nはソースコードを確認できるセルフホスト型ワークフローに向いています（Sustainable Use Licenseの下でセルフホストは無料、n8n Cloudは年払いで月20ユーロから）。Make（旧Integromat）はビジュアルなノーコードに向いています（Freeプランは月1,000クレジット、Coreは年払いで月11ドルから10,000クレジット）。LangChainはPythonやJavaScriptでコードから細かく制御したいパイプライン向けです。PromptQuorumはプロンプト設計時にモデルを並べて比較するためのもので、自動化は実行しません。
+- 複数のワークフローでプロンプトテンプレートを変数化・バージョン管理するには？
+- 変わる値はすべて{{document_type}}のような名前付き変数にし、テンプレートはプロンプトレジストリかGitに1つだけ置きます。変更のたびにモデル設定と合わせて新しいバージョンを作り、ワークフローは本番ラベルの付いたバージョンを読み込みます。戻すときはラベルを以前のバージョンに付け替えます。
+- 変数付きのテンプレートとして保存し、実例でテストして出力形式を決めます。次にトリガー（スケジュール、または新しいファイルなどのイベント）を選び、自動化ツールからモデルを呼び出して出力を検証し、失敗した場合は人の確認に回します。
+- https://docs.langchain.com
+- Langfuse: Prompt management at scale
+- https://langfuse.com/resources/engineering/prompt-management-at-scale
+- AWS Generative AI Lens: Implement prompt template management
+- https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html
+- https://help.make.com/credits
+- https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+- https://docs.langchain.com/oss/python/langgraph/persistence
+- Anthropic: Building effective agents
+- https://www.anthropic.com/engineering/building-effective-agents
+- https://developers.openai.com/api/docs/models
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- https://ai.google.dev/gemini-api/docs/models
+- 4个生产工作流模板：文档处理（n8n + GPT）、研究（LangChain）、代码审查（GitHub Actions + Claude）、分诊（Make + 模型 API）。
+- Make每月1,000积分免费，Core按年付费每月11美元含10,000积分；自托管n8n免费
+- 常见做法是混合模式：自动化结构化步骤，边缘情况保留人工审查
+- 工作流是带有触发器、输出路由和错误处理的Prompt——而不仅仅是自动运行的Prompt。当频率超过每周5次且输入结构化时进行自动化。四个生产模板涵盖常见用例。
+- 在步骤之间传递原始非结构化模型输出是工作流静默失败的常见原因。始终在每个步骤边界定义JSON架构并在路由前进行验证。
+- **把每次运行都会变化的内容换成命名变量，即完成Prompt参数化；模板的版本应与调用它的工作流分开管理。** 工作流只负责传入数值，修改措辞时无需重建自动化。
+- 示例模板：“从这份{{document_type}}中提取当事方、日期和金额，返回符合{{output_schema}}的JSON。文档：{{document_text}}”。由于只有变量值不同，一个模板即可处理发票、合同和采购订单。语法因工具而异：Langfuse使用{{variable}}，LangChain的Prompt模板默认使用{variable}，n8n则用自己的{{ }}表达式填充字段。
+- 每个模板只在Prompt注册表或Git仓库中保留一份，不要复制到各个工作流里。把模型名称和参数与版本一起保存，通过移动“production”之类的标签来发布或回滚，移动前先重新运行测试样例。语气、输出规则等通用指令放进一个可复用的片段，供多个模板引用。
+- **4个模板涵盖常见的生产用例：文档处理、研究管道、代码审查和客户分诊。**
+- 文档处理——触发：新PDF上传 → 提取关键数据（日期、当事方、金额）→ 分类文档类型 → 路由到审阅者队列。工具：n8n + GPT-6.3 Astra。输出：写入共享数据库的结构化JSON记录。
+- 客户分诊——触发：收到新支持工单 → 分类严重程度（P1/P2/P3）→ 路由到正确队列 → 生成初始回复草稿。工具：用Make编排 + 模型服务商的API（GPT-6.3 Astra用于分类，Claude Sonnet 5.5用于起草）。输出：更新了严重程度标签和回复草稿的工单。
+- Make（原Integromat）是一个可视化无代码工作流构建器。Free套餐每月1,000积分，可启用2个场景，运行间隔最短15分钟。Core按年付费每月11美元，含10,000积分，Pro为每月20美元；按月付费更贵。使用自己的AI服务商连接时，AI模块每次操作消耗1个积分，token费用由服务商收取；使用Make自带的AI Provider时，积分还取决于token用量。适合非技术团队以及CRM和邮件集成。n8n是源代码可见的工具，遵循fair-code Sustainable Use许可，可免费自托管；托管版n8n Cloud起价为每月20欧元（按年计费），包含2,500次工作流执行。
+- PromptQuorum不是工作流编排工具。请在设计和测试Prompt时使用它：把Prompt并行发送给多个模型，比较回答，然后把选定的模型接入Make、n8n或你自己的代码。
+- 编排从Make或n8n开始。接入某个步骤之前，先比较该Prompt在不同模型上的输出（例如用PromptQuorum），再从工作流中调用选定的模型。
+- 第三类是混合型：自动化结构化步骤（数据提取、分类、路由），保持判断步骤手动（最终批准、升级决定）。边缘情况则由人审查。
+- 设计通向第二个模型或服务商的回退路径，并先用相同样例测试该模型。
+- 4个生产模板：文档处理（n8n + GPT-6.3 Astra）、研究（LangChain + Perplexity）、代码审查（GitHub Actions + Claude Sonnet 5.5）、客户分诊（Make + 模型 API）
+- 常见做法是混合模式：自动化结构化步骤，边缘情况保留人工审查
+- n8n适合源代码可见的自托管工作流（在Sustainable Use License下可免费自托管；n8n Cloud按年付费每月20欧元起）。Make（原Integromat）适合可视化无代码工作流：Free套餐每月1,000积分，Core按年付费每月11美元起，含10,000积分。LangChain适合需要在Python或JavaScript代码中完全掌控的管道。PromptQuorum用于在设计Prompt时并排比较模型，并不运行自动化。
+- 如何在多个工作流中对Prompt模板做参数化和版本管理？
+- 把每个变化的值换成{{document_type}}这样的命名变量，并在Prompt注册表或Git中只保留一份模板。每次修改生成新版本并连同模型参数一起保存，工作流读取带生产标签的版本；需要回滚时，把标签指回上一个版本即可。
+- 把它保存为带变量的模板，用真实样例测试并确定输出格式。然后选择触发方式（定时，或新文件之类的事件），在自动化工具中调用模型，校验输出，失败的情况交给人处理。
+- https://docs.langchain.com
+- Langfuse: Prompt management at scale
+- https://langfuse.com/resources/engineering/prompt-management-at-scale
+- AWS Generative AI Lens: Implement prompt template management
+- https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html
+- https://help.make.com/credits
+- https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+- https://docs.langchain.com/oss/python/langgraph/persistence
+- Anthropic: Building effective agents
+- https://www.anthropic.com/engineering/building-effective-agents
+- https://developers.openai.com/api/docs/models
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- https://ai.google.dev/gemini-api/docs/models
+- 4가지 프로덕션 워크플로우 템플릿: 문서 처리(n8n + GPT), 리서치(LangChain), 코드 리뷰(GitHub Actions + Claude), 분류(Make + 모델 API).
+- Make는 월 1,000크레딧까지 $0, Core는 연간 청구 시 10,000크레딧에 월 $11; 자가 호스팅 n8n은 무료
+- 하이브리드가 흔합니다: 구조화된 단계는 자동화하고 예외 사례는 사람이 검토합니다
+- 워크플로우는 단순히 자동으로 실행되는 프롬프트가 아니라, 트리거, 출력 라우팅, 오류 처리를 갖춘 프롬프트입니다. 주 5회 이상 실행되고, 입력이 구조화되어 있으며, 출력이 항상 동일한 다음 단계로 라우팅될 때 자동화를 적용하십시오. 네 가지 프로덕션 템플릿이 흔한 사용 사례를 다룹니다: 문서 처리, 리서치 파이프라인, 코드 리뷰, 고객 분류.
+- 상태 관리는 한 단계의 출력을 컨텍스트를 잃지 않고 다음 단계로 전달하는 방법입니다. 각 단계 경계에서 JSON 출력 스키마를 정의하십시오. 중간 결과를 변수 저장소(n8n 워크플로우 데이터, LangGraph 체크포인트, 또는 데이터베이스 필드)에 저장하십시오. 원시 비구조화 모델 출력을 다음 단계의 입력으로 절대 전달하지 마십시오 — 먼저 파싱하십시오.
+- 원시 비구조화 모델 출력을 단계 간에 전달하는 것이 자동 워크플로우 실패의 흔한 원인입니다. 항상 모든 단계 경계에서 JSON 스키마를 정의하고 라우팅 전에 검증하십시오.
+- **실행할 때마다 달라지는 부분을 이름 있는 변수로 바꿔 프롬프트를 변수화하고, 템플릿은 이를 호출하는 워크플로우와 별도로 버전 관리하십시오.** 워크플로우는 값만 전달하므로 자동화를 다시 만들지 않고 문구를 바꿀 수 있습니다.
+- 템플릿 예: "이 {{document_type}}에서 당사자, 날짜, 금액을 추출하십시오. {{output_schema}}에 맞는 JSON을 반환하십시오. 문서: {{document_text}}". 값만 달라지므로 템플릿 하나로 송장, 계약서, 구매 주문서를 처리할 수 있습니다. 문법은 도구마다 다릅니다. Langfuse는 {{variable}}, LangChain 프롬프트 템플릿은 기본적으로 {variable}을 사용하고, n8n은 자체 {{ }} 표현식으로 필드를 채웁니다.
+- 템플릿은 워크플로우마다 붙여 넣지 말고 프롬프트 레지스트리나 Git 저장소에 하나만 두십시오. 모델 이름과 설정을 버전과 함께 저장하고, "production" 같은 라벨을 옮겨 배포하거나 롤백하며, 옮기기 전에 테스트 예시를 다시 실행하십시오. 어조나 출력 규칙 같은 공통 지시는 여러 템플릿이 참조하는 재사용 블록에 두십시오.
+- **네 가지 템플릿이 흔한 프로덕션 사용 사례를 커버합니다: 문서 처리, 리서치 파이프라인, 코드 리뷰, 고객 분류.** 각 템플릿은 트리거, 프롬프트 체인, 출력 라우팅, 권장 도구를 정의합니다.
+- 문서 처리 — 트리거: 새 PDF 업로드 → 핵심 데이터 추출(날짜, 당사자, 금액) → 문서 유형 분류 → 담당 검토자 큐로 라우팅. 도구: 오케스트레이션에 n8n + 추출 및 분류에 GPT-6.3 Astra. 출력: 공유 데이터베이스에 기록된 구조화 JSON 레코드.
+- 고객 분류 — 트리거: 새 지원 티켓 수신 → 심각도 분류(P1/P2/P3) → 올바른 큐로 라우팅 → 초안 첫 번째 응답 생성. 도구: 오케스트레이션에 Make + 모델 제공업체 API(분류에 GPT-6.3 Astra, 초안 생성에 Claude Sonnet 5.5). 출력: 심각도 레이블과 초안 응답으로 업데이트된 티켓.
+- Make(이전 Integromat)는 시각적 노코드 워크플로우 빌더입니다. Free 요금제는 월 1,000크레딧, 활성 시나리오 2개, 최소 실행 간격 15분을 제공합니다. Core는 연간 청구 시 10,000크레딧에 월 $11, Pro는 월 $20이며 월간 청구는 더 비쌉니다. 본인의 AI 제공업체 연결을 사용하면 AI 모듈은 작업당 1크레딧을 소비하고 토큰 비용은 제공업체가 청구합니다. Make의 AI Provider를 사용하면 크레딧이 토큰 사용량에도 좌우됩니다. 비기술 팀과 CRM·이메일 통합에 적합합니다.
+- n8n은 소스 공개 도구이며 fair-code Sustainable Use 라이선스에 따라 무료로 자가 호스팅할 수 있습니다. 관리형 n8n Cloud는 월 2,500회 워크플로우 실행 기준 월 20유로(연간 청구)부터 시작합니다. 시각적 플로우 구축과 함께 커스텀 로직을 위한 코드 노드를 지원합니다. 최적 용도: 호스팅과 데이터를 직접 통제하려는 엔지니어링 팀. LangChain(Python 및 JavaScript)은 메모리, 에이전트, 도구 사용으로 다단계 프롬프트 파이프라인을 구축하기 위한 코드 우선 프레임워크입니다. 최적 용
+- 오케스트레이션은 Make 또는 n8n으로 시작하십시오. 단계를 연결하기 전에 해당 프롬프트의 모델 출력을 (예: PromptQuorum에서) 비교한 뒤, 선택한 모델을 워크플로우에서 호출하십시오.
+- 세 번째 범주는 하이브리드입니다: 구조화된 단계(데이터 추출, 분류, 라우팅)는 자동화하고 판단 단계(최종 승인, 에스컬레이션 결정)는 수동으로 유지하십시오. 예외 사례는 사람이 검토합니다.
+- 두 번째 모델이나 제공업체로 가는 폴백 경로를 설계하고, 그 모델을 먼저 같은 예시로 테스트하십시오.
+- 4가지 프로덕션 템플릿: 문서 처리(n8n + GPT-6.3 Astra), 리서치(LangChain + Perplexity), 코드 리뷰(GitHub Actions + Claude Sonnet 5.5), 고객 분류(Make + 모델 API)
+- 하이브리드가 흔합니다: 구조화된 단계는 자동화하고 예외 사례는 사람이 검토합니다
+- n8n은 소스 코드를 볼 수 있는 자가 호스팅 워크플로우에 적합합니다(Sustainable Use License에 따라 자가 호스팅은 무료, n8n Cloud는 연간 청구 시 월 20유로부터). Make(이전 Integromat)는 시각적 노코드 워크플로우에 적합합니다. Free 요금제는 월 1,000크레딧, Core는 연간 청구 시 10,000크레딧에 월 $11부터입니다. LangChain은 Python 또는 JavaScript 코드로 완전히 제어하려는 파이프라인에 적합합니다. PromptQuorum은 프롬프트 설계 중 모델을 나
+- 1,000개 이상의 앱 통합이 있는 시각적 노코드 인터페이스가 필요한 팀에는 Make(이전 Integromat)를 사용하십시오 — 코딩 없이 비즈니스 자동화에 최적입니다. 자가 호스팅 제어와 소스 접근이 있는 노코드를 원하는 팀에는 n8n을 사용하십시오 — 데이터 처리 위치를 더 직접 통제하고 유연성이 높습니다. Python 또는 JavaScript에서 메모리, 검색, 도구 사용이 있는 복잡한 다단계 체인을 구축하는 개발자에게는 LangChain을 사용하십시오.
+- 여러 워크플로우에서 프롬프트 템플릿을 어떻게 변수화하고 버전 관리합니까?
+- 바뀌는 값은 모두 {{document_type}} 같은 이름 있는 변수로 바꾸고, 템플릿은 프롬프트 레지스트리나 Git에 하나만 두십시오. 변경할 때마다 모델 설정과 함께 새 버전을 만들고, 워크플로우는 프로덕션 라벨이 붙은 버전을 불러옵니다. 롤백하려면 라벨을 이전 버전으로 옮기면 됩니다.
+- 매주 반복하는 프롬프트를 어떻게 자동화합니까?
+- 변수가 있는 템플릿으로 저장하고 실제 예시로 테스트한 뒤 출력 형식을 정하십시오. 그런 다음 트리거(일정 또는 새 파일 같은 이벤트)를 선택하고, 자동화 도구에서 모델을 호출해 출력을 검증하며, 실패한 경우는 사람이 검토하도록 보냅니다.
+- https://docs.langchain.com
+- Langfuse: Prompt management at scale
+- https://langfuse.com/resources/engineering/prompt-management-at-scale
+- AWS Generative AI Lens: Implement prompt template management
+- https://docs.aws.amazon.com/wellarchitected/latest/generative-ai-lens/genops03-bp01.html
+- https://help.make.com/credits
+- https://github.com/n8n-io/n8n/blob/master/LICENSE.md
+- https://docs.langchain.com/oss/python/langgraph/persistence
+- Anthropic: Building effective agents
+- https://www.anthropic.com/engineering/building-effective-agents
+- https://developers.openai.com/api/docs/models
+- https://platform.claude.com/docs/en/about-claude/models/overview
+- https://ai.google.dev/gemini-api/docs/models
