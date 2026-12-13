@@ -101008,5 +101008,92 @@
       "t14": "2026-12-27",
       "t28": "2027-01-10"
     }
+  },
+  {
+    "id": "a508f0e1-19a8-4dd9-9044-ee138098a44b",
+    "slug": "/local-llms/laptop-vs-desktop-local-llm",
+    "date": "2026-12-13T18:12:43.651Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "Older GPU prices from October",
+        "new": "New and used GPU prices from 27 Nov and 3 Dec sources, 9 locales"
+      }
+    ],
+    "queries": [
+      "best computer for running ai models locally",
+      "desktop and laptop options for local llm workloads",
+      "4070 laptop vs desktop"
+    ],
+    "baseline": {
+      "position": 8.46,
+      "impressions": 1198,
+      "clicks": 11,
+      "ctr": 0.009181969949916527,
+      "period": "28 days 2026-11-16..2026-12-13, EN page"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "4fab81a4-73dd-41ef-90ff-5b56f8a9966d",
+    "slug": "/local-llms/local-llms-vs-chatgpt-plus",
+    "date": "2026-12-13T18:12:43.772Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "April 2026 plans, GPT-5.x models, old message limits",
+        "new": "Current plans and models from OpenAI help pages, Pro 500 added, current GPU price, new title and hero images"
+      }
+    ],
+    "queries": [
+      "chatgpt plus official pricing",
+      "chatgpt plus price per month 2026",
+      "chatgpt models comparison"
+    ],
+    "baseline": {
+      "position": 7.02,
+      "impressions": 1002,
+      "clicks": 6,
+      "ctr": 0.005988023952095809,
+      "period": "28 days 2026-11-16..2026-12-13, EN page"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
+  },
+  {
+    "id": "4a5a41c3-1121-426f-9573-831c9e646443",
+    "slug": "/local-llms/mac-vs-windows-vs-linux-local-llm",
+    "date": "2026-12-13T18:12:43.895Z",
+    "fields": [
+      {
+        "field": "body",
+        "old": "Older GPU prices from October",
+        "new": "New and used GPU prices from 27 Nov and 3 Dec sources, page and slide deck, 9 locales"
+      }
+    ],
+    "queries": [
+      "apple m5 linux",
+      "best os for ollama",
+      "best prebuilt workstation for running local llms"
+    ],
+    "baseline": {
+      "position": 7.18,
+      "impressions": 2516,
+      "clicks": 23,
+      "ctr": 0.009141494435612083,
+      "period": "28 days 2026-11-16..2026-12-13, EN page"
+    },
+    "deployedAt": "2026-12-13",
+    "measure": {
+      "t14": "2026-12-27",
+      "t28": "2027-01-10"
+    }
   }
 ]
