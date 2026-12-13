@@ -90,7 +90,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**A cloud voice assistant recognizes and answers your request on the provider\'s servers, not on the speaker.** The speaker listens locally for the wake word; what you say after it travels to the provider.',
         items: [
-          '**Alexa:** since 28 March 2025 the "Do Not Send Voice Recordings" option is gone from the few Echo models that had it; audio goes to Amazon\'s cloud ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). The "Don\'t save recordings" setting deletes recordings after processing, it does not keep audio at home.',
+          '**Alexa:** since 28 March 2025 the "Do Not Send Voice Recordings" option is gone from the few Echo models that had it; audio goes to Amazon\'s cloud ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). The "Don\'t save recordings" setting deletes recordings after processing, it does not keep audio at home ([Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)).',
           '**Google:** Gemini for Home is replacing Google Assistant on speakers and displays, in early access; a home that switches cannot switch back ([Google Help](https://support.google.com/googlehome/answer/16618650)).',
           '**Siri:** requests are processed on the device whenever possible, some go to Apple, and Apple does not store audio unless you opt in ([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).',
           '**Home Assistant:** with local speech-to-text and text-to-speech, audio stays on your hardware; the optional Home Assistant Link service sends speech to the cloud ([Home Assistant](https://www.home-assistant.io/voice-pe/)).',
@@ -177,6 +177,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/)',
           '[Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)',
           '[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)',
+          '[Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)',
         ],
       },
       relatedReading: {
@@ -295,7 +296,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**يتعرف المساعد الصوتي السحابي على طلبك ويجيب عنه على خوادم المزوّد، لا في مكبر الصوت.** يستمع المكبر محليًا إلى كلمة التنشيط، وما تقوله بعدها يُرسل إلى المزوّد.',
         items: [
-          '**Alexa:** منذ 28 مارس 2025 أُلغي خيار "Do Not Send Voice Recordings" في طرازات Echo القليلة التي كانت توفره، ويذهب الصوت إلى سحابة Amazon ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). أما إعداد "Don\'t save recordings" فيحذف التسجيلات بعد معالجتها ولا يبقيها في المنزل.',
+          '**Alexa:** منذ 28 مارس 2025 أُلغي خيار "Do Not Send Voice Recordings" في طرازات Echo القليلة التي كانت توفره، ويذهب الصوت إلى سحابة Amazon ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). أما إعداد "Don\'t save recordings" فيحذف التسجيلات بعد معالجتها ولا يبقيها في المنزل ([Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)).',
           '**Google:** يحل Gemini for Home محل مساعد Google على مكبرات الصوت والشاشات، وهو في مرحلة الوصول المبكر؛ ولا يمكن للمنزل الذي ينتقل إليه العودة ([مساعدة Google](https://support.google.com/googlehome/answer/16618650)).',
           '**Siri:** تُعالَج الطلبات على الجهاز متى أمكن، ويُرسل بعضها إلى Apple، ولا تحتفظ Apple بالصوت إلا بموافقتك ([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).',
           '**Home Assistant:** مع تحويل الكلام إلى نص والنص إلى كلام محليًا يبقى الصوت على عتادك؛ أما خدمة Home Assistant Link الاختيارية فترسل الكلام إلى السحابة ([Home Assistant](https://www.home-assistant.io/voice-pe/)).',
@@ -382,6 +383,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/)',
           '[Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)',
           '[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)',
+          '[Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)',
         ],
       },
       relatedReading: {
@@ -500,7 +502,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Ein Cloud-Sprachassistent erkennt und beantwortet Ihre Anfrage auf den Servern des Anbieters, nicht im Lautsprecher.** Der Lautsprecher lauscht lokal auf das Aktivierungswort; was Sie danach sagen, geht an den Anbieter.',
         items: [
-          '**Alexa:** Seit dem 28. März 2025 ist die Option „Do Not Send Voice Recordings“ bei den wenigen Echo-Modellen, die sie hatten, entfallen; die Audiodaten gehen in Amazons Cloud ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). Die Einstellung „Don\'t save recordings“ löscht Aufnahmen nach der Verarbeitung, hält sie aber nicht im Haus.',
+          '**Alexa:** Seit dem 28. März 2025 ist die Option „Do Not Send Voice Recordings“ bei den wenigen Echo-Modellen, die sie hatten, entfallen; die Audiodaten gehen in Amazons Cloud ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). Die Einstellung „Don\'t save recordings“ löscht Aufnahmen nach der Verarbeitung, hält sie aber nicht im Haus ([Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)).',
           '**Google:** Gemini for Home löst den Google Assistant auf Lautsprechern und Displays ab, derzeit im Early Access; ein umgestelltes Zuhause kann nicht zurückwechseln ([Google-Hilfe](https://support.google.com/googlehome/answer/16618650)).',
           '**Siri:** Anfragen werden nach Möglichkeit auf dem Gerät verarbeitet, manche gehen an Apple; Audio speichert Apple nur mit Ihrer Zustimmung ([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).',
           '**Home Assistant:** Mit lokaler Sprache-zu-Text und Text-zu-Sprache bleibt das Audio auf Ihrer Hardware; der optionale Dienst Home Assistant Link schickt Sprache in die Cloud ([Home Assistant](https://www.home-assistant.io/voice-pe/)).',
@@ -587,6 +589,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/)',
           '[Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)',
           '[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)',
+          '[Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)',
         ],
       },
       relatedReading: {
@@ -705,7 +708,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Un asistente de voz en la nube reconoce y responde tu petición en los servidores del proveedor, no en el altavoz.** El altavoz escucha en local la palabra de activación; lo que dices después viaja al proveedor.',
         items: [
-          '**Alexa:** desde el 28 de marzo de 2025 ya no existe la opción "Do Not Send Voice Recordings" en los pocos modelos Echo que la tenían; el audio va a la nube de Amazon ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). El ajuste "Don\'t save recordings" borra las grabaciones tras procesarlas, no las mantiene en casa.',
+          '**Alexa:** desde el 28 de marzo de 2025 ya no existe la opción "Do Not Send Voice Recordings" en los pocos modelos Echo que la tenían; el audio va a la nube de Amazon ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). El ajuste "Don\'t save recordings" borra las grabaciones tras procesarlas, no las mantiene en casa ([Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)).',
           '**Google:** Gemini for Home está sustituyendo al Asistente de Google en altavoces y pantallas, en acceso anticipado; un hogar que cambia no puede volver atrás ([Ayuda de Google](https://support.google.com/googlehome/answer/16618650)).',
           '**Siri:** las peticiones se procesan en el dispositivo siempre que es posible, algunas van a Apple, y Apple no guarda audio salvo que lo autorices ([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).',
           '**Home Assistant:** con voz a texto y texto a voz locales, el audio se queda en tu hardware; el servicio opcional Home Assistant Link envía la voz a la nube ([Home Assistant](https://www.home-assistant.io/voice-pe/)).',
@@ -792,6 +795,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/)',
           '[Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)',
           '[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)',
+          '[Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)',
         ],
       },
       relatedReading: {
@@ -910,7 +914,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**클라우드 음성 어시스턴트는 스피커가 아니라 업체 서버에서 요청을 인식하고 답합니다.** 스피커는 호출어를 기기에서 대기하며, 그 뒤에 하는 말은 업체로 전송됩니다.',
         items: [
-          '**Alexa:** 2025년 3월 28일부터 일부 Echo 모델에 있던 "Do Not Send Voice Recordings" 옵션이 없어졌고 음성은 Amazon 클라우드로 전송됩니다([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). "Don\'t save recordings" 설정은 처리 후 녹음을 삭제할 뿐 음성을 집 안에 두지는 않습니다.',
+          '**Alexa:** 2025년 3월 28일부터 일부 Echo 모델에 있던 "Do Not Send Voice Recordings" 옵션이 없어졌고 음성은 Amazon 클라우드로 전송됩니다([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). "Don\'t save recordings" 설정은 처리 후 녹음을 삭제할 뿐 음성을 집 안에 두지는 않습니다 ([Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)).',
           '**Google:** Gemini for Home이 스피커와 디스플레이의 Google 어시스턴트를 대체하고 있으며 조기 체험 단계입니다. 전환한 가정은 되돌릴 수 없습니다([Google 도움말](https://support.google.com/googlehome/answer/16618650)).',
           '**Siri:** 가능한 경우 기기에서 처리하고 일부는 Apple로 보내며, 동의하지 않으면 Apple은 음성을 저장하지 않습니다([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).',
           '**Home Assistant:** 음성 인식과 음성 합성을 로컬로 구성하면 음성은 사용자 하드웨어에 남습니다. 선택 사항인 Home Assistant Link는 음성을 클라우드로 보냅니다([Home Assistant](https://www.home-assistant.io/voice-pe/)).',
@@ -997,6 +1001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/)',
           '[Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)',
           '[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)',
+          '[Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)',
         ],
       },
       relatedReading: {
@@ -1115,7 +1120,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Un assistant vocal cloud reconnaît et traite votre demande sur les serveurs du fournisseur, pas dans l\'enceinte.** L\'enceinte écoute localement le mot d\'activation ; ce que vous dites ensuite part chez le fournisseur.',
         items: [
-          '**Alexa :** depuis le 28 mars 2025, l\'option « Do Not Send Voice Recordings » a disparu des rares modèles Echo qui la proposaient ; l\'audio part dans le cloud d\'Amazon ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). Le réglage « Don\'t save recordings » efface les enregistrements après traitement, sans les garder chez vous.',
+          '**Alexa :** depuis le 28 mars 2025, l\'option « Do Not Send Voice Recordings » a disparu des rares modèles Echo qui la proposaient ; l\'audio part dans le cloud d\'Amazon ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). Le réglage « Don\'t save recordings » efface les enregistrements après traitement, sans les garder chez vous ([Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)).',
           '**Google :** Gemini for Home remplace l\'Assistant Google sur les enceintes et écrans, en accès anticipé ; un foyer qui bascule ne peut plus revenir en arrière ([Aide Google](https://support.google.com/googlehome/answer/16618650)).',
           '**Siri :** les demandes sont traitées sur l\'appareil quand c\'est possible, certaines vont chez Apple, et Apple ne conserve pas l\'audio sans votre accord ([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).',
           '**Home Assistant :** avec la reconnaissance et la synthèse vocales locales, l\'audio reste sur votre matériel ; le service optionnel Home Assistant Link envoie la voix dans le cloud ([Home Assistant](https://www.home-assistant.io/voice-pe/)).',
@@ -1202,6 +1207,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/)',
           '[Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)',
           '[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)',
+          '[Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)',
         ],
       },
       relatedReading: {
@@ -1320,7 +1326,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**クラウド音声アシスタントは、スピーカーではなく事業者のサーバーで認識と応答を行います。** スピーカーはウェイクワードを端末内で待ち受け、その後の発話は事業者に送られます。',
         items: [
-          '**Alexa：** 2025年3月28日以降、一部の Echo にあった「Do Not Send Voice Recordings」は廃止され、音声は Amazon のクラウドに送られます（[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)）。「Don\'t save recordings」は処理後に録音を削除する設定で、音声を家の中にとどめるものではありません。',
+          '**Alexa：** 2025年3月28日以降、一部の Echo にあった「Do Not Send Voice Recordings」は廃止され、音声は Amazon のクラウドに送られます（[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)）。「Don\'t save recordings」は処理後に録音を削除する設定で、音声を家の中にとどめるものではありません ([Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html))。',
           '**Google：** Gemini for Home がスピーカーやディスプレイの Google アシスタントを置き換えつつあり、早期アクセス中です。切り替えた家は元に戻せません（[Google ヘルプ](https://support.google.com/googlehome/answer/16618650)）。',
           '**Siri：** 可能な限り端末内で処理し、一部は Apple に送られます。同意しない限り音声は保存されません（[Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)）。',
           '**Home Assistant：** 音声認識と音声合成をローカルにすれば音声は自分の機器にとどまります。任意の Home Assistant Link は音声をクラウドに送ります（[Home Assistant](https://www.home-assistant.io/voice-pe/)）。',
@@ -1407,6 +1413,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/)',
           '[Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)',
           '[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)',
+          '[Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)',
         ],
       },
       relatedReading: {
@@ -1525,7 +1532,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**Um assistente de voz na nuvem reconhece e responde o seu pedido nos servidores do provedor, não no alto-falante.** O alto-falante escuta localmente a palavra de ativação; o que você diz depois vai para o provedor.',
         items: [
-          '**Alexa:** desde 28 de março de 2025 a opção "Do Not Send Voice Recordings" deixou de existir nos poucos modelos Echo que a tinham; o áudio vai para a nuvem da Amazon ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). A configuração "Don\'t save recordings" apaga as gravações após o processamento, mas não as mantém em casa.',
+          '**Alexa:** desde 28 de março de 2025 a opção "Do Not Send Voice Recordings" deixou de existir nos poucos modelos Echo que a tinham; o áudio vai para a nuvem da Amazon ([TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)). A configuração "Don\'t save recordings" apaga as gravações após o processamento, mas não as mantém em casa ([Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)).',
           '**Google:** o Gemini for Home está substituindo o Google Assistente em alto-falantes e telas, em acesso antecipado; uma casa que muda não pode voltar ([Ajuda do Google](https://support.google.com/googlehome/answer/16618650)).',
           '**Siri:** os pedidos são processados no aparelho sempre que possível, alguns vão para a Apple, e a Apple não guarda áudio sem a sua permissão ([Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)).',
           '**Home Assistant:** com reconhecimento e síntese de voz locais, o áudio fica no seu hardware; o serviço opcional Home Assistant Link envia a voz para a nuvem ([Home Assistant](https://www.home-assistant.io/voice-pe/)).',
@@ -1612,6 +1619,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/)',
           '[Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)',
           '[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)',
+          '[Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)',
         ],
       },
       relatedReading: {
@@ -1730,7 +1738,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         content:
           '**云端语音助手在服务商的服务器上识别并回答请求，而不是在音箱里。** 音箱在本地监听唤醒词，之后你说的话会发送给服务商。',
         items: [
-          '**Alexa：** 自 2025 年 3 月 28 日起，少数 Echo 机型原有的“Do Not Send Voice Recordings”选项已取消，音频会发往 Amazon 云端（[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)）。“Don\'t save recordings”设置是在处理后删除录音，并不会把音频留在家里。',
+          '**Alexa：** 自 2025 年 3 月 28 日起，少数 Echo 机型原有的“Do Not Send Voice Recordings”选项已取消，音频会发往 Amazon 云端（[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)）。“Don\'t save recordings”设置是在处理后删除录音，并不会把音频留在家里 ([Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html))。',
           '**Google：** Gemini for Home 正在音箱和智能屏上取代 Google Assistant，目前为抢先体验；切换后的家庭无法切回（[Google 帮助](https://support.google.com/googlehome/answer/16618650)）。',
           '**Siri：** 请求尽可能在设备上处理，部分会发给 Apple，除非你同意，Apple 不保存音频（[Apple](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)）。',
           '**Home Assistant：** 使用本地语音识别和语音合成时，音频留在你的硬件上；可选的 Home Assistant Link 会把语音发到云端（[Home Assistant](https://www.home-assistant.io/voice-pe/)）。',
@@ -1817,6 +1825,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '[Voice Preview Edition](https://www.home-assistant.io/voice-pe/)',
           '[Apple Siri](https://www.apple.com/legal/privacy/data/en/ask-siri-dictation/)',
           '[TechCrunch](https://techcrunch.com/2025/03/15/amazons-echo-will-send-all-voice-recordings-to-the-cloud-starting-march-28)',
+          '[Yahoo News](https://www.yahoo.com/news/amazon-ends-feature-that-allowed-some-echo-users-to-withhold-sending-voice-recordings-to-company-185756216.html)',
         ],
       },
       relatedReading: {
