@@ -11,78 +11,78 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "70b-models-consumer-hardware",
+        "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
+        "url": "/local-llms/70b-models-consumer-hardware",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "apple-silicon-m5-local-llm",
+        "title": "Apple Silicon for Local LLM 2026: M5 Pro vs M5 Max vs Mac Studio Compared",
+        "url": "/local-llms/apple-silicon-m5-local-llm",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "deepseek-local-china-data-privacy-2026",
+        "title": "Does Local DeepSeek Solve the China Data Problem? 2026",
+        "url": "/local-llms/deepseek-local-china-data-privacy-2026",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "llm-quantization-explained",
+        "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
+        "url": "/local-llms/llm-quantization-explained",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-ai-code-review-vs-coderabbit-2026",
+        "title": "Local AI Code Review vs. CodeRabbit: Is DIY Worth It?",
+        "url": "/local-llms/local-ai-code-review-vs-coderabbit",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-llm-cost-calculator-build-vs-rent-2026",
+        "title": "Local AI vs Cloud AI: Cost Calculator (Build vs Rent) 2026",
+        "url": "/local-llms/local-llm-cost-calculator-build-vs-rent-2026",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-llm-limitations",
+        "title": "Local LLM vs Cloud API: When to Use Each (2026 Trade-offs)",
+        "url": "/local-llms/local-llm-limitations",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-llm-on-laptop",
+        "title": "Local LLM on a Laptop: What Runs on 8GB, 16GB & Apple Silicon (2026)",
+        "url": "/local-llms/local-llm-on-laptop",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "local-llm-one-click-installers",
         "title": "Ollama vs LM Studio vs Jan AI vs GPT4All: Which Local LLM Installer in 2026? (Comparison + Install Guide)",
         "url": "/local-llms/local-llm-one-click-installers",
         "dateModified": "2026-12-13",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
-        "url": "/power-local-llm/best-local-llm-apps-android-2026",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
-        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "browseros-review",
-        "title": "BrowserOS Review: Open-Source AI Browser With Local Ollama and LM Studio Support",
-        "url": "/power-local-llm/browseros-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "build-local-voice-assistant-2026",
-        "title": "Build a Fully Offline Voice Assistant in 2026: Whisper + LLM + Piper (Step-by-Step)",
-        "url": "/power-local-llm/build-local-voice-assistant-2026",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "easiest-local-ai-app-windows-mac-linux",
-        "title": "Easiest Local AI App for Windows, Mac, and Linux (2026)",
-        "url": "/power-local-llm/easiest-local-ai-app-windows-mac-linux",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "github-copilot-cli-review",
-        "title": "GitHub Copilot CLI Review: Cloud-Backed by Default, Local via BYOK",
-        "url": "/power-local-llm/github-copilot-cli-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "gpt4all-review",
-        "title": "GPT4All Review: Free Offline AI Chat App by Nomic AI",
-        "url": "/power-local-llm/gpt4all-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "lm-studio-vs-jan-vs-gpt4all-2026",
-        "title": "LM Studio vs Jan vs GPT4All: Which Local AI App Wins in 2026",
-        "url": "/power-local-llm/lm-studio-vs-jan-vs-gpt4all",
-        "dateModified": "2026-12-13",
-        "tier": "about"
       }
     ],
-    "totalCount": 406,
+    "totalCount": 408,
     "capped": true
   },
   "llama.cpp": {
@@ -97,9 +97,65 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "70b-models-consumer-hardware",
+        "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
+        "url": "/local-llms/70b-models-consumer-hardware",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "apple-silicon-m5-local-llm",
+        "title": "Apple Silicon for Local LLM 2026: M5 Pro vs M5 Max vs Mac Studio Compared",
+        "url": "/local-llms/apple-silicon-m5-local-llm",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "gmktec-evo-x5-pro-local-ai-workstation",
+        "title": "GMKtec EVO-X5 Pro vs DGX Spark: Specs, Price and Verdict",
+        "url": "/local-llms/gmktec-evo-x5-pro-local-ai-workstation",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "llm-quantization-explained",
+        "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
+        "url": "/local-llms/llm-quantization-explained",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "local-llm-one-click-installers",
         "title": "Ollama vs LM Studio vs Jan AI vs GPT4All: Which Local LLM Installer in 2026? (Comparison + Install Guide)",
         "url": "/local-llms/local-llm-one-click-installers",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-llm-openai-compatible-api",
+        "title": "LM Studio, Ollama, vLLM & llama.cpp OpenAI-Compatible API: Python, Node.js, Aider, Cline & Roo Code (2026)",
+        "url": "/local-llms/local-llm-openai-compatible-api",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "on-prem-air-gapped-local-llm",
+        "title": "On-Prem Air-Gapped Local LLMs: Isolated Deployment for Classified Environments",
+        "url": "/local-llms/on-prem-air-gapped-local-llm",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "text-generation-webui-vs-vllm-vs-llamacpp",
+        "title": "Text-Generation-WebUI vs vLLM vs llama.cpp in 2026: Inference Engine Comparison",
+        "url": "/local-llms/text-generation-webui-vs-vllm-vs-llamacpp",
         "dateModified": "2026-12-13",
         "tier": "about"
       },
@@ -110,65 +166,9 @@
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
         "dateModified": "2026-12-13",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
-        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "gpt4all-review",
-        "title": "GPT4All Review: Free Offline AI Chat App by Nomic AI",
-        "url": "/power-local-llm/gpt4all-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "layla-review",
-        "title": "Layla Review: On-Device AI Companion App for Android and iOS",
-        "url": "/power-local-llm/layla-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-android-guide",
-        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-android-guide",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "msty-review",
-        "title": "Msty Review: Local + Cloud Chat in One Desktop App",
-        "url": "/power-local-llm/msty-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "odysseus-review",
-        "title": "Odysseus Review: The Self-Hosted AI Workspace",
-        "url": "/power-local-llm/odysseus-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "llm-quantization-explained",
-        "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
-        "url": "/local-llms/llm-quantization-explained",
-        "dateModified": "2026-12-12",
-        "tier": "about"
       }
     ],
-    "totalCount": 218,
+    "totalCount": 217,
     "capped": true
   },
   "vLLM": {
@@ -183,9 +183,57 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
+        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
+        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-ai-code-review-vs-coderabbit-2026",
+        "title": "Local AI Code Review vs. CodeRabbit: Is DIY Worth It?",
+        "url": "/local-llms/local-ai-code-review-vs-coderabbit",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "local-ai-workstations-strix-halo-vs-dgx-spark",
         "title": "Local AI Workstations: AMD Strix Halo vs. NVIDIA DGX Spark",
         "url": "/local-llms/local-ai-workstations-strix-halo-vs-dgx-spark",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-llm-openai-compatible-api",
+        "title": "LM Studio, Ollama, vLLM & llama.cpp OpenAI-Compatible API: Python, Node.js, Aider, Cline & Roo Code (2026)",
+        "url": "/local-llms/local-llm-openai-compatible-api",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "nvidia-dgx-spark-local-ai-workstation",
+        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
+        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "on-prem-air-gapped-local-llm",
+        "title": "On-Prem Air-Gapped Local LLMs: Isolated Deployment for Classified Environments",
+        "url": "/local-llms/on-prem-air-gapped-local-llm",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "text-generation-webui-vs-vllm-vs-llamacpp",
+        "title": "Text-Generation-WebUI vs vLLM vs llama.cpp in 2026: Inference Engine Comparison",
+        "url": "/local-llms/text-generation-webui-vs-vllm-vs-llamacpp",
         "dateModified": "2026-12-13",
         "tier": "about"
       },
@@ -203,54 +251,6 @@
         "title": "GitHub Copilot CLI Review: Cloud-Backed by Default, Local via BYOK",
         "url": "/power-local-llm/github-copilot-cli-review",
         "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "odysseus-review",
-        "title": "Odysseus Review: The Self-Hosted AI Workspace",
-        "url": "/power-local-llm/odysseus-review",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "kilo-code-review",
-        "title": "Kilo Code Review: The Open-Source Coding Agent Now Owned by Anaconda",
-        "url": "/power-local-llm/kilo-code-review",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-run-serve-compared",
-        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
-        "url": "/power-local-llm/local-llm-run-serve-compared",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "nanobot-review",
-        "title": "Nanobot Review: A Self-Hosted AI Agent Framework",
-        "url": "/power-local-llm/nanobot-review",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-stack-use-case",
-        "title": "Best Local LLM Stack by Use Case 2026: Writing, Coding, RAG, Agents",
-        "url": "/local-llms/best-local-llm-stack-use-case",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "double-local-llm-speed",
-        "title": "How to Speed Up a Local LLM: Settings That Change Tokens per Second",
-        "url": "/local-llms/double-local-llm-speed",
-        "dateModified": "2026-12-11",
         "tier": "about"
       }
     ],
@@ -394,6 +394,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "text-generation-webui-vs-vllm-vs-llamacpp",
+        "title": "Text-Generation-WebUI vs vLLM vs llama.cpp in 2026: Inference Engine Comparison",
+        "url": "/local-llms/text-generation-webui-vs-vllm-vs-llamacpp",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
@@ -416,27 +424,19 @@
         "url": "/power-local-llm/lmdeploy-review",
         "dateModified": "2026-09-19",
         "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "vla-models-robots-local-inference",
-        "title": "Running LLMs and VLA Models On-Robot 2026: What Fits, What Doesn't",
-        "url": "/power-local-llm/vla-models-robots-local-inference",
-        "dateModified": "2026-09-02",
-        "tier": "mentioned"
       }
     ],
-    "totalCount": 10,
-    "capped": false
+    "totalCount": 11,
+    "capped": true
   },
   "MLC LLM": {
     "articles": [
       {
         "cluster": "power-local-llm",
         "slug": "mlc-llm-explained",
-        "title": "MLC LLM Explained 2026: Compile Once, Run on Phones and Browsers",
+        "title": "MLC LLM Explained 2026: Compile for Phones and Browsers",
         "url": "/power-local-llm/mlc-llm-explained",
-        "dateModified": "2026-09-06",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -500,7 +500,7 @@
         "slug": "mobile-llm-models-phi4-gemma-smollm",
         "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
         "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
@@ -583,17 +583,17 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "70b-models-consumer-hardware",
+        "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
+        "url": "/local-llms/70b-models-consumer-hardware",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "text-generation-webui-vs-vllm-vs-llamacpp",
         "title": "Text-Generation-WebUI vs vLLM vs llama.cpp in 2026: Inference Engine Comparison",
         "url": "/local-llms/text-generation-webui-vs-vllm-vs-llamacpp",
-        "dateModified": "2026-08-29",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "odysseus-review",
-        "title": "Odysseus Review: The Self-Hosted AI Workspace",
-        "url": "/power-local-llm/odysseus-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
@@ -790,6 +790,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-llm-fine-tuning-framework-2026",
+        "title": "Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud",
+        "url": "/local-llms/best-llm-fine-tuning-framework",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-llm-run-serve-compared",
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
@@ -819,14 +827,6 @@
         "title": "vllm-mlx Review: vLLM-Style Serving for Apple Silicon",
         "url": "/power-local-llm/vllm-mlx-review",
         "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-llm-fine-tuning-framework-2026",
-        "title": "Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud",
-        "url": "/local-llms/best-llm-fine-tuning-framework",
-        "dateModified": "2026-10-19",
         "tier": "about"
       },
       {
@@ -877,9 +877,41 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "llm-quantization-explained",
+        "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
+        "url": "/local-llms/llm-quantization-explained",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-llm-on-laptop",
+        "title": "Local LLM on a Laptop: What Runs on 8GB, 16GB & Apple Silicon (2026)",
+        "url": "/local-llms/local-llm-on-laptop",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "local-llm-one-click-installers",
         "title": "Ollama vs LM Studio vs Jan AI vs GPT4All: Which Local LLM Installer in 2026? (Comparison + Install Guide)",
         "url": "/local-llms/local-llm-one-click-installers",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-llm-openai-compatible-api",
+        "title": "LM Studio, Ollama, vLLM & llama.cpp OpenAI-Compatible API: Python, Node.js, Aider, Cline & Roo Code (2026)",
+        "url": "/local-llms/local-llm-openai-compatible-api",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "qwen-local-deployment-guide-2026",
+        "title": "Qwen Local Deployment Guide 2026: Qwen 3.6 27B, Coder & VL Hardware Tiers",
+        "url": "/local-llms/qwen-local-deployment-guide-2026",
         "dateModified": "2026-12-13",
         "tier": "about"
       },
@@ -912,38 +944,6 @@
         "slug": "easiest-local-ai-app-windows-mac-linux",
         "title": "Easiest Local AI App for Windows, Mac, and Linux (2026)",
         "url": "/power-local-llm/easiest-local-ai-app-windows-mac-linux",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "lm-studio-vs-jan-vs-gpt4all-2026",
-        "title": "LM Studio vs Jan vs GPT4All: Which Local AI App Wins in 2026",
-        "url": "/power-local-llm/lm-studio-vs-jan-vs-gpt4all",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-app-non-technical-users",
-        "title": "Best Local AI App for Non-Technical Users (2026)",
-        "url": "/power-local-llm/local-ai-app-non-technical-users",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-android-guide",
-        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-android-guide",
-        "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-llm-app-alternatives",
-        "title": "Local LLM App Alternatives in 2026: Options to LM Studio, Ollama, Open WebUI and PocketPal AI",
-        "url": "/power-local-llm/local-llm-app-alternatives",
         "dateModified": "2026-12-13",
         "tier": "about"
       }
@@ -1197,6 +1197,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "anythingllm-mobile-review",
+        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
+        "url": "/power-local-llm/anythingllm-mobile-review",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "lm-studio-vs-jan-vs-gpt4all-2026",
         "title": "LM Studio vs Jan vs GPT4All: Which Local AI App Wins in 2026",
         "url": "/power-local-llm/lm-studio-vs-jan-vs-gpt4all",
@@ -1256,14 +1264,6 @@
         "slug": "best-local-llm-apps-mac",
         "title": "Best Local LLM Apps for Mac in 2026: LM Studio, Ollama, Jan and 5 More",
         "url": "/power-local-llm/best-local-llm-apps-mac",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "librechat-review-2026",
-        "title": "LibreChat Review: Self-Hosted ChatGPT Alternative for Local LLMs",
-        "url": "/power-local-llm/librechat-review",
         "dateModified": "2026-12-12",
         "tier": "about"
       }
@@ -1548,6 +1548,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "text-generation-webui-vs-vllm-vs-llamacpp",
+        "title": "Text-Generation-WebUI vs vLLM vs llama.cpp in 2026: Inference Engine Comparison",
+        "url": "/local-llms/text-generation-webui-vs-vllm-vs-llamacpp",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "gpt4all-review",
         "title": "GPT4All Review: Free Offline AI Chat App by Nomic AI",
@@ -1569,14 +1577,6 @@
         "title": "Mac Mini M6 as Local AI Server: Always-On LLM, Whisper, RAG, Voice Assistant",
         "url": "/local-llms/mac-mini-m5-local-ai-server",
         "dateModified": "2026-11-28",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "alpaca-review",
-        "title": "Alpaca Review: The GNOME Desktop Chat Client for Ollama",
-        "url": "/power-local-llm/alpaca-review",
-        "dateModified": "2026-11-18",
         "tier": "mentioned"
       }
     ],
@@ -1620,7 +1620,7 @@
         "slug": "open-interpreter-review",
         "title": "Open Interpreter Review: Same Name, Rust Core, New License",
         "url": "/power-local-llm/open-interpreter-review",
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -2325,6 +2325,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "text-generation-webui-vs-vllm-vs-llamacpp",
+        "title": "Text-Generation-WebUI vs vLLM vs llama.cpp in 2026: Inference Engine Comparison",
+        "url": "/local-llms/text-generation-webui-vs-vllm-vs-llamacpp",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "sillytavern-review",
         "title": "SillyTavern in 2026: The Free Frontend for AI Character Roleplay and Long-Form Chat",
         "url": "/local-llms/sillytavern-review",
@@ -2337,14 +2345,6 @@
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
         "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "text-generation-webui-vs-vllm-vs-llamacpp",
-        "title": "Text-Generation-WebUI vs vLLM vs llama.cpp in 2026: Inference Engine Comparison",
-        "url": "/local-llms/text-generation-webui-vs-vllm-vs-llamacpp",
-        "dateModified": "2026-08-29",
         "tier": "about"
       },
       {
@@ -2897,6 +2897,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "local-llm-openai-compatible-api",
+        "title": "LM Studio, Ollama, vLLM & llama.cpp OpenAI-Compatible API: Python, Node.js, Aider, Cline & Roo Code (2026)",
+        "url": "/local-llms/local-llm-openai-compatible-api",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "best-ai-coding-assistant-local-llm",
         "title": "Best AI Coding Assistant for Local LLM 2026: Cursor vs Continue.dev vs Cody Compared",
         "url": "/local-llms/best-ai-coding-assistant-local-llm",
@@ -2917,14 +2925,6 @@
         "title": "Local AI Agents in 2026: What Actually Works (And What Still Fails)",
         "url": "/power-local-llm/autonomous-local-agents-actually-work",
         "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llm-openai-compatible-api",
-        "title": "LM Studio, Ollama, vLLM & llama.cpp OpenAI-Compatible API: Python, Node.js, Aider, Cline & Roo Code (2026)",
-        "url": "/local-llms/local-llm-openai-compatible-api",
-        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -3059,6 +3059,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "voicebox-review",
+        "title": "Voicebox Review: Open-Source Local Voice Studio",
+        "url": "/power-local-llm/voicebox-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "continue-dev-review",
         "title": "Continue.dev Review: Why the Open-Source Coding Assistant Shut Down",
         "url": "/power-local-llm/continue-dev-review",
@@ -3078,14 +3086,6 @@
         "slug": "pearai-review",
         "title": "PearAI Review: The Free VS Code Fork With a Rocky Start",
         "url": "/power-local-llm/pearai-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "voicebox-review",
-        "title": "Voicebox Review: Open-Source Local Voice Studio",
-        "url": "/power-local-llm/voicebox-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
@@ -3286,7 +3286,7 @@
         "slug": "opencode-review",
         "title": "OpenCode Review: The Open-Source Terminal Coding Agent",
         "url": "/power-local-llm/opencode-review",
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
@@ -3410,19 +3410,19 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "local-llm-openai-compatible-api",
+        "title": "LM Studio, Ollama, vLLM & llama.cpp OpenAI-Compatible API: Python, Node.js, Aider, Cline & Roo Code (2026)",
+        "url": "/local-llms/local-llm-openai-compatible-api",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "github-copilot-cli-review",
         "title": "GitHub Copilot CLI Review: Cloud-Backed by Default, Local via BYOK",
         "url": "/power-local-llm/github-copilot-cli-review",
         "dateModified": "2026-12-13",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llm-openai-compatible-api",
-        "title": "LM Studio, Ollama, vLLM & llama.cpp OpenAI-Compatible API: Python, Node.js, Aider, Cline & Roo Code (2026)",
-        "url": "/local-llms/local-llm-openai-compatible-api",
-        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -3482,7 +3482,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 46,
+    "totalCount": 47,
     "capped": true
   },
   "ShellGPT": {
@@ -3596,7 +3596,7 @@
         "slug": "anythingllm-mobile-review",
         "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
         "url": "/power-local-llm/anythingllm-mobile-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -3649,17 +3649,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "gpt4all-review",
-        "title": "GPT4All Review: Free Offline AI Chat App by Nomic AI",
-        "url": "/power-local-llm/gpt4all-review",
+        "slug": "best-embedding-models-local-rag-2026",
+        "title": "Best Local Embedding Models for RAG in 2026 (Tested on Real Documents)",
+        "url": "/power-local-llm/best-embedding-models-local-rag-2026",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "lm-studio-vs-jan-vs-gpt4all-2026",
-        "title": "LM Studio vs Jan vs GPT4All: Which Local AI App Wins in 2026",
-        "url": "/power-local-llm/lm-studio-vs-jan-vs-gpt4all",
+        "slug": "gpt4all-review",
+        "title": "GPT4All Review: Free Offline AI Chat App by Nomic AI",
+        "url": "/power-local-llm/gpt4all-review",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
@@ -3897,6 +3897,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "langflow-visual-ai-orchestration-review",
+        "title": "Langflow Review: The IBM-Owned Alternative to Flowise",
+        "url": "/power-local-llm/langflow-visual-ai-orchestration-review",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "dify-ai-workflow-builder-review",
         "title": "Dify Review: Open-Source LLMOps Platform vs. LangChain, Flowise",
         "url": "/power-local-llm/dify-ai-workflow-builder-review",
@@ -3925,14 +3933,6 @@
         "title": "Enterprise Chatbot Deployment with Local LLMs: Internal Helpdesk & HR Bots (2026)",
         "url": "/power-local-llm/enterprise-chatbot-deployment-helpdesk-hr-bots",
         "dateModified": "2026-09-03",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "langflow-visual-ai-orchestration-review",
-        "title": "Langflow Review: The IBM-Owned Alternative to Flowise",
-        "url": "/power-local-llm/langflow-visual-ai-orchestration-review",
-        "dateModified": "2026-09-02",
         "tier": "about"
       },
       {
@@ -3970,7 +3970,7 @@
         "slug": "langflow-visual-ai-orchestration-review",
         "title": "Langflow Review: The IBM-Owned Alternative to Flowise",
         "url": "/power-local-llm/langflow-visual-ai-orchestration-review",
-        "dateModified": "2026-09-02",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -4044,6 +4044,14 @@
         "tier": "about"
       },
       {
+        "cluster": "power-local-llm",
+        "slug": "haystack-deepset-rag-framework-review",
+        "title": "Haystack Review: deepset's RAG Framework vs. LangChain and LlamaIndex",
+        "url": "/power-local-llm/haystack-deepset-rag-framework-review",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
         "cluster": "local-llms",
         "slug": "best-local-rag-tools",
         "title": "Best Local RAG Tools in 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain and Vector Databases",
@@ -4098,14 +4106,6 @@
         "url": "/power-local-llm/qdrant-review",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "ragflow-document-understanding-rag-review",
-        "title": "RAGFlow Review: Citation-Grade RAG for Complex Documents",
-        "url": "/power-local-llm/ragflow-document-understanding-rag-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
       }
     ],
     "totalCount": 28,
@@ -4118,7 +4118,7 @@
         "slug": "haystack-deepset-rag-framework-review",
         "title": "Haystack Review: deepset's RAG Framework vs. LangChain and LlamaIndex",
         "url": "/power-local-llm/haystack-deepset-rag-framework-review",
-        "dateModified": "2026-09-02",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -4324,10 +4324,34 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-llm-observability-tools-2026",
+        "title": "Best LLM Observability Tool 2026: Langfuse vs LangSmith vs Helicone",
+        "url": "/local-llms/best-llm-observability-tools",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "flowise-ai-visual-workflow-builder-review",
         "title": "Flowise Review: Visual LangChain Workflow Builder Is Discontinued",
         "url": "/power-local-llm/flowise-ai-visual-workflow-builder-review",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "haystack-deepset-rag-framework-review",
+        "title": "Haystack Review: deepset's RAG Framework vs. LangChain and LlamaIndex",
+        "url": "/power-local-llm/haystack-deepset-rag-framework-review",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "langflow-visual-ai-orchestration-review",
+        "title": "Langflow Review: The IBM-Owned Alternative to Flowise",
+        "url": "/power-local-llm/langflow-visual-ai-orchestration-review",
         "dateModified": "2026-12-13",
         "tier": "about"
       },
@@ -4370,30 +4394,6 @@
         "url": "/power-local-llm/cognee-review",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "crewai-review",
-        "title": "CrewAI Review: Features, Pricing, Alternatives",
-        "url": "/power-local-llm/crewai-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "dify-ai-workflow-builder-review",
-        "title": "Dify Review: Open-Source LLMOps Platform vs. LangChain, Flowise",
-        "url": "/power-local-llm/dify-ai-workflow-builder-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "docker-model-runner-review",
-        "title": "Docker Model Runner Review: Local LLMs via the Docker CLI",
-        "url": "/power-local-llm/docker-model-runner-review",
-        "dateModified": "2026-12-11",
-        "tier": "about"
       }
     ],
     "totalCount": 43,
@@ -4407,6 +4407,14 @@
         "title": "CrewAI Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/crewai-review",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-ai-agent-framework-2026",
+        "title": "Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n",
+        "url": "/local-llms/best-ai-agent-framework",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -4472,14 +4480,6 @@
         "url": "/power-local-llm/superagi-review",
         "dateModified": "2026-09-07",
         "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-ai-agent-framework-2026",
-        "title": "Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n",
-        "url": "/local-llms/best-ai-agent-framework",
-        "dateModified": "2026-08-28",
-        "tier": "about"
       }
     ],
     "totalCount": 23,
@@ -4493,6 +4493,14 @@
         "title": "AutoGen Review: Maintenance-Mode Status & AG2 Fork",
         "url": "/power-local-llm/autogen-review",
         "dateModified": "2026-09-05",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-ai-agent-framework-2026",
+        "title": "Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n",
+        "url": "/local-llms/best-ai-agent-framework",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -4552,14 +4560,6 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "best-ai-agent-framework-2026",
-        "title": "Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n",
-        "url": "/local-llms/best-ai-agent-framework",
-        "dateModified": "2026-08-28",
-        "tier": "about"
-      },
-      {
         "cluster": "power-local-llm",
         "slug": "gpt-engineer-review",
         "title": "GPT Engineer Review: Archived on GitHub, App Now Lovable",
@@ -4579,6 +4579,14 @@
         "title": "Microsoft Agent Framework Review: Features, Pricing, Alternatives",
         "url": "/power-local-llm/microsoft-agent-framework-review",
         "dateModified": "2026-09-06",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-ai-agent-framework-2026",
+        "title": "Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n",
+        "url": "/local-llms/best-ai-agent-framework",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -4611,14 +4619,6 @@
         "title": "AutoGen Review: Maintenance-Mode Status & AG2 Fork",
         "url": "/power-local-llm/autogen-review",
         "dateModified": "2026-09-05",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-ai-agent-framework-2026",
-        "title": "Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n",
-        "url": "/local-llms/best-ai-agent-framework",
-        "dateModified": "2026-08-28",
         "tier": "about"
       },
       {
@@ -4714,6 +4714,22 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-agent-framework-2026",
+        "title": "Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n",
+        "url": "/local-llms/best-ai-agent-framework",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-llm-observability-tools-2026",
+        "title": "Best LLM Observability Tool 2026: Langfuse vs LangSmith vs Helicone",
+        "url": "/local-llms/best-llm-observability-tools",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "autonomous-local-agents-actually-work",
         "title": "Local AI Agents in 2026: What Actually Works (And What Still Fails)",
@@ -4738,14 +4754,6 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "best-llm-observability-tools-2026",
-        "title": "Best LLM Observability Tool 2026: Langfuse vs LangSmith vs Helicone",
-        "url": "/local-llms/best-llm-observability-tools",
-        "dateModified": "2026-11-03",
-        "tier": "about"
-      },
-      {
         "cluster": "power-local-llm",
         "slug": "langchain-review",
         "title": "LangChain Review: Features, Pricing, Alternatives",
@@ -4762,14 +4770,6 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "best-ai-agent-framework-2026",
-        "title": "Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n",
-        "url": "/local-llms/best-ai-agent-framework",
-        "dateModified": "2026-08-28",
-        "tier": "about"
-      },
-      {
         "cluster": "power-local-llm",
         "slug": "flowise-ai-visual-workflow-builder-review",
         "title": "Flowise Review: Visual LangChain Workflow Builder Is Discontinued",
@@ -4778,11 +4778,11 @@
         "tier": "mentioned"
       },
       {
-        "cluster": "local-llms",
-        "slug": "best-local-llm-stack-use-case",
-        "title": "Best Local LLM Stack by Use Case 2026: Writing, Coding, RAG, Agents",
-        "url": "/local-llms/best-local-llm-stack-use-case",
-        "dateModified": "2026-12-11",
+        "cluster": "power-local-llm",
+        "slug": "haystack-deepset-rag-framework-review",
+        "title": "Haystack Review: deepset's RAG Framework vs. LangChain and LlamaIndex",
+        "url": "/power-local-llm/haystack-deepset-rag-framework-review",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
     ],
@@ -4945,6 +4945,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-deep-research-review",
+        "title": "Local Deep Research Review: Self-Hosted, Cited AI Research Agent",
+        "url": "/power-local-llm/local-deep-research-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "coil-review",
         "title": "Coil Review: A Mac Agent Harness That Shows Which Model Answered",
         "url": "/power-local-llm/coil-review",
@@ -4972,14 +4980,6 @@
         "slug": "intentkit-review",
         "title": "IntentKit Review: Self-Hosted Agent Cluster With Built-In APIs",
         "url": "/power-local-llm/intentkit-review",
-        "dateModified": "2026-09-19",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-deep-research-review",
-        "title": "Local Deep Research Review: Self-Hosted, Cited AI Research Agent",
-        "url": "/power-local-llm/local-deep-research-review",
         "dateModified": "2026-09-19",
         "tier": "mentioned"
       },
@@ -5018,7 +5018,7 @@
         "slug": "opencode-review",
         "title": "OpenCode Review: The Open-Source Terminal Coding Agent",
         "url": "/power-local-llm/opencode-review",
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
     ],
@@ -5493,6 +5493,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "macwhisper-review",
+        "title": "MacWhisper Review: Local Speech-to-Text for Mac",
+        "url": "/power-local-llm/macwhisper-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "funclip-review",
         "title": "FunClip Review: Self-Hosted AI Video Clipping With FunASR",
         "url": "/power-local-llm/funclip-review",
@@ -5504,14 +5512,6 @@
         "slug": "meetily-review",
         "title": "Meetily Review: Local, Privacy-First AI Meeting Notes",
         "url": "/power-local-llm/meetily-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "mlc-chat-review",
-        "title": "MLC Chat Review: The Mobile App Built on MLC LLM, Assessed Honestly",
-        "url": "/power-local-llm/mlc-chat-review",
         "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
@@ -5587,17 +5587,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-local-tts-raspberry-pi",
-        "title": "Best Local TTS Engine for Raspberry Pi (2026)",
-        "url": "/power-local-llm/best-local-tts-raspberry-pi",
-        "dateModified": "2026-12-12",
+        "slug": "piper-vs-chatterbox-tts",
+        "title": "Piper vs Chatterbox TTS (2026): Fast Local Speech or Voice Cloning?",
+        "url": "/power-local-llm/piper-vs-chatterbox-tts",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "voice-assistant-local-mobile-offline",
-        "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
-        "url": "/power-local-llm/voice-assistant-local-mobile-offline",
+        "slug": "best-local-tts-raspberry-pi",
+        "title": "Best Local TTS Engine for Raspberry Pi (2026)",
+        "url": "/power-local-llm/best-local-tts-raspberry-pi",
         "dateModified": "2026-12-12",
         "tier": "mentioned"
       }
@@ -5687,9 +5687,9 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "build-local-voice-assistant-2026",
-        "title": "Build a Fully Offline Voice Assistant in 2026: Whisper + LLM + Piper (Step-by-Step)",
-        "url": "/power-local-llm/build-local-voice-assistant-2026",
+        "slug": "best-local-tts-nvidia-gpu",
+        "title": "Best Local TTS Engine for an NVIDIA GPU Setup (2026)",
+        "url": "/power-local-llm/best-local-tts-nvidia-gpu",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
@@ -5698,15 +5698,15 @@
         "slug": "best-tts-for-ollama",
         "title": "Best TTS for Ollama (2026): Adding Voice Output to a Local LLM Setup",
         "url": "/power-local-llm/best-tts-for-ollama",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "mlc-chat-review",
-        "title": "MLC Chat Review: The Mobile App Built on MLC LLM, Assessed Honestly",
-        "url": "/power-local-llm/mlc-chat-review",
-        "dateModified": "2026-12-11",
+        "slug": "build-local-voice-assistant-2026",
+        "title": "Build a Fully Offline Voice Assistant in 2026: Whisper + LLM + Piper (Step-by-Step)",
+        "url": "/power-local-llm/build-local-voice-assistant-2026",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
     ],
@@ -5728,6 +5728,30 @@
         "slug": "best-local-tts-mac",
         "title": "Best Local TTS Engine for Mac (2026): What Actually Uses Apple Silicon",
         "url": "/power-local-llm/best-local-tts-mac",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-local-tts-nvidia-gpu",
+        "title": "Best Local TTS Engine for an NVIDIA GPU Setup (2026)",
+        "url": "/power-local-llm/best-local-tts-nvidia-gpu",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-tts-for-ollama",
+        "title": "Best TTS for Ollama (2026): Adding Voice Output to a Local LLM Setup",
+        "url": "/power-local-llm/best-tts-for-ollama",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "piper-vs-chatterbox-tts",
+        "title": "Piper vs Chatterbox TTS (2026): Fast Local Speech or Voice Cloning?",
+        "url": "/power-local-llm/piper-vs-chatterbox-tts",
         "dateModified": "2026-12-13",
         "tier": "about"
       },
@@ -5765,34 +5789,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-tts-for-ollama",
-        "title": "Best TTS for Ollama (2026): Adding Voice Output to a Local LLM Setup",
-        "url": "/power-local-llm/best-tts-for-ollama",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-tts-nvidia-gpu",
-        "title": "Best Local TTS Engine for an NVIDIA GPU Setup (2026)",
-        "url": "/power-local-llm/best-local-tts-nvidia-gpu",
-        "dateModified": "2026-11-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "elevenlabs-vs-local-tts-piper-xtts",
-        "title": "Local ElevenLabs Alternatives: Piper vs XTTS v2 (2026)",
-        "url": "/power-local-llm/elevenlabs-vs-local-tts-piper-xtts",
-        "dateModified": "2026-11-19",
         "tier": "about"
       }
     ],
@@ -5819,6 +5819,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-tts-nvidia-gpu",
+        "title": "Best Local TTS Engine for an NVIDIA GPU Setup (2026)",
+        "url": "/power-local-llm/best-local-tts-nvidia-gpu",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-tts-for-ollama",
+        "title": "Best TTS for Ollama (2026): Adding Voice Output to a Local LLM Setup",
+        "url": "/power-local-llm/best-tts-for-ollama",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-tts-voice-cloning-piper-coqui-xtts",
         "title": "Local TTS & Voice Cloning Licenses 2026: Which Engines Allow Commercial Use (Piper, XTTS v2, F5-TTS, Coqui)",
         "url": "/power-local-llm/local-tts-voice-cloning-piper-coqui-xtts",
@@ -5827,26 +5843,10 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "best-tts-for-ollama",
-        "title": "Best TTS for Ollama (2026): Adding Voice Output to a Local LLM Setup",
-        "url": "/power-local-llm/best-tts-for-ollama",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "local-llm-voice-audio-compared",
         "title": "Local Voice & Speech Tools Compared (2026): Text-to-Speech, Speech-to-Text and Voice Agents",
         "url": "/power-local-llm/local-llm-voice-audio-compared",
         "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-tts-nvidia-gpu",
-        "title": "Best Local TTS Engine for an NVIDIA GPU Setup (2026)",
-        "url": "/power-local-llm/best-local-tts-nvidia-gpu",
-        "dateModified": "2026-11-19",
         "tier": "about"
       },
       {
@@ -6145,17 +6145,17 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-ai-on-iphone-guide",
-        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-iphone-guide",
-        "dateModified": "2026-12-12",
+        "slug": "mobile-llm-models-phi4-gemma-smollm",
+        "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
+        "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "mobile-llm-models-phi4-gemma-smollm",
-        "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
-        "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
+        "slug": "local-ai-on-iphone-guide",
+        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
+        "url": "/power-local-llm/local-ai-on-iphone-guide",
         "dateModified": "2026-12-12",
         "tier": "about"
       },
@@ -6195,6 +6195,14 @@
         "title": "PocketPal AI Review: Free, Open-Source On-Device Chat",
         "url": "/power-local-llm/pocketpal-ai-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "anythingllm-mobile-review",
+        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
+        "url": "/power-local-llm/anythingllm-mobile-review",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -6239,26 +6247,18 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "mobile-llm-models-phi4-gemma-smollm",
+        "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
+        "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
         "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "mobile-llm-models-phi4-gemma-smollm",
-        "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
-        "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "anythingllm-mobile-review",
-        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
-        "url": "/power-local-llm/anythingllm-mobile-review",
-        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -6323,6 +6323,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "anythingllm-mobile-review",
+        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
+        "url": "/power-local-llm/anythingllm-mobile-review",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-iphone-2026",
         "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
         "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
@@ -6351,14 +6359,6 @@
         "title": "Build a Local Voice Assistant on Your Phone: Whisper + Local LLM (No Cloud) — 2026",
         "url": "/power-local-llm/voice-assistant-local-mobile-offline",
         "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "anythingllm-mobile-review",
-        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
-        "url": "/power-local-llm/anythingllm-mobile-review",
-        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -6522,7 +6522,7 @@
         "slug": "mobile-llm-models-phi4-gemma-smollm",
         "title": "Best Mobile LLM Models for Phones in 2026: Phi-4 Mini vs Gemma 3 vs SmolLM",
         "url": "/power-local-llm/mobile-llm-models-phi4-gemma-smollm",
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
     ],
@@ -6792,7 +6792,7 @@
         "slug": "anythingllm-mobile-review",
         "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
         "url": "/power-local-llm/anythingllm-mobile-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -7234,6 +7234,22 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "apple-silicon-m5-local-llm",
+        "title": "Apple Silicon for Local LLM 2026: M5 Pro vs M5 Max vs Mac Studio Compared",
+        "url": "/local-llms/apple-silicon-m5-local-llm",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "controlnet-review",
+        "title": "ControlNet Review: Structural Control for Stable Diffusion",
+        "url": "/power-local-llm/controlnet-review",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "diffusionbee-review",
         "title": "DiffusionBee Review: Local Stable Diffusion for Mac",
@@ -7288,22 +7304,6 @@
         "url": "/power-local-llm/local-ai-on-iphone-guide",
         "dateModified": "2026-12-12",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "sillytavern-vs-agnai-vs-risuai-roleplay",
-        "title": "SillyTavern vs Agnai vs RisuAI: Best Local Roleplay Frontend (2026)",
-        "url": "/power-local-llm/sillytavern-vs-agnai-vs-risuai-roleplay",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stableswarmui-review",
-        "title": "SwarmUI Review: The Multi-GPU Stable Diffusion Web UI",
-        "url": "/power-local-llm/stableswarmui-review",
-        "dateModified": "2026-12-12",
-        "tier": "about"
       }
     ],
     "totalCount": 36,
@@ -7317,6 +7317,14 @@
         "title": "ComfyUI Review: Free Node-Based UI for Stable Diffusion & Flux",
         "url": "/power-local-llm/comfyui-review",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "controlnet-review",
+        "title": "ControlNet Review: Structural Control for Stable Diffusion",
+        "url": "/power-local-llm/controlnet-review",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -7382,14 +7390,6 @@
         "url": "/power-local-llm/locally-uncensored-review",
         "dateModified": "2026-12-11",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-video-generation-vs-cloud",
-        "title": "Invideo vs Local AI Video: One Costs a GPU Plus Your Weekend — the Other a Cloud Subscription",
-        "url": "/power-local-llm/local-ai-video-generation-vs-cloud",
-        "dateModified": "2026-11-28",
-        "tier": "about"
       }
     ],
     "totalCount": 28,
@@ -7403,6 +7403,14 @@
         "title": "AUTOMATIC1111 Review: Stable Diffusion WebUI Explained",
         "url": "/power-local-llm/automatic1111-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "controlnet-review",
+        "title": "ControlNet Review: Structural Control for Stable Diffusion",
+        "url": "/power-local-llm/controlnet-review",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -7468,14 +7476,6 @@
         "url": "/power-local-llm/local-llm-images-video-compared",
         "dateModified": "2026-11-20",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "stable-diffusion-forge-review",
-        "title": "Stable Diffusion WebUI Forge Review: Faster, Lower-VRAM AUTOMATIC1111 Fork",
-        "url": "/power-local-llm/stable-diffusion-forge-review",
-        "dateModified": "2026-11-14",
-        "tier": "about"
       }
     ],
     "totalCount": 16,
@@ -7503,6 +7503,14 @@
         "title": "Fooocus Review: The Simplest Local Stable Diffusion UI",
         "url": "/power-local-llm/fooocus-review",
         "dateModified": "2026-12-12",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "controlnet-review",
+        "title": "ControlNet Review: Structural Control for Stable Diffusion",
+        "url": "/power-local-llm/controlnet-review",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -7543,14 +7551,6 @@
         "title": "Local Image, Video & Vision Tools Compared (2026): Generation, Vision and OCR",
         "url": "/power-local-llm/local-llm-images-video-compared",
         "dateModified": "2026-11-20",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "controlnet-review",
-        "title": "ControlNet Review: Structural Control for Stable Diffusion",
-        "url": "/power-local-llm/controlnet-review",
-        "dateModified": "2026-09-06",
         "tier": "about"
       },
       {
@@ -7610,7 +7610,7 @@
         "slug": "controlnet-review",
         "title": "ControlNet Review: Structural Control for Stable Diffusion",
         "url": "/power-local-llm/controlnet-review",
-        "dateModified": "2026-09-06",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -7777,6 +7777,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "obsidian-logseq-ai-plugins",
+        "title": "AI Note-Taking Plugins for Obsidian and Logseq, Compared",
+        "url": "/power-local-llm/obsidian-logseq-ai-plugins",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-knowledge-retrieval-compared",
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -7797,14 +7805,6 @@
         "title": "Copilot for Obsidian Review: Local-Model AI Agent for Your Vault",
         "url": "/power-local-llm/copilot-for-obsidian-review",
         "dateModified": "2026-09-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "obsidian-logseq-ai-plugins",
-        "title": "AI Note-Taking Plugins for Obsidian and Logseq, Compared",
-        "url": "/power-local-llm/obsidian-logseq-ai-plugins",
-        "dateModified": "2026-09-05",
         "tier": "about"
       },
       {
@@ -7863,6 +7863,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "obsidian-logseq-ai-plugins",
+        "title": "AI Note-Taking Plugins for Obsidian and Logseq, Compared",
+        "url": "/power-local-llm/obsidian-logseq-ai-plugins",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "smart-connections-review",
         "title": "Smart Connections Review: Local Semantic Search for Obsidian",
         "url": "/power-local-llm/smart-connections-review",
@@ -7911,14 +7919,6 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "obsidian-logseq-ai-plugins",
-        "title": "AI Note-Taking Plugins for Obsidian and Logseq, Compared",
-        "url": "/power-local-llm/obsidian-logseq-ai-plugins",
-        "dateModified": "2026-09-05",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
         "slug": "local-llm-personal-knowledge-base-2026",
         "title": "Build a Personal Knowledge Base With Local AI: 2026 Stack Guide",
         "url": "/power-local-llm/local-llm-personal-knowledge-base-2026",
@@ -7949,18 +7949,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "bmo-chatbot-review",
-        "title": "BMO Chatbot Review: Lightweight Local AI Sidebar for Obsidian",
-        "url": "/power-local-llm/bmo-chatbot-review",
-        "dateModified": "2026-09-12",
+        "slug": "obsidian-logseq-ai-plugins",
+        "title": "AI Note-Taking Plugins for Obsidian and Logseq, Compared",
+        "url": "/power-local-llm/obsidian-logseq-ai-plugins",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "obsidian-logseq-ai-plugins",
-        "title": "AI Note-Taking Plugins for Obsidian and Logseq, Compared",
-        "url": "/power-local-llm/obsidian-logseq-ai-plugins",
-        "dateModified": "2026-09-05",
+        "slug": "bmo-chatbot-review",
+        "title": "BMO Chatbot Review: Lightweight Local AI Sidebar for Obsidian",
+        "url": "/power-local-llm/bmo-chatbot-review",
+        "dateModified": "2026-09-12",
         "tier": "about"
       },
       {
@@ -8003,6 +8003,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "obsidian-logseq-ai-plugins",
+        "title": "AI Note-Taking Plugins for Obsidian and Logseq, Compared",
+        "url": "/power-local-llm/obsidian-logseq-ai-plugins",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-knowledge-retrieval-compared",
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -8015,14 +8023,6 @@
         "title": "Logseq and Joplin With Local LLMs: Smart Notes Without Cloud Sync (2026)",
         "url": "/power-local-llm/local-llm-with-logseq-and-joplin",
         "dateModified": "2026-10-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "obsidian-logseq-ai-plugins",
-        "title": "AI Note-Taking Plugins for Obsidian and Logseq, Compared",
-        "url": "/power-local-llm/obsidian-logseq-ai-plugins",
-        "dateModified": "2026-09-05",
         "tier": "about"
       },
       {
@@ -8097,6 +8097,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "obsidian-logseq-ai-plugins",
+        "title": "AI Note-Taking Plugins for Obsidian and Logseq, Compared",
+        "url": "/power-local-llm/obsidian-logseq-ai-plugins",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-knowledge-retrieval-compared",
         "title": "Local Knowledge & Retrieval Tools Compared (2026): RAG, Document Chat, Vector Databases, Notes and Search",
         "url": "/power-local-llm/local-llm-knowledge-retrieval-compared",
@@ -8109,14 +8117,6 @@
         "title": "Text Generator Review: Template-Driven AI Writing for Obsidian",
         "url": "/power-local-llm/text-generator-review",
         "dateModified": "2026-09-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "obsidian-logseq-ai-plugins",
-        "title": "AI Note-Taking Plugins for Obsidian and Logseq, Compared",
-        "url": "/power-local-llm/obsidian-logseq-ai-plugins",
-        "dateModified": "2026-09-05",
         "tier": "about"
       },
       {
@@ -8205,18 +8205,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "gpt-engineer-review",
-        "title": "GPT Engineer Review: Archived on GitHub, App Now Lovable",
-        "url": "/power-local-llm/gpt-engineer-review",
-        "dateModified": "2026-12-12",
+        "slug": "local-deep-research-review",
+        "title": "Local Deep Research Review: Self-Hosted, Cited AI Research Agent",
+        "url": "/power-local-llm/local-deep-research-review",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-deep-research-review",
-        "title": "Local Deep Research Review: Self-Hosted, Cited AI Research Agent",
-        "url": "/power-local-llm/local-deep-research-review",
-        "dateModified": "2026-09-19",
+        "slug": "gpt-engineer-review",
+        "title": "GPT Engineer Review: Archived on GitHub, App Now Lovable",
+        "url": "/power-local-llm/gpt-engineer-review",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       },
       {
@@ -8838,7 +8838,7 @@
         "slug": "opencode-review",
         "title": "OpenCode Review: The Open-Source Terminal Coding Agent",
         "url": "/power-local-llm/opencode-review",
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -9303,6 +9303,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-deep-research-review",
+        "title": "Local Deep Research Review: Self-Hosted, Cited AI Research Agent",
+        "url": "/power-local-llm/local-deep-research-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "karakeep-review",
         "title": "Karakeep Review: Self-Hosted Bookmarks with AI Auto-Tagging",
         "url": "/power-local-llm/karakeep-review",
@@ -9322,14 +9330,6 @@
         "slug": "farfalle-review",
         "title": "Farfalle Review: A Self-Hosted, Open-Source AI Search Engine",
         "url": "/power-local-llm/farfalle-review",
-        "dateModified": "2026-09-19",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-deep-research-review",
-        "title": "Local Deep Research Review: Self-Hosted, Cited AI Research Agent",
-        "url": "/power-local-llm/local-deep-research-review",
         "dateModified": "2026-09-19",
         "tier": "mentioned"
       }
@@ -9400,6 +9400,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-ai-agent-framework-2026",
+        "title": "Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n",
+        "url": "/local-llms/best-ai-agent-framework",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-llm-code-development-compared",
         "title": "Local Coding Assistants, Agents & Workflow Tools Compared (2026): IDE Plugins, Agent Frameworks and Autonomous Agents",
@@ -9453,14 +9461,6 @@
         "title": "LongMemory Review: A Temporal Memory Engine for AI Agents",
         "url": "/power-local-llm/longmemory-review",
         "dateModified": "2026-09-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-ai-agent-framework-2026",
-        "title": "Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n",
-        "url": "/local-llms/best-ai-agent-framework",
-        "dateModified": "2026-08-28",
         "tier": "about"
       },
       {
@@ -9742,7 +9742,7 @@
         "slug": "macwhisper-review",
         "title": "MacWhisper Review: Local Speech-to-Text for Mac",
         "url": "/power-local-llm/macwhisper-review",
-        "dateModified": "2026-11-09",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -9804,7 +9804,7 @@
         "slug": "macwhisper-review",
         "title": "MacWhisper Review: Local Speech-to-Text for Mac",
         "url": "/power-local-llm/macwhisper-review",
-        "dateModified": "2026-11-09",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -9967,10 +9967,18 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "best-llm-fine-tuning-framework-2026",
+        "title": "Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud",
+        "url": "/local-llms/best-llm-fine-tuning-framework",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "llm-quantization-explained",
         "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
         "url": "/local-llms/llm-quantization-explained",
-        "dateModified": "2026-12-12",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -10023,14 +10031,6 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "best-llm-fine-tuning-framework-2026",
-        "title": "Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud",
-        "url": "/local-llms/best-llm-fine-tuning-framework",
-        "dateModified": "2026-10-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
         "slug": "long-context-local-llms",
         "title": "Long Context Local LLMs 2026: 128K, 256K and 1M Models Compared",
         "url": "/local-llms/long-context-local-llms",
@@ -10052,6 +10052,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-llm-fine-tuning-framework-2026",
+        "title": "Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud",
+        "url": "/local-llms/best-llm-fine-tuning-framework",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-llm-train-operate-compared",
         "title": "Local Model Training & Operations Tools Compared (2026): Fine-Tuning and Observability",
@@ -10060,7 +10068,7 @@
         "tier": "about"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 3,
     "capped": false
   },
   "litellm": {
@@ -10071,6 +10079,14 @@
         "title": "LiteLLM Review: One Gateway for 100+ LLM Provider APIs",
         "url": "/power-local-llm/litellm-review",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-llm-api-gateway-2026",
+        "title": "LiteLLM vs OpenRouter vs Portkey: Best LLM Gateway 2026",
+        "url": "/local-llms/best-llm-api-gateway",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -10087,14 +10103,6 @@
         "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
         "url": "/power-local-llm/local-llm-run-serve-compared",
         "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-llm-api-gateway-2026",
-        "title": "LiteLLM vs OpenRouter vs Portkey: Best LLM Gateway 2026",
-        "url": "/local-llms/best-llm-api-gateway",
-        "dateModified": "2026-12-11",
         "tier": "about"
       },
       {
@@ -10664,7 +10672,7 @@
         "slug": "mlx-audio-review",
         "title": "MLX-Audio Review: Local Speech and Audio Models on Apple Silicon",
         "url": "/power-local-llm/mlx-audio-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -10745,6 +10753,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "anythingllm-mobile-review",
+        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
+        "url": "/power-local-llm/anythingllm-mobile-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
         "url": "/power-local-llm/best-local-llm-apps-android-2026",
@@ -10769,6 +10785,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "photoview-review",
+        "title": "Photoview Review: Self-Hosted Photo Gallery with Local Face Recognition",
+        "url": "/power-local-llm/photoview-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "tonfotos-review",
+        "title": "Tonfotos Review: Local Face Recognition Photo Manager",
+        "url": "/power-local-llm/tonfotos-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "argos-translate-review",
         "title": "Argos Translate Review: Free Offline Translation for Python and the Command Line",
         "url": "/power-local-llm/argos-translate-review",
@@ -10781,30 +10813,6 @@
         "title": "PocketPal AI Review: Free, Open-Source On-Device Chat",
         "url": "/power-local-llm/pocketpal-ai-review",
         "dateModified": "2026-12-12",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "swerve-ai-review",
-        "title": "Swerve Review: AI Story and Character Chat for iPhone",
-        "url": "/power-local-llm/swerve-ai-review",
-        "dateModified": "2026-12-12",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "anythingllm-mobile-review",
-        "title": "AnythingLLM Mobile Review: On-Device Chat + RAG",
-        "url": "/power-local-llm/anythingllm-mobile-review",
-        "dateModified": "2026-12-11",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "facet-review",
-        "title": "Facet Review: Local Photo Scoring, Culling and Gallery",
-        "url": "/power-local-llm/facet-review",
-        "dateModified": "2026-12-11",
         "tier": "mentioned"
       }
     ],
@@ -10862,7 +10870,7 @@
         "slug": "voicebox-review",
         "title": "Voicebox Review: Open-Source Local Voice Studio",
         "url": "/power-local-llm/voicebox-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -11339,18 +11347,18 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "mram-in-memory-computing-local-ai-2026",
-        "title": "MRAM and In-Memory Computing: The Next Leap for On-Device AI?",
-        "url": "/local-llms/mram-in-memory-computing-local-ai",
+        "slug": "70b-models-consumer-hardware",
+        "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
+        "url": "/local-llms/70b-models-consumer-hardware",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
         "cluster": "local-llms",
-        "slug": "70b-models-consumer-hardware",
-        "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
-        "url": "/local-llms/70b-models-consumer-hardware",
-        "dateModified": "2026-12-11",
+        "slug": "mram-in-memory-computing-local-ai-2026",
+        "title": "MRAM and In-Memory Computing: The Next Leap for On-Device AI?",
+        "url": "/local-llms/mram-in-memory-computing-local-ai",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
     ],
@@ -11797,6 +11805,46 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "70b-models-consumer-hardware",
+        "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
+        "url": "/local-llms/70b-models-consumer-hardware",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
+        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
+        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "framework-desktop-local-ai-workstation",
+        "title": "Framework Desktop for Local AI: Specs, Price and Verdict",
+        "url": "/local-llms/framework-desktop-local-ai-workstation",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "gmktec-evo-x2-local-ai-workstation",
+        "title": "GMKtec EVO-X2 Specs and Price: 128 GB Listed at $3,499.99",
+        "url": "/local-llms/gmktec-evo-x2-local-ai-workstation",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "gmktec-evo-x5-pro-local-ai-workstation",
+        "title": "GMKtec EVO-X5 Pro vs DGX Spark: Specs, Price and Verdict",
+        "url": "/local-llms/gmktec-evo-x5-pro-local-ai-workstation",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "hp-z2-mini-g1a-local-ai-workstation",
         "title": "HP Z2 Mini G1a for Local AI: Specs, Price and Verdict",
         "url": "/local-llms/hp-z2-mini-g1a-local-ai-workstation",
@@ -11813,62 +11861,22 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "framework-desktop-local-ai-workstation",
-        "title": "Framework Desktop for Local AI: Specs, Price and Verdict",
-        "url": "/local-llms/framework-desktop-local-ai-workstation",
-        "dateModified": "2026-12-12",
+        "slug": "minisforum-ms-s1-max-local-ai-workstation",
+        "title": "Minisforum MS-S1 MAX for Local AI: Specs, Price and Verdict",
+        "url": "/local-llms/minisforum-ms-s1-max-local-ai-workstation",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
         "cluster": "local-llms",
-        "slug": "70b-models-consumer-hardware",
-        "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
-        "url": "/local-llms/70b-models-consumer-hardware",
-        "dateModified": "2026-12-11",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llm-workstation-build",
-        "title": "Local LLM PC and Workstation Build (2026): GPUs, RAM, PSU and Costs for 70B Models",
-        "url": "/local-llms/local-llm-workstation-build",
-        "dateModified": "2026-11-28",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llm-hardware-guide",
-        "title": "Local LLM Hardware: GPU vs Mini PC vs Mac Compared",
-        "url": "/local-llms/local-llm-hardware-guide",
-        "dateModified": "2026-11-27",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-llms-vs-chatgpt-plus",
-        "title": "Local LLMs vs ChatGPT Plus 2026: Full Cost Comparison Across 7 Pricing Tiers",
-        "url": "/local-llms/local-llms-vs-chatgpt-plus",
-        "dateModified": "2026-11-27",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "amd-ryzen-ai-halo-local-ai-workstation",
-        "title": "AMD Ryzen AI Halo Price and Specs for Local AI",
-        "url": "/local-llms/amd-ryzen-ai-halo-local-ai-workstation",
-        "dateModified": "2026-11-14",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "gmktec-evo-x2-local-ai-workstation",
-        "title": "GMKtec EVO-X2 Specs and Price: 128 GB Listed at $3,499.99",
-        "url": "/local-llms/gmktec-evo-x2-local-ai-workstation",
-        "dateModified": "2026-11-14",
+        "slug": "nvidia-dgx-spark-local-ai-workstation",
+        "title": "NVIDIA DGX Spark Price and Specs for Local AI",
+        "url": "/local-llms/nvidia-dgx-spark-local-ai-workstation",
+        "dateModified": "2026-12-13",
         "tier": "about"
       }
     ],
-    "totalCount": 19,
+    "totalCount": 18,
     "capped": true
   },
   "YoVoice": {
@@ -12047,18 +12055,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-run-serve-compared",
-        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
-        "url": "/power-local-llm/local-llm-run-serve-compared",
-        "dateModified": "2026-12-12",
+        "slug": "mlx-audio-review",
+        "title": "MLX-Audio Review: Local Speech and Audio Models on Apple Silicon",
+        "url": "/power-local-llm/mlx-audio-review",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "mlx-audio-review",
-        "title": "MLX-Audio Review: Local Speech and Audio Models on Apple Silicon",
-        "url": "/power-local-llm/mlx-audio-review",
-        "dateModified": "2026-12-11",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
         "tier": "about"
       },
       {
@@ -12078,47 +12086,47 @@
         "tier": "about"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
-        "url": "/power-local-llm/best-local-llm-apps-android-2026",
+        "cluster": "local-llms",
+        "slug": "apple-silicon-m5-local-llm",
+        "title": "Apple Silicon for Local LLM 2026: M5 Pro vs M5 Max vs Mac Studio Compared",
+        "url": "/local-llms/apple-silicon-m5-local-llm",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "best-local-tts-mac",
-        "title": "Best Local TTS Engine for Mac (2026): What Actually Uses Apple Silicon",
-        "url": "/power-local-llm/best-local-tts-mac",
+        "cluster": "local-llms",
+        "slug": "best-llm-observability-tools-2026",
+        "title": "Best LLM Observability Tool 2026: Langfuse vs LangSmith vs Helicone",
+        "url": "/local-llms/best-llm-observability-tools",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "diffusionbee-review",
-        "title": "DiffusionBee Review: Local Stable Diffusion for Mac",
-        "url": "/power-local-llm/diffusionbee-review",
+        "cluster": "local-llms",
+        "slug": "best-vector-database-2026",
+        "title": "Best Vector Database 2026: Qdrant vs Pinecone vs Weaviate vs Chroma",
+        "url": "/local-llms/best-vector-database",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "gpt4all-review",
-        "title": "GPT4All Review: Free Offline AI Chat App by Nomic AI",
-        "url": "/power-local-llm/gpt4all-review",
+        "cluster": "local-llms",
+        "slug": "llm-quantization-explained",
+        "title": "LLM Quantization Explained: Q4_K_M vs Q4_0 vs Q8_0 (2026)",
+        "url": "/local-llms/llm-quantization-explained",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-android-guide",
-        "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-android-guide",
+        "cluster": "local-llms",
+        "slug": "qwen-local-deployment-guide-2026",
+        "title": "Qwen Local Deployment Guide 2026: Qwen 3.6 27B, Coder & VL Hardware Tiers",
+        "url": "/local-llms/qwen-local-deployment-guide-2026",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 70,
+    "totalCount": 69,
     "capped": true
   },
   "Newelle": {
@@ -12214,6 +12222,30 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "local-ai-code-review-vs-coderabbit-2026",
+        "title": "Local AI Code Review vs. CodeRabbit: Is DIY Worth It?",
+        "url": "/local-llms/local-ai-code-review-vs-coderabbit",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "local-llm-on-laptop",
+        "title": "Local LLM on a Laptop: What Runs on 8GB, 16GB & Apple Silicon (2026)",
+        "url": "/local-llms/local-llm-on-laptop",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "best-embedding-models-local-rag-2026",
+        "title": "Best Local Embedding Models for RAG in 2026 (Tested on Real Documents)",
+        "url": "/power-local-llm/best-embedding-models-local-rag-2026",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "best-local-llm-apps-android-2026",
         "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
@@ -12260,33 +12292,9 @@
         "url": "/local-llms/what-are-local-llms",
         "dateModified": "2026-12-12",
         "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "autonomous-local-agents-actually-work",
-        "title": "Local AI Agents in 2026: What Actually Works (And What Still Fails)",
-        "url": "/power-local-llm/autonomous-local-agents-actually-work",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-ai-on-iphone-guide",
-        "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
-        "url": "/power-local-llm/local-ai-on-iphone-guide",
-        "dateModified": "2026-12-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-vision-models-llava-ollama-2026",
-        "title": "Best Local Vision Models 2026: Gemma 4, Qwen3-VL, LLaVA & Ollama Multimodal Setup",
-        "url": "/power-local-llm/local-vision-models-llava-ollama-2026",
-        "dateModified": "2026-12-12",
-        "tier": "about"
       }
     ],
-    "totalCount": 105,
+    "totalCount": 104,
     "capped": true
   },
   "Sokuji": {
@@ -12457,6 +12465,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "obsidian-logseq-ai-plugins",
+        "title": "AI Note-Taking Plugins for Obsidian and Logseq, Compared",
+        "url": "/power-local-llm/obsidian-logseq-ai-plugins",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "siyuan-review",
         "title": "SiYuan Review: The Privacy-First, Block-Based Knowledge Base",
         "url": "/power-local-llm/siyuan-review",
@@ -12493,14 +12509,6 @@
         "title": "logseq-copilot Review: Local-Model AI Chat Inside Logseq",
         "url": "/power-local-llm/logseq-copilot-review",
         "dateModified": "2026-09-12",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "obsidian-logseq-ai-plugins",
-        "title": "AI Note-Taking Plugins for Obsidian and Logseq, Compared",
-        "url": "/power-local-llm/obsidian-logseq-ai-plugins",
-        "dateModified": "2026-09-05",
         "tier": "about"
       },
       {
@@ -12593,6 +12601,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "local-deep-research-review",
+        "title": "Local Deep Research Review: Self-Hosted, Cited AI Research Agent",
+        "url": "/power-local-llm/local-deep-research-review",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "lm-mini-review",
         "title": "LM Mini Review: iPhone Chat App for On-Device and Home-Server AI",
         "url": "/power-local-llm/lm-mini-review",
@@ -12612,14 +12628,6 @@
         "slug": "farfalle-review",
         "title": "Farfalle Review: A Self-Hosted, Open-Source AI Search Engine",
         "url": "/power-local-llm/farfalle-review",
-        "dateModified": "2026-09-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "local-deep-research-review",
-        "title": "Local Deep Research Review: Self-Hosted, Cited AI Research Agent",
-        "url": "/power-local-llm/local-deep-research-review",
         "dateModified": "2026-09-19",
         "tier": "about"
       },
@@ -12821,6 +12829,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "excire-foto-review",
+        "title": "Excire Foto Review: Local AI Photo Manager for Windows and Mac",
+        "url": "/power-local-llm/excire-foto-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -12836,7 +12852,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "Local Operator": {
@@ -13111,6 +13127,14 @@
       },
       {
         "cluster": "local-llms",
+        "slug": "best-vector-database-2026",
+        "title": "Best Vector Database 2026: Qdrant vs Pinecone vs Weaviate vs Chroma",
+        "url": "/local-llms/best-vector-database",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
         "slug": "best-local-rag-tools",
         "title": "Best Local RAG Tools in 2026: Open WebUI, AnythingLLM, LlamaIndex, LangChain and Vector Databases",
         "url": "/local-llms/best-local-rag-tools",
@@ -13139,14 +13163,6 @@
         "title": "Best RAG Tools for Business Documents 2026: Local & Private AI Compared",
         "url": "/power-local-llm/best-rag-tools-for-business-documents-2026",
         "dateModified": "2026-11-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "best-vector-database-2026",
-        "title": "Best Vector Database 2026: Qdrant vs Pinecone vs Weaviate vs Chroma",
-        "url": "/local-llms/best-vector-database",
-        "dateModified": "2026-11-03",
         "tier": "about"
       },
       {
@@ -13642,7 +13658,7 @@
         "slug": "linguister-review",
         "title": "Linguist Review: Open-Source Browser Translator With an Offline Mode",
         "url": "/power-local-llm/linguister-review",
-        "dateModified": "2026-11-13",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
     ],
@@ -13726,6 +13742,22 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "local-ai-code-review-vs-coderabbit-2026",
+        "title": "Local AI Code Review vs. CodeRabbit: Is DIY Worth It?",
+        "url": "/local-llms/local-ai-code-review-vs-coderabbit",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "qwen-local-gdpr-setup-guide-2026",
+        "title": "How to Set Up Qwen Locally for GDPR-Conscious Workflows",
+        "url": "/local-llms/qwen-local-gdpr-setup-guide-2026",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "gpt4all-review",
         "title": "GPT4All Review: Free Offline AI Chat App by Nomic AI",
@@ -13763,22 +13795,6 @@
         "title": "Best Local LLMs for Creative Writing in 2026: Fiction, Poetry and Long-Form Picks by VRAM",
         "url": "/local-llms/best-local-llms-for-creative-writing",
         "dateModified": "2026-11-17",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "local-ai-code-review-vs-coderabbit-2026",
-        "title": "Local AI Code Review vs. CodeRabbit: Is DIY Worth It?",
-        "url": "/local-llms/local-ai-code-review-vs-coderabbit",
-        "dateModified": "2026-09-01",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "qwen-local-gdpr-setup-guide-2026",
-        "title": "How to Set Up Qwen Locally for GDPR-Compliant Workflows",
-        "url": "/local-llms/qwen-local-gdpr-setup-guide-2026",
-        "dateModified": "2026-08-29",
         "tier": "mentioned"
       }
     ],
@@ -14188,6 +14204,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "best-llm-observability-tools-2026",
+        "title": "Best LLM Observability Tool 2026: Langfuse vs LangSmith vs Helicone",
+        "url": "/local-llms/best-llm-observability-tools",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "mission-control-review",
         "title": "Mission Control Review: A Self-Hosted Control Plane for AI Agents",
@@ -14204,12 +14228,12 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "best-llm-observability-tools-2026",
-        "title": "Best LLM Observability Tool 2026: Langfuse vs LangSmith vs Helicone",
-        "url": "/local-llms/best-llm-observability-tools",
-        "dateModified": "2026-11-03",
-        "tier": "about"
+        "cluster": "power-local-llm",
+        "slug": "langflow-visual-ai-orchestration-review",
+        "title": "Langflow Review: The IBM-Owned Alternative to Flowise",
+        "url": "/power-local-llm/langflow-visual-ai-orchestration-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
@@ -14241,14 +14265,6 @@
         "title": "Plano Review: The Envoy-Based AI Proxy for Agentic Apps",
         "url": "/power-local-llm/plano-review",
         "dateModified": "2026-09-19",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "langflow-visual-ai-orchestration-review",
-        "title": "Langflow Review: The IBM-Owned Alternative to Flowise",
-        "url": "/power-local-llm/langflow-visual-ai-orchestration-review",
-        "dateModified": "2026-09-02",
         "tier": "mentioned"
       }
     ],
@@ -14338,7 +14354,7 @@
         "slug": "local-deep-research-review",
         "title": "Local Deep Research Review: Self-Hosted, Cited AI Research Agent",
         "url": "/power-local-llm/local-deep-research-review",
-        "dateModified": "2026-09-19",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -14436,7 +14452,7 @@
         "slug": "lucebox-review",
         "title": "Lucebox Review: Hand-Tuned Inference Engine and the Company Behind It",
         "url": "/power-local-llm/lucebox-review",
-        "dateModified": "2026-11-06",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -14728,6 +14744,14 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "apple-silicon-m5-local-llm",
+        "title": "Apple Silicon for Local LLM 2026: M5 Pro vs M5 Max vs Mac Studio Compared",
+        "url": "/local-llms/apple-silicon-m5-local-llm",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "local-llm-app-alternatives",
         "title": "Local LLM App Alternatives in 2026: Options to LM Studio, Ollama, Open WebUI and PocketPal AI",
@@ -14752,14 +14776,6 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "apple-silicon-m5-local-llm",
-        "title": "Apple Silicon for Local LLM 2026: M5 Pro vs M5 Max vs Mac Studio Compared",
-        "url": "/local-llms/apple-silicon-m5-local-llm",
-        "dateModified": "2026-11-28",
-        "tier": "about"
-      },
-      {
         "cluster": "power-local-llm",
         "slug": "lm-mini-review",
         "title": "LM Mini Review: iPhone Chat App for On-Device and Home-Server AI",
@@ -14768,19 +14784,19 @@
         "tier": "about"
       },
       {
+        "cluster": "local-llms",
+        "slug": "70b-models-consumer-hardware",
+        "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
+        "url": "/local-llms/70b-models-consumer-hardware",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
         "cluster": "power-local-llm",
         "slug": "pagegrok-review",
         "title": "PageGrok Review: AI Page Summarizer Sidebar With a Local Model Option",
         "url": "/power-local-llm/pagegrok-review",
         "dateModified": "2026-12-12",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "local-llms",
-        "slug": "70b-models-consumer-hardware",
-        "title": "Run a 70B LLM Locally 2026: RAM, VRAM & Speed by Hardware",
-        "url": "/local-llms/70b-models-consumer-hardware",
-        "dateModified": "2026-12-11",
         "tier": "mentioned"
       },
       {
@@ -14889,78 +14905,78 @@
       },
       {
         "cluster": "local-llms",
-        "slug": "local-llm-one-click-installers",
-        "title": "Ollama vs LM Studio vs Jan AI vs GPT4All: Which Local LLM Installer in 2026? (Comparison + Install Guide)",
-        "url": "/local-llms/local-llm-one-click-installers",
+        "slug": "apple-silicon-m5-local-llm",
+        "title": "Apple Silicon for Local LLM 2026: M5 Pro vs M5 Max vs Mac Studio Compared",
+        "url": "/local-llms/apple-silicon-m5-local-llm",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
         "cluster": "local-llms",
-        "slug": "mram-in-memory-computing-local-ai-2026",
-        "title": "MRAM and In-Memory Computing: The Next Leap for On-Device AI?",
-        "url": "/local-llms/mram-in-memory-computing-local-ai",
+        "slug": "best-ai-agent-framework-2026",
+        "title": "Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n",
+        "url": "/local-llms/best-ai-agent-framework",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-android-2026",
-        "title": "Best Local LLM Apps for Android in 2026: 6 Apps Compared on Real Phones",
-        "url": "/power-local-llm/best-local-llm-apps-android-2026",
+        "cluster": "local-llms",
+        "slug": "best-ai-code-review-tools-2026",
+        "title": "CodeRabbit vs Greptile vs Qodo: Best AI Code Review 2026",
+        "url": "/local-llms/best-ai-code-review-tools",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "best-local-llm-apps-iphone-2026",
-        "title": "Best Local AI Apps for iPhone in 2026 (Run LLMs Without WiFi)",
-        "url": "/power-local-llm/best-local-llm-apps-iphone-2026",
+        "cluster": "local-llms",
+        "slug": "best-llm-api-gateway-2026",
+        "title": "LiteLLM vs OpenRouter vs Portkey: Best LLM Gateway 2026",
+        "url": "/local-llms/best-llm-api-gateway",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "best-web-hosting-2026",
-        "title": "Web Hosting Pricing 2026: Hostinger Intro vs. Renewal Price",
-        "url": "/power-local-llm/best-web-hosting",
+        "cluster": "local-llms",
+        "slug": "best-llm-fine-tuning-framework-2026",
+        "title": "Best LLM Fine-Tuning Framework 2026: Unsloth vs Axolotl vs Cloud",
+        "url": "/local-llms/best-llm-fine-tuning-framework",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "build-local-voice-assistant-2026",
-        "title": "Build a Fully Offline Voice Assistant in 2026: Whisper + LLM + Piper (Step-by-Step)",
-        "url": "/power-local-llm/build-local-voice-assistant-2026",
+        "cluster": "local-llms",
+        "slug": "best-vector-database-2026",
+        "title": "Best Vector Database 2026: Qdrant vs Pinecone vs Weaviate vs Chroma",
+        "url": "/local-llms/best-vector-database",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "conduit-review",
-        "title": "Conduit Review: Mobile Client for Open WebUI and Your Own Models",
-        "url": "/power-local-llm/conduit-review",
+        "cluster": "local-llms",
+        "slug": "framework-desktop-local-ai-workstation",
+        "title": "Framework Desktop for Local AI: Specs, Price and Verdict",
+        "url": "/local-llms/framework-desktop-local-ai-workstation",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "diffusionbee-review",
-        "title": "DiffusionBee Review: Local Stable Diffusion for Mac",
-        "url": "/power-local-llm/diffusionbee-review",
+        "cluster": "local-llms",
+        "slug": "local-ai-code-review-vs-coderabbit-2026",
+        "title": "Local AI Code Review vs. CodeRabbit: Is DIY Worth It?",
+        "url": "/local-llms/local-ai-code-review-vs-coderabbit",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
-        "cluster": "power-local-llm",
-        "slug": "github-copilot-cli-review",
-        "title": "GitHub Copilot CLI Review: Cloud-Backed by Default, Local via BYOK",
-        "url": "/power-local-llm/github-copilot-cli-review",
+        "cluster": "local-llms",
+        "slug": "local-llm-commercial-license-guide-business",
+        "title": "Local LLM Commercial License Guide 2026: Which AI Models Can Businesses Use?",
+        "url": "/local-llms/local-llm-commercial-license-guide-business",
         "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
     ],
-    "totalCount": 302,
+    "totalCount": 304,
     "capped": true
   },
   "Qdrant": {
@@ -14971,6 +14987,14 @@
         "title": "Qdrant Review: The Self-Hosted Vector Database for RAG",
         "url": "/power-local-llm/qdrant-review",
         "dateModified": "2026-12-11",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-vector-database-2026",
+        "title": "Best Vector Database 2026: Qdrant vs Pinecone vs Weaviate vs Chroma",
+        "url": "/local-llms/best-vector-database",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -15035,14 +15059,6 @@
         "title": "Best RAG Tools for Business Documents 2026: Local & Private AI Compared",
         "url": "/power-local-llm/best-rag-tools-for-business-documents-2026",
         "dateModified": "2026-11-19",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "enterprise-rag-vector-database-deployment-guide-2026",
-        "title": "Enterprise RAG Vector Database Deployment: Self-Hosted vs Managed (2026)",
-        "url": "/power-local-llm/enterprise-rag-vector-database-deployment-guide",
-        "dateModified": "2026-11-06",
         "tier": "about"
       }
     ],
@@ -15180,7 +15196,7 @@
         "slug": "lucebox-review",
         "title": "Lucebox Review: Hand-Tuned Inference Engine and the Company Behind It",
         "url": "/power-local-llm/lucebox-review",
-        "dateModified": "2026-11-06",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
     ],
@@ -15291,6 +15307,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "controlnet-review",
+        "title": "ControlNet Review: Structural Control for Stable Diffusion",
+        "url": "/power-local-llm/controlnet-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "automatic1111-review",
         "title": "AUTOMATIC1111 Review: Stable Diffusion WebUI Explained",
         "url": "/power-local-llm/automatic1111-review",
@@ -15298,7 +15322,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 3,
+    "totalCount": 4,
     "capped": false
   },
   "Surf": {
@@ -15387,18 +15411,18 @@
       },
       {
         "cluster": "power-local-llm",
-        "slug": "local-llm-run-serve-compared",
-        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
-        "url": "/power-local-llm/local-llm-run-serve-compared",
-        "dateModified": "2026-12-12",
+        "slug": "lucebox-review",
+        "title": "Lucebox Review: Hand-Tuned Inference Engine and the Company Behind It",
+        "url": "/power-local-llm/lucebox-review",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
         "cluster": "power-local-llm",
-        "slug": "lucebox-review",
-        "title": "Lucebox Review: Hand-Tuned Inference Engine and the Company Behind It",
-        "url": "/power-local-llm/lucebox-review",
-        "dateModified": "2026-11-06",
+        "slug": "local-llm-run-serve-compared",
+        "title": "Local Inference Engines, Runtimes & Gateways Compared (2026): Run and Serve Models",
+        "url": "/power-local-llm/local-llm-run-serve-compared",
+        "dateModified": "2026-12-12",
         "tier": "mentioned"
       }
     ],
@@ -15436,7 +15460,7 @@
         "slug": "mlx-audio-review",
         "title": "MLX-Audio Review: Local Speech and Audio Models on Apple Silicon",
         "url": "/power-local-llm/mlx-audio-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       },
       {
@@ -15459,6 +15483,22 @@
         "title": "Weaviate Review: The Self-Hostable Vector Database for RAG",
         "url": "/power-local-llm/weaviate-review",
         "dateModified": "2026-11-03",
+        "tier": "about"
+      },
+      {
+        "cluster": "local-llms",
+        "slug": "best-vector-database-2026",
+        "title": "Best Vector Database 2026: Qdrant vs Pinecone vs Weaviate vs Chroma",
+        "url": "/local-llms/best-vector-database",
+        "dateModified": "2026-12-13",
+        "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "haystack-deepset-rag-framework-review",
+        "title": "Haystack Review: deepset's RAG Framework vs. LangChain and LlamaIndex",
+        "url": "/power-local-llm/haystack-deepset-rag-framework-review",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -15510,27 +15550,11 @@
         "tier": "about"
       },
       {
-        "cluster": "local-llms",
-        "slug": "best-vector-database-2026",
-        "title": "Best Vector Database 2026: Qdrant vs Pinecone vs Weaviate vs Chroma",
-        "url": "/local-llms/best-vector-database",
-        "dateModified": "2026-11-03",
-        "tier": "about"
-      },
-      {
         "cluster": "power-local-llm",
         "slug": "pinecone-vs-weaviate-vs-qdrant-vs-chroma-2026",
         "title": "Pinecone vs Weaviate vs Qdrant vs Chroma: Vector Database Comparison (2026)",
         "url": "/power-local-llm/pinecone-vs-weaviate-vs-qdrant-vs-chroma",
         "dateModified": "2026-11-03",
-        "tier": "about"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "h2ogpt-review-2026",
-        "title": "h2oGPT Review: Features, Setup, and Why the Project Is Archived",
-        "url": "/power-local-llm/h2ogpt-review",
-        "dateModified": "2026-09-03",
         "tier": "about"
       }
     ],
@@ -15807,6 +15831,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "agentic-ai-security-identity-access",
+        "title": "Agentic AI Security in 2026: The Identity and Access Controls That Work",
+        "url": "/power-local-llm/agentic-ai-security-identity-access",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-llm-with-obsidian-2026",
         "title": "Obsidian + Ollama: 5 Local LLM Plugins for Your Vault (2026)",
         "url": "/power-local-llm/local-llm-with-obsidian-2026",
@@ -15827,14 +15859,6 @@
         "title": "Shadow AI: Which Controls Actually Fit Your Company Size",
         "url": "/power-local-llm/shadow-ai-controls-by-company-size",
         "dateModified": "2026-09-04",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "agentic-ai-security-identity-access",
-        "title": "Agentic AI Security in 2026: The Identity and Access Controls That Work",
-        "url": "/power-local-llm/agentic-ai-security-identity-access",
-        "dateModified": "2026-09-03",
         "tier": "mentioned"
       },
       {
@@ -16293,6 +16317,22 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "excire-foto-review",
+        "title": "Excire Foto Review: Local AI Photo Manager for Windows and Mac",
+        "url": "/power-local-llm/excire-foto-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "photoview-review",
+        "title": "Photoview Review: Self-Hosted Photo Gallery with Local Face Recognition",
+        "url": "/power-local-llm/photoview-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-iphone-guide",
         "title": "Local AI on iPhone in 2026: What Is Possible, What Is Not, and the iPhone Apps We Cover",
         "url": "/power-local-llm/local-ai-on-iphone-guide",
@@ -16300,7 +16340,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 2,
+    "totalCount": 4,
     "capped": false
   },
   "Photoview": {
@@ -16310,7 +16350,7 @@
         "slug": "photoview-review",
         "title": "Photoview Review: Self-Hosted Photo Gallery with Local Face Recognition",
         "url": "/power-local-llm/photoview-review",
-        "dateModified": "2026-10-30",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -16345,6 +16385,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "excire-foto-review",
+        "title": "Excire Foto Review: Local AI Photo Manager for Windows and Mac",
+        "url": "/power-local-llm/excire-foto-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -16368,7 +16416,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 5,
+    "totalCount": 6,
     "capped": false
   },
   "EverShelf": {
@@ -16406,7 +16454,7 @@
         "slug": "excire-foto-review",
         "title": "Excire Foto Review: Local AI Photo Manager for Windows and Mac",
         "url": "/power-local-llm/excire-foto-review",
-        "dateModified": "2026-10-28",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -16433,6 +16481,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "excire-foto-review",
+        "title": "Excire Foto Review: Local AI Photo Manager for Windows and Mac",
+        "url": "/power-local-llm/excire-foto-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "local-ai-on-android-guide",
         "title": "Local AI on Android in 2026: What Is Possible, What Is Not, and the Apps We Cover",
         "url": "/power-local-llm/local-ai-on-android-guide",
@@ -16456,7 +16512,7 @@
         "tier": "mentioned"
       }
     ],
-    "totalCount": 4,
+    "totalCount": 5,
     "capped": false
   },
   "ACDSee Photo Studio Ultimate 2027": {
@@ -16480,11 +16536,19 @@
         "slug": "tonfotos-review",
         "title": "Tonfotos Review: Local Face Recognition Photo Manager",
         "url": "/power-local-llm/tonfotos-review",
-        "dateModified": "2026-10-30",
+        "dateModified": "2026-12-13",
         "tier": "about"
+      },
+      {
+        "cluster": "power-local-llm",
+        "slug": "excire-foto-review",
+        "title": "Excire Foto Review: Local AI Photo Manager for Windows and Mac",
+        "url": "/power-local-llm/excire-foto-review",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
       }
     ],
-    "totalCount": 1,
+    "totalCount": 2,
     "capped": false
   },
   "AI File Sorter": {
@@ -17048,7 +17112,7 @@
         "slug": "aiko-review",
         "title": "Aiko Review: On-Device Whisper Transcription for Mac and iPhone",
         "url": "/power-local-llm/aiko-review",
-        "dateModified": "2026-10-30",
+        "dateModified": "2026-12-13",
         "tier": "about"
       },
       {
@@ -17149,6 +17213,14 @@
       },
       {
         "cluster": "power-local-llm",
+        "slug": "best-local-tts-nvidia-gpu",
+        "title": "Best Local TTS Engine for an NVIDIA GPU Setup (2026)",
+        "url": "/power-local-llm/best-local-tts-nvidia-gpu",
+        "dateModified": "2026-12-13",
+        "tier": "mentioned"
+      },
+      {
+        "cluster": "power-local-llm",
         "slug": "kserve-review",
         "title": "KServe Review: Kubernetes-Native Model Serving at Scale",
         "url": "/power-local-llm/kserve-review",
@@ -17161,14 +17233,6 @@
         "title": "Local Chat Apps & Assistants Compared (2026): Desktop, Mobile, Self-Hosted, Assistants and Roleplay",
         "url": "/power-local-llm/local-llm-chat-assistants-compared",
         "dateModified": "2026-11-20",
-        "tier": "mentioned"
-      },
-      {
-        "cluster": "power-local-llm",
-        "slug": "best-local-tts-nvidia-gpu",
-        "title": "Best Local TTS Engine for an NVIDIA GPU Setup (2026)",
-        "url": "/power-local-llm/best-local-tts-nvidia-gpu",
-        "dateModified": "2026-11-19",
         "tier": "mentioned"
       }
     ],
@@ -17318,7 +17382,7 @@
         "slug": "data-residency-sovereign-ai-eu-gdpr-enterprise",
         "title": "Data Residency & Sovereign AI: EU/GDPR Enterprise LLM Deployment (2026)",
         "url": "/local-llms/data-residency-sovereign-ai-eu-gdpr-enterprise",
-        "dateModified": "2026-11-22",
+        "dateModified": "2026-12-13",
         "tier": "mentioned"
       }
     ],
@@ -17428,7 +17492,7 @@
         "slug": "linguister-review",
         "title": "Linguist Review: Open-Source Browser Translator With an Offline Mode",
         "url": "/power-local-llm/linguister-review",
-        "dateModified": "2026-11-13",
+        "dateModified": "2026-12-13",
         "tier": "about"
       }
     ],
@@ -17540,7 +17604,7 @@
         "slug": "openmausbot-review",
         "title": "OpenMausBot Review: Is This Open-Source Grok Bot Local AI?",
         "url": "/power-local-llm/openmausbot-review",
-        "dateModified": "2026-12-11",
+        "dateModified": "2026-12-13",
         "tier": "about"
       }
     ],

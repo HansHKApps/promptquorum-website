@@ -23854,7 +23854,32 @@
     "width": 1200,
     "height": 675
   },
+  "/images/hbm-bandwidth-comparison-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/hbm-bandwidth-comparison-de.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
   "/images/hbm-bandwidth-comparison-en.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/hbm-bandwidth-comparison-es.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/hbm-bandwidth-comparison-fr.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/hbm-bandwidth-comparison-ja.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 400
@@ -23864,12 +23889,57 @@
     "width": 800,
     "height": 400
   },
+  "/images/hbm-bandwidth-comparison-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/hbm-bandwidth-comparison-zh.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/hbm-datacenter-vs-phone-gap-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/hbm-datacenter-vs-phone-gap-de.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
   "/images/hbm-datacenter-vs-phone-gap-en.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 400
   },
+  "/images/hbm-datacenter-vs-phone-gap-es.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/hbm-datacenter-vs-phone-gap-fr.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/hbm-datacenter-vs-phone-gap-ja.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
   "/images/hbm-datacenter-vs-phone-gap-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/hbm-datacenter-vs-phone-gap-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 400
+  },
+  "/images/hbm-datacenter-vs-phone-gap-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
     "height": 400
@@ -26059,95 +26129,140 @@
     "width": 1200,
     "height": 675
   },
+  "/images/inference-engine-feature-comparison-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 880,
+    "height": 543
+  },
   "/images/inference-engine-feature-comparison-de.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 880,
-    "height": 395
+    "height": 543
   },
   "/images/inference-engine-feature-comparison-en.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 880,
-    "height": 395
+    "height": 543
   },
   "/images/inference-engine-feature-comparison-es.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 880,
-    "height": 395
+    "height": 543
   },
   "/images/inference-engine-feature-comparison-fr.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 880,
-    "height": 395
+    "height": 543
   },
   "/images/inference-engine-feature-comparison-ja.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 880,
-    "height": 395
+    "height": 543
+  },
+  "/images/inference-engine-feature-comparison-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 880,
+    "height": 543
+  },
+  "/images/inference-engine-feature-comparison-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 880,
+    "height": 543
   },
   "/images/inference-engine-feature-comparison-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 880,
-    "height": 395
+    "height": 543
+  },
+  "/images/inference-engine-performance-benchmarks-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 365
   },
   "/images/inference-engine-performance-benchmarks-de.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
-    "height": 415
+    "height": 365
   },
   "/images/inference-engine-performance-benchmarks-en.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
-    "height": 415
+    "height": 365
   },
   "/images/inference-engine-performance-benchmarks-es.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
-    "height": 415
+    "height": 365
   },
   "/images/inference-engine-performance-benchmarks-fr.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
-    "height": 415
+    "height": 365
   },
   "/images/inference-engine-performance-benchmarks-ja.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
-    "height": 415
+    "height": 365
+  },
+  "/images/inference-engine-performance-benchmarks-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 365
+  },
+  "/images/inference-engine-performance-benchmarks-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 800,
+    "height": 365
   },
   "/images/inference-engine-performance-benchmarks-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 800,
-    "height": 415
+    "height": 365
+  },
+  "/images/inference-engine-when-to-use-ar.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 900,
+    "height": 435
   },
   "/images/inference-engine-when-to-use-de.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 900,
-    "height": 475
+    "height": 435
   },
   "/images/inference-engine-when-to-use-en.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 900,
-    "height": 475
+    "height": 435
   },
   "/images/inference-engine-when-to-use-es.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 900,
-    "height": 475
+    "height": 435
   },
   "/images/inference-engine-when-to-use-fr.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 900,
-    "height": 475
+    "height": 435
   },
   "/images/inference-engine-when-to-use-ja.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 900,
-    "height": 475
+    "height": 435
+  },
+  "/images/inference-engine-when-to-use-ko.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 900,
+    "height": 435
+  },
+  "/images/inference-engine-when-to-use-pt.svg": {
+    "encodingFormat": "image/svg+xml",
+    "width": 900,
+    "height": 435
   },
   "/images/inference-engine-when-to-use-zh.svg": {
     "encodingFormat": "image/svg+xml",
     "width": 900,
-    "height": 475
+    "height": 435
   },
   "/images/invokeai-review-hero-ar.webp": {
     "encodingFormat": "image/webp",
