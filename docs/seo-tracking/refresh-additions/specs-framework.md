@@ -1,0 +1,286 @@
+
+## 2026-12-13 (vs origin/main)
+- The SPECS Framework is a prompt structure that turns vague requests into precise specifications so that large language models produce more predictable, parseable outputs. In PromptQuorum, the SPECS Framework is available as a built-in option that any user can select and apply directly in the app.
+- SPECS is a prompt framework with five parts: Scope, Purpose, Examples, Constraints and Steps. It writes a prompt as a short requirements document, for tasks where the output must follow a fixed structure, such as data extraction, reports or code changes.
+- SPECS stands for Scope, Purpose, Examples, Constraints, Steps.
+- Use it when another person, script or system has to work with the output; skip it for quick one-off questions.
+- Name the output format and the allowed values, and show at least one input and output example.
+- A specification makes outputs more consistent but does not guarantee them, so test and validate the results.
+- Write the prompt the way you would write a ticket, not the way you would send a chat message. When several people or systems run the same prompt, a specification keeps their results close together; a casual request leaves much more room for differences.
+- **The SPECS Framework is a specification-first prompt pattern that treats every prompt like a mini requirements document instead of a casual chat message.** It is designed for tasks where accuracy, structure, and repeatability matter more than open-ended creativity. The pattern does not depend on on
+- A SPECS Prompt Template to Copy
+- **Copy this template and replace the text in square brackets.** Keep all five labels, even when one section is only a single line.
+- Scope: [what the task covers]. Out of scope: [what to ignore].\nPurpose: [the decision or next step the output supports].\nExamples:\nInput: [sample input]\nOutput: [sample output in the exact format you want]\nConstraints: [format, length, allowed values, what to do when data is missing]\nSteps: 1)
+- Common Mistakes in SPECS Prompts
+- Leaving out what is out of scope, so the model adds work you did not ask for.
+- Giving one example that only covers the easy case. Add an edge case, such as missing or conflicting data.
+- Writing constraints that contradict the examples, such as a 25-word limit next to a 60-word sample.
+- Saying nothing about missing information. State whether the model should return null, ask a question or stop.
+- Packing several unrelated tasks into one specification. Split them into separate prompts.
+- Changing the prompt without re-running it on the same test inputs.
+- What does SPECS stand for in prompt engineering?
+- SPECS stands for Scope, Purpose, Examples, Constraints and Steps. The acronym is not standardised: other sources use the same letters for different parts, so check which definition a guide means.
+- What are specs, and is SPECS the same thing?
+- "Specs" is short for specifications: the technical data of a device, or a document that states what a product must do. The SPECS Framework borrows the second idea and applies it to a single prompt.
+- Is SPECS the same as spec-driven development or a testing framework?
+- No. Spec-driven development tools such as [Kiro](https://kiro.dev/docs/specs/) keep specification files that plan software features and bug fixes, and [specs2](https://specs2.org/) is a testing library for Scala. SPECS is a structure for writing one prompt.
+- How long should a SPECS prompt be?
+- As long as needed to remove open questions, and no longer. A simple extraction task fits in a few lines. If the prompt covers several independent tasks, split it into separate specifications.
+- How many examples should a SPECS prompt include?
+- One example shows the format; several varied ones show how to handle edge cases. For Claude models, [Anthropic recommends 3–5 examples](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices).
+- Does a SPECS prompt guarantee valid JSON?
+- No. An instruction in a prompt does not guarantee the format. Where your provider offers [structured output or JSON mode](/prompt-engineering/structured-output-json-mode), use it, and validate the result in your code.
+- [APE Framework: Analyze, Plan, Execute](/prompt-engineering/ape-framework)
+- [Structured Output and JSON Mode](/prompt-engineering/structured-output-json-mode)
+- Das SPECS-Framework ist eine Prompt-Struktur, die vage Anfragen in präzise Spezifikationen verwandelt, damit große Sprachmodelle besser vorhersagbare, maschinell verwertbare Ausgaben erzeugen. In PromptQuorum steht das SPECS-Framework als integrierte Option zur Verfügung, die jeder Nutzer direkt in 
+- SPECS ist ein Prompt-Framework aus fünf Teilen: Scope, Purpose, Examples, Constraints und Steps. Es formuliert einen Prompt als kurzes Anforderungsdokument – für Aufgaben mit fester Ausgabestruktur wie Datenextraktion, Berichte oder Codeänderungen.
+- SPECS steht für Scope, Purpose, Examples, Constraints, Steps.
+- Nutzen Sie es, wenn eine andere Person, ein Skript oder ein System mit der Ausgabe weiterarbeitet; für kurze Einzelfragen ist es unnötig.
+- Nennen Sie Ausgabeformat und erlaubte Werte und zeigen Sie mindestens ein Beispiel mit Eingabe und Ausgabe.
+- Eine Spezifikation macht Ausgaben einheitlicher, garantiert sie aber nicht. Testen und validieren Sie die Ergebnisse.
+- Schreiben Sie den Prompt so, wie Sie ein Ticket schreiben würden, nicht wie eine Chatnachricht. Wenn mehrere Personen oder Systeme denselben Prompt ausführen, hält eine Spezifikation die Ergebnisse nah beieinander — eine lockere Anfrage lässt deutlich mehr Abweichungen zu.
+- **Das SPECS-Framework ist ein spezifikationsorientiertes Prompt-Muster, das jeden Prompt wie ein kleines Anforderungsdokument behandelt statt wie eine beiläufige Chat-Nachricht.** Es ist für Aufgaben gedacht, bei denen Genauigkeit, Struktur und Wiederholbarkeit wichtiger sind als offene Kreativität.
+- SPECS-Prompt-Vorlage zum Kopieren
+- **Kopieren Sie diese Vorlage und ersetzen Sie den Text in eckigen Klammern.** Behalten Sie alle fünf Bezeichnungen bei, auch wenn ein Abschnitt nur eine Zeile umfasst.
+- Scope: [was die Aufgabe abdeckt]. Nicht Teil der Aufgabe: [was zu ignorieren ist].\nPurpose: [welche Entscheidung oder welchen nächsten Schritt die Ausgabe unterstützt].\nExamples:\nEingabe: [Beispieleingabe]\nAusgabe: [Beispielausgabe genau im gewünschten Format]\nConstraints: [Format, Länge, erlau
+- **Purpose: Nennen Sie das Ziel oder die Entscheidung, die die Ausgabe unterstützen soll.** Beispiel: \'Identifizieren Sie, welche Patientenkohorten in den letzten 90 Tagen eine geringe Medikamententreue zeigen, damit das Behandlungsteam Anrufe priorisieren kann.\'
+- Häufige Fehler in SPECS-Prompts
+- Nicht angeben, was außerhalb des Umfangs liegt. Das Modell ergänzt dann Arbeit, die Sie nicht verlangt haben.
+- Nur ein Beispiel für den einfachen Fall geben. Ergänzen Sie einen Sonderfall, etwa fehlende oder widersprüchliche Daten.
+- Constraints schreiben, die den Beispielen widersprechen, etwa ein 25-Wörter-Limit neben einem Muster mit 60 Wörtern.
+- Fehlende Informationen nicht regeln. Legen Sie fest, ob das Modell null zurückgeben, nachfragen oder abbrechen soll.
+- Mehrere unabhängige Aufgaben in eine Spezifikation packen. Teilen Sie sie auf getrennte Prompts auf.
+- Den Prompt ändern, ohne ihn erneut mit denselben Testeingaben laufen zu lassen.
+- Häufige Fragen zum SPECS-Framework
+- Wofür steht SPECS beim Prompt Engineering?
+- SPECS steht für Scope, Purpose, Examples, Constraints und Steps. Das Akronym ist nicht genormt: Andere Quellen belegen dieselben Buchstaben anders. Prüfen Sie daher, welche Definition ein Leitfaden meint.
+- Was sind Specs, und ist SPECS dasselbe?
+- „Specs“ ist die Kurzform von Spezifikationen: die technischen Daten eines Geräts oder ein Dokument, das festlegt, was ein Produkt leisten muss. Das SPECS-Framework übernimmt die zweite Idee und wendet sie auf einen einzelnen Prompt an.
+- Ist SPECS dasselbe wie Spec-driven Development oder ein Test-Framework?
+- Nein. Werkzeuge für Spec-driven Development wie [Kiro](https://kiro.dev/docs/specs/) führen Spezifikationsdateien zur Planung von Funktionen und Fehlerbehebungen, und [specs2](https://specs2.org/) ist eine Testbibliothek für Scala. SPECS ist eine Struktur für einen einzelnen Prompt.
+- Wie lang sollte ein SPECS-Prompt sein?
+- So lang, dass keine offenen Fragen bleiben, und nicht länger. Eine einfache Extraktion passt in wenige Zeilen. Enthält der Prompt mehrere unabhängige Aufgaben, teilen Sie ihn in getrennte Spezifikationen auf.
+- Wie viele Beispiele gehören in einen SPECS-Prompt?
+- Ein Beispiel zeigt das Format, mehrere unterschiedliche zeigen den Umgang mit Sonderfällen. Für Claude-Modelle [empfiehlt Anthropic 3–5 Beispiele](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices).
+- Garantiert ein SPECS-Prompt gültiges JSON?
+- Nein. Eine Anweisung im Prompt garantiert das Format nicht. Wenn Ihr Anbieter [strukturierte Ausgaben oder einen JSON-Modus](/de/prompt-engineering/structured-output-json-mode) anbietet, nutzen Sie ihn und validieren Sie das Ergebnis im Code.
+- [APE-Framework: Analyze, Plan, Execute](/de/prompt-engineering/ape-framework)
+- [Strukturierte Ausgaben und JSON-Modus](/de/prompt-engineering/structured-output-json-mode)
+- El Framework SPECS es una estructura de prompts que convierte solicitudes vagas en especificaciones precisas para que los grandes modelos de lenguaje produzcan salidas más predecibles y procesables. En PromptQuorum, el Framework SPECS está disponible como una opción integrada que cualquier usuario p
+- SPECS es un framework de prompts de cinco partes: Scope, Purpose, Examples, Constraints y Steps. Redacta el prompt como un breve documento de requisitos, para tareas con una estructura de salida fija, como extracción de datos, informes o cambios de código.
+- SPECS significa Scope, Purpose, Examples, Constraints, Steps (alcance, propósito, ejemplos, restricciones y pasos).
+- Úsalo cuando otra persona, un script o un sistema vaya a usar la salida; no hace falta para una pregunta puntual.
+- Indica el formato de salida y los valores permitidos, y muestra al menos un ejemplo de entrada y salida.
+- Una especificación hace las salidas más consistentes, pero no las garantiza: prueba y valida los resultados.
+- Escribe el prompt como escribirías un ticket, no como enviarías un mensaje de chat. Cuando varias personas o sistemas ejecutan el mismo prompt, una especificación mantiene sus resultados parecidos; una petición informal deja mucho más margen para las diferencias.
+- **El Framework SPECS es un patrón de prompts orientado a la especificación que trata cada prompt como un mini documento de requisitos en lugar de un mensaje de chat informal.** Está diseñado para tareas donde la precisión, la estructura y la repetibilidad importan más que la creatividad abierta. El 
+- Plantilla de prompt SPECS para copiar
+- **Copia esta plantilla y sustituye el texto entre corchetes.** Mantén las cinco etiquetas, aunque una sección sea de una sola línea.
+- Scope: [qué cubre la tarea]. Fuera de alcance: [qué ignorar].\nPurpose: [la decisión o el siguiente paso que respalda la salida].\nExamples:\nEntrada: [entrada de muestra]\nSalida: [salida de muestra en el formato exacto que quieres]\nConstraints: [formato, longitud, valores permitidos, qué hacer si
+- Errores comunes en prompts SPECS
+- No decir qué queda fuera del alcance, con lo que el modelo añade trabajo que no pediste.
+- Dar un solo ejemplo que cubre el caso fácil. Añade un caso límite, como datos ausentes o contradictorios.
+- Escribir restricciones que contradicen los ejemplos, como un límite de 25 palabras junto a una muestra de 60.
+- No decir nada sobre la información que falta. Indica si el modelo debe devolver null, preguntar o detenerse.
+- Meter varias tareas sin relación en una sola especificación. Sepáralas en prompts distintos.
+- Cambiar el prompt sin volver a probarlo con las mismas entradas.
+- Preguntas frecuentes sobre SPECS
+- ¿Qué significa SPECS en prompt engineering?
+- SPECS significa Scope, Purpose, Examples, Constraints y Steps. El acrónimo no está normalizado: otras fuentes usan las mismas letras para partes distintas, así que comprueba qué definición sigue cada guía.
+- ¿Qué son las specs y qué relación tienen con SPECS?
+- «Specs» es la abreviatura en inglés de especificaciones: las características técnicas de un dispositivo o un documento que indica qué debe hacer un producto. El framework SPECS toma esta segunda idea y la aplica a un solo prompt.
+- ¿Es SPECS lo mismo que el spec-driven development o un framework de pruebas?
+- No. Las herramientas de spec-driven development como [Kiro](https://kiro.dev/docs/specs/) mantienen archivos de especificación para planificar funciones y correcciones, y [specs2](https://specs2.org/) es una biblioteca de pruebas para Scala. SPECS es una estructura para escribir un prompt.
+- ¿Qué longitud debe tener un prompt SPECS?
+- La necesaria para no dejar preguntas abiertas, y no más. Una extracción sencilla cabe en pocas líneas. Si el prompt abarca varias tareas independientes, divídelo en especificaciones separadas.
+- ¿Cuántos ejemplos debe incluir un prompt SPECS?
+- Un ejemplo muestra el formato; varios distintos muestran cómo tratar los casos límite. Para los modelos Claude, [Anthropic recomienda entre 3 y 5 ejemplos](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices).
+- ¿Un prompt SPECS garantiza un JSON válido?
+- No. Una instrucción en el prompt no garantiza el formato. Si tu proveedor ofrece [salida estructurada o modo JSON](/es/prompt-engineering/structured-output-json-mode), úsalo y valida el resultado en tu código.
+- [Framework APE: analizar, planificar, ejecutar](/es/prompt-engineering/ape-framework)
+- [Salida estructurada y modo JSON](/es/prompt-engineering/structured-output-json-mode)
+- SPECS 框架是一种提示词结构，可将模糊的请求转化为精确的规范，使大语言模型产出更可预测、可解析的输出。在 PromptQuorum 中，SPECS 框架作为内置选项提供，任何用户都可以直接在应用中选择并应用它。
+- SPECS 是由五部分组成的提示词框架：Scope、Purpose、Examples、Constraints 和 Steps。它把提示词写成一份简短的需求文档，适用于数据提取、报告生成或代码修改等输出结构固定的任务。
+- SPECS 代表 Scope、Purpose、Examples、Constraints、Steps（范围、目的、示例、约束、步骤）。
+- 当他人、脚本或系统需要使用输出时采用它；一次性的简单提问无需使用。
+- 写明输出格式和允许的取值，并至少给出一组输入与输出示例。
+- 规范能让输出更一致，但不能保证结果，仍需测试和校验。
+- 把提示词当工单来写，而不是当聊天消息来发。当多个人或多个系统运行同一条提示词时，一份规格说明能让他们的结果比较接近；随口的请求则容易出现更大的差异。
+- **SPECS 框架是一种面向规范的提示词模式，它将每个提示词视为一份微型需求文档，而不是随意的聊天消息。** 它专为那些精确性、结构性和可重复性比开放式创意更重要的任务而设计。该模式不依赖某个特定模型：它既可用于 GPT-6.3 Astra、Claude Opus 5.5 或 Google Gemini 等云端模型，也可用于本地 LLM。它能减少指令中的歧义。
+- **复制此模板并替换方括号中的内容。** 即使某一部分只有一行，也请保留全部五个标签。
+- Scope：[任务涵盖的内容]。不在范围内：[需要忽略的内容]。\nPurpose：[输出支持的决策或下一步]。\nExamples：\n输入：[示例输入]\n输出：[完全符合所需格式的示例输出]\nConstraints：[格式、长度、允许的取值、数据缺失时的处理方式]\nSteps：1) [第一步] 2) [第二步] 3) [对照约束检查结果]
+- 没有写明不在范围内的内容，模型因此做了你没要求的工作。
+- 只给一个简单情况的示例。应补充边界情况，例如数据缺失或相互矛盾。
+- 约束与示例冲突，例如限制 25 个词，示例却有 60 个词。
+- 没有说明信息缺失时怎么办。应指定返回 null、提问还是停止。
+- 把多个无关任务塞进同一份规范。应拆分成独立的提示词。
+- SPECS 代表 Scope、Purpose、Examples、Constraints 和 Steps。这个缩写并无统一标准，其他资料可能用相同字母表示不同内容，请先确认其定义。
+- “specs”是什么意思？和 SPECS 框架一样吗？
+- “specs”是 specifications（规格）的缩写，指设备的技术参数，或规定产品必须做什么的文档。SPECS 框架借用后一种含义，并将其用于单条提示词。
+- 不是。[Kiro](https://kiro.dev/docs/specs/) 这类规范驱动开发工具用规范文件规划功能和缺陷修复，[specs2](https://specs2.org/) 则是 Scala 的测试库。SPECS 是编写单条提示词的结构。
+- 长到没有悬而未决的问题即可，不必更长。简单的提取任务几行就够。如果包含多个独立任务，应拆分为多份规范。
+- 一个示例能说明格式，多个不同的示例能说明如何处理边界情况。对于 Claude 模型，[Anthropic 建议提供 3–5 个示例](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)。
+- SPECS 提示词能保证输出有效的 JSON 吗？
+- 不能。提示词中的指令无法保证格式。如果服务商提供[结构化输出或 JSON 模式](/zh/prompt-engineering/structured-output-json-mode)，请使用它，并在代码中校验结果。
+- [APE 框架：分析、规划、执行](/zh/prompt-engineering/ape-framework)
+- [结构化输出与 JSON 模式](/zh/prompt-engineering/structured-output-json-mode)
+- O Framework SPECS é uma estrutura de prompts que transforma solicitações vagas em especificações precisas para que os grandes modelos de linguagem produzam resultados mais previsíveis e processáveis por máquinas. No PromptQuorum, o Framework SPECS está disponível como uma opção integrada que qualque
+- SPECS é um framework de prompts com cinco partes: Scope, Purpose, Examples, Constraints e Steps. Ele escreve o prompt como um breve documento de requisitos, para tarefas com estrutura de saída fixa, como extração de dados, relatórios ou alterações de código.
+- SPECS significa Scope, Purpose, Examples, Constraints, Steps (escopo, propósito, exemplos, restrições e passos).
+- Use quando outra pessoa, um script ou um sistema for usar a saída; não é necessário para uma pergunta rápida.
+- Informe o formato de saída e os valores permitidos, e mostre pelo menos um exemplo de entrada e saída.
+- Uma especificação deixa as saídas mais consistentes, mas não as garante: teste e valide os resultados.
+- Escreva o prompt como você escreveria um ticket, não como mandaria uma mensagem de chat. Quando várias pessoas ou sistemas rodam o mesmo prompt, uma especificação mantém os resultados próximos; um pedido informal deixa muito mais espaço para diferenças.
+- **O Framework SPECS é um padrão de prompts orientado à especificação que trata cada prompt como um mini documento de requisitos, e não como uma mensagem casual de chat.** É projetado para tarefas em que precisão, estrutura e repetibilidade importam mais do que criatividade aberta. O padrão não depen
+- Modelo de prompt SPECS para copiar
+- **Copie este modelo e substitua o texto entre colchetes.** Mantenha os cinco rótulos, mesmo que uma seção tenha só uma linha.
+- Scope: [o que a tarefa cobre]. Fora do escopo: [o que ignorar].\nPurpose: [a decisão ou o próximo passo que o resultado apoia].\nExamples:\nEntrada: [entrada de exemplo]\nSaída: [saída de exemplo no formato exato desejado]\nConstraints: [formato, tamanho, valores permitidos, o que fazer se faltarem 
+- Erros comuns em prompts SPECS
+- Não dizer o que está fora do escopo, e o modelo acrescenta trabalho que você não pediu.
+- Dar um único exemplo do caso fácil. Inclua um caso extremo, como dados ausentes ou contraditórios.
+- Escrever restrições que contradizem os exemplos, como um limite de 25 palavras ao lado de um exemplo com 60.
+- Não tratar informações ausentes. Diga se o modelo deve retornar null, perguntar ou parar.
+- Colocar várias tarefas sem relação em uma única especificação. Separe-as em prompts distintos.
+- Alterar o prompt sem testá-lo de novo com as mesmas entradas.
+- Perguntas frequentes sobre o SPECS
+- O que significa SPECS em prompt engineering?
+- SPECS significa Scope, Purpose, Examples, Constraints e Steps. A sigla não é padronizada: outras fontes usam as mesmas letras para partes diferentes, então confira a definição adotada.
+- O que são "specs" e isso é o mesmo que SPECS?
+- "Specs" é a abreviação em inglês de especificações: os dados técnicos de um aparelho ou um documento que define o que um produto deve fazer. O framework SPECS aproveita a segunda ideia e a aplica a um único prompt.
+- SPECS é o mesmo que spec-driven development ou um framework de testes?
+- Não. Ferramentas de spec-driven development como o [Kiro](https://kiro.dev/docs/specs/) mantêm arquivos de especificação para planejar funcionalidades e correções, e o [specs2](https://specs2.org/) é uma biblioteca de testes para Scala. SPECS é uma estrutura para escrever um prompt.
+- Qual deve ser o tamanho de um prompt SPECS?
+- O suficiente para não deixar perguntas em aberto, e não mais. Uma extração simples cabe em poucas linhas. Se o prompt cobrir várias tarefas independentes, divida-o em especificações separadas.
+- Quantos exemplos um prompt SPECS deve ter?
+- Um exemplo mostra o formato; vários exemplos diferentes mostram como tratar casos extremos. Para os modelos Claude, [a Anthropic recomenda de 3 a 5 exemplos](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices).
+- Um prompt SPECS garante um JSON válido?
+- Não. Uma instrução no prompt não garante o formato. Se o seu fornecedor oferecer [saída estruturada ou modo JSON](/pt/prompt-engineering/structured-output-json-mode), use-o e valide o resultado no código.
+- [Framework APE: analisar, planejar, executar](/pt/prompt-engineering/ape-framework)
+- [Saída estruturada e modo JSON](/pt/prompt-engineering/structured-output-json-mode)
+- إطار ⁨SPECS⁩ هو بنية للبرومبت تُحوّل الطلبات الغامضة إلى مواصفات دقيقة، بحيث تُنتج نماذج اللغة الكبيرة مخرجات أسهل توقّعاً وتحليلاً آلياً. في ⁨PromptQuorum⁩، يتوفّر إطار ⁨SPECS⁩ كخيار مدمج يمكن لأي مستخدم اختياره وتطبيقه مباشرة داخل التطبيق.
+- SPECS إطار برومبت من خمسة أجزاء: Scope وPurpose وExamples وConstraints وSteps. يصوغ البرومبت كوثيقة متطلبات قصيرة، للمهام ذات بنية المخرجات الثابتة مثل استخراج البيانات أو التقارير أو تعديل الأكواد.
+- يرمز SPECS إلى Scope وPurpose وExamples وConstraints وSteps (النطاق، الهدف، الأمثلة، القيود، الخطوات).
+- استخدمه حين يعتمد شخص آخر أو سكريبت أو نظام على المخرجات؛ ولا حاجة إليه لسؤال سريع.
+- حدّد صيغة المخرجات والقيم المسموح بها، واعرض مثالاً واحداً على الأقل لمدخل ومخرج.
+- تجعل المواصفة المخرجات أكثر اتساقاً لكنها لا تضمنها، لذا اختبر النتائج وتحقّق منها.
+- اكتب البرومبت كما تكتب تذكرة عمل، لا كما ترسل رسالة دردشة. حين يشغّل عدة أشخاص أو أنظمة البرومبت نفسه، تُبقي المواصفة نتائجهم متقاربة، بينما يترك الطلب العابر مجالاً أوسع بكثير للاختلاف.
+- **إطار ⁨SPECS⁩ هو نمط برومبت يضع المواصفة أولاً، إذ يُعامل كل برومبت كوثيقة متطلبات مصغّرة بدلاً من رسالة محادثة عابرة.** صُمّم للمهام التي تكون فيها الدقة والبنية والقابلية للتكرار أهم من الإبداع المفتوح. لا يرتبط هذا النمط بنموذج بعينه: يمكنك استخدامه مع النماذج المستضافة مثل ⁨GPT-6.3 Astra⁩ و⁨Cla
+- **إطار SPECS مفيد للمهام التحليلية والتشغيلية ومهام التكامل التي تحتاج فيها إلى نتائج تستطيع الآلة استخدامها، لا مجرد نص مقروء.** فهو يقلّل الافتراضات الخفية ويجعل كل جزء من البرومبت صريحاً، وهو أمر مهم لسير العمل في بيئة الإنتاج.
+- تصحيح أسهل، لأنك تستطيع تعديل مكوّنات المواصفة أو اختبارها كلٌّ على حدة.
+- مخرجات أكثر استقراراً بين النماذج ومرات التشغيل بفضل القيود والأمثلة.
+- ملاءمة أفضل للمعالجة اللاحقة لأن البنية معروفة مسبقاً.
+- قالب برومبت SPECS جاهز للنسخ
+- **انسخ هذا القالب واستبدل النص بين القوسين المربعين.** أبقِ العناوين الخمسة كلها حتى لو كان أحد الأقسام سطراً واحداً.
+- Scope: [ما تغطّيه المهمة]. خارج النطاق: [ما يجب تجاهله].\nPurpose: [القرار أو الخطوة التالية التي يدعمها الناتج].\nExamples:\nالمدخل: [مدخل نموذجي]\nالمخرج: [مخرج نموذجي بالصيغة المطلوبة تماماً]\nConstraints: [الصيغة، الطول، القيم المسموح بها، التصرف عند نقص البيانات]\nSteps: 1) [الخطوة الأولى] 2) [
+- أخطاء شائعة في برومبتات SPECS
+- عدم تحديد ما هو خارج النطاق، فيضيف النموذج عملاً لم تطلبه.
+- تقديم مثال واحد للحالة السهلة فقط. أضف حالة حدّية مثل بيانات ناقصة أو متعارضة.
+- كتابة قيود تناقض الأمثلة، مثل حدّ 25 كلمة مع عيّنة من 60 كلمة.
+- إغفال المعلومات المفقودة. حدّد هل يعيد النموذج null أم يسأل أم يتوقف.
+- حشر عدة مهام غير مترابطة في مواصفة واحدة. افصلها في برومبتات مستقلة.
+- تعديل البرومبت دون إعادة تشغيله على مدخلات الاختبار نفسها.
+- أسئلة شائعة حول إطار SPECS
+- إلام يرمز SPECS في هندسة البرومبت؟
+- يرمز SPECS إلى Scope وPurpose وExamples وConstraints وSteps. الاختصار غير موحّد، فقد تستخدم مصادر أخرى الأحرف نفسها لأجزاء مختلفة، لذا تأكّد من التعريف المقصود.
+- ما معنى "specs"، وهل هو نفسه إطار SPECS؟
+- "specs" اختصار لكلمة specifications أي المواصفات: البيانات التقنية لجهاز، أو وثيقة تحدّد ما يجب أن يفعله منتج. يستعير إطار SPECS المعنى الثاني ويطبّقه على برومبت واحد.
+- هل SPECS هو التطوير المبني على المواصفات أو إطار اختبار؟
+- لا. أدوات التطوير المبني على المواصفات مثل [Kiro](https://kiro.dev/docs/specs/) تحتفظ بملفات مواصفات لتخطيط الميزات وإصلاح الأخطاء، و[specs2](https://specs2.org/) مكتبة اختبار للغة Scala. أما SPECS فبنية لكتابة برومبت واحد.
+- ما الطول المناسب لبرومبت SPECS؟
+- بالقدر الذي لا يترك أسئلة مفتوحة ولا أكثر. مهمة استخراج بسيطة تكفيها أسطر قليلة. وإن شمل البرومبت مهاماً مستقلة فقسّمه إلى مواصفات منفصلة.
+- كم مثالاً ينبغي أن يتضمّن برومبت SPECS؟
+- مثال واحد يوضّح الصيغة، وعدة أمثلة متنوعة توضّح التعامل مع الحالات الحدّية. ولنماذج Claude [توصي Anthropic بثلاثة إلى خمسة أمثلة](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices).
+- هل يضمن برومبت SPECS مخرجات JSON صالحة؟
+- لا. التعليمات داخل البرومبت لا تضمن الصيغة. إذا كان مزوّدك يوفّر [مخرجات مُهيكلة أو وضع JSON](/ar/prompt-engineering/structured-output-json-mode) فاستخدمه، وتحقّق من النتيجة في شيفرتك.
+- [إطار APE: التحليل والتخطيط والتنفيذ](/ar/prompt-engineering/ape-framework)
+- [المخرجات المُهيكلة ووضع JSON](/ar/prompt-engineering/structured-output-json-mode)
+- SPECS 프레임워크는 모호한 요청을 정밀한 명세로 전환하여 대형 언어 모델이 더 예측 가능하고 파싱하기 쉬운 출력을 생성하도록 하는 프롬프트 구조입니다. PromptQuorum에서 SPECS 프레임워크는 사용자가 앱에서 직접 선택하고 적용할 수 있는 기본 제공 옵션으로 제공됩니다.
+- SPECS는 Scope, Purpose, Examples, Constraints, Steps의 다섯 부분으로 구성된 프롬프트 프레임워크입니다. 데이터 추출, 보고서, 코드 수정처럼 출력 구조가 정해진 작업에서 프롬프트를 짧은 요구사항 문서로 작성합니다.
+- SPECS는 Scope, Purpose, Examples, Constraints, Steps(범위, 목적, 예시, 제약, 단계)의 약자입니다.
+- 다른 사람이나 스크립트, 시스템이 출력을 사용할 때 적합합니다. 간단한 일회성 질문에는 필요하지 않습니다.
+- 출력 형식과 허용 값을 명시하고 입력과 출력 예시를 하나 이상 제시합니다.
+- 명세는 출력의 일관성을 높이지만 보장하지는 않으므로 결과를 테스트하고 검증해야 합니다.
+- 채팅 메시지를 보내듯이 아니라 티켓을 작성하듯이 프롬프트를 쓰십시오. 여러 사람이나 시스템이 같은 프롬프트를 실행할 때, 명세가 있으면 결과가 비슷하게 유지되지만, 가벼운 요청은 차이가 훨씬 커질 수 있습니다.
+- **SPECS 프레임워크는 모든 프롬프트를 일상적인 채팅 메시지가 아닌 소형 요구사항 문서처럼 취급하는 명세 우선 프롬프트 패턴입니다.** 개방형 창의성보다 정확성, 구조, 반복성이 더 중요한 작업을 위해 설계되었습니다. 이 패턴은 특정 모델에 의존하지 않습니다. GPT-6.3 Astra, Claude Opus 5.5, Google Gemini 같은 호스팅 모델은 물론 로컬 LLM에서도 사용할 수 있으며, 지시사항의 모호성을 줄여 줍니다.
+- **이 템플릿을 복사한 뒤 대괄호 안의 내용을 바꾸십시오.** 한 줄로 끝나는 항목이 있어도 다섯 개의 레이블은 모두 유지합니다.
+- Scope: [작업이 다루는 내용]. 범위 밖: [무시할 내용].\nPurpose: [출력이 지원하는 의사결정 또는 다음 단계].\nExamples:\n입력: [입력 예시]\n출력: [원하는 형식 그대로의 출력 예시]\nConstraints: [형식, 길이, 허용 값, 데이터가 없을 때의 처리]\nSteps: 1) [첫 번째 단계] 2) [두 번째 단계] 3) [제약 조건에 맞는지 결과 확인]
+- 범위 밖의 내용을 적지 않아 모델이 요청하지 않은 작업을 추가합니다.
+- 쉬운 경우의 예시 하나만 제공합니다. 데이터 누락이나 모순 같은 예외 사례도 추가하십시오.
+- 예시와 충돌하는 제약을 작성합니다. 예를 들어 25단어 제한인데 예시는 60단어입니다.
+- 누락된 정보의 처리를 정하지 않습니다. null 반환, 질문, 중단 중 무엇인지 지정하십시오.
+- 서로 무관한 여러 작업을 하나의 명세에 넣습니다. 별도 프롬프트로 나누십시오.
+- 같은 테스트 입력으로 다시 실행하지 않고 프롬프트를 수정합니다.
+- 프롬프트 엔지니어링에서 SPECS는 무엇의 약자입니까?
+- Scope, Purpose, Examples, Constraints, Steps의 약자입니다. 표준화된 약어가 아니어서 다른 자료는 같은 글자를 다른 항목에 사용할 수 있으므로 정의를 확인하십시오.
+- "specs"는 무슨 뜻이며 SPECS와 같습니까?
+- "specs"는 specifications(사양, 명세)의 줄임말로, 기기의 기술 사양이나 제품이 해야 할 일을 정한 문서를 뜻합니다. SPECS 프레임워크는 두 번째 개념을 하나의 프롬프트에 적용한 것입니다.
+- SPECS는 명세 주도 개발이나 테스트 프레임워크와 같습니까?
+- 아닙니다. [Kiro](https://kiro.dev/docs/specs/) 같은 명세 주도 개발 도구는 기능과 버그 수정을 계획하는 명세 파일을 관리하고, [specs2](https://specs2.org/)는 Scala 테스트 라이브러리입니다. SPECS는 프롬프트 하나를 작성하는 구조입니다.
+- 남는 의문이 없을 만큼이면 충분합니다. 단순한 추출 작업은 몇 줄이면 됩니다. 독립된 작업이 여러 개라면 명세를 나누십시오.
+- SPECS 프롬프트에는 예시를 몇 개 넣어야 합니까?
+- 예시 하나는 형식을 보여주고, 서로 다른 여러 예시는 예외 처리 방법까지 보여줍니다. Claude 모델의 경우 [Anthropic은 3~5개의 예시를 권장합니다](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices).
+- SPECS 프롬프트를 쓰면 유효한 JSON이 보장됩니까?
+- 아닙니다. 프롬프트의 지시만으로 형식이 보장되지는 않습니다. 제공업체가 [구조화 출력이나 JSON 모드](/ko/prompt-engineering/structured-output-json-mode)를 지원하면 사용하고, 코드에서도 결과를 검증하십시오.
+- [APE 프레임워크: 분석, 계획, 실행](/ko/prompt-engineering/ape-framework)
+- [구조화 출력과 JSON 모드](/ko/prompt-engineering/structured-output-json-mode)
+- Le Framework SPECS est une structure de prompt qui transforme des demandes vagues en spécifications précises, afin que les grands modèles de langage produisent des sorties plus prévisibles et exploitables. Dans PromptQuorum, le Framework SPECS est proposé comme option intégrée que tout utilisateur p
+- SPECS est un framework de prompt en cinq parties : Scope, Purpose, Examples, Constraints et Steps. Il formule le prompt comme un court cahier des charges, pour les tâches à structure de sortie fixe : extraction de données, rapports ou modifications de code.
+- SPECS signifie Scope, Purpose, Examples, Constraints, Steps (portée, objectif, exemples, contraintes, étapes).
+- Utilisez-le quand une autre personne, un script ou un système exploite la sortie ; il est inutile pour une question ponctuelle.
+- Précisez le format de sortie et les valeurs autorisées, et montrez au moins un exemple d\'entrée et de sortie.
+- Une spécification rend les sorties plus cohérentes sans les garantir : testez et validez les résultats.
+- Rédigez le prompt comme un ticket, pas comme un message de chat. Quand plusieurs personnes ou systèmes exécutent le même prompt, une spécification garde leurs résultats proches ; une demande informelle laisse bien plus de place aux écarts.
+- **Le Framework SPECS est un modèle de prompt axé sur la spécification, qui traite chaque prompt comme un mini cahier des charges plutôt que comme un message de chat informel.** Il est conçu pour les tâches où la précision, la structure et la reproductibilité comptent davantage que la créativité libr
+- Modèle de prompt SPECS à copier
+- **Copiez ce modèle et remplacez le texte entre crochets.** Gardez les cinq libellés, même si une section tient sur une seule ligne.
+- Scope : [ce que couvre la tâche]. Hors périmètre : [ce qu\'il faut ignorer].\nPurpose : [la décision ou l\'étape suivante que la sortie soutient].\nExamples :\nEntrée : [exemple d\'entrée]\nSortie : [exemple de sortie dans le format exact voulu]\nConstraints : [format, longueur, valeurs autorisées, 
+- Erreurs fréquentes dans les prompts SPECS
+- Ne pas indiquer ce qui est hors périmètre : le modèle ajoute alors un travail non demandé.
+- Donner un seul exemple couvrant le cas facile. Ajoutez un cas limite, comme des données manquantes ou contradictoires.
+- Écrire des contraintes qui contredisent les exemples, comme une limite de 25 mots à côté d\'un modèle de 60.
+- Ne rien dire des informations manquantes. Indiquez si le modèle doit renvoyer null, poser une question ou s\'arrêter.
+- Mettre plusieurs tâches sans lien dans une seule spécification. Séparez-les en prompts distincts.
+- Modifier le prompt sans le relancer sur les mêmes entrées de test.
+- Questions fréquentes sur SPECS
+- Que signifie SPECS en prompt engineering ?
+- SPECS signifie Scope, Purpose, Examples, Constraints et Steps. L\'acronyme n\'est pas normalisé : d\'autres sources attribuent ces lettres à d\'autres parties, vérifiez donc la définition utilisée.
+- Que sont les « specs », et est-ce la même chose que SPECS ?
+- « Specs » est l\'abréviation de spécifications : les caractéristiques techniques d\'un appareil ou un document décrivant ce qu\'un produit doit faire. Le framework SPECS reprend la seconde idée et l\'applique à un seul prompt.
+- SPECS est-il identique au spec-driven development ou à un framework de test ?
+- Non. Les outils de spec-driven development comme [Kiro](https://kiro.dev/docs/specs/) gèrent des fichiers de spécification pour planifier fonctionnalités et corrections, et [specs2](https://specs2.org/) est une bibliothèque de test pour Scala. SPECS est une structure pour rédiger un prompt.
+- Quelle longueur pour un prompt SPECS ?
+- Assez long pour ne laisser aucune question ouverte, et pas davantage. Une extraction simple tient en quelques lignes. Si le prompt couvre plusieurs tâches indépendantes, scindez-le en spécifications distinctes.
+- Combien d\'exemples inclure dans un prompt SPECS ?
+- Un exemple montre le format ; plusieurs exemples variés montrent comment traiter les cas limites. Pour les modèles Claude, [Anthropic recommande 3 à 5 exemples](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices).
+- Un prompt SPECS garantit-il un JSON valide ?
+- Non. Une instruction dans le prompt ne garantit pas le format. Si votre fournisseur propose une [sortie structurée ou un mode JSON](/fr/prompt-engineering/structured-output-json-mode), utilisez-le et validez le résultat dans votre code.
+- [Framework APE : analyser, planifier, exécuter](/fr/prompt-engineering/ape-framework)
+- [Sortie structurée et mode JSON](/fr/prompt-engineering/structured-output-json-mode)
+- SPECS フレームワークは、曖昧なリクエストを精密な仕様に変換し、大規模言語モデルがより予測しやすく解析しやすい出力を生成できるようにするプロンプト構造です。PromptQuorum では、SPECS フレームワークが組み込みオプションとして提供されており、どのユーザーもアプリ内で直接選択して適用できます。
+- SPECS は Scope、Purpose、Examples、Constraints、Steps の 5 要素からなるプロンプトフレームワークです。データ抽出、レポート、コード変更など、出力の構造が決まっているタスクで、プロンプトを短い要件定義書として書きます。
+- SPECS は Scope、Purpose、Examples、Constraints、Steps（範囲・目的・例・制約・手順）の略です。
+- 他の人やスクリプト、システムが出力を使う場合に使います。一度きりの簡単な質問には不要です。
+- 出力形式と許可する値を指定し、入力と出力の例を 1 つ以上示します。
+- 仕様は出力のばらつきを抑えますが、保証はしません。結果はテストと検証が必要です。
+- チャットのメッセージではなく、チケットを書くつもりでプロンプトを書きます。複数の人やシステムが同じプロンプトを実行するとき、仕様書があれば結果は近いものになりやすく、軽い依頼では違いが大きくなりがちです。
+- **SPECS フレームワークは、すべてのプロンプトを気軽なチャットメッセージではなく小さな要件定義書のように扱う、仕様重視のプロンプトパターンです。** 正確性・構造・再現性が自由な創造性よりも重要なタスク向けに設計されています。このパターンは特定のモデルに依存しません。GPT-6.3 Astra、Claude Opus 5.5、Google Gemini などのホスト型モデルでも、ローカル LLM でも使えます。指示の曖昧さを減らせます。
+- **このテンプレートをコピーし、角括弧の部分を置き換えてください。** 1 行で済む項目があっても、5 つのラベルはすべて残します。
+- Scope：[タスクの対象]。対象外：[無視する内容]。\nPurpose：[出力が支える意思決定や次の作業]。\nExamples：\n入力：[入力例]\n出力：[希望する形式どおりの出力例]\nConstraints：[形式、長さ、許可する値、データがない場合の扱い]\nSteps：1) [最初の手順] 2) [次の手順] 3) [制約に照らして結果を確認]
+- 対象外を書かないため、依頼していない作業をモデルが追加する。
+- 簡単なケースの例だけを示す。データの欠落や矛盾などの例外ケースも加えます。
+- 例と矛盾する制約を書く（25 語制限なのに 60 語の例を示すなど）。
+- 情報がない場合の扱いを書かない。null を返すか、質問するか、中止するかを指定します。
+- 無関係な複数のタスクを 1 つの仕様に詰め込む。プロンプトを分けます。
+- 同じテスト入力で再実行せずにプロンプトを変更する。
+- プロンプトエンジニアリングの SPECS は何の略ですか？
+- Scope、Purpose、Examples、Constraints、Steps の略です。この略語は標準化されておらず、同じ文字に別の要素を当てる情報源もあるため、どの定義かを確認してください。
+- 「specs」は specifications（仕様）の略で、機器の性能情報や、製品が満たすべき内容を定めた文書を指します。SPECS フレームワークは後者の考え方を 1 つのプロンプトに当てはめたものです。
+- SPECS は仕様駆動開発やテストフレームワークと同じですか？
+- いいえ。[Kiro](https://kiro.dev/docs/specs/) のような仕様駆動開発ツールは機能やバグ修正を計画する仕様ファイルを管理し、[specs2](https://specs2.org/) は Scala のテストライブラリです。SPECS はプロンプトを書くための構造です。
+- SPECS プロンプトはどのくらいの長さにすべきですか？
+- 不明点がなくなる長さで十分です。単純な抽出なら数行で足ります。独立した複数のタスクを含む場合は、仕様を分けてください。
+- 例が 1 つあれば形式が伝わり、異なる例が複数あれば例外の扱いも伝わります。Claude モデルについて [Anthropic は 3〜5 個の例を推奨しています](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)。
+- SPECS プロンプトなら有効な JSON が保証されますか？
+- いいえ。プロンプト内の指示は形式を保証しません。プロバイダーが[構造化出力や JSON モード](/ja/prompt-engineering/structured-output-json-mode)を提供する場合は利用し、コード側でも検証してください。
+- [APE フレームワーク：分析・計画・実行](/ja/prompt-engineering/ape-framework)
+- [構造化出力と JSON モード](/ja/prompt-engineering/structured-output-json-mode)
