@@ -6,6 +6,7 @@ import type { Language } from "@/lib/blog/blogContent";
 import type { PEArticle } from "@/lib/prompt-engineering/types";
 import { keyToSlug } from "@/lib/prompt-engineering/slugs";
 import { buildOgImageObject } from "@/lib/imageObjectSchema";
+import { authorPerson } from "@/lib/author";
 
 const OG_SLUG = keyToSlug('best-prompt-optimization-tools-teams');
 
@@ -24,21 +25,21 @@ export const article: Partial<Record<Language, PEArticle>> = {
     twitterTitle: "Prompt Optimization Tools for Teams 2026: 6 Compared",
     twitterDescription: "Most teams need two tools: one for evaluation, one for deployment. Pricing and vendor status checked against official pages.",
     publishDate: '2026-04-10',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '10 min read',
     educationalLevel: 'Intermediate',
     audience: 'Engineering managers and prompt engineers building multi-person LLM workflows',
     primaryTerm: 'Prompt Optimization Tools for Teams',
     aboutTopics: ['Prompt Optimization', 'Team Collaboration', 'LLM Evaluation'],
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-02',
+    next_refresh_due: '2027-01-01',
     toc: [
       { label: 'Key Takeaways', anchor: '#key-takeaways' },
       { label: 'What Is Prompt Optimization for Teams?', anchor: '#what-is-prompt-optimization' },
       { label: 'How We Evaluated These Tools', anchor: '#evaluation-criteria' },
       { label: 'Braintrust: Evaluation-First Collaboration', anchor: '#braintrust' },
       { label: 'DSPy: Automated Prompt Programming', anchor: '#dspy' },
-      { label: "PromptPerfect: UI-Based Optimization (Verify Status)", anchor: '#promptperfect' },
+      { label: "PromptPerfect: UI-Based Optimization (Closed)", anchor: '#promptperfect' },
       { label: "Vellum: Deployments, Evaluations and Release Reviews", anchor: '#vellum' },
       { label: 'Promptfoo: Open-Source CI/CD Testing', anchor: '#promptfoo' },
       { label: "Helicone: Observability and Cost Tracking", anchor: '#helicone' },
@@ -57,10 +58,10 @@ export const article: Partial<Record<Language, PEArticle>> = {
         isTldr: true,
         items: [
           "Team prompt optimization needs four capabilities: versioned storage, A/B testing, output scoring and review. No single tool covers all four.",
-          "Vendor status changed in 2026: OpenAI announced it would acquire Promptfoo (2026-03-09; it stays open source; the deal was subject to closing conditions), Mintlify announced on 2026-03-03 that it would acquire Helicone (maintenance mode), though Helicone\'s pricing page now says it is no longer part of Mintlify, so confirm its status, and Vellum now markets a personal-assistant product. PromptPerfect was reported to be closing on 2026-09-01; its site still loaded on 2026-11-02, and we could not confirm the closure with the vendor.",
+          "Vendor status changed in 2026: Promptfoo is now part of OpenAI and stays open source; Helicone was acquired by Mintlify and then by Experiential Labs; Vellum now markets a personal-assistant product; PromptPerfect is closed; and OpenAI's dashboard prompt optimizer shut down on 2026-11-30.",
           "Braintrust suits eval-driven teams, Promptfoo suits CI/CD regression tests, DSPy automates prompt search from labeled examples, and Vellum documents release reviews before deployment.",
-          "DSPy and Promptfoo are free and MIT-licensed, but they need engineering time to set up and have no UI for non-engineers.",
-          "Published prices checked 2026-11-02: Braintrust Starter free and Pro $249/month; Helicone Hobby free, Pro $79/month and Team $799/month; Promptfoo Community free. We could not verify Vellum or PromptPerfect prices.",
+          "DSPy and Promptfoo are free and MIT-licensed, but they need engineering time to set up and are built for engineers rather than non-technical users.",
+          "Published prices on 2026-12-13: Braintrust Starter free and Pro $249/month; Helicone Hobby free, Pro $79/month and Team $799/month; PromptHub Team $20 per user/month; Promptfoo Community free. We could not verify a price for Vellum's development platform.",
           "Most teams need two tools: one for evaluation (Braintrust or Promptfoo) and one for deployment and versioning (for example PromptHub).",
           "PromptQuorum (our own product) dispatches one prompt to 25+ models, to compare how a prompt behaves across providers before optimizing for one.",
         ],
@@ -83,7 +84,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         id: 'evaluation-criteria',
         title: 'How We Evaluated These Tools',
         content: [
-          "**We compared six tools plus PromptQuorum against five criteria: team collaboration, A/B testing, evaluation support, CI/CD integration and pricing transparency.** The comparison rests on each vendor's public pricing page, documentation and repository, checked on 2026-11-02; PromptQuorum did not run hands-on benchmark tests of these tools.",
+          "**We compared six tools plus PromptQuorum against five criteria: team collaboration, A/B testing, evaluation support, CI/CD integration and pricing transparency.** The comparison rests on each vendor's public pricing page, documentation and repository as published on 2026-12-13; PromptQuorum did not run hands-on benchmark tests of these tools.",
           "PromptQuorum is our own product and is listed for cross-model comparison only. This page contains no affiliate links.",
         ],
         columns: ['Criterion', 'Why It Matters for Teams', 'Minimum Bar'],
@@ -120,7 +121,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Braintrust: Evaluation-First Collaboration',
         content: [
           "**Braintrust is an AI evaluation platform that lets teams score LLM outputs against custom metrics, log production traces and share experiment results — best for teams that measure output quality systematically.** It is a shared workspace for experiments and scoring, not a prompt builder.",
-          "Pricing ([braintrust.dev/pricing](https://www.braintrust.dev/pricing), checked 2026-11-02): the Starter plan is free and includes 1 GB of processed data, 10,000 scores per month, unlimited users, unlimited projects, datasets, playgrounds and experiments, and 14-day retention. Pro is $249/month with 5 GB, 50,000 scores and 30-day retention. Enterprise is custom-priced and adds custom RBAC roles and on-prem or hosted deployment. The tradeoff: the team must define its own quality metrics before the platform pays off.",
+          "Pricing ([braintrust.dev/pricing](https://www.braintrust.dev/pricing), 2026-12-13): the Starter plan is free and includes 1 GB of processed data, 10,000 scores per month, unlimited users, projects, datasets, playgrounds and experiments, and 14-day retention. Pro is $249/month with 5 GB, 50,000 scores and 30-day retention; usage beyond those limits is billed extra. Enterprise is custom-priced and adds custom RBAC roles and on-prem or hosted deployment. Braintrust also documents [evaluations in CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) with its GitHub Action. The tradeoff: the team must define its own quality metrics before the platform pays off.",
         ],
         items: [
           "Experiments: compare prompts and models on the same dataset",
@@ -134,20 +135,20 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'DSPy: Automated Prompt Programming',
         content: [
           "**DSPy (Stanford NLP Group, 2023) replaces hand-written prompts with modules whose instructions and examples are optimized automatically against a metric and a set of examples — best for engineering teams comfortable with Python.** DSPy is open source under the MIT license and free.",
-          "The current release is 3.4.1 (2026-10-12) and requires Python 3.10 or newer. Instead of writing a prompt by hand, you declare a task, supply labeled examples and a metric, and an optimizer searches for better instructions; the DSPy repository cites optimizers such as GEPA. It fits standard Git workflows, with no SaaS dependency. The tradeoff: no UI, and the team must build a labeled dataset and a metric first.",
+          "The current release is 3.5.0 (2026-11-10) and requires Python 3.10 or newer. Instead of writing a prompt by hand, you declare a task, supply labeled examples and a metric, and an optimizer searches for better instructions; the DSPy documentation covers optimizers such as GEPA. It fits standard Git workflows, with no SaaS dependency. The tradeoff: no UI, and the team must build a labeled dataset and a metric first.",
           "Best for research and ML teams that have a labeled dataset and want reproducible, version-controlled prompt optimization.",
         ],
       },
       promptperfect: {
         id: 'promptperfect',
-        title: "PromptPerfect: UI-Based Optimization (Verify Status)",
+        title: "PromptPerfect: UI-Based Optimization (Closed)",
         content: [
-          "**PromptPerfect is a prompt optimizer from Jina AI with a visual interface: you paste a prompt, pick a target model and receive an optimized variant without writing code.** It was aimed at non-technical users in content, marketing and product teams.",
-          "Status warning: Elastic completed its acquisition of Jina AI on 2025-10-09, and third-party sources report that PromptPerfect was to close after 2026-09-01. We could not confirm this in a vendor statement, and [promptperfect.jina.ai](https://promptperfect.jina.ai) still loaded on 2026-11-02, so verify the service status and any export options before adopting it. We could not verify its current plan prices, so none are listed here.",
+          "**PromptPerfect was a prompt optimizer from Jina AI with a visual interface: you pasted a prompt, picked a target model and received an optimized variant without writing code.** It was aimed at non-technical users in content, marketing and product teams.",
+          "Status: PromptPerfect is closed. Elastic completed its acquisition of Jina AI on 2025-10-09, and the notice on [promptperfect.jina.ai](https://promptperfect.jina.ai) says PromptPerfect will no longer be available after September 1, 2026. Do not plan new work around it. For a hosted editor with prompt enhancements, compare [PromptHub](https://www.prompthub.us/pricing).",
         ],
         items: [
-          "No-code UI: paste a prompt, pick a model, receive an optimized variant",
-          "Confirm vendor status before choosing it for a new workflow",
+          "Offered a no-code UI: paste a prompt, pick a model, receive an optimized variant",
+          "Not available after 2026-09-01: choose another tool for new workflows",
         ],
       },
       vellum: {
@@ -155,7 +156,7 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: "Vellum: Deployments, Evaluations and Release Reviews",
         content: [
           "**Vellum is an LLM development platform whose documentation covers prompt and workflow deployments, evaluations and release reviews — relevant for teams that want a review gate before a prompt reaches production.** Its Deployment Release Reviews let team members review, approve or request changes to a Prompt or Workflow Deployment before it is promoted to a critical environment.",
-          "Status warning: on 2026-11-02 the [vellum.ai](https://www.vellum.ai) home page markets a personal AI assistant, and Vellum\'s notice says its hosted Personal Assistant Platform was scheduled to shut down on 2026-11-02. That notice covers the assistant product only; [docs.vellum.ai](https://docs.vellum.ai) still documents Prompts, Workflows, Evaluations and Deployments. The pricing page now lists only assistant plans ($30, $100 and $200 per month), so we could not verify pricing for the development platform or a traffic-splitting A/B feature, which earlier versions of this page described. Confirm both with Vellum before buying.",
+          "Status warning: the [vellum.ai](https://www.vellum.ai) home page markets a personal AI assistant, and Vellum's shutdown notice says it turns off assistants hosted in its cloud from 2026-11-07, with exports downloadable until 2026-12-13. That notice covers the assistant product only; [docs.vellum.ai](https://docs.vellum.ai) still documents Prompts, Workflows, Evaluations and Deployments. The pricing page lists only assistant plans ($30, $100 and $200 per month), so we could not verify pricing for the development platform or a traffic-splitting A/B feature. Confirm both with Vellum before buying.",
           "Best for teams that already use Vellum and want PR-style approval before deployment.",
         ],
       },
@@ -164,13 +165,13 @@ export const article: Partial<Record<Language, PEArticle>> = {
         title: 'Promptfoo: Open-Source CI/CD Testing',
         content: [
           "**Promptfoo is an open-source CLI tool that runs automated prompt test suites against multiple models — teams integrate it into CI/CD pipelines to catch prompt regressions before deployment.** Define declarative test cases, commit them to Git and run them on every pull request.",
-          "The Community edition is free and MIT-licensed (GitHub, checked 2026-11-02; latest release 0.125.1 on 2026-10-25). Evaluations run locally and talk directly to the model provider, and the project documents a GitHub Action for CI. It supports providers such as OpenAI, Anthropic, Google and open-source models. Status: OpenAI announced on 2026-03-09 that it would acquire Promptfoo and that the project will remain open source. Enterprise plans (SSO, team collaboration, continuous monitoring) are custom-priced. The tradeoff: the open-source CLI has no shared UI for non-engineers.",
+          "The Community edition is free and MIT-licensed; the latest release is 0.127.0 (2026-12-02). Evaluations run locally and talk directly to the model provider, and the project documents a GitHub Action for CI. It supports providers such as OpenAI, Anthropic, Google and open-source models. Status: Promptfoo is now part of OpenAI (announced 2026-03-09) and remains open source. Enterprise plans (SSO, team collaboration, continuous monitoring) are custom-priced. The tradeoff: results can be shared with `promptfoo share`, but team collaboration and access controls are Enterprise features.",
         ],
         codeBlock: `prompts:
   - "Summarize this in 3 bullet points: {{text}}"
 providers:
-  - openai:gpt-4-turbo
-  - anthropic:claude-opus-4.1
+  - openai:gpt-6.2-sol
+  - anthropic:messages:claude-sonnet-5-5
 tests:
   - vars:
       text: "Long document text here"
@@ -185,9 +186,9 @@ tests:
         id: 'helicone',
         title: "Helicone: Observability and Cost Tracking",
         content: [
-          "**Helicone is an LLM observability platform that logs API calls and tracks cost and latency per request — best for teams that need cost visibility, with the caveat that it is now in maintenance mode.** It works as a proxy between your app and the LLM API.",
-          "Status: Mintlify announced on 2026-03-03 that it was acquiring Helicone, which would continue in maintenance mode (security updates, bug fixes and new models) while customers are helped to migrate; Helicone's pricing page now shows the banner \"Helicone is no longer part of Mintlify. Details to come soon.\" Helicone's docs state that its Experiments feature was deprecated and scheduled for removal on 2025-09-01, so this page no longer lists Helicone for A/B testing.",
-          "Pricing ([helicone.ai/pricing](https://www.helicone.ai/pricing), checked 2026-11-02): Hobby is free (10,000 requests, 1 seat, 7-day retention); Pro is $79/month with unlimited seats; Team is $799/month; Enterprise is custom. Integration is a one-line change of the base URL.",
+          "**Helicone is an LLM observability platform that logs API calls and tracks cost and latency per request — best for teams that need cost visibility, with the caveat that it changed owners twice in 2026.** It works as a proxy between your app and the LLM API.",
+          "Status: Mintlify announced on 2026-03-03 that it was acquiring Helicone, which would continue in maintenance mode. In December 2026, [Experiential Labs announced that it has acquired Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone): it says it keeps maintaining the platform for existing customers and will move it onto its own infrastructure over the following months, with base URLs, keys, SDKs and headers unchanged. Helicone's docs state that its Experiments feature was deprecated and scheduled for removal on 2025-09-01, so this page does not list Helicone for A/B testing.",
+          "Pricing ([helicone.ai/pricing](https://www.helicone.ai/pricing), 2026-12-13): Hobby is free (10,000 requests, 1 seat, 7-day retention); Pro is $79/month with unlimited seats; Team is $799/month; Enterprise is custom. Usage-based charges apply on paid plans. Integration is a one-line change of the base URL.",
         ],
       },
       promptquorum: {
@@ -212,7 +213,7 @@ tests:
             "Tool": "[Braintrust](https://braintrust.dev)",
             "A/B Testing": "✅ Experiments",
             "Collaboration": "✅ Unlimited users",
-            "CI/CD": "Not verified",
+            "CI/CD": "✅ GitHub Action",
             "Pricing": "Free / $249/mo",
             "Best For": "Eval-driven teams",
           },
@@ -226,11 +227,11 @@ tests:
           },
           {
             "Tool": "[PromptPerfect](https://promptperfect.jina.ai)",
-            "A/B Testing": "Not verified",
-            "Collaboration": "Not verified",
-            "CI/CD": "Not verified",
-            "Pricing": "Not verified",
-            "Best For": "Status unclear: verify first",
+            "A/B Testing": "✗ Closed",
+            "Collaboration": "✗ Closed",
+            "CI/CD": "✗ Closed",
+            "Pricing": "✗ Closed",
+            "Best For": "Closed since 2026-09-01",
           },
           {
             "Tool": "[Vellum](https://docs.vellum.ai)",
@@ -254,7 +255,7 @@ tests:
             "Collaboration": "✓ Unlimited seats (Pro)",
             "CI/CD": "Not verified",
             "Pricing": "Free; $79 or $799/mo",
-            "Best For": "Cost visibility (maintenance mode)",
+            "Best For": "Cost visibility (new owner)",
           },
           {
             "Tool": "[PromptQuorum](https://www.promptquorum.com)",
@@ -270,7 +271,7 @@ tests:
         id: 'which-tool',
         title: 'Which Tool for Which Team?',
         content: [
-          "**Match the tool to the team's bottleneck: evaluation quality → Braintrust; automated optimization → DSPy; CI/CD regression prevention → Promptfoo; review gates before deployment → Vellum (confirm status first); cost monitoring → Helicone (maintenance mode); cross-model comparison → PromptQuorum.**",
+          "**Match the tool to the team's bottleneck: evaluation quality → Braintrust; automated optimization → DSPy; CI/CD regression prevention → Promptfoo; review gates before deployment → Vellum (confirm status first); cost monitoring → Helicone (new owner in 2026); cross-model comparison → PromptQuorum.**",
         ],
         numberedItems: [
           {
@@ -282,8 +283,8 @@ tests:
             "whyItMatters": "Release reviews before production promotion and a UI for PM review; confirm the development platform's status and pricing first.",
           },
           {
-            "title": "Content/marketing teams → PromptPerfect",
-            "whyItMatters": "No-code UI for optimized prompts; confirm the service is still available before relying on it.",
+            "title": "Content/marketing teams → PromptHub",
+            "whyItMatters": "Hosted prompt editor with prompt enhancements and a free plan with public prompts only; PromptPerfect is closed.",
           },
           {
             "title": "DevOps/platform teams → Promptfoo",
@@ -291,7 +292,7 @@ tests:
           },
           {
             "title": "Startups monitoring spend → Helicone",
-            "whyItMatters": "Free Hobby plan (10,000 requests) with per-request cost visibility; the product is in maintenance mode.",
+            "whyItMatters": "Free Hobby plan (10,000 requests) with per-request cost visibility; now owned by Experiential Labs.",
           },
           {
             "title": "All teams (first step) → PromptQuorum",
@@ -356,11 +357,11 @@ tests:
           },
           {
             "q": "Is DSPy worth learning for a 3-person team?",
-            "a": "Yes, if at least one person is comfortable with Python. DSPy automates the trial-and-error of prompt writing using a labeled dataset and a metric. For non-engineering teams, PromptPerfect offered similar automated improvement without code, but check its service status first (see above).",
+            "a": "Yes, if at least one person is comfortable with Python. DSPy automates the trial-and-error of prompt writing using a labeled dataset and a metric. For non-engineering teams, a hosted editor such as PromptHub offers prompt enhancements without code; PromptPerfect is closed.",
           },
           {
             "q": "How much does a prompt optimization stack cost for a 5-person team?",
-            "a": "On published base plan prices (before usage-based charges), roughly $0–$330 per month: DSPy and Promptfoo Community are free, Braintrust Pro is $249/month and Helicone Pro is $79/month. We could not verify Vellum or PromptPerfect prices. Cost scales with data volume, scores and seats.",
+            "a": "On published base prices on 2026-12-13 (before usage-based charges), roughly $0–$430 per month. DSPy and Promptfoo Community are free. Braintrust Pro ($249/month) and Helicone Pro ($79/month) are flat fees with unlimited users. PromptHub Team is priced per user: $20 per user/month billed monthly, so $100 for 5 people. We could not verify a price for Vellum's development platform.",
           },
           {
             "q": "How do I measure whether a prompt is actually better?",
@@ -368,11 +369,11 @@ tests:
           },
           {
             "q": "Can Promptfoo replace Braintrust?",
-            "a": "Promptfoo (open-source, CLI) handles automated test suite runs and CI/CD integration well. Braintrust adds a shared UI, production logging, and team dashboards. Most engineering teams start with Promptfoo (free) and graduate to Braintrust when they need team-wide visibility into eval results.",
+            "a": "Promptfoo (open-source, CLI) handles automated test suite runs and CI/CD integration well. Braintrust adds a shared UI, production logging, and team dashboards. A team can start with Promptfoo (free) and add Braintrust when it needs team-wide visibility into eval results.",
           },
           {
             "q": "Does Helicone work with all LLM providers?",
-            "a": "Helicone works as a proxy, and integration is a base URL change in the API client; check its docs for the current provider list. Note that Mintlify announced on 2026-03-03 that it would acquire Helicone and run it in maintenance mode; Helicone\'s pricing page now says it is no longer part of Mintlify, so confirm its status.",
+            "a": "Helicone works as a proxy, and integration is a base URL change in the API client; check its docs for the current provider list. Note the ownership changes: Mintlify announced its acquisition on 2026-03-03, and [Experiential Labs announced in December 2026](https://www.experientiallabs.ai/blog/observability-and-helicone) that it has acquired Helicone and keeps existing endpoints and keys working.",
           },
           {
             "q": "When should a team use Vellum instead of Promptfoo?",
@@ -380,11 +381,27 @@ tests:
           },
           {
             "q": "Which of these tools changed ownership or status in 2026?",
-            "a": "OpenAI announced on 2026-03-09 that it would acquire Promptfoo, which will remain open source; the deal was subject to closing conditions. Mintlify announced on 2026-03-03 that it would acquire Helicone and run it in maintenance mode, but Helicone\'s pricing page now says it is no longer part of Mintlify. Third-party sources report that PromptPerfect, from Jina AI (acquired by Elastic in October 2025), was to close after 2026-09-01; we could not confirm that with the vendor. Vellum\'s notice says its hosted Personal Assistant Platform was scheduled to shut down on 2026-11-02, and it now markets an assistant product, while its documentation still covers the development platform.",
+            "a": "Promptfoo is now part of OpenAI (announced 2026-03-09) and stays open source. Helicone went to Mintlify (announced 2026-03-03) and then to Experiential Labs (announced December 2026). PromptPerfect, from Jina AI (acquired by Elastic in October 2025), is no longer available after 2026-09-01 according to its own site. Vellum now markets an assistant product, while its documentation still covers the development platform.",
           },
           {
             "q": "Which tools suit prompt optimization in production?",
-            "a": "For measuring production quality, Braintrust logs production traces and scores them. Helicone logs requests, cost and latency but is in maintenance mode. Vellum documents online evaluations for deployed prompts, but confirm its status first. Promptfoo covers pre-deployment regression tests in CI.",
+            "a": "For measuring production quality, Braintrust logs production traces and scores them. Helicone logs requests, cost and latency and is now maintained by Experiential Labs. Vellum documents online evaluations for deployed prompts, but confirm its status first. Promptfoo covers pre-deployment regression tests in CI.",
+          },
+          {
+            "q": "Is there still a free OpenAI prompt optimizer?",
+            "a": "Not the dashboard version: OpenAI states that its [dashboard prompt optimizer](https://developers.openai.com/api/docs/guides/prompt-optimizer) shut down on 2026-11-30 as part of the retirement of OpenAI Evals, and it points users to keeping prompts in code and testing them with Promptfoo. To rewrite single prompts in a hosted editor, PromptHub's free plan lists 10 prompt enhancements per month.",
+          },
+          {
+            "q": "Which other commercial platforms offer prompt optimization tools?",
+            "a": "Three further options to evaluate, described here from vendor pages: [PromptLayer](https://www.promptlayer.com) lists version history, A/B tests and evaluations; [LangSmith](https://www.langchain.com/langsmith/evaluation) lists offline and online evaluations and a playground that compares prompt versions and model providers; [Arize Phoenix](https://github.com/Arize-ai/phoenix) offers datasets and experiments under the source-available Elastic License 2.0, with Arize AX as the managed product. PromptQuorum has not tested them.",
+          },
+          {
+            "q": "Which prompt tools do AI teams trust, based on user reviews?",
+            "a": "PromptQuorum did not collect or score user reviews, so this page gives no trust ranking. Review sites such as [SourceForge](https://sourceforge.net/software/prompt-engineering/) publish user ratings; check how many reviews stand behind a rating and how old they are. Add signals you can verify yourself: license, latest release (DSPy 3.5.0 on 2026-11-10, Promptfoo 0.127.0 on 2026-12-02) and whether the owner changed in 2026.",
+          },
+          {
+            "q": "What should you ask during a DSPy vs Vellum proof of concept?",
+            "a": "Ask five things. Do you have labeled examples and a metric, which DSPy needs? Who edits prompts: Python engineers or non-engineers? Is Vellum's development platform still sold to new customers, and at what price? Can you export prompts and evaluation data if you leave? Do both score the same test set, so the results are comparable?",
           },
         ],
       },
@@ -422,24 +439,29 @@ tests:
         id: 'sources',
         title: 'Sources',
         content: [
-          "Last fact-checked: 2026-11-02 — pricing, license and vendor-status claims verified against the official pages below.",
+          "Prices, licenses and vendor status on this page refer to 2026-12-13 and are based on the official pages below.",
         ],
         items: [
           "[Khattab et al., 2023. \"DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.\" arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — foundational DSPy paper; basis for automated prompt optimization claims.",
           "[Zheng et al., 2023. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS 2023](https://arxiv.org/abs/2306.05685) — documents judge-model biases, including self-enhancement; basis for the Common Mistakes entry.",
-          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — MIT license, release 3.4.1, GEPA optimizer reference.",
+          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — MIT license, release 3.5.0.",
           "[Braintrust pricing](https://www.braintrust.dev/pricing) — Starter, Pro and Enterprise plans, limits and prices.",
-          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — MIT license, release 0.125.1, CI/CD and local-run claims.",
+          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — MIT license, release 0.127.0, CI/CD and local-run claims.",
           "[Promptfoo pricing](https://www.promptfoo.dev/pricing/) — Community and Enterprise plans.",
           "[Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — acquisition announcement dated 2026-03-09; open-source commitment.",
           "[Vellum Deployment Release Reviews](https://docs.vellum.ai/product/deployments/release-reviews) — release review feature description.",
-          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — shutdown date and scope.",
+          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — shutdown dates and scope.",
           "[Vellum pricing](https://www.vellum.ai/pricing) — current plans (assistant product only).",
           "[Mintlify acquires Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — acquisition dated 2026-03-03; maintenance mode.",
-          "[Helicone pricing](https://www.helicone.ai/pricing) — plans, limits and the banner on the Mintlify relationship.",
+          "[Helicone pricing](https://www.helicone.ai/pricing) — plans, limits and the ownership banner.",
           "[Helicone Experiments documentation](https://docs.helicone.ai/features/experiments) — deprecation notice, removal scheduled 2025-09-01.",
           "[Elastic completes acquisition of Jina AI](https://ir.elastic.co/News--Events/news/news-details/2025/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search/default.aspx) — acquisition date for PromptPerfect's owner.",
-          "[PromptPerfect](https://promptperfect.jina.ai) — site reachable 2026-11-02; the reported 2026-09-01 end date comes from third-party sources only.",
+          "[PromptPerfect](https://promptperfect.jina.ai) — the site's own notice: not available after 2026-09-01.",
+          "[Experiential Labs: Acquiring Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone) — acquisition and migration plan, December 2026.",
+          "[OpenAI prompt optimizer guide](https://developers.openai.com/api/docs/guides/prompt-optimizer) — dashboard optimizer shutdown on 2026-11-30.",
+          "[Braintrust: Run in CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) — GitHub Action for evaluations.",
+          "[PromptHub pricing](https://www.prompthub.us/pricing) — Free, Pro and Team plans.",
+          "[PromptLayer](https://www.promptlayer.com), [LangSmith evaluation](https://www.langchain.com/langsmith/evaluation), [Arize Phoenix](https://github.com/Arize-ai/phoenix) — capabilities named in the FAQ.",
         ],
       },
     },
@@ -452,12 +474,8 @@ tests:
       url: 'https://www.promptquorum.com/prompt-engineering/best-prompt-optimization-tools-for-teams',
       inLanguage: 'en',
       datePublished: '2026-04-10',
-      dateModified: '2026-11-06',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        url: 'https://www.promptquorum.com/about',
-      },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -508,7 +526,7 @@ tests:
           '@type': 'ListItem',
           position: 3,
           name: 'PromptPerfect',
-          description: "Jina AI prompt optimizer with a no-code UI; verify vendor status before adopting it.",
+          description: "Jina AI prompt optimizer with a no-code UI; closed, not available after 2026-09-01.",
         },
         {
           '@type': 'ListItem',
@@ -527,7 +545,7 @@ tests:
           '@type': 'ListItem',
           position: 6,
           name: 'Helicone',
-          description: "LLM observability proxy with cost and latency tracking; in maintenance mode after the Mintlify acquisition announcement; confirm current status.",
+          description: "LLM observability proxy with cost and latency tracking; acquired by Experiential Labs, announced December 2026.",
         },
         {
           '@type': 'ListItem',
@@ -553,21 +571,21 @@ tests:
     twitterTitle: "Prompt-Optimierungstools für Teams 2026: 6 im Vergleich",
     twitterDescription: "Die meisten Teams brauchen zwei Tools: eines für die Evaluation, eines für das Deployment. Preise und Anbieter-Status mit offiziellen Seiten abgeglichen.",
     publishDate: '2026-04-10',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '10 Min. Lesezeit',
     educationalLevel: 'Intermediate',
     audience: 'Engineering-Manager und Prompt-Ingenieure, die LLM-Workflows mit mehreren Personen erstellen',
     primaryTerm: 'Prompt-Optimierungs-Tools für Teams',
     aboutTopics: ['Prompt-Optimierung', 'Team-Zusammenarbeit', 'LLM-Bewertung'],
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-02',
+    next_refresh_due: '2027-01-01',
     toc: [
       { label: 'Zusammenfassung', anchor: '#key-takeaways' },
       { label: "Was ist Prompt-Optimierung für Teams?", anchor: '#what-is-prompt-optimization' },
       { label: 'Wie wir diese Tools bewertet haben', anchor: '#evaluation-criteria' },
       { label: 'Braintrust: Bewertungs-zentrierte Zusammenarbeit', anchor: '#braintrust' },
       { label: 'DSPy: Automatisierte Prompt-Programmierung', anchor: '#dspy' },
-      { label: "PromptPerfect: UI-basierte Optimierung (Status prüfen)", anchor: '#promptperfect' },
+      { label: "PromptPerfect: UI-basierte Optimierung (eingestellt)", anchor: '#promptperfect' },
       { label: "Vellum: Deployments, Evaluationen und Release-Reviews", anchor: '#vellum' },
       { label: 'Promptfoo: Open-Source-CI/CD-Testing', anchor: '#promptfoo' },
       { label: "Helicone: Observability und Kostenverfolgung", anchor: '#helicone' },
@@ -586,10 +604,10 @@ tests:
         isTldr: true,
         items: [
           "Team-Prompt-Optimierung braucht vier Funktionen: versionierte Speicherung, A/B-Tests, Output-Scoring und Review. Kein einzelnes Tool deckt alle vier ab.",
-          "Der Anbieter-Status hat sich 2026 geändert: OpenAI kündigte die Übernahme von Promptfoo an (2026-03-09; bleibt Open Source; der Abschluss stand unter üblichen Abschlussbedingungen), Mintlify kündigte am 2026-03-03 die Übernahme von Helicone an (Wartungsmodus), laut Preisseite gehört Helicone inzwischen jedoch nicht mehr zu Mintlify, prüfen Sie daher den Status, und Vellum vermarktet inzwischen ein Assistenten-Produkt. PromptPerfect sollte laut Drittquellen am 2026-09-01 eingestellt werden; die Website war am 2026-11-02 noch erreichbar, eine Bestätigung des Anbieters liegt uns nicht vor.",
+          "Der Anbieter-Status hat sich 2026 geändert: Promptfoo gehört inzwischen zu OpenAI und bleibt Open Source; Helicone wurde von Mintlify und danach von Experiential Labs übernommen; Vellum vermarktet jetzt ein Assistenten-Produkt; PromptPerfect ist eingestellt; und der Prompt-Optimizer im OpenAI-Dashboard wurde am 2026-11-30 abgeschaltet.",
           "Braintrust passt zu Evaluations-getriebenen Teams, Promptfoo zu CI/CD-Regressionstests, DSPy automatisiert die Prompt-Suche aus gelabelten Beispielen, und Vellum dokumentiert Release-Reviews vor dem Deployment.",
-          "DSPy und Promptfoo sind kostenlos und MIT-lizenziert, erfordern aber technischen Einrichtungsaufwand und bieten keine Oberfläche für Nicht-Ingenieure.",
-          "Veröffentlichte Preise (geprüft 2026-11-02): Braintrust Starter kostenlos, Pro 249 USD/Monat; Helicone Hobby kostenlos, Pro 79 USD/Monat, Team 799 USD/Monat; Promptfoo Community kostenlos. Preise von Vellum und PromptPerfect konnten wir nicht verifizieren.",
+          "DSPy und Promptfoo sind kostenlos und MIT-lizenziert, erfordern aber technischen Einrichtungsaufwand und sind für Entwickler statt für Nicht-Techniker gebaut.",
+          "Veröffentlichte Preise am 2026-12-13: Braintrust Starter kostenlos, Pro 249 USD/Monat; Helicone Hobby kostenlos, Pro 79 USD/Monat, Team 799 USD/Monat; PromptHub Team 20 USD pro Nutzer/Monat; Promptfoo Community kostenlos. Einen Preis für die Entwicklungsplattform von Vellum konnten wir nicht verifizieren.",
           "Die meisten Teams brauchen zwei Tools: eines für die Bewertung (Braintrust oder Promptfoo) und eines für Bereitstellung und Versionierung (zum Beispiel PromptHub).",
           "PromptQuorum (unser eigenes Produkt) sendet einen Prompt an 25+ Modelle, um das Verhalten über Anbieter hinweg zu vergleichen, bevor Sie für einen optimieren.",
         ],
@@ -618,7 +636,7 @@ tests:
         id: 'evaluation-criteria',
         title: "Wie wir diese Tools bewertet haben",
         content: [
-          "**Wir haben sechs Tools plus PromptQuorum anhand von fünf Kriterien verglichen: Team-Zusammenarbeit, A/B-Tests, Bewertungsunterstützung, CI/CD-Integration und Preistransparenz.** Grundlage sind die öffentlichen Preisseiten, Dokumentationen und Repositories der Anbieter (geprüft am 2026-11-02); PromptQuorum hat keine eigenen Benchmark-Tests dieser Tools durchgeführt.",
+          "**Wir haben sechs Tools plus PromptQuorum anhand von fünf Kriterien verglichen: Team-Zusammenarbeit, A/B-Tests, Bewertungsunterstützung, CI/CD-Integration und Preistransparenz.** Grundlage sind die öffentlichen Preisseiten, Dokumentationen und Repositories der Anbieter mit Stand 2026-12-13; PromptQuorum hat keine eigenen Benchmark-Tests dieser Tools durchgeführt.",
           "PromptQuorum ist unser eigenes Produkt und steht nur für den modellübergreifenden Vergleich in der Liste. Diese Seite enthält keine Affiliate-Links.",
         ],
         columns: ['Kriterium', 'Warum es für Teams wichtig ist', 'Mindestanforderung'],
@@ -655,7 +673,7 @@ tests:
         title: 'Braintrust: Bewertungs-zentrierte Zusammenarbeit',
         content: [
           "**Braintrust ist eine KI-Bewertungsplattform, mit der Teams LLM-Outputs anhand eigener Metriken bewerten, Produktions-Traces protokollieren und Experiment-Ergebnisse teilen können — am besten für Teams, die Output-Qualität systematisch messen.** Sie ist ein gemeinsamer Arbeitsraum für Experimente und Scoring, kein Prompt-Builder.",
-          "Preise ([braintrust.dev/pricing](https://www.braintrust.dev/pricing), geprüft 2026-11-02): Der Starter-Plan ist kostenlos und enthält 1 GB verarbeitete Daten, 10.000 Scores pro Monat, unbegrenzte Nutzer, unbegrenzte Projekte, Datensätze, Playgrounds und Experimente sowie 14 Tage Aufbewahrung. Pro kostet 249 USD/Monat mit 5 GB, 50.000 Scores und 30 Tagen Aufbewahrung. Enterprise ist individuell bepreist und ergänzt eigene RBAC-Rollen sowie On-Prem- oder gehostetes Deployment. Nachteil: Das Team muss eigene Qualitätsmetriken definieren, bevor die Plattform sich lohnt.",
+          "Preise ([braintrust.dev/pricing](https://www.braintrust.dev/pricing), 2026-12-13): Der Starter-Plan ist kostenlos und enthält 1 GB verarbeitete Daten, 10.000 Scores pro Monat, unbegrenzte Nutzer, Projekte, Datensätze, Playgrounds und Experimente sowie 14 Tage Aufbewahrung. Pro kostet 249 USD/Monat mit 5 GB, 50.000 Scores und 30 Tagen Aufbewahrung; Nutzung darüber hinaus wird zusätzlich berechnet. Enterprise ist individuell bepreist und ergänzt eigene RBAC-Rollen sowie On-Prem- oder gehostetes Deployment. Braintrust dokumentiert außerdem [Evaluationen in CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) mit eigener GitHub Action. Nachteil: Das Team muss eigene Qualitätsmetriken definieren, bevor die Plattform sich lohnt.",
         ],
         items: [
           "Experimente: Prompts und Modelle auf demselben Datensatz vergleichen",
@@ -669,20 +687,20 @@ tests:
         title: 'DSPy: Automatisierte Prompt-Programmierung',
         content: [
           "**DSPy (Stanford NLP Group, 2023) ersetzt handgeschriebene Prompts durch Module, deren Anweisungen und Beispiele automatisch anhand einer Metrik und einer Beispielmenge optimiert werden — am besten für Engineering-Teams, die Python beherrschen.** DSPy ist Open Source unter MIT-Lizenz und kostenlos.",
-          "Die aktuelle Version ist 3.4.1 (2026-10-12) und erfordert Python 3.10 oder neuer. Statt einen Prompt von Hand zu schreiben, definieren Sie eine Aufgabe, liefern gelabelte Beispiele und eine Metrik, und ein Optimizer sucht bessere Anweisungen; das DSPy-Repository nennt Optimizer wie GEPA. DSPy passt in Standard-Git-Workflows, ohne SaaS-Abhängigkeit. Nachteil: keine Oberfläche, und das Team muss zuerst einen gelabelten Datensatz und eine Metrik aufbauen.",
+          "Die aktuelle Version ist 3.5.0 (2026-11-10) und erfordert Python 3.10 oder neuer. Statt einen Prompt von Hand zu schreiben, definieren Sie eine Aufgabe, liefern gelabelte Beispiele und eine Metrik, und ein Optimizer sucht bessere Anweisungen; die DSPy-Dokumentation beschreibt Optimizer wie GEPA. DSPy passt in Standard-Git-Workflows, ohne SaaS-Abhängigkeit. Nachteil: keine Oberfläche, und das Team muss zuerst einen gelabelten Datensatz und eine Metrik aufbauen.",
           "Am besten für Forschungs- und ML-Teams mit gelabeltem Datensatz, die reproduzierbare, versionskontrollierte Prompt-Optimierung wollen.",
         ],
       },
       promptperfect: {
         id: 'promptperfect',
-        title: "PromptPerfect: UI-basierte Optimierung (Status prüfen)",
+        title: "PromptPerfect: UI-basierte Optimierung (eingestellt)",
         content: [
-          "**PromptPerfect ist ein Prompt-Optimizer von Jina AI mit visueller Oberfläche: Sie fügen einen Prompt ein, wählen ein Zielmodell und erhalten eine optimierte Variante, ohne Code zu schreiben.** Er richtete sich an Nicht-Techniker in Content-, Marketing- und Produktteams.",
-          "Status-Warnung: Elastic hat die Übernahme von Jina AI am 2025-10-09 abgeschlossen, und Drittquellen berichten, PromptPerfect solle nach dem 2026-09-01 schließen. Eine Anbieter-Mitteilung dazu konnten wir nicht bestätigen, und [promptperfect.jina.ai](https://promptperfect.jina.ai) war am 2026-11-02 noch erreichbar. Prüfen Sie daher Dienststatus und Exportmöglichkeiten, bevor Sie das Tool einführen. Aktuelle Tarifpreise konnten wir nicht verifizieren und nennen deshalb keine.",
+          "**PromptPerfect war ein Prompt-Optimizer von Jina AI mit visueller Oberfläche: Man fügte einen Prompt ein, wählte ein Zielmodell und erhielt eine optimierte Variante, ohne Code zu schreiben.** Er richtete sich an Nicht-Techniker in Content-, Marketing- und Produktteams.",
+          "Status: PromptPerfect ist eingestellt. Elastic hat die Übernahme von Jina AI am 2025-10-09 abgeschlossen, und laut Hinweis auf [promptperfect.jina.ai](https://promptperfect.jina.ai) steht PromptPerfect nach dem 1. September 2026 nicht mehr zur Verfügung. Planen Sie keine neuen Abläufe damit. Als gehosteten Editor mit Prompt-Verbesserung können Sie [PromptHub](https://www.prompthub.us/pricing) vergleichen.",
         ],
         items: [
-          "No-Code-Oberfläche: Prompt einfügen, Modell wählen, optimierte Variante erhalten",
-          "Anbieter-Status vor der Wahl für einen neuen Workflow bestätigen",
+          "Bot eine No-Code-Oberfläche: Prompt einfügen, Modell wählen, optimierte Variante erhalten",
+          "Nach dem 2026-09-01 nicht mehr verfügbar: Für neue Abläufe ein anderes Tool wählen",
         ],
       },
       vellum: {
@@ -690,7 +708,7 @@ tests:
         title: "Vellum: Deployments, Evaluationen und Release-Reviews",
         content: [
           "**Vellum ist eine LLM-Entwicklungsplattform, deren Dokumentation Prompt- und Workflow-Deployments, Evaluationen und Release-Reviews abdeckt — relevant für Teams, die vor dem Produktionsstart eines Prompts ein Review-Gate wollen.** Mit den Deployment Release Reviews prüfen Teammitglieder ein Prompt- oder Workflow-Deployment, genehmigen es oder fordern Änderungen an, bevor es in eine kritische Umgebung übernommen wird.",
-          "Status-Warnung: Am 2026-11-02 bewirbt die Startseite [vellum.ai](https://www.vellum.ai) einen persönlichen KI-Assistenten, und laut Vellums Mitteilung sollte die gehostete Personal-Assistant-Plattform am 2026-11-02 abgeschaltet werden. Die Mitteilung betrifft nur das Assistenten-Produkt; [docs.vellum.ai](https://docs.vellum.ai) dokumentiert weiterhin Prompts, Workflows, Evaluations und Deployments. Die Preisseite listet jetzt nur Assistenten-Tarife (30, 100 und 200 USD pro Monat); daher konnten wir weder Preise der Entwicklungsplattform noch eine Traffic-Split-A/B-Funktion verifizieren, die frühere Fassungen dieser Seite beschrieben. Klären Sie beides mit Vellum, bevor Sie kaufen.",
+          "Status-Warnung: Die Startseite [vellum.ai](https://www.vellum.ai) bewirbt einen persönlichen KI-Assistenten, und laut Vellums Abschaltungshinweis werden in Vellums Cloud gehostete Assistenten seit 2026-11-07 abgeschaltet, Exporte sind bis 2026-12-13 herunterladbar. Der Hinweis betrifft nur das Assistenten-Produkt; [docs.vellum.ai](https://docs.vellum.ai) dokumentiert weiterhin Prompts, Workflows, Evaluations und Deployments. Die Preisseite listet nur Assistenten-Tarife (30, 100 und 200 USD pro Monat); daher konnten wir weder Preise der Entwicklungsplattform noch eine Traffic-Split-A/B-Funktion verifizieren. Klären Sie beides mit Vellum, bevor Sie kaufen.",
           "Am besten für Teams, die Vellum bereits nutzen und eine PR-ähnliche Freigabe vor dem Deployment wollen.",
         ],
       },
@@ -699,16 +717,16 @@ tests:
         title: 'Promptfoo: Open-Source-CI/CD-Testing',
         content: [
           "**Promptfoo ist ein Open-Source-CLI-Tool, das automatisierte Prompt-Test-Suiten gegen mehrere Modelle ausführt — Teams integrieren es in CI/CD-Pipelines, um Prompt-Regressionen vor dem Deployment abzufangen.** Sie definieren deklarative Testfälle, committen sie in Git und führen sie bei jedem Pull Request aus.",
-          "Die Community-Edition ist kostenlos und MIT-lizenziert (GitHub, geprüft 2026-11-02; neueste Version 0.125.1 vom 2026-10-25). Evaluationen laufen lokal und sprechen direkt mit dem Modellanbieter, und das Projekt dokumentiert eine GitHub Action für CI. Es unterstützt Anbieter wie OpenAI, Anthropic, Google sowie Open-Source-Modelle. Status: OpenAI kündigte am 2026-03-09 an, Promptfoo zu übernehmen, und das Projekt solle Open Source bleiben. Enterprise-Pläne (SSO, Team-Zusammenarbeit, kontinuierliches Monitoring) sind individuell bepreist. Nachteil: Das Open-Source-CLI hat keine gemeinsame Oberfläche für Nicht-Ingenieure.",
+          "Die Community-Edition ist kostenlos und MIT-lizenziert; die neueste Version ist 0.127.0 (2026-12-02). Evaluationen laufen lokal und sprechen direkt mit dem Modellanbieter, und das Projekt dokumentiert eine GitHub Action für CI. Es unterstützt Anbieter wie OpenAI, Anthropic, Google sowie Open-Source-Modelle. Status: Promptfoo gehört inzwischen zu OpenAI (angekündigt am 2026-03-09) und bleibt Open Source. Enterprise-Pläne (SSO, Team-Zusammenarbeit, kontinuierliches Monitoring) sind individuell bepreist. Nachteil: Ergebnisse lassen sich mit `promptfoo share` teilen, Team-Zusammenarbeit und Zugriffsrechte gehören aber zu Enterprise.",
         ],
       },
       helicone: {
         id: 'helicone',
         title: "Helicone: Observability und Kostenverfolgung",
         content: [
-          "**Helicone ist eine LLM-Observability-Plattform, die API-Aufrufe protokolliert und Kosten sowie Latenz pro Anfrage verfolgt — am besten für Teams, die Kostentransparenz brauchen, mit dem Vorbehalt, dass sie inzwischen im Wartungsmodus läuft.** Sie arbeitet als Proxy zwischen Ihrer App und der LLM-API.",
-          "Status: Mintlify kündigte am 2026-03-03 die Übernahme von Helicone an; der Dienst läuft im Wartungsmodus weiter (Sicherheitsupdates, Bugfixes und neue Modelle), und Kunden werden bei der Migration unterstützt. Auf der Preisseite von Helicone steht jetzt der Hinweis „Helicone is no longer part of Mintlify. Details to come soon.“ Laut Helicone-Dokumentation wurde die Experiments-Funktion als veraltet markiert und sollte am 2025-09-01 entfernt werden; daher führen wir Helicone hier nicht mehr für A/B-Tests auf.",
-          "Preise ([helicone.ai/pricing](https://www.helicone.ai/pricing), geprüft 2026-11-02): Hobby ist kostenlos (10.000 Anfragen, 1 Seat, 7 Tage Aufbewahrung); Pro kostet 79 USD/Monat mit unbegrenzten Seats; Team 799 USD/Monat; Enterprise individuell. Die Integration ist eine einzeilige Änderung der Base-URL.",
+          "**Helicone ist eine LLM-Observability-Plattform, die API-Aufrufe protokolliert und Kosten sowie Latenz pro Anfrage verfolgt — am besten für Teams, die Kostentransparenz brauchen, mit dem Vorbehalt, dass sie 2026 zweimal den Eigentümer gewechselt hat.** Sie arbeitet als Proxy zwischen Ihrer App und der LLM-API.",
+          "Status: Mintlify kündigte am 2026-03-03 die Übernahme von Helicone an; der Dienst sollte im Wartungsmodus weiterlaufen. Im Dezember 2026 gab [Experiential Labs die Übernahme von Helicone bekannt](https://www.experientiallabs.ai/blog/observability-and-helicone): Das Unternehmen will die Plattform für Bestandskunden weiter pflegen und in den folgenden Monaten auf eigene Infrastruktur umziehen; Base-URLs, Schlüssel, SDKs und Header bleiben laut Anbieter gleich. Laut Helicone-Dokumentation wurde die Experiments-Funktion als veraltet markiert und sollte am 2025-09-01 entfernt werden; daher führen wir Helicone hier nicht für A/B-Tests auf.",
+          "Preise ([helicone.ai/pricing](https://www.helicone.ai/pricing), 2026-12-13): Hobby ist kostenlos (10.000 Anfragen, 1 Seat, 7 Tage Aufbewahrung); Pro kostet 79 USD/Monat mit unbegrenzten Seats; Team 799 USD/Monat; Enterprise individuell. Bei den bezahlten Plänen fallen nutzungsabhängige Gebühren an. Die Integration ist eine einzeilige Änderung der Base-URL.",
         ],
       },
       promptquorum: {
@@ -733,7 +751,7 @@ tests:
             "Tool": "[Braintrust](https://braintrust.dev)",
             "A/B-Tests": "✅ Experimente",
             "Zusammenarbeit": "✅ Unbegrenzte Nutzer",
-            "CI/CD": "Nicht geprüft",
+            "CI/CD": "✅ GitHub Action",
             "Preisgestaltung": "Kostenlos / 249 USD/Mo",
             "Am besten für": "Evaluations-getriebene Teams",
           },
@@ -747,11 +765,11 @@ tests:
           },
           {
             "Tool": "[PromptPerfect](https://promptperfect.jina.ai)",
-            "A/B-Tests": "Nicht geprüft",
-            "Zusammenarbeit": "Nicht geprüft",
-            "CI/CD": "Nicht geprüft",
-            "Preisgestaltung": "Nicht geprüft",
-            "Am besten für": "Status unklar: erst prüfen",
+            "A/B-Tests": "✗ Eingestellt",
+            "Zusammenarbeit": "✗ Eingestellt",
+            "CI/CD": "✗ Eingestellt",
+            "Preisgestaltung": "✗ Eingestellt",
+            "Am besten für": "Seit 2026-09-01 eingestellt",
           },
           {
             "Tool": "[Vellum](https://docs.vellum.ai)",
@@ -775,7 +793,7 @@ tests:
             "Zusammenarbeit": "✓ Unbegrenzte Seats (Pro)",
             "CI/CD": "Nicht geprüft",
             "Preisgestaltung": "Kostenlos; 79 oder 799 USD/Mo",
-            "Am besten für": "Kostentransparenz (Wartungsmodus)",
+            "Am besten für": "Kostentransparenz (neuer Eigentümer)",
           },
           {
             "Tool": "[PromptQuorum](https://www.promptquorum.com)",
@@ -791,7 +809,7 @@ tests:
         id: 'which-tool',
         title: "Welches Tool für welches Team?",
         content: [
-          "**Ordnen Sie das Tool dem Engpass des Teams zu: Bewertungsqualität → Braintrust; automatisierte Optimierung → DSPy; CI/CD-Regressionsschutz → Promptfoo; Review-Gates vor dem Deployment → Vellum (Status zuerst klären); Kostenüberwachung → Helicone (Wartungsmodus); modellübergreifender Vergleich → PromptQuorum.**",
+          "**Ordnen Sie das Tool dem Engpass des Teams zu: Bewertungsqualität → Braintrust; automatisierte Optimierung → DSPy; CI/CD-Regressionsschutz → Promptfoo; Review-Gates vor dem Deployment → Vellum (Status zuerst klären); Kostenüberwachung → Helicone (neuer Eigentümer 2026); modellübergreifender Vergleich → PromptQuorum.**",
         ],
         numberedItems: [
           {
@@ -803,8 +821,8 @@ tests:
             "whyItMatters": "Release-Reviews vor der Produktionsfreigabe und eine Oberfläche für das PM-Review; Status und Preise der Entwicklungsplattform zuerst klären.",
           },
           {
-            "title": "Content-/Marketing-Teams → PromptPerfect",
-            "whyItMatters": "No-Code-Oberfläche für optimierte Prompts; prüfen Sie vorher, ob der Dienst noch verfügbar ist.",
+            "title": "Content-/Marketing-Teams → PromptHub",
+            "whyItMatters": "Gehosteter Prompt-Editor mit Prompt-Verbesserung und kostenlosem Plan nur mit öffentlichen Prompts; PromptPerfect ist eingestellt.",
           },
           {
             "title": "DevOps-/Platform-Teams → Promptfoo",
@@ -812,7 +830,7 @@ tests:
           },
           {
             "title": "Startups mit Kostenkontrolle → Helicone",
-            "whyItMatters": "Kostenloser Hobby-Plan (10.000 Anfragen) mit Kostentransparenz pro Anfrage; das Produkt läuft im Wartungsmodus.",
+            "whyItMatters": "Kostenloser Hobby-Plan (10.000 Anfragen) mit Kostentransparenz pro Anfrage; gehört inzwischen zu Experiential Labs.",
           },
           {
             "title": "Alle Teams (erster Schritt) → PromptQuorum",
@@ -886,11 +904,11 @@ tests:
           },
           {
             "q": "Lohnt sich DSPy für ein 3-Personen-Team?",
-            "a": "Ja, wenn mindestens eine Person mit Python vertraut ist. DSPy automatisiert das Ausprobieren beim Prompt-Schreiben anhand eines gelabelten Datensatzes und einer Metrik. Für nicht-technische Teams bot PromptPerfect eine ähnliche automatisierte Verbesserung ohne Code; prüfen Sie jedoch zuerst den Dienststatus (siehe oben).",
+            "a": "Ja, wenn mindestens eine Person mit Python vertraut ist. DSPy automatisiert das Ausprobieren beim Prompt-Schreiben anhand eines gelabelten Datensatzes und einer Metrik. Für nicht-technische Teams bietet ein gehosteter Editor wie PromptHub eine Prompt-Verbesserung ohne Code; PromptPerfect ist eingestellt.",
           },
           {
             "q": "Was kostet ein Prompt-Optimierungs-Stack für ein 5-Personen-Team?",
-            "a": "Nach veröffentlichten Grundpreisen (vor nutzungsabhängigen Gebühren) etwa 0–330 USD pro Monat: DSPy und Promptfoo Community sind kostenlos, Braintrust Pro kostet 249 USD/Monat und Helicone Pro 79 USD/Monat. Preise von Vellum und PromptPerfect konnten wir nicht verifizieren. Die Kosten skalieren mit Datenvolumen, Scores und Seats.",
+            "a": "Nach veröffentlichten Grundpreisen am 2026-12-13 (vor nutzungsabhängigen Gebühren) etwa 0–430 USD pro Monat. DSPy und Promptfoo Community sind kostenlos. Braintrust Pro (249 USD/Monat) und Helicone Pro (79 USD/Monat) sind Pauschalpreise mit unbegrenzten Nutzern. PromptHub Team wird pro Nutzer berechnet: 20 USD pro Nutzer/Monat bei monatlicher Zahlung, also 100 USD für 5 Personen. Einen Preis für die Entwicklungsplattform von Vellum konnten wir nicht verifizieren.",
           },
           {
             "q": "Wie messe ich, ob ein Prompt tatsächlich besser ist?",
@@ -898,11 +916,11 @@ tests:
           },
           {
             "q": "Kann Promptfoo Braintrust ersetzen?",
-            "a": "Promptfoo (Open Source, CLI) übernimmt automatisierte Test-Suite-Läufe und CI/CD-Integration zuverlässig. Braintrust ergänzt eine gemeinsame Oberfläche, Production-Logging und Team-Dashboards. Die meisten Engineering-Teams starten mit Promptfoo (kostenlos) und wechseln zu Braintrust, sobald teamweite Sichtbarkeit der Eval-Ergebnisse nötig wird.",
+            "a": "Promptfoo (Open Source, CLI) übernimmt automatisierte Test-Suite-Läufe und CI/CD-Integration zuverlässig. Braintrust ergänzt eine gemeinsame Oberfläche, Production-Logging und Team-Dashboards. Ein Team kann mit Promptfoo (kostenlos) starten und Braintrust ergänzen, sobald teamweite Sichtbarkeit der Eval-Ergebnisse nötig wird.",
           },
           {
             "q": "Funktioniert Helicone mit allen LLM-Anbietern?",
-            "a": "Helicone arbeitet als Proxy; die Integration ist eine Änderung der Base-URL im API-Client. Die aktuelle Anbieterliste finden Sie in der Dokumentation. Beachten Sie: Mintlify kündigte am 2026-03-03 an, Helicone zu übernehmen und im Wartungsmodus weiterzuführen; laut Preisseite gehört Helicone inzwischen jedoch nicht mehr zu Mintlify, prüfen Sie daher den Status.",
+            "a": "Helicone arbeitet als Proxy; die Integration ist eine Änderung der Base-URL im API-Client. Die aktuelle Anbieterliste finden Sie in der Dokumentation. Beachten Sie die Eigentümerwechsel: Mintlify kündigte die Übernahme am 2026-03-03 an, und [Experiential Labs gab im Dezember 2026 bekannt](https://www.experientiallabs.ai/blog/observability-and-helicone), Helicone übernommen zu haben und bestehende Endpunkte und Schlüssel weiter zu unterstützen.",
           },
           {
             "q": "Wann sollte ein Team Vellum statt Promptfoo einsetzen?",
@@ -910,11 +928,11 @@ tests:
           },
           {
             "q": "Welche dieser Tools haben 2026 Besitzer oder Status gewechselt?",
-            "a": "OpenAI kündigte am 2026-03-09 die Übernahme von Promptfoo an; das Projekt soll Open Source bleiben, der Abschluss stand unter üblichen Abschlussbedingungen. Mintlify kündigte am 2026-03-03 an, Helicone zu übernehmen und im Wartungsmodus weiterzuführen; laut Preisseite gehört Helicone inzwischen jedoch nicht mehr zu Mintlify. Drittquellen berichten, PromptPerfect von Jina AI (im Oktober 2025 von Elastic übernommen) solle nach dem 2026-09-01 schließen; vom Anbieter konnten wir das nicht bestätigen. Laut Vellums Mitteilung sollte die gehostete Personal-Assistant-Plattform am 2026-11-02 geschlossen werden, und Vellum vermarktet ein Assistenten-Produkt, während die Dokumentation weiterhin die Entwicklungsplattform abdeckt.",
+            "a": "Promptfoo gehört inzwischen zu OpenAI (angekündigt am 2026-03-09) und bleibt Open Source. Helicone ging an Mintlify (angekündigt am 2026-03-03) und danach an Experiential Labs (bekannt gegeben im Dezember 2026). PromptPerfect von Jina AI (im Oktober 2025 von Elastic übernommen) ist laut eigener Website nach dem 2026-09-01 nicht mehr verfügbar. Vellum vermarktet jetzt ein Assistenten-Produkt, während die Dokumentation weiterhin die Entwicklungsplattform abdeckt.",
           },
           {
             "q": "Welche Tools eignen sich für Prompt-Optimierung in Produktion?",
-            "a": "Zur Qualitätsmessung in Produktion protokolliert Braintrust Produktions-Traces und bewertet sie. Helicone protokolliert Anfragen, Kosten und Latenz, läuft aber im Wartungsmodus. Vellum dokumentiert Online-Evaluationen für bereitgestellte Prompts; klären Sie zuerst den Status. Promptfoo deckt Regressionstests vor dem Deployment in CI ab.",
+            "a": "Zur Qualitätsmessung in Produktion protokolliert Braintrust Produktions-Traces und bewertet sie. Helicone protokolliert Anfragen, Kosten und Latenz und wird inzwischen von Experiential Labs betreut. Vellum dokumentiert Online-Evaluationen für bereitgestellte Prompts; klären Sie zuerst den Status. Promptfoo deckt Regressionstests vor dem Deployment in CI ab.",
           },
           {
             "q": "Muss ich bei Cloud-Optimierungs-Tools die DSGVO beachten?",
@@ -923,6 +941,22 @@ tests:
           {
             "q": "Ist Prompt-Optimierung für den deutschen Mittelstand geeignet?",
             "a": "Ja, besonders mit lokal ausführbaren Open-Source-Tools wie DSPy und Promptfoo, weil Evaluationsdaten bei Ihnen bleiben können, solange Sie ein lokales Modell nutzen. Für Cloud-Dienste sollten Mittelständler Auftragsverarbeitung, Hosting-Standort und vorhandene Sicherheitsnachweise (zum Beispiel SOC 2 oder ISO 27001, sofern der Anbieter sie veröffentlicht) vor dem Einsatz prüfen.",
+          },
+          {
+            "q": "Gibt es noch einen kostenlosen Prompt-Optimizer von OpenAI?",
+            "a": "Nicht im Dashboard: Laut OpenAI wurde der [Prompt-Optimizer im Dashboard](https://developers.openai.com/api/docs/guides/prompt-optimizer) am 2026-11-30 im Zuge der Einstellung von OpenAI Evals abgeschaltet; OpenAI empfiehlt, Prompts im Code zu halten und mit Promptfoo zu testen. Wer einzelne Prompts in einem gehosteten Editor verbessern will: Der kostenlose Plan von PromptHub nennt 10 Prompt-Verbesserungen pro Monat.",
+          },
+          {
+            "q": "Welche weiteren kommerziellen Plattformen bieten Werkzeuge zur Prompt-Optimierung?",
+            "a": "Drei weitere Optionen, hier nach Anbieterangaben beschrieben: [PromptLayer](https://www.promptlayer.com) nennt Versionshistorie, A/B-Tests und Evaluationen; [LangSmith](https://www.langchain.com/langsmith/evaluation) nennt Offline- und Online-Evaluationen und einen Playground zum Vergleich von Prompt-Versionen und Modellanbietern; [Arize Phoenix](https://github.com/Arize-ai/phoenix) bietet Datensätze und Experimente unter der Elastic License 2.0 (source-available), Arize AX ist das verwaltete Produkt. PromptQuorum hat sie nicht getestet.",
+          },
+          {
+            "q": "Welchen Prompt-Tools vertrauen KI-Teams laut Nutzerbewertungen?",
+            "a": "PromptQuorum hat keine Nutzerbewertungen erhoben oder gewichtet, deshalb gibt es hier keine Vertrauensrangliste. Bewertungsportale wie [SourceForge](https://sourceforge.net/software/prompt-engineering/) veröffentlichen Nutzerwertungen; prüfen Sie, wie viele Bewertungen dahinterstehen und wie alt sie sind. Ergänzen Sie selbst prüfbare Signale: Lizenz, neueste Version (DSPy 3.5.0 vom 2026-11-10, Promptfoo 0.127.0 vom 2026-12-02) und Eigentümerwechsel 2026.",
+          },
+          {
+            "q": "Was sollte man in einem Proof of Concept DSPy gegen Vellum fragen?",
+            "a": "Fünf Fragen: Gibt es gelabelte Beispiele und eine Metrik, die DSPy braucht? Wer bearbeitet die Prompts: Python-Entwickler oder Nicht-Techniker? Wird Vellums Entwicklungsplattform noch an Neukunden verkauft, und zu welchem Preis? Lassen sich Prompts und Evaluationsdaten beim Ausstieg exportieren? Bewerten beide denselben Testdatensatz, damit die Ergebnisse vergleichbar sind?",
           },
         ],
       },
@@ -944,22 +978,27 @@ tests:
         items: [
           "[Khattab et al., 2023. \"DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.\" arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — grundlegendes DSPy-Paper; Basis für Aussagen zur automatisierten Prompt-Optimierung.",
           "[Zheng et al., 2023. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS 2023](https://arxiv.org/abs/2306.05685) — dokumentiert Verzerrungen von Richtermodellen, darunter Self-Enhancement; Basis für den Eintrag in Häufige Fehler.",
-          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — MIT-Lizenz, Version 3.4.1, Verweis auf den GEPA-Optimizer.",
+          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — MIT-Lizenz, Version 3.5.0.",
           "[Braintrust pricing](https://www.braintrust.dev/pricing) — Starter-, Pro- und Enterprise-Pläne, Limits und Preise.",
-          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — MIT-Lizenz, Version 0.125.1, Aussagen zu CI/CD und lokaler Ausführung.",
+          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — MIT-Lizenz, Version 0.127.0, Angaben zu CI/CD und lokaler Ausführung.",
           "[Promptfoo pricing](https://www.promptfoo.dev/pricing/) — Community- und Enterprise-Pläne.",
           "[Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — Übernahmeankündigung vom 2026-03-09; Open-Source-Zusage.",
           "[Vellum Deployment Release Reviews](https://docs.vellum.ai/product/deployments/release-reviews) — Beschreibung der Release-Review-Funktion.",
-          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — Abschaltdatum und Umfang.",
+          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — Abschaltungstermine und Umfang.",
           "[Vellum pricing](https://www.vellum.ai/pricing) — aktuelle Pläne (nur Assistenten-Produkt).",
           "[Mintlify acquires Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — Übernahme vom 2026-03-03; Wartungsmodus.",
-          "[Helicone pricing](https://www.helicone.ai/pricing) — Pläne, Limits und Hinweis zur Mintlify-Beziehung.",
+          "[Helicone pricing](https://www.helicone.ai/pricing) — Pläne, Limits und Hinweis zum Eigentümer.",
           "[Helicone Experiments documentation](https://docs.helicone.ai/features/experiments) — Veraltet-Hinweis, Entfernung für 2025-09-01 angesetzt.",
           "[Elastic completes acquisition of Jina AI](https://ir.elastic.co/News--Events/news/news-details/2025/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search/default.aspx) — Übernahmedatum für den Eigentümer von PromptPerfect.",
-          "[PromptPerfect](https://promptperfect.jina.ai) — Seite am 2026-11-02 erreichbar; das berichtete Ende am 2026-09-01 stammt nur aus Drittquellen.",
+          "[PromptPerfect](https://promptperfect.jina.ai) — eigener Hinweis der Website: nach dem 2026-09-01 nicht mehr verfügbar.",
+          "[Experiential Labs: Acquiring Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone) — Übernahme und Umzugsplan, Dezember 2026.",
+          "[OpenAI prompt optimizer guide](https://developers.openai.com/api/docs/guides/prompt-optimizer) — Abschaltung des Dashboard-Optimizers am 2026-11-30.",
+          "[Braintrust: Run in CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) — GitHub Action für Evaluationen.",
+          "[PromptHub pricing](https://www.prompthub.us/pricing) — Pläne Free, Pro und Team.",
+          "[PromptLayer](https://www.promptlayer.com), [LangSmith evaluation](https://www.langchain.com/langsmith/evaluation), [Arize Phoenix](https://github.com/Arize-ai/phoenix) — in den FAQ genannte Funktionen.",
         ],
         content: [
-          "Zuletzt Fakten geprüft: 2026-11-02 — Preise, Lizenzen und Anbieter-Status anhand der unten genannten offiziellen Seiten verifiziert.",
+          "Preise, Lizenzen und Anbieter-Status auf dieser Seite beziehen sich auf den 2026-12-13 und beruhen auf den unten genannten offiziellen Seiten.",
         ],
       },
     },
@@ -971,8 +1010,8 @@ tests:
       url: 'https://www.promptquorum.com/de/prompt-engineering/best-prompt-optimization-tools-for-teams',
       inLanguage: 'de',
       datePublished: '2026-04-10',
-      dateModified: '2026-11-06',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       proficiencyLevel: 'Intermediate',
       about: [
@@ -1001,10 +1040,10 @@ tests:
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Braintrust', description: 'KI-Bewertungsplattform mit gemeinsamen Dashboards, benutzerdefinierten Scores und Produktions-Protokollierung für Ingenieur-Teams' },
         { '@type': 'ListItem', position: 2, name: 'DSPy', description: 'Open-Source-Framework zur automatisierten Prompt-Programmierung; ersetzt manuelle Prompt-Schreibweise durch lernbare Module' },
-        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Prompt-Optimizer von Jina AI mit No-Code-Oberfläche; Anbieter-Status vor der Einführung prüfen" },
+        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Prompt-Optimizer von Jina AI mit No-Code-Oberfläche; eingestellt, nach dem 2026-09-01 nicht verfügbar." },
         { '@type': 'ListItem', position: 4, name: 'Vellum', description: "LLM-Entwicklungsplattform mit Deployments, Evaluationen und Release-Reviews; aktuellen Status und Preise klären" },
         { '@type': 'ListItem', position: 5, name: 'Promptfoo', description: 'Open-Source-CLI-Tool für CI/CD-Prompt-Regressions-Tests' },
-        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "LLM-Observability-Proxy mit Kosten- und Latenzverfolgung; im Wartungsmodus nach der Mintlify-Übernahmeankündigung; aktuellen Status prüfen" },
+        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "LLM-Observability-Proxy mit Kosten- und Latenzverfolgung; von Experiential Labs übernommen, bekannt gegeben im Dezember 2026." },
         { '@type': 'ListItem', position: 7, name: 'PromptQuorum', description: 'Multi-Model-Vergleichsplattform; testen Sie denselben Prompt über 25+ Modelle vor Optimierungen' },
       ],
     },
@@ -1023,21 +1062,21 @@ tests:
     twitterTitle: "Herramientas de optimización de prompts para equipos 2026: 6 comparadas",
     twitterDescription: "La mayoría de equipos necesita dos herramientas: una para evaluar y otra para desplegar. Precios y estado de proveedor contrastados con páginas oficiales.",
     publishDate: '2026-04-10',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '10 min de lectura',
     educationalLevel: 'Intermediate',
     audience: 'Engineering managers e ingenieros de prompts que construyen flujos de trabajo LLM con múltiples personas',
     primaryTerm: 'Herramientas de optimización de prompts para equipos',
     aboutTopics: ['Optimización de prompts', 'Colaboración en equipo', 'Evaluación de LLM'],
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-02',
+    next_refresh_due: '2027-01-01',
     toc: [
       { label: 'Puntos clave', anchor: '#key-takeaways' },
       { label: '¿Qué es la optimización de prompts para equipos?', anchor: '#what-is-prompt-optimization' },
       { label: 'Cómo evaluamos estas herramientas', anchor: '#evaluation-criteria' },
       { label: 'Braintrust: Colaboración centrada en la evaluación', anchor: '#braintrust' },
       { label: 'DSPy: Programación automatizada de prompts', anchor: '#dspy' },
-      { label: "PromptPerfect: optimización con interfaz (verificar estado)", anchor: '#promptperfect' },
+      { label: "PromptPerfect: optimización con interfaz (cerrado)", anchor: '#promptperfect' },
       { label: "Vellum: despliegues, evaluaciones y revisiones de versión", anchor: '#vellum' },
       { label: 'Promptfoo: Testing CI/CD open-source', anchor: '#promptfoo' },
       { label: "Helicone: observabilidad y control de costes", anchor: '#helicone' },
@@ -1056,10 +1095,10 @@ tests:
         isTldr: true,
         items: [
           "La optimización de prompts en equipo necesita cuatro capacidades: almacenamiento versionado, pruebas A/B, puntuación y revisión. Ninguna herramienta cubre las cuatro.",
-          "El estado de los proveedores cambió en 2026: OpenAI anunció que adquirirá Promptfoo (2026-03-09; seguirá siendo open source; el cierre estaba sujeto a las condiciones habituales), Mintlify anunció el 2026-03-03 que adquiriría Helicone (modo de mantenimiento), aunque la página de precios de Helicone indica ahora que ya no forma parte de Mintlify, así que confirma su estado y Vellum ahora promociona un producto de asistente personal. Se informó de que PromptPerfect cerraría el 2026-09-01; su sitio seguía cargando el 2026-11-02 y no pudimos confirmar el cierre con el proveedor.",
+          "El estado de los proveedores cambió en 2026: Promptfoo ya forma parte de OpenAI y sigue siendo open source; Helicone fue adquirido por Mintlify y después por Experiential Labs; Vellum ahora promociona un asistente personal; PromptPerfect está cerrado; y el optimizador de prompts del panel de OpenAI se cerró el 2026-11-30.",
           "Braintrust encaja con equipos centrados en evaluación, Promptfoo con pruebas de regresión en CI/CD, DSPy automatiza la búsqueda de prompts a partir de ejemplos etiquetados y Vellum documenta revisiones de versión antes del despliegue.",
-          "DSPy y Promptfoo son gratuitos y de licencia MIT, pero requieren tiempo de ingeniería para configurarlos y no tienen interfaz para perfiles no técnicos.",
-          "Precios publicados (verificados el 2026-11-02): Braintrust Starter gratis y Pro 249 USD/mes; Helicone Hobby gratis, Pro 79 USD/mes y Team 799 USD/mes; Promptfoo Community gratis. No pudimos verificar los precios de Vellum ni de PromptPerfect.",
+          "DSPy y Promptfoo son gratuitos y con licencia MIT, pero requieren tiempo de ingeniería para configurarse y están pensados para ingenieros, no para perfiles no técnicos.",
+          "Precios publicados a 2026-12-13: Braintrust Starter gratis y Pro 249 USD/mes; Helicone Hobby gratis, Pro 79 USD/mes y Team 799 USD/mes; PromptHub Team 20 USD por usuario/mes; Promptfoo Community gratis. No pudimos verificar un precio de la plataforma de desarrollo de Vellum.",
           "La mayoría de equipos necesita dos herramientas: una para evaluación (Braintrust o Promptfoo) y otra para despliegue y versionado (por ejemplo, PromptHub).",
           "PromptQuorum (producto propio) envía un prompt a más de 25 modelos para comparar cómo se comporta entre proveedores antes de optimizar para uno solo.",
         ],
@@ -1082,7 +1121,7 @@ tests:
         id: 'evaluation-criteria',
         title: 'Cómo evaluamos estas herramientas',
         content: [
-          "**Comparamos seis herramientas más PromptQuorum con cinco criterios: colaboración en equipo, pruebas A/B, soporte de evaluación, integración CI/CD y transparencia de precios.** La comparación se basa en la página de precios, la documentación y el repositorio públicos de cada proveedor (verificados el 2026-11-02); PromptQuorum no realizó pruebas de rendimiento propias de estas herramientas.",
+          "**Comparamos seis herramientas más PromptQuorum con cinco criterios: colaboración en equipo, pruebas A/B, soporte de evaluación, integración CI/CD y transparencia de precios.** La comparación se basa en la página de precios, la documentación y el repositorio públicos de cada proveedor a fecha 2026-12-13; PromptQuorum no realizó pruebas de rendimiento propias de estas herramientas.",
           "PromptQuorum es nuestro propio producto y aparece solo para la comparación entre modelos. Esta página no incluye enlaces de afiliado.",
         ],
         columns: ['Criterio', 'Por qué importa para equipos', 'Mínimo aceptable'],
@@ -1119,7 +1158,7 @@ tests:
         title: 'Braintrust: colaboración centrada en la evaluación',
         content: [
           "**Braintrust es una plataforma de evaluación de IA que permite a los equipos puntuar salidas de LLM con métricas propias, registrar trazas de producción y compartir resultados de experimentos — ideal para equipos que miden la calidad de forma sistemática.** Es un espacio compartido para experimentos y puntuación, no un constructor de prompts.",
-          "Precios ([braintrust.dev/pricing](https://www.braintrust.dev/pricing), verificados el 2026-11-02): el plan Starter es gratuito e incluye 1 GB de datos procesados, 10.000 puntuaciones al mes, usuarios ilimitados, proyectos, datasets, playgrounds y experimentos ilimitados, y 14 días de retención. Pro cuesta 249 USD/mes con 5 GB, 50.000 puntuaciones y 30 días de retención. Enterprise tiene precio a medida y añade roles RBAC personalizados y despliegue on-prem o alojado. El inconveniente: el equipo debe definir sus propias métricas de calidad antes de que la plataforma sea rentable.",
+          "Precios ([braintrust.dev/pricing](https://www.braintrust.dev/pricing), 2026-12-13): el plan Starter es gratuito e incluye 1 GB de datos procesados, 10.000 puntuaciones al mes, usuarios, proyectos, datasets, playgrounds y experimentos ilimitados, y 14 días de retención. Pro cuesta 249 USD/mes con 5 GB, 50.000 puntuaciones y 30 días de retención; el uso adicional se cobra aparte. Enterprise tiene precio a medida y añade roles RBAC personalizados y despliegue on-prem o alojado. Braintrust también documenta [evaluaciones en CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) con su GitHub Action. La contrapartida: el equipo debe definir sus propias métricas de calidad antes de que la plataforma compense.",
         ],
         items: [
           "Experimentos: comparar prompts y modelos sobre el mismo dataset",
@@ -1133,20 +1172,20 @@ tests:
         title: 'DSPy: programación automatizada de prompts',
         content: [
           "**DSPy (Stanford NLP Group, 2023) sustituye los prompts escritos a mano por módulos cuyas instrucciones y ejemplos se optimizan automáticamente frente a una métrica y un conjunto de ejemplos — ideal para equipos de ingeniería cómodos con Python.** DSPy es open source con licencia MIT y gratuito.",
-          "La versión actual es la 3.4.1 (2026-10-12) y requiere Python 3.10 o superior. En lugar de escribir un prompt a mano, defines una tarea, aportas ejemplos etiquetados y una métrica, y un optimizador busca mejores instrucciones; el repositorio de DSPy cita optimizadores como GEPA. Encaja con los flujos de trabajo habituales de Git y no depende de ningún SaaS. El inconveniente: no tiene interfaz y el equipo debe construir antes un dataset etiquetado y una métrica.",
+          "La versión actual es la 3.5.0 (2026-11-10) y requiere Python 3.10 o superior. En lugar de escribir un prompt a mano, declaras una tarea, aportas ejemplos etiquetados y una métrica, y un optimizador busca mejores instrucciones; la documentación de DSPy describe optimizadores como GEPA. Encaja en flujos estándar de Git, sin dependencia de SaaS. La contrapartida: no tiene interfaz y el equipo debe crear antes un dataset etiquetado y una métrica.",
           "Ideal para equipos de investigación y ML con un dataset etiquetado que quieren una optimización de prompts reproducible y bajo control de versiones.",
         ],
       },
       promptperfect: {
         id: 'promptperfect',
-        title: "PromptPerfect: optimización con interfaz (verificar estado)",
+        title: "PromptPerfect: optimización con interfaz (cerrado)",
         content: [
-          "**PromptPerfect es un optimizador de prompts de Jina AI con interfaz visual: pegas un prompt, eliges un modelo de destino y recibes una variante optimizada sin escribir código.** Estaba pensado para perfiles no técnicos de contenido, marketing y producto.",
-          "Aviso de estado: Elastic completó la adquisición de Jina AI el 2025-10-09 y fuentes de terceros informan de que PromptPerfect iba a cerrar después del 2026-09-01. No pudimos confirmarlo con un comunicado del proveedor y [promptperfect.jina.ai](https://promptperfect.jina.ai) seguía cargando el 2026-11-02, así que verifica el estado del servicio y las opciones de exportación antes de adoptarlo. No pudimos verificar sus precios actuales, por eso no los indicamos.",
+          "**PromptPerfect fue un optimizador de prompts de Jina AI con interfaz visual: pegabas un prompt, elegías un modelo de destino y recibías una variante optimizada sin escribir código.** Estaba dirigido a perfiles no técnicos de contenido, marketing y producto.",
+          "Estado: PromptPerfect está cerrado. Elastic completó la adquisición de Jina AI el 2025-10-09, y el aviso de [promptperfect.jina.ai](https://promptperfect.jina.ai) indica que PromptPerfect deja de estar disponible después del 1 de septiembre de 2026. No planifiques trabajo nuevo con él. Como editor alojado con mejora de prompts, puedes comparar [PromptHub](https://www.prompthub.us/pricing).",
         ],
         items: [
-          "Interfaz sin código: pega un prompt, elige un modelo y recibe una variante optimizada",
-          "Confirma el estado del proveedor antes de elegirlo para un flujo de trabajo nuevo",
+          "Ofrecía una interfaz sin código: pegar un prompt, elegir modelo y recibir una variante optimizada",
+          "No disponible después del 2026-09-01: elige otra herramienta para flujos nuevos",
         ],
       },
       vellum: {
@@ -1154,7 +1193,7 @@ tests:
         title: "Vellum: despliegues, evaluaciones y revisiones de versión",
         content: [
           "**Vellum es una plataforma de desarrollo con LLM cuya documentación cubre despliegues de prompts y workflows, evaluaciones y revisiones de versión — útil para equipos que quieren una puerta de revisión antes de que un prompt llegue a producción.** Sus Deployment Release Reviews permiten a los miembros del equipo revisar, aprobar o pedir cambios en un despliegue de Prompt o Workflow antes de promoverlo a un entorno crítico.",
-          "Aviso de estado: el 2026-11-02 la página principal de [vellum.ai](https://www.vellum.ai) promociona un asistente personal de IA, y el aviso de Vellum indica que su Personal Assistant Platform alojada tenía previsto cerrarse el 2026-11-02. Ese aviso afecta solo al producto de asistente; [docs.vellum.ai](https://docs.vellum.ai) sigue documentando Prompts, Workflows, Evaluations y Deployments. La página de precios solo muestra ahora planes del asistente (30, 100 y 200 USD al mes), así que no pudimos verificar los precios de la plataforma de desarrollo ni una función de A/B con reparto de tráfico, que describían versiones anteriores de esta página. Confirma ambas cosas con Vellum antes de comprar.",
+          "Aviso de estado: la página principal de [vellum.ai](https://www.vellum.ai) promociona un asistente personal de IA, y el aviso de cierre de Vellum indica que apaga los asistentes alojados en su nube desde el 2026-11-07, con exportaciones descargables hasta el 2026-12-13. Ese aviso solo afecta al producto de asistente; [docs.vellum.ai](https://docs.vellum.ai) sigue documentando Prompts, Workflows, Evaluations y Deployments. La página de precios solo muestra planes del asistente (30, 100 y 200 USD al mes), así que no pudimos verificar el precio de la plataforma de desarrollo ni una función A/B con reparto de tráfico. Confirma ambas cosas con Vellum antes de comprar.",
           "Ideal para equipos que ya usan Vellum y quieren una aprobación al estilo PR antes del despliegue.",
         ],
       },
@@ -1163,13 +1202,13 @@ tests:
         title: 'Promptfoo: testing CI/CD open-source',
         content: [
           "**Promptfoo es una herramienta CLI open source que ejecuta suites de pruebas de prompts automatizadas contra varios modelos — los equipos la integran en pipelines CI/CD para detectar regresiones antes del despliegue.** Defines casos de prueba declarativos, los subes a Git y se ejecutan en cada pull request.",
-          "La edición Community es gratuita y de licencia MIT (GitHub, verificado el 2026-11-02; última versión 0.125.1 del 2026-10-25). Las evaluaciones se ejecutan en local y hablan directamente con el proveedor del modelo, y el proyecto documenta una GitHub Action para CI. Admite proveedores como OpenAI, Anthropic, Google y modelos open source. Estado: OpenAI anunció el 2026-03-09 que adquiriría Promptfoo y que el proyecto seguirá siendo open source. Los planes Enterprise (SSO, colaboración en equipo, monitorización continua) tienen precio a medida. El inconveniente: la CLI open source no tiene interfaz compartida para perfiles no técnicos.",
+          "La edición Community es gratuita y con licencia MIT; la última versión es la 0.127.0 (2026-12-02). Las evaluaciones se ejecutan en local y hablan directamente con el proveedor del modelo, y el proyecto documenta una GitHub Action para CI. Admite proveedores como OpenAI, Anthropic, Google y modelos open source. Estado: Promptfoo ya forma parte de OpenAI (anunciado el 2026-03-09) y sigue siendo open source. Los planes Enterprise (SSO, colaboración en equipo, monitorización continua) tienen precio a medida. La contrapartida: los resultados se pueden compartir con `promptfoo share`, pero la colaboración en equipo y los controles de acceso son funciones Enterprise.",
         ],
         codeBlock: `prompts:
   - "Summarize this in 3 bullet points: {{text}}"
 providers:
-  - openai:gpt-4-turbo
-  - anthropic:claude-opus-4.1
+  - openai:gpt-6.2-sol
+  - anthropic:messages:claude-sonnet-5-5
 tests:
   - vars:
       text: "Long document text here"
@@ -1184,9 +1223,9 @@ tests:
         id: 'helicone',
         title: "Helicone: observabilidad y control de costes",
         content: [
-          "**Helicone es una plataforma de observabilidad de LLM que registra las llamadas a la API y sigue el coste y la latencia de cada petición — ideal para equipos que necesitan visibilidad de costes, con la salvedad de que ahora está en modo de mantenimiento.** Funciona como proxy entre tu aplicación y la API del LLM.",
-          "Estado: Mintlify anunció el 2026-03-03 la adquisición de Helicone, que seguiría en modo de mantenimiento (actualizaciones de seguridad, correcciones de errores y nuevos modelos) mientras se ayuda a los clientes a migrar; la página de precios de Helicone muestra ahora el aviso «Helicone is no longer part of Mintlify. Details to come soon.». La documentación de Helicone indica que su función Experiments quedó obsoleta y se retiraría el 2025-09-01, por lo que esta página ya no incluye a Helicone para pruebas A/B.",
-          "Precios ([helicone.ai/pricing](https://www.helicone.ai/pricing), verificados el 2026-11-02): Hobby es gratuito (10.000 peticiones, 1 seat, 7 días de retención); Pro cuesta 79 USD/mes con seats ilimitados; Team 799 USD/mes; Enterprise a medida. La integración es un cambio de una línea en la URL base.",
+          "**Helicone es una plataforma de observabilidad de LLM que registra las llamadas a la API y sigue el coste y la latencia de cada petición — ideal para equipos que necesitan visibilidad de costes, con la salvedad de que cambió de propietario dos veces en 2026.** Funciona como proxy entre tu app y la API del LLM.",
+          "Estado: Mintlify anunció el 2026-03-03 la adquisición de Helicone, que seguiría en modo de mantenimiento. En diciembre de 2026, [Experiential Labs anunció que ha adquirido Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone): afirma que sigue manteniendo la plataforma para los clientes actuales y que la trasladará a su propia infraestructura en los meses siguientes, sin cambios en URL base, claves, SDK ni cabeceras. La documentación de Helicone indica que la función Experiments quedó obsoleta y se iba a retirar el 2025-09-01, por lo que esta página no incluye Helicone para pruebas A/B.",
+          "Precios ([helicone.ai/pricing](https://www.helicone.ai/pricing), 2026-12-13): Hobby es gratis (10.000 peticiones, 1 puesto, 7 días de retención); Pro cuesta 79 USD/mes con puestos ilimitados; Team 799 USD/mes; Enterprise a medida. Los planes de pago tienen cargos por uso. La integración es cambiar una línea: la URL base.",
         ],
       },
       promptquorum: {
@@ -1211,7 +1250,7 @@ tests:
             "Herramienta": "[Braintrust](https://braintrust.dev)",
             "A/B Testing": "✅ Experimentos",
             "Colaboración": "✅ Usuarios ilimitados",
-            "CI/CD": "No verificado",
+            "CI/CD": "✅ GitHub Action",
             "Precios": "Gratis / 249 USD/mes",
             "Ideal para": "Equipos centrados en evaluación",
           },
@@ -1225,11 +1264,11 @@ tests:
           },
           {
             "Herramienta": "[PromptPerfect](https://promptperfect.jina.ai)",
-            "A/B Testing": "No verificado",
-            "Colaboración": "No verificado",
-            "CI/CD": "No verificado",
-            "Precios": "No verificado",
-            "Ideal para": "Estado incierto: verificar antes",
+            "A/B Testing": "✗ Cerrado",
+            "Colaboración": "✗ Cerrado",
+            "CI/CD": "✗ Cerrado",
+            "Precios": "✗ Cerrado",
+            "Ideal para": "Cerrado desde 2026-09-01",
           },
           {
             "Herramienta": "[Vellum](https://docs.vellum.ai)",
@@ -1253,7 +1292,7 @@ tests:
             "Colaboración": "✓ Seats ilimitados (Pro)",
             "CI/CD": "No verificado",
             "Precios": "Gratis; 79 o 799 USD/mes",
-            "Ideal para": "Control de costes (mantenimiento)",
+            "Ideal para": "Visibilidad de costes (nuevo dueño)",
           },
           {
             "Herramienta": "[PromptQuorum](https://www.promptquorum.com)",
@@ -1269,7 +1308,7 @@ tests:
         id: 'which-tool',
         title: '¿Qué herramienta para qué equipo?',
         content: [
-          "**Ajusta la herramienta al cuello de botella del equipo: calidad de evaluación → Braintrust; optimización automatizada → DSPy; prevención de regresiones en CI/CD → Promptfoo; puertas de revisión antes del despliegue → Vellum (confirma antes su estado); control de costes → Helicone (modo de mantenimiento); comparación entre modelos → PromptQuorum.**",
+          "**Ajusta la herramienta al cuello de botella del equipo: calidad de evaluación → Braintrust; optimización automatizada → DSPy; prevención de regresiones en CI/CD → Promptfoo; revisión previa al despliegue → Vellum (confirma antes su estado); control de costes → Helicone (nuevo propietario en 2026); comparación entre modelos → PromptQuorum.**",
         ],
         numberedItems: [
           {
@@ -1281,8 +1320,8 @@ tests:
             "whyItMatters": "Revisiones de versión antes de pasar a producción e interfaz para la revisión de PM; confirma antes el estado y los precios de la plataforma de desarrollo.",
           },
           {
-            "title": "Equipos de contenido/marketing → PromptPerfect",
-            "whyItMatters": "Interfaz sin código para prompts optimizados; confirma que el servicio sigue disponible antes de depender de él.",
+            "title": "Equipos de contenido/marketing → PromptHub",
+            "whyItMatters": "Editor de prompts alojado con mejora de prompts y un plan gratuito solo con prompts públicos; PromptPerfect está cerrado.",
           },
           {
             "title": "Equipos DevOps/plataforma → Promptfoo",
@@ -1290,7 +1329,7 @@ tests:
           },
           {
             "title": "Startups que vigilan el gasto → Helicone",
-            "whyItMatters": "Plan Hobby gratuito (10.000 peticiones) con visibilidad de coste por petición; el producto está en modo de mantenimiento.",
+            "whyItMatters": "Plan Hobby gratuito (10.000 peticiones) con visibilidad de coste por petición; ahora pertenece a Experiential Labs.",
           },
           {
             "title": "Todos los equipos (primer paso) → PromptQuorum",
@@ -1355,11 +1394,11 @@ tests:
           },
           {
             "q": "¿Vale la pena aprender DSPy en un equipo de 3 personas?",
-            "a": "Sí, si al menos una persona domina Python. DSPy automatiza el ensayo y error de escribir prompts a partir de un dataset etiquetado y una métrica. Para equipos no técnicos, PromptPerfect ofrecía una mejora automatizada similar sin código, pero comprueba antes el estado del servicio (ver arriba).",
+            "a": "Sí, si al menos una persona domina Python. DSPy automatiza el ensayo y error de escribir prompts a partir de un dataset etiquetado y una métrica. Para equipos no técnicos, un editor alojado como PromptHub ofrece mejora de prompts sin código; PromptPerfect está cerrado.",
           },
           {
             "q": "¿Cuánto cuesta un stack de optimización de prompts para un equipo de 5 personas?",
-            "a": "Con las cuotas base publicadas (antes de cargos por uso), aproximadamente entre 0 y 330 USD al mes: DSPy y Promptfoo Community son gratuitos, Braintrust Pro cuesta 249 USD/mes y Helicone Pro 79 USD/mes. No pudimos verificar los precios de Vellum ni de PromptPerfect. El coste crece con el volumen de datos, las puntuaciones y los seats.",
+            "a": "Con los precios base publicados a 2026-12-13 (antes de cargos por uso), aproximadamente entre 0 y 430 USD al mes. DSPy y Promptfoo Community son gratuitos. Braintrust Pro (249 USD/mes) y Helicone Pro (79 USD/mes) son tarifas planas con usuarios ilimitados. PromptHub Team se cobra por usuario: 20 USD por usuario/mes con pago mensual, es decir, 100 USD para 5 personas. No pudimos verificar un precio de la plataforma de desarrollo de Vellum.",
           },
           {
             "q": "¿Cómo mido si un prompt es realmente mejor?",
@@ -1367,11 +1406,11 @@ tests:
           },
           {
             "q": "¿Puede Promptfoo sustituir a Braintrust?",
-            "a": "Promptfoo (open source, CLI) gestiona bien la ejecución de suites de pruebas y la integración CI/CD. Braintrust añade interfaz compartida, registro de producción y paneles de equipo. La mayoría de equipos de ingeniería empieza con Promptfoo (gratis) y pasa a Braintrust cuando necesita visibilidad de los resultados de evaluación para todo el equipo.",
+            "a": "Promptfoo (open source, CLI) gestiona bien la ejecución de suites de pruebas y la integración CI/CD. Braintrust añade interfaz compartida, registro de producción y paneles de equipo. Un equipo puede empezar con Promptfoo (gratis) y añadir Braintrust cuando necesite visibilidad de los resultados de evaluación para todo el equipo.",
           },
           {
             "q": "¿Funciona Helicone con todos los proveedores de LLM?",
-            "a": "Helicone funciona como proxy y la integración consiste en cambiar la URL base en el cliente de la API; consulta su documentación para ver la lista actual de proveedores. Ten en cuenta que Mintlify anunció el 2026-03-03 que adquiriría Helicone y lo mantendría en modo de mantenimiento; la página de precios de Helicone indica ahora que ya no forma parte de Mintlify, así que confirma su estado.",
+            "a": "Helicone funciona como proxy y la integración consiste en cambiar la URL base en el cliente de la API; consulta su documentación para ver la lista actual de proveedores. Ten en cuenta los cambios de propietario: Mintlify anunció su adquisición el 2026-03-03 y [Experiential Labs anunció en diciembre de 2026](https://www.experientiallabs.ai/blog/observability-and-helicone) que ha adquirido Helicone y mantiene operativos los endpoints y claves existentes.",
           },
           {
             "q": "¿Cuándo conviene usar Vellum en lugar de Promptfoo?",
@@ -1379,11 +1418,27 @@ tests:
           },
           {
             "q": "¿Cuáles de estas herramientas cambiaron de dueño o de estado en 2026?",
-            "a": "OpenAI anunció el 2026-03-09 que adquirirá Promptfoo, que seguirá siendo open source; el cierre estaba sujeto a las condiciones habituales. Mintlify anunció el 2026-03-03 que adquiriría Helicone y lo mantendría en modo de mantenimiento, pero la página de precios de Helicone indica ahora que ya no forma parte de Mintlify. Fuentes de terceros informan de que PromptPerfect, de Jina AI (adquirida por Elastic en octubre de 2025), iba a cerrar después del 2026-09-01; no pudimos confirmarlo con el proveedor. El aviso de Vellum indica que su Personal Assistant Platform alojada tenía previsto cerrarse el 2026-11-02, y ahora promociona un producto de asistente, mientras su documentación sigue cubriendo la plataforma de desarrollo.",
+            "a": "Promptfoo ya forma parte de OpenAI (anunciado el 2026-03-09) y sigue siendo open source. Helicone pasó a Mintlify (anunciado el 2026-03-03) y después a Experiential Labs (anunciado en diciembre de 2026). PromptPerfect, de Jina AI (adquirida por Elastic en octubre de 2025), no está disponible después del 2026-09-01 según su propio sitio. Vellum ahora promociona un asistente, mientras su documentación sigue cubriendo la plataforma de desarrollo.",
           },
           {
             "q": "¿Qué herramientas sirven para optimizar prompts en producción?",
-            "a": "Para medir la calidad en producción, Braintrust registra trazas de producción y las puntúa. Helicone registra peticiones, coste y latencia, pero está en modo de mantenimiento. Vellum documenta evaluaciones online para prompts desplegados, pero confirma antes su estado. Promptfoo cubre las pruebas de regresión previas al despliegue en CI.",
+            "a": "Para medir la calidad en producción, Braintrust registra trazas de producción y las puntúa. Helicone registra peticiones, coste y latencia, y ahora lo mantiene Experiential Labs. Vellum documenta evaluaciones online para prompts desplegados, pero confirma antes su estado. Promptfoo cubre las pruebas de regresión en CI antes del despliegue.",
+          },
+          {
+            "q": "¿Sigue habiendo un optimizador de prompts gratuito de OpenAI?",
+            "a": "En el panel, no: OpenAI indica que su [optimizador de prompts del panel](https://developers.openai.com/api/docs/guides/prompt-optimizer) se cerró el 2026-11-30 al retirar OpenAI Evals, y recomienda guardar los prompts en el código y probarlos con Promptfoo. Si quieres un mejorador de prompts individual en un editor alojado, el plan gratuito de PromptHub incluye 10 mejoras de prompt al mes.",
+          },
+          {
+            "q": "¿Qué otras plataformas comerciales ofrecen herramientas de optimización de prompts?",
+            "a": "Tres opciones más, descritas según las páginas de sus proveedores: [PromptLayer](https://www.promptlayer.com) indica historial de versiones, pruebas A/B y evaluaciones; [LangSmith](https://www.langchain.com/langsmith/evaluation) indica evaluaciones offline y online y un playground para comparar versiones de prompt y proveedores de modelos; [Arize Phoenix](https://github.com/Arize-ai/phoenix) ofrece datasets y experimentos bajo la Elastic License 2.0 (código disponible), y Arize AX es el producto gestionado. PromptQuorum no las ha probado.",
+          },
+          {
+            "q": "¿En qué herramientas de prompts confían los equipos de IA según las reseñas?",
+            "a": "PromptQuorum no recopiló ni puntuó reseñas de usuarios, así que esta página no ofrece un ranking de confianza. Portales como [SourceForge](https://sourceforge.net/software/prompt-engineering/) publican valoraciones; comprueba cuántas reseñas respaldan cada nota y de cuándo son. Añade señales que puedas verificar: licencia, última versión (DSPy 3.5.0 el 2026-11-10, Promptfoo 0.127.0 el 2026-12-02) y si cambió de propietario en 2026.",
+          },
+          {
+            "q": "¿Qué preguntar en una prueba de concepto entre DSPy y Vellum?",
+            "a": "Cinco preguntas: ¿Tenéis ejemplos etiquetados y una métrica, que DSPy necesita? ¿Quién edita los prompts: ingenieros de Python o perfiles no técnicos? ¿La plataforma de desarrollo de Vellum se sigue vendiendo a clientes nuevos, y a qué precio? ¿Podéis exportar prompts y datos de evaluación si os vais? ¿Puntúan ambas el mismo conjunto de pruebas para que los resultados sean comparables?",
           },
         ],
       },
@@ -1421,24 +1476,29 @@ tests:
         id: 'sources',
         title: 'Fuentes',
         content: [
-          "Última verificación de datos: 2026-11-02 — precios, licencias y estado de los proveedores contrastados con las páginas oficiales indicadas abajo.",
+          "Los precios, licencias y estados de proveedores de esta página corresponden al 2026-12-13 y se basan en las páginas oficiales siguientes.",
         ],
         items: [
           "[Khattab et al., 2023. \"DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.\" arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — artículo fundacional de DSPy; base de las afirmaciones sobre optimización automática de prompts.",
           "[Zheng et al., 2023. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS 2023](https://arxiv.org/abs/2306.05685) — documenta sesgos de los modelos juez, incluida la autopreferencia; base de la entrada en Errores comunes.",
-          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — licencia MIT, versión 3.4.1, referencia al optimizador GEPA.",
+          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — licencia MIT, versión 3.5.0.",
           "[Braintrust pricing](https://www.braintrust.dev/pricing) — planes Starter, Pro y Enterprise, límites y precios.",
-          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — licencia MIT, versión 0.125.1, afirmaciones sobre CI/CD y ejecución local.",
+          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — licencia MIT, versión 0.127.0, datos sobre CI/CD y ejecución local.",
           "[Promptfoo pricing](https://www.promptfoo.dev/pricing/) — planes Community y Enterprise.",
           "[Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — anuncio de adquisición del 2026-03-09; compromiso open source.",
           "[Vellum Deployment Release Reviews](https://docs.vellum.ai/product/deployments/release-reviews) — descripción de la función de revisiones de versión.",
-          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — fecha y alcance del cierre.",
+          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — fechas y alcance del cierre.",
           "[Vellum pricing](https://www.vellum.ai/pricing) — planes actuales (solo el producto de asistente).",
           "[Mintlify acquires Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — adquisición del 2026-03-03; modo de mantenimiento.",
-          "[Helicone pricing](https://www.helicone.ai/pricing) — planes, límites y aviso sobre la relación con Mintlify.",
+          "[Helicone pricing](https://www.helicone.ai/pricing) — planes, límites y aviso sobre el propietario.",
           "[Helicone Experiments documentation](https://docs.helicone.ai/features/experiments) — aviso de obsolescencia, retirada prevista el 2025-09-01.",
           "[Elastic completes acquisition of Jina AI](https://ir.elastic.co/News--Events/news/news-details/2025/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search/default.aspx) — fecha de adquisición del propietario de PromptPerfect.",
-          "[PromptPerfect](https://promptperfect.jina.ai) — sitio accesible el 2026-11-02; el cierre notificado para el 2026-09-01 procede solo de fuentes de terceros.",
+          "[PromptPerfect](https://promptperfect.jina.ai) — aviso del propio sitio: no disponible después del 2026-09-01.",
+          "[Experiential Labs: Acquiring Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone) — adquisición y plan de migración, diciembre de 2026.",
+          "[OpenAI prompt optimizer guide](https://developers.openai.com/api/docs/guides/prompt-optimizer) — cierre del optimizador del panel el 2026-11-30.",
+          "[Braintrust: Run in CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) — GitHub Action para evaluaciones.",
+          "[PromptHub pricing](https://www.prompthub.us/pricing) — planes Free, Pro y Team.",
+          "[PromptLayer](https://www.promptlayer.com), [LangSmith evaluation](https://www.langchain.com/langsmith/evaluation), [Arize Phoenix](https://github.com/Arize-ai/phoenix) — funciones citadas en las preguntas frecuentes.",
         ],
       },
     },
@@ -1451,12 +1511,8 @@ tests:
       url: 'https://www.promptquorum.com/es/prompt-engineering/best-prompt-optimization-tools-for-teams',
       inLanguage: 'es',
       datePublished: '2026-04-10',
-      dateModified: '2026-11-06',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        url: 'https://www.promptquorum.com/about',
-      },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -1492,10 +1548,10 @@ tests:
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Braintrust', description: 'Plataforma de evaluación con dashboards compartidos, scoring personalizado y logging en producción para equipos de ingeniería.' },
         { '@type': 'ListItem', position: 2, name: 'DSPy', description: 'Framework open-source de programación automatizada de prompts; reemplaza la escritura manual de prompts con módulos aprendibles.' },
-        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Optimizador de prompts de Jina AI con interfaz sin código; verifica el estado del proveedor antes de adoptarlo." },
+        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Optimizador de prompts de Jina AI con interfaz sin código; cerrado, no disponible después del 2026-09-01." },
         { '@type': 'ListItem', position: 4, name: 'Vellum', description: "Plataforma de desarrollo con LLM con despliegues, evaluaciones y revisiones de versión; confirma el estado y los precios actuales." },
         { '@type': 'ListItem', position: 5, name: 'Promptfoo', description: 'Herramienta CLI open-source para testing de regresión de prompts en CI/CD.' },
-        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "Proxy de observabilidad de LLM con seguimiento de coste y latencia; en modo de mantenimiento tras el anuncio de adquisición por Mintlify; confirma el estado actual." },
+        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "Proxy de observabilidad de LLM con seguimiento de coste y latencia; adquirido por Experiential Labs, anunciado en diciembre de 2026." },
         { '@type': 'ListItem', position: 7, name: 'PromptQuorum', description: 'Plataforma de despacho multi-modelo; compara el mismo prompt en 25+ modelos simultáneamente antes de elegir una estrategia de optimización.' },
       ],
     },
@@ -1515,21 +1571,21 @@ tests:
     twitterTitle: "Ferramentas de otimização de prompts para equipes 2026: 6 comparadas",
     twitterDescription: "A maioria das equipes precisa de duas ferramentas: uma para avaliação e outra para implantação. Preços e status conferidos nas páginas oficiais.",
     publishDate: '2026-04-10',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '10 min de leitura',
     educationalLevel: 'Intermediate',
     audience: 'Gerentes de engenharia e engenheiros de prompts que constroem fluxos de trabalho LLM com múltiplas pessoas',
     primaryTerm: 'Ferramentas de otimização de prompts para equipes',
     aboutTopics: ['Otimização de prompts', 'Colaboração em equipe', 'Avaliação de LLM'],
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-02',
+    next_refresh_due: '2027-01-01',
     toc: [
       { label: 'Pontos-chave', anchor: '#key-takeaways' },
       { label: 'O que é otimização de prompts para equipes?', anchor: '#what-is-prompt-optimization' },
       { label: 'Como avaliamos essas ferramentas', anchor: '#evaluation-criteria' },
       { label: 'Braintrust: Colaboração centrada em avaliação', anchor: '#braintrust' },
       { label: 'DSPy: Programação automatizada de prompts', anchor: '#dspy' },
-      { label: "PromptPerfect: otimização com interface (verificar status)", anchor: '#promptperfect' },
+      { label: "PromptPerfect: otimização por interface (encerrado)", anchor: '#promptperfect' },
       { label: "Vellum: implantações, avaliações e revisões de release", anchor: '#vellum' },
       { label: 'Promptfoo: Testes CI/CD open-source', anchor: '#promptfoo' },
       { label: "Helicone: observabilidade e controle de custos", anchor: '#helicone' },
@@ -1548,10 +1604,10 @@ tests:
         isTldr: true,
         items: [
           "A otimização de prompts em equipe precisa de quatro capacidades: armazenamento versionado, testes A/B, pontuação e revisão. Nenhuma ferramenta cobre as quatro.",
-          "O status dos fornecedores mudou em 2026: a OpenAI anunciou que vai adquirir a Promptfoo (2026-03-09; continua open source; o fechamento estava sujeito às condições habituais), a Mintlify anunciou em 2026-03-03 que adquiriria a Helicone (modo de manutenção), mas a página de preços da Helicone agora diz que ela não faz mais parte da Mintlify, então confirme o status e a Vellum agora promove um produto de assistente pessoal. Fontes de terceiros relataram que o PromptPerfect seria encerrado em 2026-09-01; o site ainda carregava em 2026-11-02, e não conseguimos confirmar o encerramento com o fornecedor.",
+          "O status dos fornecedores mudou em 2026: o Promptfoo agora faz parte da OpenAI e continua open source; o Helicone foi adquirido pela Mintlify e depois pela Experiential Labs; a Vellum agora promove um assistente pessoal; o PromptPerfect foi encerrado; e o otimizador de prompts do painel da OpenAI foi desligado em 2026-11-30.",
           "A Braintrust serve a equipes orientadas a avaliação, a Promptfoo a testes de regressão em CI/CD, o DSPy automatiza a busca de prompts a partir de exemplos rotulados e a Vellum documenta revisões de release antes da implantação.",
-          "DSPy e Promptfoo são gratuitos e com licença MIT, mas exigem tempo de engenharia para configurar e não têm interface para quem não é engenheiro.",
-          "Preços publicados (verificados em 2026-11-02): Braintrust Starter grátis e Pro US$ 249/mês; Helicone Hobby grátis, Pro US$ 79/mês e Team US$ 799/mês; Promptfoo Community grátis. Não conseguimos verificar os preços da Vellum nem do PromptPerfect.",
+          "DSPy e Promptfoo são gratuitos e licenciados sob MIT, mas exigem tempo de engenharia para configurar e são feitos para engenheiros, não para pessoas sem perfil técnico.",
+          "Preços publicados em 2026-12-13: Braintrust Starter grátis e Pro US$ 249/mês; Helicone Hobby grátis, Pro US$ 79/mês e Team US$ 799/mês; PromptHub Team US$ 20 por usuário/mês; Promptfoo Community grátis. Não conseguimos verificar um preço da plataforma de desenvolvimento da Vellum.",
           "A maioria das equipes precisa de duas ferramentas: uma para avaliação (Braintrust ou Promptfoo) e outra para implantação e versionamento (por exemplo, PromptHub).",
           "O PromptQuorum (produto nosso) envia um prompt a mais de 25 modelos para comparar como ele se comporta entre provedores antes de otimizar para um só.",
         ],
@@ -1574,7 +1630,7 @@ tests:
         id: 'evaluation-criteria',
         title: 'Como avaliamos essas ferramentas',
         content: [
-          "**Comparamos seis ferramentas mais o PromptQuorum em cinco critérios: colaboração em equipe, testes A/B, suporte a avaliação, integração CI/CD e transparência de preços.** A comparação se baseia na página de preços, na documentação e no repositório públicos de cada fornecedor (verificados em 2026-11-02); o PromptQuorum não executou testes de desempenho próprios dessas ferramentas.",
+          "**Comparamos seis ferramentas mais o PromptQuorum em cinco critérios: colaboração em equipe, testes A/B, suporte à avaliação, integração com CI/CD e transparência de preços.** A comparação se baseia na página de preços, na documentação e no repositório públicos de cada fornecedor em 2026-12-13; o PromptQuorum não fez testes de desempenho próprios com essas ferramentas.",
           "O PromptQuorum é um produto nosso e aparece apenas para comparação entre modelos. Esta página não contém links de afiliado.",
         ],
         columns: ['Critério', 'Por que importa para equipes', 'Mínimo aceitável'],
@@ -1611,7 +1667,7 @@ tests:
         title: 'Braintrust: colaboração centrada em avaliação',
         content: [
           "**A Braintrust é uma plataforma de avaliação de IA que permite pontuar saídas de LLM com métricas próprias, registrar traces de produção e compartilhar resultados de experimentos — ideal para equipes que medem a qualidade de forma sistemática.** É um espaço compartilhado de experimentos e pontuação, não um construtor de prompts.",
-          "Preços ([braintrust.dev/pricing](https://www.braintrust.dev/pricing), verificados em 2026-11-02): o plano Starter é gratuito e inclui 1 GB de dados processados, 10.000 pontuações por mês, usuários ilimitados, projetos, datasets, playgrounds e experimentos ilimitados e 14 dias de retenção. O Pro custa US$ 249/mês com 5 GB, 50.000 pontuações e 30 dias de retenção. O Enterprise tem preço sob consulta e acrescenta funções RBAC personalizadas e implantação on-prem ou hospedada. A contrapartida: a equipe precisa definir suas próprias métricas de qualidade antes de a plataforma valer a pena.",
+          "Preços ([braintrust.dev/pricing](https://www.braintrust.dev/pricing), 2026-12-13): o plano Starter é gratuito e inclui 1 GB de dados processados, 10.000 pontuações por mês, usuários, projetos, datasets, playgrounds e experimentos ilimitados e 14 dias de retenção. O Pro custa US$ 249/mês com 5 GB, 50.000 pontuações e 30 dias de retenção; o uso além disso é cobrado à parte. O Enterprise tem preço sob consulta e adiciona papéis RBAC personalizados e implantação on-prem ou hospedada. A Braintrust também documenta [avaliações em CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) com sua GitHub Action. A contrapartida: a equipe precisa definir suas próprias métricas de qualidade antes de a plataforma compensar.",
         ],
         items: [
           "Experimentos: comparar prompts e modelos no mesmo dataset",
@@ -1625,20 +1681,20 @@ tests:
         title: 'DSPy: programação automatizada de prompts',
         content: [
           "**O DSPy (Stanford NLP Group, 2023) substitui prompts escritos à mão por módulos cujas instruções e exemplos são otimizados automaticamente em relação a uma métrica e a um conjunto de exemplos — ideal para equipes de engenharia à vontade com Python.** O DSPy é open source sob licença MIT e gratuito.",
-          "A versão atual é a 3.4.1 (2026-10-12) e exige Python 3.10 ou superior. Em vez de escrever um prompt à mão, você declara uma tarefa, fornece exemplos rotulados e uma métrica, e um otimizador busca instruções melhores; o repositório do DSPy cita otimizadores como o GEPA. Ele se encaixa nos fluxos de trabalho comuns do Git, sem dependência de SaaS. A contrapartida: não há interface, e a equipe precisa montar antes um dataset rotulado e uma métrica.",
+          "A versão atual é a 3.5.0 (2026-11-10) e requer Python 3.10 ou superior. Em vez de escrever um prompt à mão, você declara uma tarefa, fornece exemplos rotulados e uma métrica, e um otimizador busca instruções melhores; a documentação do DSPy descreve otimizadores como o GEPA. Ele se encaixa em fluxos Git comuns, sem dependência de SaaS. A contrapartida: não há interface, e a equipe precisa montar antes um dataset rotulado e uma métrica.",
           "Ideal para equipes de pesquisa e ML com um dataset rotulado que querem otimização de prompts reproduzível e versionada.",
         ],
       },
       promptperfect: {
         id: 'promptperfect',
-        title: "PromptPerfect: otimização com interface (verificar status)",
+        title: "PromptPerfect: otimização por interface (encerrado)",
         content: [
-          "**O PromptPerfect é um otimizador de prompts da Jina AI com interface visual: você cola um prompt, escolhe um modelo de destino e recebe uma variante otimizada sem escrever código.** Era voltado a usuários não técnicos de conteúdo, marketing e produto.",
-          "Aviso de status: a Elastic concluiu a aquisição da Jina AI em 2025-10-09, e fontes de terceiros relatam que o PromptPerfect deveria ser encerrado depois de 2026-09-01. Não conseguimos confirmar isso em um comunicado do fornecedor, e [promptperfect.jina.ai](https://promptperfect.jina.ai) ainda carregava em 2026-11-02; verifique o status do serviço e as opções de exportação antes de adotá-lo. Não conseguimos verificar os preços atuais dos planos, por isso não os listamos.",
+          "**O PromptPerfect era um otimizador de prompts da Jina AI com interface visual: você colava um prompt, escolhia um modelo de destino e recebia uma variante otimizada sem escrever código.** Era voltado a pessoas sem perfil técnico em equipes de conteúdo, marketing e produto.",
+          "Status: o PromptPerfect foi encerrado. A Elastic concluiu a aquisição da Jina AI em 2025-10-09, e o aviso em [promptperfect.jina.ai](https://promptperfect.jina.ai) diz que o PromptPerfect não estará mais disponível após 1º de setembro de 2026. Não planeje fluxos novos com ele. Como editor hospedado com melhoria de prompts, compare o [PromptHub](https://www.prompthub.us/pricing).",
         ],
         items: [
-          "Interface sem código: cole um prompt, escolha um modelo e receba uma variante otimizada",
-          "Confirme o status do fornecedor antes de escolhê-lo para um novo fluxo de trabalho",
+          "Oferecia interface sem código: colar um prompt, escolher o modelo e receber uma variante otimizada",
+          "Indisponível após 2026-09-01: escolha outra ferramenta para fluxos novos",
         ],
       },
       vellum: {
@@ -1646,7 +1702,7 @@ tests:
         title: "Vellum: implantações, avaliações e revisões de release",
         content: [
           "**A Vellum é uma plataforma de desenvolvimento com LLM cuja documentação cobre implantações de prompts e workflows, avaliações e revisões de release — relevante para equipes que querem uma etapa de revisão antes de um prompt chegar à produção.** Suas Deployment Release Reviews permitem que membros da equipe revisem, aprovem ou peçam alterações em uma implantação de Prompt ou Workflow antes de ela ser promovida a um ambiente crítico.",
-          "Aviso de status: em 2026-11-02 a página inicial [vellum.ai](https://www.vellum.ai) promove um assistente pessoal de IA, e o aviso da Vellum informa que sua Personal Assistant Platform hospedada estava prevista para ser encerrada em 2026-11-02. O aviso trata apenas do produto de assistente; [docs.vellum.ai](https://docs.vellum.ai) continua documentando Prompts, Workflows, Evaluations e Deployments. A página de preços agora lista só planos do assistente (US$ 30, US$ 100 e US$ 200 por mês), então não conseguimos verificar o preço da plataforma de desenvolvimento nem um recurso de A/B com divisão de tráfego, que versões anteriores desta página descreviam. Confirme ambos com a Vellum antes de comprar.",
+          "Aviso de status: a página inicial de [vellum.ai](https://www.vellum.ai) promove um assistente pessoal de IA, e o aviso de encerramento da Vellum diz que os assistentes hospedados na nuvem dela são desligados a partir de 2026-11-07, com exportações disponíveis para download até 2026-12-13. O aviso vale só para o produto de assistente; [docs.vellum.ai](https://docs.vellum.ai) continua documentando Prompts, Workflows, Evaluations e Deployments. A página de preços lista apenas planos do assistente (US$ 30, US$ 100 e US$ 200 por mês), então não conseguimos verificar o preço da plataforma de desenvolvimento nem um recurso A/B com divisão de tráfego. Confirme os dois com a Vellum antes de comprar.",
           "Ideal para equipes que já usam a Vellum e querem aprovação no estilo PR antes da implantação.",
         ],
       },
@@ -1655,13 +1711,13 @@ tests:
         title: 'Promptfoo: testes CI/CD open-source',
         content: [
           "**O Promptfoo é uma ferramenta CLI open source que executa suítes de testes de prompts automatizadas contra vários modelos — as equipes a integram a pipelines CI/CD para detectar regressões antes da implantação.** Você define casos de teste declarativos, faz commit no Git e os executa a cada pull request.",
-          "A edição Community é gratuita e com licença MIT (GitHub, verificado em 2026-11-02; versão mais recente 0.125.1, de 2026-10-25). As avaliações rodam localmente e falam direto com o provedor do modelo, e o projeto documenta uma GitHub Action para CI. Ele suporta provedores como OpenAI, Anthropic, Google e modelos open source. Status: a OpenAI anunciou em 2026-03-09 que vai adquirir o Promptfoo e que o projeto continuará open source. Os planos Enterprise (SSO, colaboração em equipe, monitoramento contínuo) têm preço sob consulta. A contrapartida: a CLI open source não tem interface compartilhada para quem não é engenheiro.",
+          "A edição Community é gratuita e licenciada sob MIT; a versão mais recente é a 0.127.0 (2026-12-02). As avaliações rodam localmente e falam direto com o provedor do modelo, e o projeto documenta uma GitHub Action para CI. Ele suporta provedores como OpenAI, Anthropic, Google e modelos open source. Status: o Promptfoo agora faz parte da OpenAI (anúncio em 2026-03-09) e continua open source. Os planos Enterprise (SSO, colaboração em equipe, monitoramento contínuo) têm preço sob consulta. A contrapartida: os resultados podem ser compartilhados com `promptfoo share`, mas colaboração em equipe e controles de acesso são recursos Enterprise.",
         ],
         codeBlock: `prompts:
   - "Summarize this in 3 bullet points: {{text}}"
 providers:
-  - openai:gpt-4-turbo
-  - anthropic:claude-opus-4.1
+  - openai:gpt-6.2-sol
+  - anthropic:messages:claude-sonnet-5-5
 tests:
   - vars:
       text: "Long document text here"
@@ -1676,9 +1732,9 @@ tests:
         id: 'helicone',
         title: "Helicone: observabilidade e controle de custos",
         content: [
-          "**A Helicone é uma plataforma de observabilidade de LLM que registra chamadas de API e acompanha custo e latência por requisição — ideal para equipes que precisam de visibilidade de custos, com a ressalva de que agora está em modo de manutenção.** Funciona como proxy entre seu app e a API do LLM.",
-          "Status: a Mintlify anunciou em 2026-03-03 a aquisição da Helicone, que continuaria em modo de manutenção (atualizações de segurança, correções de bugs e novos modelos) enquanto os clientes são ajudados a migrar; a página de preços da Helicone agora exibe o aviso \"Helicone is no longer part of Mintlify. Details to come soon.\" A documentação da Helicone informa que o recurso Experiments foi descontinuado e seria removido em 2025-09-01, por isso esta página não lista mais a Helicone para testes A/B.",
-          "Preços ([helicone.ai/pricing](https://www.helicone.ai/pricing), verificados em 2026-11-02): o Hobby é gratuito (10.000 requisições, 1 seat, 7 dias de retenção); o Pro custa US$ 79/mês com seats ilimitados; o Team, US$ 799/mês; o Enterprise, sob consulta. A integração é a troca de uma linha na URL base.",
+          "**O Helicone é uma plataforma de observabilidade de LLM que registra chamadas de API e acompanha custo e latência por requisição — indicado para equipes que precisam ver os custos, com a ressalva de que mudou de dono duas vezes em 2026.** Ele funciona como proxy entre seu app e a API do LLM.",
+          "Status: a Mintlify anunciou em 2026-03-03 a aquisição do Helicone, que seguiria em modo de manutenção. Em dezembro de 2026, a [Experiential Labs anunciou que adquiriu o Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone): a empresa afirma que continua mantendo a plataforma para os clientes atuais e que vai migrá-la para sua própria infraestrutura nos meses seguintes, sem mudança em URL base, chaves, SDKs ou cabeçalhos. A documentação do Helicone informa que o recurso Experiments foi descontinuado e seria removido em 2025-09-01, por isso esta página não lista o Helicone para testes A/B.",
+          "Preços ([helicone.ai/pricing](https://www.helicone.ai/pricing), 2026-12-13): o Hobby é gratuito (10.000 requisições, 1 assento, 7 dias de retenção); o Pro custa US$ 79/mês com assentos ilimitados; o Team, US$ 799/mês; o Enterprise é sob consulta. Os planos pagos têm cobrança por uso. A integração é a troca de uma linha: a URL base.",
         ],
       },
       promptquorum: {
@@ -1703,7 +1759,7 @@ tests:
             "Ferramenta": "[Braintrust](https://braintrust.dev)",
             "A/B Testing": "✅ Experimentos",
             "Colaboração": "✅ Usuários ilimitados",
-            "CI/CD": "Não verificado",
+            "CI/CD": "✅ GitHub Action",
             "Preços": "Grátis / US$ 249/mês",
             "Ideal para": "Equipes orientadas a avaliação",
           },
@@ -1717,11 +1773,11 @@ tests:
           },
           {
             "Ferramenta": "[PromptPerfect](https://promptperfect.jina.ai)",
-            "A/B Testing": "Não verificado",
-            "Colaboração": "Não verificado",
-            "CI/CD": "Não verificado",
-            "Preços": "Não verificado",
-            "Ideal para": "Status incerto: verificar antes",
+            "A/B Testing": "✗ Encerrado",
+            "Colaboração": "✗ Encerrado",
+            "CI/CD": "✗ Encerrado",
+            "Preços": "✗ Encerrado",
+            "Ideal para": "Encerrado desde 2026-09-01",
           },
           {
             "Ferramenta": "[Vellum](https://docs.vellum.ai)",
@@ -1745,7 +1801,7 @@ tests:
             "Colaboração": "✓ Seats ilimitados (Pro)",
             "CI/CD": "Não verificado",
             "Preços": "Grátis; US$ 79 ou 799/mês",
-            "Ideal para": "Custos (modo de manutenção)",
+            "Ideal para": "Visibilidade de custos (novo dono)",
           },
           {
             "Ferramenta": "[PromptQuorum](https://www.promptquorum.com)",
@@ -1761,7 +1817,7 @@ tests:
         id: 'which-tool',
         title: 'Qual ferramenta para qual equipe?',
         content: [
-          "**Combine a ferramenta com o gargalo da equipe: qualidade de avaliação → Braintrust; otimização automatizada → DSPy; prevenção de regressões em CI/CD → Promptfoo; etapas de revisão antes da implantação → Vellum (confirme o status antes); monitoramento de custos → Helicone (modo de manutenção); comparação entre modelos → PromptQuorum.**",
+          "**Combine a ferramenta com o gargalo da equipe: qualidade da avaliação → Braintrust; otimização automatizada → DSPy; prevenção de regressões em CI/CD → Promptfoo; revisão antes da implantação → Vellum (confirme o status antes); controle de custos → Helicone (novo dono em 2026); comparação entre modelos → PromptQuorum.**",
         ],
         numberedItems: [
           {
@@ -1773,8 +1829,8 @@ tests:
             "whyItMatters": "Revisões de release antes de ir à produção e interface para revisão de PM; confirme antes o status e o preço da plataforma de desenvolvimento.",
           },
           {
-            "title": "Equipes de conteúdo/marketing → PromptPerfect",
-            "whyItMatters": "Interface sem código para prompts otimizados; confirme que o serviço continua disponível antes de depender dele.",
+            "title": "Equipes de conteúdo/marketing → PromptHub",
+            "whyItMatters": "Editor de prompts hospedado com melhoria de prompts e plano gratuito só com prompts públicos; o PromptPerfect foi encerrado.",
           },
           {
             "title": "Equipes de DevOps/plataforma → Promptfoo",
@@ -1782,7 +1838,7 @@ tests:
           },
           {
             "title": "Startups que monitoram gastos → Helicone",
-            "whyItMatters": "Plano Hobby gratuito (10.000 requisições) com visibilidade de custo por requisição; o produto está em modo de manutenção.",
+            "whyItMatters": "Plano Hobby gratuito (10.000 requisições) com custo visível por requisição; agora pertence à Experiential Labs.",
           },
           {
             "title": "Todas as equipes (primeiro passo) → PromptQuorum",
@@ -1847,11 +1903,11 @@ tests:
           },
           {
             "q": "Vale a pena aprender DSPy em uma equipe de 3 pessoas?",
-            "a": "Sim, se ao menos uma pessoa for confortável com Python. O DSPy automatiza a tentativa e erro de escrever prompts usando um dataset rotulado e uma métrica. Para equipes não técnicas, o PromptPerfect oferecia melhoria automatizada parecida sem código, mas verifique antes o status do serviço (veja acima).",
+            "a": "Sim, se pelo menos uma pessoa souber Python. O DSPy automatiza a tentativa e erro de escrever prompts a partir de um dataset rotulado e de uma métrica. Para equipes sem perfil técnico, um editor hospedado como o PromptHub oferece melhoria de prompts sem código; o PromptPerfect foi encerrado.",
           },
           {
             "q": "Quanto custa um stack de otimização de prompts para uma equipe de 5 pessoas?",
-            "a": "Pelos preços-base publicados (antes das cobranças por uso), cerca de US$ 0–330 por mês: DSPy e Promptfoo Community são gratuitos, o Braintrust Pro custa US$ 249/mês e o Helicone Pro, US$ 79/mês. Não conseguimos verificar os preços da Vellum nem do PromptPerfect. O custo cresce com volume de dados, pontuações e seats.",
+            "a": "Pelos preços-base publicados em 2026-12-13 (antes de cobranças por uso), cerca de US$ 0 a US$ 430 por mês. DSPy e Promptfoo Community são gratuitos. Braintrust Pro (US$ 249/mês) e Helicone Pro (US$ 79/mês) são valores fixos com usuários ilimitados. O PromptHub Team é cobrado por usuário: US$ 20 por usuário/mês no pagamento mensal, ou seja, US$ 100 para 5 pessoas. Não conseguimos verificar um preço da plataforma de desenvolvimento da Vellum.",
           },
           {
             "q": "Como medir se um prompt é de fato melhor?",
@@ -1859,11 +1915,11 @@ tests:
           },
           {
             "q": "O Promptfoo pode substituir a Braintrust?",
-            "a": "O Promptfoo (open source, CLI) cuida bem da execução de suítes de testes e da integração CI/CD. A Braintrust acrescenta interface compartilhada, logging de produção e dashboards de equipe. A maioria das equipes de engenharia começa com o Promptfoo (grátis) e migra para a Braintrust quando precisa de visibilidade dos resultados de avaliação para toda a equipe.",
+            "a": "O Promptfoo (open source, CLI) cuida bem da execução de suítes de testes e da integração CI/CD. A Braintrust acrescenta interface compartilhada, logging de produção e dashboards de equipe. Uma equipe pode começar com o Promptfoo (grátis) e adicionar a Braintrust quando precisar de visibilidade dos resultados de avaliação para toda a equipe.",
           },
           {
             "q": "O Helicone funciona com todos os provedores de LLM?",
-            "a": "O Helicone funciona como proxy, e a integração é a troca da URL base no cliente da API; consulte a documentação para a lista atual de provedores. Observe que a Mintlify anunciou em 2026-03-03 que adquiriria o Helicone e o manteria em modo de manutenção; a página de preços do Helicone agora diz que ele não faz mais parte da Mintlify, então confirme o status.",
+            "a": "O Helicone funciona como proxy, e a integração é a troca da URL base no cliente da API; consulte a documentação para a lista atual de provedores. Observe as mudanças de dono: a Mintlify anunciou a aquisição em 2026-03-03, e a [Experiential Labs anunciou em dezembro de 2026](https://www.experientiallabs.ai/blog/observability-and-helicone) que adquiriu o Helicone e mantém os endpoints e chaves existentes funcionando.",
           },
           {
             "q": "Quando uma equipe deve usar a Vellum em vez do Promptfoo?",
@@ -1871,11 +1927,27 @@ tests:
           },
           {
             "q": "Quais destas ferramentas mudaram de dono ou de status em 2026?",
-            "a": "A OpenAI anunciou em 2026-03-09 que vai adquirir o Promptfoo, que continuará open source; o fechamento estava sujeito às condições habituais. A Mintlify anunciou em 2026-03-03 que adquiriria a Helicone e a manteria em modo de manutenção, mas a página de preços da Helicone agora diz que ela não faz mais parte da Mintlify. Fontes de terceiros relatam que o PromptPerfect, da Jina AI (adquirida pela Elastic em outubro de 2025), deveria ser encerrado depois de 2026-09-01; não conseguimos confirmar com o fornecedor. O aviso da Vellum informa que sua Personal Assistant Platform hospedada estava prevista para ser encerrada em 2026-11-02, e agora promove um produto de assistente, enquanto a documentação ainda cobre a plataforma de desenvolvimento.",
+            "a": "O Promptfoo agora faz parte da OpenAI (anúncio em 2026-03-09) e continua open source. O Helicone passou para a Mintlify (anúncio em 2026-03-03) e depois para a Experiential Labs (anúncio em dezembro de 2026). O PromptPerfect, da Jina AI (adquirida pela Elastic em outubro de 2025), não está disponível após 2026-09-01, segundo o próprio site. A Vellum agora promove um assistente, enquanto a documentação ainda cobre a plataforma de desenvolvimento.",
           },
           {
             "q": "Quais ferramentas servem para otimizar prompts em produção?",
-            "a": "Para medir a qualidade em produção, a Braintrust registra traces de produção e os pontua. A Helicone registra requisições, custo e latência, mas está em modo de manutenção. A Vellum documenta avaliações online para prompts implantados, mas confirme antes o status. O Promptfoo cobre testes de regressão pré-implantação no CI.",
+            "a": "Para medir a qualidade em produção, o Braintrust registra traces de produção e os pontua. O Helicone registra requisições, custo e latência e agora é mantido pela Experiential Labs. A Vellum documenta avaliações online para prompts implantados, mas confirme o status antes. O Promptfoo cobre testes de regressão em CI antes da implantação.",
+          },
+          {
+            "q": "Ainda existe um otimizador de prompts gratuito da OpenAI?",
+            "a": "No painel, não: a OpenAI informa que o [otimizador de prompts do painel](https://developers.openai.com/api/docs/guides/prompt-optimizer) foi desligado em 2026-11-30, junto com a retirada do OpenAI Evals, e orienta manter os prompts no código e testá-los com o Promptfoo. Para melhorar um prompt avulso em um editor hospedado, o plano gratuito do PromptHub lista 10 melhorias de prompt por mês.",
+          },
+          {
+            "q": "Que outras plataformas comerciais oferecem ferramentas de otimização de prompts?",
+            "a": "Mais três opções, descritas a partir das páginas dos fornecedores: o [PromptLayer](https://www.promptlayer.com) lista histórico de versões, testes A/B e avaliações; o [LangSmith](https://www.langchain.com/langsmith/evaluation) lista avaliações offline e online e um playground que compara versões de prompt e provedores de modelos; o [Arize Phoenix](https://github.com/Arize-ai/phoenix) oferece datasets e experimentos sob a Elastic License 2.0 (código disponível), e o Arize AX é o produto gerenciado. O PromptQuorum não as testou.",
+          },
+          {
+            "q": "Em quais ferramentas de prompt as equipes de IA confiam, segundo avaliações?",
+            "a": "O PromptQuorum não coletou nem pontuou avaliações de usuários, então esta página não traz um ranking de confiança. Sites como o [SourceForge](https://sourceforge.net/software/prompt-engineering/) publicam notas; veja quantas avaliações sustentam cada uma e de quando são. Some sinais que você mesmo verifica: licença, versão mais recente (DSPy 3.5.0 em 2026-11-10, Promptfoo 0.127.0 em 2026-12-02) e mudança de dono em 2026.",
+          },
+          {
+            "q": "O que perguntar em uma prova de conceito entre DSPy e Vellum?",
+            "a": "Cinco perguntas: vocês têm exemplos rotulados e uma métrica, que o DSPy exige? Quem edita os prompts: engenheiros Python ou pessoas sem perfil técnico? A plataforma de desenvolvimento da Vellum ainda é vendida a novos clientes, e por quanto? Dá para exportar prompts e dados de avaliação ao sair? As duas pontuam o mesmo conjunto de testes, para os resultados serem comparáveis?",
           },
         ],
       },
@@ -1913,24 +1985,29 @@ tests:
         id: 'sources',
         title: 'Fontes',
         content: [
-          "Última verificação de fatos: 2026-11-02 — preços, licenças e status dos fornecedores conferidos nas páginas oficiais abaixo.",
+          "Preços, licenças e status dos fornecedores nesta página referem-se a 2026-12-13 e se baseiam nas páginas oficiais abaixo.",
         ],
         items: [
           "[Khattab et al., 2023. \"DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.\" arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — artigo fundamental do DSPy; base das afirmações sobre otimização automática de prompts.",
           "[Zheng et al., 2023. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS 2023](https://arxiv.org/abs/2306.05685) — documenta vieses de modelos juiz, incluindo autopreferência; base da entrada em Erros comuns.",
-          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — licença MIT, versão 3.4.1, referência ao otimizador GEPA.",
+          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — licença MIT, versão 3.5.0.",
           "[Braintrust pricing](https://www.braintrust.dev/pricing) — planos Starter, Pro e Enterprise, limites e preços.",
-          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — licença MIT, versão 0.125.1, afirmações sobre CI/CD e execução local.",
+          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — licença MIT, versão 0.127.0, informações sobre CI/CD e execução local.",
           "[Promptfoo pricing](https://www.promptfoo.dev/pricing/) — planos Community e Enterprise.",
           "[Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — anúncio de aquisição de 2026-03-09; compromisso open source.",
           "[Vellum Deployment Release Reviews](https://docs.vellum.ai/product/deployments/release-reviews) — descrição do recurso de revisões de release.",
-          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — data e abrangência do encerramento.",
+          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — datas e escopo do encerramento.",
           "[Vellum pricing](https://www.vellum.ai/pricing) — planos atuais (apenas o produto de assistente).",
           "[Mintlify acquires Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — aquisição de 2026-03-03; modo de manutenção.",
-          "[Helicone pricing](https://www.helicone.ai/pricing) — planos, limites e aviso sobre a relação com a Mintlify.",
+          "[Helicone pricing](https://www.helicone.ai/pricing) — planos, limites e aviso sobre o proprietário.",
           "[Helicone Experiments documentation](https://docs.helicone.ai/features/experiments) — aviso de descontinuação, remoção prevista para 2025-09-01.",
           "[Elastic completes acquisition of Jina AI](https://ir.elastic.co/News--Events/news/news-details/2025/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search/default.aspx) — data de aquisição da dona do PromptPerfect.",
-          "[PromptPerfect](https://promptperfect.jina.ai) — site acessível em 2026-11-02; o encerramento relatado para 2026-09-01 vem apenas de fontes de terceiros.",
+          "[PromptPerfect](https://promptperfect.jina.ai) — aviso do próprio site: indisponível após 2026-09-01.",
+          "[Experiential Labs: Acquiring Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone) — aquisição e plano de migração, dezembro de 2026.",
+          "[OpenAI prompt optimizer guide](https://developers.openai.com/api/docs/guides/prompt-optimizer) — desligamento do otimizador do painel em 2026-11-30.",
+          "[Braintrust: Run in CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) — GitHub Action para avaliações.",
+          "[PromptHub pricing](https://www.prompthub.us/pricing) — planos Free, Pro e Team.",
+          "[PromptLayer](https://www.promptlayer.com), [LangSmith evaluation](https://www.langchain.com/langsmith/evaluation), [Arize Phoenix](https://github.com/Arize-ai/phoenix) — recursos citados nas perguntas frequentes.",
         ],
       },
     },
@@ -1943,12 +2020,8 @@ tests:
       url: 'https://www.promptquorum.com/pt/prompt-engineering/best-prompt-optimization-tools-for-teams',
       inLanguage: 'pt-BR',
       datePublished: '2026-04-10',
-      dateModified: '2026-11-06',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        url: 'https://www.promptquorum.com/about',
-      },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -1984,10 +2057,10 @@ tests:
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Braintrust', description: 'Plataforma de avaliação com dashboards compartilhados, scoring personalizado e logging em produção para equipes de engenharia.' },
         { '@type': 'ListItem', position: 2, name: 'DSPy', description: 'Framework open-source de programação automatizada de prompts; substitui a escrita manual de prompts por módulos aprendíveis.' },
-        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Otimizador de prompts da Jina AI com interface sem código; verifique o status do fornecedor antes de adotá-lo." },
+        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Otimizador de prompts da Jina AI com interface sem código; encerrado, indisponível após 2026-09-01." },
         { '@type': 'ListItem', position: 4, name: 'Vellum', description: "Plataforma de desenvolvimento com LLM com implantações, avaliações e revisões de release; confirme o status e os preços atuais." },
         { '@type': 'ListItem', position: 5, name: 'Promptfoo', description: 'Ferramenta CLI open-source para testes de regressão de prompts em CI/CD.' },
-        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "Proxy de observabilidade de LLM com acompanhamento de custo e latência; em modo de manutenção após o anúncio de aquisição pela Mintlify; confirme o status atual." },
+        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "Proxy de observabilidade de LLM com acompanhamento de custo e latência; adquirido pela Experiential Labs, anúncio em dezembro de 2026." },
         { '@type': 'ListItem', position: 7, name: 'PromptQuorum', description: 'Plataforma de despacho multi-modelo; compara o mesmo prompt em 25+ modelos simultaneamente antes de escolher uma estratégia de otimização.' },
       ],
     },
@@ -2007,21 +2080,21 @@ tests:
     twitterTitle: "Outils d'optimisation de prompts pour équipes 2026 : 6 comparés",
     twitterDescription: "La plupart des équipes n'ont besoin que de deux outils : un pour l'évaluation, un pour le déploiement. Tarifs et statuts vérifiés sur les pages officielles.",
     publishDate: '2026-04-10',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '10 min de lecture',
     educationalLevel: 'Intermediate',
     audience: 'Responsables d\'ingénierie et ingénieurs de prompts construisant des workflows LLM multi-personnels',
     primaryTerm: "Outils d'optimisation de prompts pour les équipes",
     aboutTopics: ['Optimisation de prompts', 'Collaboration d\'équipe', 'Évaluation LLM'],
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-02',
+    next_refresh_due: '2027-01-01',
     toc: [
       { label: 'Points clés', anchor: '#key-takeaways' },
       { label: "Qu'est-ce que l'optimisation de prompts pour les équipes ?", anchor: '#what-is-prompt-optimization' },
       { label: 'Comment nous avons évalué ces outils', anchor: '#evaluation-criteria' },
       { label: 'Braintrust : collaboration centrée sur l\'évaluation', anchor: '#braintrust' },
       { label: 'DSPy : programmation de prompts automatisée', anchor: '#dspy' },
-      { label: "PromptPerfect : optimisation par interface (vérifier le statut)", anchor: '#promptperfect' },
+      { label: "PromptPerfect : optimisation par interface (fermé)", anchor: '#promptperfect' },
       { label: "Vellum : déploiements, évaluations et revues de release", anchor: '#vellum' },
       { label: 'Promptfoo : test CI/CD open-source', anchor: '#promptfoo' },
       { label: "Helicone : observabilité et suivi des coûts", anchor: '#helicone' },
@@ -2040,10 +2113,10 @@ tests:
         isTldr: true,
         items: [
           "L'optimisation de prompts en équipe repose sur quatre capacités : stockage versionné, tests A/B, notation et relecture. Aucun outil ne couvre les quatre.",
-          "Le statut des éditeurs a changé en 2026 : OpenAI a annoncé son intention de racheter Promptfoo (2026-03-09 ; le projet reste open source ; la transaction restait soumise aux conditions de clôture usuelles), Mintlify a annoncé le 2026-03-03 son intention de racheter Helicone (mode maintenance), mais la page tarifs de Helicone indique désormais qu\'il ne fait plus partie de Mintlify, vérifiez donc son statut et Vellum met désormais en avant un produit d'assistant personnel. PromptPerfect devait fermer le 2026-09-01 selon des sources tierces ; son site se chargeait encore le 2026-11-02, et nous n'avons pas pu confirmer la fermeture auprès de l'éditeur.",
+          "Le statut des éditeurs a changé en 2026 : Promptfoo fait désormais partie d'OpenAI et reste open source ; Helicone a été racheté par Mintlify puis par Experiential Labs ; Vellum met désormais en avant un assistant personnel ; PromptPerfect est fermé ; et l'optimiseur de prompts du tableau de bord OpenAI a été arrêté le 2026-11-30.",
           "Braintrust convient aux équipes orientées évaluation, Promptfoo aux tests de non-régression en CI/CD, DSPy automatise la recherche de prompts à partir d'exemples étiquetés et Vellum documente des revues de release avant déploiement.",
-          "DSPy et Promptfoo sont gratuits et sous licence MIT, mais demandent du temps d'ingénierie à la mise en place et n'ont pas d'interface pour les non-ingénieurs.",
-          "Tarifs publiés (vérifiés le 2026-11-02) : Braintrust Starter gratuit et Pro 249 $/mois ; Helicone Hobby gratuit, Pro 79 $/mois et Team 799 $/mois ; Promptfoo Community gratuit. Nous n'avons pas pu vérifier les tarifs de Vellum ni de PromptPerfect.",
+          "DSPy et Promptfoo sont gratuits et sous licence MIT, mais leur mise en place demande du temps d'ingénierie et ils s'adressent aux développeurs plutôt qu'aux profils non techniques.",
+          "Prix publiés au 2026-12-13 : Braintrust Starter gratuit et Pro 249 USD/mois ; Helicone Hobby gratuit, Pro 79 USD/mois et Team 799 USD/mois ; PromptHub Team 20 USD par utilisateur/mois ; Promptfoo Community gratuit. Nous n'avons pas pu vérifier de prix pour la plateforme de développement de Vellum.",
           "La plupart des équipes ont besoin de deux outils : un pour l'évaluation (Braintrust ou Promptfoo) et un pour le déploiement et le versionnage (par exemple PromptHub).",
           "PromptQuorum (notre propre produit) envoie un prompt à plus de 25 modèles pour comparer son comportement d'un fournisseur à l'autre avant d'optimiser pour un seul.",
         ],
@@ -2072,7 +2145,7 @@ tests:
         id: 'evaluation-criteria',
         title: "Comment nous avons évalué ces outils",
         content: [
-          "**Nous avons comparé six outils plus PromptQuorum selon cinq critères : collaboration d'équipe, tests A/B, prise en charge de l'évaluation, intégration CI/CD et transparence tarifaire.** La comparaison s'appuie sur la page de tarifs, la documentation et le dépôt publics de chaque éditeur (vérifiés le 2026-11-02) ; PromptQuorum n'a pas mené de tests de performance propres sur ces outils.",
+          "**Nous avons comparé six outils plus PromptQuorum selon cinq critères : collaboration d'équipe, tests A/B, évaluation, intégration CI/CD et transparence des prix.** La comparaison repose sur les pages de tarifs, la documentation et les dépôts publics de chaque éditeur au 2026-12-13 ; PromptQuorum n'a pas mené de tests de performance propres sur ces outils.",
           "PromptQuorum est notre propre produit et figure ici uniquement pour la comparaison entre modèles. Cette page ne contient aucun lien d'affiliation.",
         ],
         columns: ['Critère', 'Pourquoi c\'est important', 'Minimum requis'],
@@ -2109,7 +2182,7 @@ tests:
         title: 'Braintrust : collaboration centrée sur l\'évaluation',
         content: [
           "**Braintrust est une plateforme d'évaluation d'IA qui permet aux équipes de noter les sorties de LLM selon des métriques personnalisées, de journaliser les traces de production et de partager les résultats d'expériences — idéale pour les équipes qui mesurent la qualité de façon systématique.** C'est un espace partagé d'expériences et de notation, pas un constructeur de prompts.",
-          "Tarifs ([braintrust.dev/pricing](https://www.braintrust.dev/pricing), vérifiés le 2026-11-02) : le plan Starter est gratuit et comprend 1 Go de données traitées, 10 000 scores par mois, utilisateurs illimités, projets, datasets, playgrounds et expériences illimités, et 14 jours de rétention. Pro coûte 249 $/mois avec 5 Go, 50 000 scores et 30 jours de rétention. Enterprise est sur devis et ajoute des rôles RBAC personnalisés et le déploiement on-prem ou hébergé. Contrepartie : l'équipe doit définir ses propres métriques de qualité avant que la plateforme ne soit rentable.",
+          "Tarifs ([braintrust.dev/pricing](https://www.braintrust.dev/pricing), 2026-12-13) : l'offre Starter est gratuite et comprend 1 Go de données traitées, 10 000 scores par mois, un nombre illimité d'utilisateurs, de projets, de jeux de données, de playgrounds et d'expériences, ainsi que 14 jours de rétention. Pro coûte 249 USD/mois avec 5 Go, 50 000 scores et 30 jours de rétention ; l'usage au-delà est facturé en plus. Enterprise est sur devis et ajoute des rôles RBAC personnalisés et un déploiement sur site ou hébergé. Braintrust documente aussi les [évaluations en CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) avec sa GitHub Action. Contrepartie : l'équipe doit définir ses propres métriques de qualité avant que la plateforme soit rentable.",
         ],
         items: [
           "Expériences : comparer prompts et modèles sur le même dataset",
@@ -2123,20 +2196,20 @@ tests:
         title: 'DSPy : programmation de prompts automatisée',
         content: [
           "**DSPy (Stanford NLP Group, 2023) remplace les prompts écrits à la main par des modules dont les instructions et exemples sont optimisés automatiquement par rapport à une métrique et à un jeu d'exemples — idéal pour les équipes d'ingénierie à l'aise avec Python.** DSPy est open source sous licence MIT et gratuit.",
-          "La version actuelle est la 3.4.1 (2026-10-12) et requiert Python 3.10 ou supérieur. Au lieu d'écrire un prompt à la main, vous déclarez une tâche, fournissez des exemples étiquetés et une métrique, et un optimiseur cherche de meilleures instructions ; le dépôt DSPy cite des optimiseurs comme GEPA. Il s'intègre aux workflows Git habituels, sans dépendance SaaS. Contrepartie : pas d'interface, et l'équipe doit d'abord constituer un dataset étiqueté et une métrique.",
+          "La version actuelle est la 3.5.0 (2026-11-10) et requiert Python 3.10 ou plus. Au lieu d'écrire un prompt à la main, vous déclarez une tâche, fournissez des exemples annotés et une métrique, et un optimiseur cherche de meilleures instructions ; la documentation de DSPy décrit des optimiseurs comme GEPA. L'outil s'intègre aux workflows Git classiques, sans dépendance SaaS. Contrepartie : pas d'interface, et l'équipe doit d'abord constituer un jeu de données annoté et une métrique.",
           "Idéal pour les équipes de recherche et de ML disposant d'un dataset étiqueté et souhaitant une optimisation de prompts reproductible et versionnée.",
         ],
       },
       promptperfect: {
         id: 'promptperfect',
-        title: "PromptPerfect : optimisation par interface (vérifier le statut)",
+        title: "PromptPerfect : optimisation par interface (fermé)",
         content: [
-          "**PromptPerfect est un optimiseur de prompts de Jina AI doté d'une interface visuelle : vous collez un prompt, choisissez un modèle cible et recevez une variante optimisée sans écrire de code.** Il visait les profils non techniques des équipes contenu, marketing et produit.",
-          "Avertissement de statut : Elastic a finalisé le rachat de Jina AI le 2025-10-09, et des sources tierces indiquent que PromptPerfect devait fermer après le 2026-09-01. Nous n'avons pas pu le confirmer par une déclaration de l'éditeur, et [promptperfect.jina.ai](https://promptperfect.jina.ai) se chargeait encore le 2026-11-02 : vérifiez l'état du service et les options d'export avant de l'adopter. Nous n'avons pas pu vérifier ses tarifs actuels, donc nous n'en indiquons aucun.",
+          "**PromptPerfect était un optimiseur de prompts de Jina AI avec une interface visuelle : vous colliez un prompt, choisissiez un modèle cible et receviez une variante optimisée sans écrire de code.** Il visait les profils non techniques du contenu, du marketing et du produit.",
+          "Statut : PromptPerfect est fermé. Elastic a finalisé le rachat de Jina AI le 2025-10-09, et l'avis affiché sur [promptperfect.jina.ai](https://promptperfect.jina.ai) indique que PromptPerfect n'est plus disponible après le 1er septembre 2026. N'y bâtissez pas de nouveaux processus. Comme éditeur hébergé avec amélioration de prompts, comparez [PromptHub](https://www.prompthub.us/pricing).",
         ],
         items: [
-          "Interface sans code : collez un prompt, choisissez un modèle, recevez une variante optimisée",
-          "Confirmez le statut de l'éditeur avant de le retenir pour un nouveau workflow",
+          "Proposait une interface sans code : coller un prompt, choisir un modèle, recevoir une variante optimisée",
+          "Indisponible après le 2026-09-01 : choisissez un autre outil pour les nouveaux processus",
         ],
       },
       vellum: {
@@ -2144,7 +2217,7 @@ tests:
         title: "Vellum : déploiements, évaluations et revues de release",
         content: [
           "**Vellum est une plateforme de développement LLM dont la documentation couvre les déploiements de prompts et de workflows, les évaluations et les revues de release — utile aux équipes qui veulent une étape de validation avant qu'un prompt n'arrive en production.** Ses Deployment Release Reviews permettent aux membres de l'équipe de relire, approuver ou demander des modifications sur un déploiement de Prompt ou de Workflow avant sa promotion vers un environnement critique.",
-          "Avertissement de statut : le 2026-11-02, la page d'accueil de [vellum.ai](https://www.vellum.ai) met en avant un assistant personnel d'IA, et l\'avis de Vellum indique que sa Personal Assistant Platform hébergée devait fermer le 2026-11-02. Cet avis ne concerne que le produit d'assistant ; [docs.vellum.ai](https://docs.vellum.ai) documente toujours Prompts, Workflows, Evaluations et Deployments. La page de tarifs ne liste plus que des offres d'assistant (30, 100 et 200 $ par mois) ; nous n'avons donc pu vérifier ni le tarif de la plateforme de développement ni une fonction d'A/B avec répartition du trafic, que des versions antérieures de cette page décrivaient. Confirmez les deux auprès de Vellum avant tout achat.",
+          "Avertissement : la page d'accueil de [vellum.ai](https://www.vellum.ai) met en avant un assistant IA personnel, et l'avis d'arrêt de Vellum indique que les assistants hébergés dans son cloud sont coupés depuis le 2026-11-07, les exports restant téléchargeables jusqu'au 2026-12-13. Cet avis ne concerne que le produit assistant ; [docs.vellum.ai](https://docs.vellum.ai) documente toujours Prompts, Workflows, Evaluations et Deployments. La page tarifaire ne liste que les offres de l'assistant (30, 100 et 200 USD par mois) : nous n'avons donc pu vérifier ni le prix de la plateforme de développement ni une fonction A/B avec répartition du trafic. Confirmez les deux auprès de Vellum avant d'acheter.",
           "Idéal pour les équipes qui utilisent déjà Vellum et veulent une validation de type PR avant le déploiement.",
         ],
       },
@@ -2153,16 +2226,16 @@ tests:
         title: 'Promptfoo : test CI/CD open-source',
         content: [
           "**Promptfoo est un outil CLI open source qui exécute des suites de tests de prompts automatisées sur plusieurs modèles — les équipes l'intègrent à leurs pipelines CI/CD pour détecter les régressions avant le déploiement.** Vous définissez des cas de test déclaratifs, les versionnez dans Git et les exécutez à chaque pull request.",
-          "L'édition Community est gratuite et sous licence MIT (GitHub, vérifié le 2026-11-02 ; dernière version 0.125.1 du 2026-10-25). Les évaluations s'exécutent en local et dialoguent directement avec le fournisseur du modèle, et le projet documente une GitHub Action pour la CI. Il prend en charge des fournisseurs comme OpenAI, Anthropic, Google et des modèles open source. Statut : OpenAI a annoncé le 2026-03-09 son intention de racheter Promptfoo et que le projet restera open source. Les offres Enterprise (SSO, collaboration d'équipe, supervision continue) sont sur devis. Contrepartie : la CLI open source n'a pas d'interface partagée pour les non-ingénieurs.",
+          "L'édition Community est gratuite et sous licence MIT ; la dernière version est la 0.127.0 (2026-12-02). Les évaluations s'exécutent en local et dialoguent directement avec le fournisseur du modèle, et le projet documente une GitHub Action pour la CI. Il prend en charge des fournisseurs comme OpenAI, Anthropic, Google et des modèles open source. Statut : Promptfoo fait désormais partie d'OpenAI (annonce du 2026-03-09) et reste open source. Les offres Enterprise (SSO, collaboration d'équipe, surveillance continue) sont sur devis. Contrepartie : les résultats se partagent avec `promptfoo share`, mais la collaboration d'équipe et les contrôles d'accès relèvent d'Enterprise.",
         ],
       },
       helicone: {
         id: 'helicone',
         title: "Helicone : observabilité et suivi des coûts",
         content: [
-          "**Helicone est une plateforme d'observabilité LLM qui journalise les appels d'API et suit le coût et la latence par requête — idéale pour les équipes qui ont besoin de visibilité sur les coûts, avec la réserve qu'elle est désormais en mode maintenance.** Elle fonctionne comme un proxy entre votre application et l'API du LLM.",
-          "Statut : Mintlify a annoncé le 2026-03-03 le rachat de Helicone, qui continuerait en mode maintenance (mises à jour de sécurité, corrections de bugs et nouveaux modèles) tandis que les clients sont aidés à migrer ; la page de tarifs de Helicone affiche désormais la bannière « Helicone is no longer part of Mintlify. Details to come soon. ». La documentation de Helicone indique que sa fonction Experiments était obsolète et devait être retirée le 2025-09-01 ; cette page ne présente donc plus Helicone pour les tests A/B.",
-          "Tarifs ([helicone.ai/pricing](https://www.helicone.ai/pricing), vérifiés le 2026-11-02) : Hobby est gratuit (10 000 requêtes, 1 siège, 7 jours de rétention) ; Pro coûte 79 $/mois avec sièges illimités ; Team 799 $/mois ; Enterprise sur devis. L'intégration se résume à changer une ligne : l'URL de base.",
+          "**Helicone est une plateforme d'observabilité LLM qui journalise les appels d'API et suit le coût et la latence de chaque requête — adaptée aux équipes qui veulent voir leurs coûts, avec une réserve : elle a changé deux fois de propriétaire en 2026.** Elle fonctionne comme proxy entre votre application et l'API du LLM.",
+          "Statut : Mintlify a annoncé le 2026-03-03 le rachat de Helicone, qui devait continuer en mode maintenance. En décembre 2026, [Experiential Labs a annoncé avoir racheté Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone) : l'entreprise indique continuer à maintenir la plateforme pour les clients existants et la migrer sur sa propre infrastructure dans les mois suivants, sans changement d'URL de base, de clés, de SDK ni d'en-têtes. La documentation de Helicone indique que la fonction Experiments est obsolète et devait être retirée le 2025-09-01 ; cette page ne présente donc pas Helicone pour les tests A/B.",
+          "Tarifs ([helicone.ai/pricing](https://www.helicone.ai/pricing), 2026-12-13) : Hobby est gratuit (10 000 requêtes, 1 siège, 7 jours de rétention) ; Pro coûte 79 USD/mois avec sièges illimités ; Team 799 USD/mois ; Enterprise sur devis. Les offres payantes comportent des frais à l'usage. L'intégration tient en une ligne : l'URL de base.",
         ],
       },
       promptquorum: {
@@ -2187,7 +2260,7 @@ tests:
             "Outil": "[Braintrust](https://braintrust.dev)",
             "Test A/B": "✅ Expériences",
             "Collaboration": "✅ Utilisateurs illimités",
-            "CI/CD": "Non vérifié",
+            "CI/CD": "✅ GitHub Action",
             "Tarification": "Gratuit / 249 $/mois",
             "Optimal pour": "Équipes orientées évaluation",
           },
@@ -2201,11 +2274,11 @@ tests:
           },
           {
             "Outil": "[PromptPerfect](https://promptperfect.jina.ai)",
-            "Test A/B": "Non vérifié",
-            "Collaboration": "Non vérifié",
-            "CI/CD": "Non vérifié",
-            "Tarification": "Non vérifié",
-            "Optimal pour": "Statut incertain : vérifier d'abord",
+            "Test A/B": "✗ Fermé",
+            "Collaboration": "✗ Fermé",
+            "CI/CD": "✗ Fermé",
+            "Tarification": "✗ Fermé",
+            "Optimal pour": "Fermé depuis le 2026-09-01",
           },
           {
             "Outil": "[Vellum](https://docs.vellum.ai)",
@@ -2229,7 +2302,7 @@ tests:
             "Collaboration": "✓ Sièges illimités (Pro)",
             "CI/CD": "Non vérifié",
             "Tarification": "Gratuit ; 79 ou 799 $/mois",
-            "Optimal pour": "Coûts (mode maintenance)",
+            "Optimal pour": "Suivi des coûts (nouveau propriétaire)",
           },
           {
             "Outil": "[PromptQuorum](https://www.promptquorum.com)",
@@ -2245,7 +2318,7 @@ tests:
         id: 'which-tool',
         title: "Quel outil pour quelle équipe?",
         content: [
-          "**Associez l'outil au goulot d'étranglement de l'équipe : qualité d'évaluation → Braintrust ; optimisation automatisée → DSPy ; prévention des régressions CI/CD → Promptfoo ; validation avant déploiement → Vellum (vérifiez d'abord son statut) ; suivi des coûts → Helicone (mode maintenance) ; comparaison entre modèles → PromptQuorum.**",
+          "**Choisissez selon le point de blocage de l'équipe : qualité de l'évaluation → Braintrust ; optimisation automatisée → DSPy ; prévention des régressions en CI/CD → Promptfoo ; validation avant déploiement → Vellum (vérifiez d'abord son statut) ; suivi des coûts → Helicone (nouveau propriétaire en 2026) ; comparaison entre modèles → PromptQuorum.**",
         ],
         numberedItems: [
           {
@@ -2257,8 +2330,8 @@ tests:
             "whyItMatters": "Revues de release avant la mise en production et interface pour la relecture PM ; confirmez d'abord le statut et les tarifs de la plateforme de développement.",
           },
           {
-            "title": "Équipes contenu/marketing → PromptPerfect",
-            "whyItMatters": "Interface sans code pour des prompts optimisés ; vérifiez que le service est toujours disponible avant de vous y fier.",
+            "title": "Équipes contenu/marketing → PromptHub",
+            "whyItMatters": "Éditeur de prompts hébergé avec amélioration de prompts et offre gratuite limitée aux prompts publics ; PromptPerfect est fermé.",
           },
           {
             "title": "Équipes DevOps/plateforme → Promptfoo",
@@ -2266,7 +2339,7 @@ tests:
           },
           {
             "title": "Startups qui surveillent les dépenses → Helicone",
-            "whyItMatters": "Offre Hobby gratuite (10 000 requêtes) avec visibilité du coût par requête ; le produit est en mode maintenance.",
+            "whyItMatters": "Offre Hobby gratuite (10 000 requêtes) avec suivi du coût par requête ; appartient désormais à Experiential Labs.",
           },
           {
             "title": "Toutes les équipes (première étape) → PromptQuorum",
@@ -2331,11 +2404,11 @@ tests:
           },
           {
             "q": "DSPy vaut-il le coup pour une équipe de 3 personnes ?",
-            "a": "Oui, si au moins une personne est à l'aise avec Python. DSPy automatise les essais-erreurs de l'écriture de prompts à partir d'un dataset étiqueté et d'une métrique. Pour les équipes non techniques, PromptPerfect proposait une amélioration automatisée comparable sans code, mais vérifiez d'abord l'état du service (voir plus haut).",
+            "a": "Oui, si au moins une personne maîtrise Python. DSPy automatise les essais-erreurs de l'écriture de prompts à partir d'un jeu de données annoté et d'une métrique. Pour les équipes non techniques, un éditeur hébergé comme PromptHub propose l'amélioration de prompts sans code ; PromptPerfect est fermé.",
           },
           {
             "q": "Combien coûte un stack d'optimisation de prompts pour une équipe de 5 personnes ?",
-            "a": "D'après les tarifs de base publiés (avant facturation à l'usage), environ 0 à 330 $ par mois : DSPy et Promptfoo Community sont gratuits, Braintrust Pro coûte 249 $/mois et Helicone Pro 79 $/mois. Nous n'avons pas pu vérifier les tarifs de Vellum ni de PromptPerfect. Le coût augmente avec le volume de données, les scores et les sièges.",
+            "a": "Aux prix de base publiés au 2026-12-13 (hors frais à l'usage), environ 0 à 430 USD par mois. DSPy et Promptfoo Community sont gratuits. Braintrust Pro (249 USD/mois) et Helicone Pro (79 USD/mois) sont des forfaits avec utilisateurs illimités. PromptHub Team est facturé par utilisateur : 20 USD par utilisateur/mois en paiement mensuel, soit 100 USD pour 5 personnes. Nous n'avons pas pu vérifier de prix pour la plateforme de développement de Vellum.",
           },
           {
             "q": "Comment mesurer si un prompt est réellement meilleur ?",
@@ -2343,11 +2416,11 @@ tests:
           },
           {
             "q": "Promptfoo peut-il remplacer Braintrust ?",
-            "a": "Promptfoo (open source, CLI) gère bien l'exécution de suites de tests et l'intégration CI/CD. Braintrust ajoute une interface partagée, la journalisation de production et des tableaux de bord d'équipe. La plupart des équipes d'ingénierie démarrent avec Promptfoo (gratuit) et passent à Braintrust quand elles ont besoin de visibilité sur les résultats d'évaluation à l'échelle de l'équipe.",
+            "a": "Promptfoo (open source, CLI) gère bien l'exécution de suites de tests et l'intégration CI/CD. Braintrust ajoute une interface partagée, la journalisation de production et des tableaux de bord d'équipe. Une équipe peut démarrer avec Promptfoo (gratuit) et ajouter Braintrust quand elle a besoin de visibilité sur les résultats d'évaluation à l'échelle de l'équipe.",
           },
           {
             "q": "Helicone fonctionne-t-il avec tous les fournisseurs de LLM ?",
-            "a": "Helicone fonctionne comme un proxy et l'intégration consiste à changer l'URL de base dans le client d'API ; consultez sa documentation pour la liste actuelle des fournisseurs. Notez que Mintlify a annoncé le 2026-03-03 son intention de racheter Helicone et de le maintenir en mode maintenance ; la page tarifs de Helicone indique désormais qu\'il ne fait plus partie de Mintlify, vérifiez donc son statut.",
+            "a": "Helicone fonctionne comme proxy et l'intégration consiste à changer l'URL de base dans le client d'API ; consultez sa documentation pour la liste actuelle des fournisseurs. Notez les changements de propriétaire : Mintlify a annoncé son rachat le 2026-03-03, puis [Experiential Labs a annoncé en décembre 2026](https://www.experientiallabs.ai/blog/observability-and-helicone) avoir racheté Helicone et maintenir les endpoints et clés existants.",
           },
           {
             "q": "Quand une équipe doit-elle choisir Vellum plutôt que Promptfoo ?",
@@ -2355,11 +2428,27 @@ tests:
           },
           {
             "q": "Lesquels de ces outils ont changé de propriétaire ou de statut en 2026 ?",
-            "a": "OpenAI a annoncé le 2026-03-09 son intention de racheter Promptfoo, qui restera open source ; la transaction restait soumise aux conditions de clôture usuelles. Mintlify a annoncé le 2026-03-03 son intention de racheter Helicone et de le maintenir en mode maintenance, mais la page tarifs de Helicone indique désormais qu'il ne fait plus partie de Mintlify. Des sources tierces indiquent que PromptPerfect, de Jina AI (rachetée par Elastic en octobre 2025), devait fermer après le 2026-09-01 ; nous n'avons pas pu le confirmer auprès de l'éditeur. L\'avis de Vellum indique que sa Personal Assistant Platform hébergée devait fermer le 2026-11-02 ; Vellum met désormais en avant un produit d'assistant, tandis que sa documentation couvre toujours la plateforme de développement.",
+            "a": "Promptfoo fait désormais partie d'OpenAI (annonce du 2026-03-09) et reste open source. Helicone est passé chez Mintlify (annonce du 2026-03-03) puis chez Experiential Labs (annonce de décembre 2026). PromptPerfect, de Jina AI (rachetée par Elastic en octobre 2025), n'est plus disponible après le 2026-09-01 selon son propre site. Vellum met désormais en avant un assistant, tandis que sa documentation couvre toujours la plateforme de développement.",
           },
           {
             "q": "Quels outils conviennent à l'optimisation de prompts en production ?",
-            "a": "Pour mesurer la qualité en production, Braintrust journalise les traces de production et les note. Helicone journalise requêtes, coût et latence, mais est en mode maintenance. Vellum documente des évaluations en ligne pour les prompts déployés, mais vérifiez d'abord son statut. Promptfoo couvre les tests de non-régression avant déploiement en CI.",
+            "a": "Pour mesurer la qualité en production, Braintrust journalise les traces de production et les note. Helicone journalise les requêtes, les coûts et la latence, et est désormais maintenu par Experiential Labs. Vellum documente des évaluations en ligne pour les prompts déployés, mais vérifiez d'abord son statut. Promptfoo couvre les tests de régression en CI avant déploiement.",
+          },
+          {
+            "q": "Existe-t-il encore un optimiseur de prompts gratuit chez OpenAI ?",
+            "a": "Pas dans le tableau de bord : OpenAI indique que son [optimiseur de prompts du tableau de bord](https://developers.openai.com/api/docs/guides/prompt-optimizer) a été arrêté le 2026-11-30 avec le retrait d'OpenAI Evals, et conseille de garder les prompts dans le code et de les tester avec Promptfoo. Pour améliorer un prompt isolé dans un éditeur hébergé, l'offre gratuite de PromptHub mentionne 10 améliorations de prompt par mois.",
+          },
+          {
+            "q": "Quelles autres plateformes commerciales proposent des outils d'optimisation de prompts ?",
+            "a": "Trois autres options, décrites d'après les pages des éditeurs : [PromptLayer](https://www.promptlayer.com) annonce l'historique des versions, des tests A/B et des évaluations ; [LangSmith](https://www.langchain.com/langsmith/evaluation) annonce des évaluations hors ligne et en ligne et un playground comparant versions de prompts et fournisseurs de modèles ; [Arize Phoenix](https://github.com/Arize-ai/phoenix) offre jeux de données et expériences sous Elastic License 2.0 (code source disponible), Arize AX étant le produit géré. PromptQuorum ne les a pas testées.",
+          },
+          {
+            "q": "À quels outils de prompts les équipes IA font-elles confiance selon les avis ?",
+            "a": "PromptQuorum n'a ni collecté ni noté d'avis d'utilisateurs : cette page ne donne donc pas de classement de confiance. Des sites comme [SourceForge](https://sourceforge.net/software/prompt-engineering/) publient des notes ; vérifiez combien d'avis les soutiennent et leur ancienneté. Ajoutez des signaux vérifiables : licence, dernière version (DSPy 3.5.0 le 2026-11-10, Promptfoo 0.127.0 le 2026-12-02) et changement de propriétaire en 2026.",
+          },
+          {
+            "q": "Que demander lors d'une preuve de concept DSPy contre Vellum ?",
+            "a": "Cinq questions : avez-vous des exemples annotés et une métrique, nécessaires à DSPy ? Qui modifie les prompts : des développeurs Python ou des non-techniciens ? La plateforme de développement de Vellum est-elle encore vendue aux nouveaux clients, et à quel prix ? Pouvez-vous exporter prompts et données d'évaluation en partant ? Les deux notent-ils le même jeu de test pour des résultats comparables ?",
           },
         ],
       },
@@ -2381,22 +2470,27 @@ tests:
         items: [
           "[Khattab et al., 2023. \"DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.\" arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — article fondateur de DSPy ; base des affirmations sur l'optimisation automatique de prompts.",
           "[Zheng et al., 2023. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS 2023](https://arxiv.org/abs/2306.05685) — documente les biais des modèles juges, dont l'auto-préférence ; base de l'entrée dans Erreurs courantes.",
-          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — licence MIT, version 3.4.1, référence à l'optimiseur GEPA.",
+          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — licence MIT, version 3.5.0.",
           "[Braintrust pricing](https://www.braintrust.dev/pricing) — offres Starter, Pro et Enterprise, limites et tarifs.",
-          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — licence MIT, version 0.125.1, affirmations sur la CI/CD et l'exécution locale.",
+          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — licence MIT, version 0.127.0, informations sur la CI/CD et l'exécution locale.",
           "[Promptfoo pricing](https://www.promptfoo.dev/pricing/) — offres Community et Enterprise.",
           "[Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — annonce du rachat du 2026-03-09 ; engagement open source.",
           "[Vellum Deployment Release Reviews](https://docs.vellum.ai/product/deployments/release-reviews) — description de la fonction de revues de release.",
-          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — date et périmètre de la fermeture.",
+          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — dates et périmètre de l'arrêt.",
           "[Vellum pricing](https://www.vellum.ai/pricing) — offres actuelles (produit d'assistant uniquement).",
           "[Mintlify acquires Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — rachat du 2026-03-03 ; mode maintenance.",
-          "[Helicone pricing](https://www.helicone.ai/pricing) — offres, limites et bannière sur la relation avec Mintlify.",
+          "[Helicone pricing](https://www.helicone.ai/pricing) — offres, limites et bandeau sur le propriétaire.",
           "[Helicone Experiments documentation](https://docs.helicone.ai/features/experiments) — avis d'obsolescence, retrait prévu le 2025-09-01.",
           "[Elastic completes acquisition of Jina AI](https://ir.elastic.co/News--Events/news/news-details/2025/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search/default.aspx) — date du rachat du propriétaire de PromptPerfect.",
-          "[PromptPerfect](https://promptperfect.jina.ai) — site accessible le 2026-11-02 ; la fin annoncée au 2026-09-01 provient uniquement de sources tierces.",
+          "[PromptPerfect](https://promptperfect.jina.ai) — avis du site lui-même : indisponible après le 2026-09-01.",
+          "[Experiential Labs: Acquiring Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone) — rachat et plan de migration, décembre 2026.",
+          "[OpenAI prompt optimizer guide](https://developers.openai.com/api/docs/guides/prompt-optimizer) — arrêt de l'optimiseur du tableau de bord le 2026-11-30.",
+          "[Braintrust: Run in CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) — GitHub Action pour les évaluations.",
+          "[PromptHub pricing](https://www.prompthub.us/pricing) — offres Free, Pro et Team.",
+          "[PromptLayer](https://www.promptlayer.com), [LangSmith evaluation](https://www.langchain.com/langsmith/evaluation), [Arize Phoenix](https://github.com/Arize-ai/phoenix) — fonctions citées dans la FAQ.",
         ],
         content: [
-          "Dernière vérification des faits : 2026-11-02 — tarifs, licences et statuts des éditeurs vérifiés sur les pages officielles ci-dessous.",
+          "Les prix, licences et statuts des éditeurs indiqués ici correspondent au 2026-12-13 et reposent sur les pages officielles ci-dessous.",
         ],
       },
     },
@@ -2408,8 +2502,8 @@ tests:
       url: 'https://www.promptquorum.com/fr/prompt-engineering/best-prompt-optimization-tools-for-teams',
       inLanguage: 'fr',
       datePublished: '2026-04-10',
-      dateModified: '2026-11-06',
-      author: { '@type': 'Person', name: 'Hans Kuepper', sameAs: 'https://www.linkedin.com/in/hanskuepper/' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       proficiencyLevel: 'Intermediate',
       about: [
@@ -2438,10 +2532,10 @@ tests:
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Braintrust', description: 'Plateforme d\'évaluation IA avec tableaux de bord partagés, scores personnalisés et journalisation de production pour les équipes d\'ingénierie.' },
         { '@type': 'ListItem', position: 2, name: 'DSPy', description: 'Framework open source de programmation de prompts automatisée ; remplace l\'écriture manuelle par des modules optimisables.' },
-        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Optimiseur de prompts de Jina AI avec interface sans code ; vérifiez le statut de l'éditeur avant de l'adopter." },
+        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Optimiseur de prompts de Jina AI avec interface sans code ; fermé, indisponible après le 2026-09-01." },
         { '@type': 'ListItem', position: 4, name: 'Vellum', description: "Plateforme de développement LLM avec déploiements, évaluations et revues de release ; confirmez le statut et les tarifs actuels." },
         { '@type': 'ListItem', position: 5, name: 'Promptfoo', description: 'Outil CLI open source de tests de non-régression de prompts en CI/CD.' },
-        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "Proxy d'observabilité LLM avec suivi du coût et de la latence ; en mode maintenance après l\'annonce du rachat par Mintlify ; vérifiez le statut actuel." },
+        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "Proxy d'observabilité LLM avec suivi des coûts et de la latence ; racheté par Experiential Labs, annonce de décembre 2026." },
         { '@type': 'ListItem', position: 7, name: 'PromptQuorum', description: 'Plateforme de comparaison multi-modèle : testez le même prompt sur plus de 25 modèles avant d\'optimiser.' },
       ],
     },
@@ -2460,21 +2554,21 @@ tests:
     twitterTitle: "チーム向けプロンプト最適化ツール2026：6ツール比較",
     twitterDescription: "多くのチームに必要なのは2ツール。評価用とデプロイ用です。料金とベンダー状況は公式ページで確認しています。",
     publishDate: '2026-04-10',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '10分で読める',
     educationalLevel: 'Intermediate',
     audience: '複数人でLLMワークフローを構築するエンジニアリングマネージャーとプロンプトエンジニア',
     primaryTerm: 'チーム向けプロンプト最適化ツール',
     aboutTopics: ['プロンプト最適化', 'チーム協働', 'LLM評価'],
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-02',
+    next_refresh_due: '2027-01-01',
     toc: [
       { label: '重要ポイント', anchor: '#key-takeaways' },
       { label: "チーム向けプロンプト最適化とは？", anchor: '#what-is-prompt-optimization' },
       { label: 'これらのツールの評価方法', anchor: '#evaluation-criteria' },
       { label: 'Braintrust: 評価中心のコラボレーション', anchor: '#braintrust' },
       { label: 'DSPy: 自動プロンプトプログラミング', anchor: '#dspy' },
-      { label: "PromptPerfect：UIベースの最適化（状況要確認）", anchor: '#promptperfect' },
+      { label: "PromptPerfect：UIベースの最適化（終了）", anchor: '#promptperfect' },
       { label: "Vellum：デプロイ、評価、リリースレビュー", anchor: '#vellum' },
       { label: 'Promptfoo: オープンソースCI/CDテスト', anchor: '#promptfoo' },
       { label: "Helicone：オブザーバビリティとコスト追跡", anchor: '#helicone' },
@@ -2493,10 +2587,10 @@ tests:
         isTldr: true,
         items: [
           "チームのプロンプト最適化には4つの機能が必要です。バージョン管理された保存、バリアントのA/Bテスト、出力スコアリング、共同レビューです。4つすべてを満たす単一ツールはありません。",
-          "2026年にベンダーの状況が変わりました。OpenAIはPromptfooの買収を発表（2026-03-09、オープンソースのまま、完了には通常のクロージング条件が付されていました）、MintlifyはHeliconeの買収を発表（2026-03-03、メンテナンスモード。Heliconeの料金ページは現在Mintlifyの一部ではないと表示しているため状況は要確認）、Vellumは現在パーソナルアシスタント製品を前面に出しています。PromptPerfectは2026-09-01に終了する予定だったと第三者情報源が伝えていますが、サイトは2026-11-02時点でも表示され、ベンダーには終了を確認できていません。",
+          "2026年にベンダーの状況が変わりました。PromptfooはOpenAIの一部となりオープンソースを継続、HeliconeはMintlify、続いてExperiential Labsに買収され、Vellumは現在パーソナルアシスタント製品を前面に出し、PromptPerfectは終了し、OpenAIのダッシュボードのプロンプト最適化機能は2026-11-30に停止しました。",
           "Braintrustは評価重視のチーム、PromptfooはCI/CDの回帰テスト、DSPyはラベル付き例からのプロンプト自動探索に向きます。Vellumはデプロイ前のリリースレビューをドキュメント化しています。",
-          "DSPyとPromptfooは無料でMITライセンスですが、セットアップにエンジニアリング工数が必要で、非エンジニア向けのUIはありません。",
-          "公開価格（2026-11-02確認）：Braintrust Starterは無料、Proは249ドル/月。Helicone Hobbyは無料、Proは79ドル/月、Teamは799ドル/月。Promptfoo Communityは無料。VellumとPromptPerfectの価格は確認できませんでした。",
+          "DSPyとPromptfooは無料でMITライセンスですが、導入にはエンジニアリング工数が必要で、非技術者ではなくエンジニア向けに作られています。",
+          "2026-12-13時点の公開価格：Braintrust Starterは無料、Proは249ドル/月。Helicone Hobbyは無料、Proは79ドル/月、Teamは799ドル/月。PromptHub Teamは1ユーザーあたり月20ドル。Promptfoo Communityは無料。Vellumの開発プラットフォームの価格は確認できませんでした。",
           "多くのチームに必要なのは2ツールです。評価用（BraintrustまたはPromptfoo）と、デプロイ・バージョン管理用（例：PromptHub）です。",
           "PromptQuorum（自社製品）は1つのプロンプトを25以上のモデルに送信し、特定プロバイダー向けに最適化する前にモデル間の挙動を比較できます。",
         ],
@@ -2525,7 +2619,7 @@ tests:
         id: 'evaluation-criteria',
         title: "これらのツールの評価方法",
         content: [
-          "**6つのツールとPromptQuorumを、チーム協働、A/Bテスト、評価サポート、CI/CD連携、料金の透明性の5基準で比較しました。**比較は各ベンダーの公開料金ページ、ドキュメント、リポジトリ（2026-11-02確認）に基づいており、PromptQuorumはこれらのツールの独自ベンチマークテストを実施していません。",
+          "**6つのツールとPromptQuorumを、チーム協働、A/Bテスト、評価サポート、CI/CD連携、料金の透明性の5基準で比較しました。**比較は2026-12-13時点の各ベンダーの公開料金ページ、ドキュメント、リポジトリに基づいており、PromptQuorumはこれらのツールの独自ベンチマークテストを実施していません。",
           "PromptQuorumは自社製品で、モデル間比較の目的でのみ掲載しています。本ページにアフィリエイトリンクはありません。",
         ],
         columns: ['基準', 'チームでの重要性', '最低ライン'],
@@ -2562,7 +2656,7 @@ tests:
         title: 'Braintrust: 評価中心のコラボレーション',
         content: [
           "**Braintrustは、カスタム指標でLLM出力をスコアリングし、本番トレースを記録し、実験結果を共有できるAI評価プラットフォームです。出力品質を体系的に測定するチームに最適です。**プロンプトビルダーではなく、実験とスコアリングのための共有ワークスペースです。",
-          "料金（[braintrust.dev/pricing](https://www.braintrust.dev/pricing)、2026-11-02確認）：Starterは無料で、処理データ1 GB、月10,000スコア、無制限のユーザー・プロジェクト・データセット・プレイグラウンド・実験、14日間の保持を含みます。Proは249ドル/月で、5 GB、50,000スコア、30日間の保持です。Enterpriseは個別見積もりで、カスタムRBACロールとオンプレミスまたはホスト型デプロイが加わります。トレードオフ：プラットフォームを活かすには、チームが自前の品質指標を定義する必要があります。",
+          "料金（[braintrust.dev/pricing](https://www.braintrust.dev/pricing)、2026-12-13時点）：Starterは無料で、処理データ1 GB、月10,000スコア、無制限のユーザー・プロジェクト・データセット・プレイグラウンド・実験、14日間の保持を含みます。Proは249ドル/月で、5 GB、50,000スコア、30日間の保持で、超過分は別途課金です。Enterpriseは個別見積もりで、カスタムRBACロールとオンプレミスまたはホスト型デプロイが加わります。GitHub Actionによる[CI/CDでの評価](https://docs.braintrust.dev/evaluate/run-in-ci)も文書化されています。トレードオフ：プラットフォームを活かすには、チームが自前の品質指標を定義する必要があります。",
         ],
         items: [
           "実験：同じデータセットでプロンプトとモデルを比較",
@@ -2576,20 +2670,20 @@ tests:
         title: 'DSPy: 自動プロンプトプログラミング',
         content: [
           "**DSPy（Stanford NLP Group、2023年）は、手書きプロンプトを、指標と例のセットに対して指示や例が自動最適化されるモジュールに置き換えます。Pythonに慣れたエンジニアリングチームに最適です。**DSPyはMITライセンスのオープンソースで無料です。",
-          "現行リリースは3.4.1（2026-10-12）で、Python 3.10以上が必要です。プロンプトを手で書く代わりに、タスクを宣言し、ラベル付き例と指標を用意すると、オプティマイザーがより良い指示を探索します。DSPyのリポジトリはGEPAなどのオプティマイザーに言及しています。標準的なGitワークフローに収まり、SaaS依存はありません。トレードオフ：UIはなく、まずラベル付きデータセットと指標を整える必要があります。",
+          "現行リリースは3.5.0（2026-11-10）で、Python 3.10以上が必要です。プロンプトを手で書く代わりに、タスクを宣言し、ラベル付き例と指標を用意すると、オプティマイザーがより良い指示を探索します。DSPyのドキュメントはGEPAなどのオプティマイザーを解説しています。標準的なGitワークフローに収まり、SaaS依存はありません。トレードオフ：UIはなく、まずラベル付きデータセットと指標を整える必要があります。",
           "ラベル付きデータセットを持ち、再現可能でバージョン管理されたプロンプト最適化を求める研究・MLチームに最適です。",
         ],
       },
       promptperfect: {
         id: 'promptperfect',
-        title: "PromptPerfect：UIベースの最適化（状況要確認）",
+        title: "PromptPerfect：UIベースの最適化（終了）",
         content: [
-          "**PromptPerfectはJina AIが提供する、ビジュアルUIのプロンプト最適化ツールです。プロンプトを貼り付け、対象モデルを選ぶと、コードを書かずに最適化されたバリアントが得られます。**コンテンツ、マーケティング、プロダクトの非技術系メンバーを想定していました。",
-          "状況に関する警告：ElasticはJina AIの買収を2025-10-09に完了しており、第三者情報源はPromptPerfectが2026-09-01以降に終了する予定だったと伝えています。ベンダーの声明では確認できておらず、[promptperfect.jina.ai](https://promptperfect.jina.ai)は2026-11-02時点でも表示されました。導入前にサービス状況とエクスポート手段を確認してください。現行プランの価格は確認できなかったため、記載していません。",
+          "**PromptPerfectはJina AIが提供していた、ビジュアルUIのプロンプト最適化ツールです。プロンプトを貼り付けて対象モデルを選ぶと、コードを書かずに最適化されたバリアントが得られました。**コンテンツ、マーケティング、プロダクトの非技術系メンバーを想定していました。",
+          "状況：PromptPerfectは終了しました。ElasticはJina AIの買収を2025-10-09に完了し、[promptperfect.jina.ai](https://promptperfect.jina.ai)の告知はPromptPerfectが2026年9月1日より後は利用できないとしています。新しい業務を組み込まないでください。プロンプト改善機能を持つホスト型エディターとしては[PromptHub](https://www.prompthub.us/pricing)を比較できます。",
         ],
         items: [
-          "ノーコードUI：プロンプトを貼り付け、モデルを選び、最適化バリアントを取得",
-          "新しいワークフローに選ぶ前にベンダーの状況を確認",
+          "ノーコードUIを提供していました：プロンプトを貼り付け、モデルを選び、最適化案を受け取る方式",
+          "2026-09-01より後は利用不可：新しいワークフローには別のツールを選んでください",
         ],
       },
       vellum: {
@@ -2597,7 +2691,7 @@ tests:
         title: "Vellum：デプロイ、評価、リリースレビュー",
         content: [
           "**Vellumは、プロンプトとワークフローのデプロイ、評価、リリースレビューをドキュメント化しているLLM開発プラットフォームです。プロンプトが本番に出る前にレビューゲートを置きたいチームに関係します。**Deployment Release Reviewsでは、プロンプトまたはワークフローのデプロイを重要な環境へ昇格する前に、チームメンバーがレビュー、承認、変更依頼を行えます。",
-          "状況に関する警告：2026-11-02時点で[vellum.ai](https://www.vellum.ai)のトップページはパーソナルAIアシスタントを前面に出しており、Vellumの通知によると、ホスト型Personal Assistant Platformは2026-11-02に終了する予定でした。この通知の対象はアシスタント製品のみで、[docs.vellum.ai](https://docs.vellum.ai)は引き続きPrompts、Workflows、Evaluations、Deploymentsを記載しています。料金ページにはアシスタント向けプラン（月30ドル、100ドル、200ドル）のみが載っているため、開発プラットフォームの価格や、このページの旧版が記載していたトラフィック分割型A/B機能は確認できませんでした。購入前にVellumへ両方を確認してください。",
+          "状況に関する警告：[vellum.ai](https://www.vellum.ai)のトップページはパーソナルAIアシスタントを前面に出しており、Vellumの終了告知によると、同社クラウドでホストするアシスタントは2026-11-07から停止され、エクスポートは2026-12-13までダウンロードできます。この告知の対象はアシスタント製品のみで、[docs.vellum.ai](https://docs.vellum.ai)は引き続きPrompts、Workflows、Evaluations、Deploymentsを記載しています。料金ページにはアシスタント向けプラン（月30ドル、100ドル、200ドル）のみが載っているため、開発プラットフォームの価格やトラフィック分割型A/B機能は確認できませんでした。購入前にVellumへ両方を確認してください。",
           "すでにVellumを使っていて、デプロイ前にPR形式の承認を求めるチームに最適です。",
         ],
       },
@@ -2606,16 +2700,16 @@ tests:
         title: 'Promptfoo: オープンソースCI/CDテスト',
         content: [
           "**Promptfooは、複数モデルに対してプロンプトのテストスイートを自動実行するオープンソースのCLIツールです。チームはCI/CDパイプラインに組み込み、デプロイ前にプロンプトの回帰を検出します。**宣言的なテストケースを定義してGitにコミットし、プルリクエストごとに実行します。",
-          "Community版は無料でMITライセンスです（GitHub、2026-11-02確認、最新リリースは2026-10-25の0.125.1）。評価はローカルで動き、モデルプロバイダーと直接通信し、プロジェクトはCI用のGitHub Actionを文書化しています。OpenAI、Anthropic、Googleなどのプロバイダーやオープンソースモデルに対応します。状況：OpenAIは2026-03-09にPromptfooの買収を発表し、プロジェクトはオープンソースのままだとしています。Enterpriseプラン（SSO、チーム協働、継続的モニタリング）は個別見積もりです。トレードオフ：オープンソースのCLIには非エンジニア向けの共有UIがありません。",
+          "Community版は無料でMITライセンスです。最新リリースは0.127.0（2026-12-02）です。評価はローカルで動き、モデルプロバイダーと直接通信し、プロジェクトはCI用のGitHub Actionを文書化しています。OpenAI、Anthropic、Googleなどのプロバイダーやオープンソースモデルに対応します。状況：PromptfooはOpenAIの一部となり（2026-03-09発表）、オープンソースを継続しています。Enterpriseプラン（SSO、チーム協働、継続的モニタリング）は個別見積もりです。トレードオフ：結果は`promptfoo share`で共有できますが、チーム協働とアクセス制御はEnterpriseの機能です。",
         ],
       },
       helicone: {
         id: 'helicone',
         title: "Helicone：オブザーバビリティとコスト追跡",
         content: [
-          "**Heliconeは、APIコールを記録し、リクエストごとのコストとレイテンシーを追跡するLLMオブザーバビリティプラットフォームです。コストの可視化が必要なチーム向けですが、現在はメンテナンスモードである点に注意が必要です。**アプリとLLM APIの間に入るプロキシとして動作します。",
-          "状況：Mintlifyは2026-03-03にHeliconeの買収を発表し、顧客の移行を支援しながらメンテナンスモード（セキュリティ更新、バグ修正、新モデル対応）で継続するとしました。Heliconeの料金ページには現在「Helicone is no longer part of Mintlify. Details to come soon.」というバナーが表示されています。Heliconeのドキュメントによると、Experiments機能は非推奨で2025-09-01に削除予定とされていたため、本ページではA/BテストのツールとしてHeliconeを扱いません。",
-          "料金（[helicone.ai/pricing](https://www.helicone.ai/pricing)、2026-11-02確認）：Hobbyは無料（10,000リクエスト、1シート、7日間の保持）。Proは79ドル/月でシート無制限、Teamは799ドル/月、Enterpriseは個別見積もりです。導入はベースURLを1行変更するだけです。",
+          "**Heliconeは、APIコールを記録し、リクエストごとのコストとレイテンシーを追跡するLLMオブザーバビリティプラットフォームです。コストの可視化が必要なチーム向けですが、2026年に所有者が2回変わった点に注意が必要です。**アプリとLLM APIの間に入るプロキシとして動作します。",
+          "状況：Mintlifyは2026-03-03にHeliconeの買収を発表し、メンテナンスモードで継続するとしました。2026年12月、[Experiential LabsはHeliconeを買収したと発表しました](https://www.experientiallabs.ai/blog/observability-and-helicone)。同社は既存顧客向けの保守を続け、今後数か月で自社インフラへ移行し、ベースURL、キー、SDK、ヘッダーは変わらないとしています。HeliconeのドキュメントではExperiments機能は非推奨で2025-09-01に削除予定とされていたため、本ページではA/BテストのツールとしてHeliconeを扱いません。",
+          "料金（[helicone.ai/pricing](https://www.helicone.ai/pricing)、2026-12-13時点）：Hobbyは無料（10,000リクエスト、1シート、7日間の保持）。Proは79ドル/月でシート無制限、Teamは799ドル/月、Enterpriseは個別見積もりです。有料プランには従量課金があります。導入はベースURLを1行変更するだけです。",
         ],
       },
       promptquorum: {
@@ -2640,7 +2734,7 @@ tests:
             "ツール": "[Braintrust](https://braintrust.dev)",
             "A/Bテスト": "✅ 実験",
             "コラボレーション": "✅ ユーザー無制限",
-            "CI/CD": "未確認",
+            "CI/CD": "✅ GitHub Action",
             "料金": "無料 / 249ドル/月",
             "最適チーム": "評価重視のチーム",
           },
@@ -2654,11 +2748,11 @@ tests:
           },
           {
             "ツール": "[PromptPerfect](https://promptperfect.jina.ai)",
-            "A/Bテスト": "未確認",
-            "コラボレーション": "未確認",
-            "CI/CD": "未確認",
-            "料金": "未確認",
-            "最適チーム": "状況不明：要確認",
+            "A/Bテスト": "✗ 終了",
+            "コラボレーション": "✗ 終了",
+            "CI/CD": "✗ 終了",
+            "料金": "✗ 終了",
+            "最適チーム": "2026-09-01に終了",
           },
           {
             "ツール": "[Vellum](https://docs.vellum.ai)",
@@ -2682,7 +2776,7 @@ tests:
             "コラボレーション": "✓ シート無制限（Pro）",
             "CI/CD": "未確認",
             "料金": "無料、79または799ドル/月",
-            "最適チーム": "コスト可視化（保守モード）",
+            "最適チーム": "コスト可視化（所有者変更）",
           },
           {
             "ツール": "[PromptQuorum](https://www.promptquorum.com)",
@@ -2698,7 +2792,7 @@ tests:
         id: 'which-tool',
         title: "どのツールがどのチーム向か?",
         content: [
-          "**チームのボトルネックに合わせてツールを選びます。評価品質→Braintrust、自動最適化→DSPy、CI/CD回帰防止→Promptfoo、デプロイ前のレビューゲート→Vellum（先に状況を確認）、コスト監視→Helicone（メンテナンスモード）、モデル間比較→PromptQuorum。**",
+          "**チームのボトルネックに合わせてツールを選びます。評価品質→Braintrust、自動最適化→DSPy、CI/CD回帰防止→Promptfoo、デプロイ前のレビューゲート→Vellum（先に状況を確認）、コスト監視→Helicone（2026年に所有者変更）、モデル間比較→PromptQuorum。**",
         ],
         numberedItems: [
           {
@@ -2710,8 +2804,8 @@ tests:
             "whyItMatters": "本番昇格前のリリースレビューと、PMがレビューできるUI。開発プラットフォームの状況と価格を先に確認してください。",
           },
           {
-            "title": "コンテンツ/マーケティングチーム → PromptPerfect",
-            "whyItMatters": "最適化済みプロンプトを得るノーコードUI。頼る前にサービスが継続しているか確認してください。",
+            "title": "コンテンツ/マーケティングチーム → PromptHub",
+            "whyItMatters": "プロンプト改善機能を持つホスト型エディターで、公開プロンプトのみの無料プランがあります。PromptPerfectは終了しました。",
           },
           {
             "title": "DevOps/プラットフォームチーム → Promptfoo",
@@ -2719,7 +2813,7 @@ tests:
           },
           {
             "title": "コストを監視するスタートアップ → Helicone",
-            "whyItMatters": "無料のHobbyプラン（10,000リクエスト）でリクエスト単位のコストを可視化。ただし製品はメンテナンスモードです。",
+            "whyItMatters": "無料のHobbyプラン（10,000リクエスト）でリクエスト単位のコストを確認できます。現在はExperiential Labsの傘下です。",
           },
           {
             "title": "全チーム（最初のステップ） → PromptQuorum",
@@ -2784,11 +2878,11 @@ tests:
           },
           {
             "q": "3人のチームでDSPyを学ぶ価値はありますか？",
-            "a": "はい。少なくとも1人がPythonに慣れていれば価値があります。DSPyは、ラベル付きデータセットと指標を使ってプロンプト作成の試行錯誤を自動化します。非技術系のチームでは、PromptPerfectがコード不要で同様の自動改善を提供していましたが、先にサービス状況を確認してください（上記参照）。",
+            "a": "はい。少なくとも1人がPythonに慣れていれば価値があります。DSPyは、ラベル付きデータセットと指標を使ってプロンプト作成の試行錯誤を自動化します。非技術系のチームには、PromptHubのようなホスト型エディターがコード不要のプロンプト改善を提供しています。PromptPerfectは終了しました。",
           },
           {
             "q": "5人のチームのプロンプト最適化スタックにはいくらかかりますか？",
-            "a": "公開されている基本料金（従量課金の前）では月0〜330ドル程度です。DSPyとPromptfoo Communityは無料、Braintrust Proは249ドル/月、Helicone Proは79ドル/月です。VellumとPromptPerfectの価格は確認できませんでした。費用はデータ量、スコア数、シート数に応じて増えます。",
+            "a": "2026-12-13時点の公開基本料金（従量課金の前）では月0〜430ドル程度です。DSPyとPromptfoo Communityは無料です。Braintrust Pro（249ドル/月）とHelicone Pro（79ドル/月）はユーザー無制限の定額です。PromptHub Teamはユーザー単位で、月払いは1人月20ドル、5人なら100ドルです。Vellumの開発プラットフォームの価格は確認できませんでした。",
           },
           {
             "q": "プロンプトが本当に良くなったかをどう測りますか？",
@@ -2796,11 +2890,11 @@ tests:
           },
           {
             "q": "PromptfooでBraintrustを置き換えられますか？",
-            "a": "Promptfoo（オープンソース、CLI）は、テストスイートの自動実行とCI/CD連携を得意とします。Braintrustは共有UI、本番ログ、チームダッシュボードを加えます。多くのエンジニアリングチームは無料のPromptfooから始め、チーム全体で評価結果を見たくなった段階でBraintrustに移行します。",
+            "a": "Promptfoo（オープンソース、CLI）は、テストスイートの自動実行とCI/CD連携を得意とします。Braintrustは共有UI、本番ログ、チームダッシュボードを加えます。まず無料のPromptfooから始め、チーム全体で評価結果を見たくなった段階でBraintrustを追加する方法があります。",
           },
           {
             "q": "HeliconeはすべてのLLMプロバイダーで使えますか？",
-            "a": "Heliconeはプロキシとして動作し、導入はAPIクライアントのベースURLを変更するだけです。対応プロバイダーの最新一覧はドキュメントで確認してください。なお、Mintlifyは2026-03-03にHeliconeの買収とメンテナンスモードでの継続を発表しましたが、Heliconeの料金ページは現在Mintlifyの一部ではなくなったと表示しているため、状況を確認してください。",
+            "a": "Heliconeはプロキシとして動作し、導入はAPIクライアントのベースURLを変更するだけです。対応プロバイダーの最新一覧はドキュメントで確認してください。所有者の変更にも注意してください。Mintlifyが2026-03-03に買収を発表し、[2026年12月にはExperiential LabsがHeliconeの買収を発表しました](https://www.experientiallabs.ai/blog/observability-and-helicone)。既存のエンドポイントとキーは引き続き使えるとしています。",
           },
           {
             "q": "チームはいつPromptfooではなくVellumを選ぶべきですか？",
@@ -2808,11 +2902,27 @@ tests:
           },
           {
             "q": "2026年に所有者や状況が変わったツールはどれですか？",
-            "a": "OpenAIは2026-03-09にPromptfooの買収を発表し、プロジェクトはオープンソースのままとされています（取引の完了には通常のクロージング条件が付されていました）。Mintlifyは2026-03-03にHeliconeの買収とメンテナンスモードでの継続を発表しましたが、Heliconeの料金ページは現在Mintlifyの一部ではなくなったと表示しています。第三者情報源は、Jina AI（2025年10月にElasticが買収）のPromptPerfectが2026-09-01以降に終了する予定だったと伝えていますが、ベンダーには確認できていません。Vellumの通知によると、ホスト型Personal Assistant Platformは2026-11-02に終了する予定で、現在はアシスタント製品を前面に出していますが、ドキュメントは開発プラットフォームを引き続き扱っています。",
+            "a": "PromptfooはOpenAIの一部となり（2026-03-09発表）、オープンソースを継続しています。HeliconeはMintlify（2026-03-03発表）、続いてExperiential Labs（2026年12月発表）に移りました。Jina AI（2025年10月にElasticが買収）のPromptPerfectは、公式サイトによると2026-09-01より後は利用できません。Vellumは現在アシスタント製品を前面に出していますが、ドキュメントは開発プラットフォームを引き続き扱っています。",
           },
           {
             "q": "本番環境でのプロンプト最適化に向くツールはどれですか？",
-            "a": "本番品質の測定では、Braintrustが本番トレースを記録してスコアリングします。Heliconeはリクエスト、コスト、レイテンシーを記録しますが、メンテナンスモードです。Vellumはデプロイ済みプロンプト向けのオンライン評価を文書化していますが、先に状況を確認してください。Promptfooはデプロイ前の回帰テストをCIで担います。",
+            "a": "本番品質の測定では、Braintrustが本番トレースを記録してスコアリングします。Heliconeはリクエスト、コスト、レイテンシーを記録し、現在はExperiential Labsが保守しています。Vellumはデプロイ済みプロンプト向けのオンライン評価を文書化していますが、先に状況を確認してください。Promptfooはデプロイ前の回帰テストをCIで担います。",
+          },
+          {
+            "q": "OpenAIの無料プロンプト最適化機能は今もありますか？",
+            "a": "ダッシュボード版はありません。OpenAIによると、[ダッシュボードのプロンプト最適化機能](https://developers.openai.com/api/docs/guides/prompt-optimizer)はOpenAI Evalsの終了に伴い2026-11-30に停止しました。OpenAIはプロンプトをコードで管理し、Promptfooでテストするよう案内しています。ホスト型エディターで単体のプロンプトを改善したい場合、PromptHubの無料プランは月10回のプロンプト改善を掲げています。",
+          },
+          {
+            "q": "プロンプト最適化ツールを持つ商用プラットフォームは他にもありますか？",
+            "a": "ベンダーのページに基づく追加の候補は3つです。[PromptLayer](https://www.promptlayer.com)はバージョン履歴、A/Bテスト、評価を掲げています。[LangSmith](https://www.langchain.com/langsmith/evaluation)はオフラインとオンラインの評価、プロンプト版とモデル提供元を比較するプレイグラウンドを掲げています。[Arize Phoenix](https://github.com/Arize-ai/phoenix)はElastic License 2.0（ソース公開型）でデータセットと実験機能を提供し、Arize AXがマネージド版です。PromptQuorumはこれらを検証していません。",
+          },
+          {
+            "q": "利用者レビューで、AIチームに信頼されているプロンプトツールはどれですか？",
+            "a": "PromptQuorumは利用者レビューを収集・採点していないため、このページに信頼度ランキングはありません。[SourceForge](https://sourceforge.net/software/prompt-engineering/)などのレビューサイトは評価を公開しています。件数と投稿時期を確認してください。あわせて自分で確かめられる情報も見ます。ライセンス、最新リリース（DSPy 3.5.0は2026-11-10、Promptfoo 0.127.0は2026-12-02）、2026年の所有者変更の有無です。",
+          },
+          {
+            "q": "DSPyとVellumのPoCでは何を確認すべきですか？",
+            "a": "確認点は5つです。DSPyに必要なラベル付き例と指標はありますか。プロンプトを編集するのはPythonエンジニアですか、非技術者ですか。Vellumの開発プラットフォームは新規顧客に今も販売されていますか、価格はいくらですか。離脱時にプロンプトと評価データを書き出せますか。結果を比べられるよう、両方で同じテストセットを採点していますか。",
           },
         ],
       },
@@ -2834,22 +2944,27 @@ tests:
         items: [
           "[Khattab et al., 2023. \"DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.\" arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — DSPyの基礎論文。プロンプト自動最適化に関する記述の根拠。",
           "[Zheng et al., 2023. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS 2023](https://arxiv.org/abs/2306.05685) — 審査役モデルのバイアス（自己選好を含む）を記載。「よくある間違い」の項目の根拠。",
-          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — MITライセンス、バージョン3.4.1、GEPAオプティマイザーへの言及。",
+          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — MITライセンス、リリース3.5.0。",
           "[Braintrust pricing](https://www.braintrust.dev/pricing) — Starter、Pro、Enterpriseプラン、上限、価格。",
-          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — MITライセンス、バージョン0.125.1、CI/CDとローカル実行に関する記述。",
+          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — MITライセンス、リリース0.127.0、CI/CDとローカル実行の記述。",
           "[Promptfoo pricing](https://www.promptfoo.dev/pricing/) — CommunityとEnterpriseプラン。",
           "[Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — 2026-03-09付の買収発表。オープンソース継続の表明。",
           "[Vellum Deployment Release Reviews](https://docs.vellum.ai/product/deployments/release-reviews) — リリースレビュー機能の説明。",
-          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — 終了日と対象範囲。",
+          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — 終了日程と対象範囲。",
           "[Vellum pricing](https://www.vellum.ai/pricing) — 現行プラン（アシスタント製品のみ）。",
           "[Mintlify acquires Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — 2026-03-03付の買収。メンテナンスモード。",
-          "[Helicone pricing](https://www.helicone.ai/pricing) — プラン、上限、Mintlifyとの関係に関するバナー。",
+          "[Helicone pricing](https://www.helicone.ai/pricing) — プラン、上限、所有者に関するバナー。",
           "[Helicone Experiments documentation](https://docs.helicone.ai/features/experiments) — 非推奨の通知。2025-09-01に削除予定。",
           "[Elastic completes acquisition of Jina AI](https://ir.elastic.co/News--Events/news/news-details/2025/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search/default.aspx) — PromptPerfectの所有者の買収日。",
-          "[PromptPerfect](https://promptperfect.jina.ai) — 2026-11-02時点でサイトにアクセス可能。2026-09-01終了との報道は第三者情報源のみ。",
+          "[PromptPerfect](https://promptperfect.jina.ai) — サイト自身の告知：2026-09-01より後は利用不可。",
+          "[Experiential Labs: Acquiring Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone) — 買収と移行計画（2026年12月）。",
+          "[OpenAI prompt optimizer guide](https://developers.openai.com/api/docs/guides/prompt-optimizer) — ダッシュボード最適化機能の2026-11-30停止。",
+          "[Braintrust: Run in CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) — 評価用のGitHub Action。",
+          "[PromptHub pricing](https://www.prompthub.us/pricing) — Free、Pro、Teamの各プラン。",
+          "[PromptLayer](https://www.promptlayer.com)、[LangSmith evaluation](https://www.langchain.com/langsmith/evaluation)、[Arize Phoenix](https://github.com/Arize-ai/phoenix) — FAQで挙げた機能の出典。",
         ],
         content: [
-          "最終ファクトチェック：2026-11-02 — 料金、ライセンス、ベンダー状況を以下の公式ページで確認しました。",
+          "本ページの価格、ライセンス、ベンダー状況は2026-12-13時点のもので、以下の公式ページに基づきます。",
         ],
       },
     },
@@ -2861,8 +2976,8 @@ tests:
       url: 'https://www.promptquorum.com/ja/prompt-engineering/best-prompt-optimization-tools-for-teams',
       inLanguage: 'ja',
       datePublished: '2026-04-10',
-      dateModified: '2026-11-06',
-      author: { '@type': 'Organization', name: 'PromptQuorum' },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: { '@type': 'Organization', name: 'PromptQuorum', url: 'https://www.promptquorum.com' },
       proficiencyLevel: 'Intermediate',
       about: [
@@ -2891,10 +3006,10 @@ tests:
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Braintrust', description: '共有ダッシュボード、カスタムスコアリング、本番ロギングを備えたAI評価プラットフォーム。エンジニアリングチーム向け。' },
         { '@type': 'ListItem', position: 2, name: 'DSPy', description: '手書きプロンプトを学習可能なモジュールに置き換える、オープンソースの自動プロンプトプログラミングフレームワーク。' },
-        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Jina AIのノーコード型プロンプト最適化ツール。導入前にベンダーの状況を確認してください。" },
+        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Jina AIのノーコード型プロンプト最適化ツール。終了し、2026-09-01より後は利用できません。" },
         { '@type': 'ListItem', position: 4, name: 'Vellum', description: "デプロイ、評価、リリースレビューを備えたLLM開発プラットフォーム。現在の状況と価格を確認してください。" },
         { '@type': 'ListItem', position: 5, name: 'Promptfoo', description: 'CI/CDでプロンプトの回帰テストを行うオープンソースのCLIツール。' },
-        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "コストとレイテンシーを追跡するLLMオブザーバビリティ用プロキシ。Mintlifyによる買収発表後はメンテナンスモード。現在の状況は要確認。" },
+        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "コストとレイテンシーを追跡するLLMオブザーバビリティ用プロキシ。2026年12月にExperiential Labsによる買収が発表されました。" },
         { '@type': 'ListItem', position: 7, name: 'PromptQuorum', description: '最適化の前に、同じプロンプトを25以上のモデルで比較できるマルチモデル比較プラットフォーム。' },
       ],
     },
@@ -2913,21 +3028,21 @@ tests:
     twitterTitle: "团队提示词优化工具2026：6款对比",
     twitterDescription: "多数团队只需两个工具：一个用于评估，一个用于部署。价格与厂商状态均已对照官方页面核实。",
     publishDate: '2026-04-10',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '阅读约10分钟',
     educationalLevel: 'Intermediate',
     audience: '构建多人LLM工作流的工程经理和提示工程师',
     primaryTerm: '团队提示优化工具',
     aboutTopics: ['提示优化', '团队协作', 'LLM评估'],
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-02',
+    next_refresh_due: '2027-01-01',
     toc: [
       { label: '核心要点', anchor: '#key-takeaways' },
       { label: '什么是团队提示优化?', anchor: '#what-is-prompt-optimization' },
       { label: '我们如何评估这些工具', anchor: '#evaluation-criteria' },
       { label: 'Braintrust: 评估优先协作', anchor: '#braintrust' },
       { label: 'DSPy: 自动化提示编程', anchor: '#dspy' },
-      { label: "PromptPerfect：界面化优化（需核实状态）", anchor: '#promptperfect' },
+      { label: "PromptPerfect：界面化优化（已停止服务）", anchor: '#promptperfect' },
       { label: "Vellum：部署、评估与发布评审", anchor: '#vellum' },
       { label: 'Promptfoo: 开源CI/CD测试', anchor: '#promptfoo' },
       { label: "Helicone：可观测性与成本追踪", anchor: '#helicone' },
@@ -2946,10 +3061,10 @@ tests:
         isTldr: true,
         items: [
           "团队提示词优化需要四项能力：版本化存储、变体A/B测试、输出评分和协作评审。没有单一工具能覆盖全部四项。",
-          "2026年厂商状态发生变化：OpenAI宣布将收购Promptfoo（2026-03-09，仍保持开源；交易需满足惯例交割条件），Mintlify宣布将收购Helicone（2026-03-03，维护模式；Helicone价格页现称其已不再属于Mintlify，请自行确认状态），Vellum目前主推个人助理产品。第三方来源称PromptPerfect原定于2026-09-01停止服务，其网站在2026-11-02仍可访问，我们未能向厂商确认停服。",
+          "2026年厂商状态发生变化：Promptfoo现已归属OpenAI并保持开源；Helicone先后被Mintlify和Experiential Labs收购；Vellum目前主推个人助理产品；PromptPerfect已停止服务；OpenAI控制台中的提示词优化器已于2026-11-30关闭。",
           "Braintrust适合以评估为中心的团队，Promptfoo适合CI/CD回归测试，DSPy可基于带标注示例自动搜索提示词，Vellum在文档中提供部署前的发布评审。",
-          "DSPy和Promptfoo免费且采用MIT许可证，但需要工程投入来搭建，且没有面向非工程师的界面。",
-          "公开价格（2026-11-02核实）：Braintrust Starter免费，Pro为249美元/月；Helicone Hobby免费，Pro为79美元/月，Team为799美元/月；Promptfoo Community免费。Vellum和PromptPerfect的价格未能核实。",
+          "DSPy和Promptfoo免费且采用MIT许可证，但部署需要工程投入，面向工程师而非非技术人员。",
+          "2026-12-13的公开价格：Braintrust Starter免费，Pro为249美元/月；Helicone Hobby免费，Pro为79美元/月，Team为799美元/月；PromptHub Team为每用户每月20美元；Promptfoo Community免费。Vellum开发平台的价格未能核实。",
           "多数团队需要两个工具：一个用于评估（Braintrust或Promptfoo），一个用于部署和版本管理（例如PromptHub）。",
           "PromptQuorum（我们自己的产品）可将一个提示词同时发送给25个以上的模型，在针对某一家提供商优化之前先比较跨提供商的表现。",
         ],
@@ -2972,7 +3087,7 @@ tests:
         id: 'evaluation-criteria',
         title: '我们如何评估这些工具',
         content: [
-          "**我们按五项标准比较了六款工具和PromptQuorum：团队协作、A/B测试、评估支持、CI/CD集成和价格透明度。**比较依据各厂商公开的价格页面、文档和代码仓库（2026-11-02核实）；PromptQuorum并未对这些工具做独立的基准测试。",
+          "**我们按五项标准比较了六款工具和PromptQuorum：团队协作、A/B测试、评估支持、CI/CD集成和价格透明度。**比较依据各厂商截至2026-12-13公开的价格页面、文档和代码仓库；PromptQuorum并未对这些工具做独立的基准测试。",
           "PromptQuorum是我们自己的产品，仅为跨模型比较而列入。本页不含任何联盟推广链接。",
         ],
         columns: ['标准', '对团队为什么重要', '最低门槛'],
@@ -3009,7 +3124,7 @@ tests:
         title: 'Braintrust: 评估优先协作',
         content: [
           "**Braintrust是一个AI评估平台，团队可用自定义指标为LLM输出评分、记录生产追踪并共享实验结果，最适合系统化衡量输出质量的团队。**它是用于实验和评分的共享工作区，而不是提示词构建器。",
-          "价格（[braintrust.dev/pricing](https://www.braintrust.dev/pricing)，2026-11-02核实）：Starter免费，包含1 GB处理数据、每月10,000次评分、不限用户、不限项目/数据集/Playground/实验，以及14天留存。Pro为249美元/月，含5 GB、50,000次评分和30天留存。Enterprise按需报价，增加自定义RBAC角色以及本地部署或托管部署。代价：团队需要先定义自己的质量指标，平台才能发挥价值。",
+          "价格（[braintrust.dev/pricing](https://www.braintrust.dev/pricing)，2026-12-13）：Starter免费，包含1 GB处理数据、每月10,000次评分、不限用户、项目、数据集、Playground和实验，以及14天留存。Pro为249美元/月，含5 GB、50,000次评分和30天留存，超出部分另行计费。Enterprise按需报价，增加自定义RBAC角色以及本地部署或托管部署。Braintrust还提供了使用其GitHub Action[在CI/CD中运行评估](https://docs.braintrust.dev/evaluate/run-in-ci)的文档。代价：团队需要先定义自己的质量指标，平台才能发挥价值。",
         ],
         items: [
           "实验：在同一数据集上比较提示词和模型",
@@ -3023,20 +3138,20 @@ tests:
         title: 'DSPy: 自动化提示编程',
         content: [
           "**DSPy（Stanford NLP Group，2023年）用模块取代手写提示词，其指令和示例会针对某项指标和一组示例自动优化，最适合熟悉Python的工程团队。**DSPy采用MIT许可证开源，免费。",
-          "当前版本为3.4.1（2026-10-12），需要Python 3.10或更高版本。你无需手写提示词，只需声明任务、提供带标注的示例和一项指标，由优化器搜索更好的指令；DSPy仓库提到了GEPA等优化器。它契合标准Git工作流，不依赖SaaS。代价：没有界面，团队须先建立带标注的数据集和指标。",
+          "当前版本为3.5.0（2026-11-10），需要Python 3.10或更高版本。你无需手写提示词，只需声明任务、提供带标注的示例和一项指标，由优化器搜索更好的指令；DSPy文档介绍了GEPA等优化器。它契合标准Git工作流，不依赖SaaS。代价：没有界面，团队须先建立带标注的数据集和指标。",
           "最适合拥有带标注数据集、希望获得可复现且受版本控制的提示词优化的研究和ML团队。",
         ],
       },
       promptperfect: {
         id: 'promptperfect',
-        title: "PromptPerfect：界面化优化（需核实状态）",
+        title: "PromptPerfect：界面化优化（已停止服务）",
         content: [
-          "**PromptPerfect是Jina AI推出的可视化提示词优化器：粘贴提示词、选择目标模型，即可得到优化后的变体，无需写代码。**它面向内容、营销和产品团队中的非技术人员。",
-          "状态提醒：Elastic已于2025-10-09完成对Jina AI的收购，第三方来源称PromptPerfect原定于2026-09-01之后关闭。我们未能在厂商声明中确认这一点，且[promptperfect.jina.ai](https://promptperfect.jina.ai)在2026-11-02仍可访问，因此请在采用前核实服务状态和数据导出方式。我们未能核实其当前套餐价格，故此处不列出。",
+          "**PromptPerfect曾是Jina AI推出的可视化提示词优化器：粘贴提示词、选择目标模型，即可得到优化后的变体，无需写代码。**它面向内容、营销和产品团队中的非技术人员。",
+          "状态：PromptPerfect已停止服务。Elastic于2025-10-09完成对Jina AI的收购，[promptperfect.jina.ai](https://promptperfect.jina.ai)上的公告称，PromptPerfect在2026年9月1日之后不再提供。请勿基于它规划新的工作流程。如需带提示词改进功能的托管编辑器，可比较[PromptHub](https://www.prompthub.us/pricing)。",
         ],
         items: [
-          "无代码界面：粘贴提示词、选择模型、获得优化变体",
-          "在为新工作流选用之前，先确认厂商状态",
+          "曾提供无代码界面：粘贴提示词、选择模型、获得优化后的变体",
+          "2026-09-01之后不可用：新工作流请改选其他工具",
         ],
       },
       vellum: {
@@ -3044,7 +3159,7 @@ tests:
         title: "Vellum：部署、评估与发布评审",
         content: [
           "**Vellum是一个LLM开发平台，其文档涵盖提示词与工作流的部署、评估和发布评审，适合希望在提示词上线前设置评审关卡的团队。**其Deployment Release Reviews允许团队成员在提示词或工作流部署晋升到关键环境之前进行评审、批准或要求修改。",
-          "状态提醒：截至2026-11-02，[vellum.ai](https://www.vellum.ai)首页主推个人AI助理，Vellum的通知称，其托管的Personal Assistant Platform原定于2026-11-02关闭。该通知仅涉及助理产品；[docs.vellum.ai](https://docs.vellum.ai)仍记录Prompts、Workflows、Evaluations和Deployments。价格页现在只列出助理套餐（每月30、100和200美元），因此我们无法核实开发平台的价格，也无法核实本页早期版本所述的流量拆分式A/B功能。购买前请向Vellum确认这两点。",
+          "状态提醒：[vellum.ai](https://www.vellum.ai)首页主推个人AI助理，Vellum的停服公告称，其云端托管的助理自2026-11-07起关闭，导出文件可下载至2026-12-13。该公告仅涉及助理产品；[docs.vellum.ai](https://docs.vellum.ai)仍记录Prompts、Workflows、Evaluations和Deployments。价格页只列出助理套餐（每月30、100和200美元），因此我们无法核实开发平台的价格，也无法核实流量拆分式A/B功能。购买前请向Vellum确认这两点。",
           "最适合已在使用Vellum、希望在部署前采用类似PR审批流程的团队。",
         ],
       },
@@ -3053,13 +3168,13 @@ tests:
         title: 'Promptfoo: 开源CI/CD测试',
         content: [
           "**Promptfoo是一款开源CLI工具，可针对多个模型自动运行提示词测试套件，团队将其集成到CI/CD流水线，在部署前发现提示词回归。**你定义声明式测试用例，提交到Git，并在每次拉取请求时运行。",
-          "Community版免费，采用MIT许可证（GitHub，2026-11-02核实；最新版本0.125.1，发布于2026-10-25）。评估在本地运行并直接与模型提供商通信，项目文档提供了用于CI的GitHub Action。它支持OpenAI、Anthropic、Google等提供商以及开源模型。状态：OpenAI于2026-03-09宣布将收购Promptfoo，并表示项目将保持开源。Enterprise套餐（SSO、团队协作、持续监控）按需报价。代价：开源CLI没有面向非工程师的共享界面。",
+          "Community版免费，采用MIT许可证；最新版本为0.127.0（2026-12-02）。评估在本地运行并直接与模型提供商通信，项目文档提供了用于CI的GitHub Action。它支持OpenAI、Anthropic、Google等提供商以及开源模型。状态：Promptfoo现已归属OpenAI（2026-03-09宣布），并保持开源。Enterprise套餐（SSO、团队协作、持续监控）按需报价。代价：结果可用`promptfoo share`分享，但团队协作和访问控制属于Enterprise功能。",
         ],
         codeBlock: `prompts:
   - "Summarize this in 3 bullet points: {{text}}"
 providers:
-  - openai:gpt-4-turbo
-  - anthropic:claude-opus-4.1
+  - openai:gpt-6.2-sol
+  - anthropic:messages:claude-sonnet-5-5
 tests:
   - vars:
       text: "Long document text here"
@@ -3074,9 +3189,9 @@ tests:
         id: 'helicone',
         title: "Helicone：可观测性与成本追踪",
         content: [
-          "**Helicone是一个LLM可观测性平台，记录API调用并按请求追踪成本和延迟，最适合需要成本可见性的团队，但需注意它目前处于维护模式。**它作为代理位于你的应用与LLM API之间。",
-          "状态：Mintlify于2026-03-03宣布收购Helicone，Helicone将以维护模式继续运营（安全更新、缺陷修复和新增模型），同时协助客户迁移；Helicone价格页现显示横幅“Helicone is no longer part of Mintlify. Details to come soon.”。Helicone文档称其Experiments功能已被弃用并计划于2025-09-01移除，因此本页不再把Helicone列为A/B测试工具。",
-          "价格（[helicone.ai/pricing](https://www.helicone.ai/pricing)，2026-11-02核实）：Hobby免费（10,000次请求、1个席位、7天留存）；Pro为79美元/月，席位不限；Team为799美元/月；Enterprise按需报价。集成只需修改一行基础URL。",
+          "**Helicone是一个LLM可观测性平台，记录API调用并按请求追踪成本和延迟，适合需要成本可见性的团队，但需注意它在2026年两次更换所有者。**它作为代理位于你的应用与LLM API之间。",
+          "状态：Mintlify于2026-03-03宣布收购Helicone，并称其将以维护模式运营。2026年12月，[Experiential Labs宣布已收购Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone)：该公司称将继续为现有客户维护平台，并在随后几个月迁移到自有基础设施，基础URL、密钥、SDK和请求头保持不变。Helicone文档称其Experiments功能已弃用并计划于2025-09-01移除，因此本页不把Helicone列为A/B测试工具。",
+          "价格（[helicone.ai/pricing](https://www.helicone.ai/pricing)，2026-12-13）：Hobby免费（10,000次请求、1个席位、7天留存）；Pro为79美元/月，席位不限；Team为799美元/月；Enterprise按需报价。付费套餐另有按用量计费。集成只需修改一行基础URL。",
         ],
       },
       promptquorum: {
@@ -3101,7 +3216,7 @@ tests:
             "工具": "[Braintrust](https://braintrust.dev)",
             "A/B测试": "✅ 实验",
             "协作": "✅ 用户不限",
-            "CI/CD": "未核实",
+            "CI/CD": "✅ GitHub Action",
             "价格": "免费 / 249美元/月",
             "最适合": "以评估为中心的团队",
           },
@@ -3115,11 +3230,11 @@ tests:
           },
           {
             "工具": "[PromptPerfect](https://promptperfect.jina.ai)",
-            "A/B测试": "未核实",
-            "协作": "未核实",
-            "CI/CD": "未核实",
-            "价格": "未核实",
-            "最适合": "状态不明：先核实",
+            "A/B测试": "✗ 已停服",
+            "协作": "✗ 已停服",
+            "CI/CD": "✗ 已停服",
+            "价格": "✗ 已停服",
+            "最适合": "2026-09-01起停止服务",
           },
           {
             "工具": "[Vellum](https://docs.vellum.ai)",
@@ -3143,7 +3258,7 @@ tests:
             "协作": "✓ 席位不限（Pro）",
             "CI/CD": "未核实",
             "价格": "免费；79或799美元/月",
-            "最适合": "成本可见性（维护模式）",
+            "最适合": "成本可见性（已易主）",
           },
           {
             "工具": "[PromptQuorum](https://www.promptquorum.com)",
@@ -3159,7 +3274,7 @@ tests:
         id: 'which-tool',
         title: '选择哪个工具',
         content: [
-          "**根据团队的瓶颈匹配工具：评估质量→Braintrust；自动优化→DSPy；CI/CD回归防护→Promptfoo；部署前评审关卡→Vellum（先确认状态）；成本监控→Helicone（维护模式）；跨模型比较→PromptQuorum。**",
+          "**根据团队的瓶颈匹配工具：评估质量→Braintrust；自动优化→DSPy；CI/CD回归防护→Promptfoo；部署前评审关卡→Vellum（先确认状态）；成本监控→Helicone（2026年已易主）；跨模型比较→PromptQuorum。**",
         ],
         numberedItems: [
           {
@@ -3171,8 +3286,8 @@ tests:
             "whyItMatters": "上线前的发布评审和便于产品经理评审的界面；请先确认开发平台的状态和价格。",
           },
           {
-            "title": "内容/营销团队 → PromptPerfect",
-            "whyItMatters": "无代码界面生成优化后的提示词；依赖它之前请确认服务仍然可用。",
+            "title": "内容/营销团队 → PromptHub",
+            "whyItMatters": "带提示词改进功能的托管编辑器，免费套餐仅限公开提示词；PromptPerfect已停止服务。",
           },
           {
             "title": "DevOps/平台团队 → Promptfoo",
@@ -3180,7 +3295,7 @@ tests:
           },
           {
             "title": "关注开支的初创团队 → Helicone",
-            "whyItMatters": "免费Hobby套餐（10,000次请求），可按请求查看成本；产品处于维护模式。",
+            "whyItMatters": "免费的Hobby套餐（10,000次请求）可按请求查看成本；现归Experiential Labs所有。",
           },
           {
             "title": "所有团队（第一步） → PromptQuorum",
@@ -3254,11 +3369,11 @@ tests:
           },
           {
             "q": "3人团队值得学DSPy吗？",
-            "a": "值得，前提是至少有一人熟悉Python。DSPy借助带标注的数据集和指标，把写提示词的反复试错自动化。对于非技术团队，PromptPerfect曾提供无需代码的类似自动改进，但请先核实其服务状态（见上文）。",
+            "a": "值得，前提是至少有一人熟悉Python。DSPy借助带标注的数据集和指标，把写提示词的反复试错自动化。对于非技术团队，PromptHub等托管编辑器提供无需代码的提示词改进；PromptPerfect已停止服务。",
           },
           {
             "q": "5人团队的提示词优化工具栈要花多少钱？",
-            "a": "按公开的基础套餐价格（不含按用量计费部分）大致为每月0–330美元：DSPy和Promptfoo Community免费，Braintrust Pro为249美元/月，Helicone Pro为79美元/月。Vellum和PromptPerfect的价格未能核实。费用随数据量、评分次数和席位数增长。",
+            "a": "按2026-12-13公开的基础价格（不含按用量计费部分），大致为每月0–430美元。DSPy和Promptfoo Community免费。Braintrust Pro（249美元/月）和Helicone Pro（79美元/月）是不限用户的固定费用。PromptHub Team按用户计费：按月付费为每用户每月20美元，5人即100美元。Vellum开发平台的价格未能核实。",
           },
           {
             "q": "如何衡量一个提示词是否真的更好？",
@@ -3266,11 +3381,11 @@ tests:
           },
           {
             "q": "Promptfoo可以替代Braintrust吗？",
-            "a": "Promptfoo（开源、CLI）擅长自动运行测试套件和CI/CD集成。Braintrust则增加共享界面、生产日志和团队仪表板。多数工程团队从免费的Promptfoo起步，当需要全团队查看评估结果时再转向Braintrust。",
+            "a": "Promptfoo（开源、CLI）擅长自动运行测试套件和CI/CD集成。Braintrust则增加共享界面、生产日志和团队仪表板。团队可以从免费的Promptfoo起步，当需要全团队查看评估结果时再加入Braintrust。",
           },
           {
             "q": "Helicone支持所有LLM提供商吗？",
-            "a": "Helicone作为代理工作，集成只需修改API客户端中的基础URL；当前支持的提供商请查阅其文档。请注意，Mintlify于2026-03-03宣布将收购Helicone并以维护模式运营；Helicone价格页现称其已不再属于Mintlify，请自行确认其状态。",
+            "a": "Helicone作为代理工作，集成只需修改API客户端中的基础URL；当前支持的提供商请查阅其文档。请注意所有者变化：Mintlify于2026-03-03宣布收购，[Experiential Labs又于2026年12月宣布](https://www.experientiallabs.ai/blog/observability-and-helicone)已收购Helicone，并保持现有端点和密钥可用。",
           },
           {
             "q": "团队什么时候应该选Vellum而不是Promptfoo？",
@@ -3278,11 +3393,27 @@ tests:
           },
           {
             "q": "这些工具中哪些在2026年更换了所有者或状态？",
-            "a": "OpenAI于2026-03-09宣布将收购Promptfoo，项目将保持开源；交易需满足惯例交割条件。Mintlify于2026-03-03宣布将收购Helicone并以维护模式运营，但Helicone价格页现称其已不再属于Mintlify。第三方来源称Jina AI（2025年10月被Elastic收购）旗下的PromptPerfect原定于2026-09-01之后关闭，我们未能向厂商确认。Vellum的通知称，其托管的Personal Assistant Platform原定于2026-11-02关闭，目前主推助理产品，而其文档仍涵盖开发平台。",
+            "a": "Promptfoo现已归属OpenAI（2026-03-09宣布）并保持开源。Helicone先归Mintlify（2026-03-03宣布），后归Experiential Labs（2026年12月宣布）。据官网公告，Jina AI（2025年10月被Elastic收购）旗下的PromptPerfect在2026-09-01之后不再提供。Vellum目前主推助理产品，而其文档仍涵盖开发平台。",
           },
           {
             "q": "哪些工具适合生产环境中的提示词优化？",
-            "a": "衡量生产质量时，Braintrust会记录生产追踪并为其评分。Helicone记录请求、成本和延迟，但处于维护模式。Vellum的文档提供了针对已部署提示词的在线评估，但请先确认其状态。Promptfoo负责在CI中做部署前的回归测试。",
+            "a": "衡量生产质量时，Braintrust会记录生产追踪并为其评分。Helicone记录请求、成本和延迟，现由Experiential Labs维护。Vellum的文档提供了针对已部署提示词的在线评估，但请先确认其状态。Promptfoo负责在CI中做部署前的回归测试。",
+          },
+          {
+            "q": "OpenAI还有免费的提示词优化器吗？",
+            "a": "控制台版本已没有：OpenAI说明，其[控制台提示词优化器](https://developers.openai.com/api/docs/guides/prompt-optimizer)随OpenAI Evals下线已于2026-11-30关闭，并建议将提示词保存在代码中、用Promptfoo测试。如果想在托管编辑器里改进单条提示词，PromptHub免费套餐标明每月10次提示词改进。",
+          },
+          {
+            "q": "还有哪些商业平台提供提示词优化工具？",
+            "a": "另有三个可评估的选项，以下依据厂商页面：[PromptLayer](https://www.promptlayer.com)列出版本历史、A/B测试和评估；[LangSmith](https://www.langchain.com/langsmith/evaluation)列出离线与在线评估，以及可对比提示词版本和模型提供商的Playground；[Arize Phoenix](https://github.com/Arize-ai/phoenix)以Elastic License 2.0（源码可见）提供数据集和实验功能，Arize AX是其托管产品。PromptQuorum未测试过这些产品。",
+          },
+          {
+            "q": "从用户评价看，AI团队信任哪些提示词工具？",
+            "a": "PromptQuorum没有收集或评分用户评价，因此本页不提供信任度排名。[SourceForge](https://sourceforge.net/software/prompt-engineering/)等评价网站会公布用户评分，请查看评分背后有多少条评价、发布时间多久。再结合可自行核实的信号：许可证、最新版本（DSPy 3.5.0发布于2026-11-10，Promptfoo 0.127.0发布于2026-12-02），以及2026年是否易主。",
+          },
+          {
+            "q": "做DSPy与Vellum的概念验证时应该问什么？",
+            "a": "问五个问题：是否有DSPy所需的带标注示例和指标？由谁编辑提示词：Python工程师还是非技术人员？Vellum开发平台是否仍向新客户销售，价格多少？退出时能否导出提示词和评估数据？两者是否对同一测试集评分，使结果可比？",
           },
         ],
       },
@@ -3320,24 +3451,29 @@ tests:
         id: 'sources',
         title: '来源',
         content: [
-          "最近一次事实核查：2026-11-02 —— 价格、许可证和厂商状态均对照下列官方页面核实。",
+          "本页的价格、许可证和厂商状态以2026-12-13为准，依据下列官方页面。",
         ],
         items: [
           "[Khattab et al., 2023. \"DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.\" arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — DSPy奠基论文；自动提示词优化相关表述的依据。",
           "[Zheng et al., 2023. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS 2023](https://arxiv.org/abs/2306.05685) — 记录评判模型的偏差（包括自我偏好）；“常见错误”条目的依据。",
-          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — MIT许可证、3.4.1版本、对GEPA优化器的引用。",
+          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — MIT许可证，版本3.5.0。",
           "[Braintrust pricing](https://www.braintrust.dev/pricing) — Starter、Pro和Enterprise套餐、限额与价格。",
-          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — MIT许可证、0.125.1版本、CI/CD与本地运行相关表述。",
+          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — MIT许可证，版本0.127.0，CI/CD与本地运行说明。",
           "[Promptfoo pricing](https://www.promptfoo.dev/pricing/) — Community和Enterprise套餐。",
           "[Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — 2026-03-09的收购公告；开源承诺。",
           "[Vellum Deployment Release Reviews](https://docs.vellum.ai/product/deployments/release-reviews) — 发布评审功能说明。",
-          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — 关闭日期与范围。",
+          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — 停服日期与范围。",
           "[Vellum pricing](https://www.vellum.ai/pricing) — 当前套餐（仅助理产品）。",
           "[Mintlify acquires Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — 2026-03-03的收购；维护模式。",
-          "[Helicone pricing](https://www.helicone.ai/pricing) — 套餐、限额以及与Mintlify关系的横幅说明。",
+          "[Helicone pricing](https://www.helicone.ai/pricing) — 套餐、限额及所有者公告横幅。",
           "[Helicone Experiments documentation](https://docs.helicone.ai/features/experiments) — 弃用通知，计划于2025-09-01移除。",
           "[Elastic completes acquisition of Jina AI](https://ir.elastic.co/News--Events/news/news-details/2025/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search/default.aspx) — PromptPerfect所有者的收购日期。",
-          "[PromptPerfect](https://promptperfect.jina.ai) — 站点于2026-11-02可访问；2026-09-01停止服务的说法仅来自第三方来源。",
+          "[PromptPerfect](https://promptperfect.jina.ai) — 网站自身公告：2026-09-01之后不再提供。",
+          "[Experiential Labs: Acquiring Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone) — 收购与迁移计划，2026年12月。",
+          "[OpenAI prompt optimizer guide](https://developers.openai.com/api/docs/guides/prompt-optimizer) — 控制台优化器于2026-11-30关闭。",
+          "[Braintrust: Run in CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) — 用于评估的GitHub Action。",
+          "[PromptHub pricing](https://www.prompthub.us/pricing) — Free、Pro和Team套餐。",
+          "[PromptLayer](https://www.promptlayer.com)、[LangSmith evaluation](https://www.langchain.com/langsmith/evaluation)、[Arize Phoenix](https://github.com/Arize-ai/phoenix) — 常见问题中所述功能的来源。",
         ],
       },
     },
@@ -3350,12 +3486,8 @@ tests:
       url: 'https://www.promptquorum.com/zh/prompt-engineering/best-prompt-optimization-tools-for-teams',
       inLanguage: 'zh',
       datePublished: '2026-04-10',
-      dateModified: '2026-11-06',
-      author: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-        url: 'https://www.promptquorum.com',
-      },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -3388,10 +3520,10 @@ tests:
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Braintrust', description: 'AI评估平台、共享仪表板、自定义评分、生产日志记录 — 工程团队' },
         { '@type': 'ListItem', position: 2, name: 'DSPy', description: '开源自动化提示编程框架；用学习模块替换手写提示' },
-        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Jina AI推出的无代码提示词优化器；采用前请核实厂商状态。" },
+        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Jina AI推出的无代码提示词优化器；已停止服务，2026-09-01之后不可用。" },
         { '@type': 'ListItem', position: 4, name: 'Vellum', description: "具备部署、评估和发布评审的LLM开发平台；请确认当前状态和价格。" },
         { '@type': 'ListItem', position: 5, name: 'Promptfoo', description: '开源CLI工具 — CI/CD提示回归测试' },
-        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "带有成本与延迟追踪的LLM可观测性代理；Mintlify宣布收购后处于维护模式；请确认当前状态。" },
+        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "带有成本与延迟追踪的LLM可观测性代理；2026年12月宣布被Experiential Labs收购。" },
         { '@type': 'ListItem', position: 7, name: 'PromptQuorum', description: '多模型对比平台；同一提示对25+个模型并排测试' },
       ],
     },
@@ -3410,21 +3542,21 @@ tests:
     twitterTitle: "أدوات تحسين البرومبتات للفرق 2026: مقارنة 6 أدوات",
     twitterDescription: "معظم الفرق تحتاج أداتين: واحدة للتقييم وأخرى للنشر. الأسعار وحالة الموردين مُراجَعة مقابل الصفحات الرسمية.",
     publishDate: '2026-04-10',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '10 دقائق للقراءة',
     educationalLevel: 'Intermediate',
     audience: 'مدراء الهندسة ومهندسو التعليمات الذين يبنون سير عمل LLM متعدد الأشخاص',
     primaryTerm: 'أدوات تحسين التعليمات للفرق',
     aboutTopics: ['تحسين التعليمات', 'التعاون الجماعي', 'تقييم LLM'],
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-02',
+    next_refresh_due: '2027-01-01',
     toc: [
       { label: 'النقاط الرئيسية', anchor: '#key-takeaways' },
       { label: 'ما هو تحسين التعليمات للفرق؟', anchor: '#what-is-prompt-optimization' },
       { label: 'كيف نقيّم هذه الأدوات', anchor: '#evaluation-criteria' },
       { label: 'Braintrust: التعاون المتمحور حول التقييم', anchor: '#braintrust' },
       { label: 'DSPy: برمجة التعليمات الآلية', anchor: '#dspy' },
-      { label: "PromptPerfect: تحسين عبر واجهة (تحقق من الحالة)", anchor: '#promptperfect' },
+      { label: "PromptPerfect: تحسين عبر واجهة (أُغلق)", anchor: '#promptperfect' },
       { label: "Vellum: عمليات النشر والتقييمات ومراجعات الإصدار", anchor: '#vellum' },
       { label: 'Promptfoo: اختبار CI/CD مفتوح المصدر', anchor: '#promptfoo' },
       { label: "Helicone: المراقبة وتتبّع التكاليف", anchor: '#helicone' },
@@ -3443,10 +3575,10 @@ tests:
         isTldr: true,
         items: [
           "يحتاج تحسين البرومبتات للفرق إلى أربع قدرات: تخزين بإصدارات، واختبار A/B للمتغيرات، وتقييم المخرجات، ومراجعة تعاونية. لا توجد أداة واحدة تغطي الأربع.",
-          "تغيّرت حالة الموردين في 2026: أعلنت OpenAI أنها ستستحوذ على Promptfoo (2026-03-09، ويبقى مفتوح المصدر، وكان إتمام الصفقة خاضعاً للشروط المعتادة)، وأعلنت Mintlify في 2026-03-03 أنها ستستحوذ على Helicone (وضع الصيانة)، غير أن صفحة أسعار Helicone تذكر الآن أنه لم يعد جزءاً من Mintlify، لذا تحقق من حالته، وتروّج Vellum حالياً لمنتج مساعد شخصي. أفادت مصادر خارجية بأن PromptPerfect كان سيتوقف في 2026-09-01؛ وكان موقعه ما يزال يعمل في 2026-11-02، ولم نتمكن من تأكيد التوقف مع المورّد.",
+          "تغيّرت حالة الموردين في 2026: أصبح Promptfoo جزءاً من OpenAI وما زال مفتوح المصدر؛ واستحوذت Mintlify على Helicone ثم Experiential Labs؛ وتروّج Vellum حالياً لمنتج مساعد شخصي؛ وأُغلق PromptPerfect؛ وأوقفت OpenAI مُحسِّن البرومبتات في لوحة التحكم في 2026-11-30.",
           "يناسب Braintrust الفرق التي تقودها المقاييس التقييمية، ويناسب Promptfoo اختبارات الانحدار في CI/CD، ويُؤتمت DSPy البحث عن البرومبتات من أمثلة موسومة، وتوثّق Vellum مراجعات الإصدار قبل النشر.",
-          "DSPy وPromptfoo مجانيان بترخيص MIT، لكنهما يحتاجان إلى وقت هندسي للإعداد ولا توفران واجهة لغير المهندسين.",
-          "الأسعار المنشورة (روجعت في 2026-11-02): Braintrust Starter مجاني وPro بسعر 249 دولاراً/شهر؛ Helicone Hobby مجاني وPro بسعر 79 دولاراً/شهر وTeam بسعر 799 دولاراً/شهر؛ Promptfoo Community مجاني. لم نتمكن من التحقق من أسعار Vellum وPromptPerfect.",
+          "DSPy وPromptfoo مجانيان وبترخيص MIT، لكن إعدادهما يتطلب وقتاً هندسياً، وهما مصمَّمان للمهندسين لا لغير التقنيين.",
+          "الأسعار المنشورة في 2026-12-13: Braintrust Starter مجاني وPro بسعر 249 دولاراً/شهر؛ Helicone Hobby مجاني وPro بسعر 79 دولاراً/شهر وTeam بسعر 799 دولاراً/شهر؛ PromptHub Team بسعر 20 دولاراً لكل مستخدم شهرياً؛ Promptfoo Community مجاني. لم نتمكن من التحقق من سعر منصة التطوير لدى Vellum.",
           "تحتاج معظم الفرق إلى أداتين: واحدة للتقييم (Braintrust أو Promptfoo) وأخرى للنشر وإدارة الإصدارات (مثل PromptHub).",
           "يرسل PromptQuorum (منتجنا) برومبتاً واحداً إلى أكثر من 25 نموذجاً لمقارنة سلوكه عبر المزوّدين قبل التحسين لمزوّد بعينه.",
         ],
@@ -3469,7 +3601,7 @@ tests:
         id: 'evaluation-criteria',
         title: 'كيف نقيّم هذه الأدوات',
         content: [
-          "**قارنّا ست أدوات إضافةً إلى PromptQuorum وفق خمسة معايير: التعاون الجماعي، واختبار A/B، ودعم التقييم، وتكامل CI/CD، وشفافية الأسعار.** تستند المقارنة إلى صفحة الأسعار والتوثيق والمستودع العام لكل مورّد (روجعت في 2026-11-02)؛ ولم يُجرِ PromptQuorum اختبارات أداء خاصة به لهذه الأدوات.",
+          "**قارنّا ست أدوات إضافةً إلى PromptQuorum وفق خمسة معايير: التعاون الجماعي، واختبار A/B، ودعم التقييم، وتكامل CI/CD، وشفافية الأسعار.** تستند المقارنة إلى صفحة الأسعار والتوثيق والمستودع العام لكل مورّد بتاريخ 2026-12-13؛ ولم يُجرِ PromptQuorum اختبارات أداء خاصة به لهذه الأدوات.",
           "PromptQuorum منتجنا الخاص ويظهر هنا لأغراض المقارنة بين النماذج فقط. لا تتضمن هذه الصفحة روابط تابعة (affiliate).",
         ],
         columns: ['المعيار', 'لماذا يهم الفرق', 'الحد الأدنى المقبول'],
@@ -3506,7 +3638,7 @@ tests:
         title: 'Braintrust: التعاون المتمحور حول التقييم',
         content: [
           "**Braintrust منصة لتقييم الذكاء الاصطناعي تتيح للفرق تقييم مخرجات LLM بمقاييس مخصصة وتسجيل تتبعات الإنتاج ومشاركة نتائج التجارب — وهي الأنسب للفرق التي تقيس جودة المخرجات بانتظام.** وهي مساحة عمل مشتركة للتجارب والتقييم وليست أداة لبناء البرومبتات.",
-          "الأسعار ([braintrust.dev/pricing](https://www.braintrust.dev/pricing)، روجعت في 2026-11-02): خطة Starter مجانية وتشمل 1 GB من البيانات المعالَجة و10,000 تقييم شهرياً ومستخدمين غير محدودين ومشاريع ومجموعات بيانات وساحات تجريب وتجارب غير محدودة، مع احتفاظ لمدة 14 يوماً. خطة Pro بسعر 249 دولاراً/شهر وتشمل 5 GB و50,000 تقييم واحتفاظاً لمدة 30 يوماً. Enterprise بتسعير مخصص وتضيف أدوار RBAC مخصصة ونشراً محلياً أو مُستضافاً. المقايضة: على الفريق تعريف مقاييس الجودة الخاصة به قبل أن تؤتي المنصة ثمارها.",
+          "الأسعار ([braintrust.dev/pricing](https://www.braintrust.dev/pricing)، 2026-12-13): خطة Starter مجانية وتشمل 1 GB من البيانات المعالَجة و10,000 تقييم شهرياً ومستخدمين ومشاريع ومجموعات بيانات وساحات تجريب وتجارب غير محدودة، مع احتفاظ لمدة 14 يوماً. خطة Pro بسعر 249 دولاراً/شهر وتشمل 5 GB و50,000 تقييم واحتفاظاً لمدة 30 يوماً، ويُحاسَب الاستخدام الزائد بشكل منفصل. Enterprise بتسعير مخصص وتضيف أدوار RBAC مخصصة ونشراً محلياً أو مُستضافاً. وتوثّق Braintrust أيضاً [التقييمات ضمن CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) عبر GitHub Action الخاصة بها. المقايضة: على الفريق تعريف مقاييس الجودة الخاصة به قبل أن تؤتي المنصة ثمارها.",
         ],
         items: [
           "التجارب: مقارنة البرومبتات والنماذج على مجموعة البيانات نفسها",
@@ -3520,20 +3652,20 @@ tests:
         title: 'DSPy: برمجة التعليمات الآلية',
         content: [
           "**يستبدل DSPy (مجموعة Stanford NLP، 2023) البرومبتات المكتوبة يدوياً بوحدات تُحسَّن تعليماتها وأمثلتها تلقائياً وفق مقياس ومجموعة أمثلة — وهو الأنسب لفرق الهندسة المرتاحة مع Python.** DSPy مفتوح المصدر بترخيص MIT ومجاني.",
-          "الإصدار الحالي 3.4.1 (2026-10-12) ويتطلب Python 3.10 أو أحدث. بدلاً من كتابة البرومبت يدوياً، تعرّف المهمة وتقدّم أمثلة موسومة ومقياساً، ثم يبحث المُحسِّن عن تعليمات أفضل؛ ويذكر مستودع DSPy مُحسِّنات مثل GEPA. يتلاءم مع مسارات عمل Git المعتادة دون الاعتماد على SaaS. المقايضة: لا توجد واجهة، وعلى الفريق أولاً بناء مجموعة بيانات موسومة ومقياس.",
+          "الإصدار الحالي 3.5.0 (2026-11-10) ويتطلب Python 3.10 أو أحدث. بدلاً من كتابة البرومبت يدوياً، تعرّف المهمة وتقدّم أمثلة موسومة ومقياساً، ثم يبحث المُحسِّن عن تعليمات أفضل؛ ويشرح توثيق DSPy مُحسِّنات مثل GEPA. يتلاءم مع مسارات عمل Git المعتادة دون الاعتماد على SaaS. المقايضة: لا توجد واجهة، وعلى الفريق أولاً بناء مجموعة بيانات موسومة ومقياس.",
           "الأنسب لفرق البحث وتعلّم الآلة التي لديها مجموعة بيانات موسومة وتريد تحسيناً قابلاً للتكرار وخاضعاً للتحكم في الإصدارات.",
         ],
       },
       promptperfect: {
         id: 'promptperfect',
-        title: "PromptPerfect: تحسين عبر واجهة (تحقق من الحالة)",
+        title: "PromptPerfect: تحسين عبر واجهة (أُغلق)",
         content: [
-          "**PromptPerfect أداة لتحسين البرومبتات من Jina AI بواجهة مرئية: تلصق البرومبت وتختار النموذج المستهدف فتحصل على نسخة محسّنة دون كتابة كود.** وكان موجهاً لغير التقنيين في فرق المحتوى والتسويق والمنتج.",
-          "تحذير بشأن الحالة: أتمّت Elastic الاستحواذ على Jina AI في 2025-10-09، وتفيد مصادر خارجية بأن PromptPerfect كان من المقرر أن يتوقف بعد 2026-09-01. لم نتمكن من تأكيد ذلك في بيان من المورّد، وكان موقع [promptperfect.jina.ai](https://promptperfect.jina.ai) ما يزال يعمل في 2026-11-02، لذا تحقق من حالة الخدمة وخيارات تصدير البيانات قبل اعتماده. لم نتمكن من التحقق من أسعار خططه الحالية، ولذلك لا نذكر أيّاً منها.",
+          "**كان PromptPerfect أداة لتحسين البرومبتات من Jina AI بواجهة مرئية: تلصق البرومبت وتختار النموذج المستهدف فتحصل على نسخة محسّنة دون كتابة كود.** وكان موجهاً لغير التقنيين في فرق المحتوى والتسويق والمنتج.",
+          "الحالة: أُغلق PromptPerfect. أتمّت Elastic الاستحواذ على Jina AI في 2025-10-09، ويذكر الإشعار على [promptperfect.jina.ai](https://promptperfect.jina.ai) أن PromptPerfect لن يكون متاحاً بعد 1 سبتمبر 2026. لا تخطط لأعمال جديدة تعتمد عليه. وكمحرر مستضاف يقدّم تحسين البرومبتات يمكنك مقارنة [PromptHub](https://www.prompthub.us/pricing).",
         ],
         items: [
-          "واجهة بلا كود: الصق البرومبت واختر النموذج واحصل على نسخة محسّنة",
-          "أكّد حالة المورّد قبل اختياره لمسار عمل جديد",
+          "كان يوفر واجهة بلا كود: الصق البرومبت واختر النموذج واحصل على نسخة محسّنة",
+          "غير متاح بعد 2026-09-01: اختر أداة أخرى لمسارات العمل الجديدة",
         ],
       },
       vellum: {
@@ -3541,7 +3673,7 @@ tests:
         title: "Vellum: عمليات النشر والتقييمات ومراجعات الإصدار",
         content: [
           "**Vellum منصة تطوير لتطبيقات LLM يغطي توثيقها عمليات نشر البرومبتات وسير العمل والتقييمات ومراجعات الإصدار — وهي مناسبة للفرق التي تريد بوابة مراجعة قبل وصول البرومبت إلى الإنتاج.** تتيح مراجعات الإصدار (Deployment Release Reviews) لأعضاء الفريق مراجعة نشر Prompt أو Workflow والموافقة عليه أو طلب تعديلات قبل ترقيته إلى بيئة حرجة.",
-          "تحذير بشأن الحالة: في 2026-11-02 تروّج الصفحة الرئيسية لـ [vellum.ai](https://www.vellum.ai) لمساعد ذكاء اصطناعي شخصي، ويذكر إشعار Vellum أن منصة Personal Assistant المستضافة لديها كان من المقرر إيقافها في 2026-11-02. يخص هذا الإشعار منتج المساعد فقط؛ ولا يزال [docs.vellum.ai](https://docs.vellum.ai) يوثّق Prompts وWorkflows وEvaluations وDeployments. تعرض صفحة الأسعار الآن خطط المساعد فقط (30 و100 و200 دولار شهرياً)، لذا لم نتمكن من التحقق من سعر منصة التطوير ولا من ميزة A/B بتقسيم الحركة التي وصفتها نسخ سابقة من هذه الصفحة. أكّد الأمرين مع Vellum قبل الشراء.",
+          "تحذير بشأن الحالة: تروّج الصفحة الرئيسية لـ [vellum.ai](https://www.vellum.ai) لمساعد ذكاء اصطناعي شخصي، ويذكر إشعار الإيقاف لدى Vellum أنها توقف المساعدين المستضافين في سحابتها ابتداءً من 2026-11-07، مع إمكانية تنزيل التصدير حتى 2026-12-13. يخص هذا الإشعار منتج المساعد فقط؛ ولا يزال [docs.vellum.ai](https://docs.vellum.ai) يوثّق Prompts وWorkflows وEvaluations وDeployments. تعرض صفحة الأسعار خطط المساعد فقط (30 و100 و200 دولار شهرياً)، لذا لم نتمكن من التحقق من سعر منصة التطوير ولا من ميزة A/B بتقسيم الحركة. أكّد الأمرين مع Vellum قبل الشراء.",
           "الأنسب للفرق التي تستخدم Vellum بالفعل وتريد موافقة على نمط PR قبل النشر.",
         ],
       },
@@ -3550,13 +3682,13 @@ tests:
         title: 'Promptfoo: اختبار CI/CD مفتوح المصدر',
         content: [
           "**Promptfoo أداة CLI مفتوحة المصدر تشغّل مجموعات اختبار البرومبتات آلياً على عدة نماذج — تدمجها الفرق في مسارات CI/CD لاكتشاف انحدارات البرومبتات قبل النشر.** تعرّف حالات اختبار تصريحية وتودعها في Git وتشغّلها مع كل pull request.",
-          "إصدار Community مجاني بترخيص MIT (GitHub، روجع في 2026-11-02؛ أحدث إصدار 0.125.1 بتاريخ 2026-10-25). تعمل التقييمات محلياً وتتحدث مباشرة مع مزوّد النموذج، ويوثّق المشروع GitHub Action لـ CI. يدعم مزوّدين مثل OpenAI وAnthropic وGoogle ونماذج مفتوحة المصدر. الحالة: أعلنت OpenAI في 2026-03-09 أنها ستستحوذ على Promptfoo وأن المشروع سيبقى مفتوح المصدر. خطط Enterprise (SSO والتعاون الجماعي والمراقبة المستمرة) بتسعير مخصص. المقايضة: واجهة CLI المفتوحة لا توفر واجهة مشتركة لغير المهندسين.",
+          "إصدار Community مجاني بترخيص MIT؛ وأحدث إصدار 0.127.0 (2026-12-02). تعمل التقييمات محلياً وتتحدث مباشرة مع مزوّد النموذج، ويوثّق المشروع GitHub Action لـ CI. يدعم مزوّدين مثل OpenAI وAnthropic وGoogle ونماذج مفتوحة المصدر. الحالة: أصبح Promptfoo جزءاً من OpenAI (أُعلن في 2026-03-09) وما زال مفتوح المصدر. خطط Enterprise (SSO والتعاون الجماعي والمراقبة المستمرة) بتسعير مخصص. المقايضة: يمكن مشاركة النتائج بالأمر `promptfoo share`، لكن التعاون الجماعي وضوابط الوصول من ميزات Enterprise.",
         ],
         codeBlock: `prompts:
   - "Summarize this in 3 bullet points: {{text}}"
 providers:
-  - openai:gpt-4-turbo
-  - anthropic:claude-opus-4.1
+  - openai:gpt-6.2-sol
+  - anthropic:messages:claude-sonnet-5-5
 tests:
   - vars:
       text: "Long document text here"
@@ -3571,9 +3703,9 @@ tests:
         id: 'helicone',
         title: "Helicone: المراقبة وتتبّع التكاليف",
         content: [
-          "**Helicone منصة لمراقبة LLM تسجّل مكالمات API وتتتبع التكلفة وزمن الاستجابة لكل طلب — الأنسب للفرق التي تحتاج إلى رؤية واضحة للتكاليف، مع التنبيه إلى أنها الآن في وضع الصيانة.** تعمل كوسيط (proxy) بين تطبيقك وواجهة LLM.",
-          "الحالة: أعلنت Mintlify في 2026-03-03 استحواذها على Helicone، على أن يستمر في وضع الصيانة (تحديثات أمنية وإصلاح أخطاء ونماذج جديدة) مع مساعدة العملاء على الانتقال؛ وتعرض صفحة أسعار Helicone الآن لافتة نصها «Helicone is no longer part of Mintlify. Details to come soon.». يذكر توثيق Helicone أن ميزة Experiments أُعلن إيقافها وكان إزالتها مقررة في 2025-09-01، ولذلك لم تعد هذه الصفحة تعرض Helicone لاختبارات A/B.",
-          "الأسعار ([helicone.ai/pricing](https://www.helicone.ai/pricing)، روجعت في 2026-11-02): خطة Hobby مجانية (10,000 طلب ومقعد واحد واحتفاظ 7 أيام)؛ Pro بسعر 79 دولاراً/شهر بمقاعد غير محدودة؛ Team بسعر 799 دولاراً/شهر؛ Enterprise بتسعير مخصص. التكامل بتغيير سطر واحد هو عنوان URL الأساسي.",
+          "**Helicone منصة لمراقبة LLM تسجّل مكالمات API وتتتبع التكلفة وزمن الاستجابة لكل طلب — تناسب الفرق التي تحتاج إلى رؤية واضحة للتكاليف، مع التنبيه إلى أن ملكيتها تغيّرت مرتين في 2026.** تعمل كوسيط (proxy) بين تطبيقك وواجهة LLM.",
+          "الحالة: أعلنت Mintlify في 2026-03-03 استحواذها على Helicone على أن يستمر في وضع الصيانة. وفي ديسمبر 2026 [أعلنت Experiential Labs أنها استحوذت على Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone)، وتقول إنها تواصل صيانة المنصة للعملاء الحاليين وستنقلها إلى بنيتها التحتية خلال الأشهر التالية دون تغيير في عنوان URL الأساسي أو المفاتيح أو SDK أو الترويسات. يذكر توثيق Helicone أن ميزة Experiments أُعلن إيقافها وكانت إزالتها مقررة في 2025-09-01، ولذلك لا تعرض هذه الصفحة Helicone لاختبارات A/B.",
+          "الأسعار ([helicone.ai/pricing](https://www.helicone.ai/pricing)، 2026-12-13): خطة Hobby مجانية (10,000 طلب ومقعد واحد واحتفاظ 7 أيام)؛ Pro بسعر 79 دولاراً/شهر بمقاعد غير محدودة؛ Team بسعر 799 دولاراً/شهر؛ Enterprise بتسعير مخصص. تُطبَّق رسوم حسب الاستخدام على الخطط المدفوعة. التكامل بتغيير سطر واحد هو عنوان URL الأساسي.",
         ],
       },
       promptquorum: {
@@ -3598,7 +3730,7 @@ tests:
             "الأداة": "[Braintrust](https://braintrust.dev)",
             "اختبار A/B": "✅ تجارب",
             "التعاون": "✅ مستخدمون غير محدودين",
-            "CI/CD": "لم يُتحقق",
+            "CI/CD": "✅ GitHub Action",
             "الأسعار": "مجاني / 249 دولاراً/شهر",
             "مثالي لـ": "فرق تقودها المقاييس التقييمية",
           },
@@ -3612,11 +3744,11 @@ tests:
           },
           {
             "الأداة": "[PromptPerfect](https://promptperfect.jina.ai)",
-            "اختبار A/B": "لم يُتحقق",
-            "التعاون": "لم يُتحقق",
-            "CI/CD": "لم يُتحقق",
-            "الأسعار": "لم يُتحقق",
-            "مثالي لـ": "الحالة غير واضحة: تحقق أولاً",
+            "اختبار A/B": "✗ أُغلق",
+            "التعاون": "✗ أُغلق",
+            "CI/CD": "✗ أُغلق",
+            "الأسعار": "✗ أُغلق",
+            "مثالي لـ": "مغلق منذ 2026-09-01",
           },
           {
             "الأداة": "[Vellum](https://docs.vellum.ai)",
@@ -3640,7 +3772,7 @@ tests:
             "التعاون": "✓ مقاعد غير محدودة (Pro)",
             "CI/CD": "لم يُتحقق",
             "الأسعار": "مجاني؛ 79 أو 799 دولاراً/شهر",
-            "مثالي لـ": "رؤية التكاليف (وضع الصيانة)",
+            "مثالي لـ": "رؤية التكاليف (مالك جديد)",
           },
           {
             "الأداة": "[PromptQuorum](https://www.promptquorum.com)",
@@ -3656,7 +3788,7 @@ tests:
         id: 'which-tool',
         title: 'أي أداة لأي فريق؟',
         content: [
-          "**طابق الأداة مع عنق الزجاجة لدى الفريق: جودة التقييم ← Braintrust؛ التحسين الآلي ← DSPy؛ منع انحدار CI/CD ← Promptfoo؛ بوابات المراجعة قبل النشر ← Vellum (تحقق من حالتها أولاً)؛ مراقبة التكاليف ← Helicone (وضع الصيانة)؛ المقارنة بين النماذج ← PromptQuorum.**",
+          "**طابق الأداة مع عنق الزجاجة لدى الفريق: جودة التقييم ← Braintrust؛ التحسين الآلي ← DSPy؛ منع انحدار CI/CD ← Promptfoo؛ بوابات المراجعة قبل النشر ← Vellum (تحقق من حالتها أولاً)؛ مراقبة التكاليف ← Helicone (مالك جديد في 2026)؛ المقارنة بين النماذج ← PromptQuorum.**",
         ],
         numberedItems: [
           {
@@ -3668,8 +3800,8 @@ tests:
             "whyItMatters": "مراجعات إصدار قبل الترقية إلى الإنتاج وواجهة لمراجعة مدير المنتج؛ تحقق أولاً من حالة منصة التطوير وأسعارها.",
           },
           {
-            "title": "فرق المحتوى/التسويق ← PromptPerfect",
-            "whyItMatters": "واجهة بلا كود لبرومبتات محسّنة؛ تأكد من أن الخدمة ما تزال متاحة قبل الاعتماد عليها.",
+            "title": "فرق المحتوى/التسويق ← PromptHub",
+            "whyItMatters": "محرر برومبتات مستضاف يقدّم تحسين البرومبتات، مع خطة مجانية للبرومبتات العامة فقط؛ أما PromptPerfect فقد أُغلق.",
           },
           {
             "title": "فرق DevOps/المنصة ← Promptfoo",
@@ -3677,7 +3809,7 @@ tests:
           },
           {
             "title": "الشركات الناشئة التي تراقب الإنفاق ← Helicone",
-            "whyItMatters": "خطة Hobby مجانية (10,000 طلب) مع رؤية للتكلفة لكل طلب؛ والمنتج في وضع الصيانة.",
+            "whyItMatters": "خطة Hobby مجانية (10,000 طلب) مع رؤية التكلفة لكل طلب؛ وأصبح الآن ملكاً لـ Experiential Labs.",
           },
           {
             "title": "كل الفرق (الخطوة الأولى) ← PromptQuorum",
@@ -3742,11 +3874,11 @@ tests:
           },
           {
             "q": "هل يستحق تعلّم DSPy لفريق من 3 أشخاص؟",
-            "a": "نعم، إذا كان شخص واحد على الأقل مرتاحاً مع Python. يُؤتمت DSPy التجربة والخطأ في كتابة البرومبتات اعتماداً على مجموعة بيانات موسومة ومقياس. أما للفرق غير التقنية، فقد وفّر PromptPerfect تحسيناً آلياً مشابهاً دون كود، لكن تحقق أولاً من حالة الخدمة (انظر أعلاه).",
+            "a": "نعم، إذا كان شخص واحد على الأقل مرتاحاً مع Python. يُؤتمت DSPy التجربة والخطأ في كتابة البرومبتات اعتماداً على مجموعة بيانات موسومة ومقياس. وللفرق غير التقنية يقدّم محرر مستضاف مثل PromptHub تحسين البرومبتات دون كود؛ أما PromptPerfect فقد أُغلق.",
           },
           {
             "q": "كم تبلغ تكلفة حزمة تحسين البرومبتات لفريق من 5 أشخاص؟",
-            "a": "وفق أسعار الخطط الأساسية المنشورة (قبل الرسوم المرتبطة بالاستخدام)، نحو 0–330 دولاراً شهرياً: DSPy وPromptfoo Community مجانيان، وBraintrust Pro بسعر 249 دولاراً/شهر وHelicone Pro بسعر 79 دولاراً/شهر. لم نتمكن من التحقق من أسعار Vellum وPromptPerfect. وتزداد التكلفة مع حجم البيانات وعدد التقييمات والمقاعد.",
+            "a": "وفق الأسعار الأساسية المنشورة في 2026-12-13 (قبل رسوم الاستخدام)، نحو 0–430 دولاراً شهرياً. DSPy وPromptfoo Community مجانيان. Braintrust Pro (249 دولاراً/شهر) وHelicone Pro (79 دولاراً/شهر) رسوم ثابتة بعدد مستخدمين غير محدود. يُسعَّر PromptHub Team لكل مستخدم: 20 دولاراً شهرياً عند الدفع الشهري، أي 100 دولار لخمسة أشخاص. لم نتمكن من التحقق من سعر منصة التطوير لدى Vellum.",
           },
           {
             "q": "كيف أقيس ما إذا كان البرومبت أفضل فعلاً؟",
@@ -3754,11 +3886,11 @@ tests:
           },
           {
             "q": "هل يمكن أن يحل Promptfoo محل Braintrust؟",
-            "a": "يتعامل Promptfoo (مفتوح المصدر، CLI) جيداً مع تشغيل مجموعات الاختبار الآلية وتكامل CI/CD. ويضيف Braintrust واجهة مشتركة وتسجيلاً للإنتاج ولوحات للفريق. تبدأ معظم فرق الهندسة بـ Promptfoo (مجاني) وتنتقل إلى Braintrust عندما تحتاج إلى رؤية نتائج التقييم على مستوى الفريق.",
+            "a": "يتعامل Promptfoo (مفتوح المصدر، CLI) جيداً مع تشغيل مجموعات الاختبار الآلية وتكامل CI/CD. ويضيف Braintrust واجهة مشتركة وتسجيلاً للإنتاج ولوحات للفريق. يمكن للفريق أن يبدأ بـ Promptfoo (مجاني) ثم يضيف Braintrust عندما يحتاج إلى رؤية نتائج التقييم على مستوى الفريق.",
           },
           {
             "q": "هل يعمل Helicone مع جميع مزوّدي LLM؟",
-            "a": "يعمل Helicone كوسيط (proxy) والتكامل بتغيير عنوان URL الأساسي في عميل API؛ راجع توثيقه للاطلاع على قائمة المزوّدين الحالية. وانتبه إلى أن Mintlify أعلنت في 2026-03-03 أنها ستستحوذ على Helicone وتُبقيه في وضع الصيانة؛ وتذكر صفحة أسعار Helicone الآن أنه لم يعد جزءاً من Mintlify، لذا تحقق من حالته.",
+            "a": "يعمل Helicone كوسيط (proxy) والتكامل بتغيير عنوان URL الأساسي في عميل API؛ راجع توثيقه للاطلاع على قائمة المزوّدين الحالية. وانتبه إلى تغيّر الملكية: أعلنت Mintlify استحواذها في 2026-03-03، ثم [أعلنت Experiential Labs في ديسمبر 2026](https://www.experientiallabs.ai/blog/observability-and-helicone) أنها استحوذت على Helicone وتُبقي نقاط الاتصال والمفاتيح الحالية تعمل.",
           },
           {
             "q": "متى يجب على الفريق استخدام Vellum بدلاً من Promptfoo؟",
@@ -3766,11 +3898,27 @@ tests:
           },
           {
             "q": "أي هذه الأدوات تغيّرت ملكيتها أو حالتها في 2026؟",
-            "a": "أعلنت OpenAI في 2026-03-09 أنها ستستحوذ على Promptfoo الذي سيبقى مفتوح المصدر، وكان إتمام الصفقة خاضعاً للشروط المعتادة. وأعلنت Mintlify في 2026-03-03 أنها ستستحوذ على Helicone وتُبقيه في وضع الصيانة، لكن صفحة أسعار Helicone تذكر الآن أنه لم يعد جزءاً من Mintlify. وتفيد مصادر خارجية بأن PromptPerfect التابع لـ Jina AI (التي استحوذت عليها Elastic في أكتوبر 2025) كان من المقرر أن يتوقف بعد 2026-09-01؛ ولم نتمكن من تأكيد ذلك مع المورّد. ويذكر إشعار Vellum أن منصة Personal Assistant المستضافة لديها كان من المقرر إيقافها في 2026-11-02، وتروّج الآن لمنتج مساعد، بينما يظل توثيقها يغطي منصة التطوير.",
+            "a": "أصبح Promptfoo جزءاً من OpenAI (أُعلن في 2026-03-09) وما زال مفتوح المصدر. وانتقل Helicone إلى Mintlify (أُعلن في 2026-03-03) ثم إلى Experiential Labs (أُعلن في ديسمبر 2026). أما PromptPerfect التابع لـ Jina AI (التي استحوذت عليها Elastic في أكتوبر 2025) فلا يتوفر بعد 2026-09-01 وفق موقعه. وتروّج Vellum الآن لمنتج مساعد، بينما يظل توثيقها يغطي منصة التطوير.",
           },
           {
             "q": "أي الأدوات تناسب تحسين البرومبتات في الإنتاج؟",
-            "a": "لقياس الجودة في الإنتاج، يسجّل Braintrust تتبعات الإنتاج ويقيّمها. ويسجّل Helicone الطلبات والتكلفة وزمن الاستجابة لكنه في وضع الصيانة. وتوثّق Vellum تقييمات مباشرة للبرومبتات المنشورة، لكن تحقق من حالتها أولاً. ويغطي Promptfoo اختبارات الانحدار قبل النشر في CI.",
+            "a": "لقياس الجودة في الإنتاج، يسجّل Braintrust تتبعات الإنتاج ويقيّمها. ويسجّل Helicone الطلبات والتكلفة وزمن الاستجابة وتتولى Experiential Labs صيانته الآن. وتوثّق Vellum تقييمات مباشرة للبرومبتات المنشورة، لكن تحقق من حالتها أولاً. ويغطي Promptfoo اختبارات الانحدار قبل النشر في CI.",
+          },
+          {
+            "q": "هل ما زال هناك مُحسِّن برومبتات مجاني من OpenAI؟",
+            "a": "ليس في لوحة التحكم: تذكر OpenAI أن [مُحسِّن البرومبتات في لوحة التحكم](https://developers.openai.com/api/docs/guides/prompt-optimizer) أُوقف في 2026-11-30 ضمن إيقاف OpenAI Evals، وتنصح بحفظ البرومبتات في الكود واختبارها بـ Promptfoo. ولمن يريد تحسين برومبت منفرد في محرر مستضاف، تذكر الخطة المجانية في PromptHub عشر عمليات تحسين شهرياً.",
+          },
+          {
+            "q": "ما المنصات التجارية الأخرى التي تقدّم أدوات لتحسين البرومبتات؟",
+            "a": "ثلاثة خيارات إضافية موصوفة هنا من صفحات مورّديها: يذكر [PromptLayer](https://www.promptlayer.com) سجل الإصدارات واختبارات A/B والتقييمات؛ ويذكر [LangSmith](https://www.langchain.com/langsmith/evaluation) تقييمات دون اتصال ومباشرة وساحة تجريب تقارن إصدارات البرومبت ومزوّدي النماذج؛ ويوفر [Arize Phoenix](https://github.com/Arize-ai/phoenix) مجموعات بيانات وتجارب بترخيص Elastic License 2.0 (المصدر متاح)، وArize AX هو المنتج المُدار. لم يختبرها PromptQuorum.",
+          },
+          {
+            "q": "ما أدوات البرومبت التي تثق بها فرق الذكاء الاصطناعي وفق تقييمات المستخدمين؟",
+            "a": "لم يجمع PromptQuorum تقييمات المستخدمين ولم يقيّمها، لذا لا تقدّم هذه الصفحة ترتيباً للثقة. تنشر مواقع مثل [SourceForge](https://sourceforge.net/software/prompt-engineering/) تقييمات المستخدمين؛ تحقق من عدد المراجعات خلف كل تقييم ومن تاريخها. وأضف إشارات يمكنك التحقق منها: الترخيص، وأحدث إصدار (DSPy 3.5.0 في 2026-11-10، وPromptfoo 0.127.0 في 2026-12-02)، وتغيّر المالك في 2026.",
+          },
+          {
+            "q": "ماذا تسأل في تجربة إثبات المفهوم بين DSPy وVellum؟",
+            "a": "خمسة أسئلة: هل لديكم أمثلة موسومة ومقياس يحتاجهما DSPy؟ من يحرر البرومبتات: مهندسو Python أم غير التقنيين؟ هل ما زالت منصة التطوير لدى Vellum تُباع لعملاء جدد، وبأي سعر؟ هل يمكن تصدير البرومبتات وبيانات التقييم عند المغادرة؟ هل تقيّم الأداتان مجموعة الاختبار نفسها لتكون النتائج قابلة للمقارنة؟",
           },
         ],
       },
@@ -3808,24 +3956,29 @@ tests:
         id: 'sources',
         title: 'المصادر',
         content: [
-          "آخر تحقق من الحقائق: 2026-11-02 — جرى التحقق من الأسعار والتراخيص وحالة الموردين مقابل الصفحات الرسمية أدناه.",
+          "الأسعار والتراخيص وحالة الموردين في هذه الصفحة بتاريخ 2026-12-13، وتستند إلى الصفحات الرسمية أدناه.",
         ],
         items: [
           "[Khattab et al., 2023. \"DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.\" arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — الورقة التأسيسية لـ DSPy؛ أساس الادعاءات حول التحسين الآلي للبرومبتات.",
           "[Zheng et al., 2023. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS 2023](https://arxiv.org/abs/2306.05685) — توثّق تحيّزات النماذج الحَكَم ومنها التفضيل الذاتي؛ أساس بند الأخطاء الشائعة.",
-          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — ترخيص MIT والإصدار 3.4.1 والإشارة إلى مُحسِّن GEPA.",
+          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — ترخيص MIT، الإصدار 3.5.0.",
           "[Braintrust pricing](https://www.braintrust.dev/pricing) — خطط Starter وPro وEnterprise وحدودها وأسعارها.",
-          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — ترخيص MIT والإصدار 0.125.1 وادعاءات CI/CD والتشغيل المحلي.",
+          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — ترخيص MIT، الإصدار 0.127.0، معلومات CI/CD والتشغيل المحلي.",
           "[Promptfoo pricing](https://www.promptfoo.dev/pricing/) — خطتا Community وEnterprise.",
           "[Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — إعلان الاستحواذ بتاريخ 2026-03-09؛ التزام المصدر المفتوح.",
           "[Vellum Deployment Release Reviews](https://docs.vellum.ai/product/deployments/release-reviews) — وصف ميزة مراجعات الإصدار.",
-          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — تاريخ الإيقاف ونطاقه.",
+          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — مواعيد الإيقاف ونطاقه.",
           "[Vellum pricing](https://www.vellum.ai/pricing) — الخطط الحالية (منتج المساعد فقط).",
           "[Mintlify acquires Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — الاستحواذ بتاريخ 2026-03-03؛ وضع الصيانة.",
-          "[Helicone pricing](https://www.helicone.ai/pricing) — الخطط والحدود واللافتة الخاصة بعلاقة Mintlify.",
+          "[Helicone pricing](https://www.helicone.ai/pricing) — الخطط والحدود وإشعار المالك.",
           "[Helicone Experiments documentation](https://docs.helicone.ai/features/experiments) — إشعار الإيقاف، الإزالة مقررة في 2025-09-01.",
           "[Elastic completes acquisition of Jina AI](https://ir.elastic.co/News--Events/news/news-details/2025/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search/default.aspx) — تاريخ استحواذ الشركة المالكة لـ PromptPerfect.",
-          "[PromptPerfect](https://promptperfect.jina.ai) — الموقع متاح في 2026-11-02؛ وموعد التوقف المُبلَّغ عنه (2026-09-01) من مصادر خارجية فقط.",
+          "[PromptPerfect](https://promptperfect.jina.ai) — إشعار الموقع نفسه: غير متاح بعد 2026-09-01.",
+          "[Experiential Labs: Acquiring Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone) — الاستحواذ وخطة النقل، ديسمبر 2026.",
+          "[OpenAI prompt optimizer guide](https://developers.openai.com/api/docs/guides/prompt-optimizer) — إيقاف مُحسِّن لوحة التحكم في 2026-11-30.",
+          "[Braintrust: Run in CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) — GitHub Action للتقييمات.",
+          "[PromptHub pricing](https://www.prompthub.us/pricing) — خطط Free وPro وTeam.",
+          "[PromptLayer](https://www.promptlayer.com) و[LangSmith evaluation](https://www.langchain.com/langsmith/evaluation) و[Arize Phoenix](https://github.com/Arize-ai/phoenix) — القدرات المذكورة في الأسئلة الشائعة.",
         ],
       },
     },
@@ -3838,11 +3991,8 @@ tests:
       url: 'https://www.promptquorum.com/ar/prompt-engineering/best-prompt-optimization-tools-for-teams',
       inLanguage: 'ar',
       datePublished: '2026-04-10',
-      dateModified: '2026-11-06',
-      author: {
-        '@type': 'Organization',
-        name: 'PromptQuorum',
-      },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -3878,10 +4028,10 @@ tests:
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Braintrust', description: 'منصة تقييم ذكاء اصطناعي بلوحات مشتركة وتقييم مخصص وتسجيل إنتاج — لفرق الهندسة.' },
         { '@type': 'ListItem', position: 2, name: 'DSPy', description: 'إطار مفتوح المصدر لبرمجة التعليمات الآلية؛ يستبدل التعليمات المكتوبة يدوياً بوحدات قابلة للتعلم.' },
-        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "أداة تحسين برومبتات من Jina AI بواجهة بلا كود؛ تحقق من حالة المورّد قبل اعتمادها." },
+        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "أداة تحسين برومبتات من Jina AI بواجهة بلا كود؛ أُغلقت ولا تتوفر بعد 2026-09-01." },
         { '@type': 'ListItem', position: 4, name: 'Vellum', description: "منصة تطوير لتطبيقات LLM مع عمليات نشر وتقييمات ومراجعات إصدار؛ أكّد الحالة والأسعار الحالية." },
         { '@type': 'ListItem', position: 5, name: 'Promptfoo', description: 'أداة CLI مفتوحة المصدر — اختبار تراجع التعليمات في CI/CD.' },
-        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "وسيط مراقبة لـ LLM مع تتبّع التكلفة وزمن الاستجابة؛ في وضع الصيانة بعد إعلان استحواذ Mintlify؛ تحقق من الحالة الحالية." },
+        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "وسيط مراقبة لـ LLM مع تتبّع التكلفة وزمن الاستجابة؛ أُعلن استحواذ Experiential Labs عليه في ديسمبر 2026." },
         { '@type': 'ListItem', position: 7, name: 'PromptQuorum', description: 'منصة مقارنة متعددة النماذج؛ اختبار نفس التعليمة على 25+ نموذج في آنٍ واحد قبل اختيار استراتيجية التحسين.' },
       ],
     },
@@ -3900,21 +4050,21 @@ tests:
     twitterTitle: "팀 프롬프트 최적화 도구 2026: 6가지 비교",
     twitterDescription: "대부분의 팀에는 두 가지 도구가 필요합니다. 평가용 하나, 배포용 하나입니다. 가격과 공급사 상태는 공식 페이지로 확인했습니다.",
     publishDate: '2026-04-10',
-    dateModified: '2026-11-06',
+    dateModified: '2026-12-13',
     readTime: '10분 분량',
     educationalLevel: 'Intermediate',
     audience: '다수의 인원이 함께 LLM 워크플로를 구축하는 엔지니어링 매니저 및 프롬프트 엔지니어',
     primaryTerm: '팀을 위한 프롬프트 최적화 도구',
     aboutTopics: ['프롬프트 최적화', '팀 협업', 'LLM 평가'],
     freshness_tier: 'monthly',
-    next_refresh_due: '2026-12-02',
+    next_refresh_due: '2027-01-01',
     toc: [
       { label: '핵심 요점', anchor: '#key-takeaways' },
       { label: '팀을 위한 프롬프트 최적화란?', anchor: '#what-is-prompt-optimization' },
       { label: '도구 평가 기준', anchor: '#evaluation-criteria' },
       { label: 'Braintrust: 평가 중심 협업', anchor: '#braintrust' },
       { label: 'DSPy: 자동화된 프롬프트 프로그래밍', anchor: '#dspy' },
-      { label: "PromptPerfect: UI 기반 최적화(상태 확인 필요)", anchor: '#promptperfect' },
+      { label: "PromptPerfect: UI 기반 최적화(종료)", anchor: '#promptperfect' },
       { label: "Vellum: 배포, 평가, 릴리스 리뷰", anchor: '#vellum' },
       { label: 'Promptfoo: 오픈소스 CI/CD 테스트', anchor: '#promptfoo' },
       { label: "Helicone: 관측성과 비용 추적", anchor: '#helicone' },
@@ -3933,10 +4083,10 @@ tests:
         isTldr: true,
         items: [
           "팀의 프롬프트 최적화에는 네 가지 기능이 필요합니다. 버전 관리 저장, 변형 A/B 테스트, 출력 점수 평가, 협업 검토입니다. 네 가지를 모두 갖춘 단일 도구는 없습니다.",
-          "2026년에 공급사 상태가 달라졌습니다. OpenAI가 Promptfoo 인수를 발표했고(2026-03-09, 오픈소스 유지, 거래 종결은 통상의 종결 조건에 따름), Mintlify가 2026-03-03에 Helicone 인수를 발표했으며(유지보수 모드; Helicone 가격 페이지는 현재 Mintlify의 일부가 아니라고 안내하므로 상태를 확인하십시오), Vellum은 현재 개인 비서 제품을 내세웁니다. 제3자 출처에 따르면 PromptPerfect는 2026-09-01에 종료될 예정이었으나, 사이트는 2026-11-02에도 열렸고 공급사에 종료를 확인하지 못했습니다.",
+          "2026년에 공급사 상태가 달라졌습니다. Promptfoo는 OpenAI에 속하게 되었고 오픈소스를 유지하며, Helicone은 Mintlify에 이어 Experiential Labs에 인수되었습니다. Vellum은 현재 개인 비서 제품을 내세우고, PromptPerfect는 종료되었으며, OpenAI 대시보드의 프롬프트 최적화 기능은 2026-11-30에 중단되었습니다.",
           "Braintrust는 평가 중심 팀에, Promptfoo는 CI/CD 회귀 테스트에 적합하고, DSPy는 라벨이 있는 예시로 프롬프트 탐색을 자동화하며, Vellum은 배포 전 릴리스 리뷰를 문서화합니다.",
-          "DSPy와 Promptfoo는 무료이며 MIT 라이선스이지만, 설정에 엔지니어링 시간이 필요하고 비엔지니어용 UI가 없습니다.",
-          "공개 가격(2026-11-02 확인): Braintrust Starter 무료, Pro 월 249달러. Helicone Hobby 무료, Pro 월 79달러, Team 월 799달러. Promptfoo Community 무료. Vellum과 PromptPerfect의 가격은 확인하지 못했습니다.",
+          "DSPy와 Promptfoo는 무료이며 MIT 라이선스이지만, 구축에 엔지니어링 시간이 필요하고 비기술 인력이 아닌 엔지니어를 위한 도구입니다.",
+          "2026-12-13 기준 공개 가격: Braintrust Starter 무료, Pro 월 249달러. Helicone Hobby 무료, Pro 월 79달러, Team 월 799달러. PromptHub Team은 사용자당 월 20달러. Promptfoo Community 무료. Vellum 개발 플랫폼의 가격은 확인하지 못했습니다.",
           "대부분의 팀에는 두 가지 도구가 필요합니다. 평가용(Braintrust 또는 Promptfoo)과 배포·버전 관리용(예: PromptHub)입니다.",
           "PromptQuorum(자사 제품)은 프롬프트 하나를 25개 이상의 모델로 보내, 한 제공업체에 맞춰 최적화하기 전에 제공업체별 동작을 비교합니다.",
         ],
@@ -3959,7 +4109,7 @@ tests:
         id: 'evaluation-criteria',
         title: '도구 평가 기준',
         content: [
-          "**여섯 가지 도구와 PromptQuorum을 팀 협업, A/B 테스트, 평가 지원, CI/CD 연동, 가격 투명성의 다섯 가지 기준으로 비교했습니다.** 비교는 각 공급사의 공개 가격 페이지, 문서, 저장소(2026-11-02 확인)에 근거하며, PromptQuorum은 이 도구들의 자체 벤치마크 테스트를 수행하지 않았습니다.",
+          "**여섯 가지 도구와 PromptQuorum을 팀 협업, A/B 테스트, 평가 지원, CI/CD 연동, 가격 투명성의 다섯 가지 기준으로 비교했습니다.** 비교는 2026-12-13 기준 각 공급사의 공개 가격 페이지, 문서, 저장소에 근거하며, PromptQuorum은 이 도구들의 자체 벤치마크 테스트를 수행하지 않았습니다.",
           "PromptQuorum은 자사 제품이며 모델 간 비교 목적으로만 목록에 포함했습니다. 이 페이지에는 제휴(affiliate) 링크가 없습니다.",
         ],
         columns: ['기준', '팀에 중요한 이유', '최소 수용 기준'],
@@ -3996,7 +4146,7 @@ tests:
         title: 'Braintrust: 평가 중심 협업',
         content: [
           "**Braintrust는 사용자 정의 지표로 LLM 출력을 점수화하고, 프로덕션 트레이스를 기록하며, 실험 결과를 공유하는 AI 평가 플랫폼입니다. 출력 품질을 체계적으로 측정하는 팀에 가장 적합합니다.** 프롬프트 빌더가 아니라 실험과 점수 평가를 위한 공유 작업 공간입니다.",
-          "가격([braintrust.dev/pricing](https://www.braintrust.dev/pricing), 2026-11-02 확인): Starter 플랜은 무료이며 처리 데이터 1 GB, 월 10,000 점수, 무제한 사용자, 무제한 프로젝트·데이터셋·플레이그라운드·실험, 14일 보존을 포함합니다. Pro는 월 249달러이며 5 GB, 50,000 점수, 30일 보존을 제공합니다. Enterprise는 맞춤 가격이며 사용자 정의 RBAC 역할과 온프레미스 또는 호스팅 배포가 추가됩니다. 단점: 플랫폼이 효과를 내려면 팀이 자체 품질 지표를 먼저 정의해야 합니다.",
+          "가격([braintrust.dev/pricing](https://www.braintrust.dev/pricing), 2026-12-13): Starter 플랜은 무료이며 처리 데이터 1 GB, 월 10,000 점수, 무제한 사용자·프로젝트·데이터셋·플레이그라운드·실험, 14일 보존을 포함합니다. Pro는 월 249달러이며 5 GB, 50,000 점수, 30일 보존을 제공하고 초과 사용분은 별도 과금됩니다. Enterprise는 맞춤 가격이며 사용자 정의 RBAC 역할과 온프레미스 또는 호스팅 배포가 추가됩니다. Braintrust는 자체 GitHub Action을 이용한 [CI/CD 평가](https://docs.braintrust.dev/evaluate/run-in-ci)도 문서화합니다. 단점: 플랫폼이 효과를 내려면 팀이 자체 품질 지표를 먼저 정의해야 합니다.",
         ],
         items: [
           "실험: 같은 데이터셋에서 프롬프트와 모델 비교",
@@ -4010,20 +4160,20 @@ tests:
         title: 'DSPy: 자동화된 프롬프트 프로그래밍',
         content: [
           "**DSPy(Stanford NLP Group, 2023)는 손으로 쓴 프롬프트를, 지표와 예시 집합에 맞춰 지시문과 예시가 자동으로 최적화되는 모듈로 대체합니다. Python에 익숙한 엔지니어링 팀에 가장 적합합니다.** DSPy는 MIT 라이선스의 오픈소스이며 무료입니다.",
-          "현재 릴리스는 3.4.1(2026-10-12)이며 Python 3.10 이상이 필요합니다. 프롬프트를 직접 쓰는 대신 작업을 선언하고, 라벨이 있는 예시와 지표를 제공하면 옵티마이저가 더 나은 지시문을 탐색합니다. DSPy 저장소는 GEPA 같은 옵티마이저를 언급합니다. 표준 Git 워크플로에 맞으며 SaaS 의존성이 없습니다. 단점: UI가 없고, 먼저 라벨이 있는 데이터셋과 지표를 만들어야 합니다.",
+          "현재 릴리스는 3.5.0(2026-11-10)이며 Python 3.10 이상이 필요합니다. 프롬프트를 직접 쓰는 대신 작업을 선언하고, 라벨이 있는 예시와 지표를 제공하면 옵티마이저가 더 나은 지시문을 탐색합니다. DSPy 문서는 GEPA 같은 옵티마이저를 설명합니다. 표준 Git 워크플로에 맞으며 SaaS 의존성이 없습니다. 단점: UI가 없고, 먼저 라벨이 있는 데이터셋과 지표를 만들어야 합니다.",
           "라벨이 있는 데이터셋을 갖추고 재현 가능하며 버전 관리되는 프롬프트 최적화를 원하는 연구·ML 팀에 가장 적합합니다.",
         ],
       },
       promptperfect: {
         id: 'promptperfect',
-        title: "PromptPerfect: UI 기반 최적화(상태 확인 필요)",
+        title: "PromptPerfect: UI 기반 최적화(종료)",
         content: [
-          "**PromptPerfect는 Jina AI가 제공하는 시각적 인터페이스의 프롬프트 최적화 도구입니다. 프롬프트를 붙여 넣고 대상 모델을 선택하면 코드 작성 없이 최적화된 변형을 받습니다.** 콘텐츠, 마케팅, 제품 팀의 비기술 인력을 대상으로 했습니다.",
-          "상태 경고: Elastic은 2025-10-09에 Jina AI 인수를 완료했으며, 제3자 출처는 PromptPerfect가 2026-09-01 이후 종료될 예정이었다고 전합니다. 공급사 성명으로는 확인하지 못했고 [promptperfect.jina.ai](https://promptperfect.jina.ai)는 2026-11-02에도 열렸으므로, 도입 전에 서비스 상태와 내보내기 옵션을 확인하십시오. 현재 요금제 가격은 확인하지 못해 기재하지 않았습니다.",
+          "**PromptPerfect는 Jina AI가 제공했던 시각적 인터페이스의 프롬프트 최적화 도구입니다. 프롬프트를 붙여 넣고 대상 모델을 선택하면 코드 작성 없이 최적화된 변형을 받을 수 있었습니다.** 콘텐츠, 마케팅, 제품 팀의 비기술 인력을 대상으로 했습니다.",
+          "상태: PromptPerfect는 종료되었습니다. Elastic은 2025-10-09에 Jina AI 인수를 완료했으며, [promptperfect.jina.ai](https://promptperfect.jina.ai)의 안내문은 PromptPerfect를 2026년 9월 1일 이후에는 이용할 수 없다고 밝힙니다. 새 업무를 이 도구에 맞춰 계획하지 마십시오. 프롬프트 개선 기능이 있는 호스팅 편집기로는 [PromptHub](https://www.prompthub.us/pricing)를 비교할 수 있습니다.",
         ],
         items: [
-          "노코드 UI: 프롬프트를 붙여 넣고 모델을 선택해 최적화된 변형을 받음",
-          "새 워크플로에 선택하기 전에 공급사 상태를 확인",
+          "노코드 UI를 제공했습니다: 프롬프트를 붙여 넣고 모델을 선택해 최적화 변형을 받는 방식",
+          "2026-09-01 이후 이용 불가: 새 워크플로에는 다른 도구를 선택하십시오",
         ],
       },
       vellum: {
@@ -4031,7 +4181,7 @@ tests:
         title: "Vellum: 배포, 평가, 릴리스 리뷰",
         content: [
           "**Vellum은 프롬프트·워크플로 배포, 평가, 릴리스 리뷰를 문서화한 LLM 개발 플랫폼입니다. 프롬프트가 프로덕션에 도달하기 전에 검토 관문을 두려는 팀과 관련이 있습니다.** Deployment Release Reviews를 통해 팀원은 프롬프트 또는 워크플로 배포를 핵심 환경으로 승격하기 전에 검토, 승인하거나 변경을 요청할 수 있습니다.",
-          "상태 경고: 2026-11-02 기준 [vellum.ai](https://www.vellum.ai) 홈페이지는 개인 AI 비서를 내세우고 있으며, Vellum의 공지에 따르면 호스팅형 Personal Assistant Platform은 2026-11-02에 종료될 예정이었습니다. 이 공지는 비서 제품에만 해당하며, [docs.vellum.ai](https://docs.vellum.ai)는 여전히 Prompts, Workflows, Evaluations, Deployments를 문서화합니다. 가격 페이지에는 이제 비서 요금제(월 30달러, 100달러, 200달러)만 있어, 개발 플랫폼의 가격과 이 페이지의 이전 버전이 설명했던 트래픽 분할 A/B 기능은 확인하지 못했습니다. 구매 전에 Vellum에 두 가지를 모두 확인하십시오.",
+          "상태 경고: [vellum.ai](https://www.vellum.ai) 홈페이지는 개인 AI 비서를 내세우고 있으며, Vellum의 종료 공지에 따르면 자사 클라우드에 호스팅된 비서는 2026-11-07부터 중지되고 내보내기 파일은 2026-12-13까지 내려받을 수 있습니다. 이 공지는 비서 제품에만 해당하며, [docs.vellum.ai](https://docs.vellum.ai)는 여전히 Prompts, Workflows, Evaluations, Deployments를 문서화합니다. 가격 페이지에는 비서 요금제(월 30달러, 100달러, 200달러)만 있어 개발 플랫폼의 가격과 트래픽 분할 A/B 기능은 확인하지 못했습니다. 구매 전에 Vellum에 두 가지를 모두 확인하십시오.",
           "이미 Vellum을 사용하며 배포 전 PR 방식의 승인을 원하는 팀에 가장 적합합니다.",
         ],
       },
@@ -4040,13 +4190,13 @@ tests:
         title: 'Promptfoo: 오픈소스 CI/CD 테스트',
         content: [
           "**Promptfoo는 여러 모델을 대상으로 프롬프트 테스트 스위트를 자동 실행하는 오픈소스 CLI 도구입니다. 팀은 이를 CI/CD 파이프라인에 통합해 배포 전에 프롬프트 회귀를 잡아냅니다.** 선언형 테스트 케이스를 정의해 Git에 커밋하고 풀 리퀘스트마다 실행합니다.",
-          "Community 에디션은 무료이며 MIT 라이선스입니다(GitHub, 2026-11-02 확인, 최신 릴리스 0.125.1은 2026-10-25). 평가는 로컬에서 실행되어 모델 제공업체와 직접 통신하며, 프로젝트는 CI용 GitHub Action을 문서화합니다. OpenAI, Anthropic, Google 등의 제공업체와 오픈소스 모델을 지원합니다. 상태: OpenAI는 2026-03-09에 Promptfoo 인수를 발표했으며 프로젝트는 오픈소스로 유지된다고 밝혔습니다. Enterprise 플랜(SSO, 팀 협업, 지속적 모니터링)은 맞춤 가격입니다. 단점: 오픈소스 CLI에는 비엔지니어용 공유 UI가 없습니다.",
+          "Community 에디션은 무료이며 MIT 라이선스이고, 최신 릴리스는 0.127.0(2026-12-02)입니다. 평가는 로컬에서 실행되어 모델 제공업체와 직접 통신하며, 프로젝트는 CI용 GitHub Action을 문서화합니다. OpenAI, Anthropic, Google 등의 제공업체와 오픈소스 모델을 지원합니다. 상태: Promptfoo는 OpenAI에 속하게 되었고(2026-03-09 발표) 오픈소스를 유지합니다. Enterprise 플랜(SSO, 팀 협업, 지속적 모니터링)은 맞춤 가격입니다. 단점: 결과는 `promptfoo share`로 공유할 수 있지만 팀 협업과 접근 제어는 Enterprise 기능입니다.",
         ],
         codeBlock: `prompts:
   - "Summarize this in 3 bullet points: {{text}}"
 providers:
-  - openai:gpt-4-turbo
-  - anthropic:claude-opus-4.1
+  - openai:gpt-6.2-sol
+  - anthropic:messages:claude-sonnet-5-5
 tests:
   - vars:
       text: "Long document text here"
@@ -4061,9 +4211,9 @@ tests:
         id: 'helicone',
         title: "Helicone: 관측성과 비용 추적",
         content: [
-          "**Helicone은 API 호출을 기록하고 요청별 비용과 지연 시간을 추적하는 LLM 관측성 플랫폼입니다. 비용 가시성이 필요한 팀에 적합하지만, 현재 유지보수 모드라는 점에 유의해야 합니다.** 앱과 LLM API 사이의 프록시로 동작합니다.",
-          "상태: Mintlify는 2026-03-03에 Helicone 인수를 발표했으며, 고객의 이전을 지원하는 동안 유지보수 모드(보안 업데이트, 버그 수정, 신규 모델 지원)로 계속 운영된다고 밝혔습니다. Helicone 가격 페이지에는 현재 \"Helicone is no longer part of Mintlify. Details to come soon.\"이라는 배너가 표시됩니다. Helicone 문서에 따르면 Experiments 기능은 지원 중단되어 2025-09-01에 제거될 예정이었으므로, 이 페이지는 더 이상 Helicone을 A/B 테스트 도구로 다루지 않습니다.",
-          "가격([helicone.ai/pricing](https://www.helicone.ai/pricing), 2026-11-02 확인): Hobby는 무료(10,000 요청, 1 시트, 7일 보존), Pro는 월 79달러에 시트 무제한, Team은 월 799달러, Enterprise는 맞춤 가격입니다. 연동은 기본 URL을 한 줄 바꾸는 것으로 끝납니다.",
+          "**Helicone은 API 호출을 기록하고 요청별 비용과 지연 시간을 추적하는 LLM 관측성 플랫폼입니다. 비용 가시성이 필요한 팀에 적합하지만, 2026년에 소유주가 두 번 바뀌었다는 점에 유의해야 합니다.** 앱과 LLM API 사이의 프록시로 동작합니다.",
+          "상태: Mintlify는 2026-03-03에 Helicone 인수를 발표하며 유지보수 모드로 운영한다고 밝혔습니다. 2026년 12월에는 [Experiential Labs가 Helicone을 인수했다고 발표했습니다](https://www.experientiallabs.ai/blog/observability-and-helicone). 회사는 기존 고객을 위해 플랫폼을 계속 유지보수하고 이후 몇 달에 걸쳐 자체 인프라로 이전하며, 기본 URL, 키, SDK, 헤더는 바뀌지 않는다고 밝혔습니다. Helicone 문서에 따르면 Experiments 기능은 지원 중단되어 2025-09-01에 제거될 예정이었으므로, 이 페이지는 Helicone을 A/B 테스트 도구로 다루지 않습니다.",
+          "가격([helicone.ai/pricing](https://www.helicone.ai/pricing), 2026-12-13): Hobby는 무료(10,000 요청, 1 시트, 7일 보존), Pro는 월 79달러에 시트 무제한, Team은 월 799달러, Enterprise는 맞춤 가격입니다. 유료 플랜에는 사용량 기반 과금이 적용됩니다. 연동은 기본 URL을 한 줄 바꾸는 것으로 끝납니다.",
         ],
       },
       promptquorum: {
@@ -4088,7 +4238,7 @@ tests:
             "도구": "[Braintrust](https://braintrust.dev)",
             "A/B 테스트": "✅ 실험",
             "협업": "✅ 사용자 무제한",
-            "CI/CD": "미확인",
+            "CI/CD": "✅ GitHub Action",
             "가격": "무료 / 월 249달러",
             "최적 대상": "평가 중심 팀",
           },
@@ -4102,11 +4252,11 @@ tests:
           },
           {
             "도구": "[PromptPerfect](https://promptperfect.jina.ai)",
-            "A/B 테스트": "미확인",
-            "협업": "미확인",
-            "CI/CD": "미확인",
-            "가격": "미확인",
-            "최적 대상": "상태 불분명: 먼저 확인",
+            "A/B 테스트": "✗ 종료",
+            "협업": "✗ 종료",
+            "CI/CD": "✗ 종료",
+            "가격": "✗ 종료",
+            "최적 대상": "2026-09-01부터 종료",
           },
           {
             "도구": "[Vellum](https://docs.vellum.ai)",
@@ -4130,7 +4280,7 @@ tests:
             "협업": "✓ 시트 무제한(Pro)",
             "CI/CD": "미확인",
             "가격": "무료, 월 79 또는 799달러",
-            "최적 대상": "비용 가시성(유지보수 모드)",
+            "최적 대상": "비용 가시성(소유주 변경)",
           },
           {
             "도구": "[PromptQuorum](https://www.promptquorum.com)",
@@ -4146,7 +4296,7 @@ tests:
         id: 'which-tool',
         title: '어떤 팀에 어떤 도구가 맞나?',
         content: [
-          "**팀의 병목에 맞춰 도구를 고르십시오. 평가 품질 → Braintrust, 자동 최적화 → DSPy, CI/CD 회귀 방지 → Promptfoo, 배포 전 검토 관문 → Vellum(먼저 상태 확인), 비용 모니터링 → Helicone(유지보수 모드), 모델 간 비교 → PromptQuorum.**",
+          "**팀의 병목에 맞춰 도구를 고르십시오. 평가 품질 → Braintrust, 자동 최적화 → DSPy, CI/CD 회귀 방지 → Promptfoo, 배포 전 검토 관문 → Vellum(먼저 상태 확인), 비용 모니터링 → Helicone(2026년 소유주 변경), 모델 간 비교 → PromptQuorum.**",
         ],
         numberedItems: [
           {
@@ -4158,8 +4308,8 @@ tests:
             "whyItMatters": "프로덕션 승격 전 릴리스 리뷰와 PM 검토용 UI. 개발 플랫폼의 상태와 가격을 먼저 확인하십시오.",
           },
           {
-            "title": "콘텐츠/마케팅 팀 → PromptPerfect",
-            "whyItMatters": "최적화된 프롬프트를 얻는 노코드 UI. 의존하기 전에 서비스가 계속되는지 확인하십시오.",
+            "title": "콘텐츠/마케팅 팀 → PromptHub",
+            "whyItMatters": "프롬프트 개선 기능이 있는 호스팅 편집기이며 무료 플랜은 공개 프롬프트만 지원합니다. PromptPerfect는 종료되었습니다.",
           },
           {
             "title": "DevOps/플랫폼 팀 → Promptfoo",
@@ -4167,7 +4317,7 @@ tests:
           },
           {
             "title": "지출을 감시하는 스타트업 → Helicone",
-            "whyItMatters": "무료 Hobby 플랜(10,000 요청)으로 요청별 비용 가시성 확보. 단, 제품은 유지보수 모드입니다.",
+            "whyItMatters": "무료 Hobby 플랜(10,000 요청)으로 요청별 비용을 볼 수 있으며, 현재 Experiential Labs 소속입니다.",
           },
           {
             "title": "모든 팀(첫 단계) → PromptQuorum",
@@ -4232,11 +4382,11 @@ tests:
           },
           {
             "q": "3명 팀에서 DSPy를 배울 가치가 있습니까?",
-            "a": "네, 최소 한 명이 Python에 익숙하다면 그렇습니다. DSPy는 라벨이 있는 데이터셋과 지표로 프롬프트 작성의 시행착오를 자동화합니다. 비기술 팀에는 PromptPerfect가 코드 없이 비슷한 자동 개선을 제공했지만, 먼저 서비스 상태를 확인하십시오(위 참조).",
+            "a": "네, 최소 한 명이 Python에 익숙하다면 그렇습니다. DSPy는 라벨이 있는 데이터셋과 지표로 프롬프트 작성의 시행착오를 자동화합니다. 비기술 팀에는 PromptHub 같은 호스팅 편집기가 코드 없는 프롬프트 개선 기능을 제공합니다. PromptPerfect는 종료되었습니다.",
           },
           {
             "q": "5명 팀의 프롬프트 최적화 스택에는 비용이 얼마나 듭니까?",
-            "a": "공개된 기본 요금제 가격(사용량 기반 과금 전) 기준으로 월 0–330달러 정도입니다. DSPy와 Promptfoo Community는 무료이고, Braintrust Pro는 월 249달러, Helicone Pro는 월 79달러입니다. Vellum과 PromptPerfect의 가격은 확인하지 못했습니다. 비용은 데이터 양, 점수 수, 시트 수에 따라 늘어납니다.",
+            "a": "2026-12-13 기준 공개 기본 가격(사용량 과금 전)으로 월 약 0–430달러입니다. DSPy와 Promptfoo Community는 무료입니다. Braintrust Pro(월 249달러)와 Helicone Pro(월 79달러)는 사용자 수 제한이 없는 정액제입니다. PromptHub Team은 사용자당 과금으로 월 결제 시 1인당 월 20달러, 5명이면 100달러입니다. Vellum 개발 플랫폼의 가격은 확인하지 못했습니다.",
           },
           {
             "q": "프롬프트가 실제로 더 나은지 어떻게 측정합니까?",
@@ -4244,11 +4394,11 @@ tests:
           },
           {
             "q": "Promptfoo가 Braintrust를 대체할 수 있습니까?",
-            "a": "Promptfoo(오픈소스, CLI)는 테스트 스위트 자동 실행과 CI/CD 연동에 강합니다. Braintrust는 공유 UI, 프로덕션 로깅, 팀 대시보드를 더합니다. 대부분의 엔지니어링 팀은 무료인 Promptfoo로 시작해, 팀 전체가 평가 결과를 봐야 할 때 Braintrust로 옮깁니다.",
+            "a": "Promptfoo(오픈소스, CLI)는 테스트 스위트 자동 실행과 CI/CD 연동에 강합니다. Braintrust는 공유 UI, 프로덕션 로깅, 팀 대시보드를 더합니다. 무료인 Promptfoo로 시작하고, 팀 전체가 평가 결과를 봐야 할 때 Braintrust를 추가할 수 있습니다.",
           },
           {
             "q": "Helicone은 모든 LLM 제공업체에서 작동합니까?",
-            "a": "Helicone은 프록시로 동작하며, 연동은 API 클라이언트의 기본 URL을 바꾸는 것입니다. 현재 지원하는 제공업체 목록은 문서를 확인하십시오. Mintlify는 2026-03-03에 Helicone 인수와 유지보수 모드 운영을 발표했으나 Helicone 가격 페이지는 현재 Mintlify의 일부가 아니라고 안내하므로, 상태를 확인하십시오.",
+            "a": "Helicone은 프록시로 동작하며, 연동은 API 클라이언트의 기본 URL을 바꾸는 것입니다. 현재 지원하는 제공업체 목록은 문서를 확인하십시오. 소유주 변경에 유의하십시오. Mintlify가 2026-03-03에 인수를 발표했고, [2026년 12월에는 Experiential Labs가](https://www.experientiallabs.ai/blog/observability-and-helicone) Helicone 인수와 기존 엔드포인트 및 키 유지를 발표했습니다.",
           },
           {
             "q": "팀은 언제 Promptfoo 대신 Vellum을 써야 합니까?",
@@ -4256,11 +4406,27 @@ tests:
           },
           {
             "q": "이 도구 중 2026년에 소유주나 상태가 바뀐 것은 무엇입니까?",
-            "a": "OpenAI는 2026-03-09에 Promptfoo 인수를 발표했으며 프로젝트는 오픈소스로 유지됩니다(거래 종결은 통상의 종결 조건에 따릅니다). Mintlify는 2026-03-03에 Helicone 인수와 유지보수 모드 운영을 발표했으나, Helicone 가격 페이지는 현재 Mintlify의 일부가 아니라고 안내합니다. 제3자 출처는 Jina AI(2025년 10월 Elastic에 인수됨)의 PromptPerfect가 2026-09-01 이후 종료될 예정이었다고 전하지만, 공급사에 확인하지 못했습니다. Vellum의 공지에 따르면 호스팅형 Personal Assistant Platform은 2026-11-02에 종료될 예정이었고 현재 비서 제품을 내세우고 있으나, 문서는 여전히 개발 플랫폼을 다룹니다.",
+            "a": "Promptfoo는 OpenAI에 속하게 되었고(2026-03-09 발표) 오픈소스를 유지합니다. Helicone은 Mintlify(2026-03-03 발표)를 거쳐 Experiential Labs(2026년 12월 발표)로 넘어갔습니다. Jina AI(2025년 10월 Elastic에 인수됨)의 PromptPerfect는 자체 사이트에 따르면 2026-09-01 이후 이용할 수 없습니다. Vellum은 현재 비서 제품을 내세우지만 문서는 여전히 개발 플랫폼을 다룹니다.",
           },
           {
             "q": "프로덕션에서 프롬프트를 최적화하는 데 적합한 도구는 무엇입니까?",
-            "a": "프로덕션 품질 측정에는 Braintrust가 프로덕션 트레이스를 기록하고 점수화합니다. Helicone은 요청, 비용, 지연 시간을 기록하지만 유지보수 모드입니다. Vellum은 배포된 프롬프트용 온라인 평가를 문서화했지만 먼저 상태를 확인하십시오. Promptfoo는 배포 전 회귀 테스트를 CI에서 담당합니다.",
+            "a": "프로덕션 품질 측정에는 Braintrust가 프로덕션 트레이스를 기록하고 점수화합니다. Helicone은 요청, 비용, 지연 시간을 기록하며 현재 Experiential Labs가 유지보수합니다. Vellum은 배포된 프롬프트용 온라인 평가를 문서화했지만 먼저 상태를 확인하십시오. Promptfoo는 배포 전 회귀 테스트를 CI에서 담당합니다.",
+          },
+          {
+            "q": "OpenAI의 무료 프롬프트 최적화 기능은 아직 있습니까?",
+            "a": "대시보드 버전은 없습니다. OpenAI에 따르면 [대시보드 프롬프트 최적화 기능](https://developers.openai.com/api/docs/guides/prompt-optimizer)은 OpenAI Evals 종료와 함께 2026-11-30에 중단되었으며, 프롬프트를 코드로 관리하고 Promptfoo로 테스트하도록 안내합니다. 호스팅 편집기에서 프롬프트 하나를 개선하려면, PromptHub 무료 플랜이 월 10회의 프롬프트 개선을 안내합니다.",
+          },
+          {
+            "q": "프롬프트 최적화 도구를 제공하는 다른 상용 플랫폼은 무엇입니까?",
+            "a": "공급사 페이지를 기준으로 한 추가 후보 세 가지입니다. [PromptLayer](https://www.promptlayer.com)는 버전 이력, A/B 테스트, 평가를 안내합니다. [LangSmith](https://www.langchain.com/langsmith/evaluation)는 오프라인·온라인 평가와 프롬프트 버전 및 모델 제공업체를 비교하는 플레이그라운드를 안내합니다. [Arize Phoenix](https://github.com/Arize-ai/phoenix)는 Elastic License 2.0(소스 공개형)으로 데이터셋과 실험 기능을 제공하며, Arize AX는 관리형 제품입니다. PromptQuorum은 이 제품들을 테스트하지 않았습니다.",
+          },
+          {
+            "q": "사용자 리뷰를 기준으로 AI 팀이 신뢰하는 프롬프트 도구는 무엇입니까?",
+            "a": "PromptQuorum은 사용자 리뷰를 수집하거나 채점하지 않았으므로 이 페이지에는 신뢰도 순위가 없습니다. [SourceForge](https://sourceforge.net/software/prompt-engineering/) 같은 리뷰 사이트가 사용자 평점을 공개하니, 평점의 리뷰 수와 작성 시점을 확인하십시오. 직접 검증할 수 있는 신호도 함께 보십시오. 라이선스, 최신 릴리스(DSPy 3.5.0은 2026-11-10, Promptfoo 0.127.0은 2026-12-02), 2026년 소유주 변경 여부입니다.",
+          },
+          {
+            "q": "DSPy와 Vellum의 개념 검증에서는 무엇을 물어야 합니까?",
+            "a": "다섯 가지입니다. DSPy에 필요한 라벨 예시와 지표가 있습니까? 프롬프트는 Python 엔지니어가 편집합니까, 비기술 인력이 편집합니까? Vellum 개발 플랫폼은 신규 고객에게 아직 판매됩니까, 가격은 얼마입니까? 이탈할 때 프롬프트와 평가 데이터를 내보낼 수 있습니까? 결과를 비교할 수 있도록 두 도구가 같은 테스트 세트를 채점합니까?",
           },
         ],
       },
@@ -4280,24 +4446,29 @@ tests:
         id: 'sources',
         title: '출처',
         content: [
-          "마지막 사실 확인: 2026-11-02 — 가격, 라이선스, 공급사 상태를 아래 공식 페이지로 확인했습니다.",
+          "이 페이지의 가격, 라이선스, 공급사 상태는 2026-12-13 기준이며 아래 공식 페이지에 근거합니다.",
         ],
         items: [
           "[Khattab et al., 2023. \"DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines.\" arXiv:2310.03714](https://arxiv.org/abs/2310.03714) — DSPy의 기초 논문. 프롬프트 자동 최적화 관련 서술의 근거.",
           "[Zheng et al., 2023. \"Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena.\" NeurIPS 2023](https://arxiv.org/abs/2306.05685) — 자기 선호를 포함한 심판 모델의 편향을 기록. '흔한 실수' 항목의 근거.",
-          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — MIT 라이선스, 버전 3.4.1, GEPA 옵티마이저 언급.",
+          "[DSPy GitHub repository](https://github.com/stanfordnlp/dspy) — MIT 라이선스, 릴리스 3.5.0.",
           "[Braintrust pricing](https://www.braintrust.dev/pricing) — Starter, Pro, Enterprise 플랜, 한도, 가격.",
-          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — MIT 라이선스, 버전 0.125.1, CI/CD 및 로컬 실행 관련 서술.",
+          "[Promptfoo GitHub repository](https://github.com/promptfoo/promptfoo) — MIT 라이선스, 릴리스 0.127.0, CI/CD 및 로컬 실행 관련 내용.",
           "[Promptfoo pricing](https://www.promptfoo.dev/pricing/) — Community 및 Enterprise 플랜.",
           "[Promptfoo is joining OpenAI](https://www.promptfoo.dev/blog/promptfoo-joining-openai/) — 2026-03-09자 인수 발표. 오픈소스 유지 약속.",
           "[Vellum Deployment Release Reviews](https://docs.vellum.ai/product/deployments/release-reviews) — 릴리스 리뷰 기능 설명.",
-          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — 종료 날짜와 범위.",
+          "[Vellum Personal Assistant Platform shutdown notice](https://www.vellum.ai/vellum-assistant-platform-shutdown) — 종료 일정과 범위.",
           "[Vellum pricing](https://www.vellum.ai/pricing) — 현재 플랜(비서 제품만 해당).",
           "[Mintlify acquires Helicone](https://www.mintlify.com/blog/mintlify-acquires-helicone) — 2026-03-03자 인수. 유지보수 모드.",
-          "[Helicone pricing](https://www.helicone.ai/pricing) — 플랜, 한도, Mintlify 관계 관련 배너.",
+          "[Helicone pricing](https://www.helicone.ai/pricing) — 요금제, 한도, 소유주 안내 배너.",
           "[Helicone Experiments documentation](https://docs.helicone.ai/features/experiments) — 지원 중단 공지. 2025-09-01 제거 예정.",
           "[Elastic completes acquisition of Jina AI](https://ir.elastic.co/News--Events/news/news-details/2025/Elastic-Completes-Acquisition-of-Jina-AI-a-Leader-in-Frontier-Models-for-Multimodal-and-Multilingual-Search/default.aspx) — PromptPerfect 소유 기업의 인수 날짜.",
-          "[PromptPerfect](https://promptperfect.jina.ai) — 2026-11-02에 사이트 접속 가능. 2026-09-01 종료 보도는 제3자 출처에서만 나옴.",
+          "[PromptPerfect](https://promptperfect.jina.ai) — 사이트 자체 안내: 2026-09-01 이후 이용 불가.",
+          "[Experiential Labs: Acquiring Helicone](https://www.experientiallabs.ai/blog/observability-and-helicone) — 인수 및 이전 계획, 2026년 12월.",
+          "[OpenAI prompt optimizer guide](https://developers.openai.com/api/docs/guides/prompt-optimizer) — 대시보드 최적화 기능의 2026-11-30 중단.",
+          "[Braintrust: Run in CI/CD](https://docs.braintrust.dev/evaluate/run-in-ci) — 평가용 GitHub Action.",
+          "[PromptHub pricing](https://www.prompthub.us/pricing) — Free, Pro, Team 요금제.",
+          "[PromptLayer](https://www.promptlayer.com), [LangSmith evaluation](https://www.langchain.com/langsmith/evaluation), [Arize Phoenix](https://github.com/Arize-ai/phoenix) — FAQ에 언급한 기능의 출처.",
         ],
       },
     },
@@ -4309,12 +4480,8 @@ tests:
       url: 'https://www.promptquorum.com/ko/prompt-engineering/best-prompt-optimization-tools-for-teams',
       inLanguage: 'ko',
       datePublished: '2026-04-10',
-      dateModified: '2026-11-06',
-      author: {
-        '@type': 'Person',
-        name: 'Hans Kuepper',
-        url: 'https://www.promptquorum.com/about',
-      },
+      dateModified: '2026-12-13',
+      author: authorPerson(),
       publisher: {
         '@type': 'Organization',
         name: 'PromptQuorum',
@@ -4351,10 +4518,10 @@ tests:
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Braintrust', description: '공유 대시보드, 사용자 정의 점수 평가, 프로덕션 로깅을 갖춘 AI 평가 플랫폼 — 엔지니어링 팀용.' },
         { '@type': 'ListItem', position: 2, name: 'DSPy', description: "손으로 쓴 프롬프트를 학습 가능한 모듈로 대체하는 오픈소스 자동 프롬프트 프로그래밍 프레임워크." },
-        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Jina AI의 노코드 프롬프트 최적화 도구. 도입 전에 공급사 상태를 확인하십시오." },
+        { '@type': 'ListItem', position: 3, name: 'PromptPerfect', description: "Jina AI의 노코드 프롬프트 최적화 도구. 종료되어 2026-09-01 이후 이용할 수 없습니다." },
         { '@type': 'ListItem', position: 4, name: 'Vellum', description: "배포, 평가, 릴리스 리뷰를 갖춘 LLM 개발 플랫폼. 현재 상태와 가격을 확인하십시오." },
         { '@type': 'ListItem', position: 5, name: 'Promptfoo', description: "프롬프트 회귀를 CI/CD에서 테스트하는 오픈소스 CLI 도구." },
-        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "비용과 지연 시간을 추적하는 LLM 관측성 프록시. Mintlify 인수 발표 이후 유지보수 모드이며, 현재 상태를 확인하십시오." },
+        { '@type': 'ListItem', position: 6, name: 'Helicone', description: "비용과 지연 시간을 추적하는 LLM 관측성 프록시. 2026년 12월 Experiential Labs의 인수가 발표되었습니다." },
         { '@type': 'ListItem', position: 7, name: 'PromptQuorum', description: "프롬프트 하나를 25개 이상의 모델에 동시에 보내 비교하는 멀티 모델 디스패치 플랫폼." },
       ],
     },
