@@ -27,18 +27,18 @@ export const app: ToolRecord = {
     appStore: 'https://apps.apple.com/us/app/ai-on-device/id6753206463',
   },
   tagline: {
-    en: 'Offline 3B model (2-bit), $4.99 one-time — requires an Apple Intelligence-compatible device',
-    de: 'Offline-3B-Modell (2-Bit), einmalig 4,99 $ — erfordert ein Apple-Intelligence-kompatibles Gerät',
-    fr: 'Modèle 3B hors ligne (2 bits), 4,99 $ à l\'achat unique — nécessite un appareil compatible Apple Intelligence',
-    ja: 'オフライン3Bモデル(2ビット)、4.99ドル一括払い — Apple Intelligence対応デバイスが必須',
-    zh: '离线3B模型(2位),一次性4.99美元 — 需要支持Apple Intelligence的设备',
-    es: 'Modelo 3B sin conexión (2 bits), $4.99 pago único — requiere un dispositivo compatible con Apple Intelligence',
-    pt: 'Modelo 3B offline (2 bits), $4,99 pagamento único — requer um dispositivo compatível com Apple Intelligence',
-    ar: 'نموذج 3B دون اتصال (2 بت)، 4.99 دولار لمرة واحدة — يتطلب جهازًا متوافقًا مع Apple Intelligence',
-    ko: '오프라인 3B 모델(2비트), 4.99달러 일회성 — Apple Intelligence 호환 기기 필요',
+    en: 'Prompt templates for Apple\'s on-device model, $4.99 one-time — needs Apple Intelligence',
+    de: 'Prompt-Vorlagen für Apples On-Device-Modell, einmalig 4,99 $ — braucht Apple Intelligence',
+    fr: 'Modèles de prompts pour le modèle embarqué d\'Apple, 4,99 $ à vie — Apple Intelligence requis',
+    ja: 'Appleのオンデバイスモデル用プロンプトテンプレート、4.99ドル買い切り — Apple Intelligence必須',
+    zh: 'Apple 端侧模型的提示词模板,一次性 4.99 美元 — 需要 Apple Intelligence',
+    es: 'Plantillas para el modelo local de Apple, 4,99 $ pago único — requiere Apple Intelligence',
+    pt: 'Modelos de prompt para o modelo local da Apple, US$ 4,99 — requer Apple Intelligence',
+    ar: 'قوالب موجّهات لنموذج Apple المحلي، 4.99 دولار لمرة واحدة — يتطلب Apple Intelligence',
+    ko: 'Apple 온디바이스 모델용 프롬프트 템플릿, 4.99달러 일회성 — Apple Intelligence 필요',
   },
   reviewSlug: 'ai-on-device-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  lastVerifiedDate: '2026-09-12',
-  lastUpstreamUpdate: '2025-10-13', // App Store version history, read 2026-10-16
+  lastVerifiedDate: '2026-12-13',
+  lastUpstreamUpdate: '2025-10-13', // App Store version history, read 2026-12-13
   lastUpstreamUpdateSource: 'https://apps.apple.com/us/app/ai-on-device/id6753206463',
 }

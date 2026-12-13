@@ -1,0 +1,1421 @@
+
+## 2026-12-13 (vs origin/main)
+- ) under App Store ID 6753206463. It brings no language model of its own: the 556 KB app uses the model that Apple Intelligence already provides in iOS and macOS, which the developer describes as 3 billion parameters at 2-bit precision. It therefore requires an Apple Intelligence-compatible device ru
+- **Warning: AI on Device has had no update since October 13, 2025 (version 1.00.01), so it may be unmaintained — check that it works on your device before relying on it.** It is a $4.99, one-time-purchase app for iPhone and Mac by independent developer Eduardo Dominguez Menendez that adds prompt temp
+- ) shows too few ratings for a star average. Compare it with [Private LLM](/power-local-llm/private-llm-review), [PocketPal AI](/power-local-llm/pocketpal-ai-review), or [Noema](/power-local-llm/noema-review).
+- Only if your iPhone or Mac supports Apple Intelligence (iOS 26.0 / macOS 26.0 or later) and you want ready-made prompt templates for Apple\'s own on-device model. The app has had no update since October 13, 2025, and too few ratings for a star average, so treat it as possibly unmaintained.
+- $4.99 one-time purchase on the US App Store — no subscription and no usage quotas.
+- Requires Apple Intelligence: iOS 26.0 or macOS 26.0 or later on a compatible device.
+- Uses the model built into iOS and macOS; the developer states 3 billion parameters at 2-bit precision.
+- The developer states that no data leaves the device and none is collected.
+- No update since October 13, 2025 (version 1.00.01): possibly unmaintained.
+- Too few ratings on the App Store for a star average.
+- Nur wenn Ihr iPhone oder Mac Apple Intelligence unterstützt (iOS 26.0 / macOS 26.0 oder neuer) und Sie fertige Prompt-Vorlagen für Apples eigenes On-Device-Modell möchten. Die App hat seit dem 13. Oktober 2025 kein Update erhalten und hat zu wenige Bewertungen für einen Sternedurchschnitt; behandeln
+- Einmalkauf für 4,99 $ im US-App-Store (5,99 € in Deutschland) – kein Abo, keine Nutzungskontingente.
+- Erfordert Apple Intelligence: iOS 26.0 oder macOS 26.0 oder neuer auf einem kompatiblen Gerät.
+- Nutzt das in iOS und macOS integrierte Modell; laut Entwickler 3 Milliarden Parameter, 2 Bit.
+- Laut Entwickler verlassen keine Daten das Gerät und es werden keine gesammelt.
+- Kein Update seit dem 13. Oktober 2025 (Version 1.00.01): möglicherweise nicht mehr gepflegt.
+- Zu wenige Bewertungen im App Store für einen Sternedurchschnitt.
+- Seulement si votre iPhone ou Mac prend en charge Apple Intelligence (iOS 26.0 / macOS 26.0 ou version ultérieure) et si vous voulez des modèles de prompts prêts à l\'emploi pour le modèle embarqué d\'Apple. L\'application n\'a pas été mise à jour depuis le 13 octobre 2025 et compte trop peu d\'avis 
+- Achat unique de 4,99 $ aux États-Unis (5,99 € en France) – sans abonnement ni quota.
+- Exige Apple Intelligence : iOS 26.0 ou macOS 26.0 minimum sur un appareil compatible.
+- Utilise le modèle intégré à iOS et macOS ; selon le développeur, 3 milliards de paramètres en 2 bits.
+- Selon le développeur, aucune donnée ne quitte l\'appareil ni n\'est collectée.
+- Aucune mise à jour depuis le 13 octobre 2025 (version 1.00.01) : peut-être abandonnée.
+- Trop peu d\'avis sur l\'App Store pour une note moyenne.
+- Solo si tu iPhone o Mac es compatible con Apple Intelligence (iOS 26.0 / macOS 26.0 o posterior) y quieres plantillas de prompts listas para el modelo local de Apple. La app no se actualiza desde el 13 de octubre de 2025 y tiene muy pocas valoraciones, así que trátala como posiblemente abandonada.
+- Compra única de 4,99 $ en EE. UU. (5,99 € en España), sin suscripción ni cuotas.
+- Requiere Apple Intelligence: iOS 26.0 o macOS 26.0 o posterior en un dispositivo compatible.
+- Usa el modelo integrado en iOS y macOS; según el desarrollador, 3.000 millones de parámetros a 2 bits.
+- Según el desarrollador, ningún dato sale del dispositivo ni se recopila.
+- Sin actualizaciones desde el 13 de octubre de 2025 (versión 1.00.01): quizá abandonada.
+- Muy pocas valoraciones en la App Store para una media.
+- O AI on Device vale US$ 4,99 para IA offline no iPhone?
+- Só se o seu iPhone ou Mac for compatível com Apple Intelligence (iOS 26.0 / macOS 26.0 ou posterior) e você quiser modelos de prompt prontos para o modelo local da Apple. O app não é atualizado desde 13 de outubro de 2025 e tem poucas avaliações, então trate-o como possivelmente abandonado.
+- Compra única de US$ 4,99 nos EUA (R$ 29,90 no Brasil), sem assinatura e sem cotas.
+- Requer Apple Intelligence: iOS 26.0 ou macOS 26.0 ou posterior em aparelho compatível.
+- Usa o modelo embutido no iOS e no macOS; segundo o desenvolvedor, 3 bilhões de parâmetros em 2 bits.
+- Segundo o desenvolvedor, nenhum dado sai do aparelho nem é coletado.
+- Sem atualização desde 13 de outubro de 2025 (versão 1.00.01): talvez abandonado.
+- Avaliações insuficientes na App Store para uma média.
+- AI on Deviceは、iPhoneのオフラインAIに4.99ドル払う価値がありますか?
+- iPhoneまたはMacがApple Intelligence対応(iOS 26.0/macOS 26.0以降)で、Apple自身のオンデバイスモデル向けの定型テンプレートが欲しい場合に限ります。2025年10月13日以降更新がなく、評価件数も少ないため、保守が止まっている可能性を前提にしてください。
+- 米国で4.99ドル(日本800円)の買い切り。サブスクリプションも利用枠もありません。
+- Apple Intelligenceが必須:対応端末のiOS 26.0またはmacOS 26.0以降。
+- iOSとmacOS内蔵のモデルを使用。開発者によると30億パラメータ、2ビット。
+- 開発者は、データは端末外に出ず収集もしないと述べています。
+- 2025年10月13日(1.00.01)以降更新なし。保守されていない可能性があります。
+- App Storeの評価件数が少なく、星の平均はありません。
+- 为 iPhone 上的离线 AI 花 4.99 美元买 AI on Device 值得吗?
+- 只有当你的 iPhone 或 Mac 支持 Apple Intelligence(iOS 26.0 / macOS 26.0 及以上),并且想要针对 Apple 端侧模型的现成提示词模板时才值得。该应用自 2025 年 10 月 13 日起未更新,评价也太少,请按可能已停止维护来看待。
+- 美国区一次性 4.99 美元(中国区 38 元),无订阅、无用量配额。
+- 需要 Apple Intelligence:兼容设备且 iOS 26.0 或 macOS 26.0 及以上。
+- 使用 iOS 和 macOS 内置模型;开发者称为 30 亿参数、2 位精度。
+- 自 2025 年 10 月 13 日(1.00.01)后未更新:可能已无人维护。
+- هل يستحق AI on Device مبلغ 4.99 دولار للذكاء الاصطناعي دون اتصال على iPhone؟
+- فقط إذا كان جهاز iPhone أو Mac يدعم Apple Intelligence (iOS 26.0 / macOS 26.0 أو أحدث) وكنت تريد قوالب جاهزة لنموذج Apple المحلي. لم يُحدَّث التطبيق منذ 13 أكتوبر 2025 وتقييماته قليلة، فتعامل معه على أنه ربما متوقف الصيانة.
+- شراء لمرة واحدة بـ4.99 دولار (19.99 ريال في السعودية) دون اشتراك أو حصص.
+- يتطلب Apple Intelligence: ‏iOS 26.0 أو macOS 26.0 أو أحدث على جهاز متوافق.
+- يستخدم النموذج المدمج في iOS وmacOS؛ يقول المطوّر إنه 3 مليارات معامل بدقة 2 بت.
+- يقول المطوّر إن البيانات لا تغادر الجهاز ولا تُجمع.
+- لا تحديث منذ 13 أكتوبر 2025 (الإصدار 1.00.01): ربما متوقف الصيانة.
+- تقييمات قليلة في المتجر لا تكفي لمتوسط.
+- iPhone 오프라인 AI용으로 AI on Device에 4.99달러를 쓸 가치가 있나요?
+- iPhone이나 Mac이 Apple Intelligence를 지원하고(iOS 26.0/macOS 26.0 이상) Apple 온디바이스 모델용 기성 템플릿을 원할 때만 그렇습니다. 2025년 10월 13일 이후 업데이트가 없고 평가도 적으므로 유지보수가 중단되었을 수 있다고 보세요.
+- 미국 4.99달러(한국 7,700원) 일회성 구매, 구독과 사용량 한도 없음.
+- Apple Intelligence 필요: 호환 기기의 iOS 26.0 또는 macOS 26.0 이상.
+- iOS와 macOS에 내장된 모델 사용. 개발자 설명은 30억 매개변수, 2비트.
+- 개발자는 데이터가 기기를 벗어나지 않고 수집되지 않는다고 밝힙니다.
+- 2025년 10월 13일(1.00.01) 이후 업데이트 없음: 유지보수 중단 가능성.
+- App Store 평가가 적어 별점 평균 없음.
+- The Model: Apple\'s On-Device Model
+- AI on Device is a $4.99, one-time-purchase iPhone/Mac app by Eduardo Dominguez Menendez that puts prompt templates on top of Apple\'s built-in on-device model; it needs Apple Intelligence (iOS 26.0 / macOS 26.0 or later) and has had no update since October 13, 2025.
+- The app lets you fill in a template and have the AI that Apple already ships on your iPhone or Mac write the result, without an internet connection. It costs $4.99 once. An older device without Apple Intelligence cannot run it, and the app has not been updated for more than a year.
+- ) on the US App Store; no subscription and no in-app purchases listed.
+- Hardware requirement: Apple Intelligence-compatible devices only, with iOS 26.0 or macOS 26.0 or later.
+- Platforms: the listing names iPhone and Mac; there is no Android, Windows, or Linux version.
+- Model: none bundled; the app uses Apple\'s on-device model (developer: 3 billion parameters, 2-bit).
+- Privacy: the developer states that no data leaves the device and that the app has no analytics.
+- Developer: [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661), an independent developer.
+- Last app update: October 13, 2025 (version 1.00.01).
+- Rating: too few ratings on the App Store for a star average.
+- No update since October 13, 2025, more than six months ago. The project may be unmaintained: confirm that the app still works on your iOS or macOS version before relying on it.
+- **AI on Device is a native Apple app that runs prompt templates against the language model built into iOS and macOS, with no server of its own.** It is listed on the [Apple App Store](
+- ) under App Store ID 6753206463 and published by [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661), an independent developer.
+- The App Store description says the models already exist on your iOS, so the app does not add to its size, and, in a September 2025 reference, that it used a 3-billion-parameter model quantized to 2-bit precision. That matches what [Apple published about its 2025 on-device model](https://machinelearn
+- Apple introduced a [third generation of its foundation models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models) in June 2026, so the model behind the app can differ with your OS version and device. PromptQuorum has not tested which model the app cal
+- **Before paying $4.99, confirm that your device supports Apple Intelligence — the app does not work without it.**
+- [Apple\'s list](https://support.apple.com/en-us/121115) names iPhone 15 Pro and Pro Max, iPhone 16 models or later, and Macs with M1 or later or MacBook Neo. Apple also states that Apple Intelligence does not currently work on devices purchased in China mainland.
+- The app\'s minimum is iOS 26.0 on iPhone or macOS 26.0 on Mac, per the App Store listing. Apple Intelligence also needs free storage for its model files.
+- ) for a one-time $4.99 payment. No free trial is listed, so the compatibility check in step 1 matters.
+- Pick a template and fill in the inputs instead of writing a full prompt from a blank chat box.
+- The developer says the app needs no internet connection. There is no model library to browse; the model comes with the operating system.
+- Apple updates its supported-device list; check your exact iPhone or Mac model before purchasing.
+- **AI on Device only works on devices compatible with Apple Intelligence, with iOS 26.0 or macOS 26.0 or later.** The App Store listing marks this as a mandatory requirement in capital letters, because the app depends on Apple\'s model.
+- That excludes every iPhone older than the iPhone 15 Pro, as well as the non-Pro iPhone 15 models. Apps such as [PocketPal AI](/power-local-llm/pocketpal-ai-review) instead run a model file that you download, on iPhone or Android.
+- Check your device against [Apple\'s current compatibility list](https://support.apple.com/en-us/121115) before paying.
+- The Model: Apple\'s On-Device Model
+- **AI on Device ships no model of its own: it uses Apple\'s on-device model, so you cannot swap in a different one.** Most other apps compared here let you download and switch between several models.
+- 3 billion (developer, September 2025)
+- Small compared with many desktop-class local LLMs; sized for phones and laptops.
+- Apple says it trained its 2025 model to hold quality at 2 bits; PromptQuorum has not tested output quality.
+- The model already exists on your iOS
+- No choice of model. For several models, see [Private LLM](/power-local-llm/private-llm-review) or [Noema](/power-local-llm/noema-review).
+- These are the developer\'s and Apple\'s stated specifications, not an independent test. PromptQuorum has not tested this app\'s output quality.
+- **AI on Device costs $4.99 once on the US App Store, with no subscription and no usage fees.** Local storefront prices on December 13, 2026 include €5.99 (Germany, France, Spain), R$29.90 (Brazil), ¥800 (Japan), ¥38 (China), ₩7,700 (South Korea) and SAR 19.99 (Saudi Arabia).
+- The listing says there are no fees by use and no quotas. Apple\'s model itself is part of the operating system at no extra charge.
+- **The developer states that no data leaves your device and that the app collects none.**
+- **App Store privacy label: Data Not Collected.** This is the developer\'s own declaration, which Apple says it has not verified.
+- **Privacy policy.** The developer\'s [policy](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service) says all functions run on the device and the app includes no analytics.
+- **No independent audit.** PromptQuorum has not tested the app\'s network traffic.
+- No subscription to manage, no metering, no quotas.
+- A compatible device is required; check before you pay.
+- Apple\'s model runs on the device without an internet connection.
+- Based on the developer\'s statements, not an independent audit.
+- No extra model download from the app
+- The 556 KB app relies on the model the operating system already holds.
+- The model can change with OS updates, and you have no control over it.
+- Built-in templates help if you do not want to write prompts from scratch.
+- No model library, unlike [Private LLM](/power-local-llm/private-llm-review) or [Noema](/power-local-llm/noema-review).
+- Apple Intelligence requirement rules out many older iPhones.
+- No update since October 13, 2025, and too few ratings for a star average.
+- iPhone/Mac with Apple Intelligence
+- Apple\'s on-device model only
+- Templates for Apple\'s model; no update since October 13, 2025
+- No Apple Intelligence requirement; public releases since June 2023
+- Free and open source; you download the model files
+- iPhone, iPad, Mac, Apple Vision; needs version 27
+- Local models; Pro adds cloud models
+- Pro cloud requests leave the device
+- Prices and features of other apps checked on December 13, 2026 against their store listings or own sites; they change, so confirm before deciding.
+- **Owners of an Apple Intelligence-compatible iPhone or Mac.** Without one, the app does not work.
+- **People willing to pay $4.99 for an app that may be unmaintained** and has no visible rating average.
+- **People who want prompt templates for Apple\'s built-in model** instead of choosing and downloading models.
+- **People who prefer a flat one-time payment** over a subscription.
+- **Owners of devices without Apple Intelligence.** The app will not work; check before paying.
+- **People who want to choose models.** [Private LLM](/power-local-llm/private-llm-review) offers 140+ curated models and [Noema](/power-local-llm/noema-review) loads several formats.
+- **People who need a maintained app with a track record.** Look at [Private LLM](/power-local-llm/private-llm-review) or [PocketPal AI](/power-local-llm/pocketpal-ai-review) instead.
+- **People who want a free option.** [PocketPal AI](/power-local-llm/pocketpal-ai-review) and [Noema](/power-local-llm/noema-review) are free.
+- **Android, Windows, or Linux users.** The App Store listing covers iPhone and Mac only.
+- ) on the US App Store, checked for this review on December 13, 2026, with no subscription and no quotas. Other storefronts charge in local currency.
+- Only if your iPhone supports Apple Intelligence and runs iOS 26.0 or later: per [Apple](https://support.apple.com/en-us/121115), that is iPhone 15 Pro, iPhone 15 Pro Max, or an iPhone 16 model or later.
+- The model that Apple Intelligence provides on your device. In September 2025, the developer described it as a 3-billion-parameter, 2-bit model. There is no model browser and no separate model download in the app.
+- There is no Android version. The App Store listing names iPhone and Mac only and no iPad version.
+- [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661), an independent developer. The terms of service name the law of Spain.
+- The developer states it runs 100% offline and that no data leaves the device. PromptQuorum has not tested its network traffic.
+- There is none yet: the listing shows too few ratings for a star average. Treat the app as unproven and re-check the listing before buying.
+- Rarely: it was released on October 2, 2025, and version 1.00.01 followed on October 13, 2025, with the note "Improved prompts to get better results." There has been no update since, so it may be unmaintained.
+- Both cost $4.99 once in the US. [Private LLM](/power-local-llm/private-llm-review) offers a library of 140+ models, does not require Apple Intelligence, and is updated more recently. AI on Device adds templates to Apple\'s model and has had no update since October 13, 2025.
+- Does Apple Intelligence on a Mac work offline?
+- Partly. [Apple says](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac) its models run entirely on the device in many cases, while more complex requests can go to Private Cloud Compute, which needs a connection. Apple\'s page does not list which features work offline. To check one, turn Wi-F
+- Can I use this app if Apple Intelligence is not available in my country?
+- Not on every device. [Apple states](https://support.apple.com/en-us/121115) that Apple Intelligence does not currently work on devices purchased in China mainland, and the app depends on it even though it is listed in the Chinese App Store.
+- Is AI on Device the same app as On-Device AI?
+- No. [On-Device AI](https://apps.apple.com/us/app/on-device-ai-tts-stt-agent/id6497060890) is a different app by developer Zijie Deng with downloadable and cloud models. PromptQuorum has not tested it.
+- AI on Device is a cheap, simple idea: prompt templates on top of the model Apple already puts on your iPhone or Mac, for $4.99 once. The limits are clear. It needs Apple Intelligence, offers no model choice, shows no rating average, and has had no update since October 13, 2025, so it may be unmainta
+- ) — price, requirements, description, privacy label, version history.
+- [Apple: devices that support Apple Intelligence](https://support.apple.com/en-us/121115)
+- [Apple: Apple Intelligence and privacy on Mac](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac)
+- [Apple Machine Learning Research: 2025 foundation models](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)
+- [Apple Machine Learning Research: third-generation models](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Developer privacy policy and terms](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service)
+- [Enclave AI pricing](https://enclaveai.app/pricing)
+- AI on Device ist eine einmalig für 4,99 $ (im deutschen App Store 5,99 €) kostenpflichtige iPhone- und Mac-App des unabhängigen Entwicklers Eduardo Dominguez Menendez, gelistet im [Apple App Store](https://apps.apple.com/de/app/ai-on-device/id6753206463) unter der App-Store-ID 6753206463. Sie bringt
+- **Warnung: AI on Device hat seit dem 13. Oktober 2025 (Version 1.00.01) kein Update erhalten und wird möglicherweise nicht mehr gepflegt – prüfen Sie, ob die App auf Ihrem Gerät funktioniert, bevor Sie sich darauf verlassen.** Die einmalig kostenpflichtige App (4,99 $, in Deutschland 5,99 €) für iPh
+- Only if your iPhone or Mac supports Apple Intelligence (iOS 26.0 / macOS 26.0 or later) and you want ready-made prompt templates for Apple\'s own on-device model. The app has had no update since October 13, 2025, and too few ratings for a star average, so treat it as possibly unmaintained.
+- $4.99 one-time purchase on the US App Store — no subscription and no usage quotas.
+- Requires Apple Intelligence: iOS 26.0 or macOS 26.0 or later on a compatible device.
+- Uses the model built into iOS and macOS; the developer states 3 billion parameters at 2-bit precision.
+- The developer states that no data leaves the device and none is collected.
+- No update since October 13, 2025 (version 1.00.01): possibly unmaintained.
+- Too few ratings on the App Store for a star average.
+- Nur wenn Ihr iPhone oder Mac Apple Intelligence unterstützt (iOS 26.0 / macOS 26.0 oder neuer) und Sie fertige Prompt-Vorlagen für Apples eigenes On-Device-Modell möchten. Die App hat seit dem 13. Oktober 2025 kein Update erhalten und hat zu wenige Bewertungen für einen Sternedurchschnitt; behandeln
+- Einmalkauf für 4,99 $ im US-App-Store (5,99 € in Deutschland) – kein Abo, keine Nutzungskontingente.
+- Erfordert Apple Intelligence: iOS 26.0 oder macOS 26.0 oder neuer auf einem kompatiblen Gerät.
+- Nutzt das in iOS und macOS integrierte Modell; laut Entwickler 3 Milliarden Parameter, 2 Bit.
+- Laut Entwickler verlassen keine Daten das Gerät und es werden keine gesammelt.
+- Kein Update seit dem 13. Oktober 2025 (Version 1.00.01): möglicherweise nicht mehr gepflegt.
+- Zu wenige Bewertungen im App Store für einen Sternedurchschnitt.
+- Seulement si votre iPhone ou Mac prend en charge Apple Intelligence (iOS 26.0 / macOS 26.0 ou version ultérieure) et si vous voulez des modèles de prompts prêts à l\'emploi pour le modèle embarqué d\'Apple. L\'application n\'a pas été mise à jour depuis le 13 octobre 2025 et compte trop peu d\'avis 
+- Achat unique de 4,99 $ aux États-Unis (5,99 € en France) – sans abonnement ni quota.
+- Exige Apple Intelligence : iOS 26.0 ou macOS 26.0 minimum sur un appareil compatible.
+- Utilise le modèle intégré à iOS et macOS ; selon le développeur, 3 milliards de paramètres en 2 bits.
+- Selon le développeur, aucune donnée ne quitte l\'appareil ni n\'est collectée.
+- Aucune mise à jour depuis le 13 octobre 2025 (version 1.00.01) : peut-être abandonnée.
+- Trop peu d\'avis sur l\'App Store pour une note moyenne.
+- Solo si tu iPhone o Mac es compatible con Apple Intelligence (iOS 26.0 / macOS 26.0 o posterior) y quieres plantillas de prompts listas para el modelo local de Apple. La app no se actualiza desde el 13 de octubre de 2025 y tiene muy pocas valoraciones, así que trátala como posiblemente abandonada.
+- Compra única de 4,99 $ en EE. UU. (5,99 € en España), sin suscripción ni cuotas.
+- Requiere Apple Intelligence: iOS 26.0 o macOS 26.0 o posterior en un dispositivo compatible.
+- Usa el modelo integrado en iOS y macOS; según el desarrollador, 3.000 millones de parámetros a 2 bits.
+- Según el desarrollador, ningún dato sale del dispositivo ni se recopila.
+- Sin actualizaciones desde el 13 de octubre de 2025 (versión 1.00.01): quizá abandonada.
+- Muy pocas valoraciones en la App Store para una media.
+- O AI on Device vale US$ 4,99 para IA offline no iPhone?
+- Só se o seu iPhone ou Mac for compatível com Apple Intelligence (iOS 26.0 / macOS 26.0 ou posterior) e você quiser modelos de prompt prontos para o modelo local da Apple. O app não é atualizado desde 13 de outubro de 2025 e tem poucas avaliações, então trate-o como possivelmente abandonado.
+- Compra única de US$ 4,99 nos EUA (R$ 29,90 no Brasil), sem assinatura e sem cotas.
+- Requer Apple Intelligence: iOS 26.0 ou macOS 26.0 ou posterior em aparelho compatível.
+- Usa o modelo embutido no iOS e no macOS; segundo o desenvolvedor, 3 bilhões de parâmetros em 2 bits.
+- Segundo o desenvolvedor, nenhum dado sai do aparelho nem é coletado.
+- Sem atualização desde 13 de outubro de 2025 (versão 1.00.01): talvez abandonado.
+- Avaliações insuficientes na App Store para uma média.
+- AI on Deviceは、iPhoneのオフラインAIに4.99ドル払う価値がありますか?
+- iPhoneまたはMacがApple Intelligence対応(iOS 26.0/macOS 26.0以降)で、Apple自身のオンデバイスモデル向けの定型テンプレートが欲しい場合に限ります。2025年10月13日以降更新がなく、評価件数も少ないため、保守が止まっている可能性を前提にしてください。
+- 米国で4.99ドル(日本800円)の買い切り。サブスクリプションも利用枠もありません。
+- Apple Intelligenceが必須:対応端末のiOS 26.0またはmacOS 26.0以降。
+- iOSとmacOS内蔵のモデルを使用。開発者によると30億パラメータ、2ビット。
+- 開発者は、データは端末外に出ず収集もしないと述べています。
+- 2025年10月13日(1.00.01)以降更新なし。保守されていない可能性があります。
+- App Storeの評価件数が少なく、星の平均はありません。
+- 为 iPhone 上的离线 AI 花 4.99 美元买 AI on Device 值得吗?
+- 只有当你的 iPhone 或 Mac 支持 Apple Intelligence(iOS 26.0 / macOS 26.0 及以上),并且想要针对 Apple 端侧模型的现成提示词模板时才值得。该应用自 2025 年 10 月 13 日起未更新,评价也太少,请按可能已停止维护来看待。
+- 美国区一次性 4.99 美元(中国区 38 元),无订阅、无用量配额。
+- 需要 Apple Intelligence:兼容设备且 iOS 26.0 或 macOS 26.0 及以上。
+- 使用 iOS 和 macOS 内置模型;开发者称为 30 亿参数、2 位精度。
+- 自 2025 年 10 月 13 日(1.00.01)后未更新:可能已无人维护。
+- هل يستحق AI on Device مبلغ 4.99 دولار للذكاء الاصطناعي دون اتصال على iPhone؟
+- فقط إذا كان جهاز iPhone أو Mac يدعم Apple Intelligence (iOS 26.0 / macOS 26.0 أو أحدث) وكنت تريد قوالب جاهزة لنموذج Apple المحلي. لم يُحدَّث التطبيق منذ 13 أكتوبر 2025 وتقييماته قليلة، فتعامل معه على أنه ربما متوقف الصيانة.
+- شراء لمرة واحدة بـ4.99 دولار (19.99 ريال في السعودية) دون اشتراك أو حصص.
+- يتطلب Apple Intelligence: ‏iOS 26.0 أو macOS 26.0 أو أحدث على جهاز متوافق.
+- يستخدم النموذج المدمج في iOS وmacOS؛ يقول المطوّر إنه 3 مليارات معامل بدقة 2 بت.
+- يقول المطوّر إن البيانات لا تغادر الجهاز ولا تُجمع.
+- لا تحديث منذ 13 أكتوبر 2025 (الإصدار 1.00.01): ربما متوقف الصيانة.
+- تقييمات قليلة في المتجر لا تكفي لمتوسط.
+- iPhone 오프라인 AI용으로 AI on Device에 4.99달러를 쓸 가치가 있나요?
+- iPhone이나 Mac이 Apple Intelligence를 지원하고(iOS 26.0/macOS 26.0 이상) Apple 온디바이스 모델용 기성 템플릿을 원할 때만 그렇습니다. 2025년 10월 13일 이후 업데이트가 없고 평가도 적으므로 유지보수가 중단되었을 수 있다고 보세요.
+- 미국 4.99달러(한국 7,700원) 일회성 구매, 구독과 사용량 한도 없음.
+- Apple Intelligence 필요: 호환 기기의 iOS 26.0 또는 macOS 26.0 이상.
+- iOS와 macOS에 내장된 모델 사용. 개발자 설명은 30억 매개변수, 2비트.
+- 개발자는 데이터가 기기를 벗어나지 않고 수집되지 않는다고 밝힙니다.
+- 2025년 10월 13일(1.00.01) 이후 업데이트 없음: 유지보수 중단 가능성.
+- App Store 평가가 적어 별점 평균 없음.
+- Das Modell: Apples On-Device-Modell
+- AI on Device ist eine einmalig kostenpflichtige iPhone/Mac-App (4,99 $) von Eduardo Dominguez Menendez, die Prompt-Vorlagen auf Apples integriertes On-Device-Modell setzt; sie braucht Apple Intelligence (iOS 26.0 / macOS 26.0 oder neuer) und hat seit dem 13. Oktober 2025 kein Update erhalten.
+- Sie füllen eine Vorlage aus, und die KI, die Apple bereits auf Ihrem iPhone oder Mac mitliefert, schreibt das Ergebnis – ohne Internetverbindung. Das kostet einmalig 4,99 $ (5,99 € in Deutschland). Ein älteres Gerät ohne Apple Intelligence kann die App nicht ausführen, und sie wurde seit über einem 
+- Preis: [Einmalkauf für 4,99 $](https://apps.apple.com/de/app/ai-on-device/id6753206463) im US-Store, 5,99 € in Deutschland; kein Abo, keine In-App-Käufe gelistet.
+- Hardwarevoraussetzung: nur Apple-Intelligence-fähige Geräte mit iOS 26.0 oder macOS 26.0 oder neuer.
+- Plattformen: Der Eintrag nennt iPhone und Mac; keine Version für Android, Windows oder Linux.
+- Modell: keines enthalten; die App nutzt Apples On-Device-Modell (laut Entwickler 3 Mrd. Parameter, 2 Bit).
+- Datenschutz: Laut Entwickler verlassen keine Daten das Gerät, und die App hat keine Analyse-Funktionen.
+- Entwickler: [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661), ein unabhängiger Entwickler.
+- Letztes App-Update: 13. Oktober 2025 (Version 1.00.01).
+- Bewertung: zu wenige Bewertungen im App Store für einen Sternedurchschnitt.
+- Seit dem 13. Oktober 2025, also seit mehr als sechs Monaten, kein Update. Das Projekt wird möglicherweise nicht mehr gepflegt: Prüfen Sie, ob die App auf Ihrer iOS- oder macOS-Version noch läuft, bevor Sie sich darauf verlassen.
+- **AI on Device ist eine native Apple-App, die Prompt-Vorlagen an das in iOS und macOS eingebaute Sprachmodell schickt, ohne eigenen Server.** Sie ist im [Apple App Store](https://apps.apple.com/de/app/ai-on-device/id6753206463) unter der ID 6753206463 gelistet und stammt von [Eduardo Dominguez Menen
+- Laut App-Store-Beschreibung sind die Modelle bereits auf Ihrem iOS vorhanden, sodass die App dadurch nicht größer wird; im September 2025 nutzte sie ein auf 2 Bit quantisiertes Modell mit 3 Milliarden Parametern. Das passt zu [Apples Angaben über sein On-Device-Modell von 2025](https://machinelearni
+- Apple hat im Juni 2026 eine [dritte Generation seiner Foundation-Modelle](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models) vorgestellt; das Modell hinter der App kann sich daher je nach OS-Version und Gerät unterscheiden. PromptQuorum hat weder gete
+- **Prüfen Sie vor dem Kauf, ob Ihr Gerät Apple Intelligence unterstützt – ohne funktioniert die App nicht.**
+- [Apples Liste](https://support.apple.com/de-de/121115) nennt iPhone 15 Pro und Pro Max, iPhone-16-Modelle oder neuer sowie Macs mit M1 oder neuer oder das MacBook Neo. Laut Apple funktioniert Apple Intelligence derzeit nicht auf Geräten, die in Festlandchina gekauft wurden.
+- Mindestens nötig sind iOS 26.0 auf dem iPhone oder macOS 26.0 auf dem Mac, laut App-Store-Eintrag. Apple Intelligence braucht zudem freien Speicher für die Modelldateien.
+- Laden Sie [AI on Device aus dem Apple App Store](https://apps.apple.com/de/app/ai-on-device/id6753206463) für einmalig 4,99 $ (5,99 € in Deutschland). Eine Testversion ist nicht gelistet, daher zählt die Prüfung in Schritt 1.
+- Wählen Sie eine Vorlage und füllen Sie die Felder aus, statt in einem leeren Chatfeld einen ganzen Prompt zu schreiben.
+- Laut Entwickler braucht die App keine Internetverbindung. Eine Modellbibliothek gibt es nicht; das Modell kommt mit dem Betriebssystem.
+- Apple aktualisiert seine Geräteliste; prüfen Sie Ihr genaues iPhone- oder Mac-Modell vor dem Kauf.
+- **AI on Device funktioniert nur auf Apple-Intelligence-fähigen Geräten mit iOS 26.0 oder macOS 26.0 oder neuer.** Der App-Store-Eintrag nennt dies in Großbuchstaben als zwingende Voraussetzung, weil die App auf Apples Modell angewiesen ist.
+- Damit fallen alle iPhones heraus, die älter als das iPhone 15 Pro sind, ebenso die Nicht-Pro-Modelle des iPhone 15. Apps wie [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) führen dagegen eine selbst heruntergeladene Modelldatei auf iPhone oder Android aus.
+- Prüfen Sie Ihr Gerät vor dem Kauf anhand von [Apples aktueller Kompatibilitätsliste](https://support.apple.com/de-de/121115).
+- Das Modell: Apples On-Device-Modell
+- **AI on Device liefert kein eigenes Modell mit: Es nutzt Apples On-Device-Modell, und Sie können kein anderes einsetzen.** Bei den meisten anderen hier verglichenen Apps lassen sich mehrere Modelle laden und wechseln.
+- 3 Milliarden (Entwickler, September 2025)
+- Klein im Vergleich zu vielen Desktop-LLMs; auf Smartphones und Laptops ausgelegt.
+- Laut Apple wurde das 2025er-Modell auf Qualität bei 2 Bit trainiert; PromptQuorum hat das nicht getestet.
+- Das Modell ist bereits auf Ihrem iOS
+- Keine Modellwahl. Für mehrere Modelle: [Private LLM](/de/power-local-llm/private-llm-review) oder [Noema](/de/power-local-llm/noema-review).
+- Dies sind die Angaben des Entwicklers und von Apple, kein unabhängiger Test. PromptQuorum hat die Ausgabequalität dieser App nicht getestet.
+- **AI on Device kostet im deutschen App Store einmalig 5,99 € (US-Store: 4,99 $), ohne Abo und ohne Nutzungsgebühren.** Preise anderer Stores am 13. Dezember 2026: 5,99 € (Frankreich, Spanien), 29,90 R$ (Brasilien), 800 ¥ (Japan), 38 CNY (China), 7.700 ₩ (Südkorea), 19,99 SAR (Saudi-Arabien).
+- Laut Eintrag gibt es keine nutzungsabhängigen Gebühren und keine Kontingente. Apples Modell selbst ist ohne Aufpreis Teil des Betriebssystems.
+- **Laut Entwickler verlassen keine Daten Ihr Gerät, und die App sammelt keine.**
+- **Datenschutzangabe im App Store: Keine Daten erfasst.** Das ist die Erklärung des Entwicklers, die Apple laut eigener Angabe nicht geprüft hat.
+- **Datenschutzerklärung.** Laut der [Erklärung des Entwicklers](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service) laufen alle Funktionen auf dem Gerät, ohne Analytics.
+- **Kein unabhängiges Audit.** PromptQuorum hat den Netzwerkverkehr der App nicht getestet.
+- Kein Abo zu verwalten, keine Zählung, keine Kontingente.
+- Ein kompatibles Gerät ist nötig; vor dem Kauf prüfen.
+- Apples Modell läuft ohne Internetverbindung auf dem Gerät.
+- Beruht auf Angaben des Entwicklers, nicht auf einem unabhängigen Audit.
+- Kein zusätzlicher Modell-Download
+- Die 556-KB-App nutzt das Modell, das das Betriebssystem bereits enthält.
+- Das Modell kann sich mit OS-Updates ändern, ohne dass Sie Einfluss darauf haben.
+- Vorlagen helfen, wenn Sie Prompts nicht selbst von Grund auf schreiben wollen.
+- Keine Modellbibliothek, anders als [Private LLM](/de/power-local-llm/private-llm-review) oder [Noema](/de/power-local-llm/noema-review).
+- Die Apple-Intelligence-Pflicht schließt viele ältere iPhones aus.
+- Kein Update seit dem 13. Oktober 2025 und zu wenige Bewertungen für einen Durchschnitt.
+- iPhone/Mac mit Apple Intelligence
+- Nur Apples On-Device-Modell
+- Vorlagen für Apples Modell; kein Update seit 13. Oktober 2025
+- Über 140 kuratierte Modelle; OmniQuant/GPTQ-Quantisierung
+- Keine Apple-Intelligence-Pflicht; Releases seit Juni 2023
+- Kostenlos und quelloffen; Modelldateien lädt man selbst
+- iPhone, iPad, Mac, Apple Vision; ab Version 27
+- Kostenlos; Pro 9,99 $/Monat
+- Lokale Modelle; Pro mit Cloud-Modellen
+- Cloud-Anfragen in Pro verlassen das Gerät
+- Preise und Funktionen anderer Apps am 13. Dezember 2026 anhand der Store-Einträge oder eigenen Websites geprüft; sie ändern sich, also vor der Entscheidung prüfen.
+- **Besitzer eines Apple-Intelligence-fähigen iPhones oder Macs.** Ohne ein solches funktioniert die App nicht.
+- **Wer 4,99 $ für eine möglicherweise nicht mehr gepflegte App ausgeben will,** die noch keinen Bewertungsdurchschnitt hat.
+- **Wer Prompt-Vorlagen für Apples eingebautes Modell möchte,** statt Modelle auszuwählen und zu laden.
+- **Wer eine einmalige Zahlung** einem Abonnement vorzieht.
+- **Besitzer von Geräten ohne Apple Intelligence.** Die App funktioniert dort nicht; vor dem Kauf prüfen.
+- **Wer Modelle selbst wählen will.** [Private LLM](/de/power-local-llm/private-llm-review) bietet über 140 kuratierte Modelle, [Noema](/de/power-local-llm/noema-review) lädt mehrere Formate.
+- **Wer eine gepflegte App mit Erfolgsbilanz braucht.** Sehen Sie sich [Private LLM](/de/power-local-llm/private-llm-review) oder [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) an.
+- **Wer etwas Kostenloses sucht.** [PocketPal AI](/de/power-local-llm/pocketpal-ai-review) und [Noema](/de/power-local-llm/noema-review) sind kostenlos.
+- **Android-, Windows- oder Linux-Nutzer.** Der App-Store-Eintrag umfasst nur iPhone und Mac.
+- AI on Device ist ein [Einmalkauf](https://apps.apple.com/de/app/ai-on-device/id6753206463): 5,99 € im deutschen und 4,99 $ im US-App-Store, für diese Rezension am 13. Dezember 2026 geprüft, ohne Abo und ohne Kontingente.
+- Nur wenn Ihr iPhone Apple Intelligence unterstützt und iOS 26.0 oder neuer ausführt: Laut [Apple](https://support.apple.com/de-de/121115) sind das iPhone 15 Pro, iPhone 15 Pro Max oder ein iPhone-16-Modell oder neuer.
+- Das Modell, das Apple Intelligence auf Ihrem Gerät bereitstellt. Im September 2025 beschrieb der Entwickler es als 3-Milliarden-Parameter-Modell mit 2 Bit. In der App gibt es weder Modellauswahl noch separaten Modell-Download.
+- Gibt es AI on Device für Android oder iPad?
+- Eine Android-Version gibt es nicht. Der App-Store-Eintrag nennt nur iPhone und Mac, keine iPad-Version.
+- [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661), ein unabhängiger Entwickler. Die Nutzungsbedingungen nennen spanisches Recht.
+- Laut Entwickler läuft die App zu 100 % offline, und keine Daten verlassen das Gerät. PromptQuorum hat den Netzwerkverkehr nicht getestet.
+- Wie aussagekräftig ist die App-Store-Bewertung von AI on Device?
+- Es gibt noch keine: Der Eintrag zeigt zu wenige Bewertungen für einen Sternedurchschnitt. Behandeln Sie die App als unbewiesen und prüfen Sie den Eintrag vor dem Kauf erneut.
+- Selten: Die App erschien am 2. Oktober 2025, Version 1.00.01 folgte am 13. Oktober 2025 mit dem Hinweis „Improved prompts to get better results“. Seitdem gab es kein Update, sie wird also möglicherweise nicht mehr gepflegt.
+- Beide kosten in den USA einmalig 4,99 $. [Private LLM](/de/power-local-llm/private-llm-review) bietet eine Bibliothek mit über 140 Modellen, braucht kein Apple Intelligence und wurde in jüngerer Zeit aktualisiert. AI on Device ergänzt Apples Modell um Vorlagen und hat seit dem 13. Oktober 2025 kein 
+- Funktioniert Apple Intelligence auf dem Mac offline?
+- Teilweise. [Laut Apple](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac) laufen die Modelle in vielen Fällen vollständig auf dem Gerät; komplexere Anfragen können an Private Cloud Compute gehen, was eine Verbindung braucht. Welche Funktionen offline gehen, listet die Seite nicht auf. Zum P
+- Kann ich die App nutzen, wenn Apple Intelligence in meinem Land fehlt?
+- Nicht auf jedem Gerät. [Laut Apple](https://support.apple.com/de-de/121115) funktioniert Apple Intelligence derzeit nicht auf in Festlandchina gekauften Geräten; die App ist darauf angewiesen, obwohl sie im chinesischen App Store steht.
+- Ist AI on Device dieselbe App wie On-Device AI?
+- Nein. [On-Device AI](https://apps.apple.com/us/app/on-device-ai-tts-stt-agent/id6497060890) ist eine andere App des Entwicklers Zijie Deng mit herunterladbaren und Cloud-Modellen. PromptQuorum hat sie nicht getestet.
+- AI on Device ist eine günstige, einfache Idee: Prompt-Vorlagen für das Modell, das Apple ohnehin auf iPhone und Mac mitbringt, für einmalig 4,99 $ (5,99 € in Deutschland). Die Grenzen sind klar: Sie braucht Apple Intelligence, bietet keine Modellwahl, zeigt keinen Bewertungsdurchschnitt und hat seit
+- [AI on Device im App Store](https://apps.apple.com/de/app/ai-on-device/id6753206463) – Preis, Voraussetzungen, Beschreibung, Datenschutzangabe, Versionsverlauf.
+- [Apple: Geräte mit Apple Intelligence](https://support.apple.com/de-de/121115)
+- [Apple: Apple Intelligence und Datenschutz auf dem Mac](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac)
+- [Apple Machine Learning Research: Foundation-Modelle 2025](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)
+- [Apple Machine Learning Research: Modelle der dritten Generation](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Datenschutz und Bedingungen des Entwicklers](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service)
+- [Preise von Enclave AI](https://enclaveai.app/pricing)
+- AI on Device est une application iPhone et Mac à achat unique de 4,99 $ (5,99 € sur l\'App Store français), créée par le développeur indépendant Eduardo Dominguez Menendez et publiée sur l\'[App Store](https://apps.apple.com/fr/app/ai-on-device/id6753206463) sous l\'identifiant 6753206463. Elle n\'a
+- **Attention : AI on Device n\'a reçu aucune mise à jour depuis le 13 octobre 2025 (version 1.00.01) et n\'est peut-être plus maintenue – vérifiez qu\'elle fonctionne sur votre appareil avant de compter dessus.** Cette application iPhone et Mac à achat unique (4,99 $, 5,99 € en France) du développeur
+- Only if your iPhone or Mac supports Apple Intelligence (iOS 26.0 / macOS 26.0 or later) and you want ready-made prompt templates for Apple\'s own on-device model. The app has had no update since October 13, 2025, and too few ratings for a star average, so treat it as possibly unmaintained.
+- $4.99 one-time purchase on the US App Store — no subscription and no usage quotas.
+- Requires Apple Intelligence: iOS 26.0 or macOS 26.0 or later on a compatible device.
+- Uses the model built into iOS and macOS; the developer states 3 billion parameters at 2-bit precision.
+- The developer states that no data leaves the device and none is collected.
+- No update since October 13, 2025 (version 1.00.01): possibly unmaintained.
+- Too few ratings on the App Store for a star average.
+- Seulement si votre iPhone ou Mac prend en charge Apple Intelligence (iOS 26.0 / macOS 26.0 ou version ultérieure) et si vous voulez des modèles de prompts prêts à l\'emploi pour le modèle embarqué d\'Apple. L\'application n\'a pas été mise à jour depuis le 13 octobre 2025 et compte trop peu d\'avis 
+- Achat unique de 4,99 $ aux États-Unis (5,99 € en France) – sans abonnement ni quota.
+- Exige Apple Intelligence : iOS 26.0 ou macOS 26.0 minimum sur un appareil compatible.
+- Utilise le modèle intégré à iOS et macOS ; selon le développeur, 3 milliards de paramètres en 2 bits.
+- Selon le développeur, aucune donnée ne quitte l\'appareil ni n\'est collectée.
+- Aucune mise à jour depuis le 13 octobre 2025 (version 1.00.01) : peut-être abandonnée.
+- Trop peu d\'avis sur l\'App Store pour une note moyenne.
+- Nur wenn Ihr iPhone oder Mac Apple Intelligence unterstützt (iOS 26.0 / macOS 26.0 oder neuer) und Sie fertige Prompt-Vorlagen für Apples eigenes On-Device-Modell möchten. Die App hat seit dem 13. Oktober 2025 kein Update erhalten und hat zu wenige Bewertungen für einen Sternedurchschnitt; behandeln
+- Einmalkauf für 4,99 $ im US-App-Store (5,99 € in Deutschland) – kein Abo, keine Nutzungskontingente.
+- Erfordert Apple Intelligence: iOS 26.0 oder macOS 26.0 oder neuer auf einem kompatiblen Gerät.
+- Nutzt das in iOS und macOS integrierte Modell; laut Entwickler 3 Milliarden Parameter, 2 Bit.
+- Laut Entwickler verlassen keine Daten das Gerät und es werden keine gesammelt.
+- Kein Update seit dem 13. Oktober 2025 (Version 1.00.01): möglicherweise nicht mehr gepflegt.
+- Zu wenige Bewertungen im App Store für einen Sternedurchschnitt.
+- Solo si tu iPhone o Mac es compatible con Apple Intelligence (iOS 26.0 / macOS 26.0 o posterior) y quieres plantillas de prompts listas para el modelo local de Apple. La app no se actualiza desde el 13 de octubre de 2025 y tiene muy pocas valoraciones, así que trátala como posiblemente abandonada.
+- Compra única de 4,99 $ en EE. UU. (5,99 € en España), sin suscripción ni cuotas.
+- Requiere Apple Intelligence: iOS 26.0 o macOS 26.0 o posterior en un dispositivo compatible.
+- Usa el modelo integrado en iOS y macOS; según el desarrollador, 3.000 millones de parámetros a 2 bits.
+- Según el desarrollador, ningún dato sale del dispositivo ni se recopila.
+- Sin actualizaciones desde el 13 de octubre de 2025 (versión 1.00.01): quizá abandonada.
+- Muy pocas valoraciones en la App Store para una media.
+- O AI on Device vale US$ 4,99 para IA offline no iPhone?
+- Só se o seu iPhone ou Mac for compatível com Apple Intelligence (iOS 26.0 / macOS 26.0 ou posterior) e você quiser modelos de prompt prontos para o modelo local da Apple. O app não é atualizado desde 13 de outubro de 2025 e tem poucas avaliações, então trate-o como possivelmente abandonado.
+- Compra única de US$ 4,99 nos EUA (R$ 29,90 no Brasil), sem assinatura e sem cotas.
+- Requer Apple Intelligence: iOS 26.0 ou macOS 26.0 ou posterior em aparelho compatível.
+- Usa o modelo embutido no iOS e no macOS; segundo o desenvolvedor, 3 bilhões de parâmetros em 2 bits.
+- Segundo o desenvolvedor, nenhum dado sai do aparelho nem é coletado.
+- Sem atualização desde 13 de outubro de 2025 (versão 1.00.01): talvez abandonado.
+- Avaliações insuficientes na App Store para uma média.
+- AI on Deviceは、iPhoneのオフラインAIに4.99ドル払う価値がありますか?
+- iPhoneまたはMacがApple Intelligence対応(iOS 26.0/macOS 26.0以降)で、Apple自身のオンデバイスモデル向けの定型テンプレートが欲しい場合に限ります。2025年10月13日以降更新がなく、評価件数も少ないため、保守が止まっている可能性を前提にしてください。
+- 米国で4.99ドル(日本800円)の買い切り。サブスクリプションも利用枠もありません。
+- Apple Intelligenceが必須:対応端末のiOS 26.0またはmacOS 26.0以降。
+- iOSとmacOS内蔵のモデルを使用。開発者によると30億パラメータ、2ビット。
+- 開発者は、データは端末外に出ず収集もしないと述べています。
+- 2025年10月13日(1.00.01)以降更新なし。保守されていない可能性があります。
+- App Storeの評価件数が少なく、星の平均はありません。
+- 为 iPhone 上的离线 AI 花 4.99 美元买 AI on Device 值得吗?
+- 只有当你的 iPhone 或 Mac 支持 Apple Intelligence(iOS 26.0 / macOS 26.0 及以上),并且想要针对 Apple 端侧模型的现成提示词模板时才值得。该应用自 2025 年 10 月 13 日起未更新,评价也太少,请按可能已停止维护来看待。
+- 美国区一次性 4.99 美元(中国区 38 元),无订阅、无用量配额。
+- 需要 Apple Intelligence:兼容设备且 iOS 26.0 或 macOS 26.0 及以上。
+- 使用 iOS 和 macOS 内置模型;开发者称为 30 亿参数、2 位精度。
+- 自 2025 年 10 月 13 日(1.00.01)后未更新:可能已无人维护。
+- هل يستحق AI on Device مبلغ 4.99 دولار للذكاء الاصطناعي دون اتصال على iPhone؟
+- فقط إذا كان جهاز iPhone أو Mac يدعم Apple Intelligence (iOS 26.0 / macOS 26.0 أو أحدث) وكنت تريد قوالب جاهزة لنموذج Apple المحلي. لم يُحدَّث التطبيق منذ 13 أكتوبر 2025 وتقييماته قليلة، فتعامل معه على أنه ربما متوقف الصيانة.
+- شراء لمرة واحدة بـ4.99 دولار (19.99 ريال في السعودية) دون اشتراك أو حصص.
+- يتطلب Apple Intelligence: ‏iOS 26.0 أو macOS 26.0 أو أحدث على جهاز متوافق.
+- يستخدم النموذج المدمج في iOS وmacOS؛ يقول المطوّر إنه 3 مليارات معامل بدقة 2 بت.
+- يقول المطوّر إن البيانات لا تغادر الجهاز ولا تُجمع.
+- لا تحديث منذ 13 أكتوبر 2025 (الإصدار 1.00.01): ربما متوقف الصيانة.
+- تقييمات قليلة في المتجر لا تكفي لمتوسط.
+- iPhone 오프라인 AI용으로 AI on Device에 4.99달러를 쓸 가치가 있나요?
+- iPhone이나 Mac이 Apple Intelligence를 지원하고(iOS 26.0/macOS 26.0 이상) Apple 온디바이스 모델용 기성 템플릿을 원할 때만 그렇습니다. 2025년 10월 13일 이후 업데이트가 없고 평가도 적으므로 유지보수가 중단되었을 수 있다고 보세요.
+- 미국 4.99달러(한국 7,700원) 일회성 구매, 구독과 사용량 한도 없음.
+- Apple Intelligence 필요: 호환 기기의 iOS 26.0 또는 macOS 26.0 이상.
+- iOS와 macOS에 내장된 모델 사용. 개발자 설명은 30억 매개변수, 2비트.
+- 개발자는 데이터가 기기를 벗어나지 않고 수집되지 않는다고 밝힙니다.
+- 2025년 10월 13일(1.00.01) 이후 업데이트 없음: 유지보수 중단 가능성.
+- App Store 평가가 적어 별점 평균 없음.
+- Le modèle : celui d\'Apple, embarqué
+- AI on Device est une application iPhone/Mac à achat unique (4,99 $) d\'Eduardo Dominguez Menendez qui ajoute des modèles de prompts au modèle embarqué d\'Apple ; elle exige Apple Intelligence (iOS 26.0 / macOS 26.0 minimum) et n\'a pas été mise à jour depuis le 13 octobre 2025.
+- Vous remplissez un modèle de prompt, et l\'IA qu\'Apple livre déjà sur votre iPhone ou Mac rédige le résultat, sans connexion internet. Le prix est de 4,99 $ (5,99 € en France), payé une fois. Un appareil sans Apple Intelligence ne peut pas l\'exécuter, et l\'application n\'a pas été mise à jour dep
+- Prix : [4,99 $ en achat unique](https://apps.apple.com/fr/app/ai-on-device/id6753206463) aux États-Unis, 5,99 € en France ; ni abonnement ni achat intégré affiché.
+- Matériel requis : appareils compatibles Apple Intelligence uniquement, sous iOS 26.0 ou macOS 26.0 minimum.
+- Plateformes : la fiche cite iPhone et Mac ; pas de version Android, Windows ou Linux.
+- Modèle : aucun fourni ; l\'application utilise le modèle d\'Apple (développeur : 3 milliards, 2 bits).
+- Confidentialité : selon le développeur, aucune donnée ne quitte l\'appareil et il n\'y a pas d\'analyse d\'audience.
+- Développeur : [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661), indépendant.
+- Dernière mise à jour de l\'application : 13 octobre 2025 (version 1.00.01).
+- Note : trop peu d\'avis sur l\'App Store pour une moyenne.
+- Aucune mise à jour depuis le 13 octobre 2025, soit plus de six mois. Le projet est peut-être abandonné : vérifiez que l\'application fonctionne sur votre version d\'iOS ou de macOS avant de compter dessus.
+- **AI on Device est une application Apple native qui envoie des modèles de prompts au modèle de langage intégré à iOS et macOS, sans serveur propre.** Elle figure sur l\'[App Store](https://apps.apple.com/fr/app/ai-on-device/id6753206463) sous l\'identifiant 6753206463 et est publiée par [Eduardo Dom
+- La description indique que les modèles sont déjà présents sur votre iOS, ce qui évite d\'alourdir l\'application, et qu\'en septembre 2025 elle utilisait un modèle de 3 milliards de paramètres quantifié en 2 bits. Cela concorde avec [ce qu\'Apple a publié sur son modèle embarqué de 2025](https://mac
+- Apple a présenté en juin 2026 une [troisième génération de ses modèles](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models) : le modèle utilisé peut donc varier selon la version du système et l\'appareil. PromptQuorum n\'a testé ni le modèle appelé sou
+- **Avant de payer, vérifiez que votre appareil prend en charge Apple Intelligence : sans cela, l\'application ne fonctionne pas.**
+- La [liste d\'Apple](https://support.apple.com/en-us/121115) cite les iPhone 15 Pro et Pro Max, les iPhone 16 ou plus récents et les Mac M1 ou ultérieurs ou le MacBook Neo. Apple précise qu\'Apple Intelligence ne fonctionne pas actuellement sur les appareils achetés en Chine continentale.
+- Le minimum est iOS 26.0 sur iPhone ou macOS 26.0 sur Mac, selon la fiche. Apple Intelligence demande aussi de l\'espace libre pour ses modèles.
+- Téléchargez [AI on Device sur l\'App Store](https://apps.apple.com/fr/app/ai-on-device/id6753206463) pour 4,99 $ (5,99 € en France) en une fois. Aucun essai gratuit n\'est indiqué : la vérification de l\'étape 1 compte.
+- Choisissez un modèle et remplissez les champs au lieu de rédiger un prompt complet dans une zone vide.
+- Selon le développeur, l\'application n\'a pas besoin d\'internet. Il n\'y a pas de bibliothèque de modèles : celui-ci vient avec le système.
+- Apple met à jour sa liste d\'appareils ; vérifiez votre modèle exact avant l\'achat.
+- **AI on Device ne fonctionne que sur les appareils compatibles Apple Intelligence, sous iOS 26.0 ou macOS 26.0 minimum.** La fiche l\'indique en majuscules comme exigence obligatoire, car l\'application dépend du modèle d\'Apple.
+- Cela exclut tous les iPhone antérieurs à l\'iPhone 15 Pro, ainsi que les iPhone 15 non Pro. Des applications comme [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) exécutent au contraire un fichier de modèle que vous téléchargez, sur iPhone ou Android.
+- Vérifiez votre appareil dans la [liste de compatibilité d\'Apple](https://support.apple.com/en-us/121115) avant de payer.
+- Le modèle : celui d\'Apple, embarqué
+- **AI on Device n\'embarque aucun modèle propre : elle utilise celui d\'Apple, et vous ne pouvez pas en choisir un autre.** La plupart des autres applications comparées ici permettent d\'en télécharger plusieurs et d\'en changer.
+- 3 milliards (développeur, septembre 2025)
+- Petit face à de nombreux LLM de bureau ; conçu pour téléphones et ordinateurs portables.
+- Apple dit avoir entraîné son modèle 2025 pour tenir la qualité en 2 bits ; PromptQuorum ne l\'a pas testé.
+- Le modèle existe déjà sur votre iOS
+- Aucun choix. Pour plusieurs modèles : [Private LLM](/fr/power-local-llm/private-llm-review) ou [Noema](/fr/power-local-llm/noema-review).
+- Il s\'agit des caractéristiques annoncées par le développeur et par Apple, pas d\'un test indépendant. PromptQuorum n\'a pas testé la qualité des réponses de cette application.
+- **AI on Device coûte 5,99 € en une fois sur l\'App Store français (4,99 $ aux États-Unis), sans abonnement ni frais d\'usage.** Autres boutiques au 13 décembre 2026 : 5,99 € (Allemagne, Espagne), 29,90 R$ (Brésil), 800 ¥ (Japon), 38 CNY (Chine), 7 700 ₩ (Corée du Sud), 19,99 SAR (Arabie saoudite).
+- La fiche indique aucun frais à l\'usage et aucun quota. Le modèle d\'Apple fait partie du système sans supplément.
+- **Selon le développeur, aucune donnée ne quitte votre appareil et l\'application n\'en collecte aucune.**
+- **Étiquette de confidentialité : aucune donnée collectée.** Il s\'agit de la déclaration du développeur, qu\'Apple dit ne pas avoir vérifiée.
+- **Politique de confidentialité.** Selon la [politique du développeur](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service), tout s\'exécute sur l\'appareil, sans analyse d\'audience.
+- **Aucun audit indépendant.** PromptQuorum n\'a pas testé le trafic réseau de l\'application.
+- Aucun abonnement à gérer, aucun compteur, aucun quota.
+- Un appareil compatible est nécessaire ; vérifiez avant de payer.
+- Le modèle d\'Apple s\'exécute sur l\'appareil sans connexion internet.
+- Repose sur les déclarations du développeur, sans audit indépendant.
+- Aucun modèle supplémentaire à télécharger
+- L\'application de 556 Ko s\'appuie sur le modèle déjà présent dans le système.
+- Le modèle peut changer avec les mises à jour du système, sans que vous le contrôliez.
+- Les modèles de prompts aident si vous ne voulez pas tout rédiger vous-même.
+- Pas de bibliothèque de modèles, contrairement à [Private LLM](/fr/power-local-llm/private-llm-review) ou [Noema](/fr/power-local-llm/noema-review).
+- L\'exigence Apple Intelligence écarte de nombreux iPhone anciens.
+- Aucune mise à jour depuis le 13 octobre 2025 et trop peu d\'avis pour une moyenne.
+- iPhone/Mac avec Apple Intelligence
+- Uniquement le modèle d\'Apple
+- Modèles de prompts ; aucune mise à jour depuis le 13 octobre 2025
+- Plus de 140 modèles sélectionnés ; quantification OmniQuant/GPTQ
+- Sans exigence Apple Intelligence ; versions publiées depuis juin 2023
+- Gratuit et open source ; vous téléchargez les modèles
+- iPhone, iPad, Mac, Apple Vision ; version 27 requise
+- Gratuit ; Pro 9,99 $/mois
+- Modèles locaux ; Pro ajoute le cloud
+- Les requêtes cloud de Pro quittent l\'appareil
+- Prix et fonctions des autres applications vérifiés le 13 décembre 2026 sur leurs fiches ou sites ; ils changent, vérifiez avant de choisir.
+- **Les propriétaires d\'un iPhone ou Mac compatible Apple Intelligence.** Sans cela, l\'application ne fonctionne pas.
+- **Ceux qui acceptent de payer 4,99 $ pour une application peut-être abandonnée** et sans note moyenne.
+- **Ceux qui veulent des modèles de prompts pour le modèle d\'Apple** sans choisir ni télécharger de modèles.
+- **Ceux qui préfèrent un paiement unique** à un abonnement.
+- **Les appareils sans Apple Intelligence.** L\'application n\'y fonctionne pas ; vérifiez avant de payer.
+- **Ceux qui veulent choisir leurs modèles.** [Private LLM](/fr/power-local-llm/private-llm-review) en propose plus de 140 et [Noema](/fr/power-local-llm/noema-review) charge plusieurs formats.
+- **Ceux qui ont besoin d\'une application maintenue et éprouvée.** Voyez [Private LLM](/fr/power-local-llm/private-llm-review) ou [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review).
+- **Ceux qui veulent une option gratuite.** [PocketPal AI](/fr/power-local-llm/pocketpal-ai-review) et [Noema](/fr/power-local-llm/noema-review) sont gratuits.
+- **Les utilisateurs d\'Android, Windows ou Linux.** La fiche ne couvre qu\'iPhone et Mac.
+- AI on Device est un [achat unique](https://apps.apple.com/fr/app/ai-on-device/id6753206463) : 5,99 € sur l\'App Store français et 4,99 $ aux États-Unis, vérifié pour ce test le 13 décembre 2026, sans abonnement ni quota.
+- Seulement s\'il prend en charge Apple Intelligence et tourne sous iOS 26.0 ou plus : selon [Apple](https://support.apple.com/en-us/121115), il s\'agit des iPhone 15 Pro, 15 Pro Max ou d\'un iPhone 16 ou plus récent.
+- Celui qu\'Apple Intelligence fournit sur votre appareil. Selon le développeur, il s\'agissait en septembre 2025 d\'un modèle de 3 milliards de paramètres en 2 bits. L\'application n\'offre ni choix de modèle ni téléchargement séparé.
+- AI on Device existe-t-elle sur Android ou iPad ?
+- Il n\'y a pas de version Android. La fiche ne cite qu\'iPhone et Mac, sans version iPad.
+- [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661), développeur indépendant. Les conditions désignent le droit espagnol.
+- Selon le développeur, elle fonctionne à 100 % hors ligne et aucune donnée ne quitte l\'appareil. PromptQuorum n\'a pas testé son trafic réseau.
+- Que vaut la note d\'AI on Device sur l\'App Store ?
+- Il n\'y en a pas encore : la fiche indique trop peu d\'avis pour une moyenne. Considérez l\'application comme non éprouvée et revérifiez avant d\'acheter.
+- Rarement : sortie le 2 octobre 2025, version 1.00.01 le 13 octobre 2025 avec la note « Improved prompts to get better results ». Aucune mise à jour depuis : elle est peut-être abandonnée.
+- AI on Device face à Private LLM ?
+- Les deux coûtent 4,99 $ en une fois aux États-Unis. [Private LLM](/fr/power-local-llm/private-llm-review) propose plus de 140 modèles, n\'exige pas Apple Intelligence et a été mise à jour plus récemment. AI on Device ajoute des modèles de prompts au modèle d\'Apple et n\'a pas évolué depuis le 13 oc
+- Apple Intelligence sur Mac fonctionne-t-elle hors ligne ?
+- En partie. [Selon Apple](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac), ses modèles s\'exécutent entièrement sur l\'appareil dans de nombreux cas ; les demandes plus complexes peuvent passer par Private Cloud Compute, qui exige une connexion. La page ne liste pas les fonctions hors lign
+- Puis-je l\'utiliser si Apple Intelligence n\'est pas disponible dans mon pays ?
+- Pas sur tous les appareils. [Apple indique](https://support.apple.com/en-us/121115) qu\'Apple Intelligence ne fonctionne pas actuellement sur les appareils achetés en Chine continentale ; l\'application en dépend, même si elle figure sur l\'App Store chinois.
+- AI on Device est-elle la même application qu\'On-Device AI ?
+- Non. [On-Device AI](https://apps.apple.com/us/app/on-device-ai-tts-stt-agent/id6497060890) est une autre application, du développeur Zijie Deng, avec des modèles téléchargeables et cloud. PromptQuorum ne l\'a pas testée.
+- AI on Device repose sur une idée simple et peu chère : des modèles de prompts pour le modèle qu\'Apple place déjà sur votre iPhone ou Mac, pour 4,99 $ (5,99 € en France) en une fois. Les limites sont nettes : Apple Intelligence obligatoire, aucun choix de modèle, pas de note moyenne et aucune mise à
+- [AI on Device sur l\'App Store](https://apps.apple.com/fr/app/ai-on-device/id6753206463) – prix, exigences, description, confidentialité, historique des versions.
+- [Apple : appareils compatibles Apple Intelligence](https://support.apple.com/en-us/121115)
+- [Apple : Apple Intelligence et confidentialité sur Mac](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac)
+- [Apple Machine Learning Research : modèles 2025](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)
+- [Apple Machine Learning Research : troisième génération](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Confidentialité et conditions du développeur](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service)
+- [Tarifs d\'Enclave AI](https://enclaveai.app/pricing)
+- AI on Device es una app de compra única para iPhone y Mac por 4,99 $ (5,99 € en la App Store española), del desarrollador independiente Eduardo Dominguez Menendez, publicada en la [App Store](https://apps.apple.com/es/app/ai-on-device/id6753206463) con el ID 6753206463. No trae modelo propio: esta a
+- **Advertencia: AI on Device no se actualiza desde el 13 de octubre de 2025 (versión 1.00.01) y quizá ya no tenga mantenimiento; comprueba que funciona en tu dispositivo antes de depender de ella.** Es una app de compra única (4,99 $, 5,99 € en España) para iPhone y Mac del desarrollador independient
+- Only if your iPhone or Mac supports Apple Intelligence (iOS 26.0 / macOS 26.0 or later) and you want ready-made prompt templates for Apple\'s own on-device model. The app has had no update since October 13, 2025, and too few ratings for a star average, so treat it as possibly unmaintained.
+- $4.99 one-time purchase on the US App Store — no subscription and no usage quotas.
+- Requires Apple Intelligence: iOS 26.0 or macOS 26.0 or later on a compatible device.
+- Uses the model built into iOS and macOS; the developer states 3 billion parameters at 2-bit precision.
+- The developer states that no data leaves the device and none is collected.
+- No update since October 13, 2025 (version 1.00.01): possibly unmaintained.
+- Too few ratings on the App Store for a star average.
+- Solo si tu iPhone o Mac es compatible con Apple Intelligence (iOS 26.0 / macOS 26.0 o posterior) y quieres plantillas de prompts listas para el modelo local de Apple. La app no se actualiza desde el 13 de octubre de 2025 y tiene muy pocas valoraciones, así que trátala como posiblemente abandonada.
+- Compra única de 4,99 $ en EE. UU. (5,99 € en España), sin suscripción ni cuotas.
+- Requiere Apple Intelligence: iOS 26.0 o macOS 26.0 o posterior en un dispositivo compatible.
+- Usa el modelo integrado en iOS y macOS; según el desarrollador, 3.000 millones de parámetros a 2 bits.
+- Según el desarrollador, ningún dato sale del dispositivo ni se recopila.
+- Sin actualizaciones desde el 13 de octubre de 2025 (versión 1.00.01): quizá abandonada.
+- Muy pocas valoraciones en la App Store para una media.
+- Nur wenn Ihr iPhone oder Mac Apple Intelligence unterstützt (iOS 26.0 / macOS 26.0 oder neuer) und Sie fertige Prompt-Vorlagen für Apples eigenes On-Device-Modell möchten. Die App hat seit dem 13. Oktober 2025 kein Update erhalten und hat zu wenige Bewertungen für einen Sternedurchschnitt; behandeln
+- Einmalkauf für 4,99 $ im US-App-Store (5,99 € in Deutschland) – kein Abo, keine Nutzungskontingente.
+- Erfordert Apple Intelligence: iOS 26.0 oder macOS 26.0 oder neuer auf einem kompatiblen Gerät.
+- Nutzt das in iOS und macOS integrierte Modell; laut Entwickler 3 Milliarden Parameter, 2 Bit.
+- Laut Entwickler verlassen keine Daten das Gerät und es werden keine gesammelt.
+- Kein Update seit dem 13. Oktober 2025 (Version 1.00.01): möglicherweise nicht mehr gepflegt.
+- Zu wenige Bewertungen im App Store für einen Sternedurchschnitt.
+- Seulement si votre iPhone ou Mac prend en charge Apple Intelligence (iOS 26.0 / macOS 26.0 ou version ultérieure) et si vous voulez des modèles de prompts prêts à l\'emploi pour le modèle embarqué d\'Apple. L\'application n\'a pas été mise à jour depuis le 13 octobre 2025 et compte trop peu d\'avis 
+- Achat unique de 4,99 $ aux États-Unis (5,99 € en France) – sans abonnement ni quota.
+- Exige Apple Intelligence : iOS 26.0 ou macOS 26.0 minimum sur un appareil compatible.
+- Utilise le modèle intégré à iOS et macOS ; selon le développeur, 3 milliards de paramètres en 2 bits.
+- Selon le développeur, aucune donnée ne quitte l\'appareil ni n\'est collectée.
+- Aucune mise à jour depuis le 13 octobre 2025 (version 1.00.01) : peut-être abandonnée.
+- Trop peu d\'avis sur l\'App Store pour une note moyenne.
+- O AI on Device vale US$ 4,99 para IA offline no iPhone?
+- Só se o seu iPhone ou Mac for compatível com Apple Intelligence (iOS 26.0 / macOS 26.0 ou posterior) e você quiser modelos de prompt prontos para o modelo local da Apple. O app não é atualizado desde 13 de outubro de 2025 e tem poucas avaliações, então trate-o como possivelmente abandonado.
+- Compra única de US$ 4,99 nos EUA (R$ 29,90 no Brasil), sem assinatura e sem cotas.
+- Requer Apple Intelligence: iOS 26.0 ou macOS 26.0 ou posterior em aparelho compatível.
+- Usa o modelo embutido no iOS e no macOS; segundo o desenvolvedor, 3 bilhões de parâmetros em 2 bits.
+- Segundo o desenvolvedor, nenhum dado sai do aparelho nem é coletado.
+- Sem atualização desde 13 de outubro de 2025 (versão 1.00.01): talvez abandonado.
+- Avaliações insuficientes na App Store para uma média.
+- AI on Deviceは、iPhoneのオフラインAIに4.99ドル払う価値がありますか?
+- iPhoneまたはMacがApple Intelligence対応(iOS 26.0/macOS 26.0以降)で、Apple自身のオンデバイスモデル向けの定型テンプレートが欲しい場合に限ります。2025年10月13日以降更新がなく、評価件数も少ないため、保守が止まっている可能性を前提にしてください。
+- 米国で4.99ドル(日本800円)の買い切り。サブスクリプションも利用枠もありません。
+- Apple Intelligenceが必須:対応端末のiOS 26.0またはmacOS 26.0以降。
+- iOSとmacOS内蔵のモデルを使用。開発者によると30億パラメータ、2ビット。
+- 開発者は、データは端末外に出ず収集もしないと述べています。
+- 2025年10月13日(1.00.01)以降更新なし。保守されていない可能性があります。
+- App Storeの評価件数が少なく、星の平均はありません。
+- 为 iPhone 上的离线 AI 花 4.99 美元买 AI on Device 值得吗?
+- 只有当你的 iPhone 或 Mac 支持 Apple Intelligence(iOS 26.0 / macOS 26.0 及以上),并且想要针对 Apple 端侧模型的现成提示词模板时才值得。该应用自 2025 年 10 月 13 日起未更新,评价也太少,请按可能已停止维护来看待。
+- 美国区一次性 4.99 美元(中国区 38 元),无订阅、无用量配额。
+- 需要 Apple Intelligence:兼容设备且 iOS 26.0 或 macOS 26.0 及以上。
+- 使用 iOS 和 macOS 内置模型;开发者称为 30 亿参数、2 位精度。
+- 自 2025 年 10 月 13 日(1.00.01)后未更新:可能已无人维护。
+- هل يستحق AI on Device مبلغ 4.99 دولار للذكاء الاصطناعي دون اتصال على iPhone؟
+- فقط إذا كان جهاز iPhone أو Mac يدعم Apple Intelligence (iOS 26.0 / macOS 26.0 أو أحدث) وكنت تريد قوالب جاهزة لنموذج Apple المحلي. لم يُحدَّث التطبيق منذ 13 أكتوبر 2025 وتقييماته قليلة، فتعامل معه على أنه ربما متوقف الصيانة.
+- شراء لمرة واحدة بـ4.99 دولار (19.99 ريال في السعودية) دون اشتراك أو حصص.
+- يتطلب Apple Intelligence: ‏iOS 26.0 أو macOS 26.0 أو أحدث على جهاز متوافق.
+- يستخدم النموذج المدمج في iOS وmacOS؛ يقول المطوّر إنه 3 مليارات معامل بدقة 2 بت.
+- يقول المطوّر إن البيانات لا تغادر الجهاز ولا تُجمع.
+- لا تحديث منذ 13 أكتوبر 2025 (الإصدار 1.00.01): ربما متوقف الصيانة.
+- تقييمات قليلة في المتجر لا تكفي لمتوسط.
+- iPhone 오프라인 AI용으로 AI on Device에 4.99달러를 쓸 가치가 있나요?
+- iPhone이나 Mac이 Apple Intelligence를 지원하고(iOS 26.0/macOS 26.0 이상) Apple 온디바이스 모델용 기성 템플릿을 원할 때만 그렇습니다. 2025년 10월 13일 이후 업데이트가 없고 평가도 적으므로 유지보수가 중단되었을 수 있다고 보세요.
+- 미국 4.99달러(한국 7,700원) 일회성 구매, 구독과 사용량 한도 없음.
+- Apple Intelligence 필요: 호환 기기의 iOS 26.0 또는 macOS 26.0 이상.
+- iOS와 macOS에 내장된 모델 사용. 개발자 설명은 30억 매개변수, 2비트.
+- 개발자는 데이터가 기기를 벗어나지 않고 수집되지 않는다고 밝힙니다.
+- 2025년 10월 13일(1.00.01) 이후 업데이트 없음: 유지보수 중단 가능성.
+- App Store 평가가 적어 별점 평균 없음.
+- El modelo: el modelo local de Apple
+- AI on Device es una app de compra única (4,99 $) para iPhone/Mac de Eduardo Dominguez Menendez que añade plantillas de prompts al modelo local integrado de Apple; necesita Apple Intelligence (iOS 26.0 / macOS 26.0 o posterior) y no se actualiza desde el 13 de octubre de 2025.
+- Rellenas una plantilla y la IA que Apple ya incluye en tu iPhone o Mac escribe el resultado, sin internet. Cuesta 4,99 $ (5,99 € en España) una sola vez. Un dispositivo sin Apple Intelligence no puede ejecutarla, y la app no se actualiza desde hace más de un año.
+- Precio: [compra única de 4,99 $](https://apps.apple.com/es/app/ai-on-device/id6753206463) en EE. UU., 5,99 € en España; sin suscripción ni compras integradas listadas.
+- Hardware: solo dispositivos compatibles con Apple Intelligence, con iOS 26.0 o macOS 26.0 o posterior.
+- Plataformas: la ficha cita iPhone y Mac; no hay versión para Android, Windows ni Linux.
+- Modelo: ninguno incluido; usa el modelo local de Apple (según el desarrollador: 3.000 millones, 2 bits).
+- Privacidad: según el desarrollador, ningún dato sale del dispositivo y la app no tiene analíticas.
+- Desarrollador: [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661), independiente.
+- Última actualización de la app: 13 de octubre de 2025 (versión 1.00.01).
+- Valoración: muy pocas valoraciones en la App Store para una media.
+- Sin actualizaciones desde el 13 de octubre de 2025, hace más de seis meses. Puede que el proyecto ya no tenga mantenimiento: comprueba que la app funciona en tu versión de iOS o macOS antes de depender de ella.
+- **AI on Device es una app nativa de Apple que envía plantillas de prompts al modelo de lenguaje integrado en iOS y macOS, sin servidor propio.** Está en la [App Store](https://apps.apple.com/es/app/ai-on-device/id6753206463) con el ID 6753206463 y la publica [Eduardo Dominguez Menendez](https://apps
+- La descripción dice que los modelos ya existen en tu iOS, por lo que no aumentan el tamaño de la app, y que en septiembre de 2025 usaba un modelo de 3.000 millones de parámetros cuantizado a 2 bits. Coincide con [lo que Apple publicó sobre su modelo local de 2025](https://machinelearning.apple.com/r
+- Apple presentó en junio de 2026 una [tercera generación de sus modelos](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models), así que el modelo que usa la app puede variar según la versión del sistema y el dispositivo. PromptQuorum no ha probado qué mod
+- **Antes de pagar, confirma que tu dispositivo admite Apple Intelligence: sin él la app no funciona.**
+- La [lista de Apple](https://support.apple.com/en-us/121115) incluye iPhone 15 Pro y Pro Max, los iPhone 16 o posteriores y los Mac con M1 o posterior o el MacBook Neo. Apple indica además que Apple Intelligence no funciona actualmente en dispositivos comprados en China continental.
+- El mínimo es iOS 26.0 en iPhone o macOS 26.0 en Mac, según la ficha. Apple Intelligence también necesita espacio libre para sus modelos.
+- Consigue [AI on Device en la App Store](https://apps.apple.com/es/app/ai-on-device/id6753206463) por un pago único de 4,99 $ (5,99 € en España). No figura ninguna prueba gratuita, así que importa la comprobación del paso 1.
+- Elige una plantilla y rellena los campos en lugar de escribir un prompt completo en un chat en blanco.
+- Según el desarrollador, la app no necesita internet. No hay biblioteca de modelos: el modelo viene con el sistema operativo.
+- Apple actualiza su lista de dispositivos; comprueba tu modelo exacto antes de comprar.
+- **AI on Device solo funciona en dispositivos compatibles con Apple Intelligence, con iOS 26.0 o macOS 26.0 o posterior.** La ficha lo marca en mayúsculas como requisito obligatorio, porque la app depende del modelo de Apple.
+- Eso excluye todos los iPhone anteriores al iPhone 15 Pro, además de los iPhone 15 que no son Pro. Apps como [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) ejecutan en cambio un archivo de modelo que descargas, en iPhone o Android.
+- Comprueba tu dispositivo en la [lista de compatibilidad de Apple](https://support.apple.com/en-us/121115) antes de pagar.
+- El modelo: el modelo local de Apple
+- **AI on Device no incluye modelo propio: usa el de Apple y no puedes cambiarlo por otro.** La mayoría de las otras apps comparadas aquí permiten descargar varios modelos y alternar entre ellos.
+- 3.000 millones (desarrollador, septiembre de 2025)
+- Pequeño frente a muchos LLM de escritorio; pensado para teléfonos y portátiles.
+- Cuantizado por completo a 2 bits
+- Apple afirma que entrenó su modelo de 2025 para mantener la calidad a 2 bits; PromptQuorum no lo ha probado.
+- El modelo ya existe en tu iOS
+- Sin elección de modelo. Para varios: [Private LLM](/es/power-local-llm/private-llm-review) o [Noema](/es/power-local-llm/noema-review).
+- Son especificaciones declaradas por el desarrollador y por Apple, no una prueba independiente. PromptQuorum no ha probado la calidad de las respuestas de esta app.
+- **AI on Device cuesta 5,99 € una sola vez en la App Store española (4,99 $ en EE. UU.), sin suscripción ni tarifas por uso.** Otras tiendas a 13 de diciembre de 2026: 5,99 € (Alemania, Francia), 29,90 R$ (Brasil), 800 ¥ (Japón), 38 CNY (China), 7.700 ₩ (Corea del Sur) y 19,99 SAR (Arabia Saudí).
+- La ficha indica que no hay tarifas por uso ni cuotas. El modelo de Apple forma parte del sistema sin coste adicional.
+- **Según el desarrollador, ningún dato sale de tu dispositivo y la app no recopila ninguno.**
+- **Etiqueta de privacidad: no se recopilan datos.** Es una declaración del desarrollador que Apple dice no haber verificado.
+- **Política de privacidad.** Según la [política del desarrollador](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service), todo se ejecuta en el dispositivo y no hay analíticas.
+- **Sin auditoría independiente.** PromptQuorum no ha probado el tráfico de red de la app.
+- Sin suscripción que gestionar, sin contadores, sin cuotas.
+- Hace falta un dispositivo compatible; compruébalo antes de pagar.
+- El modelo de Apple se ejecuta en el dispositivo sin internet.
+- Se basa en lo que declara el desarrollador, sin auditoría independiente.
+- Sin descarga adicional de modelos
+- La app de 556 KB aprovecha el modelo que ya contiene el sistema.
+- El modelo puede cambiar con las actualizaciones del sistema sin que lo controles.
+- Las plantillas ayudan si no quieres escribir prompts desde cero.
+- Sin biblioteca de modelos, a diferencia de [Private LLM](/es/power-local-llm/private-llm-review) o [Noema](/es/power-local-llm/noema-review).
+- El requisito de Apple Intelligence descarta muchos iPhone antiguos.
+- Sin actualizaciones desde el 13 de octubre de 2025 y muy pocas valoraciones.
+- iPhone/Mac con Apple Intelligence
+- Solo el modelo local de Apple
+- Plantillas; sin actualizaciones desde el 13 de octubre de 2025
+- Más de 140 modelos seleccionados; cuantización OmniQuant/GPTQ
+- No exige Apple Intelligence; versiones públicas desde junio de 2023
+- Gratis y de código abierto; descargas los modelos
+- iPhone, iPad, Mac, Apple Vision; requiere versión 27
+- Modelos locales; Pro añade la nube
+- Las consultas en la nube de Pro salen del dispositivo
+- Precios y funciones de otras apps comprobados el 13 de diciembre de 2026 en sus fichas o webs; cambian, así que confírmalos antes de decidir.
+- **Quienes tienen un iPhone o Mac compatible con Apple Intelligence.** Sin él, la app no funciona.
+- **Quienes aceptan pagar 4,99 $ por una app quizá abandonada** y sin valoración media.
+- **Quienes quieren plantillas para el modelo integrado de Apple** sin elegir ni descargar modelos.
+- **Quienes prefieren un pago único** a una suscripción.
+- **Dispositivos sin Apple Intelligence.** La app no funcionará; compruébalo antes de pagar.
+- **Quienes quieren elegir modelos.** [Private LLM](/es/power-local-llm/private-llm-review) ofrece más de 140 y [Noema](/es/power-local-llm/noema-review) carga varios formatos.
+- **Quienes necesitan una app mantenida y con trayectoria.** Mira [Private LLM](/es/power-local-llm/private-llm-review) o [PocketPal AI](/es/power-local-llm/pocketpal-ai-review).
+- **Quienes buscan una opción gratis.** [PocketPal AI](/es/power-local-llm/pocketpal-ai-review) y [Noema](/es/power-local-llm/noema-review) son gratuitas.
+- **Usuarios de Android, Windows o Linux.** La ficha solo cubre iPhone y Mac.
+- AI on Device es una [compra única](https://apps.apple.com/es/app/ai-on-device/id6753206463): 5,99 € en la App Store española y 4,99 $ en la de EE. UU., comprobado para esta reseña el 13 de diciembre de 2026, sin suscripción ni cuotas.
+- Solo si admite Apple Intelligence y tiene iOS 26.0 o posterior: según [Apple](https://support.apple.com/en-us/121115), son los iPhone 15 Pro, 15 Pro Max o un iPhone 16 o posterior.
+- El que Apple Intelligence ofrece en tu dispositivo. Según el desarrollador, en septiembre de 2025 era de 3.000 millones de parámetros a 2 bits. La app no tiene selector de modelos ni descarga aparte.
+- ¿Está AI on Device en Android o iPad?
+- No hay versión para Android. La ficha solo nombra iPhone y Mac, sin versión para iPad.
+- [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661), desarrollador independiente. Los términos se rigen por la ley española.
+- ¿Funciona AI on Device completamente sin conexión?
+- Según el desarrollador, funciona al 100 % sin conexión y ningún dato sale del dispositivo. PromptQuorum no ha probado su tráfico de red.
+- ¿Qué fiabilidad tiene la valoración de AI on Device?
+- Todavía no hay ninguna: la ficha muestra muy pocas valoraciones para una media. Trátala como no probada y revisa la ficha antes de comprar.
+- Poco: salió el 2 de octubre de 2025 y la versión 1.00.01 llegó el 13 de octubre de 2025 con la nota «Improved prompts to get better results». No ha habido más actualizaciones, así que quizá esté abandonada.
+- Ambas cuestan 4,99 $ en un pago en EE. UU. [Private LLM](/es/power-local-llm/private-llm-review) ofrece más de 140 modelos, no exige Apple Intelligence y se ha actualizado más recientemente. AI on Device añade plantillas al modelo de Apple y no cambia desde el 13 de octubre de 2025.
+- ¿Funciona Apple Intelligence en un Mac sin conexión?
+- En parte. [Según Apple](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac), sus modelos se ejecutan por completo en el dispositivo en muchos casos; las peticiones más complejas pueden ir a Private Cloud Compute, que necesita conexión. La página no enumera qué funciona sin conexión. Para prob
+- ¿Puedo usarla si Apple Intelligence no está disponible en mi país?
+- No en todos los dispositivos. [Apple indica](https://support.apple.com/en-us/121115) que Apple Intelligence no funciona actualmente en dispositivos comprados en China continental; la app depende de él aunque figure en la App Store china.
+- ¿Es AI on Device la misma app que On-Device AI?
+- No. [On-Device AI](https://apps.apple.com/us/app/on-device-ai-tts-stt-agent/id6497060890) es otra app, del desarrollador Zijie Deng, con modelos descargables y en la nube. PromptQuorum no la ha probado.
+- AI on Device es una idea barata y sencilla: plantillas de prompts para el modelo que Apple ya pone en tu iPhone o Mac, por un pago de 4,99 $ (5,99 € en España). Los límites son claros: necesita Apple Intelligence, no deja elegir modelo, no muestra valoración media y no se actualiza desde el 13 de oc
+- [AI on Device en la App Store](https://apps.apple.com/es/app/ai-on-device/id6753206463): precio, requisitos, descripción, privacidad e historial de versiones.
+- [Apple: dispositivos compatibles con Apple Intelligence](https://support.apple.com/en-us/121115)
+- [Apple: Apple Intelligence y privacidad en el Mac](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac)
+- [Apple Machine Learning Research: modelos 2025](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)
+- [Apple Machine Learning Research: tercera generación](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Privacidad y términos del desarrollador](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service)
+- [Precios de Enclave AI](https://enclaveai.app/pricing)
+- O AI on Device é um app de compra única para iPhone e Mac por US$ 4,99 (R$ 29,90 na App Store do Brasil), do desenvolvedor independente Eduardo Dominguez Menendez, publicado na [App Store](https://apps.apple.com/br/app/ai-on-device/id6753206463) com o ID 6753206463. Ele não traz modelo próprio: o ap
+- **Atenção: o AI on Device não recebe atualização desde 13 de outubro de 2025 (versão 1.00.01) e pode estar sem manutenção – confira se funciona no seu aparelho antes de depender dele.** É um app de compra única (US$ 4,99, R$ 29,90 no Brasil) para iPhone e Mac do desenvolvedor independente Eduardo Do
+- Only if your iPhone or Mac supports Apple Intelligence (iOS 26.0 / macOS 26.0 or later) and you want ready-made prompt templates for Apple\'s own on-device model. The app has had no update since October 13, 2025, and too few ratings for a star average, so treat it as possibly unmaintained.
+- $4.99 one-time purchase on the US App Store — no subscription and no usage quotas.
+- Requires Apple Intelligence: iOS 26.0 or macOS 26.0 or later on a compatible device.
+- Uses the model built into iOS and macOS; the developer states 3 billion parameters at 2-bit precision.
+- The developer states that no data leaves the device and none is collected.
+- No update since October 13, 2025 (version 1.00.01): possibly unmaintained.
+- Too few ratings on the App Store for a star average.
+- O AI on Device vale US$ 4,99 para IA offline no iPhone?
+- Só se o seu iPhone ou Mac for compatível com Apple Intelligence (iOS 26.0 / macOS 26.0 ou posterior) e você quiser modelos de prompt prontos para o modelo local da Apple. O app não é atualizado desde 13 de outubro de 2025 e tem poucas avaliações, então trate-o como possivelmente abandonado.
+- Compra única de US$ 4,99 nos EUA (R$ 29,90 no Brasil), sem assinatura e sem cotas.
+- Requer Apple Intelligence: iOS 26.0 ou macOS 26.0 ou posterior em aparelho compatível.
+- Usa o modelo embutido no iOS e no macOS; segundo o desenvolvedor, 3 bilhões de parâmetros em 2 bits.
+- Segundo o desenvolvedor, nenhum dado sai do aparelho nem é coletado.
+- Sem atualização desde 13 de outubro de 2025 (versão 1.00.01): talvez abandonado.
+- Avaliações insuficientes na App Store para uma média.
+- Nur wenn Ihr iPhone oder Mac Apple Intelligence unterstützt (iOS 26.0 / macOS 26.0 oder neuer) und Sie fertige Prompt-Vorlagen für Apples eigenes On-Device-Modell möchten. Die App hat seit dem 13. Oktober 2025 kein Update erhalten und hat zu wenige Bewertungen für einen Sternedurchschnitt; behandeln
+- Einmalkauf für 4,99 $ im US-App-Store (5,99 € in Deutschland) – kein Abo, keine Nutzungskontingente.
+- Erfordert Apple Intelligence: iOS 26.0 oder macOS 26.0 oder neuer auf einem kompatiblen Gerät.
+- Nutzt das in iOS und macOS integrierte Modell; laut Entwickler 3 Milliarden Parameter, 2 Bit.
+- Laut Entwickler verlassen keine Daten das Gerät und es werden keine gesammelt.
+- Kein Update seit dem 13. Oktober 2025 (Version 1.00.01): möglicherweise nicht mehr gepflegt.
+- Zu wenige Bewertungen im App Store für einen Sternedurchschnitt.
+- Seulement si votre iPhone ou Mac prend en charge Apple Intelligence (iOS 26.0 / macOS 26.0 ou version ultérieure) et si vous voulez des modèles de prompts prêts à l\'emploi pour le modèle embarqué d\'Apple. L\'application n\'a pas été mise à jour depuis le 13 octobre 2025 et compte trop peu d\'avis 
+- Achat unique de 4,99 $ aux États-Unis (5,99 € en France) – sans abonnement ni quota.
+- Exige Apple Intelligence : iOS 26.0 ou macOS 26.0 minimum sur un appareil compatible.
+- Utilise le modèle intégré à iOS et macOS ; selon le développeur, 3 milliards de paramètres en 2 bits.
+- Selon le développeur, aucune donnée ne quitte l\'appareil ni n\'est collectée.
+- Aucune mise à jour depuis le 13 octobre 2025 (version 1.00.01) : peut-être abandonnée.
+- Trop peu d\'avis sur l\'App Store pour une note moyenne.
+- Solo si tu iPhone o Mac es compatible con Apple Intelligence (iOS 26.0 / macOS 26.0 o posterior) y quieres plantillas de prompts listas para el modelo local de Apple. La app no se actualiza desde el 13 de octubre de 2025 y tiene muy pocas valoraciones, así que trátala como posiblemente abandonada.
+- Compra única de 4,99 $ en EE. UU. (5,99 € en España), sin suscripción ni cuotas.
+- Requiere Apple Intelligence: iOS 26.0 o macOS 26.0 o posterior en un dispositivo compatible.
+- Usa el modelo integrado en iOS y macOS; según el desarrollador, 3.000 millones de parámetros a 2 bits.
+- Según el desarrollador, ningún dato sale del dispositivo ni se recopila.
+- Sin actualizaciones desde el 13 de octubre de 2025 (versión 1.00.01): quizá abandonada.
+- Muy pocas valoraciones en la App Store para una media.
+- AI on Deviceは、iPhoneのオフラインAIに4.99ドル払う価値がありますか?
+- iPhoneまたはMacがApple Intelligence対応(iOS 26.0/macOS 26.0以降)で、Apple自身のオンデバイスモデル向けの定型テンプレートが欲しい場合に限ります。2025年10月13日以降更新がなく、評価件数も少ないため、保守が止まっている可能性を前提にしてください。
+- 米国で4.99ドル(日本800円)の買い切り。サブスクリプションも利用枠もありません。
+- Apple Intelligenceが必須:対応端末のiOS 26.0またはmacOS 26.0以降。
+- iOSとmacOS内蔵のモデルを使用。開発者によると30億パラメータ、2ビット。
+- 開発者は、データは端末外に出ず収集もしないと述べています。
+- 2025年10月13日(1.00.01)以降更新なし。保守されていない可能性があります。
+- App Storeの評価件数が少なく、星の平均はありません。
+- 为 iPhone 上的离线 AI 花 4.99 美元买 AI on Device 值得吗?
+- 只有当你的 iPhone 或 Mac 支持 Apple Intelligence(iOS 26.0 / macOS 26.0 及以上),并且想要针对 Apple 端侧模型的现成提示词模板时才值得。该应用自 2025 年 10 月 13 日起未更新,评价也太少,请按可能已停止维护来看待。
+- 美国区一次性 4.99 美元(中国区 38 元),无订阅、无用量配额。
+- 需要 Apple Intelligence:兼容设备且 iOS 26.0 或 macOS 26.0 及以上。
+- 使用 iOS 和 macOS 内置模型;开发者称为 30 亿参数、2 位精度。
+- 自 2025 年 10 月 13 日(1.00.01)后未更新:可能已无人维护。
+- هل يستحق AI on Device مبلغ 4.99 دولار للذكاء الاصطناعي دون اتصال على iPhone؟
+- فقط إذا كان جهاز iPhone أو Mac يدعم Apple Intelligence (iOS 26.0 / macOS 26.0 أو أحدث) وكنت تريد قوالب جاهزة لنموذج Apple المحلي. لم يُحدَّث التطبيق منذ 13 أكتوبر 2025 وتقييماته قليلة، فتعامل معه على أنه ربما متوقف الصيانة.
+- شراء لمرة واحدة بـ4.99 دولار (19.99 ريال في السعودية) دون اشتراك أو حصص.
+- يتطلب Apple Intelligence: ‏iOS 26.0 أو macOS 26.0 أو أحدث على جهاز متوافق.
+- يستخدم النموذج المدمج في iOS وmacOS؛ يقول المطوّر إنه 3 مليارات معامل بدقة 2 بت.
+- يقول المطوّر إن البيانات لا تغادر الجهاز ولا تُجمع.
+- لا تحديث منذ 13 أكتوبر 2025 (الإصدار 1.00.01): ربما متوقف الصيانة.
+- تقييمات قليلة في المتجر لا تكفي لمتوسط.
+- iPhone 오프라인 AI용으로 AI on Device에 4.99달러를 쓸 가치가 있나요?
+- iPhone이나 Mac이 Apple Intelligence를 지원하고(iOS 26.0/macOS 26.0 이상) Apple 온디바이스 모델용 기성 템플릿을 원할 때만 그렇습니다. 2025년 10월 13일 이후 업데이트가 없고 평가도 적으므로 유지보수가 중단되었을 수 있다고 보세요.
+- 미국 4.99달러(한국 7,700원) 일회성 구매, 구독과 사용량 한도 없음.
+- Apple Intelligence 필요: 호환 기기의 iOS 26.0 또는 macOS 26.0 이상.
+- iOS와 macOS에 내장된 모델 사용. 개발자 설명은 30억 매개변수, 2비트.
+- 개발자는 데이터가 기기를 벗어나지 않고 수집되지 않는다고 밝힙니다.
+- 2025년 10월 13일(1.00.01) 이후 업데이트 없음: 유지보수 중단 가능성.
+- App Store 평가가 적어 별점 평균 없음.
+- O modelo: o modelo local da Apple
+- O AI on Device é um app de compra única (US$ 4,99) para iPhone/Mac de Eduardo Dominguez Menendez que adiciona modelos de prompt ao modelo local embutido da Apple; precisa de Apple Intelligence (iOS 26.0 / macOS 26.0 ou posterior) e não é atualizado desde 13 de outubro de 2025.
+- Você preenche um modelo, e a IA que a Apple já entrega no seu iPhone ou Mac escreve o resultado, sem internet. Custa US$ 4,99 (R$ 29,90 no Brasil), uma vez só. Um aparelho sem Apple Intelligence não roda o app, e ele está há mais de um ano sem atualização.
+- Preço: [compra única de US$ 4,99](https://apps.apple.com/br/app/ai-on-device/id6753206463) nos EUA, R$ 29,90 no Brasil; sem assinatura nem compras no app listadas.
+- Hardware: apenas aparelhos compatíveis com Apple Intelligence, com iOS 26.0 ou macOS 26.0 ou posterior.
+- Plataformas: a ficha cita iPhone e Mac; não há versão para Android, Windows ou Linux.
+- Modelo: nenhum incluído; usa o modelo local da Apple (segundo o desenvolvedor: 3 bilhões, 2 bits).
+- Privacidade: segundo o desenvolvedor, nenhum dado sai do aparelho e o app não tem análises.
+- Desenvolvedor: [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661), independente.
+- Última atualização do app: 13 de outubro de 2025 (versão 1.00.01).
+- Avaliação: avaliações insuficientes na App Store para uma média.
+- Sem atualização desde 13 de outubro de 2025, há mais de seis meses. O projeto pode estar sem manutenção: confirme que o app funciona na sua versão do iOS ou macOS antes de depender dele.
+- **O AI on Device é um app nativo da Apple que envia modelos de prompt ao modelo de linguagem embutido no iOS e no macOS, sem servidor próprio.** Está na [App Store](https://apps.apple.com/br/app/ai-on-device/id6753206463) com o ID 6753206463 e é publicado por [Eduardo Dominguez Menendez](https://app
+- A descrição diz que os modelos já existem no seu iOS, por isso não aumentam o tamanho do app, e que em setembro de 2025 ele usava um modelo de 3 bilhões de parâmetros quantizado em 2 bits. Isso bate com [o que a Apple publicou sobre seu modelo local de 2025](https://machinelearning.apple.com/researc
+- A Apple apresentou em junho de 2026 uma [terceira geração dos seus modelos](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models), então o modelo usado pelo app pode variar conforme a versão do sistema e o aparelho. A PromptQuorum não testou qual modelo 
+- **Antes de pagar, confirme que seu aparelho é compatível com o Apple Intelligence: sem ele o app não funciona.**
+- A [lista da Apple](https://support.apple.com/en-us/121115) inclui iPhone 15 Pro e Pro Max, iPhone 16 ou posterior e Macs com M1 ou posterior ou o MacBook Neo. A Apple informa ainda que o Apple Intelligence não funciona atualmente em aparelhos comprados na China continental.
+- O mínimo é iOS 26.0 no iPhone ou macOS 26.0 no Mac, segundo a ficha. O Apple Intelligence também precisa de espaço livre para os modelos.
+- Baixe o [AI on Device na App Store](https://apps.apple.com/br/app/ai-on-device/id6753206463) por um pagamento único de US$ 4,99 (R$ 29,90 no Brasil). Não há teste grátis listado, então a verificação do passo 1 importa.
+- Escolha um modelo de prompt e preencha os campos em vez de escrever tudo em um chat em branco.
+- Segundo o desenvolvedor, o app não precisa de internet. Não há biblioteca de modelos: o modelo vem com o sistema operacional.
+- A Apple atualiza a lista de aparelhos; confira o seu modelo exato antes de comprar.
+- **O AI on Device só funciona em aparelhos compatíveis com Apple Intelligence, com iOS 26.0 ou macOS 26.0 ou posterior.** A ficha marca isso em maiúsculas como exigência obrigatória, porque o app depende do modelo da Apple.
+- Isso exclui todos os iPhones anteriores ao iPhone 15 Pro, além dos iPhone 15 que não são Pro. Apps como o [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) rodam um arquivo de modelo que você baixa, no iPhone ou no Android.
+- Confira seu aparelho na [lista de compatibilidade da Apple](https://support.apple.com/en-us/121115) antes de pagar.
+- O modelo: o modelo local da Apple
+- **O AI on Device não traz modelo próprio: usa o da Apple, e você não pode trocá-lo.** A maioria dos outros apps comparados aqui permite baixar vários modelos e alternar entre eles.
+- 3 bilhões (desenvolvedor, setembro de 2025)
+- Pequeno perto de muitos LLMs de desktop; feito para celulares e notebooks.
+- Totalmente quantizado em 2 bits
+- A Apple diz ter treinado o modelo de 2025 para manter a qualidade em 2 bits; a PromptQuorum não testou.
+- O modelo já existe no seu iOS
+- Sem escolha de modelo. Para vários: [Private LLM](/pt/power-local-llm/private-llm-review) ou [Noema](/pt/power-local-llm/noema-review).
+- São especificações declaradas pelo desenvolvedor e pela Apple, não um teste independente. A PromptQuorum não testou a qualidade das respostas deste app.
+- **O AI on Device custa R$ 29,90 uma vez na App Store do Brasil (US$ 4,99 nos EUA), sem assinatura nem taxas de uso.** Outras lojas em 13 de dezembro de 2026: € 5,99 (Alemanha, França, Espanha), ¥ 800 (Japão), 38 CNY (China), ₩ 7.700 (Coreia do Sul) e SAR 19,99 (Arábia Saudita).
+- A ficha diz que não há taxas por uso nem cotas. O modelo da Apple faz parte do sistema sem custo extra.
+- **Segundo o desenvolvedor, nenhum dado sai do seu aparelho e o app não coleta nenhum.**
+- **Rótulo de privacidade: nenhum dado coletado.** É uma declaração do desenvolvedor, que a Apple diz não ter verificado.
+- **Política de privacidade.** Segundo a [política do desenvolvedor](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service), tudo roda no aparelho, sem análises.
+- **Sem auditoria independente.** A PromptQuorum não testou o tráfego de rede do app.
+- Sem assinatura para gerenciar, sem medição, sem cotas.
+- É preciso um aparelho compatível; confira antes de pagar.
+- O modelo da Apple roda no aparelho sem internet.
+- Baseado no que o desenvolvedor declara, sem auditoria independente.
+- Nenhum download extra de modelo
+- O app de 556 KB aproveita o modelo que o sistema já tem.
+- O modelo pode mudar com atualizações do sistema, sem seu controle.
+- Os modelos de prompt ajudam se você não quer escrever tudo do zero.
+- Sem biblioteca de modelos, ao contrário do [Private LLM](/pt/power-local-llm/private-llm-review) ou do [Noema](/pt/power-local-llm/noema-review).
+- A exigência do Apple Intelligence exclui muitos iPhones antigos.
+- Sem atualização desde 13 de outubro de 2025 e avaliações insuficientes.
+- iPhone/Mac com Apple Intelligence
+- Apenas o modelo local da Apple
+- Modelos de prompt; sem atualização desde 13 de outubro de 2025
+- Mais de 140 modelos selecionados; quantização OmniQuant/GPTQ
+- Não exige Apple Intelligence; versões públicas desde junho de 2023
+- Grátis e de código aberto; você baixa os modelos
+- iPhone, iPad, Mac, Apple Vision; exige a versão 27
+- Modelos locais; Pro inclui nuvem
+- Pedidos na nuvem do Pro saem do aparelho
+- Preços e recursos de outros apps conferidos em 13 de dezembro de 2026 nas fichas ou sites; mudam, então confirme antes de decidir.
+- **Quem tem iPhone ou Mac compatível com Apple Intelligence.** Sem isso, o app não funciona.
+- **Quem aceita pagar US$ 4,99 por um app talvez abandonado** e sem média de avaliação.
+- **Quem quer modelos de prompt para o modelo da Apple** sem escolher nem baixar modelos.
+- **Quem prefere um pagamento único** a uma assinatura.
+- **Aparelhos sem Apple Intelligence.** O app não funciona neles; confira antes de pagar.
+- **Quem quer escolher modelos.** O [Private LLM](/pt/power-local-llm/private-llm-review) oferece mais de 140 e o [Noema](/pt/power-local-llm/noema-review) carrega vários formatos.
+- **Quem precisa de um app mantido e com histórico.** Veja [Private LLM](/pt/power-local-llm/private-llm-review) ou [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review).
+- **Quem quer algo grátis.** [PocketPal AI](/pt/power-local-llm/pocketpal-ai-review) e [Noema](/pt/power-local-llm/noema-review) são gratuitos.
+- **Usuários de Android, Windows ou Linux.** A ficha cobre apenas iPhone e Mac.
+- O AI on Device é uma [compra única](https://apps.apple.com/br/app/ai-on-device/id6753206463): R$ 29,90 na App Store do Brasil e US$ 4,99 nos EUA, conferido para esta análise em 13 de dezembro de 2026, sem assinatura e sem cotas.
+- Só se ele tiver Apple Intelligence e iOS 26.0 ou posterior: segundo a [Apple](https://support.apple.com/en-us/121115), são os iPhone 15 Pro, 15 Pro Max ou um iPhone 16 ou mais recente.
+- Que modelo o AI on Device usa?
+- O que o Apple Intelligence fornece no seu aparelho. Segundo o desenvolvedor, em setembro de 2025 era um modelo de 3 bilhões de parâmetros em 2 bits. O app não tem seletor de modelo nem download separado.
+- Há AI on Device para Android ou iPad?
+- Não há versão para Android. A ficha cita apenas iPhone e Mac, sem versão para iPad.
+- [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661), desenvolvedor independente. Os termos indicam a lei da Espanha.
+- Segundo o desenvolvedor, funciona 100% offline e nenhum dado sai do aparelho. A PromptQuorum não testou o tráfego de rede.
+- A avaliação do AI on Device na App Store é confiável?
+- Ainda não há nota: a ficha mostra avaliações insuficientes para uma média. Trate o app como não comprovado e confira a ficha antes de comprar.
+- Raramente: lançado em 2 de outubro de 2025, a versão 1.00.01 saiu em 13 de outubro de 2025 com a nota "Improved prompts to get better results". Não houve outra atualização, então pode estar abandonado.
+- Ambos custam US$ 4,99 uma vez nos EUA. O [Private LLM](/pt/power-local-llm/private-llm-review) oferece mais de 140 modelos, não exige Apple Intelligence e foi atualizado mais recentemente. O AI on Device adiciona modelos de prompt ao modelo da Apple e não muda desde 13 de outubro de 2025.
+- O Apple Intelligence no Mac funciona offline?
+- Em parte. [Segundo a Apple](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac), os modelos rodam totalmente no aparelho em muitos casos; pedidos mais complexos podem ir para o Private Cloud Compute, que precisa de conexão. A página não lista o que funciona offline. Para testar, desligue o Wi
+- Posso usar se o Apple Intelligence não estiver disponível no meu país?
+- Não em todo aparelho. A [Apple informa](https://support.apple.com/en-us/121115) que o Apple Intelligence não funciona atualmente em aparelhos comprados na China continental; o app depende dele, embora apareça na App Store chinesa.
+- O AI on Device é o mesmo app que o On-Device AI?
+- Não. O [On-Device AI](https://apps.apple.com/us/app/on-device-ai-tts-stt-agent/id6497060890) é outro app, do desenvolvedor Zijie Deng, com modelos para baixar e na nuvem. A PromptQuorum não o testou.
+- O AI on Device é uma ideia barata e simples: modelos de prompt para o modelo que a Apple já coloca no seu iPhone ou Mac, por US$ 4,99 (R$ 29,90 no Brasil) uma vez. Os limites são claros: exige Apple Intelligence, não permite escolher modelo, não tem média de avaliação e não é atualizado desde 13 de 
+- [AI on Device na App Store](https://apps.apple.com/br/app/ai-on-device/id6753206463) – preço, requisitos, descrição, privacidade e histórico de versões.
+- [Apple: aparelhos compatíveis com Apple Intelligence](https://support.apple.com/en-us/121115)
+- [Apple: Apple Intelligence e privacidade no Mac](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac)
+- [Apple Machine Learning Research: modelos de 2025](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)
+- [Apple Machine Learning Research: terceira geração](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [Privacidade e termos do desenvolvedor](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service)
+- [Preços do Enclave AI](https://enclaveai.app/pricing)
+- AI on Deviceは、個人開発者Eduardo Dominguez Menendez氏によるiPhone・Mac向けの買い切りアプリです。価格は米国で4.99ドル(日本のApp Storeでは800円)で、[App Store](https://apps.apple.com/jp/app/ai-on-device/id6753206463)にID 6753206463で掲載されています。独自の言語モデルは持たず、556KBのこのアプリはApple IntelligenceがiOSとmacOSにあらかじめ備えるモデルを利用します。開発者はこれを30億パラメータ、2ビット精度と説明しています
+- **警告:AI on Deviceは2025年10月13日(バージョン1.00.01)以降更新がなく、保守されていない可能性があります。頼る前にお使いの端末で動作することを確認してください。** 個人開発者Eduardo Dominguez Menendez氏によるiPhone・Mac向けの買い切りアプリ(米国4.99ドル、日本800円)で、Appleのオンデバイスモデルにプロンプトのテンプレートを追加します。iOS 26.0またはmacOS 26.0以降のApple Intelligence対応端末が必須で、[App Store](https://apps.apple.com/jp/app/
+- Only if your iPhone or Mac supports Apple Intelligence (iOS 26.0 / macOS 26.0 or later) and you want ready-made prompt templates for Apple\'s own on-device model. The app has had no update since October 13, 2025, and too few ratings for a star average, so treat it as possibly unmaintained.
+- $4.99 one-time purchase on the US App Store — no subscription and no usage quotas.
+- Requires Apple Intelligence: iOS 26.0 or macOS 26.0 or later on a compatible device.
+- Uses the model built into iOS and macOS; the developer states 3 billion parameters at 2-bit precision.
+- The developer states that no data leaves the device and none is collected.
+- No update since October 13, 2025 (version 1.00.01): possibly unmaintained.
+- Too few ratings on the App Store for a star average.
+- AI on Deviceは、iPhoneのオフラインAIに4.99ドル払う価値がありますか?
+- iPhoneまたはMacがApple Intelligence対応(iOS 26.0/macOS 26.0以降)で、Apple自身のオンデバイスモデル向けの定型テンプレートが欲しい場合に限ります。2025年10月13日以降更新がなく、評価件数も少ないため、保守が止まっている可能性を前提にしてください。
+- 米国で4.99ドル(日本800円)の買い切り。サブスクリプションも利用枠もありません。
+- Apple Intelligenceが必須:対応端末のiOS 26.0またはmacOS 26.0以降。
+- iOSとmacOS内蔵のモデルを使用。開発者によると30億パラメータ、2ビット。
+- 開発者は、データは端末外に出ず収集もしないと述べています。
+- 2025年10月13日(1.00.01)以降更新なし。保守されていない可能性があります。
+- App Storeの評価件数が少なく、星の平均はありません。
+- Nur wenn Ihr iPhone oder Mac Apple Intelligence unterstützt (iOS 26.0 / macOS 26.0 oder neuer) und Sie fertige Prompt-Vorlagen für Apples eigenes On-Device-Modell möchten. Die App hat seit dem 13. Oktober 2025 kein Update erhalten und hat zu wenige Bewertungen für einen Sternedurchschnitt; behandeln
+- Einmalkauf für 4,99 $ im US-App-Store (5,99 € in Deutschland) – kein Abo, keine Nutzungskontingente.
+- Erfordert Apple Intelligence: iOS 26.0 oder macOS 26.0 oder neuer auf einem kompatiblen Gerät.
+- Nutzt das in iOS und macOS integrierte Modell; laut Entwickler 3 Milliarden Parameter, 2 Bit.
+- Laut Entwickler verlassen keine Daten das Gerät und es werden keine gesammelt.
+- Kein Update seit dem 13. Oktober 2025 (Version 1.00.01): möglicherweise nicht mehr gepflegt.
+- Zu wenige Bewertungen im App Store für einen Sternedurchschnitt.
+- Seulement si votre iPhone ou Mac prend en charge Apple Intelligence (iOS 26.0 / macOS 26.0 ou version ultérieure) et si vous voulez des modèles de prompts prêts à l\'emploi pour le modèle embarqué d\'Apple. L\'application n\'a pas été mise à jour depuis le 13 octobre 2025 et compte trop peu d\'avis 
+- Achat unique de 4,99 $ aux États-Unis (5,99 € en France) – sans abonnement ni quota.
+- Exige Apple Intelligence : iOS 26.0 ou macOS 26.0 minimum sur un appareil compatible.
+- Utilise le modèle intégré à iOS et macOS ; selon le développeur, 3 milliards de paramètres en 2 bits.
+- Selon le développeur, aucune donnée ne quitte l\'appareil ni n\'est collectée.
+- Aucune mise à jour depuis le 13 octobre 2025 (version 1.00.01) : peut-être abandonnée.
+- Trop peu d\'avis sur l\'App Store pour une note moyenne.
+- Solo si tu iPhone o Mac es compatible con Apple Intelligence (iOS 26.0 / macOS 26.0 o posterior) y quieres plantillas de prompts listas para el modelo local de Apple. La app no se actualiza desde el 13 de octubre de 2025 y tiene muy pocas valoraciones, así que trátala como posiblemente abandonada.
+- Compra única de 4,99 $ en EE. UU. (5,99 € en España), sin suscripción ni cuotas.
+- Requiere Apple Intelligence: iOS 26.0 o macOS 26.0 o posterior en un dispositivo compatible.
+- Usa el modelo integrado en iOS y macOS; según el desarrollador, 3.000 millones de parámetros a 2 bits.
+- Según el desarrollador, ningún dato sale del dispositivo ni se recopila.
+- Sin actualizaciones desde el 13 de octubre de 2025 (versión 1.00.01): quizá abandonada.
+- Muy pocas valoraciones en la App Store para una media.
+- O AI on Device vale US$ 4,99 para IA offline no iPhone?
+- Só se o seu iPhone ou Mac for compatível com Apple Intelligence (iOS 26.0 / macOS 26.0 ou posterior) e você quiser modelos de prompt prontos para o modelo local da Apple. O app não é atualizado desde 13 de outubro de 2025 e tem poucas avaliações, então trate-o como possivelmente abandonado.
+- Compra única de US$ 4,99 nos EUA (R$ 29,90 no Brasil), sem assinatura e sem cotas.
+- Requer Apple Intelligence: iOS 26.0 ou macOS 26.0 ou posterior em aparelho compatível.
+- Usa o modelo embutido no iOS e no macOS; segundo o desenvolvedor, 3 bilhões de parâmetros em 2 bits.
+- Segundo o desenvolvedor, nenhum dado sai do aparelho nem é coletado.
+- Sem atualização desde 13 de outubro de 2025 (versão 1.00.01): talvez abandonado.
+- Avaliações insuficientes na App Store para uma média.
+- 为 iPhone 上的离线 AI 花 4.99 美元买 AI on Device 值得吗?
+- 只有当你的 iPhone 或 Mac 支持 Apple Intelligence(iOS 26.0 / macOS 26.0 及以上),并且想要针对 Apple 端侧模型的现成提示词模板时才值得。该应用自 2025 年 10 月 13 日起未更新,评价也太少,请按可能已停止维护来看待。
+- 美国区一次性 4.99 美元(中国区 38 元),无订阅、无用量配额。
+- 需要 Apple Intelligence:兼容设备且 iOS 26.0 或 macOS 26.0 及以上。
+- 使用 iOS 和 macOS 内置模型;开发者称为 30 亿参数、2 位精度。
+- 自 2025 年 10 月 13 日(1.00.01)后未更新:可能已无人维护。
+- هل يستحق AI on Device مبلغ 4.99 دولار للذكاء الاصطناعي دون اتصال على iPhone؟
+- فقط إذا كان جهاز iPhone أو Mac يدعم Apple Intelligence (iOS 26.0 / macOS 26.0 أو أحدث) وكنت تريد قوالب جاهزة لنموذج Apple المحلي. لم يُحدَّث التطبيق منذ 13 أكتوبر 2025 وتقييماته قليلة، فتعامل معه على أنه ربما متوقف الصيانة.
+- شراء لمرة واحدة بـ4.99 دولار (19.99 ريال في السعودية) دون اشتراك أو حصص.
+- يتطلب Apple Intelligence: ‏iOS 26.0 أو macOS 26.0 أو أحدث على جهاز متوافق.
+- يستخدم النموذج المدمج في iOS وmacOS؛ يقول المطوّر إنه 3 مليارات معامل بدقة 2 بت.
+- يقول المطوّر إن البيانات لا تغادر الجهاز ولا تُجمع.
+- لا تحديث منذ 13 أكتوبر 2025 (الإصدار 1.00.01): ربما متوقف الصيانة.
+- تقييمات قليلة في المتجر لا تكفي لمتوسط.
+- iPhone 오프라인 AI용으로 AI on Device에 4.99달러를 쓸 가치가 있나요?
+- iPhone이나 Mac이 Apple Intelligence를 지원하고(iOS 26.0/macOS 26.0 이상) Apple 온디바이스 모델용 기성 템플릿을 원할 때만 그렇습니다. 2025년 10월 13일 이후 업데이트가 없고 평가도 적으므로 유지보수가 중단되었을 수 있다고 보세요.
+- 미국 4.99달러(한국 7,700원) 일회성 구매, 구독과 사용량 한도 없음.
+- Apple Intelligence 필요: 호환 기기의 iOS 26.0 또는 macOS 26.0 이상.
+- iOS와 macOS에 내장된 모델 사용. 개발자 설명은 30억 매개변수, 2비트.
+- 개발자는 데이터가 기기를 벗어나지 않고 수집되지 않는다고 밝힙니다.
+- 2025년 10월 13일(1.00.01) 이후 업데이트 없음: 유지보수 중단 가능성.
+- App Store 평가가 적어 별점 평균 없음.
+- AI on Deviceは、Apple内蔵のオンデバイスモデルにプロンプトテンプレートを追加するEduardo Dominguez Menendez氏の買い切りiPhone/Macアプリ(4.99ドル)です。Apple Intelligence(iOS 26.0/macOS 26.0以降)が必要で、2025年10月13日以降更新されていません。
+- テンプレートに入力すると、AppleがiPhoneやMacにあらかじめ搭載しているAIが、インターネットなしで文章を作ります。料金は4.99ドル(日本800円)の一度払いです。Apple Intelligence非対応の端末では動かず、アプリは1年以上更新されていません。
+- 価格:[米国4.99ドルの買い切り](https://apps.apple.com/jp/app/ai-on-device/id6753206463)、日本は800円。サブスクリプションやアプリ内課金の表示はありません。
+- 対応端末:iOS 26.0またはmacOS 26.0以降のApple Intelligence対応端末のみ。
+- プラットフォーム:掲載ページはiPhoneとMacを記載。Android、Windows、Linux版はありません。
+- モデル:同梱なし。Appleのオンデバイスモデルを使用(開発者説明:30億、2ビット)。
+- プライバシー:開発者によると、データは端末外に出ず、アプリに解析機能はありません。
+- 開発者:[Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661)氏(個人開発者)。
+- アプリの最終更新:2025年10月13日(バージョン1.00.01)。
+- 評価:App Storeの件数が少なく星の平均なし。
+- 2025年10月13日から6か月以上更新がありません。保守が終了している可能性があります。頼る前に、お使いのiOSまたはmacOSで動作することを確認してください。
+- **AI on Deviceは、iOSとmacOSに内蔵された言語モデルにプロンプトテンプレートを送るAppleネイティブアプリで、独自のサーバーはありません。** [App Store](https://apps.apple.com/jp/app/ai-on-device/id6753206463)にID 6753206463で掲載され、個人開発者の[Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661)氏が公開しています。
+- 掲載説明には、モデルは既にiOSにあるためアプリのサイズが増えないこと、2025年9月の説明では30億パラメータの2ビット量子化モデルを使っていたことが書かれています。これは[Appleが公開した2025年のオンデバイスモデルの情報](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)と一致します。画面は英語のみです。
+- Appleは2026年6月に[第3世代の基盤モデル](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)を発表したため、アプリが使うモデルはOSや端末により異なる可能性があります。PromptQuorumは、iOS 27やmacOS 27でどのモデルが呼ばれるか、出力品質もテストしていません。
+- **支払う前に、端末がApple Intelligenceに対応することを確認してください。非対応では動作しません。**
+- [Appleの対応一覧](https://support.apple.com/en-us/121115)には、iPhone 15 ProとPro Max、iPhone 16以降、M1以降のMacとMacBook Neoがあります。Appleはまた、中国本土で購入した端末ではApple Intelligenceが現在利用できないとしています。
+- 掲載ページによると最低要件はiPhoneがiOS 26.0、MacがmacOS 26.0です。Apple Intelligenceはモデル用の空き容量も必要です。
+- [App StoreのAI on Device](https://apps.apple.com/jp/app/ai-on-device/id6753206463)を米国4.99ドル(日本800円)の一度払いで入手します。無料トライアルの表示はないため、手順1の確認が重要です。
+- 空のチャット欄にプロンプトを書く代わりに、テンプレートを選んで項目を入力します。
+- 開発者によるとインターネット接続は不要です。モデルライブラリはなく、モデルはOSに付属します。
+- Appleは対応端末一覧を更新します。購入前にお使いの機種を確認してください。
+- **AI on DeviceはiOS 26.0またはmacOS 26.0以降のApple Intelligence対応端末でのみ動作します。** アプリはAppleのモデルに依存するため、掲載ページは大文字で必須要件と明記しています。
+- これにより、iPhone 15 Proより前のすべてのiPhoneと、Pro以外のiPhone 15は対象外です。[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)のようなアプリは、ダウンロードしたモデルファイルをiPhoneやAndroidで動かします。
+- 支払い前に[Appleの対応一覧](https://support.apple.com/en-us/121115)で端末を確認してください。
+- **AI on Deviceは独自モデルを同梱せず、Appleのオンデバイスモデルを使います。別のモデルには替えられません。** ここで比較する他のアプリの多くは、複数モデルを入手して切り替えられます。
+- 多くのデスクトップ向けLLMより小型で、スマートフォンやノートPC向けです。
+- Appleは2025年モデルを2ビットでも品質を保つよう訓練したとしています。PromptQuorumは未検証です。
+- モデル選択はできません。複数なら[Private LLM](/ja/power-local-llm/private-llm-review)や[Noema](/ja/power-local-llm/noema-review)。
+- これは開発者とAppleの公表仕様であり、独立した検証ではありません。PromptQuorumはこのアプリの出力品質をテストしていません。
+- **AI on Deviceは日本のApp Storeで800円(米国4.99ドル)の買い切りで、サブスクリプションや利用料はありません。** 2026年12月13日時点の他の価格は、5.99ユーロ(ドイツ、フランス、スペイン)、29.90レアル(ブラジル)、38人民元(中国)、7,700ウォン(韓国)、19.99サウジ・リヤル(サウジアラビア)です。
+- 掲載ページは、利用ごとの料金も利用枠もないとしています。Appleのモデル自体はOSの一部で追加費用はありません。
+- **開発者によると、データは端末外に出ず、アプリは何も収集しません。**
+- **App Storeのプライバシー表示:データの収集なし。** これは開発者の申告で、Appleは検証していないとしています。
+- **プライバシーポリシー。** [開発者のポリシー](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service)によると、全機能は端末上で動作し、解析機能はありません。
+- **独立した監査はありません。** PromptQuorumはアプリの通信をテストしていません。
+- 管理するサブスクリプションも従量計測も利用枠もありません。
+- Appleのモデルがインターネットなしで端末上で動きます。
+- 開発者の説明に基づくもので、独立監査ではありません。
+- 556KBのアプリは、OSが持つモデルをそのまま利用します。
+- モデルはOS更新で変わる可能性があり、利用者は制御できません。
+- [Private LLM](/ja/power-local-llm/private-llm-review)や[Noema](/ja/power-local-llm/noema-review)と違い、モデル一覧はありません。
+- Apple Intelligence要件により多くの旧型iPhoneは対象外です。
+- 2025年10月13日以降更新がなく、評価件数も不足しています。
+- Apple Intelligence対応のiPhone/Mac
+- テンプレート提供。2025年10月13日以降更新なし
+- Apple Intelligence不要。2023年6月から公開
+- iPhone、iPad、Mac、Apple Vision。バージョン27以降
+- 他アプリの価格と機能は2026年12月13日に各ストアや公式サイトで確認。変わるため購入前に再確認してください。
+- **Apple Intelligence対応のiPhoneやMacを持つ人。** 非対応では動きません。
+- **保守されていない可能性があり、評価平均もないアプリに4.99ドル払える人。**
+- **モデル選びをせず、Apple内蔵モデル向けテンプレートが欲しい人。**
+- **Apple Intelligence非対応端末の人。** 動作しません。支払い前に確認してください。
+- **モデルを選びたい人。** [Private LLM](/ja/power-local-llm/private-llm-review)は140以上のモデル、[Noema](/ja/power-local-llm/noema-review)は複数形式に対応します。
+- **実績があり保守されるアプリが必要な人。** [Private LLM](/ja/power-local-llm/private-llm-review)か[PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)を検討してください。
+- **無料がいい人。** [PocketPal AI](/ja/power-local-llm/pocketpal-ai-review)と[Noema](/ja/power-local-llm/noema-review)は無料です。
+- **Android、Windows、Linuxの利用者。** 掲載はiPhoneとMacのみです。
+- AI on Deviceは[買い切り](https://apps.apple.com/jp/app/ai-on-device/id6753206463)で、日本のApp Storeは800円、米国は4.99ドルです(2026年12月13日に確認)。サブスクリプションも利用枠もありません。
+- Apple Intelligence対応でiOS 26.0以降なら使えます。[Apple](https://support.apple.com/en-us/121115)によると、iPhone 15 Pro、15 Pro Max、iPhone 16以降が対象です。
+- 端末のApple Intelligenceが提供するモデルです。開発者によると2025年9月の説明では30億パラメータの2ビットモデルでした。モデル選択や別途ダウンロードはありません。
+- Android版はありません。掲載ページはiPhoneとMacのみで、iPad版はありません。
+- 個人開発者の[Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661)氏です。利用規約の準拠法はスペイン法です。
+- 開発者は100%オフラインで、データは端末外に出ないと述べています。PromptQuorumは通信をテストしていません。
+- まだ評価平均がありません。件数が少ないためです。実績未確認として扱い、購入前に再確認してください。
+- ほとんどありません。2025年10月2日に公開し、10月13日にバージョン1.00.01(「Improved prompts to get better results」)が出ました。以後更新がなく、保守されていない可能性があります。
+- 米国ではどちらも4.99ドルの買い切りです。[Private LLM](/ja/power-local-llm/private-llm-review)は140以上のモデルを持ち、Apple Intelligence不要で、より最近まで更新されています。AI on DeviceはAppleのモデルにテンプレートを加えるもので、2025年10月13日以降更新がありません。
+- MacのApple Intelligenceはオフラインで使えますか?
+- 一部は可能です。[Appleによると](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac)多くの場合モデルは端末内で完結しますが、複雑な依頼はPrivate Cloud Computeに送られることがあり、接続が必要です。どの機能がオフラインで動くかは列挙されていません。Wi-Fiを切って試すと確認できます。
+- 自分の国でApple Intelligenceが使えない場合は?
+- 端末によっては使えません。[Apple](https://support.apple.com/en-us/121115)は、中国本土で購入した端末では現在Apple Intelligenceが動作しないとしています。中国のApp Storeに掲載されていても、本アプリはこれに依存します。
+- いいえ。[On-Device AI](https://apps.apple.com/us/app/on-device-ai-tts-stt-agent/id6497060890)は開発者Zijie Deng氏の別アプリで、ダウンロード型とクラウドのモデルを備えます。PromptQuorumはテストしていません。
+- AI on Deviceは、AppleがiPhoneやMacに載せるモデル向けのプロンプトテンプレートを4.99ドル(日本800円)の一度払いで使える、安価で単純なアプリです。限界は明確で、Apple Intelligenceが必須、モデル選択なし、評価平均なし、2025年10月13日以降更新なし(保守されていない可能性)です。対応端末があり、テンプレートが欲しく、リスクを受け入れる場合のみ購入してください。そうでなければ[Private LLM](/ja/power-local-llm/private-llm-review)、[PocketPal AI](/ja/power-local-ll
+- [App StoreのAI on Device](https://apps.apple.com/jp/app/ai-on-device/id6753206463) — 価格、要件、説明、プライバシー表示、バージョン履歴。
+- [Apple:Apple Intelligence対応端末](https://support.apple.com/en-us/121115)
+- [Apple:MacのApple Intelligenceとプライバシー](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac)
+- [Apple Machine Learning Research:2025年の基盤モデル](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)
+- [Apple Machine Learning Research:第3世代モデル](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [開発者のプライバシーポリシーと利用規約](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service)
+- [Enclave AIの料金](https://enclaveai.app/pricing)
+- AI on Device 是独立开发者 Eduardo Dominguez Menendez 推出的 iPhone 和 Mac 一次性付费应用,美国价格 4.99 美元(中国区 App Store 为 38 元人民币),在 [App Store](https://apps.apple.com/cn/app/ai-on-device/id6753206463) 上的 ID 为 6753206463。它不自带语言模型:这款 556 KB 的应用调用 Apple Intelligence 在 iOS 和 macOS 中已有的模型,开发者称其为 30 亿参数、2 位精度。因此它要求支持 Apple I
+- **警告:AI on Device 自 2025 年 10 月 13 日(1.00.01 版)以来没有任何更新,可能已无人维护,依赖它之前请确认能在你的设备上运行。** 它是独立开发者 Eduardo Dominguez Menendez 的一次性付费 iPhone 和 Mac 应用(美国 4.99 美元,中国区 38 元),在 Apple 的端侧模型之上提供提示词模板。需要支持 Apple Intelligence 且运行 iOS 26.0 或 macOS 26.0 及以上的设备,[App Store](https://apps.apple.com/cn/app/ai-on-device/i
+- Only if your iPhone or Mac supports Apple Intelligence (iOS 26.0 / macOS 26.0 or later) and you want ready-made prompt templates for Apple\'s own on-device model. The app has had no update since October 13, 2025, and too few ratings for a star average, so treat it as possibly unmaintained.
+- $4.99 one-time purchase on the US App Store — no subscription and no usage quotas.
+- Requires Apple Intelligence: iOS 26.0 or macOS 26.0 or later on a compatible device.
+- Uses the model built into iOS and macOS; the developer states 3 billion parameters at 2-bit precision.
+- The developer states that no data leaves the device and none is collected.
+- No update since October 13, 2025 (version 1.00.01): possibly unmaintained.
+- Too few ratings on the App Store for a star average.
+- 为 iPhone 上的离线 AI 花 4.99 美元买 AI on Device 值得吗?
+- 只有当你的 iPhone 或 Mac 支持 Apple Intelligence(iOS 26.0 / macOS 26.0 及以上),并且想要针对 Apple 端侧模型的现成提示词模板时才值得。该应用自 2025 年 10 月 13 日起未更新,评价也太少,请按可能已停止维护来看待。
+- 美国区一次性 4.99 美元(中国区 38 元),无订阅、无用量配额。
+- 需要 Apple Intelligence:兼容设备且 iOS 26.0 或 macOS 26.0 及以上。
+- 使用 iOS 和 macOS 内置模型;开发者称为 30 亿参数、2 位精度。
+- 自 2025 年 10 月 13 日(1.00.01)后未更新:可能已无人维护。
+- Nur wenn Ihr iPhone oder Mac Apple Intelligence unterstützt (iOS 26.0 / macOS 26.0 oder neuer) und Sie fertige Prompt-Vorlagen für Apples eigenes On-Device-Modell möchten. Die App hat seit dem 13. Oktober 2025 kein Update erhalten und hat zu wenige Bewertungen für einen Sternedurchschnitt; behandeln
+- Einmalkauf für 4,99 $ im US-App-Store (5,99 € in Deutschland) – kein Abo, keine Nutzungskontingente.
+- Erfordert Apple Intelligence: iOS 26.0 oder macOS 26.0 oder neuer auf einem kompatiblen Gerät.
+- Nutzt das in iOS und macOS integrierte Modell; laut Entwickler 3 Milliarden Parameter, 2 Bit.
+- Laut Entwickler verlassen keine Daten das Gerät und es werden keine gesammelt.
+- Kein Update seit dem 13. Oktober 2025 (Version 1.00.01): möglicherweise nicht mehr gepflegt.
+- Zu wenige Bewertungen im App Store für einen Sternedurchschnitt.
+- Seulement si votre iPhone ou Mac prend en charge Apple Intelligence (iOS 26.0 / macOS 26.0 ou version ultérieure) et si vous voulez des modèles de prompts prêts à l\'emploi pour le modèle embarqué d\'Apple. L\'application n\'a pas été mise à jour depuis le 13 octobre 2025 et compte trop peu d\'avis 
+- Achat unique de 4,99 $ aux États-Unis (5,99 € en France) – sans abonnement ni quota.
+- Exige Apple Intelligence : iOS 26.0 ou macOS 26.0 minimum sur un appareil compatible.
+- Utilise le modèle intégré à iOS et macOS ; selon le développeur, 3 milliards de paramètres en 2 bits.
+- Selon le développeur, aucune donnée ne quitte l\'appareil ni n\'est collectée.
+- Aucune mise à jour depuis le 13 octobre 2025 (version 1.00.01) : peut-être abandonnée.
+- Trop peu d\'avis sur l\'App Store pour une note moyenne.
+- Solo si tu iPhone o Mac es compatible con Apple Intelligence (iOS 26.0 / macOS 26.0 o posterior) y quieres plantillas de prompts listas para el modelo local de Apple. La app no se actualiza desde el 13 de octubre de 2025 y tiene muy pocas valoraciones, así que trátala como posiblemente abandonada.
+- Compra única de 4,99 $ en EE. UU. (5,99 € en España), sin suscripción ni cuotas.
+- Requiere Apple Intelligence: iOS 26.0 o macOS 26.0 o posterior en un dispositivo compatible.
+- Usa el modelo integrado en iOS y macOS; según el desarrollador, 3.000 millones de parámetros a 2 bits.
+- Según el desarrollador, ningún dato sale del dispositivo ni se recopila.
+- Sin actualizaciones desde el 13 de octubre de 2025 (versión 1.00.01): quizá abandonada.
+- Muy pocas valoraciones en la App Store para una media.
+- O AI on Device vale US$ 4,99 para IA offline no iPhone?
+- Só se o seu iPhone ou Mac for compatível com Apple Intelligence (iOS 26.0 / macOS 26.0 ou posterior) e você quiser modelos de prompt prontos para o modelo local da Apple. O app não é atualizado desde 13 de outubro de 2025 e tem poucas avaliações, então trate-o como possivelmente abandonado.
+- Compra única de US$ 4,99 nos EUA (R$ 29,90 no Brasil), sem assinatura e sem cotas.
+- Requer Apple Intelligence: iOS 26.0 ou macOS 26.0 ou posterior em aparelho compatível.
+- Usa o modelo embutido no iOS e no macOS; segundo o desenvolvedor, 3 bilhões de parâmetros em 2 bits.
+- Segundo o desenvolvedor, nenhum dado sai do aparelho nem é coletado.
+- Sem atualização desde 13 de outubro de 2025 (versão 1.00.01): talvez abandonado.
+- Avaliações insuficientes na App Store para uma média.
+- AI on Deviceは、iPhoneのオフラインAIに4.99ドル払う価値がありますか?
+- iPhoneまたはMacがApple Intelligence対応(iOS 26.0/macOS 26.0以降)で、Apple自身のオンデバイスモデル向けの定型テンプレートが欲しい場合に限ります。2025年10月13日以降更新がなく、評価件数も少ないため、保守が止まっている可能性を前提にしてください。
+- 米国で4.99ドル(日本800円)の買い切り。サブスクリプションも利用枠もありません。
+- Apple Intelligenceが必須:対応端末のiOS 26.0またはmacOS 26.0以降。
+- iOSとmacOS内蔵のモデルを使用。開発者によると30億パラメータ、2ビット。
+- 開発者は、データは端末外に出ず収集もしないと述べています。
+- 2025年10月13日(1.00.01)以降更新なし。保守されていない可能性があります。
+- App Storeの評価件数が少なく、星の平均はありません。
+- هل يستحق AI on Device مبلغ 4.99 دولار للذكاء الاصطناعي دون اتصال على iPhone؟
+- فقط إذا كان جهاز iPhone أو Mac يدعم Apple Intelligence (iOS 26.0 / macOS 26.0 أو أحدث) وكنت تريد قوالب جاهزة لنموذج Apple المحلي. لم يُحدَّث التطبيق منذ 13 أكتوبر 2025 وتقييماته قليلة، فتعامل معه على أنه ربما متوقف الصيانة.
+- شراء لمرة واحدة بـ4.99 دولار (19.99 ريال في السعودية) دون اشتراك أو حصص.
+- يتطلب Apple Intelligence: ‏iOS 26.0 أو macOS 26.0 أو أحدث على جهاز متوافق.
+- يستخدم النموذج المدمج في iOS وmacOS؛ يقول المطوّر إنه 3 مليارات معامل بدقة 2 بت.
+- يقول المطوّر إن البيانات لا تغادر الجهاز ولا تُجمع.
+- لا تحديث منذ 13 أكتوبر 2025 (الإصدار 1.00.01): ربما متوقف الصيانة.
+- تقييمات قليلة في المتجر لا تكفي لمتوسط.
+- iPhone 오프라인 AI용으로 AI on Device에 4.99달러를 쓸 가치가 있나요?
+- iPhone이나 Mac이 Apple Intelligence를 지원하고(iOS 26.0/macOS 26.0 이상) Apple 온디바이스 모델용 기성 템플릿을 원할 때만 그렇습니다. 2025년 10월 13일 이후 업데이트가 없고 평가도 적으므로 유지보수가 중단되었을 수 있다고 보세요.
+- 미국 4.99달러(한국 7,700원) 일회성 구매, 구독과 사용량 한도 없음.
+- Apple Intelligence 필요: 호환 기기의 iOS 26.0 또는 macOS 26.0 이상.
+- iOS와 macOS에 내장된 모델 사용. 개발자 설명은 30억 매개변수, 2비트.
+- 개발자는 데이터가 기기를 벗어나지 않고 수집되지 않는다고 밝힙니다.
+- 2025년 10월 13일(1.00.01) 이후 업데이트 없음: 유지보수 중단 가능성.
+- App Store 평가가 적어 별점 평균 없음.
+- AI on Device 是 Eduardo Dominguez Menendez 的一次性付费 iPhone/Mac 应用(4.99 美元),在 Apple 内置端侧模型上提供提示词模板;需要 Apple Intelligence(iOS 26.0 / macOS 26.0 及以上),且自 2025 年 10 月 13 日起没有更新。
+- 你填写模板,由 Apple 已经装在 iPhone 或 Mac 上的 AI 在无网络情况下生成结果。只需付一次 4.99 美元(中国区 38 元)。不支持 Apple Intelligence 的旧设备无法运行,而且应用已超过一年没有更新。
+- 价格:[美国区一次性 4.99 美元](https://apps.apple.com/cn/app/ai-on-device/id6753206463),中国区 38 元;未列出订阅或应用内购买。
+- 硬件要求:仅支持 Apple Intelligence 的设备,iOS 26.0 或 macOS 26.0 及以上。
+- 平台:商店页面列出 iPhone 和 Mac;没有 Android、Windows 或 Linux 版本。
+- 模型:应用不附带;使用 Apple 端侧模型(开发者称 30 亿参数、2 位)。
+- 隐私:开发者称数据不离开设备,应用不含分析统计功能。
+- 开发者:[Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661),独立开发者。
+- 应用最后更新:2025 年 10 月 13 日(1.00.01 版)。
+- 自 2025 年 10 月 13 日起超过六个月没有更新。该项目可能已无人维护:依赖它之前,请确认应用能在你的 iOS 或 macOS 版本上运行。
+- **AI on Device 是一款原生 Apple 应用,把提示词模板交给 iOS 和 macOS 内置的语言模型处理,没有自己的服务器。** 它在 [App Store](https://apps.apple.com/cn/app/ai-on-device/id6753206463) 上的 ID 为 6753206463,发布者是独立开发者 [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661)。
+- 商店描述称模型已经存在于你的 iOS 中,因此不会增加应用体积;在 2025 年 9 月,它使用量化为 2 位的 30 亿参数模型。这与 [Apple 公布的 2025 年端侧模型信息](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)一致。界面仅有英语。
+- Apple 于 2026 年 6 月发布了[第三代基础模型](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models),因此应用背后的模型可能随系统版本和设备而不同。PromptQuorum 未测试它在 iOS 27 或 macOS 27 上调用哪个模型,也未测试输出质量。
+- **付款前先确认设备支持 Apple Intelligence,否则应用无法使用。**
+- [Apple 的设备清单](https://support.apple.com/zh-cn/121115)包括 iPhone 15 Pro 和 Pro Max、iPhone 16 及更新机型,以及 M1 及更新芯片的 Mac 或 MacBook Neo。Apple 还说明,在中国大陆购买的设备目前无法使用 Apple Intelligence。
+- 商店页面要求 iPhone 至少 iOS 26.0,Mac 至少 macOS 26.0。Apple Intelligence 还需要为模型预留存储空间。
+- 在 [App Store 购买 AI on Device](https://apps.apple.com/cn/app/ai-on-device/id6753206463),美国区一次性 4.99 美元(中国区 38 元)。页面未列出免费试用,因此第 1 步的检查很重要。
+- 选一个模板填写内容,而不是在空白聊天框里写完整提示词。
+- 开发者称无需联网。应用没有模型库,模型随操作系统提供。
+- Apple 会更新支持设备清单;购买前请核对你的具体型号。
+- **AI on Device 只能在支持 Apple Intelligence 且运行 iOS 26.0 或 macOS 26.0 及以上的设备上使用。** 由于应用依赖 Apple 的模型,商店页面用大写字母注明这是强制要求。
+- 这意味着 iPhone 15 Pro 之前的所有 iPhone 以及非 Pro 版 iPhone 15 都不支持。[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 这类应用则在 iPhone 或 Android 上运行你下载的模型文件。
+- 付款前请对照 [Apple 的兼容设备清单](https://support.apple.com/zh-cn/121115)。
+- **AI on Device 不附带自己的模型,而是使用 Apple 的端侧模型,无法换成其他模型。** 本文对比的其他应用大多可以下载并切换多个模型。
+- 相比许多桌面级本地 LLM 较小,面向手机和笔记本。
+- Apple 称其 2025 年模型经过训练以在 2 位下保持质量;PromptQuorum 未测试。
+- 不能选模型。需要多模型可看 [Private LLM](/zh/power-local-llm/private-llm-review) 或 [Noema](/zh/power-local-llm/noema-review)。
+- 以上是开发者和 Apple 公布的规格,并非独立测试。PromptQuorum 未测试该应用的输出质量。
+- **AI on Device 在中国区 App Store 一次性售价 38 元人民币(美国区 4.99 美元),无订阅、无按用量收费。** 2026 年 12 月 13 日其他地区价格:5.99 欧元(德国、法国、西班牙)、29.90 雷亚尔(巴西)、800 日元(日本)、7,700 韩元(韩国)、19.99 沙特里亚尔(沙特)。
+- 商店页面称没有按次收费和配额。Apple 的模型本身是系统的一部分,不另收费。
+- **开发者称数据不会离开你的设备,应用也不收集任何数据。**
+- **App Store 隐私标签:未收集数据。** 这是开发者自行声明,Apple 表示未经核实。
+- **隐私政策。** [开发者政策](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service)称所有功能在设备上运行,不含分析统计。
+- **没有独立审计。** PromptQuorum 未测试该应用的网络流量。
+- 没有模型库,不同于 [Private LLM](/zh/power-local-llm/private-llm-review) 或 [Noema](/zh/power-local-llm/noema-review)。
+- Apple Intelligence 要求排除了许多旧款 iPhone。
+- 自 2025 年 10 月 13 日起未更新,评价数量也不足。
+- 支持 Apple Intelligence 的 iPhone/Mac
+- 提供模板;自 2025 年 10 月 13 日起未更新
+- 140 多个精选模型;OmniQuant/GPTQ 量化
+- 无需 Apple Intelligence;2023 年 6 月起发布
+- iPhone、iPad、Mac、Apple Vision;需版本 27
+- 其他应用的价格和功能于 2026 年 12 月 13 日依据商店页面或官网核对;会变化,决定前请再确认。
+- **拥有支持 Apple Intelligence 的 iPhone 或 Mac 的人。** 否则应用无法运行。
+- **愿意为可能已无人维护、且没有平均评分的应用支付 4.99 美元的人。**
+- **想要针对 Apple 内置模型的提示词模板,而不想挑选下载模型的人。**
+- **设备不支持 Apple Intelligence 的人。** 应用无法使用,付款前请确认。
+- **想自己选模型的人。** [Private LLM](/zh/power-local-llm/private-llm-review) 提供 140 多个模型,[Noema](/zh/power-local-llm/noema-review) 支持多种格式。
+- **需要持续维护且有记录的应用的人。** 可看 [Private LLM](/zh/power-local-llm/private-llm-review) 或 [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review)。
+- **想要免费方案的人。** [PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 和 [Noema](/zh/power-local-llm/noema-review) 免费。
+- **Android、Windows 或 Linux 用户。** 商店页面仅涵盖 iPhone 和 Mac。
+- AI on Device 是[一次性购买](https://apps.apple.com/cn/app/ai-on-device/id6753206463):中国区 38 元,美国区 4.99 美元(本评测于 2026 年 12 月 13 日核对),无订阅、无配额。
+- 我的 iPhone 能用 AI on Device 吗?
+- 仅当它支持 Apple Intelligence 并运行 iOS 26.0 及以上:依据 [Apple](https://support.apple.com/zh-cn/121115),即 iPhone 15 Pro、15 Pro Max 或 iPhone 16 及更新机型。
+- 设备上 Apple Intelligence 提供的模型。开发者在 2025 年 9 月称其为 30 亿参数、2 位模型。应用内没有模型选择,也没有单独下载。
+- 没有 Android 版。商店页面只列出 iPhone 和 Mac,没有 iPad 版。
+- 独立开发者 [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661)。服务条款适用西班牙法律。
+- 开发者称 100% 离线运行,数据不离开设备。PromptQuorum 未测试其网络流量。
+- 目前还没有评分:评价太少,无法给出平均分。请视为未经验证的应用,购买前再查看页面。
+- 很少:2025 年 10 月 2 日发布,10 月 13 日推出 1.00.01 版,更新说明为“Improved prompts to get better results”。此后再无更新,可能已无人维护。
+- AI on Device 与 Private LLM 有何不同?
+- 两者在美国都是一次性 4.99 美元。[Private LLM](/zh/power-local-llm/private-llm-review) 提供 140 多个模型,不要求 Apple Intelligence,近期仍有更新。AI on Device 只是给 Apple 的模型加模板,自 2025 年 10 月 13 日起未更新。
+- Mac 上的 Apple Intelligence 能离线使用吗?
+- 部分可以。[Apple 称](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac)很多情况下模型完全在设备上运行;更复杂的请求可能发送到 Private Cloud Compute,需要联网。该页面未列出哪些功能可离线。可关闭 Wi-Fi 试一试。
+- 如果我所在地区不能用 Apple Intelligence 怎么办?
+- 部分设备无法使用。[Apple 说明](https://support.apple.com/zh-cn/121115),在中国大陆购买的设备目前无法使用 Apple Intelligence;即使应用在中国区上架,它仍依赖该功能。
+- AI on Device 和 On-Device AI 是同一个应用吗?
+- 不是。[On-Device AI](https://apps.apple.com/us/app/on-device-ai-tts-stt-agent/id6497060890) 是开发者 Zijie Deng 的另一款应用,提供可下载模型和云端模型。PromptQuorum 未测试。
+- AI on Device 思路便宜而简单:为 Apple 已装在 iPhone 或 Mac 上的模型提供提示词模板,一次付费 4.99 美元(中国区 38 元)。局限也很明显:必须支持 Apple Intelligence、不能选模型、没有评分均值,且自 2025 年 10 月 13 日起未更新,可能已无人维护。只有在设备兼容、确实需要这些模板并接受风险时才购买。否则请先看 [Private LLM](/zh/power-local-llm/private-llm-review)、[PocketPal AI](/zh/power-local-llm/pocketpal-ai-review) 或
+- [App Store 上的 AI on Device](https://apps.apple.com/cn/app/ai-on-device/id6753206463):价格、要求、描述、隐私标签、版本记录。
+- [Apple:支持 Apple Intelligence 的设备](https://support.apple.com/zh-cn/121115)
+- [Apple:Mac 上的 Apple Intelligence 与隐私](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac)
+- [Apple 机器学习研究:2025 年基础模型](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)
+- [Apple 机器学习研究:第三代模型](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [开发者隐私政策与条款](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service)
+- [Enclave AI 价格](https://enclaveai.app/pricing)
+- تطبيق AI on Device هو تطبيق لـ iPhone وMac يُشترى مرة واحدة بسعر 4.99 دولار في المتجر الأمريكي (19.99 ريال في متجر السعودية)، من المطوّر المستقل Eduardo Dominguez Menendez، ومدرج في [App Store](https://apps.apple.com/sa/app/ai-on-device/id6753206463) بالمعرّف 6753206463. لا يأتي بنموذج لغوي خاص به: 
+- **تحذير: لم يتلقَّ AI on Device أي تحديث منذ 13 أكتوبر 2025 (الإصدار 1.00.01)، وقد يكون متوقف الصيانة؛ تأكّد من عمله على جهازك قبل الاعتماد عليه.** إنه تطبيق يُشترى مرة واحدة (4.99 دولار، و19.99 ريال في السعودية) لـ iPhone وMac من المطوّر المستقل Eduardo Dominguez Menendez، يضيف قوالب موجّهات فوق نم
+- Only if your iPhone or Mac supports Apple Intelligence (iOS 26.0 / macOS 26.0 or later) and you want ready-made prompt templates for Apple\'s own on-device model. The app has had no update since October 13, 2025, and too few ratings for a star average, so treat it as possibly unmaintained.
+- $4.99 one-time purchase on the US App Store — no subscription and no usage quotas.
+- Requires Apple Intelligence: iOS 26.0 or macOS 26.0 or later on a compatible device.
+- Uses the model built into iOS and macOS; the developer states 3 billion parameters at 2-bit precision.
+- The developer states that no data leaves the device and none is collected.
+- No update since October 13, 2025 (version 1.00.01): possibly unmaintained.
+- Too few ratings on the App Store for a star average.
+- هل يستحق AI on Device مبلغ 4.99 دولار للذكاء الاصطناعي دون اتصال على iPhone؟
+- فقط إذا كان جهاز iPhone أو Mac يدعم Apple Intelligence (iOS 26.0 / macOS 26.0 أو أحدث) وكنت تريد قوالب جاهزة لنموذج Apple المحلي. لم يُحدَّث التطبيق منذ 13 أكتوبر 2025 وتقييماته قليلة، فتعامل معه على أنه ربما متوقف الصيانة.
+- شراء لمرة واحدة بـ4.99 دولار (19.99 ريال في السعودية) دون اشتراك أو حصص.
+- يتطلب Apple Intelligence: ‏iOS 26.0 أو macOS 26.0 أو أحدث على جهاز متوافق.
+- يستخدم النموذج المدمج في iOS وmacOS؛ يقول المطوّر إنه 3 مليارات معامل بدقة 2 بت.
+- يقول المطوّر إن البيانات لا تغادر الجهاز ولا تُجمع.
+- لا تحديث منذ 13 أكتوبر 2025 (الإصدار 1.00.01): ربما متوقف الصيانة.
+- تقييمات قليلة في المتجر لا تكفي لمتوسط.
+- Nur wenn Ihr iPhone oder Mac Apple Intelligence unterstützt (iOS 26.0 / macOS 26.0 oder neuer) und Sie fertige Prompt-Vorlagen für Apples eigenes On-Device-Modell möchten. Die App hat seit dem 13. Oktober 2025 kein Update erhalten und hat zu wenige Bewertungen für einen Sternedurchschnitt; behandeln
+- Einmalkauf für 4,99 $ im US-App-Store (5,99 € in Deutschland) – kein Abo, keine Nutzungskontingente.
+- Erfordert Apple Intelligence: iOS 26.0 oder macOS 26.0 oder neuer auf einem kompatiblen Gerät.
+- Nutzt das in iOS und macOS integrierte Modell; laut Entwickler 3 Milliarden Parameter, 2 Bit.
+- Laut Entwickler verlassen keine Daten das Gerät und es werden keine gesammelt.
+- Kein Update seit dem 13. Oktober 2025 (Version 1.00.01): möglicherweise nicht mehr gepflegt.
+- Zu wenige Bewertungen im App Store für einen Sternedurchschnitt.
+- Seulement si votre iPhone ou Mac prend en charge Apple Intelligence (iOS 26.0 / macOS 26.0 ou version ultérieure) et si vous voulez des modèles de prompts prêts à l\'emploi pour le modèle embarqué d\'Apple. L\'application n\'a pas été mise à jour depuis le 13 octobre 2025 et compte trop peu d\'avis 
+- Achat unique de 4,99 $ aux États-Unis (5,99 € en France) – sans abonnement ni quota.
+- Exige Apple Intelligence : iOS 26.0 ou macOS 26.0 minimum sur un appareil compatible.
+- Utilise le modèle intégré à iOS et macOS ; selon le développeur, 3 milliards de paramètres en 2 bits.
+- Selon le développeur, aucune donnée ne quitte l\'appareil ni n\'est collectée.
+- Aucune mise à jour depuis le 13 octobre 2025 (version 1.00.01) : peut-être abandonnée.
+- Trop peu d\'avis sur l\'App Store pour une note moyenne.
+- Solo si tu iPhone o Mac es compatible con Apple Intelligence (iOS 26.0 / macOS 26.0 o posterior) y quieres plantillas de prompts listas para el modelo local de Apple. La app no se actualiza desde el 13 de octubre de 2025 y tiene muy pocas valoraciones, así que trátala como posiblemente abandonada.
+- Compra única de 4,99 $ en EE. UU. (5,99 € en España), sin suscripción ni cuotas.
+- Requiere Apple Intelligence: iOS 26.0 o macOS 26.0 o posterior en un dispositivo compatible.
+- Usa el modelo integrado en iOS y macOS; según el desarrollador, 3.000 millones de parámetros a 2 bits.
+- Según el desarrollador, ningún dato sale del dispositivo ni se recopila.
+- Sin actualizaciones desde el 13 de octubre de 2025 (versión 1.00.01): quizá abandonada.
+- Muy pocas valoraciones en la App Store para una media.
+- O AI on Device vale US$ 4,99 para IA offline no iPhone?
+- Só se o seu iPhone ou Mac for compatível com Apple Intelligence (iOS 26.0 / macOS 26.0 ou posterior) e você quiser modelos de prompt prontos para o modelo local da Apple. O app não é atualizado desde 13 de outubro de 2025 e tem poucas avaliações, então trate-o como possivelmente abandonado.
+- Compra única de US$ 4,99 nos EUA (R$ 29,90 no Brasil), sem assinatura e sem cotas.
+- Requer Apple Intelligence: iOS 26.0 ou macOS 26.0 ou posterior em aparelho compatível.
+- Usa o modelo embutido no iOS e no macOS; segundo o desenvolvedor, 3 bilhões de parâmetros em 2 bits.
+- Segundo o desenvolvedor, nenhum dado sai do aparelho nem é coletado.
+- Sem atualização desde 13 de outubro de 2025 (versão 1.00.01): talvez abandonado.
+- Avaliações insuficientes na App Store para uma média.
+- AI on Deviceは、iPhoneのオフラインAIに4.99ドル払う価値がありますか?
+- iPhoneまたはMacがApple Intelligence対応(iOS 26.0/macOS 26.0以降)で、Apple自身のオンデバイスモデル向けの定型テンプレートが欲しい場合に限ります。2025年10月13日以降更新がなく、評価件数も少ないため、保守が止まっている可能性を前提にしてください。
+- 米国で4.99ドル(日本800円)の買い切り。サブスクリプションも利用枠もありません。
+- Apple Intelligenceが必須:対応端末のiOS 26.0またはmacOS 26.0以降。
+- iOSとmacOS内蔵のモデルを使用。開発者によると30億パラメータ、2ビット。
+- 開発者は、データは端末外に出ず収集もしないと述べています。
+- 2025年10月13日(1.00.01)以降更新なし。保守されていない可能性があります。
+- App Storeの評価件数が少なく、星の平均はありません。
+- 为 iPhone 上的离线 AI 花 4.99 美元买 AI on Device 值得吗?
+- 只有当你的 iPhone 或 Mac 支持 Apple Intelligence(iOS 26.0 / macOS 26.0 及以上),并且想要针对 Apple 端侧模型的现成提示词模板时才值得。该应用自 2025 年 10 月 13 日起未更新,评价也太少,请按可能已停止维护来看待。
+- 美国区一次性 4.99 美元(中国区 38 元),无订阅、无用量配额。
+- 需要 Apple Intelligence:兼容设备且 iOS 26.0 或 macOS 26.0 及以上。
+- 使用 iOS 和 macOS 内置模型;开发者称为 30 亿参数、2 位精度。
+- 自 2025 年 10 月 13 日(1.00.01)后未更新:可能已无人维护。
+- iPhone 오프라인 AI용으로 AI on Device에 4.99달러를 쓸 가치가 있나요?
+- iPhone이나 Mac이 Apple Intelligence를 지원하고(iOS 26.0/macOS 26.0 이상) Apple 온디바이스 모델용 기성 템플릿을 원할 때만 그렇습니다. 2025년 10월 13일 이후 업데이트가 없고 평가도 적으므로 유지보수가 중단되었을 수 있다고 보세요.
+- 미국 4.99달러(한국 7,700원) 일회성 구매, 구독과 사용량 한도 없음.
+- Apple Intelligence 필요: 호환 기기의 iOS 26.0 또는 macOS 26.0 이상.
+- iOS와 macOS에 내장된 모델 사용. 개발자 설명은 30억 매개변수, 2비트.
+- 개발자는 데이터가 기기를 벗어나지 않고 수집되지 않는다고 밝힙니다.
+- 2025년 10월 13일(1.00.01) 이후 업데이트 없음: 유지보수 중단 가능성.
+- App Store 평가가 적어 별점 평균 없음.
+- النموذج: نموذج Apple المحلي
+- AI on Device تطبيق لـ iPhone/Mac يُشترى مرة واحدة (4.99 دولار) من Eduardo Dominguez Menendez، يضيف قوالب موجّهات فوق نموذج Apple المحلي المدمج، ويتطلب Apple Intelligence (iOS 26.0 / macOS 26.0 أو أحدث)، ولم يُحدَّث منذ 13 أكتوبر 2025.
+- تملأ قالبًا فيكتب النتيجة الذكاءُ الاصطناعي الذي تضعه Apple أصلًا في iPhone أو Mac دون إنترنت. تدفع 4.99 دولار (19.99 ريال) مرة واحدة. الجهاز الذي لا يدعم Apple Intelligence لا يشغّله، ولم يُحدَّث التطبيق منذ أكثر من عام.
+- السعر: [شراء لمرة واحدة بـ4.99 دولار](https://apps.apple.com/sa/app/ai-on-device/id6753206463) في المتجر الأمريكي، و19.99 ريال في السعودية؛ لا اشتراك ولا مشتريات داخلية مدرجة.
+- العتاد المطلوب: أجهزة متوافقة مع Apple Intelligence فقط بنظام iOS 26.0 أو macOS 26.0 أو أحدث.
+- المنصات: تذكر صفحة المتجر iPhone وMac؛ لا إصدار لـ Android أو Windows أو Linux.
+- النموذج: لا نموذج مرفق؛ يستخدم نموذج Apple المحلي (حسب المطوّر: 3 مليارات، 2 بت).
+- الخصوصية: يقول المطوّر إن البيانات لا تغادر الجهاز ولا توجد تحليلات في التطبيق.
+- المطوّر: [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661)، مطوّر مستقل.
+- آخر تحديث للتطبيق: 13 أكتوبر 2025 (الإصدار 1.00.01).
+- التقييم: تقييمات قليلة لا تكفي لمتوسط.
+- لا تحديث منذ 13 أكتوبر 2025، أي منذ أكثر من ستة أشهر. قد يكون المشروع متوقف الصيانة: تأكّد من عمل التطبيق على إصدار iOS أو macOS لديك قبل الاعتماد عليه.
+- **AI on Device تطبيق Apple أصلي يمرّر قوالب الموجّهات إلى النموذج اللغوي المدمج في iOS وmacOS، دون خادم خاص به.** وهو مدرج في [App Store](https://apps.apple.com/sa/app/ai-on-device/id6753206463) بالمعرّف 6753206463 وينشره المطوّر المستقل [Eduardo Dominguez Menendez](https://apps.apple.com/us/develop
+- يقول وصف المتجر إن النماذج موجودة أصلًا في iOS فلا تزيد حجم التطبيق، وإنه في سبتمبر 2025 كان يستخدم نموذجًا بـ3 مليارات معامل مكمّمًا بدقة 2 بت. ويتفق ذلك مع [ما نشرته Apple عن نموذجها المحلي لعام 2025](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates). الواجهة بالإنجل
+- قدّمت Apple في يونيو 2026 [جيلًا ثالثًا من نماذجها](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)، فقد يختلف النموذج الذي يستخدمه التطبيق حسب إصدار النظام والجهاز. لم تختبر PromptQuorum أي نموذج يستدعيه على iOS 27 أو macOS 27، ولا جودة مخرجاته.
+- **قبل الدفع، تأكّد من أن جهازك يدعم Apple Intelligence، فالتطبيق لا يعمل دونه.**
+- تشمل [قائمة Apple](https://support.apple.com/en-us/121115) هاتفي iPhone 15 Pro وPro Max وطرازات iPhone 16 أو أحدث وأجهزة Mac بمعالج M1 أو أحدث أو MacBook Neo. وتذكر Apple أن Apple Intelligence لا يعمل حاليًا على الأجهزة المشتراة في البر الرئيسي للصين.
+- الحد الأدنى iOS 26.0 على iPhone أو macOS 26.0 على Mac حسب صفحة المتجر. ويحتاج Apple Intelligence أيضًا إلى مساحة تخزين لنماذجه.
+- احصل على [AI on Device من App Store](https://apps.apple.com/sa/app/ai-on-device/id6753206463) بدفعة واحدة 4.99 دولار (19.99 ريال). لا تظهر تجربة مجانية، لذا يهم التحقق في الخطوة 1.
+- اختر قالبًا واملأ الحقول بدلًا من كتابة موجّه كامل في محادثة فارغة.
+- يقول المطوّر إن التطبيق لا يحتاج إلى الإنترنت. لا توجد مكتبة نماذج؛ النموذج يأتي مع نظام التشغيل.
+- تحدّث Apple قائمة الأجهزة المدعومة؛ تحقّق من طرازك بالضبط قبل الشراء.
+- **لا يعمل AI on Device إلا على الأجهزة المتوافقة مع Apple Intelligence بنظام iOS 26.0 أو macOS 26.0 أو أحدث.** وتذكر صفحة المتجر ذلك بأحرف كبيرة بوصفه شرطًا إلزاميًا، لأن التطبيق يعتمد على نموذج Apple.
+- يستبعد هذا كل هواتف iPhone الأقدم من iPhone 15 Pro، وكذلك طرازات iPhone 15 غير Pro. أما تطبيقات مثل [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) فتشغّل ملف نموذج تنزّله بنفسك على iPhone أو Android.
+- تحقّق من جهازك في [قائمة التوافق لدى Apple](https://support.apple.com/en-us/121115) قبل الدفع.
+- النموذج: نموذج Apple المحلي
+- **لا يأتي AI on Device بنموذج خاص: يستخدم نموذج Apple المحلي ولا يمكنك استبداله.** معظم التطبيقات الأخرى المقارنة هنا تتيح تنزيل عدة نماذج والتبديل بينها.
+- 3 مليارات (المطوّر، سبتمبر 2025)
+- صغير مقارنة بكثير من نماذج سطح المكتب، ومصمم للهواتف والحواسيب المحمولة.
+- تقول Apple إنها درّبت نموذج 2025 للحفاظ على الجودة عند 2 بت؛ لم تختبر PromptQuorum ذلك.
+- النموذج موجود أصلًا في iOS
+- لا خيار للنموذج. لعدة نماذج: [Private LLM](/ar/power-local-llm/private-llm-review) أو [Noema](/ar/power-local-llm/noema-review).
+- هذه مواصفات يعلنها المطوّر وApple، وليست اختبارًا مستقلًا. لم تختبر PromptQuorum جودة مخرجات هذا التطبيق.
+- **يُباع AI on Device بدفعة واحدة 19.99 ريال في متجر السعودية (4.99 دولار في المتجر الأمريكي) دون اشتراك أو رسوم استخدام.** أسعار أخرى في 13 ديسمبر 2026: ‏5.99 يورو (ألمانيا وفرنسا وإسبانيا)، و29.90 ريال برازيلي، و800 ين، و38 يوانًا، و7,700 وون.
+- تقول صفحة المتجر إنه لا رسوم حسب الاستخدام ولا حصص. ونموذج Apple جزء من نظام التشغيل دون تكلفة إضافية.
+- **يقول المطوّر إن البيانات لا تغادر جهازك وإن التطبيق لا يجمع أي بيانات.**
+- **ملصق الخصوصية في المتجر: لا تُجمع بيانات.** هذا تصريح المطوّر، وتقول Apple إنها لم تتحقق منه.
+- **سياسة الخصوصية.** تقول [سياسة المطوّر](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service) إن كل الوظائف تعمل على الجهاز دون تحليلات.
+- **لا تدقيق مستقلًا.** لم تختبر PromptQuorum حركة الشبكة الخاصة بالتطبيق.
+- لا اشتراك تديره ولا عدّاد ولا حصص.
+- يلزم جهاز متوافق؛ تحقّق قبل الدفع.
+- يعمل نموذج Apple على الجهاز دون إنترنت.
+- يستند إلى تصريحات المطوّر لا إلى تدقيق مستقل.
+- يعتمد التطبيق ذو 556 كيلوبايت على النموذج الموجود في النظام.
+- قد يتغير النموذج مع تحديثات النظام دون أن تتحكم فيه.
+- تساعد القوالب من لا يريد كتابة الموجّهات من الصفر.
+- لا مكتبة نماذج، بخلاف [Private LLM](/ar/power-local-llm/private-llm-review) أو [Noema](/ar/power-local-llm/noema-review).
+- شرط Apple Intelligence يستبعد كثيرًا من هواتف iPhone الأقدم.
+- لا تحديث منذ 13 أكتوبر 2025 وتقييمات قليلة.
+- iPhone/Mac مع Apple Intelligence
+- قوالب؛ لا تحديث منذ 13 أكتوبر 2025
+- أكثر من 140 نموذجًا منتقى؛ تكميم OmniQuant/GPTQ
+- لا يشترط Apple Intelligence؛ إصدارات منذ يونيو 2023
+- مجاني ومفتوح المصدر؛ تنزّل النماذج بنفسك
+- iPhone وiPad وMac وApple Vision؛ يتطلب الإصدار 27
+- مجاني؛ Pro بـ9.99 دولار شهريًا
+- نماذج محلية؛ Pro يضيف السحابة
+- طلبات Pro السحابية تغادر الجهاز
+- تم التحقق من أسعار التطبيقات الأخرى وميزاتها في 13 ديسمبر 2026 من صفحات المتاجر أو مواقعها؛ وهي تتغير فتأكّد قبل القرار.
+- **مالكو iPhone أو Mac متوافق مع Apple Intelligence.** دونه لا يعمل التطبيق.
+- **من يقبل دفع 4.99 دولار لتطبيق ربما متوقف الصيانة** وبلا متوسط تقييم.
+- **من يريد قوالب لنموذج Apple المدمج** دون اختيار النماذج وتنزيلها.
+- **من يفضّل دفعة واحدة** على الاشتراك.
+- **أصحاب الأجهزة التي لا تدعم Apple Intelligence.** لن يعمل التطبيق؛ تحقّق قبل الدفع.
+- **من يريد اختيار النماذج.** يقدّم [Private LLM](/ar/power-local-llm/private-llm-review) أكثر من 140 نموذجًا ويحمّل [Noema](/ar/power-local-llm/noema-review) عدة صيغ.
+- **من يحتاج تطبيقًا مُصانًا له سجل.** انظر [Private LLM](/ar/power-local-llm/private-llm-review) أو [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review).
+- **من يريد خيارًا مجانيًا.** [PocketPal AI](/ar/power-local-llm/pocketpal-ai-review) و[Noema](/ar/power-local-llm/noema-review) مجانيان.
+- **مستخدمو Android أو Windows أو Linux.** صفحة المتجر تغطي iPhone وMac فقط.
+- AI on Device [شراء لمرة واحدة](https://apps.apple.com/sa/app/ai-on-device/id6753206463): ‏19.99 ريال في متجر السعودية و4.99 دولار في الأمريكي، تم التحقق في 13 ديسمبر 2026، دون اشتراك أو حصص.
+- هل يعمل AI on Device على iPhone لدي؟
+- فقط إذا كان يدعم Apple Intelligence ويعمل بنظام iOS 26.0 أو أحدث: حسب [Apple](https://support.apple.com/en-us/121115) هي iPhone 15 Pro و15 Pro Max أو iPhone 16 وما بعده.
+- النموذج الذي يوفّره Apple Intelligence على جهازك. يقول المطوّر إنه في سبتمبر 2025 كان بـ3 مليارات معامل ودقة 2 بت. لا اختيار للنموذج ولا تنزيل منفصل.
+- هل يتوفر على Android أو iPad؟
+- لا يوجد إصدار Android. تذكر صفحة المتجر iPhone وMac فقط ولا إصدار iPad.
+- المطوّر المستقل [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661). وتنص شروط الخدمة على قانون إسبانيا.
+- هل يعمل AI on Device دون اتصال تمامًا؟
+- يقول المطوّر إنه يعمل 100% دون اتصال ولا تغادر البيانات الجهاز. لم تختبر PromptQuorum حركة الشبكة.
+- ما مدى موثوقية تقييم AI on Device؟
+- لا يوجد متوسط بعد لقلة التقييمات. تعامل معه على أنه غير مُثبت وراجع الصفحة قبل الشراء.
+- نادرًا: صدر في 2 أكتوبر 2025، ثم الإصدار 1.00.01 في 13 أكتوبر 2025 بملاحظة "Improved prompts to get better results". ولا تحديث بعده، فقد يكون متوقف الصيانة.
+- كيف يقارن AI on Device بـ Private LLM؟
+- كلاهما 4.99 دولار لمرة واحدة في المتجر الأمريكي. يقدّم [Private LLM](/ar/power-local-llm/private-llm-review) أكثر من 140 نموذجًا ولا يشترط Apple Intelligence وحُدّث في وقت أقرب. أما AI on Device فيضيف قوالب لنموذج Apple ولم يُحدَّث منذ 13 أكتوبر 2025.
+- هل يعمل Apple Intelligence على Mac دون اتصال؟
+- جزئيًا. [تقول Apple](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac) إن نماذجها تعمل بالكامل على الجهاز في حالات كثيرة، وقد تُرسل الطلبات الأعقد إلى Private Cloud Compute وتحتاج إلى اتصال. ولا تعدّد الصفحة ما يعمل دون اتصال. للتحقق أوقف Wi-Fi وجرّب.
+- ماذا لو لم يتوفر Apple Intelligence في بلدي؟
+- لا يعمل على كل جهاز. [تذكر Apple](https://support.apple.com/en-us/121115) أنه لا يعمل حاليًا على الأجهزة المشتراة في البر الرئيسي للصين، والتطبيق يعتمد عليه رغم إدراجه في المتجر الصيني.
+- هل AI on Device هو نفسه On-Device AI؟
+- لا. [On-Device AI](https://apps.apple.com/us/app/on-device-ai-tts-stt-agent/id6497060890) تطبيق آخر للمطوّر Zijie Deng بنماذج قابلة للتنزيل وسحابية. لم تختبره PromptQuorum.
+- فكرة AI on Device رخيصة وبسيطة: قوالب موجّهات للنموذج الذي تضعه Apple أصلًا في iPhone أو Mac، بدفعة واحدة 4.99 دولار (19.99 ريال). حدوده واضحة: يتطلب Apple Intelligence، ولا يتيح اختيار النموذج، ولا متوسط تقييم له، ولم يُحدَّث منذ 13 أكتوبر 2025 فقد يكون متوقف الصيانة. اشترِه فقط إذا كان عتادك متواف
+- [AI on Device في App Store](https://apps.apple.com/sa/app/ai-on-device/id6753206463): السعر والمتطلبات والوصف وملصق الخصوصية وسجل الإصدارات.
+- [Apple: الأجهزة التي تدعم Apple Intelligence](https://support.apple.com/en-us/121115)
+- [Apple: ‏Apple Intelligence والخصوصية على Mac](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac)
+- [أبحاث Apple للتعلم الآلي: نماذج 2025](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)
+- [أبحاث Apple للتعلم الآلي: الجيل الثالث](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [سياسة خصوصية المطوّر وشروطه](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service)
+- [أسعار Enclave AI](https://enclaveai.app/pricing)
+- AI on Device는 독립 개발자 Eduardo Dominguez Menendez가 만든 iPhone·Mac용 일회성 유료 앱으로, 미국 가격은 4.99달러(한국 App Store 7,700원)이며 [App Store](https://apps.apple.com/kr/app/ai-on-device/id6753206463)에 ID 6753206463으로 등록되어 있습니다. 자체 언어 모델은 없습니다. 556KB 크기의 이 앱은 Apple Intelligence가 iOS와 macOS에 이미 제공하는 모델을 사용하며, 개발자는 이를 3
+- **경고: AI on Device는 2025년 10월 13일(버전 1.00.01) 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 의존하기 전에 사용 중인 기기에서 작동하는지 확인하세요.** 독립 개발자 Eduardo Dominguez Menendez의 iPhone·Mac용 일회성 유료 앱(미국 4.99달러, 한국 7,700원)으로, Apple의 온디바이스 모델에 프롬프트 템플릿을 더합니다. iOS 26.0 또는 macOS 26.0 이상의 Apple Intelligence 호환 기기가 필요하며 [App Store](http
+- Only if your iPhone or Mac supports Apple Intelligence (iOS 26.0 / macOS 26.0 or later) and you want ready-made prompt templates for Apple\'s own on-device model. The app has had no update since October 13, 2025, and too few ratings for a star average, so treat it as possibly unmaintained.
+- $4.99 one-time purchase on the US App Store — no subscription and no usage quotas.
+- Requires Apple Intelligence: iOS 26.0 or macOS 26.0 or later on a compatible device.
+- Uses the model built into iOS and macOS; the developer states 3 billion parameters at 2-bit precision.
+- The developer states that no data leaves the device and none is collected.
+- No update since October 13, 2025 (version 1.00.01): possibly unmaintained.
+- Too few ratings on the App Store for a star average.
+- iPhone 오프라인 AI용으로 AI on Device에 4.99달러를 쓸 가치가 있나요?
+- iPhone이나 Mac이 Apple Intelligence를 지원하고(iOS 26.0/macOS 26.0 이상) Apple 온디바이스 모델용 기성 템플릿을 원할 때만 그렇습니다. 2025년 10월 13일 이후 업데이트가 없고 평가도 적으므로 유지보수가 중단되었을 수 있다고 보세요.
+- 미국 4.99달러(한국 7,700원) 일회성 구매, 구독과 사용량 한도 없음.
+- Apple Intelligence 필요: 호환 기기의 iOS 26.0 또는 macOS 26.0 이상.
+- iOS와 macOS에 내장된 모델 사용. 개발자 설명은 30억 매개변수, 2비트.
+- 개발자는 데이터가 기기를 벗어나지 않고 수집되지 않는다고 밝힙니다.
+- 2025년 10월 13일(1.00.01) 이후 업데이트 없음: 유지보수 중단 가능성.
+- App Store 평가가 적어 별점 평균 없음.
+- Nur wenn Ihr iPhone oder Mac Apple Intelligence unterstützt (iOS 26.0 / macOS 26.0 oder neuer) und Sie fertige Prompt-Vorlagen für Apples eigenes On-Device-Modell möchten. Die App hat seit dem 13. Oktober 2025 kein Update erhalten und hat zu wenige Bewertungen für einen Sternedurchschnitt; behandeln
+- Einmalkauf für 4,99 $ im US-App-Store (5,99 € in Deutschland) – kein Abo, keine Nutzungskontingente.
+- Erfordert Apple Intelligence: iOS 26.0 oder macOS 26.0 oder neuer auf einem kompatiblen Gerät.
+- Nutzt das in iOS und macOS integrierte Modell; laut Entwickler 3 Milliarden Parameter, 2 Bit.
+- Laut Entwickler verlassen keine Daten das Gerät und es werden keine gesammelt.
+- Kein Update seit dem 13. Oktober 2025 (Version 1.00.01): möglicherweise nicht mehr gepflegt.
+- Zu wenige Bewertungen im App Store für einen Sternedurchschnitt.
+- Seulement si votre iPhone ou Mac prend en charge Apple Intelligence (iOS 26.0 / macOS 26.0 ou version ultérieure) et si vous voulez des modèles de prompts prêts à l\'emploi pour le modèle embarqué d\'Apple. L\'application n\'a pas été mise à jour depuis le 13 octobre 2025 et compte trop peu d\'avis 
+- Achat unique de 4,99 $ aux États-Unis (5,99 € en France) – sans abonnement ni quota.
+- Exige Apple Intelligence : iOS 26.0 ou macOS 26.0 minimum sur un appareil compatible.
+- Utilise le modèle intégré à iOS et macOS ; selon le développeur, 3 milliards de paramètres en 2 bits.
+- Selon le développeur, aucune donnée ne quitte l\'appareil ni n\'est collectée.
+- Aucune mise à jour depuis le 13 octobre 2025 (version 1.00.01) : peut-être abandonnée.
+- Trop peu d\'avis sur l\'App Store pour une note moyenne.
+- Solo si tu iPhone o Mac es compatible con Apple Intelligence (iOS 26.0 / macOS 26.0 o posterior) y quieres plantillas de prompts listas para el modelo local de Apple. La app no se actualiza desde el 13 de octubre de 2025 y tiene muy pocas valoraciones, así que trátala como posiblemente abandonada.
+- Compra única de 4,99 $ en EE. UU. (5,99 € en España), sin suscripción ni cuotas.
+- Requiere Apple Intelligence: iOS 26.0 o macOS 26.0 o posterior en un dispositivo compatible.
+- Usa el modelo integrado en iOS y macOS; según el desarrollador, 3.000 millones de parámetros a 2 bits.
+- Según el desarrollador, ningún dato sale del dispositivo ni se recopila.
+- Sin actualizaciones desde el 13 de octubre de 2025 (versión 1.00.01): quizá abandonada.
+- Muy pocas valoraciones en la App Store para una media.
+- O AI on Device vale US$ 4,99 para IA offline no iPhone?
+- Só se o seu iPhone ou Mac for compatível com Apple Intelligence (iOS 26.0 / macOS 26.0 ou posterior) e você quiser modelos de prompt prontos para o modelo local da Apple. O app não é atualizado desde 13 de outubro de 2025 e tem poucas avaliações, então trate-o como possivelmente abandonado.
+- Compra única de US$ 4,99 nos EUA (R$ 29,90 no Brasil), sem assinatura e sem cotas.
+- Requer Apple Intelligence: iOS 26.0 ou macOS 26.0 ou posterior em aparelho compatível.
+- Usa o modelo embutido no iOS e no macOS; segundo o desenvolvedor, 3 bilhões de parâmetros em 2 bits.
+- Segundo o desenvolvedor, nenhum dado sai do aparelho nem é coletado.
+- Sem atualização desde 13 de outubro de 2025 (versão 1.00.01): talvez abandonado.
+- Avaliações insuficientes na App Store para uma média.
+- AI on Deviceは、iPhoneのオフラインAIに4.99ドル払う価値がありますか?
+- iPhoneまたはMacがApple Intelligence対応(iOS 26.0/macOS 26.0以降)で、Apple自身のオンデバイスモデル向けの定型テンプレートが欲しい場合に限ります。2025年10月13日以降更新がなく、評価件数も少ないため、保守が止まっている可能性を前提にしてください。
+- 米国で4.99ドル(日本800円)の買い切り。サブスクリプションも利用枠もありません。
+- Apple Intelligenceが必須:対応端末のiOS 26.0またはmacOS 26.0以降。
+- iOSとmacOS内蔵のモデルを使用。開発者によると30億パラメータ、2ビット。
+- 開発者は、データは端末外に出ず収集もしないと述べています。
+- 2025年10月13日(1.00.01)以降更新なし。保守されていない可能性があります。
+- App Storeの評価件数が少なく、星の平均はありません。
+- 为 iPhone 上的离线 AI 花 4.99 美元买 AI on Device 值得吗?
+- 只有当你的 iPhone 或 Mac 支持 Apple Intelligence(iOS 26.0 / macOS 26.0 及以上),并且想要针对 Apple 端侧模型的现成提示词模板时才值得。该应用自 2025 年 10 月 13 日起未更新,评价也太少,请按可能已停止维护来看待。
+- 美国区一次性 4.99 美元(中国区 38 元),无订阅、无用量配额。
+- 需要 Apple Intelligence:兼容设备且 iOS 26.0 或 macOS 26.0 及以上。
+- 使用 iOS 和 macOS 内置模型;开发者称为 30 亿参数、2 位精度。
+- 自 2025 年 10 月 13 日(1.00.01)后未更新:可能已无人维护。
+- هل يستحق AI on Device مبلغ 4.99 دولار للذكاء الاصطناعي دون اتصال على iPhone؟
+- فقط إذا كان جهاز iPhone أو Mac يدعم Apple Intelligence (iOS 26.0 / macOS 26.0 أو أحدث) وكنت تريد قوالب جاهزة لنموذج Apple المحلي. لم يُحدَّث التطبيق منذ 13 أكتوبر 2025 وتقييماته قليلة، فتعامل معه على أنه ربما متوقف الصيانة.
+- شراء لمرة واحدة بـ4.99 دولار (19.99 ريال في السعودية) دون اشتراك أو حصص.
+- يتطلب Apple Intelligence: ‏iOS 26.0 أو macOS 26.0 أو أحدث على جهاز متوافق.
+- يستخدم النموذج المدمج في iOS وmacOS؛ يقول المطوّر إنه 3 مليارات معامل بدقة 2 بت.
+- يقول المطوّر إن البيانات لا تغادر الجهاز ولا تُجمع.
+- لا تحديث منذ 13 أكتوبر 2025 (الإصدار 1.00.01): ربما متوقف الصيانة.
+- تقييمات قليلة في المتجر لا تكفي لمتوسط.
+- AI on Device는 Apple 내장 온디바이스 모델에 프롬프트 템플릿을 더하는 Eduardo Dominguez Menendez의 일회성 유료 iPhone/Mac 앱(4.99달러)으로, Apple Intelligence(iOS 26.0/macOS 26.0 이상)가 필요하며 2025년 10월 13일 이후 업데이트가 없습니다.
+- 템플릿을 채우면 Apple이 iPhone이나 Mac에 이미 넣어 둔 AI가 인터넷 없이 결과를 작성합니다. 4.99달러(한국 7,700원)를 한 번 냅니다. Apple Intelligence를 지원하지 않는 기기에서는 실행되지 않으며, 1년 넘게 업데이트되지 않았습니다.
+- 가격: [미국 4.99달러 일회성 구매](https://apps.apple.com/kr/app/ai-on-device/id6753206463), 한국 7,700원. 구독이나 앱 내 구입 표시 없음.
+- 하드웨어: iOS 26.0 또는 macOS 26.0 이상의 Apple Intelligence 호환 기기만.
+- 플랫폼: 스토어에는 iPhone과 Mac이 표시됨. Android, Windows, Linux 버전 없음.
+- 모델: 동봉 없음. Apple 온디바이스 모델 사용(개발자 설명: 30억, 2비트).
+- 개인정보: 개발자는 데이터가 기기를 벗어나지 않고 분석 기능이 없다고 밝힘.
+- 개발자: 독립 개발자 [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661).
+- 앱 마지막 업데이트: 2025년 10월 13일(1.00.01 버전).
+- 2025년 10월 13일 이후 6개월 넘게 업데이트가 없습니다. 유지보수가 중단되었을 수 있으므로, 의존하기 전에 사용 중인 iOS 또는 macOS 버전에서 작동하는지 확인하세요.
+- **AI on Device는 iOS와 macOS에 내장된 언어 모델에 프롬프트 템플릿을 전달하는 네이티브 Apple 앱으로, 자체 서버가 없습니다.** [App Store](https://apps.apple.com/kr/app/ai-on-device/id6753206463)에 ID 6753206463으로 등록되어 있고 독립 개발자 [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661)가 게시했습니다.
+- 스토어 설명은 모델이 이미 iOS에 있어 앱 크기가 늘지 않으며, 2025년 9월에 2비트로 양자화한 30억 매개변수 모델을 사용했다고 말합니다. 이는 [Apple이 공개한 2025년 온디바이스 모델 정보](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)와 일치합니다. 인터페이스는 영어만 지원합니다.
+- Apple은 2026년 6월 [3세대 파운데이션 모델](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)을 발표했으므로, 앱이 쓰는 모델은 OS 버전과 기기에 따라 다를 수 있습니다. PromptQuorum은 iOS 27이나 macOS 27에서 어떤 모델을 호출하는지, 출력 품질도 테스트하지 않았습니다.
+- **결제 전에 기기가 Apple Intelligence를 지원하는지 확인하세요. 지원하지 않으면 작동하지 않습니다.**
+- [Apple의 지원 목록](https://support.apple.com/en-us/121115)에는 iPhone 15 Pro와 Pro Max, iPhone 16 이상, M1 이상 Mac 또는 MacBook Neo가 있습니다. Apple은 중국 본토에서 구입한 기기에서는 현재 Apple Intelligence가 작동하지 않는다고도 밝힙니다.
+- 스토어 기준 최소 요구사항은 iPhone iOS 26.0, Mac macOS 26.0입니다. Apple Intelligence는 모델용 저장 공간도 필요합니다.
+- [App Store에서 AI on Device](https://apps.apple.com/kr/app/ai-on-device/id6753206463)를 4.99달러(한국 7,700원) 한 번 결제로 받습니다. 무료 체험 표시가 없으므로 1단계 확인이 중요합니다.
+- 빈 채팅창에 프롬프트를 쓰는 대신 템플릿을 고르고 항목을 채웁니다.
+- 개발자는 인터넷이 필요 없다고 말합니다. 모델 라이브러리는 없고 모델은 운영체제에 포함됩니다.
+- Apple은 지원 기기 목록을 갱신합니다. 구매 전 정확한 기종을 확인하세요.
+- **AI on Device는 iOS 26.0 또는 macOS 26.0 이상의 Apple Intelligence 호환 기기에서만 작동합니다.** 앱이 Apple 모델에 의존하므로 스토어는 대문자로 필수 조건이라고 명시합니다.
+- 따라서 iPhone 15 Pro보다 오래된 모든 iPhone과 Pro가 아닌 iPhone 15는 제외됩니다. [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review) 같은 앱은 내려받은 모델 파일을 iPhone이나 Android에서 실행합니다.
+- 결제 전에 [Apple 호환 목록](https://support.apple.com/en-us/121115)에서 기기를 확인하세요.
+- **AI on Device는 자체 모델 없이 Apple의 온디바이스 모델을 사용하며, 다른 모델로 바꿀 수 없습니다.** 여기서 비교하는 다른 앱 대부분은 여러 모델을 내려받아 전환할 수 있습니다.
+- 많은 데스크톱급 LLM보다 작으며 휴대폰과 노트북용입니다.
+- Apple은 2025년 모델이 2비트에서도 품질을 유지하도록 학습했다고 합니다. PromptQuorum은 미검증입니다.
+- 모델 선택 불가. 여러 모델은 [Private LLM](/ko/power-local-llm/private-llm-review)이나 [Noema](/ko/power-local-llm/noema-review).
+- 개발자와 Apple이 밝힌 사양이며 독립 테스트가 아닙니다. PromptQuorum은 이 앱의 출력 품질을 테스트하지 않았습니다.
+- **AI on Device는 한국 App Store에서 7,700원(미국 4.99달러) 일회성 구매이며 구독과 사용 요금이 없습니다.** 2026년 12월 13일 기준 다른 가격: 5.99유로(독일, 프랑스, 스페인), 29.90헤알(브라질), 800엔(일본), 38위안(중국), 19.99사우디 리얄(사우디아라비아).
+- 스토어는 사용량별 요금과 한도가 없다고 설명합니다. Apple의 모델은 추가 비용 없이 운영체제의 일부입니다.
+- **개발자는 데이터가 기기를 벗어나지 않으며 앱이 아무것도 수집하지 않는다고 밝힙니다.**
+- **App Store 개인정보 라벨: 데이터를 수집하지 않음.** 개발자의 신고이며 Apple은 검증하지 않았다고 밝힙니다.
+- **개인정보 처리방침.** [개발자 정책](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service)에 따르면 모든 기능이 기기에서 실행되고 분석 도구가 없습니다.
+- **독립 감사 없음.** PromptQuorum은 앱의 네트워크 트래픽을 테스트하지 않았습니다.
+- 관리할 구독, 사용량 측정, 한도가 없습니다.
+- 호환 기기가 필요합니다. 결제 전에 확인하세요.
+- Apple 모델이 인터넷 없이 기기에서 실행됩니다.
+- 개발자 설명에 근거하며 독립 감사는 아닙니다.
+- 556KB 앱은 시스템에 이미 있는 모델을 활용합니다.
+- 모델은 OS 업데이트로 바뀔 수 있고 사용자가 제어할 수 없습니다.
+- 처음부터 쓰기 싫다면 템플릿이 도움이 됩니다.
+- [Private LLM](/ko/power-local-llm/private-llm-review)이나 [Noema](/ko/power-local-llm/noema-review)와 달리 모델 라이브러리가 없습니다.
+- Apple Intelligence 조건으로 많은 구형 iPhone이 제외됩니다.
+- 2025년 10월 13일 이후 업데이트가 없고 평가도 부족합니다.
+- Apple Intelligence 지원 iPhone/Mac
+- 템플릿 제공, 2025년 10월 13일 이후 업데이트 없음
+- 140개 이상의 선별 모델, OmniQuant/GPTQ 양자화
+- Apple Intelligence 불필요, 2023년 6월부터 출시
+- iPhone, iPad, Mac, Apple Vision, 버전 27 필요
+- 다른 앱의 가격과 기능은 2026년 12월 13일 스토어나 공식 사이트에서 확인했습니다. 바뀔 수 있으니 결정 전에 다시 확인하세요.
+- **Apple Intelligence 호환 iPhone이나 Mac 소유자.** 없으면 작동하지 않습니다.
+- **유지보수가 중단되었을 수 있고 평점 평균도 없는 앱에 4.99달러를 낼 수 있는 사람.**
+- **모델을 고르고 내려받지 않고 Apple 내장 모델용 템플릿을 원하는 사람.**
+- **구독보다 일회성 결제를 선호하는 사람.**
+- **Apple Intelligence 미지원 기기 사용자.** 작동하지 않으니 결제 전에 확인하세요.
+- **모델을 고르고 싶은 사람.** [Private LLM](/ko/power-local-llm/private-llm-review)은 140개 이상, [Noema](/ko/power-local-llm/noema-review)는 여러 형식을 지원합니다.
+- **관리가 이어지고 이력이 있는 앱이 필요한 사람.** [Private LLM](/ko/power-local-llm/private-llm-review)이나 [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)를 보세요.
+- **무료를 원하는 사람.** [PocketPal AI](/ko/power-local-llm/pocketpal-ai-review)와 [Noema](/ko/power-local-llm/noema-review)는 무료입니다.
+- **Android, Windows, Linux 사용자.** 스토어는 iPhone과 Mac만 다룹니다.
+- AI on Device는 [일회성 구매](https://apps.apple.com/kr/app/ai-on-device/id6753206463)입니다. 한국 App Store 7,700원, 미국 4.99달러이며 2026년 12월 13일에 확인했습니다. 구독과 한도가 없습니다.
+- Apple Intelligence를 지원하고 iOS 26.0 이상이어야 합니다. [Apple](https://support.apple.com/en-us/121115)에 따르면 iPhone 15 Pro, 15 Pro Max, iPhone 16 이상입니다.
+- 기기의 Apple Intelligence가 제공하는 모델입니다. 개발자에 따르면 2025년 9월에는 30억 매개변수 2비트 모델이었습니다. 모델 선택이나 별도 다운로드는 없습니다.
+- Android 버전은 없습니다. 스토어에는 iPhone과 Mac만 있고 iPad 버전은 없습니다.
+- 독립 개발자 [Eduardo Dominguez Menendez](https://apps.apple.com/us/developer/eduardo-dominguez-menendez/id1697629661)입니다. 서비스 약관의 준거법은 스페인법입니다.
+- 개발자는 100% 오프라인이며 데이터가 기기를 벗어나지 않는다고 말합니다. PromptQuorum은 트래픽을 테스트하지 않았습니다.
+- 아직 평균이 없습니다. 평가 수가 적기 때문입니다. 검증되지 않은 앱으로 보고 구매 전 다시 확인하세요.
+- 드뭅니다. 2025년 10월 2일 출시 후 10월 13일 1.00.01 버전("Improved prompts to get better results")이 나왔고 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다.
+- 미국에서는 둘 다 4.99달러 일회성입니다. [Private LLM](/ko/power-local-llm/private-llm-review)은 140개 이상의 모델을 제공하고 Apple Intelligence가 필요 없으며 더 최근까지 업데이트되었습니다. AI on Device는 Apple 모델에 템플릿을 더한 앱으로 2025년 10월 13일 이후 업데이트가 없습니다.
+- Mac의 Apple Intelligence는 오프라인에서 되나요?
+- 일부는 됩니다. [Apple에 따르면](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac) 많은 경우 모델이 기기에서 전부 실행되지만, 복잡한 요청은 Private Cloud Compute로 갈 수 있어 연결이 필요합니다. 어떤 기능이 오프라인인지는 나열되어 있지 않습니다. Wi-Fi를 끄고 시험해 보세요.
+- 내 지역에서 Apple Intelligence를 못 쓰면 어떻게 되나요?
+- 기기에 따라 사용할 수 없습니다. [Apple은](https://support.apple.com/en-us/121115) 중국 본토에서 구입한 기기에서 현재 작동하지 않는다고 밝힙니다. 중국 App Store에 있어도 앱은 이 기능에 의존합니다.
+- 아닙니다. [On-Device AI](https://apps.apple.com/us/app/on-device-ai-tts-stt-agent/id6497060890)는 개발자 Zijie Deng의 다른 앱으로 다운로드 및 클라우드 모델을 제공합니다. PromptQuorum은 테스트하지 않았습니다.
+- AI on Device는 Apple이 iPhone이나 Mac에 이미 넣은 모델용 프롬프트 템플릿을 4.99달러(한국 7,700원) 한 번에 제공하는 저렴하고 단순한 앱입니다. 한계는 분명합니다. Apple Intelligence가 필수이고 모델 선택이 없으며 평점 평균이 없고 2025년 10월 13일 이후 업데이트가 없어 유지보수가 중단되었을 수 있습니다. 호환 기기가 있고 템플릿이 필요하며 위험을 감수할 때만 구매하세요. 그렇지 않다면 [Private LLM](/ko/power-local-llm/private-llm-review)
+- [App Store의 AI on Device](https://apps.apple.com/kr/app/ai-on-device/id6753206463) — 가격, 요구사항, 설명, 개인정보 라벨, 버전 기록.
+- [Apple: Apple Intelligence 지원 기기](https://support.apple.com/en-us/121115)
+- [Apple: Mac의 Apple Intelligence와 개인정보](https://support.apple.com/guide/mac-help/mchlfc0d4779/mac)
+- [Apple 머신러닝 리서치: 2025년 파운데이션 모델](https://machinelearning.apple.com/research/apple-foundation-models-2025-updates)
+- [Apple 머신러닝 리서치: 3세대 모델](https://machinelearning.apple.com/research/introducing-third-generation-of-apple-foundation-models)
+- [개발자 개인정보 처리방침 및 약관](https://eduardodevelops.com/ai-on-device-privacy-policy-appstore-and-terms-of-service)
+- [Enclave AI 가격](https://enclaveai.app/pricing)
