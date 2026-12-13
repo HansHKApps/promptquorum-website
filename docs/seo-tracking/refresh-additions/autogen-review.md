@@ -1,0 +1,1863 @@
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- AutoGen Review: Archived Status & the AG2 Fork
+- AutoGen Review: Archived by Microsoft & AG2
+- AutoGen is an open-source, Python multi-agent framework originally built by Microsoft Research for LLM applications that coordinate several conversational agents, including agents that write and execute code. **The microsoft/autogen repository is now archived: Microsoft states that it provides no bu
+- AutoGen review: Microsoft has archived the framework. What that means, how AG2 and Microsoft Agent Framework differ, plus RAG, Docker and cost.
+- AutoGen is a free, open-source multi-agent framework originally created by Microsoft Research. The Microsoft repository is now archived and receives no bug or security fixes. Microsoft points new users to the Microsoft Agent Framework (generally available since April 2026), while AG2, led by AutoGen
+- No. The microsoft/autogen repository is archived, and Microsoft states that it provides no bug fixes, security fixes, new features or support. Microsoft's replacement is the Microsoft Agent Framework. AutoGen's original creators left Microsoft in late 2024 and continue independently with AG2.
+- Origin: Microsoft Research, described in an arXiv paper (August 2023) with Qingyun Wu as first author and Chi Wang among the authors
+- Maintenance mode from October 2025; marked archived and no longer maintained in October 2026
+- AG2: independent project by the original authors; version 1.0 (July 2026) is a redesigned framework imported as `ag2`
+- More than ${st.en('autogen', 'bare')} GitHub stars on microsoft/autogen
+- Last tagged release on the Microsoft repository: python-v0.7.5 (30 September 2025)
+- AutoGen is a free, open-source Python framework for multi-agent LLM applications from Microsoft Research that Microsoft has now archived, pointing new users to the Microsoft Agent Framework, while AG2 continues separately.
+- Originated at Microsoft Research; described in an arXiv paper published August 2023, with Qingyun Wu as first author and Chi Wang among the authors
+- The microsoft/autogen repository is archived: Microsoft provides no bug fixes, security fixes, new features or support, and advises against production use
+- AG2 (ag2.ai): a separate project started in late 2024 by AutoGen's original authors; AG2 1.0 is a redesign imported as `ag2`, and the classic AutoGen-style API lives on as AG2 Classic
+- More than ${st.en('autogen', 'bare')} GitHub stars on the microsoft/autogen repository
+- The Microsoft AutoGen repository is archived. Microsoft states that vulnerabilities in it and in its dependencies may remain unaddressed, so assess that risk before you keep using it, especially with sensitive data.
+- AutoGen is a framework you write Python against, not a downloadable app. Since 2024 it has split into three efforts: Microsoft's archived AutoGen, the Microsoft Agent Framework and the AG2 project. This review is scoped to the original microsoft/autogen project and states where each successor differ
+- **AutoGen originated at Microsoft Research and was described in an arXiv paper published in August 2023, with Qingyun Wu as first author and Chi Wang among the authors.** The work also involved researchers at Penn State University and the University of Washington. It introduced a conversation-driven
+- In September to November 2024, Chi Wang and Qingyun Wu left Microsoft and founded AG2AI, forking the codebase into a project called AG2 to develop it outside a single company's roadmap. AG2 uses the Apache 2.0 license from v0.3 onward. With version 1.0 in July 2026, AG2 became a new protocol-driven 
+- Microsoft continued the `microsoft/autogen` repository under its own roadmap, shipped the v0.4 architectural rewrite (Core, AgentChat and Extensions layers), moved the project to maintenance mode in October 2025 and then archived it. Its successor is the Microsoft Agent Framework (MAF), a convergenc
+- AG2 becomes a redesigned framework; the classic API moves to AG2 Classic
+- Microsoft marks microsoft/autogen archived: no bug or security fixes
+- AutoGen, AG2 and the Microsoft Agent Framework are three distinct projects with shared ancestry. Package names matter: `autogen-agentchat` is Microsoft's AutoGen, `autogen` on PyPI is AG2 Classic, `ag2` is AG2 1.x, and `pyautogen` is now a proxy package for `autogen-agentchat`. Check which one a tut
+- Does AutoGen support RAG?
+- Yes, through the AgentChat Memory protocol: an agent retrieves relevant entries and adds them to its context before it answers. `ListMemory` is the simple chronological example, and `ChromaDBVectorMemory` (install `autogen-ext[chromadb]`) stores and searches text by vector similarity; a Redis-based 
+- A `UserProxyAgent` puts a person into the team: it asks for input, so you can approve or correct a step before the agents continue. Combine it with a termination condition and a message limit so a conversation cannot loop without end.
+- Local models, Studio and tracing
+- The Extensions package includes an Ollama client (`autogen-ext[ollama]`), and the OpenAI client can point at compatible local servers. AutoGen Studio is a web interface for prototyping agent teams; its own documentation says it is a research prototype that is not meant for production. AgentChat also
+- The [official AutoGen documentation](https://microsoft.github.io/autogen/) holds the full API reference and supported model providers. Because the project is archived, use the [migration guide](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/) to the Microsoft Agent Fr
+- **AutoGen itself is completely free: Microsoft offers no paid tier or hosted product for it**, unlike LangChain's paid LangSmith. The real cost is the model you connect, billed by your provider. Agent teams send many model calls, so set termination conditions and watch token usage.
+- AG2 is likewise free and open-source under the Apache 2.0 license
+- Separate project, original authors
+- Source: the [microsoft/autogen repository](https://github.com/microsoft/autogen) and the [Microsoft Agent Framework documentation](https://learn.microsoft.com/en-us/agent-framework/). Azure services you attach are billed separately.
+- **Installing AutoGen takes one pip command, with no account or license key.** Because the project is archived, start a new project on the [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) or [AG2](https://github.com/ag2ai/ag2) instead, and use AutoGen only for existing 
+- Read the [official AutoGen documentation](https://microsoft.github.io/autogen/) for the API reference, and pin `autogen-agentchat` 0.7.5 in existing projects, since no further fixes are planned.
+- Run generated code only in an isolated executor. AutoGen includes `DockerCommandLineCodeExecutor`, which runs commands inside a container (default image `python:3-slim`; install `autogen-ext[docker]`). `LocalCommandLineCodeExecutor` runs them directly on your machine. A container lowers the risk but
+- **AutoGen fits teams that already run it and need time to migrate, or that study its conversation-driven agent pattern.** New projects should compare the two active successors first.
+- You are starting a new production project: avoid the archived AutoGen and use the [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) instead
+- You need security fixes, support or long-term API stability: the archived repository provides none, so look at the Microsoft Agent Framework
+- **Do not start a new production project on AutoGen: the Microsoft repository is archived and gets no security fixes.** These are the situations where another tool is the better choice.
+- This reflects Microsoft's own archive notice and its redirection of users to the Microsoft Agent Framework, not an editorial judgment about code quality. The conversation-driven, code-execution pattern AutoGen introduced influenced the whole category.
+- Active project, original authors
+- These mistakes come from conflating AutoGen with its successors, or missing that the project is archived.
+- Microsoft archived the repository: no bug fixes, security fixes or new features. Start on the Microsoft Agent Framework or AG2, following the [migration guide](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- AutoGen originated at Microsoft Research and was described in an arXiv paper published in August 2023, with Qingyun Wu as first author and Chi Wang among the authors, alongside researchers at Penn State University and the University of Washington.
+- No. Microsoft's microsoft/autogen repository is archived and no longer maintained: no bug fixes, security fixes, new features or support. It entered maintenance mode in October 2025 and was marked archived in October 2026. Microsoft's successor is the Microsoft Agent Framework.
+- AG2 is a separate project started in late 2024 by AutoGen's original authors (Chi Wang and Qingyun Wu) after they left Microsoft. AG2 1.0 is a redesigned framework imported as `ag2`, not a drop-in upgrade; code that uses `import autogen` belongs to AG2 Classic. Both use the Apache 2.0 license.
+- The microsoft/autogen repository has more than ${st.en('autogen', 'bare')} GitHub stars.
+- Yes. The Extensions package has an Ollama client, and the OpenAI client can point at OpenAI-compatible local servers. Results depend on how well your model handles tool calls.
+- Not on microsoft/autogen, which is archived. Choose the Microsoft Agent Framework for Microsoft's supported path, or AG2 for an independently developed open-source project.
+- What is the latest AutoGen version?
+- The last tagged release on the Microsoft repository is python-v0.7.5 from 30 September 2025, and `autogen-agentchat` on PyPI is at 0.7.5. AG2 is versioned separately: version 1.4.1 was released on 6 December 2026.
+- How do you migrate from AutoGen to Microsoft Agent Framework?
+- Follow Microsoft's migration guide. `AssistantAgent` maps to `Agent`, which keeps calling tools until it can answer, and teams map to graph-based workflows with builders such as `SequentialBuilder` and `MagenticBuilder`. The guide notes that local code execution tools are planned for a later Agent F
+- Is there a ready-made user interface for AutoGen?
+- Yes, AutoGen Studio (`pip install -U autogenstudio`). Its documentation calls it a research prototype for building and testing agent teams, not a production application.
+- The source repository, license files (LICENSE, LICENSE-CODE), archive notice and migration guidance.
+- The AG2 project: AG2 1.x, installation and the relationship to AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- AutoGen to Microsoft Agent Framework migration guide
+- Feature mapping from AutoGen to the successor.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic on GitHub
+- The AutoGen-style API, published as `autogen`, in maintenance mode.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memory protocol, ListMemory and vector memory.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat on PyPI
+- Package versions and release dates.
+- AutoGen-Rezension: Archiviert & der AG2-Fork
+- AutoGen-Rezension: Von Microsoft archiviert
+- AutoGen ist ein quelloffenes Python-Framework für Multi-Agenten-LLM-Anwendungen, ursprünglich von Microsoft Research entwickelt, das mehrere konversationelle Agenten koordiniert, darunter Agenten, die Code schreiben und ausführen. **Das Repository microsoft/autogen ist inzwischen archiviert: Laut Mi
+- AutoGen-Rezension: Microsoft hat das Framework archiviert. Was das bedeutet, wie sich AG2 und Microsoft Agent Framework unterscheiden, RAG und Kosten.
+- AutoGen ist ein kostenloses, quelloffenes Multi-Agenten-Framework, ursprünglich von Microsoft Research entwickelt. Das Microsoft-Repository ist inzwischen archiviert und erhält weder Bugfixes noch Sicherheitsupdates. Microsoft verweist neue Nutzer auf das Microsoft Agent Framework (allgemein verfügb
+- Nein. Das Repository microsoft/autogen ist archiviert, und laut Microsoft gibt es keine Bugfixes, Sicherheitsupdates, neuen Funktionen oder Support mehr. Ersatz von Microsoft ist das Microsoft Agent Framework. Die ursprünglichen Entwickler verließen Microsoft Ende 2024 und arbeiten unabhängig an AG2
+- Ursprung: Microsoft Research, beschrieben in einem arXiv-Papier (August 2023) mit Qingyun Wu als Erstautorin und Chi Wang unter den Autoren
+- Ab Oktober 2025 im Wartungsmodus; im Oktober 2026 als archiviert und nicht mehr gepflegt markiert
+- AG2: eigenständiges Projekt der ursprünglichen Autoren; Version 1.0 (Juli 2026) ist ein neu gestaltetes Framework mit dem Import `ag2`
+- Mehr als ${st.de('autogen', 'bare')} GitHub-Sterne für microsoft/autogen
+- Letztes getaggtes Release im Microsoft-Repository: python-v0.7.5 (30. September 2025)
+- AutoGen ist ein kostenloses, quelloffenes Python-Framework für Multi-Agenten-LLM-Anwendungen von Microsoft Research, das Microsoft inzwischen archiviert hat; neue Nutzer werden an das Microsoft Agent Framework verwiesen, während AG2 separat weiterläuft.
+- Entstand bei Microsoft Research; beschrieben in einem im August 2023 veröffentlichten arXiv-Papier, mit Qingyun Wu als Erstautorin und Chi Wang unter den Autoren
+- Das Repository microsoft/autogen ist archiviert: keine Bugfixes, Sicherheitsupdates, neuen Funktionen oder Support; Microsoft rät von produktivem Einsatz ab
+- AG2 (ag2.ai): ein eigenständiges Projekt, Ende 2024 von den ursprünglichen AutoGen-Autoren gestartet; AG2 1.0 ist eine Neugestaltung mit dem Import `ag2`, die klassische API lebt als AG2 Classic weiter
+- Mehr als ${st.de('autogen', 'bare')} GitHub-Sterne für das Repository microsoft/autogen
+- Das AutoGen-Repository von Microsoft ist archiviert. Laut Microsoft können Schwachstellen darin und in den Abhängigkeiten ungelöst bleiben. Wägen Sie dieses Risiko ab, bevor Sie es weiter einsetzen, besonders mit sensiblen Daten.
+- AutoGen ist ein Framework, gegen das man Python-Code schreibt, keine herunterladbare App. Seit 2024 hat es sich in drei Vorhaben aufgeteilt: Microsofts archiviertes AutoGen, das Microsoft Agent Framework und das Projekt AG2. Diese Bewertung konzentriert sich auf das ursprüngliche Projekt microsoft/a
+- **AutoGen entstand bei Microsoft Research und wurde in einem im August 2023 veröffentlichten arXiv-Papier beschrieben, mit Qingyun Wu als Erstautorin und Chi Wang unter den Autoren.** Beteiligt waren auch Forscher der Penn State University und der University of Washington. Das Framework führte ein k
+- Zwischen September und November 2024 verließen Chi Wang und Qingyun Wu Microsoft, gründeten AG2AI und forkten den Code zum Projekt AG2, um außerhalb der Roadmap eines einzelnen Unternehmens zu entwickeln. AG2 nutzt ab v0.3 die Apache-2.0-Lizenz. Mit Version 1.0 im Juli 2026 wurde AG2 zu einem neuen,
+- Microsoft führte das Repository `microsoft/autogen` unter eigener Roadmap weiter, veröffentlichte die Neuentwicklung v0.4 (Schichten Core, AgentChat und Extensions), versetzte das Projekt im Oktober 2025 in den Wartungsmodus und archivierte es schließlich. Nachfolger ist das Microsoft Agent Framewor
+- AG2 wird neu gestaltet; die klassische API wandert zu AG2 Classic
+- Microsoft markiert microsoft/autogen als archiviert: keine Fixes mehr
+- AutoGen, AG2 und das Microsoft Agent Framework sind drei eigenständige Projekte mit gemeinsamer Herkunft. Die Paketnamen sind entscheidend: `autogen-agentchat` ist Microsofts AutoGen, `autogen` auf PyPI ist AG2 Classic, `ag2` ist AG2 1.x, und `pyautogen` ist heute ein Proxy-Paket für `autogen-agentc
+- Ja, über das Memory-Protokoll von AgentChat: Ein Agent ruft passende Einträge ab und fügt sie vor der Antwort seinem Kontext hinzu. `ListMemory` ist das einfache chronologische Beispiel, `ChromaDBVectorMemory` (Installation `autogen-ext[chromadb]`) speichert und durchsucht Text nach Vektorähnlichkei
+- Ein `UserProxyAgent` holt eine Person ins Team: Er fragt nach Eingaben, sodass Sie einen Schritt freigeben oder korrigieren können, bevor die Agenten fortfahren. Kombinieren Sie ihn mit einer Abbruchbedingung und einem Nachrichtenlimit, damit keine Endlosschleife entsteht.
+- Lokale Modelle, Studio und Tracing
+- Das Extensions-Paket enthält einen Ollama-Client (`autogen-ext[ollama]`), und der OpenAI-Client kann auf kompatible lokale Server zeigen. AutoGen Studio ist eine Weboberfläche zum Prototyping von Agententeams; laut eigener Dokumentation ein Forschungsprototyp, nicht für den Produktivbetrieb. AgentCh
+- Die [offizielle AutoGen-Dokumentation](https://microsoft.github.io/autogen/) enthält die vollständige API-Referenz und die unterstützten Modellanbieter. Da das Projekt archiviert ist, nutzen Sie für neue Arbeit den [Migrationsleitfaden](https://learn.microsoft.com/en-us/agent-framework/migration-gui
+- **AutoGen selbst ist vollständig kostenlos: Microsoft bietet dafür weder eine kostenpflichtige Stufe noch ein gehostetes Produkt an**, anders als LangChain mit LangSmith. Die realen Kosten entstehen durch das angebundene Modell und werden vom Anbieter berechnet. Agententeams erzeugen viele Modellauf
+- AG2 ist ebenfalls kostenlos und quelloffen unter der Apache-2.0-Lizenz
+- Separates Projekt der Originalautoren
+- Quelle: das [Repository microsoft/autogen](https://github.com/microsoft/autogen) und die [Dokumentation des Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). Angebundene Azure-Dienste werden separat abgerechnet.
+- **Die Installation von AutoGen erfordert nur einen pip-Befehl, ohne Konto oder Lizenzschlüssel.** Da das Projekt archiviert ist, starten Sie neue Projekte besser mit dem [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) oder [AG2](https://github.com/ag2ai/ag2) und nutze
+- Lesen Sie die [offizielle AutoGen-Dokumentation](https://microsoft.github.io/autogen/) zur API und fixieren Sie in bestehenden Projekten `autogen-agentchat` 0.7.5, da keine weiteren Fixes geplant sind.
+- Führen Sie generierten Code nur in einem isolierten Executor aus. AutoGen bietet `DockerCommandLineCodeExecutor`, der Befehle in einem Container ausführt (Standard-Image `python:3-slim`; Installation `autogen-ext[docker]`). `LocalCommandLineCodeExecutor` führt sie direkt auf Ihrem Rechner aus. Ein C
+- **AutoGen passt zu Teams, die es bereits einsetzen und Zeit für die Migration brauchen, oder die das konversationsgetriebene Agentenmuster untersuchen.** Neue Projekte sollten zuerst die beiden aktiven Nachfolger vergleichen.
+- Sie starten ein neues Produktionsprojekt: Meiden Sie das archivierte AutoGen und nutzen Sie das [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- Sie brauchen Sicherheitsupdates, Support oder langfristige API-Stabilität: Das archivierte Repository bietet nichts davon, prüfen Sie das Microsoft Agent Framework
+- **Starten Sie kein neues Produktionsprojekt auf AutoGen: Das Microsoft-Repository ist archiviert und erhält keine Sicherheitsupdates.** In diesen Situationen ist ein anderes Werkzeug die bessere Wahl.
+- Das beruht auf Microsofts eigenem Archivhinweis und der Weiterleitung der Nutzer zum Microsoft Agent Framework, nicht auf einem redaktionellen Urteil über die Codequalität. Das von AutoGen eingeführte Muster hat die ganze Kategorie beeinflusst.
+- Aktives Projekt der Originalautoren
+- Diese Fehler entstehen dadurch, AutoGen mit seinen Nachfolgern zu verwechseln oder ganz zu übersehen, dass das Projekt archiviert ist.
+- Microsoft hat das Repository archiviert: keine Bugfixes, Sicherheitsupdates oder neuen Funktionen. Starten Sie mit dem Microsoft Agent Framework oder AG2, anhand des [Migrationsleitfadens](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- AutoGen entstand bei Microsoft Research und wurde in einem im August 2023 veröffentlichten arXiv-Papier beschrieben, mit Qingyun Wu als Erstautorin und Chi Wang unter den Autoren, gemeinsam mit Forschern der Penn State University und der University of Washington.
+- Nein. Das Repository microsoft/autogen ist archiviert und wird nicht mehr gepflegt: keine Bugfixes, Sicherheitsupdates, neuen Funktionen oder Support. Seit Oktober 2025 war es im Wartungsmodus, im Oktober 2026 wurde es als archiviert markiert. Nachfolger ist das Microsoft Agent Framework.
+- AG2 ist ein eigenständiges Projekt, Ende 2024 von den ursprünglichen AutoGen-Autoren (Chi Wang und Qingyun Wu) nach ihrem Weggang von Microsoft gestartet. AG2 1.0 ist ein neu gestaltetes Framework mit dem Import `ag2`, kein direktes Upgrade; Code mit `import autogen` gehört zu AG2 Classic. Beide nut
+- Das Repository microsoft/autogen hat mehr als ${st.de('autogen', 'bare')} GitHub-Sterne.
+- Ja. Das Extensions-Paket hat einen Ollama-Client, und der OpenAI-Client kann auf OpenAI-kompatible lokale Server zeigen. Die Ergebnisse hängen davon ab, wie gut Ihr Modell Tool-Aufrufe beherrscht.
+- Nicht auf microsoft/autogen, das archiviert ist. Wählen Sie das Microsoft Agent Framework für den von Microsoft unterstützten Weg oder AG2 für ein unabhängig entwickeltes Open-Source-Projekt.
+- Welche ist die neueste AutoGen-Version?
+- Das letzte getaggte Release im Microsoft-Repository ist python-v0.7.5 vom 30. September 2025, und `autogen-agentchat` steht auf PyPI bei 0.7.5. AG2 wird getrennt versioniert: Version 1.4.1 erschien am 6. Dezember 2026.
+- Wie migriert man von AutoGen zum Microsoft Agent Framework?
+- Folgen Sie Microsofts Migrationsleitfaden. `AssistantAgent` entspricht `Agent`, der Tools aufruft, bis er antworten kann, und Teams werden zu graphbasierten Workflows mit Buildern wie `SequentialBuilder` und `MagenticBuilder`. Laut Leitfaden sind lokale Code-Ausführungstools erst für eine spätere Ve
+- Gibt es eine fertige Oberfläche für AutoGen?
+- Ja, AutoGen Studio (`pip install -U autogenstudio`). Die Dokumentation nennt es einen Forschungsprototyp zum Bauen und Testen von Agententeams, keine Produktivanwendung.
+- Quell-Repository, Lizenzdateien (LICENSE, LICENSE-CODE), Archivhinweis und Migrationshinweise.
+- Das Projekt AG2: AG2 1.x, Installation und Verhältnis zu AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- Migrationsleitfaden: AutoGen zu Microsoft Agent Framework
+- Zuordnung der Funktionen zum Nachfolger.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic auf GitHub
+- Die AutoGen-artige API, als `autogen` veröffentlicht, im Wartungsmodus.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memory-Protokoll, ListMemory und Vektorspeicher.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat auf PyPI
+- Paketversionen und Veröffentlichungsdaten.
+- Avis AutoGen : projet archivé et fork AG2
+- Avis AutoGen : archivé par Microsoft, AG2
+- AutoGen est un framework multi-agents open source en Python, conçu à l'origine par Microsoft Research pour des applications LLM qui coordonnent plusieurs agents conversationnels, dont certains écrivent et exécutent du code. **Le dépôt microsoft/autogen est désormais archivé : Microsoft indique ne fo
+- Avis AutoGen : Microsoft a archivé le framework. Ce que cela implique, les différences avec AG2 et Microsoft Agent Framework, le RAG et le coût.
+- AutoGen est un framework multi-agents gratuit et open source créé à l'origine par Microsoft Research. Le dépôt de Microsoft est désormais archivé et ne reçoit plus de corrections de bugs ni de sécurité. Microsoft oriente les nouveaux utilisateurs vers le Microsoft Agent Framework (disponible depuis 
+- Non. Le dépôt microsoft/autogen est archivé et Microsoft indique ne fournir ni corrections de bugs, ni correctifs de sécurité, ni nouveautés, ni support. Le remplaçant de Microsoft est le Microsoft Agent Framework. Les créateurs d'origine ont quitté Microsoft fin 2024 et poursuivent de façon indépen
+- Origine : Microsoft Research, décrit dans un article arXiv (août 2023) avec Qingyun Wu en première autrice et Chi Wang parmi les auteurs
+- En mode maintenance à partir d'octobre 2025 ; marqué archivé et non maintenu en octobre 2026
+- AG2 : projet indépendant des auteurs d'origine ; la version 1.0 (juillet 2026) est un framework repensé importé via `ag2`
+- Plus de ${st.fr('autogen', 'bare')} étoiles GitHub pour microsoft/autogen
+- Dernière version étiquetée du dépôt Microsoft : python-v0.7.5 (30 septembre 2025)
+- AutoGen est un framework Python gratuit et open source pour applications LLM multi-agents, issu de Microsoft Research et désormais archivé par Microsoft, qui oriente vers le Microsoft Agent Framework tandis qu'AG2 continue séparément.
+- Né chez Microsoft Research ; décrit dans un article arXiv publié en août 2023, avec Qingyun Wu en première autrice et Chi Wang parmi les auteurs
+- Le dépôt microsoft/autogen est archivé : ni corrections, ni correctifs de sécurité, ni nouveautés, ni support, et Microsoft déconseille l'usage en production
+- AG2 (ag2.ai) : projet distinct lancé fin 2024 par les auteurs d'origine ; AG2 1.0 est une refonte importée via `ag2`, et l'API classique continue sous le nom AG2 Classic
+- Plus de ${st.fr('autogen', 'bare')} étoiles GitHub pour le dépôt microsoft/autogen
+- Le dépôt AutoGen de Microsoft est archivé. Microsoft indique que des vulnérabilités du projet et de ses dépendances peuvent rester sans correctif : évaluez ce risque avant de continuer à l'utiliser, surtout avec des données sensibles.
+- AutoGen est un framework pour lequel on écrit du Python, pas une application à télécharger. Depuis 2024, il s'est scindé en trois projets : l'AutoGen archivé de Microsoft, le Microsoft Agent Framework et AG2. Cet avis porte sur le projet d'origine microsoft/autogen et précise où chaque successeur di
+- **AutoGen est né chez Microsoft Research et a été décrit dans un article arXiv publié en août 2023, avec Qingyun Wu en première autrice et Chi Wang parmi les auteurs.** Des chercheurs de Penn State University et de l'University of Washington ont aussi participé. Le framework a introduit un modèle co
+- De septembre à novembre 2024, Chi Wang et Qingyun Wu ont quitté Microsoft et fondé AG2AI, en forkant le code pour créer AG2 afin de le développer hors de la feuille de route d'une seule entreprise. AG2 utilise la licence Apache 2.0 à partir de la v0.3. Avec la version 1.0 en juillet 2026, AG2 est de
+- Microsoft a poursuivi le dépôt `microsoft/autogen` selon sa propre feuille de route, publié la réécriture v0.4 (couches Core, AgentChat et Extensions), placé le projet en mode maintenance en octobre 2025, puis l'a archivé. Son successeur est le Microsoft Agent Framework (MAF), convergence d'AutoGen 
+- AG2 est refondu ; l'API classique passe dans AG2 Classic
+- Microsoft archive microsoft/autogen : plus aucun correctif
+- AutoGen, AG2 et le Microsoft Agent Framework sont trois projets distincts issus d'une même base. Les noms de paquets comptent : `autogen-agentchat` est l'AutoGen de Microsoft, `autogen` sur PyPI est AG2 Classic, `ag2` est AG2 1.x, et `pyautogen` est désormais un paquet relais vers `autogen-agentchat
+- AutoGen gère-t-il le RAG ?
+- Oui, via le protocole Memory d'AgentChat : l'agent récupère les entrées pertinentes et les ajoute à son contexte avant de répondre. `ListMemory` est l'exemple chronologique simple, et `ChromaDBVectorMemory` (installez `autogen-ext[chromadb]`) stocke et recherche le texte par similarité vectorielle ;
+- Un `UserProxyAgent` intègre une personne à l'équipe : il demande une saisie, ce qui permet d'approuver ou de corriger une étape avant que les agents continuent. Associez-le à une condition d'arrêt et à une limite de messages pour éviter les boucles sans fin.
+- Modèles locaux, Studio et traçage
+- Le paquet Extensions inclut un client Ollama (`autogen-ext[ollama]`), et le client OpenAI peut viser des serveurs locaux compatibles. AutoGen Studio est une interface web pour prototyper des équipes d'agents ; sa documentation le présente comme un prototype de recherche, non destiné à la production.
+- La [documentation officielle d'AutoGen](https://microsoft.github.io/autogen/) contient la référence complète de l'API et les fournisseurs de modèles pris en charge. Le projet étant archivé, utilisez pour tout nouveau travail le [guide de migration](https://learn.microsoft.com/en-us/agent-framework/m
+- **AutoGen est entièrement gratuit : Microsoft ne propose ni offre payante ni produit hébergé pour ce framework**, contrairement à LangChain avec LangSmith. Le coût réel est celui du modèle connecté, facturé par votre fournisseur. Les équipes d'agents multiplient les appels : définissez des condition
+- AG2 est également gratuit et open source sous licence Apache 2.0
+- Projet distinct des auteurs d'origine
+- Source : le [dépôt microsoft/autogen](https://github.com/microsoft/autogen) et la [documentation du Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). Les services Azure ajoutés sont facturés à part.
+- **L'installation d'AutoGen tient en une commande pip, sans compte ni clé de licence.** Le projet étant archivé, démarrez un nouveau projet avec le [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) ou [AG2](https://github.com/ag2ai/ag2), et réservez AutoGen au code exist
+- Consultez la [documentation officielle](https://microsoft.github.io/autogen/) pour l'API, et figez `autogen-agentchat` 0.7.5 dans les projets existants, aucun autre correctif n'étant prévu.
+- N'exécutez le code généré que dans un exécuteur isolé. AutoGen fournit `DockerCommandLineCodeExecutor`, qui lance les commandes dans un conteneur (image par défaut `python:3-slim` ; installez `autogen-ext[docker]`). `LocalCommandLineCodeExecutor` les lance directement sur votre machine. Un conteneur
+- **AutoGen convient aux équipes qui l'utilisent déjà et ont besoin de temps pour migrer, ou qui étudient son modèle d'agents conversationnels.** Les nouveaux projets devraient d'abord comparer les deux successeurs actifs.
+- Vous démarrez un nouveau projet de production : évitez l'AutoGen archivé et utilisez le [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- Vous avez besoin de correctifs de sécurité, de support ou d'une API stable à long terme : le dépôt archivé n'en offre aucun, regardez le Microsoft Agent Framework
+- **Ne démarrez pas un nouveau projet de production sur AutoGen : le dépôt de Microsoft est archivé et ne reçoit aucun correctif de sécurité.** Voici les cas où un autre outil est préférable.
+- Cela reflète l'avis d'archivage de Microsoft et sa redirection vers le Microsoft Agent Framework, et non un jugement éditorial sur la qualité du code. Le modèle conversationnel avec exécution de code introduit par AutoGen a influencé toute la catégorie.
+- Projet actif des auteurs d'origine
+- Ces erreurs viennent de la confusion entre AutoGen et ses successeurs, ou d'un archivage du projet passé sous silence.
+- Microsoft a archivé le dépôt : ni corrections, ni correctifs de sécurité, ni nouveautés. Partez du Microsoft Agent Framework ou d'AG2 en suivant le [guide de migration](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- AutoGen est né chez Microsoft Research et a été décrit dans un article arXiv publié en août 2023, avec Qingyun Wu en première autrice et Chi Wang parmi les auteurs, aux côtés de chercheurs de Penn State University et de l'University of Washington.
+- Non. Le dépôt microsoft/autogen est archivé et n'est plus maintenu : ni corrections, ni correctifs de sécurité, ni nouveautés, ni support. Il est passé en mode maintenance en octobre 2025, puis a été marqué archivé en octobre 2026. Le successeur est le Microsoft Agent Framework.
+- AG2 est un projet distinct lancé fin 2024 par les auteurs d'origine d'AutoGen (Chi Wang et Qingyun Wu) après leur départ de Microsoft. AG2 1.0 est un framework repensé importé via `ag2`, pas une mise à niveau directe ; le code avec `import autogen` relève d'AG2 Classic. Les deux sont sous licence Ap
+- Le dépôt microsoft/autogen compte plus de ${st.fr('autogen', 'bare')} étoiles GitHub.
+- Oui. Le paquet Extensions propose un client Ollama, et le client OpenAI peut viser des serveurs locaux compatibles OpenAI. Les résultats dépendent de la capacité du modèle à gérer les appels d'outils.
+- Pas sur microsoft/autogen, qui est archivé. Choisissez le Microsoft Agent Framework pour la voie prise en charge par Microsoft, ou AG2 pour un projet open source développé indépendamment.
+- Quelle est la dernière version d'AutoGen ?
+- La dernière version étiquetée du dépôt Microsoft est python-v0.7.5 du 30 septembre 2025, et `autogen-agentchat` est en 0.7.5 sur PyPI. AG2 a sa propre numérotation : la version 1.4.1 est sortie le 6 décembre 2026.
+- Comment migrer d'AutoGen vers Microsoft Agent Framework ?
+- Suivez le guide de migration de Microsoft. `AssistantAgent` devient `Agent`, qui appelle des outils jusqu'à pouvoir répondre, et les équipes deviennent des workflows en graphe avec des constructeurs comme `SequentialBuilder` et `MagenticBuilder`. Le guide indique que les outils d'exécution de code l
+- Existe-t-il une interface prête à l'emploi pour AutoGen ?
+- Oui, AutoGen Studio (`pip install -U autogenstudio`). Sa documentation le décrit comme un prototype de recherche pour concevoir et tester des équipes d'agents, pas une application de production.
+- Dépôt source, fichiers de licence (LICENSE, LICENSE-CODE), avis d'archivage et consignes de migration.
+- Le projet AG2 : AG2 1.x, installation et lien avec AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- Guide de migration AutoGen vers Microsoft Agent Framework
+- Correspondance des fonctions avec le successeur.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic sur GitHub
+- L'API de type AutoGen, publiée sous le nom `autogen`, en mode maintenance.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Protocole Memory, ListMemory et mémoire vectorielle.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat sur PyPI
+- Versions du paquet et dates de publication.
+- AutoGenレビュー：アーカイブ化とAG2フォーク
+- AutoGenレビュー：Microsoftがアーカイブ化
+- AutoGenは、もともとMicrosoft Researchが開発したPython製のオープンソース・マルチエージェントフレームワークで、コードを書いて実行するエージェントを含む複数の対話型エージェントを連携させます。**microsoft/autogenリポジトリは現在アーカイブされており、Microsoftはバグ修正、セキュリティ修正、新機能、サポートを提供しないと明記しています。** 後継はMicrosoft Agent Frameworkで、元の作者が率いる別プロジェクトのAG2は活発に開発されています。本レビューは元のAutoGenとAG2を扱います。Microsoft Agent
+- AutoGenレビュー：Microsoftはフレームワークをアーカイブ化しました。影響、AG2やMicrosoft Agent Frameworkとの違い、RAG、Docker、費用を解説します。
+- AutoGenはMicrosoft Researchが開発した無料のオープンソース・マルチエージェントフレームワークです。Microsoftのリポジトリは現在アーカイブされ、バグ修正もセキュリティ修正もありません。Microsoftは新規ユーザーにMicrosoft Agent Framework（2026年4月に一般提供開始）を案内しており、元の作者が率いるAG2は別に開発されています。
+- いいえ。microsoft/autogenリポジトリはアーカイブされており、Microsoftはバグ修正、セキュリティ修正、新機能、サポートを提供しないと明記しています。Microsoftの後継はMicrosoft Agent Frameworkです。元の開発者は2024年末にMicrosoftを離れ、AG2として独自に開発を続けています。
+- 起源：Microsoft Research。2023年8月のarXiv論文で発表（筆頭著者はQingyun Wu氏、Chi Wang氏も著者）
+- 2025年10月からメンテナンスモード。2026年10月にアーカイブ済み（保守終了）と表示
+- AG2：元の作者による独立プロジェクト。バージョン1.0（2026年7月）は`ag2`でインポートする再設計版
+- microsoft/autogenのGitHubスターは${st.ja('autogen', 'bare')}以上
+- Microsoftリポジトリの最後のタグ付きリリース：python-v0.7.5（2025年9月30日）
+- AutoGenはMicrosoft Research発の無料オープンソースのPythonマルチエージェントフレームワークですが、現在はMicrosoftによりアーカイブされ、後継としてMicrosoft Agent Frameworkが案内され、AG2は別に開発が続いています。
+- Microsoft Researchが起源。2023年8月公開のarXiv論文で発表され、筆頭著者はQingyun Wu氏、Chi Wang氏も著者
+- microsoft/autogenはアーカイブ済み：バグ修正・セキュリティ修正・新機能・サポートはなく、Microsoftは本番利用を推奨していません
+- AG2（ag2.ai）：元の作者が2024年末に始めた別プロジェクト。AG2 1.0は`ag2`でインポートする再設計版で、従来のAPIはAG2 Classicとして継続
+- microsoft/autogenリポジトリのGitHubスターは${st.ja('autogen', 'bare')}以上
+- MicrosoftのAutoGenリポジトリはアーカイブされています。Microsoftは、本体と依存関係の脆弱性が未対応のまま残る可能性があると述べています。特に機密データを扱う場合は、利用継続の前にリスクを評価してください。
+- AutoGenはPythonコードを書いて使うフレームワークで、ダウンロードするアプリではありません。2024年以降、Microsoftのアーカイブ済みAutoGen、Microsoft Agent Framework、AG2の3つに分かれました。本レビューは元のmicrosoft/autogenを対象とし、各後継との違いを示します。
+- **AutoGenはMicrosoft Researchで生まれ、2023年8月公開のarXiv論文で発表されました（筆頭著者はQingyun Wu氏、Chi Wang氏も著者）。** ペンシルベニア州立大学とワシントン大学の研究者も参加しています。コーダー、批評役、コードを実行できるユーザープロキシなどのエージェントが、タスクが収束するまでメッセージを交換する対話型の方式を広めました。
+- 2024年9月から11月にかけて、Chi Wang氏とQingyun Wu氏はMicrosoftを離れてAG2AIを設立し、特定企業のロードマップに縛られず開発するためにコードをAG2としてフォークしました。AG2はv0.3以降Apache 2.0ライセンスです。2026年7月のバージョン1.0で、AG2は`ag2`でインポートする新しいプロトコル駆動型フレームワーク（Python 3.11以上）になりました。AutoGen型のAPIは[AG2 Classic](https://github.com/ag2ai/ag2-classic)に移り、PyPIでは`autogen`として公開され、セキ
+- Microsoftは独自のロードマップで`microsoft/autogen`を継続し、v0.4の全面刷新（Core、AgentChat、Extensions）を出荷した後、2025年10月にメンテナンスモードへ移し、その後アーカイブしました。後継はAutoGenとSemantic Kernelを統合したMicrosoft Agent Framework（MAF）で、2026年4月2日に一般提供となりました。
+- AG2を再設計。従来のAPIはAG2 Classicへ移行
+- Microsoftがmicrosoft/autogenをアーカイブ。修正提供は終了
+- AutoGen、AG2、Microsoft Agent Frameworkは、起源を共有する別々のプロジェクトです。パッケージ名に注意してください。`autogen-agentchat`はMicrosoftのAutoGen、PyPIの`autogen`はAG2 Classic、`ag2`はAG2 1.x、`pyautogen`は現在`autogen-agentchat`への中継パッケージです。インストール前にチュートリアルがどれを指すか確認してください。
+- 対応しています。AgentChatのMemoryプロトコルを使い、エージェントは関連する項目を検索してコンテキストに追加してから回答します。`ListMemory`は時系列の簡単な例で、`ChromaDBVectorMemory`（`autogen-ext[chromadb]`を導入）はベクトル類似度でテキストを保存・検索します。Redisベースのメモリもあります。文書の読み込みと分割は自分で行います。詳しくは[メモリとRAGのガイド](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memo
+- `UserProxyAgent`を使うと人がチームに参加できます。入力を求めるため、エージェントが先へ進む前に手順を承認・修正できます。終了条件とメッセージ数の上限を併用して、無限ループを防いでください。
+- ExtensionsにはOllamaクライアント（`autogen-ext[ollama]`）があり、OpenAIクライアントは互換性のあるローカルサーバーに接続できます。AutoGen Studioはエージェントチームを試作するWeb UIで、公式文書は本番向けではない研究用プロトタイプと説明しています。AgentChatはOpenTelemetryによるトレースも文書化しています。
+- APIリファレンスと対応モデルプロバイダーは[AutoGen公式ドキュメント](https://microsoft.github.io/autogen/)にあります。プロジェクトはアーカイブ済みのため、新規開発ではMicrosoft Agent Frameworkへの[移行ガイド](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)を利用してください。
+- **AutoGen本体は完全に無料で、Microsoftは有料プランやホスティング製品を提供していません**（LangChainの有料LangSmithとは異なります）。実際の費用は接続するモデルの利用料で、各プロバイダーから請求されます。エージェントチームは多くのモデル呼び出しを行うため、終了条件を設定しトークン使用量を確認してください。
+- AG2もApache 2.0ライセンスの無料オープンソースです
+- 出典：[microsoft/autogenリポジトリ](https://github.com/microsoft/autogen)と[Microsoft Agent Frameworkのドキュメント](https://learn.microsoft.com/en-us/agent-framework/)。追加するAzureサービスは別料金です。
+- **AutoGenの導入はpipコマンド1つで、アカウントもライセンスキーも不要です。** ただしアーカイブ済みのため、新規プロジェクトは[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)か[AG2](https://github.com/ag2ai/ag2)で始め、AutoGenは既存コードに限ってください。
+- APIは[公式ドキュメント](https://microsoft.github.io/autogen/)を参照し、既存プロジェクトでは`autogen-agentchat` 0.7.5に固定してください。今後の修正予定はありません。
+- 生成されたコードは隔離された実行環境でのみ実行してください。AutoGenの`DockerCommandLineCodeExecutor`はコンテナ内でコマンドを実行します（既定イメージは`python:3-slim`、`autogen-ext[docker]`を導入）。`LocalCommandLineCodeExecutor`はホストで直接実行します。コンテナはリスクを下げますがゼロにはできず、AutoGenはもうセキュリティ修正を受けません。
+- **AutoGenが向くのは、すでに利用していて移行に時間が必要なチームや、対話型エージェントの方式を研究するチームです。** 新規プロジェクトは、活発な2つの後継を先に比較してください。
+- 新しい本番プロジェクトを始める場合：アーカイブ済みのAutoGenは避け、[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)を使ってください
+- セキュリティ修正、サポート、長期的なAPI安定性が必要な場合：アーカイブ済みリポジトリにはないため、Microsoft Agent Frameworkを検討してください
+- **新しい本番プロジェクトをAutoGenで始めないでください。Microsoftのリポジトリはアーカイブ済みで、セキュリティ修正がありません。** 次の場合は別のツールが適しています。
+- これはMicrosoft自身のアーカイブ告知とMicrosoft Agent Frameworkへの誘導に基づくもので、コード品質への評価ではありません。AutoGenが広めた対話型でコードを実行する方式は、この分野全体に影響を与えました。
+- これらの誤解は、AutoGenをその後継と混同したり、アーカイブ済みであることを見落としたりすることから生じます。
+- Microsoftはリポジトリをアーカイブしました。バグ修正、セキュリティ修正、新機能はありません。[移行ガイド](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)に沿ってMicrosoft Agent FrameworkかAG2で始めてください。
+- AutoGenはMicrosoft Researchで生まれ、2023年8月公開のarXiv論文で発表されました。筆頭著者はQingyun Wu氏で、Chi Wang氏やペンシルベニア州立大学、ワシントン大学の研究者も著者に加わっています。
+- いいえ。microsoft/autogenはアーカイブされ、保守されていません。バグ修正、セキュリティ修正、新機能、サポートはありません。2025年10月にメンテナンスモードになり、2026年10月にアーカイブ済みと表示されました。後継はMicrosoft Agent Frameworkです。
+- AG2は、AutoGenの元の作者（Chi Wang氏とQingyun Wu氏）がMicrosoftを離れた後、2024年末に始めた別プロジェクトです。AG2 1.0は`ag2`でインポートする再設計版で、そのままの置き換えはできません。`import autogen`を使うコードはAG2 Classicの対象です。どちらもApache 2.0ライセンスです。
+- microsoft/autogenリポジトリのGitHubスターは${st.ja('autogen', 'bare')}以上です。
+- 使えます。ExtensionsにOllamaクライアントがあり、OpenAIクライアントはOpenAI互換のローカルサーバーに接続できます。結果は、モデルがツール呼び出しをどれだけ扱えるかに左右されます。
+- アーカイブ済みのmicrosoft/autogenでは始めないでください。Microsoftがサポートする道ならMicrosoft Agent Framework、独立して開発されるオープンソースならAG2を選びます。
+- Microsoftリポジトリの最後のタグ付きリリースは2025年9月30日のpython-v0.7.5で、PyPIの`autogen-agentchat`も0.7.5です。AG2は別のバージョン体系で、1.4.1が2026年12月6日に公開されました。
+- AutoGenからMicrosoft Agent Frameworkへどう移行しますか
+- Microsoftの移行ガイドに従います。`AssistantAgent`は`Agent`に対応し、`Agent`は回答できるまでツールを呼び続けます。チームは`SequentialBuilder`や`MagenticBuilder`などを使うグラフ型ワークフローになります。ガイドではローカルのコード実行ツールは今後のバージョンで提供予定とされているため、コードを実行するエージェントは先に確認してください。
+- はい、AutoGen Studio（`pip install -U autogenstudio`）です。公式文書では、エージェントチームを作って試す研究用プロトタイプであり、本番用アプリではないとされています。
+- ソースリポジトリ、ライセンスファイル（LICENSE、LICENSE-CODE）、アーカイブ告知と移行案内。
+- AG2プロジェクト：AG2 1.x、インストール、AG2 Classicとの関係。
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- AutoGenからMicrosoft Agent Frameworkへの移行ガイド
+- https://github.com/ag2ai/ag2-classic
+- `autogen`として公開されるAutoGen型API（メンテナンスモード）。
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memoryプロトコル、ListMemory、ベクトルメモリ。
+- https://pypi.org/project/autogen-agentchat/
+- AutoGen是一个开源的Python多智能体框架，最初由Microsoft Research开发，用于协调多个对话式智能体（包括编写并执行代码的智能体）的LLM应用。**microsoft/autogen仓库现已归档：微软明确表示不再提供错误修复、安全修复、新功能或支持。** 其继任者是Microsoft Agent Framework，而由原作者主导的独立项目AG2仍在积极开发。本评测涵盖原版AutoGen与AG2；Microsoft Agent Framework是拥有独立路线图的另一个平台。
+- AutoGen评测：微软已将该框架归档。这意味着什么，AG2与Microsoft Agent Framework有何区别，以及RAG、Docker隔离、本地模型和使用成本，并说明最新版本与迁移方法。
+- AutoGen是最初由Microsoft Research开发的免费开源多智能体框架。微软的仓库现已归档，不再获得错误修复和安全修复。微软建议新用户使用Microsoft Agent Framework（2026年4月正式发布），而由原作者主导的AG2则独立发展。
+- 不再维护。microsoft/autogen仓库已归档，微软明确表示不再提供错误修复、安全修复、新功能或支持。微软的替代方案是Microsoft Agent Framework。原作者于2024年底离开微软，通过AG2独立继续开发。
+- 起源：Microsoft Research，2023年8月发表于arXiv论文，第一作者为Qingyun Wu，作者中包括Chi Wang
+- 2025年10月起进入维护模式；2026年10月被标记为已归档、不再维护
+- AG2：原作者的独立项目；1.0版（2026年7月）是重新设计的框架，以`ag2`导入
+- microsoft/autogen的GitHub星标超过${st.zh('autogen', 'bare')}
+- 微软仓库最后一个带标签的版本：python-v0.7.5（2025年9月30日）
+- AutoGen是源自Microsoft Research的免费开源Python多智能体框架，现已被微软归档，微软建议改用Microsoft Agent Framework，AG2则独立继续发展。
+- 起源于Microsoft Research；见2023年8月发布的arXiv论文，第一作者为Qingyun Wu，作者中包括Chi Wang
+- microsoft/autogen仓库已归档：没有错误修复、安全修复、新功能或支持，微软不建议用于生产环境
+- AG2（ag2.ai）：原作者于2024年底启动的独立项目；AG2 1.0是以`ag2`导入的全新设计，经典API以AG2 Classic形式延续
+- microsoft/autogen仓库的GitHub星标超过${st.zh('autogen', 'bare')}
+- 微软的AutoGen仓库已归档。微软指出，项目及其依赖中的漏洞可能无人处理。继续使用前请评估这一风险，尤其是在处理敏感数据时。
+- AutoGen是需要编写Python代码的框架，而不是可下载的应用。2024年以来它分成了三条线：微软已归档的AutoGen、Microsoft Agent Framework和AG2项目。本评测聚焦原版microsoft/autogen，并说明各继任者的区别。
+- **AutoGen起源于Microsoft Research，见2023年8月发布的arXiv论文，第一作者为Qingyun Wu，作者中包括Chi Wang。** 宾夕法尼亚州立大学和华盛顿大学的研究者也参与其中。它推广了以对话驱动的模式：编码者、评审者、可执行代码的用户代理等智能体相互发送消息，直到任务收敛。
+- 2024年9月至11月，Chi Wang和Qingyun Wu离开微软并创立AG2AI，将代码分支为AG2项目，以便在单一公司路线图之外开发。AG2自v0.3起采用Apache 2.0许可证。2026年7月发布1.0版后，AG2成为以`ag2`导入的全新协议驱动框架（需Python 3.11及以上）；AutoGen风格的API移至[AG2 Classic](https://github.com/ag2ai/ag2-classic)，在PyPI上以`autogen`发布，仅获得安全修复和严重错误修复。
+- 微软按自己的路线图继续维护`microsoft/autogen`，发布了v0.4架构重写（Core、AgentChat和Extensions层），2025年10月将项目转入维护模式，之后归档。继任者是融合AutoGen与Semantic Kernel的Microsoft Agent Framework（MAF），于2026年4月2日正式发布。
+- AG2重新设计；经典API迁至AG2 Classic
+- 微软归档microsoft/autogen：不再提供任何修复
+- AutoGen、AG2和Microsoft Agent Framework是同源但彼此独立的三个项目。包名很关键：`autogen-agentchat`是微软的AutoGen，PyPI上的`autogen`是AG2 Classic，`ag2`是AG2 1.x，`pyautogen`现在是指向`autogen-agentchat`的代理包。安装前请确认教程指的是哪一个。
+- 支持。通过AgentChat的Memory协议，智能体先检索相关内容并加入上下文再作答。`ListMemory`是按时间顺序的简单示例，`ChromaDBVectorMemory`（需安装`autogen-ext[chromadb]`）按向量相似度存储和检索文本，另有基于Redis的记忆组件。文档加载与切分需自行处理。参见[记忆与RAG指南](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html)。
+- `UserProxyAgent`让人加入团队：它会请求输入，使你能在智能体继续之前批准或纠正某一步。请配合终止条件和消息数量上限，避免对话无限循环。
+- Extensions包内含Ollama客户端（`autogen-ext[ollama]`），OpenAI客户端也可指向兼容的本地服务器。AutoGen Studio是用于原型搭建智能体团队的网页界面，其文档称它是研究原型，不适合生产环境。AgentChat还提供基于OpenTelemetry的追踪说明。
+- 完整的API参考和支持的模型提供商见[AutoGen官方文档](https://microsoft.github.io/autogen/)。由于项目已归档，新工作请使用迁移到Microsoft Agent Framework的[迁移指南](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)。
+- **AutoGen本身完全免费：微软没有为它提供付费版本或托管产品**，这与LangChain的付费LangSmith不同。实际成本来自所接入的模型，由提供商计费。智能体团队会发出大量模型调用，请设置终止条件并关注token用量。
+- 来源：[microsoft/autogen仓库](https://github.com/microsoft/autogen)和[Microsoft Agent Framework文档](https://learn.microsoft.com/en-us/agent-framework/)。另行接入的Azure服务单独计费。
+- **安装AutoGen只需一条pip命令，无需账户或许可证密钥。** 由于项目已归档，新项目请改用[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)或[AG2](https://github.com/ag2ai/ag2)，AutoGen仅用于现有代码。
+- API参考见[官方文档](https://microsoft.github.io/autogen/)；现有项目请固定`autogen-agentchat` 0.7.5，因为不会再有修复。
+- 请仅在隔离的执行器中运行生成的代码。AutoGen提供`DockerCommandLineCodeExecutor`，在容器内执行命令（默认镜像`python:3-slim`，需安装`autogen-ext[docker]`）。`LocalCommandLineCodeExecutor`则直接在本机执行。容器能降低风险但不能消除，而且AutoGen不再获得安全修复。
+- **AutoGen适合已在使用并需要时间迁移的团队，或研究其对话式智能体模式的团队。** 新项目应先比较两个活跃的继任者。
+- 你要启动新的生产项目：避开已归档的AutoGen，改用[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- 你需要安全修复、支持或长期稳定的API：归档仓库都不提供，请考虑Microsoft Agent Framework
+- **不要用AutoGen启动新的生产项目：微软仓库已归档，不再有安全修复。** 以下情况应选择其他工具。
+- 这依据的是微软自己的归档公告及其向Microsoft Agent Framework的引导，并非对代码质量的编辑评价。AutoGen开创的对话驱动、可执行代码的模式影响了整个类别。
+- 这些误区通常来自将 AutoGen 与其继任项目混为一谈，或完全忽略项目已归档。
+- 微软已归档该仓库：没有错误修复、安全修复或新功能。请参照[迁移指南](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)，改用Microsoft Agent Framework或AG2。
+- AutoGen起源于Microsoft Research，见2023年8月发布的arXiv论文，第一作者为Qingyun Wu，作者还包括Chi Wang以及宾夕法尼亚州立大学和华盛顿大学的研究者。
+- 不再维护。微软的microsoft/autogen仓库已归档：没有错误修复、安全修复、新功能或支持。它于2025年10月进入维护模式，2026年10月被标记为已归档。继任者是Microsoft Agent Framework。
+- AG2是AutoGen原作者（Chi Wang和Qingyun Wu）离开微软后于2024年底启动的独立项目。AG2 1.0是以`ag2`导入的重新设计版本，不能直接替换升级；使用`import autogen`的代码属于AG2 Classic。两者均采用Apache 2.0许可证。
+- microsoft/autogen仓库的GitHub星标超过${st.zh('autogen', 'bare')}。
+- 可以。Extensions包提供Ollama客户端，OpenAI客户端也可指向兼容OpenAI的本地服务器。效果取决于模型处理工具调用的能力。
+- 不要在已归档的microsoft/autogen上启动。需要微软支持的路线选Microsoft Agent Framework，想用独立开发的开源项目选AG2。
+- 微软仓库最后一个带标签的版本是2025年9月30日的python-v0.7.5，PyPI上的`autogen-agentchat`也是0.7.5。AG2单独编号：1.4.1版于2026年12月6日发布。
+- 如何从AutoGen迁移到Microsoft Agent Framework
+- 按微软的迁移指南操作。`AssistantAgent`对应`Agent`，后者会持续调用工具直到能够回答；团队对应基于图的工作流，使用`SequentialBuilder`、`MagenticBuilder`等构建器。指南指出本地代码执行工具计划在后续版本提供，如果你的智能体要运行代码，请先确认这一点。
+- 有，即AutoGen Studio（`pip install -U autogenstudio`）。其文档称它是用于搭建和测试智能体团队的研究原型，而非生产应用。
+- 源代码仓库、许可证文件（LICENSE、LICENSE-CODE）、归档公告和迁移说明。
+- AG2项目：AG2 1.x、安装方法以及与AG2 Classic的关系。
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- AutoGen到Microsoft Agent Framework迁移指南
+- https://github.com/ag2ai/ag2-classic
+- GitHub上的ag2ai/ag2-classic
+- 以`autogen`发布的AutoGen风格API，处于维护模式。
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memory协议、ListMemory和向量记忆。
+- https://pypi.org/project/autogen-agentchat/
+- Reseña de AutoGen: archivado y el fork AG2
+- AutoGen: archivado por Microsoft y AG2
+- AutoGen es un framework multiagente de código abierto en Python, creado originalmente por Microsoft Research para aplicaciones LLM que coordinan varios agentes conversacionales, incluidos agentes que escriben y ejecutan código. **El repositorio microsoft/autogen está archivado: Microsoft indica que 
+- Reseña de AutoGen: Microsoft ha archivado el framework. Qué implica, diferencias con AG2 y Microsoft Agent Framework, además de RAG, Docker y coste.
+- AutoGen es un framework multiagente gratuito y de código abierto creado originalmente por Microsoft Research. El repositorio de Microsoft está archivado y ya no recibe correcciones de errores ni de seguridad. Microsoft dirige a los usuarios nuevos a Microsoft Agent Framework (disponible desde abril 
+- No. El repositorio microsoft/autogen está archivado y Microsoft indica que no ofrece correcciones, parches de seguridad, funciones nuevas ni soporte. El reemplazo de Microsoft es Microsoft Agent Framework. Los creadores originales dejaron Microsoft a finales de 2024 y siguen de forma independiente c
+- Origen: Microsoft Research, descrito en un artículo de arXiv (agosto de 2023) con Qingyun Wu como primera autora y Chi Wang entre los autores
+- En modo de mantenimiento desde octubre de 2025; marcado como archivado y sin mantenimiento en octubre de 2026
+- AG2: proyecto independiente de los autores originales; la versión 1.0 (julio de 2026) es un framework rediseñado que se importa como `ag2`
+- Más de ${st.es('autogen', 'bare')} estrellas en GitHub para microsoft/autogen
+- Última versión etiquetada del repositorio de Microsoft: python-v0.7.5 (30 de septiembre de 2025)
+- AutoGen es un framework Python gratuito y de código abierto para aplicaciones LLM multiagente, surgido en Microsoft Research y ahora archivado por Microsoft, que remite a Microsoft Agent Framework, mientras AG2 sigue por separado.
+- Nació en Microsoft Research; descrito en un artículo de arXiv publicado en agosto de 2023, con Qingyun Wu como primera autora y Chi Wang entre los autores
+- El repositorio microsoft/autogen está archivado: sin correcciones, parches de seguridad, funciones nuevas ni soporte, y Microsoft desaconseja usarlo en producción
+- AG2 (ag2.ai): proyecto aparte iniciado a finales de 2024 por los autores originales; AG2 1.0 es un rediseño que se importa como `ag2`, y la API clásica continúa como AG2 Classic
+- Más de ${st.es('autogen', 'bare')} estrellas en GitHub en el repositorio microsoft/autogen
+- El repositorio de AutoGen de Microsoft está archivado. Microsoft advierte que las vulnerabilidades del proyecto y de sus dependencias pueden quedar sin corregir: valora ese riesgo antes de seguir usándolo, sobre todo con datos sensibles.
+- AutoGen es un framework sobre el que escribes Python, no una app descargable. Desde 2024 se ha dividido en tres proyectos: el AutoGen archivado de Microsoft, Microsoft Agent Framework y AG2. Esta reseña se centra en el proyecto original microsoft/autogen e indica en qué difiere cada sucesor.
+- **AutoGen nació en Microsoft Research y se describió en un artículo de arXiv publicado en agosto de 2023, con Qingyun Wu como primera autora y Chi Wang entre los autores.** También participaron investigadores de Penn State University y la University of Washington. Introdujo un patrón conversacional:
+- Entre septiembre y noviembre de 2024, Chi Wang y Qingyun Wu dejaron Microsoft y fundaron AG2AI, bifurcando el código en el proyecto AG2 para desarrollarlo fuera de la hoja de ruta de una sola empresa. AG2 usa la licencia Apache 2.0 desde la v0.3. Con la versión 1.0 en julio de 2026, AG2 pasó a ser u
+- Microsoft continuó el repositorio `microsoft/autogen` con su propia hoja de ruta, publicó la reescritura v0.4 (capas Core, AgentChat y Extensions), lo pasó a modo de mantenimiento en octubre de 2025 y finalmente lo archivó. Su sucesor es Microsoft Agent Framework (MAF), que une AutoGen y Semantic Ke
+- AG2 se rediseña; la API clásica pasa a AG2 Classic
+- Microsoft archiva microsoft/autogen: sin más correcciones
+- AutoGen, AG2 y Microsoft Agent Framework son tres proyectos distintos con un origen común. Los nombres de paquete importan: `autogen-agentchat` es el AutoGen de Microsoft, `autogen` en PyPI es AG2 Classic, `ag2` es AG2 1.x y `pyautogen` es ahora un paquete puente hacia `autogen-agentchat`. Comprueba
+- Sí, mediante el protocolo Memory de AgentChat: el agente recupera entradas relevantes y las añade a su contexto antes de responder. `ListMemory` es el ejemplo cronológico sencillo y `ChromaDBVectorMemory` (instala `autogen-ext[chromadb]`) guarda y busca texto por similitud vectorial; también incluye
+- Un `UserProxyAgent` incorpora a una persona al equipo: pide una entrada para que apruebes o corrijas un paso antes de que los agentes sigan. Combínalo con una condición de parada y un límite de mensajes para evitar bucles sin fin.
+- Modelos locales, Studio y trazas
+- El paquete Extensions incluye un cliente de Ollama (`autogen-ext[ollama]`) y el cliente de OpenAI puede apuntar a servidores locales compatibles. AutoGen Studio es una interfaz web para prototipar equipos de agentes; su documentación lo define como un prototipo de investigación, no apto para producc
+- La [documentación oficial de AutoGen](https://microsoft.github.io/autogen/) recoge la referencia de la API y los proveedores de modelos compatibles. Como el proyecto está archivado, para trabajo nuevo usa la [guía de migración](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-a
+- **AutoGen es totalmente gratuito: Microsoft no ofrece ningún plan de pago ni producto alojado para él**, a diferencia de LangSmith de LangChain. El coste real es el del modelo que conectes, facturado por tu proveedor. Los equipos de agentes hacen muchas llamadas: define condiciones de parada y vigil
+- AG2 también es gratuito y de código abierto bajo la licencia Apache 2.0
+- Proyecto aparte de los autores originales
+- Fuente: el [repositorio microsoft/autogen](https://github.com/microsoft/autogen) y la [documentación de Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). Los servicios de Azure que añadas se facturan aparte.
+- **Instalar AutoGen requiere un solo comando pip, sin cuenta ni clave de licencia.** Como el proyecto está archivado, empieza un proyecto nuevo con [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) o [AG2](https://github.com/ag2ai/ag2) y usa AutoGen solo para código exis
+- Lee la [documentación oficial](https://microsoft.github.io/autogen/) de la API y fija `autogen-agentchat` 0.7.5 en proyectos existentes, ya que no se prevén más correcciones.
+- Ejecuta el código generado solo en un ejecutor aislado. AutoGen incluye `DockerCommandLineCodeExecutor`, que ejecuta los comandos dentro de un contenedor (imagen por defecto `python:3-slim`; instala `autogen-ext[docker]`). `LocalCommandLineCodeExecutor` los ejecuta directamente en tu equipo. Un cont
+- **AutoGen encaja en equipos que ya lo usan y necesitan tiempo para migrar, o que estudian su patrón conversacional de agentes.** Los proyectos nuevos deberían comparar primero los dos sucesores activos.
+- Vas a iniciar un proyecto nuevo en producción: evita el AutoGen archivado y usa [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- Necesitas parches de seguridad, soporte o estabilidad de API a largo plazo: el repositorio archivado no ofrece nada de eso, mira Microsoft Agent Framework
+- **No inicies un proyecto nuevo en producción sobre AutoGen: el repositorio de Microsoft está archivado y no recibe parches de seguridad.** En estas situaciones conviene otra herramienta.
+- Esto refleja el aviso de archivo de la propia Microsoft y su redirección a Microsoft Agent Framework, no un juicio editorial sobre la calidad del código. El patrón conversacional con ejecución de código de AutoGen influyó en toda la categoría.
+- Proyecto activo de los autores originales
+- Estos errores surgen de confundir AutoGen con sus sucesores, o de pasar por alto que el proyecto está archivado.
+- Microsoft archivó el repositorio: sin correcciones, parches de seguridad ni funciones nuevas. Empieza con Microsoft Agent Framework o AG2 siguiendo la [guía de migración](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- AutoGen nació en Microsoft Research y se describió en un artículo de arXiv publicado en agosto de 2023, con Qingyun Wu como primera autora y Chi Wang entre los autores, junto a investigadores de Penn State University y la University of Washington.
+- No. El repositorio microsoft/autogen está archivado y ya no se mantiene: sin correcciones, parches de seguridad, funciones nuevas ni soporte. Entró en modo de mantenimiento en octubre de 2025 y se marcó como archivado en octubre de 2026. El sucesor es Microsoft Agent Framework.
+- AG2 es un proyecto aparte iniciado a finales de 2024 por los autores originales de AutoGen (Chi Wang y Qingyun Wu) tras dejar Microsoft. AG2 1.0 es un framework rediseñado que se importa como `ag2`, no una actualización directa; el código con `import autogen` pertenece a AG2 Classic. Ambos usan la l
+- El repositorio microsoft/autogen tiene más de ${st.es('autogen', 'bare')} estrellas en GitHub.
+- Sí. El paquete Extensions tiene un cliente de Ollama y el cliente de OpenAI puede apuntar a servidores locales compatibles con OpenAI. Los resultados dependen de cómo gestione tu modelo las llamadas a herramientas.
+- No sobre microsoft/autogen, que está archivado. Elige Microsoft Agent Framework para la vía con soporte de Microsoft, o AG2 para un proyecto de código abierto independiente.
+- ¿Cuál es la última versión de AutoGen?
+- La última versión etiquetada del repositorio de Microsoft es python-v0.7.5, del 30 de septiembre de 2025, y `autogen-agentchat` está en 0.7.5 en PyPI. AG2 se versiona aparte: la 1.4.1 salió el 6 de diciembre de 2026.
+- ¿Cómo migrar de AutoGen a Microsoft Agent Framework?
+- Sigue la guía de migración de Microsoft. `AssistantAgent` pasa a ser `Agent`, que sigue llamando herramientas hasta poder responder, y los equipos pasan a flujos en grafo con constructores como `SequentialBuilder` y `MagenticBuilder`. La guía indica que las herramientas de ejecución local de código 
+- ¿Hay una interfaz ya hecha para AutoGen?
+- Sí, AutoGen Studio (`pip install -U autogenstudio`). Su documentación lo describe como un prototipo de investigación para crear y probar equipos de agentes, no una aplicación de producción.
+- Repositorio fuente, archivos de licencia (LICENSE, LICENSE-CODE), aviso de archivo y guía de migración.
+- El proyecto AG2: AG2 1.x, instalación y relación con AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- Guía de migración de AutoGen a Microsoft Agent Framework
+- Correspondencia de funciones con el sucesor.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic en GitHub
+- La API estilo AutoGen, publicada como `autogen`, en modo de mantenimiento.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Protocolo Memory, ListMemory y memoria vectorial.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat en PyPI
+- Versiones del paquete y fechas de publicación.
+- Análise do AutoGen: arquivado e o fork AG2
+- AutoGen: arquivado pela Microsoft e AG2
+- O AutoGen é um framework multiagente de código aberto em Python, criado originalmente pela Microsoft Research para aplicações LLM que coordenam vários agentes conversacionais, inclusive agentes que escrevem e executam código. **O repositório microsoft/autogen está arquivado: a Microsoft informa que 
+- Análise do AutoGen: a Microsoft arquivou o framework. O que isso significa, diferenças para AG2 e Microsoft Agent Framework, além de RAG e custos.
+- O AutoGen é um framework multiagente gratuito e de código aberto criado originalmente pela Microsoft Research. O repositório da Microsoft está arquivado e não recebe mais correções de bugs nem de segurança. A Microsoft direciona novos usuários ao Microsoft Agent Framework (disponível desde abril de 
+- Não. O repositório microsoft/autogen está arquivado e a Microsoft informa que não fornece correções de bugs ou de segurança, novos recursos nem suporte. O substituto da Microsoft é o Microsoft Agent Framework. Os criadores originais deixaram a Microsoft no fim de 2024 e continuam de forma independen
+- Origem: Microsoft Research, descrito em um artigo no arXiv (agosto de 2023) com Qingyun Wu como primeira autora e Chi Wang entre os autores
+- Em modo de manutenção desde outubro de 2025; marcado como arquivado e sem manutenção em outubro de 2026
+- AG2: projeto independente dos autores originais; a versão 1.0 (julho de 2026) é um framework redesenhado importado como `ag2`
+- Mais de ${st.pt('autogen', 'bare')} estrelas no GitHub para microsoft/autogen
+- Última versão marcada no repositório da Microsoft: python-v0.7.5 (30 de setembro de 2025)
+- O AutoGen é um framework Python gratuito e de código aberto para aplicações LLM multiagente, nascido na Microsoft Research e agora arquivado pela Microsoft, que indica o Microsoft Agent Framework, enquanto o AG2 segue separadamente.
+- Surgiu na Microsoft Research; descrito em um artigo no arXiv publicado em agosto de 2023, com Qingyun Wu como primeira autora e Chi Wang entre os autores
+- O repositório microsoft/autogen está arquivado: sem correções, atualizações de segurança, novos recursos ou suporte, e a Microsoft desaconselha o uso em produção
+- AG2 (ag2.ai): projeto separado iniciado no fim de 2024 pelos autores originais; o AG2 1.0 é um redesenho importado como `ag2`, e a API clássica continua como AG2 Classic
+- Mais de ${st.pt('autogen', 'bare')} estrelas no GitHub no repositório microsoft/autogen
+- O repositório do AutoGen da Microsoft está arquivado. A Microsoft avisa que vulnerabilidades no projeto e nas dependências podem ficar sem correção: avalie esse risco antes de continuar usando, especialmente com dados sensíveis.
+- O AutoGen é um framework contra o qual você escreve Python, não um app para baixar. Desde 2024 ele se dividiu em três projetos: o AutoGen arquivado da Microsoft, o Microsoft Agent Framework e o AG2. Esta análise se concentra no projeto original microsoft/autogen e aponta onde cada sucessor difere.
+- **O AutoGen surgiu na Microsoft Research e foi descrito em um artigo no arXiv publicado em agosto de 2023, com Qingyun Wu como primeira autora e Chi Wang entre os autores.** Pesquisadores da Penn State University e da University of Washington também participaram. Ele introduziu um padrão conversacio
+- Entre setembro e novembro de 2024, Chi Wang e Qingyun Wu deixaram a Microsoft e fundaram a AG2AI, criando um fork chamado AG2 para desenvolvê-lo fora do roadmap de uma única empresa. O AG2 usa a licença Apache 2.0 a partir da v0.3. Com a versão 1.0 em julho de 2026, o AG2 virou um novo framework ori
+- A Microsoft continuou o repositório `microsoft/autogen` com roadmap próprio, lançou a reescrita v0.4 (camadas Core, AgentChat e Extensions), colocou o projeto em modo de manutenção em outubro de 2025 e depois o arquivou. O sucessor é o Microsoft Agent Framework (MAF), que une AutoGen e Semantic Kern
+- O AG2 é redesenhado; a API clássica vai para o AG2 Classic
+- A Microsoft arquiva microsoft/autogen: sem mais correções
+- AutoGen, AG2 e Microsoft Agent Framework são três projetos distintos com origem comum. Os nomes dos pacotes importam: `autogen-agentchat` é o AutoGen da Microsoft, `autogen` no PyPI é o AG2 Classic, `ag2` é o AG2 1.x e `pyautogen` agora é um pacote intermediário para `autogen-agentchat`. Confira a q
+- Sim, pelo protocolo Memory do AgentChat: o agente recupera entradas relevantes e as adiciona ao contexto antes de responder. `ListMemory` é o exemplo cronológico simples, e `ChromaDBVectorMemory` (instale `autogen-ext[chromadb]`) armazena e busca texto por similaridade vetorial; há também uma memóri
+- Um `UserProxyAgent` coloca uma pessoa na equipe: ele pede entrada para que você aprove ou corrija um passo antes de os agentes continuarem. Combine-o com uma condição de parada e um limite de mensagens para evitar loops sem fim.
+- Modelos locais, Studio e rastreamento
+- O pacote Extensions inclui um cliente Ollama (`autogen-ext[ollama]`), e o cliente OpenAI pode apontar para servidores locais compatíveis. O AutoGen Studio é uma interface web para prototipar equipes de agentes; a documentação o descreve como protótipo de pesquisa, não indicado para produção. O Agent
+- A [documentação oficial do AutoGen](https://microsoft.github.io/autogen/) traz a referência da API e os provedores de modelos suportados. Como o projeto está arquivado, para trabalhos novos use o [guia de migração](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/) para
+- **O AutoGen é totalmente gratuito: a Microsoft não oferece plano pago nem produto hospedado para ele**, ao contrário do LangSmith da LangChain. O custo real é o do modelo que você conecta, cobrado pelo provedor. Equipes de agentes fazem muitas chamadas: defina condições de parada e acompanhe o consu
+- O AG2 também é gratuito e de código aberto sob a licença Apache 2.0
+- Projeto separado dos autores originais
+- Fonte: o [repositório microsoft/autogen](https://github.com/microsoft/autogen) e a [documentação do Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). Serviços Azure adicionados são cobrados à parte.
+- **Instalar o AutoGen exige um único comando pip, sem conta nem chave de licença.** Como o projeto está arquivado, comece projetos novos com o [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) ou o [AG2](https://github.com/ag2ai/ag2) e use o AutoGen apenas para código ex
+- Consulte a [documentação oficial](https://microsoft.github.io/autogen/) da API e fixe `autogen-agentchat` 0.7.5 em projetos existentes, já que não há novas correções previstas.
+- Execute código gerado apenas em um executor isolado. O AutoGen inclui o `DockerCommandLineCodeExecutor`, que roda os comandos dentro de um contêiner (imagem padrão `python:3-slim`; instale `autogen-ext[docker]`). O `LocalCommandLineCodeExecutor` os roda direto na sua máquina. Um contêiner reduz o ri
+- **O AutoGen serve a equipes que já o usam e precisam de tempo para migrar, ou que estudam seu padrão conversacional de agentes.** Projetos novos devem comparar primeiro os dois sucessores ativos.
+- Você vai iniciar um projeto novo em produção: evite o AutoGen arquivado e use o [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- Você precisa de correções de segurança, suporte ou estabilidade de API no longo prazo: o repositório arquivado não oferece isso, veja o Microsoft Agent Framework
+- **Não comece um projeto novo em produção sobre o AutoGen: o repositório da Microsoft está arquivado e não recebe correções de segurança.** Nestas situações outra ferramenta é a melhor escolha.
+- Isso reflete o aviso de arquivamento da própria Microsoft e o redirecionamento para o Microsoft Agent Framework, não um julgamento editorial sobre a qualidade do código. O padrão conversacional com execução de código do AutoGen influenciou toda a categoria.
+- Projeto ativo dos autores originais
+- Esses erros vêm de confundir o AutoGen com seus sucessores, ou de ignorar que o projeto está arquivado.
+- A Microsoft arquivou o repositório: sem correções de bugs ou segurança nem novos recursos. Comece com o Microsoft Agent Framework ou o AG2, seguindo o [guia de migração](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- O AutoGen surgiu na Microsoft Research e foi descrito em um artigo no arXiv publicado em agosto de 2023, com Qingyun Wu como primeira autora e Chi Wang entre os autores, ao lado de pesquisadores da Penn State University e da University of Washington.
+- Não. O repositório microsoft/autogen está arquivado e não é mais mantido: sem correções de bugs ou segurança, novos recursos ou suporte. Entrou em modo de manutenção em outubro de 2025 e foi marcado como arquivado em outubro de 2026. O sucessor é o Microsoft Agent Framework.
+- O AG2 é um projeto separado iniciado no fim de 2024 pelos autores originais do AutoGen (Chi Wang e Qingyun Wu) depois de deixarem a Microsoft. O AG2 1.0 é um framework redesenhado importado como `ag2`, não uma atualização direta; código com `import autogen` pertence ao AG2 Classic. Ambos usam a lice
+- O repositório microsoft/autogen tem mais de ${st.pt('autogen', 'bare')} estrelas no GitHub.
+- Sim. O pacote Extensions tem um cliente Ollama, e o cliente OpenAI pode apontar para servidores locais compatíveis com a OpenAI. Os resultados dependem de como o seu modelo lida com chamadas de ferramentas.
+- Não sobre microsoft/autogen, que está arquivado. Escolha o Microsoft Agent Framework para o caminho com suporte da Microsoft, ou o AG2 para um projeto de código aberto independente.
+- Qual é a versão mais recente do AutoGen?
+- A última versão marcada no repositório da Microsoft é a python-v0.7.5, de 30 de setembro de 2025, e o `autogen-agentchat` está na 0.7.5 no PyPI. O AG2 tem versionamento próprio: a 1.4.1 saiu em 6 de dezembro de 2026.
+- Como migrar do AutoGen para o Microsoft Agent Framework?
+- Siga o guia de migração da Microsoft. `AssistantAgent` corresponde a `Agent`, que continua chamando ferramentas até poder responder, e as equipes viram workflows em grafo com construtores como `SequentialBuilder` e `MagenticBuilder`. O guia informa que ferramentas de execução local de código estão p
+- Existe uma interface pronta para o AutoGen?
+- Sim, o AutoGen Studio (`pip install -U autogenstudio`). A documentação o descreve como protótipo de pesquisa para montar e testar equipes de agentes, não uma aplicação de produção.
+- Repositório-fonte, arquivos de licença (LICENSE, LICENSE-CODE), aviso de arquivamento e orientações de migração.
+- O projeto AG2: AG2 1.x, instalação e relação com o AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- Guia de migração do AutoGen para o Microsoft Agent Framework
+- Correspondência de recursos com o sucessor.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic no GitHub
+- A API no estilo AutoGen, publicada como `autogen`, em modo de manutenção.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Protocolo Memory, ListMemory e memória vetorial.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat no PyPI
+- Versões do pacote e datas de lançamento.
+- مراجعة AutoGen: الأرشفة ومشروع AG2
+- مراجعة AutoGen: أرشفته Microsoft وAG2
+- AutoGen إطار عمل مفتوح المصدر متعدد العملاء بلغة Python، طوّرته Microsoft Research في الأصل لتطبيقات LLM التي تنسّق عدة عملاء محادثة، ومنهم عملاء يكتبون الكود وينفّذونه. **مستودع microsoft/autogen مؤرشف الآن: تذكر Microsoft أنها لا تقدّم إصلاحات أخطاء ولا إصلاحات أمنية ولا ميزات جديدة ولا دعمًا.** خ
+- مراجعة AutoGen: أرشفت Microsoft الإطار. ماذا يعني ذلك، وما الفرق مع AG2 وMicrosoft Agent Framework، إضافة إلى RAG وDocker والتكلفة.
+- AutoGen إطار مجاني ومفتوح المصدر متعدد العملاء أنشأته Microsoft Research. مستودع Microsoft مؤرشف الآن ولا يتلقى إصلاحات أخطاء أو إصلاحات أمنية. توجّه Microsoft المستخدمين الجدد إلى Microsoft Agent Framework (متاح عمومًا منذ أبريل 2026)، بينما يتطور AG2 بقيادة المؤلفين الأصليين بشكل منفصل.
+- لا. مستودع microsoft/autogen مؤرشف، وتذكر Microsoft أنها لا تقدّم إصلاحات أخطاء أو أمنية ولا ميزات جديدة ولا دعمًا. البديل من Microsoft هو Microsoft Agent Framework. غادر المطوّرون الأصليون Microsoft أواخر 2024 ويواصلون العمل باستقلال في AG2.
+- المنشأ: Microsoft Research، ووُصف في ورقة على arXiv (أغسطس 2023) كانت Qingyun Wu مؤلفتها الأولى وChi Wang ضمن المؤلفين
+- وضع الصيانة منذ أكتوبر 2025؛ ووُسم بأنه مؤرشف وغير مُصان في أكتوبر 2026
+- AG2: مشروع مستقل للمؤلفين الأصليين؛ الإصدار 1.0 (يوليو 2026) إطار أُعيد تصميمه ويُستورد باسم `ag2`
+- أكثر من ${st.ar('autogen', 'bare')} نجمة على GitHub لمستودع microsoft/autogen
+- آخر إصدار موسوم في مستودع Microsoft: ‏python-v0.7.5 (30 سبتمبر 2025)
+- AutoGen إطار Python مجاني ومفتوح المصدر لتطبيقات LLM متعددة العملاء من Microsoft Research، أرشفته Microsoft وتوجّه المستخدمين إلى Microsoft Agent Framework، بينما يستمر AG2 بشكل منفصل.
+- نشأ في Microsoft Research؛ ووُصف في ورقة على arXiv نُشرت في أغسطس 2023، وكانت Qingyun Wu مؤلفتها الأولى وChi Wang ضمن المؤلفين
+- مستودع microsoft/autogen مؤرشف: لا إصلاحات أخطاء أو أمنية ولا ميزات جديدة ولا دعم، وتنصح Microsoft بعدم استخدامه في الإنتاج
+- AG2 (ag2.ai): مشروع منفصل بدأه المؤلفون الأصليون أواخر 2024؛ AG2 1.0 تصميم جديد يُستورد باسم `ag2`، وتستمر الواجهة الكلاسيكية باسم AG2 Classic
+- أكثر من ${st.ar('autogen', 'bare')} نجمة على GitHub لمستودع microsoft/autogen
+- مستودع AutoGen لدى Microsoft مؤرشف. تذكر Microsoft أن الثغرات فيه وفي اعتمادياته قد تبقى دون معالجة، فقيّم هذا الخطر قبل الاستمرار في استخدامه، خصوصًا مع البيانات الحساسة.
+- AutoGen إطار تكتب عليه كود Python، وليس تطبيقًا يُنزَّل. منذ 2024 انقسم إلى ثلاثة مشاريع: AutoGen المؤرشف لدى Microsoft، وMicrosoft Agent Framework، ومشروع AG2. تقتصر هذه المراجعة على المشروع الأصلي microsoft/autogen وتوضّح أين يختلف كل خليفة.
+- **نشأ AutoGen في Microsoft Research ووُصف في ورقة على arXiv نُشرت في أغسطس 2023، وكانت Qingyun Wu مؤلفتها الأولى وChi Wang ضمن المؤلفين.** وشارك فيها باحثون من Penn State University وUniversity of Washington. قدّم نمطًا قائمًا على المحادثة: يتبادل العملاء (مبرمج وناقد ووكيل مستخدم قادر على تنفيذ الك
+- بين سبتمبر ونوفمبر 2024 غادر Chi Wang وQingyun Wu شركة Microsoft وأسّسا AG2AI، ففرّعا الكود إلى مشروع AG2 لتطويره خارج خارطة طريق شركة واحدة. يستخدم AG2 ترخيص Apache 2.0 منذ الإصدار v0.3. ومع الإصدار 1.0 في يوليو 2026 أصبح AG2 إطارًا جديدًا قائمًا على البروتوكولات يُستورد باسم `ag2` (يتطلب Python 3.
+- واصلت Microsoft مستودع `microsoft/autogen` وفق خارطة طريقها، وأصدرت إعادة الكتابة v0.4 (طبقات Core وAgentChat وExtensions)، ثم نقلت المشروع إلى وضع الصيانة في أكتوبر 2025 وأرشفته لاحقًا. خليفته هو Microsoft Agent Framework (MAF) الذي يدمج AutoGen وSemantic Kernel، وأصبح متاحًا عمومًا في 2 أبريل 2026
+- أُعيد تصميم AG2 وانتقلت الواجهة الكلاسيكية إلى AG2 Classic
+- أرشفت Microsoft مستودع microsoft/autogen: لا إصلاحات بعد الآن
+- AutoGen وAG2 وMicrosoft Agent Framework ثلاثة مشاريع مستقلة ذات أصل مشترك. أسماء الحزم مهمة: `autogen-agentchat` هو AutoGen من Microsoft، و`autogen` على PyPI هو AG2 Classic، و`ag2` هو AG2 1.x، أما `pyautogen` فصار حزمة وسيطة إلى `autogen-agentchat`. تحقق من المقصود في أي دليل قبل التثبيت.
+- هل يدعم AutoGen تقنية RAG؟
+- نعم، عبر بروتوكول Memory في AgentChat: يسترجع العميل المدخلات ذات الصلة ويضيفها إلى سياقه قبل الإجابة. `ListMemory` مثال زمني بسيط، و`ChromaDBVectorMemory` (ثبّت `autogen-ext[chromadb]`) يخزّن النص ويبحث فيه بالتشابه المتجهي، وهناك أيضًا ذاكرة قائمة على Redis. تحميل المستندات وتقسيمها مسؤوليتك. راجع
+- يضم `UserProxyAgent` شخصًا إلى الفريق: يطلب مُدخلًا لتوافق على خطوة أو تصحّحها قبل أن يتابع العملاء. اقرنه بشرط إنهاء وحدٍّ لعدد الرسائل لتجنب الحلقات اللانهائية.
+- النماذج المحلية وStudio والتتبع
+- تتضمن حزمة Extensions عميلًا لـ Ollama (`autogen-ext[ollama]`)، ويمكن توجيه عميل OpenAI إلى خوادم محلية متوافقة. AutoGen Studio واجهة ويب لتجربة فرق العملاء، وتصفه وثائقه بأنه نموذج بحثي غير مخصص للإنتاج. كما يوثّق AgentChat التتبع المبني على OpenTelemetry.
+- تحتوي [وثائق AutoGen الرسمية](https://microsoft.github.io/autogen/) على مرجع الواجهة ومزوّدي النماذج المدعومين. ولأن المشروع مؤرشف، استخدم للعمل الجديد [دليل الترحيل](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/) إلى Microsoft Agent Framework.
+- **AutoGen مجاني تمامًا: لا تقدّم Microsoft له خطة مدفوعة ولا منتجًا مستضافًا**، بخلاف LangSmith المدفوع من LangChain. التكلفة الفعلية هي تكلفة النموذج الذي تربطه، ويحتسبها المزوّد. تُجري فرق العملاء استدعاءات كثيرة، فحدّد شروط الإنهاء وراقب استهلاك الرموز.
+- AG2 مجاني ومفتوح المصدر أيضًا بترخيص Apache 2.0
+- مشروع منفصل للمؤلفين الأصليين
+- المصدر: [مستودع microsoft/autogen](https://github.com/microsoft/autogen) و[وثائق Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). تُحتسب خدمات Azure المضافة بشكل منفصل.
+- **يتطلب تثبيت AutoGen أمر pip واحدًا دون حساب أو مفتاح ترخيص.** ولأن المشروع مؤرشف، ابدأ المشاريع الجديدة بـ [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) أو [AG2](https://github.com/ag2ai/ag2)، واستخدم AutoGen للكود الحالي فقط.
+- راجع [الوثائق الرسمية](https://microsoft.github.io/autogen/) لمرجع الواجهة، وثبّت `autogen-agentchat` على 0.7.5 في المشاريع الحالية لأنه لا إصلاحات أخرى متوقعة.
+- لا تنفّذ الكود المولَّد إلا في منفِّذ معزول. يتضمن AutoGen المنفِّذ `DockerCommandLineCodeExecutor` الذي يشغّل الأوامر داخل حاوية (الصورة الافتراضية `python:3-slim`؛ ثبّت `autogen-ext[docker]`). أما `LocalCommandLineCodeExecutor` فيشغّلها مباشرة على جهازك. الحاوية تقلل الخطر ولا تزيله، ولم يعد AutoG
+- **يناسب AutoGen الفرق التي تستخدمه أصلًا وتحتاج وقتًا للترحيل، أو التي تدرس نمط العملاء القائم على المحادثة.** على المشاريع الجديدة مقارنة الخليفتين النشطين أولًا.
+- تبدأ مشروع إنتاج جديدًا: تجنّب AutoGen المؤرشف واستخدم [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- تحتاج إصلاحات أمنية أو دعمًا أو استقرارًا طويل الأمد للواجهة: المستودع المؤرشف لا يوفّر أيًا منها، فانظر في Microsoft Agent Framework
+- **لا تبدأ مشروع إنتاج جديدًا على AutoGen: مستودع Microsoft مؤرشف ولا يتلقى إصلاحات أمنية.** في الحالات التالية تكون أداة أخرى أنسب.
+- يستند ذلك إلى إعلان الأرشفة من Microsoft نفسها وتوجيهها المستخدمين إلى Microsoft Agent Framework، لا إلى حكم تحريري على جودة الكود. وقد أثّر نمط المحادثة وتنفيذ الكود الذي قدّمه AutoGen في الفئة كلها.
+- مشروع نشط للمؤلفين الأصليين
+- تنشأ هذه الأخطاء من الخلط بين AutoGen وخلفائه، أو من إغفال أن المشروع مؤرشف.
+- أرشفت Microsoft المستودع: لا إصلاحات أخطاء أو أمنية ولا ميزات جديدة. ابدأ بـ Microsoft Agent Framework أو AG2 وفق [دليل الترحيل](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- نشأ AutoGen في Microsoft Research ووُصف في ورقة على arXiv نُشرت في أغسطس 2023، وكانت Qingyun Wu مؤلفتها الأولى وChi Wang ضمن المؤلفين مع باحثين من Penn State University وUniversity of Washington.
+- لا. مستودع microsoft/autogen مؤرشف ولم يعد يُصان: لا إصلاحات أخطاء أو أمنية ولا ميزات أو دعم. دخل وضع الصيانة في أكتوبر 2025 ووُسم مؤرشفًا في أكتوبر 2026. خليفته Microsoft Agent Framework.
+- AG2 مشروع منفصل بدأه مؤلفا AutoGen الأصليان (Chi Wang وQingyun Wu) أواخر 2024 بعد مغادرتهما Microsoft. AG2 1.0 إطار أُعيد تصميمه يُستورد باسم `ag2` وليس ترقية مباشرة؛ الكود الذي يستخدم `import autogen` يتبع AG2 Classic. كلاهما بترخيص Apache 2.0.
+- لدى مستودع microsoft/autogen أكثر من ${st.ar('autogen', 'bare')} نجمة على GitHub.
+- نعم. تحتوي حزمة Extensions على عميل Ollama، ويمكن توجيه عميل OpenAI إلى خوادم محلية متوافقة مع OpenAI. تعتمد النتائج على قدرة نموذجك على استدعاء الأدوات.
+- ليس على microsoft/autogen المؤرشف. اختر Microsoft Agent Framework للمسار المدعوم من Microsoft، أو AG2 لمشروع مفتوح المصدر يُطوَّر باستقلال.
+- ما أحدث إصدار من AutoGen؟
+- آخر إصدار موسوم في مستودع Microsoft هو python-v0.7.5 بتاريخ 30 سبتمبر 2025، و`autogen-agentchat` على PyPI عند 0.7.5. يُرقَّم AG2 بشكل منفصل: صدر الإصدار 1.4.1 في 6 ديسمبر 2026.
+- كيف أنتقل من AutoGen إلى Microsoft Agent Framework؟
+- اتبع دليل الترحيل من Microsoft. يقابل `AssistantAgent` العنصرَ `Agent` الذي يواصل استدعاء الأدوات حتى يستطيع الإجابة، وتتحول الفرق إلى مسارات عمل قائمة على الرسوم البيانية بمنشئات مثل `SequentialBuilder` و`MagenticBuilder`. يذكر الدليل أن أدوات تنفيذ الكود المحلي مخطط لها في إصدار لاحق، فتحقق من ذلك
+- هل توجد واجهة جاهزة لـ AutoGen؟
+- نعم، AutoGen Studio (`pip install -U autogenstudio`). تصفه وثائقه بأنه نموذج بحثي لبناء فرق العملاء واختبارها، وليس تطبيقًا للإنتاج.
+- مستودع المصدر وملفات الترخيص (LICENSE وLICENSE-CODE) وإشعار الأرشفة وإرشادات الترحيل.
+- مشروع AG2: الإصدار 1.x والتثبيت والعلاقة مع AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- دليل الترحيل من AutoGen إلى Microsoft Agent Framework
+- مقابلة الميزات مع الخليفة.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic على GitHub
+- واجهة على نمط AutoGen منشورة باسم `autogen` وفي وضع الصيانة.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- بروتوكول Memory وListMemory والذاكرة المتجهية.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat على PyPI
+- إصدارات الحزمة وتواريخها.
+- AutoGen 리뷰: 아카이브 상태와 AG2 포크
+- AutoGen 리뷰: Microsoft 아카이브와 AG2
+- AutoGen은 원래 Microsoft Research가 개발한 오픈 소스 Python 멀티 에이전트 프레임워크로, 코드를 작성하고 실행하는 에이전트를 포함한 여러 대화형 에이전트를 조율합니다. **microsoft/autogen 저장소는 현재 아카이브되었으며, Microsoft는 버그 수정, 보안 수정, 새 기능, 지원을 제공하지 않는다고 명시합니다.** 후속은 Microsoft Agent Framework이며, 원저자들이 이끄는 별도 프로젝트 AG2는 활발히 개발되고 있습니다. 이 리뷰는 원래의 AutoGen과 AG2를 다루며,
+- AutoGen 리뷰: Microsoft가 프레임워크를 아카이브했습니다. 그 의미, AG2와 Microsoft Agent Framework의 차이, RAG, Docker, 비용을 설명합니다.
+- AutoGen은 Microsoft Research가 처음 만든 무료 오픈 소스 멀티 에이전트 프레임워크입니다. Microsoft 저장소는 현재 아카이브되어 버그 수정과 보안 수정을 받지 않습니다. Microsoft는 신규 사용자에게 Microsoft Agent Framework(2026년 4월 정식 출시)를 안내하며, 원저자들이 이끄는 AG2는 별도로 개발됩니다.
+- 아닙니다. microsoft/autogen 저장소는 아카이브되었고, Microsoft는 버그 수정, 보안 수정, 새 기능, 지원을 제공하지 않는다고 명시합니다. Microsoft의 대체재는 Microsoft Agent Framework입니다. 원저자들은 2024년 말 Microsoft를 떠나 AG2로 독립적으로 개발을 이어가고 있습니다.
+- 기원: Microsoft Research. 2023년 8월 arXiv 논문으로 소개(제1저자 Qingyun Wu, 저자에 Chi Wang 포함)
+- 2025년 10월부터 유지보수 모드, 2026년 10월에 아카이브(유지 관리 종료)로 표시
+- AG2: 원저자들의 독립 프로젝트. 버전 1.0(2026년 7월)은 `ag2`로 가져오는 재설계 프레임워크
+- microsoft/autogen의 GitHub 스타 ${st.ko('autogen', 'bare')}개 이상
+- Microsoft 저장소의 마지막 태그 릴리스: python-v0.7.5(2025년 9월 30일)
+- AutoGen은 Microsoft Research에서 시작된 무료 오픈 소스 Python 멀티 에이전트 프레임워크이지만 현재 Microsoft가 아카이브했으며, Microsoft Agent Framework를 안내하고 AG2는 별도로 계속됩니다.
+- Microsoft Research에서 시작. 2023년 8월 공개된 arXiv 논문으로 소개되었고 제1저자는 Qingyun Wu이며 Chi Wang도 저자
+- microsoft/autogen 저장소는 아카이브됨: 버그 수정, 보안 수정, 새 기능, 지원이 없으며 Microsoft는 프로덕션 사용을 권하지 않음
+- AG2(ag2.ai): 원저자들이 2024년 말 시작한 별도 프로젝트. AG2 1.0은 `ag2`로 가져오는 재설계이며 기존 API는 AG2 Classic으로 이어짐
+- microsoft/autogen 저장소의 GitHub 스타 ${st.ko('autogen', 'bare')}개 이상
+- Microsoft의 AutoGen 저장소는 아카이브되었습니다. Microsoft는 프로젝트와 종속성의 취약점이 해결되지 않은 채 남을 수 있다고 밝힙니다. 특히 민감한 데이터를 다룬다면 계속 사용하기 전에 위험을 평가하십시오.
+- AutoGen은 Python 코드를 작성해 사용하는 프레임워크이며 내려받는 앱이 아닙니다. 2024년 이후 Microsoft의 아카이브된 AutoGen, Microsoft Agent Framework, AG2의 세 갈래로 나뉘었습니다. 이 리뷰는 원래의 microsoft/autogen을 다루고 각 후속의 차이를 설명합니다.
+- **AutoGen은 Microsoft Research에서 시작되어 2023년 8월 공개된 arXiv 논문으로 소개되었으며, 제1저자는 Qingyun Wu이고 Chi Wang도 저자입니다.** Penn State University와 University of Washington 연구자도 참여했습니다. 코더, 비평가, 코드를 실행할 수 있는 사용자 프록시 같은 에이전트가 작업이 수렴할 때까지 메시지를 주고받는 대화 중심 방식을 알렸습니다.
+- 2024년 9월에서 11월 사이 Chi Wang과 Qingyun Wu는 Microsoft를 떠나 AG2AI를 설립하고, 한 회사의 로드맵 밖에서 개발하기 위해 코드를 AG2로 포크했습니다. AG2는 v0.3부터 Apache 2.0 라이선스를 사용합니다. 2026년 7월 버전 1.0에서 AG2는 `ag2`로 가져오는 새로운 프로토콜 기반 프레임워크(Python 3.11 이상)가 되었고, AutoGen 방식 API는 [AG2 Classic](https://github.com/ag2ai/ag2-classic)으로 옮겨졌습니다. PyPI에
+- Microsoft는 자체 로드맵으로 `microsoft/autogen`을 이어가며 v0.4 아키텍처 재작성(Core, AgentChat, Extensions 계층)을 내놓은 뒤, 2025년 10월 유지보수 모드로 전환했고 이후 아카이브했습니다. 후속은 AutoGen과 Semantic Kernel을 통합한 Microsoft Agent Framework(MAF)로, 2026년 4월 2일 정식 출시되었습니다.
+- AG2 재설계, 기존 API는 AG2 Classic으로 이동
+- Microsoft가 microsoft/autogen을 아카이브: 수정 제공 종료
+- AutoGen, AG2, Microsoft Agent Framework는 뿌리가 같은 별개의 프로젝트입니다. 패키지 이름이 중요합니다. `autogen-agentchat`은 Microsoft의 AutoGen, PyPI의 `autogen`은 AG2 Classic, `ag2`는 AG2 1.x이며, `pyautogen`은 현재 `autogen-agentchat`을 가리키는 프록시 패키지입니다. 설치 전에 튜토리얼이 어느 것을 말하는지 확인하십시오.
+- 지원합니다. AgentChat의 Memory 프로토콜을 통해 에이전트가 관련 항목을 검색해 컨텍스트에 추가한 뒤 답합니다. `ListMemory`는 시간순의 간단한 예이고, `ChromaDBVectorMemory`(`autogen-ext[chromadb]` 설치)는 벡터 유사도로 텍스트를 저장하고 검색합니다. Redis 기반 메모리도 있습니다. 문서 로딩과 분할은 직접 처리해야 합니다. [메모리와 RAG 가이드](https://microsoft.github.io/autogen/stable/user-guide/agentchat-use
+- `UserProxyAgent`는 사람을 팀에 참여시킵니다. 입력을 요청하므로 에이전트가 계속하기 전에 단계를 승인하거나 수정할 수 있습니다. 무한 반복을 막으려면 종료 조건과 메시지 수 제한을 함께 설정하십시오.
+- Extensions 패키지에는 Ollama 클라이언트(`autogen-ext[ollama]`)가 있고, OpenAI 클라이언트는 호환 로컬 서버를 가리킬 수 있습니다. AutoGen Studio는 에이전트 팀을 시험 제작하는 웹 UI이며, 문서에서는 프로덕션용이 아닌 연구용 프로토타입이라고 설명합니다. AgentChat은 OpenTelemetry 기반 추적도 문서화합니다.
+- 전체 API 참조와 지원 모델 제공업체는 [AutoGen 공식 문서](https://microsoft.github.io/autogen/)에 있습니다. 프로젝트가 아카이브되었으므로 새 작업에는 Microsoft Agent Framework로의 [마이그레이션 가이드](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)를 사용하십시오.
+- **AutoGen 자체는 완전히 무료이며 Microsoft는 유료 플랜이나 호스팅 제품을 제공하지 않습니다**. 이는 LangChain의 유료 LangSmith와 다릅니다. 실제 비용은 연결하는 모델의 사용료이며 제공업체가 청구합니다. 에이전트 팀은 모델 호출이 많으므로 종료 조건을 설정하고 토큰 사용량을 확인하십시오.
+- AG2도 Apache 2.0 라이선스의 무료 오픈 소스입니다
+- 출처: [microsoft/autogen 저장소](https://github.com/microsoft/autogen)와 [Microsoft Agent Framework 문서](https://learn.microsoft.com/en-us/agent-framework/). 추가로 연결하는 Azure 서비스는 별도 청구됩니다.
+- **AutoGen 설치는 pip 명령 하나면 되며 계정이나 라이선스 키가 필요 없습니다.** 다만 아카이브되었으므로 새 프로젝트는 [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)나 [AG2](https://github.com/ag2ai/ag2)로 시작하고, AutoGen은 기존 코드에만 사용하십시오.
+- API는 [공식 문서](https://microsoft.github.io/autogen/)를 참고하고, 기존 프로젝트는 추가 수정 계획이 없으므로 `autogen-agentchat` 0.7.5로 고정하십시오.
+- 생성된 코드는 격리된 실행기에서만 실행하십시오. AutoGen의 `DockerCommandLineCodeExecutor`는 컨테이너 안에서 명령을 실행합니다(기본 이미지 `python:3-slim`, `autogen-ext[docker]` 설치). `LocalCommandLineCodeExecutor`는 내 컴퓨터에서 직접 실행합니다. 컨테이너는 위험을 낮추지만 없애지는 못하며, AutoGen은 더 이상 보안 수정을 받지 않습니다.
+- **AutoGen은 이미 사용 중이라 마이그레이션 시간이 필요하거나 대화형 에이전트 방식을 연구하는 팀에 맞습니다.** 새 프로젝트는 활발한 두 후속을 먼저 비교하십시오.
+- 새 프로덕션 프로젝트를 시작하는 경우: 아카이브된 AutoGen을 피하고 [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)를 사용하십시오
+- 보안 수정, 지원, 장기적인 API 안정성이 필요한 경우: 아카이브된 저장소는 어느 것도 제공하지 않으므로 Microsoft Agent Framework를 검토하십시오
+- **새 프로덕션 프로젝트를 AutoGen으로 시작하지 마십시오. Microsoft 저장소는 아카이브되었고 보안 수정이 없습니다.** 다음 상황에서는 다른 도구가 낫습니다.
+- 이는 Microsoft 자체의 아카이브 공지와 Microsoft Agent Framework로의 안내를 반영한 것이며 코드 품질에 대한 편집 판단이 아닙니다. AutoGen이 알린 대화 중심의 코드 실행 방식은 이 분야 전체에 영향을 주었습니다.
+- 이러한 오해는 AutoGen을 후속작과 혼동하거나, 프로젝트가 아카이브된 사실을 놓치는 데서 비롯됩니다.
+- Microsoft가 저장소를 아카이브했습니다. 버그 수정, 보안 수정, 새 기능이 없습니다. [마이그레이션 가이드](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)를 따라 Microsoft Agent Framework나 AG2로 시작하십시오.
+- AutoGen은 Microsoft Research에서 시작되어 2023년 8월 공개된 arXiv 논문으로 소개되었습니다. 제1저자는 Qingyun Wu이며 Chi Wang과 Penn State University, University of Washington 연구자들이 함께 저자로 참여했습니다.
+- 아닙니다. microsoft/autogen 저장소는 아카이브되어 더 이상 유지 관리되지 않습니다. 버그 수정, 보안 수정, 새 기능, 지원이 없습니다. 2025년 10월 유지보수 모드에 들어갔고 2026년 10월 아카이브로 표시되었습니다. 후속은 Microsoft Agent Framework입니다.
+- AG2는 AutoGen 원저자(Chi Wang, Qingyun Wu)가 Microsoft를 떠난 뒤 2024년 말 시작한 별도 프로젝트입니다. AG2 1.0은 `ag2`로 가져오는 재설계 프레임워크라 그대로 업그레이드할 수 없으며, `import autogen`을 쓰는 코드는 AG2 Classic에 해당합니다. 둘 다 Apache 2.0 라이선스입니다.
+- microsoft/autogen 저장소의 GitHub 스타는 ${st.ko('autogen', 'bare')}개 이상입니다.
+- 가능합니다. Extensions 패키지에 Ollama 클라이언트가 있고 OpenAI 클라이언트는 OpenAI 호환 로컬 서버를 가리킬 수 있습니다. 결과는 모델의 도구 호출 처리 능력에 달려 있습니다.
+- 아카이브된 microsoft/autogen으로는 시작하지 마십시오. Microsoft가 지원하는 경로는 Microsoft Agent Framework, 독립적으로 개발되는 오픈 소스는 AG2를 선택하십시오.
+- Microsoft 저장소의 마지막 태그 릴리스는 2025년 9월 30일의 python-v0.7.5이며 PyPI의 `autogen-agentchat`도 0.7.5입니다. AG2는 버전 체계가 별도이며 1.4.1이 2026년 12월 6일 출시되었습니다.
+- AutoGen에서 Microsoft Agent Framework로 어떻게 옮깁니까
+- Microsoft의 마이그레이션 가이드를 따르십시오. `AssistantAgent`는 `Agent`에 대응하며 `Agent`는 답할 수 있을 때까지 도구를 호출합니다. 팀은 `SequentialBuilder`, `MagenticBuilder` 같은 빌더를 쓰는 그래프 기반 워크플로가 됩니다. 가이드는 로컬 코드 실행 도구가 이후 버전에 예정되어 있다고 하므로, 에이전트가 코드를 실행한다면 먼저 확인하십시오.
+- 네, AutoGen Studio(`pip install -U autogenstudio`)입니다. 문서는 이를 에이전트 팀을 만들고 시험하는 연구용 프로토타입이며 프로덕션 앱이 아니라고 설명합니다.
+- 소스 저장소, 라이선스 파일(LICENSE, LICENSE-CODE), 아카이브 공지와 마이그레이션 안내.
+- AG2 프로젝트: AG2 1.x, 설치 방법, AG2 Classic과의 관계.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- AutoGen에서 Microsoft Agent Framework로의 마이그레이션 가이드
+- https://github.com/ag2ai/ag2-classic
+- GitHub의 ag2ai/ag2-classic
+- `autogen`으로 배포되는 AutoGen 방식 API(유지보수 모드).
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memory 프로토콜, ListMemory, 벡터 메모리.
+- https://pypi.org/project/autogen-agentchat/
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- AutoGen Review: Archived Status & the AG2 Fork
+- AutoGen Review: Archived by Microsoft, AG2 Goes On
+- AutoGen is an open-source, Python multi-agent framework originally built by Microsoft Research for LLM applications that coordinate several conversational agents, including agents that write and execute code. **The microsoft/autogen repository is now archived: Microsoft states that it provides no bu
+- AutoGen review: Microsoft has archived the framework. What that means, how AG2 and Microsoft Agent Framework differ, plus RAG, Docker and cost.
+- AutoGen is a free, open-source multi-agent framework originally created by Microsoft Research. The Microsoft repository is now archived and receives no bug or security fixes. Microsoft points new users to the Microsoft Agent Framework (generally available since April 2026), while AG2, led by AutoGen
+- No. The microsoft/autogen repository is archived, and Microsoft states that it provides no bug fixes, security fixes, new features or support. Microsoft's replacement is the Microsoft Agent Framework. AutoGen's original creators left Microsoft in late 2024 and continue independently with AG2.
+- Origin: Microsoft Research, described in an arXiv paper (August 2023) with Qingyun Wu as first author and Chi Wang among the authors
+- Maintenance mode from October 2025; marked archived and no longer maintained in October 2026
+- AG2: independent project by the original authors; version 1.0 (July 2026) is a redesigned framework imported as `ag2`
+- More than ${st.en('autogen', 'bare')} GitHub stars on microsoft/autogen
+- Last tagged release on the Microsoft repository: python-v0.7.5 (30 September 2025)
+- AutoGen is a free, open-source Python framework for multi-agent LLM applications from Microsoft Research that Microsoft has now archived, pointing new users to the Microsoft Agent Framework, while AG2 continues separately.
+- Originated at Microsoft Research; described in an arXiv paper published August 2023, with Qingyun Wu as first author and Chi Wang among the authors
+- The microsoft/autogen repository is archived: Microsoft provides no bug fixes, security fixes, new features or support, and advises against production use
+- AG2 (ag2.ai): a separate project started in late 2024 by AutoGen's original authors; AG2 1.0 is a redesign imported as `ag2`, and the classic AutoGen-style API lives on as AG2 Classic
+- More than ${st.en('autogen', 'bare')} GitHub stars on the microsoft/autogen repository
+- The Microsoft AutoGen repository is archived. Microsoft states that vulnerabilities in it and in its dependencies may remain unaddressed, so assess that risk before you keep using it, especially with sensitive data.
+- AutoGen is a framework you write Python against, not a downloadable app. Since 2024 it has split into three efforts: Microsoft's archived AutoGen, the Microsoft Agent Framework and the AG2 project. This review is scoped to the original microsoft/autogen project and states where each successor differ
+- **AutoGen originated at Microsoft Research and was described in an arXiv paper published in August 2023, with Qingyun Wu as first author and Chi Wang among the authors.** The work also involved researchers at Penn State University and the University of Washington. It introduced a conversation-driven
+- In September to November 2024, Chi Wang and Qingyun Wu left Microsoft and founded AG2AI, forking the codebase into a project called AG2 to develop it outside a single company's roadmap. AG2 uses the Apache 2.0 license from v0.3 onward. With version 1.0 in July 2026, AG2 became a new protocol-driven 
+- Microsoft continued the `microsoft/autogen` repository under its own roadmap, shipped the v0.4 architectural rewrite (Core, AgentChat and Extensions layers), moved the project to maintenance mode in October 2025 and then archived it. Its successor is the Microsoft Agent Framework (MAF), a convergenc
+- AG2 becomes a redesigned framework; the classic API moves to AG2 Classic
+- Microsoft marks microsoft/autogen archived: no bug or security fixes
+- AutoGen, AG2 and the Microsoft Agent Framework are three distinct projects with shared ancestry. Package names matter: `autogen-agentchat` is Microsoft's AutoGen, `autogen` on PyPI is AG2 Classic, `ag2` is AG2 1.x, and `pyautogen` is now a proxy package for `autogen-agentchat`. Check which one a tut
+- Does AutoGen support RAG?
+- Yes, through the AgentChat Memory protocol: an agent retrieves relevant entries and adds them to its context before it answers. `ListMemory` is the simple chronological example, and `ChromaDBVectorMemory` (install `autogen-ext[chromadb]`) stores and searches text by vector similarity; a Redis-based 
+- A `UserProxyAgent` puts a person into the team: it asks for input, so you can approve or correct a step before the agents continue. Combine it with a termination condition and a message limit so a conversation cannot loop without end.
+- Local models, Studio and tracing
+- The Extensions package includes an Ollama client (`autogen-ext[ollama]`), and the OpenAI client can point at compatible local servers. AutoGen Studio is a web interface for prototyping agent teams; its own documentation says it is a research prototype that is not meant for production. AgentChat also
+- The [official AutoGen documentation](https://microsoft.github.io/autogen/) holds the full API reference and supported model providers. Because the project is archived, use the [migration guide](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/) to the Microsoft Agent Fr
+- **AutoGen itself is completely free: Microsoft offers no paid tier or hosted product for it**, unlike LangChain's paid LangSmith. The real cost is the model you connect, billed by your provider. Agent teams send many model calls, so set termination conditions and watch token usage.
+- AG2 is likewise free and open-source under the Apache 2.0 license
+- Separate project, original authors
+- Source: the [microsoft/autogen repository](https://github.com/microsoft/autogen) and the [Microsoft Agent Framework documentation](https://learn.microsoft.com/en-us/agent-framework/). Azure services you attach are billed separately.
+- **Installing AutoGen takes one pip command, with no account or license key.** Because the project is archived, start a new project on the [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) or [AG2](https://github.com/ag2ai/ag2) instead, and use AutoGen only for existing 
+- For code-execution workflows, add a `CodeExecutorAgent` backed by a sandboxed executor (Docker is the documented sandbox option) so generated code runs in isolation, not on the host machine.
+- Read the [official AutoGen documentation](https://microsoft.github.io/autogen/) for the API reference, and pin `autogen-agentchat` 0.7.5 in existing projects, since no further fixes are planned.
+- Run generated code only in an isolated executor. AutoGen includes `DockerCommandLineCodeExecutor`, which runs commands inside a container (default image `python:3-slim`; install `autogen-ext[docker]`). `LocalCommandLineCodeExecutor` runs them directly on your machine. A container lowers the risk but
+- **AutoGen fits teams that already run it and need time to migrate, or that study its conversation-driven agent pattern.** New projects should compare the two active successors first.
+- You are starting a new production project: avoid the archived AutoGen and use the [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) instead
+- You need security fixes, support or long-term API stability: the archived repository provides none, so look at the Microsoft Agent Framework
+- **Do not start a new production project on AutoGen: the Microsoft repository is archived and gets no security fixes.** These are the situations where another tool is the better choice.
+- A team that needs Microsoft enterprise support commitments or long-term API stability guarantees on a Microsoft-maintained product — Microsoft describes the Agent Framework as offering stable APIs and long-term support, which AutoGen does not
+- This reflects Microsoft's own archive notice and its redirection of users to the Microsoft Agent Framework, not an editorial judgment about code quality. The conversation-driven, code-execution pattern AutoGen introduced influenced the whole category.
+- Active project, original authors
+- These mistakes come from conflating AutoGen with its successors, or missing that the project is archived.
+- Microsoft archived the repository: no bug fixes, security fixes or new features. Start on the Microsoft Agent Framework or AG2, following the [migration guide](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- AutoGen originated at Microsoft Research and was described in an arXiv paper published in August 2023, with Qingyun Wu as first author and Chi Wang among the authors, alongside researchers at Penn State University and the University of Washington.
+- No. Microsoft's microsoft/autogen repository is archived and no longer maintained: no bug fixes, security fixes, new features or support. It entered maintenance mode in October 2025 and was marked archived in October 2026. Microsoft's successor is the Microsoft Agent Framework.
+- AG2 is a separate project started in late 2024 by AutoGen's original authors (Chi Wang and Qingyun Wu) after they left Microsoft. AG2 1.0 is a redesigned framework imported as `ag2`, not a drop-in upgrade; code that uses `import autogen` belongs to AG2 Classic. Both use the Apache 2.0 license.
+- The microsoft/autogen repository has more than ${st.en('autogen', 'bare')} GitHub stars.
+- Yes. The Extensions package has an Ollama client, and the OpenAI client can point at OpenAI-compatible local servers. Results depend on how well your model handles tool calls.
+- Not on microsoft/autogen, which is archived. Choose the Microsoft Agent Framework for Microsoft's supported path, or AG2 for an independently developed open-source project.
+- What is the latest AutoGen version?
+- The last tagged release on the Microsoft repository is python-v0.7.5 from 30 September 2025, and `autogen-agentchat` on PyPI is at 0.7.5. AG2 is versioned separately: version 1.4.1 was released on 6 December 2026.
+- How do you migrate from AutoGen to Microsoft Agent Framework?
+- Follow Microsoft's migration guide. `AssistantAgent` maps to `Agent`, which keeps calling tools until it can answer, and teams map to graph-based workflows with builders such as `SequentialBuilder` and `MagenticBuilder`. The guide notes that local code execution tools are planned for a later Agent F
+- Is there a ready-made user interface for AutoGen?
+- Yes, AutoGen Studio (`pip install -U autogenstudio`). Its documentation calls it a research prototype for building and testing agent teams, not a production application.
+- The source repository, license files (LICENSE, LICENSE-CODE), archive notice and migration guidance.
+- The AG2 project: AG2 1.x, installation and the relationship to AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- AutoGen to Microsoft Agent Framework migration guide
+- Feature mapping from AutoGen to the successor.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic on GitHub
+- The AutoGen-style API, published as `autogen`, in maintenance mode.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memory protocol, ListMemory and vector memory.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat on PyPI
+- Package versions and release dates.
+- AutoGen-Rezension: Archiviert & der AG2-Fork
+- AutoGen-Rezension: Von Microsoft archiviert, AG2
+- AutoGen ist ein quelloffenes Python-Framework für Multi-Agenten-LLM-Anwendungen, ursprünglich von Microsoft Research entwickelt, das mehrere konversationelle Agenten koordiniert, darunter Agenten, die Code schreiben und ausführen. **Das Repository microsoft/autogen ist inzwischen archiviert: Laut Mi
+- AutoGen-Rezension: Microsoft hat das Framework archiviert. Was das bedeutet, wie sich AG2 und Microsoft Agent Framework unterscheiden, RAG und Kosten.
+- AutoGen ist ein kostenloses, quelloffenes Multi-Agenten-Framework, ursprünglich von Microsoft Research entwickelt. Das Microsoft-Repository ist inzwischen archiviert und erhält weder Bugfixes noch Sicherheitsupdates. Microsoft verweist neue Nutzer auf das Microsoft Agent Framework (allgemein verfügb
+- Nein. Das Repository microsoft/autogen ist archiviert, und laut Microsoft gibt es keine Bugfixes, Sicherheitsupdates, neuen Funktionen oder Support mehr. Ersatz von Microsoft ist das Microsoft Agent Framework. Die ursprünglichen Entwickler verließen Microsoft Ende 2024 und arbeiten unabhängig an AG2
+- Ursprung: Microsoft Research, beschrieben in einem arXiv-Papier (August 2023) mit Qingyun Wu als Erstautorin und Chi Wang unter den Autoren
+- Ab Oktober 2025 im Wartungsmodus; im Oktober 2026 als archiviert und nicht mehr gepflegt markiert
+- AG2: eigenständiges Projekt der ursprünglichen Autoren; Version 1.0 (Juli 2026) ist ein neu gestaltetes Framework mit dem Import `ag2`
+- Mehr als ${st.de('autogen', 'bare')} GitHub-Sterne für microsoft/autogen
+- Letztes getaggtes Release im Microsoft-Repository: python-v0.7.5 (30. September 2025)
+- AutoGen ist ein kostenloses, quelloffenes Python-Framework für Multi-Agenten-LLM-Anwendungen von Microsoft Research, das Microsoft inzwischen archiviert hat; neue Nutzer werden an das Microsoft Agent Framework verwiesen, während AG2 separat weiterläuft.
+- Entstand bei Microsoft Research; beschrieben in einem im August 2023 veröffentlichten arXiv-Papier, mit Qingyun Wu als Erstautorin und Chi Wang unter den Autoren
+- Das Repository microsoft/autogen ist archiviert: keine Bugfixes, Sicherheitsupdates, neuen Funktionen oder Support; Microsoft rät von produktivem Einsatz ab
+- AG2 (ag2.ai): ein eigenständiges Projekt, Ende 2024 von den ursprünglichen AutoGen-Autoren gestartet; AG2 1.0 ist eine Neugestaltung mit dem Import `ag2`, die klassische API lebt als AG2 Classic weiter
+- Mehr als ${st.de('autogen', 'bare')} GitHub-Sterne für das Repository microsoft/autogen
+- Das AutoGen-Repository von Microsoft ist archiviert. Laut Microsoft können Schwachstellen darin und in den Abhängigkeiten ungelöst bleiben. Wägen Sie dieses Risiko ab, bevor Sie es weiter einsetzen, besonders mit sensiblen Daten.
+- AutoGen ist ein Framework, gegen das man Python-Code schreibt, keine herunterladbare App. Seit 2024 hat es sich in drei Vorhaben aufgeteilt: Microsofts archiviertes AutoGen, das Microsoft Agent Framework und das Projekt AG2. Diese Bewertung konzentriert sich auf das ursprüngliche Projekt microsoft/a
+- **AutoGen entstand bei Microsoft Research und wurde in einem im August 2023 veröffentlichten arXiv-Papier beschrieben, mit Qingyun Wu als Erstautorin und Chi Wang unter den Autoren.** Beteiligt waren auch Forscher der Penn State University und der University of Washington. Das Framework führte ein k
+- Zwischen September und November 2024 verließen Chi Wang und Qingyun Wu Microsoft, gründeten AG2AI und forkten den Code zum Projekt AG2, um außerhalb der Roadmap eines einzelnen Unternehmens zu entwickeln. AG2 nutzt ab v0.3 die Apache-2.0-Lizenz. Mit Version 1.0 im Juli 2026 wurde AG2 zu einem neuen,
+- Microsoft führte das Repository `microsoft/autogen` unter eigener Roadmap weiter, veröffentlichte die Neuentwicklung v0.4 (Schichten Core, AgentChat und Extensions), versetzte das Projekt im Oktober 2025 in den Wartungsmodus und archivierte es schließlich. Nachfolger ist das Microsoft Agent Framewor
+- AG2 wird neu gestaltet; die klassische API wandert zu AG2 Classic
+- Microsoft markiert microsoft/autogen als archiviert: keine Fixes mehr
+- AutoGen, AG2 und das Microsoft Agent Framework sind drei eigenständige Projekte mit gemeinsamer Herkunft. Die Paketnamen sind entscheidend: `autogen-agentchat` ist Microsofts AutoGen, `autogen` auf PyPI ist AG2 Classic, `ag2` ist AG2 1.x, und `pyautogen` ist heute ein Proxy-Paket für `autogen-agentc
+- Ja, über das Memory-Protokoll von AgentChat: Ein Agent ruft passende Einträge ab und fügt sie vor der Antwort seinem Kontext hinzu. `ListMemory` ist das einfache chronologische Beispiel, `ChromaDBVectorMemory` (Installation `autogen-ext[chromadb]`) speichert und durchsucht Text nach Vektorähnlichkei
+- Ein `UserProxyAgent` holt eine Person ins Team: Er fragt nach Eingaben, sodass Sie einen Schritt freigeben oder korrigieren können, bevor die Agenten fortfahren. Kombinieren Sie ihn mit einer Abbruchbedingung und einem Nachrichtenlimit, damit keine Endlosschleife entsteht.
+- Lokale Modelle, Studio und Tracing
+- Das Extensions-Paket enthält einen Ollama-Client (`autogen-ext[ollama]`), und der OpenAI-Client kann auf kompatible lokale Server zeigen. AutoGen Studio ist eine Weboberfläche zum Prototyping von Agententeams; laut eigener Dokumentation ein Forschungsprototyp, nicht für den Produktivbetrieb. AgentCh
+- Die [offizielle AutoGen-Dokumentation](https://microsoft.github.io/autogen/) enthält die vollständige API-Referenz und die unterstützten Modellanbieter. Da das Projekt archiviert ist, nutzen Sie für neue Arbeit den [Migrationsleitfaden](https://learn.microsoft.com/en-us/agent-framework/migration-gui
+- **AutoGen selbst ist vollständig kostenlos: Microsoft bietet dafür weder eine kostenpflichtige Stufe noch ein gehostetes Produkt an**, anders als LangChain mit LangSmith. Die realen Kosten entstehen durch das angebundene Modell und werden vom Anbieter berechnet. Agententeams erzeugen viele Modellauf
+- AG2 ist ebenfalls kostenlos und quelloffen unter der Apache-2.0-Lizenz
+- Separates Projekt der Originalautoren
+- Quelle: das [Repository microsoft/autogen](https://github.com/microsoft/autogen) und die [Dokumentation des Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). Angebundene Azure-Dienste werden separat abgerechnet.
+- **Die Installation von AutoGen erfordert nur einen pip-Befehl, ohne Konto oder Lizenzschlüssel.** Da das Projekt archiviert ist, starten Sie neue Projekte besser mit dem [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) oder [AG2](https://github.com/ag2ai/ag2) und nutze
+- Für Code-Ausführungs-Workflows einen `CodeExecutorAgent` mit gesandboxtem Executor hinzufügen (Docker ist die dokumentierte Sandbox-Option), damit generierter Code isoliert läuft, nicht auf der Host-Maschine.
+- Lesen Sie die [offizielle AutoGen-Dokumentation](https://microsoft.github.io/autogen/) zur API und fixieren Sie in bestehenden Projekten `autogen-agentchat` 0.7.5, da keine weiteren Fixes geplant sind.
+- Führen Sie generierten Code nur in einem isolierten Executor aus. AutoGen bietet `DockerCommandLineCodeExecutor`, der Befehle in einem Container ausführt (Standard-Image `python:3-slim`; Installation `autogen-ext[docker]`). `LocalCommandLineCodeExecutor` führt sie direkt auf Ihrem Rechner aus. Ein C
+- **AutoGen passt zu Teams, die es bereits einsetzen und Zeit für die Migration brauchen, oder die das konversationsgetriebene Agentenmuster untersuchen.** Neue Projekte sollten zuerst die beiden aktiven Nachfolger vergleichen.
+- Sie starten ein neues Produktionsprojekt: Meiden Sie das archivierte AutoGen und nutzen Sie das [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- Sie brauchen Sicherheitsupdates, Support oder langfristige API-Stabilität: Das archivierte Repository bietet nichts davon, prüfen Sie das Microsoft Agent Framework
+- **Starten Sie kein neues Produktionsprojekt auf AutoGen: Das Microsoft-Repository ist archiviert und erhält keine Sicherheitsupdates.** In diesen Situationen ist ein anderes Werkzeug die bessere Wahl.
+- Ein Team, das Microsofts Enterprise-Support-Zusagen oder langfristige API-Stabilitätsgarantien für ein von Microsoft gepflegtes Produkt braucht — laut Microsoft bietet das Agent Framework stabile APIs und langfristigen Support, AutoGen nicht
+- Das beruht auf Microsofts eigenem Archivhinweis und der Weiterleitung der Nutzer zum Microsoft Agent Framework, nicht auf einem redaktionellen Urteil über die Codequalität. Das von AutoGen eingeführte Muster hat die ganze Kategorie beeinflusst.
+- Aktives Projekt der Originalautoren
+- Diese Fehler entstehen dadurch, AutoGen mit seinen Nachfolgern zu verwechseln oder ganz zu übersehen, dass das Projekt archiviert ist.
+- Microsoft hat das Repository archiviert: keine Bugfixes, Sicherheitsupdates oder neuen Funktionen. Starten Sie mit dem Microsoft Agent Framework oder AG2, anhand des [Migrationsleitfadens](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- AutoGen entstand bei Microsoft Research und wurde in einem im August 2023 veröffentlichten arXiv-Papier beschrieben, mit Qingyun Wu als Erstautorin und Chi Wang unter den Autoren, gemeinsam mit Forschern der Penn State University und der University of Washington.
+- Nein. Das Repository microsoft/autogen ist archiviert und wird nicht mehr gepflegt: keine Bugfixes, Sicherheitsupdates, neuen Funktionen oder Support. Seit Oktober 2025 war es im Wartungsmodus, im Oktober 2026 wurde es als archiviert markiert. Nachfolger ist das Microsoft Agent Framework.
+- AG2 ist ein eigenständiges Projekt, Ende 2024 von den ursprünglichen AutoGen-Autoren (Chi Wang und Qingyun Wu) nach ihrem Weggang von Microsoft gestartet. AG2 1.0 ist ein neu gestaltetes Framework mit dem Import `ag2`, kein direktes Upgrade; Code mit `import autogen` gehört zu AG2 Classic. Beide nut
+- Das Repository microsoft/autogen hat mehr als ${st.de('autogen', 'bare')} GitHub-Sterne.
+- Ja. Das Extensions-Paket hat einen Ollama-Client, und der OpenAI-Client kann auf OpenAI-kompatible lokale Server zeigen. Die Ergebnisse hängen davon ab, wie gut Ihr Modell Tool-Aufrufe beherrscht.
+- Nicht auf microsoft/autogen, das archiviert ist. Wählen Sie das Microsoft Agent Framework für den von Microsoft unterstützten Weg oder AG2 für ein unabhängig entwickeltes Open-Source-Projekt.
+- Welche ist die neueste AutoGen-Version?
+- Das letzte getaggte Release im Microsoft-Repository ist python-v0.7.5 vom 30. September 2025, und `autogen-agentchat` steht auf PyPI bei 0.7.5. AG2 wird getrennt versioniert: Version 1.4.1 erschien am 6. Dezember 2026.
+- Wie migriert man von AutoGen zum Microsoft Agent Framework?
+- Folgen Sie Microsofts Migrationsleitfaden. `AssistantAgent` entspricht `Agent`, der Tools aufruft, bis er antworten kann, und Teams werden zu graphbasierten Workflows mit Buildern wie `SequentialBuilder` und `MagenticBuilder`. Laut Leitfaden sind lokale Code-Ausführungstools erst für eine spätere Ve
+- Gibt es eine fertige Oberfläche für AutoGen?
+- Ja, AutoGen Studio (`pip install -U autogenstudio`). Die Dokumentation nennt es einen Forschungsprototyp zum Bauen und Testen von Agententeams, keine Produktivanwendung.
+- Quell-Repository, Lizenzdateien (LICENSE, LICENSE-CODE), Archivhinweis und Migrationshinweise.
+- Das Projekt AG2: AG2 1.x, Installation und Verhältnis zu AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- Migrationsleitfaden: AutoGen zu Microsoft Agent Framework
+- Zuordnung der Funktionen zum Nachfolger.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic auf GitHub
+- Die AutoGen-artige API, als `autogen` veröffentlicht, im Wartungsmodus.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memory-Protokoll, ListMemory und Vektorspeicher.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat auf PyPI
+- Paketversionen und Veröffentlichungsdaten.
+- Avis AutoGen : projet archivé et fork AG2
+- Avis AutoGen : archivé par Microsoft, quid d'AG2 ?
+- AutoGen est un framework multi-agents open source en Python, conçu à l'origine par Microsoft Research pour des applications LLM qui coordonnent plusieurs agents conversationnels, dont certains écrivent et exécutent du code. **Le dépôt microsoft/autogen est désormais archivé : Microsoft indique ne fo
+- Avis AutoGen : Microsoft a archivé le framework. Ce que cela implique, les différences avec AG2 et Microsoft Agent Framework, le RAG et le coût.
+- AutoGen est un framework multi-agents gratuit et open source créé à l'origine par Microsoft Research. Le dépôt de Microsoft est désormais archivé et ne reçoit plus de corrections de bugs ni de sécurité. Microsoft oriente les nouveaux utilisateurs vers le Microsoft Agent Framework (disponible depuis 
+- Non. Le dépôt microsoft/autogen est archivé et Microsoft indique ne fournir ni corrections de bugs, ni correctifs de sécurité, ni nouveautés, ni support. Le remplaçant de Microsoft est le Microsoft Agent Framework. Les créateurs d'origine ont quitté Microsoft fin 2024 et poursuivent de façon indépen
+- Origine : Microsoft Research, décrit dans un article arXiv (août 2023) avec Qingyun Wu en première autrice et Chi Wang parmi les auteurs
+- En mode maintenance à partir d'octobre 2025 ; marqué archivé et non maintenu en octobre 2026
+- AG2 : projet indépendant des auteurs d'origine ; la version 1.0 (juillet 2026) est un framework repensé importé via `ag2`
+- Plus de ${st.fr('autogen', 'bare')} étoiles GitHub pour microsoft/autogen
+- Dernière version étiquetée du dépôt Microsoft : python-v0.7.5 (30 septembre 2025)
+- AutoGen est un framework Python gratuit et open source pour applications LLM multi-agents, issu de Microsoft Research et désormais archivé par Microsoft, qui oriente vers le Microsoft Agent Framework tandis qu'AG2 continue séparément.
+- Né chez Microsoft Research ; décrit dans un article arXiv publié en août 2023, avec Qingyun Wu en première autrice et Chi Wang parmi les auteurs
+- Le dépôt microsoft/autogen est archivé : ni corrections, ni correctifs de sécurité, ni nouveautés, ni support, et Microsoft déconseille l'usage en production
+- AG2 (ag2.ai) : projet distinct lancé fin 2024 par les auteurs d'origine ; AG2 1.0 est une refonte importée via `ag2`, et l'API classique continue sous le nom AG2 Classic
+- Plus de ${st.fr('autogen', 'bare')} étoiles GitHub pour le dépôt microsoft/autogen
+- Le dépôt AutoGen de Microsoft est archivé. Microsoft indique que des vulnérabilités du projet et de ses dépendances peuvent rester sans correctif : évaluez ce risque avant de continuer à l'utiliser, surtout avec des données sensibles.
+- AutoGen est un framework pour lequel on écrit du Python, pas une application à télécharger. Depuis 2024, il s'est scindé en trois projets : l'AutoGen archivé de Microsoft, le Microsoft Agent Framework et AG2. Cet avis porte sur le projet d'origine microsoft/autogen et précise où chaque successeur di
+- **AutoGen est né chez Microsoft Research et a été décrit dans un article arXiv publié en août 2023, avec Qingyun Wu en première autrice et Chi Wang parmi les auteurs.** Des chercheurs de Penn State University et de l'University of Washington ont aussi participé. Le framework a introduit un modèle co
+- De septembre à novembre 2024, Chi Wang et Qingyun Wu ont quitté Microsoft et fondé AG2AI, en forkant le code pour créer AG2 afin de le développer hors de la feuille de route d'une seule entreprise. AG2 utilise la licence Apache 2.0 à partir de la v0.3. Avec la version 1.0 en juillet 2026, AG2 est de
+- Microsoft a poursuivi le dépôt `microsoft/autogen` selon sa propre feuille de route, publié la réécriture v0.4 (couches Core, AgentChat et Extensions), placé le projet en mode maintenance en octobre 2025, puis l'a archivé. Son successeur est le Microsoft Agent Framework (MAF), convergence d'AutoGen 
+- AG2 est refondu ; l'API classique passe dans AG2 Classic
+- Microsoft archive microsoft/autogen : plus aucun correctif
+- AutoGen, AG2 et le Microsoft Agent Framework sont trois projets distincts issus d'une même base. Les noms de paquets comptent : `autogen-agentchat` est l'AutoGen de Microsoft, `autogen` sur PyPI est AG2 Classic, `ag2` est AG2 1.x, et `pyautogen` est désormais un paquet relais vers `autogen-agentchat
+- AutoGen gère-t-il le RAG ?
+- Oui, via le protocole Memory d'AgentChat : l'agent récupère les entrées pertinentes et les ajoute à son contexte avant de répondre. `ListMemory` est l'exemple chronologique simple, et `ChromaDBVectorMemory` (installez `autogen-ext[chromadb]`) stocke et recherche le texte par similarité vectorielle ;
+- Un `UserProxyAgent` intègre une personne à l'équipe : il demande une saisie, ce qui permet d'approuver ou de corriger une étape avant que les agents continuent. Associez-le à une condition d'arrêt et à une limite de messages pour éviter les boucles sans fin.
+- Modèles locaux, Studio et traçage
+- Le paquet Extensions inclut un client Ollama (`autogen-ext[ollama]`), et le client OpenAI peut viser des serveurs locaux compatibles. AutoGen Studio est une interface web pour prototyper des équipes d'agents ; sa documentation le présente comme un prototype de recherche, non destiné à la production.
+- La [documentation officielle d'AutoGen](https://microsoft.github.io/autogen/) contient la référence complète de l'API et les fournisseurs de modèles pris en charge. Le projet étant archivé, utilisez pour tout nouveau travail le [guide de migration](https://learn.microsoft.com/en-us/agent-framework/m
+- **AutoGen est entièrement gratuit : Microsoft ne propose ni offre payante ni produit hébergé pour ce framework**, contrairement à LangChain avec LangSmith. Le coût réel est celui du modèle connecté, facturé par votre fournisseur. Les équipes d'agents multiplient les appels : définissez des condition
+- AG2 est également gratuit et open source sous licence Apache 2.0
+- Projet distinct des auteurs d'origine
+- Source : le [dépôt microsoft/autogen](https://github.com/microsoft/autogen) et la [documentation du Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). Les services Azure ajoutés sont facturés à part.
+- **L'installation d'AutoGen tient en une commande pip, sans compte ni clé de licence.** Le projet étant archivé, démarrez un nouveau projet avec le [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) ou [AG2](https://github.com/ag2ai/ag2), et réservez AutoGen au code exist
+- Pour des workflows d'exécution de code, ajouter un `CodeExecutorAgent` adossé à un exécuteur isolé (Docker est l'option de bac à sable documentée) afin que le code généré s'exécute en isolation, pas sur la machine hôte.
+- Consultez la [documentation officielle](https://microsoft.github.io/autogen/) pour l'API, et figez `autogen-agentchat` 0.7.5 dans les projets existants, aucun autre correctif n'étant prévu.
+- N'exécutez le code généré que dans un exécuteur isolé. AutoGen fournit `DockerCommandLineCodeExecutor`, qui lance les commandes dans un conteneur (image par défaut `python:3-slim` ; installez `autogen-ext[docker]`). `LocalCommandLineCodeExecutor` les lance directement sur votre machine. Un conteneur
+- **AutoGen convient aux équipes qui l'utilisent déjà et ont besoin de temps pour migrer, ou qui étudient son modèle d'agents conversationnels.** Les nouveaux projets devraient d'abord comparer les deux successeurs actifs.
+- Vous démarrez un nouveau projet de production : évitez l'AutoGen archivé et utilisez le [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- Vous avez besoin de correctifs de sécurité, de support ou d'une API stable à long terme : le dépôt archivé n'en offre aucun, regardez le Microsoft Agent Framework
+- **Ne démarrez pas un nouveau projet de production sur AutoGen : le dépôt de Microsoft est archivé et ne reçoit aucun correctif de sécurité.** Voici les cas où un autre outil est préférable.
+- Cela reflète l'avis d'archivage de Microsoft et sa redirection vers le Microsoft Agent Framework, et non un jugement éditorial sur la qualité du code. Le modèle conversationnel avec exécution de code introduit par AutoGen a influencé toute la catégorie.
+- Projet actif des auteurs d'origine
+- Ces erreurs viennent de la confusion entre AutoGen et ses successeurs, ou d'un archivage du projet passé sous silence.
+- Microsoft a archivé le dépôt : ni corrections, ni correctifs de sécurité, ni nouveautés. Partez du Microsoft Agent Framework ou d'AG2 en suivant le [guide de migration](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- AutoGen est né chez Microsoft Research et a été décrit dans un article arXiv publié en août 2023, avec Qingyun Wu en première autrice et Chi Wang parmi les auteurs, aux côtés de chercheurs de Penn State University et de l'University of Washington.
+- Non. Le dépôt microsoft/autogen est archivé et n'est plus maintenu : ni corrections, ni correctifs de sécurité, ni nouveautés, ni support. Il est passé en mode maintenance en octobre 2025, puis a été marqué archivé en octobre 2026. Le successeur est le Microsoft Agent Framework.
+- AG2 est un projet distinct lancé fin 2024 par les auteurs d'origine d'AutoGen (Chi Wang et Qingyun Wu) après leur départ de Microsoft. AG2 1.0 est un framework repensé importé via `ag2`, pas une mise à niveau directe ; le code avec `import autogen` relève d'AG2 Classic. Les deux sont sous licence Ap
+- Le dépôt microsoft/autogen compte plus de ${st.fr('autogen', 'bare')} étoiles GitHub.
+- Oui. Le paquet Extensions propose un client Ollama, et le client OpenAI peut viser des serveurs locaux compatibles OpenAI. Les résultats dépendent de la capacité du modèle à gérer les appels d'outils.
+- Pas sur microsoft/autogen, qui est archivé. Choisissez le Microsoft Agent Framework pour la voie prise en charge par Microsoft, ou AG2 pour un projet open source développé indépendamment.
+- Quelle est la dernière version d'AutoGen ?
+- La dernière version étiquetée du dépôt Microsoft est python-v0.7.5 du 30 septembre 2025, et `autogen-agentchat` est en 0.7.5 sur PyPI. AG2 a sa propre numérotation : la version 1.4.1 est sortie le 6 décembre 2026.
+- Comment migrer d'AutoGen vers Microsoft Agent Framework ?
+- Suivez le guide de migration de Microsoft. `AssistantAgent` devient `Agent`, qui appelle des outils jusqu'à pouvoir répondre, et les équipes deviennent des workflows en graphe avec des constructeurs comme `SequentialBuilder` et `MagenticBuilder`. Le guide indique que les outils d'exécution de code l
+- Existe-t-il une interface prête à l'emploi pour AutoGen ?
+- Oui, AutoGen Studio (`pip install -U autogenstudio`). Sa documentation le décrit comme un prototype de recherche pour concevoir et tester des équipes d'agents, pas une application de production.
+- Dépôt source, fichiers de licence (LICENSE, LICENSE-CODE), avis d'archivage et consignes de migration.
+- Le projet AG2 : AG2 1.x, installation et lien avec AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- Guide de migration AutoGen vers Microsoft Agent Framework
+- Correspondance des fonctions avec le successeur.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic sur GitHub
+- L'API de type AutoGen, publiée sous le nom `autogen`, en mode maintenance.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Protocole Memory, ListMemory et mémoire vectorielle.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat sur PyPI
+- Versions du paquet et dates de publication.
+- AutoGenレビュー：アーカイブ化とAG2フォーク
+- AutoGenレビュー：Microsoftがアーカイブ化
+- AutoGenは、もともとMicrosoft Researchが開発したPython製のオープンソース・マルチエージェントフレームワークで、コードを書いて実行するエージェントを含む複数の対話型エージェントを連携させます。**microsoft/autogenリポジトリは現在アーカイブされており、Microsoftはバグ修正、セキュリティ修正、新機能、サポートを提供しないと明記しています。** 後継はMicrosoft Agent Frameworkで、元の作者が率いる別プロジェクトのAG2は活発に開発されています。本レビューは元のAutoGenとAG2を扱います。Microsoft Agent
+- AutoGenレビュー：Microsoftはフレームワークをアーカイブ化しました。影響、AG2やMicrosoft Agent Frameworkとの違い、RAG、Docker、費用を解説します。
+- AutoGenはMicrosoft Researchが開発した無料のオープンソース・マルチエージェントフレームワークです。Microsoftのリポジトリは現在アーカイブされ、バグ修正もセキュリティ修正もありません。Microsoftは新規ユーザーにMicrosoft Agent Framework（2026年4月に一般提供開始）を案内しており、元の作者が率いるAG2は別に開発されています。
+- いいえ。microsoft/autogenリポジトリはアーカイブされており、Microsoftはバグ修正、セキュリティ修正、新機能、サポートを提供しないと明記しています。Microsoftの後継はMicrosoft Agent Frameworkです。元の開発者は2024年末にMicrosoftを離れ、AG2として独自に開発を続けています。
+- 起源：Microsoft Research。2023年8月のarXiv論文で発表（筆頭著者はQingyun Wu氏、Chi Wang氏も著者）
+- 2025年10月からメンテナンスモード。2026年10月にアーカイブ済み（保守終了）と表示
+- AG2：元の作者による独立プロジェクト。バージョン1.0（2026年7月）は`ag2`でインポートする再設計版
+- microsoft/autogenのGitHubスターは${st.ja('autogen', 'bare')}以上
+- Microsoftリポジトリの最後のタグ付きリリース：python-v0.7.5（2025年9月30日）
+- AutoGenはMicrosoft Research発の無料オープンソースのPythonマルチエージェントフレームワークですが、現在はMicrosoftによりアーカイブされ、後継としてMicrosoft Agent Frameworkが案内され、AG2は別に開発が続いています。
+- Microsoft Researchが起源。2023年8月公開のarXiv論文で発表され、筆頭著者はQingyun Wu氏、Chi Wang氏も著者
+- microsoft/autogenはアーカイブ済み：バグ修正・セキュリティ修正・新機能・サポートはなく、Microsoftは本番利用を推奨していません
+- AG2（ag2.ai）：元の作者が2024年末に始めた別プロジェクト。AG2 1.0は`ag2`でインポートする再設計版で、従来のAPIはAG2 Classicとして継続
+- microsoft/autogenリポジトリのGitHubスターは${st.ja('autogen', 'bare')}以上
+- MicrosoftのAutoGenリポジトリはアーカイブされています。Microsoftは、本体と依存関係の脆弱性が未対応のまま残る可能性があると述べています。特に機密データを扱う場合は、利用継続の前にリスクを評価してください。
+- AutoGenはPythonコードを書いて使うフレームワークで、ダウンロードするアプリではありません。2024年以降、Microsoftのアーカイブ済みAutoGen、Microsoft Agent Framework、AG2の3つに分かれました。本レビューは元のmicrosoft/autogenを対象とし、各後継との違いを示します。
+- **AutoGenはMicrosoft Researchで生まれ、2023年8月公開のarXiv論文で発表されました（筆頭著者はQingyun Wu氏、Chi Wang氏も著者）。** ペンシルベニア州立大学とワシントン大学の研究者も参加しています。コーダー、批評役、コードを実行できるユーザープロキシなどのエージェントが、タスクが収束するまでメッセージを交換する対話型の方式を広めました。
+- 2024年9月から11月にかけて、Chi Wang氏とQingyun Wu氏はMicrosoftを離れてAG2AIを設立し、特定企業のロードマップに縛られず開発するためにコードをAG2としてフォークしました。AG2はv0.3以降Apache 2.0ライセンスです。2026年7月のバージョン1.0で、AG2は`ag2`でインポートする新しいプロトコル駆動型フレームワーク（Python 3.11以上）になりました。AutoGen型のAPIは[AG2 Classic](https://github.com/ag2ai/ag2-classic)に移り、PyPIでは`autogen`として公開され、セキ
+- Microsoftは独自のロードマップで`microsoft/autogen`を継続し、v0.4の全面刷新（Core、AgentChat、Extensions）を出荷した後、2025年10月にメンテナンスモードへ移し、その後アーカイブしました。後継はAutoGenとSemantic Kernelを統合したMicrosoft Agent Framework（MAF）で、2026年4月2日に一般提供となりました。
+- AG2を再設計。従来のAPIはAG2 Classicへ移行
+- Microsoftがmicrosoft/autogenをアーカイブ。修正提供は終了
+- AutoGen、AG2、Microsoft Agent Frameworkは、起源を共有する別々のプロジェクトです。パッケージ名に注意してください。`autogen-agentchat`はMicrosoftのAutoGen、PyPIの`autogen`はAG2 Classic、`ag2`はAG2 1.x、`pyautogen`は現在`autogen-agentchat`への中継パッケージです。インストール前にチュートリアルがどれを指すか確認してください。
+- 対応しています。AgentChatのMemoryプロトコルを使い、エージェントは関連する項目を検索してコンテキストに追加してから回答します。`ListMemory`は時系列の簡単な例で、`ChromaDBVectorMemory`（`autogen-ext[chromadb]`を導入）はベクトル類似度でテキストを保存・検索します。Redisベースのメモリもあります。文書の読み込みと分割は自分で行います。詳しくは[メモリとRAGのガイド](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memo
+- `UserProxyAgent`を使うと人がチームに参加できます。入力を求めるため、エージェントが先へ進む前に手順を承認・修正できます。終了条件とメッセージ数の上限を併用して、無限ループを防いでください。
+- ExtensionsにはOllamaクライアント（`autogen-ext[ollama]`）があり、OpenAIクライアントは互換性のあるローカルサーバーに接続できます。AutoGen Studioはエージェントチームを試作するWeb UIで、公式文書は本番向けではない研究用プロトタイプと説明しています。AgentChatはOpenTelemetryによるトレースも文書化しています。
+- APIリファレンスと対応モデルプロバイダーは[AutoGen公式ドキュメント](https://microsoft.github.io/autogen/)にあります。プロジェクトはアーカイブ済みのため、新規開発ではMicrosoft Agent Frameworkへの[移行ガイド](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)を利用してください。
+- **AutoGen本体は完全に無料で、Microsoftは有料プランやホスティング製品を提供していません**（LangChainの有料LangSmithとは異なります）。実際の費用は接続するモデルの利用料で、各プロバイダーから請求されます。エージェントチームは多くのモデル呼び出しを行うため、終了条件を設定しトークン使用量を確認してください。
+- AG2もApache 2.0ライセンスの無料オープンソースです
+- 出典：[microsoft/autogenリポジトリ](https://github.com/microsoft/autogen)と[Microsoft Agent Frameworkのドキュメント](https://learn.microsoft.com/en-us/agent-framework/)。追加するAzureサービスは別料金です。
+- **AutoGenの導入はpipコマンド1つで、アカウントもライセンスキーも不要です。** ただしアーカイブ済みのため、新規プロジェクトは[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)か[AG2](https://github.com/ag2ai/ag2)で始め、AutoGenは既存コードに限ってください。
+- コード実行ワークフローの場合は、サンドボックス化された実行環境（ドキュメントで案内されているサンドボックス方式はDocker）に裏打ちされた`CodeExecutorAgent`を追加し、生成されたコードがホストマシン上ではなく隔離された環境で実行されるようにします。
+- APIは[公式ドキュメント](https://microsoft.github.io/autogen/)を参照し、既存プロジェクトでは`autogen-agentchat` 0.7.5に固定してください。今後の修正予定はありません。
+- 生成されたコードは隔離された実行環境でのみ実行してください。AutoGenの`DockerCommandLineCodeExecutor`はコンテナ内でコマンドを実行します（既定イメージは`python:3-slim`、`autogen-ext[docker]`を導入）。`LocalCommandLineCodeExecutor`はホストで直接実行します。コンテナはリスクを下げますがゼロにはできず、AutoGenはもうセキュリティ修正を受けません。
+- **AutoGenが向くのは、すでに利用していて移行に時間が必要なチームや、対話型エージェントの方式を研究するチームです。** 新規プロジェクトは、活発な2つの後継を先に比較してください。
+- 新しい本番プロジェクトを始める場合：アーカイブ済みのAutoGenは避け、[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)を使ってください
+- セキュリティ修正、サポート、長期的なAPI安定性が必要な場合：アーカイブ済みリポジトリにはないため、Microsoft Agent Frameworkを検討してください
+- **新しい本番プロジェクトをAutoGenで始めないでください。Microsoftのリポジトリはアーカイブ済みで、セキュリティ修正がありません。** 次の場合は別のツールが適しています。
+- Microsoft管理下の製品においてMicrosoftのエンタープライズサポート契約や長期的なAPI安定性の保証が必要なチーム——Microsoftは、Agent Frameworkが安定したAPIと長期サポートを提供するとしており、AutoGenにはありません
+- これはMicrosoft自身のアーカイブ告知とMicrosoft Agent Frameworkへの誘導に基づくもので、コード品質への評価ではありません。AutoGenが広めた対話型でコードを実行する方式は、この分野全体に影響を与えました。
+- これらの誤解は、AutoGenをその後継と混同したり、アーカイブ済みであることを見落としたりすることから生じます。
+- Microsoftはリポジトリをアーカイブしました。バグ修正、セキュリティ修正、新機能はありません。[移行ガイド](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)に沿ってMicrosoft Agent FrameworkかAG2で始めてください。
+- AutoGenはMicrosoft Researchで生まれ、2023年8月公開のarXiv論文で発表されました。筆頭著者はQingyun Wu氏で、Chi Wang氏やペンシルベニア州立大学、ワシントン大学の研究者も著者に加わっています。
+- いいえ。microsoft/autogenはアーカイブされ、保守されていません。バグ修正、セキュリティ修正、新機能、サポートはありません。2025年10月にメンテナンスモードになり、2026年10月にアーカイブ済みと表示されました。後継はMicrosoft Agent Frameworkです。
+- AG2は、AutoGenの元の作者（Chi Wang氏とQingyun Wu氏）がMicrosoftを離れた後、2024年末に始めた別プロジェクトです。AG2 1.0は`ag2`でインポートする再設計版で、そのままの置き換えはできません。`import autogen`を使うコードはAG2 Classicの対象です。どちらもApache 2.0ライセンスです。
+- microsoft/autogenリポジトリのGitHubスターは${st.ja('autogen', 'bare')}以上です。
+- 使えます。ExtensionsにOllamaクライアントがあり、OpenAIクライアントはOpenAI互換のローカルサーバーに接続できます。結果は、モデルがツール呼び出しをどれだけ扱えるかに左右されます。
+- アーカイブ済みのmicrosoft/autogenでは始めないでください。Microsoftがサポートする道ならMicrosoft Agent Framework、独立して開発されるオープンソースならAG2を選びます。
+- Microsoftリポジトリの最後のタグ付きリリースは2025年9月30日のpython-v0.7.5で、PyPIの`autogen-agentchat`も0.7.5です。AG2は別のバージョン体系で、1.4.1が2026年12月6日に公開されました。
+- AutoGenからMicrosoft Agent Frameworkへどう移行しますか
+- Microsoftの移行ガイドに従います。`AssistantAgent`は`Agent`に対応し、`Agent`は回答できるまでツールを呼び続けます。チームは`SequentialBuilder`や`MagenticBuilder`などを使うグラフ型ワークフローになります。ガイドではローカルのコード実行ツールは今後のバージョンで提供予定とされているため、コードを実行するエージェントは先に確認してください。
+- はい、AutoGen Studio（`pip install -U autogenstudio`）です。公式文書では、エージェントチームを作って試す研究用プロトタイプであり、本番用アプリではないとされています。
+- ソースリポジトリ、ライセンスファイル（LICENSE、LICENSE-CODE）、アーカイブ告知と移行案内。
+- AG2プロジェクト：AG2 1.x、インストール、AG2 Classicとの関係。
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- AutoGenからMicrosoft Agent Frameworkへの移行ガイド
+- https://github.com/ag2ai/ag2-classic
+- `autogen`として公開されるAutoGen型API（メンテナンスモード）。
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memoryプロトコル、ListMemory、ベクトルメモリ。
+- https://pypi.org/project/autogen-agentchat/
+- AutoGen评测：微软已归档，AG2分支仍在积极开发
+- AutoGen是一个开源的Python多智能体框架，最初由Microsoft Research开发，用于协调多个对话式智能体（包括编写并执行代码的智能体）的LLM应用。**microsoft/autogen仓库现已归档：微软明确表示不再提供错误修复、安全修复、新功能或支持。** 其继任者是Microsoft Agent Framework，而由原作者主导的独立项目AG2仍在积极开发。本评测涵盖原版AutoGen与AG2；Microsoft Agent Framework是拥有独立路线图的另一个平台。
+- AutoGen评测：微软已将该框架归档。这意味着什么，AG2与Microsoft Agent Framework有何区别，以及RAG、Docker隔离、本地模型和使用成本，并说明最新版本与迁移方法。
+- AutoGen是最初由Microsoft Research开发的免费开源多智能体框架。微软的仓库现已归档，不再获得错误修复和安全修复。微软建议新用户使用Microsoft Agent Framework（2026年4月正式发布），而由原作者主导的AG2则独立发展。
+- 不再维护。microsoft/autogen仓库已归档，微软明确表示不再提供错误修复、安全修复、新功能或支持。微软的替代方案是Microsoft Agent Framework。原作者于2024年底离开微软，通过AG2独立继续开发。
+- 起源：Microsoft Research，2023年8月发表于arXiv论文，第一作者为Qingyun Wu，作者中包括Chi Wang
+- 2025年10月起进入维护模式；2026年10月被标记为已归档、不再维护
+- AG2：原作者的独立项目；1.0版（2026年7月）是重新设计的框架，以`ag2`导入
+- microsoft/autogen的GitHub星标超过${st.zh('autogen', 'bare')}
+- 微软仓库最后一个带标签的版本：python-v0.7.5（2025年9月30日）
+- AutoGen是源自Microsoft Research的免费开源Python多智能体框架，现已被微软归档，微软建议改用Microsoft Agent Framework，AG2则独立继续发展。
+- 起源于Microsoft Research；见2023年8月发布的arXiv论文，第一作者为Qingyun Wu，作者中包括Chi Wang
+- microsoft/autogen仓库已归档：没有错误修复、安全修复、新功能或支持，微软不建议用于生产环境
+- AG2（ag2.ai）：原作者于2024年底启动的独立项目；AG2 1.0是以`ag2`导入的全新设计，经典API以AG2 Classic形式延续
+- microsoft/autogen仓库的GitHub星标超过${st.zh('autogen', 'bare')}
+- 微软的AutoGen仓库已归档。微软指出，项目及其依赖中的漏洞可能无人处理。继续使用前请评估这一风险，尤其是在处理敏感数据时。
+- AutoGen是需要编写Python代码的框架，而不是可下载的应用。2024年以来它分成了三条线：微软已归档的AutoGen、Microsoft Agent Framework和AG2项目。本评测聚焦原版microsoft/autogen，并说明各继任者的区别。
+- **AutoGen起源于Microsoft Research，见2023年8月发布的arXiv论文，第一作者为Qingyun Wu，作者中包括Chi Wang。** 宾夕法尼亚州立大学和华盛顿大学的研究者也参与其中。它推广了以对话驱动的模式：编码者、评审者、可执行代码的用户代理等智能体相互发送消息，直到任务收敛。
+- 2024年9月至11月，Chi Wang和Qingyun Wu离开微软并创立AG2AI，将代码分支为AG2项目，以便在单一公司路线图之外开发。AG2自v0.3起采用Apache 2.0许可证。2026年7月发布1.0版后，AG2成为以`ag2`导入的全新协议驱动框架（需Python 3.11及以上）；AutoGen风格的API移至[AG2 Classic](https://github.com/ag2ai/ag2-classic)，在PyPI上以`autogen`发布，仅获得安全修复和严重错误修复。
+- 微软按自己的路线图继续维护`microsoft/autogen`，发布了v0.4架构重写（Core、AgentChat和Extensions层），2025年10月将项目转入维护模式，之后归档。继任者是融合AutoGen与Semantic Kernel的Microsoft Agent Framework（MAF），于2026年4月2日正式发布。
+- AG2重新设计；经典API迁至AG2 Classic
+- 微软归档microsoft/autogen：不再提供任何修复
+- AutoGen、AG2和Microsoft Agent Framework是同源但彼此独立的三个项目。包名很关键：`autogen-agentchat`是微软的AutoGen，PyPI上的`autogen`是AG2 Classic，`ag2`是AG2 1.x，`pyautogen`现在是指向`autogen-agentchat`的代理包。安装前请确认教程指的是哪一个。
+- 支持。通过AgentChat的Memory协议，智能体先检索相关内容并加入上下文再作答。`ListMemory`是按时间顺序的简单示例，`ChromaDBVectorMemory`（需安装`autogen-ext[chromadb]`）按向量相似度存储和检索文本，另有基于Redis的记忆组件。文档加载与切分需自行处理。参见[记忆与RAG指南](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html)。
+- `UserProxyAgent`让人加入团队：它会请求输入，使你能在智能体继续之前批准或纠正某一步。请配合终止条件和消息数量上限，避免对话无限循环。
+- Extensions包内含Ollama客户端（`autogen-ext[ollama]`），OpenAI客户端也可指向兼容的本地服务器。AutoGen Studio是用于原型搭建智能体团队的网页界面，其文档称它是研究原型，不适合生产环境。AgentChat还提供基于OpenTelemetry的追踪说明。
+- 完整的API参考和支持的模型提供商见[AutoGen官方文档](https://microsoft.github.io/autogen/)。由于项目已归档，新工作请使用迁移到Microsoft Agent Framework的[迁移指南](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)。
+- **AutoGen本身完全免费：微软没有为它提供付费版本或托管产品**，这与LangChain的付费LangSmith不同。实际成本来自所接入的模型，由提供商计费。智能体团队会发出大量模型调用，请设置终止条件并关注token用量。
+- 来源：[microsoft/autogen仓库](https://github.com/microsoft/autogen)和[Microsoft Agent Framework文档](https://learn.microsoft.com/en-us/agent-framework/)。另行接入的Azure服务单独计费。
+- **安装AutoGen只需一条pip命令，无需账户或许可证密钥。** 由于项目已归档，新项目请改用[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)或[AG2](https://github.com/ag2ai/ag2)，AutoGen仅用于现有代码。
+- 对于代码执行工作流，添加一个由沙箱化执行器支持的 `CodeExecutorAgent`（Docker 是官方文档中介绍的沙箱方案），使生成的代码在隔离环境中运行，而不是直接在宿主机上运行。
+- API参考见[官方文档](https://microsoft.github.io/autogen/)；现有项目请固定`autogen-agentchat` 0.7.5，因为不会再有修复。
+- 请仅在隔离的执行器中运行生成的代码。AutoGen提供`DockerCommandLineCodeExecutor`，在容器内执行命令（默认镜像`python:3-slim`，需安装`autogen-ext[docker]`）。`LocalCommandLineCodeExecutor`则直接在本机执行。容器能降低风险但不能消除，而且AutoGen不再获得安全修复。
+- **AutoGen适合已在使用并需要时间迁移的团队，或研究其对话式智能体模式的团队。** 新项目应先比较两个活跃的继任者。
+- 你要启动新的生产项目：避开已归档的AutoGen，改用[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- 你需要安全修复、支持或长期稳定的API：归档仓库都不提供，请考虑Microsoft Agent Framework
+- **不要用AutoGen启动新的生产项目：微软仓库已归档，不再有安全修复。** 以下情况应选择其他工具。
+- 一个需要 Microsoft 企业级支持承诺或 Microsoft 维护产品长期 API 稳定性保证的团队——微软称 Agent Framework 提供稳定的 API 和长期支持，AutoGen 则没有
+- 这依据的是微软自己的归档公告及其向Microsoft Agent Framework的引导，并非对代码质量的编辑评价。AutoGen开创的对话驱动、可执行代码的模式影响了整个类别。
+- 这些误区通常来自将 AutoGen 与其继任项目混为一谈，或完全忽略项目已归档。
+- 微软已归档该仓库：没有错误修复、安全修复或新功能。请参照[迁移指南](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)，改用Microsoft Agent Framework或AG2。
+- AutoGen起源于Microsoft Research，见2023年8月发布的arXiv论文，第一作者为Qingyun Wu，作者还包括Chi Wang以及宾夕法尼亚州立大学和华盛顿大学的研究者。
+- 不再维护。微软的microsoft/autogen仓库已归档：没有错误修复、安全修复、新功能或支持。它于2025年10月进入维护模式，2026年10月被标记为已归档。继任者是Microsoft Agent Framework。
+- AG2是AutoGen原作者（Chi Wang和Qingyun Wu）离开微软后于2024年底启动的独立项目。AG2 1.0是以`ag2`导入的重新设计版本，不能直接替换升级；使用`import autogen`的代码属于AG2 Classic。两者均采用Apache 2.0许可证。
+- microsoft/autogen仓库的GitHub星标超过${st.zh('autogen', 'bare')}。
+- 可以。Extensions包提供Ollama客户端，OpenAI客户端也可指向兼容OpenAI的本地服务器。效果取决于模型处理工具调用的能力。
+- 不要在已归档的microsoft/autogen上启动。需要微软支持的路线选Microsoft Agent Framework，想用独立开发的开源项目选AG2。
+- 微软仓库最后一个带标签的版本是2025年9月30日的python-v0.7.5，PyPI上的`autogen-agentchat`也是0.7.5。AG2单独编号：1.4.1版于2026年12月6日发布。
+- 如何从AutoGen迁移到Microsoft Agent Framework
+- 按微软的迁移指南操作。`AssistantAgent`对应`Agent`，后者会持续调用工具直到能够回答；团队对应基于图的工作流，使用`SequentialBuilder`、`MagenticBuilder`等构建器。指南指出本地代码执行工具计划在后续版本提供，如果你的智能体要运行代码，请先确认这一点。
+- 有，即AutoGen Studio（`pip install -U autogenstudio`）。其文档称它是用于搭建和测试智能体团队的研究原型，而非生产应用。
+- 源代码仓库、许可证文件（LICENSE、LICENSE-CODE）、归档公告和迁移说明。
+- AG2项目：AG2 1.x、安装方法以及与AG2 Classic的关系。
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- AutoGen到Microsoft Agent Framework迁移指南
+- https://github.com/ag2ai/ag2-classic
+- GitHub上的ag2ai/ag2-classic
+- 以`autogen`发布的AutoGen风格API，处于维护模式。
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memory协议、ListMemory和向量记忆。
+- https://pypi.org/project/autogen-agentchat/
+- Reseña de AutoGen: archivado y el fork AG2
+- Reseña de AutoGen: archivado por Microsoft y AG2
+- AutoGen es un framework multiagente de código abierto en Python, creado originalmente por Microsoft Research para aplicaciones LLM que coordinan varios agentes conversacionales, incluidos agentes que escriben y ejecutan código. **El repositorio microsoft/autogen está archivado: Microsoft indica que 
+- Reseña de AutoGen: Microsoft ha archivado el framework. Qué implica, diferencias con AG2 y Microsoft Agent Framework, además de RAG, Docker y coste.
+- AutoGen es un framework multiagente gratuito y de código abierto creado originalmente por Microsoft Research. El repositorio de Microsoft está archivado y ya no recibe correcciones de errores ni de seguridad. Microsoft dirige a los usuarios nuevos a Microsoft Agent Framework (disponible desde abril 
+- No. El repositorio microsoft/autogen está archivado y Microsoft indica que no ofrece correcciones, parches de seguridad, funciones nuevas ni soporte. El reemplazo de Microsoft es Microsoft Agent Framework. Los creadores originales dejaron Microsoft a finales de 2024 y siguen de forma independiente c
+- Origen: Microsoft Research, descrito en un artículo de arXiv (agosto de 2023) con Qingyun Wu como primera autora y Chi Wang entre los autores
+- En modo de mantenimiento desde octubre de 2025; marcado como archivado y sin mantenimiento en octubre de 2026
+- AG2: proyecto independiente de los autores originales; la versión 1.0 (julio de 2026) es un framework rediseñado que se importa como `ag2`
+- Más de ${st.es('autogen', 'bare')} estrellas en GitHub para microsoft/autogen
+- Última versión etiquetada del repositorio de Microsoft: python-v0.7.5 (30 de septiembre de 2025)
+- AutoGen es un framework Python gratuito y de código abierto para aplicaciones LLM multiagente, surgido en Microsoft Research y ahora archivado por Microsoft, que remite a Microsoft Agent Framework, mientras AG2 sigue por separado.
+- Nació en Microsoft Research; descrito en un artículo de arXiv publicado en agosto de 2023, con Qingyun Wu como primera autora y Chi Wang entre los autores
+- El repositorio microsoft/autogen está archivado: sin correcciones, parches de seguridad, funciones nuevas ni soporte, y Microsoft desaconseja usarlo en producción
+- AG2 (ag2.ai): proyecto aparte iniciado a finales de 2024 por los autores originales; AG2 1.0 es un rediseño que se importa como `ag2`, y la API clásica continúa como AG2 Classic
+- Más de ${st.es('autogen', 'bare')} estrellas en GitHub en el repositorio microsoft/autogen
+- El repositorio de AutoGen de Microsoft está archivado. Microsoft advierte que las vulnerabilidades del proyecto y de sus dependencias pueden quedar sin corregir: valora ese riesgo antes de seguir usándolo, sobre todo con datos sensibles.
+- AutoGen es un framework sobre el que escribes Python, no una app descargable. Desde 2024 se ha dividido en tres proyectos: el AutoGen archivado de Microsoft, Microsoft Agent Framework y AG2. Esta reseña se centra en el proyecto original microsoft/autogen e indica en qué difiere cada sucesor.
+- **AutoGen nació en Microsoft Research y se describió en un artículo de arXiv publicado en agosto de 2023, con Qingyun Wu como primera autora y Chi Wang entre los autores.** También participaron investigadores de Penn State University y la University of Washington. Introdujo un patrón conversacional:
+- Entre septiembre y noviembre de 2024, Chi Wang y Qingyun Wu dejaron Microsoft y fundaron AG2AI, bifurcando el código en el proyecto AG2 para desarrollarlo fuera de la hoja de ruta de una sola empresa. AG2 usa la licencia Apache 2.0 desde la v0.3. Con la versión 1.0 en julio de 2026, AG2 pasó a ser u
+- Microsoft continuó el repositorio `microsoft/autogen` con su propia hoja de ruta, publicó la reescritura v0.4 (capas Core, AgentChat y Extensions), lo pasó a modo de mantenimiento en octubre de 2025 y finalmente lo archivó. Su sucesor es Microsoft Agent Framework (MAF), que une AutoGen y Semantic Ke
+- AG2 se rediseña; la API clásica pasa a AG2 Classic
+- Microsoft archiva microsoft/autogen: sin más correcciones
+- AutoGen, AG2 y Microsoft Agent Framework son tres proyectos distintos con un origen común. Los nombres de paquete importan: `autogen-agentchat` es el AutoGen de Microsoft, `autogen` en PyPI es AG2 Classic, `ag2` es AG2 1.x y `pyautogen` es ahora un paquete puente hacia `autogen-agentchat`. Comprueba
+- Sí, mediante el protocolo Memory de AgentChat: el agente recupera entradas relevantes y las añade a su contexto antes de responder. `ListMemory` es el ejemplo cronológico sencillo y `ChromaDBVectorMemory` (instala `autogen-ext[chromadb]`) guarda y busca texto por similitud vectorial; también incluye
+- Un `UserProxyAgent` incorpora a una persona al equipo: pide una entrada para que apruebes o corrijas un paso antes de que los agentes sigan. Combínalo con una condición de parada y un límite de mensajes para evitar bucles sin fin.
+- Modelos locales, Studio y trazas
+- El paquete Extensions incluye un cliente de Ollama (`autogen-ext[ollama]`) y el cliente de OpenAI puede apuntar a servidores locales compatibles. AutoGen Studio es una interfaz web para prototipar equipos de agentes; su documentación lo define como un prototipo de investigación, no apto para producc
+- La [documentación oficial de AutoGen](https://microsoft.github.io/autogen/) recoge la referencia de la API y los proveedores de modelos compatibles. Como el proyecto está archivado, para trabajo nuevo usa la [guía de migración](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-a
+- **AutoGen es totalmente gratuito: Microsoft no ofrece ningún plan de pago ni producto alojado para él**, a diferencia de LangSmith de LangChain. El coste real es el del modelo que conectes, facturado por tu proveedor. Los equipos de agentes hacen muchas llamadas: define condiciones de parada y vigil
+- AG2 también es gratuito y de código abierto bajo la licencia Apache 2.0
+- Proyecto aparte de los autores originales
+- Fuente: el [repositorio microsoft/autogen](https://github.com/microsoft/autogen) y la [documentación de Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). Los servicios de Azure que añadas se facturan aparte.
+- **Instalar AutoGen requiere un solo comando pip, sin cuenta ni clave de licencia.** Como el proyecto está archivado, empieza un proyecto nuevo con [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) o [AG2](https://github.com/ag2ai/ag2) y usa AutoGen solo para código exis
+- Para flujos de ejecución de código, añade un `CodeExecutorAgent` respaldado por un ejecutor aislado (Docker es la opción de aislamiento documentada), de modo que el código generado se ejecute de forma aislada y no en la máquina anfitriona.
+- Lee la [documentación oficial](https://microsoft.github.io/autogen/) de la API y fija `autogen-agentchat` 0.7.5 en proyectos existentes, ya que no se prevén más correcciones.
+- Ejecuta el código generado solo en un ejecutor aislado. AutoGen incluye `DockerCommandLineCodeExecutor`, que ejecuta los comandos dentro de un contenedor (imagen por defecto `python:3-slim`; instala `autogen-ext[docker]`). `LocalCommandLineCodeExecutor` los ejecuta directamente en tu equipo. Un cont
+- **AutoGen encaja en equipos que ya lo usan y necesitan tiempo para migrar, o que estudian su patrón conversacional de agentes.** Los proyectos nuevos deberían comparar primero los dos sucesores activos.
+- Vas a iniciar un proyecto nuevo en producción: evita el AutoGen archivado y usa [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- Necesitas parches de seguridad, soporte o estabilidad de API a largo plazo: el repositorio archivado no ofrece nada de eso, mira Microsoft Agent Framework
+- **No inicies un proyecto nuevo en producción sobre AutoGen: el repositorio de Microsoft está archivado y no recibe parches de seguridad.** En estas situaciones conviene otra herramienta.
+- Un equipo que necesita compromisos de soporte empresarial de Microsoft o garantías de estabilidad de API a largo plazo sobre un producto mantenido por Microsoft — según Microsoft, Agent Framework ofrece API estables y soporte a largo plazo; AutoGen no
+- Esto refleja el aviso de archivo de la propia Microsoft y su redirección a Microsoft Agent Framework, no un juicio editorial sobre la calidad del código. El patrón conversacional con ejecución de código de AutoGen influyó en toda la categoría.
+- Proyecto activo de los autores originales
+- Estos errores surgen de confundir AutoGen con sus sucesores, o de pasar por alto que el proyecto está archivado.
+- Microsoft archivó el repositorio: sin correcciones, parches de seguridad ni funciones nuevas. Empieza con Microsoft Agent Framework o AG2 siguiendo la [guía de migración](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- AutoGen nació en Microsoft Research y se describió en un artículo de arXiv publicado en agosto de 2023, con Qingyun Wu como primera autora y Chi Wang entre los autores, junto a investigadores de Penn State University y la University of Washington.
+- No. El repositorio microsoft/autogen está archivado y ya no se mantiene: sin correcciones, parches de seguridad, funciones nuevas ni soporte. Entró en modo de mantenimiento en octubre de 2025 y se marcó como archivado en octubre de 2026. El sucesor es Microsoft Agent Framework.
+- AG2 es un proyecto aparte iniciado a finales de 2024 por los autores originales de AutoGen (Chi Wang y Qingyun Wu) tras dejar Microsoft. AG2 1.0 es un framework rediseñado que se importa como `ag2`, no una actualización directa; el código con `import autogen` pertenece a AG2 Classic. Ambos usan la l
+- El repositorio microsoft/autogen tiene más de ${st.es('autogen', 'bare')} estrellas en GitHub.
+- Sí. El paquete Extensions tiene un cliente de Ollama y el cliente de OpenAI puede apuntar a servidores locales compatibles con OpenAI. Los resultados dependen de cómo gestione tu modelo las llamadas a herramientas.
+- No sobre microsoft/autogen, que está archivado. Elige Microsoft Agent Framework para la vía con soporte de Microsoft, o AG2 para un proyecto de código abierto independiente.
+- ¿Cuál es la última versión de AutoGen?
+- La última versión etiquetada del repositorio de Microsoft es python-v0.7.5, del 30 de septiembre de 2025, y `autogen-agentchat` está en 0.7.5 en PyPI. AG2 se versiona aparte: la 1.4.1 salió el 6 de diciembre de 2026.
+- ¿Cómo migrar de AutoGen a Microsoft Agent Framework?
+- Sigue la guía de migración de Microsoft. `AssistantAgent` pasa a ser `Agent`, que sigue llamando herramientas hasta poder responder, y los equipos pasan a flujos en grafo con constructores como `SequentialBuilder` y `MagenticBuilder`. La guía indica que las herramientas de ejecución local de código 
+- ¿Hay una interfaz ya hecha para AutoGen?
+- Sí, AutoGen Studio (`pip install -U autogenstudio`). Su documentación lo describe como un prototipo de investigación para crear y probar equipos de agentes, no una aplicación de producción.
+- Repositorio fuente, archivos de licencia (LICENSE, LICENSE-CODE), aviso de archivo y guía de migración.
+- El proyecto AG2: AG2 1.x, instalación y relación con AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- Guía de migración de AutoGen a Microsoft Agent Framework
+- Correspondencia de funciones con el sucesor.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic en GitHub
+- La API estilo AutoGen, publicada como `autogen`, en modo de mantenimiento.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Protocolo Memory, ListMemory y memoria vectorial.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat en PyPI
+- Versiones del paquete y fechas de publicación.
+- Análise do AutoGen: arquivado e o fork AG2
+- Análise do AutoGen: arquivado pela Microsoft e AG2
+- O AutoGen é um framework multiagente de código aberto em Python, criado originalmente pela Microsoft Research para aplicações LLM que coordenam vários agentes conversacionais, inclusive agentes que escrevem e executam código. **O repositório microsoft/autogen está arquivado: a Microsoft informa que 
+- Análise do AutoGen: a Microsoft arquivou o framework. O que isso significa, diferenças para AG2 e Microsoft Agent Framework, além de RAG e custos.
+- O AutoGen é um framework multiagente gratuito e de código aberto criado originalmente pela Microsoft Research. O repositório da Microsoft está arquivado e não recebe mais correções de bugs nem de segurança. A Microsoft direciona novos usuários ao Microsoft Agent Framework (disponível desde abril de 
+- Não. O repositório microsoft/autogen está arquivado e a Microsoft informa que não fornece correções de bugs ou de segurança, novos recursos nem suporte. O substituto da Microsoft é o Microsoft Agent Framework. Os criadores originais deixaram a Microsoft no fim de 2024 e continuam de forma independen
+- Origem: Microsoft Research, descrito em um artigo no arXiv (agosto de 2023) com Qingyun Wu como primeira autora e Chi Wang entre os autores
+- Em modo de manutenção desde outubro de 2025; marcado como arquivado e sem manutenção em outubro de 2026
+- AG2: projeto independente dos autores originais; a versão 1.0 (julho de 2026) é um framework redesenhado importado como `ag2`
+- Mais de ${st.pt('autogen', 'bare')} estrelas no GitHub para microsoft/autogen
+- Última versão marcada no repositório da Microsoft: python-v0.7.5 (30 de setembro de 2025)
+- O AutoGen é um framework Python gratuito e de código aberto para aplicações LLM multiagente, nascido na Microsoft Research e agora arquivado pela Microsoft, que indica o Microsoft Agent Framework, enquanto o AG2 segue separadamente.
+- Surgiu na Microsoft Research; descrito em um artigo no arXiv publicado em agosto de 2023, com Qingyun Wu como primeira autora e Chi Wang entre os autores
+- O repositório microsoft/autogen está arquivado: sem correções, atualizações de segurança, novos recursos ou suporte, e a Microsoft desaconselha o uso em produção
+- AG2 (ag2.ai): projeto separado iniciado no fim de 2024 pelos autores originais; o AG2 1.0 é um redesenho importado como `ag2`, e a API clássica continua como AG2 Classic
+- Mais de ${st.pt('autogen', 'bare')} estrelas no GitHub no repositório microsoft/autogen
+- O repositório do AutoGen da Microsoft está arquivado. A Microsoft avisa que vulnerabilidades no projeto e nas dependências podem ficar sem correção: avalie esse risco antes de continuar usando, especialmente com dados sensíveis.
+- O AutoGen é um framework contra o qual você escreve Python, não um app para baixar. Desde 2024 ele se dividiu em três projetos: o AutoGen arquivado da Microsoft, o Microsoft Agent Framework e o AG2. Esta análise se concentra no projeto original microsoft/autogen e aponta onde cada sucessor difere.
+- **O AutoGen surgiu na Microsoft Research e foi descrito em um artigo no arXiv publicado em agosto de 2023, com Qingyun Wu como primeira autora e Chi Wang entre os autores.** Pesquisadores da Penn State University e da University of Washington também participaram. Ele introduziu um padrão conversacio
+- Entre setembro e novembro de 2024, Chi Wang e Qingyun Wu deixaram a Microsoft e fundaram a AG2AI, criando um fork chamado AG2 para desenvolvê-lo fora do roadmap de uma única empresa. O AG2 usa a licença Apache 2.0 a partir da v0.3. Com a versão 1.0 em julho de 2026, o AG2 virou um novo framework ori
+- A Microsoft continuou o repositório `microsoft/autogen` com roadmap próprio, lançou a reescrita v0.4 (camadas Core, AgentChat e Extensions), colocou o projeto em modo de manutenção em outubro de 2025 e depois o arquivou. O sucessor é o Microsoft Agent Framework (MAF), que une AutoGen e Semantic Kern
+- O AG2 é redesenhado; a API clássica vai para o AG2 Classic
+- A Microsoft arquiva microsoft/autogen: sem mais correções
+- AutoGen, AG2 e Microsoft Agent Framework são três projetos distintos com origem comum. Os nomes dos pacotes importam: `autogen-agentchat` é o AutoGen da Microsoft, `autogen` no PyPI é o AG2 Classic, `ag2` é o AG2 1.x e `pyautogen` agora é um pacote intermediário para `autogen-agentchat`. Confira a q
+- Sim, pelo protocolo Memory do AgentChat: o agente recupera entradas relevantes e as adiciona ao contexto antes de responder. `ListMemory` é o exemplo cronológico simples, e `ChromaDBVectorMemory` (instale `autogen-ext[chromadb]`) armazena e busca texto por similaridade vetorial; há também uma memóri
+- Um `UserProxyAgent` coloca uma pessoa na equipe: ele pede entrada para que você aprove ou corrija um passo antes de os agentes continuarem. Combine-o com uma condição de parada e um limite de mensagens para evitar loops sem fim.
+- Modelos locais, Studio e rastreamento
+- O pacote Extensions inclui um cliente Ollama (`autogen-ext[ollama]`), e o cliente OpenAI pode apontar para servidores locais compatíveis. O AutoGen Studio é uma interface web para prototipar equipes de agentes; a documentação o descreve como protótipo de pesquisa, não indicado para produção. O Agent
+- A [documentação oficial do AutoGen](https://microsoft.github.io/autogen/) traz a referência da API e os provedores de modelos suportados. Como o projeto está arquivado, para trabalhos novos use o [guia de migração](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/) para
+- **O AutoGen é totalmente gratuito: a Microsoft não oferece plano pago nem produto hospedado para ele**, ao contrário do LangSmith da LangChain. O custo real é o do modelo que você conecta, cobrado pelo provedor. Equipes de agentes fazem muitas chamadas: defina condições de parada e acompanhe o consu
+- O AG2 também é gratuito e de código aberto sob a licença Apache 2.0
+- Projeto separado dos autores originais
+- Fonte: o [repositório microsoft/autogen](https://github.com/microsoft/autogen) e a [documentação do Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). Serviços Azure adicionados são cobrados à parte.
+- **Instalar o AutoGen exige um único comando pip, sem conta nem chave de licença.** Como o projeto está arquivado, comece projetos novos com o [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) ou o [AG2](https://github.com/ag2ai/ag2) e use o AutoGen apenas para código ex
+- Para fluxos de execução de código, adicione um `CodeExecutorAgent` apoiado por um executor isolado (Docker é a opção de isolamento documentada), para que o código gerado rode isolado, não na máquina host.
+- Consulte a [documentação oficial](https://microsoft.github.io/autogen/) da API e fixe `autogen-agentchat` 0.7.5 em projetos existentes, já que não há novas correções previstas.
+- Execute código gerado apenas em um executor isolado. O AutoGen inclui o `DockerCommandLineCodeExecutor`, que roda os comandos dentro de um contêiner (imagem padrão `python:3-slim`; instale `autogen-ext[docker]`). O `LocalCommandLineCodeExecutor` os roda direto na sua máquina. Um contêiner reduz o ri
+- **O AutoGen serve a equipes que já o usam e precisam de tempo para migrar, ou que estudam seu padrão conversacional de agentes.** Projetos novos devem comparar primeiro os dois sucessores ativos.
+- Você vai iniciar um projeto novo em produção: evite o AutoGen arquivado e use o [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- Você precisa de correções de segurança, suporte ou estabilidade de API no longo prazo: o repositório arquivado não oferece isso, veja o Microsoft Agent Framework
+- **Não comece um projeto novo em produção sobre o AutoGen: o repositório da Microsoft está arquivado e não recebe correções de segurança.** Nestas situações outra ferramenta é a melhor escolha.
+- Uma equipe que precisa de compromissos de suporte empresarial da Microsoft ou de garantias de estabilidade de API de longo prazo em um produto mantido pela Microsoft — segundo a Microsoft, o Agent Framework oferece APIs estáveis e suporte de longo prazo; o AutoGen não
+- Isso reflete o aviso de arquivamento da própria Microsoft e o redirecionamento para o Microsoft Agent Framework, não um julgamento editorial sobre a qualidade do código. O padrão conversacional com execução de código do AutoGen influenciou toda a categoria.
+- Projeto ativo dos autores originais
+- Esses erros vêm de confundir o AutoGen com seus sucessores, ou de ignorar que o projeto está arquivado.
+- A Microsoft arquivou o repositório: sem correções de bugs ou segurança nem novos recursos. Comece com o Microsoft Agent Framework ou o AG2, seguindo o [guia de migração](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- O AutoGen surgiu na Microsoft Research e foi descrito em um artigo no arXiv publicado em agosto de 2023, com Qingyun Wu como primeira autora e Chi Wang entre os autores, ao lado de pesquisadores da Penn State University e da University of Washington.
+- Não. O repositório microsoft/autogen está arquivado e não é mais mantido: sem correções de bugs ou segurança, novos recursos ou suporte. Entrou em modo de manutenção em outubro de 2025 e foi marcado como arquivado em outubro de 2026. O sucessor é o Microsoft Agent Framework.
+- O AG2 é um projeto separado iniciado no fim de 2024 pelos autores originais do AutoGen (Chi Wang e Qingyun Wu) depois de deixarem a Microsoft. O AG2 1.0 é um framework redesenhado importado como `ag2`, não uma atualização direta; código com `import autogen` pertence ao AG2 Classic. Ambos usam a lice
+- O repositório microsoft/autogen tem mais de ${st.pt('autogen', 'bare')} estrelas no GitHub.
+- Sim. O pacote Extensions tem um cliente Ollama, e o cliente OpenAI pode apontar para servidores locais compatíveis com a OpenAI. Os resultados dependem de como o seu modelo lida com chamadas de ferramentas.
+- Não sobre microsoft/autogen, que está arquivado. Escolha o Microsoft Agent Framework para o caminho com suporte da Microsoft, ou o AG2 para um projeto de código aberto independente.
+- Qual é a versão mais recente do AutoGen?
+- A última versão marcada no repositório da Microsoft é a python-v0.7.5, de 30 de setembro de 2025, e o `autogen-agentchat` está na 0.7.5 no PyPI. O AG2 tem versionamento próprio: a 1.4.1 saiu em 6 de dezembro de 2026.
+- Como migrar do AutoGen para o Microsoft Agent Framework?
+- Siga o guia de migração da Microsoft. `AssistantAgent` corresponde a `Agent`, que continua chamando ferramentas até poder responder, e as equipes viram workflows em grafo com construtores como `SequentialBuilder` e `MagenticBuilder`. O guia informa que ferramentas de execução local de código estão p
+- Existe uma interface pronta para o AutoGen?
+- Sim, o AutoGen Studio (`pip install -U autogenstudio`). A documentação o descreve como protótipo de pesquisa para montar e testar equipes de agentes, não uma aplicação de produção.
+- Repositório-fonte, arquivos de licença (LICENSE, LICENSE-CODE), aviso de arquivamento e orientações de migração.
+- O projeto AG2: AG2 1.x, instalação e relação com o AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- Guia de migração do AutoGen para o Microsoft Agent Framework
+- Correspondência de recursos com o sucessor.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic no GitHub
+- A API no estilo AutoGen, publicada como `autogen`, em modo de manutenção.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Protocolo Memory, ListMemory e memória vetorial.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat no PyPI
+- Versões do pacote e datas de lançamento.
+- مراجعة AutoGen: الأرشفة ومشروع AG2
+- مراجعة AutoGen: أرشفته Microsoft وبديله AG2
+- AutoGen إطار عمل مفتوح المصدر متعدد العملاء بلغة Python، طوّرته Microsoft Research في الأصل لتطبيقات LLM التي تنسّق عدة عملاء محادثة، ومنهم عملاء يكتبون الكود وينفّذونه. **مستودع microsoft/autogen مؤرشف الآن: تذكر Microsoft أنها لا تقدّم إصلاحات أخطاء ولا إصلاحات أمنية ولا ميزات جديدة ولا دعمًا.** خ
+- مراجعة AutoGen: أرشفت Microsoft الإطار. ماذا يعني ذلك، وما الفرق مع AG2 وMicrosoft Agent Framework، إضافة إلى RAG وDocker والتكلفة.
+- AutoGen إطار مجاني ومفتوح المصدر متعدد العملاء أنشأته Microsoft Research. مستودع Microsoft مؤرشف الآن ولا يتلقى إصلاحات أخطاء أو إصلاحات أمنية. توجّه Microsoft المستخدمين الجدد إلى Microsoft Agent Framework (متاح عمومًا منذ أبريل 2026)، بينما يتطور AG2 بقيادة المؤلفين الأصليين بشكل منفصل.
+- لا. مستودع microsoft/autogen مؤرشف، وتذكر Microsoft أنها لا تقدّم إصلاحات أخطاء أو أمنية ولا ميزات جديدة ولا دعمًا. البديل من Microsoft هو Microsoft Agent Framework. غادر المطوّرون الأصليون Microsoft أواخر 2024 ويواصلون العمل باستقلال في AG2.
+- المنشأ: Microsoft Research، ووُصف في ورقة على arXiv (أغسطس 2023) كانت Qingyun Wu مؤلفتها الأولى وChi Wang ضمن المؤلفين
+- وضع الصيانة منذ أكتوبر 2025؛ ووُسم بأنه مؤرشف وغير مُصان في أكتوبر 2026
+- AG2: مشروع مستقل للمؤلفين الأصليين؛ الإصدار 1.0 (يوليو 2026) إطار أُعيد تصميمه ويُستورد باسم `ag2`
+- أكثر من ${st.ar('autogen', 'bare')} نجمة على GitHub لمستودع microsoft/autogen
+- آخر إصدار موسوم في مستودع Microsoft: ‏python-v0.7.5 (30 سبتمبر 2025)
+- AutoGen إطار Python مجاني ومفتوح المصدر لتطبيقات LLM متعددة العملاء من Microsoft Research، أرشفته Microsoft وتوجّه المستخدمين إلى Microsoft Agent Framework، بينما يستمر AG2 بشكل منفصل.
+- نشأ في Microsoft Research؛ ووُصف في ورقة على arXiv نُشرت في أغسطس 2023، وكانت Qingyun Wu مؤلفتها الأولى وChi Wang ضمن المؤلفين
+- مستودع microsoft/autogen مؤرشف: لا إصلاحات أخطاء أو أمنية ولا ميزات جديدة ولا دعم، وتنصح Microsoft بعدم استخدامه في الإنتاج
+- AG2 (ag2.ai): مشروع منفصل بدأه المؤلفون الأصليون أواخر 2024؛ AG2 1.0 تصميم جديد يُستورد باسم `ag2`، وتستمر الواجهة الكلاسيكية باسم AG2 Classic
+- أكثر من ${st.ar('autogen', 'bare')} نجمة على GitHub لمستودع microsoft/autogen
+- مستودع AutoGen لدى Microsoft مؤرشف. تذكر Microsoft أن الثغرات فيه وفي اعتمادياته قد تبقى دون معالجة، فقيّم هذا الخطر قبل الاستمرار في استخدامه، خصوصًا مع البيانات الحساسة.
+- AutoGen إطار تكتب عليه كود Python، وليس تطبيقًا يُنزَّل. منذ 2024 انقسم إلى ثلاثة مشاريع: AutoGen المؤرشف لدى Microsoft، وMicrosoft Agent Framework، ومشروع AG2. تقتصر هذه المراجعة على المشروع الأصلي microsoft/autogen وتوضّح أين يختلف كل خليفة.
+- **نشأ AutoGen في Microsoft Research ووُصف في ورقة على arXiv نُشرت في أغسطس 2023، وكانت Qingyun Wu مؤلفتها الأولى وChi Wang ضمن المؤلفين.** وشارك فيها باحثون من Penn State University وUniversity of Washington. قدّم نمطًا قائمًا على المحادثة: يتبادل العملاء (مبرمج وناقد ووكيل مستخدم قادر على تنفيذ الك
+- بين سبتمبر ونوفمبر 2024 غادر Chi Wang وQingyun Wu شركة Microsoft وأسّسا AG2AI، ففرّعا الكود إلى مشروع AG2 لتطويره خارج خارطة طريق شركة واحدة. يستخدم AG2 ترخيص Apache 2.0 منذ الإصدار v0.3. ومع الإصدار 1.0 في يوليو 2026 أصبح AG2 إطارًا جديدًا قائمًا على البروتوكولات يُستورد باسم `ag2` (يتطلب Python 3.
+- واصلت Microsoft مستودع `microsoft/autogen` وفق خارطة طريقها، وأصدرت إعادة الكتابة v0.4 (طبقات Core وAgentChat وExtensions)، ثم نقلت المشروع إلى وضع الصيانة في أكتوبر 2025 وأرشفته لاحقًا. خليفته هو Microsoft Agent Framework (MAF) الذي يدمج AutoGen وSemantic Kernel، وأصبح متاحًا عمومًا في 2 أبريل 2026
+- أُعيد تصميم AG2 وانتقلت الواجهة الكلاسيكية إلى AG2 Classic
+- أرشفت Microsoft مستودع microsoft/autogen: لا إصلاحات بعد الآن
+- AutoGen وAG2 وMicrosoft Agent Framework ثلاثة مشاريع مستقلة ذات أصل مشترك. أسماء الحزم مهمة: `autogen-agentchat` هو AutoGen من Microsoft، و`autogen` على PyPI هو AG2 Classic، و`ag2` هو AG2 1.x، أما `pyautogen` فصار حزمة وسيطة إلى `autogen-agentchat`. تحقق من المقصود في أي دليل قبل التثبيت.
+- هل يدعم AutoGen تقنية RAG؟
+- نعم، عبر بروتوكول Memory في AgentChat: يسترجع العميل المدخلات ذات الصلة ويضيفها إلى سياقه قبل الإجابة. `ListMemory` مثال زمني بسيط، و`ChromaDBVectorMemory` (ثبّت `autogen-ext[chromadb]`) يخزّن النص ويبحث فيه بالتشابه المتجهي، وهناك أيضًا ذاكرة قائمة على Redis. تحميل المستندات وتقسيمها مسؤوليتك. راجع
+- يضم `UserProxyAgent` شخصًا إلى الفريق: يطلب مُدخلًا لتوافق على خطوة أو تصحّحها قبل أن يتابع العملاء. اقرنه بشرط إنهاء وحدٍّ لعدد الرسائل لتجنب الحلقات اللانهائية.
+- النماذج المحلية وStudio والتتبع
+- تتضمن حزمة Extensions عميلًا لـ Ollama (`autogen-ext[ollama]`)، ويمكن توجيه عميل OpenAI إلى خوادم محلية متوافقة. AutoGen Studio واجهة ويب لتجربة فرق العملاء، وتصفه وثائقه بأنه نموذج بحثي غير مخصص للإنتاج. كما يوثّق AgentChat التتبع المبني على OpenTelemetry.
+- تحتوي [وثائق AutoGen الرسمية](https://microsoft.github.io/autogen/) على مرجع الواجهة ومزوّدي النماذج المدعومين. ولأن المشروع مؤرشف، استخدم للعمل الجديد [دليل الترحيل](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/) إلى Microsoft Agent Framework.
+- **AutoGen مجاني تمامًا: لا تقدّم Microsoft له خطة مدفوعة ولا منتجًا مستضافًا**، بخلاف LangSmith المدفوع من LangChain. التكلفة الفعلية هي تكلفة النموذج الذي تربطه، ويحتسبها المزوّد. تُجري فرق العملاء استدعاءات كثيرة، فحدّد شروط الإنهاء وراقب استهلاك الرموز.
+- AG2 مجاني ومفتوح المصدر أيضًا بترخيص Apache 2.0
+- مشروع منفصل للمؤلفين الأصليين
+- المصدر: [مستودع microsoft/autogen](https://github.com/microsoft/autogen) و[وثائق Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). تُحتسب خدمات Azure المضافة بشكل منفصل.
+- **يتطلب تثبيت AutoGen أمر pip واحدًا دون حساب أو مفتاح ترخيص.** ولأن المشروع مؤرشف، ابدأ المشاريع الجديدة بـ [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) أو [AG2](https://github.com/ag2ai/ag2)، واستخدم AutoGen للكود الحالي فقط.
+- لسير عمل تنفيذ الكود، أضف `CodeExecutorAgent` مدعومًا بمنفّذ معزول (Docker هو خيار العزل الموثّق) بحيث يعمل الكود المولَّد في عزلة، وليس على الجهاز المضيف.
+- راجع [الوثائق الرسمية](https://microsoft.github.io/autogen/) لمرجع الواجهة، وثبّت `autogen-agentchat` على 0.7.5 في المشاريع الحالية لأنه لا إصلاحات أخرى متوقعة.
+- لا تنفّذ الكود المولَّد إلا في منفِّذ معزول. يتضمن AutoGen المنفِّذ `DockerCommandLineCodeExecutor` الذي يشغّل الأوامر داخل حاوية (الصورة الافتراضية `python:3-slim`؛ ثبّت `autogen-ext[docker]`). أما `LocalCommandLineCodeExecutor` فيشغّلها مباشرة على جهازك. الحاوية تقلل الخطر ولا تزيله، ولم يعد AutoG
+- **يناسب AutoGen الفرق التي تستخدمه أصلًا وتحتاج وقتًا للترحيل، أو التي تدرس نمط العملاء القائم على المحادثة.** على المشاريع الجديدة مقارنة الخليفتين النشطين أولًا.
+- تبدأ مشروع إنتاج جديدًا: تجنّب AutoGen المؤرشف واستخدم [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- تحتاج إصلاحات أمنية أو دعمًا أو استقرارًا طويل الأمد للواجهة: المستودع المؤرشف لا يوفّر أيًا منها، فانظر في Microsoft Agent Framework
+- **لا تبدأ مشروع إنتاج جديدًا على AutoGen: مستودع Microsoft مؤرشف ولا يتلقى إصلاحات أمنية.** في الحالات التالية تكون أداة أخرى أنسب.
+- فريق يحتاج التزامات دعم مؤسسي من Microsoft أو ضمانات استقرار API طويلة المدى على منتج تصونه Microsoft — تقول Microsoft إن Agent Framework يوفّر واجهات مستقرة ودعمًا طويل الأمد، بخلاف AutoGen
+- يستند ذلك إلى إعلان الأرشفة من Microsoft نفسها وتوجيهها المستخدمين إلى Microsoft Agent Framework، لا إلى حكم تحريري على جودة الكود. وقد أثّر نمط المحادثة وتنفيذ الكود الذي قدّمه AutoGen في الفئة كلها.
+- مشروع نشط للمؤلفين الأصليين
+- تنشأ هذه الأخطاء من الخلط بين AutoGen وخلفائه، أو من إغفال أن المشروع مؤرشف.
+- أرشفت Microsoft المستودع: لا إصلاحات أخطاء أو أمنية ولا ميزات جديدة. ابدأ بـ Microsoft Agent Framework أو AG2 وفق [دليل الترحيل](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- نشأ AutoGen في Microsoft Research ووُصف في ورقة على arXiv نُشرت في أغسطس 2023، وكانت Qingyun Wu مؤلفتها الأولى وChi Wang ضمن المؤلفين مع باحثين من Penn State University وUniversity of Washington.
+- لا. مستودع microsoft/autogen مؤرشف ولم يعد يُصان: لا إصلاحات أخطاء أو أمنية ولا ميزات أو دعم. دخل وضع الصيانة في أكتوبر 2025 ووُسم مؤرشفًا في أكتوبر 2026. خليفته Microsoft Agent Framework.
+- AG2 مشروع منفصل بدأه مؤلفا AutoGen الأصليان (Chi Wang وQingyun Wu) أواخر 2024 بعد مغادرتهما Microsoft. AG2 1.0 إطار أُعيد تصميمه يُستورد باسم `ag2` وليس ترقية مباشرة؛ الكود الذي يستخدم `import autogen` يتبع AG2 Classic. كلاهما بترخيص Apache 2.0.
+- لدى مستودع microsoft/autogen أكثر من ${st.ar('autogen', 'bare')} نجمة على GitHub.
+- نعم. تحتوي حزمة Extensions على عميل Ollama، ويمكن توجيه عميل OpenAI إلى خوادم محلية متوافقة مع OpenAI. تعتمد النتائج على قدرة نموذجك على استدعاء الأدوات.
+- ليس على microsoft/autogen المؤرشف. اختر Microsoft Agent Framework للمسار المدعوم من Microsoft، أو AG2 لمشروع مفتوح المصدر يُطوَّر باستقلال.
+- ما أحدث إصدار من AutoGen؟
+- آخر إصدار موسوم في مستودع Microsoft هو python-v0.7.5 بتاريخ 30 سبتمبر 2025، و`autogen-agentchat` على PyPI عند 0.7.5. يُرقَّم AG2 بشكل منفصل: صدر الإصدار 1.4.1 في 6 ديسمبر 2026.
+- كيف أنتقل من AutoGen إلى Microsoft Agent Framework؟
+- اتبع دليل الترحيل من Microsoft. يقابل `AssistantAgent` العنصرَ `Agent` الذي يواصل استدعاء الأدوات حتى يستطيع الإجابة، وتتحول الفرق إلى مسارات عمل قائمة على الرسوم البيانية بمنشئات مثل `SequentialBuilder` و`MagenticBuilder`. يذكر الدليل أن أدوات تنفيذ الكود المحلي مخطط لها في إصدار لاحق، فتحقق من ذلك
+- هل توجد واجهة جاهزة لـ AutoGen؟
+- نعم، AutoGen Studio (`pip install -U autogenstudio`). تصفه وثائقه بأنه نموذج بحثي لبناء فرق العملاء واختبارها، وليس تطبيقًا للإنتاج.
+- مستودع المصدر وملفات الترخيص (LICENSE وLICENSE-CODE) وإشعار الأرشفة وإرشادات الترحيل.
+- مشروع AG2: الإصدار 1.x والتثبيت والعلاقة مع AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- دليل الترحيل من AutoGen إلى Microsoft Agent Framework
+- مقابلة الميزات مع الخليفة.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic على GitHub
+- واجهة على نمط AutoGen منشورة باسم `autogen` وفي وضع الصيانة.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- بروتوكول Memory وListMemory والذاكرة المتجهية.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat على PyPI
+- إصدارات الحزمة وتواريخها.
+- AutoGen 리뷰: 아카이브 상태와 AG2 포크
+- AutoGen 리뷰: Microsoft 아카이브와 AG2
+- AutoGen은 원래 Microsoft Research가 개발한 오픈 소스 Python 멀티 에이전트 프레임워크로, 코드를 작성하고 실행하는 에이전트를 포함한 여러 대화형 에이전트를 조율합니다. **microsoft/autogen 저장소는 현재 아카이브되었으며, Microsoft는 버그 수정, 보안 수정, 새 기능, 지원을 제공하지 않는다고 명시합니다.** 후속은 Microsoft Agent Framework이며, 원저자들이 이끄는 별도 프로젝트 AG2는 활발히 개발되고 있습니다. 이 리뷰는 원래의 AutoGen과 AG2를 다루며,
+- AutoGen 리뷰: Microsoft가 프레임워크를 아카이브했습니다. 그 의미, AG2와 Microsoft Agent Framework의 차이, RAG, Docker, 비용을 설명합니다.
+- AutoGen은 Microsoft Research가 처음 만든 무료 오픈 소스 멀티 에이전트 프레임워크입니다. Microsoft 저장소는 현재 아카이브되어 버그 수정과 보안 수정을 받지 않습니다. Microsoft는 신규 사용자에게 Microsoft Agent Framework(2026년 4월 정식 출시)를 안내하며, 원저자들이 이끄는 AG2는 별도로 개발됩니다.
+- 아닙니다. microsoft/autogen 저장소는 아카이브되었고, Microsoft는 버그 수정, 보안 수정, 새 기능, 지원을 제공하지 않는다고 명시합니다. Microsoft의 대체재는 Microsoft Agent Framework입니다. 원저자들은 2024년 말 Microsoft를 떠나 AG2로 독립적으로 개발을 이어가고 있습니다.
+- 기원: Microsoft Research. 2023년 8월 arXiv 논문으로 소개(제1저자 Qingyun Wu, 저자에 Chi Wang 포함)
+- 2025년 10월부터 유지보수 모드, 2026년 10월에 아카이브(유지 관리 종료)로 표시
+- AG2: 원저자들의 독립 프로젝트. 버전 1.0(2026년 7월)은 `ag2`로 가져오는 재설계 프레임워크
+- microsoft/autogen의 GitHub 스타 ${st.ko('autogen', 'bare')}개 이상
+- Microsoft 저장소의 마지막 태그 릴리스: python-v0.7.5(2025년 9월 30일)
+- AutoGen은 Microsoft Research에서 시작된 무료 오픈 소스 Python 멀티 에이전트 프레임워크이지만 현재 Microsoft가 아카이브했으며, Microsoft Agent Framework를 안내하고 AG2는 별도로 계속됩니다.
+- Microsoft Research에서 시작. 2023년 8월 공개된 arXiv 논문으로 소개되었고 제1저자는 Qingyun Wu이며 Chi Wang도 저자
+- microsoft/autogen 저장소는 아카이브됨: 버그 수정, 보안 수정, 새 기능, 지원이 없으며 Microsoft는 프로덕션 사용을 권하지 않음
+- AG2(ag2.ai): 원저자들이 2024년 말 시작한 별도 프로젝트. AG2 1.0은 `ag2`로 가져오는 재설계이며 기존 API는 AG2 Classic으로 이어짐
+- microsoft/autogen 저장소의 GitHub 스타 ${st.ko('autogen', 'bare')}개 이상
+- Microsoft의 AutoGen 저장소는 아카이브되었습니다. Microsoft는 프로젝트와 종속성의 취약점이 해결되지 않은 채 남을 수 있다고 밝힙니다. 특히 민감한 데이터를 다룬다면 계속 사용하기 전에 위험을 평가하십시오.
+- AutoGen은 Python 코드를 작성해 사용하는 프레임워크이며 내려받는 앱이 아닙니다. 2024년 이후 Microsoft의 아카이브된 AutoGen, Microsoft Agent Framework, AG2의 세 갈래로 나뉘었습니다. 이 리뷰는 원래의 microsoft/autogen을 다루고 각 후속의 차이를 설명합니다.
+- **AutoGen은 Microsoft Research에서 시작되어 2023년 8월 공개된 arXiv 논문으로 소개되었으며, 제1저자는 Qingyun Wu이고 Chi Wang도 저자입니다.** Penn State University와 University of Washington 연구자도 참여했습니다. 코더, 비평가, 코드를 실행할 수 있는 사용자 프록시 같은 에이전트가 작업이 수렴할 때까지 메시지를 주고받는 대화 중심 방식을 알렸습니다.
+- 2024년 9월에서 11월 사이 Chi Wang과 Qingyun Wu는 Microsoft를 떠나 AG2AI를 설립하고, 한 회사의 로드맵 밖에서 개발하기 위해 코드를 AG2로 포크했습니다. AG2는 v0.3부터 Apache 2.0 라이선스를 사용합니다. 2026년 7월 버전 1.0에서 AG2는 `ag2`로 가져오는 새로운 프로토콜 기반 프레임워크(Python 3.11 이상)가 되었고, AutoGen 방식 API는 [AG2 Classic](https://github.com/ag2ai/ag2-classic)으로 옮겨졌습니다. PyPI에
+- Microsoft는 자체 로드맵으로 `microsoft/autogen`을 이어가며 v0.4 아키텍처 재작성(Core, AgentChat, Extensions 계층)을 내놓은 뒤, 2025년 10월 유지보수 모드로 전환했고 이후 아카이브했습니다. 후속은 AutoGen과 Semantic Kernel을 통합한 Microsoft Agent Framework(MAF)로, 2026년 4월 2일 정식 출시되었습니다.
+- AG2 재설계, 기존 API는 AG2 Classic으로 이동
+- Microsoft가 microsoft/autogen을 아카이브: 수정 제공 종료
+- AutoGen, AG2, Microsoft Agent Framework는 뿌리가 같은 별개의 프로젝트입니다. 패키지 이름이 중요합니다. `autogen-agentchat`은 Microsoft의 AutoGen, PyPI의 `autogen`은 AG2 Classic, `ag2`는 AG2 1.x이며, `pyautogen`은 현재 `autogen-agentchat`을 가리키는 프록시 패키지입니다. 설치 전에 튜토리얼이 어느 것을 말하는지 확인하십시오.
+- 지원합니다. AgentChat의 Memory 프로토콜을 통해 에이전트가 관련 항목을 검색해 컨텍스트에 추가한 뒤 답합니다. `ListMemory`는 시간순의 간단한 예이고, `ChromaDBVectorMemory`(`autogen-ext[chromadb]` 설치)는 벡터 유사도로 텍스트를 저장하고 검색합니다. Redis 기반 메모리도 있습니다. 문서 로딩과 분할은 직접 처리해야 합니다. [메모리와 RAG 가이드](https://microsoft.github.io/autogen/stable/user-guide/agentchat-use
+- `UserProxyAgent`는 사람을 팀에 참여시킵니다. 입력을 요청하므로 에이전트가 계속하기 전에 단계를 승인하거나 수정할 수 있습니다. 무한 반복을 막으려면 종료 조건과 메시지 수 제한을 함께 설정하십시오.
+- Extensions 패키지에는 Ollama 클라이언트(`autogen-ext[ollama]`)가 있고, OpenAI 클라이언트는 호환 로컬 서버를 가리킬 수 있습니다. AutoGen Studio는 에이전트 팀을 시험 제작하는 웹 UI이며, 문서에서는 프로덕션용이 아닌 연구용 프로토타입이라고 설명합니다. AgentChat은 OpenTelemetry 기반 추적도 문서화합니다.
+- 전체 API 참조와 지원 모델 제공업체는 [AutoGen 공식 문서](https://microsoft.github.io/autogen/)에 있습니다. 프로젝트가 아카이브되었으므로 새 작업에는 Microsoft Agent Framework로의 [마이그레이션 가이드](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)를 사용하십시오.
+- **AutoGen 자체는 완전히 무료이며 Microsoft는 유료 플랜이나 호스팅 제품을 제공하지 않습니다**. 이는 LangChain의 유료 LangSmith와 다릅니다. 실제 비용은 연결하는 모델의 사용료이며 제공업체가 청구합니다. 에이전트 팀은 모델 호출이 많으므로 종료 조건을 설정하고 토큰 사용량을 확인하십시오.
+- AG2도 Apache 2.0 라이선스의 무료 오픈 소스입니다
+- 출처: [microsoft/autogen 저장소](https://github.com/microsoft/autogen)와 [Microsoft Agent Framework 문서](https://learn.microsoft.com/en-us/agent-framework/). 추가로 연결하는 Azure 서비스는 별도 청구됩니다.
+- **AutoGen 설치는 pip 명령 하나면 되며 계정이나 라이선스 키가 필요 없습니다.** 다만 아카이브되었으므로 새 프로젝트는 [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)나 [AG2](https://github.com/ag2ai/ag2)로 시작하고, AutoGen은 기존 코드에만 사용하십시오.
+- 코드 실행 워크플로의 경우, 샌드박스 처리된 실행기(문서에 안내된 샌드박스 방식인 Docker)를 기반으로 하는 `CodeExecutorAgent`를 추가하여, 생성된 코드가 호스트 머신이 아닌 격리된 환경에서 실행되도록 합니다.
+- API는 [공식 문서](https://microsoft.github.io/autogen/)를 참고하고, 기존 프로젝트는 추가 수정 계획이 없으므로 `autogen-agentchat` 0.7.5로 고정하십시오.
+- 생성된 코드는 격리된 실행기에서만 실행하십시오. AutoGen의 `DockerCommandLineCodeExecutor`는 컨테이너 안에서 명령을 실행합니다(기본 이미지 `python:3-slim`, `autogen-ext[docker]` 설치). `LocalCommandLineCodeExecutor`는 내 컴퓨터에서 직접 실행합니다. 컨테이너는 위험을 낮추지만 없애지는 못하며, AutoGen은 더 이상 보안 수정을 받지 않습니다.
+- **AutoGen은 이미 사용 중이라 마이그레이션 시간이 필요하거나 대화형 에이전트 방식을 연구하는 팀에 맞습니다.** 새 프로젝트는 활발한 두 후속을 먼저 비교하십시오.
+- 새 프로덕션 프로젝트를 시작하는 경우: 아카이브된 AutoGen을 피하고 [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)를 사용하십시오
+- 보안 수정, 지원, 장기적인 API 안정성이 필요한 경우: 아카이브된 저장소는 어느 것도 제공하지 않으므로 Microsoft Agent Framework를 검토하십시오
+- **새 프로덕션 프로젝트를 AutoGen으로 시작하지 마십시오. Microsoft 저장소는 아카이브되었고 보안 수정이 없습니다.** 다음 상황에서는 다른 도구가 낫습니다.
+- Microsoft가 관리하는 제품에 대한 Microsoft 엔터프라이즈 지원 약속이나 장기 API 안정성 보장이 필요한 팀——Microsoft는 Agent Framework가 안정적인 API와 장기 지원을 제공한다고 설명하며 AutoGen은 그렇지 않음
+- 이는 Microsoft 자체의 아카이브 공지와 Microsoft Agent Framework로의 안내를 반영한 것이며 코드 품질에 대한 편집 판단이 아닙니다. AutoGen이 알린 대화 중심의 코드 실행 방식은 이 분야 전체에 영향을 주었습니다.
+- 이러한 오해는 AutoGen을 후속작과 혼동하거나, 프로젝트가 아카이브된 사실을 놓치는 데서 비롯됩니다.
+- Microsoft가 저장소를 아카이브했습니다. 버그 수정, 보안 수정, 새 기능이 없습니다. [마이그레이션 가이드](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)를 따라 Microsoft Agent Framework나 AG2로 시작하십시오.
+- AutoGen은 Microsoft Research에서 시작되어 2023년 8월 공개된 arXiv 논문으로 소개되었습니다. 제1저자는 Qingyun Wu이며 Chi Wang과 Penn State University, University of Washington 연구자들이 함께 저자로 참여했습니다.
+- 아닙니다. microsoft/autogen 저장소는 아카이브되어 더 이상 유지 관리되지 않습니다. 버그 수정, 보안 수정, 새 기능, 지원이 없습니다. 2025년 10월 유지보수 모드에 들어갔고 2026년 10월 아카이브로 표시되었습니다. 후속은 Microsoft Agent Framework입니다.
+- AG2는 AutoGen 원저자(Chi Wang, Qingyun Wu)가 Microsoft를 떠난 뒤 2024년 말 시작한 별도 프로젝트입니다. AG2 1.0은 `ag2`로 가져오는 재설계 프레임워크라 그대로 업그레이드할 수 없으며, `import autogen`을 쓰는 코드는 AG2 Classic에 해당합니다. 둘 다 Apache 2.0 라이선스입니다.
+- microsoft/autogen 저장소의 GitHub 스타는 ${st.ko('autogen', 'bare')}개 이상입니다.
+- 가능합니다. Extensions 패키지에 Ollama 클라이언트가 있고 OpenAI 클라이언트는 OpenAI 호환 로컬 서버를 가리킬 수 있습니다. 결과는 모델의 도구 호출 처리 능력에 달려 있습니다.
+- 아카이브된 microsoft/autogen으로는 시작하지 마십시오. Microsoft가 지원하는 경로는 Microsoft Agent Framework, 독립적으로 개발되는 오픈 소스는 AG2를 선택하십시오.
+- Microsoft 저장소의 마지막 태그 릴리스는 2025년 9월 30일의 python-v0.7.5이며 PyPI의 `autogen-agentchat`도 0.7.5입니다. AG2는 버전 체계가 별도이며 1.4.1이 2026년 12월 6일 출시되었습니다.
+- AutoGen에서 Microsoft Agent Framework로 어떻게 옮깁니까
+- Microsoft의 마이그레이션 가이드를 따르십시오. `AssistantAgent`는 `Agent`에 대응하며 `Agent`는 답할 수 있을 때까지 도구를 호출합니다. 팀은 `SequentialBuilder`, `MagenticBuilder` 같은 빌더를 쓰는 그래프 기반 워크플로가 됩니다. 가이드는 로컬 코드 실행 도구가 이후 버전에 예정되어 있다고 하므로, 에이전트가 코드를 실행한다면 먼저 확인하십시오.
+- 네, AutoGen Studio(`pip install -U autogenstudio`)입니다. 문서는 이를 에이전트 팀을 만들고 시험하는 연구용 프로토타입이며 프로덕션 앱이 아니라고 설명합니다.
+- 소스 저장소, 라이선스 파일(LICENSE, LICENSE-CODE), 아카이브 공지와 마이그레이션 안내.
+- AG2 프로젝트: AG2 1.x, 설치 방법, AG2 Classic과의 관계.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- AutoGen에서 Microsoft Agent Framework로의 마이그레이션 가이드
+- https://github.com/ag2ai/ag2-classic
+- GitHub의 ag2ai/ag2-classic
+- `autogen`으로 배포되는 AutoGen 방식 API(유지보수 모드).
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memory 프로토콜, ListMemory, 벡터 메모리.
+- https://pypi.org/project/autogen-agentchat/
+
+## 2026-12-13 (vs origin/main)
+- @/lib/power-local-llm/app-facts
+- AutoGen Review: Archived Status & the AG2 Fork
+- AutoGen Review: Archived by Microsoft, AG2 Goes On
+- AutoGen is an open-source, Python multi-agent framework originally built by Microsoft Research for LLM applications that coordinate several conversational agents, including agents that write and execute code. **The microsoft/autogen repository is now archived: Microsoft states that it provides no bu
+- AutoGen review: Microsoft has archived the framework. What that means, how AG2 and Microsoft Agent Framework differ, plus RAG, Docker and cost.
+- AutoGen is a free, open-source multi-agent framework originally created by Microsoft Research. The Microsoft repository is now archived and receives no bug or security fixes. Microsoft points new users to the Microsoft Agent Framework (generally available since April 2026), while AG2, led by AutoGen
+- No. The microsoft/autogen repository is archived, and Microsoft states that it provides no bug fixes, security fixes, new features or support. Microsoft's replacement is the Microsoft Agent Framework. AutoGen's original creators left Microsoft in late 2024 and continue independently with AG2.
+- Origin: Microsoft Research, described in an arXiv paper (August 2023) with Qingyun Wu as first author and Chi Wang among the authors
+- Maintenance mode from October 2025; marked archived and no longer maintained in October 2026
+- AG2: independent project by the original authors; version 1.0 (July 2026) is a redesigned framework imported as `ag2`
+- More than ${st.en('autogen', 'bare')} GitHub stars on microsoft/autogen
+- Last tagged release on the Microsoft repository: python-v0.7.5 (30 September 2025)
+- AutoGen is a free, open-source Python framework for multi-agent LLM applications from Microsoft Research that Microsoft has now archived, pointing new users to the Microsoft Agent Framework, while AG2 continues separately.
+- Originated at Microsoft Research; described in an arXiv paper published August 2023, with Qingyun Wu as first author and Chi Wang among the authors
+- The microsoft/autogen repository is archived: Microsoft provides no bug fixes, security fixes, new features or support, and advises against production use
+- AG2 (ag2.ai): a separate project started in late 2024 by AutoGen's original authors; AG2 1.0 is a redesign imported as `ag2`, and the classic AutoGen-style API lives on as AG2 Classic
+- More than ${st.en('autogen', 'bare')} GitHub stars on the microsoft/autogen repository
+- The Microsoft AutoGen repository is archived. Microsoft states that vulnerabilities in it and in its dependencies may remain unaddressed, so assess that risk before you keep using it, especially with sensitive data.
+- AutoGen is a framework you write Python against, not a downloadable app. Since 2024 it has split into three efforts: Microsoft's archived AutoGen, the Microsoft Agent Framework and the AG2 project. This review is scoped to the original microsoft/autogen project and states where each successor differ
+- **AutoGen originated at Microsoft Research and was described in an arXiv paper published in August 2023, with Qingyun Wu as first author and Chi Wang among the authors.** The work also involved researchers at Penn State University and the University of Washington. It introduced a conversation-driven
+- In September to November 2024, Chi Wang and Qingyun Wu left Microsoft and founded AG2AI, forking the codebase into a project called AG2 to develop it outside a single company's roadmap. AG2 uses the Apache 2.0 license from v0.3 onward. With version 1.0 in July 2026, AG2 became a new protocol-driven 
+- Microsoft continued the `microsoft/autogen` repository under its own roadmap, shipped the v0.4 architectural rewrite (Core, AgentChat and Extensions layers), moved the project to maintenance mode in October 2025 and then archived it. Its successor is the Microsoft Agent Framework (MAF), a convergenc
+- AG2 becomes a redesigned framework; the classic API moves to AG2 Classic
+- Microsoft marks microsoft/autogen archived: no bug or security fixes
+- AutoGen, AG2 and the Microsoft Agent Framework are three distinct projects with shared ancestry. Package names matter: `autogen-agentchat` is Microsoft's AutoGen, `autogen` on PyPI is AG2 Classic, `ag2` is AG2 1.x, and `pyautogen` is now a proxy package for `autogen-agentchat`. Check which one a tut
+- Does AutoGen support RAG?
+- Yes, through the AgentChat Memory protocol: an agent retrieves relevant entries and adds them to its context before it answers. `ListMemory` is the simple chronological example, and `ChromaDBVectorMemory` (install `autogen-ext[chromadb]`) stores and searches text by vector similarity; a Redis-based 
+- A `UserProxyAgent` puts a person into the team: it asks for input, so you can approve or correct a step before the agents continue. Combine it with a termination condition and a message limit so a conversation cannot loop without end.
+- Local models, Studio and tracing
+- The Extensions package includes an Ollama client (`autogen-ext[ollama]`), and the OpenAI client can point at compatible local servers. AutoGen Studio is a web interface for prototyping agent teams; its own documentation says it is a research prototype that is not meant for production. AgentChat also
+- The [official AutoGen documentation](https://microsoft.github.io/autogen/) holds the full API reference and supported model providers. Because the project is archived, use the [migration guide](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/) to the Microsoft Agent Fr
+- **AutoGen itself is completely free: Microsoft offers no paid tier or hosted product for it**, unlike LangChain's paid LangSmith. The real cost is the model you connect, billed by your provider. Agent teams send many model calls, so set termination conditions and watch token usage.
+- AG2 is likewise free and open-source under the Apache 2.0 license
+- Separate project, original authors
+- Source: the [microsoft/autogen repository](https://github.com/microsoft/autogen) and the [Microsoft Agent Framework documentation](https://learn.microsoft.com/en-us/agent-framework/). Azure services you attach are billed separately.
+- **Installing AutoGen takes one pip command, with no account or license key.** Because the project is archived, start a new project on the [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) or [AG2](https://github.com/ag2ai/ag2) instead, and use AutoGen only for existing 
+- For code-execution workflows, add a `CodeExecutorAgent` backed by a sandboxed executor (Docker is the documented sandbox option) so generated code runs in isolation, not on the host machine.
+- Read the [official AutoGen documentation](https://microsoft.github.io/autogen/) for the API reference, and pin `autogen-agentchat` 0.7.5 in existing projects, since no further fixes are planned.
+- Run generated code only in an isolated executor. AutoGen includes `DockerCommandLineCodeExecutor`, which runs commands inside a container (default image `python:3-slim`; install `autogen-ext[docker]`). `LocalCommandLineCodeExecutor` runs them directly on your machine. A container lowers the risk but
+- **AutoGen fits teams that already run it and need time to migrate, or that study its conversation-driven agent pattern.** New projects should compare the two active successors first.
+- You are starting a new production project: avoid the archived AutoGen and use the [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) instead
+- You need security fixes, support or long-term API stability: the archived repository provides none, so look at the Microsoft Agent Framework
+- **Do not start a new production project on AutoGen: the Microsoft repository is archived and gets no security fixes.** These are the situations where another tool is the better choice.
+- A team that needs Microsoft enterprise support commitments or long-term API stability guarantees on a Microsoft-maintained product — Microsoft describes the Agent Framework as offering stable APIs and long-term support, which AutoGen does not
+- This reflects Microsoft's own archive notice and its redirection of users to the Microsoft Agent Framework, not an editorial judgment about code quality. The conversation-driven, code-execution pattern AutoGen introduced influenced the whole category.
+- Active project, original authors
+- These mistakes come from conflating AutoGen with its successors, or missing that the project is archived.
+- Microsoft archived the repository: no bug fixes, security fixes or new features. Start on the Microsoft Agent Framework or AG2, following the [migration guide](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- AutoGen originated at Microsoft Research and was described in an arXiv paper published in August 2023, with Qingyun Wu as first author and Chi Wang among the authors, alongside researchers at Penn State University and the University of Washington.
+- No. Microsoft's microsoft/autogen repository is archived and no longer maintained: no bug fixes, security fixes, new features or support. It entered maintenance mode in October 2025 and was marked archived in October 2026. Microsoft's successor is the Microsoft Agent Framework.
+- AG2 is a separate project started in late 2024 by AutoGen's original authors (Chi Wang and Qingyun Wu) after they left Microsoft. AG2 1.0 is a redesigned framework imported as `ag2`, not a drop-in upgrade; code that uses `import autogen` belongs to AG2 Classic. Both use the Apache 2.0 license.
+- The microsoft/autogen repository has more than ${st.en('autogen', 'bare')} GitHub stars.
+- Yes. The Extensions package has an Ollama client, and the OpenAI client can point at OpenAI-compatible local servers. Results depend on how well your model handles tool calls.
+- Not on microsoft/autogen, which is archived. Choose the Microsoft Agent Framework for Microsoft's supported path, or AG2 for an independently developed open-source project.
+- What is the latest AutoGen version?
+- The last tagged release on the Microsoft repository is python-v0.7.5 from 30 September 2025, and `autogen-agentchat` on PyPI is at 0.7.5. AG2 is versioned separately: version 1.4.1 was released on 6 December 2026.
+- How do you migrate from AutoGen to Microsoft Agent Framework?
+- Follow Microsoft's migration guide. `AssistantAgent` maps to `Agent`, which keeps calling tools until it can answer, and teams map to graph-based workflows with builders such as `SequentialBuilder` and `MagenticBuilder`. The guide notes that local code execution tools are planned for a later Agent F
+- Is there a ready-made user interface for AutoGen?
+- Yes, AutoGen Studio (`pip install -U autogenstudio`). Its documentation calls it a research prototype for building and testing agent teams, not a production application.
+- What is AutoGen used for?
+- Tasks that split across several agent roles, such as writing and running code with a reviewer. The [official AgentChat documentation](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/) walks through examples for travel planning, company research and literature review.
+- How does AutoGen differ from MetaGPT?
+- AutoGen lets you define your own agents and how they talk to each other. [MetaGPT](/power-local-llm/metagpt-review) models a software company, with roles such as product manager, architect and engineer following set procedures.
+- The source repository, license files (LICENSE, LICENSE-CODE), archive notice and migration guidance.
+- The AG2 project: AG2 1.x, installation and the relationship to AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- AutoGen to Microsoft Agent Framework migration guide
+- Feature mapping from AutoGen to the successor.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic on GitHub
+- The AutoGen-style API, published as `autogen`, in maintenance mode.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memory protocol, ListMemory and vector memory.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat on PyPI
+- Package versions and release dates.
+- AutoGen-Rezension: Archiviert & der AG2-Fork
+- AutoGen-Rezension: Von Microsoft archiviert, AG2
+- AutoGen ist ein quelloffenes Python-Framework für Multi-Agenten-LLM-Anwendungen, ursprünglich von Microsoft Research entwickelt, das mehrere konversationelle Agenten koordiniert, darunter Agenten, die Code schreiben und ausführen. **Das Repository microsoft/autogen ist inzwischen archiviert: Laut Mi
+- AutoGen-Rezension: Microsoft hat das Framework archiviert. Was das bedeutet, wie sich AG2 und Microsoft Agent Framework unterscheiden, RAG und Kosten.
+- AutoGen ist ein kostenloses, quelloffenes Multi-Agenten-Framework, ursprünglich von Microsoft Research entwickelt. Das Microsoft-Repository ist inzwischen archiviert und erhält weder Bugfixes noch Sicherheitsupdates. Microsoft verweist neue Nutzer auf das Microsoft Agent Framework (allgemein verfügb
+- Nein. Das Repository microsoft/autogen ist archiviert, und laut Microsoft gibt es keine Bugfixes, Sicherheitsupdates, neuen Funktionen oder Support mehr. Ersatz von Microsoft ist das Microsoft Agent Framework. Die ursprünglichen Entwickler verließen Microsoft Ende 2024 und arbeiten unabhängig an AG2
+- Ursprung: Microsoft Research, beschrieben in einem arXiv-Papier (August 2023) mit Qingyun Wu als Erstautorin und Chi Wang unter den Autoren
+- Ab Oktober 2025 im Wartungsmodus; im Oktober 2026 als archiviert und nicht mehr gepflegt markiert
+- AG2: eigenständiges Projekt der ursprünglichen Autoren; Version 1.0 (Juli 2026) ist ein neu gestaltetes Framework mit dem Import `ag2`
+- Mehr als ${st.de('autogen', 'bare')} GitHub-Sterne für microsoft/autogen
+- Letztes getaggtes Release im Microsoft-Repository: python-v0.7.5 (30. September 2025)
+- AutoGen ist ein kostenloses, quelloffenes Python-Framework für Multi-Agenten-LLM-Anwendungen von Microsoft Research, das Microsoft inzwischen archiviert hat; neue Nutzer werden an das Microsoft Agent Framework verwiesen, während AG2 separat weiterläuft.
+- Entstand bei Microsoft Research; beschrieben in einem im August 2023 veröffentlichten arXiv-Papier, mit Qingyun Wu als Erstautorin und Chi Wang unter den Autoren
+- Das Repository microsoft/autogen ist archiviert: keine Bugfixes, Sicherheitsupdates, neuen Funktionen oder Support; Microsoft rät von produktivem Einsatz ab
+- AG2 (ag2.ai): ein eigenständiges Projekt, Ende 2024 von den ursprünglichen AutoGen-Autoren gestartet; AG2 1.0 ist eine Neugestaltung mit dem Import `ag2`, die klassische API lebt als AG2 Classic weiter
+- Mehr als ${st.de('autogen', 'bare')} GitHub-Sterne für das Repository microsoft/autogen
+- Das AutoGen-Repository von Microsoft ist archiviert. Laut Microsoft können Schwachstellen darin und in den Abhängigkeiten ungelöst bleiben. Wägen Sie dieses Risiko ab, bevor Sie es weiter einsetzen, besonders mit sensiblen Daten.
+- AutoGen ist ein Framework, gegen das man Python-Code schreibt, keine herunterladbare App. Seit 2024 hat es sich in drei Vorhaben aufgeteilt: Microsofts archiviertes AutoGen, das Microsoft Agent Framework und das Projekt AG2. Diese Bewertung konzentriert sich auf das ursprüngliche Projekt microsoft/a
+- **AutoGen entstand bei Microsoft Research und wurde in einem im August 2023 veröffentlichten arXiv-Papier beschrieben, mit Qingyun Wu als Erstautorin und Chi Wang unter den Autoren.** Beteiligt waren auch Forscher der Penn State University und der University of Washington. Das Framework führte ein k
+- Zwischen September und November 2024 verließen Chi Wang und Qingyun Wu Microsoft, gründeten AG2AI und forkten den Code zum Projekt AG2, um außerhalb der Roadmap eines einzelnen Unternehmens zu entwickeln. AG2 nutzt ab v0.3 die Apache-2.0-Lizenz. Mit Version 1.0 im Juli 2026 wurde AG2 zu einem neuen,
+- Microsoft führte das Repository `microsoft/autogen` unter eigener Roadmap weiter, veröffentlichte die Neuentwicklung v0.4 (Schichten Core, AgentChat und Extensions), versetzte das Projekt im Oktober 2025 in den Wartungsmodus und archivierte es schließlich. Nachfolger ist das Microsoft Agent Framewor
+- AG2 wird neu gestaltet; die klassische API wandert zu AG2 Classic
+- Microsoft markiert microsoft/autogen als archiviert: keine Fixes mehr
+- AutoGen, AG2 und das Microsoft Agent Framework sind drei eigenständige Projekte mit gemeinsamer Herkunft. Die Paketnamen sind entscheidend: `autogen-agentchat` ist Microsofts AutoGen, `autogen` auf PyPI ist AG2 Classic, `ag2` ist AG2 1.x, und `pyautogen` ist heute ein Proxy-Paket für `autogen-agentc
+- Ja, über das Memory-Protokoll von AgentChat: Ein Agent ruft passende Einträge ab und fügt sie vor der Antwort seinem Kontext hinzu. `ListMemory` ist das einfache chronologische Beispiel, `ChromaDBVectorMemory` (Installation `autogen-ext[chromadb]`) speichert und durchsucht Text nach Vektorähnlichkei
+- Ein `UserProxyAgent` holt eine Person ins Team: Er fragt nach Eingaben, sodass Sie einen Schritt freigeben oder korrigieren können, bevor die Agenten fortfahren. Kombinieren Sie ihn mit einer Abbruchbedingung und einem Nachrichtenlimit, damit keine Endlosschleife entsteht.
+- Lokale Modelle, Studio und Tracing
+- Das Extensions-Paket enthält einen Ollama-Client (`autogen-ext[ollama]`), und der OpenAI-Client kann auf kompatible lokale Server zeigen. AutoGen Studio ist eine Weboberfläche zum Prototyping von Agententeams; laut eigener Dokumentation ein Forschungsprototyp, nicht für den Produktivbetrieb. AgentCh
+- Die [offizielle AutoGen-Dokumentation](https://microsoft.github.io/autogen/) enthält die vollständige API-Referenz und die unterstützten Modellanbieter. Da das Projekt archiviert ist, nutzen Sie für neue Arbeit den [Migrationsleitfaden](https://learn.microsoft.com/en-us/agent-framework/migration-gui
+- **AutoGen selbst ist vollständig kostenlos: Microsoft bietet dafür weder eine kostenpflichtige Stufe noch ein gehostetes Produkt an**, anders als LangChain mit LangSmith. Die realen Kosten entstehen durch das angebundene Modell und werden vom Anbieter berechnet. Agententeams erzeugen viele Modellauf
+- AG2 ist ebenfalls kostenlos und quelloffen unter der Apache-2.0-Lizenz
+- Separates Projekt der Originalautoren
+- Quelle: das [Repository microsoft/autogen](https://github.com/microsoft/autogen) und die [Dokumentation des Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). Angebundene Azure-Dienste werden separat abgerechnet.
+- **Die Installation von AutoGen erfordert nur einen pip-Befehl, ohne Konto oder Lizenzschlüssel.** Da das Projekt archiviert ist, starten Sie neue Projekte besser mit dem [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) oder [AG2](https://github.com/ag2ai/ag2) und nutze
+- Für Code-Ausführungs-Workflows einen `CodeExecutorAgent` mit gesandboxtem Executor hinzufügen (Docker ist die dokumentierte Sandbox-Option), damit generierter Code isoliert läuft, nicht auf der Host-Maschine.
+- Lesen Sie die [offizielle AutoGen-Dokumentation](https://microsoft.github.io/autogen/) zur API und fixieren Sie in bestehenden Projekten `autogen-agentchat` 0.7.5, da keine weiteren Fixes geplant sind.
+- Führen Sie generierten Code nur in einem isolierten Executor aus. AutoGen bietet `DockerCommandLineCodeExecutor`, der Befehle in einem Container ausführt (Standard-Image `python:3-slim`; Installation `autogen-ext[docker]`). `LocalCommandLineCodeExecutor` führt sie direkt auf Ihrem Rechner aus. Ein C
+- **AutoGen passt zu Teams, die es bereits einsetzen und Zeit für die Migration brauchen, oder die das konversationsgetriebene Agentenmuster untersuchen.** Neue Projekte sollten zuerst die beiden aktiven Nachfolger vergleichen.
+- Sie starten ein neues Produktionsprojekt: Meiden Sie das archivierte AutoGen und nutzen Sie das [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- Sie brauchen Sicherheitsupdates, Support oder langfristige API-Stabilität: Das archivierte Repository bietet nichts davon, prüfen Sie das Microsoft Agent Framework
+- **Starten Sie kein neues Produktionsprojekt auf AutoGen: Das Microsoft-Repository ist archiviert und erhält keine Sicherheitsupdates.** In diesen Situationen ist ein anderes Werkzeug die bessere Wahl.
+- Ein Team, das Microsofts Enterprise-Support-Zusagen oder langfristige API-Stabilitätsgarantien für ein von Microsoft gepflegtes Produkt braucht — laut Microsoft bietet das Agent Framework stabile APIs und langfristigen Support, AutoGen nicht
+- Das beruht auf Microsofts eigenem Archivhinweis und der Weiterleitung der Nutzer zum Microsoft Agent Framework, nicht auf einem redaktionellen Urteil über die Codequalität. Das von AutoGen eingeführte Muster hat die ganze Kategorie beeinflusst.
+- Aktives Projekt der Originalautoren
+- Diese Fehler entstehen dadurch, AutoGen mit seinen Nachfolgern zu verwechseln oder ganz zu übersehen, dass das Projekt archiviert ist.
+- Microsoft hat das Repository archiviert: keine Bugfixes, Sicherheitsupdates oder neuen Funktionen. Starten Sie mit dem Microsoft Agent Framework oder AG2, anhand des [Migrationsleitfadens](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- AutoGen entstand bei Microsoft Research und wurde in einem im August 2023 veröffentlichten arXiv-Papier beschrieben, mit Qingyun Wu als Erstautorin und Chi Wang unter den Autoren, gemeinsam mit Forschern der Penn State University und der University of Washington.
+- Nein. Das Repository microsoft/autogen ist archiviert und wird nicht mehr gepflegt: keine Bugfixes, Sicherheitsupdates, neuen Funktionen oder Support. Seit Oktober 2025 war es im Wartungsmodus, im Oktober 2026 wurde es als archiviert markiert. Nachfolger ist das Microsoft Agent Framework.
+- AG2 ist ein eigenständiges Projekt, Ende 2024 von den ursprünglichen AutoGen-Autoren (Chi Wang und Qingyun Wu) nach ihrem Weggang von Microsoft gestartet. AG2 1.0 ist ein neu gestaltetes Framework mit dem Import `ag2`, kein direktes Upgrade; Code mit `import autogen` gehört zu AG2 Classic. Beide nut
+- Das Repository microsoft/autogen hat mehr als ${st.de('autogen', 'bare')} GitHub-Sterne.
+- Ja. Das Extensions-Paket hat einen Ollama-Client, und der OpenAI-Client kann auf OpenAI-kompatible lokale Server zeigen. Die Ergebnisse hängen davon ab, wie gut Ihr Modell Tool-Aufrufe beherrscht.
+- Nicht auf microsoft/autogen, das archiviert ist. Wählen Sie das Microsoft Agent Framework für den von Microsoft unterstützten Weg oder AG2 für ein unabhängig entwickeltes Open-Source-Projekt.
+- Welche ist die neueste AutoGen-Version?
+- Das letzte getaggte Release im Microsoft-Repository ist python-v0.7.5 vom 30. September 2025, und `autogen-agentchat` steht auf PyPI bei 0.7.5. AG2 wird getrennt versioniert: Version 1.4.1 erschien am 6. Dezember 2026.
+- Wie migriert man von AutoGen zum Microsoft Agent Framework?
+- Folgen Sie Microsofts Migrationsleitfaden. `AssistantAgent` entspricht `Agent`, der Tools aufruft, bis er antworten kann, und Teams werden zu graphbasierten Workflows mit Buildern wie `SequentialBuilder` und `MagenticBuilder`. Laut Leitfaden sind lokale Code-Ausführungstools erst für eine spätere Ve
+- Gibt es eine fertige Oberfläche für AutoGen?
+- Ja, AutoGen Studio (`pip install -U autogenstudio`). Die Dokumentation nennt es einen Forschungsprototyp zum Bauen und Testen von Agententeams, keine Produktivanwendung.
+- Wofür wird AutoGen verwendet?
+- Für Aufgaben, die sich auf mehrere Agentenrollen verteilen, etwa Code schreiben und ausführen mit einem Reviewer. Die [offizielle AgentChat-Dokumentation](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/) zeigt Beispiele für Reiseplanung, Unternehmensrecherche und Literatu
+- Wie unterscheidet sich AutoGen von MetaGPT?
+- Bei AutoGen definieren Sie Ihre Agenten und deren Austausch selbst. [MetaGPT](/de/power-local-llm/metagpt-review) bildet ein Softwareunternehmen ab, in dem Rollen wie Produktmanager, Architekt und Entwickler festen Abläufen folgen.
+- Quell-Repository, Lizenzdateien (LICENSE, LICENSE-CODE), Archivhinweis und Migrationshinweise.
+- Das Projekt AG2: AG2 1.x, Installation und Verhältnis zu AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- Migrationsleitfaden: AutoGen zu Microsoft Agent Framework
+- Zuordnung der Funktionen zum Nachfolger.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic auf GitHub
+- Die AutoGen-artige API, als `autogen` veröffentlicht, im Wartungsmodus.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memory-Protokoll, ListMemory und Vektorspeicher.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat auf PyPI
+- Paketversionen und Veröffentlichungsdaten.
+- Avis AutoGen : projet archivé et fork AG2
+- Avis AutoGen : archivé par Microsoft, quid d'AG2 ?
+- AutoGen est un framework multi-agents open source en Python, conçu à l'origine par Microsoft Research pour des applications LLM qui coordonnent plusieurs agents conversationnels, dont certains écrivent et exécutent du code. **Le dépôt microsoft/autogen est désormais archivé : Microsoft indique ne fo
+- Avis AutoGen : Microsoft a archivé le framework. Ce que cela implique, les différences avec AG2 et Microsoft Agent Framework, le RAG et le coût.
+- AutoGen est un framework multi-agents gratuit et open source créé à l'origine par Microsoft Research. Le dépôt de Microsoft est désormais archivé et ne reçoit plus de corrections de bugs ni de sécurité. Microsoft oriente les nouveaux utilisateurs vers le Microsoft Agent Framework (disponible depuis 
+- Non. Le dépôt microsoft/autogen est archivé et Microsoft indique ne fournir ni corrections de bugs, ni correctifs de sécurité, ni nouveautés, ni support. Le remplaçant de Microsoft est le Microsoft Agent Framework. Les créateurs d'origine ont quitté Microsoft fin 2024 et poursuivent de façon indépen
+- Origine : Microsoft Research, décrit dans un article arXiv (août 2023) avec Qingyun Wu en première autrice et Chi Wang parmi les auteurs
+- En mode maintenance à partir d'octobre 2025 ; marqué archivé et non maintenu en octobre 2026
+- AG2 : projet indépendant des auteurs d'origine ; la version 1.0 (juillet 2026) est un framework repensé importé via `ag2`
+- Plus de ${st.fr('autogen', 'bare')} étoiles GitHub pour microsoft/autogen
+- Dernière version étiquetée du dépôt Microsoft : python-v0.7.5 (30 septembre 2025)
+- AutoGen est un framework Python gratuit et open source pour applications LLM multi-agents, issu de Microsoft Research et désormais archivé par Microsoft, qui oriente vers le Microsoft Agent Framework tandis qu'AG2 continue séparément.
+- Né chez Microsoft Research ; décrit dans un article arXiv publié en août 2023, avec Qingyun Wu en première autrice et Chi Wang parmi les auteurs
+- Le dépôt microsoft/autogen est archivé : ni corrections, ni correctifs de sécurité, ni nouveautés, ni support, et Microsoft déconseille l'usage en production
+- AG2 (ag2.ai) : projet distinct lancé fin 2024 par les auteurs d'origine ; AG2 1.0 est une refonte importée via `ag2`, et l'API classique continue sous le nom AG2 Classic
+- Plus de ${st.fr('autogen', 'bare')} étoiles GitHub pour le dépôt microsoft/autogen
+- Le dépôt AutoGen de Microsoft est archivé. Microsoft indique que des vulnérabilités du projet et de ses dépendances peuvent rester sans correctif : évaluez ce risque avant de continuer à l'utiliser, surtout avec des données sensibles.
+- AutoGen est un framework pour lequel on écrit du Python, pas une application à télécharger. Depuis 2024, il s'est scindé en trois projets : l'AutoGen archivé de Microsoft, le Microsoft Agent Framework et AG2. Cet avis porte sur le projet d'origine microsoft/autogen et précise où chaque successeur di
+- **AutoGen est né chez Microsoft Research et a été décrit dans un article arXiv publié en août 2023, avec Qingyun Wu en première autrice et Chi Wang parmi les auteurs.** Des chercheurs de Penn State University et de l'University of Washington ont aussi participé. Le framework a introduit un modèle co
+- De septembre à novembre 2024, Chi Wang et Qingyun Wu ont quitté Microsoft et fondé AG2AI, en forkant le code pour créer AG2 afin de le développer hors de la feuille de route d'une seule entreprise. AG2 utilise la licence Apache 2.0 à partir de la v0.3. Avec la version 1.0 en juillet 2026, AG2 est de
+- Microsoft a poursuivi le dépôt `microsoft/autogen` selon sa propre feuille de route, publié la réécriture v0.4 (couches Core, AgentChat et Extensions), placé le projet en mode maintenance en octobre 2025, puis l'a archivé. Son successeur est le Microsoft Agent Framework (MAF), convergence d'AutoGen 
+- AG2 est refondu ; l'API classique passe dans AG2 Classic
+- Microsoft archive microsoft/autogen : plus aucun correctif
+- AutoGen, AG2 et le Microsoft Agent Framework sont trois projets distincts issus d'une même base. Les noms de paquets comptent : `autogen-agentchat` est l'AutoGen de Microsoft, `autogen` sur PyPI est AG2 Classic, `ag2` est AG2 1.x, et `pyautogen` est désormais un paquet relais vers `autogen-agentchat
+- AutoGen gère-t-il le RAG ?
+- Oui, via le protocole Memory d'AgentChat : l'agent récupère les entrées pertinentes et les ajoute à son contexte avant de répondre. `ListMemory` est l'exemple chronologique simple, et `ChromaDBVectorMemory` (installez `autogen-ext[chromadb]`) stocke et recherche le texte par similarité vectorielle ;
+- Un `UserProxyAgent` intègre une personne à l'équipe : il demande une saisie, ce qui permet d'approuver ou de corriger une étape avant que les agents continuent. Associez-le à une condition d'arrêt et à une limite de messages pour éviter les boucles sans fin.
+- Modèles locaux, Studio et traçage
+- Le paquet Extensions inclut un client Ollama (`autogen-ext[ollama]`), et le client OpenAI peut viser des serveurs locaux compatibles. AutoGen Studio est une interface web pour prototyper des équipes d'agents ; sa documentation le présente comme un prototype de recherche, non destiné à la production.
+- La [documentation officielle d'AutoGen](https://microsoft.github.io/autogen/) contient la référence complète de l'API et les fournisseurs de modèles pris en charge. Le projet étant archivé, utilisez pour tout nouveau travail le [guide de migration](https://learn.microsoft.com/en-us/agent-framework/m
+- **AutoGen est entièrement gratuit : Microsoft ne propose ni offre payante ni produit hébergé pour ce framework**, contrairement à LangChain avec LangSmith. Le coût réel est celui du modèle connecté, facturé par votre fournisseur. Les équipes d'agents multiplient les appels : définissez des condition
+- AG2 est également gratuit et open source sous licence Apache 2.0
+- Projet distinct des auteurs d'origine
+- Source : le [dépôt microsoft/autogen](https://github.com/microsoft/autogen) et la [documentation du Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). Les services Azure ajoutés sont facturés à part.
+- **L'installation d'AutoGen tient en une commande pip, sans compte ni clé de licence.** Le projet étant archivé, démarrez un nouveau projet avec le [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) ou [AG2](https://github.com/ag2ai/ag2), et réservez AutoGen au code exist
+- Pour des workflows d'exécution de code, ajouter un `CodeExecutorAgent` adossé à un exécuteur isolé (Docker est l'option de bac à sable documentée) afin que le code généré s'exécute en isolation, pas sur la machine hôte.
+- Consultez la [documentation officielle](https://microsoft.github.io/autogen/) pour l'API, et figez `autogen-agentchat` 0.7.5 dans les projets existants, aucun autre correctif n'étant prévu.
+- N'exécutez le code généré que dans un exécuteur isolé. AutoGen fournit `DockerCommandLineCodeExecutor`, qui lance les commandes dans un conteneur (image par défaut `python:3-slim` ; installez `autogen-ext[docker]`). `LocalCommandLineCodeExecutor` les lance directement sur votre machine. Un conteneur
+- **AutoGen convient aux équipes qui l'utilisent déjà et ont besoin de temps pour migrer, ou qui étudient son modèle d'agents conversationnels.** Les nouveaux projets devraient d'abord comparer les deux successeurs actifs.
+- Vous démarrez un nouveau projet de production : évitez l'AutoGen archivé et utilisez le [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- Vous avez besoin de correctifs de sécurité, de support ou d'une API stable à long terme : le dépôt archivé n'en offre aucun, regardez le Microsoft Agent Framework
+- **Ne démarrez pas un nouveau projet de production sur AutoGen : le dépôt de Microsoft est archivé et ne reçoit aucun correctif de sécurité.** Voici les cas où un autre outil est préférable.
+- Une équipe ayant besoin d'engagements de support entreprise Microsoft ou de garanties de stabilité d'API à long terme sur un produit maintenu par Microsoft — selon Microsoft, l'Agent Framework offre des API stables et un support à long terme ; pas AutoGen
+- Cela reflète l'avis d'archivage de Microsoft et sa redirection vers le Microsoft Agent Framework, et non un jugement éditorial sur la qualité du code. Le modèle conversationnel avec exécution de code introduit par AutoGen a influencé toute la catégorie.
+- Projet actif des auteurs d'origine
+- Ces erreurs viennent de la confusion entre AutoGen et ses successeurs, ou d'un archivage du projet passé sous silence.
+- Microsoft a archivé le dépôt : ni corrections, ni correctifs de sécurité, ni nouveautés. Partez du Microsoft Agent Framework ou d'AG2 en suivant le [guide de migration](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- AutoGen est né chez Microsoft Research et a été décrit dans un article arXiv publié en août 2023, avec Qingyun Wu en première autrice et Chi Wang parmi les auteurs, aux côtés de chercheurs de Penn State University et de l'University of Washington.
+- Non. Le dépôt microsoft/autogen est archivé et n'est plus maintenu : ni corrections, ni correctifs de sécurité, ni nouveautés, ni support. Il est passé en mode maintenance en octobre 2025, puis a été marqué archivé en octobre 2026. Le successeur est le Microsoft Agent Framework.
+- AG2 est un projet distinct lancé fin 2024 par les auteurs d'origine d'AutoGen (Chi Wang et Qingyun Wu) après leur départ de Microsoft. AG2 1.0 est un framework repensé importé via `ag2`, pas une mise à niveau directe ; le code avec `import autogen` relève d'AG2 Classic. Les deux sont sous licence Ap
+- Le dépôt microsoft/autogen compte plus de ${st.fr('autogen', 'bare')} étoiles GitHub.
+- Oui. Le paquet Extensions propose un client Ollama, et le client OpenAI peut viser des serveurs locaux compatibles OpenAI. Les résultats dépendent de la capacité du modèle à gérer les appels d'outils.
+- Pas sur microsoft/autogen, qui est archivé. Choisissez le Microsoft Agent Framework pour la voie prise en charge par Microsoft, ou AG2 pour un projet open source développé indépendamment.
+- Quelle est la dernière version d'AutoGen ?
+- La dernière version étiquetée du dépôt Microsoft est python-v0.7.5 du 30 septembre 2025, et `autogen-agentchat` est en 0.7.5 sur PyPI. AG2 a sa propre numérotation : la version 1.4.1 est sortie le 6 décembre 2026.
+- Comment migrer d'AutoGen vers Microsoft Agent Framework ?
+- Suivez le guide de migration de Microsoft. `AssistantAgent` devient `Agent`, qui appelle des outils jusqu'à pouvoir répondre, et les équipes deviennent des workflows en graphe avec des constructeurs comme `SequentialBuilder` et `MagenticBuilder`. Le guide indique que les outils d'exécution de code l
+- Existe-t-il une interface prête à l'emploi pour AutoGen ?
+- Oui, AutoGen Studio (`pip install -U autogenstudio`). Sa documentation le décrit comme un prototype de recherche pour concevoir et tester des équipes d'agents, pas une application de production.
+- Aux tâches réparties entre plusieurs rôles d'agents, par exemple écrire et exécuter du code avec un relecteur. La [documentation officielle d'AgentChat](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/) détaille des exemples : préparation de voyage, recherche sur une entre
+- Quelle différence entre AutoGen et MetaGPT ?
+- Avec AutoGen, vous définissez vous-même les agents et leurs échanges. [MetaGPT](/fr/power-local-llm/metagpt-review) modélise une société de logiciel où des rôles comme chef de produit, architecte et ingénieur suivent des procédures établies.
+- Dépôt source, fichiers de licence (LICENSE, LICENSE-CODE), avis d'archivage et consignes de migration.
+- Le projet AG2 : AG2 1.x, installation et lien avec AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- Guide de migration AutoGen vers Microsoft Agent Framework
+- Correspondance des fonctions avec le successeur.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic sur GitHub
+- L'API de type AutoGen, publiée sous le nom `autogen`, en mode maintenance.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Protocole Memory, ListMemory et mémoire vectorielle.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat sur PyPI
+- Versions du paquet et dates de publication.
+- AutoGenレビュー：アーカイブ化とAG2フォーク
+- AutoGenレビュー：Microsoftがアーカイブ化
+- AutoGenは、もともとMicrosoft Researchが開発したPython製のオープンソース・マルチエージェントフレームワークで、コードを書いて実行するエージェントを含む複数の対話型エージェントを連携させます。**microsoft/autogenリポジトリは現在アーカイブされており、Microsoftはバグ修正、セキュリティ修正、新機能、サポートを提供しないと明記しています。** 後継はMicrosoft Agent Frameworkで、元の作者が率いる別プロジェクトのAG2は活発に開発されています。本レビューは元のAutoGenとAG2を扱います。Microsoft Agent
+- AutoGenレビュー：Microsoftはフレームワークをアーカイブ化しました。影響、AG2やMicrosoft Agent Frameworkとの違い、RAG、Docker、費用を解説します。
+- AutoGenはMicrosoft Researchが開発した無料のオープンソース・マルチエージェントフレームワークです。Microsoftのリポジトリは現在アーカイブされ、バグ修正もセキュリティ修正もありません。Microsoftは新規ユーザーにMicrosoft Agent Framework（2026年4月に一般提供開始）を案内しており、元の作者が率いるAG2は別に開発されています。
+- いいえ。microsoft/autogenリポジトリはアーカイブされており、Microsoftはバグ修正、セキュリティ修正、新機能、サポートを提供しないと明記しています。Microsoftの後継はMicrosoft Agent Frameworkです。元の開発者は2024年末にMicrosoftを離れ、AG2として独自に開発を続けています。
+- 起源：Microsoft Research。2023年8月のarXiv論文で発表（筆頭著者はQingyun Wu氏、Chi Wang氏も著者）
+- 2025年10月からメンテナンスモード。2026年10月にアーカイブ済み（保守終了）と表示
+- AG2：元の作者による独立プロジェクト。バージョン1.0（2026年7月）は`ag2`でインポートする再設計版
+- microsoft/autogenのGitHubスターは${st.ja('autogen', 'bare')}以上
+- Microsoftリポジトリの最後のタグ付きリリース：python-v0.7.5（2025年9月30日）
+- AutoGenはMicrosoft Research発の無料オープンソースのPythonマルチエージェントフレームワークですが、現在はMicrosoftによりアーカイブされ、後継としてMicrosoft Agent Frameworkが案内され、AG2は別に開発が続いています。
+- Microsoft Researchが起源。2023年8月公開のarXiv論文で発表され、筆頭著者はQingyun Wu氏、Chi Wang氏も著者
+- microsoft/autogenはアーカイブ済み：バグ修正・セキュリティ修正・新機能・サポートはなく、Microsoftは本番利用を推奨していません
+- AG2（ag2.ai）：元の作者が2024年末に始めた別プロジェクト。AG2 1.0は`ag2`でインポートする再設計版で、従来のAPIはAG2 Classicとして継続
+- microsoft/autogenリポジトリのGitHubスターは${st.ja('autogen', 'bare')}以上
+- MicrosoftのAutoGenリポジトリはアーカイブされています。Microsoftは、本体と依存関係の脆弱性が未対応のまま残る可能性があると述べています。特に機密データを扱う場合は、利用継続の前にリスクを評価してください。
+- AutoGenはPythonコードを書いて使うフレームワークで、ダウンロードするアプリではありません。2024年以降、Microsoftのアーカイブ済みAutoGen、Microsoft Agent Framework、AG2の3つに分かれました。本レビューは元のmicrosoft/autogenを対象とし、各後継との違いを示します。
+- **AutoGenはMicrosoft Researchで生まれ、2023年8月公開のarXiv論文で発表されました（筆頭著者はQingyun Wu氏、Chi Wang氏も著者）。** ペンシルベニア州立大学とワシントン大学の研究者も参加しています。コーダー、批評役、コードを実行できるユーザープロキシなどのエージェントが、タスクが収束するまでメッセージを交換する対話型の方式を広めました。
+- 2024年9月から11月にかけて、Chi Wang氏とQingyun Wu氏はMicrosoftを離れてAG2AIを設立し、特定企業のロードマップに縛られず開発するためにコードをAG2としてフォークしました。AG2はv0.3以降Apache 2.0ライセンスです。2026年7月のバージョン1.0で、AG2は`ag2`でインポートする新しいプロトコル駆動型フレームワーク（Python 3.11以上）になりました。AutoGen型のAPIは[AG2 Classic](https://github.com/ag2ai/ag2-classic)に移り、PyPIでは`autogen`として公開され、セキ
+- Microsoftは独自のロードマップで`microsoft/autogen`を継続し、v0.4の全面刷新（Core、AgentChat、Extensions）を出荷した後、2025年10月にメンテナンスモードへ移し、その後アーカイブしました。後継はAutoGenとSemantic Kernelを統合したMicrosoft Agent Framework（MAF）で、2026年4月2日に一般提供となりました。
+- AG2を再設計。従来のAPIはAG2 Classicへ移行
+- Microsoftがmicrosoft/autogenをアーカイブ。修正提供は終了
+- AutoGen、AG2、Microsoft Agent Frameworkは、起源を共有する別々のプロジェクトです。パッケージ名に注意してください。`autogen-agentchat`はMicrosoftのAutoGen、PyPIの`autogen`はAG2 Classic、`ag2`はAG2 1.x、`pyautogen`は現在`autogen-agentchat`への中継パッケージです。インストール前にチュートリアルがどれを指すか確認してください。
+- 対応しています。AgentChatのMemoryプロトコルを使い、エージェントは関連する項目を検索してコンテキストに追加してから回答します。`ListMemory`は時系列の簡単な例で、`ChromaDBVectorMemory`（`autogen-ext[chromadb]`を導入）はベクトル類似度でテキストを保存・検索します。Redisベースのメモリもあります。文書の読み込みと分割は自分で行います。詳しくは[メモリとRAGのガイド](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memo
+- `UserProxyAgent`を使うと人がチームに参加できます。入力を求めるため、エージェントが先へ進む前に手順を承認・修正できます。終了条件とメッセージ数の上限を併用して、無限ループを防いでください。
+- ExtensionsにはOllamaクライアント（`autogen-ext[ollama]`）があり、OpenAIクライアントは互換性のあるローカルサーバーに接続できます。AutoGen Studioはエージェントチームを試作するWeb UIで、公式文書は本番向けではない研究用プロトタイプと説明しています。AgentChatはOpenTelemetryによるトレースも文書化しています。
+- APIリファレンスと対応モデルプロバイダーは[AutoGen公式ドキュメント](https://microsoft.github.io/autogen/)にあります。プロジェクトはアーカイブ済みのため、新規開発ではMicrosoft Agent Frameworkへの[移行ガイド](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)を利用してください。
+- **AutoGen本体は完全に無料で、Microsoftは有料プランやホスティング製品を提供していません**（LangChainの有料LangSmithとは異なります）。実際の費用は接続するモデルの利用料で、各プロバイダーから請求されます。エージェントチームは多くのモデル呼び出しを行うため、終了条件を設定しトークン使用量を確認してください。
+- AG2もApache 2.0ライセンスの無料オープンソースです
+- 出典：[microsoft/autogenリポジトリ](https://github.com/microsoft/autogen)と[Microsoft Agent Frameworkのドキュメント](https://learn.microsoft.com/en-us/agent-framework/)。追加するAzureサービスは別料金です。
+- **AutoGenの導入はpipコマンド1つで、アカウントもライセンスキーも不要です。** ただしアーカイブ済みのため、新規プロジェクトは[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)か[AG2](https://github.com/ag2ai/ag2)で始め、AutoGenは既存コードに限ってください。
+- コード実行ワークフローの場合は、サンドボックス化された実行環境（ドキュメントで案内されているサンドボックス方式はDocker）に裏打ちされた`CodeExecutorAgent`を追加し、生成されたコードがホストマシン上ではなく隔離された環境で実行されるようにします。
+- APIは[公式ドキュメント](https://microsoft.github.io/autogen/)を参照し、既存プロジェクトでは`autogen-agentchat` 0.7.5に固定してください。今後の修正予定はありません。
+- 生成されたコードは隔離された実行環境でのみ実行してください。AutoGenの`DockerCommandLineCodeExecutor`はコンテナ内でコマンドを実行します（既定イメージは`python:3-slim`、`autogen-ext[docker]`を導入）。`LocalCommandLineCodeExecutor`はホストで直接実行します。コンテナはリスクを下げますがゼロにはできず、AutoGenはもうセキュリティ修正を受けません。
+- **AutoGenが向くのは、すでに利用していて移行に時間が必要なチームや、対話型エージェントの方式を研究するチームです。** 新規プロジェクトは、活発な2つの後継を先に比較してください。
+- 新しい本番プロジェクトを始める場合：アーカイブ済みのAutoGenは避け、[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)を使ってください
+- セキュリティ修正、サポート、長期的なAPI安定性が必要な場合：アーカイブ済みリポジトリにはないため、Microsoft Agent Frameworkを検討してください
+- **新しい本番プロジェクトをAutoGenで始めないでください。Microsoftのリポジトリはアーカイブ済みで、セキュリティ修正がありません。** 次の場合は別のツールが適しています。
+- Microsoft管理下の製品においてMicrosoftのエンタープライズサポート契約や長期的なAPI安定性の保証が必要なチーム——Microsoftは、Agent Frameworkが安定したAPIと長期サポートを提供するとしており、AutoGenにはありません
+- これはMicrosoft自身のアーカイブ告知とMicrosoft Agent Frameworkへの誘導に基づくもので、コード品質への評価ではありません。AutoGenが広めた対話型でコードを実行する方式は、この分野全体に影響を与えました。
+- これらの誤解は、AutoGenをその後継と混同したり、アーカイブ済みであることを見落としたりすることから生じます。
+- Microsoftはリポジトリをアーカイブしました。バグ修正、セキュリティ修正、新機能はありません。[移行ガイド](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)に沿ってMicrosoft Agent FrameworkかAG2で始めてください。
+- AutoGenはMicrosoft Researchで生まれ、2023年8月公開のarXiv論文で発表されました。筆頭著者はQingyun Wu氏で、Chi Wang氏やペンシルベニア州立大学、ワシントン大学の研究者も著者に加わっています。
+- いいえ。microsoft/autogenはアーカイブされ、保守されていません。バグ修正、セキュリティ修正、新機能、サポートはありません。2025年10月にメンテナンスモードになり、2026年10月にアーカイブ済みと表示されました。後継はMicrosoft Agent Frameworkです。
+- AG2は、AutoGenの元の作者（Chi Wang氏とQingyun Wu氏）がMicrosoftを離れた後、2024年末に始めた別プロジェクトです。AG2 1.0は`ag2`でインポートする再設計版で、そのままの置き換えはできません。`import autogen`を使うコードはAG2 Classicの対象です。どちらもApache 2.0ライセンスです。
+- microsoft/autogenリポジトリのGitHubスターは${st.ja('autogen', 'bare')}以上です。
+- 使えます。ExtensionsにOllamaクライアントがあり、OpenAIクライアントはOpenAI互換のローカルサーバーに接続できます。結果は、モデルがツール呼び出しをどれだけ扱えるかに左右されます。
+- アーカイブ済みのmicrosoft/autogenでは始めないでください。Microsoftがサポートする道ならMicrosoft Agent Framework、独立して開発されるオープンソースならAG2を選びます。
+- Microsoftリポジトリの最後のタグ付きリリースは2025年9月30日のpython-v0.7.5で、PyPIの`autogen-agentchat`も0.7.5です。AG2は別のバージョン体系で、1.4.1が2026年12月6日に公開されました。
+- AutoGenからMicrosoft Agent Frameworkへどう移行しますか
+- Microsoftの移行ガイドに従います。`AssistantAgent`は`Agent`に対応し、`Agent`は回答できるまでツールを呼び続けます。チームは`SequentialBuilder`や`MagenticBuilder`などを使うグラフ型ワークフローになります。ガイドではローカルのコード実行ツールは今後のバージョンで提供予定とされているため、コードを実行するエージェントは先に確認してください。
+- はい、AutoGen Studio（`pip install -U autogenstudio`）です。公式文書では、エージェントチームを作って試す研究用プロトタイプであり、本番用アプリではないとされています。
+- コードの作成・実行とレビューのように、複数のエージェントの役割に分けられる作業に使います。[AgentChat公式ドキュメント](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/)には、旅行計画、企業調査、文献レビューの例があります。
+- AutoGenはエージェントとその対話方法を自分で定義します。[MetaGPT](/ja/power-local-llm/metagpt-review)はソフトウェア会社を模し、プロダクトマネージャー、アーキテクト、エンジニアなどの役割が定められた手順に従います。
+- ソースリポジトリ、ライセンスファイル（LICENSE、LICENSE-CODE）、アーカイブ告知と移行案内。
+- AG2プロジェクト：AG2 1.x、インストール、AG2 Classicとの関係。
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- AutoGenからMicrosoft Agent Frameworkへの移行ガイド
+- https://github.com/ag2ai/ag2-classic
+- `autogen`として公開されるAutoGen型API（メンテナンスモード）。
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memoryプロトコル、ListMemory、ベクトルメモリ。
+- https://pypi.org/project/autogen-agentchat/
+- AutoGen评测：微软已归档，AG2分支仍在积极开发
+- AutoGen是一个开源的Python多智能体框架，最初由Microsoft Research开发，用于协调多个对话式智能体（包括编写并执行代码的智能体）的LLM应用。**microsoft/autogen仓库现已归档：微软明确表示不再提供错误修复、安全修复、新功能或支持。** 其继任者是Microsoft Agent Framework，而由原作者主导的独立项目AG2仍在积极开发。本评测涵盖原版AutoGen与AG2；Microsoft Agent Framework是拥有独立路线图的另一个平台。
+- AutoGen评测：微软已将该框架归档。这意味着什么，AG2与Microsoft Agent Framework有何区别，以及RAG、Docker隔离、本地模型和使用成本，并说明最新版本与迁移方法。
+- AutoGen是最初由Microsoft Research开发的免费开源多智能体框架。微软的仓库现已归档，不再获得错误修复和安全修复。微软建议新用户使用Microsoft Agent Framework（2026年4月正式发布），而由原作者主导的AG2则独立发展。
+- 不再维护。microsoft/autogen仓库已归档，微软明确表示不再提供错误修复、安全修复、新功能或支持。微软的替代方案是Microsoft Agent Framework。原作者于2024年底离开微软，通过AG2独立继续开发。
+- 起源：Microsoft Research，2023年8月发表于arXiv论文，第一作者为Qingyun Wu，作者中包括Chi Wang
+- 2025年10月起进入维护模式；2026年10月被标记为已归档、不再维护
+- AG2：原作者的独立项目；1.0版（2026年7月）是重新设计的框架，以`ag2`导入
+- microsoft/autogen的GitHub星标超过${st.zh('autogen', 'bare')}
+- 微软仓库最后一个带标签的版本：python-v0.7.5（2025年9月30日）
+- AutoGen是源自Microsoft Research的免费开源Python多智能体框架，现已被微软归档，微软建议改用Microsoft Agent Framework，AG2则独立继续发展。
+- 起源于Microsoft Research；见2023年8月发布的arXiv论文，第一作者为Qingyun Wu，作者中包括Chi Wang
+- microsoft/autogen仓库已归档：没有错误修复、安全修复、新功能或支持，微软不建议用于生产环境
+- AG2（ag2.ai）：原作者于2024年底启动的独立项目；AG2 1.0是以`ag2`导入的全新设计，经典API以AG2 Classic形式延续
+- microsoft/autogen仓库的GitHub星标超过${st.zh('autogen', 'bare')}
+- 微软的AutoGen仓库已归档。微软指出，项目及其依赖中的漏洞可能无人处理。继续使用前请评估这一风险，尤其是在处理敏感数据时。
+- AutoGen是需要编写Python代码的框架，而不是可下载的应用。2024年以来它分成了三条线：微软已归档的AutoGen、Microsoft Agent Framework和AG2项目。本评测聚焦原版microsoft/autogen，并说明各继任者的区别。
+- **AutoGen起源于Microsoft Research，见2023年8月发布的arXiv论文，第一作者为Qingyun Wu，作者中包括Chi Wang。** 宾夕法尼亚州立大学和华盛顿大学的研究者也参与其中。它推广了以对话驱动的模式：编码者、评审者、可执行代码的用户代理等智能体相互发送消息，直到任务收敛。
+- 2024年9月至11月，Chi Wang和Qingyun Wu离开微软并创立AG2AI，将代码分支为AG2项目，以便在单一公司路线图之外开发。AG2自v0.3起采用Apache 2.0许可证。2026年7月发布1.0版后，AG2成为以`ag2`导入的全新协议驱动框架（需Python 3.11及以上）；AutoGen风格的API移至[AG2 Classic](https://github.com/ag2ai/ag2-classic)，在PyPI上以`autogen`发布，仅获得安全修复和严重错误修复。
+- 微软按自己的路线图继续维护`microsoft/autogen`，发布了v0.4架构重写（Core、AgentChat和Extensions层），2025年10月将项目转入维护模式，之后归档。继任者是融合AutoGen与Semantic Kernel的Microsoft Agent Framework（MAF），于2026年4月2日正式发布。
+- AG2重新设计；经典API迁至AG2 Classic
+- 微软归档microsoft/autogen：不再提供任何修复
+- AutoGen、AG2和Microsoft Agent Framework是同源但彼此独立的三个项目。包名很关键：`autogen-agentchat`是微软的AutoGen，PyPI上的`autogen`是AG2 Classic，`ag2`是AG2 1.x，`pyautogen`现在是指向`autogen-agentchat`的代理包。安装前请确认教程指的是哪一个。
+- 支持。通过AgentChat的Memory协议，智能体先检索相关内容并加入上下文再作答。`ListMemory`是按时间顺序的简单示例，`ChromaDBVectorMemory`（需安装`autogen-ext[chromadb]`）按向量相似度存储和检索文本，另有基于Redis的记忆组件。文档加载与切分需自行处理。参见[记忆与RAG指南](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html)。
+- `UserProxyAgent`让人加入团队：它会请求输入，使你能在智能体继续之前批准或纠正某一步。请配合终止条件和消息数量上限，避免对话无限循环。
+- Extensions包内含Ollama客户端（`autogen-ext[ollama]`），OpenAI客户端也可指向兼容的本地服务器。AutoGen Studio是用于原型搭建智能体团队的网页界面，其文档称它是研究原型，不适合生产环境。AgentChat还提供基于OpenTelemetry的追踪说明。
+- 完整的API参考和支持的模型提供商见[AutoGen官方文档](https://microsoft.github.io/autogen/)。由于项目已归档，新工作请使用迁移到Microsoft Agent Framework的[迁移指南](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)。
+- **AutoGen本身完全免费：微软没有为它提供付费版本或托管产品**，这与LangChain的付费LangSmith不同。实际成本来自所接入的模型，由提供商计费。智能体团队会发出大量模型调用，请设置终止条件并关注token用量。
+- 来源：[microsoft/autogen仓库](https://github.com/microsoft/autogen)和[Microsoft Agent Framework文档](https://learn.microsoft.com/en-us/agent-framework/)。另行接入的Azure服务单独计费。
+- **安装AutoGen只需一条pip命令，无需账户或许可证密钥。** 由于项目已归档，新项目请改用[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)或[AG2](https://github.com/ag2ai/ag2)，AutoGen仅用于现有代码。
+- 对于代码执行工作流，添加一个由沙箱化执行器支持的 `CodeExecutorAgent`（Docker 是官方文档中介绍的沙箱方案），使生成的代码在隔离环境中运行，而不是直接在宿主机上运行。
+- API参考见[官方文档](https://microsoft.github.io/autogen/)；现有项目请固定`autogen-agentchat` 0.7.5，因为不会再有修复。
+- 请仅在隔离的执行器中运行生成的代码。AutoGen提供`DockerCommandLineCodeExecutor`，在容器内执行命令（默认镜像`python:3-slim`，需安装`autogen-ext[docker]`）。`LocalCommandLineCodeExecutor`则直接在本机执行。容器能降低风险但不能消除，而且AutoGen不再获得安全修复。
+- **AutoGen适合已在使用并需要时间迁移的团队，或研究其对话式智能体模式的团队。** 新项目应先比较两个活跃的继任者。
+- 你要启动新的生产项目：避开已归档的AutoGen，改用[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- 你需要安全修复、支持或长期稳定的API：归档仓库都不提供，请考虑Microsoft Agent Framework
+- **不要用AutoGen启动新的生产项目：微软仓库已归档，不再有安全修复。** 以下情况应选择其他工具。
+- 一个需要 Microsoft 企业级支持承诺或 Microsoft 维护产品长期 API 稳定性保证的团队——微软称 Agent Framework 提供稳定的 API 和长期支持，AutoGen 则没有
+- 这依据的是微软自己的归档公告及其向Microsoft Agent Framework的引导，并非对代码质量的编辑评价。AutoGen开创的对话驱动、可执行代码的模式影响了整个类别。
+- 这些误区通常来自将 AutoGen 与其继任项目混为一谈，或完全忽略项目已归档。
+- 微软已归档该仓库：没有错误修复、安全修复或新功能。请参照[迁移指南](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)，改用Microsoft Agent Framework或AG2。
+- AutoGen起源于Microsoft Research，见2023年8月发布的arXiv论文，第一作者为Qingyun Wu，作者还包括Chi Wang以及宾夕法尼亚州立大学和华盛顿大学的研究者。
+- 不再维护。微软的microsoft/autogen仓库已归档：没有错误修复、安全修复、新功能或支持。它于2025年10月进入维护模式，2026年10月被标记为已归档。继任者是Microsoft Agent Framework。
+- AG2是AutoGen原作者（Chi Wang和Qingyun Wu）离开微软后于2024年底启动的独立项目。AG2 1.0是以`ag2`导入的重新设计版本，不能直接替换升级；使用`import autogen`的代码属于AG2 Classic。两者均采用Apache 2.0许可证。
+- microsoft/autogen仓库的GitHub星标超过${st.zh('autogen', 'bare')}。
+- 可以。Extensions包提供Ollama客户端，OpenAI客户端也可指向兼容OpenAI的本地服务器。效果取决于模型处理工具调用的能力。
+- 不要在已归档的microsoft/autogen上启动。需要微软支持的路线选Microsoft Agent Framework，想用独立开发的开源项目选AG2。
+- 微软仓库最后一个带标签的版本是2025年9月30日的python-v0.7.5，PyPI上的`autogen-agentchat`也是0.7.5。AG2单独编号：1.4.1版于2026年12月6日发布。
+- 如何从AutoGen迁移到Microsoft Agent Framework
+- 按微软的迁移指南操作。`AssistantAgent`对应`Agent`，后者会持续调用工具直到能够回答；团队对应基于图的工作流，使用`SequentialBuilder`、`MagenticBuilder`等构建器。指南指出本地代码执行工具计划在后续版本提供，如果你的智能体要运行代码，请先确认这一点。
+- 有，即AutoGen Studio（`pip install -U autogenstudio`）。其文档称它是用于搭建和测试智能体团队的研究原型，而非生产应用。
+- 用于可拆分给多个智能体角色的任务，例如编写并运行代码再由评审者检查。[AgentChat官方文档](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/)给出了旅行规划、公司调研和文献综述等示例。
+- AutoGen由你自己定义智能体及其对话方式。[MetaGPT](/zh/power-local-llm/metagpt-review)模拟一家软件公司，产品经理、架构师、工程师等角色按既定流程协作。
+- 源代码仓库、许可证文件（LICENSE、LICENSE-CODE）、归档公告和迁移说明。
+- AG2项目：AG2 1.x、安装方法以及与AG2 Classic的关系。
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- AutoGen到Microsoft Agent Framework迁移指南
+- https://github.com/ag2ai/ag2-classic
+- GitHub上的ag2ai/ag2-classic
+- 以`autogen`发布的AutoGen风格API，处于维护模式。
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memory协议、ListMemory和向量记忆。
+- https://pypi.org/project/autogen-agentchat/
+- Reseña de AutoGen: archivado y el fork AG2
+- Reseña de AutoGen: archivado por Microsoft y AG2
+- AutoGen es un framework multiagente de código abierto en Python, creado originalmente por Microsoft Research para aplicaciones LLM que coordinan varios agentes conversacionales, incluidos agentes que escriben y ejecutan código. **El repositorio microsoft/autogen está archivado: Microsoft indica que 
+- Reseña de AutoGen: Microsoft ha archivado el framework. Qué implica, diferencias con AG2 y Microsoft Agent Framework, además de RAG, Docker y coste.
+- AutoGen es un framework multiagente gratuito y de código abierto creado originalmente por Microsoft Research. El repositorio de Microsoft está archivado y ya no recibe correcciones de errores ni de seguridad. Microsoft dirige a los usuarios nuevos a Microsoft Agent Framework (disponible desde abril 
+- No. El repositorio microsoft/autogen está archivado y Microsoft indica que no ofrece correcciones, parches de seguridad, funciones nuevas ni soporte. El reemplazo de Microsoft es Microsoft Agent Framework. Los creadores originales dejaron Microsoft a finales de 2024 y siguen de forma independiente c
+- Origen: Microsoft Research, descrito en un artículo de arXiv (agosto de 2023) con Qingyun Wu como primera autora y Chi Wang entre los autores
+- En modo de mantenimiento desde octubre de 2025; marcado como archivado y sin mantenimiento en octubre de 2026
+- AG2: proyecto independiente de los autores originales; la versión 1.0 (julio de 2026) es un framework rediseñado que se importa como `ag2`
+- Más de ${st.es('autogen', 'bare')} estrellas en GitHub para microsoft/autogen
+- Última versión etiquetada del repositorio de Microsoft: python-v0.7.5 (30 de septiembre de 2025)
+- AutoGen es un framework Python gratuito y de código abierto para aplicaciones LLM multiagente, surgido en Microsoft Research y ahora archivado por Microsoft, que remite a Microsoft Agent Framework, mientras AG2 sigue por separado.
+- Nació en Microsoft Research; descrito en un artículo de arXiv publicado en agosto de 2023, con Qingyun Wu como primera autora y Chi Wang entre los autores
+- El repositorio microsoft/autogen está archivado: sin correcciones, parches de seguridad, funciones nuevas ni soporte, y Microsoft desaconseja usarlo en producción
+- AG2 (ag2.ai): proyecto aparte iniciado a finales de 2024 por los autores originales; AG2 1.0 es un rediseño que se importa como `ag2`, y la API clásica continúa como AG2 Classic
+- Más de ${st.es('autogen', 'bare')} estrellas en GitHub en el repositorio microsoft/autogen
+- El repositorio de AutoGen de Microsoft está archivado. Microsoft advierte que las vulnerabilidades del proyecto y de sus dependencias pueden quedar sin corregir: valora ese riesgo antes de seguir usándolo, sobre todo con datos sensibles.
+- AutoGen es un framework sobre el que escribes Python, no una app descargable. Desde 2024 se ha dividido en tres proyectos: el AutoGen archivado de Microsoft, Microsoft Agent Framework y AG2. Esta reseña se centra en el proyecto original microsoft/autogen e indica en qué difiere cada sucesor.
+- **AutoGen nació en Microsoft Research y se describió en un artículo de arXiv publicado en agosto de 2023, con Qingyun Wu como primera autora y Chi Wang entre los autores.** También participaron investigadores de Penn State University y la University of Washington. Introdujo un patrón conversacional:
+- Entre septiembre y noviembre de 2024, Chi Wang y Qingyun Wu dejaron Microsoft y fundaron AG2AI, bifurcando el código en el proyecto AG2 para desarrollarlo fuera de la hoja de ruta de una sola empresa. AG2 usa la licencia Apache 2.0 desde la v0.3. Con la versión 1.0 en julio de 2026, AG2 pasó a ser u
+- Microsoft continuó el repositorio `microsoft/autogen` con su propia hoja de ruta, publicó la reescritura v0.4 (capas Core, AgentChat y Extensions), lo pasó a modo de mantenimiento en octubre de 2025 y finalmente lo archivó. Su sucesor es Microsoft Agent Framework (MAF), que une AutoGen y Semantic Ke
+- AG2 se rediseña; la API clásica pasa a AG2 Classic
+- Microsoft archiva microsoft/autogen: sin más correcciones
+- AutoGen, AG2 y Microsoft Agent Framework son tres proyectos distintos con un origen común. Los nombres de paquete importan: `autogen-agentchat` es el AutoGen de Microsoft, `autogen` en PyPI es AG2 Classic, `ag2` es AG2 1.x y `pyautogen` es ahora un paquete puente hacia `autogen-agentchat`. Comprueba
+- Sí, mediante el protocolo Memory de AgentChat: el agente recupera entradas relevantes y las añade a su contexto antes de responder. `ListMemory` es el ejemplo cronológico sencillo y `ChromaDBVectorMemory` (instala `autogen-ext[chromadb]`) guarda y busca texto por similitud vectorial; también incluye
+- Un `UserProxyAgent` incorpora a una persona al equipo: pide una entrada para que apruebes o corrijas un paso antes de que los agentes sigan. Combínalo con una condición de parada y un límite de mensajes para evitar bucles sin fin.
+- Modelos locales, Studio y trazas
+- El paquete Extensions incluye un cliente de Ollama (`autogen-ext[ollama]`) y el cliente de OpenAI puede apuntar a servidores locales compatibles. AutoGen Studio es una interfaz web para prototipar equipos de agentes; su documentación lo define como un prototipo de investigación, no apto para producc
+- La [documentación oficial de AutoGen](https://microsoft.github.io/autogen/) recoge la referencia de la API y los proveedores de modelos compatibles. Como el proyecto está archivado, para trabajo nuevo usa la [guía de migración](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-a
+- **AutoGen es totalmente gratuito: Microsoft no ofrece ningún plan de pago ni producto alojado para él**, a diferencia de LangSmith de LangChain. El coste real es el del modelo que conectes, facturado por tu proveedor. Los equipos de agentes hacen muchas llamadas: define condiciones de parada y vigil
+- AG2 también es gratuito y de código abierto bajo la licencia Apache 2.0
+- Proyecto aparte de los autores originales
+- Fuente: el [repositorio microsoft/autogen](https://github.com/microsoft/autogen) y la [documentación de Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). Los servicios de Azure que añadas se facturan aparte.
+- **Instalar AutoGen requiere un solo comando pip, sin cuenta ni clave de licencia.** Como el proyecto está archivado, empieza un proyecto nuevo con [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) o [AG2](https://github.com/ag2ai/ag2) y usa AutoGen solo para código exis
+- Para flujos de ejecución de código, añade un `CodeExecutorAgent` respaldado por un ejecutor aislado (Docker es la opción de aislamiento documentada), de modo que el código generado se ejecute de forma aislada y no en la máquina anfitriona.
+- Lee la [documentación oficial](https://microsoft.github.io/autogen/) de la API y fija `autogen-agentchat` 0.7.5 en proyectos existentes, ya que no se prevén más correcciones.
+- Ejecuta el código generado solo en un ejecutor aislado. AutoGen incluye `DockerCommandLineCodeExecutor`, que ejecuta los comandos dentro de un contenedor (imagen por defecto `python:3-slim`; instala `autogen-ext[docker]`). `LocalCommandLineCodeExecutor` los ejecuta directamente en tu equipo. Un cont
+- **AutoGen encaja en equipos que ya lo usan y necesitan tiempo para migrar, o que estudian su patrón conversacional de agentes.** Los proyectos nuevos deberían comparar primero los dos sucesores activos.
+- Vas a iniciar un proyecto nuevo en producción: evita el AutoGen archivado y usa [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- Necesitas parches de seguridad, soporte o estabilidad de API a largo plazo: el repositorio archivado no ofrece nada de eso, mira Microsoft Agent Framework
+- **No inicies un proyecto nuevo en producción sobre AutoGen: el repositorio de Microsoft está archivado y no recibe parches de seguridad.** En estas situaciones conviene otra herramienta.
+- Un equipo que necesita compromisos de soporte empresarial de Microsoft o garantías de estabilidad de API a largo plazo sobre un producto mantenido por Microsoft — según Microsoft, Agent Framework ofrece API estables y soporte a largo plazo; AutoGen no
+- Esto refleja el aviso de archivo de la propia Microsoft y su redirección a Microsoft Agent Framework, no un juicio editorial sobre la calidad del código. El patrón conversacional con ejecución de código de AutoGen influyó en toda la categoría.
+- Proyecto activo de los autores originales
+- Estos errores surgen de confundir AutoGen con sus sucesores, o de pasar por alto que el proyecto está archivado.
+- Microsoft archivó el repositorio: sin correcciones, parches de seguridad ni funciones nuevas. Empieza con Microsoft Agent Framework o AG2 siguiendo la [guía de migración](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- AutoGen nació en Microsoft Research y se describió en un artículo de arXiv publicado en agosto de 2023, con Qingyun Wu como primera autora y Chi Wang entre los autores, junto a investigadores de Penn State University y la University of Washington.
+- No. El repositorio microsoft/autogen está archivado y ya no se mantiene: sin correcciones, parches de seguridad, funciones nuevas ni soporte. Entró en modo de mantenimiento en octubre de 2025 y se marcó como archivado en octubre de 2026. El sucesor es Microsoft Agent Framework.
+- AG2 es un proyecto aparte iniciado a finales de 2024 por los autores originales de AutoGen (Chi Wang y Qingyun Wu) tras dejar Microsoft. AG2 1.0 es un framework rediseñado que se importa como `ag2`, no una actualización directa; el código con `import autogen` pertenece a AG2 Classic. Ambos usan la l
+- El repositorio microsoft/autogen tiene más de ${st.es('autogen', 'bare')} estrellas en GitHub.
+- Sí. El paquete Extensions tiene un cliente de Ollama y el cliente de OpenAI puede apuntar a servidores locales compatibles con OpenAI. Los resultados dependen de cómo gestione tu modelo las llamadas a herramientas.
+- No sobre microsoft/autogen, que está archivado. Elige Microsoft Agent Framework para la vía con soporte de Microsoft, o AG2 para un proyecto de código abierto independiente.
+- ¿Cuál es la última versión de AutoGen?
+- La última versión etiquetada del repositorio de Microsoft es python-v0.7.5, del 30 de septiembre de 2025, y `autogen-agentchat` está en 0.7.5 en PyPI. AG2 se versiona aparte: la 1.4.1 salió el 6 de diciembre de 2026.
+- ¿Cómo migrar de AutoGen a Microsoft Agent Framework?
+- Sigue la guía de migración de Microsoft. `AssistantAgent` pasa a ser `Agent`, que sigue llamando herramientas hasta poder responder, y los equipos pasan a flujos en grafo con constructores como `SequentialBuilder` y `MagenticBuilder`. La guía indica que las herramientas de ejecución local de código 
+- ¿Hay una interfaz ya hecha para AutoGen?
+- Sí, AutoGen Studio (`pip install -U autogenstudio`). Su documentación lo describe como un prototipo de investigación para crear y probar equipos de agentes, no una aplicación de producción.
+- ¿Para qué se usa AutoGen?
+- Para tareas que se reparten entre varios roles de agentes, como escribir y ejecutar código con un revisor. La [documentación oficial de AgentChat](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/) muestra ejemplos de planificación de viajes, investigación de empresas y rev
+- ¿En qué se diferencia AutoGen de MetaGPT?
+- En AutoGen tú defines los agentes y cómo conversan. [MetaGPT](/es/power-local-llm/metagpt-review) modela una empresa de software, con roles como jefe de producto, arquitecto e ingeniero que siguen procedimientos fijos.
+- Repositorio fuente, archivos de licencia (LICENSE, LICENSE-CODE), aviso de archivo y guía de migración.
+- El proyecto AG2: AG2 1.x, instalación y relación con AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- Guía de migración de AutoGen a Microsoft Agent Framework
+- Correspondencia de funciones con el sucesor.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic en GitHub
+- La API estilo AutoGen, publicada como `autogen`, en modo de mantenimiento.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Protocolo Memory, ListMemory y memoria vectorial.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat en PyPI
+- Versiones del paquete y fechas de publicación.
+- Análise do AutoGen: arquivado e o fork AG2
+- Análise do AutoGen: arquivado pela Microsoft e AG2
+- O AutoGen é um framework multiagente de código aberto em Python, criado originalmente pela Microsoft Research para aplicações LLM que coordenam vários agentes conversacionais, inclusive agentes que escrevem e executam código. **O repositório microsoft/autogen está arquivado: a Microsoft informa que 
+- Análise do AutoGen: a Microsoft arquivou o framework. O que isso significa, diferenças para AG2 e Microsoft Agent Framework, além de RAG e custos.
+- O AutoGen é um framework multiagente gratuito e de código aberto criado originalmente pela Microsoft Research. O repositório da Microsoft está arquivado e não recebe mais correções de bugs nem de segurança. A Microsoft direciona novos usuários ao Microsoft Agent Framework (disponível desde abril de 
+- Não. O repositório microsoft/autogen está arquivado e a Microsoft informa que não fornece correções de bugs ou de segurança, novos recursos nem suporte. O substituto da Microsoft é o Microsoft Agent Framework. Os criadores originais deixaram a Microsoft no fim de 2024 e continuam de forma independen
+- Origem: Microsoft Research, descrito em um artigo no arXiv (agosto de 2023) com Qingyun Wu como primeira autora e Chi Wang entre os autores
+- Em modo de manutenção desde outubro de 2025; marcado como arquivado e sem manutenção em outubro de 2026
+- AG2: projeto independente dos autores originais; a versão 1.0 (julho de 2026) é um framework redesenhado importado como `ag2`
+- Mais de ${st.pt('autogen', 'bare')} estrelas no GitHub para microsoft/autogen
+- Última versão marcada no repositório da Microsoft: python-v0.7.5 (30 de setembro de 2025)
+- O AutoGen é um framework Python gratuito e de código aberto para aplicações LLM multiagente, nascido na Microsoft Research e agora arquivado pela Microsoft, que indica o Microsoft Agent Framework, enquanto o AG2 segue separadamente.
+- Surgiu na Microsoft Research; descrito em um artigo no arXiv publicado em agosto de 2023, com Qingyun Wu como primeira autora e Chi Wang entre os autores
+- O repositório microsoft/autogen está arquivado: sem correções, atualizações de segurança, novos recursos ou suporte, e a Microsoft desaconselha o uso em produção
+- AG2 (ag2.ai): projeto separado iniciado no fim de 2024 pelos autores originais; o AG2 1.0 é um redesenho importado como `ag2`, e a API clássica continua como AG2 Classic
+- Mais de ${st.pt('autogen', 'bare')} estrelas no GitHub no repositório microsoft/autogen
+- O repositório do AutoGen da Microsoft está arquivado. A Microsoft avisa que vulnerabilidades no projeto e nas dependências podem ficar sem correção: avalie esse risco antes de continuar usando, especialmente com dados sensíveis.
+- O AutoGen é um framework contra o qual você escreve Python, não um app para baixar. Desde 2024 ele se dividiu em três projetos: o AutoGen arquivado da Microsoft, o Microsoft Agent Framework e o AG2. Esta análise se concentra no projeto original microsoft/autogen e aponta onde cada sucessor difere.
+- **O AutoGen surgiu na Microsoft Research e foi descrito em um artigo no arXiv publicado em agosto de 2023, com Qingyun Wu como primeira autora e Chi Wang entre os autores.** Pesquisadores da Penn State University e da University of Washington também participaram. Ele introduziu um padrão conversacio
+- Entre setembro e novembro de 2024, Chi Wang e Qingyun Wu deixaram a Microsoft e fundaram a AG2AI, criando um fork chamado AG2 para desenvolvê-lo fora do roadmap de uma única empresa. O AG2 usa a licença Apache 2.0 a partir da v0.3. Com a versão 1.0 em julho de 2026, o AG2 virou um novo framework ori
+- A Microsoft continuou o repositório `microsoft/autogen` com roadmap próprio, lançou a reescrita v0.4 (camadas Core, AgentChat e Extensions), colocou o projeto em modo de manutenção em outubro de 2025 e depois o arquivou. O sucessor é o Microsoft Agent Framework (MAF), que une AutoGen e Semantic Kern
+- O AG2 é redesenhado; a API clássica vai para o AG2 Classic
+- A Microsoft arquiva microsoft/autogen: sem mais correções
+- AutoGen, AG2 e Microsoft Agent Framework são três projetos distintos com origem comum. Os nomes dos pacotes importam: `autogen-agentchat` é o AutoGen da Microsoft, `autogen` no PyPI é o AG2 Classic, `ag2` é o AG2 1.x e `pyautogen` agora é um pacote intermediário para `autogen-agentchat`. Confira a q
+- Sim, pelo protocolo Memory do AgentChat: o agente recupera entradas relevantes e as adiciona ao contexto antes de responder. `ListMemory` é o exemplo cronológico simples, e `ChromaDBVectorMemory` (instale `autogen-ext[chromadb]`) armazena e busca texto por similaridade vetorial; há também uma memóri
+- Um `UserProxyAgent` coloca uma pessoa na equipe: ele pede entrada para que você aprove ou corrija um passo antes de os agentes continuarem. Combine-o com uma condição de parada e um limite de mensagens para evitar loops sem fim.
+- Modelos locais, Studio e rastreamento
+- O pacote Extensions inclui um cliente Ollama (`autogen-ext[ollama]`), e o cliente OpenAI pode apontar para servidores locais compatíveis. O AutoGen Studio é uma interface web para prototipar equipes de agentes; a documentação o descreve como protótipo de pesquisa, não indicado para produção. O Agent
+- A [documentação oficial do AutoGen](https://microsoft.github.io/autogen/) traz a referência da API e os provedores de modelos suportados. Como o projeto está arquivado, para trabalhos novos use o [guia de migração](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/) para
+- **O AutoGen é totalmente gratuito: a Microsoft não oferece plano pago nem produto hospedado para ele**, ao contrário do LangSmith da LangChain. O custo real é o do modelo que você conecta, cobrado pelo provedor. Equipes de agentes fazem muitas chamadas: defina condições de parada e acompanhe o consu
+- O AG2 também é gratuito e de código aberto sob a licença Apache 2.0
+- Projeto separado dos autores originais
+- Fonte: o [repositório microsoft/autogen](https://github.com/microsoft/autogen) e a [documentação do Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). Serviços Azure adicionados são cobrados à parte.
+- **Instalar o AutoGen exige um único comando pip, sem conta nem chave de licença.** Como o projeto está arquivado, comece projetos novos com o [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) ou o [AG2](https://github.com/ag2ai/ag2) e use o AutoGen apenas para código ex
+- Para fluxos de execução de código, adicione um `CodeExecutorAgent` apoiado por um executor isolado (Docker é a opção de isolamento documentada), para que o código gerado rode isolado, não na máquina host.
+- Consulte a [documentação oficial](https://microsoft.github.io/autogen/) da API e fixe `autogen-agentchat` 0.7.5 em projetos existentes, já que não há novas correções previstas.
+- Execute código gerado apenas em um executor isolado. O AutoGen inclui o `DockerCommandLineCodeExecutor`, que roda os comandos dentro de um contêiner (imagem padrão `python:3-slim`; instale `autogen-ext[docker]`). O `LocalCommandLineCodeExecutor` os roda direto na sua máquina. Um contêiner reduz o ri
+- **O AutoGen serve a equipes que já o usam e precisam de tempo para migrar, ou que estudam seu padrão conversacional de agentes.** Projetos novos devem comparar primeiro os dois sucessores ativos.
+- Você vai iniciar um projeto novo em produção: evite o AutoGen arquivado e use o [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- Você precisa de correções de segurança, suporte ou estabilidade de API no longo prazo: o repositório arquivado não oferece isso, veja o Microsoft Agent Framework
+- **Não comece um projeto novo em produção sobre o AutoGen: o repositório da Microsoft está arquivado e não recebe correções de segurança.** Nestas situações outra ferramenta é a melhor escolha.
+- Uma equipe que precisa de compromissos de suporte empresarial da Microsoft ou de garantias de estabilidade de API de longo prazo em um produto mantido pela Microsoft — segundo a Microsoft, o Agent Framework oferece APIs estáveis e suporte de longo prazo; o AutoGen não
+- Isso reflete o aviso de arquivamento da própria Microsoft e o redirecionamento para o Microsoft Agent Framework, não um julgamento editorial sobre a qualidade do código. O padrão conversacional com execução de código do AutoGen influenciou toda a categoria.
+- Projeto ativo dos autores originais
+- Esses erros vêm de confundir o AutoGen com seus sucessores, ou de ignorar que o projeto está arquivado.
+- A Microsoft arquivou o repositório: sem correções de bugs ou segurança nem novos recursos. Comece com o Microsoft Agent Framework ou o AG2, seguindo o [guia de migração](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- O AutoGen surgiu na Microsoft Research e foi descrito em um artigo no arXiv publicado em agosto de 2023, com Qingyun Wu como primeira autora e Chi Wang entre os autores, ao lado de pesquisadores da Penn State University e da University of Washington.
+- Não. O repositório microsoft/autogen está arquivado e não é mais mantido: sem correções de bugs ou segurança, novos recursos ou suporte. Entrou em modo de manutenção em outubro de 2025 e foi marcado como arquivado em outubro de 2026. O sucessor é o Microsoft Agent Framework.
+- O AG2 é um projeto separado iniciado no fim de 2024 pelos autores originais do AutoGen (Chi Wang e Qingyun Wu) depois de deixarem a Microsoft. O AG2 1.0 é um framework redesenhado importado como `ag2`, não uma atualização direta; código com `import autogen` pertence ao AG2 Classic. Ambos usam a lice
+- O repositório microsoft/autogen tem mais de ${st.pt('autogen', 'bare')} estrelas no GitHub.
+- Sim. O pacote Extensions tem um cliente Ollama, e o cliente OpenAI pode apontar para servidores locais compatíveis com a OpenAI. Os resultados dependem de como o seu modelo lida com chamadas de ferramentas.
+- Não sobre microsoft/autogen, que está arquivado. Escolha o Microsoft Agent Framework para o caminho com suporte da Microsoft, ou o AG2 para um projeto de código aberto independente.
+- Qual é a versão mais recente do AutoGen?
+- A última versão marcada no repositório da Microsoft é a python-v0.7.5, de 30 de setembro de 2025, e o `autogen-agentchat` está na 0.7.5 no PyPI. O AG2 tem versionamento próprio: a 1.4.1 saiu em 6 de dezembro de 2026.
+- Como migrar do AutoGen para o Microsoft Agent Framework?
+- Siga o guia de migração da Microsoft. `AssistantAgent` corresponde a `Agent`, que continua chamando ferramentas até poder responder, e as equipes viram workflows em grafo com construtores como `SequentialBuilder` e `MagenticBuilder`. O guia informa que ferramentas de execução local de código estão p
+- Existe uma interface pronta para o AutoGen?
+- Sim, o AutoGen Studio (`pip install -U autogenstudio`). A documentação o descreve como protótipo de pesquisa para montar e testar equipes de agentes, não uma aplicação de produção.
+- Para que serve o AutoGen?
+- Para tarefas divididas entre vários papéis de agentes, como escrever e executar código com um revisor. A [documentação oficial do AgentChat](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/) traz exemplos de planejamento de viagem, pesquisa de empresas e revisão de literat
+- Qual a diferença entre AutoGen e MetaGPT?
+- No AutoGen você define os agentes e como eles conversam. O [MetaGPT](/pt/power-local-llm/metagpt-review) modela uma empresa de software, com papéis como gerente de produto, arquiteto e engenheiro seguindo procedimentos definidos.
+- Repositório-fonte, arquivos de licença (LICENSE, LICENSE-CODE), aviso de arquivamento e orientações de migração.
+- O projeto AG2: AG2 1.x, instalação e relação com o AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- Guia de migração do AutoGen para o Microsoft Agent Framework
+- Correspondência de recursos com o sucessor.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic no GitHub
+- A API no estilo AutoGen, publicada como `autogen`, em modo de manutenção.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Protocolo Memory, ListMemory e memória vetorial.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat no PyPI
+- Versões do pacote e datas de lançamento.
+- مراجعة AutoGen: الأرشفة ومشروع AG2
+- مراجعة AutoGen: أرشفته Microsoft وبديله AG2
+- AutoGen إطار عمل مفتوح المصدر متعدد العملاء بلغة Python، طوّرته Microsoft Research في الأصل لتطبيقات LLM التي تنسّق عدة عملاء محادثة، ومنهم عملاء يكتبون الكود وينفّذونه. **مستودع microsoft/autogen مؤرشف الآن: تذكر Microsoft أنها لا تقدّم إصلاحات أخطاء ولا إصلاحات أمنية ولا ميزات جديدة ولا دعمًا.** خ
+- مراجعة AutoGen: أرشفت Microsoft الإطار. ماذا يعني ذلك، وما الفرق مع AG2 وMicrosoft Agent Framework، إضافة إلى RAG وDocker والتكلفة.
+- AutoGen إطار مجاني ومفتوح المصدر متعدد العملاء أنشأته Microsoft Research. مستودع Microsoft مؤرشف الآن ولا يتلقى إصلاحات أخطاء أو إصلاحات أمنية. توجّه Microsoft المستخدمين الجدد إلى Microsoft Agent Framework (متاح عمومًا منذ أبريل 2026)، بينما يتطور AG2 بقيادة المؤلفين الأصليين بشكل منفصل.
+- لا. مستودع microsoft/autogen مؤرشف، وتذكر Microsoft أنها لا تقدّم إصلاحات أخطاء أو أمنية ولا ميزات جديدة ولا دعمًا. البديل من Microsoft هو Microsoft Agent Framework. غادر المطوّرون الأصليون Microsoft أواخر 2024 ويواصلون العمل باستقلال في AG2.
+- المنشأ: Microsoft Research، ووُصف في ورقة على arXiv (أغسطس 2023) كانت Qingyun Wu مؤلفتها الأولى وChi Wang ضمن المؤلفين
+- وضع الصيانة منذ أكتوبر 2025؛ ووُسم بأنه مؤرشف وغير مُصان في أكتوبر 2026
+- AG2: مشروع مستقل للمؤلفين الأصليين؛ الإصدار 1.0 (يوليو 2026) إطار أُعيد تصميمه ويُستورد باسم `ag2`
+- أكثر من ${st.ar('autogen', 'bare')} نجمة على GitHub لمستودع microsoft/autogen
+- آخر إصدار موسوم في مستودع Microsoft: ‏python-v0.7.5 (30 سبتمبر 2025)
+- AutoGen إطار Python مجاني ومفتوح المصدر لتطبيقات LLM متعددة العملاء من Microsoft Research، أرشفته Microsoft وتوجّه المستخدمين إلى Microsoft Agent Framework، بينما يستمر AG2 بشكل منفصل.
+- نشأ في Microsoft Research؛ ووُصف في ورقة على arXiv نُشرت في أغسطس 2023، وكانت Qingyun Wu مؤلفتها الأولى وChi Wang ضمن المؤلفين
+- مستودع microsoft/autogen مؤرشف: لا إصلاحات أخطاء أو أمنية ولا ميزات جديدة ولا دعم، وتنصح Microsoft بعدم استخدامه في الإنتاج
+- AG2 (ag2.ai): مشروع منفصل بدأه المؤلفون الأصليون أواخر 2024؛ AG2 1.0 تصميم جديد يُستورد باسم `ag2`، وتستمر الواجهة الكلاسيكية باسم AG2 Classic
+- أكثر من ${st.ar('autogen', 'bare')} نجمة على GitHub لمستودع microsoft/autogen
+- مستودع AutoGen لدى Microsoft مؤرشف. تذكر Microsoft أن الثغرات فيه وفي اعتمادياته قد تبقى دون معالجة، فقيّم هذا الخطر قبل الاستمرار في استخدامه، خصوصًا مع البيانات الحساسة.
+- AutoGen إطار تكتب عليه كود Python، وليس تطبيقًا يُنزَّل. منذ 2024 انقسم إلى ثلاثة مشاريع: AutoGen المؤرشف لدى Microsoft، وMicrosoft Agent Framework، ومشروع AG2. تقتصر هذه المراجعة على المشروع الأصلي microsoft/autogen وتوضّح أين يختلف كل خليفة.
+- **نشأ AutoGen في Microsoft Research ووُصف في ورقة على arXiv نُشرت في أغسطس 2023، وكانت Qingyun Wu مؤلفتها الأولى وChi Wang ضمن المؤلفين.** وشارك فيها باحثون من Penn State University وUniversity of Washington. قدّم نمطًا قائمًا على المحادثة: يتبادل العملاء (مبرمج وناقد ووكيل مستخدم قادر على تنفيذ الك
+- بين سبتمبر ونوفمبر 2024 غادر Chi Wang وQingyun Wu شركة Microsoft وأسّسا AG2AI، ففرّعا الكود إلى مشروع AG2 لتطويره خارج خارطة طريق شركة واحدة. يستخدم AG2 ترخيص Apache 2.0 منذ الإصدار v0.3. ومع الإصدار 1.0 في يوليو 2026 أصبح AG2 إطارًا جديدًا قائمًا على البروتوكولات يُستورد باسم `ag2` (يتطلب Python 3.
+- واصلت Microsoft مستودع `microsoft/autogen` وفق خارطة طريقها، وأصدرت إعادة الكتابة v0.4 (طبقات Core وAgentChat وExtensions)، ثم نقلت المشروع إلى وضع الصيانة في أكتوبر 2025 وأرشفته لاحقًا. خليفته هو Microsoft Agent Framework (MAF) الذي يدمج AutoGen وSemantic Kernel، وأصبح متاحًا عمومًا في 2 أبريل 2026
+- أُعيد تصميم AG2 وانتقلت الواجهة الكلاسيكية إلى AG2 Classic
+- أرشفت Microsoft مستودع microsoft/autogen: لا إصلاحات بعد الآن
+- AutoGen وAG2 وMicrosoft Agent Framework ثلاثة مشاريع مستقلة ذات أصل مشترك. أسماء الحزم مهمة: `autogen-agentchat` هو AutoGen من Microsoft، و`autogen` على PyPI هو AG2 Classic، و`ag2` هو AG2 1.x، أما `pyautogen` فصار حزمة وسيطة إلى `autogen-agentchat`. تحقق من المقصود في أي دليل قبل التثبيت.
+- هل يدعم AutoGen تقنية RAG؟
+- نعم، عبر بروتوكول Memory في AgentChat: يسترجع العميل المدخلات ذات الصلة ويضيفها إلى سياقه قبل الإجابة. `ListMemory` مثال زمني بسيط، و`ChromaDBVectorMemory` (ثبّت `autogen-ext[chromadb]`) يخزّن النص ويبحث فيه بالتشابه المتجهي، وهناك أيضًا ذاكرة قائمة على Redis. تحميل المستندات وتقسيمها مسؤوليتك. راجع
+- يضم `UserProxyAgent` شخصًا إلى الفريق: يطلب مُدخلًا لتوافق على خطوة أو تصحّحها قبل أن يتابع العملاء. اقرنه بشرط إنهاء وحدٍّ لعدد الرسائل لتجنب الحلقات اللانهائية.
+- النماذج المحلية وStudio والتتبع
+- تتضمن حزمة Extensions عميلًا لـ Ollama (`autogen-ext[ollama]`)، ويمكن توجيه عميل OpenAI إلى خوادم محلية متوافقة. AutoGen Studio واجهة ويب لتجربة فرق العملاء، وتصفه وثائقه بأنه نموذج بحثي غير مخصص للإنتاج. كما يوثّق AgentChat التتبع المبني على OpenTelemetry.
+- تحتوي [وثائق AutoGen الرسمية](https://microsoft.github.io/autogen/) على مرجع الواجهة ومزوّدي النماذج المدعومين. ولأن المشروع مؤرشف، استخدم للعمل الجديد [دليل الترحيل](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/) إلى Microsoft Agent Framework.
+- **AutoGen مجاني تمامًا: لا تقدّم Microsoft له خطة مدفوعة ولا منتجًا مستضافًا**، بخلاف LangSmith المدفوع من LangChain. التكلفة الفعلية هي تكلفة النموذج الذي تربطه، ويحتسبها المزوّد. تُجري فرق العملاء استدعاءات كثيرة، فحدّد شروط الإنهاء وراقب استهلاك الرموز.
+- AG2 مجاني ومفتوح المصدر أيضًا بترخيص Apache 2.0
+- مشروع منفصل للمؤلفين الأصليين
+- المصدر: [مستودع microsoft/autogen](https://github.com/microsoft/autogen) و[وثائق Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/). تُحتسب خدمات Azure المضافة بشكل منفصل.
+- **يتطلب تثبيت AutoGen أمر pip واحدًا دون حساب أو مفتاح ترخيص.** ولأن المشروع مؤرشف، ابدأ المشاريع الجديدة بـ [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) أو [AG2](https://github.com/ag2ai/ag2)، واستخدم AutoGen للكود الحالي فقط.
+- لسير عمل تنفيذ الكود، أضف `CodeExecutorAgent` مدعومًا بمنفّذ معزول (Docker هو خيار العزل الموثّق) بحيث يعمل الكود المولَّد في عزلة، وليس على الجهاز المضيف.
+- راجع [الوثائق الرسمية](https://microsoft.github.io/autogen/) لمرجع الواجهة، وثبّت `autogen-agentchat` على 0.7.5 في المشاريع الحالية لأنه لا إصلاحات أخرى متوقعة.
+- لا تنفّذ الكود المولَّد إلا في منفِّذ معزول. يتضمن AutoGen المنفِّذ `DockerCommandLineCodeExecutor` الذي يشغّل الأوامر داخل حاوية (الصورة الافتراضية `python:3-slim`؛ ثبّت `autogen-ext[docker]`). أما `LocalCommandLineCodeExecutor` فيشغّلها مباشرة على جهازك. الحاوية تقلل الخطر ولا تزيله، ولم يعد AutoG
+- **يناسب AutoGen الفرق التي تستخدمه أصلًا وتحتاج وقتًا للترحيل، أو التي تدرس نمط العملاء القائم على المحادثة.** على المشاريع الجديدة مقارنة الخليفتين النشطين أولًا.
+- تبدأ مشروع إنتاج جديدًا: تجنّب AutoGen المؤرشف واستخدم [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)
+- تحتاج إصلاحات أمنية أو دعمًا أو استقرارًا طويل الأمد للواجهة: المستودع المؤرشف لا يوفّر أيًا منها، فانظر في Microsoft Agent Framework
+- **لا تبدأ مشروع إنتاج جديدًا على AutoGen: مستودع Microsoft مؤرشف ولا يتلقى إصلاحات أمنية.** في الحالات التالية تكون أداة أخرى أنسب.
+- فريق يحتاج التزامات دعم مؤسسي من Microsoft أو ضمانات استقرار API طويلة المدى على منتج تصونه Microsoft — تقول Microsoft إن Agent Framework يوفّر واجهات مستقرة ودعمًا طويل الأمد، بخلاف AutoGen
+- يستند ذلك إلى إعلان الأرشفة من Microsoft نفسها وتوجيهها المستخدمين إلى Microsoft Agent Framework، لا إلى حكم تحريري على جودة الكود. وقد أثّر نمط المحادثة وتنفيذ الكود الذي قدّمه AutoGen في الفئة كلها.
+- مشروع نشط للمؤلفين الأصليين
+- تنشأ هذه الأخطاء من الخلط بين AutoGen وخلفائه، أو من إغفال أن المشروع مؤرشف.
+- أرشفت Microsoft المستودع: لا إصلاحات أخطاء أو أمنية ولا ميزات جديدة. ابدأ بـ Microsoft Agent Framework أو AG2 وفق [دليل الترحيل](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/).
+- نشأ AutoGen في Microsoft Research ووُصف في ورقة على arXiv نُشرت في أغسطس 2023، وكانت Qingyun Wu مؤلفتها الأولى وChi Wang ضمن المؤلفين مع باحثين من Penn State University وUniversity of Washington.
+- لا. مستودع microsoft/autogen مؤرشف ولم يعد يُصان: لا إصلاحات أخطاء أو أمنية ولا ميزات أو دعم. دخل وضع الصيانة في أكتوبر 2025 ووُسم مؤرشفًا في أكتوبر 2026. خليفته Microsoft Agent Framework.
+- AG2 مشروع منفصل بدأه مؤلفا AutoGen الأصليان (Chi Wang وQingyun Wu) أواخر 2024 بعد مغادرتهما Microsoft. AG2 1.0 إطار أُعيد تصميمه يُستورد باسم `ag2` وليس ترقية مباشرة؛ الكود الذي يستخدم `import autogen` يتبع AG2 Classic. كلاهما بترخيص Apache 2.0.
+- لدى مستودع microsoft/autogen أكثر من ${st.ar('autogen', 'bare')} نجمة على GitHub.
+- نعم. تحتوي حزمة Extensions على عميل Ollama، ويمكن توجيه عميل OpenAI إلى خوادم محلية متوافقة مع OpenAI. تعتمد النتائج على قدرة نموذجك على استدعاء الأدوات.
+- ليس على microsoft/autogen المؤرشف. اختر Microsoft Agent Framework للمسار المدعوم من Microsoft، أو AG2 لمشروع مفتوح المصدر يُطوَّر باستقلال.
+- ما أحدث إصدار من AutoGen؟
+- آخر إصدار موسوم في مستودع Microsoft هو python-v0.7.5 بتاريخ 30 سبتمبر 2025، و`autogen-agentchat` على PyPI عند 0.7.5. يُرقَّم AG2 بشكل منفصل: صدر الإصدار 1.4.1 في 6 ديسمبر 2026.
+- كيف أنتقل من AutoGen إلى Microsoft Agent Framework؟
+- اتبع دليل الترحيل من Microsoft. يقابل `AssistantAgent` العنصرَ `Agent` الذي يواصل استدعاء الأدوات حتى يستطيع الإجابة، وتتحول الفرق إلى مسارات عمل قائمة على الرسوم البيانية بمنشئات مثل `SequentialBuilder` و`MagenticBuilder`. يذكر الدليل أن أدوات تنفيذ الكود المحلي مخطط لها في إصدار لاحق، فتحقق من ذلك
+- هل توجد واجهة جاهزة لـ AutoGen؟
+- نعم، AutoGen Studio (`pip install -U autogenstudio`). تصفه وثائقه بأنه نموذج بحثي لبناء فرق العملاء واختبارها، وليس تطبيقًا للإنتاج.
+- في المهام التي تتوزع على أدوار عدة للعملاء، مثل كتابة الكود وتنفيذه مع مراجِع. تعرض [وثائق AgentChat الرسمية](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/) أمثلة لتخطيط السفر والبحث عن الشركات ومراجعة الأدبيات.
+- ما الفرق بين AutoGen وMetaGPT؟
+- في AutoGen تحدد بنفسك العملاء وطريقة تحاورهم. أما [MetaGPT](/ar/power-local-llm/metagpt-review) فيحاكي شركة برمجيات تتبع فيها أدوار مثل مدير المنتج والمعماري والمهندس إجراءات محددة.
+- مستودع المصدر وملفات الترخيص (LICENSE وLICENSE-CODE) وإشعار الأرشفة وإرشادات الترحيل.
+- مشروع AG2: الإصدار 1.x والتثبيت والعلاقة مع AG2 Classic.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- دليل الترحيل من AutoGen إلى Microsoft Agent Framework
+- مقابلة الميزات مع الخليفة.
+- https://github.com/ag2ai/ag2-classic
+- ag2ai/ag2-classic على GitHub
+- واجهة على نمط AutoGen منشورة باسم `autogen` وفي وضع الصيانة.
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- بروتوكول Memory وListMemory والذاكرة المتجهية.
+- https://pypi.org/project/autogen-agentchat/
+- autogen-agentchat على PyPI
+- إصدارات الحزمة وتواريخها.
+- AutoGen 리뷰: 아카이브 상태와 AG2 포크
+- AutoGen 리뷰: Microsoft 아카이브와 AG2
+- AutoGen은 원래 Microsoft Research가 개발한 오픈 소스 Python 멀티 에이전트 프레임워크로, 코드를 작성하고 실행하는 에이전트를 포함한 여러 대화형 에이전트를 조율합니다. **microsoft/autogen 저장소는 현재 아카이브되었으며, Microsoft는 버그 수정, 보안 수정, 새 기능, 지원을 제공하지 않는다고 명시합니다.** 후속은 Microsoft Agent Framework이며, 원저자들이 이끄는 별도 프로젝트 AG2는 활발히 개발되고 있습니다. 이 리뷰는 원래의 AutoGen과 AG2를 다루며,
+- AutoGen 리뷰: Microsoft가 프레임워크를 아카이브했습니다. 그 의미, AG2와 Microsoft Agent Framework의 차이, RAG, Docker, 비용을 설명합니다.
+- AutoGen은 Microsoft Research가 처음 만든 무료 오픈 소스 멀티 에이전트 프레임워크입니다. Microsoft 저장소는 현재 아카이브되어 버그 수정과 보안 수정을 받지 않습니다. Microsoft는 신규 사용자에게 Microsoft Agent Framework(2026년 4월 정식 출시)를 안내하며, 원저자들이 이끄는 AG2는 별도로 개발됩니다.
+- 아닙니다. microsoft/autogen 저장소는 아카이브되었고, Microsoft는 버그 수정, 보안 수정, 새 기능, 지원을 제공하지 않는다고 명시합니다. Microsoft의 대체재는 Microsoft Agent Framework입니다. 원저자들은 2024년 말 Microsoft를 떠나 AG2로 독립적으로 개발을 이어가고 있습니다.
+- 기원: Microsoft Research. 2023년 8월 arXiv 논문으로 소개(제1저자 Qingyun Wu, 저자에 Chi Wang 포함)
+- 2025년 10월부터 유지보수 모드, 2026년 10월에 아카이브(유지 관리 종료)로 표시
+- AG2: 원저자들의 독립 프로젝트. 버전 1.0(2026년 7월)은 `ag2`로 가져오는 재설계 프레임워크
+- microsoft/autogen의 GitHub 스타 ${st.ko('autogen', 'bare')}개 이상
+- Microsoft 저장소의 마지막 태그 릴리스: python-v0.7.5(2025년 9월 30일)
+- AutoGen은 Microsoft Research에서 시작된 무료 오픈 소스 Python 멀티 에이전트 프레임워크이지만 현재 Microsoft가 아카이브했으며, Microsoft Agent Framework를 안내하고 AG2는 별도로 계속됩니다.
+- Microsoft Research에서 시작. 2023년 8월 공개된 arXiv 논문으로 소개되었고 제1저자는 Qingyun Wu이며 Chi Wang도 저자
+- microsoft/autogen 저장소는 아카이브됨: 버그 수정, 보안 수정, 새 기능, 지원이 없으며 Microsoft는 프로덕션 사용을 권하지 않음
+- AG2(ag2.ai): 원저자들이 2024년 말 시작한 별도 프로젝트. AG2 1.0은 `ag2`로 가져오는 재설계이며 기존 API는 AG2 Classic으로 이어짐
+- microsoft/autogen 저장소의 GitHub 스타 ${st.ko('autogen', 'bare')}개 이상
+- Microsoft의 AutoGen 저장소는 아카이브되었습니다. Microsoft는 프로젝트와 종속성의 취약점이 해결되지 않은 채 남을 수 있다고 밝힙니다. 특히 민감한 데이터를 다룬다면 계속 사용하기 전에 위험을 평가하십시오.
+- AutoGen은 Python 코드를 작성해 사용하는 프레임워크이며 내려받는 앱이 아닙니다. 2024년 이후 Microsoft의 아카이브된 AutoGen, Microsoft Agent Framework, AG2의 세 갈래로 나뉘었습니다. 이 리뷰는 원래의 microsoft/autogen을 다루고 각 후속의 차이를 설명합니다.
+- **AutoGen은 Microsoft Research에서 시작되어 2023년 8월 공개된 arXiv 논문으로 소개되었으며, 제1저자는 Qingyun Wu이고 Chi Wang도 저자입니다.** Penn State University와 University of Washington 연구자도 참여했습니다. 코더, 비평가, 코드를 실행할 수 있는 사용자 프록시 같은 에이전트가 작업이 수렴할 때까지 메시지를 주고받는 대화 중심 방식을 알렸습니다.
+- 2024년 9월에서 11월 사이 Chi Wang과 Qingyun Wu는 Microsoft를 떠나 AG2AI를 설립하고, 한 회사의 로드맵 밖에서 개발하기 위해 코드를 AG2로 포크했습니다. AG2는 v0.3부터 Apache 2.0 라이선스를 사용합니다. 2026년 7월 버전 1.0에서 AG2는 `ag2`로 가져오는 새로운 프로토콜 기반 프레임워크(Python 3.11 이상)가 되었고, AutoGen 방식 API는 [AG2 Classic](https://github.com/ag2ai/ag2-classic)으로 옮겨졌습니다. PyPI에
+- Microsoft는 자체 로드맵으로 `microsoft/autogen`을 이어가며 v0.4 아키텍처 재작성(Core, AgentChat, Extensions 계층)을 내놓은 뒤, 2025년 10월 유지보수 모드로 전환했고 이후 아카이브했습니다. 후속은 AutoGen과 Semantic Kernel을 통합한 Microsoft Agent Framework(MAF)로, 2026년 4월 2일 정식 출시되었습니다.
+- AG2 재설계, 기존 API는 AG2 Classic으로 이동
+- Microsoft가 microsoft/autogen을 아카이브: 수정 제공 종료
+- AutoGen, AG2, Microsoft Agent Framework는 뿌리가 같은 별개의 프로젝트입니다. 패키지 이름이 중요합니다. `autogen-agentchat`은 Microsoft의 AutoGen, PyPI의 `autogen`은 AG2 Classic, `ag2`는 AG2 1.x이며, `pyautogen`은 현재 `autogen-agentchat`을 가리키는 프록시 패키지입니다. 설치 전에 튜토리얼이 어느 것을 말하는지 확인하십시오.
+- 지원합니다. AgentChat의 Memory 프로토콜을 통해 에이전트가 관련 항목을 검색해 컨텍스트에 추가한 뒤 답합니다. `ListMemory`는 시간순의 간단한 예이고, `ChromaDBVectorMemory`(`autogen-ext[chromadb]` 설치)는 벡터 유사도로 텍스트를 저장하고 검색합니다. Redis 기반 메모리도 있습니다. 문서 로딩과 분할은 직접 처리해야 합니다. [메모리와 RAG 가이드](https://microsoft.github.io/autogen/stable/user-guide/agentchat-use
+- `UserProxyAgent`는 사람을 팀에 참여시킵니다. 입력을 요청하므로 에이전트가 계속하기 전에 단계를 승인하거나 수정할 수 있습니다. 무한 반복을 막으려면 종료 조건과 메시지 수 제한을 함께 설정하십시오.
+- Extensions 패키지에는 Ollama 클라이언트(`autogen-ext[ollama]`)가 있고, OpenAI 클라이언트는 호환 로컬 서버를 가리킬 수 있습니다. AutoGen Studio는 에이전트 팀을 시험 제작하는 웹 UI이며, 문서에서는 프로덕션용이 아닌 연구용 프로토타입이라고 설명합니다. AgentChat은 OpenTelemetry 기반 추적도 문서화합니다.
+- 전체 API 참조와 지원 모델 제공업체는 [AutoGen 공식 문서](https://microsoft.github.io/autogen/)에 있습니다. 프로젝트가 아카이브되었으므로 새 작업에는 Microsoft Agent Framework로의 [마이그레이션 가이드](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)를 사용하십시오.
+- **AutoGen 자체는 완전히 무료이며 Microsoft는 유료 플랜이나 호스팅 제품을 제공하지 않습니다**. 이는 LangChain의 유료 LangSmith와 다릅니다. 실제 비용은 연결하는 모델의 사용료이며 제공업체가 청구합니다. 에이전트 팀은 모델 호출이 많으므로 종료 조건을 설정하고 토큰 사용량을 확인하십시오.
+- AG2도 Apache 2.0 라이선스의 무료 오픈 소스입니다
+- 출처: [microsoft/autogen 저장소](https://github.com/microsoft/autogen)와 [Microsoft Agent Framework 문서](https://learn.microsoft.com/en-us/agent-framework/). 추가로 연결하는 Azure 서비스는 별도 청구됩니다.
+- **AutoGen 설치는 pip 명령 하나면 되며 계정이나 라이선스 키가 필요 없습니다.** 다만 아카이브되었으므로 새 프로젝트는 [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)나 [AG2](https://github.com/ag2ai/ag2)로 시작하고, AutoGen은 기존 코드에만 사용하십시오.
+- 코드 실행 워크플로의 경우, 샌드박스 처리된 실행기(문서에 안내된 샌드박스 방식인 Docker)를 기반으로 하는 `CodeExecutorAgent`를 추가하여, 생성된 코드가 호스트 머신이 아닌 격리된 환경에서 실행되도록 합니다.
+- API는 [공식 문서](https://microsoft.github.io/autogen/)를 참고하고, 기존 프로젝트는 추가 수정 계획이 없으므로 `autogen-agentchat` 0.7.5로 고정하십시오.
+- 생성된 코드는 격리된 실행기에서만 실행하십시오. AutoGen의 `DockerCommandLineCodeExecutor`는 컨테이너 안에서 명령을 실행합니다(기본 이미지 `python:3-slim`, `autogen-ext[docker]` 설치). `LocalCommandLineCodeExecutor`는 내 컴퓨터에서 직접 실행합니다. 컨테이너는 위험을 낮추지만 없애지는 못하며, AutoGen은 더 이상 보안 수정을 받지 않습니다.
+- **AutoGen은 이미 사용 중이라 마이그레이션 시간이 필요하거나 대화형 에이전트 방식을 연구하는 팀에 맞습니다.** 새 프로젝트는 활발한 두 후속을 먼저 비교하십시오.
+- 새 프로덕션 프로젝트를 시작하는 경우: 아카이브된 AutoGen을 피하고 [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)를 사용하십시오
+- 보안 수정, 지원, 장기적인 API 안정성이 필요한 경우: 아카이브된 저장소는 어느 것도 제공하지 않으므로 Microsoft Agent Framework를 검토하십시오
+- **새 프로덕션 프로젝트를 AutoGen으로 시작하지 마십시오. Microsoft 저장소는 아카이브되었고 보안 수정이 없습니다.** 다음 상황에서는 다른 도구가 낫습니다.
+- Microsoft가 관리하는 제품에 대한 Microsoft 엔터프라이즈 지원 약속이나 장기 API 안정성 보장이 필요한 팀——Microsoft는 Agent Framework가 안정적인 API와 장기 지원을 제공한다고 설명하며 AutoGen은 그렇지 않음
+- 이는 Microsoft 자체의 아카이브 공지와 Microsoft Agent Framework로의 안내를 반영한 것이며 코드 품질에 대한 편집 판단이 아닙니다. AutoGen이 알린 대화 중심의 코드 실행 방식은 이 분야 전체에 영향을 주었습니다.
+- 이러한 오해는 AutoGen을 후속작과 혼동하거나, 프로젝트가 아카이브된 사실을 놓치는 데서 비롯됩니다.
+- Microsoft가 저장소를 아카이브했습니다. 버그 수정, 보안 수정, 새 기능이 없습니다. [마이그레이션 가이드](https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/)를 따라 Microsoft Agent Framework나 AG2로 시작하십시오.
+- AutoGen은 Microsoft Research에서 시작되어 2023년 8월 공개된 arXiv 논문으로 소개되었습니다. 제1저자는 Qingyun Wu이며 Chi Wang과 Penn State University, University of Washington 연구자들이 함께 저자로 참여했습니다.
+- 아닙니다. microsoft/autogen 저장소는 아카이브되어 더 이상 유지 관리되지 않습니다. 버그 수정, 보안 수정, 새 기능, 지원이 없습니다. 2025년 10월 유지보수 모드에 들어갔고 2026년 10월 아카이브로 표시되었습니다. 후속은 Microsoft Agent Framework입니다.
+- AG2는 AutoGen 원저자(Chi Wang, Qingyun Wu)가 Microsoft를 떠난 뒤 2024년 말 시작한 별도 프로젝트입니다. AG2 1.0은 `ag2`로 가져오는 재설계 프레임워크라 그대로 업그레이드할 수 없으며, `import autogen`을 쓰는 코드는 AG2 Classic에 해당합니다. 둘 다 Apache 2.0 라이선스입니다.
+- microsoft/autogen 저장소의 GitHub 스타는 ${st.ko('autogen', 'bare')}개 이상입니다.
+- 가능합니다. Extensions 패키지에 Ollama 클라이언트가 있고 OpenAI 클라이언트는 OpenAI 호환 로컬 서버를 가리킬 수 있습니다. 결과는 모델의 도구 호출 처리 능력에 달려 있습니다.
+- 아카이브된 microsoft/autogen으로는 시작하지 마십시오. Microsoft가 지원하는 경로는 Microsoft Agent Framework, 독립적으로 개발되는 오픈 소스는 AG2를 선택하십시오.
+- Microsoft 저장소의 마지막 태그 릴리스는 2025년 9월 30일의 python-v0.7.5이며 PyPI의 `autogen-agentchat`도 0.7.5입니다. AG2는 버전 체계가 별도이며 1.4.1이 2026년 12월 6일 출시되었습니다.
+- AutoGen에서 Microsoft Agent Framework로 어떻게 옮깁니까
+- Microsoft의 마이그레이션 가이드를 따르십시오. `AssistantAgent`는 `Agent`에 대응하며 `Agent`는 답할 수 있을 때까지 도구를 호출합니다. 팀은 `SequentialBuilder`, `MagenticBuilder` 같은 빌더를 쓰는 그래프 기반 워크플로가 됩니다. 가이드는 로컬 코드 실행 도구가 이후 버전에 예정되어 있다고 하므로, 에이전트가 코드를 실행한다면 먼저 확인하십시오.
+- 네, AutoGen Studio(`pip install -U autogenstudio`)입니다. 문서는 이를 에이전트 팀을 만들고 시험하는 연구용 프로토타입이며 프로덕션 앱이 아니라고 설명합니다.
+- 코드를 작성하고 실행한 뒤 검토자가 확인하는 것처럼 여러 에이전트 역할로 나눌 수 있는 작업에 사용합니다. [AgentChat 공식 문서](https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/)에 여행 계획, 기업 조사, 문헌 검토 예제가 있습니다.
+- AutoGen과 MetaGPT는 어떻게 다릅니까
+- AutoGen은 에이전트와 대화 방식을 직접 정의합니다. [MetaGPT](/ko/power-local-llm/metagpt-review)는 소프트웨어 회사를 본떠 제품 관리자, 아키텍트, 엔지니어 같은 역할이 정해진 절차를 따릅니다.
+- 소스 저장소, 라이선스 파일(LICENSE, LICENSE-CODE), 아카이브 공지와 마이그레이션 안내.
+- AG2 프로젝트: AG2 1.x, 설치 방법, AG2 Classic과의 관계.
+- https://learn.microsoft.com/en-us/agent-framework/migration-guide/from-autogen/
+- AutoGen에서 Microsoft Agent Framework로의 마이그레이션 가이드
+- https://github.com/ag2ai/ag2-classic
+- GitHub의 ag2ai/ag2-classic
+- `autogen`으로 배포되는 AutoGen 방식 API(유지보수 모드).
+- https://microsoft.github.io/autogen/stable/user-guide/agentchat-user-guide/memory.html
+- Memory 프로토콜, ListMemory, 벡터 메모리.
+- https://pypi.org/project/autogen-agentchat/
