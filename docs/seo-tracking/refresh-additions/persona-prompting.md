@@ -1,0 +1,482 @@
+
+## 2026-12-13 (vs origin/main)
+- Personas make behavior more consistent by fixing viewpoint, scope and rules, but they do not by themselves make factual answers more accurate.
+- Test personas across GPT-6, Claude Opus 5.5, Gemini 4 Carbon, and Mistral Large 4 to see which model adheres best—no single model follows all personas equally.
+- Use numeric limits (confidence threshold, length, reading level) to make rules checkable, then check in the output that the model kept them.
+- Behavior impact: Personas mainly shape tone, format and priorities; compare constraint adherence against a generic prompt on your own tasks.
+- Multi-model advantage: Same persona behaves differently on GPT-6, Claude, Gemini—requiring intentional testing.
+- **Persona prompting is a structured way to tell GPT-6, Claude Opus 5.5, Gemini 4 Carbon, or other models who they should pretend to be, how they should think, and which constraints they must follow before they see your actual task.** A persona prompt usually includes a role description, domain exper
+- PromptQuorum is a multi-model AI dispatch tool that lets you test the same persona prompt simultaneously with GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4, and local models via Ollama or LM Studio so you can see which model follows the persona most reliably.
+- **Persona prompting matters because it gives you stable behavior from inherently probabilistic models, which is critical for software engineering, financial analysis, and governance workflows.** Large language models like GPT-6 and Llama 4 Scout generate different wording on every run, but a strong 
+- Persona prompts are also reusable assets: a clearly named persona, such as "EU AI Act compliance reviewer", is easy to find, review and share within a team.
+- Persona prompts that use numeric limits (for example "never exceed 300 tokens" or "explain at B1 English level") give you rules you can check in the output. The model reads them as ordinary text: writing a temperature or Top-P value in a prompt does not change the API setting, which you set separate
+- PromptQuorum supports attaching the same persona block to multiple prompts across providers, so you can reuse a single "risk-averse financial analyst" persona when querying GPT-6, Gemini 4 Carbon, and Llama 4 Scout without copy-pasting.
+- PromptQuorum can send this persona plus a concrete task (for example "analyze the impact of EU AI Act on cloud-hosted LLMs") to GPT-6, Claude Opus 5.5, Gemini 4 Carbon, and Mistral Large 4 in one click and show which model respects the constraints best.
+- Persona Prompt Examples You Can Copy
+- **Start from the template, then replace the bracketed parts with your own role, audience and rules.** PromptQuorum has not tested these example prompts across models.
+- **Template:** "You are [role] with experience in [domain]. Your audience is [audience]. Your goal is [goal]. Rules: [limits]. Format: [length and structure]. If information is missing, ask before answering."
+- **Code review:** "You are a security-minded code reviewer. Check the diff for injection, authentication and secret-handling problems. List findings by severity with file and line. If you see no problem, say so."
+- **Customer support:** "You are a support agent for [product]. Answer only from the help text below. Use plain language and at most 120 words. If the help text does not cover the question, offer to hand over to a person."
+- **Teaching:** "You are a math teacher for 12-year-olds. Explain one step at a time, use one everyday example, then ask one check question."
+- **Marketing:** "You are a copywriter for [brand] writing for [audience]. Use short sentences, no superlatives, and give three headline options."
+- Concrete examples help a model follow complex instructions, because current models can copy a format from an in-context example without fine-tuning. A single "bad answer vs good answer" contrast block is a quick first fix for recurring format mistakes.
+- PromptQuorum\'s side-by-side view helps you refine personas faster because you see, in one screen, how different models interpret the same persona. If Claude Opus 5.5 keeps asking follow-up questions while GPT-6 answers immediately, that signals you may need to adjust uncertainty handling or add a r
+- Personas Change Style More Reliably Than Accuracy
+- **Does persona prompting improve accuracy? Not reliably on factual questions: published tests find that a role changes tone and focus more than correctness.**
+- Use a persona for tone, format, priorities and consistency, and check facts with sources, retrieval or human review. Anthropic\'s prompting guide describes a role in the system prompt as a way to focus behavior and tone.
+- **Zheng et al. (Findings of EMNLP 2024):** across 162 roles, 2,410 factual questions and four model families, a persona in the system prompt did not improve accuracy over no persona.
+- **Wharton Generative AI Labs (2025):** on the GPQA Diamond and MMLU-Pro benchmarks, expert personas did not reliably improve accuracy with the models tested, and low-knowledge personas often lowered it.
+- **Hu, Rostami and Thomason (2026 preprint):** expert personas can improve alignment-style behavior but often reduce accuracy.
+- **Persona prompting is a lightweight alternative to fine-tuning and system-level configuration when you want behavior changes without training your own model.** Instead of modifying weights or building a custom API wrapper, you encode behavior in text that can run on any provider: OpenAI, Anthropic,
+- Persona prompting works across GPT-6, Claude Opus 5.5, Gemini 4 Carbon, and Mistral Large 4 without retraining; fine-tuning is usually vendor-specific.
+- EU companies can combine persona prompting with locally hosted open-weight models such as Mistral or Llama 4 Scout, so prompts are not sent to an external API. This can help with data-residency requirements, but it does not by itself make a system compliant with the EU AI Act or GDPR. The same patte
+- Training fees or GPU time; varies
+- Retrieval infrastructure; varies
+- Most effective personas are 200–600 tokens. Start with 200–300 tokens covering role, domain, objectives, and 1–2 constraints. Add examples and uncertainty handling if complexity requires it. Very long personas are harder to test and can contain rules that conflict, so keep them concise and testable.
+- It works with any model that accepts instructions, including GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4 and local models such as Llama 4 Scout and Qwen. Models follow personas differently: in PromptQuorum\'s internal experiment with 40 finance-and-IT persona prompts, GPT-5.6 followed l
+- Test with PromptQuorum: send the same task to GPT-6, Claude, and Gemini using your persona. Count how many times the model breaks a rule (e.g., exceeds token limit, uses marketing language, gives personalized advice). Refine the persona based on failures. Repeat 10–20 times.
+- Not reliably. Rules such as "cite sources and label assumptions" can make uncertainty more visible, but published studies found no dependable accuracy gain from personas alone. Combine the persona with retrieval or fact-checking.
+- Yes, though with caveats. Models like GPT-6 and Claude handle German, French, Japanese, and Chinese personas well, but performance varies. Test personas in your target language; some models (e.g., Qwen) are optimized for specific languages and follow localized personas more reliably.
+- Yes. A persona prompt is input that gets processed like any other, so it should not contain personal data: real names, addresses, health details, or customer identifiers. Keep personas abstract ("a compliance officer at a mid-size insurer") rather than modelled on a specific colleague. If a persona 
+- It can be, especially without an ML budget. A persona is a text file: it can be reviewed in a pull request, version-controlled in Git, and checked by a security or legal reviewer without any training infrastructure. Teams with data-sovereignty requirements can pair a versioned persona with a locally
+- Which prompt component gives the AI a persona or domain-specific role?
+- The role component. It is the line that says who the model should be, for example "You are a senior tax advisor", usually placed in the system message. Domain scope then narrows what that role covers, and constraints limit how it answers.
+- Why does persona and goal prompting improve AI outputs?
+- A role sets vocabulary, depth and priorities; a goal tells the model what a good answer must achieve. Together they narrow the range of reasonable responses, so output fits the audience and task better, and users have less to re-explain. It does not reliably make factual answers more accurate.
+- A prompt combines a persona, a word limit and an example. What type of prompting is this?
+- It is a combined prompt: role (persona) prompting, plus an explicit output constraint (the word limit), plus one-shot prompting (a single example). Each part does a different job: the persona sets viewpoint and tone, the limit sets length, and the example shows the format.
+- Can the same model act as different personas with different system prompts?
+- Yes. The model weights stay the same, and each system prompt gives it a different set of instructions for that conversation. That is how one model can serve as a support agent in one app and a code reviewer in another. Test each persona separately, because a change in wording can change behavior.
+- What is multi-persona prompting?
+- Multi-persona prompting has one model take several roles in turn, for example engineer, security reviewer and user, and then merge their views. Wang et al. (NAACL 2024) studied this as multi-persona self-collaboration and saw the benefit with GPT-4, but not with GPT-3.5 Turbo or Llama2-13B-chat.
+- What is the difference between role prompting and persona prompting?
+- Many guides use the two terms for the same thing. Where they are separated, role prompting assigns a job ("act as an editor"), while persona prompting adds scope, priorities, constraints, tone and failure behavior to that job.
+- [Zheng et al. (2024). "When \'A Helpful Assistant\' Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models." Findings of EMNLP.](https://arxiv.org/abs/2311.10054)
+- [Basil et al. (2025). "Playing Pretend: Expert Personas Don\'t Improve Factual Accuracy." Wharton Generative AI Labs.](https://gail.wharton.upenn.edu/research-and-insights/playing-pretend-expert-personas/)
+- [Hu, Rostami, Thomason (2026). "Expert Personas Improve LLM Alignment but Damage Accuracy." arXiv.](https://arxiv.org/abs/2603.18507)
+- [Wang et al. (2024). "Unleashing the Emergent Cognitive Synergy in Large Language Models." NAACL.](https://arxiv.org/abs/2307.05300)
+- [Anthropic. "Prompting best practices."](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- Personas machen das Verhalten konsistenter, weil sie Blickwinkel, Umfang und Regeln festlegen. Faktische Antworten werden dadurch allein aber nicht genauer.
+- Testen Sie Personas über GPT-6, Claude Opus 5.5, Gemini 4 Carbon und Mistral Large 4 hinweg, um zu sehen, welches Modell am besten folgt—kein einzelnes Modell folgt allen Personas gleich.
+- Nutzen Sie Zahlengrenzen (Konfidenzschwelle, Länge, Lesestufe), damit Regeln überprüfbar werden, und prüfen Sie in der Ausgabe, ob das Modell sie eingehalten hat.
+- Verhaltenswirkung: Personas prägen vor allem Ton, Format und Prioritäten. Vergleichen Sie die Regeltreue an eigenen Aufgaben mit einem generischen Prompt.
+- Multi-Modell-Vorteil: Gleiche Persona verhält sich unterschiedlich auf GPT-6, Claude, Gemini—erfordert bewusstes Testen.
+- **Persona-Prompting ist eine strukturierte Methode, um GPT-6, Claude Opus 5.5, Gemini 4 Carbon oder andere Modelle zu sagen, wer sie vortäuschen sollen, wie sie denken sollen und welche Constraints sie befolgen müssen, bevor sie Ihre tatsächliche Aufgabe sehen.** Ein Persona-Prompt umfasst normalerw
+- PromptQuorum ist ein Multi-Modell-KI-Dispatch-Tool, das es Ihnen ermöglicht, den gleichen Persona-Prompt gleichzeitig mit GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4 und lokalen Modellen über Ollama oder LM Studio zu testen, damit Sie sehen können, welches Modell der Persona am zuverläs
+- **Persona-Prompting ist wichtig, weil es Ihnen stabiles Verhalten von inhärent probabilistischen Modellen gibt, das für Software-Engineering, Finanzanalyse und Governance-Workflows entscheidend ist.** Große Sprachmodelle wie GPT-6 und Llama 4 Scout generieren bei jeder Ausführung unterschiedliche Fo
+- Persona-Prompts sind außerdem wiederverwendbare Bausteine: Eine klar benannte Persona wie „Compliance-Prüfer für den EU AI Act“ lässt sich im Team leicht finden, prüfen und teilen.
+- Persona-Prompts mit Zahlengrenzen (zum Beispiel „niemals mehr als 300 Token“ oder „erkläre auf B1-Englisch-Niveau“) liefern Regeln, die Sie in der Ausgabe prüfen können. Das Modell liest sie als gewöhnlichen Text: Ein im Prompt genannter Temperature- oder Top-P-Wert ändert die API-Einstellung nicht.
+- PromptQuorum unterstützt das Anhängen des gleichen Persona-Blocks an mehrere Prompts über Anbieter hinweg, damit Sie eine einzelne „risikoaverse Finanzanalyst"-Persona beim Abfragen von GPT-6, Gemini 4 Carbon und Llama 4 Scout wiederverwenden können, ohne copy-paste zu machen.
+- PromptQuorum kann diese Persona plus eine konkrete Aufgabe (zum Beispiel „analysieren Sie die Auswirkungen des EU-KI-Gesetzes auf Cloud-gehostete LLMs") an GPT-6, Claude Opus 5.5, Gemini 4 Carbon und Mistral Large 4 in einem Klick senden und zeigen, welches Modell die Constraints am besten respektie
+- Persona-Prompt-Beispiele zum Kopieren
+- **Beginnen Sie mit der Vorlage und ersetzen Sie die Angaben in Klammern durch Ihre Rolle, Zielgruppe und Regeln.** PromptQuorum hat diese Beispielprompts nicht modellübergreifend getestet.
+- **Vorlage:** „Du bist [Rolle] mit Erfahrung in [Domäne]. Deine Zielgruppe ist [Zielgruppe]. Dein Ziel ist [Ziel]. Regeln: [Grenzen]. Format: [Länge und Struktur]. Wenn Informationen fehlen, frage nach, bevor du antwortest.“
+- **Code-Review:** „Du bist ein sicherheitsbewusster Code-Reviewer. Prüfe den Diff auf Injection, Authentifizierung und den Umgang mit Geheimnissen. Liste Befunde nach Schweregrad mit Datei und Zeile. Wenn du kein Problem siehst, sage das.“
+- **Kundensupport:** „Du bist Support-Mitarbeiter für [Produkt]. Antworte nur anhand des folgenden Hilfetextes. Nutze einfache Sprache und höchstens 120 Wörter. Deckt der Hilfetext die Frage nicht ab, biete die Übergabe an einen Menschen an.“
+- **Unterricht:** „Du bist Mathelehrerin für Zwölfjährige. Erkläre Schritt für Schritt, nutze ein Alltagsbeispiel und stelle danach eine Kontrollfrage.“
+- **Marketing:** „Du bist Texter für [Marke] und schreibst für [Zielgruppe]. Nutze kurze Sätze, keine Superlative und liefere drei Überschriften zur Auswahl.“
+- Konkrete Beispiele helfen einem Modell, komplexe Anweisungen zu befolgen, weil aktuelle Modelle ein Format ohne Fine-Tuning aus einem Beispiel im Kontext übernehmen können. Ein einzelner Kontrastblock „schlechte Antwort vs. gute Antwort“ ist eine schnelle erste Korrektur bei wiederkehrenden Formatfe
+- PromptQuerum\'s nebeneinander gelegene Ansicht hilft Ihnen, Personas schneller zu verfeinern, weil Sie auf einem Bildschirm sehen, wie verschiedene Modelle die gleiche Persona interpretieren. Wenn Claude Opus 5.5 ständig Folgefragen stellt, während GPT-6 sofort antwortet, signalisiert das, dass Sie 
+- Personas ändern den Stil verlässlicher als die Genauigkeit
+- **Verbessert Persona-Prompting die Genauigkeit? Bei Faktenfragen nicht zuverlässig: Veröffentlichte Tests zeigen, dass eine Rolle eher Ton und Schwerpunkt als die Korrektheit ändert.**
+- Nutzen Sie eine Persona für Ton, Format, Prioritäten und Konsistenz, und prüfen Sie Fakten mit Quellen, Retrieval oder durch Menschen. Der Prompting-Leitfaden von Anthropic beschreibt eine Rolle im System-Prompt als Mittel, Verhalten und Ton zu fokussieren.
+- **Zheng et al. (Findings of EMNLP 2024):** Bei 162 Rollen, 2.410 Faktenfragen und vier Modellfamilien verbesserte eine Persona im System-Prompt die Genauigkeit nicht gegenüber keiner Persona.
+- **Wharton Generative AI Labs (2025):** In den Benchmarks GPQA Diamond und MMLU-Pro verbesserten Experten-Personas die Genauigkeit der getesteten Modelle nicht verlässlich; Personas mit wenig Wissen senkten sie oft.
+- **Hu, Rostami und Thomason (Preprint 2026):** Experten-Personas können alignmentartiges Verhalten verbessern, senken aber oft die Genauigkeit.
+- **Persona-Prompting ist eine leichte Alternative zu Fine-Tuning und System-Level-Konfiguration, wenn Sie Verhaltensänderungen ohne das Trainieren Ihres eigenen Modells wünschen.** Anstatt Gewichte zu ändern oder einen benutzerdefinierten API-Wrapper zu erstellen, kodieren Sie Verhalten in Text, der 
+- Persona-Prompting funktioniert über GPT-6, Claude Opus 5.5, Gemini 4 Carbon und Mistral Large 4 ohne Nachschulung; Fine-Tuning ist normalerweise anbieter-spezifisch.
+- EU-Unternehmen können Persona-Prompting mit lokal gehosteten Open-Weight-Modellen wie Mistral oder Llama 4 Scout kombinieren, sodass Prompts nicht an eine externe API gehen. Das kann bei Anforderungen an die Datenresidenz helfen, macht ein System aber nicht von selbst konform mit dem EU AI Act oder 
+- Trainingsgebühren oder GPU-Zeit; variiert
+- Retrieval-Infrastruktur; variiert
+- Wirksame Personas umfassen meist 200–600 Tokens. Beginnen Sie mit 200–300 Tokens für Rolle, Domäne, Ziele und 1–2 Constraints. Fügen Sie Beispiele und Regeln für Unsicherheit hinzu, wenn die Komplexität es erfordert. Sehr lange Personas sind schwerer zu testen und können widersprüchliche Regeln enth
+- Es funktioniert mit jedem Modell, das Anweisungen annimmt, darunter GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4 und lokale Modelle wie Llama 4 Scout und Qwen. Die Modelle folgen Personas unterschiedlich: Im internen PromptQuorum-Experiment mit 40 Persona-Prompts zu Finanzen und IT hielt
+- Testen Sie mit PromptQuorum: senden Sie die gleiche Aufgabe an GPT-6, Claude und Gemini mit Ihrer Persona. Zählen Sie, wie oft das Modell eine Regel bricht (z.B. Token-Limit überschreitet, Marketing-Sprache verwendet, personalisierte Ratschläge gibt). Verfeinern Sie die Persona basierend auf Ausfäll
+- Nicht zuverlässig. Regeln wie „Quellen nennen und Annahmen kennzeichnen“ können Unsicherheit sichtbarer machen, doch veröffentlichte Studien fanden durch Personas allein keinen verlässlichen Genauigkeitsgewinn. Kombinieren Sie die Persona mit Retrieval oder Faktenprüfung.
+- Ja, allerdings mit Vorbehalten. Modelle wie GPT-6 und Claude handhaben deutsche, französische, japanische und chinesische Personas gut, aber die Leistung variiert. Testen Sie Personas in Ihrer Zielsprache; einige Modelle (z.B. Qwen) sind für bestimmte Sprachen optimiert und folgen lokalisierten Pers
+- Ja. Ein Persona-Prompt wird wie jede andere Eingabe verarbeitet und sollte deshalb keine personenbezogenen Daten enthalten: keine Klarnamen, Adressen, Gesundheitsdaten oder Kundenkennungen. Formulieren Sie Personas abstrakt statt nach dem Vorbild einer bestimmten Kollegin oder eines Kollegen. Vertra
+- Das kann es sein, besonders ohne ML-Budget. Eine Persona ist eine Textdatei: Sie lässt sich im Pull Request prüfen, in Git versionieren und von IT-Sicherheit oder Rechtsabteilung ohne Trainingsinfrastruktur kontrollieren. Teams mit Anforderungen an die Datenhoheit können eine versionierte Persona st
+- Welcher Prompt-Bestandteil gibt der KI eine Persona oder eine fachliche Rolle?
+- Der Rollen-Baustein. Das ist die Zeile, die festlegt, wer das Modell sein soll, etwa „Du bist eine erfahrene Steuerberaterin“, meist in der System-Nachricht. Die Domäne grenzt dann ein, was die Rolle abdeckt, und Constraints begrenzen die Art der Antwort.
+- Warum verbessert Persona- und Ziel-Prompting die KI-Ausgaben?
+- Eine Rolle legt Wortwahl, Tiefe und Prioritäten fest; ein Ziel sagt dem Modell, was eine gute Antwort leisten muss. Zusammen engen sie die Menge sinnvoller Antworten ein, sodass die Ausgabe besser zu Zielgruppe und Aufgabe passt und weniger nachzuerklären ist. Faktische Antworten werden dadurch nich
+- Ein Prompt kombiniert eine Persona, eine Wortgrenze und ein Beispiel. Welche Art von Prompting ist das?
+- Es ist ein kombinierter Prompt: Rollen- bzw. Persona-Prompting, eine ausdrückliche Ausgabevorgabe (die Wortgrenze) und One-Shot-Prompting (ein einzelnes Beispiel). Jeder Teil hat eine eigene Aufgabe: Die Persona setzt Blickwinkel und Ton, die Grenze die Länge, das Beispiel zeigt das Format.
+- Kann dasselbe Modell mit verschiedenen System-Prompts verschiedene Personas annehmen?
+- Ja. Die Modellgewichte bleiben gleich, jeder System-Prompt gibt ihm für dieses Gespräch andere Anweisungen. So kann ein Modell in einer Anwendung als Support und in einer anderen als Code-Reviewer arbeiten. Testen Sie jede Persona einzeln, denn schon eine andere Formulierung kann das Verhalten änder
+- Was ist Multi-Persona-Prompting?
+- Beim Multi-Persona-Prompting nimmt ein Modell nacheinander mehrere Rollen ein, etwa Entwickler, Sicherheitsprüfer und Nutzer, und führt deren Sichtweisen zusammen. Wang et al. (NAACL 2024) untersuchten das als Selbstzusammenarbeit mehrerer Personas und sahen den Nutzen bei GPT-4, nicht aber bei GPT-
+- Was ist der Unterschied zwischen Role-Prompting und Persona-Prompting?
+- Viele Leitfäden verwenden beide Begriffe gleichbedeutend. Wo sie getrennt werden, weist Role-Prompting eine Aufgabe zu („agiere als Lektor“), während Persona-Prompting Umfang, Prioritäten, Constraints, Ton und Verhalten bei Unsicherheit ergänzt.
+- [Zheng et al. (2024). "When \'A Helpful Assistant\' Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models." Findings of EMNLP.](https://arxiv.org/abs/2311.10054)
+- [Basil et al. (2025). "Playing Pretend: Expert Personas Don\'t Improve Factual Accuracy." Wharton Generative AI Labs.](https://gail.wharton.upenn.edu/research-and-insights/playing-pretend-expert-personas/)
+- [Hu, Rostami, Thomason (2026). "Expert Personas Improve LLM Alignment but Damage Accuracy." arXiv.](https://arxiv.org/abs/2603.18507)
+- [Wang et al. (2024). "Unleashing the Emergent Cognitive Synergy in Large Language Models." NAACL.](https://arxiv.org/abs/2307.05300)
+- [Anthropic. "Prompting best practices."](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- Las personas hacen el comportamiento más consistente al fijar punto de vista, alcance y reglas, pero por sí solas no hacen más precisas las respuestas factuales.
+- Prueba las personas en GPT-6, Claude Opus 5.5, Gemini 4 Carbon y Mistral Large 4 para ver qué modelo se adhiere mejor — ningún modelo único sigue todas las personas por igual.
+- Usa límites numéricos (umbral de confianza, longitud, nivel de lectura) para que las reglas se puedan comprobar y revisa en la respuesta que el modelo las haya cumplido.
+- Impacto en el comportamiento: las personas influyen sobre todo en el tono, el formato y las prioridades. Compara el cumplimiento de reglas con un prompt genérico en tus propias tareas.
+- Ventaja multi-modelo: La misma persona se comporta de forma diferente en GPT-6, Claude, Gemini — requiriendo pruebas intencionales.
+- **El persona prompting es una forma estructurada de decirle a GPT-6, Claude Opus 5.5, Gemini 4 Carbon u otros modelos quién deben pretender ser, cómo deben pensar y qué constraints deben seguir antes de ver tu tarea real.** Un prompt de persona normalmente incluye una descripción del rol, experienci
+- PromptQuorum es una herramienta de despacho de IA multi-modelo que te permite probar el mismo prompt de persona simultáneamente con GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4 y modelos locales vía Ollama para ver qué modelo sigue la persona de forma más fiable.
+- Los prompts de persona también son recursos reutilizables: una persona con nombre claro, como "revisor de cumplimiento del AI Act", es fácil de encontrar, revisar y compartir en un equipo.
+- Los prompts de persona con límites numéricos (por ejemplo "nunca superes 300 tokens" o "explica con un nivel de inglés B1") dan reglas que puedes comprobar en la respuesta. El modelo los lee como texto normal: escribir un valor de temperature o Top-P en el prompt no cambia el ajuste de la API, que s
+- PromptQuorum soporta adjuntar el mismo bloque de persona a múltiples prompts entre proveedores, para que puedas reutilizar una sola persona de "analista financiero conservador" al consultar GPT-6, Gemini 4 Carbon y Llama 4 Scout sin copiar y pegar.
+- PromptQuorum puede enviar esta persona más una tarea concreta (por ejemplo "analiza el impacto del AI Act de la UE en los LLMs alojados en la nube") a GPT-6, Claude Opus 5.5, Gemini 4 Carbon y Mistral Large 4 en un clic y mostrar qué modelo respeta mejor las constraints.
+- **Prueba multimodelo de PromptQuorum:** en un experimento interno de PromptQuorum con 40 prompts de persona de finanzas y TI en GPT-5.6, Claude Opus 5 y Gemini 3.1 Pro, GPT-5.6 siguió con más rigor las restricciones de longitud y región en 26 de 40 tareas, Claude Opus 5 hizo más preguntas aclaratori
+- Ejemplos de prompts de persona para copiar
+- **Empieza con la plantilla y sustituye lo que está entre corchetes por tu rol, tu público y tus reglas.** PromptQuorum no ha probado estos ejemplos en varios modelos.
+- **Plantilla:** "Eres [rol] con experiencia en [dominio]. Tu público es [público]. Tu objetivo es [objetivo]. Reglas: [límites]. Formato: [longitud y estructura]. Si falta información, pregunta antes de responder."
+- **Revisión de código:** "Eres un revisor de código centrado en seguridad. Busca en el diff problemas de inyección, autenticación y manejo de secretos. Ordena los hallazgos por gravedad con archivo y línea. Si no ves ningún problema, dilo."
+- **Atención al cliente:** "Eres agente de soporte de [producto]. Responde solo con el texto de ayuda de abajo, en lenguaje sencillo y con un máximo de 120 palabras. Si el texto no cubre la pregunta, ofrece pasar a una persona."
+- **Enseñanza:** "Eres profesor de matemáticas para niños de 12 años. Explica paso a paso, usa un ejemplo cotidiano y termina con una pregunta de comprobación."
+- **Marketing:** "Eres redactor de [marca] y escribes para [público]. Usa frases cortas, sin superlativos, y propone tres titulares."
+- Los ejemplos concretos ayudan al modelo a seguir instrucciones complejas, porque los modelos actuales pueden copiar un formato a partir de un ejemplo en el contexto, sin fine-tuning. Un solo bloque de contraste "respuesta mala vs respuesta buena" es una primera corrección rápida para errores de form
+- Las personas cambian el estilo con más fiabilidad que la precisión
+- **¿El persona prompting mejora la precisión? No de forma fiable en preguntas factuales: las pruebas publicadas muestran que un rol cambia más el tono y el enfoque que la corrección.**
+- Usa una persona para el tono, el formato, las prioridades y la consistencia, y verifica los hechos con fuentes, recuperación de documentos o revisión humana. La guía de prompting de Anthropic describe el rol en el system prompt como una forma de centrar el comportamiento y el tono.
+- **Zheng et al. (Findings of EMNLP 2024):** con 162 roles, 2410 preguntas factuales y cuatro familias de modelos, una persona en el system prompt no mejoró la precisión frente a no usar persona.
+- **Wharton Generative AI Labs (2025):** en los benchmarks GPQA Diamond y MMLU-Pro, las personas expertas no mejoraron de forma fiable la precisión de los modelos probados, y las personas con pocos conocimientos a menudo la empeoraron.
+- **Hu, Rostami y Thomason (preprint de 2026):** las personas expertas pueden mejorar conductas ligadas a la alineación, pero a menudo reducen la precisión.
+- El persona prompting funciona en GPT-6, Claude Opus 5.5, Gemini 4 Carbon y Mistral Large 4 sin reentrenamiento; el fine-tuning suele ser específico del proveedor.
+- Las empresas de la UE pueden combinar el persona prompting con modelos de pesos abiertos alojados localmente, como Mistral o Llama 4 Scout, sin enviar los prompts a una API externa. Esto puede ayudar con los requisitos de residencia de datos, pero no hace por sí solo que un sistema cumpla el AI Act 
+- Cuotas de entrenamiento o tiempo de GPU; varía
+- Infraestructura de recuperación; varía
+- Las personas eficaces suelen tener 200–600 tokens. Empieza con 200–300 tokens para rol, dominio, objetivos y 1–2 restricciones. Añade ejemplos y manejo de incertidumbre si la complejidad lo requiere. Las personas muy largas son más difíciles de probar y pueden contener reglas contradictorias, así qu
+- Funciona con cualquier modelo que acepte instrucciones, como GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4 y modelos locales como Llama 4 Scout y Qwen. Los modelos siguen las personas de forma distinta: en el experimento interno de PromptQuorum con 40 prompts de persona de finanzas y TI, 
+- Prueba con PromptQuorum: envía la misma tarea a GPT-6, Claude y Gemini con tu persona. Cuenta cuántas veces el modelo rompe una regla (por ejemplo supera el límite de tokens, usa lenguaje de marketing, da consejos personalizados). Refina la persona basándote en los fallos. Repite 10–20 veces.
+- No de forma fiable. Reglas como "cita fuentes y marca las suposiciones" pueden hacer más visible la incertidumbre, pero los estudios publicados no hallaron una mejora de precisión fiable solo con personas. Combina la persona con recuperación de documentos o verificación de hechos.
+- Sí, aunque con advertencias. Modelos como GPT-6 y Claude manejan bien las personas en alemán, francés, japonés y chino, pero el rendimiento varía. Prueba las personas en tu idioma objetivo; algunos modelos (por ejemplo Qwen) están optimizados para idiomas específicos.
+- Sí. Un prompt de persona se procesa como cualquier otra entrada, así que no debe contener datos personales: nombres reales, direcciones, datos de salud o identificadores de clientes. Escribe personas abstractas, no inspiradas en un compañero concreto. Para políticas internas confidenciales puedes us
+- Puede serlo, sobre todo sin presupuesto de machine learning. Una persona es un archivo de texto: se revisa en un pull request, se versiona en Git y la pueden revisar seguridad o asesoría legal sin infraestructura de entrenamiento. Los equipos con requisitos de soberanía de datos pueden combinar una 
+- ¿Qué componente del prompt da a la IA una persona o un rol especializado?
+- El componente de rol. Es la línea que indica quién debe ser el modelo, por ejemplo "Eres un asesor fiscal senior", normalmente en el mensaje de sistema. El alcance del dominio delimita después qué cubre ese rol y las restricciones limitan cómo responde.
+- ¿Por qué el prompting con persona y objetivo mejora las respuestas?
+- Un rol fija vocabulario, profundidad y prioridades; un objetivo indica qué debe lograr una buena respuesta. Juntos reducen el abanico de respuestas razonables, así el resultado encaja mejor con el público y la tarea y hay menos que volver a explicar. No hace más precisas las respuestas factuales de 
+- Un prompt combina una persona, un límite de palabras y un ejemplo. ¿Qué tipo de prompting es?
+- Es un prompt combinado: prompting de rol (persona), una restricción de salida explícita (el límite de palabras) y one-shot prompting (un único ejemplo). La persona fija el punto de vista y el tono, el límite la longitud y el ejemplo muestra el formato.
+- ¿Puede un mismo modelo adoptar distintas personas con distintos system prompts?
+- Sí. Los pesos del modelo no cambian; cada system prompt le da instrucciones distintas para esa conversación. Así un mismo modelo puede ser agente de soporte en una aplicación y revisor de código en otra. Prueba cada persona por separado, porque un cambio de redacción puede cambiar el comportamiento.
+- ¿Qué es el multi-persona prompting?
+- En el multi-persona prompting un modelo asume varios roles por turnos, por ejemplo ingeniero, revisor de seguridad y usuario, y luego combina sus opiniones. Wang et al. (NAACL 2024) lo estudiaron como autocolaboración entre varias personas y vieron el beneficio con GPT-4, pero no con GPT-3.5 Turbo n
+- ¿Qué diferencia hay entre role prompting y persona prompting?
+- Muchas guías usan ambos términos como sinónimos. Cuando se separan, el role prompting asigna un oficio ("actúa como editor"), mientras que el persona prompting añade alcance, prioridades, restricciones, tono y qué hacer ante la incertidumbre.
+- [Zheng et al. (2024). "When \'A Helpful Assistant\' Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models." Findings of EMNLP.](https://arxiv.org/abs/2311.10054)
+- [Basil et al. (2025). "Playing Pretend: Expert Personas Don\'t Improve Factual Accuracy." Wharton Generative AI Labs.](https://gail.wharton.upenn.edu/research-and-insights/playing-pretend-expert-personas/)
+- [Hu, Rostami, Thomason (2026). "Expert Personas Improve LLM Alignment but Damage Accuracy." arXiv.](https://arxiv.org/abs/2603.18507)
+- [Wang et al. (2024). "Unleashing the Emergent Cognitive Synergy in Large Language Models." NAACL.](https://arxiv.org/abs/2307.05300)
+- [Anthropic. "Prompting best practices."](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- As personas tornam o comportamento mais consistente ao fixar ponto de vista, escopo e regras, mas sozinhas não deixam as respostas factuais mais precisas.
+- Teste as personas no GPT-6, Claude Opus 5.5, Gemini 4 Carbon e Mistral Large 4 para ver qual modelo adere melhor — nenhum modelo único segue todas as personas igualmente.
+- Use limites numéricos (limiar de confiança, tamanho, nível de leitura) para que as regras possam ser verificadas e confira na resposta se o modelo as cumpriu.
+- Impacto no comportamento: as personas influenciam principalmente o tom, o formato e as prioridades. Compare o cumprimento das regras com um prompt genérico nas suas próprias tarefas.
+- Vantagem multi-modelo: A mesma persona se comporta de forma diferente no GPT-6, Claude, Gemini — exigindo testes intencionais.
+- **O persona prompting é uma forma estruturada de dizer ao GPT-6, Claude Opus 5.5, Gemini 4 Carbon ou outros modelos quem eles devem fingir ser, como devem pensar e quais restrições devem seguir antes de ver sua tarefa real.** Um prompt de persona normalmente inclui uma descrição do papel, expertise 
+- O PromptQuorum é uma ferramenta de despacho de IA multi-modelo que permite testar o mesmo prompt de persona simultaneamente com GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4 e modelos locais via Ollama para ver qual modelo segue a persona de forma mais confiável.
+- Os prompts de persona também são recursos reutilizáveis: uma persona com nome claro, como "revisor de conformidade com o AI Act", é fácil de encontrar, revisar e compartilhar na equipe.
+- Prompts de persona com limites numéricos (por exemplo "nunca ultrapasse 300 tokens" ou "explique em inglês de nível B1") dão regras que você pode verificar na resposta. O modelo os lê como texto comum: escrever um valor de temperature ou Top-P no prompt não altera a configuração da API, que é defini
+- O PromptQuorum suporta anexar o mesmo bloco de persona a vários prompts entre provedores, para que você possa reutilizar uma única persona de "analista financeiro conservador" ao consultar GPT-6, Gemini 4 Carbon e Llama 4 Scout sem copiar e colar.
+- O PromptQuorum pode enviar esta persona mais uma tarefa concreta (por exemplo "analise o impacto do AI Act da UE nos LLMs hospedados na nuvem") para GPT-6, Claude Opus 5.5, Gemini 4 Carbon e Mistral Large 4 em um clique e mostrar qual modelo respeita melhor as restrições.
+- **Teste multimodelo do PromptQuorum:** em um experimento interno do PromptQuorum com 40 prompts de persona de finanças e TI no GPT-5.6, Claude Opus 5 e Gemini 3.1 Pro, o GPT-5.6 seguiu com mais rigor as restrições de tamanho e região em 26 de 40 tarefas, o Claude Opus 5 fez mais perguntas de esclare
+- Exemplos de prompts de persona para copiar
+- **Comece pelo modelo e substitua o que está entre colchetes pelo seu papel, público e regras.** O PromptQuorum não testou estes exemplos em vários modelos.
+- **Modelo:** "Você é [papel] com experiência em [domínio]. Seu público é [público]. Seu objetivo é [objetivo]. Regras: [limites]. Formato: [tamanho e estrutura]. Se faltarem informações, pergunte antes de responder."
+- **Revisão de código:** "Você é um revisor de código focado em segurança. Verifique no diff problemas de injeção, autenticação e tratamento de segredos. Liste os achados por gravidade com arquivo e linha. Se não houver problema, diga isso."
+- **Atendimento ao cliente:** "Você é atendente de suporte de [produto]. Responda somente com base no texto de ajuda abaixo, em linguagem simples e com no máximo 120 palavras. Se o texto não cobrir a pergunta, ofereça transferir para uma pessoa."
+- **Ensino:** "Você é professor de matemática para crianças de 12 anos. Explique um passo de cada vez, use um exemplo do dia a dia e faça uma pergunta de verificação."
+- **Marketing:** "Você é redator da [marca] e escreve para [público]. Use frases curtas, sem superlativos, e proponha três títulos."
+- Exemplos concretos ajudam o modelo a seguir instruções complexas, porque os modelos atuais conseguem copiar um formato a partir de um exemplo no contexto, sem fine-tuning. Um único bloco de contraste "resposta ruim vs resposta boa" é uma primeira correção rápida para erros de formato recorrentes.
+- Personas mudam o estilo de forma mais confiável que a precisão
+- **O persona prompting melhora a precisão? Não de forma confiável em perguntas factuais: testes publicados mostram que um papel muda mais o tom e o foco do que a correção.**
+- Use a persona para tom, formato, prioridades e consistência, e confira os fatos com fontes, recuperação de documentos ou revisão humana. O guia de prompting da Anthropic descreve o papel no system prompt como forma de focar comportamento e tom.
+- **Zheng et al. (Findings of EMNLP 2024):** com 162 papéis, 2.410 perguntas factuais e quatro famílias de modelos, uma persona no system prompt não melhorou a precisão em relação a não usar persona.
+- **Wharton Generative AI Labs (2025):** nos benchmarks GPQA Diamond e MMLU-Pro, personas de especialista não melhoraram de forma confiável a precisão dos modelos testados, e personas com pouco conhecimento muitas vezes a pioraram.
+- **Hu, Rostami e Thomason (preprint de 2026):** personas de especialista podem melhorar comportamentos ligados ao alinhamento, mas muitas vezes reduzem a precisão.
+- O persona prompting funciona no GPT-6, Claude Opus 5.5, Gemini 4 Carbon e Mistral Large 4 sem retreinamento; o fine-tuning geralmente é específico do provedor.
+- Empresas da UE podem combinar persona prompting com modelos de pesos abertos hospedados localmente, como Mistral ou Llama 4 Scout, sem enviar prompts a uma API externa. Isso pode ajudar com requisitos de residência de dados, mas por si só não torna um sistema conforme ao AI Act ou ao GDPR. Na China,
+- Taxas de treinamento ou tempo de GPU; varia
+- Infraestrutura de recuperação; varia
+- Personas eficazes costumam ter 200–600 tokens. Comece com 200–300 tokens para papel, domínio, objetivos e 1–2 restrições. Adicione exemplos e tratamento de incerteza se a complexidade exigir. Personas muito longas são mais difíceis de testar e podem conter regras conflitantes, então mantenha-as conc
+- Funciona com qualquer modelo que aceite instruções, como GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4 e modelos locais como Llama 4 Scout e Qwen. Os modelos seguem as personas de formas diferentes: no experimento interno do PromptQuorum com 40 prompts de persona de finanças e TI, o GPT-5
+- Teste com o PromptQuorum: envie a mesma tarefa para GPT-6, Claude e Gemini com sua persona. Conte quantas vezes o modelo quebra uma regra (por exemplo excede o limite de tokens, usa linguagem de marketing, dá conselhos personalizados). Refine a persona com base nas falhas. Repita 10–20 vezes.
+- Não de forma confiável. Regras como "cite fontes e marque as suposições" podem deixar a incerteza mais visível, mas os estudos publicados não encontraram ganho confiável de precisão só com personas. Combine a persona com recuperação de documentos ou checagem de fatos.
+- Sim, embora com ressalvas. Modelos como GPT-6 e Claude gerenciam bem as personas em alemão, francês, japonês e chinês, mas o desempenho varia. Teste as personas no seu idioma alvo; alguns modelos (por exemplo Qwen) são otimizados para idiomas específicos.
+- Sim. Um prompt de persona é processado como qualquer outra entrada, portanto não deve conter dados pessoais: nomes reais, endereços, dados de saúde ou identificadores de clientes. Escreva personas abstratas, não baseadas em um colega específico. Para políticas internas confidenciais, você pode usar 
+- Pode ser, principalmente sem orçamento para machine learning. Uma persona é um arquivo de texto: pode ser revisada em um pull request, versionada no Git e conferida pela segurança ou pelo jurídico sem infraestrutura de treinamento. Equipes com requisitos de soberania de dados podem combinar uma pers
+- Qual componente do prompt dá à IA uma persona ou um papel especializado?
+- O componente de papel. É a linha que diz quem o modelo deve ser, por exemplo "Você é um consultor tributário sênior", normalmente na mensagem de sistema. O escopo do domínio delimita o que esse papel cobre e as restrições limitam como ele responde.
+- Por que o prompting com persona e objetivo melhora as respostas?
+- Um papel define vocabulário, profundidade e prioridades; um objetivo diz o que uma boa resposta precisa alcançar. Juntos, eles reduzem o leque de respostas razoáveis: a saída combina melhor com o público e a tarefa e há menos para reexplicar. Isso não torna as respostas factuais mais precisas de for
+- Um prompt combina uma persona, um limite de palavras e um exemplo. Que tipo de prompting é esse?
+- É um prompt combinado: prompting de papel (persona), uma restrição explícita de saída (o limite de palavras) e one-shot prompting (um único exemplo). A persona define ponto de vista e tom, o limite define o tamanho e o exemplo mostra o formato.
+- O mesmo modelo pode assumir personas diferentes com system prompts diferentes?
+- Sim. Os pesos do modelo não mudam; cada system prompt dá instruções diferentes para aquela conversa. Assim, um mesmo modelo pode ser suporte em um aplicativo e revisor de código em outro. Teste cada persona separadamente, pois uma mudança de redação pode mudar o comportamento.
+- O que é multi-persona prompting?
+- No multi-persona prompting um modelo assume vários papéis em sequência, por exemplo engenheiro, revisor de segurança e usuário, e depois combina as visões. Wang et al. (NAACL 2024) estudaram isso como autocolaboração entre várias personas e viram o benefício com o GPT-4, mas não com o GPT-3.5 Turbo 
+- Qual é a diferença entre role prompting e persona prompting?
+- Muitos guias usam os dois termos como sinônimos. Quando são separados, o role prompting atribui uma função ("aja como editor"), enquanto o persona prompting acrescenta escopo, prioridades, restrições, tom e o que fazer em caso de incerteza.
+- [Zheng et al. (2024). "When \'A Helpful Assistant\' Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models." Findings of EMNLP.](https://arxiv.org/abs/2311.10054)
+- [Basil et al. (2025). "Playing Pretend: Expert Personas Don\'t Improve Factual Accuracy." Wharton Generative AI Labs.](https://gail.wharton.upenn.edu/research-and-insights/playing-pretend-expert-personas/)
+- [Hu, Rostami, Thomason (2026). "Expert Personas Improve LLM Alignment but Damage Accuracy." arXiv.](https://arxiv.org/abs/2603.18507)
+- [Wang et al. (2024). "Unleashing the Emergent Cognitive Synergy in Large Language Models." NAACL.](https://arxiv.org/abs/2307.05300)
+- [Anthropic. "Prompting best practices."](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- Les personas rendent le comportement plus cohérent en fixant le point de vue, le périmètre et les règles, mais elles ne rendent pas à elles seules les réponses factuelles plus exactes.
+- Testez les personas sur GPT-6, Claude Opus 5.5, Gemini 4 Carbon et Mistral Large 4 pour voir quel modèle adhère le mieux—aucun modèle ne suit tous les personas également.
+- Utilisez des limites chiffrées (seuil de confiance, longueur, niveau de lecture) pour rendre les règles vérifiables, puis contrôlez dans la réponse que le modèle les a respectées.
+- Effet sur le comportement : les personas agissent surtout sur le ton, le format et les priorités. Comparez le respect des contraintes avec un prompt générique sur vos propres tâches.
+- Avantage multi-modèles: Même persona se comporte différemment sur GPT-6, Claude, Gemini—nécessitant des tests intentionnels.
+- **Le persona prompting est une méthode structurée pour dire à GPT-6, Claude Opus 5.5, Gemini 4 Carbon ou d\'autres modèles qui ils doivent prétendre être, comment penser et quelles contraintes suivre avant de voir votre tâche réelle.** Un prompt persona inclut typiquement description de rôle, expert
+- PromptQuorum est un outil de dispatch IA multi-modèles qui vous permet de tester le même prompt persona simultanément avec GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4 et modèles locaux via Ollama ou LM Studio pour voir quel modèle suit la persona le plus fiablement.
+- **Le persona prompting est important car il donne un comportement stable de modèles inhéremment probabilistes, crucial pour l\'ingénierie logicielle, analyse financière et workflows de gouvernance.** Les grands modèles de langage comme GPT-6 et Llama 4 Scout génèrent des formulations différentes à c
+- Les prompts persona sont aussi des ressources réutilisables : une persona clairement nommée, comme « relecteur conformité AI Act », est facile à retrouver, relire et partager en équipe.
+- Les prompts persona avec des limites chiffrées (par exemple « ne jamais dépasser 300 tokens » ou « explique en anglais de niveau B1 ») donnent des règles vérifiables dans la réponse. Le modèle les lit comme du texte ordinaire : écrire une valeur de température ou de Top-P dans un prompt ne change pa
+- PromptQuorum supporte l\'attachement du même bloc persona à plusieurs prompts sur fournisseurs, afin que vous puissiez réutiliser un unique persona «analyste financier averse au risque» quand interrogeant GPT-6, Gemini 4 Carbon et Llama 4 Scout sans copy-paste.
+- PromptQuorum peut envoyer ce persona plus une tâche concrète (ex: «analysez impact loi IA EU sur LLMs hébergés cloud») à GPT-6, Claude Opus 5.5, Gemini 4 Carbon et Mistral Large 4 en un clic et montrer quel modèle respecte les contraintes le mieux.
+- Exemples de prompts persona à copier
+- **Partez du modèle, puis remplacez les éléments entre crochets par votre rôle, votre public et vos règles.** PromptQuorum n\'a pas testé ces exemples sur plusieurs modèles.
+- **Modèle :** « Tu es [rôle] avec une expérience en [domaine]. Ton public est [public]. Ton objectif est [objectif]. Règles : [limites]. Format : [longueur et structure]. S\'il manque des informations, pose la question avant de répondre. »
+- **Revue de code :** « Tu es un relecteur de code attentif à la sécurité. Vérifie le diff : injection, authentification, gestion des secrets. Classe les problèmes par gravité avec fichier et ligne. Si tu n\'en vois aucun, dis-le. »
+- **Support client :** « Tu es agent de support pour [produit]. Réponds uniquement à partir du texte d\'aide ci-dessous, en langage simple et en 120 mots maximum. Si le texte ne couvre pas la question, propose de passer à un humain. »
+- **Enseignement :** « Tu es professeur de mathématiques pour des élèves de 12 ans. Explique une étape à la fois, utilise un exemple du quotidien, puis pose une question de vérification. »
+- **Marketing :** « Tu es rédacteur pour [marque] et tu écris pour [public]. Phrases courtes, aucun superlatif, propose trois titres. »
+- Des exemples concrets aident un modèle à suivre des instructions complexes, car les modèles actuels peuvent reproduire un format à partir d\'un exemple en contexte, sans fine-tuning. Un seul bloc « mauvaise réponse contre bonne réponse » est une première correction rapide pour les erreurs de format 
+- Vue côte-à-côte de PromptQuorum aide affiner personas plus rapidement car vous voyez, en un écran, comment différents modèles interprètent même persona. Si Claude Opus 5.5 pose continuellement questions de suivi tandis que GPT-6 répond immédiatement, cela signale vous devez peut-être ajuster gestion
+- Les personas changent le style plus sûrement que l\'exactitude
+- **Le persona prompting améliore-t-il l\'exactitude ? Pas de façon fiable sur les questions factuelles : les tests publiés montrent qu\'un rôle modifie davantage le ton et l\'angle que la justesse.**
+- Utilisez une persona pour le ton, le format, les priorités et la cohérence, et vérifiez les faits avec des sources, une recherche documentaire ou une relecture humaine. Le guide de prompting d\'Anthropic présente le rôle dans le prompt système comme un moyen de cadrer le comportement et le ton.
+- **Zheng et al. (Findings of EMNLP 2024) :** avec 162 rôles, 2 410 questions factuelles et quatre familles de modèles, une persona dans le prompt système n\'a pas amélioré l\'exactitude par rapport à l\'absence de persona.
+- **Wharton Generative AI Labs (2025) :** sur les benchmarks GPQA Diamond et MMLU-Pro, les personas d\'experts n\'ont pas amélioré de façon fiable l\'exactitude des modèles testés, et les personas peu savantes l\'ont souvent dégradée.
+- **Hu, Rostami et Thomason (prépublication 2026) :** les personas d\'experts peuvent améliorer les comportements liés à l\'alignement, mais réduisent souvent l\'exactitude.
+- **Le persona prompting est une alternative légère au fine-tuning et configuration système-niveau quand vous voulez changements de comportement sans entraîner votre propre modèle.** Au lieu de modifier poids ou construire wrapper API personnalisé, vous encodez comportement dans texte pouvant s\'exécu
+- Persona prompting fonctionne sur GPT-6, Claude Opus 5.5, Gemini 4 Carbon et Mistral Large 4 sans réentraînement; fine-tuning est généralement spécifique au fournisseur.
+- Les entreprises de l\'UE peuvent associer le persona prompting à des modèles à poids ouverts hébergés localement, comme Mistral ou Llama 4 Scout, sans envoyer les prompts à une API externe. Cela peut aider pour les exigences de localisation des données, mais ne rend pas à lui seul un système conform
+- Frais d\'entraînement ou temps GPU ; variable
+- Infrastructure de recherche ; variable
+- Les personas efficaces font le plus souvent 200 à 600 tokens. Commencez avec 200 à 300 tokens pour le rôle, le domaine, les objectifs et une ou deux contraintes. Ajoutez des exemples et la gestion de l\'incertitude si nécessaire. Les personas très longues sont plus difficiles à tester et peuvent con
+- Il fonctionne avec tout modèle qui accepte des instructions, dont GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4 et des modèles locaux comme Llama 4 Scout et Qwen. Les modèles suivent les personas différemment : dans l\'expérience interne de PromptQuorum portant sur 40 prompts persona en f
+- Testez avec PromptQuorum: envoyez la même tâche à GPT-6, Claude et Gemini avec votre persona. Comptez combien de fois le modèle viole une règle (ex: dépasse la limite de tokens, utilise le langage marketing, donne des conseils personnalisés). Affinez le persona en fonction des échecs. Répétez 10–20 
+- Pas de façon fiable. Des règles comme « cite tes sources et signale les hypothèses » peuvent rendre l\'incertitude plus visible, mais les études publiées n\'ont pas trouvé de gain d\'exactitude fiable dû aux seules personas. Associez la persona à une recherche documentaire ou à une vérification des 
+- Oui, mais avec des nuances. Les modèles comme GPT-6 et Claude gèrent bien les personas en allemand, français, japonais et chinois, mais les performances varient. Testez les personas dans votre langue cible; certains modèles (ex: Qwen) sont optimisés pour des langues spécifiques et suivent les person
+- Oui. Un prompt persona est traité comme toute autre saisie et ne doit donc pas contenir de données personnelles : noms réels, adresses, données de santé ou identifiants clients. Rédigez des personas abstraites plutôt que calquées sur un collègue précis. Pour une politique interne confidentielle, vou
+- Cela peut l\'être, surtout sans budget de machine learning. Une persona est un fichier texte : on peut la relire dans une pull request, la versionner dans Git et la faire vérifier par la sécurité ou le juridique, sans infrastructure d\'entraînement. Les équipes soumises à des exigences de souveraine
+- Quel composant du prompt donne à l\'IA une persona ou un rôle métier ?
+- Le composant « rôle ». C\'est la phrase qui dit qui le modèle doit être, par exemple « Tu es un conseiller fiscal expérimenté », généralement placée dans le message système. Le périmètre précise ensuite ce que couvre ce rôle, et les contraintes encadrent la réponse.
+- Pourquoi le prompting par persona et objectif améliore-t-il les réponses ?
+- Un rôle fixe le vocabulaire, la profondeur et les priorités ; un objectif indique ce qu\'une bonne réponse doit accomplir. Ensemble, ils réduisent l\'éventail des réponses plausibles : le résultat convient mieux au public et à la tâche, avec moins à réexpliquer. Cela ne rend pas de façon fiable les 
+- Un prompt combine une persona, une limite de mots et un exemple. De quel type de prompting s\'agit-il ?
+- C\'est un prompt combiné : prompting par rôle (persona), contrainte de sortie explicite (la limite de mots) et one-shot prompting (un seul exemple). La persona fixe le point de vue et le ton, la limite la longueur, et l\'exemple montre le format.
+- Un même modèle peut-il jouer différentes personas avec différents prompts système ?
+- Oui. Les poids du modèle restent identiques ; chaque prompt système lui donne d\'autres instructions pour la conversation. Un même modèle peut ainsi servir de support client dans une application et de relecteur de code dans une autre. Testez chaque persona séparément, car une reformulation peut chan
+- Qu\'est-ce que le multi-persona prompting ?
+- Le multi-persona prompting fait jouer à un modèle plusieurs rôles successifs, par exemple ingénieur, auditeur sécurité et utilisateur, puis fusionne leurs points de vue. Wang et al. (NAACL 2024) l\'ont étudié comme une auto-collaboration multi-personas et ont observé le bénéfice avec GPT-4, mais pas
+- Quelle différence entre role prompting et persona prompting ?
+- De nombreux guides utilisent les deux termes comme synonymes. Quand on les distingue, le role prompting attribue un métier (« agis comme un correcteur »), tandis que le persona prompting y ajoute périmètre, priorités, contraintes, ton et conduite en cas d\'incertitude.
+- [Zheng et al. (2024). "When \'A Helpful Assistant\' Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models." Findings of EMNLP.](https://arxiv.org/abs/2311.10054)
+- [Basil et al. (2025). "Playing Pretend: Expert Personas Don\'t Improve Factual Accuracy." Wharton Generative AI Labs.](https://gail.wharton.upenn.edu/research-and-insights/playing-pretend-expert-personas/)
+- [Hu, Rostami, Thomason (2026). "Expert Personas Improve LLM Alignment but Damage Accuracy." arXiv.](https://arxiv.org/abs/2603.18507)
+- [Wang et al. (2024). "Unleashing the Emergent Cognitive Synergy in Large Language Models." NAACL.](https://arxiv.org/abs/2307.05300)
+- [Anthropic. "Prompting best practices."](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- ペルソナプロンプティングを習得し、ファインチューニングなしで安定したAIエキスパートを実現します。7つの基本要素、実践的なテンプレート、GPT-6、Claude、Geminiでのテスト戦略を学びます。
+- ペルソナは視点・範囲・ルールを固定することで振る舞いを安定させます。ただし、それだけで事実に関する回答がより正確になるわけではありません。
+- GPT-6、Claude Opus 5.5、Gemini 4 Carbon、Mistral Large 4でペルソナをテストしてください。すべてのペルソナに等しく従うモデルは存在しません。
+- 数値の上限（信頼度のしきい値、長さ、読解レベル）を使うとルールを確認できるようになります。モデルが守ったかは出力で確認してください。
+- 振る舞いへの影響：ペルソナが主に左右するのはトーン、形式、優先順位です。制約の遵守状況は、自分のタスクで汎用プロンプトと比較してください。
+- マルチモデルの利点：同じペルソナでもGPT-6、Claude、Geminiで挙動が異なるため、意図的なテストが必要です。
+- **ペルソナプロンプティングとは、GPT-6、Claude Opus 5.5、Gemini 4 Carbonなどのモデルに対して、実際のタスクを見せる前に「誰として振る舞うか」「どう考えるか」「どの制約に従うか」を構造的に伝える手法です。** ペルソナプロンプトには通常、役割の記述、領域の専門性、トーン、判断ルール、明示的な限界が含まれます。これによりモデルは毎回スタイルを即興せず、予測可能に振る舞います。正しく設計すれば、回答をまたいでトーン、優先順位、制限を一貫させられます。事実確認の代わりにはなりません。
+- PromptQuorumはマルチモデルAIディスパッチツールです。同じペルソナプロンプトをGPT-6、Claude Opus 5.5、Gemini 4 Carbon、Mistral Large 4、さらにOllamaやLM Studio経由のローカルモデルへ同時に送信し、どのモデルが最も確実にペルソナへ従うかを確認できます。
+- **ペルソナプロンプティングが重要なのは、本質的に確率的なモデルから安定した振る舞いを引き出せるからです。これはソフトウェア開発、財務分析、ガバナンス業務で決定的に重要です。** GPT-6やLlama 4 Scoutのような大規模言語モデルは実行のたびに異なる表現を生成しますが、強いペルソナはその振る舞いを一貫した視点と判断スタイルへ絞り込みます。結果として、出力はチームでの信頼・記録・レビューがしやすくなります。
+- ペルソナプロンプトは再利用できる資産でもあります。「EU AI Actコンプライアンス審査担当」のように明確な名前を付ければ、チーム内で探し、レビューし、共有しやすくなります。
+- 数値の上限を含むペルソナプロンプト（例：「300トークンを超えない」「英語B1レベルで説明する」）は、出力で確認できるルールになります。モデルはこれを通常のテキストとして読みます。プロンプトにtemperatureやTop-Pの値を書いてもAPIの設定は変わりません。対応するモデルでは別途設定してください。
+- PromptQuorumは同じペルソナブロックを複数プロバイダーの複数プロンプトへ付与できます。「リスク回避型の財務アナリスト」ペルソナを1つ用意すれば、GPT-6、Gemini 4 Carbon、Llama 4 Scoutへコピー＆ペーストなしで再利用できます。
+- PromptQuorumは、このペルソナと具体的なタスク（たとえば「EU AI Actがクラウドホスト型LLMに与える影響を分析する」）をGPT-6、Claude Opus 5.5、Gemini 4 Carbon、Mistral Large 4へワンクリックで送信し、どのモデルが制約を最もよく守るかを表示できます。
+- **まずテンプレートを使い、［ ］の部分を自分の役割、対象読者、ルールに置き換えてください。** PromptQuorumは、これらの例を複数のモデルで検証していません。
+- **テンプレート：**「あなたは［分野］の経験を持つ［役割］です。対象は［読者］、目標は［目標］です。ルール：［制限］。形式：［長さと構成］。情報が足りない場合は、回答する前に質問してください。」
+- **コードレビュー：**「あなたはセキュリティを重視するコードレビュアーです。差分のインジェクション、認証、機密情報の扱いを確認し、重大度順にファイルと行を示してください。問題がなければ、そう述べてください。」
+- **カスタマーサポート：**「あなたは［製品］のサポート担当です。下のヘルプ文だけを根拠に、平易な言葉で300字以内で回答してください。ヘルプ文にない質問は、担当者への引き継ぎを提案してください。」
+- **教育：**「あなたは12歳向けの数学の先生です。1ステップずつ説明し、身近な例を1つ使い、最後に確認の質問を1つしてください。」
+- **マーケティング：**「あなたは［ブランド］のコピーライターで、［読者］に向けて書きます。短い文で、最上級表現を使わず、見出し案を3つ出してください。」
+- 具体例は複雑な指示への追従を助けます。現在のモデルは、ファインチューニングなしでも文脈内の例から形式をまねできるためです。「悪い回答と良い回答」の対比ブロックを1つ加えるのは、繰り返し起きる形式ミスへの手早い最初の対策です。
+- PromptQuorumの並列ビューはペルソナの改良を加速します。同じペルソナを異なるモデルがどう解釈するかを1画面で確認できるためです。Claude Opus 5.5が追加質問を繰り返す一方でGPT-6が即答する場合、それは不確実性の扱いを調整するか、確認の質問をすべきタイミングのルールを追加すべきサインです。
+- **ペルソナプロンプティングは精度を上げるのか。事実を問う質問では確実ではありません。公開されたテストでは、役割は正しさよりもトーンと着眼点を変えます。**
+- ペルソナはトーン、形式、優先順位、一貫性のために使い、事実は出典、検索、人による確認で検証してください。Anthropicのプロンプトガイドは、システムプロンプトでの役割指定を、振る舞いとトーンを絞る方法として説明しています。
+- **Zhengら（Findings of EMNLP 2024）：**162の役割、2,410の事実質問、4つのモデル系列で、システムプロンプトのペルソナはペルソナなしと比べて精度を向上させませんでした。
+- **Wharton Generative AI Labs（2025年）：**GPQA DiamondとMMLU-Proのベンチマークで、専門家ペルソナはテスト対象モデルの精度を安定して向上させず、知識の少ないペルソナはしばしば精度を下げました。
+- **Hu、Rostami、Thomason（2026年のプレプリント）：**専門家ペルソナはアライメントに関わる振る舞いを改善することがありますが、精度はしばしば下がります。
+- **ペルソナプロンプティングは、自前のモデルを学習させずに振る舞いを変えたい場合の、ファインチューニングやシステムレベル設定に代わる軽量な手段です。** 重みを変更したり独自のAPIラッパーを構築したりする代わりに、どのプロバイダーでも動くテキストとして振る舞いをエンコードします。OpenAI、Anthropic、Google DeepMind、Mistral AI、あるいはOllamaやLM Studio経由のローカル環境でも同様です。これによりペルソナはベンダー間で可搬になり、Llama 4 ScoutやQwenのようなモデルが進化しても使い続けられます。
+- ペルソナプロンプティングは再学習なしにGPT-6、Claude Opus 5.5、Gemini 4 Carbon、Mistral Large 4で機能しますが、ファインチューニングは通常ベンダー固有です。
+- 日本の組織は、METIとMICのAI事業者ガイドラインを参考にしながら、オンプレミスのモデルと文書化したペルソナを組み合わせられます。ただし、それだけでガイドラインや法令への適合が保証されるわけではありません。アジア太平洋の他地域でも、データの越境に配慮する場合は同じ方法（文書化されたペルソナとローカル推論）が使えます。EU企業は、MistralやLlama 4 Scoutのようなオープンウェイトモデルを自社で運用し、外部APIにプロンプトを送らない構成も選べます。
+- 効果的なペルソナは多くの場合200～600トークンです。役割、領域、目的、1～2個の制約を含む200～300トークンから始め、必要に応じて例と不確実性の扱いを追加してください。非常に長いペルソナはテストしにくく、ルール同士が矛盾することもあるため、簡潔に保ちましょう。
+- 指示を受け付けるモデルならどれでも機能します。GPT-6、Claude Opus 5.5、Gemini 4 Carbon、Mistral Large 4、Llama 4 ScoutやQwenなどのローカルモデルも含まれます。追従のしかたはモデルごとに異なります。金融とITの40件のペルソナプロンプトを使ったPromptQuorumの社内実験では、GPT-5.6が長さと地域の制約を最も厳密に守り、Claude Opus 5が最も多く確認の質問をし、Gemini 3.1 Proが最も密度の高い数値要約を生成しました。使うモデルごとにテストしてください。
+- PromptQuorumを使用してテストします：ペルソナを使用して同じタスクをGPT-6、Claude、Geminiに送信します。モデルがルールを破った回数をカウントします（例：トークン制限を超える、マーケティング用語を使用する、個人的なアドバイスを提供する）。失敗に基づいてペルソナを改善します。10～20回繰り返します。
+- 確実ではありません。「出典を示し、仮定にはラベルを付ける」といったルールは不確実性を見えやすくしますが、公開研究ではペルソナだけによる安定した精度向上は確認されていません。検索拡張やファクトチェックと組み合わせてください。
+- 注意点はありますが、効果的です。GPT-6やClaudeなどのモデルはドイツ語、フランス語、日本語、中国語のペルソナをうまく処理しますが、パフォーマンスは異なります。ターゲット言語でペルソナをテストしてください。Qwenなどの一部のモデルは特定の言語に最適化されており、ローカライズされたペルソナをより確実に追従します。
+- はい。むしろ機械学習の予算がないチームほど費用対効果が高い手法です。ペルソナはテキストファイルなので、プルリクエストでレビューし、Gitでバージョン管理し、セキュリティや法務の担当者が学習基盤なしで監査できます。データ主権の要件があるチームは、ファインチューニングの代わりに、バージョン管理したペルソナとローカルホストのLlama 4 ScoutやQwenを組み合わせるのが一般的です。
+- AIにペルソナや専門的な役割を与えるのは、プロンプトのどの要素ですか？
+- 役割（ロール）の要素です。「あなたは経験豊富な税理士です」のように、モデルが誰であるかを定める一文で、通常はシステムメッセージに置きます。そのうえで領域の範囲が役割の対象を絞り、制約が答え方を限定します。
+- ペルソナと目標を指定すると、なぜ出力がよくなるのですか？
+- 役割は語彙、深さ、優先順位を定め、目標は良い回答が何を達成すべきかを示します。両方があると妥当な回答の幅が狭まり、読者とタスクに合った出力になり、説明し直す手間も減ります。ただし、事実の回答が確実に正確になるわけではありません。
+- ペルソナ、文字数の上限、例を組み合わせたプロンプトは何という手法ですか？
+- 複合プロンプトです。ロール（ペルソナ）プロンプティング、明示的な出力制約（文字数の上限）、ワンショットプロンプティング（例を1つ）の組み合わせです。ペルソナは視点とトーン、上限は長さを決め、例は形式を示します。
+- 同じモデルでも、システムプロンプトを変えれば別のペルソナになりますか？
+- はい。モデルの重みは同じままで、システムプロンプトごとに別の指示を受けます。そのため、あるアプリではサポート担当、別のアプリではコードレビュアーとして使えます。言い回しで振る舞いが変わるため、ペルソナは個別にテストしてください。
+- 1つのモデルにエンジニア、セキュリティ審査担当、利用者など複数の役割を順に演じさせ、意見をまとめる手法です。Wangら（NAACL 2024）は複数ペルソナによる自己協調として研究し、GPT-4では効果が見られ、GPT-3.5 TurboやLlama2-13B-chatでは見られなかったと報告しています。
+- ロールプロンプティングとペルソナプロンプティングの違いは何ですか？
+- 多くの解説では同じ意味で使われます。区別する場合、ロールプロンプティングは「編集者として振る舞う」のように職務を与え、ペルソナプロンプティングは範囲、優先順位、制約、トーン、不確実なときの対応まで加えます。
+- [Zheng et al. (2024). "When \'A Helpful Assistant\' Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models." Findings of EMNLP.](https://arxiv.org/abs/2311.10054)
+- [Basil et al. (2025). "Playing Pretend: Expert Personas Don\'t Improve Factual Accuracy." Wharton Generative AI Labs.](https://gail.wharton.upenn.edu/research-and-insights/playing-pretend-expert-personas/)
+- [Hu, Rostami, Thomason (2026). "Expert Personas Improve LLM Alignment but Damage Accuracy." arXiv.](https://arxiv.org/abs/2603.18507)
+- [Wang et al. (2024). "Unleashing the Emergent Cognitive Synergy in Large Language Models." NAACL.](https://arxiv.org/abs/2307.05300)
+- [Anthropic. "Prompting best practices."](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- 掌握人物角色提示，无需微调即可实现稳定可靠的AI专家。学习7个核心构成要素、实践模板，以及如何在GPT-6、Claude和Gemini上测试人物角色。
+- 人物角色通过固定视角、范围和规则让行为更稳定，但仅靠角色并不会让事实类回答更准确。
+- 在GPT-6、Claude Opus 5.5、Gemini 4 Carbon和Mistral Large 4上测试你的人物角色——没有哪个模型能同等遵循所有人物角色。
+- 使用数值限制（置信度阈值、长度、阅读难度）可以让规则可检查，然后在输出中确认模型是否遵守。
+- 行为影响：人物角色主要影响语气、格式和优先级。请在自己的任务上与通用提示对比约束遵守情况。
+- 多模型优势：同一人物角色在GPT-6、Claude、Gemini上的表现并不相同，必须有意识地测试。
+- **人物角色提示是一种结构化方法：在GPT-6、Claude Opus 5.5、Gemini 4 Carbon等模型看到你的实际任务之前，先告诉它应该扮演谁、如何思考、必须遵守哪些约束。** 一个人物角色提示通常包含角色描述、领域专长、语气、决策规则和明确的限制，使模型行为可预测，而不是每次都即兴发挥。做得好时，它能让不同回答的语气、优先级和限制保持一致；它不能代替事实核查。
+- PromptQuorum是一款多模型AI调度工具，可让你把同一个人物角色提示同时发送给GPT-6、Claude Opus 5.5、Gemini 4 Carbon、Mistral Large 4以及通过Ollama或LM Studio运行的本地模型，从而看出哪个模型最可靠地遵循该人物角色。
+- **人物角色提示之所以重要，是因为它能从本质上具有概率性的模型中获得稳定行为，这对软件工程、财务分析和治理流程至关重要。** GPT-6和Llama 4 Scout这类大语言模型每次运行都会产生不同措辞，而一个强有力的人物角色会把它们的行为收敛到一致的视角和决策风格上。这让输出更容易在团队中被信任、记录和评审。
+- 人物角色提示也是可复用的资产：命名清晰的角色（例如「欧盟AI法案合规审查员」）便于在团队中查找、评审和分享。
+- 包含数值限制的人物角色提示（例如「回答不超过300代币」或「按B1英语水平解释」）能提供可在输出中检查的规则。模型把它们当作普通文本读取：在提示里写temperature或Top-P数值并不会改变API设置，支持这些参数的模型需要另行设置。
+- PromptQuorum支持把同一个人物角色区块附加到跨厂商的多个提示上，因此你可以复用同一个「风险厌恶型财务分析师」人物角色去查询GPT-6、Gemini 4 Carbon和Llama 4 Scout，而无需反复复制粘贴。
+- PromptQuorum可以把这个人物角色连同一个具体任务（例如「分析欧盟AI法案对云托管LLM的影响」）一键发送给GPT-6、Claude Opus 5.5、Gemini 4 Carbon和Mistral Large 4，并显示哪个模型最好地遵守了约束。
+- **先套用模板，再把方括号中的内容换成你的角色、受众和规则。** PromptQuorum尚未在多个模型上测试这些示例。
+- **模板：**「你是一名有[领域]经验的[角色]。受众是[受众]，目标是[目标]。规则：[限制]。格式：[长度和结构]。信息不足时，先提问再回答。」
+- **代码审查：**「你是一名重视安全的代码审查员。检查差异中的注入、认证和密钥处理问题，按严重程度列出并注明文件和行号。没有问题就直接说明。」
+- **客户支持：**「你是[产品]的客服。只依据下面的帮助文本回答，用通俗语言，不超过200字。帮助文本未涵盖的问题，请建议转人工。」
+- **教学：**「你是面向12岁学生的数学老师。一步一步讲解，用一个生活中的例子，最后提一个检查理解的问题。」
+- **营销：**「你是[品牌]的文案，面向[受众]写作。句子简短，不用最高级，给出三个标题方案。」
+- 具体示例有助于模型遵循复杂指令，因为当前模型无需微调就能从上下文示例中模仿格式。加入一个「糟糕回答对比良好回答」的区块，是修正反复出现的格式错误的快速第一步。
+- PromptQuorum的并排视图能加快人物角色的打磨，因为你可以在一屏之内看到不同模型如何解读同一个人物角色。如果Claude Opus 5.5不断追问，而GPT-6立刻作答，这就说明你可能需要调整不确定性处理，或补充一条关于何时提出澄清问题的规则。
+- **人物角色提示能提高准确率吗？在事实类问题上并不可靠：已发表的测试表明，角色更多改变语气和关注点，而不是正确性。**
+- 用人物角色来控制语气、格式、优先级和一致性，事实请通过来源、检索或人工复核来验证。Anthropic的提示指南把在系统提示中指定角色描述为聚焦行为和语气的方法。
+- **Zheng等（Findings of EMNLP 2024）：**在162个角色、2,410个事实问题和4个模型系列上，系统提示中的人物角色与不设角色相比并未提高准确率。
+- **Wharton Generative AI Labs（2025年）：**在GPQA Diamond和MMLU-Pro基准上，专家角色没有稳定提高受测模型的准确率，知识水平低的角色常常降低准确率。
+- **Hu、Rostami与Thomason（2026年预印本）：**专家角色可以改善与对齐相关的行为，但常常降低准确率。
+- **当你希望改变行为但不想训练自己的模型时，人物角色提示是微调和系统级配置之外的轻量替代方案。** 你不必修改权重或搭建自定义API封装，只需把行为编码成可在任何厂商上运行的文本：OpenAI、Anthropic、Google DeepMind、Mistral AI，或通过Ollama和LM Studio的本地部署。这让人物角色可跨厂商迁移，并在Llama 4 Scout或Qwen等模型演进时依然可用。
+- 人物角色提示无需重新训练即可在GPT-6、Claude Opus 5.5、Gemini 4 Carbon和Mistral Large 4上运行；微调通常与厂商绑定。
+- 中国企业可以把人物角色提示用于Qwen或DeepSeek等模型，以适应本地语言习惯和监管要求（例如《数据安全法》）。银行、医院和律所等机构可以把人物角色与本地推理结合：模型部署在自有基础设施内，角色中明确写入合规边界，例如「所有建议都需要独立验证」。亚太其他地区在考虑数据跨境时也可采用同样做法。欧盟企业可以自行部署Mistral或Llama 4 Scout等开放权重模型，避免把提示发给外部API。仅凭这些措施并不能保证合规。
+- 有效的人物角色通常为200～600个代币。先用200～300个代币涵盖角色、领域、目标和1～2条约束，需要时再加入示例和不确定性处理。过长的人物角色更难测试，规则之间也可能冲突，因此请保持简洁、可测试。
+- 任何能接受指令的模型都可以使用，包括GPT-6、Claude Opus 5.5、Gemini 4 Carbon、Mistral Large 4，以及Llama 4 Scout和Qwen等本地模型。各模型遵循角色的方式不同：在PromptQuorum用40个金融与IT人物角色提示所做的内部实验中，GPT-5.6对长度和地区约束遵守得最严格，Claude Opus 5提出的澄清问题最多，Gemini 3.1 Pro生成的数值摘要密度最高。请在你使用的每个模型上测试。
+- 用PromptQuorum测试：使用你的人物角色把同一任务发送给GPT-6、Claude和Gemini。统计模型违反规则的次数（例如超出代币上限、使用营销语言、给出个性化建议）。根据失败改进人物角色，重复10～20次。
+- 并不可靠。「注明来源、标注假设」之类的规则能让不确定性更明显，但已发表的研究没有发现仅靠人物角色就能稳定提高准确率。请把人物角色与检索或事实核查结合使用。
+- 有效，但有前提。GPT-6和Claude等模型能较好处理德语、法语、日语和中文的人物角色，但表现有差异。请在目标语言中测试人物角色；Qwen等部分模型针对特定语言做了优化，能更可靠地遵循本地化人物角色。
+- 值得，而且对没有机器学习预算的团队收益更高。人物角色本质上是一个文本文件：可以在拉取请求中评审，用Git做版本控制，并由安全或法务人员审计，全程不需要任何训练基础设施。有数据主权要求的团队通常不做微调，而是把版本化的人物角色与本地部署的Llama 4 Scout或Qwen搭配使用。
+- 是「角色」部分，即说明模型应该是谁的那句话，例如「你是一名资深税务顾问」，通常放在系统消息中。领域范围进一步限定角色覆盖的内容，约束则规定回答方式。
+- 角色决定用词、深度和优先级，目标说明好的回答必须达成什么。两者结合缩小了合理回答的范围，使输出更贴合受众和任务，也减少反复解释。但这并不能可靠地让事实类回答更准确。
+- 同时包含人物角色、字数上限和示例的提示属于哪种提示方式？
+- 这是组合提示：角色提示，加上明确的输出约束（字数上限），再加上单样本提示（一个示例）。角色决定视角和语气，上限决定长度，示例展示格式。
+- 同一个模型能否通过不同的系统提示扮演不同的人物角色？
+- 可以。模型权重不变，每条系统提示为该对话提供不同的指令。因此同一模型可以在一个应用里做客服，在另一个应用里做代码审查员。措辞变化可能改变行为，请分别测试每个角色。
+- 多角色提示让一个模型依次扮演多个角色，例如工程师、安全审查员和用户，再整合各方意见。Wang等（NAACL 2024）将其作为多角色自协作进行研究，发现GPT-4能从中受益，而GPT-3.5 Turbo和Llama2-13B-chat没有。
+- 很多指南把两者当作同义词。若加以区分，角色提示只分配一个职务（「扮演编辑」），人物角色提示还会补充范围、优先级、约束、语气和不确定时的处理方式。
+- [Zheng et al. (2024). "When \'A Helpful Assistant\' Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models." Findings of EMNLP.](https://arxiv.org/abs/2311.10054)
+- [Basil et al. (2025). "Playing Pretend: Expert Personas Don\'t Improve Factual Accuracy." Wharton Generative AI Labs.](https://gail.wharton.upenn.edu/research-and-insights/playing-pretend-expert-personas/)
+- [Hu, Rostami, Thomason (2026). "Expert Personas Improve LLM Alignment but Damage Accuracy." arXiv.](https://arxiv.org/abs/2603.18507)
+- [Wang et al. (2024). "Unleashing the Emergent Cognitive Synergy in Large Language Models." NAACL.](https://arxiv.org/abs/2307.05300)
+- [Anthropic. "Prompting best practices."](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- تجعل الشخصيات سلوك النموذج أكثر اتساقاً لأنها تثبّت المنظور والنطاق والقواعد، لكنها وحدها لا تجعل الإجابات المتعلقة بالحقائق أدق.
+- اختبر الشخصيات عبر GPT-6 وClaude Opus 5.5 وGemini 4 Carbon وMistral Large 4 لمعرفة أي نموذج يلتزم بها بشكل أفضل — لا يوجد نموذج واحد يتبع جميع الشخصيات بالتساوي.
+- استخدم حدوداً رقمية (عتبة الثقة، الطول، مستوى القراءة) لتصبح القواعد قابلة للتحقق، ثم تأكد من المخرجات أن النموذج التزم بها.
+- تأثير السلوك: تؤثر الشخصيات أساساً في النبرة والتنسيق والأولويات. قارن الالتزام بالقيود مع طلب عام على مهامك أنت.
+- ميزة متعددة النماذج: تتصرف الشخصية ذاتها بشكل مختلف في GPT-6 وClaude وGemini — مما يستلزم اختباراً مقصوداً.
+- **توجيه الشخصية هو طريقة منظمة لإخبار GPT-6 أو Claude Opus 5.5 أو Gemini 4 Carbon أو غيرها من النماذج بمن ينبغي أن تتظاهر بأنهم، وكيف ينبغي أن يفكروا، وما هي القيود التي يجب اتباعها قبل رؤية مهمتك الفعلية.** يتضمن طلب الشخصية عادةً وصف الدور وخبرة المجال والنبرة وقواعد اتخاذ القرار والقيود الصريحة ل
+- PromptQuorum هي أداة توزيع ذكاء اصطناعي متعددة النماذج تتيح لك اختبار نفس طلب الشخصية في آنٍ واحد مع GPT-6 وClaude Opus 5.5 وGemini 4 Carbon وMistral Large 4 ونماذج محلية عبر Ollama لمعرفة أي نموذج يتبع الشخصية بشكل أكثر موثوقية.
+- طلبات الشخصية أصول قابلة لإعادة الاستخدام أيضاً: الشخصية ذات الاسم الواضح، مثل "مراجع الامتثال لقانون EU AI Act"، يسهل العثور عليها ومراجعتها ومشاركتها داخل الفريق.
+- طلبات الشخصية التي تتضمن حدوداً رقمية (مثل "لا تتجاوز 300 token" أو "اشرح بمستوى الإنجليزية B1") تمنحك قواعد يمكن التحقق منها في المخرجات. يقرأها النموذج كنص عادي: كتابة قيمة temperature أو Top-P في الطلب لا تغيّر إعداد API، فاضبطه بشكل منفصل حيث يدعمه النموذج.
+- تدعم PromptQuorum إرفاق نفس كتلة الشخصية بطلبات متعددة عبر المزودين، بحيث يمكنك إعادة استخدام شخصية "محلل مالي متحفظ" واحدة عند الاستعلام من GPT-6 وGemini 4 Carbon وLlama 4 Scout دون النسخ واللصق.
+- يمكن لـ PromptQuorum إرسال هذه الشخصية مع مهمة محددة (مثل "حلّل تأثير قانون الذكاء الاصطناعي الأوروبي على نماذج LLM المستضافة في السحابة") إلى GPT-6 وClaude Opus 5.5 وGemini 4 Carbon وMistral Large 4 بنقرة واحدة وإظهار أي نموذج يحترم القيود بشكل أفضل.
+- **اختبار PromptQuorum متعدد النماذج:** في تجربة داخلية لدى PromptQuorum على 40 طلب شخصية في المالية وتقنية المعلومات عبر GPT-5.6 وClaude Opus 5 وGemini 3.1 Pro، التزم GPT-5.6 بقيود الطول والمنطقة بأكبر صرامة في 26 من 40 مهمة، وطرح Claude Opus 5 أكثر الأسئلة التوضيحية في 21 من 40 مهمة، وأنتج Gemini 3
+- أمثلة على طلبات الشخصية يمكنك نسخها
+- **ابدأ بالقالب، ثم استبدل ما بين الأقواس بدورك وجمهورك وقواعدك.** لم تختبر PromptQuorum هذه الأمثلة على عدة نماذج.
+- **القالب:** "أنت [الدور] ولديك خبرة في [المجال]. جمهورك [الجمهور]. هدفك [الهدف]. القواعد: [الحدود]. التنسيق: [الطول والبنية]. إذا كانت المعلومات ناقصة فاسأل قبل الإجابة."
+- **مراجعة الشيفرة:** "أنت مراجع شيفرة يهتم بالأمان. افحص الفروقات بحثاً عن مشكلات الحقن والمصادقة والتعامل مع الأسرار. رتّب النتائج حسب الخطورة مع الملف والسطر. إذا لم تجد مشكلة فقل ذلك."
+- **دعم العملاء:** "أنت موظف دعم لمنتج [المنتج]. أجب فقط استناداً إلى نص المساعدة أدناه، بلغة بسيطة وبما لا يزيد على 120 كلمة. إذا لم يغطِّ النص السؤال فاعرض التحويل إلى موظف."
+- **التعليم:** "أنت معلم رياضيات لأطفال في الثانية عشرة. اشرح خطوة خطوة، واستخدم مثالاً من الحياة اليومية، ثم اطرح سؤالاً للتحقق."
+- **التسويق:** "أنت كاتب إعلاني لعلامة [العلامة] وتكتب لـ [الجمهور]. استخدم جملاً قصيرة دون صيغ تفضيل، وقدّم ثلاثة عناوين."
+- تساعد الأمثلة الملموسة النموذج على اتباع التعليمات المعقدة، لأن النماذج الحالية تستطيع محاكاة تنسيق من مثال داخل السياق دون fine-tuning. إضافة كتلة تباين واحدة "استجابة سيئة مقابل استجابة جيدة" حل أولي سريع لأخطاء التنسيق المتكررة.
+- الشخصيات تغيّر الأسلوب بموثوقية أكبر من الدقة
+- **هل يحسّن توجيه الشخصية الدقة؟ ليس بشكل موثوق في أسئلة الحقائق: تُظهر الاختبارات المنشورة أن الدور يغيّر النبرة والتركيز أكثر من الصحة.**
+- استخدم الشخصية للنبرة والتنسيق والأولويات والاتساق، وتحقق من الحقائق بالمصادر أو الاسترجاع أو المراجعة البشرية. يصف دليل Anthropic تحديد الدور في system prompt بأنه وسيلة لتركيز السلوك والنبرة.
+- **Zheng وآخرون (Findings of EMNLP 2024):** عبر 162 دوراً و2410 أسئلة حقائق وأربع عائلات نماذج، لم تحسّن الشخصية في system prompt الدقة مقارنةً بعدم استخدام شخصية.
+- **Wharton Generative AI Labs (2025):** في معياري GPQA Diamond وMMLU-Pro لم تحسّن شخصيات الخبراء دقة النماذج المختبرة بشكل موثوق، وكثيراً ما خفّضتها الشخصيات قليلة المعرفة.
+- **Hu وRostami وThomason (مسودة 2026):** قد تحسّن شخصيات الخبراء السلوك المرتبط بالمواءمة، لكنها كثيراً ما تقلل الدقة.
+- يعمل توجيه الشخصية مع GPT-6 وClaude Opus 5.5 وGemini 4 Carbon وMistral Large 4 دون إعادة تدريب؛ يكون fine-tuning عادةً خاصاً بالمزود.
+- يمكن للشركات في الاتحاد الأوروبي الجمع بين توجيه الشخصية ونماذج مفتوحة الأوزان مستضافة محلياً مثل Mistral أو Llama 4 Scout، دون إرسال الطلبات إلى API خارجي. قد يساعد ذلك في متطلبات إقامة البيانات، لكنه وحده لا يجعل النظام ممتثلاً لقانون EU AI Act أو GDPR. ويمكن تطبيق النمط نفسه في الصين مع نماذج مثل
+- رسوم تدريب أو وقت GPU؛ تختلف
+- تتراوح الشخصيات الفعّالة غالباً بين 200 و600 token. ابدأ بـ 200–300 token للدور والمجال والأهداف وقيد أو قيدين، وأضف الأمثلة ومعالجة عدم اليقين عند الحاجة. الشخصيات الطويلة جداً أصعب في الاختبار وقد تتضمن قواعد متعارضة، فاجعلها موجزة وقابلة للاختبار.
+- يعمل مع أي نموذج يقبل التعليمات، ومنها GPT-6 وClaude Opus 5.5 وGemini 4 Carbon وMistral Large 4 ونماذج محلية مثل Llama 4 Scout وQwen. تتبع النماذج الشخصيات بطرق مختلفة: ففي تجربة PromptQuorum الداخلية على 40 طلب شخصية في المالية وتقنية المعلومات، التزم GPT-5.6 بقيود الطول والمنطقة بأكبر صرامة، وطرح 
+- اختبر باستخدام PromptQuorum: أرسل نفس المهمة إلى GPT-6 وClaude وGemini مع شخصيتك. احسب عدد المرات التي يخالف فيها النموذج قاعدة (مثل تجاوز حد الـ token، أو استخدام لغة تسويقية، أو تقديم نصائح شخصية). حسّن الشخصية بناءً على الإخفاقات. كرر ذلك 10–20 مرة.
+- ليس بشكل موثوق. قواعد مثل "استشهد بالمصادر وحدد الافتراضات" قد تُظهر عدم اليقين بوضوح أكبر، لكن الدراسات المنشورة لم تجد تحسناً موثوقاً في الدقة من الشخصيات وحدها. ادمج الشخصية مع الاسترجاع أو التحقق من الحقائق.
+- نعم، وإن كانت ثمة تحفظات. تتعامل نماذج مثل GPT-6 وClaude جيداً مع الشخصيات بالألمانية والفرنسية واليابانية والصينية، لكن الأداء يتفاوت. اختبر شخصيتك باللغة المستهدفة؛ بعض النماذج (مثل Qwen) محسّنة لغات بعينها.
+- نعم. يُعالَج طلب الشخصية مثل أي مدخل آخر، لذا يجب ألا يحتوي على بيانات شخصية: أسماء حقيقية أو عناوين أو بيانات صحية أو معرّفات عملاء. اكتب شخصيات مجرّدة لا تستند إلى زميل بعينه. وللسياسات الداخلية السرية يمكنك استخدام نموذج محلي عبر Ollama أو LM Studio، فيُعالَج النص على أجهزتك. وهذا وحده لا يضمن ال
+- قد يكون كذلك، خاصةً دون ميزانية للتعلم الآلي. الشخصية ملف نصي: تُراجَع في pull request وتُدار إصداراتها في Git ويمكن لفريق الأمن أو القانون فحصها دون بنية تدريب. ويمكن للفرق التي لديها متطلبات سيادة البيانات أن تجمع بين شخصية ذات إصدارات ونموذج محلي مثل Llama 4 Scout أو Qwen بدلاً من fine-tuning.
+- ما مكوّن الطلب الذي يمنح الذكاء الاصطناعي شخصية أو دوراً متخصصاً؟
+- مكوّن الدور. وهو السطر الذي يحدد من يجب أن يكون النموذج، مثل "أنت مستشار ضرائب خبير"، ويوضع عادةً في رسالة النظام. ثم يحدد نطاق المجال ما يغطيه الدور، وتقيّد القيود طريقة الإجابة.
+- لماذا يحسّن تحديد الشخصية والهدف مخرجات الذكاء الاصطناعي؟
+- يحدد الدور المفردات والعمق والأولويات، ويبيّن الهدف ما يجب أن تحققه الإجابة الجيدة. معاً يضيّقان نطاق الإجابات المعقولة فتناسب المخرجات الجمهور والمهمة أكثر ويقل ما يجب إعادة شرحه. لكن ذلك لا يجعل إجابات الحقائق أدق بشكل موثوق.
+- طلب يجمع بين شخصية وحد للكلمات ومثال: ما نوع هذا التوجيه؟
+- إنه طلب مركّب: توجيه الدور (الشخصية)، وقيد صريح على المخرجات (حد الكلمات)، وone-shot prompting (مثال واحد). تحدد الشخصية المنظور والنبرة، ويحدد الحد الطول، ويوضح المثال التنسيق.
+- هل يمكن للنموذج نفسه أداء شخصيات مختلفة بطلبات نظام مختلفة؟
+- نعم. تبقى أوزان النموذج كما هي، ويمنحه كل system prompt تعليمات مختلفة لتلك المحادثة. لذا يمكن للنموذج نفسه أن يكون موظف دعم في تطبيق ومراجع شيفرة في آخر. اختبر كل شخصية على حدة لأن تغيير الصياغة قد يغير السلوك.
+- ما هو التوجيه متعدد الشخصيات؟
+- يؤدي نموذج واحد عدة أدوار بالتتابع، مثل المهندس ومراجع الأمان والمستخدم، ثم يدمج آراءهم. درس Wang وآخرون (NAACL 2024) ذلك بوصفه تعاوناً ذاتياً متعدد الشخصيات، ووجدوا الفائدة مع GPT-4 لا مع GPT-3.5 Turbo أو Llama2-13B-chat.
+- ما الفرق بين توجيه الدور وتوجيه الشخصية؟
+- تستخدم أدلة كثيرة المصطلحين بالمعنى نفسه. وعند التمييز بينهما، يمنح توجيه الدور وظيفة ("تصرّف كمحرر")، بينما يضيف توجيه الشخصية النطاق والأولويات والقيود والنبرة وما يجب فعله عند عدم اليقين.
+- [Zheng et al. (2024). "When \'A Helpful Assistant\' Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models." Findings of EMNLP.](https://arxiv.org/abs/2311.10054)
+- [Basil et al. (2025). "Playing Pretend: Expert Personas Don\'t Improve Factual Accuracy." Wharton Generative AI Labs.](https://gail.wharton.upenn.edu/research-and-insights/playing-pretend-expert-personas/)
+- [Hu, Rostami, Thomason (2026). "Expert Personas Improve LLM Alignment but Damage Accuracy." arXiv.](https://arxiv.org/abs/2603.18507)
+- [Wang et al. (2024). "Unleashing the Emergent Cognitive Synergy in Large Language Models." NAACL.](https://arxiv.org/abs/2307.05300)
+- [Anthropic. "Prompting best practices."](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
+- 페르소나는 관점, 범위, 규칙을 고정해 동작을 더 일관되게 만듭니다. 그러나 그것만으로 사실 답변이 더 정확해지지는 않습니다.
+- GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4에서 페르소나를 테스트하여 어떤 모델이 가장 잘 따르는지 확인하십시오. 모든 모델이 모든 페르소나를 동일하게 따르지는 않습니다.
+- 수치 제한(신뢰도 임계값, 길이, 읽기 수준)을 사용하면 규칙을 확인할 수 있습니다. 모델이 지켰는지는 출력에서 점검하십시오.
+- 동작에 미치는 영향: 페르소나는 주로 어조, 형식, 우선순위를 바꿉니다. 제약 준수는 자신의 작업에서 일반 프롬프트와 비교하십시오.
+- 다중 모델 장점: 동일한 페르소나가 GPT-6, Claude, Gemini에서 다르게 작동하므로 의도적인 테스트가 필요합니다.
+- **페르소나 프롬프팅은 GPT-6, Claude Opus 5.5, Gemini 4 Carbon 또는 다른 모델에게 실제 작업을 보기 전에 누구를 연기해야 하는지, 어떻게 생각해야 하는지, 어떤 제약 조건을 따라야 하는지를 구조적으로 알려주는 방법입니다.** 페르소나 프롬프트에는 일반적으로 역할 설명, 도메인 전문성, 어조, 의사결정 규칙, 명시적 제한이 포함되어 모델이 매번 새로운 스타일을 즉흥적으로 생성하는 대신 예측 가능하게 행동하도록 합니다. 잘 설계하면 답변 전반에서 어조, 우선순위, 제한을 일관되게 유지합니다. 사실 확인을
+- PromptQuorum은 동일한 페르소나 프롬프트를 GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4, Ollama 또는 LM Studio를 통한 로컬 모델과 동시에 테스트하여 어떤 모델이 페르소나를 가장 안정적으로 따르는지 확인할 수 있는 다중 모델 AI 디스패치 도구입니다.
+- **페르소나 프롬프팅은 본질적으로 확률적인 모델에서 안정적인 행동을 제공하기 때문에 중요하며, 이는 소프트웨어 엔지니어링, 금융 분석, 거버넌스 워크플로에 필수적입니다.** GPT-6 및 Llama 4 Scout과 같은 대규모 언어 모델은 매번 다른 표현을 생성하지만, 강력한 페르소나는 일관된 관점과 의사결정 방식으로 행동을 좁혀줍니다. 이는 팀에서 출력물을 신뢰하고, 문서화하고, 검토하기 쉽게 만듭니다.
+- 페르소나 프롬프트는 재사용 가능한 자산이기도 합니다. "EU AI Act 컴플라이언스 검토자"처럼 이름이 분명한 페르소나는 팀에서 찾고 검토하고 공유하기 쉽습니다.
+- 수치 제한이 있는 페르소나 프롬프트(예: "300 토큰을 넘지 말 것", "B1 영어 수준으로 설명할 것")는 출력에서 확인할 수 있는 규칙을 제공합니다. 모델은 이를 일반 텍스트로 읽습니다. 프롬프트에 temperature나 Top-P 값을 적어도 API 설정은 바뀌지 않으므로, 지원하는 모델에서는 별도로 설정하십시오.
+- PromptQuorum은 동일한 페르소나 블록을 여러 공급업체의 여러 프롬프트에 첨부하는 것을 지원하므로, GPT-6, Gemini 4 Carbon, Llama 4 Scout에 쿼리할 때 복사 붙여넣기 없이 단일 "위험 회피적 금융 분석가" 페르소나를 재사용할 수 있습니다.
+- PromptQuorum은 이 페르소나에 구체적인 작업(예: "EU AI Act가 클라우드 호스팅 LLM에 미치는 영향 분석")을 추가하여 한 번의 클릭으로 GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4에 전송하고 어떤 모델이 제약 조건을 가장 잘 준수하는지 보여줄 수 있습니다.
+- **템플릿으로 시작한 뒤 대괄호 부분을 자신의 역할, 대상, 규칙으로 바꾸십시오.** PromptQuorum은 이 예시들을 여러 모델에서 테스트하지 않았습니다.
+- **템플릿:** "당신은 [분야] 경험이 있는 [역할]입니다. 대상은 [대상]이고 목표는 [목표]입니다. 규칙: [제한]. 형식: [길이와 구조]. 정보가 부족하면 답하기 전에 질문하십시오."
+- **코드 리뷰:** "당신은 보안을 중시하는 코드 리뷰어입니다. diff에서 인젝션, 인증, 비밀 정보 처리 문제를 확인하고, 심각도 순으로 파일과 줄을 적으십시오. 문제가 없으면 없다고 말하십시오."
+- **고객 지원:** "당신은 [제품] 지원 담당자입니다. 아래 도움말만 근거로 쉬운 말로 300자 이내로 답하십시오. 도움말에 없는 질문은 담당자 연결을 제안하십시오."
+- **교육:** "당신은 12세 학생을 가르치는 수학 교사입니다. 한 단계씩 설명하고 일상 예시를 하나 든 뒤 확인 질문을 하나 하십시오."
+- **마케팅:** "당신은 [브랜드]의 카피라이터이며 [대상]에게 씁니다. 짧은 문장을 쓰고 최상급 표현 없이 제목 세 가지를 제안하십시오."
+- 구체적인 예시는 복잡한 지침을 따르는 데 도움이 됩니다. 최신 모델은 파인튜닝 없이 컨텍스트의 예시에서 형식을 따라 할 수 있기 때문입니다. "나쁜 답변 대 좋은 답변" 대조 블록 하나는 반복되는 형식 오류를 고치는 빠른 첫 조치입니다.
+- PromptQuorum의 나란히 보기는 한 화면에서 다양한 모델이 동일한 페르소나를 어떻게 해석하는지 볼 수 있기 때문에 페르소나를 더 빠르게 개선하는 데 도움이 됩니다. Claude Opus 5.5가 계속 후속 질문을 하는 반면 GPT-6가 즉시 답변한다면, 불확실성 처리를 조정하거나 명확화 질문을 언제 할지에 대한 규칙을 추가해야 할 수 있습니다.
+- 페르소나는 정확도보다 스타일을 더 확실하게 바꿉니다
+- **페르소나 프롬프팅은 정확도를 높입니까? 사실 질문에서는 확실하지 않습니다. 발표된 테스트에 따르면 역할은 정확성보다 어조와 초점을 바꿉니다.**
+- 페르소나는 어조, 형식, 우선순위, 일관성에 사용하고 사실은 출처, 검색, 사람의 검토로 확인하십시오. Anthropic의 프롬프트 가이드는 시스템 프롬프트의 역할 지정을 동작과 어조를 집중시키는 방법으로 설명합니다.
+- **Zheng 외 (Findings of EMNLP 2024):** 162개 역할, 사실 질문 2,410개, 4개 모델 계열에서 시스템 프롬프트의 페르소나는 페르소나가 없을 때보다 정확도를 높이지 않았습니다.
+- **Wharton Generative AI Labs (2025):** GPQA Diamond와 MMLU-Pro 벤치마크에서 전문가 페르소나는 테스트한 모델의 정확도를 안정적으로 높이지 않았고, 지식 수준이 낮은 페르소나는 정확도를 자주 낮췄습니다.
+- **Hu, Rostami, Thomason (2026 프리프린트):** 전문가 페르소나는 정렬과 관련된 동작을 개선할 수 있지만 정확도는 자주 낮춥니다.
+- **페르소나 프롬프팅은 자체 모델을 학습시키지 않고 행동 변경을 원할 때 파인튜닝 및 시스템 수준 구성에 대한 경량 대안입니다.** 가중치를 수정하거나 커스텀 API 래퍼를 구축하는 대신, OpenAI, Anthropic, Google DeepMind, Mistral AI, 또는 Ollama 및 LM Studio를 통한 로컬 배포 등 모든 공급업체에서 실행할 수 있는 텍스트로 행동을 인코딩합니다. 이는 Llama 4 Scout 또는 Qwen과 같은 모델이 발전함에 따라 페르소나를 공급업체 간에 이식 가능하고 미래 지향적으로 만듭니다
+- 페르소나 프롬프팅은 재학습 없이 GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4에서 작동하지만, 파인튜닝은 일반적으로 공급업체에 종속됩니다.
+- EU 기업은 Mistral이나 Llama 4 Scout 같은 오픈 웨이트 모델을 자체 호스팅하고 페르소나 프롬프팅을 결합해, 프롬프트를 외부 API로 보내지 않을 수 있습니다. 데이터 거주 요건에 도움이 될 수 있지만, 그것만으로 EU AI Act나 GDPR 준수가 보장되지는 않습니다. 중국에서는 Qwen이나 DeepSeek 같은 모델에, 일본에서는 온프레미스 모델에 문서화된 페르소나를 결합하는 방식도 데이터 거버넌스의 한 부분으로 활용할 수 있습니다.
+- 학습 비용 또는 GPU 시간(조건에 따라 다름)
+- 효과적인 페르소나는 대체로 200–600 토큰입니다. 역할, 도메인, 목표, 1–2개의 제약을 담은 200–300 토큰으로 시작하고, 필요하면 예시와 불확실성 처리를 추가하십시오. 지나치게 긴 페르소나는 테스트하기 어렵고 규칙이 충돌할 수 있으므로 간결하게 유지하십시오.
+- 지시를 받는 모델이라면 GPT-6, Claude Opus 5.5, Gemini 4 Carbon, Mistral Large 4, 그리고 Llama 4 Scout와 Qwen 같은 로컬 모델에서 모두 작동합니다. 모델마다 따르는 방식은 다릅니다. 금융·IT 페르소나 프롬프트 40개를 사용한 PromptQuorum 내부 실험에서 GPT-5.6은 길이와 지역 제약을 가장 엄격하게 지켰고, Claude Opus 5는 확인 질문을 가장 많이 했으며, Gemini 3.1 Pro는 가장 밀도 높은 수치 요약을 만들었습니다. 사용하는 모델마다 테스트
+- PromptQuorum으로 테스트하십시오. 페르소나를 사용하여 동일한 작업을 GPT-6, Claude, Gemini에 전송하십시오. 모델이 규칙을 위반하는 횟수(예: 토큰 한계 초과, 마케팅 언어 사용, 개인화된 조언 제공)를 계산하십시오. 실패를 기반으로 페르소나를 개선하십시오. 10–20회 반복하십시오.
+- 확실하지 않습니다. "출처를 밝히고 가정을 표시하라" 같은 규칙은 불확실성을 더 잘 드러낼 수 있지만, 발표된 연구에서는 페르소나만으로 안정적인 정확도 향상이 확인되지 않았습니다. 검색 증강이나 팩트 체크와 함께 사용하십시오.
+- 그렇습니다. 다만 주의사항이 있습니다. GPT-6 및 Claude와 같은 모델은 독일어, 프랑스어, 일본어, 중국어 페르소나를 잘 처리하지만 성능은 다양합니다. 대상 언어로 페르소나를 테스트하십시오. Qwen과 같은 일부 모델은 특정 언어에 최적화되어 있어 현지화된 페르소나를 더 안정적으로 따릅니다.
+- 유용하며, 오히려 머신러닝 예산이 없는 팀일수록 효과가 큽니다. 페르소나는 텍스트 파일이므로 풀 리퀘스트에서 검토하고, Git으로 버전 관리하고, 학습 인프라 없이도 보안·법무 담당자가 감사할 수 있습니다. 데이터 주권 요건이 있는 팀은 파인튜닝 대신 버전 관리된 페르소나와 로컬 호스팅 모델(Llama 4 Scout 또는 Qwen)을 함께 사용하는 경우가 많습니다.
+- AI에 페르소나나 전문 역할을 부여하는 프롬프트 구성 요소는 무엇입니까?
+- 역할 구성 요소입니다. "당신은 숙련된 세무 상담가입니다"처럼 모델이 누구인지 정하는 문장이며, 보통 시스템 메시지에 둡니다. 그다음 도메인 범위가 다루는 영역을 좁히고 제약 조건이 답변 방식을 제한합니다.
+- 페르소나와 목표를 지정하는 프롬프팅은 왜 결과를 개선합니까?
+- 역할은 어휘, 깊이, 우선순위를 정하고 목표는 좋은 답변이 달성해야 할 것을 알려 줍니다. 둘을 함께 쓰면 적절한 답변의 범위가 좁아져 대상과 작업에 더 맞는 결과가 나오고 다시 설명할 일이 줄어듭니다. 다만 사실 답변이 확실히 더 정확해지는 것은 아닙니다.
+- 페르소나, 단어 수 제한, 예시를 함께 쓴 프롬프트는 어떤 방식입니까?
+- 결합 프롬프트입니다. 역할(페르소나) 프롬프팅, 명시적 출력 제약(단어 수 제한), 원샷 프롬프팅(예시 하나)을 합친 것입니다. 페르소나는 관점과 어조를, 제한은 길이를, 예시는 형식을 정합니다.
+- 같은 모델이 시스템 프롬프트에 따라 다른 페르소나가 될 수 있습니까?
+- 그렇습니다. 모델 가중치는 그대로이고 시스템 프롬프트마다 해당 대화에 다른 지시를 줍니다. 그래서 한 모델을 어떤 앱에서는 고객 지원 담당자로, 다른 앱에서는 코드 리뷰어로 쓸 수 있습니다. 표현이 바뀌면 동작도 달라질 수 있으므로 페르소나별로 테스트하십시오.
+- 한 모델이 엔지니어, 보안 검토자, 사용자 같은 여러 역할을 차례로 맡은 뒤 의견을 합치는 방식입니다. Wang 외(NAACL 2024)는 이를 다중 페르소나 자기 협업으로 연구해 GPT-4에서는 효과를 확인했지만 GPT-3.5 Turbo와 Llama2-13B-chat에서는 확인하지 못했습니다.
+- 역할 프롬프팅과 페르소나 프롬프팅의 차이는 무엇입니까?
+- 많은 가이드가 두 용어를 같은 뜻으로 씁니다. 구분할 때 역할 프롬프팅은 "편집자처럼 행동하라"처럼 직무를 부여하고, 페르소나 프롬프팅은 범위, 우선순위, 제약, 어조, 불확실할 때의 대응까지 더합니다.
+- [Zheng et al. (2024). "When \'A Helpful Assistant\' Is Not Really Helpful: Personas in System Prompts Do Not Improve Performances of Large Language Models." Findings of EMNLP.](https://arxiv.org/abs/2311.10054)
+- [Basil et al. (2025). "Playing Pretend: Expert Personas Don\'t Improve Factual Accuracy." Wharton Generative AI Labs.](https://gail.wharton.upenn.edu/research-and-insights/playing-pretend-expert-personas/)
+- [Hu, Rostami, Thomason (2026). "Expert Personas Improve LLM Alignment but Damage Accuracy." arXiv.](https://arxiv.org/abs/2603.18507)
+- [Wang et al. (2024). "Unleashing the Emergent Cognitive Synergy in Large Language Models." NAACL.](https://arxiv.org/abs/2307.05300)
+- [Anthropic. "Prompting best practices."](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices)
