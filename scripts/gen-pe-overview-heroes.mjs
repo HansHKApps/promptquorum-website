@@ -1,7 +1,7 @@
 // Renders the 1200x675 overview images of four prompt-engineering articles in all 9 locales.
 // Title, subtitle and bullets are read from the article files, so a text fix only needs a re-run.
 // Chromium (Playwright) does the layout, which gives correct Arabic bidi and CJK fonts.
-// Usage: node scripts/gen-pe-overview-heroes.mjs [article-slug]  (a slug renders only that page)
+// Usage: node scripts/gen-pe-overview-heroes.mjs [article-slug ...]
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -21,8 +21,67 @@ async function loadArticle(slug) {
   return (await import(pathToFileURL(file).href)).article
 }
 
+// Fixed bullets: the article has no short list that fits this image.
+const CODE_REVIEW = {
+  "en": [
+    "In a July 2025 test run by Greptile (50 bugs), catch rates were: Greptile 82%, Cursor 58%, Copilot 52%, CodeRabbit 44%",
+    "New CodeRabbit customers pay per review ($1 or\u00a0$3); Cursor Bugbot averages\u00a0$1.00–$1.50 per review",
+    "Snyk Code scored 92/100 on AI-generated code in a 2025 comparison by sanj.dev",
+    "Scope the prompt: ask for logic bugs, security and performance, and leave style to linters"
+  ],
+  "de": [
+    "In einem Test von Greptile (Juli 2025, 50 Fehler) lagen die Fundquoten bei: Greptile 82\u00a0%, Cursor 58\u00a0%, Copilot 52\u00a0%, CodeRabbit 44\u00a0%",
+    "Neue CodeRabbit-Kunden zahlen pro Review (1\u00a0$ oder 3\u00a0$); Cursor Bugbot kostet im Schnitt 1,00–1,50\u00a0$ pro Review",
+    "Snyk Code erreichte 92/100 bei KI-generiertem Code in einem Vergleich von sanj.dev (2025)",
+    "Prompt eingrenzen: Logikfehler, Sicherheit und Performance prüfen, Stil den Lintern überlassen"
+  ],
+  "es": [
+    "En una prueba de Greptile (julio de 2025, 50 errores), las tasas de detección fueron: Greptile 82\u00a0%, Cursor 58\u00a0%, Copilot 52\u00a0%, CodeRabbit 44\u00a0%",
+    "Los nuevos clientes de CodeRabbit pagan por revisión (1\u00a0$ o 3\u00a0$); Cursor Bugbot cuesta de media 1,00–1,50\u00a0$ por revisión",
+    "Snyk Code obtuvo 92/100 en código generado por IA en una comparativa de sanj.dev (2025)",
+    "Acota el prompt: pide errores de lógica, seguridad y rendimiento, y deja el estilo a los linters"
+  ],
+  "fr": [
+    "Dans un test mené par Greptile (juillet 2025, 50 bugs), les taux de détection étaient : Greptile 82\u00a0%, Cursor 58\u00a0%, Copilot 52\u00a0%, CodeRabbit 44\u00a0%",
+    "Les nouveaux clients de CodeRabbit paient à la revue (1\u00a0$ ou 3\u00a0$) ; Cursor Bugbot coûte en moyenne 1,00 à 1,50\u00a0$ par revue",
+    "Snyk Code a obtenu 92/100 sur du code généré par IA dans un comparatif de sanj.dev (2025)",
+    "Cadrez le prompt : bugs de logique, sécurité et performances, et laissez le style aux linters"
+  ],
+  "ja": [
+    "Greptileが実施した2025年7月のテスト（バグ50件）の検出率：Greptile 82%、Cursor 58%、Copilot 52%、CodeRabbit 44%",
+    "CodeRabbitの新規顧客はレビューごとの課金（1ドルまたは3ドル）、Cursor Bugbotは平均で1レビュー1.00～1.50ドル",
+    "sanj.devの2025年の比較で、Snyk CodeはAI生成コードに対して92/100を記録",
+    "プロンプトの範囲を絞る：ロジックのバグ、セキュリティ、性能を確認し、スタイルはリンターに任せる"
+  ],
+  "pt": [
+    "Em um teste da Greptile (julho de 2025, 50 bugs), as taxas de detecção foram: Greptile 82%, Cursor 58%, Copilot 52%, CodeRabbit 44%",
+    "Novos clientes do CodeRabbit pagam por revisão (US$ 1 ou US$ 3); o Cursor Bugbot custa em média US$ 1,00–1,50 por revisão",
+    "O Snyk Code marcou 92/100 em código gerado por IA em uma comparação da sanj.dev (2025)",
+    "Delimite o prompt: peça bugs de lógica, segurança e desempenho, e deixe o estilo para os linters"
+  ],
+  "ar": [
+    "في اختبار أجرته Greptile (يوليو 2025، 50 خطأ) بلغت نسب الاكتشاف: Greptile 82%‏، Cursor 58%‏، Copilot 52%‏، CodeRabbit 44%",
+    "عملاء CodeRabbit الجدد يدفعون لكل مراجعة (1$ أو 3$)، ومتوسط Cursor Bugbot من 1.00$ إلى 1.50$ للمراجعة",
+    "حصل Snyk Code على 92/100 في الشيفرة المولّدة بالذكاء الاصطناعي في مقارنة أجرتها sanj.dev عام 2025",
+    "حدّد نطاق الموجّه: أخطاء المنطق والأمان والأداء، واترك التنسيق لأدوات linter"
+  ],
+  "zh": [
+    "在 Greptile 于 2025 年 7 月自行开展的测试中（50 个缺陷），检出率为：Greptile 82%、Cursor 58%、Copilot 52%、CodeRabbit 44%",
+    "CodeRabbit 新客户按每次评审付费（1 美元或 3 美元）；Cursor Bugbot 平均每次评审 1.00–1.50 美元",
+    "在 sanj.dev 2025 年的对比中，Snyk Code 在 AI 生成代码上得分 92/100",
+    "限定提示词范围：检查逻辑缺陷、安全和性能，代码风格交给 linter"
+  ],
+  "ko": [
+    "Greptile이 2025년 7월 실시한 테스트(버그 50개)의 탐지율: Greptile 82%, Cursor 58%, Copilot 52%, CodeRabbit 44%",
+    "CodeRabbit 신규 고객은 리뷰당 결제(1달러 또는 3달러)하며, Cursor Bugbot은 리뷰당 평균 1.00–1.50달러입니다",
+    "sanj.dev의 2025년 비교에서 Snyk Code는 AI 생성 코드 부문 92/100을 받았습니다",
+    "프롬프트 범위를 정하세요: 로직 버그, 보안, 성능을 검토하고 스타일은 린터에 맡깁니다"
+  ]
+}
+
 const PAGES = [
   { slug: 'tokens-costs-limits', image: 'tokens-costs-limits-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
+  { slug: 'ai-code-review', image: 'ai-code-review-overview', bullets: (_a, lang) => CODE_REVIEW[lang] },
   { slug: 'fundamentals-of-prompt-optimization', image: 'fundamentals-of-prompt-optimization-overview', bullets: (a) => a.sections.tldr.items.slice(0, 4) },
   { slug: 'prompt-building-blocks', image: 'prompt-building-blocks-5-blocks-overview', bullets: (a) => a.sections.tldr.items.slice(0, 5) },
   { slug: 'single-prompt-method', image: 'single-prompt-method-overview', quote: true },
@@ -93,19 +152,19 @@ async function render(lang, html, name) {
   await sharp(await page.screenshot()).webp({ lossless: true, effort: 6 }).toFile(path.join(ROOT, 'public/images', `${name}.webp`))
 }
 
-const ONLY = process.argv[2]
-for (const spec of PAGES.filter((p) => !ONLY || p.slug === ONLY)) {
+const only = process.argv.slice(2)
+for (const spec of PAGES.filter((p) => !only.length || only.includes(p.slug))) {
   const article = await loadArticle(spec.slug)
   for (const lang of LANGS) {
     const a = article[lang]
     const body = spec.quote
       ? `<main><blockquote>${esc(a.metaDescription)}</blockquote></main>`
-      : `<main><ol>${spec.bullets(a).map((t, i) => `<li><span class="n">${i + 1}</span><span>${inline(t)}</span></li>`).join('')}</ol></main>`
+      : `<main><ol>${spec.bullets(a, lang).map((t, i) => `<li><span class="n">${i + 1}</span><span>${inline(t)}</span></li>`).join('')}</ol></main>`
     await render(lang, shell(lang, head(a.title, spec.quote ? '' : a.metaDescription) + body + footer('Prompt Engineering Guide')), `${spec.image}-hero-${lang}`)
   }
 }
 
-for (const [lang, [title, sub, cols, rows, note]] of Object.entries(ONLY ? {} : QUICK_REF)) {
+for (const [lang, [title, sub, cols, rows, note]] of Object.entries(only.length ? {} : QUICK_REF)) {
   const table = `<table><thead><tr>${cols.map((c) => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${rows.map((r) => `<tr>${r.map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`
   await render(lang, shell(lang, head(title, sub) + `<main>${table}</main>` + footer(note)), `prompt-building-blocks-quick-reference-hero-${lang}`)
 }

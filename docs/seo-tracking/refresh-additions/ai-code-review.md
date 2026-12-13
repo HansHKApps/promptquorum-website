@@ -1,0 +1,1544 @@
+
+## 2026-12-13 (vs origin/main)
+- **In a July 2025 benchmark run by Greptile on 50 seeded bugs, Greptile caught 82%, Cursor Bugbot 58%, GitHub Copilot 52% and CodeRabbit 44%; because that test is vendor-run, compare pricing, platforms and self-hosting too, and trial two tools on your own pull requests.**
+- Security Checks on Pull Requests
+- **Highest catch rate in the Greptile-run test:** Greptile at 82% (vendor-run, July 2025, 50 seeded bugs) — Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44%
+- **Pricing models differ:** CodeRabbit $1 per review on Essentials ($3 on Advanced); Greptile Pro $1 per review credit; Cursor Bugbot about $1.00–$1.50 per review; Snyk Code Team from $25 per month
+- **Free options:** CodeRabbit on public repositories, plus PR summaries on private ones; Greptile Starter for one developer; Snyk Code Free (100 tests per month)
+- 52% catch rate in the same benchmark. Code review included in Copilot Pro, Pro+, Max, Business and Enterprise; billed in AI credits.
+- 44% catch rate in the same benchmark. $1 per review on Essentials, $3 on Advanced. Free on public repositories.
+- Not included in that benchmark. Pro Team from $30 per month in pooled credits; Enterprise adds on-prem and air-gapped deployment.
+- In a July 2025 benchmark run by Greptile (50 seeded bugs), AI reviewers caught 44–82%: Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44% — vendor-run, so directional only
+- Pricing has moved toward per-review billing: CodeRabbit charges $1 per review on Essentials and $3 on Advanced, Greptile Pro $1 per credit, Cursor Bugbot about $1.00–$1.50 per review on average; Snyk Code Team starts at $25 per month
+- In a July 2025 benchmark run by Greptile on 50 seeded bugs, Greptile caught 82%, Cursor Bugbot 58%, GitHub Copilot 52% and CodeRabbit 44% (default settings, hosted plans). Greptile sells one of the tools tested and independent results may differ, so read the figures as directional, not as a verdict.
+- CodeRabbit now bills new customers per review: Essentials costs $1 per review (up to 25 files), Advanced $3 (up to 50 files), and Enterprise draws on a committed budget. Public repositories are reviewed for free, and the Free plan gives private repositories PR summaries plus IDE and CLI reviews. Exi
+- Greptile Starter is free for one active developer (50 credits per month). Pro has no seat fees: credits cost $1 each, and a Base review uses 1 credit, a Plus review 3 and an Apex review 10. Qodo Pro Team starts at $30 per month for 2,000 pooled credits (about 19 PR reviews, per Qodo) and has no perm
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Usage-based, about $1.00–$1.50 per review
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- $1 per review (Essentials), $3 (Advanced)
+- Pro Team from $30/mo (credits)
+- CodeRabbit and Greptile both bill new customers by usage: CodeRabbit per review ($1 on Essentials, $3 on Advanced), Greptile per credit ($1, with deeper reviews using more credits). In Greptile\'s own July 2025 benchmark Greptile caught 82% of seeded bugs and CodeRabbit 44%.
+- That gap comes from a vendor-run test with default settings that scored only whether the known bug was caught, not false positives, so it does not predict results on your code. Cost depends on pull request size and review depth: CodeRabbit counts extra reviews for large PRs and re-reviews, while Gre
+- Qodo is a third option: Pro Team starts at $30 per month for 2,000 pooled credits, with a 14-day trial and no permanent free tier. It supports GitHub, GitLab, Bitbucket and Azure DevOps.
+- For a test not run by one of these two vendors, Martian publishes an open-source [Code Review Bench](https://withmartian.com/post/code-review-bench-v0) with offline and live online views. CodeRabbit and Greptile have each cited it in their own favour at different dates, so read the live leaderboard 
+- Public repos free; PR summaries on private
+- $1/review; $3 on Advanced
+- 14 days of Advanced, no card
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- **CodeRabbit** — per-review pricing ($1 Essentials, $3 Advanced), free on public repositories, self-hosting on Enterprise. Caught 44% in Greptile\'s test.
+- **Qodo** — Pro Team from $30 per month in pooled credits, 14-day trial; GitHub, GitLab, Bitbucket and Azure DevOps; Enterprise adds on-prem or air-gapped deployment, Gerrit and your own LLM keys. Not in Greptile\'s test.
+- **Cursor Bugbot** — usage-based, about $1.00–$1.50 per review on average; GitHub, GitLab, Bitbucket and Azure DevOps Services, including GitHub Enterprise Server, self-hosted GitLab and Bitbucket Data Center. Caught 58% in Greptile\'s test. Cursor belongs to SpaceX since August 2026, and its app is 
+- **GitHub Copilot code review** — included in Copilot Pro, Pro+, Max, Business and Enterprise, billed in AI credits (about $0.25 to $10 per review by effort level). Caught 52% in Greptile\'s test.
+- **Graphite Agent** — the AI reviewer from Graphite; Graphite\'s Team plan lists unlimited AI reviews at $40 per user per month (annual billing). Cursor announced its acquisition of Graphite on December 19, 2025.
+- Snyk Code plans ([snyk.io/plans](https://snyk.io/plans)): Free covers 100 Snyk Code tests per month; Team starts at $25 per month for teams of up to 10 developers (1,000 tests per month), and third-party pricing guides describe it as billed per contributing developer, so check the total at checkout;
+- Security Checks on Pull Requests: Greptile vs CodeRabbit vs Qodo vs Snyk
+- Greptile and CodeRabbit both add security review to pull requests, but they package it differently: Greptile switches it on by default, while CodeRabbit includes PR Security Review in Advanced and Enterprise. PromptQuorum has not tested either security feature, and we found no independent benchmark 
+- Check data handling before you connect private code. Greptile states it may train models on de-identified cloud customer data unless an admin turns this off under Data & Privacy; see its [security page](https://www.greptile.com/security). To compare tools fairly, open the same past pull requests tha
+- [Greptile](https://www.greptile.com/security-check)
+- Opengrep rules, dependency CVEs, AI agent
+- No separate price listed; uses review credits
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Severity, reachability, merge blocking
+- Advanced ($3 per review); Deep Scan extra
+- Agents for critical issues and team rules
+- Included in credit-based reviews
+- [Snyk Code](https://snyk.io/plans/)
+- Code, dependencies, containers, IaC
+- Free tier; Team from $25 per month
+- **Greptile** — Enterprise only ("self-host in your own infrastructure"), deployed with Docker Compose or Helm; you configure your own LLM provider. Supported hosts include GitHub Enterprise, GitLab Self-Managed, Bitbucket Data Center, Gitea and Perforce.
+- **Qodo** — Enterprise adds single-tenant SaaS, on-prem or air-gapped deployment, Gerrit support and your own LLM keys.
+- False positives (cited by source)
+- False positives (cited by source)
+- False positives (cited by source)
+- False positives (cited by source)
+- Teams in China may use open-weight models such as Qwen3 (Alibaba) and DeepSeek as locally deployable code review models; both support Chinese-language code comments and documentation, which matters for mixed-language codebases. Teams in Japan working under METI data governance guidelines may run Lla
+- No tool is the most accurate in every test. In a July 2025 benchmark run by Greptile on 50 bugs from five open-source repositories, Greptile caught 82%, Cursor Bugbot 58%, GitHub Copilot 52% and CodeRabbit 44% (default settings, hosted plans). Because Greptile sells one of the tools tested and indep
+- Choose Greptile if the highest seeded-bug catch rate matters most: it caught 82% against CodeRabbit\'s 44% in Greptile\'s own July 2025 test, and Pro bills prepaid credits at $1 each with no seat fees. Choose CodeRabbit if you want free reviews on public repositories, fixed per-review prices ($1 on 
+- Partly. CodeRabbit reviews public repositories for free, and its Free plan gives private repositories PR summaries plus IDE and CLI reviews; full private pull request reviews cost $1 (Essentials) or $3 (Advanced) each, with a 14-day trial. Greptile Starter is free for one active developer with 50 cr
+- Yes. Greptile\'s own materials say it works with GitHub, GitLab, Bitbucket and Cursor Origin, and its pricing page lists Bitbucket Data Center under self-hosted Enterprise deployments. CodeRabbit, Qodo and Cursor Bugbot also list Bitbucket support.
+- The closest alternatives are CodeRabbit, Qodo, Cursor Bugbot, GitHub Copilot code review and Graphite Agent (Cursor announced its acquisition of Graphite on December 19, 2025). In Greptile\'s July 2025 test Bugbot caught 58%, Copilot 52% and CodeRabbit 44%; Qodo was not tested. Pick by Git platform,
+- We found no independent figure that transfers to every team. Vendor pages quote single customers, for example a Rippling engineering leader saying Cursor Bugbot helps give back 40% of time spent on code reviews. In the Khaleefulla et al. paper (IJERT), the authors report a 65% reduction in average t
+- Rule-based SAST applies fixed vulnerability signatures, which makes results repeatable but can miss how code paths interact. AI-powered tools add contextual reasoning, though their output can vary between runs. sanj.dev scored Snyk Code, Semgrep Enterprise and CodeQL at 84–92/100 on AI-generated cod
+- Comparisons by third parties such as sanj.dev scored the security tools Snyk Code, Semgrep Enterprise and CodeQL at 84–92/100 on AI-generated code (not measured by PromptQuorum), and rule-based static analysis remains useful as a fast merge gate. An AI reviewer adds context but its output can vary b
+- Yes. Devstral Small 2 (24B, Mistral AI, a 15 GB download in Ollama) and Llama 4 Scout (a 67 GB download, 10M context) can run on your own hardware via Ollama. Inference then happens locally, so code is not sent to a cloud reviewer; this can remove the third-party processing step a DPIA would otherwi
+- GitHub Copilot code review is a low-friction option if your team already pays for a Copilot plan that includes it; usage is billed in AI credits. CodeRabbit reviews public repositories for free, Greptile Starter is free for one active developer, Snyk Code Free covers 100 tests per month, and Qodo ha
+- CodeRabbit vs Snyk: which one do I need?
+- They solve different problems. CodeRabbit is a pull request reviewer that comments on logic, design and, on Advanced, security findings; Snyk Code is a security scanner that also sits beside Snyk\'s dependency, container and infrastructure-as-code scanning. If you can only pick one, choose Snyk for 
+- Does Greptile security review post findings on pull requests, and what does it cost?
+- Yes. Greptile says its security review combines Opengrep rule scanning, dependency CVE checks and an AI agent on every pull request, and that it is enabled for all users. Its pricing page lists no separate security price: reviews draw credits at $1 each. CodeRabbit instead includes PR Security Revie
+- SonarQube vs Greptile: which fits private repositories?
+- SonarQube applies fixed quality and security rules and can block a merge with a quality gate; Greptile writes contextual review comments using your repository as context. For private code, check where analysis runs: Greptile offers self-hosting only on Enterprise. Teams often use the rule engine as 
+- Is Greptile worth it, and how noisy are its comments?
+- PromptQuorum has not tested Greptile. Its published 82% catch rate counts only whether the seeded bug was found and ignores false positives and style comments, so it says nothing about noise. Run the 14-day Pro trial on recent pull requests and track the share of comments your developers act on and 
+- What is a good prompt for AI code review?
+- State the role, the scope, the context, the output format and a noise rule. For example: "You are a senior TypeScript engineer. Review only for logic bugs, missing edge cases and security vulnerabilities, not style. For each issue give severity, the line, the risk and a fix. If a category has no iss
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — vendor-run evaluation of five tools on 50 seeded bugs from five open-source repositories (July 2025); source of the 82% / 58% / 52% / 44% catch rates
+- [CodeRabbit pricing](https://www.coderabbit.ai/pricing) and [plan limits](https://docs.coderabbit.ai/management/plans) — per-review prices, Free plan, open-source access
+- [Greptile pricing](https://www.greptile.com/pricing) — Starter, Pro credits, review tiers, Enterprise self-hosting
+- [Cursor Bugbot documentation](https://cursor.com/docs/bugbot) — supported Git platforms and billing
+- [DigitalApplied. "AI Code Review Automation: Complete Guide"](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — overview of review tools and published vendor figures
+- [Greptile security review](https://www.greptile.com/security-check) — scan types on pull requests
+- [Greptile security practices](https://www.greptile.com/security) — self-hosting, LLM providers, AI-training opt-out
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — open-source benchmark of AI code reviewers
+- [Cursor Bugbot](https://cursor.com/bugbot) — average cost per review
+- [Grok, "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build) — ownership and product naming
+- [Graphite pricing](https://graphite.com/pricing) — plan prices and AI reviews
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) and [llama4](https://ollama.com/library/llama4) — download sizes and context windows
+- **In einem von Greptile im Juli 2025 durchgeführten Benchmark mit 50 eingebauten Bugs erkannte Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52% und CodeRabbit 44%. Da der Test vom Hersteller stammt, vergleichen Sie auch Preise, Plattformen und Self-Hosting und testen Sie zwei Tools an Ihren eigen
+- Sicherheitsprüfungen bei Pull Requests
+- **Höchste Erkennungsrate im von Greptile durchgeführten Test:** Greptile mit 82% (vom Hersteller durchgeführt, Juli 2025, 50 eingebaute Bugs) — Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44%
+- **Preismodelle unterscheiden sich:** CodeRabbit $1 pro Review bei Essentials ($3 bei Advanced); Greptile Pro $1 pro Review-Credit; Cursor Bugbot etwa $1,00–$1,50 pro Review; Snyk Code Team ab $25 pro Monat
+- **Kostenlose Optionen:** CodeRabbit für öffentliche Repositories, plus PR-Zusammenfassungen für private; Greptile Starter für einen Entwickler; Snyk Code Free (100 Tests pro Monat)
+- 52% Erkennungsrate im selben Benchmark. Code-Review in Copilot Pro, Pro+, Max, Business und Enterprise enthalten; Abrechnung in KI-Credits.
+- 44% Erkennungsrate im selben Benchmark. $1 pro Review bei Essentials, $3 bei Advanced. Kostenlos für öffentliche Repositories.
+- In diesem Benchmark nicht enthalten. Pro Team ab $30 pro Monat in gemeinsamen Credits; Enterprise ergänzt On-Prem- und Air-Gapped-Betrieb.
+- In einem von Greptile im Juli 2025 durchgeführten Benchmark (50 eingebaute Bugs) fanden KI-Reviewer 44–82%: Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44% — vom Hersteller durchgeführt, daher nur ein Richtwert
+- Die Abrechnung verlagert sich auf Preise pro Review: CodeRabbit verlangt $1 pro Review bei Essentials und $3 bei Advanced, Greptile Pro $1 pro Credit, Cursor Bugbot im Schnitt etwa $1,00–$1,50 pro Review; Snyk Code Team beginnt bei $25 pro Monat
+- CodeRabbit prüft öffentliche Repositories kostenlos, Greptile Starter ist für einen Entwickler gratis; Qodo bietet eine 14-tägige Testphase, aber keinen dauerhaften Gratis-Tarif
+- In einem von Greptile im Juli 2025 durchgeführten Benchmark mit 50 eingebauten Bugs fand Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52% und CodeRabbit 44% (Standardeinstellungen, gehostete Tarife). Greptile verkauft eines der getesteten Tools, und unabhängige Ergebnisse können abweichen; lesen 
+- CodeRabbit rechnet für Neukunden jetzt pro Review ab: Essentials kostet $1 pro Review (bis 25 Dateien), Advanced $3 (bis 50 Dateien), Enterprise läuft über ein vertraglich zugesagtes Budget. Öffentliche Repositories werden kostenlos geprüft, und der Gratis-Tarif liefert für private Repositories PR-Z
+- Greptile Starter ist für einen aktiven Entwickler kostenlos (50 Credits pro Monat). Pro kennt keine Sitzplatzgebühren: Ein Credit kostet $1, ein Base-Review verbraucht 1 Credit, ein Plus-Review 3 und ein Apex-Review 10. Qodo Pro Team beginnt bei $30 pro Monat für 2.000 gemeinsam genutzte Credits (la
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Nutzungsbasiert, ca. $1,00–$1,50 pro Review
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- $1 pro Review (Essentials), $3 (Advanced)
+- Pro Team ab $30/Monat (Credits)
+- Gratis; Team ab $25/Monat
+- CodeRabbit und Greptile rechnen für Neukunden nach Nutzung ab: CodeRabbit pro Review ($1 bei Essentials, $3 bei Advanced), Greptile pro Credit ($1, gründlichere Reviews kosten mehr Credits). In Greptiles eigenem Benchmark vom Juli 2025 fand Greptile 82% der eingebauten Bugs, CodeRabbit 44%.
+- Dieser Abstand stammt aus einem Herstellertest mit Standardeinstellungen, der nur wertete, ob der bekannte Bug gefunden wurde, nicht die Falsch-Positiven. Er sagt also nichts Sicheres über Ihren Code aus. Die Kosten hängen von PR-Größe und Review-Tiefe ab: CodeRabbit zählt bei großen PRs und erneute
+- Qodo ist eine dritte Option: Pro Team beginnt bei $30 pro Monat für 2.000 gemeinsam genutzte Credits, mit 14-tägiger Testphase und ohne dauerhaften Gratis-Tarif. Unterstützt werden GitHub, GitLab, Bitbucket und Azure DevOps.
+- Für einen Test, den keiner der beiden Anbieter durchgeführt hat: Martian veröffentlicht den quelloffenen [Code Review Bench](https://withmartian.com/post/code-review-bench-v0) mit Offline- und laufend aktualisierter Online-Ansicht. CodeRabbit und Greptile haben ihn zu unterschiedlichen Zeitpunkten j
+- Öffentliche Repos gratis; PR-Zusammenfassungen privat
+- $1/Review; $3 bei Advanced
+- $1 pro Credit, keine Sitzplatzgebühr
+- 14 Tage Advanced, ohne Karte
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Dokumentiert (Self-Hosting)
+- **CodeRabbit** — Abrechnung pro Review ($1 Essentials, $3 Advanced), kostenlos für öffentliche Repositories, Self-Hosting in Enterprise. 44% in Greptiles Test.
+- **Qodo** — Pro Team ab $30 pro Monat in gemeinsam genutzten Credits, 14 Tage Testphase; GitHub, GitLab, Bitbucket und Azure DevOps; Enterprise ergänzt On-Prem- oder Air-Gapped-Betrieb, Gerrit und eigene LLM-Keys. Nicht in Greptiles Test.
+- **Cursor Bugbot** — nutzungsbasiert, im Schnitt etwa $1,00–$1,50 pro Review; GitHub, GitLab, Bitbucket und Azure DevOps Services, einschließlich GitHub Enterprise Server, selbst gehostetem GitLab und Bitbucket Data Center. 58% in Greptiles Test. Cursor gehört seit August 2026 zu SpaceX, die App heiß
+- **GitHub Copilot Code Review** — in Copilot Pro, Pro+, Max, Business und Enterprise enthalten, Abrechnung in KI-Credits (je nach Aufwandsstufe etwa $0,25 bis $10 pro Review). Fand 52% in Greptiles Test.
+- **Graphite Agent** — der KI-Reviewer von Graphite; der Team-Tarif nennt unbegrenzte KI-Reviews für $40 pro Nutzer und Monat (jährliche Abrechnung). Cursor kündigte die Übernahme von Graphite am 19. Dezember 2025 an.
+- Snyk-Code-Tarife ([snyk.io/plans](https://snyk.io/plans)): Free umfasst 100 Snyk-Code-Tests pro Monat; Team beginnt bei $25 pro Monat für Teams mit bis zu 10 Entwicklern (1.000 Tests pro Monat), wobei Preisübersichten Dritter eine Abrechnung pro aktivem Entwickler beschreiben, prüfen Sie daher die S
+- Sicherheitsprüfungen bei Pull Requests: Greptile vs CodeRabbit vs Qodo vs Snyk
+- Greptile und CodeRabbit ergänzen Pull Requests beide um eine Sicherheitsprüfung, verpacken sie aber unterschiedlich: Bei Greptile ist sie standardmäßig aktiv, CodeRabbit führt PR Security Review in Advanced und Enterprise. PromptQuorum hat keine der beiden Sicherheitsfunktionen getestet, und wir hab
+- Prüfen Sie den Umgang mit Daten, bevor Sie privaten Code verbinden. Greptile gibt an, anonymisierte Cloud-Kundendaten zum Training von Modellen nutzen zu dürfen, solange ein Admin dies nicht unter Data & Privacy abschaltet; siehe die [Sicherheitsseite](https://www.greptile.com/security). Für einen f
+- [Greptile](https://www.greptile.com/security-check)
+- Opengrep-Regeln, CVE-Abhängigkeiten, KI-Agent
+- Kein eigener Preis; verbraucht Review-Credits
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Schweregrad, Erreichbarkeit, Merge-Sperre
+- Advanced ($3 pro Review); Deep Scan extra
+- Agenten für kritische Fehler und Teamregeln
+- In den Credit-Reviews enthalten
+- [Snyk Code](https://snyk.io/plans/)
+- Code, Abhängigkeiten, Container, IaC
+- Gratis-Tarif; Team ab $25 pro Monat
+- **Greptile** — nur Enterprise („self-host in your own infrastructure“), Installation per Docker Compose oder Helm; den LLM-Anbieter konfigurieren Sie selbst. Unterstützt werden unter anderem GitHub Enterprise, GitLab Self-Managed, Bitbucket Data Center, Gitea und Perforce.
+- **Qodo** — Enterprise ergänzt Single-Tenant-SaaS, On-Prem- oder Air-Gapped-Betrieb, Gerrit-Unterstützung und eigene LLM-Keys.
+- Falsch-Positive (laut Quelle)
+- Falsch-Positive (laut Quelle)
+- Falsch-Positive (laut Quelle)
+- Falsch-Positive (laut Quelle)
+- Teams in China können offene Modelle wie Qwen3 (Alibaba) und DeepSeek lokal für das Code-Review einsetzen; beide verstehen chinesische Kommentare und Dokumentation, was bei mehrsprachigen Codebasen zählt. Teams in Japan, die unter den METI-Leitlinien zur Data Governance arbeiten, können Review-Workf
+- Kein Tool ist in jedem Test das genaueste. In einem Benchmark, den Greptile im Juli 2025 mit 50 Bugs aus fünf Open-Source-Repositories durchgeführt hat, fand Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52% und CodeRabbit 44% (Standardeinstellungen, gehostete Tarife). Da Greptile eines der getest
+- Wählen Sie Greptile, wenn die höchste Erkennungsrate bei eingebauten Bugs zählt: In Greptiles eigenem Test vom Juli 2025 waren es 82% gegenüber 44% bei CodeRabbit, und Pro rechnet über Prepaid-Credits zu je $1 ohne Sitzplatzgebühr ab. Wählen Sie CodeRabbit, wenn Sie kostenlose Reviews für öffentlich
+- Teilweise. CodeRabbit prüft öffentliche Repositories kostenlos, und der Gratis-Tarif liefert für private Repositories PR-Zusammenfassungen sowie Reviews in IDE und CLI; vollständige Reviews privater Pull Requests kosten $1 (Essentials) oder $3 (Advanced), mit 14 Tagen Testphase. Greptile Starter ist
+- Ja. Laut eigenen Angaben arbeitet Greptile mit GitHub, GitLab, Bitbucket und Cursor Origin, und die Preisseite nennt Bitbucket Data Center für selbst gehostete Enterprise-Installationen. Auch CodeRabbit, Qodo und Cursor Bugbot nennen Bitbucket-Unterstützung.
+- Die engsten Alternativen sind CodeRabbit, Qodo, Cursor Bugbot, GitHub Copilot Code Review und Graphite Agent (Cursor kündigte die Übernahme von Graphite am 19. Dezember 2025 an). In Greptiles Test vom Juli 2025 fand Bugbot 58%, Copilot 52% und CodeRabbit 44%; Qodo wurde nicht getestet. Wählen Sie na
+- Snyk Code ist ein Sicherheits-Scanner mit KI-Unterstützung, der Code in der IDE, in Pull Requests und in CI prüft. Die Tarifseite von Snyk nennt Echtzeit-Scans und Integrationen in Versionsverwaltungen, aber weder KI-Zusammenfassungen von Pull Requests noch allgemeines Code-Review. Der Gratis-Tarif 
+- Eine unabhängige Zahl, die für jedes Team gilt, haben wir nicht gefunden. Herstellerseiten zitieren einzelne Kunden, etwa eine Führungskraft aus der Entwicklung bei Rippling, laut der Cursor Bugbot 40% der Review-Zeit zurückgibt. In der Arbeit von Khaleefulla et al. (IJERT) berichten die Autoren für
+- Regelbasiertes SAST wendet feste Schwachstellensignaturen an: Die Ergebnisse sind reproduzierbar, das Zusammenspiel von Codepfaden kann aber unentdeckt bleiben. KI-Tools ergänzen kontextbezogenes Schlussfolgern, ihre Ausgabe kann jedoch von Lauf zu Lauf abweichen. sanj.dev bewertete Snyk Code, Semgr
+- Vergleiche Dritter wie sanj.dev bewerteten die Sicherheitstools Snyk Code, Semgrep Enterprise und CodeQL bei KI-generiertem Code mit 84–92/100 (nicht von PromptQuorum gemessen), und regelbasierte statische Analyse bleibt als schnelle Merge-Schranke nützlich. Ein KI-Reviewer bringt Kontext ein, seine
+- Ja. Devstral Small 2 (24B, Mistral AI, 15-GB-Download in Ollama) und Llama 4 Scout (67-GB-Download, 10M Kontext) lassen sich über Ollama auf eigener Hardware betreiben. Die Inferenz läuft dann lokal, sodass kein Code an einen Cloud-Reviewer geht; das kann den Verarbeitungsschritt bei Dritten erübrig
+- GitHub Copilot Code Review ist eine unkomplizierte Option, wenn Ihr Team bereits einen Copilot-Tarif bezahlt, der es enthält; abgerechnet wird in KI-Credits. CodeRabbit prüft öffentliche Repositories kostenlos, Greptile Starter ist für einen aktiven Entwickler gratis, Snyk Code Free umfasst 100 Test
+- CodeRabbit vs Snyk: Was brauche ich?
+- Sie lösen unterschiedliche Aufgaben. CodeRabbit ist ein PR-Reviewer, der Logik, Design und bei Advanced auch Sicherheitsbefunde kommentiert; Snyk Code ist ein Sicherheits-Scanner, ergänzt um Snyks Scans für Abhängigkeiten, Container und Infrastructure-as-Code. Wenn Sie nur eines wählen können: Snyk 
+- Postet Greptiles Security Review Befunde in Pull Requests, und was kostet es?
+- Ja. Laut Greptile kombiniert die Sicherheitsprüfung Opengrep-Regelscans, CVE-Prüfungen der Abhängigkeiten und einen KI-Agenten bei jedem Pull Request und ist für alle Nutzer aktiviert. Die Preisseite nennt keinen eigenen Sicherheitspreis: Reviews verbrauchen Credits zu je $1. CodeRabbit führt PR Sec
+- SonarQube vs Greptile: Was passt zu privaten Repositories?
+- SonarQube wendet feste Qualitäts- und Sicherheitsregeln an und kann einen Merge per Quality Gate blockieren; Greptile schreibt kontextbezogene Review-Kommentare mit Ihrem Repository als Kontext. Prüfen Sie bei privatem Code, wo die Analyse läuft: Greptile bietet Self-Hosting nur in Enterprise. Teams
+- Lohnt sich Greptile, und wie viel Rauschen erzeugen die Kommentare?
+- PromptQuorum hat Greptile nicht getestet. Die veröffentlichte Erkennungsrate von 82% zählt nur, ob der eingebaute Bug gefunden wurde, und ignoriert Falsch-Positive und Stilkommentare, sagt also nichts über das Rauschen. Testen Sie Pro 14 Tage an aktuellen Pull Requests und verfolgen Sie den Anteil u
+- Wie sieht ein guter Prompt für KI-Code-Review aus?
+- Nennen Sie Rolle, Umfang, Kontext, Ausgabeformat und eine Rauschregel. Zum Beispiel: „Sie sind Senior-TypeScript-Entwickler. Prüfen Sie nur auf Logikfehler, fehlende Randfälle und Sicherheitslücken, nicht auf Stil. Nennen Sie je Befund Schweregrad, Zeile, Risiko und Korrektur. Hat eine Kategorie kei
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — vom Hersteller durchgeführte Bewertung von fünf Tools anhand von 50 eingebauten Bugs aus fünf Open-Source-Repositories (Juli 2025); Quelle der Erkennungsraten 82% / 58% / 52% / 44%
+- [CodeRabbit Preise](https://www.coderabbit.ai/pricing) und [Tariflimits](https://docs.coderabbit.ai/management/plans) — Preise pro Review, Gratis-Tarif, Open-Source-Zugang
+- [Greptile Preise](https://www.greptile.com/pricing) — Starter, Pro-Credits, Review-Stufen, Enterprise-Self-Hosting
+- [Cursor-Bugbot-Dokumentation](https://cursor.com/docs/bugbot) — unterstützte Git-Plattformen und Abrechnung
+- [DigitalApplied. „AI Code Review Automation: Complete Guide“](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — Überblick über Review-Tools und veröffentlichte Herstellerzahlen
+- [Greptile Security Review](https://www.greptile.com/security-check) — Scan-Arten bei Pull Requests
+- [Greptile Sicherheitspraxis](https://www.greptile.com/security) — Self-Hosting, LLM-Anbieter, Opt-out vom KI-Training
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — quelloffener Benchmark für KI-Code-Reviewer
+- [Cursor Bugbot](https://cursor.com/bugbot) — durchschnittliche Kosten pro Review
+- [Grok, „Cursor is now Grok Build“](https://grok.com/news/cursor-is-now-grok-build) — Eigentümer und Produktname
+- [Graphite Preise](https://graphite.com/pricing) — Tarife und KI-Reviews
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) und [llama4](https://ollama.com/library/llama4) — Downloadgrößen und Kontextfenster
+- **En el benchmark de Greptile de julio de 2025 (50 bugs sembrados), Greptile detectó el 82 %, Cursor Bugbot el 58 %, GitHub Copilot el 52 % y CodeRabbit el 44 %. Al ser de un proveedor, compara también precios, plataformas y autohospedaje.**
+- Controles de seguridad en los pull requests
+- **Mayor detección en la prueba ejecutada por Greptile:** Greptile con el 82 % (ejecutada por el proveedor, julio de 2025, 50 bugs sembrados) — Cursor Bugbot 58 %, GitHub Copilot 52 %, CodeRabbit 44 %
+- **Los modelos de precio difieren:** CodeRabbit $1 por revisión en Essentials ($3 en Advanced); Greptile Pro $1 por crédito de revisión; Cursor Bugbot unos $1.00–$1.50 por revisión; Snyk Code Team desde $25 al mes
+- **Opciones gratuitas:** CodeRabbit en repositorios públicos, y resúmenes de PR en los privados; Greptile Starter para un desarrollador; Snyk Code Free (100 análisis al mes)
+- 52 % de detección en el mismo benchmark. Revisión de código incluida en Copilot Pro, Pro+, Max, Business y Enterprise; facturada en créditos de IA.
+- 44% de detección en el mismo benchmark. $1 por revisión en Essentials, $3 en Advanced. Gratis en repositorios públicos.
+- No incluida en ese benchmark. Pro Team desde $30 al mes en créditos compartidos; Enterprise añade despliegue on-prem y aislado.
+- En un benchmark de julio de 2025 ejecutado por Greptile (50 bugs sembrados), los revisores de IA detectaron entre el 44 y el 82 %: Greptile 82 %, Cursor Bugbot 58 %, GitHub Copilot 52 %, CodeRabbit 44 % — ejecutada por el proveedor, por lo que solo es orientativa
+- El cobro se ha movido hacia el pago por revisión: CodeRabbit cobra $1 por revisión en Essentials y $3 en Advanced, Greptile Pro $1 por crédito, Cursor Bugbot unos $1.00–$1.50 por revisión de media; Snyk Code Team parte de $25 al mes
+- CodeRabbit revisa gratis los repositorios públicos y Greptile Starter es gratis para un desarrollador; Qodo ofrece 14 días de prueba, pero no un plan gratuito permanente
+- En un benchmark de julio de 2025 ejecutado por Greptile sobre 50 bugs sembrados, Greptile detectó el 82 %, Cursor Bugbot el 58 %, GitHub Copilot el 52 % y CodeRabbit el 44 % (configuración por defecto, planes alojados). Greptile vende una de las herramientas evaluadas y los resultados independientes
+- CodeRabbit ahora cobra a los clientes nuevos por revisión: Essentials cuesta $1 por revisión (hasta 25 archivos), Advanced $3 (hasta 50 archivos) y Enterprise consume un presupuesto comprometido. Los repositorios públicos se revisan gratis, y el plan Free ofrece en los privados resúmenes de PR y rev
+- Greptile Starter es gratis para un desarrollador activo (50 créditos al mes). Pro no cobra por puesto: cada crédito cuesta $1, y una revisión Base usa 1 crédito, una Plus 3 y una Apex 10. Qodo Pro Team parte de $30 al mes por 2,000 créditos compartidos (unas 19 revisiones de PR, según Qodo) y no tie
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Por uso, unos $1.00–$1.50 por revisión
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- $1 por revisión (Essentials), $3 (Advanced)
+- Pro Team desde $30/mes (créditos)
+- Gratis; Team desde $25/mes
+- CodeRabbit y Greptile cobran a los clientes nuevos según el uso: CodeRabbit por revisión ($1 en Essentials, $3 en Advanced) y Greptile por crédito ($1, las revisiones más profundas consumen más). En el benchmark propio de Greptile de julio de 2025, Greptile detectó el 82% de los errores sembrados y 
+- Esa diferencia viene de una prueba del propio proveedor con la configuración por defecto, que solo puntuaba si se detectaba el error conocido, no los falsos positivos, así que no predice los resultados en tu código. El coste depende del tamaño del PR y de la profundidad: CodeRabbit cuenta revisiones
+- Qodo es una tercera opción: Pro Team parte de $30 al mes por 2,000 créditos compartidos, con 14 días de prueba y sin plan gratuito permanente. Admite GitHub, GitLab, Bitbucket y Azure DevOps.
+- Para una prueba que no haya hecho ninguno de los dos proveedores, Martian publica el [Code Review Bench](https://withmartian.com/post/code-review-bench-v0) de código abierto, con vistas offline y en línea actualizadas. CodeRabbit y Greptile lo han citado a su favor en fechas distintas, así que consu
+- Repos públicos gratis; resúmenes en privados
+- Starter: 1 desarrollador, 50 créditos/mes
+- $1/revisión; $3 en Advanced
+- $1 por crédito, sin cuota por puesto
+- 14 días de Advanced, sin tarjeta
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Documentado (autoalojado)
+- **CodeRabbit** — pago por revisión ($1 Essentials, $3 Advanced), gratis en repositorios públicos, autoalojamiento en Enterprise. Detectó el 44% en la prueba de Greptile.
+- **Qodo** — Pro Team desde $30 al mes en créditos compartidos, 14 días de prueba; GitHub, GitLab, Bitbucket y Azure DevOps; Enterprise añade despliegue on-prem o aislado, Gerrit y tus propias claves de LLM. No está en la prueba de Greptile.
+- **Cursor Bugbot** — por uso, unos $1.00–$1.50 por revisión de media; GitHub, GitLab, Bitbucket y Azure DevOps Services, incluidos GitHub Enterprise Server, GitLab autoalojado y Bitbucket Data Center. Detectó el 58% en la prueba de Greptile. Cursor pertenece a SpaceX desde agosto de 2026 y su aplicac
+- **GitHub Copilot code review** — incluido en Copilot Pro, Pro+, Max, Business y Enterprise, facturado en créditos de IA (unos $0.25 a $10 por revisión según el nivel de esfuerzo). Detectó el 52 % en la prueba de Greptile.
+- **Graphite Agent** — el revisor de IA de Graphite; su plan Team indica revisiones de IA ilimitadas por $40 por usuario al mes (facturación anual). Cursor anunció la compra de Graphite el 19 de diciembre de 2025.
+- Planes de Snyk Code ([snyk.io/plans](https://snyk.io/plans)): Free incluye 100 análisis de Snyk Code al mes; Team parte de $25 al mes para equipos de hasta 10 desarrolladores (1,000 análisis al mes), y las guías de precios de terceros lo describen como cobro por desarrollador activo, así que revisa 
+- Seguridad en los pull requests: Greptile vs CodeRabbit vs Qodo vs Snyk
+- Greptile y CodeRabbit añaden revisión de seguridad a los pull requests, pero la empaquetan de forma distinta: Greptile la activa por defecto y CodeRabbit incluye PR Security Review en Advanced y Enterprise. PromptQuorum no ha probado ninguna de las dos funciones de seguridad, y no hemos encontrado u
+- Comprueba el tratamiento de los datos antes de conectar código privado. Greptile indica que puede entrenar modelos con datos anonimizados de clientes de la nube salvo que un administrador lo desactive en Data & Privacy; consulta su [página de seguridad](https://www.greptile.com/security). Para una c
+- [Greptile](https://www.greptile.com/security-check)
+- Reglas Opengrep, CVE de dependencias, IA
+- Sin precio aparte; usa créditos de revisión
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Gravedad, alcanzabilidad, bloqueo de merge
+- Advanced ($3 por revisión); Deep Scan aparte
+- Agentes para fallos críticos y reglas
+- Incluido en las revisiones por créditos
+- [Snyk Code](https://snyk.io/plans/)
+- Código, dependencias, contenedores, IaC
+- Plan gratis; Team desde $25 al mes
+- **Greptile** — solo Enterprise ("self-host in your own infrastructure"), con Docker Compose o Helm; tú configuras el proveedor de LLM. Admite entre otros GitHub Enterprise, GitLab Self-Managed, Bitbucket Data Center, Gitea y Perforce.
+- **Qodo** — Enterprise añade SaaS de inquilino único, despliegue on-prem o aislado, soporte para Gerrit y tus propias claves de LLM.
+- Falsos positivos (según la fuente)
+- Falsos positivos (según la fuente)
+- Falsos positivos (según la fuente)
+- Falsos positivos (según la fuente)
+- Los equipos en China pueden usar modelos de pesos abiertos como Qwen3 (Alibaba) y DeepSeek desplegados en local para revisar código; ambos admiten comentarios y documentación en chino, algo importante en bases de código multilingües. Los equipos en Japón que siguen las directrices de gobernanza de d
+- Ninguna herramienta es la más precisa en todas las pruebas. En un benchmark de julio de 2025 ejecutado por Greptile sobre 50 bugs de cinco repositorios de código abierto, Greptile detectó el 82 %, Cursor Bugbot el 58 %, GitHub Copilot el 52 % y CodeRabbit el 44 % (configuración por defecto, planes a
+- Elige Greptile si lo que más pesa es la detección de errores sembrados: en su propia prueba de julio de 2025 alcanzó el 82% frente al 44% de CodeRabbit, y Pro cobra créditos prepagados de $1 sin cuota por puesto. Elige CodeRabbit si quieres revisiones gratis en repositorios públicos, precios fijos p
+- En parte. CodeRabbit revisa gratis los repositorios públicos, y su plan Free da a los privados resúmenes de PR y revisiones en el IDE y la CLI; las revisiones completas de PR privados cuestan $1 (Essentials) o $3 (Advanced), con 14 días de prueba. Greptile Starter es gratis para un desarrollador act
+- Sí. Según sus propios materiales, Greptile funciona con GitHub, GitLab, Bitbucket y Cursor Origin, y su página de precios incluye Bitbucket Data Center en las implantaciones Enterprise autoalojadas. CodeRabbit, Qodo y Cursor Bugbot también indican compatibilidad con Bitbucket.
+- Las alternativas más cercanas son CodeRabbit, Qodo, Cursor Bugbot, la revisión de código de GitHub Copilot y Graphite Agent (Cursor anunció la compra de Graphite el 19 de diciembre de 2025). En la prueba de Greptile de julio de 2025, Bugbot detectó el 58%, Copilot el 52% y CodeRabbit el 44%; Qodo no
+- Snyk Code es un analizador de seguridad con ayuda de IA que revisa el código en el IDE, en los pull requests y en CI. La página de planes de Snyk menciona análisis en tiempo real e integraciones con gestores de código, pero no resúmenes de PR ni revisión general de código con IA. El plan Free incluy
+- No hemos encontrado una cifra independiente válida para cualquier equipo. Las páginas de los proveedores citan clientes concretos, por ejemplo un responsable de ingeniería de Rippling que dice que Cursor Bugbot ayuda a recuperar el 40% del tiempo de revisión. En el artículo de Khaleefulla et al. (IJ
+- El SAST por reglas aplica firmas fijas de vulnerabilidades: los resultados son repetibles, pero puede pasar por alto cómo interactúan las rutas del código. Las herramientas con IA añaden razonamiento contextual, aunque su salida puede variar entre ejecuciones. sanj.dev puntuó a Snyk Code, Semgrep En
+- Comparativas de terceros como la de sanj.dev puntuaron las herramientas de seguridad Snyk Code, Semgrep Enterprise y CodeQL con 84–92/100 en código generado por IA (no medido por PromptQuorum), y el análisis estático por reglas sigue siendo útil como barrera rápida antes del merge. Un revisor de IA 
+- Sí. Devstral Small 2 (24B, Mistral AI, descarga de 15 GB en Ollama) y Llama 4 Scout (descarga de 67 GB, contexto de 10M) pueden ejecutarse en tu propio hardware con Ollama. La inferencia ocurre entonces en local, así que el código no se envía a un revisor en la nube; esto puede eliminar el tratamien
+- La revisión de código de GitHub Copilot es una opción sencilla si tu equipo ya paga un plan de Copilot que la incluye; se factura en créditos de IA. CodeRabbit revisa gratis los repositorios públicos, Greptile Starter es gratis para un desarrollador activo, Snyk Code Free incluye 100 análisis al mes
+- CodeRabbit vs Snyk: ¿cuál necesito?
+- Resuelven problemas distintos. CodeRabbit es un revisor de pull requests que comenta lógica, diseño y, en Advanced, hallazgos de seguridad; Snyk Code es un analizador de seguridad que se suma a los análisis de Snyk para dependencias, contenedores e infraestructura como código. Si solo puedes elegir 
+- ¿La revisión de seguridad de Greptile publica hallazgos en los pull requests y cuánto cuesta?
+- Sí. Greptile indica que su revisión de seguridad combina análisis con reglas Opengrep, comprobación de CVE en dependencias y un agente de IA en cada pull request, y que está activada para todos los usuarios. Su página de precios no muestra un precio aparte: las revisiones consumen créditos de $1. Co
+- SonarQube vs Greptile: ¿cuál encaja en repositorios privados?
+- SonarQube aplica reglas fijas de calidad y seguridad y puede bloquear un merge con un quality gate; Greptile escribe comentarios contextuales usando tu repositorio. Con código privado, comprueba dónde se hace el análisis: Greptile solo ofrece autoalojamiento en Enterprise. Muchos equipos usan el mot
+- ¿Merece la pena Greptile y cuánto ruido generan sus comentarios?
+- PromptQuorum no ha probado Greptile. Su tasa publicada del 82% solo cuenta si se encontró el error sembrado e ignora falsos positivos y comentarios de estilo, así que no dice nada sobre el ruido. Usa los 14 días de prueba de Pro con pull requests recientes y registra qué parte de los comentarios se 
+- ¿Cuál es un buen prompt para revisar código con IA?
+- Indica el rol, el alcance, el contexto, el formato de salida y una regla contra el ruido. Por ejemplo: "Eres un ingeniero sénior de TypeScript. Revisa solo errores lógicos, casos límite sin cubrir y vulnerabilidades, no el estilo. Para cada problema indica gravedad, línea, riesgo y corrección. Si un
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — evaluación ejecutada por el proveedor de cinco herramientas sobre 50 bugs sembrados de cinco repositorios de código abierto (julio de 2025); fuente de las tasas de detección del 82 % / 58 % / 52 % / 44 %
+- [Precios de CodeRabbit](https://www.coderabbit.ai/pricing) y [límites de los planes](https://docs.coderabbit.ai/management/plans) — precio por revisión, plan Free, acceso de código abierto
+- [Precios de Greptile](https://www.greptile.com/pricing) — Starter, créditos Pro, niveles de revisión, autoalojamiento Enterprise
+- [Documentación de Cursor Bugbot](https://cursor.com/docs/bugbot) — plataformas Git admitidas y facturación
+- [DigitalApplied. "AI Code Review Automation: Complete Guide"](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — panorama de herramientas y cifras publicadas por proveedores
+- [Revisión de seguridad de Greptile](https://www.greptile.com/security-check) — tipos de análisis en pull requests
+- [Prácticas de seguridad de Greptile](https://www.greptile.com/security) — autoalojamiento, proveedores de LLM, exclusión del entrenamiento de IA
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — benchmark abierto de revisores de código con IA
+- [Cursor Bugbot](https://cursor.com/bugbot) — coste medio por revisión
+- [Grok, "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build) — propietario y nombre del producto
+- [Precios de Graphite](https://graphite.com/pricing) — planes y revisiones de IA
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) y [llama4](https://ollama.com/library/llama4) — tamaños de descarga y ventanas de contexto
+- **في اختبار أجرته Greptile في يوليو 2025 على 50 خطأً مزروعًا، اكتشفت Greptile نسبة 82% وCursor Bugbot نسبة 58% وGitHub Copilot نسبة 52% وCodeRabbit نسبة 44%. وبما أن الاختبار من المزوِّد، قارن أيضًا الأسعار والمنصات والاستضافة الذاتية، وجرّب أداتين على طلبات الدمج الخاصة بك.**
+- فحوص الأمان في طلبات الدمج
+- **أعلى معدل اكتشاف في اختبار أجرته Greptile:** Greptile بنسبة 82٪ (أجراه المزوِّد نفسه، يوليو 2025، 50 خطأً مزروعًا) — Cursor Bugbot بنسبة 58٪، وGitHub Copilot بنسبة 52٪، وCodeRabbit بنسبة 44٪
+- **نماذج التسعير مختلفة:** CodeRabbit بسعر $1 للمراجعة في Essentials ($3 في Advanced)؛ وGreptile Pro بسعر $1 لرصيد المراجعة؛ وCursor Bugbot نحو $1.00–$1.50 للمراجعة؛ وSnyk Code Team ابتداءً من $25 شهرياً
+- **خيارات مجانية:** CodeRabbit للمستودعات العامة مع ملخصات طلبات الدمج للخاصة؛ وGreptile Starter لمطور واحد؛ وSnyk Code Free (100 فحص شهرياً)
+- معدل اكتشاف 52٪ في المعيار نفسه. مراجعة الكود مضمَّنة في Copilot Pro وPro+ وMax وBusiness وEnterprise؛ تُحتسب بأرصدة الذكاء الاصطناعي.
+- معدل اكتشاف 44% في المعيار نفسه. $1 للمراجعة في Essentials و$3 في Advanced. مجاني للمستودعات العامة.
+- لم يشملها المعيار. Pro Team من $30 شهرياً بأرصدة مشتركة؛ وتضيف Enterprise النشر المحلي والمعزول.
+- في معيار أجرته Greptile في يوليو 2025 (50 خطأً مزروعًا) اكتشف المراجعون بالذكاء الاصطناعي ما بين 44 و82٪: Greptile 82٪، وCursor Bugbot 58٪، وGitHub Copilot 52٪، وCodeRabbit 44٪ — اختبار أجراه المزوِّد، لذا هو مؤشر اتجاهي فقط
+- اتجه التسعير نحو الدفع لكل مراجعة: يتقاضى CodeRabbit $1 للمراجعة في Essentials و$3 في Advanced، وGreptile Pro $1 للرصيد، وCursor Bugbot نحو $1.00–$1.50 للمراجعة في المتوسط؛ ويبدأ Snyk Code Team من $25 شهرياً
+- يراجع CodeRabbit المستودعات العامة مجاناً، وGreptile Starter مجاني لمطور واحد؛ أما Qodo فله فترة تجريبية 14 يوماً دون خطة مجانية دائمة
+- في معيار أجرته Greptile في يوليو 2025 على 50 خطأً مزروعًا، اكتشفت Greptile ‏82٪، وCursor Bugbot ‏58٪، وGitHub Copilot ‏52٪، وCodeRabbit ‏44٪ (بالإعدادات الافتراضية والخطط المستضافة). تبيع Greptile إحدى الأدوات المختبَرة وقد تختلف النتائج المستقلة، لذا اقرأ الأرقام بوصفها مؤشرًا اتجاهيًا لا حكمًا نها
+- بات CodeRabbit يحاسب العملاء الجدد لكل مراجعة: تكلفة Essentials $1 للمراجعة (حتى 25 ملفاً)، وAdvanced $3 (حتى 50 ملفاً)، ويستهلك Enterprise ميزانية متعاقداً عليها. تُراجَع المستودعات العامة مجاناً، وتقدم خطة Free للمستودعات الخاصة ملخصات طلبات الدمج ومراجعات داخل بيئة التطوير وسطر الأوامر. تحتفظ اشت
+- خطة Greptile Starter مجانية لمطور نشط واحد (50 رصيداً شهرياً). ولا رسوم مقاعد في Pro: الرصيد بـ$1، وتستهلك مراجعة Base رصيداً واحداً، وPlus ثلاثة، وApex عشرة. تبدأ Qodo Pro Team من $30 شهرياً مقابل 2,000 رصيد مشترك (نحو 19 مراجعة وفق Qodo) دون خطة مجانية دائمة. وتتوفر مراجعة الكود في GitHub Copilot 
+- GitHub، GitLab، Bitbucket، Cursor Origin
+- حسب الاستخدام، نحو $1.00–$1.50 للمراجعة
+- GitHub، GitLab، Azure DevOps، Bitbucket
+- $1 للمراجعة (Essentials)، $3 (Advanced)
+- Pro Team من $30 شهرياً (أرصدة)
+- مجاني؛ Team من $25 شهرياً
+- يحاسب CodeRabbit وGreptile العملاء الجدد حسب الاستخدام: CodeRabbit لكل مراجعة ($1 في Essentials و$3 في Advanced)، وGreptile لكل رصيد ($1، وتستهلك المراجعات الأعمق أكثر). وفي اختبار Greptile نفسها في يوليو 2025، اكتشف Greptile ‏82% من الأخطاء المزروعة وCodeRabbit ‏44%.
+- هذا الفارق ناتج عن اختبار أجراه البائع بالإعدادات الافتراضية ولم يحتسب إلا اكتشاف الخطأ المعروف دون الإيجابيات الكاذبة، لذا لا يتنبأ بالنتائج على كودك. وتعتمد التكلفة على حجم طلب الدمج وعمق المراجعة: يحتسب CodeRabbit مراجعات إضافية للطلبات الكبيرة وإعادة المراجعة، ويتقاضى Greptile أرصدة أكثر في Plus
+- Qodo خيار ثالث: تبدأ Pro Team من $30 شهرياً مقابل 2,000 رصيد مشترك، مع تجربة 14 يوماً ودون خطة مجانية دائمة. وتدعم GitHub وGitLab وBitbucket وAzure DevOps.
+- للحصول على اختبار لم يجرِه أي من البائعَين، تنشر Martian معيار [Code Review Bench](https://withmartian.com/post/code-review-bench-v0) مفتوح المصدر بعرضين: غير متصل ومباشر محدَّث. وقد استشهد كل من CodeRabbit وGreptile به لصالحه في تواريخ مختلفة، فاطّلع على الترتيب الحالي بنفسك.
+- العامة مجانية؛ ملخصات للخاصة
+- Starter: مطور واحد، 50 رصيداً شهرياً
+- $1 للمراجعة؛ $3 في Advanced
+- 14 يوماً من Advanced دون بطاقة
+- GitHub، GitLab، Azure DevOps، Bitbucket
+- GitHub، GitLab، Bitbucket، Cursor Origin
+- **CodeRabbit** — دفع لكل مراجعة ($1 في Essentials و$3 في Advanced)، مجاني للمستودعات العامة، واستضافة ذاتية في Enterprise. سجّل 44% في اختبار Greptile.
+- **Qodo** — تبدأ Pro Team من $30 شهرياً بأرصدة مشتركة، مع تجربة 14 يوماً؛ تدعم GitHub وGitLab وBitbucket وAzure DevOps؛ وتضيف Enterprise النشر المحلي أو المعزول وGerrit ومفاتيح LLM الخاصة بك. لم يشملها اختبار Greptile.
+- **Cursor Bugbot** — حسب الاستخدام، نحو $1.00–$1.50 للمراجعة في المتوسط؛ يدعم GitHub وGitLab وBitbucket وAzure DevOps Services، ومنها GitHub Enterprise Server وGitLab المستضاف ذاتياً وBitbucket Data Center. سجّل 58% في اختبار Greptile. انتقلت ملكية Cursor إلى SpaceX في أغسطس 2026، وأصبح اسم تطبيقها G
+- **مراجعة الكود في GitHub Copilot** — مضمَّنة في Copilot Pro وPro+ وMax وBusiness وEnterprise، وتُحتسب بأرصدة الذكاء الاصطناعي (نحو ⁨$0.25⁩ إلى ⁨$10⁩ للمراجعة حسب مستوى الجهد). اكتشفت 52٪ في اختبار Greptile.
+- **Graphite Agent** — مراجع الذكاء الاصطناعي من Graphite؛ وتذكر خطة Team مراجعات غير محدودة بسعر $40 للمستخدم شهرياً (فوترة سنوية). وأعلنت Cursor استحواذها على Graphite في 19 ديسمبر 2025.
+- خطط Snyk Code ([snyk.io/plans](https://snyk.io/plans)): تشمل Free ‏100 فحص Snyk Code شهرياً؛ وتبدأ Team من $25 شهرياً للفرق حتى 10 مطورين (1,000 فحص شهرياً)، وتصفها أدلة تسعير من أطراف ثالثة بأنها تُحتسب لكل مطور مساهم، فتحقق من الإجمالي قبل الدفع؛ وتعمل Enterprise بالأرصدة. وتغطي الخطتان أيضاً فحص 
+- أمان طلبات الدمج: Greptile وCodeRabbit وQodo وSnyk
+- يضيف كل من Greptile وCodeRabbit مراجعة أمنية لطلبات الدمج لكن بطريقة مختلفة: تفعّلها Greptile افتراضياً، ويدرج CodeRabbit ميزة PR Security Review في Advanced وEnterprise. لم تختبر PromptQuorum أياً من الميزتين الأمنيتين، ولم نجد معياراً مستقلاً يقارن قدرتهما على اكتشاف الثغرات.
+- تحقق من معالجة البيانات قبل ربط كود خاص. تذكر Greptile أنها قد تدرّب النماذج على بيانات عملاء السحابة بعد إزالة التعريف ما لم يعطّل المسؤول ذلك من Data & Privacy؛ راجع [صفحة الأمان](https://www.greptile.com/security). وللمقارنة العادلة، افتح في كل أداة طلبات الدمج القديمة نفسها التي غيّرت المصادقة أ
+- [Greptile](https://www.greptile.com/security-check)
+- قواعد Opengrep وثغرات CVE ووكيل ذكاء اصطناعي
+- لا سعر منفصل؛ تستهلك أرصدة المراجعة
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- الخطورة وقابلية الوصول ومنع الدمج
+- Advanced ‏($3 للمراجعة)؛ Deep Scan إضافي
+- وكلاء للأخطاء الحرجة وقواعد الفريق
+- ضمن المراجعات القائمة على الأرصدة
+- [Snyk Code](https://snyk.io/plans/)
+- الكود والتبعيات والحاويات وIaC
+- طبقة مجانية؛ Team من $25 شهرياً
+- **Greptile** — في Enterprise فقط ("self-host in your own infrastructure")، عبر Docker Compose أو Helm، وتضبط أنت مزود LLM. ومن المنصات المدعومة GitHub Enterprise وGitLab Self-Managed وBitbucket Data Center وGitea وPerforce.
+- **Qodo** — تضيف Enterprise خدمة SaaS أحادية المستأجر، والنشر المحلي أو المعزول، ودعم Gerrit، ومفاتيح LLM الخاصة بك.
+- الإيجابيات الكاذبة (حسب المصدر)
+- الإيجابيات الكاذبة (حسب المصدر)
+- الإيجابيات الكاذبة (حسب المصدر)
+- الإيجابيات الكاذبة (حسب المصدر)
+- يمكن للفرق في الصين استخدام نماذج مفتوحة الأوزان مثل Qwen3 (Alibaba) وDeepSeek منشورة محلياً لمراجعة الكود؛ وكلاهما يدعم التعليقات والتوثيق بالصينية، وهو مهم لقواعد الكود متعددة اللغات. ويمكن للفرق في اليابان الملتزمة بإرشادات METI لحوكمة البيانات تشغيل مسارات مراجعة محلية عبر Ollama باستخدام Llama 
+- لا توجد أداة هي الأدق في كل اختبار. في معيار أجرته Greptile في يوليو 2025 على 50 خطأً من خمسة مستودعات مفتوحة المصدر، اكتشفت Greptile ‏82٪، وCursor Bugbot ‏58٪، وGitHub Copilot ‏52٪، وCodeRabbit ‏44٪ (بالإعدادات الافتراضية والخطط المستضافة). ولأن Greptile تبيع إحدى الأدوات المختبَرة وقد تختلف النتائ
+- اختر Greptile إذا كان معدل اكتشاف الأخطاء المزروعة هو الأهم: سجّل 82% مقابل 44% لـCodeRabbit في اختبار Greptile نفسها في يوليو 2025، وتحاسب Pro بأرصدة مدفوعة مسبقاً بـ$1 دون رسوم مقاعد. واختر CodeRabbit إذا أردت مراجعة مجانية للمستودعات العامة، أو سعراً ثابتاً للمراجعة ($1 في Essentials و$3 في Advan
+- جزئياً. يراجع CodeRabbit المستودعات العامة مجاناً، وتمنح خطة Free المستودعات الخاصة ملخصات طلبات الدمج ومراجعات في بيئة التطوير وسطر الأوامر؛ وتكلف المراجعة الكاملة لطلب خاص $1 (Essentials) أو $3 (Advanced) مع تجربة 14 يوماً. خطة Greptile Starter مجانية لمطور نشط واحد مع 50 رصيداً شهرياً؛ ورصيد Pro 
+- نعم. تفيد مواد Greptile بأنها تعمل مع GitHub وGitLab وBitbucket وCursor Origin، وتذكر صفحة أسعارها Bitbucket Data Center ضمن نشر Enterprise المستضاف ذاتياً. كما يعلن CodeRabbit وQodo وCursor Bugbot دعم Bitbucket.
+- أقرب البدائل: CodeRabbit وQodo وCursor Bugbot ومراجعة الكود في GitHub Copilot وGraphite Agent (أعلنت Cursor استحواذها على Graphite في 19 ديسمبر 2025). في اختبار Greptile في يوليو 2025 اكتشف Bugbot ‏58% وCopilot ‏52% وCodeRabbit ‏44%، ولم يُختبر Qodo. اختر حسب منصة Git ونموذج السعر (لكل مراجعة أو أرص
+- Snyk Code ماسح أمني مدعوم بالذكاء الاصطناعي يفحص الكود في بيئة التطوير وطلبات الدمج وCI. تذكر صفحة خطط Snyk الفحص الفوري والتكامل مع أنظمة إدارة الكود، لا ملخصات طلبات الدمج ولا المراجعة العامة للكود. تشمل Free ‏100 فحص شهرياً، وتبدأ Team من $25 شهرياً حتى 10 مطورين، وتعمل Enterprise بالأرصدة. اقرنه
+- لم نجد رقماً مستقلاً يصلح لكل الفرق. تستشهد صفحات البائعين بعملاء منفردين، مثل مسؤول هندسي في Rippling يقول إن Cursor Bugbot يساعد على استعادة 40% من وقت مراجعة الكود. وفي ورقة Khaleefulla وزملائه (IJERT) يذكر المؤلفون انخفاض متوسط وقت الفرز 65% في نظامهم. قِس وقت المراجعة لديك ونسبة التعليقات التي 
+- يطبّق SAST القائم على القواعد بصمات ثغرات ثابتة: نتائجه قابلة للتكرار، لكنه قد يغفل تفاعل مسارات التنفيذ. تضيف أدوات الذكاء الاصطناعي استدلالاً سياقياً، غير أن مخرجاتها قد تتغير بين تشغيل وآخر. قيّم sanj.dev أدوات Snyk Code وSemgrep Enterprise وCodeQL بين 84 و92 من 100 على كود مولّد بالذكاء الاصطناع
+- قيّمت مقارنات أطراف ثالثة مثل sanj.dev أدوات الأمان Snyk Code وSemgrep Enterprise وCodeQL بين 84 و92 من 100 على كود مولّد بالذكاء الاصطناعي (ليس من قياس PromptQuorum)، ويبقى التحليل الساكن القائم على القواعد بوابة دمج سريعة مفيدة. يضيف مراجع الذكاء الاصطناعي سياقاً لكن مخرجاته قد تختلف. استخدم SAST 
+- نعم. يمكن تشغيل Devstral Small 2 ‏(24B من Mistral AI، تنزيل 15 GB في Ollama) وLlama 4 Scout (تنزيل 67 GB وسياق 10M) على عتادك عبر Ollama. يجري الاستدلال محلياً فلا يُرسل الكود إلى مراجع سحابي، وقد يلغي ذلك خطوة المعالجة لدى طرف ثالث التي كان تقييم الأثر سيشملها، لكن تحقق مع فريق الأمان من سلوك تنزيل
+- مراجعة الكود في GitHub Copilot خيار سهل إذا كان فريقك يدفع أصلاً لخطة Copilot تتضمنها، وتُحتسب بأرصدة الذكاء الاصطناعي. يراجع CodeRabbit المستودعات العامة مجاناً، وGreptile Starter مجاني لمطور نشط واحد، ويشمل Snyk Code Free ‏100 فحص شهرياً، ولدى Qodo تجربة 14 يوماً دون خطة مجانية دائمة. ويمكن لأداة 
+- CodeRabbit أم Snyk: أيهما أحتاج؟
+- يعالجان مشكلتين مختلفتين. CodeRabbit مراجع لطلبات الدمج يعلّق على المنطق والتصميم، وعلى ملاحظات الأمان في Advanced؛ وSnyk Code ماسح أمني يكمله فحص Snyk للتبعيات والحاويات والبنية التحتية ككود. إن اقتصرت على واحد فاختر Snyk لتغطية الثغرات وأدلة الامتثال، وCodeRabbit لملاحظات أسرع على كل طلب دمج. وكثي
+- هل تنشر مراجعة الأمان في Greptile ملاحظاتها على طلبات الدمج، وكم تكلف؟
+- نعم. تقول Greptile إن مراجعتها الأمنية تجمع فحص قواعد Opengrep والتحقق من ثغرات CVE في التبعيات ووكيل ذكاء اصطناعي على كل طلب دمج، وإنها مفعّلة لجميع المستخدمين. لا تذكر صفحة الأسعار سعراً منفصلاً: تستهلك المراجعات أرصدة بـ$1. أما CodeRabbit فيدرج PR Security Review في Advanced بـ$3 للمراجعة.
+- SonarQube أم Greptile: أيهما يناسب المستودعات الخاصة؟
+- يطبق SonarQube قواعد ثابتة للجودة والأمان ويمكنه منع الدمج ببوابة جودة؛ ويكتب Greptile تعليقات مراجعة مستندة إلى مستودعك. مع الكود الخاص تحقق من مكان تنفيذ التحليل: لا تتيح Greptile الاستضافة الذاتية إلا في Enterprise. وكثير من الفرق تستخدم محرك القواعد بوابةً للدمج ومراجع الذكاء الاصطناعي قارئاً ثا
+- هل يستحق Greptile ثمنه، وما مقدار الضجيج في تعليقاته؟
+- لم تختبر PromptQuorum أداة Greptile. معدلها المنشور 82% يحتسب فقط اكتشاف الخطأ المزروع ويتجاهل الإيجابيات الكاذبة وتعليقات الأسلوب، فلا يدل على مقدار الضجيج. استخدم تجربة Pro لمدة 14 يوماً على طلبات دمج حديثة، وتتبّع نسبة التعليقات المعالَجة والأرصدة المستهلكة لكل مراجعة.
+- ما الأمر الجيد لمراجعة الكود بالذكاء الاصطناعي؟
+- حدد الدور والنطاق والسياق وصيغة المخرجات وقاعدة لمنع الضجيج. مثال: "أنت مهندس TypeScript خبير. راجع أخطاء المنطق والحالات الحدية المفقودة والثغرات الأمنية فقط دون الأسلوب. لكل مشكلة اذكر الخطورة والسطر والخطر والإصلاح. إذا لم توجد مشكلات في فئة فاكتب لا يوجد."
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — تقييم أجراه المزوِّد لخمس أدوات على 50 خطأً مزروعًا من خمسة مستودعات مفتوحة المصدر (يوليو 2025)؛ مصدر معدلات الاكتشاف 82٪ / 58٪ / 52٪ / 44٪
+- [أسعار CodeRabbit](https://www.coderabbit.ai/pricing) و[حدود الخطط](https://docs.coderabbit.ai/management/plans) — سعر المراجعة وخطة Free ودعم المصدر المفتوح
+- [أسعار Greptile](https://www.greptile.com/pricing) — Starter وأرصدة Pro ومستويات المراجعة والاستضافة الذاتية
+- [توثيق Cursor Bugbot](https://cursor.com/docs/bugbot) — منصات Git المدعومة والفوترة
+- [DigitalApplied، "AI Code Review Automation: Complete Guide"](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — نظرة على أدوات المراجعة وأرقام البائعين المنشورة
+- [مراجعة الأمان في Greptile](https://www.greptile.com/security-check) — أنواع الفحص على طلبات الدمج
+- [ممارسات الأمان في Greptile](https://www.greptile.com/security) — الاستضافة الذاتية ومزودو LLM ورفض التدريب
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — معيار مفتوح المصدر لمراجعي الكود بالذكاء الاصطناعي
+- [Cursor Bugbot](https://cursor.com/bugbot) — متوسط تكلفة المراجعة
+- [Grok، "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build) — الملكية واسم المنتج
+- [أسعار Graphite](https://graphite.com/pricing) — الخطط ومراجعات الذكاء الاصطناعي
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) و[llama4](https://ollama.com/library/llama4) — أحجام التنزيل ونوافذ السياق
+- **No benchmark de julho de 2025 da Greptile (50 bugs inseridos), a Greptile detectou 82%, o Cursor Bugbot 58%, o GitHub Copilot 52% e o CodeRabbit 44%. Como o teste é do fornecedor, compare também preços, plataformas e auto-hospedagem e teste duas ferramentas.**
+- Verificações de segurança nos pull requests
+- **Maior taxa de detecção no teste executado pela Greptile:** Greptile com 82% (executado pelo fornecedor, julho de 2025, 50 bugs inseridos) — Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44%
+- **Os modelos de preço variam:** CodeRabbit $1 por revisão no Essentials ($3 no Advanced); Greptile Pro $1 por crédito de revisão; Cursor Bugbot cerca de $1.00–$1.50 por revisão; Snyk Code Team a partir de $25 por mês
+- **Opções gratuitas:** CodeRabbit em repositórios públicos, além de resumos de PR nos privados; Greptile Starter para um desenvolvedor; Snyk Code Free (100 testes por mês)
+- 52% de detecção no mesmo benchmark. Revisão de código incluída no Copilot Pro, Pro+, Max, Business e Enterprise; cobrada em créditos de IA.
+- 44% de detecção no mesmo benchmark. $1 por revisão no Essentials, $3 no Advanced. Grátis em repositórios públicos.
+- Fora desse benchmark. Pro Team a partir de $30 por mês em créditos compartilhados; o Enterprise acrescenta implantação local e isolada.
+- Em um benchmark de julho de 2025 executado pela Greptile (50 bugs inseridos), os revisores de IA detectaram 44–82%: Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44% — executado pelo fornecedor, portanto apenas indicativo
+- A cobrança está migrando para o pagamento por revisão: o CodeRabbit cobra $1 por revisão no Essentials e $3 no Advanced, o Greptile Pro $1 por crédito, o Cursor Bugbot em média cerca de $1.00–$1.50 por revisão; o Snyk Code Team começa em $25 por mês
+- O CodeRabbit revisa repositórios públicos de graça e o Greptile Starter é gratuito para um desenvolvedor; o Qodo tem teste de 14 dias, mas não um plano gratuito permanente
+- Em um benchmark de julho de 2025 executado pela Greptile com 50 bugs inseridos, a Greptile detectou 82%, o Cursor Bugbot 58%, o GitHub Copilot 52% e o CodeRabbit 44% (configurações padrão, planos hospedados). A Greptile vende uma das ferramentas testadas e resultados independentes podem diferir, ent
+- O CodeRabbit agora cobra novos clientes por revisão: o Essentials custa $1 por revisão (até 25 arquivos), o Advanced $3 (até 50 arquivos) e o Enterprise consome um orçamento contratado. Repositórios públicos são revisados de graça, e o plano Free oferece aos privados resumos de PR e revisões na IDE 
+- O Greptile Starter é gratuito para um desenvolvedor ativo (50 créditos por mês). O Pro não cobra por usuário: cada crédito custa $1, e uma revisão Base usa 1 crédito, uma Plus 3 e uma Apex 10. O Qodo Pro Team começa em $30 por mês por 2,000 créditos compartilhados (cerca de 19 revisões de PR, segund
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Por uso, cerca de $1.00–$1.50 por revisão
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- $1 por revisão (Essentials), $3 (Advanced)
+- Pro Team a partir de $30/mês (créditos)
+- Grátis; Team a partir de $25/mês
+- CodeRabbit e Greptile cobram novos clientes por uso: o CodeRabbit por revisão ($1 no Essentials, $3 no Advanced) e o Greptile por crédito ($1, revisões mais profundas consomem mais). No benchmark da própria Greptile, de julho de 2025, a Greptile encontrou 82% dos bugs inseridos e o CodeRabbit 44%.
+- Essa diferença vem de um teste do próprio fornecedor com configurações padrão, que só pontuava a detecção do bug conhecido, não os falsos positivos; portanto, não prevê o resultado no seu código. O custo depende do tamanho do PR e da profundidade: o CodeRabbit conta revisões extras em PRs grandes e 
+- O Qodo é uma terceira opção: o Pro Team começa em $30 por mês por 2,000 créditos compartilhados, com teste de 14 dias e sem plano gratuito permanente. Ele atende GitHub, GitLab, Bitbucket e Azure DevOps.
+- Para um teste que nenhum dos dois fornecedores conduziu, a Martian publica o [Code Review Bench](https://withmartian.com/post/code-review-bench-v0), de código aberto, com visões offline e online atualizadas. CodeRabbit e Greptile já o citaram a seu favor em datas diferentes, então consulte você mesm
+- Repos públicos grátis; resumos nos privados
+- $1/revisão; $3 no Advanced
+- $1 por crédito, sem taxa por usuário
+- 14 dias de Advanced, sem cartão
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- **CodeRabbit** — cobrança por revisão ($1 Essentials, $3 Advanced), grátis em repositórios públicos, auto-hospedagem no Enterprise. Encontrou 44% no teste da Greptile.
+- **Qodo** — Pro Team a partir de $30 por mês em créditos compartilhados, teste de 14 dias; GitHub, GitLab, Bitbucket e Azure DevOps; o Enterprise acrescenta implantação local ou isolada, Gerrit e suas próprias chaves de LLM. Fora do teste da Greptile.
+- **Cursor Bugbot** — por uso, em média cerca de $1.00–$1.50 por revisão; GitHub, GitLab, Bitbucket e Azure DevOps Services, incluindo GitHub Enterprise Server, GitLab auto-hospedado e Bitbucket Data Center. Encontrou 58% no teste da Greptile. A Cursor pertence à SpaceX desde agosto de 2026 e seu apli
+- **Revisão de código do GitHub Copilot** — incluída no Copilot Pro, Pro+, Max, Business e Enterprise, cobrada em créditos de IA (cerca de $0.25 a $10 por revisão, conforme o nível de esforço). Detectou 52% no teste da Greptile.
+- **Graphite Agent** — o revisor de IA da Graphite; o plano Team informa revisões de IA ilimitadas por $40 por usuário ao mês (cobrança anual). A Cursor anunciou a compra da Graphite em 19 de dezembro de 2025.
+- Planos do Snyk Code ([snyk.io/plans](https://snyk.io/plans)): o Free cobre 100 testes do Snyk Code por mês; o Team começa em $25 por mês para equipes de até 10 desenvolvedores (1,000 testes por mês), e guias de preço de terceiros o descrevem como cobrança por desenvolvedor ativo, então confira o tot
+- Segurança nos pull requests: Greptile vs CodeRabbit vs Qodo vs Snyk
+- Greptile e CodeRabbit adicionam revisão de segurança aos pull requests, mas de formas diferentes: a Greptile a ativa por padrão, e o CodeRabbit inclui o PR Security Review no Advanced e no Enterprise. A PromptQuorum não testou nenhum dos dois recursos de segurança, e não encontramos um benchmark ind
+- Verifique o tratamento de dados antes de conectar código privado. A Greptile informa que pode treinar modelos com dados anonimizados de clientes na nuvem, a menos que um administrador desative isso em Data & Privacy; veja a [página de segurança](https://www.greptile.com/security). Para uma comparaçã
+- [Greptile](https://www.greptile.com/security-check)
+- Regras Opengrep, CVEs de dependências, IA
+- Sem preço separado; usa créditos de revisão
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Gravidade, alcançabilidade, bloqueio de merge
+- Advanced ($3 por revisão); Deep Scan à parte
+- Agentes para falhas críticas e regras
+- Incluído nas revisões por créditos
+- [Snyk Code](https://snyk.io/plans/)
+- Código, dependências, contêineres, IaC
+- Plano grátis; Team a partir de $25 por mês
+- **Greptile** — apenas Enterprise ("self-host in your own infrastructure"), com Docker Compose ou Helm; você configura o provedor de LLM. Atende, entre outros, GitHub Enterprise, GitLab Self-Managed, Bitbucket Data Center, Gitea e Perforce.
+- **Qodo** — o Enterprise acrescenta SaaS dedicado, implantação local ou isolada, suporte a Gerrit e suas próprias chaves de LLM.
+- Falsos positivos (segundo a fonte)
+- Falsos positivos (segundo a fonte)
+- Falsos positivos (segundo a fonte)
+- Falsos positivos (segundo a fonte)
+- Equipes na China podem usar modelos de pesos abertos como Qwen3 (Alibaba) e DeepSeek implantados localmente para revisão de código; ambos aceitam comentários e documentação em chinês, o que importa em bases de código multilíngues. Equipes no Japão que seguem as diretrizes de governança de dados do M
+- Nenhuma ferramenta é a mais precisa em todos os testes. Em um benchmark de julho de 2025 executado pela Greptile com 50 bugs de cinco repositórios de código aberto, a Greptile detectou 82%, o Cursor Bugbot 58%, o GitHub Copilot 52% e o CodeRabbit 44% (configurações padrão, planos hospedados). Como a
+- Escolha o Greptile se a detecção de bugs inseridos for o mais importante: no teste da própria empresa, de julho de 2025, foram 82% contra 44% do CodeRabbit, e o Pro cobra créditos pré-pagos de $1 sem taxa por usuário. Escolha o CodeRabbit se quiser revisões grátis em repositórios públicos, preço fix
+- Em parte. O CodeRabbit revisa repositórios públicos de graça, e o plano Free oferece aos privados resumos de PR e revisões na IDE e na CLI; revisões completas de PRs privados custam $1 (Essentials) ou $3 (Advanced), com teste de 14 dias. O Greptile Starter é gratuito para um desenvolvedor ativo com 
+- Sim. Segundo os próprios materiais, o Greptile funciona com GitHub, GitLab, Bitbucket e Cursor Origin, e a página de preços lista o Bitbucket Data Center nas implantações Enterprise auto-hospedadas. CodeRabbit, Qodo e Cursor Bugbot também informam suporte ao Bitbucket.
+- As alternativas mais próximas são CodeRabbit, Qodo, Cursor Bugbot, a revisão de código do GitHub Copilot e o Graphite Agent (a Cursor anunciou a compra da Graphite em 19 de dezembro de 2025). No teste da Greptile de julho de 2025, o Bugbot encontrou 58%, o Copilot 52% e o CodeRabbit 44%; o Qodo não 
+- O Snyk Code é um scanner de segurança com apoio de IA que analisa o código na IDE, nos pull requests e no CI. A página de planos da Snyk cita análise em tempo real e integrações com gerenciadores de código, mas não resumos de PR nem revisão geral de código com IA. O plano Free cobre 100 testes do Sn
+- Não encontramos um número independente válido para qualquer equipe. Páginas de fornecedores citam clientes isolados, por exemplo um líder de engenharia da Rippling que diz que o Cursor Bugbot ajuda a recuperar 40% do tempo gasto em revisões. No artigo de Khaleefulla et al. (IJERT), os autores relata
+- O SAST baseado em regras aplica assinaturas fixas de vulnerabilidades: os resultados são repetíveis, mas a interação entre caminhos do código pode passar despercebida. Ferramentas com IA acrescentam raciocínio contextual, embora a saída possa variar entre execuções. O sanj.dev avaliou Snyk Code, Sem
+- Comparações de terceiros como a do sanj.dev avaliaram as ferramentas de segurança Snyk Code, Semgrep Enterprise e CodeQL com 84–92/100 em código gerado por IA (não medido pela PromptQuorum), e a análise estática por regras continua útil como barreira rápida antes do merge. Um revisor de IA traz cont
+- Sim. O Devstral Small 2 (24B, Mistral AI, download de 15 GB no Ollama) e o Llama 4 Scout (download de 67 GB, contexto de 10M) podem rodar no seu próprio hardware com o Ollama. A inferência ocorre localmente, então o código não vai para um revisor na nuvem; isso pode eliminar o tratamento por terceir
+- A revisão de código do GitHub Copilot é uma opção simples se a equipe já paga um plano do Copilot que a inclui; o uso é cobrado em créditos de IA. O CodeRabbit revisa repositórios públicos de graça, o Greptile Starter é gratuito para um desenvolvedor ativo, o Snyk Code Free cobre 100 testes por mês 
+- CodeRabbit vs Snyk: de qual eu preciso?
+- Eles resolvem problemas diferentes. O CodeRabbit é um revisor de pull requests que comenta lógica, design e, no Advanced, achados de segurança; o Snyk Code é um scanner de segurança, somado às análises da Snyk para dependências, contêineres e infraestrutura como código. Se só puder escolher um: Snyk
+- A revisão de segurança da Greptile publica achados nos pull requests e quanto custa?
+- Sim. A Greptile diz que a revisão de segurança combina regras Opengrep, checagem de CVEs nas dependências e um agente de IA em cada pull request, ativada para todos os usuários. A página de preços não traz valor separado: as revisões consomem créditos de $1. Já o CodeRabbit inclui o PR Security Revi
+- SonarQube vs Greptile: qual serve para repositórios privados?
+- O SonarQube aplica regras fixas de qualidade e segurança e pode bloquear um merge com um quality gate; o Greptile escreve comentários contextuais usando o seu repositório. Com código privado, veja onde a análise roda: a Greptile só oferece auto-hospedagem no Enterprise. Muitas equipes usam o motor d
+- O Greptile vale a pena e quanto ruído os comentários geram?
+- A PromptQuorum não testou o Greptile. A taxa publicada de 82% conta apenas se o bug inserido foi encontrado e ignora falsos positivos e comentários de estilo, então não diz nada sobre ruído. Use os 14 dias de teste do Pro em pull requests recentes e acompanhe a parcela de comentários atendidos e os 
+- Qual é um bom prompt para revisão de código com IA?
+- Informe papel, escopo, contexto, formato de saída e uma regra contra ruído. Por exemplo: "Você é um engenheiro TypeScript sênior. Revise apenas erros de lógica, casos extremos ausentes e vulnerabilidades, não o estilo. Para cada problema, informe gravidade, linha, risco e correção. Se uma categoria 
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — avaliação executada pelo fornecedor com cinco ferramentas e 50 bugs inseridos de cinco repositórios de código aberto (julho de 2025); fonte das taxas de detecção de 82% / 58% / 52% / 44%
+- [Preços do CodeRabbit](https://www.coderabbit.ai/pricing) e [limites dos planos](https://docs.coderabbit.ai/management/plans) — preço por revisão, plano Free, acesso de código aberto
+- [Preços da Greptile](https://www.greptile.com/pricing) — Starter, créditos Pro, níveis de revisão, auto-hospedagem Enterprise
+- [Documentação do Cursor Bugbot](https://cursor.com/docs/bugbot) — plataformas Git atendidas e cobrança
+- [DigitalApplied. "AI Code Review Automation: Complete Guide"](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — panorama das ferramentas e números publicados por fornecedores
+- [Revisão de segurança da Greptile](https://www.greptile.com/security-check) — tipos de análise em pull requests
+- [Práticas de segurança da Greptile](https://www.greptile.com/security) — auto-hospedagem, provedores de LLM, recusa do treinamento de IA
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — benchmark aberto de revisores de código com IA
+- [Cursor Bugbot](https://cursor.com/bugbot) — custo médio por revisão
+- [Grok, "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build) — controle e nome do produto
+- [Preços da Graphite](https://graphite.com/pricing) — planos e revisões de IA
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) e [llama4](https://ollama.com/library/llama4) — tamanhos de download e janelas de contexto
+- **Dans un benchmark mené par Greptile en juillet 2025 sur 50 bugs injectés, Greptile en a détecté 82%, Cursor Bugbot 58%, GitHub Copilot 52% et CodeRabbit 44%. Ce test émanant d\'un éditeur, comparez aussi tarifs, plateformes et auto-hébergement, et essayez deux outils sur vos propres pull requests.
+- Contrôles de sécurité sur les pull requests
+- **Meilleur taux de détection dans le test mené par Greptile :** Greptile avec 82% (test réalisé par l\'éditeur, juillet 2025, 50 bugs injectés) — Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44%
+- **Des modèles de prix différents :** CodeRabbit $1 par revue en Essentials ($3 en Advanced) ; Greptile Pro $1 par crédit de revue ; Cursor Bugbot environ $1.00–$1.50 par revue ; Snyk Code Team dès $25 par mois
+- **Options gratuites :** CodeRabbit sur les dépôts publics, plus des résumés de PR sur les dépôts privés ; Greptile Starter pour un développeur ; Snyk Code Free (100 analyses par mois)
+- Taux de détection de 52% dans le même benchmark. Révision de code incluse dans Copilot Pro, Pro+, Max, Business et Enterprise ; facturée en crédits d\'IA.
+- 44 % de détection au même benchmark. $1 par revue en Essentials, $3 en Advanced. Gratuit sur les dépôts publics.
+- Absent de ce benchmark. Pro Team dès $30 par mois en crédits partagés ; Enterprise ajoute le déploiement sur site et isolé.
+- Lors d\'un benchmark de juillet 2025 mené par Greptile (50 bugs injectés), les relecteurs IA ont détecté 44–82% : Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44% — test réalisé par l\'éditeur, donc indicatif seulement
+- La facturation évolue vers le paiement à la revue : CodeRabbit demande $1 par revue en Essentials et $3 en Advanced, Greptile Pro $1 par crédit, Cursor Bugbot environ $1.00–$1.50 par revue en moyenne ; Snyk Code Team démarre à $25 par mois
+- CodeRabbit relit gratuitement les dépôts publics et Greptile Starter est gratuit pour un développeur ; Qodo propose 14 jours d’essai, mais pas d’offre gratuite permanente
+- Lors d\'un benchmark de juillet 2025 mené par Greptile sur 50 bugs injectés, Greptile a détecté 82%, Cursor Bugbot 58%, GitHub Copilot 52% et CodeRabbit 44% (paramètres par défaut, offres hébergées). Greptile vend l\'un des outils testés et des résultats indépendants peuvent différer : lisez ces chi
+- CodeRabbit facture désormais les nouveaux clients à la revue : Essentials coûte $1 par revue (jusqu’à 25 fichiers), Advanced $3 (jusqu’à 50 fichiers), et Enterprise puise dans un budget engagé. Les dépôts publics sont relus gratuitement, et l’offre Free fournit aux dépôts privés des résumés de PR ai
+- Greptile Starter est gratuit pour un développeur actif (50 crédits par mois). Pro n’a pas de frais par siège : un crédit coûte $1, une revue Base en consomme 1, une revue Plus 3 et une revue Apex 10. Qodo Pro Team démarre à $30 par mois pour 2 000 crédits partagés (environ 19 revues de PR selon Qodo
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- À l’usage, env. $1.00–$1.50 par revue
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- $1 par revue (Essentials), $3 (Advanced)
+- Pro Team dès $30/mois (crédits)
+- Gratuit ; Team dès $25/mois
+- CodeRabbit et Greptile facturent les nouveaux clients à l’usage : CodeRabbit à la revue ($1 en Essentials, $3 en Advanced), Greptile au crédit ($1, les revues plus poussées en consomment davantage). Dans le benchmark de Greptile de juillet 2025, Greptile a trouvé 82 % des bugs injectés et CodeRabbit
+- Cet écart vient d’un test mené par l’éditeur avec les réglages par défaut, qui ne notait que la détection du bug connu, pas les faux positifs : il ne prédit donc pas les résultats sur votre code. Le coût dépend de la taille de la PR et de la profondeur de la revue : CodeRabbit compte des revues supp
+- Qodo est une troisième option : Pro Team démarre à $30 par mois pour 2 000 crédits partagés, avec 14 jours d’essai et sans offre gratuite permanente. Il prend en charge GitHub, GitLab, Bitbucket et Azure DevOps.
+- Pour un test qu’aucun de ces deux éditeurs n’a mené, Martian publie le [Code Review Bench](https://withmartian.com/post/code-review-bench-v0) open source, avec des vues hors ligne et en ligne actualisées. CodeRabbit et Greptile l’ont chacun cité à leur avantage à des dates différentes : consultez vo
+- Dépôts publics gratuits ; résumés en privé
+- Starter : 1 développeur, 50 crédits/mois
+- $1/revue ; $3 en Advanced
+- 14 jours d’Advanced, sans carte
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- **CodeRabbit** — facturation à la revue ($1 Essentials, $3 Advanced), gratuit sur les dépôts publics, auto-hébergement en Enterprise. 44 % au test de Greptile.
+- **Qodo** — Pro Team dès $30 par mois en crédits partagés, 14 jours d’essai ; GitHub, GitLab, Bitbucket et Azure DevOps ; Enterprise ajoute le déploiement sur site ou isolé, Gerrit et vos propres clés LLM. Absent du test de Greptile.
+- **Cursor Bugbot** — à l’usage, environ $1.00–$1.50 par revue en moyenne ; GitHub, GitLab, Bitbucket et Azure DevOps Services, y compris GitHub Enterprise Server, GitLab auto-hébergé et Bitbucket Data Center. 58 % au test de Greptile. Cursor appartient à SpaceX depuis août 2026 et son application s’a
+- **GitHub Copilot code review** — inclus dans Copilot Pro, Pro+, Max, Business et Enterprise, facturé en crédits d\'IA (environ $0.25 à $10 par révision selon le niveau d\'effort). A détecté 52% lors du test de Greptile.
+- **Graphite Agent** — le relecteur IA de Graphite ; son offre Team annonce des revues IA illimitées à $40 par utilisateur et par mois (facturation annuelle). Cursor a annoncé le rachat de Graphite le 19 décembre 2025.
+- Offres Snyk Code ([snyk.io/plans](https://snyk.io/plans)) : Free couvre 100 analyses Snyk Code par mois ; Team démarre à $25 par mois pour les équipes jusqu’à 10 développeurs (1 000 analyses par mois), et des guides tarifaires tiers décrivent une facturation par développeur contributeur : vérifiez l
+- Sécurité des pull requests : Greptile vs CodeRabbit vs Qodo vs Snyk
+- Greptile et CodeRabbit ajoutent tous deux une revue de sécurité aux pull requests, mais la proposent différemment : Greptile l’active par défaut, CodeRabbit inclut PR Security Review dans Advanced et Enterprise. PromptQuorum n’a testé aucune de ces deux fonctions, et nous n’avons trouvé aucun benchm
+- Vérifiez le traitement des données avant de connecter du code privé. Greptile indique pouvoir entraîner des modèles sur des données clients anonymisées du cloud, sauf si un administrateur le désactive dans Data & Privacy ; voir sa [page sécurité](https://www.greptile.com/security). Pour comparer équ
+- [Greptile](https://www.greptile.com/security-check)
+- Règles Opengrep, CVE des dépendances, agent IA
+- Pas de prix séparé ; crédits de revue
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Gravité, accessibilité, blocage du merge
+- Advanced ($3 par revue) ; Deep Scan en sus
+- Agents pour erreurs critiques et règles
+- Inclus dans les revues à crédits
+- [Snyk Code](https://snyk.io/plans/)
+- Code, dépendances, conteneurs, IaC
+- Offre gratuite ; Team dès $25 par mois
+- **Greptile** — Enterprise uniquement (« self-host in your own infrastructure »), via Docker Compose ou Helm ; vous configurez le fournisseur de LLM. Hôtes pris en charge notamment : GitHub Enterprise, GitLab Self-Managed, Bitbucket Data Center, Gitea et Perforce.
+- **Qodo** — Enterprise ajoute le SaaS à locataire unique, le déploiement sur site ou isolé, la prise en charge de Gerrit et vos propres clés LLM.
+- Faux positifs (selon la source)
+- Faux positifs (selon la source)
+- Faux positifs (selon la source)
+- Faux positifs (selon la source)
+- Les équipes en Chine peuvent utiliser des modèles à poids ouverts comme Qwen3 (Alibaba) et DeepSeek, déployés en local pour la revue de code ; tous deux gèrent les commentaires et la documentation en chinois, ce qui compte pour les bases de code multilingues. Les équipes au Japon soumises aux lignes
+- Aucun outil n\'est le plus précis dans tous les tests. Lors d\'un benchmark de juillet 2025 mené par Greptile sur 50 bugs issus de cinq dépôts open source, Greptile a détecté 82%, Cursor Bugbot 58%, GitHub Copilot 52% et CodeRabbit 44% (paramètres par défaut, offres hébergées). Comme Greptile vend l
+- Choisissez Greptile si la détection des bugs injectés prime : son propre test de juillet 2025 lui attribue 82 % contre 44 % pour CodeRabbit, et Pro facture des crédits prépayés à $1 sans frais par siège. Choisissez CodeRabbit si vous voulez des revues gratuites sur les dépôts publics, un prix fixe p
+- En partie. CodeRabbit relit gratuitement les dépôts publics, et son offre Free donne aux dépôts privés des résumés de PR et des revues dans l’IDE et la CLI ; les revues complètes de PR privées coûtent $1 (Essentials) ou $3 (Advanced), avec 14 jours d’essai. Greptile Starter est gratuit pour un dével
+- Oui. D’après ses propres supports, Greptile fonctionne avec GitHub, GitLab, Bitbucket et Cursor Origin, et sa page de prix cite Bitbucket Data Center pour les déploiements Enterprise auto-hébergés. CodeRabbit, Qodo et Cursor Bugbot annoncent aussi la prise en charge de Bitbucket.
+- Les alternatives les plus proches sont CodeRabbit, Qodo, Cursor Bugbot, la revue de code de GitHub Copilot et Graphite Agent (Cursor a annoncé le rachat de Graphite le 19 décembre 2025). Dans le test de Greptile de juillet 2025, Bugbot a trouvé 58 %, Copilot 52 % et CodeRabbit 44 % ; Qodo n’a pas ét
+- Snyk Code est un scanner de sécurité assisté par IA qui analyse le code dans l’IDE, les pull requests et la CI. La page des offres Snyk cite l’analyse en temps réel et les intégrations avec les gestionnaires de code, mais ni résumés de PR ni revue de code générale par IA. L’offre Free couvre 100 ana
+- Nous n’avons trouvé aucun chiffre indépendant valable pour toutes les équipes. Les pages des éditeurs citent des clients isolés, par exemple un responsable ingénierie de Rippling selon qui Cursor Bugbot aide à récupérer 40 % du temps passé en revue de code. Dans l’article de Khaleefulla et al. (IJER
+- Le SAST à règles applique des signatures de vulnérabilités fixes : les résultats sont reproductibles, mais les interactions entre chemins d’exécution peuvent lui échapper. Les outils à base d’IA ajoutent un raisonnement contextuel, au prix d’une sortie qui peut varier d’une exécution à l’autre. sanj
+- Des comparatifs tiers comme celui de sanj.dev ont noté les outils de sécurité Snyk Code, Semgrep Enterprise et CodeQL 84–92/100 sur du code généré par IA (non mesuré par PromptQuorum), et l’analyse statique à règles reste utile comme barrière rapide avant le merge. Un relecteur IA apporte du context
+- Oui. Devstral Small 2 (24B, Mistral AI, 15 Go à télécharger dans Ollama) et Llama 4 Scout (67 Go, contexte de 10M) peuvent tourner sur votre propre matériel avec Ollama. L’inférence a alors lieu en local, le code n’est donc pas envoyé à un relecteur cloud ; cela peut supprimer le traitement par un t
+- La revue de code de GitHub Copilot est une option simple si votre équipe paie déjà une offre Copilot qui l’inclut ; elle est facturée en crédits d’IA. CodeRabbit relit gratuitement les dépôts publics, Greptile Starter est gratuit pour un développeur actif, Snyk Code Free couvre 100 analyses par mois
+- CodeRabbit vs Snyk : duquel ai-je besoin ?
+- Ils répondent à des besoins différents. CodeRabbit relit les pull requests et commente la logique, la conception et, en Advanced, des constats de sécurité ; Snyk Code est un scanner de sécurité, complété par les analyses Snyk des dépendances, des conteneurs et de l’infrastructure as code. S’il faut 
+- La revue de sécurité de Greptile publie-t-elle ses constats dans les pull requests, et combien coûte-t-elle ?
+- Oui. Greptile indique que sa revue de sécurité combine des règles Opengrep, la vérification des CVE des dépendances et un agent IA sur chaque pull request, et qu’elle est activée pour tous les utilisateurs. Sa page de prix n’affiche pas de tarif séparé : les revues consomment des crédits à $1. CodeR
+- SonarQube vs Greptile : lequel convient à des dépôts privés ?
+- SonarQube applique des règles fixes de qualité et de sécurité et peut bloquer un merge avec un quality gate ; Greptile rédige des commentaires contextuels à partir de votre dépôt. Pour du code privé, vérifiez où l’analyse s’exécute : Greptile ne propose l’auto-hébergement qu’en Enterprise. Beaucoup 
+- Greptile vaut-il le coup, et ses commentaires sont-ils bruyants ?
+- PromptQuorum n’a pas testé Greptile. Son taux publié de 82 % compte uniquement la détection du bug injecté et ignore les faux positifs et les remarques de style : il ne dit rien du bruit. Profitez des 14 jours d’essai Pro sur des pull requests récentes et suivez la part des commentaires traités et l
+- Quel est un bon prompt pour la revue de code par IA ?
+- Précisez le rôle, le périmètre, le contexte, le format de sortie et une règle anti-bruit. Par exemple : « Vous êtes ingénieur TypeScript senior. Cherchez uniquement les erreurs de logique, les cas limites oubliés et les failles de sécurité, pas le style. Pour chaque problème, donnez la gravité, la l
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — évaluation réalisée par l\'éditeur de cinq outils sur 50 bugs injectés issus de cinq dépôts open source (juillet 2025) ; source des taux de détection de 82% / 58% / 52% / 44%
+- [Tarifs CodeRabbit](https://www.coderabbit.ai/pricing) et [limites des offres](https://docs.coderabbit.ai/management/plans) — prix par revue, offre Free, accès open source
+- [Tarifs Greptile](https://www.greptile.com/pricing) — Starter, crédits Pro, niveaux de revue, auto-hébergement Enterprise
+- [Documentation Cursor Bugbot](https://cursor.com/docs/bugbot) — plateformes Git prises en charge et facturation
+- [DigitalApplied. « AI Code Review Automation: Complete Guide »](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — panorama des outils et chiffres publiés par les éditeurs
+- [Revue de sécurité Greptile](https://www.greptile.com/security-check) — types d’analyses sur les pull requests
+- [Pratiques de sécurité de Greptile](https://www.greptile.com/security) — auto-hébergement, fournisseurs de LLM, refus de l’entraînement IA
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — benchmark open source des relecteurs de code IA
+- [Cursor Bugbot](https://cursor.com/bugbot) — coût moyen par revue
+- [Grok, « Cursor is now Grok Build »](https://grok.com/news/cursor-is-now-grok-build) — propriétaire et nom du produit
+- [Tarifs Graphite](https://graphite.com/pricing) — offres et revues IA
+- [Ollama : devstral-small-2](https://ollama.com/library/devstral-small-2) et [llama4](https://ollama.com/library/llama4) — tailles de téléchargement et fenêtres de contexte
+- **Greptileが5つのオープンソースリポジトリの50件の埋め込みバグで2025年7月に実施したベンチマークでは、検出率はGreptile 82%、Cursor Bugbot 58%、GitHub Copilot 52%、CodeRabbit 44%でした。ベンダー実施のテストなので、価格・対応プラットフォーム・セルフホストも比較し、自社のプルリクエストで2つのツールを試してください。**
+- **Greptile 実施のテストで最高の検出率：** Greptile が82%（ベンダー実施、2025年7月、埋め込みバグ50件）——Cursor Bugbot は58%、GitHub Copilot は52%、CodeRabbit は44%
+- **料金体系は異なります:** CodeRabbitはEssentialsで1レビュー$1（Advancedは$3）、Greptile Proはレビュークレジット1つ$1、Cursor Bugbotは1レビュー約$1.00〜$1.50、Snyk Code Teamは月$25から
+- **無料で使える範囲:** CodeRabbitは公開リポジトリのレビューと非公開リポジトリのPR要約、Greptile Starterは開発者1名、Snyk Code Freeは月100テスト
+- 同じベンチマークで検出率52%。コードレビューは Copilot Pro、Pro+、Max、Business、Enterprise に含まれ、AI クレジットで課金。
+- 同じベンチマークで検出率44%。Essentialsは1レビュー$1、Advancedは$3。公開リポジトリは無料。
+- このベンチマークの対象外。Pro Teamは共有クレジットで月$30から。Enterpriseはオンプレミスとエアギャップに対応。
+- Greptile が2025年7月に実施したベンチマーク（埋め込みバグ50件）で、AI レビュアーは44～82%を検出しました：Greptile 82%、Cursor Bugbot 58%、GitHub Copilot 52%、CodeRabbit 44%——ベンダー実施のため、参考値にとどまります
+- 課金はレビューごとの従量制に移っています。CodeRabbitはEssentialsで1レビュー$1、Advancedで$3、Greptile Proは1クレジット$1、Cursor Bugbotは平均で1レビュー約$1.00〜$1.50、Snyk Code Teamは月$25からです
+- CodeRabbitは公開リポジトリを無料でレビューし、Greptile Starterは開発者1名まで無料です。Qodoは14日間の試用のみで、恒久的な無料プランはありません
+- Greptile が2025年7月に埋め込みバグ50件で実施したベンチマークでは、Greptile が82%、Cursor Bugbot が58%、GitHub Copilot が52%、CodeRabbit が44%を検出しました（デフォルト設定、ホスト型プラン）。Greptile はテスト対象のツールの1つを販売しており、独立した結果は異なる可能性があるため、数値は評決ではなく参考値として読んでください。
+- CodeRabbitは新規顧客にレビューごとの課金を適用しています。Essentialsは1レビュー$1（25ファイルまで）、Advancedは$3（50ファイルまで）、Enterpriseは契約した予算から消費します。公開リポジトリは無料でレビューされ、Freeプランでは非公開リポジトリにもPR要約とIDE・CLIでのレビューが提供されます。既存のシート契約は従来の価格のままです（Essentialsは年払いで開発者1人あたり月$24）。
+- Greptile Starterはアクティブな開発者1名まで無料です（月50クレジット）。Proにシート料金はなく、1クレジット$1で、Baseレビューは1、Plusは3、Apexは10クレジットを消費します。Qodo Pro Teamは共有2,000クレジット（Qodoによると約19件のPRレビュー）で月$30からで、恒久的な無料プランはありません。GitHub Copilotのコードレビューは、Copilot Pro、Pro+、Max、Business、Enterpriseで利用でき（Copilot Freeは対象外）、AIクレジットを消費します。GitHubの公表する平均は1レビューあた
+- GitHub、GitLab、Bitbucket、Cursor Origin
+- GitHub、GitLab、Azure DevOps、Bitbucket
+- 1レビュー$1（Essentials）、$3（Advanced）
+- CodeRabbitもGreptileも新規顧客には使った分を課金します。CodeRabbitはレビュー単位（Essentials $1、Advanced $3）、Greptileはクレジット単位（1クレジット$1で、深いレビューほど多く消費）です。Greptile自身が2025年7月に実施したベンチマークでは、仕込んだバグの検出率はGreptileが82%、CodeRabbitが44%でした。
+- この差はベンダーがデフォルト設定で行ったテストの結果で、既知のバグを見つけたかだけを評価し、誤検知は数えていません。そのため、あなたのコードでの結果を予測するものではありません。費用はPRの大きさとレビューの深さで変わります。CodeRabbitは大きなPRや再レビューで追加レビューを数え、GreptileはPlusとApexで多くのクレジットを消費します。
+- 第三の選択肢がQodoです。Pro Teamは共有2,000クレジットで月$30から、14日間の試用があり、恒久的な無料プランはありません。GitHub、GitLab、Bitbucket、Azure DevOpsに対応します。
+- この2社以外が実施するテストとして、Martianがオープンソースの[Code Review Bench](https://withmartian.com/post/code-review-bench-v0)を公開しており、オフラインと随時更新のオンラインの両方の結果があります。CodeRabbitとGreptileはそれぞれ別の時点で自社に有利な結果を引用しているため、最新の順位表をご自身で確認してください。
+- GitHub、GitLab、Azure DevOps、Bitbucket
+- GitHub、GitLab、Bitbucket、Cursor Origin
+- **CodeRabbit** — レビュー単位の課金（Essentials $1、Advanced $3）、公開リポジトリは無料、セルフホストはEnterprise。Greptileのテストでは44%。
+- **Qodo** — Pro Teamは共有クレジットで月$30から、14日間の試用。GitHub、GitLab、Bitbucket、Azure DevOpsに対応し、Enterpriseではオンプレミスやエアギャップ環境、Gerrit、独自LLMキーが追加されます。Greptileのテスト対象外です。
+- **Cursor Bugbot** — 従量制で1レビュー平均約$1.00〜$1.50。GitHub、GitLab、Bitbucket、Azure DevOps Servicesに対応し、GitHub Enterprise Server、セルフホスト版GitLab、Bitbucket Data Centerも含みます。Greptileのテストでは58%。Cursorは2026年8月からSpaceX傘下で、アプリはGrok Buildという名称になりました。
+- **GitHub Copilot のコードレビュー** —— Copilot Pro、Pro+、Max、Business、Enterprise に含まれ、AI クレジットで課金（努力レベルにより1レビューあたり約$0.25～$10）。Greptile のテストでは52%を検出。
+- **Graphite Agent** — GraphiteのAIレビュアー。TeamプランはAIレビュー無制限で、年払いの場合1ユーザー月$40と記載されています。Cursorは2025年12月19日にGraphiteの買収を発表しました。
+- Snyk Codeのプラン（[snyk.io/plans](https://snyk.io/plans)）: Freeは月100回のSnyk Codeテスト、Teamは開発者10名までで月$25から（月1,000テスト）です。第三者の料金解説ではアクティブな開発者ごとの課金と説明されているため、支払い前に合計額を確認してください。Enterpriseはクレジット制です。どちらのプランもオープンソース依存関係、コンテナ、IaCのスキャンを含みます。プランのページには、PRのAI要約やAIコードレビューの記載はありません。
+- PRのセキュリティチェック：Greptile・CodeRabbit・Qodo・Snykの比較
+- GreptileもCodeRabbitもプルリクエストにセキュリティレビューを追加しますが、提供方法が異なります。Greptileは標準で有効、CodeRabbitはPR Security ReviewをAdvancedとEnterpriseに含めています。PromptQuorumはどちらのセキュリティ機能もテストしていません。脆弱性の検出力を比較した独立ベンチマークも見つかりませんでした。
+- 非公開コードを接続する前にデータの扱いを確認してください。Greptileは、管理者がData & Privacyでオフにしない限り、匿名化したクラウド顧客データをモデル学習に使う場合があるとしています。詳しくは[セキュリティのページ](https://www.greptile.com/security)を参照してください。公平に比べるには、認証・課金・パーサーを変更した過去の同じPRを各ツールで開き、開発者が対応する指摘の数を数えます。
+- [Greptile](https://www.greptile.com/security-check)
+- Opengrepルール、依存関係のCVE、AIエージェント
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Advanced（1レビュー$3）、Deep Scanは別料金
+- [Snyk Code](https://snyk.io/plans/)
+- **Greptile** — Enterpriseのみ（「self-host in your own infrastructure」）。Docker ComposeまたはHelmで導入し、LLMプロバイダーは自社で設定します。GitHub Enterprise、GitLab Self-Managed、Bitbucket Data Center、Gitea、Perforceなどに対応します。
+- **Qodo** — Enterpriseではシングルテナント SaaS、オンプレミスやエアギャップ環境、Gerrit対応、独自LLMキーが追加されます。
+- 中国のチームは、Qwen3（Alibaba）やDeepSeekなどのオープンウェイトモデルをローカルに配置してコードレビューに使えます。どちらも中国語のコメントやドキュメントに対応し、多言語のコードベースで役立ちます。日本でMETIのデータガバナンス指針に沿うチームは、Llama 4 ScoutやLlama 3.3を使ったレビューをOllamaでローカル実行できます。Llama 4 ScoutはOllamaでは67 GBのダウンロードで、相応のメモリが必要ですが、コードが外部APIに渡りません。
+- すべてのテストで最も正確なツールはありません。Greptile が2025年7月に5つのオープンソースリポジトリの50件のバグで実施したベンチマークでは、Greptile が82%、Cursor Bugbot が58%、GitHub Copilot が52%、CodeRabbit が44%を検出しました（デフォルト設定、ホスト型プラン）。Greptile はテスト対象のツールの1つを販売しており、独立した結果は異なる可能性があるため、数値は出発点として使い、自社のプルリクエストで2週間のトライアルを行ってください。セキュリティスキャンについては、Snyk Code は別カテゴリで、プルリクエス
+- 仕込みバグの検出率を最優先するならGreptileです。同社の2025年7月のテストでは82%、CodeRabbitは44%でした。Proはシート料金なしで、1クレジット$1の前払い制です。公開リポジトリの無料レビュー、固定のレビュー単価（Essentials $1、Advanced $3）、AdvancedのPR Security Reviewを重視するならCodeRabbitです。どちらも14日間の試用があり、セルフホストはEnterpriseに限られます。CodeRabbitが見合うかはPRの件数と大きさ次第なので、過去の履歴から請求額を見積もってください。
+- 一部は無料です。CodeRabbitは公開リポジトリを無料でレビューし、Freeプランでは非公開リポジトリにPR要約とIDE・CLIのレビューを提供します。非公開PRの本格的なレビューは1件$1（Essentials）または$3（Advanced）で、14日間の試用があります。Greptile Starterはアクティブな開発者1名まで月50クレジット付きで無料です。Proのクレジットは1つ$1で、条件を満たす非商用のオープンソースプロジェクトは無料利用を申請できます。
+- 対応しています。Greptileの公式資料によると、GitHub、GitLab、Bitbucket、Cursor Originで動作し、料金ページではセルフホストのEnterprise導入先にBitbucket Data Centerが挙げられています。CodeRabbit、Qodo、Cursor BugbotもBitbucket対応を明記しています。
+- 近い代替はCodeRabbit、Qodo、Cursor Bugbot、GitHub Copilotのコードレビュー、Graphite Agentです（Cursorは2025年12月19日にGraphiteの買収を発表しました）。Greptileの2025年7月のテストでは、Bugbotが58%、Copilotが52%、CodeRabbitが44%で、Qodoは対象外でした。Gitプラットフォーム、料金体系（レビュー単位、クレジット、従量）、導入形態（セルフホストはCodeRabbit、Greptile、QodoともにEnterprise機能）で選びます。
+- Snyk CodeはAI支援付きのセキュリティスキャナーで、IDE、プルリクエスト、CIでコードを検査します。Snykのプランページにはリアルタイムスキャンやソース管理との連携はありますが、PRのAI要約や一般的なコードレビューの記載はありません。Freeは月100回のSnyk Codeテスト、Teamは開発者10名までで月$25から、Enterpriseはクレジット制です。CodeRabbitやGreptileなどのPRレビュアーと組み合わせてください。SonarQubeも主にルールベースの静的解析で、LLMレビュアーではありません。
+- どのチームにも当てはまる独立した数値は見つかりませんでした。ベンダーのページは個別の顧客の声を載せていて、たとえばRipplingの技術責任者はCursor Bugbotがコードレビュー時間の40%を取り戻すのに役立つと述べています。Khaleefullaらの論文（IJERT）では、AIトリアージシステムで平均トリアージ時間が65%短くなったと著者が報告しています。試用の前後で、自分たちのレビュー時間とAIコメントへの対応率を測ってください。
+- ルールベースのSASTは固定の脆弱性シグネチャを適用するため結果は再現できますが、コードパス同士の相互作用を見落とすことがあります。AIツールは文脈を踏まえた推論を加える一方、実行ごとに出力が変わることがあります。sanj.devはAI生成コードに対してSnyk Code、Semgrep Enterprise、CodeQLを84〜92/100と評価しました（PromptQuorumの測定ではありません）。両者は補完関係にあります。
+- sanj.devなどの第三者比較では、セキュリティツールのSnyk Code、Semgrep Enterprise、CodeQLがAI生成コードで84〜92/100と評価されました（PromptQuorumの測定ではありません）。ルールベースの静的解析は、素早いマージ前の関門として今も有用です。AIレビュアーは文脈を加えますが、出力は実行ごとに変わり得ます。速度には軽量なSASTとLintを使い、認証・決済・インフラなど高リスクの変更にはAIレビューを追加してください。
+- できます。Devstral Small 2（24B、Mistral AI、Ollamaでは15 GBのダウンロード）とLlama 4 Scout（67 GB、コンテキスト10M）は、Ollamaを使って自社ハードウェアで動かせます。推論がローカルで行われるためコードはクラウドのレビュアーに送られず、DPIAで扱う第三者処理の工程を省ける場合があります。ただし、モデルのダウンロードと更新の挙動はセキュリティ担当と確認してください。小型のローカルモデルは大型クラウドモデルが見つける問題を見落とすことがあるため、過去のPRで検証してください。
+- チームがすでにコードレビューを含むCopilotプランを契約しているなら、GitHub Copilotのコードレビューは導入しやすい選択肢で、AIクレジットで課金されます。CodeRabbitは公開リポジトリを無料でレビューし、Greptile Starterは開発者1名まで無料、Snyk Code Freeは月100テスト、Qodoは14日間の試用のみです。Promptfoo（無料のオープンソース）はCI/CDのレビュー検証を自動化できます。レビュー単位の課金では、予算を決める前にPR件数を確認してください。
+- CodeRabbit vs Snyk：どちらが必要ですか？
+- 役割が異なります。CodeRabbitはPRレビュアーで、ロジックや設計、Advancedではセキュリティの指摘も行います。Snyk Codeはセキュリティスキャナーで、依存関係、コンテナ、IaCのスキャンとあわせて使えます。1つだけ選ぶなら、脆弱性対策とコンプライアンスの証跡にはSnyk、PRごとの素早いフィードバックにはCodeRabbitです。両方を併用するチームも多くあります。
+- Greptileのセキュリティレビューは指摘をPRに投稿しますか？費用は？
+- 投稿します。Greptileによると、セキュリティレビューはOpengrepのルールスキャン、依存関係のCVE確認、AIエージェントを組み合わせて各PRで動作し、全ユーザーで有効です。料金ページに別料金の記載はなく、レビューは1つ$1のクレジットを消費します。CodeRabbitはPR Security ReviewをAdvanced（1レビュー$3）に含めています。
+- SonarQube vs Greptile：非公開リポジトリに向くのは？
+- SonarQubeは固定の品質・セキュリティルールを適用し、Quality Gateでマージを止められます。Greptileはリポジトリを文脈にしたレビューコメントを書きます。非公開コードでは解析がどこで実行されるかを確認してください。GreptileのセルフホストはEnterpriseのみです。ルールエンジンをマージの関門に、AIレビュアーを第二の読み手にするチームが多くあります。
+- Greptileは使う価値がありますか？コメントのノイズは？
+- PromptQuorumはGreptileをテストしていません。公表されている82%の検出率は仕込んだバグを見つけたかだけを数え、誤検知やスタイル指摘を無視しているため、ノイズについては何も示しません。Proの14日間の試用で直近のPRを使い、対応されたコメントの割合と1レビューの消費クレジットを記録してください。
+- 役割、範囲、文脈、出力形式、ノイズ抑制のルールを指定します。例：「あなたはシニアTypeScriptエンジニアです。スタイルではなく、ロジックの不具合、考慮漏れの境界条件、脆弱性だけを確認してください。問題ごとに重大度、該当行、リスク、修正案を示してください。該当がない分類は『該当なし』と書いてください。」
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) —— 5つのオープンソースリポジトリの埋め込みバグ50件で5つのツールを評価した、ベンダー実施の評価（2025年7月）；検出率82% / 58% / 52% / 44%の出典
+- [CodeRabbitの料金](https://www.coderabbit.ai/pricing)と[プランの上限](https://docs.coderabbit.ai/management/plans) — レビュー単価、Freeプラン、オープンソース向け提供
+- [Greptileの料金](https://www.greptile.com/pricing) — Starter、Proクレジット、レビュー階層、Enterpriseのセルフホスト
+- [Cursor Bugbotのドキュメント](https://cursor.com/docs/bugbot) — 対応Gitプラットフォームと課金
+- [DigitalApplied「AI Code Review Automation: Complete Guide」](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — レビューツールの概要とベンダー公表値
+- [Greptileセキュリティレビュー](https://www.greptile.com/security-check) — PRで実行されるスキャンの種類
+- [Greptileのセキュリティ方針](https://www.greptile.com/security) — セルフホスト、LLMプロバイダー、AI学習のオプトアウト
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — AIコードレビュアーのオープンソースベンチマーク
+- [Cursor Bugbot](https://cursor.com/bugbot) — 1レビューの平均費用
+- [Grok「Cursor is now Grok Build」](https://grok.com/news/cursor-is-now-grok-build) — 所有者と製品名
+- [Graphiteの料金](https://graphite.com/pricing) — プランとAIレビュー
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2)と[llama4](https://ollama.com/library/llama4) — ダウンロードサイズとコンテキスト長
+- **在 Greptile 于 2025 年 7 月针对 50 个植入缺陷运行的基准测试中，Greptile 检出 82%，Cursor Bugbot 58%，GitHub Copilot 52%，CodeRabbit 44%。由于该测试由厂商自行运行，请同时比较价格、平台与自托管，并在自己的 Pull Request 上试用两款工具。**
+- **在 Greptile 运行的测试中检出率最高：** Greptile 为 82%（厂商自测，2025 年 7 月，50 个植入缺陷）——Cursor Bugbot 58%，GitHub Copilot 52%，CodeRabbit 44%
+- **计费方式不同：** CodeRabbit 在 Essentials 上每次审查 $1（Advanced 为 $3）；Greptile Pro 每个审查积分 $1；Cursor Bugbot 每次审查约 $1.00–$1.50；Snyk Code Team 每月 $25 起
+- **免费选项：** CodeRabbit 免费审查公开仓库，私有仓库可用 PR 摘要；Greptile Starter 供 1 名开发者使用；Snyk Code Free 每月 100 次测试
+- 在同一基准测试中检出率为 52%。代码审查包含在 Copilot Pro、Pro+、Max、Business 和 Enterprise 中；按 AI 额度计费。
+- 同一基准测试中检出率 44%。Essentials 每次 $1，Advanced $3。公开仓库免费。
+- 未纳入该基准测试。Pro Team 每月 $30 起（共享积分）；Enterprise 支持本地和隔离网络部署。
+- 在 Greptile 于 2025 年 7 月运行的基准测试中（50 个植入缺陷），AI 审查工具检出了 44–82%：Greptile 82%，Cursor Bugbot 58%，GitHub Copilot 52%，CodeRabbit 44%——属厂商自测，仅供方向性参考
+- 计费正转向按次收费：CodeRabbit 在 Essentials 上每次审查 $1、Advanced 上 $3，Greptile Pro 每积分 $1，Cursor Bugbot 平均每次约 $1.00–$1.50；Snyk Code Team 每月 $25 起
+- CodeRabbit 免费审查公开仓库，Greptile Starter 对 1 名开发者免费；Qodo 提供 14 天试用，但没有长期免费套餐
+- 在 Greptile 于 2025 年 7 月运行的基准测试中，针对 50 个植入缺陷，Greptile 检出 82%，Cursor Bugbot 58%，GitHub Copilot 52%，CodeRabbit 44%（默认设置，托管方案）。Greptile 销售被测工具之一，独立测试的结果可能不同，因此请把这些数字当作方向性参考，而不是定论。
+- CodeRabbit 现在对新客户按次计费：Essentials 每次审查 $1（最多 25 个文件），Advanced 每次 $3（最多 50 个文件），Enterprise 从约定预算中扣除。公开仓库免费审查，Free 套餐为私有仓库提供 PR 摘要以及 IDE 和 CLI 审查。原有按席位订阅保持原价（Essentials 按年付费时每位开发者每月 $24）。
+- Greptile Starter 对 1 名活跃开发者免费（每月 50 积分）。Pro 没有席位费：每积分 $1，Base 审查用 1 积分，Plus 用 3，Apex 用 10。Qodo Pro Team 每月 $30 起，含 2,000 个团队共享积分（据 Qodo，约 19 次 PR 审查），没有长期免费套餐。GitHub Copilot 代码审查在 Copilot Pro、Pro+、Max、Business 和 Enterprise 中提供（不含 Copilot Free），消耗 AI 积分——GitHub 公布的平均值约为每次 $0.25（Lite）、$1.50（Balanced）和
+- GitHub、GitLab、Bitbucket、Cursor Origin
+- GitHub、GitLab、Azure DevOps、Bitbucket
+- 每次 $1（Essentials）、$3（Advanced）
+- CodeRabbit 和 Greptile 都对新客户按用量收费：CodeRabbit 按次（Essentials $1，Advanced $3），Greptile 按积分（每积分 $1，深度审查消耗更多）。在 Greptile 自己于 2025 年 7 月进行的基准测试中，Greptile 发现了 82% 的预埋缺陷，CodeRabbit 为 44%。
+- 这一差距来自厂商以默认设置自行开展的测试，只统计是否发现已知缺陷，不计误报，因此无法预测在您代码上的表现。费用取决于 PR 大小和审查深度：CodeRabbit 对大型 PR 和重新审查另计次数，Greptile 在 Plus 和 Apex 上收取更多积分。
+- Qodo 是第三个选择：Pro Team 每月 $30 起，含 2,000 个共享积分，提供 14 天试用，没有长期免费套餐。支持 GitHub、GitLab、Bitbucket 和 Azure DevOps。
+- 若要参考并非由这两家厂商开展的测试，Martian 发布了开源的 [Code Review Bench](https://withmartian.com/post/code-review-bench-v0)，包含离线和持续更新的在线两种视图。CodeRabbit 和 Greptile 在不同时间都引用过对自己有利的结果，请自行查看最新排行榜。
+- GitHub、GitLab、Azure DevOps、Bitbucket
+- GitHub、GitLab、Bitbucket、Cursor Origin
+- **CodeRabbit** — 按次计费（Essentials $1，Advanced $3），公开仓库免费，Enterprise 支持自托管。在 Greptile 的测试中为 44%。
+- **Qodo** — Pro Team 每月 $30 起（团队共享积分），14 天试用；支持 GitHub、GitLab、Bitbucket 和 Azure DevOps；Enterprise 增加本地或隔离网络部署、Gerrit 和自带 LLM 密钥。未纳入 Greptile 的测试。
+- **Cursor Bugbot** — 按用量计费，平均每次约 $1.00–$1.50；支持 GitHub、GitLab、Bitbucket 和 Azure DevOps Services，包括 GitHub Enterprise Server、自托管 GitLab 和 Bitbucket Data Center。在 Greptile 的测试中为 58%。Cursor 自 2026 年 8 月起归 SpaceX 所有，其应用现名为 Grok Build。
+- **GitHub Copilot 代码审查** —— 包含在 Copilot Pro、Pro+、Max、Business 和 Enterprise 中，按 AI 额度计费（按投入程度每次审查约 $0.25 至 $10）。在 Greptile 的测试中检出 52%。
+- **Graphite Agent** — Graphite 的 AI 审查器；其 Team 套餐标明 AI 审查不限量，按年付费时每位用户每月 $40。Cursor 于 2025 年 12 月 19 日宣布收购 Graphite。
+- Snyk Code 套餐（[snyk.io/plans](https://snyk.io/plans)）：Free 每月含 100 次 Snyk Code 测试；Team 每月 $25 起，面向最多 10 名开发者的团队（每月 1,000 次测试），第三方价格指南称其按活跃开发者计费，付款前请核对总额；Enterprise 按积分计费。两个套餐还涵盖开源依赖、容器和基础设施即代码扫描。套餐页面未列出 PR 的 AI 摘要或 AI 代码审查。
+- PR 安全检查：Greptile、CodeRabbit、Qodo 与 Snyk 对比
+- Greptile 和 CodeRabbit 都为 Pull Request 增加安全审查，但打包方式不同：Greptile 默认开启，CodeRabbit 将 PR Security Review 放在 Advanced 和 Enterprise 中。PromptQuorum 未测试过这两项安全功能，我们也未找到比较其漏洞检出能力的独立基准测试。
+- 连接私有代码之前请核对数据处理方式。Greptile 表明，除非管理员在 Data & Privacy 中关闭，它可能使用去标识化的云端客户数据训练模型；详见其[安全页面](https://www.greptile.com/security)。要公平比较，请在每个工具中打开相同的、涉及认证、计费或解析器改动的历史 PR，统计开发者会实际处理的发现数量。
+- [Greptile](https://www.greptile.com/security-check)
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Advanced（每次 $3）；Deep Scan 另计
+- [Snyk Code](https://snyk.io/plans/)
+- **Greptile** — 仅 Enterprise（“self-host in your own infrastructure”），用 Docker Compose 或 Helm 部署，由您配置 LLM 提供商。支持 GitHub Enterprise、GitLab Self-Managed、Bitbucket Data Center、Gitea、Perforce 等。
+- **Qodo** — Enterprise 增加单租户 SaaS、本地或隔离网络部署、Gerrit 支持和自带 LLM 密钥。
+- 中国团队可将 Qwen3（阿里巴巴）和 DeepSeek 等开放权重模型本地部署用于代码审查；两者都支持中文注释和文档，对混合语言代码库很重要。在日本遵循 METI 数据治理指引的团队，可通过 Ollama 在本地运行基于 Llama 4 Scout 或 Llama 3.3 的审查流程——Llama 4 Scout 在 Ollama 上需下载 67 GB，并需要相应内存——使代码不会进入外部 API。
+- 没有哪个工具在所有测试中都最准确。在 Greptile 于 2025 年 7 月针对五个开源仓库的 50 个缺陷运行的基准测试中，Greptile 检出 82%，Cursor Bugbot 58%，GitHub Copilot 52%，CodeRabbit 44%（默认设置，托管方案）。由于 Greptile 销售被测工具之一，且独立测试的结果可能不同，请把这些数字作为起点，并在你自己的拉取请求上做两周试用。就安全扫描而言，Snyk Code 属于另一个类别：它是对拉取请求审查工具的补充的扫描器。
+- 如果最看重预埋缺陷检出率，选 Greptile：在其 2025 年 7 月的自测中为 82%，CodeRabbit 为 44%，Pro 按每积分 $1 预付，没有席位费。如果希望公开仓库免费审查、每次固定价格（Essentials $1，Advanced $3）或使用 Advanced 中的 PR Security Review，选 CodeRabbit。两者都有 14 天试用，自托管仅限 Enterprise。CodeRabbit 是否划算取决于 PR 的数量和大小，请用您的历史数据估算账单。
+- 部分免费。CodeRabbit 免费审查公开仓库，Free 套餐为私有仓库提供 PR 摘要以及 IDE 和 CLI 审查；私有 PR 的完整审查每次 $1（Essentials）或 $3（Advanced），可试用 14 天。Greptile Starter 对 1 名活跃开发者免费，每月 50 积分；Pro 积分每个 $1，符合条件的非商业开源项目可申请免费使用。
+- 支持。根据 Greptile 官方资料，它可用于 GitHub、GitLab、Bitbucket 和 Cursor Origin，其价格页在自托管 Enterprise 部署中列出了 Bitbucket Data Center。CodeRabbit、Qodo 和 Cursor Bugbot 也标明支持 Bitbucket。
+- 最接近的替代品是 CodeRabbit、Qodo、Cursor Bugbot、GitHub Copilot 代码审查和 Graphite Agent（Cursor 于 2025 年 12 月 19 日宣布收购 Graphite）。在 Greptile 2025 年 7 月的测试中，Bugbot 为 58%，Copilot 为 52%，CodeRabbit 为 44%；Qodo 未参测。请按 Git 平台、计费方式（按次、积分或用量）和部署方式（CodeRabbit、Greptile 和 Qodo 的自托管均为 Enterprise 功能）选择。
+- Snyk Code 是带 AI 辅助的安全扫描器，可在 IDE、Pull Request 和 CI 中检查代码。Snyk 套餐页列出了实时扫描和代码托管平台集成，但没有 PR 的 AI 摘要或通用代码审查。Free 每月含 100 次 Snyk Code 测试，Team 面向最多 10 名开发者、每月 $25 起，Enterprise 按积分计费。建议搭配 CodeRabbit 或 Greptile 等 PR 审查器；SonarQube 同样主要是基于规则的静态分析，而非 LLM 审查器。
+- 我们没有找到适用于所有团队的独立数字。厂商页面引用的是个别客户，例如 Rippling 的一位工程负责人称 Cursor Bugbot 帮助节省了代码审查时间的 40%。在 Khaleefulla 等人的论文（IJERT）中，作者称其 AI 分诊系统使平均分诊时间缩短 65%。请在试用前后测量您自己的审查时间和 AI 评论的采纳比例。
+- 基于规则的 SAST 套用固定漏洞特征，结果可复现，但可能忽略代码路径之间的相互作用。AI 工具增加了上下文推理，但每次运行的输出可能不同。sanj.dev 对 AI 生成代码的评分为：Snyk Code、Semgrep Enterprise 和 CodeQL 在 84–92/100 之间（并非 PromptQuorum 测得）。两种方法互为补充。
+- sanj.dev 等第三方比较对 Snyk Code、Semgrep Enterprise 和 CodeQL 这三款安全工具在 AI 生成代码上的评分为 84–92/100（并非 PromptQuorum 测得），基于规则的静态分析仍适合作为快速的合并关卡。AI 审查器能提供上下文，但输出可能因运行而异。用轻量 SAST 和 lint 保证速度，对高风险改动（认证、支付、基础设施）再加 AI 审查。
+- 可以。Devstral Small 2（24B，Mistral AI，在 Ollama 上需下载 15 GB）和 Llama 4 Scout（下载 67 GB，上下文 10M）都能通过 Ollama 在自有硬件上运行。推理在本地完成，代码不会发送给云端审查器，这可能省去原本需在 DPIA 中说明的第三方处理环节，但请与安全团队确认模型的下载和更新行为。较小的本地模型可能漏掉大型云端模型能发现的问题，请用历史 PR 进行测试。
+- 如果团队已订阅包含该功能的 Copilot 套餐，GitHub Copilot 代码审查上手门槛低，按 AI 积分计费。CodeRabbit 免费审查公开仓库，Greptile Starter 对 1 名活跃开发者免费，Snyk Code Free 每月 100 次测试，Qodo 有 14 天试用但没有长期免费套餐。Promptfoo（免费开源）可在 CI/CD 中自动化代码审查断言。按次计费时，请先观察 PR 数量再定预算。
+- CodeRabbit vs Snyk：我需要哪一个？
+- 两者解决的问题不同。CodeRabbit 是 PR 审查器，评论逻辑和设计，Advanced 还包含安全发现；Snyk Code 是安全扫描器，并配合 Snyk 的依赖、容器和基础设施即代码扫描。若只能选一个：需要漏洞覆盖和合规证据选 Snyk，想让每个 PR 更快得到反馈选 CodeRabbit。许多团队两者并用。
+- Greptile 的安全审查会把发现发布到 PR 上吗？费用是多少？
+- 会。Greptile 称其安全审查在每个 PR 上结合 Opengrep 规则扫描、依赖 CVE 检查和 AI 代理，并对所有用户启用。价格页没有单独的安全价格：审查消耗每个 $1 的积分。CodeRabbit 则将 PR Security Review 包含在 Advanced 中，每次审查 $3。
+- SonarQube vs Greptile：私有仓库适合哪一个？
+- SonarQube 应用固定的质量和安全规则，并可用质量门禁阻止合并；Greptile 以您的仓库为上下文撰写审查评论。对私有代码，请确认分析在哪里运行：Greptile 仅在 Enterprise 提供自托管。许多团队用规则引擎作合并关卡，用 AI 审查器作第二读者。
+- PromptQuorum 未测试过 Greptile。其公布的 82% 检出率只统计是否发现预埋缺陷，忽略误报和风格类评论，因此无法说明噪声情况。请用 Pro 的 14 天试用在近期 PR 上测试，记录被采纳的评论比例和每次审查消耗的积分。
+- 写明角色、范围、背景、输出格式和降噪规则。例如：“你是一名资深 TypeScript 工程师。只检查逻辑错误、遗漏的边界情况和安全漏洞，不评论风格。每个问题给出严重程度、代码行、风险和修复方案。某一类没有问题时写‘未发现’。”
+- [Greptile，2025 年。“AI 代码审查缺陷检出基准测试”](https://www.greptile.com/benchmarks) —— 厂商自测，在五个开源仓库的 50 个植入缺陷上评估五款工具（2025 年 7 月）；82% / 58% / 52% / 44% 检出率的来源
+- [CodeRabbit 价格](https://www.coderabbit.ai/pricing)和[套餐限制](https://docs.coderabbit.ai/management/plans) — 按次价格、Free 套餐、开源支持
+- [Greptile 价格](https://www.greptile.com/pricing) — Starter、Pro 积分、审查档位、Enterprise 自托管
+- [Cursor Bugbot 文档](https://cursor.com/docs/bugbot) — 支持的 Git 平台与计费
+- [DigitalApplied，“AI Code Review Automation: Complete Guide”](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — 审查工具概览与厂商公布数据
+- [Greptile 安全审查](https://www.greptile.com/security-check) — PR 上的扫描类型
+- [Greptile 安全实践](https://www.greptile.com/security) — 自托管、LLM 提供商、退出 AI 训练
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — AI 代码审查器的开源基准测试
+- [Cursor Bugbot](https://cursor.com/bugbot) — 每次审查的平均费用
+- [Grok，“Cursor is now Grok Build”](https://grok.com/news/cursor-is-now-grok-build) — 归属与产品名称
+- [Graphite 价格](https://graphite.com/pricing) — 套餐与 AI 审查
+- [Ollama：devstral-small-2](https://ollama.com/library/devstral-small-2) 和 [llama4](https://ollama.com/library/llama4) — 下载大小与上下文窗口
+- **2025년 7월 Greptile이 50개의 삽입 버그로 실행한 벤치마크에서 탐지율은 Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44%였습니다. 벤더가 직접 실행한 테스트이므로 가격, 지원 플랫폼, 자체 호스팅도 함께 비교하고 자사 풀 리퀘스트에서 두 도구를 시험해 보시기 바랍니다.**
+- **Greptile 실행 테스트에서 가장 높은 탐지율:** Greptile 82% (벤더 자체 실행, 2025년 7월, 심어 둔 버그 50개) — Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44%
+- **요금 방식이 다릅니다:** CodeRabbit은 Essentials에서 리뷰당 $1(Advanced는 $3), Greptile Pro는 리뷰 크레딧당 $1, Cursor Bugbot은 리뷰당 약 $1.00–$1.50, Snyk Code Team은 월 $25부터입니다
+- **무료 옵션:** CodeRabbit은 공개 저장소 리뷰와 비공개 저장소 PR 요약, Greptile Starter는 개발자 1명, Snyk Code Free는 월 100회 테스트를 제공합니다
+- 같은 벤치마크에서 탐지율 52%. 코드 리뷰는 Copilot Pro, Pro+, Max, Business, Enterprise에 포함되며 AI 크레딧으로 과금.
+- 같은 벤치마크에서 검출률 44%. Essentials 리뷰당 $1, Advanced $3. 공개 저장소 무료.
+- 해당 벤치마크에 포함되지 않음. Pro Team은 공용 크레딧 월 $30부터, Enterprise는 온프레미스·폐쇄망 배포.
+- 2025년 7월 Greptile이 실행한 벤치마크(심어 둔 버그 50개)에서 AI 리뷰어는 44–82%를 잡아냈습니다: Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44% — 벤더가 직접 실행했으므로 방향성만 참고하십시오
+- 과금은 리뷰 단위로 옮겨 가고 있습니다. CodeRabbit은 Essentials에서 리뷰당 $1, Advanced에서 $3, Greptile Pro는 크레딧당 $1, Cursor Bugbot은 평균 리뷰당 약 $1.00–$1.50이며 Snyk Code Team은 월 $25부터입니다
+- CodeRabbit은 공개 저장소를 무료로 리뷰하고 Greptile Starter는 개발자 1명에게 무료입니다. Qodo는 14일 체험만 있고 상시 무료 요금제는 없습니다
+- Greptile이 2025년 7월에 실행한 벤치마크에서 Greptile은 심어 둔 버그 50개 중 82%, Cursor Bugbot은 58%, GitHub Copilot은 52%, CodeRabbit은 44%를 잡아냈습니다(기본 설정, 호스팅 플랜). Greptile은 테스트 대상 도구 중 하나를 판매하며 독립적인 결과는 다를 수 있으므로, 이 수치는 결론이 아닌 방향성으로 읽으십시오.
+- CodeRabbit은 이제 신규 고객에게 리뷰 단위로 과금합니다. Essentials는 리뷰당 $1(파일 25개까지), Advanced는 $3(파일 50개까지)이며 Enterprise는 약정 예산에서 차감합니다. 공개 저장소는 무료로 리뷰하고, Free 요금제는 비공개 저장소에 PR 요약과 IDE·CLI 리뷰를 제공합니다. 기존 좌석 구독은 가격이 유지됩니다(Essentials 연간 결제 시 개발자당 월 $24).
+- Greptile Starter는 활성 개발자 1명에게 무료입니다(월 50크레딧). Pro는 좌석 요금 없이 크레딧당 $1이며 Base 리뷰는 1, Plus는 3, Apex는 10크레딧을 사용합니다. Qodo Pro Team은 팀 공용 2,000크레딧(Qodo 기준 PR 리뷰 약 19건)에 월 $30부터이며 상시 무료 요금제는 없습니다. GitHub Copilot 코드 리뷰는 Copilot Pro, Pro+, Max, Business, Enterprise에서 제공되고(Copilot Free 제외) AI 크레딧을 소모합니다. GitHu
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- 사용량 기반, 리뷰당 약 $1.00–$1.50
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- 리뷰당 $1(Essentials), $3(Advanced)
+- CodeRabbit과 Greptile은 모두 신규 고객에게 사용량 기준으로 과금합니다. CodeRabbit은 리뷰 단위(Essentials $1, Advanced $3), Greptile은 크레딧 단위(크레딧당 $1, 심층 리뷰는 더 많이 소모)입니다. Greptile이 2025년 7월 직접 실시한 벤치마크에서 심어 둔 버그 검출률은 Greptile 82%, CodeRabbit 44%였습니다.
+- 이 차이는 업체가 기본 설정으로 직접 실시한 테스트 결과이며, 알려진 버그를 찾았는지만 평가하고 오탐은 세지 않았으므로 귀사의 코드에서의 결과를 예측하지 않습니다. 비용은 PR 크기와 리뷰 깊이에 따라 달라집니다. CodeRabbit은 큰 PR과 재리뷰를 추가 리뷰로 계산하고, Greptile은 Plus와 Apex에 더 많은 크레딧을 부과합니다.
+- 세 번째 선택지는 Qodo입니다. Pro Team은 공용 2,000크레딧에 월 $30부터이며 14일 체험이 있고 상시 무료 요금제는 없습니다. GitHub, GitLab, Bitbucket, Azure DevOps를 지원합니다.
+- 두 업체가 직접 하지 않은 테스트를 원한다면 Martian이 공개한 오픈소스 [Code Review Bench](https://withmartian.com/post/code-review-bench-v0)를 참고할 수 있습니다. 오프라인 결과와 계속 갱신되는 온라인 결과를 제공합니다. CodeRabbit과 Greptile은 서로 다른 시점에 자사에 유리한 결과를 인용했으므로 최신 순위표를 직접 확인하십시오.
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- **CodeRabbit** — 리뷰 단위 과금(Essentials $1, Advanced $3), 공개 저장소 무료, Enterprise에서 자체 호스팅. Greptile 테스트에서 44%.
+- **Qodo** — Pro Team은 공용 크레딧으로 월 $30부터, 14일 체험. GitHub, GitLab, Bitbucket, Azure DevOps 지원. Enterprise는 온프레미스·폐쇄망 배포, Gerrit, 자체 LLM 키를 추가합니다. Greptile 테스트에는 포함되지 않았습니다.
+- **Cursor Bugbot** — 사용량 기반, 평균 리뷰당 약 $1.00–$1.50. GitHub, GitLab, Bitbucket, Azure DevOps Services를 지원하며 GitHub Enterprise Server, 자체 호스팅 GitLab, Bitbucket Data Center도 포함합니다. Greptile 테스트에서 58%. Cursor는 2026년 8월부터 SpaceX 소유이며 앱 이름은 Grok Build로 바뀌었습니다.
+- **GitHub Copilot 코드 리뷰** — Copilot Pro, Pro+, Max, Business, Enterprise에 포함되며 AI 크레딧으로 과금됩니다(노력 수준에 따라 리뷰당 약 $0.25에서 $10). Greptile 테스트에서 52%를 잡아냈습니다.
+- **Graphite Agent** — Graphite의 AI 리뷰어입니다. Team 요금제는 AI 리뷰 무제한, 연간 결제 시 사용자당 월 $40로 안내합니다. Cursor는 2025년 12월 19일 Graphite 인수를 발표했습니다.
+- Snyk Code 요금제([snyk.io/plans](https://snyk.io/plans)): Free는 월 100회 Snyk Code 테스트, Team은 개발자 10명 이하 팀에 월 $25부터(월 1,000회 테스트)입니다. 제3자 요금 안내에서는 활동 개발자 1인당 과금으로 설명하므로 결제 전에 총액을 확인하십시오. Enterprise는 크레딧 방식입니다. 두 요금제 모두 오픈소스 의존성, 컨테이너, 코드형 인프라 검사도 포함합니다. 요금제 페이지에는 PR의 AI 요약이나 AI 코드 리뷰가 없습니다.
+- PR 보안 검사: Greptile, CodeRabbit, Qodo, Snyk 비교
+- Greptile과 CodeRabbit은 모두 풀 리퀘스트에 보안 리뷰를 더하지만 제공 방식이 다릅니다. Greptile은 기본으로 켜져 있고, CodeRabbit은 PR Security Review를 Advanced와 Enterprise에 포함합니다. PromptQuorum은 두 보안 기능을 테스트하지 않았으며, 취약점 검출력을 비교한 독립 벤치마크도 찾지 못했습니다.
+- 비공개 코드를 연결하기 전에 데이터 처리 방식을 확인하십시오. Greptile은 관리자가 Data & Privacy에서 끄지 않는 한 비식별화한 클라우드 고객 데이터를 모델 학습에 사용할 수 있다고 밝힙니다. 자세한 내용은 [보안 페이지](https://www.greptile.com/security)를 참고하십시오. 공정하게 비교하려면 인증, 결제, 파서를 바꾼 과거의 같은 PR을 각 도구에서 열고 개발자가 실제로 조치할 지적 수를 세십시오.
+- [Greptile](https://www.greptile.com/security-check)
+- Opengrep 규칙, 의존성 CVE, AI 에이전트
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Advanced(리뷰당 $3), Deep Scan 별도
+- [Snyk Code](https://snyk.io/plans/)
+- **Greptile** — Enterprise 전용("self-host in your own infrastructure")이며 Docker Compose 또는 Helm으로 배포하고 LLM 제공업체는 직접 설정합니다. GitHub Enterprise, GitLab Self-Managed, Bitbucket Data Center, Gitea, Perforce 등을 지원합니다.
+- **Qodo** — Enterprise는 단일 테넌트 SaaS, 온프레미스·폐쇄망 배포, Gerrit 지원, 자체 LLM 키를 추가합니다.
+- 중국의 팀은 Qwen3(Alibaba)와 DeepSeek 같은 오픈 웨이트 모델을 로컬에 배포해 코드 리뷰에 사용할 수 있습니다. 두 모델 모두 중국어 주석과 문서를 지원해 여러 언어가 섞인 코드베이스에 유리합니다. 일본에서 METI 데이터 거버넌스 지침을 따르는 팀은 Ollama로 Llama 4 Scout 또는 Llama 3.3 기반 리뷰를 로컬에서 실행할 수 있습니다. Llama 4 Scout는 Ollama에서 67 GB를 내려받아야 하며 그에 맞는 메모리가 필요하지만 코드가 외부 API로 나가지 않습니다.
+- 모든 테스트에서 가장 정확한 도구는 없습니다. Greptile이 2025년 7월에 다섯 개의 오픈소스 저장소에서 가져온 50개 버그로 실행한 벤치마크에서 Greptile은 82%, Cursor Bugbot은 58%, GitHub Copilot은 52%, CodeRabbit은 44%를 잡아냈습니다(기본 설정, 호스팅 플랜). Greptile이 테스트 대상 도구 중 하나를 판매하고 독립적인 결과는 다를 수 있으므로, 이 수치는 출발점으로 사용하고 자신의 pull request로 2주간 시험해 보십시오. 보안 스캔의 경우 Snyk Cod
+- 심어 둔 버그 검출률이 가장 중요하면 Greptile을 선택하십시오. Greptile의 2025년 7월 자체 테스트에서 82%, CodeRabbit은 44%였으며 Pro는 좌석 요금 없이 크레딧당 $1을 선불합니다. 공개 저장소 무료 리뷰, 리뷰당 고정 가격(Essentials $1, Advanced $3), Advanced의 PR Security Review가 필요하면 CodeRabbit을 선택하십시오. 둘 다 14일 체험이 있고 자체 호스팅은 Enterprise에만 있습니다. CodeRabbit이 값어치를 하는지는 PR 수와 크
+- 일부는 무료입니다. CodeRabbit은 공개 저장소를 무료로 리뷰하며 Free 요금제는 비공개 저장소에 PR 요약과 IDE·CLI 리뷰를 제공합니다. 비공개 PR의 전체 리뷰는 건당 $1(Essentials) 또는 $3(Advanced)이며 14일 체험이 있습니다. Greptile Starter는 활성 개발자 1명에게 월 50크레딧과 함께 무료이고, Pro 크레딧은 개당 $1이며 자격을 갖춘 비상업 오픈소스 프로젝트는 무료 이용을 신청할 수 있습니다.
+- 지원합니다. Greptile 공식 자료에 따르면 GitHub, GitLab, Bitbucket, Cursor Origin에서 작동하며, 요금 페이지는 자체 호스팅 Enterprise 배포 대상으로 Bitbucket Data Center를 명시합니다. CodeRabbit, Qodo, Cursor Bugbot도 Bitbucket 지원을 안내합니다.
+- 가장 가까운 대안은 CodeRabbit, Qodo, Cursor Bugbot, GitHub Copilot 코드 리뷰, Graphite Agent입니다(Cursor는 2025년 12월 19일 Graphite 인수를 발표했습니다). Greptile의 2025년 7월 테스트에서 Bugbot은 58%, Copilot은 52%, CodeRabbit은 44%였고 Qodo는 시험하지 않았습니다. Git 플랫폼, 과금 방식(리뷰 단위, 크레딧, 사용량), 배포 방식(자체 호스팅은 CodeRabbit, Greptile, Qodo 모두 Enterpr
+- Snyk Code는 IDE, 풀 리퀘스트, CI에서 코드를 검사하는 AI 지원 보안 스캐너입니다. Snyk 요금제 페이지에는 실시간 검사와 소스 코드 관리 도구 연동은 있지만 PR의 AI 요약이나 일반 코드 리뷰는 없습니다. Free는 월 100회 Snyk Code 테스트, Team은 개발자 10명까지 월 $25부터, Enterprise는 크레딧 방식입니다. CodeRabbit이나 Greptile 같은 PR 리뷰어와 함께 사용하십시오. SonarQube 역시 LLM 리뷰어가 아니라 주로 규칙 기반 정적 분석 도구입니다.
+- 모든 팀에 적용할 수 있는 독립적인 수치는 찾지 못했습니다. 업체 페이지는 개별 고객 사례를 인용합니다. 예를 들어 Rippling의 엔지니어링 책임자는 Cursor Bugbot이 코드 리뷰 시간의 40%를 돌려준다고 말합니다. Khaleefulla 등의 논문(IJERT)에서 저자들은 AI 분류 시스템으로 평균 분류 시간이 65% 줄었다고 보고합니다. 체험 전후로 자체 리뷰 시간과 AI 코멘트 반영 비율을 측정하십시오.
+- 규칙 기반 SAST는 고정된 취약점 시그니처를 적용하므로 결과가 재현되지만 코드 경로 사이의 상호작용을 놓칠 수 있습니다. AI 도구는 문맥 추론을 더하지만 실행마다 출력이 달라질 수 있습니다. sanj.dev는 AI 생성 코드에 대해 Snyk Code, Semgrep Enterprise, CodeQL을 84–92/100으로 평가했습니다(PromptQuorum이 측정한 것은 아닙니다). 두 방식은 서로 보완합니다.
+- sanj.dev 같은 제3자 비교는 보안 도구 Snyk Code, Semgrep Enterprise, CodeQL을 AI 생성 코드에서 84–92/100으로 평가했습니다(PromptQuorum이 측정한 것은 아닙니다). 규칙 기반 정적 분석은 빠른 병합 관문으로 여전히 유용합니다. AI 리뷰어는 문맥을 더하지만 출력이 실행마다 달라질 수 있습니다. 속도는 가벼운 SAST와 린트로 확보하고, 인증·결제·인프라처럼 위험한 변경에는 AI 리뷰를 추가하십시오.
+- 가능합니다. Devstral Small 2(24B, Mistral AI, Ollama에서 15 GB 다운로드)와 Llama 4 Scout(67 GB 다운로드, 컨텍스트 10M)는 Ollama로 자체 하드웨어에서 실행할 수 있습니다. 추론이 로컬에서 이루어지므로 코드가 클라우드 리뷰어로 전송되지 않으며, DPIA에서 다뤄야 했을 제3자 처리 단계를 없앨 수 있습니다. 다만 모델의 다운로드와 업데이트 동작은 보안팀과 확인하십시오. 작은 로컬 모델은 큰 클라우드 모델이 찾는 문제를 놓칠 수 있으므로 과거 PR로 시험하십시오.
+- 팀이 이미 코드 리뷰가 포함된 Copilot 요금제를 쓰고 있다면 GitHub Copilot 코드 리뷰는 도입이 쉬운 선택이며 AI 크레딧으로 과금됩니다. CodeRabbit은 공개 저장소를 무료로 리뷰하고, Greptile Starter는 활성 개발자 1명에게 무료이며, Snyk Code Free는 월 100회 테스트를 제공하고, Qodo는 14일 체험만 있습니다. Promptfoo(무료 오픈소스)는 CI/CD에서 코드 리뷰 검증을 자동화합니다. 리뷰 단위 과금에서는 예산을 정하기 전에 PR 수를 확인하십시오.
+- CodeRabbit과 Snyk 중 무엇이 필요합니까?
+- 두 도구는 해결하는 문제가 다릅니다. CodeRabbit은 로직과 설계를, Advanced에서는 보안 지적까지 남기는 PR 리뷰어이고, Snyk Code는 의존성·컨테이너·IaC 검사와 함께 쓰는 보안 스캐너입니다. 하나만 고른다면 취약점 대응과 컴플라이언스 증빙에는 Snyk, PR마다 빠른 피드백에는 CodeRabbit입니다. 둘을 함께 쓰는 팀도 많습니다.
+- Greptile 보안 리뷰는 PR에 결과를 게시합니까? 비용은 얼마입니까?
+- 게시합니다. Greptile에 따르면 보안 리뷰는 모든 PR에서 Opengrep 규칙 검사, 의존성 CVE 확인, AI 에이전트를 결합하며 모든 사용자에게 활성화되어 있습니다. 요금 페이지에 별도 보안 가격은 없으며 리뷰는 개당 $1인 크레딧을 사용합니다. CodeRabbit은 PR Security Review를 Advanced(리뷰당 $3)에 포함합니다.
+- SonarQube와 Greptile 중 비공개 저장소에는 무엇이 맞습니까?
+- SonarQube는 고정된 품질·보안 규칙을 적용하고 Quality Gate로 병합을 막을 수 있으며, Greptile은 저장소를 문맥으로 삼아 리뷰 코멘트를 작성합니다. 비공개 코드라면 분석이 어디에서 실행되는지 확인하십시오. Greptile의 자체 호스팅은 Enterprise에만 있습니다. 규칙 엔진을 병합 관문으로, AI 리뷰어를 두 번째 검토자로 쓰는 팀이 많습니다.
+- Greptile은 쓸 만합니까? 코멘트 노이즈는 어느 정도입니까?
+- PromptQuorum은 Greptile을 테스트하지 않았습니다. 공개된 82% 검출률은 심어 둔 버그를 찾았는지만 세고 오탐과 스타일 코멘트는 무시하므로 노이즈에 대해서는 알려 주지 않습니다. Pro 14일 체험으로 최근 PR을 돌려 반영된 코멘트 비율과 리뷰당 사용 크레딧을 기록하십시오.
+- AI 코드 리뷰에 좋은 프롬프트는 무엇입니까?
+- 역할, 범위, 맥락, 출력 형식, 노이즈 규칙을 지정합니다. 예: "당신은 시니어 TypeScript 엔지니어입니다. 스타일이 아니라 로직 오류, 누락된 예외 상황, 보안 취약점만 검토하십시오. 문제마다 심각도, 해당 줄, 위험, 수정안을 제시하고, 해당 항목이 없으면 발견 없음이라고 쓰십시오."
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — 다섯 개의 오픈소스 저장소에서 가져온 심어 둔 버그 50개로 도구 5종을 평가한 벤더 자체 실행 평가(2025년 7월); 82% / 58% / 52% / 44% 탐지율의 출처
+- [CodeRabbit 요금](https://www.coderabbit.ai/pricing), [요금제 한도](https://docs.coderabbit.ai/management/plans) — 리뷰당 가격, Free 요금제, 오픈소스 지원
+- [Greptile 요금](https://www.greptile.com/pricing) — Starter, Pro 크레딧, 리뷰 등급, Enterprise 자체 호스팅
+- [Cursor Bugbot 문서](https://cursor.com/docs/bugbot) — 지원 Git 플랫폼과 과금
+- [DigitalApplied, "AI Code Review Automation: Complete Guide"](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — 리뷰 도구 개요와 업체 공개 수치
+- [Greptile 보안 리뷰](https://www.greptile.com/security-check) — PR에서 실행되는 검사 종류
+- [Greptile 보안 관행](https://www.greptile.com/security) — 자체 호스팅, LLM 제공업체, AI 학습 거부
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — AI 코드 리뷰어 오픈소스 벤치마크
+- [Cursor Bugbot](https://cursor.com/bugbot) — 리뷰당 평균 비용
+- [Grok, "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build) — 소유 관계와 제품명
+- [Graphite 요금](https://graphite.com/pricing) — 요금제와 AI 리뷰
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2), [llama4](https://ollama.com/library/llama4) — 다운로드 크기와 컨텍스트 창
+
+## 2026-12-13 (vs origin/main)
+- **In a July 2025 benchmark run by Greptile on 50 seeded bugs, Greptile caught 82%, Cursor Bugbot 58%, GitHub Copilot 52% and CodeRabbit 44%; because that test is vendor-run, compare pricing, platforms and self-hosting too, and trial two tools on your own pull requests.**
+- Security Checks on Pull Requests
+- **Highest catch rate in the Greptile-run test:** Greptile at 82% (vendor-run, July 2025, 50 seeded bugs) — Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44%
+- **Pricing models differ:** CodeRabbit $1 per review on Essentials ($3 on Advanced); Greptile Pro $1 per review credit; Cursor Bugbot about $1.00–$1.50 per review; Snyk Code Team from $25 per month
+- **Free options:** CodeRabbit on public repositories, plus PR summaries on private ones; Greptile Starter for one developer; Snyk Code Free (100 tests per month)
+- 52% catch rate in the same benchmark. Code review included in Copilot Pro, Pro+, Max, Business and Enterprise; billed in AI credits.
+- 44% catch rate in the same benchmark. $1 per review on Essentials, $3 on Advanced. Free on public repositories.
+- Not included in that benchmark. Pro Team from $30 per month in pooled credits; Enterprise adds on-prem and air-gapped deployment.
+- In a July 2025 benchmark run by Greptile (50 seeded bugs), AI reviewers caught 44–82%: Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44% — vendor-run, so directional only
+- Pricing has moved toward per-review billing: CodeRabbit charges $1 per review on Essentials and $3 on Advanced, Greptile Pro $1 per credit, Cursor Bugbot about $1.00–$1.50 per review on average; Snyk Code Team starts at $25 per month
+- Traditional peer code review is often among the most time-consuming tasks in software development workflows, requiring senior engineers to context-switch between their own work and evaluating others\' code. AI code review tools integrate directly into CI/CD pipelines and pull request workflows — Git
+- In a July 2025 benchmark run by Greptile on 50 seeded bugs, Greptile caught 82%, Cursor Bugbot 58%, GitHub Copilot 52% and CodeRabbit 44% (default settings, hosted plans). Greptile sells one of the tools tested and independent results may differ, so read the figures as directional, not as a verdict.
+- CodeRabbit now bills new customers per review: Essentials costs $1 per review (up to 25 files), Advanced $3 (up to 50 files), and Enterprise draws on a committed budget. Public repositories are reviewed for free, and the Free plan gives private repositories PR summaries plus IDE and CLI reviews. Exi
+- A single active developer can use Greptile Starter at no cost, with a monthly allowance of 50 credits. The paid Pro plan charges by usage instead of by seat, at $1 for each credit. A Base review uses 1 credit, a Plus review 3 and an Apex review 10. Qodo Pro Team starts at $30 per month for 2,000 poo
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Usage-based, about $1.00–$1.50 per review
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- $1 per review (Essentials), $3 (Advanced)
+- Pro Team from $30/mo (credits)
+- CodeRabbit and Greptile both bill new customers by usage: CodeRabbit per review ($1 on Essentials, $3 on Advanced), Greptile per credit ($1, with deeper reviews using more credits). In Greptile\'s own July 2025 benchmark Greptile caught 82% of seeded bugs and CodeRabbit 44%.
+- That gap comes from a vendor-run test with default settings that scored only whether the known bug was caught, not false positives, so it does not predict results on your code. Cost depends on pull request size and review depth: CodeRabbit counts extra reviews for large PRs and re-reviews, while Gre
+- Qodo is a third option: Pro Team starts at $30 per month for 2,000 pooled credits, with a 14-day trial and no permanent free tier. It supports GitHub, GitLab, Bitbucket and Azure DevOps.
+- For a test not run by one of these two vendors, Martian publishes an open-source [Code Review Bench](https://withmartian.com/post/code-review-bench-v0) with offline and live online views. CodeRabbit and Greptile have each cited it in their own favour at different dates, so read the live leaderboard 
+- Public repos free; PR summaries on private
+- $1/review; $3 on Advanced
+- 14 days of Advanced, no card
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- **CodeRabbit** — per-review pricing ($1 Essentials, $3 Advanced), free on public repositories, self-hosting on Enterprise. Caught 44% in Greptile\'s test.
+- **Qodo** — Pro Team from $30 per month in pooled credits, 14-day trial; GitHub, GitLab, Bitbucket and Azure DevOps; Enterprise adds on-prem or air-gapped deployment, Gerrit and your own LLM keys. Not in Greptile\'s test.
+- **Cursor Bugbot** — usage-based, about $1.00–$1.50 per review on average; GitHub, GitLab, Bitbucket and Azure DevOps Services, including GitHub Enterprise Server, self-hosted GitLab and Bitbucket Data Center. Caught 58% in Greptile\'s test. Cursor belongs to SpaceX since August 2026, and its app is 
+- **GitHub Copilot code review** — included in Copilot Pro, Pro+, Max, Business and Enterprise, billed in AI credits (about $0.25 to $10 per review by effort level). Caught 52% in Greptile\'s test.
+- **Graphite Agent** — the AI reviewer from Graphite; Graphite\'s Team plan lists unlimited AI reviews at $40 per user per month (annual billing). Cursor announced its acquisition of Graphite on December 19, 2025.
+- Snyk Code plans ([snyk.io/plans](https://snyk.io/plans)): Free covers 100 Snyk Code tests per month; Team starts at $25 per month for teams of up to 10 developers (1,000 tests per month), and third-party pricing guides describe it as billed per contributing developer, so check the total at checkout;
+- Security Checks on Pull Requests: Greptile vs CodeRabbit vs Qodo vs Snyk
+- Greptile and CodeRabbit both add security review to pull requests, but they package it differently: Greptile switches it on by default, while CodeRabbit includes PR Security Review in Advanced and Enterprise. PromptQuorum has not tested either security feature, and we found no independent benchmark 
+- Check data handling before you connect private code. Greptile states it may train models on de-identified cloud customer data unless an admin turns this off under Data & Privacy; see its [security page](https://www.greptile.com/security). To compare tools fairly, open the same past pull requests tha
+- [Greptile](https://www.greptile.com/security-check)
+- Opengrep rules, dependency CVEs, AI agent
+- No separate price listed; uses review credits
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Severity, reachability, merge blocking
+- Advanced ($3 per review); Deep Scan extra
+- Agents for critical issues and team rules
+- Included in credit-based reviews
+- [Snyk Code](https://snyk.io/plans/)
+- Code, dependencies, containers, IaC
+- Free tier; Team from $25 per month
+- **Greptile** — Enterprise only ("self-host in your own infrastructure"), deployed with Docker Compose or Helm; you configure your own LLM provider. Supported hosts include GitHub Enterprise, GitLab Self-Managed, Bitbucket Data Center, Gitea and Perforce.
+- **Qodo** — Enterprise adds single-tenant SaaS, on-prem or air-gapped deployment, Gerrit support and your own LLM keys.
+- AI code review tools can raise many style comments while missing critical bugs (they caught 44–82% in the vendor-run test above), creating a comment volume problem that can cause developer adoption collapse.
+- Prompt engineering is the practice of structuring AI instructions to constrain and direct model output. For code review, one of the most important variables is explicit scope: when you tell the model exactly which classes of issues to prioritise, it produces fewer style comments and more logic and s
+- One of the most useful lines you can add to any AI code review prompt is: "Do NOT comment on style, naming, or formatting." This one constraint reduces comment noise and steers the model toward logic bugs and security issues — the findings that actually prevent production incidents.
+- False positives (cited by source)
+- False positives (cited by source)
+- False positives (cited by source)
+- False positives (cited by source)
+- Teams in China may use open-weight models such as Qwen3 (Alibaba) and DeepSeek as locally deployable code review models; both support Chinese-language code comments and documentation, which matters for mixed-language codebases. Teams in Japan working under METI data governance guidelines may run Lla
+- No tool is the most accurate in every test. In a July 2025 benchmark run by Greptile on 50 bugs from five open-source repositories, Greptile caught 82%, Cursor Bugbot 58%, GitHub Copilot 52% and CodeRabbit 44% (default settings, hosted plans). Because Greptile sells one of the tools tested and indep
+- Choose Greptile if the highest seeded-bug catch rate matters most: it caught 82% against CodeRabbit\'s 44% in Greptile\'s own July 2025 test, and Pro bills prepaid credits at $1 each with no seat fees. Choose CodeRabbit if you want free reviews on public repositories, fixed per-review prices ($1 on 
+- Partly. CodeRabbit reviews public repositories for free, and its Free plan gives private repositories PR summaries plus IDE and CLI reviews; full private pull request reviews cost $1 (Essentials) or $3 (Advanced) each, with a 14-day trial. Greptile Starter is free for one active developer with 50 cr
+- Yes. Greptile\'s own materials say it works with GitHub, GitLab, Bitbucket and Cursor Origin, and its pricing page lists Bitbucket Data Center under self-hosted Enterprise deployments. CodeRabbit, Qodo and Cursor Bugbot also list Bitbucket support.
+- The closest alternatives are CodeRabbit, Qodo, Cursor Bugbot, GitHub Copilot code review and Graphite Agent (Cursor announced its acquisition of Graphite on December 19, 2025). In Greptile\'s July 2025 test Bugbot caught 58%, Copilot 52% and CodeRabbit 44%; Qodo was not tested. Pick by Git platform,
+- We found no independent figure that transfers to every team. Vendor pages quote single customers, for example a Rippling engineering leader saying Cursor Bugbot helps give back 40% of time spent on code reviews. In the Khaleefulla et al. paper (IJERT), the authors report a 65% reduction in average t
+- Rule-based SAST applies fixed vulnerability signatures, which makes results repeatable but can miss how code paths interact. AI-powered tools add contextual reasoning, though their output can vary between runs. sanj.dev scored Snyk Code, Semgrep Enterprise and CodeQL at 84–92/100 on AI-generated cod
+- Comparisons by third parties such as sanj.dev scored the security tools Snyk Code, Semgrep Enterprise and CodeQL at 84–92/100 on AI-generated code (not measured by PromptQuorum), and rule-based static analysis remains useful as a fast merge gate. An AI reviewer adds context but its output can vary b
+- Yes. Devstral Small 2 (24B, Mistral AI, a 15 GB download in Ollama) and Llama 4 Scout (a 67 GB download, 10M context) can run on your own hardware via Ollama. Inference then happens locally, so code is not sent to a cloud reviewer; this can remove the third-party processing step a DPIA would otherwi
+- GitHub Copilot code review is a low-friction option if your team already pays for a Copilot plan that includes it; usage is billed in AI credits. CodeRabbit reviews public repositories for free, Greptile Starter is free for one active developer, Snyk Code Free covers 100 tests per month, and Qodo ha
+- CodeRabbit vs Snyk: which one do I need?
+- They solve different problems. CodeRabbit is a pull request reviewer that comments on logic, design and, on Advanced, security findings; Snyk Code is a security scanner that also sits beside Snyk\'s dependency, container and infrastructure-as-code scanning. If you can only pick one, choose Snyk for 
+- Does Greptile security review post findings on pull requests, and what does it cost?
+- Yes. Greptile says its security review combines Opengrep rule scanning, dependency CVE checks and an AI agent on every pull request, and that it is enabled for all users. Its pricing page lists no separate security price: reviews draw credits at $1 each. CodeRabbit instead includes PR Security Revie
+- SonarQube vs Greptile: which fits private repositories?
+- SonarQube applies fixed quality and security rules and can block a merge with a quality gate; Greptile writes contextual review comments using your repository as context. For private code, check where analysis runs: Greptile offers self-hosting only on Enterprise. Teams often use the rule engine as 
+- Is Greptile worth it, and how noisy are its comments?
+- PromptQuorum has not tested Greptile. Its published 82% catch rate counts only whether the seeded bug was found and ignores false positives and style comments, so it says nothing about noise. Run the 14-day Pro trial on recent pull requests and track the share of comments your developers act on and 
+- What is a good prompt for AI code review?
+- State the role, the scope, the context, the output format and a noise rule. For example: "You are a senior TypeScript engineer. Review only for logic bugs, missing edge cases and security vulnerabilities, not style. For each issue give severity, the line, the risk and a fix. If a category has no iss
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — vendor-run evaluation of five tools on 50 seeded bugs from five open-source repositories (July 2025); source of the 82% / 58% / 52% / 44% catch rates
+- [CodeRabbit pricing](https://www.coderabbit.ai/pricing) and [plan limits](https://docs.coderabbit.ai/management/plans) — per-review prices, Free plan, open-source access
+- [Greptile pricing](https://www.greptile.com/pricing) — Starter, Pro credits, review tiers, Enterprise self-hosting
+- [Cursor Bugbot documentation](https://cursor.com/docs/bugbot) — supported Git platforms and billing
+- [DigitalApplied. "AI Code Review Automation: Complete Guide"](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — overview of review tools and published vendor figures
+- [Greptile security review](https://www.greptile.com/security-check) — scan types on pull requests
+- [Greptile security practices](https://www.greptile.com/security) — self-hosting, LLM providers, AI-training opt-out
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — open-source benchmark of AI code reviewers
+- [Cursor Bugbot](https://cursor.com/bugbot) — average cost per review
+- [Grok, "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build) — ownership and product naming
+- [Graphite pricing](https://graphite.com/pricing) — plan prices and AI reviews
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) and [llama4](https://ollama.com/library/llama4) — download sizes and context windows
+- **In einem von Greptile im Juli 2025 durchgeführten Benchmark mit 50 eingebauten Bugs erkannte Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52% und CodeRabbit 44%. Da der Test vom Hersteller stammt, vergleichen Sie auch Preise, Plattformen und Self-Hosting und testen Sie zwei Tools an Ihren eigen
+- Sicherheitsprüfungen bei Pull Requests
+- **Höchste Erkennungsrate im von Greptile durchgeführten Test:** Greptile mit 82% (vom Hersteller durchgeführt, Juli 2025, 50 eingebaute Bugs) — Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44%
+- **Preismodelle unterscheiden sich:** CodeRabbit $1 pro Review bei Essentials ($3 bei Advanced); Greptile Pro $1 pro Review-Credit; Cursor Bugbot etwa $1,00–$1,50 pro Review; Snyk Code Team ab $25 pro Monat
+- **Kostenlose Optionen:** CodeRabbit für öffentliche Repositories, plus PR-Zusammenfassungen für private; Greptile Starter für einen Entwickler; Snyk Code Free (100 Tests pro Monat)
+- 52% Erkennungsrate im selben Benchmark. Code-Review in Copilot Pro, Pro+, Max, Business und Enterprise enthalten; Abrechnung in KI-Credits.
+- 44% Erkennungsrate im selben Benchmark. $1 pro Review bei Essentials, $3 bei Advanced. Kostenlos für öffentliche Repositories.
+- In diesem Benchmark nicht enthalten. Pro Team ab $30 pro Monat in gemeinsamen Credits; Enterprise ergänzt On-Prem- und Air-Gapped-Betrieb.
+- In einem von Greptile im Juli 2025 durchgeführten Benchmark (50 eingebaute Bugs) fanden KI-Reviewer 44–82%: Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44% — vom Hersteller durchgeführt, daher nur ein Richtwert
+- Die Abrechnung verlagert sich auf Preise pro Review: CodeRabbit verlangt $1 pro Review bei Essentials und $3 bei Advanced, Greptile Pro $1 pro Credit, Cursor Bugbot im Schnitt etwa $1,00–$1,50 pro Review; Snyk Code Team beginnt bei $25 pro Monat
+- CodeRabbit prüft öffentliche Repositories kostenlos, Greptile Starter ist für einen Entwickler gratis; Qodo bietet eine 14-tägige Testphase, aber keinen dauerhaften Gratis-Tarif
+- Das klassische Peer-Code-Review gehört oft zu den zeitaufwendigsten Aufgaben in Software-Entwicklungs-Workflows: Senior-Entwickler müssen zwischen ihrer eigenen Arbeit und der Bewertung fremden Codes hin- und herwechseln. KI-Code-Review-Tools integrieren sich direkt in CI/CD-Pipelines und Pull-Reque
+- In einem von Greptile im Juli 2025 durchgeführten Benchmark mit 50 eingebauten Bugs fand Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52% und CodeRabbit 44% (Standardeinstellungen, gehostete Tarife). Greptile verkauft eines der getesteten Tools, und unabhängige Ergebnisse können abweichen; lesen 
+- CodeRabbit rechnet für Neukunden jetzt pro Review ab: Essentials kostet $1 pro Review (bis 25 Dateien), Advanced $3 (bis 50 Dateien), Enterprise läuft über ein vertraglich zugesagtes Budget. Öffentliche Repositories werden kostenlos geprüft, und der Gratis-Tarif liefert für private Repositories PR-Z
+- Greptile Starter ist für einen aktiven Entwickler kostenlos (50 Credits pro Monat). Pro kennt keine Sitzplatzgebühren: Ein Credit kostet $1, ein Base-Review verbraucht 1 Credit, ein Plus-Review 3 und ein Apex-Review 10. Qodo Pro Team beginnt bei $30 pro Monat für 2.000 gemeinsam genutzte Credits (la
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Nutzungsbasiert, ca. $1,00–$1,50 pro Review
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- $1 pro Review (Essentials), $3 (Advanced)
+- Pro Team ab $30/Monat (Credits)
+- Gratis; Team ab $25/Monat
+- CodeRabbit und Greptile rechnen für Neukunden nach Nutzung ab: CodeRabbit pro Review ($1 bei Essentials, $3 bei Advanced), Greptile pro Credit ($1, gründlichere Reviews kosten mehr Credits). In Greptiles eigenem Benchmark vom Juli 2025 fand Greptile 82% der eingebauten Bugs, CodeRabbit 44%.
+- Dieser Abstand stammt aus einem Herstellertest mit Standardeinstellungen, der nur wertete, ob der bekannte Bug gefunden wurde, nicht die Falsch-Positiven. Er sagt also nichts Sicheres über Ihren Code aus. Die Kosten hängen von PR-Größe und Review-Tiefe ab: CodeRabbit zählt bei großen PRs und erneute
+- Qodo ist eine dritte Option: Pro Team beginnt bei $30 pro Monat für 2.000 gemeinsam genutzte Credits, mit 14-tägiger Testphase und ohne dauerhaften Gratis-Tarif. Unterstützt werden GitHub, GitLab, Bitbucket und Azure DevOps.
+- Für einen Test, den keiner der beiden Anbieter durchgeführt hat: Martian veröffentlicht den quelloffenen [Code Review Bench](https://withmartian.com/post/code-review-bench-v0) mit Offline- und laufend aktualisierter Online-Ansicht. CodeRabbit und Greptile haben ihn zu unterschiedlichen Zeitpunkten j
+- Öffentliche Repos gratis; PR-Zusammenfassungen privat
+- $1/Review; $3 bei Advanced
+- $1 pro Credit, keine Sitzplatzgebühr
+- 14 Tage Advanced, ohne Karte
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Dokumentiert (Self-Hosting)
+- **CodeRabbit** — Abrechnung pro Review ($1 Essentials, $3 Advanced), kostenlos für öffentliche Repositories, Self-Hosting in Enterprise. 44% in Greptiles Test.
+- **Qodo** — Pro Team ab $30 pro Monat in gemeinsam genutzten Credits, 14 Tage Testphase; GitHub, GitLab, Bitbucket und Azure DevOps; Enterprise ergänzt On-Prem- oder Air-Gapped-Betrieb, Gerrit und eigene LLM-Keys. Nicht in Greptiles Test.
+- **Cursor Bugbot** — nutzungsbasiert, im Schnitt etwa $1,00–$1,50 pro Review; GitHub, GitLab, Bitbucket und Azure DevOps Services, einschließlich GitHub Enterprise Server, selbst gehostetem GitLab und Bitbucket Data Center. 58% in Greptiles Test. Cursor gehört seit August 2026 zu SpaceX, die App heiß
+- **GitHub Copilot Code Review** — in Copilot Pro, Pro+, Max, Business und Enterprise enthalten, Abrechnung in KI-Credits (je nach Aufwandsstufe etwa $0,25 bis $10 pro Review). Fand 52% in Greptiles Test.
+- **Graphite Agent** — der KI-Reviewer von Graphite; der Team-Tarif nennt unbegrenzte KI-Reviews für $40 pro Nutzer und Monat (jährliche Abrechnung). Cursor kündigte die Übernahme von Graphite am 19. Dezember 2025 an.
+- Snyk-Code-Tarife ([snyk.io/plans](https://snyk.io/plans)): Free umfasst 100 Snyk-Code-Tests pro Monat; Team beginnt bei $25 pro Monat für Teams mit bis zu 10 Entwicklern (1.000 Tests pro Monat), wobei Preisübersichten Dritter eine Abrechnung pro aktivem Entwickler beschreiben, prüfen Sie daher die S
+- Sicherheitsprüfungen bei Pull Requests: Greptile vs CodeRabbit vs Qodo vs Snyk
+- Greptile und CodeRabbit ergänzen Pull Requests beide um eine Sicherheitsprüfung, verpacken sie aber unterschiedlich: Bei Greptile ist sie standardmäßig aktiv, CodeRabbit führt PR Security Review in Advanced und Enterprise. PromptQuorum hat keine der beiden Sicherheitsfunktionen getestet, und wir hab
+- Prüfen Sie den Umgang mit Daten, bevor Sie privaten Code verbinden. Greptile gibt an, anonymisierte Cloud-Kundendaten zum Training von Modellen nutzen zu dürfen, solange ein Admin dies nicht unter Data & Privacy abschaltet; siehe die [Sicherheitsseite](https://www.greptile.com/security). Für einen f
+- [Greptile](https://www.greptile.com/security-check)
+- Opengrep-Regeln, CVE-Abhängigkeiten, KI-Agent
+- Kein eigener Preis; verbraucht Review-Credits
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Schweregrad, Erreichbarkeit, Merge-Sperre
+- Advanced ($3 pro Review); Deep Scan extra
+- Agenten für kritische Fehler und Teamregeln
+- In den Credit-Reviews enthalten
+- [Snyk Code](https://snyk.io/plans/)
+- Code, Abhängigkeiten, Container, IaC
+- Gratis-Tarif; Team ab $25 pro Monat
+- **Greptile** — nur Enterprise („self-host in your own infrastructure“), Installation per Docker Compose oder Helm; den LLM-Anbieter konfigurieren Sie selbst. Unterstützt werden unter anderem GitHub Enterprise, GitLab Self-Managed, Bitbucket Data Center, Gitea und Perforce.
+- **Qodo** — Enterprise ergänzt Single-Tenant-SaaS, On-Prem- oder Air-Gapped-Betrieb, Gerrit-Unterstützung und eigene LLM-Keys.
+- KI-Code-Review-Tools können viele Stilkommentare liefern und dennoch kritische Bugs übersehen (im oben genannten Herstellertest fanden sie 44–82%), das erzeugt ein Problem der Kommentarmenge, das zum Einbruch der Akzeptanz bei Entwicklern führen kann.
+- Prompt Engineering ist die Praxis, KI-Anweisungen so zu strukturieren, dass die Modellausgabe eingegrenzt und gelenkt wird. Beim Code-Review ist ein expliziter Umfang einer der wichtigsten Hebel: Wenn Sie dem Modell genau sagen, welche Problemklassen es priorisieren soll, erzeugt es weniger Stilkomm
+- Eine der nützlichsten Zeilen, die Sie einem KI-Code-Review-Prompt hinzufügen können, lautet: „Kommentieren Sie NICHT Stil, Benennung oder Formatierung.“ Diese eine Einschränkung verringert das Kommentar-Rauschen und lenkt das Modell auf Logikfehler und Sicherheitsprobleme — die Befunde, die Produkti
+- Falsch-Positive (laut Quelle)
+- Falsch-Positive (laut Quelle)
+- Falsch-Positive (laut Quelle)
+- Falsch-Positive (laut Quelle)
+- Teams in China können offene Modelle wie Qwen3 (Alibaba) und DeepSeek lokal für das Code-Review einsetzen; beide verstehen chinesische Kommentare und Dokumentation, was bei mehrsprachigen Codebasen zählt. Teams in Japan, die unter den METI-Leitlinien zur Data Governance arbeiten, können Review-Workf
+- Kein Tool ist in jedem Test das genaueste. In einem Benchmark, den Greptile im Juli 2025 mit 50 Bugs aus fünf Open-Source-Repositories durchgeführt hat, fand Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52% und CodeRabbit 44% (Standardeinstellungen, gehostete Tarife). Da Greptile eines der getest
+- Wählen Sie Greptile, wenn die höchste Erkennungsrate bei eingebauten Bugs zählt: In Greptiles eigenem Test vom Juli 2025 waren es 82% gegenüber 44% bei CodeRabbit, und Pro rechnet über Prepaid-Credits zu je $1 ohne Sitzplatzgebühr ab. Wählen Sie CodeRabbit, wenn Sie kostenlose Reviews für öffentlich
+- Teilweise. CodeRabbit prüft öffentliche Repositories kostenlos, und der Gratis-Tarif liefert für private Repositories PR-Zusammenfassungen sowie Reviews in IDE und CLI; vollständige Reviews privater Pull Requests kosten $1 (Essentials) oder $3 (Advanced), mit 14 Tagen Testphase. Greptile Starter ist
+- Ja. Laut eigenen Angaben arbeitet Greptile mit GitHub, GitLab, Bitbucket und Cursor Origin, und die Preisseite nennt Bitbucket Data Center für selbst gehostete Enterprise-Installationen. Auch CodeRabbit, Qodo und Cursor Bugbot nennen Bitbucket-Unterstützung.
+- Die engsten Alternativen sind CodeRabbit, Qodo, Cursor Bugbot, GitHub Copilot Code Review und Graphite Agent (Cursor kündigte die Übernahme von Graphite am 19. Dezember 2025 an). In Greptiles Test vom Juli 2025 fand Bugbot 58%, Copilot 52% und CodeRabbit 44%; Qodo wurde nicht getestet. Wählen Sie na
+- Snyk Code ist ein Sicherheits-Scanner mit KI-Unterstützung, der Code in der IDE, in Pull Requests und in CI prüft. Die Tarifseite von Snyk nennt Echtzeit-Scans und Integrationen in Versionsverwaltungen, aber weder KI-Zusammenfassungen von Pull Requests noch allgemeines Code-Review. Der Gratis-Tarif 
+- Eine unabhängige Zahl, die für jedes Team gilt, haben wir nicht gefunden. Herstellerseiten zitieren einzelne Kunden, etwa eine Führungskraft aus der Entwicklung bei Rippling, laut der Cursor Bugbot 40% der Review-Zeit zurückgibt. In der Arbeit von Khaleefulla et al. (IJERT) berichten die Autoren für
+- Regelbasiertes SAST wendet feste Schwachstellensignaturen an: Die Ergebnisse sind reproduzierbar, das Zusammenspiel von Codepfaden kann aber unentdeckt bleiben. KI-Tools ergänzen kontextbezogenes Schlussfolgern, ihre Ausgabe kann jedoch von Lauf zu Lauf abweichen. sanj.dev bewertete Snyk Code, Semgr
+- Vergleiche Dritter wie sanj.dev bewerteten die Sicherheitstools Snyk Code, Semgrep Enterprise und CodeQL bei KI-generiertem Code mit 84–92/100 (nicht von PromptQuorum gemessen), und regelbasierte statische Analyse bleibt als schnelle Merge-Schranke nützlich. Ein KI-Reviewer bringt Kontext ein, seine
+- Ja. Devstral Small 2 (24B, Mistral AI, 15-GB-Download in Ollama) und Llama 4 Scout (67-GB-Download, 10M Kontext) lassen sich über Ollama auf eigener Hardware betreiben. Die Inferenz läuft dann lokal, sodass kein Code an einen Cloud-Reviewer geht; das kann den Verarbeitungsschritt bei Dritten erübrig
+- GitHub Copilot Code Review ist eine unkomplizierte Option, wenn Ihr Team bereits einen Copilot-Tarif bezahlt, der es enthält; abgerechnet wird in KI-Credits. CodeRabbit prüft öffentliche Repositories kostenlos, Greptile Starter ist für einen aktiven Entwickler gratis, Snyk Code Free umfasst 100 Test
+- CodeRabbit vs Snyk: Was brauche ich?
+- Sie lösen unterschiedliche Aufgaben. CodeRabbit ist ein PR-Reviewer, der Logik, Design und bei Advanced auch Sicherheitsbefunde kommentiert; Snyk Code ist ein Sicherheits-Scanner, ergänzt um Snyks Scans für Abhängigkeiten, Container und Infrastructure-as-Code. Wenn Sie nur eines wählen können: Snyk 
+- Postet Greptiles Security Review Befunde in Pull Requests, und was kostet es?
+- Ja. Laut Greptile kombiniert die Sicherheitsprüfung Opengrep-Regelscans, CVE-Prüfungen der Abhängigkeiten und einen KI-Agenten bei jedem Pull Request und ist für alle Nutzer aktiviert. Die Preisseite nennt keinen eigenen Sicherheitspreis: Reviews verbrauchen Credits zu je $1. CodeRabbit führt PR Sec
+- SonarQube vs Greptile: Was passt zu privaten Repositories?
+- SonarQube wendet feste Qualitäts- und Sicherheitsregeln an und kann einen Merge per Quality Gate blockieren; Greptile schreibt kontextbezogene Review-Kommentare mit Ihrem Repository als Kontext. Prüfen Sie bei privatem Code, wo die Analyse läuft: Greptile bietet Self-Hosting nur in Enterprise. Teams
+- Lohnt sich Greptile, und wie viel Rauschen erzeugen die Kommentare?
+- PromptQuorum hat Greptile nicht getestet. Die veröffentlichte Erkennungsrate von 82% zählt nur, ob der eingebaute Bug gefunden wurde, und ignoriert Falsch-Positive und Stilkommentare, sagt also nichts über das Rauschen. Testen Sie Pro 14 Tage an aktuellen Pull Requests und verfolgen Sie den Anteil u
+- Wie sieht ein guter Prompt für KI-Code-Review aus?
+- Nennen Sie Rolle, Umfang, Kontext, Ausgabeformat und eine Rauschregel. Zum Beispiel: „Sie sind Senior-TypeScript-Entwickler. Prüfen Sie nur auf Logikfehler, fehlende Randfälle und Sicherheitslücken, nicht auf Stil. Nennen Sie je Befund Schweregrad, Zeile, Risiko und Korrektur. Hat eine Kategorie kei
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — vom Hersteller durchgeführte Bewertung von fünf Tools anhand von 50 eingebauten Bugs aus fünf Open-Source-Repositories (Juli 2025); Quelle der Erkennungsraten 82% / 58% / 52% / 44%
+- [CodeRabbit Preise](https://www.coderabbit.ai/pricing) und [Tariflimits](https://docs.coderabbit.ai/management/plans) — Preise pro Review, Gratis-Tarif, Open-Source-Zugang
+- [Greptile Preise](https://www.greptile.com/pricing) — Starter, Pro-Credits, Review-Stufen, Enterprise-Self-Hosting
+- [Cursor-Bugbot-Dokumentation](https://cursor.com/docs/bugbot) — unterstützte Git-Plattformen und Abrechnung
+- [DigitalApplied. „AI Code Review Automation: Complete Guide“](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — Überblick über Review-Tools und veröffentlichte Herstellerzahlen
+- [Greptile Security Review](https://www.greptile.com/security-check) — Scan-Arten bei Pull Requests
+- [Greptile Sicherheitspraxis](https://www.greptile.com/security) — Self-Hosting, LLM-Anbieter, Opt-out vom KI-Training
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — quelloffener Benchmark für KI-Code-Reviewer
+- [Cursor Bugbot](https://cursor.com/bugbot) — durchschnittliche Kosten pro Review
+- [Grok, „Cursor is now Grok Build“](https://grok.com/news/cursor-is-now-grok-build) — Eigentümer und Produktname
+- [Graphite Preise](https://graphite.com/pricing) — Tarife und KI-Reviews
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) und [llama4](https://ollama.com/library/llama4) — Downloadgrößen und Kontextfenster
+- **En el benchmark de Greptile de julio de 2025 (50 bugs sembrados), Greptile detectó el 82 %, Cursor Bugbot el 58 %, GitHub Copilot el 52 % y CodeRabbit el 44 %. Al ser de un proveedor, compara también precios, plataformas y autohospedaje.**
+- Controles de seguridad en los pull requests
+- **Mayor detección en la prueba ejecutada por Greptile:** Greptile con el 82 % (ejecutada por el proveedor, julio de 2025, 50 bugs sembrados) — Cursor Bugbot 58 %, GitHub Copilot 52 %, CodeRabbit 44 %
+- **Los modelos de precio difieren:** CodeRabbit $1 por revisión en Essentials ($3 en Advanced); Greptile Pro $1 por crédito de revisión; Cursor Bugbot unos $1.00–$1.50 por revisión; Snyk Code Team desde $25 al mes
+- **Opciones gratuitas:** CodeRabbit en repositorios públicos, y resúmenes de PR en los privados; Greptile Starter para un desarrollador; Snyk Code Free (100 análisis al mes)
+- 52 % de detección en el mismo benchmark. Revisión de código incluida en Copilot Pro, Pro+, Max, Business y Enterprise; facturada en créditos de IA.
+- 44% de detección en el mismo benchmark. $1 por revisión en Essentials, $3 en Advanced. Gratis en repositorios públicos.
+- No incluida en ese benchmark. Pro Team desde $30 al mes en créditos compartidos; Enterprise añade despliegue on-prem y aislado.
+- En un benchmark de julio de 2025 ejecutado por Greptile (50 bugs sembrados), los revisores de IA detectaron entre el 44 y el 82 %: Greptile 82 %, Cursor Bugbot 58 %, GitHub Copilot 52 %, CodeRabbit 44 % — ejecutada por el proveedor, por lo que solo es orientativa
+- El cobro se ha movido hacia el pago por revisión: CodeRabbit cobra $1 por revisión en Essentials y $3 en Advanced, Greptile Pro $1 por crédito, Cursor Bugbot unos $1.00–$1.50 por revisión de media; Snyk Code Team parte de $25 al mes
+- CodeRabbit revisa gratis los repositorios públicos y Greptile Starter es gratis para un desarrollador; Qodo ofrece 14 días de prueba, pero no un plan gratuito permanente
+- La revisión de código por pares tradicional suele ser una de las tareas que más tiempo consumen en los flujos de trabajo de desarrollo de software, y obliga a los ingenieros senior a cambiar de contexto entre su propio trabajo y la evaluación del código de otros. Las herramientas de revisión de códi
+- En un benchmark de julio de 2025 ejecutado por Greptile sobre 50 bugs sembrados, Greptile detectó el 82 %, Cursor Bugbot el 58 %, GitHub Copilot el 52 % y CodeRabbit el 44 % (configuración por defecto, planes alojados). Greptile vende una de las herramientas evaluadas y los resultados independientes
+- CodeRabbit ahora cobra a los clientes nuevos por revisión: Essentials cuesta $1 por revisión (hasta 25 archivos), Advanced $3 (hasta 50 archivos) y Enterprise consume un presupuesto comprometido. Los repositorios públicos se revisan gratis, y el plan Free ofrece en los privados resúmenes de PR y rev
+- Greptile Starter es gratis para un desarrollador activo (50 créditos al mes). Pro no cobra por puesto: cada crédito cuesta $1, y una revisión Base usa 1 crédito, una Plus 3 y una Apex 10. Qodo Pro Team parte de $30 al mes por 2,000 créditos compartidos (unas 19 revisiones de PR, según Qodo) y no tie
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Por uso, unos $1.00–$1.50 por revisión
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- $1 por revisión (Essentials), $3 (Advanced)
+- Pro Team desde $30/mes (créditos)
+- Gratis; Team desde $25/mes
+- CodeRabbit y Greptile cobran a los clientes nuevos según el uso: CodeRabbit por revisión ($1 en Essentials, $3 en Advanced) y Greptile por crédito ($1, las revisiones más profundas consumen más). En el benchmark propio de Greptile de julio de 2025, Greptile detectó el 82% de los errores sembrados y 
+- Esa diferencia viene de una prueba del propio proveedor con la configuración por defecto, que solo puntuaba si se detectaba el error conocido, no los falsos positivos, así que no predice los resultados en tu código. El coste depende del tamaño del PR y de la profundidad: CodeRabbit cuenta revisiones
+- Qodo es una tercera opción: Pro Team parte de $30 al mes por 2,000 créditos compartidos, con 14 días de prueba y sin plan gratuito permanente. Admite GitHub, GitLab, Bitbucket y Azure DevOps.
+- Para una prueba que no haya hecho ninguno de los dos proveedores, Martian publica el [Code Review Bench](https://withmartian.com/post/code-review-bench-v0) de código abierto, con vistas offline y en línea actualizadas. CodeRabbit y Greptile lo han citado a su favor en fechas distintas, así que consu
+- Repos públicos gratis; resúmenes en privados
+- Starter: 1 desarrollador, 50 créditos/mes
+- $1/revisión; $3 en Advanced
+- $1 por crédito, sin cuota por puesto
+- 14 días de Advanced, sin tarjeta
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Documentado (autoalojado)
+- **CodeRabbit** — pago por revisión ($1 Essentials, $3 Advanced), gratis en repositorios públicos, autoalojamiento en Enterprise. Detectó el 44% en la prueba de Greptile.
+- **Qodo** — Pro Team desde $30 al mes en créditos compartidos, 14 días de prueba; GitHub, GitLab, Bitbucket y Azure DevOps; Enterprise añade despliegue on-prem o aislado, Gerrit y tus propias claves de LLM. No está en la prueba de Greptile.
+- **Cursor Bugbot** — por uso, unos $1.00–$1.50 por revisión de media; GitHub, GitLab, Bitbucket y Azure DevOps Services, incluidos GitHub Enterprise Server, GitLab autoalojado y Bitbucket Data Center. Detectó el 58% en la prueba de Greptile. Cursor pertenece a SpaceX desde agosto de 2026 y su aplicac
+- **GitHub Copilot code review** — incluido en Copilot Pro, Pro+, Max, Business y Enterprise, facturado en créditos de IA (unos $0.25 a $10 por revisión según el nivel de esfuerzo). Detectó el 52 % en la prueba de Greptile.
+- **Graphite Agent** — el revisor de IA de Graphite; su plan Team indica revisiones de IA ilimitadas por $40 por usuario al mes (facturación anual). Cursor anunció la compra de Graphite el 19 de diciembre de 2025.
+- Planes de Snyk Code ([snyk.io/plans](https://snyk.io/plans)): Free incluye 100 análisis de Snyk Code al mes; Team parte de $25 al mes para equipos de hasta 10 desarrolladores (1,000 análisis al mes), y las guías de precios de terceros lo describen como cobro por desarrollador activo, así que revisa 
+- Seguridad en los pull requests: Greptile vs CodeRabbit vs Qodo vs Snyk
+- Greptile y CodeRabbit añaden revisión de seguridad a los pull requests, pero la empaquetan de forma distinta: Greptile la activa por defecto y CodeRabbit incluye PR Security Review en Advanced y Enterprise. PromptQuorum no ha probado ninguna de las dos funciones de seguridad, y no hemos encontrado u
+- Comprueba el tratamiento de los datos antes de conectar código privado. Greptile indica que puede entrenar modelos con datos anonimizados de clientes de la nube salvo que un administrador lo desactive en Data & Privacy; consulta su [página de seguridad](https://www.greptile.com/security). Para una c
+- [Greptile](https://www.greptile.com/security-check)
+- Reglas Opengrep, CVE de dependencias, IA
+- Sin precio aparte; usa créditos de revisión
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Gravedad, alcanzabilidad, bloqueo de merge
+- Advanced ($3 por revisión); Deep Scan aparte
+- Agentes para fallos críticos y reglas
+- Incluido en las revisiones por créditos
+- [Snyk Code](https://snyk.io/plans/)
+- Código, dependencias, contenedores, IaC
+- Plan gratis; Team desde $25 al mes
+- **Greptile** — solo Enterprise ("self-host in your own infrastructure"), con Docker Compose o Helm; tú configuras el proveedor de LLM. Admite entre otros GitHub Enterprise, GitLab Self-Managed, Bitbucket Data Center, Gitea y Perforce.
+- **Qodo** — Enterprise añade SaaS de inquilino único, despliegue on-prem o aislado, soporte para Gerrit y tus propias claves de LLM.
+- Las herramientas de revisión de código con IA pueden generar muchos comentarios de estilo y aun así pasar por alto bugs críticos (detectaron el 44–82 % en la prueba del proveedor descrita arriba), lo que crea un problema de volumen de comentarios que puede provocar el colapso de la adopción por part
+- El prompt engineering es la práctica de estructurar instrucciones de IA para restringir y dirigir la salida del modelo. Para la revisión de código, una de las variables más importantes es el alcance explícito: cuando le dices al modelo exactamente qué clases de problemas priorizar, produce menos com
+- Una de las líneas más útiles que puedes añadir a cualquier prompt de revisión de código con IA es: "NO comentes sobre estilo, nombres o formato." Esta única restricción reduce el ruido de comentarios y orienta al modelo hacia bugs de lógica y problemas de seguridad — los hallazgos que realmente prev
+- Falsos positivos (según la fuente)
+- Falsos positivos (según la fuente)
+- Falsos positivos (según la fuente)
+- Falsos positivos (según la fuente)
+- Los equipos en China pueden usar modelos de pesos abiertos como Qwen3 (Alibaba) y DeepSeek desplegados en local para revisar código; ambos admiten comentarios y documentación en chino, algo importante en bases de código multilingües. Los equipos en Japón que siguen las directrices de gobernanza de d
+- Ninguna herramienta es la más precisa en todas las pruebas. En un benchmark de julio de 2025 ejecutado por Greptile sobre 50 bugs de cinco repositorios de código abierto, Greptile detectó el 82 %, Cursor Bugbot el 58 %, GitHub Copilot el 52 % y CodeRabbit el 44 % (configuración por defecto, planes a
+- Elige Greptile si lo que más pesa es la detección de errores sembrados: en su propia prueba de julio de 2025 alcanzó el 82% frente al 44% de CodeRabbit, y Pro cobra créditos prepagados de $1 sin cuota por puesto. Elige CodeRabbit si quieres revisiones gratis en repositorios públicos, precios fijos p
+- En parte. CodeRabbit revisa gratis los repositorios públicos, y su plan Free da a los privados resúmenes de PR y revisiones en el IDE y la CLI; las revisiones completas de PR privados cuestan $1 (Essentials) o $3 (Advanced), con 14 días de prueba. Greptile Starter es gratis para un desarrollador act
+- Sí. Según sus propios materiales, Greptile funciona con GitHub, GitLab, Bitbucket y Cursor Origin, y su página de precios incluye Bitbucket Data Center en las implantaciones Enterprise autoalojadas. CodeRabbit, Qodo y Cursor Bugbot también indican compatibilidad con Bitbucket.
+- Las alternativas más cercanas son CodeRabbit, Qodo, Cursor Bugbot, la revisión de código de GitHub Copilot y Graphite Agent (Cursor anunció la compra de Graphite el 19 de diciembre de 2025). En la prueba de Greptile de julio de 2025, Bugbot detectó el 58%, Copilot el 52% y CodeRabbit el 44%; Qodo no
+- Snyk Code es un analizador de seguridad con ayuda de IA que revisa el código en el IDE, en los pull requests y en CI. La página de planes de Snyk menciona análisis en tiempo real e integraciones con gestores de código, pero no resúmenes de PR ni revisión general de código con IA. El plan Free incluy
+- No hemos encontrado una cifra independiente válida para cualquier equipo. Las páginas de los proveedores citan clientes concretos, por ejemplo un responsable de ingeniería de Rippling que dice que Cursor Bugbot ayuda a recuperar el 40% del tiempo de revisión. En el artículo de Khaleefulla et al. (IJ
+- El SAST por reglas aplica firmas fijas de vulnerabilidades: los resultados son repetibles, pero puede pasar por alto cómo interactúan las rutas del código. Las herramientas con IA añaden razonamiento contextual, aunque su salida puede variar entre ejecuciones. sanj.dev puntuó a Snyk Code, Semgrep En
+- Comparativas de terceros como la de sanj.dev puntuaron las herramientas de seguridad Snyk Code, Semgrep Enterprise y CodeQL con 84–92/100 en código generado por IA (no medido por PromptQuorum), y el análisis estático por reglas sigue siendo útil como barrera rápida antes del merge. Un revisor de IA 
+- Sí. Devstral Small 2 (24B, Mistral AI, descarga de 15 GB en Ollama) y Llama 4 Scout (descarga de 67 GB, contexto de 10M) pueden ejecutarse en tu propio hardware con Ollama. La inferencia ocurre entonces en local, así que el código no se envía a un revisor en la nube; esto puede eliminar el tratamien
+- La revisión de código de GitHub Copilot es una opción sencilla si tu equipo ya paga un plan de Copilot que la incluye; se factura en créditos de IA. CodeRabbit revisa gratis los repositorios públicos, Greptile Starter es gratis para un desarrollador activo, Snyk Code Free incluye 100 análisis al mes
+- CodeRabbit vs Snyk: ¿cuál necesito?
+- Resuelven problemas distintos. CodeRabbit es un revisor de pull requests que comenta lógica, diseño y, en Advanced, hallazgos de seguridad; Snyk Code es un analizador de seguridad que se suma a los análisis de Snyk para dependencias, contenedores e infraestructura como código. Si solo puedes elegir 
+- ¿La revisión de seguridad de Greptile publica hallazgos en los pull requests y cuánto cuesta?
+- Sí. Greptile indica que su revisión de seguridad combina análisis con reglas Opengrep, comprobación de CVE en dependencias y un agente de IA en cada pull request, y que está activada para todos los usuarios. Su página de precios no muestra un precio aparte: las revisiones consumen créditos de $1. Co
+- SonarQube vs Greptile: ¿cuál encaja en repositorios privados?
+- SonarQube aplica reglas fijas de calidad y seguridad y puede bloquear un merge con un quality gate; Greptile escribe comentarios contextuales usando tu repositorio. Con código privado, comprueba dónde se hace el análisis: Greptile solo ofrece autoalojamiento en Enterprise. Muchos equipos usan el mot
+- ¿Merece la pena Greptile y cuánto ruido generan sus comentarios?
+- PromptQuorum no ha probado Greptile. Su tasa publicada del 82% solo cuenta si se encontró el error sembrado e ignora falsos positivos y comentarios de estilo, así que no dice nada sobre el ruido. Usa los 14 días de prueba de Pro con pull requests recientes y registra qué parte de los comentarios se 
+- ¿Cuál es un buen prompt para revisar código con IA?
+- Indica el rol, el alcance, el contexto, el formato de salida y una regla contra el ruido. Por ejemplo: "Eres un ingeniero sénior de TypeScript. Revisa solo errores lógicos, casos límite sin cubrir y vulnerabilidades, no el estilo. Para cada problema indica gravedad, línea, riesgo y corrección. Si un
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — evaluación ejecutada por el proveedor de cinco herramientas sobre 50 bugs sembrados de cinco repositorios de código abierto (julio de 2025); fuente de las tasas de detección del 82 % / 58 % / 52 % / 44 %
+- [Precios de CodeRabbit](https://www.coderabbit.ai/pricing) y [límites de los planes](https://docs.coderabbit.ai/management/plans) — precio por revisión, plan Free, acceso de código abierto
+- [Precios de Greptile](https://www.greptile.com/pricing) — Starter, créditos Pro, niveles de revisión, autoalojamiento Enterprise
+- [Documentación de Cursor Bugbot](https://cursor.com/docs/bugbot) — plataformas Git admitidas y facturación
+- [DigitalApplied. "AI Code Review Automation: Complete Guide"](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — panorama de herramientas y cifras publicadas por proveedores
+- [Revisión de seguridad de Greptile](https://www.greptile.com/security-check) — tipos de análisis en pull requests
+- [Prácticas de seguridad de Greptile](https://www.greptile.com/security) — autoalojamiento, proveedores de LLM, exclusión del entrenamiento de IA
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — benchmark abierto de revisores de código con IA
+- [Cursor Bugbot](https://cursor.com/bugbot) — coste medio por revisión
+- [Grok, "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build) — propietario y nombre del producto
+- [Precios de Graphite](https://graphite.com/pricing) — planes y revisiones de IA
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) y [llama4](https://ollama.com/library/llama4) — tamaños de descarga y ventanas de contexto
+- **في اختبار أجرته Greptile في يوليو 2025 على 50 خطأً مزروعًا، اكتشفت Greptile نسبة 82% وCursor Bugbot نسبة 58% وGitHub Copilot نسبة 52% وCodeRabbit نسبة 44%. وبما أن الاختبار من المزوِّد، قارن أيضًا الأسعار والمنصات والاستضافة الذاتية، وجرّب أداتين على طلبات الدمج الخاصة بك.**
+- فحوص الأمان في طلبات الدمج
+- **أعلى معدل اكتشاف في اختبار أجرته Greptile:** Greptile بنسبة 82٪ (أجراه المزوِّد نفسه، يوليو 2025، 50 خطأً مزروعًا) — Cursor Bugbot بنسبة 58٪، وGitHub Copilot بنسبة 52٪، وCodeRabbit بنسبة 44٪
+- **نماذج التسعير مختلفة:** CodeRabbit بسعر $1 للمراجعة في Essentials ($3 في Advanced)؛ وGreptile Pro بسعر $1 لرصيد المراجعة؛ وCursor Bugbot نحو $1.00–$1.50 للمراجعة؛ وSnyk Code Team ابتداءً من $25 شهرياً
+- **خيارات مجانية:** CodeRabbit للمستودعات العامة مع ملخصات طلبات الدمج للخاصة؛ وGreptile Starter لمطور واحد؛ وSnyk Code Free (100 فحص شهرياً)
+- معدل اكتشاف 52٪ في المعيار نفسه. مراجعة الكود مضمَّنة في Copilot Pro وPro+ وMax وBusiness وEnterprise؛ تُحتسب بأرصدة الذكاء الاصطناعي.
+- معدل اكتشاف 44% في المعيار نفسه. $1 للمراجعة في Essentials و$3 في Advanced. مجاني للمستودعات العامة.
+- لم يشملها المعيار. Pro Team من $30 شهرياً بأرصدة مشتركة؛ وتضيف Enterprise النشر المحلي والمعزول.
+- في معيار أجرته Greptile في يوليو 2025 (50 خطأً مزروعًا) اكتشف المراجعون بالذكاء الاصطناعي ما بين 44 و82٪: Greptile 82٪، وCursor Bugbot 58٪، وGitHub Copilot 52٪، وCodeRabbit 44٪ — اختبار أجراه المزوِّد، لذا هو مؤشر اتجاهي فقط
+- اتجه التسعير نحو الدفع لكل مراجعة: يتقاضى CodeRabbit $1 للمراجعة في Essentials و$3 في Advanced، وGreptile Pro $1 للرصيد، وCursor Bugbot نحو $1.00–$1.50 للمراجعة في المتوسط؛ ويبدأ Snyk Code Team من $25 شهرياً
+- يراجع CodeRabbit المستودعات العامة مجاناً، وGreptile Starter مجاني لمطور واحد؛ أما Qodo فله فترة تجريبية 14 يوماً دون خطة مجانية دائمة
+- مراجعة الكود من الأقران التقليدية غالبًا ما تكون من أكثر المهام استهلاكًا للوقت في سير عمل تطوير البرمجيات، تتطلب من المهندسين الكبار تبديل السياق بين عملهم الخاص وتقييم كود الآخرين. تندمج أدوات مراجعة الكود بالذكاء الاصطناعي مباشرةً في خطوط CI/CD وسير عمل طلبات السحب — GitHub وGitLab وBitbucket وAz
+- في معيار أجرته Greptile في يوليو 2025 على 50 خطأً مزروعًا، اكتشفت Greptile ‏82٪، وCursor Bugbot ‏58٪، وGitHub Copilot ‏52٪، وCodeRabbit ‏44٪ (بالإعدادات الافتراضية والخطط المستضافة). تبيع Greptile إحدى الأدوات المختبَرة وقد تختلف النتائج المستقلة، لذا اقرأ الأرقام بوصفها مؤشرًا اتجاهيًا لا حكمًا نها
+- بات CodeRabbit يحاسب العملاء الجدد لكل مراجعة: تكلفة Essentials $1 للمراجعة (حتى 25 ملفاً)، وAdvanced $3 (حتى 50 ملفاً)، ويستهلك Enterprise ميزانية متعاقداً عليها. تُراجَع المستودعات العامة مجاناً، وتقدم خطة Free للمستودعات الخاصة ملخصات طلبات الدمج ومراجعات داخل بيئة التطوير وسطر الأوامر. تحتفظ اشت
+- خطة Greptile Starter مجانية لمطور نشط واحد (50 رصيداً شهرياً). ولا رسوم مقاعد في Pro: الرصيد بـ$1، وتستهلك مراجعة Base رصيداً واحداً، وPlus ثلاثة، وApex عشرة. تبدأ Qodo Pro Team من $30 شهرياً مقابل 2,000 رصيد مشترك (نحو 19 مراجعة وفق Qodo) دون خطة مجانية دائمة. وتتوفر مراجعة الكود في GitHub Copilot 
+- GitHub، GitLab، Bitbucket، Cursor Origin
+- حسب الاستخدام، نحو $1.00–$1.50 للمراجعة
+- GitHub، GitLab، Azure DevOps، Bitbucket
+- $1 للمراجعة (Essentials)، $3 (Advanced)
+- Pro Team من $30 شهرياً (أرصدة)
+- مجاني؛ Team من $25 شهرياً
+- يحاسب CodeRabbit وGreptile العملاء الجدد حسب الاستخدام: CodeRabbit لكل مراجعة ($1 في Essentials و$3 في Advanced)، وGreptile لكل رصيد ($1، وتستهلك المراجعات الأعمق أكثر). وفي اختبار Greptile نفسها في يوليو 2025، اكتشف Greptile ‏82% من الأخطاء المزروعة وCodeRabbit ‏44%.
+- هذا الفارق ناتج عن اختبار أجراه البائع بالإعدادات الافتراضية ولم يحتسب إلا اكتشاف الخطأ المعروف دون الإيجابيات الكاذبة، لذا لا يتنبأ بالنتائج على كودك. وتعتمد التكلفة على حجم طلب الدمج وعمق المراجعة: يحتسب CodeRabbit مراجعات إضافية للطلبات الكبيرة وإعادة المراجعة، ويتقاضى Greptile أرصدة أكثر في Plus
+- Qodo خيار ثالث: تبدأ Pro Team من $30 شهرياً مقابل 2,000 رصيد مشترك، مع تجربة 14 يوماً ودون خطة مجانية دائمة. وتدعم GitHub وGitLab وBitbucket وAzure DevOps.
+- للحصول على اختبار لم يجرِه أي من البائعَين، تنشر Martian معيار [Code Review Bench](https://withmartian.com/post/code-review-bench-v0) مفتوح المصدر بعرضين: غير متصل ومباشر محدَّث. وقد استشهد كل من CodeRabbit وGreptile به لصالحه في تواريخ مختلفة، فاطّلع على الترتيب الحالي بنفسك.
+- العامة مجانية؛ ملخصات للخاصة
+- Starter: مطور واحد، 50 رصيداً شهرياً
+- $1 للمراجعة؛ $3 في Advanced
+- 14 يوماً من Advanced دون بطاقة
+- GitHub، GitLab، Azure DevOps، Bitbucket
+- GitHub، GitLab، Bitbucket، Cursor Origin
+- **CodeRabbit** — دفع لكل مراجعة ($1 في Essentials و$3 في Advanced)، مجاني للمستودعات العامة، واستضافة ذاتية في Enterprise. سجّل 44% في اختبار Greptile.
+- **Qodo** — تبدأ Pro Team من $30 شهرياً بأرصدة مشتركة، مع تجربة 14 يوماً؛ تدعم GitHub وGitLab وBitbucket وAzure DevOps؛ وتضيف Enterprise النشر المحلي أو المعزول وGerrit ومفاتيح LLM الخاصة بك. لم يشملها اختبار Greptile.
+- **Cursor Bugbot** — حسب الاستخدام، نحو $1.00–$1.50 للمراجعة في المتوسط؛ يدعم GitHub وGitLab وBitbucket وAzure DevOps Services، ومنها GitHub Enterprise Server وGitLab المستضاف ذاتياً وBitbucket Data Center. سجّل 58% في اختبار Greptile. انتقلت ملكية Cursor إلى SpaceX في أغسطس 2026، وأصبح اسم تطبيقها G
+- **مراجعة الكود في GitHub Copilot** — مضمَّنة في Copilot Pro وPro+ وMax وBusiness وEnterprise، وتُحتسب بأرصدة الذكاء الاصطناعي (نحو ⁨$0.25⁩ إلى ⁨$10⁩ للمراجعة حسب مستوى الجهد). اكتشفت 52٪ في اختبار Greptile.
+- **Graphite Agent** — مراجع الذكاء الاصطناعي من Graphite؛ وتذكر خطة Team مراجعات غير محدودة بسعر $40 للمستخدم شهرياً (فوترة سنوية). وأعلنت Cursor استحواذها على Graphite في 19 ديسمبر 2025.
+- خطط Snyk Code ([snyk.io/plans](https://snyk.io/plans)): تشمل Free ‏100 فحص Snyk Code شهرياً؛ وتبدأ Team من $25 شهرياً للفرق حتى 10 مطورين (1,000 فحص شهرياً)، وتصفها أدلة تسعير من أطراف ثالثة بأنها تُحتسب لكل مطور مساهم، فتحقق من الإجمالي قبل الدفع؛ وتعمل Enterprise بالأرصدة. وتغطي الخطتان أيضاً فحص 
+- أمان طلبات الدمج: Greptile وCodeRabbit وQodo وSnyk
+- يضيف كل من Greptile وCodeRabbit مراجعة أمنية لطلبات الدمج لكن بطريقة مختلفة: تفعّلها Greptile افتراضياً، ويدرج CodeRabbit ميزة PR Security Review في Advanced وEnterprise. لم تختبر PromptQuorum أياً من الميزتين الأمنيتين، ولم نجد معياراً مستقلاً يقارن قدرتهما على اكتشاف الثغرات.
+- تحقق من معالجة البيانات قبل ربط كود خاص. تذكر Greptile أنها قد تدرّب النماذج على بيانات عملاء السحابة بعد إزالة التعريف ما لم يعطّل المسؤول ذلك من Data & Privacy؛ راجع [صفحة الأمان](https://www.greptile.com/security). وللمقارنة العادلة، افتح في كل أداة طلبات الدمج القديمة نفسها التي غيّرت المصادقة أ
+- [Greptile](https://www.greptile.com/security-check)
+- قواعد Opengrep وثغرات CVE ووكيل ذكاء اصطناعي
+- لا سعر منفصل؛ تستهلك أرصدة المراجعة
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- الخطورة وقابلية الوصول ومنع الدمج
+- Advanced ‏($3 للمراجعة)؛ Deep Scan إضافي
+- وكلاء للأخطاء الحرجة وقواعد الفريق
+- ضمن المراجعات القائمة على الأرصدة
+- [Snyk Code](https://snyk.io/plans/)
+- الكود والتبعيات والحاويات وIaC
+- طبقة مجانية؛ Team من $25 شهرياً
+- **Greptile** — في Enterprise فقط ("self-host in your own infrastructure")، عبر Docker Compose أو Helm، وتضبط أنت مزود LLM. ومن المنصات المدعومة GitHub Enterprise وGitLab Self-Managed وBitbucket Data Center وGitea وPerforce.
+- **Qodo** — تضيف Enterprise خدمة SaaS أحادية المستأجر، والنشر المحلي أو المعزول، ودعم Gerrit، ومفاتيح LLM الخاصة بك.
+- قد تكتب أدوات مراجعة الكود بالذكاء الاصطناعي تعليقات أسلوبية كثيرة وتفوتها أخطاء حرجة (اكتشفت 44–82٪ في اختبار المزوِّد أعلاه)، مما يخلق مشكلة حجم تعليقات قد تتسبب في انهيار تبني المطورين.
+- هندسة التعليمات هي ممارسة هيكلة تعليمات الذكاء الاصطناعي لتقييد مخرجات النموذج وتوجيهها. لمراجعة الكود، من أهم المتغيرات النطاقُ الصريح: حين تخبر النموذج بالضبط ما فئات المشكلات التي تُعطيها أولوية، يُنتج تعليقات أسلوبية أقل ونتائج منطق وأمان أكثر.
+- من أنفع الأسطر التي يمكنك إضافتها لأي تعليمة مراجعة كود بالذكاء الاصطناعي هو: "لا تُعلِّق على الأسلوب أو الأسماء أو التنسيق." هذا القيد الواحد يُقلِّل ضوضاء التعليقات ويوجّه النموذج نحو أخطاء المنطق ومشكلات الأمان — النتائج التي تمنع فعليًا حوادث الإنتاج.
+- الإيجابيات الكاذبة (حسب المصدر)
+- الإيجابيات الكاذبة (حسب المصدر)
+- الإيجابيات الكاذبة (حسب المصدر)
+- الإيجابيات الكاذبة (حسب المصدر)
+- يمكن للفرق في الصين استخدام نماذج مفتوحة الأوزان مثل Qwen3 (Alibaba) وDeepSeek منشورة محلياً لمراجعة الكود؛ وكلاهما يدعم التعليقات والتوثيق بالصينية، وهو مهم لقواعد الكود متعددة اللغات. ويمكن للفرق في اليابان الملتزمة بإرشادات METI لحوكمة البيانات تشغيل مسارات مراجعة محلية عبر Ollama باستخدام Llama 
+- لا توجد أداة هي الأدق في كل اختبار. في معيار أجرته Greptile في يوليو 2025 على 50 خطأً من خمسة مستودعات مفتوحة المصدر، اكتشفت Greptile ‏82٪، وCursor Bugbot ‏58٪، وGitHub Copilot ‏52٪، وCodeRabbit ‏44٪ (بالإعدادات الافتراضية والخطط المستضافة). ولأن Greptile تبيع إحدى الأدوات المختبَرة وقد تختلف النتائ
+- اختر Greptile إذا كان معدل اكتشاف الأخطاء المزروعة هو الأهم: سجّل 82% مقابل 44% لـCodeRabbit في اختبار Greptile نفسها في يوليو 2025، وتحاسب Pro بأرصدة مدفوعة مسبقاً بـ$1 دون رسوم مقاعد. واختر CodeRabbit إذا أردت مراجعة مجانية للمستودعات العامة، أو سعراً ثابتاً للمراجعة ($1 في Essentials و$3 في Advan
+- جزئياً. يراجع CodeRabbit المستودعات العامة مجاناً، وتمنح خطة Free المستودعات الخاصة ملخصات طلبات الدمج ومراجعات في بيئة التطوير وسطر الأوامر؛ وتكلف المراجعة الكاملة لطلب خاص $1 (Essentials) أو $3 (Advanced) مع تجربة 14 يوماً. خطة Greptile Starter مجانية لمطور نشط واحد مع 50 رصيداً شهرياً؛ ورصيد Pro 
+- نعم. تفيد مواد Greptile بأنها تعمل مع GitHub وGitLab وBitbucket وCursor Origin، وتذكر صفحة أسعارها Bitbucket Data Center ضمن نشر Enterprise المستضاف ذاتياً. كما يعلن CodeRabbit وQodo وCursor Bugbot دعم Bitbucket.
+- أقرب البدائل: CodeRabbit وQodo وCursor Bugbot ومراجعة الكود في GitHub Copilot وGraphite Agent (أعلنت Cursor استحواذها على Graphite في 19 ديسمبر 2025). في اختبار Greptile في يوليو 2025 اكتشف Bugbot ‏58% وCopilot ‏52% وCodeRabbit ‏44%، ولم يُختبر Qodo. اختر حسب منصة Git ونموذج السعر (لكل مراجعة أو أرص
+- Snyk Code ماسح أمني مدعوم بالذكاء الاصطناعي يفحص الكود في بيئة التطوير وطلبات الدمج وCI. تذكر صفحة خطط Snyk الفحص الفوري والتكامل مع أنظمة إدارة الكود، لا ملخصات طلبات الدمج ولا المراجعة العامة للكود. تشمل Free ‏100 فحص شهرياً، وتبدأ Team من $25 شهرياً حتى 10 مطورين، وتعمل Enterprise بالأرصدة. اقرنه
+- لم نجد رقماً مستقلاً يصلح لكل الفرق. تستشهد صفحات البائعين بعملاء منفردين، مثل مسؤول هندسي في Rippling يقول إن Cursor Bugbot يساعد على استعادة 40% من وقت مراجعة الكود. وفي ورقة Khaleefulla وزملائه (IJERT) يذكر المؤلفون انخفاض متوسط وقت الفرز 65% في نظامهم. قِس وقت المراجعة لديك ونسبة التعليقات التي 
+- يطبّق SAST القائم على القواعد بصمات ثغرات ثابتة: نتائجه قابلة للتكرار، لكنه قد يغفل تفاعل مسارات التنفيذ. تضيف أدوات الذكاء الاصطناعي استدلالاً سياقياً، غير أن مخرجاتها قد تتغير بين تشغيل وآخر. قيّم sanj.dev أدوات Snyk Code وSemgrep Enterprise وCodeQL بين 84 و92 من 100 على كود مولّد بالذكاء الاصطناع
+- قيّمت مقارنات أطراف ثالثة مثل sanj.dev أدوات الأمان Snyk Code وSemgrep Enterprise وCodeQL بين 84 و92 من 100 على كود مولّد بالذكاء الاصطناعي (ليس من قياس PromptQuorum)، ويبقى التحليل الساكن القائم على القواعد بوابة دمج سريعة مفيدة. يضيف مراجع الذكاء الاصطناعي سياقاً لكن مخرجاته قد تختلف. استخدم SAST 
+- نعم. يمكن تشغيل Devstral Small 2 ‏(24B من Mistral AI، تنزيل 15 GB في Ollama) وLlama 4 Scout (تنزيل 67 GB وسياق 10M) على عتادك عبر Ollama. يجري الاستدلال محلياً فلا يُرسل الكود إلى مراجع سحابي، وقد يلغي ذلك خطوة المعالجة لدى طرف ثالث التي كان تقييم الأثر سيشملها، لكن تحقق مع فريق الأمان من سلوك تنزيل
+- مراجعة الكود في GitHub Copilot خيار سهل إذا كان فريقك يدفع أصلاً لخطة Copilot تتضمنها، وتُحتسب بأرصدة الذكاء الاصطناعي. يراجع CodeRabbit المستودعات العامة مجاناً، وGreptile Starter مجاني لمطور نشط واحد، ويشمل Snyk Code Free ‏100 فحص شهرياً، ولدى Qodo تجربة 14 يوماً دون خطة مجانية دائمة. ويمكن لأداة 
+- CodeRabbit أم Snyk: أيهما أحتاج؟
+- يعالجان مشكلتين مختلفتين. CodeRabbit مراجع لطلبات الدمج يعلّق على المنطق والتصميم، وعلى ملاحظات الأمان في Advanced؛ وSnyk Code ماسح أمني يكمله فحص Snyk للتبعيات والحاويات والبنية التحتية ككود. إن اقتصرت على واحد فاختر Snyk لتغطية فحص الثغرات، وCodeRabbit لملاحظات أسرع على كل طلب دمج. وكثير من الفرق 
+- هل تنشر مراجعة الأمان في Greptile ملاحظاتها على طلبات الدمج، وكم تكلف؟
+- نعم. تقول Greptile إن مراجعتها الأمنية تجمع فحص قواعد Opengrep والتحقق من ثغرات CVE في التبعيات ووكيل ذكاء اصطناعي على كل طلب دمج، وإنها مفعّلة لجميع المستخدمين. لا تذكر صفحة الأسعار سعراً منفصلاً: تستهلك المراجعات أرصدة بـ$1. أما CodeRabbit فيدرج PR Security Review في Advanced بـ$3 للمراجعة.
+- SonarQube أم Greptile: أيهما يناسب المستودعات الخاصة؟
+- يطبق SonarQube قواعد ثابتة للجودة والأمان ويمكنه منع الدمج ببوابة جودة؛ ويكتب Greptile تعليقات مراجعة مستندة إلى مستودعك. مع الكود الخاص تحقق من مكان تنفيذ التحليل: لا تتيح Greptile الاستضافة الذاتية إلا في Enterprise. وكثير من الفرق تستخدم محرك القواعد بوابةً للدمج ومراجع الذكاء الاصطناعي قارئاً ثا
+- هل يستحق Greptile ثمنه، وما مقدار الضجيج في تعليقاته؟
+- لم تختبر PromptQuorum أداة Greptile. معدلها المنشور 82% يحتسب فقط اكتشاف الخطأ المزروع ويتجاهل الإيجابيات الكاذبة وتعليقات الأسلوب، فلا يدل على مقدار الضجيج. استخدم تجربة Pro لمدة 14 يوماً على طلبات دمج حديثة، وتتبّع نسبة التعليقات المعالَجة والأرصدة المستهلكة لكل مراجعة.
+- ما الأمر الجيد لمراجعة الكود بالذكاء الاصطناعي؟
+- حدد الدور والنطاق والسياق وصيغة المخرجات وقاعدة لمنع الضجيج. مثال: "أنت مهندس TypeScript خبير. راجع أخطاء المنطق والحالات الحدية المفقودة والثغرات الأمنية فقط دون الأسلوب. لكل مشكلة اذكر الخطورة والسطر والخطر والإصلاح. إذا لم توجد مشكلات في فئة فاكتب لا يوجد."
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — تقييم أجراه المزوِّد لخمس أدوات على 50 خطأً مزروعًا من خمسة مستودعات مفتوحة المصدر (يوليو 2025)؛ مصدر معدلات الاكتشاف 82٪ / 58٪ / 52٪ / 44٪
+- [أسعار CodeRabbit](https://www.coderabbit.ai/pricing) و[حدود الخطط](https://docs.coderabbit.ai/management/plans) — سعر المراجعة وخطة Free ودعم المصدر المفتوح
+- [أسعار Greptile](https://www.greptile.com/pricing) — Starter وأرصدة Pro ومستويات المراجعة والاستضافة الذاتية
+- [توثيق Cursor Bugbot](https://cursor.com/docs/bugbot) — منصات Git المدعومة والفوترة
+- [DigitalApplied، "AI Code Review Automation: Complete Guide"](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — نظرة على أدوات المراجعة وأرقام البائعين المنشورة
+- [مراجعة الأمان في Greptile](https://www.greptile.com/security-check) — أنواع الفحص على طلبات الدمج
+- [ممارسات الأمان في Greptile](https://www.greptile.com/security) — الاستضافة الذاتية ومزودو LLM ورفض التدريب
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — معيار مفتوح المصدر لمراجعي الكود بالذكاء الاصطناعي
+- [Cursor Bugbot](https://cursor.com/bugbot) — متوسط تكلفة المراجعة
+- [Grok، "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build) — الملكية واسم المنتج
+- [أسعار Graphite](https://graphite.com/pricing) — الخطط ومراجعات الذكاء الاصطناعي
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) و[llama4](https://ollama.com/library/llama4) — أحجام التنزيل ونوافذ السياق
+- **No benchmark de julho de 2025 da Greptile (50 bugs inseridos), a Greptile detectou 82%, o Cursor Bugbot 58%, o GitHub Copilot 52% e o CodeRabbit 44%. Como o teste é do fornecedor, compare também preços, plataformas e auto-hospedagem e teste duas ferramentas.**
+- Verificações de segurança nos pull requests
+- **Maior taxa de detecção no teste executado pela Greptile:** Greptile com 82% (executado pelo fornecedor, julho de 2025, 50 bugs inseridos) — Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44%
+- **Os modelos de preço variam:** CodeRabbit $1 por revisão no Essentials ($3 no Advanced); Greptile Pro $1 por crédito de revisão; Cursor Bugbot cerca de $1.00–$1.50 por revisão; Snyk Code Team a partir de $25 por mês
+- **Opções gratuitas:** CodeRabbit em repositórios públicos, além de resumos de PR nos privados; Greptile Starter para um desenvolvedor; Snyk Code Free (100 testes por mês)
+- 52% de detecção no mesmo benchmark. Revisão de código incluída no Copilot Pro, Pro+, Max, Business e Enterprise; cobrada em créditos de IA.
+- 44% de detecção no mesmo benchmark. $1 por revisão no Essentials, $3 no Advanced. Grátis em repositórios públicos.
+- Fora desse benchmark. Pro Team a partir de $30 por mês em créditos compartilhados; o Enterprise acrescenta implantação local e isolada.
+- Em um benchmark de julho de 2025 executado pela Greptile (50 bugs inseridos), os revisores de IA detectaram 44–82%: Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44% — executado pelo fornecedor, portanto apenas indicativo
+- A cobrança está migrando para o pagamento por revisão: o CodeRabbit cobra $1 por revisão no Essentials e $3 no Advanced, o Greptile Pro $1 por crédito, o Cursor Bugbot em média cerca de $1.00–$1.50 por revisão; o Snyk Code Team começa em $25 por mês
+- O CodeRabbit revisa repositórios públicos de graça e o Greptile Starter é gratuito para um desenvolvedor; o Qodo tem teste de 14 dias, mas não um plano gratuito permanente
+- A revisão de código por pares tradicional costuma estar entre as tarefas mais demoradas nos fluxos de trabalho de desenvolvimento de software, exigindo que engenheiros sênior alternem entre seu próprio trabalho e a avaliação do código de outros. As ferramentas de revisão de código com IA se integram
+- Em um benchmark de julho de 2025 executado pela Greptile com 50 bugs inseridos, a Greptile detectou 82%, o Cursor Bugbot 58%, o GitHub Copilot 52% e o CodeRabbit 44% (configurações padrão, planos hospedados). A Greptile vende uma das ferramentas testadas e resultados independentes podem diferir, ent
+- O CodeRabbit agora cobra novos clientes por revisão: o Essentials custa $1 por revisão (até 25 arquivos), o Advanced $3 (até 50 arquivos) e o Enterprise consome um orçamento contratado. Repositórios públicos são revisados de graça, e o plano Free oferece aos privados resumos de PR e revisões na IDE 
+- O Greptile Starter é gratuito para um desenvolvedor ativo (50 créditos por mês). O Pro não cobra por usuário: cada crédito custa $1, e uma revisão Base usa 1 crédito, uma Plus 3 e uma Apex 10. O Qodo Pro Team começa em $30 por mês por 2,000 créditos compartilhados (cerca de 19 revisões de PR, segund
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- Por uso, cerca de $1.00–$1.50 por revisão
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- $1 por revisão (Essentials), $3 (Advanced)
+- Pro Team a partir de $30/mês (créditos)
+- Grátis; Team a partir de $25/mês
+- CodeRabbit e Greptile cobram novos clientes por uso: o CodeRabbit por revisão ($1 no Essentials, $3 no Advanced) e o Greptile por crédito ($1, revisões mais profundas consomem mais). No benchmark da própria Greptile, de julho de 2025, a Greptile encontrou 82% dos bugs inseridos e o CodeRabbit 44%.
+- Essa diferença vem de um teste do próprio fornecedor com configurações padrão, que só pontuava a detecção do bug conhecido, não os falsos positivos; portanto, não prevê o resultado no seu código. O custo depende do tamanho do PR e da profundidade: o CodeRabbit conta revisões extras em PRs grandes e 
+- O Qodo é uma terceira opção: o Pro Team começa em $30 por mês por 2,000 créditos compartilhados, com teste de 14 dias e sem plano gratuito permanente. Ele atende GitHub, GitLab, Bitbucket e Azure DevOps.
+- Para um teste que nenhum dos dois fornecedores conduziu, a Martian publica o [Code Review Bench](https://withmartian.com/post/code-review-bench-v0), de código aberto, com visões offline e online atualizadas. CodeRabbit e Greptile já o citaram a seu favor em datas diferentes, então consulte você mesm
+- Repos públicos grátis; resumos nos privados
+- $1/revisão; $3 no Advanced
+- $1 por crédito, sem taxa por usuário
+- 14 dias de Advanced, sem cartão
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- **CodeRabbit** — cobrança por revisão ($1 Essentials, $3 Advanced), grátis em repositórios públicos, auto-hospedagem no Enterprise. Encontrou 44% no teste da Greptile.
+- **Qodo** — Pro Team a partir de $30 por mês em créditos compartilhados, teste de 14 dias; GitHub, GitLab, Bitbucket e Azure DevOps; o Enterprise acrescenta implantação local ou isolada, Gerrit e suas próprias chaves de LLM. Fora do teste da Greptile.
+- **Cursor Bugbot** — por uso, em média cerca de $1.00–$1.50 por revisão; GitHub, GitLab, Bitbucket e Azure DevOps Services, incluindo GitHub Enterprise Server, GitLab auto-hospedado e Bitbucket Data Center. Encontrou 58% no teste da Greptile. A Cursor pertence à SpaceX desde agosto de 2026 e seu apli
+- **Revisão de código do GitHub Copilot** — incluída no Copilot Pro, Pro+, Max, Business e Enterprise, cobrada em créditos de IA (cerca de $0.25 a $10 por revisão, conforme o nível de esforço). Detectou 52% no teste da Greptile.
+- **Graphite Agent** — o revisor de IA da Graphite; o plano Team informa revisões de IA ilimitadas por $40 por usuário ao mês (cobrança anual). A Cursor anunciou a compra da Graphite em 19 de dezembro de 2025.
+- Planos do Snyk Code ([snyk.io/plans](https://snyk.io/plans)): o Free cobre 100 testes do Snyk Code por mês; o Team começa em $25 por mês para equipes de até 10 desenvolvedores (1,000 testes por mês), e guias de preço de terceiros o descrevem como cobrança por desenvolvedor ativo, então confira o tot
+- Segurança nos pull requests: Greptile vs CodeRabbit vs Qodo vs Snyk
+- Greptile e CodeRabbit adicionam revisão de segurança aos pull requests, mas de formas diferentes: a Greptile a ativa por padrão, e o CodeRabbit inclui o PR Security Review no Advanced e no Enterprise. A PromptQuorum não testou nenhum dos dois recursos de segurança, e não encontramos um benchmark ind
+- Verifique o tratamento de dados antes de conectar código privado. A Greptile informa que pode treinar modelos com dados anonimizados de clientes na nuvem, a menos que um administrador desative isso em Data & Privacy; veja a [página de segurança](https://www.greptile.com/security). Para uma comparaçã
+- [Greptile](https://www.greptile.com/security-check)
+- Regras Opengrep, CVEs de dependências, IA
+- Sem preço separado; usa créditos de revisão
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Gravidade, alcançabilidade, bloqueio de merge
+- Advanced ($3 por revisão); Deep Scan à parte
+- Agentes para falhas críticas e regras
+- Incluído nas revisões por créditos
+- [Snyk Code](https://snyk.io/plans/)
+- Código, dependências, contêineres, IaC
+- Plano grátis; Team a partir de $25 por mês
+- **Greptile** — apenas Enterprise ("self-host in your own infrastructure"), com Docker Compose ou Helm; você configura o provedor de LLM. Atende, entre outros, GitHub Enterprise, GitLab Self-Managed, Bitbucket Data Center, Gitea e Perforce.
+- **Qodo** — o Enterprise acrescenta SaaS dedicado, implantação local ou isolada, suporte a Gerrit e suas próprias chaves de LLM.
+- As ferramentas de revisão de código com IA podem gerar muitos comentários de estilo e ainda deixar passar bugs críticos (detectaram 44–82% no teste do fornecedor acima), criando um problema de volume de comentários que pode provocar o colapso da adoção pelos desenvolvedores.
+- O prompt engineering é a prática de estruturar instruções de IA para restringir e direcionar a saída do modelo. Para revisão de código, uma das variáveis mais importantes é o escopo explícito: quando você diz ao modelo exatamente quais classes de problemas priorizar, ele produz menos comentários de 
+- Uma das linhas mais úteis que você pode adicionar a qualquer prompt de revisão de código com IA é: "NÃO comente sobre estilo, nomes ou formatação." Essa única restrição reduz o ruído de comentários e direciona o modelo para bugs de lógica e problemas de segurança — as descobertas que realmente previ
+- Falsos positivos (segundo a fonte)
+- Falsos positivos (segundo a fonte)
+- Falsos positivos (segundo a fonte)
+- Falsos positivos (segundo a fonte)
+- Equipes na China podem usar modelos de pesos abertos como Qwen3 (Alibaba) e DeepSeek implantados localmente para revisão de código; ambos aceitam comentários e documentação em chinês, o que importa em bases de código multilíngues. Equipes no Japão que seguem as diretrizes de governança de dados do M
+- Nenhuma ferramenta é a mais precisa em todos os testes. Em um benchmark de julho de 2025 executado pela Greptile com 50 bugs de cinco repositórios de código aberto, a Greptile detectou 82%, o Cursor Bugbot 58%, o GitHub Copilot 52% e o CodeRabbit 44% (configurações padrão, planos hospedados). Como a
+- Escolha o Greptile se a detecção de bugs inseridos for o mais importante: no teste da própria empresa, de julho de 2025, foram 82% contra 44% do CodeRabbit, e o Pro cobra créditos pré-pagos de $1 sem taxa por usuário. Escolha o CodeRabbit se quiser revisões grátis em repositórios públicos, preço fix
+- Em parte. O CodeRabbit revisa repositórios públicos de graça, e o plano Free oferece aos privados resumos de PR e revisões na IDE e na CLI; revisões completas de PRs privados custam $1 (Essentials) ou $3 (Advanced), com teste de 14 dias. O Greptile Starter é gratuito para um desenvolvedor ativo com 
+- Sim. Segundo os próprios materiais, o Greptile funciona com GitHub, GitLab, Bitbucket e Cursor Origin, e a página de preços lista o Bitbucket Data Center nas implantações Enterprise auto-hospedadas. CodeRabbit, Qodo e Cursor Bugbot também informam suporte ao Bitbucket.
+- As alternativas mais próximas são CodeRabbit, Qodo, Cursor Bugbot, a revisão de código do GitHub Copilot e o Graphite Agent (a Cursor anunciou a compra da Graphite em 19 de dezembro de 2025). No teste da Greptile de julho de 2025, o Bugbot encontrou 58%, o Copilot 52% e o CodeRabbit 44%; o Qodo não 
+- O Snyk Code é um scanner de segurança com apoio de IA que analisa o código na IDE, nos pull requests e no CI. A página de planos da Snyk cita análise em tempo real e integrações com gerenciadores de código, mas não resumos de PR nem revisão geral de código com IA. O plano Free cobre 100 testes do Sn
+- Não encontramos um número independente válido para qualquer equipe. Páginas de fornecedores citam clientes isolados, por exemplo um líder de engenharia da Rippling que diz que o Cursor Bugbot ajuda a recuperar 40% do tempo gasto em revisões. No artigo de Khaleefulla et al. (IJERT), os autores relata
+- O SAST baseado em regras aplica assinaturas fixas de vulnerabilidades: os resultados são repetíveis, mas a interação entre caminhos do código pode passar despercebida. Ferramentas com IA acrescentam raciocínio contextual, embora a saída possa variar entre execuções. O sanj.dev avaliou Snyk Code, Sem
+- Comparações de terceiros como a do sanj.dev avaliaram as ferramentas de segurança Snyk Code, Semgrep Enterprise e CodeQL com 84–92/100 em código gerado por IA (não medido pela PromptQuorum), e a análise estática por regras continua útil como barreira rápida antes do merge. Um revisor de IA traz cont
+- Sim. O Devstral Small 2 (24B, Mistral AI, download de 15 GB no Ollama) e o Llama 4 Scout (download de 67 GB, contexto de 10M) podem rodar no seu próprio hardware com o Ollama. A inferência ocorre localmente, então o código não vai para um revisor na nuvem; isso pode eliminar o tratamento por terceir
+- A revisão de código do GitHub Copilot é uma opção simples se a equipe já paga um plano do Copilot que a inclui; o uso é cobrado em créditos de IA. O CodeRabbit revisa repositórios públicos de graça, o Greptile Starter é gratuito para um desenvolvedor ativo, o Snyk Code Free cobre 100 testes por mês 
+- CodeRabbit vs Snyk: de qual eu preciso?
+- Eles resolvem problemas diferentes. O CodeRabbit é um revisor de pull requests que comenta lógica, design e, no Advanced, achados de segurança; o Snyk Code é um scanner de segurança, somado às análises da Snyk para dependências, contêineres e infraestrutura como código. Se só puder escolher um: Snyk
+- A revisão de segurança da Greptile publica achados nos pull requests e quanto custa?
+- Sim. A Greptile diz que a revisão de segurança combina regras Opengrep, checagem de CVEs nas dependências e um agente de IA em cada pull request, ativada para todos os usuários. A página de preços não traz valor separado: as revisões consomem créditos de $1. Já o CodeRabbit inclui o PR Security Revi
+- SonarQube vs Greptile: qual serve para repositórios privados?
+- O SonarQube aplica regras fixas de qualidade e segurança e pode bloquear um merge com um quality gate; o Greptile escreve comentários contextuais usando o seu repositório. Com código privado, veja onde a análise roda: a Greptile só oferece auto-hospedagem no Enterprise. Muitas equipes usam o motor d
+- O Greptile vale a pena e quanto ruído os comentários geram?
+- A PromptQuorum não testou o Greptile. A taxa publicada de 82% conta apenas se o bug inserido foi encontrado e ignora falsos positivos e comentários de estilo, então não diz nada sobre ruído. Use os 14 dias de teste do Pro em pull requests recentes e acompanhe a parcela de comentários atendidos e os 
+- Qual é um bom prompt para revisão de código com IA?
+- Informe papel, escopo, contexto, formato de saída e uma regra contra ruído. Por exemplo: "Você é um engenheiro TypeScript sênior. Revise apenas erros de lógica, casos extremos ausentes e vulnerabilidades, não o estilo. Para cada problema, informe gravidade, linha, risco e correção. Se uma categoria 
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — avaliação executada pelo fornecedor com cinco ferramentas e 50 bugs inseridos de cinco repositórios de código aberto (julho de 2025); fonte das taxas de detecção de 82% / 58% / 52% / 44%
+- [Preços do CodeRabbit](https://www.coderabbit.ai/pricing) e [limites dos planos](https://docs.coderabbit.ai/management/plans) — preço por revisão, plano Free, acesso de código aberto
+- [Preços da Greptile](https://www.greptile.com/pricing) — Starter, créditos Pro, níveis de revisão, auto-hospedagem Enterprise
+- [Documentação do Cursor Bugbot](https://cursor.com/docs/bugbot) — plataformas Git atendidas e cobrança
+- [DigitalApplied. "AI Code Review Automation: Complete Guide"](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — panorama das ferramentas e números publicados por fornecedores
+- [Revisão de segurança da Greptile](https://www.greptile.com/security-check) — tipos de análise em pull requests
+- [Práticas de segurança da Greptile](https://www.greptile.com/security) — auto-hospedagem, provedores de LLM, recusa do treinamento de IA
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — benchmark aberto de revisores de código com IA
+- [Cursor Bugbot](https://cursor.com/bugbot) — custo médio por revisão
+- [Grok, "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build) — controle e nome do produto
+- [Preços da Graphite](https://graphite.com/pricing) — planos e revisões de IA
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2) e [llama4](https://ollama.com/library/llama4) — tamanhos de download e janelas de contexto
+- **Dans un benchmark mené par Greptile en juillet 2025 sur 50 bugs injectés, Greptile en a détecté 82%, Cursor Bugbot 58%, GitHub Copilot 52% et CodeRabbit 44%. Ce test émanant d\'un éditeur, comparez aussi tarifs, plateformes et auto-hébergement, et essayez deux outils sur vos propres pull requests.
+- Contrôles de sécurité sur les pull requests
+- **Meilleur taux de détection dans le test mené par Greptile :** Greptile avec 82% (test réalisé par l\'éditeur, juillet 2025, 50 bugs injectés) — Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44%
+- **Des modèles de prix différents :** CodeRabbit $1 par revue en Essentials ($3 en Advanced) ; Greptile Pro $1 par crédit de revue ; Cursor Bugbot environ $1.00–$1.50 par revue ; Snyk Code Team dès $25 par mois
+- **Options gratuites :** CodeRabbit sur les dépôts publics, plus des résumés de PR sur les dépôts privés ; Greptile Starter pour un développeur ; Snyk Code Free (100 analyses par mois)
+- Taux de détection de 52% dans le même benchmark. Révision de code incluse dans Copilot Pro, Pro+, Max, Business et Enterprise ; facturée en crédits d\'IA.
+- 44 % de détection au même benchmark. $1 par revue en Essentials, $3 en Advanced. Gratuit sur les dépôts publics.
+- Absent de ce benchmark. Pro Team dès $30 par mois en crédits partagés ; Enterprise ajoute le déploiement sur site et isolé.
+- Lors d\'un benchmark de juillet 2025 mené par Greptile (50 bugs injectés), les relecteurs IA ont détecté 44–82% : Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44% — test réalisé par l\'éditeur, donc indicatif seulement
+- La facturation évolue vers le paiement à la revue : CodeRabbit demande $1 par revue en Essentials et $3 en Advanced, Greptile Pro $1 par crédit, Cursor Bugbot environ $1.00–$1.50 par revue en moyenne ; Snyk Code Team démarre à $25 par mois
+- CodeRabbit relit gratuitement les dépôts publics et Greptile Starter est gratuit pour un développeur ; Qodo propose 14 jours d’essai, mais pas d’offre gratuite permanente
+- La relecture de code par les pairs compte souvent parmi les tâches les plus chronophages des workflows de développement logiciel : elle oblige les ingénieurs seniors à passer de leur propre travail à l\'évaluation du code des autres. Les outils de révision de code par IA s\'intègrent directement dan
+- Lors d\'un benchmark de juillet 2025 mené par Greptile sur 50 bugs injectés, Greptile a détecté 82%, Cursor Bugbot 58%, GitHub Copilot 52% et CodeRabbit 44% (paramètres par défaut, offres hébergées). Greptile vend l\'un des outils testés et des résultats indépendants peuvent différer : lisez ces chi
+- CodeRabbit facture désormais les nouveaux clients à la revue : Essentials coûte $1 par revue (jusqu’à 25 fichiers), Advanced $3 (jusqu’à 50 fichiers), et Enterprise puise dans un budget engagé. Les dépôts publics sont relus gratuitement, et l’offre Free fournit aux dépôts privés des résumés de PR ai
+- Greptile Starter est gratuit pour un développeur actif (50 crédits par mois). Pro n’a pas de frais par siège : un crédit coûte $1, une revue Base en consomme 1, une revue Plus 3 et une revue Apex 10. Qodo Pro Team démarre à $30 par mois pour 2 000 crédits partagés (environ 19 revues de PR selon Qodo
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- À l’usage, env. $1.00–$1.50 par revue
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- $1 par revue (Essentials), $3 (Advanced)
+- Pro Team dès $30/mois (crédits)
+- Gratuit ; Team dès $25/mois
+- CodeRabbit et Greptile facturent les nouveaux clients à l’usage : CodeRabbit à la revue ($1 en Essentials, $3 en Advanced), Greptile au crédit ($1, les revues plus poussées en consomment davantage). Dans le benchmark de Greptile de juillet 2025, Greptile a trouvé 82 % des bugs injectés et CodeRabbit
+- Cet écart vient d’un test mené par l’éditeur avec les réglages par défaut, qui ne notait que la détection du bug connu, pas les faux positifs : il ne prédit donc pas les résultats sur votre code. Le coût dépend de la taille de la PR et de la profondeur de la revue : CodeRabbit compte des revues supp
+- Qodo est une troisième option : Pro Team démarre à $30 par mois pour 2 000 crédits partagés, avec 14 jours d’essai et sans offre gratuite permanente. Il prend en charge GitHub, GitLab, Bitbucket et Azure DevOps.
+- Pour un test qu’aucun de ces deux éditeurs n’a mené, Martian publie le [Code Review Bench](https://withmartian.com/post/code-review-bench-v0) open source, avec des vues hors ligne et en ligne actualisées. CodeRabbit et Greptile l’ont chacun cité à leur avantage à des dates différentes : consultez vo
+- Dépôts publics gratuits ; résumés en privé
+- Starter : 1 développeur, 50 crédits/mois
+- $1/revue ; $3 en Advanced
+- 14 jours d’Advanced, sans carte
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- **CodeRabbit** — facturation à la revue ($1 Essentials, $3 Advanced), gratuit sur les dépôts publics, auto-hébergement en Enterprise. 44 % au test de Greptile.
+- **Qodo** — Pro Team dès $30 par mois en crédits partagés, 14 jours d’essai ; GitHub, GitLab, Bitbucket et Azure DevOps ; Enterprise ajoute le déploiement sur site ou isolé, Gerrit et vos propres clés LLM. Absent du test de Greptile.
+- **Cursor Bugbot** — à l’usage, environ $1.00–$1.50 par revue en moyenne ; GitHub, GitLab, Bitbucket et Azure DevOps Services, y compris GitHub Enterprise Server, GitLab auto-hébergé et Bitbucket Data Center. 58 % au test de Greptile. Cursor appartient à SpaceX depuis août 2026 et son application s’a
+- **GitHub Copilot code review** — inclus dans Copilot Pro, Pro+, Max, Business et Enterprise, facturé en crédits d\'IA (environ $0.25 à $10 par révision selon le niveau d\'effort). A détecté 52% lors du test de Greptile.
+- **Graphite Agent** — le relecteur IA de Graphite ; son offre Team annonce des revues IA illimitées à $40 par utilisateur et par mois (facturation annuelle). Cursor a annoncé le rachat de Graphite le 19 décembre 2025.
+- Offres Snyk Code ([snyk.io/plans](https://snyk.io/plans)) : Free couvre 100 analyses Snyk Code par mois ; Team démarre à $25 par mois pour les équipes jusqu’à 10 développeurs (1 000 analyses par mois), et des guides tarifaires tiers décrivent une facturation par développeur contributeur : vérifiez l
+- Sécurité des pull requests : Greptile vs CodeRabbit vs Qodo vs Snyk
+- Greptile et CodeRabbit ajoutent tous deux une revue de sécurité aux pull requests, mais la proposent différemment : Greptile l’active par défaut, CodeRabbit inclut PR Security Review dans Advanced et Enterprise. PromptQuorum n’a testé aucune de ces deux fonctions, et nous n’avons trouvé aucun benchm
+- Vérifiez le traitement des données avant de connecter du code privé. Greptile indique pouvoir entraîner des modèles sur des données clients anonymisées du cloud, sauf si un administrateur le désactive dans Data & Privacy ; voir sa [page sécurité](https://www.greptile.com/security). Pour comparer équ
+- [Greptile](https://www.greptile.com/security-check)
+- Règles Opengrep, CVE des dépendances, agent IA
+- Pas de prix séparé ; crédits de revue
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Gravité, accessibilité, blocage du merge
+- Advanced ($3 par revue) ; Deep Scan en sus
+- Agents pour erreurs critiques et règles
+- Inclus dans les revues à crédits
+- [Snyk Code](https://snyk.io/plans/)
+- Code, dépendances, conteneurs, IaC
+- Offre gratuite ; Team dès $25 par mois
+- **Greptile** — Enterprise uniquement (« self-host in your own infrastructure »), via Docker Compose ou Helm ; vous configurez le fournisseur de LLM. Hôtes pris en charge notamment : GitHub Enterprise, GitLab Self-Managed, Bitbucket Data Center, Gitea et Perforce.
+- **Qodo** — Enterprise ajoute le SaaS à locataire unique, le déploiement sur site ou isolé, la prise en charge de Gerrit et vos propres clés LLM.
+- Les outils de révision de code par IA peuvent produire beaucoup de commentaires de style tout en manquant des bugs critiques (ils en ont détecté 44–82% dans le test de l’éditeur ci-dessus), ce qui crée un problème de volume de commentaires pouvant entraîner l\'effondrement de l\'adoption par les dév
+- Le prompt engineering est la pratique qui consiste à structurer les instructions données à l\'IA pour contraindre et orienter la sortie du modèle. Pour la révision de code, l’une des variables les plus importantes est un périmètre explicite : lorsque vous indiquez précisément au modèle quelles class
+- L’une des lignes les plus utiles à ajouter à n\'importe quel prompt de révision de code par IA est : « Ne commente PAS le style, le nommage ni la mise en forme. » Cette seule contrainte réduit le bruit des commentaires et oriente le modèle vers les bugs de logique et les problèmes de sécurité — les 
+- Faux positifs (selon la source)
+- Faux positifs (selon la source)
+- Faux positifs (selon la source)
+- Faux positifs (selon la source)
+- Les équipes en Chine peuvent utiliser des modèles à poids ouverts comme Qwen3 (Alibaba) et DeepSeek, déployés en local pour la revue de code ; tous deux gèrent les commentaires et la documentation en chinois, ce qui compte pour les bases de code multilingues. Les équipes au Japon soumises aux lignes
+- Aucun outil n\'est le plus précis dans tous les tests. Lors d\'un benchmark de juillet 2025 mené par Greptile sur 50 bugs issus de cinq dépôts open source, Greptile a détecté 82%, Cursor Bugbot 58%, GitHub Copilot 52% et CodeRabbit 44% (paramètres par défaut, offres hébergées). Comme Greptile vend l
+- Choisissez Greptile si la détection des bugs injectés prime : son propre test de juillet 2025 lui attribue 82 % contre 44 % pour CodeRabbit, et Pro facture des crédits prépayés à $1 sans frais par siège. Choisissez CodeRabbit si vous voulez des revues gratuites sur les dépôts publics, un prix fixe p
+- En partie. CodeRabbit relit gratuitement les dépôts publics, et son offre Free donne aux dépôts privés des résumés de PR et des revues dans l’IDE et la CLI ; les revues complètes de PR privées coûtent $1 (Essentials) ou $3 (Advanced), avec 14 jours d’essai. Greptile Starter est gratuit pour un dével
+- Oui. D’après ses propres supports, Greptile fonctionne avec GitHub, GitLab, Bitbucket et Cursor Origin, et sa page de prix cite Bitbucket Data Center pour les déploiements Enterprise auto-hébergés. CodeRabbit, Qodo et Cursor Bugbot annoncent aussi la prise en charge de Bitbucket.
+- Les alternatives les plus proches sont CodeRabbit, Qodo, Cursor Bugbot, la revue de code de GitHub Copilot et Graphite Agent (Cursor a annoncé le rachat de Graphite le 19 décembre 2025). Dans le test de Greptile de juillet 2025, Bugbot a trouvé 58 %, Copilot 52 % et CodeRabbit 44 % ; Qodo n’a pas ét
+- Snyk Code est un scanner de sécurité assisté par IA qui analyse le code dans l’IDE, les pull requests et la CI. La page des offres Snyk cite l’analyse en temps réel et les intégrations avec les gestionnaires de code, mais ni résumés de PR ni revue de code générale par IA. L’offre Free couvre 100 ana
+- Nous n’avons trouvé aucun chiffre indépendant valable pour toutes les équipes. Les pages des éditeurs citent des clients isolés, par exemple un responsable ingénierie de Rippling selon qui Cursor Bugbot aide à récupérer 40 % du temps passé en revue de code. Dans l’article de Khaleefulla et al. (IJER
+- Le SAST à règles applique des signatures de vulnérabilités fixes : les résultats sont reproductibles, mais les interactions entre chemins d’exécution peuvent lui échapper. Les outils à base d’IA ajoutent un raisonnement contextuel, au prix d’une sortie qui peut varier d’une exécution à l’autre. sanj
+- Des comparatifs tiers comme celui de sanj.dev ont noté les outils de sécurité Snyk Code, Semgrep Enterprise et CodeQL 84–92/100 sur du code généré par IA (non mesuré par PromptQuorum), et l’analyse statique à règles reste utile comme barrière rapide avant le merge. Un relecteur IA apporte du context
+- Oui. Devstral Small 2 (24B, Mistral AI, 15 Go à télécharger dans Ollama) et Llama 4 Scout (67 Go, contexte de 10M) peuvent tourner sur votre propre matériel avec Ollama. L’inférence a alors lieu en local, le code n’est donc pas envoyé à un relecteur cloud ; cela peut supprimer le traitement par un t
+- La revue de code de GitHub Copilot est une option simple si votre équipe paie déjà une offre Copilot qui l’inclut ; elle est facturée en crédits d’IA. CodeRabbit relit gratuitement les dépôts publics, Greptile Starter est gratuit pour un développeur actif, Snyk Code Free couvre 100 analyses par mois
+- CodeRabbit vs Snyk : duquel ai-je besoin ?
+- Ils répondent à des besoins différents. CodeRabbit relit les pull requests et commente la logique, la conception et, en Advanced, des constats de sécurité ; Snyk Code est un scanner de sécurité, complété par les analyses Snyk des dépendances, des conteneurs et de l’infrastructure as code. S’il faut 
+- La revue de sécurité de Greptile publie-t-elle ses constats dans les pull requests, et combien coûte-t-elle ?
+- Oui. Greptile indique que sa revue de sécurité combine des règles Opengrep, la vérification des CVE des dépendances et un agent IA sur chaque pull request, et qu’elle est activée pour tous les utilisateurs. Sa page de prix n’affiche pas de tarif séparé : les revues consomment des crédits à $1. CodeR
+- SonarQube vs Greptile : lequel convient à des dépôts privés ?
+- SonarQube applique des règles fixes de qualité et de sécurité et peut bloquer un merge avec un quality gate ; Greptile rédige des commentaires contextuels à partir de votre dépôt. Pour du code privé, vérifiez où l’analyse s’exécute : Greptile ne propose l’auto-hébergement qu’en Enterprise. Beaucoup 
+- Greptile vaut-il le coup, et ses commentaires sont-ils bruyants ?
+- PromptQuorum n’a pas testé Greptile. Son taux publié de 82 % compte uniquement la détection du bug injecté et ignore les faux positifs et les remarques de style : il ne dit rien du bruit. Profitez des 14 jours d’essai Pro sur des pull requests récentes et suivez la part des commentaires traités et l
+- Quel est un bon prompt pour la revue de code par IA ?
+- Précisez le rôle, le périmètre, le contexte, le format de sortie et une règle anti-bruit. Par exemple : « Vous êtes ingénieur TypeScript senior. Cherchez uniquement les erreurs de logique, les cas limites oubliés et les failles de sécurité, pas le style. Pour chaque problème, donnez la gravité, la l
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — évaluation réalisée par l\'éditeur de cinq outils sur 50 bugs injectés issus de cinq dépôts open source (juillet 2025) ; source des taux de détection de 82% / 58% / 52% / 44%
+- [Tarifs CodeRabbit](https://www.coderabbit.ai/pricing) et [limites des offres](https://docs.coderabbit.ai/management/plans) — prix par revue, offre Free, accès open source
+- [Tarifs Greptile](https://www.greptile.com/pricing) — Starter, crédits Pro, niveaux de revue, auto-hébergement Enterprise
+- [Documentation Cursor Bugbot](https://cursor.com/docs/bugbot) — plateformes Git prises en charge et facturation
+- [DigitalApplied. « AI Code Review Automation: Complete Guide »](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — panorama des outils et chiffres publiés par les éditeurs
+- [Revue de sécurité Greptile](https://www.greptile.com/security-check) — types d’analyses sur les pull requests
+- [Pratiques de sécurité de Greptile](https://www.greptile.com/security) — auto-hébergement, fournisseurs de LLM, refus de l’entraînement IA
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — benchmark open source des relecteurs de code IA
+- [Cursor Bugbot](https://cursor.com/bugbot) — coût moyen par revue
+- [Grok, « Cursor is now Grok Build »](https://grok.com/news/cursor-is-now-grok-build) — propriétaire et nom du produit
+- [Tarifs Graphite](https://graphite.com/pricing) — offres et revues IA
+- [Ollama : devstral-small-2](https://ollama.com/library/devstral-small-2) et [llama4](https://ollama.com/library/llama4) — tailles de téléchargement et fenêtres de contexte
+- **Greptileが5つのオープンソースリポジトリの50件の埋め込みバグで2025年7月に実施したベンチマークでは、検出率はGreptile 82%、Cursor Bugbot 58%、GitHub Copilot 52%、CodeRabbit 44%でした。ベンダー実施のテストなので、価格・対応プラットフォーム・セルフホストも比較し、自社のプルリクエストで2つのツールを試してください。**
+- **Greptile 実施のテストで最高の検出率：** Greptile が82%（ベンダー実施、2025年7月、埋め込みバグ50件）——Cursor Bugbot は58%、GitHub Copilot は52%、CodeRabbit は44%
+- **料金体系は異なります:** CodeRabbitはEssentialsで1レビュー$1（Advancedは$3）、Greptile Proはレビュークレジット1つ$1、Cursor Bugbotは1レビュー約$1.00〜$1.50、Snyk Code Teamは月$25から
+- **無料で使える範囲:** CodeRabbitは公開リポジトリのレビューと非公開リポジトリのPR要約、Greptile Starterは開発者1名、Snyk Code Freeは月100テスト
+- 同じベンチマークで検出率52%。コードレビューは Copilot Pro、Pro+、Max、Business、Enterprise に含まれ、AI クレジットで課金。
+- 同じベンチマークで検出率44%。Essentialsは1レビュー$1、Advancedは$3。公開リポジトリは無料。
+- このベンチマークの対象外。Pro Teamは共有クレジットで月$30から。Enterpriseはオンプレミスとエアギャップに対応。
+- Greptile が2025年7月に実施したベンチマーク（埋め込みバグ50件）で、AI レビュアーは44～82%を検出しました：Greptile 82%、Cursor Bugbot 58%、GitHub Copilot 52%、CodeRabbit 44%——ベンダー実施のため、参考値にとどまります
+- 課金はレビューごとの従量制に移っています。CodeRabbitはEssentialsで1レビュー$1、Advancedで$3、Greptile Proは1クレジット$1、Cursor Bugbotは平均で1レビュー約$1.00〜$1.50、Snyk Code Teamは月$25からです
+- CodeRabbitは公開リポジトリを無料でレビューし、Greptile Starterは開発者1名まで無料です。Qodoは14日間の試用のみで、恒久的な無料プランはありません
+- 従来のピアコードレビューは、ソフトウェア開発のワークフローで特に時間のかかる作業のひとつになりがちで、シニアエンジニアが自分の作業と他者のコードの評価を行き来する必要があります。AI コードレビューツールは、GitHub、GitLab、Bitbucket、Azure DevOps の CI/CD パイプラインとプルリクエストのワークフローに直接組み込まれ、PR が開かれた瞬間に、人間のレビュアーの手が空くのを待たずにコードの分析を始めます。
+- Greptile が2025年7月に埋め込みバグ50件で実施したベンチマークでは、Greptile が82%、Cursor Bugbot が58%、GitHub Copilot が52%、CodeRabbit が44%を検出しました（デフォルト設定、ホスト型プラン）。Greptile はテスト対象のツールの1つを販売しており、独立した結果は異なる可能性があるため、数値は評決ではなく参考値として読んでください。
+- CodeRabbitは新規顧客にレビューごとの課金を適用しています。Essentialsは1レビュー$1（25ファイルまで）、Advancedは$3（50ファイルまで）、Enterpriseは契約した予算から消費します。公開リポジトリは無料でレビューされ、Freeプランでは非公開リポジトリにもPR要約とIDE・CLIでのレビューが提供されます。既存のシート契約は従来の価格のままです（Essentialsは年払いで開発者1人あたり月$24）。
+- Greptile Starterはアクティブな開発者1名まで無料です（月50クレジット）。Proにシート料金はなく、1クレジット$1で、Baseレビューは1、Plusは3、Apexは10クレジットを消費します。Qodo Pro Teamは共有2,000クレジット（Qodoによると約19件のPRレビュー）で月$30からで、恒久的な無料プランはありません。GitHub Copilotのコードレビューは、Copilot Pro、Pro+、Max、Business、Enterpriseで利用でき（Copilot Freeは対象外）、AIクレジットを消費します。GitHubの公表する平均は1レビューあた
+- GitHub、GitLab、Bitbucket、Cursor Origin
+- GitHub、GitLab、Azure DevOps、Bitbucket
+- 1レビュー$1（Essentials）、$3（Advanced）
+- CodeRabbitもGreptileも新規顧客には使った分を課金します。CodeRabbitはレビュー単位（Essentials $1、Advanced $3）、Greptileはクレジット単位（1クレジット$1で、深いレビューほど多く消費）です。Greptile自身が2025年7月に実施したベンチマークでは、仕込んだバグの検出率はGreptileが82%、CodeRabbitが44%でした。
+- この差はベンダーがデフォルト設定で行ったテストの結果で、既知のバグを見つけたかだけを評価し、誤検知は数えていません。そのため、あなたのコードでの結果を予測するものではありません。費用はPRの大きさとレビューの深さで変わります。CodeRabbitは大きなPRや再レビューで追加レビューを数え、GreptileはPlusとApexで多くのクレジットを消費します。
+- 第三の選択肢がQodoです。Pro Teamは共有2,000クレジットで月$30から、14日間の試用があり、恒久的な無料プランはありません。GitHub、GitLab、Bitbucket、Azure DevOpsに対応します。
+- この2社以外が実施するテストとして、Martianがオープンソースの[Code Review Bench](https://withmartian.com/post/code-review-bench-v0)を公開しており、オフラインと随時更新のオンラインの両方の結果があります。CodeRabbitとGreptileはそれぞれ別の時点で自社に有利な結果を引用しているため、最新の順位表をご自身で確認してください。
+- GitHub、GitLab、Azure DevOps、Bitbucket
+- GitHub、GitLab、Bitbucket、Cursor Origin
+- **CodeRabbit** — レビュー単位の課金（Essentials $1、Advanced $3）、公開リポジトリは無料、セルフホストはEnterprise。Greptileのテストでは44%。
+- **Qodo** — Pro Teamは共有クレジットで月$30から、14日間の試用。GitHub、GitLab、Bitbucket、Azure DevOpsに対応し、Enterpriseではオンプレミスやエアギャップ環境、Gerrit、独自LLMキーが追加されます。Greptileのテスト対象外です。
+- **Cursor Bugbot** — 従量制で1レビュー平均約$1.00〜$1.50。GitHub、GitLab、Bitbucket、Azure DevOps Servicesに対応し、GitHub Enterprise Server、セルフホスト版GitLab、Bitbucket Data Centerも含みます。Greptileのテストでは58%。Cursorは2026年8月からSpaceX傘下で、アプリはGrok Buildという名称になりました。
+- **GitHub Copilot のコードレビュー** —— Copilot Pro、Pro+、Max、Business、Enterprise に含まれ、AI クレジットで課金（努力レベルにより1レビューあたり約$0.25～$10）。Greptile のテストでは52%を検出。
+- **Graphite Agent** — GraphiteのAIレビュアー。TeamプランはAIレビュー無制限で、年払いの場合1ユーザー月$40と記載されています。Cursorは2025年12月19日にGraphiteの買収を発表しました。
+- Snyk Codeのプラン（[snyk.io/plans](https://snyk.io/plans)）: Freeは月100回のSnyk Codeテスト、Teamは開発者10名までで月$25から（月1,000テスト）です。第三者の料金解説ではアクティブな開発者ごとの課金と説明されているため、支払い前に合計額を確認してください。Enterpriseはクレジット制です。どちらのプランもオープンソース依存関係、コンテナ、IaCのスキャンを含みます。プランのページには、PRのAI要約やAIコードレビューの記載はありません。
+- PRのセキュリティチェック：Greptile・CodeRabbit・Qodo・Snykの比較
+- GreptileもCodeRabbitもプルリクエストにセキュリティレビューを追加しますが、提供方法が異なります。Greptileは標準で有効、CodeRabbitはPR Security ReviewをAdvancedとEnterpriseに含めています。PromptQuorumはどちらのセキュリティ機能もテストしていません。脆弱性の検出力を比較した独立ベンチマークも見つかりませんでした。
+- 非公開コードを接続する前にデータの扱いを確認してください。Greptileは、管理者がData & Privacyでオフにしない限り、匿名化したクラウド顧客データをモデル学習に使う場合があるとしています。詳しくは[セキュリティのページ](https://www.greptile.com/security)を参照してください。公平に比べるには、認証・課金・パーサーを変更した過去の同じPRを各ツールで開き、開発者が対応する指摘の数を数えます。
+- [Greptile](https://www.greptile.com/security-check)
+- Opengrepルール、依存関係のCVE、AIエージェント
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Advanced（1レビュー$3）、Deep Scanは別料金
+- [Snyk Code](https://snyk.io/plans/)
+- **Greptile** — Enterpriseのみ（「self-host in your own infrastructure」）。Docker ComposeまたはHelmで導入し、LLMプロバイダーは自社で設定します。GitHub Enterprise、GitLab Self-Managed、Bitbucket Data Center、Gitea、Perforceなどに対応します。
+- **Qodo** — Enterpriseではシングルテナント SaaS、オンプレミスやエアギャップ環境、Gerrit対応、独自LLMキーが追加されます。
+- AI コードレビューツールは、スタイルのコメントを多く出しながら重大なバグを見逃すことがあります（上記のベンダー実施テストでの検出率は44～82%）。その結果コメント量が問題となり、開発者の採用が崩壊する原因になりえます。
+- プロンプトエンジニアリングとは、モデルの出力を制約し方向づけるために AI への指示を構造化する手法です。コードレビューで特に重要な変数のひとつは、明示的なスコープです。優先すべき問題の種類をモデルに正確に伝えると、スタイルのコメントが減り、ロジックとセキュリティの指摘が増えます。
+- AI コードレビューのプロンプトに加えると特に役立つ1行は「スタイル、命名、フォーマットにはコメントしないでください。」です。この制約1つでコメントのノイズが減り、モデルは本番インシデントを実際に防ぐロジックバグとセキュリティ問題に集中するようになります。
+- 中国のチームは、Qwen3（Alibaba）やDeepSeekなどのオープンウェイトモデルをローカルに配置してコードレビューに使えます。どちらも中国語のコメントやドキュメントに対応し、多言語のコードベースで役立ちます。日本でMETIのデータガバナンス指針に沿うチームは、Llama 4 ScoutやLlama 3.3を使ったレビューをOllamaでローカル実行できます。Llama 4 ScoutはOllamaでは67 GBのダウンロードで、相応のメモリが必要ですが、コードが外部APIに渡りません。
+- すべてのテストで最も正確なツールはありません。Greptile が2025年7月に5つのオープンソースリポジトリの50件のバグで実施したベンチマークでは、Greptile が82%、Cursor Bugbot が58%、GitHub Copilot が52%、CodeRabbit が44%を検出しました（デフォルト設定、ホスト型プラン）。Greptile はテスト対象のツールの1つを販売しており、独立した結果は異なる可能性があるため、数値は出発点として使い、自社のプルリクエストで2週間のトライアルを行ってください。セキュリティスキャンについては、Snyk Code は別カテゴリで、プルリクエス
+- 仕込みバグの検出率を最優先するならGreptileです。同社の2025年7月のテストでは82%、CodeRabbitは44%でした。Proはシート料金なしで、1クレジット$1の前払い制です。公開リポジトリの無料レビュー、固定のレビュー単価（Essentials $1、Advanced $3）、AdvancedのPR Security Reviewを重視するならCodeRabbitです。どちらも14日間の試用があり、セルフホストはEnterpriseに限られます。CodeRabbitが見合うかはPRの件数と大きさ次第なので、過去の履歴から請求額を見積もってください。
+- 一部は無料です。CodeRabbitは公開リポジトリを無料でレビューし、Freeプランでは非公開リポジトリにPR要約とIDE・CLIのレビューを提供します。非公開PRの本格的なレビューは1件$1（Essentials）または$3（Advanced）で、14日間の試用があります。Greptile Starterはアクティブな開発者1名まで月50クレジット付きで無料です。Proのクレジットは1つ$1で、条件を満たす非商用のオープンソースプロジェクトは無料利用を申請できます。
+- 対応しています。Greptileの公式資料によると、GitHub、GitLab、Bitbucket、Cursor Originで動作し、料金ページではセルフホストのEnterprise導入先にBitbucket Data Centerが挙げられています。CodeRabbit、Qodo、Cursor BugbotもBitbucket対応を明記しています。
+- 近い代替はCodeRabbit、Qodo、Cursor Bugbot、GitHub Copilotのコードレビュー、Graphite Agentです（Cursorは2025年12月19日にGraphiteの買収を発表しました）。Greptileの2025年7月のテストでは、Bugbotが58%、Copilotが52%、CodeRabbitが44%で、Qodoは対象外でした。Gitプラットフォーム、料金体系（レビュー単位、クレジット、従量）、導入形態（セルフホストはCodeRabbit、Greptile、QodoともにEnterprise機能）で選びます。
+- Snyk CodeはAI支援付きのセキュリティスキャナーで、IDE、プルリクエスト、CIでコードを検査します。Snykのプランページにはリアルタイムスキャンやソース管理との連携はありますが、PRのAI要約や一般的なコードレビューの記載はありません。Freeは月100回のSnyk Codeテスト、Teamは開発者10名までで月$25から、Enterpriseはクレジット制です。CodeRabbitやGreptileなどのPRレビュアーと組み合わせてください。SonarQubeも主にルールベースの静的解析で、LLMレビュアーではありません。
+- どのチームにも当てはまる独立した数値は見つかりませんでした。ベンダーのページは個別の顧客の声を載せていて、たとえばRipplingの技術責任者はCursor Bugbotがコードレビュー時間の40%を取り戻すのに役立つと述べています。Khaleefullaらの論文（IJERT）では、AIトリアージシステムで平均トリアージ時間が65%短くなったと著者が報告しています。試用の前後で、自分たちのレビュー時間とAIコメントへの対応率を測ってください。
+- ルールベースのSASTは固定の脆弱性シグネチャを適用するため結果は再現できますが、コードパス同士の相互作用を見落とすことがあります。AIツールは文脈を踏まえた推論を加える一方、実行ごとに出力が変わることがあります。sanj.devはAI生成コードに対してSnyk Code、Semgrep Enterprise、CodeQLを84〜92/100と評価しました（PromptQuorumの測定ではありません）。両者は補完関係にあります。
+- sanj.devなどの第三者比較では、セキュリティツールのSnyk Code、Semgrep Enterprise、CodeQLがAI生成コードで84〜92/100と評価されました（PromptQuorumの測定ではありません）。ルールベースの静的解析は、素早いマージ前の関門として今も有用です。AIレビュアーは文脈を加えますが、出力は実行ごとに変わり得ます。速度には軽量なSASTとLintを使い、認証・決済・インフラなど高リスクの変更にはAIレビューを追加してください。
+- できます。Devstral Small 2（24B、Mistral AI、Ollamaでは15 GBのダウンロード）とLlama 4 Scout（67 GB、コンテキスト10M）は、Ollamaを使って自社ハードウェアで動かせます。推論がローカルで行われるためコードはクラウドのレビュアーに送られず、DPIAで扱う第三者処理の工程を省ける場合があります。ただし、モデルのダウンロードと更新の挙動はセキュリティ担当と確認してください。小型のローカルモデルは大型クラウドモデルが見つける問題を見落とすことがあるため、過去のPRで検証してください。
+- チームがすでにコードレビューを含むCopilotプランを契約しているなら、GitHub Copilotのコードレビューは導入しやすい選択肢で、AIクレジットで課金されます。CodeRabbitは公開リポジトリを無料でレビューし、Greptile Starterは開発者1名まで無料、Snyk Code Freeは月100テスト、Qodoは14日間の試用のみです。Promptfoo（無料のオープンソース）はCI/CDのレビュー検証を自動化できます。レビュー単位の課金では、予算を決める前にPR件数を確認してください。
+- CodeRabbit vs Snyk：どちらが必要ですか？
+- 役割が異なります。CodeRabbitはPRレビュアーで、ロジックや設計、Advancedではセキュリティの指摘も行います。Snyk Codeはセキュリティスキャナーで、依存関係、コンテナ、IaCのスキャンとあわせて使えます。1つだけ選ぶなら、脆弱性スキャンの網羅性を求めるならSnyk、PRごとの素早いフィードバックにはCodeRabbitです。両方を併用するチームも多くあります。
+- Greptileのセキュリティレビューは指摘をPRに投稿しますか？費用は？
+- 投稿します。Greptileによると、セキュリティレビューはOpengrepのルールスキャン、依存関係のCVE確認、AIエージェントを組み合わせて各PRで動作し、全ユーザーで有効です。料金ページに別料金の記載はなく、レビューは1つ$1のクレジットを消費します。CodeRabbitはPR Security ReviewをAdvanced（1レビュー$3）に含めています。
+- SonarQube vs Greptile：非公開リポジトリに向くのは？
+- SonarQubeは固定の品質・セキュリティルールを適用し、Quality Gateでマージを止められます。Greptileはリポジトリを文脈にしたレビューコメントを書きます。非公開コードでは解析がどこで実行されるかを確認してください。GreptileのセルフホストはEnterpriseのみです。ルールエンジンをマージの関門に、AIレビュアーを第二の読み手にするチームが多くあります。
+- Greptileは使う価値がありますか？コメントのノイズは？
+- PromptQuorumはGreptileをテストしていません。公表されている82%の検出率は仕込んだバグを見つけたかだけを数え、誤検知やスタイル指摘を無視しているため、ノイズについては何も示しません。Proの14日間の試用で直近のPRを使い、対応されたコメントの割合と1レビューの消費クレジットを記録してください。
+- 役割、範囲、文脈、出力形式、ノイズ抑制のルールを指定します。例：「あなたはシニアTypeScriptエンジニアです。スタイルではなく、ロジックの不具合、考慮漏れの境界条件、脆弱性だけを確認してください。問題ごとに重大度、該当行、リスク、修正案を示してください。該当がない分類は『該当なし』と書いてください。」
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) —— 5つのオープンソースリポジトリの埋め込みバグ50件で5つのツールを評価した、ベンダー実施の評価（2025年7月）；検出率82% / 58% / 52% / 44%の出典
+- [CodeRabbitの料金](https://www.coderabbit.ai/pricing)と[プランの上限](https://docs.coderabbit.ai/management/plans) — レビュー単価、Freeプラン、オープンソース向け提供
+- [Greptileの料金](https://www.greptile.com/pricing) — Starter、Proクレジット、レビュー階層、Enterpriseのセルフホスト
+- [Cursor Bugbotのドキュメント](https://cursor.com/docs/bugbot) — 対応Gitプラットフォームと課金
+- [DigitalApplied「AI Code Review Automation: Complete Guide」](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — レビューツールの概要とベンダー公表値
+- [Greptileセキュリティレビュー](https://www.greptile.com/security-check) — PRで実行されるスキャンの種類
+- [Greptileのセキュリティ方針](https://www.greptile.com/security) — セルフホスト、LLMプロバイダー、AI学習のオプトアウト
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — AIコードレビュアーのオープンソースベンチマーク
+- [Cursor Bugbot](https://cursor.com/bugbot) — 1レビューの平均費用
+- [Grok「Cursor is now Grok Build」](https://grok.com/news/cursor-is-now-grok-build) — 所有者と製品名
+- [Graphiteの料金](https://graphite.com/pricing) — プランとAIレビュー
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2)と[llama4](https://ollama.com/library/llama4) — ダウンロードサイズとコンテキスト長
+- **在 Greptile 于 2025 年 7 月针对 50 个植入缺陷运行的基准测试中，Greptile 检出 82%，Cursor Bugbot 58%，GitHub Copilot 52%，CodeRabbit 44%。由于该测试由厂商自行运行，请同时比较价格、平台与自托管，并在自己的 Pull Request 上试用两款工具。**
+- **在 Greptile 运行的测试中检出率最高：** Greptile 为 82%（厂商自测，2025 年 7 月，50 个植入缺陷）——Cursor Bugbot 58%，GitHub Copilot 52%，CodeRabbit 44%
+- **计费方式不同：** CodeRabbit 在 Essentials 上每次审查 $1（Advanced 为 $3）；Greptile Pro 每个审查积分 $1；Cursor Bugbot 每次审查约 $1.00–$1.50；Snyk Code Team 每月 $25 起
+- **免费选项：** CodeRabbit 免费审查公开仓库，私有仓库可用 PR 摘要；Greptile Starter 供 1 名开发者使用；Snyk Code Free 每月 100 次测试
+- 在同一基准测试中检出率为 52%。代码审查包含在 Copilot Pro、Pro+、Max、Business 和 Enterprise 中；按 AI 额度计费。
+- 同一基准测试中检出率 44%。Essentials 每次 $1，Advanced $3。公开仓库免费。
+- 未纳入该基准测试。Pro Team 每月 $30 起（共享积分）；Enterprise 支持本地和隔离网络部署。
+- 在 Greptile 于 2025 年 7 月运行的基准测试中（50 个植入缺陷），AI 审查工具检出了 44–82%：Greptile 82%，Cursor Bugbot 58%，GitHub Copilot 52%，CodeRabbit 44%——属厂商自测，仅供方向性参考
+- 计费正转向按次收费：CodeRabbit 在 Essentials 上每次审查 $1、Advanced 上 $3，Greptile Pro 每积分 $1，Cursor Bugbot 平均每次约 $1.00–$1.50；Snyk Code Team 每月 $25 起
+- CodeRabbit 免费审查公开仓库，Greptile Starter 对 1 名开发者免费；Qodo 提供 14 天试用，但没有长期免费套餐
+- 传统的同行代码审查往往是软件开发工作流中最耗时的任务之一，要求资深工程师在自己的工作与评审他人代码之间来回切换。AI 代码审查工具直接集成到 CI/CD 管道和拉取请求工作流中——GitHub、GitLab、Bitbucket 和 Azure DevOps——在 PR 打开的那一刻就开始分析代码，无需等待人工审查者有空。
+- 在 Greptile 于 2025 年 7 月运行的基准测试中，针对 50 个植入缺陷，Greptile 检出 82%，Cursor Bugbot 58%，GitHub Copilot 52%，CodeRabbit 44%（默认设置，托管方案）。Greptile 销售被测工具之一，独立测试的结果可能不同，因此请把这些数字当作方向性参考，而不是定论。
+- CodeRabbit 现在对新客户按次计费：Essentials 每次审查 $1（最多 25 个文件），Advanced 每次 $3（最多 50 个文件），Enterprise 从约定预算中扣除。公开仓库免费审查，Free 套餐为私有仓库提供 PR 摘要以及 IDE 和 CLI 审查。原有按席位订阅保持原价（Essentials 按年付费时每位开发者每月 $24）。
+- Greptile Starter 对 1 名活跃开发者免费（每月 50 积分）。Pro 没有席位费：每积分 $1，Base 审查用 1 积分，Plus 用 3，Apex 用 10。Qodo Pro Team 每月 $30 起，含 2,000 个团队共享积分（据 Qodo，约 19 次 PR 审查），没有长期免费套餐。GitHub Copilot 代码审查在 Copilot Pro、Pro+、Max、Business 和 Enterprise 中提供（不含 Copilot Free），消耗 AI 积分——GitHub 公布的平均值约为每次 $0.25（Lite）、$1.50（Balanced）和
+- GitHub、GitLab、Bitbucket、Cursor Origin
+- GitHub、GitLab、Azure DevOps、Bitbucket
+- 每次 $1（Essentials）、$3（Advanced）
+- CodeRabbit 和 Greptile 都对新客户按用量收费：CodeRabbit 按次（Essentials $1，Advanced $3），Greptile 按积分（每积分 $1，深度审查消耗更多）。在 Greptile 自己于 2025 年 7 月进行的基准测试中，Greptile 发现了 82% 的预埋缺陷，CodeRabbit 为 44%。
+- 这一差距来自厂商以默认设置自行开展的测试，只统计是否发现已知缺陷，不计误报，因此无法预测在您代码上的表现。费用取决于 PR 大小和审查深度：CodeRabbit 对大型 PR 和重新审查另计次数，Greptile 在 Plus 和 Apex 上收取更多积分。
+- Qodo 是第三个选择：Pro Team 每月 $30 起，含 2,000 个共享积分，提供 14 天试用，没有长期免费套餐。支持 GitHub、GitLab、Bitbucket 和 Azure DevOps。
+- 若要参考并非由这两家厂商开展的测试，Martian 发布了开源的 [Code Review Bench](https://withmartian.com/post/code-review-bench-v0)，包含离线和持续更新的在线两种视图。CodeRabbit 和 Greptile 在不同时间都引用过对自己有利的结果，请自行查看最新排行榜。
+- GitHub、GitLab、Azure DevOps、Bitbucket
+- GitHub、GitLab、Bitbucket、Cursor Origin
+- **CodeRabbit** — 按次计费（Essentials $1，Advanced $3），公开仓库免费，Enterprise 支持自托管。在 Greptile 的测试中为 44%。
+- **Qodo** — Pro Team 每月 $30 起（团队共享积分），14 天试用；支持 GitHub、GitLab、Bitbucket 和 Azure DevOps；Enterprise 增加本地或隔离网络部署、Gerrit 和自带 LLM 密钥。未纳入 Greptile 的测试。
+- **Cursor Bugbot** — 按用量计费，平均每次约 $1.00–$1.50；支持 GitHub、GitLab、Bitbucket 和 Azure DevOps Services，包括 GitHub Enterprise Server、自托管 GitLab 和 Bitbucket Data Center。在 Greptile 的测试中为 58%。Cursor 自 2026 年 8 月起归 SpaceX 所有，其应用现名为 Grok Build。
+- **GitHub Copilot 代码审查** —— 包含在 Copilot Pro、Pro+、Max、Business 和 Enterprise 中，按 AI 额度计费（按投入程度每次审查约 $0.25 至 $10）。在 Greptile 的测试中检出 52%。
+- **Graphite Agent** — Graphite 的 AI 审查器；其 Team 套餐标明 AI 审查不限量，按年付费时每位用户每月 $40。Cursor 于 2025 年 12 月 19 日宣布收购 Graphite。
+- Snyk Code 套餐（[snyk.io/plans](https://snyk.io/plans)）：Free 每月含 100 次 Snyk Code 测试；Team 每月 $25 起，面向最多 10 名开发者的团队（每月 1,000 次测试），第三方价格指南称其按活跃开发者计费，付款前请核对总额；Enterprise 按积分计费。两个套餐还涵盖开源依赖、容器和基础设施即代码扫描。套餐页面未列出 PR 的 AI 摘要或 AI 代码审查。
+- PR 安全检查：Greptile、CodeRabbit、Qodo 与 Snyk 对比
+- Greptile 和 CodeRabbit 都为 Pull Request 增加安全审查，但打包方式不同：Greptile 默认开启，CodeRabbit 将 PR Security Review 放在 Advanced 和 Enterprise 中。PromptQuorum 未测试过这两项安全功能，我们也未找到比较其漏洞检出能力的独立基准测试。
+- 连接私有代码之前请核对数据处理方式。Greptile 表明，除非管理员在 Data & Privacy 中关闭，它可能使用去标识化的云端客户数据训练模型；详见其[安全页面](https://www.greptile.com/security)。要公平比较，请在每个工具中打开相同的、涉及认证、计费或解析器改动的历史 PR，统计开发者会实际处理的发现数量。
+- [Greptile](https://www.greptile.com/security-check)
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Advanced（每次 $3）；Deep Scan 另计
+- [Snyk Code](https://snyk.io/plans/)
+- **Greptile** — 仅 Enterprise（“self-host in your own infrastructure”），用 Docker Compose 或 Helm 部署，由您配置 LLM 提供商。支持 GitHub Enterprise、GitLab Self-Managed、Bitbucket Data Center、Gitea、Perforce 等。
+- **Qodo** — Enterprise 增加单租户 SaaS、本地或隔离网络部署、Gerrit 支持和自带 LLM 密钥。
+- AI 代码审查工具可能给出大量风格评论，却漏掉关键缺陷（上述厂商自测中的检出率为 44–82%）——这造成了评论量问题，可能导致开发者不再采用。
+- 提示工程是构造 AI 指令以约束和引导模型输出的实践。对代码审查而言，最重要的变量之一是明确的范围：当你告诉模型究竟要优先关注哪几类问题时，它产生的风格评论更少，逻辑和安全方面的发现更多。
+- 可以加到任何 AI 代码审查提示中、很有用的一句话是：“不要评论风格、命名或格式。”这一条约束能减少评论噪声，引导模型聚焦逻辑缺陷和安全问题——也就是真正能防止生产事故的发现。
+- 中国团队可将 Qwen3（阿里巴巴）和 DeepSeek 等开放权重模型本地部署用于代码审查；两者都支持中文注释和文档，对混合语言代码库很重要。在日本遵循 METI 数据治理指引的团队，可通过 Ollama 在本地运行基于 Llama 4 Scout 或 Llama 3.3 的审查流程——Llama 4 Scout 在 Ollama 上需下载 67 GB，并需要相应内存——使代码不会进入外部 API。
+- 没有哪个工具在所有测试中都最准确。在 Greptile 于 2025 年 7 月针对五个开源仓库的 50 个缺陷运行的基准测试中，Greptile 检出 82%，Cursor Bugbot 58%，GitHub Copilot 52%，CodeRabbit 44%（默认设置，托管方案）。由于 Greptile 销售被测工具之一，且独立测试的结果可能不同，请把这些数字作为起点，并在你自己的拉取请求上做两周试用。就安全扫描而言，Snyk Code 属于另一个类别：它是对拉取请求审查工具的补充的扫描器。
+- 如果最看重预埋缺陷检出率，选 Greptile：在其 2025 年 7 月的自测中为 82%，CodeRabbit 为 44%，Pro 按每积分 $1 预付，没有席位费。如果希望公开仓库免费审查、每次固定价格（Essentials $1，Advanced $3）或使用 Advanced 中的 PR Security Review，选 CodeRabbit。两者都有 14 天试用，自托管仅限 Enterprise。CodeRabbit 是否划算取决于 PR 的数量和大小，请用您的历史数据估算账单。
+- 部分免费。CodeRabbit 免费审查公开仓库，Free 套餐为私有仓库提供 PR 摘要以及 IDE 和 CLI 审查；私有 PR 的完整审查每次 $1（Essentials）或 $3（Advanced），可试用 14 天。Greptile Starter 对 1 名活跃开发者免费，每月 50 积分；Pro 积分每个 $1，符合条件的非商业开源项目可申请免费使用。
+- 支持。根据 Greptile 官方资料，它可用于 GitHub、GitLab、Bitbucket 和 Cursor Origin，其价格页在自托管 Enterprise 部署中列出了 Bitbucket Data Center。CodeRabbit、Qodo 和 Cursor Bugbot 也标明支持 Bitbucket。
+- 最接近的替代品是 CodeRabbit、Qodo、Cursor Bugbot、GitHub Copilot 代码审查和 Graphite Agent（Cursor 于 2025 年 12 月 19 日宣布收购 Graphite）。在 Greptile 2025 年 7 月的测试中，Bugbot 为 58%，Copilot 为 52%，CodeRabbit 为 44%；Qodo 未参测。请按 Git 平台、计费方式（按次、积分或用量）和部署方式（CodeRabbit、Greptile 和 Qodo 的自托管均为 Enterprise 功能）选择。
+- Snyk Code 是带 AI 辅助的安全扫描器，可在 IDE、Pull Request 和 CI 中检查代码。Snyk 套餐页列出了实时扫描和代码托管平台集成，但没有 PR 的 AI 摘要或通用代码审查。Free 每月含 100 次 Snyk Code 测试，Team 面向最多 10 名开发者、每月 $25 起，Enterprise 按积分计费。建议搭配 CodeRabbit 或 Greptile 等 PR 审查器；SonarQube 同样主要是基于规则的静态分析，而非 LLM 审查器。
+- 我们没有找到适用于所有团队的独立数字。厂商页面引用的是个别客户，例如 Rippling 的一位工程负责人称 Cursor Bugbot 帮助节省了代码审查时间的 40%。在 Khaleefulla 等人的论文（IJERT）中，作者称其 AI 分诊系统使平均分诊时间缩短 65%。请在试用前后测量您自己的审查时间和 AI 评论的采纳比例。
+- 基于规则的 SAST 套用固定漏洞特征，结果可复现，但可能忽略代码路径之间的相互作用。AI 工具增加了上下文推理，但每次运行的输出可能不同。sanj.dev 对 AI 生成代码的评分为：Snyk Code、Semgrep Enterprise 和 CodeQL 在 84–92/100 之间（并非 PromptQuorum 测得）。两种方法互为补充。
+- sanj.dev 等第三方比较对 Snyk Code、Semgrep Enterprise 和 CodeQL 这三款安全工具在 AI 生成代码上的评分为 84–92/100（并非 PromptQuorum 测得），基于规则的静态分析仍适合作为快速的合并关卡。AI 审查器能提供上下文，但输出可能因运行而异。用轻量 SAST 和 lint 保证速度，对高风险改动（认证、支付、基础设施）再加 AI 审查。
+- 可以。Devstral Small 2（24B，Mistral AI，在 Ollama 上需下载 15 GB）和 Llama 4 Scout（下载 67 GB，上下文 10M）都能通过 Ollama 在自有硬件上运行。推理在本地完成，代码不会发送给云端审查器，这可能省去原本需在 DPIA 中说明的第三方处理环节，但请与安全团队确认模型的下载和更新行为。较小的本地模型可能漏掉大型云端模型能发现的问题，请用历史 PR 进行测试。
+- 如果团队已订阅包含该功能的 Copilot 套餐，GitHub Copilot 代码审查上手门槛低，按 AI 积分计费。CodeRabbit 免费审查公开仓库，Greptile Starter 对 1 名活跃开发者免费，Snyk Code Free 每月 100 次测试，Qodo 有 14 天试用但没有长期免费套餐。Promptfoo（免费开源）可在 CI/CD 中自动化代码审查断言。按次计费时，请先观察 PR 数量再定预算。
+- CodeRabbit vs Snyk：我需要哪一个？
+- 两者解决的问题不同。CodeRabbit 是 PR 审查器，评论逻辑和设计，Advanced 还包含安全发现；Snyk Code 是安全扫描器，并配合 Snyk 的依赖、容器和基础设施即代码扫描。若只能选一个：需要漏洞扫描覆盖面选 Snyk，想让每个 PR 更快得到反馈选 CodeRabbit。许多团队两者并用。
+- Greptile 的安全审查会把发现发布到 PR 上吗？费用是多少？
+- 会。Greptile 称其安全审查在每个 PR 上结合 Opengrep 规则扫描、依赖 CVE 检查和 AI 代理，并对所有用户启用。价格页没有单独的安全价格：审查消耗每个 $1 的积分。CodeRabbit 则将 PR Security Review 包含在 Advanced 中，每次审查 $3。
+- SonarQube vs Greptile：私有仓库适合哪一个？
+- SonarQube 应用固定的质量和安全规则，并可用质量门禁阻止合并；Greptile 以您的仓库为上下文撰写审查评论。对私有代码，请确认分析在哪里运行：Greptile 仅在 Enterprise 提供自托管。许多团队用规则引擎作合并关卡，用 AI 审查器作第二读者。
+- PromptQuorum 未测试过 Greptile。其公布的 82% 检出率只统计是否发现预埋缺陷，忽略误报和风格类评论，因此无法说明噪声情况。请用 Pro 的 14 天试用在近期 PR 上测试，记录被采纳的评论比例和每次审查消耗的积分。
+- 写明角色、范围、背景、输出格式和降噪规则。例如：“你是一名资深 TypeScript 工程师。只检查逻辑错误、遗漏的边界情况和安全漏洞，不评论风格。每个问题给出严重程度、代码行、风险和修复方案。某一类没有问题时写‘未发现’。”
+- [Greptile，2025 年。“AI 代码审查缺陷检出基准测试”](https://www.greptile.com/benchmarks) —— 厂商自测，在五个开源仓库的 50 个植入缺陷上评估五款工具（2025 年 7 月）；82% / 58% / 52% / 44% 检出率的来源
+- [CodeRabbit 价格](https://www.coderabbit.ai/pricing)和[套餐限制](https://docs.coderabbit.ai/management/plans) — 按次价格、Free 套餐、开源支持
+- [Greptile 价格](https://www.greptile.com/pricing) — Starter、Pro 积分、审查档位、Enterprise 自托管
+- [Cursor Bugbot 文档](https://cursor.com/docs/bugbot) — 支持的 Git 平台与计费
+- [DigitalApplied，“AI Code Review Automation: Complete Guide”](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — 审查工具概览与厂商公布数据
+- [Greptile 安全审查](https://www.greptile.com/security-check) — PR 上的扫描类型
+- [Greptile 安全实践](https://www.greptile.com/security) — 自托管、LLM 提供商、退出 AI 训练
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — AI 代码审查器的开源基准测试
+- [Cursor Bugbot](https://cursor.com/bugbot) — 每次审查的平均费用
+- [Grok，“Cursor is now Grok Build”](https://grok.com/news/cursor-is-now-grok-build) — 归属与产品名称
+- [Graphite 价格](https://graphite.com/pricing) — 套餐与 AI 审查
+- [Ollama：devstral-small-2](https://ollama.com/library/devstral-small-2) 和 [llama4](https://ollama.com/library/llama4) — 下载大小与上下文窗口
+- **2025년 7월 Greptile이 50개의 삽입 버그로 실행한 벤치마크에서 탐지율은 Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44%였습니다. 벤더가 직접 실행한 테스트이므로 가격, 지원 플랫폼, 자체 호스팅도 함께 비교하고 자사 풀 리퀘스트에서 두 도구를 시험해 보시기 바랍니다.**
+- **Greptile 실행 테스트에서 가장 높은 탐지율:** Greptile 82% (벤더 자체 실행, 2025년 7월, 심어 둔 버그 50개) — Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44%
+- **요금 방식이 다릅니다:** CodeRabbit은 Essentials에서 리뷰당 $1(Advanced는 $3), Greptile Pro는 리뷰 크레딧당 $1, Cursor Bugbot은 리뷰당 약 $1.00–$1.50, Snyk Code Team은 월 $25부터입니다
+- **무료 옵션:** CodeRabbit은 공개 저장소 리뷰와 비공개 저장소 PR 요약, Greptile Starter는 개발자 1명, Snyk Code Free는 월 100회 테스트를 제공합니다
+- 같은 벤치마크에서 탐지율 52%. 코드 리뷰는 Copilot Pro, Pro+, Max, Business, Enterprise에 포함되며 AI 크레딧으로 과금.
+- 같은 벤치마크에서 검출률 44%. Essentials 리뷰당 $1, Advanced $3. 공개 저장소 무료.
+- 해당 벤치마크에 포함되지 않음. Pro Team은 공용 크레딧 월 $30부터, Enterprise는 온프레미스·폐쇄망 배포.
+- 2025년 7월 Greptile이 실행한 벤치마크(심어 둔 버그 50개)에서 AI 리뷰어는 44–82%를 잡아냈습니다: Greptile 82%, Cursor Bugbot 58%, GitHub Copilot 52%, CodeRabbit 44% — 벤더가 직접 실행했으므로 방향성만 참고하십시오
+- 과금은 리뷰 단위로 옮겨 가고 있습니다. CodeRabbit은 Essentials에서 리뷰당 $1, Advanced에서 $3, Greptile Pro는 크레딧당 $1, Cursor Bugbot은 평균 리뷰당 약 $1.00–$1.50이며 Snyk Code Team은 월 $25부터입니다
+- CodeRabbit은 공개 저장소를 무료로 리뷰하고 Greptile Starter는 개발자 1명에게 무료입니다. Qodo는 14일 체험만 있고 상시 무료 요금제는 없습니다
+- 전통적인 동료 코드 리뷰는 소프트웨어 개발 워크플로우에서 시간이 많이 드는 작업 중 하나인 경우가 많으며, 시니어 엔지니어가 자신의 작업과 다른 사람의 코드를 평가하는 일 사이에서 컨텍스트를 전환해야 합니다. AI 코드 리뷰 도구는 GitHub, GitLab, Bitbucket, Azure DevOps 등 CI/CD 파이프라인과 pull request 워크플로우에 직접 통합되며, PR이 열리는 순간 사람 리뷰어가 시간이 날 때까지 기다리지 않고 코드를 분석하기 시작합니다.
+- Greptile이 2025년 7월에 실행한 벤치마크에서 Greptile은 심어 둔 버그 50개 중 82%, Cursor Bugbot은 58%, GitHub Copilot은 52%, CodeRabbit은 44%를 잡아냈습니다(기본 설정, 호스팅 플랜). Greptile은 테스트 대상 도구 중 하나를 판매하며 독립적인 결과는 다를 수 있으므로, 이 수치는 결론이 아닌 방향성으로 읽으십시오.
+- CodeRabbit은 이제 신규 고객에게 리뷰 단위로 과금합니다. Essentials는 리뷰당 $1(파일 25개까지), Advanced는 $3(파일 50개까지)이며 Enterprise는 약정 예산에서 차감합니다. 공개 저장소는 무료로 리뷰하고, Free 요금제는 비공개 저장소에 PR 요약과 IDE·CLI 리뷰를 제공합니다. 기존 좌석 구독은 가격이 유지됩니다(Essentials 연간 결제 시 개발자당 월 $24).
+- Greptile Starter는 활성 개발자 1명에게 무료입니다(월 50크레딧). Pro는 좌석 요금 없이 크레딧당 $1이며 Base 리뷰는 1, Plus는 3, Apex는 10크레딧을 사용합니다. Qodo Pro Team은 팀 공용 2,000크레딧(Qodo 기준 PR 리뷰 약 19건)에 월 $30부터이며 상시 무료 요금제는 없습니다. GitHub Copilot 코드 리뷰는 Copilot Pro, Pro+, Max, Business, Enterprise에서 제공되고(Copilot Free 제외) AI 크레딧을 소모합니다. GitHu
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- 사용량 기반, 리뷰당 약 $1.00–$1.50
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- 리뷰당 $1(Essentials), $3(Advanced)
+- CodeRabbit과 Greptile은 모두 신규 고객에게 사용량 기준으로 과금합니다. CodeRabbit은 리뷰 단위(Essentials $1, Advanced $3), Greptile은 크레딧 단위(크레딧당 $1, 심층 리뷰는 더 많이 소모)입니다. Greptile이 2025년 7월 직접 실시한 벤치마크에서 심어 둔 버그 검출률은 Greptile 82%, CodeRabbit 44%였습니다.
+- 이 차이는 업체가 기본 설정으로 직접 실시한 테스트 결과이며, 알려진 버그를 찾았는지만 평가하고 오탐은 세지 않았으므로 귀사의 코드에서의 결과를 예측하지 않습니다. 비용은 PR 크기와 리뷰 깊이에 따라 달라집니다. CodeRabbit은 큰 PR과 재리뷰를 추가 리뷰로 계산하고, Greptile은 Plus와 Apex에 더 많은 크레딧을 부과합니다.
+- 세 번째 선택지는 Qodo입니다. Pro Team은 공용 2,000크레딧에 월 $30부터이며 14일 체험이 있고 상시 무료 요금제는 없습니다. GitHub, GitLab, Bitbucket, Azure DevOps를 지원합니다.
+- 두 업체가 직접 하지 않은 테스트를 원한다면 Martian이 공개한 오픈소스 [Code Review Bench](https://withmartian.com/post/code-review-bench-v0)를 참고할 수 있습니다. 오프라인 결과와 계속 갱신되는 온라인 결과를 제공합니다. CodeRabbit과 Greptile은 서로 다른 시점에 자사에 유리한 결과를 인용했으므로 최신 순위표를 직접 확인하십시오.
+- GitHub, GitLab, Azure DevOps, Bitbucket
+- GitHub, GitLab, Bitbucket, Cursor Origin
+- **CodeRabbit** — 리뷰 단위 과금(Essentials $1, Advanced $3), 공개 저장소 무료, Enterprise에서 자체 호스팅. Greptile 테스트에서 44%.
+- **Qodo** — Pro Team은 공용 크레딧으로 월 $30부터, 14일 체험. GitHub, GitLab, Bitbucket, Azure DevOps 지원. Enterprise는 온프레미스·폐쇄망 배포, Gerrit, 자체 LLM 키를 추가합니다. Greptile 테스트에는 포함되지 않았습니다.
+- **Cursor Bugbot** — 사용량 기반, 평균 리뷰당 약 $1.00–$1.50. GitHub, GitLab, Bitbucket, Azure DevOps Services를 지원하며 GitHub Enterprise Server, 자체 호스팅 GitLab, Bitbucket Data Center도 포함합니다. Greptile 테스트에서 58%. Cursor는 2026년 8월부터 SpaceX 소유이며 앱 이름은 Grok Build로 바뀌었습니다.
+- **GitHub Copilot 코드 리뷰** — Copilot Pro, Pro+, Max, Business, Enterprise에 포함되며 AI 크레딧으로 과금됩니다(노력 수준에 따라 리뷰당 약 $0.25에서 $10). Greptile 테스트에서 52%를 잡아냈습니다.
+- **Graphite Agent** — Graphite의 AI 리뷰어입니다. Team 요금제는 AI 리뷰 무제한, 연간 결제 시 사용자당 월 $40로 안내합니다. Cursor는 2025년 12월 19일 Graphite 인수를 발표했습니다.
+- Snyk Code 요금제([snyk.io/plans](https://snyk.io/plans)): Free는 월 100회 Snyk Code 테스트, Team은 개발자 10명 이하 팀에 월 $25부터(월 1,000회 테스트)입니다. 제3자 요금 안내에서는 활동 개발자 1인당 과금으로 설명하므로 결제 전에 총액을 확인하십시오. Enterprise는 크레딧 방식입니다. 두 요금제 모두 오픈소스 의존성, 컨테이너, 코드형 인프라 검사도 포함합니다. 요금제 페이지에는 PR의 AI 요약이나 AI 코드 리뷰가 없습니다.
+- PR 보안 검사: Greptile, CodeRabbit, Qodo, Snyk 비교
+- Greptile과 CodeRabbit은 모두 풀 리퀘스트에 보안 리뷰를 더하지만 제공 방식이 다릅니다. Greptile은 기본으로 켜져 있고, CodeRabbit은 PR Security Review를 Advanced와 Enterprise에 포함합니다. PromptQuorum은 두 보안 기능을 테스트하지 않았으며, 취약점 검출력을 비교한 독립 벤치마크도 찾지 못했습니다.
+- 비공개 코드를 연결하기 전에 데이터 처리 방식을 확인하십시오. Greptile은 관리자가 Data & Privacy에서 끄지 않는 한 비식별화한 클라우드 고객 데이터를 모델 학습에 사용할 수 있다고 밝힙니다. 자세한 내용은 [보안 페이지](https://www.greptile.com/security)를 참고하십시오. 공정하게 비교하려면 인증, 결제, 파서를 바꾼 과거의 같은 PR을 각 도구에서 열고 개발자가 실제로 조치할 지적 수를 세십시오.
+- [Greptile](https://www.greptile.com/security-check)
+- Opengrep 규칙, 의존성 CVE, AI 에이전트
+- [CodeRabbit](https://www.coderabbit.ai/pricing)
+- Advanced(리뷰당 $3), Deep Scan 별도
+- [Snyk Code](https://snyk.io/plans/)
+- **Greptile** — Enterprise 전용("self-host in your own infrastructure")이며 Docker Compose 또는 Helm으로 배포하고 LLM 제공업체는 직접 설정합니다. GitHub Enterprise, GitLab Self-Managed, Bitbucket Data Center, Gitea, Perforce 등을 지원합니다.
+- **Qodo** — Enterprise는 단일 테넌트 SaaS, 온프레미스·폐쇄망 배포, Gerrit 지원, 자체 LLM 키를 추가합니다.
+- AI 코드 리뷰 도구는 스타일 코멘트를 많이 남기면서도 치명적인 버그를 놓칠 수 있습니다(위의 벤더 실행 테스트 탐지율 44–82%) — 이로 인해 코멘트 양 문제가 생기고 개발자 채택률 붕괴로 이어질 수 있습니다.
+- 프롬프트 엔지니어링은 모델 출력을 제약하고 이끌도록 AI 지시를 구조화하는 방법입니다. 코드 리뷰에서 중요한 변수 중 하나는 명시적인 범위입니다. 모델에게 어떤 종류의 문제를 우선할지 정확히 알려 주면 스타일 코멘트는 줄고 로직 및 보안 발견 사항은 늘어납니다.
+- AI 코드 리뷰 프롬프트에 추가하면 특히 유용한 한 줄은 "스타일, 이름, 형식에 대해서는 코멘트하지 마십시오."입니다. 이 제약 하나가 코멘트 잡음을 줄이고 모델이 로직 버그와 보안 문제에 집중하도록 합니다 — 프로덕션 인시던트를 실제로 막는 발견 사항들입니다.
+- 중국의 팀은 Qwen3(Alibaba)와 DeepSeek 같은 오픈 웨이트 모델을 로컬에 배포해 코드 리뷰에 사용할 수 있습니다. 두 모델 모두 중국어 주석과 문서를 지원해 여러 언어가 섞인 코드베이스에 유리합니다. 일본에서 METI 데이터 거버넌스 지침을 따르는 팀은 Ollama로 Llama 4 Scout 또는 Llama 3.3 기반 리뷰를 로컬에서 실행할 수 있습니다. Llama 4 Scout는 Ollama에서 67 GB를 내려받아야 하며 그에 맞는 메모리가 필요하지만 코드가 외부 API로 나가지 않습니다.
+- 모든 테스트에서 가장 정확한 도구는 없습니다. Greptile이 2025년 7월에 다섯 개의 오픈소스 저장소에서 가져온 50개 버그로 실행한 벤치마크에서 Greptile은 82%, Cursor Bugbot은 58%, GitHub Copilot은 52%, CodeRabbit은 44%를 잡아냈습니다(기본 설정, 호스팅 플랜). Greptile이 테스트 대상 도구 중 하나를 판매하고 독립적인 결과는 다를 수 있으므로, 이 수치는 출발점으로 사용하고 자신의 pull request로 2주간 시험해 보십시오. 보안 스캔의 경우 Snyk Cod
+- 심어 둔 버그 검출률이 가장 중요하면 Greptile을 선택하십시오. Greptile의 2025년 7월 자체 테스트에서 82%, CodeRabbit은 44%였으며 Pro는 좌석 요금 없이 크레딧당 $1을 선불합니다. 공개 저장소 무료 리뷰, 리뷰당 고정 가격(Essentials $1, Advanced $3), Advanced의 PR Security Review가 필요하면 CodeRabbit을 선택하십시오. 둘 다 14일 체험이 있고 자체 호스팅은 Enterprise에만 있습니다. CodeRabbit이 값어치를 하는지는 PR 수와 크
+- 일부는 무료입니다. CodeRabbit은 공개 저장소를 무료로 리뷰하며 Free 요금제는 비공개 저장소에 PR 요약과 IDE·CLI 리뷰를 제공합니다. 비공개 PR의 전체 리뷰는 건당 $1(Essentials) 또는 $3(Advanced)이며 14일 체험이 있습니다. Greptile Starter는 활성 개발자 1명에게 월 50크레딧과 함께 무료이고, Pro 크레딧은 개당 $1이며 자격을 갖춘 비상업 오픈소스 프로젝트는 무료 이용을 신청할 수 있습니다.
+- 지원합니다. Greptile 공식 자료에 따르면 GitHub, GitLab, Bitbucket, Cursor Origin에서 작동하며, 요금 페이지는 자체 호스팅 Enterprise 배포 대상으로 Bitbucket Data Center를 명시합니다. CodeRabbit, Qodo, Cursor Bugbot도 Bitbucket 지원을 안내합니다.
+- 가장 가까운 대안은 CodeRabbit, Qodo, Cursor Bugbot, GitHub Copilot 코드 리뷰, Graphite Agent입니다(Cursor는 2025년 12월 19일 Graphite 인수를 발표했습니다). Greptile의 2025년 7월 테스트에서 Bugbot은 58%, Copilot은 52%, CodeRabbit은 44%였고 Qodo는 시험하지 않았습니다. Git 플랫폼, 과금 방식(리뷰 단위, 크레딧, 사용량), 배포 방식(자체 호스팅은 CodeRabbit, Greptile, Qodo 모두 Enterpr
+- Snyk Code는 IDE, 풀 리퀘스트, CI에서 코드를 검사하는 AI 지원 보안 스캐너입니다. Snyk 요금제 페이지에는 실시간 검사와 소스 코드 관리 도구 연동은 있지만 PR의 AI 요약이나 일반 코드 리뷰는 없습니다. Free는 월 100회 Snyk Code 테스트, Team은 개발자 10명까지 월 $25부터, Enterprise는 크레딧 방식입니다. CodeRabbit이나 Greptile 같은 PR 리뷰어와 함께 사용하십시오. SonarQube 역시 LLM 리뷰어가 아니라 주로 규칙 기반 정적 분석 도구입니다.
+- 모든 팀에 적용할 수 있는 독립적인 수치는 찾지 못했습니다. 업체 페이지는 개별 고객 사례를 인용합니다. 예를 들어 Rippling의 엔지니어링 책임자는 Cursor Bugbot이 코드 리뷰 시간의 40%를 돌려준다고 말합니다. Khaleefulla 등의 논문(IJERT)에서 저자들은 AI 분류 시스템으로 평균 분류 시간이 65% 줄었다고 보고합니다. 체험 전후로 자체 리뷰 시간과 AI 코멘트 반영 비율을 측정하십시오.
+- 규칙 기반 SAST는 고정된 취약점 시그니처를 적용하므로 결과가 재현되지만 코드 경로 사이의 상호작용을 놓칠 수 있습니다. AI 도구는 문맥 추론을 더하지만 실행마다 출력이 달라질 수 있습니다. sanj.dev는 AI 생성 코드에 대해 Snyk Code, Semgrep Enterprise, CodeQL을 84–92/100으로 평가했습니다(PromptQuorum이 측정한 것은 아닙니다). 두 방식은 서로 보완합니다.
+- sanj.dev 같은 제3자 비교는 보안 도구 Snyk Code, Semgrep Enterprise, CodeQL을 AI 생성 코드에서 84–92/100으로 평가했습니다(PromptQuorum이 측정한 것은 아닙니다). 규칙 기반 정적 분석은 빠른 병합 관문으로 여전히 유용합니다. AI 리뷰어는 문맥을 더하지만 출력이 실행마다 달라질 수 있습니다. 속도는 가벼운 SAST와 린트로 확보하고, 인증·결제·인프라처럼 위험한 변경에는 AI 리뷰를 추가하십시오.
+- 가능합니다. Devstral Small 2(24B, Mistral AI, Ollama에서 15 GB 다운로드)와 Llama 4 Scout(67 GB 다운로드, 컨텍스트 10M)는 Ollama로 자체 하드웨어에서 실행할 수 있습니다. 추론이 로컬에서 이루어지므로 코드가 클라우드 리뷰어로 전송되지 않으며, DPIA에서 다뤄야 했을 제3자 처리 단계를 없앨 수 있습니다. 다만 모델의 다운로드와 업데이트 동작은 보안팀과 확인하십시오. 작은 로컬 모델은 큰 클라우드 모델이 찾는 문제를 놓칠 수 있으므로 과거 PR로 시험하십시오.
+- 팀이 이미 코드 리뷰가 포함된 Copilot 요금제를 쓰고 있다면 GitHub Copilot 코드 리뷰는 도입이 쉬운 선택이며 AI 크레딧으로 과금됩니다. CodeRabbit은 공개 저장소를 무료로 리뷰하고, Greptile Starter는 활성 개발자 1명에게 무료이며, Snyk Code Free는 월 100회 테스트를 제공하고, Qodo는 14일 체험만 있습니다. Promptfoo(무료 오픈소스)는 CI/CD에서 코드 리뷰 검증을 자동화합니다. 리뷰 단위 과금에서는 예산을 정하기 전에 PR 수를 확인하십시오.
+- CodeRabbit과 Snyk 중 무엇이 필요합니까?
+- 두 도구는 해결하는 문제가 다릅니다. CodeRabbit은 로직과 설계를, Advanced에서는 보안 지적까지 남기는 PR 리뷰어이고, Snyk Code는 의존성·컨테이너·IaC 검사와 함께 쓰는 보안 스캐너입니다. 하나만 고른다면 취약점 검사 범위가 중요하면 Snyk, PR마다 빠른 피드백에는 CodeRabbit입니다. 둘을 함께 쓰는 팀도 많습니다.
+- Greptile 보안 리뷰는 PR에 결과를 게시합니까? 비용은 얼마입니까?
+- 게시합니다. Greptile에 따르면 보안 리뷰는 모든 PR에서 Opengrep 규칙 검사, 의존성 CVE 확인, AI 에이전트를 결합하며 모든 사용자에게 활성화되어 있습니다. 요금 페이지에 별도 보안 가격은 없으며 리뷰는 개당 $1인 크레딧을 사용합니다. CodeRabbit은 PR Security Review를 Advanced(리뷰당 $3)에 포함합니다.
+- SonarQube와 Greptile 중 비공개 저장소에는 무엇이 맞습니까?
+- SonarQube는 고정된 품질·보안 규칙을 적용하고 Quality Gate로 병합을 막을 수 있으며, Greptile은 저장소를 문맥으로 삼아 리뷰 코멘트를 작성합니다. 비공개 코드라면 분석이 어디에서 실행되는지 확인하십시오. Greptile의 자체 호스팅은 Enterprise에만 있습니다. 규칙 엔진을 병합 관문으로, AI 리뷰어를 두 번째 검토자로 쓰는 팀이 많습니다.
+- Greptile은 쓸 만합니까? 코멘트 노이즈는 어느 정도입니까?
+- PromptQuorum은 Greptile을 테스트하지 않았습니다. 공개된 82% 검출률은 심어 둔 버그를 찾았는지만 세고 오탐과 스타일 코멘트는 무시하므로 노이즈에 대해서는 알려 주지 않습니다. Pro 14일 체험으로 최근 PR을 돌려 반영된 코멘트 비율과 리뷰당 사용 크레딧을 기록하십시오.
+- AI 코드 리뷰에 좋은 프롬프트는 무엇입니까?
+- 역할, 범위, 맥락, 출력 형식, 노이즈 규칙을 지정합니다. 예: "당신은 시니어 TypeScript 엔지니어입니다. 스타일이 아니라 로직 오류, 누락된 예외 상황, 보안 취약점만 검토하십시오. 문제마다 심각도, 해당 줄, 위험, 수정안을 제시하고, 해당 항목이 없으면 발견 없음이라고 쓰십시오."
+- [Greptile, 2025. "AI code review bug catch benchmark"](https://www.greptile.com/benchmarks) — 다섯 개의 오픈소스 저장소에서 가져온 심어 둔 버그 50개로 도구 5종을 평가한 벤더 자체 실행 평가(2025년 7월); 82% / 58% / 52% / 44% 탐지율의 출처
+- [CodeRabbit 요금](https://www.coderabbit.ai/pricing), [요금제 한도](https://docs.coderabbit.ai/management/plans) — 리뷰당 가격, Free 요금제, 오픈소스 지원
+- [Greptile 요금](https://www.greptile.com/pricing) — Starter, Pro 크레딧, 리뷰 등급, Enterprise 자체 호스팅
+- [Cursor Bugbot 문서](https://cursor.com/docs/bugbot) — 지원 Git 플랫폼과 과금
+- [DigitalApplied, "AI Code Review Automation: Complete Guide"](https://www.digitalapplied.com/blog/ai-code-review-automation-guide-2025) — 리뷰 도구 개요와 업체 공개 수치
+- [Greptile 보안 리뷰](https://www.greptile.com/security-check) — PR에서 실행되는 검사 종류
+- [Greptile 보안 관행](https://www.greptile.com/security) — 자체 호스팅, LLM 제공업체, AI 학습 거부
+- [Martian Code Review Bench](https://withmartian.com/post/code-review-bench-v0) — AI 코드 리뷰어 오픈소스 벤치마크
+- [Cursor Bugbot](https://cursor.com/bugbot) — 리뷰당 평균 비용
+- [Grok, "Cursor is now Grok Build"](https://grok.com/news/cursor-is-now-grok-build) — 소유 관계와 제품명
+- [Graphite 요금](https://graphite.com/pricing) — 요금제와 AI 리뷰
+- [Ollama: devstral-small-2](https://ollama.com/library/devstral-small-2), [llama4](https://ollama.com/library/llama4) — 다운로드 크기와 컨텍스트 창
