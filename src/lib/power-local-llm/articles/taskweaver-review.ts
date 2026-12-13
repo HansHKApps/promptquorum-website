@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Developers and data teams evaluating a code-first, data-analytics agent framework, including teams maintaining an existing TaskWeaver deployment',
     primaryTerm: 'TaskWeaver',
@@ -39,7 +39,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Stateful: preserves chat history and code execution history, including in-memory data structures like pandas DataFrames',
           'Install: `git clone` + `pip install -r requirements.txt` — no PyPI package; requires Python 3.10 or newer',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -83,7 +83,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Microsoft Research published the TaskWeaver paper on [arXiv](http://export.arxiv.org/abs/2311.17541) and released the code on GitHub in late 2023, describing it as \"the first code-first agent framework for seamlessly planning and executing data analytics tasks.\"**",
           "Development continued through 2024 and into early 2025: a default container-based code execution mode shipped in March 2024, an all-in-one Docker image followed the same month, a shared-memory system for passing information between roles arrived in September 2024, an [AgentOps](https://microsoft.github.io/TaskWeaver/docs/observability) observability integration landed in December 2024, an experimental reasoning role called Recepta shipped in January 2025, and vision input for the Planner role arrived in March 2025.",
           "No further feature announcements followed that March 2025 update in the project's own changelog. Commit activity slowed to dependency bumps only, and Microsoft archived the repository on March 23, 2026 — GitHub's archive banner states the repository \"was archived by the owner on Mar 23, 2026\" and \"is now read-only,\" which disables new commits, pull requests, and issue submissions.",
-          "This places TaskWeaver in a different position from most other frameworks in this series. [AutoGen](/power-local-llm/autogen-review) is in Microsoft-managed maintenance mode (bug and security fixes only) with a stated successor, the Microsoft Agent Framework. TaskWeaver has no stated successor and no maintenance commitment at all — it is frozen exactly as it stood at archival.",
+          "This places TaskWeaver in a different position from most other frameworks in this series. [AutoGen](/power-local-llm/autogen-review) is also archived (no bug or security fixes), but it has a stated successor, the Microsoft Agent Framework. TaskWeaver has no stated successor and no maintenance commitment at all — it is frozen exactly as it stood at archival.",
         ],
         itemHeadings: true,
         rows: [
@@ -178,7 +178,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Avoid TaskWeaver if',
             list: [
-              "You are starting a new production project and need active maintenance, security patches, or compatibility updates — [AutoGen](/power-local-llm/autogen-review) is at least in Microsoft-managed maintenance mode, and the [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) is Microsoft's actively developed successor platform",
+              "You are starting a new production project and need active maintenance, security patches, or compatibility updates — [AutoGen](/power-local-llm/autogen-review) is archived too, while the [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) is Microsoft's actively developed successor platform",
               'You need a general-purpose multi-agent conversation framework rather than a data-analytics-specific code generator — [AutoGen](/power-local-llm/autogen-review) or [CrewAI](/power-local-llm/crewai-review) are built for broader agent-to-agent conversation patterns',
               'You need enterprise support or an SLA — an archived repository has no support channel at all, not even a community-managed one',
               'You want a stateful, graph-based workflow you can inspect and resume — [LangGraph](/power-local-llm/langgraph-review) is purpose-built and actively maintained for that pattern',
@@ -194,7 +194,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'A team starting a new agent project from scratch — an archived repository with 53 unresolved issues frozen in place is a weak foundation for new production work',
           'A team that needs security patches for dependencies — the `requirements.txt` pins are frozen at archival and will not receive updates, so a vulnerability discovered later in a pinned dependency will not be fixed upstream',
           'A team that needs official support — GitHub Issues, once the "Preferred" support channel per the project README, no longer accepts new submissions on an archived repository',
-          'A team specifically evaluating Microsoft agent frameworks for a new build — start with [AutoGen](/power-local-llm/autogen-review) (maintenance mode, at least still receiving fixes) or the actively developed [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) instead',
+          'A team specifically evaluating Microsoft agent frameworks for a new build — start with the actively developed [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) instead',
           'Use TaskWeaver instead only when you specifically need to study or maintain an existing deployment of its code-first, stateful Planner/Code Generator pattern',
         ],
         note: "TaskWeaver's archival is a permanent status change, not a temporary pause — GitHub's archive mechanism disables new commits, pull requests, and issues indefinitely unless the owner explicitly unarchives the repository, which had not happened as of this review.",
@@ -202,11 +202,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'taskweaver-vs-alternatives',
         title: 'TaskWeaver vs. Alternatives',
-        content: 'TaskWeaver competes with other code-execution and Microsoft-ecosystem agent frameworks, most of which — unlike TaskWeaver — are still actively maintained or at least in official maintenance mode.',
+        content: 'TaskWeaver competes with other code-execution and Microsoft-ecosystem agent frameworks, some of which — unlike TaskWeaver — are still actively maintained.',
         columns: ['Tool', 'Interface', 'License', 'Status', 'Best For'],
         rows: [
           { 'Tool': '[TaskWeaver](https://github.com/microsoft/TaskWeaver)', 'Interface': 'Python code / CLI', 'License': 'MIT', 'Status': 'Archived (2026-03)', 'Best For': 'Studying/maintaining existing deployments' },
-          { 'Tool': '[AutoGen](/power-local-llm/autogen-review)', 'Interface': 'Python code', 'License': 'MIT / CC BY 4.0', 'Status': 'Maintenance mode', 'Best For': 'Existing AutoGen apps only' },
+          { 'Tool': '[AutoGen](/power-local-llm/autogen-review)', 'Interface': 'Python code', 'License': 'MIT / CC BY 4.0', 'Status': 'Archived', 'Best For': 'Existing AutoGen apps only' },
           { 'Tool': '[Semantic Kernel](/power-local-llm/semantic-kernel-review)', 'Interface': '.NET/Python/Java SDK', 'License': 'MIT', 'Status': 'Active (converging into MAF)', 'Best For': 'Enterprise orchestration SDK' },
           { 'Tool': '[CrewAI](/power-local-llm/crewai-review)', 'Interface': 'Python code', 'License': 'MIT', 'Status': 'Active, VC-backed', 'Best For': 'Role-based multi-agent crews' },
           { 'Tool': '[LangGraph](/power-local-llm/langgraph-review)', 'Interface': 'Python code', 'License': 'MIT', 'Status': 'Active', 'Best For': 'Stateful graph-based workflows' },
@@ -227,7 +227,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Mistake 3: Confusing TaskWeaver with AutoGen or the Microsoft Agent Framework',
-            content: "All three are Microsoft-associated agent projects, but they sit at three different points on the maintenance spectrum: TaskWeaver is archived (frozen), [AutoGen](/power-local-llm/autogen-review) is in maintenance mode (bug and security fixes only), and the [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) is Microsoft's actively developed successor platform. Check which one you are actually evaluating.",
+            content: "All three are Microsoft-associated agent projects, but they sit at three different points on the maintenance spectrum: TaskWeaver is archived (frozen), [AutoGen](/power-local-llm/autogen-review) is archived with a stated successor, and the [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) is Microsoft's actively developed successor platform. Check which one you are actually evaluating.",
           },
         ],
       },
@@ -262,7 +262,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Related Reading',
         items: [
-          '[AutoGen Review: Maintenance-Mode Status & AG2 Fork](/power-local-llm/autogen-review) — Microsoft\'s other data-first, code-execution multi-agent framework, now in maintenance mode rather than archived.',
+          '[AutoGen Review: Archive Status & AG2 Fork](/power-local-llm/autogen-review) — Microsoft\'s other data-first, code-execution multi-agent framework, now archived as well, with a stated successor.',
           '[Semantic Kernel Review: Features, Pricing, Alternatives](/power-local-llm/semantic-kernel-review) — Microsoft\'s actively developed enterprise orchestration SDK, for teams that need ongoing support.',
           '[CrewAI Review: Features, Pricing, Alternatives](/power-local-llm/crewai-review) — a role-based, actively maintained multi-agent framework for teams that need broader agent-to-agent workflows.',
           '[LangGraph Review: Features, Pricing, Alternatives](/power-local-llm/langgraph-review) — an actively maintained, stateful graph-based workflow framework, for inspectable and resumable agent runs.',
@@ -278,7 +278,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Entwickler und Datenteams, die ein code-first Agenten-Framework für Datenanalyse prüfen, einschließlich Teams, die eine bestehende TaskWeaver-Installation betreiben',
     primaryTerm: 'TaskWeaver',
@@ -308,7 +308,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Zustandsbehaftet: bewahrt Chatverlauf und Code-Ausführungsverlauf, einschließlich Datenstrukturen im Arbeitsspeicher wie pandas-DataFrames',
           'Installation: `git clone` + `pip install -r requirements.txt` — kein PyPI-Paket; erfordert Python 3.10 oder neuer',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -352,7 +352,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Microsoft Research veröffentlichte das TaskWeaver-Paper auf [arXiv](http://export.arxiv.org/abs/2311.17541) und den Code auf GitHub Ende 2023 und beschrieb es als \"das erste code-first Agenten-Framework für nahtlose Planung und Ausführung von Datenanalyse-Aufgaben\".**",
           "Die Weiterentwicklung ging 2024 und bis Anfang 2025 weiter: Ein standardmäßiger, container-basierter Code-Ausführungsmodus erschien im März 2024, ein All-in-one-Docker-Image folgte im selben Monat, ein System für gemeinsamen Speicher zwischen den Rollen kam im September 2024, eine [AgentOps](https://microsoft.github.io/TaskWeaver/docs/observability)-Observability-Integration im Dezember 2024, eine experimentelle Reasoning-Rolle namens Recepta im Januar 2025, und Vision-Input für die Planner-Rolle im März 2025.",
           "Nach diesem Update im März 2025 folgten im projekteigenen Änderungsprotokoll keine weiteren Funktionsankündigungen mehr. Die Commit-Aktivität verlangsamte sich auf reine Abhängigkeits-Updates, und Microsoft archivierte das Repository am 23. März 2026 — der Archiv-Hinweis von GitHub besagt, das Repository \"wurde vom Eigentümer am 23. März 2026 archiviert\" und \"ist jetzt schreibgeschützt\", was neue Commits, Pull Requests und Issue-Einreichungen deaktiviert.",
-          "Damit steht TaskWeaver anders da als die meisten anderen Frameworks dieser Serie. [AutoGen](/de/power-local-llm/autogen-review) befindet sich in einem von Microsoft verwalteten Wartungsmodus (nur Bugfixes und Sicherheitsupdates) mit einem erklärten Nachfolger, dem Microsoft Agent Framework. TaskWeaver hat weder einen erklärten Nachfolger noch irgendeine Wartungszusage — es ist genau in dem Zustand eingefroren, in dem es sich bei der Archivierung befand.",
+          "Damit steht TaskWeaver anders da als die meisten anderen Frameworks dieser Serie. [AutoGen](/de/power-local-llm/autogen-review) ist ebenfalls archiviert (keine Bugfixes oder Sicherheitsupdates), hat aber einen erklärten Nachfolger, das Microsoft Agent Framework. TaskWeaver hat weder einen erklärten Nachfolger noch irgendeine Wartungszusage — es ist genau in dem Zustand eingefroren, in dem es sich bei der Archivierung befand.",
         ],
         itemHeadings: true,
         rows: [
@@ -447,7 +447,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'TaskWeaver meiden, wenn',
             list: [
-              'Sie ein neues Produktivprojekt starten und aktive Wartung, Sicherheitspatches oder Kompatibilitäts-Updates benötigen — [AutoGen](/de/power-local-llm/autogen-review) befindet sich zumindest in einem von Microsoft verwalteten Wartungsmodus, und das [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) ist Microsofts aktiv weiterentwickelte Nachfolgeplattform',
+              'Sie ein neues Produktivprojekt starten und aktive Wartung, Sicherheitspatches oder Kompatibilitäts-Updates benötigen — [AutoGen](/de/power-local-llm/autogen-review) ist ebenfalls archiviert, während das [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) ist Microsofts aktiv weiterentwickelte Nachfolgeplattform',
               'Sie ein allgemeines Multi-Agenten-Konversationsframework benötigen statt eines auf Datenanalyse spezialisierten Code-Generators — [AutoGen](/de/power-local-llm/autogen-review) oder [CrewAI](/de/power-local-llm/crewai-review) sind für breitere Agent-zu-Agent-Konversationsmuster gebaut',
               'Sie Enterprise-Support oder ein SLA benötigen — ein archiviertes Repository hat überhaupt keinen Support-Kanal mehr, nicht einmal einen community-verwalteten',
               'Sie einen zustandsbehafteten, graphbasierten Workflow möchten, den man inspizieren und fortsetzen kann — [LangGraph](/de/power-local-llm/langgraph-review) ist genau dafür gebaut und wird aktiv gepflegt',
@@ -463,7 +463,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Ein Team, das ein neues Agentenprojekt von Grund auf startet — ein archiviertes Repository mit 53 ungelösten, eingefrorenen Issues ist eine schwache Grundlage für neue Produktivarbeit',
           'Ein Team, das Sicherheitspatches für Abhängigkeiten benötigt — die in `requirements.txt` fixierten Versionen sind seit der Archivierung eingefroren und werden nicht mehr aktualisiert, sodass eine später entdeckte Schwachstelle in einer fixierten Abhängigkeit nicht mehr behoben wird',
           'Ein Team, das offiziellen Support benötigt — GitHub Issues, laut Projekt-README einst der "bevorzugte" Support-Kanal, akzeptiert bei einem archivierten Repository keine neuen Einreichungen mehr',
-          'Ein Team, das speziell Microsoft-Agenten-Frameworks für einen Neubau evaluiert — stattdessen mit [AutoGen](/de/power-local-llm/autogen-review) (Wartungsmodus, erhält zumindest noch Korrekturen) oder dem aktiv weiterentwickelten [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) beginnen',
+          'Ein Team, das speziell Microsoft-Agenten-Frameworks für einen Neubau evaluiert — stattdessen mit dem aktiv weiterentwickelten [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) beginnen',
           'TaskWeaver stattdessen nur nutzen, wenn man speziell eine bestehende Installation seines code-first, zustandsbehafteten Planner/Code-Generator-Musters studieren oder pflegen muss',
         ],
         note: "Die Archivierung von TaskWeaver ist eine dauerhafte Statusänderung, keine vorübergehende Pause — der Archiv-Mechanismus von GitHub deaktiviert neue Commits, Pull Requests und Issues auf unbestimmte Zeit, sofern der Eigentümer das Repository nicht ausdrücklich wieder entarchiviert, was zum Zeitpunkt dieses Reviews nicht geschehen war.",
@@ -471,11 +471,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'taskweaver-vs-alternatives',
         title: 'TaskWeaver vs. Alternativen',
-        content: 'TaskWeaver konkurriert mit anderen code-ausführenden Agenten-Frameworks aus dem Microsoft-Ökosystem, von denen die meisten — anders als TaskWeaver — noch aktiv gepflegt werden oder sich zumindest in einem offiziellen Wartungsmodus befinden.',
+        content: 'TaskWeaver konkurriert mit anderen code-ausführenden Agenten-Frameworks aus dem Microsoft-Ökosystem, von denen einige — anders als TaskWeaver — noch aktiv gepflegt werden.',
         columns: ['Tool', 'Interface', 'Lizenz', 'Status', 'Am besten für'],
         rows: [
           { 'Tool': '[TaskWeaver](https://github.com/microsoft/TaskWeaver)', 'Interface': 'Python-Code / CLI', 'Lizenz': 'MIT', 'Status': 'Archiviert (2026-03)', 'Am besten für': 'Bestehende Installationen studieren/pflegen' },
-          { 'Tool': '[AutoGen](/de/power-local-llm/autogen-review)', 'Interface': 'Python-Code', 'Lizenz': 'MIT / CC BY 4.0', 'Status': 'Wartungsmodus', 'Am besten für': 'Nur bestehende AutoGen-Apps' },
+          { 'Tool': '[AutoGen](/de/power-local-llm/autogen-review)', 'Interface': 'Python-Code', 'Lizenz': 'MIT / CC BY 4.0', 'Status': 'Archiviert', 'Am besten für': 'Nur bestehende AutoGen-Apps' },
           { 'Tool': '[Semantic Kernel](/de/power-local-llm/semantic-kernel-review)', 'Interface': '.NET/Python/Java SDK', 'Lizenz': 'MIT', 'Status': 'Aktiv (konvergiert zu MAF)', 'Am besten für': 'Enterprise-Orchestrierungs-SDK' },
           { 'Tool': '[CrewAI](/de/power-local-llm/crewai-review)', 'Interface': 'Python-Code', 'Lizenz': 'MIT', 'Status': 'Aktiv, VC-finanziert', 'Am besten für': 'Rollenbasierte Multi-Agenten-Crews' },
           { 'Tool': '[LangGraph](/de/power-local-llm/langgraph-review)', 'Interface': 'Python-Code', 'Lizenz': 'MIT', 'Status': 'Aktiv', 'Am besten für': 'Zustandsbehaftete graphbasierte Workflows' },
@@ -496,7 +496,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Fehler 3: TaskWeaver mit AutoGen oder dem Microsoft Agent Framework verwechseln',
-            content: 'Alle drei sind mit Microsoft verbundene Agentenprojekte, stehen aber an drei unterschiedlichen Punkten des Wartungsspektrums: TaskWeaver ist archiviert (eingefroren), [AutoGen](/de/power-local-llm/autogen-review) befindet sich im Wartungsmodus (nur Bugfixes und Sicherheitsupdates), und das [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) ist Microsofts aktiv weiterentwickelte Nachfolgeplattform. Man sollte prüfen, welches davon man tatsächlich bewertet.',
+            content: 'Alle drei sind mit Microsoft verbundene Agentenprojekte, stehen aber an drei unterschiedlichen Punkten des Wartungsspektrums: TaskWeaver ist archiviert (eingefroren), [AutoGen](/de/power-local-llm/autogen-review) ist archiviert, hat aber einen erklärten Nachfolger, und das [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) ist Microsofts aktiv weiterentwickelte Nachfolgeplattform. Man sollte prüfen, welches davon man tatsächlich bewertet.',
           },
         ],
       },
@@ -531,7 +531,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Weiterführende Artikel',
         items: [
-          '[AutoGen-Rezension: Wartungsmodus-Status & AG2-Fork](/de/power-local-llm/autogen-review) — Microsofts anderes daten-erstes, code-ausführendes Multi-Agenten-Framework, im Wartungsmodus statt archiviert.',
+          '[AutoGen-Rezension: Archivstatus & AG2-Fork](/de/power-local-llm/autogen-review) — Microsofts anderes daten-erstes, code-ausführendes Multi-Agenten-Framework, inzwischen ebenfalls archiviert, mit erklärtem Nachfolger.',
           '[Semantic-Kernel-Rezension: Funktionen, Preise, Alternativen](/de/power-local-llm/semantic-kernel-review) — Microsofts aktiv weiterentwickeltes Enterprise-Orchestrierungs-SDK, für Teams, die laufenden Support benötigen.',
           '[CrewAI-Rezension: Funktionen, Preise, Alternativen](/de/power-local-llm/crewai-review) — ein rollenbasiertes, aktiv gepflegtes Multi-Agenten-Framework für Teams mit breiteren Agent-zu-Agent-Workflows.',
           '[LangGraph-Rezension: Funktionen, Preise, Alternativen](/de/power-local-llm/langgraph-review) — ein aktiv gepflegtes, zustandsbehaftetes graphbasiertes Workflow-Framework für inspizierbare und fortsetzbare Agentenläufe.',
@@ -547,7 +547,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: "Développeurs et équipes data évaluant un framework d'agent code-first pour l'analyse de données, y compris les équipes maintenant un déploiement TaskWeaver existant",
     primaryTerm: 'TaskWeaver',
@@ -577,7 +577,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Avec état : conserve l\'historique de conversation et l\'historique d\'exécution de code, y compris des structures de données en mémoire comme des DataFrames pandas',
           'Installation : `git clone` + `pip install -r requirements.txt` — pas de paquet PyPI ; nécessite Python 3.10 ou plus récent',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -621,7 +621,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Microsoft Research a publié l'article TaskWeaver sur [arXiv](http://export.arxiv.org/abs/2311.17541) et le code sur GitHub fin 2023, le décrivant comme « le premier framework d'agent code-first pour planifier et exécuter sans effort des tâches d'analyse de données ».**",
           "Le développement s'est poursuivi en 2024 et début 2025 : un mode d'exécution de code par défaut basé sur des conteneurs est apparu en mars 2024, une image Docker tout-en-un a suivi le même mois, un système de mémoire partagée pour échanger des informations entre les rôles est arrivé en septembre 2024, une intégration d'observabilité [AgentOps](https://microsoft.github.io/TaskWeaver/docs/observability) en décembre 2024, un rôle de raisonnement expérimental nommé Recepta en janvier 2025, et une entrée visuelle pour le rôle Planner en mars 2025.",
           "Aucune autre annonce de fonctionnalité n'a suivi cette mise à jour de mars 2025 dans le journal des modifications du projet. L'activité des commits s'est ralentie jusqu'à ne plus concerner que des mises à jour de dépendances, et Microsoft a archivé le dépôt le 23 mars 2026 — la bannière d'archivage de GitHub indique que le dépôt « a été archivé par le propriétaire le 23 mars 2026 » et « est désormais en lecture seule », ce qui désactive les nouveaux commits, pull requests et issues.",
-          "Cela place TaskWeaver dans une position différente de la plupart des autres frameworks de cette série. [AutoGen](/fr/power-local-llm/autogen-review) est en mode maintenance géré par Microsoft (correctifs de bugs et de sécurité uniquement) avec un successeur désigné, le Microsoft Agent Framework. TaskWeaver n'a ni successeur désigné ni aucun engagement de maintenance — il est figé exactement dans l'état où il se trouvait au moment de l'archivage.",
+          "Cela place TaskWeaver dans une position différente de la plupart des autres frameworks de cette série. [AutoGen](/fr/power-local-llm/autogen-review) est lui aussi archivé (aucun correctif de bugs ou de sécurité), mais il a un successeur désigné, le Microsoft Agent Framework. TaskWeaver n'a ni successeur désigné ni aucun engagement de maintenance — il est figé exactement dans l'état où il se trouvait au moment de l'archivage.",
         ],
         itemHeadings: true,
         rows: [
@@ -716,7 +716,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Évitez TaskWeaver si',
             list: [
-              "Vous démarrez un nouveau projet en production et avez besoin d'une maintenance active, de correctifs de sécurité ou de mises à jour de compatibilité — [AutoGen](/fr/power-local-llm/autogen-review) est au moins en mode maintenance géré par Microsoft, et le [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) est la plateforme successeure activement développée par Microsoft",
+              "Vous démarrez un nouveau projet en production et avez besoin d'une maintenance active, de correctifs de sécurité ou de mises à jour de compatibilité — [AutoGen](/fr/power-local-llm/autogen-review) est lui aussi archivé, tandis que le [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) est la plateforme successeure activement développée par Microsoft",
               "Vous avez besoin d'un framework de conversation multi-agents généraliste plutôt que d'un générateur de code spécialisé en analyse de données — [AutoGen](/fr/power-local-llm/autogen-review) ou [CrewAI](/fr/power-local-llm/crewai-review) sont conçus pour des modèles de conversation agent-à-agent plus larges",
               "Vous avez besoin d'un support entreprise ou d'un SLA — un dépôt archivé n'a plus aucun canal de support, pas même un canal géré par la communauté",
               "Vous voulez un workflow avec état, basé sur un graphe, que vous pouvez inspecter et reprendre — [LangGraph](/fr/power-local-llm/langgraph-review) est conçu spécifiquement pour ce modèle et activement maintenu",
@@ -732,7 +732,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "Une équipe qui démarre un nouveau projet d'agent à partir de zéro — un dépôt archivé avec 53 issues non résolues et figées est une base fragile pour un nouveau projet en production",
           "Une équipe qui a besoin de correctifs de sécurité pour les dépendances — les versions fixées dans `requirements.txt` sont figées depuis l'archivage et ne seront pas mises à jour, donc une vulnérabilité découverte plus tard dans une dépendance fixée ne sera pas corrigée en amont",
           "Une équipe qui a besoin d'un support officiel — GitHub Issues, autrefois le canal de support « préféré » selon le README du projet, n'accepte plus de nouvelles soumissions sur un dépôt archivé",
-          "Une équipe évaluant spécifiquement les frameworks d'agents Microsoft pour un nouveau projet — commencer plutôt par [AutoGen](/fr/power-local-llm/autogen-review) (mode maintenance, qui reçoit au moins encore des correctifs) ou le [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) activement développé",
+          "Une équipe évaluant spécifiquement les frameworks d'agents Microsoft pour un nouveau projet — commencer plutôt par le [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) activement développé",
           "N'utilisez TaskWeaver que si vous devez spécifiquement étudier ou maintenir un déploiement existant de son modèle Planner/Code Generator code-first et avec état",
         ],
         note: "L'archivage de TaskWeaver est un changement de statut permanent, pas une pause temporaire — le mécanisme d'archivage de GitHub désactive indéfiniment les nouveaux commits, pull requests et issues, sauf si le propriétaire désarchive explicitement le dépôt, ce qui n'était pas le cas à la date de cet avis.",
@@ -740,11 +740,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'taskweaver-vs-alternatives',
         title: 'TaskWeaver vs alternatives',
-        content: "TaskWeaver est en concurrence avec d'autres frameworks d'agents à exécution de code et de l'écosystème Microsoft, dont la plupart — contrairement à TaskWeaver — sont encore activement maintenus ou au moins en mode maintenance officiel.",
+        content: "TaskWeaver est en concurrence avec d'autres frameworks d'agents à exécution de code et de l'écosystème Microsoft, dont certains — contrairement à TaskWeaver — sont encore activement maintenus.",
         columns: ['Outil', 'Interface', 'Licence', 'Statut', 'Idéal pour'],
         rows: [
           { 'Outil': '[TaskWeaver](https://github.com/microsoft/TaskWeaver)', 'Interface': 'Code Python / CLI', 'Licence': 'MIT', 'Statut': 'Archivé (2026-03)', 'Idéal pour': 'Étudier/maintenir des déploiements existants' },
-          { 'Outil': '[AutoGen](/fr/power-local-llm/autogen-review)', 'Interface': 'Code Python', 'Licence': 'MIT / CC BY 4.0', 'Statut': 'Mode maintenance', 'Idéal pour': 'Applications AutoGen existantes uniquement' },
+          { 'Outil': '[AutoGen](/fr/power-local-llm/autogen-review)', 'Interface': 'Code Python', 'Licence': 'MIT / CC BY 4.0', 'Statut': 'Archivé', 'Idéal pour': 'Applications AutoGen existantes uniquement' },
           { 'Outil': '[Semantic Kernel](/fr/power-local-llm/semantic-kernel-review)', 'Interface': 'SDK .NET/Python/Java', 'Licence': 'MIT', 'Statut': 'Actif (convergence vers MAF)', 'Idéal pour': "SDK d'orchestration entreprise" },
           { 'Outil': '[CrewAI](/fr/power-local-llm/crewai-review)', 'Interface': 'Code Python', 'Licence': 'MIT', 'Statut': 'Actif, financé par capital-risque', 'Idéal pour': 'Équipes multi-agents basées sur des rôles' },
           { 'Outil': '[LangGraph](/fr/power-local-llm/langgraph-review)', 'Interface': 'Code Python', 'Licence': 'MIT', 'Statut': 'Actif', 'Idéal pour': 'Workflows avec état basés sur un graphe' },
@@ -765,7 +765,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Erreur 3 : confondre TaskWeaver avec AutoGen ou le Microsoft Agent Framework',
-            content: "Ces trois projets sont associés à Microsoft, mais se situent à trois points différents du spectre de maintenance : TaskWeaver est archivé (figé), [AutoGen](/fr/power-local-llm/autogen-review) est en mode maintenance (correctifs de bugs et de sécurité uniquement), et le [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) est la plateforme successeure activement développée par Microsoft. Il faut vérifier lequel des trois on évalue réellement.",
+            content: "Ces trois projets sont associés à Microsoft, mais se situent à trois points différents du spectre de maintenance : TaskWeaver est archivé (figé), [AutoGen](/fr/power-local-llm/autogen-review) est archivé mais a un successeur désigné, et le [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) est la plateforme successeure activement développée par Microsoft. Il faut vérifier lequel des trois on évalue réellement.",
           },
         ],
       },
@@ -800,7 +800,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lectures complémentaires',
         items: [
-          '[Avis AutoGen : statut mode maintenance et fork AG2](/fr/power-local-llm/autogen-review) — l\'autre framework multi-agents Microsoft à exécution de code axé données, en mode maintenance plutôt qu\'archivé.',
+          '[Avis AutoGen : statut d\'archivage et fork AG2](/fr/power-local-llm/autogen-review) — l\'autre framework multi-agents Microsoft à exécution de code axé données, désormais archivé lui aussi, avec un successeur désigné.',
           "[Avis Semantic Kernel : fonctionnalités, tarifs, alternatives](/fr/power-local-llm/semantic-kernel-review) — le SDK d'orchestration entreprise de Microsoft activement développé, pour les équipes ayant besoin d'un support continu.",
           "[Avis CrewAI : fonctionnalités, tarifs, alternatives](/fr/power-local-llm/crewai-review) — un framework multi-agents basé sur des rôles, activement maintenu, pour des workflows agent-à-agent plus larges.",
           '[Avis LangGraph : fonctionnalités, tarifs, alternatives](/fr/power-local-llm/langgraph-review) — un framework de workflow avec état, basé sur un graphe, activement maintenu, pour des exécutions d\'agents inspectables et reprenables.',
@@ -816,7 +816,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Desarrolladores y equipos de datos que evalúan un framework de agente code-first para análisis de datos, incluidos equipos que mantienen un despliegue de TaskWeaver existente',
     primaryTerm: 'TaskWeaver',
@@ -846,7 +846,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Con estado: conserva el historial de chat y el historial de ejecución de código, incluidas estructuras de datos en memoria como DataFrames de pandas',
           'Instalación: `git clone` + `pip install -r requirements.txt` — sin paquete PyPI; requiere Python 3.10 o más reciente',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -890,7 +890,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Microsoft Research publicó el artículo de TaskWeaver en [arXiv](http://export.arxiv.org/abs/2311.17541) y el código en GitHub a finales de 2023, describiéndolo como \"el primer framework de agente code-first para planificar y ejecutar sin esfuerzo tareas de análisis de datos\".**",
           "El desarrollo continuó durante 2024 y principios de 2025: un modo de ejecución de código por defecto basado en contenedores llegó en marzo de 2024, una imagen Docker todo en uno siguió ese mismo mes, un sistema de memoria compartida para pasar información entre roles llegó en septiembre de 2024, una integración de observabilidad con [AgentOps](https://microsoft.github.io/TaskWeaver/docs/observability) en diciembre de 2024, un rol de razonamiento experimental llamado Recepta en enero de 2025, y entrada visual para el rol Planner en marzo de 2025.",
           "No hubo más anuncios de funciones tras esa actualización de marzo de 2025 en el registro de cambios propio del proyecto. La actividad de commits se redujo a solo actualizaciones de dependencias, y Microsoft archivó el repositorio el 23 de marzo de 2026 — el banner de archivado de GitHub indica que el repositorio \"fue archivado por el propietario el 23 de marzo de 2026\" y \"ahora es de solo lectura\", lo que desactiva nuevos commits, pull requests y envíos de issues.",
-          "Esto coloca a TaskWeaver en una posición distinta a la de la mayoría de los otros frameworks de esta serie. [AutoGen](/es/power-local-llm/autogen-review) está en modo de mantenimiento gestionado por Microsoft (solo correcciones de errores y seguridad) con un sucesor declarado, el Microsoft Agent Framework. TaskWeaver no tiene sucesor declarado ni compromiso de mantenimiento alguno — está congelado exactamente en el estado en que se encontraba al momento del archivado.",
+          "Esto coloca a TaskWeaver en una posición distinta a la de la mayoría de los otros frameworks de esta serie. [AutoGen](/es/power-local-llm/autogen-review) también está archivado (sin correcciones de errores ni de seguridad), pero tiene un sucesor declarado, el Microsoft Agent Framework. TaskWeaver no tiene sucesor declarado ni compromiso de mantenimiento alguno — está congelado exactamente en el estado en que se encontraba al momento del archivado.",
         ],
         itemHeadings: true,
         rows: [
@@ -985,7 +985,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Evite TaskWeaver si',
             list: [
-              'Está empezando un nuevo proyecto en producción y necesita mantenimiento activo, parches de seguridad o actualizaciones de compatibilidad — [AutoGen](/es/power-local-llm/autogen-review) está al menos en modo de mantenimiento gestionado por Microsoft, y el [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) es la plataforma sucesora activamente desarrollada por Microsoft',
+              'Está empezando un nuevo proyecto en producción y necesita mantenimiento activo, parches de seguridad o actualizaciones de compatibilidad — [AutoGen](/es/power-local-llm/autogen-review) también está archivado, mientras que el [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) es la plataforma sucesora activamente desarrollada por Microsoft',
               'Necesita un framework de conversación multiagente de propósito general en lugar de un generador de código específico para análisis de datos — [AutoGen](/es/power-local-llm/autogen-review) o [CrewAI](/es/power-local-llm/crewai-review) están construidos para patrones de conversación agente a agente más amplios',
               'Necesita soporte empresarial o un SLA — un repositorio archivado no tiene ningún canal de soporte, ni siquiera uno gestionado por la comunidad',
               'Quiere un flujo de trabajo con estado, basado en grafos, que pueda inspeccionar y reanudar — [LangGraph](/es/power-local-llm/langgraph-review) está diseñado específicamente para ese patrón y se mantiene activamente',
@@ -1001,7 +1001,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Un equipo que empieza un nuevo proyecto de agente desde cero — un repositorio archivado con 53 issues sin resolver y congeladas es una base débil para un nuevo trabajo en producción',
           'Un equipo que necesita parches de seguridad para dependencias — las versiones fijadas en `requirements.txt` están congeladas desde el archivado y no recibirán actualizaciones, por lo que una vulnerabilidad descubierta más tarde en una dependencia fijada no se corregirá en origen',
           'Un equipo que necesita soporte oficial — GitHub Issues, antes el canal de soporte "preferido" según el README del proyecto, ya no acepta nuevos envíos en un repositorio archivado',
-          'Un equipo que evalúa específicamente frameworks de agentes de Microsoft para una nueva construcción — empiece en su lugar con [AutoGen](/es/power-local-llm/autogen-review) (modo mantenimiento, que al menos sigue recibiendo correcciones) o el [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) activamente desarrollado',
+          'Un equipo que evalúa específicamente frameworks de agentes de Microsoft para una nueva construcción — empiece en su lugar con el [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) activamente desarrollado',
           'Use TaskWeaver únicamente cuando necesite específicamente estudiar o mantener un despliegue existente de su patrón Planner/Code Generator code-first y con estado',
         ],
         note: "El archivado de TaskWeaver es un cambio de estado permanente, no una pausa temporal — el mecanismo de archivado de GitHub desactiva indefinidamente los nuevos commits, pull requests e issues, a menos que el propietario desarchive explícitamente el repositorio, algo que no había ocurrido a fecha de esta reseña.",
@@ -1009,11 +1009,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'taskweaver-vs-alternatives',
         title: 'TaskWeaver frente a alternativas',
-        content: 'TaskWeaver compite con otros frameworks de agentes de ejecución de código y del ecosistema Microsoft, la mayoría de los cuales — a diferencia de TaskWeaver — siguen manteniéndose activamente o al menos están en modo de mantenimiento oficial.',
+        content: 'TaskWeaver compite con otros frameworks de agentes de ejecución de código y del ecosistema Microsoft, algunos de los cuales — a diferencia de TaskWeaver — siguen manteniéndose activamente.',
         columns: ['Herramienta', 'Interfaz', 'Licencia', 'Estado', 'Mejor para'],
         rows: [
           { 'Herramienta': '[TaskWeaver](https://github.com/microsoft/TaskWeaver)', 'Interfaz': 'Código Python / CLI', 'Licencia': 'MIT', 'Estado': 'Archivado (2026-03)', 'Mejor para': 'Estudiar/mantener despliegues existentes' },
-          { 'Herramienta': '[AutoGen](/es/power-local-llm/autogen-review)', 'Interfaz': 'Código Python', 'Licencia': 'MIT / CC BY 4.0', 'Estado': 'Modo mantenimiento', 'Mejor para': 'Solo apps AutoGen existentes' },
+          { 'Herramienta': '[AutoGen](/es/power-local-llm/autogen-review)', 'Interfaz': 'Código Python', 'Licencia': 'MIT / CC BY 4.0', 'Estado': 'Archivado', 'Mejor para': 'Solo apps AutoGen existentes' },
           { 'Herramienta': '[Semantic Kernel](/es/power-local-llm/semantic-kernel-review)', 'Interfaz': 'SDK .NET/Python/Java', 'Licencia': 'MIT', 'Estado': 'Activo (convergiendo a MAF)', 'Mejor para': 'SDK de orquestación empresarial' },
           { 'Herramienta': '[CrewAI](/es/power-local-llm/crewai-review)', 'Interfaz': 'Código Python', 'Licencia': 'MIT', 'Estado': 'Activo, con respaldo de capital riesgo', 'Mejor para': 'Equipos multiagente basados en roles' },
           { 'Herramienta': '[LangGraph](/es/power-local-llm/langgraph-review)', 'Interfaz': 'Código Python', 'Licencia': 'MIT', 'Estado': 'Activo', 'Mejor para': 'Flujos de trabajo con estado basados en grafos' },
@@ -1034,7 +1034,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Error 3: confundir TaskWeaver con AutoGen o el Microsoft Agent Framework',
-            content: 'Los tres son proyectos de agentes asociados a Microsoft, pero se sitúan en tres puntos distintos del espectro de mantenimiento: TaskWeaver está archivado (congelado), [AutoGen](/es/power-local-llm/autogen-review) está en modo mantenimiento (solo correcciones de errores y seguridad), y el [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) es la plataforma sucesora activamente desarrollada por Microsoft. Conviene comprobar cuál de los tres se está evaluando realmente.',
+            content: 'Los tres son proyectos de agentes asociados a Microsoft, pero se sitúan en tres puntos distintos del espectro de mantenimiento: TaskWeaver está archivado (congelado), [AutoGen](/es/power-local-llm/autogen-review) está archivado con un sucesor declarado, y el [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) es la plataforma sucesora activamente desarrollada por Microsoft. Conviene comprobar cuál de los tres se está evaluando realmente.',
           },
         ],
       },
@@ -1069,7 +1069,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Lecturas relacionadas',
         items: [
-          '[Reseña de AutoGen: estado en modo mantenimiento y fork AG2](/es/power-local-llm/autogen-review) — el otro framework multiagente de Microsoft de ejecución de código orientado a datos, en modo mantenimiento en lugar de archivado.',
+          '[Reseña de AutoGen: estado de archivo y fork AG2](/es/power-local-llm/autogen-review) — el otro framework multiagente de Microsoft de ejecución de código orientado a datos, ahora también archivado, con un sucesor declarado.',
           '[Reseña de Semantic Kernel: funciones, precios, alternativas](/es/power-local-llm/semantic-kernel-review) — el SDK de orquestación empresarial de Microsoft en desarrollo activo, para equipos que necesitan soporte continuo.',
           '[Reseña de CrewAI: funciones, precios, alternativas](/es/power-local-llm/crewai-review) — un framework multiagente basado en roles y activamente mantenido, para flujos de trabajo agente a agente más amplios.',
           '[Reseña de LangGraph: funciones, precios, alternativas](/es/power-local-llm/langgraph-review) — un framework de flujo de trabajo con estado, basado en grafos y activamente mantenido, para ejecuciones de agentes inspeccionables y reanudables.',
@@ -1085,7 +1085,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'Desenvolvedores e equipes de dados avaliando um framework de agente code-first para análise de dados, incluindo equipes que mantêm uma implantação existente do TaskWeaver',
     primaryTerm: 'TaskWeaver',
@@ -1115,7 +1115,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Com estado: preserva o histórico de chat e o histórico de execução de código, incluindo estruturas de dados em memória como DataFrames do pandas',
           'Instalação: `git clone` + `pip install -r requirements.txt` — sem pacote PyPI; requer Python 3.10 ou mais recente',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1159,7 +1159,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**A Microsoft Research publicou o artigo do TaskWeaver no [arXiv](http://export.arxiv.org/abs/2311.17541) e o código no GitHub no final de 2023, descrevendo-o como \"o primeiro framework de agente code-first para planejar e executar tarefas de análise de dados de forma integrada\".**",
           "O desenvolvimento continuou ao longo de 2024 e início de 2025: um modo padrão de execução de código baseado em contêineres foi lançado em março de 2024, uma imagem Docker tudo-em-um veio no mesmo mês, um sistema de memória compartilhada para passar informações entre papéis chegou em setembro de 2024, uma integração de observabilidade com [AgentOps](https://microsoft.github.io/TaskWeaver/docs/observability) em dezembro de 2024, um papel de raciocínio experimental chamado Recepta em janeiro de 2025, e entrada de visão para o papel Planner em março de 2025.",
           "Nenhum anúncio de novo recurso seguiu essa atualização de março de 2025 no changelog do próprio projeto. A atividade de commits diminuiu para apenas atualizações de dependências, e a Microsoft arquivou o repositório em 23 de março de 2026 — o banner de arquivamento do GitHub afirma que o repositório \"foi arquivado pelo proprietário em 23 de março de 2026\" e \"agora é somente leitura\", o que desativa novos commits, pull requests e envios de issues.",
-          "Isso coloca o TaskWeaver em uma posição diferente da maioria dos outros frameworks desta série. O [AutoGen](/pt/power-local-llm/autogen-review) está em modo de manutenção gerenciado pela Microsoft (apenas correções de bugs e segurança) com um sucessor declarado, o Microsoft Agent Framework. O TaskWeaver não tem sucessor declarado nem qualquer compromisso de manutenção — está congelado exatamente como estava no momento do arquivamento.",
+          "Isso coloca o TaskWeaver em uma posição diferente da maioria dos outros frameworks desta série. O [AutoGen](/pt/power-local-llm/autogen-review) também está arquivado (sem correções de bugs ou de segurança), mas tem um sucessor declarado, o Microsoft Agent Framework. O TaskWeaver não tem sucessor declarado nem qualquer compromisso de manutenção — está congelado exatamente como estava no momento do arquivamento.",
         ],
         itemHeadings: true,
         rows: [
@@ -1254,7 +1254,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'Evite o TaskWeaver se',
             list: [
-              'Você está começando um novo projeto em produção e precisa de manutenção ativa, patches de segurança ou atualizações de compatibilidade — o [AutoGen](/pt/power-local-llm/autogen-review) está pelo menos em modo de manutenção gerenciado pela Microsoft, e o [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) é a plataforma sucessora ativamente desenvolvida pela Microsoft',
+              'Você está começando um novo projeto em produção e precisa de manutenção ativa, patches de segurança ou atualizações de compatibilidade — o [AutoGen](/pt/power-local-llm/autogen-review) também está arquivado, enquanto o [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) é a plataforma sucessora ativamente desenvolvida pela Microsoft',
               'Você precisa de um framework de conversação multiagente de propósito geral em vez de um gerador de código específico para análise de dados — [AutoGen](/pt/power-local-llm/autogen-review) ou [CrewAI](/pt/power-local-llm/crewai-review) são construídos para padrões de conversação agente a agente mais amplos',
               'Você precisa de suporte empresarial ou um SLA — um repositório arquivado não tem nenhum canal de suporte, nem mesmo um gerenciado pela comunidade',
               'Você quer um fluxo de trabalho com estado, baseado em grafo, que possa inspecionar e retomar — o [LangGraph](/pt/power-local-llm/langgraph-review) é feito especificamente para esse padrão e é mantido ativamente',
@@ -1270,7 +1270,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'Uma equipe que está começando um novo projeto de agente do zero — um repositório arquivado com 53 issues não resolvidas e congeladas é uma base fraca para novo trabalho em produção',
           'Uma equipe que precisa de patches de segurança para dependências — as versões fixadas em `requirements.txt` estão congeladas desde o arquivamento e não receberão atualizações, então uma vulnerabilidade descoberta depois em uma dependência fixada não será corrigida na origem',
           'Uma equipe que precisa de suporte oficial — o GitHub Issues, antes o canal de suporte "preferido" segundo o README do projeto, não aceita mais novos envios em um repositório arquivado',
-          'Uma equipe avaliando especificamente frameworks de agentes da Microsoft para uma nova construção — comece em vez disso com o [AutoGen](/pt/power-local-llm/autogen-review) (modo manutenção, que pelo menos ainda recebe correções) ou o [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) ativamente desenvolvido',
+          'Uma equipe avaliando especificamente frameworks de agentes da Microsoft para uma nova construção — comece em vez disso com o [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) ativamente desenvolvido',
           'Use o TaskWeaver apenas quando precisar especificamente estudar ou manter uma implantação existente de seu padrão Planner/Code Generator code-first e com estado',
         ],
         note: "O arquivamento do TaskWeaver é uma mudança de status permanente, não uma pausa temporária — o mecanismo de arquivamento do GitHub desativa indefinidamente novos commits, pull requests e issues, a menos que o proprietário desarquive explicitamente o repositório, o que não havia acontecido até a data desta análise.",
@@ -1278,11 +1278,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'taskweaver-vs-alternatives',
         title: 'TaskWeaver vs. alternativas',
-        content: 'O TaskWeaver compete com outros frameworks de agentes de execução de código e do ecossistema Microsoft, a maioria dos quais — diferentemente do TaskWeaver — ainda é mantida ativamente ou pelo menos está em modo de manutenção oficial.',
+        content: 'O TaskWeaver compete com outros frameworks de agentes de execução de código e do ecossistema Microsoft, alguns dos quais — diferentemente do TaskWeaver — ainda são mantidos ativamente.',
         columns: ['Ferramenta', 'Interface', 'Licença', 'Status', 'Melhor para'],
         rows: [
           { 'Ferramenta': '[TaskWeaver](https://github.com/microsoft/TaskWeaver)', 'Interface': 'Código Python / CLI', 'Licença': 'MIT', 'Status': 'Arquivado (2026-03)', 'Melhor para': 'Estudar/manter implantações existentes' },
-          { 'Ferramenta': '[AutoGen](/pt/power-local-llm/autogen-review)', 'Interface': 'Código Python', 'Licença': 'MIT / CC BY 4.0', 'Status': 'Modo manutenção', 'Melhor para': 'Somente apps AutoGen existentes' },
+          { 'Ferramenta': '[AutoGen](/pt/power-local-llm/autogen-review)', 'Interface': 'Código Python', 'Licença': 'MIT / CC BY 4.0', 'Status': 'Arquivado', 'Melhor para': 'Somente apps AutoGen existentes' },
           { 'Ferramenta': '[Semantic Kernel](/pt/power-local-llm/semantic-kernel-review)', 'Interface': 'SDK .NET/Python/Java', 'Licença': 'MIT', 'Status': 'Ativo (convergindo para o MAF)', 'Melhor para': 'SDK de orquestração empresarial' },
           { 'Ferramenta': '[CrewAI](/pt/power-local-llm/crewai-review)', 'Interface': 'Código Python', 'Licença': 'MIT', 'Status': 'Ativo, com investimento de VC', 'Melhor para': 'Equipes multiagente baseadas em papéis' },
           { 'Ferramenta': '[LangGraph](/pt/power-local-llm/langgraph-review)', 'Interface': 'Código Python', 'Licença': 'MIT', 'Status': 'Ativo', 'Melhor para': 'Fluxos de trabalho com estado baseados em grafo' },
@@ -1303,7 +1303,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'Erro 3: confundir o TaskWeaver com o AutoGen ou o Microsoft Agent Framework',
-            content: 'Os três são projetos de agentes associados à Microsoft, mas estão em três pontos diferentes do espectro de manutenção: o TaskWeaver está arquivado (congelado), o [AutoGen](/pt/power-local-llm/autogen-review) está em modo manutenção (apenas correções de bugs e segurança), e o [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) é a plataforma sucessora ativamente desenvolvida pela Microsoft. Vale a pena verificar qual dos três você está realmente avaliando.',
+            content: 'Os três são projetos de agentes associados à Microsoft, mas estão em três pontos diferentes do espectro de manutenção: o TaskWeaver está arquivado (congelado), o [AutoGen](/pt/power-local-llm/autogen-review) está arquivado com um sucessor declarado, e o [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) é a plataforma sucessora ativamente desenvolvida pela Microsoft. Vale a pena verificar qual dos três você está realmente avaliando.',
           },
         ],
       },
@@ -1338,7 +1338,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'Leitura relacionada',
         items: [
-          '[Análise do AutoGen: status em modo manutenção e fork AG2](/pt/power-local-llm/autogen-review) — o outro framework multiagente da Microsoft de execução de código voltado a dados, em modo manutenção em vez de arquivado.',
+          '[Análise do AutoGen: status de arquivamento e fork AG2](/pt/power-local-llm/autogen-review) — o outro framework multiagente da Microsoft de execução de código voltado a dados, agora também arquivado, com um sucessor declarado.',
           '[Análise do Semantic Kernel: recursos, preços, alternativas](/pt/power-local-llm/semantic-kernel-review) — o SDK de orquestração empresarial da Microsoft em desenvolvimento ativo, para equipes que precisam de suporte contínuo.',
           '[Análise do CrewAI: recursos, preços, alternativas](/pt/power-local-llm/crewai-review) — um framework multiagente baseado em papéis e mantido ativamente, para fluxos de trabalho agente a agente mais amplos.',
           '[Análise do LangGraph: recursos, preços, alternativas](/pt/power-local-llm/langgraph-review) — um framework de fluxo de trabalho com estado, baseado em grafo e mantido ativamente, para execuções de agentes inspecionáveis e retomáveis.',
@@ -1354,7 +1354,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'コードファーストのデータ分析エージェントフレームワークを検討する開発者およびデータチーム。既存のTaskWeaver導入を維持するチームを含む',
     primaryTerm: 'TaskWeaver',
@@ -1384,7 +1384,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'ステートフル：チャット履歴とコード実行履歴（pandasのDataFramesなどのメモリ内データ構造を含む）を保持',
           'インストール：`git clone` + `pip install -r requirements.txt`——PyPIパッケージなし、Python 3.10以上が必要',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1428,7 +1428,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Microsoft Researchは2023年末に[arXiv](http://export.arxiv.org/abs/2311.17541)でTaskWeaverの論文を発表し、同時期にGitHubでコードを公開して、これを「データ分析タスクをシームレスに計画・実行する初めてのコードファーストエージェントフレームワーク」と説明した。**",
           "開発は2024年から2025年初頭にかけて続いた。2024年3月にはコンテナベースのコード実行モードがデフォルトになり、同月にオールインワンのDockerイメージが登場、2024年9月にはロール間で情報をやり取りする共有メモリシステム、2024年12月には[AgentOps](https://microsoft.github.io/TaskWeaver/docs/observability)によるオブザーバビリティ統合、2025年1月にはRecceptaと呼ばれる実験的な推論ロール、2025年3月にはPlannerロール向けの視覚入力が追加された。",
           "プロジェクト自身の変更履歴では、2025年3月のこのアップデート以降、新機能の発表はない。コミット活動は依存関係の更新のみへと落ち着き、Microsoftは2026年3月23日にリポジトリをアーカイブした——GitHubのアーカイブバナーには「このリポジトリは所有者によって2026年3月23日にアーカイブされました」「現在は読み取り専用です」と表示され、新しいコミット、プルリクエスト、Issueの投稿が無効化される。",
-          "これにより、TaskWeaverはこのシリーズのほとんどの他フレームワークとは異なる立場に置かれている。[AutoGen](/ja/power-local-llm/autogen-review)はMicrosoftが管理するメンテナンスモード（バグ修正とセキュリティ修正のみ）にあり、Microsoft Agent Frameworkという後継が明言されている。TaskWeaverには明言された後継もメンテナンスの約束も一切なく、アーカイブ時点の状態のまま凍結されている。",
+          "これにより、TaskWeaverはこのシリーズのほとんどの他フレームワークとは異なる立場に置かれている。[AutoGen](/ja/power-local-llm/autogen-review)も同じくアーカイブ済み（バグ修正・セキュリティ修正なし）だが、Microsoft Agent Frameworkという後継が明言されている。TaskWeaverには明言された後継もメンテナンスの約束も一切なく、アーカイブ時点の状態のまま凍結されている。",
         ],
         itemHeadings: true,
         rows: [
@@ -1523,7 +1523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: '次の場合はTaskWeaverを避ける',
             list: [
-              '新しい本番プロジェクトを始めようとしており、アクティブなメンテナンス、セキュリティパッチ、互換性アップデートが必要な場合——[AutoGen](/ja/power-local-llm/autogen-review)は少なくともMicrosoftが管理するメンテナンスモードにあり、[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)はMicrosoftが活発に開発している後継プラットフォームである',
+              '新しい本番プロジェクトを始めようとしており、アクティブなメンテナンス、セキュリティパッチ、互換性アップデートが必要な場合——[AutoGen](/ja/power-local-llm/autogen-review)もアーカイブ済みで、[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)はMicrosoftが活発に開発している後継プラットフォームである',
               'データ分析専用のコードジェネレーターではなく、汎用のマルチエージェント対話フレームワークが必要な場合——[AutoGen](/ja/power-local-llm/autogen-review)や[CrewAI](/ja/power-local-llm/crewai-review)は、より広いエージェント間対話パターン向けに構築されている',
               'エンタープライズサポートやSLAが必要な場合——アーカイブされたリポジトリには、コミュニティ管理のものも含めサポートチャネルが一切存在しない',
               '検査・再開可能なステートフルなグラフベースのワークフローが欲しい場合——[LangGraph](/ja/power-local-llm/langgraph-review)はまさにそのパターン向けに構築され、活発にメンテナンスされている',
@@ -1539,7 +1539,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '新しいエージェントプロジェクトをゼロから始めるチーム——53件の未解決かつ凍結されたIssueを抱えるアーカイブ済みリポジトリは、新しい本番作業の基盤として弱い',
           '依存関係のセキュリティパッチが必要なチーム——`requirements.txt`で固定されたバージョンはアーカイブ時点で凍結されており更新されないため、固定された依存関係で後から発見された脆弱性は上流で修正されない',
           '公式サポートが必要なチーム——プロジェクトのREADMEによればかつて「推奨」のサポートチャネルであったGitHub Issuesは、アーカイブされたリポジトリでは新規投稿を受け付けなくなっている',
-          '新規構築のためにMicrosoftのエージェントフレームワークを特に評価しているチーム——代わりに[AutoGen](/ja/power-local-llm/autogen-review)（メンテナンスモードで少なくとも修正はまだ受けている）や、活発に開発されている[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)から始める',
+          '新規構築のためにMicrosoftのエージェントフレームワークを特に評価しているチーム——代わりに活発に開発されている[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)から始める',
           'TaskWeaverを使うのは、そのコードファーストでステートフルなPlanner/Code Generatorパターンの既存導入を特に研究またはメンテナンスする必要がある場合に限るべきである',
         ],
         note: "TaskWeaverのアーカイブは一時的な停止ではなく、恒久的なステータス変更である——GitHubのアーカイブ機構は、所有者が明示的にアーカイブを解除しない限り、新しいコミット、プルリクエスト、Issueを無期限に無効化する。本レビュー時点でそうした解除は行われていない。",
@@ -1547,11 +1547,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'taskweaver-vs-alternatives',
         title: 'TaskWeaver vs. 代替ツール',
-        content: 'TaskWeaverは、コード実行型でMicrosoftエコシステムの他のエージェントフレームワークと競合しているが、そのほとんどはTaskWeaverと異なり、依然として活発にメンテナンスされているか、少なくとも公式のメンテナンスモードにある。',
+        content: 'TaskWeaverは、コード実行型でMicrosoftエコシステムの他のエージェントフレームワークと競合しているが、その一部はTaskWeaverと異なり、依然として活発にメンテナンスされている。',
         columns: ['ツール', 'インターフェース', 'ライセンス', 'ステータス', '最適な用途'],
         rows: [
           { 'ツール': '[TaskWeaver](https://github.com/microsoft/TaskWeaver)', 'インターフェース': 'Pythonコード / CLI', 'ライセンス': 'MIT', 'ステータス': 'アーカイブ済み（2026-03）', '最適な用途': '既存導入の研究・維持' },
-          { 'ツール': '[AutoGen](/ja/power-local-llm/autogen-review)', 'インターフェース': 'Pythonコード', 'ライセンス': 'MIT / CC BY 4.0', 'ステータス': 'メンテナンスモード', '最適な用途': '既存のAutoGenアプリのみ' },
+          { 'ツール': '[AutoGen](/ja/power-local-llm/autogen-review)', 'インターフェース': 'Pythonコード', 'ライセンス': 'MIT / CC BY 4.0', 'ステータス': 'アーカイブ済み', '最適な用途': '既存のAutoGenアプリのみ' },
           { 'ツール': '[Semantic Kernel](/ja/power-local-llm/semantic-kernel-review)', 'インターフェース': '.NET/Python/Java SDK', 'ライセンス': 'MIT', 'ステータス': '活発（MAFへ統合中）', '最適な用途': 'エンタープライズ統合SDK' },
           { 'ツール': '[CrewAI](/ja/power-local-llm/crewai-review)', 'インターフェース': 'Pythonコード', 'ライセンス': 'MIT', 'ステータス': '活発、VC出資', '最適な用途': '役割ベースのマルチエージェントチーム' },
           { 'ツール': '[LangGraph](/ja/power-local-llm/langgraph-review)', 'インターフェース': 'Pythonコード', 'ライセンス': 'MIT', 'ステータス': '活発', '最適な用途': 'ステートフルなグラフベースのワークフロー' },
@@ -1572,7 +1572,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '間違い3：TaskWeaverをAutoGenやMicrosoft Agent Frameworkと混同する',
-            content: 'この3つはいずれもMicrosoftに関連するエージェントプロジェクトだが、メンテナンスのスペクトル上ではそれぞれ異なる位置にある。TaskWeaverはアーカイブ済み（凍結）、[AutoGen](/ja/power-local-llm/autogen-review)はメンテナンスモード（バグ修正とセキュリティ修正のみ）、[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)はMicrosoftが活発に開発している後継プラットフォームである。自分が実際にどれを評価しているのか確認すべきである。',
+            content: 'この3つはいずれもMicrosoftに関連するエージェントプロジェクトだが、メンテナンスのスペクトル上ではそれぞれ異なる位置にある。TaskWeaverはアーカイブ済み（凍結）、[AutoGen](/ja/power-local-llm/autogen-review)は後継が明言されたうえでアーカイブ済み、[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)はMicrosoftが活発に開発している後継プラットフォームである。自分が実際にどれを評価しているのか確認すべきである。',
           },
         ],
       },
@@ -1607,7 +1607,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '関連記事',
         items: [
-          '[AutoGenレビュー：メンテナンスモードの状態とAG2フォーク](/ja/power-local-llm/autogen-review) — アーカイブではなくメンテナンスモードにある、Microsoftのもう一つのデータ重視・コード実行型マルチエージェントフレームワーク。',
+          '[AutoGenレビュー：アーカイブ状況とAG2フォーク](/ja/power-local-llm/autogen-review) — 現在は同じくアーカイブ済みで後継が明言されている、Microsoftのもう一つのデータ重視・コード実行型マルチエージェントフレームワーク。',
           '[Semantic Kernelレビュー：機能・料金・代替ツール](/ja/power-local-llm/semantic-kernel-review) — 継続的なサポートが必要なチーム向けに、Microsoftが活発に開発しているエンタープライズ統合SDK。',
           '[CrewAIレビュー：機能・料金・代替ツール](/ja/power-local-llm/crewai-review) — より広いエージェント間ワークフローが必要なチーム向けの、役割ベースで活発にメンテナンスされるマルチエージェントフレームワーク。',
           '[LangGraphレビュー：機能・料金・代替ツール](/ja/power-local-llm/langgraph-review) — 検査・再開可能なエージェント実行のための、活発にメンテナンスされるステートフルなグラフベースのワークフローフレームワーク。',
@@ -1623,7 +1623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: '正在评估代码优先数据分析智能体框架的开发者和数据团队，包括维护现有TaskWeaver部署的团队',
     primaryTerm: 'TaskWeaver',
@@ -1653,7 +1653,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '有状态：保留聊天历史和代码执行历史，包括pandas DataFrame等内存中数据结构',
           '安装：`git clone` + `pip install -r requirements.txt`——没有PyPI软件包；需要Python 3.10或更高版本',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1697,7 +1697,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**微软研究院于2023年末在[arXiv](http://export.arxiv.org/abs/2311.17541)发布了TaskWeaver论文，并在GitHub上发布了代码，将其描述为“首个能够无缝规划和执行数据分析任务的代码优先智能体框架”。**",
           "该项目在2024年及2025年初持续开发：2024年3月推出了默认的基于容器的代码执行模式，同月还发布了一体化Docker镜像；2024年9月增加了用于在各角色间传递信息的共享内存系统；2024年12月接入了[AgentOps](https://microsoft.github.io/TaskWeaver/docs/observability)可观测性集成；2025年1月推出了名为Recepta的实验性推理角色；2025年3月为Planner角色添加了视觉输入能力。",
           "在项目自身的更新日志中，2025年3月的这次更新之后再无新功能公告。提交活动逐渐减少到仅有依赖项更新，微软最终于2026年3月23日将该仓库归档——GitHub的归档提示写明该仓库“已由所有者于2026年3月23日归档”，并“现为只读状态”，这将禁用新的提交、拉取请求和issue提交。",
-          "这使TaskWeaver与本系列中的大多数其他框架处境不同。[AutoGen](/zh/power-local-llm/autogen-review)处于微软托管的维护模式（仅提供缺陷和安全修复），并有一个明确的继任者——Microsoft Agent Framework。而TaskWeaver既没有明确的继任者，也没有任何维护承诺——它就被冻结在归档时的状态。",
+          "这使TaskWeaver与本系列中的大多数其他框架处境不同。[AutoGen](/zh/power-local-llm/autogen-review)同样已归档（不再提供缺陷或安全修复），但有一个明确的继任者——Microsoft Agent Framework。而TaskWeaver既没有明确的继任者，也没有任何维护承诺——它就被冻结在归档时的状态。",
         ],
         itemHeadings: true,
         rows: [
@@ -1792,7 +1792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: '应避免使用TaskWeaver的情况',
             list: [
-              '你正在启动一个新的生产项目，需要积极的维护、安全补丁或兼容性更新——[AutoGen](/zh/power-local-llm/autogen-review)至少处于微软托管的维护模式，而[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)是微软正在积极开发的继任平台',
+              '你正在启动一个新的生产项目，需要积极的维护、安全补丁或兼容性更新——[AutoGen](/zh/power-local-llm/autogen-review)同样已归档，而[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)是微软正在积极开发的继任平台',
               '你需要一个通用的多智能体对话框架，而不是专门针对数据分析的代码生成器——[AutoGen](/zh/power-local-llm/autogen-review)或[CrewAI](/zh/power-local-llm/crewai-review)是为更广泛的智能体间对话模式构建的',
               '你需要企业级支持或SLA——已归档的仓库根本没有任何支持渠道，连社区维护的渠道也没有',
               '你想要一个可检查、可恢复的有状态、基于图的工作流——[LangGraph](/zh/power-local-llm/langgraph-review)正是为这种模式专门构建，并且正在积极维护',
@@ -1808,7 +1808,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '从零开始启动新智能体项目的团队——一个带有53个未解决且被冻结的issue的已归档仓库，是新生产工作的薄弱基础',
           '需要依赖项安全补丁的团队——`requirements.txt`中固定的版本自归档以来一直被冻结，不会再获得更新，因此固定依赖项中后续发现的漏洞不会在上游得到修复',
           '需要官方支持的团队——根据项目README，曾经是“首选”支持渠道的GitHub Issues，在已归档的仓库上不再接受新的提交',
-          '专门为新项目评估微软智能体框架的团队——应改为从[AutoGen](/zh/power-local-llm/autogen-review)（维护模式，至少仍在接收修复）或正在积极开发的[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)入手',
+          '专门为新项目评估微软智能体框架的团队——应改为从正在积极开发的[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)入手',
           '只有在你确实需要研究或维护其代码优先、有状态的Planner/Code Generator模式的现有部署时，才应使用TaskWeaver',
         ],
         note: "TaskWeaver的归档是一种永久性的状态变化，而非临时暂停——除非所有者明确取消归档该仓库，否则GitHub的归档机制会无限期禁用新的提交、拉取请求和issue；截至本次评测，尚未发生取消归档的情况。",
@@ -1816,11 +1816,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'taskweaver-vs-alternatives',
         title: 'TaskWeaver与替代方案对比',
-        content: 'TaskWeaver与微软生态系统中其他代码执行型智能体框架相互竞争，其中大多数——与TaskWeaver不同——仍在积极维护，或至少处于官方维护模式。',
+        content: 'TaskWeaver与微软生态系统中其他代码执行型智能体框架相互竞争，其中一些——与TaskWeaver不同——仍在积极维护。',
         columns: ['工具', '接口', '许可证', '状态', '最适合场景'],
         rows: [
           { '工具': '[TaskWeaver](https://github.com/microsoft/TaskWeaver)', '接口': 'Python代码 / CLI', '许可证': 'MIT', '状态': '已归档（2026-03）', '最适合场景': '研究/维护现有部署' },
-          { '工具': '[AutoGen](/zh/power-local-llm/autogen-review)', '接口': 'Python代码', '许可证': 'MIT / CC BY 4.0', '状态': '维护模式', '最适合场景': '仅限现有AutoGen应用' },
+          { '工具': '[AutoGen](/zh/power-local-llm/autogen-review)', '接口': 'Python代码', '许可证': 'MIT / CC BY 4.0', '状态': '已归档', '最适合场景': '仅限现有AutoGen应用' },
           { '工具': '[Semantic Kernel](/zh/power-local-llm/semantic-kernel-review)', '接口': '.NET/Python/Java SDK', '许可证': 'MIT', '状态': '活跃（正向MAF融合）', '最适合场景': '企业编排SDK' },
           { '工具': '[CrewAI](/zh/power-local-llm/crewai-review)', '接口': 'Python代码', '许可证': 'MIT', '状态': '活跃，有风投支持', '最适合场景': '基于角色的多智能体团队' },
           { '工具': '[LangGraph](/zh/power-local-llm/langgraph-review)', '接口': 'Python代码', '许可证': 'MIT', '状态': '活跃', '最适合场景': '有状态的基于图的工作流' },
@@ -1841,7 +1841,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '误区3：将TaskWeaver与AutoGen或Microsoft Agent Framework混淆',
-            content: '这三者都是与微软相关的智能体项目，但处于维护谱系上的三个不同位置：TaskWeaver已归档（冻结），[AutoGen](/zh/power-local-llm/autogen-review)处于维护模式（仅缺陷和安全修复），而[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)是微软正在积极开发的继任平台。应确认自己实际评估的是其中哪一个。',
+            content: '这三者都是与微软相关的智能体项目，但处于维护谱系上的三个不同位置：TaskWeaver已归档（冻结），[AutoGen](/zh/power-local-llm/autogen-review)已归档但有明确的继任者，而[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)是微软正在积极开发的继任平台。应确认自己实际评估的是其中哪一个。',
           },
         ],
       },
@@ -1876,7 +1876,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '延伸阅读',
         items: [
-          '[AutoGen评测：维护模式状态与AG2分支](/zh/power-local-llm/autogen-review) — 微软另一个以数据为先、代码执行型的多智能体框架，处于维护模式而非已归档。',
+          '[AutoGen评测：归档状态与AG2分支](/zh/power-local-llm/autogen-review) — 微软另一个以数据为先、代码执行型的多智能体框架，现在同样已归档，且有明确的继任者。',
           '[Semantic Kernel评测：功能、定价、替代方案](/zh/power-local-llm/semantic-kernel-review) — 微软正在积极开发的企业编排SDK，适合需要持续支持的团队。',
           '[CrewAI评测：功能、定价、替代方案](/zh/power-local-llm/crewai-review) — 一个基于角色、积极维护的多智能体框架，适合更广泛的智能体间工作流。',
           '[LangGraph评测：功能、定价、替代方案](/zh/power-local-llm/langgraph-review) — 一个积极维护的有状态、基于图的工作流框架，适合可检查、可恢复的智能体运行。',
@@ -1892,7 +1892,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: 'المطورون وفرق البيانات الذين يقيّمون إطار عمل وكيل يعتمد أولاً على الكود لتحليل البيانات، بما في ذلك الفرق التي تحافظ على نشر قائم لـ TaskWeaver',
     primaryTerm: 'TaskWeaver',
@@ -1922,7 +1922,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'يحتفظ بحالة: يحفظ سجل المحادثة وسجل تنفيذ الكود، بما في ذلك بنى بيانات موجودة في الذاكرة مثل DataFrames من pandas',
           'التثبيت: `git clone` + `pip install -r requirements.txt` — لا توجد حزمة PyPI؛ يتطلب Python 3.10 أو أحدث',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -1966,7 +1966,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**نشرت Microsoft Research ورقة TaskWeaver على [arXiv](http://export.arxiv.org/abs/2311.17541) وأصدرت الكود على GitHub في أواخر عام 2023، ووصفته بأنه \"أول إطار عمل وكيل يعتمد أولاً على الكود للتخطيط لمهام تحليل البيانات وتنفيذها بسلاسة\".**",
           "استمر التطوير خلال عام 2024 وحتى أوائل 2025: صدر وضع تنفيذ كود افتراضي قائم على الحاويات في مارس 2024، تلته صورة Docker شاملة في الشهر نفسه، ووصل نظام ذاكرة مشتركة لتمرير المعلومات بين الأدوار في سبتمبر 2024، ثم تكامل مراقبة مع [AgentOps](https://microsoft.github.io/TaskWeaver/docs/observability) في ديسمبر 2024، ودور استدلال تجريبي يُسمى Recepta في يناير 2025، ومدخل رؤية لدور Planner في مارس 2025.",
           "لم تتبع تلك التحديثات في مارس 2025 أي إعلانات ميزات جديدة في سجل تغييرات المشروع نفسه. تباطأ نشاط الالتزامات (commits) ليقتصر على تحديثات التبعيات فقط، وأرشفت Microsoft المستودع في 23 مارس 2026 — يذكر شريط الأرشفة على GitHub أن المستودع \"أرشفه المالك في 23 مارس 2026\" وأنه \"أصبح الآن للقراءة فقط\"، ما يعطّل الالتزامات الجديدة وطلبات السحب (pull requests) وتقديم المشكلات.",
-          "هذا يضع TaskWeaver في موقع مختلف عن معظم أطر العمل الأخرى في هذه السلسلة. [AutoGen](/ar/power-local-llm/autogen-review) في وضع صيانة تديره Microsoft (إصلاحات أخطاء وأمان فقط) مع خليفة معلن، هو Microsoft Agent Framework. أما TaskWeaver فلا يملك خليفة معلنًا ولا أي التزام بالصيانة على الإطلاق — إنه مجمّد تمامًا في الحالة التي كان عليها وقت الأرشفة.",
+          "هذا يضع TaskWeaver في موقع مختلف عن معظم أطر العمل الأخرى في هذه السلسلة. [AutoGen](/ar/power-local-llm/autogen-review) مؤرشف أيضًا (بلا إصلاحات أخطاء أو أمان)، لكن له خليفة معلن، هو Microsoft Agent Framework. أما TaskWeaver فلا يملك خليفة معلنًا ولا أي التزام بالصيانة على الإطلاق — إنه مجمّد تمامًا في الحالة التي كان عليها وقت الأرشفة.",
         ],
         itemHeadings: true,
         rows: [
@@ -2061,7 +2061,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: 'تجنّب TaskWeaver إذا',
             list: [
-              'كنت تبدأ مشروعًا إنتاجيًا جديدًا وتحتاج إلى صيانة نشطة أو تصحيحات أمنية أو تحديثات توافق — [AutoGen](/ar/power-local-llm/autogen-review) على الأقل في وضع صيانة تديره Microsoft، و[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) هو المنصة الخليفة التي تطورها Microsoft بنشاط',
+              'كنت تبدأ مشروعًا إنتاجيًا جديدًا وتحتاج إلى صيانة نشطة أو تصحيحات أمنية أو تحديثات توافق — [AutoGen](/ar/power-local-llm/autogen-review) مؤرشف أيضًا، بينما [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) هو المنصة الخليفة التي تطورها Microsoft بنشاط',
               'احتجت إلى إطار عمل محادثة متعدد الوكلاء عام الغرض بدلاً من مولّد كود مخصص لتحليل البيانات — [AutoGen](/ar/power-local-llm/autogen-review) أو [CrewAI](/ar/power-local-llm/crewai-review) مبنيان لأنماط محادثة أوسع بين الوكلاء',
               'احتجت إلى دعم مؤسسي أو اتفاقية مستوى خدمة (SLA) — لا يملك المستودع المؤرشف أي قناة دعم على الإطلاق، ولا حتى قناة تديرها المجتمع',
               'أردت سير عمل يحتفظ بحالته ومبني على رسم بياني يمكنك فحصه واستئنافه — [LangGraph](/ar/power-local-llm/langgraph-review) مصمم خصيصًا لهذا النمط ويُصان بنشاط',
@@ -2077,7 +2077,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           'فريق يبدأ مشروع وكيل جديدًا من الصفر — مستودع مؤرشف يحتوي على 53 مشكلة غير محلولة ومجمّدة يُعد أساسًا ضعيفًا لعمل إنتاجي جديد',
           'فريق يحتاج إلى تصحيحات أمنية للتبعيات — الإصدارات المثبَّتة في `requirements.txt` مجمّدة منذ الأرشفة ولن تتلقى تحديثات، لذا فإن أي ثغرة تُكتشف لاحقًا في تبعية مثبَّتة لن تُصلح من المصدر',
           'فريق يحتاج إلى دعم رسمي — لم تعد GitHub Issues، التي كانت وفق ملف README الخاص بالمشروع قناة الدعم "المفضّلة"، تقبل تقديمات جديدة في مستودع مؤرشف',
-          'فريق يقيّم تحديدًا أطر عمل وكلاء Microsoft لبناء جديد — ابدأ بدلاً من ذلك بـ [AutoGen](/ar/power-local-llm/autogen-review) (وضع صيانة، لا يزال يتلقى إصلاحات على الأقل) أو [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) الذي يُطوَّر بنشاط',
+          'فريق يقيّم تحديدًا أطر عمل وكلاء Microsoft لبناء جديد — ابدأ بدلاً من ذلك بـ [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) الذي يُطوَّر بنشاط',
           'استخدم TaskWeaver فقط عندما تحتاج تحديدًا إلى دراسة أو صيانة نشر قائم من نمطه الذي يعتمد أولاً على الكود ويحتفظ بحالته لـ Planner/Code Generator',
         ],
         note: "أرشفة TaskWeaver هي تغيير حالة دائم، وليست توقفًا مؤقتًا — تُعطّل آلية الأرشفة في GitHub الالتزامات وطلبات السحب والمشكلات الجديدة إلى أجل غير مسمى ما لم يلغِ المالك الأرشفة صراحةً، وهو ما لم يحدث اعتبارًا من هذه المراجعة.",
@@ -2085,11 +2085,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'taskweaver-vs-alternatives',
         title: 'TaskWeaver مقابل البدائل',
-        content: 'يتنافس TaskWeaver مع أطر عمل وكلاء أخرى قائمة على تنفيذ الكود وضمن نظام Microsoft البيئي، ومعظمها — بخلاف TaskWeaver — لا يزال يُصان بنشاط أو على الأقل في وضع صيانة رسمي.',
+        content: 'يتنافس TaskWeaver مع أطر عمل وكلاء أخرى قائمة على تنفيذ الكود وضمن نظام Microsoft البيئي، وبعضها — بخلاف TaskWeaver — لا يزال يُصان بنشاط.',
         columns: ['الأداة', 'الواجهة', 'الترخيص', 'الحالة', 'الأنسب لـ'],
         rows: [
           { 'الأداة': '[TaskWeaver](https://github.com/microsoft/TaskWeaver)', 'الواجهة': 'كود Python / سطر أوامر', 'الترخيص': 'MIT', 'الحالة': 'مؤرشف (2026-03)', 'الأنسب لـ': 'دراسة/صيانة عمليات نشر قائمة' },
-          { 'الأداة': '[AutoGen](/ar/power-local-llm/autogen-review)', 'الواجهة': 'كود Python', 'الترخيص': 'MIT / CC BY 4.0', 'الحالة': 'وضع صيانة', 'الأنسب لـ': 'تطبيقات AutoGen القائمة فقط' },
+          { 'الأداة': '[AutoGen](/ar/power-local-llm/autogen-review)', 'الواجهة': 'كود Python', 'الترخيص': 'MIT / CC BY 4.0', 'الحالة': 'مؤرشف', 'الأنسب لـ': 'تطبيقات AutoGen القائمة فقط' },
           { 'الأداة': '[Semantic Kernel](/ar/power-local-llm/semantic-kernel-review)', 'الواجهة': 'SDK لـ .NET/Python/Java', 'الترخيص': 'MIT', 'الحالة': 'نشط (يتقارب مع MAF)', 'الأنسب لـ': 'SDK تنسيق للمؤسسات' },
           { 'الأداة': '[CrewAI](/ar/power-local-llm/crewai-review)', 'الواجهة': 'كود Python', 'الترخيص': 'MIT', 'الحالة': 'نشط، مدعوم برأس مال مخاطر', 'الأنسب لـ': 'فرق وكلاء متعددة قائمة على الأدوار' },
           { 'الأداة': '[LangGraph](/ar/power-local-llm/langgraph-review)', 'الواجهة': 'كود Python', 'الترخيص': 'MIT', 'الحالة': 'نشط', 'الأنسب لـ': 'سير عمل يحتفظ بحالته ومبني على رسم بياني' },
@@ -2110,7 +2110,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: 'الخطأ 3: الخلط بين TaskWeaver وAutoGen أو Microsoft Agent Framework',
-            content: 'الثلاثة جميعها مشاريع وكلاء مرتبطة بـ Microsoft، لكنها تقع عند نقاط مختلفة على طيف الصيانة: TaskWeaver مؤرشف (مجمّد)، و[AutoGen](/ar/power-local-llm/autogen-review) في وضع صيانة (إصلاحات أخطاء وأمان فقط)، و[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) هو المنصة الخليفة التي تطورها Microsoft بنشاط. تحقق من أي منها تقيّمه فعليًا.',
+            content: 'الثلاثة جميعها مشاريع وكلاء مرتبطة بـ Microsoft، لكنها تقع عند نقاط مختلفة على طيف الصيانة: TaskWeaver مؤرشف (مجمّد)، و[AutoGen](/ar/power-local-llm/autogen-review) مؤرشف وله خليفة معلن، و[Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/) هو المنصة الخليفة التي تطورها Microsoft بنشاط. تحقق من أي منها تقيّمه فعليًا.',
           },
         ],
       },
@@ -2145,7 +2145,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: 'قراءات ذات صلة',
         items: [
-          '[مراجعة AutoGen: حالة وضع الصيانة وتفرع AG2](/ar/power-local-llm/autogen-review) — إطار عمل Microsoft الآخر متعدد الوكلاء القائم على تنفيذ الكود والموجّه نحو البيانات، في وضع صيانة بدلاً من الأرشفة.',
+          '[مراجعة AutoGen: حالة الأرشفة وتفرع AG2](/ar/power-local-llm/autogen-review) — إطار عمل Microsoft الآخر متعدد الوكلاء القائم على تنفيذ الكود والموجّه نحو البيانات، وهو الآن مؤرشف أيضًا، مع خليفة معلن.',
           '[مراجعة Semantic Kernel: الميزات والتسعير والبدائل](/ar/power-local-llm/semantic-kernel-review) — SDK تنسيق للمؤسسات من Microsoft يُطوَّر بنشاط، للفرق التي تحتاج إلى دعم مستمر.',
           '[مراجعة CrewAI: الميزات والتسعير والبدائل](/ar/power-local-llm/crewai-review) — إطار عمل متعدد الوكلاء قائم على الأدوار ويُصان بنشاط، لسير عمل أوسع بين الوكلاء.',
           '[مراجعة LangGraph: الميزات والتسعير والبدائل](/ar/power-local-llm/langgraph-review) — إطار عمل سير عمل يحتفظ بحالته ومبني على رسم بياني ويُصان بنشاط، لتشغيل وكلاء قابل للفحص والاستئناف.',
@@ -2161,7 +2161,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     freshness_tier: 'semi_annual',
     next_refresh_due: '2027-03-11',
     publishDate: '2026-09-11',
-    dateModified: '2026-09-11',
+    dateModified: '2026-12-13',
     educationalLevel: 'Intermediate',
     audience: '코드 우선 데이터 분석 에이전트 프레임워크를 검토하는 개발자와 데이터 팀, 기존 TaskWeaver 배포를 유지 중인 팀 포함',
     primaryTerm: 'TaskWeaver',
@@ -2191,7 +2191,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '상태 유지: 대화 기록과 코드 실행 기록을 보존하며, pandas DataFrame 같은 메모리 내 데이터 구조를 포함',
           '설치: `git clone` + `pip install -r requirements.txt` — PyPI 패키지 없음, Python 3.10 이상 필요',
         ],
-        updatedDate: '2026-09',
+        updatedDate: '2026-12',
       },
     },
     toc: [
@@ -2235,7 +2235,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           "**Microsoft Research는 2023년 말 [arXiv](http://export.arxiv.org/abs/2311.17541)에 TaskWeaver 논문을 게재하고 GitHub에 코드를 공개하며, 이를 \"데이터 분석 작업을 매끄럽게 계획하고 실행하는 최초의 코드 우선 에이전트 프레임워크\"라고 설명했다.**",
           "개발은 2024년과 2025년 초까지 계속되었다: 2024년 3월 컨테이너 기반 코드 실행 모드가 기본값으로 출시되었고, 같은 달 올인원 Docker 이미지가 뒤따랐으며, 2024년 9월에는 역할 간 정보를 전달하는 공유 메모리 시스템이 도입되었고, 2024년 12월에는 [AgentOps](https://microsoft.github.io/TaskWeaver/docs/observability) 관찰 가능성 통합이 추가되었으며, 2025년 1월에는 Recepta라는 실험적 추론 역할이 출시되었고, 2025년 3월에는 Planner 역할에 대한 비전 입력이 도입되었다.",
           "프로젝트 자체 변경 로그에서 2025년 3월의 이 업데이트 이후로는 더 이상의 기능 발표가 없었다. 커밋 활동은 의존성 업데이트만으로 줄어들었고, Microsoft는 2026년 3월 23일 이 저장소를 보관 처리했다 — GitHub의 보관 배너에는 저장소가 \"소유자에 의해 2026년 3월 23일 보관되었으며\" \"현재 읽기 전용\"이라고 명시되어 있으며, 이는 새 커밋, 풀 리퀘스트, 이슈 제출을 비활성화한다.",
-          "이는 TaskWeaver를 이 시리즈의 다른 대부분 프레임워크와 다른 위치에 놓는다. [AutoGen](/ko/power-local-llm/autogen-review)은 Microsoft가 관리하는 유지보수 모드(버그 및 보안 수정만)에 있으며 Microsoft Agent Framework라는 명시된 후속작이 있다. 반면 TaskWeaver는 명시된 후속작도, 어떠한 유지보수 약속도 없다 — 보관 시점의 상태 그대로 동결되어 있다.",
+          "이는 TaskWeaver를 이 시리즈의 다른 대부분 프레임워크와 다른 위치에 놓는다. [AutoGen](/ko/power-local-llm/autogen-review)도 마찬가지로 보관되었지만(버그·보안 수정 없음), Microsoft Agent Framework라는 명시된 후속작이 있다. 반면 TaskWeaver는 명시된 후속작도, 어떠한 유지보수 약속도 없다 — 보관 시점의 상태 그대로 동결되어 있다.",
         ],
         itemHeadings: true,
         rows: [
@@ -2330,7 +2330,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           {
             title: '다음의 경우 TaskWeaver를 피할 것',
             list: [
-              '새로운 프로덕션 프로젝트를 시작하며 적극적인 유지보수, 보안 패치, 호환성 업데이트가 필요하다 — [AutoGen](/ko/power-local-llm/autogen-review)은 적어도 Microsoft가 관리하는 유지보수 모드에 있으며, [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)는 Microsoft가 적극적으로 개발 중인 후속 플랫폼이다',
+              '새로운 프로덕션 프로젝트를 시작하며 적극적인 유지보수, 보안 패치, 호환성 업데이트가 필요하다 — [AutoGen](/ko/power-local-llm/autogen-review)도 보관된 상태이며, [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)는 Microsoft가 적극적으로 개발 중인 후속 플랫폼이다',
               '데이터 분석 전용 코드 생성기가 아니라 범용 다중 에이전트 대화 프레임워크가 필요하다 — [AutoGen](/ko/power-local-llm/autogen-review)이나 [CrewAI](/ko/power-local-llm/crewai-review)가 더 넓은 에이전트 간 대화 패턴을 위해 만들어졌다',
               '기업 지원이나 SLA가 필요하다 — 보관된 저장소에는 커뮤니티 관리 채널조차 포함해 지원 채널이 전혀 없다',
               '검사하고 재개할 수 있는 상태 유지형 그래프 기반 워크플로가 필요하다 — [LangGraph](/ko/power-local-llm/langgraph-review)가 바로 이 패턴을 위해 만들어졌으며 적극적으로 유지보수된다',
@@ -2346,7 +2346,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '새 에이전트 프로젝트를 처음부터 시작하는 팀 — 해결되지 않은 채 동결된 53건의 이슈가 있는 보관된 저장소는 새 프로덕션 작업의 기반으로 약하다',
           '의존성에 대한 보안 패치가 필요한 팀 — `requirements.txt`에 고정된 버전은 보관 이후로 동결되어 업데이트되지 않으므로, 고정된 의존성에서 나중에 발견되는 취약점은 업스트림에서 수정되지 않는다',
           '공식 지원이 필요한 팀 — 프로젝트 README에 따르면 한때 "우선" 지원 채널이었던 GitHub Issues는 보관된 저장소에서 더 이상 새 제출을 받지 않는다',
-          '새 구축을 위해 특별히 Microsoft 에이전트 프레임워크를 평가하는 팀 — 대신 [AutoGen](/ko/power-local-llm/autogen-review)(유지보수 모드, 적어도 수정 사항은 계속 받음)이나 적극적으로 개발되는 [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)부터 시작하라',
+          '새 구축을 위해 특별히 Microsoft 에이전트 프레임워크를 평가하는 팀 — 대신 적극적으로 개발되는 [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)부터 시작하라',
           'TaskWeaver는 그 코드 우선, 상태 유지형 Planner/Code Generator 패턴의 기존 배포를 특별히 연구하거나 유지보수해야 할 때만 사용하라',
         ],
         note: "TaskWeaver의 보관은 일시적 중단이 아니라 영구적인 상태 변경이다 — GitHub의 보관 메커니즘은 소유자가 명시적으로 저장소 보관을 해제하지 않는 한 새 커밋, 풀 리퀘스트, 이슈를 무기한 비활성화하며, 이 리뷰 시점까지 그러한 해제는 일어나지 않았다.",
@@ -2354,11 +2354,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       comparisonTable: {
         id: 'taskweaver-vs-alternatives',
         title: 'TaskWeaver와 대안 비교',
-        content: 'TaskWeaver는 다른 코드 실행형·Microsoft 생태계 에이전트 프레임워크와 경쟁하며, 그중 대부분은 — TaskWeaver와 달리 — 여전히 적극적으로 유지보수되거나 적어도 공식 유지보수 모드에 있다.',
+        content: 'TaskWeaver는 다른 코드 실행형·Microsoft 생태계 에이전트 프레임워크와 경쟁하며, 그중 일부는 — TaskWeaver와 달리 — 여전히 적극적으로 유지보수되고 있다.',
         columns: ['도구', '인터페이스', '라이선스', '상태', '가장 적합한 용도'],
         rows: [
           { '도구': '[TaskWeaver](https://github.com/microsoft/TaskWeaver)', '인터페이스': 'Python 코드 / CLI', '라이선스': 'MIT', '상태': '보관됨 (2026-03)', '가장 적합한 용도': '기존 배포 연구/유지' },
-          { '도구': '[AutoGen](/ko/power-local-llm/autogen-review)', '인터페이스': 'Python 코드', '라이선스': 'MIT / CC BY 4.0', '상태': '유지보수 모드', '가장 적합한 용도': '기존 AutoGen 앱에만 해당' },
+          { '도구': '[AutoGen](/ko/power-local-llm/autogen-review)', '인터페이스': 'Python 코드', '라이선스': 'MIT / CC BY 4.0', '상태': '보관됨', '가장 적합한 용도': '기존 AutoGen 앱에만 해당' },
           { '도구': '[Semantic Kernel](/ko/power-local-llm/semantic-kernel-review)', '인터페이스': '.NET/Python/Java SDK', '라이선스': 'MIT', '상태': '활발함 (MAF로 수렴 중)', '가장 적합한 용도': '엔터프라이즈 오케스트레이션 SDK' },
           { '도구': '[CrewAI](/ko/power-local-llm/crewai-review)', '인터페이스': 'Python 코드', '라이선스': 'MIT', '상태': '활발함, VC 투자', '가장 적합한 용도': '역할 기반 다중 에이전트 팀' },
           { '도구': '[LangGraph](/ko/power-local-llm/langgraph-review)', '인터페이스': 'Python 코드', '라이선스': 'MIT', '상태': '활발함', '가장 적합한 용도': '상태 유지형 그래프 기반 워크플로' },
@@ -2379,7 +2379,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           },
           {
             title: '실수 3: TaskWeaver를 AutoGen이나 Microsoft Agent Framework와 혼동함',
-            content: '셋 모두 Microsoft와 관련된 에이전트 프로젝트지만 유지보수 스펙트럼에서 서로 다른 세 지점에 있다: TaskWeaver는 보관됨(동결), [AutoGen](/ko/power-local-llm/autogen-review)은 유지보수 모드(버그 및 보안 수정만), [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)는 Microsoft가 적극적으로 개발 중인 후속 플랫폼이다. 실제로 평가하고 있는 것이 어느 쪽인지 확인해야 한다.',
+            content: '셋 모두 Microsoft와 관련된 에이전트 프로젝트지만 유지보수 스펙트럼에서 서로 다른 세 지점에 있다: TaskWeaver는 보관됨(동결), [AutoGen](/ko/power-local-llm/autogen-review)은 명시된 후속작이 있는 보관 상태, [Microsoft Agent Framework](https://learn.microsoft.com/en-us/agent-framework/)는 Microsoft가 적극적으로 개발 중인 후속 플랫폼이다. 실제로 평가하고 있는 것이 어느 쪽인지 확인해야 한다.',
           },
         ],
       },
@@ -2414,7 +2414,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         id: 'related-reading',
         title: '관련 자료',
         items: [
-          '[AutoGen 리뷰: 유지보수 모드 상태와 AG2 포크](/ko/power-local-llm/autogen-review) — 보관이 아니라 유지보수 모드에 있는, 데이터 중심·코드 실행형 Microsoft의 또 다른 다중 에이전트 프레임워크.',
+          '[AutoGen 리뷰: 보관 상태와 AG2 포크](/ko/power-local-llm/autogen-review) — 현재는 마찬가지로 보관되었고 후속작이 명시된, 데이터 중심·코드 실행형 Microsoft의 또 다른 다중 에이전트 프레임워크.',
           '[Semantic Kernel 리뷰: 기능, 가격, 대안](/ko/power-local-llm/semantic-kernel-review) — 지속적인 지원이 필요한 팀을 위한, Microsoft가 적극적으로 개발 중인 엔터프라이즈 오케스트레이션 SDK.',
           '[CrewAI 리뷰: 기능, 가격, 대안](/ko/power-local-llm/crewai-review) — 더 넓은 에이전트 간 워크플로를 위한, 역할 기반의 적극적으로 유지보수되는 다중 에이전트 프레임워크.',
           '[LangGraph 리뷰: 기능, 가격, 대안](/ko/power-local-llm/langgraph-review) — 검사 및 재개 가능한 에이전트 실행을 위한, 적극적으로 유지보수되는 상태 유지형 그래프 기반 워크플로 프레임워크.',

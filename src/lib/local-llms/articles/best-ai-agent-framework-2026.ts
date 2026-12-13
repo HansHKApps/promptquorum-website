@@ -9,7 +9,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Tools & Interfaces',
     title: 'Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n',
     seoTitle: 'Best AI Agent Framework 2026',
-    metaDescription: 'LangGraph has 40.6k stars and is MIT-licensed, CrewAI is free for 50 runs a month, n8n Cloud starts at 20 euros. AutoGen is in maintenance mode.',
+    metaDescription: 'LangGraph has 40.6k stars and is MIT-licensed, CrewAI is free for 50 runs a month, n8n Cloud starts at 20 euros. AutoGen is archived.',
     educationalLevel: 'Advanced',
     audience: 'Developers building multi-step AI agent workflows',
     affiliateDisclosure: true,
@@ -25,19 +25,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'n8n AI agent',
       'agent orchestration framework comparison',
     ],
-    leadAnswerBlock: '**LangGraph is the best choice for production agents that need explicit state and auditability, and it is MIT-licensed with 40.6k GitHub stars. CrewAI is the fastest route to a working multi-agent prototype, free for 50 cloud runs a month. If your team is on the Microsoft stack, use Microsoft Agent Framework rather than AutoGen: AutoGen entered maintenance mode in 2026 and its own README now tells new users to start with Agent Framework instead. n8n is the option for teams where not everyone writes Python, with Cloud from 20 euros a month, and it is the only one of these with a verifiable affiliate programme.**',
+    leadAnswerBlock: '**LangGraph is the best choice for production agents that need explicit state and auditability, and it is MIT-licensed with 40.6k GitHub stars. CrewAI is the fastest route to a working multi-agent prototype, free for 50 cloud runs a month. If your team is on the Microsoft stack, use Microsoft Agent Framework rather than AutoGen: AutoGen is now archived and its own README tells new users to start with Agent Framework instead. n8n is the option for teams where not everyone writes Python, with Cloud from 20 euros a month, and it is the only one of these with a verifiable affiliate programme.**',
     quickAnswerTop: {
       question: 'Which AI agent framework is best in 2026?',
-      answer: '**LangGraph for production control, CrewAI for speed to first prototype, Microsoft Agent Framework for Microsoft-stack teams, and n8n when non-engineers build the workflows.** The single most important thing to know this year is that Microsoft AutoGen is no longer the Microsoft answer. Its repository carries a maintenance-mode banner stating it will not receive new features, and points new users to Microsoft Agent Framework. Any comparison still recommending AutoGen for Azure teams has not been rechecked since that change.',
+      answer: '**LangGraph for production control, CrewAI for speed to first prototype, Microsoft Agent Framework for Microsoft-stack teams, and n8n when non-engineers build the workflows.** The single most important thing to know this year is that Microsoft AutoGen is no longer the Microsoft answer. Its repository is archived and states that Microsoft provides no bug fixes, security fixes, new features or support, and it points new users to Microsoft Agent Framework. Any comparison still recommending AutoGen for Azure teams has not been rechecked since that change.',
       bullets: [
         '**Best for production agents:** LangGraph — 40.6k stars, MIT, explicit state graphs with checkpointing and interrupts',
         '**Fastest prototype:** CrewAI — 57.7k stars, MIT, role-based agents, free tier of 50 executions a month',
         '**Best for Microsoft stack:** Microsoft Agent Framework — MIT, .NET, Python and Go, the official successor to AutoGen',
         '**Best for non-engineers:** n8n — 202.7k stars, visual canvas, Cloud from 20 euros a month billed annually',
-        '**Do not start new work on AutoGen** — it is in maintenance mode and community managed as of 2026',
+        '**Do not start new work on AutoGen** — it is archived and no longer maintained',
         '**Skip all of them** if you have one agent making one or two tool calls: a plain function-calling loop is easier to debug',
       ],
-      updatedDate: '2026-08-28',
+      updatedDate: '2026-12-13',
     },
     toc: [
       { label: 'Key takeaways', anchor: 'tldr' },
@@ -71,7 +71,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**LangGraph** — 40.6k GitHub stars, MIT. Graph-based and code-first, built by the LangChain team for stateful agents with checkpointing and human-in-the-loop interrupts. The library is free; LangSmith and the deployment platform are the paid layer.',
           '**CrewAI** — 57.7k stars, MIT. Role-based Agent, Task and Crew abstractions that get a multi-agent pipeline running quickly. The cloud Basic plan is free with 50 workflow executions a month; Enterprise is custom-priced with no published figure.',
           '**Microsoft Agent Framework** — 13.2k stars, MIT, supporting .NET, Python and Go. Microsoft describes it as the enterprise-ready successor to AutoGen, with an official AutoGen migration guide. Python 1.16.0 shipped on 28 August 2026.',
-          '**AutoGen is in maintenance mode.** Its README states plainly that it "will not receive new features or enhancements and is community managed going forward" and directs new users to Microsoft Agent Framework. Its last substantive commit was in April 2026.',
+          '**AutoGen is archived.** Its README states that the project "is no longer actively maintained by Microsoft" and directs new users to Microsoft Agent Framework. Its last code commit dates from March 2026.',
           '**AG2 is not the giant it is often reported to be.** The community fork has 4.9k stars and is Apache-2.0, not the 60k-star MIT project some comparisons describe. That 60k figure belongs to `microsoft/autogen`, not to the fork.',
           '**n8n** — 202.7k stars, but under the Sustainable Use License, which is source-available rather than OSI-approved open source. Cloud starts at 20 euros a month billed annually for 2,500 executions; Business is 667 euros.',
           '**Only n8n has a verifiable affiliate programme:** 30% of net earnings on Cloud referrals for 12 months, paid monthly via PayPal above a 100 euro balance, with paid advertising explicitly prohibited. PromptQuorum is not enrolled and earns nothing from this page.',
@@ -141,7 +141,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Many comparisons list AutoGen or AG2 as a fourth contender with roughly 60k stars. That figure belongs to `microsoft/autogen`, which is in maintenance mode, while the AG2 community fork has 4.9k stars. Neither is a safe default for new work in 2026 — see the AutoGen section below.',
+            text: 'Many comparisons list AutoGen or AG2 as a fourth contender with roughly 60k stars. That figure belongs to `microsoft/autogen`, which is archived, while the AG2 community fork has 4.9k stars. Neither is a safe default for new work in 2026 — see the AutoGen section below.',
           },
         ],
       },
@@ -353,11 +353,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       autogenStatus: {
         id: 'autogen-status',
         title: 'What happened to AutoGen and AG2',
-        content: '**Do not start new work on AutoGen, and be careful with any guide that still recommends it.** The `microsoft/autogen` repository carries a maintenance-mode banner stating that AutoGen "will not receive new features or enhancements and is community managed going forward", and directing new users to Microsoft Agent Framework. Microsoft publishes a formal migration guide for existing users.\n\nThe repository still shows 60.7k stars, and that number is the source of a widespread error. Several comparisons attribute roughly 60k stars to **AG2**, the community fork, and present it as the thriving continuation. AG2 in fact has 4.9k stars and is Apache-2.0 licensed, not MIT. It is genuinely active — it was pushed the same day we checked, and carries far fewer open issues than the original — but it is a much smaller project than those write-ups imply.\n\nThere is also a licensing subtlety worth knowing: the AutoGen repository ships two licence files. `LICENSE-CODE` is MIT and covers the code, while `LICENSE` is Creative Commons Attribution 4.0 and covers non-code content. Repository metadata reports the Creative Commons one, which is why some tables show AutoGen with a content licence.',
+        content: '**Do not start new work on AutoGen, and be careful with any guide that still recommends it.** The `microsoft/autogen` repository is archived, with a notice that Microsoft is not providing bug fixes, security fixes, new features or support, and directs new users to Microsoft Agent Framework. Microsoft publishes a formal migration guide for existing users.\n\nThe repository still shows 60.7k stars, and that number is the source of a widespread error. Several comparisons attribute roughly 60k stars to **AG2**, the community fork, and present it as the thriving continuation. AG2 in fact has 4.9k stars and is Apache-2.0 licensed, not MIT. It is genuinely active — it was pushed the same day we checked, and carries far fewer open issues than the original — but it is a much smaller project than those write-ups imply.\n\nThere is also a licensing subtlety worth knowing: the AutoGen repository ships two licence files. `LICENSE-CODE` is MIT and covers the code, while `LICENSE` is Creative Commons Attribution 4.0 and covers non-code content. Repository metadata reports the Creative Commons one, which is why some tables show AutoGen with a content licence.',
         callouts: [
           {
             type: 'warning',
-            text: 'If a tutorial, comparison or job description says "AutoGen", establish which thing it means: Microsoft AutoGen in maintenance mode, the AG2 fork, or Microsoft Agent Framework. All three appear under loosely similar names and only two of them are places to start new work.',
+            text: 'If a tutorial, comparison or job description says "AutoGen", establish which thing it means: the archived Microsoft AutoGen, the AG2 fork, or Microsoft Agent Framework. All three appear under loosely similar names and only two of them are places to start new work.',
           },
         ],
         note: 'Migrate off AutoGen to Microsoft Agent Framework using the official guide if you are on the Microsoft stack. AG2 remains a reasonable choice only if you specifically want the conversable-agent pattern and accept a small project.',
@@ -422,7 +422,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Recommending AutoGen for Microsoft-stack teams',
-            whyItMatters: 'AutoGen is in maintenance mode and its own README tells new users to start with Microsoft Agent Framework instead. Advice to the contrary predates the change and now sends teams to a project that will receive no new features.',
+            whyItMatters: 'AutoGen is archived and its own README tells new users to start with Microsoft Agent Framework instead. Advice to the contrary predates the change and now sends teams to a project that gets no bug or security fixes.',
           },
           {
             title: 'Citing AG2 as a 60k-star project',
@@ -458,8 +458,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Frequently asked questions',
         faqs: [
             { q: 'What is the best AI agent framework in 2026?', a: 'LangGraph for production agents needing explicit state and auditability, CrewAI for the fastest route to a working prototype, Microsoft Agent Framework for .NET and Azure teams, and n8n where non-engineers build the workflows. There is no single winner because each solves a different constraint.' },
-            { q: 'Is Microsoft AutoGen still maintained?', a: 'No, not in the sense of active development. The repository carries a maintenance-mode banner stating that AutoGen will not receive new features or enhancements and is community managed going forward, and it directs new users to Microsoft Agent Framework. Its last substantive commits were in early 2026. Microsoft publishes an official migration guide from AutoGen to Agent Framework.' },
-            { q: 'How many GitHub stars does AG2 have?', a: 'AG2, the community fork of AutoGen, has about 4,900 stars and is Apache-2.0 licensed. The roughly 60,000-star figure often attributed to AG2 actually belongs to the original `microsoft/autogen` repository, which is in maintenance mode. The fork is actively developed but much smaller than commonly reported.' },
+            { q: 'Is Microsoft AutoGen still maintained?', a: 'No, not in the sense of active development. The repository is archived, with a notice that Microsoft provides no bug fixes, security fixes, new features or support, and it directs new users to Microsoft Agent Framework. Its last code commits were in early 2026. Microsoft publishes an official migration guide from AutoGen to Agent Framework.' },
+            { q: 'How many GitHub stars does AG2 have?', a: 'AG2, the community fork of AutoGen, has about 4,900 stars and is Apache-2.0 licensed. The roughly 60,000-star figure often attributed to AG2 actually belongs to the original `microsoft/autogen` repository, which is archived. The fork is actively developed but much smaller than commonly reported.' },
             { q: 'Is LangGraph free to use?', a: 'Yes. The LangGraph library is MIT-licensed and free to self-host with no execution limits. The paid layer is LangSmith and the deployment platform: a Developer tier at $0 per seat with up to 5,000 base traces a month, Plus at $39 per seat per month with up to 10,000, and custom Enterprise pricing. Compute and storage beyond the allowance bill separately.' },
             { q: 'How much does CrewAI cost?', a: 'The CrewAI library is MIT-licensed and free. Its hosted Basic plan is free and includes 50 workflow executions a month with a visual editor and GitHub integration. Above that, only an Enterprise tier exists and CrewAI publishes no dollar figure for it, so you have to contact sales.' },
             { q: 'Is n8n open source?', a: 'Not in the OSI sense. n8n uses the Sustainable Use License, which makes the source available and the Community Edition free to self-host, but restricts reselling n8n itself. LangGraph, CrewAI and Microsoft Agent Framework are all MIT-licensed, which carries no such restriction. Read the licence text before building a commercial product on n8n.' },
@@ -473,7 +473,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Use LangGraph if** you are shipping a production agent that must be auditable and resumable — next step: model your workflow as a graph before writing agent code, since that design step is the whole value.',
           '**Use CrewAI if** speed to a working prototype matters most — next step: start on the free Basic tier\'s 50 executions and see whether the role abstraction fits your problem before committing.',
-          '**Use Microsoft Agent Framework if** you are on .NET or Azure — next step: if you are currently on AutoGen, follow the official migration guide rather than staying on a maintenance-mode project.',
+          '**Use Microsoft Agent Framework if** you are on .NET or Azure — next step: if you are currently on AutoGen, follow the official migration guide rather than staying on an archived project.',
           '**Use n8n if** non-engineers build your workflows — next step: read the Sustainable Use License first if you intend to build a commercial product on top of it.',
           '**Skip all four if** you have one agent and one or two tools — next step: write the function-calling loop directly and revisit when you genuinely need branching or resumable state.',
         ],
@@ -485,7 +485,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[LangGraph repository](https://github.com/langchain-ai/langgraph) — Star count and MIT licence, read from the GitHub API on 28 August 2026.',
           '[CrewAI repository](https://github.com/crewAIInc/crewAI) — Star count and MIT licence.',
-          '[Microsoft AutoGen repository](https://github.com/microsoft/autogen) — The maintenance-mode banner, the pointer to Microsoft Agent Framework, and the dual LICENSE and LICENSE-CODE files.',
+          '[Microsoft AutoGen repository](https://github.com/microsoft/autogen) — The archive notice, the pointer to Microsoft Agent Framework, and the dual LICENSE and LICENSE-CODE files.',
           '[Microsoft Agent Framework repository](https://github.com/microsoft/agent-framework) — Star count, MIT licence, .NET, Python and Go support, and the Python 1.16.0 release of 28 August 2026.',
           '[AG2 repository](https://github.com/ag2ai/ag2) — The community fork of AutoGen: 4.9k stars and Apache-2.0 licence, contradicting the widely quoted 60k figure.',
           '[n8n repository](https://github.com/n8n-io/n8n) — Star count and the non-standard licence flag corresponding to the Sustainable Use License.',
@@ -510,9 +510,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'Best AI Agent Framework 2026: LangGraph vs CrewAI vs n8n',
-      description: 'Compares LangGraph, CrewAI, Microsoft Agent Framework and n8n for AI agent orchestration, with verified star counts, licences and pricing, plus AutoGen\'s move into maintenance mode.',
+      description: 'Compares LangGraph, CrewAI, Microsoft Agent Framework and n8n for AI agent orchestration, with verified star counts, licences and pricing, plus the archiving of AutoGen.',
       datePublished: '2026-08-28',
-      dateModified: '2026-08-28',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/local-llms/best-ai-agent-framework',
       inLanguage: 'en',
       proficiencyLevel: 'Advanced',
@@ -548,7 +548,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Is Microsoft AutoGen still maintained?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'No, not in the sense of active development. The repository carries a maintenance-mode banner stating that AutoGen will not receive new features or enhancements and is community managed going forward, and it directs new users to Microsoft Agent Framework. Its last substantive commits were in early 2026. Microsoft publishes an official migration guide from AutoGen to Agent Framework.',
+              'text': 'No, not in the sense of active development. The repository is archived, with a notice that Microsoft provides no bug fixes, security fixes, new features or support, and it directs new users to Microsoft Agent Framework. Its last code commits were in early 2026. Microsoft publishes an official migration guide from AutoGen to Agent Framework.',
             },
           },
           {
@@ -556,7 +556,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'How many GitHub stars does AG2 have?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'AG2, the community fork of AutoGen, has about 4,900 stars and is Apache-2.0 licensed. The roughly 60,000-star figure often attributed to AG2 actually belongs to the original `microsoft/autogen` repository, which is in maintenance mode. The fork is actively developed but much smaller than commonly reported.',
+              'text': 'AG2, the community fork of AutoGen, has about 4,900 stars and is Apache-2.0 licensed. The roughly 60,000-star figure often attributed to AG2 actually belongs to the original `microsoft/autogen` repository, which is archived. The fork is actively developed but much smaller than commonly reported.',
             },
           },
           {
@@ -623,7 +623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Tools & Interfaces',
     title: 'Bestes KI-Agenten-Framework 2026: LangGraph, CrewAI oder n8n',
     seoTitle: 'Bestes KI-Agenten-Framework 2026',
-    metaDescription: 'LangGraph hat 40,6k Sterne und MIT-Lizenz, CrewAI ist bis 50 Ausführungen im Monat kostenlos, n8n Cloud startet bei 20 Euro. AutoGen ist im Wartungsmodus.',
+    metaDescription: 'LangGraph hat 40,6k Sterne und MIT-Lizenz, CrewAI ist bis 50 Ausführungen im Monat kostenlos, n8n Cloud startet bei 20 Euro. AutoGen ist archiviert.',
     educationalLevel: 'Advanced',
     audience: 'Entwickler, die mehrstufige KI-Agenten-Workflows bauen',
     affiliateDisclosure: true,
@@ -638,19 +638,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'n8n KI-Agent',
       'Agenten-Orchestrierung Vergleich',
     ],
-    leadAnswerBlock: '**LangGraph ist die beste Wahl für produktive Agenten, die expliziten Zustand und Nachvollziehbarkeit brauchen: MIT-lizenziert mit 40,6k GitHub-Sternen. CrewAI ist der schnellste Weg zu einem funktionierenden Multi-Agenten-Prototyp und bis 50 Cloud-Ausführungen im Monat kostenlos. Wer im Microsoft-Stack arbeitet, sollte Microsoft Agent Framework statt AutoGen nutzen: AutoGen ist 2026 in den Wartungsmodus gewechselt, und die eigene README verweist neue Nutzerinnen und Nutzer inzwischen auf Agent Framework. n8n ist die Option für Teams, in denen nicht alle Python schreiben, mit Cloud ab 20 Euro im Monat — und als einziges dieser Werkzeuge mit einem überprüfbaren Affiliate-Programm.**',
+    leadAnswerBlock: '**LangGraph ist die beste Wahl für produktive Agenten, die expliziten Zustand und Nachvollziehbarkeit brauchen: MIT-lizenziert mit 40,6k GitHub-Sternen. CrewAI ist der schnellste Weg zu einem funktionierenden Multi-Agenten-Prototyp und bis 50 Cloud-Ausführungen im Monat kostenlos. Wer im Microsoft-Stack arbeitet, sollte Microsoft Agent Framework statt AutoGen nutzen: AutoGen ist inzwischen archiviert, und die eigene README verweist neue Nutzerinnen und Nutzer auf Agent Framework. n8n ist die Option für Teams, in denen nicht alle Python schreiben, mit Cloud ab 20 Euro im Monat — und als einziges dieser Werkzeuge mit einem überprüfbaren Affiliate-Programm.**',
     quickAnswerTop: {
       question: 'Welches KI-Agenten-Framework ist 2026 das beste?',
-      answer: '**LangGraph für produktive Kontrolle, CrewAI für Tempo bis zum ersten Prototyp, Microsoft Agent Framework für Microsoft-Teams und n8n, wenn Nicht-Entwickler die Workflows bauen.** Das Wichtigste in diesem Jahr: Microsoft AutoGen ist nicht mehr die Microsoft-Antwort. Das Repository trägt einen Hinweis auf den Wartungsmodus, wonach es keine neuen Funktionen mehr erhält, und verweist neue Nutzerinnen und Nutzer auf Microsoft Agent Framework. Jeder Vergleich, der AutoGen weiterhin für Azure-Teams empfiehlt, wurde seit dieser Änderung nicht erneut geprüft.',
+      answer: '**LangGraph für produktive Kontrolle, CrewAI für Tempo bis zum ersten Prototyp, Microsoft Agent Framework für Microsoft-Teams und n8n, wenn Nicht-Entwickler die Workflows bauen.** Das Wichtigste in diesem Jahr: Microsoft AutoGen ist nicht mehr die Microsoft-Antwort. Das Repository ist archiviert: Laut Hinweis liefert Microsoft weder Bugfixes noch Sicherheitsupdates, neue Funktionen oder Support. Es verweist neue Nutzerinnen und Nutzer auf Microsoft Agent Framework. Jeder Vergleich, der AutoGen weiterhin für Azure-Teams empfiehlt, wurde seit dieser Änderung nicht erneut geprüft.',
       bullets: [
         '**Am besten für produktive Agenten:** LangGraph — 40,6k Sterne, MIT, explizite Zustandsgraphen mit Checkpointing und Interrupts',
         '**Schnellster Prototyp:** CrewAI — 57,7k Sterne, MIT, rollenbasierte Agenten, kostenlose Stufe mit 50 Ausführungen im Monat',
         '**Am besten für den Microsoft-Stack:** Microsoft Agent Framework — MIT, .NET, Python und Go, der offizielle Nachfolger von AutoGen',
         '**Am besten für Nicht-Entwickler:** n8n — 202,7k Sterne, visuelle Oberfläche, Cloud ab 20 Euro im Monat bei jährlicher Abrechnung',
-        '**Beginnen Sie nichts Neues mit AutoGen** — es befindet sich seit 2026 im Wartungsmodus und wird von der Community betreut',
+        '**Beginnen Sie nichts Neues mit AutoGen** — es ist archiviert und wird nicht mehr gepflegt',
         '**Verzichten Sie auf alle vier,** wenn ein Agent ein oder zwei Werkzeugaufrufe macht: eine schlichte Funktionsaufruf-Schleife lässt sich leichter debuggen',
       ],
-      updatedDate: '2026-08-28',
+      updatedDate: '2026-12-13',
     },
     toc: [
       { label: 'Kernaussagen', anchor: 'tldr' },
@@ -684,7 +684,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**LangGraph** — 40,6k GitHub-Sterne, MIT. Graphbasiert und Code-First, vom LangChain-Team für zustandsbehaftete Agenten mit Checkpointing und Human-in-the-Loop-Interrupts gebaut. Die Bibliothek ist kostenlos; LangSmith und die Deployment-Plattform bilden die kostenpflichtige Ebene.',
           '**CrewAI** — 57,7k Sterne, MIT. Rollenbasierte Abstraktionen aus Agent, Task und Crew, mit denen eine Multi-Agenten-Pipeline schnell läuft. Der Cloud-Tarif Basic ist kostenlos mit 50 Workflow-Ausführungen im Monat; Enterprise wird individuell kalkuliert, ohne veröffentlichte Zahl.',
           '**Microsoft Agent Framework** — 13,2k Sterne, MIT, mit Unterstützung für .NET, Python und Go. Microsoft beschreibt es als unternehmenstauglichen Nachfolger von AutoGen und stellt einen offiziellen Migrationsleitfaden bereit. Python 1.16.0 erschien am 28. August 2026.',
-          '**AutoGen befindet sich im Wartungsmodus.** Die README stellt unmissverständlich fest, dass es „keine neuen Funktionen oder Erweiterungen mehr erhält und künftig von der Community betreut wird", und verweist neue Nutzerinnen und Nutzer auf Microsoft Agent Framework. Der letzte substanzielle Commit stammt aus April 2026.',
+          '**AutoGen ist archiviert.** Die README stellt fest, dass Microsoft das Projekt nicht mehr aktiv pflegt, und verweist neue Nutzerinnen und Nutzer auf Microsoft Agent Framework. Der letzte Code-Commit stammt vom März 2026.',
           '**AG2 ist nicht der Riese, als der es oft dargestellt wird.** Der Community-Fork hat 4,9k Sterne und steht unter Apache-2.0, nicht das 60k-Sterne-MIT-Projekt, das manche Vergleiche beschreiben. Diese 60k gehören zu `microsoft/autogen`, nicht zum Fork.',
           '**n8n** — 202,7k Sterne, allerdings unter der Sustainable Use License, die quelloffen einsehbar, aber kein von der OSI anerkanntes Open Source ist. Cloud beginnt bei 20 Euro im Monat bei jährlicher Abrechnung für 2.500 Ausführungen; Business kostet 667 Euro.',
           '**Nur n8n hat ein überprüfbares Affiliate-Programm:** 30 % der Nettoerlöse auf Cloud-Empfehlungen über 12 Monate, monatlich per PayPal ab 100 Euro Guthaben ausgezahlt, wobei bezahlte Werbung ausdrücklich untersagt ist. PromptQuorum ist nicht angemeldet und verdient an dieser Seite nichts.',
@@ -754,7 +754,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Viele Vergleiche führen AutoGen oder AG2 als vierten Kandidaten mit rund 60k Sternen. Diese Zahl gehört zu `microsoft/autogen`, das sich im Wartungsmodus befindet, während der Community-Fork AG2 4,9k Sterne hat. Für neue Projekte ist 2026 keines von beiden eine sichere Vorgabe — siehe den AutoGen-Abschnitt weiter unten.',
+            text: 'Viele Vergleiche führen AutoGen oder AG2 als vierten Kandidaten mit rund 60k Sternen. Diese Zahl gehört zu `microsoft/autogen`, das archiviert ist, während der Community-Fork AG2 4,9k Sterne hat. Für neue Projekte ist 2026 keines von beiden eine sichere Vorgabe — siehe den AutoGen-Abschnitt weiter unten.',
           },
         ],
       },
@@ -966,11 +966,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       autogenStatus: {
         id: 'autogen-status',
         title: 'Was aus AutoGen und AG2 geworden ist',
-        content: '**Beginnen Sie nichts Neues mit AutoGen und seien Sie vorsichtig bei jedem Leitfaden, der es noch empfiehlt.** Das Repository `microsoft/autogen` trägt einen Hinweis auf den Wartungsmodus, wonach AutoGen „keine neuen Funktionen oder Erweiterungen mehr erhält und künftig von der Community betreut wird", und verweist neue Nutzerinnen und Nutzer auf Microsoft Agent Framework. Microsoft veröffentlicht einen formalen Migrationsleitfaden für Bestandsnutzer.\n\nDas Repository zeigt weiterhin 60,7k Sterne, und diese Zahl ist die Quelle eines verbreiteten Fehlers. Mehrere Vergleiche schreiben rund 60k Sterne **AG2** zu, dem Community-Fork, und stellen ihn als florierende Fortsetzung dar. Tatsächlich hat AG2 4,9k Sterne und steht unter Apache-2.0, nicht unter MIT. Es ist wirklich aktiv — es wurde am selben Tag aktualisiert, an dem wir geprüft haben, und weist weit weniger offene Issues auf als das Original —, aber es ist ein deutlich kleineres Projekt, als jene Texte nahelegen.\n\nEine lizenzrechtliche Feinheit ist ebenfalls wissenswert: Das AutoGen-Repository liefert zwei Lizenzdateien. `LICENSE-CODE` ist MIT und deckt den Code ab, während `LICENSE` Creative Commons Attribution 4.0 ist und Nicht-Code-Inhalte abdeckt. Die Repository-Metadaten melden die Creative-Commons-Lizenz, weshalb manche Tabellen AutoGen mit einer Inhaltslizenz führen.',
+        content: '**Beginnen Sie nichts Neues mit AutoGen und seien Sie vorsichtig bei jedem Leitfaden, der es noch empfiehlt.** Das Repository `microsoft/autogen` ist archiviert: Laut Hinweis liefert Microsoft weder Bugfixes noch Sicherheitsupdates, neue Funktionen oder Support. Es verweist neue Nutzerinnen und Nutzer auf Microsoft Agent Framework. Microsoft veröffentlicht einen formalen Migrationsleitfaden für Bestandsnutzer.\n\nDas Repository zeigt weiterhin 60,7k Sterne, und diese Zahl ist die Quelle eines verbreiteten Fehlers. Mehrere Vergleiche schreiben rund 60k Sterne **AG2** zu, dem Community-Fork, und stellen ihn als florierende Fortsetzung dar. Tatsächlich hat AG2 4,9k Sterne und steht unter Apache-2.0, nicht unter MIT. Es ist wirklich aktiv — es wurde am selben Tag aktualisiert, an dem wir geprüft haben, und weist weit weniger offene Issues auf als das Original —, aber es ist ein deutlich kleineres Projekt, als jene Texte nahelegen.\n\nEine lizenzrechtliche Feinheit ist ebenfalls wissenswert: Das AutoGen-Repository liefert zwei Lizenzdateien. `LICENSE-CODE` ist MIT und deckt den Code ab, während `LICENSE` Creative Commons Attribution 4.0 ist und Nicht-Code-Inhalte abdeckt. Die Repository-Metadaten melden die Creative-Commons-Lizenz, weshalb manche Tabellen AutoGen mit einer Inhaltslizenz führen.',
         callouts: [
           {
             type: 'warning',
-            text: 'Wenn ein Tutorial, ein Vergleich oder eine Stellenausschreibung „AutoGen" sagt, klären Sie, was gemeint ist: Microsoft AutoGen im Wartungsmodus, der AG2-Fork oder Microsoft Agent Framework. Alle drei treten unter ähnlich klingenden Namen auf, und nur zwei davon eignen sich als Ausgangspunkt für neue Arbeit.',
+            text: 'Wenn ein Tutorial, ein Vergleich oder eine Stellenausschreibung „AutoGen" sagt, klären Sie, was gemeint ist: das archivierte Microsoft AutoGen, der AG2-Fork oder Microsoft Agent Framework. Alle drei treten unter ähnlich klingenden Namen auf, und nur zwei davon eignen sich als Ausgangspunkt für neue Arbeit.',
           },
         ],
         note: 'Migrieren Sie von AutoGen zu Microsoft Agent Framework über den offiziellen Leitfaden, wenn Sie im Microsoft-Stack sind. AG2 bleibt nur dann eine vernünftige Wahl, wenn Sie gezielt das Conversable-Agent-Muster wollen und ein kleines Projekt akzeptieren.',
@@ -1035,7 +1035,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'AutoGen für Microsoft-Teams empfehlen',
-            whyItMatters: 'AutoGen ist im Wartungsmodus, und die eigene README verweist neue Nutzerinnen und Nutzer auf Microsoft Agent Framework. Gegenteilige Ratschläge stammen aus der Zeit vor dieser Änderung und schicken Teams heute zu einem Projekt, das keine neuen Funktionen mehr erhält.',
+            whyItMatters: 'AutoGen ist archiviert, und die eigene README verweist neue Nutzerinnen und Nutzer auf Microsoft Agent Framework. Gegenteilige Ratschläge stammen aus der Zeit vor dieser Änderung und schicken Teams heute zu einem Projekt, das weder Bugfixes noch Sicherheitsupdates erhält.',
           },
           {
             title: 'AG2 als 60k-Sterne-Projekt zitieren',
@@ -1071,8 +1071,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Häufig gestellte Fragen',
         faqs: [
             { q: 'Welches KI-Agenten-Framework ist 2026 das beste?', a: 'LangGraph für produktive Agenten, die expliziten Zustand und Nachvollziehbarkeit brauchen, CrewAI für den schnellsten Weg zu einem funktionierenden Prototyp, Microsoft Agent Framework für .NET- und Azure-Teams und n8n dort, wo Nicht-Entwickler die Workflows bauen. Es gibt keinen einzelnen Sieger, weil jedes eine andere Einschränkung löst.' },
-            { q: 'Wird Microsoft AutoGen noch gepflegt?', a: 'Nicht im Sinne aktiver Weiterentwicklung. Das Repository trägt einen Hinweis auf den Wartungsmodus, wonach AutoGen keine neuen Funktionen oder Erweiterungen mehr erhält und künftig von der Community betreut wird, und verweist neue Nutzerinnen und Nutzer auf Microsoft Agent Framework. Die letzten substanziellen Commits stammen aus dem Frühjahr 2026. Microsoft veröffentlicht einen offiziellen Migrationsleitfaden von AutoGen zu Agent Framework.' },
-            { q: 'Wie viele GitHub-Sterne hat AG2?', a: 'AG2, der Community-Fork von AutoGen, hat etwa 4.900 Sterne und steht unter Apache-2.0. Die häufig AG2 zugeschriebene Zahl von rund 60.000 gehört tatsächlich zum ursprünglichen Repository `microsoft/autogen`, das sich im Wartungsmodus befindet. Der Fork wird aktiv entwickelt, ist aber weit kleiner als gemeinhin berichtet.' },
+            { q: 'Wird Microsoft AutoGen noch gepflegt?', a: 'Nicht im Sinne aktiver Weiterentwicklung. Das Repository ist archiviert: Laut Hinweis liefert Microsoft weder Bugfixes noch Sicherheitsupdates, neue Funktionen oder Support. Es verweist neue Nutzerinnen und Nutzer auf Microsoft Agent Framework. Die letzten substanziellen Commits stammen aus dem Frühjahr 2026. Microsoft veröffentlicht einen offiziellen Migrationsleitfaden von AutoGen zu Agent Framework.' },
+            { q: 'Wie viele GitHub-Sterne hat AG2?', a: 'AG2, der Community-Fork von AutoGen, hat etwa 4.900 Sterne und steht unter Apache-2.0. Die häufig AG2 zugeschriebene Zahl von rund 60.000 gehört tatsächlich zum ursprünglichen Repository `microsoft/autogen`, das archiviert ist. Der Fork wird aktiv entwickelt, ist aber weit kleiner als gemeinhin berichtet.' },
             { q: 'Ist LangGraph kostenlos nutzbar?', a: 'Ja. Die LangGraph-Bibliothek ist MIT-lizenziert und ohne Ausführungslimits kostenlos selbst zu hosten. Die kostenpflichtige Ebene sind LangSmith und die Deployment-Plattform: eine Developer-Stufe für 0 $ pro Platz mit bis zu 5.000 Basis-Traces im Monat, Plus für 39 $ pro Platz und Monat mit bis zu 10.000 sowie individuelle Enterprise-Preise. Rechenleistung und Speicher über das Kontingent hinaus werden getrennt abgerechnet.' },
             { q: 'Was kostet CrewAI?', a: 'Die CrewAI-Bibliothek ist MIT-lizenziert und kostenlos. Der gehostete Basic-Tarif ist kostenlos und umfasst 50 Workflow-Ausführungen im Monat mit visuellem Editor und GitHub-Integration. Darüber existiert nur eine Enterprise-Stufe, für die CrewAI keine Zahl veröffentlicht, sodass Sie den Vertrieb kontaktieren müssen.' },
             { q: 'Ist n8n Open Source?', a: 'Nicht im Sinne der OSI. n8n nutzt die Sustainable Use License, die den Quelltext einsehbar und die Community Edition kostenlos selbst hostbar macht, aber den Weiterverkauf von n8n selbst einschränkt. LangGraph, CrewAI und Microsoft Agent Framework sind alle MIT-lizenziert und kennen diese Einschränkung nicht. Lesen Sie den Lizenztext, bevor Sie ein kommerzielles Produkt auf n8n aufbauen.' },
@@ -1089,7 +1089,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Nutzen Sie LangGraph, wenn** Sie einen produktiven Agenten ausliefern, der nachvollziehbar und fortsetzbar sein muss — nächster Schritt: modellieren Sie den Workflow als Graphen, bevor Sie Agentencode schreiben, denn dieser Entwurfsschritt ist der eigentliche Wert.',
           '**Nutzen Sie CrewAI, wenn** Tempo bis zum funktionierenden Prototyp am meisten zählt — nächster Schritt: mit den 50 Ausführungen der kostenlosen Basic-Stufe beginnen und prüfen, ob die Rollen-Abstraktion zu Ihrem Problem passt.',
-          '**Nutzen Sie Microsoft Agent Framework, wenn** Sie auf .NET oder Azure setzen — nächster Schritt: falls Sie derzeit AutoGen nutzen, dem offiziellen Migrationsleitfaden folgen, statt auf einem Projekt im Wartungsmodus zu bleiben.',
+          '**Nutzen Sie Microsoft Agent Framework, wenn** Sie auf .NET oder Azure setzen — nächster Schritt: falls Sie derzeit AutoGen nutzen, dem offiziellen Migrationsleitfaden folgen, statt auf einem archivierten Projekt zu bleiben.',
           '**Nutzen Sie n8n, wenn** Nicht-Entwickler Ihre Workflows bauen — nächster Schritt: zuerst die Sustainable Use License lesen, falls Sie darauf ein kommerzielles Produkt aufbauen wollen.',
           '**Überspringen Sie alle vier, wenn** Sie einen Agenten und ein oder zwei Werkzeuge haben — nächster Schritt: die Funktionsaufruf-Schleife direkt schreiben und erneut prüfen, wenn Sie wirklich Verzweigungen oder fortsetzbaren Zustand brauchen.',
         ],
@@ -1101,7 +1101,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[LangGraph-Repository](https://github.com/langchain-ai/langgraph) — Sternzahl und MIT-Lizenz, gelesen über die GitHub-API am 28. August 2026.',
           '[CrewAI-Repository](https://github.com/crewAIInc/crewAI) — Sternzahl und MIT-Lizenz.',
-          '[Microsoft-AutoGen-Repository](https://github.com/microsoft/autogen) — Der Hinweis auf den Wartungsmodus, der Verweis auf Microsoft Agent Framework und die beiden Dateien LICENSE und LICENSE-CODE.',
+          '[Microsoft-AutoGen-Repository](https://github.com/microsoft/autogen) — Der Archivierungshinweis, der Verweis auf Microsoft Agent Framework und die beiden Dateien LICENSE und LICENSE-CODE.',
           '[Microsoft-Agent-Framework-Repository](https://github.com/microsoft/agent-framework) — Sternzahl, MIT-Lizenz, Unterstützung für .NET, Python und Go sowie das Release Python 1.16.0 vom 28. August 2026.',
           '[AG2-Repository](https://github.com/ag2ai/ag2) — Der Community-Fork von AutoGen: 4,9k Sterne und Apache-2.0-Lizenz, im Widerspruch zur oft genannten 60k-Zahl.',
           '[n8n-Repository](https://github.com/n8n-io/n8n) — Sternzahl und die nicht standardisierte Lizenzkennzeichnung, die der Sustainable Use License entspricht.',
@@ -1126,9 +1126,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'Bestes KI-Agenten-Framework 2026: LangGraph, CrewAI oder n8n',
-      description: 'Vergleicht LangGraph, CrewAI, Microsoft Agent Framework und n8n zur Agenten-Orchestrierung, mit geprüften Sternzahlen, Lizenzen und Preisen sowie AutoGens Wechsel in den Wartungsmodus.',
+      description: 'Vergleicht LangGraph, CrewAI, Microsoft Agent Framework und n8n zur Agenten-Orchestrierung, mit geprüften Sternzahlen, Lizenzen und Preisen sowie die Archivierung von AutoGen.',
       datePublished: '2026-08-28',
-      dateModified: '2026-08-28',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/de/local-llms/best-ai-agent-framework',
       inLanguage: 'de',
       proficiencyLevel: 'Advanced',
@@ -1164,7 +1164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Wird Microsoft AutoGen noch gepflegt?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Nicht im Sinne aktiver Weiterentwicklung. Das Repository trägt einen Hinweis auf den Wartungsmodus, wonach AutoGen keine neuen Funktionen oder Erweiterungen mehr erhält und künftig von der Community betreut wird, und verweist neue Nutzerinnen und Nutzer auf Microsoft Agent Framework. Die letzten substanziellen Commits stammen aus dem Frühjahr 2026. Microsoft veröffentlicht einen offiziellen Migrationsleitfaden von AutoGen zu Agent Framework.',
+              'text': 'Nicht im Sinne aktiver Weiterentwicklung. Das Repository ist archiviert: Laut Hinweis liefert Microsoft weder Bugfixes noch Sicherheitsupdates, neue Funktionen oder Support. Es verweist neue Nutzerinnen und Nutzer auf Microsoft Agent Framework. Die letzten substanziellen Commits stammen aus dem Frühjahr 2026. Microsoft veröffentlicht einen offiziellen Migrationsleitfaden von AutoGen zu Agent Framework.',
             },
           },
           {
@@ -1172,7 +1172,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Wie viele GitHub-Sterne hat AG2?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'AG2, der Community-Fork von AutoGen, hat etwa 4.900 Sterne und steht unter Apache-2.0. Die häufig AG2 zugeschriebene Zahl von rund 60.000 gehört tatsächlich zum ursprünglichen Repository `microsoft/autogen`, das sich im Wartungsmodus befindet. Der Fork wird aktiv entwickelt, ist aber weit kleiner als gemeinhin berichtet.',
+              'text': 'AG2, der Community-Fork von AutoGen, hat etwa 4.900 Sterne und steht unter Apache-2.0. Die häufig AG2 zugeschriebene Zahl von rund 60.000 gehört tatsächlich zum ursprünglichen Repository `microsoft/autogen`, das archiviert ist. Der Fork wird aktiv entwickelt, ist aber weit kleiner als gemeinhin berichtet.',
             },
           },
           {
@@ -1263,7 +1263,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Tools & Interfaces',
     title: 'Mejor framework de agentes de IA 2026: LangGraph, CrewAI o n8n',
     seoTitle: 'Mejor framework de agentes de IA 2026',
-    metaDescription: 'LangGraph tiene 40,6k estrellas y licencia MIT, CrewAI es gratis hasta 50 ejecuciones al mes, n8n Cloud desde 20 euros. AutoGen está en modo mantenimiento.',
+    metaDescription: 'LangGraph tiene 40,6k estrellas y licencia MIT, CrewAI es gratis hasta 50 ejecuciones al mes, n8n Cloud desde 20 euros. AutoGen está archivado.',
     educationalLevel: 'Advanced',
     audience: 'Desarrolladores que construyen flujos de agentes de IA de varios pasos',
     affiliateDisclosure: true,
@@ -1278,19 +1278,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'n8n agente IA',
       'comparativa orquestación de agentes',
     ],
-    leadAnswerBlock: '**LangGraph es la mejor opción para agentes en producción que necesitan estado explícito y auditabilidad, con licencia MIT y 40,6k estrellas en GitHub. CrewAI es la vía más rápida a un prototipo multiagente funcional, gratis hasta 50 ejecuciones en la nube al mes. Si su equipo trabaja sobre el stack de Microsoft, use Microsoft Agent Framework en lugar de AutoGen: AutoGen entró en modo mantenimiento en 2026 y su propio README indica ahora a los nuevos usuarios que empiecen por Agent Framework. n8n es la opción para equipos donde no todo el mundo escribe Python, con Cloud desde 20 euros al mes, y es el único de estos con un programa de afiliados verificable.**',
+    leadAnswerBlock: '**LangGraph es la mejor opción para agentes en producción que necesitan estado explícito y auditabilidad, con licencia MIT y 40,6k estrellas en GitHub. CrewAI es la vía más rápida a un prototipo multiagente funcional, gratis hasta 50 ejecuciones en la nube al mes. Si su equipo trabaja sobre el stack de Microsoft, use Microsoft Agent Framework en lugar de AutoGen: AutoGen está archivado y su propio README indica ahora a los nuevos usuarios que empiecen por Agent Framework. n8n es la opción para equipos donde no todo el mundo escribe Python, con Cloud desde 20 euros al mes, y es el único de estos con un programa de afiliados verificable.**',
     quickAnswerTop: {
       question: '¿Qué framework de agentes de IA es mejor en 2026?',
-      answer: '**LangGraph para control en producción, CrewAI para llegar rápido al primer prototipo, Microsoft Agent Framework para equipos del stack de Microsoft, y n8n cuando quienes construyen los flujos no son ingenieros.** Lo más importante que hay que saber este año es que Microsoft AutoGen ya no es la respuesta de Microsoft. Su repositorio lleva un aviso de modo mantenimiento que indica que no recibirá nuevas funciones, y remite a los nuevos usuarios a Microsoft Agent Framework. Cualquier comparativa que siga recomendando AutoGen a equipos de Azure no se ha revisado desde ese cambio.',
+      answer: '**LangGraph para control en producción, CrewAI para llegar rápido al primer prototipo, Microsoft Agent Framework para equipos del stack de Microsoft, y n8n cuando quienes construyen los flujos no son ingenieros.** Lo más importante que hay que saber este año es que Microsoft AutoGen ya no es la respuesta de Microsoft. Su repositorio está archivado y avisa de que Microsoft no ofrece correcciones de errores ni de seguridad, nuevas funciones ni soporte; además, remite a los nuevos usuarios a Microsoft Agent Framework. Cualquier comparativa que siga recomendando AutoGen a equipos de Azure no se ha revisado desde ese cambio.',
       bullets: [
         '**Mejor para agentes en producción:** LangGraph — 40,6k estrellas, MIT, grafos de estado explícitos con checkpointing e interrupciones',
         '**Prototipo más rápido:** CrewAI — 57,7k estrellas, MIT, agentes por roles, plan gratuito de 50 ejecuciones al mes',
         '**Mejor para el stack de Microsoft:** Microsoft Agent Framework — MIT, .NET, Python y Go, sucesor oficial de AutoGen',
         '**Mejor para no ingenieros:** n8n — 202,7k estrellas, lienzo visual, Cloud desde 20 euros al mes con facturación anual',
-        '**No empiece nada nuevo con AutoGen** — está en modo mantenimiento y gestionado por la comunidad desde 2026',
+        '**No empiece nada nuevo con AutoGen** — está archivado y sin mantenimiento',
         '**Sáltese los cuatro** si tiene un agente que hace una o dos llamadas a herramientas: un bucle simple es más fácil de depurar',
       ],
-      updatedDate: '2026-08-28',
+      updatedDate: '2026-12-13',
     },
     toc: [
       { label: 'Puntos clave', anchor: 'tldr' },
@@ -1324,7 +1324,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**LangGraph** — 40,6k estrellas en GitHub, MIT. Basado en grafos y orientado al código, creado por el equipo de LangChain para agentes con estado, con checkpointing e interrupciones para intervención humana. La biblioteca es gratuita; LangSmith y la plataforma de despliegue son la capa de pago.',
           '**CrewAI** — 57,7k estrellas, MIT. Abstracciones por roles de Agent, Task y Crew que ponen en marcha una canalización multiagente rápidamente. El plan Basic en la nube es gratuito con 50 ejecuciones de flujo al mes; Enterprise tiene precio personalizado sin cifra publicada.',
           '**Microsoft Agent Framework** — 13,2k estrellas, MIT, con soporte para .NET, Python y Go. Microsoft lo describe como el sucesor listo para empresa de AutoGen, con una guía oficial de migración. Python 1.16.0 se publicó el 28 de agosto de 2026.',
-          '**AutoGen está en modo mantenimiento.** Su README afirma con claridad que "no recibirá nuevas funciones ni mejoras y pasa a estar gestionado por la comunidad" y dirige a los nuevos usuarios a Microsoft Agent Framework. Su último commit sustancial es de abril de 2026.',
+          '**AutoGen está archivado.** Su README indica que Microsoft ya no lo mantiene activamente y dirige a los nuevos usuarios a Microsoft Agent Framework. Su último commit de código es de marzo de 2026.',
           '**AG2 no es el gigante que suele describirse.** El fork comunitario tiene 4,9k estrellas y licencia Apache-2.0, no el proyecto MIT de 60k estrellas que describen algunas comparativas. Esa cifra de 60k pertenece a `microsoft/autogen`, no al fork.',
           '**n8n** — 202,7k estrellas, pero bajo la Sustainable Use License, que es de código disponible y no código abierto aprobado por la OSI. Cloud empieza en 20 euros al mes con facturación anual para 2.500 ejecuciones; Business cuesta 667 euros.',
           '**Solo n8n tiene un programa de afiliados verificable:** 30 % de los ingresos netos por referidos de Cloud durante 12 meses, pagado mensualmente por PayPal a partir de 100 euros de saldo, con publicidad de pago expresamente prohibida. PromptQuorum no está inscrito y no gana nada con esta página.',
@@ -1394,7 +1394,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Muchas comparativas incluyen AutoGen o AG2 como cuarto contendiente con unas 60k estrellas. Esa cifra pertenece a `microsoft/autogen`, que está en modo mantenimiento, mientras que el fork comunitario AG2 tiene 4,9k estrellas. Ninguno es una opción segura por defecto para trabajo nuevo en 2026 — véase la sección sobre AutoGen más abajo.',
+            text: 'Muchas comparativas incluyen AutoGen o AG2 como cuarto contendiente con unas 60k estrellas. Esa cifra pertenece a `microsoft/autogen`, que está archivado, mientras que el fork comunitario AG2 tiene 4,9k estrellas. Ninguno es una opción segura por defecto para trabajo nuevo en 2026 — véase la sección sobre AutoGen más abajo.',
           },
         ],
       },
@@ -1606,11 +1606,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       autogenStatus: {
         id: 'autogen-status',
         title: 'Qué pasó con AutoGen y AG2',
-        content: '**No empiece trabajo nuevo con AutoGen, y desconfíe de cualquier guía que aún lo recomiende.** El repositorio `microsoft/autogen` lleva un aviso de modo mantenimiento que indica que AutoGen "no recibirá nuevas funciones ni mejoras y pasa a estar gestionado por la comunidad", y dirige a los nuevos usuarios a Microsoft Agent Framework. Microsoft publica una guía formal de migración para los usuarios existentes.\n\nEl repositorio sigue mostrando 60,7k estrellas, y esa cifra es el origen de un error extendido. Varias comparativas atribuyen unas 60k estrellas a **AG2**, el fork comunitario, y lo presentan como la continuación floreciente. En realidad AG2 tiene 4,9k estrellas y licencia Apache-2.0, no MIT. Está genuinamente activo — recibió cambios el mismo día en que lo comprobamos y acumula muchas menos incidencias abiertas que el original — pero es un proyecto bastante más pequeño de lo que dan a entender esos textos.\n\nHay además una sutileza de licencias que conviene conocer: el repositorio de AutoGen incluye dos archivos de licencia. `LICENSE-CODE` es MIT y cubre el código, mientras que `LICENSE` es Creative Commons Attribution 4.0 y cubre el contenido que no es código. Los metadatos del repositorio informan de la licencia Creative Commons, y por eso algunas tablas muestran AutoGen con una licencia de contenido.',
+        content: '**No empiece trabajo nuevo con AutoGen, y desconfíe de cualquier guía que aún lo recomiende.** El repositorio `microsoft/autogen` está archivado y avisa de que Microsoft no ofrece correcciones de errores ni de seguridad, nuevas funciones ni soporte; además, dirige a los nuevos usuarios a Microsoft Agent Framework. Microsoft publica una guía formal de migración para los usuarios existentes.\n\nEl repositorio sigue mostrando 60,7k estrellas, y esa cifra es el origen de un error extendido. Varias comparativas atribuyen unas 60k estrellas a **AG2**, el fork comunitario, y lo presentan como la continuación floreciente. En realidad AG2 tiene 4,9k estrellas y licencia Apache-2.0, no MIT. Está genuinamente activo — recibió cambios el mismo día en que lo comprobamos y acumula muchas menos incidencias abiertas que el original — pero es un proyecto bastante más pequeño de lo que dan a entender esos textos.\n\nHay además una sutileza de licencias que conviene conocer: el repositorio de AutoGen incluye dos archivos de licencia. `LICENSE-CODE` es MIT y cubre el código, mientras que `LICENSE` es Creative Commons Attribution 4.0 y cubre el contenido que no es código. Los metadatos del repositorio informan de la licencia Creative Commons, y por eso algunas tablas muestran AutoGen con una licencia de contenido.',
         callouts: [
           {
             type: 'warning',
-            text: 'Si un tutorial, una comparativa o una oferta de empleo dice "AutoGen", determine a qué se refiere: Microsoft AutoGen en modo mantenimiento, el fork AG2, o Microsoft Agent Framework. Los tres aparecen con nombres parecidos y solo dos son puntos de partida razonables para trabajo nuevo.',
+            text: 'Si un tutorial, una comparativa o una oferta de empleo dice "AutoGen", determine a qué se refiere: el Microsoft AutoGen archivado, el fork AG2, o Microsoft Agent Framework. Los tres aparecen con nombres parecidos y solo dos son puntos de partida razonables para trabajo nuevo.',
           },
         ],
         note: 'Migre de AutoGen a Microsoft Agent Framework con la guía oficial si está en el stack de Microsoft. AG2 sigue siendo una opción razonable solo si quiere específicamente el patrón de agentes conversables y acepta un proyecto pequeño.',
@@ -1675,7 +1675,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Recomendar AutoGen a equipos del stack de Microsoft',
-            whyItMatters: 'AutoGen está en modo mantenimiento y su propio README indica a los nuevos usuarios que empiecen por Microsoft Agent Framework. Los consejos en sentido contrario son anteriores al cambio y hoy envían equipos a un proyecto que no recibirá nuevas funciones.',
+            whyItMatters: 'AutoGen está archivado y su propio README indica a los nuevos usuarios que empiecen por Microsoft Agent Framework. Los consejos en sentido contrario son anteriores al cambio y hoy envían equipos a un proyecto que no recibirá nuevas funciones.',
           },
           {
             title: 'Citar AG2 como un proyecto de 60k estrellas',
@@ -1711,8 +1711,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Preguntas frecuentes',
         faqs: [
             { q: '¿Cuál es el mejor framework de agentes de IA en 2026?', a: 'LangGraph para agentes en producción que necesitan estado explícito y auditabilidad, CrewAI para la vía más rápida a un prototipo funcional, Microsoft Agent Framework para equipos de .NET y Azure, y n8n donde los flujos los construyen personas no técnicas. No hay un único ganador porque cada uno resuelve una restricción distinta.' },
-            { q: '¿Se sigue manteniendo Microsoft AutoGen?', a: 'No en el sentido de desarrollo activo. El repositorio lleva un aviso de modo mantenimiento que indica que AutoGen no recibirá nuevas funciones ni mejoras y pasa a estar gestionado por la comunidad, y dirige a los nuevos usuarios a Microsoft Agent Framework. Sus últimos commits sustanciales son de principios de 2026. Microsoft publica una guía oficial de migración de AutoGen a Agent Framework.' },
-            { q: '¿Cuántas estrellas de GitHub tiene AG2?', a: 'AG2, el fork comunitario de AutoGen, tiene unas 4.900 estrellas y licencia Apache-2.0. La cifra de unas 60.000 que suele atribuírsele pertenece en realidad al repositorio original `microsoft/autogen`, que está en modo mantenimiento. El fork se desarrolla activamente, pero es mucho más pequeño de lo que se suele informar.' },
+            { q: '¿Se sigue manteniendo Microsoft AutoGen?', a: 'No en el sentido de desarrollo activo. El repositorio está archivado y avisa de que Microsoft no ofrece correcciones de errores ni de seguridad, nuevas funciones ni soporte; además, dirige a los nuevos usuarios a Microsoft Agent Framework. Sus últimos commits sustanciales son de principios de 2026. Microsoft publica una guía oficial de migración de AutoGen a Agent Framework.' },
+            { q: '¿Cuántas estrellas de GitHub tiene AG2?', a: 'AG2, el fork comunitario de AutoGen, tiene unas 4.900 estrellas y licencia Apache-2.0. La cifra de unas 60.000 que suele atribuírsele pertenece en realidad al repositorio original `microsoft/autogen`, que está archivado. El fork se desarrolla activamente, pero es mucho más pequeño de lo que se suele informar.' },
             { q: '¿LangGraph es gratuito?', a: 'Sí. La biblioteca LangGraph tiene licencia MIT y es gratuita para autoalojar sin límites de ejecución. La capa de pago son LangSmith y la plataforma de despliegue: un nivel Developer a 0 $ por puesto con hasta 5.000 trazas base al mes, Plus a 39 $ por puesto y mes con hasta 10.000, y precios Enterprise personalizados. El cómputo y el almacenamiento por encima de la cuota se facturan aparte.' },
             { q: '¿Cuánto cuesta CrewAI?', a: 'La biblioteca CrewAI tiene licencia MIT y es gratuita. Su plan alojado Basic es gratuito e incluye 50 ejecuciones de flujo al mes con editor visual e integración con GitHub. Por encima solo existe un nivel Enterprise y CrewAI no publica cifra alguna, así que hay que contactar con ventas.' },
             { q: '¿n8n es código abierto?', a: 'No en el sentido de la OSI. n8n usa la Sustainable Use License, que hace el código disponible y la Community Edition gratuita para autoalojar, pero restringe revender n8n en sí. LangGraph, CrewAI y Microsoft Agent Framework tienen licencia MIT, que no impone esa restricción. Lea el texto de la licencia antes de construir un producto comercial sobre n8n.' },
@@ -1727,7 +1727,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Use LangGraph si** va a poner en producción un agente que debe ser auditable y reanudable — siguiente paso: modele su flujo como un grafo antes de escribir código de agente, porque ese paso de diseño es todo el valor.',
           '**Use CrewAI si** lo que más importa es la velocidad hasta un prototipo funcional — siguiente paso: empiece con las 50 ejecuciones del nivel Basic gratuito y compruebe si la abstracción de roles encaja con su problema.',
-          '**Use Microsoft Agent Framework si** trabaja con .NET o Azure — siguiente paso: si hoy está en AutoGen, siga la guía oficial de migración en lugar de permanecer en un proyecto en modo mantenimiento.',
+          '**Use Microsoft Agent Framework si** trabaja con .NET o Azure — siguiente paso: si hoy está en AutoGen, siga la guía oficial de migración en lugar de permanecer en un proyecto archivado.',
           '**Use n8n si** los flujos los construyen personas no técnicas — siguiente paso: lea primero la Sustainable Use License si pretende construir un producto comercial encima.',
           '**Sáltese los cuatro si** tiene un agente y una o dos herramientas — siguiente paso: escriba el bucle de llamada a funciones directamente y reconsidérelo cuando de verdad necesite ramificación o estado reanudable.',
         ],
@@ -1739,7 +1739,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Repositorio de LangGraph](https://github.com/langchain-ai/langgraph) — Número de estrellas y licencia MIT, leídos de la API de GitHub el 28 de agosto de 2026.',
           '[Repositorio de CrewAI](https://github.com/crewAIInc/crewAI) — Número de estrellas y licencia MIT.',
-          '[Repositorio de Microsoft AutoGen](https://github.com/microsoft/autogen) — El aviso de modo mantenimiento, la remisión a Microsoft Agent Framework y los archivos LICENSE y LICENSE-CODE.',
+          '[Repositorio de Microsoft AutoGen](https://github.com/microsoft/autogen) — El aviso de archivo, la remisión a Microsoft Agent Framework y los archivos LICENSE y LICENSE-CODE.',
           '[Repositorio de Microsoft Agent Framework](https://github.com/microsoft/agent-framework) — Estrellas, licencia MIT, soporte de .NET, Python y Go, y la versión Python 1.16.0 del 28 de agosto de 2026.',
           '[Repositorio de AG2](https://github.com/ag2ai/ag2) — El fork comunitario de AutoGen: 4,9k estrellas y licencia Apache-2.0, en contra de la cifra de 60k que suele citarse.',
           '[Repositorio de n8n](https://github.com/n8n-io/n8n) — Número de estrellas y la marca de licencia no estándar correspondiente a la Sustainable Use License.',
@@ -1764,9 +1764,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'Mejor framework de agentes de IA 2026: LangGraph, CrewAI o n8n',
-      description: 'Compara LangGraph, CrewAI, Microsoft Agent Framework y n8n para orquestación de agentes, con estrellas, licencias y precios verificados, y el paso de AutoGen a modo mantenimiento.',
+      description: 'Compara LangGraph, CrewAI, Microsoft Agent Framework y n8n para orquestación de agentes, con estrellas, licencias y precios verificados, y el archivo de AutoGen.',
       datePublished: '2026-08-28',
-      dateModified: '2026-08-28',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/es/local-llms/best-ai-agent-framework',
       inLanguage: 'es',
       proficiencyLevel: 'Advanced',
@@ -1802,7 +1802,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿Se sigue manteniendo Microsoft AutoGen?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'No en el sentido de desarrollo activo. El repositorio lleva un aviso de modo mantenimiento que indica que AutoGen no recibirá nuevas funciones ni mejoras y pasa a estar gestionado por la comunidad, y dirige a los nuevos usuarios a Microsoft Agent Framework. Sus últimos commits sustanciales son de principios de 2026. Microsoft publica una guía oficial de migración de AutoGen a Agent Framework.',
+              'text': 'No en el sentido de desarrollo activo. El repositorio está archivado y avisa de que Microsoft no ofrece correcciones de errores ni de seguridad, nuevas funciones ni soporte; además, dirige a los nuevos usuarios a Microsoft Agent Framework. Sus últimos commits sustanciales son de principios de 2026. Microsoft publica una guía oficial de migración de AutoGen a Agent Framework.',
             },
           },
           {
@@ -1810,7 +1810,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': '¿Cuántas estrellas de GitHub tiene AG2?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'AG2, el fork comunitario de AutoGen, tiene unas 4.900 estrellas y licencia Apache-2.0. La cifra de unas 60.000 que suele atribuírsele pertenece en realidad al repositorio original `microsoft/autogen`, que está en modo mantenimiento. El fork se desarrolla activamente, pero es mucho más pequeño de lo que se suele informar.',
+              'text': 'AG2, el fork comunitario de AutoGen, tiene unas 4.900 estrellas y licencia Apache-2.0. La cifra de unas 60.000 que suele atribuírsele pertenece en realidad al repositorio original `microsoft/autogen`, que está archivado. El fork se desarrolla activamente, pero es mucho más pequeño de lo que se suele informar.',
             },
           },
           {
@@ -1885,7 +1885,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Tools & Interfaces',
     title: 'Meilleur framework d\'agents IA 2026 : LangGraph, CrewAI ou n8n',
     seoTitle: 'Meilleur framework d\'agents IA 2026',
-    metaDescription: 'LangGraph compte 40,6k etoiles sous licence MIT, CrewAI est gratuit jusqu\'a 50 executions par mois, n8n Cloud demarre a 20 euros. AutoGen est en mode maintenance. Verifie en aout 2026.',
+    metaDescription: 'LangGraph compte 40,6k etoiles sous licence MIT, CrewAI est gratuit jusqu\'a 50 executions par mois, n8n Cloud demarre a 20 euros. AutoGen est archive. Verifie en aout 2026.',
     educationalLevel: 'Advanced',
     audience: 'Developpeurs construisant des flux d\'agents IA en plusieurs etapes',
     affiliateDisclosure: true,
@@ -1900,19 +1900,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'n8n agent IA',
       'comparatif orchestration d\'agents',
     ],
-    leadAnswerBlock: '**LangGraph est le meilleur choix pour des agents en production exigeant un etat explicite et de la tracabilite, sous licence MIT avec 40,6k etoiles GitHub. CrewAI est la voie la plus rapide vers un prototype multi-agents fonctionnel, gratuit jusqu\'a 50 executions cloud par mois. Si votre equipe travaille sur la pile Microsoft, utilisez Microsoft Agent Framework plutot qu\'AutoGen : AutoGen est passe en mode maintenance en 2026 et son propre README oriente desormais les nouveaux utilisateurs vers Agent Framework. n8n est l\'option pour les equipes ou tout le monde n\'ecrit pas de Python, avec Cloud a partir de 20 euros par mois, et c\'est le seul de ces outils dote d\'un programme d\'affiliation verifiable.**',
+    leadAnswerBlock: '**LangGraph est le meilleur choix pour des agents en production exigeant un etat explicite et de la tracabilite, sous licence MIT avec 40,6k etoiles GitHub. CrewAI est la voie la plus rapide vers un prototype multi-agents fonctionnel, gratuit jusqu\'a 50 executions cloud par mois. Si votre equipe travaille sur la pile Microsoft, utilisez Microsoft Agent Framework plutot qu\'AutoGen : AutoGen est desormais archive et son propre README oriente desormais les nouveaux utilisateurs vers Agent Framework. n8n est l\'option pour les equipes ou tout le monde n\'ecrit pas de Python, avec Cloud a partir de 20 euros par mois, et c\'est le seul de ces outils dote d\'un programme d\'affiliation verifiable.**',
     quickAnswerTop: {
       question: 'Quel framework d\'agents IA est le meilleur en 2026 ?',
-      answer: '**LangGraph pour le controle en production, CrewAI pour arriver vite au premier prototype, Microsoft Agent Framework pour les equipes Microsoft, et n8n quand ce ne sont pas des ingenieurs qui construisent les flux.** Le point le plus important cette annee : Microsoft AutoGen n\'est plus la reponse de Microsoft. Son depot porte un bandeau de mode maintenance indiquant qu\'il ne recevra plus de nouvelles fonctionnalites, et renvoie les nouveaux utilisateurs vers Microsoft Agent Framework. Tout comparatif recommandant encore AutoGen aux equipes Azure n\'a pas ete reverifie depuis ce changement.',
+      answer: '**LangGraph pour le controle en production, CrewAI pour arriver vite au premier prototype, Microsoft Agent Framework pour les equipes Microsoft, et n8n quand ce ne sont pas des ingenieurs qui construisent les flux.** Le point le plus important cette annee : Microsoft AutoGen n\'est plus la reponse de Microsoft. Son depot est archive et signale que Microsoft ne fournit plus de correctifs de bugs ou de securite, de nouvelles fonctionnalites ni de support ; il renvoie les nouveaux utilisateurs vers Microsoft Agent Framework. Tout comparatif recommandant encore AutoGen aux equipes Azure n\'a pas ete reverifie depuis ce changement.',
       bullets: [
         '**Meilleur pour les agents en production :** LangGraph — 40,6k etoiles, MIT, graphes d\'etat explicites avec points de reprise et interruptions',
         '**Prototype le plus rapide :** CrewAI — 57,7k etoiles, MIT, agents par roles, offre gratuite de 50 executions par mois',
         '**Meilleur pour la pile Microsoft :** Microsoft Agent Framework — MIT, .NET, Python et Go, successeur officiel d\'AutoGen',
         '**Meilleur pour les non-developpeurs :** n8n — 202,7k etoiles, canevas visuel, Cloud a partir de 20 euros par mois en facturation annuelle',
-        '**Ne demarrez rien de neuf sur AutoGen** — il est en mode maintenance et gere par la communaute depuis 2026',
+        '**Ne demarrez rien de neuf sur AutoGen** — il est archive et n\'est plus maintenu',
         '**Passez votre chemin pour les quatre** si vous avez un agent effectuant un ou deux appels d\'outils : une simple boucle se debogue plus facilement',
       ],
-      updatedDate: '2026-08-28',
+      updatedDate: '2026-12-13',
     },
     toc: [
       { label: 'Points cles', anchor: 'tldr' },
@@ -1946,7 +1946,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**LangGraph** — 40,6k etoiles GitHub, MIT. Base sur les graphes et oriente code, concu par l\'equipe LangChain pour des agents a etat avec points de reprise et interruptions pour intervention humaine. La bibliotheque est gratuite ; LangSmith et la plateforme de deploiement constituent la couche payante.',
           '**CrewAI** — 57,7k etoiles, MIT. Abstractions par roles Agent, Task et Crew qui mettent rapidement en route un pipeline multi-agents. L\'offre cloud Basic est gratuite avec 50 executions de flux par mois ; Enterprise est sur devis, sans montant publie.',
           '**Microsoft Agent Framework** — 13,2k etoiles, MIT, avec prise en charge de .NET, Python et Go. Microsoft le decrit comme le successeur pret pour l\'entreprise d\'AutoGen, avec un guide de migration officiel. Python 1.16.0 est paru le 28 aout 2026.',
-          '**AutoGen est en mode maintenance.** Son README indique clairement qu\'il « ne recevra plus de nouvelles fonctionnalites ni d\'ameliorations et sera desormais gere par la communaute » et oriente les nouveaux utilisateurs vers Microsoft Agent Framework. Son dernier commit substantiel date d\'avril 2026.',
+          '**AutoGen est archive.** Son README indique que Microsoft ne le maintient plus activement et oriente les nouveaux utilisateurs vers Microsoft Agent Framework. Son dernier commit de code date de mars 2026.',
           '**AG2 n\'est pas le geant qu\'on decrit souvent.** Le fork communautaire compte 4,9k etoiles sous licence Apache-2.0, et non le projet MIT a 60k etoiles que decrivent certains comparatifs. Ce chiffre de 60k appartient a `microsoft/autogen`, pas au fork.',
           '**n8n** — 202,7k etoiles, mais sous la Sustainable Use License, a source disponible et non open source approuve par l\'OSI. Cloud demarre a 20 euros par mois en facturation annuelle pour 2 500 executions ; Business coute 667 euros.',
           '**Seul n8n dispose d\'un programme d\'affiliation verifiable :** 30 % des revenus nets sur les parrainages Cloud pendant 12 mois, verses mensuellement par PayPal au-dela de 100 euros de solde, la publicite payante etant expressement interdite. PromptQuorum n\'y est pas inscrit et ne gagne rien sur cette page.',
@@ -2016,7 +2016,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'De nombreux comparatifs presentent AutoGen ou AG2 comme un quatrieme concurrent avec environ 60k etoiles. Ce chiffre appartient a `microsoft/autogen`, qui est en mode maintenance, tandis que le fork communautaire AG2 compte 4,9k etoiles. Aucun des deux n\'est un choix par defaut sur pour un nouveau projet en 2026 — voir la section AutoGen ci-dessous.',
+            text: 'De nombreux comparatifs presentent AutoGen ou AG2 comme un quatrieme concurrent avec environ 60k etoiles. Ce chiffre appartient a `microsoft/autogen`, qui est archive, tandis que le fork communautaire AG2 compte 4,9k etoiles. Aucun des deux n\'est un choix par defaut sur pour un nouveau projet en 2026 — voir la section AutoGen ci-dessous.',
           },
         ],
       },
@@ -2228,11 +2228,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       autogenStatus: {
         id: 'autogen-status',
         title: 'Ce qu\'AutoGen et AG2 sont devenus',
-        content: '**Ne demarrez rien de neuf sur AutoGen, et mefiez-vous de tout guide qui le recommande encore.** Le depot `microsoft/autogen` porte un bandeau de mode maintenance indiquant qu\'AutoGen « ne recevra plus de nouvelles fonctionnalites ni d\'ameliorations et sera desormais gere par la communaute », et oriente les nouveaux utilisateurs vers Microsoft Agent Framework. Microsoft publie un guide de migration formel pour les utilisateurs existants.\n\nLe depot affiche toujours 60,7k etoiles, et ce chiffre est a l\'origine d\'une erreur repandue. Plusieurs comparatifs attribuent environ 60k etoiles a **AG2**, le fork communautaire, et le presentent comme la continuation florissante. En realite AG2 compte 4,9k etoiles sous licence Apache-2.0, et non MIT. Il est veritablement actif — il a recu des modifications le jour meme de notre verification et affiche bien moins de tickets ouverts que l\'original — mais c\'est un projet nettement plus petit que ne le laissent entendre ces textes.\n\nUne subtilite de licence merite aussi d\'etre connue : le depot AutoGen livre deux fichiers de licence. `LICENSE-CODE` est MIT et couvre le code, tandis que `LICENSE` est Creative Commons Attribution 4.0 et couvre le contenu non logiciel. Les metadonnees du depot remontent la licence Creative Commons, ce qui explique que certains tableaux affichent AutoGen avec une licence de contenu.',
+        content: '**Ne demarrez rien de neuf sur AutoGen, et mefiez-vous de tout guide qui le recommande encore.** Le depot `microsoft/autogen` est archive et signale que Microsoft ne fournit plus de correctifs de bugs ou de securite, de nouvelles fonctionnalites ni de support ; il oriente les nouveaux utilisateurs vers Microsoft Agent Framework. Microsoft publie un guide de migration formel pour les utilisateurs existants.\n\nLe depot affiche toujours 60,7k etoiles, et ce chiffre est a l\'origine d\'une erreur repandue. Plusieurs comparatifs attribuent environ 60k etoiles a **AG2**, le fork communautaire, et le presentent comme la continuation florissante. En realite AG2 compte 4,9k etoiles sous licence Apache-2.0, et non MIT. Il est veritablement actif — il a recu des modifications le jour meme de notre verification et affiche bien moins de tickets ouverts que l\'original — mais c\'est un projet nettement plus petit que ne le laissent entendre ces textes.\n\nUne subtilite de licence merite aussi d\'etre connue : le depot AutoGen livre deux fichiers de licence. `LICENSE-CODE` est MIT et couvre le code, tandis que `LICENSE` est Creative Commons Attribution 4.0 et couvre le contenu non logiciel. Les metadonnees du depot remontent la licence Creative Commons, ce qui explique que certains tableaux affichent AutoGen avec une licence de contenu.',
         callouts: [
           {
             type: 'warning',
-            text: 'Si un tutoriel, un comparatif ou une offre d\'emploi dit « AutoGen », determinez de quoi il s\'agit : Microsoft AutoGen en mode maintenance, le fork AG2, ou Microsoft Agent Framework. Les trois apparaissent sous des noms voisins et seuls deux constituent des points de depart raisonnables pour un nouveau projet.',
+            text: 'Si un tutoriel, un comparatif ou une offre d\'emploi dit « AutoGen », determinez de quoi il s\'agit : Microsoft AutoGen (archive), le fork AG2, ou Microsoft Agent Framework. Les trois apparaissent sous des noms voisins et seuls deux constituent des points de depart raisonnables pour un nouveau projet.',
           },
         ],
         note: 'Migrez d\'AutoGen vers Microsoft Agent Framework via le guide officiel si vous etes sur la pile Microsoft. AG2 ne reste un choix raisonnable que si vous voulez specifiquement le motif des agents conversables et acceptez un petit projet.',
@@ -2297,7 +2297,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Recommander AutoGen aux equipes Microsoft',
-            whyItMatters: 'AutoGen est en mode maintenance et son propre README oriente les nouveaux utilisateurs vers Microsoft Agent Framework. Les conseils contraires sont anterieurs a ce changement et envoient aujourd\'hui les equipes vers un projet qui ne recevra plus de nouvelles fonctionnalites.',
+            whyItMatters: 'AutoGen est archive et son propre README oriente les nouveaux utilisateurs vers Microsoft Agent Framework. Les conseils contraires sont anterieurs a ce changement et envoient aujourd\'hui les equipes vers un projet qui ne recevra plus de nouvelles fonctionnalites.',
           },
           {
             title: 'Citer AG2 comme un projet a 60k etoiles',
@@ -2333,8 +2333,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Questions frequentes',
         faqs: [
             { q: 'Quel est le meilleur framework d\'agents IA en 2026 ?', a: 'LangGraph pour les agents en production exigeant un etat explicite et de la tracabilite, CrewAI pour la voie la plus rapide vers un prototype fonctionnel, Microsoft Agent Framework pour les equipes .NET et Azure, et n8n la ou ce sont des non-developpeurs qui construisent les flux. Il n\'y a pas de vainqueur unique, chacun repondant a une contrainte differente.' },
-            { q: 'Microsoft AutoGen est-il encore maintenu ?', a: 'Pas au sens d\'un developpement actif. Le depot porte un bandeau de mode maintenance indiquant qu\'AutoGen ne recevra plus de nouvelles fonctionnalites ni d\'ameliorations et sera desormais gere par la communaute, et il oriente les nouveaux utilisateurs vers Microsoft Agent Framework. Ses derniers commits substantiels datent du debut 2026. Microsoft publie un guide de migration officiel d\'AutoGen vers Agent Framework.' },
-            { q: 'Combien d\'etoiles GitHub compte AG2 ?', a: 'AG2, le fork communautaire d\'AutoGen, compte environ 4 900 etoiles sous licence Apache-2.0. Le chiffre d\'environ 60 000 qu\'on lui attribue souvent appartient en realite au depot original `microsoft/autogen`, qui est en mode maintenance. Le fork est activement developpe, mais bien plus petit qu\'on ne le rapporte.' },
+            { q: 'Microsoft AutoGen est-il encore maintenu ?', a: 'Pas au sens d\'un developpement actif. Le depot est archive et signale que Microsoft ne fournit plus de correctifs de bugs ou de securite, de nouvelles fonctionnalites ni de support ; il oriente les nouveaux utilisateurs vers Microsoft Agent Framework. Ses derniers commits substantiels datent du debut 2026. Microsoft publie un guide de migration officiel d\'AutoGen vers Agent Framework.' },
+            { q: 'Combien d\'etoiles GitHub compte AG2 ?', a: 'AG2, le fork communautaire d\'AutoGen, compte environ 4 900 etoiles sous licence Apache-2.0. Le chiffre d\'environ 60 000 qu\'on lui attribue souvent appartient en realite au depot original `microsoft/autogen`, qui est archive. Le fork est activement developpe, mais bien plus petit qu\'on ne le rapporte.' },
             { q: 'LangGraph est-il gratuit ?', a: 'Oui. La bibliotheque LangGraph est sous licence MIT et gratuite a auto-heberger, sans limite d\'executions. La couche payante, ce sont LangSmith et la plateforme de deploiement : une offre Developer a 0 $ par siege avec jusqu\'a 5 000 traces de base par mois, Plus a 39 $ par siege et par mois avec jusqu\'a 10 000, et des tarifs Enterprise sur devis. Le calcul et le stockage au-dela du quota sont factures a part.' },
             { q: 'Combien coute CrewAI ?', a: 'La bibliotheque CrewAI est sous licence MIT et gratuite. Son offre hebergee Basic est gratuite et inclut 50 executions de flux par mois avec un editeur visuel et l\'integration GitHub. Au-dela, seule une offre Enterprise existe et CrewAI n\'en publie aucun montant : il faut contacter le service commercial.' },
             { q: 'n8n est-il open source ?', a: 'Pas au sens de l\'OSI. n8n utilise la Sustainable Use License, qui rend le code consultable et la Community Edition gratuite a auto-heberger, mais qui restreint la revente de n8n lui-meme. LangGraph, CrewAI et Microsoft Agent Framework sont tous sous licence MIT, sans une telle restriction. Lisez le texte de la licence avant de batir un produit commercial sur n8n.' },
@@ -2349,7 +2349,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Utilisez LangGraph si** vous mettez en production un agent qui doit etre auditable et reprenable — etape suivante : modelisez votre flux en graphe avant d\'ecrire du code d\'agent, car cette etape de conception constitue toute la valeur.',
           '**Utilisez CrewAI si** la vitesse jusqu\'au prototype fonctionnel prime — etape suivante : demarrez sur les 50 executions de l\'offre Basic gratuite et verifiez si l\'abstraction par roles convient a votre probleme.',
-          '**Utilisez Microsoft Agent Framework si** vous etes sur .NET ou Azure — etape suivante : si vous etes actuellement sur AutoGen, suivez le guide de migration officiel plutot que de rester sur un projet en mode maintenance.',
+          '**Utilisez Microsoft Agent Framework si** vous etes sur .NET ou Azure — etape suivante : si vous etes actuellement sur AutoGen, suivez le guide de migration officiel plutot que de rester sur un projet archive.',
           '**Utilisez n8n si** ce sont des non-developpeurs qui construisent vos flux — etape suivante : lisez d\'abord la Sustainable Use License si vous comptez batir un produit commercial dessus.',
           '**Passez les quatre si** vous avez un agent et un ou deux outils — etape suivante : ecrivez la boucle d\'appel de fonctions directement et revoyez la question quand vous aurez vraiment besoin de ramifications ou d\'un etat reprenable.',
         ],
@@ -2361,7 +2361,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Depot LangGraph](https://github.com/langchain-ai/langgraph) — Nombre d\'etoiles et licence MIT, releves via l\'API GitHub le 28 aout 2026.',
           '[Depot CrewAI](https://github.com/crewAIInc/crewAI) — Nombre d\'etoiles et licence MIT.',
-          '[Depot Microsoft AutoGen](https://github.com/microsoft/autogen) — Le bandeau de mode maintenance, le renvoi vers Microsoft Agent Framework et les deux fichiers LICENSE et LICENSE-CODE.',
+          '[Depot Microsoft AutoGen](https://github.com/microsoft/autogen) — L\'avis d\'archivage, le renvoi vers Microsoft Agent Framework et les deux fichiers LICENSE et LICENSE-CODE.',
           '[Depot Microsoft Agent Framework](https://github.com/microsoft/agent-framework) — Etoiles, licence MIT, prise en charge de .NET, Python et Go, et la version Python 1.16.0 du 28 aout 2026.',
           '[Depot AG2](https://github.com/ag2ai/ag2) — Le fork communautaire d\'AutoGen : 4,9k etoiles et licence Apache-2.0, contredisant le chiffre de 60k souvent cite.',
           '[Depot n8n](https://github.com/n8n-io/n8n) — Nombre d\'etoiles et l\'indicateur de licence non standard correspondant a la Sustainable Use License.',
@@ -2386,9 +2386,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'Meilleur framework d\'agents IA 2026 : LangGraph, CrewAI ou n8n',
-      description: 'Compare LangGraph, CrewAI, Microsoft Agent Framework et n8n pour l\'orchestration d\'agents, avec etoiles, licences et tarifs verifies, ainsi que le passage d\'AutoGen en mode maintenance. Verifie en aout 2026.',
+      description: 'Compare LangGraph, CrewAI, Microsoft Agent Framework et n8n pour l\'orchestration d\'agents, avec etoiles, licences et tarifs verifies, ainsi que l\'archivage d\'AutoGen. Verifie en aout 2026.',
       datePublished: '2026-08-28',
-      dateModified: '2026-08-28',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/fr/local-llms/best-ai-agent-framework',
       inLanguage: 'fr',
       proficiencyLevel: 'Advanced',
@@ -2424,7 +2424,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Microsoft AutoGen est-il encore maintenu ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Pas au sens d\'un developpement actif. Le depot porte un bandeau de mode maintenance indiquant qu\'AutoGen ne recevra plus de nouvelles fonctionnalites ni d\'ameliorations et sera desormais gere par la communaute, et il oriente les nouveaux utilisateurs vers Microsoft Agent Framework. Ses derniers commits substantiels datent du debut 2026. Microsoft publie un guide de migration officiel d\'AutoGen vers Agent Framework.',
+              'text': 'Pas au sens d\'un developpement actif. Le depot est archive et signale que Microsoft ne fournit plus de correctifs de bugs ou de securite, de nouvelles fonctionnalites ni de support ; il oriente les nouveaux utilisateurs vers Microsoft Agent Framework. Ses derniers commits substantiels datent du debut 2026. Microsoft publie un guide de migration officiel d\'AutoGen vers Agent Framework.',
             },
           },
           {
@@ -2432,7 +2432,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Combien d\'etoiles GitHub compte AG2 ?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'AG2, le fork communautaire d\'AutoGen, compte environ 4 900 etoiles sous licence Apache-2.0. Le chiffre d\'environ 60 000 qu\'on lui attribue souvent appartient en realite au depot original `microsoft/autogen`, qui est en mode maintenance. Le fork est activement developpe, mais bien plus petit qu\'on ne le rapporte.',
+              'text': 'AG2, le fork communautaire d\'AutoGen, compte environ 4 900 etoiles sous licence Apache-2.0. Le chiffre d\'environ 60 000 qu\'on lui attribue souvent appartient en realite au depot original `microsoft/autogen`, qui est archive. Le fork est activement developpe, mais bien plus petit qu\'on ne le rapporte.',
             },
           },
           {
@@ -2507,7 +2507,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Tools & Interfaces',
     title: 'Melhor framework de agentes de IA 2026: LangGraph, CrewAI ou n8n',
     seoTitle: 'Melhor framework de agentes de IA 2026',
-    metaDescription: 'LangGraph tem 40,6 mil estrelas e licenca MIT, CrewAI e gratuito ate 50 execucoes por mes, n8n Cloud comeca em 20 euros. O AutoGen esta em modo manutencao.',
+    metaDescription: 'LangGraph tem 40,6 mil estrelas e licenca MIT, CrewAI e gratuito ate 50 execucoes por mes, n8n Cloud comeca em 20 euros. O AutoGen esta arquivado.',
     educationalLevel: 'Advanced',
     audience: 'Desenvolvedores que constroem fluxos de agentes de IA em varias etapas',
     affiliateDisclosure: true,
@@ -2522,19 +2522,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'n8n agente IA',
       'comparativo orquestracao de agentes',
     ],
-    leadAnswerBlock: '**O LangGraph e a melhor escolha para agentes em producao que precisam de estado explicito e auditabilidade, com licenca MIT e 40,6 mil estrelas no GitHub. O CrewAI e o caminho mais rapido ate um prototipo multiagente funcional, gratuito ate 50 execucoes na nuvem por mes. Se sua equipe trabalha na pilha da Microsoft, use o Microsoft Agent Framework em vez do AutoGen: o AutoGen entrou em modo manutencao em 2026 e o proprio README agora orienta novos usuarios a comecar pelo Agent Framework. O n8n e a opcao para equipes em que nem todos escrevem Python, com Cloud a partir de 20 euros por mes, e e o unico destes com programa de afiliados verificavel.**',
+    leadAnswerBlock: '**O LangGraph e a melhor escolha para agentes em producao que precisam de estado explicito e auditabilidade, com licenca MIT e 40,6 mil estrelas no GitHub. O CrewAI e o caminho mais rapido ate um prototipo multiagente funcional, gratuito ate 50 execucoes na nuvem por mes. Se sua equipe trabalha na pilha da Microsoft, use o Microsoft Agent Framework em vez do AutoGen: o AutoGen esta arquivado e o proprio README agora orienta novos usuarios a comecar pelo Agent Framework. O n8n e a opcao para equipes em que nem todos escrevem Python, com Cloud a partir de 20 euros por mes, e e o unico destes com programa de afiliados verificavel.**',
     quickAnswerTop: {
       question: 'Qual framework de agentes de IA e o melhor em 2026?',
-      answer: '**LangGraph para controle em producao, CrewAI para chegar rapido ao primeiro prototipo, Microsoft Agent Framework para equipes da pilha Microsoft e n8n quando quem constroi os fluxos nao e engenheiro.** O mais importante a saber neste ano e que o Microsoft AutoGen deixou de ser a resposta da Microsoft. Seu repositorio traz um aviso de modo manutencao informando que nao recebera novos recursos, e encaminha novos usuarios ao Microsoft Agent Framework. Qualquer comparativo que ainda recomende o AutoGen a equipes Azure nao foi reverificado desde essa mudanca.',
+      answer: '**LangGraph para controle em producao, CrewAI para chegar rapido ao primeiro prototipo, Microsoft Agent Framework para equipes da pilha Microsoft e n8n quando quem constroi os fluxos nao e engenheiro.** O mais importante a saber neste ano e que o Microsoft AutoGen deixou de ser a resposta da Microsoft. Seu repositorio esta arquivado e avisa que a Microsoft nao fornece correcoes de bugs ou de seguranca, novos recursos nem suporte; ele encaminha novos usuarios ao Microsoft Agent Framework. Qualquer comparativo que ainda recomende o AutoGen a equipes Azure nao foi reverificado desde essa mudanca.',
       bullets: [
         '**Melhor para agentes em producao:** LangGraph — 40,6 mil estrelas, MIT, grafos de estado explicitos com checkpoints e interrupcoes',
         '**Prototipo mais rapido:** CrewAI — 57,7 mil estrelas, MIT, agentes por papeis, plano gratuito de 50 execucoes por mes',
         '**Melhor para a pilha Microsoft:** Microsoft Agent Framework — MIT, .NET, Python e Go, sucessor oficial do AutoGen',
         '**Melhor para nao engenheiros:** n8n — 202,7 mil estrelas, tela visual, Cloud a partir de 20 euros por mes com cobranca anual',
-        '**Nao comece nada novo no AutoGen** — esta em modo manutencao e sob gestao da comunidade desde 2026',
+        '**Nao comece nada novo no AutoGen** — esta arquivado e sem manutencao',
         '**Dispense os quatro** se voce tem um agente fazendo uma ou duas chamadas de ferramenta: um laco simples e mais facil de depurar',
       ],
-      updatedDate: '2026-08-28',
+      updatedDate: '2026-12-13',
     },
     toc: [
       { label: 'Pontos principais', anchor: 'tldr' },
@@ -2565,7 +2565,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**LangGraph** — 40,6 mil estrelas no GitHub, MIT. Baseado em grafos e orientado a codigo, criado pela equipe do LangChain para agentes com estado, com checkpoints e interrupcoes para intervencao humana. A biblioteca e gratuita; LangSmith e a plataforma de implantacao sao a camada paga.',
           '**CrewAI** — 57,7 mil estrelas, MIT. Abstracoes por papeis de Agent, Task e Crew que colocam um pipeline multiagente em funcionamento rapidamente. O plano Basic na nuvem e gratuito com 50 execucoes de fluxo por mes; Enterprise tem preco sob medida, sem valor publicado.',
           '**Microsoft Agent Framework** — 13,2 mil estrelas, MIT, com suporte a .NET, Python e Go. A Microsoft o descreve como o sucessor pronto para empresa do AutoGen, com guia oficial de migracao. O Python 1.16.0 saiu em 28 de agosto de 2026.',
-          '**O AutoGen esta em modo manutencao.** Seu README afirma com clareza que "nao recebera novos recursos nem melhorias e passa a ser gerido pela comunidade" e encaminha novos usuarios ao Microsoft Agent Framework. Seu ultimo commit substancial e de abril de 2026.',
+          '**O AutoGen esta arquivado.** Seu README informa que a Microsoft nao o mantem mais ativamente e encaminha novos usuarios ao Microsoft Agent Framework. Seu ultimo commit de codigo e de marco de 2026.',
           '**O AG2 nao e o gigante que costumam descrever.** O fork comunitario tem 4,9 mil estrelas e licenca Apache-2.0, e nao o projeto MIT de 60 mil estrelas que alguns comparativos descrevem. Esse numero de 60 mil pertence ao `microsoft/autogen`, nao ao fork.',
           '**n8n** — 202,7 mil estrelas, mas sob a Sustainable Use License, de codigo disponivel e nao codigo aberto aprovado pela OSI. O Cloud comeca em 20 euros por mes com cobranca anual para 2.500 execucoes; o Business custa 667 euros.',
           '**So o n8n tem programa de afiliados verificavel:** 30% da receita liquida em indicacoes do Cloud por 12 meses, pago mensalmente via PayPal acima de 100 euros de saldo, com publicidade paga expressamente proibida. A PromptQuorum nao esta inscrita e nao ganha nada com esta pagina.',
@@ -2635,7 +2635,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'Muitos comparativos listam AutoGen ou AG2 como quarto concorrente com cerca de 60 mil estrelas. Esse numero pertence ao `microsoft/autogen`, que esta em modo manutencao, enquanto o fork comunitario AG2 tem 4,9 mil estrelas. Nenhum dos dois e uma escolha padrao segura para trabalho novo em 2026 — veja a secao sobre o AutoGen abaixo.',
+            text: 'Muitos comparativos listam AutoGen ou AG2 como quarto concorrente com cerca de 60 mil estrelas. Esse numero pertence ao `microsoft/autogen`, que esta arquivado, enquanto o fork comunitario AG2 tem 4,9 mil estrelas. Nenhum dos dois e uma escolha padrao segura para trabalho novo em 2026 — veja a secao sobre o AutoGen abaixo.',
           },
         ],
       },
@@ -2778,11 +2778,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       autogenStatus: {
         id: 'autogen-status',
         title: 'O que aconteceu com AutoGen e AG2',
-        content: '**Nao comece trabalho novo no AutoGen e desconfie de qualquer guia que ainda o recomende.** O repositorio `microsoft/autogen` traz um aviso de modo manutencao informando que o AutoGen "nao recebera novos recursos nem melhorias e passa a ser gerido pela comunidade", e encaminha novos usuarios ao Microsoft Agent Framework. A Microsoft publica um guia formal de migracao para usuarios existentes.\n\nO repositorio ainda exibe 60,7 mil estrelas, e esse numero e a origem de um erro difundido. Varios comparativos atribuem cerca de 60 mil estrelas ao **AG2**, o fork comunitario, e o apresentam como a continuacao florescente. Na verdade o AG2 tem 4,9 mil estrelas e licenca Apache-2.0, nao MIT. Ele e genuinamente ativo — recebeu mudancas no mesmo dia em que verificamos e acumula bem menos issues abertas que o original —, mas e um projeto bem menor do que aqueles textos sugerem.\n\nHa ainda uma sutileza de licenca que vale conhecer: o repositorio do AutoGen traz dois arquivos de licenca. `LICENSE-CODE` e MIT e cobre o codigo, enquanto `LICENSE` e Creative Commons Attribution 4.0 e cobre conteudo que nao e codigo. Os metadados do repositorio reportam a licenca Creative Commons, e por isso algumas tabelas mostram o AutoGen com uma licenca de conteudo.',
+        content: '**Nao comece trabalho novo no AutoGen e desconfie de qualquer guia que ainda o recomende.** O repositorio `microsoft/autogen` esta arquivado e avisa que a Microsoft nao fornece correcoes de bugs ou de seguranca, novos recursos nem suporte; ele encaminha novos usuarios ao Microsoft Agent Framework. A Microsoft publica um guia formal de migracao para usuarios existentes.\n\nO repositorio ainda exibe 60,7 mil estrelas, e esse numero e a origem de um erro difundido. Varios comparativos atribuem cerca de 60 mil estrelas ao **AG2**, o fork comunitario, e o apresentam como a continuacao florescente. Na verdade o AG2 tem 4,9 mil estrelas e licenca Apache-2.0, nao MIT. Ele e genuinamente ativo — recebeu mudancas no mesmo dia em que verificamos e acumula bem menos issues abertas que o original —, mas e um projeto bem menor do que aqueles textos sugerem.\n\nHa ainda uma sutileza de licenca que vale conhecer: o repositorio do AutoGen traz dois arquivos de licenca. `LICENSE-CODE` e MIT e cobre o codigo, enquanto `LICENSE` e Creative Commons Attribution 4.0 e cobre conteudo que nao e codigo. Os metadados do repositorio reportam a licenca Creative Commons, e por isso algumas tabelas mostram o AutoGen com uma licenca de conteudo.',
         callouts: [
           {
             type: 'warning',
-            text: 'Se um tutorial, comparativo ou vaga diz "AutoGen", determine a que se refere: Microsoft AutoGen em modo manutencao, o fork AG2, ou Microsoft Agent Framework. Os tres aparecem com nomes parecidos e apenas dois sao pontos de partida razoaveis para trabalho novo.',
+            text: 'Se um tutorial, comparativo ou vaga diz "AutoGen", determine a que se refere: o Microsoft AutoGen arquivado, o fork AG2, ou Microsoft Agent Framework. Os tres aparecem com nomes parecidos e apenas dois sao pontos de partida razoaveis para trabalho novo.',
           },
         ],
         note: 'Migre do AutoGen para o Microsoft Agent Framework com o guia oficial se voce esta na pilha Microsoft. O AG2 segue como escolha razoavel apenas se voce quiser especificamente o padrao de agentes conversaveis e aceitar um projeto pequeno.',
@@ -2847,7 +2847,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'Recomendar o AutoGen a equipes da pilha Microsoft',
-            whyItMatters: 'O AutoGen esta em modo manutencao e o proprio README orienta novos usuarios a comecar pelo Microsoft Agent Framework. Conselhos em sentido contrario sao anteriores a mudanca e hoje enviam equipes a um projeto que nao recebera novos recursos.',
+            whyItMatters: 'O AutoGen esta arquivado e o proprio README orienta novos usuarios a comecar pelo Microsoft Agent Framework. Conselhos em sentido contrario sao anteriores a mudanca e hoje enviam equipes a um projeto que nao recebera novos recursos.',
           },
           {
             title: 'Citar o AG2 como projeto de 60 mil estrelas',
@@ -2883,8 +2883,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'Perguntas frequentes',
         faqs: [
             { q: 'Qual e o melhor framework de agentes de IA em 2026?', a: 'LangGraph para agentes em producao que precisam de estado explicito e auditabilidade, CrewAI para o caminho mais rapido ate um prototipo funcional, Microsoft Agent Framework para equipes de .NET e Azure, e n8n onde os fluxos sao construidos por pessoas nao tecnicas. Nao ha um vencedor unico porque cada um resolve uma restricao diferente.' },
-            { q: 'O Microsoft AutoGen ainda e mantido?', a: 'Nao no sentido de desenvolvimento ativo. O repositorio traz um aviso de modo manutencao informando que o AutoGen nao recebera novos recursos nem melhorias e passa a ser gerido pela comunidade, e encaminha novos usuarios ao Microsoft Agent Framework. Seus ultimos commits substanciais sao do inicio de 2026. A Microsoft publica um guia oficial de migracao do AutoGen para o Agent Framework.' },
-            { q: 'Quantas estrelas no GitHub o AG2 tem?', a: 'O AG2, fork comunitario do AutoGen, tem cerca de 4.900 estrelas e licenca Apache-2.0. O numero de cerca de 60.000 frequentemente atribuido a ele pertence, na verdade, ao repositorio original `microsoft/autogen`, que esta em modo manutencao. O fork e desenvolvido ativamente, mas e bem menor do que se costuma relatar.' },
+            { q: 'O Microsoft AutoGen ainda e mantido?', a: 'Nao no sentido de desenvolvimento ativo. O repositorio esta arquivado e avisa que a Microsoft nao fornece correcoes de bugs ou de seguranca, novos recursos nem suporte; ele encaminha novos usuarios ao Microsoft Agent Framework. Seus ultimos commits substanciais sao do inicio de 2026. A Microsoft publica um guia oficial de migracao do AutoGen para o Agent Framework.' },
+            { q: 'Quantas estrelas no GitHub o AG2 tem?', a: 'O AG2, fork comunitario do AutoGen, tem cerca de 4.900 estrelas e licenca Apache-2.0. O numero de cerca de 60.000 frequentemente atribuido a ele pertence, na verdade, ao repositorio original `microsoft/autogen`, que esta arquivado. O fork e desenvolvido ativamente, mas e bem menor do que se costuma relatar.' },
             { q: 'O LangGraph e gratuito?', a: 'Sim. A biblioteca LangGraph tem licenca MIT e e gratuita para auto-hospedar, sem limites de execucao. A camada paga sao o LangSmith e a plataforma de implantacao: um nivel Developer a US$ 0 por assento com ate 5.000 tracos base por mes, o Plus a US$ 39 por assento por mes com ate 10.000, e precos Enterprise sob medida. Computacao e armazenamento acima da cota sao cobrados a parte.' },
             { q: 'Quanto custa o CrewAI?', a: 'A biblioteca CrewAI tem licenca MIT e e gratuita. Seu plano hospedado Basic e gratuito e inclui 50 execucoes de fluxo por mes com editor visual e integracao com o GitHub. Acima disso existe apenas um nivel Enterprise, e o CrewAI nao publica valor algum, entao e preciso falar com o comercial.' },
             { q: 'O n8n e codigo aberto?', a: 'Nao no sentido da OSI. O n8n usa a Sustainable Use License, que torna o codigo disponivel e a Community Edition gratuita para auto-hospedar, mas restringe revender o proprio n8n. LangGraph, CrewAI e Microsoft Agent Framework tem licenca MIT, sem essa restricao. Leia o texto da licenca antes de construir um produto comercial sobre o n8n.' },
@@ -2898,7 +2898,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**Use o LangGraph se** voce vai colocar em producao um agente que precisa ser auditavel e retomavel — proximo passo: modele seu fluxo como um grafo antes de escrever codigo de agente, porque essa etapa de projeto e todo o valor.',
           '**Use o CrewAI se** a velocidade ate um prototipo funcional importa mais — proximo passo: comece pelas 50 execucoes do nivel Basic gratuito e veja se a abstracao de papeis serve ao seu problema.',
-          '**Use o Microsoft Agent Framework se** voce esta em .NET ou Azure — proximo passo: se hoje esta no AutoGen, siga o guia oficial de migracao em vez de permanecer num projeto em modo manutencao.',
+          '**Use o Microsoft Agent Framework se** voce esta em .NET ou Azure — proximo passo: se hoje esta no AutoGen, siga o guia oficial de migracao em vez de permanecer num projeto arquivado.',
           '**Use o n8n se** pessoas nao tecnicas constroem seus fluxos — proximo passo: leia antes a Sustainable Use License se pretende construir um produto comercial sobre ele.',
           '**Pule os quatro se** voce tem um agente e uma ou duas ferramentas — proximo passo: escreva o laco de chamada de funcoes direto e reavalie quando realmente precisar de ramificacao ou estado retomavel.',
         ],
@@ -2910,7 +2910,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[Repositorio do LangGraph](https://github.com/langchain-ai/langgraph) — Contagem de estrelas e licenca MIT, lidas da API do GitHub em 28 de agosto de 2026.',
           '[Repositorio do CrewAI](https://github.com/crewAIInc/crewAI) — Contagem de estrelas e licenca MIT.',
-          '[Repositorio do Microsoft AutoGen](https://github.com/microsoft/autogen) — O aviso de modo manutencao, o encaminhamento ao Microsoft Agent Framework e os arquivos LICENSE e LICENSE-CODE.',
+          '[Repositorio do Microsoft AutoGen](https://github.com/microsoft/autogen) — O aviso de arquivamento, o encaminhamento ao Microsoft Agent Framework e os arquivos LICENSE e LICENSE-CODE.',
           '[Repositorio do Microsoft Agent Framework](https://github.com/microsoft/agent-framework) — Estrelas, licenca MIT, suporte a .NET, Python e Go, e a versao Python 1.16.0 de 28 de agosto de 2026.',
           '[Repositorio do AG2](https://github.com/ag2ai/ag2) — O fork comunitario do AutoGen: 4,9 mil estrelas e licenca Apache-2.0, contrariando o numero de 60 mil frequentemente citado.',
           '[Repositorio do n8n](https://github.com/n8n-io/n8n) — Contagem de estrelas e a marcacao de licenca nao padrao correspondente a Sustainable Use License.',
@@ -2935,9 +2935,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'Melhor framework de agentes de IA 2026: LangGraph, CrewAI ou n8n',
-      description: 'Compara LangGraph, CrewAI, Microsoft Agent Framework e n8n para orquestracao de agentes, com estrelas, licencas e precos verificados, e a passagem do AutoGen para modo manutencao.',
+      description: 'Compara LangGraph, CrewAI, Microsoft Agent Framework e n8n para orquestracao de agentes, com estrelas, licencas e precos verificados, e o arquivamento do AutoGen.',
       datePublished: '2026-08-28',
-      dateModified: '2026-08-28',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/pt/local-llms/best-ai-agent-framework',
       inLanguage: 'pt-BR',
       proficiencyLevel: 'Advanced',
@@ -2973,7 +2973,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'O Microsoft AutoGen ainda e mantido?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'Nao no sentido de desenvolvimento ativo. O repositorio traz um aviso de modo manutencao informando que o AutoGen nao recebera novos recursos nem melhorias e passa a ser gerido pela comunidade, e encaminha novos usuarios ao Microsoft Agent Framework. Seus ultimos commits substanciais sao do inicio de 2026. A Microsoft publica um guia oficial de migracao do AutoGen para o Agent Framework.',
+              'text': 'Nao no sentido de desenvolvimento ativo. O repositorio esta arquivado e avisa que a Microsoft nao fornece correcoes de bugs ou de seguranca, novos recursos nem suporte; ele encaminha novos usuarios ao Microsoft Agent Framework. Seus ultimos commits substanciais sao do inicio de 2026. A Microsoft publica um guia oficial de migracao do AutoGen para o Agent Framework.',
             },
           },
           {
@@ -2981,7 +2981,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Quantas estrelas no GitHub o AG2 tem?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'O AG2, fork comunitario do AutoGen, tem cerca de 4.900 estrelas e licenca Apache-2.0. O numero de cerca de 60.000 frequentemente atribuido a ele pertence, na verdade, ao repositorio original `microsoft/autogen`, que esta em modo manutencao. O fork e desenvolvido ativamente, mas e bem menor do que se costuma relatar.',
+              'text': 'O AG2, fork comunitario do AutoGen, tem cerca de 4.900 estrelas e licenca Apache-2.0. O numero de cerca de 60.000 frequentemente atribuido a ele pertence, na verdade, ao repositorio original `microsoft/autogen`, que esta arquivado. O fork e desenvolvido ativamente, mas e bem menor do que se costuma relatar.',
             },
           },
           {
@@ -3048,7 +3048,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Tools & Interfaces',
     title: '2026年 最適なAIエージェント基盤：LangGraph・CrewAI・n8n',
     seoTitle: '2026年 最適なAIエージェント基盤',
-    metaDescription: 'LangGraphはスター4.06万でMITライセンス、CrewAIは月50実行まで無料、n8n Cloudは月20ユーロから。AutoGenはメンテナンスモード。2026年8月時点で確認。',
+    metaDescription: 'LangGraphはスター4.06万でMITライセンス、CrewAIは月50実行まで無料、n8n Cloudは月20ユーロから。AutoGenはアーカイブ済み。2026年8月時点で確認。',
     educationalLevel: 'Advanced',
     audience: '多段のAIエージェントワークフローを構築する開発者',
     affiliateDisclosure: true,
@@ -3063,19 +3063,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'n8n AIエージェント',
       'エージェント オーケストレーション 比較',
     ],
-    leadAnswerBlock: '**明示的な状態管理と監査可能性が求められる本番エージェントには、MITライセンスでGitHubスター4.06万のLangGraphが最適です。動作するマルチエージェントの試作に最短で到達したいならCrewAIで、クラウドでの実行は月50回まで無料です。Microsoftのスタックを使っているなら、AutoGenではなくMicrosoft Agent Frameworkを使ってください。AutoGenは2026年にメンテナンスモードへ移行し、自身のREADMEが新規利用者にAgent Frameworkから始めるよう案内しています。全員がPythonを書くわけではないチームにはn8nが向いており、Cloudは月20ユーロから。検証可能なアフィリエイトプログラムを持つのは、この中でn8nだけです。**',
+    leadAnswerBlock: '**明示的な状態管理と監査可能性が求められる本番エージェントには、MITライセンスでGitHubスター4.06万のLangGraphが最適です。動作するマルチエージェントの試作に最短で到達したいならCrewAIで、クラウドでの実行は月50回まで無料です。Microsoftのスタックを使っているなら、AutoGenではなくMicrosoft Agent Frameworkを使ってください。AutoGenはアーカイブ済みで、自身のREADMEが新規利用者にAgent Frameworkから始めるよう案内しています。全員がPythonを書くわけではないチームにはn8nが向いており、Cloudは月20ユーロから。検証可能なアフィリエイトプログラムを持つのは、この中でn8nだけです。**',
     quickAnswerTop: {
       question: '2026年のAIエージェント基盤はどれが最適ですか？',
-      answer: '**本番での制御にはLangGraph、最初の試作までの速さにはCrewAI、MicrosoftスタックにはMicrosoft Agent Framework、エンジニア以外がワークフローを作るならn8nです。** 今年最も重要な点は、Microsoft AutoGenがもはやMicrosoftの答えではないということです。リポジトリにはメンテナンスモードの告知が掲げられ、新機能は追加されないと明記されたうえで、新規利用者はMicrosoft Agent Frameworkへ案内されています。いまだにAzureチームへAutoGenを勧めている比較記事は、この変更以降に再確認されていません。',
+      answer: '**本番での制御にはLangGraph、最初の試作までの速さにはCrewAI、MicrosoftスタックにはMicrosoft Agent Framework、エンジニア以外がワークフローを作るならn8nです。** 今年最も重要な点は、Microsoft AutoGenがもはやMicrosoftの答えではないということです。リポジトリはアーカイブされ、Microsoftはバグ修正・セキュリティ修正・新機能・サポートを提供しないと明記されたうえで、新規利用者はMicrosoft Agent Frameworkへ案内されています。いまだにAzureチームへAutoGenを勧めている比較記事は、この変更以降に再確認されていません。',
       bullets: [
         '**本番エージェントに最適：** LangGraph — スター4.06万、MIT、チェックポイントと割り込みを備えた明示的な状態グラフ',
         '**最速の試作：** CrewAI — スター5.77万、MIT、役割ベースのエージェント、月50実行の無料枠',
         '**Microsoftスタックに最適：** Microsoft Agent Framework — MIT、.NET・Python・Go対応、AutoGenの公式後継',
         '**非エンジニアに最適：** n8n — スター20.27万、視覚的なキャンバス、Cloudは年払いで月20ユーロから',
-        '**AutoGenで新規に始めないでください** — 2026年時点でメンテナンスモードであり、コミュニティ管理に移行しています',
+        '**AutoGenで新規に始めないでください** — アーカイブ済みで、保守は終了しています',
         '**4つとも見送るべき場合：** エージェント1つがツールを1〜2回呼ぶだけなら、素朴なループのほうがデバッグしやすい',
       ],
-      updatedDate: '2026-08-28',
+      updatedDate: '2026-12-13',
     },
     toc: [
       { label: '要点', anchor: 'tldr' },
@@ -3109,7 +3109,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**LangGraph** — GitHubスター4.06万、MIT。グラフベースかつコード優先で、LangChainチームが状態を持つエージェント向けに開発しました。チェックポイントと人間の承認のための割り込みを備えます。ライブラリは無料で、LangSmithとデプロイ基盤が有料層です。',
           '**CrewAI** — スター5.77万、MIT。Agent・Task・Crewという役割ベースの抽象により、マルチエージェントの処理を素早く動かせます。クラウドのBasicプランは月50回のワークフロー実行まで無料で、Enterpriseは個別見積のため金額の公表はありません。',
           '**Microsoft Agent Framework** — スター1.32万、MIT、.NET・Python・Goに対応。MicrosoftはこれをAutoGenの企業向け後継と位置づけ、公式の移行ガイドを提供しています。Python 1.16.0は2026年8月28日に公開されました。',
-          '**AutoGenはメンテナンスモードです。** READMEは「新機能や機能強化は行われず、今後はコミュニティ管理となる」と明記し、新規利用者をMicrosoft Agent Frameworkへ案内しています。実質的な最後のコミットは2026年4月です。',
+          '**AutoGenはアーカイブ済みです。** READMEはMicrosoftがもう積極的に保守していないと明記し、新規利用者をMicrosoft Agent Frameworkへ案内しています。実質的な最後のコミットは2026年3月です。',
           '**AG2はしばしば語られるほどの規模ではありません。** コミュニティ版フォークはスター0.49万でApache-2.0であり、一部の比較記事が描く6万スターのMITプロジェクトではありません。その6万という数字は`microsoft/autogen`のものであって、フォークのものではありません。',
           '**n8n** — スター20.27万。ただしライセンスはSustainable Use Licenseで、ソースは公開されているもののOSI承認のオープンソースではありません。Cloudは年払いで月20ユーロ、2,500回の実行から。Businessは月667ユーロです。',
           '**検証可能なアフィリエイトプログラムを持つのはn8nだけです。** Cloudの紹介について純収益の30％を12か月間、残高100ユーロ以上で毎月PayPal経由で支払い、有料広告は明確に禁止されています。PromptQuorumは登録しておらず、本ページから収益は得ていません。',
@@ -3179,7 +3179,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: '多くの比較記事がAutoGenまたはAG2を約6万スターの4番手として挙げています。その数字はメンテナンスモードにある`microsoft/autogen`のものであり、コミュニティ版フォークのAG2は0.49万スターです。2026年に新規で始めるうえで、どちらも安全な既定の選択ではありません。下のAutoGenの節をご覧ください。',
+            text: '多くの比較記事がAutoGenまたはAG2を約6万スターの4番手として挙げています。その数字はアーカイブされた`microsoft/autogen`のものであり、コミュニティ版フォークのAG2は0.49万スターです。2026年に新規で始めるうえで、どちらも安全な既定の選択ではありません。下のAutoGenの節をご覧ください。',
           },
         ],
       },
@@ -3391,11 +3391,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       autogenStatus: {
         id: 'autogen-status',
         title: 'AutoGenとAG2はどうなったか',
-        content: '**AutoGenで新規に始めないでください。そして、いまだにそれを勧める案内には注意してください。** リポジトリ`microsoft/autogen`にはメンテナンスモードの告知が掲げられ、AutoGenは「新機能や機能強化は行われず、今後はコミュニティ管理となる」と明記されたうえで、新規利用者はMicrosoft Agent Frameworkへ案内されています。Microsoftは既存利用者向けに正式な移行ガイドを公開しています。\n\nリポジトリのスターは依然6.07万と表示されており、この数字が広く見られる誤りの源になっています。複数の比較記事が約6万スターをコミュニティ版フォークの**AG2**に帰し、繁栄している後継として描いています。実際のAG2はスター0.49万でライセンスはApache-2.0、MITではありません。確かに活発ではあり、確認した当日にも更新され、未解決の課題は本家よりはるかに少ないのですが、そうした記事が示唆するよりずっと小さなプロジェクトです。\n\nライセンスについて知っておく価値のある細かな点もあります。AutoGenのリポジトリにはライセンスファイルが二つあります。`LICENSE-CODE`がMITでコードを対象とし、`LICENSE`がCreative Commons Attribution 4.0でコード以外の内容を対象とします。リポジトリのメタデータはCreative Commonsのほうを報告するため、表によってはAutoGenがコンテンツ用ライセンスで掲載されます。',
+        content: '**AutoGenで新規に始めないでください。そして、いまだにそれを勧める案内には注意してください。** リポジトリ`microsoft/autogen`はアーカイブされ、Microsoftはバグ修正・セキュリティ修正・新機能・サポートを提供しないと明記されたうえで、新規利用者はMicrosoft Agent Frameworkへ案内されています。Microsoftは既存利用者向けに正式な移行ガイドを公開しています。\n\nリポジトリのスターは依然6.07万と表示されており、この数字が広く見られる誤りの源になっています。複数の比較記事が約6万スターをコミュニティ版フォークの**AG2**に帰し、繁栄している後継として描いています。実際のAG2はスター0.49万でライセンスはApache-2.0、MITではありません。確かに活発ではあり、確認した当日にも更新され、未解決の課題は本家よりはるかに少ないのですが、そうした記事が示唆するよりずっと小さなプロジェクトです。\n\nライセンスについて知っておく価値のある細かな点もあります。AutoGenのリポジトリにはライセンスファイルが二つあります。`LICENSE-CODE`がMITでコードを対象とし、`LICENSE`がCreative Commons Attribution 4.0でコード以外の内容を対象とします。リポジトリのメタデータはCreative Commonsのほうを報告するため、表によってはAutoGenがコンテンツ用ライセンスで掲載されます。',
         callouts: [
           {
             type: 'warning',
-            text: 'チュートリアルや比較記事、求人票が「AutoGen」と書いているときは、どれを指すのか確かめてください。メンテナンスモードのMicrosoft AutoGenか、AG2フォークか、Microsoft Agent Frameworkかです。三つとも似通った名前で現れますが、新規に始める場所として妥当なのはそのうち二つだけです。',
+            text: 'チュートリアルや比較記事、求人票が「AutoGen」と書いているときは、どれを指すのか確かめてください。アーカイブされたMicrosoft AutoGenか、AG2フォークか、Microsoft Agent Frameworkかです。三つとも似通った名前で現れますが、新規に始める場所として妥当なのはそのうち二つだけです。',
           },
         ],
         note: 'Microsoftスタックにいるなら、公式ガイドに従ってAutoGenからMicrosoft Agent Frameworkへ移行してください。AG2が妥当な選択として残るのは、会話型エージェントの方式をとくに求めていて、小さなプロジェクトであることを受け入れる場合だけです。',
@@ -3460,7 +3460,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'MicrosoftスタックのチームにAutoGenを勧める',
-            whyItMatters: 'AutoGenはメンテナンスモードで、自身のREADMEが新規利用者にMicrosoft Agent Frameworkから始めるよう案内しています。反対の助言はこの変更より前のもので、いまではチームを新機能が追加されないプロジェクトへ送り込むことになります。',
+            whyItMatters: 'AutoGenはアーカイブ済みで、自身のREADMEが新規利用者にMicrosoft Agent Frameworkから始めるよう案内しています。反対の助言はこの変更より前のもので、いまではチームを新機能が追加されないプロジェクトへ送り込むことになります。',
           },
           {
             title: 'AG2を6万スターのプロジェクトとして引用する',
@@ -3496,8 +3496,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'よくある質問',
         faqs: [
             { q: '2026年に最適なAIエージェント基盤は何ですか？', a: '明示的な状態管理と監査可能性が要る本番エージェントにはLangGraph、動く試作までの最短経路にはCrewAI、.NETとAzureのチームにはMicrosoft Agent Framework、非エンジニアがワークフローを作る場ではn8nです。それぞれ異なる制約を解くため、単一の勝者はいません。' },
-            { q: 'Microsoft AutoGenはまだ保守されていますか？', a: '活発な開発という意味では、されていません。リポジトリにはメンテナンスモードの告知があり、AutoGenは新機能や機能強化を受けずコミュニティ管理に移行すると明記され、新規利用者はMicrosoft Agent Frameworkへ案内されています。実質的な最後のコミットは2026年初頭です。MicrosoftはAutoGenからAgent Frameworkへの公式移行ガイドを公開しています。' },
-            { q: 'AG2のGitHubスターはいくつですか？', a: 'AutoGenのコミュニティ版フォークであるAG2は約4,900スターで、ライセンスはApache-2.0です。AG2に帰されがちな約60,000という数字は、実際にはメンテナンスモードにある本家`microsoft/autogen`のものです。フォークは活発に開発されていますが、一般に報じられるよりはるかに小規模です。' },
+            { q: 'Microsoft AutoGenはまだ保守されていますか？', a: '活発な開発という意味では、されていません。リポジトリはアーカイブされ、Microsoftはバグ修正・セキュリティ修正・新機能・サポートを提供しないと明記され、新規利用者はMicrosoft Agent Frameworkへ案内されています。実質的な最後のコミットは2026年初頭です。MicrosoftはAutoGenからAgent Frameworkへの公式移行ガイドを公開しています。' },
+            { q: 'AG2のGitHubスターはいくつですか？', a: 'AutoGenのコミュニティ版フォークであるAG2は約4,900スターで、ライセンスはApache-2.0です。AG2に帰されがちな約60,000という数字は、実際にはアーカイブされた本家`microsoft/autogen`のものです。フォークは活発に開発されていますが、一般に報じられるよりはるかに小規模です。' },
             { q: 'LangGraphは無料で使えますか？', a: 'はい。LangGraphのライブラリはMITライセンスで、実行回数の制限なく無料で自社運用できます。有料層はLangSmithとデプロイ基盤で、1席0ドルで月5,000件までの基本トレースが使えるDeveloper、1席月39ドルで月10,000件までのPlus、個別見積のEnterpriseがあります。枠を超えた計算資源とストレージは別途課金されます。' },
             { q: 'CrewAIはいくらかかりますか？', a: 'CrewAIのライブラリはMITライセンスで無料です。ホスティングされるBasicプランは無料で、月50回のワークフロー実行とビジュアルエディタ、GitHub連携を含みます。その上はEnterpriseのみで、CrewAIは金額を公表していないため営業に問い合わせる必要があります。' },
             { q: 'n8nはオープンソースですか？', a: 'OSIの定義では違います。n8nはSustainable Use Licenseを採用しており、ソースは公開されCommunity Editionは無料で自社運用できますが、n8n自体の再販は制限されます。LangGraph、CrewAI、Microsoft Agent FrameworkはいずれもMITライセンスで、そうした制限はありません。n8nの上に商用製品を作る前にライセンス本文を読んでください。' },
@@ -3511,7 +3511,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**LangGraphを選ぶべき場合：** 監査可能で再開可能である必要のある本番エージェントを出すとき。次の一手：エージェントのコードを書く前にワークフローをグラフとして設計してください。その設計こそが価値のすべてです。',
           '**CrewAIを選ぶべき場合：** 動く試作までの速さが最も重要なとき。次の一手：無料Basic枠の50実行から始め、役割の抽象が自分の問題に合うかを確かめてください。',
-          '**Microsoft Agent Frameworkを選ぶべき場合：** .NETまたはAzureを使っているとき。次の一手：現在AutoGenを使っているなら、メンテナンスモードのプロジェクトに留まらず公式の移行ガイドに従ってください。',
+          '**Microsoft Agent Frameworkを選ぶべき場合：** .NETまたはAzureを使っているとき。次の一手：現在AutoGenを使っているなら、アーカイブされたプロジェクトに留まらず公式の移行ガイドに従ってください。',
           '**n8nを選ぶべき場合：** 非エンジニアがワークフローを作るとき。次の一手：その上に商用製品を作るつもりなら、まずSustainable Use Licenseを読んでください。',
           '**4つとも見送るべき場合：** エージェント1つとツール1〜2個しかないとき。次の一手：関数呼び出しのループを直接書き、本当に分岐や再開可能な状態が必要になったら再検討してください。',
         ],
@@ -3523,7 +3523,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[LangGraphリポジトリ](https://github.com/langchain-ai/langgraph)：スター数とMITライセンス。2026年8月28日にGitHub APIから取得。',
           '[CrewAIリポジトリ](https://github.com/crewAIInc/crewAI)：スター数とMITライセンス。',
-          '[Microsoft AutoGenリポジトリ](https://github.com/microsoft/autogen)：メンテナンスモードの告知、Microsoft Agent Frameworkへの案内、LICENSEとLICENSE-CODEの二つのファイル。',
+          '[Microsoft AutoGenリポジトリ](https://github.com/microsoft/autogen)：アーカイブの告知、Microsoft Agent Frameworkへの案内、LICENSEとLICENSE-CODEの二つのファイル。',
           '[Microsoft Agent Frameworkリポジトリ](https://github.com/microsoft/agent-framework)：スター数、MITライセンス、.NET・Python・Go対応、2026年8月28日のPython 1.16.0リリース。',
           '[AG2リポジトリ](https://github.com/ag2ai/ag2)：AutoGenのコミュニティ版フォーク。スター0.49万、Apache-2.0で、広く引用される6万という数字と矛盾する。',
           '[n8nリポジトリ](https://github.com/n8n-io/n8n)：スター数と、Sustainable Use Licenseに対応する非標準ライセンスの表示。',
@@ -3548,9 +3548,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: '2026年 最適なAIエージェント基盤：LangGraph・CrewAI・n8n',
-      description: 'エージェントのオーケストレーションについてLangGraph、CrewAI、Microsoft Agent Framework、n8nを比較。確認済みのスター数、ライセンス、料金に加え、AutoGenのメンテナンスモード移行も扱う。2026年8月時点で確認。',
+      description: 'エージェントのオーケストレーションについてLangGraph、CrewAI、Microsoft Agent Framework、n8nを比較。確認済みのスター数、ライセンス、料金に加え、AutoGenのアーカイブも扱う。2026年8月時点で確認。',
       datePublished: '2026-08-28',
-      dateModified: '2026-08-28',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/ja/local-llms/best-ai-agent-framework',
       inLanguage: 'ja',
       proficiencyLevel: 'Advanced',
@@ -3586,7 +3586,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Microsoft AutoGenはまだ保守されていますか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '活発な開発という意味では、されていません。リポジトリにはメンテナンスモードの告知があり、AutoGenは新機能や機能強化を受けずコミュニティ管理に移行すると明記され、新規利用者はMicrosoft Agent Frameworkへ案内されています。実質的な最後のコミットは2026年初頭です。MicrosoftはAutoGenからAgent Frameworkへの公式移行ガイドを公開しています。',
+              'text': '活発な開発という意味では、されていません。リポジトリはアーカイブされ、Microsoftはバグ修正・セキュリティ修正・新機能・サポートを提供しないと明記され、新規利用者はMicrosoft Agent Frameworkへ案内されています。実質的な最後のコミットは2026年初頭です。MicrosoftはAutoGenからAgent Frameworkへの公式移行ガイドを公開しています。',
             },
           },
           {
@@ -3594,7 +3594,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'AG2のGitHubスターはいくつですか？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'AutoGenのコミュニティ版フォークであるAG2は約4,900スターで、ライセンスはApache-2.0です。AG2に帰されがちな約60,000という数字は、実際にはメンテナンスモードにある本家`microsoft/autogen`のものです。フォークは活発に開発されていますが、一般に報じられるよりはるかに小規模です。',
+              'text': 'AutoGenのコミュニティ版フォークであるAG2は約4,900スターで、ライセンスはApache-2.0です。AG2に帰されがちな約60,000という数字は、実際にはアーカイブされた本家`microsoft/autogen`のものです。フォークは活発に開発されていますが、一般に報じられるよりはるかに小規模です。',
             },
           },
           {
@@ -3661,7 +3661,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Tools & Interfaces',
     title: '2026 年最佳 AI 智能体框架：LangGraph、CrewAI 与 n8n',
     seoTitle: '2026 年最佳 AI 智能体框架',
-    metaDescription: 'LangGraph 有 4.06 万星标并采用 MIT 许可，CrewAI 每月 50 次执行免费，n8n Cloud 每月 20 欧元起。AutoGen 已进入维护模式。',
+    metaDescription: 'LangGraph 有 4.06 万星标并采用 MIT 许可，CrewAI 每月 50 次执行免费，n8n Cloud 每月 20 欧元起。AutoGen 已归档。',
     educationalLevel: 'Advanced',
     audience: '构建多步骤 AI 智能体工作流的开发者',
     affiliateDisclosure: true,
@@ -3676,19 +3676,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'n8n AI 智能体',
       '智能体编排框架对比',
     ],
-    leadAnswerBlock: '**对需要显式状态与可审计性的生产级智能体来说，LangGraph 是最佳选择，它采用 MIT 许可，拥有 4.06 万 GitHub 星标。若要最快做出可运行的多智能体原型，选 CrewAI，其云端每月 50 次执行免费。如果团队使用微软技术栈，请用 Microsoft Agent Framework 而不是 AutoGen：AutoGen 已于 2026 年进入维护模式，其自身的 README 现在引导新用户从 Agent Framework 开始。若团队里并非人人都写 Python，n8n 是合适的选择，Cloud 每月 20 欧元起，而且它是这几款中唯一拥有可核实联盟计划的产品。**',
+    leadAnswerBlock: '**对需要显式状态与可审计性的生产级智能体来说，LangGraph 是最佳选择，它采用 MIT 许可，拥有 4.06 万 GitHub 星标。若要最快做出可运行的多智能体原型，选 CrewAI，其云端每月 50 次执行免费。如果团队使用微软技术栈，请用 Microsoft Agent Framework 而不是 AutoGen：AutoGen 已归档，其自身的 README 现在引导新用户从 Agent Framework 开始。若团队里并非人人都写 Python，n8n 是合适的选择，Cloud 每月 20 欧元起，而且它是这几款中唯一拥有可核实联盟计划的产品。**',
     quickAnswerTop: {
       question: '2026 年哪个 AI 智能体框架最好？',
-      answer: '**生产环境要控制力选 LangGraph，要最快做出第一个原型选 CrewAI，微软技术栈选 Microsoft Agent Framework，由非工程师搭建工作流则选 n8n。** 今年最重要的一点是：Microsoft AutoGen 已不再是微软给出的答案。其仓库挂着维护模式横幅，声明不会再有新功能，并引导新用户前往 Microsoft Agent Framework。任何仍向 Azure 团队推荐 AutoGen 的对比文章，都没有在这一变化之后重新核实过。',
+      answer: '**生产环境要控制力选 LangGraph，要最快做出第一个原型选 CrewAI，微软技术栈选 Microsoft Agent Framework，由非工程师搭建工作流则选 n8n。** 今年最重要的一点是：Microsoft AutoGen 已不再是微软给出的答案。其仓库已归档，声明微软不再提供错误修复、安全修复、新功能或支持，并引导新用户前往 Microsoft Agent Framework。任何仍向 Azure 团队推荐 AutoGen 的对比文章，都没有在这一变化之后重新核实过。',
       bullets: [
         '**生产级智能体最佳：** LangGraph — 4.06 万星标，MIT，带检查点与中断的显式状态图',
         '**原型最快：** CrewAI — 5.77 万星标，MIT，基于角色的智能体，每月 50 次执行的免费额度',
         '**微软技术栈最佳：** Microsoft Agent Framework — MIT，支持 .NET、Python 与 Go，AutoGen 的官方继任者',
         '**非工程师最佳：** n8n — 20.27 万星标，可视化画布，Cloud 按年付费每月 20 欧元起',
-        '**不要在 AutoGen 上启动新项目** — 截至 2026 年它处于维护模式并转由社区管理',
+        '**不要在 AutoGen 上启动新项目** — 它已归档，不再维护',
         '**四款都可跳过：** 如果只有一个智能体调用一两个工具，直接写循环更容易调试',
       ],
-      updatedDate: '2026-08-28',
+      updatedDate: '2026-12-13',
     },
     toc: [
       { label: '要点速览', anchor: 'tldr' },
@@ -3722,7 +3722,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**LangGraph** — 4.06 万 GitHub 星标，MIT。基于图且以代码为先，由 LangChain 团队为有状态智能体打造，带检查点和供人工介入的中断机制。库本身免费；LangSmith 与部署平台是付费层。',
           '**CrewAI** — 5.77 万星标，MIT。以 Agent、Task、Crew 为核心的角色化抽象，能很快让多智能体流程跑起来。云端 Basic 套餐免费，每月 50 次工作流执行；Enterprise 为定制报价，未公开价格。',
           '**Microsoft Agent Framework** — 1.32 万星标，MIT，支持 .NET、Python 与 Go。微软称其为 AutoGen 面向企业的继任者，并提供官方迁移指南。Python 1.16.0 于 2026 年 8 月 28 日发布。',
-          '**AutoGen 处于维护模式。** 其 README 明确写道，它「不会再获得新功能或增强，今后由社区管理」，并引导新用户前往 Microsoft Agent Framework。其最后一次实质性提交在 2026 年 4 月。',
+          '**AutoGen 已归档。** 其 README 明确写道微软已不再积极维护该项目，并引导新用户前往 Microsoft Agent Framework。其最后一次实质性提交在 2026 年 3 月。',
           '**AG2 并非人们常说的那个庞然大物。** 这个社区分支有 4.9 千星标，采用 Apache-2.0，而不是某些对比文章描述的 6 万星标 MIT 项目。那个 6 万的数字属于 `microsoft/autogen`，不属于分支。',
           '**n8n** — 20.27 万星标，但采用 Sustainable Use License，属源码可见而非 OSI 认可的开源。Cloud 按年付费每月 20 欧元起，含 2,500 次执行；Business 为 667 欧元。',
           '**只有 n8n 拥有可核实的联盟计划：** Cloud 推荐可获净收入的 30%，为期 12 个月，余额满 100 欧元后每月经 PayPal 支付，且明确禁止付费广告。PromptQuorum 未加入，也不会从本页获得任何收入。',
@@ -3792,7 +3792,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: '许多对比文章把 AutoGen 或 AG2 列为第四位竞争者，并称其约有 6 万星标。该数字属于处于维护模式的 `microsoft/autogen`，而社区分支 AG2 只有 4.9 千星标。2026 年启动新项目时，两者都不是稳妥的默认选择——请见下文的 AutoGen 一节。',
+            text: '许多对比文章把 AutoGen 或 AG2 列为第四位竞争者，并称其约有 6 万星标。该数字属于已归档的 `microsoft/autogen`，而社区分支 AG2 只有 4.9 千星标。2026 年启动新项目时，两者都不是稳妥的默认选择——请见下文的 AutoGen 一节。',
           },
         ],
       },
@@ -4004,11 +4004,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       autogenStatus: {
         id: 'autogen-status',
         title: 'AutoGen 与 AG2 后来怎么了',
-        content: '**不要在 AutoGen 上启动新工作，并且要警惕任何仍在推荐它的指南。** `microsoft/autogen` 仓库挂着维护模式横幅，声明 AutoGen「不会再获得新功能或增强，今后由社区管理」，并引导新用户前往 Microsoft Agent Framework。微软为既有用户发布了正式的迁移指南。\n\n该仓库仍显示 6.07 万星标，而这个数字正是一处广泛误传的源头。多篇对比文章把大约 6 万星标归给社区分支 **AG2**，并将其描绘成蓬勃发展的延续。事实上 AG2 只有 4.9 千星标，许可证是 Apache-2.0 而非 MIT。它确实活跃——我们核实的当天它就有更新，未决问题也远少于原仓库——但规模远小于那些文章所暗示的。\n\n还有一处值得了解的许可细节：AutoGen 仓库附带两个许可文件。`LICENSE-CODE` 是 MIT，覆盖代码；而 `LICENSE` 是知识共享署名 4.0，覆盖非代码内容。仓库元数据报告的是知识共享那一份，这也是某些表格把 AutoGen 标为内容许可证的原因。',
+        content: '**不要在 AutoGen 上启动新工作，并且要警惕任何仍在推荐它的指南。** `microsoft/autogen` 仓库已归档，声明微软不再提供错误修复、安全修复、新功能或支持，并引导新用户前往 Microsoft Agent Framework。微软为既有用户发布了正式的迁移指南。\n\n该仓库仍显示 6.07 万星标，而这个数字正是一处广泛误传的源头。多篇对比文章把大约 6 万星标归给社区分支 **AG2**，并将其描绘成蓬勃发展的延续。事实上 AG2 只有 4.9 千星标，许可证是 Apache-2.0 而非 MIT。它确实活跃——我们核实的当天它就有更新，未决问题也远少于原仓库——但规模远小于那些文章所暗示的。\n\n还有一处值得了解的许可细节：AutoGen 仓库附带两个许可文件。`LICENSE-CODE` 是 MIT，覆盖代码；而 `LICENSE` 是知识共享署名 4.0，覆盖非代码内容。仓库元数据报告的是知识共享那一份，这也是某些表格把 AutoGen 标为内容许可证的原因。',
         callouts: [
           {
             type: 'warning',
-            text: '当教程、对比文章或招聘启事提到「AutoGen」时，请先确认它指的是哪一个：处于维护模式的 Microsoft AutoGen、AG2 分支，还是 Microsoft Agent Framework。三者名称相近，而其中只有两个适合作为新工作的起点。',
+            text: '当教程、对比文章或招聘启事提到「AutoGen」时，请先确认它指的是哪一个：已归档的 Microsoft AutoGen、AG2 分支，还是 Microsoft Agent Framework。三者名称相近，而其中只有两个适合作为新工作的起点。',
           },
         ],
         note: '如果你在微软技术栈上，请依官方指南从 AutoGen 迁移到 Microsoft Agent Framework。只有当你明确需要可对话智能体这一范式，并接受它是个小项目时，AG2 才仍是合理选择。',
@@ -4073,7 +4073,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '向微软技术栈团队推荐 AutoGen',
-            whyItMatters: 'AutoGen 处于维护模式，其自身的 README 就在引导新用户改从 Microsoft Agent Framework 开始。与之相反的建议都早于这一变化，如今只会把团队送往一个不会再有新功能的项目。',
+            whyItMatters: 'AutoGen 已归档，其自身的 README 就在引导新用户改从 Microsoft Agent Framework 开始。与之相反的建议都早于这一变化，如今只会把团队送往一个不会再有新功能的项目。',
           },
           {
             title: '把 AG2 说成 6 万星标的项目',
@@ -4109,8 +4109,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '常见问题',
         faqs: [
             { q: '2026 年最好的 AI 智能体框架是哪个？', a: '需要显式状态与可审计性的生产级智能体选 LangGraph，最快做出可运行原型选 CrewAI，.NET 与 Azure 团队选 Microsoft Agent Framework，由非工程人员搭建工作流则选 n8n。没有单一赢家，因为每一个解决的是不同的约束。' },
-            { q: 'Microsoft AutoGen 还在维护吗？', a: '就活跃开发而言，没有。仓库挂着维护模式横幅，声明 AutoGen 不会再获得新功能或增强、今后由社区管理，并引导新用户前往 Microsoft Agent Framework。其最后几次实质性提交在 2026 年年初。微软发布了从 AutoGen 迁移到 Agent Framework 的官方指南。' },
-            { q: 'AG2 有多少 GitHub 星标？', a: 'AutoGen 的社区分支 AG2 约有 4,900 星标，许可证为 Apache-2.0。常被归到它名下的约 60,000 这个数字，实际属于处于维护模式的原始仓库 `microsoft/autogen`。该分支在活跃开发，但规模远小于通常的报道。' },
+            { q: 'Microsoft AutoGen 还在维护吗？', a: '就活跃开发而言，没有。仓库已归档，声明微软不再提供错误修复、安全修复、新功能或支持，并引导新用户前往 Microsoft Agent Framework。其最后几次实质性提交在 2026 年年初。微软发布了从 AutoGen 迁移到 Agent Framework 的官方指南。' },
+            { q: 'AG2 有多少 GitHub 星标？', a: 'AutoGen 的社区分支 AG2 约有 4,900 星标，许可证为 Apache-2.0。常被归到它名下的约 60,000 这个数字，实际属于已归档的原始仓库 `microsoft/autogen`。该分支在活跃开发，但规模远小于通常的报道。' },
             { q: 'LangGraph 免费吗？', a: '免费。LangGraph 库采用 MIT 许可，可免费自托管且无执行次数限制。付费层是 LangSmith 与部署平台：Developer 层每席位 0 美元、每月最多 5,000 条基础追踪，Plus 层每席位每月 39 美元、最多 10,000 条，以及定制报价的 Enterprise。超出额度的计算与存储另行计费。' },
             { q: 'CrewAI 多少钱？', a: 'CrewAI 库采用 MIT 许可且免费。其托管的 Basic 套餐免费，包含每月 50 次工作流执行，并提供可视化编辑器与 GitHub 集成。再往上只有 Enterprise 一档，CrewAI 未公开任何价格，需联系销售。' },
             { q: 'n8n 是开源的吗？', a: '按 OSI 的定义不是。n8n 采用 Sustainable Use License，源码可见且 Community Edition 可免费自托管，但限制转售 n8n 本身。LangGraph、CrewAI 与 Microsoft Agent Framework 都采用 MIT 许可，没有这类限制。在基于 n8n 构建商业产品前请阅读许可原文。' },
@@ -4125,7 +4125,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**选 LangGraph，如果**你要上线一个必须可审计、可恢复的生产级智能体——下一步：在写智能体代码之前先把工作流建成图，因为这一步设计就是全部价值所在。',
           '**选 CrewAI，如果**做出可运行原型的速度最重要——下一步：从免费 Basic 层的 50 次执行开始，先看角色抽象是否契合你的问题。',
-          '**选 Microsoft Agent Framework，如果**你在 .NET 或 Azure 上——下一步：若你当前在 AutoGen 上，请遵循官方迁移指南，而不是停留在一个处于维护模式的项目里。',
+          '**选 Microsoft Agent Framework，如果**你在 .NET 或 Azure 上——下一步：若你当前在 AutoGen 上，请遵循官方迁移指南，而不是停留在一个已归档的项目里。',
           '**选 n8n，如果**你的工作流由非工程人员搭建——下一步：若打算在其之上构建商业产品，请先阅读 Sustainable Use License。',
           '**四者都跳过，如果**你只有一个智能体和一两个工具——下一步：直接写函数调用循环，等你确实需要分支或可恢复状态时再回头考虑。',
         ],
@@ -4137,7 +4137,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[LangGraph 代码仓库](https://github.com/langchain-ai/langgraph)：星标数与 MIT 许可，于 2026 年 8 月 28 日读取自 GitHub API。',
           '[CrewAI 代码仓库](https://github.com/crewAIInc/crewAI)：星标数与 MIT 许可。',
-          '[Microsoft AutoGen 代码仓库](https://github.com/microsoft/autogen)：维护模式横幅、指向 Microsoft Agent Framework 的引导，以及 LICENSE 与 LICENSE-CODE 两个文件。',
+          '[Microsoft AutoGen 代码仓库](https://github.com/microsoft/autogen)：归档声明、指向 Microsoft Agent Framework 的引导，以及 LICENSE 与 LICENSE-CODE 两个文件。',
           '[Microsoft Agent Framework 代码仓库](https://github.com/microsoft/agent-framework)：星标数、MIT 许可、对 .NET、Python 与 Go 的支持，以及 2026 年 8 月 28 日的 Python 1.16.0 版本。',
           '[AG2 代码仓库](https://github.com/ag2ai/ag2)：AutoGen 的社区分支：4.9 千星标与 Apache-2.0 许可，与广为引用的 6 万这一数字相矛盾。',
           '[n8n 代码仓库](https://github.com/n8n-io/n8n)：星标数，以及对应 Sustainable Use License 的非标准许可标记。',
@@ -4162,9 +4162,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: '2026 年最佳 AI 智能体框架：LangGraph、CrewAI 与 n8n',
-      description: '对比用于智能体编排的 LangGraph、CrewAI、Microsoft Agent Framework 与 n8n，包含核实过的星标、许可证与价格，以及 AutoGen 转入维护模式一事。',
+      description: '对比用于智能体编排的 LangGraph、CrewAI、Microsoft Agent Framework 与 n8n，包含核实过的星标、许可证与价格，以及 AutoGen 归档一事。',
       datePublished: '2026-08-28',
-      dateModified: '2026-08-28',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/zh/local-llms/best-ai-agent-framework',
       inLanguage: 'zh',
       proficiencyLevel: 'Advanced',
@@ -4200,7 +4200,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Microsoft AutoGen 还在维护吗？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '就活跃开发而言，没有。仓库挂着维护模式横幅，声明 AutoGen 不会再获得新功能或增强、今后由社区管理，并引导新用户前往 Microsoft Agent Framework。其最后几次实质性提交在 2026 年年初。微软发布了从 AutoGen 迁移到 Agent Framework 的官方指南。',
+              'text': '就活跃开发而言，没有。仓库已归档，声明微软不再提供错误修复、安全修复、新功能或支持，并引导新用户前往 Microsoft Agent Framework。其最后几次实质性提交在 2026 年年初。微软发布了从 AutoGen 迁移到 Agent Framework 的官方指南。',
             },
           },
           {
@@ -4208,7 +4208,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'AG2 有多少 GitHub 星标？',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'AutoGen 的社区分支 AG2 约有 4,900 星标，许可证为 Apache-2.0。常被归到它名下的约 60,000 这个数字，实际属于处于维护模式的原始仓库 `microsoft/autogen`。该分支在活跃开发，但规模远小于通常的报道。',
+              'text': 'AutoGen 的社区分支 AG2 约有 4,900 星标，许可证为 Apache-2.0。常被归到它名下的约 60,000 这个数字，实际属于已归档的原始仓库 `microsoft/autogen`。该分支在活跃开发，但规模远小于通常的报道。',
             },
           },
           {
@@ -4283,7 +4283,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Tools & Interfaces',
     title: 'أفضل إطار عمل لوكلاء الذكاء الاصطناعي 2026: LangGraph وCrewAI وn8n',
     seoTitle: 'أفضل إطار عمل لوكلاء الذكاء الاصطناعي 2026',
-    metaDescription: 'أداة LangGraph لديها 40.6 ألف نجمة برخصة MIT، وCrewAI مجانية حتى 50 تنفيذًا شهريًا، وn8n Cloud تبدأ من 20 يورو. وAutoGen في وضع الصيانة. جرى.',
+    metaDescription: 'أداة LangGraph لديها 40.6 ألف نجمة برخصة MIT، وCrewAI مجانية حتى 50 تنفيذًا شهريًا، وn8n Cloud تبدأ من 20 يورو. وAutoGen مؤرشفة. جرى.',
     educationalLevel: 'Advanced',
     audience: 'المطورون الذين يبنون تدفقات وكلاء ذكاء اصطناعي متعددة الخطوات',
     affiliateDisclosure: true,
@@ -4298,19 +4298,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'وكيل ذكاء اصطناعي n8n',
       'مقارنة أطر تنسيق الوكلاء',
     ],
-    leadAnswerBlock: '**أداة LangGraph هي الخيار الأفضل للوكلاء في بيئة الإنتاج الذين يحتاجون حالة صريحة وقابلية للتدقيق، وهي مرخّصة بـMIT ولديها 40.6 ألف نجمة على GitHub. وأداة CrewAI هي أسرع طريق إلى نموذج أولي عامل متعدد الوكلاء، وهي مجانية حتى 50 تنفيذًا سحابيًا شهريًا. وإن كان فريقك يعمل على حزمة مايكروسوفت، فاستخدم Microsoft Agent Framework بدل AutoGen: فقد انتقلت AutoGen إلى وضع الصيانة في 2026، وملف التعريف الخاص بها يوجّه المستخدمين الجدد الآن إلى Agent Framework. أما n8n فهي الخيار للفرق التي لا يكتب الجميع فيها بايثون، بسعر يبدأ من 20 يورو شهريًا للسحابة، وهي الوحيدة بين هذه الأدوات التي تملك برنامج عمولة يمكن التحقق منه.**',
+    leadAnswerBlock: '**أداة LangGraph هي الخيار الأفضل للوكلاء في بيئة الإنتاج الذين يحتاجون حالة صريحة وقابلية للتدقيق، وهي مرخّصة بـMIT ولديها 40.6 ألف نجمة على GitHub. وأداة CrewAI هي أسرع طريق إلى نموذج أولي عامل متعدد الوكلاء، وهي مجانية حتى 50 تنفيذًا سحابيًا شهريًا. وإن كان فريقك يعمل على حزمة مايكروسوفت، فاستخدم Microsoft Agent Framework بدل AutoGen: فقد أُرشفت AutoGen، وملف التعريف الخاص بها يوجّه المستخدمين الجدد الآن إلى Agent Framework. أما n8n فهي الخيار للفرق التي لا يكتب الجميع فيها بايثون، بسعر يبدأ من 20 يورو شهريًا للسحابة، وهي الوحيدة بين هذه الأدوات التي تملك برنامج عمولة يمكن التحقق منه.**',
     quickAnswerTop: {
       question: 'أي إطار عمل لوكلاء الذكاء الاصطناعي هو الأفضل في 2026؟',
-      answer: '**LangGraph للتحكم في الإنتاج، وCrewAI للوصول سريعًا إلى النموذج الأولي الأول، وMicrosoft Agent Framework لفرق حزمة مايكروسوفت، وn8n حين لا يكون من يبني التدفقات مهندسين.** وأهم ما ينبغي معرفته هذا العام أن Microsoft AutoGen لم تعد جواب مايكروسوفت. فمستودعها يحمل لافتة وضع الصيانة تنص على أنه لن يحصل على ميزات جديدة، ويوجّه المستخدمين الجدد إلى Microsoft Agent Framework. وأي مقارنة ما زالت توصي فرق Azure بـAutoGen لم يُعد التحقق منها منذ هذا التغيير.',
+      answer: '**LangGraph للتحكم في الإنتاج، وCrewAI للوصول سريعًا إلى النموذج الأولي الأول، وMicrosoft Agent Framework لفرق حزمة مايكروسوفت، وn8n حين لا يكون من يبني التدفقات مهندسين.** وأهم ما ينبغي معرفته هذا العام أن Microsoft AutoGen لم تعد جواب مايكروسوفت. فمستودعها مؤرشف وينص على أن مايكروسوفت لا تقدّم إصلاحات أخطاء أو أمان أو ميزات جديدة أو دعمًا، ويوجّه المستخدمين الجدد إلى Microsoft Agent Framework. وأي مقارنة ما زالت توصي فرق Azure بـAutoGen لم يُعد التحقق منها منذ هذا التغيير.',
       bullets: [
         '**الأفضل للوكلاء في الإنتاج:** LangGraph — 40.6 ألف نجمة، MIT، رسوم حالة صريحة مع نقاط حفظ ومقاطعات',
         '**أسرع نموذج أولي:** CrewAI — 57.7 ألف نجمة، MIT، وكلاء قائمون على الأدوار، وباقة مجانية بخمسين تنفيذًا شهريًا',
         '**الأفضل لحزمة مايكروسوفت:** Microsoft Agent Framework — MIT، ودعم ‎.NET وPython وGo، والخليفة الرسمي لـAutoGen',
         '**الأفضل لغير المهندسين:** n8n — 202.7 ألف نجمة، لوحة رسم مرئية، والسحابة من 20 يورو شهريًا بالفوترة السنوية',
-        '**لا تبدأ عملًا جديدًا على AutoGen** — فهي في وضع الصيانة وتُدار من المجتمع اعتبارًا من 2026',
+        '**لا تبدأ عملًا جديدًا على AutoGen** — فهي مؤرشفة ولم تعد تُصان',
         '**تجاوز الأربعة جميعًا** إن كان لديك وكيل واحد يستدعي أداة أو اثنتين: فحلقة بسيطة أسهل في تتبع الأخطاء',
       ],
-      updatedDate: '2026-08-28',
+      updatedDate: '2026-12-13',
     },
     toc: [
       { label: 'أبرز النقاط', anchor: 'tldr' },
@@ -4341,7 +4341,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**LangGraph** — 40.6 ألف نجمة على GitHub، برخصة MIT. قائم على الرسوم البيانية ويعتمد الكود أولًا، بناه فريق LangChain لوكلاء ذوي حالة، مع نقاط حفظ ومقاطعات لتدخّل البشر. المكتبة مجانية، أما LangSmith ومنصة النشر فهما الطبقة المدفوعة.',
           '**CrewAI** — 57.7 ألف نجمة، برخصة MIT. تجريدات قائمة على الأدوار من Agent وTask وCrew تُشغّل خط عمل متعدد الوكلاء بسرعة. الباقة السحابية Basic مجانية بخمسين تنفيذًا للتدفقات شهريًا، أما Enterprise فبسعر مخصص دون رقم منشور.',
           '**Microsoft Agent Framework** — 13.2 ألف نجمة، برخصة MIT، بدعم ‎.NET وPython وGo. تصفه مايكروسوفت بأنه خليفة AutoGen الجاهز للمؤسسات، مع دليل هجرة رسمي. وقد صدرت نسخة Python 1.16.0 في 28 أغسطس 2026.',
-          '**AutoGen في وضع الصيانة.** يذكر ملف التعريف الخاص بها صراحةً أنها «لن تحصل على ميزات جديدة أو تحسينات وستُدار من المجتمع مستقبلًا»، ويوجّه المستخدمين الجدد إلى Microsoft Agent Framework. وآخر إسهام جوهري فيها كان في أبريل 2026.',
+          '**AutoGen مؤرشفة.** يذكر ملف التعريف الخاص بها أن مايكروسوفت لم تعد تصونها بنشاط، ويوجّه المستخدمين الجدد إلى Microsoft Agent Framework. وآخر إسهام برمجي فيها كان في مارس 2026.',
           '**AG2 ليست العملاق الذي يُروى عنها كثيرًا.** فالنسخة المتفرعة المجتمعية لديها 4.9 ألف نجمة وبرخصة Apache-2.0، لا المشروع المرخّص بـMIT بستين ألف نجمة كما تصفه بعض المقارنات. ذلك الرقم يخص `microsoft/autogen` لا النسخة المتفرعة.',
           '**n8n** — 202.7 ألف نجمة، لكن برخصة Sustainable Use License، وهي متاحة المصدر لا مفتوحة المصدر بمعايير OSI. تبدأ السحابة من 20 يورو شهريًا بالفوترة السنوية مقابل 2500 تنفيذ، وتبلغ باقة Business 667 يورو.',
           '**وحدها n8n تملك برنامج عمولة يمكن التحقق منه:** 30% من صافي الأرباح على إحالات السحابة لمدة 12 شهرًا، تُدفع شهريًا عبر PayPal فوق رصيد 100 يورو، مع منع صريح للإعلانات المدفوعة. ومنصة PromptQuorum غير مسجّلة فيه ولا تكسب شيئًا من هذه الصفحة.',
@@ -4411,7 +4411,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: 'تُدرج مقارنات كثيرة AutoGen أو AG2 منافسًا رابعًا بنحو 60 ألف نجمة. وهذا الرقم يخص `microsoft/autogen` الذي يقع في وضع الصيانة، بينما النسخة المتفرعة المجتمعية AG2 لديها 4.9 ألف نجمة. وليس أي منهما خيارًا افتراضيًا آمنًا لعمل جديد في 2026 — راجع قسم AutoGen أدناه.',
+            text: 'تُدرج مقارنات كثيرة AutoGen أو AG2 منافسًا رابعًا بنحو 60 ألف نجمة. وهذا الرقم يخص `microsoft/autogen` وهو مستودع مؤرشف، بينما النسخة المتفرعة المجتمعية AG2 لديها 4.9 ألف نجمة. وليس أي منهما خيارًا افتراضيًا آمنًا لعمل جديد في 2026 — راجع قسم AutoGen أدناه.',
           },
         ],
       },
@@ -4554,11 +4554,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       autogenStatus: {
         id: 'autogen-status',
         title: 'ماذا حلّ بـAutoGen وAG2',
-        content: '**لا تبدأ عملًا جديدًا على AutoGen، وتعامل بحذر مع أي دليل ما زال يوصي بها.** فمستودع `microsoft/autogen` يحمل لافتة وضع الصيانة تنص على أن AutoGen «لن تحصل على ميزات جديدة أو تحسينات وستُدار من المجتمع مستقبلًا»، ويوجّه المستخدمين الجدد إلى Microsoft Agent Framework. وتنشر مايكروسوفت دليل هجرة رسميًا للمستخدمين الحاليين.\n\nولا يزال المستودع يعرض 60.7 ألف نجمة، وهذا الرقم مصدر خطأ واسع الانتشار. فعدة مقارنات تنسب نحو 60 ألف نجمة إلى **AG2**، النسخة المتفرعة المجتمعية، وتقدّمها بوصفها الامتداد المزدهر. والحقيقة أن AG2 لديها 4.9 ألف نجمة وبرخصة Apache-2.0 لا MIT. وهي نشطة فعلًا — إذ حُدّثت في اليوم نفسه الذي تحققنا فيه، وتحمل قضايا مفتوحة أقل بكثير من الأصل — لكنها مشروع أصغر بكثير مما توحي به تلك الكتابات.\n\nوثمة تفصيل ترخيصي يستحق المعرفة أيضًا: يضم مستودع AutoGen ملفَّي رخصة. فملف `LICENSE-CODE` مرخّص بـMIT ويغطي الكود، بينما ملف `LICENSE` هو Creative Commons Attribution 4.0 ويغطي المحتوى غير البرمجي. وبيانات المستودع الوصفية تُبلغ عن رخصة المشاع الإبداعي، ولهذا تُظهر بعض الجداول AutoGen برخصة محتوى.',
+        content: '**لا تبدأ عملًا جديدًا على AutoGen، وتعامل بحذر مع أي دليل ما زال يوصي بها.** فمستودع `microsoft/autogen` مؤرشف وينص على أن Microsoft لا تقدّم إصلاحات أخطاء أو أمان أو ميزات جديدة أو دعمًا، ويوجّه المستخدمين الجدد إلى Microsoft Agent Framework. وتنشر مايكروسوفت دليل هجرة رسميًا للمستخدمين الحاليين.\n\nولا يزال المستودع يعرض 60.7 ألف نجمة، وهذا الرقم مصدر خطأ واسع الانتشار. فعدة مقارنات تنسب نحو 60 ألف نجمة إلى **AG2**، النسخة المتفرعة المجتمعية، وتقدّمها بوصفها الامتداد المزدهر. والحقيقة أن AG2 لديها 4.9 ألف نجمة وبرخصة Apache-2.0 لا MIT. وهي نشطة فعلًا — إذ حُدّثت في اليوم نفسه الذي تحققنا فيه، وتحمل قضايا مفتوحة أقل بكثير من الأصل — لكنها مشروع أصغر بكثير مما توحي به تلك الكتابات.\n\nوثمة تفصيل ترخيصي يستحق المعرفة أيضًا: يضم مستودع AutoGen ملفَّي رخصة. فملف `LICENSE-CODE` مرخّص بـMIT ويغطي الكود، بينما ملف `LICENSE` هو Creative Commons Attribution 4.0 ويغطي المحتوى غير البرمجي. وبيانات المستودع الوصفية تُبلغ عن رخصة المشاع الإبداعي، ولهذا تُظهر بعض الجداول AutoGen برخصة محتوى.',
         callouts: [
           {
             type: 'warning',
-            text: 'حين يذكر درس تعليمي أو مقارنة أو إعلان وظيفة كلمة «AutoGen»، فحدّد أي شيء يقصد: Microsoft AutoGen في وضع الصيانة، أم النسخة المتفرعة AG2، أم Microsoft Agent Framework. فالثلاثة تظهر بأسماء متقاربة، واثنان منها فقط يصلحان نقطة انطلاق لعمل جديد.',
+            text: 'حين يذكر درس تعليمي أو مقارنة أو إعلان وظيفة كلمة «AutoGen»، فحدّد أي شيء يقصد: Microsoft AutoGen المؤرشفة، أم النسخة المتفرعة AG2، أم Microsoft Agent Framework. فالثلاثة تظهر بأسماء متقاربة، واثنان منها فقط يصلحان نقطة انطلاق لعمل جديد.',
           },
         ],
         note: 'انتقل من AutoGen إلى Microsoft Agent Framework عبر الدليل الرسمي إن كنت على حزمة مايكروسوفت. ولا تبقى AG2 خيارًا معقولًا إلا إن كنت تريد تحديدًا نمط الوكلاء القابلين للمحادثة وتقبل بمشروع صغير.',
@@ -4623,7 +4623,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: 'التوصية بـAutoGen لفرق حزمة مايكروسوفت',
-            whyItMatters: 'AutoGen في وضع الصيانة، وملف التعريف الخاص بها يوجّه المستخدمين الجدد إلى البدء بـMicrosoft Agent Framework بدلًا منها. والنصائح المخالفة تسبق هذا التغيير، وهي اليوم ترسل الفرق إلى مشروع لن يحصل على ميزات جديدة.',
+            whyItMatters: 'AutoGen مؤرشفة، وملف التعريف الخاص بها يوجّه المستخدمين الجدد إلى البدء بـMicrosoft Agent Framework بدلًا منها. والنصائح المخالفة تسبق هذا التغيير، وهي اليوم ترسل الفرق إلى مشروع لن يحصل على ميزات جديدة.',
           },
           {
             title: 'الاستشهاد بـAG2 بوصفها مشروعًا بستين ألف نجمة',
@@ -4659,8 +4659,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: 'الأسئلة الشائعة',
         faqs: [
             { q: 'ما أفضل إطار عمل لوكلاء الذكاء الاصطناعي في 2026؟', a: 'LangGraph للوكلاء في الإنتاج الذين يحتاجون حالة صريحة وقابلية للتدقيق، وCrewAI لأسرع طريق إلى نموذج أولي عامل، وMicrosoft Agent Framework لفرق ‎.NET وAzure، وn8n حيث يبني التدفقات أشخاص غير تقنيين. ولا يوجد فائز واحد لأن كلًا منها يحل قيدًا مختلفًا.' },
-            { q: 'هل ما زالت Microsoft AutoGen مصانة؟', a: 'ليس بمعنى التطوير النشط. فالمستودع يحمل لافتة وضع الصيانة تنص على أن AutoGen لن تحصل على ميزات جديدة أو تحسينات وستُدار من المجتمع، ويوجّه المستخدمين الجدد إلى Microsoft Agent Framework. وآخر إسهاماتها الجوهرية كانت في مطلع 2026. وتنشر مايكروسوفت دليل هجرة رسميًا من AutoGen إلى Agent Framework.' },
-            { q: 'كم عدد نجوم AG2 على GitHub؟', a: 'لدى AG2، النسخة المتفرعة المجتمعية من AutoGen، نحو 4900 نجمة وهي مرخّصة بـApache-2.0. أما رقم الستين ألفًا الذي يُنسب إليها كثيرًا فيخص في الحقيقة المستودع الأصلي `microsoft/autogen` الذي يقع في وضع الصيانة. والنسخة المتفرعة تُطوَّر بنشاط لكنها أصغر بكثير مما يُنقل عادةً.' },
+            { q: 'هل ما زالت Microsoft AutoGen مصانة؟', a: 'ليس بمعنى التطوير النشط. فالمستودع مؤرشف وينص على أن Microsoft لا تقدّم إصلاحات أخطاء أو أمان أو ميزات جديدة أو دعمًا، ويوجّه المستخدمين الجدد إلى Microsoft Agent Framework. وآخر إسهاماتها الجوهرية كانت في مطلع 2026. وتنشر مايكروسوفت دليل هجرة رسميًا من AutoGen إلى Agent Framework.' },
+            { q: 'كم عدد نجوم AG2 على GitHub؟', a: 'لدى AG2، النسخة المتفرعة المجتمعية من AutoGen، نحو 4900 نجمة وهي مرخّصة بـApache-2.0. أما رقم الستين ألفًا الذي يُنسب إليها كثيرًا فيخص في الحقيقة المستودع الأصلي `microsoft/autogen` وهو مستودع مؤرشف. والنسخة المتفرعة تُطوَّر بنشاط لكنها أصغر بكثير مما يُنقل عادةً.' },
             { q: 'هل LangGraph مجاني الاستخدام؟', a: 'نعم. فمكتبة LangGraph مرخّصة بـMIT ومجانية للاستضافة الذاتية دون حدود على عدد التنفيذات. أما الطبقة المدفوعة فهي LangSmith ومنصة النشر: باقة Developer بصفر دولار للمقعد مع حتى 5000 أثر أساسي شهريًا، وPlus بـ39 دولارًا للمقعد شهريًا مع حتى 10 آلاف، وأسعار Enterprise مخصصة. وتُحتسب الحوسبة والتخزين فوق الحصة على حدة.' },
             { q: 'كم تكلّف CrewAI؟', a: 'مكتبة CrewAI مرخّصة بـMIT ومجانية. وباقتها المستضافة Basic مجانية وتشمل 50 تنفيذًا للتدفقات شهريًا مع محرر مرئي وتكامل مع GitHub. وفوق ذلك توجد باقة Enterprise وحدها، ولا تنشر CrewAI أي رقم لها، فيلزم التواصل مع المبيعات.' },
             { q: 'هل n8n مفتوحة المصدر؟', a: 'ليست كذلك بمعنى OSI. فـn8n تستخدم رخصة Sustainable Use License، التي تجعل المصدر متاحًا ونسخة Community Edition مجانية للاستضافة الذاتية، لكنها تقيّد إعادة بيع n8n نفسها. أما LangGraph وCrewAI وMicrosoft Agent Framework فجميعها مرخّصة بـMIT دون هذا القيد. اقرأ نص الرخصة قبل بناء منتج تجاري على n8n.' },
@@ -4674,7 +4674,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**استخدم LangGraph إن** كنت تطلق وكيلًا في الإنتاج يجب أن يكون قابلًا للتدقيق والاستئناف — الخطوة التالية: صُغ تدفقك رسمًا بيانيًا قبل كتابة كود الوكيل، فخطوة التصميم هذه هي القيمة كلها.',
           '**استخدم CrewAI إن** كانت السرعة إلى نموذج أولي عامل هي الأهم — الخطوة التالية: ابدأ بالخمسين تنفيذًا في الباقة المجانية Basic وتحقق إن كان تجريد الأدوار يناسب مشكلتك.',
-          '**استخدم Microsoft Agent Framework إن** كنت على ‎.NET أو Azure — الخطوة التالية: إن كنت اليوم على AutoGen، فاتبع دليل الهجرة الرسمي بدل البقاء على مشروع في وضع الصيانة.',
+          '**استخدم Microsoft Agent Framework إن** كنت على ‎.NET أو Azure — الخطوة التالية: إن كنت اليوم على AutoGen، فاتبع دليل الهجرة الرسمي بدل البقاء على مشروع مؤرشف.',
           '**استخدم n8n إن** كان من يبني تدفقاتك أشخاصًا غير تقنيين — الخطوة التالية: اقرأ رخصة Sustainable Use License أولًا إن كنت تنوي بناء منتج تجاري فوقها.',
           '**تجاوز الأربعة إن** كان لديك وكيل واحد وأداة أو اثنتان — الخطوة التالية: اكتب حلقة استدعاء الدوال مباشرةً وأعد النظر حين تحتاج فعلًا إلى تفرّع أو حالة قابلة للاستئناف.',
         ],
@@ -4686,7 +4686,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[مستودع LangGraph](https://github.com/langchain-ai/langgraph) — عدد النجوم ورخصة MIT، قُرئا من واجهة GitHub البرمجية في 28 أغسطس 2026.',
           '[مستودع CrewAI](https://github.com/crewAIInc/crewAI) — عدد النجوم ورخصة MIT.',
-          '[مستودع Microsoft AutoGen](https://github.com/microsoft/autogen) — لافتة وضع الصيانة، والإحالة إلى Microsoft Agent Framework، وملفا LICENSE وLICENSE-CODE.',
+          '[مستودع Microsoft AutoGen](https://github.com/microsoft/autogen) — إشعار الأرشفة، والإحالة إلى Microsoft Agent Framework، وملفا LICENSE وLICENSE-CODE.',
           '[مستودع Microsoft Agent Framework](https://github.com/microsoft/agent-framework) — عدد النجوم ورخصة MIT ودعم ‎.NET وPython وGo، وإصدار Python 1.16.0 في 28 أغسطس 2026.',
           '[مستودع AG2](https://github.com/ag2ai/ag2) — النسخة المتفرعة المجتمعية من AutoGen: 4.9 ألف نجمة ورخصة Apache-2.0، بما يناقض رقم الستين ألفًا الشائع.',
           '[مستودع n8n](https://github.com/n8n-io/n8n) — عدد النجوم وعلامة الرخصة غير القياسية المقابلة لرخصة Sustainable Use License.',
@@ -4711,9 +4711,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: 'أفضل إطار عمل لوكلاء الذكاء الاصطناعي 2026: LangGraph وCrewAI وn8n',
-      description: 'مقارنة بين LangGraph وCrewAI وMicrosoft Agent Framework وn8n لتنسيق الوكلاء، بأعداد نجوم وتراخيص وأسعار موثقة، إضافةً إلى انتقال AutoGen إلى وضع الصيانة. جرى.',
+      description: 'مقارنة بين LangGraph وCrewAI وMicrosoft Agent Framework وn8n لتنسيق الوكلاء، بأعداد نجوم وتراخيص وأسعار موثقة، إضافةً إلى أرشفة AutoGen. جرى.',
       datePublished: '2026-08-28',
-      dateModified: '2026-08-28',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/ar/local-llms/best-ai-agent-framework',
       inLanguage: 'ar',
       proficiencyLevel: 'Advanced',
@@ -4749,7 +4749,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'هل ما زالت Microsoft AutoGen مصانة؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'ليس بمعنى التطوير النشط. فالمستودع يحمل لافتة وضع الصيانة تنص على أن AutoGen لن تحصل على ميزات جديدة أو تحسينات وستُدار من المجتمع، ويوجّه المستخدمين الجدد إلى Microsoft Agent Framework. وآخر إسهاماتها الجوهرية كانت في مطلع 2026. وتنشر مايكروسوفت دليل هجرة رسميًا من AutoGen إلى Agent Framework.',
+              'text': 'ليس بمعنى التطوير النشط. فالمستودع مؤرشف وينص على أن Microsoft لا تقدّم إصلاحات أخطاء أو أمان أو ميزات جديدة أو دعمًا، ويوجّه المستخدمين الجدد إلى Microsoft Agent Framework. وآخر إسهاماتها الجوهرية كانت في مطلع 2026. وتنشر مايكروسوفت دليل هجرة رسميًا من AutoGen إلى Agent Framework.',
             },
           },
           {
@@ -4757,7 +4757,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'كم عدد نجوم AG2 على GitHub؟',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'لدى AG2، النسخة المتفرعة المجتمعية من AutoGen، نحو 4900 نجمة وهي مرخّصة بـApache-2.0. أما رقم الستين ألفًا الذي يُنسب إليها كثيرًا فيخص في الحقيقة المستودع الأصلي `microsoft/autogen` الذي يقع في وضع الصيانة. والنسخة المتفرعة تُطوَّر بنشاط لكنها أصغر بكثير مما يُنقل عادةً.',
+              'text': 'لدى AG2، النسخة المتفرعة المجتمعية من AutoGen، نحو 4900 نجمة وهي مرخّصة بـApache-2.0. أما رقم الستين ألفًا الذي يُنسب إليها كثيرًا فيخص في الحقيقة المستودع الأصلي `microsoft/autogen` وهو مستودع مؤرشف. والنسخة المتفرعة تُطوَّر بنشاط لكنها أصغر بكثير مما يُنقل عادةً.',
             },
           },
           {
@@ -4824,7 +4824,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     theme: 'Tools & Interfaces',
     title: '2026년 최고의 AI 에이전트 프레임워크: LangGraph, CrewAI, n8n',
     seoTitle: '2026년 최고의 AI 에이전트 프레임워크',
-    metaDescription: 'LangGraph는 별 4.06만에 MIT 라이선스, CrewAI는 월 50회 실행까지 무료, n8n Cloud는 월 20유로부터. AutoGen은 유지보수 모드입니다.',
+    metaDescription: 'LangGraph는 별 4.06만에 MIT 라이선스, CrewAI는 월 50회 실행까지 무료, n8n Cloud는 월 20유로부터. AutoGen은 아카이브되었습니다.',
     educationalLevel: 'Advanced',
     audience: '여러 단계의 AI 에이전트 워크플로를 구축하는 개발자',
     affiliateDisclosure: true,
@@ -4839,19 +4839,19 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       'n8n AI 에이전트',
       '에이전트 오케스트레이션 비교',
     ],
-    leadAnswerBlock: '**명시적 상태와 감사 가능성이 필요한 프로덕션 에이전트에는 LangGraph가 가장 좋습니다. MIT 라이선스이고 GitHub 별은 4.06만입니다. 동작하는 멀티 에이전트 프로토타입까지 가장 빠른 길은 CrewAI이며, 클라우드 실행은 월 50회까지 무료입니다. 팀이 마이크로소프트 스택을 쓴다면 AutoGen이 아니라 Microsoft Agent Framework를 쓰세요. AutoGen은 2026년 유지보수 모드로 전환했고, 자체 README가 신규 사용자에게 Agent Framework로 시작하라고 안내합니다. 모두가 파이썬을 쓰지는 않는 팀이라면 n8n이 답이며 Cloud는 월 20유로부터입니다. 검증 가능한 제휴 프로그램을 가진 것은 이 중 n8n뿐입니다.**',
+    leadAnswerBlock: '**명시적 상태와 감사 가능성이 필요한 프로덕션 에이전트에는 LangGraph가 가장 좋습니다. MIT 라이선스이고 GitHub 별은 4.06만입니다. 동작하는 멀티 에이전트 프로토타입까지 가장 빠른 길은 CrewAI이며, 클라우드 실행은 월 50회까지 무료입니다. 팀이 마이크로소프트 스택을 쓴다면 AutoGen이 아니라 Microsoft Agent Framework를 쓰세요. AutoGen은 아카이브되었고, 자체 README가 신규 사용자에게 Agent Framework로 시작하라고 안내합니다. 모두가 파이썬을 쓰지는 않는 팀이라면 n8n이 답이며 Cloud는 월 20유로부터입니다. 검증 가능한 제휴 프로그램을 가진 것은 이 중 n8n뿐입니다.**',
     quickAnswerTop: {
       question: '2026년 어떤 AI 에이전트 프레임워크가 가장 좋나요?',
-      answer: '**프로덕션 통제력은 LangGraph, 첫 프로토타입까지의 속도는 CrewAI, 마이크로소프트 스택 팀은 Microsoft Agent Framework, 엔지니어가 아닌 사람이 워크플로를 만든다면 n8n입니다.** 올해 가장 중요한 사실은 Microsoft AutoGen이 더 이상 마이크로소프트의 답이 아니라는 점입니다. 저장소에는 유지보수 모드 배너가 걸려 새 기능이 추가되지 않는다고 명시하며, 신규 사용자를 Microsoft Agent Framework로 안내합니다. 아직도 Azure 팀에 AutoGen을 권하는 비교 글은 이 변화 이후 재확인되지 않은 것입니다.',
+      answer: '**프로덕션 통제력은 LangGraph, 첫 프로토타입까지의 속도는 CrewAI, 마이크로소프트 스택 팀은 Microsoft Agent Framework, 엔지니어가 아닌 사람이 워크플로를 만든다면 n8n입니다.** 올해 가장 중요한 사실은 Microsoft AutoGen이 더 이상 마이크로소프트의 답이 아니라는 점입니다. 저장소는 아카이브되었고 Microsoft가 버그 수정, 보안 수정, 새 기능, 지원을 제공하지 않는다고 명시하며, 신규 사용자를 Microsoft Agent Framework로 안내합니다. 아직도 Azure 팀에 AutoGen을 권하는 비교 글은 이 변화 이후 재확인되지 않은 것입니다.',
       bullets: [
         '**프로덕션 에이전트 최적:** LangGraph — 별 4.06만, MIT, 체크포인트와 인터럽트를 갖춘 명시적 상태 그래프',
         '**가장 빠른 프로토타입:** CrewAI — 별 5.77만, MIT, 역할 기반 에이전트, 월 50회 실행 무료 등급',
         '**마이크로소프트 스택 최적:** Microsoft Agent Framework — MIT, .NET·Python·Go 지원, AutoGen의 공식 후속',
         '**비엔지니어 최적:** n8n — 별 20.27만, 시각적 캔버스, Cloud는 연간 결제 시 월 20유로부터',
-        '**AutoGen으로 새로 시작하지 마세요** — 2026년 기준 유지보수 모드이며 커뮤니티 관리로 전환되었습니다',
+        '**AutoGen으로 새로 시작하지 마세요** — 아카이브되어 더 이상 유지보수되지 않습니다',
         '**넷 다 건너뛰세요** — 에이전트 하나가 도구를 한두 번 호출하는 정도라면 평범한 루프가 디버깅하기 더 쉽습니다',
       ],
-      updatedDate: '2026-08-28',
+      updatedDate: '2026-12-13',
     },
     toc: [
       { label: '핵심 요약', anchor: 'tldr' },
@@ -4882,7 +4882,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
           '**LangGraph** — GitHub 별 4.06만, MIT. 그래프 기반이자 코드 우선이며, LangChain 팀이 상태를 갖는 에이전트를 위해 만들었습니다. 체크포인트와 사람의 개입을 위한 인터럽트를 제공합니다. 라이브러리는 무료이고, LangSmith와 배포 플랫폼이 유료 계층입니다.',
           '**CrewAI** — 별 5.77만, MIT. Agent, Task, Crew라는 역할 기반 추상으로 멀티 에이전트 파이프라인을 빠르게 돌립니다. 클라우드 Basic 요금제는 월 50회 워크플로 실행까지 무료이며, Enterprise는 맞춤 견적으로 공개 가격이 없습니다.',
           '**Microsoft Agent Framework** — 별 1.32만, MIT, .NET·Python·Go 지원. 마이크로소프트는 이를 AutoGen의 기업용 후속으로 설명하며 공식 마이그레이션 가이드를 제공합니다. Python 1.16.0이 2026년 8월 28일 배포되었습니다.',
-          '**AutoGen은 유지보수 모드입니다.** README는 "새 기능이나 개선을 받지 않으며 앞으로 커뮤니티가 관리한다"고 분명히 밝히고, 신규 사용자를 Microsoft Agent Framework로 안내합니다. 마지막 실질적 커밋은 2026년 4월입니다.',
+          '**AutoGen은 아카이브되었습니다.** README는 Microsoft가 더 이상 적극적으로 유지보수하지 않는다고 분명히 밝히고, 신규 사용자를 Microsoft Agent Framework로 안내합니다. 마지막 실질적 커밋은 2026년 3월입니다.',
           '**AG2는 흔히 알려진 만큼 큰 프로젝트가 아닙니다.** 커뮤니티 포크는 별 4.9천에 Apache-2.0이며, 일부 비교 글이 말하는 6만 별의 MIT 프로젝트가 아닙니다. 그 6만이라는 수치는 포크가 아니라 `microsoft/autogen`의 것입니다.',
           '**n8n** — 별 20.27만이지만 라이선스는 Sustainable Use License로, 소스는 공개되어 있으나 OSI 승인 오픈소스는 아닙니다. Cloud는 연간 결제 시 월 20유로에 2,500회 실행부터 시작하며, Business는 667유로입니다.',
           '**검증 가능한 제휴 프로그램은 n8n뿐입니다.** Cloud 추천에 대해 순수익의 30%를 12개월간, 잔액 100유로 이상일 때 매월 PayPal로 지급하며 유료 광고는 명시적으로 금지됩니다. PromptQuorum은 등록되어 있지 않으며 이 페이지에서 수익을 얻지 않습니다.',
@@ -4952,7 +4952,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         callouts: [
           {
             type: 'warning',
-            text: '많은 비교 글이 AutoGen 또는 AG2를 약 6만 별의 네 번째 후보로 올립니다. 그 수치는 유지보수 모드인 `microsoft/autogen`의 것이고, 커뮤니티 포크 AG2는 별이 4.9천입니다. 2026년에 새 작업을 시작할 때 둘 다 안전한 기본 선택지가 아닙니다. 아래 AutoGen 절을 참고하세요.',
+            text: '많은 비교 글이 AutoGen 또는 AG2를 약 6만 별의 네 번째 후보로 올립니다. 그 수치는 아카이브된 `microsoft/autogen`의 것이고, 커뮤니티 포크 AG2는 별이 4.9천입니다. 2026년에 새 작업을 시작할 때 둘 다 안전한 기본 선택지가 아닙니다. 아래 AutoGen 절을 참고하세요.',
           },
         ],
       },
@@ -5095,11 +5095,11 @@ export const article: Partial<Record<Language, LLMArticle>> = {
       autogenStatus: {
         id: 'autogen-status',
         title: 'AutoGen과 AG2는 어떻게 되었나',
-        content: '**AutoGen으로 새 작업을 시작하지 말고, 아직도 그것을 권하는 안내는 조심하세요.** `microsoft/autogen` 저장소에는 유지보수 모드 배너가 걸려 AutoGen이 "새 기능이나 개선을 받지 않으며 앞으로 커뮤니티가 관리한다"고 명시하고, 신규 사용자를 Microsoft Agent Framework로 안내합니다. 마이크로소프트는 기존 사용자를 위한 공식 마이그레이션 가이드를 제공합니다.\n\n저장소는 여전히 별 6.07만을 표시하는데, 이 숫자가 널리 퍼진 오류의 출처입니다. 여러 비교 글이 약 6만 별을 커뮤니티 포크인 **AG2**에 돌리며 번창하는 후속인 양 소개합니다. 실제 AG2는 별 4.9천에 라이선스는 MIT가 아니라 Apache-2.0입니다. 확인한 당일에도 갱신되었고 미해결 이슈도 원본보다 훨씬 적어 실제로 활발하기는 하지만, 그런 글들이 암시하는 것보다 훨씬 작은 프로젝트입니다.\n\n알아둘 만한 라이선스상의 미묘한 점도 있습니다. AutoGen 저장소에는 라이선스 파일이 둘 있습니다. `LICENSE-CODE`는 MIT로 코드를 다루고, `LICENSE`는 Creative Commons Attribution 4.0으로 코드가 아닌 콘텐츠를 다룹니다. 저장소 메타데이터가 보고하는 것은 크리에이티브 커먼즈 쪽이라, 일부 표에서 AutoGen이 콘텐츠 라이선스로 표시되는 이유가 됩니다.',
+        content: '**AutoGen으로 새 작업을 시작하지 말고, 아직도 그것을 권하는 안내는 조심하세요.** `microsoft/autogen` 저장소는 아카이브되었고 Microsoft가 버그 수정, 보안 수정, 새 기능, 지원을 제공하지 않는다고 명시하며, 신규 사용자를 Microsoft Agent Framework로 안내합니다. 마이크로소프트는 기존 사용자를 위한 공식 마이그레이션 가이드를 제공합니다.\n\n저장소는 여전히 별 6.07만을 표시하는데, 이 숫자가 널리 퍼진 오류의 출처입니다. 여러 비교 글이 약 6만 별을 커뮤니티 포크인 **AG2**에 돌리며 번창하는 후속인 양 소개합니다. 실제 AG2는 별 4.9천에 라이선스는 MIT가 아니라 Apache-2.0입니다. 확인한 당일에도 갱신되었고 미해결 이슈도 원본보다 훨씬 적어 실제로 활발하기는 하지만, 그런 글들이 암시하는 것보다 훨씬 작은 프로젝트입니다.\n\n알아둘 만한 라이선스상의 미묘한 점도 있습니다. AutoGen 저장소에는 라이선스 파일이 둘 있습니다. `LICENSE-CODE`는 MIT로 코드를 다루고, `LICENSE`는 Creative Commons Attribution 4.0으로 코드가 아닌 콘텐츠를 다룹니다. 저장소 메타데이터가 보고하는 것은 크리에이티브 커먼즈 쪽이라, 일부 표에서 AutoGen이 콘텐츠 라이선스로 표시되는 이유가 됩니다.',
         callouts: [
           {
             type: 'warning',
-            text: '튜토리얼이나 비교 글, 채용 공고에 "AutoGen"이라고 적혀 있으면 무엇을 뜻하는지 먼저 확인하세요. 유지보수 모드의 Microsoft AutoGen인지, AG2 포크인지, Microsoft Agent Framework인지입니다. 셋 다 비슷한 이름으로 등장하지만 새 작업의 출발점으로 타당한 것은 둘뿐입니다.',
+            text: '튜토리얼이나 비교 글, 채용 공고에 "AutoGen"이라고 적혀 있으면 무엇을 뜻하는지 먼저 확인하세요. 아카이브된 Microsoft AutoGen인지, AG2 포크인지, Microsoft Agent Framework인지입니다. 셋 다 비슷한 이름으로 등장하지만 새 작업의 출발점으로 타당한 것은 둘뿐입니다.',
           },
         ],
         note: '마이크로소프트 스택에 있다면 공식 가이드를 따라 AutoGen에서 Microsoft Agent Framework로 옮기세요. AG2는 대화형 에이전트 방식을 특별히 원하고 작은 프로젝트임을 받아들일 때만 합리적인 선택으로 남습니다.',
@@ -5164,7 +5164,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         numberedItems: [
           {
             title: '마이크로소프트 스택 팀에 AutoGen을 권하는 것',
-            whyItMatters: 'AutoGen은 유지보수 모드이고 자체 README가 신규 사용자에게 Microsoft Agent Framework로 시작하라고 안내합니다. 그 반대의 조언은 이 변화 이전의 것이며, 지금은 새 기능이 추가되지 않을 프로젝트로 팀을 보내는 셈입니다.',
+            whyItMatters: 'AutoGen은 아카이브되었고 자체 README가 신규 사용자에게 Microsoft Agent Framework로 시작하라고 안내합니다. 그 반대의 조언은 이 변화 이전의 것이며, 지금은 새 기능이 추가되지 않을 프로젝트로 팀을 보내는 셈입니다.',
           },
           {
             title: 'AG2를 6만 별 프로젝트로 인용하는 것',
@@ -5200,8 +5200,8 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         title: '자주 묻는 질문',
         faqs: [
             { q: '2026년 최고의 AI 에이전트 프레임워크는 무엇인가요?', a: '명시적 상태와 감사 가능성이 필요한 프로덕션 에이전트에는 LangGraph, 동작하는 프로토타입까지 가장 빠른 길은 CrewAI, .NET과 Azure 팀에는 Microsoft Agent Framework, 비기술 인력이 워크플로를 만드는 곳에는 n8n입니다. 각각 다른 제약을 해결하기 때문에 단일한 승자는 없습니다.' },
-            { q: 'Microsoft AutoGen은 아직 유지보수되나요?', a: '활발한 개발이라는 의미로는 아닙니다. 저장소에 유지보수 모드 배너가 걸려 AutoGen이 새 기능이나 개선을 받지 않으며 커뮤니티가 관리한다고 명시하고, 신규 사용자를 Microsoft Agent Framework로 안내합니다. 마지막 실질적 커밋은 2026년 초입니다. 마이크로소프트는 AutoGen에서 Agent Framework로 가는 공식 마이그레이션 가이드를 제공합니다.' },
-            { q: 'AG2의 GitHub 별은 몇 개인가요?', a: 'AutoGen의 커뮤니티 포크인 AG2는 약 4,900개이며 Apache-2.0 라이선스입니다. 흔히 AG2에 돌려지는 약 60,000이라는 수치는 실제로는 유지보수 모드인 원본 저장소 `microsoft/autogen`의 것입니다. 포크는 활발히 개발되지만 일반적으로 알려진 것보다 훨씬 작습니다.' },
+            { q: 'Microsoft AutoGen은 아직 유지보수되나요?', a: '활발한 개발이라는 의미로는 아닙니다. 저장소는 아카이브되었고 Microsoft가 버그 수정, 보안 수정, 새 기능, 지원을 제공하지 않는다고 명시하며, 신규 사용자를 Microsoft Agent Framework로 안내합니다. 마지막 실질적 커밋은 2026년 초입니다. 마이크로소프트는 AutoGen에서 Agent Framework로 가는 공식 마이그레이션 가이드를 제공합니다.' },
+            { q: 'AG2의 GitHub 별은 몇 개인가요?', a: 'AutoGen의 커뮤니티 포크인 AG2는 약 4,900개이며 Apache-2.0 라이선스입니다. 흔히 AG2에 돌려지는 약 60,000이라는 수치는 실제로는 아카이브된 원본 저장소 `microsoft/autogen`의 것입니다. 포크는 활발히 개발되지만 일반적으로 알려진 것보다 훨씬 작습니다.' },
             { q: 'LangGraph는 무료인가요?', a: '네. LangGraph 라이브러리는 MIT 라이선스이며 실행 횟수 제한 없이 무료로 자체 호스팅할 수 있습니다. 유료 계층은 LangSmith와 배포 플랫폼으로, 좌석당 0달러에 월 최대 5,000건의 기본 트레이스를 주는 Developer, 좌석당 월 39달러에 최대 1만 건을 주는 Plus, 맞춤 견적 Enterprise가 있습니다. 할당량을 넘는 연산과 저장은 별도 청구됩니다.' },
             { q: 'CrewAI는 얼마인가요?', a: 'CrewAI 라이브러리는 MIT 라이선스이며 무료입니다. 호스팅되는 Basic 요금제는 무료이고 월 50회 워크플로 실행과 시각적 편집기, GitHub 연동을 포함합니다. 그 위로는 Enterprise 등급뿐이고 CrewAI가 어떤 금액도 공개하지 않아 영업에 문의해야 합니다.' },
             { q: 'n8n은 오픈소스인가요?', a: 'OSI 기준으로는 아닙니다. n8n은 Sustainable Use License를 쓰며 소스는 공개되고 Community Edition은 무료로 자체 호스팅할 수 있지만 n8n 자체의 재판매를 제한합니다. LangGraph, CrewAI, Microsoft Agent Framework는 모두 MIT 라이선스로 그런 제한이 없습니다. n8n 위에 상업용 제품을 만들기 전에 라이선스 원문을 읽으세요.' },
@@ -5216,7 +5216,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '**LangGraph를 쓰세요:** 감사 가능하고 재개 가능해야 하는 프로덕션 에이전트를 출시한다면. 다음 단계는 에이전트 코드를 쓰기 전에 워크플로를 그래프로 설계하는 것입니다. 그 설계 단계가 가치의 전부입니다.',
           '**CrewAI를 쓰세요:** 동작하는 프로토타입까지의 속도가 가장 중요하다면. 다음 단계는 무료 Basic 등급의 50회 실행으로 시작해 역할 추상이 본인 문제에 맞는지 확인하는 것입니다.',
-          '**Microsoft Agent Framework를 쓰세요:** .NET이나 Azure를 쓴다면. 다음 단계는 지금 AutoGen을 쓰고 있다면 유지보수 모드 프로젝트에 머무르지 말고 공식 마이그레이션 가이드를 따르는 것입니다.',
+          '**Microsoft Agent Framework를 쓰세요:** .NET이나 Azure를 쓴다면. 다음 단계는 지금 AutoGen을 쓰고 있다면 아카이브된 프로젝트에 머무르지 말고 공식 마이그레이션 가이드를 따르는 것입니다.',
           '**n8n을 쓰세요:** 비기술 인력이 워크플로를 만든다면. 다음 단계는 그 위에 상업용 제품을 만들 생각이라면 Sustainable Use License를 먼저 읽는 것입니다.',
           '**넷 다 건너뛰세요:** 에이전트 하나와 도구 한두 개뿐이라면. 다음 단계는 함수 호출 루프를 직접 작성하고, 정말로 분기나 재개 가능한 상태가 필요해지면 다시 검토하는 것입니다.',
         ],
@@ -5228,7 +5228,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
         items: [
           '[LangGraph 저장소](https://github.com/langchain-ai/langgraph) — 별 개수와 MIT 라이선스. 2026년 8월 28일 GitHub API에서 확인.',
           '[CrewAI 저장소](https://github.com/crewAIInc/crewAI) — 별 개수와 MIT 라이선스.',
-          '[Microsoft AutoGen 저장소](https://github.com/microsoft/autogen) — 유지보수 모드 배너, Microsoft Agent Framework로의 안내, LICENSE와 LICENSE-CODE 두 파일.',
+          '[Microsoft AutoGen 저장소](https://github.com/microsoft/autogen) — 아카이브 안내, Microsoft Agent Framework로의 안내, LICENSE와 LICENSE-CODE 두 파일.',
           '[Microsoft Agent Framework 저장소](https://github.com/microsoft/agent-framework) — 별 개수, MIT 라이선스, .NET·Python·Go 지원, 2026년 8월 28일 Python 1.16.0 배포.',
           '[AG2 저장소](https://github.com/ag2ai/ag2) — AutoGen의 커뮤니티 포크: 별 4.9천과 Apache-2.0 라이선스로, 널리 인용되는 6만이라는 수치와 배치됨.',
           '[n8n 저장소](https://github.com/n8n-io/n8n) — 별 개수와 Sustainable Use License에 대응하는 비표준 라이선스 표시.',
@@ -5253,9 +5253,9 @@ export const article: Partial<Record<Language, LLMArticle>> = {
     schema: {
       '@type': 'TechArticle',
       headline: '2026년 최고의 AI 에이전트 프레임워크: LangGraph, CrewAI, n8n',
-      description: '에이전트 오케스트레이션을 위해 LangGraph, CrewAI, Microsoft Agent Framework, n8n을 비교합니다. 검증된 별 개수와 라이선스, 가격에 더해 AutoGen의 유지보수 모드 전환까지 다룹니다.',
+      description: '에이전트 오케스트레이션을 위해 LangGraph, CrewAI, Microsoft Agent Framework, n8n을 비교합니다. 검증된 별 개수와 라이선스, 가격에 더해 AutoGen의 아카이브까지 다룹니다.',
       datePublished: '2026-08-28',
-      dateModified: '2026-08-28',
+      dateModified: '2026-12-13',
       url: 'https://www.promptquorum.com/ko/local-llms/best-ai-agent-framework',
       inLanguage: 'ko',
       proficiencyLevel: 'Advanced',
@@ -5291,7 +5291,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'Microsoft AutoGen은 아직 유지보수되나요?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': '활발한 개발이라는 의미로는 아닙니다. 저장소에 유지보수 모드 배너가 걸려 AutoGen이 새 기능이나 개선을 받지 않으며 커뮤니티가 관리한다고 명시하고, 신규 사용자를 Microsoft Agent Framework로 안내합니다. 마지막 실질적 커밋은 2026년 초입니다. 마이크로소프트는 AutoGen에서 Agent Framework로 가는 공식 마이그레이션 가이드를 제공합니다.',
+              'text': '활발한 개발이라는 의미로는 아닙니다. 저장소는 아카이브되었고 Microsoft가 버그 수정, 보안 수정, 새 기능, 지원을 제공하지 않는다고 명시하며, 신규 사용자를 Microsoft Agent Framework로 안내합니다. 마지막 실질적 커밋은 2026년 초입니다. 마이크로소프트는 AutoGen에서 Agent Framework로 가는 공식 마이그레이션 가이드를 제공합니다.',
             },
           },
           {
@@ -5299,7 +5299,7 @@ export const article: Partial<Record<Language, LLMArticle>> = {
             'name': 'AG2의 GitHub 별은 몇 개인가요?',
             'acceptedAnswer': {
               '@type': 'Answer',
-              'text': 'AutoGen의 커뮤니티 포크인 AG2는 약 4,900개이며 Apache-2.0 라이선스입니다. 흔히 AG2에 돌려지는 약 60,000이라는 수치는 실제로는 유지보수 모드인 원본 저장소 `microsoft/autogen`의 것입니다. 포크는 활발히 개발되지만 일반적으로 알려진 것보다 훨씬 작습니다.',
+              'text': 'AutoGen의 커뮤니티 포크인 AG2는 약 4,900개이며 Apache-2.0 라이선스입니다. 흔히 AG2에 돌려지는 약 60,000이라는 수치는 실제로는 아카이브된 원본 저장소 `microsoft/autogen`의 것입니다. 포크는 활발히 개발되지만 일반적으로 알려진 것보다 훨씬 작습니다.',
             },
           },
           {

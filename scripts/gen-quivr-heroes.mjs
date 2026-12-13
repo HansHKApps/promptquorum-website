@@ -4,48 +4,48 @@ const BASE = 'http://localhost:3410';
 
 const SPECS = {
   en: {
-    title: 'Quivr Review 2026: Is the Open-Source "Second Brain" Still Alive?',
-    subtitle: 'Most descriptions of Quivr online still show a self-hosted chat interface for "talking to your files." That product is not in the current repository — Quivr is now a Python library, and its GitHub main branch has had no commits since June 19, 2025.',
+    title: 'Quivr Review: The Former "Second Brain" Is Now a Search Engine',
+    subtitle: 'Many descriptions of Quivr still show a chat interface for your own files, or the quivr-core Python RAG library. The current repository is neither: Quivr V2 replaced that code and is now a self-hosted engine for search and alerts over a stream of content.',
     footer: 'PromptQuorum Guide',
   },
   de: {
-    title: 'Quivr Test 2026: Python-Bibliothek statt Self-Hosted-Chat-App',
-    subtitle: 'Viele Beschreibungen von Quivr im Netz zeigen noch eine selbst gehostete Chat-Oberfläche zum "Chatten mit den eigenen Dateien". Dieses Produkt existiert im aktuellen Repository nicht mehr — Quivr ist heute eine Python-Bibliothek, und der GitHub-Hauptzweig hat seit dem 19. Juni 2025 keinen Commit mehr erhalten.',
+    title: 'Quivr-Rezension: Aus dem „Second Brain“ wurde eine Suchmaschine',
+    subtitle: 'Viele Beschreibungen zeigen Quivr noch als Chat-Oberfläche für eigene Dateien oder als RAG-Bibliothek quivr-core. Das aktuelle Repository ist keines von beidem: Quivr V2 hat diesen Code ersetzt und ist heute eine selbst gehostete Engine für Suche und Alerts über einen Strom von Inhalten.',
     footer: 'PromptQuorum-Leitfaden',
   },
   fr: {
-    title: 'Quivr en 2026 : une bibliothèque Python, plus une appli à héberger',
-    subtitle: 'La plupart des descriptions de Quivr en ligne montrent encore une interface de chat auto-hébergée pour « discuter avec ses fichiers ». Ce produit n\'existe plus dans le dépôt actuel — Quivr est aujourd\'hui une bibliothèque Python, et sa branche principale GitHub n\'a reçu aucun commit depuis le 19 juin 2025.',
+    title: 'Avis Quivr : l\'ancien « second cerveau » est devenu un moteur',
+    subtitle: 'Beaucoup de descriptions montrent encore Quivr comme une interface de chat pour vos fichiers, ou comme la bibliothèque RAG quivr-core. Le dépôt actuel n\'est ni l\'un ni l\'autre : Quivr V2 a remplacé ce code et constitue désormais un moteur auto-hébergé de recherche et d\'alertes sur un flux de contenus.',
     footer: 'Guide PromptQuorum',
   },
   ja: {
-    title: 'Quivr（quivr-core）2026年版：Apache 2.0のPython製RAGライブラリ',
-    subtitle: 'ネット上のQuivr紹介記事の多くは、いまだに「ファイルとチャットできる」セルフホスト型のチャット画面を示しています。しかし現在のリポジトリにその製品はありません。QuivrはPythonライブラリとなっており、GitHubのmainブランチは2025年6月19日以降コミットがありません。',
+    title: 'Quivrレビュー：「セカンドブレイン」は検索エンジンに',
+    subtitle: '今も多くの紹介記事が、Quivrを自分のファイル向けのチャット画面や、RAGライブラリquivr-coreとして説明しています。現在のリポジトリはそのどちらでもありません。Quivr V2がそのコードを置き換え、コンテンツの流れに対する検索とアラートの自前ホスト型エンジンになりました。',
     footer: 'PromptQuorumガイド',
   },
   zh: {
-    title: 'Quivr 2026评测：主分支自2025年6月起停更',
-    subtitle: '网上多数关于 Quivr 的介绍仍展示一个可自托管的聊天界面,用来"和你的文件对话"。当前代码仓库中已不存在这个产品——Quivr 现在是一个 Python 库,其 GitHub 主分支自 2025 年 6 月 19 日起没有任何提交。',
+    title: 'Quivr评测：昔日的“第二大脑”已变成搜索引擎',
+    subtitle: '很多介绍仍把 Quivr 说成面向个人文件的聊天界面，或 RAG 库 quivr-core。当前代码仓库两者都不是：Quivr V2 替换了那套代码，现在是一个针对内容流做搜索与提醒的自托管引擎。',
     footer: 'PromptQuorum 指南',
   },
   es: {
-    title: 'Quivr en 2026: una librería Python, ya no una app para autoalojar',
-    subtitle: 'La mayoría de las descripciones de Quivr en internet aún muestran una interfaz de chat autoalojada para "hablar con tus archivos". Ese producto ya no está en el repositorio actual: Quivr es hoy una librería Python, y su rama principal en GitHub no recibe commits desde el 19 de junio de 2025.',
+    title: 'Reseña de Quivr: el antiguo «segundo cerebro» es un buscador',
+    subtitle: 'Muchas descripciones siguen mostrando Quivr como una interfaz de chat para tus archivos, o como la librería RAG quivr-core. El repositorio actual no es ninguna de las dos: Quivr V2 sustituyó ese código y hoy es un motor autoalojado de búsqueda y alertas sobre un flujo de contenidos.',
     footer: 'Guía de PromptQuorum',
   },
   pt: {
-    title: 'Quivr em 2026: uma biblioteca Python, não mais um app self-hosted',
-    subtitle: 'A maioria das descrições do Quivr na internet ainda mostra uma interface de chat auto-hospedada para "conversar com seus arquivos". Esse produto não existe mais no repositório atual — o Quivr hoje é uma biblioteca Python, e sua branch principal no GitHub não recebe commits desde 19 de junho de 2025.',
+    title: 'Análise do Quivr: o antigo “segundo cérebro” virou um motor',
+    subtitle: 'Muitas descrições ainda mostram o Quivr como uma interface de chat para seus arquivos, ou como a biblioteca RAG quivr-core. O repositório atual não é nenhum dos dois: o Quivr V2 substituiu esse código e hoje é um motor auto-hospedado de busca e alertas sobre um fluxo de conteúdo.',
     footer: 'Guia PromptQuorum',
   },
   ar: {
-    title: 'مراجعة Quivr 2026: مكتبة بايثون بدل تطبيق دردشة مُستضاف ذاتيًا',
-    subtitle: 'لا تزال معظم الأوصاف المتاحة لـ Quivr على الإنترنت تُظهر واجهة دردشة مُستضافة ذاتيًا "للتحدث مع ملفاتك". هذا المنتج لم يعد موجودًا في المستودع الحالي — أصبح Quivr اليوم مكتبة بايثون، ولم يتلقَّ الفرع الرئيسي على GitHub أي التزام منذ 19 يونيو 2025.',
+    title: 'مراجعة Quivr: "الدماغ الثاني" صار محرك بحث وتنبيهات',
+    subtitle: 'ما زالت أوصاف كثيرة تعرض Quivr كواجهة دردشة لملفاتك أو كمكتبة RAG باسم quivr-core. المستودع الحالي ليس أياً منهما: حلّ Quivr V2 محل ذلك الكود وصار محركاً مستضافاً ذاتياً للبحث والتنبيهات على تدفق من المحتوى.',
     footer: 'دليل PromptQuorum',
   },
   ko: {
-    title: 'Quivr 2026 리뷰: 셀프 호스팅 앱이 아닌 Python RAG 라이브러리',
-    subtitle: '인터넷에 있는 Quivr 소개 대부분은 여전히 "파일과 대화하는" 셀프 호스팅 채팅 인터페이스를 보여준다. 그 제품은 현재 저장소에 존재하지 않는다 — Quivr는 이제 Python 라이브러리이며, GitHub 메인 브랜치는 2025년 6월 19일 이후 커밋이 없다.',
+    title: 'Quivr 리뷰: "세컨드 브레인"은 이제 검색 엔진입니다',
+    subtitle: '많은 소개 글이 아직도 Quivr를 내 파일용 채팅 화면이나 RAG 라이브러리 quivr-core로 설명합니다. 현재 저장소는 둘 다 아닙니다. Quivr V2가 그 코드를 대체했으며, 지금은 콘텐츠 흐름을 검색하고 알림을 보내는 자체 호스팅 엔진입니다.',
     footer: 'PromptQuorum 가이드',
   },
 };
