@@ -17,13 +17,13 @@ export const app: ToolRecord = {
   license: 'MIT',
   price: 'free',
   hardware: { ramGb: null, vramGb: null, cpuOnly: false }, // per github.com/guinmoon/LLMFarm README: requires macOS 13+ or iOS 16+ and uses Metal acceleration via llama.cpp/GGML — README states it does "dont work on intel Mac", implying Apple Silicon GPU (Metal) is required; no numeric RAM figure published, verified 2026-09-13
-  stars: 2100,
+  stars: 2086,
   addedDate: '2026-09-04',
   status: 'listed',
   uses: ['phone', 'chat'],
   url: 'github.com/guinmoon/LLMFarm',
   installEffort: 'terminal-setup', // see InstallEffortKey in ./types.ts
-  installEvidence: 'README: "The app is temporarily unavailable in TestFlight and Appstore"; Releases ship no binaries; llmfarm.space was unreachable, so the repo is the only route (build from source). checked 2026-10-09',
+  installEvidence: 'README: "The app is temporarily unavailable in TestFlight and Appstore"; 1.x releases ship no binaries (only old 0.x releases have app files); llmfarm.space was unreachable, so the repo is the only route (build from source). checked 2026-10-09; re-checked 2026-12-13: TestFlight invite takes no new testers, Apple lookup returns no listing, developer cited developer-account problems (GitHub issue #132, 2025-11-19)',
   tagline: {
     en: 'iOS local LLM with model browser',
     de: 'iOS-Client für lokale LLMs mit Modell-Browser',
@@ -36,8 +36,8 @@ export const app: ToolRecord = {
     ko: '모델 탐색기가 있는 iOS용 로컬 LLM',
   },
   reviewSlug: 'llm-farm-review', // dedicated PromptQuorum review — pinned to #1 in the article index
-  pqReview: { date: '2026-09-20', version: '1.4.3', versionSourceUrl: 'https://github.com/guinmoon/LLMFarm/releases/tag/1.4.3' },
+  pqReview: { date: '2026-12-13', version: '1.4.3', versionSourceUrl: 'https://github.com/guinmoon/LLMFarm/releases/tag/1.4.3' },
   lastVerifiedDate: null, // TODO: not derivable from source article
-  lastUpstreamUpdate: '2026-01-30', // GitHub API (latest release or push, whichever is newer), read 2026-10-16
+  lastUpstreamUpdate: '2026-01-30', // GitHub API (latest release or push, whichever is newer), re-read 2026-12-13
   lastUpstreamUpdateSource: 'https://github.com/guinmoon/LLMFarm',
 }
